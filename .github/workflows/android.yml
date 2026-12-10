@@ -30,6 +30,9 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          # 注意：不要写已下线的 `tools` 包（sdkmanager 会报 Failed to find package 'tools'）
+          packages: platform-tools platforms;android-34 build-tools;34.0.0
 
       - name: Gradle cache
         uses: actions/cache@v4
