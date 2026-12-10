@@ -2,6 +2,7 @@ plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
     id("org.jetbrains.kotlin.plugin.serialization")
+    id("org.jetbrains.kotlin.plugin.compose")
 }
 
 android {
@@ -46,10 +47,6 @@ android {
     }
     buildFeatures {
         compose = true
-    }
-    composeOptions {
-        // Compose Compiler 1.7.1 配 Kotlin 2.0.21（kotlinx.serialization 1.7.3 要求 Kotlin ≥ 2.0）
-        kotlinCompilerExtensionVersion = "1.7.1"
     }
     packaging {
         resources {
