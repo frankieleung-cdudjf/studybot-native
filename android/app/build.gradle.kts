@@ -48,8 +48,8 @@ android {
         compose = true
     }
     composeOptions {
-        // Compose Compiler 1.5.14 配 Kotlin 1.9.24（1.7.x 需 Kotlin 2.0+，仓库无此版本）
-        kotlinCompilerExtensionVersion = "1.5.14"
+        // Compose Compiler 1.7.1 配 Kotlin 2.0.21（kotlinx.serialization 1.7.3 要求 Kotlin ≥ 2.0）
+        kotlinCompilerExtensionVersion = "1.7.1"
     }
     packaging {
         resources {

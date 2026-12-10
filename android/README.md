@@ -1,7 +1,7 @@
 # StudyBot v9 — 安卓原生端
 
 Kotlin + Jetpack Compose 原生重构（v9），包名 `com.tifen.review`，显示名 StudyBot。
-minSdk 26，targetSdk 34，版本 9.0.0（versionCode 1）。
+minSdk 26，targetSdk 34，版本 9.0.0（versionCode 1）。Kotlin 2.0.21、Compose BOM 2024.09、Gradle 8.7、AGP 8.5.2。
 
 只做安卓，不管 iOS。iOS 端在 `../ios/`，共享数据（只读）在 `../shared-data/`，
 v8.3 混合版在 `~/workspace/goals/xinjiang-gaokao-physics-tutoring/app/`——本工程绝不动那三处。

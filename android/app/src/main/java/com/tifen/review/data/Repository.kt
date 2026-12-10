@@ -208,7 +208,7 @@ object Store {
     suspend fun addHistory(ctx: Context, url: String) {
         ctx.dataStore.edit { prefs ->
             val cur = (prefs[HISTORY] ?: emptySet()) + url
-            prefs[HISTORY] = cur.takeLast(100).toSet()
+            prefs[HISTORY] = cur.toList().takeLast(100).toSet()
         }
     }
 

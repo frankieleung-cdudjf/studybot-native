@@ -118,11 +118,11 @@ fun HomeScreen(onNavigate: (String) -> Unit) {
                 }
             }
             Text(
-                when (level) {
+                when (val currentLevel = level) {
                     HomeLevel.Subjects -> "StudyBot · 五科复习"
-                    is HomeLevel.Books -> subjectName(level.subject)
-                    is HomeLevel.Chapters -> level.book
-                    is HomeLevel.Modules -> level.chapter
+                    is HomeLevel.Books -> subjectName(currentLevel.subject)
+                    is HomeLevel.Chapters -> currentLevel.book
+                    is HomeLevel.Modules -> currentLevel.chapter
                     is HomeLevel.Detail -> "考点详情"
                 },
                 style = MaterialTheme.typography.titleLarge,
