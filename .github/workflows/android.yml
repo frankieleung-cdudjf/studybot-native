@@ -60,7 +60,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: studybot-v9-android-apk
-          path: app/build/outputs/apk/release/*.apk
+          # 注意：action 的 path 相对仓库根目录（不受 defaults.run.working-directory 影响），
+          # 而 run 步骤的路径才相对 android/。
+          path: android/app/build/outputs/apk/release/*.apk
           if-no-files-found: error
 
       # 签名方式：release 构建用 debug keystore 签名（app/build.gradle.kts 中
@@ -75,7 +77,7 @@ jobs:
           name: StudyBot v9 Android
           allowUpdates: true
           makeLatest: false
-          artifacts: app/build/outputs/apk/release/*.apk
+          artifacts: android/app/build/outputs/apk/release/*.apk
           body: |
             StudyBot v9 安卓原生版（Kotlin + Jetpack Compose）。
             包名 com.tifen.review，版本 ${{ github.ref_name }}。
