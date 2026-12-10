@@ -1,0 +1,478 @@
+{
+  "answerNote": "答案与解析据 2021 年新高考I卷数学答案解析文件逐题核对；选择题答案与官方【答案】及“故选”一致；题干据试卷文件，公式按原文重组。",
+  "paper": {
+    "duration": 150,
+    "id": "2021-newgaokao1-math",
+    "province": "新高考I卷",
+    "subject": "数学",
+    "totalScore": 150,
+    "year": 2021
+  },
+  "questions": [
+    {
+      "id": "2021-I-MATH-01",
+      "no": 1,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "单选",
+      "score": 5,
+      "stem": "设集合 $A=\\{x\\mid -2<x<4\\}$，$B=\\{2,3,4,5\\}$，则 $A\\cap B=$（ ）",
+      "options": [
+        "A. $\\{2\\}$",
+        "B. $\\{2,3\\}$",
+        "C. $\\{3,4\\}$",
+        "D. $\\{2,3,4\\}$"
+      ],
+      "answer": "B",
+      "analysis": "利用交集的定义。$A\\cap B=\\{2,3\\}$，故选 B。",
+      "tags": [
+        "集合"
+      ],
+      "source": "2021年新高考I卷数学 第1题"
+    },
+    {
+      "id": "2021-I-MATH-02",
+      "no": 2,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "单选",
+      "score": 5,
+      "stem": "已知 $z=2-i$，则 $z(\\bar{z}+i)=$（ ）",
+      "options": [
+        "A. $6-2i$",
+        "B. $4-2i$",
+        "C. $6+2i$",
+        "D. $4+2i$"
+      ],
+      "answer": "C",
+      "analysis": "$\\bar{z}=2+i$，$z(\\bar{z}+i)=(2-i)(2+2i)=6+2i$，故选 C。注意先求共轭复数。",
+      "tags": [
+        "综合"
+      ],
+      "source": "2021年新高考I卷数学 第2题"
+    },
+    {
+      "id": "2021-I-MATH-03",
+      "no": 3,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "单选",
+      "score": 5,
+      "stem": "已知圆锥的底面半径为 $\\sqrt{2}$，其侧面展开图为一个半圆，则该圆锥的母线长为（ ）",
+      "options": [
+        "A. $2$",
+        "B. $2\\sqrt{2}$",
+        "C. $4$",
+        "D. $4\\sqrt{2}$"
+      ],
+      "answer": "B",
+      "analysis": "设母线长为 $l$，底面圆周长等于扇形弧长：$2\\pi\\cdot\\sqrt{2}=\\pi l$，得 $l=2\\sqrt{2}$，故选 B。",
+      "tags": [
+        "圆锥",
+        "解析几何"
+      ],
+      "source": "2021年新高考I卷数学 第3题"
+    },
+    {
+      "id": "2021-I-MATH-04",
+      "no": 4,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "单选",
+      "score": 5,
+      "stem": "下列区间中，函数 $f(x)=7\\sin\\left(x-\\dfrac{\\pi}{6}\\right)$ 单调递增的区间是（ ）",
+      "options": [
+        "A. $\\left(0,\\dfrac{\\pi}{2}\\right)$",
+        "B. $\\left(\\dfrac{\\pi}{2},\\pi\\right)$",
+        "C. $\\left(\\pi,\\dfrac{3\\pi}{2}\\right)$",
+        "D. $\\left(\\dfrac{3\\pi}{2},2\\pi\\right)$"
+      ],
+      "answer": "A",
+      "analysis": "解 $-\\dfrac{\\pi}{2}+2k\\pi\\le x-\\dfrac{\\pi}{6}\\le\\dfrac{\\pi}{2}+2k\\pi$，得递增区间 $\\left[-\\dfrac{\\pi}{3}+2k\\pi,\\dfrac{2\\pi}{3}+2k\\pi\\right](k\\in\\mathbb{Z})$。取 $k=0$，$\\left(0,\\dfrac{\\pi}{2}\\right)\\subset\\left[-\\dfrac{\\pi}{3},\\dfrac{2\\pi}{3}\\right]$，故选 A。",
+      "tags": [
+        "三角函数",
+        "函数"
+      ],
+      "source": "2021年新高考I卷数学 第4题"
+    },
+    {
+      "id": "2021-I-MATH-05",
+      "no": 5,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "单选",
+      "score": 5,
+      "stem": "已知 $F_1$，$F_2$ 是椭圆 $C$：$\\dfrac{x^2}{9}+\\dfrac{y^2}{4}=1$ 的两个焦点，点 $M$ 在 $C$ 上，则 $|MF_1|\\cdot|MF_2|$ 的最大值为（ ）",
+      "options": [
+        "A. $13$",
+        "B. $12$",
+        "C. $9$",
+        "D. $6$"
+      ],
+      "answer": "C",
+      "analysis": "由椭圆定义 $|MF_1|+|MF_2|=2a=6$，由基本不等式 $|MF_1|\\cdot|MF_2|\\le\\left(\\dfrac{|MF_1|+|MF_2|}{2}\\right)^2=9$，当 $|MF_1|=|MF_2|=3$ 时取等，故选 C。",
+      "tags": [
+        "椭圆",
+        "解析几何"
+      ],
+      "source": "2021年新高考I卷数学 第5题"
+    },
+    {
+      "id": "2021-I-MATH-06",
+      "no": 6,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "单选",
+      "score": 5,
+      "stem": "若 $\\tan\\theta=-2$，则 $\\dfrac{\\sin\\theta(1+\\sin2\\theta)}{\\sin\\theta+\\cos\\theta}=$（ ）",
+      "options": [
+        "A. $-\\dfrac{6}{5}$",
+        "B. $-\\dfrac{2}{5}$",
+        "C. $\\dfrac{2}{5}$",
+        "D. $\\dfrac{6}{5}$"
+      ],
+      "answer": "C",
+      "analysis": "将 $\\sin2\\theta=2\\sin\\theta\\cos\\theta$ 代入，分子分母同除以 $\\cos\\theta$ 得原式 $=\\dfrac{\\tan\\theta(1+2\\sin\\theta\\cos\\theta)}{\\tan\\theta+1}$。$\\sin\\theta\\cos\\theta=\\dfrac{\\tan\\theta}{1+\\tan^2\\theta}=-\\dfrac{2}{5}$，代入得原式 $=\\dfrac{-2\\times\\frac{1}{5}}{-1}=\\dfrac{2}{5}$，故选 C。",
+      "tags": [
+        "三角函数"
+      ],
+      "source": "2021年新高考I卷数学 第6题"
+    },
+    {
+      "id": "2021-I-MATH-07",
+      "no": 7,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "单选",
+      "score": 5,
+      "stem": "若过点 $(a,b)$ 可以作曲线 $y=e^x$ 的两条切线，则（ ）",
+      "options": [
+        "A. $e^b<a$",
+        "B. $e^a<b$",
+        "C. $0<a<e^b$",
+        "D. $0<b<e^a$"
+      ],
+      "answer": "D",
+      "analysis": "设切点为 $(t,e^t)$，切线为 $y=e^t(x-t)+e^t$，过 $(a,b)$ 得 $b=e^t(a-t+1)$。令 $g(t)=e^t(a-t+1)$，$g'(t)=e^t(a-t)$，$g(t)$ 在 $t=a$ 处取最大值 $e^a$，且 $t\\to-\\infty$ 时 $g(t)\\to0^+$。方程 $g(t)=b$ 有两解当且仅当 $0<b<e^a$，故选 D。",
+      "tags": [
+        "解析几何"
+      ],
+      "source": "2021年新高考I卷数学 第7题"
+    },
+    {
+      "id": "2021-I-MATH-08",
+      "no": 8,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "单选",
+      "score": 5,
+      "stem": "有 6 个相同的球，分别标有数字 1，2，3，4，5，6，从中有放回的随机取两次，每次取 1 个球，甲表示事件“第一次取出的球的数字是 1”，乙表示事件“第二次取出的球的数字是 2”，丙表示事件“两次取出的球的数字之和是 8”，丁表示事件“两次取出的球的数字之和是 7”，则（ ）",
+      "options": [
+        "A. 甲与丙相互独立",
+        "B. 甲与丁相互独立",
+        "C. 乙与丙相互独立",
+        "D. 丙与丁相互独立"
+      ],
+      "answer": "B",
+      "analysis": "$P(\\text{甲})=\\dfrac{1}{6}$，$P(\\text{乙})=\\dfrac{1}{6}$，$P(\\text{丙})=\\dfrac{5}{36}$，$P(\\text{丁})=\\dfrac{1}{6}$。$P(\\text{甲}\\cap\\text{丙})=0\\ne P(\\text{甲})P(\\text{丙})$；$P(\\text{甲}\\cap\\text{丁})=\\dfrac{1}{36}=P(\\text{甲})P(\\text{丁})$，故甲与丁相互独立，选 B。",
+      "tags": [
+        "立体几何"
+      ],
+      "source": "2021年新高考I卷数学 第8题"
+    },
+    {
+      "id": "2021-I-MATH-09",
+      "no": 9,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "多选",
+      "score": 5,
+      "stem": "有一组样本数据 $x_1$，$x_2$，…，$x_n$，由这组数据得到新样本数据 $y_1$，$y_2$，…，$y_n$，其中 $y_i=x_i+c$（$i=1,2,\\cdots,n$），$c$ 为非零常数，则（ ）",
+      "options": [
+        "A. 两组样本数据的样本平均数相同",
+        "B. 两组样本数据的样本中位数相同",
+        "C. 两组样本数据的样本标准差相同",
+        "D. 两组样本数据的样本极差相同"
+      ],
+      "answer": "CD",
+      "analysis": "新数据是原数据整体平移 $c$：平均数、中位数都增加 $c$，故 A、B 错；标准差与极差只与离散程度有关，平移不变，故 C、D 对，选 CD。",
+      "tags": [
+        "概率统计"
+      ],
+      "source": "2021年新高考I卷数学 第9题"
+    },
+    {
+      "id": "2021-I-MATH-10",
+      "no": 10,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "多选",
+      "score": 5,
+      "stem": "已知 $O$ 为坐标原点，点 $P_1(\\cos\\alpha,\\sin\\alpha)$，$P_2(\\cos\\beta,-\\sin\\beta)$，$P_3(\\cos(\\alpha+\\beta),\\sin(\\alpha+\\beta))$，$A(1,0)$，则（ ）",
+      "options": [
+        "A. $|\\overrightarrow{OP_1}|=|\\overrightarrow{OP_2}|$",
+        "B. $|\\overrightarrow{AP_1}|=|\\overrightarrow{AP_2}|$",
+        "C. $\\overrightarrow{OA}\\cdot\\overrightarrow{OP_3}=\\overrightarrow{OP_1}\\cdot\\overrightarrow{OP_2}$",
+        "D. $\\overrightarrow{OA}\\cdot\\overrightarrow{OP_1}=\\overrightarrow{OP_2}\\cdot\\overrightarrow{OP_3}$"
+      ],
+      "answer": "AC",
+      "analysis": "$|\\overrightarrow{OP_1}|=|\\overrightarrow{OP_2}|=1$，A 对；$|\\overrightarrow{AP_1}|^2=2-2\\cos\\alpha$，$|\\overrightarrow{AP_2}|^2=2-2\\cos\\beta$，一般不相等，B 错；$\\overrightarrow{OA}\\cdot\\overrightarrow{OP_3}=\\cos(\\alpha+\\beta)$，$\\overrightarrow{OP_1}\\cdot\\overrightarrow{OP_2}=\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta=\\cos(\\alpha+\\beta)$，C 对；$\\overrightarrow{OA}\\cdot\\overrightarrow{OP_1}=\\cos\\alpha$，$\\overrightarrow{OP_2}\\cdot\\overrightarrow{OP_3}=\\cos(\\alpha+2\\beta)$，一般不相等，D 错。选 AC。",
+      "tags": [
+        "三角函数"
+      ],
+      "source": "2021年新高考I卷数学 第10题"
+    },
+    {
+      "id": "2021-I-MATH-11",
+      "no": 11,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "多选",
+      "score": 5,
+      "stem": "已知点 $P$ 在圆 $(x-5)^2+(y-5)^2=16$ 上，点 $A(4,0)$、$B(0,2)$，则（ ）",
+      "options": [
+        "A. 点 $P$ 到直线 $AB$ 的距离小于 $10$",
+        "B. 点 $P$ 到直线 $AB$ 的距离大于 $2$",
+        "C. 当 $\\angle PBA$ 最小时，$|PB|=3\\sqrt{2}$",
+        "D. 当 $\\angle PBA$ 最大时，$|PB|=3\\sqrt{2}$"
+      ],
+      "answer": "ACD",
+      "analysis": "直线 $AB$：$x+2y-4=0$，圆心 $M(5,5)$ 到 $AB$ 的距离为 $\\dfrac{11}{\\sqrt{5}}$，半径为 $4$，故 $P$ 到 $AB$ 的距离在 $[\\dfrac{11}{\\sqrt{5}}-4,\\dfrac{11}{\\sqrt{5}}+4]$ 内，最大值小于 $10$，最小值小于 $2$，A 对、B 错；$|MB|=\\sqrt{34}$，当 $\\angle PBA$ 取最值时 $PB$ 与圆相切，$|PB|=\\sqrt{34-16}=3\\sqrt{2}$，C、D 对。选 ACD。",
+      "tags": [
+        "解析几何"
+      ],
+      "source": "2021年新高考I卷数学 第11题"
+    },
+    {
+      "id": "2021-I-MATH-12",
+      "no": 12,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "多选",
+      "score": 5,
+      "stem": "在正三棱柱 $ABC-A_1B_1C_1$ 中，$AB=AA_1=1$，点 $P$ 满足 $\\overrightarrow{BP}=\\lambda\\overrightarrow{BC}+\\mu\\overrightarrow{BB_1}$，其中 $\\lambda\\in[0,1]$，$\\mu\\in[0,1]$，则（ ）",
+      "options": [
+        "A. 当 $\\lambda=1$ 时，$\\triangle AB_1P$ 的周长为定值",
+        "B. 当 $\\mu=1$ 时，三棱锥 $P-A_1BC$ 的体积为定值",
+        "C. 当 $\\lambda=\\dfrac{1}{2}$ 时，有且仅有一个点 $P$，使得 $A_1P\\perp BP$",
+        "D. 当 $\\mu=\\dfrac{1}{2}$ 时，有且仅有一个点 $P$，使得 $A_1B\\perp$ 平面 $AB_1P$"
+      ],
+      "answer": "BD",
+      "analysis": "A：$\\lambda=1$ 时 $P$ 在 $B_1C_1$ 上运动，$\\triangle AB_1P$ 的周长随 $P$ 变化，错；B：$\\mu=1$ 时 $P$ 在直线 $B_1C_1$ 上运动，$B_1C_1\\parallel$ 平面 $A_1BC$，故 $P$ 到平面 $A_1BC$ 的距离为定值，体积为定值，对；C：$\\lambda=\\dfrac{1}{2}$ 时 $P$ 在 $BC$、$B_1C_1$ 中点连线 $QH$ 上，$\\overrightarrow{A_1P}\\cdot\\overrightarrow{BP}=0$ 得 $\\mu=0$ 或 $\\mu=1$，即 $Q$、$H$ 均满足，有两个点，错；D：$\\mu=\\dfrac{1}{2}$ 时 $P$ 在中位线 $MN$ 上，由 $A_1B\\perp AB_1$ 及 $\\overrightarrow{A_1B}\\cdot\\overrightarrow{AP}=0$ 得唯一解，$P$ 与 $N$ 重合，对。选 BD。",
+      "tags": [
+        "立体几何"
+      ],
+      "source": "2021年新高考I卷数学 第12题"
+    },
+    {
+      "id": "2021-I-MATH-13",
+      "no": 13,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "填空",
+      "score": 5,
+      "stem": "已知函数 $f(x)=x^3(a\\cdot 2^x-2^{-x})$ 是偶函数，则 $a=$______.",
+      "options": null,
+      "answer": "$1$",
+      "analysis": "由 $f(-x)=f(x)$ 得 $-x^3(a\\cdot 2^{-x}-2^x)=x^3(a\\cdot 2^x-2^{-x})$，整理得 $(a-1)(2^x+2^{-x})x^3=0$ 恒成立，故 $a=1$。",
+      "tags": [
+        "函数"
+      ],
+      "source": "2021年新高考I卷数学 第13题"
+    },
+    {
+      "id": "2021-I-MATH-14",
+      "no": 14,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "填空",
+      "score": 5,
+      "stem": "已知 $O$ 为坐标原点，抛物线 $C$：$y^2=2px(p>0)$ 的焦点为 $F$，$P$ 为 $C$ 上一点，$PF$ 与 $x$ 轴垂直，$Q$ 为 $x$ 轴上一点，且 $PQ\\perp OP$，$FQ=6$，则 $C$ 的准线方程为______.",
+      "options": null,
+      "answer": "$x=-\\dfrac{3}{2}$",
+      "analysis": "设 $P\\left(\\dfrac{p}{2},p\\right)$，$Q(q,0)$。由 $PQ\\perp OP$ 得 $\\overrightarrow{OP}\\cdot\\overrightarrow{PQ}=0$，即 $\\dfrac{p}{2}\\left(q-\\dfrac{p}{2}\\right)-p^2=0$，得 $q=\\dfrac{5p}{2}$。$FQ=|q-\\dfrac{p}{2}|=2p=6$，得 $p=3$，故准线方程为 $x=-\\dfrac{3}{2}$。",
+      "tags": [
+        "椭圆",
+        "函数",
+        "解析几何"
+      ],
+      "source": "2021年新高考I卷数学 第14题"
+    },
+    {
+      "id": "2021-I-MATH-15",
+      "no": 15,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "填空",
+      "score": 5,
+      "stem": "函数 $f(x)=|2x-1|-2\\ln x$ 的最小值为______.",
+      "options": null,
+      "answer": "$1$",
+      "analysis": "当 $x>\\dfrac{1}{2}$ 时 $f(x)=2x-1-2\\ln x$，$f'(x)=2-\\dfrac{2}{x}$，在 $x=1$ 处取最小值 $f(1)=1$；当 $0<x<\\dfrac{1}{2}$ 时 $f'(x)<0$，$f(x)$ 递减，$f(x)>f\\left(\\dfrac{1}{2}\\right)=2\\ln2>1$。故最小值为 $1$。",
+      "tags": [
+        "函数"
+      ],
+      "source": "2021年新高考I卷数学 第15题"
+    },
+    {
+      "id": "2021-I-MATH-16",
+      "no": 16,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "填空",
+      "score": 5,
+      "stem": "某校学生在研究民间剪纸艺术时，发现剪纸时经常会沿纸的某条对称轴把纸对折，规格为 $20\\text{dm}\\times12\\text{dm}$ 的长方形纸，对折 1 次共可以得到 $10\\text{dm}\\times12\\text{dm}$，$20\\text{dm}\\times6\\text{dm}$ 两种规格的图形，它们的面积之和 $S_1=240\\text{dm}^2$，对折 2 次共可以得到 $5\\text{dm}\\times12\\text{dm}$，$10\\text{dm}\\times6\\text{dm}$，$20\\text{dm}\\times3\\text{dm}$ 三种规格的图形，它们的面积之和 $S_2=180\\text{dm}^2$，以此类推，则对折 4 次共可以得到不同规格图形的种数为______；如果对折 $n$ 次，那么 $\\sum_{k=1}^{n}S_k=$______$\\text{dm}^2$.",
+      "options": null,
+      "answer": "（1）$5$；（2）$720-\\dfrac{15(n+3)}{2^{n-4}}$",
+      "analysis": "（1）对折 4 次可得 $\\frac{5}{4}\\text{dm}\\times12\\text{dm}$、$\\frac{5}{2}\\text{dm}\\times6\\text{dm}$、$5\\text{dm}\\times3\\text{dm}$、$10\\text{dm}\\times\\frac{3}{2}\\text{dm}$、$20\\text{dm}\\times\\frac{3}{4}\\text{dm}$，共 5 种。（2）对折 $n$ 次有 $n+1$ 种规格，每种面积为 $\\dfrac{240}{2^n}$，故 $S_n=\\dfrac{240(n+1)}{2^n}$，用错位相减法求和得 $\\sum_{k=1}^{n}S_k=720-\\dfrac{15(n+3)}{2^{n-4}}$。",
+      "tags": [
+        "综合"
+      ],
+      "source": "2021年新高考I卷数学 第16题"
+    },
+    {
+      "id": "2021-I-MATH-17",
+      "no": 17,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "解答",
+      "score": 10,
+      "stem": "已知数列 $\\{a_n\\}$ 满足 $a_1=1$，$a_{n+1}=\\begin{cases}a_n+1, & n\\text{为奇数},\\\\ a_n+2, & n\\text{为偶数}.\\end{cases}$（1）记 $b_n=a_{2n}$，写出 $b_1$，$b_2$，并求数列 $\\{b_n\\}$ 的通项公式；（2）求 $\\{a_n\\}$ 的前 20 项和.",
+      "options": null,
+      "answer": "（1）$b_1=2$，$b_2=5$，$b_n=3n-1$；（2）$300$",
+      "analysis": "（1）$a_2=a_1+1=2$，$a_4=a_3+1=5$，即 $b_1=2$，$b_2=5$；由递推得 $b_{n+1}-b_n=3$，故 $\\{b_n\\}$ 是首项为 2、公差为 3 的等差数列，$b_n=3n-1$。（2）奇数项 $a_{2k-1}=3k-2$（$k=1,\\cdots,10$），和为 145；偶数项 $a_{2k}=3k-1$，和为 155；前 20 项和为 $145+155=300$。",
+      "tags": [
+        "数列"
+      ],
+      "source": "2021年新高考I卷数学 第17题"
+    },
+    {
+      "id": "2021-I-MATH-18",
+      "no": 18,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "解答",
+      "score": 12,
+      "stem": "某学校组织“一带一路”知识竞赛，有 A，B 两类问题，每位参加比赛的同学先在两类问题中选择一类并从中随机抽取一个问题回答，若回答错误则该同学比赛结束；若回答正确则从另一类问题中再随机抽取一个问题回答，无论回答正确与否，该同学比赛结束。A 类问题中的每个问题回答正确得 20 分，否则得 0 分；B 类问题中的每个问题回答正确得 80 分，否则得 0 分。已知小明能正确回答 A 类问题的概率为 0.8，能正确回答 B 类问题的概率为 0.6，且能正确回答问题的概率与回答次序无关。（1）若小明先回答 A 类问题，记 $X$ 为小明的累计得分，求 $X$ 的分布列；（2）为使累计得分的期望最大，小明应选择先回答哪类问题？并说明理由.",
+      "options": null,
+      "answer": "（1）$X$ 的分布列：$P(X=0)=0.2$，$P(X=20)=0.32$，$P(X=100)=0.48$；（2）先回答 B 类问题",
+      "analysis": "（1）$X$ 的可能取值为 0，20，100：$P(X=0)=0.2$，$P(X=20)=0.8\\times0.4=0.32$，$P(X=100)=0.8\\times0.6=0.48$。（2）先答 A 类时 $E(X)=20\\times0.32+100\\times0.48=54.4$；先答 B 类时记 $Y$，$P(Y=0)=0.4$，$P(Y=80)=0.6\\times0.2=0.12$，$P(Y=100)=0.6\\times0.8=0.48$，$E(Y)=80\\times0.12+100\\times0.48=57.6>54.4$，故应先回答 B 类问题。",
+      "tags": [
+        "概率统计"
+      ],
+      "source": "2021年新高考I卷数学 第18题"
+    },
+    {
+      "id": "2021-I-MATH-19",
+      "no": 19,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "解答",
+      "score": 12,
+      "stem": "记 $\\triangle ABC$ 的内角 $A$，$B$，$C$ 的对边分别为 $a$，$b$，$c$。已知 $b^2=ac$，点 $D$ 在边 $AC$ 上，$BD\\sin\\angle ABC=a\\sin C$。（1）证明：$BD=b$；（2）若 $AD=2DC$，求 $\\cos\\angle ABC$.",
+      "options": null,
+      "answer": "（1）证明见解析；（2）$\\cos\\angle ABC=\\dfrac{7}{12}$",
+      "analysis": "（1）由正弦定理 $\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}=\\dfrac{c}{\\sin C}$ 及 $b^2=ac$，得 $a\\sin C=\\dfrac{ac\\sin B}{b}=b\\sin B$，故 $BD\\sin B=b\\sin B$，$\\sin B\\ne0$，所以 $BD=b$。（2）设 $AD=2m$，$DC=m$，则 $b=3m$，$BD=3m$。由 $\\cos\\angle ADB+\\cos\\angle CDB=0$ 及余弦定理得 $\\dfrac{11}{3}b^2=c^2+2a^2$，结合 $b^2=ac$ 得 $3c^2-11ac+6a^2=0$，即 $(3c-2a)(c-3a)=0$，取 $c=\\dfrac{2a}{3}$（$c=3a$ 时 $\\cos B>1$ 舍去），由余弦定理 $\\cos B=\\dfrac{a^2+c^2-b^2}{2ac}=\\dfrac{7}{12}$。",
+      "tags": [
+        "三角函数",
+        "概率统计"
+      ],
+      "source": "2021年新高考I卷数学 第19题"
+    },
+    {
+      "id": "2021-I-MATH-20",
+      "no": 20,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "解答",
+      "score": 12,
+      "stem": "如图，在三棱锥 $A-BCD$ 中，平面 $ABD\\perp$ 平面 $BCD$，$AB=AD$，$O$ 为 $BD$ 的中点。（1）证明：$OA\\perp CD$；（2）若 $\\triangle OCD$ 是边长为 1 的等边三角形，点 $E$ 在棱 $AD$ 上，$DE=2EA$，且二面角 $E-BC-D$ 的大小为 $45^\\circ$，求三棱锥 $A-BCD$ 的体积.",
+      "options": null,
+      "answer": "（1）证明见解析；（2）$\\dfrac{\\sqrt{3}}{6}$",
+      "analysis": "（1）$AB=AD$，$O$ 为 $BD$ 中点，故 $AO\\perp BD$；又平面 $ABD\\perp$ 平面 $BCD$，故 $AO\\perp$ 平面 $BCD$，所以 $OA\\perp CD$。（2）$\\triangle OCD$ 为边长 1 的等边三角形，故 $BD=2$，$S_{\\triangle BCD}=\\dfrac{\\sqrt{3}}{2}$。设 $AO=h$，则 $E$ 在平面 $BCD$ 上的投影到 $BC$ 的距离为 $\\dfrac{2}{3}$，$E$ 的高度为 $\\dfrac{2h}{3}$，由二面角为 $45^\\circ$ 得 $\\tan45^\\circ=\\dfrac{2h/3}{2/3}=h=1$，故 $V=\\dfrac{1}{3}\\cdot\\dfrac{\\sqrt{3}}{2}\\cdot1=\\dfrac{\\sqrt{3}}{6}$。",
+      "tags": [
+        "三角函数",
+        "立体几何"
+      ],
+      "source": "2021年新高考I卷数学 第20题"
+    },
+    {
+      "id": "2021-I-MATH-21",
+      "no": 21,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "解答",
+      "score": 12,
+      "stem": "在平面直角坐标系 $xOy$ 中，已知点 $F_1(-\\sqrt{17},0)$、$F_2(\\sqrt{17},0)$，$|MF_1|-|MF_2|=2$，点 $M$ 的轨迹为 $C$。（1）求 $C$ 的方程；（2）设点 $T$ 在直线 $x=\\dfrac{1}{2}$ 上，过 $T$ 的两条直线分别交 $C$ 于 $A$、$B$ 两点和 $P$、$Q$ 两点，且 $TA\\cdot TB=TP\\cdot TQ$，求直线 $AB$ 的斜率与直线 $PQ$ 的斜率之和.",
+      "options": null,
+      "answer": "（1）$C$：$x^2-\\dfrac{y^2}{16}=1(x\\ge1)$；（2）$0$",
+      "analysis": "（1）由双曲线定义，$C$ 是以 $F_1$、$F_2$ 为焦点、实轴长为 2 的双曲线右支：$a=1$，$c=\\sqrt{17}$，$b^2=16$，故 $C$：$x^2-\\dfrac{y^2}{16}=1(x\\ge1)$。（2）设 $T\\left(\\dfrac{1}{2},t\\right)$，直线 $AB$：$y=k_1\\left(x-\\dfrac{1}{2}\\right)+t$，联立 $C$ 得 $(16-k_1^2)x^2-2k_1mx-(m^2+16)=0$（$m=t-\\dfrac{k_1}{2}$），由弦长公式 $TA\\cdot TB=\\dfrac{(1+k_1^2)(t^2+12)}{|16-k_1^2|}$（有向线段积为 $\\dfrac{(1+k_1^2)(-t^2-12)}{16-k_1^2}$）。由 $TA\\cdot TB=TP\\cdot TQ$ 得 $\\dfrac{1+k_1^2}{16-k_1^2}=\\dfrac{1+k_2^2}{16-k_2^2}$，函数 $h(k)=\\dfrac{1+k^2}{16-k^2}$ 关于 $k^2$ 严格单调，故 $k_1^2=k_2^2$，两直线不同故 $k_2=-k_1$，斜率之和为 $0$。",
+      "tags": [
+        "立体几何",
+        "解析几何"
+      ],
+      "source": "2021年新高考I卷数学 第21题"
+    },
+    {
+      "id": "2021-I-MATH-22",
+      "no": 22,
+      "paperId": "2021-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2021,
+      "type": "解答",
+      "score": 12,
+      "stem": "已知函数 $f(x)=x(1-\\ln x)$。（1）讨论 $f(x)$ 的单调性；（2）设 $a$，$b$ 为两个不相等的正数，且 $b\\ln a-a\\ln b=a-b$，证明：$\\dfrac{1}{a}+\\dfrac{1}{b}<\\dfrac{2}{e}$.",
+      "options": null,
+      "answer": "（1）$f(x)$ 在 $(0,1)$ 上单调递增，在 $(1,+\\infty)$ 上单调递减；（2）证明见解析",
+      "analysis": "（1）$f'(x)=-\\ln x$，当 $0<x<1$ 时 $f'(x)>0$，当 $x>1$ 时 $f'(x)<0$，故 $f(x)$ 在 $(0,1)$ 上递增，在 $(1,+\\infty)$ 上递减。（2）由 $b\\ln a-a\\ln b=a-b$ 得 $\\dfrac{\\ln a+1}{a}=\\dfrac{\\ln b+1}{b}$。设 $x_1=\\dfrac{1}{a}$，$x_2=\\dfrac{1}{b}$（$x_1\\ne x_2$），原不等式等价于 $x_1+x_2<\\dfrac{2}{e}$。令 $g(x)=\\dfrac{\\ln x+1}{x}$，$g'(x)=-\\dfrac{\\ln x}{x^2}$，$g(x)$ 在 $(0,1)$ 递增、$(1,+\\infty)$ 递减，极值点偏移：设 $x_1<x_2$，构造 $h(x)=g(x)-g\\left(\\dfrac{2}{e}-x\\right)$ 可证 $x_1+x_2<\\dfrac{2}{e}$。",
+      "tags": [
+        "函数",
+        "解析几何"
+      ],
+      "source": "2021年新高考I卷数学 第22题"
+    }
+  ]
+}
