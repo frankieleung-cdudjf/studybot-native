@@ -1,0 +1,254 @@
+package com.tifen.review.data
+
+import android.content.Context
+import android.content.Intent
+import android.net.Uri
+import androidx.core.content.FileProvider
+import androidx.datastore.core.DataStore
+import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.core.stringSetPreferencesKey
+import androidx.datastore.preferences.preferencesDataStore
+import java.io.File
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.withContext
+import kotlinx.serialization.decodeFromString
+import kotlinx.serialization.json.Json
+
+val Context.dataStore: DataStore<Preferences> by preferencesDataStore(name = "studybot")
+
+private val json = Json { ignoreUnknownKeys = true; isLenient = true; coerceInputValues = true }
+
+/** assets 只读加载：任何解析失败都返回空集合并把错误记在 loadErrors，绝不崩溃。 */
+object Repo {
+    var loadErrors: List<String> = emptyList()
+        private set
+
+    var catalog: ReviewCatalog = ReviewCatalog()
+        private set
+    var papers: List<PaperIndex> = emptyList()
+        private set
+    var formulas: List<Formula> = emptyList()
+        private set
+    var demos: List<DemoModel> = emptyList()
+        private set
+    var structuredIndex: StructuredIndex = StructuredIndex()
+        private set
+    var structuredPapers: Map<String, StructuredPaper> = emptyMap()
+        private set
+    var vectorBank: List<BankQuestion> = emptyList()
+        private set
+
+    @Volatile
+    var loaded: Boolean = false
+        private set
+
+    suspend fun load(context: Context) {
+        if (loaded) return
+        withContext(Dispatchers.IO) {
+            val errors = mutableListOf<String>()
+            fun <T> readAsset(path: String, parse: (String) -> T, fallback: T): T {
+                return try {
+                    val text = context.assets.open(path).bufferedReader().use { it.readText() }
+                    parse(text)
+                } catch (e: Exception) {
+                    errors += "$path: ${e.message ?: e.javaClass.simpleName}"
+                    fallback
+                }
+            }
+            catalog = readAsset("review-catalog.json", { json.decodeFromString<ReviewCatalog>(it) }, ReviewCatalog())
+            papers = readAsset("papers-index.json", { json.decodeFromString<List<PaperIndex>>(it) }, emptyList())
+            formulas = readAsset("formulas.json", { json.decodeFromString<FormulaBook>(it).formulas }, emptyList())
+            val demoFiles = listOf("demo-math.json", "demo-physics.json", "demo-chem.json", "demo-bio.json", "demo-geo.json")
+            demos = demoFiles.flatMap { f ->
+                readAsset("demo-packs/$f", { json.decodeFromString<List<DemoModel>>(it) }, emptyList())
+            }
+            structuredIndex = readAsset(
+                "papers-structured/index.json",
+                { json.decodeFromString<StructuredIndex>(it) },
+                StructuredIndex()
+            )
+            val map = mutableMapOf<String, StructuredPaper>()
+            for (entry in structuredIndex.papers) {
+                val p = readAsset(
+                    "papers-structured/${entry.file}",
+                    { json.decodeFromString<StructuredPaper>(it) },
+                    null
+                )
+                if (p != null) map[entry.id] = p
+            }
+            structuredPapers = map
+            vectorBank = readAsset(
+                "questions/vector-bank.json",
+                { json.decodeFromString<List<BankQuestion>>(it) },
+                emptyList()
+            )
+            loadErrors = errors
+            loaded = true
+        }
+    }
+
+    // ---------- 真题搜索：本地模糊搜，年份/省份/科目/关键词，多命中倒序 ----------
+    fun searchPapers(query: String): List<PaperIndex> {
+        val q = query.trim()
+        if (q.isEmpty()) return papers.filter { it.kind == "paper" }.sortedByDescending { it.year }
+        val hits = papers.filter { p ->
+            p.kind == "paper" && (
+                p.province.contains(q) || p.subject.contains(q) ||
+                    p.filename.contains(q) || p.year.toString() == q ||
+                    p.id.contains(q, ignoreCase = true)
+                )
+        }
+        return hits.sortedWith(compareByDescending<PaperIndex> { it.year }.thenBy { it.subject })
+    }
+
+    fun answerFor(paper: PaperIndex): PaperIndex? =
+        papers.firstOrNull { it.kind == "answer" && it.filename.startsWith(paper.filename.substringBefore("试卷")) && it.subject == paper.subject && it.year == paper.year }
+
+    // ---------- 考点匹配：分词 + 子串 + 同义词，对 119 道向量题 + 215 道结构化真题 ----------
+    val synonyms: Map<String, List<String>> = mapOf(
+        "异面直线" to listOf("异面", "直线", "夹角"),
+        "椭圆" to listOf("椭圆", "圆锥曲线", "焦点"),
+        "弦长" to listOf("弦长", "弦", "直线与圆"),
+        "电流" to listOf("电流", "恒定电流", "欧姆定律"),
+        "电阻" to listOf("电阻", "电阻定律", "串并联"),
+        "函数" to listOf("函数", "单调性", "值域"),
+        "导数" to listOf("导数", "切线", "极值"),
+        "向量" to listOf("向量", "空间向量", "数量积"),
+        "基因" to listOf("基因", "遗传", "DNA"),
+        "大气环流" to listOf("大气", "环流", "气压带", "风带"),
+        "原电池" to listOf("原电池", "电化学", "电极"),
+        "平抛" to listOf("平抛", "抛体", "运动"),
+        "碰撞" to listOf("碰撞", "动量", "弹性碰撞")
+    )
+
+    private fun tokens(query: String): List<String> {
+        val expanded = mutableListOf<String>()
+        val raw = query.trim().split(Regex("[\\s,，。；;、]+")).filter { it.isNotEmpty() }
+        for (t in raw) {
+            expanded += t
+            synonyms[t]?.let { expanded += it }
+            // 2 字切分兜底：让“异面直线夹角”能拆出“异面”“直线”“夹角”
+            if (t.length >= 4) {
+                var i = 0
+                while (i + 2 <= t.length) { expanded += t.substring(i, i + 2); i += 2 }
+            }
+        }
+        return expanded.distinct()
+    }
+
+    /** 强相关 = 任一 token 命中题干/标签/来源；无强相关时返回按 token 命中数排序的前 10 道兜底推荐。 */
+    fun matchQuestions(query: String): List<DoableQuestion> {
+        val toks = tokens(query)
+        if (toks.isEmpty()) return emptyList()
+        val pool: List<DoableQuestion> =
+            vectorBank.mapIndexed { i, q -> q.toDoable(i) } +
+                structuredPapers.values.flatMap { it.questions.map { q -> q.toDoable() } }
+        fun score(q: DoableQuestion): Int {
+            val hay = q.stem + " " + q.source + " " + q.type
+            var s = 0
+            for (t in toks) {
+                if (hay.contains(t)) s += if (t.length >= 3) 3 else 2
+            }
+            return s
+        }
+        val scored = pool.map { it to score(it) }
+        val strong = scored.filter { it.second >= 3 }.sortedByDescending { it.second }.map { it.first }
+        if (strong.isNotEmpty()) return strong
+        return scored.sortedByDescending { it.second }.filter { it.second > 0 }.take(10).map { it.first }
+    }
+
+    fun allDoable(): List<DoableQuestion> =
+        vectorBank.mapIndexed { i, q -> q.toDoable(i) } +
+            structuredPapers.values.flatMap { it.questions.map { q -> q.toDoable() } }
+}
+
+// ---------- DataStore：只存 id，不存题面 ----------
+object Store {
+    private val FAV = stringSetPreferencesKey("fav_questions")
+    private val WRONG = stringSetPreferencesKey("wrong_questions")
+    private val FAV_PAPERS = stringSetPreferencesKey("fav_papers")
+    private val SYNTHETIC = stringPreferencesKey("synthetic_sets_json") // [{name, ids:[...], createdAt}]
+    private val ENGINE = stringPreferencesKey("search_engine") // bing | baidu
+    private val HISTORY = stringSetPreferencesKey("browser_history")
+    private val BOOKMARKS = stringSetPreferencesKey("browser_bookmarks")
+    private val API_KEY = stringPreferencesKey("photo_solve_api_key")
+
+    fun favFlow(ctx: Context): Flow<Set<String>> = ctx.dataStore.data.map { it[FAV] ?: emptySet() }
+    fun wrongFlow(ctx: Context): Flow<Set<String>> = ctx.dataStore.data.map { it[WRONG] ?: emptySet() }
+    fun favPapersFlow(ctx: Context): Flow<Set<String>> = ctx.dataStore.data.map { it[FAV_PAPERS] ?: emptySet() }
+    fun syntheticFlow(ctx: Context): Flow<String> = ctx.dataStore.data.map { it[SYNTHETIC] ?: "[]" }
+    fun engineFlow(ctx: Context): Flow<String> = ctx.dataStore.data.map { it[ENGINE] ?: "bing" }
+    fun historyFlow(ctx: Context): Flow<Set<String>> = ctx.dataStore.data.map { it[HISTORY] ?: emptySet() }
+    fun bookmarksFlow(ctx: Context): Flow<Set<String>> = ctx.dataStore.data.map { it[BOOKMARKS] ?: emptySet() }
+    fun apiKeyFlow(ctx: Context): Flow<String> = ctx.dataStore.data.map { it[API_KEY] ?: "" }
+
+    suspend fun toggle(ctx: Context, key: Preferences.Key<Set<String>>, id: String) {
+        ctx.dataStore.edit { prefs ->
+            val cur = prefs[key] ?: emptySet()
+            prefs[key] = if (cur.contains(id)) cur - id else cur + id
+        }
+    }
+
+    suspend fun toggleFav(ctx: Context, id: String) = toggle(ctx, FAV, id)
+    suspend fun toggleWrong(ctx: Context, id: String) = toggle(ctx, WRONG, id)
+    suspend fun toggleFavPaper(ctx: Context, id: String) = toggle(ctx, FAV_PAPERS, id)
+    suspend fun toggleBookmark(ctx: Context, url: String) = toggle(ctx, BOOKMARKS, url)
+
+    suspend fun addWrong(ctx: Context, id: String) {
+        ctx.dataStore.edit { prefs ->
+            prefs[WRONG] = (prefs[WRONG] ?: emptySet()) + id
+        }
+    }
+
+    suspend fun addHistory(ctx: Context, url: String) {
+        ctx.dataStore.edit { prefs ->
+            val cur = (prefs[HISTORY] ?: emptySet()) + url
+            prefs[HISTORY] = cur.takeLast(100).toSet()
+        }
+    }
+
+    suspend fun setEngine(ctx: Context, engine: String) {
+        ctx.dataStore.edit { it[ENGINE] = engine }
+    }
+
+    suspend fun setApiKey(ctx: Context, key: String) {
+        ctx.dataStore.edit { it[API_KEY] = key }
+    }
+
+    suspend fun saveSynthetic(ctx: Context, jsonText: String) {
+        ctx.dataStore.edit { it[SYNTHETIC] = jsonText }
+    }
+
+    suspend fun readSynthetic(ctx: Context): String = ctx.dataStore.data.first()[SYNTHETIC] ?: "[]"
+}
+
+// ---------- 下载文件目录：应用私有目录 ----------
+object DownloadDirs {
+    fun papersDir(ctx: Context): File = File(ctx.getExternalFilesDir(null), "papers").apply { mkdirs() }
+    fun bankDir(ctx: Context): File = File(ctx.getExternalFilesDir(null), "banks").apply { mkdirs() }
+    fun browserDir(ctx: Context): File = File(ctx.getExternalFilesDir(null), "browser").apply { mkdirs() }
+    fun syntheticDir(ctx: Context): File = File(ctx.getExternalFilesDir(null), "synthetic").apply { mkdirs() }
+
+    fun downloadedPaper(ctx: Context, paper: PaperIndex): File? {
+        val f = File(papersDir(ctx), paper.filename)
+        return if (f.exists() && f.length() > 0) f else null
+    }
+
+    /** 用 FileProvider 分享/打开 PDF（系统查看器兜底）。 */
+    fun viewPdfIntent(ctx: Context, file: File): Intent? {
+        return try {
+            val uri: Uri = FileProvider.getUriForFile(ctx, "com.tifen.review.fileprovider", file)
+            Intent(Intent.ACTION_VIEW).apply {
+                setDataAndType(uri, "application/pdf")
+                addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+            }
+        } catch (e: Exception) {
+            null
+        }
+    }
+}

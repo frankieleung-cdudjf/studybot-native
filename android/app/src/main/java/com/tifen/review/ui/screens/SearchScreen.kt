@@ -1,0 +1,425 @@
+package com.tifen.review.ui.screens
+
+import android.net.Uri
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.Button
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.Checkbox
+import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateMapOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.dp
+import com.tifen.review.data.DoableQuestion
+import com.tifen.review.data.DownloadDirs
+import com.tifen.review.data.PaperIndex
+import com.tifen.review.data.PdfExport
+import com.tifen.review.data.Repo
+import com.tifen.review.data.Store
+import com.tifen.review.data.toDoable
+import com.tifen.review.ui.EmptyHint
+import com.tifen.review.ui.QuestionCard
+import com.tifen.review.ui.SectionTitle
+import java.io.File
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.decodeFromString
+import kotlinx.serialization.encodeToString
+import kotlinx.serialization.json.Json
+
+@Serializable
+data class SyntheticSet(val name: String, val file: String, val count: Int, val createdAt: Long)
+
+private val synthJson = Json { ignoreUnknownKeys = true }
+
+@Composable
+fun SearchScreen(onNavigate: (String) -> Unit) {
+    var tab by remember { mutableStateOf(0) } // 0 真题搜索 1 真题演练 2 考点匹配
+    Column(Modifier.fillMaxSize()) {
+        Text("搜索", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(16.dp, 12.dp, 16.dp, 4.dp))
+        Row(Modifier.padding(horizontal = 12.dp)) {
+            listOf("真题搜索", "真题演练", "考点匹配").forEachIndexed { i, label ->
+                Button(
+                    onClick = { tab = i },
+                    modifier = Modifier.padding(end = 6.dp).height(44.dp)
+                ) { Text(label) }
+            }
+        }
+        when (tab) {
+            0 -> PaperSearchTab(onNavigate)
+            1 -> ExamListTab(onNavigate)
+            2 -> MatchingTab()
+        }
+    }
+}
+
+// ---------------- 真题搜索 ----------------
+@Composable
+private fun PaperSearchTab(onNavigate: (String) -> Unit) {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    var query by remember { mutableStateOf("") }
+    val favPapers by Store.favPapersFlow(context).collectAsState(initial = emptySet())
+    var dlState by remember { mutableStateOf<Map<String, String>>(emptyMap()) }
+    val results = remember(query) { Repo.searchPapers(query) }
+
+    Column(Modifier.fillMaxSize()) {
+        OutlinedTextField(
+            value = query,
+            onValueChange = { query = it },
+            label = { Text("搜真题：年份 / 省份 / 科目 / 关键词，如 2025 新高考II卷 数学") },
+            singleLine = true,
+            modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp)
+        )
+        Text(
+            "真题索引 ${Repo.papers.count { it.kind == "paper" }} 套（试卷+答案共 ${Repo.papers.size} 条），命中 ${results.size} 套，按年份倒序",
+            style = MaterialTheme.typography.bodySmall,
+            modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
+        )
+        LazyColumn(Modifier.weight(1f)) {
+            if (results.isEmpty()) item { EmptyHint("没有匹配的试卷，换个关键词试试。") }
+            items(results, key = { it.id }) { paper ->
+                val file = DownloadDirs.downloadedPaper(context, paper)
+                val state = dlState[paper.id]
+                Card(
+                    Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 5.dp),
+                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
+                ) {
+                    Column(Modifier.padding(12.dp)) {
+                        Text("${paper.year}年 ${paper.province} ${paper.subject}试卷", style = MaterialTheme.typography.titleMedium)
+                        Text(
+                            "${paper.filename} · ${(paper.size / 1024)} KB · 考试时长 ${paper.duration} 分钟",
+                            style = MaterialTheme.typography.bodySmall
+                        )
+                        if (state?.startsWith("downloading") == true) {
+                            LinearProgressIndicator(modifier = Modifier.fillMaxWidth().padding(vertical = 6.dp))
+                        }
+                        Text(
+                            when {
+                                file != null -> "已下载"
+                                state != null -> state
+                                else -> "未下载"
+                            },
+                            style = MaterialTheme.typography.bodySmall
+                        )
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Button(
+                                onClick = {
+                                    val target = File(DownloadDirs.papersDir(context), paper.filename)
+                                    scope.launch {
+                                        dlState = dlState + (paper.id to "downloading: 0%")
+                                        val ok = downloadFile(paper.url, target) { pct ->
+                                            dlState = dlState + (paper.id to "downloading: $pct%")
+                                        }
+                                        dlState = dlState + (paper.id to if (ok) "下载完成" else "下载失败：请检查网络后重试")
+                                    }
+                                },
+                                enabled = file == null,
+                                modifier = Modifier.height(44.dp).padding(end = 6.dp)
+                            ) { Text(if (file != null) "已下载" else "下载") }
+                            if (file != null) {
+                                Button(
+                                    onClick = { onNavigate("pdf?path=${Uri.encode(file.absolutePath)}") },
+                                    modifier = Modifier.height(44.dp).padding(end = 6.dp)
+                                ) { Text("预览") }
+                                TextButton(
+                                    onClick = {
+                                        val f = File(DownloadDirs.papersDir(context), paper.filename)
+                                        if (f.delete()) dlState = dlState + (paper.id to "已删除")
+                                    },
+                                    modifier = Modifier.height(44.dp)
+                                ) { Text("删除") }
+                            }
+                            TextButton(
+                                onClick = { scope.launch { Store.toggleFavPaper(context, paper.id) } },
+                                modifier = Modifier.height(44.dp)
+                            ) { Text(if (favPapers.contains(paper.id)) "已收藏试卷 ★" else "收藏试卷") }
+                        }
+                        val answer = Repo.answerFor(paper)
+                        if (answer != null) {
+                            val ansFile = DownloadDirs.downloadedPaper(context, answer)
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                Text("答案：${answer.filename}", style = MaterialTheme.typography.bodySmall, modifier = Modifier.weight(1f))
+                                Button(
+                                    onClick = {
+                                        val target = File(DownloadDirs.papersDir(context), answer.filename)
+                                        scope.launch {
+                                            val ok = downloadFile(answer.url, target) { }
+                                            dlState = dlState + (answer.id to if (ok) "答案下载完成" else "答案下载失败")
+                                        }
+                                    },
+                                    enabled = ansFile == null,
+                                    modifier = Modifier.height(40.dp)
+                                ) { Text(if (ansFile != null) "答案已下载" else "下载答案") }
+                            }
+                        }
+                    }
+                }
+            }
+            item { Spacer(Modifier.height(24.dp)) }
+        }
+    }
+}
+
+// ---------------- 真题演练 ----------------
+@Composable
+private fun ExamListTab(onNavigate: (String) -> Unit) {
+    val papers = remember { Repo.structuredIndex.papers.sortedByDescending { it.year } }
+    LazyColumn(Modifier.fillMaxSize()) {
+        item {
+            SectionTitle("已结构化真题（${Repo.structuredIndex.totalQuestions} 题 / ${papers.size} 套，可演练）")
+            Text(
+                "其余 234 套仅有 PDF，未结构化成题级数据，暂不能进演练与考点匹配（与 v8.2 口径一致）。",
+                style = MaterialTheme.typography.bodySmall,
+                modifier = Modifier.padding(horizontal = 16.dp)
+            )
+        }
+        if (papers.isEmpty()) item { EmptyHint("结构化真题未加载，请检查 assets/papers-structured/。") }
+        items(papers) { p ->
+            Card(
+                Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 5.dp),
+                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
+            ) {
+                Column(Modifier.padding(12.dp)) {
+                    Text("${p.year}年 ${p.province} ${p.subject}", style = MaterialTheme.typography.titleMedium)
+                    Text("${p.count} 题 · ${p.duration} 分钟 · 满分 ${p.totalScore} · 客观 ${p.objective} / 主观 ${p.subjective}", style = MaterialTheme.typography.bodySmall)
+                    if (p.answerNote.isNotBlank()) Text(p.answerNote, style = MaterialTheme.typography.bodySmall)
+                    Spacer(Modifier.height(6.dp))
+                    Button(onClick = { onNavigate("exam/${p.id}") }, modifier = Modifier.height(44.dp)) { Text("开始演练") }
+                }
+            }
+        }
+        item { Spacer(Modifier.height(24.dp)) }
+    }
+}
+
+@Composable
+fun ExamScreen(paperId: String) {
+    val paper = remember(paperId) { Repo.structuredPapers[paperId] }
+    if (paper == null) {
+        EmptyHint("未找到该套试卷（$paperId），请返回重选。")
+        return
+    }
+    val totalSeconds = paper.paper.duration * 60
+    var remaining by remember(paperId) { mutableStateOf(totalSeconds) }
+    var started by remember(paperId) { mutableStateOf(false) }
+    var submitted by remember(paperId) { mutableStateOf(false) }
+    val answers = remember(paperId) { mutableStateMapOf<String, String>() }
+    val showAnswer = remember(paperId) { mutableStateMapOf<String, Boolean>() }
+
+    LaunchedEffect(started, submitted) {
+        if (!started || submitted) return@LaunchedEffect
+        while (remaining > 0 && !submitted) {
+            delay(1000)
+            remaining -= 1
+        }
+        if (remaining <= 0) submitted = true
+    }
+
+    val objective = paper.questions.filter { it.options.isNotEmpty() }
+    val correctCount = if (submitted) objective.count { q ->
+        answers[q.id]?.trim()?.uppercase()?.firstOrNull() == q.answer.trim().uppercase().firstOrNull()
+    } else 0
+
+    Column(Modifier.fillMaxSize()) {
+        Text(
+            "${paper.paper.year}年 ${paper.paper.province} ${paper.paper.subject} · 演练",
+            style = MaterialTheme.typography.titleLarge,
+            modifier = Modifier.padding(16.dp, 12.dp, 16.dp, 4.dp)
+        )
+        val mm = remaining / 60
+        val ss = remaining % 60
+        Text(
+            if (!started) "考试时长 ${paper.paper.duration} 分钟，点开始后倒计时"
+            else if (submitted) "已交卷：客观题 $correctCount / ${objective.size} 正确（主观题请对照答案自评）"
+            else "剩余时间 %02d:%02d".format(mm, ss),
+            style = MaterialTheme.typography.bodyMedium,
+            modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
+        )
+        if (!started) {
+            Button(
+                onClick = { started = true },
+                modifier = Modifier.padding(horizontal = 16.dp).height(48.dp)
+            ) { Text("开始计时演练") }
+        } else if (!submitted) {
+            Button(
+                onClick = { submitted = true },
+                modifier = Modifier.padding(horizontal = 16.dp).height(48.dp)
+            ) { Text("交卷") }
+        }
+        LazyColumn(Modifier.weight(1f)) {
+            if (!started) {
+                item { EmptyHint("点“开始计时演练”后按当年官方考试时长倒计时，粉笔式作答：选择题点选，填空/大题键入。") }
+            } else {
+                items(paper.questions, key = { it.id }) { q ->
+                    Card(
+                        Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 6.dp),
+                        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
+                    ) {
+                        Column(Modifier.padding(14.dp)) {
+                            Text("${q.no}. （${q.type} · ${q.score} 分）", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+                            Text(q.stem, style = MaterialTheme.typography.bodyLarge)
+                            if (q.options.isNotEmpty()) {
+                                q.options.forEach { opt ->
+                                    val letter = opt.trim().firstOrNull()?.toString() ?: ""
+                                    Row(
+                                        Modifier.fillMaxWidth().height(44.dp),
+                                        verticalAlignment = Alignment.CenterVertically
+                                    ) {
+                                        Checkbox(
+                                            checked = answers[q.id] == letter,
+                                            onCheckedChange = { if (!submitted) answers[q.id] = letter }
+                                        )
+                                        Text(opt, style = MaterialTheme.typography.bodyMedium)
+                                    }
+                                }
+                            } else {
+                                OutlinedTextField(
+                                    value = answers[q.id] ?: "",
+                                    onValueChange = { if (!submitted) answers[q.id] = it },
+                                    label = { Text("在此作答（主观题）") },
+                                    enabled = !submitted,
+                                    modifier = Modifier.fillMaxWidth()
+                                )
+                            }
+                            if (submitted && q.options.isNotEmpty()) {
+                                val ok = answers[q.id]?.trim()?.uppercase()?.firstOrNull() == q.answer.trim().uppercase().firstOrNull()
+                                Text(if (ok) "✓ 正确" else "✗ 错误，正确答案：${q.answer}", style = MaterialTheme.typography.bodyMedium)
+                            }
+                            TextButton(
+                                onClick = { showAnswer[q.id] = !(showAnswer[q.id] ?: false) },
+                                modifier = Modifier.height(44.dp)
+                            ) { Text(if (showAnswer[q.id] == true) "收起答案" else "查看答案") }
+                            if (showAnswer[q.id] == true) {
+                                Text("答案：${q.answer}\n${q.analysis}", style = MaterialTheme.typography.bodyMedium)
+                            }
+                        }
+                    }
+                }
+            }
+            item { Spacer(Modifier.height(24.dp)) }
+        }
+    }
+}
+
+// ---------------- 考点匹配 ----------------
+@Composable
+private fun MatchingTab() {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    var query by remember { mutableStateOf("") }
+    var results by remember { mutableStateOf<List<DoableQuestion>>(emptyList()) }
+    var searched by remember { mutableStateOf(false) }
+    val selected = remember { mutableStateMapOf<String, Boolean>() }
+    var setName by remember { mutableStateOf("") }
+    var exportMsg by remember { mutableStateOf<String?>(null) }
+    val favs by Store.favFlow(context).collectAsState(initial = emptySet())
+
+    Column(Modifier.fillMaxSize()) {
+        OutlinedTextField(
+            value = query,
+            onValueChange = { query = it },
+            label = { Text("考点关键词，如 异面直线夹角 / 椭圆动点 / 弦长") },
+            singleLine = true,
+            modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp)
+        )
+        Row(Modifier.padding(horizontal = 16.dp)) {
+            Button(
+                onClick = {
+                    results = Repo.matchQuestions(query)
+                    searched = true
+                    selected.clear()
+                },
+                modifier = Modifier.height(48.dp).padding(end = 8.dp)
+            ) { Text("匹配出题") }
+            Text(
+                "匹配池：向量库 119 道 + 结构化真题 215 道（仅结构化真题可匹配，未结构化 PDF 不进池）",
+                style = MaterialTheme.typography.bodySmall,
+                modifier = Modifier.align(Alignment.CenterVertically)
+            )
+        }
+        if (searched && results.isNotEmpty()) {
+            Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+                OutlinedTextField(
+                    value = setName,
+                    onValueChange = { setName = it },
+                    label = { Text("套题名") },
+                    singleLine = true,
+                    modifier = Modifier.weight(1f)
+                )
+                Button(
+                    onClick = {
+                        val chosen = results.filter { selected[it.id] == true }
+                        if (chosen.isEmpty()) {
+                            exportMsg = "请先勾选要合成的题目。"
+                            return@Button
+                        }
+                        val name = setName.ifBlank { "考点匹配套题" }
+                        scope.launch {
+                            val res = PdfExport.exportSyntheticSet(context, name, chosen)
+                            if (res.isSuccess) {
+                                val file = res.getOrNull()
+                                val prev: List<SyntheticSet> = try {
+                                    synthJson.decodeFromString<List<SyntheticSet>>(Store.readSynthetic(context))
+                                } catch (e: Exception) {
+                                    emptyList()
+                                }
+                                val updated = prev + SyntheticSet(name, file?.absolutePath ?: "", chosen.size, System.currentTimeMillis())
+                                Store.saveSynthetic(context, synthJson.encodeToString(updated))
+                                exportMsg = "已生成 PDF：${file?.name}，归入“我的 → 合成套题”。"
+                            } else {
+                                exportMsg = "生成失败：${res.exceptionOrNull()?.message ?: "未知错误"}"
+                            }
+                        }
+                    },
+                    modifier = Modifier.height(48.dp).padding(start = 8.dp)
+                ) { Text("合成套题 PDF") }
+            }
+            if (exportMsg != null) Text(exportMsg ?: "", style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(horizontal = 16.dp))
+        }
+        LazyColumn(Modifier.weight(1f)) {
+            if (searched && results.isEmpty()) item { EmptyHint("没有强相关题，已尝试同义词与兜底推荐仍无命中，换个关键词试试。") }
+            if (searched) item { SectionTitle("匹配结果（${results.size} 题）") }
+            items(results, key = { it.id }) { q ->
+                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                    Checkbox(
+                        checked = selected[q.id] == true,
+                        onCheckedChange = { selected[q.id] = it }
+                    )
+                    Column(Modifier.weight(1f)) {
+                        QuestionCard(
+                            q = q,
+                            isFav = favs.contains(q.id),
+                            onToggleFav = { scope.launch { Store.toggleFav(context, q.id) } },
+                            onWrong = { wrong -> scope.launch { Store.addWrong(context, wrong.id) } }
+                        )
+                    }
+                }
+            }
+            item { Spacer(Modifier.height(24.dp)) }
+        }
+    }
+}

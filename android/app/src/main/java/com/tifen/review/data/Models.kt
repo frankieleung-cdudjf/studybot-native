@@ -1,0 +1,203 @@
+package com.tifen.review.data
+
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.JsonElement
+
+// ---------- 复习目录：review-catalog.json ----------
+@Serializable
+data class CatalogPoint(val name: String, val note: String? = null)
+
+@Serializable
+data class CatalogModule(
+    val id: Int,
+    val subject: String,
+    val name: String,
+    val chapter: String = "",
+    val chapterGroup: String = "",
+    val frequency: String = "",
+    val keywords: String = "",
+    val formulas: List<String> = emptyList(),
+    val points: List<CatalogPoint> = emptyList()
+)
+
+@Serializable
+data class ReviewCatalog(
+    val subjects: Map<String, String> = emptyMap(),
+    val modules: List<CatalogModule> = emptyList()
+) {
+    /** 册：chapter 形如 "必修第一册 · 第一章"，取 " · " 之前；无分隔符时归为"综合"。 */
+    fun bookOf(m: CatalogModule): String =
+        m.chapter.substringBefore(" · ").ifBlank { "综合" }
+
+    /** 章节：取 " · " 之后；无分隔符时用 chapterGroup。 */
+    fun chapterOf(m: CatalogModule): String =
+        if (m.chapter.contains(" · ")) m.chapter.substringAfter(" · ") else m.chapterGroup.ifBlank { "未分组" }
+}
+
+// ---------- 真题索引：papers-index.json（468 条 = 243 套试卷 + 225 份答案） ----------
+@Serializable
+data class PaperStructure(val objective: Int = 0, val subjective: Int = 0)
+
+@Serializable
+data class PaperIndex(
+    val id: String,
+    val year: Int = 0,
+    val province: String = "",
+    val subject: String = "",
+    val kind: String = "", // paper | answer
+    val filename: String = "",
+    val size: Long = 0,
+    val url: String = "",
+    val duration: Int = 0,
+    val structure: PaperStructure? = null,
+    val note: String = ""
+)
+
+// ---------- 公式库：formulas.json（140 条） ----------
+@Serializable
+data class Formula(
+    val id: String,
+    val subject: String = "",
+    val topic: String = "",
+    val name: String = "",
+    val latex: String = "",
+    val cond: String = "",
+    val note: String = "",
+    val grade: String = ""
+)
+
+@Serializable
+data class FormulaBook(val version: String = "", val count: Int = 0, val formulas: List<Formula> = emptyList())
+
+// ---------- 图形演示：demo-packs/demo-*.json ----------
+@Serializable
+data class DemoParam(
+    val k: String,
+    val label: String = "",
+    val min: Double = 0.0,
+    val max: Double = 1.0,
+    val step: Double = 0.1,
+    val def: Double = 0.0
+)
+
+@Serializable
+data class DemoModel(
+    val id: String,
+    val kind: String = "", // func | phys | mol | reaction | diagram | solid | conic | chart | vector
+    val subject: String = "",
+    val grade: String = "",
+    val name: String = "",
+    val kw: String = "",
+    val desc: String = "",
+    val formula: String = "",
+    val point: String = "",
+    val q: String = "",
+    val params: List<DemoParam> = emptyList(),
+    val data: DemoData = DemoData()
+)
+
+@Serializable
+data class DemoData(
+    val expr: String? = null,
+    val family: String? = null,
+    val sim: String? = null,
+    val svg: String? = null,
+    val phases: List<String> = emptyList(),
+    val readout: String? = null,
+    val atoms: List<JsonElement> = emptyList(), // 形如 ["C", -0.6, 0, 0, 0.5]，混合类型故用 JsonElement
+    val bonds: List<List<Int>> = emptyList()
+)
+
+// ---------- 结构化真题：papers-structured/*.json（9 套 / 215 题） ----------
+@Serializable
+data class StructuredPaperMeta(
+    val id: String,
+    val year: Int = 0,
+    val province: String = "",
+    val subject: String = "",
+    val duration: Int = 0,
+    val totalScore: Int = 0
+)
+
+@Serializable
+data class StructuredQuestion(
+    val id: String,
+    val no: Int = 0,
+    val paperId: String = "",
+    val province: String = "",
+    val subject: String = "",
+    val year: Int = 0,
+    val type: String = "",
+    val score: Double = 0.0,
+    val stem: String = "",
+    val options: List<String> = emptyList(),
+    val answer: String = "",
+    val analysis: String = "",
+    val tags: List<String> = emptyList(),
+    val source: String = ""
+)
+
+@Serializable
+data class StructuredPaper(
+    val paper: StructuredPaperMeta,
+    val questions: List<StructuredQuestion> = emptyList()
+)
+
+@Serializable
+data class StructuredIndexEntry(
+    val id: String,
+    val year: Int = 0,
+    val province: String = "",
+    val subject: String = "",
+    val duration: Int = 0,
+    val totalScore: Int = 0,
+    val count: Int = 0,
+    val objective: Int = 0,
+    val subjective: Int = 0,
+    val file: String = "",
+    val answerNote: String = ""
+)
+
+@Serializable
+data class StructuredIndex(val papers: List<StructuredIndexEntry> = emptyList(), val totalQuestions: Int = 0)
+
+// ---------- 向量题库：questions/vector-bank.json（119 道） ----------
+@Serializable
+data class BankQuestion(
+    val id: String,
+    val subject: String = "",
+    val chapter: String = "",
+    val type: String = "", // 单选 | 解答 | 判断 | 实验
+    val stem: String = "",
+    val options: List<String> = emptyList(),
+    val answer: String = "",
+    val analysis: String = "",
+    val source: String = ""
+)
+
+// ---------- 通用做题模型（向量库 + 结构化真题统一） ----------
+data class DoableQuestion(
+    val id: String,
+    val no: Int,
+    val type: String,
+    val stem: String,
+    val options: List<String>,
+    val answer: String,
+    val analysis: String,
+    val score: Double,
+    val source: String
+) {
+    val isChoice: Boolean get() = options.isNotEmpty()
+    /** 客观题才可自动判分：有选项且答案为单个字母/简短标识。 */
+    val autoGradable: Boolean get() = isChoice
+}
+
+fun BankQuestion.toDoable(index: Int): DoableQuestion = DoableQuestion(
+    id = id, no = index + 1, type = type, stem = stem, options = options,
+    answer = answer, analysis = analysis, score = 0.0, source = source
+)
+
+fun StructuredQuestion.toDoable(): DoableQuestion = DoableQuestion(
+    id = id, no = no, type = type, stem = stem, options = options,
+    answer = answer, analysis = analysis, score = score, source = source
+)

@@ -1,0 +1,397 @@
+package com.tifen.review.ui.screens
+
+import android.content.Context
+import android.net.Uri
+import androidx.activity.compose.BackHandler
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.PickVisualMediaRequest
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.spring
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.ArrowBack
+import androidx.compose.material.icons.filled.CameraAlt
+import androidx.compose.material.icons.filled.Image
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.scale
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.dp
+import androidx.core.content.FileProvider
+import com.tifen.review.data.Repo
+import com.tifen.review.ui.EmptyHint
+import com.tifen.review.ui.SectionTitle
+import java.io.File
+
+private sealed interface HomeLevel {
+    data object Subjects : HomeLevel
+    data class Books(val subject: String) : HomeLevel
+    data class Chapters(val subject: String, val book: String) : HomeLevel
+    data class Modules(val subject: String, val book: String, val chapter: String) : HomeLevel
+    data class Detail(val moduleId: Int) : HomeLevel
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun HomeScreen(onNavigate: (String) -> Unit) {
+    val context = LocalContext.current
+    var level by remember { mutableStateOf<HomeLevel>(HomeLevel.Subjects) }
+    var formulaQuery by remember { mutableStateOf("") }
+    var formulaOpen by remember { mutableStateOf(false) }
+    var plusOpen by remember { mutableStateOf(false) }
+    var photoNote by remember { mutableStateOf<String?>(null) }
+
+    val photoUri = remember {
+        val file = File(context.cacheDir, "photo-solve-${System.currentTimeMillis()}.jpg")
+        FileProvider.getUriForFile(context, "com.tifen.review.fileprovider", file)
+    }
+    val takePicture = rememberLauncherForActivityResult(ActivityResultContracts.TakePicture()) { ok ->
+        if (ok) {
+            photoNote = "已拍到图片（保存在应用缓存）。拍照解题为本地占位：需在设置里填写自己的 DeepSeek / 豆包 API Key 后才能真正解题，目前不会假装已解出。"
+        }
+    }
+    val pickImage = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri: Uri? ->
+        if (uri != null) {
+            photoNote = "已从相册选择图片。拍照解题为本地占位：需在设置里填写自己的 DeepSeek / 豆包 API Key 后才能真正解题，目前不会假装已解出。"
+        }
+    }
+
+    BackHandler(enabled = level != HomeLevel.Subjects) {
+        level = when (val l = level) {
+            is HomeLevel.Detail -> HomeLevel.Modules(subjectOf(l.moduleId), bookOf(l.moduleId), chapterOf(l.moduleId))
+            is HomeLevel.Modules -> HomeLevel.Chapters(l.subject, l.book)
+            is HomeLevel.Chapters -> HomeLevel.Books(l.subject)
+            is HomeLevel.Books -> HomeLevel.Subjects
+            HomeLevel.Subjects -> HomeLevel.Subjects
+        }
+    }
+
+    Column(Modifier.fillMaxSize()) {
+        // 顶部栏：标题 + 返回（有层级时）
+        Row(
+            Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 4.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            if (level != HomeLevel.Subjects) {
+                IconButton(onClick = {
+                    level = when (val l = level) {
+                        is HomeLevel.Detail -> HomeLevel.Modules(subjectOf(l.moduleId), bookOf(l.moduleId), chapterOf(l.moduleId))
+                        is HomeLevel.Modules -> HomeLevel.Chapters(l.subject, l.book)
+                        is HomeLevel.Chapters -> HomeLevel.Books(l.subject)
+                        is HomeLevel.Books -> HomeLevel.Subjects
+                        HomeLevel.Subjects -> HomeLevel.Subjects
+                    }
+                }, modifier = Modifier.height(44.dp)) {
+                    Icon(Icons.Filled.ArrowBack, contentDescription = "返回")
+                }
+            }
+            Text(
+                when (level) {
+                    HomeLevel.Subjects -> "StudyBot · 五科复习"
+                    is HomeLevel.Books -> subjectName(level.subject)
+                    is HomeLevel.Chapters -> level.book
+                    is HomeLevel.Modules -> level.chapter
+                    is HomeLevel.Detail -> "考点详情"
+                },
+                style = MaterialTheme.typography.titleLarge,
+                modifier = Modifier.padding(start = 8.dp)
+            )
+        }
+
+        LazyColumn(Modifier.weight(1f)) {
+            when (val l = level) {
+                HomeLevel.Subjects -> {
+                    item {
+                        SectionTitle("五科复习")
+                        if (Repo.catalog.modules.isEmpty()) {
+                            EmptyHint("复习目录数据缺失，请检查 assets/review-catalog.json。")
+                        }
+                    }
+                    items(subjectOrder()) { subject ->
+                        val mods = Repo.catalog.modules.filter { it.subject == subject }
+                        val points = mods.sumOf { it.points.size }
+                        SubjectCard(
+                            name = subjectName(subject),
+                            subtitle = "${mods.size} 模块 · $points 考点",
+                            onClick = { level = HomeLevel.Books(subject) }
+                        )
+                    }
+                    item {
+                        SectionTitle("工具")
+                        Row(
+                            Modifier.fillMaxWidth().padding(horizontal = 12.dp),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            Button(
+                                onClick = { formulaOpen = !formulaOpen },
+                                modifier = Modifier.weight(1f).height(48.dp)
+                            ) { Text("公式搜索") }
+                            Button(
+                                onClick = { onNavigate("demos") },
+                                modifier = Modifier.weight(1f).height(48.dp)
+                            ) { Text("图形演示") }
+                        }
+                        Spacer(Modifier.height(8.dp))
+                        Row(
+                            Modifier.fillMaxWidth().padding(horizontal = 12.dp),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            Button(
+                                onClick = { onNavigate("browser") },
+                                modifier = Modifier.weight(1f).height(48.dp)
+                            ) { Text("浏览器") }
+                            Button(
+                                onClick = { plusOpen = !plusOpen },
+                                modifier = Modifier.weight(1f).height(48.dp)
+                            ) {
+                                Icon(Icons.Filled.Add, contentDescription = null)
+                                Text("拍照 / 相册")
+                            }
+                        }
+                        if (plusOpen) {
+                            Row(
+                                Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp),
+                                horizontalArrangement = Arrangement.spacedBy(8.dp)
+                            ) {
+                                Button(
+                                    onClick = { plusOpen = false; takePicture.launch(photoUri) },
+                                    modifier = Modifier.weight(1f).height(48.dp)
+                                ) {
+                                    Icon(Icons.Filled.CameraAlt, contentDescription = null)
+                                    Text("拍照")
+                                }
+                                Button(
+                                    onClick = {
+                                        plusOpen = false
+                                        pickImage.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
+                                    },
+                                    modifier = Modifier.weight(1f).height(48.dp)
+                                ) {
+                                    Icon(Icons.Filled.Image, contentDescription = null)
+                                    Text("相册")
+                                }
+                            }
+                        }
+                        if (formulaOpen) {
+                            Column(Modifier.padding(horizontal = 12.dp, vertical = 8.dp)) {
+                                OutlinedTextField(
+                                    value = formulaQuery,
+                                    onValueChange = { formulaQuery = it },
+                                    label = { Text("搜公式：如 等差数列 / 欧姆定律") },
+                                    leadingIcon = { Icon(Icons.Filled.Search, contentDescription = null) },
+                                    singleLine = true,
+                                    modifier = Modifier.fillMaxWidth()
+                                )
+                                val hits = remember(formulaQuery) {
+                                    val q = formulaQuery.trim()
+                                    if (q.isEmpty()) Repo.formulas.take(20)
+                                    else Repo.formulas.filter {
+                                        it.name.contains(q) || it.topic.contains(q) || it.latex.contains(q) || it.subject.contains(q)
+                                    }
+                                }
+                                Text(
+                                    "共 ${Repo.formulas.size} 条公式，命中 ${hits.size} 条",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    modifier = Modifier.padding(vertical = 6.dp)
+                                )
+                                hits.take(30).forEach { f ->
+                                    Card(
+                                        Modifier.fillMaxWidth().padding(vertical = 4.dp),
+                                        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
+                                    ) {
+                                        Column(Modifier.padding(12.dp)) {
+                                            Text(f.name, style = MaterialTheme.typography.titleSmall)
+                                            Text(f.latex, style = MaterialTheme.typography.bodyLarge)
+                                            if (f.cond.isNotBlank()) Text("条件：${f.cond}", style = MaterialTheme.typography.bodySmall)
+                                            if (f.note.isNotBlank()) Text(f.note, style = MaterialTheme.typography.bodySmall)
+                                            Text("${f.topic} · ${subjectName(f.subject)}", style = MaterialTheme.typography.bodySmall)
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                        Spacer(Modifier.height(24.dp))
+                    }
+                }
+                is HomeLevel.Books -> {
+                    val books = Repo.catalog.modules.filter { it.subject == l.subject }
+                        .groupBy { Repo.catalog.bookOf(it) }
+                    items(books.entries.toList()) { (book, mods) ->
+                        LevelRow(
+                            title = book,
+                            subtitle = "${mods.size} 模块 · ${mods.sumOf { it.points.size }} 考点",
+                            onClick = { level = HomeLevel.Chapters(l.subject, book) }
+                        )
+                    }
+                    if (books.isEmpty()) item { EmptyHint("该科目暂无数据。") }
+                }
+                is HomeLevel.Chapters -> {
+                    val chapters = Repo.catalog.modules
+                        .filter { it.subject == l.subject && Repo.catalog.bookOf(it) == l.book }
+                        .groupBy { Repo.catalog.chapterOf(it) }
+                    items(chapters.entries.toList()) { (chapter, mods) ->
+                        LevelRow(
+                            title = chapter,
+                            subtitle = "${mods.size} 模块 · ${mods.sumOf { it.points.size }} 考点",
+                            onClick = { level = HomeLevel.Modules(l.subject, l.book, chapter) }
+                        )
+                    }
+                    if (chapters.isEmpty()) item { EmptyHint("该册暂无章节数据。") }
+                }
+                is HomeLevel.Modules -> {
+                    val mods = Repo.catalog.modules.filter {
+                        it.subject == l.subject && Repo.catalog.bookOf(it) == l.book && Repo.catalog.chapterOf(it) == l.chapter
+                    }
+                    items(mods) { m ->
+                        LevelRow(
+                            title = m.name,
+                            subtitle = "${m.points.size} 个考点 · ${m.frequency.ifBlank { "未标注频度" }}",
+                            onClick = { level = HomeLevel.Detail(m.id) }
+                        )
+                    }
+                    if (mods.isEmpty()) item { EmptyHint("该章节暂无模块数据。") }
+                }
+                is HomeLevel.Detail -> {
+                    val m = Repo.catalog.modules.firstOrNull { it.id == l.moduleId }
+                    item {
+                        if (m == null) {
+                            EmptyHint("未找到该模块（id=${l.moduleId}）。")
+                        } else {
+                            Column(Modifier.padding(16.dp)) {
+                                Text(m.name, style = MaterialTheme.typography.titleLarge)
+                                Spacer(Modifier.height(8.dp))
+                                if (m.keywords.isNotBlank()) Text("关键词：${m.keywords}", style = MaterialTheme.typography.bodyMedium)
+                                if (m.formulas.isNotEmpty()) {
+                                    Spacer(Modifier.height(8.dp))
+                                    Text("公式", style = MaterialTheme.typography.titleMedium)
+                                    m.formulas.forEach { Text("· $it", style = MaterialTheme.typography.bodyMedium) }
+                                }
+                                Spacer(Modifier.height(8.dp))
+                                Text("考点（${m.points.size}）", style = MaterialTheme.typography.titleMedium)
+                                m.points.forEachIndexed { i, p ->
+                                    Text("${i + 1}. ${p.name}", style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(vertical = 2.dp))
+                                    if (!p.note.isNullOrBlank()) {
+                                        Text("    ${p.note}", style = MaterialTheme.typography.bodySmall)
+                                    }
+                                }
+                                Spacer(Modifier.height(12.dp))
+                                LinearProgressIndicator(progress = { 0f }, modifier = Modifier.fillMaxWidth())
+                                Text("本模块进度：未开始（进度统计随做题记录更新，v9.1 接入）", style = MaterialTheme.typography.bodySmall)
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    photoNote?.let { note ->
+        AlertDialog(
+            onDismissRequest = { photoNote = null },
+            title = { Text("拍照解题（占位）") },
+            text = { Text(note) },
+            confirmButton = { TextButton(onClick = { photoNote = null }) { Text("知道了") } }
+        )
+    }
+}
+
+private fun subjectOrder(): List<String> = listOf("physics", "math", "chem", "bio", "geo")
+
+fun subjectName(code: String): String = when (code) {
+    "physics" -> "物理"
+    "math" -> "数学"
+    "chem" -> "化学"
+    "bio" -> "生物"
+    "geo" -> "地理"
+    "物理" -> "物理"
+    "数学" -> "数学"
+    "化学" -> "化学"
+    "生物" -> "生物"
+    "地理" -> "地理"
+    else -> code
+}
+
+private fun subjectOf(moduleId: Int): String =
+    Repo.catalog.modules.firstOrNull { it.id == moduleId }?.subject ?: "physics"
+
+private fun bookOf(moduleId: Int): String {
+    val m = Repo.catalog.modules.firstOrNull { it.id == moduleId } ?: return "综合"
+    return Repo.catalog.bookOf(m)
+}
+
+private fun chapterOf(moduleId: Int): String {
+    val m = Repo.catalog.modules.firstOrNull { it.id == moduleId } ?: return "未分组"
+    return Repo.catalog.chapterOf(m)
+}
+
+@Composable
+private fun SubjectCard(name: String, subtitle: String, onClick: () -> Unit) {
+    val scale by animateFloatAsState(
+        targetValue = 1f,
+        animationSpec = spring(stiffness = Spring.StiffnessMediumLow),
+        label = "card"
+    )
+    Card(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 12.dp, vertical = 6.dp)
+            .heightIn(min = 64.dp)
+            .scale(scale)
+            .clickable(onClick = onClick),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer)
+    ) {
+        Column(Modifier.padding(16.dp)) {
+            Text(name, style = MaterialTheme.typography.titleLarge)
+            Text(subtitle, style = MaterialTheme.typography.bodyMedium)
+        }
+    }
+}
+
+@Composable
+private fun LevelRow(title: String, subtitle: String, onClick: () -> Unit) {
+    Card(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 12.dp, vertical = 5.dp)
+            .heightIn(min = 56.dp)
+            .clickable(onClick = onClick),
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
+    ) {
+        Column(Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) {
+            Text(title, style = MaterialTheme.typography.titleMedium)
+            Text(subtitle, style = MaterialTheme.typography.bodySmall)
+        }
+    }
+}

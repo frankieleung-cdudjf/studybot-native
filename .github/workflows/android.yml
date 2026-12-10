@@ -1,0 +1,81 @@
+name: Android (StudyBot v9)
+
+# 只构建安卓原生端。触发路径限定 android/，绝不碰 ios/、shared-data/ 与 v8.3 混合版。
+on:
+  push:
+    branches: [main]
+    paths:
+      - "android/**"
+      - ".github/workflows/android.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: android
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Gradle cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: ${{ runner.os }}-gradle-${{ hashFiles('**/*.gradle*', '**/gradle-wrapper.properties') }}
+          restore-keys: |
+            ${{ runner.os }}-gradle-
+
+      - name: Build release APK
+        run: ./gradlew assembleRelease --stacktrace
+
+      - name: APK info
+        id: apk
+        run: |
+          APK=$(ls app/build/outputs/apk/release/*.apk | head -n 1)
+          echo "path=$APK" >> "$GITHUB_OUTPUT"
+          echo "size=$(stat -c%s "$APK")" >> "$GITHUB_OUTPUT"
+          echo "sha256=$(sha256sum "$APK" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          ls -lh app/build/outputs/apk/release/
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: studybot-v9-android-apk
+          path: app/build/outputs/apk/release/*.apk
+          if-no-files-found: error
+
+      # 签名方式：release 构建用 debug keystore 签名（app/build.gradle.kts 中
+      # signingConfig = signingConfigs.debug）。仓库不托管正式 release keystore，
+      # 避免私钥进公开仓库；正式上架前再替换为正式 keystore 并改工作流用 secrets。
+      # Release 标签 latest-v9 只属于本仓库（studybot-native），不碰
+      # tifen-review-app 仓库的 latest 标签。
+      - name: Publish GitHub Release (latest-v9)
+        uses: ncipollo/release-action@v1
+        with:
+          tag: latest-v9
+          name: StudyBot v9 Android
+          allowUpdates: true
+          makeLatest: false
+          artifacts: app/build/outputs/apk/release/*.apk
+          body: |
+            StudyBot v9 安卓原生版（Kotlin + Jetpack Compose）。
+            包名 com.tifen.review，版本 ${{ github.ref_name }}。
+            APK 大小：${{ steps.apk.outputs.size }} 字节
+            SHA-256：${{ steps.apk.outputs.sha256 }}
+            签名：debug keystore（见 android/README.md）。
