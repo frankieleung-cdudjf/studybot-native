@@ -1,0 +1,446 @@
+{
+  "answerNote": "答案据 2022 年北京卷数学扫描版解析逐题核对（选择题答案与解析末“3个B，3个C，3个D，1个A”汇总一致）；题干据试卷文件。",
+  "paper": {
+    "duration": 120,
+    "id": "2022-beijing-math",
+    "province": "北京",
+    "subject": "数学",
+    "totalScore": 150,
+    "year": 2022
+  },
+  "questions": [
+    {
+      "id": "2022-BJ-MATH-01",
+      "no": 1,
+      "paperId": "2022-beijing-math",
+      "province": "北京",
+      "subject": "数学",
+      "year": 2022,
+      "type": "单选",
+      "score": 4,
+      "stem": "已知全集 $U=\\{x\\mid -3<x<3\\}$，集合 $A=\\{x\\mid -2<x\\le1\\}$，则 $\\complement_UA=$（ ）",
+      "options": [
+        "A. $(-2,1]$",
+        "B. $(-3,-2)\\cup[1,3)$",
+        "C. $[-2,1)$",
+        "D. $(-3,-2]\\cup(1,3)$"
+      ],
+      "answer": "D",
+      "analysis": "$\\complement_UA=\\{x\\mid -3<x\\le-2\\text{或}1<x<3\\}=(-3,-2]\\cup(1,3)$，故选 D。",
+      "tags": [
+        "集合"
+      ],
+      "source": "2022年北京数学 第1题"
+    },
+    {
+      "id": "2022-BJ-MATH-02",
+      "no": 2,
+      "paperId": "2022-beijing-math",
+      "province": "北京",
+      "subject": "数学",
+      "year": 2022,
+      "type": "单选",
+      "score": 4,
+      "stem": "若复数 $z$ 满足 $i\\cdot z=3-4i$，则 $|z|=$（ ）",
+      "options": [
+        "A. $1$",
+        "B. $5$",
+        "C. $7$",
+        "D. $25$"
+      ],
+      "answer": "B",
+      "analysis": "$|z|=\\dfrac{|3-4i|}{|i|}=\\dfrac{5}{1}=5$，故选 B。",
+      "tags": [
+        "复数"
+      ],
+      "source": "2022年北京数学 第2题"
+    },
+    {
+      "id": "2022-BJ-MATH-03",
+      "no": 3,
+      "paperId": "2022-beijing-math",
+      "province": "北京",
+      "subject": "数学",
+      "year": 2022,
+      "type": "单选",
+      "score": 4,
+      "stem": "若直线 $2x+y-1=0$ 是圆 $(x-a)^2+y^2=1$ 的一条对称轴，则 $a=$（ ）",
+      "options": [
+        "A. $\\dfrac{1}{2}$",
+        "B. $-\\dfrac{1}{2}$",
+        "C. $1$",
+        "D. $-1$"
+      ],
+      "answer": "A",
+      "analysis": "直线是圆的对称轴当且仅当直线过圆心 $(a,0)$，故 $2a-1=0$，$a=\\dfrac{1}{2}$，故选 A。",
+      "tags": [
+        "解析几何"
+      ],
+      "source": "2022年北京数学 第3题"
+    },
+    {
+      "id": "2022-BJ-MATH-04",
+      "no": 4,
+      "paperId": "2022-beijing-math",
+      "province": "北京",
+      "subject": "数学",
+      "year": 2022,
+      "type": "单选",
+      "score": 4,
+      "stem": "已知函数 $f(x)=\\dfrac{1}{1+2^x}$，则对任意实数 $x$，有（ ）",
+      "options": [
+        "A. $f(-x)+f(x)=0$",
+        "B. $f(-x)-f(x)=0$",
+        "C. $f(-x)+f(x)=1$",
+        "D. $f(-x)-f(x)=\\dfrac{1}{3}$"
+      ],
+      "answer": "C",
+      "analysis": "$f(-x)=\\dfrac{1}{1+2^{-x}}=\\dfrac{2^x}{1+2^x}$，故 $f(-x)+f(x)=\\dfrac{2^x+1}{1+2^x}=1$，选 C。",
+      "tags": [
+        "综合"
+      ],
+      "source": "2022年北京数学 第4题"
+    },
+    {
+      "id": "2022-BJ-MATH-05",
+      "no": 5,
+      "paperId": "2022-beijing-math",
+      "province": "北京",
+      "subject": "数学",
+      "year": 2022,
+      "type": "单选",
+      "score": 4,
+      "stem": "已知函数 $f(x)=\\cos^2x-\\sin^2x$，则（ ）",
+      "options": [
+        "A. $f(x)$ 在 $\\left(-\\dfrac{\\pi}{2},-\\dfrac{\\pi}{6}\\right)$ 上单调递减",
+        "B. $f(x)$ 在 $\\left(-\\dfrac{\\pi}{4},\\dfrac{\\pi}{12}\\right)$ 上单调递增",
+        "C. $f(x)$ 在 $\\left(0,\\dfrac{\\pi}{3}\\right)$ 上单调递减",
+        "D. $f(x)$ 在 $\\left(\\dfrac{\\pi}{4},\\dfrac{7\\pi}{12}\\right)$ 上单调递增"
+      ],
+      "answer": "C",
+      "analysis": "$f(x)=\\cos2x$。当 $x\\in\\left(0,\\dfrac{\\pi}{3}\\right)$ 时 $2x\\in\\left(0,\\dfrac{2\\pi}{3}\\right)$，$\\cos2x$ 单调递减，C 对；其余区间上 $2x$ 跨过 $0$ 或 $\\pi$，单调性不单一，A、B、D 错。选 C。",
+      "tags": [
+        "综合"
+      ],
+      "source": "2022年北京数学 第5题"
+    },
+    {
+      "id": "2022-BJ-MATH-06",
+      "no": 6,
+      "paperId": "2022-beijing-math",
+      "province": "北京",
+      "subject": "数学",
+      "year": 2022,
+      "type": "单选",
+      "score": 4,
+      "stem": "设 $\\{a_n\\}$ 是公差不为 0 的无穷等差数列，则“$\\{a_n\\}$ 为递增数列”是“存在正整数 $N_0$，当 $n>N_0$ 时，$a_n>0$”的（ ）",
+      "options": [
+        "A. 充分而不必要条件",
+        "B. 必要而不充分条件",
+        "C. 充分必要条件",
+        "D. 既不充分也不必要条件"
+      ],
+      "answer": "C",
+      "analysis": "设公差为 $d\\ne0$。$\\{a_n\\}$ 递增 $\\iff d>0$；存在 $N_0$ 使 $n>N_0$ 时 $a_n>0$ $\\iff d>0$（若 $d>0$ 则 $a_n\\to+\\infty$；若 $d<0$ 则 $a_n\\to-\\infty$）。二者等价，选 C。",
+      "tags": [
+        "数列"
+      ],
+      "source": "2022年北京数学 第6题"
+    },
+    {
+      "id": "2022-BJ-MATH-07",
+      "no": 7,
+      "paperId": "2022-beijing-math",
+      "province": "北京",
+      "subject": "数学",
+      "year": 2022,
+      "type": "单选",
+      "score": 4,
+      "stem": "在北京冬奥会上，国家速滑馆“冰丝带”使用高效环保的二氧化碳跨临界直冷制冰技术，为实现绿色冬奥作出了贡献。如图描述了一定条件下二氧化碳所处的状态与 $T$ 和 $\\lg P$ 的关系，其中 $T$ 表示温度，单位是 K；$P$ 表示压强，单位是 bar。下列结论中正确的是（ ）（见原卷图）",
+      "options": [
+        "A. 当 $T=220$，$P=1026$ 时，二氧化碳处于液态",
+        "B. 当 $T=270$，$P=128$ 时，二氧化碳处于气态",
+        "C. 当 $T=300$，$P=9987$ 时，二氧化碳处于超临界状态",
+        "D. 当 $T=360$，$P=729$ 时，二氧化碳处于超临界状态"
+      ],
+      "answer": "D",
+      "analysis": "在图上找点：$\\lg1026\\approx3$，点 $(220,3)$ 附近为固态；$\\lg128\\approx2$，点 $(270,2)$ 附近为液态；$\\lg9987\\approx4$，点 $(300,4)$ 附近为固态；$\\lg729\\approx2.86$，点 $(360,3)$ 附近为超临界状态。故选 D。",
+      "tags": [
+        "综合"
+      ],
+      "source": "2022年北京数学 第7题"
+    },
+    {
+      "id": "2022-BJ-MATH-08",
+      "no": 8,
+      "paperId": "2022-beijing-math",
+      "province": "北京",
+      "subject": "数学",
+      "year": 2022,
+      "type": "单选",
+      "score": 4,
+      "stem": "若 $(2x-1)^4=a_4x^4+a_3x^3+a_2x^2+a_1x+a_0$，则 $a_0+a_2+a_4=$（ ）",
+      "options": [
+        "A. $40$",
+        "B. $41$",
+        "C. $-40$",
+        "D. $-41$"
+      ],
+      "answer": "B",
+      "analysis": "令 $x=1$，得 $a_0+a_1+a_2+a_3+a_4=1$；令 $x=-1$，得 $a_0-a_1+a_2-a_3+a_4=81$。两式相加得 $a_0+a_2+a_4=41$，选 B。",
+      "tags": [
+        "综合"
+      ],
+      "source": "2022年北京数学 第8题"
+    },
+    {
+      "id": "2022-BJ-MATH-09",
+      "no": 9,
+      "paperId": "2022-beijing-math",
+      "province": "北京",
+      "subject": "数学",
+      "year": 2022,
+      "type": "单选",
+      "score": 4,
+      "stem": "已知正三棱锥 $P-ABC$ 的六条棱长均为 6，$S$ 是 $\\triangle ABC$ 及其内部的点构成的集合。设集合 $T=\\{Q\\in S\\mid PQ\\le5\\}$，则 $T$ 表示的区域的面积为（ ）",
+      "options": [
+        "A. $\\dfrac{3\\pi}{4}$",
+        "B. $\\pi$",
+        "C. $2\\pi$",
+        "D. $3\\pi$"
+      ],
+      "answer": "B",
+      "analysis": "设 $\\triangle ABC$ 的中心为 $O$，则 $PO=\\sqrt{6^2-(2\\sqrt{3})^2}=2\\sqrt{6}$。$\\sqrt{5^2-(2\\sqrt{6})^2}=1$，故 $T$ 是以 $O$ 为圆心、1 为半径的圆面，面积为 $\\pi\\times1^2=\\pi$，选 B。",
+      "tags": [
+        "集合",
+        "立体几何"
+      ],
+      "source": "2022年北京数学 第9题"
+    },
+    {
+      "id": "2022-BJ-MATH-10",
+      "no": 10,
+      "paperId": "2022-beijing-math",
+      "province": "北京",
+      "subject": "数学",
+      "year": 2022,
+      "type": "单选",
+      "score": 4,
+      "stem": "在 $\\triangle ABC$ 中，$AC=3$，$BC=4$，$\\angle C=90^\\circ$。$P$ 为 $\\triangle ABC$ 所在平面内的动点，且 $PC=1$，则 $\\overrightarrow{PA}\\cdot\\overrightarrow{PB}$ 的取值范围是（ ）",
+      "options": [
+        "A. $[-5,3]$",
+        "B. $[-3,5]$",
+        "C. $[-6,4]$",
+        "D. $[-4,6]$"
+      ],
+      "answer": "D",
+      "analysis": "建系：$C(0,0)$，$A(3,0)$，$B(0,4)$，设 $P(\\cos\\theta,\\sin\\theta)$，则 $\\overrightarrow{PA}\\cdot\\overrightarrow{PB}=1-5\\sin(\\theta+\\varphi)$，故最小值 $1-5=-4$，最大值 $1+5=6$，选 D。",
+      "tags": [
+        "综合"
+      ],
+      "source": "2022年北京数学 第10题"
+    },
+    {
+      "id": "2022-BJ-MATH-11",
+      "no": 11,
+      "paperId": "2022-beijing-math",
+      "province": "北京",
+      "subject": "数学",
+      "year": 2022,
+      "type": "填空",
+      "score": 5,
+      "stem": "函数 $f(x)=\\dfrac{1}{x}+\\sqrt{1-x}$ 的定义域是______.",
+      "options": null,
+      "answer": "$(-\\infty,0)\\cup(0,1]$",
+      "analysis": "由 $\\begin{cases}x\\ne0,\\\\ 1-x\\ge0\\end{cases}$ 得 $x<0$ 或 $0<x\\le1$，故定义域为 $(-\\infty,0)\\cup(0,1]$。",
+      "tags": [
+        "函数"
+      ],
+      "source": "2022年北京数学 第11题"
+    },
+    {
+      "id": "2022-BJ-MATH-12",
+      "no": 12,
+      "paperId": "2022-beijing-math",
+      "province": "北京",
+      "subject": "数学",
+      "year": 2022,
+      "type": "填空",
+      "score": 5,
+      "stem": "已知双曲线 $y^2+\\dfrac{x^2}{m}=1$ 的渐近线方程为 $y=\\pm\\dfrac{\\sqrt{3}}{3}x$，则 $m=$______.",
+      "options": null,
+      "answer": "$-3$",
+      "analysis": "双曲线 $y^2-\\dfrac{x^2}{-m}=1$，$a^2=1$，$b^2=-m$，渐近线方程为 $y=\\pm\\dfrac{a}{b}x=\\pm\\dfrac{1}{\\sqrt{-m}}x=\\pm\\dfrac{\\sqrt{3}}{3}x$，故 $-m=3$，$m=-3$。",
+      "tags": [
+        "解析几何"
+      ],
+      "source": "2022年北京数学 第12题"
+    },
+    {
+      "id": "2022-BJ-MATH-13",
+      "no": 13,
+      "paperId": "2022-beijing-math",
+      "province": "北京",
+      "subject": "数学",
+      "year": 2022,
+      "type": "填空",
+      "score": 5,
+      "stem": "若函数 $f(x)=A\\sin x-\\sqrt{3}\\cos x$ 的一个零点为 $\\dfrac{\\pi}{3}$，则 $A=$______；$f\\left(\\dfrac{\\pi}{12}\\right)=$______.",
+      "options": null,
+      "answer": "$A=1$；$f\\left(\\dfrac{\\pi}{12}\\right)=-\\sqrt{2}$",
+      "analysis": "由 $f\\left(\\dfrac{\\pi}{3}\\right)=\\dfrac{\\sqrt{3}}{2}A-\\dfrac{\\sqrt{3}}{2}=0$ 得 $A=1$；$f(x)=\\sin x-\\sqrt{3}\\cos x=2\\sin\\left(x-\\dfrac{\\pi}{3}\\right)$，故 $f\\left(\\dfrac{\\pi}{12}\\right)=2\\sin\\left(-\\dfrac{\\pi}{4}\\right)=-\\sqrt{2}$。",
+      "tags": [
+        "三角函数",
+        "函数"
+      ],
+      "source": "2022年北京数学 第13题"
+    },
+    {
+      "id": "2022-BJ-MATH-14",
+      "no": 14,
+      "paperId": "2022-beijing-math",
+      "province": "北京",
+      "subject": "数学",
+      "year": 2022,
+      "type": "填空",
+      "score": 5,
+      "stem": "设函数 $f(x)=\\begin{cases}-ax+1, & x<a,\\\\ (x-2)^2, & x\\ge a.\\end{cases}$ 若 $f(x)$ 存在最小值，则 $a$ 的一个取值为______；$a$ 的最大值为______.",
+      "options": null,
+      "answer": "$0$（$0\\le a\\le1$ 内任一值均可）；$1$",
+      "analysis": "当 $a=0$ 时 $f(x)=\\begin{cases}1, & x<0,\\\\ (x-2)^2, & x\\ge0,\\end{cases}$ 最小值 $f(2)=0$，故可取 $a=0$（答案不唯一，$0\\le a\\le1$ 均可）；当 $a>2$ 时 $-a^2+1<0$，$f(x)$ 无最小值；当 $0<a\\le1$ 时存在最小值。故 $a$ 的最大值为 $1$。",
+      "tags": [
+        "函数"
+      ],
+      "source": "2022年北京数学 第14题"
+    },
+    {
+      "id": "2022-BJ-MATH-15",
+      "no": 15,
+      "paperId": "2022-beijing-math",
+      "province": "北京",
+      "subject": "数学",
+      "year": 2022,
+      "type": "填空",
+      "score": 5,
+      "stem": "已知数列 $\\{a_n\\}$ 的各项均为正数，其前 $n$ 项和 $S_n$ 满足 $a_n\\cdot S_n=9$（$n=1,2,\\cdots$）。给出下列四个结论：① $\\{a_n\\}$ 的第 2 项小于 3；② $\\{a_n\\}$ 为等比数列；③ $\\{a_n\\}$ 为递减数列；④ $\\{a_n\\}$ 中存在小于 $\\dfrac{1}{100}$ 的项。其中所有正确结论的序号是______.",
+      "options": null,
+      "answer": "①③④",
+      "analysis": "$a_1^2=9$ 得 $a_1=3$，又 $a_2^2+3a_2-9=0$，求根得 $a_2=\\dfrac{2\\sqrt{10}-3}{2}<3$，①正确；$\\{a_n\\}$ 各项为正，故 $S_n$ 随 $n$ 增大而增大，$a_n=\\dfrac{9}{S_n}$ 随 $n$ 增大而减小，③正确；$a_n\\to0^+$（$n\\to\\infty$），必有小于 $\\dfrac{1}{100}$ 的项，④正确；$\\dfrac{a_{n+1}}{a_n}=\\dfrac{S_n}{S_{n+1}}$ 不是定值，②错误。选 ①③④。",
+      "tags": [
+        "数列"
+      ],
+      "source": "2022年北京数学 第15题"
+    },
+    {
+      "id": "2022-BJ-MATH-16",
+      "no": 16,
+      "paperId": "2022-beijing-math",
+      "province": "北京",
+      "subject": "数学",
+      "year": 2022,
+      "type": "解答",
+      "score": 13,
+      "stem": "在 $\\triangle ABC$ 中，$\\sin2C=\\sqrt{3}\\sin C$。（1）求 $\\angle C$；（2）若 $b=6$，且 $\\triangle ABC$ 的面积为 $6\\sqrt{3}$，求 $\\triangle ABC$ 的周长.",
+      "options": null,
+      "answer": "（1）$\\angle C=\\dfrac{\\pi}{6}$；（2）周长为 $6+6\\sqrt{3}$",
+      "analysis": "（1）$\\sin2C=\\sqrt{3}\\sin C$，即 $2\\sin C\\cos C=\\sqrt{3}\\sin C$，$0<C<\\pi$ 时 $\\sin C>0$，故 $\\cos C=\\dfrac{\\sqrt{3}}{2}$，$\\angle C=\\dfrac{\\pi}{6}$。（2）$S_{\\triangle ABC}=\\dfrac{1}{2}ab\\sin C=\\dfrac{1}{2}\\times6a\\times\\dfrac{1}{2}=6\\sqrt{3}$，得 $a=4\\sqrt{3}$；由余弦定理 $c^2=a^2+b^2-2ab\\cos C=12$，$c=2\\sqrt{3}$，故周长为 $a+b+c=6+6\\sqrt{3}$。",
+      "tags": [
+        "三角函数"
+      ],
+      "source": "2022年北京数学 第16题"
+    },
+    {
+      "id": "2022-BJ-MATH-17",
+      "no": 17,
+      "paperId": "2022-beijing-math",
+      "province": "北京",
+      "subject": "数学",
+      "year": 2022,
+      "type": "解答",
+      "score": 14,
+      "stem": "如图，在三棱柱 $ABC-A_1B_1C_1$ 中，侧面 $BCC_1B_1$ 为正方形，平面 $BCC_1B_1\\perp$ 平面 $ABB_1A_1$，$AB=BC=2$，$M$，$N$ 分别为 $A_1B_1$，$AC$ 的中点。（1）求证：$MN\\parallel$ 平面 $BCC_1B_1$；（2）再从条件①、条件②这两个条件中选择一个作为已知，求直线 $AB$ 与平面 $BMN$ 所成角的正弦值。条件①：$AB\\perp MN$；条件②：$BM=MN$。注：如果选择条件①和条件②分别解答，按第一个解答计分。（见原卷图）",
+      "options": null,
+      "answer": "（1）证明见解析；（2）选条件①：$\\dfrac{2}{3}$",
+      "analysis": "（1）取 $A_1C_1$ 中点 $Q$，连接 $MQ$、$NQ$：$MQ\\parallel B_1C_1$，$NQ\\parallel CC_1$，故平面 $MNQ\\parallel$ 平面 $BCC_1B_1$，$MN\\subset$ 平面 $MNQ$，所以 $MN\\parallel$ 平面 $BCC_1B_1$。（2）选条件①：由 $BCC_1B_1$ 为正方形及面面垂直得 $BC\\perp$ 平面 $ABB_1A_1$，故 $BC\\perp AB$；又 $AB\\perp MN$，$MQ\\parallel B_1C_1\\parallel BC$，故 $AB\\perp$ 平面 $MNQ$，以 $B$ 为原点、$BC$、$BA$、$BB_1$ 为 $x$、$y$、$z$ 轴建系，则 $B(0,0,0)$，$A(0,2,0)$，$M(0,1,2)$，$N(1,1,0)$，平面 $BMN$ 的法向量可取 $\\vec{n}=(2,-2,1)$，$\\sin\\theta=\\dfrac{|\\overrightarrow{BA}\\cdot\\vec{n}|}{|\\overrightarrow{BA}||\\vec{n}|}=\\dfrac{2}{3}$。",
+      "tags": [
+        "立体几何",
+        "解析几何"
+      ],
+      "source": "2022年北京数学 第17题"
+    },
+    {
+      "id": "2022-BJ-MATH-18",
+      "no": 18,
+      "paperId": "2022-beijing-math",
+      "province": "北京",
+      "subject": "数学",
+      "year": 2022,
+      "type": "解答",
+      "score": 13,
+      "stem": "在校运动会上，只有甲、乙、丙三名同学参加铅球比赛，比赛成绩达到 9.50m 以上（含 9.50m）的同学将获得优秀奖。为预测获得优秀奖的人数及冠军人选，收集了甲、乙、丙以往的比赛成绩，并整理得到如下数据（单位：m）：甲：9.80，9.70，9.55，9.54，9.48，9.42，9.40，9.35，9.30，9.25；乙：9.78，9.56，9.51，9.36，9.32，9.23；丙：9.85，9.65，9.20，9.16。假设用频率估计概率，且甲、乙、丙的比赛成绩相互独立。（1）估计甲在校运动会铅球比赛中获得优秀奖的概率；（2）设 $X$ 是甲、乙、丙在校运动会铅球比赛中获得优秀奖的总人数，估计 $X$ 的数学期望 $EX$；（3）在校运动会铅球比赛中，甲、乙、丙谁获得冠军的概率估计值最大？（结论不要求证明）",
+      "options": null,
+      "answer": "（1）$\\dfrac{2}{5}$；（2）$EX=\\dfrac{7}{5}$；（3）丙",
+      "analysis": "（1）甲以往 10 个成绩中有 4 个获得优秀奖，故 $P=\\dfrac{4}{10}=\\dfrac{2}{5}$。（2）乙获奖概率 $\\dfrac{3}{6}=\\dfrac{1}{2}$，丙获奖概率 $\\dfrac{2}{4}=\\dfrac{1}{2}$。$X$ 可取 0，1，2，3：$P(X=0)=\\dfrac{3}{20}$，$P(X=1)=\\dfrac{2}{5}$，$P(X=2)=\\dfrac{7}{20}$，$P(X=3)=\\dfrac{1}{10}$，故 $EX=\\dfrac{7}{5}$。（3）丙：冠军需要有最好成绩，丙的 4 次成绩中有一个 9.85m，为数据中的最大值，故为丙。",
+      "tags": [
+        "立体几何"
+      ],
+      "source": "2022年北京数学 第18题"
+    },
+    {
+      "id": "2022-BJ-MATH-19",
+      "no": 19,
+      "paperId": "2022-beijing-math",
+      "province": "北京",
+      "subject": "数学",
+      "year": 2022,
+      "type": "解答",
+      "score": 15,
+      "stem": "已知椭圆 $E$：$\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 的一个顶点为 $A(0,1)$，焦距为 $2\\sqrt{3}$。（1）求椭圆 $E$ 的方程；（2）过点 $P(-2,1)$ 作斜率为 $k$ 的直线与椭圆 $E$ 交于不同的两点 $B$，$C$，直线 $AB$，$AC$ 分别与 $x$ 轴交于点 $M$，$N$，当 $|MN|=2$ 时，求 $k$ 的值.",
+      "options": null,
+      "answer": "（1）$\\dfrac{x^2}{4}+y^2=1$；（2）$k=-4$",
+      "analysis": "（1）由题意 $\\begin{cases}b=1,\\\\ 2c=2\\sqrt{3},\\\\ a^2=b^2+c^2,\\end{cases}$ 解得 $b=1$，$c=\\sqrt{3}$，$a=2$，故 $E$：$\\dfrac{x^2}{4}+y^2=1$。（2）设直线 $BC$：$y=kx+2k+1$（$k<0$），联立 $E$ 得 $(4k^2+1)x^2+(16k^2+8k)x+16k^2+16k=0$，$x_1+x_2=-\\dfrac{16k^2+8k}{4k^2+1}$，$x_1x_2=\\dfrac{16k^2+16k}{4k^2+1}$。$M\\left(\\dfrac{x_1}{1-y_1},0\\right)$，$N\\left(\\dfrac{x_2}{1-y_2},0\\right)$，$|MN|=\\dfrac{1}{|k|}\\cdot\\dfrac{2|x_1-x_2|}{|x_1x_2+2(x_1+x_2)+4|}=2$，代入韦达定理化简得 $\\dfrac{1}{|k|}\\times4\\sqrt{-k}=2$，即 $-k=2\\sqrt{-k}$，解得 $k=-4$。",
+      "tags": [
+        "椭圆",
+        "解析几何"
+      ],
+      "source": "2022年北京数学 第19题"
+    },
+    {
+      "id": "2022-BJ-MATH-20",
+      "no": 20,
+      "paperId": "2022-beijing-math",
+      "province": "北京",
+      "subject": "数学",
+      "year": 2022,
+      "type": "解答",
+      "score": 15,
+      "stem": "已知函数 $f(x)=e^x\\ln(1+x)$。（1）求曲线 $y=f(x)$ 在点 $(0,f(0))$ 处的切线方程；（2）设 $g(x)=f'(x)$，讨论函数 $g(x)$ 在 $[0,+\\infty)$ 上的单调性；（3）证明：对任意的 $s,t\\in(0,+\\infty)$，有 $f(s+t)>f(s)+f(t)$.",
+      "options": null,
+      "answer": "（1）$y=x$；（2）$g(x)$ 在 $[0,+\\infty)$ 上单调递增；（3）证明见解析",
+      "analysis": "（1）$f'(x)=e^x\\cdot\\dfrac{1}{x+1}+e^x\\ln(1+x)$，$f'(0)=1$，$f(0)=0$，故切线方程为 $y=x$。（2）$g'(x)=\\dfrac{x-e^x}{(x+1)^2}+\\dfrac{e^x}{x+1}+e^x\\ln(1+x)$，当 $x\\ge0$ 时 $g'(x)>0$ 恒成立，故 $g(x)$ 在 $[0,+\\infty)$ 上单调递增。（3）设 $h(x)=f(x+t)-f(x)$，则 $h'(x)=f'(x+t)-f'(x)>0$（由（2）$f'(x)$ 单调递增），故 $h(x)$ 单调递增，$h(s)>h(0)$，即 $f(s+t)-f(s)>f(t)-f(0)=f(t)$，得证。",
+      "tags": [
+        "函数",
+        "解析几何"
+      ],
+      "source": "2022年北京数学 第20题"
+    },
+    {
+      "id": "2022-BJ-MATH-21",
+      "no": 21,
+      "paperId": "2022-beijing-math",
+      "province": "北京",
+      "subject": "数学",
+      "year": 2022,
+      "type": "解答",
+      "score": 15,
+      "stem": "已知 $Q$：$a_1,a_2,\\cdots,a_k$ 为有穷整数数列。给定正整数 $m$，若对任意 $n\\in\\{1,2,\\cdots,m\\}$，在 $Q$ 中存在 $a_i,a_{i+1},\\cdots,a_{i+j}$（$j\\ge0$），使得 $a_i+a_{i+1}+\\cdots+a_{i+j}=n$，则称 $Q$ 为 $m-$连续可表数列。（1）判断 $Q$：2，1，4 是否为 5−连续可表数列？是否为 6−连续可表数列？说明理由；（2）若 $Q$：$a_1,a_2,\\cdots,a_k$ 为 8−连续可表数列，求证：$k$ 的最小值为 4；（3）若 $Q$：$a_1,a_2,\\cdots,a_k$ 为 20−连续可表数列，$a_1+a_2+\\cdots+a_k<20$，求证：$k\\ge7$.",
+      "options": null,
+      "answer": "（1）是 5−连续可表数列，不是 6−连续可表数列；（2）$k$ 的最小值为 4；（3）证明见解析",
+      "analysis": "（1）$n=1$ 取 $a_2=1$；$n=2$ 取 $a_1=2$；$n=3$ 取 $a_1+a_2=3$；$n=4$ 取 $a_3=4$；$n=5$ 取 $a_2+a_3=5$，故是 5−连续可表数列；$n=6$ 时不存在连续一段和为 6，故不是 6−连续可表数列。（2）$k$ 个数最多可表示 $1+2+\\cdots+k$ 个不同的数：$k=1$ 最多 1 个，$k=2$ 最多 3 个，$k=3$ 最多 6 个，均不足 8 个；$k=4$ 时 $Q$：4，2，1，5 即为 8−连续可表数列，故 $k$ 的最小值为 4。（3）$k=5$ 最多表示 15 个数，$k=6$ 最多表示 21 个数，故 $k\\ge6$；$k=6$ 时 $a_1+\\cdots+a_6<20$，且最多表示 21 个数，故必有一个负数，5 个正整数无法表示 1–20，中间插入一个负数也不能表示 1–20，故至少需要 6 个正整数和一个负数，$k\\ge7$。",
+      "tags": [
+        "数列"
+      ],
+      "source": "2022年北京数学 第21题"
+    }
+  ]
+}

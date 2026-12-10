@@ -1,0 +1,547 @@
+// StudyBot v9 — 数据加载与本地状态
+// DataStore：Bundle 内 JSON 只读加载（shared-data 的拷贝，不改源文件）。
+// FavoritesStore：收藏 / 错题 / 试卷收藏 / 已学模块 / 合成套题 / 教材文件，全部本地 UserDefaults。
+// DownloadManager：URLSession 下载（真题 PDF / 题库包 / 浏览器文件），支持进度、暂停、续传、删除。
+
+import Foundation
+import Combine
+import UIKit
+
+// MARK: - DataStore
+
+final class DataStore: ObservableObject {
+@Published var catalog: CatalogData?
+@Published var papers: [PaperIndexEntry] = []
+@Published var formulas: [FormulaItem] = []
+@Published var demos: [DemoModel] = []
+@Published var structuredPapers: [StructuredPaperFile] = []
+@Published var vectorQuestions: [VectorQuestion] = []
+@Published var manifest: QuestionManifest?
+@Published var loadError: String?
+
+/// 科目顺序（固定）：物理 / 数学 / 化学 / 生物 / 地理
+let subjectOrder = ["physics", "math", "chem", "bio", "geo"]
+
+init() { loadAll()}
+
+func subjectName(_ key: String) -> String {
+catalog?.subjects[key]?? ["physics": "物理", "math": "数学", "chem": "化学", "bio": "生物", "geo": "地理"][key]?? key
+}
+
+func modules(for subject: String) -> [ReviewModule] {
+catalog?.modules.filter { $0.subject == subject}?? []
+}
+
+func pointsCount(for subject: String) -> Int {
+modules(for: subject).reduce(0) { $0 + $1.points.count}
+}
+
+func structuredPaper(id: String) -> StructuredPaperFile? {
+structuredPapers.first { $0.paper.id == id}
+}
+
+var allPracticeQuestions: [PracticeQuestion] {
+var list = vectorQuestions.map { PracticeQuestion(vector: $0)}
+for sp in structuredPapers {
+list += sp.questions.map { PracticeQuestion(bank: $0, chapter: sp.paper.province + sp.paper.subject)}
+}
+return list
+}
+
+// MARK: 加载
+
+private func decode<T: Decodable>(_ type: T.Type, resource: String) -> T? {
+guard let url = Bundle.main.url(forResource: resource, withExtension: "json") else {
+loadError = "Bundle 缺少 \(resource).json"
+return nil
+}
+guard let data = try? Data(contentsOf: url) else {
+loadError = "无法读取 \(resource).json"
+return nil
+}
+do {
+return try JSONDecoder().decode(type, from: data)
+} catch {
+loadError = "\(resource).json 解析失败：\(error.localizedDescription)"
+return nil
+}
+}
+
+private func decodeFromSubpath<T: Decodable>(_ type: T.Type, subpath: String, resource: String) -> T? {
+guard let url = Bundle.main.url(forResource: resource, withExtension: "json", subdirectory: subpath) else {
+loadError = "Bundle 缺少 \(subpath)/\(resource).json"
+return nil
+}
+guard let data = try? Data(contentsOf: url) else { return nil}
+return try? JSONDecoder().decode(type, from: data)
+}
+
+private func loadAll() {
+catalog = decode(CatalogData.self, resource: "review-catalog")
+papers = decode([PaperIndexEntry].self, resource: "papers-index")?? []
+if let f = decode(FormulaFile.self, resource: "formulas") { formulas = f.formulas}
+vectorQuestions = decode([VectorQuestion].self, resource: "vector-bank")?? []
+manifest = decode(QuestionManifest.self, resource: "question-manifest")
+
+// 演示模型：5 个分包文件
+var all: [DemoModel] = []
+for name in ["demo-math", "demo-physics", "demo-chem", "demo-bio", "demo-geo"] {
+if let list = decodeFromSubpath([DemoModel].self, subpath: "demo-packs", resource: name) {
+all += list
+}
+}
+all += DataStore.builtinDemos
+demos = all
+
+// 结构化真题：9 套
+var sps: [StructuredPaperFile] = []
+for name in ["2021-newgaokao1-chinese", "2021-newgaokao1-math", "2022-beijing-math",
+"2022-zhejiang-chinese", "2024-zhejiang1-english", "2025-beijing-physics",
+"2025-newgaokao2-math", "2026-beijing-physics", "2026-newgaokao2-math"] {
+if let sp = decodeFromSubpath(StructuredPaperFile.self, subpath: "papers-structured", resource: name) {
+sps.append(sp)
+}
+}
+structuredPapers = sps.sorted { $0.paper.year > $1.paper.year}
+}
+
+/// 代码内置模型：演示数据里没有平抛 / 弹性碰撞 / 原电池 / 独立正弦函数，
+/// 在此补齐（不改 shared-data）。其余 100 个模型全部来自 JSON。
+static var builtinDemos: [DemoModel] {
+let sine = DemoModel(
+id: "builtin-sine", kind: "func", subject: "math", grade: "高一", name: "正弦函数",
+kw: "正弦函数 周期 零点 极值", desc: "y = A·sin(ωx + φ) + k，拖动滑杆看振幅、周期、相位与零点/极值",
+formula: "y = A·sin(ωx + φ) + k", point: "考点：三角函数的图象与性质",
+params: [
+DemoParam(k: "A", label: "振幅 A", min: 0.5, max: 3, step: 0.5, def: 1),
+DemoParam(k: "w", label: "角频率 ω", min: 0.5, max: 3, step: 0.5, def: 1),
+DemoParam(k: "p", label: "相位 φ", min: -3, max: 3, step: 0.5, def: 0),
+DemoParam(k: "k", label: "上下平移 k", min: -2, max: 2, step: 0.5, def: 0)
+],
+data: DemoData(expr: "A*sin(w*x+p)+k", family: "sine"))
+let projectile = DemoModel(
+id: "builtin-projectile", kind: "sim", subject: "physics", grade: "高一", name: "平抛运动",
+kw: "平抛运动 水平分运动 竖直分运动", desc: "水平匀速 + 竖直自由落体，轨迹为抛物线，可播放小球运动",
+formula: "x = v₀t，y = ½gt²，轨迹 y = gx² / (2v₀²)", point: "考点：平抛运动（必修二·抛体运动）",
+params: [
+DemoParam(k: "v0", label: "初速度 v₀ (m/s)", min: 2, max: 20, step: 1, def: 10),
+DemoParam(k: "ang", label: "抛出角 (°)", min: 0, max: 80, step: 5, def: 0)
+],
+data: DemoData(sim: "projectile"))
+let collision = DemoModel(
+id: "builtin-collision", kind: "sim", subject: "physics", grade: "高一", name: "弹性碰撞",
+kw: "弹性碰撞 动量守恒 机械能守恒", desc: "一维弹性碰撞：动量与动能同时守恒，碰后速度可算、可播放",
+formula: "m₁v₁ + m₂v₂ = m₁v₁′ + m₂v₂′，½m₁v₁² + ½m₂v₂² = ½m₁v₁′² + ½m₂v₂′²",
+point: "考点：动量守恒与弹性碰撞（选择性必修一·动量）",
+params: [
+DemoParam(k: "m1", label: "质量 m₁ (kg)", min: 1, max: 10, step: 1, def: 2),
+DemoParam(k: "m2", label: "质量 m₂ (kg)", min: 1, max: 10, step: 1, def: 1),
+DemoParam(k: "v1", label: "速度 v₁ (m/s)", min: 1, max: 10, step: 1, def: 5),
+DemoParam(k: "v2", label: "速度 v₂ (m/s)", min: -5, max: 5, step: 1, def: 0)
+],
+data: DemoData(sim: "collision"))
+let galvanic = DemoModel(
+id: "builtin-galvanic", kind: "sim", subject: "chem", grade: "高二", name: "原电池（锌铜原电池）",
+kw: "原电池 锌铜 电极反应 电子流动 电流表", desc: "可上手点的原电池：点导线开关通断，电流表指针走停，电子与离子流动实时可见",
+formula: "Zn + Cu²⁺ = Zn²⁺ + Cu，E ≈ 1.10 V", point: "考点：原电池原理（选择性必修一·电化学）",
+params: [],
+data: DemoData(sim: "galvanic"))
+return [sine, projectile, collision, galvanic]
+}
+}
+
+// MARK: - FavoritesStore（收藏 / 错题 / 试卷收藏 / 已学 / 合成套题 / 教材）
+
+struct GeneratedSet: Codable, Identifiable, Hashable {
+var id: String
+var name: String
+var questionIds: [String]
+var createdAt: Date
+var filename: String
+}
+
+struct TextbookFile: Codable, Identifiable, Hashable {
+var id: String
+var name: String
+var filename: String
+var size: Int
+var importedAt: Date
+}
+
+final class FavoritesStore: ObservableObject {
+@Published var favoriteQuestionIds: Set<String> = []
+@Published var wrongQuestionIds: Set<String> = []
+@Published var favoritePaperIds: Set<String> = []
+@Published var studiedModuleIds: Set<Int> = []
+@Published var generatedSets: [GeneratedSet] = []
+@Published var textbooks: [TextbookFile] = []
+/// 拍照解题 API Key（仅本地保存，不会上传；未填时拍照解题只做占位提示）
+@Published var apiKey: String = ""
+@Published var apiProvider: String = "DeepSeek"
+
+private let defaults = UserDefaults.standard
+
+init() {
+favoriteQuestionIds = Set(defaults.stringArray(forKey: "favQuestions")?? [])
+wrongQuestionIds = Set(defaults.stringArray(forKey: "wrongQuestions")?? [])
+favoritePaperIds = Set(defaults.stringArray(forKey: "favPapers")?? [])
+studiedModuleIds = Set((defaults.array(forKey: "studiedModules") as? [Int])?? [])
+apiKey = defaults.string(forKey: "photoSolveApiKey")?? ""
+apiProvider = defaults.string(forKey: "photoSolveProvider")?? "DeepSeek"
+if let d = defaults.data(forKey: "generatedSets"),
+let v = try? JSONDecoder().decode([GeneratedSet].self, from: d) { generatedSets = v}
+if let d = defaults.data(forKey: "textbooks"),
+let v = try? JSONDecoder().decode([TextbookFile].self, from: d) { textbooks = v}
+}
+
+private func save() {
+defaults.set(Array(favoriteQuestionIds), forKey: "favQuestions")
+defaults.set(Array(wrongQuestionIds), forKey: "wrongQuestions")
+defaults.set(Array(favoritePaperIds), forKey: "favPapers")
+defaults.set(Array(studiedModuleIds), forKey: "studiedModules")
+defaults.set(apiKey, forKey: "photoSolveApiKey")
+defaults.set(apiProvider, forKey: "photoSolveProvider")
+defaults.set(try? JSONEncoder().encode(generatedSets), forKey: "generatedSets")
+defaults.set(try? JSONEncoder().encode(textbooks), forKey: "textbooks")
+}
+
+func toggleFavoriteQuestion(_ id: String) { favoriteQuestionIds.toggle(id); save()}
+func toggleWrongQuestion(_ id: String) { wrongQuestionIds.toggle(id); save()}
+func toggleFavoritePaper(_ id: String) { favoritePaperIds.toggle(id); save()}
+func markStudied(moduleId: Int) { studiedModuleIds.insert(moduleId); save()}
+func addWrongQuestion(_ id: String) { wrongQuestionIds.insert(id); save()}
+func removeWrongQuestion(_ id: String) { wrongQuestionIds.remove(id); save()}
+func addGeneratedSet(_ set: GeneratedSet) { generatedSets.insert(set, at: 0); save()}
+func removeGeneratedSet(_ id: String) {
+let filename = generatedSets.first(where: { $0.id == id})?.filename ?? ""
+generatedSets.removeAll { $0.id == id}
+if let url = generatedSetsURL(filename: filename) {
+try? FileManager.default.removeItem(at: url)
+}
+save()
+}
+func clearLearningRecords() {
+favoriteQuestionIds.removeAll()
+wrongQuestionIds.removeAll()
+studiedModuleIds.removeAll()
+save()
+}
+func saveApiSettings() { save() }
+func addTextbook(_ file: TextbookFile) { textbooks.insert(file, at: 0); save()}
+func removeTextbook(_ id: String) {
+if let tb = textbooks.first(where: { $0.id == id}) {
+try? FileManager.default.removeItem(at: documentsURL().appendingPathComponent("Textbooks/\(tb.filename)"))
+}
+textbooks.removeAll { $0.id == id}
+save()
+}
+
+func documentsURL() -> URL {
+FileManager.default.urls(for:.documentDirectory, in:.userDomainMask).first
+?? FileManager.default.temporaryDirectory
+}
+
+func generatedSetsURL(filename: String) -> URL? {
+guard!filename.isEmpty else { return nil}
+return documentsURL().appendingPathComponent("GeneratedSets/\(filename)")
+}
+}
+
+extension Set {
+mutating func toggle(_ element: Element) {
+if contains(element) { remove(element)} else { insert(element)}
+}
+}
+
+// MARK: - DownloadManager
+
+enum DownloadState: String, Codable {
+case downloading, paused, done, failed
+}
+
+struct DownloadRecord: Codable, Identifiable, Hashable {
+var id: String // 试卷 id / 题库包 id / 浏览器文件 url hash
+var title: String
+var group: String // 题库 / 真题 / 浏览器
+var filename: String
+var size: Int?
+var downloadedAt: Date?
+}
+
+final class DownloadManager: NSObject, ObservableObject, URLSessionDownloadDelegate {
+@Published var records: [DownloadRecord] = []
+@Published var progress: [String: Double] = [:]
+@Published var states: [String: DownloadState] = [:]
+@Published var errorMessage: String?
+
+private lazy var session: URLSession = {
+URLSession(configuration:.default, delegate: self, delegateQueue: nil)
+}()
+private var tasks: [String: URLSessionDownloadTask] = [:]
+private var resumeData: [String: Data] = [:]
+private var destinations: [String: URL] = [:]
+private let defaults = UserDefaults.standard
+
+override init() {
+super.init()
+if let d = defaults.data(forKey: "downloadRecords"),
+let v = try? JSONDecoder().decode([DownloadRecord].self, from: d) {
+records = v
+for r in v { states[r.id] = fileExists(r)?.done:.failed}
+}
+}
+
+private func save() {
+defaults.set(try? JSONEncoder().encode(records), forKey: "downloadRecords")
+}
+
+func documentsURL() -> URL {
+FileManager.default.urls(for:.documentDirectory, in:.userDomainMask).first
+?? FileManager.default.temporaryDirectory
+}
+
+func downloadsDir(group: String) -> URL {
+let dir = documentsURL().appendingPathComponent("Downloads/\(group)")
+try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+return dir
+}
+
+func fileExists(_ record: DownloadRecord) -> Bool {
+FileManager.default.fileExists(atPath: downloadsDir(group: record.group).appendingPathComponent(record.filename).path)
+}
+
+func localURL(for record: DownloadRecord) -> URL {
+downloadsDir(group: record.group).appendingPathComponent(record.filename)
+}
+
+func record(id: String) -> DownloadRecord? { records.first { $0.id == id}}
+func isDownloaded(id: String) -> Bool {
+guard let r = record(id: id) else { return false}
+return states[id] ==.done && fileExists(r)
+}
+
+func startDownload(id: String, title: String, group: String, filename: String, urlString: String, size: Int? = nil) {
+guard let url = URL(string: urlString) else {
+errorMessage = "下载地址无效：\(urlString)"
+return
+}
+if tasks[id]!= nil { return}
+let dest = downloadsDir(group: group).appendingPathComponent(filename)
+destinations[id] = dest
+let task: URLSessionDownloadTask
+if let resume = resumeData[id] {
+task = session.downloadTask(withResumeData: resume)
+resumeData.removeValue(forKey: id)
+} else {
+task = session.downloadTask(with: url)
+}
+tasks[id] = task
+progress[id] = 0
+states[id] =.downloading
+if record(id: id) == nil {
+records.append(DownloadRecord(id: id, title: title, group: group, filename: filename, size: size, downloadedAt: nil))
+save()
+}
+task.resume()
+}
+
+func pauseDownload(id: String) {
+guard let task = tasks[id] else { return}
+task.cancel { [weak self] data in
+guard let self else { return}
+DispatchQueue.main.async {
+if let data { self.resumeData[id] = data}
+self.states[id] =.paused
+self.tasks.removeValue(forKey: id)
+}
+}
+}
+
+func deleteDownload(id: String) {
+tasks[id]?.cancel()
+tasks.removeValue(forKey: id)
+resumeData.removeValue(forKey: id)
+if let r = record(id: id) { try? FileManager.default.removeItem(at: localURL(for: r))}
+records.removeAll { $0.id == id}
+progress.removeValue(forKey: id)
+states.removeValue(forKey: id)
+save()
+}
+
+// MARK: URLSessionDownloadDelegate
+
+func urlSession(_ session: URLSession, downloadTask: URLSessionDownloadTask,
+didWriteData bytesWritten: Int64, totalBytesWritten: Int64,
+totalBytesExpectedToWrite: Int64) {
+guard totalBytesExpectedToWrite > 0 else { return}
+let p = Double(totalBytesWritten) / Double(totalBytesExpectedToWrite)
+DispatchQueue.main.async { [weak self] in
+guard let self else { return}
+// 通过 taskIdentifier 反查 id
+if let id = self.tasks.first(where: { $0.value.taskIdentifier == downloadTask.taskIdentifier})?.key {
+self.progress[id] = p
+}
+}
+}
+
+func urlSession(_ session: URLSession, downloadTask: URLSessionDownloadTask,
+didFinishDownloadingTo location: URL) {
+guard let id = tasks.first(where: { $0.value.taskIdentifier == downloadTask.taskIdentifier})?.key,
+let dest = destinations[id] else { return}
+do {
+if FileManager.default.fileExists(atPath: dest.path) {
+try FileManager.default.removeItem(at: dest)
+}
+try FileManager.default.moveItem(at: location, to: dest)
+DispatchQueue.main.async { [weak self] in
+guard let self else { return}
+self.progress[id] = 1
+self.states[id] =.done
+self.tasks.removeValue(forKey: id)
+if let idx = self.records.firstIndex(where: { $0.id == id}) {
+self.records[idx].downloadedAt = Date()
+self.save()
+}
+}
+} catch {
+DispatchQueue.main.async { [weak self] in
+self?.states[id] =.failed
+self?.errorMessage = "保存失败：\(error.localizedDescription)"
+self?.tasks.removeValue(forKey: id)
+}
+}
+}
+
+func urlSession(_ session: URLSession, task: URLSessionTask, didCompleteWithError error: Error?) {
+guard let error = error as NSError?,
+let id = tasks.first(where: { $0.value.taskIdentifier == task.taskIdentifier})?.key else { return}
+// 用户主动暂停会走 cancel 回调产生 resumeData，不当作失败
+if error.code == NSURLErrorCancelled { return}
+if let resume = error.userInfo[NSURLSessionDownloadTaskResumeData] as? Data {
+resumeData[id] = resume
+}
+DispatchQueue.main.async { [weak self] in
+self?.states[id] =.failed
+self?.errorMessage = "下载失败：\(error.localizedDescription)"
+self?.tasks.removeValue(forKey: id)
+}
+}
+}
+
+// MARK: - 考点匹配同义词表
+
+let topicSynonyms: [String: [String]] = [
+"异面直线": ["异面直线夹角", "异面直线", "异面"],
+"椭圆": ["椭圆", "椭圆动点", "椭圆方程", "焦点"],
+"弦长": ["弦长", "弦", "相交弦"],
+"基因": ["基因", "遗传", "DNA", "染色体"],
+"大气环流": ["大气环流", "三圈环流", "气压带", "风带"],
+"动量": ["动量", "动量守恒", "冲量"],
+"电磁感应": ["电磁感应", "感应电流", "法拉第"],
+"函数": ["函数", "定义域", "值域", "单调性"],
+"数列": ["数列", "等差", "等比", "求和"],
+"立体几何": ["立体几何", "空间距离", "二面角", "线面角"],
+"化学平衡": ["化学平衡", "平衡移动", "勒夏特列"],
+"原电池": ["原电池", "电极反应", "电化学"],
+]
+
+/// 考点匹配：分词（按 2 字滑窗 + 同义词扩展）+ 子串命中 + 兜底推荐。
+func matchQuestions(keyword: String, pool: [PracticeQuestion]) -> [(question: PracticeQuestion, score: Int)] {
+let kw = keyword.trimmingCharacters(in:.whitespacesAndNewlines)
+guard!kw.isEmpty else { return []}
+var terms: Set<String> = [kw]
+for (key, syns) in topicSynonyms {
+if kw.contains(key) || syns.contains(where: { kw.contains($0)}) {
+terms.formUnion(syns)
+terms.insert(key)
+}
+}
+// 2 字滑窗分词
+let chars = Array(kw)
+if chars.count >= 2 {
+for i in 0..<(chars.count - 1) { terms.insert(String(chars[i...i + 1]))}
+}
+var scored: [(PracticeQuestion, Int)] = []
+for q in pool {
+let hay = q.stem + " " + q.chapter + " " + q.tags.joined(separator: " ") + " " + q.subject
+var score = 0
+for t in terms where t.count >= 2 {
+if hay.contains(t) { score += t.count * 2}
+}
+if hay.contains(kw) { score += 10}
+if score > 0 { scored.append((q, score))}
+}
+scored.sort { $0.1 > $1.1}
+if scored.isEmpty {
+// 兜底：按任一单字命中推荐前 10 条，避免“出不了题”
+var fallback: [(PracticeQuestion, Int)] = []
+for q in pool {
+let hay = q.stem + q.chapter + q.tags.joined()
+let hits = chars.filter { hay.contains($0)}.count
+if hits > 0 { fallback.append((q, hits))}
+}
+fallback.sort { $0.1 > $1.1}
+return Array(fallback.prefix(10)).map { ($0.0, $0.1)}
+}
+return Array(scored.prefix(100))
+}
+
+// MARK: - 套题 PDF 生成（UIGraphicsPDFRenderer，纯本地）
+
+enum PDFBuilder {
+static func makeQuestionsPDF(title: String, questions: [PracticeQuestion]) -> URL? {
+let dir = FileManager.default.urls(for:.documentDirectory, in:.userDomainMask).first?
+.appendingPathComponent("GeneratedSets")
+guard let dir else { return nil}
+try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+let filename = "套题-\(Int(Date().timeIntervalSince1970)).pdf"
+let url = dir.appendingPathComponent(filename)
+let pageRect = CGRect(x: 0, y: 0, width: 595, height: 842) // A4
+let renderer = UIGraphicsPDFRenderer(bounds: pageRect)
+do {
+try renderer.writePDF(to: url) { ctx in
+var y: CGFloat = 48
+func newPageIfNeeded(_ needed: CGFloat) {
+if y + needed > pageRect.height - 48 {
+ctx.beginPage()
+y = 48
+}
+}
+ctx.beginPage()
+let titleAttrs: [NSAttributedString.Key: Any] = [.font: UIFont.boldSystemFont(ofSize: 20)]
+(title as NSString).draw(at: CGPoint(x: 48, y: y), withAttributes: titleAttrs)
+y += 36
+let metaAttrs: [NSAttributedString.Key: Any] = [.font: UIFont.systemFont(ofSize: 12),.foregroundColor: UIColor.secondaryLabel]
+let meta = "StudyBot 合成套题 · 共 \(questions.count) 题 · \(DateFormatter.localizedString(from: Date(), dateStyle:.medium, timeStyle:.short))"
+(meta as NSString).draw(at: CGPoint(x: 48, y: y), withAttributes: metaAttrs)
+y += 28
+let bodyAttrs: [NSAttributedString.Key: Any] = [.font: UIFont.systemFont(ofSize: 13)]
+let smallAttrs: [NSAttributedString.Key: Any] = [.font: UIFont.systemFont(ofSize: 12),.foregroundColor: UIColor.secondaryLabel]
+for (idx, q) in questions.enumerated() {
+let stemText = "\(idx + 1). \(q.stem)"
+let stemRect = stemText.boundingRect(with: CGSize(width: pageRect.width - 96, height:.greatestFiniteMagnitude),
+options: [.usesLineFragmentOrigin], attributes: bodyAttrs, context: nil)
+newPageIfNeeded(stemRect.height + 90)
+(stemText as NSString).draw(in: CGRect(x: 48, y: y, width: pageRect.width - 96, height: stemRect.height), withAttributes: bodyAttrs)
+y += stemRect.height + 6
+for opt in q.options {
+let r = opt.boundingRect(with: CGSize(width: pageRect.width - 96, height:.greatestFiniteMagnitude),
+options: [.usesLineFragmentOrigin], attributes: bodyAttrs, context: nil)
+newPageIfNeeded(r.height + 30)
+(opt as NSString).draw(in: CGRect(x: 64, y: y, width: pageRect.width - 112, height: r.height), withAttributes: bodyAttrs)
+y += r.height + 2
+}
+let ansText = "答案：\(q.answer.isEmpty? "见解析": q.answer)"
+let ar = ansText.boundingRect(with: CGSize(width: pageRect.width - 96, height:.greatestFiniteMagnitude),
+options: [.usesLineFragmentOrigin], attributes: smallAttrs, context: nil)
+newPageIfNeeded(ar.height + 24)
+(ansText as NSString).draw(in: CGRect(x: 48, y: y, width: pageRect.width - 96, height: ar.height), withAttributes: smallAttrs)
+y += ar.height + 18
+}
+}
+return url
+} catch {
+return nil
+}
+}
+}

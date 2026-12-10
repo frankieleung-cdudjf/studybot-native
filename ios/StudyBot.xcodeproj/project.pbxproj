@@ -1,0 +1,293 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		217DC66E91121E7659AD1E60 = {isa = PBXBuildFile; fileRef = 5476043A50A60F2C2E481E43; };
+		88F0BEBA48D385E56E0D226E = {isa = PBXBuildFile; fileRef = E8B332FFA4A9173035B930B3; };
+		5CCF78182A251EAE89DF67B4 = {isa = PBXBuildFile; fileRef = 08850FA4D24467C55AF365B9; };
+		E1F880DD624E4AD20760D595 = {isa = PBXBuildFile; fileRef = FE8EDCD81791BDAE553D2C4D; };
+		A80BBB0FAD65EF6480E1EACC = {isa = PBXBuildFile; fileRef = 62DF098B9D92CFBCE1839216; };
+		5368E8407355D903D0741C84 = {isa = PBXBuildFile; fileRef = 465293E135C29E22D6DFDC44; };
+		6DDB3AAB061624D7AF571CC3 = {isa = PBXBuildFile; fileRef = AA67A29A9A36C0D1D786159D; };
+		CDC4AF0605D13239BDB844EC = {isa = PBXBuildFile; fileRef = 1F1E37EFF4CBDB949A38F9EB; };
+		771DCDEECE4779B24BFBB332 = {isa = PBXBuildFile; fileRef = EB51534896B6CE8666CD8059; };
+		0C735367B958A7740B77876C = {isa = PBXBuildFile; fileRef = CD1A6A9ACD57EA63E046F886; };
+		0860619613B77CEFC988FA22 = {isa = PBXBuildFile; fileRef = 09D89C9E785AD92D5E2F2034; };
+		00F9CD4B063CED81440E0156 = {isa = PBXBuildFile; fileRef = C20BEA2149D2C1505BBA1D0F; };
+		E8BF9451981D24F65BA259C6 = {isa = PBXBuildFile; fileRef = 2002B363543AC511C54C5619; };
+		F01A92D642F77C9B253152D5 = {isa = PBXBuildFile; fileRef = 046A691E969B4AC77F3DD127; };
+		EB6980E8A5ECC96A61E270EA = {isa = PBXBuildFile; fileRef = A992212C07F8EA288EB9F04B; };
+		6D3DBA73487FB305E99D1811 = {isa = PBXBuildFile; fileRef = 3790F94AA4C98E670E9260E2; };
+		28A39FA2B6DAE216DA49DD4B = {isa = PBXBuildFile; fileRef = F7AA32AF39CB7CC12B49DA67; };
+		8A24E2FBB6B04F1C1081E292 = {isa = PBXBuildFile; fileRef = CEBAFB8A8D97BB81CD286664; };
+		222F0DBFFE5EB23DCD3FD16F = {isa = PBXBuildFile; fileRef = 5B04B2273026590A440D27C9; };
+		5476043A50A60F2C2E481E43 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StudyBotApp.swift; path = StudyBotApp.swift; sourceTree = "<group>"; };
+		E8B332FFA4A9173035B930B3 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Models.swift; path = Models.swift; sourceTree = "<group>"; };
+		08850FA4D24467C55AF365B9 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Stores.swift; path = Stores.swift; sourceTree = "<group>"; };
+		FE8EDCD81791BDAE553D2C4D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ExprEval.swift; path = ExprEval.swift; sourceTree = "<group>"; };
+		62DF098B9D92CFBCE1839216 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HomeViews.swift; path = HomeViews.swift; sourceTree = "<group>"; };
+		465293E135C29E22D6DFDC44 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ExerciseViews.swift; path = ExerciseViews.swift; sourceTree = "<group>"; };
+		AA67A29A9A36C0D1D786159D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SearchViews.swift; path = SearchViews.swift; sourceTree = "<group>"; };
+		1F1E37EFF4CBDB949A38F9EB = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DemoViews.swift; path = DemoViews.swift; sourceTree = "<group>"; };
+		EB51534896B6CE8666CD8059 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhysSimViews.swift; path = PhysSimViews.swift; sourceTree = "<group>"; };
+		CD1A6A9ACD57EA63E046F886 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TextbookBrowserProfileViews.swift; path = TextbookBrowserProfileViews.swift; sourceTree = "<group>"; };
+		09D89C9E785AD92D5E2F2034 = {isa = PBXFileReference; lastKnownFileType = text.json; name = review-catalog.json; path = review-catalog.json; sourceTree = "<group>"; };
+		C20BEA2149D2C1505BBA1D0F = {isa = PBXFileReference; lastKnownFileType = text.json; name = papers-index.json; path = papers-index.json; sourceTree = "<group>"; };
+		2002B363543AC511C54C5619 = {isa = PBXFileReference; lastKnownFileType = text.json; name = formulas.json; path = formulas.json; sourceTree = "<group>"; };
+		046A691E969B4AC77F3DD127 = {isa = PBXFileReference; lastKnownFileType = text.json; name = question-manifest.json; path = question-manifest.json; sourceTree = "<group>"; };
+		A992212C07F8EA288EB9F04B = {isa = PBXFileReference; lastKnownFileType = text.json; name = vector-bank.json; path = vector-bank.json; sourceTree = "<group>"; };
+		3790F94AA4C98E670E9260E2 = {isa = PBXFileReference; lastKnownFileType = folder; name = demo-packs; path = demo-packs; sourceTree = "<group>"; };
+		F7AA32AF39CB7CC12B49DA67 = {isa = PBXFileReference; lastKnownFileType = folder; name = papers-structured; path = papers-structured; sourceTree = "<group>"; };
+		1507F021100E808DBE2FAA00 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = Info.plist; sourceTree = "<group>"; };
+		CEBAFB8A8D97BB81CD286664 = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		5B04B2273026590A440D27C9 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Assets.xcassets; sourceTree = "<group>"; };
+		1049A9000660D9A3E911B791 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StudyBot.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CF5BDB0BEAFE176F9629192A = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ADCF10F76EBF2A74473E9DC4 = {
+			isa = PBXGroup;
+			children = (
+				CF8D0BD4B75E8C2C174692A5,
+				00C45FD35CB0F9C5F764F070,
+			);
+			sourceTree = "<group>";
+		};
+		00C45FD35CB0F9C5F764F070 = {
+			isa = PBXGroup;
+			children = (
+				1049A9000660D9A3E911B791,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CF8D0BD4B75E8C2C174692A5 = {
+			isa = PBXGroup;
+			children = (
+				5476043A50A60F2C2E481E43,
+				E8B332FFA4A9173035B930B3,
+				08850FA4D24467C55AF365B9,
+				FE8EDCD81791BDAE553D2C4D,
+				62DF098B9D92CFBCE1839216,
+				465293E135C29E22D6DFDC44,
+				AA67A29A9A36C0D1D786159D,
+				1F1E37EFF4CBDB949A38F9EB,
+				EB51534896B6CE8666CD8059,
+				CD1A6A9ACD57EA63E046F886,
+				1507F021100E808DBE2FAA00,
+				CEBAFB8A8D97BB81CD286664,
+				5B04B2273026590A440D27C9,
+				0E9A2A1DFC42A8FE8E1E91CB,
+			);
+			name = StudyBot;
+			path = StudyBot;
+			sourceTree = "<group>";
+		};
+		0E9A2A1DFC42A8FE8E1E91CB = {
+			isa = PBXGroup;
+			children = (
+				09D89C9E785AD92D5E2F2034,
+				C20BEA2149D2C1505BBA1D0F,
+				2002B363543AC511C54C5619,
+				046A691E969B4AC77F3DD127,
+				A992212C07F8EA288EB9F04B,
+				3790F94AA4C98E670E9260E2,
+				F7AA32AF39CB7CC12B49DA67,
+			);
+			name = Resources;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		1BAD87ABE5C49D692086DBD9 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D28A2B497FA98060CD1B56AC;
+			buildPhases = (
+				1CDF2F71A52B082132B04DFF,
+				CF5BDB0BEAFE176F9629192A,
+				C02F1309AF4906C92F1EAD44,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StudyBot;
+			productName = StudyBot;
+			productReference = 1049A9000660D9A3E911B791;
+			productType = "com.apple.product-type.application";
+		};
+		98F54143AB4E86B28C3AFEE0 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					1BAD87ABE5C49D692086DBD9 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 3D29D9F3A882C4202964FB56;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ADCF10F76EBF2A74473E9DC4;
+			productRefGroup = 00C45FD35CB0F9C5F764F070;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1BAD87ABE5C49D692086DBD9,
+			);
+		};
+		C02F1309AF4906C92F1EAD44 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0860619613B77CEFC988FA22,
+				00F9CD4B063CED81440E0156,
+				E8BF9451981D24F65BA259C6,
+				F01A92D642F77C9B253152D5,
+				EB6980E8A5ECC96A61E270EA,
+				6D3DBA73487FB305E99D1811,
+				28A39FA2B6DAE216DA49DD4B,
+				8A24E2FBB6B04F1C1081E292,
+				222F0DBFFE5EB23DCD3FD16F,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1CDF2F71A52B082132B04DFF = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				217DC66E91121E7659AD1E60,
+				88F0BEBA48D385E56E0D226E,
+				5CCF78182A251EAE89DF67B4,
+				E1F880DD624E4AD20760D595,
+				A80BBB0FAD65EF6480E1EACC,
+				5368E8407355D903D0741C84,
+				6DDB3AAB061624D7AF571CC3,
+				CDC4AF0605D13239BDB844EC,
+				771DCDEECE4779B24BFBB332,
+				0C735367B958A7740B77876C,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		855D4B0C75ECD556474FD8F5 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFS = "";
+				MARKETING_VERSION = 9.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.review;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				ENABLE_TESTABILITY = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)");
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = -Onone;
+			};
+			name = Debug;
+		};
+		4E74312DBBD620AE1CB5D771 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFS = "";
+				MARKETING_VERSION = 9.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.review;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SWIFT_OPTIMIZATION_LEVEL = -O;
+			};
+			name = Release;
+		};
+		112DB64EE5DD2663C7F9CA6C = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = StudyBot/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.review;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+			};
+			name = Debug;
+		};
+		1DD7FB0A527F4C0E67C68D57 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = StudyBot/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.review;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3D29D9F3A882C4202964FB56 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				855D4B0C75ECD556474FD8F5,
+				4E74312DBBD620AE1CB5D771,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D28A2B497FA98060CD1B56AC = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				112DB64EE5DD2663C7F9CA6C,
+				1DD7FB0A527F4C0E67C68D57,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0;
+}

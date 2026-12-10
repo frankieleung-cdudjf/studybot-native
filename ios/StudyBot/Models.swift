@@ -1,0 +1,352 @@
+// StudyBot v9 — 数据模型（全部对应 shared-data 只读 JSON 的实际结构）
+// 注意：演示模型在 shared-data 中实为 100 个（非 v8 文案中的 172），
+// DataStore 会如实加载 100 个 + 4 个代码内置模型（正弦/平抛/弹性碰撞/原电池）。
+
+import Foundation
+
+// MARK: - 复习目录 review-catalog.json
+
+struct CatalogData: Decodable {
+    var subjects: [String: String]
+    var modules: [ReviewModule]
+}
+
+struct ReviewModule: Decodable, Identifiable, Hashable {
+    var id: Int
+    var subject: String
+    var name: String
+    var chapter: String
+    var chapterGroup: String
+    var frequency: String?
+    var keywords: String?
+    var formulas: [String]
+    var points: [CatalogPoint]
+}
+
+struct CatalogPoint: Decodable, Hashable {
+    var name: String
+    var note: String?
+}
+
+// MARK: - 真题索引 papers-index.json（468 条：243 套试卷 + 225 份答案）
+
+struct PaperStructure: Decodable, Hashable {
+    var objective: Int?
+    var subjective: Int?
+}
+
+struct PaperIndexEntry: Decodable, Identifiable, Hashable {
+    var id: String
+    var year: Int
+    var province: String
+    var subject: String
+    var kind: String
+    var filename: String
+    var size: Int?
+    var url: String?
+    var duration: Int?
+    var structure: PaperStructure?
+    var note: String?
+}
+
+// MARK: - 公式库 formulas.json（140 条）
+
+struct FormulaFile: Decodable {
+    var formulas: [FormulaItem]
+}
+
+struct FormulaItem: Decodable, Identifiable, Hashable {
+    var id: String
+    var subject: String
+    var topic: String
+    var name: String
+    var latex: String
+    var cond: String?
+    var note: String?
+    var grade: String?
+}
+
+// MARK: - 演示模型 demo-packs/*.json（实测共 100 个）
+
+enum JSONScalar: Decodable, Hashable {
+    case text(String)
+    case number(Double)
+
+    init(from decoder: Decoder) throws {
+        let c = try decoder.singleValueContainer()
+        if let s = try? c.decode(String.self) { self = .text(s); return }
+        if let n = try? c.decode(Double.self) { self = .number(n); return }
+        self = .text("")
+    }
+
+    var stringValue: String {
+        switch self {
+        case .text(let s): return s
+        case .number(let n): return String(n)
+        }
+    }
+
+    var doubleValue: Double {
+        switch self {
+        case .text(let s): return Double(s) ?? 0
+        case .number(let n): return n
+        }
+    }
+}
+
+struct DemoParam: Decodable, Hashable {
+    var k: String
+    var label: String
+    var min: Double
+    var max: Double
+    var step: Double
+    var def: Double
+}
+
+struct DemoData: Decodable, Hashable {
+    var expr: String?
+    var family: String?
+    var sim: String?
+    var type: String?
+    var shape: String?
+    var note: String?
+    var readout: String?
+    var svg: String?
+    var phenomenon: String?
+    var phases: [String]?
+    var atoms: [[JSONScalar]]?
+    var bonds: [[Int]]?
+}
+
+struct DemoModel: Decodable, Identifiable, Hashable {
+    var id: String
+    var kind: String
+    var subject: String
+    var grade: String?
+    var name: String
+    var kw: String?
+    var desc: String?
+    var formula: String?
+    var point: String?
+    var q: String?
+    var params: [DemoParam]
+    var data: DemoData
+
+    // 代码内置模型用
+    init(id: String, kind: String, subject: String, grade: String? = nil, name: String,
+         kw: String? = nil, desc: String? = nil, formula: String? = nil, point: String? = nil,
+         params: [DemoParam] = [], data: DemoData) {
+        self.id = id; self.kind = kind; self.subject = subject; self.grade = grade
+        self.name = name; self.kw = kw; self.desc = desc; self.formula = formula
+        self.point = point; self.q = nil; self.params = params; self.data = data
+    }
+}
+
+// MARK: - 结构化真题 papers-structured/*.json（9 套 / 215 题）
+
+struct StructuredPaperFile: Decodable {
+    var paper: StructuredPaperMeta
+    var questions: [BankQuestion]
+    var answerNote: String?
+}
+
+struct StructuredPaperMeta: Decodable, Identifiable, Hashable {
+    var id: String
+    var year: Int
+    var province: String
+    var subject: String
+    var duration: Int
+    var totalScore: Double
+}
+
+struct BankQuestion: Decodable, Identifiable, Hashable {
+    var id: String
+    var no: Int
+    var type: String
+    var stem: String
+    var options: [String]?
+    var answer: String?
+    var analysis: String?
+    var score: Double
+    var tags: [String]?
+    var paperId: String?
+    var subject: String?
+    var chapter: String?
+}
+
+// MARK: - 向量题库 questions/vector-bank.json（119 道，顶层数组）
+
+struct VectorQuestion: Decodable, Identifiable, Hashable {
+    var id: String
+    var subject: String
+    var chapter: String
+    var type: String
+    var stem: String
+    var options: [String]?
+    var answer: String
+    var analysis: String?
+    var source: String?
+    var figure: String?
+    var solutionFigure: String?
+}
+
+// MARK: - 题库清单 question-manifest.json（9115 道，按需下载）
+
+struct QuestionManifest: Decodable {
+    var builtin: [ManifestPack]
+    var downloadable: [ManifestPack]
+    var totalStructured: Int?
+}
+
+struct ManifestPack: Decodable, Identifiable, Hashable {
+    var id: String
+    var title: String
+    var subject: String?
+    var chapter: String?
+    var count: Int?
+    var structured: Int?
+    var file: String?
+    var bytes: Int?
+    var downloadUrl: String?
+}
+
+// MARK: - 统一练习题（向量库 + 结构化真题共用一套作答 UI）
+
+struct PracticeQuestion: Identifiable, Hashable {
+    var id: String
+    var no: Int?
+    var subject: String
+    var chapter: String
+    var type: String
+    var stem: String
+    var options: [String]
+    var answer: String
+    var analysis: String
+    var score: Double
+    var tags: [String]
+    var source: String?
+    /// 原题 SVG 题图（向量库部分题目有）；iOS 不直接渲染 SVG，作答页提取文字要点呈现。
+    var figure: String? = nil
+
+    var isChoice: Bool { type.contains("单选") || type.contains("多选") }
+    var isJudge: Bool { type.contains("判断") }
+    var isFill: Bool { type.contains("填空") }
+    var isObjective: Bool { isChoice || isJudge || isFill }
+
+    /// 判断题答案归一化：正确/对 -> true，错误/错 -> false
+    var judgeAnswer: Bool? {
+        guard isJudge else { return nil }
+        let a = answer.trimmingCharacters(in: .whitespacesAndNewlines)
+        if a.hasPrefix("正确") || a.hasPrefix("对") { return true }
+        if a.hasPrefix("错误") || a.hasPrefix("错") { return false }
+        return nil
+    }
+
+    /// 客观题判分（单选/多选/判断/填空）。填空做宽松归一化。
+    func grade(userAnswer: String) -> Bool {
+        let norm: (String) -> String = { s in
+            s.trimmingCharacters(in: .whitespacesAndNewlines)
+                .replacingOccurrences(of: " ", with: "")
+                .replacingOccurrences(of: "$", with: "")
+                .replacingOccurrences(of: "\\", with: "")
+                .replacingOccurrences(of: "{", with: "")
+                .replacingOccurrences(of: "}", with: "")
+                .replacingOccurrences(of: "，", with: ",")
+                .lowercased()
+        }
+        if isJudge {
+            let u = userAnswer.trimmingCharacters(in: .whitespacesAndNewlines)
+            let userBool: Bool? = (u == "对" || u == "正确") ? true : (u == "错" || u == "错误") ? false : nil
+            guard let ub = userBool, let jb = judgeAnswer else { return false }
+            return ub == jb
+        }
+        if isFill {
+            // 填空可能含多空（答案含分号/换行分隔时逐空比对，顺序一致即算对）
+            let aParts = norm(answer).split(separator: ";").map(String.init)
+            let uParts = norm(userAnswer).split(separator: ";").map(String.init)
+            if aParts.count > 1 { return aParts == uParts }
+            return norm(answer) == norm(userAnswer)
+        }
+        // 单选/多选：答案为字母（如 B / ABC），多选要求集合相等
+        let a = norm(answer)
+        let u = norm(userAnswer)
+        if type.contains("多选") { return Set(a) == Set(u) && !u.isEmpty }
+        return a == u
+    }
+}
+
+extension PracticeQuestion {
+    init(vector q: VectorQuestion) {
+        self.init(id: q.id, no: nil, subject: q.subject, chapter: q.chapter, type: q.type,
+                  stem: q.stem, options: q.options ?? [], answer: q.answer,
+                  analysis: q.analysis ?? "", score: 0, tags: [], source: q.source, figure: q.figure)
+    }
+
+    init(bank q: BankQuestion, chapter: String = "") {
+        self.init(id: q.id, no: q.no, subject: q.subject ?? "", chapter: chapter,
+                  type: q.type, stem: q.stem, options: q.options ?? [],
+                  answer: q.answer ?? "", analysis: q.analysis ?? "",
+                  score: q.score, tags: q.tags ?? [], source: nil, figure: nil)
+    }
+}
+
+// MARK: - 册 / 章节分组
+
+struct BookGroup: Identifiable, Hashable {
+    var id: String { book }
+    var book: String
+    var chapters: [ChapterGroup]
+}
+
+struct ChapterGroup: Identifiable, Hashable {
+    var id: String { name }
+    var name: String
+    var modules: [ReviewModule]
+}
+
+/// 从 chapterGroup（如“化必一第一章”“第九章”）拆出册名与章节名。
+func splitBookChapter(_ group: String, subject: String) -> (book: String, chapter: String) {
+    let numerals = "一二三四五六七八九十"
+    var book = ""
+    var chapter = group
+    // 找“第X章”出现的位置，之前为册名
+    let chars = Array(group)
+    var idx = 0
+    while idx < chars.count {
+        if chars[idx] == "第" {
+            var j = idx + 1
+            var num = ""
+            while j < chars.count && numerals.contains(chars[j]) { num.append(chars[j]); j += 1 }
+            if !num.isEmpty && j < chars.count && chars[j] == "章" {
+                book = String(chars[0..<idx])
+                chapter = String(chars[idx...])
+                break
+            }
+        }
+        idx += 1
+    }
+    if book.isEmpty {
+        book = ["physics": "必修三", "math": "必修一", "chem": "必修一", "bio": "必修一", "geo": "必修一"][subject] ?? "综合"
+    }
+    return (book, chapter)
+}
+
+func groupModulesByBook(_ modules: [ReviewModule]) -> [BookGroup] {
+    var books: [String: [String: [ReviewModule]]] = [:]
+    var bookOrder: [String] = []
+    var chapterOrder: [String: [String]] = [:]
+    for m in modules {
+        let (book, chapter) = splitBookChapter(m.chapterGroup, subject: m.subject)
+        if books[book] == nil { books[book] = [:]; bookOrder.append(book) }
+        if books[book]?[chapter] == nil {
+            books[book]?[chapter] = []
+            chapterOrder[book, default: []].append(chapter)
+        }
+        books[book]?[chapter]?.append(m)
+    }
+    return bookOrder.map { book in
+        BookGroup(book: book, chapters: (chapterOrder[book] ?? []).map { ch in
+            ChapterGroup(name: ch, modules: books[book]?[ch] ?? [])
+        })
+    }
+}

@@ -1,0 +1,668 @@
+// StudyBot v9 — 搜索：真题库搜索（本地模糊搜 papers-index，468 条索引）、
+// 每行下载（进度 / 暂停 / 续传 / 删除）、在线预览（PDFKit，不用下载）、
+// 真题演练入口（9 套结构化，倒计时 + 粉笔式作答 + 客观题自动判分 + 答案默认折叠）、
+// 考点匹配（分词 + 子串 + 同义词 + 兜底，批量选、一键生成套题 PDF）。
+
+import SwiftUI
+import PDFKit
+import Combine
+
+struct SearchView: View {
+    @EnvironmentObject private var store: DataStore
+    @EnvironmentObject private var downloads: DownloadManager
+    @EnvironmentObject private var favorites: FavoritesStore
+    @State private var query = ""
+    @State private var subjectFilter = "全部"
+    @State private var kindFilter = "全部"
+    @State private var yearFilter = "全部"
+    @State private var previewEntry: PaperIndexEntry?
+    @State private var showExamList = false
+    @State private var showTopicMatch = false
+
+    var years: [String] {
+        var y = ["全部"]
+        y += Array(Set(store.papers.map { String($0.year) })).sorted(by: >)
+        return y
+    }
+
+    var subjects: [String] {
+        var s = ["全部"]
+        s += Array(Set(store.papers.map { $0.subject })).sorted()
+        return s
+    }
+
+    var filtered: [PaperIndexEntry] {
+        let q = query.trimmingCharacters(in: .whitespacesAndNewlines)
+        return store.papers.filter { e in
+            if subjectFilter != "全部" && e.subject != subjectFilter { return false }
+            if kindFilter != "全部" && (kindFilter == "试卷" ? e.kind != "paper" : e.kind != "answer") { return false }
+            if yearFilter != "全部" && String(e.year) != yearFilter { return false }
+            guard !q.isEmpty else { return true }
+            return String(e.year).contains(q) || e.province.contains(q) || e.subject.contains(q)
+                || e.filename.contains(q) || e.id.contains(q)
+        }
+        .sorted { ($0.year, $0.id) > ($1.year, $1.id) }
+    }
+
+    var body: some View {
+        NavigationStack {
+            VStack(spacing: 0) {
+                VStack(spacing: 8) {
+                    TextField("搜索真题：年份 / 省份 / 科目 / 关键词", text: $query)
+                        .textFieldStyle(.roundedBorder)
+                        .frame(minHeight: 44)
+                    HStack(spacing: 8) {
+                        Picker("科目", selection: $subjectFilter) {
+                            ForEach(subjects, id: \.self) { Text($0).tag($0) }
+                        }
+                        .pickerStyle(.menu)
+                        Picker("类型", selection: $kindFilter) {
+                            ForEach(["全部", "试卷", "答案"], id: \.self) { Text($0).tag($0) }
+                        }
+                        .pickerStyle(.menu)
+                        Picker("年份", selection: $yearFilter) {
+                            ForEach(years, id: \.self) { Text($0).tag($0) }
+                        }
+                        .pickerStyle(.menu)
+                        Spacer()
+                    }
+                    HStack(spacing: 12) {
+                        Button { showExamList = true } label: {
+                            Label("真题演练", systemImage: "timer")
+                                .frame(maxWidth: .infinity, minHeight: 44)
+                        }
+                        .buttonStyle(.borderedProminent)
+                        Button { showTopicMatch = true } label: {
+                            Label("考点匹配出题", systemImage: "list.bullet.rectangle")
+                                .frame(maxWidth: .infinity, minHeight: 44)
+                        }
+                        .buttonStyle(.bordered)
+                    }
+                    Text("真题库：243 套试卷（468 条索引，试卷与答案分离），在线预览无需下载；结构化可演练 9 套 / 215 题。")
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                }
+                .padding()
+                List {
+                    if filtered.isEmpty {
+                        EmptyStateView(text: "没有找到相关试卷，换个关键词试试", systemImage: "doc.text.magnifyingglass")
+                    }
+                    ForEach(filtered) { entry in
+                        PaperRowView(entry: entry, onPreview: { previewEntry = entry })
+                    }
+                }
+                .listStyle(.plain)
+            }
+            .navigationTitle("搜索")
+            .sheet(item: $previewEntry) { entry in
+                NavigationStack {
+                    OnlinePDFView(entry: entry)
+                        .navigationTitle(entry.filename)
+                        .navigationBarTitleDisplayMode(.inline)
+                }
+            }
+            .sheet(isPresented: $showExamList) { ExamListView() }
+            .sheet(isPresented: $showTopicMatch) { TopicMatchView() }
+        }
+    }
+}
+
+struct PaperRowView: View {
+    var entry: PaperIndexEntry
+    var onPreview: () -> Void
+    @EnvironmentObject private var downloads: DownloadManager
+    @EnvironmentObject private var favorites: FavoritesStore
+
+    var body: some View {
+        let downloaded = downloads.isDownloaded(id: entry.id)
+        let state = downloads.states[entry.id]
+        let progress = downloads.progress[entry.id] ?? 0
+        VStack(alignment: .leading, spacing: 6) {
+            HStack(alignment: .top) {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("\(entry.year)年\(entry.province)\(entry.subject)\(entry.kind == "paper" ? "试卷" : "答案解析")")
+                        .font(.headline)
+                    Text(entry.filename)
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                    HStack(spacing: 8) {
+                        if let size = entry.size {
+                            Text(ByteCountFormatter.string(fromByteCount: Int64(size), countStyle: .file))
+                        }
+                        if let d = entry.duration { Text("时长 \(d) 分钟") }
+                        if let s = entry.structure {
+                            Text("客观 \(s.objective ?? 0) · 主观 \(s.subjective ?? 0)")
+                        }
+                    }
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+                }
+                Spacer()
+                Button {
+                    favorites.toggleFavoritePaper(entry.id)
+                } label: {
+                    Image(systemName: favorites.favoritePaperIds.contains(entry.id) ? "star.fill" : "star")
+                        .foregroundStyle(favorites.favoritePaperIds.contains(entry.id) ? .yellow : .secondary)
+                }
+                .frame(minWidth: 44, minHeight: 44)
+                .buttonStyle(.plain)
+            }
+            HStack(spacing: 8) {
+                Button("在线预览") { onPreview() }
+                    .buttonStyle(.bordered)
+                    .frame(minHeight: 44)
+                if downloaded {
+                    if let record = downloads.record(id: entry.id) {
+                        NavigationLink(destination: LocalPDFView(url: downloads.localURL(for: record), title: entry.filename)) {
+                            Text("打开已下载")
+                        }
+                        .buttonStyle(.bordered)
+                    }
+                    Button(role: .destructive) { downloads.deleteDownload(id: entry.id) } label: {
+                        Text("删除")
+                    }
+                    .buttonStyle(.bordered)
+                    .frame(minHeight: 44)
+                } else if state == .downloading {
+                    ProgressView(value: progress).frame(width: 80)
+                    Text("\(Int(progress * 100))%").font(.caption).foregroundStyle(.secondary)
+                    Button("暂停") { downloads.pauseDownload(id: entry.id) }
+                        .buttonStyle(.bordered)
+                        .frame(minHeight: 44)
+                } else {
+                    Button(state == .paused ? "继续下载" : "下载") {
+                        guard let url = entry.url else { return }
+                        downloads.startDownload(id: entry.id, title: entry.filename, group: "真题",
+                                                filename: entry.filename, urlString: url, size: entry.size)
+                    }
+                    .buttonStyle(.borderedProminent)
+                    .frame(minHeight: 44)
+                    .disabled(entry.url == nil)
+                }
+            }
+            if state == .failed {
+                Text("下载失败，可重试。").font(.caption).foregroundStyle(.red)
+            }
+        }
+        .padding(.vertical, 6)
+    }
+}
+
+// MARK: - PDF 预览（PDFKit）
+
+struct PDFKitView: UIViewRepresentable {
+    var document: PDFDocument?
+
+    func makeUIView(context: Context) -> PDFView {
+        let view = PDFView()
+        view.autoScales = true
+        view.displayMode = .singlePageContinuous
+        view.displayDirection = .vertical
+        return view
+    }
+
+    func updateUIView(_ uiView: PDFView, context: Context) {
+        if uiView.document !== document { uiView.document = document }
+    }
+}
+
+struct LocalPDFView: View {
+    var url: URL
+    var title: String
+    @State private var document: PDFDocument?
+
+    var body: some View {
+        Group {
+            if let document {
+                PDFKitView(document: document)
+            } else {
+                LoadingView(text: "正在打开 PDF…")
+            }
+        }
+        .navigationTitle(title)
+        .navigationBarTitleDisplayMode(.inline)
+        .onAppear { document = PDFDocument(url: url) }
+    }
+}
+
+struct OnlinePDFView: View {
+    var entry: PaperIndexEntry
+    @State private var document: PDFDocument?
+    @State private var errorText: String?
+    @State private var isLoading = true
+
+    var body: some View {
+        Group {
+            if isLoading {
+                LoadingView(text: "正在加载在线预览…")
+            } else if let document {
+                PDFKitView(document: document)
+            } else {
+                EmptyStateView(text: errorText ?? "在线预览加载失败，可改用下载后打开。", systemImage: "exclamationmark.triangle")
+            }
+        }
+        .task { await load() }
+    }
+
+    private func load() async {
+        guard let urlString = entry.url, let url = URL(string: urlString) else {
+            errorText = "该试卷没有在线地址。"
+            isLoading = false
+            return
+        }
+        do {
+            let (data, _) = try await URLSession.shared.data(from: url)
+            await MainActor.run {
+                document = PDFDocument(data: data)
+                if document == nil { errorText = "PDF 数据无法解析，可改用下载后打开。" }
+                isLoading = false
+            }
+        } catch {
+            await MainActor.run {
+                errorText = "在线预览加载失败：\(error.localizedDescription)，可改用下载后打开。"
+                isLoading = false
+            }
+        }
+    }
+}
+
+// MARK: - 真题演练
+
+struct ExamListView: View {
+    @EnvironmentObject private var store: DataStore
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
+        NavigationStack {
+            List {
+                Section(header: Text("已结构化 · 可演练（9 套 / 215 题）")) {
+                    ForEach(store.structuredPapers, id: \.paper.id) { sp in
+                        NavigationLink(destination: ExamView(paperFile: sp)) {
+                            VStack(alignment: .leading, spacing: 4) {
+                                Text("\(sp.paper.year)年\(sp.paper.province)\(sp.paper.subject)")
+                                    .font(.headline)
+                                Text("\(sp.questions.count) 题 · 满分 \(Int(sp.paper.totalScore)) 分 · 时长 \(sp.paper.duration) 分钟")
+                                    .font(.subheadline).foregroundStyle(.secondary)
+                            }
+                            .frame(minHeight: 44)
+                        }
+                    }
+                }
+                Section(header: Text("说明")) {
+                    Text("其余 234 套仅有 PDF 未结构化，暂不支持在线演练，可下载 PDF 或在线预览后自行作答。客观题交卷后自动判分，主观题交卷后自评得分。")
+                        .font(.footnote).foregroundStyle(.secondary)
+                }
+            }
+            .navigationTitle("真题演练")
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) {
+                    Button("关闭") { dismiss() }
+                }
+            }
+        }
+    }
+}
+
+struct ExamView: View {
+    var paperFile: StructuredPaperFile
+    @EnvironmentObject private var favorites: FavoritesStore
+    @State private var answers: [String: String] = [:]
+    @State private var multiAnswers: [String: Set<String>] = [:]
+    @State private var submitted = false
+    @State private var selfMarks: [String: Bool] = [:]
+    @State private var remaining: Int
+    @State private var timerCancellable: AnyCancellable?
+    @State private var showSubmitConfirm = false
+    @State private var timeUp = false
+
+    init(paperFile: StructuredPaperFile) {
+        self.paperFile = paperFile
+        _remaining = State(initialValue: paperFile.paper.duration * 60)
+    }
+
+    var questions: [PracticeQuestion] {
+        paperFile.questions.map { PracticeQuestion(bank: $0, chapter: "") }
+    }
+
+    var objectiveScore: Double {
+        questions.filter { $0.isObjective }.reduce(0) { total, q in
+            let user = userAnswer(for: q)
+            return total + (q.grade(userAnswer: user) ? q.score : 0)
+        }
+    }
+
+    var subjectiveScore: Double {
+        questions.filter { !$0.isObjective }.reduce(0) { total, q in
+            (selfMarks[q.id] == true) ? total + q.score : total
+        }
+    }
+
+    var totalScore: Double { objectiveScore + subjectiveScore }
+
+    var body: some View {
+        VStack(spacing: 0) {
+            HStack {
+                Image(systemName: "timer")
+                Text("剩余 \(remaining / 60):\(String(format: "%02d", remaining % 60))")
+                    .font(.headline.monospacedDigit())
+                    .foregroundStyle(remaining <= 300 ? .red : .primary)
+                Spacer()
+                Text("满分 \(Int(paperFile.paper.totalScore)) 分")
+                    .font(.subheadline).foregroundStyle(.secondary)
+            }
+            .padding()
+            .background(Color(.secondarySystemGroupedBackground))
+            List {
+                if submitted {
+                    Section {
+                        VStack(alignment: .leading, spacing: 6) {
+                            Text("得分：\(formatNumber(totalScore)) / \(Int(paperFile.paper.totalScore))")
+                                .font(.title3.bold())
+                            Text("客观题 \(formatNumber(objectiveScore)) 分（自动判分）· 主观题 \(formatNumber(subjectiveScore)) 分（自评）")
+                                .font(.subheadline).foregroundStyle(.secondary)
+                            Text("主观题请逐题对照答案自评：点“得分”或“不得分”。")
+                                .font(.footnote).foregroundStyle(.secondary)
+                        }
+                        .padding(.vertical, 4)
+                    }
+                }
+                ForEach(questions) { q in
+                    ExamQuestionRow(question: q, answers: $answers, multiAnswers: $multiAnswers,
+                                    submitted: submitted, selfMark: Binding(
+                                        get: { selfMarks[q.id] },
+                                        set: { selfMarks[q.id] = $0 }
+                                    ))
+                }
+            }
+            .listStyle(.plain)
+            if !submitted {
+                Button("交卷") { showSubmitConfirm = true }
+                    .frame(maxWidth: .infinity, minHeight: 44)
+                    .buttonStyle(.borderedProminent)
+                    .padding()
+            }
+        }
+        .navigationTitle("\(paperFile.paper.year)年\(paperFile.paper.province)\(paperFile.paper.subject)")
+        .navigationBarTitleDisplayMode(.inline)
+        .onAppear { startTimer() }
+        .onDisappear { timerCancellable?.cancel() }
+        .alert("确认交卷？", isPresented: $showSubmitConfirm) {
+            Button("交卷", role: .destructive) { submit() }
+            Button("继续做题", role: .cancel) {}
+        } message: {
+            let answered = questions.filter { !userAnswer(for: $0).isEmpty }.count
+            Text("已作答 \(answered)/\(questions.count) 题，交卷后可查看得分与解析。")
+        }
+        .alert("时间到，已自动交卷", isPresented: $timeUp) {
+            Button("查看得分", role: .cancel) {}
+        }
+    }
+
+    private func userAnswer(for q: PracticeQuestion) -> String {
+        if q.type.contains("多选") { return (multiAnswers[q.id] ?? []).sorted().joined() }
+        return answers[q.id] ?? ""
+    }
+
+    private func startTimer() {
+        timerCancellable?.cancel()
+        timerCancellable = Timer.publish(every: 1, on: .main, in: .common).autoconnect().sink { _ in
+            if submitted { return }
+            if remaining > 0 {
+                remaining -= 1
+            } else {
+                submit()
+                timeUp = true
+            }
+        }
+    }
+
+    private func submit() {
+        submitted = true
+        timerCancellable?.cancel()
+        // 答错的客观题自动进错题集
+        for q in questions where q.isObjective {
+            if !q.grade(userAnswer: userAnswer(for: q)) {
+                favorites.addWrongQuestion(q.id)
+            }
+        }
+    }
+}
+
+struct ExamQuestionRow: View {
+    var question: PracticeQuestion
+    @Binding var answers: [String: String]
+    @Binding var multiAnswers: [String: Set<String>]
+    var submitted: Bool
+    @Binding var selfMark: Bool?
+    @State private var showAnswer = false
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            HStack {
+                Text("第 \(question.no ?? 0) 题 · \(question.type) · \(formatNumber(question.score)) 分")
+                    .font(.subheadline).foregroundStyle(.secondary)
+                Spacer()
+                if submitted && question.isObjective {
+                    let ok = question.grade(userAnswer: userAnswer)
+                    Image(systemName: ok ? "checkmark.circle.fill" : "xmark.circle.fill")
+                        .foregroundStyle(ok ? .green : .red)
+                }
+            }
+            Text(question.stem)
+            if question.isChoice {
+                ForEach(question.options, id: \.self) { opt in
+                    let letter = String(opt.prefix(1))
+                    if question.type.contains("多选") {
+                        let selected = multiAnswers[question.id]?.contains(letter) == true
+                        Button {
+                            var set = multiAnswers[question.id] ?? []
+                            if selected { set.remove(letter) } else { set.insert(letter) }
+                            multiAnswers[question.id] = set
+                        } label: {
+                            optionLabel(opt, selected: selected)
+                        }
+                        .buttonStyle(.plain)
+                        .disabled(submitted)
+                    } else {
+                        let selected = answers[question.id] == letter
+                        Button { answers[question.id] = letter } label: {
+                            optionLabel(opt, selected: selected)
+                        }
+                        .buttonStyle(.plain)
+                        .disabled(submitted)
+                    }
+                }
+            } else if question.isFill {
+                TextField("填空作答", text: Binding(
+                    get: { answers[question.id] ?? "" },
+                    set: { answers[question.id] = $0 }
+                ))
+                .textFieldStyle(.roundedBorder)
+                .frame(minHeight: 44)
+                .disabled(submitted)
+            } else {
+                TextEditor(text: Binding(
+                    get: { answers[question.id] ?? "" },
+                    set: { answers[question.id] = $0 }
+                ))
+                .frame(minHeight: 80)
+                .padding(6)
+                .background(Color(.secondarySystemGroupedBackground))
+                .clipShape(RoundedRectangle(cornerRadius: 8))
+                .disabled(submitted)
+                if submitted {
+                    HStack(spacing: 12) {
+                        Button("得分") { selfMark = true }
+                            .frame(maxWidth: .infinity, minHeight: 44)
+                            .buttonStyle(selfMark == true ? .borderedProminent : .bordered)
+                        Button("不得分") { selfMark = false }
+                            .frame(maxWidth: .infinity, minHeight: 44)
+                            .buttonStyle(selfMark == false ? .borderedProminent : .bordered)
+                    }
+                }
+            }
+            // 每题查看答案默认折叠，点击展开
+            DisclosureGroup("查看答案", isExpanded: $showAnswer) {
+                VStack(alignment: .leading, spacing: 6) {
+                    Text("答案：\(question.answer.isEmpty ? "见解析" : question.answer)")
+                    if !question.analysis.isEmpty {
+                        Text(question.analysis).font(.subheadline).foregroundStyle(.secondary)
+                    }
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(.top, 4)
+            }
+        }
+        .padding(.vertical, 6)
+    }
+
+    private var userAnswer: String {
+        if question.type.contains("多选") { return (multiAnswers[question.id] ?? []).sorted().joined() }
+        return answers[question.id] ?? ""
+    }
+
+    private func optionLabel(_ opt: String, selected: Bool) -> some View {
+        HStack(alignment: .top, spacing: 10) {
+            Image(systemName: selected ? "checkmark.circle.fill" : "circle")
+                .foregroundStyle(selected ? .blue : .secondary)
+            Text(opt).frame(maxWidth: .infinity, alignment: .leading)
+        }
+        .padding(10)
+        .background(selected ? Color.blue.opacity(0.1) : Color(.secondarySystemGroupedBackground))
+        .clipShape(RoundedRectangle(cornerRadius: 10))
+        .frame(minHeight: 44)
+    }
+}
+
+// MARK: - 考点匹配出题
+
+struct TopicMatchView: View {
+    @EnvironmentObject private var store: DataStore
+    @EnvironmentObject private var favorites: FavoritesStore
+    @Environment(\.dismiss) private var dismiss
+    @State private var keyword = ""
+    @State private var results: [(question: PracticeQuestion, score: Int)] = []
+    @State private var hasSearched = false
+    @State private var selectedIds: Set<String> = []
+    @State private var setName = ""
+    @State private var showSaveResult = false
+    @State private var saveMessage = ""
+
+    var body: some View {
+        NavigationStack {
+            VStack(spacing: 0) {
+                VStack(spacing: 10) {
+                    TextField("输入考点关键词，例如：异面直线夹角、椭圆动点、弦长", text: $keyword)
+                        .textFieldStyle(.roundedBorder)
+                        .frame(minHeight: 44)
+                    Button("匹配题目") {
+                        results = matchQuestions(keyword: keyword, pool: store.allPracticeQuestions)
+                        hasSearched = true
+                    }
+                    .frame(maxWidth: .infinity, minHeight: 44)
+                    .buttonStyle(.borderedProminent)
+                    .disabled(keyword.trimmingCharacters(in: .whitespaces).isEmpty)
+                    Text("匹配范围：向量库 119 道 + 结构化真题 215 题（共 334 道可匹配题）；仅结构化拆成题级数据的真题进匹配池，仅有 PDF 的不算。分词 + 子串 + 同义词，0 命中时给出兜底推荐。")
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                }
+                .padding()
+                if hasSearched {
+                    HStack {
+                        Text("共匹配 \(results.count) 题，已选 \(selectedIds.count) 题")
+                            .font(.subheadline).foregroundStyle(.secondary)
+                        Spacer()
+                        Button(selectedIds.count == results.count ? "取消全选" : "全选") {
+                            if selectedIds.count == results.count {
+                                selectedIds.removeAll()
+                            } else {
+                                selectedIds = Set(results.map { $0.question.id })
+                            }
+                        }
+                        .frame(minHeight: 44)
+                    }
+                    .padding(.horizontal)
+                }
+                List {
+                    if hasSearched && results.isEmpty {
+                        EmptyStateView(text: "没有匹配到题目，换个关键词试试", systemImage: "magnifyingglass")
+                    }
+ForEach(results.indices, id: \.self) { rIdx in
+let item = results[rIdx]
+let q = item.question
+                        let selected = selectedIds.contains(q.id)
+                        HStack(alignment: .top, spacing: 10) {
+                            Button {
+                                if selected { selectedIds.remove(q.id) } else { selectedIds.insert(q.id) }
+                            } label: {
+                                Image(systemName: selected ? "checkmark.square.fill" : "square")
+                                    .foregroundStyle(selected ? .blue : .secondary)
+                                    .font(.title3)
+                            }
+                            .buttonStyle(.plain)
+                            .frame(minWidth: 44, minHeight: 44)
+                            NavigationLink(destination: QuestionPracticeView(question: q)) {
+                                VStack(alignment: .leading, spacing: 4) {
+                                    HStack {
+                                        Text(q.type).font(.caption).foregroundStyle(.secondary)
+                                        Text(q.id).font(.caption).foregroundStyle(.secondary)
+                                    }
+                                    Text(q.stem).font(.subheadline).lineLimit(3)
+                                }
+                            }
+                            .buttonStyle(.plain)
+                        }
+                        .padding(.vertical, 4)
+                    }
+                }
+                .listStyle(.plain)
+                if !selectedIds.isEmpty {
+                    VStack(spacing: 8) {
+                        TextField("套题名称（可重命名）", text: $setName)
+                            .textFieldStyle(.roundedBorder)
+                            .frame(minHeight: 44)
+                        Button("一键生成套题 PDF（\(selectedIds.count) 题）") {
+                            generateSet()
+                        }
+                        .frame(maxWidth: .infinity, minHeight: 44)
+                        .buttonStyle(.borderedProminent)
+                    }
+                    .padding()
+                }
+            }
+            .navigationTitle("考点匹配出题")
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) {
+                    Button("关闭") { dismiss() }
+                }
+            }
+            .alert("合成套题", isPresented: $showSaveResult) {
+                Button("好的", role: .cancel) {}
+            } message: {
+                Text(saveMessage)
+            }
+            .onAppear {
+                setName = "考点匹配套题"
+            }
+        }
+    }
+
+    private func generateSet() {
+        let chosen = results.map { $0.question }.filter { selectedIds.contains($0.id) }
+        guard !chosen.isEmpty else { return }
+        let name = setName.trimmingCharacters(in: .whitespaces).isEmpty ? "考点匹配套题" : setName
+        guard let url = PDFBuilder.makeQuestionsPDF(title: name, questions: chosen) else {
+            saveMessage = "PDF 生成失败，请重试。"
+            showSaveResult = true
+            return
+        }
+        let set = GeneratedSet(id: UUID().uuidString, name: name,
+                               questionIds: chosen.map { $0.id },
+                               createdAt: Date(), filename: url.lastPathComponent)
+        favorites.addGeneratedSet(set)
+        saveMessage = "已生成“\(name)”（\(chosen.count) 题），存入“我的 → 合成套题”，可分享到其他软件。"
+        showSaveResult = true
+    }
+}
