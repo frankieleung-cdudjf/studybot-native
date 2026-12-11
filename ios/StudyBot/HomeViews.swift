@@ -791,6 +791,18 @@ struct PhotoSolveResultView: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
+            // v9.9 Lane C（B-V99-4）：部分 JSON 不抛错，渲染已有段并提示缺失段。
+            if !result.isComplete {
+                VStack(alignment: .leading, spacing: 8) {
+                    Label("本次解析不完整", systemImage: "exclamationmark.triangle.fill")
+                        .font(.headline)
+                    Text("缺失：\(result.missingSegments.joined(separator: "、"))。可点“重试”重新解题，或换一张更清晰的照片。")
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                }
+                .padding()
+                .glassCard(cornerRadius: 12)
+            }
             if !result.subject.isEmpty {
                 Label(result.subject, systemImage: "book.fill")
                     .font(.headline)

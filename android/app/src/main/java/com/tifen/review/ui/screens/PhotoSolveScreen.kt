@@ -209,6 +209,22 @@ fun PhotoSolveScreen(
 @Composable
 private fun PhotoSolveResultContent(result: PhotoSolveResult) {
     Column {
+        // v9.9 Lane C（B-V99-4）：部分 JSON 不抛错，渲染已有段并提示缺失段。
+        if (!result.isComplete()) {
+            Card(
+                Modifier.fillMaxWidth().padding(bottom = 12.dp),
+                colors = CardDefaults.cardColors(
+                    containerColor = MaterialTheme.colorScheme.tertiaryContainer)
+            ) {
+                Column(Modifier.padding(16.dp)) {
+                    Text("本次解析不完整", style = MaterialTheme.typography.titleMedium)
+                    Spacer(Modifier.height(8.dp))
+                    Text(
+                        "缺失：${result.missingSegments().joinToString("、")}。可点“重试”重新解题，或换一张更清晰的照片。",
+                        style = MaterialTheme.typography.bodyMedium)
+                }
+            }
+        }
         if (result.subject.isNotBlank()) {
             Text(result.subject, style = MaterialTheme.typography.titleMedium)
             Spacer(Modifier.height(12.dp))
