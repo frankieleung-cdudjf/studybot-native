@@ -850,9 +850,26 @@
       "subjective": 5,
       "totalScore": 100,
       "year": 2026
+    },
+    {
+      "answerNote": "2026 天津卷物理，12 题，60 分钟，满分 100 分。题干与解析据教师版答案 PDF 与 enjoyphysics.cn 试卷预览（https://www.enjoyphysics.cn/ShowPaper/1752）逐题核对：选择题答案 1.C 2.B 3.D 4.D 5.A 6.AB 7.BC 8.AC 与教师版答案页一致。分值据天津卷常规结构推断（非官方公布）：选择题每题 5 分（多选全对 5 分、选对不全 3 分）共 40 分；非选择题 Q9 实验 12 分、Q10 14 分、Q11 16 分、Q12 18 分，合计 100 分。Q9 为同一题号下的两个实验（机械能守恒＋电容器充放电）。Q12(3) 的 vr 公式按教师版答案解析第 19 页为准：vr=e²rS/(4m²v₀)（含 S=∫Bz²dz），公开预览页该式漏印了 S。",
+      "bundled": true,
+      "count": 12,
+      "duration": 60,
+      "file": "2026-tianjin-physics.json",
+      "id": "2026-tianjin-physics",
+      "objective": 8,
+      "paperIndexIds": [
+        "2026-TJ-physics-paper"
+      ],
+      "province": "天津",
+      "subject": "物理",
+      "subjective": 4,
+      "totalScore": 100,
+      "year": 2026
     }
   ],
-  "totalQuestions": 1511,
+  "totalQuestions": 1523,
   "updatedAt": "2026-12-11",
   "version": 4
 }
