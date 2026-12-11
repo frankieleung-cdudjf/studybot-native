@@ -78,6 +78,9 @@ import kotlinx.coroutines.delay
 
 data class Tab(val route: String, val label: String, val icon: ImageVector)
 
+/** v9.2：胶囊底部与系统导航栏的间距（8~12dp 规范内取 10dp），与 iOS 的 tabBarBottomGap 同值。 */
+private val bottomBarGap = 10.dp
+
 private val TABS = listOf(
     Tab("home", "首页", Icons.Filled.Home),
     Tab("exercises", "习题", Icons.Filled.List),
@@ -168,7 +171,12 @@ private fun MainNav() {
     val navController = rememberNavController()
     val backStack by navController.currentBackStackEntryAsState()
     val currentRoute = backStack?.destination?.route
-    val showBottomBar = TABS.any { it.route == currentRoute }
+    // v9.2：首页的册/章节/模块/考点详情与公式搜索是屏内层级（仍在 "home" 路由内，
+    // 不走 NavHost），须由 HomeScreen 上报，详情展开时同样隐藏底部胶囊；
+    // 回到五科首页（或公式面板收起）时恢复。路由级详情页（demos/browser/settings/
+    // exam/pdf）本来就不在 TABS 内，已由路由判断隐藏。
+    var homeDetailOpen by remember { mutableStateOf(false) }
+    val showBottomBar = TABS.any { it.route == currentRoute } && !homeDetailOpen
 
     // v9.1：底层铺玻璃渐变背景（与 v8.3 / iOS 同款色值），半透明胶囊与卡片有东西可透。
     GlassBackgroundBox(isDark = isSystemInDarkTheme()) {
@@ -177,11 +185,13 @@ private fun MainNav() {
         containerColor = Color.Transparent,
         bottomBar = {
             if (showBottomBar) {
-                // v9.1：悬浮液态玻璃胶囊 Tab——半透明 + 圆角 28dp + 阴影 + 选中 pill，
-                // 不再是扁平实底条；底部留 10dp 悬浮间距。
+                // v9.2：悬浮液态玻璃胶囊 Tab——半透明 + 圆角 28dp + 阴影 + 选中 pill，
+                // 不再是扁平实底条。底部间距 = 系统导航栏之上 10dp（8~12dp 规范内，取 10dp，
+                // 只加这一次）：本工程未开 edge-to-edge（targetSdk 34，无 enableEdgeToEdge），
+                // Scaffold 的 bottomBar 槽位已由系统导航栏隔开，不再叠加导航栏高度。
                 Box(
                     Modifier.fillMaxWidth()
-                        .padding(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 10.dp)
+                        .padding(start = 16.dp, end = 16.dp, top = 8.dp, bottom = bottomBarGap)
                 ) {
                     NavigationBar(
                         modifier = Modifier
@@ -218,7 +228,7 @@ private fun MainNav() {
             startDestination = "home",
             modifier = Modifier.padding(innerPadding)
         ) {
-            composable("home") { HomeScreen(onNavigate = { navController.navigate(it) }) }
+            composable("home") { HomeScreen(onNavigate = { navController.navigate(it) }, onDetailChanged = { homeDetailOpen = it }) }
             composable("exercises") { ExerciseScreen() }
             composable("textbook") { TextbookScreen(onNavigate = { navController.navigate(it) }) }
             composable("search") { SearchScreen(onNavigate = { navController.navigate(it) }) }

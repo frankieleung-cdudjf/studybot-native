@@ -286,7 +286,6 @@ struct BrowserHomeView: View {
             }
         }
         .scrollContentBackground(.hidden)
-        .floatingTabClearance()
         .background(GlassBackground())
         .navigationTitle("内置浏览器")
         .glassNavBar()
@@ -299,6 +298,7 @@ struct BrowserHomeView: View {
         } message: {
             Text(downloadMessage ?? "")
         }
+        .hideFloatingTabBarOnDetail()
     }
 
     private func openAddress() {
@@ -435,6 +435,7 @@ struct SavedQuestionsView: View {
             }
         }
         .navigationTitle(title)
+        .hideFloatingTabBarOnDetail()
     }
 }
 
@@ -458,7 +459,6 @@ PaperRowView(entry: entry, onPreview: { previewEntry = entry })
 }
 }
         .scrollContentBackground(.hidden)
-        .floatingTabClearance()
         .background(GlassBackground())
         .navigationTitle("试卷收藏")
 .sheet(item: $previewEntry) { entry in
@@ -468,6 +468,7 @@ OnlinePDFView(entry: entry)
 .navigationBarTitleDisplayMode(.inline)
 }
 }
+.hideFloatingTabBarOnDetail()
 }
 }
 
@@ -508,9 +509,9 @@ struct GeneratedSetsView: View {
             }
         }
         .scrollContentBackground(.hidden)
-        .floatingTabClearance()
         .background(GlassBackground())
         .navigationTitle("合成套题")
+        .hideFloatingTabBarOnDetail()
     }
 }
 
@@ -532,9 +533,9 @@ struct DownloadsView: View {
             }
         }
         .scrollContentBackground(.hidden)
-        .floatingTabClearance()
         .background(GlassBackground())
         .navigationTitle("下载管理")
+        .hideFloatingTabBarOnDetail()
     }
 }
 
@@ -622,9 +623,9 @@ SecureField("API Key（仅保存在本机）", text: $favorites.apiKey)
             }
         }
         .scrollContentBackground(.hidden)
-        .floatingTabClearance()
         .background(GlassBackground())
         .navigationTitle("设置")
+        .hideFloatingTabBarOnDetail()
         .alert("确认清除？", isPresented: $showClearConfirm) {
 Button("清除", role: .destructive) {
 favorites.clearLearningRecords()

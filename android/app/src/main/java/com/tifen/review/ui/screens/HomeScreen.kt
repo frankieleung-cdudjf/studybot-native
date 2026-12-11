@@ -41,6 +41,7 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -70,13 +71,19 @@ private sealed interface HomeLevel {
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun HomeScreen(onNavigate: (String) -> Unit) {
+fun HomeScreen(onNavigate: (String) -> Unit, onDetailChanged: (Boolean) -> Unit = {}) {
     val context = LocalContext.current
     var level by remember { mutableStateOf<HomeLevel>(HomeLevel.Subjects) }
     var formulaQuery by remember { mutableStateOf("") }
     var formulaOpen by remember { mutableStateOf(false) }
     var plusOpen by remember { mutableStateOf(false) }
     var photoNote by remember { mutableStateOf<String?>(null) }
+
+    // v9.2：屏内二级页（册/章节/模块/考点详情）与公式搜索面板展开时，通知 MainNav
+    // 隐藏底部胶囊；回到五科首页且公式面板收起时恢复。只上报显隐，不改导航与题库逻辑。
+    LaunchedEffect(level, formulaOpen) {
+        onDetailChanged(level != HomeLevel.Subjects || formulaOpen)
+    }
 
     val photoUri = remember {
         val file = File(context.cacheDir, "photo-solve-${System.currentTimeMillis()}.jpg")

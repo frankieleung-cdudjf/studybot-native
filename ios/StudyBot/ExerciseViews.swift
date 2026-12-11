@@ -99,7 +99,7 @@ struct DownloadablePackRow: View {
                 }
                 Spacer()
                 if downloaded {
-                    NavigationLink(destination: DownloadedPackQuestionsView(pack: pack)) {
+                    NavigationLink(destination: DownloadedPackQuestionsView(pack: pack).hideFloatingTabBarOnDetail()) {
                         Text("打开").font(.subheadline)
                     }
                     .buttonStyle(.bordered)
@@ -224,9 +224,9 @@ struct QuestionListView: View {
             }
         }
         .scrollContentBackground(.hidden)
-        .floatingTabClearance()
         .background(GlassBackground())
         .navigationTitle(title)
+        .hideFloatingTabBarOnDetail()
     }
 }
 
@@ -274,11 +274,11 @@ struct QuestionPracticeView: View {
                 .frame(maxWidth: .infinity, alignment: .leading)
             }
             .padding()
-            .floatingTabClearance()
             .background(GlassBackground())
         }
         .navigationTitle("做题")
         .navigationBarTitleDisplayMode(.inline)
+        .hideFloatingTabBarOnDetail()
     }
 
     @ViewBuilder

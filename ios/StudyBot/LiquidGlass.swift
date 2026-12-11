@@ -20,9 +20,26 @@ import UIKit
 
 /// 各 Tab 的滚动容器共用：向下滚动超过阈值收起胶囊 Tab，向上滚动或回到顶部展开。
 /// List / ScrollView 均可挂 .tabBarAutoHide()；收不到滚动事件时默认保持展开（安全回退）。
+///
+/// v9.2：再管“二级详情页隐藏”。本 App 没有原生 TabView（ContentView 是 ZStack +
+/// 悬浮胶囊，见 StudyBotApp.swift），所以 toolbar(.hidden, for: .tabBar) 不生效，
+/// 必须用共享状态控制胶囊显隐：详情页挂 .hideFloatingTabBarOnDetail()，出现时登记、
+/// 消失时注销；任一详情页在栈上胶囊即隐藏，回到一级 Tab 页即恢复。
+/// 用 Set<UUID> 而不用计数器：同一修饰符重复触发 onAppear/onDisappear 时去重，
+/// 不会把计数顶偏、也不会因一次多余的消失把胶囊提前放出来。
 final class TabBarVisibility: ObservableObject {
     @Published var isHidden = false
+    @Published private(set) var detailPresenters: Set<UUID> = []
     private var lastOffset: CGFloat = 0
+
+    /// 任一二级详情页在栈上
+    var isDetailPresented: Bool { !detailPresenters.isEmpty }
+
+    /// 胶囊是否隐藏：滚动收起，或有详情页在栈上
+    var isTabBarHidden: Bool { isHidden || isDetailPresented }
+
+    func presentDetail(_ id: UUID) { detailPresenters.insert(id) }
+    func dismissDetail(_ id: UUID) { detailPresenters.remove(id) }
 
     func update(offsetY: CGFloat) {
         if offsetY <= 8 {
@@ -43,6 +60,21 @@ struct TabBarAutoHideModifier: ViewModifier {
         content.onScrollGeometryChange(for: CGFloat.self, of: { $0.contentOffset.y }) { _, newValue in
             visibility.update(offsetY: newValue)
         }
+    }
+}
+
+/// 二级详情页隐藏胶囊：挂在详情页根视图上。出现登记、消失注销（Set 去重）；
+/// 嵌套压栈（详情页里再进详情页）仍保持隐藏，逐级返回时逐个注销、回到一级页恢复。
+/// 只做显隐登记，不改页面业务、不动页面布局；详情页底部不再留 Tab 栏空位，
+/// 需把该页自己的 .floatingTabClearance() 一并去掉（见各详情页）。
+struct HideFloatingTabBarOnDetailModifier: ViewModifier {
+    @EnvironmentObject private var visibility: TabBarVisibility
+    @State private var id = UUID()
+
+    func body(content: Content) -> some View {
+        content
+            .onAppear { visibility.presentDetail(id) }
+            .onDisappear { visibility.dismissDetail(id) }
     }
 }
 
@@ -268,7 +300,9 @@ extension View {
         modifier(GlassFieldModifier())
     }
 
-    /// 内容区底部为悬浮胶囊 Tab 栏留空（高度来自 DeviceAdapt，不写死像素）
+    /// 内容区底部为悬浮胶囊 Tab 栏留空（高度来自 DeviceAdapt，不写死像素）。
+    /// 只用在一级 Tab 页；二级详情页挂 .hideFloatingTabBarOnDetail() 后胶囊已隐藏，
+    /// 不得再留空（否则详情页底部多一段死空间）。
     func floatingTabClearance() -> some View {
         safeAreaInset(edge: .bottom, spacing: 0) {
             Color.clear.frame(height: DeviceAdapt.tabBarClearance)
@@ -278,6 +312,12 @@ extension View {
     /// 挂在根部 ScrollView / List 上：向下滚动收起胶囊 Tab，向上滚动展开
     func tabBarAutoHide() -> some View {
         modifier(TabBarAutoHideModifier())
+    }
+
+    /// 挂在二级详情页根视图上：进入隐藏胶囊 Tab 栏，返回一级 Tab 页时恢复。
+    /// 嵌套压栈时保持隐藏（Set 去重登记，见 TabBarVisibility）。
+    func hideFloatingTabBarOnDetail() -> some View {
+        modifier(HideFloatingTabBarOnDetailModifier())
     }
 
     /// 导航栏玻璃化（与 GlassTheme.configureGlassAppearance() 的 UIKit 外观互补）
