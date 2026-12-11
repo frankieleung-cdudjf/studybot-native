@@ -53,7 +53,7 @@ check("iOS 换图清空旧结果", has(HOME, r"result = nil\s*\n\s*solveError = 
 
 print("== v99 新增（B-V99-1~B-V99-5 + 覆盖缺口） ==")
 check("B-V99-1 豆包空 base64 不发图",
-      has(SWIFT, r"if isDoubao, let b64 = imageBase64, !b64\.isEmpty"))
+      has(SWIFT, r"if isDoubao, let b64 = imageBase64, !b64\.isBlank"))
 check("B-V99-2 保留 trim（Key 先 trim 再比哨兵）",
       has(SWIFT, r"let key = apiKey\.trimmingCharacters"))
 check("B-V99-3 零尺寸守卫（solve 抛读取照片失败）",
@@ -82,6 +82,20 @@ check("mockResultFor 覆盖 6 题型", all(
     has(SWIFT, rf'case "{t}":') for t in ["选择", "填空", "证明", "实验", "作图描述"]))
 check("二面角模拟结论 −√6/3（回归锚点在 JVM 侧断言，iOS 侧确认 mock 结构）",
       has(SWIFT, r"mockResult\(\)"))
+
+print("== v927 Lane D（三处 iOS/安卓相邻差异修复） ==")
+check("v927 isBlank 口径辅助（String.isBlank）",
+      has(SWIFT, r"var isBlank: Bool \{ trimmingCharacters\(in: \.whitespacesAndNewlines\)\.isEmpty \}"))
+check("v927 isComplete 字符串段用 isBlank",
+      has(SWIFT, r"!question\.isBlank && !subject\.isBlank && !analysis\.isBlank")
+      and has(SWIFT, r"!conclusion\.isBlank && !scorePoints\.isEmpty"))
+check("v927 missingSegments 字符串段用 isBlank",
+      has(SWIFT, r"if question\.isBlank \{ missing\.append\(\"识别题干\"\) \}")
+      and has(SWIFT, r"if conclusion\.isBlank \{ missing\.append\(\"结论\"\) \}"))
+check("v927 isComplete/missingSegments 不再对字符串段用 isEmpty",
+      not has(SWIFT, r"!question\.isEmpty") and not has(SWIFT, r"if question\.isEmpty \{ missing"))
+check("v927 model 回填在哨兵之前（与安卓顺序一致）",
+      SWIFT.index("let modelId = model.trimmingCharacters") < SWIFT.index("if key == mockSentinelKey"))
 
 print(f"\n{passed} passed, {failed} failed")
 sys.exit(1 if failed else 0)

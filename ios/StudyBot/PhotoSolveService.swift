@@ -19,6 +19,13 @@ import Vision
 
 // MARK: - 结果模型（高考答题卡标准）
 
+/// 与 Kotlin `String.isBlank()` 同口径：空串或全空白字符。
+/// Swift 只有 `isEmpty`；拍照解题的完整性判定与豆包发图条件须用 blank 口径
+/// （v9.27 Lane D：与安卓 `isNotBlank` / `isNullOrBlank` 对齐）。
+private extension String {
+    var isBlank: Bool { trimmingCharacters(in: .whitespacesAndNewlines).isEmpty }
+}
+
 struct PhotoSolveResult: Codable, Equatable {
     var question: String
     var subject: String
@@ -49,19 +56,23 @@ struct PhotoSolveResult: Codable, Equatable {
 
     /// v9.9 Lane C（B-V99-4）：七段全部非空才算完整；部分 JSON 只缺个别段时
     /// 不抛错——UI 渲染已有段并提示缺失段（见 missingSegments），供测试与 UI 断言。
+    /// v9.27 Lane D：字符串段用 isBlank 口径（与安卓 isNotBlank 对齐）；
+    /// 纯空白字段判缺失，不再判“完整”。数组段仍用 isEmpty（安卓 isNotEmpty，
+    /// 解析时空白元素已滤除）。
     var isComplete: Bool {
-        !question.isEmpty && !subject.isEmpty && !analysis.isEmpty && !solutionSteps.isEmpty
-            && !conclusion.isEmpty && !scorePoints.isEmpty && !pitfalls.isEmpty
+        !question.isBlank && !subject.isBlank && !analysis.isBlank && !solutionSteps.isEmpty
+            && !conclusion.isBlank && !scorePoints.isEmpty && !pitfalls.isEmpty
     }
 
     /// 缺失的段名（中文），供 UI 提示“本次解析缺失：得分点、易错点”等。
+    /// v9.27 Lane D：字符串段用 isBlank 口径，与安卓 missingSegments 对齐。
     var missingSegments: [String] {
         var missing: [String] = []
-        if question.isEmpty { missing.append("识别题干") }
-        if subject.isEmpty { missing.append("学科") }
-        if analysis.isEmpty { missing.append("思路分析") }
+        if question.isBlank { missing.append("识别题干") }
+        if subject.isBlank { missing.append("学科") }
+        if analysis.isBlank { missing.append("思路分析") }
         if solutionSteps.isEmpty { missing.append("完整解答") }
-        if conclusion.isEmpty { missing.append("结论") }
+        if conclusion.isBlank { missing.append("结论") }
         if scorePoints.isEmpty { missing.append("得分点") }
         if pitfalls.isEmpty { missing.append("易错点") }
         return missing
@@ -184,6 +195,11 @@ enum PhotoSolveService {
         guard image.size.width > 0, image.size.height > 0 else {
             throw PhotoSolveError.badResponse("读取照片失败")
         }
+        // v9.27 Lane D：model 回填移到哨兵之前，与安卓 PhotoSolveService.solve()
+        // 顺序一致（key trim → 空 Key → model 回填 → 图片守卫 → 哨兵 → OCR 门）；
+        // mock 路不使用 model，无行为影响，仅对齐顺序。
+        let modelId = model.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+            ? defaultModel(for: provider) : model.trimmingCharacters(in: .whitespacesAndNewlines)
         if key == mockSentinelKey {
             // v9.7 Lane 3：模拟路径同样走压缩步骤（只验证图片可处理，不发请求），
             // 再返回模拟结果；OCR 与在线调用仍由模拟返回代替。
@@ -192,8 +208,6 @@ enum PhotoSolveService {
             try await Task.sleep(nanoseconds: 800_000_000)
             return mockResult()
         }
-        let modelId = model.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
-            ? defaultModel(for: provider) : model.trimmingCharacters(in: .whitespacesAndNewlines)
         let normalized = normalizedImage(image)
         let ocrText = (try? await recognizeText(in: normalized)) ?? ""
         let isDoubao = provider == "豆包"
@@ -284,7 +298,9 @@ enum PhotoSolveService {
         var userContent: [[String: Any]] = []
         // v9.9 Lane C（B-V99-1）：豆包只有图片 base64 非空才发图；空串时退化为纯文字，
         // 绝不拼 "data:image/jpeg;base64," 空 image_url 发出（与安卓同款）。
-        if isDoubao, let b64 = imageBase64, !b64.isEmpty {
+        // v9.27 Lane D：改用 isBlank 口径（与安卓 isNullOrBlank 对齐）；纯空白串
+        // base64 同样退化为纯文字，不发空 image_url。
+        if isDoubao, let b64 = imageBase64, !b64.isBlank {
             userContent.append([
                 "type": "image_url",
                 "image_url": ["url": "data:image/jpeg;base64,\(b64)"]
