@@ -1,533 +1,679 @@
 {
-  "batch": "v9.4-C-batch3",
-  "excluded": [
-    {
-      "paper": "广东高考英语模拟卷05（黄金卷）",
-      "reason": "教辅拼卷（荔湾区调研卷与湘豫名校联考卷拼合），非单场真实考试，不计入模拟卷库"
-    },
-    {
-      "paper": "2026-2027学年广州市高三开学模拟语文",
-      "reason": "2027届（2026-2027学年），超出 2022-2026 范围"
-    }
-  ],
-  "gaps": [
-    "2026 年高三卷：本批新增 4 套（石景山一模语文已结构化 22 题；海淀查漏补缺英语已结构化 44 题；长沙一模物理、延庆一模语文仅进搜索库，未结构化）；2026 年数学、化学、生物、地理高三卷尚未入库",
-    "2025 年高三卷：11 套（语文 3、数学 2、英语 1、物理 1、化学 2、生物 1、地理 1），仅语文 22 题、数学 12 题、物理 18 题结构化",
-    "2024 年高三卷：3 套（海淀一模语文已结构化 22 题；广州三模化学、地理仅试题、无公开答案文件，未结构化）；2024 年英语、物理、生物高三卷尚未入库",
-    "2022-2023 年各科模拟卷：尚未开始，需后续批次按 2024 高三卷 → 高一高二卷 → 2022-2023 卷顺序入库",
-    "2025-2026 年高一、高二模拟卷：仍为零",
-    "化学、生物、地理 3 科：可匹配题数仍为 0，缺口最大；化学/地理两套广州三模卷因无公开答案文件暂未结构化，待找到答案后补拆",
-    "答案文件：18 套中有独立答案直链的仍仅 2 套（海淀一模数学、海淀一模语文合刊），其余答案或合刊于同一文件、或仅见于来源页、或未找到公开答案文件；本批新增的 2 套结构化卷答案均刊于来源页，无独立直链",
-    "付费墙内试卷：学科网、菁优网、21世纪教育网、百度文库、网盘合集、学科云 VIP 等渠道均未采用（付费/需积分/需登录），其覆盖的大量模拟卷暂无法入库；2026 届东北三省三校一模物理因学科云 VIP 付费墙未入库",
-    "与每科 5000 道目标的差距：语文 44/5000，数学 12/5000，英语 44/5000，物理 18/5000，化学 0/5000，生物 0/5000，地理 0/5000；合计结构化 118/35000"
-  ],
-  "papers": [
-    {
-      "answerFile": null,
-      "credibility": "公开转载",
-      "duration": 120,
-      "examType": "mock",
-      "grade": "高三",
-      "id": "mock-2025-guangzhou-math",
-      "note": "广州一模（普通高中毕业班综合测试一）；试卷与答案解析合刊于同一来源文件；12题已结构化进考点匹配池",
-      "paperFile": {
-        "filename": "2025年广东省广州市高三数学模拟卷.pdf",
-        "sourceName": "DOC985文库",
-        "sourceUrl": "https://www.doc985.com/doc/349667.html",
-        "url": null
-      },
-      "province": "广东省广州市",
-      "questionCount": 12,
-      "structure": {
-        "objective": 11,
-        "subjective": 8
-      },
-      "structuredFile": "2025-guangzhou-math.json",
-      "subject": "数学",
-      "title": "2025年广东省广州市高三数学模拟卷",
-      "totalScore": 150,
-      "year": 2025
-    },
-    {
-      "answerFile": {
-        "filename": "2025年北京市海淀区高三数学模拟卷答案解析.pdf",
-        "sourceName": "北京题库服务号",
-        "sourceUrl": "https://cdn.xschu.com/zixunzhan/17441827608362025北京海淀高三一模数学答案.pdf",
-        "url": "https://cdn.xschu.com/zixunzhan/17441827608362025北京海淀高三一模数学答案.pdf"
-      },
-      "credibility": "公开转载",
-      "duration": 120,
-      "examType": "mock",
-      "grade": "高三",
-      "id": "mock-2025-haidian-math",
-      "note": "海淀一模（期中练习）；答案解析为独立文件，App内可下载",
-      "paperFile": {
-        "filename": "2025年北京市海淀区高三数学模拟卷.pdf",
-        "sourceName": "DOC985文库",
-        "sourceUrl": "https://www.doc985.com/doc/349631.html",
-        "url": null
-      },
-      "province": "北京市海淀区",
-      "questionCount": 0,
-      "structure": {
-        "objective": 15,
-        "subjective": 6
-      },
-      "structuredFile": null,
-      "subject": "数学",
-      "title": "2025年北京市海淀区高三数学模拟卷",
-      "totalScore": 150,
-      "year": 2025
-    },
-    {
-      "answerFile": null,
-      "credibility": "公开转载",
-      "duration": 90,
-      "examType": "mock",
-      "grade": "高三",
-      "id": "mock-2025-haidian-physics",
-      "note": "海淀一模；18题已结构化进考点匹配池（答案为据题重算核验）；暂无公开答案文件",
-      "paperFile": {
-        "filename": "2025年北京市海淀区高三物理模拟卷.pdf",
-        "sourceName": "北京题库服务号",
-        "sourceUrl": "https://cdn.xschu.com/zixunzhan/17442524341532025北京海淀高三一模物理.pdf",
-        "url": "https://cdn.xschu.com/zixunzhan/17442524341532025北京海淀高三一模物理.pdf"
-      },
-      "province": "北京市海淀区",
-      "questionCount": 18,
-      "structure": {
-        "objective": 14,
-        "subjective": 6
-      },
-      "structuredFile": "2025-haidian-physics.json",
-      "subject": "物理",
-      "title": "2025年北京市海淀区高三物理模拟卷",
-      "totalScore": 100,
-      "year": 2025
-    },
-    {
-      "answerFile": null,
-      "credibility": "公开转载",
-      "duration": 90,
-      "examType": "mock",
-      "grade": "高三",
-      "id": "mock-2025-haidian-geo",
-      "note": "海淀一模；试卷与答案合刊于同一PDF",
-      "paperFile": {
-        "filename": "2025年北京市海淀区高三地理模拟卷.pdf",
-        "sourceName": "北京高考在线",
-        "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/17445323908882025北京海淀高三一模地理试题及答案.pdf",
-        "url": "https://cdn.gaokzx.com/zixunzhan/17445323908882025北京海淀高三一模地理试题及答案.pdf"
-      },
-      "province": "北京市海淀区",
-      "questionCount": 0,
-      "structure": {
-        "objective": 15,
-        "subjective": 5
-      },
-      "structuredFile": null,
-      "subject": "地理",
-      "title": "2025年北京市海淀区高三地理模拟卷",
-      "totalScore": 100,
-      "year": 2025
-    },
-    {
-      "answerFile": null,
-      "credibility": "公开转载",
-      "duration": 90,
-      "examType": "mock",
-      "grade": "高三",
-      "id": "mock-2025-haidian-bio",
-      "note": "海淀一模；暂无公开答案文件",
-      "paperFile": {
-        "filename": "2025年北京市海淀区高三生物模拟卷.pdf",
-        "sourceName": "北京题库服务号",
-        "sourceUrl": "https://cdn.xschu.com/zixunzhan/17446189157302025北京海淀高三一模生物.pdf",
-        "url": "https://cdn.xschu.com/zixunzhan/17446189157302025北京海淀高三一模生物.pdf"
-      },
-      "province": "北京市海淀区",
-      "questionCount": 0,
-      "structure": {
-        "objective": 15,
-        "subjective": 6
-      },
-      "structuredFile": null,
-      "subject": "生物",
-      "title": "2025年北京市海淀区高三生物模拟卷",
-      "totalScore": 100,
-      "year": 2025
-    },
-    {
-      "answerFile": null,
-      "credibility": "公开转载",
-      "duration": 120,
-      "examType": "mock",
-      "grade": "高三",
-      "id": "mock-2025-guangzhou-english",
-      "note": "广州一模；试卷与参考答案见来源页（PDF版下载）",
-      "paperFile": {
-        "filename": "2025年广东省广州市高三英语模拟卷.pdf",
-        "sourceName": "高考直通车",
-        "sourceUrl": "https://app.gaokaozhitongche.com/newsexam/h/dgX1ajzD",
-        "url": null
-      },
-      "province": "广东省广州市",
-      "questionCount": 0,
-      "structure": null,
-      "structuredFile": null,
-      "subject": "英语",
-      "title": "2025年广东省广州市高三英语模拟卷",
-      "totalScore": 120,
-      "year": 2025
-    },
-    {
-      "answerFile": null,
-      "credibility": "公开转载",
-      "duration": 75,
-      "examType": "mock",
-      "grade": "高三",
-      "id": "mock-2025-guangdong-chem-01",
-      "note": "广东省普通高中毕业班调研考试（一）（广东一调），广东省高考研究会命题；仅试题，暂无公开答案文件",
-      "paperFile": {
-        "filename": "2025年广东省高三化学模拟卷.pdf",
-        "sourceName": "DOC985文库",
-        "sourceUrl": "https://www.doc985.com/doc/353783.html",
-        "url": null
-      },
-      "province": "广东省",
-      "questionCount": 0,
-      "structure": {
-        "objective": 16,
-        "subjective": 4
-      },
-      "structuredFile": null,
-      "subject": "化学",
-      "title": "2025年广东省高三化学模拟卷",
-      "totalScore": 100,
-      "year": 2025
-    },
-    {
-      "answerFile": null,
-      "credibility": "公开转载",
-      "duration": null,
-      "examType": "mock",
-      "grade": "高三",
-      "id": "mock-2025-guangdong-chem-02",
-      "note": "2024-2025学年下学期广东省三校（诺德安达、金石实验、英广实验）二月第一次模拟考试；暂无公开答案文件",
-      "paperFile": {
-        "filename": "2025年广东省高三化学模拟卷（三校二月一模）.pdf",
-        "sourceName": "DOC985文库",
-        "sourceUrl": "https://www.doc985.com/doc/353778.html",
-        "url": null
-      },
-      "province": "广东省",
-      "questionCount": 0,
-      "structure": {
-        "objective": 16,
-        "subjective": null
-      },
-      "structuredFile": null,
-      "subject": "化学",
-      "title": "2025年广东省高三化学模拟卷（三校二月一模）",
-      "totalScore": null,
-      "year": 2025
-    },
-    {
-      "answerFile": null,
-      "credibility": "公开转载",
-      "duration": null,
-      "examType": "mock",
-      "grade": "高三",
-      "id": "mock-2025-guangzhou-chinese-02",
-      "note": "广州市2025届高三下学期综合测试（二）；试卷与参考答案见来源页免费下载",
-      "paperFile": {
-        "filename": "2025年广东省广州市高三语文模拟卷（二模）.pdf",
-        "sourceName": "免费教学资料（intowz）",
-        "sourceUrl": "https://www.intowz.com/page/25-04-29/216287.html",
-        "url": null
-      },
-      "province": "广东省广州市",
-      "questionCount": 0,
-      "structure": null,
-      "structuredFile": null,
-      "subject": "语文",
-      "title": "2025年广东省广州市高三语文模拟卷（二模）",
-      "totalScore": null,
-      "year": 2025
-    },
-    {
-      "answerFile": null,
-      "credibility": "公开转载",
-      "duration": 150,
-      "examType": "mock",
-      "grade": "高三",
-      "id": "mock-2025-haidian-chinese",
-      "note": "海淀一模；试卷与答案见来源页免费下载（zip）",
-      "paperFile": {
-        "filename": "2025年北京市海淀区高三语文模拟卷.pdf",
-        "sourceName": "免费教学资料（intowz）",
-        "sourceUrl": "https://www.intowz.com/page/25-04-08/215808.html",
-        "url": null
-      },
-      "province": "北京市海淀区",
-      "questionCount": 0,
-      "structure": null,
-      "structuredFile": null,
-      "subject": "语文",
-      "title": "2025年北京市海淀区高三语文模拟卷",
-      "totalScore": 150,
-      "year": 2025
-    },
-    {
-      "answerFile": null,
-      "credibility": "公开转载",
-      "duration": 150,
-      "examType": "mock",
-      "grade": "高三",
-      "id": "mock-2025-guangzhou-chinese-00",
-      "note": "2026届高三上期12月调研测试（零模），2025年12月；试题与教师版解析见来源页",
-      "paperFile": {
-        "filename": "2025年广东省广州市高三语文模拟卷（2026届零模）.pdf",
-        "sourceName": "夜雨聆风学习网",
-        "sourceUrl": "https://www.yeyulingfeng.com/wendang/91311475.html",
-        "url": null
-      },
-      "province": "广东省广州市",
-      "questionCount": 0,
-      "structure": null,
-      "structuredFile": null,
-      "subject": "语文",
-      "title": "2025年广东省广州市高三语文模拟卷（2026届零模）",
-      "totalScore": 150,
-      "year": 2025
-    },
-    {
-      "answerFile": {
-        "filename": "2024年北京市海淀区高三语文模拟卷（一模）试题及答案.pdf",
-        "sourceName": "北京高考在线",
-        "sourceUrl": "https://cdn.gaokzx.com/17126261966942024%E5%8C%97%E4%BA%AC%E6%B5%B7%E6%B7%80%E9%AB%98%E4%B8%89%E4%B8%80%E6%A8%A1%E8%AF%AD%E6%96%87%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
-        "url": "https://cdn.gaokzx.com/17126261966942024%E5%8C%97%E4%BA%AC%E6%B5%B7%E6%B7%80%E9%AB%98%E4%B8%89%E4%B8%80%E6%A8%A1%E8%AF%AD%E6%96%87%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf"
-      },
-      "credibility": "公开转载",
-      "duration": 150,
-      "examType": "mock",
-      "grade": "高三",
-      "id": "mock-2024-haidian-chinese",
-      "note": "海淀一模（2024.04）；试卷与参考答案合刊于同一来源文件；22题已结构化进考点匹配池",
-      "paperFile": {
-        "filename": "2024年北京市海淀区高三语文模拟卷（一模）.pdf",
-        "sourceName": "北京高考在线",
-        "sourceUrl": "https://cdn.gaokzx.com/17126261966942024%E5%8C%97%E4%BA%AC%E6%B5%B7%E6%B7%80%E9%AB%98%E4%B8%89%E4%B8%80%E6%A8%A1%E8%AF%AD%E6%96%87%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
-        "url": "https://cdn.gaokzx.com/17126261966942024%E5%8C%97%E4%BA%AC%E6%B5%B7%E6%B7%80%E9%AB%98%E4%B8%89%E4%B8%80%E6%A8%A1%E8%AF%AD%E6%96%87%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf"
-      },
-      "province": "北京市海淀区",
-      "questionCount": 22,
-      "structure": {
-        "objective": 12,
-        "subjective": 10
-      },
-      "structuredFile": "2024-haidian-chinese.json",
-      "subject": "语文",
-      "title": "2024年北京市海淀区高三语文模拟卷（一模）",
-      "totalScore": 150,
-      "year": 2024
-    },
-    {
-      "answerFile": null,
-      "credibility": "公开转载",
-      "duration": 75,
-      "examType": "mock",
-      "grade": "高三",
-      "id": "mock-2024-guangzhou-chem",
-      "note": "广州市普通高中毕业班冲刺训练题（一）（广州三模）；仅试题，暂无公开答案文件，未结构化",
-      "paperFile": {
-        "filename": "2024年广东省广州市高三化学模拟卷（冲刺训练一）.pdf",
-        "sourceName": "衡水名师卷（zizzs CDN）",
-        "sourceUrl": "https://cdn.zizzs.com/17162566661062024%E5%B9%B4%E5%B9%BF%E5%B7%9E%E4%B8%89%E6%A8%A1%E5%8C%96%E5%AD%A6%E8%AF%95%E9%A2%98.pdf",
-        "url": "https://cdn.zizzs.com/17162566661062024%E5%B9%B4%E5%B9%BF%E5%B7%9E%E4%B8%89%E6%A8%A1%E5%8C%96%E5%AD%A6%E8%AF%95%E9%A2%98.pdf"
-      },
-      "province": "广东省广州市",
-      "questionCount": 0,
-      "structure": {
-        "objective": 16,
-        "subjective": 4
-      },
-      "structuredFile": null,
-      "subject": "化学",
-      "title": "2024年广东省广州市高三化学模拟卷（冲刺训练一）",
-      "totalScore": 100,
-      "year": 2024
-    },
-    {
-      "answerFile": null,
-      "credibility": "公开转载",
-      "duration": 75,
-      "examType": "mock",
-      "grade": "高三",
-      "id": "mock-2024-guangzhou-geo",
-      "note": "广州市普通高中毕业班5月冲刺训练（广州三模）；仅试题，暂无公开答案文件，未结构化；多图题",
-      "paperFile": {
-        "filename": "2024年广东省广州市高三地理模拟卷（5月冲刺训练）.pdf",
-        "sourceName": "衡水名师卷（zizzs CDN）",
-        "sourceUrl": "https://cdn.zizzs.com/1716098422476%E5%B9%BF%E5%B7%9E%E4%B8%89%E6%A8%A1%E5%9C%B0%E7%90%86%E8%AF%95%E9%A2%98.pdf",
-        "url": "https://cdn.zizzs.com/1716098422476%E5%B9%BF%E5%B7%9E%E4%B8%89%E6%A8%A1%E5%9C%B0%E7%90%86%E8%AF%95%E9%A2%98.pdf"
-      },
-      "province": "广东省广州市",
-      "questionCount": 0,
-      "structure": {
-        "objective": 16,
-        "subjective": 3
-      },
-      "structuredFile": null,
-      "subject": "地理",
-      "title": "2024年广东省广州市高三地理模拟卷（5月冲刺训练）",
-      "totalScore": 100,
-      "year": 2024
-    },
-    {
-      "id": "mock-2026-shijingshan-chinese",
-      "title": "2026年北京市石景山区高三语文模拟卷（一模）",
-      "province": "北京市石景山区",
-      "year": 2026,
-      "subject": "语文",
-      "grade": "高三",
-      "examType": "mock",
-      "duration": 150,
-      "totalScore": 150,
-      "structure": {
-        "objective": 12,
-        "subjective": 10
-      },
-      "questionCount": 22,
-      "structuredFile": "2026-shijingshan-chinese.json",
-      "paperFile": {
-        "filename": "2026年北京市石景山区高三语文模拟卷.pdf",
-        "sourceName": "高考题库",
-        "sourceUrl": "https://www.gaokaotiku.com/proxy-pdf.php?id=55117",
-        "url": null
-      },
-      "answerFile": null,
-      "credibility": "公开转载",
-      "note": "石景山一模；试卷与参考答案刊于同一来源页，22题已结构化进考点匹配池"
-    },
-    {
-      "id": "mock-2026-haidian-english",
-      "title": "2026年北京市海淀区高三英语模拟卷（查漏补缺）",
-      "province": "北京市海淀区",
-      "year": 2026,
-      "subject": "英语",
-      "grade": "高三",
-      "examType": "mock",
-      "duration": 100,
-      "totalScore": 100,
-      "structure": {
-        "objective": 29,
-        "subjective": 15
-      },
-      "questionCount": 44,
-      "structuredFile": "2026-haidian-english.json",
-      "paperFile": {
-        "filename": "2026年北京市海淀区高三英语模拟卷.pdf",
-        "sourceName": "高考题库",
-        "sourceUrl": "https://www.gaokaotiku.com/proxy-pdf.php?id=59072",
-        "url": null
-      },
-      "answerFile": null,
-      "credibility": "公开转载",
-      "note": "海淀高三查漏补缺练习；试卷与参考答案刊于同一来源页，44题已结构化进考点匹配池；时长未见于来源页，按北京卷英语常规100分钟计"
-    },
-    {
-      "id": "mock-2026-changsha-physics",
-      "title": "2026年湖南省长沙市高三物理模拟卷（一模）",
-      "province": "湖南省长沙市",
-      "year": 2026,
-      "subject": "物理",
-      "grade": "高三",
-      "examType": "mock",
-      "duration": 75,
-      "totalScore": 100,
-      "structure": {
-        "objective": 10,
-        "subjective": 5
-      },
-      "questionCount": 0,
-      "structuredFile": null,
-      "paperFile": {
-        "filename": "2026年湖南省长沙市高三物理模拟卷.pdf",
-        "sourceName": "sjds.net",
-        "sourceUrl": "https://www.sjds.net/a/465087.html",
-        "url": null
-      },
-      "answerFile": null,
-      "credibility": "公开转载",
-      "note": "长沙一模；来源页含完整试题与参考答案，未结构化（待后续批次拆题）"
-    },
-    {
-      "id": "mock-2026-yanqing-chinese",
-      "title": "2026年北京市延庆区高三语文模拟卷（一模）",
-      "province": "北京市延庆区",
-      "year": 2026,
-      "subject": "语文",
-      "grade": "高三",
-      "examType": "mock",
-      "duration": 150,
-      "totalScore": 150,
-      "structure": {
-        "objective": 12,
-        "subjective": 10
-      },
-      "questionCount": 0,
-      "structuredFile": null,
-      "paperFile": {
-        "filename": "2026年北京市延庆区高三语文模拟卷.pdf",
-        "sourceName": "高考题库",
-        "sourceUrl": "https://www.gaokaotiku.com/proxy-pdf.php?id=55110",
-        "url": null
-      },
-      "answerFile": null,
-      "credibility": "公开转载",
-      "note": "延庆一模；来源页含完整试题与参考答案，未结构化（待后续批次拆题）"
-    }
-  ],
-  "perSubject": {
-    "语文": {
-      "papers": 5,
-      "structured": 44
-    },
-    "数学": {
-      "papers": 2,
-      "structured": 12
-    },
-    "英语": {
-      "papers": 2,
-      "structured": 44
-    },
-    "物理": {
-      "papers": 2,
-      "structured": 18
-    },
-    "化学": {
-      "papers": 3,
-      "structured": 0
-    },
-    "生物": {
-      "papers": 1,
-      "structured": 0
-    },
-    "地理": {
-      "papers": 2,
-      "structured": 0
-    }
+ "batch": "v9.6-merge (v9.4-C-batch3 + v9.5-mock)",
+ "excluded": [
+  {
+   "paper": "广东高考英语模拟卷05（黄金卷）",
+   "reason": "教辅拼卷（荔湾区调研卷与湘豫名校联考卷拼合），非单场真实考试，不计入模拟卷库"
   },
-  "scope": "2022-2026年全国各地高中模拟试卷，7科（语数英物化生地），高一至高三",
-  "targetPerSubject": 5000,
-  "totals": {
-    "papers": 18,
-    "structuredPapers": 5,
-    "structuredQuestions": 118,
-    "directPdfUrls": 7,
-    "searchIndexEntries": 21
+  {
+   "paper": "2026-2027学年广州市高三开学模拟语文",
+   "reason": "2027届（2026-2027学年），超出 2022-2026 范围"
   },
-  "updatedAt": "2026-12-11",
-  "version": 2
+  {
+   "paper": "2024年北京市海淀区高三地理/物理查漏补缺专项练习",
+   "reason": "查漏补缺专项练习（分科专题汇编），非单场真实考试，不计入模拟卷库"
+  },
+  {
+   "paper": "2024年北京高三一模生物汇编（book118）/化学汇编（gaokaotiku）",
+   "reason": "多区一模题按考点汇编，非单场真实试卷，不计入模拟卷库"
+  },
+  {
+   "paper": "广东实验中学2025-2026学年高一上学期期末考试生物试卷（21世纪教育网）",
+   "reason": "21世纪教育网付费墙内，未采用"
+  },
+  {
+   "paper": "2025-2026学年广州高一期末卷（时而学微信小程序）",
+   "reason": "需微信小程序内取卷，无公开直链/来源页可验证，未入库"
+  }
+ ],
+ "gaps": [
+  "2026 年高三卷：本批新增 4 套（石景山一模语文已结构化 22 题；海淀查漏补缺英语已结构化 44 题；长沙一模物理、延庆一模语文仅进搜索库，未结构化）；2026 年数学、化学、生物、地理高三卷尚未入库",
+  "2025 年高三卷：11 套（语文 3、数学 2、英语 1、物理 1、化学 2、生物 1、地理 1），仅语文 22 题、数学 12 题、物理 18 题结构化",
+  "2024 年高三卷：7 套（海淀一模语文已结构化 22 题；石景山一模生物已结构化 11 题；西城一模地理已结构化 18 题；广州三模地理已结构化 17 题；广州三模化学、广州三模生物、海淀一模化学仅索引，其中广州三模化学/生物与海淀一模化学的独立答案文件已补齐）；2024 年英语、物理高三卷尚未入库",
+  "2024年高三卷（v9.5-mock 批）：本批新增4套（石景山一模生物已结构化11题、西城一模地理已结构化18题、广州三模地理已结构化17题、海淀一模化学仅索引）；广州三模化学、生物的独立答案文件已补齐（此前缺口已关闭），但化学题干依赖结构式/装置图、生物试题无独立直链，两科暂未结构化；2024年海淀一模物理、英语、生物与广州三模英语/语文（二）等卷未找到公开直链，尚未入库",
+  "2025-2026年高一、高二模拟卷：仍为零。本批实查：广州高一期末卷集中于微信小程序「时而学」（无公开直链）、21世纪教育网（付费墙）、试卷大全人教版通用卷（非单场真实考试），均未采用；广州三校高二下学期期末生物（doc985）为付费下载页，未采用",
+  "2022-2023年各科模拟卷：尚未开始。本批仅找到2023年海淀一模生物、地理的答案文件（gaokzx CDN），未找到对应试题文件，暂未入库；2023年北京一零一中高三三模化学（gaokaotiku代理页）未核实答案，待查",
+  "化学：可匹配题数仍为0（4套试卷仅索引：2025广东一调×2、2024广州三模、2024海淀一模；题干多含结构式/装置图，文本层无法完整还原，结构化待人工看图补拆）",
+  "答案文件：22套中有独立答案直链的为7套（2025海淀一模数学、生物，2024海淀一模语文合刊、化学合刊，2024广州三模化学/地理/生物），其余答案或合刊于同一文件、或仅见于来源页、或未找到公开答案文件；2026年新增的2套结构化卷（石景山一模语文、海淀查漏补缺英语）答案均刊于来源页，无独立直链",
+  "付费墙内试卷：学科网、菁优网、21世纪教育网、百度文库、网盘合集、微信小程序取卷等渠道均未采用（付费/需积分/需登录/无公开直链），其覆盖的大量模拟卷暂无法入库",
+  "与每科 5000 道目标的差距：语文 44/5000，数学 12/5000，英语 44/5000，物理 18/5000，化学 0/5000，生物 11/5000，地理 35/5000；合计结构化 164/35000"
+ ],
+ "papers": [
+  {
+   "answerFile": null,
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2025-guangzhou-math",
+   "note": "广州一模（普通高中毕业班综合测试一）；试卷与答案解析合刊于同一来源文件；12题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "2025年广东省广州市高三数学模拟卷.pdf",
+    "sourceName": "DOC985文库",
+    "sourceUrl": "https://www.doc985.com/doc/349667.html",
+    "url": null
+   },
+   "province": "广东省广州市",
+   "questionCount": 12,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "2025-guangzhou-math.json",
+   "subject": "数学",
+   "title": "2025年广东省广州市高三数学模拟卷",
+   "totalScore": 150,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "2025年北京市海淀区高三数学模拟卷答案解析.pdf",
+    "sourceName": "北京题库服务号",
+    "sourceUrl": "https://cdn.xschu.com/zixunzhan/17441827608362025北京海淀高三一模数学答案.pdf",
+    "url": "https://cdn.xschu.com/zixunzhan/17441827608362025北京海淀高三一模数学答案.pdf"
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2025-haidian-math",
+   "note": "海淀一模（期中练习）；答案解析为独立文件，App内可下载",
+   "paperFile": {
+    "filename": "2025年北京市海淀区高三数学模拟卷.pdf",
+    "sourceName": "DOC985文库",
+    "sourceUrl": "https://www.doc985.com/doc/349631.html",
+    "url": null
+   },
+   "province": "北京市海淀区",
+   "questionCount": 0,
+   "structure": {
+    "objective": 15,
+    "subjective": 6
+   },
+   "structuredFile": null,
+   "subject": "数学",
+   "title": "2025年北京市海淀区高三数学模拟卷",
+   "totalScore": 150,
+   "year": 2025
+  },
+  {
+   "answerFile": null,
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2025-haidian-physics",
+   "note": "海淀一模；18题已结构化进考点匹配池（答案为据题重算核验）；暂无公开答案文件",
+   "paperFile": {
+    "filename": "2025年北京市海淀区高三物理模拟卷.pdf",
+    "sourceName": "北京题库服务号",
+    "sourceUrl": "https://cdn.xschu.com/zixunzhan/17442524341532025北京海淀高三一模物理.pdf",
+    "url": "https://cdn.xschu.com/zixunzhan/17442524341532025北京海淀高三一模物理.pdf"
+   },
+   "province": "北京市海淀区",
+   "questionCount": 18,
+   "structure": {
+    "objective": 14,
+    "subjective": 6
+   },
+   "structuredFile": "2025-haidian-physics.json",
+   "subject": "物理",
+   "title": "2025年北京市海淀区高三物理模拟卷",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": null,
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2025-haidian-geo",
+   "note": "海淀一模；试卷与答案合刊于同一PDF",
+   "paperFile": {
+    "filename": "2025年北京市海淀区高三地理模拟卷.pdf",
+    "sourceName": "北京高考在线",
+    "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/17445323908882025北京海淀高三一模地理试题及答案.pdf",
+    "url": "https://cdn.gaokzx.com/zixunzhan/17445323908882025北京海淀高三一模地理试题及答案.pdf"
+   },
+   "province": "北京市海淀区",
+   "questionCount": 0,
+   "structure": {
+    "objective": 15,
+    "subjective": 5
+   },
+   "structuredFile": null,
+   "subject": "地理",
+   "title": "2025年北京市海淀区高三地理模拟卷",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "2025年北京市海淀区高三生物模拟卷答案.pdf",
+    "sourceName": "北京题库服务号",
+    "sourceUrl": "https://cdn.xschu.com/zixunzhan/17446196986232025%E5%8C%97%E4%BA%AC%E6%B5%B7%E6%B7%80%E9%AB%98%E4%B8%89%E4%B8%80%E6%A8%A1%E7%94%9F%E7%89%A9%E7%AD%94%E6%A1%88.pdf",
+    "url": "https://cdn.xschu.com/zixunzhan/17446196986232025%E5%8C%97%E4%BA%AC%E6%B5%B7%E6%B7%80%E9%AB%98%E4%B8%89%E4%B8%80%E6%A8%A1%E7%94%9F%E7%89%A9%E7%AD%94%E6%A1%88.pdf"
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2025-haidian-bio",
+   "note": "海淀一模；答案为独立文件，App内可下载；试题为独立文件，未结构化",
+   "paperFile": {
+    "filename": "2025年北京市海淀区高三生物模拟卷.pdf",
+    "sourceName": "北京题库服务号",
+    "sourceUrl": "https://cdn.xschu.com/zixunzhan/17446189157302025北京海淀高三一模生物.pdf",
+    "url": "https://cdn.xschu.com/zixunzhan/17446189157302025北京海淀高三一模生物.pdf"
+   },
+   "province": "北京市海淀区",
+   "questionCount": 0,
+   "structure": {
+    "objective": 15,
+    "subjective": 6
+   },
+   "structuredFile": null,
+   "subject": "生物",
+   "title": "2025年北京市海淀区高三生物模拟卷",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": null,
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2025-guangzhou-english",
+   "note": "广州一模；试卷与参考答案见来源页（PDF版下载）",
+   "paperFile": {
+    "filename": "2025年广东省广州市高三英语模拟卷.pdf",
+    "sourceName": "高考直通车",
+    "sourceUrl": "https://app.gaokaozhitongche.com/newsexam/h/dgX1ajzD",
+    "url": null
+   },
+   "province": "广东省广州市",
+   "questionCount": 0,
+   "structure": null,
+   "structuredFile": null,
+   "subject": "英语",
+   "title": "2025年广东省广州市高三英语模拟卷",
+   "totalScore": 120,
+   "year": 2025
+  },
+  {
+   "answerFile": null,
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2025-guangdong-chem-01",
+   "note": "广东省普通高中毕业班调研考试（一）（广东一调），广东省高考研究会命题；仅试题，暂无公开答案文件",
+   "paperFile": {
+    "filename": "2025年广东省高三化学模拟卷.pdf",
+    "sourceName": "DOC985文库",
+    "sourceUrl": "https://www.doc985.com/doc/353783.html",
+    "url": null
+   },
+   "province": "广东省",
+   "questionCount": 0,
+   "structure": {
+    "objective": 16,
+    "subjective": 4
+   },
+   "structuredFile": null,
+   "subject": "化学",
+   "title": "2025年广东省高三化学模拟卷",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": null,
+   "credibility": "公开转载",
+   "duration": null,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2025-guangdong-chem-02",
+   "note": "2024-2025学年下学期广东省三校（诺德安达、金石实验、英广实验）二月第一次模拟考试；暂无公开答案文件",
+   "paperFile": {
+    "filename": "2025年广东省高三化学模拟卷（三校二月一模）.pdf",
+    "sourceName": "DOC985文库",
+    "sourceUrl": "https://www.doc985.com/doc/353778.html",
+    "url": null
+   },
+   "province": "广东省",
+   "questionCount": 0,
+   "structure": {
+    "objective": 16,
+    "subjective": null
+   },
+   "structuredFile": null,
+   "subject": "化学",
+   "title": "2025年广东省高三化学模拟卷（三校二月一模）",
+   "totalScore": null,
+   "year": 2025
+  },
+  {
+   "answerFile": null,
+   "credibility": "公开转载",
+   "duration": null,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2025-guangzhou-chinese-02",
+   "note": "广州市2025届高三下学期综合测试（二）；试卷与参考答案见来源页免费下载",
+   "paperFile": {
+    "filename": "2025年广东省广州市高三语文模拟卷（二模）.pdf",
+    "sourceName": "免费教学资料（intowz）",
+    "sourceUrl": "https://www.intowz.com/page/25-04-29/216287.html",
+    "url": null
+   },
+   "province": "广东省广州市",
+   "questionCount": 0,
+   "structure": null,
+   "structuredFile": null,
+   "subject": "语文",
+   "title": "2025年广东省广州市高三语文模拟卷（二模）",
+   "totalScore": null,
+   "year": 2025
+  },
+  {
+   "answerFile": null,
+   "credibility": "公开转载",
+   "duration": 150,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2025-haidian-chinese",
+   "note": "海淀一模；试卷与答案见来源页免费下载（zip）",
+   "paperFile": {
+    "filename": "2025年北京市海淀区高三语文模拟卷.pdf",
+    "sourceName": "免费教学资料（intowz）",
+    "sourceUrl": "https://www.intowz.com/page/25-04-08/215808.html",
+    "url": null
+   },
+   "province": "北京市海淀区",
+   "questionCount": 0,
+   "structure": null,
+   "structuredFile": null,
+   "subject": "语文",
+   "title": "2025年北京市海淀区高三语文模拟卷",
+   "totalScore": 150,
+   "year": 2025
+  },
+  {
+   "answerFile": null,
+   "credibility": "公开转载",
+   "duration": 150,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2025-guangzhou-chinese-00",
+   "note": "2026届高三上期12月调研测试（零模），2025年12月；试题与教师版解析见来源页",
+   "paperFile": {
+    "filename": "2025年广东省广州市高三语文模拟卷（2026届零模）.pdf",
+    "sourceName": "夜雨聆风学习网",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91311475.html",
+    "url": null
+   },
+   "province": "广东省广州市",
+   "questionCount": 0,
+   "structure": null,
+   "structuredFile": null,
+   "subject": "语文",
+   "title": "2025年广东省广州市高三语文模拟卷（2026届零模）",
+   "totalScore": 150,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "2024年北京市海淀区高三语文模拟卷（一模）试题及答案.pdf",
+    "sourceName": "北京高考在线",
+    "sourceUrl": "https://cdn.gaokzx.com/17126261966942024%E5%8C%97%E4%BA%AC%E6%B5%B7%E6%B7%80%E9%AB%98%E4%B8%89%E4%B8%80%E6%A8%A1%E8%AF%AD%E6%96%87%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
+    "url": "https://cdn.gaokzx.com/17126261966942024%E5%8C%97%E4%BA%AC%E6%B5%B7%E6%B7%80%E9%AB%98%E4%B8%89%E4%B8%80%E6%A8%A1%E8%AF%AD%E6%96%87%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf"
+   },
+   "credibility": "公开转载",
+   "duration": 150,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2024-haidian-chinese",
+   "note": "海淀一模（2024.04）；试卷与参考答案合刊于同一来源文件；22题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "2024年北京市海淀区高三语文模拟卷（一模）.pdf",
+    "sourceName": "北京高考在线",
+    "sourceUrl": "https://cdn.gaokzx.com/17126261966942024%E5%8C%97%E4%BA%AC%E6%B5%B7%E6%B7%80%E9%AB%98%E4%B8%89%E4%B8%80%E6%A8%A1%E8%AF%AD%E6%96%87%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
+    "url": "https://cdn.gaokzx.com/17126261966942024%E5%8C%97%E4%BA%AC%E6%B5%B7%E6%B7%80%E9%AB%98%E4%B8%89%E4%B8%80%E6%A8%A1%E8%AF%AD%E6%96%87%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf"
+   },
+   "province": "北京市海淀区",
+   "questionCount": 22,
+   "structure": {
+    "objective": 12,
+    "subjective": 10
+   },
+   "structuredFile": "2024-haidian-chinese.json",
+   "subject": "语文",
+   "title": "2024年北京市海淀区高三语文模拟卷（一模）",
+   "totalScore": 150,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "2024年广东省广州市高三化学模拟卷（冲刺训练一）答案.pdf",
+    "sourceName": "衡水名师卷（zizzs CDN）",
+    "sourceUrl": "https://cdn.zizzs.com/17162566695352024%E5%B9%B4%E5%B9%BF%E5%B7%9E%E4%B8%89%E6%A8%A1%E5%8C%96%E5%AD%A6%E7%AD%94%E6%A1%88.pdf",
+    "url": "https://cdn.zizzs.com/17162566695352024%E5%B9%B4%E5%B9%BF%E5%B7%9E%E4%B8%89%E6%A8%A1%E5%8C%96%E5%AD%A6%E7%AD%94%E6%A1%88.pdf"
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2024-guangzhou-chem",
+   "note": "广州市普通高中毕业班冲刺训练题（一）（广州三模）；试卷与答案各自独立文件；化学题干多含结构式/装置图，文本层无法完整还原，未结构化",
+   "paperFile": {
+    "filename": "2024年广东省广州市高三化学模拟卷（冲刺训练一）.pdf",
+    "sourceName": "衡水名师卷（zizzs CDN）",
+    "sourceUrl": "https://cdn.zizzs.com/17162566661062024%E5%B9%B4%E5%B9%BF%E5%B7%9E%E4%B8%89%E6%A8%A1%E5%8C%96%E5%AD%A6%E8%AF%95%E9%A2%98.pdf",
+    "url": "https://cdn.zizzs.com/17162566661062024%E5%B9%B4%E5%B9%BF%E5%B7%9E%E4%B8%89%E6%A8%A1%E5%8C%96%E5%AD%A6%E8%AF%95%E9%A2%98.pdf"
+   },
+   "province": "广东省广州市",
+   "questionCount": 0,
+   "structure": {
+    "objective": 16,
+    "subjective": 4
+   },
+   "structuredFile": null,
+   "subject": "化学",
+   "title": "2024年广东省广州市高三化学模拟卷（冲刺训练一）",
+   "totalScore": 100,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "2024年广东省广州市高三地理模拟卷（5月冲刺训练）答案.pdf",
+    "sourceName": "衡水名师卷（zizzs CDN）",
+    "sourceUrl": "https://cdn.zizzs.com/1716098422470%E5%B9%BF%E5%B7%9E%E4%B8%89%E6%A8%A1%E5%9C%B0%E7%90%86%E7%AD%94%E6%A1%88.pdf",
+    "url": "https://cdn.zizzs.com/1716098422470%E5%B9%BF%E5%B7%9E%E4%B8%89%E6%A8%A1%E5%9C%B0%E7%90%86%E7%AD%94%E6%A1%88.pdf"
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2024-guangzhou-geo",
+   "note": "广州市普通高中毕业班5月冲刺训练（广州三模）；试卷与答案各自独立文件；17题已结构化进考点匹配池（第11题选项为图、第19题答案缺损未入库）",
+   "paperFile": {
+    "filename": "2024年广东省广州市高三地理模拟卷（5月冲刺训练）.pdf",
+    "sourceName": "衡水名师卷（zizzs CDN）",
+    "sourceUrl": "https://cdn.zizzs.com/1716098422476%E5%B9%BF%E5%B7%9E%E4%B8%89%E6%A8%A1%E5%9C%B0%E7%90%86%E8%AF%95%E9%A2%98.pdf",
+    "url": "https://cdn.zizzs.com/1716098422476%E5%B9%BF%E5%B7%9E%E4%B8%89%E6%A8%A1%E5%9C%B0%E7%90%86%E8%AF%95%E9%A2%98.pdf"
+   },
+   "province": "广东省广州市",
+   "questionCount": 17,
+   "structure": {
+    "objective": 16,
+    "subjective": 3
+   },
+   "structuredFile": "2024-guangzhou-geo.json",
+   "subject": "地理",
+   "title": "2024年广东省广州市高三地理模拟卷（5月冲刺训练）",
+   "totalScore": 100,
+   "year": 2024
+  },
+  {
+   "id": "mock-2026-shijingshan-chinese",
+   "title": "2026年北京市石景山区高三语文模拟卷（一模）",
+   "province": "北京市石景山区",
+   "year": 2026,
+   "subject": "语文",
+   "grade": "高三",
+   "examType": "mock",
+   "duration": 150,
+   "totalScore": 150,
+   "structure": {
+    "objective": 12,
+    "subjective": 10
+   },
+   "questionCount": 22,
+   "structuredFile": "2026-shijingshan-chinese.json",
+   "paperFile": {
+    "filename": "2026年北京市石景山区高三语文模拟卷.pdf",
+    "sourceName": "高考题库",
+    "sourceUrl": "https://www.gaokaotiku.com/proxy-pdf.php?id=55117",
+    "url": null
+   },
+   "answerFile": null,
+   "credibility": "公开转载",
+   "note": "石景山一模；试卷与参考答案刊于同一来源页，22题已结构化进考点匹配池"
+  },
+  {
+   "id": "mock-2026-haidian-english",
+   "title": "2026年北京市海淀区高三英语模拟卷（查漏补缺）",
+   "province": "北京市海淀区",
+   "year": 2026,
+   "subject": "英语",
+   "grade": "高三",
+   "examType": "mock",
+   "duration": 100,
+   "totalScore": 100,
+   "structure": {
+    "objective": 29,
+    "subjective": 15
+   },
+   "questionCount": 44,
+   "structuredFile": "2026-haidian-english.json",
+   "paperFile": {
+    "filename": "2026年北京市海淀区高三英语模拟卷.pdf",
+    "sourceName": "高考题库",
+    "sourceUrl": "https://www.gaokaotiku.com/proxy-pdf.php?id=59072",
+    "url": null
+   },
+   "answerFile": null,
+   "credibility": "公开转载",
+   "note": "海淀高三查漏补缺练习；试卷与参考答案刊于同一来源页，44题已结构化进考点匹配池；时长未见于来源页，按北京卷英语常规100分钟计"
+  },
+  {
+   "id": "mock-2026-changsha-physics",
+   "title": "2026年湖南省长沙市高三物理模拟卷（一模）",
+   "province": "湖南省长沙市",
+   "year": 2026,
+   "subject": "物理",
+   "grade": "高三",
+   "examType": "mock",
+   "duration": 75,
+   "totalScore": 100,
+   "structure": {
+    "objective": 10,
+    "subjective": 5
+   },
+   "questionCount": 0,
+   "structuredFile": null,
+   "paperFile": {
+    "filename": "2026年湖南省长沙市高三物理模拟卷.pdf",
+    "sourceName": "sjds.net",
+    "sourceUrl": "https://www.sjds.net/a/465087.html",
+    "url": null
+   },
+   "answerFile": null,
+   "credibility": "公开转载",
+   "note": "长沙一模；来源页含完整试题与参考答案，未结构化（待后续批次拆题）"
+  },
+  {
+   "id": "mock-2026-yanqing-chinese",
+   "title": "2026年北京市延庆区高三语文模拟卷（一模）",
+   "province": "北京市延庆区",
+   "year": 2026,
+   "subject": "语文",
+   "grade": "高三",
+   "examType": "mock",
+   "duration": 150,
+   "totalScore": 150,
+   "structure": {
+    "objective": 12,
+    "subjective": 10
+   },
+   "questionCount": 0,
+   "structuredFile": null,
+   "paperFile": {
+    "filename": "2026年北京市延庆区高三语文模拟卷.pdf",
+    "sourceName": "高考题库",
+    "sourceUrl": "https://www.gaokaotiku.com/proxy-pdf.php?id=55110",
+    "url": null
+   },
+   "answerFile": null,
+   "credibility": "公开转载",
+   "note": "延庆一模；来源页含完整试题与参考答案，未结构化（待后续批次拆题）"
+  },
+  {
+   "answerFile": {
+    "filename": "2024年北京市海淀区高三化学模拟卷（一模）试题及答案.pdf",
+    "sourceName": "北京高考在线",
+    "sourceUrl": "https://cdn.gaokzx.com/17128264229482024%E5%8C%97%E4%BA%AC%E6%B5%B7%E6%B7%80%E9%AB%98%E4%B8%89%E4%B8%80%E6%A8%A1%E5%8C%96%E5%AD%A6%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
+    "url": "https://cdn.gaokzx.com/17128264229482024%E5%8C%97%E4%BA%AC%E6%B5%B7%E6%B7%80%E9%AB%98%E4%B8%89%E4%B8%80%E6%A8%A1%E5%8C%96%E5%AD%A6%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf"
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2024-haidian-chem",
+   "note": "海淀一模（2024.04）；试卷与参考答案合刊于同一来源文件；试题页为扫描图、文本层仅含答案页，未结构化",
+   "paperFile": {
+    "filename": "2024年北京市海淀区高三化学模拟卷（一模）试题及答案.pdf",
+    "sourceName": "北京高考在线",
+    "sourceUrl": "https://cdn.gaokzx.com/17128264229482024%E5%8C%97%E4%BA%AC%E6%B5%B7%E6%B7%80%E9%AB%98%E4%B8%89%E4%B8%80%E6%A8%A1%E5%8C%96%E5%AD%A6%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
+    "url": "https://cdn.gaokzx.com/17128264229482024%E5%8C%97%E4%BA%AC%E6%B5%B7%E6%B7%80%E9%AB%98%E4%B8%89%E4%B8%80%E6%A8%A1%E5%8C%96%E5%AD%A6%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf"
+   },
+   "province": "北京市海淀区",
+   "questionCount": 0,
+   "structure": {
+    "objective": 14,
+    "subjective": 5
+   },
+   "structuredFile": null,
+   "subject": "化学",
+   "title": "2024年北京市海淀区高三化学模拟卷（一模）",
+   "totalScore": 100,
+   "year": 2024
+  },
+  {
+   "answerFile": null,
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2024-shijingshan-bio",
+   "note": "石景山一模（2024.04）；试卷与参考答案合刊于同一来源文件；11题已结构化进考点匹配池（第1、4、5、8、10题选项/结果依赖原卷图且文本缺损、17~21题小问依赖图/表未入库）",
+   "paperFile": {
+    "filename": "2024年北京市石景山区高三生物模拟卷（一模）试题及答案.pdf",
+    "sourceName": "北京高考在线",
+    "sourceUrl": "https://cdn.gaokzx.com/17119511026992024%E5%8C%97%E4%BA%AC%E7%9F%B3%E6%99%AF%E5%B1%B1%E9%AB%98%E4%B8%89%E4%B8%80%E6%A8%A1%E7%94%9F%E7%89%A9%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
+    "url": "https://cdn.gaokzx.com/17119511026992024%E5%8C%97%E4%BA%AC%E7%9F%B3%E6%99%AF%E5%B1%B1%E9%AB%98%E4%B8%89%E4%B8%80%E6%A8%A1%E7%94%9F%E7%89%A9%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf"
+   },
+   "province": "北京市石景山区",
+   "questionCount": 11,
+   "structure": {
+    "objective": 15,
+    "subjective": 6
+   },
+   "structuredFile": "2024-shijingshan-bio.json",
+   "subject": "生物",
+   "title": "2024年北京市石景山区高三生物模拟卷（一模）",
+   "totalScore": 100,
+   "year": 2024
+  },
+  {
+   "answerFile": null,
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2024-xicheng-geo",
+   "note": "西城一模（2024.4）；试卷与参考答案合刊于同一来源文件；18题已结构化进考点匹配池（第4题选项为图、第20题为开放论述未入库）",
+   "paperFile": {
+    "filename": "2024年北京市西城区高三地理模拟卷（一模）试题及答案.pdf",
+    "sourceName": "北京高考在线",
+    "sourceUrl": "https://paper-airplane.oss-cn-beijing.aliyuncs.com/2024/12/03/1726038293e34b-5e5d-4cce-bab0-21da8978ee86.pdf",
+    "url": "https://paper-airplane.oss-cn-beijing.aliyuncs.com/2024/12/03/1726038293e34b-5e5d-4cce-bab0-21da8978ee86.pdf"
+   },
+   "province": "北京市西城区",
+   "questionCount": 18,
+   "structure": {
+    "objective": 15,
+    "subjective": 5
+   },
+   "structuredFile": "2024-xicheng-geo.json",
+   "subject": "地理",
+   "title": "2024年北京市西城区高三地理模拟卷（一模）",
+   "totalScore": 100,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "2024年广东省广州市高三生物模拟卷（冲刺训练一）答案.pdf",
+    "sourceName": "衡水名师卷（zizzs CDN）",
+    "sourceUrl": "https://cdn.zizzs.com/17162541148402024%E5%B9%B4%E5%B9%BF%E5%B7%9E%E4%B8%89%E6%A8%A1%E7%94%9F%E7%89%A9%E7%AD%94%E6%A1%88.pdf",
+    "url": "https://cdn.zizzs.com/17162541148402024%E5%B9%B4%E5%B9%BF%E5%B7%9E%E4%B8%89%E6%A8%A1%E7%94%9F%E7%89%A9%E7%AD%94%E6%A1%88.pdf"
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2024-guangzhou-bio",
+   "note": "广州市普通高中毕业班冲刺训练题（一）（广州三模）；答案为独立文件；试题无独立直链，见来源页打包下载，未结构化",
+   "paperFile": {
+    "filename": "2024年广东省广州市高三生物模拟卷（冲刺训练一）.pdf",
+    "sourceName": "中小学试卷网（intowz）",
+    "sourceUrl": "https://www.intowz.com/page/24-05-21/208935.html",
+    "url": null
+   },
+   "province": "广东省广州市",
+   "questionCount": 0,
+   "structure": {
+    "objective": 16,
+    "subjective": 5
+   },
+   "structuredFile": null,
+   "subject": "生物",
+   "title": "2024年广东省广州市高三生物模拟卷（冲刺训练一）",
+   "totalScore": 100,
+   "year": 2024
+  }
+ ],
+ "perSubject": {
+  "语文": {
+   "papers": 6,
+   "structured": 44
+  },
+  "数学": {
+   "papers": 2,
+   "structured": 12
+  },
+  "英语": {
+   "papers": 2,
+   "structured": 44
+  },
+  "物理": {
+   "papers": 2,
+   "structured": 18
+  },
+  "化学": {
+   "papers": 4,
+   "structured": 0
+  },
+  "生物": {
+   "papers": 3,
+   "structured": 11
+  },
+  "地理": {
+   "papers": 3,
+   "structured": 35
+  }
+ },
+ "scope": "2022-2026年全国各地高中模拟试卷，7科（语数英物化生地），高一至高三",
+ "targetPerSubject": 5000,
+ "totals": {
+  "papers": 22,
+  "structuredPapers": 8,
+  "structuredQuestions": 164,
+  "directPdfUrls": 14,
+  "searchIndexEntries": 27
+ },
+ "updatedAt": "2026-12-11",
+ "version": 2
 }
