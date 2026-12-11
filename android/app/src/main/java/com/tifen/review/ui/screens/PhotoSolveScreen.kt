@@ -87,13 +87,9 @@ fun PhotoSolveScreen(
             PhotoSolveService.loadAndCompressBitmap(context, imageUri)
         }
     }
-    // 进页即自动开始解题：用户点“拍照/相册”就是要解题，不再多等一次点击。
-    // v9.7 Lane 3 修：Key 经 DataStore Flow 异步到达，首帧常为空；旧版只监听
-    // imageUri，Key 晚到时自动解题永远不触发、只停在“点开始解题”闲置卡片。
-    // 现同时监听 hasKey，Key 到达后立即自动开始。
-    LaunchedEffect(imageUri, hasKey) {
-        if (hasKey) startSolve()
-    }
+    // v9.14：不再进页自动开始解题——自动开始会在 Key 经 DataStore 异步晚到、
+    // 换图等场景误触发，也与“开始解题”按钮的明确意图重复；改为用户点
+    // “开始解题”，失败后点“重试”触发。预览图 LaunchedEffect(imageUri) 不动。
 
     BackHandler(onBack = onClose)
 

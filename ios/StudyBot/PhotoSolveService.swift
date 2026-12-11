@@ -100,7 +100,7 @@ enum PhotoSolveError: LocalizedError {
     case noApiKey
     case ocrEmpty
     case unauthorized
-    case quotaExceeded
+    case quotaExceeded(status: Int)
     case rateLimited
     case modelNotFound(provider: String)
     case network(String)
@@ -115,9 +115,10 @@ enum PhotoSolveError: LocalizedError {
             return "未能从照片中识别出题目文字。请重拍一张更清晰、更正的照片（光线充足、题目完整入镜）后重试，或改用豆包视觉模型直接看图识别。"
         case .unauthorized:
             return "API Key 无效或已过期（接口返回 401）。请到“我的 → 设置”检查 Key 是否填错、多余空格，确认无误后重试。"
-        case .quotaExceeded:
-            // v9.9 Lane C（B-V99-5）：402 余额不足与 429 限流文案分开。
-            return "账户余额不足（接口返回 402）。请到服务商控制台检查该 Key 的余额与额度，充值或更换 Key 后重试。"
+        case .quotaExceeded(let status):
+            // v9.14：带关联值，文案用实际状态码（402 余额不足；未来若有其他额度类
+            // 状态码映射到此处也如实显示，不再写死 402）。
+            return "账户余额不足（接口返回 \(status)）。请到服务商控制台检查该 Key 的余额与额度，充值或更换 Key 后重试。"
         case .rateLimited:
             return "调用过于频繁被限流（接口返回 429）。请稍等片刻后再试，连续出现请降低调用频率后重试。"
         case .modelNotFound(let provider):
@@ -340,15 +341,18 @@ enum PhotoSolveService {
     static func mapHTTPError(status: Int, data: Data, provider: String) -> PhotoSolveError {
         switch status {
         case 401: return .unauthorized
-        case 402: return .quotaExceeded
+        case 402: return .quotaExceeded(status: 402)
         case 429: return .rateLimited
         case 404: return .modelNotFound(provider: provider)
         default:
+            // v9.14：与安卓默认分支统一为 "HTTP \(status)：\(serverMsg)"，状态码与
+            // 服务端信息同时保留；旧版有服务端信息时只剩 message，丢了状态码
+            //（500 + "model overloaded" 验不出 500）。
             var detail = "HTTP \(status)"
             if let obj = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
                let err = obj["error"] as? [String: Any],
                let msg = err["message"] as? String, !msg.isEmpty {
-                detail = msg
+                detail = "HTTP \(status)：\(msg)"
             }
             return .badResponse(detail)
         }

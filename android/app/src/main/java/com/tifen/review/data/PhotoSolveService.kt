@@ -19,7 +19,7 @@ import com.google.mlkit.vision.text.TextRecognition
 import com.google.mlkit.vision.text.chinese.ChineseTextRecognizerOptions
 import java.io.ByteArrayOutputStream
 import java.io.IOException
-import java.net.SocketTimeoutException
+import java.io.InterruptedIOException
 import java.util.concurrent.TimeUnit
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
@@ -169,10 +169,14 @@ object PhotoSolveService {
             .build()
         val response = try {
             httpClient.newCall(request).execute()
-        } catch (e: SocketTimeoutException) {
+        } catch (e: InterruptedIOException) {
+            // v9.14：SocketTimeoutException 是 InterruptedIOException 的子类，超时一律
+            // 按超时处理（60 秒无响应文案）；旧版只抓 SocketTimeoutException，OkHttp
+            // 在其它路径抛出的 InterruptedIOException 会误判为普通网络错误。
             throw PhotoSolveProtocol.timeoutError()
         } catch (e: IOException) {
-            throw PhotoSolveProtocol.networkError(e.message ?: "未知网络错误")
+            // v9.14：其余 IOException 走可单测的分类——message 含 "timeout" 也按超时处理。
+            throw PhotoSolveProtocol.classifyIOException(e)
         }
         response.use { resp ->
             val body = resp.body?.string().orEmpty()
