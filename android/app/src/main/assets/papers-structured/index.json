@@ -359,7 +359,7 @@
       "year": 2022
     },
     {
-      "answerNote": "答案据 2022 年全国乙卷理科数学官方参考答案逐题核对（试卷与答案 PDF 均渲染成图片后 RapidOCR 识别 + 看图复核公式；Q5 的 |BF| 为定值 2 已按原图核对；Q15 的 ω=3、Q16 的 (1,e) 由定义重算确认）。来源：图片 OCR + 复核，非 PDF 文本层直接提取。",
+      "answerNote": "答案据 2022 年全国乙卷理科数学官方参考答案逐题核对（试卷与答案 PDF 均渲染成图片后 RapidOCR 识别 + 看图复核公式；Q5 的 |BF| 为定值 2 已按原图核对；Q15 的 ω=3、Q16 的 (1,e) 由定义重算确认）。来源：图片 OCR + 复核，非 PDF 文本层直接提取。Q22/Q23 为两道 10 分选考题（二选一），考试只计一道，演练满分按 150 分计。",
       "bundled": true,
       "count": 23,
       "duration": 120,
@@ -376,7 +376,7 @@
       "year": 2022
     },
     {
-      "answerNote": "答案据 2022 年全国甲卷理科数学官方参考答案逐题核对（试卷与答案 PDF 均渲染成图片后 RapidOCR 识别 + 看图复核公式；Q7 的 D 选项经重算确认为 B1D（非 BD）与平面 BB1C1C 的夹角 45°；Q10 斜率之积为 1/4（非 OCR 误读的 -1/4）；Q14 的 m=√3/3 按原图核对）。来源：图片 OCR + 复核，非 PDF 文本层直接提取。",
+      "answerNote": "答案据 2022 年全国甲卷理科数学官方参考答案逐题核对（试卷与答案 PDF 均渲染成图片后 RapidOCR 识别 + 看图复核公式；Q7 的 D 选项经重算确认为 B1D（非 BD）与平面 BB1C1C 的夹角 45°；Q10 斜率之积为 1/4（非 OCR 误读的 -1/4）；Q14 的 m=√3/3 按原图核对）。来源：图片 OCR + 复核，非 PDF 文本层直接提取。Q22/Q23 为两道 10 分选考题（二选一），考试只计一道，演练满分按 150 分计。",
       "bundled": true,
       "count": 23,
       "duration": 120,
@@ -393,7 +393,7 @@
       "year": 2022
     },
     {
-      "answerNote": "答案据 2023 年全国甲卷文科数学官方参考答案逐题核对（试卷与答案 PDF 均渲染成图片后 RapidOCR 识别 + 看图复核公式；Q1 的 A 经重算确认，合版封面的“1.B”有误；Q18(2) 的高为 1 经坐标重算确认，非 A1C 的长度；Q21(2) 最小值 12-8√2 经参数化重算确认）。来源：图片 OCR + 复核，非 PDF 文本层直接提取。",
+      "answerNote": "答案据 2023 年全国甲卷文科数学官方参考答案逐题核对（试卷与答案 PDF 均渲染成图片后 RapidOCR 识别 + 看图复核公式；Q1 的 A 经重算确认，合版封面的“1.B”有误；Q18(2) 的高为 1 经坐标重算确认，非 A1C 的长度；Q21(2) 最小值 12-8√2 经参数化重算确认）。来源：图片 OCR + 复核，非 PDF 文本层直接提取。Q22/Q23 为两道 10 分选考题（二选一），考试只计一道，演练满分按 150 分计。",
       "bundled": true,
       "count": 23,
       "duration": 120,
@@ -510,9 +510,298 @@
       "subjective": 6,
       "totalScore": 100,
       "year": 2024
+    },
+    {
+      "id": "2026-zhejiang-physics",
+      "year": 2026,
+      "province": "浙江卷",
+      "subject": "物理",
+      "duration": 90,
+      "totalScore": 100,
+      "count": 18,
+      "objective": 13,
+      "subjective": 5,
+      "file": "2026-zhejiang-physics.json",
+      "bundled": true,
+      "paperIndexIds": [
+        "2026-ZJ-physics-paper"
+      ],
+      "answerNote": "答案与解析据 2026 年浙江卷物理答案解析文件逐题核对；Q14 为实验综合题（Ⅰ 6 分双缝干涉 + Ⅱ 8 分金属丝电阻率，共 14 分），试卷 PDF 切分版缺 14-Ⅱ题干页，题干据答案解析文件补全；含图题干已标注（见原卷图），公式与图示见原卷。"
+    },
+    {
+      "id": "2024-jiangsu-physics",
+      "year": 2024,
+      "province": "江苏卷",
+      "subject": "物理",
+      "duration": 75,
+      "totalScore": 100,
+      "count": 16,
+      "objective": 11,
+      "subjective": 5,
+      "file": "2024-jiangsu-physics.json",
+      "bundled": true,
+      "paperIndexIds": [
+        "2024-JS-physics-paper"
+      ],
+      "answerNote": "答案与解析据 2024 年江苏卷物理答案解析文件逐题核对；含图题干已标注（见原卷图），公式与图示见原卷。Q11 卷头虽标单项选择题，但答案解析逐项论证 B、D 两项均正确（故选 BD），本题按多选入库。"
+    },
+    {
+      "id": "2025-zhejiang-physics",
+      "year": 2025,
+      "province": "浙江卷",
+      "subject": "物理",
+      "duration": 90,
+      "totalScore": 100,
+      "count": 18,
+      "objective": 13,
+      "subjective": 5,
+      "file": "2025-zhejiang-physics.json",
+      "bundled": true,
+      "paperIndexIds": [
+        "2025-ZJ-physics-paper"
+      ],
+      "answerNote": "答案与解析据 2025 年浙江卷物理答案解析文件逐题核对；Q14 为实验综合题（Ⅰ、Ⅱ两部分共 14 分）；含图题干已标注（见原卷图），公式与图示见原卷。"
+    },
+    {
+      "id": "2025-jiangsu-physics",
+      "year": 2025,
+      "province": "江苏卷",
+      "subject": "物理",
+      "duration": 75,
+      "totalScore": 100,
+      "count": 15,
+      "objective": 10,
+      "subjective": 5,
+      "file": "2025-jiangsu-physics.json",
+      "bundled": true,
+      "paperIndexIds": [
+        "2025-JS-physics-paper"
+      ],
+      "answerNote": "答案与解析据 2025 年江苏卷物理答案解析文件逐题核对；含图题干已标注（见原卷图），公式与图示见原卷。"
+    },
+    {
+      "id": "2024-zhejiang-physics",
+      "year": 2024,
+      "province": "浙江卷",
+      "subject": "物理",
+      "duration": 90,
+      "totalScore": 100,
+      "count": 20,
+      "objective": 15,
+      "subjective": 5,
+      "file": "2024-zhejiang-physics.json",
+      "bundled": true,
+      "paperIndexIds": [
+        "2024-ZJ-physics-paper"
+      ],
+      "answerNote": "答案与解析据 2024 年浙江卷物理答案解析文件逐题核对；Q16 为实验综合题（Ⅰ 4 分验证机械能守恒 + Ⅱ 7 分测绘发光二极管伏安特性 + Ⅲ 3 分插针法测玻璃砖，共 14 分）；含图题干已标注（见原卷图），公式与图示见原卷。"
+    },
+    {
+      "id": "2025-newgaokao1-math",
+      "year": 2025,
+      "province": "新高考I卷",
+      "subject": "数学",
+      "duration": 120,
+      "totalScore": 150,
+      "count": 19,
+      "objective": 11,
+      "subjective": 8,
+      "file": "2025-newgaokao1-math.json",
+      "bundled": true,
+      "paperIndexIds": [
+        "2025-I-math-paper"
+      ],
+      "answerNote": "无官方答案 PDF，答案为据题重算核验（试卷 PDF 文本层完整，逐题看图复核；Q6 风速向量据图 2 读数，Q9(C) 为 AD∥A₁B₁，Q16 递推式据原图核对；Q18(2)② 最大值无简洁闭式，给出数值解约 5.51）。"
+    },
+    {
+      "id": "2023-newgaokao1-math",
+      "year": 2023,
+      "province": "新高考I卷",
+      "subject": "数学",
+      "duration": 120,
+      "totalScore": 150,
+      "count": 22,
+      "objective": 12,
+      "subjective": 10,
+      "file": "2023-newgaokao1-math.json",
+      "bundled": true,
+      "paperIndexIds": [
+        "2023-I-math-paper"
+      ],
+      "answerNote": "无官方答案 PDF，答案为据题重算核验（试卷 PDF 文本层完整，逐题看图复核；II 卷 Q16 由图读出周期、Q19 直方图数据据原图逐组读取）。"
+    },
+    {
+      "id": "2023-newgaokao2-math",
+      "year": 2023,
+      "province": "新高考II卷",
+      "subject": "数学",
+      "duration": 120,
+      "totalScore": 150,
+      "count": 22,
+      "objective": 12,
+      "subjective": 10,
+      "file": "2023-newgaokao2-math.json",
+      "bundled": true,
+      "paperIndexIds": [
+        "2023-II-math-paper"
+      ],
+      "answerNote": "无官方答案 PDF，答案为据题重算核验（试卷 PDF 文本层完整，逐题看图复核；II 卷 Q16 由图读出周期、Q19 直方图数据据原图逐组读取）。"
+    },
+    {
+      "answerNote": "答案与解析据公开答案逐题核对：客观题 65 题答案与两家公开来源一致（eduaah 全卷答案解析；吴老师像素学堂听力逐题原文解析），听力 1–20 题答案均经录音原文逐题核对，无音频；阅读理解题干为原卷问题，短文见原卷；七选五、完形、语法填空题干为含空句；写作答案为参考范文。",
+      "bundled": true,
+      "count": 67,
+      "duration": 120,
+      "file": "2023-newgaokao1-english.json",
+      "id": "2023-newgaokao1-english",
+      "objective": 65,
+      "paperIndexIds": [
+        "2023-I-english-paper"
+      ],
+      "province": "新高考I卷",
+      "subject": "英语",
+      "subjective": 2,
+      "totalScore": 150,
+      "year": 2023
+    },
+    {
+      "answerNote": "答案与解析据公开答案逐题核对：客观题 65 题答案与两家公开来源一致（eduaah 全卷答案解析；21 世纪教育网全卷答案含听力原文），听力 1–20 题与 2023 新高考I卷为同一录音、题干选项一致，答案经录音原文逐题核对，无音频；阅读理解题干为原卷问题，短文见原卷；七选五、完形、语法填空题干为含空句；写作与 I 卷同题，答案为参考范文。",
+      "bundled": true,
+      "count": 67,
+      "duration": 120,
+      "file": "2023-newgaokao2-english.json",
+      "id": "2023-newgaokao2-english",
+      "objective": 65,
+      "paperIndexIds": [
+        "2023-II-english-paper"
+      ],
+      "province": "新高考II卷",
+      "subject": "英语",
+      "subjective": 2,
+      "totalScore": 150.0,
+      "year": 2023
+    },
+    {
+      "answerNote": "答案与解析据公开答案逐题核对：客观题 65 题先据题独立求解，再与三家公开来源交叉核对（英速通全卷含听力原文、奇速英语、21 世纪教育网）；听力 20 题答案均经录音原文逐题核对，无音频；Q21 数据见原卷图表（公路客运 45.1% + 货运 29.4% = 74.5%）；完形个别题两家答案冲突时以原文语境裁决；阅读理解题干为原卷问题，短文见原卷；七选五、完形、语法填空题干为含空句；写作答案为参考范文。",
+      "bundled": true,
+      "count": 67,
+      "duration": 120,
+      "file": "2025-newgaokao1-english.json",
+      "id": "2025-newgaokao1-english",
+      "objective": 65,
+      "paperIndexIds": [
+        "2025-I-english-paper"
+      ],
+      "province": "新高考I卷",
+      "subject": "英语",
+      "subjective": 2,
+      "totalScore": 150,
+      "year": 2025
+    },
+    {
+      "answerNote": "答案与解析据公开答案逐题核对：客观题 65 题先据题独立求解，再与两家公开来源交叉核对（考试卷网全卷答案+详解、试卷知识库逐题答案，听力 20 题两家一致；另有第三方核对稿称 45/45 与标准答案一致，佐证七选五 37 F 与语法填空 63 that/which）；七选五 37/39、完形 54/55 按详解裁决，见各题解析；语法填空 63 题干空后 serve 一词系学科网 PDF 文本层漏印，已据公开原卷补全；原卷空前有逗号，故只填 which；阅读理解题干为原卷问题，短文见原卷；七选五、完形、语法填空题干为含空句；写作答案为参考范文。",
+      "bundled": true,
+      "count": 67,
+      "duration": 120,
+      "file": "2026-newgaokao1-english.json",
+      "id": "2026-newgaokao1-english",
+      "objective": 65,
+      "paperIndexIds": [
+        "2026-I-english-paper"
+      ],
+      "province": "新高考I卷",
+      "subject": "英语",
+      "subjective": 2,
+      "totalScore": 150,
+      "year": 2026
+    },
+    {
+      "answerNote": "答案与解析据公开答案逐题核对：客观题 65 题先据题独立求解，再与公开来源交叉核对（英速通全卷答案+详解，65/65 一致；听力 20 题仅有答案、无录音原文）；原卷笔试部分题号为 1–47（听力另编 1–20），入库时按听力 1–20、笔试 21–67 统一编号（阅读 21–35、七选五 36–40、完形 41–55、语法填空 56–65、写作 66–67）；阅读理解题干为原卷问题，短文见原卷；七选五、完形、语法填空题干为含空句；写作答案为参考范文。",
+      "bundled": true,
+      "count": 67,
+      "duration": 120,
+      "file": "2022-newgaokao2-english.json",
+      "id": "2022-newgaokao2-english",
+      "objective": 65,
+      "paperIndexIds": [
+        "2022-II-english-paper"
+      ],
+      "province": "新高考II卷",
+      "subject": "英语",
+      "subjective": 2,
+      "totalScore": 150,
+      "year": 2022
+    },
+    {
+      "answerNote": "客观题 45 道已与公开标准答案（cpsenglish.com/article/1052、百度题库完形）逐题核对一致；写作两题为自写参考范文（与 2022-II 卷同题，范文沿用）。",
+      "bundled": true,
+      "count": 47,
+      "duration": 120,
+      "file": "2022-newgaokao1-english.json",
+      "id": "2022-newgaokao1-english",
+      "objective": 45,
+      "paperIndexIds": [
+        "2022-I-english-paper"
+      ],
+      "province": "新高考I卷",
+      "subject": "英语",
+      "subjective": 2,
+      "totalScore": 120,
+      "year": 2022
+    },
+    {
+      "answerNote": "客观题 65 道已与公开标准答案逐题核对一致（听力 1–20 有录音原文可查，gaokaozhitongche.com；语法填空另与两家来源核对一致）；写作两题为自写参考范文。",
+      "bundled": true,
+      "count": 67,
+      "duration": 120,
+      "file": "2026-newgaokao2-english.json",
+      "id": "2026-newgaokao2-english",
+      "objective": 65,
+      "paperIndexIds": [
+        "2026-II-english-paper"
+      ],
+      "province": "新高考II卷",
+      "subject": "英语",
+      "subjective": 2,
+      "totalScore": 150,
+      "year": 2026
+    },
+    {
+      "answerNote": "答案与解析据 2022 年新高考I卷语文试题官方评分参考逐题核对；第 17 题第（3）小问、第 18 题另有可接受的异填，已在解析中注明；写作答案为自写参考范文。",
+      "bundled": true,
+      "count": 23,
+      "duration": 150,
+      "file": "2022-newgaokao1-chinese.json",
+      "id": "2022-newgaokao1-chinese",
+      "objective": 10,
+      "paperIndexIds": [
+        "2022-I-chinese-paper"
+      ],
+      "province": "新高考I卷",
+      "subject": "语文",
+      "subjective": 13,
+      "totalScore": 150,
+      "year": 2022
+    },
+    {
+      "answerNote": "答案与解析据 2026 年新高考II卷语文试题及公开解析逐题核对（选择题 9 题全部有公开解析佐证；简答题答案为评分参考原文）；第 17 题第（3）小问为开放式默写，已注明可接受的异填；写作答案为自写参考范文。",
+      "bundled": true,
+      "count": 23,
+      "duration": 150,
+      "file": "2026-newgaokao2-chinese.json",
+      "id": "2026-newgaokao2-chinese",
+      "objective": 9,
+      "paperIndexIds": [
+        "2026-II-chinese-paper"
+      ],
+      "province": "新高考II卷",
+      "subject": "语文",
+      "subjective": 14,
+      "totalScore": 150,
+      "year": 2026
     }
   ],
-  "totalQuestions": 815,
+  "totalQuestions": 1460,
   "updatedAt": "2026-12-11",
   "version": 4
 }

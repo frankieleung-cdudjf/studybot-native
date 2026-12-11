@@ -1,0 +1,469 @@
+{
+  "paper": {
+    "id": "2023-newgaokao1-math",
+    "year": 2023,
+    "province": "新高考I卷",
+    "subject": "数学",
+    "duration": 120,
+    "totalScore": 150
+  },
+  "questions": [
+    {
+      "id": "2023-I-MATH-01",
+      "no": 1,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "单选",
+      "score": 5,
+      "stem": "已知集合 $M=\\{-2,-1,0,1,2\\}$，$N=\\{x\\mid x^2-x-6\\geqslant0\\}$，则 $M\\cap N=$（ ）",
+      "options": [
+        "A. $\\{-2,-1,0,1\\}$",
+        "B. $\\{0,1,2\\}$",
+        "C. $\\{-2\\}$",
+        "D. $\\{2\\}$"
+      ],
+      "answer": "C",
+      "analysis": "$N=(-\\infty,-2]\\cup[3,+\\infty)$，$M\\cap N=\\{-2\\}$，选 C。",
+      "tags": [
+        "集合"
+      ],
+      "source": "2023年新高考I卷数学 第1题"
+    },
+    {
+      "id": "2023-I-MATH-02",
+      "no": 2,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "单选",
+      "score": 5,
+      "stem": "已知 $z=\\frac{1-i}{2+2i}$，则 $z-\\bar z=$（ ）",
+      "options": [
+        "A. $-i$",
+        "B. $i$",
+        "C. $0$",
+        "D. $1$"
+      ],
+      "answer": "A",
+      "analysis": "$z=\\frac{1-i}{2(1+i)}=\\frac{(1-i)^2}{4}=-\\frac{i}{2}$，$\\bar z=\\frac{i}{2}$，$z-\\bar z=-i$，选 A。",
+      "tags": [
+        "复数"
+      ],
+      "source": "2023年新高考I卷数学 第2题"
+    },
+    {
+      "id": "2023-I-MATH-03",
+      "no": 3,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "单选",
+      "score": 5,
+      "stem": "已知向量 $\\vec a=(1,1)$，$\\vec b=(1,-1)$，若 $(\\vec a+\\lambda\\vec b)\\perp(\\vec a+\\mu\\vec b)$，则（ ）",
+      "options": [
+        "A. $\\lambda+\\mu=1$",
+        "B. $\\lambda+\\mu=-1$",
+        "C. $\\lambda\\mu=1$",
+        "D. $\\lambda\\mu=-1$"
+      ],
+      "answer": "D",
+      "analysis": "$(\\vec a+\\lambda\\vec b)\\cdot(\\vec a+\\mu\\vec b)=(1+\\lambda)(1+\\mu)+(1-\\lambda)(1-\\mu)=2+2\\lambda\\mu=0$，故 $\\lambda\\mu=-1$，选 D。",
+      "tags": [
+        "平面向量"
+      ],
+      "source": "2023年新高考I卷数学 第3题"
+    },
+    {
+      "id": "2023-I-MATH-04",
+      "no": 4,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "单选",
+      "score": 5,
+      "stem": "设函数 $f(x)=2^{x(x-a)}$ 在区间 $(0,1)$ 上单调递减，则 $a$ 的取值范围是（ ）",
+      "options": [
+        "A. $(-\\infty,-2]$",
+        "B. $[-2,0)$",
+        "C. $(0,2]$",
+        "D. $[2,+\\infty)$"
+      ],
+      "answer": "D",
+      "analysis": "$x(x-a)=x^2-ax$ 在 $(0,1)$ 上单调递减当且仅当对称轴 $\\frac{a}{2}\\geqslant1$，即 $a\\geqslant2$，选 D。",
+      "tags": [
+        "函数"
+      ],
+      "source": "2023年新高考I卷数学 第4题"
+    },
+    {
+      "id": "2023-I-MATH-05",
+      "no": 5,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "单选",
+      "score": 5,
+      "stem": "设椭圆 $C_1:\\frac{x^2}{a^2}+y^2=1(a>1)$，$C_2:\\frac{x^2}{4}+y^2=1$ 的离心率分别为 $e_1,e_2$。若 $e_2=\\sqrt3e_1$，则 $a=$（ ）",
+      "options": [
+        "A. $\\frac{2\\sqrt3}{3}$",
+        "B. $\\sqrt2$",
+        "C. $\\sqrt3$",
+        "D. $\\sqrt6$"
+      ],
+      "answer": "A",
+      "analysis": "$e_2=\\sqrt{1-\\frac14}=\\frac{\\sqrt3}{2}$，$e_1=\\sqrt{1-\\frac{1}{a^2}}$，由 $\\frac{\\sqrt3}{2}=\\sqrt3\\sqrt{1-\\frac{1}{a^2}}$ 得 $\\frac{1}{a^2}=\\frac34$，$a=\\frac{2\\sqrt3}{3}$，选 A。",
+      "tags": [
+        "圆锥曲线"
+      ],
+      "source": "2023年新高考I卷数学 第5题"
+    },
+    {
+      "id": "2023-I-MATH-06",
+      "no": 6,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "单选",
+      "score": 5,
+      "stem": "过点 $(0,-2)$ 与圆 $x^2+y^2-4x-1=0$ 相切的两条直线的夹角为 $\\alpha$，则 $\\sin\\alpha=$（ ）",
+      "options": [
+        "A. $1$",
+        "B. $\\frac{\\sqrt{15}}{4}$",
+        "C. $\\frac{\\sqrt{10}}{4}$",
+        "D. $\\frac{\\sqrt6}{4}$"
+      ],
+      "answer": "B",
+      "analysis": "圆心 $(2,0)$，半径 $r=\\sqrt5$，点到圆心距离 $d=2\\sqrt2$；$\\sin\\frac{\\alpha}{2}=\\frac{r}{d}=\\frac{\\sqrt{10}}{4}$，$\\cos\\frac{\\alpha}{2}=\\frac{\\sqrt6}{4}$，$\\sin\\alpha=2\\sin\\frac{\\alpha}{2}\\cos\\frac{\\alpha}{2}=\\frac{\\sqrt{15}}{4}$，选 B。",
+      "tags": [
+        "直线与圆"
+      ],
+      "source": "2023年新高考I卷数学 第6题"
+    },
+    {
+      "id": "2023-I-MATH-07",
+      "no": 7,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "单选",
+      "score": 5,
+      "stem": "记 $S_n$ 为数列 $\\{a_n\\}$ 的前 $n$ 项和，设甲：$\\{a_n\\}$ 为等差数列；乙：$\\left\\{\\frac{S_n}{n}\\right\\}$ 为等差数列，则（ ）",
+      "options": [
+        "A. 甲是乙的充分条件但不是必要条件",
+        "B. 甲是乙的必要条件但不是充分条件",
+        "C. 甲是乙的充要条件",
+        "D. 甲既不是乙的充分条件也不是乙的必要条件"
+      ],
+      "answer": "C",
+      "analysis": "甲 $\\Rightarrow$ 乙：$\\frac{S_n}{n}=a_1+\\frac{n-1}{2}d$ 为等差数列；乙 $\\Rightarrow$ 甲：设 $\\frac{S_n}{n}=A+(n-1)B$，则 $a_n=S_n-S_{n-1}=A+2(n-1)B$（$n\\geqslant2$），且 $a_1=A$，故 $\\{a_n\\}$ 为等差数列。选 C。",
+      "tags": [
+        "数列"
+      ],
+      "source": "2023年新高考I卷数学 第7题"
+    },
+    {
+      "id": "2023-I-MATH-08",
+      "no": 8,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "单选",
+      "score": 5,
+      "stem": "已知 $\\sin(\\alpha-\\beta)=\\frac13$，$\\cos\\alpha\\sin\\beta=\\frac16$，则 $\\cos(2\\alpha+2\\beta)=$（ ）",
+      "options": [
+        "A. $\\frac79$",
+        "B. $\\frac19$",
+        "C. $-\\frac19$",
+        "D. $-\\frac79$"
+      ],
+      "answer": "B",
+      "analysis": "$\\sin\\alpha\\cos\\beta=\\sin(\\alpha-\\beta)+\\cos\\alpha\\sin\\beta=\\frac12$，$\\sin(\\alpha+\\beta)=\\frac12+\\frac16=\\frac23$，$\\cos(2\\alpha+2\\beta)=1-2\\sin^2(\\alpha+\\beta)=1-\\frac89=\\frac19$，选 B。",
+      "tags": [
+        "三角函数"
+      ],
+      "source": "2023年新高考I卷数学 第8题"
+    },
+    {
+      "id": "2023-I-MATH-09",
+      "no": 9,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "多选",
+      "score": 5,
+      "stem": "有一组样本数据 $x_1,x_2,\\cdots,x_6$，其中 $x_1$ 是最小值，$x_6$ 是最大值，则（ ）",
+      "options": [
+        "A. $x_2,x_3,x_4,x_5$ 的平均数等于 $x_1,x_2,\\cdots,x_6$ 的平均数",
+        "B. $x_2,x_3,x_4,x_5$ 的中位数等于 $x_1,x_2,\\cdots,x_6$ 的中位数",
+        "C. $x_2,x_3,x_4,x_5$ 的标准差不小于 $x_1,x_2,\\cdots,x_6$ 的标准差",
+        "D. $x_2,x_3,x_4,x_5$ 的极差不大于 $x_1,x_2,\\cdots,x_6$ 的极差"
+      ],
+      "answer": "BD",
+      "analysis": "A：去掉最小值与最大值后平均数一般改变，A 错误；B：两组中位数均为 $\\frac{x_3+x_4}{2}$，B 正确；C：去掉两端极值后数据更集中，标准差不大于原来，C 错误；D：$x_5-x_2\\leqslant x_6-x_1$，D 正确。选 BD。",
+      "tags": [
+        "概率统计"
+      ],
+      "source": "2023年新高考I卷数学 第9题"
+    },
+    {
+      "id": "2023-I-MATH-10",
+      "no": 10,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "多选",
+      "score": 5,
+      "stem": "噪声污染问题越来越受到重视。用声压级来度量声音的强弱，定义声压级 $L_p=20\\lg\\frac{p}{p_0}$，其中常数 $p_0(p_0>0)$ 是听觉下限阈值，$p$ 是实际声压。下表为不同声源的声压级：燃油汽车（10 m 处）60～90 dB；混合动力汽车（10 m 处）50～60 dB；电动汽车（10 m 处）40 dB。已知在距离燃油汽车、混合动力汽车、电动汽车 10 m 处测得实际声压分别为 $p_1,p_2,p_3$，则（ ）",
+      "options": [
+        "A. $p_1\\geqslant p_2$",
+        "B. $p_2>10p_3$",
+        "C. $p_3=100p_0$",
+        "D. $p_1\\leqslant100p_2$"
+      ],
+      "answer": "ACD",
+      "analysis": "A：燃油声压级 $\\geqslant60$ dB，混合 $\\leqslant60$ dB，故 $p_1\\geqslant p_2$，A 正确；B：$p_2\\geqslant10^{2.5}p_0$，$10p_3=10^3p_0$，$p_2$ 可以小于 $10p_3$，B 错误；C：$20\\lg\\frac{p_3}{p_0}=40$，故 $p_3=100p_0$，C 正确；D：$\\frac{p_1}{p_2}\\leqslant\\frac{10^{4.5}p_0}{10^{2.5}p_0}=100$，D 正确。选 ACD。",
+      "tags": [
+        "概率统计"
+      ],
+      "source": "2023年新高考I卷数学 第10题"
+    },
+    {
+      "id": "2023-I-MATH-11",
+      "no": 11,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "多选",
+      "score": 5,
+      "stem": "已知函数 $f(x)$ 的定义域为 $\\mathbf{R}$，$f(xy)=yf(x)+xf(y)$，则（ ）",
+      "options": [
+        "A. $f(0)=0$",
+        "B. $f(1)=0$",
+        "C. $f(x)$ 是偶函数",
+        "D. $x=0$ 为 $f(x)$ 的极小值点"
+      ],
+      "answer": "AB",
+      "analysis": "A：取 $x=y=0$ 得 $f(0)=0$，A 正确；B：取 $x=y=1$ 得 $f(1)=2f(1)$，故 $f(1)=0$，B 正确；C：取 $x=y=-1$ 得 $f(-1)=0$，再取 $y=-1$ 得 $f(-x)=-f(x)$，$f$ 为奇函数，C 错误；D：$f(x)=x\\ln|x|$（$x\\ne0$）、$f(0)=0$ 满足题设，但 $f(x)<0=f(0)$（$0<x<1$），$x=0$ 不是极小值点，D 错误。选 AB。",
+      "tags": [
+        "函数"
+      ],
+      "source": "2023年新高考I卷数学 第11题"
+    },
+    {
+      "id": "2023-I-MATH-12",
+      "no": 12,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "多选",
+      "score": 5,
+      "stem": "下列物体中，能够被整体放入棱长为 $1$（单位：m）的正方体容器（容器壁厚度忽略不计）内的有（ ）",
+      "options": [
+        "A. 直径为 $0.99$ m 的球体",
+        "B. 所有棱长均为 $1.4$ m 的四面体",
+        "C. 底面直径为 $0.01$ m，高为 $1.8$ m 的圆柱体",
+        "D. 底面直径为 $1.2$ m，高为 $0.01$ m 的圆柱体"
+      ],
+      "answer": "ABD",
+      "analysis": "A：直径 $0.99<1$，可放入，A 正确；B：棱长 $1.4$ 的正四面体可放入棱长 $\\frac{1.4}{\\sqrt2}\\approx0.99<1$ 的正方体（顶点取正方体间隔顶点），B 正确；C：高 $1.8$ 超过正方体体对角线 $\\sqrt3\\approx1.73$，C 错误；D：薄圆盘可斜放于中心六边形截面中，该截面内切圆直径 $\\frac{\\sqrt6}{2}\\approx1.22>1.2$，D 正确。选 ABD。",
+      "tags": [
+        "立体几何"
+      ],
+      "source": "2023年新高考I卷数学 第12题"
+    },
+    {
+      "id": "2023-I-MATH-13",
+      "no": 13,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "填空",
+      "score": 5,
+      "stem": "某学校开设了 $4$ 门体育类选修课和 $4$ 门艺术类选修课，学生需从这 $8$ 门课中选修 $2$ 门或 $3$ 门课，并且每类选修课至少选修 $1$ 门，则不同的选课方案共有________种（用数字作答）。",
+      "options": null,
+      "answer": "$64$",
+      "analysis": "选 $2$ 门：$4\\times4=16$ 种；选 $3$ 门：$\\binom42\\times4+4\\times\\binom42=48$ 种；共 $64$ 种。",
+      "tags": [
+        "概率统计"
+      ],
+      "source": "2023年新高考I卷数学 第13题"
+    },
+    {
+      "id": "2023-I-MATH-14",
+      "no": 14,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "填空",
+      "score": 5,
+      "stem": "在正四棱台 $ABCD-A_1B_1C_1D_1$ 中，$AB=2$，$A_1B_1=1$，$AA_1=\\sqrt2$，则该棱台的体积为________。",
+      "options": null,
+      "answer": "$\\frac{7\\sqrt6}{6}$",
+      "analysis": "高 $h=\\sqrt{AA_1^2-\\left(\\frac{\\sqrt2}{2}\\right)^2}=\\sqrt{2-\\frac12}=\\frac{\\sqrt6}{2}$，体积 $V=\\frac{h}{3}(4+1+\\sqrt{4\\times1})=\\frac{7h}{3}=\\frac{7\\sqrt6}{6}$。",
+      "tags": [
+        "立体几何"
+      ],
+      "source": "2023年新高考I卷数学 第14题"
+    },
+    {
+      "id": "2023-I-MATH-15",
+      "no": 15,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "填空",
+      "score": 5,
+      "stem": "已知函数 $f(x)=\\cos\\omega x-1(\\omega>0)$ 在区间 $[0,2\\pi]$ 有且仅有 $3$ 个零点，则 $\\omega$ 的取值范围是________。",
+      "options": null,
+      "answer": "$[2,3)$",
+      "analysis": "零点满足 $\\cos\\omega x=1$，即 $x=\\frac{2k\\pi}{\\omega}$；在 $[0,2\\pi]$ 内恰有 $k=0,1,2$ 三个零点当且仅当 $\\frac{4\\pi}{\\omega}\\leqslant2\\pi<\\frac{6\\pi}{\\omega}$，即 $2\\leqslant\\omega<3$。",
+      "tags": [
+        "三角函数"
+      ],
+      "source": "2023年新高考I卷数学 第15题"
+    },
+    {
+      "id": "2023-I-MATH-16",
+      "no": 16,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "填空",
+      "score": 5,
+      "stem": "已知双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 的左、右焦点分别为 $F_1,F_2$。点 $A$ 在 $C$ 上，点 $B$ 在 $y$ 轴上，$\\overrightarrow{F_1A}\\perp\\overrightarrow{F_1B}$，$\\overrightarrow{F_2A}=-\\frac23\\overrightarrow{F_2B}$，则 $C$ 的离心率为________。",
+      "options": null,
+      "answer": "$\\frac{3\\sqrt5}{5}$",
+      "analysis": "设 $F_1(-c,0)$，$F_2(c,0)$，$B(0,t)$，由 $\\overrightarrow{F_2A}=-\\frac23\\overrightarrow{F_2B}$ 得 $A\\left(\\frac{5c}{3},-\\frac{2t}{3}\\right)$；由 $\\overrightarrow{F_1A}\\perp\\overrightarrow{F_1B}$ 得 $\\frac{8c^2}{3}-\\frac{2t^2}{3}=0$，即 $t^2=4c^2$；$A$ 在双曲线上得 $\\frac{25c^2}{9a^2}-\\frac{16c^2}{9b^2}=1$，即 $25e^4-50e^2+9=0$，$e>1$，故 $e^2=\\frac95$，$e=\\frac{3\\sqrt5}{5}$。",
+      "tags": [
+        "圆锥曲线"
+      ],
+      "source": "2023年新高考I卷数学 第16题"
+    },
+    {
+      "id": "2023-I-MATH-17",
+      "no": 17,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "解答",
+      "score": 10,
+      "stem": "已知在 $\\triangle ABC$ 中，$A+B=3C$，$2\\sin(A-C)=\\sin B$。（1）求 $\\sin A$；（2）设 $AB=5$，求 $AB$ 边上的高。",
+      "options": null,
+      "answer": "（1）$\\frac{3\\sqrt{10}}{10}$；（2）$6$。",
+      "analysis": "（1）由 $A+B+C=\\pi$ 及 $A+B=3C$ 得 $C=\\frac{\\pi}{4}$；$2\\sin\\left(A-\\frac{\\pi}{4}\\right)=\\sin\\left(A+\\frac{\\pi}{4}\\right)$，展开得 $\\sin A=3\\cos A$，故 $\\tan A=3$，$\\sin A=\\frac{3\\sqrt{10}}{10}$。（2）由正弦定理 $\\frac{AB}{\\sin C}=5\\sqrt2$，$\\sin B=\\sin\\left(A+\\frac{\\pi}{4}\\right)=\\frac{2}{\\sqrt5}$，$b=5\\sqrt2\\cdot\\frac{2}{\\sqrt5}=2\\sqrt{10}$，$AB$ 边上的高 $=b\\sin A=2\\sqrt{10}\\cdot\\frac{3}{\\sqrt{10}}=6$。",
+      "tags": [
+        "解三角形"
+      ],
+      "source": "2023年新高考I卷数学 第17题"
+    },
+    {
+      "id": "2023-I-MATH-18",
+      "no": 18,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "解答",
+      "score": 12,
+      "stem": "如图，在正四棱柱 $ABCD-A_1B_1C_1D_1$ 中，$AB=2$，$AA_1=4$。点 $A_2,B_2,C_2,D_2$ 分别在棱 $AA_1,BB_1,CC_1,DD_1$ 上，$AA_2=1$，$BB_2=DD_2=2$，$CC_2=3$。（1）证明：$B_2C_2\\parallel A_2D_2$；（2）点 $P$ 在棱 $BB_1$ 上，当二面角 $P-A_2C_2-D_2$ 为 $150^\\circ$ 时，求 $B_2P$。（见原卷图）",
+      "options": null,
+      "answer": "（1）证明见解析；（2）$B_2P=1$。",
+      "analysis": "（1）以 $A$ 为原点建系：$A_2(0,0,1)$，$B_2(2,0,2)$，$C_2(2,2,3)$，$D_2(0,2,2)$，$\\overrightarrow{B_2C_2}=(0,2,1)=\\overrightarrow{A_2D_2}$，故 $B_2C_2\\parallel A_2D_2$。（2）设 $P(2,0,p)$，平面 $A_2C_2D_2$ 的法向量可取 $\\vec n_1=(1,1,-2)$，平面 $PA_2C_2$ 的法向量可取 $\\vec n_2=(1-p,p-3,2)$；由二面角为 $150^\\circ$ 得 $\\frac{|\\vec n_1\\cdot\\vec n_2|}{|\\vec n_1||\\vec n_2|}=\\frac{\\sqrt3}{2}$，即 $\\frac{6}{\\sqrt6\\sqrt{2p^2-8p+14}}=\\frac{\\sqrt3}{2}$，解得 $p=1$ 或 $3$，故 $B_2P=|p-2|=1$。",
+      "tags": [
+        "立体几何"
+      ],
+      "source": "2023年新高考I卷数学 第18题"
+    },
+    {
+      "id": "2023-I-MATH-19",
+      "no": 19,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "解答",
+      "score": 12,
+      "stem": "已知函数 $f(x)=ae^x+a-x$。（1）讨论 $f(x)$ 的单调性；（2）证明：当 $a>0$ 时，$f(x)>2\\ln a+\\frac32$。",
+      "options": null,
+      "answer": "（1）$a\\leqslant0$ 时 $f(x)$ 在 $\\mathbf{R}$ 上单调递减；$a>0$ 时 $f(x)$ 在 $(-\\infty,-\\ln a)$ 上单调递减，在 $(-\\ln a,+\\infty)$ 上单调递增；（2）证明见解析。",
+      "analysis": "（1）$f'(x)=ae^x-1$；$a\\leqslant0$ 时 $f'(x)<0$ 恒成立，$f$ 在 $\\mathbf{R}$ 上单调递减；$a>0$ 时 $f'(x)=0$ 得 $x=-\\ln a$，$f$ 在 $(-\\infty,-\\ln a)$ 上单调递减，在 $(-\\ln a,+\\infty)$ 上单调递增。（2）$a>0$ 时 $f(x)\\geqslant f(-\\ln a)=1+a+\\ln a$；只需 $1+a+\\ln a>2\\ln a+\\frac32$，即 $a-\\ln a-\\frac12>0$；令 $g(a)=a-\\ln a-\\frac12$，$g'(a)=1-\\frac1a$，$g$ 在 $a=1$ 处取最小值 $g(1)=\\frac12>0$，故结论成立。",
+      "tags": [
+        "导数"
+      ],
+      "source": "2023年新高考I卷数学 第19题"
+    },
+    {
+      "id": "2023-I-MATH-20",
+      "no": 20,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "解答",
+      "score": 12,
+      "stem": "设等差数列 $\\{a_n\\}$ 的公差为 $d$，且 $d>1$。令 $b_n=\\frac{n^2+n}{a_n}$，记 $S_n,T_n$ 分别为数列 $\\{a_n\\}$，$\\{b_n\\}$ 的前 $n$ 项和。（1）若 $3a_2=3a_1+a_3$，$S_3+T_3=21$，求 $\\{a_n\\}$ 的通项公式；（2）若 $\\{b_n\\}$ 为等差数列，且 $S_{99}-T_{99}=99$，求 $d$。",
+      "options": null,
+      "answer": "（1）$a_n=3n$；（2）$d=\\frac{51}{50}$。",
+      "analysis": "（1）由 $3a_2=3a_1+a_3$ 得 $a_1=d$；$S_3=6d$，$T_3=\\frac2d+\\frac3d+\\frac4d=\\frac9d$，由 $6d+\\frac9d=21$ 及 $d>1$ 得 $d=3$，故 $a_n=3n$。（2）由 $2b_2=b_1+b_3$ 得 $\\frac{12}{a_1+d}=\\frac{2}{a_1}+\\frac{12}{a_1+2d}$，化简得 $(a_1-d)(a_1-2d)=0$；若 $a_1=d$，则 $b_n=\\frac{n+1}{d}$，$S_{99}-T_{99}=4950d-\\frac{5049}{d}=99$，解得 $d=\\frac{51}{50}$（$d>1$）；若 $a_1=2d$，则 $b_n=\\frac{n}{d}$，$S_{99}-T_{99}=5049d-\\frac{4950}{d}=99$，解得 $d=1$（舍去，$d>1$）。故 $d=\\frac{51}{50}$。",
+      "tags": [
+        "数列"
+      ],
+      "source": "2023年新高考I卷数学 第20题"
+    },
+    {
+      "id": "2023-I-MATH-21",
+      "no": 21,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "解答",
+      "score": 12,
+      "stem": "甲、乙两人投篮，每次由其中一人投篮，规则如下：若命中则此人继续投篮，若未命中则换为对方投篮。无论之前投篮情况如何，甲每次投篮的命中率均为 $0.6$，乙每次投篮的命中率均为 $0.8$。由抽签确定第 $1$ 次投篮的人选，第 $1$ 次投篮的人是甲、乙的概率各为 $0.5$。（1）求第 $2$ 次投篮的人是乙的概率；（2）求第 $i$ 次投篮的人是甲的概率；（3）已知：若随机变量 $X_i$ 服从两点分布，且 $P(X_i=1)=1-P(X_i=0)=q_i$，$i=1,2,\\cdots,n$，则 $E\\left(\\sum_{i=1}^nX_i\\right)=\\sum_{i=1}^nq_i$。记前 $n$ 次（即从第 $1$ 次到第 $n$ 次投篮）中甲投篮的次数为 $Y$，求 $E(Y)$。",
+      "options": null,
+      "answer": "（1）$0.6$；（2）$\\frac13+\\frac16\\left(\\frac25\\right)^{i-1}$；（3）$E(Y)=\\frac{n}{3}+\\frac{5}{18}\\left[1-\\left(\\frac25\\right)^n\\right]$。",
+      "analysis": "（1）$P=0.5\\times0.4+0.5\\times0.8=0.6$。（2）设 $p_i$ 为第 $i$ 次投篮的人是甲的概率，则 $p_{i+1}=0.6p_i+0.2(1-p_i)=0.2+0.4p_i$，$p_1=0.5$；$p_i-\\frac13=\\left(\\frac25\\right)^{i-1}\\left(p_1-\\frac13\\right)$，故 $p_i=\\frac13+\\frac16\\left(\\frac25\\right)^{i-1}$。（3）$E(Y)=\\sum_{i=1}^np_i=\\frac{n}{3}+\\frac16\\cdot\\frac{1-(2/5)^n}{1-2/5}=\\frac{n}{3}+\\frac{5}{18}\\left[1-\\left(\\frac25\\right)^n\\right]$。",
+      "tags": [
+        "概率统计"
+      ],
+      "source": "2023年新高考I卷数学 第21题"
+    },
+    {
+      "id": "2023-I-MATH-22",
+      "no": 22,
+      "paperId": "2023-newgaokao1-math",
+      "province": "新高考I卷",
+      "subject": "数学",
+      "year": 2023,
+      "type": "解答",
+      "score": 12,
+      "stem": "在直角坐标系 $xOy$ 中，点 $P$ 到 $x$ 轴的距离等于点 $P$ 到点 $\\left(0,\\frac12\\right)$ 的距离，记动点 $P$ 的轨迹为 $W$。（1）求 $W$ 的方程；（2）已知矩形 $ABCD$ 有三个顶点在 $W$ 上，证明：矩形 $ABCD$ 的周长大于 $3\\sqrt3$。",
+      "options": null,
+      "answer": "（1）$y=x^2+\\frac14$；（2）证明见解析。",
+      "analysis": "（1）设 $P(x,y)$，由 $|y|=\\sqrt{x^2+\\left(y-\\frac12\\right)^2}$ 得 $y=x^2+\\frac14$。（2）设在 $W$ 上的三个顶点中，$B$ 与另两点相邻，$B(b,b^2+\\frac14)$，$AB$ 斜率为 $m\\ne0$，则 $A$、$C$ 为直线 $AB$、$BC$ 与 $W$ 的另一交点，$A(m-b,(m-b)^2+\\frac14)$，$C\\left(-\\frac1m-b,\\left(-\\frac1m-b\\right)^2+\\frac14\\right)$；记 $u=2b$，则 $|AB|=|m-u|\\sqrt{1+m^2}$，$|BC|=\\frac{|1+um|}{m^2}\\sqrt{1+m^2}$，周长 $L=2\\sqrt{1+m^2}\\left(|m-u|+\\frac{|1+um|}{m^2}\\right)=\\frac{2\\sqrt{1+m^2}}{m^2}\\left(|m||m^2-v|+|1+v|\\right)$（$v=um$）；$|m||m^2-v|+|1+v|\\geqslant(1+m^2)\\min(1,|m|)$，故 $L\\geqslant\\frac{2(1+m^2)^{3/2}\\min(1,|m|)}{m^2}$；若 $|m|\\geqslant1$，$L\\geqslant\\frac{2(1+m^2)^{3/2}}{m^2}\\geqslant3\\sqrt3$（在 $m^2=2$ 处取最小值 $3\\sqrt3$，此时等号要求 $A=B$ 或 $C=B$，不可能）；若 $|m|<1$，$L\\geqslant\\frac{2(1+m^2)^{3/2}}{|m|}>4\\sqrt2>3\\sqrt3$。故矩形周长大于 $3\\sqrt3$。",
+      "tags": [
+        "圆锥曲线"
+      ],
+      "source": "2023年新高考I卷数学 第22题"
+    }
+  ],
+  "answerNote": "无官方答案 PDF，答案为据题重算核验（试卷 PDF 文本层完整，逐题看图复核；II 卷 Q16 由图读出周期、Q19 直方图数据据原图逐组读取）。"
+}

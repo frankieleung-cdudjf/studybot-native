@@ -177,6 +177,8 @@ data class StructuredQuestion(
     val type: String = "",
     val score: Double = 0.0,
     val stem: String = "",
+    /// 选考题（二选一）：只计其中一道（取较高分），演练总分按 paper.totalScore 计。
+    val elective: Boolean = false,
     val options: List<String> = emptyList(),
     val answer: String = "",
     val analysis: String = "",

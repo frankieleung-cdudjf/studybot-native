@@ -341,17 +341,32 @@ struct ExamView: View {
     }
 
     var objectiveScore: Double {
-        questions.filter { $0.isObjective }.reduce(0) { total, q in
-            let user = userAnswer(for: q)
-            return total + (q.grade(userAnswer: user) ? q.score : 0)
-        }
+        questions.filter { $0.isObjective && !$0.elective }.reduce(0) { total, q in
+            total + earnedScore(for: q)
+        } + (questions.filter { $0.isObjective && $0.elective }.map { earnedScore(for: $0) }.max() ?? 0)
     }
 
     var subjectiveScore: Double {
-        questions.filter { !$0.isObjective }.reduce(0) { total, q in
-            (selfMarks[q.id] == true) ? total + q.score : total
-        }
+        questions.filter { !$0.isObjective && !$0.elective }.reduce(0) { total, q in
+            total + earnedScore(for: q)
+        } + (questions.filter { !$0.isObjective && $0.elective }.map { earnedScore(for: $0) }.max() ?? 0)
     }
+
+    /// 单题得分（客观题自动判分，主观题按自评）。选考题由调用方只取最高一道。
+    private func earnedScore(for q: PracticeQuestion) -> Double {
+        if q.isObjective {
+            let user = userAnswer(for: q)
+            return q.grade(userAnswer: user) ? q.score : 0
+        }
+        return (selfMarks[q.id] == true) ? q.score : 0
+    }
+
+    /// 选考题说明（取首条 electiveNote，如“Q22 与 Q23 为两道 10 分选考题，考试只计其中一道”）。
+    var electiveNote: String? {
+        paperFile.questions.compactMap { $0.electiveNote }.first
+    }
+
+    var hasElective: Bool { questions.contains { $0.elective } }
 
     var totalScore: Double { objectiveScore + subjectiveScore }
 
@@ -376,6 +391,10 @@ struct ExamView: View {
                                 .font(.title3.bold())
                             Text("客观题 \(formatNumber(objectiveScore)) 分（自动判分）· 主观题 \(formatNumber(subjectiveScore)) 分（自评）")
                                 .font(.subheadline).foregroundStyle(.secondary)
+                            if hasElective, let note = electiveNote {
+                                Text(note)
+                                    .font(.footnote).foregroundStyle(.secondary)
+                            }
                             Text("主观题请逐题对照答案自评：点“得分”或“不得分”。")
                                 .font(.footnote).foregroundStyle(.secondary)
                         }
@@ -471,7 +490,7 @@ struct ExamQuestionRow: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             HStack {
-                Text("第 \(question.no ?? 0) 题 · \(question.type) · \(formatNumber(question.score)) 分")
+                Text("第 \(question.no ?? 0) 题 · \(question.type) · \(formatNumber(question.score)) 分\(question.elective ? " · 选考（二选一，只计一道）" : "")")
                     .font(.subheadline).foregroundStyle(.secondary)
                 Spacer()
                 if submitted && question.isObjective {

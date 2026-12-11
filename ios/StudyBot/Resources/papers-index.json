@@ -954,7 +954,7 @@
     "url": "https://raw.githubusercontent.com/frankieleung-cdudjf/tifen-review-app/main/papers/2024/2024年江苏卷物理答案解析.pdf",
     "duration": 75,
     "structure": {
-      "objective": 10,
+      "objective": 11,
       "subjective": 5
     },
     "note": "江苏卷物理单科卷"
@@ -970,7 +970,7 @@
     "url": "https://raw.githubusercontent.com/frankieleung-cdudjf/tifen-review-app/main/papers/2024/2024年江苏卷物理试卷.pdf",
     "duration": 75,
     "structure": {
-      "objective": 10,
+      "objective": 11,
       "subjective": 5
     },
     "note": "江苏卷物理单科卷"
@@ -986,8 +986,8 @@
     "url": "https://raw.githubusercontent.com/frankieleung-cdudjf/tifen-review-app/main/papers/2024/2024年浙江卷物理答案解析.pdf",
     "duration": 90,
     "structure": {
-      "objective": 13,
-      "subjective": 7
+      "objective": 15,
+      "subjective": 5
     },
     "note": "浙江卷物理选考（6月）"
   },
@@ -1002,8 +1002,8 @@
     "url": "https://raw.githubusercontent.com/frankieleung-cdudjf/tifen-review-app/main/papers/2024/2024年浙江卷物理试卷.pdf",
     "duration": 90,
     "structure": {
-      "objective": 13,
-      "subjective": 7
+      "objective": 15,
+      "subjective": 5
     },
     "note": "浙江卷物理选考（6月）"
   },
@@ -7699,5 +7699,69 @@
     "source": "夜雨聆风学习网",
     "credibility": "公开转载",
     "sourceUrl": "https://www.yeyulingfeng.com/wendang/91311475.html"
+  },
+  {
+    "id": "mock-2026-sjs-chinese-paper",
+    "year": 2026,
+    "province": "北京市石景山区",
+    "subject": "语文",
+    "kind": "paper",
+    "filename": "2026年北京市石景山区高三语文模拟卷.pdf",
+    "duration": 150,
+    "structure": {
+      "objective": 12,
+      "subjective": 10
+    },
+    "note": "石景山一模；试卷与参考答案刊于同一来源页；22题已结构化进考点匹配池",
+    "grade": "高三",
+    "sourceUrl": "https://www.gaokaotiku.com/proxy-pdf.php?id=55117"
+  },
+  {
+    "id": "mock-2026-hd-english-paper",
+    "year": 2026,
+    "province": "北京市海淀区",
+    "subject": "英语",
+    "kind": "paper",
+    "filename": "2026年北京市海淀区高三英语模拟卷.pdf",
+    "duration": 100,
+    "structure": {
+      "objective": 29,
+      "subjective": 15
+    },
+    "note": "海淀高三查漏补缺练习；试卷与参考答案刊于同一来源页；44题已结构化进考点匹配池",
+    "grade": "高三",
+    "sourceUrl": "https://www.gaokaotiku.com/proxy-pdf.php?id=59072"
+  },
+  {
+    "id": "mock-2026-changsha-physics-paper",
+    "year": 2026,
+    "province": "湖南省长沙市",
+    "subject": "物理",
+    "kind": "paper",
+    "filename": "2026年湖南省长沙市高三物理模拟卷.pdf",
+    "duration": 75,
+    "structure": {
+      "objective": 10,
+      "subjective": 5
+    },
+    "note": "长沙一模；来源页含完整试题与参考答案，未结构化",
+    "grade": "高三",
+    "sourceUrl": "https://www.sjds.net/a/465087.html"
+  },
+  {
+    "id": "mock-2026-yanqing-chinese-paper",
+    "year": 2026,
+    "province": "北京市延庆区",
+    "subject": "语文",
+    "kind": "paper",
+    "filename": "2026年北京市延庆区高三语文模拟卷.pdf",
+    "duration": 150,
+    "structure": {
+      "objective": 12,
+      "subjective": 10
+    },
+    "note": "延庆一模；来源页含完整试题与参考答案，未结构化",
+    "grade": "高三",
+    "sourceUrl": "https://www.gaokaotiku.com/proxy-pdf.php?id=55110"
   }
 ]

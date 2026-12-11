@@ -254,6 +254,15 @@ fun ExamScreen(paperId: String) {
     val correctCount = if (submitted) objective.count { q ->
         answers[q.id]?.trim()?.uppercase()?.firstOrNull() == q.answer.trim().uppercase().firstOrNull()
     } else 0
+    // 演练计分：选考题（二选一）只计一道（取较高分），总分按 paper.totalScore 计。
+    // 安卓此前只计正确题数、不算分，无 160 分越顶问题；此处补齐与 iOS 一致的选考感知计分。
+    fun objectiveEarned(q: StructuredQuestion): Double =
+        if (answers[q.id]?.trim()?.uppercase()?.firstOrNull() == q.answer.trim().uppercase().firstOrNull()) q.score else 0.0
+    val objectiveScore = if (submitted) {
+        objective.filter { !it.elective }.sumOf { objectiveEarned(it) } +
+            (objective.filter { it.elective }.maxOfOrNull { objectiveEarned(it) } ?: 0.0)
+    } else 0.0
+    val hasElective = paper.questions.any { it.elective }
 
     Column(Modifier.fillMaxSize()) {
         Text(
@@ -265,11 +274,18 @@ fun ExamScreen(paperId: String) {
         val ss = remaining % 60
         Text(
             if (!started) "考试时长 ${paper.paper.duration} 分钟，点开始后倒计时"
-            else if (submitted) "已交卷：客观题 $correctCount / ${objective.size} 正确（主观题请对照答案自评）"
+            else if (submitted) "已交卷：客观题 $correctCount / ${objective.size} 正确，客观得分 ${"%g".format(objectiveScore)} / ${paper.paper.totalScore} 分（主观题请对照答案自评）"
             else "剩余时间 %02d:%02d".format(mm, ss),
             style = MaterialTheme.typography.bodyMedium,
             modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
         )
+        if (hasElective) {
+            Text(
+                "选考题（二选一）：只计其中一道（取较高分），满分按 ${paper.paper.totalScore} 分计。",
+                style = MaterialTheme.typography.bodySmall,
+                modifier = Modifier.padding(horizontal = 16.dp, vertical = 2.dp)
+            )
+        }
         if (!started) {
             Button(
                 onClick = { started = true },
@@ -292,7 +308,7 @@ fun ExamScreen(paperId: String) {
                     border = glassCardBorder()
                     ) {
                         Column(Modifier.padding(14.dp)) {
-                            Text("${q.no}. （${q.type} · ${q.score} 分）", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
+                            Text("${q.no}. （${q.type} · ${q.score} 分${if (q.elective) " · 选考" else ""}）", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
                             LatexText(q.stem, style = MaterialTheme.typography.bodyLarge)
                             if (q.options.isNotEmpty()) {
                                 q.options.forEach { opt ->
