@@ -120,7 +120,7 @@ if let f = decode(FormulaFile.self, resource: "formulas") { formulas = f.formula
 vectorQuestions = decode([VectorQuestion].self, resource: "vector-bank") ?? []
 manifest = decode(QuestionManifest.self, resource: "question-manifest")
 
-// 演示模型：5 个分包文件
+// 演示模型：12 个分包文件（旧 5 包 + 真 3D batch1–7；旧 4 科包已为空数组，地理 16 条仍在）
 var all: [DemoModel] = []
 // 演示模型：7 个分包文件（v9.3 Lane D 新增 demo-true3d-batch1：真 3D 模型 13 个；
 // v9.4 Lane D 新增 demo-true3d-batch2：P0 返工 10 个，含 phys-efield 迁移）
@@ -160,7 +160,7 @@ mockPapers = MockMatching.loadMockPapers()
 }
 
 /// 代码内置模型：演示数据里没有平抛 / 弹性碰撞 / 原电池 / 独立正弦函数，
-/// 在此补齐（不改 shared-data）。其余 172 个模型全部来自 JSON。
+/// 在此补齐（不改 shared-data）。其余 201 个模型全部来自 JSON。
 static var builtinDemos: [DemoModel] {
 let sine = DemoModel(
 id: "builtin-sine", kind: "func", subject: "math", grade: "高一", name: "正弦函数",
