@@ -901,9 +901,26 @@
       "subjective": 5,
       "totalScore": 100,
       "year": 2026
+    },
+    {
+      "answerNote": "2026 广西卷物理，15 题，75 分钟，满分 100 分。题干与解析据教师版答案 PDF、hehewo 试卷知识库（https://www.hehewo.com/papers/gaokao-2026-guangxi-physics）与 sjds.net 逐题拆解（https://sjds.net/article/12723.html）逐题核对：选择题答案 1.B 2.A 3.C 4.D 5.B 6.C 7.B 8.AD 9.BC 10.AC 与教师版答案页一致（Q9 除外，见下）。分值据广西卷常规结构推断（非官方公布）：单选每题 4 分、多选每题 6 分共 46 分；非选择题 Q11 8 分、Q12 8 分、Q13 10 分、Q14 12 分、Q15 16 分，合计 100 分。Q1：本地试卷 PDF 将两种元素印为 ²³⁵₉₇Bk（锫）与 ²³⁵₉₂U（铀），已按本地试卷入库；公开解析（hehewo、sjds）作 ²³⁵₉₄Pu（钚），两种写法下答案均为 B（质量数均为 235）。Q2 选项 B 据本地试卷为 2.94 m（1000/340），公开解析作 2.96 m。Q9：本地教师版答案页作 BD，但经电路与折射定律复核（两种材料并联在滑动变阻器滑片左侧部分，滑片向左移动时材料两端电压 U 减小，n₁ 减小、n₂ 增大，n₁/n₂ 减小，sin r 减小，r 减小，θ=r−i 变小）并对照 hehewo 与 sjds 两家公开解析，正确答案为 BC，已按 BC 入库。Q14(4)：本地试卷作 80 km/h≤v≤110 km/h 时 η=0.9、v=120 km/h 时 η=0.8，已按本地试卷入库；公开解析作 90 km/h≤v≤110 km/h、v≥120 km/h，两种写法下方案选择均为方案二。Q15(3)：安培力做功按“恰好到达顶点 O”取 W_安=½BIlh（hehewo、sjds 一致）；本地教师版解析另给出停下点做功形式 W=2μmgh(1−μmg/(BIl))，在 I=2μmg/(Bl) 时两者均等于 μmgh。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2026-guangxi-physics.json",
+      "id": "2026-guangxi-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2026-GX-physics-paper"
+      ],
+      "province": "广西",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2026
     }
   ],
-  "totalQuestions": 1556,
+  "totalQuestions": 1571,
   "updatedAt": "2026-12-11",
   "version": 4
 }
