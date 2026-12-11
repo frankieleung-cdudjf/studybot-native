@@ -34,7 +34,13 @@ data class PhotoSolveResult(
     val conclusion: String = "",
     val scorePoints: List<String> = emptyList(),
     val pitfalls: List<String> = emptyList()
-)
+) {
+    /** 七段全部为空时视为“空结果”：调用方应按接口返回异常处理（明确报错+可重试），
+     * 不许渲染空白结果页（v9.7 Lane 3 修：模型返回 "{}" 时旧版会显示空白页）。 */
+    fun isEmpty(): Boolean = question.isEmpty() && subject.isEmpty() && analysis.isEmpty()
+        && solutionSteps.isEmpty() && conclusion.isEmpty()
+        && scorePoints.isEmpty() && pitfalls.isEmpty()
+}
 
 class PhotoSolveException(message: String) : Exception(message)
 
@@ -115,12 +121,25 @@ object PhotoSolveProtocol {
         }
     }
 
-    /** 从模型返回文本中抠出第一个完整 JSON 对象；找不到则返回 null（调用方走原文兜底）。 */
+    /** 从模型返回文本中抠出第一个完整 JSON 对象；找不到则返回 null（调用方走原文兜底）。
+     * v9.7 Lane 3 修：旧版取第一个 "{" 到最后一个 "}"，模型前言里一旦带花括号
+     * （如“本题考查 {函数} 最值”）就会抠出非法 JSON、整段解析降级为原文，
+     * 丢掉全部结构化字段。现逐个 "{" 尝试，能解析为 JSON 对象才返回。 */
     fun extractJsonObject(text: String): String? {
-        val start = text.indexOf('{')
         val end = text.lastIndexOf('}')
-        if (start < 0 || end < 0 || start > end) return null
-        return text.substring(start, end + 1)
+        if (end < 0) return null
+        var start = text.indexOf('{')
+        while (start >= 0 && start < end) {
+            val candidate = text.substring(start, end + 1)
+            try {
+                lenientJson.parseToJsonElement(candidate).jsonObject
+                return candidate
+            } catch (_: Exception) {
+                // 不是合法 JSON 对象，试下一个 "{"
+            }
+            start = text.indexOf('{', start + 1)
+        }
+        return null
     }
 
     private val lenientJson = Json { ignoreUnknownKeys = true }
