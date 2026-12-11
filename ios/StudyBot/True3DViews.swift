@@ -5057,7 +5057,7 @@ struct True3DReadoutView: View {
                         "S 形曲线：K/2 时增长速率最大；J 形是理想模型"]
             case "hormone":
                 let glu = p("glucose", 5.5)
-                return ["血糖 \(String(format: "%.1f", glu)) mmol/L（正常 3.9–6.1）　\(glu > 6.1 ? "偏高：胰岛素分泌增加" : (glu < 3.9 ? "偏低：胰高血糖素分泌增加" : "正常范围")",
+                return ["血糖 \(String(format: "%.1f", glu)) mmol/L（正常 3.9–6.1）　\(glu > 6.1 ? "偏高：胰岛素分泌增加" : (glu < 3.9 ? "偏低：胰高血糖素分泌增加" : "正常范围"))",
                         "胰岛素是唯一降血糖激素；负反馈调节"]
             case "blood-type":
                 return ["子代：\(True3D.bloodTypeCross(father: Int(p("father", 1)), mother: Int(p("mother", 4))))",

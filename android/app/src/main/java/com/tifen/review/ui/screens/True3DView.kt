@@ -3016,7 +3016,6 @@ private class True3DRenderer : GLSurfaceView.Renderer {
         }
         return out
     }
-}
 
     // ---- v9.6 Lane 2 Batch 5/6/7 新场景（Android GL 层无 3D 钉住文字，字母/数值读数放下方读数面板） ----
 
@@ -3756,6 +3755,7 @@ private class True3DRenderer : GLSurfaceView.Renderer {
         }
         return out
     }
+}
 
 
 // ---------------------------------------------------------------------
