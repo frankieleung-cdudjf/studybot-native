@@ -608,7 +608,12 @@ SecureField("API Key（仅保存在本机）", text: $favorites.apiKey)
 .disableAutocorrection(true)
 .onChange(of: favorites.apiKey) { _, _ in favorites.saveApiSettings() }
 .onChange(of: favorites.apiProvider) { _, _ in favorites.saveApiSettings() }
-                Text("Key 只保存在本机 UserDefaults，不会上传到任何服务器。未填 Key 时拍照解题仅做本地占位提示，不会假装已解出。")
+                TextField("模型 / 接入点（可空，默认 \(FavoritesStore.defaultModel(for: favorites.apiProvider)))", text: $favorites.apiModel)
+                    .frame(minHeight: 44)
+                    .autocapitalization(.none)
+                    .disableAutocorrection(true)
+                    .onChange(of: favorites.apiModel) { _, _ in favorites.saveApiSettings() }
+                Text("Key 与模型只保存在本机 UserDefaults，不会上传到任何服务器。DeepSeek 用 deepseek-chat（纯文字，靠本机 OCR 识别题干）；豆包默认用视觉模型直接看图，若在火山引擎方舟建了推理接入点，请把接入点 ID（ep-…）填在上面。未填 Key 时拍照解题会明确提示去设置填写，不会假装已解出。")
                     .font(.footnote).foregroundStyle(.secondary)
             }
             Section(header: Text("数据")) {

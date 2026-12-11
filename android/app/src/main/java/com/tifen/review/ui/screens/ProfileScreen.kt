@@ -204,6 +204,14 @@ fun SettingsScreen() {
         apiKey = savedKey
         apiKeyLoaded = true
     }
+    val savedProvider by Store.apiProviderFlow(context).collectAsState(initial = "DeepSeek")
+    val savedModel by Store.apiModelFlow(context).collectAsState(initial = "")
+    var apiModel by remember { mutableStateOf("") }
+    var apiModelLoaded by remember { mutableStateOf(false) }
+    if (!apiModelLoaded && savedModel.isNotEmpty()) {
+        apiModel = savedModel
+        apiModelLoaded = true
+    }
     var saved by remember { mutableStateOf(false) }
 
     LazyColumn(Modifier.fillMaxSize()) {
@@ -224,7 +232,19 @@ fun SettingsScreen() {
                 }
                 Spacer(Modifier.height(16.dp))
                 Text("拍照解题 API Key（可选，存在本机，不上传）", style = MaterialTheme.typography.titleMedium)
-                Text("填入自己的 DeepSeek / 豆包 API Key 后，拍照解题才能真正调用；不填则拍照解题保持占位提示，不假装已解出。", style = MaterialTheme.typography.bodySmall)
+                Text("填入自己的 DeepSeek / 豆包 API Key 后，拍照/相册解题会真正调用在线接口，按高考答题卡标准给出完整解析；不填则解题页会明确提示来这里填写。DeepSeek 用 deepseek-chat（纯文字，靠本机 OCR 识别题干）；豆包默认用视觉模型直接看图。", style = MaterialTheme.typography.bodySmall)
+                Spacer(Modifier.height(8.dp))
+                Text("服务商", style = MaterialTheme.typography.titleSmall)
+                Row {
+                    Button(
+                        onClick = { scope.launch { Store.setApiProvider(context, "DeepSeek") } },
+                        modifier = Modifier.height(44.dp).padding(end = 8.dp)
+                    ) { Text(if (savedProvider == "DeepSeek") "DeepSeek ✓" else "DeepSeek") }
+                    Button(
+                        onClick = { scope.launch { Store.setApiProvider(context, "豆包") } },
+                        modifier = Modifier.height(44.dp)
+                    ) { Text(if (savedProvider == "豆包") "豆包 ✓" else "豆包") }
+                }
                 OutlinedTextField(
                     value = apiKey,
                     onValueChange = { apiKey = it; saved = false },
@@ -232,16 +252,30 @@ fun SettingsScreen() {
                     singleLine = true,
                     modifier = Modifier.fillMaxWidth().padding(vertical = 8.dp)
                 )
+                OutlinedTextField(
+                    value = apiModel,
+                    onValueChange = { apiModel = it; saved = false },
+                    label = {
+                        Text(
+                            "模型 / 接入点（可空，默认 " +
+                                com.tifen.review.data.PhotoSolveProtocol.defaultModel(savedProvider) + ")"
+                        )
+                    },
+                    singleLine = true,
+                    modifier = Modifier.fillMaxWidth().padding(bottom = 8.dp)
+                )
+                Text("豆包若在火山引擎方舟建了推理接入点，请把接入点 ID（ep-…）填在上面；留空则用默认视觉模型名。", style = MaterialTheme.typography.bodySmall)
                 Button(
                     onClick = {
                         scope.launch {
                             Store.setApiKey(context, apiKey.trim())
+                            Store.setApiModel(context, apiModel.trim())
                             saved = true
                         }
                     },
                     modifier = Modifier.height(48.dp)
                 ) { Text("保存") }
-                if (saved) Text("已保存到本机 DataStore。拍照解题的联网调用在 v9.1 接入。", style = MaterialTheme.typography.bodyMedium)
+                if (saved) Text("已保存到本机 DataStore。拍照解题的联网调用已接通（v9.6）。", style = MaterialTheme.typography.bodyMedium)
                 Spacer(Modifier.height(16.dp))
                 Text("关于", style = MaterialTheme.typography.titleMedium)
                 Text("StudyBot v9.2.0（安卓原生）· 包名 com.tifen.review\n数据：复习目录 463 模块 / 2503 考点、真题索引 243 套、公式 140 条、模型见图形演示、结构化真题 ${Repo.structuredIndex.papers.size} 套 / ${Repo.structuredIndex.totalQuestions} 题、向量库 119 道。", style = MaterialTheme.typography.bodySmall)

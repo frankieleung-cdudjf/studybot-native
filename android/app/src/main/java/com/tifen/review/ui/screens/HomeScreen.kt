@@ -1,18 +1,25 @@
 package com.tifen.review.ui.screens
 
+import android.Manifest
 import android.content.Context
+import android.content.pm.PackageManager
 import android.net.Uri
 import android.webkit.WebView
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.runtime.collectAsState
+import androidx.core.content.ContextCompat
+import androidx.core.content.FileProvider
+import com.tifen.review.data.Store
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -63,7 +70,6 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
-import androidx.core.content.FileProvider
 import com.tifen.review.data.Repo
 import com.tifen.review.data.ReviewLesson
 import com.tifen.review.data.CatalogModule
@@ -91,27 +97,62 @@ fun HomeScreen(onNavigate: (String) -> Unit, onDetailChanged: (Boolean) -> Unit 
     var formulaQuery by remember { mutableStateOf("") }
     var formulaOpen by remember { mutableStateOf(false) }
     var plusOpen by remember { mutableStateOf(false) }
-    var photoNote by remember { mutableStateOf<String?>(null) }
+    // v9.6 Lane 5：拍照/相册解题已接通在线接口。根因修复：
+    // R1 旧版拍完只弹占位提示，从不调接口；现把图片交给 PhotoSolveScreen 全流程解题。
+    // R2 旧版点“拍照”直接 launch TakePicture：未授权时抛 SecurityException 闪退、
+    //    无相机设备时同样崩溃；现先查设备与权限，拒绝时给明确提示。
+    // R3 旧版 photoUri 在 remember 里只建一次，重复拍照复用同一文件；现每次拍照新建文件。
+    var photoSolveUri by remember { mutableStateOf<Uri?>(null) }
+    var cameraNote by remember { mutableStateOf<String?>(null) }
+    var pendingPhotoUri by remember { mutableStateOf<Uri?>(null) }
+    val savedApiKey by Store.apiKeyFlow(context).collectAsState(initial = "")
+    val savedApiProvider by Store.apiProviderFlow(context).collectAsState(initial = "DeepSeek")
+    val savedApiModel by Store.apiModelFlow(context).collectAsState(initial = "")
+
+    fun newPhotoUri(): Uri {
+        val file = File(context.cacheDir, "photo-solve-${System.currentTimeMillis()}.jpg")
+        return FileProvider.getUriForFile(context, "com.tifen.review.fileprovider", file)
+    }
+
+    val takePicture = rememberLauncherForActivityResult(ActivityResultContracts.TakePicture()) { ok ->
+        if (ok) {
+            pendingPhotoUri?.let { photoSolveUri = it }
+        }
+    }
+    val cameraPermissionLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.RequestPermission()
+    ) { granted ->
+        if (granted) {
+            val uri = newPhotoUri()
+            pendingPhotoUri = uri
+            takePicture.launch(uri)
+        } else {
+            cameraNote = "未获得相机权限，无法拍照。请在系统设置中允许 StudyBot 使用相机，或改用相册选择照片。"
+        }
+    }
+    val pickImage = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri: Uri? ->
+        if (uri != null) photoSolveUri = uri
+    }
+    fun startTakePhoto() {
+        if (!context.packageManager.hasSystemFeature(PackageManager.FEATURE_CAMERA_ANY)) {
+            cameraNote = "当前设备没有可用相机，请改用相册选择照片解题。"
+            return
+        }
+        if (ContextCompat.checkSelfPermission(context, Manifest.permission.CAMERA) ==
+            PackageManager.PERMISSION_GRANTED
+        ) {
+            val uri = newPhotoUri()
+            pendingPhotoUri = uri
+            takePicture.launch(uri)
+        } else {
+            cameraPermissionLauncher.launch(Manifest.permission.CAMERA)
+        }
+    }
 
     // v9.2：屏内二级页（册/章节/模块/考点详情）与公式搜索面板展开时，通知 MainNav
     // 隐藏底部胶囊；回到五科首页且公式面板收起时恢复。只上报显隐，不改导航与题库逻辑。
     LaunchedEffect(level, formulaOpen) {
         onDetailChanged(level != HomeLevel.Subjects || formulaOpen)
-    }
-
-    val photoUri = remember {
-        val file = File(context.cacheDir, "photo-solve-${System.currentTimeMillis()}.jpg")
-        FileProvider.getUriForFile(context, "com.tifen.review.fileprovider", file)
-    }
-    val takePicture = rememberLauncherForActivityResult(ActivityResultContracts.TakePicture()) { ok ->
-        if (ok) {
-            photoNote = "已拍到图片（保存在应用缓存）。拍照解题为本地占位：需在设置里填写自己的 DeepSeek / 豆包 API Key 后才能真正解题，目前不会假装已解出。"
-        }
-    }
-    val pickImage = rememberLauncherForActivityResult(ActivityResultContracts.PickVisualMedia()) { uri: Uri? ->
-        if (uri != null) {
-            photoNote = "已从相册选择图片。拍照解题为本地占位：需在设置里填写自己的 DeepSeek / 豆包 API Key 后才能真正解题，目前不会假装已解出。"
-        }
     }
 
     BackHandler(enabled = level != HomeLevel.Subjects) {
@@ -124,6 +165,8 @@ fun HomeScreen(onNavigate: (String) -> Unit, onDetailChanged: (Boolean) -> Unit 
         }
     }
 
+    // v9.6 Lane 5：根布局包一层 Box，拍照解题页以全屏覆盖层出现（返回即关闭）。
+    Box(Modifier.fillMaxSize()) {
     Column(Modifier.fillMaxSize()) {
         // 顶部栏：标题 + 返回（有层级时）；详情页标题与网页版一致：“考点 <id>·<模块名>”
         val detailModule = (level as? HomeLevel.Detail)?.let { d ->
@@ -235,7 +278,7 @@ fun HomeScreen(onNavigate: (String) -> Unit, onDetailChanged: (Boolean) -> Unit 
                                 horizontalArrangement = Arrangement.spacedBy(8.dp)
                             ) {
                                 Button(
-                                    onClick = { plusOpen = false; takePicture.launch(photoUri) },
+                                    onClick = { plusOpen = false; startTakePhoto() },
                                     modifier = Modifier.weight(1f).height(48.dp)
                                 ) {
                                     Icon(Icons.Filled.CameraAlt, contentDescription = null)
@@ -348,13 +391,31 @@ fun HomeScreen(onNavigate: (String) -> Unit, onDetailChanged: (Boolean) -> Unit 
         }
     }
 
-    photoNote?.let { note ->
-        AlertDialog(
-            onDismissRequest = { photoNote = null },
-            title = { Text("拍照解题（占位）") },
-            text = { Text(note) },
-            confirmButton = { TextButton(onClick = { photoNote = null }) { Text("知道了") } }
-        )
+        // 拍照解题全屏页（覆盖首页，返回即关闭）
+        photoSolveUri?.let { uri ->
+            Box(
+                Modifier
+                    .fillMaxSize()
+                    .background(MaterialTheme.colorScheme.background)
+            ) {
+                PhotoSolveScreen(
+                    imageUri = uri,
+                    provider = savedApiProvider,
+                    apiKey = savedApiKey,
+                    model = savedApiModel,
+                    onClose = { photoSolveUri = null }
+                )
+            }
+        }
+
+        cameraNote?.let { note ->
+            AlertDialog(
+                onDismissRequest = { cameraNote = null },
+                title = { Text("无法使用相机") },
+                text = { Text(note) },
+                confirmButton = { TextButton(onClick = { cameraNote = null }) { Text("知道了") } }
+            )
+        }
     }
 }
 
