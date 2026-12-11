@@ -222,6 +222,9 @@ struct BankQuestion: Decodable, Identifiable, Hashable {
     var analysis: String?
     var score: Double
     var tags: [String]?
+    /// 选考题（二选一）：Q22/Q23 等只计其中一道，演练总分按 paper.totalScore 计（见 ExamView）。
+    var elective: Bool?
+    var electiveNote: String?
     var paperId: String?
     var subject: String?
     var chapter: String?
@@ -278,6 +281,8 @@ struct PracticeQuestion: Identifiable, Hashable {
     var score: Double
     var tags: [String]
     var source: String?
+    /// 选考题（二选一）：只计其中一道（取较高分），见 ExamView 计分。
+    var elective: Bool = false
     /// 原题 SVG 题图（向量库部分题目有）；iOS 不直接渲染 SVG，作答页提取文字要点呈现。
     var figure: String? = nil
 
@@ -339,7 +344,8 @@ extension PracticeQuestion {
         self.init(id: q.id, no: q.no, subject: q.subject ?? "", chapter: chapter,
                   type: q.type, stem: q.stem, options: q.options ?? [],
                   answer: q.answer ?? "", analysis: q.analysis ?? "",
-                  score: q.score, tags: q.tags ?? [], source: nil, figure: nil)
+                  score: q.score, tags: q.tags ?? [], source: nil, figure: nil,
+                  elective: q.elective ?? false)
     }
 }
 
