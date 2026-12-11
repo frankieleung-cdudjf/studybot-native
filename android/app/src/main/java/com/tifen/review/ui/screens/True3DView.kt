@@ -1066,7 +1066,10 @@ private class True3DRenderer : GLSurfaceView.Renderer {
         out += sphereDraw(center, (R * k).toFloat(), glass, 0.22f)
         out += sphereDraw(center, 0.06f, floatArrayOf(1f, 1f, 1f))
         if (rIn != null) out += sphereDraw(center, (rIn!! * k).toFloat(), orange, 0.35f)
-        return out
+        // v9.9 Lane D 复核返工：rot（视角旋转）滑杆原先不读；现对全部 Draw 叠加绕 Y 轴旋转矩阵
+        // （与 iOS buildSphere 的 eulerAngles 同口径；球心在 Y 轴上，旋转后位置不变；默认 rot=0 时为单位阵）。
+        val rotDeg = p("rot", 0.0).toFloat()
+        return if (rotDeg == 0f) out else out.map { it.copy(model = matMul(rotMatrix(ry = rotDeg), it.model)) }
     }
 
     private fun buildReaction(m: DemoModel, effProgress: Float): List<Draw> {
@@ -2950,7 +2953,10 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                 out += triDraw(box.tris.toFloatArray(), floatArrayOf(0.62f, 0.84f, 0.91f), alpha = 0.5f)
             }
         }
-        return out
+        // v9.9 Lane D 复核返工：rot（视角旋转）滑杆原先不读；现对全部 Draw 叠加绕 Y 轴旋转矩阵
+        // （与 iOS buildSolid 的 eulerAngles 同口径；默认 rot=0 时为单位阵）。
+        val rotDeg = p("rot", 0.0).toFloat()
+        return if (rotDeg == 0f) out else out.map { it.copy(model = matMul(rotMatrix(ry = rotDeg), it.model)) }
     }
 
     // ---- v9.5 Lane 2 Batch 4：分子球棍模型（CPK 配色，数据驱动） ----
@@ -3543,16 +3549,38 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                 curveLine(listOf(M(mu + sigma, 0.0), M(mu + sigma, True3DMath.normalPDF(mu + sigma, mu, sigma) * 6)), grey, "fx")
             }
             "chart-freq", "chart-freq-line", "chart-median" -> {
-                val freqs = listOf(0.1, 0.2, 0.4, 0.2, 0.1)
+                // v9.9 Lane D 复核返工：w（组距）滑杆原先不读，组数/形状写死 5 组；步骤②承诺“拖组距：
+                // 组数变化，形状跟着变”。现组数由 w 驱动（freq/freq-line：组数 = clamp(round(25/w),3,10)，
+                // w=5 时仍为 5 组，默认画面不变；median：组数 = n，w 驱动中位数数据值），频率为示意分布，面积和为 1。
+                // 另修潜伏 bug：旧代码用 medianX == 0 作哨兵，中位数落在中间组（x=0）时竖线会右偏一组。
+                val w = p("w", if (shape == "chart-median") 1.0 else 5.0)
+                val gCount = if (shape == "chart-median") maxOf(3, minOf(8, p("n", 5.0).toInt()))
+                    else maxOf(3, minOf(10, (25 / w).roundToInt()))
+                val freqs: List<Double>
+                if (gCount == 5) {
+                    freqs = listOf(0.1, 0.2, 0.4, 0.2, 0.1)
+                } else {
+                    val weights = (0 until gCount).map { minOf((it + 1).toDouble(), (gCount - it).toDouble()) }
+                    val wSum = weights.sum()
+                    freqs = weights.map { it / wSum }
+                }
+                val spacing = 3.75 / gCount
+                val barW = minOf(0.6, spacing * 0.8)
                 val b6 = MeshBuilder()
                 var midPts = ArrayList<FloatArray>()
-                var cumF = 0.0; var medianX = 0.0
-                for (i in 0 until 5) {
+                var cumF = 0.0; var medianX = 0.0; var medianData = 0.0; var medianFound = false
+                for (i in 0 until gCount) {
                     val h = (freqs[i] * 6).toFloat()
-                    b6.boxAt(out, ((i - 2) * 0.75).toFloat(), h / 2, 0f, 0.6f, h, 0.45f, floatArrayOf(0.3f, 0.7f, 1f))
-                    midPts += floatArrayOf(((i - 2) * 0.75).toFloat(), h / 2, 0f)
+                    val x = ((i - (gCount - 1) / 2.0) * spacing).toFloat()
+                    b6.boxAt(out, x, h / 2, 0f, barW.toFloat(), h, 0.45f, floatArrayOf(0.3f, 0.7f, 1f))
+                    midPts += floatArrayOf(x, h / 2, 0f)
+                    val before = cumF
                     cumF += freqs[i]
-                    if (medianX == 0.0 && cumF >= 0.5) medianX = (i - 2) * 0.75
+                    if (!medianFound && cumF >= 0.5) {
+                        medianFound = true
+                        medianX = x.toDouble()
+                        medianData = (i + (0.5 - before) / freqs[i]) * w
+                    }
                 }
                 if (shape == "chart-freq-line") curveLine(midPts, orange)
                 if (shape == "chart-median") {
@@ -3674,13 +3702,23 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                 b.boxAt(out, -0.9f, -0.7f, 0.3f, 0.7f, 0.4f, 0.3f, floatArrayOf(1f, 0.8f, 0.3f))
             }
             "photosynthesis" -> {
+                // v9.9 Lane D 复核返工：phase/light 滑杆原先不驱动任何画面；现与 iOS 同口径分阶段高亮
+                // （0 光反应 / 1 暗反应 / 2 产物 / 3 全部），light 驱动 O₂ 气泡数（示意）。
+                val light = p("light", 2.0)
+                val dimP = floatArrayOf(0.45f, 0.45f, 0.45f)
+                val lightCol = if (phase == 0 || phase >= 3) floatArrayOf(0.1f, 0.55f, 0.25f) else dimP
+                val darkCol = if (phase == 1 || phase >= 3) floatArrayOf(0.15f, 0.7f, 0.3f) else dimP
+                val prodCol = if (phase == 2 || phase >= 3) floatArrayOf(1f, 0.85f, 0.3f) else dimP
                 val chloro = MeshBuilder()
                 chloro.sphere(0f, 0.5f, 0f, 1.1f)
-                out += triDraw(chloro.tris.toFloatArray(), floatArrayOf(0.15f, 0.7f, 0.3f), 0.55f)
+                out += triDraw(chloro.tris.toFloatArray(), darkCol, 0.55f)
                 for (i in 0 until 4) {
-                    b.cylAt(out, (-0.6f + i * 0.4f), 0.7f, 0f, 0.35f, 0.35f, 0.12f, floatArrayOf(0.1f, 0.55f, 0.25f))
+                    b.cylAt(out, (-0.6f + i * 0.4f), 0.7f, 0f, 0.35f, 0.35f, 0.12f, lightCol)
                 }
-                out += arrowDraws(floatArrayOf(-2.0f, 2.2f, 0f), floatArrayOf(-0.8f, 1.2f, 0f), floatArrayOf(1f, 0.85f, 0.3f))
+                out += arrowDraws(floatArrayOf(-2.0f, 2.2f, 0f), floatArrayOf(-0.8f, 1.2f, 0f), lightCol)
+                for (i in 0 until maxOf(0, (light * 2).toInt())) {
+                    dot(-0.9 + i * 0.3, 1.7 + (i % 2) * 0.25, 0.0, prodCol, 0.08f)
+                }
             }
             "respiration" -> {
                 val mito = MeshBuilder()
@@ -3734,6 +3772,17 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                     floatArrayOf(x.toFloat(), y.toFloat(), 0f)
                 }
                 out += lineDraw(pts, floatArrayOf(0.3f, 0.85f, 1f))
+                // v9.9 Lane D 复核返工：t/phase 滑杆原先不驱动任何画面；现 t 驱动动作电位脉冲点沿轴突移动，
+                // phase 改变脉冲颜色（与读数区阶段名同口径；安卓 GL 层无 3D 文字，阶段名见读数区）。
+                val tt = p("t", 5.0)
+                val pulseX = (-1.4 + tt / 10 * 3.2).toFloat()
+                val pulseCol = when (phase) {
+                    0 -> floatArrayOf(0.7f, 0.5f, 0.95f)
+                    1 -> floatArrayOf(1f, 0.3f, 0.3f)
+                    2 -> floatArrayOf(1f, 0.6f, 0.2f)
+                    else -> floatArrayOf(0.3f, 0.85f, 0.4f)
+                }
+                dot(pulseX.toDouble(), 0.8, 0.0, pulseCol, 0.16f)
             }
             "ecosystem" -> {
                 val lv = p("level", 0.0).toInt()
@@ -4560,14 +4609,39 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
                     "μ±σ 内约 68%，μ±2σ 内约 95%，μ±3σ 内约 99.7%"
                 )
             }
-            "chart-freq", "chart-freq-line" -> listOf(
-                "频率之和 = 1（小矩形面积 = 频率）　众数在最高矩形处",
-                "直方图看面积，不是看高度"
-            )
-            "chart-median" -> listOf(
-                "中位数：面积平分点，左右面积各 0.5",
-                "中位数是累计频率 0.5 对应的横坐标"
-            )
+            "chart-freq", "chart-freq-line" -> {
+                val w = p("w", 5.0)
+                val gCount = maxOf(3, minOf(10, (25 / w).roundToInt()))
+                listOf(
+                    "组距 w = ${fg(w)}　组数 $gCount　频率之和 = 1（小矩形面积 = 频率）",
+                    "直方图看面积，不是看高度；众数在最高矩形处"
+                )
+            }
+            "chart-median" -> {
+                val w = p("w", 1.0)
+                val n = maxOf(3, minOf(8, p("n", 5.0).toInt()))
+                val freqs: List<Double>
+                if (n == 5) {
+                    freqs = listOf(0.1, 0.2, 0.4, 0.2, 0.1)
+                } else {
+                    val weights = (0 until n).map { minOf((it + 1).toDouble(), (n - it).toDouble()) }
+                    val s = weights.sum()
+                    freqs = weights.map { it / s }
+                }
+                var cumF = 0.0; var medianData = 0.0; var found = false
+                for (i in 0 until n) {
+                    val before = cumF
+                    cumF += freqs[i]
+                    if (!found && cumF >= 0.5) {
+                        found = true
+                        medianData = (i + (0.5 - before) / freqs[i]) * w
+                    }
+                }
+                listOf(
+                    "中位数 ≈ ${f2(medianData)}（组距 w = ${fg(w)}，组数 $n）　面积平分点，左右面积各 0.5",
+                    "中位数是累计频率 0.5 对应的横坐标"
+                )
+            }
             "chart-scatter" -> listOf(
                 "相关系数 r = ${fg(p("r", 0.8))}　|r| 越大，线性相关越强",
                 "r>0 正相关，r<0 负相关，r≈0 不相关"
@@ -4633,10 +4707,33 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
                     "生长素背光侧多，背光侧生长快，胚芽鞘向光弯曲"
                 )
             }
-            "nerve" -> listOf(
-                "静息电位外正内负（约 −70 mV）　动作电位峰值约 +30 mV",
-                "兴奋以电信号传导，突触处以化学信号传递"
-            )
+            "nerve" -> {
+                // v9.9 Lane D：之前 nerve 读数是静态文案，t/phase 滑杆无处体现；现与场景同口径给当前阶段
+                val stages = listOf("静息电位：外正内负（约 −70 mV）", "动作电位：Na⁺ 内流，峰值约 +30 mV", "复极化：K⁺ 外流，恢复静息电位", "突触传递：化学信号到下一个神经元")
+                val phase = p("phase", 0.0).toInt()
+                listOf(
+                    "当前：${stages[minOf(maxOf(phase, 0), 3)]}　动作电位进程 t = ${fg(p("t", 5.0))}",
+                    "兴奋以电信号传导，突触处以化学信号传递"
+                )
+            }
+            "photosynthesis" -> {
+                // v9.9 Lane D：之前 bio3d 读数缺 photosynthesis 分支，phase/light 只回显参数
+                val stages = listOf("光反应：类囊体薄膜", "暗反应：叶绿体基质", "产物积累：糖类 + O₂", "光合作用全过程")
+                val phase = p("phase", 0.0).toInt()
+                listOf(
+                    "当前：${stages[minOf(maxOf(phase, 0), 3)]}　光照强度 ${fg(p("light", 2.0))}：O₂ 释放速率 ∝ 光强（示意，光饱和点之前）",
+                    "6CO₂ + 6H₂O = C₆H₁₂O₆ + 6O₂（光照、叶绿体）"
+                )
+            }
+            "respiration" -> {
+                // v9.9 Lane D：之前 bio3d 读数缺 respiration 分支，phase 只回显参数
+                val stages = listOf("第一阶段：细胞质基质，葡萄糖 → 丙酮酸", "第二阶段：线粒体基质，丙酮酸 → CO₂", "第三阶段：线粒体内膜，[H] + O₂ → H₂O（放能最多）")
+                val phase = p("phase", 0.0).toInt()
+                listOf(
+                    "当前：${stages[minOf(maxOf(phase, 0), 2)]}",
+                    "C₆H₁₂O₆ + 6O₂ = 6CO₂ + 6H₂O + 能量"
+                )
+            }
             "gene-expression" -> listOf(
                 "转录在细胞核，翻译在核糖体；密码子是 mRNA 上三个相邻碱基",
                 "DNA → mRNA → 蛋白质"
