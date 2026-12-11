@@ -1240,9 +1240,94 @@
       "subjective": 4,
       "totalScore": 100,
       "year": 2025
+    },
+    {
+      "answerNote": "2025 广西卷物理，15 题，75 分钟，满分 100 分。题干、答案与解析据本地教师版答案 PDF（2025年广西卷物理答案解析.pdf）与试卷 PDF（2025年广西卷物理试卷.pdf）逐题核对；Q7、Q10 公式选项据试卷 PDF 渲染页逐字核对（文本层乱码处以渲染页为准）；Q15(3) 答案据解析推导过程复算核定为 I(2v₀+9gΔt)/(2Δt)，解析文本层该式有缺损。分值据广西卷常规结构推断（非官方公布）：单选每题 4 分、多选每题 6 分、Q11 8 分、Q12 8 分、Q13 10 分、Q14 12 分、Q15 16 分，合计 100 分；含图题干已标注（见原卷图）。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2025-guangxi-physics.json",
+      "id": "2025-guangxi-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2025-GX-physics-paper"
+      ],
+      "province": "广西",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerNote": "2025 江西卷物理，15 题，75 分钟，满分 100 分。题干、答案与解析据本地教师版答案 PDF（2025年江西卷物理答案解析.pdf）与试卷 PDF（2025年江西卷物理试卷.pdf）逐题核对；Q10 C 选项据解析推导核定为错误选项（解析总时间分子为 2B²l³+mR(√(v₀²−4g(d−l)sinθ)−v₀)，选项 C 的 B²l³ 系数误作 1），Q14(2)、Q15(3)① 答案据解析推导过程复算核定（解析文本层公式有缺损，推导过程已写入 analysis）。分值据江西卷常规结构推断（非官方公布）：单选每题 4 分、多选每题 6 分、Q11 8 分、Q12 10 分、Q13 10 分、Q14 12 分、Q15 14 分，合计 100 分；Q13(1)(2) 小问分值 5+5 分据答案 PDF 标注核定；含图题干已标注（见原卷图）。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2025-jiangxi-physics.json",
+      "id": "2025-jiangxi-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2025-JX-physics-paper"
+      ],
+      "province": "江西",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerNote": "2025 海南卷物理，18 题，90 分钟，满分 100 分。题干、答案与解析据本地教师版答案 PDF（2025年海南卷物理答案解析.pdf）与试卷 PDF（2025年海南卷物理试卷.pdf）逐题核对；Q12 D 选项与 Q13 B/C/D、Q18(1)(3) 的分数形式答案据解析推导过程复算核定（解析文本层分数上下标错位，Q12 D 应为 t/3，Q13 v_x=(6/π−√3/2)v₀、B₂/B₁=2/π−√3/6、Δz=π²d/(12−π√3)，Q18(1) Q_cd=(1/4)mgx₀−m³g²R²/(16B⁴L⁴)、(3) Δs=m²gR²/(4B⁴L⁴)，推导过程已写入 analysis）。分值据海南卷常规结构推断（非官方公布，沿用 2026 海南卷结构）：单选每题 4 分、多选每题 5 分、Q14 8 分、Q15 10 分、Q16 7 分、Q17 8 分、Q18 10 分，合计 100 分；含图题干已标注（见原卷图）。",
+      "bundled": true,
+      "count": 18,
+      "duration": 90,
+      "file": "2025-hainan-physics.json",
+      "id": "2025-hainan-physics",
+      "objective": 13,
+      "paperIndexIds": [
+        "2025-HAIN-physics-paper"
+      ],
+      "province": "海南",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerNote": "2025 甘肃卷物理，15 题，75 分钟，满分 100 分。题干、答案与解析据本地教师版答案 PDF（2025年甘肃卷物理答案解析.pdf）与试卷 PDF（2025年甘肃卷物理试卷.pdf）逐题核对；Q7 A、Q10 C 选项据试卷 PDF 渲染页逐字核对；Q15(3) 稳定速度据解析给出的 U=BLmv₀/(2m+CB²L²) 与 U=BLv 复算核定为 mv₀/(2m+CB²L²)（解析文本层分式错位，推导过程已写入 analysis）。分值据甘肃卷常规结构推断（非官方公布，沿用 2026 甘肃卷结构）：单选每题 4 分、多选每题 5 分、Q11 7 分、Q12 10 分、Q13 10 分、Q14 14 分、Q15 16 分，合计 100 分；含图题干已标注（见原卷图）。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2025-gansu-physics.json",
+      "id": "2025-gansu-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2025-GS-physics-paper"
+      ],
+      "province": "甘肃",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerNote": "2025 贵州卷物理，15 题，75 分钟，满分 100 分。题干、答案与解析据本地教师版答案 PDF（2025年贵州卷物理答案解析.pdf）与试卷 PDF（2025年贵州卷物理试卷.pdf）逐题核对；Q7、Q10 选项据试卷 PDF 渲染页逐字核对；Q10 C 选项 7.1×10⁻³ J 据 mgh 复算为 7.18×10⁻³ J，在有效数字内相符，教师版答案亦判 C 正确。分值据贵州卷常规结构推断（非官方公布，沿用 2026 贵州卷结构）：单选每题 4 分、多选每题 6 分、Q11 8 分、Q12 10 分、Q13 10 分、Q14 12 分、Q15 14 分，合计 100 分；含图题干已标注（见原卷图）。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2025-guizhou-physics.json",
+      "id": "2025-guizhou-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2025-GZ-physics-paper"
+      ],
+      "province": "贵州",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2025
     }
   ],
-  "totalQuestions": 1794,
+  "totalQuestions": 1872,
   "updatedAt": "2026-12-11",
   "version": 4
 }
