@@ -2063,9 +2063,135 @@
       "subjective": 52,
       "totalScore": 100,
       "year": 2024
+    },
+    {
+      "answerNote": "2024 辽宁物理（75 分钟，15 题）。题干、答案与解析据本地试卷 PDF 与教师版答案 PDF 逐题核对，Q7 选项、Q9/Q10/Q11 图示据学生卷渲染页核对；选择题答案 1.C 2.D 3.C 4.A 5.B 6.D 7.C 8.BD 9.AB 10.ABD。分值：单选 7×4=28 分、多选 3×6=18 分、Q11 实验 8 分、Q12 实验 10 分、Q13 10 分、Q14 12 分、Q15 14 分（按小问量推断）；Q7 选项据渲染页核定为 A.2n B.n/2 C.2/n D.1/(2n)，答案 C（ρ₁/ρ₂=2/n，教师版答案 PDF 文本层将 2/n 错排为 n²，已按推导核定）；Q10 图像据渲染页核对（t₀ 时 v=(1/2)μgt₀，3t₀ 时峰值 (3/2)μgt₀，4t₀ 时回到 (1/2)μgt₀）；Q12(3) 选项据学生卷渲染页核定为 A.√D B.D² C.1/√D D.1/D²，答案为 A；图题已用文字描述。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2024-liaoning-physics.json",
+      "id": "2024-liaoning-physics",
+      "objective": 46,
+      "paperIndexIds": [
+        "2024-LN-physics-paper",
+        "2024-LN-physics-answer"
+      ],
+      "province": "辽宁",
+      "subject": "物理",
+      "subjective": 54,
+      "totalScore": 100,
+      "year": 2024
+    },
+    {
+      "answerNote": "2024 辽宁生物（75 分钟，25 题）。题干、答案与解析据本地试卷 PDF（学科网版）与答案解析 PDF 逐题核对，11 页均据渲染页看图核对；选择题答案 1.B 2.D 3.C 4.B 5.B 6.B 7.A 8.C 9.C 10.D 11.B 12.D 13.A 14.B 15.C 16.CD 17.ABD 18.BCD 19.CD 20.D。分值：单选 15×2=30 分，多选 5×3=15 分（选对不全 1 分），Q21–Q25 各 11 分（按小问量推断，合计 55 分）；Q20 按试卷第二部分题头（多选，3 分）入库，答案解析 PDF 将其单列于“单选题”下系该汇编分节笔误，答案 D 单字母对多选题亦成立；Q23(2) 答案栏为大脑皮层，解析原文将高级中枢写作脑干，已按答案栏入库；Q21 图 1 中线粒体反应式原文印作 BAD⁺，按 NADH 产物核定为 NAD⁺；图题已用文字描述。",
+      "bundled": true,
+      "count": 25,
+      "duration": 75,
+      "file": "2024-liaoning-biology.json",
+      "id": "2024-liaoning-biology",
+      "objective": 45,
+      "paperIndexIds": [
+        "2024-LN-biology-paper",
+        "2024-LN-biology-answer"
+      ],
+      "province": "辽宁",
+      "subject": "生物",
+      "subjective": 55,
+      "totalScore": 100,
+      "year": 2024
+    },
+    {
+      "answerNote": "2024 重庆物理（75 分钟，15 题）。题干、答案与解析据本地试卷 PDF 与教师版答案 PDF 逐题核对，学生卷 6 页与教师版 Q15 答案页（第 11–12 页）均据渲染页看图核对；选择题答案 1.C 2.C 3.D 4.A 5.B 6.B 7.A 8.BD 9.AC 10.BD。分值：单选 7×4=28 分、多选 3×6=18 分、Q11 实验 8 分、Q12 实验 10 分、Q13 10 分、Q14 12 分、Q15 14 分（按小问量推断）；Q4 D 选项印作 √(mF₂d₂)，按动量定理应为 √(2mF₂d₂)，该项仍为错误选项，答案不变；Q15(3) h 范围 5a/(3n)≤h≤30a/(18n−11) 与 smin=20√11·a/3、smax=40√33·a/7 均据教师版渲染页核定（文本层分数错位）；Q15 题干“与（2）间中的相同”为文本层误排，原卷为“与（2）问中的相同”；图题已用文字描述。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2024-chongqing-physics.json",
+      "id": "2024-chongqing-physics",
+      "objective": 46,
+      "paperIndexIds": [
+        "2024-CQ-physics-paper",
+        "2024-CQ-physics-answer"
+      ],
+      "province": "重庆",
+      "subject": "物理",
+      "subjective": 54,
+      "totalScore": 100,
+      "year": 2024
+    },
+    {
+      "answerNote": "2023 上海物理（60 分钟，20 题）。题干、答案与解析据本地试卷 PDF 与教师版答案 PDF（原卷未附解析，titleROC 编者补写）逐题核对，学生卷 6 页均据渲染页看图核对；选择题答案 1.A 2.A 3.D 4.B 5.B 6.A 7.C 8.B 9.C 10.A 11.D 12.C。分值：单选 12×4=48 分，填空 Q13–Q17 各 4 分（2 空×2 分），Q18 实验 10 分、Q19 12 分、Q20 10 分（按上海等级考常规结构与小问量推断）；Q2 解析原文将 L₄ 电流印作 3/2·I，系 2/3·I 之误排，答案不变；Q5 编者注称题干 3.298s 数据来源不明（苏炳添东京奥运会半决赛跑至 30m 处用时 3.73s），本题按原卷数据入库，v₁=30/3.298m/s 可得、v₂ 不可得；Q20 vP 文本层分数错排，已按 a=vP²/l 复算核定为 4√3/5m/s，vQ=24√3/25m/s≈1.663m/s；图题已用文字描述。",
+      "bundled": true,
+      "count": 20,
+      "duration": 60,
+      "file": "2023-shanghai-physics.json",
+      "id": "2023-shanghai-physics",
+      "objective": 48,
+      "paperIndexIds": [
+        "2023-SH-physics-paper",
+        "2023-SH-physics-answer"
+      ],
+      "province": "上海",
+      "subject": "物理",
+      "subjective": 52,
+      "totalScore": 100,
+      "year": 2023
+    },
+    {
+      "answerNote": "2023 全国乙卷物理（自理综抽离，75 分钟，满分 110 分，14 题）。原卷为 2023 年全国乙卷理科综合（河南、内蒙古、江西、陕西、甘肃、青海、宁夏、新疆），抽离题号：选择 14–21、实验 22–23、计算 24–25、选考 33–34，按题库连续编号规则排为 Q1–Q14；答案解析据教师版答案 PDF（公开整理版，含详解）逐题核对，选择题答案 1.B 2.D 3.C 4.A 5.A 6.BC 7.CD 8.BD、选修 13.(1)ACD、14.(1)ABE 与答案页一致。分值：选择题 8×6=48 分，实验 Q9 5 分、Q10 10 分，计算 Q11 12 分、Q12 20 分，选修 3-3 Q13 15 分、选修 3-4 Q14 15 分（二选一，计 15 分），合计 110 分。Q13、Q14 为选考题整题入库（各含 5 分选择小问与 10 分计算小问）。Q2、Q4、Q5、Q6、Q8、Q10、Q11、Q12、Q14 含题图，题干已作文字说明；Q10(2) 电流与电阻表达式据电路图（K 与 1 端相连测金属丝电压、与 2 端相连测 R₀ 与金属丝串联总电压）与答案页一致；Q12(3) 碰撞间隔内圆盘下降距离依次为 2l、4l、6l，第 4 次碰撞后圆盘距管口 7l、再碰需 8l 故先落出管口，共 4 次。",
+      "bundled": true,
+      "count": 14,
+      "duration": 75,
+      "file": "2023-yi-physics.json",
+      "id": "2023-yi-physics",
+      "objective": 48,
+      "paperIndexIds": [
+        "2023-YI-physics-paper",
+        "2023-YI-physics-answer"
+      ],
+      "province": "全国乙卷",
+      "subject": "物理",
+      "subjective": 62,
+      "totalScore": 110,
+      "year": 2023
+    },
+    {
+      "answerNote": "2023 全国甲卷化学（自理综抽离，75 分钟，满分 100 分，12 题）。原卷为 2023 年全国甲卷理科综合，抽离题号：选择 7–13、必做 26–28、选做 35–36，按题库连续编号规则排为 Q1–Q12；答案解析据教师版答案 PDF（2023年高考理综化学真题试卷(全国甲卷)，公开整理版，含答案解析）逐题核对，选择题答案 1.B 2.B 3.D 4.A 5.C 6.C 7.C 与答案页一致。分值：选择题 7×6=42 分，必考 Q8 14 分、Q9 14 分、Q10 15 分，选考选修 3 Q11 15 分、选修 5 Q12 15 分（二选一，计 15 分），合计 100 分（非选 5 题合计 73 分与合卷版标注一致）。Q11、Q12 为选考题整题入库。Q2、Q6、Q7、Q8、Q9、Q10、Q11、Q12 含题图或结构式，题干已作文字说明；Q7 A 选项据图复算：a 点 pH=2、pM=2.5，Ksp(Fe(OH)₃)=c(Fe³⁺)·c(OH⁻)³=10⁻³⁸·⁵，选项所给 10⁻⁸·⁵ 为错项；Q10(2) 纵轴为 −lg(c(MO⁺)/(c(MO⁺)+c(M⁺)))，60s 时 b 曲线纵坐标 0.1，转化率 (10^0.1−1)/10^0.1×100%≈20.6%；Q12(7) 4 组峰异构体为 C₆H₅-CHClNO₂（苯环 5H 为 2:2:1 三组、侧链 CH 为 1H）。",
+      "bundled": true,
+      "count": 12,
+      "duration": 75,
+      "file": "2023-jia-chemistry.json",
+      "id": "2023-jia-chemistry",
+      "objective": 42,
+      "paperIndexIds": [
+        "2023-JIA-chemistry-paper",
+        "2023-JIA-chemistry-answer"
+      ],
+      "province": "全国甲卷",
+      "subject": "化学",
+      "subjective": 58,
+      "totalScore": 100,
+      "year": 2023
+    },
+    {
+      "answerNote": "2023 全国甲卷地理（自理综抽离，75 分钟，满分 100 分，15 题）。原卷为 2023 年全国甲卷文科综合，抽离题号：选择 1–11、非选 36–37、选做 43–44，按题库连续编号规则排为 Q1–Q15；答案解析据教师版答案 PDF（2023年高考文综地理真题试卷(全国甲卷)，公开整理版，含答案解析）逐题核对，选择题答案 1.B 2.D 3.D 4.B 5.C 6.D 7.B 8.A 9.C 10.D 11.B 与答案页一致。分值：选择题 11×4=44 分，Q12 22 分、Q13 24 分，选考选修 3 Q14 10 分、选修 6 Q15 10 分（二选一，计 10 分），合计 100 分（按 2024 全国甲卷地理同结构分值推断）。Q14、Q15 为选考题整题入库。Q6–Q9、Q12–Q14 含题图，题干已作文字说明；Q12(1) 答案按答案页原文入库（“沿海地形平坦”系答案页原表述）。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2023-jia-geography.json",
+      "id": "2023-jia-geography",
+      "objective": 44,
+      "paperIndexIds": [
+        "2023-JIA-geography-paper",
+        "2023-JIA-geography-answer"
+      ],
+      "province": "全国甲卷",
+      "subject": "地理",
+      "subjective": 56,
+      "totalScore": 100,
+      "year": 2023
     }
   ],
-  "totalQuestions": 2623,
+  "totalQuestions": 2739,
   "updatedAt": "2026-12-12",
   "version": 4
 }
