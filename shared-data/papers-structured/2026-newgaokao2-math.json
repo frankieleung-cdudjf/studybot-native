@@ -351,7 +351,7 @@
    "year": 2026
   },
   {
-   "analysis": "（1）由 $AE\\perp CE$，$AE\\perp DE$，且 $CE\\cap DE=E$，得 $AE\\perp$ 平面 $CDE$，故 $AE\\perp CD$。又 $CD\\perp AD$，$AD\\cap AE=A$，得 $CD\\perp$ 平面 $ADE$；$B$ 在直线 $DE$ 上，故 $AB\\subset$ 平面 $ADE$，所以 $CD\\perp AB$。\n（2）建系：以 $E$ 为原点，$ED$ 为 $x$ 轴，$EA$ 为 $z$ 轴，则 $E(0,0,0)$，$D(2,0,0)$，$B(-1,0,0)$，$A(0,0,\\sqrt2)$；由 $CD\\perp$ 平面 $ADE$ 得 $CD$ 沿 $y$ 轴方向，$C(2,2\\sqrt3,0)$。平面 $ABC$ 的法向量 $n=\\overrightarrow{AB}\\times\\overrightarrow{AC}=(2\\sqrt6,-\\sqrt2,-2\\sqrt3)$（方向），$\\overrightarrow{AD}=(2,0,-\\sqrt2)$。直线 $AD$ 与平面 $ABC$ 所成角的正弦值为 $\\dfrac{|n\\cdot\\overrightarrow{AD}|}{|n||\\overrightarrow{AD}|}=\\dfrac{\\sqrt6}{3}$。",
+   "analysis": "（1）由 $AE\\perp CE$，$AE\\perp DE$，且 $CE\\cap DE=E$，得 $AE\\perp$ 平面 $CDE$，故 $AE\\perp CD$。又 $CD\\perp AD$，$AD\\cap AE=A$，得 $CD\\perp$ 平面 $ADE$；$B$ 在直线 $DE$ 上，故 $AB\\subset$ 平面 $ADE$，所以 $CD\\perp AB$。\n（2）建系：以 $E$ 为原点，$ED$ 为 $x$ 轴，$EA$ 为 $z$ 轴，则 $E(0,0,0)$，$D(2,0,0)$，$B(-1,0,0)$，$A(0,0,\\sqrt2)$；由 $CD\\perp$ 平面 $ADE$ 得 $CD$ 沿 $y$ 轴方向，$C(2,2\\sqrt3,0)$。设平面 $ABC$ 的法向量为 $n=(x,y,z)$，由 $n\\cdot\\overrightarrow{AB}=0$、$n\\cdot\\overrightarrow{AC}=0$ 得 $-x-\\sqrt2 z=0$、$2x+2\\sqrt3 y-\\sqrt2 z=0$，取 $z=-\\sqrt2$ 得 $n=(2,-\\sqrt3,-\\sqrt2)$，$\\overrightarrow{AD}=(2,0,-\\sqrt2)$。直线 $AD$ 与平面 $ABC$ 所成角的正弦值为 $\\dfrac{|n\\cdot\\overrightarrow{AD}|}{|n||\\overrightarrow{AD}|}=\\dfrac{\\sqrt6}{3}$。",
    "answer": "（2）直线AD与平面ABC所成角的正弦值为√6/3",
    "id": "2026-II-MATH-16",
    "no": 16,
