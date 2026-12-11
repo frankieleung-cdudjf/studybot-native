@@ -2790,9 +2790,9 @@ struct True3DSceneView: UIViewRepresentable {
             let lv = labelNode("V=\(String(format: "%.1f", V))L　pV/T=nR", size: 0.12, kind: .number)
             lv.position = SCNVector3(0.6, 1.8, 0); g.addChildNode(lv)
         case "thermo1":
-            let Q = p("Q", 200), W = p("W", 120)
-            let dU = Q - W
-            // Q 箭头（入）与 W 箭头（出）
+            let Q = p("Q", 200), W = p("W", -120)
+            let dU = Q + W
+            // Q 箭头（入）与 W 箭头（出：气体对外做功时 W<0，即外界对气体做功为负）
             g.addChildNode(arrowNode(from: SCNVector3(1.2, 2.6, 0),
                                      to: SCNVector3(-0.3, 2.2, 0),
                                      color: UIColor(red: 1, green: 0.4, blue: 0.2, alpha: 1)))
@@ -2800,9 +2800,9 @@ struct True3DSceneView: UIViewRepresentable {
             lq.position = SCNVector3(1.3, 2.9, 0); g.addChildNode(lq)
             g.addChildNode(arrowNode(from: SCNVector3(-1.2, pistonY + 1.3, 0),
                                      to: SCNVector3(-1.2, pistonY + 2.0, 0), color: gold))
-            let lw = labelNode("W=\(String(format: "%.0f", W))J（对外做功）", size: 0.12, kind: .number)
+            let lw = labelNode("W=\(String(format: "%.0f", W))J（外界对气体做功）", size: 0.12, kind: .number)
             lw.position = SCNVector3(-0.9, pistonY + 2.1, 0); g.addChildNode(lw)
-            let lu = labelNode("ΔU=Q−W=\(String(format: "%.0f", dU))J", size: 0.13, kind: .number)
+            let lu = labelNode("ΔU=Q+W=\(String(format: "%.0f", dU))J", size: 0.13, kind: .number)
             lu.position = SCNVector3(0.6, 1.2, 0); g.addChildNode(lu)
         default: // pv 等温
             let p = p("p", 100)
@@ -4845,8 +4845,8 @@ struct True3DReadoutView: View {
                 return ["p = nRT/V = \(String(format: "%.0f", True3D.idealGasP(n: p("n", 1), T: p("T", 300), V_L: p("V", 22.4))))kPa",
                         "pV/T = nR = 常量"]
             case "thermo1":
-                return ["ΔU = Q−W = \(String(format: "%.0f", p("Q", 200) - p("W", 120)))J",
-                        "吸热 Q > 0、对外做功 W > 0"]
+                return ["ΔU = Q+W = \(String(format: "%.0f", p("Q", 200))) + (\(String(format: "%.0f", p("W", -120)))) = \(String(format: "%.0f", p("Q", 200) + p("W", -120)))J",
+                        "吸热 Q > 0，W > 0 为外界对气体做功"]
             default:
                 return ["pV = \(String(format: "%.0f", p("p", 100) * p("V", 2)))kPa·L（等温，pV = 常量）",
                         "玻意耳定律：温度不变时 p 与 V 成反比"]
