@@ -25,7 +25,11 @@ jobs:
       - name: Select Xcode 16
         run: |
           ls /Applications | grep -i xcode || true
-          if [ -d /Applications/Xcode_16.2.app ]; then
+          if [ -d /Applications/Xcode_16.4.app ]; then
+            sudo xcode-select -s /Applications/Xcode_16.4.app
+          elif [ -d /Applications/Xcode_16.3.app ]; then
+            sudo xcode-select -s /Applications/Xcode_16.3.app
+          elif [ -d /Applications/Xcode_16.2.app ]; then
             sudo xcode-select -s /Applications/Xcode_16.2.app
           elif [ -d /Applications/Xcode_16.1.app ]; then
             sudo xcode-select -s /Applications/Xcode_16.1.app
@@ -36,13 +40,6 @@ jobs:
           fi
           xcodebuild -version
           swift --version
-
-      - name: Diagnose Xcode & runtimes
-        run: |
-          ls /Applications | grep -i xcode || true
-          echo "--- runtimes ---"
-          xcrun simctl list runtimes 2>&1 | head -30 || true
-          ls /Library/Developer/CoreSimulator/Profiles/Runtimes/ 2>/dev/null || true
 
       - name: List project (xcodebuild -list)
         run: |
