@@ -92,6 +92,13 @@ struct TextbookView: View {
     }
 
     private func importFile(url: URL) {
+        // 异常防护：文件过大（>100MB）直接友好提示，不复制、不崩溃。
+        let sourceSize = (try? FileManager.default.attributesOfItem(atPath: url.path)[.size] as? Int) ?? 0
+        if sourceSize > 100 * 1024 * 1024 {
+            importMessage = "文件过大（约 \(sourceSize / 1024 / 1024)MB），超过 100MB 上限，请换一个较小的文件重试。"
+            showImportAlert = true
+            return
+        }
         let dir = favorites.documentsURL().appendingPathComponent("Textbooks")
         try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
         let dest = dir.appendingPathComponent(url.lastPathComponent)

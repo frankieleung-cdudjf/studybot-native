@@ -174,8 +174,8 @@ private class Parser(private val chars: CharArray) {
             "left", "right" -> emptyList() // 定界符本身随后作为普通字符出现
             "displaystyle" -> emptyList()
             else -> when {
-                GREEK.containsKey(name) -> listOf(Node.Txt(GREEK[name]!!))
-                SYMBOLS.containsKey(name) -> listOf(Node.Txt(SYMBOLS[name]!!))
+                GREEK.containsKey(name) -> GREEK[name]?.let { listOf(Node.Txt(it)) } ?: emptyList()
+                SYMBOLS.containsKey(name) -> SYMBOLS[name]?.let { listOf(Node.Txt(it)) } ?: emptyList()
                 WORDS.contains(name) -> listOf(Node.Txt(name))
                 else -> emptyList() // 未知命令直接丢弃命令名，绝不把反斜杠漏到界面上
             }

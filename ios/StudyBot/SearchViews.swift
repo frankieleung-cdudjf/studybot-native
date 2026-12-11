@@ -216,18 +216,26 @@ struct LocalPDFView: View {
     var url: URL
     var title: String
     @State private var document: PDFDocument?
+    @State private var failed = false
 
     var body: some View {
         Group {
             if let document {
                 PDFKitView(document: document)
+            } else if failed {
+                // 异常防护：文件损坏 / 格式不支持时 PDFDocument(url:) 返回 nil，
+                // 不能一直停在“正在打开 PDF…”——给友好提示，不崩溃。
+                EmptyStateView(text: "该 PDF 文件损坏或格式不支持，无法打开。", systemImage: "exclamationmark.triangle")
             } else {
                 LoadingView(text: "正在打开 PDF…")
             }
         }
         .navigationTitle(title)
         .navigationBarTitleDisplayMode(.inline)
-        .onAppear { document = PDFDocument(url: url) }
+        .onAppear {
+            document = PDFDocument(url: url)
+            if document == nil { failed = true }
+        }
     }
 }
 

@@ -377,7 +377,8 @@ private fun FuncCanvas(model: DemoModel, params: Map<String, Double>) {
         var started = false
         var prevX: Double? = null
         for ((x, y) in points) {
-            if (prevX != null && x - prevX!! > 0.06) started = false
+            val px = prevX
+            if (px != null && x - px > 0.06) started = false
             if (!started) { path.moveTo(xToPx(x), yToPx(y)); started = true } else path.lineTo(xToPx(x), yToPx(y))
             prevX = x
         }

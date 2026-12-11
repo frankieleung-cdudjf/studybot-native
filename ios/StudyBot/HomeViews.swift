@@ -175,7 +175,7 @@ struct ToolRowView: View {
             Image(systemName: icon)
                 .font(.title3)
                 .foregroundStyle(.blue)
-                .frame(width: 28)
+                .frame(minWidth: 28)
             VStack(alignment: .leading, spacing: 2) {
                 Text(title).font(.headline)
                 Text(subtitle).font(.subheadline).foregroundStyle(.secondary)

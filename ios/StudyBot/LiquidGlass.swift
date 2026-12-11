@@ -189,9 +189,11 @@ struct FloatingTabBar: View {
                 } label: {
                     VStack(spacing: 3) {
                         Image(systemName: tab.systemImage)
-                            .font(.system(size: 20, weight: selection == tab ? .semibold : .regular))
+                            .font(.title3)
+                            .fontWeight(selection == tab ? .semibold : .regular)
                         Text(tab.title)
-                            .font(.system(size: 10, weight: selection == tab ? .semibold : .regular))
+                            .font(.caption2)
+                            .fontWeight(selection == tab ? .semibold : .regular)
                     }
                     .foregroundStyle(selection == tab ? Color.blue : Color.secondary)
                     .frame(maxWidth: .infinity, minHeight: 52)

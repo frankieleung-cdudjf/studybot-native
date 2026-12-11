@@ -128,6 +128,11 @@ private suspend fun importBook(context: Context, uri: Uri): String {
                 else -> ""
             }
             val safe = name.replace(Regex("[\\\\/:*?\"<>|]"), "_").ifBlank { "教材$ext" }
+            // 异常防护：文件过大（>100MB）直接友好提示，不复制、不崩溃。
+            val size = queryFileSize(context, uri)
+            if (size != null && size > 100L * 1024 * 1024) {
+                return@withContext "文件过大（约 ${size / 1024 / 1024}MB），超过 100MB 上限，请换一个较小的文件重试。"
+            }
             val target = File(booksDir(context), safe)
             context.contentResolver.openInputStream(uri)?.use { input ->
                 target.outputStream().use { output -> input.copyTo(output) }
@@ -136,6 +141,16 @@ private suspend fun importBook(context: Context, uri: Uri): String {
         } catch (e: Exception) {
             "导入失败：${e.message ?: "未知错误"}，文件未损坏的话请换一个文件再试。"
         }
+    }
+}
+
+private fun queryFileSize(context: Context, uri: Uri): Long? {
+    return try {
+        context.contentResolver.query(uri, arrayOf(android.provider.OpenableColumns.SIZE), null, null, null)?.use { c ->
+            if (c.moveToFirst()) c.getLong(0) else null
+        }
+    } catch (e: Exception) {
+        null
     }
 }
 
