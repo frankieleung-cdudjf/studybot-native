@@ -385,7 +385,7 @@
       "paperIndexIds": [
         "2024-BJ-physics-paper"
       ],
-      "province": "北京卷",
+      "province": "北京",
       "subject": "物理",
       "subjective": 6,
       "totalScore": 100,
@@ -402,7 +402,7 @@
       "paperIndexIds": [
         "2026-ZJ-physics-paper"
       ],
-      "province": "浙江卷",
+      "province": "浙江",
       "subject": "物理",
       "subjective": 5,
       "totalScore": 100,
@@ -419,7 +419,7 @@
       "paperIndexIds": [
         "2024-JS-physics-paper"
       ],
-      "province": "江苏卷",
+      "province": "江苏",
       "subject": "物理",
       "subjective": 5,
       "totalScore": 100,
@@ -436,7 +436,7 @@
       "paperIndexIds": [
         "2025-ZJ-physics-paper"
       ],
-      "province": "浙江卷",
+      "province": "浙江",
       "subject": "物理",
       "subjective": 5,
       "totalScore": 100,
@@ -453,7 +453,7 @@
       "paperIndexIds": [
         "2025-JS-physics-paper"
       ],
-      "province": "江苏卷",
+      "province": "江苏",
       "subject": "物理",
       "subjective": 5,
       "totalScore": 100,
@@ -470,7 +470,7 @@
       "paperIndexIds": [
         "2024-ZJ-physics-paper"
       ],
-      "province": "浙江卷",
+      "province": "浙江",
       "subject": "物理",
       "subjective": 5,
       "totalScore": 100,
@@ -1002,9 +1002,43 @@
       "subjective": 5,
       "totalScore": 100,
       "year": 2024
+    },
+    {
+      "answerNote": "本卷本地试卷PDF与答案解析PDF均为titleROC发布版（教师版答案解析由titleROC编者补写）；试卷封面给出选择题答案（1.A 2.B 3.D 4.C 5.C 6.A 7.D 8.AC 9.BD 10.BCD），与答案解析一致。题干据试卷PDF渲染页逐题核对，答案与解析据教师版答案解析逐题核对；Q11–Q15的答案与推导均见本地教师版答案解析（非公开网络来源）。分值：本地试卷未标注逐题分值，按云南卷常规结构（与2026云南卷一致）推断：单选4分/题、多选6分/题、Q11 6分、Q12 10分、Q13 10分、Q14 12分、Q15 16分，合计100分；如与官方评分标准有出入，以官方为准。含图题干已标注（见原卷图），公式与图示见原卷。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2025-yunnan-physics.json",
+      "id": "2025-yunnan-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2025-YN-physics-paper"
+      ],
+      "province": "云南",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerNote": "本卷本地试卷PDF与答案解析PDF均为titleROC发布版（教师版答案解析由titleROC编者补写）；试卷封面给出选择题答案（1.A 2.D 3.B 4.D 5.C 6.A 7.C 8.AC 9.CD 10.AD），与答案解析一致。题干据试卷PDF渲染页与RapidOCR逐题核对，答案与解析据教师版答案解析逐题核对；Q7、Q8、Q12的解析另据答案解析渲染页核对。分值：本地试卷未标注逐题分值，按四川卷常规结构（与2025云南卷一致）推断：单选4分/题、多选6分/题、Q11 6分、Q12 10分、Q13 10分、Q14 12分、Q15 16分，合计100分；如与官方评分标准有出入，以官方为准。含图题干已标注（见原卷图），公式与图示见原卷。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2025-sichuan-physics.json",
+      "id": "2025-sichuan-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2025-SC-physics-paper"
+      ],
+      "province": "四川",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2025
     }
   ],
-  "totalQuestions": 1579,
+  "totalQuestions": 1609,
   "updatedAt": "2026-12-11",
   "version": 4
 }
