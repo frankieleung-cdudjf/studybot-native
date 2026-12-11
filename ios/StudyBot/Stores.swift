@@ -25,11 +25,11 @@ let subjectOrder = ["physics", "math", "chem", "bio", "geo"]
 init() { loadAll()}
 
 func subjectName(_ key: String) -> String {
-catalog?.subjects[key]?? ["physics": "物理", "math": "数学", "chem": "化学", "bio": "生物", "geo": "地理"][key]?? key
+catalog?.subjects[key] ?? ["physics": "物理", "math": "数学", "chem": "化学", "bio": "生物", "geo": "地理"][key] ?? key
 }
 
 func modules(for subject: String) -> [ReviewModule] {
-catalog?.modules.filter { $0.subject == subject}?? []
+catalog?.modules.filter { $0.subject == subject } ?? []
 }
 
 func pointsCount(for subject: String) -> Int {
@@ -78,9 +78,9 @@ return try? JSONDecoder().decode(type, from: data)
 
 private func loadAll() {
 catalog = decode(CatalogData.self, resource: "review-catalog")
-papers = decode([PaperIndexEntry].self, resource: "papers-index")?? []
+papers = decode([PaperIndexEntry].self, resource: "papers-index") ?? []
 if let f = decode(FormulaFile.self, resource: "formulas") { formulas = f.formulas}
-vectorQuestions = decode([VectorQuestion].self, resource: "vector-bank")?? []
+vectorQuestions = decode([VectorQuestion].self, resource: "vector-bank") ?? []
 manifest = decode(QuestionManifest.self, resource: "question-manifest")
 
 // 演示模型：5 个分包文件
@@ -182,12 +182,12 @@ final class FavoritesStore: ObservableObject {
 private let defaults = UserDefaults.standard
 
 init() {
-favoriteQuestionIds = Set(defaults.stringArray(forKey: "favQuestions")?? [])
-wrongQuestionIds = Set(defaults.stringArray(forKey: "wrongQuestions")?? [])
-favoritePaperIds = Set(defaults.stringArray(forKey: "favPapers")?? [])
-studiedModuleIds = Set((defaults.array(forKey: "studiedModules") as? [Int])?? [])
-apiKey = defaults.string(forKey: "photoSolveApiKey")?? ""
-apiProvider = defaults.string(forKey: "photoSolveProvider")?? "DeepSeek"
+favoriteQuestionIds = Set(defaults.stringArray(forKey: "favQuestions") ?? [])
+wrongQuestionIds = Set(defaults.stringArray(forKey: "wrongQuestions") ?? [])
+favoritePaperIds = Set(defaults.stringArray(forKey: "favPapers") ?? [])
+studiedModuleIds = Set((defaults.array(forKey: "studiedModules") as? [Int]) ?? [])
+apiKey = defaults.string(forKey: "photoSolveApiKey") ?? ""
+apiProvider = defaults.string(forKey: "photoSolveProvider") ?? "DeepSeek"
 if let d = defaults.data(forKey: "generatedSets"),
 let v = try? JSONDecoder().decode([GeneratedSet].self, from: d) { generatedSets = v}
 if let d = defaults.data(forKey: "textbooks"),
@@ -242,7 +242,7 @@ FileManager.default.urls(for:.documentDirectory, in:.userDomainMask).first
 }
 
 func generatedSetsURL(filename: String) -> URL? {
-guard!filename.isEmpty else { return nil}
+guard !filename.isEmpty else { return nil }
 return documentsURL().appendingPathComponent("GeneratedSets/\(filename)")
 }
 }
@@ -287,7 +287,7 @@ super.init()
 if let d = defaults.data(forKey: "downloadRecords"),
 let v = try? JSONDecoder().decode([DownloadRecord].self, from: d) {
 records = v
-for r in v { states[r.id] = fileExists(r)?.done:.failed}
+for r in v { states[r.id] = fileExists(r) ? .done : .failed}
 }
 }
 
@@ -317,7 +317,7 @@ downloadsDir(group: record.group).appendingPathComponent(record.filename)
 func record(id: String) -> DownloadRecord? { records.first { $0.id == id}}
 func isDownloaded(id: String) -> Bool {
 guard let r = record(id: id) else { return false}
-return states[id] ==.done && fileExists(r)
+return states[id] == .done && fileExists(r)
 }
 
 func startDownload(id: String, title: String, group: String, filename: String, urlString: String, size: Int? = nil) {
@@ -448,7 +448,7 @@ let topicSynonyms: [String: [String]] = [
 /// 考点匹配：分词（按 2 字滑窗 + 同义词扩展）+ 子串命中 + 兜底推荐。
 func matchQuestions(keyword: String, pool: [PracticeQuestion]) -> [(question: PracticeQuestion, score: Int)] {
 let kw = keyword.trimmingCharacters(in:.whitespacesAndNewlines)
-guard!kw.isEmpty else { return []}
+guard !kw.isEmpty else { return [] }
 var terms: Set<String> = [kw]
 for (key, syns) in topicSynonyms {
 if kw.contains(key) || syns.contains(where: { kw.contains($0)}) {
@@ -531,7 +531,7 @@ newPageIfNeeded(r.height + 30)
 (opt as NSString).draw(in: CGRect(x: 64, y: y, width: pageRect.width - 112, height: r.height), withAttributes: bodyAttrs)
 y += r.height + 2
 }
-let ansText = "答案：\(q.answer.isEmpty? "见解析": q.answer)"
+let ansText = "答案：\(q.answer.isEmpty ? "见解析" : q.answer)"
 let ar = ansText.boundingRect(with: CGSize(width: pageRect.width - 96, height:.greatestFiniteMagnitude),
 options: [.usesLineFragmentOrigin], attributes: smallAttrs, context: nil)
 newPageIfNeeded(ar.height + 24)
