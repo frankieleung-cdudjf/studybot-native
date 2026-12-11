@@ -63,7 +63,7 @@ data class ReviewLesson(
 @Serializable
 data class ReviewLessonsFile(val lessons: Map<String, ReviewLesson> = emptyMap())
 
-// ---------- 真题索引：papers-index.json（468 条 = 243 套试卷 + 225 份答案） ----------
+// ---------- 真题索引：papers-index.json（442 条 = 227 套试卷 + 215 份答案） ----------
 @Serializable
 data class PaperStructure(val objective: Int = 0, val subjective: Int = 0)
 

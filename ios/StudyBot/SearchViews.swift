@@ -1,4 +1,4 @@
-// StudyBot v9 — 搜索：真题库搜索（本地模糊搜 papers-index，468 条索引）、
+// StudyBot v9 — 搜索：真题库搜索（本地模糊搜 papers-index，442 条索引）、
 // 每行下载（进度 / 暂停 / 续传 / 删除）、在线预览（PDFKit，不用下载）、
 // 真题演练入口（index.json 增量加载，倒计时 + 粉笔式作答 + 客观题自动判分 + 答案默认折叠）、
 // 考点匹配（分词 + 子串 + 同义词 + 兜底，批量选、一键生成套题 PDF）。
@@ -304,7 +304,7 @@ struct ExamListView: View {
                     }
                 }
                 Section(header: Text("说明")) {
-                    Text("其余 \(243 - store.structuredPapers.count) 套仅有 PDF 未结构化，暂不支持在线演练，可下载 PDF 或在线预览后自行作答。客观题交卷后自动判分，主观题交卷后自评得分。")
+                    Text("其余 \(227 - store.structuredPapers.count) 套仅有 PDF 未结构化，暂不支持在线演练，可下载 PDF 或在线预览后自行作答。客观题交卷后自动判分，主观题交卷后自评得分。")
                         .font(.footnote).foregroundStyle(.secondary)
                 }
             }
