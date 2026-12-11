@@ -93,13 +93,23 @@ all += list
 all += DataStore.builtinDemos
 demos = all
 
-// 结构化真题：9 套
+// 结构化真题：以 papers-structured/index.json 为准增量加载（后续批次追加只需加文件 + 改 index，
+// 不用改代码）；index 缺失或损坏时回退到写死的 9 套，保证旧包不崩溃。
 var sps: [StructuredPaperFile] = []
+if let idx = decodeFromSubpath(StructuredPaperIndex.self, subpath: "papers-structured", resource: "index") {
+for entry in idx.papers {
+if let sp = decodeFromSubpath(StructuredPaperFile.self, subpath: "papers-structured", resource: entry.file.replacingOccurrences(of: ".json", with: "")) {
+sps.append(sp)
+}
+}
+}
+if sps.isEmpty {
 for name in ["2021-newgaokao1-chinese", "2021-newgaokao1-math", "2022-beijing-math",
 "2022-zhejiang-chinese", "2024-zhejiang1-english", "2025-beijing-physics",
 "2025-newgaokao2-math", "2026-beijing-physics", "2026-newgaokao2-math"] {
 if let sp = decodeFromSubpath(StructuredPaperFile.self, subpath: "papers-structured", resource: name) {
 sps.append(sp)
+}
 }
 }
 structuredPapers = sps.sorted { $0.paper.year > $1.paper.year}
@@ -544,4 +554,14 @@ return url
 return nil
 }
 }
+}
+
+// MARK: - 结构化真题索引 papers-structured/index.json（增量加载用）
+struct StructuredPaperIndex: Decodable {
+    var papers: [StructuredPaperIndexEntry]
+    var totalQuestions: Int?
+}
+struct StructuredPaperIndexEntry: Decodable {
+    var id: String
+    var file: String
 }

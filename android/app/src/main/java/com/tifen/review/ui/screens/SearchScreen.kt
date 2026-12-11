@@ -196,7 +196,7 @@ private fun ExamListTab(onNavigate: (String) -> Unit) {
         item {
             SectionTitle("已结构化真题（${Repo.structuredIndex.totalQuestions} 题 / ${papers.size} 套，可演练）")
             Text(
-                "其余 234 套仅有 PDF，未结构化成题级数据，暂不能进演练与考点匹配（与 v8.2 口径一致）。",
+                "其余 ${243 - papers.size} 套仅有 PDF，未结构化成题级数据，暂不能进演练与考点匹配（与 v8.2 口径一致）。",
                 style = MaterialTheme.typography.bodySmall,
                 modifier = Modifier.padding(horizontal = 16.dp)
             )
@@ -362,7 +362,7 @@ private fun MatchingTab() {
                 modifier = Modifier.height(48.dp).padding(end = 8.dp)
             ) { Text("匹配出题") }
             Text(
-                "匹配池：向量库 119 道 + 结构化真题 215 道（仅结构化真题可匹配，未结构化 PDF 不进池）",
+                "匹配池：向量库 119 道 + 结构化真题 ${Repo.structuredIndex.totalQuestions} 道（仅结构化真题可匹配，未结构化 PDF 不进池）",
                 style = MaterialTheme.typography.bodySmall,
                 modifier = Modifier.align(Alignment.CenterVertically)
             )

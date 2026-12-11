@@ -109,7 +109,7 @@ object Repo {
     fun answerFor(paper: PaperIndex): PaperIndex? =
         papers.firstOrNull { it.kind == "answer" && it.filename.startsWith(paper.filename.substringBefore("试卷")) && it.subject == paper.subject && it.year == paper.year }
 
-    // ---------- 考点匹配：分词 + 子串 + 同义词，对 119 道向量题 + 215 道结构化真题 ----------
+    // ---------- 考点匹配：分词 + 子串 + 同义词，对 119 道向量题 + 结构化真题（见 index.json） ----------
     val synonyms: Map<String, List<String>> = mapOf(
         "异面直线" to listOf("异面", "直线", "夹角"),
         "椭圆" to listOf("椭圆", "圆锥曲线", "焦点"),

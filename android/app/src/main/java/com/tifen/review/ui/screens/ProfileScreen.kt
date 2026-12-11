@@ -244,7 +244,7 @@ fun SettingsScreen() {
                 if (saved) Text("已保存到本机 DataStore。拍照解题的联网调用在 v9.1 接入。", style = MaterialTheme.typography.bodyMedium)
                 Spacer(Modifier.height(16.dp))
                 Text("关于", style = MaterialTheme.typography.titleMedium)
-                Text("StudyBot v9.0.0（安卓原生）· 包名 com.tifen.review\n数据：复习目录 463 模块 / 2503 考点、真题索引 243 套、公式 140 条、模型见图形演示、结构化真题 9 套 / 215 题、向量库 119 道。", style = MaterialTheme.typography.bodySmall)
+                Text("StudyBot v9.0.0（安卓原生）· 包名 com.tifen.review\n数据：复习目录 463 模块 / 2503 考点、真题索引 243 套、公式 140 条、模型见图形演示、结构化真题 ${Repo.structuredIndex.papers.size} 套 / ${Repo.structuredIndex.totalQuestions} 题、向量库 119 道。", style = MaterialTheme.typography.bodySmall)
                 if (Repo.loadErrors.isNotEmpty()) {
                     Spacer(Modifier.height(8.dp))
                     Text("数据加载问题：", style = MaterialTheme.typography.titleSmall)

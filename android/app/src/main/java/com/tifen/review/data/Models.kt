@@ -115,7 +115,7 @@ data class DemoData(
     val bonds: List<List<Int>> = emptyList()
 )
 
-// ---------- 结构化真题：papers-structured/*.json（9 套 / 215 题） ----------
+// ---------- 结构化真题：papers-structured/*.json（14 套 / 442 题，见 index.json） ----------
 @Serializable
 data class StructuredPaperMeta(
     val id: String,
