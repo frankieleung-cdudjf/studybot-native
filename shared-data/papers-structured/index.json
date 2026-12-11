@@ -1020,9 +1020,26 @@
       "subjective": 5,
       "totalScore": 100,
       "year": 2026
+    },
+    {
+      "answerNote": "2026 甘肃物理（75 分钟，15 题）。题干、答案与解析据教师版答案 PDF（titleROC 编者补写）逐题核对。分值：本地试卷未标注逐题分值，按 2026 年新高考物理试卷结构推断（单选 4 分/题×7、多选 5 分/题×3、选对不全 3 分，非选择题共 57 分：Q11 实验 7 分、Q12 实验 10 分、Q13 10 分、Q14 14 分、Q15 16 分，合计 100 分）；如与官方评分标准有出入，以官方为准。含图题干已标注（见原卷图）。Q13 题干弹簧长度为 (2/3)l（教师版解析中玻意耳定律给出 p₁=(3/2)p₀、劲度系数 k=3(mg−p₀S)/(2l)，与 (2/3)l 自洽）；Q15(2) 流速公式按教师版推导式 Δp·ab=B²advb/ρ+kv 整理为 v=Δp·ab·ρ/(B²adb+kρ)，教师版印刷的 B² 位置有排版歧义，已按推导式核定。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2026-gansu-physics.json",
+      "id": "2026-gansu-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2026-GS-physics-paper"
+      ],
+      "province": "甘肃",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2026
     }
   ],
-  "totalQuestions": 1665,
+  "totalQuestions": 1680,
   "updatedAt": "2026-12-11",
   "version": 4
 }
