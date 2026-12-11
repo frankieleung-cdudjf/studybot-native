@@ -68,7 +68,7 @@ struct HomeView: View {
                                     ToolRowView(icon: "function", title: "公式搜索", subtitle: "140 条基础公式，关键词速查")
                                 }
                                 Divider().padding(.leading, 52)
-                                NavigationLink(destination: DemosView()) {
+                                NavigationLink(destination: DemosView().hideFloatingTabBarOnDetail()) {
                                     ToolRowView(icon: "waveform.path.ecg", title: "图形演示", subtitle: "函数 / 物理 / 化学 / 生物 / 地理动态模型")
                                 }
                                 Divider().padding(.leading, 52)
@@ -220,6 +220,7 @@ struct SubjectBooksView: View {
         .scrollContentBackground(.hidden)
         .background(GlassBackground())
         .navigationTitle(store.subjectName(subjectKey))
+        .hideFloatingTabBarOnDetail()
     }
 }
 
@@ -238,6 +239,7 @@ struct ChapterModulesView: View {
         .scrollContentBackground(.hidden)
         .background(GlassBackground())
         .navigationTitle(chapter.name)
+        .hideFloatingTabBarOnDetail()
     }
 }
 
@@ -312,11 +314,11 @@ struct ModuleDetailView: View {
                 }
             }
             .padding()
-            .floatingTabClearance()
             .background(GlassBackground())
         }
         .navigationTitle("模块详情")
         .navigationBarTitleDisplayMode(.inline)
+        .hideFloatingTabBarOnDetail()
     }
 }
 
@@ -382,12 +384,11 @@ struct FormulaSearchView: View {
             }
             .listStyle(.plain)
             .scrollContentBackground(.hidden)
-            .tabBarAutoHide()
-            .floatingTabClearance()
         }
         .background(GlassBackground())
         .navigationTitle("公式搜索")
         .glassNavBar()
+        .hideFloatingTabBarOnDetail()
     }
 }
 

@@ -236,6 +236,7 @@ struct LocalPDFView: View {
             document = PDFDocument(url: url)
             if document == nil { failed = true }
         }
+        .hideFloatingTabBarOnDetail()
     }
 }
 
@@ -391,8 +392,6 @@ struct ExamView: View {
             }
             .listStyle(.plain)
             .scrollContentBackground(.hidden)
-            .tabBarAutoHide()
-            .floatingTabClearance()
             if !submitted {
                 Button("交卷") { showSubmitConfirm = true }
                     .frame(maxWidth: .infinity, minHeight: 44)
@@ -415,6 +414,7 @@ struct ExamView: View {
         .alert("时间到，已自动交卷", isPresented: $timeUp) {
             Button("查看得分", role: .cancel) {}
         }
+        .hideFloatingTabBarOnDetail()
     }
 
     private func userAnswer(for q: PracticeQuestion) -> String {
@@ -643,7 +643,6 @@ let q = item.question
                     }
                 }
                 .listStyle(.plain)
-                .floatingTabClearance()
                 if !selectedIds.isEmpty {
                     VStack(spacing: 8) {
                         TextField("套题名称（可重命名）", text: $setName)

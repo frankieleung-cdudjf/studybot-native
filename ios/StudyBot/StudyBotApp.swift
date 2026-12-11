@@ -141,14 +141,19 @@ struct ContentView: View {
             .environmentObject(tabVisibility)
             .frame(maxWidth: .infinity, maxHeight: .infinity)
             // 悬浮液态玻璃胶囊 Tab：半透明材质 + 折射亮边 + 选中 pill + 弹簧动效，
-            // 滚动收起 / 展开；底部间距 = 底部安全区 + 10（不写死固定像素）。
+            // 滚动收起 / 展开；二级详情页在栈上时隐藏（TabBarVisibility.isTabBarHidden）。
+            // v9.2 底部间距根因：ZStack 子视图默认按安全区定位，v9.1 又在 padding 里
+            // 加了一次 bottomSafeInset，Pro Max 上胶囊底部离屏底 34 + 34 + 10 = 78pt。
+            // 现用 .ignoresSafeArea(edges: .bottom) 以真屏底定位，底部间距只取
+            // DeviceAdapt.tabBarBottomOffset（= 安全区 + 10pt），不再叠加。
             FloatingTabBar(selection: $selection)
                 .padding(.horizontal, 16)
-                .padding(.bottom, DeviceAdapt.bottomSafeInset + 10)
-                .offset(y: tabVisibility.isHidden ? 140 : 0)
-                .opacity(tabVisibility.isHidden ? 0 : 1)
-                .animation(.spring(response: 0.45, dampingFraction: 0.8), value: tabVisibility.isHidden)
-                .accessibilityHidden(tabVisibility.isHidden)
+                .padding(.bottom, DeviceAdapt.tabBarBottomOffset)
+                .ignoresSafeArea(edges: .bottom)
+                .offset(y: tabVisibility.isTabBarHidden ? 140 : 0)
+                .opacity(tabVisibility.isTabBarHidden ? 0 : 1)
+                .animation(.spring(response: 0.45, dampingFraction: 0.8), value: tabVisibility.isTabBarHidden)
+                .accessibilityHidden(tabVisibility.isTabBarHidden)
         }
         .background(GlassBackground())
     }

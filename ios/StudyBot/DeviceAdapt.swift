@@ -57,10 +57,25 @@ enum DeviceAdapt {
     /// 悬浮胶囊 Tab 栏高度（不含安全区）
     static var tabBarHeight: CGFloat { 64 }
 
-    /// 内容区底部必须留出的高度 = 胶囊高 + 与屏底间距 + 底部安全区 + 呼吸余量。
-    /// 各页面通过 .floatingTabClearance() 引用，绝不写死固定像素。
+    /// 胶囊底部与安全区底边的间距：iOS 主流 8~12pt，取 10pt（与 v9.1 注释一致）。
+    /// v9.2：间距只加这一次，不再与其他常量叠加。
+    static var tabBarBottomGap: CGFloat { 10 }
+
+    /// 胶囊底部距真屏底 = 底部安全区 + 间距。ContentView 的 FloatingTabBar 用
+    /// .ignoresSafeArea(edges: .bottom) 以真屏底定位，此值就是最终的屏底距离——
+    /// 容器（ZStack）本身的安全区不再叠加（v9.1 把容器安全区和这里的 bottomSafeInset
+    /// 各算了一次，Pro Max 上胶囊底部离屏底 34 + 34 + 10 = 78pt，离 Home Indicator
+    /// 44pt，看起来悬浮太高）。
+    static var tabBarBottomOffset: CGFloat { bottomSafeInset + tabBarBottomGap }
+
+    /// 内容区底部必须留出的高度 = 胶囊高 + 胶囊底部间距。
+    /// .floatingTabClearance() 用 safeAreaInset 从安全区底边起算，底部安全区已由
+    /// 安全区本身计入——不得再叠加 bottomSafeInset，也不得再加呼吸余量。
+    /// v9.1 旧值 64 + 10 + 安全区 + 12 在 Pro Max 上等于 120pt（从安全区底边起算），
+    /// 比胶囊顶边（64 + 10 = 74pt）多留 46pt 死空间：内容被顶得过高，视觉上胶囊
+    /// 离内容很远。各页面通过 .floatingTabClearance() 引用，绝不写死固定像素。
     static var tabBarClearance: CGFloat {
-        tabBarHeight + 10 + bottomSafeInset + 12
+        tabBarHeight + tabBarBottomGap
     }
 
     /// 五科卡片网格：小屏单列，其余自适应列宽（不写死两列、不用固定像素宽）。
@@ -99,3 +114,51 @@ enum DeviceAdapt {
         ("iPhone 17 Pro Max", 440, 956),
     ]
 }
+
+// MARK: - v9.2 预览验收：胶囊底部间距（五尺寸）
+// 在 Xcode 打开本文件，用预览逐尺寸核对：胶囊底部距屏底 = 安全区 + 10pt，胶囊高 64pt 不变。
+// iPhone 16 Pro Max 与 iPhone 17 Pro Max 逻辑尺寸同为 440×956pt，可用 16 Pro Max 代验。
+// 预览只复现 ContentView 的胶囊定位修饰符（同一组 DeviceAdapt 常量），不改业务；
+// 真机 / 模拟器截图仍需在 Mac 上跑 Xcode（本机无 Xcode，见 v92-checks）。
+#if DEBUG
+private struct TabBarSpacingPreview: View {
+    @State private var selection: MainTab = .search
+
+    var body: some View {
+        ZStack(alignment: .bottom) {
+            GlassBackground()
+            VStack {
+                Text("内容区（应完整露出，不被胶囊遮住）")
+                    .foregroundStyle(.secondary)
+                    .padding(.top, 40)
+                Spacer()
+            }
+            // 与 StudyBotApp.ContentView 完全相同的胶囊定位修饰符
+            FloatingTabBar(selection: $selection)
+                .padding(.horizontal, 16)
+                .padding(.bottom, DeviceAdapt.tabBarBottomOffset)
+                .ignoresSafeArea(edges: .bottom)
+        }
+    }
+}
+
+#Preview("胶囊间距 · SE 375×667", traits: .previewDevice(PreviewDevice(rawValue: "iPhone SE (3rd generation)"))) {
+    TabBarSpacingPreview()
+}
+
+#Preview("胶囊间距 · 标准 390×844", traits: .previewDevice(PreviewDevice(rawValue: "iPhone 14"))) {
+    TabBarSpacingPreview()
+}
+
+#Preview("胶囊间距 · Plus 428×926", traits: .previewDevice(PreviewDevice(rawValue: "iPhone 14 Plus"))) {
+    TabBarSpacingPreview()
+}
+
+#Preview("胶囊间距 · Pro 402×874", traits: .previewDevice(PreviewDevice(rawValue: "iPhone 16 Pro"))) {
+    TabBarSpacingPreview()
+}
+
+#Preview("胶囊间距 · Pro Max 440×956", traits: .previewDevice(PreviewDevice(rawValue: "iPhone 16 Pro Max"))) {
+    TabBarSpacingPreview()
+}
+#endif
