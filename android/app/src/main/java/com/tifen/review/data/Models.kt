@@ -127,6 +127,8 @@ data class DemoModel(
     val formula: String = "",
     val point: String = "",
     val q: String = "",
+    // v9.3 Lane D：真 3D 标记。"scenekit" = 真 3D 模型（iOS 用 SceneKit，Android 以此为标记用 OpenGL ES 自绘）
+    val engine: String = "",
     val params: List<DemoParam> = emptyList(),
     val data: DemoData = DemoData()
 )
@@ -145,6 +147,9 @@ data class DemoData(
     val phenomenon: String? = null,
     // v9.2：实验场景（beaker/flask/globe/cell/circuit/…）与操作步骤文案
     val scene: String? = null,
+    // v9.3 Lane D 真 3D：装置名与试剂清单（reaction3d）；真 3D 场景：field3d/sphere3d/reaction3d/mitosis3d/groove3d
+    val apparatus: String? = null,
+    val reagents: List<String> = emptyList(),
     val steps: List<String> = emptyList(),
     val atoms: List<JsonElement> = emptyList(), // 形如 ["C", -0.6, 0, 0, 0.5]，混合类型故用 JsonElement
     val bonds: List<List<Int>> = emptyList()

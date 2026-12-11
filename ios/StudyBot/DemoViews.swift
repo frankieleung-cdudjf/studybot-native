@@ -153,12 +153,24 @@ struct DemoDetailView: View {
                         .frame(minHeight: 44)
                 }
             }
-            // v9.2 实验场景画布（仪器/装置/场景 + 动态过程 + 标注），在精细画布之上
-            LabSceneCanvasView(model: model, params: currentParams, progress: progress, playing: playing)
-                .frame(maxWidth: .infinity)
-            // 按 kind 分发渲染器（精细画布：函数图/分子/仿真等）
-            DemoCanvasView(model: model, params: currentParams, phase: $phase)
-                .frame(maxWidth: .infinity)
+            // v9.3 Lane D 真 3D：engine == "scenekit" 的模型走 SceneKit 原生渲染
+            // （轨道相机 + 实时读数 + 复合场数值输入）；旧模型继续走 2D Canvas。
+            if model.engine == "scenekit" {
+                True3DSceneView(model: model, params: $params, progress: progress, playing: playing)
+                    .frame(height: 320)
+                    .frame(maxWidth: .infinity)
+                True3DReadoutView(model: model, params: currentParams, progress: progress)
+                if model.data.scene == "field3d" {
+                    True3DFieldNumberFields(params: $params)
+                }
+            } else {
+                // v9.2 实验场景画布（仪器/装置/场景 + 动态过程 + 标注），在精细画布之上
+                LabSceneCanvasView(model: model, params: currentParams, progress: progress, playing: playing)
+                    .frame(maxWidth: .infinity)
+                // 按 kind 分发渲染器（精细画布：函数图/分子/仿真等）
+                DemoCanvasView(model: model, params: currentParams, phase: $phase)
+                    .frame(maxWidth: .infinity)
+            }
             // v9.2 实时读数（参数 + 现象）
             Text(readoutLine).font(.subheadline).foregroundStyle(.primary)
             if let phenomenon = model.data.phenomenon {

@@ -22,7 +22,7 @@ SWIFT_FILES = [
     "StudyBotApp.swift", "Models.swift", "Stores.swift", "ExprEval.swift",
     "HomeViews.swift", "ExerciseViews.swift", "SearchViews.swift",
     "DemoViews.swift", "PhysSimViews.swift", "TextbookBrowserProfileViews.swift",
-    "MockMatching.swift",
+    "MockMatching.swift", "True3DViews.swift",
 ]
 TOP_JSON = ["review-catalog.json", "papers-index.json", "formulas.json",
             "question-manifest.json", "vector-bank.json"]
