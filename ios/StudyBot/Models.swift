@@ -62,7 +62,7 @@ struct ReviewLessonsFile: Decodable {
     var lessons: [String: ReviewLesson]
 }
 
-// MARK: - 真题索引 papers-index.json（442 条：227 套试卷 + 215 份答案）
+// MARK: - 真题索引 papers-index.json（472 条：226 套试卷 + 246 份答案）
 
 struct PaperStructure: Decodable, Hashable {
     var objective: Int?
@@ -195,7 +195,7 @@ struct DemoModel: Decodable, Identifiable, Hashable {
     }
 }
 
-// MARK: - 结构化真题 papers-structured/*.json（14 套 / 442 题，见 index.json）
+// MARK: - 结构化真题 papers-structured/*.json（73 套 / 1794 题，见 index.json）
 
 struct StructuredPaperFile: Decodable {
     var paper: StructuredPaperMeta
