@@ -1077,6 +1077,8 @@ struct True3DSceneView: UIViewRepresentable {
             li.position = SCNVector3(center.x + 0.15, center.y - 0.35, center.z)
             g.addChildNode(li)
         }
+        // v9.9 Lane D 复核返工：同 buildSolid，rot 绕 Y 轴整体旋转（外接球球心在 Y 轴上，旋转后位置不变）。
+        g.eulerAngles = SCNVector3(0, Float(p("rot", 0) * Double.pi / 180), 0)
         return (g, center)
     }
 
@@ -3151,7 +3153,7 @@ struct True3DSceneView: UIViewRepresentable {
         return g
     }
 
-    // ---- 单摆 3D：支架 + 细线 + 金属小球，摆角 <5° ----
+    // ---- 单摆 3D：支架 + 细线 + 金属小球，摆角很小（≤10°）时近似简谐运动 ----
     private func buildPendulum() -> SCNNode {
         let g = SCNNode()
         let L = p("L", 1), theta0 = p("theta", 5)
@@ -3187,7 +3189,7 @@ struct True3DSceneView: UIViewRepresentable {
         lL.position = SCNVector3(0.6, 2.4, 0); g.addChildNode(lL)
         let lT = labelNode("T=2π√(l/g)=\(String(format: "%.2f", T))s", size: 0.13, kind: .number)
         lT.position = SCNVector3(-1.6, -0.5, 0); g.addChildNode(lT)
-        let lN = labelNode("摆角 <5° 时做简谐运动", size: 0.11, kind: .other)
+        let lN = labelNode("摆角很小（≤10°）时近似做简谐运动", size: 0.11, kind: .other)
         lN.position = SCNVector3(-1.6, -0.85, 0); g.addChildNode(lN)
         return g
     }
@@ -3476,6 +3478,9 @@ struct True3DSceneView: UIViewRepresentable {
             }
             polyEdges(bot + top, edges, labels: ["A", "B", "C", "D", "E", "F", "A₁", "B₁", "C₁", "D₁", "E₁", "F₁"])
         }
+        // v9.9 Lane D 复核返工：rot（视角旋转）滑杆原先在 buildSolid/buildSphere 里完全不读，
+        // 8 个带 rot 参数的模型拖了没反应；现绕 Y 轴整体旋转（与 mol3d/lattice3d/dna 同口径）。
+        g.eulerAngles = SCNVector3(0, Float(p("rot", 0) * Double.pi / 180), 0)
         return g
     }
 
@@ -3696,6 +3701,18 @@ struct True3DSceneView: UIViewRepresentable {
         let g = SCNNode()
         let shape = model.data.shape ?? "zn-cuso4"
         let prog = progress
+        // v9.10 Lane E：c（浓度/流量/光照）原先在 10 个烧杯模型里是死参数（场景与读数都不读）；
+        // 现按默认值归一接线（默认画面与默认读数不变）：酸类 c/1、滴定与水解 c/0.5、其余 c/2。
+        let cRate: Double = {
+            switch shape {
+            case "caco3-hcl", "al-hcl", "mg-hcl", "benzene": return p("c", 1)
+            case "neutralization", "salt-hydrolysis": return p("c", 0.5) / 0.5
+            default: return p("c", 2) / 2
+            }
+        }()
+        // 滴定终点进程（仅 neutralization）：NaOH 浓度加倍，终点约提前一半；默认 c=0.5 时仍为 0.95
+        let endProg = min(0.95, max(0.2, 0.95 * 0.5 / max(p("c", 0.5), 0.05)))
+        let colorT = shape == "neutralization" ? min(1.0, prog / endProg) : prog
         // 溶液颜色（起始 → 终了），按 shape
         let (c0, c1): (UIColor, UIColor)
         switch shape {
@@ -3716,7 +3733,7 @@ struct True3DSceneView: UIViewRepresentable {
         // 烧杯玻璃（透明）+ 溶液
         let glass = cylinderNode(r: 1.3, h: 2.4, color: UIColor(white: 0.9, alpha: 1), alpha: 0.16)
         glass.position = SCNVector3(0, 1.2, 0); g.addChildNode(glass)
-        let sol = cylinderNode(r: 1.15, h: 1.6, color: mix(c0, c1, CGFloat(prog)), alpha: 0.85)
+        let sol = cylinderNode(r: 1.15, h: 1.6, color: mix(c0, c1, CGFloat(colorT)), alpha: 0.85)
         sol.position = SCNVector3(0, 0.85, 0); g.addChildNode(sol)
         // 金属条 / 固体
         switch shape {
@@ -3738,10 +3755,12 @@ struct True3DSceneView: UIViewRepresentable {
             bur.position = SCNVector3(0.9, 3.0, 0); g.addChildNode(bur)
             let l = labelNode("滴定管 NaOH", size: 0.13); l.position = SCNVector3(0.4, 3.9, 0); g.addChildNode(l)
         case "h2-burn":
-            // 淡蓝色火焰（圆锥）+ 上方干冷烧杯壁水雾
+            // 淡蓝色火焰（圆锥）+ 上方干冷烧杯壁水雾；火焰高度随氢气流量 c 变化（默认 c=2 时不变）
             let flame = SCNNode(geometry: SCNCone(topRadius: 0, bottomRadius: 0.35, height: 1.2))
             flame.geometry?.firstMaterial = mat(UIColor(red: 0.5, green: 0.75, blue: 1, alpha: 1))
-            flame.position = SCNVector3(0, 0.9, 0); g.addChildNode(flame)
+            flame.position = SCNVector3(0, 0.9, 0)
+            flame.scale = SCNVector3(1, Float(0.7 + 0.3 * cRate), 1)
+            g.addChildNode(flame)
             for i in 0..<max(1, Int(prog * 6)) {
                 let drop = sphereNode(r: 0.06, color: UIColor(red: 0.7, green: 0.9, blue: 1, alpha: 1))
                 drop.position = SCNVector3(Float(-0.5 + Double(i) * 0.2), 2.6, 0.9); g.addChildNode(drop)
@@ -3762,12 +3781,19 @@ struct True3DSceneView: UIViewRepresentable {
             }
             let l = labelNode(p("t", 0) < 0.5 ? "吸氧腐蚀：铁锈" : "析氢腐蚀：H₂ 气泡", size: 0.13)
             l.position = SCNVector3(-1.3, 2.6, 0); g.addChildNode(l)
+        case "salt-hydrolysis":
+            // v9.10 Lane E：OH⁻ 示意点数随浓度 c 变化（默认 c=0.5 时 3 个）
+            for i in 0..<max(1, Int(p("c", 0.5) * 6)) {
+                let oh = sphereNode(r: 0.07, color: UIColor(red: 0.6, green: 0.5, blue: 0.95, alpha: 1))
+                oh.position = SCNVector3(Float(-0.6 + Double(i % 3) * 0.6), Float(0.6 + Double(i / 3) * 0.5), 0.3); g.addChildNode(oh)
+            }
+            let l = labelNode("OH⁻（水解产生，随浓度变多）", size: 0.13); l.position = SCNVector3(-1.3, 2.6, 0); g.addChildNode(l)
         default: break
         }
-        // 气泡（产气反应：气泡数随进程增加，位置确定性分布）
+        // 气泡（产气反应：气泡数随进程与浓度/流量/光照增加，位置确定性分布；默认 c 时与旧版一致）
         let gasShapes: Set<String> = ["caco3-hcl", "al-hcl", "mg-hcl", "photosynthesis", "respiration", "h2-burn"]
         if gasShapes.contains(shape) || (shape == "corrosion" && p("t", 0) >= 0.5) {
-            let nB = max(1, Int(prog * 8))
+            let nB = min(24, max(1, Int(prog * 8 * cRate)))
             for i in 0..<nB {
                 let b = sphereNode(r: 0.07, color: UIColor(white: 1, alpha: 1), alpha: 0.7)
                 let ang = Double(i) * 2.4
@@ -3777,9 +3803,11 @@ struct True3DSceneView: UIViewRepresentable {
             let gl = labelNode(shape == "photosynthesis" ? "O₂↑" : (shape == "respiration" ? "CO₂↑" : "气体↑"), size: 0.13, kind: .letter)
             gl.position = SCNVector3(1.0, 2.2, 0); g.addChildNode(gl)
         }
-        // 酯化/硝化：分层（上层油状物随进程出现）
+        // 酯化/硝化：分层（上层油状物随进程出现；厚度随配比 c 变化，默认 c 时与旧版一致）
         if shape == "esterification" || shape == "benzene" {
-            let top = cylinderNode(r: 1.15, h: CGFloat(0.25 + prog * 0.3),
+            let layerF: Double = shape == "esterification"
+                ? (p("c", 2) / (p("c", 2) + 1)) / (2.0 / 3.0) : p("c", 1)
+            let top = cylinderNode(r: 1.15, h: CGFloat(0.25 + prog * 0.3 * layerF),
                                    color: UIColor(red: 0.95, green: 0.8, blue: 0.3, alpha: 1), alpha: 0.9)
             top.position = SCNVector3(0, 1.55, 0); g.addChildNode(top)
             let l = labelNode(shape == "esterification" ? "上层：乙酸乙酯（油状）" : "下层：硝基苯（黄色油状）", size: 0.13)
@@ -4177,25 +4205,52 @@ struct True3DSceneView: UIViewRepresentable {
                       color: UIColor(white: 0.7, alpha: 1), name: "fx")
             lbl(String(format: "μ=%.1f σ=%.1f", mu, sigma), M(mu, 2.6), kind: .number)
         case "chart-freq", "chart-freq-line", "chart-median":
-            // 示意频数：5 组，频率 [0.1, 0.2, 0.4, 0.2, 0.1]，面积和为 1（组距 w 归一）
-            let freqs = [0.1, 0.2, 0.4, 0.2, 0.1]
+            // v9.9 Lane D 复核返工：w（组距）滑杆原先不读，组数/形状写死 5 组；步骤②承诺“拖组距：
+            // 组数变化，形状跟着变”。现组数由 w 驱动（freq/freq-line：组数 = clamp(round(25/w),3,10)，
+            // w=5 时仍为 5 组，默认画面不变；median：组数 = n，w 驱动中位数数据值），频率为示意分布，面积和为 1。
+            let w = p("w", shape == "chart-median" ? 1 : 5)
+            let gCount: Int
+            if shape == "chart-median" {
+                gCount = max(3, min(8, Int(p("n", 5))))
+            } else {
+                gCount = max(3, min(10, Int((25 / w).rounded())))
+            }
+            let freqs: [Double]
+            if gCount == 5 {
+                freqs = [0.1, 0.2, 0.4, 0.2, 0.1]
+            } else {
+                let weights = (0..<gCount).map { min(Double($0 + 1), Double(gCount - $0)) }
+                let wSum = weights.reduce(0, +)
+                freqs = weights.map { $0 / wSum }
+            }
+            let spacing = 3.75 / Double(gCount)
+            let barW = min(0.6, spacing * 0.8)
             var midPts: [SCNVector3] = []
             var cumF = 0.0
             var medianX = 0.0
-            for i in 0..<5 {
+            var medianData = 0.0
+            var medianFound = false
+            for i in 0..<gCount {
                 let h = freqs[i] * 6
-                let bar = boxNode(0.6, CGFloat(h), 0.45, color: UIColor(red: 0.3, green: 0.7, blue: 1, alpha: 1))
-                bar.position = SCNVector3(Float(Double(i - 2) * 0.75), Float(h / 2), 0); g.addChildNode(bar)
-                lbl(String(format: "%.1f", freqs[i]), SCNVector3(Float(Double(i - 2) * 0.75), Float(h + 0.25), 0), kind: .number, size: 0.11)
-                midPts.append(SCNVector3(Float(Double(i - 2) * 0.75), Float(h / 2), 0))
+                let x = (Double(i) - Double(gCount - 1) / 2) * spacing
+                let bar = boxNode(CGFloat(barW), CGFloat(h), 0.45, color: UIColor(red: 0.3, green: 0.7, blue: 1, alpha: 1))
+                bar.position = SCNVector3(Float(x), Float(h / 2), 0); g.addChildNode(bar)
+                lbl(String(format: "%.2f", freqs[i]), SCNVector3(Float(x), Float(h + 0.25), 0), kind: .number, size: 0.11)
+                midPts.append(SCNVector3(Float(x), Float(h / 2), 0))
+                let before = cumF
                 cumF += freqs[i]
-                if medianX == 0 && cumF >= 0.5 { medianX = Double(i - 2) * 0.75 }
+                if !medianFound && cumF >= 0.5 {
+                    medianFound = true
+                    medianX = x
+                    medianData = (Double(i) + (0.5 - before) / freqs[i]) * w
+                }
             }
             if shape == "chart-freq-line" { curveLine(midPts, color: UIColor(red: 1, green: 0.6, blue: 0.2, alpha: 1)) }
             if shape == "chart-median" {
                 curveLine([SCNVector3(Float(medianX), 0, 0), SCNVector3(Float(medianX), 3, 0)],
                           color: UIColor(red: 1, green: 0.6, blue: 0.2, alpha: 1), name: "fx")
                 lbl("中位数（面积平分点）", SCNVector3(Float(medianX), 3.2, 0), kind: .letter)
+                lbl(String(format: "中位数 ≈ %.2f", medianData), SCNVector3(Float(medianX), -0.5, 0), kind: .number)
             }
         case "chart-scatter", "chart-regression":
             let r = p("r", 0.8), n = max(3, Int(p("n", 10)))
@@ -4372,19 +4427,31 @@ struct True3DSceneView: UIViewRepresentable {
             if layer >= 1 { lbl("细胞膜已打开，细胞器可见", -1.6, 2.6) }
             if layer >= 2 { lbl("细胞器分离展示", -1.6, 2.2) }
         case "photosynthesis":
-            let chloro = sphereNode(r: 1.1, color: UIColor(red: 0.15, green: 0.7, blue: 0.3, alpha: 1), alpha: 0.55)
+            // v9.9 Lane D 复核返工：phase/light 滑杆原先不驱动任何画面（步骤③承诺“拖光照：光越强，
+            // 光反应越快”）；现按 gene-expression 同口径分阶段高亮（0 光反应 / 1 暗反应 / 2 产物 / 3 全部），
+            // light 驱动 O₂ 气泡数（示意）。
+            let light = p("light", 2)
+            let dimP = UIColor(white: 0.45, alpha: 1)
+            let lightCol: UIColor = (phase == 0 || phase >= 3) ? UIColor(red: 0.1, green: 0.55, blue: 0.25, alpha: 1) : dimP
+            let darkCol: UIColor = (phase == 1 || phase >= 3) ? UIColor(red: 0.15, green: 0.7, blue: 0.3, alpha: 1) : dimP
+            let prodCol: UIColor = (phase == 2 || phase >= 3) ? UIColor(red: 1, green: 0.85, blue: 0.3, alpha: 1) : dimP
+            let chloro = sphereNode(r: 1.1, color: darkCol, alpha: 0.55)
             chloro.scale = SCNVector3(1.4, 0.7, 0.7); chloro.position = SCNVector3(0, 0.5, 0); g.addChildNode(chloro)
             for i in 0..<4 {
-                let thyl = cylinderNode(r: 0.35, h: 0.12, color: UIColor(red: 0.1, green: 0.55, blue: 0.25, alpha: 1))
+                let thyl = cylinderNode(r: 0.35, h: 0.12, color: lightCol)
                 thyl.position = SCNVector3(Float(-0.6 + Double(i) * 0.4), 0.7, 0); g.addChildNode(thyl)
             }
             lbl("叶绿体", -1.4, 1.6)
             lbl("类囊体（光反应）", -1.4, 1.2)
             lbl("基质（暗反应）", 0.6, -0.6)
-            g.addChildNode(arrowNode(from: SCNVector3(-2.0, 2.2, 0), to: SCNVector3(-0.8, 1.2, 0), color: UIColor(red: 1, green: 0.85, blue: 0.3, alpha: 1)))
+            g.addChildNode(arrowNode(from: SCNVector3(-2.0, 2.2, 0), to: SCNVector3(-0.8, 1.2, 0), color: lightCol))
             lbl("光", -2.0, 2.4)
             lbl("光反应：H₂O → O₂ + ATP + NADPH", -1.8, -1.6)
             lbl("暗反应：CO₂ → 糖类", -1.8, -2.0)
+            for i in 0..<max(0, Int(light * 2)) {
+                dot(-0.9 + Double(i) * 0.3, 1.7 + Double(i % 2) * 0.25, 0, color: prodCol, r: 0.08)
+            }
+            lbl("当前：\(["光反应", "暗反应", "产物积累", "全过程"][min(max(phase, 0), 3)])", -1.8, -2.5, kind: .number)
         case "respiration":
             let mito = sphereNode(r: 1.0, color: UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1), alpha: 0.5)
             mito.scale = SCNVector3(1.5, 0.8, 0.8); mito.position = SCNVector3(0, 0.5, 0); g.addChildNode(mito)
@@ -4450,6 +4517,11 @@ struct True3DSceneView: UIViewRepresentable {
             }
             g.addChildNode(lineNode(points: pts, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1)))
             lbl("动作电位（外正内负 → 外负内正 → 恢复）", -1.8, -2.2)
+            // v9.9 Lane D 复核返工：t/phase 滑杆原先不驱动任何画面；现 t 驱动动作电位脉冲点沿轴突移动，
+            // phase 标出当前阶段（与读数区同口径）。
+            let tt = p("t", 5)
+            dot(-1.4 + tt / 10 * 3.2, 0.8, 0, color: UIColor(red: 1, green: 0.3, blue: 0.3, alpha: 1), r: 0.16)
+            lbl("当前：\(["静息", "动作电位", "复极化", "突触传递"][min(max(phase, 0), 3)])", -1.8, -2.6, kind: .number)
         case "ecosystem":
             let lv = Int(p("level", 0))
             let nodes = [("生产者", UIColor(red: 0.2, green: 0.8, blue: 0.3, alpha: 1), -1.5, 1.0),
@@ -4780,7 +4852,7 @@ struct True3DReadoutView: View {
                     "每过一个半衰期 T½ = \(String(format: "%.0f", p("T", 5)))，核数减半"]
         case "pendulum3d":
             return ["周期 T = 2π√(l/g) = \(String(format: "%.2f", True3D.pendulumT(L: p("L", 1))))s",
-                    "摆角 < 5° 时做简谐运动；周期与质量、摆角无关"]
+                    "摆角很小（≤10°）时近似做简谐运动；周期与质量、摆角无关"]
         case "doubleslit3d":
             return ["条纹间距 Δx = lλ/d = \(String(format: "%.2f", True3D.doubleslitDx(l: p("l", 0.8), lamNm: p("lam", 600), dMm: p("d", 0.25))))mm",
                     "测 Δx 可算光的波长 λ = d·Δx/l"]
@@ -4835,8 +4907,12 @@ struct True3DReadoutView: View {
                         "外接球球心为体对角线中点"]
             }
         case "mol3d":
-            return ["当前：\(model.params.map { "\($0.label)：\(String(format: "%g", p($0.k, $0.def)))" }.joined(separator: "　"))",
-                    "原子按 CPK 配色：H 白、C 灰、O 红、N 蓝、Cl 绿、S 黄、P 橙；单键 1 根棍、双键 2 根、三键 3 根"]
+            // v9.10 Lane E：之前 iOS 分子读数只有参数回显（旋转/缩放），现与安卓同口径给分子信息
+            let note = model.data.note ?? model.id
+            let na = model.data.atoms?.count ?? 0
+            let nb = model.data.bonds?.count ?? 0
+            return ["分子式：\(note)　原子数 \(na)　化学键 \(nb) 条",
+                    "球棍模型：球 = 原子（CPK 配色），棍 = 共价键（双键/三键为平行双棍/三棍）"]
         case "circuit3d":
             let U = p("U", 6)
             switch model.data.shape ?? "series" {
@@ -4913,6 +4989,8 @@ struct True3DReadoutView: View {
         case "beaker3d":
             let shape = model.data.shape ?? "zn-cuso4"
             let c = p("c", 1)
+            // v9.10 Lane E：滴定终点进程随 NaOH 浓度 c 变化（默认 c=0.5 时仍为 0.95）；其余形状的 c 见各分支第三行
+            let endProg = min(0.95, max(0.2, 0.95 * 0.5 / max(c, 0.05)))
             switch shape {
             case "zn-cuso4":
                 return ["Cu²⁺ 剩余浓度 ≈ \(String(format: "%.2f", c * (1 - progress))) mol/L　Cu 析出量 ∝ 进程 \(Int(progress * 100))%",
@@ -4922,34 +5000,44 @@ struct True3DReadoutView: View {
                         "Fe + Cu²⁺ = Fe²⁺ + Cu"]
             case "caco3-hcl":
                 return ["CaCO₃ 剩余 ≈ \(String(format: "%.0f", (1 - progress) * 100))%　CO₂ 生成量 ∝ 进程 \(Int(progress * 100))%",
-                        "CaCO₃ + 2H⁺ = Ca²⁺ + H₂O + CO₂↑；石灰水变浑浊检验 CO₂"]
+                        "CaCO₃ + 2H⁺ = Ca²⁺ + H₂O + CO₂↑；石灰水变浑浊检验 CO₂",
+                        "盐酸浓度 c = \(String(format: "%g", c)) mol/L：反应速率 ∝ c（示意），浓度加倍、气泡约加倍"]
             case "al-hcl":
                 return ["Al 剩余 ≈ \(String(format: "%.0f", (1 - progress) * 100))%　H₂ 生成量 ∝ 进程 \(Int(progress * 100))%",
-                        "2Al + 6H⁺ = 2Al³⁺ + 3H₂↑"]
+                        "2Al + 6H⁺ = 2Al³⁺ + 3H₂↑",
+                        "盐酸浓度 c = \(String(format: "%g", c)) mol/L：反应速率 ∝ c（示意），浓度加倍、气泡约加倍"]
             case "mg-hcl":
                 return ["Mg 剩余 ≈ \(String(format: "%.0f", (1 - progress) * 100))%　H₂ 生成量 ∝ 进程 \(Int(progress * 100))%",
-                        "Mg + 2H⁺ = Mg²⁺ + H₂↑；Mg 比 Al 活泼，反应更剧烈"]
+                        "Mg + 2H⁺ = Mg²⁺ + H₂↑；Mg 比 Al 活泼，反应更剧烈",
+                        "盐酸浓度 c = \(String(format: "%g", c)) mol/L：反应速率 ∝ c（示意），浓度加倍、气泡约加倍"]
             case "neutralization":
-                return [progress < 0.95 ? "未到滴定终点：溶液仍无色（酸过量）" : "滴定终点：溶液恰变浅红，30 s 不褪色",
-                        "HCl + NaOH = NaCl + H₂O；酚酞遇碱变红"]
+                return [progress < endProg ? "未到滴定终点：溶液仍无色（酸过量）" : "滴定终点：溶液恰变浅红，30 s 不褪色",
+                        "HCl + NaOH = NaCl + H₂O；酚酞遇碱变红",
+                        "NaOH 浓度 c = \(String(format: "%g", c)) mol/L：滴定终点约在进程 \(Int(endProg * 100))%（c 越大终点越早）"]
             case "h2-burn":
                 return ["氢气燃烧：2H₂ + O₂ = 2H₂O（点燃），淡蓝色火焰",
-                        "烧杯内壁水雾证明生成了水；点燃前必须验纯"]
+                        "烧杯内壁水雾证明生成了水；点燃前必须验纯",
+                        "氢气流量 c = \(String(format: "%g", c))：火焰大小 ∝ 流量（示意）"]
             case "photosynthesis":
                 return ["O₂ 生成量 ∝ 光照 × 进程；光合作用：6CO₂ + 6H₂O = C₆H₁₂O₆ + 6O₂",
-                        "带火星木条复燃检验 O₂"]
+                        "带火星木条复燃检验 O₂",
+                        "光照强度 c = \(String(format: "%g", c))：O₂ 释放速率 ∝ 光强（示意，光饱和点之前）"]
             case "respiration":
                 return ["CO₂ 生成量 ∝ 进程；有氧呼吸：C₆H₁₂O₆ + 6O₂ = 6CO₂ + 6H₂O + 能量",
-                        "澄清石灰水变浑浊检验 CO₂"]
+                        "澄清石灰水变浑浊检验 CO₂",
+                        "葡萄糖浓度 c = \(String(format: "%g", c))：CO₂ 生成速率 ∝ 浓度（示意）"]
             case "salt-hydrolysis":
                 return ["CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻；溶液 pH > 7，呈碱性",
-                        "强碱弱酸盐水解呈碱性；越弱越水解"]
+                        "强碱弱酸盐水解呈碱性；越弱越水解",
+                        "pH ≈ \(String(format: "%.2f", 14 + log10(sqrt(5.56e-10 * c))))（c = \(String(format: "%g", c)) mol/L；Kh = Kw/Ka ≈ 5.6×10⁻¹⁰）"]
             case "esterification":
                 return ["乙酸乙酯生成量 ∝ 进程 \(Int(progress * 100))%；酯化反应是可逆反应",
-                        "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O（浓硫酸、加热）"]
+                        "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O（浓硫酸、加热）",
+                        "乙醇:乙酸 = \(String(format: "%g", c)):1：酯层相对厚度 ∝ c/(c+1)（示意）"]
             case "benzene":
                 return ["硝基苯生成量 ∝ 进程 \(Int(progress * 100))%；硝化反应是取代反应",
-                        "C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O（浓硫酸、50–60 ℃）"]
+                        "C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O（浓硫酸、50–60 ℃）",
+                        "硝酸:硫酸 = \(String(format: "%g", c)):1：硝基苯相对生成量 ∝ 配比（示意）"]
             case "corrosion":
                 return [p("t", 0) < 0.5 ? "吸氧腐蚀：2Fe + O₂ + 2H₂O = 2Fe(OH)₂ → 铁锈" : "析氢腐蚀：Fe + 2H⁺ = Fe²⁺ + H₂↑",
                         "吸氧腐蚀是钢铁腐蚀的主要形式；防腐：牺牲阳极、涂层"]
@@ -5097,10 +5185,30 @@ struct True3DReadoutView: View {
                 return ["X ~ N(\(String(format: "%g", mu)), \(String(format: "%g", sigma))²)　峰值 f(μ) = \(String(format: "%.2f", True3D.normalPDF(x: mu, mu: mu, sigma: sigma)))",
                         "μ±σ 内约 68%，μ±2σ 内约 95%，μ±3σ 内约 99.7%"]
             case "chart-freq", "chart-freq-line":
-                return ["频率之和 = 1（小矩形面积 = 频率）　众数在最高矩形处",
-                        "直方图看面积，不是看高度"]
+                let w = p("w", 5)
+                let gCount = max(3, min(10, Int((25 / w).rounded())))
+                return ["组距 w = \(String(format: "%g", w))　组数 \(gCount)　频率之和 = 1（小矩形面积 = 频率）",
+                        "直方图看面积，不是看高度；众数在最高矩形处"]
             case "chart-median":
-                return ["中位数：面积平分点，左右面积各 0.5",
+                let w = p("w", 1), n = max(3, min(8, Int(p("n", 5))))
+                let freqs: [Double]
+                if n == 5 {
+                    freqs = [0.1, 0.2, 0.4, 0.2, 0.1]
+                } else {
+                    let weights = (0..<n).map { min(Double($0 + 1), Double(n - $0)) }
+                    let s = weights.reduce(0, +)
+                    freqs = weights.map { $0 / s }
+                }
+                var cumF = 0.0, medianData = 0.0, found = false
+                for i in 0..<n {
+                    let before = cumF
+                    cumF += freqs[i]
+                    if !found && cumF >= 0.5 {
+                        found = true
+                        medianData = (Double(i) + (0.5 - before) / freqs[i]) * w
+                    }
+                }
+                return ["中位数 ≈ \(String(format: "%.2f", medianData))（组距 w = \(String(format: "%g", w))，组数 \(n)）　面积平分点，左右面积各 0.5",
                         "中位数是累计频率 0.5 对应的横坐标"]
             case "chart-scatter":
                 return ["相关系数 r = \(String(format: "%g", p("r", 0.8)))　|r| 越大，线性相关越强",
@@ -5151,8 +5259,19 @@ struct True3DReadoutView: View {
                 return ["弯曲角 ≈ \(String(format: "%.0f", bend))°（示意）　单侧光越强、时间越长，弯曲越明显",
                         "生长素背光侧多，背光侧生长快，胚芽鞘向光弯曲"]
             case "nerve":
-                return ["静息电位外正内负（约 −70 mV）　动作电位峰值约 +30 mV",
+                let stages = ["静息电位：外正内负（约 −70 mV）", "动作电位：Na⁺ 内流，峰值约 +30 mV", "复极化：K⁺ 外流，恢复静息电位", "突触传递：化学信号到下一个神经元"]
+                return ["当前：\(stages[min(max(phase, 0), 3)])　动作电位进程 t = \(String(format: "%g", p("t", 5)))",
                         "兴奋以电信号传导，突触处以化学信号传递"]
+            case "photosynthesis":
+                // v9.9 Lane D：之前 bio3d 读数缺 photosynthesis 分支，phase/light 只回显参数
+                let stages = ["光反应：类囊体薄膜", "暗反应：叶绿体基质", "产物积累：糖类 + O₂", "光合作用全过程"]
+                return ["当前：\(stages[min(max(phase, 0), 3)])　光照强度 \(String(format: "%g", p("light", 2)))：O₂ 释放速率 ∝ 光强（示意，光饱和点之前）",
+                        "6CO₂ + 6H₂O = C₆H₁₂O₆ + 6O₂（光照、叶绿体）"]
+            case "respiration":
+                // v9.9 Lane D：之前 bio3d 读数缺 respiration 分支，phase 只回显参数
+                let stages = ["第一阶段：细胞质基质，葡萄糖 → 丙酮酸", "第二阶段：线粒体基质，丙酮酸 → CO₂", "第三阶段：线粒体内膜，[H] + O₂ → H₂O（放能最多）"]
+                return ["当前：\(stages[min(max(phase, 0), 2)])",
+                        "C₆H₁₂O₆ + 6O₂ = 6CO₂ + 6H₂O + 能量"]
             case "gene-expression":
                 return ["转录在细胞核，翻译在核糖体；密码子是 mRNA 上三个相邻碱基",
                         "DNA → mRNA → 蛋白质"]
@@ -5162,6 +5281,25 @@ struct True3DReadoutView: View {
                 let stages = line == 0 ? ["抗原", "B 细胞", "浆细胞", "抗体"] : ["抗原", "T 细胞", "效应 T 细胞", "靶细胞裂解"]
                 return ["\(line == 0 ? "体液免疫" : "细胞免疫")：当前 \(stages[min(max(phase, 0), 3)])",
                         "体液免疫主角是抗体，细胞免疫主角是效应 T 细胞；记忆细胞保留免疫记忆"]
+            case "ecosystem":
+                // v9.10 Lane E：之前 bio3d 读数缺 ecosystem 分支，level 只回显参数
+                let ecoNames = ["生产者", "初级消费者", "次级消费者", "分解者"]
+                let ecoRoles = ["光合作用固定太阳能", "植食动物", "肉食动物", "细菌与真菌分解动植物遗体"]
+                let lv = min(max(Int(p("level", 0)), 0), 3)
+                return ["当前：\(ecoNames[lv])　\(ecoRoles[lv])",
+                        "生态系统 = 生物群落 + 非生物环境；能量单向流动、逐级递减"]
+            case "evolution":
+                // v9.10 Lane E：之前 bio3d 读数缺 evolution 分支；频率公式与场景曲线同口径（示意）
+                let et = p("t", 5), es = p("s", 0.5)
+                let freq = 0.5 / (1 + exp(-es * (et - 5))) + 0.1
+                return ["A 基因频率 ≈ \(String(format: "%.2f", freq))（t = \(String(format: "%.0f", et)) 代，选择强度 s = \(String(format: "%.1f", es))；示意曲线）",
+                        "自然选择使有利基因频率定向上升；进化的实质是基因频率的定向改变"]
+            case "protein":
+                // v9.10 Lane E：之前 bio3d 读数缺 protein 分支，t 只回显参数
+                let proNames = ["一级结构：氨基酸序列（肽键连接）", "二级结构：α-螺旋 / β-折叠（氢键维持）", "三级结构：整条链的空间结构"]
+                let pt = min(max(Int(p("t", 1)), 0), 2)
+                return ["当前：\(proNames[pt])",
+                        "结构决定功能；变性破坏空间结构，不破坏肽键"]
             default:
                 return ["当前：\(model.params.map { "\($0.label)：\(String(format: "%g", p($0.k, $0.def)))" }.joined(separator: "　"))"]
             }

@@ -1066,7 +1066,10 @@ private class True3DRenderer : GLSurfaceView.Renderer {
         out += sphereDraw(center, (R * k).toFloat(), glass, 0.22f)
         out += sphereDraw(center, 0.06f, floatArrayOf(1f, 1f, 1f))
         if (rIn != null) out += sphereDraw(center, (rIn!! * k).toFloat(), orange, 0.35f)
-        return out
+        // v9.9 Lane D 复核返工：rot（视角旋转）滑杆原先不读；现对全部 Draw 叠加绕 Y 轴旋转矩阵
+        // （与 iOS buildSphere 的 eulerAngles 同口径；球心在 Y 轴上，旋转后位置不变；默认 rot=0 时为单位阵）。
+        val rotDeg = p("rot", 0.0).toFloat()
+        return if (rotDeg == 0f) out else out.map { it.copy(model = matMul(rotMatrix(ry = rotDeg), it.model)) }
     }
 
     private fun buildReaction(m: DemoModel, effProgress: Float): List<Draw> {
@@ -2950,7 +2953,10 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                 out += triDraw(box.tris.toFloatArray(), floatArrayOf(0.62f, 0.84f, 0.91f), alpha = 0.5f)
             }
         }
-        return out
+        // v9.9 Lane D 复核返工：rot（视角旋转）滑杆原先不读；现对全部 Draw 叠加绕 Y 轴旋转矩阵
+        // （与 iOS buildSolid 的 eulerAngles 同口径；默认 rot=0 时为单位阵）。
+        val rotDeg = p("rot", 0.0).toFloat()
+        return if (rotDeg == 0f) out else out.map { it.copy(model = matMul(rotMatrix(ry = rotDeg), it.model)) }
     }
 
     // ---- v9.5 Lane 2 Batch 4：分子球棍模型（CPK 配色，数据驱动） ----
@@ -3201,6 +3207,15 @@ private class True3DRenderer : GLSurfaceView.Renderer {
         val out = ArrayList<Draw>()
         val shape = m.data.shape ?: "zn-cuso4"
         val prog = effProgress.toDouble()
+        // v9.10 Lane E：c（浓度/流量/光照）原先在 10 个烧杯模型里是死参数；现按默认值归一接线（默认画面与默认读数不变）
+        val cRate: Double = when (shape) {
+            "caco3-hcl", "al-hcl", "mg-hcl", "benzene" -> p("c", 1.0)
+            "neutralization", "salt-hydrolysis" -> p("c", 0.5) / 0.5
+            else -> p("c", 2.0) / 2
+        }
+        // 滴定终点进程（仅 neutralization）：NaOH 浓度加倍，终点约提前一半；默认 c=0.5 时仍为 0.95
+        val endProg = minOf(0.95, maxOf(0.2, 0.95 * 0.5 / maxOf(p("c", 0.5), 0.05)))
+        val colorT = if (shape == "neutralization") minOf(1.0, prog / endProg) else prog
         fun mix(a: FloatArray, b: FloatArray, t: Float): FloatArray =
             floatArrayOf(a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t)
         val (c0, c1) = when (shape) {
@@ -3213,7 +3228,7 @@ private class True3DRenderer : GLSurfaceView.Renderer {
         val b = MeshBuilder()
         // 烧杯玻璃（透明）+ 溶液
         b.cylAt(out, 0f, 1.2f, 0f, 1.3f, 1.3f, 2.4f, floatArrayOf(0.9f, 0.9f, 0.9f), 0.16f)
-        b.cylAt(out, 0f, 0.85f, 0f, 1.15f, 1.15f, 1.6f, mix(c0, c1, effProgress), 0.85f)
+        b.cylAt(out, 0f, 0.85f, 0f, 1.15f, 1.15f, 1.6f, mix(c0, c1, colorT.toFloat()), 0.85f)
         when (shape) {
             "zn-cuso4", "fe-cuso4" -> {
                 val stripCol = if (shape == "zn-cuso4") floatArrayOf(0.75f, 0.75f, 0.75f) else floatArrayOf(0.5f, 0.5f, 0.5f)
@@ -3227,7 +3242,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                 b.cylAt(out, 0.9f, 3.0f, 0f, 0.09f, 0.09f, 1.6f, floatArrayOf(0.9f, 0.9f, 0.9f), 0.5f)
             }
             "h2-burn" -> {
-                b.cylAt(out, 0f, 0.9f, 0f, 0.0f, 0.35f, 1.2f, floatArrayOf(0.5f, 0.75f, 1f))
+                // 淡蓝色火焰 + 上方干冷烧杯壁水雾；火焰高度随氢气流量 c 变化（默认 c=2 时不变）
+                b.cylAt(out, 0f, 0.9f, 0f, 0.0f, 0.35f, (1.2f * (0.7f + 0.3f * cRate).toFloat()), floatArrayOf(0.5f, 0.75f, 1f))
                 for (i in 0 until maxOf(1, (prog * 6).toInt())) {
                     b.sphereAt(out, (-0.5f + i * 0.2f), 2.6f, 0.9f, 0.06f, floatArrayOf(0.7f, 0.9f, 1f))
                 }
@@ -3243,17 +3259,26 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                     b.sphereAt(out, (-0.3f + i * 0.18f), (0.7f + i * 0.14f), 0.5f, 0.09f, floatArrayOf(0.6f, 0.3f, 0.1f))
                 }
             }
+            "salt-hydrolysis" -> {
+                // v9.10 Lane E：OH⁻ 示意点数随浓度 c 变化（默认 c=0.5 时 3 个）
+                for (i in 0 until maxOf(1, (p("c", 0.5) * 6).toInt())) {
+                    b.sphereAt(out, (-0.6f + (i % 3) * 0.6f), (0.6f + (i / 3) * 0.5f), 0.3f, 0.07f, floatArrayOf(0.6f, 0.5f, 0.95f))
+                }
+            }
         }
         val gasShapes = setOf("caco3-hcl", "al-hcl", "mg-hcl", "photosynthesis", "respiration", "h2-burn")
         if (shape in gasShapes || (shape == "corrosion" && p("t", 0.0) >= 0.5)) {
-            val nB = maxOf(1, (prog * 8).toInt())
+            // v9.10 Lane E：气泡数随进程与浓度/流量/光照增加；默认 c 时与旧版一致
+            val nB = minOf(24, maxOf(1, (prog * 8 * cRate).toInt()))
             for (i in 0 until nB) {
                 val ang = i * 2.4
                 b.sphereAt(out, (cos(ang) * 0.7).toFloat(), (0.5f + effProgress * 1.2f + (i % 3) * 0.3f), (sin(ang) * 0.7).toFloat(), 0.07f, floatArrayOf(1f, 1f, 1f), 0.7f)
             }
         }
         if (shape == "esterification" || shape == "benzene") {
-            b.cylAt(out, 0f, 1.55f, 0f, 1.15f, 1.15f, (0.25f + effProgress * 0.3f), floatArrayOf(0.95f, 0.8f, 0.3f), 0.9f)
+            // v9.10 Lane E：分层厚度随配比 c 变化；默认 c 时与旧版一致
+            val layerF: Double = if (shape == "esterification") (p("c", 2.0) / (p("c", 2.0) + 1)) / (2.0 / 3.0) else p("c", 1.0)
+            b.cylAt(out, 0f, 1.55f, 0f, 1.15f, 1.15f, (0.25f + effProgress * 0.3f * layerF.toFloat()), floatArrayOf(0.95f, 0.8f, 0.3f), 0.9f)
         }
         return out
     }
@@ -3543,16 +3568,38 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                 curveLine(listOf(M(mu + sigma, 0.0), M(mu + sigma, True3DMath.normalPDF(mu + sigma, mu, sigma) * 6)), grey, "fx")
             }
             "chart-freq", "chart-freq-line", "chart-median" -> {
-                val freqs = listOf(0.1, 0.2, 0.4, 0.2, 0.1)
+                // v9.9 Lane D 复核返工：w（组距）滑杆原先不读，组数/形状写死 5 组；步骤②承诺“拖组距：
+                // 组数变化，形状跟着变”。现组数由 w 驱动（freq/freq-line：组数 = clamp(round(25/w),3,10)，
+                // w=5 时仍为 5 组，默认画面不变；median：组数 = n，w 驱动中位数数据值），频率为示意分布，面积和为 1。
+                // 另修潜伏 bug：旧代码用 medianX == 0 作哨兵，中位数落在中间组（x=0）时竖线会右偏一组。
+                val w = p("w", if (shape == "chart-median") 1.0 else 5.0)
+                val gCount = if (shape == "chart-median") maxOf(3, minOf(8, p("n", 5.0).toInt()))
+                    else maxOf(3, minOf(10, (25 / w).roundToInt()))
+                val freqs: List<Double>
+                if (gCount == 5) {
+                    freqs = listOf(0.1, 0.2, 0.4, 0.2, 0.1)
+                } else {
+                    val weights = (0 until gCount).map { minOf((it + 1).toDouble(), (gCount - it).toDouble()) }
+                    val wSum = weights.sum()
+                    freqs = weights.map { it / wSum }
+                }
+                val spacing = 3.75 / gCount
+                val barW = minOf(0.6, spacing * 0.8)
                 val b6 = MeshBuilder()
                 var midPts = ArrayList<FloatArray>()
-                var cumF = 0.0; var medianX = 0.0
-                for (i in 0 until 5) {
+                var cumF = 0.0; var medianX = 0.0; var medianData = 0.0; var medianFound = false
+                for (i in 0 until gCount) {
                     val h = (freqs[i] * 6).toFloat()
-                    b6.boxAt(out, ((i - 2) * 0.75).toFloat(), h / 2, 0f, 0.6f, h, 0.45f, floatArrayOf(0.3f, 0.7f, 1f))
-                    midPts += floatArrayOf(((i - 2) * 0.75).toFloat(), h / 2, 0f)
+                    val x = ((i - (gCount - 1) / 2.0) * spacing).toFloat()
+                    b6.boxAt(out, x, h / 2, 0f, barW.toFloat(), h, 0.45f, floatArrayOf(0.3f, 0.7f, 1f))
+                    midPts += floatArrayOf(x, h / 2, 0f)
+                    val before = cumF
                     cumF += freqs[i]
-                    if (medianX == 0.0 && cumF >= 0.5) medianX = (i - 2) * 0.75
+                    if (!medianFound && cumF >= 0.5) {
+                        medianFound = true
+                        medianX = x.toDouble()
+                        medianData = (i + (0.5 - before) / freqs[i]) * w
+                    }
                 }
                 if (shape == "chart-freq-line") curveLine(midPts, orange)
                 if (shape == "chart-median") {
@@ -3674,13 +3721,23 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                 b.boxAt(out, -0.9f, -0.7f, 0.3f, 0.7f, 0.4f, 0.3f, floatArrayOf(1f, 0.8f, 0.3f))
             }
             "photosynthesis" -> {
+                // v9.9 Lane D 复核返工：phase/light 滑杆原先不驱动任何画面；现与 iOS 同口径分阶段高亮
+                // （0 光反应 / 1 暗反应 / 2 产物 / 3 全部），light 驱动 O₂ 气泡数（示意）。
+                val light = p("light", 2.0)
+                val dimP = floatArrayOf(0.45f, 0.45f, 0.45f)
+                val lightCol = if (phase == 0 || phase >= 3) floatArrayOf(0.1f, 0.55f, 0.25f) else dimP
+                val darkCol = if (phase == 1 || phase >= 3) floatArrayOf(0.15f, 0.7f, 0.3f) else dimP
+                val prodCol = if (phase == 2 || phase >= 3) floatArrayOf(1f, 0.85f, 0.3f) else dimP
                 val chloro = MeshBuilder()
                 chloro.sphere(0f, 0.5f, 0f, 1.1f)
-                out += triDraw(chloro.tris.toFloatArray(), floatArrayOf(0.15f, 0.7f, 0.3f), 0.55f)
+                out += triDraw(chloro.tris.toFloatArray(), darkCol, 0.55f)
                 for (i in 0 until 4) {
-                    b.cylAt(out, (-0.6f + i * 0.4f), 0.7f, 0f, 0.35f, 0.35f, 0.12f, floatArrayOf(0.1f, 0.55f, 0.25f))
+                    b.cylAt(out, (-0.6f + i * 0.4f), 0.7f, 0f, 0.35f, 0.35f, 0.12f, lightCol)
                 }
-                out += arrowDraws(floatArrayOf(-2.0f, 2.2f, 0f), floatArrayOf(-0.8f, 1.2f, 0f), floatArrayOf(1f, 0.85f, 0.3f))
+                out += arrowDraws(floatArrayOf(-2.0f, 2.2f, 0f), floatArrayOf(-0.8f, 1.2f, 0f), lightCol)
+                for (i in 0 until maxOf(0, (light * 2).toInt())) {
+                    dot(-0.9 + i * 0.3, 1.7 + (i % 2) * 0.25, 0.0, prodCol, 0.08f)
+                }
             }
             "respiration" -> {
                 val mito = MeshBuilder()
@@ -3734,6 +3791,17 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                     floatArrayOf(x.toFloat(), y.toFloat(), 0f)
                 }
                 out += lineDraw(pts, floatArrayOf(0.3f, 0.85f, 1f))
+                // v9.9 Lane D 复核返工：t/phase 滑杆原先不驱动任何画面；现 t 驱动动作电位脉冲点沿轴突移动，
+                // phase 改变脉冲颜色（与读数区阶段名同口径；安卓 GL 层无 3D 文字，阶段名见读数区）。
+                val tt = p("t", 5.0)
+                val pulseX = (-1.4 + tt / 10 * 3.2).toFloat()
+                val pulseCol = when (phase) {
+                    0 -> floatArrayOf(0.7f, 0.5f, 0.95f)
+                    1 -> floatArrayOf(1f, 0.3f, 0.3f)
+                    2 -> floatArrayOf(1f, 0.6f, 0.2f)
+                    else -> floatArrayOf(0.3f, 0.85f, 0.4f)
+                }
+                dot(pulseX.toDouble(), 0.8, 0.0, pulseCol, 0.16f)
             }
             "ecosystem" -> {
                 val lv = p("level", 0.0).toInt()
@@ -4064,7 +4132,7 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
             "N = N₀(1/2)^(t/T₁/₂)，每过一个半衰期 T₁/₂ = ${f0(p("T", 5.0))}，剩余原子数减半"
         )
         "pendulum3d" -> listOf(
-            "周期 T = 2π√(l/g) = ${f2(True3DMath.pendulumT(p("L", 1.0)))}s（l = ${fg(p("L", 1.0))}m，摆角 ${fg(p("theta", 5.0))}° < 5°）",
+            "周期 T = 2π√(l/g) = ${f2(True3DMath.pendulumT(p("L", 1.0)))}s（l = ${fg(p("L", 1.0))}m，摆角 ${fg(p("theta", 5.0))}°，小摆角近似）",
             "摆长 l = 摆线长 + 小球半径；周期与摆球质量、振幅无关"
         )
         "doubleslit3d" -> listOf(
@@ -4275,7 +4343,11 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
                 "图中为 ${n}×${n}×${n} 个离子位置示意（晶格向三维无限延展）；离子化合物没有单个分子"
             )
         }
-        "beaker3d" -> when (shape) {
+        "beaker3d" -> {
+            // v9.10 Lane E：c 原先在 10 个烧杯模型里是死参数；滴定终点进程随 NaOH 浓度变化（默认 c=0.5 时仍为 0.95）
+            val c = p("c", 1.0)
+            val endProg = minOf(0.95, maxOf(0.2, 0.95 * 0.5 / maxOf(c, 0.05)))
+            when (shape) {
             "zn-cuso4" -> listOf(
                 "Cu²⁺ 剩余浓度 ≈ ${f2(p("c", 1.0) * (1 - progress))} mol/L　Cu 析出量 ∝ 进程 ${(progress * 100).toInt()}%",
                 "Zn + Cu²⁺ = Zn²⁺ + Cu；溶液蓝色变浅说明 Cu²⁺ 减少"
@@ -4286,49 +4358,60 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
             )
             "caco3-hcl" -> listOf(
                 "CaCO₃ 剩余 ≈ ${f0((1 - progress) * 100)}%　CO₂ 生成量 ∝ 进程 ${(progress * 100).toInt()}%",
-                "CaCO₃ + 2H⁺ = Ca²⁺ + H₂O + CO₂↑；石灰水变浑浊检验 CO₂"
+                "CaCO₃ + 2H⁺ = Ca²⁺ + H₂O + CO₂↑；石灰水变浑浊检验 CO₂",
+                "盐酸浓度 c = ${fg(c)} mol/L：反应速率 ∝ c（示意），浓度加倍、气泡约加倍"
             )
             "al-hcl" -> listOf(
                 "Al 剩余 ≈ ${f0((1 - progress) * 100)}%　H₂ 生成量 ∝ 进程 ${(progress * 100).toInt()}%",
-                "2Al + 6H⁺ = 2Al³⁺ + 3H₂↑"
+                "2Al + 6H⁺ = 2Al³⁺ + 3H₂↑",
+                "盐酸浓度 c = ${fg(c)} mol/L：反应速率 ∝ c（示意），浓度加倍、气泡约加倍"
             )
             "mg-hcl" -> listOf(
                 "Mg 剩余 ≈ ${f0((1 - progress) * 100)}%　H₂ 生成量 ∝ 进程 ${(progress * 100).toInt()}%",
-                "Mg + 2H⁺ = Mg²⁺ + H₂↑；Mg 比 Al 活泼，反应更剧烈"
+                "Mg + 2H⁺ = Mg²⁺ + H₂↑；Mg 比 Al 活泼，反应更剧烈",
+                "盐酸浓度 c = ${fg(c)} mol/L：反应速率 ∝ c（示意），浓度加倍、气泡约加倍"
             )
             "neutralization" -> listOf(
-                if (progress < 0.95) "未到滴定终点：溶液仍无色（酸过量）" else "滴定终点：溶液恰变浅红，30 s 不褪色",
-                "HCl + NaOH = NaCl + H₂O；酚酞遇碱变红"
+                if (progress < endProg) "未到滴定终点：溶液仍无色（酸过量）" else "滴定终点：溶液恰变浅红，30 s 不褪色",
+                "HCl + NaOH = NaCl + H₂O；酚酞遇碱变红",
+                "NaOH 浓度 c = ${fg(c)} mol/L：滴定终点约在进程 ${(endProg * 100).toInt()}%（c 越大终点越早）"
             )
             "h2-burn" -> listOf(
                 "氢气燃烧：2H₂ + O₂ = 2H₂O（点燃），淡蓝色火焰",
-                "烧杯内壁水雾证明生成了水；点燃前必须验纯"
+                "烧杯内壁水雾证明生成了水；点燃前必须验纯",
+                "氢气流量 c = ${fg(c)}：火焰大小 ∝ 流量（示意）"
             )
             "photosynthesis" -> listOf(
                 "O₂ 生成量 ∝ 光照 × 进程；光合作用：6CO₂ + 6H₂O = C₆H₁₂O₆ + 6O₂",
-                "带火星木条复燃检验 O₂"
+                "带火星木条复燃检验 O₂",
+                "光照强度 c = ${fg(c)}：O₂ 释放速率 ∝ 光强（示意，光饱和点之前）"
             )
             "respiration" -> listOf(
                 "CO₂ 生成量 ∝ 进程；有氧呼吸：C₆H₁₂O₆ + 6O₂ = 6CO₂ + 6H₂O + 能量",
-                "澄清石灰水变浑浊检验 CO₂"
+                "澄清石灰水变浑浊检验 CO₂",
+                "葡萄糖浓度 c = ${fg(c)}：CO₂ 生成速率 ∝ 浓度（示意）"
             )
             "salt-hydrolysis" -> listOf(
                 "CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻；溶液 pH > 7，呈碱性",
-                "强碱弱酸盐水解呈碱性；越弱越水解"
+                "强碱弱酸盐水解呈碱性；越弱越水解",
+                "pH ≈ ${f2(14 + kotlin.math.log10(kotlin.math.sqrt(5.56e-10 * c)))}（c = ${fg(c)} mol/L；Kh = Kw/Ka ≈ 5.6×10⁻¹⁰）"
             )
             "esterification" -> listOf(
                 "乙酸乙酯生成量 ∝ 进程 ${(progress * 100).toInt()}%；酯化反应是可逆反应",
-                "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O（浓硫酸、加热）"
+                "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O（浓硫酸、加热）",
+                "乙醇:乙酸 = ${fg(c)}:1：酯层相对厚度 ∝ c/(c+1)（示意）"
             )
             "benzene" -> listOf(
                 "硝基苯生成量 ∝ 进程 ${(progress * 100).toInt()}%；硝化反应是取代反应",
-                "C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O（浓硫酸、50–60 ℃）"
+                "C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O（浓硫酸、50–60 ℃）",
+                "硝酸:硫酸 = ${fg(c)}:1：硝基苯相对生成量 ∝ 配比（示意）"
             )
             "corrosion" -> listOf(
                 if (p("t", 0.0) < 0.5) "吸氧腐蚀：2Fe + O₂ + 2H₂O = 2Fe(OH)₂ → 铁锈" else "析氢腐蚀：Fe + 2H⁺ = Fe²⁺ + H₂↑",
                 "吸氧腐蚀是钢铁腐蚀的主要形式；防腐：牺牲阳极、涂层"
             )
             else -> listOf("当前：${model.params.joinToString("　") { "${it.label}：${fg(p(it.k, it.def))}" }}")
+            }
         }
         "electro3d" -> if (shape == "electrolysis-water") {
             val (h2, o2) = True3DMath.electrolysisGas(progress, p("c", 0.5))
@@ -4560,14 +4643,39 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
                     "μ±σ 内约 68%，μ±2σ 内约 95%，μ±3σ 内约 99.7%"
                 )
             }
-            "chart-freq", "chart-freq-line" -> listOf(
-                "频率之和 = 1（小矩形面积 = 频率）　众数在最高矩形处",
-                "直方图看面积，不是看高度"
-            )
-            "chart-median" -> listOf(
-                "中位数：面积平分点，左右面积各 0.5",
-                "中位数是累计频率 0.5 对应的横坐标"
-            )
+            "chart-freq", "chart-freq-line" -> {
+                val w = p("w", 5.0)
+                val gCount = maxOf(3, minOf(10, (25 / w).roundToInt()))
+                listOf(
+                    "组距 w = ${fg(w)}　组数 $gCount　频率之和 = 1（小矩形面积 = 频率）",
+                    "直方图看面积，不是看高度；众数在最高矩形处"
+                )
+            }
+            "chart-median" -> {
+                val w = p("w", 1.0)
+                val n = maxOf(3, minOf(8, p("n", 5.0).toInt()))
+                val freqs: List<Double>
+                if (n == 5) {
+                    freqs = listOf(0.1, 0.2, 0.4, 0.2, 0.1)
+                } else {
+                    val weights = (0 until n).map { minOf((it + 1).toDouble(), (n - it).toDouble()) }
+                    val s = weights.sum()
+                    freqs = weights.map { it / s }
+                }
+                var cumF = 0.0; var medianData = 0.0; var found = false
+                for (i in 0 until n) {
+                    val before = cumF
+                    cumF += freqs[i]
+                    if (!found && cumF >= 0.5) {
+                        found = true
+                        medianData = (i + (0.5 - before) / freqs[i]) * w
+                    }
+                }
+                listOf(
+                    "中位数 ≈ ${f2(medianData)}（组距 w = ${fg(w)}，组数 $n）　面积平分点，左右面积各 0.5",
+                    "中位数是累计频率 0.5 对应的横坐标"
+                )
+            }
             "chart-scatter" -> listOf(
                 "相关系数 r = ${fg(p("r", 0.8))}　|r| 越大，线性相关越强",
                 "r>0 正相关，r<0 负相关，r≈0 不相关"
@@ -4633,10 +4741,33 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
                     "生长素背光侧多，背光侧生长快，胚芽鞘向光弯曲"
                 )
             }
-            "nerve" -> listOf(
-                "静息电位外正内负（约 −70 mV）　动作电位峰值约 +30 mV",
-                "兴奋以电信号传导，突触处以化学信号传递"
-            )
+            "nerve" -> {
+                // v9.9 Lane D：之前 nerve 读数是静态文案，t/phase 滑杆无处体现；现与场景同口径给当前阶段
+                val stages = listOf("静息电位：外正内负（约 −70 mV）", "动作电位：Na⁺ 内流，峰值约 +30 mV", "复极化：K⁺ 外流，恢复静息电位", "突触传递：化学信号到下一个神经元")
+                val phase = p("phase", 0.0).toInt()
+                listOf(
+                    "当前：${stages[minOf(maxOf(phase, 0), 3)]}　动作电位进程 t = ${fg(p("t", 5.0))}",
+                    "兴奋以电信号传导，突触处以化学信号传递"
+                )
+            }
+            "photosynthesis" -> {
+                // v9.9 Lane D：之前 bio3d 读数缺 photosynthesis 分支，phase/light 只回显参数
+                val stages = listOf("光反应：类囊体薄膜", "暗反应：叶绿体基质", "产物积累：糖类 + O₂", "光合作用全过程")
+                val phase = p("phase", 0.0).toInt()
+                listOf(
+                    "当前：${stages[minOf(maxOf(phase, 0), 3)]}　光照强度 ${fg(p("light", 2.0))}：O₂ 释放速率 ∝ 光强（示意，光饱和点之前）",
+                    "6CO₂ + 6H₂O = C₆H₁₂O₆ + 6O₂（光照、叶绿体）"
+                )
+            }
+            "respiration" -> {
+                // v9.9 Lane D：之前 bio3d 读数缺 respiration 分支，phase 只回显参数
+                val stages = listOf("第一阶段：细胞质基质，葡萄糖 → 丙酮酸", "第二阶段：线粒体基质，丙酮酸 → CO₂", "第三阶段：线粒体内膜，[H] + O₂ → H₂O（放能最多）")
+                val phase = p("phase", 0.0).toInt()
+                listOf(
+                    "当前：${stages[minOf(maxOf(phase, 0), 2)]}",
+                    "C₆H₁₂O₆ + 6O₂ = 6CO₂ + 6H₂O + 能量"
+                )
+            }
             "gene-expression" -> listOf(
                 "转录在细胞核，翻译在核糖体；密码子是 mRNA 上三个相邻碱基",
                 "DNA → mRNA → 蛋白质"
@@ -4649,6 +4780,34 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
                 listOf(
                     "${if (line == 0) "体液免疫" else "细胞免疫"}：当前 ${stages[minOf(maxOf(phase, 0), 3)]}",
                     "体液免疫主角是抗体，细胞免疫主角是效应 T 细胞；记忆细胞保留免疫记忆"
+                )
+            }
+            "ecosystem" -> {
+                // v9.10 Lane E：之前 bio3d 读数缺 ecosystem 分支，level 只回显参数
+                val ecoNames = listOf("生产者", "初级消费者", "次级消费者", "分解者")
+                val ecoRoles = listOf("光合作用固定太阳能", "植食动物", "肉食动物", "细菌与真菌分解动植物遗体")
+                val lv = minOf(maxOf(p("level", 0.0).toInt(), 0), 3)
+                listOf(
+                    "当前：${ecoNames[lv]}　${ecoRoles[lv]}",
+                    "生态系统 = 生物群落 + 非生物环境；能量单向流动、逐级递减"
+                )
+            }
+            "evolution" -> {
+                // v9.10 Lane E：之前 bio3d 读数缺 evolution 分支；频率公式与场景曲线同口径（示意）
+                val et = p("t", 5.0); val es = p("s", 0.5)
+                val freq = 0.5 / (1 + kotlin.math.exp(-es * (et - 5))) + 0.1
+                listOf(
+                    "A 基因频率 ≈ ${f2(freq)}（t = ${f0(et)} 代，选择强度 s = ${f1(es)}；示意曲线）",
+                    "自然选择使有利基因频率定向上升；进化的实质是基因频率的定向改变"
+                )
+            }
+            "protein" -> {
+                // v9.10 Lane E：之前 bio3d 读数缺 protein 分支，t 只回显参数
+                val proNames = listOf("一级结构：氨基酸序列（肽键连接）", "二级结构：α-螺旋 / β-折叠（氢键维持）", "三级结构：整条链的空间结构")
+                val pt = minOf(maxOf(p("t", 1.0).toInt(), 0), 2)
+                listOf(
+                    "当前：${proNames[pt]}",
+                    "结构决定功能；变性破坏空间结构，不破坏肽键"
                 )
             }
             else -> listOf("当前：${model.params.joinToString("　") { "${it.label}：${fg(p(it.k, it.def))}" }}")
