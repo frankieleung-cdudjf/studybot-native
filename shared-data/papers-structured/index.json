@@ -952,9 +952,26 @@
       "subjective": 5,
       "totalScore": 100,
       "year": 2026
+    },
+    {
+      "answerNote": "2026 河南物理（75 分钟，15 题）。题干与解析据教师版答案 PDF 与 hehewo 试卷知识库逐题核对；Q1、Q3、Q6 选项据本地试卷图像核对（Q6 下方磁场圆轨迹半径为 5l/3，hehewo 文本误作 l，已按试卷图像更正）；Q12(1)作图题以文字描述；Q12(4) 教师版答案框 E=3.55 V，解析按 b≈2.9 V、k₂≈−2.065 Ω 算得 ≈3.65 V，两点拟合得 ≈3.61 V，E 值对截距读数敏感，答案以答案框 3.55 V 为准；分值据河南卷常规结构推断：单选 4 分/题、多选 6 分/题、Q11 8 分、Q12 10 分、Q13 10 分、Q14 10 分、Q15 16 分，合计 100 分。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2026-henan-physics.json",
+      "id": "2026-henan-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2026-HEN-physics-paper"
+      ],
+      "province": "河南",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2026
     }
   ],
-  "totalQuestions": 1602,
+  "totalQuestions": 1617,
   "updatedAt": "2026-12-11",
   "version": 4
 }
