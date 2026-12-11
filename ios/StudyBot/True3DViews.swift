@@ -5189,16 +5189,19 @@ struct True3DReadoutView: View {
                 return ["a+b = (\(String(format: "%g", x1 + x2)), \(String(format: "%g", y1 + y2)))　|a| = \(String(format: "%.2f", sqrt(x1 * x1 + y1 * y1)))　|b| = \(String(format: "%.2f", sqrt(x2 * x2 + y2 * y2)))",
                         "平行四边形法则：对角线即 a+b；坐标相加"]
             case "vector-proj":
-                let ax = p("ax", 2), ay = p("ay", 1), bx = p("bx", 1), by = p("by", 2)
+                // v9.21：兜底 bx/by 与数据默认一致（math-vector-proj：b=(3,0)）；旧版 (1,2)。
+                let ax = p("ax", 2), ay = p("ay", 1), bx = p("bx", 3), by = p("by", 0)
                 let dotAB = ax * bx + ay * by, bb = bx * bx + by * by
                 return ["投影数量 = \(String(format: "%.2f", bb > 0 ? dotAB / sqrt(bb) : 0))　a·b = \(String(format: "%.2f", dotAB))",
                         "投影数量 = |a|cosθ；点到直线只用投影法"]
             case "vector-dot":
-                let ax = p("ax", 2), ay = p("ay", 1), bx = p("bx", 1), by = p("by", 2)
+                // v9.21：兜底 bx/by 与向量组数据默认一致（b=(3,0)）；旧版 (1,2)。
+                let ax = p("ax", 2), ay = p("ay", 1), bx = p("bx", 3), by = p("by", 0)
                 return ["a·b = \(String(format: "%.2f", ax * bx + ay * by)) = |a||b|cosθ",
                         "a·b = x₁x₂+y₁y₂；垂直时 a·b = 0"]
             case "vector-angle":
-                let ax = p("ax", 2), ay = p("ay", 1), bx = p("bx", 1), by = p("by", 2)
+                // v9.21：兜底 bx/by 与向量组数据默认一致（b=(3,0)）；旧版 (1,2)。
+                let ax = p("ax", 2), ay = p("ay", 1), bx = p("bx", 3), by = p("by", 0)
                 let dotAB = ax * bx + ay * by
                 let ma = sqrt(ax * ax + ay * ay), mb = sqrt(bx * bx + by * by)
                 let cosT = (ma > 0 && mb > 0) ? max(-1, min(1, dotAB / (ma * mb))) : 1
@@ -5216,7 +5219,8 @@ struct True3DReadoutView: View {
                 return ["Sₙ = \(String(format: "%.2f", True3D.geoSum(a1: a1, q: q, n: n)))　a₁ = \(String(format: "%g", a1))　q = \(String(format: "%g", q))　n = \(n)",
                         "q≠1 时 Sₙ = a₁(1−qⁿ)/(1−q)"]
             case "chart-arith-sum":
-                let a1 = p("a1", 1), d = p("d", 2), n = max(1, Int(p("n", 5)))
+                // v9.21：兜底 d 与数据默认一致（math-chart-arith-sum：d=1）；旧版 d=2。
+                let a1 = p("a1", 1), d = p("d", 1), n = max(1, Int(p("n", 5)))
                 return ["Sₙ = \(String(format: "%.2f", True3D.arithSum(a1: a1, d: d, n: n)))　a₁ = \(String(format: "%g", a1))　d = \(String(format: "%g", d))　n = \(n)",
                         "Sₙ = n(a₁+aₙ)/2（倒序相加法）"]
             case "chart-binomial":

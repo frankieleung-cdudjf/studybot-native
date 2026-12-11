@@ -4624,7 +4624,8 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
                 )
             }
             "vector-proj" -> {
-                val ax = p("ax", 2.0); val ay = p("ay", 1.0); val bx = p("bx", 1.0); val by = p("by", 2.0)
+                // v9.21：兜底 bx/by 与数据默认一致（math-vector-proj：b=(3,0)）；旧版 (1,2)。
+                val ax = p("ax", 2.0); val ay = p("ay", 1.0); val bx = p("bx", 3.0); val by = p("by", 0.0)
                 val dotAB = ax * bx + ay * by; val bb = bx * bx + by * by
                 listOf(
                     "投影数量 = ${f2(if (bb > 0) dotAB / sqrt(bb) else 0.0)}　a·b = ${f2(dotAB)}",
@@ -4632,14 +4633,16 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
                 )
             }
             "vector-dot" -> {
-                val ax = p("ax", 2.0); val ay = p("ay", 1.0); val bx = p("bx", 1.0); val by = p("by", 2.0)
+                // v9.21：兜底 bx/by 与向量组数据默认一致（b=(3,0)）；旧版 (1,2)。
+                val ax = p("ax", 2.0); val ay = p("ay", 1.0); val bx = p("bx", 3.0); val by = p("by", 0.0)
                 listOf(
                     "a·b = ${f2(ax * bx + ay * by)} = |a||b|cosθ",
                     "a·b = x₁x₂+y₁y₂；垂直时 a·b = 0"
                 )
             }
             "vector-angle" -> {
-                val ax = p("ax", 2.0); val ay = p("ay", 1.0); val bx = p("bx", 1.0); val by = p("by", 2.0)
+                // v9.21：兜底 bx/by 与向量组数据默认一致（b=(3,0)）；旧版 (1,2)。
+                val ax = p("ax", 2.0); val ay = p("ay", 1.0); val bx = p("bx", 3.0); val by = p("by", 0.0)
                 val dotAB = ax * bx + ay * by
                 val ma = sqrt(ax * ax + ay * ay); val mb = sqrt(bx * bx + by * by)
                 val cosT = if (ma > 0 && mb > 0) maxOf(-1.0, minOf(1.0, dotAB / (ma * mb))) else 1.0
@@ -4667,7 +4670,8 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
                 )
             }
             "chart-arith-sum" -> {
-                val a1 = p("a1", 1.0); val d = p("d", 2.0); val n = maxOf(1, p("n", 5.0).toInt())
+                // v9.21：兜底 d 与数据默认一致（math-chart-arith-sum：d=1）；旧版 d=2。
+                val a1 = p("a1", 1.0); val d = p("d", 1.0); val n = maxOf(1, p("n", 5.0).toInt())
                 listOf(
                     "Sₙ = ${f2(True3DMath.arithSum(a1, d, n))}　a₁ = ${fg(a1)}　d = ${fg(d)}　n = $n",
                     "Sₙ = n(a₁+aₙ)/2（倒序相加法）"
