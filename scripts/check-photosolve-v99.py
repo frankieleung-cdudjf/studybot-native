@@ -76,8 +76,8 @@ check("B-V99-5 资源超时统一 60s",
       "requestTimeout + 30" not in SWIFT)
 check("B-V99-5 超时文案写 60 秒", has(SWIFT, r"请求超时（60 秒无响应）"))
 check("mockResultFor 分学科/分题型", has(SWIFT, r"static func mockResultFor\(subject: String, type: String"))
-check("mockResultFor 覆盖 6 学科", all(
-    has(SWIFT, rf'case "{s}":') for s in ["物理", "化学", "生物", "英语", "地理"]))
+check("mockResultFor 覆盖 5 学科", all(
+    has(SWIFT, rf'case "{s}":') for s in ["物理", "化学", "生物", "英语", "数学"]))
 check("mockResultFor 覆盖 6 题型", all(
     has(SWIFT, rf'case "{t}":') for t in ["选择", "填空", "证明", "实验", "作图描述"]))
 check("二面角模拟结论 −√6/3（回归锚点在 JVM 侧断言，iOS 侧确认 mock 结构）",

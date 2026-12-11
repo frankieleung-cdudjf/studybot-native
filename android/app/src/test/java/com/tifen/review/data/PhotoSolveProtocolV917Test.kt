@@ -369,9 +369,10 @@ class PhotoSolveProtocolV917Test {
 
     @Test
     fun mockMatrix_allSubjectsAndTypesAreComplete() {
-        // 6 学科 × 7 题型（含默认）共 42 组合：每个 canned 返回都须七段齐全；
+        // v9.24：mock 矩阵为 5 学科（数/物/化/生/英）；
+        // 5 学科 × 7 题型（含默认）共 35 组合：每个 canned 返回都须七段齐全；
         // 无题型时学科须与请求一致（未知学科回落数学在 mockFallback 已覆盖）
-        val subjects = listOf("数学", "物理", "化学", "生物", "英语", "地理")
+        val subjects = listOf("数学", "物理", "化学", "生物", "英语")
         val types = listOf("", "选择", "填空", "计算", "证明", "实验", "作图描述")
         for (subject in subjects) {
             for (type in types) {
@@ -398,7 +399,7 @@ class PhotoSolveProtocolV917Test {
     fun mockMatrix_unknownTypeFallsThroughToSubject() {
         // 未知题型不匹配任何 when 分支：回落到按学科返回
         assertEquals("生物", PhotoSolveProtocol.mockResultFor("生物", "论述").subject)
-        assertEquals("地理", PhotoSolveProtocol.mockResultFor("地理", "简答").subject)
+        assertEquals("数学", PhotoSolveProtocol.mockResultFor("数学", "简答").subject)
         assertTrue(PhotoSolveProtocol.mockResultFor("生物", "论述").isComplete())
     }
 

@@ -85,10 +85,15 @@ class PhotoSolveProtocolV99Test {
 
     @Test
     fun parseSubject_math() {
+        // v9.24：学科分支改为数学一元二次方程示例
+        //（x² - 5x + 6 = (x - 2)(x - 3) = 0，解 x = 2 或 x = 3，代回检验成立）；
+        // 默认二次函数题仍由 mockResult() 与未知学科回落覆盖。
         val r = PhotoSolveProtocol.mockResultFor("数学")
         assertTrue(r.isComplete())
         assertEquals("数学", r.subject)
-        assertTrue(r.conclusion.contains("最小值是 2"))
+        assertTrue(r.question.contains("x² - 5x + 6"))
+        assertTrue(r.conclusion.contains("x = 2 或 x = 3"))
+        assertTrue(r.solutionSteps.any { it.contains("(x - 2)(x - 3)") })
     }
 
     @Test
@@ -125,15 +130,6 @@ class PhotoSolveProtocolV99Test {
         assertEquals("英语", r.subject)
         assertTrue(r.conclusion.contains("is"))
         assertTrue(r.question.contains("Neither of them"))
-    }
-
-    @Test
-    fun parseSubject_geography() {
-        val r = PhotoSolveProtocol.mockResultFor("地理")
-        assertTrue(r.isComplete())
-        assertEquals("地理", r.subject)
-        assertTrue(r.conclusion.contains("温带季风气候"))
-        assertTrue(r.conclusion.contains("暴雨"))
     }
 
     // ================= 解析类：图像质量 7 =================
