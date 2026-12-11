@@ -1199,8 +1199,8 @@ private fun GenericSimCanvas(model: DemoModel, params: Map<String, Double>) {
                                 while (y <= 4.0) {
                                     val x = a * sqrt(1 + (y * y) / (b * b))
                                     val py = (cy - y * 22).toFloat()
-                                    if (y == -4.0) { pathL.moveTo(cx - x * 22, py); pathR.moveTo(cx + x * 22, py) }
-                                    else { pathL.lineTo(cx - x * 22, py); pathR.lineTo(cx + x * 22, py) }
+                                    if (y == -4.0) { pathL.moveTo((cx - x * 22).toFloat(), py); pathR.moveTo((cx + x * 22).toFloat(), py) }
+                                    else { pathL.lineTo((cx - x * 22).toFloat(), py); pathR.lineTo((cx + x * 22).toFloat(), py) }
                                     y += 0.1
                                 }
                                 drawPath(pathL, BLUE, style = Stroke(width = 3f))
