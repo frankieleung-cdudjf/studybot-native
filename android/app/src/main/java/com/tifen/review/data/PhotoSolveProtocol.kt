@@ -135,7 +135,8 @@ object PhotoSolveProtocol {
         return try {
             val root = Json.parseToJsonElement(responseJson).jsonObject
             root["choices"]?.jsonArray?.firstOrNull()?.jsonObject
-                ?.get("message")?.jsonObject?.get("content")?.jsonPrimitive?.contentOrNull
+                ?.get("message")?.jsonObject?.get("content")?.jsonPrimitive
+                ?.takeIf { it.isString }?.contentOrNull
                 ?.takeIf { it.isNotBlank() }
         } catch (_: Exception) {
             null
@@ -165,6 +166,20 @@ object PhotoSolveProtocol {
 
     private val lenientJson = Json { ignoreUnknownKeys = true }
 
+    /** 截断判定：文本看起来像 JSON（去空白后以 "{" 开头）却抠不出任何合法 JSON 对象，
+     * 且左花括号多于右花括号，通常是模型输出被截断（如 max_tokens 耗尽、网络中断）。
+     * 调用方（Service 层）遇到这种情况应按接口异常处理（明确报错+可重试），
+     * 不许把截断文本当作单步解答渲染（v9.10 修）。
+     * 注意：parseResult 本身保留原文兜底（纯文本仍可渲染），截断判定只在
+     * Service 层调用 parseResult 后做；花括号平衡的非法 JSON（如 "{不是 JSON：}"、
+     * 末尾多余 "{结束}"）不判截断，仍走原文兜底。 */
+    fun isTruncatedJson(text: String): Boolean {
+        val trimmed = text.trim()
+        if (!trimmed.startsWith('{')) return false
+        if (extractJsonObject(trimmed) != null) return false
+        return trimmed.count { it == '{' } > trimmed.count { it == '}' }
+    }
+
     /**
      * 宽容解析模型返回：字段缺失给空值；solution_steps 接受字符串或数组；
      * 整体不是 JSON 时把原文当作单步解答，保证永远能渲染、不闪退。
@@ -176,14 +191,20 @@ object PhotoSolveProtocol {
             try {
                 val obj = lenientJson.parseToJsonElement(jsonText).jsonObject
                 fun str(key: String): String =
-                    obj[key]?.jsonPrimitive?.contentOrNull ?: ""
+                    (obj[key] as? kotlinx.serialization.json.JsonPrimitive)
+                        ?.takeIf { it.isString }?.contentOrNull ?: ""
                 fun strList(key: String): List<String> {
                     val el = obj[key] ?: return emptyList()
                     return try {
-                        el.jsonArray.mapNotNull { it.jsonPrimitive.contentOrNull }
-                            .filter { it.isNotBlank() }
+                        el.jsonArray.mapNotNull {
+                            (it as? kotlinx.serialization.json.JsonPrimitive)
+                                ?.takeIf { p -> p.isString }?.contentOrNull
+                        }.filter { it.isNotBlank() }
                     } catch (_: Exception) {
-                        listOfNotNull(el.jsonPrimitive.contentOrNull).filter { it.isNotBlank() }
+                        listOfNotNull(
+                            (el as? kotlinx.serialization.json.JsonPrimitive)
+                                ?.takeIf { it.isString }?.contentOrNull
+                        ).filter { it.isNotBlank() }
                     }
                 }
                 return PhotoSolveResult(

@@ -192,6 +192,10 @@ enum PhotoSolveService {
         let content = try await callChatAPI(provider: provider, model: modelId, apiKey: key,
                                             ocrText: ocrText, imageBase64: jpeg?.base64EncodedString())
         let result = PhotoSolveResult.fromModelText(content)
+        // v9.10：模型输出被截断（JSON 花括号不闭合）时按接口异常处理，不许把截断文本当作解答渲染。
+        guard !isTruncatedJSON(content) else {
+            throw PhotoSolveError.badResponse("返回内容不完整（JSON 被截断）")
+        }
         // v9.7 Lane 3：空结果按接口异常处理，不许渲染空白页。
         guard !result.isEmpty else {
             throw PhotoSolveError.badResponse("返回内容为空或格式异常")
@@ -370,6 +374,21 @@ enum PhotoSolveService {
             searchFrom = text.index(after: start)
         }
         return nil
+    }
+
+    /// 截断判定：文本看起来像 JSON（去空白后以 "{" 开头）却抠不出任何合法 JSON 对象，
+    /// 且左花括号多于右花括号，通常是模型输出被截断（如 max_tokens 耗尽、网络中断）。
+    /// 调用方应按接口异常处理（明确报错+可重试），不许把截断文本当作单步解答渲染
+    /// （v9.10 修，与安卓 PhotoSolveProtocol.isTruncatedJson 同款）。
+    /// 注意：fromModelText 本身保留原文兜底（纯文本仍可渲染），截断判定只在
+    /// solve() 解析后做；花括号平衡的非法 JSON 不判截断，仍走原文兜底。
+    static func isTruncatedJSON(_ text: String) -> Bool {
+        let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard trimmed.hasPrefix("{") else { return false }
+        guard extractJSONObject(from: trimmed) == nil else { return false }
+        let opens = trimmed.filter { $0 == "{" }.count
+        let closes = trimmed.filter { $0 == "}" }.count
+        return opens > closes
     }
 
     /// 模拟返回（TEST-MOCK 专用）：一道完整的高中数学题解析，用于无真实 Key 的自测。
