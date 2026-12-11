@@ -4070,7 +4070,7 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
                 val p2 = p1 * (v1 / v2).pow(1.4)
                 listOf(
                     "绝热膨胀到 2V：p₂ = p₁(V₁/V₂)^γ = ${f1(p2)}kPa（γ = 1.4）",
-                    "绝热过程 Q = 0，ΔU = −W（内能减少、温度降低）"
+                    "绝热过程 Q = 0，ΔU = W（内能减少、温度降低）"
                 )
             }
             "carnot" -> {
@@ -4365,14 +4365,14 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
             }
         }
         "efield3d" -> if (shape == "efield-lines") {
-            val e = True3DMath.pointE(kotlin.math.abs(p("Q", 2.0)), p("r", 1.0))
+            val e = True3DMath.pointE(kotlin.math.abs(p("Q", 2.0)), p("r", 0.5))
             listOf(
-                "点电荷 Q = ${fg(p("Q", 2.0))}μC　r = ${fg(p("r", 1.0))}m 处 E = ${f1(e)}kV/m",
+                "点电荷 Q = ${fg(p("Q", 2.0))}μC　r = ${fg(p("r", 0.5))}m 处 E = ${f1(e)}kV/m",
                 if (p("Q", 2.0) >= 0) "正电荷：电场线向外辐射" else "负电荷：电场线向内汇聚"
             )
         } else {
             listOf(
-                "场强 E = ${f1(True3DMath.pointE(p("Q", 2.0), p("r", 1.0)))}kV/m（Q = ${fg(p("Q", 2.0))}μC，r = ${fg(p("r", 1.0))}m）",
+                "场强 E = ${f1(True3DMath.pointE(p("Q", 2.0), p("r", 0.5)))}kV/m（Q = ${fg(p("Q", 2.0))}μC，r = ${fg(p("r", 0.5))}m）",
                 "E = kQ/r²，方向沿径向（正电荷向外）"
             )
         }
