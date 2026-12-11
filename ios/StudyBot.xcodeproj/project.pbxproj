@@ -21,6 +21,7 @@
 		0C735367B958A7740B77876C = {isa = PBXBuildFile; fileRef = CD1A6A9ACD57EA63E046F886; };
 		970385FE213732DCDA751AF8 = {isa = PBXBuildFile; fileRef = FCF84F1AE697AA3DE673CAAC; };
 		0860619613B77CEFC988FA22 = {isa = PBXBuildFile; fileRef = 09D89C9E785AD92D5E2F2034; };
+		3D71AB2353FF4BFD8F5E62ED = {isa = PBXBuildFile; fileRef = FDF1B59FFEC34B1CAF5B0FEE; };
 		00F9CD4B063CED81440E0156 = {isa = PBXBuildFile; fileRef = C20BEA2149D2C1505BBA1D0F; };
 		E8BF9451981D24F65BA259C6 = {isa = PBXBuildFile; fileRef = 2002B363543AC511C54C5619; };
 		F01A92D642F77C9B253152D5 = {isa = PBXBuildFile; fileRef = 046A691E969B4AC77F3DD127; };
@@ -45,6 +46,7 @@
 		CD1A6A9ACD57EA63E046F886 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TextbookBrowserProfileViews.swift; path = TextbookBrowserProfileViews.swift; sourceTree = "<group>"; };
 		FCF84F1AE697AA3DE673CAAC = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MockMatching.swift; path = MockMatching.swift; sourceTree = "<group>"; };
 		09D89C9E785AD92D5E2F2034 = {isa = PBXFileReference; lastKnownFileType = text.json; name = review-catalog.json; path = review-catalog.json; sourceTree = "<group>"; };
+		FDF1B59FFEC34B1CAF5B0FEE = {isa = PBXFileReference; lastKnownFileType = text.json; name = review-lessons.json; path = review-lessons.json; sourceTree = "<group>"; };
 		C20BEA2149D2C1505BBA1D0F = {isa = PBXFileReference; lastKnownFileType = text.json; name = papers-index.json; path = papers-index.json; sourceTree = "<group>"; };
 		2002B363543AC511C54C5619 = {isa = PBXFileReference; lastKnownFileType = text.json; name = formulas.json; path = formulas.json; sourceTree = "<group>"; };
 		046A691E969B4AC77F3DD127 = {isa = PBXFileReference; lastKnownFileType = text.json; name = question-manifest.json; path = question-manifest.json; sourceTree = "<group>"; };
@@ -108,6 +110,7 @@
 			isa = PBXGroup;
 			children = (
 				09D89C9E785AD92D5E2F2034,
+				FDF1B59FFEC34B1CAF5B0FEE,
 				C20BEA2149D2C1505BBA1D0F,
 				2002B363543AC511C54C5619,
 				046A691E969B4AC77F3DD127,
@@ -169,6 +172,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				0860619613B77CEFC988FA22,
+				3D71AB2353FF4BFD8F5E62ED,
 				00F9CD4B063CED81440E0156,
 				E8BF9451981D24F65BA259C6,
 				F01A92D642F77C9B253152D5,

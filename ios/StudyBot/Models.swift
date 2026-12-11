@@ -28,6 +28,40 @@ struct CatalogPoint: Decodable, Hashable {
     var note: String?
 }
 
+// MARK: - 考点五段式 review-lessons.json（2503 条，与 review-catalog 的模块/考点一一对应，键 "<moduleId>-<pointIndex>"）
+// 根因说明（v9.2 Lane E）：v9 原生重构导数据时解析层只接了 review-catalog.json 的
+// 要点名/公式/关键词字段，把 lessons 里的推导、理解技巧、图示、例题、点评、易错提醒
+// 全丢了——不是为省算力砍的，是导数据丢字段。本文件把原始 2503 考点数据的全部字段
+// 原样接回来；figureSvg 是原始 FIGURES 图库在 Node 里对每条 lesson 的 figure spec
+// 预渲染出的 SVG 字符串（原图原样，未重画；无外部 <image> 引用，可离线渲染）。
+struct ReviewLessonExample: Decodable, Hashable {
+    var q: String
+    var sol: [String]
+    var comment: String
+}
+
+struct ReviewLessonEq: Decodable, Hashable {
+    var eq: String
+    var note: String?
+}
+
+struct ReviewLesson: Decodable, Hashable {
+    var conclusion: String
+    var stepsTitle: String
+    var steps: [String]
+    var tip: String
+    var figureKind: String
+    var figureCaption: String
+    var figureSvg: String
+    var example: ReviewLessonExample
+    var pitfall: String
+    var eqs: [ReviewLessonEq]?
+}
+
+struct ReviewLessonsFile: Decodable {
+    var lessons: [String: ReviewLesson]
+}
+
 // MARK: - 真题索引 papers-index.json（468 条：243 套试卷 + 225 份答案）
 
 struct PaperStructure: Decodable, Hashable {

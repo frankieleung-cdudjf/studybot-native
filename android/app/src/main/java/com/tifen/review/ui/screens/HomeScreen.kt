@@ -2,6 +2,7 @@ package com.tifen.review.ui.screens
 
 import android.content.Context
 import android.net.Uri
+import android.webkit.WebView
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.PickVisualMediaRequest
@@ -9,30 +10,37 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
+import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.ArrowBack
 import androidx.compose.material.icons.filled.CameraAlt
 import androidx.compose.material.icons.filled.Image
+import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
@@ -48,11 +56,17 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.draw.scale
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.viewinterop.AndroidView
 import androidx.core.content.FileProvider
 import com.tifen.review.data.Repo
+import com.tifen.review.data.ReviewLesson
+import com.tifen.review.data.CatalogModule
 import com.tifen.review.ui.EmptyHint
 import com.tifen.review.ui.LatexText
 import com.tifen.review.ui.SectionTitle
@@ -111,7 +125,10 @@ fun HomeScreen(onNavigate: (String) -> Unit, onDetailChanged: (Boolean) -> Unit 
     }
 
     Column(Modifier.fillMaxSize()) {
-        // 顶部栏：标题 + 返回（有层级时）
+        // 顶部栏：标题 + 返回（有层级时）；详情页标题与网页版一致：“考点 <id>·<模块名>”
+        val detailModule = (level as? HomeLevel.Detail)?.let { d ->
+            Repo.catalog.modules.firstOrNull { it.id == d.moduleId }
+        }
         Row(
             Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 4.dp),
             verticalAlignment = Alignment.CenterVertically
@@ -135,7 +152,7 @@ fun HomeScreen(onNavigate: (String) -> Unit, onDetailChanged: (Boolean) -> Unit 
                     is HomeLevel.Books -> subjectName(currentLevel.subject)
                     is HomeLevel.Chapters -> currentLevel.book
                     is HomeLevel.Modules -> currentLevel.chapter
-                    is HomeLevel.Detail -> "考点详情"
+                    is HomeLevel.Detail -> detailModule?.let { "考点 ${it.id}·${it.name}" } ?: "考点详情"
                 },
                 style = MaterialTheme.typography.titleLarge,
                 modifier = Modifier.padding(start = 8.dp)
@@ -323,27 +340,7 @@ fun HomeScreen(onNavigate: (String) -> Unit, onDetailChanged: (Boolean) -> Unit 
                         if (m == null) {
                             EmptyHint("未找到该模块（id=${l.moduleId}）。")
                         } else {
-                            Column(Modifier.padding(16.dp)) {
-                                Text(m.name, style = MaterialTheme.typography.titleLarge)
-                                Spacer(Modifier.height(8.dp))
-                                if (m.keywords.isNotBlank()) Text("关键词：${m.keywords}", style = MaterialTheme.typography.bodyMedium)
-                                if (m.formulas.isNotEmpty()) {
-                                    Spacer(Modifier.height(8.dp))
-                                    Text("公式", style = MaterialTheme.typography.titleMedium)
-                                    m.formulas.forEach { LatexText("· $it", style = MaterialTheme.typography.bodyMedium) }
-                                }
-                                Spacer(Modifier.height(8.dp))
-                                Text("考点（${m.points.size}）", style = MaterialTheme.typography.titleMedium)
-                                m.points.forEachIndexed { i, p ->
-                                    Text("${i + 1}. ${p.name}", style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(vertical = 2.dp))
-                                    if (!p.note.isNullOrBlank()) {
-                                        Text("    ${p.note}", style = MaterialTheme.typography.bodySmall)
-                                    }
-                                }
-                                Spacer(Modifier.height(12.dp))
-                                LinearProgressIndicator(progress = { 0f }, modifier = Modifier.fillMaxWidth())
-                                Text("本模块进度：未开始（进度统计随做题记录更新，v9.1 接入）", style = MaterialTheme.typography.bodySmall)
-                            }
+                            ModuleDetailContent(m)
                         }
                     }
                 }
@@ -429,4 +426,224 @@ private fun LevelRow(title: String, subtitle: String, onClick: () -> Unit) {
             Text(subtitle, style = MaterialTheme.typography.bodySmall)
         }
     }
+}
+
+// ---------- 模块详情：考点五段式（版式与网页版一致） ----------
+// 每条二级考点点开即是五段式全文（网页版点开展开考点）；公式/关键词/考频保留在模块级。
+@Composable
+private fun ModuleDetailContent(m: CatalogModule) {
+    val context = LocalContext.current
+    var lessonsReady by remember { mutableStateOf(Repo.lessonsLoaded) }
+    var expanded by remember { mutableStateOf(setOf<String>()) }
+
+    LaunchedEffect(Unit) {
+        Repo.loadLessons(context)
+        lessonsReady = true
+    }
+
+    Column(Modifier.padding(16.dp)) {
+        Text(m.name, style = MaterialTheme.typography.titleLarge)
+        Spacer(Modifier.height(8.dp))
+        Text("考点（${m.points.size}）", style = MaterialTheme.typography.titleMedium)
+        Spacer(Modifier.height(8.dp))
+        m.points.forEachIndexed { i, p ->
+            val key = "${m.id}-${i + 1}"
+            val isOpen = expanded.contains(key)
+            Card(
+                Modifier.fillMaxWidth().padding(vertical = 5.dp),
+                colors = glassCardColors(),
+                border = glassCardBorder()
+            ) {
+                Column(Modifier.padding(12.dp)) {
+                    Row(
+                        Modifier.fillMaxWidth().clickable {
+                            expanded = if (isOpen) expanded - key else expanded + key
+                        },
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Text(p.name, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
+                        Icon(
+                            Icons.Filled.KeyboardArrowDown,
+                            contentDescription = if (isOpen) "收起" else "展开",
+                            modifier = Modifier.rotate(if (isOpen) 180f else 0f)
+                        )
+                    }
+                    if (!p.note.isNullOrBlank()) {
+                        Text(p.note, style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 2.dp))
+                    }
+                    if (isOpen) {
+                        val lesson = Repo.lessonFor(m.id, i + 1)
+                        if (lesson != null) {
+                            LessonFivePart(lesson)
+                        } else if (lessonsReady) {
+                            Text(
+                                "本考点五段式内容缺失（review-lessons.json 中无 $key）。",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = Color(0xFFB3261E),
+                                modifier = Modifier.padding(top = 12.dp)
+                            )
+                        } else {
+                            Row(Modifier.padding(top = 12.dp), verticalAlignment = Alignment.CenterVertically) {
+                                CircularProgressIndicator(modifier = Modifier.size(20.dp))
+                                Text("五段式内容加载中…", style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(start = 8.dp))
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        if (m.formulas.isNotEmpty()) {
+            Spacer(Modifier.height(8.dp))
+            Text("公式", style = MaterialTheme.typography.titleMedium)
+            m.formulas.forEach { LatexText("· $it", style = MaterialTheme.typography.bodyMedium) }
+        }
+        if (m.keywords.isNotBlank()) {
+            Spacer(Modifier.height(8.dp))
+            Text("关键词：${m.keywords}", style = MaterialTheme.typography.bodyMedium)
+        }
+        if (m.frequency.isNotBlank()) {
+            Text("考频：${m.frequency}", style = MaterialTheme.typography.bodyMedium)
+        }
+        Spacer(Modifier.height(12.dp))
+        LinearProgressIndicator(progress = { 0f }, modifier = Modifier.fillMaxWidth())
+        Text("本模块进度：未开始（进度统计随做题记录更新，v9.1 接入）", style = MaterialTheme.typography.bodySmall)
+    }
+}
+
+// ---------- 考点五段式全文（版式与网页版 pointBodyHTML 一致） ----------
+// 核心结论 → 推导过程/原理阐释（+理解技巧蓝框）→ 形象图示（SVG 图卡+图注）
+// → 对应例题（可折叠解答+点评）→ 本节方程式（仅 210 条有）→ 易错提醒。
+// 正文一律走 v9.1 原生 LaTeX 解析器 Latex.renderMixed，不露 LaTeX 源码。
+@Composable
+private fun LessonFivePart(lesson: ReviewLesson) {
+    var showSolution by remember { mutableStateOf(false) }
+    Column(
+        Modifier.padding(top = 12.dp),
+        verticalArrangement = Arrangement.spacedBy(16.dp)
+    ) {
+        LessonSection("核心结论") {
+            LatexText(lesson.conclusion)
+        }
+        LessonSection(lesson.stepsTitle) {
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                lesson.steps.forEach { LatexText(it) }
+                Row(
+                    Modifier.fillMaxWidth()
+                        .background(Color(0x14007AFF), RoundedCornerShape(11.dp))
+                        .padding(10.dp)
+                ) {
+                    Text("理解技巧：", fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
+                    LatexText(lesson.tip, modifier = Modifier.weight(1f))
+                }
+            }
+        }
+        LessonSection("形象图示") {
+            Card(
+                colors = CardDefaults.cardColors(containerColor = Color.White),
+                border = glassCardBorder(),
+                shape = RoundedCornerShape(12.dp)
+            ) {
+                Column {
+                    FigureSvgView(lesson.figureSvg)
+                    HorizontalDivider()
+                    Text(
+                        lesson.figureCaption,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.padding(8.dp)
+                    )
+                }
+            }
+        }
+        LessonSection("对应例题") {
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                LatexText(lesson.example.q)
+                TextButton(
+                    onClick = { showSolution = !showSolution },
+                    modifier = Modifier.height(40.dp)
+                ) {
+                    Text(
+                        if (showSolution) "收起解答 ⌃" else "查看解答 ⌄",
+                        color = MaterialTheme.colorScheme.primary,
+                        fontWeight = FontWeight.SemiBold
+                    )
+                }
+                if (showSolution) {
+                    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                        lesson.example.sol.forEach { LatexText(it) }
+                        Row {
+                            Text("点评：", fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
+                            LatexText(lesson.example.comment, modifier = Modifier.weight(1f))
+                        }
+                    }
+                }
+            }
+        }
+        if (lesson.eqs.isNotEmpty()) {
+            LessonSection("本节方程式") {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    lesson.eqs.forEach { e ->
+                        LatexText(e.eq + (e.note?.let { "（$it）" } ?: ""))
+                    }
+                }
+            }
+        }
+        Row(
+            Modifier.fillMaxWidth()
+                .background(Color(0x12FF3B30), RoundedCornerShape(11.dp))
+                .padding(10.dp)
+        ) {
+            Text("易错提醒：", fontWeight = FontWeight.Bold)
+            // 网页版渲染时去掉 pitfall 开头的“易错：”（标题已承担）
+            LatexText(lesson.pitfall.removePrefix("易错："), modifier = Modifier.weight(1f))
+        }
+    }
+}
+
+@Composable
+private fun LessonSection(label: String, content: @Composable () -> Unit) {
+    Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {
+        Text(
+            label,
+            style = MaterialTheme.typography.labelLarge,
+            fontWeight = FontWeight.Bold,
+            color = MaterialTheme.colorScheme.primary
+        )
+        content()
+    }
+}
+
+// ---------- 原始 SVG 图示渲染 ----------
+// Compose 无法原生渲染 SVG：每展开一个考点只建一个 WebView 承载该考点的一张图
+//（公式仍走原生 LaTeX 解析器，不用 WebView）。图卡白底（与网页版 .figbox 一致），
+// 高度按 SVG viewBox 宽高比算出，不裁切、不拉伸；禁 JavaScript、禁交互。
+@Composable
+private fun FigureSvgView(svg: String) {
+    val height = remember(svg) { parseSvgHeight(svg) }
+    val html = remember(svg) {
+        "<html><head><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\">" +
+            "<style>html,body{margin:0;padding:0;background:#fff}svg{width:100%;height:auto;display:block}</style></head>" +
+            "<body>$svg</body></html>"
+    }
+    AndroidView(
+        factory = { ctx ->
+            WebView(ctx).apply {
+                isVerticalScrollBarEnabled = false
+                isHorizontalScrollBarEnabled = false
+                setBackgroundColor(android.graphics.Color.WHITE)
+                settings.javaScriptEnabled = false
+                setOnTouchListener { _, _ -> true }
+                loadDataWithBaseURL(null, html, "text/html", "utf-8", null)
+            }
+        },
+        modifier = Modifier.fillMaxWidth()
+            .aspectRatio(320f / height)
+            .background(Color.White)
+    )
+}
+
+/** SVG viewBox 高（SVG 一律 320 宽）；解析失败默认 180。 */
+private fun parseSvgHeight(svg: String): Float {
+    val m = Regex("viewBox=\"0 0 320 ([0-9.]+)\"").find(svg) ?: return 180f
+    return m.groupValues[1].toFloatOrNull()?.takeIf { it > 0 } ?: 180f
 }

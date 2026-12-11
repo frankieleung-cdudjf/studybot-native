@@ -34,6 +34,35 @@ data class ReviewCatalog(
         if (m.chapter.contains(" · ")) m.chapter.substringAfter(" · ") else m.chapterGroup.ifBlank { "未分组" }
 }
 
+// ---------- 考点五段式：review-lessons.json（2503 条，键 "<moduleId>-<pointIndex>"） ----------
+// 根因说明（v9.2 Lane E）：v9 原生重构导数据时解析层只接了 review-catalog.json 的
+// 要点名/公式/关键词字段，把 lessons 里的推导、理解技巧、图示、例题、点评、易错提醒
+// 全丢了——不是为省算力砍的，是导数据丢字段。本文件把原始 2503 考点数据的全部字段
+// 原样接回来；figureSvg 是原始 FIGURES 图库在 Node 里对每条 lesson 的 figure spec
+// 预渲染出的 SVG 字符串（原图原样，未重画；无外部 <image> 引用，可离线渲染）。
+@Serializable
+data class LessonExample(val q: String = "", val sol: List<String> = emptyList(), val comment: String = "")
+
+@Serializable
+data class LessonEq(val eq: String = "", val note: String? = null)
+
+@Serializable
+data class ReviewLesson(
+    val conclusion: String = "",
+    val stepsTitle: String = "",
+    val steps: List<String> = emptyList(),
+    val tip: String = "",
+    val figureKind: String = "",
+    val figureCaption: String = "",
+    val figureSvg: String = "",
+    val example: LessonExample = LessonExample(),
+    val pitfall: String = "",
+    val eqs: List<LessonEq> = emptyList()
+)
+
+@Serializable
+data class ReviewLessonsFile(val lessons: Map<String, ReviewLesson> = emptyMap())
+
 // ---------- 真题索引：papers-index.json（468 条 = 243 套试卷 + 225 份答案） ----------
 @Serializable
 data class PaperStructure(val objective: Int = 0, val subjective: Int = 0)

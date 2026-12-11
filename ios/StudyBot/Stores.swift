@@ -11,6 +11,9 @@ import UIKit
 
 final class DataStore: ObservableObject {
 @Published var catalog: CatalogData?
+@Published var lessons: [String: ReviewLesson] = [:]
+@Published var lessonsLoaded = false
+private var lessonsLoading = false
 @Published var papers: [PaperIndexEntry] = []
 @Published var formulas: [FormulaItem] = []
 @Published var demos: [DemoModel] = []
@@ -39,6 +42,35 @@ modules(for: subject).reduce(0) { $0 + $1.points.count}
 
 func structuredPaper(id: String) -> StructuredPaperFile? {
 structuredPapers.first { $0.paper.id == id}
+}
+
+/// 考点五段式 lookup（键 "<moduleId>-<pointIndex>"，pointIndex 从 1 计；纯查询，不触发加载）。
+func lesson(moduleId: Int, pointIndex: Int) -> ReviewLesson? {
+lessons["\(moduleId)-\(pointIndex)"]
+}
+
+/// 考点五段式（review-lessons.json，约 11MB）：首次打开模块详情时才在后台线程加载，
+/// 不拖启动速度；加载失败时 loadError 如实记录，详情页显示缺失提示而非空白。
+func ensureLessonsLoaded() {
+guard !lessonsLoaded && !lessonsLoading else { return }
+lessonsLoading = true
+DispatchQueue.global(qos: .userInitiated).async {
+let url = Bundle.main.url(forResource: "review-lessons", withExtension: "json")
+var file: ReviewLessonsFile?
+var error: String?
+if let url, let data = try? Data(contentsOf: url) {
+do { file = try JSONDecoder().decode(ReviewLessonsFile.self, from: data) }
+catch { error = "review-lessons.json 解析失败：\(error.localizedDescription)" }
+} else {
+error = "Bundle 缺少 review-lessons.json"
+}
+DispatchQueue.main.async {
+if let file { self.lessons = file.lessons }
+if let error { self.loadError = error }
+self.lessonsLoaded = true
+self.lessonsLoading = false
+}
+}
 }
 
 var allPracticeQuestions: [PracticeQuestion] {
