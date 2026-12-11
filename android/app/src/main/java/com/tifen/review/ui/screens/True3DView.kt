@@ -990,6 +990,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
 
     private fun buildSphere(m: DemoModel): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(3.4f)
         val solid = floatArrayOf(0.11f, 0.60f, 0.67f)
         val glass = floatArrayOf(0.62f, 0.84f, 0.91f)
         val orange = floatArrayOf(1f, 0.55f, 0.2f)
@@ -1074,6 +1076,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
 
     private fun buildReaction(m: DemoModel, effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(3.4f)
         val liquidColor = when (m.id) {
             "chem-rxn-haber-3d" -> floatArrayOf(0.2f, 0.55f, 0.85f)
             "chem-rxn-sulfuric-3d" -> floatArrayOf(0.85f, 0.6f, 0.15f)
@@ -1132,6 +1136,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
 
     private fun buildMitosis(m: DemoModel, effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(2.6f)
         val phase = p("phase", 2.0).toInt()
         out += sphereDraw(floatArrayOf(0f, 0f, 0f), 2.2f, floatArrayOf(0.4f, 0.7f, 0.9f), 0.10f)
         out += sphereDraw(floatArrayOf(-1.9f, 0f, 0f), 0.12f, floatArrayOf(1f, 0.85f, 0.2f))
@@ -1433,6 +1439,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     // ---- 电路 3D：串联 / 并联 / 欧姆定律实验 ----
     private fun buildCircuit(m: DemoModel, effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(3.4f)
         val shape = m.data.shape ?: "series"
         val U = p("U", 6.0)
         val loop = listOf(
@@ -1609,6 +1617,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     // ---- 磁场 3D：通电直导线磁场 / 洛伦兹力 / 电磁感应 ----
     private fun buildMagnet(m: DemoModel, effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(3.4f)
         val shape = m.data.shape ?: "bfield"
         when (shape) {
             "lorentz" -> {
@@ -1744,6 +1754,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     // ---- 透镜与折射 3D：凹透镜成像 / 折射定律 ----
     private fun buildLens(m: DemoModel, effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(3.4f)
         val shape = m.data.shape ?: "concave"
         val gold = floatArrayOf(1f, 0.79f, 0.24f)
         if (shape == "refraction") {
@@ -2035,6 +2047,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     // ---- 自由落体 3D：竖直下落 + 高度标尺 + g 标注 ----
     private fun buildDrop(m: DemoModel, effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(3.4f)
         val h = p("h", 20.0); val gAcc = p("g", 9.8)
         val ff = True3DMath.freefall(h, gAcc)
         val sc = 3.2 / max(h, 1.0)
@@ -2076,6 +2090,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     // ---- 点电荷电场 3D：+Q 径向电场线 + 试探电荷（复核报告唯一"通过"项） ----
     private fun buildEfield(m: DemoModel, effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(3.4f)
         val shape = m.data.shape ?: "efield"
         if (shape == "efield-lines") {
             val Q = p("Q", 2.0)
@@ -2133,6 +2149,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     // ---- v9.5 Lane 2 Batch 3：牛顿/匀加速/摩擦/冲量/胡克/机械能 ----
     private fun buildTrack(m: DemoModel, effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(3.4f)
         val shape = m.data.shape ?: "newton"
         val white = floatArrayOf(1f, 1f, 1f)
         // 轨道（公共）
@@ -2238,6 +2256,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     // ---- v9.5 Lane 2 Batch 3：p-V 图 / 绝热 / 卡诺 / 理想气体 / 热力学第一定律 ----
     private fun buildPiston(m: DemoModel, effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(3.4f)
         val shape = m.data.shape ?: "pv"
         val n = p("n", 1.0)
         val V = p("V", 2.0)
@@ -2343,6 +2363,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     // ---- v9.5 Lane 2 Batch 3：声波/驻波/干涉/多普勒/简谐运动 ----
     private fun buildWave(m: DemoModel, effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(3.4f)
         val shape = m.data.shape ?: "sound"
         when (shape) {
             "standing" -> {
@@ -2465,6 +2487,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     // ---- v9.5 Lane 2 Batch 3：向心力（转盘/圆锥摆）/ 开普勒 / 卫星 ----
     private fun buildOrbit(m: DemoModel, effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(3.4f)
         val shape = m.data.shape ?: "centripetal"
         val th = effProgress * 2 * PI
         when (shape) {
@@ -2549,6 +2573,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     // ---- v9.5 Lane 2 Batch 3：浮力 / 压强 ----
     private fun buildVessel(m: DemoModel, effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(3.4f)
         val shape = m.data.shape ?: "buoyancy"
         // 水槽（半透明蓝）+ 水面线
         val tank = MeshBuilder(); tank.box(0f, 0f, 0f, 3.6f, 2.4f, 1.6f)
@@ -2599,6 +2625,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     // ---- v9.5 Lane 2 Batch 3：放射性衰变 ----
     private fun buildDecay(m: DemoModel, effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(3.4f)
         val N0 = p("N0", 1000.0); val t = p("T", 5.0); val tHalf = p("T", 5.0)
         val N = True3DMath.decayN(N0, t, tHalf)
         val frac = N / N0
@@ -2633,6 +2661,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     // ---- v9.5 Lane 2 Batch 3：单摆实验 ----
     private fun buildPendulum(m: DemoModel, effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(3.4f)
         val L = p("L", 1.0); val theta0 = p("theta", 5.0)
         val T = True3DMath.pendulumT(L)
         val th = theta0 * PI / 180 * cos(2 * PI * effProgress.toDouble())
@@ -2667,6 +2697,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     // ---- v9.5 Lane 2 Batch 3：双缝干涉实验 ----
     private fun buildDoubleslit(m: DemoModel, effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(3.4f)
         val lam = p("lam", 600.0); val d = p("d", 0.25); val l = p("l", 0.8)
         val dx = True3DMath.doubleslitDx(l, lam, d)
         // 光源（激光器）→ 单缝 → 双缝板（S₁/S₂）→ 毛玻璃屏（干涉条纹）
@@ -2715,6 +2747,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     // ---- v9.5 Lane 2 Batch 3：碰撞系列（弹性 / 完全非弹性） ----
     private fun buildCollision(m: DemoModel, effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(3.4f)
         val shape = m.data.shape ?: "collision"
         val m1 = p("m1", 2.0); val m2 = p("m2", 2.0); val v1 = p("v1", 4.0)
         val mode = p("mode", 0.0)
@@ -2764,6 +2798,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     // ---- v9.5 Lane 2 Batch 4：立体几何 15 个 ----
     private fun buildSolid(m: DemoModel): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(3.4f)
         val shape = m.data.shape ?: "cuboid"
         val a = p("a", 3.0); val b = p("b", 3.0); val h = p("h", 4.0)
         val R = p("R", 3.0); val r = p("r", 2.0)
@@ -2962,6 +2998,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     // ---- v9.5 Lane 2 Batch 4：分子球棍模型（CPK 配色，数据驱动） ----
     private fun buildMol(m: DemoModel): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(2.6f)
         val scale = p("scale", 1.0).toFloat()
         val rot = p("rot", 0.0) * PI / 180
         val pts = ArrayList<FloatArray>()
@@ -3205,6 +3243,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     // ---- 烧杯/试管反应 ----
     private fun buildBeaker(m: DemoModel, effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(3.4f)
         val shape = m.data.shape ?: "zn-cuso4"
         val prog = effProgress.toDouble()
         // v9.10 Lane E：c（浓度/流量/光照）原先在 10 个烧杯模型里是死参数；现按默认值归一接线（默认画面与默认读数不变）
@@ -3286,6 +3326,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     // ---- 电解/原电池 ----
     private fun buildElectro(m: DemoModel, effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(3.4f)
         val shape = m.data.shape ?: "electrolysis-water"
         val prog = effProgress.toDouble()
         val b = MeshBuilder()
@@ -3324,6 +3366,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     // ---- 工业流程 ----
     private fun buildPlant(m: DemoModel, effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；kind == "coords"，由坐标系开关控制）
+        out += axesDraws(3.4f)
         val shape = m.data.shape ?: "nitric-acid"
         val stage = minOf(2, (effProgress * 3).toInt())
         val b = MeshBuilder()
@@ -3626,6 +3670,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     // ---- 生物 3D（Android：与 iOS 同口径；文字标注见读数面板） ----
     private fun buildBio(m: DemoModel): List<Draw> {
         val out = ArrayList<Draw>()
+        // v9.14 Lane F O3：bio3d 坐标系补齐到全部分支（原只在 evolution/population 两分支，见下删除的两行）
+        out += axesDraws(2.6f)
         val shape = m.data.shape ?: "dna"
         val phase = p("phase", 0.0).toInt()
         val b = MeshBuilder()
@@ -3710,7 +3756,6 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                     floatArrayOf((tt * 0.4 - 2).toFloat(), (freq * 3 - 0.5).toFloat(), 0f)
                 }
                 out += lineDraw(pts, floatArrayOf(0.3f, 0.85f, 1f))
-                out += axesDraws(2.6f)
             }
             "cell" -> {
                 val layer = p("layer", 0.0).toInt()
@@ -3839,7 +3884,6 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                 }
                 out += lineDraw(jPts, floatArrayOf(0.6f, 0.6f, 0.6f), "fx")
                 out += lineDraw(sPts, floatArrayOf(0.3f, 0.85f, 1f))
-                out += axesDraws(2.6f)
             }
             "phototropism" -> {
                 val light = p("light", 2.0); val t = p("t", 6.0)
@@ -5049,6 +5093,57 @@ fun True3DView(
 private fun formatTrue3DNum(v: Double): String =
     if (v == v.toLong().toDouble()) v.toLong().toString() else "%.2f".format(v)
 
+// v9.14 Lane F O2：Android 点位字母行（GL 层无 3D 钉住文字，字母只能落在下方读数面板）。
+// 根因：此前 flags.letters 全文件只在 1 处被读（sphere3d 的一句静态提示），其余 26 类场景
+// 开关拨动无任何可见效果；数值读数由 flags.numbers 控制，字母内容从未进过读数面板。
+// 本函数按场景给出点位字母标注（内容逐项核对过 iOS 同场景 labelNode(kind: .letter)），
+// 由 True3DReadout 按 flags.letters 开关显示/隐藏，与数值读数相互独立。
+private fun true3DLetterLines(model: DemoModel): List<String> {
+    val shape = model.data.shape ?: ""
+    return when (model.data.scene) {
+        "field3d" -> listOf("点位字母：x、y、z·B（坐标轴），p⁺（质子）、v（速度矢量）、F（洛伦兹力）、E（电场）")
+        "sphere3d" -> listOf("点位字母：O（球心）")
+        "reaction3d" -> listOf("点位字母：无（装置与试剂名为结构标注）")
+        "mitosis3d" -> listOf("点位字母：无（时期名为结构标注）")
+        "groove3d" -> listOf("点位字母：x、y、O（坐标系原点），M（滑块质量标识）")
+        "circuit3d" -> listOf("点位字母：N、S（交流发电机磁极）")
+        "magnet3d" -> listOf("点位字母：B ×（垂直纸面向里），O（圆心），p⁺、v、F，N、S（磁极），I（电流向上）")
+        "lens3d" -> listOf("点位字母：O（光心），物，阴极 K、阳极 A，e⁻")
+        "drop3d" -> listOf("点位字母：无")
+        "efield3d" -> listOf("点位字母：+Q（点电荷），q₀（试探电荷）")
+        "track3d" -> listOf("点位字母：E_k（动能）、E_p（势能）")
+        "piston3d" -> listOf("点位字母：无")
+        "wave3d" -> listOf("点位字母：O（平衡位置）")
+        "orbit3d" -> listOf("点位字母：太阳（焦点），地球")
+        "vessel3d" -> listOf("点位字母：无")
+        "decay3d" -> listOf("点位字母：t（时间）、N（剩余核数）")
+        "pendulum3d" -> listOf("点位字母：无")
+        "doubleslit3d" -> listOf("点位字母：无")
+        "collision3d" -> listOf("点位字母：无")
+        "solid3d" -> listOf("点位字母：顶点字母（A、B、C、D…），S（锥顶），O（球心/中心）")
+        "mol3d" -> listOf("点位字母：元素符号（C、H、O、N…，钉在原子球旁）")
+        "lattice3d" -> listOf(
+            "点位字母：离子符号（" + when (shape) {
+                "nacl" -> "Na⁺、Cl⁻"
+                "kcl" -> "K⁺、Cl⁻"
+                "cao" -> "Ca²⁺、O²⁻"
+                "mgo" -> "Mg²⁺、O²⁻"
+                "fe2o3" -> "Fe³⁺、O²⁻"
+                "caco3" -> "Ca²⁺、CO₃²⁻"
+                "graphite" -> "C（层内）"
+                "crystal" -> "Cs⁺、Cl⁻ / C（金刚石）"
+                else -> "Na⁺、Cl⁻"
+            } + "，钉在离子球旁）"
+        )
+        "beaker3d" -> listOf("点位字母：无（离子/试剂名为结构标注）")
+        "electro3d" -> listOf("点位字母：H₂↑（阴极）、O₂↑（阳极）、H⁺、OH⁻，e⁻：负极 → 正极，盐桥 K⁺ / NO₃⁻")
+        "plant3d" -> listOf("点位字母：无（流程文字为结构标注）")
+        "curve3d" -> listOf("点位字母：x、y、z（坐标轴），渐近线等文字标注")
+        "bio3d" -> listOf("点位字母：碱基配对 A—T、G—C；基因型字母（DD、Dd、dd，IA、IB、i）；结构名钉在对应位置")
+        else -> listOf("点位字母：无")
+    }
+}
+
 @Composable
 private fun True3DReadout(
     model: DemoModel,
@@ -5056,19 +5151,24 @@ private fun True3DReadout(
     progress: Float,
     flags: True3DDisplayFlags = True3DDisplayFlags()
 ) {
-    // 数值标注关闭：读数面板只留提示行（画面上的数值标签已由 flags 同步隐藏）。
-    if (!flags.numbers) {
-        Column {
-            Text("数值标注已关闭——打开「数值标注」查看实时读数。", style = MaterialTheme.typography.bodyMedium)
-        }
-        Spacer(Modifier.height(4.dp))
-        return
-    }
-    // v9.6 Lane 2：与 DemoScreen 共用同一份 true3DReadouts()，不再维护第二份旧版 when
-    //（旧版只覆盖 Batch 1/2 的 9 个场景，新场景会掉回参数回显，与计算读数不一致）。
-    val lines: List<String> = true3DReadouts(model, params, progress.toDouble())
+    // v9.14 Lane F O2：数值与字母各自独立开关（与 iOS True3DReadoutView 只关数值不同，
+    // Android 字母只能落在读数面板，故字母行也在这里按 flags.letters 显示/隐藏）。
     Column {
-        lines.forEach { Text(it, style = MaterialTheme.typography.bodyMedium) }
+        // 数值标注关闭：读数面板只留提示行（画面上的数值标签已由 flags 同步隐藏）。
+        if (!flags.numbers) {
+            Text("数值标注已关闭——打开「数值标注」查看实时读数。", style = MaterialTheme.typography.bodyMedium)
+        } else {
+            // v9.6 Lane 2：与 DemoScreen 共用同一份 true3DReadouts()，不再维护第二份旧版 when
+            //（旧版只覆盖 Batch 1/2 的 9 个场景，新场景会掉回参数回显，与计算读数不一致）。
+            val lines: List<String> = true3DReadouts(model, params, progress.toDouble())
+            lines.forEach { Text(it, style = MaterialTheme.typography.bodyMedium) }
+        }
+        // 点位字母关闭：只留提示行；打开时显示本场景的点位字母标注（见 true3DLetterLines）。
+        if (!flags.letters) {
+            Text("点位字母已关闭——打开「点位字母」查看点位标注。", style = MaterialTheme.typography.bodyMedium)
+        } else {
+            true3DLetterLines(model).forEach { Text(it, style = MaterialTheme.typography.bodyMedium) }
+        }
     }
     Spacer(Modifier.height(4.dp))
 }

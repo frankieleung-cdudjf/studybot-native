@@ -195,7 +195,7 @@
 | `phys-parallel` | circuit3d/parallel | 两条支路 + 支路电流表，电压相等、电流反比分配 | I=1.80A，I₁=1.20A，I₂=0.60A |
 | `phys-ohm` | circuit3d/ohm | 电源/电流表/电压表/滑动变阻器/定值电阻全套 | I=0.40A，U_R=4.0V（R=10Ω，Rh=5Ω） |
 | `phys-em-induction` | magnet3d/em-induction | 条形磁铁进出线圈 + 灵敏电流计，磁通变化与感应电流方向联动 | E=nΔΦ/Δt，插入/拔出指针反向 |
-| `phys-lorentz` | magnet3d/lorentz | B 场 × 标识 + 带电粒子圆周轨迹 + 洛伦兹力指向圆心 | r=0.42cm（示意比例），T=109ns |
+| `phys-lorentz` | magnet3d/lorentz | B 场 × 标识 + 带电粒子圆周轨迹 + 洛伦兹力指向圆心 | r=0.42cm（示意比例），T=131ns（默认 B=0.5T；109ns 是 field3d 的 B=0.6T 口径，v9.14 订正） |
 | `phys-bfield` | magnet3d/bfield | 同心圆磁感线 + 右手螺旋方向标识 | r=5cm 处 B=20.0μT |
 | `phys-lens-concave` | lens3d/concave | 凹透镜（边缘厚、中间薄），像恒为正立缩小虚像 | \|v\|=6.67cm，m=0.33 |
 | `phys-refraction` | lens3d/refraction | 两种介质分界面 + 入射/折射光线 + 法线，折射角随 n 变化 | θ₂=19.47°，C=41.81° |

@@ -1027,6 +1027,8 @@ struct True3DSceneView: UIViewRepresentable {
     // 读数用真实尺寸（True3D 纯函数）；场景里的立体按 k 缩放，外接/内切球半径同步乘 k。
     private func buildSphere() -> (SCNNode, SCNVector3) {
         let g = SCNNode()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；与 field3d/groove3d/lattice3d/curve3d/bio3d 同口径）
+        g.addChildNode(axesNode(len: 3.4))
         let shape = model.data.shape ?? ""
         let solidColor = UIColor(red: 0.11, green: 0.60, blue: 0.67, alpha: 1)
         let glassColor = UIColor(red: 0.62, green: 0.84, blue: 0.91, alpha: 1)
@@ -1214,6 +1216,8 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 化学反应：通用装置（反应器 + 液体 + 气泡 + 试剂标注），进程驱动 ----
     private func buildReaction() -> SCNNode {
         let g = SCNNode()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；与 field3d/groove3d/lattice3d/curve3d/bio3d 同口径）
+        g.addChildNode(axesNode(len: 3.4))
         let prog = p("prog", 50) / 100
         // 反应器主体（玻璃：半透明）+ 液体（颜色按反应区分）
         let liquidColor: UIColor
@@ -1302,6 +1306,8 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 有丝分裂：6 条示意染色体（实际 46 条见读数），按时期排布 ----
     private func buildMitosis() -> SCNNode {
         let g = SCNNode()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；与 field3d/groove3d/lattice3d/curve3d/bio3d 同口径）
+        g.addChildNode(axesNode(len: 2.6))
         let phase = Int(p("phase", 2))
         let prog = p("prog", 50) / 100
         // 细胞轮廓（半透明球）+ 两极
@@ -1664,6 +1670,8 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 电路 3D：串联 / 并联 / 欧姆定律实验（人教版必修三标准电路图） ----
     private func buildCircuit() -> SCNNode {
         let g = SCNNode()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；与 field3d/groove3d/lattice3d/curve3d/bio3d 同口径）
+        g.addChildNode(axesNode(len: 3.4))
         let shape = model.data.shape ?? "series"
         let U = p("U", 6)
         let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
@@ -1909,6 +1917,8 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 磁场 3D：通电直导线磁场 / 洛伦兹力 / 电磁感应（人教版必修三·选必一/二） ----
     private func buildMagnet() -> SCNNode {
         let g = SCNNode()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；与 field3d/groove3d/lattice3d/curve3d/bio3d 同口径）
+        g.addChildNode(axesNode(len: 3.4))
         let shape = model.data.shape ?? "bfield"
         switch shape {
         case "lorentz":
@@ -2072,6 +2082,8 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 透镜与折射 3D：凹透镜成像 / 折射定律（人教版选必一 4.1 光的折射） ----
     private func buildLens() -> SCNNode {
         let g = SCNNode()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；与 field3d/groove3d/lattice3d/curve3d/bio3d 同口径）
+        g.addChildNode(axesNode(len: 3.4))
         let shape = model.data.shape ?? "concave"
         let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
         let blue = UIColor(red: 0.5, green: 0.8, blue: 1, alpha: 1)
@@ -2381,6 +2393,8 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 自由落体 3D：竖直下落 + 高度标尺 + g 标注（人教版必修一 2.4） ----
     private func buildDrop() -> SCNNode {
         let g = SCNNode()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；与 field3d/groove3d/lattice3d/curve3d/bio3d 同口径）
+        g.addChildNode(axesNode(len: 3.4))
         let h = p("h", 20), gAcc = p("g", 9.8)
         let (tTotal, vLand) = True3D.freefall(h: h, g: gAcc)
         let sc = 3.2 / max(h, 1) // 场景高度 3.2 对应 h 米
@@ -2435,6 +2449,8 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 点电荷电场 3D：+Q 径向电场线 + 试探电荷（复核报告唯一"通过"项，原样迁移） ----
     private func buildEfield() -> SCNNode {
         let g = SCNNode()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；与 field3d/groove3d/lattice3d/curve3d/bio3d 同口径）
+        g.addChildNode(axesNode(len: 3.4))
         let shape = model.data.shape ?? ""
         if shape == "efield-lines" {
             // 电场线：电荷符号生效（+Q 向外辐射、−Q 向内收敛）+ 等势面同心圆
@@ -2526,6 +2542,8 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 轨道 3D：牛顿第二定律 / 匀变速 / 摩擦力 / 动量定理 / 胡克定律 / 机械能守恒 ----
     private func buildTrack() -> SCNNode {
         let g = SCNNode()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；与 field3d/groove3d/lattice3d/curve3d/bio3d 同口径）
+        g.addChildNode(axesNode(len: 3.4))
         let shape = model.data.shape ?? "newton"
         let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
         let steel = UIColor(red: 0.75, green: 0.78, blue: 0.82, alpha: 1)
@@ -2706,6 +2724,8 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 活塞 3D：等温 / 绝热 / 卡诺 / 理想气体 / 热力学第一定律 ----
     private func buildPiston() -> SCNNode {
         let g = SCNNode()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；与 field3d/groove3d/lattice3d/curve3d/bio3d 同口径）
+        g.addChildNode(axesNode(len: 3.4))
         let shape = model.data.shape ?? "pv"
         let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
         // 透明气缸（圆柱壳示意：半透明圆柱 + 底座）+ 活塞
@@ -2806,6 +2826,8 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 波 3D：声波 / 驻波 / 干涉 / 多普勒 / 简谐运动 ----
     private func buildWave() -> SCNNode {
         let g = SCNNode()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；与 field3d/groove3d/lattice3d/curve3d/bio3d 同口径）
+        g.addChildNode(axesNode(len: 3.4))
         let shape = model.data.shape ?? "sound"
         let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
         let blue = UIColor(red: 0.5, green: 0.8, blue: 1, alpha: 1)
@@ -2960,6 +2982,8 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 轨道天体 3D：向心力 / 开普勒 / 卫星 ----
     private func buildOrbit() -> SCNNode {
         let g = SCNNode()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；与 field3d/groove3d/lattice3d/curve3d/bio3d 同口径）
+        g.addChildNode(axesNode(len: 3.4))
         let shape = model.data.shape ?? "centripetal"
         let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
         switch shape {
@@ -3059,6 +3083,8 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 容器 3D：浮力 / 压强 ----
     private func buildVessel() -> SCNNode {
         let g = SCNNode()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；与 field3d/groove3d/lattice3d/curve3d/bio3d 同口径）
+        g.addChildNode(axesNode(len: 3.4))
         let shape = model.data.shape ?? "buoyancy"
         let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
         if shape == "pressure" {
@@ -3107,6 +3133,8 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 衰变 3D：N-t 指数衰减曲线 + 半衰期标记 + 衰变链 ----
     private func buildDecay() -> SCNNode {
         let g = SCNNode()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；与 field3d/groove3d/lattice3d/curve3d/bio3d 同口径）
+        g.addChildNode(axesNode(len: 3.4))
         let N0 = p("N0", 1000), T = p("T", 5)
         let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
         // 坐标轴
@@ -3156,6 +3184,8 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 单摆 3D：支架 + 细线 + 金属小球，摆角很小（≤10°）时近似简谐运动 ----
     private func buildPendulum() -> SCNNode {
         let g = SCNNode()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；与 field3d/groove3d/lattice3d/curve3d/bio3d 同口径）
+        g.addChildNode(axesNode(len: 3.4))
         let L = p("L", 1), theta0 = p("theta", 5)
         let T = True3D.pendulumT(L: L)
         let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
@@ -3197,6 +3227,8 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 双缝干涉 3D：光具座（光源→滤光片→单缝→双缝→遮光筒→毛玻璃屏） ----
     private func buildDoubleslit() -> SCNNode {
         let g = SCNNode()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；与 field3d/groove3d/lattice3d/curve3d/bio3d 同口径）
+        g.addChildNode(axesNode(len: 3.4))
         let lam = p("lam", 600), d = p("d", 0.25), l = p("l", 0.8)
         let dx = True3D.doubleslitDx(l: l, lamNm: lam, dMm: d)
         let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
@@ -3254,6 +3286,8 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 碰撞 3D：光滑轨道两小车对心碰撞（弹性 / 完全非弹性） ----
     private func buildCollision() -> SCNNode {
         let g = SCNNode()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；与 field3d/groove3d/lattice3d/curve3d/bio3d 同口径）
+        g.addChildNode(axesNode(len: 3.4))
         let m1 = p("m1", 2), m2 = p("m2", 2), v1 = p("v1", 4), mode = p("mode", 0)
         let (v1p, v2p, dEk) = True3D.collision(m1: m1, m2: m2, v1: v1, mode: mode)
         let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
@@ -3311,6 +3345,8 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 立体几何 3D（Batch 4）：15 个，顶点字母 + 隐藏棱虚实 + 体积读数 ----
     private func buildSolid() -> SCNNode {
         let g = SCNNode()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；与 field3d/groove3d/lattice3d/curve3d/bio3d 同口径）
+        g.addChildNode(axesNode(len: 3.4))
         let shape = model.data.shape ?? "cuboid"
         let solidColor = UIColor(red: 0.11, green: 0.60, blue: 0.67, alpha: 1)
         let glassColor = UIColor(red: 0.62, green: 0.84, blue: 0.91, alpha: 1)
@@ -3493,6 +3529,8 @@ struct True3DSceneView: UIViewRepresentable {
         inner.eulerAngles = SCNVector3(0, Float(rot), 0)
         inner.scale = SCNVector3(Float(scale), Float(scale), Float(scale))
         g.addChildNode(inner)
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；放进 inner，随分子旋转/缩放，与 lattice3d 同口径）
+        inner.addChildNode(axesNode(len: 2.6))
         guard let atoms = model.data.atoms, !atoms.isEmpty else { return g }
         var pos: [SCNVector3] = []
         for at in atoms {
@@ -3699,6 +3737,8 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 烧杯/试管反应：溶液颜色随进程变 + 气泡 + 金属条 + 离子标注 ----
     private func buildBeaker() -> SCNNode {
         let g = SCNNode()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；与 field3d/groove3d/lattice3d/curve3d/bio3d 同口径）
+        g.addChildNode(axesNode(len: 3.4))
         let shape = model.data.shape ?? "zn-cuso4"
         let prog = progress
         // v9.10 Lane E：c（浓度/流量/光照）原先在 10 个烧杯模型里是死参数（场景与读数都不读）；
@@ -3835,6 +3875,8 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 电解/原电池：电极 + 离子移动轨迹 + 电子流 ----
     private func buildElectro() -> SCNNode {
         let g = SCNNode()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；与 field3d/groove3d/lattice3d/curve3d/bio3d 同口径）
+        g.addChildNode(axesNode(len: 3.4))
         let shape = model.data.shape ?? "electrolysis-water"
         let prog = progress
         // 电解槽（透明）+ 溶液
@@ -3902,6 +3944,8 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 工业流程：塔器 + 管线 + 阶段高亮 ----
     private func buildPlant() -> SCNNode {
         let g = SCNNode()
+        // v9.14 Lane F O1：坐标系开关推广到全部场景（默认关；与 field3d/groove3d/lattice3d/curve3d/bio3d 同口径）
+        g.addChildNode(axesNode(len: 3.4))
         let shape = model.data.shape ?? "nitric-acid"
         let stage = min(2, Int(progress * 3))
         let towers = shape == "nitric-acid"
@@ -4276,6 +4320,8 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 生物 3D：DNA/细胞/生态等，染色体数目口径统一（2n=46，复制后 92 条染色单体）----
     private func buildBio() -> SCNNode {
         let g = SCNNode()
+        // v9.14 Lane F O3：bio3d 坐标系补齐到全部分支（原只在 evolution/population 两分支，见下删除的两行）
+        g.addChildNode(axesNode(len: 2.6))
         let shape = model.data.shape ?? "dna"
         let phase = Int(p("phase", 0))
         func dot(_ x: Double, _ y: Double, _ z: Double, color: UIColor, r: CGFloat = 0.12) {
@@ -4405,7 +4451,6 @@ struct True3DSceneView: UIViewRepresentable {
                 pts.append(SCNVector3(Float(tt * 0.4 - 2), Float(freq * 3 - 0.5), 0))
             }
             g.addChildNode(lineNode(points: pts, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1)))
-            g.addChildNode(axesNode(len: 2.6))
             lbl("基因频率 A（随时间定向改变）", -1.8, 2.4)
             lbl(String(format: "t=%.0f 代 · 选择强度 %.1f", t, s), -1.8, -1.6, kind: .number)
         case "cell":
@@ -4558,7 +4603,6 @@ struct True3DSceneView: UIViewRepresentable {
             }
             g.addChildNode(lineNode(points: jPts, color: UIColor(white: 0.6, alpha: 1), name: "fx"))
             g.addChildNode(lineNode(points: sPts, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1)))
-            g.addChildNode(axesNode(len: 2.6))
             lbl("J 形（理想）", 1.2, 2.2)
             lbl("S 形（现实）", -1.8, 2.2)
             lbl(String(format: "K=%.0f · t=%.0f", K, t), -1.8, -1.6, kind: .number)
