@@ -1086,7 +1086,36 @@ private class True3DRenderer : GLSurfaceView.Renderer {
         val ml = MeshBuilder()
         ml.cylinder(0f, liquidH / 2, 0f, 1.0f, 1.0f, liquidH)
         out += triDraw(ml.tris.toFloatArray(), liquidColor, 0.8f)
-        val bubbleCount = (effProgress * 12).toInt()
+        // v9.7 Lane 4 复核返工：步骤②③承诺调 T/p/c/I/ore/m/V 能看到效果，但原来只读 prog，
+        // 其余滑杆拖了画面纹丝不动。现按模型给速率因子 rate（示意，与 iOS 同口径），驱动气泡数；
+        // 安卓无 3D 文字，效果文字由读数区（true3DReadouts 的 reaction3d 分支）呈现。
+        val rate: Double = when (m.id) {
+            "chem-rxn-haber-3d" -> {
+                val t = p("T", 400.0); val pr = p("p", 10.0)
+                maxOf(0.2, 1.3 - t / 1000) * minOf(1.4, 0.5 + pr / 10)
+            }
+            "chem-rxn-sulfuric-3d" -> {
+                val t = p("T", 450.0); val c = p("c", 1.0)
+                0.3 + exp(-((t - 450) / 250).pow(2)) * minOf(c / 2, 1.0)
+            }
+            "chem-rxn-chloralkali-3d" -> {
+                val i = p("I", 2.0); val c = p("c", 1.0)
+                minOf(2.0, 0.4 + i * 0.4 + c * 0.2)
+            }
+            "chem-rxn-iron-3d" -> {
+                val t = p("T", 1500.0); val ore = p("ore", 2.0)
+                minOf(2.0, 0.4 + (t - 1200) / 1500 + ore * 0.2)
+            }
+            "chem-rxn-ammonia-3d" -> {
+                val t = p("T", 200.0); val mm = p("m", 10.0)
+                minOf(2.0, 0.4 + t / 400 + mm / 25)
+            }
+            else -> { // chem-rxn-ethylene-3d
+                val v = p("V", 20.0)
+                minOf(2.0, 0.5 + v / 25)
+            }
+        }
+        val bubbleCount = (effProgress * 12 * rate).toInt()
         for (i in 0 until bubbleCount) {
             val ang = i * 2.4
             val y = min(0.4 + i * 0.18, liquidH - 0.15)
@@ -3443,10 +3472,17 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                 }
             }
             "vector-add", "vector-proj", "vector-dot", "vector-angle", "vector-coord", "vector-decomp", "vector-collinear" -> {
-                val ax = p("ax", 2.0); val ay = p("ay", 1.0); val bx = p("bx", 1.0); val by = p("by", 2.0)
+                // v9.7 Lane 4 复核返工（与 iOS 同口径）：
+                // ① vector-coord 的数据参数是 x1/y1/x2/y2，之前读 ax/ay/bx/by 默认值，四个分量滑杆拖了没反应；
+                // ② vector-decomp 外层又画了一支青色 a 箭头，与内层绿色分解向量 a 重叠；
+                // ③ vector-collinear 外层又画了一支橙色 b 箭头，与内层 b=λa 箭头重叠。两处外层箭头现按形状抑制。
+                val ax = if (shape == "vector-coord") p("x1", 2.0) else p("ax", 2.0)
+                val ay = if (shape == "vector-coord") p("y1", 1.0) else p("ay", 1.0)
+                val bx = if (shape == "vector-coord") p("x2", 1.0) else p("bx", 1.0)
+                val by = if (shape == "vector-coord") p("y2", 2.0) else p("by", 2.0)
                 val o = M(0.0, 0.0)
-                out += arrowDraws(o, M(ax, ay), cyan)
-                if (shape != "vector-decomp") out += arrowDraws(o, M(bx, by), orange)
+                if (shape != "vector-decomp") out += arrowDraws(o, M(ax, ay), cyan)
+                if (shape != "vector-decomp" && shape != "vector-collinear") out += arrowDraws(o, M(bx, by), orange)
                 when (shape) {
                     "vector-add", "vector-coord" -> {
                         val sum = M(ax + bx, ay + by)
@@ -3565,6 +3601,10 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                 val rot = p("rot", 0.0) * PI / 180
                 val cosR = cos(rot).toFloat(); val sinR = sin(rot).toFloat()
                 val nPairs = minOf(bp, turns * 10)
+                // v9.7 Lane 4 复核返工：补磷酸—脱氧核糖骨架（两条螺旋 rails，连接相邻碱基球），
+                // 之前只有碱基横档 + 球，骨架只是文字标注，算不上双螺旋。
+                var prev1: FloatArray? = null
+                var prev2: FloatArray? = null
                 for (i in 0 until nPairs) {
                     val ang = i * PI / 5
                     val y = -2.2 + i * 0.44
@@ -3572,16 +3612,26 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                     val x2 = cos(ang + PI); val z2 = sin(ang + PI)
                     val p1 = floatArrayOf((x1 * cosR + z1 * sinR).toFloat(), y.toFloat(), (-x1 * sinR + z1 * cosR).toFloat())
                     val p2 = floatArrayOf((x2 * cosR + z2 * sinR).toFloat(), y.toFloat(), (-x2 * sinR + z2 * cosR).toFloat())
+                    prev1?.let { rodP(it, p1, 0.045f, floatArrayOf(0.95f, 0.6f, 0.2f)) }
+                    prev2?.let { rodP(it, p2, 0.045f, floatArrayOf(0.3f, 0.7f, 1f)) }
+                    prev1 = p1; prev2 = p2
                     b.sphereAt(out, p1[0], p1[1], p1[2], 0.13f, floatArrayOf(0.95f, 0.6f, 0.2f))
                     b.sphereAt(out, p2[0], p2[1], p2[2], 0.13f, floatArrayOf(0.3f, 0.7f, 1f))
                     rodP(p1, p2, 0.03f, floatArrayOf(1f, 1f, 1f))
                 }
             }
             "gene-expression" -> {
-                for (i in 0 until 6) dot(-2.0 + i * 0.3, 1.2, 0.0, floatArrayOf(0.95f, 0.6f, 0.2f), 0.14f)
-                for (i in 0 until 6) dot(-2.0 + i * 0.3, 0.2, 0.0, floatArrayOf(0.3f, 0.85f, 0.5f), 0.11f)
-                b.sphereAt(out, 1.2f, -0.8f, 0f, 0.45f, floatArrayOf(0.6f, 0.5f, 0.95f))
-                for (i in 0 until 5) dot(0.4 + i * 0.3, -1.6, 0.0, floatArrayOf(1f, 0.4f, 0.4f), 0.11f)
+                // v9.7 Lane 4 复核返工：phase 滑杆原先不驱动任何画面，现按步骤分阶段高亮
+                // （0 转录：DNA 行亮；1 加工：mRNA 行亮；2 翻译：核糖体 + 多肽亮；3 全部）
+                val dim = floatArrayOf(0.45f, 0.45f, 0.45f)
+                val dnaCol = if (phase == 0 || phase >= 3) floatArrayOf(0.95f, 0.6f, 0.2f) else dim
+                val mrnaCol = if (phase == 1 || phase >= 3) floatArrayOf(0.3f, 0.85f, 0.5f) else dim
+                val riboCol = if (phase == 2 || phase >= 3) floatArrayOf(0.6f, 0.5f, 0.95f) else dim
+                val pepCol = if (phase == 2 || phase >= 3) floatArrayOf(1f, 0.4f, 0.4f) else dim
+                for (i in 0 until 6) dot(-2.0 + i * 0.3, 1.2, 0.0, dnaCol, 0.14f)
+                for (i in 0 until 6) dot(-2.0 + i * 0.3, 0.2, 0.0, mrnaCol, 0.11f)
+                b.sphereAt(out, 1.2f, -0.8f, 0f, 0.45f, riboCol)
+                for (i in 0 until 5) dot(0.4 + i * 0.3, -1.6, 0.0, pepCol, 0.11f)
                 out += arrowDraws(floatArrayOf(-1.0f, 1.2f, 0f), floatArrayOf(-1.0f, 0.4f, 0f), floatArrayOf(1f, 1f, 1f))
                 out += arrowDraws(floatArrayOf(0.0f, 0.2f, 0f), floatArrayOf(0.8f, -0.6f, 0f), floatArrayOf(1f, 1f, 1f))
             }
@@ -3646,8 +3696,12 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                 for (i in 0 until 4) chrom(-1.2 + (i % 2) * 1.2, 1.2 - (i / 2) * 1.2, 0.0, cols[i / 2])
             }
             "immunity" -> {
+                // v9.7 Lane 4：line 之前在 GL 里完全无表现，现以当前节点高亮颜色区分
+                // （0 体液免疫：橙色；1 细胞免疫：红色），两条线的阶段名见读数区
+                val line = p("line", 0.0).toInt()
+                val hl = if (line == 0) floatArrayOf(0.95f, 0.6f, 0.15f) else floatArrayOf(1f, 0.3f, 0.3f)
                 for (i in 0 until 4) {
-                    val col = if (i == phase) floatArrayOf(0.95f, 0.6f, 0.15f) else floatArrayOf(0.6f, 0.6f, 0.6f)
+                    val col = if (i == phase) hl else floatArrayOf(0.6f, 0.6f, 0.6f)
                     dot(-1.8 + i * 1.2, 0.8, 0.0, col, 0.22f)
                     if (i < 3) {
                         out += arrowDraws(
@@ -3659,7 +3713,10 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                 }
             }
             "hormone" -> {
-                dot(0.0, 1.2, 0.0, floatArrayOf(1f, 0.8f, 0.3f), 0.3f)
+                // v9.7 Lane 4：glucose 滑杆原先不驱动画面，现血糖球半径随血糖值放大（3→0.24，12→0.51）
+                val glu = p("glucose", 5.5)
+                val gluR = (0.15 + 0.03 * glu).toFloat()
+                dot(0.0, 1.2, 0.0, floatArrayOf(1f, 0.8f, 0.3f), gluR)
                 dot(-1.6, -0.6, 0.0, floatArrayOf(0.3f, 0.8f, 1f), 0.22f)
                 dot(1.6, -0.6, 0.0, floatArrayOf(1f, 0.5f, 0.3f), 0.22f)
                 out += arrowDraws(floatArrayOf(0f, 0.9f, 0f), floatArrayOf(-1.4f, -0.4f, 0f), floatArrayOf(0.3f, 0.8f, 1f))
@@ -4206,6 +4263,439 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
                 "场强 E = ${f1(True3DMath.pointE(p("Q", 2.0), p("r", 1.0)))}kV/m（Q = ${fg(p("Q", 2.0))}μC，r = ${fg(p("r", 1.0))}m）",
                 "E = kQ/r²，方向沿径向（正电荷向外）"
             )
+        }
+        // v9.7 Lane 4 复核返工：之前 lattice3d / beaker3d / electro3d / plant3d / curve3d / bio3d / reaction3d
+        // 在安卓读数区没有任何分支，112 个模型只剩参数回显；现按 iOS True3DReadoutView 同口径移植。
+        "lattice3d" -> {
+            val info = True3DMath.latticeInfo(shape)
+            val n = p("n", 2.0).toInt()
+            listOf(
+                "晶胞边长 a = ${info.a}　配位数 ${info.coord}",
+                "晶胞内容：${info.cell}　密度 ρ = ${info.rho}",
+                "图中为 ${n}×${n}×${n} 个离子位置示意（晶格向三维无限延展）；离子化合物没有单个分子"
+            )
+        }
+        "beaker3d" -> when (shape) {
+            "zn-cuso4" -> listOf(
+                "Cu²⁺ 剩余浓度 ≈ ${f2(p("c", 1.0) * (1 - progress))} mol/L　Cu 析出量 ∝ 进程 ${(progress * 100).toInt()}%",
+                "Zn + Cu²⁺ = Zn²⁺ + Cu；溶液蓝色变浅说明 Cu²⁺ 减少"
+            )
+            "fe-cuso4" -> listOf(
+                "Cu²⁺ 剩余浓度 ≈ ${f2(p("c", 1.0) * (1 - progress))} mol/L　溶液由蓝变浅绿（Fe²⁺ 生成）",
+                "Fe + Cu²⁺ = Fe²⁺ + Cu"
+            )
+            "caco3-hcl" -> listOf(
+                "CaCO₃ 剩余 ≈ ${f0((1 - progress) * 100)}%　CO₂ 生成量 ∝ 进程 ${(progress * 100).toInt()}%",
+                "CaCO₃ + 2H⁺ = Ca²⁺ + H₂O + CO₂↑；石灰水变浑浊检验 CO₂"
+            )
+            "al-hcl" -> listOf(
+                "Al 剩余 ≈ ${f0((1 - progress) * 100)}%　H₂ 生成量 ∝ 进程 ${(progress * 100).toInt()}%",
+                "2Al + 6H⁺ = 2Al³⁺ + 3H₂↑"
+            )
+            "mg-hcl" -> listOf(
+                "Mg 剩余 ≈ ${f0((1 - progress) * 100)}%　H₂ 生成量 ∝ 进程 ${(progress * 100).toInt()}%",
+                "Mg + 2H⁺ = Mg²⁺ + H₂↑；Mg 比 Al 活泼，反应更剧烈"
+            )
+            "neutralization" -> listOf(
+                if (progress < 0.95) "未到滴定终点：溶液仍无色（酸过量）" else "滴定终点：溶液恰变浅红，30 s 不褪色",
+                "HCl + NaOH = NaCl + H₂O；酚酞遇碱变红"
+            )
+            "h2-burn" -> listOf(
+                "氢气燃烧：2H₂ + O₂ = 2H₂O（点燃），淡蓝色火焰",
+                "烧杯内壁水雾证明生成了水；点燃前必须验纯"
+            )
+            "photosynthesis" -> listOf(
+                "O₂ 生成量 ∝ 光照 × 进程；光合作用：6CO₂ + 6H₂O = C₆H₁₂O₆ + 6O₂",
+                "带火星木条复燃检验 O₂"
+            )
+            "respiration" -> listOf(
+                "CO₂ 生成量 ∝ 进程；有氧呼吸：C₆H₁₂O₆ + 6O₂ = 6CO₂ + 6H₂O + 能量",
+                "澄清石灰水变浑浊检验 CO₂"
+            )
+            "salt-hydrolysis" -> listOf(
+                "CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻；溶液 pH > 7，呈碱性",
+                "强碱弱酸盐水解呈碱性；越弱越水解"
+            )
+            "esterification" -> listOf(
+                "乙酸乙酯生成量 ∝ 进程 ${(progress * 100).toInt()}%；酯化反应是可逆反应",
+                "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O（浓硫酸、加热）"
+            )
+            "benzene" -> listOf(
+                "硝基苯生成量 ∝ 进程 ${(progress * 100).toInt()}%；硝化反应是取代反应",
+                "C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O（浓硫酸、50–60 ℃）"
+            )
+            "corrosion" -> listOf(
+                if (p("t", 0.0) < 0.5) "吸氧腐蚀：2Fe + O₂ + 2H₂O = 2Fe(OH)₂ → 铁锈" else "析氢腐蚀：Fe + 2H⁺ = Fe²⁺ + H₂↑",
+                "吸氧腐蚀是钢铁腐蚀的主要形式；防腐：牺牲阳极、涂层"
+            )
+            else -> listOf("当前：${model.params.joinToString("　") { "${it.label}：${fg(p(it.k, it.def))}" }}")
+        }
+        "electro3d" -> if (shape == "electrolysis-water") {
+            val (h2, o2) = True3DMath.electrolysisGas(progress, p("c", 0.5))
+            listOf(
+                "H₂ 体积（示意）${f2(h2)}　O₂ 体积（示意）${f2(o2)}　H₂:O₂ = 2:1",
+                "阴极：2H⁺ + 2e⁻ = H₂↑；阳极：4OH⁻ − 4e⁻ = 2H₂O + O₂↑"
+            )
+        } else {
+            val t = p("t", 0.0)
+            listOf(
+                if (t < 0.5) "铜锌原电池：Zn − 2e⁻ = Zn²⁺（负极），Cu²⁺ + 2e⁻ = Cu（正极）"
+                else if (t < 1.5) "银锌电池：Zn + Ag₂O + H₂O = Zn(OH)₂ + 2Ag"
+                else "氢氧燃料电池：2H₂ + O₂ = 2H₂O，产物只有水",
+                "电子走导线，离子走盐桥，共同构成回路"
+            )
+        }
+        "plant3d" -> {
+            val stage = minOf(2, (progress * 3).toInt())
+            if (shape == "nitric-acid") {
+                val stages = listOf(
+                    "氧化炉：4NH₃ + 5O₂ = 4NO + 6H₂O（Pt、800 ℃）",
+                    "冷却氧化：2NO + O₂ = 2NO₂（红棕色）",
+                    "吸收塔：3NO₂ + H₂O = 2HNO₃ + NO"
+                )
+                listOf("当前阶段：${stages[stage]}", "氨氧化法制硝酸全流程；尾气须循环吸收处理")
+            } else {
+                val t = p("t", 0.0)
+                if (t < 0.5) {
+                    val stages = listOf("浓缩氧化：2Br⁻ + Cl₂ = Br₂ + 2Cl⁻", "吹出：热空气吹出 Br₂ 蒸气", "吸收蒸馏：SO₂ 水溶液吸收，再氧化蒸馏得溴")
+                    listOf("当前阶段：${stages[stage]}", "海水提溴：氧化 → 吹出 → 吸收 → 蒸馏")
+                } else {
+                    val stages = listOf("晒盐母液：Mg²⁺ 富集", "沉淀：Mg²⁺ + 2OH⁻ = Mg(OH)₂↓（石灰乳）", "电解：Mg(OH)₂ → MgCl₂ → 电解熔融 MgCl₂ 得 Mg")
+                    listOf("当前阶段：${stages[stage]}", "海水提镁：沉淀 → 溶解 → 电解")
+                }
+            }
+        }
+        "curve3d" -> when (shape) {
+            "func" -> {
+                val expr = model.data.expr
+                if (expr == null) emptyList()
+                else {
+                    val pts = mutableListOf<Pair<Double, Double>>()
+                    var x = -6.0
+                    while (x <= 6.0) {
+                        val y = ExprEval.eval(expr, x, params)
+                        if (y != null && y.isFinite() && kotlin.math.abs(y) < 50) pts += x to y
+                        x += 0.05
+                    }
+                    val zeros = pts.zipWithNext().filter { (a, b) -> a.second == 0.0 || a.second * b.second < 0 }.map { it.first.first }
+                    val extrema = mutableListOf<Pair<Double, Double>>()
+                    for (i in 1 until pts.size - 1) {
+                        val (_, y0) = pts[i - 1]; val (_, y1) = pts[i]; val (_, y2) = pts[i + 1]
+                        if ((y1 > y0 && y1 > y2) || (y1 < y0 && y1 < y2)) extrema += pts[i].first to y1
+                    }
+                    val z = zeros.joinToString("、") { f2(it) }
+                    val e = extrema.take(6).joinToString("、") { "(${f2(it.first)}, ${f2(it.second)})" }
+                    listOf(
+                        "零点：${if (z.isEmpty()) "无（采样区间内）" else z}　极值点：${if (e.isEmpty()) "无" else e}",
+                        "曲线由表达式 $expr 采样绘制；渐近线处断开"
+                    )
+                }
+            }
+            "conic-ellipse", "conic-ellipse-focus" -> {
+                val a = p("a", 3.0); val b = p("b", 2.0)
+                val c = sqrt(maxOf(a * a - b * b, 0.0))
+                listOf(
+                    "c = √(a²−b²) = ${f2(c)}　焦距 2c = ${f2(2 * c)}　离心率 e = ${f2(if (a > 0) c / a else 0.0)}",
+                    "椭圆上任意点到两焦点距离之和为 2a = ${f1(2 * a)}"
+                )
+            }
+            "conic-hyperbola", "conic-hyperbola-asym" -> {
+                val a = p("a", 2.0); val b = p("b", 2.0)
+                val c = sqrt(a * a + b * b)
+                listOf(
+                    "c = √(a²+b²) = ${f2(c)}　渐近线 y = ±${f2(b / a)}x　离心率 e = ${f2(c / a)}",
+                    "双曲线上任意点到两焦点距离之差的绝对值为 2a = ${f1(2 * a)}"
+                )
+            }
+            "conic-parabola-right", "conic-parabola-left" -> {
+                val pp = p("p", 2.0)
+                val right = shape == "conic-parabola-right"
+                listOf(
+                    "焦点 (${if (right) "p/2" else "−p/2"}, 0) = (${f1(if (right) pp / 2 else -pp / 2)}, 0)　准线 x = ${f1(if (right) -pp / 2 else pp / 2)}",
+                    "抛物线：到焦点与准线等距，离心率 e = 1"
+                )
+            }
+            "conic-parabola-up", "conic-parabola-focus" -> {
+                val pp = p("p", 2.0)
+                listOf(
+                    "焦点 (0, p/2) = (0, ${f1(pp / 2)})　准线 y = ${f1(-pp / 2)}",
+                    "抛物线：到焦点与准线等距，离心率 e = 1"
+                )
+            }
+            "conic-parabola-down" -> {
+                val pp = p("p", 2.0)
+                listOf(
+                    "焦点 (0, −p/2) = (0, ${f1(-pp / 2)})　准线 y = ${f1(pp / 2)}",
+                    "抛物线：到焦点与准线等距，离心率 e = 1"
+                )
+            }
+            "conic-circle-std" -> listOf(
+                "圆心 (${fg(p("a", 0.0))}, ${fg(p("b", 0.0))})　半径 r = ${fg(p("r", 2.0))}",
+                "(x−a)²+(y−b)²=r²"
+            )
+            "conic-line-circle" -> {
+                val r = p("r", 2.0); val d = p("d", 1.0)
+                listOf(
+                    "d = ${fg(d)}　r = ${fg(r)}　${if (d < r) "d<r：相交" else if (kotlin.math.abs(d - r) < 1e-9) "d=r：相切" else "d>r：相离"}",
+                    "直线与圆的位置关系只看 d 与 r 的大小"
+                )
+            }
+            "conic-chord" -> {
+                val r = p("r", 2.0); val d = p("d", 1.0)
+                val l = 2 * sqrt(maxOf(r * r - d * d, 0.0))
+                listOf(
+                    "弦长 l = 2√(r²−d²) = ${f2(l)}　d = ${fg(d)}",
+                    "垂径定理：弦心距、半弦、半径构成直角三角形"
+                )
+            }
+            "conic-tangent" -> {
+                val r = p("r", 2.0); val k = p("k", 1.0)
+                val phi = atan2(-1.0, k)
+                listOf(
+                    "切点 (${f2(r * cos(phi))}, ${f2(r * sin(phi))})　切线斜率 k = ${fg(k)}",
+                    "切线 ⊥ 过切点的半径"
+                )
+            }
+            "conic-line-ellipse" -> {
+                val a = p("a", 3.0); val b = p("b", 2.0); val k = p("k", 0.5); val d = p("d", 1.0)
+                val A = b * b + a * a * k * k; val B = 2 * a * a * k * d; val C = a * a * (d * d - b * b)
+                val disc = B * B - 4 * A * C
+                listOf(
+                    "判别式 Δ = ${f2(disc)}　${if (disc > 0) "Δ>0：相交（两交点）" else if (kotlin.math.abs(disc) < 1e-9) "Δ=0：相切" else "Δ<0：相离"}",
+                    "直线 y=kx+d 与椭圆联立，消元后看 Δ"
+                )
+            }
+            "conic-section" -> {
+                val alpha = p("alpha", 30.0); val theta = p("theta", 60.0)
+                val typeText = if (theta > 89) "圆" else if (theta > alpha + 0.01) "椭圆" else if (kotlin.math.abs(theta - alpha) < 5) "抛物线" else "双曲线"
+                listOf(
+                    "切割角 θ = ${f0(theta)}°　圆锥半顶角 α = ${f0(alpha)}°　截面：$typeText",
+                    "θ>α 得椭圆（θ=90° 得圆），θ=α 得抛物线，θ<α 得双曲线"
+                )
+            }
+            "energy-curve" -> {
+                val ea = p("Ea", 100.0); val withCat = p("t", 0.0) >= 0.5
+                listOf(
+                    "活化能 Ea = ${f0(if (withCat) ea * 0.6 else ea)} kJ/mol（${if (withCat) "有催化剂，降低 40%" else "无催化剂"}）　ΔH = −92 kJ/mol",
+                    "催化剂降低活化能，不改变 ΔH 与化学平衡"
+                )
+            }
+            "vector-add" -> {
+                val ax = p("ax", 2.0); val ay = p("ay", 1.0); val bx = p("bx", 1.0); val by = p("by", 2.0)
+                listOf(
+                    "a+b = (${fg(ax + bx)}, ${fg(ay + by)})　|a| = ${f2(sqrt(ax * ax + ay * ay))}　|b| = ${f2(sqrt(bx * bx + by * by))}",
+                    "平行四边形法则：对角线即 a+b"
+                )
+            }
+            "vector-coord" -> {
+                // v9.7 Lane 4：vector-coord 的数据参数是 x1/y1/x2/y2（与场景同口径），之前读 ax/ay/bx/by 默认值
+                val x1 = p("x1", 2.0); val y1 = p("y1", 1.0); val x2 = p("x2", 1.0); val y2 = p("y2", 2.0)
+                listOf(
+                    "a+b = (${fg(x1 + x2)}, ${fg(y1 + y2)})　|a| = ${f2(sqrt(x1 * x1 + y1 * y1))}　|b| = ${f2(sqrt(x2 * x2 + y2 * y2))}",
+                    "平行四边形法则：对角线即 a+b；坐标相加"
+                )
+            }
+            "vector-proj" -> {
+                val ax = p("ax", 2.0); val ay = p("ay", 1.0); val bx = p("bx", 1.0); val by = p("by", 2.0)
+                val dotAB = ax * bx + ay * by; val bb = bx * bx + by * by
+                listOf(
+                    "投影数量 = ${f2(if (bb > 0) dotAB / sqrt(bb) else 0.0)}　a·b = ${f2(dotAB)}",
+                    "投影数量 = |a|cosθ；点到直线只用投影法"
+                )
+            }
+            "vector-dot" -> {
+                val ax = p("ax", 2.0); val ay = p("ay", 1.0); val bx = p("bx", 1.0); val by = p("by", 2.0)
+                listOf(
+                    "a·b = ${f2(ax * bx + ay * by)} = |a||b|cosθ",
+                    "a·b = x₁x₂+y₁y₂；垂直时 a·b = 0"
+                )
+            }
+            "vector-angle" -> {
+                val ax = p("ax", 2.0); val ay = p("ay", 1.0); val bx = p("bx", 1.0); val by = p("by", 2.0)
+                val dotAB = ax * bx + ay * by
+                val ma = sqrt(ax * ax + ay * ay); val mb = sqrt(bx * bx + by * by)
+                val cosT = if (ma > 0 && mb > 0) maxOf(-1.0, minOf(1.0, dotAB / (ma * mb))) else 1.0
+                listOf(
+                    "cosθ = ${f2(cosT)}　θ = ${f1(acos(cosT) * 180 / PI)}°",
+                    "0° ≤ θ ≤ 180°；求夹角先求数量积与模长"
+                )
+            }
+            "vector-decomp" -> listOf(
+                "a = ${fg(p("x", 2.0))}·e₁ + ${fg(p("y", 1.0))}·e₂",
+                "平面向量基本定理：不共线的 e₁、e₂ 表示平面内任一向量"
+            )
+            "vector-collinear" -> {
+                val ax = p("ax", 2.0); val ay = p("ay", 1.0); val k = p("k", 2.0)
+                listOf(
+                    "b = λa = (${fg(ax * k)}, ${fg(ay * k)})　λ = ${fg(k)}",
+                    "b = λa 时两向量共线"
+                )
+            }
+            "chart-sum-geo" -> {
+                val a1 = p("a1", 1.0); val q = p("q", 0.5); val n = maxOf(1, p("n", 5.0).toInt())
+                listOf(
+                    "Sₙ = ${f2(True3DMath.geoSum(a1, q, n))}　a₁ = ${fg(a1)}　q = ${fg(q)}　n = $n",
+                    "q≠1 时 Sₙ = a₁(1−qⁿ)/(1−q)"
+                )
+            }
+            "chart-arith-sum" -> {
+                val a1 = p("a1", 1.0); val d = p("d", 2.0); val n = maxOf(1, p("n", 5.0).toInt())
+                listOf(
+                    "Sₙ = ${f2(True3DMath.arithSum(a1, d, n))}　a₁ = ${fg(a1)}　d = ${fg(d)}　n = $n",
+                    "Sₙ = n(a₁+aₙ)/2（倒序相加法）"
+                )
+            }
+            "chart-binomial" -> {
+                val n = maxOf(1, p("n", 5.0).toInt()); val pp = p("p", 0.5)
+                val kmax = maxOf(0, (n * pp).roundToInt())
+                listOf(
+                    "P(X=$kmax) = ${"%.3f".format(True3DMath.binomialPMF(n, kmax, pp))}　E(X) = np = ${f1(n * pp)}　D(X) = ${f2(n * pp * (1 - pp))}",
+                    "P(X=k) = C(n,k)p^k(1−p)^(n−k)"
+                )
+            }
+            "chart-normal" -> {
+                val mu = p("mu", 0.0); val sigma = p("sigma", 1.0)
+                listOf(
+                    "X ~ N(${fg(mu)}, ${fg(sigma)})²　峰值 f(μ) = ${f2(True3DMath.normalPDF(mu, mu, sigma))}",
+                    "μ±σ 内约 68%，μ±2σ 内约 95%，μ±3σ 内约 99.7%"
+                )
+            }
+            "chart-freq", "chart-freq-line" -> listOf(
+                "频率之和 = 1（小矩形面积 = 频率）　众数在最高矩形处",
+                "直方图看面积，不是看高度"
+            )
+            "chart-median" -> listOf(
+                "中位数：面积平分点，左右面积各 0.5",
+                "中位数是累计频率 0.5 对应的横坐标"
+            )
+            "chart-scatter" -> listOf(
+                "相关系数 r = ${fg(p("r", 0.8))}　|r| 越大，线性相关越强",
+                "r>0 正相关，r<0 负相关，r≈0 不相关"
+            )
+            "chart-regression" -> listOf(
+                "回归直线 ŷ = ${f2(p("b", 0.7))}x + ${f2(p("a", 0.0))}　必过样本中心点 (x̄, ȳ)",
+                "最小二乘法：残差平方和最小"
+            )
+            else -> listOf("当前：${model.params.joinToString("　") { "${it.label}：${fg(p(it.k, it.def))}" }}")
+        }
+        "bio3d" -> when (shape) {
+            "dna" -> listOf(
+                "已显示 ${minOf(maxOf(p("bp", 10.0).toInt(), 1), p("turns", 2.0).toInt() * 10)} 对碱基对　螺距 3.4 nm / 10 对　直径 2 nm",
+                "A—T（2 个氢键）、G—C（3 个氢键）；反向平行双螺旋"
+            )
+            "dna-replication" -> listOf(
+                "半保留复制：每个子代 DNA 一条旧链、一条新链",
+                "复制需要模板、原料（脱氧核苷酸）、能量、酶；边解旋边复制"
+            )
+            "meiosis" -> {
+                val phase = p("phase", 0.0).toInt()
+                val (c, cd) = True3DMath.meiosisCounts(phase)
+                listOf(
+                    "染色体 $c 条　染色单体 $cd 条（人体 2n=46，减数分裂后 n=23）",
+                    "减数分裂：染色体复制一次，细胞连续分裂两次"
+                )
+            }
+            "population" -> listOf(
+                "环境容纳量 K = ${f0(p("K", 500.0))}　时间 t = ${f0(p("t", 5.0))}",
+                "S 形曲线：K/2 时增长速率最大；J 形是理想模型"
+            )
+            "hormone" -> {
+                val glu = p("glucose", 5.5)
+                listOf(
+                    "血糖 ${f1(glu)} mmol/L（正常 3.9–6.1）　${if (glu > 6.1) "偏高：胰岛素分泌增加" else if (glu < 3.9) "偏低：胰高血糖素分泌增加" else "正常范围"}",
+                    "胰岛素是唯一降血糖激素；负反馈调节"
+                )
+            }
+            "blood-type" -> listOf(
+                "子代：${True3DMath.bloodTypeCross(p("father", 1.0).toInt(), p("mother", 4.0).toInt())}",
+                "ABO 血型：IA、IB 对 i 为显性；IAIB 为 AB 型"
+            )
+            "mendel" -> listOf(
+                "F₂ 高茎 : 矮茎 = 3:1　基因型 DD:Dd:dd = 1:2:1",
+                "等位基因分离，配子各带一个"
+            )
+            "energy-flow" -> listOf(
+                "生产者 100 → 初级消费者 10–20 → 次级消费者 1–4（示意）　传递效率 10%–20%",
+                "能量流动单向、不循环、逐级递减"
+            )
+            "genetic-code" -> {
+                val codons = listOf("AUG：甲硫氨酸（起始）", "UUU：苯丙氨酸", "GCU：丙氨酸", "UAA：终止")
+                val idx = minOf(maxOf(p("codon", 0.0).toInt(), 0), 3)
+                listOf(
+                    "当前密码子 ${codons[idx]}　密码子共 64 种，决定 20 种氨基酸",
+                    "起始密码 AUG，终止密码 UAA/UAG/UGA"
+                )
+            }
+            "phototropism" -> {
+                val bend = minOf(p("light", 2.0) * p("t", 6.0) * 2.5, 40.0)
+                listOf(
+                    "弯曲角 ≈ ${f0(bend)}°（示意）　单侧光越强、时间越长，弯曲越明显",
+                    "生长素背光侧多，背光侧生长快，胚芽鞘向光弯曲"
+                )
+            }
+            "nerve" -> listOf(
+                "静息电位外正内负（约 −70 mV）　动作电位峰值约 +30 mV",
+                "兴奋以电信号传导，突触处以化学信号传递"
+            )
+            "gene-expression" -> listOf(
+                "转录在细胞核，翻译在核糖体；密码子是 mRNA 上三个相邻碱基",
+                "DNA → mRNA → 蛋白质"
+            )
+            "immunity" -> {
+                // v9.7 Lane 4：iOS 读数此前也缺 immunity 分支（已补），安卓同步补齐
+                val line = p("line", 0.0).toInt()
+                val phase = p("phase", 0.0).toInt()
+                val stages = if (line == 0) listOf("抗原", "B 细胞", "浆细胞", "抗体") else listOf("抗原", "T 细胞", "效应 T 细胞", "靶细胞裂解")
+                listOf(
+                    "${if (line == 0) "体液免疫" else "细胞免疫"}：当前 ${stages[minOf(maxOf(phase, 0), 3)]}",
+                    "体液免疫主角是抗体，细胞免疫主角是效应 T 细胞；记忆细胞保留免疫记忆"
+                )
+            }
+            else -> listOf("当前：${model.params.joinToString("　") { "${it.label}：${fg(p(it.k, it.def))}" }}")
+        }
+        "reaction3d" -> {
+            // v9.7 Lane 4：之前 reaction3d 读数只有参数回显，现与场景同口径给计算效果（示意）
+            when (model.id) {
+                "chem-rxn-haber-3d" -> {
+                    val t = p("T", 400.0); val pr = p("p", 10.0)
+                    val rate = maxOf(0.2, 1.3 - t / 1000) * minOf(1.4, 0.5 + pr / 10)
+                    listOf(
+                        "NH₃ 相对浓度（示意）≈ ${f0(minOf(100.0, progress * rate * 100))}%　T = ${f0(t)}℃　p = ${fg(pr)} MPa",
+                        "放热反应：T↑ 平衡左移，p↑ 平衡右移"
+                    )
+                }
+                "chem-rxn-sulfuric-3d" -> {
+                    val t = p("T", 450.0); val c = p("c", 1.0)
+                    val conv = exp(-((t - 450) / 250).pow(2)) * minOf(c / 2, 1.0)
+                    listOf(
+                        "SO₃ 转化率（示意）≈ ${f0(progress * conv * 100)}%　T = ${f0(t)}℃（450℃附近最高）",
+                        "接触室催化氧化：2SO₂ + O₂ ⇌ 2SO₃"
+                    )
+                }
+                "chem-rxn-chloralkali-3d" -> listOf(
+                    "气体生成速率 ∝ I·c（I = ${fg(p("I", 2.0))} A，c = ${fg(p("c", 1.0))} mol/L）",
+                    "阳极：2Cl⁻ − 2e⁻ = Cl₂↑；阴极：2H⁺ + 2e⁻ = H₂↑"
+                )
+                "chem-rxn-iron-3d" -> {
+                    val t = p("T", 1500.0); val ore = p("ore", 2.0)
+                    val rate = minOf(2.0, 0.4 + (t - 1200) / 1500 + ore * 0.2)
+                    listOf(
+                        "铁水生成量（示意）≈ ${f0(minOf(100.0, progress * rate * 100))}%　炉温 ${f0(t)}℃",
+                        "高炉炼铁：CO 作还原剂，Fe₂O₃ + 3CO = 2Fe + 3CO₂"
+                    )
+                }
+                "chem-rxn-ammonia-3d" -> listOf(
+                    "NH₃ 生成速率（示意）∝ 温度 × 药品质量（m = ${fg(p("m", 10.0))} g）",
+                    "2NH₄Cl + Ca(OH)₂ = CaCl₂ + 2NH₃↑ + 2H₂O（加热）"
+                )
+                else -> { // chem-rxn-ethylene-3d
+                    val t = p("T", 170.0)
+                    listOf(
+                        if (t < 150) "主产物：乙醚（140℃附近，取代反应）" else if (t >= 160) "主产物：乙烯（170℃，消去反应）" else "乙烯/乙醚混合（过渡温区）",
+                        "乙醇消去制乙烯须迅速升温到 170℃，温度计水银球浸入液面下"
+                    )
+                }
+            }
         }
         else -> model.params.map { "${it.label}=${"%.2f".format(params[it.k] ?: it.def)}" }
     }

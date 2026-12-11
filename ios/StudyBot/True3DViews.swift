@@ -1231,8 +1231,40 @@ struct True3DSceneView: UIViewRepresentable {
         let liquid = cylinderNode(r: 1.0, h: liquidH, color: liquidColor, alpha: 0.8)
         liquid.position = SCNVector3(0, liquidH / 2, 0)
         g.addChildNode(liquid)
-        // 气泡：数量随进程增加，高度不超过液面
-        let bubbleCount = Int(prog * 12)
+        // v9.7 Lane 4 复核返工：步骤②③承诺调 T/p/c/I/ore/m/V 能看到效果，但原来只读 prog，
+        // 其余滑杆拖了画面纹丝不动。现按模型给速率因子 rate（示意），驱动气泡数，并加一行效果标注。
+        let rate: Double
+        let effect: String
+        switch model.id {
+        case "chem-rxn-haber-3d":
+            let T = p("T", 400), pr = p("p", 10)
+            // 放热反应：T 越高平衡越左移；p 越高平衡越右移（示意因子）
+            rate = max(0.2, 1.3 - T / 1000) * min(1.4, 0.5 + pr / 10)
+            effect = String(format: "NH₃ 相对浓度（示意）≈ %.0f%%（T↑左移、p↑右移）", min(100, prog * rate * 100))
+        case "chem-rxn-sulfuric-3d":
+            let T = p("T", 450), c = p("c", 1)
+            let conv = exp(-pow((T - 450) / 250, 2)) * min(c / 2, 1)
+            rate = 0.3 + conv
+            effect = String(format: "SO₃ 转化率（示意）≈ %.0f%%（450℃附近最高）", prog * conv * 100)
+        case "chem-rxn-chloralkali-3d":
+            let I = p("I", 2), c = p("c", 1)
+            rate = min(2.0, 0.4 + I * 0.4 + c * 0.2)
+            effect = String(format: "气体生成速率 ∝ I·c（I=%.1f A，c=%.1f mol/L）", I, c)
+        case "chem-rxn-iron-3d":
+            let T = p("T", 1500), ore = p("ore", 2)
+            rate = min(2.0, 0.4 + (T - 1200) / 1500 + ore * 0.2)
+            effect = String(format: "铁水生成量（示意）≈ %.0f%%（炉温 %.0f℃，矿石配比 %.0f）", min(100, prog * rate * 100), T, ore)
+        case "chem-rxn-ammonia-3d":
+            let T = p("T", 200), m = p("m", 10)
+            rate = min(2.0, 0.4 + T / 400 + m / 25)
+            effect = String(format: "NH₃ 生成速率（示意）∝ 温度 × 药品质量（m=%.0f g）", m)
+        default: // chem-rxn-ethylene-3d
+            let T = p("T", 170), V = p("V", 20)
+            rate = min(2.0, 0.5 + V / 25)
+            effect = T < 150 ? "主产物：乙醚（140℃附近）" : (T >= 160 ? "主产物：乙烯（170℃）" : "乙烯/乙醚混合")
+        }
+        // 气泡：数量随进程 × 速率因子增加，高度不超过液面
+        let bubbleCount = Int(prog * 12 * rate)
         for i in 0..<bubbleCount {
             let ang = Double(i) * 2.4
             let bub = sphereNode(r: 0.07, color: .white, alpha: 0.75)
@@ -1259,6 +1291,9 @@ struct True3DSceneView: UIViewRepresentable {
         let lp = labelNode("进程 \(Int(prog * 100))%", kind: .number)
         lp.position = SCNVector3(-1.6, 0.4, 0)
         g.addChildNode(lp)
+        let le = labelNode(effect, size: 0.12, kind: .number)
+        le.position = SCNVector3(-1.6, 0.0, 0)
+        g.addChildNode(le)
         return g
     }
 
@@ -4039,11 +4074,22 @@ struct True3DSceneView: UIViewRepresentable {
             lbl(String(format: "Ea=%.0f kJ/mol", withCat ? ea * 0.6 : ea), M(0, 1.6), kind: .number)
             lbl("ΔH=−92 kJ/mol", M(2.5, -2.0), kind: .number)
         case "vector-add", "vector-proj", "vector-dot", "vector-angle", "vector-coord", "vector-decomp", "vector-collinear":
-            let ax = p("ax", 2), ay = p("ay", 1), bx = p("bx", 1), by = p("by", 2)
+            // v9.7 Lane 4 复核返工：
+            // ① vector-coord 的数据参数是 x1/y1/x2/y2，之前读 ax/ay/bx/by 默认值，四个分量滑杆拖了没反应；
+            // ② vector-decomp 外层又画了一支青色 a 箭头，与内层绿色分解向量 a 重叠；
+            // ③ vector-collinear 外层又画了一支橙色 b 箭头，与内层 b=λa 箭头重叠。两处外层箭头现按形状抑制。
+            let (ax, ay, bx, by): (Double, Double, Double, Double)
+            if shape == "vector-coord" {
+                (ax, ay, bx, by) = (p("x1", 2), p("y1", 1), p("x2", 1), p("y2", 2))
+            } else {
+                (ax, ay, bx, by) = (p("ax", 2), p("ay", 1), p("bx", 1), p("by", 2))
+            }
             let a = M(ax, ay), b = M(bx, by), o = M(0, 0)
-            g.addChildNode(arrowNode(from: o, to: a, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1)))
-            lbl("a", a)
             if shape != "vector-decomp" {
+                g.addChildNode(arrowNode(from: o, to: a, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1)))
+                lbl("a", a)
+            }
+            if shape != "vector-decomp" && shape != "vector-collinear" {
                 g.addChildNode(arrowNode(from: o, to: b, color: UIColor(red: 1, green: 0.6, blue: 0.2, alpha: 1)))
                 lbl("b", b)
             }
@@ -4199,17 +4245,30 @@ struct True3DSceneView: UIViewRepresentable {
             let nPairs = min(bp, turns * 10)
             let bases = ["A", "T", "G", "C"]
             let comp = [1, 0, 3, 2] // A—T、T—A、G—C、C—G
+            // v9.7 Lane 4 复核返工：补磷酸—脱氧核糖骨架（两条螺旋 rails，连接相邻碱基球），
+            // 之前只有碱基横档 + 球，骨架只是文字标注，算不上双螺旋。
+            var prev1: SCNVector3?, prev2: SCNVector3?
             for i in 0..<nPairs {
                 let ang = Double(i) * Double.pi / 5 // 每对转 36°
                 let y = -2.2 + Double(i) * 0.44
                 let x1 = cos(ang) * 1.0, z1 = sin(ang) * 1.0
                 let x2 = cos(ang + Double.pi) * 1.0, z2 = sin(ang + Double.pi) * 1.0
+                let p1 = SCNVector3(Float(x1), Float(y), Float(z1))
+                let p2 = SCNVector3(Float(x2), Float(y), Float(z2))
+                if let q1 = prev1 {
+                    inner.addChildNode(rodNode(from: q1, to: p1, r: 0.045,
+                                               color: UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1)))
+                }
+                if let q2 = prev2 {
+                    inner.addChildNode(rodNode(from: q2, to: p2, r: 0.045,
+                                               color: UIColor(red: 0.3, green: 0.7, blue: 1, alpha: 1)))
+                }
+                prev1 = p1; prev2 = p2
                 let b1 = sphereNode(r: 0.13, color: UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1))
-                b1.position = SCNVector3(Float(x1), Float(y), Float(z1)); inner.addChildNode(b1)
+                b1.position = p1; inner.addChildNode(b1)
                 let b2 = sphereNode(r: 0.13, color: UIColor(red: 0.3, green: 0.7, blue: 1, alpha: 1))
-                b2.position = SCNVector3(Float(x2), Float(y), Float(z2)); inner.addChildNode(b2)
-                inner.addChildNode(rodNode(from: SCNVector3(Float(x1), Float(y), Float(z1)),
-                                           to: SCNVector3(Float(x2), Float(y), Float(z2)), r: 0.03, color: .white))
+                b2.position = p2; inner.addChildNode(b2)
+                inner.addChildNode(rodNode(from: p1, to: p2, r: 0.03, color: .white))
                 if i % 2 == 0 {
                     let bl = labelNode("\(bases[i % 4])—\(bases[comp[i % 4]])", size: 0.11, kind: .letter)
                     bl.position = SCNVector3(0, Float(y) + 0.15, 0); inner.addChildNode(bl)
@@ -4226,21 +4285,29 @@ struct True3DSceneView: UIViewRepresentable {
             }
         case "gene-expression":
             // DNA → mRNA → 核糖体 → 多肽链
+            // v9.7 Lane 4 复核返工：phase 滑杆原先不驱动任何画面（DNA/mRNA/核糖体/多肽全静态），
+            // 现按步骤分阶段高亮：0 转录（DNA 行亮）、1 加工（mRNA 行亮）、2 翻译（核糖体 + 多肽亮）、3 全部。
+            let dim = UIColor(white: 0.45, alpha: 1)
+            let dnaCol = (phase == 0 || phase >= 3) ? UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1) : dim
+            let mrnaCol = (phase == 1 || phase >= 3) ? UIColor(red: 0.3, green: 0.85, blue: 0.5, alpha: 1) : dim
+            let riboCol = (phase == 2 || phase >= 3) ? UIColor(red: 0.6, green: 0.5, blue: 0.95, alpha: 1) : dim
+            let pepCol = (phase == 2 || phase >= 3) ? UIColor(red: 1, green: 0.4, blue: 0.4, alpha: 1) : dim
             for i in 0..<6 {
-                dot(-2.0 + Double(i) * 0.3, 1.2, 0, color: UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1), r: 0.14)
+                dot(-2.0 + Double(i) * 0.3, 1.2, 0, color: dnaCol, r: 0.14)
             }
             lbl("DNA（模板链）", -2.0, 1.7)
             for i in 0..<6 {
-                dot(-2.0 + Double(i) * 0.3, 0.2, 0, color: UIColor(red: 0.3, green: 0.85, blue: 0.5, alpha: 1), r: 0.11)
+                dot(-2.0 + Double(i) * 0.3, 0.2, 0, color: mrnaCol, r: 0.11)
             }
             lbl("mRNA（转录产物）", -2.0, 0.7)
-            let ribo = sphereNode(r: 0.45, color: UIColor(red: 0.6, green: 0.5, blue: 0.95, alpha: 1))
+            let ribo = sphereNode(r: 0.45, color: riboCol)
             ribo.position = SCNVector3(1.2, -0.8, 0); g.addChildNode(ribo)
             lbl("核糖体（翻译）", 1.2, -0.2)
             for i in 0..<5 {
-                dot(0.4 + Double(i) * 0.3, -1.6, 0, color: UIColor(red: 1, green: 0.4, blue: 0.4, alpha: 1), r: 0.11)
+                dot(0.4 + Double(i) * 0.3, -1.6, 0, color: pepCol, r: 0.11)
             }
             lbl("多肽链（氨基酸）", 0.4, -2.1)
+            lbl("当前：\(["转录", "加工", "翻译", "完成"][min(max(phase, 0), 3)])", -1.9, -2.5, kind: .number)
             g.addChildNode(arrowNode(from: SCNVector3(-1.0, 1.2, 0), to: SCNVector3(-1.0, 0.4, 0), color: .white))
             g.addChildNode(arrowNode(from: SCNVector3(0.0, 0.2, 0), to: SCNVector3(0.8, -0.6, 0), color: .white))
         case "genetic-code":
@@ -4355,7 +4422,8 @@ struct True3DSceneView: UIViewRepresentable {
             lbl("记忆细胞：二次应答更快更强", -1.8, -1.2)
         case "hormone":
             let glu = p("glucose", 5.5)
-            dot(0, 1.2, 0, color: UIColor(red: 1, green: 0.8, blue: 0.3, alpha: 1), r: 0.3)
+            // v9.7 Lane 4：血糖球半径随血糖值放大（与安卓同口径；默认值 5.5 时 r≈0.3 与原来一致）
+            dot(0, 1.2, 0, color: UIColor(red: 1, green: 0.8, blue: 0.3, alpha: 1), r: 0.15 + 0.03 * glu)
             lbl("血糖", 0, 1.7)
             lbl(String(format: "%.1f mmol/L", glu), 0, -0.2, kind: .number)
             dot(-1.6, -0.6, 0, color: UIColor(red: 0.3, green: 0.8, blue: 1, alpha: 1), r: 0.22)
@@ -4979,10 +5047,15 @@ struct True3DReadoutView: View {
                 let ea = p("Ea", 100), withCat = p("t", 0) >= 0.5
                 return ["活化能 Ea = \(String(format: "%.0f", withCat ? ea * 0.6 : ea)) kJ/mol（\(withCat ? "有催化剂，降低 40%" : "无催化剂")）　ΔH = −92 kJ/mol",
                         "催化剂降低活化能，不改变 ΔH 与化学平衡"]
-            case "vector-add", "vector-coord":
+            case "vector-add":
                 let ax = p("ax", 2), ay = p("ay", 1), bx = p("bx", 1), by = p("by", 2)
                 return ["a+b = (\(String(format: "%g", ax + bx)), \(String(format: "%g", ay + by)))　|a| = \(String(format: "%.2f", sqrt(ax * ax + ay * ay)))　|b| = \(String(format: "%.2f", sqrt(bx * bx + by * by)))",
                         "平行四边形法则：对角线即 a+b"]
+            case "vector-coord":
+                // v9.7 Lane 4：vector-coord 的数据参数是 x1/y1/x2/y2（与场景同口径），之前读 ax/ay/bx/by 默认值
+                let x1 = p("x1", 2), y1 = p("y1", 1), x2 = p("x2", 1), y2 = p("y2", 2)
+                return ["a+b = (\(String(format: "%g", x1 + x2)), \(String(format: "%g", y1 + y2)))　|a| = \(String(format: "%.2f", sqrt(x1 * x1 + y1 * y1)))　|b| = \(String(format: "%.2f", sqrt(x2 * x2 + y2 * y2)))",
+                        "平行四边形法则：对角线即 a+b；坐标相加"]
             case "vector-proj":
                 let ax = p("ax", 2), ay = p("ay", 1), bx = p("bx", 1), by = p("by", 2)
                 let dotAB = ax * bx + ay * by, bb = bx * bx + by * by
@@ -5083,10 +5156,46 @@ struct True3DReadoutView: View {
             case "gene-expression":
                 return ["转录在细胞核，翻译在核糖体；密码子是 mRNA 上三个相邻碱基",
                         "DNA → mRNA → 蛋白质"]
+            case "immunity":
+                // v9.7 Lane 4：之前 bio3d 读数缺 immunity 分支，line/phase 只回显参数
+                let line = Int(p("line", 0))
+                let stages = line == 0 ? ["抗原", "B 细胞", "浆细胞", "抗体"] : ["抗原", "T 细胞", "效应 T 细胞", "靶细胞裂解"]
+                return ["\(line == 0 ? "体液免疫" : "细胞免疫")：当前 \(stages[min(max(phase, 0), 3)])",
+                        "体液免疫主角是抗体，细胞免疫主角是效应 T 细胞；记忆细胞保留免疫记忆"]
             default:
                 return ["当前：\(model.params.map { "\($0.label)：\(String(format: "%g", p($0.k, $0.def)))" }.joined(separator: "　"))"]
             }
-        default: // reaction3d：参数回显 + 进程
+        case "reaction3d":
+            // v9.7 Lane 4：之前 reaction3d 读数只有参数回显，现与场景同口径给计算效果（示意）
+            let prog = progress
+            switch model.id {
+            case "chem-rxn-haber-3d":
+                let T = p("T", 400), pr = p("p", 10)
+                let rate = max(0.2, 1.3 - T / 1000) * min(1.4, 0.5 + pr / 10)
+                return ["NH₃ 相对浓度（示意）≈ \(String(format: "%.0f", min(100, prog * rate * 100)))%　T = \(String(format: "%.0f", T))℃　p = \(String(format: "%g", pr)) MPa",
+                        "放热反应：T↑ 平衡左移，p↑ 平衡右移"]
+            case "chem-rxn-sulfuric-3d":
+                let T = p("T", 450), c = p("c", 1)
+                let conv = exp(-pow((T - 450) / 250, 2)) * min(c / 2, 1)
+                return ["SO₃ 转化率（示意）≈ \(String(format: "%.0f", prog * conv * 100))%　T = \(String(format: "%.0f", T))℃（450℃附近最高）",
+                        "接触室催化氧化：2SO₂ + O₂ ⇌ 2SO₃"]
+            case "chem-rxn-chloralkali-3d":
+                return ["气体生成速率 ∝ I·c（I = \(String(format: "%g", p("I", 2))) A，c = \(String(format: "%g", p("c", 1))) mol/L）",
+                        "阳极：2Cl⁻ − 2e⁻ = Cl₂↑；阴极：2H⁺ + 2e⁻ = H₂↑"]
+            case "chem-rxn-iron-3d":
+                let T = p("T", 1500), ore = p("ore", 2)
+                let rate = min(2.0, 0.4 + (T - 1200) / 1500 + ore * 0.2)
+                return ["铁水生成量（示意）≈ \(String(format: "%.0f", min(100, prog * rate * 100)))%　炉温 \(String(format: "%.0f", T))℃",
+                        "高炉炼铁：CO 作还原剂，Fe₂O₃ + 3CO = 2Fe + 3CO₂"]
+            case "chem-rxn-ammonia-3d":
+                return ["NH₃ 生成速率（示意）∝ 温度 × 药品质量（m = \(String(format: "%g", p("m", 10))) g）",
+                        "2NH₄Cl + Ca(OH)₂ = CaCl₂ + 2NH₃↑ + 2H₂O（加热）"]
+            default: // chem-rxn-ethylene-3d
+                let T = p("T", 170)
+                return [T < 150 ? "主产物：乙醚（140℃附近，取代反应）" : (T >= 160 ? "主产物：乙烯（170℃，消去反应）" : "乙烯/乙醚混合（过渡温区）"),
+                        "乙醇消去制乙烯须迅速升温到 170℃，温度计水银球浸入液面下"]
+            }
+        default: // 其余场景：参数回显
             guard !model.params.isEmpty else { return [] }
             return ["当前：\(model.params.map { "\($0.label)：\(String(format: "%g", p($0.k, $0.def)))" }.joined(separator: "　"))"]
         }
