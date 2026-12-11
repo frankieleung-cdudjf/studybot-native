@@ -109,4 +109,13 @@ CsCl a=412 pm ρ=4.00（标 3.99）、金刚石 a=357 pm ρ=3.51（标 3.51）�
 
 ## 八、云端双端编译验证
 
-（待 CI 运行后补：run 编号与结果）
+- 验证方式：临时工作流 `.github/workflows/v99-true3d-verify.yml`（仅验证、不发包：无 artifact 上传、无 Release 发布、
+  不改标签），免费 GitHub 标准 runner。`workflow_dispatch` 需工作流先在默认分支建档（API 404），故改用仅限本分支的
+  push 触发；main 上的 `ios.yml`/`android.yml` 未被触发，`latest-v9` Release 未动。
+- Run：**48789595633**（https://github.com/frankieleung-cdudjf/studybot-native/actions/runs/48789595633），
+  触发：push 073aefd，结论 **success**。
+  - `build-android` ✓ 1m57s：`assembleRelease` 成功，`app-release.apk` 55M，
+    SHA-256 `9b92887d52fd265014a0a9ff9c506182d73624735fea23f66b6234f03e005b79`（仅日志记录，未上传、未发包）。
+  - `build-ios` ✓ 1m40s：Xcode 16.4（iOS 18.5 SDK）未签名 archive 成功，`StudyBot.app`，
+    Bundle ID `com.tifen.review`，版本 9.2.0（仅日志记录，未打包 IPA、未发包）。
+- 验证通过后临时工作流文件已从分支删除（另见提交记录）；未发任何 IPA/APK。
