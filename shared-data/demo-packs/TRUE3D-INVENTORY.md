@@ -76,11 +76,18 @@
 
 - 既有模型：**172** 个（四科 156 + 地理 16）
 - Batch 1 新增：**13** 个（物理 2、数学 4、化学 6、生物 1，全部四科）
-- 待迁移（既有四科 2D → 真 3D）：**156** 个
-- 待新增（未来批次）：**51** 个（物理 14、数学 12、化学 14、生物 11）
-- **真 3D 目标总量：220 个**（156 待迁移 + 13 已做 + 51 待新增）
+- Batch 2（v9.4 Lane D，P0 返工 + phys-efield 迁移）：**10** 个——9 个 P0 返工
+  （串联/并联/欧姆定律/电磁感应/洛伦兹力/通电导线磁场/凹透镜/折射定律/自由落体）
+  与 1 个"通过"项迁移（点电荷电场）。10 个均为替换既有 2D 条目（同 id，旧 2D 条目
+  已从 demo-physics.json 删除），模型总数不变。
+- 待迁移（既有四科 2D → 真 3D）：**146** 个（156 − Batch 2 已迁 10）
+- 待新增（未来批次）：**40** 个（51 − 去重合并 11，见下"去重/合并方案"）
+- **真 3D 目标总量：209 个**（156 待迁移 + 13 Batch 1 + 40 净新增；原 220 口径含
+  11 个与既有模型重叠的待新增项，去重后不再单独立项）
+- **真 3D 已完成：23/209**（Batch 1 的 13 + Batch 2 的 10）；剩余 **186** 个
+  （146 待迁移 + 40 净新增），见本文件待迁移表与报告 V94-LANE-D-REPORT.md。
 - 地理除外：**16** 个，保留 2D，不计入真 3D 目标
-- 模型总数（既有 + Batch 1）：**185** 个
+- 模型总数：**185** 个（172 既有 + 13 Batch 1；Batch 2 是替换，不新增总数）
 
 ## 演示空间样板对照（zhen-3dmo-xing-xiao-guo-yan-shi）
 
@@ -120,6 +127,52 @@
 - 数学 4 个：`math-sphere-cuboid-3d`, `math-sphere-tetra-3d`, `math-sphere-cylinder-cone-3d`, `math-sphere-frustum-3d`
 - 化学 6 个：`chem-rxn-haber-3d`, `chem-rxn-sulfuric-3d`, `chem-rxn-chloralkali-3d`, `chem-rxn-iron-3d`, `chem-rxn-ammonia-3d`, `chem-rxn-ethylene-3d`
 - 生物 1 个：`bio-mitosis-3d`
+
+## Batch 2 已实现（v9.4 Lane D，10 个，全部物理，替换既有 2D 条目）
+
+> P0 返工清单（复核报告 PHYSICS-REFERENCE-REVIEW.md §5.1）前 10 项全做，圆槽由
+> v94-groove 重做已合入（Batch 1 部分）。参照：人教版必修三/选必一/选必二标准实验图
+> + 复核报告 §5.1 逐项返工要点；读数公式逐项独立验算（见 V94-LANE-D-REPORT.md §3）。
+> 新场景：circuit3d（串联/并联/欧姆定律）、magnet3d（通电导线磁场/洛伦兹力/电磁感应）、
+> lens3d（凹透镜/折射定律）、drop3d（自由落体）、efield3d（点电荷电场）。
+> 全部 10 个带通用开关（坐标系/字母/数值/纯模型）与默认 3D 斜视角（方位角 34–37°、
+> 俯仰角 25°）。数据文件 demo-true3d-batch2.json（三份同步）。
+
+| 模型 id | 场景 | 返工要点（复核报告） | 读数 |
+|---|---|---|---|
+| `phys-series` | circuit3d/series | 两个串联电阻 + 两电压表，电流处处相等、电压按电阻分配 | I=0.40A，U₁=2.0V，U₂=4.0V（U=6V，R₁=5Ω，R₂=10Ω） |
+| `phys-parallel` | circuit3d/parallel | 两条支路 + 支路电流表，电压相等、电流反比分配 | I=1.80A，I₁=1.20A，I₂=0.60A |
+| `phys-ohm` | circuit3d/ohm | 电源/电流表/电压表/滑动变阻器/定值电阻全套 | I=0.40A，U_R=4.0V（R=10Ω，Rh=5Ω） |
+| `phys-em-induction` | magnet3d/em-induction | 条形磁铁进出线圈 + 灵敏电流计，磁通变化与感应电流方向联动 | E=nΔΦ/Δt，插入/拔出指针反向 |
+| `phys-lorentz` | magnet3d/lorentz | B 场 × 标识 + 带电粒子圆周轨迹 + 洛伦兹力指向圆心 | r=0.42cm（示意比例），T=109ns |
+| `phys-bfield` | magnet3d/bfield | 同心圆磁感线 + 右手螺旋方向标识 | r=5cm 处 B=20.0μT |
+| `phys-lens-concave` | lens3d/concave | 凹透镜（边缘厚、中间薄），像恒为正立缩小虚像 | \|v\|=6.67cm，m=0.33 |
+| `phys-refraction` | lens3d/refraction | 两种介质分界面 + 入射/折射光线 + 法线，折射角随 n 变化 | θ₂=19.47°，C=41.81° |
+| `phys-freefall` | drop3d | 竖直下落 + 高度标尺 + g 标注 | t=2.02s，落地 v=19.8m/s |
+| `phys-efield` | efield3d | 复核唯一"通过"项：+Q 径向电场线原样迁移，加 E 矢量与试探电荷 | r=0.5m 处 E=72kV/m |
+
+## 待新增去重/合并方案（v9.4 Lane D，复核报告 §2.3 的 12 个重叠项）
+
+> 决定：11 个合并进既有模型返工、不单独立项；1 个（N13 碰撞系列）与圆槽同属动量章、
+> 按圆槽标准单独立项；2 个全新（N3 单摆、N10 双缝干涉）单独立项。
+> 待新增由 51 个减为净新增 40 个（物理 3、数学 12、化学 14、生物 11）。
+
+| 序号 | 待新增 | 决定 |
+|---|---|---|
+| N1 | 圆周运动与向心力（转盘/圆锥摆） | 合并进 `phys-centripetal` 返工（P1 #16），不单独立项 |
+| N2 | 弹簧振子简谐振动 | 合并进 `phys-harmonic` 返工（P1 #24），不单独立项 |
+| N3 | 单摆周期 | 全新，单独立项（待补参照） |
+| N4 | 波的干涉与衍射（双波源） | 合并进 `phys-interference` 返工（P1 #25，机械波干涉；光学双缝另立 N10） |
+| N5 | 电场线与等势面 | 合并进 `phys-efield-lines` 返工（P1 #15）；等势面已随 `phys-efield` 迁移 |
+| N6 | 电容器充放电 | 合并进 `phys-capacitor` 返工（P1 #11），不单独立项 |
+| N7 | 楞次定律 | 合并进 `phys-em-induction`（Batch 2 已做：插入/拔出方向即楞次定律；后续在该模型内加楞次定律专项步骤） |
+| N8 | 交流发电机 | 合并进 `phys-ac` 返工（P1 #13），不单独立项 |
+| N9 | 光的折射与全反射 | 合并进 `phys-refraction`（Batch 2 已做）+ `phys-total-reflection` 返工（P1 #20） |
+| N10 | 双缝干涉 | 全新，单独立项（待补参照；与 N4 的机械波干涉分开） |
+| N11 | 原子核衰变链 | 合并进 `phys-decay` 返工（P1 #29），不单独立项 |
+| N12 | 天体运动与开普勒轨道 | 合并进 `phys-kepler` + `phys-satellite` 返工（P1 #17/#18），不单独立项 |
+| N13 | 弹性碰撞与非弹性碰撞系列 | 与圆槽同属动量章，按圆槽标准单独立项（待补碰撞参照） |
+| N14 | 气体三过程 p-V 图 3D | 合并进 `phys-pv` + `phys-ideal-gas` 返工（需补参照项），不单独立项 |
 
 ## 待迁移：既有四科 156 个模型（2D Canvas → 真 3D，分批做）
 
@@ -246,7 +299,7 @@
 | 114 | `math-vector-proj` | 向量的投影 | 数学 | coordinate | 待做 |
 | 115 | `phys-ac` | 交流电 | 物理 | circuit | 待做 |
 | 116 | `phys-adiabatic` | 绝热过程 | 物理 | piston | 待做 |
-| 117 | `phys-bfield` | 通电导线磁场 | 物理 | field | 待做 |
+| 117 | `phys-bfield` | 通电导线磁场 | 物理 | field | 已做（Batch 2，v9.4 Lane D） |
 | 118 | `phys-buoyancy` | 浮力 | 物理 | beaker | 待做 |
 | 119 | `phys-capacitor` | 平行板电容器 | 物理 | circuit | 待做 |
 | 120 | `phys-carnot` | 卡诺循环 | 物理 | piston | 待做 |
@@ -254,10 +307,10 @@
 | 122 | `phys-current` | 电流 | 物理 | circuit | 待做 |
 | 123 | `phys-decay` | 放射性衰变 | 物理 | coordinate | 待做 |
 | 124 | `phys-doppler` | 多普勒效应 | 物理 | wave | 待做 |
-| 125 | `phys-efield` | 点电荷电场 | 物理 | field | 待做 |
+| 125 | `phys-efield` | 点电荷电场 | 物理 | field | 已做（Batch 2，v9.4 Lane D） |
 | 126 | `phys-efield-lines` | 电场线 | 物理 | field | 待做 |
-| 127 | `phys-em-induction` | 电磁感应 | 物理 | field | 待做 |
-| 128 | `phys-freefall` | 自由落体运动 | 物理 | track | 待做 |
+| 127 | `phys-em-induction` | 电磁感应 | 物理 | field | 已做（Batch 2，v9.4 Lane D） |
+| 128 | `phys-freefall` | 自由落体运动 | 物理 | track | 已做（Batch 2，v9.4 Lane D） |
 | 129 | `phys-friction` | 摩擦力 | 物理 | track | 待做 |
 | 130 | `phys-harmonic` | 简谐运动 | 物理 | wave | 待做 |
 | 131 | `phys-hooke` | 胡克定律 | 物理 | track | 待做 |
@@ -265,21 +318,21 @@
 | 133 | `phys-interference` | 波的干涉 | 物理 | wave | 待做 |
 | 134 | `phys-kepler` | 开普勒定律 | 物理 | orbit | 待做 |
 | 135 | `phys-lens` | 凸透镜成像 | 物理 | lens | 待做 |
-| 136 | `phys-lens-concave` | 凹透镜成像 | 物理 | lens | 待做 |
-| 137 | `phys-lorentz` | 洛伦兹力 | 物理 | field | 待做 |
+| 136 | `phys-lens-concave` | 凹透镜成像 | 物理 | lens | 已做（Batch 2，v9.4 Lane D） |
+| 137 | `phys-lorentz` | 洛伦兹力 | 物理 | field | 已做（Batch 2，v9.4 Lane D） |
 | 138 | `phys-mech-energy` | 机械能守恒 | 物理 | track | 待做 |
 | 139 | `phys-momentum-theorem` | 动量定理 | 物理 | track | 待做 |
 | 140 | `phys-newton2` | 牛顿第二定律 | 物理 | track | 待做 |
-| 141 | `phys-ohm` | 欧姆定律 | 物理 | circuit | 待做 |
-| 142 | `phys-parallel` | 并联电路 | 物理 | circuit | 待做 |
+| 141 | `phys-ohm` | 欧姆定律 | 物理 | circuit | 已做（Batch 2，v9.4 Lane D） |
+| 142 | `phys-parallel` | 并联电路 | 物理 | circuit | 已做（Batch 2，v9.4 Lane D） |
 | 143 | `phys-photoelectric` | 光电效应 | 物理 | lens | 待做 |
 | 144 | `phys-power` | 电功率 | 物理 | circuit | 待做 |
 | 145 | `phys-pressure` | 压强 | 物理 | beaker | 待做 |
 | 146 | `phys-pv` | 等温变化 | 物理 | piston | 待做 |
 | 147 | `phys-reflection` | 平面镜反射 | 物理 | lens | 待做 |
-| 148 | `phys-refraction` | 折射定律 | 物理 | lens | 待做 |
+| 148 | `phys-refraction` | 折射定律 | 物理 | lens | 已做（Batch 2，v9.4 Lane D） |
 | 149 | `phys-satellite` | 卫星运动 | 物理 | orbit | 待做 |
-| 150 | `phys-series` | 串联电路 | 物理 | circuit | 待做 |
+| 150 | `phys-series` | 串联电路 | 物理 | circuit | 已做（Batch 2，v9.4 Lane D） |
 | 151 | `phys-sound` | 声波 | 物理 | wave | 待做 |
 | 152 | `phys-standing-wave` | 驻波 | 物理 | wave | 待做 |
 | 153 | `phys-thermo1` | 热力学第一定律 | 物理 | piston | 待做 |

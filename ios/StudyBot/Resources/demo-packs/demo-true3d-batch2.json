@@ -1,0 +1,434 @@
+[
+  {
+    "id": "phys-series",
+    "kind": "phys",
+    "subject": "physics",
+    "grade": "高一",
+    "name": "串联电路（真 3D）",
+    "kw": "串联电路 电流相等 电阻相加",
+    "desc": "两个电阻串联：电流处处相等，电压按电阻分配",
+    "formula": "R=R₁+R₂",
+    "point": "考点：串联电路（必修三·恒定电流）",
+    "q": "串联电路",
+    "engine": "scenekit",
+    "params": [
+      {
+        "k": "U",
+        "label": "电源电压 U (V)",
+        "min": 1,
+        "max": 12,
+        "step": 1,
+        "def": 6
+      },
+      {
+        "k": "R1",
+        "label": "电阻 R₁ (Ω)",
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "def": 5
+      },
+      {
+        "k": "R2",
+        "label": "电阻 R₂ (Ω)",
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "def": 10
+      }
+    ],
+    "data": {
+      "scene": "circuit3d",
+      "steps": [
+        "① 调电源电压与两电阻，看电流表读数。",
+        "② 读两电压表 U₁、U₂，验算 U₁+U₂=U。",
+        "③ 换一组 R₁、R₂，看电压分配跟着变。",
+        "④ 结论：串联电流处处相等，电压按电阻分配。"
+      ],
+      "shape": "series"
+    }
+  },
+  {
+    "id": "phys-parallel",
+    "kind": "phys",
+    "subject": "physics",
+    "grade": "高一",
+    "name": "并联电路（真 3D）",
+    "kw": "并联电路 电压相等 电流相加",
+    "desc": "两个电阻并联：各支路电压相等，电流与电阻成反比",
+    "formula": "1/R=1/R₁+1/R₂",
+    "point": "考点：并联电路（必修三·恒定电流）",
+    "q": "并联电路",
+    "engine": "scenekit",
+    "params": [
+      {
+        "k": "U",
+        "label": "电源电压 U (V)",
+        "min": 1,
+        "max": 12,
+        "step": 1,
+        "def": 6
+      },
+      {
+        "k": "R1",
+        "label": "电阻 R₁ (Ω)",
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "def": 5
+      },
+      {
+        "k": "R2",
+        "label": "电阻 R₂ (Ω)",
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "def": 10
+      }
+    ],
+    "data": {
+      "scene": "circuit3d",
+      "steps": [
+        "① 调 U、R₁、R₂。",
+        "② 读两支路电流表 I₁、I₂ 与干路 I，验算 I=I₁+I₂。",
+        "③ 读电压表：两支路电压都等于 U。",
+        "④ 结论：并联电压相等，电流与电阻成反比。"
+      ],
+      "shape": "parallel"
+    }
+  },
+  {
+    "id": "phys-ohm",
+    "kind": "phys",
+    "subject": "physics",
+    "grade": "高二",
+    "name": "欧姆定律（真 3D）",
+    "kw": "欧姆定律 电压 电流 电阻",
+    "desc": "欧姆定律实验：电源、开关、滑动变阻器、定值电阻、电流表串联，电压表并联在电阻两端",
+    "formula": "I = U/R",
+    "point": "考点：欧姆定律（必修三·欧姆定律）",
+    "q": "欧姆定律",
+    "engine": "scenekit",
+    "params": [
+      {
+        "k": "U",
+        "label": "电源电压 U (V)",
+        "min": 1,
+        "max": 12,
+        "step": 1,
+        "def": 6
+      },
+      {
+        "k": "R",
+        "label": "定值电阻 R (Ω)",
+        "min": 1,
+        "max": 50,
+        "step": 1,
+        "def": 10
+      },
+      {
+        "k": "Rh",
+        "label": "滑动变阻器接入值 Rh (Ω)",
+        "min": 0,
+        "max": 20,
+        "step": 1,
+        "def": 5
+      }
+    ],
+    "data": {
+      "scene": "circuit3d",
+      "steps": [
+        "① 闭合开关，拖动滑动变阻器滑片。",
+        "② 读电流表与电压表，看 I 随 Rh 变化。",
+        "③ 换定值电阻 R，复测 I–U。",
+        "④ 结论：I=U/R（R 一定时 I 与 U 成正比）。"
+      ],
+      "shape": "ohm"
+    }
+  },
+  {
+    "id": "phys-em-induction",
+    "kind": "phys",
+    "subject": "physics",
+    "grade": "高三",
+    "name": "电磁感应（真 3D）",
+    "kw": "电磁感应 感应电动势 磁通量",
+    "desc": "条形磁铁进出线圈：磁通量变化产生感应电流，灵敏电流计指针偏转",
+    "formula": "E = nΔΦ/Δt，Φ = BS，导体棒 E = BLv",
+    "point": "考点：法拉第电磁感应定律（选择性必修二·电磁感应）",
+    "q": "电磁感应",
+    "engine": "scenekit",
+    "params": [
+      {
+        "k": "n",
+        "label": "线圈匝数 n",
+        "min": 10,
+        "max": 200,
+        "step": 10,
+        "def": 100
+      },
+      {
+        "k": "dBdt",
+        "label": "磁感应强度变化率 ΔB/Δt (T/s)",
+        "min": 0.1,
+        "max": 2,
+        "step": 0.1,
+        "def": 0.5
+      }
+    ],
+    "data": {
+      "scene": "magnet3d",
+      "steps": [
+        "① 拖进程：磁铁插入线圈，看电流计指针偏转。",
+        "② 拖回：磁铁拔出，指针反向偏转。",
+        "③ 调匝数 n 与 ΔB/Δt，看偏转幅度变化。",
+        "④ 结论：感应电流方向由楞次定律定，E=nΔΦ/Δt。"
+      ],
+      "shape": "em-induction"
+    }
+  },
+  {
+    "id": "phys-lorentz",
+    "kind": "phys",
+    "subject": "physics",
+    "grade": "高二",
+    "name": "洛伦兹力（真 3D）",
+    "kw": "洛伦兹力 带电粒子 磁场",
+    "desc": "带电粒子在匀强磁场中做圆周运动：洛伦兹力指向圆心，提供向心力",
+    "formula": "f = qvB，r = mv/(qB)，方向由左手定则判断",
+    "point": "考点：洛伦兹力（必修三·带电粒子在磁场中的运动）",
+    "q": "洛伦兹力",
+    "engine": "scenekit",
+    "params": [
+      {
+        "k": "v",
+        "label": "速度 v (×10⁵ m/s)",
+        "min": 1,
+        "max": 8,
+        "step": 0.5,
+        "def": 2
+      },
+      {
+        "k": "B",
+        "label": "磁感应强度 B (T)",
+        "min": 0.1,
+        "max": 1.2,
+        "step": 0.05,
+        "def": 0.5
+      }
+    ],
+    "data": {
+      "scene": "magnet3d",
+      "steps": [
+        "① 调速度 v 与磁场 B，看圆周半径变化。",
+        "② 拖进程：质子沿圆周运动，v 切向、F 指向圆心。",
+        "③ 读回旋半径与周期。",
+        "④ 结论：f=qvB 提供向心力，r=mv/qB。"
+      ],
+      "shape": "lorentz"
+    }
+  },
+  {
+    "id": "phys-bfield",
+    "kind": "phys",
+    "subject": "physics",
+    "grade": "高二",
+    "name": "通电导线磁场（真 3D）",
+    "kw": "通电导线 磁场 磁感应强度",
+    "desc": "通电直导线磁场：同心圆磁感线，方向由右手螺旋定则判断",
+    "formula": "B = μ₀I/(2πr)，方向由安培定则判断",
+    "point": "考点：磁感应强度（必修三·磁感应强度）",
+    "q": "通电导线磁场",
+    "engine": "scenekit",
+    "params": [
+      {
+        "k": "I",
+        "label": "电流 I (A)",
+        "min": 1,
+        "max": 10,
+        "step": 1,
+        "def": 5
+      },
+      {
+        "k": "r",
+        "label": "距导线距离 r (cm)",
+        "min": 1,
+        "max": 10,
+        "step": 1,
+        "def": 5
+      }
+    ],
+    "data": {
+      "scene": "magnet3d",
+      "steps": [
+        "① 调电流 I，看同心圆磁感线疏密。",
+        "② 拖探点距离 r，读 B=μ₀I/2πr。",
+        "③ 用右手螺旋判断方向：电流向上时俯视为逆时针。",
+        "④ 结论：B 与 I 成正比、与 r 成反比。"
+      ],
+      "shape": "bfield"
+    }
+  },
+  {
+    "id": "phys-lens-concave",
+    "kind": "phys",
+    "subject": "physics",
+    "grade": "高二",
+    "name": "凹透镜成像（真 3D）",
+    "kw": "凹透镜 虚像 发散",
+    "desc": "凹透镜成像：边缘厚、中间薄，像恒为正立、缩小、虚像",
+    "formula": "1/f = 1/u + 1/v（凹透镜 f 取负值）",
+    "point": "考点：透镜成像（选择性必修一·光的折射）",
+    "q": "凹透镜成像",
+    "engine": "scenekit",
+    "params": [
+      {
+        "k": "f",
+        "label": "焦距大小 |f| (cm)",
+        "min": 5,
+        "max": 20,
+        "step": 1,
+        "def": 10
+      },
+      {
+        "k": "u",
+        "label": "物距 u (cm)",
+        "min": 15,
+        "max": 40,
+        "step": 1,
+        "def": 20
+      }
+    ],
+    "data": {
+      "scene": "lens3d",
+      "steps": [
+        "① 调物距 u 与焦距 |f|，看虚像位置与大小。",
+        "② 追踪三条特殊光线：平行光、过焦点光、过光心光。",
+        "③ 读像距 |v| 与放大率。",
+        "④ 结论：凹透镜成像恒为正立、缩小、虚像。"
+      ],
+      "shape": "concave"
+    }
+  },
+  {
+    "id": "phys-refraction",
+    "kind": "phys",
+    "subject": "physics",
+    "grade": "高二",
+    "name": "折射定律（真 3D）",
+    "kw": "折射定律 折射率 入射角",
+    "desc": "光的折射：两种介质分界面，入射光线、折射光线、法线共面，折射角随 n 变化",
+    "formula": "n = sinθ₁/sinθ₂",
+    "point": "考点：光的折射（选择性必修一·光的折射）",
+    "q": "折射定律",
+    "engine": "scenekit",
+    "params": [
+      {
+        "k": "theta",
+        "label": "入射角 θ₁ (°)",
+        "min": 10,
+        "max": 80,
+        "step": 1,
+        "def": 30
+      },
+      {
+        "k": "n",
+        "label": "折射率 n",
+        "min": 1.0,
+        "max": 2.0,
+        "step": 0.05,
+        "def": 1.5
+      }
+    ],
+    "data": {
+      "scene": "lens3d",
+      "steps": [
+        "① 调入射角 θ₁ 与折射率 n，看折射角 θ₂。",
+        "② 读临界角 C。",
+        "③ 验算 n=sinθ₁/sinθ₂。",
+        "④ 入射角 ≥ C 且光密到光疏时全反射。"
+      ],
+      "shape": "refraction"
+    }
+  },
+  {
+    "id": "phys-freefall",
+    "kind": "phys",
+    "subject": "physics",
+    "grade": "高一",
+    "name": "自由落体运动（真 3D）",
+    "kw": "自由落体 重力加速度",
+    "desc": "自由落体：竖直下落，高度标尺读数，h=½gt²",
+    "formula": "h=½gt²，v=gt",
+    "point": "考点：自由落体运动（必修一·匀变速直线运动）",
+    "q": "自由落体运动",
+    "engine": "scenekit",
+    "params": [
+      {
+        "k": "h",
+        "label": "下落高度 h (m)",
+        "min": 5,
+        "max": 45,
+        "step": 1,
+        "def": 20
+      },
+      {
+        "k": "g",
+        "label": "重力加速度 g",
+        "min": 1,
+        "max": 20,
+        "step": 0.1,
+        "def": 9.8
+      }
+    ],
+    "data": {
+      "scene": "drop3d",
+      "steps": [
+        "① 调高度 h 与 g。",
+        "② 拖进程：小球竖直下落，读 t 与 v。",
+        "③ 换 h，验算 t=√(2h/g)。",
+        "④ 结论：自由落体与质量无关，v=gt。"
+      ]
+    }
+  },
+  {
+    "id": "phys-efield",
+    "kind": "phys",
+    "subject": "physics",
+    "grade": "高二",
+    "name": "点电荷电场（真 3D）",
+    "kw": "点电荷 电场强度 库仑定律",
+    "desc": "点电荷电场：电场线沿径向向外辐射，E=kQ/r²",
+    "formula": "E = kQ/r²，k = 9.0×10⁹ N·m²/C²",
+    "point": "考点：电场强度（必修三·电场强度）",
+    "q": "点电荷电场",
+    "engine": "scenekit",
+    "params": [
+      {
+        "k": "Q",
+        "label": "电荷量 Q (×10⁻⁶ C)",
+        "min": 1,
+        "max": 10,
+        "step": 1,
+        "def": 2
+      },
+      {
+        "k": "r",
+        "label": "距离 r (m)",
+        "min": 0.1,
+        "max": 1.0,
+        "step": 0.05,
+        "def": 0.5
+      }
+    ],
+    "data": {
+      "scene": "efield3d",
+      "steps": [
+        "① 调电荷量 Q 与距离 r。",
+        "② 看径向电场线与试探电荷处的场强矢量。",
+        "③ 读 E=kQ/r²。",
+        "④ 等势面是以 +Q 为圆心的同心圆。"
+      ]
+    }
+  }
+]
