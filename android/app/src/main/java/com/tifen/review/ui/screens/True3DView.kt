@@ -556,9 +556,9 @@ private class MeshBuilder {
         for (i in 0 until seg) {
             val a0 = 2 * PI * i / seg; val a1 = 2 * PI * (i + 1) / seg
             fun ring(t: Double, s: Float): FloatArray {
-                val ox = (cos(t) * uxn + sin(t) * vxn) * r
-                val oy = (cos(t) * uyn + sin(t) * vyn) * r
-                val oz = (cos(t) * uzn + sin(t) * vzn) * r
+                val ox = ((cos(t) * uxn + sin(t) * vxn) * r).toFloat()
+                val oy = ((cos(t) * uyn + sin(t) * vyn) * r).toFloat()
+                val oz = ((cos(t) * uzn + sin(t) * vzn) * r).toFloat()
                 return floatArrayOf(mx + dx / 2 * s + ox, my + dy / 2 * s + oy, mz + dz / 2 * s + oz)
             }
             tri(ring(a0, -1f), ring(a1, -1f), ring(a1, 1f))
@@ -1070,7 +1070,6 @@ private class True3DRenderer : GLSurfaceView.Renderer {
         }
         return out
     }
-}
 
     // MARK: - v9.4 Lane D P0 返工（复核报告 §5.1；与 iOS 同一套装置与公式）
     // Android GL 层无 3D 钉住文字：元件名与读数放在下方读数面板（既有差异，见文件头）。
@@ -1640,6 +1639,7 @@ private class True3DRenderer : GLSurfaceView.Renderer {
         )
         return out
     }
+}
 
 // ---------------------------------------------------------------------
 // Compose 入口：GL 视图 + 实时读数 + 复合场数值输入

@@ -934,10 +934,10 @@ struct True3DSceneView: UIViewRepresentable {
         let f = True3D.frustumSphere(R: R, r: r, h: h)
         let y0: CGFloat = 0, y1 = CGFloat(h) * s
         if shape < 0.5 {
-            // 圆台：上下底圆柱 + 侧面用圆锥台（SCNCylinder 支持 topRadius/bottomRadius）
-            let body = SCNNode(geometry: SCNCylinder(topRadius: CGFloat(r) * s,
-                                                     bottomRadius: CGFloat(R) * s,
-                                                     height: CGFloat(h) * s))
+            // 圆台：上下底圆柱 + 侧面用圆锥台（SCNCone 支持 topRadius/bottomRadius）
+            let body = SCNNode(geometry: SCNCone(topRadius: CGFloat(r) * s,
+                                                  bottomRadius: CGFloat(R) * s,
+                                                  height: CGFloat(h) * s))
             body.geometry?.firstMaterial = mat(color, alpha: 0.85)
             body.position = SCNVector3(0, (y0 + y1) / 2, 0)
             parent.addChildNode(body)
@@ -1433,7 +1433,7 @@ struct True3DSceneView: UIViewRepresentable {
             // 滑动变阻器：线圈（5 个小圆环）+ 滑片（位置随 Rh 变化）
             let coil = SCNNode()
             for i in 0..<5 {
-                let ring = SCNNode(geometry: SCNTorus(ringRadius: 0.16, tubeRadius: 0.045))
+                let ring = SCNNode(geometry: SCNTorus(ringRadius: 0.16, pipeRadius: 0.045))
                 ring.geometry?.firstMaterial = mat(UIColor(red: 0.7, green: 0.7, blue: 0.75, alpha: 1))
                 ring.position = SCNVector3(Float(-0.8 + Double(i) * 0.2), 1.6, 0)
                 coil.addChildNode(ring)
@@ -1442,7 +1442,7 @@ struct True3DSceneView: UIViewRepresentable {
             let sliderX = -0.8 + 0.8 * (1 - Rh / 20.0)
             g.addChildNode(boxNode(0.1, 0.42, 0.1,
                                    color: UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)))
-            g.children.last?.position = SCNVector3(Float(sliderX), 1.6, 0)
+            g.childNodes.last?.position = SCNVector3(Float(sliderX), 1.6, 0)
             let lRh = labelNode("滑动变阻器 \(String(format: "%g", Rh))Ω", size: 0.12, kind: .number)
             lRh.position = SCNVector3(-1.1, 2.0, 0); g.addChildNode(lRh)
             g.addChildNode(resistorNode(center: SCNVector3(1.0, 1.6, 0), label: "R",
@@ -1553,7 +1553,7 @@ struct True3DSceneView: UIViewRepresentable {
             g.addChildNode(lf)
             let lr = labelNode("r=\(String(format: "%.2f", rReal))cm（示意比例）", size: 0.12,
                                kind: .number)
-            lr.position = SCNVector3(Float(cx) - 0.9, Float(cy) - rScene - 0.5, 0)
+            lr.position = SCNVector3(Float(cx) - 0.9, Float(cy) - Float(rScene) - 0.5, 0)
             g.addChildNode(lr)
         case "em-induction":
             // 条形磁铁进出线圈 + 灵敏电流计（人教版选必二 2.1 探究感应电流方向）
@@ -1564,7 +1564,7 @@ struct True3DSceneView: UIViewRepresentable {
             let magX = -3.4 + 1.8 * tri
             // 线圈：6 个圆环沿 x 轴排布（x = 0…1.5）
             for i in 0..<6 {
-                let ring = SCNNode(geometry: SCNTorus(ringRadius: 0.55, tubeRadius: 0.06))
+                let ring = SCNNode(geometry: SCNTorus(ringRadius: 0.55, pipeRadius: 0.06))
                 ring.geometry?.firstMaterial = mat(UIColor(red: 0.85, green: 0.6, blue: 0.25, alpha: 1))
                 ring.position = SCNVector3(Float(Double(i) * 0.3), 0, 0)
                 ring.eulerAngles = SCNVector3(0, Float.pi / 2, 0)
@@ -1745,15 +1745,15 @@ struct True3DSceneView: UIViewRepresentable {
         }
         // 物：蜡烛（圆柱 + 火焰）+ 虚像（半透明、缩小、正立，同侧）
         let candle = cylinderNode(r: 0.09, h: objH, color: UIColor(white: 0.95, alpha: 1))
-        candle.position = SCNVector3(Float(-uS), objH / 2, 0); g.addChildNode(candle)
+        candle.position = SCNVector3(Float(-uS), Float(objH) / 2, 0); g.addChildNode(candle)
         let flame = sphereNode(r: 0.09, color: UIColor(red: 1, green: 0.6, blue: 0.15, alpha: 1))
-        flame.position = SCNVector3(Float(-uS), objH + 0.1, 0); g.addChildNode(flame)
+        flame.position = SCNVector3(Float(-uS), Float(objH) + 0.1, 0); g.addChildNode(flame)
         let imgH = objH * CGFloat(m)
         let img = cylinderNode(r: 0.07, h: imgH,
                                color: UIColor(red: 1, green: 0.6, blue: 0.3, alpha: 1), alpha: 0.55)
-        img.position = SCNVector3(Float(-vS), imgH / 2, 0); g.addChildNode(img)
+        img.position = SCNVector3(Float(-vS), Float(imgH) / 2, 0); g.addChildNode(img)
         let li = labelNode("虚像（正立缩小）", size: 0.12, kind: .other)
-        li.position = SCNVector3(Float(-vS) - 0.55, imgH + 0.25, 0); g.addChildNode(li)
+        li.position = SCNVector3(Float(-vS) - 0.55, Float(imgH) + 0.25, 0); g.addChildNode(li)
         // 三条特殊光线：① 平行光 → 折射后反向延长线过物方焦点 F；
         // ② 射向像方焦点 F′ → 折射后平行；③ 过光心 O 直进
         let topY = Float(objH)
@@ -1804,7 +1804,7 @@ struct True3DSceneView: UIViewRepresentable {
             }
         }
         g.addChildNode(boxNode(4.4, 0.1, 1.6, color: UIColor(red: 0.16, green: 0.22, blue: 0.26, alpha: 1)))
-        g.children.last?.position = SCNVector3(0.4, -0.05, 0)
+        g.childNodes.last?.position = SCNVector3(0.4, -0.05, 0)
         // 下落轨迹（虚线感：等距小点）+ 小球（进程驱动：y = h − ½gt²）
         let t = progress * tTotal
         let yNow = max(h - 0.5 * gAcc * t * t, 0)
