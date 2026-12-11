@@ -1,1 +1,802 @@
-[{"id": "geo-atmos-circulation", "kind": "diagram", "subject": "geo", "grade": "高一", "name": "大气环流三圈环流", "kw": "三圈环流 信风带 西风带 极地东风带", "desc": "拖动滑杆，看低纬、中纬、高纬三圈环流", "formula": "低纬环流→中纬环流→高纬环流", "point": "考点：大气环流（必修一·大气）", "q": "大气环流三圈环流", "params": [{"k": "phase", "label": "阶段", "min": 0, "max": 4, "step": 1, "def": 2}], "data": {"svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>", "phases": ["低纬环流：赤道低气压带与副热带高气压带之间", "信风带：副热带高气压带吹向赤道", "中纬环流：副极地低气压带与副热带高气压带之间", "盛行西风带：副热带高气压带吹向副极地低气压带", "高纬环流：极地高气压带与副极地低气压带之间"], "readout": "当前：{{phaseName}}"}}, {"id": "geo-water-cycle", "kind": "diagram", "subject": "geo", "grade": "高一", "name": "水循环", "kw": "水循环 蒸发 降水 径流", "desc": "拖动滑杆，看蒸发、降水、地表径流与地下径流", "formula": "蒸发→降水→径流→下渗", "point": "考点：水循环（必修一·水）", "q": "水循环", "params": [{"k": "phase", "label": "阶段", "min": 0, "max": 4, "step": 1, "def": 2}], "data": {"svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>", "phases": ["蒸发：海洋与陆地水汽进入大气", "水汽输送：大气环流搬运水汽", "降水：水汽凝结降落到地表", "地表径流：沿地表流动汇入海洋", "下渗与地下径流：补给地下水"], "readout": "当前：{{phaseName}}"}}, {"id": "geo-monsoon", "kind": "diagram", "subject": "geo", "grade": "高一", "name": "季风成因", "kw": "季风 海陆热力性质差异 气压带风带", "desc": "拖动滑杆，看冬夏季风方向转换与成因", "formula": "冬季风→夏季风", "point": "考点：季风环流（必修一·大气）", "q": "季风成因", "params": [{"k": "phase", "label": "阶段", "min": 0, "max": 4, "step": 1, "def": 2}], "data": {"svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>", "phases": ["海陆热力性质差异是季风主因", "冬季：陆地冷高压，吹冬季风", "夏季：陆地热低压，吹夏季风", "东亚季风最典型", "气压带风带的季节移动也影响季风"], "readout": "当前：{{phaseName}}"}}, {"id": "geo-plate", "kind": "diagram", "subject": "geo", "grade": "高一", "name": "板块运动", "kw": "板块 边界 地震 火山", "desc": "拖动滑杆，看板块张裂、碰撞与边界类型", "formula": "张裂→碰撞→边界", "point": "考点：板块构造（必修一·地球的圈层结构）", "q": "板块运动", "params": [{"k": "phase", "label": "阶段", "min": 0, "max": 4, "step": 1, "def": 2}], "data": {"svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>", "phases": ["全球岩石圈分为六大板块", "板块内部相对稳定，边界活跃", "张裂边界：形成裂谷与新海洋", "碰撞边界：形成山脉与海沟", "环太平洋与地中海—喜马拉雅地震带"], "readout": "当前：{{phaseName}}"}}, {"id": "geo-rock-cycle", "kind": "diagram", "subject": "geo", "grade": "高一", "name": "岩石圈物质循环", "kw": "岩石循环 岩浆岩 沉积岩 变质岩", "desc": "拖动滑杆，看三大类岩石的相互转化", "formula": "岩浆→岩浆岩→沉积岩/变质岩→岩浆", "point": "考点：岩石圈物质循环（必修一·地表形态的塑造）", "q": "岩石圈物质循环", "params": [{"k": "phase", "label": "阶段", "min": 0, "max": 4, "step": 1, "def": 2}], "data": {"svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>", "phases": ["岩浆冷却凝固形成岩浆岩", "岩浆岩风化、搬运、沉积形成沉积岩", "沉积岩与岩浆岩变质形成变质岩", "各类岩石熔融再生成岩浆", "循环往复，物质不灭"], "readout": "当前：{{phaseName}}"}}, {"id": "geo-ocean-current", "kind": "diagram", "subject": "geo", "grade": "高一", "name": "世界洋流分布", "kw": "洋流 暖流 寒流 风海流", "desc": "拖动滑杆，看各大洋洋流的分布与流向", "formula": "北半球顺时针、南半球逆时针", "point": "考点：洋流（必修一·水）", "q": "世界洋流分布", "params": [{"k": "phase", "label": "阶段", "min": 0, "max": 4, "step": 1, "def": 2}], "data": {"svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>", "phases": ["洋流主要由盛行风推动", "北半球中低纬：顺时针大洋环流", "南半球中低纬：逆时针大洋环流", "北半球中高纬：逆时针大洋环流", "暖流增温增湿，寒流降温减湿"], "readout": "当前：{{phaseName}}"}}, {"id": "geo-pressure-wind", "kind": "diagram", "subject": "geo", "grade": "高一", "name": "等压线与风", "kw": "等压线 气压梯度力 风向", "desc": "拖动滑杆，看气压梯度力、地转偏向力与摩擦力对风向的影响", "formula": "气压梯度力→地转偏向力→摩擦力", "point": "考点：大气的水平运动（必修一·大气）", "q": "等压线与风", "params": [{"k": "phase", "label": "阶段", "min": 0, "max": 4, "step": 1, "def": 2}], "data": {"svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>", "phases": ["气压梯度力：由高压指向低压", "高空风：与等压线平行", "近地面风：斜穿等压线", "北半球风向右偏，南半球向左偏", "等压线越密，风力越大"], "readout": "当前：{{phaseName}}"}}, {"id": "geo-front-cyclone", "kind": "diagram", "subject": "geo", "grade": "高一", "name": "锋面与气旋", "kw": "锋面 冷锋 暖锋 气旋", "desc": "拖动滑杆，看冷锋、暖锋过境与气旋的天气", "formula": "冷锋→暖锋→气旋", "point": "考点：常见天气系统（必修一·大气）", "q": "锋面与气旋", "params": [{"k": "phase", "label": "阶段", "min": 0, "max": 4, "step": 1, "def": 2}], "data": {"svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>", "phases": ["冷锋过境：降温、大风、降水", "冷锋过境后：气温下降，气压上升", "暖锋过境：连续性降水", "暖锋过境后：气温上升，气压下降", "气旋：低气压中心，中心气流上升，多阴雨"], "readout": "当前：{{phaseName}}"}}, {"id": "geo-river-landform", "kind": "diagram", "subject": "geo", "grade": "高一", "name": "河流地貌", "kw": "河流 侵蚀 沉积 冲积平原", "desc": "拖动滑杆，看河流上中下游的侵蚀与沉积地貌", "formula": "上游侵蚀→中游搬运→下游沉积", "point": "考点：河流地貌（必修一·地表形态的塑造）", "q": "河流地貌", "params": [{"k": "phase", "label": "阶段", "min": 0, "max": 4, "step": 1, "def": 2}], "data": {"svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>", "phases": ["上游：以下切侵蚀为主，形成 V 形谷", "中游：侵蚀与沉积并存", "下游：以沉积为主，形成冲积平原", "河口：形成三角洲", "曲流：凹岸侵蚀，凸岸沉积"], "readout": "当前：{{phaseName}}"}}, {"id": "geo-seawater", "kind": "diagram", "subject": "geo", "grade": "高一", "name": "海水运动", "kw": "海浪 潮汐 洋流", "desc": "拖动滑杆，看海浪、潮汐与洋流三种海水运动形式", "formula": "海浪→潮汐→洋流", "point": "考点：海水运动（必修一·水）", "q": "海水运动", "params": [{"k": "phase", "label": "阶段", "min": 0, "max": 4, "step": 1, "def": 2}], "data": {"svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>", "phases": ["海浪：风力作用形成的波浪", "潮汐：月球与太阳引力引起的海水周期性涨落", "洋流：海水沿固定方向的大规模流动", "潮汐能可开发利用", "洋流影响气候与航运"], "readout": "当前：{{phaseName}}"}}, {"id": "geo-soil", "kind": "diagram", "subject": "geo", "grade": "高一", "name": "土壤形成", "kw": "土壤 成土因素 土壤剖面", "desc": "拖动滑杆，看成土母质、气候、生物等因素形成土壤", "formula": "母质→气候→生物→时间→地形", "point": "考点：土壤（必修一·土壤）", "q": "土壤形成", "params": [{"k": "phase", "label": "阶段", "min": 0, "max": 4, "step": 1, "def": 2}], "data": {"svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>", "phases": ["成土母质：土壤的物质基础", "气候：影响风化与有机质分解", "生物：提供有机质", "时间：土壤发育的时长", "地形：影响水热条件与物质迁移"], "readout": "当前：{{phaseName}}"}}, {"id": "geo-population", "kind": "diagram", "subject": "geo", "grade": "高二", "name": "人口增长模式", "kw": "人口增长 出生率 死亡率 自然增长率", "desc": "拖动滑杆，看原始型、传统型与现代型人口增长模式", "formula": "原始型→传统型→现代型", "point": "考点：人口增长模式（必修二·人口）", "q": "人口增长模式", "params": [{"k": "phase", "label": "阶段", "min": 0, "max": 4, "step": 1, "def": 2}], "data": {"svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>", "phases": ["原始型：高出生率、高死亡率、低增长率", "传统型：高出生率、低死亡率、高增长率", "现代型：低出生率、低死亡率、低增长率", "人口增长模式转变与生产力发展相关", "我国已进入现代型"], "readout": "当前：{{phaseName}}"}}]
+[
+ {
+  "id": "geo-atmos-circulation",
+  "kind": "diagram",
+  "subject": "geo",
+  "grade": "高一",
+  "name": "大气环流三圈环流",
+  "kw": "三圈环流 信风带 西风带 极地东风带",
+  "desc": "拖动滑杆，看低纬、中纬、高纬三圈环流",
+  "formula": "低纬环流→中纬环流→高纬环流",
+  "point": "考点：大气环流（必修一·大气）",
+  "q": "大气环流三圈环流",
+  "params": [
+   {
+    "k": "phase",
+    "label": "阶段",
+    "min": 0,
+    "max": 4,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "speed",
+    "label": "播放速度 (×)",
+    "min": 0.5,
+    "max": 2,
+    "step": 0.5,
+    "def": 1
+   }
+  ],
+  "data": {
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>",
+   "phases": [
+    "低纬环流：赤道低气压带与副热带高气压带之间",
+    "信风带：副热带高气压带吹向赤道",
+    "中纬环流：副极地低气压带与副热带高气压带之间",
+    "盛行西风带：副热带高气压带吹向副极地低气压带",
+    "高纬环流：极地高气压带与副极地低气压带之间"
+   ],
+   "readout": "当前：{{phaseName}}",
+   "scene": "atmosphere",
+   "steps": [
+    "第1阶段：低纬环流：赤道低气压带与副热带高气压带之间",
+    "第2阶段：信风带：副热带高气压带吹向赤道",
+    "第3阶段：中纬环流：副极地低气压带与副热带高气压带之间",
+    "第4阶段：盛行西风带：副热带高气压带吹向副极地低气压带",
+    "第5阶段：高纬环流：极地高气压带与副极地低气压带之间",
+    "拖动阶段滑杆与播放进程，对照现象文案逐段核对。"
+   ]
+  }
+ },
+ {
+  "id": "geo-water-cycle",
+  "kind": "diagram",
+  "subject": "geo",
+  "grade": "高一",
+  "name": "水循环",
+  "kw": "水循环 蒸发 降水 径流",
+  "desc": "拖动滑杆，看蒸发、降水、地表径流与地下径流",
+  "formula": "蒸发→降水→径流→下渗",
+  "point": "考点：水循环（必修一·水）",
+  "q": "水循环",
+  "params": [
+   {
+    "k": "phase",
+    "label": "阶段",
+    "min": 0,
+    "max": 4,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "speed",
+    "label": "播放速度 (×)",
+    "min": 0.5,
+    "max": 2,
+    "step": 0.5,
+    "def": 1
+   }
+  ],
+  "data": {
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>",
+   "phases": [
+    "蒸发：海洋与陆地水汽进入大气",
+    "水汽输送：大气环流搬运水汽",
+    "降水：水汽凝结降落到地表",
+    "地表径流：沿地表流动汇入海洋",
+    "下渗与地下径流：补给地下水"
+   ],
+   "readout": "当前：{{phaseName}}",
+   "scene": "water",
+   "steps": [
+    "第1阶段：蒸发：海洋与陆地水汽进入大气",
+    "第2阶段：水汽输送：大气环流搬运水汽",
+    "第3阶段：降水：水汽凝结降落到地表",
+    "第4阶段：地表径流：沿地表流动汇入海洋",
+    "第5阶段：下渗与地下径流：补给地下水",
+    "拖动阶段滑杆与播放进程，对照现象文案逐段核对。"
+   ]
+  }
+ },
+ {
+  "id": "geo-monsoon",
+  "kind": "diagram",
+  "subject": "geo",
+  "grade": "高一",
+  "name": "季风成因",
+  "kw": "季风 海陆热力性质差异 气压带风带",
+  "desc": "拖动滑杆，看冬夏季风方向转换与成因",
+  "formula": "冬季风→夏季风",
+  "point": "考点：季风环流（必修一·大气）",
+  "q": "季风成因",
+  "params": [
+   {
+    "k": "phase",
+    "label": "阶段",
+    "min": 0,
+    "max": 4,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "speed",
+    "label": "播放速度 (×)",
+    "min": 0.5,
+    "max": 2,
+    "step": 0.5,
+    "def": 1
+   }
+  ],
+  "data": {
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>",
+   "phases": [
+    "海陆热力性质差异是季风主因",
+    "冬季：陆地冷高压，吹冬季风",
+    "夏季：陆地热低压，吹夏季风",
+    "东亚季风最典型",
+    "气压带风带的季节移动也影响季风"
+   ],
+   "readout": "当前：{{phaseName}}",
+   "scene": "atmosphere",
+   "steps": [
+    "第1阶段：海陆热力性质差异是季风主因",
+    "第2阶段：冬季：陆地冷高压，吹冬季风",
+    "第3阶段：夏季：陆地热低压，吹夏季风",
+    "第4阶段：东亚季风最典型",
+    "第5阶段：气压带风带的季节移动也影响季风",
+    "拖动阶段滑杆与播放进程，对照现象文案逐段核对。"
+   ]
+  }
+ },
+ {
+  "id": "geo-plate",
+  "kind": "diagram",
+  "subject": "geo",
+  "grade": "高一",
+  "name": "板块运动",
+  "kw": "板块 边界 地震 火山",
+  "desc": "拖动滑杆，看板块张裂、碰撞与边界类型",
+  "formula": "张裂→碰撞→边界",
+  "point": "考点：板块构造（必修一·地球的圈层结构）",
+  "q": "板块运动",
+  "params": [
+   {
+    "k": "phase",
+    "label": "阶段",
+    "min": 0,
+    "max": 4,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "speed",
+    "label": "播放速度 (×)",
+    "min": 0.5,
+    "max": 2,
+    "step": 0.5,
+    "def": 1
+   }
+  ],
+  "data": {
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>",
+   "phases": [
+    "全球岩石圈分为六大板块",
+    "板块内部相对稳定，边界活跃",
+    "张裂边界：形成裂谷与新海洋",
+    "碰撞边界：形成山脉与海沟",
+    "环太平洋与地中海—喜马拉雅地震带"
+   ],
+   "readout": "当前：{{phaseName}}",
+   "scene": "mountain",
+   "steps": [
+    "第1阶段：全球岩石圈分为六大板块",
+    "第2阶段：板块内部相对稳定，边界活跃",
+    "第3阶段：张裂边界：形成裂谷与新海洋",
+    "第4阶段：碰撞边界：形成山脉与海沟",
+    "第5阶段：环太平洋与地中海—喜马拉雅地震带",
+    "拖动阶段滑杆与播放进程，对照现象文案逐段核对。"
+   ]
+  }
+ },
+ {
+  "id": "geo-rock-cycle",
+  "kind": "diagram",
+  "subject": "geo",
+  "grade": "高一",
+  "name": "岩石圈物质循环",
+  "kw": "岩石循环 岩浆岩 沉积岩 变质岩",
+  "desc": "拖动滑杆，看三大类岩石的相互转化",
+  "formula": "岩浆→岩浆岩→沉积岩/变质岩→岩浆",
+  "point": "考点：岩石圈物质循环（必修一·地表形态的塑造）",
+  "q": "岩石圈物质循环",
+  "params": [
+   {
+    "k": "phase",
+    "label": "阶段",
+    "min": 0,
+    "max": 4,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "speed",
+    "label": "播放速度 (×)",
+    "min": 0.5,
+    "max": 2,
+    "step": 0.5,
+    "def": 1
+   }
+  ],
+  "data": {
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>",
+   "phases": [
+    "岩浆冷却凝固形成岩浆岩",
+    "岩浆岩风化、搬运、沉积形成沉积岩",
+    "沉积岩与岩浆岩变质形成变质岩",
+    "各类岩石熔融再生成岩浆",
+    "循环往复，物质不灭"
+   ],
+   "readout": "当前：{{phaseName}}",
+   "scene": "mountain",
+   "steps": [
+    "第1阶段：岩浆冷却凝固形成岩浆岩",
+    "第2阶段：岩浆岩风化、搬运、沉积形成沉积岩",
+    "第3阶段：沉积岩与岩浆岩变质形成变质岩",
+    "第4阶段：各类岩石熔融再生成岩浆",
+    "第5阶段：循环往复，物质不灭",
+    "拖动阶段滑杆与播放进程，对照现象文案逐段核对。"
+   ]
+  }
+ },
+ {
+  "id": "geo-ocean-current",
+  "kind": "diagram",
+  "subject": "geo",
+  "grade": "高一",
+  "name": "世界洋流分布",
+  "kw": "洋流 暖流 寒流 风海流",
+  "desc": "拖动滑杆，看各大洋洋流的分布与流向",
+  "formula": "北半球顺时针、南半球逆时针",
+  "point": "考点：洋流（必修一·水）",
+  "q": "世界洋流分布",
+  "params": [
+   {
+    "k": "phase",
+    "label": "阶段",
+    "min": 0,
+    "max": 4,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "speed",
+    "label": "播放速度 (×)",
+    "min": 0.5,
+    "max": 2,
+    "step": 0.5,
+    "def": 1
+   }
+  ],
+  "data": {
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>",
+   "phases": [
+    "洋流主要由盛行风推动",
+    "北半球中低纬：顺时针大洋环流",
+    "南半球中低纬：逆时针大洋环流",
+    "北半球中高纬：逆时针大洋环流",
+    "暖流增温增湿，寒流降温减湿"
+   ],
+   "readout": "当前：{{phaseName}}",
+   "scene": "globe",
+   "steps": [
+    "第1阶段：洋流主要由盛行风推动",
+    "第2阶段：北半球中低纬：顺时针大洋环流",
+    "第3阶段：南半球中低纬：逆时针大洋环流",
+    "第4阶段：北半球中高纬：逆时针大洋环流",
+    "第5阶段：暖流增温增湿，寒流降温减湿",
+    "拖动阶段滑杆与播放进程，对照现象文案逐段核对。"
+   ]
+  }
+ },
+ {
+  "id": "geo-pressure-wind",
+  "kind": "diagram",
+  "subject": "geo",
+  "grade": "高一",
+  "name": "等压线与风",
+  "kw": "等压线 气压梯度力 风向",
+  "desc": "拖动滑杆，看气压梯度力、地转偏向力与摩擦力对风向的影响",
+  "formula": "气压梯度力→地转偏向力→摩擦力",
+  "point": "考点：大气的水平运动（必修一·大气）",
+  "q": "等压线与风",
+  "params": [
+   {
+    "k": "phase",
+    "label": "阶段",
+    "min": 0,
+    "max": 4,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "speed",
+    "label": "播放速度 (×)",
+    "min": 0.5,
+    "max": 2,
+    "step": 0.5,
+    "def": 1
+   }
+  ],
+  "data": {
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>",
+   "phases": [
+    "气压梯度力：由高压指向低压",
+    "高空风：与等压线平行",
+    "近地面风：斜穿等压线",
+    "北半球风向右偏，南半球向左偏",
+    "等压线越密，风力越大"
+   ],
+   "readout": "当前：{{phaseName}}",
+   "scene": "atmosphere",
+   "steps": [
+    "第1阶段：气压梯度力：由高压指向低压",
+    "第2阶段：高空风：与等压线平行",
+    "第3阶段：近地面风：斜穿等压线",
+    "第4阶段：北半球风向右偏，南半球向左偏",
+    "第5阶段：等压线越密，风力越大",
+    "拖动阶段滑杆与播放进程，对照现象文案逐段核对。"
+   ]
+  }
+ },
+ {
+  "id": "geo-front-cyclone",
+  "kind": "diagram",
+  "subject": "geo",
+  "grade": "高一",
+  "name": "锋面与气旋",
+  "kw": "锋面 冷锋 暖锋 气旋",
+  "desc": "拖动滑杆，看冷锋、暖锋过境与气旋的天气",
+  "formula": "冷锋→暖锋→气旋",
+  "point": "考点：常见天气系统（必修一·大气）",
+  "q": "锋面与气旋",
+  "params": [
+   {
+    "k": "phase",
+    "label": "阶段",
+    "min": 0,
+    "max": 4,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "speed",
+    "label": "播放速度 (×)",
+    "min": 0.5,
+    "max": 2,
+    "step": 0.5,
+    "def": 1
+   }
+  ],
+  "data": {
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>",
+   "phases": [
+    "冷锋过境：降温、大风、降水",
+    "冷锋过境后：气温下降，气压上升",
+    "暖锋过境：连续性降水",
+    "暖锋过境后：气温上升，气压下降",
+    "气旋：低气压中心，中心气流上升，多阴雨"
+   ],
+   "readout": "当前：{{phaseName}}",
+   "scene": "atmosphere",
+   "steps": [
+    "第1阶段：冷锋过境：降温、大风、降水",
+    "第2阶段：冷锋过境后：气温下降，气压上升",
+    "第3阶段：暖锋过境：连续性降水",
+    "第4阶段：暖锋过境后：气温上升，气压下降",
+    "第5阶段：气旋：低气压中心，中心气流上升，多阴雨",
+    "拖动阶段滑杆与播放进程，对照现象文案逐段核对。"
+   ]
+  }
+ },
+ {
+  "id": "geo-river-landform",
+  "kind": "diagram",
+  "subject": "geo",
+  "grade": "高一",
+  "name": "河流地貌",
+  "kw": "河流 侵蚀 沉积 冲积平原",
+  "desc": "拖动滑杆，看河流上中下游的侵蚀与沉积地貌",
+  "formula": "上游侵蚀→中游搬运→下游沉积",
+  "point": "考点：河流地貌（必修一·地表形态的塑造）",
+  "q": "河流地貌",
+  "params": [
+   {
+    "k": "phase",
+    "label": "阶段",
+    "min": 0,
+    "max": 4,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "speed",
+    "label": "播放速度 (×)",
+    "min": 0.5,
+    "max": 2,
+    "step": 0.5,
+    "def": 1
+   }
+  ],
+  "data": {
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>",
+   "phases": [
+    "上游：以下切侵蚀为主，形成 V 形谷",
+    "中游：侵蚀与沉积并存",
+    "下游：以沉积为主，形成冲积平原",
+    "河口：形成三角洲",
+    "曲流：凹岸侵蚀，凸岸沉积"
+   ],
+   "readout": "当前：{{phaseName}}",
+   "scene": "mountain",
+   "steps": [
+    "第1阶段：上游：以下切侵蚀为主，形成 V 形谷",
+    "第2阶段：中游：侵蚀与沉积并存",
+    "第3阶段：下游：以沉积为主，形成冲积平原",
+    "第4阶段：河口：形成三角洲",
+    "第5阶段：曲流：凹岸侵蚀，凸岸沉积",
+    "拖动阶段滑杆与播放进程，对照现象文案逐段核对。"
+   ]
+  }
+ },
+ {
+  "id": "geo-seawater",
+  "kind": "diagram",
+  "subject": "geo",
+  "grade": "高一",
+  "name": "海水运动",
+  "kw": "海浪 潮汐 洋流",
+  "desc": "拖动滑杆，看海浪、潮汐与洋流三种海水运动形式",
+  "formula": "海浪→潮汐→洋流",
+  "point": "考点：海水运动（必修一·水）",
+  "q": "海水运动",
+  "params": [
+   {
+    "k": "phase",
+    "label": "阶段",
+    "min": 0,
+    "max": 4,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "speed",
+    "label": "播放速度 (×)",
+    "min": 0.5,
+    "max": 2,
+    "step": 0.5,
+    "def": 1
+   }
+  ],
+  "data": {
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>",
+   "phases": [
+    "海浪：风力作用形成的波浪",
+    "潮汐：月球与太阳引力引起的海水周期性涨落",
+    "洋流：海水沿固定方向的大规模流动",
+    "潮汐能可开发利用",
+    "洋流影响气候与航运"
+   ],
+   "readout": "当前：{{phaseName}}",
+   "scene": "water",
+   "steps": [
+    "第1阶段：海浪：风力作用形成的波浪",
+    "第2阶段：潮汐：月球与太阳引力引起的海水周期性涨落",
+    "第3阶段：洋流：海水沿固定方向的大规模流动",
+    "第4阶段：潮汐能可开发利用",
+    "第5阶段：洋流影响气候与航运",
+    "拖动阶段滑杆与播放进程，对照现象文案逐段核对。"
+   ]
+  }
+ },
+ {
+  "id": "geo-soil",
+  "kind": "diagram",
+  "subject": "geo",
+  "grade": "高一",
+  "name": "土壤形成",
+  "kw": "土壤 成土因素 土壤剖面",
+  "desc": "拖动滑杆，看成土母质、气候、生物等因素形成土壤",
+  "formula": "母质→气候→生物→时间→地形",
+  "point": "考点：土壤（必修一·土壤）",
+  "q": "土壤形成",
+  "params": [
+   {
+    "k": "phase",
+    "label": "阶段",
+    "min": 0,
+    "max": 4,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "speed",
+    "label": "播放速度 (×)",
+    "min": 0.5,
+    "max": 2,
+    "step": 0.5,
+    "def": 1
+   }
+  ],
+  "data": {
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>",
+   "phases": [
+    "成土母质：土壤的物质基础",
+    "气候：影响风化与有机质分解",
+    "生物：提供有机质",
+    "时间：土壤发育的时长",
+    "地形：影响水热条件与物质迁移"
+   ],
+   "readout": "当前：{{phaseName}}",
+   "scene": "mountain",
+   "steps": [
+    "第1阶段：成土母质：土壤的物质基础",
+    "第2阶段：气候：影响风化与有机质分解",
+    "第3阶段：生物：提供有机质",
+    "第4阶段：时间：土壤发育的时长",
+    "第5阶段：地形：影响水热条件与物质迁移",
+    "拖动阶段滑杆与播放进程，对照现象文案逐段核对。"
+   ]
+  }
+ },
+ {
+  "id": "geo-population",
+  "kind": "diagram",
+  "subject": "geo",
+  "grade": "高二",
+  "name": "人口增长模式",
+  "kw": "人口增长 出生率 死亡率 自然增长率",
+  "desc": "拖动滑杆，看原始型、传统型与现代型人口增长模式",
+  "formula": "原始型→传统型→现代型",
+  "point": "考点：人口增长模式（必修二·人口）",
+  "q": "人口增长模式",
+  "params": [
+   {
+    "k": "phase",
+    "label": "阶段",
+    "min": 0,
+    "max": 4,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "speed",
+    "label": "播放速度 (×)",
+    "min": 0.5,
+    "max": 2,
+    "step": 0.5,
+    "def": 1
+   }
+  ],
+  "data": {
+   "svg": "<svg viewBox='0 0 300 180' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='280' height='160' rx='12' fill='#eef4ff' stroke='#2F6FED'/><circle cx='150' cy='70' r='34' fill='#ffffff' stroke='#2F6FED' stroke-width='2'/><text x='150' y='76' text-anchor='middle' font-size='16' fill='#1A2333'>模型</text><text x='150' y='130' text-anchor='middle' font-size='15' fill='#1A2333'>{{phaseName}}</text></svg>",
+   "phases": [
+    "原始型：高出生率、高死亡率、低增长率",
+    "传统型：高出生率、低死亡率、高增长率",
+    "现代型：低出生率、低死亡率、低增长率",
+    "人口增长模式转变与生产力发展相关",
+    "我国已进入现代型"
+   ],
+   "readout": "当前：{{phaseName}}",
+   "scene": "globe",
+   "steps": [
+    "第1阶段：原始型：高出生率、高死亡率、低增长率",
+    "第2阶段：传统型：高出生率、低死亡率、高增长率",
+    "第3阶段：现代型：低出生率、低死亡率、低增长率",
+    "第4阶段：人口增长模式转变与生产力发展相关",
+    "第5阶段：我国已进入现代型",
+    "拖动阶段滑杆与播放进程，对照现象文案逐段核对。"
+   ]
+  }
+ },
+ {
+  "id": "geo-rotation",
+  "kind": "diagram",
+  "subject": "geo",
+  "grade": "高一",
+  "name": "地球自转",
+  "kw": "地球自转 自转方向 昼夜交替",
+  "desc": "地球自西向东自转，周期约 24 小时，产生昼夜交替与地方时差异",
+  "formula": "自转周期约 24 小时",
+  "point": "考点：地球自转（必修一·地球运动）",
+  "q": "地球自转",
+  "params": [
+   {
+    "k": "phase",
+    "label": "阶段",
+    "min": 0,
+    "max": 4,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "speed",
+    "label": "播放速度 (×)",
+    "min": 0.5,
+    "max": 2,
+    "step": 0.5,
+    "def": 1
+   }
+  ],
+  "data": {
+   "svg": "",
+   "phases": [
+    "① 地球自西向东绕地轴旋转",
+    "② 晨昏线：昼半球与夜半球的分界线",
+    "③ 昼夜交替：同一地点昼夜循环约 24 小时",
+    "④ 地方时：经度每差 15°，地方时差 1 小时",
+    "⑤ 地转偏向力：北半球右偏，南半球左偏"
+   ],
+   "readout": "当前阶段：{{phaseName}}",
+   "scene": "globe",
+   "steps": [
+    "第1阶段：① 地球自西向东绕地轴旋转",
+    "第2阶段：② 晨昏线：昼半球与夜半球的分界线",
+    "第3阶段：③ 昼夜交替：同一地点昼夜循环约 24 小时",
+    "第4阶段：④ 地方时：经度每差 15°，地方时差 1 小时",
+    "第5阶段：⑤ 地转偏向力：北半球右偏，南半球左偏",
+    "拖动阶段滑杆与播放进程，对照现象文案逐段核对。"
+   ]
+  }
+ },
+ {
+  "id": "geo-revolution",
+  "kind": "diagram",
+  "subject": "geo",
+  "grade": "高一",
+  "name": "地球公转与四季",
+  "kw": "地球公转 黄赤交角 四季",
+  "desc": "地球绕太阳公转，黄赤交角 23°26′，太阳直射点回归移动形成四季",
+  "formula": "黄赤交角 23°26′",
+  "point": "考点：地球公转与四季（必修一·地球运动）",
+  "q": "地球公转与四季",
+  "params": [
+   {
+    "k": "phase",
+    "label": "阶段",
+    "min": 0,
+    "max": 4,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "speed",
+    "label": "播放速度 (×)",
+    "min": 0.5,
+    "max": 2,
+    "step": 0.5,
+    "def": 1
+   }
+  ],
+  "data": {
+   "svg": "",
+   "phases": [
+    "① 春分（3 月 21 日前后）：太阳直射赤道，全球昼夜等长",
+    "② 夏至（6 月 22 日前后）：太阳直射北回归线，北半球昼最长",
+    "③ 秋分（9 月 23 日前后）：太阳直射赤道，全球昼夜等长",
+    "④ 冬至（12 月 22 日前后）：太阳直射南回归线，北半球昼最短",
+    "⑤ 直射点在南北回归线之间回归移动，四季更替"
+   ],
+   "readout": "当前阶段：{{phaseName}}",
+   "scene": "globe",
+   "steps": [
+    "第1阶段：① 春分（3 月 21 日前后）：太阳直射赤道，全球昼夜等长",
+    "第2阶段：② 夏至（6 月 22 日前后）：太阳直射北回归线，北半球昼最长",
+    "第3阶段：③ 秋分（9 月 23 日前后）：太阳直射赤道，全球昼夜等长",
+    "第4阶段：④ 冬至（12 月 22 日前后）：太阳直射南回归线，北半球昼最短",
+    "第5阶段：⑤ 直射点在南北回归线之间回归移动，四季更替",
+    "拖动阶段滑杆与播放进程，对照现象文案逐段核对。"
+   ]
+  }
+ },
+ {
+  "id": "geo-daylength",
+  "kind": "diagram",
+  "subject": "geo",
+  "grade": "高一",
+  "name": "昼夜长短变化",
+  "kw": "昼夜长短 太阳直射点 纬度",
+  "desc": "太阳直射点所在的半球昼长夜短，纬度越高昼夜长短变化幅度越大",
+  "formula": "昼长夜短/昼短夜长",
+  "point": "考点：昼夜长短变化（必修一·地球运动）",
+  "q": "昼夜长短变化",
+  "params": [
+   {
+    "k": "phase",
+    "label": "阶段",
+    "min": 0,
+    "max": 4,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "speed",
+    "label": "播放速度 (×)",
+    "min": 0.5,
+    "max": 2,
+    "step": 0.5,
+    "def": 1
+   }
+  ],
+  "data": {
+   "svg": "",
+   "phases": [
+    "① 太阳直射北半球：北半球昼长夜短",
+    "② 夏至：北极圈内出现极昼，昼长达全年最大",
+    "③ 太阳直射赤道：全球昼夜等长",
+    "④ 太阳直射南半球：北半球昼短夜长",
+    "⑤ 冬至：北极圈内出现极夜，昼长达全年最小"
+   ],
+   "readout": "当前阶段：{{phaseName}}",
+   "scene": "globe",
+   "steps": [
+    "第1阶段：① 太阳直射北半球：北半球昼长夜短",
+    "第2阶段：② 夏至：北极圈内出现极昼，昼长达全年最大",
+    "第3阶段：③ 太阳直射赤道：全球昼夜等长",
+    "第4阶段：④ 太阳直射南半球：北半球昼短夜长",
+    "第5阶段：⑤ 冬至：北极圈内出现极夜，昼长达全年最小",
+    "拖动阶段滑杆与播放进程，对照现象文案逐段核对。"
+   ]
+  }
+ },
+ {
+  "id": "geo-climate",
+  "kind": "diagram",
+  "subject": "geo",
+  "grade": "高一",
+  "name": "世界气候类型",
+  "kw": "气候类型 气温 降水",
+  "desc": "按气温与降水组合划分：热带雨林、热带季风、温带季风、地中海、温带海洋性等",
+  "formula": "气温+降水组合",
+  "point": "考点：世界气候类型（必修一·大气/必修二·区域）",
+  "q": "世界气候类型",
+  "params": [
+   {
+    "k": "phase",
+    "label": "阶段",
+    "min": 0,
+    "max": 4,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "speed",
+    "label": "播放速度 (×)",
+    "min": 0.5,
+    "max": 2,
+    "step": 0.5,
+    "def": 1
+   }
+  ],
+  "data": {
+   "svg": "",
+   "phases": [
+    "① 热带雨林气候：全年高温多雨",
+    "② 热带季风气候：全年高温，分旱雨两季",
+    "③ 温带季风气候：夏季高温多雨，冬季寒冷干燥",
+    "④ 地中海气候：夏季炎热干燥，冬季温和多雨",
+    "⑤ 温带海洋性气候：全年温和多雨，气温年较差小"
+   ],
+   "readout": "当前阶段：{{phaseName}}",
+   "scene": "globe",
+   "steps": [
+    "第1阶段：① 热带雨林气候：全年高温多雨",
+    "第2阶段：② 热带季风气候：全年高温，分旱雨两季",
+    "第3阶段：③ 温带季风气候：夏季高温多雨，冬季寒冷干燥",
+    "第4阶段：④ 地中海气候：夏季炎热干燥，冬季温和多雨",
+    "第5阶段：⑤ 温带海洋性气候：全年温和多雨，气温年较差小",
+    "拖动阶段滑杆与播放进程，对照现象文案逐段核对。"
+   ]
+  }
+ }
+]

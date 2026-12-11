@@ -53,6 +53,7 @@ import com.tifen.review.ui.glassCardBorder
 import com.tifen.review.ui.glassCardColors
 import kotlin.math.PI
 import kotlin.math.abs
+import kotlin.math.acos
 import kotlin.math.cos
 import kotlin.math.exp
 import kotlin.math.ln
@@ -274,6 +275,16 @@ private fun DemoDetail(model: DemoModel) {
     if (params.isEmpty()) {
         model.params.forEach { params[it.k] = it.def }
     }
+    // v9.2 通用交互：播放/暂停 + 进程滑杆（与参数滑杆并列，每个模型 ≥2 个控件）
+    var playing by remember(model.id) { mutableStateOf(false) }
+    var progress by remember(model.id) {
+        mutableStateOf(((model.params.firstOrNull { it.k == "prog" }?.def ?: 50.0) / 100.0).toFloat())
+    }
+    val intensity = remember(params) {
+        val p = model.params.firstOrNull()
+        if (p == null || p.max <= p.min) 0.5f
+        else (((params[p.k] ?: p.def) - p.min) / (p.max - p.min)).toFloat().coerceIn(0f, 1f)
+    }
     Column {
         // v9.1：模型公式统一走 LatexText（纯文本原样通过，含 LaTeX 记号时转排版）
         LatexText(model.formula, style = MaterialTheme.typography.bodyMedium)
@@ -290,17 +301,49 @@ private fun DemoDetail(model: DemoModel) {
                 modifier = Modifier.fillMaxWidth().height(44.dp)
             )
         }
+        // v9.2 播放控制
+        Row {
+            Button(onClick = { playing = !playing }, modifier = Modifier.height(44.dp)) {
+                Text(if (playing) "⏸ 暂停" else "▶ 播放")
+            }
+            Column(Modifier.weight(1f).padding(start = 12.dp)) {
+                Text("进程：${(progress * 100f).toInt()}%", style = MaterialTheme.typography.bodyMedium)
+                Slider(
+                    value = progress,
+                    onValueChange = { progress = it },
+                    modifier = Modifier.fillMaxWidth().height(44.dp)
+                )
+            }
+        }
+        // v9.2 实验场景画布（仪器/装置/场景 + 动态过程 + 标注）
+        LabSceneCanvas(model, params, progress, playing, intensity)
         when (model.id) {
             "builtin-projectile" -> ProjectileCanvas(params)
             "builtin-collision" -> CollisionCanvas(params)
             "builtin-galvanic" -> GalvanicCanvas(params)
             else -> when (model.kind) {
                 "func" -> FuncCanvas(model, params)
-                "mol" -> MoleculeCanvas(model)
+                "mol" -> MoleculeCanvas(model, params)
                 "reaction" -> ReactionCanvas(model, params)
                 "diagram" -> DiagramCanvas(model, params)
                 "conic", "solid", "vector", "chart", "phys" -> GenericSimCanvas(model, params)
                 else -> GenericSimCanvas(model, params)
+            }
+        }
+        // v9.2 实时读数 + 现象
+        val readout = model.params.joinToString(" · ") { "${it.label}=${formatNum(params[it.k] ?: it.def)}" }
+        if (readout.isNotBlank()) Text("实时读数：$readout", style = MaterialTheme.typography.bodyMedium)
+        model.data.phenomenon?.let { Text("现象：$it", style = MaterialTheme.typography.bodySmall) }
+        // v9.2 操作步骤（按进程高亮当前步）
+        if (model.data.steps.isNotEmpty()) {
+            Spacer(Modifier.height(4.dp))
+            Text("操作步骤", style = MaterialTheme.typography.titleSmall)
+            val cur = (progress * model.data.steps.size.toFloat()).toInt().coerceIn(0, model.data.steps.size - 1)
+            model.data.steps.forEachIndexed { idx, step ->
+                Text(
+                    "${if (idx == cur) "▶" else "○"} $step",
+                    style = if (idx == cur) MaterialTheme.typography.bodyMedium else MaterialTheme.typography.bodySmall
+                )
             }
         }
         Text("提示：画布内可缩放查看（仅画布内允许缩放）；滑杆实时重绘。", style = MaterialTheme.typography.bodySmall)
@@ -327,6 +370,311 @@ private val BLUE = Color(0xFF2F6FED)
 private val RED = Color(0xFFE5484D)
 private val GREEN = Color(0xFF30A46C)
 private val AMBER = Color(0xFFF5A524)
+
+// =====================================================================
+// v9.2 实验场景画布（原电池标准）：仪器/装置/场景 + 动态过程 + 标注。
+// scene 由 JSON 的 data.scene 驱动；气泡、粒子流动、液面、指针均随参数/进程实时变化。
+// =====================================================================
+@Composable
+private fun LabSceneCanvas(
+    model: DemoModel, params: Map<String, Double>,
+    progress: Float, playing: Boolean, intensity: Float
+) {
+    val animT = animPhase()
+    val t = if (playing) animT * 10f else progress * 10f
+    val textMeasurer = rememberTextMeasurer()
+    val scene = model.data.scene?.takeIf { it.isNotBlank() } ?: when (model.kind) {
+        "func", "conic", "vector", "chart" -> "coordinate"
+        "solid" -> "solid3d"
+        "mol", "reaction" -> "beaker"
+        "diagram" -> "cell"
+        else -> "track"
+    }
+    val sceneLabel = mapOf(
+        "beaker" to "烧杯实验", "flask" to "锥形瓶实验", "testtube" to "试管实验",
+        "flame" to "加热/燃烧", "galvanic" to "原电池", "electrolysis" to "电解装置",
+        "molecule" to "分子实验台", "cell" to "细胞", "dna" to "双螺旋",
+        "ecosystem" to "生态系统", "globe" to "立体地球", "atmosphere" to "大气环流",
+        "water" to "水循环", "mountain" to "地层/地貌", "coordinate" to "坐标系",
+        "solid3d" to "立体坐标", "circuit" to "电路", "lens" to "光具座",
+        "track" to "运动轨道", "orbit" to "轨道运动", "field" to "场",
+        "piston" to "气缸活塞", "wave" to "波动"
+    )[scene] ?: scene
+    Canvas(Modifier.fillMaxWidth().height(190.dp).padding(4.dp)) {
+        val w = size.width; val h = size.height
+        // 实验台
+        drawLine(Color.Gray, Offset(8f, h - 18f), Offset(w - 8f, h - 18f), strokeWidth = 2f)
+        drawText(textMeasurer, "${model.name} · 场景：$sceneLabel", topLeft = Offset(w / 2 - 90f, 6f))
+        drawText(textMeasurer, "进程 ${(progress * 100f).toInt()}% · 强度 ${(intensity * 100f).toInt()}%", topLeft = Offset(w / 2 - 70f, h - 16f))
+        val cx = w / 2; val cy = h / 2
+        when (scene) {
+            "beaker", "flask", "testtube", "electrolysis" -> {
+                val bw = 130f; val bh = 96f
+                val x0 = cx - bw / 2; val y0 = h - 18 - bh
+                val liquidH = bh * (0.55f + progress * 0.15f)
+                drawRect(Color(0xFF2F6FED).copy(alpha = 0.15f + intensity * 0.35f), topLeft = Offset(x0 + 3f, y0 + bh - liquidH), size = androidx.compose.ui.geometry.Size(bw - 6, liquidH))
+                drawRect(Color.Gray, topLeft = Offset(x0, y0), size = androidx.compose.ui.geometry.Size(bw, bh), style = Stroke(width = 2f))
+                // 铁架台立柱
+                drawLine(Color.Gray, Offset(x0 - 26f, h - 18f), Offset(x0 - 26f, y0 - 34f), strokeWidth = 2f)
+                drawLine(Color.Gray, Offset(x0 - 26f, y0 - 34f), Offset(x0 + 14f, y0 - 34f), strokeWidth = 2f)
+                drawText(textMeasurer, "铁架台", topLeft = Offset(x0 - 30f, y0 - 52f))
+                // 气泡：数量与速度随进程/强度变化
+                val nBub = 2 + (progress * 6).toInt() + (intensity * 4).toInt()
+                for (i in 0 until nBub) {
+                    val speed = 18f + intensity * 40f
+                    val yy = y0 + bh - 4f - ((t * speed + i * 23f) % (bh - 14f))
+                    val xx = x0 + 10f + (i * 17) % (bw - 20).toInt()
+                    drawCircle(Color.White, radius = (2 + i % 3).toFloat(), center = Offset(xx, yy))
+                }
+                drawText(textMeasurer, model.name, topLeft = Offset(cx - 60f, y0 + bh / 2))
+                drawText(textMeasurer, "烧杯", topLeft = Offset(cx - 15f, h - 34f))
+                if (scene == "electrolysis") {
+                    drawText(textMeasurer, "− 极", topLeft = Offset(x0 + 10f, y0 - 16f))
+                    drawText(textMeasurer, "+ 极", topLeft = Offset(x0 + bw - 30f, y0 - 16f))
+                }
+            }
+            "flame" -> {
+                drawLine(Color.Gray, Offset(cx - 16f, 44f), Offset(cx - 30f, h - 60f), strokeWidth = 2f)
+                drawLine(Color.Gray, Offset(cx + 16f, 44f), Offset(cx + 30f, h - 60f), strokeWidth = 2f)
+                val flick = (sin(t * 6.0) * 4).toFloat()
+                val flamePath = Path().apply {
+                    moveTo(cx - 12f, h - 18f); lineTo(cx + flick, h - 52f); lineTo(cx + 12f, h - 18f); close()
+                }
+                drawPath(flamePath, Color(0xFF2F6FED).copy(alpha = 0.55f))
+                drawText(textMeasurer, "试管", topLeft = Offset(cx + 40f, 60f))
+                drawText(textMeasurer, "酒精灯 · 淡蓝色火焰", topLeft = Offset(cx - 70f, h - 44f))
+            }
+            "galvanic" -> {
+                val bw = w * 0.3f
+                drawRect(Color(0xFFDCE8FF), topLeft = Offset(w * 0.12f, 52f), size = androidx.compose.ui.geometry.Size(bw, 84f), style = Stroke(width = 2f))
+                drawRect(Color(0xFFFFE8D6), topLeft = Offset(w * 0.58f, 52f), size = androidx.compose.ui.geometry.Size(bw, 84f), style = Stroke(width = 2f))
+                drawText(textMeasurer, "ZnSO₄", topLeft = Offset(w * 0.12f + bw / 2 - 18f, 100f))
+                drawText(textMeasurer, "CuSO₄", topLeft = Offset(w * 0.58f + bw / 2 - 18f, 100f))
+                drawText(textMeasurer, "盐桥", topLeft = Offset(cx - 15f, 40f))
+                val meterC = Offset(cx, 30f)
+                drawCircle(Color.White, radius = 16f, center = meterC, style = Stroke(width = 2f))
+                val ang = (-0.9 + intensity.toDouble() * 0.9 + sin(t * 2.0) * 0.05)
+                drawLine(RED, meterC, Offset(meterC.x + (14 * sin(ang)).toFloat(), meterC.y - (14 * cos(ang)).toFloat()), strokeWidth = 2f)
+                for (k in 0 until 5) {
+                    val px = w * 0.15f + ((t * 50f + k * 30f) % (w * 0.7f))
+                    drawCircle(BLUE, radius = 4f, center = Offset(px, 40f))
+                }
+                drawText(textMeasurer, "e⁻：Zn → Cu", topLeft = Offset(cx - 40f, h - 44f))
+            }
+            "molecule" -> {
+                val flaskPath = Path().apply {
+                    moveTo(cx - 14f, 40f); lineTo(cx - 14f, 70f); lineTo(cx - 56f, h - 40f)
+                    lineTo(cx + 56f, h - 40f); lineTo(cx + 14f, 70f); lineTo(cx + 14f, 40f); close()
+                }
+                drawPath(flaskPath, Color.Gray, style = Stroke(width = 2f))
+                drawRect(Color(0xFF7C3AED).copy(alpha = 0.18f), topLeft = Offset(cx - 48f, h - 66f), size = androidx.compose.ui.geometry.Size(96f, 22f))
+                drawText(textMeasurer, "锥形瓶", topLeft = Offset(cx + 62f, h - 60f))
+                drawText(textMeasurer, "分子在瓶内运动", topLeft = Offset(cx - 50f, 24f))
+                for (k in 0 until 4) {
+                    val px = cx + (sin(t * 1.5 + k * 1.7) * 34).toFloat()
+                    val py = h - 90f + (cos(t * 1.2 + k.toDouble()) * 14).toFloat()
+                    drawCircle(listOf(BLUE, RED, GREEN, AMBER)[k % 4], radius = 5f, center = Offset(px, py))
+                }
+            }
+            "cell" -> {
+                drawCircle(Color(0xFF30A46C), radius = 62f, center = Offset(cx, cy - 6), style = Stroke(width = 2f))
+                drawCircle(Color(0xFF7C3AED).copy(alpha = 0.3f), radius = 22f, center = Offset(cx, cy - 6))
+                drawText(textMeasurer, "细胞核", topLeft = Offset(cx - 20f, cy - 12f))
+                drawText(textMeasurer, "细胞膜", topLeft = Offset(cx + 50f, cy - 58f))
+                for (k in 0 until 3) {
+                    val px = cx - 70f + k * 30f + (sin(t + k.toFloat()) * 6f).toFloat()
+                    val py = cy + 30f + (cos(t * 1.3 + k.toDouble()) * 5).toFloat()
+                    drawCircle(AMBER.copy(alpha = 0.7f), radius = 6f, center = Offset(px, py))
+                }
+                drawText(textMeasurer, "线粒体", topLeft = Offset(cx - 60f, cy + 48f))
+            }
+            "dna" -> {
+                for (i in 0..24) {
+                    val y = 24f + i.toFloat() * (h - 60f) / 24f
+                    val off = (sin(i * 0.5 + t * 1.5) * 44).toFloat()
+                    drawCircle(BLUE, radius = 3f, center = Offset(cx + off, y))
+                    drawCircle(RED, radius = 3f, center = Offset(cx - off, y))
+                    if (i % 3 == 0) drawLine(Color.Gray, Offset(cx + off, y), Offset(cx - off, y), strokeWidth = 1.5f)
+                }
+                drawText(textMeasurer, "双螺旋 · A—T / G—C", topLeft = Offset(cx - 60f, h - 44f))
+            }
+            "ecosystem" -> {
+                drawCircle(Color(0xFFF5A524), radius = 17f, center = Offset(w - 49f, 39f))
+                drawText(textMeasurer, "太阳", topLeft = Offset(w - 64f, 62f))
+                val hill = Path().apply {
+                    moveTo(16f, h - 40f); lineTo(w * 0.3f, h - 110f); lineTo(w * 0.55f, h - 40f); close()
+                }
+                drawPath(hill, Color(0xFF30A46C).copy(alpha = 0.35f))
+                for (k in 0 until 3) {
+                    val px = 40f + k * 70f + (sin(t + k.toFloat()) * 8f).toFloat()
+                    drawLine(AMBER, Offset(px, h - 70f), Offset(px + 34f, h - 70f), strokeWidth = 2f)
+                }
+                drawText(textMeasurer, "生产者 → 消费者 → 分解者", topLeft = Offset(cx - 80f, h - 52f))
+            }
+            "globe" -> {
+                drawCircle(Color(0xFF2F6FED).copy(alpha = 0.25f), radius = 62f, center = Offset(cx, cy - 4))
+                drawCircle(BLUE, radius = 62f, center = Offset(cx, cy - 4), style = Stroke(width = 2f))
+                drawLine(Color.Gray, Offset(cx - 18f, cy - 76f), Offset(cx + 18f, cy + 68f), strokeWidth = 1.5f)
+                drawText(textMeasurer, "地轴（倾斜 23°26′）", topLeft = Offset(cx + 30f, cy - 80f))
+                val a = t * 0.8
+                drawCircle(RED, radius = 5f, center = Offset(cx + (cos(a) * 56).toFloat(), cy - 4 + (sin(a) * 22).toFloat()))
+                drawText(textMeasurer, "自西向东", topLeft = Offset(cx - 30f, cy + 66f))
+            }
+            "atmosphere" -> {
+                for (i in 0 until 3) {
+                    val ccx = w * (0.2f + i.toFloat() * 0.3f)
+                    drawCircle(BLUE, radius = 30f, center = Offset(ccx, cy), style = Stroke(width = 1.5f))
+                    val a = t * 1.2f + i.toFloat()
+                    drawCircle(RED, radius = 4f, center = Offset(ccx + (cos(a) * 42).toFloat(), cy + (sin(a) * 30).toFloat()))
+                    drawText(textMeasurer, listOf("低纬环流", "中纬环流", "高纬环流")[i], topLeft = Offset(ccx - 24f, cy + 40f))
+                }
+                drawText(textMeasurer, "赤道低气压带 → 副热带高气压带", topLeft = Offset(cx - 100f, 22f))
+            }
+            "water" -> {
+                drawCircle(Color.Gray.copy(alpha = 0.4f), radius = 14f, center = Offset(w * 0.3f + 35f, 37f))
+                drawText(textMeasurer, "云", topLeft = Offset(w * 0.3f + 20f, 56f))
+                for (k in 0 until 4) {
+                    val yy = 56f + ((t * 40f + k * 18f) % 50f)
+                    drawCircle(BLUE, radius = 3f, center = Offset(w * 0.32f + k * 16f, yy))
+                }
+                drawRect(Color(0xFF2F6FED).copy(alpha = 0.3f), topLeft = Offset(16f, h - 52f), size = androidx.compose.ui.geometry.Size(w - 32f, 30f))
+                drawText(textMeasurer, "海洋", topLeft = Offset(cx - 15f, h - 40f))
+                drawLine(AMBER, Offset(w * 0.75f, h - 56f), Offset(w * 0.75f, 66f), strokeWidth = 2f)
+                drawText(textMeasurer, "蒸发", topLeft = Offset(w * 0.75f + 10f, 90f))
+                drawText(textMeasurer, "降水 → 径流 → 下渗", topLeft = Offset(cx - 60f, h - 66f))
+            }
+            "mountain" -> {
+                val labels = listOf("表土层", "心土层", "母质层", "基岩")
+                for (i in 0 until 4) {
+                    val y0 = 30 + i * 30
+                    drawRect(listOf(Color(0xFF8B4513), Color(0xFFF5A524), Color.Gray, Color(0xFF30A46C))[i].copy(alpha = 0.35f), topLeft = Offset(20f, y0.toFloat()), size = androidx.compose.ui.geometry.Size(w - 40, 28f))
+                    drawText(textMeasurer, labels[i], topLeft = Offset(30f, y0.toFloat() + 6f))
+                }
+                drawLine(RED, Offset(30f, h - 28f), Offset(cx - 20f, h - 28f), strokeWidth = 2f)
+                drawLine(RED, Offset(w - 30f, h - 28f), Offset(cx + 20f, h - 28f), strokeWidth = 2f)
+                drawText(textMeasurer, "板块挤压 / 岩层", topLeft = Offset(cx - 50f, h - 48f))
+            }
+            "solid3d" -> {
+                val o = Offset(cx, cy + 20)
+                drawLine(RED, o, Offset(o.x + 90f, o.y), strokeWidth = 2f)
+                drawLine(GREEN, o, Offset(o.x, o.y - 80f), strokeWidth = 2f)
+                drawLine(BLUE, o, Offset(o.x - 60f, o.y + 34f), strokeWidth = 2f)
+                drawText(textMeasurer, "x", topLeft = Offset(o.x + 96f, o.y - 6f))
+                drawText(textMeasurer, "y", topLeft = Offset(o.x + 6f, o.y - 92f))
+                drawText(textMeasurer, "z", topLeft = Offset(o.x - 72f, o.y + 30f))
+                val a2 = t * 0.6f + progress * 6.28f
+                val px = o.x + (cos(a2) * 52).toFloat()
+                val py = o.y - 40f + (sin(a2) * 18f).toFloat()
+                drawCircle(AMBER, radius = 5f, center = Offset(px, py))
+                drawText(textMeasurer, "动点", topLeft = Offset(px + 10f, py - 8f))
+                drawText(textMeasurer, "三维坐标系 · 拖动旋转视角", topLeft = Offset(cx - 80f, 22f))
+            }
+            "circuit" -> {
+                val x0 = 30f; val x1 = w - 30; val y0 = 44f; val y1 = h - 56
+                drawRect(Color.Black, topLeft = Offset(x0, y0), size = androidx.compose.ui.geometry.Size(x1 - x0, y1 - y0), style = Stroke(width = 2f))
+                drawRect(AMBER, topLeft = Offset(x0 - 4f, (y0 + y1) / 2 - 18f), size = androidx.compose.ui.geometry.Size(8f, 36f))
+                drawText(textMeasurer, "电源", topLeft = Offset(x0 + 16f, (y0 + y1) / 2 - 8f))
+                val bulb = Offset((x0 + x1) / 2, y0)
+                drawCircle(Color(0xFFF5A524).copy(alpha = 0.2f + intensity * 0.7f), radius = 16f, center = bulb)
+                drawCircle(Color.Black, radius = 16f, center = bulb, style = Stroke(width = 1.5f))
+                drawText(textMeasurer, "灯泡", topLeft = Offset(bulb.x - 15f, bulb.y + 22f))
+                for (k in 0 until 6) {
+                    val px = x0 + ((t * 60f + k * 40f) % 400f) * (x1 - x0) / 400f
+                    drawCircle(BLUE, radius = 3f, center = Offset(px, y0))
+                }
+                drawText(textMeasurer, "电流方向", topLeft = Offset(cx - 30f, y1 + 10f))
+            }
+            "lens" -> {
+                drawLine(Color.Gray, Offset(16f, cy + 44f), Offset(w - 16f, cy + 44f), strokeWidth = 2f)
+                drawLine(BLUE, Offset(cx - 10f, cy - 52f), Offset(cx + 10f, cy - 52f), strokeWidth = 2f)
+                drawLine(BLUE, Offset(cx - 10f, cy + 52f), Offset(cx + 10f, cy + 52f), strokeWidth = 2f)
+                drawLine(BLUE, Offset(cx, cy - 52), Offset(cx, cy + 52), strokeWidth = 2f)
+                drawText(textMeasurer, "凸透镜", topLeft = Offset(cx - 25f, cy - 68f))
+                drawRect(AMBER, topLeft = Offset(44f, cy - 30f), size = androidx.compose.ui.geometry.Size(8f, 30f))
+                drawText(textMeasurer, "物", topLeft = Offset(44f, cy + 56f))
+                val imgH = 30 * (0.5f + intensity)
+                drawRect(GREEN, topLeft = Offset(w - 60f, cy - imgH), size = androidx.compose.ui.geometry.Size(8f, imgH))
+                drawText(textMeasurer, "像", topLeft = Offset(w - 60f, cy + 56f))
+                drawLine(BLUE, Offset(52f, cy - 30f), Offset(cx, cy), strokeWidth = 2f)
+                drawLine(BLUE, Offset(cx, cy), Offset(w - 56f, cy - imgH + 8f), strokeWidth = 2f)
+            }
+            "track" -> {
+                val ty = h - 70f
+                drawLine(Color.Gray, Offset(16f, ty + 24f), Offset(w - 16f, ty + 24f), strokeWidth = 2f)
+                val x = 30f + progress * (w - 110f)
+                drawRect(BLUE, topLeft = Offset(x, ty - 22f), size = androidx.compose.ui.geometry.Size(56f, 22f))
+                drawCircle(Color.Black, radius = 5f, center = Offset(x + 13f, ty))
+                drawCircle(Color.Black, radius = 5f, center = Offset(x + 43f, ty))
+                drawLine(RED, Offset(x + 56f, ty - 11f), Offset(x + 56f + 20f + intensity * 40f, ty - 11f), strokeWidth = 2f)
+                drawText(textMeasurer, "F", topLeft = Offset(x + 56f + 30f + intensity * 40f, ty - 24f))
+                drawLine(BLUE.copy(alpha = 0.5f), Offset(30f, ty - 11f), Offset(x, ty - 11f), strokeWidth = 1.5f, pathEffect = PathEffect.dashPathEffect(floatArrayOf(10f, 8f)))
+                drawText(textMeasurer, "轨道 / 地面", topLeft = Offset(cx - 40f, ty + 34f))
+            }
+            "orbit" -> {
+                drawCircle(Color.Gray, radius = 52f, center = Offset(cx, cy), style = Stroke(width = 1.5f))
+                drawCircle(Color(0xFFF5A524), radius = 16f, center = Offset(cx, cy))
+                drawText(textMeasurer, "太阳", topLeft = Offset(cx - 15f, cy + 22f))
+                val a3 = t * 0.7f + progress * 6.28f
+                val px = cx + (cos(a3) * 110).toFloat()
+                val py = cy + (sin(a3) * 52).toFloat()
+                drawCircle(BLUE, radius = 8f, center = Offset(px, py))
+                drawText(textMeasurer, "行星", topLeft = Offset(px + 12f, py - 8f))
+            }
+            "field" -> {
+                drawCircle(RED, radius = 12f, center = Offset(cx, cy))
+                drawText(textMeasurer, "+Q", topLeft = Offset(cx - 8f, cy - 8f))
+                for (k in 0 until 8) {
+                    val a4 = k * PI / 4
+                    val p1 = Offset(cx + (cos(a4) * 22).toFloat(), cy + (sin(a4) * 22).toFloat())
+                    val p2 = Offset(cx + (cos(a4) * 58).toFloat(), cy + (sin(a4) * 58).toFloat())
+                    drawLine(BLUE, p1, p2, strokeWidth = 2f)
+                }
+                drawText(textMeasurer, "电场线：由正电荷出发", topLeft = Offset(cx - 80f, 22f))
+            }
+            "piston" -> {
+                val x0 = cx - 60
+                drawRect(Color.Gray, topLeft = Offset(x0, 34f), size = androidx.compose.ui.geometry.Size(120f, 110f), style = Stroke(width = 2f))
+                val py = 44f + intensity * 40f
+                drawRect(Color.Gray, topLeft = Offset(x0, py), size = androidx.compose.ui.geometry.Size(120f, 10f))
+                drawText(textMeasurer, "活塞", topLeft = Offset(x0 + 130f, py - 6f))
+                for (k in 0 until 6) {
+                    val mx = x0 + 14f + (k * 17f) % 92f + (sin(t * 2f + k.toFloat()) * 4f).toFloat()
+                    val my = py + 18f + (k * 13f) % 50f
+                    drawCircle(BLUE, radius = 4f, center = Offset(mx, my))
+                }
+                drawText(textMeasurer, "气体", topLeft = Offset(cx - 15f, 120f))
+                drawText(textMeasurer, "气缸", topLeft = Offset(cx - 15f, h - 40f))
+            }
+            "wave" -> {
+                val path = Path()
+                var x = 0f
+                while (x <= w) {
+                    val y = cy + (sin((x / w * 6.28 * 2 + t * 3f).toDouble()) * 30.0 * (0.5 + intensity.toDouble())).toFloat()
+                    if (x == 0f) path.moveTo(x, y) else path.lineTo(x, y)
+                    x += 4f
+                }
+                drawPath(path, BLUE, style = Stroke(width = 3f))
+                val px = (t * 40f) % w
+                val py = cy + (sin((px / w * 6.28 * 2 + t * 3f).toDouble()) * 30.0 * (0.5 + intensity.toDouble())).toFloat()
+                drawCircle(RED, radius = 6f, center = Offset(px, py))
+                drawText(textMeasurer, "λ 波长随参数变化", topLeft = Offset(cx - 60f, h - 44f))
+            }
+            else -> {
+                // 坐标系：网格 + 动点
+                for (i in 1 until 8) {
+                    val x = i * w / 8
+                    drawLine(Color.Gray.copy(alpha = 0.25f), Offset(x, 20f), Offset(x, h - 20f), strokeWidth = 1f)
+                }
+                drawLine(Color.Gray, Offset(0f, cy), Offset(w, cy), strokeWidth = 1f)
+                drawLine(Color.Gray, Offset(cx, 0f), Offset(cx, h), strokeWidth = 1f)
+                val px = 20f + progress * (w - 40f)
+                val py = h - 20f - progress * (h - 40f)
+                drawCircle(RED, radius = 6f, center = Offset(px, py))
+                drawText(textMeasurer, "动点 (x, y)", topLeft = Offset((px + 12f).coerceAtMost(w - 70f), py - 12f))
+            }
+        }
+    }
+}
 
 // ---------------- 函数图：y=f(x)，零点/极值/渐近线虚实标注 ----------------
 @Composable
@@ -553,17 +901,20 @@ private fun GalvanicCanvas(params: Map<String, Double>) {
     )
 }
 
-// ---------------- 分子：可拖动旋转的球棍模型 ----------------
+// ---------------- 分子：可拖动旋转的球棍模型（v9.2：旋转/缩放由 JSON 参数滑杆驱动） ----------------
 @Composable
-private fun MoleculeCanvas(model: DemoModel) {
-    var rotation by remember { mutableStateOf(0f) }
+private fun MoleculeCanvas(model: DemoModel, params: Map<String, Double>) {
+    var dragRot by remember { mutableStateOf(0f) }
+    // 参数 rot（上方滑杆）+ 拖动偏移共同决定旋转角；scale 控制缩放
+    val rotation = (((params["rot"] ?: 0.0) * PI / 180.0).toFloat() + dragRot)
+    val scaleF = (params["scale"] ?: 1.0).toFloat()
     val textMeasurer = rememberTextMeasurer()
     Canvas(
         Modifier.fillMaxWidth().height(260.dp).padding(4.dp)
             .pointerInput(Unit) {
                 detectDragGestures { change, dragAmount ->
                     change.consume()
-                    rotation += dragAmount.x * 0.01f
+                    dragRot += dragAmount.x * 0.01f
                 }
             }
     ) {
@@ -572,23 +923,28 @@ private fun MoleculeCanvas(model: DemoModel) {
         // 键
         model.data.bonds.forEach { bond ->
             if (bond.size >= 2) {
-                val a = atomPos(model, bond[0], cx, cy, rotation)
-                val b = atomPos(model, bond[1], cx, cy, rotation)
+                val a = atomPos(model, bond[0], cx, cy, rotation, scaleF)
+                val b = atomPos(model, bond[1], cx, cy, rotation, scaleF)
                 if (a != null && b != null) drawLine(Color.Gray, a, b, strokeWidth = 5f)
             }
         }
         model.data.atoms.forEachIndexed { i, el ->
-            val pos = atomPos(model, i, cx, cy, rotation) ?: return@forEachIndexed
+            val pos = atomPos(model, i, cx, cy, rotation, scaleF) ?: return@forEachIndexed
             val label = el.toString().trim('[', ']').split(",").firstOrNull()?.trim('"', ' ') ?: "?"
-            val radius = 26f
+            val radius = 26f * scaleF
             drawCircle(BLUE, radius = radius, center = pos)
             drawText(textMeasurer, label, topLeft = Offset(pos.x - 8, pos.y - 10))
         }
-        drawText(textMeasurer, "拖动可旋转分子 · ${model.name}", topLeft = Offset(8f, h - 24f))
+        drawText(textMeasurer, "拖动可旋转分子 · 旋转 ${formatNum(rotation.toDouble())}° · 缩放 ${formatNum(scaleF.toDouble())}× · ${model.name}", topLeft = Offset(8f, h - 24f))
+    }
+    if (model.kind == "reaction") {
+        val prog = (params["prog"] ?: 50.0) / 100.0
+        if (prog > 0.3) model.data.phenomenon?.let { Text("现象：$it", style = MaterialTheme.typography.bodyMedium) }
+        Text("反应进程 ${(prog * 100).toInt()}%（上方滑杆调节）", style = MaterialTheme.typography.bodySmall)
     }
 }
 
-private fun atomPos(model: DemoModel, idx: Int, cx: Float, cy: Float, rot: Float): Offset? {
+private fun atomPos(model: DemoModel, idx: Int, cx: Float, cy: Float, rot: Float, scaleF: Float = 1f): Offset? {
     val el = model.data.atoms.getOrNull(idx) ?: return null
     return try {
         val arr = el.toString().trim('[', ']').split(",").map { it.trim() }
@@ -596,7 +952,7 @@ private fun atomPos(model: DemoModel, idx: Int, cx: Float, cy: Float, rot: Float
         val y = arr.getOrNull(2)?.toDoubleOrNull() ?: 0.0
         val xr = x * cos(rot) - y * sin(rot)
         val yr = x * sin(rot) + y * cos(rot)
-        Offset((cx + xr * 90).toFloat(), (cy + yr * 90).toFloat())
+        Offset((cx + xr * 90 * scaleF).toFloat(), (cy + yr * 90 * scaleF).toFloat())
     } catch (e: Exception) {
         null
     }
@@ -606,23 +962,24 @@ private fun atomPos(model: DemoModel, idx: Int, cx: Float, cy: Float, rot: Float
 @Composable
 private fun ReactionCanvas(model: DemoModel, params: Map<String, Double>) {
     val t = animPhase()
-    val phase = (params["phase"] ?: (params.values.firstOrNull() ?: 0.0)).toInt()
+    // v9.2：反应进程由 JSON 参数 prog（%）驱动，不再用 phase 猜测
+    val prog = ((params["prog"] ?: 50.0) / 100.0).toFloat()
     val textMeasurer = rememberTextMeasurer()
     Canvas(Modifier.fillMaxWidth().height(220.dp).padding(4.dp)) {
         val w = size.width; val h = size.height
         // 反应进度条
         drawRect(Color(0xFFE8ECF3), topLeft = Offset(20f, 30f), size = androidx.compose.ui.geometry.Size(w - 40, 14f))
-        val prog = (phase + t * 0.2f).coerceIn(0f, 1f)
-        drawRect(GREEN, topLeft = Offset(20f, 30f), size = androidx.compose.ui.geometry.Size((w - 40) * prog, 14f))
+        val progAnim = (prog + t * 0.02f).coerceIn(0f, 1f)
+        drawRect(GREEN, topLeft = Offset(20f, 30f), size = androidx.compose.ui.geometry.Size((w - 40) * progAnim, 14f))
         // 碰撞粒子：数量随进度减少（反应物消耗）
-        val n = (8 * (1 - prog)).toInt().coerceAtLeast(1)
+        val n = (8 * (1 - progAnim)).toInt().coerceAtLeast(1)
         for (i in 0 until n) {
             val px = 40 + ((i * 67 + t * 120) % (w - 80)).toFloat()
             val py = 90 + (i % 3) * 40f
             drawCircle(if (i % 2 == 0) BLUE else RED, radius = 12f, center = Offset(px, py))
         }
         drawText(textMeasurer, Latex.renderMixed(model.formula), topLeft = Offset(20f, h - 30))
-        drawText(textMeasurer, "反应进度 ${(prog * 100).toInt()}% · 反应物粒子 ${n} 个", topLeft = Offset(20f, 60f))
+        drawText(textMeasurer, "反应进度 ${(progAnim * 100).toInt()}% · 反应物粒子 ${n} 个", topLeft = Offset(20f, 60f))
     }
     Text("拖动上方滑杆改变反应阶段，粒子数与进度条实时变化。", style = MaterialTheme.typography.bodySmall)
 }
@@ -670,6 +1027,80 @@ private fun GenericSimCanvas(model: DemoModel, params: Map<String, Double>) {
         val w = size.width; val h = size.height
         val cx = w / 2; val cy = h / 2
         when (sim) {
+            "freefall", "mech-energy" -> {
+                val hgt = params["h"] ?: 20.0
+                val fallT = sqrt(2 * hgt / 9.8)
+                val tt = (t * fallT).coerceAtMost(fallT)
+                val fallen = 0.5 * 9.8 * tt * tt
+                val scaleY = (h - 60) / hgt.coerceAtLeast(1.0)
+                val by = (30 + minOf(fallen, hgt) * scaleY).toFloat()
+                drawLine(Color.Gray, Offset(0f, h - 30f), Offset(w, h - 30f), strokeWidth = 2f)
+                drawLine(BLUE, Offset(cx, 30f), Offset(cx, by), strokeWidth = 2f, pathEffect = PathEffect.dashPathEffect(floatArrayOf(10f, 8f)))
+                drawCircle(RED, radius = 12f, center = Offset(cx, by))
+                drawText(textMeasurer, "h=${formatNum(hgt)}m · t=${"%.2f".format(tt)}s / 落地 ${"%.2f".format(fallT)}s", topLeft = Offset(8f, 8f))
+            }
+            "uniformly-acc", "friction" -> {
+                val a = params["a"] ?: params["mu"] ?: 2.0
+                val x = (30f + (t * 12f * a.coerceAtLeast(0.2).toFloat()) % (w - 100f)).toFloat()
+                drawLine(Color.Gray, Offset(12f, cy + 22f), Offset(w - 12f, cy + 22f), strokeWidth = 2f)
+                drawRect(BLUE, topLeft = Offset(x, cy - 18f), size = androidx.compose.ui.geometry.Size(52f, 18f))
+                drawLine(RED, Offset(x + 52f, cy - 9f), Offset(x + 52f + (14f + a.toFloat() * 8f), cy - 9f), strokeWidth = 3f)
+                drawText(textMeasurer, if (sim == "friction") "摩擦力与运动方向相反" else "匀加速：v 随时间均匀增大", topLeft = Offset(8f, 8f))
+            }
+            "hooke", "harmonic" -> {
+                val amp = ((params["A"] ?: params["x"] ?: 0.2) * 40).toFloat()
+                val off = (sin(t * 2f * 6.28f) * amp)
+                val bx = cx + off
+                val springPath = Path()
+                springPath.moveTo(16f, cy)
+                for (i in 0..8) {
+                    val sx = 16f + i * (bx - 36f) / 8f
+                    val sy = cy + (if (i % 2 == 0) -12f else 12f)
+                    springPath.lineTo(sx, sy)
+                }
+                springPath.lineTo(bx - 20f, cy)
+                drawPath(springPath, Color.Gray, style = Stroke(width = 2f))
+                drawRect(BLUE, topLeft = Offset(bx - 20f, cy - 18f), size = androidx.compose.ui.geometry.Size(40f, 36f))
+                drawText(textMeasurer, "弹簧振子：F = −kx，x 随时间正弦变化", topLeft = Offset(8f, 8f))
+            }
+            "series", "parallel", "transformer", "ac" -> {
+                drawRect(Color.Black, topLeft = Offset(30f, 40f), size = androidx.compose.ui.geometry.Size(w - 60, h - 100), style = Stroke(width = 3f))
+                for (i in 0 until 8) {
+                    val p = (t + i / 8f) % 1f
+                    val per = (w - 60) * 2 + (h - 100) * 2
+                    val d = p * per
+                    val pos = rectPos(d, 30f, 40f, w - 60, h - 100)
+                    drawCircle(AMBER, radius = 7f, center = pos)
+                }
+                val rTot = when (sim) {
+                    "series" -> (params["R1"] ?: 5.0) + (params["R2"] ?: 10.0)
+                    "parallel" -> { val a = params["R1"] ?: 5.0; val b = params["R2"] ?: 10.0; a * b / (a + b) }
+                    else -> (params["R1"] ?: 5.0)
+                }
+                drawText(textMeasurer, "总电阻 R=${"%.1f".format(rTot)} Ω（${when (sim) { "series" -> "串联 R=R₁+R₂"; "parallel" -> "并联 1/R=1/R₁+1/R₂"; "transformer" -> "变压器 U₁/U₂=n₁/n₂"; else -> "交流电 u=Uₘ·sin(ωt)" } }）", topLeft = Offset(8f, 12f))
+            }
+            "ideal-gas", "thermo1" -> {
+                val px0 = cx - 60
+                drawRect(Color.Gray, topLeft = Offset(px0, 34f), size = androidx.compose.ui.geometry.Size(120f, 96f), style = Stroke(width = 2f))
+                val py = 44f + ((params["n"] ?: 1.0) * 8).toFloat()
+                drawRect(Color.Gray, topLeft = Offset(px0, py), size = androidx.compose.ui.geometry.Size(120f, 8f))
+                for (k in 0 until 5) {
+                    val mx = px0 + 14f + (k * 19f) % 92f + (sin(t * 2f + k.toFloat()) * 3f).toFloat()
+                    val my = py + 16f + (k * 11f) % 50f
+                    drawCircle(BLUE, radius = 4f, center = Offset(mx, my))
+                }
+                drawText(textMeasurer, "气缸 · 活塞 · 气体分子", topLeft = Offset(8f, 12f))
+            }
+            "decay" -> {
+                for (i in 0 until 6) {
+                    val frac = 0.5.pow(i.toDouble())
+                    val hgt = (frac * 90).toFloat()
+                    val x = cx - 90 + i * 32
+                    drawRect(BLUE, topLeft = Offset(x, h - 30f - hgt), size = androidx.compose.ui.geometry.Size(22f, hgt))
+                    drawText(textMeasurer, "${i}T", topLeft = Offset(x, h - 24f))
+                }
+                drawText(textMeasurer, "每过一个半衰期，剩余核数减半", topLeft = Offset(8f, 12f))
+            }
             "newton2" -> {
                 val f = params["F"] ?: 10.0; val m = params["m"] ?: 2.0
                 val a = f / m
@@ -746,19 +1177,176 @@ private fun GenericSimCanvas(model: DemoModel, params: Map<String, Double>) {
                 drawText(textMeasurer, "p-V 图：等温线 pV=C（示意）", topLeft = Offset(8f, 12f))
             }
             "conic", "solid", "vector", "chart" -> {
-                // 圆锥曲线/立体/向量/图表：参数驱动的几何画布（旋转线框 + 标注）
-                val rot = t * 6.28f
-                val rx = 90f; val ry = 60f
-                val pts = List(8) { i ->
-                    val a = rot + i * PI.toFloat() / 4
-                    Offset(cx + rx * cos(a), cy + ry * sin(a) * 0.6f)
+                // v9.2：按 kind/type/shape 分发真实几何图形，不再共用旋转线框
+                when (model.kind) {
+                    "conic" -> {
+                        when (model.data.type) {
+                            "ellipse", "ellipse-line" -> {
+                                val a = (params["a"] ?: 3.0).toFloat()
+                                val b = (params["b"] ?: 2.0).toFloat()
+                                drawCircle(BLUE, radius = 1f, center = Offset(cx, cy)) // 占位锚点
+                                drawOval(BLUE, topLeft = Offset(cx - a * 22, cy - b * 22), size = androidx.compose.ui.geometry.Size(a * 44, b * 44))
+                                val c = sqrt(maxOf(a * a - b * b, 0f))
+                                drawCircle(RED, radius = 5f, center = Offset(cx - c * 22, cy))
+                                drawCircle(RED, radius = 5f, center = Offset(cx + c * 22, cy))
+                                drawText(textMeasurer, "椭圆 a=${formatNum(a.toDouble())} b=${formatNum(b.toDouble())} c=√(a²−b²)=${formatNum(c.toDouble())}", topLeft = Offset(8f, 12f))
+                            }
+                            "hyperbola" -> {
+                                val a = (params["a"] ?: 2.0).toFloat()
+                                val b = (params["b"] ?: 1.0).toFloat()
+                                val pathL = Path(); val pathR = Path()
+                                var y = -4.0
+                                while (y <= 4.0) {
+                                    val x = a * sqrt(1 + (y * y) / (b * b))
+                                    val py = (cy - y * 22).toFloat()
+                                    if (y == -4.0) { pathL.moveTo(cx - x * 22, py); pathR.moveTo(cx + x * 22, py) }
+                                    else { pathL.lineTo(cx - x * 22, py); pathR.lineTo(cx + x * 22, py) }
+                                    y += 0.1
+                                }
+                                drawPath(pathL, BLUE, style = Stroke(width = 3f))
+                                drawPath(pathR, BLUE, style = Stroke(width = 3f))
+                                drawText(textMeasurer, "双曲线：渐近线 y=±${formatNum((b / a).toDouble())}x", topLeft = Offset(8f, 12f))
+                            }
+                            "parabola-up", "parabola-focus" -> {
+                                val p = (params["p"] ?: 2.0)
+                                val path = Path()
+                                var x = -6.0
+                                while (x <= 6.0) {
+                                    val y = (x * x) / (2 * p)
+                                    val px = (cx + x * 22).toFloat()
+                                    val py = (cy - y * 22 + 30).toFloat()
+                                    if (x == -6.0) path.moveTo(px, py) else path.lineTo(px, py)
+                                    x += 0.1
+                                }
+                                drawPath(path, BLUE, style = Stroke(width = 3f))
+                                drawCircle(RED, radius = 5f, center = Offset(cx, (cy - p / 2 * 22 + 30).toFloat()))
+                                drawText(textMeasurer, "抛物线 x²=2py，焦点 F(0, p/2)，p=${formatNum(p)}", topLeft = Offset(8f, 12f))
+                            }
+                            "circle-std" -> {
+                                val r = (params["r"] ?: 3.0).toFloat()
+                                val a = (params["a"] ?: 0.0).toFloat()
+                                val b = (params["b"] ?: 0.0).toFloat()
+                                drawCircle(BLUE, radius = r * 22, center = Offset(cx + a * 22, cy - b * 22), style = Stroke(width = 3f))
+                                drawCircle(RED, radius = 5f, center = Offset(cx + a * 22, cy - b * 22))
+                                drawText(textMeasurer, "圆 (x−a)²+(y−b)²=r²，圆心(${formatNum(a.toDouble())}, ${formatNum(b.toDouble())})，r=${formatNum(r.toDouble())}", topLeft = Offset(8f, 12f))
+                            }
+                            else -> {
+                                drawText(textMeasurer, "${model.name}：拖动滑杆看曲线变化", topLeft = Offset(8f, 12f))
+                            }
+                        }
+                    }
+                    "solid" -> {
+                        val r = (params["r"] ?: 2.0).toFloat()
+                        val hgt = (params["h"] ?: 4.0).toFloat()
+                        when (model.data.shape) {
+                            "cuboid" -> {
+                                drawRect(BLUE, topLeft = Offset(cx - 40, cy - 28), size = androidx.compose.ui.geometry.Size(80f, 56f), style = Stroke(width = 2f))
+                                drawRect(BLUE, topLeft = Offset(cx - 16, cy - 48), size = androidx.compose.ui.geometry.Size(80f, 56f), style = Stroke(width = 1.5f, pathEffect = PathEffect.dashPathEffect(floatArrayOf(10f, 8f))))
+                                drawText(textMeasurer, "长方体（虚线为隐藏棱）", topLeft = Offset(8f, 12f))
+                            }
+                            "cylinder-unfold" -> {
+                                drawRect(BLUE, topLeft = Offset(cx - 60, cy - 30), size = androidx.compose.ui.geometry.Size(120f, 60f), style = Stroke(width = 2f))
+                                drawCircle(BLUE, radius = 13f, center = Offset(cx - 73, cy), style = Stroke(width = 1.5f))
+                                drawCircle(BLUE, radius = 13f, center = Offset(cx + 73, cy), style = Stroke(width = 1.5f))
+                                drawText(textMeasurer, "圆柱侧面展开：长方形长 2πr、宽 h", topLeft = Offset(8f, 12f))
+                            }
+                            "sphere-section" -> {
+                                drawCircle(BLUE, radius = r * 16, center = Offset(cx, cy), style = Stroke(width = 2f))
+                                drawLine(RED, Offset(cx - r * 12, cy - 20), Offset(cx + r * 12, cy - 20), strokeWidth = 2f)
+                                drawText(textMeasurer, "球的截面：截面圆半径 r=√(R²−d²)", topLeft = Offset(8f, 12f))
+                            }
+                            "pyramid-quad", "pyramid-tri" -> {
+                                val apex = Offset(cx, cy - 58)
+                                drawLine(BLUE, apex, Offset(cx - 50, cy + 30), strokeWidth = 2f)
+                                drawLine(BLUE, apex, Offset(cx + 50, cy + 30), strokeWidth = 2f)
+                                drawLine(BLUE, Offset(cx - 50, cy + 30), Offset(cx + 50, cy + 30), strokeWidth = 2f)
+                                drawLine(BLUE, Offset(cx + 50, cy + 30), Offset(cx + 66, cy + 8), strokeWidth = 2f)
+                                drawLine(BLUE, Offset(cx + 66, cy + 8), Offset(cx - 34, cy + 8), strokeWidth = 2f)
+                                drawLine(BLUE, Offset(cx - 34, cy + 8), Offset(cx - 50, cy + 30), strokeWidth = 2f)
+                                drawText(textMeasurer, "${model.name}：V=Sh/3", topLeft = Offset(8f, 12f))
+                            }
+                            else -> {
+                                drawRect(BLUE, topLeft = Offset(cx - 40, cy - 40), size = androidx.compose.ui.geometry.Size(80f, 80f), style = Stroke(width = 2f))
+                                drawText(textMeasurer, "${model.name}：r=${formatNum(r.toDouble())} h=${formatNum(hgt.toDouble())}", topLeft = Offset(8f, 12f))
+                            }
+                        }
+                    }
+                    "vector" -> {
+                        val ax = (params["ax"] ?: 2.0).toFloat()
+                        val ay = (params["ay"] ?: 1.0).toFloat()
+                        val bx = (params["bx"] ?: 1.0).toFloat()
+                        val by = (params["by"] ?: 2.0).toFloat()
+                        val o = Offset(cx - 50, cy + 40)
+                        val aEnd = Offset(o.x + ax * 18f, o.y - ay * 18f)
+                        val bEnd = Offset(o.x + bx * 18f, o.y - by * 18f)
+                        drawLine(BLUE, o, aEnd, strokeWidth = 3f)
+                        drawLine(RED, o, bEnd, strokeWidth = 3f)
+                        drawText(textMeasurer, "a", topLeft = Offset(aEnd.x + 8f, aEnd.y - 8f))
+                        drawText(textMeasurer, "b", topLeft = Offset(bEnd.x + 8f, bEnd.y - 8f))
+                        when (model.data.type) {
+                            "add" -> {
+                                val sEnd = Offset(o.x + (ax + bx) * 18f, o.y - (ay + by) * 18f)
+                                drawLine(GREEN, o, sEnd, strokeWidth = 3f)
+                                drawText(textMeasurer, "a+b=(${formatNum((ax + bx).toDouble())}, ${formatNum((ay + by).toDouble())})", topLeft = Offset(8f, 12f))
+                            }
+                            "dot", "angle" -> {
+                                val dot = ax * bx + ay * by
+                                val la = sqrt(ax * ax + ay * ay); val lb = sqrt(bx * bx + by * by)
+                                val theta = Math.toDegrees(acos((dot / maxOf(la * lb, 0.01f)).toDouble().coerceIn(-1.0, 1.0)))
+                                drawText(textMeasurer, "a·b=${formatNum(dot.toDouble())}，θ=${formatNum(theta)}°", topLeft = Offset(8f, 12f))
+                            }
+                            "collinear" -> {
+                                val lam = params["k"] ?: 2.0
+                                drawText(textMeasurer, "b=λa，λ=${formatNum(lam)}，${if (lam > 0) "同向" else "反向"}", topLeft = Offset(8f, 12f))
+                            }
+                            else -> drawText(textMeasurer, "${model.name}", topLeft = Offset(8f, 12f))
+                        }
+                    }
+                    "chart" -> {
+                        when (model.data.type) {
+                            "scatter" -> {
+                                val rr = params["r"] ?: 0.8
+                                val n = (params["n"] ?: 20.0).toInt()
+                                for (i in 0 until n) {
+                                    val xv = i.toDouble() / maxOf(n - 1, 1) * 8 - 4
+                                    val yv = rr * xv + (1 - abs(rr)) * sin(i * 2.7) * 2
+                                    drawCircle(BLUE, radius = 4f, center = Offset(cx + (xv * 26).toFloat(), cy - (yv * 22).toFloat()))
+                                }
+                                drawText(textMeasurer, "散点图：r=${formatNum(rr)}，${if (rr > 0.3) "正相关" else if (rr < -0.3) "负相关" else "几乎不相关"}", topLeft = Offset(8f, 12f))
+                            }
+                            "regression" -> {
+                                val b = params["b"] ?: 0.8; val a = params["a"] ?: 0.0
+                                for (i in 0 until 12) {
+                                    val xv = i * 0.7 - 4
+                                    val yv = b * xv + a + sin(i * 1.9) * 0.6
+                                    drawCircle(BLUE, radius = 4f, center = Offset(cx + (xv * 26).toFloat(), cy - (yv * 22).toFloat()))
+                                }
+                                drawLine(RED, Offset(cx - 104f, cy - ((b * -4 + a) * 22).toFloat()), Offset(cx + 104f, cy - ((b * 4 + a) * 22).toFloat()), strokeWidth = 2f)
+                                drawText(textMeasurer, "回归直线 ŷ=${formatNum(b)}x+${formatNum(a)}", topLeft = Offset(8f, 12f))
+                            }
+                            "arith" -> {
+                                val a1 = params["a1"] ?: 1.0; val d = params["d"] ?: 1.0
+                                val n = (params["n"] ?: 5.0).toInt()
+                                var total = 0.0
+                                for (i in 0 until n) {
+                                    val term = a1 + i * d; total += term
+                                    val hh = (term * 24).toFloat()
+                                    val x = cx - n * 14f + i * 28f
+                                    drawRect(BLUE, topLeft = Offset(x, cy - hh), size = androidx.compose.ui.geometry.Size(20f, hh.coerceAtLeast(2f)))
+                                }
+                                drawText(textMeasurer, "等差数列前 $n 项和 Sₙ=${formatNum(total)}", topLeft = Offset(8f, 12f))
+                            }
+                            "median" -> {
+                                drawLine(RED, Offset(cx, 30f), Offset(cx, cy), strokeWidth = 2f, pathEffect = PathEffect.dashPathEffect(floatArrayOf(10f, 8f)))
+                                drawText(textMeasurer, "中位数：左右面积各半处（红虚线）", topLeft = Offset(8f, 12f))
+                            }
+                            else -> drawText(textMeasurer, "${model.name}", topLeft = Offset(8f, 12f))
+                        }
+                    }
+                    else -> {
+                        drawText(textMeasurer, "${model.name}：滑杆调参数实时变化", topLeft = Offset(8f, 12f))
+                    }
                 }
-                for (i in pts.indices) {
-                    drawLine(BLUE, pts[i], pts[(i + 1) % pts.size], strokeWidth = 2f)
-                    drawLine(Color.Gray, Offset(cx, cy - 70), pts[i], strokeWidth = 1.5f)
-                }
-                drawCircle(RED, radius = 8f, center = Offset(cx, cy - 70))
-                drawText(textMeasurer, "${model.name}：旋转线框示意，滑杆调参数实时变化", topLeft = Offset(8f, 12f))
             }
             else -> {
                 // 兜底通用动态画布：参数驱动的振荡点 + 读数，绝不只画静态小球

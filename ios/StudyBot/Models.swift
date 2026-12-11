@@ -1,6 +1,6 @@
 // StudyBot v9 — 数据模型（全部对应 shared-data 只读 JSON 的实际结构）
-// 注意：演示模型在 shared-data 中实为 100 个（非 v8 文案中的 172），
-// DataStore 会如实加载 100 个 + 4 个代码内置模型（正弦/平抛/弹性碰撞/原电池）。
+// 注意：演示模型在 shared-data 中为 172 个（v9.2 补齐），
+// DataStore 会如实加载 172 个 + 4 个代码内置模型（正弦/平抛/弹性碰撞/原电池）。
 
 import Foundation
 
@@ -66,7 +66,7 @@ struct FormulaItem: Decodable, Identifiable, Hashable {
     var grade: String?
 }
 
-// MARK: - 演示模型 demo-packs/*.json（实测共 100 个）
+// MARK: - 演示模型 demo-packs/*.json（v9.2 共 172 个）
 
 enum JSONScalar: Decodable, Hashable {
     case text(String)
@@ -116,6 +116,11 @@ struct DemoData: Decodable, Hashable {
     var phases: [String]?
     var atoms: [[JSONScalar]]?
     var bonds: [[Int]]?
+    /// v9.2 实验场景：beaker/testtube/flame/flask/galvanic/electrolysis/molecule/cell/dna/
+    /// ecosystem/globe/atmosphere/water/mountain/coordinate/solid3d/circuit/lens/track/orbit/field/piston/wave
+    var scene: String?
+    /// v9.2 操作步骤文案（3–5 步，按进程高亮当前步）
+    var steps: [String]?
 }
 
 struct DemoModel: Decodable, Identifiable, Hashable {
