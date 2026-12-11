@@ -1,0 +1,324 @@
+// StudyBot v9.6 Lane 5 — 拍照 / 相册 AI 解题服务
+//
+// 链路：选图/拍照 → 本机压缩 → 本机 OCR 识别题干 → 用用户在设置里填的
+// DeepSeek / 豆包 Key 调在线接口 → 按高考答题卡标准返回完整解析。
+//
+// 关键事实（写死在实现里，不许绕过）：
+// - DeepSeek 对话接口（deepseek-chat）不支持图片输入，因此 DeepSeek 路径只发
+//   OCR 识别出的文字；OCR 为空时直接报错，不发空请求。
+// - 豆包走火山引擎方舟（Ark）chat/completions，支持图片直传；model 默认值是
+//   视觉模型名，若用户在方舟控制台创建了推理接入点，应在设置里把 model 改为
+//   接入点 ID（ep-…），否则 404 时会明确提示。
+// - Key 只从 FavoritesStore（本机 UserDefaults）读取，本文件不含任何真实 Key。
+// - 自测钩子：apiKey == "TEST-MOCK" 时不联网，直接返回内置模拟结果，仅供
+//   无真实 Key 的全流程自测使用。
+
+import Foundation
+import UIKit
+import Vision
+
+// MARK: - 结果模型（高考答题卡标准）
+
+struct PhotoSolveResult: Codable, Equatable {
+    var question: String
+    var subject: String
+    var analysis: String
+    var solutionSteps: [String]
+    var conclusion: String
+    var scorePoints: [String]
+    var pitfalls: [String]
+
+    init(question: String = "", subject: String = "", analysis: String = "",
+         solutionSteps: [String] = [], conclusion: String = "",
+         scorePoints: [String] = [], pitfalls: [String] = []) {
+        self.question = question
+        self.subject = subject
+        self.analysis = analysis
+        self.solutionSteps = solutionSteps
+        self.conclusion = conclusion
+        self.scorePoints = scorePoints
+        self.pitfalls = pitfalls
+    }
+
+    /// 宽容解析：字段缺失时给空值；solution_steps 接受字符串或数组；整体不是
+    /// JSON 时把原文当作单步解答，保证永远能渲染、不闪退。
+    static func fromModelText(_ text: String) -> PhotoSolveResult {
+        let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard let jsonText = PhotoSolveService.extractJSONObject(from: trimmed),
+              let data = jsonText.data(using: .utf8),
+              let obj = try? JSONSerialization.jsonObject(with: data) as? [String: Any] else {
+            return PhotoSolveResult(question: "", subject: "", analysis: "",
+                                    solutionSteps: trimmed.isEmpty ? [] : [trimmed],
+                                    conclusion: "", scorePoints: [], pitfalls: [])
+        }
+        func str(_ key: String) -> String { obj[key] as? String ?? "" }
+        func strArray(_ key: String) -> [String] {
+            if let arr = obj[key] as? [String] { return arr }
+            if let single = obj[key] as? String, !single.isEmpty { return [single] }
+            if let arr = obj[key] as? [Any] {
+                return arr.compactMap { $0 as? String }.filter { !$0.isEmpty }
+            }
+            return []
+        }
+        return PhotoSolveResult(
+            question: str("question"), subject: str("subject"), analysis: str("analysis"),
+            solutionSteps: strArray("solution_steps"), conclusion: str("conclusion"),
+            scorePoints: strArray("score_points"), pitfalls: strArray("pitfalls"))
+    }
+}
+
+// MARK: - 错误（全部带中文说明，直接展示给用户）
+
+enum PhotoSolveError: LocalizedError {
+    case noApiKey
+    case ocrEmpty
+    case unauthorized
+    case quotaExceeded
+    case modelNotFound(provider: String)
+    case network(String)
+    case timeout
+    case badResponse(String)
+
+    var errorDescription: String? {
+        switch self {
+        case .noApiKey:
+            return "尚未配置 API Key。请先到“我的 → 设置”中填写你自己的 DeepSeek / 豆包 API Key，再回来解题。"
+        case .ocrEmpty:
+            return "未能从照片中识别出题目文字。请重拍一张更清晰、更正的照片（光线充足、题目完整入镜），或改用豆包视觉模型直接看图识别。"
+        case .unauthorized:
+            return "API Key 无效或已过期（接口返回 401）。请到“我的 → 设置”检查 Key 是否填错、多余空格，确认无误后重试。"
+        case .quotaExceeded:
+            return "调用被限流或余额不足（接口返回 402/429）。请稍后再试，或检查该 Key 的余额与额度。"
+        case .modelNotFound(let provider):
+            if provider == "豆包" {
+                return "模型不存在（接口返回 404）。豆包需在火山引擎方舟控制台创建推理接入点，并把接入点 ID（ep-…）填到设置里的“模型 / 接入点”一栏。"
+            }
+            return "模型不存在（接口返回 404）。请检查设置里的“模型 / 接入点”是否填错，或恢复默认值后重试。"
+        case .network(let detail):
+            return "网络连接失败：\(detail)。请检查网络后重试。"
+        case .timeout:
+            return "请求超时（60 秒无响应）。请检查网络后重试。"
+        case .badResponse(let detail):
+            return "接口返回异常：\(detail)。请重试；多次出现请检查 Key 与模型设置。"
+        }
+    }
+}
+
+// MARK: - 服务
+
+enum PhotoSolveService {
+    static let mockSentinelKey = "TEST-MOCK"
+    static let requestTimeout: TimeInterval = 60
+    static let maxImageDimension: CGFloat = 1600
+
+    static func defaultModel(for provider: String) -> String {
+        provider == "豆包" ? "doubao-seed-1-6-vision-250815" : "deepseek-chat"
+    }
+
+    static func deepSeekURL() -> URL { URL(string: "https://api.deepseek.com/chat/completions")! }
+    static func doubaoURL() -> URL { URL(string: "https://ark.cn-beijing.volces.com/api/v3/chat/completions")! }
+
+    static let systemPrompt = """
+    你是高中新高考阅卷标准的解题老师。用户会给你一道高中题目的照片识别文字（豆包还会同时看到原图）。
+    请按高考答题卡标准作答：步骤完整、推理严密、结论明确，数学符号用中文与常用记号书写。
+    只输出一个 JSON 对象，不要输出任何 JSON 之外的文字，不要用 ``` 包裹。字段如下：
+    {"question":"识别出的完整题干","subject":"学科，如数学/物理/化学/生物/语文/英语/地理",
+    "analysis":"思路分析：先判断题型与考点，再给出解题方向",
+    "solution_steps":["第1步：……","第2步：……"],
+    "conclusion":"最终结论/答案",
+    "score_points":["得分点1：……","得分点2：……"],
+    "pitfalls":["易错点1：……","易错点2：……"]}
+    证明题的每一步都要写清依据（如“由线面垂直判定定理”）；计算题保留关键化简过程；不要只给答案。
+    """
+
+    /// 完整链路：压缩 → OCR → 调接口 → 解析。apiKey == TEST-MOCK 时走模拟返回，不联网。
+    static func solve(image: UIImage, provider: String, apiKey: String, model: String) async throws -> PhotoSolveResult {
+        let key = apiKey.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !key.isEmpty else { throw PhotoSolveError.noApiKey }
+        if key == mockSentinelKey {
+            try await Task.sleep(nanoseconds: 800_000_000)
+            return mockResult()
+        }
+        let modelId = model.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+            ? defaultModel(for: provider) : model.trimmingCharacters(in: .whitespacesAndNewlines)
+        let normalized = normalizedImage(image)
+        let ocrText = (try? await recognizeText(in: normalized)) ?? ""
+        let isDoubao = provider == "豆包"
+        if !isDoubao && ocrText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+            throw PhotoSolveError.ocrEmpty
+        }
+        let jpeg = jpegData(of: normalized)
+        let content = try await callChatAPI(provider: provider, model: modelId, apiKey: key,
+                                            ocrText: ocrText, imageBase64: jpeg?.base64EncodedString())
+        return PhotoSolveResult.fromModelText(content)
+    }
+
+    // MARK: 图片处理
+
+    /// 纠正方向并把长边压到 1600px 内，再转 JPEG（0.82），控制上传体积。
+    static func normalizedImage(_ image: UIImage) -> UIImage {
+        let size = image.size
+        let scale = min(1, maxImageDimension / max(size.width, size.height))
+        let target = CGSize(width: max(1, size.width * scale), height: max(1, size.height * scale))
+        let format = UIGraphicsImageRendererFormat()
+        format.scale = 1
+        return UIGraphicsImageRenderer(size: target, format: format).image { _ in
+            image.draw(in: CGRect(origin: .zero, size: target))
+        }
+    }
+
+    static func jpegData(of image: UIImage) -> Data? {
+        image.jpegData(compressionQuality: 0.82)
+    }
+
+    // MARK: 本机 OCR（Vision，中文+英文，无需联网、无需 Key）
+
+    static func recognizeText(in image: UIImage) async throws -> String {
+        guard let cgImage = image.cgImage else { return "" }
+        return try await withCheckedThrowingContinuation { continuation in
+            // VNImageRequestHandler.perform 是同步执行，completion 与 throw
+            // 走同一线程；用 resumed 哨兵杜绝两路都 resume 导致的崩溃。
+            var resumed = false
+            let request = VNRecognizeTextRequest { req, error in
+                guard !resumed else { return }
+                resumed = true
+                if let error = error {
+                    continuation.resume(throwing: error)
+                    return
+                }
+                let texts = (req.results as? [VNRecognizedTextObservation] ?? [])
+                    .compactMap { $0.topCandidates(1).first?.string }
+                continuation.resume(returning: texts.joined(separator: "\n"))
+            }
+            request.recognitionLevel = .accurate
+            request.recognitionLanguages = ["zh-Hans", "en-US"]
+            request.usesLanguageCorrection = true
+            let handler = VNImageRequestHandler(cgImage: cgImage, options: [:])
+            do {
+                try handler.perform([request])
+            } catch {
+                guard !resumed else { return }
+                resumed = true
+                continuation.resume(throwing: error)
+            }
+        }
+    }
+
+    // MARK: 在线调用
+
+    static func callChatAPI(provider: String, model: String, apiKey: String,
+                            ocrText: String, imageBase64: String?) async throws -> String {
+        let isDoubao = provider == "豆包"
+        let url = isDoubao ? doubaoURL() : deepSeekURL()
+        var request = URLRequest(url: url)
+        request.httpMethod = "POST"
+        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        request.setValue("Bearer \(apiKey)", forHTTPHeaderField: "Authorization")
+        request.timeoutInterval = requestTimeout
+
+        var userContent: [[String: Any]] = []
+        if isDoubao, let b64 = imageBase64 {
+            userContent.append([
+                "type": "image_url",
+                "image_url": ["url": "data:image/jpeg;base64,\(b64)"]
+            ])
+        }
+        var userText = "请解答下面这道题，按要求只输出 JSON。"
+        if !ocrText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+            userText += "\n\n照片识别出的题干文字：\n\(ocrText)"
+        }
+        userContent.append(["type": "text", "text": userText])
+
+        // DeepSeek 不支持 image_url：只发纯文本消息；豆包发图文混合消息。
+        let messages: [[String: Any]]
+        if isDoubao {
+            messages = [
+                ["role": "system", "content": systemPrompt],
+                ["role": "user", "content": userContent]
+            ]
+        } else {
+            messages = [
+                ["role": "system", "content": systemPrompt],
+                ["role": "user", "content": userText]
+            ]
+        }
+        let body: [String: Any] = [
+            "model": model,
+            "messages": messages,
+            "temperature": 0.2,
+            "max_tokens": 4096,
+            "stream": false
+        ]
+        request.httpBody = try JSONSerialization.data(withJSONObject: body)
+
+        let config = URLSessionConfiguration.default
+        config.timeoutIntervalForRequest = requestTimeout
+        config.timeoutIntervalForResource = requestTimeout + 30
+        let session = URLSession(configuration: config)
+        let data: Data
+        let response: URLResponse
+        do {
+            (data, response) = try await session.data(for: request)
+        } catch let error as URLError where error.code == .timedOut {
+            throw PhotoSolveError.timeout
+        } catch {
+            throw PhotoSolveError.network(error.localizedDescription)
+        }
+        guard let http = response as? HTTPURLResponse else {
+            throw PhotoSolveError.badResponse("无 HTTP 响应")
+        }
+        guard (200..<300).contains(http.statusCode) else {
+            throw mapHTTPError(status: http.statusCode, data: data, provider: provider)
+        }
+        guard let obj = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+              let choices = obj["choices"] as? [[String: Any]],
+              let message = choices.first?["message"] as? [String: Any],
+              let content = message["content"] as? String,
+              !content.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else {
+            throw PhotoSolveError.badResponse("返回内容为空或格式异常")
+        }
+        return content
+    }
+
+    static func mapHTTPError(status: Int, data: Data, provider: String) -> PhotoSolveError {
+        switch status {
+        case 401: return .unauthorized
+        case 402, 429: return .quotaExceeded
+        case 404: return .modelNotFound(provider: provider)
+        default:
+            var detail = "HTTP \(status)"
+            if let obj = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+               let err = obj["error"] as? [String: Any],
+               let msg = err["message"] as? String, !msg.isEmpty {
+                detail = msg
+            }
+            return .badResponse(detail)
+        }
+    }
+
+    // MARK: 工具
+
+    /// 从模型返回文本中抠出第一个完整 JSON 对象；找不到则返回 nil（调用方走原文兜底）。
+    static func extractJSONObject(from text: String) -> String? {
+        guard let start = text.firstIndex(of: "{"),
+              let end = text.lastIndex(of: "}") else { return nil }
+        guard start <= end else { return nil }
+        return String(text[start...end])
+    }
+
+    /// 模拟返回（TEST-MOCK 专用）：一道完整的高中数学题解析，用于无真实 Key 的自测。
+    static func mockResult() -> PhotoSolveResult {
+        PhotoSolveResult(
+            question: "已知函数 f(x) = x² - 2x + 3，求 f(x) 在区间 [0, 3] 上的最大值与最小值。",
+            subject: "数学",
+            analysis: "二次函数在闭区间上的最值：先求对称轴与顶点，再比较端点与顶点的函数值。",
+            solutionSteps: [
+                "第1步：配方得 f(x) = (x - 1)² + 2，对称轴为 x = 1，开口向上。",
+                "第2步：顶点横坐标 x = 1 在区间 [0, 3] 内，故最小值 f(1) = 2。",
+                "第3步：比较端点 f(0) = 3，f(3) = 6，可得最大值 f(3) = 6。"
+            ],
+            conclusion: "最小值是 2（x = 1 时取得），最大值是 6（x = 3 时取得）。",
+            scorePoints: ["得分点1：配方或求出对称轴 x = 1（2 分）", "得分点2：判断顶点在区间内并求出最小值 2（2 分）", "得分点3：比较端点值得出最大值 6（2 分）"],
+            pitfalls: ["易错点1：只算端点不看顶点，会漏掉最小值", "易错点2：开口向上的抛物线在对称轴处取最小值，不是最大值"])
+    }
+}

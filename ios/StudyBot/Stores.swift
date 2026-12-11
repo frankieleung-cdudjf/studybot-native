@@ -229,9 +229,23 @@ final class FavoritesStore: ObservableObject {
 @Published var studiedModuleIds: Set<Int> = []
 @Published var generatedSets: [GeneratedSet] = []
 @Published var textbooks: [TextbookFile] = []
-/// 拍照解题 API Key（仅本地保存，不会上传；未填时拍照解题只做占位提示）
+/// 拍照解题 API Key（仅本地保存，不会上传；未填时拍照解题提示去设置填写）
 @Published var apiKey: String = ""
 @Published var apiProvider: String = "DeepSeek"
+/// 拍照解题模型 / 接入点 ID（可空，空时按服务商取默认值；豆包用户可在方舟
+/// 控制台创建推理接入点后把 ep-… 填在这里）
+@Published var apiModel: String = ""
+
+/// 各服务商默认模型：DeepSeek 用 deepseek-chat（纯文字，靠本机 OCR 供题干）；
+/// 豆包用视觉模型（可直接看图，方舟接入点 ID 优先）。
+static func defaultModel(for provider: String) -> String {
+    PhotoSolveService.defaultModel(for: provider)
+}
+
+var effectiveModel: String {
+    let m = apiModel.trimmingCharacters(in: .whitespacesAndNewlines)
+    return m.isEmpty ? Self.defaultModel(for: apiProvider) : m
+}
 
 private let defaults = UserDefaults.standard
 
@@ -242,6 +256,7 @@ favoritePaperIds = Set(defaults.stringArray(forKey: "favPapers") ?? [])
 studiedModuleIds = Set((defaults.array(forKey: "studiedModules") as? [Int]) ?? [])
 apiKey = defaults.string(forKey: "photoSolveApiKey") ?? ""
 apiProvider = defaults.string(forKey: "photoSolveProvider") ?? "DeepSeek"
+apiModel = defaults.string(forKey: "photoSolveApiModel") ?? ""
 if let d = defaults.data(forKey: "generatedSets"),
 let v = try? JSONDecoder().decode([GeneratedSet].self, from: d) { generatedSets = v}
 if let d = defaults.data(forKey: "textbooks"),
@@ -255,6 +270,7 @@ defaults.set(Array(favoritePaperIds), forKey: "favPapers")
 defaults.set(Array(studiedModuleIds), forKey: "studiedModules")
 defaults.set(apiKey, forKey: "photoSolveApiKey")
 defaults.set(apiProvider, forKey: "photoSolveProvider")
+defaults.set(apiModel, forKey: "photoSolveApiModel")
 defaults.set(try? JSONEncoder().encode(generatedSets), forKey: "generatedSets")
 defaults.set(try? JSONEncoder().encode(textbooks), forKey: "textbooks")
 }

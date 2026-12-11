@@ -94,7 +94,7 @@ struct HomeView: View {
                             }
                             .buttonStyle(GlassProminentButtonStyle())
                             .padding(.horizontal)
-                            Text("拍照解题需在“我的 → 设置”中填写 API Key（DeepSeek / 豆包），未填时仅做本地占位，不会假装已解出。")
+                            Text("拍照解题需在“我的 → 设置”中填写 API Key（DeepSeek / 豆包），填好后点“开始解题”即可在线解出完整解析。")
                                 .font(.footnote)
                                 .foregroundStyle(.secondary)
                                 .padding(.horizontal)
@@ -577,7 +577,18 @@ struct FormulaSearchView: View {
     }
 }
 
-// MARK: - 拍照解题（PHPicker + Camera；无 API Key 时只做本地占位，不假装已解出）
+// MARK: - 拍照解题（PHPicker + Camera；接通 DeepSeek / 豆包在线解题）
+//
+// v9.6 Lane 5 根因修复：
+// R1 旧版有 Key 也不联网，只显示“在线解题接口尚未接入本版本”占位。
+//    现由 PhotoSolveService 真正调接口（DeepSeek 文字 / 豆包图文）。
+// R2 旧版 .onAppear 每次出现都弹选择器：取消选择器后视图再次出现会立刻
+//    重新弹出，陷入循环。现用 didPresentPicker 只弹一次。
+// R3 旧版无相机设备（模拟器）仍创建 UIImagePickerController(.camera)，
+//    弹出即崩溃。现先查 isSourceTypeAvailable(.camera)。
+// R4 旧版读图失败静默无反应。现把失败写进 statusMessage。
+// R5 旧版无加载态、无重试、无结果页。现为完整状态机：未配 Key / 就绪 /
+//    解题中（防重复点击）/ 报错可重试 / 结果按答题卡标准分段呈现。
 
 enum PhotoSource { case camera, library }
 
@@ -587,59 +598,129 @@ struct PhotoSolveView: View {
     @Environment(\.dismiss) private var dismiss
     @State private var image: UIImage?
     @State private var showPicker = false
+    @State private var didPresentPicker = false
     @State private var cameraDenied = false
+    @State private var cameraUnavailable = false
     @State private var statusMessage = ""
+    @State private var isSolving = false
+    @State private var solveError: String?
+    @State private var result: PhotoSolveResult?
+
+    private var hasKey: Bool {
+        !favorites.apiKey.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+    }
 
     var body: some View {
         NavigationStack {
-            VStack(spacing: 16) {
-                if let image {
-                    Image(uiImage: image)
-                        .resizable()
-                        .scaledToFit()
-                        .frame(maxHeight: 320)
-                        .clipShape(RoundedRectangle(cornerRadius: 12))
-                } else {
-                    EmptyStateView(text: "请选择或拍摄一道题目照片", systemImage: "photo")
-                }
-                if favorites.apiKey.trimmingCharacters(in: .whitespaces).isEmpty {
-                    VStack(alignment: .leading, spacing: 8) {
-                        Label("尚未配置 API Key", systemImage: "key.fill")
-                            .font(.headline)
-                        Text("拍照解题需要你自己的 DeepSeek / 豆包 API Key。请先到“我的 → 设置”中填写，填写后本页才会尝试联网解题。本页目前不会假装已经解出题目。")
-                            .font(.subheadline)
-                            .foregroundStyle(.secondary)
+            ScrollView {
+                VStack(alignment: .leading, spacing: 16) {
+                    if let image {
+                        Image(uiImage: image)
+                            .resizable()
+                            .scaledToFit()
+                            .frame(maxHeight: 320)
+                            .frame(maxWidth: .infinity)
+                            .clipShape(RoundedRectangle(cornerRadius: 12))
+                    } else {
+                        EmptyStateView(text: "请选择或拍摄一道题目照片", systemImage: "photo")
                     }
-                    .padding()
-                    .glassCard(cornerRadius: 12)
-                } else if image != nil {
-                    VStack(alignment: .leading, spacing: 8) {
-                        Label("已配置 \(favorites.apiProvider) Key", systemImage: "checkmark.circle.fill")
-                            .font(.headline)
-                        Text("在线解题接口尚未接入本版本：题目图片已保存在本地，联网解题将在后续版本开通。Key 仅保存在本机，不会上传。")
-                            .font(.subheadline)
-                            .foregroundStyle(.secondary)
+
+                    if !hasKey {
+                        VStack(alignment: .leading, spacing: 8) {
+                            Label("尚未配置 API Key", systemImage: "key.fill")
+                                .font(.headline)
+                            Text("拍照解题需要你自己的 DeepSeek / 豆包 API Key。请先到“我的 → 设置”中填写 Key（只保存在本机），填写后回到本页点“开始解题”。")
+                                .font(.subheadline)
+                                .foregroundStyle(.secondary)
+                        }
+                        .padding()
+                        .glassCard(cornerRadius: 12)
+                    } else if let result {
+                        PhotoSolveResultView(result: result)
+                    } else if isSolving {
+                        VStack(alignment: .leading, spacing: 8) {
+                            HStack(spacing: 10) {
+                                ProgressView()
+                                Text("正在识别并解题…").font(.headline)
+                            }
+                            Text("先本机识别题干文字，再用\(favorites.apiProvider)在线解题，约需 10–60 秒，请勿退出本页。")
+                                .font(.subheadline)
+                                .foregroundStyle(.secondary)
+                        }
+                        .padding()
+                        .glassCard(cornerRadius: 12)
+                    } else if let solveError {
+                        VStack(alignment: .leading, spacing: 8) {
+                            Label("解题失败", systemImage: "exclamationmark.triangle.fill")
+                                .font(.headline)
+                                .foregroundStyle(.red)
+                            Text(solveError)
+                                .font(.subheadline)
+                                .foregroundStyle(.secondary)
+                            Button("重试") { Task { await solve() } }
+                                .frame(minHeight: 44)
+                                .disabled(image == nil)
+                        }
+                        .padding()
+                        .glassCard(cornerRadius: 12)
+                    } else if image != nil {
+                        VStack(alignment: .leading, spacing: 8) {
+                            Label("已配置 \(favorites.apiProvider) Key", systemImage: "checkmark.circle.fill")
+                                .font(.headline)
+                            Text("点“开始解题”后，本机先识别题干，再用你的 Key 调\(favorites.apiProvider)在线解题，按高考答题卡标准给出完整解析。")
+                                .font(.subheadline)
+                                .foregroundStyle(.secondary)
+                        }
+                        .padding()
+                        .glassCard(cornerRadius: 12)
                     }
-                    .padding()
-                    .glassCard(cornerRadius: 12)
+
+                    if !statusMessage.isEmpty {
+                        Text(statusMessage).font(.footnote).foregroundStyle(.secondary)
+                    }
                 }
-                if !statusMessage.isEmpty {
-                    Text(statusMessage).font(.footnote).foregroundStyle(.secondary)
-                }
-                Spacer()
-                Button("重新选择照片") { showPicker = true }
-                    .frame(maxWidth: .infinity, minHeight: 44)
-                    .buttonStyle(.bordered)
-                Button("完成") { dismiss() }
-                    .frame(maxWidth: .infinity, minHeight: 44)
-                    .buttonStyle(GlassProminentButtonStyle())
+                .padding()
             }
-            .padding()
             .background(GlassBackground())
             .navigationTitle("拍照解题")
             .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .topBarLeading) {
+                    Button("完成") { dismiss() }
+                        .frame(minHeight: 44)
+                }
+            }
+            .safeAreaInset(edge: .bottom) {
+                VStack(spacing: 10) {
+                    Button {
+                        Task { await solve() }
+                    } label: {
+                        if isSolving {
+                            ProgressView()
+                        } else {
+                            Text("开始解题")
+                        }
+                    }
+                    .frame(maxWidth: .infinity, minHeight: 48)
+                    .buttonStyle(GlassProminentButtonStyle())
+                    .disabled(image == nil || isSolving || !hasKey)
+                    Button("重新选择照片") { showPicker = true }
+                        .frame(maxWidth: .infinity, minHeight: 44)
+                        .buttonStyle(.bordered)
+                        .disabled(isSolving)
+                }
+                .padding()
+                .background(.ultraThinMaterial)
+            }
             .onAppear {
+                // 只弹一次选择器：取消后视图再次出现不再重弹（修 R2）。
+                guard !didPresentPicker else { return }
+                didPresentPicker = true
                 if source == .camera {
+                    guard UIImagePickerController.isSourceTypeAvailable(.camera) else {
+                        cameraUnavailable = true
+                        return
+                    }
                     // 权限提前申请：无权限不弹相机，直接提示去设置
                     CameraPickerView.requestAccess { granted in
                         Task { @MainActor in
@@ -652,7 +733,7 @@ struct PhotoSolveView: View {
             }
             .sheet(isPresented: $showPicker) {
                 if source == .library {
-                    PhotoPickerView(image: $image)
+                    PhotoPickerView(image: $image, message: $statusMessage)
                 } else {
                     CameraPickerView(image: $image, denied: $cameraDenied, message: $statusMessage)
                 }
@@ -667,12 +748,114 @@ struct PhotoSolveView: View {
             } message: {
                 Text("请在系统设置中允许 StudyBot 使用相机，或改用相册选择照片。")
             }
+            .alert("此设备没有相机", isPresented: $cameraUnavailable) {
+                Button("改用相册") {
+                    showPicker = true
+                }
+                Button("取消", role: .cancel) {}
+            } message: {
+                Text("当前设备没有可用相机，请改用相册选择照片解题。")
+            }
+            .onChange(of: image) { _, _ in
+                // 换图后清空旧结果与报错，避免旧解析配新图
+                result = nil
+                solveError = nil
+            }
         }
+    }
+
+    @MainActor
+    private func solve() async {
+        guard let image, !isSolving, hasKey else { return }
+        isSolving = true
+        solveError = nil
+        result = nil
+        do {
+            let solved = try await PhotoSolveService.solve(
+                image: image,
+                provider: favorites.apiProvider,
+                apiKey: favorites.apiKey,
+                model: favorites.apiModel)
+            result = solved
+        } catch {
+            solveError = error.localizedDescription
+        }
+        isSolving = false
+    }
+}
+
+// MARK: - 拍照解题结果（高考答题卡标准分段呈现）
+
+struct PhotoSolveResultView: View {
+    var result: PhotoSolveResult
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 16) {
+            if !result.subject.isEmpty {
+                Label(result.subject, systemImage: "book.fill")
+                    .font(.headline)
+            }
+            if !result.question.isEmpty {
+                resultSection(title: "识别题干", systemImage: "doc.text.fill") {
+                    Text(result.question).font(.subheadline)
+                }
+            }
+            if !result.analysis.isEmpty {
+                resultSection(title: "思路分析", systemImage: "lightbulb.fill") {
+                    Text(result.analysis).font(.subheadline)
+                }
+            }
+            if !result.solutionSteps.isEmpty {
+                resultSection(title: "完整解答", systemImage: "pencil.and.list.clipboard") {
+                    VStack(alignment: .leading, spacing: 8) {
+                        ForEach(Array(result.solutionSteps.enumerated()), id: \.offset) { _, step in
+                            Text(step).font(.subheadline)
+                        }
+                    }
+                }
+            }
+            if !result.conclusion.isEmpty {
+                resultSection(title: "结论", systemImage: "checkmark.seal.fill") {
+                    Text(result.conclusion).font(.subheadline).bold()
+                }
+            }
+            if !result.scorePoints.isEmpty {
+                resultSection(title: "得分点", systemImage: "star.fill") {
+                    VStack(alignment: .leading, spacing: 6) {
+                        ForEach(result.scorePoints, id: \.self) { point in
+                            Text("• \(point)").font(.subheadline)
+                        }
+                    }
+                }
+            }
+            if !result.pitfalls.isEmpty {
+                resultSection(title: "易错点", systemImage: "exclamationmark.circle.fill") {
+                    VStack(alignment: .leading, spacing: 6) {
+                        ForEach(result.pitfalls, id: \.self) { pitfall in
+                            Text("• \(pitfall)").font(.subheadline)
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    @ViewBuilder
+    private func resultSection<Content: View>(title: String, systemImage: String,
+                                              @ViewBuilder content: () -> Content) -> some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Label(title, systemImage: systemImage).font(.headline)
+            content()
+        }
+        .padding()
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .glassCard(cornerRadius: 12)
     }
 }
 
 struct PhotoPickerView: UIViewControllerRepresentable {
     @Binding var image: UIImage?
+    @Binding var message: String
 
     func makeUIViewController(context: Context) -> PHPickerViewController {
         var config = PHPickerConfiguration()
@@ -694,9 +877,18 @@ struct PhotoPickerView: UIViewControllerRepresentable {
         func picker(_ picker: PHPickerViewController, didFinishPicking results: [PHPickerResult]) {
             picker.dismiss(animated: true)
             guard let provider = results.first?.itemProvider,
-                  provider.canLoadObject(ofClass: UIImage.self) else { return }
+                  provider.canLoadObject(ofClass: UIImage.self) else {
+                // 用户取消不提示；有结果却读不出来才提示（修 R4）
+                if !results.isEmpty {
+                    Task { @MainActor in self.parent.message = "读取照片失败，请重新选择。" }
+                }
+                return
+            }
             provider.loadObject(ofClass: UIImage.self) { obj, _ in
-                guard let img = obj as? UIImage else { return }
+                guard let img = obj as? UIImage else {
+                    Task { @MainActor in self.parent.message = "读取照片失败，请重新选择。" }
+                    return
+                }
                 Task { @MainActor in self.parent.image = img }
             }
         }
@@ -728,6 +920,8 @@ struct CameraPickerView: UIViewControllerRepresentable {
             picker.dismiss(animated: true)
             if let img = info[.originalImage] as? UIImage {
                 Task { @MainActor in self.parent.image = img }
+            } else {
+                Task { @MainActor in self.parent.message = "拍照失败，未获取到图片，请重试。" }
             }
         }
 

@@ -240,6 +240,8 @@ object Store {
     private val HISTORY = stringSetPreferencesKey("browser_history")
     private val BOOKMARKS = stringSetPreferencesKey("browser_bookmarks")
     private val API_KEY = stringPreferencesKey("photo_solve_api_key")
+    private val API_PROVIDER = stringPreferencesKey("photo_solve_provider") // DeepSeek | 豆包
+    private val API_MODEL = stringPreferencesKey("photo_solve_model") // 可空，空时按服务商取默认值
 
     fun favFlow(ctx: Context): Flow<Set<String>> = ctx.dataStore.data.map { it[FAV] ?: emptySet() }
     fun wrongFlow(ctx: Context): Flow<Set<String>> = ctx.dataStore.data.map { it[WRONG] ?: emptySet() }
@@ -249,6 +251,8 @@ object Store {
     fun historyFlow(ctx: Context): Flow<Set<String>> = ctx.dataStore.data.map { it[HISTORY] ?: emptySet() }
     fun bookmarksFlow(ctx: Context): Flow<Set<String>> = ctx.dataStore.data.map { it[BOOKMARKS] ?: emptySet() }
     fun apiKeyFlow(ctx: Context): Flow<String> = ctx.dataStore.data.map { it[API_KEY] ?: "" }
+    fun apiProviderFlow(ctx: Context): Flow<String> = ctx.dataStore.data.map { it[API_PROVIDER] ?: "DeepSeek" }
+    fun apiModelFlow(ctx: Context): Flow<String> = ctx.dataStore.data.map { it[API_MODEL] ?: "" }
 
     suspend fun toggle(ctx: Context, key: Preferences.Key<Set<String>>, id: String) {
         ctx.dataStore.edit { prefs ->
@@ -281,6 +285,14 @@ object Store {
 
     suspend fun setApiKey(ctx: Context, key: String) {
         ctx.dataStore.edit { it[API_KEY] = key }
+    }
+
+    suspend fun setApiProvider(ctx: Context, provider: String) {
+        ctx.dataStore.edit { it[API_PROVIDER] = provider }
+    }
+
+    suspend fun setApiModel(ctx: Context, model: String) {
+        ctx.dataStore.edit { it[API_MODEL] = model }
     }
 
     suspend fun saveSynthetic(ctx: Context, jsonText: String) {
