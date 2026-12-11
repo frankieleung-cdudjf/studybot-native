@@ -884,9 +884,26 @@
       "subjective": 6,
       "totalScore": 100,
       "year": 2026
+    },
+    {
+      "answerNote": "2026 广东卷物理，15 题，75 分钟，满分 100 分。题干与解析据教师版答案 PDF 与 hehewo 试卷知识库（https://www.hehewo.com/papers/gaokao-2026-guangdong-physics）逐题核对：选择题答案 1.D 2.B 3.C 4.A 5.B 6.C 7.A 8.AB 9.AD 10.BCD 与教师版答案页一致。分值据广东卷常规结构推断（非官方公布）：单选每题 4 分、多选每题 6 分共 46 分；非选择题 Q11 10 分、Q12 10 分、Q13 10 分、Q14 10 分、Q15 14 分，合计 100 分。Q5 的 H=1.28 km 为飞行器距月面的高度、h=1.6 km 为月面至着陆线深度，据教师版解析的两个约束（下落 H 用时 40 s 飞过坑边、下落 H+h 用时 60 s 不撞对壁）核定。Q7 的四个选项为 Q–U 图像，题干中以文字描述各图特征。Q15(3) 的最大动能公式据教师版答案解析第 23 页答案框逐字核对：0<k≤1 时 E_k=[(√3/6)k+√(1+k²/3)−√3/2]mgd，1<k<3 时 E_k=(√3/3)kmgd。Q15(2) 存在来源分歧，如实注明：教师版解析按 qU=(1/2)mv² 取球速 v²=2√3 gd/3，计入向心项 mv²/d 得 T=2√6 mg/3（已按教师版答案框入库）；但题干明言电压“缓慢”增大、小球“每个时刻都受力平衡”，按此应有 v≈0、T=√6 mg/3，hehewo 解析亦持此说。两者相差一个向心项，(2) 的答案以教师版为准，存疑已注明。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2026-guangdong-physics.json",
+      "id": "2026-guangdong-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2026-GD-physics-paper"
+      ],
+      "province": "广东",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2026
     }
   ],
-  "totalQuestions": 1541,
+  "totalQuestions": 1556,
   "updatedAt": "2026-12-11",
   "version": 4
 }
