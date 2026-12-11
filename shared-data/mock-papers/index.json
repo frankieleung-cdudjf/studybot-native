@@ -1,5 +1,5 @@
 {
- "batch": "v9.8 Lane C 模拟卷入库（2026-12-11）：结构化化学 2 套（2024 广州三模化学 20 题、2024 海淀一模化学 18 题，合计 +38 题）；语文零新增（已彻底删除，本线只做 6 科）",
+ "batch": "v9.10 Lane C 模拟卷入库（2026-12-11）：新增 2022 年卷 3 套、结构化 44 题（2022 海淀一模化学 14 题、2022 房山一模化学 10 题、2022 海淀一模生物 20 题）；语文零新增（已彻底删除，本线只做 6 科）",
  "excluded": [
   {
    "paper": "广东高考英语模拟卷05（黄金卷）",
@@ -28,6 +28,22 @@
   {
    "paper": "2022届海淀一模化学完整版（wuliaojz）",
    "reason": "仅1页预览页，非完整试卷，未入库"
+  },
+  {
+   "paper": "2026年广州市普通高中毕业班综合测试（一）数学试题（含答案）（学科云 xuekeyun）",
+   "reason": "VIP 下载（在线预览仅前3页），未采用"
+  },
+  {
+   "paper": "北京市房山区2020届-2022届高考物理三年模拟（一模）试题汇编-选择题（daanhuizong）",
+   "reason": "多届一模题按考点汇编，非单场真实试卷，不计入模拟卷库"
+  },
+  {
+   "paper": "北京重点校高三（上）期末物理汇编 2022-2024（gaokaotiku代理页）",
+   "reason": "多校期末题按章节汇编，非单场真实试卷，不计入模拟卷库"
+  },
+  {
+   "paper": "北京市海淀区2026-2027学年度高三第一学期期中质量检测数学试卷答案（gaokao.com）",
+   "reason": "来源页仅图片弹窗、无可用试题文本，未入库"
   }
  ],
  "gaps": [
@@ -71,7 +87,15 @@
   "2025 海淀一模化学：本批重查，试题文件仍未找到公开直链（仅答案文件 xschu CDN 直链；清华大学出版社《2025年度高三化学区域试题系统规划》为付费图书），暂未入库",
   "2024 广州三模生物：本批重查 intowz 来源页（2024年广州市普通高中毕业班冲刺训练题（一、二）），为全科打包 zip（82K，含语文），无生物单科直链，仍未结构化",
   "2026 年（2026 届）高三卷：本批实查 e-huaxue.com 中学化学资料网（点数/会员下载）、21世纪教育网（付费墙）、时而学小程序（无公开直链）、夜雨聆风黄冈三模（仅前 4 页预览、无答案直链），均未采用；2026 年数学、化学、生物、地理高三卷仍未入库",
-  "2025-2026 年高一、高二卷：本批实查 sjdaquan.com 试卷大全人教版通用卷（非单场真实考试，未采用）、时而学广州高一期末 41 套（微信小程序内取卷，无公开直链，未采用）；结构化仍为零"
+  "物理：可匹配题数 18→25（新增 2026 长沙一模选择题 7 题）；2024 海淀一模物理、2024 广州三模物理等卷未找到公开直链",
+  "v9.10 Lane C（2026-12-11）：本批新增 2022 年卷 3 套、结构化 44 题（2022 海淀一模化学 14 题、2022 房山一模化学 10 题、2022 海淀一模生物 20 题），累计 24 套、结构化 17 套 313 题（数学 31、英语 83、物理 25、化学 68、生物 52、地理 54），距每科 5000 道目标合计差 29687 道；分科差距：数学 4969、英语 4917、物理 4975、化学 4932、生物 4948、地理 4946",
+  "2022 年卷：本批新增 3 套（海淀一模化学、房山一模化学、海淀一模生物，均为 gaokzx/faiusr CDN 直链合刊 PDF，试题与答案同文件）；2022 年物理、数学（除广州一模外）、英语、地理卷未找到公开免费单场卷：房山物理仅见 2020-2022 届三年模拟选择题汇编（daanhuizong，多届拼卷，非单场真实试卷，未计入）、海淀物理/地理与广州其他科目卷集中于学科网/菁优网付费墙与网盘合集，均未采用；2022 届海淀一模化学 wuliaojz 版仅 1 页预览页（此前已列入 excluded），本次改用 faiusr CDN 完整 10 页版入库，原 excluded 记录保留备查",
+  "化学：可匹配题数 44→68（新增 2022 海淀一模 14 题、房山一模 10 题）；其余 5 套仍仅索引（2025 广东一调×2、2024 广州三模、2024 海淀一模、2025 海淀一模仅答案文件），题干多含结构式/装置图或试题页为扫描图，文本层无法完整还原；本批两套化学卷各有 5~9 题因选项/题干/数据表全为图片未入库（海淀：1、2、12、13、14 题及 18 题 4 小问；房山：2、3、5、9、10、11、12、13、14 题及 15 题 3 小问）",
+  "生物：可匹配题数 32→52（新增 2022 海淀一模 20 题）；2024 广州三模生物试题仍无独立直链（仅答案文件 zizzs CDN），仍未结构化；2022 海淀一模生物第 3 题依赖装置示意图编号、第 18 题（3）机制图与第 20 题（4）②标注图未入库",
+  "2026 年（2026 届）高三卷：本批实查未新增。2026 广州一模数学试题与答案均见于学科云（xuekeyun，VIP 下载）与 DOC985（答案 PDF 349828，游客免费下载为 JS 驱动、无可直接 curl 的直链），均未入库；2026 海淀一模数学/物理/化学/生物/地理未找到公开免费单场卷（gaokao.com 仅见 2026-2027 学年海淀高三期中数学答案页图片弹窗、无可用文本；时而学小程序卷无公开直链），仍为缺口",
+  "2025-2026 年高一、高二卷：结构化仍为零。本批实查：绍兴/台州高一数学 DOC985 页无公开直链（下载需登录后操作，未采用）；高二卷仍未找到公开免费单场卷；试卷大全（sjdaquan）人教版通用卷为非单场真实考试，未采用",
+  "搜索库条目补登：此前 v9.7 的 2022 广州一模数学 1 套未同步进 papers-index.json，本批已补登 1 条；2026 长沙一模物理与 2026 海淀查漏补缺英语此前已在库，但缺 examType/source/credibility 字段（且长沙条目 note 误写“未结构化”），本批已补齐字段并修正 note，条目数不变；totals.searchIndexEntries 由 25→29（25 旧条目 + 本批新登 3 条 + 补登 1 条），与 papers-index.json 中 mock 条目数一致；directPdfUrls 据实重计为 19",
+  "答案文件：24 套中有独立答案直链的为 10 套（2025 海淀一模数学、生物，2024 海淀一模化学合刊，2024 广州三模化学/地理/生物，2022 广州一模数学试下载文件含第 1~3 题答案，2022 海淀一模化学/房山一模化学/海淀一模生物均为试题与答案合刊直链）；其余答案或合刊于同一文件、或仅见于来源页、或未找到公开答案文件"
  ],
  "papers": [
   {
@@ -646,6 +670,99 @@
    "answerFile": null,
    "credibility": "公开转载",
    "note": "广州一模；book118试下载仅前11页（试题第1~22题完整，参考答案仅含第1~3题）；19题已结构化进考点匹配池（第1~5、7~17、20~22题）；第6题依赖原卷图、第18题面积公式文本层与待证结论矛盾、第19题题干数据缺损未入库"
+  },
+  {
+   "id": "mock-2022-haidian-chem",
+   "title": "2022年北京市海淀区高三化学模拟卷（一模）",
+   "province": "北京市海淀区",
+   "year": 2022,
+   "subject": "化学",
+   "grade": "高三",
+   "examType": "mock",
+   "duration": 90,
+   "totalScore": 100,
+   "structure": {
+    "objective": 14,
+    "subjective": 5
+   },
+   "questionCount": 14,
+   "structuredFile": "2022-haidian-chem.json",
+   "paperFile": {
+    "filename": "2022年北京市海淀区高三化学模拟卷（一模）试题及答案.pdf",
+    "sourceName": "北京高考在线（faiusr CDN）",
+    "sourceUrl": "https://17094505.s21i.faiusr.com/61/ABUIABA9GAAgzdLjoQYogPT1iQQ.pdf",
+    "url": "https://17094505.s21i.faiusr.com/61/ABUIABA9GAAgzdLjoQYogPT1iQQ.pdf"
+   },
+   "answerFile": {
+    "filename": "2022年北京市海淀区高三化学模拟卷（一模）试题及答案.pdf",
+    "sourceName": "北京高考在线（faiusr CDN）",
+    "sourceUrl": "https://17094505.s21i.faiusr.com/61/ABUIABA9GAAgzdLjoQYogPT1iQQ.pdf",
+    "url": "https://17094505.s21i.faiusr.com/61/ABUIABA9GAAgzdLjoQYogPT1iQQ.pdf"
+   },
+   "credibility": "公开转载",
+   "note": "海淀一模（2022.03）；试卷与参考答案合刊于同一来源文件，App内可下载；14题已结构化进考点匹配池（第3~11、15~17、19题及第18题（1）（2）（5）小问）；第1题选项为图片、第2题选项全为结构式/模型图、第12题依赖原卷原理图、第13题数据表与第14题实验方案表均为图片、第18题（3）（4）（6）（7）小问答案为结构简式，均未入库"
+  },
+  {
+   "id": "mock-2022-fangshan-chem",
+   "title": "2022年北京市房山区高三化学模拟卷（一模）",
+   "province": "北京市房山区",
+   "year": 2022,
+   "subject": "化学",
+   "grade": "高三",
+   "examType": "mock",
+   "duration": 90,
+   "totalScore": 100,
+   "structure": {
+    "objective": 14,
+    "subjective": 5
+   },
+   "questionCount": 10,
+   "structuredFile": "2022-fangshan-chem.json",
+   "paperFile": {
+    "filename": "2022年北京市房山区高三化学模拟卷（一模）试题及答案.pdf",
+    "sourceName": "北京高考在线（gaokzx CDN）",
+    "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/ddbf5341-e212-42d1-8c4b-2795f6ea2d6c.pdf",
+    "url": "https://cdn.gaokzx.com/zixunzhan/202403/ddbf5341-e212-42d1-8c4b-2795f6ea2d6c.pdf"
+   },
+   "answerFile": {
+    "filename": "2022年北京市房山区高三化学模拟卷（一模）试题及答案.pdf",
+    "sourceName": "北京高考在线（gaokzx CDN）",
+    "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/ddbf5341-e212-42d1-8c4b-2795f6ea2d6c.pdf",
+    "url": "https://cdn.gaokzx.com/zixunzhan/202403/ddbf5341-e212-42d1-8c4b-2795f6ea2d6c.pdf"
+   },
+   "credibility": "公开转载",
+   "note": "房山一模（2022）；试卷与参考答案合刊于同一来源文件，App内可下载；10题已结构化进考点匹配池（第1、4、6~8题及第15题（1）（3）（4）（5）小问、第16~19题）；第2题选项全为模型/结构式图、第3题依赖球棍模型图、第5题选项全为实验装置图、第9题依赖反应过程示意图、第10题依赖钒电池工作原理图、第11题依赖制备流程图、第12题依赖聚合物结构图、第13题依赖pH曲线图、第14题依赖原电池装置图、第15题（2）（6）（7）小问答案为方程式/结构简式，均未入库"
+  },
+  {
+   "id": "mock-2022-haidian-bio",
+   "title": "2022年北京市海淀区高三生物模拟卷（一模）",
+   "province": "北京市海淀区",
+   "year": 2022,
+   "subject": "生物",
+   "grade": "高三",
+   "examType": "mock",
+   "duration": 90,
+   "totalScore": 100,
+   "structure": {
+    "objective": 15,
+    "subjective": 6
+   },
+   "questionCount": 20,
+   "structuredFile": "2022-haidian-bio.json",
+   "paperFile": {
+    "filename": "2022年北京市海淀区高三生物模拟卷（一模）试题及答案.pdf",
+    "sourceName": "北京高考在线（gaokzx CDN）",
+    "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/ec51e76d-9b15-4089-abe1-b771ee3ed006.pdf",
+    "url": "https://cdn.gaokzx.com/zixunzhan/202403/ec51e76d-9b15-4089-abe1-b771ee3ed006.pdf"
+   },
+   "answerFile": {
+    "filename": "2022年北京市海淀区高三生物模拟卷（一模）试题及答案.pdf",
+    "sourceName": "北京高考在线（gaokzx CDN）",
+    "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/ec51e76d-9b15-4089-abe1-b771ee3ed006.pdf",
+    "url": "https://cdn.gaokzx.com/zixunzhan/202403/ec51e76d-9b15-4089-abe1-b771ee3ed006.pdf"
+   },
+   "credibility": "公开转载",
+   "note": "海淀一模（2022.03）；试卷与参考答案合刊于同一来源文件，App内可下载；20题已结构化进考点匹配池（第1、2、4~21题，第18题（3）与第20题（4）②小问除外）；第3题依赖生物燃料生产装置示意图中①②的标注未入库"
   }
  ],
  "perSubject": {
@@ -662,12 +779,12 @@
    "structured": 25
   },
   "化学": {
-   "papers": 5,
-   "structured": 44
+   "papers": 7,
+   "structured": 68
   },
   "生物": {
-   "papers": 3,
-   "structured": 32
+   "papers": 4,
+   "structured": 52
   },
   "地理": {
    "papers": 3,
@@ -677,12 +794,12 @@
  "scope": "2022-2026年全国各地高中模拟试卷，6科（数英物化生地），高一至高三",
  "targetPerSubject": 5000,
  "totals": {
-  "papers": 21,
-  "structuredPapers": 14,
-  "structuredQuestions": 269,
-  "directPdfUrls": 16,
-  "searchIndexEntries": 25
+  "papers": 24,
+  "structuredPapers": 17,
+  "structuredQuestions": 313,
+  "directPdfUrls": 19,
+  "searchIndexEntries": 29
  },
  "updatedAt": "2026-12-11",
- "version": 6
+ "version": 7
 }

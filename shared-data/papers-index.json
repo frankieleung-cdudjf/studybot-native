@@ -7254,6 +7254,9 @@
   },
   "note": "海淀高三查漏补缺练习；试卷与参考答案刊于同一来源页；44题已结构化进考点匹配池",
   "grade": "高三",
+  "examType": "mock",
+  "source": "高考题库",
+  "credibility": "公开转载",
   "sourceUrl": "https://www.gaokaotiku.com/proxy-pdf.php?id=59072"
  },
  {
@@ -7268,8 +7271,11 @@
    "objective": 10,
    "subjective": 5
   },
-  "note": "长沙一模；来源页含完整试题与参考答案，未结构化",
+  "note": "长沙一模；来源页含完整试题与参考答案（仅选择题部分）；7道选择题已结构化进考点匹配池",
   "grade": "高三",
+  "examType": "mock",
+  "source": "sjds.net",
+  "credibility": "公开转载",
   "sourceUrl": "https://www.sjds.net/a/465087.html"
  },
  {
@@ -7548,5 +7554,86 @@
   "source": "DOC985文库",
   "credibility": "公开转载",
   "sourceUrl": "https://www.doc985.com/doc/347682.html"
+ }
+,
+ {
+  "id": "mock-2022-gz-math-paper",
+  "year": 2022,
+  "province": "广东省广州市",
+  "subject": "数学",
+  "kind": "paper",
+  "filename": "2022年广东省广州市高三数学模拟卷.pdf",
+  "url": "https://max.book118.com/try_down/357001031165006100.pdf",
+  "duration": 120,
+  "structure": {
+   "objective": 12,
+   "subjective": 6
+  },
+  "note": "广州一模；book118试下载仅前11页（试题第1~22题完整，参考答案仅含第1~3题）；19题已结构化进考点匹配池（第6、18、19题未入库）",
+  "grade": "高三",
+  "examType": "mock",
+  "source": "book118",
+  "credibility": "公开转载",
+  "sourceUrl": "https://max.book118.com/try_down/357001031165006100.pdf"
+ },
+ {
+  "id": "mock-2022-hd-chem-paper",
+  "year": 2022,
+  "province": "北京市海淀区",
+  "subject": "化学",
+  "kind": "paper",
+  "filename": "2022年北京市海淀区高三化学模拟卷（一模）试题及答案.pdf",
+  "url": "https://17094505.s21i.faiusr.com/61/ABUIABA9GAAgzdLjoQYogPT1iQQ.pdf",
+  "duration": 90,
+  "structure": {
+   "objective": 14,
+   "subjective": 5
+  },
+  "note": "海淀一模（2022.03）；试卷与参考答案合刊于同一来源文件，App内可下载；14题已结构化进考点匹配池（第1、2、12、13、14题与第18题（3）（4）（6）（7）小问未入库）",
+  "grade": "高三",
+  "examType": "mock",
+  "source": "北京高考在线（faiusr CDN）",
+  "credibility": "公开转载",
+  "sourceUrl": "https://17094505.s21i.faiusr.com/61/ABUIABA9GAAgzdLjoQYogPT1iQQ.pdf"
+ },
+ {
+  "id": "mock-2022-fs-chem-paper",
+  "year": 2022,
+  "province": "北京市房山区",
+  "subject": "化学",
+  "kind": "paper",
+  "filename": "2022年北京市房山区高三化学模拟卷（一模）试题及答案.pdf",
+  "url": "https://cdn.gaokzx.com/zixunzhan/202403/ddbf5341-e212-42d1-8c4b-2795f6ea2d6c.pdf",
+  "duration": 90,
+  "structure": {
+   "objective": 14,
+   "subjective": 5
+  },
+  "note": "房山一模（2022）；试卷与参考答案合刊于同一来源文件，App内可下载；10题已结构化进考点匹配池（第2、3、5、9、10、11、12、13、14题与第15题（2）（6）（7）小问未入库）",
+  "grade": "高三",
+  "examType": "mock",
+  "source": "北京高考在线（gaokzx CDN）",
+  "credibility": "公开转载",
+  "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/ddbf5341-e212-42d1-8c4b-2795f6ea2d6c.pdf"
+ },
+ {
+  "id": "mock-2022-hd-bio-paper",
+  "year": 2022,
+  "province": "北京市海淀区",
+  "subject": "生物",
+  "kind": "paper",
+  "filename": "2022年北京市海淀区高三生物模拟卷（一模）试题及答案.pdf",
+  "url": "https://cdn.gaokzx.com/zixunzhan/202403/ec51e76d-9b15-4089-abe1-b771ee3ed006.pdf",
+  "duration": 90,
+  "structure": {
+   "objective": 15,
+   "subjective": 6
+  },
+  "note": "海淀一模（2022.03）；试卷与参考答案合刊于同一来源文件，App内可下载；20题已结构化进考点匹配池（第3题与第18题（3）、第20题（4）②小问未入库）",
+  "grade": "高三",
+  "examType": "mock",
+  "source": "北京高考在线（gaokzx CDN）",
+  "credibility": "公开转载",
+  "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/ec51e76d-9b15-4089-abe1-b771ee3ed006.pdf"
  }
 ]
