@@ -38,7 +38,9 @@ object PhotoSolveService {
         .connectTimeout(PhotoSolveProtocol.REQUEST_TIMEOUT_SECONDS, TimeUnit.SECONDS)
         .readTimeout(PhotoSolveProtocol.REQUEST_TIMEOUT_SECONDS, TimeUnit.SECONDS)
         .writeTimeout(PhotoSolveProtocol.REQUEST_TIMEOUT_SECONDS, TimeUnit.SECONDS)
-        .callTimeout(PhotoSolveProtocol.REQUEST_TIMEOUT_SECONDS + 30, TimeUnit.SECONDS)
+        // v9.9 Lane C（B-V99-5）：超时统一为 60s，与超时文案“60 秒无响应”一致；
+        // 旧版 callTimeout 为 60+30=90s，文案与实际不一致。
+        .callTimeout(PhotoSolveProtocol.REQUEST_TIMEOUT_SECONDS, TimeUnit.SECONDS)
         .build()
 
     /**

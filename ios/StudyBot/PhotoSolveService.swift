@@ -47,6 +47,26 @@ struct PhotoSolveResult: Codable, Equatable {
             && conclusion.isEmpty && scorePoints.isEmpty && pitfalls.isEmpty
     }
 
+    /// v9.9 Lane C（B-V99-4）：七段全部非空才算完整；部分 JSON 只缺个别段时
+    /// 不抛错——UI 渲染已有段并提示缺失段（见 missingSegments），供测试与 UI 断言。
+    var isComplete: Bool {
+        !question.isEmpty && !subject.isEmpty && !analysis.isEmpty && !solutionSteps.isEmpty
+            && !conclusion.isEmpty && !scorePoints.isEmpty && !pitfalls.isEmpty
+    }
+
+    /// 缺失的段名（中文），供 UI 提示“本次解析缺失：得分点、易错点”等。
+    var missingSegments: [String] {
+        var missing: [String] = []
+        if question.isEmpty { missing.append("识别题干") }
+        if subject.isEmpty { missing.append("学科") }
+        if analysis.isEmpty { missing.append("思路分析") }
+        if solutionSteps.isEmpty { missing.append("完整解答") }
+        if conclusion.isEmpty { missing.append("结论") }
+        if scorePoints.isEmpty { missing.append("得分点") }
+        if pitfalls.isEmpty { missing.append("易错点") }
+        return missing
+    }
+
     /// 宽容解析：字段缺失时给空值；solution_steps 接受字符串或数组；整体不是
     /// JSON 时把原文当作单步解答，保证永远能渲染、不闪退。
     static func fromModelText(_ text: String) -> PhotoSolveResult {
@@ -81,6 +101,7 @@ enum PhotoSolveError: LocalizedError {
     case ocrEmpty
     case unauthorized
     case quotaExceeded
+    case rateLimited
     case modelNotFound(provider: String)
     case network(String)
     case timeout
@@ -91,11 +112,14 @@ enum PhotoSolveError: LocalizedError {
         case .noApiKey:
             return "尚未配置 API Key。请先到“我的 → 设置”中填写你自己的 DeepSeek / 豆包 API Key，再回来解题。"
         case .ocrEmpty:
-            return "未能从照片中识别出题目文字。请重拍一张更清晰、更正的照片（光线充足、题目完整入镜），或改用豆包视觉模型直接看图识别。"
+            return "未能从照片中识别出题目文字。请重拍一张更清晰、更正的照片（光线充足、题目完整入镜）后重试，或改用豆包视觉模型直接看图识别。"
         case .unauthorized:
             return "API Key 无效或已过期（接口返回 401）。请到“我的 → 设置”检查 Key 是否填错、多余空格，确认无误后重试。"
         case .quotaExceeded:
-            return "调用被限流或余额不足（接口返回 402/429）。请稍后再试，或检查该 Key 的余额与额度。"
+            // v9.9 Lane C（B-V99-5）：402 余额不足与 429 限流文案分开。
+            return "账户余额不足（接口返回 402）。请到服务商控制台检查该 Key 的余额与额度，充值或更换 Key 后重试。"
+        case .rateLimited:
+            return "调用过于频繁被限流（接口返回 429）。请稍等片刻后再试，连续出现请降低调用频率后重试。"
         case .modelNotFound(let provider):
             if provider == "豆包" {
                 return "模型不存在（接口返回 404）。豆包需在火山引擎方舟控制台创建推理接入点，并把接入点 ID（ep-…）填到设置里的“模型 / 接入点”一栏。"
@@ -142,6 +166,12 @@ enum PhotoSolveService {
     static func solve(image: UIImage, provider: String, apiKey: String, model: String) async throws -> PhotoSolveResult {
         let key = apiKey.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !key.isEmpty else { throw PhotoSolveError.noApiKey }
+        // v9.9 Lane C（B-V99-3）：零尺寸图片守卫——压缩前判 size，抛“读取照片失败”
+        // 类错误，走报错+重试；旧版 normalizedImage 对 0 尺寸做 1600/0 除法（得 +inf
+        // 后取整为 1x1 空白图），损坏/空图片会被当成正常图继续解题。
+        guard image.size.width > 0, image.size.height > 0 else {
+            throw PhotoSolveError.badResponse("读取照片失败")
+        }
         if key == mockSentinelKey {
             // v9.7 Lane 3：模拟路径同样走压缩步骤（只验证图片可处理，不发请求），
             // 再返回模拟结果；OCR 与在线调用仍由模拟返回代替。
@@ -172,8 +202,11 @@ enum PhotoSolveService {
     // MARK: 图片处理
 
     /// 纠正方向并把长边压到 1600px 内，再转 JPEG（0.82），控制上传体积。
+    /// v9.9 Lane C（B-V99-3）：零尺寸图片直接原样返回，不进渲染器（调用方 solve
+    /// 已先抛“读取照片失败”；此处为防御性守卫）。
     static func normalizedImage(_ image: UIImage) -> UIImage {
         let size = image.size
+        guard size.width > 0, size.height > 0 else { return image }
         let scale = min(1, maxImageDimension / max(size.width, size.height))
         let target = CGSize(width: max(1, size.width * scale), height: max(1, size.height * scale))
         let format = UIGraphicsImageRendererFormat()
@@ -233,7 +266,9 @@ enum PhotoSolveService {
         request.timeoutInterval = requestTimeout
 
         var userContent: [[String: Any]] = []
-        if isDoubao, let b64 = imageBase64 {
+        // v9.9 Lane C（B-V99-1）：豆包只有图片 base64 非空才发图；空串时退化为纯文字，
+        // 绝不拼 "data:image/jpeg;base64," 空 image_url 发出（与安卓同款）。
+        if isDoubao, let b64 = imageBase64, !b64.isEmpty {
             userContent.append([
                 "type": "image_url",
                 "image_url": ["url": "data:image/jpeg;base64,\(b64)"]
@@ -269,7 +304,9 @@ enum PhotoSolveService {
 
         let config = URLSessionConfiguration.default
         config.timeoutIntervalForRequest = requestTimeout
-        config.timeoutIntervalForResource = requestTimeout + 30
+        // v9.9 Lane C（B-V99-5）：资源超时统一为 60s，与超时文案“60 秒无响应”一致；
+        // 旧版为 60+30=90s，文案与实际不一致（与安卓 callTimeout 同款）。
+        config.timeoutIntervalForResource = requestTimeout
         let session = URLSession(configuration: config)
         let data: Data
         let response: URLResponse
@@ -299,7 +336,8 @@ enum PhotoSolveService {
     static func mapHTTPError(status: Int, data: Data, provider: String) -> PhotoSolveError {
         switch status {
         case 401: return .unauthorized
-        case 402, 429: return .quotaExceeded
+        case 402: return .quotaExceeded
+        case 429: return .rateLimited
         case 404: return .modelNotFound(provider: provider)
         default:
             var detail = "HTTP \(status)"
@@ -348,5 +386,125 @@ enum PhotoSolveService {
             conclusion: "最小值是 2（x = 1 时取得），最大值是 6（x = 3 时取得）。",
             scorePoints: ["得分点1：配方或求出对称轴 x = 1（2 分）", "得分点2：判断顶点在区间内并求出最小值 2（2 分）", "得分点3：比较端点值得出最大值 6（2 分）"],
             pitfalls: ["易错点1：只算端点不看顶点，会漏掉最小值", "易错点2：开口向上的抛物线在对称轴处取最小值，不是最大值"])
+    }
+
+    /// v9.9 Lane C：分学科 / 分题型的模拟返回（TEST-MOCK 专用，不联网），与安卓
+    /// PhotoSolveProtocol.mockResultFor 同款 canned 内容；未知组合回落到默认数学题。
+    static func mockResultFor(subject: String, type: String = "") -> PhotoSolveResult {
+        switch type {
+        case "选择":
+            return PhotoSolveResult(
+                question: "下列函数中，在区间 [0, 3] 上最大值是 6 的是（ ）。A．f(x) = x² - 2x + 3  B．f(x) = -x² + 2x + 3  C．f(x) = x² + 2x + 3  D．f(x) = -x² - 2x + 3",
+                subject: "数学",
+                analysis: "选择题：逐项求各函数在闭区间上的最大值，排除法锁定唯一符合项。",
+                solutionSteps: ["第1步：配方得 A 项 f(x) = (x - 1)² + 2，顶点在区间内，最大值 f(3) = 6。",
+                                "第2步：B 项开口向下，顶点 x = 1 处取最大值 4，不符；C、D 项端点值均不为 6。",
+                                "第3步：只有 A 项最大值是 6。"],
+                conclusion: "答案：A，最大值是 6（x = 3 时取得）。",
+                scorePoints: ["得分点1：配方或求出对称轴（2 分）", "得分点2：比较端点值得出最大值 6（2 分）"],
+                pitfalls: ["易错点1：只看顶点不看端点，会误判最大值", "易错点2：开口向下与开口向上的最值位置混淆"])
+        case "填空":
+            return PhotoSolveResult(
+                question: "已知函数 f(x) = x² - 2x + 3，则 f(x) 在区间 [0, 3] 上的最小值是 ____。",
+                subject: "数学",
+                analysis: "填空题：二次函数闭区间最值，先求对称轴与顶点，再判断顶点是否在区间内。",
+                solutionSteps: ["第1步：配方得 f(x) = (x - 1)² + 2，对称轴为 x = 1。",
+                                "第2步：顶点横坐标 x = 1 在区间 [0, 3] 内，故最小值 f(1) = 2。"],
+                conclusion: "答案：2。",
+                scorePoints: ["得分点1：求出对称轴 x = 1（2 分）", "得分点2：求出最小值 2（2 分）"],
+                pitfalls: ["易错点1：只算端点不看顶点，会填 3", "易错点2：最小值与最小值点混淆"])
+        case "证明":
+            return PhotoSolveResult(
+                question: "证明：函数 f(x) = x² - 2x + 3 在区间 [1, 3] 上单调递增。",
+                subject: "数学",
+                analysis: "证明题：用定义法或导数法，任取区间内两点比较函数值大小，每一步写清依据。",
+                solutionSteps: ["第1步：任取 1 ≤ x₁ < x₂ ≤ 3，作差 f(x₂) - f(x₁) = (x₂ - x₁)(x₂ + x₁ - 2)。",
+                                "第2步：由 x₂ - x₁ > 0，x₂ + x₁ - 2 > 0，得 f(x₂) - f(x₁) > 0。",
+                                "第3步：故 f(x₂) > f(x₁)，f(x) 在 [1, 3] 上单调递增。"],
+                conclusion: "得证：f(x) 在区间 [1, 3] 上单调递增。",
+                scorePoints: ["得分点1：正确作差并因式分解（3 分）", "得分点2：判断差的符号并下结论（3 分）"],
+                pitfalls: ["易错点1：作差后不分解，符号判不出来", "易错点2：只证端点不证任意两点，证明不完整"])
+        case "实验":
+            return PhotoSolveResult(
+                question: "用打点计时器研究小车运动：纸带上每 5 个点取一个计数点，相邻计数点间距离依次为 2.40 cm、3.20 cm、4.00 cm、4.80 cm，打点周期为 0.02 s，求小车的加速度。",
+                subject: "物理",
+                analysis: "实验题：逐差法求加速度，注意单位换算与有效数字，每一步写清依据。",
+                solutionSteps: ["第1步：相邻计数点时间间隔 T = 5 × 0.02 s = 0.10 s。",
+                                "第2步：逐差法 a = [(4.00 + 4.80) - (2.40 + 3.20)] × 10⁻² ÷ (2T)² = 0.80 m/s²。",
+                                "第3步：结果保留两位有效数字。"],
+                conclusion: "小车的加速度为 0.80 m/s²。",
+                scorePoints: ["得分点1：算出计数点时间间隔 T = 0.10 s（2 分）", "得分点2：逐差法列式并求出 0.80 m/s²（4 分）"],
+                pitfalls: ["易错点1：把打点周期 0.02 s 直接当计数点间隔", "易错点2：单位 cm 未换算成 m，结果差 100 倍"])
+        case "作图描述":
+            return PhotoSolveResult(
+                question: "画出函数 y = x² - 2x + 3 在区间 [0, 3] 上的图像，并描述其单调性与最值。",
+                subject: "数学",
+                analysis: "作图描述题：先配方找顶点与对称轴，再列表描点作图，最后用图像读出单调性与最值。",
+                solutionSteps: ["第1步：配方得 y = (x - 1)² + 2，顶点 (1, 2)，对称轴 x = 1，开口向上。",
+                                "第2步：取点 (0, 3)、(1, 2)、(2, 3)、(3, 6)，光滑曲线连线作图。",
+                                "第3步：由图读出：在 [0, 1] 上单调递减，在 [1, 3] 上单调递增；最小值 2，最大值 6。"],
+                conclusion: "图像为开口向上的抛物线一段，顶点 (1, 2)；[0, 1] 递减，[1, 3] 递增；最小值 2，最大值 6。",
+                scorePoints: ["得分点1：顶点与对称轴正确（2 分）", "得分点2：图像形状与关键点正确（2 分）", "得分点3：单调性与最值描述正确（2 分）"],
+                pitfalls: ["易错点1：只画 [0, 3] 这一段，画成整条抛物线", "易错点2：顶点坐标标错，图像整体平移"])
+        default:
+            break
+        }
+        switch subject {
+        case "物理":
+            return PhotoSolveResult(
+                question: "质量为 2 kg 的物体在水平拉力 F = 10 N 作用下沿光滑水平面运动，求物体的加速度。",
+                subject: "物理",
+                analysis: "牛顿第二定律计算题：先受力分析，再列 F = ma 求加速度。",
+                solutionSteps: ["第1步：物体受重力、支持力与水平拉力，竖直方向合力为零。",
+                                "第2步：由牛顿第二定律 F = ma，得 a = F/m = 10/2 = 5 m/s²，方向与拉力相同。"],
+                conclusion: "物体的加速度为 5 m/s²，方向与拉力 F 相同。",
+                scorePoints: ["得分点1：受力分析正确（2 分）", "得分点2：列出 F = ma 并求出 5 m/s²（3 分）"],
+                pitfalls: ["易错点1：光滑水平面无摩擦力，勿多算摩擦力", "易错点2：加速度方向漏写"])
+        case "化学":
+            return PhotoSolveResult(
+                question: "用 5.6 g 铁与足量稀盐酸反应，生成氢气在标准状况下的体积是多少升？（Fe = 56）",
+                subject: "化学",
+                analysis: "化学计算题：先写方程式，再按物质的量之比换算，最后换算成标准状况体积。",
+                solutionSteps: ["第1步：Fe + 2HCl = FeCl₂ + H₂↑，n(Fe) = 5.6/56 = 0.1 mol。",
+                                "第2步：由方程式得 n(H₂) = 0.1 mol，标准状况下 V = 0.1 × 22.4 = 2.24 L。"],
+                conclusion: "生成氢气在标准状况下的体积是 2.24 L。",
+                scorePoints: ["得分点1：化学方程式正确（2 分）", "得分点2：物质的量换算与体积计算正确（3 分）"],
+                pitfalls: ["易错点1：相对原子质量取错导致物质的量算错", "易错点2：标准状况气体摩尔体积 22.4 L/mol 用错"])
+        case "生物":
+            return PhotoSolveResult(
+                question: "豌豆高茎（Dd）自交，后代中高茎植株所占的比例是多少？",
+                subject: "生物",
+                analysis: "遗传计算题：先写出配子类型，再画棋盘格或用分离比求后代表现型比例。",
+                solutionSteps: ["第1步：Dd 产生 D、d 两种配子，比例 1:1。",
+                                "第2步：自交后代基因型 DD:Dd:dd = 1:2:1，表现型高茎:矮茎 = 3:1。",
+                                "第3步：高茎植株占 3/4。"],
+                conclusion: "后代中高茎植株占 3/4。",
+                scorePoints: ["得分点1：写出配子与基因型比 1:2:1（2 分）", "得分点2：求出表现型比例 3:1 与高茎占比 3/4（2 分）"],
+                pitfalls: ["易错点1：把基因型比 1:2:1 当成表现型比", "易错点2：高茎中纯合与杂合比例混淆"])
+        case "英语":
+            return PhotoSolveResult(
+                question: "Choose the correct word: Neither of them ___ (is / are) coming to the meeting.",
+                subject: "英语",
+                analysis: "语法选择题：neither of + 复数名词作主语，谓语动词用单数，属主谓一致考点。",
+                solutionSteps: ["第1步：neither of them 作主语时，neither 为单数意义，谓语动词用单数形式。",
+                                "第2步：排除 are，选 is。",
+                                "第3步：全句为 Neither of them is coming to the meeting."],
+                conclusion: "答案：is。",
+                scorePoints: ["得分点1：判断 neither 作主语谓语用单数（2 分）", "得分点2：选出 is 并写出完整句子（2 分）"],
+                pitfalls: ["易错点1：被 them 的复数形式干扰，误选 are", "易错点2：neither 与 either 的主谓一致规则混淆"])
+        case "地理":
+            return PhotoSolveResult(
+                question: "读中国东部季风区气候图，判断甲地（华北平原）的气候类型，并说明其夏季降水特征。",
+                subject: "地理",
+                analysis: "地理读图题：先定位甲地，再按气候类型判据归类，最后结合季风特征描述降水。",
+                solutionSteps: ["第1步：甲地位于华北平原，属温带季风气候。",
+                                "第2步：夏季受东南季风影响，降水集中，多暴雨。",
+                                "第3步：降水季节分配不均，夏季降水约占全年 70%。"],
+                conclusion: "甲地为温带季风气候，夏季降水集中、多暴雨，约占全年降水量的 70%。",
+                scorePoints: ["得分点1：判断气候类型为温带季风气候（2 分）", "得分点2：说出夏季降水集中、多暴雨（2 分）"],
+                pitfalls: ["易错点1：温带季风气候与亚热带季风气候混淆", "易错点2：只说雨热同期，不提降水集中程度"])
+        default:
+            return mockResult()
+        }
     }
 }
