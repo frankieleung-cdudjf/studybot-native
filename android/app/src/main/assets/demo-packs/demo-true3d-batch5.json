@@ -1,0 +1,1343 @@
+[
+ {
+  "id": "chem-nacl",
+  "kind": "mol",
+  "subject": "chem",
+  "grade": "高一",
+  "name": "chem-nacl（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "n",
+    "label": "晶胞数 / 边",
+    "min": 2,
+    "max": 3,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "rot",
+    "label": "旋转角度 (°)",
+    "min": 0,
+    "max": 360,
+    "step": 5,
+    "def": 0
+   }
+  ],
+  "data": {
+   "scene": "lattice3d",
+   "shape": "nacl",
+   "steps": [
+    "① 看晶格：Na⁺ 与 Cl⁻ 交替排布，没有单个 NaCl 分子。",
+    "② 数配位：每个 Na⁺ 周围有 6 个 Cl⁻，每个 Cl⁻ 周围有 6 个 Na⁺。",
+    "③ 拖晶胞数，看晶格向三维延展；晶胞含 Na⁺ 4、Cl⁻ 4。",
+    "④ 结论：NaCl 是离子晶体，a=563 pm，配位数 6，靠离子键结合。"
+   ],
+   "note": "晶胞边长 a=563 pm；Na⁺、Cl⁻ 配位数均为 6；每个晶胞含 Na⁺ 4 个、Cl⁻ 4 个；密度 2.16 g/cm³"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-kcl",
+  "kind": "mol",
+  "subject": "chem",
+  "grade": "高一",
+  "name": "chem-kcl（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "n",
+    "label": "晶胞数 / 边",
+    "min": 2,
+    "max": 3,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "rot",
+    "label": "旋转角度 (°)",
+    "min": 0,
+    "max": 360,
+    "step": 5,
+    "def": 0
+   }
+  ],
+  "data": {
+   "scene": "lattice3d",
+   "shape": "kcl",
+   "steps": [
+    "① 看晶格：K⁺ 与 Cl⁻ 交替排布，NaCl 型结构。",
+    "② 数配位：K⁺、Cl⁻ 配位数均为 6。",
+    "③ 对比 NaCl：K⁺ 半径更大，晶胞边长 629 pm > 563 pm。",
+    "④ 结论：KCl 是离子晶体，a=629 pm，配位数 6。"
+   ],
+   "note": "晶胞边长 a=629 pm；K⁺、Cl⁻ 配位数均为 6；每个晶胞含 K⁺ 4 个、Cl⁻ 4 个；密度 1.98 g/cm³"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-cao",
+  "kind": "mol",
+  "subject": "chem",
+  "grade": "高一",
+  "name": "chem-cao（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "n",
+    "label": "晶胞数 / 边",
+    "min": 2,
+    "max": 3,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "rot",
+    "label": "旋转角度 (°)",
+    "min": 0,
+    "max": 360,
+    "step": 5,
+    "def": 0
+   }
+  ],
+  "data": {
+   "scene": "lattice3d",
+   "shape": "cao",
+   "steps": [
+    "① 看晶格：Ca²⁺ 与 O²⁻ 交替排布，NaCl 型结构。",
+    "② 数配位：Ca²⁺、O²⁻ 配位数均为 6。",
+    "③ 熔点高：CaO 熔点 2572 ℃，离子键强（电荷高、半径小）。",
+    "④ 结论：CaO 是离子晶体，a=481 pm，配位数 6。"
+   ],
+   "note": "晶胞边长 a=481 pm；Ca²⁺、O²⁻ 配位数均为 6；每个晶胞含 Ca²⁺ 4 个、O²⁻ 4 个；密度 3.34 g/cm³"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-mgo",
+  "kind": "mol",
+  "subject": "chem",
+  "grade": "高一",
+  "name": "chem-mgo（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "n",
+    "label": "晶胞数 / 边",
+    "min": 2,
+    "max": 3,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "rot",
+    "label": "旋转角度 (°)",
+    "min": 0,
+    "max": 360,
+    "step": 5,
+    "def": 0
+   }
+  ],
+  "data": {
+   "scene": "lattice3d",
+   "shape": "mgo",
+   "steps": [
+    "① 看晶格：Mg²⁺ 与 O²⁻ 交替排布，NaCl 型结构。",
+    "② 数配位：Mg²⁺、O²⁻ 配位数均为 6。",
+    "③ 对比 CaO：Mg²⁺ 更小，晶胞边长 421 pm < 481 pm，熔点更高（2852 ℃）。",
+    "④ 结论：MgO 是离子晶体，a=421 pm，配位数 6。"
+   ],
+   "note": "晶胞边长 a=421 pm；Mg²⁺、O²⁻ 配位数均为 6；每个晶胞含 Mg²⁺ 4 个、O²⁻ 4 个；密度 3.58 g/cm³"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-fe2o3",
+  "kind": "mol",
+  "subject": "chem",
+  "grade": "高一",
+  "name": "chem-fe2o3（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "n",
+    "label": "晶胞数 / 边",
+    "min": 2,
+    "max": 3,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "rot",
+    "label": "旋转角度 (°)",
+    "min": 0,
+    "max": 360,
+    "step": 5,
+    "def": 0
+   }
+  ],
+  "data": {
+   "scene": "lattice3d",
+   "shape": "fe2o3",
+   "steps": [
+    "① 看晶格：O²⁻ 作六方密堆积，Fe³⁺ 填在八面体空隙里。",
+    "② 数比例：Fe³⁺ 与 O²⁻ 个数比 2:3，符合 Fe₂O₃。",
+    "③ 数配位：Fe³⁺ 周围 6 个 O²⁻，O²⁻ 周围 4 个 Fe³⁺。",
+    "④ 结论：Fe₂O₃ 是离子晶体，赤铁矿，Fe³⁺ 占 2/3 的八面体空隙。"
+   ],
+   "note": "六方晶胞 a=503 pm、c=1375 pm；Fe³⁺:O²⁻ = 2:3；Fe³⁺ 配位数 6，O²⁻ 配位数 4；密度 5.26 g/cm³"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-caco3",
+  "kind": "mol",
+  "subject": "chem",
+  "grade": "高一",
+  "name": "chem-caco3（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "n",
+    "label": "晶胞数 / 边",
+    "min": 2,
+    "max": 3,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "rot",
+    "label": "旋转角度 (°)",
+    "min": 0,
+    "max": 360,
+    "step": 5,
+    "def": 0
+   }
+  ],
+  "data": {
+   "scene": "lattice3d",
+   "shape": "caco3",
+   "steps": [
+    "① 看晶格：Ca²⁺ 与 CO₃²⁻ 交替排布，没有单个 CaCO₃ 分子。",
+    "② 看 CO₃²⁻：平面正三角形，C 居中，O—C—O 键角 120°。",
+    "③ 数比例：Ca²⁺ 与 CO₃²⁻ 个数比 1:1。",
+    "④ 结论：CaCO₃ 是离子晶体，含共价键的原子团 CO₃²⁻。"
+   ],
+   "note": "Ca²⁺ 与 CO₃²⁻ 个数比 1:1；CO₃²⁻ 为平面三角形，C 在中心、3 个 O 在顶点，键角 120°；密度 2.71 g/cm³"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-graphite",
+  "kind": "mol",
+  "subject": "chem",
+  "grade": "高一",
+  "name": "chem-graphite（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "n",
+    "label": "晶胞数 / 边",
+    "min": 2,
+    "max": 3,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "rot",
+    "label": "旋转角度 (°)",
+    "min": 0,
+    "max": 360,
+    "step": 5,
+    "def": 0
+   }
+  ],
+  "data": {
+   "scene": "lattice3d",
+   "shape": "graphite",
+   "steps": [
+    "① 看一层：碳原子排成正六边形网，键角 120°。",
+    "② 看层间：层间距 335 pm，层间只有范德华力，可滑动——石墨软、能导电。",
+    "③ 对比金刚石：金刚石是空间网状结构，最硬；石墨是层状，最软。",
+    "④ 结论：石墨是混合型晶体（层内共价键、层间范德华力）。"
+   ],
+   "note": "层内 C—C 键长 142 pm、键角 120°；层间距 335 pm；层内共价键、层间范德华力；密度 2.26 g/cm³"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-crystal",
+  "kind": "mol",
+  "subject": "chem",
+  "grade": "高一",
+  "name": "晶体结构：CsCl 与金刚石（真 3D）",
+  "kw": "CsCl 金刚石 晶体结构 配位数",
+  "desc": "CsCl 体心立方与金刚石正四面体网状结构对比",
+  "formula": "CsCl（配位数 8）；金刚石（配位数 4，C—C 154 pm）",
+  "point": "考点：晶体结构（必修二·化学键）",
+  "q": "晶体结构对比",
+  "params": [
+   {
+    "k": "t",
+    "label": "晶型（0=CsCl，1=金刚石）",
+    "min": 0,
+    "max": 1,
+    "step": 1,
+    "def": 0
+   },
+   {
+    "k": "rot",
+    "label": "旋转角度 (°)",
+    "min": 0,
+    "max": 360,
+    "step": 5,
+    "def": 0
+   }
+  ],
+  "data": {
+   "scene": "lattice3d",
+   "shape": "crystal",
+   "steps": [
+    "① 拖晶型滑杆：0 看 CsCl，1 看金刚石。",
+    "② CsCl：Cs⁺ 在体心、Cl⁻ 在顶点，配位数 8，a=412 pm。",
+    "③ 金刚石：C 正四面体网，配位数 4，C—C 154 pm，a=357 pm。",
+    "④ 结论：配位数由半径比决定；金刚石是共价晶体，最硬。"
+   ],
+   "note": "CsCl：a=412 pm，配位数 8，密度 3.99 g/cm³；金刚石：a=357 pm，C—C 154 pm，配位数 4，密度 3.51 g/cm³",
+   "apparatus": "晶体结构对比"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-zn-cuso4",
+  "kind": "mol",
+  "subject": "chem",
+  "grade": "高一",
+  "name": "chem-zn-cuso4（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "c",
+    "label": "CuSO₄ 浓度 (mol/L)",
+    "min": 0.1,
+    "max": 2,
+    "step": 0.1,
+    "def": 1
+   },
+   {
+    "k": "prog",
+    "label": "反应进程 (%)",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "def": 50
+   }
+  ],
+  "data": {
+   "scene": "beaker3d",
+   "shape": "zn-cuso4",
+   "steps": [
+    "① 看装置：烧杯里是蓝色 CuSO₄ 溶液，锌片浸在其中。",
+    "② 拖进程：Zn 置换出 Cu，锌片表面析出红色铜，溶液蓝色变浅。",
+    "③ 看离子层：Zn²⁺ 进入溶液，Cu²⁺ 得电子变 Cu，SO₄²⁻ 不变。",
+    "④ 结论：Zn + CuSO₄ = ZnSO₄ + Cu，Zn 比 Cu 活泼。"
+   ],
+   "note": "离子方程式：Zn + Cu²⁺ = Zn²⁺ + Cu；蓝色褪去说明 Cu²⁺ 浓度减小",
+   "apparatus": "烧杯 + 锌片",
+   "reagents": [
+    "锌片",
+    "CuSO₄ 溶液（蓝色）"
+   ],
+   "phenomenon": "锌片表面析出红色铜，溶液蓝色逐渐变浅"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-caco3-hcl",
+  "kind": "mol",
+  "subject": "chem",
+  "grade": "高一",
+  "name": "chem-caco3-hcl（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "c",
+    "label": "盐酸浓度 (mol/L)",
+    "min": 0.5,
+    "max": 3,
+    "step": 0.5,
+    "def": 1
+   },
+   {
+    "k": "prog",
+    "label": "反应进程 (%)",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "def": 50
+   }
+  ],
+  "data": {
+   "scene": "beaker3d",
+   "shape": "caco3-hcl",
+   "steps": [
+    "① 看装置：试管里 CaCO₃ 固体 + 稀盐酸。",
+    "② 拖进程：固体溶解，冒出大量 CO₂ 气泡。",
+    "③ 检验：通入澄清石灰水，石灰水变浑浊。",
+    "④ 结论：CaCO₃ + 2HCl = CaCl₂ + H₂O + CO₂↑。"
+   ],
+   "note": "离子方程式：CaCO₃ + 2H⁺ = Ca²⁺ + H₂O + CO₂↑",
+   "apparatus": "试管 + 碳酸钙",
+   "reagents": [
+    "CaCO₃ 固体",
+    "稀盐酸"
+   ],
+   "phenomenon": "固体溶解，产生大量气泡"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-h2-burn",
+  "kind": "mol",
+  "subject": "chem",
+  "grade": "高一",
+  "name": "chem-h2-burn（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "c",
+    "label": "氢气流量",
+    "min": 1,
+    "max": 3,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "prog",
+    "label": "反应进程 (%)",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "def": 50
+   }
+  ],
+  "data": {
+   "scene": "beaker3d",
+   "shape": "h2-burn",
+   "steps": [
+    "① 点燃前必须验纯：氢气不纯点燃会爆炸。",
+    "② 看火焰：氢气在空气中燃烧，淡蓝色火焰。",
+    "③ 看烧杯壁：干冷烧杯罩在火焰上，内壁出现水雾。",
+    "④ 结论：2H₂ + O₂ = 2H₂O（点燃），产物只有水，是清洁能源。"
+   ],
+   "note": "火焰淡蓝色；烧杯内壁水雾证明生成了水",
+   "apparatus": "尖嘴导管 + 干冷烧杯",
+   "reagents": [
+    "氢气",
+    "氧气（空气）"
+   ],
+   "phenomenon": "淡蓝色火焰，烧杯壁出现水雾"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-al-hcl",
+  "kind": "mol",
+  "subject": "chem",
+  "grade": "高一",
+  "name": "chem-al-hcl（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "c",
+    "label": "盐酸浓度 (mol/L)",
+    "min": 0.5,
+    "max": 3,
+    "step": 0.5,
+    "def": 1
+   },
+   {
+    "k": "prog",
+    "label": "反应进程 (%)",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "def": 50
+   }
+  ],
+  "data": {
+   "scene": "beaker3d",
+   "shape": "al-hcl",
+   "steps": [
+    "① 看装置：试管里铝片 + 稀盐酸。",
+    "② 拖进程：铝片表面冒出大量 H₂ 气泡，铝片逐渐溶解。",
+    "③ 点燃：收集的 H₂ 点燃有爆鸣声（验纯后）。",
+    "④ 结论：2Al + 6HCl = 2AlCl₃ + 3H₂↑。"
+   ],
+   "note": "离子方程式：2Al + 6H⁺ = 2Al³⁺ + 3H₂↑",
+   "apparatus": "试管 + 铝片",
+   "reagents": [
+    "铝片",
+    "稀盐酸"
+   ],
+   "phenomenon": "铝片溶解，产生大量氢气气泡"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-fe-cuso4",
+  "kind": "mol",
+  "subject": "chem",
+  "grade": "高一",
+  "name": "chem-fe-cuso4（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "c",
+    "label": "CuSO₄ 浓度 (mol/L)",
+    "min": 0.1,
+    "max": 1,
+    "step": 0.1,
+    "def": 0.5
+   },
+   {
+    "k": "prog",
+    "label": "反应进程 (%)",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "def": 50
+   }
+  ],
+  "data": {
+   "scene": "beaker3d",
+   "shape": "fe-cuso4",
+   "steps": [
+    "① 看装置：烧杯里蓝色 CuSO₄ 溶液，铁钉浸在其中。",
+    "② 拖进程：铁钉表面析出红色铜，溶液由蓝色变浅绿色。",
+    "③ 看离子层：Fe²⁺ 进入溶液（浅绿色），Cu²⁺ 得电子变 Cu。",
+    "④ 结论：Fe + CuSO₄ = FeSO₄ + Cu，Fe 比 Cu 活泼。"
+   ],
+   "note": "离子方程式：Fe + Cu²⁺ = Fe²⁺ + Cu；溶液蓝→浅绿",
+   "apparatus": "烧杯 + 铁钉",
+   "reagents": [
+    "铁钉",
+    "CuSO₄ 溶液（蓝色）"
+   ],
+   "phenomenon": "铁钉表面变红，溶液由蓝变浅绿"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-mg-hcl",
+  "kind": "mol",
+  "subject": "chem",
+  "grade": "高一",
+  "name": "chem-mg-hcl（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "c",
+    "label": "盐酸浓度 (mol/L)",
+    "min": 0.5,
+    "max": 3,
+    "step": 0.5,
+    "def": 1
+   },
+   {
+    "k": "prog",
+    "label": "反应进程 (%)",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "def": 50
+   }
+  ],
+  "data": {
+   "scene": "beaker3d",
+   "shape": "mg-hcl",
+   "steps": [
+    "① 看装置：试管里镁条 + 稀盐酸。",
+    "② 拖进程：镁条剧烈反应，冒出大量 H₂ 气泡，镁条迅速溶解。",
+    "③ 对比铝：Mg 比 Al 活泼，反应更剧烈。",
+    "④ 结论：Mg + 2HCl = MgCl₂ + H₂↑。"
+   ],
+   "note": "离子方程式：Mg + 2H⁺ = Mg²⁺ + H₂↑",
+   "apparatus": "试管 + 镁条",
+   "reagents": [
+    "镁条",
+    "稀盐酸"
+   ],
+   "phenomenon": "剧烈反应，大量气泡，镁条迅速溶解"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-neutralization",
+  "kind": "mol",
+  "subject": "chem",
+  "grade": "高一",
+  "name": "chem-neutralization（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "c",
+    "label": "NaOH 浓度 (mol/L)",
+    "min": 0.1,
+    "max": 1,
+    "step": 0.1,
+    "def": 0.5
+   },
+   {
+    "k": "prog",
+    "label": "反应进程 (%)",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "def": 50
+   }
+  ],
+  "data": {
+   "scene": "beaker3d",
+   "shape": "neutralization",
+   "steps": [
+    "① 看装置：烧杯里盐酸 + 酚酞（无色），滴定管里 NaOH。",
+    "② 拖进程：逐滴加入 NaOH，溶液仍无色（酸过量）。",
+    "③ 滴定终点：最后一滴使溶液恰好变浅红，30 s 不褪色。",
+    "④ 结论：HCl + NaOH = NaCl + H₂O；酚酞遇碱变红。"
+   ],
+   "note": "恰好完全中和时溶液呈中性；酚酞在碱性时变红",
+   "apparatus": "烧杯 + 滴定管",
+   "reagents": [
+    "稀盐酸 + 酚酞",
+    "NaOH 溶液"
+   ],
+   "phenomenon": "滴定终点溶液由无色变浅红"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-photosynthesis",
+  "kind": "mol",
+  "subject": "chem",
+  "grade": "高一",
+  "name": "chem-photosynthesis（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "c",
+    "label": "光照强度",
+    "min": 1,
+    "max": 3,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "prog",
+    "label": "反应进程 (%)",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "def": 50
+   }
+  ],
+  "data": {
+   "scene": "beaker3d",
+   "shape": "photosynthesis",
+   "steps": [
+    "① 看装置：试管里水 + 水草，光照。",
+    "② 拖进程：水草光合作用放出 O₂ 气泡。",
+    "③ 检验：带火星木条复燃，证明是氧气。",
+    "④ 结论：6CO₂ + 6H₂O = C₆H₁₂O₆ + 6O₂（光照、叶绿体）。"
+   ],
+   "note": "光合作用在叶绿体中进行；与生物 bio-photosynthesis 同一过程",
+   "apparatus": "试管 + 水草 + 光源",
+   "reagents": [
+    "水草",
+    "水",
+    "CO₂"
+   ],
+   "phenomenon": "水草放出氧气气泡"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-respiration",
+  "kind": "mol",
+  "subject": "chem",
+  "grade": "高一",
+  "name": "chem-respiration（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "c",
+    "label": "葡萄糖浓度",
+    "min": 1,
+    "max": 3,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "prog",
+    "label": "反应进程 (%)",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "def": 50
+   }
+  ],
+  "data": {
+   "scene": "beaker3d",
+   "shape": "respiration",
+   "steps": [
+    "① 看装置：试管里酵母菌 + 葡萄糖溶液。",
+    "② 拖进程：产生 CO₂ 气泡，通入澄清石灰水变浑浊。",
+    "③ 对比光合作用：呼吸作用消耗 O₂、放出 CO₂、释放能量。",
+    "④ 结论：C₆H₁₂O₆ + 6O₂ = 6CO₂ + 6H₂O + 能量。"
+   ],
+   "note": "有氧呼吸在细胞质基质与线粒体中进行；与生物 bio-respiration 同一过程",
+   "apparatus": "试管 + 酵母菌",
+   "reagents": [
+    "葡萄糖溶液",
+    "酵母菌"
+   ],
+   "phenomenon": "产生 CO₂，澄清石灰水变浑浊"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-salt-hydrolysis",
+  "kind": "reaction",
+  "subject": "chem",
+  "grade": "高二",
+  "name": "盐类水解：醋酸钠溶液（真 3D）",
+  "kw": "盐类水解 醋酸钠 pH",
+  "desc": "CH₃COONa 溶液呈碱性：CH₃COO⁻ 水解产生 OH⁻",
+  "formula": "CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻",
+  "point": "考点：盐类水解（选必二·水溶液中的离子平衡）",
+  "q": "盐类水解",
+  "params": [
+   {
+    "k": "c",
+    "label": "CH₃COONa 浓度 (mol/L)",
+    "min": 0.1,
+    "max": 1,
+    "step": 0.1,
+    "def": 0.5
+   },
+   {
+    "k": "prog",
+    "label": "反应进程 (%)",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "def": 50
+   }
+  ],
+  "data": {
+   "scene": "beaker3d",
+   "shape": "salt-hydrolysis",
+   "steps": [
+    "① 看溶液：CH₃COONa 溶于水，CH₃COO⁻ 发生水解。",
+    "② 看微观：CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻。",
+    "③ 测 pH：溶液 pH > 7，呈碱性（强碱弱酸盐）。",
+    "④ 结论：越弱越水解；水解程度很小，以电离为主的盐不水解。"
+   ],
+   "note": "水解方程式：CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻；pH > 7",
+   "apparatus": "烧杯 + pH 试纸",
+   "reagents": [
+    "CH₃COONa 溶液"
+   ],
+   "phenomenon": "溶液呈碱性，pH > 7"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-esterification",
+  "kind": "reaction",
+  "subject": "chem",
+  "grade": "高三",
+  "name": "酯化反应：乙酸乙酯制取（真 3D）",
+  "kw": "酯化反应 乙酸乙酯",
+  "desc": "乙酸与乙醇在浓硫酸催化下制取乙酸乙酯",
+  "formula": "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O",
+  "point": "考点：酯化反应（选必三·烃的衍生物）",
+  "q": "酯化反应",
+  "params": [
+   {
+    "k": "c",
+    "label": "乙醇 : 乙酸（体积比）",
+    "min": 1,
+    "max": 3,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "prog",
+    "label": "反应进程 (%)",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "def": 50
+   }
+  ],
+  "data": {
+   "scene": "beaker3d",
+   "shape": "esterification",
+   "steps": [
+    "① 看装置：大试管里乙酸 + 乙醇 + 浓硫酸，导管通入饱和 Na₂CO₃ 溶液。",
+    "② 拖进程：加热，乙酸乙酯挥发，液面出现油状分层。",
+    "③ 看吸收：饱和 Na₂CO₃ 吸收乙酸、溶解乙醇、降低酯的溶解度。",
+    "④ 结论：CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O（浓硫酸、加热）。"
+   ],
+   "note": "酯化反应是可逆反应；浓硫酸作催化剂和吸水剂",
+   "apparatus": "大试管 + 饱和 Na₂CO₃",
+   "reagents": [
+    "乙酸",
+    "乙醇",
+    "浓硫酸"
+   ],
+   "phenomenon": "液面出现油状乙酸乙酯层"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-benzene-nitration",
+  "kind": "reaction",
+  "subject": "chem",
+  "grade": "高三",
+  "name": "苯的硝化反应（真 3D）",
+  "kw": "苯 硝化反应 硝基苯",
+  "desc": "苯与浓硝酸在浓硫酸催化下生成硝基苯",
+  "formula": "C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O",
+  "point": "考点：苯的取代反应（选必三·烃）",
+  "q": "苯的硝化",
+  "params": [
+   {
+    "k": "c",
+    "label": "硝酸 : 硫酸（体积比）",
+    "min": 1,
+    "max": 2,
+    "step": 1,
+    "def": 1
+   },
+   {
+    "k": "prog",
+    "label": "反应进程 (%)",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "def": 50
+   }
+  ],
+  "data": {
+   "scene": "beaker3d",
+   "shape": "benzene",
+   "steps": [
+    "① 看装置：试管里苯 + 浓硝酸 + 浓硫酸，水浴 50–60 ℃。",
+    "② 拖进程：生成硝基苯，黄色油状液体沉在下层。",
+    "③ 看分层：硝基苯密度比水大，在下层。",
+    "④ 结论：苯 + HNO₃ = 硝基苯 + H₂O（浓硫酸、50–60 ℃），取代反应。"
+   ],
+   "note": "硝化反应是取代反应；温度过高会生成二硝基苯",
+   "apparatus": "试管 + 水浴",
+   "reagents": [
+    "苯",
+    "浓硝酸",
+    "浓硫酸"
+   ],
+   "phenomenon": "生成黄色油状硝基苯，沉于下层"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-corrosion",
+  "kind": "reaction",
+  "subject": "chem",
+  "grade": "高二",
+  "name": "金属的电化学腐蚀（真 3D）",
+  "kw": "电化学腐蚀 吸氧腐蚀 析氢腐蚀",
+  "desc": "钢铁的吸氧腐蚀与析氢腐蚀对比",
+  "formula": "吸氧腐蚀：2Fe + O₂ + 2H₂O = 2Fe(OH)₂",
+  "point": "考点：金属的电化学腐蚀（选必一·电化学基础）",
+  "q": "电化学腐蚀",
+  "params": [
+   {
+    "k": "t",
+    "label": "腐蚀类型（0=吸氧腐蚀，1=析氢腐蚀）",
+    "min": 0,
+    "max": 1,
+    "step": 1,
+    "def": 0
+   },
+   {
+    "k": "prog",
+    "label": "反应进程 (%)",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "def": 50
+   }
+  ],
+  "data": {
+   "scene": "beaker3d",
+   "shape": "corrosion",
+   "steps": [
+    "① 拖类型滑杆：0 看中性环境的吸氧腐蚀，1 看酸性环境的析氢腐蚀。",
+    "② 吸氧腐蚀：负极 Fe 失电子，正极 O₂ + H₂O 得电子，铁锈在表面生成。",
+    "③ 析氢腐蚀：正极 H⁺ 得电子放出 H₂ 气泡。",
+    "④ 结论：吸氧腐蚀是钢铁腐蚀的主要形式；防腐：牺牲阳极、涂层。"
+   ],
+   "note": "吸氧腐蚀：2Fe + O₂ + 2H₂O = 2Fe(OH)₂；析氢腐蚀：Fe + 2H⁺ = Fe²⁺ + H₂↑",
+   "apparatus": "铁钉 + 电解质溶液",
+   "reagents": [
+    "铁钉",
+    "食盐水 / 稀酸"
+   ],
+   "phenomenon": "吸氧腐蚀生锈；析氢腐蚀放出氢气"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-electrolysis-water",
+  "kind": "mol",
+  "subject": "chem",
+  "grade": "高一",
+  "name": "chem-electrolysis-water（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "c",
+    "label": "电流 (A)",
+    "min": 0.1,
+    "max": 2,
+    "step": 0.1,
+    "def": 0.5
+   },
+   {
+    "k": "prog",
+    "label": "反应进程 (%)",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "def": 50
+   }
+  ],
+  "data": {
+   "scene": "electro3d",
+   "shape": "electrolysis-water",
+   "steps": [
+    "① 看装置：电解槽 + 两电极 + 直流电源，负极接电源负极。",
+    "② 拖进程：负极产生 H₂、正极产生 O₂，气泡体积比 2:1。",
+    "③ 看微观：H⁺ 移向阴极得电子，OH⁻ 移向阳极失电子。",
+    "④ 结论：2H₂O = 2H₂↑ + O₂↑（通电），H₂:O₂ 体积比 2:1。"
+   ],
+   "note": "阴极：2H⁺ + 2e⁻ = H₂↑；阳极：4OH⁻ − 4e⁻ = 2H₂O + O₂↑；H₂:O₂ = 2:1",
+   "apparatus": "电解槽 + 直流电源",
+   "reagents": [
+    "水（加少量 NaOH 增强导电）"
+   ],
+   "phenomenon": "负极气泡多、正极气泡少，体积比 2:1"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-galvanic-ext",
+  "kind": "reaction",
+  "subject": "chem",
+  "grade": "高二",
+  "name": "原电池系列扩展（真 3D）",
+  "kw": "原电池 铜锌 银锌 燃料电池",
+  "desc": "铜锌原电池、银锌电池、氢氧燃料电池对比",
+  "formula": "2H₂ + O₂ = 2H₂O（燃料电池）",
+  "point": "考点：原电池（选必一·电化学基础）",
+  "q": "原电池系列",
+  "params": [
+   {
+    "k": "t",
+    "label": "电池类型（0=铜锌，1=银锌，2=氢氧燃料电池）",
+    "min": 0,
+    "max": 2,
+    "step": 1,
+    "def": 0
+   },
+   {
+    "k": "prog",
+    "label": "反应进程 (%)",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "def": 50
+   }
+  ],
+  "data": {
+   "scene": "electro3d",
+   "shape": "galvanic-ext",
+   "steps": [
+    "① 拖类型滑杆：0 铜锌原电池，1 银锌电池，2 氢氧燃料电池。",
+    "② 看电子流：电子沿导线从负极流向正极，电流表指针偏转。",
+    "③ 看离子：盐桥里 K⁺、NO₃⁻ 移动，构成闭合回路。",
+    "④ 结论：化学能 → 电能；燃料电池产物只有水，无污染。"
+   ],
+   "note": "铜锌：Zn−2e⁻=Zn²⁺，Cu²⁺+2e⁻=Cu；银锌：Zn+Ag₂O+H₂O=Zn(OH)₂+2Ag；氢氧：2H₂+O₂=2H₂O",
+   "apparatus": "原电池系列",
+   "reagents": [
+    "Zn/Cu/Ag 电极",
+    "H₂、O₂（燃料电池）"
+   ],
+   "phenomenon": "电子走导线，离子走盐桥，共同构成回路"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-nitric-acid",
+  "kind": "reaction",
+  "subject": "chem",
+  "grade": "高二",
+  "name": "工业制硝酸：氨氧化法（真 3D）",
+  "kw": "工业制硝酸 氨氧化法",
+  "desc": "氨氧化法制硝酸全流程：氧化 → 生成 NO₂ → 吸收成硝酸",
+  "formula": "4NH₃ + 5O₂ = 4NO + 6H₂O（Pt、800 ℃）",
+  "point": "考点：工业制硝酸（选必一·化学反应速率）",
+  "q": "工业制硝酸",
+  "params": [
+   {
+    "k": "prog",
+    "label": "反应进程 (%)",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "def": 50
+   }
+  ],
+  "data": {
+   "scene": "plant3d",
+   "shape": "nitric-acid",
+   "steps": [
+    "① 氧化炉：NH₃ 与 O₂ 在铂网催化下氧化成 NO（800 ℃）。",
+    "② 冷却氧化：NO 与 O₂ 反应生成红棕色 NO₂。",
+    "③ 吸收塔：NO₂ 与水反应生成 HNO₃，尾气循环吸收。",
+    "④ 结论：4NH₃ + 5O₂ → 4NO + 6H₂O；3NO₂ + H₂O = 2HNO₃ + NO。"
+   ],
+   "note": "氧化：4NH₃+5O₂=4NO+6H₂O；吸收：3NO₂+H₂O=2HNO₃+NO；尾气须处理",
+   "apparatus": "氧化炉 + 吸收塔",
+   "reagents": [
+    "氨气",
+    "氧气",
+    "水"
+   ],
+   "phenomenon": "氧化炉出红棕色 NO₂，吸收塔得硝酸"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-seawater",
+  "kind": "reaction",
+  "subject": "chem",
+  "grade": "高二",
+  "name": "海水提溴 / 提镁（真 3D）",
+  "kw": "海水提溴 提镁",
+  "desc": "海水提溴与提镁全流程：浓缩 → 氧化 → 吹出 → 吸收；晒盐 → 母液提镁",
+  "formula": "2Br⁻ + Cl₂ = Br₂ + 2Cl⁻；Mg²⁺ + 2OH⁻ = Mg(OH)₂↓",
+  "point": "考点：海水资源的开发利用（必修二·化学与可持续发展）",
+  "q": "海水提溴提镁",
+  "params": [
+   {
+    "k": "t",
+    "label": "流程（0=提溴，1=提镁）",
+    "min": 0,
+    "max": 1,
+    "step": 1,
+    "def": 0
+   },
+   {
+    "k": "prog",
+    "label": "反应进程 (%)",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "def": 50
+   }
+  ],
+  "data": {
+   "scene": "plant3d",
+   "shape": "seawater",
+   "steps": [
+    "① 提溴：海水浓缩后通 Cl₂ 氧化 Br⁻，热空气吹出 Br₂。",
+    "② 吸收：Br₂ 用 SO₂ 水溶液吸收，再氧化蒸馏得溴。",
+    "③ 提镁：晒盐母液加石灰乳，Mg²⁺ 沉淀为 Mg(OH)₂。",
+    "④ 结论：Mg(OH)₂ + 2HCl = MgCl₂ + 2H₂O，电解熔融 MgCl₂ 得 Mg。"
+   ],
+   "note": "提溴：2Br⁻+Cl₂=Br₂+2Cl⁻；提镁：Mg²⁺+2OH⁻=Mg(OH)₂↓，电解 MgCl₂ 得 Mg",
+   "apparatus": "氧化塔 + 吸收塔 + 沉淀池",
+   "reagents": [
+    "海水",
+    "氯气",
+    "石灰乳"
+   ],
+   "phenomenon": "吹出溴蒸气；母液沉淀出氢氧化镁"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-rate-energy",
+  "kind": "reaction",
+  "subject": "chem",
+  "grade": "高二",
+  "name": "化学反应速率与活化能（真 3D）",
+  "kw": "活化能 催化剂 化学反应速率",
+  "desc": "能量曲线：有/无催化剂活化能对比",
+  "formula": "v = k·c；催化剂降低活化能 Ea",
+  "point": "考点：化学反应速率与活化能（选必一·化学反应速率）",
+  "q": "活化能曲线",
+  "params": [
+   {
+    "k": "t",
+    "label": "催化剂（0=无，1=有）",
+    "min": 0,
+    "max": 1,
+    "step": 1,
+    "def": 0
+   },
+   {
+    "k": "Ea",
+    "label": "无催化剂活化能 Ea (kJ/mol)",
+    "min": 50,
+    "max": 200,
+    "step": 10,
+    "def": 100
+   }
+  ],
+  "data": {
+   "scene": "curve3d",
+   "shape": "energy-curve",
+   "steps": [
+    "① 看能量曲线：反应物 → 活化络合物（峰顶）→ 生成物。",
+    "② 拖催化剂滑杆：有催化剂时峰顶降低，活化能 Ea 减小。",
+    "③ 读数：ΔH 不变（始末态相同），速率加快是因为活化分子百分数增大。",
+    "④ 结论：催化剂改变化学反应速率，不改变化学平衡。"
+   ],
+   "note": "无催化剂 Ea=100 kJ/mol；有催化剂 Ea=60 kJ/mol；ΔH = −92 kJ/mol（以合成氨为例，示意）",
+   "apparatus": "能量—反应进程曲线"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-hbond",
+  "kind": "mol",
+  "subject": "chem",
+  "grade": "高一",
+  "name": "分子极性与氢键（真 3D）",
+  "kw": "氢键 水分子 分子间作用力",
+  "desc": "两个水分子间的氢键 O—H…O",
+  "formula": "O—H…O（氢键）",
+  "point": "考点：分子间作用力与氢键（必修二·化学键）",
+  "q": "氢键",
+  "params": [
+   {
+    "k": "rot",
+    "label": "旋转角度 (°)",
+    "min": 0,
+    "max": 360,
+    "step": 5,
+    "def": 0
+   },
+   {
+    "k": "scale",
+    "label": "缩放倍数",
+    "min": 0.5,
+    "max": 1.5,
+    "step": 0.1,
+    "def": 1
+   }
+  ],
+  "data": {
+   "scene": "mol3d",
+   "shape": "hbond",
+   "steps": [
+    "① 看两个水分子：每个 H₂O 都是折线形，键角约 105°。",
+    "② 看虚线：一个水分子的 H 与另一个水分子的 O 之间形成氢键 O—H…O。",
+    "③ 氢键不是化学键：比共价键弱得多，但决定水的沸点反常地高。",
+    "④ 结论：分子间氢键使水、HF、NH₃ 的沸点高于同族氢化物。"
+   ],
+   "note": "氢键：O—H…O，键长示意；水分子键角约 105°",
+   "atoms": [
+    [
+     "O",
+     -1.1,
+     0.0,
+     0.0
+    ],
+    [
+     "H",
+     -1.75,
+     0.55,
+     0.0
+    ],
+    [
+     "H",
+     -1.75,
+     -0.55,
+     0.0
+    ],
+    [
+     "O",
+     1.1,
+     0.3,
+     0.0
+    ],
+    [
+     "H",
+     1.75,
+     0.85,
+     0.0
+    ],
+    [
+     "H",
+     1.75,
+     -0.25,
+     0.0
+    ]
+   ],
+   "bonds": [
+    [
+     0,
+     1,
+     1
+    ],
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     3,
+     4,
+     1
+    ],
+    [
+     3,
+     5,
+     1
+    ],
+    [
+     2,
+     3,
+     0
+    ]
+   ]
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "chem-protein",
+  "kind": "diagram",
+  "subject": "chem",
+  "grade": "高三",
+  "name": "蛋白质结构（一/二/三级）（真 3D）",
+  "kw": "蛋白质 一级结构 二级结构 三级结构",
+  "desc": "蛋白质一、二、三级结构层次",
+  "formula": "肽键：—CO—NH—",
+  "point": "考点：蛋白质结构（选必三·生物大分子）",
+  "q": "蛋白质结构",
+  "params": [
+   {
+    "k": "t",
+    "label": "结构层次（0=一级，1=二级，2=三级）",
+    "min": 0,
+    "max": 2,
+    "step": 1,
+    "def": 1
+   },
+   {
+    "k": "prog",
+    "label": "反应进程 (%)",
+    "min": 0,
+    "max": 100,
+    "step": 5,
+    "def": 50
+   }
+  ],
+  "data": {
+   "scene": "bio3d",
+   "shape": "protein",
+   "steps": [
+    "① 一级结构：氨基酸按一定顺序以肽键连接成多肽链。",
+    "② 二级结构：多肽链盘曲折叠成 α-螺旋、β-折叠（氢键维持）。",
+    "③ 三级结构：整条链进一步盘曲，靠疏水作用、氢键、盐桥等维持。",
+    "④ 结论：结构决定功能；变性破坏空间结构，不破坏肽键。"
+   ],
+   "note": "一级：氨基酸序列；二级：α-螺旋/β-折叠；三级：整条链的空间结构",
+   "apparatus": "蛋白质结构层次"
+  },
+  "engine": "scenekit"
+ }
+]
