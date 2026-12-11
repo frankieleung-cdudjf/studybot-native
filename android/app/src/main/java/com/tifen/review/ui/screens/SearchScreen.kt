@@ -33,6 +33,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import com.tifen.review.data.DoableQuestion
+import com.tifen.review.data.StructuredQuestion
 import com.tifen.review.data.DownloadDirs
 import com.tifen.review.data.PaperIndex
 import com.tifen.review.data.PdfExport

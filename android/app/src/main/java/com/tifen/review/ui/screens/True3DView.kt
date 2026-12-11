@@ -44,7 +44,6 @@ import kotlin.math.min
 import kotlin.math.pow
 import kotlin.math.sin
 import kotlin.math.sqrt
-import kotlinx.serialization.json.content
 import kotlinx.serialization.json.double
 import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonPrimitive
@@ -2028,7 +2027,6 @@ private class True3DRenderer : GLSurfaceView.Renderer {
         )
         return out
     }
-}
 
     // ---- v9.5 Lane 2 Batch 3：牛顿/匀加速/摩擦/冲量/胡克/机械能 ----
     private fun buildTrack(m: DemoModel, effProgress: Float): List<Draw> {
@@ -2934,6 +2932,7 @@ private class True3DRenderer : GLSurfaceView.Renderer {
         }
         return out
     }
+}
 
 // ---------------------------------------------------------------------
 // v9.5 Lane 2：真 3D 实时读数（与 iOS True3DReadoutView 同口径；

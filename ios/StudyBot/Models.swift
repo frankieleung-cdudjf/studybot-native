@@ -344,8 +344,8 @@ extension PracticeQuestion {
         self.init(id: q.id, no: q.no, subject: q.subject ?? "", chapter: chapter,
                   type: q.type, stem: q.stem, options: q.options ?? [],
                   answer: q.answer ?? "", analysis: q.analysis ?? "",
-                  score: q.score, tags: q.tags ?? [], source: nil, figure: nil,
-                  elective: q.elective ?? false)
+                  score: q.score, tags: q.tags ?? [], source: nil, elective: q.elective ?? false,
+                  figure: nil)
     }
 }
 
