@@ -1,11 +1,14 @@
 name: v9.9 True3D Verify Only
 
 # v9.9 Lane D 临时验证工作流：只验证、不发包。
-# - 仅 workflow_dispatch 手动触发，不响应 push，不触 latest-v9 Release。
+# - workflow_dispatch 需工作流先在默认分支建档，API 会 404；故改用 push 触发，
+#   仅限本分支 v99-true3d-review，main 上的 ios.yml/android.yml 不受影响。
 # - iOS：macOS runner + Xcode 16 未签名 archive；安卓：assembleRelease。
 # - 不上传 artifact、不发布 Release、不改标签；验证通过后随分支清理删除本文件。
 on:
   workflow_dispatch:
+  push:
+    branches: [v99-true3d-review]
 
 permissions:
   contents: read
