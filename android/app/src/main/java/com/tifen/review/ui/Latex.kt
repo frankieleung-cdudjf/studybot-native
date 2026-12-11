@@ -20,6 +20,7 @@ private sealed interface Node {
     data class Sqrt(val children: List<Node>) : Node
     data class Sum(val sub: List<Node>?, val sup: List<Node>?) : Node
     data class Vec(val children: List<Node>) : Node
+    data class Blackboard(val children: List<Node>) : Node
 }
 
 private val GREEK = mapOf(
@@ -169,10 +170,7 @@ private class Parser(private val chars: CharArray) {
             }
             "vec", "overrightarrow" -> listOf(Node.Vec(braced()))
             "text", "mathrm", "mathbf", "mathit" -> listOf(Node.Group(braced()))
-            "mathbb" -> {
-                val txt = plainNodes(braced())
-                listOf(Node.Txt(BLACKBOARD[txt] ?: txt))
-            }
+            "mathbb" -> listOf(Node.Blackboard(braced()))
             "left", "right" -> emptyList() // 定界符本身随后作为普通字符出现
             "displaystyle" -> emptyList()
             else -> when {
@@ -188,7 +186,7 @@ private class Parser(private val chars: CharArray) {
 object Latex {
     private const val COMBINING_ARROW = "⃗"
 
-    fun parse(raw: String): List<Node> {
+    internal fun parse(raw: String): List<Node> {
         // JSON 双重转义残留的双反斜杠先归一为单反斜杠（向量库 $...$ 段有此情况）
         var s = raw
         val dbl = "$BS$BS"
@@ -222,6 +220,10 @@ object Latex {
                     val txt = plainNodes(node.children)
                     sb.append(txt)
                     if (txt.isNotEmpty()) sb.append(COMBINING_ARROW)
+                }
+                is Node.Blackboard -> {
+                    val txt = plainNodes(node.children)
+                    sb.append(BLACKBOARD[txt] ?: txt)
                 }
             }
         }

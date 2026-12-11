@@ -73,7 +73,7 @@ struct GlassBackground: View {
 struct GlassCardModifier: ViewModifier {
     @Environment(\.colorScheme) private var colorScheme
     @Environment(\.accessibilityReduceTransparency) private var reduceTransparency
-    @Environment(\.accessibilityContrast) private var contrast
+    @Environment(\.colorSchemeContrast) private var contrast
     var cornerRadius: CGFloat = 20
 
     func body(content: Content) -> some View {
