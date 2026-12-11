@@ -2362,9 +2362,135 @@
       "subjective": 2,
       "totalScore": 120,
       "year": 2022
+    },
+    {
+      "answerNote": "2022 全国甲卷文科数学，23 题，120 分钟，满分 150 分。题干与答案据本地试卷 PDF（qingshuo 紧凑版，3 页）与答案解析 PDF（公式图片版，5 页）逐题核对，填空与解答答案全部据卷重算；选择题答案 1.A 2.B 3.D 4.B 5.C 6.C 7.A 8.B 9.D 10.C 11.B 12.A；分值：选择 12×5=60 分、填空 4×5=20 分、解答 Q17–Q21 各 12 分、选考 Q22/Q23 各 10 分（二选一），合计 150 分；Q19(2) 容积 640√3/3 cm³（按棱柱减 4 个角四面体复算核定）；Q22 参数方程系数据渲染图核对；图题已用文字描述。",
+      "bundled": true,
+      "count": 23,
+      "duration": 120,
+      "file": "2022-jia-math-wen.json",
+      "id": "2022-jia-math-wen",
+      "objective": 12,
+      "paperIndexIds": [
+        "2022-JIA-math-wen-paper",
+        "2022-JIA-math-wen-answer"
+      ],
+      "province": "全国甲卷",
+      "subject": "数学",
+      "subjective": 11,
+      "totalScore": 150,
+      "year": 2022
+    },
+    {
+      "answerNote": "2022 全国甲卷物理（自理综抽离，75 分钟，满分 110 分，14 题）。原卷理综选择 14–21、实验 22–23、计算 24–25、选考 33（3-3）/34（3-4），按 2023 甲卷物理先例重编号为 1–14；题干与答案据教师版试卷 PDF 与答案解析 PDF 逐题核对，图题据渲染页看图核对；选择题答案 1.D 2.C 3.C 4.C 5.B 6.AD 7.AD 8.BD；分值：单选 5×6=30 分、多选 3×6=18 分、实验 Q9 5 分、Q10 10 分、计算 Q11 12 分、Q12 20 分、选考 Q13/Q14 各 15 分（二选一），合计 110 分；Q13(2) p=9p₀/4 据两气室方程联立核定；Q14(1) x=0 处值为 √2 cm（文本层丢根号，据渲染图更正）；图题已用文字描述。",
+      "bundled": true,
+      "count": 14,
+      "duration": 75,
+      "file": "2022-jia-physics.json",
+      "id": "2022-jia-physics",
+      "objective": 8,
+      "paperIndexIds": [
+        "2022-JIA-physics-paper",
+        "2022-JIA-physics-answer"
+      ],
+      "province": "全国甲卷",
+      "subject": "物理",
+      "subjective": 6,
+      "totalScore": 110,
+      "year": 2022
+    },
+    {
+      "answerNote": "2022 全国甲卷英语（笔试部分，120 分钟，满分 120 分，52 题）。本套题不含听力：本地试卷 PDF 有听力题干（20 题）但无录音原文，答案解析文件亦无听力答案，听力 30 分未收录，总分按笔试部分 120 分计（沿用 2023 甲卷英语先例）。题干、选项与答案据本地试卷 PDF（13 页）与答案解析 PDF（4 页）逐题核对；阅读 1.D 2.B 3.A 4.B 5.C 6.D 7.D 8.A 9.C 10.C 11.A 12.D 13.D 14.A 15.A；七选五 16.D 17.F 18.C 19.G 20.B；完形 21.C 22.A 23.D 24.B 25.B 26.A 27.B 28.A 29.C 30.D 31.A 32.D 33.B 34.A 35.C 36.B 37.B 38.A 39.C 40.D；语法填空 41.to journey 42.who 43.held 44.A 45.protection 46.meaningful 47.has walked 48.highest 49.from 50.planning；改错 10 处、写作范文据答案解析；分值：阅读 15×2=30 分、七选五 5×2=10 分、完形 20×1.5=30 分、语法填空 10×1.5=15 分、改错 10 分、写作 25 分，合计 120 分。",
+      "bundled": true,
+      "count": 52,
+      "duration": 120,
+      "file": "2022-jia-english.json",
+      "id": "2022-jia-english",
+      "objective": 50,
+      "paperIndexIds": [
+        "2022-JIA-english-paper",
+        "2022-JIA-english-answer"
+      ],
+      "province": "全国甲卷",
+      "subject": "英语",
+      "subjective": 2,
+      "totalScore": 120,
+      "year": 2022
+    },
+    {
+      "answerNote": "2022 北京卷物理，20 题，90 分钟，满分 100 分。题干与答案据本地试卷 PDF（纯文本版，22 页）与答案解析 PDF（教师版，32 页）逐题核对，文本层按换页符分段去重；选择题答案 1.B 2.C 3.D 4.B 5.B 6.D 7.A 8.C 9.B 10.C 11.D 12.B 13.C 14.A；分值：单选 14×3=42 分、Q15 实验 8 分、Q16 实验 10 分、Q17 9 分、Q18 9 分、Q19 10 分、Q20 12 分，合计 100 分；Q16(1) v₃=1.15 m/s、(3) g=9.79 m/s²；Q20(1) B 地数量级 10⁻⁵ T；两份 PDF 均无嵌入题图，图题已用文字描述。",
+      "bundled": true,
+      "count": 20,
+      "duration": 90,
+      "file": "2022-beijing-physics.json",
+      "id": "2022-beijing-physics",
+      "objective": 14,
+      "paperIndexIds": [
+        "2022-BJ-physics-paper",
+        "2022-BJ-physics-answer"
+      ],
+      "province": "北京",
+      "subject": "物理",
+      "subjective": 6,
+      "totalScore": 100,
+      "year": 2022
+    },
+    {
+      "answerNote": "2022 天津卷物理，13 题，60 分钟，满分 100 分。题干与答案据本地试卷 PDF（学生版，16 页）与答案解析 PDF（7 页）逐题核对，关键图页据渲染页看图核对；试卷卷首注“2–4 题非官方”，Q2–Q4 为重建题，已与答案解析交叉核对；选择题答案 1.B 2.A 3.C 4.D 5.A 6.AC 7.BD 8.BC；分值：单选 5×5=25 分、不定项 3×5=15 分（全部选对 5 分、选对不全 3 分）、Q9 实验 10 分、Q10 实验 10 分、Q11 12 分、Q12 12 分、Q13 16 分，合计 100 分；非选择题分值按天津卷常规结构（与 2020/2021 天津卷分法一致）；Q1 反应式据质量数与解析重建为 ³₂He+³₂He→⁴₂He+2X（X 为质子）；Q11(1) v₁=0.8 m/s；图题已用文字描述。",
+      "bundled": true,
+      "count": 13,
+      "duration": 60,
+      "file": "2022-tianjin-physics.json",
+      "id": "2022-tianjin-physics",
+      "objective": 8,
+      "paperIndexIds": [
+        "2022-TJ-physics-paper",
+        "2022-TJ-physics-answer"
+      ],
+      "province": "天津",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2022
+    },
+    {
+      "answerNote": "2022 山东卷物理，18 题，90 分钟，满分 100 分。题干与答案据本地试卷 PDF（学生版，27 页）与答案解析 PDF（教师版，37 页）逐题核对，关键图页据渲染页看图核对；选择题答案 1.B 2.A 3.C 4.D 5.C 6.C 7.A 8.B 9.AC 10.ACD 11.BD 12.BC；分值：单选 8×3=24 分、多选 4×4=16 分、Q13 8 分、Q14 8 分、Q15 10 分、Q16 10 分、Q17 12 分、Q18 12 分，合计 100 分；Q15(1) Δm=Mma/(ρgV)（答案文本层分数错排，已按推导更正）；Q16(2) L=67/185 m；Q18(3) Wf=−3/65 J（答案文本层分子分母颠倒为 −65/3 J，已按能量关系复算更正）；图题已用文字描述。",
+      "bundled": true,
+      "count": 18,
+      "duration": 90,
+      "file": "2022-shandong-physics.json",
+      "id": "2022-shandong-physics",
+      "objective": 12,
+      "paperIndexIds": [
+        "2022-SD-physics-paper",
+        "2022-SD-physics-answer"
+      ],
+      "province": "山东",
+      "subject": "物理",
+      "subjective": 6,
+      "totalScore": 100,
+      "year": 2022
+    },
+    {
+      "answerNote": "2022 广东卷化学，21 题，75 分钟，满分 100 分。试卷 PDF 为图片型，公式与结构图无文本层，全部 12 页按 150 dpi 渲染逐页核对，Q14 另按 300 dpi 放大核对；答案据学科网参考答案 PDF 逐题核对；选择题答案 1.B 2.D 3.C 4.A 5.B 6.A 7.C 8.D 9.A 10.C 11.D 12.A 13.C 14.B 15.D 16.C；分值：选择 Q1–Q10 各 2 分、Q11–Q16 各 4 分共 44 分、必考 Q17–Q19 各 14 分、选考 Q20/Q21 各 14 分（二选一），合计 100 分；Q17(3) a=3.00、b=33.00，(4) c(HAc)=0.1104 mol·L⁻¹；Q18(3) 4.0×10⁻⁴ mol·L⁻¹（Ksp 验算）；Q19(2) c(HCrO₄⁻)=6.0×10⁻⁴ mol·L⁻¹；Q20(6) K₂SeBr₆；Q21(6) 甲基丙烯酸异丁酯；Q14 C、D 错误点经公开解析汇编复核（Na₂O₂ 不能拆、Na₂SiO₃ 应拆成离子）。",
+      "bundled": true,
+      "count": 21,
+      "duration": 75,
+      "file": "2022-guangdong-chemistry.json",
+      "id": "2022-guangdong-chemistry",
+      "objective": 16,
+      "paperIndexIds": [
+        "2022-GD-chemistry-paper",
+        "2022-GD-chemistry-answer"
+      ],
+      "province": "广东",
+      "subject": "化学",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2022
     }
   ],
-  "totalQuestions": 2947,
+  "totalQuestions": 3108,
   "updatedAt": "2026-12-12",
   "version": 4
 }
