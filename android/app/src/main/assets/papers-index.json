@@ -7217,7 +7217,7 @@
   "kind": "paper",
   "filename": "2025年广东省广州市高三英语模拟卷.pdf",
   "duration": 120,
-  "note": "广州一模；试卷与参考答案见来源页（PDF版下载），App内暂无直链",
+  "note": "广州一模；试卷与参考答案见来源页（PDF版下载），App内暂无直链；47题已结构化进考点匹配池（客观题45＋写作2）",
   "grade": "高三",
   "examType": "mock",
   "source": "高考直通车",
@@ -7813,5 +7813,44 @@
   "source": "试卷下载网（sjds.net）",
   "credibility": "公开转载",
   "sourceUrl": "https://www.sjds.net/a/506081.html"
+ },
+ {
+  "id": "mock-2024-xc-math-paper",
+  "year": 2024,
+  "province": "北京市西城区",
+  "subject": "数学",
+  "kind": "paper",
+  "filename": "2024年北京市西城区高三数学模拟卷（二模）.pdf",
+  "duration": 120,
+  "structure": {
+   "objective": 15,
+   "subjective": 6
+  },
+  "note": "西城二模（2024.05，教师版）；试卷与官方参考答案合刊于同一PDF，App内可下载；21题已结构化进考点匹配池",
+  "grade": "高三",
+  "examType": "mock",
+  "source": "北京高考在线",
+  "credibility": "公开转载",
+  "sourceUrl": "https://cdn.zgkao.com/17150472063752024%E5%8C%97%E4%BA%AC%E8%A5%BF%E5%9F%8E%E9%AB%98%E4%B8%89%E4%BA%8C%E6%A8%A1%E6%95%B0%E5%AD%A6%EF%BC%88%E6%95%99%E5%B8%88%E7%89%88%EF%BC%89.pdf",
+  "url": "https://cdn.zgkao.com/17150472063752024%E5%8C%97%E4%BA%AC%E8%A5%BF%E5%9F%8E%E9%AB%98%E4%B8%89%E4%BA%8C%E6%A8%A1%E6%95%B0%E5%AD%A6%EF%BC%88%E6%95%99%E5%B8%88%E7%89%88%EF%BC%89.pdf"
+ },
+ {
+  "id": "mock-2026-gz-english-paper",
+  "year": 2026,
+  "province": "广东省广州市",
+  "subject": "英语",
+  "kind": "paper",
+  "filename": "2026年广东省广州市高三英语模拟卷（调研测试）.pdf",
+  "duration": 120,
+  "structure": {
+   "objective": 44,
+   "subjective": 2
+  },
+  "note": "2026届广州市高三年级调研测试（零模）；试卷与参考答案及评分标准见来源页，App内暂无直链；46题已结构化进考点匹配池（第30题官方答案与短文无法自洽未入库）",
+  "grade": "高三",
+  "examType": "mock",
+  "source": "高考直通车",
+  "credibility": "公开转载",
+  "sourceUrl": "https://app.gaokaozhitongche.com/newsexam/h/3gqVN50D"
  }
 ]
