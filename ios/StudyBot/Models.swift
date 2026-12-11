@@ -142,7 +142,7 @@ struct DemoModel: Decodable, Identifiable, Hashable {
     }
 }
 
-// MARK: - 结构化真题 papers-structured/*.json（9 套 / 215 题）
+// MARK: - 结构化真题 papers-structured/*.json（14 套 / 442 题，见 index.json）
 
 struct StructuredPaperFile: Decodable {
     var paper: StructuredPaperMeta

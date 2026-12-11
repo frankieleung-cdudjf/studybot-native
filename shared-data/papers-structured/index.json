@@ -1,22 +1,21 @@
 {
   "papers": [
     {
-      "answerNote": "答案与解析据官方答案解析文件逐题核对",
+      "answerNote": "北京卷，不是新高考II卷；答案与解析据官方答案解析文件逐题核对",
       "bundled": true,
-      "count": 19,
-      "duration": 120,
-      "file": "2025-newgaokao2-math.json",
-      "id": "2025-newgaokao2-math",
+      "count": 20,
+      "duration": 90,
+      "file": "2026-beijing-physics.json",
+      "id": "2026-beijing-physics",
       "objective": 14,
       "paperIndexIds": [
-        "2025-II-math-paper",
-        "2025-newgaokao2-math-paper"
+        "2026-BJ-physics-paper"
       ],
-      "province": "新高考II卷",
-      "subject": "数学",
-      "subjective": 5,
-      "totalScore": 150,
-      "year": 2025
+      "province": "北京卷",
+      "subject": "物理",
+      "subjective": 6,
+      "totalScore": 100,
+      "year": 2026
     },
     {
       "answerNote": "2026年无官方答案解析文件；答案为据题重算核验，非官方答案文件",
@@ -53,38 +52,124 @@
       "year": 2025
     },
     {
-      "answerNote": "北京卷，不是新高考II卷；答案与解析据官方答案解析文件逐题核对",
+      "answerNote": "答案据 2025 年新高考II卷英语答案解析逐题核对；本套题不含听力（听力 30 分未收录），题号为去听力后重排；七选五、完形、语法填空题干为含空句；写作答案为参考范文。",
       "bundled": true,
-      "count": 20,
-      "duration": 90,
-      "file": "2026-beijing-physics.json",
-      "id": "2026-beijing-physics",
-      "objective": 14,
+      "count": 47,
+      "duration": 120,
+      "file": "2025-newgaokao2-english.json",
+      "id": "2025-newgaokao2-english",
+      "objective": 45,
       "paperIndexIds": [
-        "2026-BJ-physics-paper"
+        "2025-II-english-paper"
       ],
-      "province": "北京卷",
-      "subject": "物理",
-      "subjective": 6,
-      "totalScore": 100,
-      "year": 2026
+      "province": "新高考II卷",
+      "subject": "英语",
+      "subjective": 2,
+      "totalScore": 120,
+      "year": 2025
     },
     {
-      "answerNote": "答案与解析据 2021 年新高考I卷数学答案解析文件逐题核对；选择题答案与官方【答案】及“故选”一致；题干据试卷文件，公式按原文重组。",
+      "answerNote": "答案与解析据官方答案解析文件逐题核对",
       "bundled": true,
-      "count": 22,
-      "duration": 150,
-      "file": "2021-newgaokao1-math.json",
-      "id": "2021-newgaokao1-math",
-      "objective": 16,
+      "count": 19,
+      "duration": 120,
+      "file": "2025-newgaokao2-math.json",
+      "id": "2025-newgaokao2-math",
+      "objective": 14,
       "paperIndexIds": [
-        "2021-I-math-paper"
+        "2025-II-math-paper",
+        "2025-newgaokao2-math-paper"
+      ],
+      "province": "新高考II卷",
+      "subject": "数学",
+      "subjective": 5,
+      "totalScore": 150,
+      "year": 2025
+    },
+    {
+      "answerNote": "答案与解析据 2024 年新高考I卷语文答案解析文件逐题核对；阅读题题干依托原卷材料，题干后标注“见原卷材料”；写作答案为参考范文。",
+      "bundled": true,
+      "count": 23,
+      "duration": 150,
+      "file": "2024-newgaokao1-chinese.json",
+      "id": "2024-newgaokao1-chinese",
+      "objective": 11,
+      "paperIndexIds": [
+        "2024-I-chinese-paper"
       ],
       "province": "新高考I卷",
-      "subject": "数学",
-      "subjective": 6,
+      "subject": "语文",
+      "subjective": 12,
       "totalScore": 150,
-      "year": 2021
+      "year": 2024
+    },
+    {
+      "answerNote": "答案与解析据 2024 年新高考I卷英语答案解析文件逐题核对；含听力（有原文与答案、无音频），题号为原卷题号。",
+      "bundled": true,
+      "count": 67,
+      "duration": 120,
+      "file": "2024-newgaokao1-english.json",
+      "id": "2024-newgaokao1-english",
+      "objective": 65,
+      "paperIndexIds": [
+        "2024-I-english-paper"
+      ],
+      "province": "新高考I卷",
+      "subject": "英语",
+      "subjective": 2,
+      "totalScore": 150,
+      "year": 2024
+    },
+    {
+      "answerNote": "答案与解析据 2024 年新高考II卷语文答案解析文件逐题核对；阅读题题干依托原卷材料，题干后标注“见原卷材料”；写作答案为参考范文。",
+      "bundled": true,
+      "count": 23,
+      "duration": 150,
+      "file": "2024-newgaokao2-chinese.json",
+      "id": "2024-newgaokao2-chinese",
+      "objective": 11,
+      "paperIndexIds": [
+        "2024-II-chinese-paper"
+      ],
+      "province": "新高考II卷",
+      "subject": "语文",
+      "subjective": 12,
+      "totalScore": 150,
+      "year": 2024
+    },
+    {
+      "answerNote": "答案与解析据 2024 年新高考II卷英语答案解析文件逐题核对；含听力（有原文与答案、无音频），题号为原卷纸面题号。",
+      "bundled": true,
+      "count": 67,
+      "duration": 120,
+      "file": "2024-newgaokao2-english.json",
+      "id": "2024-newgaokao2-english",
+      "objective": 65,
+      "paperIndexIds": [
+        "2024-II-english-paper"
+      ],
+      "province": "新高考II卷",
+      "subject": "英语",
+      "subjective": 2,
+      "totalScore": 150,
+      "year": 2024
+    },
+    {
+      "answerNote": "答案据 2024 年 1 月浙江卷英语答案解析逐题核对；本套题不含听力（听力 30 分未收录），题号为去听力后重排；七选五、完形、语法填空题干为含空句；写作答案为参考范文（扫描版解析行末个别词按句意补全）。",
+      "bundled": true,
+      "count": 47,
+      "duration": 120,
+      "file": "2024-zhejiang1-english.json",
+      "id": "2024-zhejiang1-english",
+      "objective": 45,
+      "paperIndexIds": [
+        "2024-ZJ1-english-paper"
+      ],
+      "province": "浙江",
+      "subject": "英语",
+      "subjective": 2,
+      "totalScore": 120,
+      "year": 2024
     },
     {
       "answerNote": "答案据 2022 年北京卷数学扫描版解析逐题核对（选择题答案与解析末“3个B，3个C，3个D，1个A”汇总一致）；题干据试卷文件。",
@@ -100,6 +185,23 @@
       "province": "北京",
       "subject": "数学",
       "subjective": 6,
+      "totalScore": 150,
+      "year": 2022
+    },
+    {
+      "answerNote": "答案据 2022 年浙江卷语文参考答案逐题核对；阅读题题干依托原卷材料，题干后标注“见原卷材料”。",
+      "bundled": true,
+      "count": 24,
+      "duration": 150,
+      "file": "2022-zhejiang-chinese.json",
+      "id": "2022-zhejiang-chinese",
+      "objective": 10,
+      "paperIndexIds": [
+        "2022-ZJ-chinese-paper"
+      ],
+      "province": "浙江",
+      "subject": "语文",
+      "subjective": 14,
       "totalScore": 150,
       "year": 2022
     },
@@ -121,41 +223,24 @@
       "year": 2021
     },
     {
-      "answerNote": "答案据 2022 年浙江卷语文参考答案逐题核对；阅读题题干依托原卷材料，题干后标注“见原卷材料”。",
+      "answerNote": "答案与解析据 2021 年新高考I卷数学答案解析文件逐题核对；选择题答案与官方【答案】及“故选”一致；题干据试卷文件，公式按原文重组。",
       "bundled": true,
-      "count": 24,
+      "count": 22,
       "duration": 150,
-      "file": "2022-zhejiang-chinese.json",
-      "id": "2022-zhejiang-chinese",
-      "objective": 10,
+      "file": "2021-newgaokao1-math.json",
+      "id": "2021-newgaokao1-math",
+      "objective": 16,
       "paperIndexIds": [
-        "2022-ZJ-chinese-paper"
+        "2021-I-math-paper"
       ],
-      "province": "浙江",
-      "subject": "语文",
-      "subjective": 14,
+      "province": "新高考I卷",
+      "subject": "数学",
+      "subjective": 6,
       "totalScore": 150,
-      "year": 2022
-    },
-    {
-      "answerNote": "答案据 2024 年 1 月浙江卷英语答案解析逐题核对；本套题不含听力（听力 30 分未收录），题号为去听力后重排；七选五、完形、语法填空题干为含空句；写作答案为参考范文（扫描版解析行末个别词按句意补全）。",
-      "bundled": true,
-      "count": 47,
-      "duration": 120,
-      "file": "2024-zhejiang1-english.json",
-      "id": "2024-zhejiang1-english",
-      "objective": 45,
-      "paperIndexIds": [
-        "2024-ZJ1-english-paper"
-      ],
-      "province": "浙江",
-      "subject": "英语",
-      "subjective": 2,
-      "totalScore": 120,
-      "year": 2024
+      "year": 2021
     }
   ],
-  "totalQuestions": 215,
+  "totalQuestions": 442,
   "updatedAt": "2026-12-11",
-  "version": 2
+  "version": 3
 }

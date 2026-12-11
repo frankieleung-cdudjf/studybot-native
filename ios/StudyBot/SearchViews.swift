@@ -1,6 +1,6 @@
 // StudyBot v9 — 搜索：真题库搜索（本地模糊搜 papers-index，468 条索引）、
 // 每行下载（进度 / 暂停 / 续传 / 删除）、在线预览（PDFKit，不用下载）、
-// 真题演练入口（9 套结构化，倒计时 + 粉笔式作答 + 客观题自动判分 + 答案默认折叠）、
+// 真题演练入口（index.json 增量加载，倒计时 + 粉笔式作答 + 客观题自动判分 + 答案默认折叠）、
 // 考点匹配（分词 + 子串 + 同义词 + 兜底，批量选、一键生成套题 PDF）。
 
 import SwiftUI
@@ -77,7 +77,7 @@ struct SearchView: View {
                         }
                         .buttonStyle(.bordered)
                     }
-                    Text("真题库：243 套试卷（468 条索引，试卷与答案分离），在线预览无需下载；结构化可演练 9 套 / 215 题。")
+                    Text("真题库：243 套试卷（468 条索引，试卷与答案分离），在线预览无需下载；结构化可演练 \(store.structuredPapers.count) 套 / \(store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 题。")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                         .frame(maxWidth: .infinity, alignment: .leading)
@@ -289,7 +289,7 @@ struct ExamListView: View {
     var body: some View {
         NavigationStack {
             List {
-                Section(header: Text("已结构化 · 可演练（9 套 / 215 题）")) {
+                Section(header: Text("已结构化 · 可演练（\(store.structuredPapers.count) 套 / \(store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 题）")) {
                     ForEach(store.structuredPapers, id: \.paper.id) { sp in
                         NavigationLink(destination: ExamView(paperFile: sp)) {
                             VStack(alignment: .leading, spacing: 4) {
@@ -303,7 +303,7 @@ struct ExamListView: View {
                     }
                 }
                 Section(header: Text("说明")) {
-                    Text("其余 234 套仅有 PDF 未结构化，暂不支持在线演练，可下载 PDF 或在线预览后自行作答。客观题交卷后自动判分，主观题交卷后自评得分。")
+                    Text("其余 \(243 - store.structuredPapers.count) 套仅有 PDF 未结构化，暂不支持在线演练，可下载 PDF 或在线预览后自行作答。客观题交卷后自动判分，主观题交卷后自评得分。")
                         .font(.footnote).foregroundStyle(.secondary)
                 }
             }
@@ -588,7 +588,7 @@ struct TopicMatchView: View {
                     .frame(maxWidth: .infinity, minHeight: 44)
                     .buttonStyle(GlassProminentButtonStyle())
                     .disabled(keyword.trimmingCharacters(in: .whitespaces).isEmpty)
-                    Text("匹配范围：向量库 119 道 + 结构化真题 215 题（共 334 道可匹配题）；仅结构化拆成题级数据的真题进匹配池，仅有 PDF 的不算。分词 + 子串 + 同义词，0 命中时给出兜底推荐。")
+                    Text("匹配范围：向量库 119 道 + 结构化真题 \(store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 题（共 \(119 + store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 道可匹配题）；仅结构化拆成题级数据的真题进匹配池，仅有 PDF 的不算。分词 + 子串 + 同义词，0 命中时给出兜底推荐。")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                         .frame(maxWidth: .infinity, alignment: .leading)
