@@ -43,6 +43,13 @@ object Repo {
     var vectorBank: List<BankQuestion> = emptyList()
         private set
 
+    var lessons: Map<String, ReviewLesson> = emptyMap()
+        private set
+
+    @Volatile
+    var lessonsLoaded: Boolean = false
+        private set
+
     @Volatile
     var loaded: Boolean = false
         private set
@@ -91,6 +98,24 @@ object Repo {
             loaded = true
         }
     }
+
+    /** 考点五段式（review-lessons.json，约 11MB）：首次打开模块详情时才加载，不拖启动速度。 */
+    suspend fun loadLessons(context: Context) {
+        if (lessonsLoaded) return
+        withContext(Dispatchers.IO) {
+            if (lessonsLoaded) return@withContext
+            try {
+                val text = context.assets.open("review-lessons.json").bufferedReader().use { it.readText() }
+                lessons = json.decodeFromString<ReviewLessonsFile>(text).lessons
+            } catch (e: Exception) {
+                loadErrors = loadErrors + "review-lessons.json: ${e.message ?: e.javaClass.simpleName}"
+            }
+            lessonsLoaded = true
+        }
+    }
+
+    /** 考点五段式 lookup（键 "<moduleId>-<pointIndex>"，pointIndex 从 1 计）。 */
+    fun lessonFor(moduleId: Int, pointIndex: Int): ReviewLesson? = lessons["$moduleId-$pointIndex"]
 
     // ---------- 真题搜索：本地模糊搜，年份/省份/科目/关键词，多命中倒序 ----------
     fun searchPapers(query: String): List<PaperIndex> {

@@ -5,6 +5,7 @@ import SwiftUI
 import UIKit
 import PhotosUI
 import AVFoundation
+import WebKit
 
 struct HomeView: View {
     @EnvironmentObject private var store: DataStore
@@ -243,10 +244,15 @@ struct ChapterModulesView: View {
 
 // MARK: - 模块详情（五段式：核心结论 / 要点 / 公式 / 关键词 / 考频）
 
+// MARK: - 模块详情：考点五段式
+// 版式与网页版一致：标题“考点 <id>·<模块名>”；模块下每条二级考点点开即是五段式全文
+//（网页版点开展开考点）；公式/关键词/考频保留在模块级；“标记为已学”不变。
 struct ModuleDetailView: View {
     var module: ReviewModule
+    @EnvironmentObject private var store: DataStore
     @EnvironmentObject private var favorites: FavoritesStore
     @State private var showStudiedToast = false
+    @State private var expandedPoints: Set<String> = []
 
     var body: some View {
         ScrollView {
@@ -257,24 +263,46 @@ struct ModuleDetailView: View {
                         .font(.subheadline).foregroundStyle(.secondary)
                 }
                 Group {
-                    Text("核心结论").font(.headline)
-                    ForEach(module.points, id: \.name) { p in
-                        HStack(alignment: .top, spacing: 8) {
-                            Image(systemName: "checkmark.circle.fill")
-                                .foregroundStyle(.blue)
-                            Text(p.name)
+                    Text("考点（\(module.points.count)）").font(.headline)
+                    ForEach(Array(module.points.enumerated()), id: \.offset) { idx, p in
+                        let key = "\(module.id)-\(idx + 1)"
+                        VStack(alignment: .leading, spacing: 0) {
+                            Button {
+                                if expandedPoints.contains(key) { expandedPoints.remove(key) }
+                                else { expandedPoints.insert(key) }
+                            } label: {
+                                HStack(alignment: .top, spacing: 8) {
+                                    Text(p.name)
+                                        .frame(maxWidth: .infinity, alignment: .leading)
+                                    Image(systemName: "chevron.down")
+                                        .font(.footnote.bold())
+                                        .foregroundStyle(.secondary)
+                                        .rotationEffect(.degrees(expandedPoints.contains(key) ? 180 : 0))
+                                }
+                                .contentShape(Rectangle())
+                            }
+                            .buttonStyle(.plain)
+                            if let note = p.note, !note.isEmpty {
+                                Text(note).font(.footnote).foregroundStyle(.secondary)
+                                    .padding(.top, 2)
+                            }
+                            if expandedPoints.contains(key) {
+                                if let lesson = store.lesson(moduleId: module.id, pointIndex: idx + 1) {
+                                    LessonFivePartView(lesson: lesson)
+                                        .padding(.top, 12)
+                                } else if store.lessonsLoaded {
+                                    Text("本考点五段式内容缺失（review-lessons.json 中无 \(key)）。")
+                                        .font(.footnote).foregroundStyle(.red)
+                                        .padding(.top, 12)
+                                } else {
+                                    ProgressView("五段式内容加载中…")
+                                        .padding(.top, 12)
+                                }
+                            }
                         }
+                        .padding(12)
                         .frame(maxWidth: .infinity, alignment: .leading)
-                    }
-                }
-                Group {
-                    Text("要点详解").font(.headline)
-                    let notes = module.points.compactMap { $0.note }.filter { !$0.isEmpty }
-                    if notes.isEmpty {
-                        Text("本模块要点见核心结论条目；详细推导与例题见配套《吃透》讲义。")
-                            .foregroundStyle(.secondary)
-                    } else {
-                        ForEach(notes, id: \.self) { n in Text("• \(n)") }
+                        .glassCard(cornerRadius: 12)
                     }
                 }
                 Group {
@@ -315,9 +343,166 @@ struct ModuleDetailView: View {
             .floatingTabClearance()
             .background(GlassBackground())
         }
-        .navigationTitle("模块详情")
+        .navigationTitle("考点 \(module.id)·\(module.name)")
         .navigationBarTitleDisplayMode(.inline)
+        .task { store.ensureLessonsLoaded() }
     }
+}
+
+// MARK: - 考点五段式全文（版式与网页版 pointBodyHTML 一致）
+// 核心结论 → 推导过程/原理阐释（+理解技巧蓝框）→ 形象图示（SVG 图卡+图注）
+// → 对应例题（可折叠解答+点评）→ 本节方程式（仅 210 条有）→ 易错提醒。
+// 正文一律走 v9.1 原生 LaTeX 解析器 LatexRenderer.renderMixed，不露 LaTeX 源码。
+struct LessonFivePartView: View {
+    var lesson: ReviewLesson
+    @State private var showSolution = false
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 16) {
+            LessonSection(label: "核心结论") {
+                Text(LatexRenderer.renderMixed(lesson.conclusion))
+            }
+            LessonSection(label: lesson.stepsTitle) {
+                VStack(alignment: .leading, spacing: 10) {
+                    ForEach(Array(lesson.steps.enumerated()), id: \.offset) { _, s in
+                        Text(LatexRenderer.renderMixed(s))
+                    }
+                    HStack(alignment: .top, spacing: 0) {
+                        Text("理解技巧：").bold().foregroundStyle(.blue)
+                        Text(LatexRenderer.renderMixed(lesson.tip))
+                    }
+                    .padding(10)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .background(Color.blue.opacity(0.08), in: RoundedRectangle(cornerRadius: 11))
+                }
+            }
+            LessonSection(label: "形象图示") {
+                VStack(alignment: .leading, spacing: 0) {
+                    FigureSVGView(svg: lesson.figureSvg)
+                    Divider()
+                    Text(lesson.figureCaption)
+                        .font(.system(size: 12.5))
+                        .foregroundStyle(.secondary)
+                        .padding(8)
+                }
+                .background(Color.white, in: RoundedRectangle(cornerRadius: 12))
+                .overlay(RoundedRectangle(cornerRadius: 12).stroke(Color.primary.opacity(0.14), lineWidth: 1))
+            }
+            LessonSection(label: "对应例题") {
+                VStack(alignment: .leading, spacing: 10) {
+                    Text(LatexRenderer.renderMixed(lesson.example.q))
+                    Button {
+                        showSolution.toggle()
+                    } label: {
+                        HStack(spacing: 5) {
+                            Text(showSolution ? "收起解答" : "查看解答")
+                            Image(systemName: "chevron.down")
+                                .rotationEffect(.degrees(showSolution ? 180 : 0))
+                        }
+                        .font(.system(size: 15, weight: .semibold))
+                        .foregroundStyle(.blue)
+                    }
+                    .buttonStyle(.plain)
+                    .frame(minHeight: 40, alignment: .leading)
+                    if showSolution {
+                        VStack(alignment: .leading, spacing: 10) {
+                            ForEach(Array(lesson.example.sol.enumerated()), id: \.offset) { _, s in
+                                Text(LatexRenderer.renderMixed(s))
+                            }
+                            HStack(alignment: .top, spacing: 0) {
+                                Text("点评：").bold().foregroundStyle(.blue)
+                                Text(LatexRenderer.renderMixed(lesson.example.comment))
+                            }
+                        }
+                    }
+                }
+            }
+            if let eqs = lesson.eqs, !eqs.isEmpty {
+                LessonSection(label: "本节方程式") {
+                    VStack(alignment: .leading, spacing: 8) {
+                        ForEach(Array(eqs.enumerated()), id: \.offset) { _, e in
+                            Text(LatexRenderer.renderMixed(e.eq) + (e.note.map { "（\($0)）" } ?? ""))
+                        }
+                    }
+                }
+            }
+            HStack(alignment: .top, spacing: 0) {
+                Text("易错提醒：").bold()
+                Text(LatexRenderer.renderMixed(lesson.pitfall.removingPitfallPrefix()))
+            }
+            .padding(10)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(Color.red.opacity(0.07), in: RoundedRectangle(cornerRadius: 11))
+        }
+        .font(.system(size: 15))
+    }
+}
+
+private struct LessonSection<Content: View>: View {
+    var label: String
+    @ViewBuilder var content: () -> Content
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 5) {
+            Text(label).font(.system(size: 13, weight: .bold)).foregroundStyle(.blue)
+            content()
+        }
+    }
+}
+
+private extension String {
+    /// 网页版点评/易错渲染时去掉 pitfall 开头的“易错：”（正文里已由“易错提醒：”标题承担）
+    func removingPitfallPrefix() -> String {
+        hasPrefix("易错：") ? String(dropFirst(3)) : self
+    }
+}
+
+// MARK: - 原始 SVG 图示渲染
+// SwiftUI 无法原生渲染 SVG：每展开一个考点只建一个 WKWebView 承载该考点的一张图
+//（公式仍走原生 LaTeX 解析器，不用 WebView；v9.1 不用 WKWebView+KaTeX 是针对几十条
+// 公式列表的性能取舍，单张静态图不在此列）。图卡白底（与网页版 .figbox 一致，
+// 深色模式也保持白底以保真），高度按 SVG viewBox 宽高比算出，不裁切、不拉伸。
+struct FigureSVGView: View {
+    var svg: String
+
+    /// viewBox 高（SVG 一律 320 宽）；解析失败默认 180
+    private var svgHeight: CGFloat {
+        guard let start = svg.range(of: "viewBox=\"") else { return 180 }
+        let rest = svg[start.upperBound...]
+        guard let end = rest.firstIndex(of: "\"") else { return 180 }
+        let parts = rest[..<end].split(separator: " ").compactMap { Double($0) }
+        guard parts.count == 4, parts[3] > 0 else { return 180 }
+        return CGFloat(parts[3])
+    }
+
+    private static func html(for svg: String) -> String {
+        "<html><head><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\"><style>html,body{margin:0;padding:0;background:#fff}svg{width:100%;height:auto;display:block}</style></head><body>\(svg)</body></html>"
+    }
+
+    var body: some View {
+        SVGWebView(html: Self.html(for: svg))
+            .frame(maxWidth: .infinity)
+            .aspectRatio(320 / svgHeight, contentMode: .fit)
+            .background(Color.white)
+            .accessibilityLabel("形象图示")
+    }
+}
+
+private struct SVGWebView: UIViewRepresentable {
+    var html: String
+
+    func makeUIView(context: Context) -> WKWebView {
+        let webView = WKWebView()
+        webView.isOpaque = false
+        webView.backgroundColor = .white
+        webView.scrollView.isScrollEnabled = false
+        webView.scrollView.bounces = false
+        webView.isUserInteractionEnabled = false
+        webView.loadHTMLString(html, baseURL: nil)
+        return webView
+    }
+
+    func updateUIView(_ uiView: WKWebView, context: Context) {}
 }
 
 // MARK: - 公式搜索（140 条，表格展示）
