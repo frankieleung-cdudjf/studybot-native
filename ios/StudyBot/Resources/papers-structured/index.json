@@ -2236,9 +2236,135 @@
       "subjective": 5,
       "totalScore": 100,
       "year": 2023
+    },
+    {
+      "answerNote": "2023 辽宁物理（75 分钟，15 题，满分 100 分）。题干、答案与解析据本地试卷 PDF（去文字版）与教师版答案 PDF 逐题核对，题干中文据 DOC985《2023高考真题 辽宁物理-试题》与夜雨聆风十年汇编公开全文补全核对；选择题答案 1.A 2.B 3.B 4.C 5.B 6.A 7.D 8.BD 9.CD 10.AC；分值：单选 7×4=28 分、多选 3×6=18 分、Q11 实验 8 分、Q12 实验 10 分、Q13 10 分、Q14 12 分、Q15 14 分，合计 100 分；Q10(B) 据动量守恒与双棒电动势叠加复算核定（B 项 4B²d²v/(3R) 有误，正确值为 4B²d²v/R）；Q13(2) 机械能增加量据教师版推导核定；Q14(3) 为作图题，答案为文字描述；Q15(2) v₂=√3/2 m/s 经能量关系与 (3) 的 ΔU 公式双重复算核定（教师版文本层分数易误读为 2√3/3），(3) 时间按教师版推导取 2t₀；图题已用文字描述。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2023-liaoning-physics.json",
+      "id": "2023-liaoning-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2023-LN-physics-paper",
+        "2023-LN-physics-answer"
+      ],
+      "province": "辽宁",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2023
+    },
+    {
+      "answerNote": "2023 重庆物理（75 分钟，15 题，满分 100 分）。题干、答案与解析据本地试卷 PDF（去文字版）与教师版答案 PDF 逐题核对；Q8（无人机 y-t 图）、Q10（卫星）、Q12（变压器实验）题干与选项经夜雨聆风专题汇编公开全文核对，与教师版一致；选择题答案 1.B 2.A 3.B 4.C 5.D 6.A 7.D 8.AB 9.BD 10.BCD；分值：单选 7×4=28 分、多选 3×6=18 分、Q11 实验 8 分、Q12 实验 10 分、Q13 10 分、Q14 12 分、Q15 14 分，合计 100 分；Q5、Q7 选项 C、Q9 选项 C 与传播方向、Q11(3) 问法、Q13 题干、Q14(3) 题干、Q15(2)(3) 题干与推导细节据教师版推导与渲染图还原，原文未从公开渠道检索到，答案以教师版为准；Q12(3) 第二空按 U-R 曲线交点法取 12.0 Ω（直线 U=13.6R 与 50 Hz 曲线交于 R′≈32 Ω）；教师版推导的 7.94 Ω 为忽略端电压随负载变化的近似值，与 U-R 曲线不自洽，未采用；Q11(2) g=9.86 m/s² 按 π=3.14 计算；Q14(1) 为圆环对小球的作用力（提供向心力）；Q15(2) 直线 MN 的方程按教师版给出；图题已用文字描述。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2023-chongqing-physics.json",
+      "id": "2023-chongqing-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2023-CQ-physics-paper",
+        "2023-CQ-physics-answer"
+      ],
+      "province": "重庆",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2023
+    },
+    {
+      "answerNote": "2022 上海物理（60 分钟，20 题）。题干、答案与解析据本地试卷 PDF 与教师版答案 PDF（2022-shanghai-student.pdf、2022-shanghai-teacher.pdf）逐题核对，学生卷 5 页、教师版 11 页均据渲染页看图核对；本地 PDF 为去文字版（仅公式/图示有文本层），本轮安装 poppler-data 后 pdftotext 可提取全部中文题干，Q13–Q17、Q18(3)、Q19、Q20 解析原文以教师版灰色推导框为准；原卷未附解析处按教师版解析原文或编者补写（已在 analysis 注明）。选择题答案 1.C 2.A 3.C 4.A 5.B 6.B 7.D 8.D 9.A 10.B 11.A 12.B；分值：单选 12×4=48 分，填空 Q13–Q17 各 4 分（2 空×2 分），Q18 10 分、Q19 12 分、Q20 10 分（按上海等级考常规结构与 2023 上海卷同结构推断，本地试卷未标注逐题分值）；Q1 原卷核素记作 $^Z_A X$（上标 Z、下标 A），同位素判定以下标（质子数）不变为准，选 C；Q17 教师版解析配图将 ad 边电流标为 I、其余三边标为 I/3，与题干总电流 I 在字面上不一致（按并联分流应为 ad 边 3I/4、其余支路 I/4），但“ad 电流为另支路 3 倍、三边各产生 B/3、矢量和为 0”的结论正确，答案不变；Q20 定值电阻在方框Ⅰ中（R=5 Ω），滑动变阻器在方框Ⅱ中；图题已用文字描述。",
+      "bundled": true,
+      "count": 20,
+      "duration": 60,
+      "file": "2022-shanghai-physics.json",
+      "id": "2022-shanghai-physics",
+      "objective": 12,
+      "paperIndexIds": [
+        "2022-SH-physics-paper",
+        "2022-SH-physics-answer"
+      ],
+      "province": "上海",
+      "subject": "物理",
+      "subjective": 8,
+      "totalScore": 100,
+      "year": 2022
+    },
+    {
+      "answerNote": "2022 全国乙卷化学（自理综抽离，75 分钟，满分 100 分，12 题）。原卷为 2022 年全国乙卷理科综合，抽离题号：选择 7–13、必做 26–28、选做 35–36，按题库连续编号规则排为 Q1–Q12；答案解析据 2022 年全国乙卷化学参考答案 docx 与本地试卷 PDF 逐题核对，试卷 9 页均据渲染页看图核对，选择题答案 1.B 2.D 3.A 4.C 5.D 6.C 7.B 与答案 docx 一致。分值：选择题 7×6=42 分，必考 Q8 14 分、Q9 14 分、Q10 15 分，选考选修 3 Q11 15 分、选修 5 Q12 15 分（二选一，计 15 分），合计 100 分。Q11、Q12 为选考题整题入库。Q3 原卷 D 选项印作“DNa₂SO₃”，系多印一个 D，入库时已订正；Q11(4)②、Q12(2)(6)(7)② 结构/算式在参考答案 docx 中为空，由编者据试卷图与公开解析补全；Q12(7)① 10 种经公开解析核对并用程序枚举复核（甲基位置 1,2,3-/1,2,4-/1,3,5- 三种情况对应羧基、醛基位置数 3、6、1）；Q2、Q5、Q6、Q7、Q8、Q9、Q10(4)、Q11(4)、Q12 含题图或结构式，题干已作文字说明。",
+      "bundled": true,
+      "count": 12,
+      "duration": 75,
+      "file": "2022-yi-chemistry.json",
+      "id": "2022-yi-chemistry",
+      "objective": 7,
+      "paperIndexIds": [
+        "2022-YI-chemistry-paper",
+        "2022-YI-chemistry-answer"
+      ],
+      "province": "全国乙卷",
+      "subject": "化学",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2022
+    },
+    {
+      "answerNote": "答案据 2022 年全国乙卷文科数学官方参考答案（docx）逐题核对；docx 中 15/16 题与 17–23 题公式大量缺失，全部据卷重算核验：Q4 茎叶图数据、Q7 流程图、Q8 函数图像、Q16 绝对值、Q22 参数方程系数（x=√3cos2t）、Q23 条件指数（a^(3/2)+b^(3/2)+c^(3/2)=1）均据试卷渲染图核对；Q15 四种圆的方程全部验算；Q17(1) C=5π/8、Q18(2) √3/4、Q19(2) r≈0.97、Q20(2) a>0、Q21(2) 定点 (0,-2)、Q22(2) m∈[-19/12,5/2] 均由编者据卷重算确认。分值：选择 12×5、填空 4×5、解答 Q17–Q21 各 12、选考 Q22/Q23 各 10，文件内分值和 160，第 22、23 题二选一，实际总分 150。",
+      "bundled": true,
+      "count": 23,
+      "duration": 120,
+      "file": "2022-yi-math-wen.json",
+      "id": "2022-yi-math-wen",
+      "objective": 16,
+      "paperIndexIds": [
+        "2022-YI-math-wen-paper",
+        "2022-YI-math-wen-answer"
+      ],
+      "province": "全国乙卷",
+      "subject": "数学",
+      "subjective": 7,
+      "totalScore": 150,
+      "year": 2022
+    },
+    {
+      "answerNote": "2022 全国乙卷物理（自理综抽离，75 分钟，满分 110 分，14 题）。原卷为 2022 年全国乙卷理科综合，抽离题号：选择 14–21、实验 22–23、计算 24–25、选考 33–34，按题库连续编号规则排为 Q1–Q14；答案解析据教师版答案 PDF（公开整理版，含详解）逐题核对，选择题答案 1.C 2.A 3.C 4.B 5.BC 6.AB 7.AD 8.BD、选修 13.(1)ABD、14.(1)4 m、加强、向下与答案页一致。分值：选择题 8×6=48 分，实验 Q9 5 分、Q10 10 分，计算 Q11 12 分、Q12 20 分，选修 3-3 Q13 15 分、选修 3-4 Q14 15 分（二选一，计 15 分），合计 110 分。Q13、Q14 为选考题整题入库（各含 5 分选择/填空小问与 10 分计算小问）。Q2、Q5、Q6、Q7、Q8、Q10、Q11、Q12、Q13、Q14 含题图，题干已作文字说明；Q10(3) 电压表读数据试卷渲染图核定为 2.30 V（答案文本中一处“3.20 V”为笔误，其后计算式本身用的就是 2.30 V，Rx=2.30/4.20mA≈548 Ω）；Q6 的 M 为内切圆与正方形底边的切点。",
+      "bundled": true,
+      "count": 14,
+      "duration": 75,
+      "file": "2022-yi-physics.json",
+      "id": "2022-yi-physics",
+      "objective": 8,
+      "paperIndexIds": [
+        "2022-YI-physics-paper",
+        "2022-YI-physics-answer"
+      ],
+      "province": "全国乙卷",
+      "subject": "物理",
+      "subjective": 6,
+      "totalScore": 110,
+      "year": 2022
+    },
+    {
+      "answerNote": "2022 全国乙卷英语（笔试部分，120 分钟，满分 120 分，52 题）。本套题不含听力：本地试卷 PDF 有听力题干（20 题）但无录音原文，答案解析文件亦无听力答案，听力 30 分未收录，总分按笔试部分 120 分计（沿用 2023 全国甲卷英语先例）。题干、选项与答案据本地试卷 PDF（11 页）与答案 docx 逐题核对，客观题答案：阅读 1.B 2.B 3.C 4.A 5.D 6.C 7.B 8.A 9.C 10.B 11.D 12.C 13.D 14.D 15.B；七选五 16.D 17.B 18.G 19.A 20.F；完形 21.C 22.B 23.A 24.D 25.C 26.C 27.B 28.D 29.A 30.B 31.B 32.A 33.C 34.A 35.D 36.A 37.B 38.C 39.D 40.D；语法填空 41.by 42.the 43.addressed 44.largest 45.responsibility 46.shared 47.and 48.To strengthen 49.inviting 50.its；改错 51 题 10 处与 docx 一致；写作 52 题范文为 docx 参考范文（Learning English Beyond the Classroom）。分值：阅读理解 15×2=30 分、七选五 5×2=10 分、完形填空 20×1.5=30 分、语法填空 10×1.5=15 分、短文改错 10 分、书面表达 25 分，合计 120 分。阅读理解题干为原卷问题、短文见原卷；Q52 图表数据据试卷第 10 页渲染图核对：读英语书籍 18%、听英语歌曲 65%、看英语电影 50%、浏览英语学习网站 12%，与范文数据一致。",
+      "bundled": true,
+      "count": 52,
+      "duration": 120,
+      "file": "2022-yi-english.json",
+      "id": "2022-yi-english",
+      "objective": 50,
+      "paperIndexIds": [
+        "2022-YI-english-paper",
+        "2022-YI-english-answer"
+      ],
+      "province": "全国乙卷",
+      "subject": "英语",
+      "subjective": 2,
+      "totalScore": 120,
+      "year": 2022
     }
   ],
-  "totalQuestions": 2796,
+  "totalQuestions": 2947,
   "updatedAt": "2026-12-12",
   "version": 4
 }
