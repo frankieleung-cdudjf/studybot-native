@@ -40,6 +40,13 @@ struct PhotoSolveResult: Codable, Equatable {
         self.pitfalls = pitfalls
     }
 
+    /// 七段全部为空时视为“空结果”：调用方应按接口返回异常处理（明确报错+可重试），
+    /// 不许渲染空白结果页（v9.7 Lane 3 修：模型返回 "{}" 时旧版会显示空白页）。
+    var isEmpty: Bool {
+        question.isEmpty && subject.isEmpty && analysis.isEmpty && solutionSteps.isEmpty
+            && conclusion.isEmpty && scorePoints.isEmpty && pitfalls.isEmpty
+    }
+
     /// 宽容解析：字段缺失时给空值；solution_steps 接受字符串或数组；整体不是
     /// JSON 时把原文当作单步解答，保证永远能渲染、不闪退。
     static func fromModelText(_ text: String) -> PhotoSolveResult {
@@ -136,6 +143,10 @@ enum PhotoSolveService {
         let key = apiKey.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !key.isEmpty else { throw PhotoSolveError.noApiKey }
         if key == mockSentinelKey {
+            // v9.7 Lane 3：模拟路径同样走压缩步骤（只验证图片可处理，不发请求），
+            // 再返回模拟结果；OCR 与在线调用仍由模拟返回代替。
+            let normalized = normalizedImage(image)
+            _ = jpegData(of: normalized)
             try await Task.sleep(nanoseconds: 800_000_000)
             return mockResult()
         }
@@ -150,7 +161,12 @@ enum PhotoSolveService {
         let jpeg = jpegData(of: normalized)
         let content = try await callChatAPI(provider: provider, model: modelId, apiKey: key,
                                             ocrText: ocrText, imageBase64: jpeg?.base64EncodedString())
-        return PhotoSolveResult.fromModelText(content)
+        let result = PhotoSolveResult.fromModelText(content)
+        // v9.7 Lane 3：空结果按接口异常处理，不许渲染空白页。
+        guard !result.isEmpty else {
+            throw PhotoSolveError.badResponse("返回内容为空或格式异常")
+        }
+        return result
     }
 
     // MARK: 图片处理
@@ -299,11 +315,23 @@ enum PhotoSolveService {
     // MARK: 工具
 
     /// 从模型返回文本中抠出第一个完整 JSON 对象；找不到则返回 nil（调用方走原文兜底）。
+    /// v9.7 Lane 3 修：旧版取第一个 "{" 到最后一个 "}"，模型前言里一旦带花括号
+    /// （如“本题考查 {函数} 最值”）就会抠出非法 JSON、整段解析降级为原文，
+    /// 丢掉全部结构化字段。现逐个 "{" 尝试，能解析为 JSON 对象才返回。
     static func extractJSONObject(from text: String) -> String? {
-        guard let start = text.firstIndex(of: "{"),
-              let end = text.lastIndex(of: "}") else { return nil }
-        guard start <= end else { return nil }
-        return String(text[start...end])
+        guard let end = text.lastIndex(of: "}") else { return nil }
+        var searchFrom = text.startIndex
+        while let start = text[searchFrom...].firstIndex(of: "{"), start <= end {
+            let candidate = String(text[start...end])
+            if let data = candidate.data(using: .utf8),
+               let obj = try? JSONSerialization.jsonObject(with: data),
+               obj is [String: Any] {
+                return candidate
+            }
+            guard start < text.endIndex else { break }
+            searchFrom = text.index(after: start)
+        }
+        return nil
     }
 
     /// 模拟返回（TEST-MOCK 专用）：一道完整的高中数学题解析，用于无真实 Key 的自测。

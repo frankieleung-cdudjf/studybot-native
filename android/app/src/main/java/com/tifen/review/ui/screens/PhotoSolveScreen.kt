@@ -87,8 +87,11 @@ fun PhotoSolveScreen(
             PhotoSolveService.loadAndCompressBitmap(context, imageUri)
         }
     }
-    // 进页即自动开始解题：用户点“拍照/相册”就是要解题，不再多等一次点击
-    LaunchedEffect(imageUri) {
+    // 进页即自动开始解题：用户点“拍照/相册”就是要解题，不再多等一次点击。
+    // v9.7 Lane 3 修：Key 经 DataStore Flow 异步到达，首帧常为空；旧版只监听
+    // imageUri，Key 晚到时自动解题永远不触发、只停在“点开始解题”闲置卡片。
+    // 现同时监听 hasKey，Key 到达后立即自动开始。
+    LaunchedEffect(imageUri, hasKey) {
         if (hasKey) startSolve()
     }
 
@@ -193,9 +196,10 @@ fun PhotoSolveScreen(
                 ) { Text(if (isSolving) "解题中…" else "开始解题") }
                 Spacer(Modifier.height(10.dp))
             }
+            // v9.7 Lane 3：“完成”解题中也可用（与系统返回手势一致，退出即取消解题；
+            // 旧版解题中禁用，返回手势却可用，行为不一致，用户会以为卡死）。
             OutlinedButton(
                 onClick = onClose,
-                enabled = !isSolving,
                 modifier = Modifier.fillMaxWidth().height(48.dp)
             ) { Text("完成") }
         }

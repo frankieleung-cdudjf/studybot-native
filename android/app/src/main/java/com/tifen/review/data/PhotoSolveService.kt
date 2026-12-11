@@ -54,13 +54,16 @@ object PhotoSolveService {
     ): PhotoSolveResult {
         val key = apiKey.trim()
         if (key.isEmpty()) throw PhotoSolveProtocol.noApiKeyError()
+        val modelId = model.trim().ifEmpty { PhotoSolveProtocol.defaultModel(provider) }
+        // v9.7 Lane 3：模拟路径也要先读图压缩（验证照片可读、走完整流程前半段），
+        // 读图失败时报“读取照片失败”，不许对坏图返回假成功；旧版模拟直接返回，
+        // 损坏/不存在的 Uri 也会显示解题成功。
+        val bitmap = withContext(Dispatchers.IO) { loadAndCompressBitmap(context, imageUri) }
+            ?: throw PhotoSolveProtocol.badResponseError("读取照片失败")
         if (key == PhotoSolveProtocol.MOCK_SENTINEL_KEY) {
             delay(800)
             return PhotoSolveProtocol.mockResult()
         }
-        val modelId = model.trim().ifEmpty { PhotoSolveProtocol.defaultModel(provider) }
-        val bitmap = withContext(Dispatchers.IO) { loadAndCompressBitmap(context, imageUri) }
-            ?: throw PhotoSolveProtocol.badResponseError("读取照片失败")
         val ocrText = try {
             recognizeText(bitmap)
         } catch (_: Exception) {
@@ -70,7 +73,10 @@ object PhotoSolveService {
         if (!isDoubao && ocrText.isBlank()) throw PhotoSolveProtocol.ocrEmptyError()
         val base64 = bitmapToBase64(bitmap)
         val content = callChatApi(provider, modelId, key, ocrText, base64)
-        return PhotoSolveProtocol.parseResult(content)
+        val result = PhotoSolveProtocol.parseResult(content)
+        // v9.7 Lane 3：空结果按接口异常处理，不许渲染空白页。
+        if (result.isEmpty()) throw PhotoSolveProtocol.badResponseError("返回内容为空或格式异常")
+        return result
     }
 
     /** 读图：纠正 EXIF 方向、长边压到 1600px 内。 */
