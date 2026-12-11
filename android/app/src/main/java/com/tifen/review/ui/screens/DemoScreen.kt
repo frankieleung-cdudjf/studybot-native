@@ -376,9 +376,15 @@ private fun DemoDetail(model: DemoModel) {
                 }
             }
         }
-        // v9.2 实时读数 + 现象
-        val readout = model.params.joinToString(" · ") { "${it.label}=${formatNum(params[it.k] ?: it.def)}" }
-        if (readout.isNotBlank()) Text("实时读数：$readout", style = MaterialTheme.typography.bodyMedium)
+        // v9.2 实时读数 + 现象（v9.5 Lane 2：真 3D 模型显示计算读数，与 iOS 读数面板同口径）
+        if (model.engine == "scenekit") {
+            true3DReadouts(model, params, progress.toDouble()).forEach { line ->
+                Text("实时读数：$line", style = MaterialTheme.typography.bodyMedium)
+            }
+        } else {
+            val readout = model.params.joinToString(" · ") { "${it.label}=${formatNum(params[it.k] ?: it.def)}" }
+            if (readout.isNotBlank()) Text("实时读数：$readout", style = MaterialTheme.typography.bodyMedium)
+        }
         model.data.phenomenon?.let { Text("现象：$it", style = MaterialTheme.typography.bodySmall) }
         // v9.2 操作步骤（按进程高亮当前步；圆槽用专属阶段控制，此处跳过）
         if (model.data.scene != "groove3d" && model.data.steps.isNotEmpty()) {

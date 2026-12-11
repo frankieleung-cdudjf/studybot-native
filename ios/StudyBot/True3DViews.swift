@@ -3567,7 +3567,10 @@ struct True3DReadoutView: View {
         case "piston3d":
             switch model.data.shape ?? "pv" {
             case "adiabatic":
-                return ["绝热：Q = 0，ΔU = W", "pV^γ = 常量（γ = 1.4），绝热线比等温线陡"]
+                let v1 = p("V", 2), p1 = p("p", 100)
+                let p2 = p1 * pow(v1 / (2 * v1), 1.4)
+                return ["绝热膨胀到 2V：p₂ = p₁(V₁/V₂)^γ = \(String(format: "%.1f", p2))kPa（γ = 1.4）",
+                        "绝热：Q = 0，ΔU = W；绝热线比等温线陡"]
             case "carnot":
                 let eta = True3D.carnotEta(TH: p("TH", 600), TC: p("TC", 300))
                 return ["卡诺效率 η = 1−T_C/T_H = \(String(format: "%.0f", eta * 100))%",
