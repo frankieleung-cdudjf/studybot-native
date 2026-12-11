@@ -385,7 +385,7 @@
       "paperIndexIds": [
         "2024-BJ-physics-paper"
       ],
-      "province": "北京卷",
+      "province": "北京",
       "subject": "物理",
       "subjective": 6,
       "totalScore": 100,
@@ -402,7 +402,7 @@
       "paperIndexIds": [
         "2026-ZJ-physics-paper"
       ],
-      "province": "浙江卷",
+      "province": "浙江",
       "subject": "物理",
       "subjective": 5,
       "totalScore": 100,
@@ -419,7 +419,7 @@
       "paperIndexIds": [
         "2024-JS-physics-paper"
       ],
-      "province": "江苏卷",
+      "province": "江苏",
       "subject": "物理",
       "subjective": 5,
       "totalScore": 100,
@@ -436,7 +436,7 @@
       "paperIndexIds": [
         "2025-ZJ-physics-paper"
       ],
-      "province": "浙江卷",
+      "province": "浙江",
       "subject": "物理",
       "subjective": 5,
       "totalScore": 100,
@@ -453,7 +453,7 @@
       "paperIndexIds": [
         "2025-JS-physics-paper"
       ],
-      "province": "江苏卷",
+      "province": "江苏",
       "subject": "物理",
       "subjective": 5,
       "totalScore": 100,
@@ -470,7 +470,7 @@
       "paperIndexIds": [
         "2024-ZJ-physics-paper"
       ],
-      "province": "浙江卷",
+      "province": "浙江",
       "subject": "物理",
       "subjective": 5,
       "totalScore": 100,
@@ -1002,9 +1002,213 @@
       "subjective": 5,
       "totalScore": 100,
       "year": 2024
+    },
+    {
+      "answerNote": "2025 天津卷物理，12 题，60 分钟，满分 100 分。题干与解析据教师版答案 PDF 与 hehewo 试卷知识库（https://www.hehewo.com/papers/gaokao-2025-tianjin-physics）逐题核对：选择题答案 1.A 2.B 3.B 4.C 5.D 6.CD 7.AB 8.BC 与教师版答案页一致。分值据天津卷常规结构推断（非官方公布）：单选 5 分/题、多选 5 分/题共 40 分；Q9 12 分、Q10 14 分、Q11 16 分、Q12 18 分，合计 100 分。Q9 为同一题号下的两个实验（hehewo 拆为两题，已按官方题号合并）。",
+      "bundled": true,
+      "count": 12,
+      "duration": 60,
+      "file": "2025-tianjin-physics.json",
+      "id": "2025-tianjin-physics",
+      "objective": 8,
+      "paperIndexIds": [
+        "2025-TJ-physics-paper"
+      ],
+      "province": "天津",
+      "subject": "物理",
+      "subjective": 4,
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerNote": "2025 安徽卷物理，15 题，75 分钟，满分 100 分。题干与解析据教师版答案 PDF 与 hehewo 试卷知识库（https://www.hehewo.com/papers/gaokao-2025-anhui-physics）逐题核对：选择题答案 1.B 2.D 3.A 4.A 5.C 6.D 7.C 8.B 9.BC 10.ABD 与教师版答案页一致。分值据安徽卷常规结构推断（非官方公布）：单选 4 分/题、多选 5 分/题共 42 分；实验 Q11 6 分、Q12 10 分，Q13 10 分、Q14 14 分、Q15 18 分，合计 100 分。Q6 选项为 v-t 图像，题干以文字描述各图特征。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2025-anhui-physics.json",
+      "id": "2025-anhui-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2025-AH-physics-paper"
+      ],
+      "province": "安徽",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerNote": "2025 山东卷物理，18 题，90 分钟，满分 100 分。题干与解析据教师版答案 PDF 与 hehewo 试卷知识库（https://www.hehewo.com/papers/gaokao-2025-shandong-physics）逐题核对：选择题答案 1.B 2.C 3.A 4.C 5.A 6.C 7.D 8.B 9.BD 10.BC 11.BD 12.AD 与教师版答案页一致。分值据山东卷常规结构推断（非官方公布）：单选 3 分/题、多选 4 分/题共 40 分；Q13 8 分、Q14 8 分、Q15 10 分、Q16 10 分、Q17 12 分、Q18 12 分，合计 100 分。Q15(1) 折射率按官方解析的几何重写：∠BOO'=120°、入射角 60°、折射角 30°，n=√3；Q15(2) 时间 t=19√3R/(5c) 与教师版答案框一致。",
+      "bundled": true,
+      "count": 18,
+      "duration": 90,
+      "file": "2025-shandong-physics.json",
+      "id": "2025-shandong-physics",
+      "objective": 12,
+      "paperIndexIds": [
+        "2025-SD-physics-paper"
+      ],
+      "province": "山东",
+      "subject": "物理",
+      "subjective": 6,
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerNote": "2025 广东卷物理，15 题，75 分钟，满分 100 分。题干与解析据教师版答案 PDF 与 hehewo 试卷知识库（https://www.hehewo.com/papers/gaokao-2025-guangdong-physics）逐题核对：选择题答案 1.C 2.B 3.B 4.A 5.D 6.A 7.A 8.AC 9.BD 10.AB 与教师版答案页一致。分值据广东卷常规结构推断（非官方公布）：单选 4 分/题、多选 6 分/题共 46 分；Q11 10 分、Q12 10 分、Q13 10 分、Q14 10 分、Q15 14 分，合计 100 分。Q5、Q6 经教师版核对修正：hehewo 选项顺序与原卷不符，Q5 官方选项顺序为公转周期/引力减小/线速度减小/加速度 1/25，答案 D；Q6 离子带负电、沿顺时针循环，D 选项根号内为 −2kqUm，答案 A。Q7 选项为 v-t 图像，题干以文字描述各图特征。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2025-guangdong-physics.json",
+      "id": "2025-guangdong-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2025-GD-physics-paper"
+      ],
+      "province": "广东",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerNote": "2025 河北卷物理，15 题，75 分钟，满分 100 分。题干与解析据教师版答案 PDF 与 hehewo 试卷知识库（https://www.hehewo.com/papers/gaokao-2025-hebei-physics）逐题核对：选择题答案 1.D 2.A 3.C 4.B 5.C 6.D 7.B 8.AD 9.AC 10.BCD 与教师版答案页一致。分值据河北卷常规结构推断（非官方公布）：单选 4 分/题、多选 6 分/题共 46 分；Q11 8 分、Q12 10 分、Q13 10 分、Q14 10 分、Q15 16 分，合计 100 分。Q10 经教师版解析核对修正：hehewo 作 BD，官方答案 BCD（C、D 均正确）。Q6 选项为 u₂-t 图像，题干以文字描述各图特征。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2025-hebei-physics.json",
+      "id": "2025-hebei-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2025-HEB-physics-paper"
+      ],
+      "province": "河北",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerNote": "2025 河南卷物理，15 题，75 分钟，满分 100 分。题干与解析据教师版答案 PDF 与 hehewo 试卷知识库（https://www.hehewo.com/papers/gaokao-2025-henan-physics）逐题核对：选择题答案 1.D 2.B 3.A 4.C 5.C 6.B 7.D 8.AD 9.BC 10.AC 与教师版答案页一致。分值据河南卷常规结构推断（非官方公布）：单选 4 分/题、多选 6 分/题共 46 分；Q11 8 分、Q12 10 分、Q13 10 分、Q14 10 分、Q15 16 分，合计 100 分。Q4、Q5 选项为图示，题干以文字描述各图特征。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2025-henan-physics.json",
+      "id": "2025-henan-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2025-HEN-physics-paper"
+      ],
+      "province": "河南",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerNote": "2025 湖北卷物理，15 题，75 分钟，满分 100 分。题干与解析据教师版答案 PDF 与 hehewo 试卷知识库（https://www.hehewo.com/papers/gaokao-2025-hubei-physics）逐题核对：选择题答案 1.C 2.A 3.B 4.A 5.B 6.C 7.B 8.AC 9.AD 10.AD 与教师版答案页一致。分值据湖北卷常规结构推断（非官方公布）：单选 4 分/题、多选 4 分/题共 40 分；Q11 8 分、Q12 10 分、Q13 10 分、Q14 14 分、Q15 18 分，合计 100 分。Q15 hehewo 截断（题干不全、无答案），已据本地试卷 PDF（第 19–20 页）与教师版答案 PDF（第 25–27 页）全文重建：3n 个滑块、木板质量 nm，(1) v₁'=√((β−4)μgL)，(2) v_{j+1}=[j/(j+1)]√(v_j²−4μgL)，(3) β=4n(2n+1)(8n²+10n+5)/[3(2n−1)]。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2025-hubei-physics.json",
+      "id": "2025-hubei-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2025-HUB-physics-paper"
+      ],
+      "province": "湖北",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerNote": "2025 湖南卷物理，15 题，75 分钟，满分 100 分。题干与解析据教师版答案 PDF 与 hehewo 试卷知识库（https://www.hehewo.com/papers/gaokao-2025-hunan-physics）逐题核对：选择题答案 1.B 2.C 3.D 4.A 5.C 6.B 7.AD 8.AD 9.AC 10.BD 与教师版答案页一致。分值据湖南卷常规结构推断（非官方公布）：单选 4 分/题、多选 5 分/题共 44 分；Q11 实验 6 分、Q12 填空 10 分、Q13 10 分、Q14 14 分、Q15 16 分，合计 100 分（Q11 分值为推断）。Q2 选项为图像，题干以文字描述各图特征。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2025-hunan-physics.json",
+      "id": "2025-hunan-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2025-HUN-physics-paper"
+      ],
+      "province": "湖南",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerNote": "2025 福建卷物理，16 题，75 分钟，满分 100 分。题干与解析据教师版答案 PDF 与 hehewo 试卷知识库（https://www.hehewo.com/papers/gaokao-2025-fujian-physics）逐题核对：选择题答案 1.A 2.B 3.A 4.D 5.AD 6.AC 7.BC 8.BD 与教师版答案页一致。分值据 hehewo 每题分值行与总分 100 核定：单选 4 分/题、双选 6 分/题、填空 Q9–Q11 各 4 分（Q10/Q11 无分值行，按总分推断）、实验 Q12 6 分、Q13 10 分、Q14 9 分、Q15 9 分、Q16 14 分，合计 100 分。Q12 表格数据已按原卷展开为文字。",
+      "bundled": true,
+      "count": 16,
+      "duration": 75,
+      "file": "2025-fujian-physics.json",
+      "id": "2025-fujian-physics",
+      "objective": 8,
+      "paperIndexIds": [
+        "2025-FJ-physics-paper"
+      ],
+      "province": "福建",
+      "subject": "物理",
+      "subjective": 8,
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerNote": "2025 重庆卷物理，15 题，75 分钟，满分 100 分。题干与解析据教师版答案 PDF 与 hehewo 试卷知识库（https://www.hehewo.com/papers/gaokao-2025-chongqing-physics）逐题核对：选择题答案 1.B 2.A 3.B 4.C 5.D 6.C 7.D 8.AD 9.BD 10.BC 与教师版答案页一致。分值据重庆卷常规结构推断（非官方公布）：单选 4 分/题、多选 5 分/题共 43 分；Q11 实验 8 分、Q12 实验 10 分、Q13 10 分、Q14 12 分、Q15 17 分，合计 100 分。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2025-chongqing-physics.json",
+      "id": "2025-chongqing-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2025-CQ-physics-paper"
+      ],
+      "province": "重庆",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerNote": "2025 黑吉辽蒙卷物理，15 题，75 分钟，满分 100 分。本卷为黑吉辽蒙合卷（黑龙江/吉林/辽宁/内蒙古）。题干与解析据教师版答案 PDF 与 hehewo 试卷知识库（https://www.hehewo.com/papers/gaokao-2025-joint-hjlm-physics）逐题核对：选择题答案 1.A 2.B 3.D 4.D 5.C 6.B 7.C 8.ABC 9.AB 10.AD 与教师版答案页一致。分值据黑吉辽蒙卷常规结构推断（非官方公布）：单选 4 分/题、多选 6 分/题共 46 分；Q11 实验 10 分、Q12 实验 12 分、Q13 10 分、Q14 10 分、Q15 12 分，合计 100 分。Q4、Q5 选项为图示，题干以文字描述各图特征。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2025-heijiliao-physics.json",
+      "id": "2025-heijiliao-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2025-HJLM-physics-paper"
+      ],
+      "province": "黑吉辽蒙",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerNote": "2025 黑吉辽蒙卷化学，19 题，75 分钟，满分 100 分。本卷为黑吉辽蒙合卷（黑龙江/吉林/辽宁/内蒙古）。题干与解析据教师版答案 PDF 与 hehewo 试卷知识库（https://www.hehewo.com/papers/gaokao-2025-joint-hjlm-chemistry）逐题核对：选择题答案 1.D 2.C 3.B 4.A 5.C 6.A 7.D 8.B 9.B 10.A 11.C 12.C 13.D 14.A 15.B 与教师版答案页一致（Q1–Q15 逐题按题干后答案框核对）。分值据试卷印制：选择题 3 分/题共 45 分；Q16 13 分、Q17 14 分、Q18 14 分、Q19 14 分，合计 100 分（非选择题分值沿用 2026 年同卷分法，为推断）。Q16/Q18 hehewo 答案栏截断为“见”，已据教师版答案 PDF 全文补全；Q18(4)③官方答案 1.98（hehewo 作 0.98，系误算乙二醇/初始 DMO，已按教师版更正）。Q6/Q8 选项为表格/图示，已按原卷展开为文字；Q17/Q19 结构式答案以“见原卷图”标注。",
+      "bundled": true,
+      "count": 19,
+      "duration": 75,
+      "file": "2025-heijiliao-chemistry.json",
+      "id": "2025-heijiliao-chemistry",
+      "objective": 15,
+      "paperIndexIds": [
+        "2025-HJLM-chemistry-paper"
+      ],
+      "province": "黑吉辽蒙",
+      "subject": "化学",
+      "subjective": 4,
+      "totalScore": 100,
+      "year": 2025
     }
   ],
-  "totalQuestions": 1579,
+  "totalQuestions": 1764,
   "updatedAt": "2026-12-11",
   "version": 4
 }
