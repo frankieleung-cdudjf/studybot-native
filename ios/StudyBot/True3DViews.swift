@@ -4092,7 +4092,8 @@ struct True3DSceneView: UIViewRepresentable {
             dot(M(-half, d), color: .red); dot(M(half, d), color: .red)
             lbl(String(format: "弦长 l=%.2f", 2 * half), M(0, d + 0.8), kind: .number)
         case "conic-tangent":
-            let r = p("r", 2), k = p("k", 1)
+            // v9.27：r 兜底与数据默认一致（math-conic-tangent：r=3）；旧版 r=2。
+            let r = p("r", 3), k = p("k", 1)
             var pts: [SCNVector3] = []
             for i in 0...120 { let t = Double(i) / 120 * 2 * Double.pi; pts.append(M(r * cos(t), r * sin(t))) }
             curveLine(pts, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1))
@@ -4222,11 +4223,13 @@ struct True3DSceneView: UIViewRepresentable {
             }
         case "chart-sum-geo", "chart-arith-sum":
             let isGeo = shape == "chart-sum-geo"
-            let n = max(1, Int(isGeo ? p("n", 5) : p("n", 5)))
+            // v9.27：n 兜底按 shape 取数据默认（等比 math-chart-sum-geo：n=10；等差 math-chart-arith-sum：n=5）；旧版两形状统一 n=5。
+            let n = max(1, Int(p("n", isGeo ? 10 : 5)))
             let a1 = p("a1", 1)
             var cum = 0.0
             for i in 0..<n {
-                let term = isGeo ? a1 * pow(p("q", 0.5), Double(i)) : a1 + p("d", 1) * Double(i)
+                // v9.27：q 兜底与数据默认一致（math-chart-sum-geo：q=2）；旧版 q=0.5。
+                let term = isGeo ? a1 * pow(p("q", 2), Double(i)) : a1 + p("d", 1) * Double(i)
                 cum += term
                 let h = max(term * 0.35, 0.05)
                 let bar = boxNode(0.45, CGFloat(h), 0.45, color: UIColor(red: 0.3, green: 0.7, blue: 1, alpha: 1))
@@ -4234,7 +4237,8 @@ struct True3DSceneView: UIViewRepresentable {
                 lbl(String(format: "%.1f", term), SCNVector3(Float(Double(i - n / 2) * 0.7), Float(h + 0.25), 0), kind: .number, size: 0.11)
             }
             // v9.22：等差和兜底 d 与数据默认一致（math-chart-arith-sum：d=1）；旧版 d=2。
-            let sum = isGeo ? True3D.geoSum(a1: a1, q: p("q", 0.5), n: n) : True3D.arithSum(a1: a1, d: p("d", 1), n: n)
+            // v9.27：等比 q 兜底与数据默认一致（math-chart-sum-geo：q=2）；旧版 q=0.5。
+            let sum = isGeo ? True3D.geoSum(a1: a1, q: p("q", 2), n: n) : True3D.arithSum(a1: a1, d: p("d", 1), n: n)
             lbl(String(format: "Sₙ=%.2f", sum), SCNVector3(0, 3.0, 0), kind: .number)
         case "chart-binomial":
             let n = max(1, Int(p("n", 5))), pp = p("p", 0.5)
@@ -4316,7 +4320,8 @@ struct True3DSceneView: UIViewRepresentable {
                 dot(M(x, y), color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1), r: 0.07)
             }
             if shape == "chart-regression" {
-                let b = p("b", 0.7), a = p("a", 0)
+                // v9.27：b 兜底与数据默认一致（math-chart-regression：b=0.8）；旧版 b=0.7。
+                let b = p("b", 0.8), a = p("a", 0)
                 curveLine([M(-3, -3 * b + a), M(3, 3 * b + a)], color: UIColor(red: 1, green: 0.6, blue: 0.2, alpha: 1))
                 lbl(String(format: "ŷ=%.2fx%+.2f", b, a), M(2, 2.5), kind: .number)
             } else {
@@ -5046,7 +5051,9 @@ struct True3DReadoutView: View {
                     "图中为 \(n)×\(n)×\(n) 个离子位置示意（晶格向三维无限延展）；离子化合物没有单个分子"]
         case "beaker3d":
             let shape = model.data.shape ?? "zn-cuso4"
-            let c = p("c", 1)
+            // v9.27：c 兜底按 shape 取数据默认（c=2：h2-burn/photosynthesis/respiration/esterification；
+            // c=0.5：fe-cuso4/neutralization/salt-hydrolysis；其余 c=1）；旧版全形状统一 c=1。
+            let c = p("c", shape == "h2-burn" || shape == "photosynthesis" || shape == "respiration" || shape == "esterification" ? 2 : (shape == "fe-cuso4" || shape == "neutralization" || shape == "salt-hydrolysis" ? 0.5 : 1))
             // v9.10 Lane E：滴定终点进程随 NaOH 浓度 c 变化（默认 c=0.5 时仍为 0.95）；其余形状的 c 见各分支第三行
             let endProg = min(0.95, max(0.2, 0.95 * 0.5 / max(c, 0.05)))
             switch shape {
@@ -5175,7 +5182,8 @@ struct True3DReadoutView: View {
                 return ["弦长 l = 2√(r²−d²) = \(String(format: "%.2f", l))　d = \(String(format: "%g", d))",
                         "垂径定理：弦心距、半弦、半径构成直角三角形"]
             case "conic-tangent":
-                let r = p("r", 2), k = p("k", 1)
+                // v9.27：r 兜底与数据默认一致（math-conic-tangent：r=3）；旧版 r=2。
+                let r = p("r", 3), k = p("k", 1)
                 let phi = atan2(-1, k)
                 return ["切点 (\(String(format: "%.2f", r * cos(phi))), \(String(format: "%.2f", r * sin(phi))))　切线斜率 k = \(String(format: "%g", k))",
                         "切线 ⊥ 过切点的半径"]
@@ -5231,7 +5239,8 @@ struct True3DReadoutView: View {
                 return ["b = λa = (\(String(format: "%g", ax * k)), \(String(format: "%g", ay * k)))　λ = \(String(format: "%g", k))",
                         "b = λa 时两向量共线"]
             case "chart-sum-geo":
-                let a1 = p("a1", 1), q = p("q", 0.5), n = max(1, Int(p("n", 5)))
+                // v9.27：q/n 兜底与数据默认一致（math-chart-sum-geo：q=2、n=10）；旧版 q=0.5、n=5。
+                let a1 = p("a1", 1), q = p("q", 2), n = max(1, Int(p("n", 10)))
                 return ["Sₙ = \(String(format: "%.2f", True3D.geoSum(a1: a1, q: q, n: n)))　a₁ = \(String(format: "%g", a1))　q = \(String(format: "%g", q))　n = \(n)",
                         "q≠1 时 Sₙ = a₁(1−qⁿ)/(1−q)"]
             case "chart-arith-sum":
@@ -5278,7 +5287,8 @@ struct True3DReadoutView: View {
                 return ["相关系数 r = \(String(format: "%g", p("r", 0.8)))　|r| 越大，线性相关越强",
                         "r>0 正相关，r<0 负相关，r≈0 不相关"]
             case "chart-regression":
-                return ["回归直线 ŷ = \(String(format: "%.2f", p("b", 0.7)))x + \(String(format: "%.2f", p("a", 0)))　必过样本中心点 (x̄, ȳ)",
+                // v9.27：b 兜底与数据默认一致（math-chart-regression：b=0.8）；旧版 b=0.7。
+                return ["回归直线 ŷ = \(String(format: "%.2f", p("b", 0.8)))x + \(String(format: "%.2f", p("a", 0)))　必过样本中心点 (x̄, ȳ)",
                         "最小二乘法：残差平方和最小"]
             default:
                 return ["当前：\(model.params.map { "\($0.label)：\(String(format: "%g", p($0.k, $0.def)))" }.joined(separator: "　"))"]

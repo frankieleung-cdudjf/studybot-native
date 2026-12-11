@@ -2599,11 +2599,13 @@ private class True3DRenderer : GLSurfaceView.Renderer {
             area.box(0f, -0.9f, 0f, (S * 2).toFloat(), 0.08f, 1.2f)
             out += triDraw(area.tris.toFloatArray(), floatArrayOf(0.75f, 0.78f, 0.82f))
         } else { // buoyancy
-            val rho = p("rho", 1.0); val V = p("V", 500.0)
-            val Fb = True3DMath.buoyancy(rho, V)
+            // v9.27：浮体高度由 V 驱动的浸入比例 ratio（V/200，钳制 0.1–0.9）；
+            // 旧版用未声明参数 m（p("m", 1.0)）算 frac，phys-buoyancy 数据未声明 m，iOS 同分支亦无此读数。
+            // ratio 本已算出但未使用，现启用；ρ 只进读数（F 浮 = ρgV，见 true3DReadouts）。
+            // 默认 V=500 时 y 由 0.20 变为 0.68，F 浮读数不变（4.9 N）。
+            val V = p("V", 500.0)
             val ratio = min(max(V / 200, 0.1), 0.9)
-            val frac = min(Fb / (p("m", 1.0) * True3DMath.G), 1.0)
-            val y = (-0.4 + frac * 1.2).toFloat()
+            val y = (-0.4 + ratio * 1.2).toFloat()
             val blk = MeshBuilder(); blk.box(0f, y, 0f, 1.0f, 1.0f, 1.0f)
             out += triDraw(blk.tris.toFloatArray(), floatArrayOf(0.85f, 0.6f, 0.25f))
             // 水线（浮体浸入部分）
@@ -3505,7 +3507,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                 dot(M(-half, d), red); dot(M(half, d), red)
             }
             "conic-tangent" -> {
-                val r = p("r", 2.0); val k = p("k", 1.0)
+                // v9.27：r 兜底与数据默认一致（math-conic-tangent：r=3）；旧版 r=2。
+                val r = p("r", 3.0); val k = p("k", 1.0)
                 val pts = (0..120).map { i -> val t = i / 120.0 * 2 * PI; M(r * cos(t), r * sin(t)) }
                 curveLine(pts, cyan)
                 val phi = atan2(-1.0, k)
@@ -3523,6 +3526,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                 curveLine(listOf(M(-5.0, -5 * k + d), M(5.0, 5 * k + d)), orange)
             }
             "conic-section" -> {
+                // v9.27：截面类型文案见 true3DLetterLines（curve3d/conic-section 字母行，与 iOS builder 钉字、两端读数同口径）；
+                // Android GL 无 3D 钉住文字，文案不进 Draw，只进字母行；旧版此处只画圆锥与切割平面、不计算 typeText。
                 val b3 = MeshBuilder()
                 // 圆锥（顶细底粗）+ 切割平面（薄板，绕 X 轴倾斜）
                 b3.cylAt(out, 0f, 1.2f, 0f, 0.05f, 1.6f, 3.2f, floatArrayOf(0.4f, 0.7f, 1f), 0.55f)
@@ -3593,12 +3598,14 @@ private class True3DRenderer : GLSurfaceView.Renderer {
             }
             "chart-sum-geo", "chart-arith-sum" -> {
                 val isGeo = shape == "chart-sum-geo"
-                val n = maxOf(1, p("n", 5.0).toInt())
+                // v9.27：n 兜底按 shape 取数据默认（等比 n=10；等差 n=5）；旧版两形状统一 n=5。
+                val n = maxOf(1, p("n", if (isGeo) 10.0 else 5.0).toInt())
                 val a1 = p("a1", 1.0)
                 val b4 = MeshBuilder()
                 for (i in 0 until n) {
                     // v9.22：等差和兜底 d 与数据默认一致（math-chart-arith-sum：d=1）；旧版 d=2。
-                    val term = if (isGeo) a1 * p("q", 0.5).pow(i) else a1 + p("d", 1.0) * i
+                    // v9.27：等比 q 兜底与数据默认一致（math-chart-sum-geo：q=2）；旧版 q=0.5。
+                    val term = if (isGeo) a1 * p("q", 2.0).pow(i) else a1 + p("d", 1.0) * i
                     val h = maxOf(term * 0.35, 0.05).toFloat()
                     b4.boxAt(out, ((i - n / 2) * 0.7).toFloat(), h / 2, 0f, 0.45f, h, 0.45f, floatArrayOf(0.3f, 0.7f, 1f))
                 }
@@ -3670,7 +3677,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                     dot(M(x, y), cyan, 0.07f)
                 }
                 if (shape == "chart-regression") {
-                    val b = p("b", 0.7); val a = p("a", 0.0)
+                    // v9.27：b 兜底与数据默认一致（math-chart-regression：b=0.8）；旧版 b=0.7。
+                    val b = p("b", 0.8); val a = p("a", 0.0)
                     curveLine(listOf(M(-3.0, -3 * b + a), M(3.0, 3 * b + a)), orange)
                 }
             }
@@ -3760,6 +3768,10 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                 }
             }
             "evolution" -> {
+                // v9.27：补读 t（bio-evolution 数据默认 t=5、s=0.5）；旧版 builder 只读 s，t 只出现在 iOS 的
+                // “t=%.0f 代”标注与两端读数。t 驱动当前代标记点（红点落在曲线 t 处，与读数频率公式同式）；
+                // GL 无钉住文字，代数文案见读数面板（t = 5 代，选择强度 s = 0.5）。
+                val t = p("t", 5.0)
                 val s = p("s", 0.5)
                 val pts = (0..60).map { i ->
                     val tt = i / 60.0 * 10
@@ -3767,6 +3779,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                     floatArrayOf((tt * 0.4 - 2).toFloat(), (freq * 3 - 0.5).toFloat(), 0f)
                 }
                 out += lineDraw(pts, floatArrayOf(0.3f, 0.85f, 1f))
+                val freqT = 0.5 / (1 + exp(-s * (t - 5))) + 0.1
+                dot(t * 0.4 - 2, freqT * 3 - 0.5, 0.0, floatArrayOf(1f, 0.2f, 0.2f), 0.15f)
             }
             "cell" -> {
                 val layer = p("layer", 0.0).toInt()
@@ -4402,15 +4416,17 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
         }
         "beaker3d" -> {
             // v9.10 Lane E：c 原先在 10 个烧杯模型里是死参数；滴定终点进程随 NaOH 浓度变化（默认 c=0.5 时仍为 0.95）
-            val c = p("c", 1.0)
+            // v9.27：c 兜底按 shape 取数据默认（c=2：h2-burn/photosynthesis/respiration/esterification；
+            // c=0.5：fe-cuso4/neutralization/salt-hydrolysis；其余 c=1）；旧版全形状统一 c=1。
+            val c = p("c", if (shape == "h2-burn" || shape == "photosynthesis" || shape == "respiration" || shape == "esterification") 2.0 else if (shape == "fe-cuso4" || shape == "neutralization" || shape == "salt-hydrolysis") 0.5 else 1.0)
             val endProg = minOf(0.95, maxOf(0.2, 0.95 * 0.5 / maxOf(c, 0.05)))
             when (shape) {
             "zn-cuso4" -> listOf(
-                "Cu²⁺ 剩余浓度 ≈ ${f2(p("c", 1.0) * (1 - progress))} mol/L　Cu 析出量 ∝ 进程 ${(progress * 100).toInt()}%",
+                "Cu²⁺ 剩余浓度 ≈ ${f2(c * (1 - progress))} mol/L　Cu 析出量 ∝ 进程 ${(progress * 100).toInt()}%",
                 "Zn + Cu²⁺ = Zn²⁺ + Cu；溶液蓝色变浅说明 Cu²⁺ 减少"
             )
             "fe-cuso4" -> listOf(
-                "Cu²⁺ 剩余浓度 ≈ ${f2(p("c", 1.0) * (1 - progress))} mol/L　溶液由蓝变浅绿（Fe²⁺ 生成）",
+                "Cu²⁺ 剩余浓度 ≈ ${f2(c * (1 - progress))} mol/L　溶液由蓝变浅绿（Fe²⁺ 生成）",
                 "Fe + Cu²⁺ = Fe²⁺ + Cu"
             )
             "caco3-hcl" -> listOf(
@@ -4590,7 +4606,7 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
                 )
             }
             "conic-tangent" -> {
-                val r = p("r", 2.0); val k = p("k", 1.0)
+                val r = p("r", 3.0); val k = p("k", 1.0)
                 val phi = atan2(-1.0, k)
                 listOf(
                     "切点 (${f2(r * cos(phi))}, ${f2(r * sin(phi))})　切线斜率 k = ${fg(k)}",
@@ -4677,7 +4693,8 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
                 )
             }
             "chart-sum-geo" -> {
-                val a1 = p("a1", 1.0); val q = p("q", 0.5); val n = maxOf(1, p("n", 5.0).toInt())
+                // v9.27：q/n 兜底与数据默认一致（math-chart-sum-geo：q=2、n=10）；旧版 q=0.5、n=5。
+                val a1 = p("a1", 1.0); val q = p("q", 2.0); val n = maxOf(1, p("n", 10.0).toInt())
                 listOf(
                     "Sₙ = ${f2(True3DMath.geoSum(a1, q, n))}　a₁ = ${fg(a1)}　q = ${fg(q)}　n = $n",
                     "q≠1 时 Sₙ = a₁(1−qⁿ)/(1−q)"
@@ -4744,7 +4761,8 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
                 "r>0 正相关，r<0 负相关，r≈0 不相关"
             )
             "chart-regression" -> listOf(
-                "回归直线 ŷ = ${f2(p("b", 0.7))}x + ${f2(p("a", 0.0))}　必过样本中心点 (x̄, ȳ)",
+                // v9.27：b 兜底与数据默认一致（math-chart-regression：b=0.8）；旧版 b=0.7。
+                "回归直线 ŷ = ${f2(p("b", 0.8))}x + ${f2(p("a", 0.0))}　必过样本中心点 (x̄, ȳ)",
                 "最小二乘法：残差平方和最小"
             )
             else -> listOf("当前：${model.params.joinToString("　") { "${it.label}：${fg(p(it.k, it.def))}" }}")
@@ -5117,8 +5135,11 @@ private fun formatTrue3DNum(v: Double): String =
 // 开关拨动无任何可见效果；数值读数由 flags.numbers 控制，字母内容从未进过读数面板。
 // 本函数按场景给出点位字母标注（内容逐项核对过 iOS 同场景 labelNode(kind: .letter)），
 // 由 True3DReadout 按 flags.letters 开关显示/隐藏，与数值读数相互独立。
-private fun true3DLetterLines(model: DemoModel): List<String> {
+// v9.27：true3DLetterLines 接 live 参数（True3DReadout 传入），供圆锥截面等需按当前参数算文案的形状使用；
+// 缺参时回落到模型 params 的 def（即数据默认）。
+private fun true3DLetterLines(model: DemoModel, params: Map<String, Double> = emptyMap()): List<String> {
     val shape = model.data.shape ?: ""
+    fun pv(k: String, def: Double): Double = params[k] ?: model.params.firstOrNull { it.k == k }?.def ?: def
     return when (model.data.scene) {
         "field3d" -> listOf("点位字母：x、y、z·B（坐标轴），p⁺（质子）、v（速度矢量）、F（洛伦兹力）、E（电场）")
         "sphere3d" -> listOf("点位字母：O（球心）")
@@ -5157,7 +5178,13 @@ private fun true3DLetterLines(model: DemoModel): List<String> {
         "beaker3d" -> listOf("点位字母：无（离子/试剂名为结构标注）")
         "electro3d" -> listOf("点位字母：H₂↑（阴极）、O₂↑（阳极）、H⁺、OH⁻，e⁻：负极 → 正极，盐桥 K⁺ / NO₃⁻")
         "plant3d" -> listOf("点位字母：无（流程文字为结构标注）")
-        "curve3d" -> listOf("点位字母：x、y、z（坐标轴），渐近线等文字标注")
+        "curve3d" -> if (shape == "conic-section") {
+            // v9.27：截面类型文案（与 iOS builder 钉字、两端读数同口径：θ>89° 圆、θ>α 椭圆、|θ−α|<5° 抛物线、其余双曲线；
+            // 默认 θ=60°、α=30° 时为椭圆）。Android GL 无 3D 钉住文字，文案落在此字母行，由「点位字母」开关控制。
+            val theta = pv("theta", 60.0); val alpha = pv("alpha", 30.0)
+            val typeText = if (theta > 89) "圆" else if (theta > alpha + 0.01) "椭圆" else if (kotlin.math.abs(theta - alpha) < 5) "抛物线" else "双曲线"
+            listOf("点位字母：截面：$typeText　θ=${"%.0f".format(theta)}° α=${"%.0f".format(alpha)}°")
+        } else listOf("点位字母：x、y、z（坐标轴），渐近线等文字标注")
         "bio3d" -> listOf("点位字母：碱基配对 A—T、G—C；基因型字母（DD、Dd、dd，IA、IB、i）；结构名钉在对应位置")
         else -> listOf("点位字母：无")
     }
@@ -5186,7 +5213,7 @@ private fun True3DReadout(
         if (!flags.letters) {
             Text("点位字母已关闭——打开「点位字母」查看点位标注。", style = MaterialTheme.typography.bodyMedium)
         } else {
-            true3DLetterLines(model).forEach { Text(it, style = MaterialTheme.typography.bodyMedium) }
+            true3DLetterLines(model, params).forEach { Text(it, style = MaterialTheme.typography.bodyMedium) }
         }
     }
     Spacer(Modifier.height(4.dp))
