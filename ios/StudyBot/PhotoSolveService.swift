@@ -80,10 +80,15 @@ struct PhotoSolveResult: Codable, Equatable {
         }
         func str(_ key: String) -> String { obj[key] as? String ?? "" }
         func strArray(_ key: String) -> [String] {
-            if let arr = obj[key] as? [String] { return arr }
-            if let single = obj[key] as? String, !single.isEmpty { return [single] }
+            // v9.21：与安卓 strList 同款——滤除纯空白元素（isNotBlank 口径）；
+            // 旧版 [String] 分支不过滤、[Any] 分支只滤 !isEmpty，纯空白元素会被保留。
+            func nonBlank(_ s: String) -> Bool {
+                !s.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+            }
+            if let arr = obj[key] as? [String] { return arr.filter(nonBlank) }
+            if let single = obj[key] as? String, nonBlank(single) { return [single] }
             if let arr = obj[key] as? [Any] {
-                return arr.compactMap { $0 as? String }.filter { !$0.isEmpty }
+                return arr.compactMap { $0 as? String }.filter(nonBlank)
             }
             return []
         }
@@ -348,11 +353,24 @@ enum PhotoSolveService {
             // v9.14：与安卓默认分支统一为 "HTTP \(status)：\(serverMsg)"，状态码与
             // 服务端信息同时保留；旧版有服务端信息时只剩 message，丢了状态码
             //（500 + "model overloaded" 验不出 500）。
+            // v9.21：与安卓同款——布尔/数字型 message 透传字面量（如 true → "true"）；
+            // 旧版只取 as? String，布尔型回落为只剩状态码（v9.19 已锁定安卓 "HTTP 500：true"）。
+            // 注意 NSNumber(true).stringValue 是 "1"，须用 String(describing:) 才能得 "true"。
             var detail = "HTTP \(status)"
             if let obj = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
-               let err = obj["error"] as? [String: Any],
-               let msg = err["message"] as? String, !msg.isEmpty {
-                detail = "HTTP \(status)：\(msg)"
+               let err = obj["error"] as? [String: Any] {
+                let raw = err["message"]
+                let msg: String?
+                if let s = raw as? String {
+                    msg = s
+                } else if let n = raw as? NSNumber {
+                    msg = String(describing: n)
+                } else {
+                    msg = nil
+                }
+                if let msg = msg, !msg.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+                    detail = "HTTP \(status)：\(msg)"
+                }
             }
             return .badResponse(detail)
         }
