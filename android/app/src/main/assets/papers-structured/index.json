@@ -2308,9 +2308,128 @@
       "subjective": 5,
       "totalScore": 110,
       "year": 2023
+    },
+    {
+      "answerNote": "2023 江苏物理（75 分钟，16 题，满分 100 分）。题干、答案与解析据本地试卷 PDF 与答案解析 PDF 逐题核对，Q5/Q6/Q7/Q10 图题据渲染页看图核对；选择题答案 1.A 2.C 3.B 4.C 5.A 6.B 7.D 8.A 9.B 10.D 11.C；分值：单选 11×4=44 分、Q12 实验 15 分、Q13 6 分、Q14 8 分、Q15 12 分、Q16 15 分，合计 100 分；Q2 D 项据渲染页核定为 √5BIl（文本层根号丢失）；Q5 答案 A（光线随高度降低折射率增大而逐渐趋于竖直方向）；Q7 官方答案 D，详解按每条腿承担 mg月/4 计（θ 为干扰量），已按来源转录；Q12(5)/Q16(3) 公式据详解推导重组（文本层分数错排）；图题已用文字描述。",
+      "bundled": true,
+      "count": 16,
+      "duration": 75,
+      "file": "2023-jiangsu-physics.json",
+      "id": "2023-jiangsu-physics",
+      "objective": 11,
+      "paperIndexIds": [
+        "2023-JS-physics-paper"
+      ],
+      "province": "江苏",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2023
+    },
+    {
+      "answerNote": "2023 河北物理（75 分钟，15 题，满分 100 分）。题干、答案与解析据本地试卷 PDF 与答案解析 PDF 逐题核对，Q3/Q8 图题据渲染页看图核对；选择题答案 1.D 2.C 3.A 4.B 5.B 6.C 7.B 8.CD 9.BC 10.BD；分值：单选 7×4=28 分、多选 3×6=18 分、Q11 实验 8 分、Q12 实验 10 分、Q13 10 分、Q14 10 分、Q15 16 分，合计 100 分；Q1 详解 ν=c/λ（文本层误排为 ν=λc）；Q7 选项堆叠分数据推导核定：B 为 E0−(5/4)mv²（文本层“45”为 5/4 上下叠排）；Q12(3) ρ=2πr³/(kC)=4.7×10⁻⁷ Ω·m 据公式重组核定；图题已用文字描述。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2023-hebei-physics.json",
+      "id": "2023-hebei-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2023-HEB-physics-paper"
+      ],
+      "province": "河北",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2023
+    },
+    {
+      "answerNote": "2023 浙江物理（6月卷，90 分钟，20 题，满分 100 分）。题干、答案与解析据本地试卷 PDF 与答案解析 PDF 逐题核对；选择题答案 1.B 2.B 3.D 4.B 5.C 6.D 7.A 8.A 9.D 10.C 11.C 12.B 13.C 14.BD 15.BD；分值：选择题Ⅰ 13×3=39 分、选择题Ⅱ 2×3=6 分、Q16 实验 14 分、Q17 8 分、Q18 11 分、Q19 11 分、Q20 11 分，合计 100 分；Q4 答案据【详解】与故选核定为 B（初稿误作 D）；Q8 答案据【详解】与故选核定为 A，E1/E2=R2/R1（初稿误作 D）；Q9 选项 A/B 据 300 dpi 渲染页核定为 (n/16)r、(n/2)r（无根号，文本层“3”为渲染伪影）；Q10 选项 A 据渲染页核定为 E0=√2·MgR/(2BL)，B 为 Q=(1−√2/2)Mgl；Q16 不含答案解析 PDF 中夹带的弹簧串接小问（该问标号 (2)，夹在 Ⅰ(3) 与 Ⅱ 之间，试卷 PDF 无此问，且 Ⅰ 7 分+Ⅱ 5 分+Ⅲ 2 分已满 14 分，系异卷混入，未收录）；Q20(3) B2=(B1/L)y 据解析推导核定；图题已用文字描述。",
+      "bundled": true,
+      "count": 20,
+      "duration": 90,
+      "file": "2023-zhejiang-physics.json",
+      "id": "2023-zhejiang-physics",
+      "objective": 15,
+      "paperIndexIds": [
+        "2023-ZJ-physics-paper"
+      ],
+      "province": "浙江",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2023
+    },
+    {
+      "answerNote": "2023 海南物理（90 分钟，18 题，满分 100 分）。题干、答案与解析据本地试卷 PDF、答案解析 PDF 与 titleroc 教师版逐题核对；选择题答案 1.C 2.A 3.B 4.C 5.C 6.C 7.C 8.C 9.ACD 10.AC 11.BC 12.BC 13.AD；分值：单选 8×4=32 分、多选 5×5=25 分、Q14 实验 8 分、Q15 实验 10 分、Q16 7 分、Q17 8 分、Q18 10 分，合计 100 分；Q3 公式据教师版渲染页核定为 FT=mg/(2cosθ)（文本层“2mg/cosθ”为堆叠分式误读）；Q4、Q7 选项初稿串位已按教师版复位；Q10 堆叠分式据教师版核定：A 为 c/λ、B 为 hλ/c、D 为 Ptc/(hλ)；Q11 答案据题干括号与教师版核定为 BC（初稿 ACD 为 Q9 串入）；Q13 选项 B、C 据学生版渲染页核定：B 分母为 y0²、C 为 mv0/(qB)；Q17(1) 速度据教师版渲染页与 v²=2gH 核定为 √2 m/s（初稿“2 m/s”为 √2 误读）；图题已用文字描述。",
+      "bundled": true,
+      "count": 18,
+      "duration": 90,
+      "file": "2023-hainan-physics.json",
+      "id": "2023-hainan-physics",
+      "objective": 13,
+      "paperIndexIds": [
+        "2023-HAIN-physics-paper"
+      ],
+      "province": "海南",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2023
+    },
+    {
+      "answerNote": "2023 湖北物理（75 分钟，15 题，满分 100 分）。题干、答案与解析据本地试卷 PDF、答案解析 PDF 与 titleroc 教师/学生版逐题核对；选择题答案 1.A 2.B 3.C 4.D 5.B 6.C 7.A 8.BD 9.AD 10.BD；分值：单选 7×4=28 分、多选 3×6=18 分、Q11 8 分、Q12 10 分、Q13 10 分、Q14 12 分、Q15 14 分，合计 100 分；Q1 初稿为 NFC 题干残片误作第 1 题，已按试卷重建为夸父一号（NFC 为第 5 题）；Q3 答案据【详解】与故选核定为 C（初稿误作 B）；Q4、Q6 选项据学生版渲染页核定；Q7 选项为振动图像，已据渲染页逐项文字描述；Q9(2) 加速度据教师版渲染页与推导核定为 a=√2·g（文本层“2g”为 √2 误读）；图题已用文字描述。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2023-hubei-physics.json",
+      "id": "2023-hubei-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2023-HUB-physics-paper"
+      ],
+      "province": "湖北",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2023
+    },
+    {
+      "answerNote": "2023 湖南物理（75 分钟，15 题，满分 100 分）。题干、答案与解析据本地试卷 PDF、答案解析 PDF 与 titleroc 学生版逐题核对；选择题答案 1.A 2.B 3.C 4.B 5.D 6.D 7.BC 8.AD 9.AC 10.CD；分值：单选 6×4=24 分、多选 4×6=24 分、Q11 7 分、Q12 9 分、Q13 10 分、Q14 12 分、Q15 14 分，合计 100 分；Q10 选项、Q11 答案初稿均为串题，已按原卷重建；Q6(D) 按题给 B2′=(√2/4)B2 与圆心角 45° 复算得 t=√2·t0，与题干/解析所写“t=2t0”不符（若 B2′=B2/4 则恰为 2t0），疑为原题印刷笔误；A、B 均为 t=t0、C 为 t=(8√3/9)t0，D 仍为唯一与“t=2t0”匹配的选项，答案 D 不变；图题已用文字描述。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2023-hunan-physics.json",
+      "id": "2023-hunan-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2023-HUN-physics-paper"
+      ],
+      "province": "湖南",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2023
+    },
+    {
+      "answerNote": "2023 福建物理（75 分钟，16 题，满分 100 分）。题干、答案与解析据本地试卷 PDF 与答案解析 PDF 逐题核对；选择题答案 1.D 2.B 3.B 4.A 5.BD 6.AC 7.BC 8.BD；分值：单选 4×4=16 分、多选 4×6=24 分、填空 3×4=12 分、实验 Q12 6 分、Q13 10 分、解答 Q14 9 分、Q15 9 分、Q16 14 分，合计 100 分；Q2 答案据答案解析（B）核定为 B（初稿误作 D；该题与 Q5、Q14 的解析为原卷未附、编者补写，已在解析中注明）；Q3、Q10、Q11 选项初稿均为串题，已按原卷重建（Q10、Q11 为填空题，选项置空）；Q12 解析初稿为 Q11 的 p−V 内容串入，已按原卷重建；Q16 解析初稿为题干串入，已按原卷重建；Q15(2) 角速度据推导核定为 ω0=(10√6)/3 rad/s（文本层“10√3/6”为分式误读）；图题已用文字描述。",
+      "bundled": true,
+      "count": 16,
+      "duration": 75,
+      "file": "2023-fujian-physics.json",
+      "id": "2023-fujian-physics",
+      "objective": 11,
+      "paperIndexIds": [
+        "2023-FJ-physics-paper"
+      ],
+      "province": "福建",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2023
     }
   ],
-  "totalQuestions": 2881,
+  "totalQuestions": 2996,
   "updatedAt": "2026-12-12",
   "version": 4
 }
