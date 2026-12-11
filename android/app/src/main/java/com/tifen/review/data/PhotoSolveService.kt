@@ -74,6 +74,8 @@ object PhotoSolveService {
         val base64 = bitmapToBase64(bitmap)
         val content = callChatApi(provider, modelId, key, ocrText, base64)
         val result = PhotoSolveProtocol.parseResult(content)
+        // v9.10：模型输出被截断（JSON 花括号不闭合）时按接口异常处理，不许把截断文本当作解答渲染。
+        if (PhotoSolveProtocol.isTruncatedJson(content)) throw PhotoSolveProtocol.badResponseError("返回内容不完整（JSON 被截断）")
         // v9.7 Lane 3：空结果按接口异常处理，不许渲染空白页。
         if (result.isEmpty()) throw PhotoSolveProtocol.badResponseError("返回内容为空或格式异常")
         return result
