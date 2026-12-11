@@ -2331,11 +2331,12 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                 out += sphereDraw(floatArrayOf(2.0f, (-1.2 + P / 300 * 2.2).toFloat(), 0f), 0.1f, floatArrayOf(1f, 0.79f, 0.24f))
             }
             "thermo1" -> {
-                val Q = p("Q", 100.0); val W = p("W", 60.0)
-                val dU = Q - W
+                val Q = p("Q", 100.0); val W = p("W", -60.0)
+                val dU = Q + W
                 val qBar = MeshBuilder(); qBar.box(-1.8f, (Q / 100 * 0.8).toFloat(), -0.8f, 0.4f, (Q / 100 * 1.6).toFloat(), 0.1f)
                 out += triDraw(qBar.tris.toFloatArray(), floatArrayOf(1f, 0.79f, 0.24f))
-                val wBar = MeshBuilder(); wBar.box(-0.9f, (W / 100 * 0.8).toFloat(), -0.8f, 0.4f, (W / 100 * 1.6).toFloat(), 0.1f)
+                // W 条柱高取 |W|：W<0 为气体对外做功，柱高只表大小、正负见读数（box 负高会翻转面朝向）
+                val wBar = MeshBuilder(); wBar.box(-0.9f, (kotlin.math.abs(W) / 100 * 0.8).toFloat(), -0.8f, 0.4f, (kotlin.math.abs(W) / 100 * 1.6).toFloat(), 0.1f)
                 out += triDraw(wBar.tris.toFloatArray(), floatArrayOf(0.3f, 0.6f, 1f))
                 val uBar = MeshBuilder(); uBar.box(0f, (dU / 100 * 0.8).toFloat(), -0.8f, 0.4f, (dU / 100 * 1.6).toFloat(), 0.1f)
                 out += triDraw(uBar.tris.toFloatArray(), floatArrayOf(0.2f, 0.85f, 0.2f))
@@ -4088,10 +4089,10 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
                 )
             }
             "thermo1" -> {
-                val dU = p("Q", 200.0) - p("W", 120.0)
+                val dU = p("Q", 200.0) + p("W", -120.0)
                 listOf(
-                    "ΔU = Q − W = ${f0(p("Q", 200.0))} − ${f0(p("W", 120.0))} = ${f0(dU)}J",
-                    "吸热 Q > 0、对外做功 W > 0，内能变化 ΔU = ${f0(dU)}J"
+                    "ΔU = Q + W = ${f0(p("Q", 200.0))} + (${f0(p("W", -120.0))}) = ${f0(dU)}J",
+                    "吸热 Q > 0，W > 0 为外界对气体做功；内能变化 ΔU = ${f0(dU)}J"
                 )
             }
             else -> {
