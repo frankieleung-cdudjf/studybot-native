@@ -111,6 +111,9 @@ struct DemoDetailView: View {
     /// v9.2 通用交互：每个模型都有播放/暂停 + 进程滑杆（与参数滑杆并列为 ≥2 个控件）
     @State private var playing = false
     @State private var progress: Double = 0.5
+    /// v9.4 Lane D 真 3D 显示控制（坐标系/字母/数值/纯模型）与视角重置计数
+    @State private var displayFlags = True3DDisplayFlags()
+    @State private var cameraResetNonce = 0
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
@@ -156,11 +159,18 @@ struct DemoDetailView: View {
             // v9.3 Lane D 真 3D：engine == "scenekit" 的模型走 SceneKit 原生渲染
             // （轨道相机 + 实时读数 + 复合场数值输入）；旧模型继续走 2D Canvas。
             if model.engine == "scenekit" {
-                True3DSceneView(model: model, params: $params, progress: progress, playing: playing)
+                True3DDisplayBar(flags: $displayFlags) {
+                    cameraResetNonce += 1
+                }
+                True3DSceneView(model: model, params: $params, progress: progress,
+                                playing: playing, flags: displayFlags,
+                                resetNonce: cameraResetNonce)
                     .frame(height: 320)
                     .frame(maxWidth: .infinity)
-                True3DReadoutView(model: model, params: currentParams, progress: progress)
-                if model.data.scene == "field3d" {
+                True3DReadoutView(model: model, params: currentParams, progress: progress,
+                                  flags: displayFlags)
+                // 复合场数值输入只在坐标系打开时出现（演示空间口径：开着坐标系才输坐标换情况）
+                if model.data.scene == "field3d", displayFlags.coords {
                     True3DFieldNumberFields(params: $params)
                 }
                 // v94-groove：圆槽专属控制（初速度预设 + 分阶段跳转）

@@ -412,7 +412,7 @@ private func rodNode(from a: SCNVector3, to b: SCNVector3, r: CGFloat,
 }
 
 /// 折线（轨迹 / 坐标轴）：SCNGeometry .line
-private func lineNode(points: [SCNVector3], color: UIColor) -> SCNNode {
+private func lineNode(points: [SCNVector3], color: UIColor, name: String? = nil) -> SCNNode {
     guard points.count >= 2 else { return SCNNode() }
     let src = SCNGeometrySource(vertices: points)
     var idx: [UInt32] = []
@@ -421,23 +421,28 @@ private func lineNode(points: [SCNVector3], color: UIColor) -> SCNNode {
     let geo = SCNGeometry(sources: [src], elements: [el])
     geo.firstMaterial = mat(color, roughness: 0.2)
     geo.firstMaterial?.lightingModel = .constant
-    return SCNNode(geometry: geo)
+    let n = SCNNode(geometry: geo)
+    n.name = name
+    return n
 }
 
 /// 钉在零件上的文字标注（演示空间 CSS2D 标注的 SceneKit 对应物）
 private func labelNode(_ text: String, size: CGFloat = 0.16,
-                       color: UIColor = .white) -> SCNNode {
+                       color: UIColor = .white,
+                       kind: True3DLabelKind = .other) -> SCNNode {
     let t = SCNText(string: text, extrusionDepth: 0.01)
     t.font = UIFont.boldSystemFont(ofSize: size)
     t.firstMaterial = mat(color, roughness: 0.3)
     t.firstMaterial?.lightingModel = .constant
     let n = SCNNode(geometry: t)
     n.scale = SCNVector3(1, 1, 1)
+    n.name = "lbl-" + kind.rawValue
     return n
 }
 
 private func arrowNode(from a: SCNVector3, to b: SCNVector3, color: UIColor) -> SCNNode {
     let g = SCNNode()
+    g.name = "fx" // 矢量箭头：纯模型时隐藏
     g.addChildNode(rodNode(from: a, to: b, r: 0.03, color: color))
     let dir = SCNVector3(b.x - a.x, b.y - a.y, b.z - a.z)
     let len = sqrt(dir.x * dir.x + dir.y * dir.y + dir.z * dir.z)
@@ -450,6 +455,71 @@ private func arrowNode(from a: SCNVector3, to b: SCNVector3, color: UIColor) -> 
     return g
 }
 
+// MARK: - 真 3D 显示控制（v9.4 Lane D：照搬演示空间 displaybar）
+//
+// 演示空间标准：坐标系默认关（需要再开，可输坐标换情况）、点位字母与数值标注
+// 各自独立开关、纯模型一键全关（坐标+字母+数值+轨迹/箭头一起关掉，只剩模型本身）。
+// 开关状态由详情页持有（@State），经 True3DSceneView / True3DReadoutView 传入，
+// 场景在 updateUIView 重建时按 flags 过滤节点；读数面板在数值关闭时只留提示行。
+struct True3DDisplayFlags {
+    var coords = false   // 坐标系：默认关
+    var letters = true   // 点位字母（O/O₁/M/A–H 等）：默认开
+    var numbers = true   // 数值标注（R=…/速度读数/标尺数字等）：默认开
+    var pure = false     // 纯模型：一键全关
+}
+
+/// 标注种类：labelNode 打上 kind 后由 applyDisplayFlags 按开关过滤。
+enum True3DLabelKind: String {
+    case letter  // 点位字母：O、O₁、M、A–H、x/y/z、v、F、e⁻ 等
+    case number  // 数值标注：R=2.50、vₓ=+1.00 m/s、标尺 0–5、进程 50% 等
+    case other   // 结构标注：装置名、试剂名、时期名、"初始位置" 等（纯模型时才隐藏）
+}
+
+struct True3DDisplayBar: View {
+    @Binding var flags: True3DDisplayFlags
+    /// v9.4 视角纠正：点"重置视角"恢复默认斜视角（见 True3DSceneView.defaultCamera）。
+    var onResetCamera: (() -> Void)? = nil
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text("显示控制（全模型通用）").font(.subheadline.bold())
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 8) {
+                    ToggleButton(title: "坐标系：\(flags.coords ? "开" : "关")",
+                                 on: flags.coords) { flags.coords.toggle() }
+                    ToggleButton(title: "点位字母：\(flags.letters ? "开" : "关")",
+                                 on: flags.letters) { flags.letters.toggle() }
+                    ToggleButton(title: "数值标注：\(flags.numbers ? "开" : "关")",
+                                 on: flags.numbers) { flags.numbers.toggle() }
+                    ToggleButton(title: flags.pure ? "纯模型：开（点此恢复）" : "纯模型：一键全关",
+                                 on: flags.pure) { flags.pure.toggle() }
+                    if let onResetCamera {
+                        Button("重置视角", action: onResetCamera)
+                            .frame(minHeight: 44)
+                            .buttonStyle(.bordered)
+                    }
+                }
+            }
+            Text("坐标系默认关——需要时再开，避免和虚实线、电场线、磁感线混在一起；开着时可在下方输入坐标换一种情况。字母与数值可各自关闭；「纯模型」把坐标、字母、数值、轨迹与箭头一起关掉，只剩模型本身。")
+                .font(.caption).foregroundStyle(.secondary)
+            Text("视角：默认 3D 斜视角（带透视纵深），单指旋转、双指缩放、双指拖动平移，可 360° 自由看全过程——不是固定俯视。")
+                .font(.caption).foregroundStyle(.secondary)
+        }
+    }
+
+    private struct ToggleButton: View {
+        var title: String
+        var on: Bool
+        var action: () -> Void
+        var body: some View {
+            Button(title, action: action)
+                .frame(minHeight: 44)
+                .buttonStyle(.bordered)
+                .tint(on ? .blue : .secondary)
+        }
+    }
+}
+
 // MARK: - SceneKit 视图
 
 struct True3DSceneView: UIViewRepresentable {
@@ -457,6 +527,22 @@ struct True3DSceneView: UIViewRepresentable {
     @Binding var params: [String: Double]
     var progress: Double
     var playing: Bool
+    /// v9.4 Lane D 显示控制（坐标系/字母/数值/纯模型），由详情页持有。
+    var flags: True3DDisplayFlags = True3DDisplayFlags()
+    /// v9.4 视角纠正：详情页"重置视角"按钮每点一次 +1，updateUIView 恢复默认机位。
+    var resetNonce: Int = 0
+
+    /// 默认机位（2026-12-11 用户纠正"上帝视角"后定）：
+    /// 正常的 3D 斜视角（带透视、有纵深），不是固定俯视；"上帝视角"只指"能完整
+    /// 看到全运动过程、不被遮挡"。方位角 30–45°、俯仰角 20–35°，与 Android
+    /// True3DRenderer（azimuth 0.6 rad ≈ 34°、elevation 0.44 rad ≈ 25°）同口径。
+    /// 默认机位方位角 36.9°、俯仰角 25.0°；圆槽 35.4° / 25.0°（平台更宽，拉远）。
+    static func defaultCamera(for scene: String) -> (position: SCNVector3, target: SCNVector3) {
+        if scene == "groove3d" {
+            return (SCNVector3(6.2, 5.9, 8.6), SCNVector3(0.1, 1.0, 0))
+        }
+        return (SCNVector3(5.4, 4.9, 7.2), SCNVector3(0, 0.7, 0))
+    }
 
     func makeCoordinator() -> Coordinator { Coordinator() }
 
@@ -480,11 +566,13 @@ struct True3DSceneView: UIViewRepresentable {
         let rimNode = SCNNode(); rimNode.light = rim
         rimNode.position = SCNVector3(-7, 4, -6); rimNode.look(at: SCNVector3Zero)
         view.scene?.rootNode.addChildNode(rimNode)
-        // 相机
+        // 相机（默认 3D 斜视角；SceneKit allowsCameraControl 提供 360° 旋转 +
+        // 双指缩放 + 双指拖动平移，用户可从任意角度看全过程）
         let cam = SCNNode(); cam.camera = SCNCamera()
         cam.camera?.fieldOfView = 42
-        cam.position = SCNVector3(5.4, 3.6, 7.2)
-        cam.look(at: SCNVector3(0, 0.7, 0))
+        let defCam = Self.defaultCamera(for: model.data.scene ?? "")
+        cam.position = defCam.position
+        cam.look(at: defCam.target)
         view.scene?.rootNode.addChildNode(cam)
         view.pointOfView = cam
         context.coordinator.cameraNode = cam
@@ -496,18 +584,24 @@ struct True3DSceneView: UIViewRepresentable {
         context.coordinator.content?.removeFromParentNode()
         context.coordinator.edgeNodes = []
         let (content, center) = buildContent()
+        applyDisplayFlags(content, flags: flags)
         context.coordinator.content = content
         context.coordinator.solidCenter = center
         scene.rootNode.addChildNode(content)
-        // 圆槽场景取景（只在切入该场景时调一次，不干扰用户手动旋转）：
-        // 平台横跨 x −4.2…3.4、空中最高点约 2.5 m，默认相机装不下。
+        // 场景切换时恢复该场景的默认机位（只在切入时调一次，不干扰用户手动旋转）；
+        // "重置视角"按钮（resetNonce 变化）同样恢复默认机位。
         let sceneKey = model.id + (model.data.scene ?? "")
         if context.coordinator.sceneKey != sceneKey {
             context.coordinator.sceneKey = sceneKey
-            if model.data.scene == "groove3d" {
-                context.coordinator.cameraNode?.position = SCNVector3(6.2, 3.8, 8.6)
-                context.coordinator.cameraNode?.look(at: SCNVector3(0.1, 1.0, 0))
-            }
+            let defCam = Self.defaultCamera(for: model.data.scene ?? "")
+            context.coordinator.cameraNode?.position = defCam.position
+            context.coordinator.cameraNode?.look(at: defCam.target)
+        }
+        if context.coordinator.lastResetNonce != resetNonce {
+            context.coordinator.lastResetNonce = resetNonce
+            let defCam = Self.defaultCamera(for: model.data.scene ?? "")
+            context.coordinator.cameraNode?.position = defCam.position
+            context.coordinator.cameraNode?.look(at: defCam.target)
         }
         // 注册立体棱（name == "edge"）：Coordinator 每帧按相机位置切换虚实
         content.enumerateChildNodes { node, _ in
@@ -518,6 +612,27 @@ struct True3DSceneView: UIViewRepresentable {
     }
 
     private func p(_ k: String, _ def: Double) -> Double { params[k] ?? def }
+
+    /// 按显示开关过滤节点：name 以 "lbl-"/"coords"/"fx" 标记的节点（或其子孙）
+    /// 按开关隐藏；未标记的模型本体（立体、球、反应器、滑块、棱 "edge"）永远保留。
+    /// 纯模型时坐标、字母、数值、轨迹与箭头全部隐藏，只剩模型本身。
+    private func applyDisplayFlags(_ root: SCNNode, flags: True3DDisplayFlags) {
+        root.enumerateChildNodes { node, _ in
+            guard let name = node.name else { return }
+            if flags.pure {
+                if name.hasPrefix("lbl-") || name == "coords" || name == "fx" {
+                    node.isHidden = true
+                }
+                return
+            }
+            switch name {
+            case "coords": node.isHidden = !flags.coords
+            case "lbl-letter": node.isHidden = !flags.letters
+            case "lbl-number": node.isHidden = !flags.numbers
+            default: break
+            }
+        }
+    }
 
     private func buildContent() -> (SCNNode, SCNVector3) {
         switch model.data.scene ?? "" {
@@ -535,14 +650,21 @@ struct True3DSceneView: UIViewRepresentable {
         let g = SCNNode()
         let x0 = p("x0", 0), y0 = p("y0", 0), theta = p("theta", 90)
         let v5 = p("v", 4), B = p("B", 0.6), E = p("E", 0)
-        // 坐标轴
-        g.addChildNode(lineNode(points: [SCNVector3(-4, 0, 0), SCNVector3(4, 0, 0)],
-                                color: .lightGray))
-        g.addChildNode(lineNode(points: [SCNVector3(0, -4, 0), SCNVector3(0, 4, 0)],
-                                color: .lightGray))
-        let lx = labelNode("x"); lx.position = SCNVector3(4.2, 0, 0); g.addChildNode(lx)
-        let ly = labelNode("y"); ly.position = SCNVector3(0, 4.2, 0); g.addChildNode(ly)
-        let lz = labelNode("z · B"); lz.position = SCNVector3(0, 0, 4.2); g.addChildNode(lz)
+        // 坐标系（成组，name == "coords"，由坐标系开关控制；默认关）
+        let coords = SCNNode(); coords.name = "coords"
+        coords.addChildNode(lineNode(points: [SCNVector3(-4, 0, 0), SCNVector3(4, 0, 0)],
+                                     color: .lightGray))
+        coords.addChildNode(lineNode(points: [SCNVector3(0, -4, 0), SCNVector3(0, 4, 0)],
+                                     color: .lightGray))
+        coords.addChildNode(lineNode(points: [SCNVector3(0, 0, -4), SCNVector3(0, 0, 4)],
+                                     color: .lightGray))
+        let lx = labelNode("x", kind: .letter); lx.position = SCNVector3(4.2, 0, 0)
+        coords.addChildNode(lx)
+        let ly = labelNode("y", kind: .letter); ly.position = SCNVector3(0, 4.2, 0)
+        coords.addChildNode(ly)
+        let lz = labelNode("z · B", kind: .letter); lz.position = SCNVector3(0, 0, 4.2)
+        coords.addChildNode(lz)
+        g.addChildNode(coords)
         // B 沿 +z（蓝色箭头阵列），E 沿 +x（红色箭头，仅 E≠0）
         for i in -2...2 {
             g.addChildNode(arrowNode(from: SCNVector3(Float(i), -2.5, -1.5),
@@ -553,13 +675,14 @@ struct True3DSceneView: UIViewRepresentable {
             let dir: Float = E > 0 ? 1 : -1
             g.addChildNode(arrowNode(from: SCNVector3(-3 * dir, 2.5, 0),
                                      to: SCNVector3(-1 * dir, 2.5, 0), color: .systemRed))
-            let le = labelNode("E"); le.position = SCNVector3(-3.4 * dir, 2.5, 0)
+            let le = labelNode("E", kind: .letter); le.position = SCNVector3(-3.4 * dir, 2.5, 0)
             g.addChildNode(le)
         }
-        // 轨迹（实时数值积分）
+        // 轨迹（实时数值积分；画面半径为示意比例——见读数面板注，复核报告 §3.1 第 4 点）
         let traj = True3D.fieldTrajectory(x0: x0, y0: y0, thetaDeg: theta, v5: v5, B: B, E: E)
         g.addChildNode(lineNode(points: traj.points,
-                                color: UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)))
+                                color: UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1),
+                                name: "fx"))
         // 入射点标记 + 当前位置粒子（进程驱动）
         let start = sphereNode(r: 0.09, color: .white)
         start.position = SCNVector3(Float(x0), Float(y0), 0)
@@ -572,6 +695,30 @@ struct True3DSceneView: UIViewRepresentable {
             let ball = sphereNode(r: 0.14, color: UIColor(red: 1, green: 0.36, blue: 0.36, alpha: 1))
             ball.position = traj.points[idx]
             g.addChildNode(ball)
+            // 粒子身份：质子 p⁺（字母标注）+ 速度矢量 v 与洛伦兹力矢量 F（F = qv×B，
+            // B 沿 +z 时 F 方向为 v 逆时针转 90°；箭头为 fx，纯模型时隐藏）
+            let lp = labelNode("p⁺", kind: .letter)
+            lp.position = SCNVector3(traj.points[idx].x + 0.22, traj.points[idx].y + 0.22, 0)
+            g.addChildNode(lp)
+            let nxt = traj.points[min(idx + 1, traj.points.count - 1)]
+            let cur = traj.points[idx]
+            var vx = nxt.x - cur.x, vy = nxt.y - cur.y
+            let vl = sqrt(vx * vx + vy * vy)
+            if vl > 1e-6 {
+                vx /= vl; vy /= vl
+                let vt = SCNVector3(cur.x + vx * 0.9, cur.y + vy * 0.9, 0)
+                g.addChildNode(arrowNode(from: cur, to: vt,
+                                         color: UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)))
+                let lv = labelNode("v", kind: .letter)
+                lv.position = SCNVector3(vt.x + 0.12, vt.y + 0.12, 0)
+                g.addChildNode(lv)
+                // F_L 沿 (−vy, vx)（v×ẑ 的方向取反号约定见 Boris：F = q(v×B)，B 沿 +z）
+                let ft = SCNVector3(cur.x - vy * 0.9, cur.y + vx * 0.9, 0)
+                g.addChildNode(arrowNode(from: cur, to: ft, color: .systemRed))
+                let lf = labelNode("F", kind: .letter)
+                lf.position = SCNVector3(ft.x + 0.12, ft.y + 0.12, 0)
+                g.addChildNode(lf)
+            }
         }
         return g
     }
@@ -613,16 +760,20 @@ struct True3DSceneView: UIViewRepresentable {
         outer.position = center
         g.addChildNode(outer)
         let o = sphereNode(r: 0.06, color: .white); o.position = center; g.addChildNode(o)
-        let lo = labelNode("O 球心 R=\(String(format: "%.2f", R))")
+        // 球心字母 O 与数值 R 各自独立标注（可各自开关）
+        let lo = labelNode("O", kind: .letter)
         lo.position = SCNVector3(center.x + 0.15, center.y + 0.15, center.z)
         g.addChildNode(lo)
+        let lrn = labelNode("R=\(String(format: "%.2f", R))", kind: .number)
+        lrn.position = SCNVector3(center.x + 0.55, center.y + 0.15, center.z)
+        g.addChildNode(lrn)
         if let ri = rIn {
             let inner = sphereNode(r: CGFloat(ri) * k,
                                    color: UIColor(red: 1, green: 0.55, blue: 0.2, alpha: 1),
                                    alpha: 0.35)
             inner.position = center
             g.addChildNode(inner)
-            let li = labelNode("内切 r=\(String(format: "%.2f", ri))")
+            let li = labelNode("内切 r=\(String(format: "%.2f", ri))", kind: .number)
             li.position = SCNVector3(center.x + 0.15, center.y - 0.35, center.z)
             g.addChildNode(li)
         }
@@ -643,7 +794,8 @@ struct True3DSceneView: UIViewRepresentable {
             (SCNVector3(-hx, hy, -hz), "E"), (SCNVector3(hx, hy, -hz), "F"),
             (SCNVector3(hx, hy, hz), "G"), (SCNVector3(-hx, hy, hz), "H")]
         for (v, name) in verts {
-            let l = labelNode(name); l.position = SCNVector3(v.x * 1.12, v.y + 0.12, v.z * 1.12)
+            let l = labelNode(name, kind: .letter)
+            l.position = SCNVector3(v.x * 1.12, v.y + 0.12, v.z * 1.12)
             parent.addChildNode(l)
         }
         let edges: [(Int, Int)] = [(0, 1), (1, 2), (2, 3), (3, 0), (4, 5), (5, 6), (6, 7), (7, 4),
@@ -672,7 +824,7 @@ struct True3DSceneView: UIViewRepresentable {
                                         color: .white, edge: true))
         }
         for (v, name) in verts {
-            let l = labelNode(name)
+            let l = labelNode(name, kind: .letter)
             l.position = SCNVector3(v.x * 1.15, v.y + 0.12, v.z * 1.15)
             parent.addChildNode(l)
         }
@@ -697,7 +849,8 @@ struct True3DSceneView: UIViewRepresentable {
             let cyl = cylinderNode(r: CGFloat(r) * s, h: CGFloat(h) * s, color: color, alpha: 0.85)
             cyl.position = SCNVector3(0, (y0 + y1) / 2, 0)
             parent.addChildNode(cyl)
-            let lo = labelNode("O"); lo.position = SCNVector3(CGFloat(r) * s + 0.2, (y0 + y1) / 2, 0)
+            let lo = labelNode("O", kind: .letter)
+            lo.position = SCNVector3(CGFloat(r) * s + 0.2, (y0 + y1) / 2, 0)
             parent.addChildNode(lo)
             return SCNVector3(0, (y0 + y1) / 2, 0)
         }
@@ -709,7 +862,8 @@ struct True3DSceneView: UIViewRepresentable {
         let R = True3D.cylConeSphere(shape: 1, r: r, h: h).R
         // 圆锥外接球心在轴线上，距底面 (h − R) 处
         let cy = CGFloat(h - R) * s
-        let lo = labelNode("O"); lo.position = SCNVector3(CGFloat(r) * s + 0.2, cy, 0)
+        let lo = labelNode("O", kind: .letter)
+        lo.position = SCNVector3(CGFloat(r) * s + 0.2, cy, 0)
         parent.addChildNode(lo)
         return SCNVector3(0, cy, 0)
     }
@@ -746,7 +900,7 @@ struct True3DSceneView: UIViewRepresentable {
                 parent.addChildNode(rodNode(from: bot[i].0, to: top[i].0, r: 0.02, color: .white, edge: true))
             }
             for (v, name) in bot + top {
-                let l = labelNode(name)
+                let l = labelNode(name, kind: .letter)
                 l.position = SCNVector3(v.x * 1.12, v.y + 0.12, v.z * 1.12)
                 parent.addChildNode(l)
             }
@@ -792,15 +946,17 @@ struct True3DSceneView: UIViewRepresentable {
                                r: 0.06, color: .lightGray))
         // 标注：装置 + 试剂
         if let app = model.data.apparatus {
-            let la = labelNode(app); la.position = SCNVector3(-1.6, 3.4, 0); g.addChildNode(la)
+            let la = labelNode(app, kind: .other)
+            la.position = SCNVector3(-1.6, 3.4, 0); g.addChildNode(la)
         }
         if let reagents = model.data.reagents {
             for (i, r) in reagents.prefix(3).enumerated() {
-                let l = labelNode(r); l.position = SCNVector3(1.4, Float(2.2 - Double(i) * 0.5), 0)
+                let l = labelNode(r, kind: .other)
+                l.position = SCNVector3(1.4, Float(2.2 - Double(i) * 0.5), 0)
                 g.addChildNode(l)
             }
         }
-        let lp = labelNode("进程 \(Int(prog * 100))%")
+        let lp = labelNode("进程 \(Int(prog * 100))%", kind: .number)
         lp.position = SCNVector3(-1.6, 0.4, 0)
         g.addChildNode(lp)
         return g
@@ -853,7 +1009,7 @@ struct True3DSceneView: UIViewRepresentable {
             }
         }
         let phases = ["间期", "前期", "中期", "后期", "末期"]
-        let lp = labelNode(phases[min(max(phase, 0), 4)])
+        let lp = labelNode(phases[min(max(phase, 0), 4)], kind: .other)
         lp.position = SCNVector3(0, 2.6, 0)
         g.addChildNode(lp)
         return g
@@ -904,15 +1060,31 @@ struct True3DSceneView: UIViewRepresentable {
             g.addChildNode(tick)
         }
         for k in 0...5 { // 米数：0 对准小球初始位置
-            let num = labelNode("\(k)", size: 0.11, color: .lightGray)
+            let num = labelNode("\(k)", size: 0.11, color: .lightGray, kind: .number)
             num.position = SCNVector3(Float(True3D.grooveX0 + Double(k)) - 0.04, 0.03, 1.24)
             g.addChildNode(num)
         }
+        // 坐标系（成组，name == "coords"，由坐标系开关控制；默认关）：
+        // 原点在小球初始位置的地面点，x 向右、y 向上；标尺本身是模型的一部分，不进组。
+        let coords = SCNNode(); coords.name = "coords"
+        coords.addChildNode(lineNode(points: [SCNVector3(Float(True3D.grooveX0), 0, 0),
+                                              SCNVector3(Float(True3D.grooveX0) + 3.4, 0, 0)],
+                                     color: .lightGray))
+        coords.addChildNode(lineNode(points: [SCNVector3(Float(True3D.grooveX0), 0, 0),
+                                              SCNVector3(Float(True3D.grooveX0), 3.2, 0)],
+                                     color: .lightGray))
+        let gx = labelNode("x", kind: .letter)
+        gx.position = SCNVector3(Float(True3D.grooveX0) + 3.55, 0, 0); coords.addChildNode(gx)
+        let gy = labelNode("y", kind: .letter)
+        gy.position = SCNVector3(Float(True3D.grooveX0), 3.35, 0); coords.addChildNode(gy)
+        let go = labelNode("O", kind: .letter)
+        go.position = SCNVector3(Float(True3D.grooveX0) - 0.25, 0.12, 0); coords.addChildNode(go)
+        g.addChildNode(coords)
         // 初始位置标记
         g.addChildNode(rodNode(from: SCNVector3(Float(True3D.grooveX0), 0, 0.9),
                                to: SCNVector3(Float(True3D.grooveX0), 0.35, 0.9),
                                r: 0.015, color: .white))
-        let lStart = labelNode("初始位置", size: 0.12)
+        let lStart = labelNode("初始位置", size: 0.12, kind: .other)
         lStart.position = SCNVector3(Float(True3D.grooveX0) - 0.3, 0.42, 0.9)
         g.addChildNode(lStart)
         // 底座滑轨线（滑块沿此线滑动）
@@ -922,7 +1094,8 @@ struct True3DSceneView: UIViewRepresentable {
         // 滑块位移（粉色线：初始弧底 → 当前弧底）
         if st.s > 0.02 {
             g.addChildNode(lineNode(points: [SCNVector3(0, 0.02, 0.95),
-                                             SCNVector3(s, 0.02, 0.95)], color: pink))
+                                             SCNVector3(s, 0.02, 0.95)], color: pink,
+                                    name: "fx"))
         }
 
         // ---- 实心滑块：四分之一圆弧凹面（凹面朝左上）+ 竖直背板 + 底座 ----
@@ -956,8 +1129,8 @@ struct True3DSceneView: UIViewRepresentable {
             screw.eulerAngles = SCNVector3(Float.pi / 2, 0, 0)
             block.addChildNode(screw)
         }
-        // 侧面大写 M
-        let lm = labelNode("M", size: 0.22, color: .white)
+        // 侧面大写 M（滑块质量标识，点位字母）
+        let lm = labelNode("M", size: 0.22, color: .white, kind: .letter)
         lm.position = SCNVector3(Float(R) * 0.42, Float(R) * 0.30, 0.47)
         block.addChildNode(lm)
         // 金色弧边包边
@@ -987,7 +1160,7 @@ struct True3DSceneView: UIViewRepresentable {
             trailPts.append(SCNVector3(Float(tx), Float(ty), 0))
         }
         if trailPts.count >= 2 {
-            g.addChildNode(lineNode(points: trailPts, color: gold))
+            g.addChildNode(lineNode(points: trailPts, color: gold, name: "fx"))
         }
         // 空中最高点标记（飞出后）
         if tl.hasExit, let tApex = tl.tApex, time >= tApex,
@@ -995,24 +1168,28 @@ struct True3DSceneView: UIViewRepresentable {
             let mark = sphereNode(r: 0.07, color: .white)
             mark.position = SCNVector3(Float(apex.bx), Float(apex.by + rb), 0)
             g.addChildNode(mark)
-            let la = labelNode("空中最高点 \(String(format: "%.2f", tl.apexY)) m", size: 0.13)
+            let la = labelNode("空中最高点 \(String(format: "%.2f", tl.apexY)) m", size: 0.13,
+                               kind: .number)
             la.position = SCNVector3(Float(apex.bx) + 0.15, Float(apex.by + rb) + 0.3, 0)
             g.addChildNode(la)
         }
 
         // ---- 实时速度标签（跟随运动）+ 右上角常驻初速度 ----
-        let lb = labelNode("小球 vₓ \(String(format: "%+.2f", st.vx)) m/s", size: 0.13)
+        let lb = labelNode("小球 vₓ \(String(format: "%+.2f", st.vx)) m/s", size: 0.13,
+                           kind: .number)
         lb.position = SCNVector3(Float(renderX) + 0.3, Float(renderY) + 0.35, 0)
         g.addChildNode(lb)
-        let lg = labelNode("滑块 V \(String(format: "%+.2f", st.V)) m/s", size: 0.13, color: pink)
+        let lg = labelNode("滑块 V \(String(format: "%+.2f", st.V)) m/s", size: 0.13,
+                           color: pink, kind: .number)
         lg.position = SCNVector3(s + Float(R) * 0.5, Float(R) + 0.75, 0)
         g.addChildNode(lg)
-        let lv0 = labelNode("小球初速度 \(String(format: "%.1f", v0)) m/s", size: 0.14, color: gold)
+        let lv0 = labelNode("小球初速度 \(String(format: "%.1f", v0)) m/s", size: 0.14,
+                            color: gold, kind: .number)
         lv0.position = SCNVector3(2.3, 3.15, 0)
         g.addChildNode(lv0)
         // 共速提示（飞出瞬间 / 最高点定格）
         if stage == 2 || stage == 3 {
-            let lc = labelNode("水平共速", size: 0.15, color: gold)
+            let lc = labelNode("水平共速", size: 0.15, color: gold, kind: .other)
             lc.position = SCNVector3(s + Float(R) + 0.25, Float(R) + 0.35, 0)
             g.addChildNode(lc)
         }
@@ -1025,6 +1202,7 @@ struct True3DSceneView: UIViewRepresentable {
         var content: SCNNode?
         var cameraNode: SCNNode?
         var sceneKey = ""
+        var lastResetNonce = 0
         /// （棱节点，棱中点相对立体中心的位置）：虚实判定用
         var edgeNodes: [(node: SCNNode, mid: SCNVector3)] = []
         var solidCenter = SCNVector3(0, 0.7, 0)
@@ -1053,6 +1231,8 @@ struct True3DReadoutView: View {
     var model: DemoModel
     var params: [String: Double]
     var progress: Double
+    /// v9.4 Lane D 显示控制：数值标注关闭时，读数面板只留提示行。
+    var flags: True3DDisplayFlags = True3DDisplayFlags()
 
     private func p(_ k: String, _ def: Double) -> Double { params[k] ?? def }
 
@@ -1066,6 +1246,10 @@ struct True3DReadoutView: View {
     }
 
     private var readouts: [String] {
+        // 数值标注关闭：读数面板只留提示（画面上的数值标签已由 flags 同步隐藏）。
+        if !flags.numbers {
+            return ["数值标注已关闭——打开「数值标注」查看实时读数。"]
+        }
         switch model.data.scene ?? "" {
         case "field3d":
             let v5 = p("v", 4), B = p("B", 0.6), E = p("E", 0)
@@ -1080,6 +1264,7 @@ struct True3DReadoutView: View {
                 "回旋周期 T = \(String(format: "%.0f", True3D.protonPeriodNs(B: B))) ns",
                 "当前位置 (x, y) = (\(String(format: "%.2f", pos.x)), \(String(format: "%.2f", pos.y)))",
                 "瞬时速率 v = \(String(format: "%.2f", spd / 1e5)) ×10⁵ m/s　电场 E = \(String(format: "%.0f", E)) V/m",
+                "注：画面轨迹半径为示意比例（已按 0.8–2.5 场景单位钳制），读数为真实值。",
             ]
         case "sphere3d":
             switch model.data.shape ?? "" {

@@ -286,6 +286,9 @@ private fun DemoDetail(model: DemoModel) {
     var progress by remember(model.id) {
         mutableStateOf(((model.params.firstOrNull { it.k == "prog" }?.def ?: 50.0) / 100.0).toFloat())
     }
+    // v9.4 Lane D 真 3D 显示控制（坐标系/字母/数值/纯模型）与视角重置计数
+    var displayFlags by remember(model.id) { mutableStateOf(True3DDisplayFlags()) }
+    var cameraResetNonce by remember(model.id) { mutableStateOf(0) }
     val intensity = remember(params) {
         val p = model.params.firstOrNull()
         if (p == null || p.max <= p.min) 0.5f
@@ -324,7 +327,12 @@ private fun DemoDetail(model: DemoModel) {
         // v9.3 Lane D 真 3D：engine == "scenekit" 的模型走 OpenGL ES 自绘；
         // 旧模型继续走 2D Canvas（LabSceneCanvas + 按 kind 分发的 Canvas）。
         if (model.engine == "scenekit") {
-            True3DView(model, params, progress, playing)
+            True3DDisplayBar(
+                flags = displayFlags,
+                onFlagsChange = { displayFlags = it },
+                onResetCamera = { cameraResetNonce++ }
+            )
+            True3DView(model, params, progress, playing, flags = displayFlags, resetNonce = cameraResetNonce)
             // v94-groove：圆槽专属控制（初速度预设 + 分阶段跳转）
             if (model.data.scene == "groove3d") {
                 GrooveStageControls(

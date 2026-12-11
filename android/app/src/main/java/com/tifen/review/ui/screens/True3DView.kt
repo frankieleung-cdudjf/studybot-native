@@ -3,11 +3,17 @@ package com.tifen.review.ui.screens
 import android.opengl.GLSurfaceView
 import android.opengl.Matrix
 import android.view.MotionEvent
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
@@ -366,12 +372,25 @@ object True3DMath {
 // OpenGL ES 2.0 渲染器：单色着色器 + 三角网格 / 线带 + 轨道相机
 // ---------------------------------------------------------------------
 
+// v9.4 Lane D 显示控制（照搬演示空间 displaybar，与 iOS True3DDisplayFlags 同口径）：
+// 坐标系默认关、点位字母与数值标注各自独立开关、纯模型一键全关。
+// Android GL 层无 3D 钉住文字：letters/numbers 只作用于下方读数面板与提示文案，
+// coords/fx 作用于场景内的 Draw（kind 标记）。
+data class True3DDisplayFlags(
+    val coords: Boolean = false,
+    val letters: Boolean = true,
+    val numbers: Boolean = true,
+    val pure: Boolean = false
+)
+
 private data class Draw(
     val verts: FloatArray, // xyz 逐点
     val mode: Int,         // GLES20.GL_TRIANGLES / GL_LINE_STRIP
     val color: FloatArray, // rgb 0..1
     val alpha: Float,
-    val model: FloatArray = identityMatrix()
+    val model: FloatArray = identityMatrix(),
+    // 显示控制分组："model" = 模型本体（永不隐藏）；"coords" = 坐标系；"fx" = 轨迹/箭头。
+    val kind: String = "model"
 )
 
 private fun identityMatrix(): FloatArray =
@@ -479,9 +498,26 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     var params: Map<String, Double> = emptyMap()
     var progress: Float = 0.5f
     var playing: Boolean = false
+    // v9.4 视角纠正（2026-12-11 用户纠正"上帝视角"后定）：默认机位是正常的 3D 斜视角
+    //（带透视、有纵深），不是固定俯视；"上帝视角"只指"能完整看到全运动过程、不被遮挡"。
+    // 方位角 0.6 rad ≈ 34°、俯仰角 0.44 rad ≈ 25°（方位角 30–45°、俯仰角 20–35°），
+    // 与 iOS defaultCamera（5.4, 4.9, 7.2 / 圆槽 6.2, 5.9, 8.6）同口径。
+    var flags: True3DDisplayFlags = True3DDisplayFlags()
     var azimuth: Float = 0.6f
-    var elevation: Float = 0.35f
+    var elevation: Float = 0.44f
     var distance: Float = 11f
+    // 双指拖动平移的目标点偏移（世界坐标），resetView() 清零。
+    var targetOffX: Float = 0f
+    var targetOffY: Float = 0f
+    var targetOffZ: Float = 0f
+
+    /** 恢复默认机位（方位角/俯仰角/距离/平移偏移全清零；圆槽距离 12.5f）。 */
+    fun resetView() {
+        azimuth = 0.6f
+        elevation = 0.44f
+        distance = if (model?.data?.scene == "groove3d") 12.5f else 11f
+        targetOffX = 0f; targetOffY = 0f; targetOffZ = 0f
+    }
 
     private var program = 0
     private var uMvp = 0
@@ -549,15 +585,24 @@ private class True3DRenderer : GLSurfaceView.Renderer {
             lastModelId = m.id
             if (m.data.scene == "groove3d") distance = 12.5f
         }
-        val targetX = if (m.data.scene == "groove3d") 0.1f else 0f
-        val targetY = if (m.data.scene == "groove3d") 1.0f else 0.7f
+        val targetX = (if (m.data.scene == "groove3d") 0.1f else 0f) + targetOffX
+        val targetY = (if (m.data.scene == "groove3d") 1.0f else 0.7f) + targetOffY
+        val targetZ = targetOffZ
         val eye = floatArrayOf(
-            (distance * cos(elevation) * sin(azimuth)),
+            (distance * cos(elevation) * sin(azimuth)) + targetX,
             (distance * sin(elevation) + targetY),
-            (distance * cos(elevation) * cos(azimuth))
+            (distance * cos(elevation) * cos(azimuth)) + targetZ
         )
-        Matrix.setLookAtM(view, 0, eye[0], eye[1], eye[2], targetX, targetY, 0f, 0f, 1f, 0f)
-        val draws = buildScene(m, effProgress)
+        Matrix.setLookAtM(view, 0, eye[0], eye[1], eye[2], targetX, targetY, targetZ, 0f, 1f, 0f)
+        // v9.4 Lane D 显示控制：纯模型时坐标系与轨迹/箭头全隐藏，只剩模型本体；
+        // 否则坐标系按 coords 开关隐藏（字母/数值是读数面板的事，GL 层无 3D 文字）。
+        val draws = buildScene(m, effProgress).filter { d ->
+            when {
+                flags.pure -> d.kind == "model"
+                d.kind == "coords" -> flags.coords
+                else -> true
+            }
+        }
         android.opengl.GLES20.glUseProgram(program)
         // 先画不透明，再画半透明
         for (pass in listOf(false, true)) {
@@ -584,24 +629,31 @@ private class True3DRenderer : GLSurfaceView.Renderer {
 
     // ---- 场景搭建（与 iOS True3DViews 同一参数口径） ----
 
-    private fun triDraw(verts: FloatArray, color: FloatArray, alpha: Float = 1f) =
-        Draw(verts, android.opengl.GLES20.GL_TRIANGLES, color, alpha)
+    private fun triDraw(
+        verts: FloatArray, color: FloatArray, alpha: Float = 1f, kind: String = "model"
+    ) = Draw(verts, android.opengl.GLES20.GL_TRIANGLES, color, alpha, kind = kind)
 
-    private fun lineDraw(pts: List<FloatArray>, color: FloatArray): Draw {
+    private fun lineDraw(
+        pts: List<FloatArray>, color: FloatArray, kind: String = "model"
+    ): Draw {
         val flat = FloatArray(pts.size * 3)
         pts.forEachIndexed { i, p -> flat[i * 3] = p[0]; flat[i * 3 + 1] = p[1]; flat[i * 3 + 2] = p[2] }
-        return Draw(flat, android.opengl.GLES20.GL_LINE_STRIP, color, 1f)
+        return Draw(flat, android.opengl.GLES20.GL_LINE_STRIP, color, 1f, kind = kind)
     }
 
-    private fun sphereDraw(c: FloatArray, r: Float, color: FloatArray, alpha: Float = 1f): Draw {
+    private fun sphereDraw(
+        c: FloatArray, r: Float, color: FloatArray, alpha: Float = 1f, kind: String = "model"
+    ): Draw {
         val b = MeshBuilder(); b.sphere(c[0], c[1], c[2], r)
-        return triDraw(b.tris.toFloatArray(), color, alpha)
+        return triDraw(b.tris.toFloatArray(), color, alpha, kind)
     }
 
     /** 低分段小球（螺钉 / 金色包边 / 标记点；每帧重建场景时省三角数）。 */
-    private fun beadDraw(c: FloatArray, r: Float, color: FloatArray, alpha: Float = 1f): Draw {
+    private fun beadDraw(
+        c: FloatArray, r: Float, color: FloatArray, alpha: Float = 1f, kind: String = "model"
+    ): Draw {
         val b = MeshBuilder(); b.sphere(c[0], c[1], c[2], r, lat = 8, lon = 12)
-        return triDraw(b.tris.toFloatArray(), color, alpha)
+        return triDraw(b.tris.toFloatArray(), color, alpha, kind)
     }
 
     private fun buildScene(m: DemoModel, effProgress: Float): List<Draw> {
@@ -617,15 +669,17 @@ private class True3DRenderer : GLSurfaceView.Renderer {
 
     private fun buildField(effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
+        // 坐标系（kind == "coords"，由坐标系开关控制；默认关；补 z 轴线，复核报告 §3.1 第 3 点）
         val gray = floatArrayOf(0.8f, 0.8f, 0.8f)
-        out += lineDraw(listOf(floatArrayOf(-4f, 0f, 0f), floatArrayOf(4f, 0f, 0f)), gray)
-        out += lineDraw(listOf(floatArrayOf(0f, -4f, 0f), floatArrayOf(0f, 4f, 0f)), gray)
+        out += lineDraw(listOf(floatArrayOf(-4f, 0f, 0f), floatArrayOf(4f, 0f, 0f)), gray, "coords")
+        out += lineDraw(listOf(floatArrayOf(0f, -4f, 0f), floatArrayOf(0f, 4f, 0f)), gray, "coords")
+        out += lineDraw(listOf(floatArrayOf(0f, 0f, -4f), floatArrayOf(0f, 0f, 4f)), gray, "coords")
         // B 沿 +z（蓝色箭头阵列）
         val blue = floatArrayOf(0.41f, 0.78f, 0.84f)
         for (i in -2..2) {
             out += lineDraw(
                 listOf(floatArrayOf(i.toFloat(), -2.5f, -1.5f), floatArrayOf(i.toFloat(), -2.5f, 0.5f)),
-                blue
+                blue, "fx"
             )
         }
         val E = p("E", 0.0)
@@ -633,15 +687,34 @@ private class True3DRenderer : GLSurfaceView.Renderer {
             val dir = if (E > 0) 1f else -1f
             out += lineDraw(
                 listOf(floatArrayOf(-3f * dir, 2.5f, 0f), floatArrayOf(-1f * dir, 2.5f, 0f)),
-                floatArrayOf(1f, 0.3f, 0.3f)
+                floatArrayOf(1f, 0.3f, 0.3f), "fx"
             )
         }
         val traj = True3DMath.fieldTrajectory(
             p("x0", 0.0), p("y0", 0.0), p("theta", 90.0), p("v", 4.0), p("B", 0.6), E
         )
-        out += lineDraw(traj.points, floatArrayOf(1f, 0.79f, 0.24f))
+        // 轨迹（画面半径为示意比例，见读数面板注，复核报告 §3.1 第 4 点）
+        out += lineDraw(traj.points, floatArrayOf(1f, 0.79f, 0.24f), "fx")
         val idx = (effProgress * (traj.points.size - 1)).toInt().coerceIn(0, traj.points.size - 1)
         out += sphereDraw(traj.points[idx], 0.14f, floatArrayOf(1f, 0.36f, 0.36f))
+        // 速度矢量 v（沿轨迹切向，金色箭头线）与洛伦兹力矢量 F（v 逆时针转 90°，红色）
+        if (traj.points.size >= 2) {
+            val cur = traj.points[idx]
+            val nxt = traj.points[min(idx + 1, traj.points.size - 1)]
+            var vx = nxt[0] - cur[0]; var vy = nxt[1] - cur[1]
+            val vl = hypot(vx, vy)
+            if (vl > 1e-6) {
+                vx /= vl; vy /= vl
+                out += lineDraw(
+                    listOf(cur, floatArrayOf(cur[0] + vx * 0.9f, cur[1] + vy * 0.9f, 0f)),
+                    floatArrayOf(1f, 0.79f, 0.24f), "fx"
+                )
+                out += lineDraw(
+                    listOf(cur, floatArrayOf(cur[0] - vy * 0.9f, cur[1] + vx * 0.9f, 0f)),
+                    floatArrayOf(1f, 0.3f, 0.3f), "fx"
+                )
+            }
+        }
         out += sphereDraw(
             floatArrayOf(p("x0", 0.0).toFloat(), p("y0", 0.0).toFloat(), 0f),
             0.09f, floatArrayOf(1f, 1f, 1f)
@@ -837,8 +910,14 @@ private class True3DRenderer : GLSurfaceView.Renderer {
             floatArrayOf((R + 1.2).toFloat(), 0.015f, 0f)),
             floatArrayOf(1f, 1f, 1f))
         if (st.s > 0.02) {
-            out += lineDraw(listOf(floatArrayOf(0f, 0.02f, 0.95f), floatArrayOf(s, 0.02f, 0.95f)), pink)
+            out += lineDraw(listOf(floatArrayOf(0f, 0.02f, 0.95f), floatArrayOf(s, 0.02f, 0.95f)), pink, "fx")
         }
+        // 坐标系（kind == "coords"，由坐标系开关控制；默认关）：原点在小球初始位置的地面点。
+        val x0f = True3DMath.GROOVE_X0.toFloat()
+        out += lineDraw(listOf(floatArrayOf(x0f, 0f, 0f), floatArrayOf(x0f + 3.4f, 0f, 0f)),
+            floatArrayOf(0.8f, 0.8f, 0.8f), "coords")
+        out += lineDraw(listOf(floatArrayOf(x0f, 0f, 0f), floatArrayOf(x0f, 3.2f, 0f)),
+            floatArrayOf(0.8f, 0.8f, 0.8f), "coords")
 
         // ---- 实心滑块：四分之一圆弧凹面（凹面朝左上）+ 竖直背板 ----
         val prof = ArrayList<FloatArray>()
@@ -898,7 +977,7 @@ private class True3DRenderer : GLSurfaceView.Renderer {
             trailPts.add(floatArrayOf(tx.toFloat(), ty.toFloat(), 0f))
             i += 3
         }
-        if (trailPts.size >= 2) out += lineDraw(trailPts, gold)
+        if (trailPts.size >= 2) out += lineDraw(trailPts, gold, "fx")
         // 空中最高点标记（飞出后）
         if (tl.hasExit && tl.tApex != null && time >= tl.tApex!!) {
             val apex = tl.samples.firstOrNull { it.phase == 3 && it.vy <= 0 }
@@ -916,14 +995,74 @@ private class True3DRenderer : GLSurfaceView.Renderer {
 // Compose 入口：GL 视图 + 实时读数 + 复合场数值输入
 // ---------------------------------------------------------------------
 
+// v9.4 Lane D 显示控制条（演示空间 displaybar 的 App 对应物）：坐标系默认关、
+// 点位字母与数值各自独立开关、纯模型一键全关、重置视角恢复默认斜视角。
+@Composable
+fun True3DDisplayBar(
+    flags: True3DDisplayFlags,
+    onFlagsChange: (True3DDisplayFlags) -> Unit,
+    onResetCamera: () -> Unit
+) {
+    Column {
+        Text("显示控制（全模型通用）", style = MaterialTheme.typography.titleSmall)
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .horizontalScroll(rememberScrollState()),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            @Composable
+            fun ToggleButton(title: String, on: Boolean, onClick: () -> Unit) {
+                Button(
+                    onClick = onClick,
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = if (on) MaterialTheme.colorScheme.primary
+                        else MaterialTheme.colorScheme.surfaceVariant,
+                        contentColor = if (on) MaterialTheme.colorScheme.onPrimary
+                        else MaterialTheme.colorScheme.onSurfaceVariant
+                    ),
+                    modifier = Modifier.height(44.dp)
+                ) { Text(title, style = MaterialTheme.typography.bodySmall) }
+            }
+            ToggleButton("坐标系：${if (flags.coords) "开" else "关"}", flags.coords) {
+                onFlagsChange(flags.copy(coords = !flags.coords))
+            }
+            ToggleButton("点位字母：${if (flags.letters) "开" else "关"}", flags.letters) {
+                onFlagsChange(flags.copy(letters = !flags.letters))
+            }
+            ToggleButton("数值标注：${if (flags.numbers) "开" else "关"}", flags.numbers) {
+                onFlagsChange(flags.copy(numbers = !flags.numbers))
+            }
+            ToggleButton(
+                if (flags.pure) "纯模型：开（点此恢复）" else "纯模型：一键全关", flags.pure
+            ) { onFlagsChange(flags.copy(pure = !flags.pure)) }
+            Button(
+                onClick = onResetCamera,
+                modifier = Modifier.height(44.dp)
+            ) { Text("重置视角", style = MaterialTheme.typography.bodySmall) }
+        }
+        Text(
+            "坐标系默认关——需要时再开，避免和虚实线、电场线、磁感线混在一起；开着时可在下方输入坐标换一种情况。字母与数值可各自关闭；「纯模型」把坐标、字母、数值、轨迹与箭头一起关掉，只剩模型本身。",
+            style = MaterialTheme.typography.bodySmall
+        )
+        Text(
+            "视角：默认 3D 斜视角（带透视纵深），单指旋转、双指缩放、双指拖动平移，可 360° 自由看全过程——不是固定俯视。",
+            style = MaterialTheme.typography.bodySmall
+        )
+    }
+}
+
 @Composable
 fun True3DView(
     model: DemoModel,
     params: SnapshotStateMap<String, Double>,
     progress: Float,
-    playing: Boolean
+    playing: Boolean,
+    flags: True3DDisplayFlags = True3DDisplayFlags(),
+    resetNonce: Int = 0
 ) {
     var rendererRef by remember { mutableStateOf<True3DRenderer?>(null) }
+    var lastResetNonce by remember { mutableStateOf(0) }
     AndroidView(
         factory = { ctx ->
             GLSurfaceView(ctx).apply {
@@ -934,9 +1073,15 @@ fun True3DView(
                 rendererRef = renderer
                 var lastX = 0f; var lastY = 0f
                 var lastDist = 0f
+                var lastMidX = 0f; var lastMidY = 0f
                 setOnTouchListener { _, ev ->
                     when (ev.actionMasked) {
                         MotionEvent.ACTION_DOWN -> { lastX = ev.x; lastY = ev.y }
+                        MotionEvent.ACTION_POINTER_DOWN -> {
+                            lastDist = 0f
+                            lastMidX = (ev.getX(0) + ev.getX(1)) / 2
+                            lastMidY = (ev.getY(0) + ev.getY(1)) / 2
+                        }
                         MotionEvent.ACTION_MOVE -> {
                             if (ev.pointerCount == 1) {
                                 renderer.azimuth -= (ev.x - lastX) * 0.01f
@@ -953,6 +1098,19 @@ fun True3DView(
                                         (renderer.distance * lastDist / d).coerceIn(5f, 20f)
                                 }
                                 lastDist = d
+                                // 双指拖动平移：中点位移换算到相机右方向与世界 Y 方向，
+                                // 系数随距离缩放；手指上移 = 场景上移（目标点下移）。
+                                val midX = (ev.getX(0) + ev.getX(1)) / 2
+                                val midY = (ev.getY(0) + ev.getY(1)) / 2
+                                val k = renderer.distance * 0.0016f
+                                val dMidX = midX - lastMidX
+                                val dMidY = midY - lastMidY
+                                val cosAz = cos(renderer.azimuth)
+                                val sinAz = sin(renderer.azimuth)
+                                renderer.targetOffX += -dMidX * k * cosAz
+                                renderer.targetOffZ += dMidX * k * sinAz
+                                renderer.targetOffY += dMidY * k
+                                lastMidX = midX; lastMidY = midY
                             }
                         }
                         MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> { lastDist = 0f }
@@ -967,16 +1125,22 @@ fun True3DView(
                 it.params = params.toMap()
                 it.progress = progress
                 it.playing = playing
+                it.flags = flags
+                if (resetNonce != lastResetNonce) {
+                    lastResetNonce = resetNonce
+                    it.resetView()
+                }
             }
         },
         modifier = Modifier.fillMaxWidth().height(320.dp)
     )
     Text(
-        "真 3D（OpenGL ES 自绘）· 单指拖动旋转，双指缩放",
+        "真 3D（OpenGL ES 自绘）· 单指拖动旋转，双指缩放，双指拖动平移",
         style = MaterialTheme.typography.bodySmall
     )
-    True3DReadout(model = model, params = params.toMap(), progress = progress)
-    if (model.data.scene == "field3d") {
+    True3DReadout(model = model, params = params.toMap(), progress = progress, flags = flags)
+    // 复合场数值输入只在坐标系打开时出现（演示空间口径：开着坐标系才输坐标换情况）
+    if (model.data.scene == "field3d" && flags.coords) {
         Text("数值输入（与上方滑杆同步）", style = MaterialTheme.typography.titleSmall)
         val keys = listOf(
             "x0" to "入射点 x₀", "y0" to "入射点 y₀", "theta" to "方向角 θ°",
@@ -1005,7 +1169,7 @@ fun True3DView(
             }
         }
     }
-    if (model.data.scene == "sphere3d") {
+    if (model.data.scene == "sphere3d" && flags.letters) {
         Text(
             "顶点字母与球心读数见下方实时读数（Android GL 层无 3D 钉住文字，见报告两端差异）。",
             style = MaterialTheme.typography.bodySmall
@@ -1017,7 +1181,20 @@ private fun formatTrue3DNum(v: Double): String =
     if (v == v.toLong().toDouble()) v.toLong().toString() else "%.2f".format(v)
 
 @Composable
-private fun True3DReadout(model: DemoModel, params: Map<String, Double>, progress: Float) {
+private fun True3DReadout(
+    model: DemoModel,
+    params: Map<String, Double>,
+    progress: Float,
+    flags: True3DDisplayFlags = True3DDisplayFlags()
+) {
+    // 数值标注关闭：读数面板只留提示行（画面上的数值标签已由 flags 同步隐藏）。
+    if (!flags.numbers) {
+        Column {
+            Text("数值标注已关闭——打开「数值标注」查看实时读数。", style = MaterialTheme.typography.bodyMedium)
+        }
+        Spacer(Modifier.height(4.dp))
+        return
+    }
     fun p(k: String, def: Double): Double = params[k] ?: def
     val lines: List<String> = when (model.data.scene) {
         "field3d" -> {
@@ -1029,7 +1206,8 @@ private fun True3DReadout(model: DemoModel, params: Map<String, Double>, progres
                 "回旋半径 r = ${"%.2f".format(True3DMath.protonRadiusCm(v5, B))} cm",
                 "回旋周期 T = ${"%.0f".format(True3DMath.protonPeriodNs(B))} ns",
                 "当前位置 (x, y) = (${"%.2f".format(pos[0])}, ${"%.2f".format(pos[1])})",
-                "瞬时速率 v = ${"%.2f".format(spd / 1e5)} ×10⁵ m/s　电场 E = ${"%.0f".format(E)} V/m"
+                "瞬时速率 v = ${"%.2f".format(spd / 1e5)} ×10⁵ m/s　电场 E = ${"%.0f".format(E)} V/m",
+                "注：画面轨迹半径为示意比例（已按 0.8–2.5 场景单位钳制），读数为真实值。"
             )
         }
         "sphere3d" -> when (model.data.shape) {
