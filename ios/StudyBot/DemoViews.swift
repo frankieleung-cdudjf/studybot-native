@@ -402,7 +402,7 @@ struct SolidCanvasView: View {
                     let o = CGPoint(x: cx - s / 2, y: cy - s / 2)
                     var front = Path(CGRect(origin: o, size: CGSize(width: s, height: s)))
                     ctx.stroke(front, with: .color(.blue), lineWidth: 2)
-                    var back = Path(rect: CGRect(x: o.x + 26, y: o.y - 26, width: s, height: s))
+                    var back = Path(CGRect(x: o.x + 26, y: o.y - 26, width: s, height: s))
                     ctx.stroke(back, with: .color(.blue), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
                     var conn = Path()
                     conn.move(to: CGPoint(x: o.x, y: o.y)); conn.addLine(to: CGPoint(x: o.x + 26, y: o.y - 26))
