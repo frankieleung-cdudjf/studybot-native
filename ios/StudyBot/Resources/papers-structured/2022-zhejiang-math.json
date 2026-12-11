@@ -1,0 +1,463 @@
+{
+  "answerNote": "答案据 2022 年浙江卷数学官方参考答案逐题核对（试卷与答案 PDF 均渲染成图片后 RapidOCR 识别 + 看图复核公式；Q15 第二空经重算确认为 12/7，初算 9/5 有误已纠正；Q16 离心率 3√6/4 经联立重算确认）。来源：图片 OCR + 复核，非 PDF 文本层直接提取。",
+  "paper": {
+    "duration": 120,
+    "id": "2022-zhejiang-math",
+    "province": "浙江",
+    "subject": "数学",
+    "totalScore": 150,
+    "year": 2022
+  },
+  "questions": [
+    {
+      "analysis": "$A\\cup B=\\{1,2,4,6\\}$，选 D。",
+      "answer": "D",
+      "id": "2022-ZJ-MATH-01",
+      "no": 1,
+      "options": [
+        "A. $\\{2\\}$",
+        "B. $\\{1,2\\}$",
+        "C. $\\{2,4,6\\}$",
+        "D. $\\{1,2,4,6\\}$"
+      ],
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 4,
+      "source": "2022年浙江卷数学 第1题",
+      "stem": "设集合 $A=\\{1,2\\}$，$B=\\{2,4,6\\}$，则 $A\\cup B=$（ ）",
+      "subject": "数学",
+      "tags": [
+        "集合"
+      ],
+      "type": "单选",
+      "year": 2022
+    },
+    {
+      "analysis": "$(b+i)i=bi-1$，故 $a=-1$，$3=b$，选 B。",
+      "answer": "B",
+      "id": "2022-ZJ-MATH-02",
+      "no": 2,
+      "options": [
+        "A. $a=1,b=-3$",
+        "B. $a=-1,b=3$",
+        "C. $a=-1,b=-3$",
+        "D. $a=1,b=3$"
+      ],
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 4,
+      "source": "2022年浙江卷数学 第2题",
+      "stem": "已知 $a,b\\in\\mathbf{R}$，$a+3i=(b+i)i$（$i$ 为虚数单位），则（ ）",
+      "subject": "数学",
+      "tags": [
+        "复数"
+      ],
+      "type": "单选",
+      "year": 2022
+    },
+    {
+      "analysis": "可行域的顶点为 $(2,3)$、$(2,0)$、$(3,1)$；$z=3x+4y$ 在 $(2,3)$ 处取最大值 $18$，选 B。",
+      "answer": "B",
+      "id": "2022-ZJ-MATH-03",
+      "no": 3,
+      "options": [
+        "A. $20$",
+        "B. $18$",
+        "C. $13$",
+        "D. $6$"
+      ],
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 4,
+      "source": "2022年浙江卷数学 第3题",
+      "stem": "若实数 $x$，$y$ 满足约束条件 $\\begin{cases}x-2\\ge0,\\\\ 2x+y-7\\le0,\\\\ x-y-2\\le0,\\end{cases}$ 则 $z=3x+4y$ 的最大值是（ ）",
+      "subject": "数学",
+      "tags": [
+        "不等式"
+      ],
+      "type": "单选",
+      "year": 2022
+    },
+    {
+      "analysis": "$\\sin x=1$ 时 $x=\\dfrac{\\pi}{2}+2k\\pi$，必有 $\\cos x=0$；反之 $\\cos x=0$ 时 $\\sin x=\\pm1$。故为充分不必要条件，选 A。",
+      "answer": "A",
+      "id": "2022-ZJ-MATH-04",
+      "no": 4,
+      "options": [
+        "A. 充分不必要条件",
+        "B. 必要不充分条件",
+        "C. 充分必要条件",
+        "D. 既不充分也不必要条件"
+      ],
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 4,
+      "source": "2022年浙江卷数学 第4题",
+      "stem": "设 $x\\in\\mathbf{R}$，则“$\\sin x=1$”是“$\\cos x=0$”的（ ）",
+      "subject": "数学",
+      "tags": [
+        "三角函数"
+      ],
+      "type": "单选",
+      "year": 2022
+    },
+    {
+      "analysis": "几何体由半球（半径 1）、圆柱（底面半径 1，高 2）、圆台（上底半径 1，下底半径 2，高 2）组成，体积为 $\\dfrac{2}{3}\\pi+2\\pi+\\dfrac{14}{3}\\pi=\\dfrac{22}{3}\\pi$，选 C。",
+      "answer": "C",
+      "id": "2022-ZJ-MATH-05",
+      "no": 5,
+      "options": [
+        "A. $22\\pi$",
+        "B. $8\\pi$",
+        "C. $\\dfrac{22}{3}\\pi$",
+        "D. $\\dfrac{16}{3}\\pi$"
+      ],
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 4,
+      "source": "2022年浙江卷数学 第5题",
+      "stem": "某几何体的三视图如图所示（单位：cm），则该几何体的体积（单位：cm$^3$）是（ ）（三视图见原卷：上部为半球与圆柱的组合，下部为圆台）",
+      "subject": "数学",
+      "tags": [
+        "立体几何"
+      ],
+      "type": "单选",
+      "year": 2022
+    },
+    {
+      "analysis": "$y=2\\sin\\left(3x+\\dfrac{\\pi}{5}\\right)=2\\sin3\\left(x+\\dfrac{\\pi}{15}\\right)$，向右平移 $\\dfrac{\\pi}{15}$ 个单位长度即得 $y=2\\sin3x$，选 D。",
+      "answer": "D",
+      "id": "2022-ZJ-MATH-06",
+      "no": 6,
+      "options": [
+        "A. 向左平移 $\\dfrac{\\pi}{5}$ 个单位长度",
+        "B. 向右平移 $\\dfrac{\\pi}{5}$ 个单位长度",
+        "C. 向左平移 $\\dfrac{\\pi}{15}$ 个单位长度",
+        "D. 向右平移 $\\dfrac{\\pi}{15}$ 个单位长度"
+      ],
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 4,
+      "source": "2022年浙江卷数学 第6题",
+      "stem": "为了得到函数 $y=2\\sin3x$ 的图象，只要把函数 $y=2\\sin\\left(3x+\\dfrac{\\pi}{5}\\right)$ 图象上所有的点（ ）",
+      "subject": "数学",
+      "tags": [
+        "三角函数"
+      ],
+      "type": "单选",
+      "year": 2022
+    },
+    {
+      "analysis": "$4^a=(2^a)^2=25$；$8^b=3$，$2^{3b}=3$，$4^{3b}=9$；故 $4^{a-3b}=\\dfrac{25}{9}$，选 C。",
+      "answer": "C",
+      "id": "2022-ZJ-MATH-07",
+      "no": 7,
+      "options": [
+        "A. $25$",
+        "B. $5$",
+        "C. $\\dfrac{25}{9}$",
+        "D. $\\dfrac{5}{3}$"
+      ],
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 4,
+      "source": "2022年浙江卷数学 第7题",
+      "stem": "已知 $2^a=5$，$\\log_8 3=b$，则 $4^{a-3b}=$（ ）",
+      "subject": "数学",
+      "tags": [
+        "函数"
+      ],
+      "type": "单选",
+      "year": 2022
+    },
+    {
+      "analysis": "设 $EF$ 在底面的投影与 $AA_1$ 的关系：$\\cos\\alpha\\ge\\cos\\beta$ 且 $\\beta\\le\\gamma$，综合比较得 $\\alpha\\le\\beta\\le\\gamma$（见官方解析），选 A。",
+      "answer": "A",
+      "id": "2022-ZJ-MATH-08",
+      "no": 8,
+      "options": [
+        "A. $\\alpha\\le\\beta\\le\\gamma$",
+        "B. $\\beta\\le\\alpha\\le\\gamma$",
+        "C. $\\beta\\le\\gamma\\le\\alpha$",
+        "D. $\\alpha\\le\\gamma\\le\\beta$"
+      ],
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 4,
+      "source": "2022年浙江卷数学 第8题",
+      "stem": "如图，已知正三棱柱 $ABC-A_1B_1C_1$，$AC=AA_1$，$E$，$F$ 分别是棱 $BC$，$A_1C_1$ 上的点。记 $EF$ 与 $AA_1$ 所成的角为 $\\alpha$，$EF$ 与平面 $ABC$ 所成的角为 $\\beta$，二面角 $F-BC-A$ 的平面角为 $\\gamma$，则（ ）",
+      "subject": "数学",
+      "tags": [
+        "立体几何"
+      ],
+      "type": "单选",
+      "year": 2022
+    },
+    {
+      "analysis": "令 $f(x)=a|x-b|+|x-4|-|2x-5|$；由 $x\\to\\pm\\infty$ 的渐近斜率得 $a\\ge1$；取 $x=4$ 得 $a|4-b|-3\\ge0$，取 $x=\\dfrac{5}{2}$ 得 $a\\left|\\dfrac{5}{2}-b\\right|+\\dfrac{3}{2}\\ge0$ 恒成立，结合拐点分析得 $b\\le3$（见官方解析），选 D。",
+      "answer": "D",
+      "id": "2022-ZJ-MATH-09",
+      "no": 9,
+      "options": [
+        "A. $a\\le1,b\\ge3$",
+        "B. $a\\le1,b\\le3$",
+        "C. $a\\ge1,b\\ge3$",
+        "D. $a\\ge1,b\\le3$"
+      ],
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 4,
+      "source": "2022年浙江卷数学 第9题",
+      "stem": "已知 $a,b\\in\\mathbf{R}$，若对任意 $x\\in\\mathbf{R}$，$a|x-b|+|x-4|-|2x-5|\\ge0$，则（ ）",
+      "subject": "数学",
+      "tags": [
+        "函数",
+        "不等式"
+      ],
+      "type": "单选",
+      "year": 2022
+    },
+    {
+      "analysis": "由 $a_{n+1}=a_n\\left(1-\\dfrac{a_n}{3}\\right)$ 得 $\\dfrac{1}{a_{n+1}}-\\dfrac{1}{a_n}=\\dfrac{1}{3-a_n}$，累加并放缩得 $\\dfrac{5}{2}<100a_{100}<3$（见官方解析），选 B。",
+      "answer": "B",
+      "id": "2022-ZJ-MATH-10",
+      "no": 10,
+      "options": [
+        "A. $2<100a_{100}<\\dfrac{5}{2}$",
+        "B. $\\dfrac{5}{2}<100a_{100}<3$",
+        "C. $3<100a_{100}<\\dfrac{7}{2}$",
+        "D. $\\dfrac{7}{2}<100a_{100}<4$"
+      ],
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 4,
+      "source": "2022年浙江卷数学 第10题",
+      "stem": "已知数列 $\\{a_n\\}$ 满足 $a_1=1$，$a_{n+1}=a_n-\\dfrac{1}{3}a_n^2(n\\in\\mathbf{N}^*)$，则（ ）",
+      "subject": "数学",
+      "tags": [
+        "数列"
+      ],
+      "type": "单选",
+      "year": 2022
+    },
+    {
+      "analysis": "代入得 $S=\\sqrt{\\dfrac{1}{4}\\left[8-\\left(\\dfrac{3}{2}\\right)^2\\right]}=\\sqrt{\\dfrac{23}{16}}=\\dfrac{\\sqrt{23}}{4}$。",
+      "answer": "$\\dfrac{\\sqrt{23}}{4}$",
+      "id": "2022-ZJ-MATH-11",
+      "no": 11,
+      "options": null,
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 4,
+      "source": "2022年浙江卷数学 第11题",
+      "stem": "我国南宋著名数学家秦九韶，发现了从三角形三边求面积的公式，他把这种方法称为“三斜求积”，它填补了我国传统数学的一个空白。如果把这个方法写成公式，就是 $S=\\sqrt{\\dfrac{1}{4}\\left[c^2a^2-\\left(\\dfrac{c^2+a^2-b^2}{2}\\right)^2\\right]}$，其中 $a$，$b$，$c$ 是三角形的三边，$S$ 是三角形的面积。设某三角形的三边 $a=\\sqrt{2}$，$b=\\sqrt{3}$，$c=2$，则该三角形的面积 $S=$______.",
+      "subject": "数学",
+      "tags": [
+        "三角函数",
+        "解三角形"
+      ],
+      "type": "填空",
+      "year": 2022
+    },
+    {
+      "analysis": "$(x-1)^4=x^4-4x^3+6x^2-4x+1$，$x^2$ 的系数为 $a_2=-4+12=8$；令 $x=1$ 得 $a_0+a_1+\\cdots+a_5=0$，$a_0=2$，故 $a_1+\\cdots+a_5=-2$。",
+      "answer": "（1）$8$；（2）$-2$",
+      "id": "2022-ZJ-MATH-12",
+      "no": 12,
+      "options": null,
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 6,
+      "source": "2022年浙江卷数学 第12题",
+      "stem": "已知多项式 $(x+2)(x-1)^4=a_0+a_1x+a_2x^2+a_3x^3+a_4x^4+a_5x^5$，则 $a_2=$______，$a_1+a_2+a_3+a_4+a_5=$______.",
+      "subject": "数学",
+      "tags": [
+        "计数原理"
+      ],
+      "type": "填空",
+      "year": 2022
+    },
+    {
+      "analysis": "$\\alpha+\\beta=\\dfrac{\\pi}{2}$ 得 $\\sin\\beta=\\cos\\alpha$，故 $3\\sin\\alpha-\\cos\\alpha=\\sqrt{10}$；平方解得 $\\sin\\alpha=\\dfrac{3\\sqrt{10}}{10}$；$\\cos2\\beta=\\cos(\\pi-2\\alpha)=-\\cos2\\alpha=2\\sin^2\\alpha-1=\\dfrac{4}{5}$。",
+      "answer": "（1）$\\dfrac{3\\sqrt{10}}{10}$；（2）$\\dfrac{4}{5}$",
+      "id": "2022-ZJ-MATH-13",
+      "no": 13,
+      "options": null,
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 6,
+      "source": "2022年浙江卷数学 第13题",
+      "stem": "若 $3\\sin\\alpha-\\sin\\beta=\\sqrt{10}$，$\\alpha+\\beta=\\dfrac{\\pi}{2}$，则 $\\sin\\alpha=$______，$\\cos2\\beta=$______.",
+      "subject": "数学",
+      "tags": [
+        "三角函数"
+      ],
+      "type": "填空",
+      "year": 2022
+    },
+    {
+      "analysis": "$f\\left(\\dfrac{1}{2}\\right)=\\dfrac{7}{4}$，$f\\left(\\dfrac{7}{4}\\right)=\\dfrac{7}{4}+\\dfrac{4}{7}-1=\\dfrac{37}{28}$。$1\\le f(x)\\le3$ 时：$x\\le1$ 部分得 $x\\in[-1,1]$；$x>1$ 部分得 $x\\in(1,2+\\sqrt{3}]$；故 $b-a$ 的最大值为 $2+\\sqrt{3}-(-1)=3+\\sqrt{3}$。",
+      "answer": "（1）$\\dfrac{37}{28}$；（2）$3+\\sqrt{3}$",
+      "id": "2022-ZJ-MATH-14",
+      "no": 14,
+      "options": null,
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 6,
+      "source": "2022年浙江卷数学 第14题",
+      "stem": "已知函数 $f(x)=\\begin{cases}-x^2+2, & x\\le1,\\\\ x+\\dfrac{1}{x}-1, & x>1,\\end{cases}$ 则 $f\\left(f\\left(\\dfrac{1}{2}\\right)\\right)=$______；若当 $x\\in[a,b]$ 时，$1\\le f(x)\\le3$，则 $b-a$ 的最大值是______.",
+      "subject": "数学",
+      "tags": [
+        "函数"
+      ],
+      "type": "填空",
+      "year": 2022
+    },
+    {
+      "analysis": "总数 $C_7^3=35$。$P(\\xi=1)=\\dfrac{15}{35}$，$P(\\xi=2)=\\dfrac{C_6^3-C_4^3}{35}=\\dfrac{16}{35}$，$P(\\xi=3)=\\dfrac{3}{35}$，$P(\\xi=4)=\\dfrac{1}{35}$；$E(\\xi)=\\dfrac{15+32+9+4}{35}=\\dfrac{12}{7}$。",
+      "answer": "（1）$\\dfrac{16}{35}$；（2）$\\dfrac{12}{7}$",
+      "id": "2022-ZJ-MATH-15",
+      "no": 15,
+      "options": null,
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 6,
+      "source": "2022年浙江卷数学 第15题",
+      "stem": "现有 7 张卡片，分别写上数字 1，2，2，3，4，5，6。从这 7 张卡片中随机抽取 3 张，记所抽取卡片上数字的最小值为 $\\xi$，则 $P(\\xi=2)=$______，$E(\\xi)=$______.",
+      "subject": "数学",
+      "tags": [
+        "概率统计"
+      ],
+      "type": "填空",
+      "year": 2022
+    },
+    {
+      "analysis": "设直线为 $y=\\dfrac{b}{4a}(x+c)$；与渐近线 $y=\\dfrac{b}{a}x$ 交于 $B\\left(\\dfrac{c}{3},\\dfrac{bc}{3a}\\right)$；由 $|FB|=3|FA|$ 得 $x_1=-\\dfrac{5c}{9}$；代入双曲线方程得 $\\dfrac{c^2}{a^2}=\\dfrac{27}{8}$，故 $e=\\dfrac{3\\sqrt{6}}{4}$。",
+      "answer": "$\\dfrac{3\\sqrt{6}}{4}$",
+      "id": "2022-ZJ-MATH-16",
+      "no": 16,
+      "options": null,
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 4,
+      "source": "2022年浙江卷数学 第16题",
+      "stem": "已知双曲线 $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1(a>0,b>0)$ 的左焦点为 $F$，过 $F$ 且斜率为 $\\dfrac{b}{4a}$ 的直线交双曲线于点 $A(x_1,y_1)$，交双曲线的渐近线于点 $B(x_2,y_2)$ 且 $x_1<0<x_2$。若 $|FB|=3|FA|$，则双曲线的离心率是______.",
+      "subject": "数学",
+      "tags": [
+        "解析几何"
+      ],
+      "type": "填空",
+      "year": 2022
+    },
+    {
+      "analysis": "由对称性 $\\sum_{i=1}^{8}PA_i^2=8(|OP|^2+1)$；$P$ 在边 $A_1A_2$ 上时 $|OP|\\in[\\cos\\dfrac{\\pi}{8},1]$，故取值范围为 $[12+2\\sqrt{2},16]$。",
+      "answer": "$[12+2\\sqrt{2},16]$",
+      "id": "2022-ZJ-MATH-17",
+      "no": 17,
+      "options": null,
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 4,
+      "source": "2022年浙江卷数学 第17题",
+      "stem": "设点 $P$ 在单位圆的内接正八边形 $A_1A_2\\cdots A_8$ 的边 $A_1A_2$ 上，则 $PA_1^2+PA_2^2+\\cdots+PA_8^2$ 的取值范围是______.",
+      "subject": "数学",
+      "tags": [
+        "解析几何"
+      ],
+      "type": "填空",
+      "year": 2022
+    },
+    {
+      "analysis": "（Ⅰ）由正弦定理 $\\sin A=\\dfrac{a}{c}\\sin C=\\dfrac{\\sqrt{5}}{4}\\cdot\\dfrac{4}{5}=\\dfrac{\\sqrt{5}}{5}$。（Ⅱ）$\\cos A=\\dfrac{2\\sqrt{5}}{5}$，$\\sin B=\\sin(A+C)=\\dfrac{11\\sqrt{5}}{25}$；由正弦定理 $c=4\\sqrt{5}$，面积 $S=\\dfrac{1}{2}bc\\sin A=22$。",
+      "answer": "（Ⅰ）$\\sin A=\\dfrac{\\sqrt{5}}{5}$；（Ⅱ）$22$",
+      "id": "2022-ZJ-MATH-18",
+      "no": 18,
+      "options": null,
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 14,
+      "source": "2022年浙江卷数学 第18题",
+      "stem": "在 $\\triangle ABC$ 中，角 $A$，$B$，$C$ 所对的边分别为 $a$，$b$，$c$。已知 $4a=\\sqrt{5}c$，$\\cos C=\\dfrac{3}{5}$。（Ⅰ）求 $\\sin A$ 的值；（Ⅱ）若 $b=11$，求 $\\triangle ABC$ 的面积.",
+      "subject": "数学",
+      "tags": [
+        "三角函数",
+        "解三角形"
+      ],
+      "type": "解答",
+      "year": 2022
+    },
+    {
+      "analysis": "（Ⅰ）过 $E$、$D$ 分别作 $DC$、$AB$ 的垂线，证 $\\triangle BCF$ 为正三角形，$FN\\perp BC$，$DC\\perp$ 平面 $BCF$ 得 $FN\\perp CD$，故 $FN\\perp$ 平面 $ABCD$，从而 $FN\\perp AD$。（Ⅱ）建立空间直角坐标系，求平面 $ADE$ 的法向量与 $\\overrightarrow{BM}$ 的夹角，得线面角正弦值为 $\\dfrac{5\\sqrt{7}}{14}$（见官方解析）。",
+      "answer": "（Ⅰ）证明见解析；（Ⅱ）$\\dfrac{5\\sqrt{7}}{14}$",
+      "id": "2022-ZJ-MATH-19",
+      "no": 19,
+      "options": null,
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 15,
+      "source": "2022年浙江卷数学 第19题",
+      "stem": "如图，已知 $ABCD$ 和 $CDEF$ 都是直角梯形，$AB\\parallel DC$，$DC\\parallel EF$，$AB=5$，$DC=3$，$EF=1$，$\\angle BAD=\\angle CDE=60^\\circ$，二面角 $F-DC-B$ 的平面角为 $60^\\circ$。设 $M$，$N$ 分别为 $AE$，$BC$ 的中点。（Ⅰ）证明：$FN\\perp AD$；（Ⅱ）求直线 $BM$ 与平面 $ADE$ 所成角的正弦值.",
+      "subject": "数学",
+      "tags": [
+        "立体几何"
+      ],
+      "type": "解答",
+      "year": 2022
+    },
+    {
+      "analysis": "（Ⅰ）$S_4=-4+6d$，$2a_2a_3=2(d-1)(2d-1)$，由 $S_4-2a_2a_3+6=4d(3-d)=0$ 得 $d=3$，故 $S_n=\\dfrac{3n^2-5n}{2}$。（Ⅱ）设 $c_n=t$，等比条件化为关于 $t$ 的二次方程 $t^2+(8+6d-8(n-1)d)t+d^2=0$；对一切 $n$ 有实数解当且仅当判别式 $\\ge0$，即 $|8+6d-8(n-1)d|\\ge2d$ 对一切 $n\\in\\mathbf{N}^*$ 成立，得 $1<d\\le2$。",
+      "answer": "（Ⅰ）$S_n=\\dfrac{3n^2-5n}{2}$；（Ⅱ）$1<d\\le2$",
+      "id": "2022-ZJ-MATH-20",
+      "no": 20,
+      "options": null,
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 15,
+      "source": "2022年浙江卷数学 第20题",
+      "stem": "已知等差数列 $\\{a_n\\}$ 的首项 $a_1=-1$，公差 $d>1$。记 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n(n\\in\\mathbf{N}^*)$。（Ⅰ）若 $S_4-2a_2a_3+6=0$，求 $S_n$；（Ⅱ）若对于每个 $n\\in\\mathbf{N}^*$，存在实数 $c_n$，使 $a_n+c_n$，$a_{n+1}+4c_n$，$a_{n+2}+15c_n$ 成等比数列，求 $d$ 的取值范围.",
+      "subject": "数学",
+      "tags": [
+        "数列"
+      ],
+      "type": "解答",
+      "year": 2022
+    },
+    {
+      "analysis": "（Ⅰ）设椭圆上点 $(x,y)$，$|PQ|^2=x^2+(y-1)^2=-11y^2-2y+13$，在 $y=-\\dfrac{1}{11}$ 处取最大值 $\\dfrac{144}{11}$，故最大距离为 $\\dfrac{12\\sqrt{11}}{11}$。（Ⅱ）设 $AB$ 的方程，结合 $Q$ 在 $AB$ 上与韦达定理，求 $|CD|$ 关于斜率的函数并求最小值，得 $\\dfrac{6\\sqrt{5}}{5}$（见官方解析）。",
+      "answer": "（Ⅰ）$\\dfrac{12\\sqrt{11}}{11}$；（Ⅱ）$\\dfrac{6\\sqrt{5}}{5}$",
+      "id": "2022-ZJ-MATH-21",
+      "no": 21,
+      "options": null,
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 15,
+      "source": "2022年浙江卷数学 第21题",
+      "stem": "如图，已知椭圆 $\\dfrac{x^2}{12}+y^2=1$。设 $A$，$B$ 是椭圆上异于 $P(0,1)$ 的两点，且点 $Q\\left(0,\\dfrac{1}{2}\\right)$ 在线段 $AB$ 上，直线 $PA$，$PB$ 分别交直线 $y=-\\dfrac{1}{2}x+3$ 于 $C$，$D$ 两点。（Ⅰ）求点 $P$ 到椭圆上点的距离的最大值；（Ⅱ）求 $|CD|$ 的最小值.",
+      "subject": "数学",
+      "tags": [
+        "解析几何"
+      ],
+      "type": "解答",
+      "year": 2022
+    },
+    {
+      "analysis": "（Ⅰ）$f'(x)=\\dfrac{2x-e}{2x^2}$，故 $f(x)$ 在 $\\left(0,\\dfrac{e}{2}\\right)$ 上递减，在 $\\left(\\dfrac{e}{2},+\\infty\\right)$ 上递增。（Ⅱ）切线过 $(a,b)$ 的条件化为方程 $\\dfrac{e}{2x}+\\ln x-b=f'(x)(x-a)$ 有 3 个不同根；设 $g(x)=\\dfrac{e}{2x}+\\ln x-f'(x)(x-a)$，分析其单调性与零点分布可得（ⅰ）（ⅱ）（见官方解析）。",
+      "answer": "（Ⅰ）$f(x)$ 的单调递减区间为 $\\left(0,\\dfrac{e}{2}\\right)$，单调递增区间为 $\\left(\\dfrac{e}{2},+\\infty\\right)$；（Ⅱ）证明见解析",
+      "id": "2022-ZJ-MATH-22",
+      "no": 22,
+      "options": null,
+      "paperId": "2022-zhejiang-math",
+      "province": "浙江",
+      "score": 15,
+      "source": "2022年浙江卷数学 第22题",
+      "stem": "设函数 $f(x)=\\dfrac{e}{2x}+\\ln x(x>0)$。（Ⅰ）求 $f(x)$ 的单调区间；（Ⅱ）已知 $a,b\\in\\mathbf{R}$，曲线 $y=f(x)$ 上不同的三点 $(x_1,f(x_1))$，$(x_2,f(x_2))$，$(x_3,f(x_3))$ 处的切线都经过点 $(a,b)$。证明：（ⅰ）若 $a>e$，则 $0<b-f(a)<\\dfrac{1}{2}\\left(\\dfrac{a}{e}-1\\right)$；（ⅱ）若 $0<a<e$，$x_1<x_2<x_3$，则 $\\dfrac{2}{e}+\\dfrac{e-a}{6e^2}<\\dfrac{1}{x_1}+\\dfrac{1}{x_3}<\\dfrac{2}{a}-\\dfrac{e-a}{6e^2}$。（注：$e=2.71828\\cdots$ 是自然对数的底数）",
+      "subject": "数学",
+      "tags": [
+        "函数",
+        "导数"
+      ],
+      "type": "解答",
+      "year": 2022
+    }
+  ]
+}

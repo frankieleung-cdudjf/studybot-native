@@ -238,9 +238,281 @@
       "subjective": 6,
       "totalScore": 150,
       "year": 2021
+    },
+    {
+      "answerNote": "答案与解析据 2024 年新高考I卷数学官方答案解析文件逐题核对；题干据试卷 PDF 渲染成图片后 RapidOCR 识别 + 逐页看图复核公式（分数、上下标、分式均与原图一致）；Q14 另用穷举验算 288/576=1/2；Q17(2) 答案取解析正文 AD=√3（答案行“3”为 √ 号提取丢失）。来源：图片 OCR + 复核，非 PDF 文本层直接提取。",
+      "bundled": true,
+      "count": 19,
+      "duration": 120,
+      "file": "2024-newgaokao1-math.json",
+      "id": "2024-newgaokao1-math",
+      "objective": 14,
+      "paperIndexIds": [
+        "2024-I-math-paper"
+      ],
+      "province": "新高考I卷",
+      "subject": "数学",
+      "subjective": 5,
+      "totalScore": 150,
+      "year": 2024
+    },
+    {
+      "answerNote": "答案与解析据 2024 年新高考II卷数学官方答案解析文件逐题核对；题干据试卷 PDF 渲染成图片后 RapidOCR 识别 + 逐页看图复核公式（分数、上下标、分式、方格表数字均与原图一致）；Q15(2) 含根号系数 $\\sqrt{2}b\\sin C=c\\sin2B$ 已按原图核对。来源：图片 OCR + 复核，非 PDF 文本层直接提取。",
+      "bundled": true,
+      "count": 19,
+      "duration": 120,
+      "file": "2024-newgaokao2-math.json",
+      "id": "2024-newgaokao2-math",
+      "objective": 14,
+      "paperIndexIds": [
+        "2024-II-math-paper"
+      ],
+      "province": "新高考II卷",
+      "subject": "数学",
+      "subjective": 5,
+      "totalScore": 150,
+      "year": 2024
+    },
+    {
+      "answerNote": "答案与解析据 2022 年新高考I卷数学官方答案解析文件逐题核对（答案 PDF 为图片型，渲染成图片后 RapidOCR 识别 + 逐页看图复核公式；Q21 另以两家公开解析交叉核对斜率 −1 与面积 16√2/9；Q22(2) 按答案图 p-09/p-10 全文复核）。来源：图片 OCR + 复核，非 PDF 文本层直接提取。",
+      "bundled": true,
+      "count": 22,
+      "duration": 120,
+      "file": "2022-newgaokao1-math.json",
+      "id": "2022-newgaokao1-math",
+      "objective": 16,
+      "paperIndexIds": [
+        "2022-I-math-paper"
+      ],
+      "province": "新高考I卷",
+      "subject": "数学",
+      "subjective": 6,
+      "totalScore": 150,
+      "year": 2022
+    },
+    {
+      "answerNote": "答案据 2026 年新高考I卷数学官方参考答案及评分建议逐题核对（答案 PDF 为图片型，渲染成图片后 RapidOCR 识别 + 看图复核；Q11 的 C3 圆心为 (0,√3) 已按原图核对，pdftotext 漏掉了根号；Q13 的 a 不唯一但 θ 与 f(2π/3) 唯一）。来源：图片 OCR + 复核，非 PDF 文本层直接提取。",
+      "bundled": true,
+      "count": 19,
+      "duration": 120,
+      "file": "2026-newgaokao1-math.json",
+      "id": "2026-newgaokao1-math",
+      "objective": 14,
+      "paperIndexIds": [
+        "2026-I-math-paper"
+      ],
+      "province": "新高考I卷",
+      "subject": "数学",
+      "subjective": 5,
+      "totalScore": 150,
+      "year": 2026
+    },
+    {
+      "answerNote": "答案据 2024 年北京卷数学官方答案解析逐题核对（答案 PDF 为文本型解析，关键数字与原卷图片 OCR 交叉复核；Q15 结论②经重算确认为错误——取 a_n=2^n、b_n=(-2)^n 时偶数项全相等，M 有无穷多个元素）。来源：图片 OCR + 官方解析复核，非 PDF 文本层直接提取。",
+      "bundled": true,
+      "count": 21,
+      "duration": 120,
+      "file": "2024-beijing-math.json",
+      "id": "2024-beijing-math",
+      "objective": 15,
+      "paperIndexIds": [
+        "2024-BJ-math-paper"
+      ],
+      "province": "北京",
+      "subject": "数学",
+      "subjective": 6,
+      "totalScore": 150,
+      "year": 2024
+    },
+    {
+      "answerNote": "答案据 2024 年天津卷数学官方答案解析逐题核对（答案 PDF 为文本型解析，关键数字与原卷图片 OCR 交叉复核；Q14 第一空经坐标重算确认为 4/3，解析排版中 4/3 与第二空 -5/18 的数字易混淆，已按重算结果入库；Q7 答案 D 由区间单调性重算确认）。来源：图片 OCR + 官方解析复核，非 PDF 文本层直接提取。",
+      "bundled": true,
+      "count": 20,
+      "duration": 120,
+      "file": "2024-tianjin-math.json",
+      "id": "2024-tianjin-math",
+      "objective": 15,
+      "paperIndexIds": [
+        "2024-TJ-math-paper"
+      ],
+      "province": "天津",
+      "subject": "数学",
+      "subjective": 5,
+      "totalScore": 150,
+      "year": 2024
+    },
+    {
+      "answerNote": "答案据 2022 年浙江卷数学官方参考答案逐题核对（试卷与答案 PDF 均渲染成图片后 RapidOCR 识别 + 看图复核公式；Q15 第二空经重算确认为 12/7，初算 9/5 有误已纠正；Q16 离心率 3√6/4 经联立重算确认）。来源：图片 OCR + 复核，非 PDF 文本层直接提取。",
+      "bundled": true,
+      "count": 22,
+      "duration": 120,
+      "file": "2022-zhejiang-math.json",
+      "id": "2022-zhejiang-math",
+      "objective": 17,
+      "paperIndexIds": [
+        "2022-ZJ-math-paper"
+      ],
+      "province": "浙江",
+      "subject": "数学",
+      "subjective": 5,
+      "totalScore": 150,
+      "year": 2022
+    },
+    {
+      "answerNote": "答案据 2022 年全国乙卷理科数学官方参考答案逐题核对（试卷与答案 PDF 均渲染成图片后 RapidOCR 识别 + 看图复核公式；Q5 的 |BF| 为定值 2 已按原图核对；Q15 的 ω=3、Q16 的 (1,e) 由定义重算确认）。来源：图片 OCR + 复核，非 PDF 文本层直接提取。",
+      "bundled": true,
+      "count": 23,
+      "duration": 120,
+      "file": "2022-yi-science-math.json",
+      "id": "2022-yi-science-math",
+      "objective": 16,
+      "paperIndexIds": [
+        "2022-YI-math-li-paper"
+      ],
+      "province": "全国乙卷",
+      "subject": "数学",
+      "subjective": 7,
+      "totalScore": 150,
+      "year": 2022
+    },
+    {
+      "answerNote": "答案据 2022 年全国甲卷理科数学官方参考答案逐题核对（试卷与答案 PDF 均渲染成图片后 RapidOCR 识别 + 看图复核公式；Q7 的 D 选项经重算确认为 B1D（非 BD）与平面 BB1C1C 的夹角 45°；Q10 斜率之积为 1/4（非 OCR 误读的 -1/4）；Q14 的 m=√3/3 按原图核对）。来源：图片 OCR + 复核，非 PDF 文本层直接提取。",
+      "bundled": true,
+      "count": 23,
+      "duration": 120,
+      "file": "2022-jia-science-math.json",
+      "id": "2022-jia-science-math",
+      "objective": 16,
+      "paperIndexIds": [
+        "2022-JIA-math-li-paper"
+      ],
+      "province": "全国甲卷",
+      "subject": "数学",
+      "subjective": 7,
+      "totalScore": 150,
+      "year": 2022
+    },
+    {
+      "answerNote": "答案据 2023 年全国甲卷文科数学官方参考答案逐题核对（试卷与答案 PDF 均渲染成图片后 RapidOCR 识别 + 看图复核公式；Q1 的 A 经重算确认，合版封面的“1.B”有误；Q18(2) 的高为 1 经坐标重算确认，非 A1C 的长度；Q21(2) 最小值 12-8√2 经参数化重算确认）。来源：图片 OCR + 复核，非 PDF 文本层直接提取。",
+      "bundled": true,
+      "count": 23,
+      "duration": 120,
+      "file": "2023-jia-math-wen.json",
+      "id": "2023-jia-math-wen",
+      "objective": 16,
+      "paperIndexIds": [
+        "2023-JIA-math-wen-paper"
+      ],
+      "province": "全国甲卷",
+      "subject": "数学",
+      "subjective": 7,
+      "totalScore": 150,
+      "year": 2023
+    },
+    {
+      "answerNote": "本卷本地无官方答案 PDF，答案全部由题重算核验（选择题逐项验算、多选题逐项判定、填空题代入验算、解答题按官方思路完整推导；Q3 的 k3=0.9 由举架高度累加关系 (0.5+k1+k2+k3)/4=0.725 推得；Q11 答案 CD 由坐标体积重算确认；Q19 直方图频率按原图读取）。来源：图片 OCR + 逐题重算复核，非 PDF 文本层直接提取。",
+      "bundled": true,
+      "count": 22,
+      "duration": 120,
+      "file": "2022-newgaokao2-math.json",
+      "id": "2022-newgaokao2-math",
+      "objective": 16,
+      "paperIndexIds": [
+        "2022-II-math-paper"
+      ],
+      "province": "新高考II卷",
+      "subject": "数学",
+      "subjective": 6,
+      "totalScore": 150,
+      "year": 2022
+    },
+    {
+      "answerNote": "答案与解析据 2025 年新高考I卷语文答案解析文件逐题核对；阅读题题干依托原卷材料，题干后标注“见原卷材料”；写作答案为参考范文。",
+      "bundled": true,
+      "count": 23,
+      "duration": 150,
+      "file": "2025-newgaokao1-chinese.json",
+      "id": "2025-newgaokao1-chinese",
+      "objective": 12,
+      "paperIndexIds": [
+        "2025-I-chinese-paper"
+      ],
+      "province": "新高考I卷",
+      "subject": "语文",
+      "subjective": 11,
+      "totalScore": 150,
+      "year": 2025
+    },
+    {
+      "answerNote": "答案与解析据 2025 年新高考II卷语文答案解析文件逐题核对；阅读题题干依托原卷材料，题干后标注“见原卷材料”；写作答案为参考范文。",
+      "bundled": true,
+      "count": 23,
+      "duration": 150,
+      "file": "2025-newgaokao2-chinese.json",
+      "id": "2025-newgaokao2-chinese",
+      "objective": 12,
+      "paperIndexIds": [
+        "2025-II-chinese-paper"
+      ],
+      "province": "新高考II卷",
+      "subject": "语文",
+      "subjective": 11,
+      "totalScore": 150,
+      "year": 2025
+    },
+    {
+      "answerNote": "答案与解析据 2024 年全国甲卷语文答案解析文件逐题核对；阅读题题干依托原卷材料，题干后标注“见原卷材料”；写作答案为参考范文（节录）。",
+      "bundled": true,
+      "count": 22,
+      "duration": 150,
+      "file": "2024-quanguojiajuan-chinese.json",
+      "id": "2024-quanguojiajuan-chinese",
+      "objective": 13,
+      "paperIndexIds": [
+        "2024-JIA-chinese-paper"
+      ],
+      "province": "全国甲卷",
+      "subject": "语文",
+      "subjective": 9,
+      "totalScore": 150,
+      "year": 2024
+    },
+    {
+      "answerNote": "答案与解析据 2024 年全国甲卷英语答案解析文件逐题核对；本套题不含听力（试卷与答案文件均无听力部分，听力 30 分未收录），总分按笔试部分 120 分计；阅读理解题干为原卷问题，短文见原卷；七选五、完形、语法填空题干为含空句；写作答案为参考范文。",
+      "bundled": true,
+      "count": 52,
+      "duration": 120,
+      "file": "2024-quanguojiajuan-english.json",
+      "id": "2024-quanguojiajuan-english",
+      "objective": 50,
+      "paperIndexIds": [
+        "2024-JIA-english-paper"
+      ],
+      "province": "全国甲卷",
+      "subject": "英语",
+      "subjective": 2,
+      "totalScore": 120,
+      "year": 2024
+    },
+    {
+      "answerNote": "答案与解析据 2024 年北京卷物理试卷.pdf 内嵌详解与 2024 年北京卷物理答案解析.pdf 逐题核对；含图题干已标注（见原卷图），公式与图示见原卷；第 15/16/18/19/20 题为多小问综合题，题内小问分值未单独公布，按整题分值计。",
+      "bundled": true,
+      "count": 20,
+      "duration": 90,
+      "file": "2024-beijing-physics.json",
+      "id": "2024-beijing-physics",
+      "objective": 14,
+      "paperIndexIds": [
+        "2024-BJ-physics-paper"
+      ],
+      "province": "北京卷",
+      "subject": "物理",
+      "subjective": 6,
+      "totalScore": 100,
+      "year": 2024
     }
   ],
-  "totalQuestions": 442,
+  "totalQuestions": 815,
   "updatedAt": "2026-12-11",
-  "version": 3
+  "version": 4
 }
