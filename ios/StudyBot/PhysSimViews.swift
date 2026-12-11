@@ -358,6 +358,26 @@ struct PhysGenericView: View {
         case "standing-wave": return [("波长 λ = 2L/n", "\(formatNumber(2 * p("L") / max(p("n"), 1))) m")]
         case "buoyancy": return [("浮力 F = ρgV", "\(formatNumber(p("rho") * 9.8 * p("V"))) N")]
         case "pressure": return [("压强 p = F/S", "\(formatNumber(p("F") / max(p("S"), 0.01))) Pa")]
+        // v9.2 新增仿真读数
+        case "freefall":
+            let h = p("h")
+            return [("落地时间 t = √(2h/g)", "\(formatNumber(sqrt(2 * h / 9.8))) s"), ("落地速度 v = √(2gh)", "\(formatNumber(sqrt(2 * 9.8 * h))) m/s")]
+        case "uniformly-acc":
+            return [("2 s 后速度 v = v₀+at", "\(formatNumber(p("v0") + p("a") * 2)) m/s"), ("2 s 内位移 x = v₀t+½at²", "\(formatNumber(p("v0") * 2 + 0.5 * p("a") * 4)) m")]
+        case "friction": return [("滑动摩擦力 f = μN", "\(formatNumber(p("mu") * p("N"))) N")]
+        case "hooke": return [("弹簧弹力 F = kx", "\(formatNumber(p("k") * p("x"))) N")]
+        case "mech-energy": return [("落地速度 v = √(2gh)", "\(formatNumber(sqrt(2 * 9.8 * p("h")))) m/s"), ("机械能 E = mgh", "\(formatNumber(p("m") * 9.8 * p("h"))) J")]
+        case "momentum-theorem": return [("冲量 I = Ft", "\(formatNumber(p("F") * p("t"))) N·s"), ("动量变化 Δp = Ft", "\(formatNumber(p("F") * p("t"))) kg·m/s")]
+        case "harmonic": return [("周期 T = 2π/ω", "\(formatNumber(2 * Double.pi / max(p("w"), 0.01))) s"), ("振幅 A", "\(formatNumber(p("A"))) m")]
+        case "interference": return [("条纹间距 Δx = Lλ/d（L=1 m）", "\(formatNumber(p("lam") / p("d") / 1000)) mm")]
+        case "doppler": return [("接收频率 f′ = f·v/(v−vₛ)（v=340 m/s）", "\(formatNumber(p("f") * 340 / max(340 - p("vs"), 1))) Hz")]
+        case "ideal-gas": return [("pV = nRT", "\(formatNumber(p("n") * 8.31 * p("T"))) J")]
+        case "thermo1": return [("内能变化 ΔU = Q+W", "\(formatNumber(p("Q") + p("W"))) J")]
+        case "series": return [("总电阻 R = R₁+R₂", "\(formatNumber(p("R1") + p("R2"))) Ω")]
+        case "parallel": return [("总电阻 R = R₁R₂/(R₁+R₂)", "\(formatNumber(p("R1") * p("R2") / max(p("R1") + p("R2"), 0.01))) Ω")]
+        case "transformer": return [("副边电压 U₂ = 220·n₂/n₁", "\(formatNumber(220 * p("n2") / max(p("n1"), 1))) V")]
+        case "ac": return [("周期 T = 1/f", "\(formatNumber(1 / max(p("f"), 0.01))) s"), ("有效值 U = Uₘ/√2", "\(formatNumber(p("Um") / sqrt(2))) V")]
+        case "decay": return [("剩余比例 N/N₀ = (1/2)^(t/T)", "\(formatNumber(pow(0.5, p("t") / max(p("T"), 0.01)) * 100))%")]
         default: return params.map { ("\($0.key)", formatNumber($0.value)) }.sorted { $0.0 < $1.0 }
         }
     }
@@ -367,20 +387,108 @@ struct PhysGenericView: View {
             TimelineView(.animation) { timeline in
                 Canvas { ctx, size in
                     let t = timeline.date.timeIntervalSinceReferenceDate
-                    let freq = max(abs(params.values.first ?? 1), 0.2)
-                    var path = Path()
-                    for i in 0...120 {
-                        let x = Double(i) / 120 * Double(size.width)
-                        let y = size.height / 2 + sin(x / size.width * Double.pi * 2 * freq + t * 2) * 34
-                        if i == 0 { path.move(to: CGPoint(x: x, y: y)) } else { path.addLine(to: CGPoint(x: x, y: y)) }
+                    let sim = model.data.sim ?? ""
+                    // v9.2：按 sim 分发专属场景，不再所有模型共用一条正弦波
+                    switch sim {
+                    case "freefall", "mech-energy":
+                        // 自由落体：小球从高度 h 处下落，落地时间由读数给出
+                        let h = params["h"] ?? 20
+                        let groundY = size.height - 20
+                        var ground = Path()
+                        ground.move(to: CGPoint(x: 8, y: groundY)); ground.addLine(to: CGPoint(x: size.width - 8, y: groundY))
+                        ctx.stroke(ground, with: .color(.secondary), lineWidth: 2)
+                        let fallT = sqrt(2 * h / 9.8)
+                        let tt = t.truncatingRemainder(dividingBy: max(fallT, 0.1))
+                        let fallen = 0.5 * 9.8 * tt * tt
+                        let scaleY = (size.height - 50) / CGFloat(max(h, 1))
+                        let by = 24 + CGFloat(min(fallen, h)) * scaleY
+                        ctx.fill(Path(ellipseIn: CGRect(x: size.width / 2 - 8, y: by - 8, width: 16, height: 16)), with: .color(.red))
+                        var trail = Path()
+                        trail.move(to: CGPoint(x: size.width / 2, y: 24)); trail.addLine(to: CGPoint(x: size.width / 2, y: by))
+                        ctx.stroke(trail, with: .color(.blue), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
+                        ctx.draw(Text("h = \(formatNumber(h)) m · t = \(formatNumber(tt)) s / 落地 \(formatNumber(fallT)) s").font(.caption),
+                                 at: CGPoint(x: size.width / 2, y: 14))
+                    case "uniformly-acc", "friction":
+                        // 小车在轨道上加速 / 受摩擦减速示意
+                        let a = params["a"] ?? params["mu"] ?? 2
+                        let x = 30 + CGFloat((t * 12 * max(a, 0.2)).truncatingRemainder(dividingBy: Double(size.width - 100)))
+                        let ty = size.height / 2
+                        var track = Path()
+                        track.move(to: CGPoint(x: 12, y: ty + 22)); track.addLine(to: CGPoint(x: size.width - 12, y: ty + 22))
+                        ctx.stroke(track, with: .color(.secondary), lineWidth: 2)
+                        ctx.fill(Path(CGRect(x: x, y: ty - 18, width: 52, height: 18)), with: .color(.blue))
+                        drawArrow(&ctx, from: CGPoint(x: x + 52, y: ty - 9), to: CGPoint(x: x + 52 + CGFloat(14 + a * 8), y: ty - 9), color: .red)
+                        ctx.draw(Text(sim == "friction" ? "摩擦力与运动方向相反" : "匀加速：v 随时间均匀增大").font(.caption),
+                                 at: CGPoint(x: size.width / 2, y: 14))
+                    case "hooke", "harmonic":
+                        // 弹簧振子：弹簧伸缩 + 振子往复运动
+                        let amp = CGFloat((params["A"] ?? params["x"] ?? 0.2) * 40)
+                        let off = sin(t * 2) * amp
+                        let cx = size.width / 2 + off
+                        var spring = Path()
+                        spring.move(to: CGPoint(x: 16, y: size.height / 2))
+                        for i in 0...8 {
+                            let sx = 16 + CGFloat(i) * (cx - 16 - 20) / 8
+                            let sy = size.height / 2 + (i % 2 == 0 ? -12 : 12)
+                            spring.addLine(to: CGPoint(x: sx, y: sy))
+                        }
+                        spring.addLine(to: CGPoint(x: cx - 20, y: size.height / 2))
+                        ctx.stroke(spring, with: .color(.secondary), lineWidth: 2)
+                        ctx.fill(Path(CGRect(x: cx - 20, y: size.height / 2 - 18, width: 40, height: 36)), with: .color(.blue))
+                        ctx.draw(Text("弹簧振子：F = −kx，x 随时间正弦变化").font(.caption), at: CGPoint(x: size.width / 2, y: 14))
+                    case "series", "parallel", "transformer", "ac":
+                        // 电路：电源 + 电阻 + 电流点流动
+                        let x0: CGFloat = 30, x1 = size.width - 30, y0: CGFloat = 40, y1 = size.height - 40
+                        var rect = Path()
+                        rect.move(to: CGPoint(x: x0, y: y0)); rect.addLine(to: CGPoint(x: x1, y: y0))
+                        rect.addLine(to: CGPoint(x: x1, y: y1)); rect.addLine(to: CGPoint(x: x0, y: y1)); rect.closeSubpath()
+                        ctx.stroke(rect, with: .color(.primary), lineWidth: 2)
+                        ctx.fill(Path(CGRect(x: (x0 + x1) / 2 - 22, y: y0 - 6, width: 44, height: 12)), with: .color(.orange))
+                        ctx.draw(Text("R").font(.caption.bold()), at: CGPoint(x: (x0 + x1) / 2, y: y0 + 20))
+                        for k in 0..<5 {
+                            let s = (t * 50 + Double(k) * 50).truncatingRemainder(dividingBy: 300)
+                            ctx.fill(Path(ellipseIn: CGRect(x: x0 + CGFloat(s) * (x1 - x0) / 300 - 3, y: y0 - 3, width: 6, height: 6)), with: .color(.blue))
+                        }
+                        ctx.draw(Text(sim == "series" ? "串联：电流处处相等" : sim == "parallel" ? "并联：各支路电压相等" : sim == "transformer" ? "变压器：U₁/U₂=n₁/n₂" : "交流电：u=Uₘ·sin(ωt)").font(.caption),
+                                 at: CGPoint(x: size.width / 2, y: 14))
+                    case "pv", "adiabatic", "carnot", "ideal-gas", "thermo1":
+                        // 气缸活塞：活塞随参数移动，气体分子运动
+                        let px0 = size.width / 2 - 60
+                        let py = 40 + CGFloat((params["V"] ?? params["n"] ?? 1) * 8)
+                        ctx.stroke(Path(CGRect(x: px0, y: 34, width: 120, height: 96)), with: .color(.secondary), lineWidth: 2)
+                        ctx.fill(Path(CGRect(x: px0, y: py, width: 120, height: 8)), with: .color(.gray))
+                        for k in 0..<5 {
+                            let mx = px0 + 14 + CGFloat((k * 19) % 92) + CGFloat(sin(t * 2 + Double(k))) * 3
+                            let my = py + 16 + CGFloat((k * 11) % 50)
+                            ctx.fill(Path(ellipseIn: CGRect(x: mx - 4, y: my - 4, width: 8, height: 8)), with: .color(.blue))
+                        }
+                        ctx.draw(Text("气缸 · 活塞").font(.caption), at: CGPoint(x: size.width / 2, y: 14))
+                    case "decay":
+                        // 衰变：剩余核数柱形随时间指数衰减
+                        for i in 0..<6 {
+                            let frac = pow(0.5, Double(i))
+                            let hgt = CGFloat(frac) * 90
+                            let x = size.width / 2 - 90 + CGFloat(i) * 32
+                            ctx.fill(Path(CGRect(x: x, y: size.height - 30 - hgt, width: 22, height: hgt)), with: .color(.blue))
+                            ctx.draw(Text("\(i)T").font(.caption2), at: CGPoint(x: x + 11, y: size.height - 18))
+                        }
+                        ctx.draw(Text("每过一个半衰期，剩余核数减半").font(.caption), at: CGPoint(x: size.width / 2, y: 14))
+                    default:
+                        let freq = max(abs(params.values.first ?? 1), 0.2)
+                        var path = Path()
+                        for i in 0...120 {
+                            let x = Double(i) / 120 * Double(size.width)
+                            let y = size.height / 2 + sin(x / size.width * Double.pi * 2 * freq + t * 2) * 34
+                            if i == 0 { path.move(to: CGPoint(x: x, y: y)) } else { path.addLine(to: CGPoint(x: x, y: y)) }
+                        }
+                        ctx.stroke(path, with: .color(.blue), lineWidth: 2)
+                        // 运动质点
+                        let px = (t * 30 * freq).truncatingRemainder(dividingBy: Double(size.width))
+                        let py = size.height / 2 + sin(px / size.width * Double.pi * 2 * freq + t * 2) * 34
+                        ctx.fill(Path(ellipseIn: CGRect(x: px - 7, y: py - 7, width: 14, height: 14)), with: .color(.red))
+                        ctx.draw(Text("动态画布：波形与质点随参数实时变化").font(.caption),
+                                 at: CGPoint(x: size.width / 2, y: size.height - 10))
                     }
-                    ctx.stroke(path, with: .color(.blue), lineWidth: 2)
-                    // 运动质点
-                    let px = (t * 30 * freq).truncatingRemainder(dividingBy: Double(size.width))
-                    let py = size.height / 2 + sin(px / size.width * Double.pi * 2 * freq + t * 2) * 34
-                    ctx.fill(Path(ellipseIn: CGRect(x: px - 7, y: py - 7, width: 14, height: 14)), with: .color(.red))
-                    ctx.draw(Text("动态画布：波形与质点随参数实时变化").font(.caption),
-                             at: CGPoint(x: size.width / 2, y: size.height - 10))
                 }
             }
             .frame(height: 150)

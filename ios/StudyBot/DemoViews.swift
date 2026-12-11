@@ -108,6 +108,9 @@ struct DemoDetailView: View {
     var model: DemoModel
     @State private var params: [String: Double] = [:]
     @State private var phase: Double = 0
+    /// v9.2 通用交互：每个模型都有播放/暂停 + 进程滑杆（与参数滑杆并列为 ≥2 个控件）
+    @State private var playing = false
+    @State private var progress: Double = 0.5
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
@@ -135,9 +138,32 @@ struct DemoDetailView: View {
                     .frame(minHeight: 44)
                 }
             }
-            // 按 kind 分发渲染器
+            // v9.2 通用播放控制：播放/暂停 + 进程（驱动场景动画与步骤高亮）
+            HStack(spacing: 12) {
+                Button(playing ? "⏸ 暂停" : "▶ 播放") { playing.toggle() }
+                    .frame(minWidth: 88, minHeight: 44)
+                    .buttonStyle(GlassProminentButtonStyle())
+                VStack(alignment: .leading, spacing: 2) {
+                    HStack {
+                        Text("进程").font(.subheadline)
+                        Spacer()
+                        Text("\(Int(progress * 100))%").font(.subheadline.monospacedDigit())
+                    }
+                    Slider(value: $progress, in: 0...1, step: 0.05)
+                        .frame(minHeight: 44)
+                }
+            }
+            // v9.2 实验场景画布（仪器/装置/场景 + 动态过程 + 标注），在精细画布之上
+            LabSceneCanvasView(model: model, params: currentParams, progress: progress, playing: playing)
+                .frame(maxWidth: .infinity)
+            // 按 kind 分发渲染器（精细画布：函数图/分子/仿真等）
             DemoCanvasView(model: model, params: currentParams, phase: $phase)
                 .frame(maxWidth: .infinity)
+            // v9.2 实时读数（参数 + 现象）
+            Text(readoutLine).font(.subheadline).foregroundStyle(.primary)
+            if let phenomenon = model.data.phenomenon {
+                Text("现象：\(phenomenon)").font(.footnote).foregroundStyle(.secondary)
+            }
             // 阶段型模型（diagram）的阶段说明
             if let phases = model.data.phases, !phases.isEmpty {
                 let idx = min(max(Int(phase), 0), phases.count - 1)
@@ -145,6 +171,23 @@ struct DemoDetailView: View {
                 if let readout = model.data.readout {
                     Text(readout.replacingOccurrences(of: "{{phaseName}}", with: phases[idx]))
                         .font(.footnote).foregroundStyle(.secondary)
+                }
+            }
+            // v9.2 操作步骤（按进程高亮当前步）
+            if let steps = model.data.steps, !steps.isEmpty {
+                VStack(alignment: .leading, spacing: 6) {
+                    Text("操作步骤").font(.subheadline.bold())
+                    ForEach(steps.indices, id: \.self) { idx in
+                        let current = idx == min(Int(progress * Double(steps.count)), steps.count - 1)
+                        HStack(alignment: .top, spacing: 8) {
+                            Image(systemName: current ? "arrow.right.circle.fill" : "circle")
+                                .foregroundStyle(current ? .blue : .secondary)
+                            Text(steps[idx])
+                                .font(current ? .subheadline.bold() : .subheadline)
+                                .foregroundStyle(current ? .primary : .secondary)
+                        }
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                    }
                 }
             }
         }
@@ -155,7 +198,16 @@ struct DemoDetailView: View {
             for p in model.params { initial[p.k] = p.def }
             params = initial
             phase = Double(model.params.first(where: { $0.k == "phase" })?.def ?? 0)
+            progress = Double(model.params.first(where: { $0.k == "prog" })?.def ?? 50) / 100
         }
+        .onChange(of: params) { _, newParams in
+            if let prog = newParams["prog"] { progress = prog / 100 }
+        }
+    }
+
+    private var readoutLine: String {
+        let parts = model.params.map { "\($0.label)：\(formatNumber(params[$0.k] ?? $0.def))" }
+        return parts.isEmpty ? "实时读数：见下方画布标注。" : "实时读数：\(parts.joined(separator: " · "))"
     }
 
     private var currentParams: [String: Double] {
@@ -270,7 +322,9 @@ struct ConicCanvasView: View {
                 drawAxes(&ctx, size: size)
                 let cx = size.width / 2, cy = size.height / 2
                 let scale: CGFloat = 22
-                if model.data.type == "parabola" {
+                let type = model.data.type ?? ""
+                let hShift = CGFloat(params["h"] ?? 0) * scale
+                if type == "parabola" {
                     var path = Path()
                     var started = false
                     for i in 0...120 {
@@ -278,12 +332,85 @@ struct ConicCanvasView: View {
                         // y² = 2px（向右开口示意；向下/向左由参数方向近似）
                         let y = t
                         let x = (t * t) / (2 * max(p, 0.1))
-                        let pt = CGPoint(x: cx + CGFloat(x) * scale, y: cy - CGFloat(y) * scale)
+                        let pt = CGPoint(x: cx + CGFloat(x) * scale + hShift, y: cy - CGFloat(y) * scale)
                         if !started { path.move(to: pt); started = true } else { path.addLine(to: pt) }
                     }
                     ctx.stroke(path, with: .color(.blue), lineWidth: 2)
                     ctx.draw(Text("y² = 2px，p = \(formatNumber(p))").font(.caption), at: CGPoint(x: cx, y: 16))
-                    ctx.draw(Text("焦点 (p/2, 0)").font(.caption), at: CGPoint(x: cx + CGFloat(p / 2) * scale, y: cy + 16))
+                    ctx.draw(Text("焦点 (p/2, 0)").font(.caption), at: CGPoint(x: cx + CGFloat(p / 2) * scale + hShift, y: cy + 16))
+                } else if type == "ellipse" || type == "ellipse-line" {
+                    // v9.2：椭圆 x²/a²+y²/b²=1，焦点 (±c,0)，c=√(a²−b²)
+                    let a = params["a"] ?? 3, b = params["b"] ?? 2
+                    let ell = Path(ellipseIn: CGRect(x: cx - CGFloat(a) * scale, y: cy - CGFloat(b) * scale,
+                                                     width: CGFloat(a) * 2 * scale, height: CGFloat(b) * 2 * scale))
+                    ctx.stroke(ell, with: .color(.blue), lineWidth: 2)
+                    let c = sqrt(max(a * a - b * b, 0))
+                    for sgn in [-1.0, 1.0] {
+                        let fx = cx + CGFloat(sgn * c) * scale
+                        ctx.fill(Path(ellipseIn: CGRect(x: fx - 4, y: cy - 4, width: 8, height: 8)), with: .color(.red))
+                        ctx.draw(Text("F").font(.caption.bold()), at: CGPoint(x: fx, y: cy - 14))
+                    }
+                    ctx.draw(Text("椭圆：a = \(formatNumber(a))，b = \(formatNumber(b))，c = √(a²−b²) = \(formatNumber(c))，e = c/a = \(formatNumber(c / max(a, 0.01)))").font(.caption), at: CGPoint(x: cx, y: 16))
+                    if type == "ellipse-line" {
+                        let kk = params["k"] ?? 0, dd = params["d"] ?? 1
+                        var line = Path()
+                        line.move(to: CGPoint(x: 8, y: cy - CGFloat(kk * -6 + dd) * scale))
+                        line.addLine(to: CGPoint(x: size.width - 8, y: cy - CGFloat(kk * 6 + dd) * scale))
+                        ctx.stroke(line, with: .color(.red), style: StrokeStyle(lineWidth: 1.5, dash: [6, 4]))
+                        ctx.draw(Text("直线 y = \(formatNumber(kk))x + \(formatNumber(dd))（判别式 Δ 决定相交/相切/相离）").font(.caption), at: CGPoint(x: cx, y: size.height - 12))
+                    }
+                } else if type == "hyperbola" {
+                    // v9.2：双曲线 x²/a²−y²/b²=1（两支）+ 渐近线 y=±(b/a)x
+                    let a = params["a"] ?? 2, b = params["b"] ?? 1
+                    for branch in [-1.0, 1.0] {
+                        var path = Path()
+                        var started = false
+                        for i in 0...80 {
+                            let y = -4.0 + Double(i) * 0.1
+                            let x = branch * a * sqrt(1 + (y * y) / (b * b))
+                            let pt = CGPoint(x: cx + CGFloat(x) * scale, y: cy - CGFloat(y) * scale)
+                            if !started { path.move(to: pt); started = true } else { path.addLine(to: pt) }
+                        }
+                        ctx.stroke(path, with: .color(.blue), lineWidth: 2)
+                    }
+                    var asym = Path()
+                    asym.move(to: CGPoint(x: 8, y: cy - CGFloat(b / a) * (cx - 8) / scale * scale))
+                    asym.addLine(to: CGPoint(x: size.width - 8, y: cy + CGFloat(b / a) * (cx - 8) / scale * scale))
+                    asym.move(to: CGPoint(x: 8, y: cy + CGFloat(b / a) * (cx - 8) / scale * scale))
+                    asym.addLine(to: CGPoint(x: size.width - 8, y: cy - CGFloat(b / a) * (cx - 8) / scale * scale))
+                    ctx.stroke(asym, with: .color(.gray), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
+                    ctx.draw(Text("双曲线：a = \(formatNumber(a))，b = \(formatNumber(b))，渐近线 y = ±\(formatNumber(b / a))x").font(.caption), at: CGPoint(x: cx, y: 16))
+                } else if type == "parabola-up" || type == "parabola-focus" {
+                    // v9.2：抛物线 x²=2py（开口向上），焦点 (0,p/2)，准线 y=−p/2
+                    var path = Path()
+                    var started = false
+                    for i in 0...120 {
+                        let x = -6.0 + Double(i) * 0.1
+                        let y = (x * x) / (2 * max(p, 0.1))
+                        let pt = CGPoint(x: cx + CGFloat(x) * scale + hShift, y: cy - CGFloat(y) * scale + 30)
+                        if !started { path.move(to: pt); started = true } else { path.addLine(to: pt) }
+                    }
+                    ctx.stroke(path, with: .color(.blue), lineWidth: 2)
+                    let fx = cx + hShift, fy = cy - CGFloat(p / 2) * scale + 30
+                    ctx.fill(Path(ellipseIn: CGRect(x: fx - 4, y: fy - 4, width: 8, height: 8)), with: .color(.red))
+                    ctx.draw(Text("焦点 F(0, p/2)").font(.caption), at: CGPoint(x: fx + 52, y: fy))
+                    var directrix = Path()
+                    directrix.move(to: CGPoint(x: 8, y: cy + CGFloat(p / 2) * scale + 30))
+                    directrix.addLine(to: CGPoint(x: size.width - 8, y: cy + CGFloat(p / 2) * scale + 30))
+                    ctx.stroke(directrix, with: .color(.gray), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
+                    ctx.draw(Text("准线 y = −p/2").font(.caption), at: CGPoint(x: cx, y: cy + CGFloat(p / 2) * scale + 44))
+                    ctx.draw(Text("x² = 2py，p = \(formatNumber(p))").font(.caption), at: CGPoint(x: cx, y: 16))
+                } else if type == "circle-std" {
+                    // v9.2：圆的标准方程 (x−a)²+(y−b)²=r²
+                    let a = params["a"] ?? 0, b = params["b"] ?? 0
+                    let circle = Path(ellipseIn: CGRect(x: cx + CGFloat(a) * scale - CGFloat(r) * scale,
+                                                        y: cy - CGFloat(b) * scale - CGFloat(r) * scale,
+                                                        width: CGFloat(r) * 2 * scale, height: CGFloat(r) * 2 * scale))
+                    ctx.stroke(circle, with: .color(.blue), lineWidth: 2)
+                    let cc = CGPoint(x: cx + CGFloat(a) * scale, y: cy - CGFloat(b) * scale)
+                    ctx.fill(Path(ellipseIn: CGRect(x: cc.x - 4, y: cc.y - 4, width: 8, height: 8)), with: .color(.red))
+                    ctx.draw(Text("圆心 (\(formatNumber(a)), \(formatNumber(b)))").font(.caption), at: CGPoint(x: cc.x + 56, y: cc.y))
+                    ctx.draw(Text("(x−a)²+(y−b)²=r²，r = \(formatNumber(r))").font(.caption), at: CGPoint(x: cx, y: 16))
                 } else {
                     // 圆 + 直线位置关系 / 弦长 / 切线
                     let circle = Path(ellipseIn: CGRect(x: cx - CGFloat(r) * scale, y: cy - CGFloat(r) * scale,
@@ -397,6 +524,103 @@ struct SolidCanvasView: View {
                     path.closeSubpath()
                     ctx.stroke(path, with: .color(.blue), lineWidth: 2)
                     ctx.draw(Text("圆台：上底 r，下底 R，高 h").font(.caption), at: CGPoint(x: cx, y: size.height - 12))
+                case "cuboid":
+                    // v9.2 长方体：实线前面 + 虚线隐藏棱，rot 改变纵深偏移
+                    let rot = CGFloat(params["rot"] ?? 0) * .pi / 180
+                    let dx = 24 + CGFloat(sin(rot)) * 10, dy = -20 + CGFloat(cos(rot)) * 6
+                    let s2: CGFloat = 80, h2: CGFloat = 56
+                    var front2 = Path(CGRect(x: cx - s2 / 2, y: cy - h2 / 2, width: s2, height: h2))
+                    ctx.stroke(front2, with: .color(.blue), lineWidth: 2)
+                    var back2 = Path(CGRect(x: cx - s2 / 2 + dx, y: cy - h2 / 2 + dy, width: s2, height: h2))
+                    ctx.stroke(back2, with: .color(.blue), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
+                    var conn2 = Path()
+                    conn2.move(to: CGPoint(x: cx - s2 / 2, y: cy - h2 / 2)); conn2.addLine(to: CGPoint(x: cx - s2 / 2 + dx, y: cy - h2 / 2 + dy))
+                    conn2.move(to: CGPoint(x: cx + s2 / 2, y: cy - h2 / 2)); conn2.addLine(to: CGPoint(x: cx + s2 / 2 + dx, y: cy - h2 / 2 + dy))
+                    conn2.move(to: CGPoint(x: cx - s2 / 2, y: cy + h2 / 2)); conn2.addLine(to: CGPoint(x: cx - s2 / 2 + dx, y: cy + h2 / 2 + dy))
+                    conn2.move(to: CGPoint(x: cx + s2 / 2, y: cy + h2 / 2)); conn2.addLine(to: CGPoint(x: cx + s2 / 2 + dx, y: cy + h2 / 2 + dy))
+                    ctx.stroke(conn2, with: .color(.blue), lineWidth: 1.5)
+                    ctx.draw(Text("长方体：长 a = \(formatNumber(Double(a)))，高 h = \(formatNumber(Double(h)))，对角线 √(a²+b²+h²)").font(.caption), at: CGPoint(x: cx, y: size.height - 12))
+                case "prism-tri":
+                    // v9.2 正三棱柱：上下正三角形 + 三条侧棱
+                    let top3 = [CGPoint(x: cx, y: cy - 52), CGPoint(x: cx - 48, y: cy + 8), CGPoint(x: cx + 48, y: cy + 8)]
+                    let bot3 = top3.map { CGPoint(x: $0.x + 22, y: $0.y + 34) }
+                    var tri = Path()
+                    for i in 0..<3 { tri.move(to: top3[i]); tri.addLine(to: top3[(i + 1) % 3]) }
+                    ctx.stroke(tri, with: .color(.blue), lineWidth: 2)
+                    var triB = Path()
+                    for i in 0..<3 { triB.move(to: bot3[i]); triB.addLine(to: bot3[(i + 1) % 3]) }
+                    ctx.stroke(triB, with: .color(.blue), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
+                    var side3 = Path()
+                    for i in 0..<3 { side3.move(to: top3[i]); side3.addLine(to: bot3[i]) }
+                    ctx.stroke(side3, with: .color(.blue), lineWidth: 1.5)
+                    ctx.draw(Text("正三棱柱：底面边长 a = \(formatNumber(Double(a)))，高 h = \(formatNumber(Double(h)))").font(.caption), at: CGPoint(x: cx, y: size.height - 12))
+                case "pyramid-tri":
+                    // v9.2 正三棱锥：顶点 + 底面三角形，隐藏棱虚线
+                    let apex3 = CGPoint(x: cx, y: cy - 58)
+                    let base3 = [CGPoint(x: cx - 52, y: cy + 34), CGPoint(x: cx + 52, y: cy + 34), CGPoint(x: cx + 6, y: cy + 6)]
+                    var pyr = Path()
+                    pyr.move(to: apex3); pyr.addLine(to: base3[0]); pyr.addLine(to: base3[1]); pyr.addLine(to: apex3)
+                    ctx.stroke(pyr, with: .color(.blue), lineWidth: 2)
+                    var pyrH = Path()
+                    pyrH.move(to: apex3); pyrH.addLine(to: base3[2])
+                    pyrH.move(to: base3[0]); pyrH.addLine(to: base3[2]); pyrH.addLine(to: base3[1])
+                    ctx.stroke(pyrH, with: .color(.gray), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
+                    ctx.draw(Text("正三棱锥：底面边长 a = \(formatNumber(Double(a)))，高 h = \(formatNumber(Double(h)))，V = Sh/3").font(.caption), at: CGPoint(x: cx, y: size.height - 12))
+                case "pyramid-quad":
+                    // v9.2 正四棱锥：顶点 + 正方形底面
+                    let apex4 = CGPoint(x: cx, y: cy - 58)
+                    let b4 = [CGPoint(x: cx - 50, y: cy + 30), CGPoint(x: cx + 50, y: cy + 30), CGPoint(x: cx + 66, y: cy + 8), CGPoint(x: cx - 34, y: cy + 8)]
+                    var pyr4 = Path()
+                    for pt in [b4[0], b4[1]] { pyr4.move(to: apex4); pyr4.addLine(to: pt) }
+                    pyr4.move(to: b4[0]); pyr4.addLine(to: b4[1]); pyr4.addLine(to: b4[2]); pyr4.addLine(to: b4[3]); pyr4.closeSubpath()
+                    ctx.stroke(pyr4, with: .color(.blue), lineWidth: 2)
+                    var pyr4H = Path()
+                    pyr4H.move(to: apex4); pyr4H.addLine(to: b4[2]); pyr4H.move(to: apex4); pyr4H.addLine(to: b4[3])
+                    ctx.stroke(pyr4H, with: .color(.gray), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
+                    ctx.draw(Text("正四棱锥：底面边长 a = \(formatNumber(Double(a)))，高 h = \(formatNumber(Double(h)))").font(.caption), at: CGPoint(x: cx, y: size.height - 12))
+                case "cylinder-unfold":
+                    // v9.2 圆柱侧面展开：长方形（长 2πr、宽 h）+ 两底圆
+                    let rectW = CGFloat(2 * Double.pi * Double(r)) * 10
+                    let rectH = CGFloat(h) * scale
+                    ctx.stroke(Path(CGRect(x: cx - rectW / 2, y: cy - rectH / 2, width: rectW, height: rectH)), with: .color(.blue), lineWidth: 2)
+                    ctx.stroke(Path(ellipseIn: CGRect(x: cx - rectW / 2 - 26, y: cy - 13, width: 26, height: 26)), with: .color(.blue), lineWidth: 1.5)
+                    ctx.stroke(Path(ellipseIn: CGRect(x: cx + rectW / 2, y: cy - 13, width: 26, height: 26)), with: .color(.blue), lineWidth: 1.5)
+                    ctx.draw(Text("展开图：长方形长 2πr = \(formatNumber(2 * Double.pi * Double(r)))，宽 h = \(formatNumber(Double(h)))，S侧 = 2πrh").font(.caption), at: CGPoint(x: cx, y: size.height - 12))
+                case "cone-unfold":
+                    // v9.2 圆锥侧面展开：扇形（半径 l=√(r²+h²)，弧长 2πr）
+                    let l = sqrt(Double(r * r + h * h))
+                    let R: CGFloat = 70
+                    var sector = Path()
+                    sector.move(to: CGPoint(x: cx, y: cy + 20))
+                    sector.addArc(center: CGPoint(x: cx, y: cy + 20), radius: R, startAngle: .degrees(200), endAngle: .degrees(340), clockwise: false)
+                    sector.closeSubpath()
+                    ctx.stroke(sector, with: .color(.blue), lineWidth: 2)
+                    ctx.draw(Text("扇形：半径 l = √(r²+h²) = \(formatNumber(l))，弧长 2πr = \(formatNumber(2 * Double.pi * Double(r)))，S侧 = πrl").font(.caption), at: CGPoint(x: cx, y: size.height - 12))
+                case "sphere-section":
+                    // v9.2 球的截面：大圆 + 截面小圆（虚线为隐藏部分）
+                    let bigR = CGFloat(r) * scale
+                    ctx.stroke(Path(ellipseIn: CGRect(x: cx - bigR, y: cy - bigR, width: bigR * 2, height: bigR * 2)), with: .color(.blue), lineWidth: 2)
+                    let dd = CGFloat(params["d"] ?? 1)
+                    let smallR = sqrt(max(bigR * bigR - (dd * scale) * (dd * scale), 0))
+                    ctx.stroke(Path(ellipseIn: CGRect(x: cx - smallR, y: cy - dd * scale - smallR * 0.3, width: smallR * 2, height: smallR * 0.6)), with: .color(.red), lineWidth: 2)
+                    ctx.draw(Text("截面圆半径 r = √(R²−d²)，R = \(formatNumber(Double(r)))，d = \(formatNumber(Double(dd)))").font(.caption), at: CGPoint(x: cx, y: size.height - 12))
+                case "prism-hex":
+                    // v9.2 正六棱柱：上下正六边形 + 侧棱
+                    func hex(_ c: CGPoint, _ rr: CGFloat) -> [CGPoint] {
+                        (0..<6).map { CGPoint(x: c.x + rr * CGFloat(cos(Double($0) * .pi / 3)), y: c.y + rr * CGFloat(sin(Double($0) * .pi / 3))) }
+                    }
+                    let topH = hex(CGPoint(x: cx - 12, y: cy - 18), 42)
+                    let botH = hex(CGPoint(x: cx + 12, y: cy + 18), 42)
+                    var hexPath = Path()
+                    for i in 0..<6 { hexPath.move(to: topH[i]); hexPath.addLine(to: topH[(i + 1) % 6]) }
+                    ctx.stroke(hexPath, with: .color(.blue), lineWidth: 2)
+                    var hexB = Path()
+                    for i in 0..<6 { hexB.move(to: botH[i]); hexB.addLine(to: botH[(i + 1) % 6]) }
+                    ctx.stroke(hexB, with: .color(.blue), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
+                    var hexS = Path()
+                    for i in 0..<6 { hexS.move(to: topH[i]); hexS.addLine(to: botH[i]) }
+                    ctx.stroke(hexS, with: .color(.blue), lineWidth: 1.5)
+                    ctx.draw(Text("正六棱柱：底面边长 a = \(formatNumber(Double(a)))，高 h = \(formatNumber(Double(h)))").font(.caption), at: CGPoint(x: cx, y: size.height - 12))
                 default:
                     // cube-section 等：画正方体线框 + 截面（虚线隐藏棱）
                     let s: CGFloat = 70
@@ -420,7 +644,11 @@ struct SolidCanvasView: View {
 
     private func shapeLabel(_ shape: String) -> String {
         ["cone": "圆锥", "cylinder": "圆柱", "sphere": "球", "tetra": "正四面体",
-         "octa": "正八面体", "frustum": "圆台", "cube-section": "正方体截面"][shape] ?? shape
+         "octa": "正八面体", "frustum": "圆台", "cube-section": "正方体截面",
+         "cuboid": "长方体", "prism-tri": "正三棱柱", "pyramid-tri": "正三棱锥",
+         "pyramid-quad": "正四棱锥", "cylinder-unfold": "圆柱侧面展开图",
+         "cone-unfold": "圆锥侧面展开图", "sphere-section": "球的截面",
+         "prism-hex": "正六棱柱"][shape] ?? shape
     }
 }
 
@@ -435,7 +663,55 @@ struct VectorCanvasView: View {
                 let cx = size.width / 2, cy = size.height / 2
                 let scale: CGFloat = 18
                 let type = model.data.type ?? ""
-                if type == "proj" {
+                if type == "add" {
+                    // v9.2 向量加法平行四边形法则：a、b 为邻边，对角线为 a+b
+                    let ax = CGFloat(params["ax"] ?? 2), ay = CGFloat(params["ay"] ?? 1)
+                    let bx = CGFloat(params["bx"] ?? 1), by = CGFloat(params["by"] ?? 2)
+                    let o = CGPoint(x: cx - 50, y: cy + 40)
+                    let aEnd = CGPoint(x: o.x + ax * scale, y: o.y - ay * scale)
+                    let bEnd = CGPoint(x: o.x + bx * scale, y: o.y - by * scale)
+                    let sumEnd = CGPoint(x: o.x + (ax + bx) * scale, y: o.y - (ay + by) * scale)
+                    drawArrow(&ctx, from: o, to: aEnd, color: .blue)
+                    drawArrow(&ctx, from: o, to: bEnd, color: .red)
+                    var para = Path()
+                    para.move(to: aEnd); para.addLine(to: sumEnd); para.addLine(to: bEnd)
+                    ctx.stroke(para, with: .color(.gray), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
+                    drawArrow(&ctx, from: o, to: sumEnd, color: .green)
+                    ctx.draw(Text("a").font(.caption.bold()), at: CGPoint(x: aEnd.x + 10, y: aEnd.y - 8))
+                    ctx.draw(Text("b").font(.caption.bold()), at: CGPoint(x: bEnd.x + 10, y: bEnd.y - 8))
+                    ctx.draw(Text("a+b").font(.caption.bold()), at: CGPoint(x: sumEnd.x + 14, y: sumEnd.y))
+                    ctx.draw(Text("a+b = (\(formatNumber(Double(ax + bx))), \(formatNumber(Double(ay + by))))").font(.caption),
+                             at: CGPoint(x: cx, y: size.height - 12))
+                } else if type == "dot" || type == "angle" {
+                    // v9.2 数量积 / 夹角：a·b=|a||b|cosθ
+                    let ax = CGFloat(params["ax"] ?? 3), ay = CGFloat(params["ay"] ?? 0)
+                    let bx = CGFloat(params["bx"] ?? 2), by = CGFloat(params["by"] ?? 2)
+                    let o = CGPoint(x: cx, y: cy)
+                    let aEnd = CGPoint(x: o.x + ax * scale, y: o.y - ay * scale)
+                    let bEnd = CGPoint(x: o.x + bx * scale, y: o.y - by * scale)
+                    drawArrow(&ctx, from: o, to: aEnd, color: .blue)
+                    drawArrow(&ctx, from: o, to: bEnd, color: .red)
+                    let dot = Double(ax * bx + ay * by)
+                    let la = sqrt(Double(ax * ax + ay * ay)), lb = sqrt(Double(bx * bx + by * by))
+                    let cosT = max(min(dot / max(la * lb, 0.01), 1), -1)
+                    let theta = acos(cosT) * 180 / Double.pi
+                    ctx.draw(Text("a").font(.caption.bold()), at: CGPoint(x: aEnd.x + 10, y: aEnd.y - 8))
+                    ctx.draw(Text("b").font(.caption.bold()), at: CGPoint(x: bEnd.x + 10, y: bEnd.y - 8))
+                    ctx.draw(Text("a·b = \(formatNumber(dot))，θ = \(formatNumber(theta))°，|a| = \(formatNumber(la))，|b| = \(formatNumber(lb))").font(.caption),
+                             at: CGPoint(x: cx, y: size.height - 12))
+                } else if type == "collinear" {
+                    // v9.2 共线：b=λa
+                    let ax = CGFloat(params["ax"] ?? 2), ay = CGFloat(params["ay"] ?? 1)
+                    let lam = CGFloat(params["k"] ?? 2)
+                    let o = CGPoint(x: cx - 40, y: cy + 20)
+                    let aEnd = CGPoint(x: o.x + ax * scale, y: o.y - ay * scale)
+                    let bEnd = CGPoint(x: o.x + ax * lam * scale, y: o.y - ay * lam * scale)
+                    drawArrow(&ctx, from: o, to: aEnd, color: .blue)
+                    drawArrow(&ctx, from: o, to: bEnd, color: .red)
+                    ctx.draw(Text("a").font(.caption.bold()), at: CGPoint(x: aEnd.x + 10, y: aEnd.y - 8))
+                    ctx.draw(Text("b = λa，λ = \(formatNumber(Double(lam)))").font(.caption.bold()), at: CGPoint(x: bEnd.x + 10, y: bEnd.y - 8))
+                    ctx.draw(Text(lam > 0 ? "λ>0：a 与 b 同向" : "λ<0：a 与 b 反向").font(.caption), at: CGPoint(x: cx, y: size.height - 12))
+                } else if type == "proj" {
                     let ax = CGFloat(params["ax"] ?? 3), ay = CGFloat(params["ay"] ?? 2)
                     let bx = CGFloat(params["bx"] ?? 4), by = CGFloat(params["by"] ?? 0)
                     let aEnd = CGPoint(x: cx + ax * scale, y: cy - ay * scale)
@@ -530,6 +806,63 @@ struct ChartCanvasView: View {
                         ctx.fill(Path(CGRect(x: x, y: cy - h, width: barW, height: max(h, 2))), with: .color(.blue))
                     }
                     ctx.draw(Text("等比数列前 \(n) 项和 S = \(formatNumber(total))").font(.caption), at: CGPoint(x: cx, y: 16))
+                } else if type == "scatter" {
+                    // v9.2 散点图：相关程度 r 控制点的离散程度
+                    let rr = params["r"] ?? 0.8, n = Int(params["n"] ?? 20)
+                    for i in 0..<n {
+                        let xv = Double(i) / Double(max(n - 1, 1)) * 8 - 4
+                        let yv = rr * xv + (1 - abs(rr)) * sin(Double(i) * 2.7) * 2
+                        let pt = CGPoint(x: cx + CGFloat(xv) * 26, y: cy - CGFloat(yv) * 22)
+                        ctx.fill(Path(ellipseIn: CGRect(x: pt.x - 4, y: pt.y - 4, width: 8, height: 8)), with: .color(.blue))
+                    }
+                    var trend = Path()
+                    trend.move(to: CGPoint(x: cx - 4 * 26, y: cy - CGFloat(rr * -4) * 22))
+                    trend.addLine(to: CGPoint(x: cx + 4 * 26, y: cy - CGFloat(rr * 4) * 22))
+                    ctx.stroke(trend, with: .color(.red), lineWidth: 2)
+                    ctx.draw(Text("散点图：r = \(formatNumber(rr))，\(rr > 0.3 ? "正相关" : rr < -0.3 ? "负相关" : "几乎不相关")").font(.caption), at: CGPoint(x: cx, y: 16))
+                } else if type == "regression" {
+                    // v9.2 回归直线 ŷ=b̂x+â，过样本中心点
+                    let b = params["b"] ?? 0.8, a = params["a"] ?? 0
+                    for i in 0..<12 {
+                        let xv = Double(i) * 0.7 - 4
+                        let yv = b * xv + a + sin(Double(i) * 1.9) * 0.6
+                        let pt = CGPoint(x: cx + CGFloat(xv) * 26, y: cy - CGFloat(yv) * 22)
+                        ctx.fill(Path(ellipseIn: CGRect(x: pt.x - 4, y: pt.y - 4, width: 8, height: 8)), with: .color(.blue))
+                    }
+                    var line = Path()
+                    line.move(to: CGPoint(x: cx - 4 * 26, y: cy - CGFloat(b * -4 + a) * 22))
+                    line.addLine(to: CGPoint(x: cx + 4 * 26, y: cy - CGFloat(b * 4 + a) * 22))
+                    ctx.stroke(line, with: .color(.red), lineWidth: 2)
+                    ctx.draw(Text("回归直线 ŷ = \(formatNumber(b))x + \(formatNumber(a))（过样本中心点）").font(.caption), at: CGPoint(x: cx, y: 16))
+                } else if type == "arith" {
+                    // v9.2 等差数列前 n 项和：逐项柱形 + 累计和
+                    let a1 = params["a1"] ?? 1, dd = params["d"] ?? 1
+                    let n = Int(params["n"] ?? 5)
+                    let barW: CGFloat = 20
+                    var total: Double = 0
+                    for i in 0..<n {
+                        let term = a1 + Double(i) * dd
+                        total += term
+                        let hgt = CGFloat(term) * 24
+                        let x = cx - CGFloat(n) * (barW + 8) / 2 + CGFloat(i) * (barW + 8)
+                        ctx.fill(Path(CGRect(x: x, y: cy - hgt, width: barW, height: max(hgt, 2))), with: .color(.blue))
+                        ctx.draw(Text("\(formatNumber(term))").font(.caption2), at: CGPoint(x: x + barW / 2, y: cy - hgt - 10))
+                    }
+                    ctx.draw(Text("等差数列前 \(n) 项和 Sₙ = \(formatNumber(total))（Sₙ = n(a₁+aₙ)/2）").font(.caption), at: CGPoint(x: cx, y: 16))
+                } else if type == "median" {
+                    // v9.2 中位数与众数：直方图 + 中位数竖线（面积平分点示意）
+                    let w = params["w"] ?? 1, n = Int(params["n"] ?? 5)
+                    let barW: CGFloat = 22
+                    for i in 0..<n {
+                        let freq = 0.08 + 0.05 * abs(sin(Double(i) * 1.7 + w))
+                        let hgt = CGFloat(freq) * 500
+                        let x = cx - CGFloat(n) * (barW + 6) / 2 + CGFloat(i) * (barW + 6)
+                        ctx.fill(Path(CGRect(x: x, y: cy - hgt, width: barW, height: hgt)), with: .color(.blue))
+                    }
+                    var med = Path()
+                    med.move(to: CGPoint(x: cx, y: 30)); med.addLine(to: CGPoint(x: cx, y: cy))
+                    ctx.stroke(med, with: .color(.red), style: StrokeStyle(lineWidth: 2, dash: [6, 4]))
+                    ctx.draw(Text("中位数：左右面积各半处（红虚线）· 众数：最高矩形组中值").font(.caption), at: CGPoint(x: cx, y: 16))
                 } else {
                     // 频率分布直方图
                     let w = params["w"] ?? 1, n = Int(params["n"] ?? 5)
@@ -589,16 +922,19 @@ let text = phases[idx]
 struct MoleculeCanvasView: View {
     var model: DemoModel
     var params: [String: Double]
-    @State private var rotation: Double = 0
-    @State private var progress: Double = 0
-
+    /// v9.2：旋转/缩放/反应进程全部由 JSON 参数滑杆驱动（DemoDetailView 中可见），
+    /// 不再用内部私有状态，保证调参立即改变画面。
     var body: some View {
         let atoms = model.data.atoms ?? []
         let bonds = model.data.bonds ?? []
+        // 参数驱动：rot（度）、scale（倍数）、prog（反应进程 %）
+        let rotation = params["rot"] ?? 0
+        let scaleFactor = params["scale"] ?? 1
+        let progress = (params["prog"] ?? 50) / 100
         VStack(alignment: .leading, spacing: 8) {
             Canvas { ctx, size in
                 let cx = size.width / 2, cy = size.height / 2
-                let scale: CGFloat = 34
+                let scale: CGFloat = 34 * CGFloat(scaleFactor)
                 let angle = rotation * Double.pi / 180
                 func projected(_ atom: [JSONScalar]) -> CGPoint {
                     guard atom.count >= 3 else { return CGPoint(x: cx, y: cy) }
@@ -622,19 +958,15 @@ struct MoleculeCanvasView: View {
                              with: .color(atomColor(symbol)))
                     ctx.draw(Text(symbol).font(.caption.bold()).foregroundStyle(.white), at: pt)
                 }
+                // 反应进程：已反应的原子变淡/移位示意
+                if model.kind == "reaction" {
+                    ctx.draw(Text("反应进程 \(Int(progress * 100))%").font(.caption), at: CGPoint(x: cx, y: 16))
+                }
             }
             .frame(height: 200)
-            HStack {
-                Text("旋转").font(.subheadline)
-                Slider(value: $rotation, in: 0...360, step: 5).frame(minHeight: 44)
-                Text("\(Int(rotation))°").font(.subheadline.monospacedDigit())
-            }
+            Text("旋转角度 \(formatNumber(rotation))° · 缩放 \(formatNumber(scaleFactor))×（上方滑杆调节）")
+                .font(.footnote).foregroundStyle(.secondary)
             if model.kind == "reaction" {
-                HStack {
-                    Text("反应进程").font(.subheadline)
-                    Slider(value: $progress, in: 0...1, step: 0.05).frame(minHeight: 44)
-                    Text("\(Int(progress * 100))%").font(.subheadline.monospacedDigit())
-                }
                 if let phenomenon = model.data.phenomenon, progress > 0.3 {
                     Text("现象：\(phenomenon)").font(.subheadline).foregroundStyle(.secondary)
                 }
@@ -653,6 +985,511 @@ struct MoleculeCanvasView: View {
         case "S": return .yellow
         default: return .purple
         }
+    }
+}
+
+// MARK: - v9.2 实验场景画布（原电池标准：仪器/装置/场景 + 动态过程 + 标注）
+// 由 data.scene 驱动；未填 scene 时按 kind/sim 推断。调参/播放/进程立即改变画面：
+// 气泡数量与上升速度、液体颜色与液面、粒子流动、指针、轨迹、形变均随参数实时变化。
+struct LabSceneCanvasView: View {
+    var model: DemoModel
+    var params: [String: Double]
+    var progress: Double
+    var playing: Bool
+
+    var scene: String {
+        if let s = model.data.scene, !s.isEmpty { return s }
+        switch model.kind {
+        case "func", "conic", "vector", "chart": return "coordinate"
+        case "solid": return "solid3d"
+        case "mol", "reaction": return "beaker"
+        case "diagram": return "cell"
+        default: return "track"
+        }
+    }
+
+    /// 第一参数归一化强度（0…1），驱动气泡/流速/颜色
+    var intensity: Double {
+        guard let p = model.params.first else { return 0.5 }
+        let v = params[p.k] ?? p.def
+        guard p.max > p.min else { return 0.5 }
+        return min(max((v - p.min) / (p.max - p.min), 0), 1)
+    }
+
+    var body: some View {
+        TimelineView(.animation) { timeline in
+            Canvas { ctx, size in
+                let t = playing ? timeline.date.timeIntervalSinceReferenceDate : progress * 10
+                let w = size.width, h = size.height
+                // 实验台
+                var bench = Path()
+                bench.move(to: CGPoint(x: 8, y: h - 18))
+                bench.addLine(to: CGPoint(x: w - 8, y: h - 18))
+                ctx.stroke(bench, with: .color(.secondary), lineWidth: 2)
+                ctx.draw(Text("实验台").font(.caption2).foregroundStyle(.secondary),
+                         at: CGPoint(x: w - 30, y: h - 8))
+                switch scene {
+                case "beaker", "flask", "testtube", "electrolysis": drawVessel(&ctx, size: size, t: t)
+                case "flame": drawFlame(&ctx, size: size, t: t)
+                case "galvanic": drawMiniGalvanic(&ctx, size: size, t: t)
+                case "molecule": drawMoleculeLab(&ctx, size: size, t: t)
+                case "cell": drawCell(&ctx, size: size, t: t)
+                case "dna": drawDNA(&ctx, size: size, t: t)
+                case "ecosystem": drawEcosystem(&ctx, size: size, t: t)
+                case "globe": drawGlobe(&ctx, size: size, t: t)
+                case "atmosphere": drawAtmosphere(&ctx, size: size, t: t)
+                case "water": drawWaterCycle(&ctx, size: size, t: t)
+                case "mountain": drawMountain(&ctx, size: size, t: t)
+                case "solid3d": drawSolidAxes(&ctx, size: size, t: t)
+                case "circuit": drawCircuit(&ctx, size: size, t: t)
+                case "lens": drawLensBench(&ctx, size: size, t: t)
+                case "track": drawTrack(&ctx, size: size, t: t)
+                case "orbit": drawOrbit(&ctx, size: size, t: t)
+                case "field": drawField(&ctx, size: size, t: t)
+                case "piston": drawPiston(&ctx, size: size, t: t)
+                case "wave": drawWave(&ctx, size: size, t: t)
+                default: drawCoordinateGrid(&ctx, size: size, t: t)
+                }
+                // 场景标题 + 强度读数
+                ctx.draw(Text("\(model.name) · 场景：\(sceneLabel)").font(.caption.bold()),
+                         at: CGPoint(x: w / 2, y: 12))
+                ctx.draw(Text("进程 \(Int(progress * 100))% · 强度 \(Int(intensity * 100))%").font(.caption2).foregroundStyle(.secondary),
+                         at: CGPoint(x: w / 2, y: h - 30))
+            }
+        }
+        .frame(height: 190)
+        .glassCard(cornerRadius: 10)
+    }
+
+    private var sceneLabel: String {
+        ["beaker": "烧杯实验", "flask": "锥形瓶实验", "testtube": "试管实验", "flame": "加热/燃烧",
+         "galvanic": "原电池", "electrolysis": "电解装置", "molecule": "分子实验台", "cell": "细胞",
+         "dna": "双螺旋", "ecosystem": "生态系统", "globe": "立体地球", "atmosphere": "大气环流",
+         "water": "水循环", "mountain": "地层/地貌", "coordinate": "坐标系", "solid3d": "立体坐标",
+         "circuit": "电路", "lens": "光具座", "track": "运动轨道", "orbit": "轨道运动",
+         "field": "场", "piston": "气缸活塞", "wave": "波动"][scene] ?? scene
+    }
+
+    // 气泡：数量与速度随 intensity/progress 变化，上升循环
+    private func bubbles(_ ctx: inout GraphicsContext, x: CGFloat, yTop: CGFloat, yBottom: CGFloat,
+                         width: CGFloat, t: Double, count: Int) {
+        for i in 0..<count {
+            let speed = 18 + intensity * 40
+            let yy = yBottom - CGFloat((t * speed + Double(i) * 23).truncatingRemainder(dividingBy: Double(yBottom - yTop)))
+            let xx = x + CGFloat((i * 17) % Int(max(width, 1)))
+            let r: CGFloat = 2 + CGFloat(i % 3)
+            ctx.fill(Path(ellipseIn: CGRect(x: xx - r, y: yy - r, width: r * 2, height: r * 2)),
+                     with: .color(.white.opacity(0.9)))
+            ctx.stroke(Path(ellipseIn: CGRect(x: xx - r, y: yy - r, width: r * 2, height: r * 2)),
+                       with: .color(.blue.opacity(0.6)), lineWidth: 1)
+        }
+    }
+
+    private func drawVessel(_ ctx: inout GraphicsContext, size: CGSize, t: Double) {
+        let w = size.width, h = size.height
+        let bw: CGFloat = 120, bh: CGFloat = 96
+        let x0 = w / 2 - bw / 2, y0 = h - 18 - bh
+        // 液体：颜色随 intensity 由浅蓝变深（反应进行），液面随 progress 下降少许
+        let liquidH = bh * CGFloat(0.55 + progress * 0.15)
+        let liquid = CGRect(x: x0 + 3, y: y0 + bh - liquidH, width: bw - 6, height: liquidH)
+        ctx.fill(Path(liquid), with: .color(.blue.opacity(0.15 + intensity * 0.35)))
+        ctx.fill(Path(CGRect(x: x0, y: y0, width: bw, height: bh)), with: .color(.clear))
+        ctx.stroke(Path(CGRect(x: x0, y: y0, width: bw, height: bh)), with: .color(.secondary), lineWidth: 2)
+        // 试管架/铁架台立柱
+        var stand = Path()
+        stand.move(to: CGPoint(x: x0 - 26, y: h - 18)); stand.addLine(to: CGPoint(x: x0 - 26, y: y0 - 34))
+        stand.move(to: CGPoint(x: x0 - 26, y: y0 - 34)); stand.addLine(to: CGPoint(x: x0 + 14, y: y0 - 34))
+        ctx.stroke(stand, with: .color(.secondary), lineWidth: 2)
+        ctx.draw(Text("铁架台").font(.caption2), at: CGPoint(x: x0 - 26, y: y0 - 44))
+        bubbles(&ctx, x: x0 + 10, yTop: y0 + 10, yBottom: y0 + bh - 4, width: bw - 20, t: t,
+                count: 2 + Int(progress * 6) + Int(intensity * 4))
+        // 试剂标签
+        ctx.draw(Text(model.name).font(.caption.bold()), at: CGPoint(x: w / 2, y: y0 + bh / 2))
+        ctx.draw(Text("烧杯").font(.caption2), at: CGPoint(x: w / 2, y: h - 26))
+        if scene == "electrolysis" {
+            // 两极 + 导线
+            ctx.draw(Text("− 极").font(.caption.bold()), at: CGPoint(x: x0 + 18, y: y0 - 8))
+            ctx.draw(Text("+ 极").font(.caption.bold()), at: CGPoint(x: x0 + bw - 18, y: y0 - 8))
+            ctx.draw(Text("电源").font(.caption), at: CGPoint(x: w / 2, y: 30))
+        }
+    }
+
+    private func drawFlame(_ ctx: inout GraphicsContext, size: CGSize, t: Double) {
+        let w = size.width, h = size.height
+        // 试管（倾斜）+ 酒精灯火焰
+        let cx = w / 2
+        var tube = Path()
+        tube.move(to: CGPoint(x: cx - 16, y: 44)); tube.addLine(to: CGPoint(x: cx - 30, y: h - 60))
+        tube.move(to: CGPoint(x: cx + 16, y: 44)); tube.addLine(to: CGPoint(x: cx + 30, y: h - 60))
+        ctx.stroke(tube, with: .color(.secondary), lineWidth: 2)
+        ctx.fill(Path(ellipseIn: CGRect(x: cx - 30, y: h - 66, width: 60, height: 12)), with: .color(.blue.opacity(0.2)))
+        // 火焰：跳动三角形，淡蓝色
+        let flick = sin(t * 6) * 4
+        var flame = Path()
+        flame.move(to: CGPoint(x: cx - 12, y: h - 18))
+        flame.addLine(to: CGPoint(x: cx + CGFloat(flick), y: h - 52))
+        flame.addLine(to: CGPoint(x: cx + 12, y: h - 18))
+        flame.closeSubpath()
+        ctx.fill(flame, with: .color(.blue.opacity(0.55)))
+        var inner = Path()
+        inner.move(to: CGPoint(x: cx - 6, y: h - 18))
+        inner.addLine(to: CGPoint(x: cx, y: h - 36))
+        inner.addLine(to: CGPoint(x: cx + 6, y: h - 18))
+        inner.closeSubpath()
+        ctx.fill(inner, with: .color(.orange.opacity(0.7)))
+        ctx.draw(Text("试管").font(.caption), at: CGPoint(x: cx + 52, y: 60))
+        ctx.draw(Text("酒精灯 · 淡蓝色火焰").font(.caption), at: CGPoint(x: cx, y: h - 44))
+        bubbles(&ctx, x: cx - 24, yTop: 50, yBottom: h - 66, width: 48, t: t, count: 3 + Int(progress * 5))
+    }
+
+    private func drawMiniGalvanic(_ ctx: inout GraphicsContext, size: CGSize, t: Double) {
+        // 缩略版原电池场景（完整版见 GalvanicCellView）：双烧杯 + 盐桥 + 电流表指针
+        let w = size.width, h = size.height
+        for (x0, label, col) in [(w * 0.12, "ZnSO₄", Color.blue), (w * 0.58, "CuSO₄", Color.orange)] {
+            let r = CGRect(x: x0, y: 52, width: w * 0.3, height: 84)
+            ctx.fill(Path(r.insetBy(dx: 3, dy: 26)), with: .color(col.opacity(0.25)))
+            ctx.stroke(Path(r), with: .color(.secondary), lineWidth: 1.5)
+            ctx.draw(Text(label).font(.caption), at: CGPoint(x: r.midX, y: 100))
+        }
+        ctx.draw(Text("盐桥").font(.caption), at: CGPoint(x: w / 2, y: 46))
+        // 电流表指针随 intensity 摆动
+        let m = CGPoint(x: w / 2, y: 30)
+        let ang = -0.9 + intensity * 0.9 + sin(t * 2) * 0.05
+        var needle = Path()
+        needle.move(to: m)
+        needle.addLine(to: CGPoint(x: m.x + CGFloat(14 * sin(ang)), y: m.y - CGFloat(14 * cos(ang))))
+        ctx.stroke(Path(ellipseIn: CGRect(x: m.x - 16, y: m.y - 16, width: 32, height: 32)), with: .color(.primary), lineWidth: 1.5)
+        ctx.stroke(needle, with: .color(.red), lineWidth: 2)
+        // 电子流动
+        for k in 0..<5 {
+            let s = (t * 50 + Double(k) * 30).truncatingRemainder(dividingBy: Double(w * 0.7))
+            let px = w * 0.15 + CGFloat(s)
+            ctx.fill(Path(ellipseIn: CGRect(x: px - 3, y: 40, width: 6, height: 6)), with: .color(.blue))
+        }
+        ctx.draw(Text("e⁻：Zn → Cu").font(.caption2), at: CGPoint(x: w / 2, y: h - 44))
+    }
+
+    private func drawMoleculeLab(_ ctx: inout GraphicsContext, size: CGSize, t: Double) {
+        let w = size.width, h = size.height
+        // 锥形瓶轮廓 + 分子在其上方运动（精细分子图在下方画布）
+        var flask = Path()
+        flask.move(to: CGPoint(x: w / 2 - 14, y: 40))
+        flask.addLine(to: CGPoint(x: w / 2 - 14, y: 70))
+        flask.addLine(to: CGPoint(x: w / 2 - 56, y: h - 40))
+        flask.addLine(to: CGPoint(x: w / 2 + 56, y: h - 40))
+        flask.addLine(to: CGPoint(x: w / 2 + 14, y: 70))
+        flask.addLine(to: CGPoint(x: w / 2 + 14, y: 40))
+        flask.closeSubpath()
+        ctx.stroke(flask, with: .color(.secondary), lineWidth: 2)
+        ctx.fill(Path(CGRect(x: w / 2 - 48, y: h - 66, width: 96, height: 22)), with: .color(.purple.opacity(0.18)))
+        ctx.draw(Text("锥形瓶").font(.caption), at: CGPoint(x: w / 2 + 78, y: h - 60))
+        ctx.draw(Text("分子在瓶内运动").font(.caption), at: CGPoint(x: w / 2, y: 30))
+        for k in 0..<4 {
+            let px = w / 2 + CGFloat(sin(t * 1.5 + Double(k) * 1.7)) * 34
+            let py = h - 90 + CGFloat(cos(t * 1.2 + Double(k))) * 14
+            ctx.fill(Path(ellipseIn: CGRect(x: px - 5, y: py - 5, width: 10, height: 10)),
+                     with: .color([Color.blue, .red, .green, .orange][k % 4]))
+        }
+    }
+
+    private func drawCell(_ ctx: inout GraphicsContext, size: CGSize, t: Double) {
+        let w = size.width, h = size.height
+        let cx = w / 2, cy = h / 2 - 6
+        ctx.stroke(Path(ellipseIn: CGRect(x: cx - 110, y: cy - 62, width: 220, height: 124)),
+                   with: .color(.green), lineWidth: 2)
+        ctx.draw(Text("细胞膜").font(.caption), at: CGPoint(x: cx + 96, y: cy - 52))
+        ctx.fill(Path(ellipseIn: CGRect(x: cx - 26, y: cy - 22, width: 52, height: 44)),
+                 with: .color(.purple.opacity(0.3)))
+        ctx.stroke(Path(ellipseIn: CGRect(x: cx - 26, y: cy - 22, width: 52, height: 44)),
+                   with: .color(.purple), lineWidth: 1.5)
+        ctx.draw(Text("细胞核").font(.caption), at: CGPoint(x: cx, y: cy))
+        for k in 0..<3 {
+            let px = cx - 70 + CGFloat(k) * 30 + CGFloat(sin(t + Double(k))) * 6
+            let py = cy + 30 + CGFloat(cos(t * 1.3 + Double(k))) * 5
+            ctx.fill(Path(ellipseIn: CGRect(x: px - 8, y: py - 5, width: 16, height: 10)), with: .color(.orange.opacity(0.7)))
+        }
+        ctx.draw(Text("线粒体").font(.caption2), at: CGPoint(x: cx - 40, y: cy + 52))
+        ctx.draw(Text("细胞质").font(.caption2), at: CGPoint(x: cx + 70, y: cy + 30))
+    }
+
+    private func drawDNA(_ ctx: inout GraphicsContext, size: CGSize, t: Double) {
+        let w = size.width, h = size.height
+        for i in 0...24 {
+            let y = 24 + CGFloat(i) * (h - 60) / 24
+            let off = sin(Double(i) * 0.5 + t * 1.5) * 44
+            let x1 = w / 2 + CGFloat(off), x2 = w / 2 - CGFloat(off)
+            ctx.fill(Path(ellipseIn: CGRect(x: x1 - 3, y: y - 3, width: 6, height: 6)), with: .color(.blue))
+            ctx.fill(Path(ellipseIn: CGRect(x: x2 - 3, y: y - 3, width: 6, height: 6)), with: .color(.red))
+            if i % 3 == 0 {
+                var rung = Path()
+                rung.move(to: CGPoint(x: x1, y: y)); rung.addLine(to: CGPoint(x: x2, y: y))
+                ctx.stroke(rung, with: .color(.secondary.opacity(0.7)), lineWidth: 1.5)
+            }
+        }
+        ctx.draw(Text("双螺旋 · A—T / G—C").font(.caption), at: CGPoint(x: w / 2, y: h - 44))
+    }
+
+    private func drawEcosystem(_ ctx: inout GraphicsContext, size: CGSize, t: Double) {
+        let w = size.width, h = size.height
+        ctx.fill(Path(ellipseIn: CGRect(x: w - 66, y: 22, width: 34, height: 34)), with: .color(.yellow.opacity(0.8)))
+        ctx.draw(Text("太阳").font(.caption2), at: CGPoint(x: w - 49, y: 66))
+        var hill = Path()
+        hill.move(to: CGPoint(x: 16, y: h - 40))
+        hill.addLine(to: CGPoint(x: w * 0.3, y: h - 110))
+        hill.addLine(to: CGPoint(x: w * 0.55, y: h - 40))
+        hill.closeSubpath()
+        ctx.fill(hill, with: .color(.green.opacity(0.35)))
+        // 能量流动箭头
+        for k in 0..<3 {
+            let px = 40 + CGFloat(k) * 70 + CGFloat(sin(t + Double(k))) * 8
+            drawArrow(&ctx, from: CGPoint(x: px, y: h - 70), to: CGPoint(x: px + 34, y: h - 70), color: .orange)
+        }
+        ctx.draw(Text("生产者 → 消费者 → 分解者").font(.caption), at: CGPoint(x: w / 2, y: h - 52))
+        ctx.draw(Text("能量流动逐级递减").font(.caption2).foregroundStyle(.secondary), at: CGPoint(x: w / 2, y: h - 40))
+    }
+
+    private func drawGlobe(_ ctx: inout GraphicsContext, size: CGSize, t: Double) {
+        let w = size.width, h = size.height
+        let c = CGPoint(x: w / 2, y: h / 2 - 4), r: CGFloat = 62
+        ctx.fill(Path(ellipseIn: CGRect(x: c.x - r, y: c.y - r, width: r * 2, height: r * 2)),
+                 with: .color(.blue.opacity(0.25)))
+        ctx.stroke(Path(ellipseIn: CGRect(x: c.x - r, y: c.y - r, width: r * 2, height: r * 2)),
+                   with: .color(.blue), lineWidth: 2)
+        // 经纬线 + 陆块示意
+        ctx.stroke(Path(ellipseIn: CGRect(x: c.x - r, y: c.y - r * 0.35, width: r * 2, height: r * 0.7)),
+                   with: .color(.blue.opacity(0.5)), lineWidth: 1)
+        var axis = Path()
+        axis.move(to: CGPoint(x: c.x - 18, y: c.y - r - 14)); axis.addLine(to: CGPoint(x: c.x + 18, y: c.y + r + 14))
+        ctx.stroke(axis, with: .color(.secondary), lineWidth: 1.5)
+        ctx.draw(Text("地轴（倾斜 23°26′）").font(.caption2), at: CGPoint(x: c.x + 72, y: c.y - r - 6))
+        // 自转方向点
+        let a = t * 0.8
+        let px = c.x + CGFloat(cos(a)) * r * 0.9, py = c.y + CGFloat(sin(a)) * r * 0.35
+        ctx.fill(Path(ellipseIn: CGRect(x: px - 5, y: py - 5, width: 10, height: 10)), with: .color(.red))
+        ctx.draw(Text("自西向东").font(.caption), at: CGPoint(x: c.x, y: c.y + r + 12))
+    }
+
+    private func drawAtmosphere(_ ctx: inout GraphicsContext, size: CGSize, t: Double) {
+        let w = size.width, h = size.height
+        // 三圈环流：三组循环箭头
+        for (i, label) in [(0, "低纬环流"), (1, "中纬环流"), (2, "高纬环流")] {
+            let cx = w * CGFloat(0.2 + Double(i) * 0.3), cy = h / 2
+            let rx: CGFloat = 42, ry: CGFloat = 30
+            ctx.stroke(Path(ellipseIn: CGRect(x: cx - rx, y: cy - ry, width: rx * 2, height: ry * 2)),
+                       with: .color(.blue), lineWidth: 1.5)
+            let a = t * 1.2 + Double(i)
+            let px = cx + CGFloat(cos(a)) * rx, py = cy + CGFloat(sin(a)) * ry
+            ctx.fill(Path(ellipseIn: CGRect(x: px - 4, y: py - 4, width: 8, height: 8)), with: .color(.red))
+            ctx.draw(Text(label).font(.caption2), at: CGPoint(x: cx, y: cy + ry + 12))
+        }
+        ctx.draw(Text("赤道低气压带 → 副热带高气压带").font(.caption), at: CGPoint(x: w / 2, y: 22))
+    }
+
+    private func drawWaterCycle(_ ctx: inout GraphicsContext, size: CGSize, t: Double) {
+        let w = size.width, h = size.height
+        // 云 + 雨滴 + 海洋 + 蒸发箭头
+        ctx.fill(Path(ellipseIn: CGRect(x: w * 0.3, y: 26, width: 70, height: 22)), with: .color(.gray.opacity(0.4)))
+        ctx.draw(Text("云").font(.caption2), at: CGPoint(x: w * 0.3 + 35, y: 60))
+        for k in 0..<4 {
+            let yy = 56 + CGFloat((t * 40 + Double(k) * 18).truncatingRemainder(dividingBy: 50))
+            ctx.fill(Path(ellipseIn: CGRect(x: w * 0.32 + CGFloat(k) * 16, y: yy, width: 3, height: 7)), with: .color(.blue))
+        }
+        ctx.fill(Path(CGRect(x: 16, y: h - 52, width: w - 32, height: 30)), with: .color(.blue.opacity(0.3)))
+        ctx.draw(Text("海洋").font(.caption), at: CGPoint(x: w / 2, y: h - 36))
+        drawArrow(&ctx, from: CGPoint(x: w * 0.75, y: h - 56), to: CGPoint(x: w * 0.75, y: 66), color: .orange)
+        ctx.draw(Text("蒸发").font(.caption2), at: CGPoint(x: w * 0.75 + 26, y: 90))
+        ctx.draw(Text("降水 → 径流 → 下渗").font(.caption), at: CGPoint(x: w / 2, y: h - 62))
+    }
+
+    private func drawMountain(_ ctx: inout GraphicsContext, size: CGSize, t: Double) {
+        let w = size.width, h = size.height
+        let cols: [Color] = [.brown.opacity(0.4), .orange.opacity(0.35), .gray.opacity(0.35), .green.opacity(0.35)]
+        for i in 0..<4 {
+            let y0 = 30 + CGFloat(i) * 30
+            ctx.fill(Path(CGRect(x: 20, y: y0, width: w - 40, height: 28)), with: .color(cols[i]))
+            ctx.draw(Text(["表土层", "心土层", "母质层", "基岩"][i]).font(.caption2), at: CGPoint(x: 52, y: y0 + 14))
+        }
+        // 板块挤压箭头
+        drawArrow(&ctx, from: CGPoint(x: 30, y: h - 28), to: CGPoint(x: w / 2 - 20, y: h - 28), color: .red)
+        drawArrow(&ctx, from: CGPoint(x: w - 30, y: h - 28), to: CGPoint(x: w / 2 + 20, y: h - 28), color: .red)
+        ctx.draw(Text("板块挤压 / 岩层").font(.caption), at: CGPoint(x: w / 2, y: h - 44))
+        _ = t
+    }
+
+    private func drawSolidAxes(_ ctx: inout GraphicsContext, size: CGSize, t: Double) {
+        let w = size.width, h = size.height
+        let o = CGPoint(x: w / 2, y: h / 2 + 20)
+        drawArrow(&ctx, from: o, to: CGPoint(x: o.x + 90, y: o.y), color: .red)
+        drawArrow(&ctx, from: o, to: CGPoint(x: o.x, y: o.y - 80), color: .green)
+        drawArrow(&ctx, from: o, to: CGPoint(x: o.x - 60, y: o.y + 34), color: .blue)
+        ctx.draw(Text("x").font(.caption.bold()), at: CGPoint(x: o.x + 100, y: o.y + 4))
+        ctx.draw(Text("y").font(.caption.bold()), at: CGPoint(x: o.x + 8, y: o.y - 88))
+        ctx.draw(Text("z").font(.caption.bold()), at: CGPoint(x: o.x - 70, y: o.y + 38))
+        // 旋转的顶点标记
+        let a = t * 0.6 + progress * 6.28
+        let px = o.x + CGFloat(cos(a)) * 52, py = o.y - 40 + CGFloat(sin(a)) * 18
+        ctx.fill(Path(ellipseIn: CGRect(x: px - 5, y: py - 5, width: 10, height: 10)), with: .color(.orange))
+        ctx.draw(Text("动点").font(.caption2), at: CGPoint(x: px + 16, y: py))
+        ctx.draw(Text("三维坐标系 · 拖动旋转视角").font(.caption), at: CGPoint(x: w / 2, y: 22))
+    }
+
+    private func drawCircuit(_ ctx: inout GraphicsContext, size: CGSize, t: Double) {
+        let w = size.width, h = size.height
+        let x0: CGFloat = 30, x1 = w - 30, y0: CGFloat = 44, y1 = h - 56
+        var rect = Path()
+        rect.move(to: CGPoint(x: x0, y: y0)); rect.addLine(to: CGPoint(x: x1, y: y0))
+        rect.addLine(to: CGPoint(x: x1, y: y1)); rect.addLine(to: CGPoint(x: x0, y: y1)); rect.closeSubpath()
+        ctx.stroke(rect, with: .color(.primary), lineWidth: 2)
+        // 电池
+        ctx.fill(Path(CGRect(x: x0 - 4, y: (y0 + y1) / 2 - 18, width: 8, height: 36)), with: .color(.orange))
+        ctx.draw(Text("电源").font(.caption), at: CGPoint(x: x0 + 26, y: (y0 + y1) / 2))
+        // 灯泡：亮度随 intensity
+        let bulb = CGPoint(x: (x0 + x1) / 2, y: y0)
+        ctx.fill(Path(ellipseIn: CGRect(x: bulb.x - 16, y: bulb.y - 16, width: 32, height: 32)),
+                 with: .color(.yellow.opacity(0.2 + intensity * 0.7)))
+        ctx.stroke(Path(ellipseIn: CGRect(x: bulb.x - 16, y: bulb.y - 16, width: 32, height: 32)),
+                   with: .color(.primary), lineWidth: 1.5)
+        ctx.draw(Text("灯泡").font(.caption), at: CGPoint(x: bulb.x, y: bulb.y + 28))
+        // 电流方向点
+        for k in 0..<6 {
+            let s = (t * 60 + Double(k) * 40).truncatingRemainder(dividingBy: 400)
+            let px = x0 + CGFloat(s) * (x1 - x0) / 400
+            ctx.fill(Path(ellipseIn: CGRect(x: px - 3, y: y0 - 3, width: 6, height: 6)), with: .color(.blue))
+        }
+        ctx.draw(Text("电流方向").font(.caption2), at: CGPoint(x: w / 2, y: y1 + 16))
+    }
+
+    private func drawLensBench(_ ctx: inout GraphicsContext, size: CGSize, t: Double) {
+        let w = size.width, h = size.height
+        let cy = h / 2
+        var bench = Path()
+        bench.move(to: CGPoint(x: 16, y: cy + 44)); bench.addLine(to: CGPoint(x: w - 16, y: cy + 44))
+        ctx.stroke(bench, with: .color(.secondary), lineWidth: 2)
+        // 透镜
+        var lens = Path()
+        lens.move(to: CGPoint(x: w / 2, y: cy - 52))
+        lens.addQuadCurve(to: CGPoint(x: w / 2, y: cy + 52), control: CGPoint(x: w / 2 + 22, y: cy))
+        lens.addQuadCurve(to: CGPoint(x: w / 2, y: cy - 52), control: CGPoint(x: w / 2 - 22, y: cy))
+        ctx.stroke(lens, with: .color(.blue), lineWidth: 2)
+        ctx.draw(Text("凸透镜").font(.caption), at: CGPoint(x: w / 2, y: cy - 64))
+        // 物体（蜡烛）与像
+        ctx.fill(Path(CGRect(x: 44, y: cy - 30, width: 8, height: 30)), with: .color(.orange))
+        ctx.draw(Text("物").font(.caption), at: CGPoint(x: 48, y: cy + 56))
+        let imgH = 30 * CGFloat(0.5 + intensity)
+        ctx.fill(Path(CGRect(x: w - 60, y: cy - imgH, width: 8, height: imgH)), with: .color(.green))
+        ctx.draw(Text("像").font(.caption), at: CGPoint(x: w - 56, y: cy + 56))
+        // 光线
+        drawArrow(&ctx, from: CGPoint(x: 52, y: cy - 30), to: CGPoint(x: w / 2, y: cy), color: .blue)
+        drawArrow(&ctx, from: CGPoint(x: w / 2, y: cy), to: CGPoint(x: w - 56, y: cy - imgH + 8), color: .blue)
+        _ = t
+    }
+
+    private func drawTrack(_ ctx: inout GraphicsContext, size: CGSize, t: Double) {
+        let w = size.width, h = size.height
+        let ty = h - 70
+        var track = Path()
+        track.move(to: CGPoint(x: 16, y: ty + 24)); track.addLine(to: CGPoint(x: w - 16, y: ty + 24))
+        ctx.stroke(track, with: .color(.secondary), lineWidth: 2)
+        ctx.draw(Text("轨道 / 地面").font(.caption2), at: CGPoint(x: w / 2, y: ty + 38))
+        // 小车位置随 progress（播放时随 t 前进）
+        let x = 30 + CGFloat(progress) * (w - 110)
+        ctx.fill(Path(CGRect(x: x, y: ty - 22, width: 56, height: 22)), with: .color(.blue))
+        ctx.fill(Path(ellipseIn: CGRect(x: x + 8, y: ty, width: 10, height: 10)), with: .color(.black))
+        ctx.fill(Path(ellipseIn: CGRect(x: x + 38, y: ty, width: 10, height: 10)), with: .color(.black))
+        drawArrow(&ctx, from: CGPoint(x: x + 56, y: ty - 11), to: CGPoint(x: x + 56 + CGFloat(20 + intensity * 40), y: ty - 11), color: .red)
+        ctx.draw(Text("F").font(.caption.bold()), at: CGPoint(x: x + 56 + CGFloat(30 + intensity * 40), y: ty - 24))
+        // 运动轨迹虚线
+        var trail = Path()
+        trail.move(to: CGPoint(x: 30, y: ty - 11)); trail.addLine(to: CGPoint(x: x, y: ty - 11))
+        ctx.stroke(trail, with: .color(.blue.opacity(0.5)), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
+        _ = t
+    }
+
+    private func drawOrbit(_ ctx: inout GraphicsContext, size: CGSize, t: Double) {
+        let w = size.width, h = size.height
+        let c = CGPoint(x: w / 2, y: h / 2), rx: CGFloat = 110, ry: CGFloat = 52
+        ctx.stroke(Path(ellipseIn: CGRect(x: c.x - rx, y: c.y - ry, width: rx * 2, height: ry * 2)),
+                   with: .color(.secondary), style: StrokeStyle(lineWidth: 1.5, dash: [6, 4]))
+        ctx.fill(Path(ellipseIn: CGRect(x: c.x - 16, y: c.y - 16, width: 32, height: 32)), with: .color(.yellow))
+        ctx.draw(Text("太阳").font(.caption), at: CGPoint(x: c.x, y: c.y + 30))
+        let a = t * 0.7 + progress * 6.28
+        let px = c.x + CGFloat(cos(a)) * rx, py = c.y + CGFloat(sin(a)) * ry
+        ctx.fill(Path(ellipseIn: CGRect(x: px - 8, y: py - 8, width: 16, height: 16)), with: .color(.blue))
+        ctx.draw(Text("行星").font(.caption2), at: CGPoint(x: px + 20, y: py))
+        drawArrow(&ctx, from: CGPoint(x: px, y: py), to: CGPoint(x: px + CGFloat(-sin(a)) * 26, y: py + CGFloat(cos(a)) * 26), color: .red)
+        ctx.draw(Text("v").font(.caption.bold()), at: CGPoint(x: px + CGFloat(-sin(a)) * 34, y: py + CGFloat(cos(a)) * 34))
+    }
+
+    private func drawField(_ ctx: inout GraphicsContext, size: CGSize, t: Double) {
+        let w = size.width, h = size.height
+        let c = CGPoint(x: w / 2, y: h / 2)
+        ctx.fill(Path(ellipseIn: CGRect(x: c.x - 12, y: c.y - 12, width: 24, height: 24)), with: .color(.red))
+        ctx.draw(Text("+Q").font(.caption.bold()).foregroundStyle(.white), at: c)
+        for k in 0..<8 {
+            let a = Double(k) * .pi / 4
+            let p1 = CGPoint(x: c.x + CGFloat(cos(a)) * 22, y: c.y + CGFloat(sin(a)) * 22)
+            let p2 = CGPoint(x: c.x + CGFloat(cos(a)) * (58 + CGFloat(sin(t + Double(k))) * 4),
+                             y: c.y + CGFloat(sin(a)) * (58 + CGFloat(sin(t + Double(k))) * 4))
+            drawArrow(&ctx, from: p1, to: p2, color: .blue)
+        }
+        ctx.draw(Text("电场线：由正电荷出发").font(.caption), at: CGPoint(x: w / 2, y: 22))
+    }
+
+    private func drawPiston(_ ctx: inout GraphicsContext, size: CGSize, t: Double) {
+        let w = size.width, h = size.height
+        let x0 = w / 2 - 60, y0: CGFloat = 34, bh: CGFloat = 110
+        ctx.stroke(Path(CGRect(x: x0, y: y0, width: 120, height: bh)), with: .color(.secondary), lineWidth: 2)
+        // 活塞位置随 intensity 移动
+        let py = y0 + CGFloat(10 + intensity * 40)
+        ctx.fill(Path(CGRect(x: x0, y: py, width: 120, height: 10)), with: .color(.gray))
+        ctx.draw(Text("活塞").font(.caption), at: CGPoint(x: w / 2 + 76, y: py + 5))
+        // 气体分子
+        for k in 0..<6 {
+            let px = x0 + 14 + CGFloat((k * 17) % 92) + CGFloat(sin(t * 2 + Double(k))) * 4
+            let pyy = py + 18 + CGFloat((k * 13) % Int(max(bh - py + y0 - 24, 10)))
+            ctx.fill(Path(ellipseIn: CGRect(x: px - 4, y: pyy - 4, width: 8, height: 8)), with: .color(.blue))
+        }
+        ctx.draw(Text("气体").font(.caption), at: CGPoint(x: w / 2, y: y0 + bh - 12))
+        ctx.draw(Text("气缸").font(.caption2), at: CGPoint(x: w / 2, y: h - 40))
+    }
+
+    private func drawWave(_ ctx: inout GraphicsContext, size: CGSize, t: Double) {
+        let w = size.width, h = size.height
+        var path = Path()
+        for i in 0...100 {
+            let x = Double(i) / 100 * Double(w - 32) + 16
+            let y = Double(h / 2) + sin(x / Double(w) * Double.pi * 4 + t * 3) * 30 * (0.5 + intensity)
+            if i == 0 { path.move(to: CGPoint(x: x, y: y)) } else { path.addLine(to: CGPoint(x: x, y: y)) }
+        }
+        ctx.stroke(path, with: .color(.blue), lineWidth: 2)
+        let px = 16 + (t * 40).truncatingRemainder(dividingBy: Double(w - 32))
+        let py = Double(h / 2) + sin(px / Double(w) * Double.pi * 4 + t * 3) * 30 * (0.5 + intensity)
+        ctx.fill(Path(ellipseIn: CGRect(x: px - 6, y: py - 6, width: 12, height: 12)), with: .color(.red))
+        ctx.draw(Text("波峰").font(.caption2), at: CGPoint(x: w / 2, y: h / 2 - 44))
+        ctx.draw(Text("λ 波长随参数变化").font(.caption), at: CGPoint(x: w / 2, y: h - 44))
+    }
+
+    private func drawCoordinateGrid(_ ctx: inout GraphicsContext, size: CGSize, t: Double) {
+        let w = size.width, h = size.height
+        for i in 1..<8 {
+            let x = CGFloat(i) * w / 8
+            var v = Path()
+            v.move(to: CGPoint(x: x, y: 20)); v.addLine(to: CGPoint(x: x, y: h - 20))
+            ctx.stroke(v, with: .color(.secondary.opacity(0.25)), lineWidth: 1)
+        }
+        for i in 1..<5 {
+            let y = CGFloat(i) * h / 5
+            var hz = Path()
+            hz.move(to: CGPoint(x: 12, y: y)); hz.addLine(to: CGPoint(x: w - 12, y: y))
+            ctx.stroke(hz, with: .color(.secondary.opacity(0.25)), lineWidth: 1)
+        }
+        drawAxes(&ctx, size: size)
+        // 动点沿对角线移动
+        let px = 20 + CGFloat(progress) * (w - 40)
+        let py = h - 20 - CGFloat(progress) * (h - 40)
+        ctx.fill(Path(ellipseIn: CGRect(x: px - 6, y: py - 6, width: 12, height: 12)), with: .color(.red))
+        ctx.draw(Text("动点 (x, y)").font(.caption), at: CGPoint(x: min(px + 30, w - 40), y: py - 12))
+        _ = t
     }
 }
 

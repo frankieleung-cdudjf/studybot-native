@@ -101,9 +101,16 @@ data class DemoData(
     val expr: String? = null,
     val family: String? = null,
     val sim: String? = null,
+    val type: String? = null,
+    val shape: String? = null,
+    val note: String? = null,
     val svg: String? = null,
     val phases: List<String> = emptyList(),
     val readout: String? = null,
+    val phenomenon: String? = null,
+    // v9.2：实验场景（beaker/flask/globe/cell/circuit/…）与操作步骤文案
+    val scene: String? = null,
+    val steps: List<String> = emptyList(),
     val atoms: List<JsonElement> = emptyList(), // 形如 ["C", -0.6, 0, 0, 0.5]，混合类型故用 JsonElement
     val bonds: List<List<Int>> = emptyList()
 )

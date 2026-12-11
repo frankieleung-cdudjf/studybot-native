@@ -106,7 +106,7 @@ structuredPapers = sps.sorted { $0.paper.year > $1.paper.year}
 }
 
 /// 代码内置模型：演示数据里没有平抛 / 弹性碰撞 / 原电池 / 独立正弦函数，
-/// 在此补齐（不改 shared-data）。其余 100 个模型全部来自 JSON。
+/// 在此补齐（不改 shared-data）。其余 172 个模型全部来自 JSON。
 static var builtinDemos: [DemoModel] {
 let sine = DemoModel(
 id: "builtin-sine", kind: "func", subject: "math", grade: "高一", name: "正弦函数",
