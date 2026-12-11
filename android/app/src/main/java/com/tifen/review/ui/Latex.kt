@@ -186,7 +186,7 @@ private class Parser(private val chars: CharArray) {
 object Latex {
     private const val COMBINING_ARROW = "⃗"
 
-    internal fun parse(raw: String): List<Node> {
+    private fun parse(raw: String): List<Node> {
         // JSON 双重转义残留的双反斜杠先归一为单反斜杠（向量库 $...$ 段有此情况）
         var s = raw
         val dbl = "$BS$BS"

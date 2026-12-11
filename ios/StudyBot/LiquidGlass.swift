@@ -141,7 +141,7 @@ struct GlassProminentButtonStyle: ButtonStyle {
             .background {
                 ZStack {
                     if !reduceTransparency {
-                        Material.ultraThinMaterial
+                        Rectangle().fill(Material.ultraThinMaterial)
                     }
                     LinearGradient(
                         colors: [Color(red: 0.18, green: 0.44, blue: 0.93),
