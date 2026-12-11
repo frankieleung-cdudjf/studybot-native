@@ -3516,7 +3516,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                 val b2 = MeshBuilder(); b2.rodAt(out, M(0.0, 0.0), M(tx, ty), 0.02f, floatArrayOf(1f, 1f, 1f))
             }
             "conic-line-ellipse" -> {
-                val a = p("a", 3.0); val b = p("b", 2.0); val k = p("k", 0.5); val d = p("d", 1.0)
+                // v9.26：兜底与数据默认一致（math-conic-line-ellipse：a=4、b=3、k=0、d=1）；旧版 a=3、b=2、k=0.5。
+                val a = p("a", 4.0); val b = p("b", 3.0); val k = p("k", 0.0); val d = p("d", 1.0)
                 val pts = (0..120).map { i -> val t = i / 120.0 * 2 * PI; M(a * cos(t), b * sin(t)) }
                 curveLine(pts, cyan)
                 curveLine(listOf(M(-5.0, -5 * k + d), M(5.0, 5 * k + d)), orange)
@@ -4008,10 +4009,12 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
             )
         }
         "mitosis3d" -> {
-            val m = True3DMath.mitosisReadouts(p("phase", 2.0).toInt())
+            // v9.26：末期（默认分支）补一句说明：每条染色体 1 条染色单体，避免把“染色单体 46 条”误读为仍有姐妹染色单体。
+            val phase = p("phase", 2.0).toInt()
+            val m = True3DMath.mitosisReadouts(phase)
             listOf(
                 "染色体 ${m.chromosomes} 条　染色单体 ${m.chromatids} 条　DNA ${m.dna}",
-                "时期：第 ${p("phase", 2.0).toInt() + 1} 期 / 共 5 期"
+                "时期：第 ${phase + 1} 期 / 共 5 期" + if (phase >= 4) "（末期：每条染色体 1 条染色单体）" else ""
             )
         }
         "magnet3d" -> when (shape) {
@@ -4595,7 +4598,8 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
                 )
             }
             "conic-line-ellipse" -> {
-                val a = p("a", 3.0); val b = p("b", 2.0); val k = p("k", 0.5); val d = p("d", 1.0)
+                // v9.26：兜底与数据默认一致（math-conic-line-ellipse：a=4、b=3、k=0、d=1）；旧版 a=3、b=2、k=0.5。
+                val a = p("a", 4.0); val b = p("b", 3.0); val k = p("k", 0.0); val d = p("d", 1.0)
                 val A = b * b + a * a * k * k; val B = 2 * a * a * k * d; val C = a * a * (d * d - b * b)
                 val disc = B * B - 4 * A * C
                 listOf(

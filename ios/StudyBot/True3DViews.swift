@@ -4106,7 +4106,8 @@ struct True3DSceneView: UIViewRepresentable {
             g.addChildNode(rodNode(from: M(0, 0), to: M(tx, ty), r: 0.02, color: .white))
             lbl("切线 ⊥ 半径", M(tx + 1.5, ty + 1), kind: .letter)
         case "conic-line-ellipse":
-            let a = p("a", 3), b = p("b", 2), k = p("k", 0.5), d = p("d", 1)
+            // v9.26：兜底与数据默认一致（math-conic-line-ellipse：a=4、b=3、k=0、d=1）；旧版 a=3、b=2、k=0.5。
+            let a = p("a", 4), b = p("b", 3), k = p("k", 0), d = p("d", 1)
             var pts: [SCNVector3] = []
             for i in 0...120 { let t = Double(i) / 120 * 2 * Double.pi; pts.append(M(a * cos(t), b * sin(t))) }
             curveLine(pts, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1))
@@ -4794,9 +4795,12 @@ struct True3DReadoutView: View {
             }
             return lines
         case "mitosis3d":
-            let m = True3D.mitosisReadouts(phase: Int(p("phase", 2)))
+            // v9.26：末期（默认分支）补一句说明：每条染色体 1 条染色单体，避免把“染色单体 46 条”误读为仍有姐妹染色单体。
+            // 变量名用 mitoPhase：同 switch 的 bio3d 分支已有 let phase，Swift 同 switch 内重名会报 invalid redeclaration。
+            let mitoPhase = Int(p("phase", 2))
+            let m = True3D.mitosisReadouts(phase: mitoPhase)
             return ["染色体 \(m.chromosomes) 条　染色单体 \(m.chromatids) 条　DNA \(m.dna)",
-                    "时期：第 \(Int(p("phase", 2)) + 1) 期 / 共 5 期"]
+                    "时期：第 \(mitoPhase + 1) 期 / 共 5 期" + (mitoPhase >= 4 ? "（末期：每条染色体 1 条染色单体）" : "")]
         case "magnet3d":
             switch model.data.shape ?? "bfield" {
             case "lorentz":
@@ -5176,7 +5180,8 @@ struct True3DReadoutView: View {
                 return ["切点 (\(String(format: "%.2f", r * cos(phi))), \(String(format: "%.2f", r * sin(phi))))　切线斜率 k = \(String(format: "%g", k))",
                         "切线 ⊥ 过切点的半径"]
             case "conic-line-ellipse":
-                let a = p("a", 3), b = p("b", 2), k = p("k", 0.5), d = p("d", 1)
+                // v9.26：兜底与数据默认一致（math-conic-line-ellipse：a=4、b=3、k=0、d=1）；旧版 a=3、b=2、k=0.5。
+                let a = p("a", 4), b = p("b", 3), k = p("k", 0), d = p("d", 1)
                 let A = b * b + a * a * k * k, B = 2 * a * a * k * d, C = a * a * (d * d - b * b)
                 let disc = B * B - 4 * A * C
                 return ["判别式 Δ = \(String(format: "%.2f", disc))　\(disc > 0 ? "Δ>0：相交（两交点）" : (abs(disc) < 1e-9 ? "Δ=0：相切" : "Δ<0：相离"))",
