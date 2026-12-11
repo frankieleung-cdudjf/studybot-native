@@ -968,9 +968,43 @@
       "subjective": 5,
       "totalScore": 100,
       "year": 2026
+    },
+    {
+      "answerNote": "2023 全国甲卷物理（自理综抽离，75 分钟，满分 110 分，14 题）。答案解析据教师版答案 PDF（2023年全国甲卷物理答案解析.pdf，公开整理版）逐题核对，选择题答案 1.B 2.D 3.D 4.C 5.A 6.BC 7.BD 8.AD、选修 13.(1)ABD、14.(1)ACE 与答案页一致。分值：选择题 8×6=48 分，实验 Q9 5 分、Q10 10 分，计算 Q11 12 分、Q12 20 分，选修 3-3 Q13 15 分、选修 3-4 Q14 15 分（二选一，计 15 分），合计 110 分。Q13、Q14 为选考题整题入库（各含 5 分选择小问与 10 分计算小问）；本地学生卷 PDF 将棱镜题印为 14 题、两道 10 分小问未编号，此处按题库连续编号规则排为 Q13、Q14。Q14(1)E 选项本地 PDF 印作“be 边”，按原卷与解析应为“bc 边”，已按 bc 边入库。Q3、Q5、Q6、Q7、Q8、Q9、Q10、Q14 含题图，题干已作文字说明；Q9(2)、Q10(2)、Q14(2)(i) 为作图题，答案为文字描述。",
+      "bundled": true,
+      "count": 14,
+      "duration": 75,
+      "file": "2023-jia-physics.json",
+      "id": "2023-jia-physics",
+      "objective": 8,
+      "paperIndexIds": [
+        "2023-JIA-physics-paper"
+      ],
+      "province": "全国甲卷",
+      "subject": "物理",
+      "subjective": 6,
+      "totalScore": 110,
+      "year": 2023
+    },
+    {
+      "answerNote": "2024 全国甲卷化学（自理综抽离，75 分钟，满分 100 分，12 题）。答案解析据教师版答案 PDF（2024年全国甲卷化学答案解析.pdf，公开整理版）逐题核对，选择题答案 1.C 2.D 3.C 4.B 5.A 6.C 7.D 与答案页一致。分值：选择题 7×6=42 分，必考 Q8 14 分、Q9 14 分、Q10 15 分，选考 3 选修 Q11 15 分、选修 5 Q12 15 分（二选一，计 15 分），合计 100 分。Q11、Q12 为选考题整题入库。Q3、Q4、Q6、Q7、Q8、Q9、Q10、Q11、Q12 含题图，题干已作文字说明；本地学生卷 PDF 封面所印“选择题共 13 小题、共 78 分”为组卷错误，按 papers-index 抽离结构（选择 7 题、非选 5 题）与答案页核对入库。Q7 B 选项印作 10⁻²·²¹（正确比值为 10²·²¹），已按原卷入库。",
+      "bundled": true,
+      "count": 12,
+      "duration": 75,
+      "file": "2024-jia-chemistry.json",
+      "id": "2024-jia-chemistry",
+      "objective": 7,
+      "paperIndexIds": [
+        "2024-JIA-chemistry-paper"
+      ],
+      "province": "全国甲卷",
+      "subject": "化学",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2024
     }
   ],
-  "totalQuestions": 1553,
+  "totalQuestions": 1579,
   "updatedAt": "2026-12-11",
   "version": 4
 }
