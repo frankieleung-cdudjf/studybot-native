@@ -1660,7 +1660,7 @@ struct True3DSceneView: UIViewRepresentable {
             }
             for (cx, n) in [(-1.6, Int(N1 / 50)), (1.6, Int(N2 / 50))] {
                 for i in 0..<min(n, 8) {
-                    let ring = SCNNode(geometry: SCNTorus(ringRadius: 0.3, tubeRadius: 0.06))
+                    let ring = SCNNode(geometry: SCNTorus(ringRadius: 0.3, pipeRadius: 0.06))
                     ring.geometry?.firstMaterial = mat(UIColor(red: 0.85, green: 0.6, blue: 0.25, alpha: 1))
                     ring.position = SCNVector3(Float(cx), Float(-1.0 + Double(i) * 0.28), 0)
                     g.addChildNode(ring)
@@ -2034,14 +2034,14 @@ struct True3DSceneView: UIViewRepresentable {
                 lf.position = SCNVector3(Float(fx) - 0.06, -0.35, 0); g.addChildNode(lf)
             }
             let candle = cylinderNode(r: 0.09, h: objH, color: UIColor(white: 0.95, alpha: 1))
-            candle.position = SCNVector3(Float(-uS), objH / 2, 0); g.addChildNode(candle)
+            candle.position = SCNVector3(Float(-uS), Float(objH / 2), 0); g.addChildNode(candle)
             let flame = sphereNode(r: 0.09, color: UIColor(red: 1, green: 0.6, blue: 0.15, alpha: 1))
-            flame.position = SCNVector3(Float(-uS), objH + 0.1, 0); g.addChildNode(flame)
+            flame.position = SCNVector3(Float(-uS), Float(objH + 0.1), 0); g.addChildNode(flame)
             let imgH = objH * CGFloat(m)
             let img = cylinderNode(r: 0.07, h: imgH, color: UIColor(red: 1, green: 0.6, blue: 0.3, alpha: 1))
-            img.position = SCNVector3(Float(vS), imgH / 2, 0); g.addChildNode(img)
+            img.position = SCNVector3(Float(vS), Float(imgH / 2), 0); g.addChildNode(img)
             let li = labelNode("实像（倒立缩小）", size: 0.12, kind: .other)
-            li.position = SCNVector3(Float(vS) - 0.5, imgH + 0.25, 0); g.addChildNode(li)
+            li.position = SCNVector3(Float(vS) - 0.5, Float(imgH + 0.25), 0); g.addChildNode(li)
             let topY = Float(objH)
             // ① 平行光线 → 过像方焦点 F′；② 过光心 O 直进；③ 过物方焦点 F → 平行射出
             g.addChildNode(lineNode(points: [SCNVector3(Float(-uS), topY, 0), SCNVector3(0, topY, 0)], color: gold))
@@ -2098,10 +2098,19 @@ struct True3DSceneView: UIViewRepresentable {
             let (_, crit) = True3D.refraction(theta1Deg: theta, n: n)
             let total = theta >= crit
             let t = theta * Double.pi / 180
-            // 半圆玻璃砖（半透明半圆柱）
-            let dome = SCNNode(geometry: SCNCylinder(topRadius: 0, bottomRadius: 1.6, height: 0.1))
-            dome.geometry?.firstMaterial = mat(UIColor(red: 0.3, green: 0.6, blue: 0.9, alpha: 1), alpha: 0.35)
-            dome.position = SCNVector3(0, 0, 0); g.addChildNode(dome)
+            // 半圆玻璃砖（半透明半圆柱：与下方弧线同口径的上半圆，UIBezierPath 折线描出，
+            // SCNCylinder 没有 topRadius/bottomRadius 初始化器，不能当截锥用）
+            let domePath = UIBezierPath()
+            domePath.move(to: CGPoint(x: 1.6, y: 0))
+            for i in 1...24 {
+                let a = Double(i) / 24 * Double.pi
+                domePath.addLine(to: CGPoint(x: 1.6 * cos(a), y: 1.6 * sin(a)))
+            }
+            domePath.close()
+            let domeShape = SCNShape(path: domePath, extrusionDepth: 0.1)
+            domeShape.firstMaterial = mat(UIColor(red: 0.3, green: 0.6, blue: 0.9, alpha: 1), alpha: 0.35)
+            let dome = SCNNode(geometry: domeShape)
+            dome.position = SCNVector3(0, 0, -0.05); g.addChildNode(dome)
             var arc: [SCNVector3] = []
             for i in 0...24 {
                 let a = Double(i) / 24 * Double.pi
@@ -2871,7 +2880,7 @@ struct True3DSceneView: UIViewRepresentable {
             g.addChildNode(earth)
             let le = labelNode("地球", size: 0.13, kind: .letter)
             le.position = SCNVector3(-0.3, -1.4, 0); g.addChildNode(le)
-            let rO = 1.0 + Float(h) / 400 * 1.2
+            let rO = 1.0 + h / 400 * 1.2
             var orbit: [SCNVector3] = []
             for i in 0...72 {
                 let f = Double(i) / 72 * 2 * Double.pi
@@ -2883,9 +2892,9 @@ struct True3DSceneView: UIViewRepresentable {
             sat.position = SCNVector3(Float(rO * cos(th)), Float(rO * sin(th)), 0)
             g.addChildNode(sat)
             let tx = -sin(th), ty = cos(th)
-            g.addChildNode(arrowNode(from: SCNVector3(Float(rO * cos(th)), Float(rO * sin(th)), 0),
-                                     to: SCNVector3(Float(rO * cos(th) + tx * 0.8), Float(rO * sin(th) + ty * 0.8), 0),
-                                     color: gold))
+            let satPos = SCNVector3(Float(rO * cos(th)), Float(rO * sin(th)), 0)
+            let tanPos = SCNVector3(Float(rO * cos(th) + tx * 0.8), Float(rO * sin(th) + ty * 0.8), 0)
+            g.addChildNode(arrowNode(from: satPos, to: tanPos, color: gold))
             let lv = labelNode("v=\(String(format: "%.2f", v))km/s", size: 0.13, kind: .number)
             lv.position = SCNVector3(Float(rO * cos(th)) - 0.4, Float(rO * sin(th)) + 0.5, 0)
             g.addChildNode(lv)
@@ -3203,9 +3212,9 @@ struct True3DSceneView: UIViewRepresentable {
         }
         func triVerts(a: Double, y: CGFloat) -> [SCNVector3] {
             let rb = a / sqrt(3)
-            return [SCNVector3(Float(rb), y, 0),
-                    SCNVector3(Float(-rb / 2), y, Float(rb * sqrt(3) / 2)),
-                    SCNVector3(Float(-rb / 2), y, Float(-rb * sqrt(3) / 2))]
+            return [SCNVector3(Float(rb), Float(y), 0),
+                    SCNVector3(Float(-rb / 2), Float(y), Float(rb * sqrt(3) / 2)),
+                    SCNVector3(Float(-rb / 2), Float(y), Float(-rb * sqrt(3) / 2))]
         }
         switch shape {
         case "cone":
@@ -3304,7 +3313,7 @@ struct True3DSceneView: UIViewRepresentable {
                                size: 0.12, kind: .number)
             lr.position = SCNVector3(-1.4, -0.5, 0); g.addChildNode(lr)
             let cyl = cylinderNode(r: CGFloat(r) * 0.9, h: CGFloat(h) * 0.9, color: solidColor, alpha: 0.25)
-            cyl.position = SCNVector3(Float(w / 2) + 1.6, hh / 2, 0); g.addChildNode(cyl)
+            cyl.position = SCNVector3(Float(w / 2) + 1.6, Float(hh / 2), 0); g.addChildNode(cyl)
         case "cone-unfold":
             let r = p("r", 2), h = p("h", 3)
             let l = sqrt(r * r + h * h)
@@ -3341,7 +3350,7 @@ struct True3DSceneView: UIViewRepresentable {
             func hexVerts(y: CGFloat) -> [SCNVector3] {
                 (0..<6).map { k in
                     let f = Double(k) / 6 * 2 * Double.pi
-                    return SCNVector3(Float(a * 0.9 * cos(f)), y, Float(a * 0.9 * sin(f)))
+                    return SCNVector3(Float(a * 0.9 * cos(f)), Float(y), Float(a * 0.9 * sin(f)))
                 }
             }
             let bot = hexVerts(y: 0), top = hexVerts(y: CGFloat(h) * 0.9)
