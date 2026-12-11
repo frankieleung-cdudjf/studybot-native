@@ -1036,9 +1036,111 @@
       "subjective": 5,
       "totalScore": 100,
       "year": 2025
+    },
+    {
+      "answerNote": "2024 上海物理（60 分钟，21 题）。题干、答案与解析据教师版答案解析文件（2024年上海卷物理答案解析.pdf，titleROC 编者补写）逐题核对。分值：本地试卷未标注逐题分值，按上海等级考常规结构推断（选择题 4 分/题、填空题 2 分/空、Q10 8 分、Q12 4 分、Q13 6 分、Q17 8 分、Q18 6 分、Q19 8 分、Q21 6 分，合计 100 分）；如与官方评分标准有出入，以官方为准。含图题干已标注（见原卷图）：Q2、Q6(1)i、Q21(1)i 的图示选项据原卷图以文字描述；Q6 选项公式因答案 PDF 文本层分数错行，已按解析式 λ=Dd/((N−1)L) 重组。",
+      "bundled": true,
+      "count": 21,
+      "duration": 60,
+      "file": "2024-shanghai-physics.json",
+      "id": "2024-shanghai-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2024-SH-physics-paper"
+      ],
+      "province": "上海",
+      "subject": "物理",
+      "subjective": 11,
+      "totalScore": 100,
+      "year": 2024
+    },
+    {
+      "answerNote": "2024 广西物理（75 分钟，15 题）。题干、答案与解析据教师版答案解析文件（2024年广西卷物理答案解析.pdf）逐题核对。分值：本地试卷未标注逐题分值，按广西卷常规结构推断（单选 4 分/题、多选 6 分/题、Q11 实验 8 分、Q12 实验 8 分、Q13 10 分、Q14 12 分、Q15 16 分，合计 100 分）；如与官方评分标准有出入，以官方为准。含图题干已标注（见原卷图）。Q5 选项 D 为(1+√2/2)mv/(qB)，Q9、Q10 选项公式据答案 PDF 核对。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2024-guangxi-physics.json",
+      "id": "2024-guangxi-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2024-GX-physics-paper"
+      ],
+      "province": "广西",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2024
+    },
+    {
+      "answerNote": "2024 江西物理（75 分钟，15 题）。题干、答案与解析据教师版答案解析文件（2024年江西卷物理答案解析.pdf）逐题核对。分值：本地试卷未标注逐题分值，按江西卷常规结构推断（单选 4 分/题、多选 6 分/题、Q11 实验 8 分、Q12 实验 8 分、Q13 10 分、Q14 12 分、Q15 16 分，合计 100 分）；如与官方评分标准有出入，以官方为准。含图题干已标注（见原卷图）。Q7 U−B 图线斜率据答案（n≈2.3×10¹⁶ m⁻²）反推约 0.27 V/T；Q8 四幅图像选项据答案解析文字描述；Q15(3) 界限沿用卷面图（b）的高度比 4.84（教师版答案原注）。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2024-jiangxi-physics.json",
+      "id": "2024-jiangxi-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2024-JX-physics-paper"
+      ],
+      "province": "江西",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2024
+    },
+    {
+      "answerNote": "2024 海南物理（90 分钟，18 题）。题干、答案与解析据教师版答案解析文件（2024年海南卷物理答案解析.pdf）逐题核对。分值：本地试卷未标注逐题分值，按海南卷常规结构推断（单选 4 分/题、多选 5 分/题、Q14 实验 8 分、Q15 实验 10 分、Q16 7 分、Q17 8 分、Q18 10 分，合计 100 分；多选选对不全 3 分）；如与官方评分标准有出入，以官方为准。含图题干已标注（见原卷图）。Q12 中垂线场强最大点到 O 点的距离据答案解析为(√2/2)r，选项 A 的(√3/3)r 为干扰项。",
+      "bundled": true,
+      "count": 18,
+      "duration": 90,
+      "file": "2024-hainan-physics.json",
+      "id": "2024-hainan-physics",
+      "objective": 13,
+      "paperIndexIds": [
+        "2024-HAIN-physics-paper"
+      ],
+      "province": "海南",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2024
+    },
+    {
+      "answerNote": "2024 甘肃物理（75 分钟，15 题）。题干、答案与解析据教师版答案解析文件（2024年甘肃卷物理答案解析.pdf）逐题核对。分值：本地试卷未标注逐题分值，按甘肃卷常规结构推断（单选 4 分/题、多选 5 分/题、Q11 实验 7 分、Q12 实验 10 分、Q13 10 分、Q14 14 分、Q15 16 分，合计 100 分）；如与官方评分标准有出入，以官方为准。含图题干已标注（见原卷图）。Q13 题干“B 的体积变为原来的 3/4”据答案解析核定（教师版解析按 VB′=(3/4)V、VA′=(5/4)V 计算，与 pA=4p₀/5、pB=2p₀/3 自洽；试卷 PDF 文本层分数错行易误读为 4/3）。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2024-gansu-physics.json",
+      "id": "2024-gansu-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2024-GS-physics-paper"
+      ],
+      "province": "甘肃",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2024
+    },
+    {
+      "answerNote": "2024 贵州物理（75 分钟，15 题）。题干、答案与解析据教师版答案解析文件（2024年贵州卷物理答案解析.pdf）逐题核对。分值：本地试卷未标注逐题分值，按贵州卷常规结构推断（单选 4 分/题、多选 5 分/题、Q11 实验 6 分、Q12 实验 10 分、Q13 8 分、Q14 15 分、Q15 18 分，合计 100 分）；如与官方评分标准有出入，以官方为准。含图题干已标注（见原卷图）。Q12(4) 电流表示数原文分数错行（“Ikg”），据答案解析推导（RT=50(k−1) Ω）核定为 Ig/k。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2024-guizhou-physics.json",
+      "id": "2024-guizhou-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2024-GZ-physics-paper"
+      ],
+      "province": "贵州",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2024
     }
   ],
-  "totalQuestions": 1609,
+  "totalQuestions": 1708,
   "updatedAt": "2026-12-11",
   "version": 4
 }
