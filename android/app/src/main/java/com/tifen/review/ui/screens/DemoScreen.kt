@@ -315,19 +315,25 @@ private fun DemoDetail(model: DemoModel) {
                 )
             }
         }
-        // v9.2 实验场景画布（仪器/装置/场景 + 动态过程 + 标注）
-        LabSceneCanvas(model, params, progress, playing, intensity)
-        when (model.id) {
-            "builtin-projectile" -> ProjectileCanvas(params)
-            "builtin-collision" -> CollisionCanvas(params)
-            "builtin-galvanic" -> GalvanicCanvas(params)
-            else -> when (model.kind) {
-                "func" -> FuncCanvas(model, params)
-                "mol" -> MoleculeCanvas(model, params)
-                "reaction" -> ReactionCanvas(model, params)
-                "diagram" -> DiagramCanvas(model, params)
-                "conic", "solid", "vector", "chart", "phys" -> GenericSimCanvas(model, params)
-                else -> GenericSimCanvas(model, params)
+        // v9.3 Lane D 真 3D：engine == "scenekit" 的模型走 OpenGL ES 自绘；
+        // 旧模型继续走 2D Canvas（LabSceneCanvas + 按 kind 分发的 Canvas）。
+        if (model.engine == "scenekit") {
+            True3DView(model, params, progress, playing)
+        } else {
+            // v9.2 实验场景画布（仪器/装置/场景 + 动态过程 + 标注）
+            LabSceneCanvas(model, params, progress, playing, intensity)
+            when (model.id) {
+                "builtin-projectile" -> ProjectileCanvas(params)
+                "builtin-collision" -> CollisionCanvas(params)
+                "builtin-galvanic" -> GalvanicCanvas(params)
+                else -> when (model.kind) {
+                    "func" -> FuncCanvas(model, params)
+                    "mol" -> MoleculeCanvas(model, params)
+                    "reaction" -> ReactionCanvas(model, params)
+                    "diagram" -> DiagramCanvas(model, params)
+                    "conic", "solid", "vector", "chart", "phys" -> GenericSimCanvas(model, params)
+                    else -> GenericSimCanvas(model, params)
+                }
             }
         }
         // v9.2 实时读数 + 现象

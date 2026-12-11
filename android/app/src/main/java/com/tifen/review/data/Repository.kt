@@ -74,7 +74,8 @@ object Repo {
             catalog = readAsset("review-catalog.json", { json.decodeFromString<ReviewCatalog>(it) }, ReviewCatalog())
             papers = readAsset("papers-index.json", { json.decodeFromString<List<PaperIndex>>(it) }, emptyList())
             formulas = readAsset("formulas.json", { json.decodeFromString<FormulaBook>(it).formulas }, emptyList())
-            val demoFiles = listOf("demo-math.json", "demo-physics.json", "demo-chem.json", "demo-bio.json", "demo-geo.json")
+            // v9.3 Lane D：真 3D 模型分包（13 个，数理化生四科；地理不在真 3D 范围内）
+            val demoFiles = listOf("demo-math.json", "demo-physics.json", "demo-chem.json", "demo-bio.json", "demo-geo.json", "demo-true3d-batch1.json")
             demos = demoFiles.flatMap { f ->
                 readAsset("demo-packs/$f", { json.decodeFromString<List<DemoModel>>(it) }, emptyList())
             }
