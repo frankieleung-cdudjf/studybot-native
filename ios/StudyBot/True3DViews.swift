@@ -3883,9 +3883,9 @@ struct True3DSceneView: UIViewRepresentable {
         switch shape {
         case "func":
             if let expr = model.data.expr {
-                let segs = sampleFunction(expr, params: params, xRange: -6...6, steps: 240)
+                let segs = sampleFunction(expr: expr, params: params, xRange: -6...6, steps: 240)
                 for seg in segs { curveLine(seg.map { M($0.x, $0.y) }, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1)) }
-                let feats = functionFeatures(segs)
+                let feats = functionFeatures(segments: segs)
                 for zx in feats.zeros { dot(M(zx, 0), color: .green); lbl(String(format: "零点 %.2f", zx), M(zx, 0), kind: .number) }
                 for ex in feats.extrema { dot(M(ex.x, ex.y), color: .orange); lbl(String(format: "(%.2f, %.2f)", ex.x, ex.y), M(ex.x, ex.y), kind: .number) }
                 // 渐近线（竖直）：从表达式里找分母为零的近似位置——用采样断点处标出
@@ -4227,18 +4227,18 @@ struct True3DSceneView: UIViewRepresentable {
         case "gene-expression":
             // DNA → mRNA → 核糖体 → 多肽链
             for i in 0..<6 {
-                dot(-2.0 + Double(i) * 0.3, 1.2, 0, UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1), r: 0.14)
+                dot(-2.0 + Double(i) * 0.3, 1.2, 0, color: UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1), r: 0.14)
             }
             lbl("DNA（模板链）", -2.0, 1.7)
             for i in 0..<6 {
-                dot(-2.0 + Double(i) * 0.3, 0.2, 0, UIColor(red: 0.3, green: 0.85, blue: 0.5, alpha: 1), r: 0.11)
+                dot(-2.0 + Double(i) * 0.3, 0.2, 0, color: UIColor(red: 0.3, green: 0.85, blue: 0.5, alpha: 1), r: 0.11)
             }
             lbl("mRNA（转录产物）", -2.0, 0.7)
             let ribo = sphereNode(r: 0.45, color: UIColor(red: 0.6, green: 0.5, blue: 0.95, alpha: 1))
             ribo.position = SCNVector3(1.2, -0.8, 0); g.addChildNode(ribo)
             lbl("核糖体（翻译）", 1.2, -0.2)
             for i in 0..<5 {
-                dot(0.4 + Double(i) * 0.3, -1.6, 0, UIColor(red: 1, green: 0.4, blue: 0.4, alpha: 1), r: 0.11)
+                dot(0.4 + Double(i) * 0.3, -1.6, 0, color: UIColor(red: 1, green: 0.4, blue: 0.4, alpha: 1), r: 0.11)
             }
             lbl("多肽链（氨基酸）", 0.4, -2.1)
             g.addChildNode(arrowNode(from: SCNVector3(-1.0, 1.2, 0), to: SCNVector3(-1.0, 0.4, 0), color: .white))
@@ -4333,7 +4333,7 @@ struct True3DSceneView: UIViewRepresentable {
             // 示意：画 2 对同源染色体（4 条 X），真实数目在读数面板
             let cols: [UIColor] = [UIColor(red: 0.95, green: 0.4, blue: 0.4, alpha: 1), UIColor(red: 0.3, green: 0.7, blue: 1, alpha: 1)]
             for i in 0..<4 {
-                chrom(-1.2 + Double(i % 2) * 1.2, 1.2 - Double(i / 2) * 1.2, 0, cols[i / 2])
+                chrom(-1.2 + Double(i % 2) * 1.2, 1.2 - Double(i / 2) * 1.2, 0, color: cols[i / 2])
             }
             lbl("示意：2 对同源染色体", -1.8, 2.2)
             lbl("染色体 \(chromN) 条 · 染色单体 \(chromatidN) 条", -1.8, -1.2, kind: .number)
@@ -4343,7 +4343,7 @@ struct True3DSceneView: UIViewRepresentable {
             let line = Int(p("line", 0))
             let nodes = line == 0 ? ["抗原", "B 细胞", "浆细胞", "抗体"] : ["抗原", "T 细胞", "效应 T 细胞", "靶细胞裂解"]
             for (i, n) in nodes.enumerated() {
-                dot(-1.8 + Double(i) * 1.2, 0.8, 0, i == phase ? UIColor(red: 0.95, green: 0.6, blue: 0.15, alpha: 1) : UIColor(white: 0.6, alpha: 1), r: 0.22)
+                dot(-1.8 + Double(i) * 1.2, 0.8, 0, color: i == phase ? UIColor(red: 0.95, green: 0.6, blue: 0.15, alpha: 1) : UIColor(white: 0.6, alpha: 1), r: 0.22)
                 lbl(n, -1.8 + Double(i) * 1.2, 1.2)
                 if i < 3 {
                     g.addChildNode(arrowNode(from: SCNVector3(Float(-1.8 + Double(i) * 1.2 + 0.25), 0.8, 0),
@@ -4355,18 +4355,18 @@ struct True3DSceneView: UIViewRepresentable {
             lbl("记忆细胞：二次应答更快更强", -1.8, -1.2)
         case "hormone":
             let glu = p("glucose", 5.5)
-            dot(0, 1.2, 0, UIColor(red: 1, green: 0.8, blue: 0.3, alpha: 1), r: 0.3)
+            dot(0, 1.2, 0, color: UIColor(red: 1, green: 0.8, blue: 0.3, alpha: 1), r: 0.3)
             lbl("血糖", 0, 1.7)
             lbl(String(format: "%.1f mmol/L", glu), 0, -0.2, kind: .number)
-            dot(-1.6, -0.6, 0, UIColor(red: 0.3, green: 0.8, blue: 1, alpha: 1), r: 0.22)
+            dot(-1.6, -0.6, 0, color: UIColor(red: 0.3, green: 0.8, blue: 1, alpha: 1), r: 0.22)
             lbl("胰岛素（降血糖）", -1.6, -1.1)
-            dot(1.6, -0.6, 0, UIColor(red: 1, green: 0.5, blue: 0.3, alpha: 1), r: 0.22)
+            dot(1.6, -0.6, 0, color: UIColor(red: 1, green: 0.5, blue: 0.3, alpha: 1), r: 0.22)
             lbl("胰高血糖素（升血糖）", 1.6, -1.1)
             g.addChildNode(arrowNode(from: SCNVector3(0, 0.9, 0), to: SCNVector3(-1.4, -0.4, 0), color: UIColor(red: 0.3, green: 0.8, blue: 1, alpha: 1)))
             g.addChildNode(arrowNode(from: SCNVector3(0, 0.9, 0), to: SCNVector3(1.4, -0.4, 0), color: UIColor(red: 1, green: 0.5, blue: 0.3, alpha: 1)))
             lbl(glu > 6.1 ? "血糖偏高 → 胰岛素分泌增加" : (glu < 3.9 ? "血糖偏低 → 胰高血糖素分泌增加" : "血糖正常 3.9–6.1"), -1.8, 2.4, kind: .number)
         case "nerve":
-            dot(-1.8, 0.8, 0, UIColor(red: 0.7, green: 0.5, blue: 0.95, alpha: 1), r: 0.4)
+            dot(-1.8, 0.8, 0, color: UIColor(red: 0.7, green: 0.5, blue: 0.95, alpha: 1), r: 0.4)
             lbl("细胞体", -1.8, 1.4)
             g.addChildNode(rodNode(from: SCNVector3(-1.4, 0.8, 0), to: SCNVector3(1.8, 0.8, 0), r: 0.08, color: UIColor(red: 0.95, green: 0.7, blue: 0.3, alpha: 1)))
             for i in 0..<3 {
@@ -4389,7 +4389,7 @@ struct True3DSceneView: UIViewRepresentable {
                          ("次级消费者", UIColor(red: 0.95, green: 0.5, blue: 0.2, alpha: 1), 1.5, 1.0),
                          ("分解者", UIColor(red: 0.8, green: 0.6, blue: 0.4, alpha: 1), 0, -1.0)]
             for (i, n) in nodes.enumerated() {
-                dot(n.2, n.3, 0, i == lv ? n.1 : UIColor(white: 0.5, alpha: 1), r: 0.3)
+                dot(n.2, n.3, 0, color: i == lv ? n.1 : UIColor(white: 0.5, alpha: 1), r: 0.3)
                 lbl(n.0, n.2, n.3 + 0.4)
             }
             g.addChildNode(arrowNode(from: SCNVector3(-1.2, 1.0, 0), to: SCNVector3(-0.3, 1.0, 0), color: .white))
@@ -4435,16 +4435,16 @@ struct True3DSceneView: UIViewRepresentable {
                 g.addChildNode(rodNode(from: prev, to: cur, r: 0.12, color: UIColor(red: 0.3, green: 0.8, blue: 0.3, alpha: 1)))
                 prev = cur
             }
-            dot(px + 0.1, py + 0.2, 0, UIColor(red: 1, green: 0.85, blue: 0.3, alpha: 1), r: 0.18)
+            dot(px + 0.1, py + 0.2, 0, color: UIColor(red: 1, green: 0.85, blue: 0.3, alpha: 1), r: 0.18)
             lbl("胚芽鞘顶端", px + 0.1, py + 0.5)
             g.addChildNode(arrowNode(from: SCNVector3(2.0, 1.5, 0), to: SCNVector3(0.8, 0.5, 0), color: UIColor(red: 1, green: 0.85, blue: 0.3, alpha: 1)))
             lbl("单侧光", 2.0, 1.8)
             // 生长素：背光侧多（右侧点多）
             for i in 0..<6 {
-                dot(0.25, -1.0 + Double(i) * 0.35, 0.15, UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1), r: 0.06)
+                dot(0.25, -1.0 + Double(i) * 0.35, 0.15, color: UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1), r: 0.06)
             }
             for i in 0..<2 {
-                dot(-0.25, -0.8 + Double(i) * 0.5, 0.15, UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1), r: 0.06)
+                dot(-0.25, -0.8 + Double(i) * 0.5, 0.15, color: UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1), r: 0.06)
             }
             lbl("生长素：背光侧多 → 背光侧生长快", -1.8, -2.2)
             lbl(String(format: "弯曲角 ≈%.0f°", bend * 180 / Double.pi), -1.8, 2.2, kind: .number)
@@ -4452,14 +4452,14 @@ struct True3DSceneView: UIViewRepresentable {
             let t = Int(p("t", 1))
             if t == 0 {
                 for i in 0..<10 {
-                    dot(-2.0 + Double(i) * 0.45, 0.5, 0, UIColor(red: 0.3 + Double(i) * 0.05, green: 0.7, blue: 1, alpha: 1), r: 0.14)
+                    dot(-2.0 + Double(i) * 0.45, 0.5, 0, color: UIColor(red: 0.3 + Double(i) * 0.05, green: 0.7, blue: 1, alpha: 1), r: 0.14)
                     lbl("aa\(i + 1)", -2.0 + Double(i) * 0.45, 0.8, kind: .number, size: 0.09)
                 }
                 lbl("一级结构：氨基酸序列（肽键连接）", -1.8, 1.6)
             } else if t == 1 {
                 for i in 0..<24 {
                     let a = Double(i) * Double.pi / 3
-                    dot(cos(a) * 0.7, -1.5 + Double(i) * 0.13, sin(a) * 0.7, UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1), r: 0.12)
+                    dot(cos(a) * 0.7, -1.5 + Double(i) * 0.13, sin(a) * 0.7, color: UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1), r: 0.12)
                 }
                 lbl("二级结构：α-螺旋（氢键维持）", -1.8, 2.2)
                 for i in 0..<3 {
@@ -4471,7 +4471,7 @@ struct True3DSceneView: UIViewRepresentable {
                 for i in 0..<16 {
                     let a = Double(i) * 1.7
                     dot(cos(a) * (0.4 + Double(i % 4) * 0.2), -1.0 + Double(i) * 0.13, sin(a) * 0.5,
-                        UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1), r: 0.13)
+                        color: UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1), r: 0.13)
                 }
                 lbl("三级结构：整条链盘曲折叠", -1.8, 2.2)
                 lbl("维系：疏水作用、氢键、盐桥", -1.8, -1.8)
@@ -4919,8 +4919,8 @@ struct True3DReadoutView: View {
             switch shape {
             case "func":
                 guard let expr = model.data.expr else { return [] }
-                let segs = sampleFunction(expr, params: params, xRange: -6...6, steps: 240)
-                let feats = functionFeatures(segs)
+                let segs = sampleFunction(expr: expr, params: params, xRange: -6...6, steps: 240)
+                let feats = functionFeatures(segments: segs)
                 let z = feats.zeros.map { String(format: "%.2f", $0) }.joined(separator: "、")
                 let e = feats.extrema.map { String(format: "(%.2f, %.2f)", $0.x, $0.y) }.joined(separator: "、")
                 return ["零点：\(z.isEmpty ? "无（采样区间内）" : z)　极值点：\(e.isEmpty ? "无" : e)",
