@@ -57,16 +57,16 @@ lessonsLoading = true
 DispatchQueue.global(qos: .userInitiated).async {
 let url = Bundle.main.url(forResource: "review-lessons", withExtension: "json")
 var file: ReviewLessonsFile?
-var error: String?
+var loadErr: String?
 if let url, let data = try? Data(contentsOf: url) {
 do { file = try JSONDecoder().decode(ReviewLessonsFile.self, from: data) }
-catch { error = "review-lessons.json 解析失败：\(error.localizedDescription)" }
+catch { loadErr = "review-lessons.json 解析失败：\(error.localizedDescription)" }
 } else {
-error = "Bundle 缺少 review-lessons.json"
+loadErr = "Bundle 缺少 review-lessons.json"
 }
 DispatchQueue.main.async {
 if let file { self.lessons = file.lessons }
-if let error { self.loadError = error }
+if let loadErr { self.loadError = loadErr }
 self.lessonsLoaded = true
 self.lessonsLoading = false
 }
