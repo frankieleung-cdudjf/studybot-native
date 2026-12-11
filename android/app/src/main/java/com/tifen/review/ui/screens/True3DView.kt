@@ -3496,7 +3496,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                 curveLine(listOf(M(-5.0, d), M(5.0, d)), orange)
             }
             "conic-chord" -> {
-                val r = p("r", 2.0); val d = p("d", 1.0)
+                // v9.22：兜底 r 与数据默认一致（math-conic-chord：r=4）；旧版 r=2。
+                val r = p("r", 4.0); val d = p("d", 1.0)
                 val pts = (0..120).map { i -> val t = i / 120.0 * 2 * PI; M(r * cos(t), r * sin(t)) }
                 curveLine(pts, cyan)
                 val half = sqrt(maxOf(r * r - d * d, 0.0))
@@ -3546,10 +3547,17 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                 // ① vector-coord 的数据参数是 x1/y1/x2/y2，之前读 ax/ay/bx/by 默认值，四个分量滑杆拖了没反应；
                 // ② vector-decomp 外层又画了一支青色 a 箭头，与内层绿色分解向量 a 重叠；
                 // ③ vector-collinear 外层又画了一支橙色 b 箭头，与内层 b=λa 箭头重叠。两处外层箭头现按形状抑制。
-                val ax = if (shape == "vector-coord") p("x1", 2.0) else p("ax", 2.0)
-                val ay = if (shape == "vector-coord") p("y1", 1.0) else p("ay", 1.0)
-                val bx = if (shape == "vector-coord") p("x2", 1.0) else p("bx", 1.0)
-                val by = if (shape == "vector-coord") p("y2", 2.0) else p("by", 2.0)
+                // v9.22：兜底按形状取各模型自身数据默认（缺参时画面与读数一致）；旧版全形状 (2,1)/(1,2)。
+                val (dAx, dAy, dBx, dBy) = when (shape) {
+                    "vector-proj" -> doubleArrayOf(2.0, 1.0, 3.0, 0.0)   // math-vector-proj：a=(2,1)、b=(3,0)
+                    "vector-dot" -> doubleArrayOf(3.0, 0.0, 2.0, 2.0)    // math-vector-dot：a=(3,0)、b=(2,2)
+                    "vector-angle" -> doubleArrayOf(3.0, 1.0, 1.0, 3.0)  // math-vector-angle：a=(3,1)、b=(1,3)
+                    else -> doubleArrayOf(2.0, 1.0, 1.0, 2.0)            // vector-add / collinear / decomp
+                }
+                val ax = if (shape == "vector-coord") p("x1", 2.0) else p("ax", dAx)
+                val ay = if (shape == "vector-coord") p("y1", 1.0) else p("ay", dAy)
+                val bx = if (shape == "vector-coord") p("x2", 1.0) else p("bx", dBx)
+                val by = if (shape == "vector-coord") p("y2", 2.0) else p("by", dBy)
                 val o = M(0.0, 0.0)
                 if (shape != "vector-decomp") out += arrowDraws(o, M(ax, ay), cyan)
                 if (shape != "vector-decomp" && shape != "vector-collinear") out += arrowDraws(o, M(bx, by), orange)
@@ -3588,7 +3596,8 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                 val a1 = p("a1", 1.0)
                 val b4 = MeshBuilder()
                 for (i in 0 until n) {
-                    val term = if (isGeo) a1 * p("q", 0.5).pow(i) else a1 + p("d", 2.0) * i
+                    // v9.22：等差和兜底 d 与数据默认一致（math-chart-arith-sum：d=1）；旧版 d=2。
+                    val term = if (isGeo) a1 * p("q", 0.5).pow(i) else a1 + p("d", 1.0) * i
                     val h = maxOf(term * 0.35, 0.05).toFloat()
                     b4.boxAt(out, ((i - n / 2) * 0.7).toFloat(), h / 2, 0f, 0.45f, h, 0.45f, floatArrayOf(0.3f, 0.7f, 1f))
                 }
@@ -4569,7 +4578,8 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
                 )
             }
             "conic-chord" -> {
-                val r = p("r", 2.0); val d = p("d", 1.0)
+                // v9.22：兜底 r 与数据默认一致（math-conic-chord：r=4）；旧版 r=2。
+                val r = p("r", 4.0); val d = p("d", 1.0)
                 val l = 2 * sqrt(maxOf(r * r - d * d, 0.0))
                 listOf(
                     "弦长 l = 2√(r²−d²) = ${f2(l)}　d = ${fg(d)}",
@@ -4633,16 +4643,16 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
                 )
             }
             "vector-dot" -> {
-                // v9.21：兜底 bx/by 与向量组数据默认一致（b=(3,0)）；旧版 (1,2)。
-                val ax = p("ax", 2.0); val ay = p("ay", 1.0); val bx = p("bx", 3.0); val by = p("by", 0.0)
+                // v9.22：兜底与自身数据默认一致（math-vector-dot：a=(3,0)、b=(2,2)）；v9.21 误写为向量组 (3,0)。
+                val ax = p("ax", 3.0); val ay = p("ay", 0.0); val bx = p("bx", 2.0); val by = p("by", 2.0)
                 listOf(
                     "a·b = ${f2(ax * bx + ay * by)} = |a||b|cosθ",
                     "a·b = x₁x₂+y₁y₂；垂直时 a·b = 0"
                 )
             }
             "vector-angle" -> {
-                // v9.21：兜底 bx/by 与向量组数据默认一致（b=(3,0)）；旧版 (1,2)。
-                val ax = p("ax", 2.0); val ay = p("ay", 1.0); val bx = p("bx", 3.0); val by = p("by", 0.0)
+                // v9.22：兜底与自身数据默认一致（math-vector-angle：a=(3,1)、b=(1,3)）；v9.21 误写为向量组 (3,0)。
+                val ax = p("ax", 3.0); val ay = p("ay", 1.0); val bx = p("bx", 1.0); val by = p("by", 3.0)
                 val dotAB = ax * bx + ay * by
                 val ma = sqrt(ax * ax + ay * ay); val mb = sqrt(bx * bx + by * by)
                 val cosT = if (ma > 0 && mb > 0) maxOf(-1.0, minOf(1.0, dotAB / (ma * mb))) else 1.0

@@ -4082,7 +4082,8 @@ struct True3DSceneView: UIViewRepresentable {
             lbl(d < r ? "相交" : (abs(d - r) < 1e-9 ? "相切" : "相离"), M(4, d), kind: .number)
             lbl(String(format: "d=%.1f r=%.1f", d, r), M(-4, d + 0.8), kind: .number)
         case "conic-chord":
-            let r = p("r", 2), d = p("d", 1)
+            // v9.22：兜底 r 与数据默认一致（math-conic-chord：r=4）；旧版 r=2。
+            let r = p("r", 4), d = p("d", 1)
             var pts: [SCNVector3] = []
             for i in 0...120 { let t = Double(i) / 120 * 2 * Double.pi; pts.append(M(r * cos(t), r * sin(t))) }
             curveLine(pts, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1))
@@ -4154,7 +4155,15 @@ struct True3DSceneView: UIViewRepresentable {
             if shape == "vector-coord" {
                 (ax, ay, bx, by) = (p("x1", 2), p("y1", 1), p("x2", 1), p("y2", 2))
             } else {
-                (ax, ay, bx, by) = (p("ax", 2), p("ay", 1), p("bx", 1), p("by", 2))
+                // v9.22：兜底按形状取各模型自身数据默认（缺参时画面与读数一致）；旧版全形状 (2,1)/(1,2)。
+                let def: (Double, Double, Double, Double)
+                switch shape {
+                case "vector-proj": def = (2, 1, 3, 0)   // math-vector-proj：a=(2,1)、b=(3,0)
+                case "vector-dot": def = (3, 0, 2, 2)    // math-vector-dot：a=(3,0)、b=(2,2)
+                case "vector-angle": def = (3, 1, 1, 3)  // math-vector-angle：a=(3,1)、b=(1,3)
+                default: def = (2, 1, 1, 2)              // vector-add / collinear / decomp
+                }
+                (ax, ay, bx, by) = (p("ax", def.0), p("ay", def.1), p("bx", def.2), p("by", def.3))
             }
             let a = M(ax, ay), b = M(bx, by), o = M(0, 0)
             if shape != "vector-decomp" {
@@ -4216,14 +4225,15 @@ struct True3DSceneView: UIViewRepresentable {
             let a1 = p("a1", 1)
             var cum = 0.0
             for i in 0..<n {
-                let term = isGeo ? a1 * pow(p("q", 0.5), Double(i)) : a1 + p("d", 2) * Double(i)
+                let term = isGeo ? a1 * pow(p("q", 0.5), Double(i)) : a1 + p("d", 1) * Double(i)
                 cum += term
                 let h = max(term * 0.35, 0.05)
                 let bar = boxNode(0.45, CGFloat(h), 0.45, color: UIColor(red: 0.3, green: 0.7, blue: 1, alpha: 1))
                 bar.position = SCNVector3(Float(Double(i - n / 2) * 0.7), Float(h / 2), 0); g.addChildNode(bar)
                 lbl(String(format: "%.1f", term), SCNVector3(Float(Double(i - n / 2) * 0.7), Float(h + 0.25), 0), kind: .number, size: 0.11)
             }
-            let sum = isGeo ? True3D.geoSum(a1: a1, q: p("q", 0.5), n: n) : True3D.arithSum(a1: a1, d: p("d", 2), n: n)
+            // v9.22：等差和兜底 d 与数据默认一致（math-chart-arith-sum：d=1）；旧版 d=2。
+            let sum = isGeo ? True3D.geoSum(a1: a1, q: p("q", 0.5), n: n) : True3D.arithSum(a1: a1, d: p("d", 1), n: n)
             lbl(String(format: "Sₙ=%.2f", sum), SCNVector3(0, 3.0, 0), kind: .number)
         case "chart-binomial":
             let n = max(1, Int(p("n", 5))), pp = p("p", 0.5)
@@ -5155,7 +5165,8 @@ struct True3DReadoutView: View {
                 return ["d = \(String(format: "%g", d))　r = \(String(format: "%g", r))　\(d < r ? "d<r：相交" : (abs(d - r) < 1e-9 ? "d=r：相切" : "d>r：相离"))",
                         "直线与圆的位置关系只看 d 与 r 的大小"]
             case "conic-chord":
-                let r = p("r", 2), d = p("d", 1)
+                // v9.22：兜底 r 与数据默认一致（math-conic-chord：r=4）；旧版 r=2。
+                let r = p("r", 4), d = p("d", 1)
                 let l = 2 * sqrt(max(r * r - d * d, 0))
                 return ["弦长 l = 2√(r²−d²) = \(String(format: "%.2f", l))　d = \(String(format: "%g", d))",
                         "垂径定理：弦心距、半弦、半径构成直角三角形"]
@@ -5195,13 +5206,13 @@ struct True3DReadoutView: View {
                 return ["投影数量 = \(String(format: "%.2f", bb > 0 ? dotAB / sqrt(bb) : 0))　a·b = \(String(format: "%.2f", dotAB))",
                         "投影数量 = |a|cosθ；点到直线只用投影法"]
             case "vector-dot":
-                // v9.21：兜底 bx/by 与向量组数据默认一致（b=(3,0)）；旧版 (1,2)。
-                let ax = p("ax", 2), ay = p("ay", 1), bx = p("bx", 3), by = p("by", 0)
+                // v9.22：兜底与自身数据默认一致（math-vector-dot：a=(3,0)、b=(2,2)）；v9.21 误写为向量组 (3,0)。
+                let ax = p("ax", 3), ay = p("ay", 0), bx = p("bx", 2), by = p("by", 2)
                 return ["a·b = \(String(format: "%.2f", ax * bx + ay * by)) = |a||b|cosθ",
                         "a·b = x₁x₂+y₁y₂；垂直时 a·b = 0"]
             case "vector-angle":
-                // v9.21：兜底 bx/by 与向量组数据默认一致（b=(3,0)）；旧版 (1,2)。
-                let ax = p("ax", 2), ay = p("ay", 1), bx = p("bx", 3), by = p("by", 0)
+                // v9.22：兜底与自身数据默认一致（math-vector-angle：a=(3,1)、b=(1,3)）；v9.21 误写为向量组 (3,0)。
+                let ax = p("ax", 3), ay = p("ay", 1), bx = p("bx", 1), by = p("by", 3)
                 let dotAB = ax * bx + ay * by
                 let ma = sqrt(ax * ax + ay * ay), mb = sqrt(bx * bx + by * by)
                 let cosT = (ma > 0 && mb > 0) ? max(-1, min(1, dotAB / (ma * mb))) : 1
