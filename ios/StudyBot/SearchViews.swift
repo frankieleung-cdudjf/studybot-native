@@ -49,8 +49,7 @@ struct SearchView: View {
             VStack(spacing: 0) {
                 VStack(spacing: 8) {
                     TextField("搜索真题：年份 / 省份 / 科目 / 关键词", text: $query)
-                        .textFieldStyle(.roundedBorder)
-                        .frame(minHeight: 44)
+                        .glassField()
                     HStack(spacing: 8) {
                         Picker("科目", selection: $subjectFilter) {
                             ForEach(subjects, id: \.self) { Text($0).tag($0) }
@@ -71,7 +70,7 @@ struct SearchView: View {
                             Label("真题演练", systemImage: "timer")
                                 .frame(maxWidth: .infinity, minHeight: 44)
                         }
-                        .buttonStyle(.borderedProminent)
+                        .buttonStyle(GlassProminentButtonStyle())
                         Button { showTopicMatch = true } label: {
                             Label("考点匹配出题", systemImage: "list.bullet.rectangle")
                                 .frame(maxWidth: .infinity, minHeight: 44)
@@ -90,11 +89,17 @@ struct SearchView: View {
                     }
                     ForEach(filtered) { entry in
                         PaperRowView(entry: entry, onPreview: { previewEntry = entry })
+                            .listRowBackground(Color.clear)
                     }
                 }
                 .listStyle(.plain)
+                .scrollContentBackground(.hidden)
+                .tabBarAutoHide()
+                .floatingTabClearance()
             }
+            .background(GlassBackground())
             .navigationTitle("搜索")
+            .glassNavBar()
             .sheet(item: $previewEntry) { entry in
                 NavigationStack {
                     OnlinePDFView(entry: entry)
@@ -176,7 +181,7 @@ struct PaperRowView: View {
                         downloads.startDownload(id: entry.id, title: entry.filename, group: "真题",
                                                 filename: entry.filename, urlString: url, size: entry.size)
                     }
-                    .buttonStyle(.borderedProminent)
+                    .buttonStyle(GlassProminentButtonStyle())
                     .frame(minHeight: 44)
                     .disabled(entry.url == nil)
                 }
@@ -294,6 +299,7 @@ struct ExamListView: View {
                         .font(.footnote).foregroundStyle(.secondary)
                 }
             }
+            .background(GlassBackground())
             .navigationTitle("真题演练")
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
@@ -352,7 +358,7 @@ struct ExamView: View {
                     .font(.subheadline).foregroundStyle(.secondary)
             }
             .padding()
-            .background(Color(.secondarySystemGroupedBackground))
+            .background(Material.regularMaterial)
             List {
                 if submitted {
                     Section {
@@ -376,13 +382,17 @@ struct ExamView: View {
                 }
             }
             .listStyle(.plain)
+            .scrollContentBackground(.hidden)
+            .tabBarAutoHide()
+            .floatingTabClearance()
             if !submitted {
                 Button("交卷") { showSubmitConfirm = true }
                     .frame(maxWidth: .infinity, minHeight: 44)
-                    .buttonStyle(.borderedProminent)
+                    .buttonStyle(GlassProminentButtonStyle())
                     .padding()
             }
         }
+        .background(GlassBackground())
         .navigationTitle("\(paperFile.paper.year)年\(paperFile.paper.province)\(paperFile.paper.subject)")
         .navigationBarTitleDisplayMode(.inline)
         .onAppear { startTimer() }
@@ -442,7 +452,7 @@ struct ExamQuestionRow: View {
         if selected {
             Button(title, action: action)
                 .frame(maxWidth: .infinity, minHeight: 44)
-                .buttonStyle(.borderedProminent)
+                .buttonStyle(GlassProminentButtonStyle())
         } else {
             Button(title, action: action)
                 .frame(maxWidth: .infinity, minHeight: 44)
@@ -462,7 +472,8 @@ struct ExamQuestionRow: View {
                         .foregroundStyle(ok ? .green : .red)
                 }
             }
-            Text(question.stem)
+            // v9.1：题干可能含 $...$ 行内公式，转 Unicode 后再显示，不露 LaTeX 源码
+            Text(LatexRenderer.renderMixed(question.stem)).font(.body)
             if question.isChoice {
                 ForEach(question.options, id: \.self) { opt in
                     let letter = String(opt.prefix(1))
@@ -491,8 +502,7 @@ struct ExamQuestionRow: View {
                     get: { answers[question.id] ?? "" },
                     set: { answers[question.id] = $0 }
                 ))
-                .textFieldStyle(.roundedBorder)
-                .frame(minHeight: 44)
+                .glassField()
                 .disabled(submitted)
             } else {
                 TextEditor(text: Binding(
@@ -501,8 +511,7 @@ struct ExamQuestionRow: View {
                 ))
                 .frame(minHeight: 80)
                 .padding(6)
-                .background(Color(.secondarySystemGroupedBackground))
-                .clipShape(RoundedRectangle(cornerRadius: 8))
+                .background(Material.regularMaterial, in: RoundedRectangle(cornerRadius: 8))
                 .disabled(submitted)
                 if submitted {
                     HStack(spacing: 12) {
@@ -514,9 +523,9 @@ struct ExamQuestionRow: View {
             // 每题查看答案默认折叠，点击展开
             DisclosureGroup("查看答案", isExpanded: $showAnswer) {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text("答案：\(question.answer.isEmpty ? "见解析" : question.answer)")
+                    Text("答案：\(question.answer.isEmpty ? "见解析" : LatexRenderer.renderMixed(question.answer))")
                     if !question.analysis.isEmpty {
-                        Text(question.analysis).font(.subheadline).foregroundStyle(.secondary)
+                        Text(LatexRenderer.renderMixed(question.analysis)).font(.subheadline).foregroundStyle(.secondary)
                     }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
@@ -535,7 +544,7 @@ struct ExamQuestionRow: View {
         HStack(alignment: .top, spacing: 10) {
             Image(systemName: selected ? "checkmark.circle.fill" : "circle")
                 .foregroundStyle(selected ? .blue : .secondary)
-            Text(opt).frame(maxWidth: .infinity, alignment: .leading)
+            Text(LatexRenderer.renderMixed(opt)).frame(maxWidth: .infinity, alignment: .leading)
         }
         .padding(10)
         .background(selected ? Color.blue.opacity(0.1) : Color(.secondarySystemGroupedBackground))
@@ -563,14 +572,13 @@ struct TopicMatchView: View {
             VStack(spacing: 0) {
                 VStack(spacing: 10) {
                     TextField("输入考点关键词，例如：异面直线夹角、椭圆动点、弦长", text: $keyword)
-                        .textFieldStyle(.roundedBorder)
-                        .frame(minHeight: 44)
+                        .glassField()
                     Button("匹配题目") {
                         results = matchQuestions(keyword: keyword, pool: store.allPracticeQuestions)
                         hasSearched = true
                     }
                     .frame(maxWidth: .infinity, minHeight: 44)
-                    .buttonStyle(.borderedProminent)
+                    .buttonStyle(GlassProminentButtonStyle())
                     .disabled(keyword.trimmingCharacters(in: .whitespaces).isEmpty)
                     Text("匹配范围：向量库 119 道 + 结构化真题 215 题（共 334 道可匹配题）；仅结构化拆成题级数据的真题进匹配池，仅有 PDF 的不算。分词 + 子串 + 同义词，0 命中时给出兜底推荐。")
                         .font(.footnote)
@@ -618,7 +626,7 @@ let q = item.question
                                         Text(q.type).font(.caption).foregroundStyle(.secondary)
                                         Text(q.id).font(.caption).foregroundStyle(.secondary)
                                     }
-                                    Text(q.stem).font(.subheadline).lineLimit(3)
+                                    Text(LatexRenderer.renderMixed(q.stem)).font(.subheadline).lineLimit(3)
                                 }
                             }
                             .buttonStyle(.plain)
@@ -627,20 +635,21 @@ let q = item.question
                     }
                 }
                 .listStyle(.plain)
+                .floatingTabClearance()
                 if !selectedIds.isEmpty {
                     VStack(spacing: 8) {
                         TextField("套题名称（可重命名）", text: $setName)
-                            .textFieldStyle(.roundedBorder)
-                            .frame(minHeight: 44)
+                            .glassField()
                         Button("一键生成套题 PDF（\(selectedIds.count) 题）") {
                             generateSet()
                         }
                         .frame(maxWidth: .infinity, minHeight: 44)
-                        .buttonStyle(.borderedProminent)
+                        .buttonStyle(GlassProminentButtonStyle())
                     }
                     .padding()
                 }
             }
+            .background(GlassBackground())
             .navigationTitle("考点匹配出题")
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {

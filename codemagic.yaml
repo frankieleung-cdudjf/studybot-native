@@ -1,0 +1,65 @@
+# StudyBot v9 iOS — Codemagic 免费档备用构建（不花钱的第二条路）
+#
+# 背景：GitHub Actions 的 macOS runner 连续 5 次抢不到，换 large runner 又被
+# 账号账单 / spending limit 直接拒绝；用户 2026-12-11 明确“不要付费操作，
+# 换条路径编出 v9 ipa”。本文件是与 .github/workflows/ios.yml 完全同构的
+# 备用方案：同一套 xcodebuild 未签名归档命令，只换执行方。
+#
+# 免费档事实（2026 年 8–11 月多家核查 Codemagic 定价页）：
+# - 个人免费档：每月 500 分钟 macOS M2 免费额度，每月 1 日重置；
+#   超出后按 $0.095/分钟计费——本配置只用免费额度，绝不开启订阅/按量付费。
+# - 免费档限制：1 并发、1 名成员、单次构建最长 120 分钟、构建产物保留 30 天。
+# - 一次 iOS 构建约 8–15 分钟，500 分钟 ≈ 30–60 次构建，够用。
+# - 无 triggering 配置 = 只手动触发，不会因 push 误烧分钟。
+#
+# 使用方法（需用户本人操作，Muse 无法代签 OAuth）：
+# 1. 用户在浏览器打开 codemagic.io，用 GitHub 账号登录（OAuth），添加本仓库
+#    frankieleung-cdudjf/studybot-native。
+# 2. 把本文件随下一次提交推到 main（或直接在 Codemagic 里选本 workflow）。
+# 3. 在 Codemagic 网页点 Start new build → 选 ios-v9-unsigned → 等构建完成，
+#    在构建产物里下载 StudyBot-v9.ipa（未签名，需 SideStore 自签，与 GitHub 版一致）。
+# 4. 构建产物 30 天后过期，过期前下载到本地即可；本机 artifacts/ 目录可作备份。
+#
+# 注意：不要在 Codemagic 里点 Enable subscription / 开按量付费；
+# 免费额度用完就停，等下月 1 日重置，或回 GitHub 错峰重试标准 runner。
+
+workflows:
+  ios-v9-unsigned:
+    name: iOS v9 unsigned IPA (free tier)
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      xcode: 16.2
+      cocoapods: default
+    scripts:
+      - name: Select Xcode and list project
+        script: |
+          xcodebuild -version
+          swift --version
+          cd ios
+          xcodebuild -list -project StudyBot.xcodeproj
+      - name: Archive (unsigned, same as GitHub ios.yml)
+        script: |
+          cd ios
+          xcodebuild -project StudyBot.xcodeproj \
+            -scheme StudyBot \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath build/StudyBot.xcarchive \
+            archive \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO
+      - name: Package unsigned IPA
+        script: |
+          cd ios
+          APP_PATH=$(ls -d build/StudyBot.xcarchive/Products/Applications/*.app | head -n 1)
+          echo "APP_PATH=$APP_PATH"
+          rm -rf Payload StudyBot-v9.ipa
+          mkdir -p Payload
+          cp -R "$APP_PATH" Payload/
+          /usr/bin/zip -r StudyBot-v9.ipa Payload
+          ls -lh StudyBot-v9.ipa
+          shasum -a 256 StudyBot-v9.ipa
+    artifacts:
+      - ios/StudyBot-v9.ipa

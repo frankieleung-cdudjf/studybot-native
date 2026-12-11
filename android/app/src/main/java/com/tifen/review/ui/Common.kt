@@ -40,6 +40,7 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import com.tifen.review.data.DoableQuestion
+import com.tifen.review.ui.LatexText
 
 @Composable
 fun LoadingView(text: String = "加载中…") {
@@ -99,7 +100,8 @@ fun QuestionCard(
 
     Card(
         modifier = modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 6.dp),
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
+        colors = glassCardColors(),
+        border = glassCardBorder()
     ) {
         Column(Modifier.padding(14.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -116,7 +118,8 @@ fun QuestionCard(
                     )
                 }
             }
-            Text(q.stem, style = MaterialTheme.typography.bodyLarge)
+            // v9.1：题干/解析可能含 $...$ 行内公式，转 Unicode 后再显示
+            LatexText(q.stem, style = MaterialTheme.typography.bodyLarge)
             Spacer(Modifier.height(8.dp))
 
             if (q.isChoice) {
@@ -135,7 +138,7 @@ fun QuestionCard(
                         verticalAlignment = Alignment.CenterVertically
                     ) {
                         RadioButton(selected = selected == letter, onClick = { if (!submitted) selected = letter })
-                        Text(opt, style = MaterialTheme.typography.bodyMedium)
+                        LatexText(opt, style = MaterialTheme.typography.bodyMedium)
                     }
                 }
             } else {
@@ -174,7 +177,7 @@ fun QuestionCard(
                         null -> "请自评"
                     }
                     Icon(icon, contentDescription = null, tint = if (correct == true) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.error)
-                    Text(label, style = MaterialTheme.typography.bodyMedium)
+                    LatexText(label, style = MaterialTheme.typography.bodyMedium)
                 }
             }
 
@@ -186,7 +189,7 @@ fun QuestionCard(
                 Icon(if (showAnalysis) Icons.Filled.ExpandLess else Icons.Filled.ExpandMore, contentDescription = null)
             }
             if (showAnalysis) {
-                Text(
+                LatexText(
                     q.analysis.ifBlank { "暂无解析，参考答案：${q.answer}" },
                     style = MaterialTheme.typography.bodyMedium
                 )

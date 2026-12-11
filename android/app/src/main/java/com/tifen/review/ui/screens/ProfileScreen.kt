@@ -31,6 +31,8 @@ import com.tifen.review.data.Repo
 import com.tifen.review.data.Store
 import com.tifen.review.ui.EmptyHint
 import com.tifen.review.ui.QuestionCard
+import com.tifen.review.ui.glassCardBorder
+import com.tifen.review.ui.glassCardColors
 import com.tifen.review.ui.SectionTitle
 import java.io.File
 import kotlinx.coroutines.launch
@@ -105,7 +107,8 @@ fun ProfileScreen(onNavigate: (String) -> Unit) {
                     items(favPaperItems, key = { it.id }) { p ->
                         Card(
                             Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 5.dp),
-                            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
+                            colors = glassCardColors(),
+                            border = glassCardBorder()
                         ) {
                             Column(Modifier.padding(12.dp)) {
                                 Text("${p.year}年 ${p.province} ${p.subject}试卷", style = MaterialTheme.typography.titleMedium)

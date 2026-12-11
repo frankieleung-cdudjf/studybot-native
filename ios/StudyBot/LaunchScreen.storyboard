@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- StudyBot v9.1 新增：启动屏。
+     根因（反馈 1 + 反馈 3 的黑边）：v9 首版编出 IPA 时删掉了 LaunchScreen.storyboard，
+     且 Info.plist 里没有 UILaunchStoryboardName；iOS 拿不到启动屏，就按兼容尺寸
+     运行 App，上下出现大片黑边、逻辑尺寸也不是 17 Pro Max 的 440×956pt。
+     本文件 + Info.plist 的 UILaunchStoryboardName = LaunchScreen 恢复全屏尺寸。 -->
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="21701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="01J-lp-oVM">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21678"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Launch Screen-->
+        <scene sceneID="EHf-IW-A2E">
+            <objects>
+                <viewController id="01J-lp-oVM" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Ze5-6b-2t3">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="logo-box">
+                                <rect key="frame" x="172" y="430" width="96" height="96"/>
+                                <color key="backgroundColor" red="0.1843137255" green="0.4352941176" blue="0.9294117647" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="96" id="logo-w"/>
+                                    <constraint firstAttribute="height" constant="96" id="logo-h"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius" value="28"/>
+                                </userDefinedRuntimeAttributes>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="S" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="logo-letter">
+                                        <rect key="frame" x="0.0" y="0.0" width="96" height="96"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="52"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="logo-letter" firstAttribute="centerX" secondItem="logo-box" secondAttribute="centerX" id="c1"/>
+                                    <constraint firstItem="logo-letter" firstAttribute="centerY" secondItem="logo-box" secondAttribute="centerY" id="c2"/>
+                                    <constraint firstItem="logo-letter" firstAttribute="width" secondItem="logo-box" secondAttribute="width" id="c3"/>
+                                    <constraint firstItem="logo-letter" firstAttribute="height" secondItem="logo-box" secondAttribute="height" id="c4"/>
+                                </constraints>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="StudyBot" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="app-name">
+                                <rect key="frame" x="0.0" y="542" width="440" height="40"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="34"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="新高考复习助手" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="app-sub">
+                                <rect key="frame" x="0.0" y="586" width="440" height="22"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="safe-area"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="logo-box" firstAttribute="centerX" secondItem="Ze5-6b-2t3" secondAttribute="centerX" id="k1"/>
+                            <constraint firstItem="logo-box" firstAttribute="centerY" secondItem="Ze5-6b-2t3" secondAttribute="centerY" constant="-16" id="k2"/>
+                            <constraint firstItem="app-name" firstAttribute="top" secondItem="logo-box" secondAttribute="bottom" constant="16" id="k3"/>
+                            <constraint firstItem="app-name" firstAttribute="leading" secondItem="safe-area" secondAttribute="leading" id="k4"/>
+                            <constraint firstItem="app-name" firstAttribute="trailing" secondItem="safe-area" secondAttribute="trailing" id="k5"/>
+                            <constraint firstItem="app-sub" firstAttribute="top" secondItem="app-name" secondAttribute="bottom" constant="4" id="k6"/>
+                            <constraint firstItem="app-sub" firstAttribute="leading" secondItem="safe-area" secondAttribute="leading" id="k7"/>
+                            <constraint firstItem="app-sub" firstAttribute="trailing" secondItem="safe-area" secondAttribute="trailing" id="k8"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="iYj-Kq-Ea1" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="0.0" y="0.0"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.6" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

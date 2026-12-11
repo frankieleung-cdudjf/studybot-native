@@ -96,7 +96,7 @@ struct ProjectileView: View {
                     if !playing { playhead = 0 }
                 }
                 .frame(minWidth: 80, minHeight: 44)
-                .buttonStyle(.borderedProminent)
+                .buttonStyle(GlassProminentButtonStyle())
                 Button("重置") { playing = false; playhead = 0 }
                     .frame(minHeight: 44)
                     .buttonStyle(.bordered)
@@ -168,7 +168,7 @@ struct CollisionView: View {
             HStack(spacing: 12) {
                 Button(playing ? "暂停" : "播放碰撞") { playing.toggle() }
                     .frame(minHeight: 44)
-                    .buttonStyle(.borderedProminent)
+                    .buttonStyle(GlassProminentButtonStyle())
                 Spacer()
             }
             Text("碰后速度：v₁′ = \(formatNumber(v1p)) m/s，v₂′ = \(formatNumber(v2p)) m/s（动量与动能同时守恒）")
@@ -298,7 +298,7 @@ struct GalvanicCellView: View {
                     withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) { closed.toggle() }
                 }
                 .frame(maxWidth: .infinity, minHeight: 44)
-                .buttonStyle(.borderedProminent)
+                .buttonStyle(GlassProminentButtonStyle())
             }
             VStack(alignment: .leading, spacing: 4) {
                 Text("实时读数：电动势 E ≈ 1.10 V · 电流 I = \(closed ? "0.55 A（指针偏转）" : "0 A（指针回零）")")

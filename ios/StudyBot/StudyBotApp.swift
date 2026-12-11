@@ -1,6 +1,8 @@
 // StudyBot v9 — App 入口、开屏、底部 Tab
-// 规范：系统原生 TabView + toolbar 材质（Liquid Glass 风格，iOS 18 用 ultraThinMaterial；
-// 降低透明度开启时改用 regularMaterial）；safeArea 全靠系统；动效只用 transform/opacity 弹簧动画。
+// v9.1：原生 TabView 换成悬浮液态玻璃胶囊 Tab（FloatingTabBar，见 LiquidGlass.swift），
+// 全 App 背景改为玻璃渐变（GlassBackground）；导航栏玻璃化见 GlassTheme.configureGlassAppearance()。
+// 反馈 3 根因：v9 首版的 TabView + toolbarBackground 在平灰底上看起来就是扁平实底条，
+// 工具区是纯白不透明大卡片；v9.1 按 iOS 27 HIG 用系统材质 + 折射亮边 + 选中 pill 重做。
 
 import SwiftUI
 
@@ -9,6 +11,10 @@ struct StudyBotApp: App {
     @StateObject private var store = DataStore()
     @StateObject private var favorites = FavoritesStore()
     @StateObject private var downloads = DownloadManager()
+
+    init() {
+        GlassTheme.configureGlassAppearance()
+    }
 
     var body: some Scene {
         WindowGroup {
@@ -57,7 +63,7 @@ struct SplashView: View {
 
     var body: some View {
         ZStack {
-            Color.blue.opacity(0.12).ignoresSafeArea()
+            GlassBackground()
             VStack(spacing: 16) {
                 ZStack {
                     RoundedRectangle(cornerRadius: 28)
@@ -79,35 +85,72 @@ struct SplashView: View {
     }
 }
 
-enum MainTab: Hashable {
+enum MainTab: String, Hashable, CaseIterable {
     case home, exercises, textbooks, search, profile
+
+    var title: String {
+        switch self {
+        case .home: return "首页"
+        case .exercises: return "习题"
+        case .textbooks: return "教材"
+        case .search: return "搜索"
+        case .profile: return "我的"
+        }
+    }
+
+    var systemImage: String {
+        switch self {
+        case .home: return "house.fill"
+        case .exercises: return "pencil.and.list.clipboard"
+        case .textbooks: return "books.vertical.fill"
+        case .search: return "magnifyingglass"
+        case .profile: return "person.fill"
+        }
+    }
 }
 
 struct ContentView: View {
     @State private var selection: MainTab = .home
-    @Environment(\.accessibilityReduceTransparency) private var reduceTransparency
+    @StateObject private var tabVisibility = TabBarVisibility()
 
     var body: some View {
-        TabView(selection: $selection) {
-            HomeView()
-                .tabItem { Label("首页", systemImage: "house.fill") }
-                .tag(MainTab.home)
-            ExercisesView()
-                .tabItem { Label("习题", systemImage: "pencil.and.list.clipboard") }
-                .tag(MainTab.exercises)
-            TextbookView()
-                .tabItem { Label("教材", systemImage: "books.vertical.fill") }
-                .tag(MainTab.textbooks)
-            SearchView()
-                .tabItem { Label("搜索", systemImage: "magnifyingglass") }
-                .tag(MainTab.search)
-            ProfileView()
-                .tabItem { Label("我的", systemImage: "person.fill") }
-                .tag(MainTab.profile)
+        ZStack(alignment: .bottom) {
+            // 五个 Tab 常驻挂载（切换 Tab 不丢各栈的导航状态），只切换可见性
+            Group {
+                HomeView()
+                    .opacity(selection == .home ? 1 : 0)
+                    .disabled(selection != .home)
+                    .accessibilityHidden(selection != .home)
+                ExercisesView()
+                    .opacity(selection == .exercises ? 1 : 0)
+                    .disabled(selection != .exercises)
+                    .accessibilityHidden(selection != .exercises)
+                TextbookView()
+                    .opacity(selection == .textbooks ? 1 : 0)
+                    .disabled(selection != .textbooks)
+                    .accessibilityHidden(selection != .textbooks)
+                SearchView()
+                    .opacity(selection == .search ? 1 : 0)
+                    .disabled(selection != .search)
+                    .accessibilityHidden(selection != .search)
+                ProfileView()
+                    .opacity(selection == .profile ? 1 : 0)
+                    .disabled(selection != .profile)
+                    .accessibilityHidden(selection != .profile)
+            }
+            .environmentObject(tabVisibility)
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            // 悬浮液态玻璃胶囊 Tab：半透明材质 + 折射亮边 + 选中 pill + 弹簧动效，
+            // 滚动收起 / 展开；底部间距 = 底部安全区 + 10（不写死固定像素）。
+            FloatingTabBar(selection: $selection)
+                .padding(.horizontal, 16)
+                .padding(.bottom, DeviceAdapt.bottomSafeInset + 10)
+                .offset(y: tabVisibility.isHidden ? 140 : 0)
+                .opacity(tabVisibility.isHidden ? 0 : 1)
+                .animation(.spring(response: 0.45, dampingFraction: 0.8), value: tabVisibility.isHidden)
+                .accessibilityHidden(tabVisibility.isHidden)
         }
-        .tint(.blue)
-        .toolbarBackground(reduceTransparency ? Material.regularMaterial : Material.ultraThinMaterial, for: .tabBar)
-        .toolbarBackgroundVisibility(.visible, for: .tabBar)
+        .background(GlassBackground())
     }
 }
 

@@ -11,6 +11,7 @@ import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -52,7 +53,11 @@ import androidx.compose.ui.unit.dp
 import androidx.core.content.FileProvider
 import com.tifen.review.data.Repo
 import com.tifen.review.ui.EmptyHint
+import com.tifen.review.ui.LatexText
 import com.tifen.review.ui.SectionTitle
+import com.tifen.review.ui.columnsForWidth
+import com.tifen.review.ui.glassCardBorder
+import com.tifen.review.ui.glassCardColors
 import java.io.File
 
 private sealed interface HomeLevel {
@@ -139,14 +144,34 @@ fun HomeScreen(onNavigate: (String) -> Unit) {
                             EmptyHint("复习目录数据缺失，请检查 assets/review-catalog.json。")
                         }
                     }
-                    items(subjectOrder()) { subject ->
-                        val mods = Repo.catalog.modules.filter { it.subject == subject }
-                        val points = mods.sumOf { it.points.size }
-                        SubjectCard(
-                            name = subjectName(subject),
-                            subtitle = "${mods.size} 模块 · $points 考点",
-                            onClick = { level = HomeLevel.Books(subject) }
-                        )
+                    // v9.1：五科卡片按宽度自适应列数（窄屏单列，其余双列），不写死固定列/像素
+                    item {
+                        BoxWithConstraints(Modifier.fillMaxWidth()) {
+                            val cols = columnsForWidth(maxWidth)
+                            Column {
+                                subjectOrder().chunked(cols).forEach { rowSubjects ->
+                                    Row(
+                                        Modifier.fillMaxWidth(),
+                                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                                    ) {
+                                        rowSubjects.forEach { subject ->
+                                            val mods = Repo.catalog.modules.filter { it.subject == subject }
+                                            val points = mods.sumOf { it.points.size }
+                                            androidx.compose.foundation.layout.Box(Modifier.weight(1f)) {
+                                                SubjectCard(
+                                                    name = subjectName(subject),
+                                                    subtitle = "${mods.size} 模块 · $points 考点",
+                                                    onClick = { level = HomeLevel.Books(subject) }
+                                                )
+                                            }
+                                        }
+                                        if (rowSubjects.size < cols) {
+                                            Spacer(Modifier.weight(1f))
+                                        }
+                                    }
+                                }
+                            }
+                        }
                     }
                     item {
                         SectionTitle("工具")
@@ -229,13 +254,15 @@ fun HomeScreen(onNavigate: (String) -> Unit) {
                                 hits.take(30).forEach { f ->
                                     Card(
                                         Modifier.fillMaxWidth().padding(vertical = 4.dp),
-                                        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
+                                        colors = glassCardColors(),
+                                        border = glassCardBorder()
                                     ) {
                                         Column(Modifier.padding(12.dp)) {
                                             Text(f.name, style = MaterialTheme.typography.titleSmall)
-                                            Text(f.latex, style = MaterialTheme.typography.bodyLarge)
-                                            if (f.cond.isNotBlank()) Text("条件：${f.cond}", style = MaterialTheme.typography.bodySmall)
-                                            if (f.note.isNotBlank()) Text(f.note, style = MaterialTheme.typography.bodySmall)
+                                            // v9.1：LaTeX 源码不再原文显示，统一走 LatexText 真排版
+                                            LatexText(f.latex, style = MaterialTheme.typography.bodyLarge)
+                                            if (f.cond.isNotBlank()) LatexText("条件：${f.cond}", style = MaterialTheme.typography.bodySmall)
+                                            if (f.note.isNotBlank()) LatexText(f.note, style = MaterialTheme.typography.bodySmall)
                                             Text("${f.topic} · ${subjectName(f.subject)}", style = MaterialTheme.typography.bodySmall)
                                         }
                                     }
@@ -296,7 +323,7 @@ fun HomeScreen(onNavigate: (String) -> Unit) {
                                 if (m.formulas.isNotEmpty()) {
                                     Spacer(Modifier.height(8.dp))
                                     Text("公式", style = MaterialTheme.typography.titleMedium)
-                                    m.formulas.forEach { Text("· $it", style = MaterialTheme.typography.bodyMedium) }
+                                    m.formulas.forEach { LatexText("· $it", style = MaterialTheme.typography.bodyMedium) }
                                 }
                                 Spacer(Modifier.height(8.dp))
                                 Text("考点（${m.points.size}）", style = MaterialTheme.typography.titleMedium)
@@ -387,7 +414,8 @@ private fun LevelRow(title: String, subtitle: String, onClick: () -> Unit) {
             .padding(horizontal = 12.dp, vertical = 5.dp)
             .heightIn(min = 56.dp)
             .clickable(onClick = onClick),
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
+        colors = glassCardColors(),
+        border = glassCardBorder()
     ) {
         Column(Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) {
             Text(title, style = MaterialTheme.typography.titleMedium)

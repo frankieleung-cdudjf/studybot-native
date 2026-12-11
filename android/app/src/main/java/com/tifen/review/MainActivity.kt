@@ -12,10 +12,13 @@ import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
 import androidx.compose.foundation.background
+import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Book
 import androidx.compose.material.icons.filled.Home
@@ -26,6 +29,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -36,8 +40,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.alpha
-import androidx.compose.ui.draw.scale
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
@@ -53,7 +57,10 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.tifen.review.data.Repo
+import com.tifen.review.ui.GlassBackgroundBox
 import com.tifen.review.ui.LoadingView
+import com.tifen.review.ui.glassNavBarContainerColor
+import com.tifen.review.ui.glassNavIndicatorColor
 import com.tifen.review.ui.screens.BrowserScreen
 import com.tifen.review.ui.screens.DemoScreen
 import com.tifen.review.ui.screens.ExamScreen
@@ -161,23 +168,44 @@ private fun MainNav() {
     val currentRoute = backStack?.destination?.route
     val showBottomBar = TABS.any { it.route == currentRoute }
 
+    // v9.1：底层铺玻璃渐变背景（与 v8.3 / iOS 同款色值），半透明胶囊与卡片有东西可透。
+    GlassBackgroundBox(isDark = isSystemInDarkTheme()) {
     Scaffold(
+        // v9.1：容器透明，露出底层玻璃渐变背景；内容区仍由 innerPadding 顶在导航栏上方，不被遮挡。
+        containerColor = Color.Transparent,
         bottomBar = {
             if (showBottomBar) {
-                NavigationBar {
-                    TABS.forEach { tab ->
-                        NavigationBarItem(
-                            selected = currentRoute == tab.route,
-                            onClick = {
-                                navController.navigate(tab.route) {
-                                    popUpTo(navController.graph.findStartDestination().id) { saveState = true }
-                                    launchSingleTop = true
-                                    restoreState = true
-                                }
-                            },
-                            icon = { Icon(tab.icon, contentDescription = tab.label) },
-                            label = { Text(tab.label) }
-                        )
+                // v9.1：悬浮液态玻璃胶囊 Tab——半透明 + 圆角 28dp + 阴影 + 选中 pill，
+                // 不再是扁平实底条；底部留 10dp 悬浮间距。
+                Box(
+                    Modifier.fillMaxWidth()
+                        .padding(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 10.dp)
+                ) {
+                    NavigationBar(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .shadow(12.dp, RoundedCornerShape(28.dp))
+                            .clip(RoundedCornerShape(28.dp)),
+                        containerColor = glassNavBarContainerColor(),
+                        tonalElevation = 0.dp
+                    ) {
+                        TABS.forEach { tab ->
+                            NavigationBarItem(
+                                selected = currentRoute == tab.route,
+                                onClick = {
+                                    navController.navigate(tab.route) {
+                                        popUpTo(navController.graph.findStartDestination().id) { saveState = true }
+                                        launchSingleTop = true
+                                        restoreState = true
+                                    }
+                                },
+                                icon = { Icon(tab.icon, contentDescription = tab.label) },
+                                label = { Text(tab.label) },
+                                colors = NavigationBarItemDefaults.colors(
+                                    indicatorColor = glassNavIndicatorColor()
+                                )
+                            )
+                        }
                     }
                 }
             }
@@ -210,4 +238,5 @@ private fun MainNav() {
             }
         }
     }
+    } // GlassBackgroundBox
 }

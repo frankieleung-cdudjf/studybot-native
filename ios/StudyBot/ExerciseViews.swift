@@ -64,7 +64,12 @@ let group = vectorChapters[idx]
                         .foregroundStyle(.secondary)
                 }
             }
+            .scrollContentBackground(.hidden)
+            .tabBarAutoHide()
+            .floatingTabClearance()
+            .background(GlassBackground())
             .navigationTitle("习题")
+            .glassNavBar()
             .alert("下载失败", isPresented: $showDownloadError) {
                 Button("好的", role: .cancel) {}
             } message: {
@@ -212,12 +217,15 @@ struct QuestionListView: View {
                                 .clipShape(RoundedRectangle(cornerRadius: 6))
                             Text(q.id).font(.caption).foregroundStyle(.secondary)
                         }
-                        Text(q.stem).font(.subheadline).lineLimit(2)
+                        Text(LatexRenderer.renderMixed(q.stem)).font(.subheadline).lineLimit(2)
                     }
                     .padding(.vertical, 4)
                 }
             }
         }
+        .scrollContentBackground(.hidden)
+        .floatingTabClearance()
+        .background(GlassBackground())
         .navigationTitle(title)
     }
 }
@@ -243,7 +251,7 @@ struct QuestionPracticeView: View {
                     Spacer()
                     Text(question.id).font(.caption).foregroundStyle(.secondary)
                 }
-                Text(question.stem).font(.body)
+                Text(LatexRenderer.renderMixed(question.stem)).font(.body)
                 if !question.chapter.isEmpty {
                     Text(question.chapter).font(.footnote).foregroundStyle(.secondary)
                 }
@@ -258,7 +266,7 @@ struct QuestionPracticeView: View {
                 }
                 actionRow
                 DisclosureGroup("查看解析", isExpanded: $showAnalysis) {
-                    Text(question.analysis.isEmpty ? "本题暂无解析。" : question.analysis)
+                    Text(question.analysis.isEmpty ? "本题暂无解析。" : LatexRenderer.renderMixed(question.analysis))
                         .font(.subheadline)
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .padding(.top, 4)
@@ -266,6 +274,8 @@ struct QuestionPracticeView: View {
                 .frame(maxWidth: .infinity, alignment: .leading)
             }
             .padding()
+            .floatingTabClearance()
+            .background(GlassBackground())
         }
         .navigationTitle("做题")
         .navigationBarTitleDisplayMode(.inline)
@@ -288,7 +298,7 @@ struct QuestionPracticeView: View {
                         HStack(alignment: .top, spacing: 10) {
                             Image(systemName: selected ? "checkmark.circle.fill" : "circle")
                                 .foregroundStyle(selected ? .blue : .secondary)
-                            Text(opt).frame(maxWidth: .infinity, alignment: .leading)
+                            Text(LatexRenderer.renderMixed(opt)).frame(maxWidth: .infinity, alignment: .leading)
                         }
                         .padding(10)
                         .background(selected ? Color.blue.opacity(0.1) : Color(.secondarySystemGroupedBackground))
@@ -317,8 +327,7 @@ struct QuestionPracticeView: View {
             }
         } else if question.isFill {
             TextField("在此输入答案", text: $fillAnswer)
-                .textFieldStyle(.roundedBorder)
-                .frame(minHeight: 44)
+                .glassField()
                 .disabled(submitted)
         } else {
             VStack(alignment: .leading, spacing: 8) {
@@ -327,14 +336,13 @@ struct QuestionPracticeView: View {
                 TextEditor(text: $freeAnswer)
                     .frame(minHeight: 120)
                     .padding(8)
-                    .background(Color(.secondarySystemGroupedBackground))
-                    .clipShape(RoundedRectangle(cornerRadius: 10))
+                    .background(Material.regularMaterial, in: RoundedRectangle(cornerRadius: 10))
                     .disabled(submitted && selfMarked != nil)
                 if submitted {
                     HStack(spacing: 12) {
                         Button("我答对了") { selfMarked = true; favorites.removeWrongQuestion(question.id) }
                             .frame(maxWidth: .infinity, minHeight: 44)
-                            .buttonStyle(.borderedProminent)
+                            .buttonStyle(GlassProminentButtonStyle())
                         Button("我答错了") { selfMarked = false; favorites.addWrongQuestion(question.id) }
                             .frame(maxWidth: .infinity, minHeight: 44)
                             .buttonStyle(.bordered)
@@ -347,7 +355,7 @@ struct QuestionPracticeView: View {
                 submit()
             }
             .frame(maxWidth: .infinity, minHeight: 44)
-            .buttonStyle(.borderedProminent)
+            .buttonStyle(GlassProminentButtonStyle())
             .disabled(!canSubmit)
         }
     }
@@ -374,7 +382,7 @@ struct QuestionPracticeView: View {
         } else {
             VStack(alignment: .leading, spacing: 6) {
                 Text("参考答案").font(.headline)
-                Text(question.answer.isEmpty ? "本题暂无参考答案。" : question.answer)
+                Text(question.answer.isEmpty ? "本题暂无参考答案。" : LatexRenderer.renderMixed(question.answer))
                 if let mark = selfMarked {
                     Text(mark ? "你已自评：答对了" : "你已自评：答错了，已加入错题集")
                         .font(.footnote).foregroundStyle(.secondary)
@@ -382,8 +390,7 @@ struct QuestionPracticeView: View {
             }
             .padding()
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(Color(.secondarySystemGroupedBackground))
-            .clipShape(RoundedRectangle(cornerRadius: 12))
+            .glassCard(cornerRadius: 12)
         }
     }
 
@@ -445,7 +452,6 @@ struct FigureNoteView: View {
         }
         .padding()
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(Color(.secondarySystemGroupedBackground))
-        .clipShape(RoundedRectangle(cornerRadius: 10))
+        .glassCard(cornerRadius: 10)
     }
 }

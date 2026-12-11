@@ -40,7 +40,10 @@ import com.tifen.review.data.Repo
 import com.tifen.review.data.Store
 import com.tifen.review.data.toDoable
 import com.tifen.review.ui.EmptyHint
+import com.tifen.review.ui.LatexText
 import com.tifen.review.ui.QuestionCard
+import com.tifen.review.ui.glassCardBorder
+import com.tifen.review.ui.glassCardColors
 import com.tifen.review.ui.SectionTitle
 import java.io.File
 import kotlinx.coroutines.delay
@@ -106,7 +109,8 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                 val state = dlState[paper.id]
                 Card(
                     Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 5.dp),
-                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
+                    colors = glassCardColors(),
+                    border = glassCardBorder()
                 ) {
                     Column(Modifier.padding(12.dp)) {
                         Text("${paper.year}年 ${paper.province} ${paper.subject}试卷", style = MaterialTheme.typography.titleMedium)
@@ -201,7 +205,8 @@ private fun ExamListTab(onNavigate: (String) -> Unit) {
         items(papers) { p ->
             Card(
                 Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 5.dp),
-                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
+                colors = glassCardColors(),
+                border = glassCardBorder()
             ) {
                 Column(Modifier.padding(12.dp)) {
                     Text("${p.year}年 ${p.province} ${p.subject}", style = MaterialTheme.typography.titleMedium)
@@ -277,11 +282,12 @@ fun ExamScreen(paperId: String) {
                 items(paper.questions, key = { it.id }) { q ->
                     Card(
                         Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 6.dp),
-                        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
+                        colors = glassCardColors(),
+                    border = glassCardBorder()
                     ) {
                         Column(Modifier.padding(14.dp)) {
                             Text("${q.no}. （${q.type} · ${q.score} 分）", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
-                            Text(q.stem, style = MaterialTheme.typography.bodyLarge)
+                            LatexText(q.stem, style = MaterialTheme.typography.bodyLarge)
                             if (q.options.isNotEmpty()) {
                                 q.options.forEach { opt ->
                                     val letter = opt.trim().firstOrNull()?.toString() ?: ""
@@ -293,7 +299,7 @@ fun ExamScreen(paperId: String) {
                                             checked = answers[q.id] == letter,
                                             onCheckedChange = { if (!submitted) answers[q.id] = letter }
                                         )
-                                        Text(opt, style = MaterialTheme.typography.bodyMedium)
+                                        LatexText(opt, style = MaterialTheme.typography.bodyMedium)
                                     }
                                 }
                             } else {
@@ -307,14 +313,14 @@ fun ExamScreen(paperId: String) {
                             }
                             if (submitted && q.options.isNotEmpty()) {
                                 val ok = answers[q.id]?.trim()?.uppercase()?.firstOrNull() == q.answer.trim().uppercase().firstOrNull()
-                                Text(if (ok) "✓ 正确" else "✗ 错误，正确答案：${q.answer}", style = MaterialTheme.typography.bodyMedium)
+                                LatexText(if (ok) "✓ 正确" else "✗ 错误，正确答案：${q.answer}", style = MaterialTheme.typography.bodyMedium)
                             }
                             TextButton(
                                 onClick = { showAnswer[q.id] = !(showAnswer[q.id] ?: false) },
                                 modifier = Modifier.height(44.dp)
                             ) { Text(if (showAnswer[q.id] == true) "收起答案" else "查看答案") }
                             if (showAnswer[q.id] == true) {
-                                Text("答案：${q.answer}\n${q.analysis}", style = MaterialTheme.typography.bodyMedium)
+                                LatexText("答案：${q.answer}\n${q.analysis}", style = MaterialTheme.typography.bodyMedium)
                             }
                         }
                     }

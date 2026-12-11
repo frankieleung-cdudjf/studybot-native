@@ -25,10 +25,9 @@ struct HomeView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 20) {
-                    // 搜索栏：关键词即时筛选模块
+                    // 搜索栏：关键词即时筛选模块（液态玻璃输入框）
                     TextField("搜索考点 / 模块，例如：电场、椭圆", text: $query)
-                        .textFieldStyle(.roundedBorder)
-                        .frame(minHeight: 44)
+                        .glassField()
                         .padding(.horizontal)
 
                     if !query.trimmingCharacters(in: .whitespaces).isEmpty {
@@ -50,7 +49,7 @@ struct HomeView: View {
                         VStack(alignment: .leading, spacing: 12) {
                             SectionHeader(title: "五科复习")
                                 .padding(.horizontal)
-                            LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 12) {
+                            LazyVGrid(columns: DeviceAdapt.columnsForCurrentWidth(), spacing: 12) {
                                 ForEach(store.subjectOrder, id: \.self) { key in
                                     NavigationLink(destination: SubjectBooksView(subjectKey: key)) {
                                         SubjectCardView(subjectKey: key)
@@ -77,8 +76,7 @@ struct HomeView: View {
                                     ToolRowView(icon: "globe", title: "内置浏览器", subtitle: "Bing / 百度可切换，App 内打开")
                                 }
                             }
-                            .background(Color(.secondarySystemGroupedBackground))
-                            .clipShape(RoundedRectangle(cornerRadius: 14))
+                            .glassCard()
                             .padding(.horizontal)
 
                             Menu {
@@ -93,7 +91,7 @@ struct HomeView: View {
                                     .font(.headline)
                                     .frame(maxWidth: .infinity, minHeight: 44)
                             }
-                            .buttonStyle(.borderedProminent)
+                            .buttonStyle(GlassProminentButtonStyle())
                             .padding(.horizontal)
                             Text("拍照解题需在“我的 → 设置”中填写 API Key（DeepSeek / 豆包），未填时仅做本地占位，不会假装已解出。")
                                 .font(.footnote)
@@ -104,8 +102,11 @@ struct HomeView: View {
                 }
                 .padding(.vertical, 12)
             }
+            .tabBarAutoHide()
+            .floatingTabClearance()
+            .background(GlassBackground())
             .navigationTitle("StudyBot")
-            .background(Color(.systemGroupedBackground))
+            .glassNavBar()
             .sheet(isPresented: $showPhotoSolve) {
                 PhotoSolveView(source: photoSource)
             }
@@ -142,8 +143,7 @@ struct SubjectCardView: View {
         }
         .padding()
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(Color(.secondarySystemGroupedBackground))
-        .clipShape(RoundedRectangle(cornerRadius: 14))
+        .glassCard(cornerRadius: 14)
     }
 
     private func subjectIcon(_ key: String) -> String {
@@ -217,6 +217,8 @@ struct SubjectBooksView: View {
                 }
             }
         }
+        .scrollContentBackground(.hidden)
+        .background(GlassBackground())
         .navigationTitle(store.subjectName(subjectKey))
     }
 }
@@ -233,6 +235,8 @@ struct ChapterModulesView: View {
                 }
             }
         }
+        .scrollContentBackground(.hidden)
+        .background(GlassBackground())
         .navigationTitle(chapter.name)
     }
 }
@@ -278,13 +282,12 @@ struct ModuleDetailView: View {
                     if module.formulas.isEmpty {
                         Text("本模块无公式。").foregroundStyle(.secondary)
                     } else {
+                        // 模块公式多为散文式长句（含 _ ^ 记号时转 Unicode 上下标），用可换行文本
                         ForEach(module.formulas, id: \.self) { f in
-                            Text(f)
-                                .font(.system(.body, design: .monospaced))
+                            Text(LatexRenderer.renderMixed(f))
                                 .padding(8)
                                 .frame(maxWidth: .infinity, alignment: .leading)
-                                .background(Color(.secondarySystemGroupedBackground))
-                                .clipShape(RoundedRectangle(cornerRadius: 8))
+                                .glassCard(cornerRadius: 8)
                         }
                     }
                 }
@@ -302,13 +305,15 @@ struct ModuleDetailView: View {
                           systemImage: favorites.studiedModuleIds.contains(module.id) ? "checkmark.circle.fill" : "checkmark.circle")
                         .frame(maxWidth: .infinity, minHeight: 44)
                 }
-                .buttonStyle(.borderedProminent)
+                .buttonStyle(GlassProminentButtonStyle())
                 .disabled(favorites.studiedModuleIds.contains(module.id))
                 if showStudiedToast {
                     Text("已记录，首页进度已更新。").font(.footnote).foregroundStyle(.secondary)
                 }
             }
             .padding()
+            .floatingTabClearance()
+            .background(GlassBackground())
         }
         .navigationTitle("模块详情")
         .navigationBarTitleDisplayMode(.inline)
@@ -342,8 +347,7 @@ struct FormulaSearchView: View {
     var body: some View {
         VStack(spacing: 0) {
             TextField("搜索公式，例如：等差数列、动能定理", text: $query)
-                .textFieldStyle(.roundedBorder)
-                .frame(minHeight: 44)
+                .glassField()
                 .padding()
             Picker("学科", selection: $subjectFilter) {
                 ForEach(subjects, id: \.self) { Text($0).tag($0) }
@@ -363,22 +367,27 @@ struct FormulaSearchView: View {
                                 .font(.caption)
                                 .foregroundStyle(.secondary)
                         }
-                        Text(f.latex)
-                            .font(.system(.body, design: .monospaced))
+                        // v9.1：LaTeX 源码不再原文显示，统一走 MathFormulaView 真排版
+                        MathFormulaView(latex: f.latex)
                             .padding(6)
                             .frame(maxWidth: .infinity, alignment: .leading)
-                            .background(Color(.secondarySystemGroupedBackground))
-                            .clipShape(RoundedRectangle(cornerRadius: 8))
-                        Text("\(f.topic)\(f.cond.map { " · \($0)" } ?? "")\(f.note.map { " · \($0)" } ?? "")")
+                            .glassCard(cornerRadius: 8)
+                        Text(LatexRenderer.renderMixed("\(f.topic)\(f.cond.map { " · \($0)" } ?? "")\(f.note.map { " · \($0)" } ?? "")"))
                             .font(.subheadline)
                             .foregroundStyle(.secondary)
                     }
                     .padding(.vertical, 4)
+                    .listRowBackground(Color.clear)
                 }
             }
             .listStyle(.plain)
+            .scrollContentBackground(.hidden)
+            .tabBarAutoHide()
+            .floatingTabClearance()
         }
+        .background(GlassBackground())
         .navigationTitle("公式搜索")
+        .glassNavBar()
     }
 }
 
@@ -416,8 +425,7 @@ struct PhotoSolveView: View {
                             .foregroundStyle(.secondary)
                     }
                     .padding()
-                    .background(Color(.secondarySystemGroupedBackground))
-                    .clipShape(RoundedRectangle(cornerRadius: 12))
+                    .glassCard(cornerRadius: 12)
                 } else if image != nil {
                     VStack(alignment: .leading, spacing: 8) {
                         Label("已配置 \(favorites.apiProvider) Key", systemImage: "checkmark.circle.fill")
@@ -427,8 +435,7 @@ struct PhotoSolveView: View {
                             .foregroundStyle(.secondary)
                     }
                     .padding()
-                    .background(Color(.secondarySystemGroupedBackground))
-                    .clipShape(RoundedRectangle(cornerRadius: 12))
+                    .glassCard(cornerRadius: 12)
                 }
                 if !statusMessage.isEmpty {
                     Text(statusMessage).font(.footnote).foregroundStyle(.secondary)
@@ -439,9 +446,10 @@ struct PhotoSolveView: View {
                     .buttonStyle(.bordered)
                 Button("完成") { dismiss() }
                     .frame(maxWidth: .infinity, minHeight: 44)
-                    .buttonStyle(.borderedProminent)
+                    .buttonStyle(GlassProminentButtonStyle())
             }
             .padding()
+            .background(GlassBackground())
             .navigationTitle("拍照解题")
             .navigationBarTitleDisplayMode(.inline)
             .onAppear {

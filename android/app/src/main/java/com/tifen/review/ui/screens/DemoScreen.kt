@@ -46,7 +46,11 @@ import com.tifen.review.data.DemoModel
 import com.tifen.review.data.DemoParam
 import com.tifen.review.data.Repo
 import com.tifen.review.ui.EmptyHint
+import com.tifen.review.ui.Latex
+import com.tifen.review.ui.LatexText
 import com.tifen.review.ui.SectionTitle
+import com.tifen.review.ui.glassCardBorder
+import com.tifen.review.ui.glassCardColors
 import kotlin.math.PI
 import kotlin.math.abs
 import kotlin.math.cos
@@ -243,7 +247,8 @@ fun DemoScreen() {
                 Card(
                     Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 5.dp)
                         .clickable { expandedId = if (expandedId == model.id) null else model.id },
-                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
+                    colors = glassCardColors(),
+                    border = glassCardBorder()
                 ) {
                     Column(Modifier.padding(12.dp)) {
                         Text(model.name, style = MaterialTheme.typography.titleMedium)
@@ -270,7 +275,8 @@ private fun DemoDetail(model: DemoModel) {
         model.params.forEach { params[it.k] = it.def }
     }
     Column {
-        Text(model.formula, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.primary)
+        // v9.1：模型公式统一走 LatexText（纯文本原样通过，含 LaTeX 记号时转排版）
+        LatexText(model.formula, style = MaterialTheme.typography.bodyMedium)
         Text(model.point, style = MaterialTheme.typography.bodySmall)
         Spacer(Modifier.height(8.dp))
         model.params.forEach { p ->
@@ -614,7 +620,7 @@ private fun ReactionCanvas(model: DemoModel, params: Map<String, Double>) {
             val py = 90 + (i % 3) * 40f
             drawCircle(if (i % 2 == 0) BLUE else RED, radius = 12f, center = Offset(px, py))
         }
-        drawText(textMeasurer, model.formula, topLeft = Offset(20f, h - 30))
+        drawText(textMeasurer, Latex.renderMixed(model.formula), topLeft = Offset(20f, h - 30))
         drawText(textMeasurer, "反应进度 ${(prog * 100).toInt()}% · 反应物粒子 ${n} 个", topLeft = Offset(20f, 60f))
     }
     Text("拖动上方滑杆改变反应阶段，粒子数与进度条实时变化。", style = MaterialTheme.typography.bodySmall)
@@ -764,7 +770,7 @@ private fun GenericSimCanvas(model: DemoModel, params: Map<String, Double>) {
                 drawText(textMeasurer, "动态仿真：${model.name}（参数实时驱动）", topLeft = Offset(8f, 12f))
             }
         }
-        drawText(textMeasurer, model.formula, topLeft = Offset(8f, h - 24f))
+        drawText(textMeasurer, Latex.renderMixed(model.formula), topLeft = Offset(8f, h - 24f))
     }
     val readout = buildString {
         model.params.forEach { p ->

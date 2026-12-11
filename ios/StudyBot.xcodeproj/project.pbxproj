@@ -6,6 +6,10 @@
 	objectVersion = 56;
 	objects = {
 		217DC66E91121E7659AD1E60 = {isa = PBXBuildFile; fileRef = 5476043A50A60F2C2E481E43; };
+		218F81F3877A457CBF092144 = {isa = PBXBuildFile; fileRef = FB09C8BC19C7463F83ABE335; };
+		9B382CEFCA514EB0A49E2250 = {isa = PBXBuildFile; fileRef = E5DB58D3CB1C4288A6DB1803; };
+		FCA2FF41FBEA4EECB0123A7B = {isa = PBXBuildFile; fileRef = DC8FA3720AEC4F13A471B6E4; };
+		EDDA2194917C4C879A0367B1 = {isa = PBXBuildFile; fileRef = 73CD0342518C42EB81E4C7B6; };
 		88F0BEBA48D385E56E0D226E = {isa = PBXBuildFile; fileRef = E8B332FFA4A9173035B930B3; };
 		5CCF78182A251EAE89DF67B4 = {isa = PBXBuildFile; fileRef = 08850FA4D24467C55AF365B9; };
 		E1F880DD624E4AD20760D595 = {isa = PBXBuildFile; fileRef = FE8EDCD81791BDAE553D2C4D; };
@@ -24,6 +28,10 @@
 		28A39FA2B6DAE216DA49DD4B = {isa = PBXBuildFile; fileRef = F7AA32AF39CB7CC12B49DA67; };
 		222F0DBFFE5EB23DCD3FD16F = {isa = PBXBuildFile; fileRef = 5B04B2273026590A440D27C9; };
 		5476043A50A60F2C2E481E43 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StudyBotApp.swift; path = StudyBotApp.swift; sourceTree = "<group>"; };
+		FB09C8BC19C7463F83ABE335 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DeviceAdapt.swift; path = DeviceAdapt.swift; sourceTree = "<group>"; };
+		E5DB58D3CB1C4288A6DB1803 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MathFormula.swift; path = MathFormula.swift; sourceTree = "<group>"; };
+		DC8FA3720AEC4F13A471B6E4 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LiquidGlass.swift; path = LiquidGlass.swift; sourceTree = "<group>"; };
+		73CD0342518C42EB81E4C7B6 = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
 		E8B332FFA4A9173035B930B3 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Models.swift; path = Models.swift; sourceTree = "<group>"; };
 		08850FA4D24467C55AF365B9 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Stores.swift; path = Stores.swift; sourceTree = "<group>"; };
 		FE8EDCD81791BDAE553D2C4D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ExprEval.swift; path = ExprEval.swift; sourceTree = "<group>"; };
@@ -79,6 +87,10 @@
 				1F1E37EFF4CBDB949A38F9EB,
 				EB51534896B6CE8666CD8059,
 				CD1A6A9ACD57EA63E046F886,
+				FB09C8BC19C7463F83ABE335,
+				E5DB58D3CB1C4288A6DB1803,
+				DC8FA3720AEC4F13A471B6E4,
+				73CD0342518C42EB81E4C7B6,
 				1507F021100E808DBE2FAA00,
 				5B04B2273026590A440D27C9,
 				0E9A2A1DFC42A8FE8E1E91CB,
@@ -158,6 +170,7 @@
 				6D3DBA73487FB305E99D1811,
 				28A39FA2B6DAE216DA49DD4B,
 				222F0DBFFE5EB23DCD3FD16F,
+				EDDA2194917C4C879A0367B1,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -175,6 +188,9 @@
 				CDC4AF0605D13239BDB844EC,
 				771DCDEECE4779B24BFBB332,
 				0C735367B958A7740B77876C,
+				218F81F3877A457CBF092144,
+				9B382CEFCA514EB0A49E2250,
+				FCA2FF41FBEA4EECB0123A7B,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -188,12 +204,12 @@
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFS = "";
-				MARKETING_VERSION = 9.0.0;
+				MARKETING_VERSION = 9.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.review;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
@@ -216,12 +232,12 @@
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
 				COPY_PHASE_STRIP = YES;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFS = "";
-				MARKETING_VERSION = 9.0.0;
+				MARKETING_VERSION = 9.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.review;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;

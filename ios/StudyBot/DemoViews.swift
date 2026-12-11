@@ -38,8 +38,7 @@ struct DemosView: View {
             VStack(spacing: 0) {
                 VStack(spacing: 8) {
                     TextField("搜索模型，例如：正弦、平抛、原电池", text: $query)
-                        .textFieldStyle(.roundedBorder)
-                        .frame(minHeight: 44)
+                        .glassField()
                     HStack(spacing: 8) {
                         Picker("学科", selection: $subjectFilter) {
                             ForEach(subjects, id: \.self) { Text($0).tag($0) }
@@ -92,8 +91,13 @@ struct DemosView: View {
                     }
                 }
                 .listStyle(.plain)
+                .scrollContentBackground(.hidden)
+                .tabBarAutoHide()
+                .floatingTabClearance()
             }
+            .background(GlassBackground())
             .navigationTitle("图形演示")
+            .glassNavBar()
         }
     }
 }
@@ -108,12 +112,10 @@ struct DemoDetailView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             if let formula = model.formula {
-                Text(formula)
-                    .font(.system(.subheadline, design: .monospaced))
+                MathFormulaView(latex: formula, fontSize: 15)
                     .padding(8)
                     .frame(maxWidth: .infinity, alignment: .leading)
-                    .background(Color.blue.opacity(0.08))
-                    .clipShape(RoundedRectangle(cornerRadius: 8))
+                    .glassCard(cornerRadius: 8)
             }
             if let point = model.point {
                 Text(point).font(.footnote).foregroundStyle(.secondary)
@@ -147,8 +149,7 @@ struct DemoDetailView: View {
             }
         }
         .padding(12)
-        .background(Color(.secondarySystemGroupedBackground))
-        .clipShape(RoundedRectangle(cornerRadius: 12))
+        .glassCard(cornerRadius: 12)
         .onAppear {
             var initial: [String: Double] = [:]
             for p in model.params { initial[p.k] = p.def }

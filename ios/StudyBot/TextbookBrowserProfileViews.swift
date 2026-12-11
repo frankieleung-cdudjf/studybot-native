@@ -58,7 +58,12 @@ struct TextbookView: View {
                         .font(.footnote).foregroundStyle(.secondary)
                 }
             }
+            .scrollContentBackground(.hidden)
+            .tabBarAutoHide()
+            .floatingTabClearance()
+            .background(GlassBackground())
             .navigationTitle("教材")
+            .glassNavBar()
             .toolbar {
                 ToolbarItem(placement: .primaryAction) {
                     Button { showPicker = true } label: {
@@ -198,8 +203,7 @@ struct BrowserHomeView: View {
         List {
             Section(header: Text("地址栏")) {
                 TextField("输入网址或搜索关键词", text: $address)
-                    .textFieldStyle(.roundedBorder)
-                    .frame(minHeight: 44)
+                    .glassField()
                     .autocapitalization(.none)
                     .disableAutocorrection(true)
                 Picker("默认搜索引擎", selection: $engine) {
@@ -209,15 +213,14 @@ struct BrowserHomeView: View {
                 .pickerStyle(.segmented)
                 Button("打开") { openAddress() }
                     .frame(maxWidth: .infinity, minHeight: 44)
-                    .buttonStyle(.borderedProminent)
+                    .buttonStyle(GlassProminentButtonStyle())
                     .disabled(address.trimmingCharacters(in: .whitespaces).isEmpty)
                 Text("在 App 内用系统浏览器打开（SFSafariViewController）：视频全屏 / 横屏 / 倍速由系统提供；Bing / 百度结果页不再被 X-Frame-Options 拦截。")
                     .font(.footnote).foregroundStyle(.secondary)
             }
             Section(header: Text("文件下载")) {
                 TextField("粘贴文件直链（如 PDF / 安装包）", text: $fileURL)
-                    .textFieldStyle(.roundedBorder)
-                    .frame(minHeight: 44)
+                    .glassField()
                     .autocapitalization(.none)
                     .disableAutocorrection(true)
                 Button("下载到下载管理（浏览器分组）") {
@@ -275,7 +278,11 @@ struct BrowserHomeView: View {
                 }
             }
         }
+        .scrollContentBackground(.hidden)
+        .floatingTabClearance()
+        .background(GlassBackground())
         .navigationTitle("内置浏览器")
+        .glassNavBar()
         .sheet(item: $safariURL) { url in
             SafariView(url: url)
                 .ignoresSafeArea()
@@ -377,7 +384,12 @@ struct ProfileView: View {
                         .foregroundStyle(.secondary)
                 }
             }
+            .scrollContentBackground(.hidden)
+            .tabBarAutoHide()
+            .floatingTabClearance()
+            .background(GlassBackground())
             .navigationTitle("我的")
+            .glassNavBar()
         }
     }
 }
@@ -438,7 +450,10 @@ ForEach(papers) { entry in
 PaperRowView(entry: entry, onPreview: { previewEntry = entry })
 }
 }
-.navigationTitle("试卷收藏")
+        .scrollContentBackground(.hidden)
+        .floatingTabClearance()
+        .background(GlassBackground())
+        .navigationTitle("试卷收藏")
 .sheet(item: $previewEntry) { entry in
 NavigationStack {
 OnlinePDFView(entry: entry)
@@ -485,6 +500,9 @@ struct GeneratedSetsView: View {
                 .frame(minHeight: 44)
             }
         }
+        .scrollContentBackground(.hidden)
+        .floatingTabClearance()
+        .background(GlassBackground())
         .navigationTitle("合成套题")
     }
 }
@@ -506,6 +524,9 @@ struct DownloadsView: View {
                 }
             }
         }
+        .scrollContentBackground(.hidden)
+        .floatingTabClearance()
+        .background(GlassBackground())
         .navigationTitle("下载管理")
     }
 }
@@ -589,10 +610,13 @@ SecureField("API Key（仅保存在本机）", text: $favorites.apiKey)
                     .font(.footnote).foregroundStyle(.secondary)
             }
             Section(header: Text("关于")) {
-                Text("StudyBot v9.0.0（构建 1）· iOS 18+ · SwiftUI 原生。Bundle ID：com.tifen.review。")
+                Text("StudyBot v9.1.0（构建 2）· iOS 18+ · SwiftUI 原生。Bundle ID：com.tifen.review。")
                     .font(.footnote).foregroundStyle(.secondary)
             }
         }
+        .scrollContentBackground(.hidden)
+        .floatingTabClearance()
+        .background(GlassBackground())
         .navigationTitle("设置")
         .alert("确认清除？", isPresented: $showClearConfirm) {
 Button("清除", role: .destructive) {
