@@ -325,7 +325,7 @@ guard let url = URL(string: urlString) else {
 errorMessage = "下载地址无效：\(urlString)"
 return
 }
-if tasks[id]!= nil { return}
+if tasks[id] != nil { return}
 let dest = downloadsDir(group: group).appendingPathComponent(filename)
 destinations[id] = dest
 let task: URLSessionDownloadTask
@@ -337,7 +337,7 @@ task = session.downloadTask(with: url)
 }
 tasks[id] = task
 progress[id] = 0
-states[id] =.downloading
+states[id] = .downloading
 if record(id: id) == nil {
 records.append(DownloadRecord(id: id, title: title, group: group, filename: filename, size: size, downloadedAt: nil))
 save()
@@ -351,7 +351,7 @@ task.cancel { [weak self] data in
 guard let self else { return}
 DispatchQueue.main.async {
 if let data { self.resumeData[id] = data}
-self.states[id] =.paused
+self.states[id] = .paused
 self.tasks.removeValue(forKey: id)
 }
 }
@@ -396,7 +396,7 @@ try FileManager.default.moveItem(at: location, to: dest)
 DispatchQueue.main.async { [weak self] in
 guard let self else { return}
 self.progress[id] = 1
-self.states[id] =.done
+self.states[id] = .done
 self.tasks.removeValue(forKey: id)
 if let idx = self.records.firstIndex(where: { $0.id == id}) {
 self.records[idx].downloadedAt = Date()
@@ -405,7 +405,7 @@ self.save()
 }
 } catch {
 DispatchQueue.main.async { [weak self] in
-self?.states[id] =.failed
+self?.states[id] = .failed
 self?.errorMessage = "保存失败：\(error.localizedDescription)"
 self?.tasks.removeValue(forKey: id)
 }
@@ -421,7 +421,7 @@ if let resume = error.userInfo[NSURLSessionDownloadTaskResumeData] as? Data {
 resumeData[id] = resume
 }
 DispatchQueue.main.async { [weak self] in
-self?.states[id] =.failed
+self?.states[id] = .failed
 self?.errorMessage = "下载失败：\(error.localizedDescription)"
 self?.tasks.removeValue(forKey: id)
 }
