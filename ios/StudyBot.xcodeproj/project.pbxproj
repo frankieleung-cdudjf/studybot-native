@@ -22,7 +22,6 @@
 		EB6980E8A5ECC96A61E270EA = {isa = PBXBuildFile; fileRef = A992212C07F8EA288EB9F04B; };
 		6D3DBA73487FB305E99D1811 = {isa = PBXBuildFile; fileRef = 3790F94AA4C98E670E9260E2; };
 		28A39FA2B6DAE216DA49DD4B = {isa = PBXBuildFile; fileRef = F7AA32AF39CB7CC12B49DA67; };
-		8A24E2FBB6B04F1C1081E292 = {isa = PBXBuildFile; fileRef = CEBAFB8A8D97BB81CD286664; };
 		222F0DBFFE5EB23DCD3FD16F = {isa = PBXBuildFile; fileRef = 5B04B2273026590A440D27C9; };
 		5476043A50A60F2C2E481E43 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StudyBotApp.swift; path = StudyBotApp.swift; sourceTree = "<group>"; };
 		E8B332FFA4A9173035B930B3 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Models.swift; path = Models.swift; sourceTree = "<group>"; };
@@ -42,7 +41,6 @@
 		3790F94AA4C98E670E9260E2 = {isa = PBXFileReference; lastKnownFileType = folder; name = demo-packs; path = demo-packs; sourceTree = "<group>"; };
 		F7AA32AF39CB7CC12B49DA67 = {isa = PBXFileReference; lastKnownFileType = folder; name = papers-structured; path = papers-structured; sourceTree = "<group>"; };
 		1507F021100E808DBE2FAA00 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = Info.plist; sourceTree = "<group>"; };
-		CEBAFB8A8D97BB81CD286664 = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
 		5B04B2273026590A440D27C9 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Assets.xcassets; sourceTree = "<group>"; };
 		1049A9000660D9A3E911B791 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StudyBot.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		CF5BDB0BEAFE176F9629192A = {
@@ -82,7 +80,6 @@
 				EB51534896B6CE8666CD8059,
 				CD1A6A9ACD57EA63E046F886,
 				1507F021100E808DBE2FAA00,
-				CEBAFB8A8D97BB81CD286664,
 				5B04B2273026590A440D27C9,
 				0E9A2A1DFC42A8FE8E1E91CB,
 			);
@@ -160,7 +157,6 @@
 				EB6980E8A5ECC96A61E270EA,
 				6D3DBA73487FB305E99D1811,
 				28A39FA2B6DAE216DA49DD4B,
-				8A24E2FBB6B04F1C1081E292,
 				222F0DBFFE5EB23DCD3FD16F,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -195,7 +191,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFS = "";
 				MARKETING_VERSION = 9.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.review;
@@ -223,7 +219,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFS = "";
 				MARKETING_VERSION = 9.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.review;
@@ -242,7 +238,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = StudyBot/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.review;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -260,7 +256,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = StudyBot/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
 				PRODUCT_BUNDLE_IDENTIFIER = com.tifen.review;
 				PRODUCT_NAME = "$(TARGET_NAME)";

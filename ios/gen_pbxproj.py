@@ -60,8 +60,6 @@ for f in FOLDER_REFS:
 
 P_INFO = uid("ref:Info.plist")
 P_INFO_BUILD = uid("build:Info.plist")  # not in a phase; Info.plist is referenced by build setting
-P_STORY = uid("ref:LaunchScreen.storyboard")
-P_STORY_BUILD = uid("build:LaunchScreen.storyboard")
 P_ASSETS = uid("ref:Assets.xcassets")
 P_ASSETS_BUILD = uid("build:Assets.xcassets")
 
@@ -76,7 +74,7 @@ for f in TOP_JSON:
 for d in FOLDER_REFS:
     if not os.path.isdir(os.path.join(RES, d)):
         missing.append("Resources/" + d)
-for f in ["Info.plist", "LaunchScreen.storyboard"]:
+for f in ["Info.plist"]:
     if not os.path.exists(os.path.join(APP, f)):
         missing.append(f)
 if not os.path.isdir(os.path.join(APP, "Assets.xcassets")):
@@ -104,7 +102,6 @@ for f in TOP_JSON:
     out.append(buildfile(top_builds[f], top_refs[f]))
 for f in FOLDER_REFS:
     out.append(buildfile(folder_builds[f], folder_refs[f]))
-out.append(buildfile(P_STORY_BUILD, P_STORY))
 out.append(buildfile(P_ASSETS_BUILD, P_ASSETS))
 
 # PBXFileReference
@@ -115,7 +112,6 @@ for f in TOP_JSON:
 for f in FOLDER_REFS:
     out.append(f"\t\t{folder_refs[f]} = {{isa = PBXFileReference; lastKnownFileType = folder; name = {f}; path = {f}; sourceTree = \"<group>\"; }};\n")
 out.append(fileref(P_INFO, "Info.plist", "Info.plist", "text.plist.xml"))
-out.append(fileref(P_STORY, "LaunchScreen.storyboard", "LaunchScreen.storyboard", "file.storyboard"))
 out.append(f"\t\t{P_ASSETS} = {{isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Assets.xcassets; sourceTree = \"<group>\"; }};\n")
 out.append(f"\t\t{P_APP_REF} = {{isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StudyBot.app; sourceTree = BUILT_PRODUCTS_DIR; }};\n")
 
@@ -132,7 +128,7 @@ out.append(f"""\t\t{P_FRAMEWORKS} = {{
 # PBXGroup
 app_children = ",\n".join(
     [f"\t\t\t\t{swift_refs[f]}" for f in SWIFT_FILES]
-    + [f"\t\t\t\t{P_INFO}", f"\t\t\t\t{P_STORY}", f"\t\t\t\t{P_ASSETS}", f"\t\t\t\t{P_RES_GROUP}"]
+    + [f"\t\t\t\t{P_INFO}", f"\t\t\t\t{P_ASSETS}", f"\t\t\t\t{P_RES_GROUP}"]
 )
 res_children = ",\n".join(
     [f"\t\t\t\t{top_refs[f]}" for f in TOP_JSON]
@@ -228,7 +224,7 @@ out.append(f"""\t\t{P_PROJECT} = {{
 res_files = ",\n".join(
     [f"\t\t\t\t{top_builds[f]}" for f in TOP_JSON]
     + [f"\t\t\t\t{folder_builds[f]}" for f in FOLDER_REFS]
-    + [f"\t\t\t\t{P_STORY_BUILD}", f"\t\t\t\t{P_ASSETS_BUILD}"]
+    + [f"\t\t\t\t{P_ASSETS_BUILD}"]
 )
 out.append(f"""\t\t{P_RESOURCES} = {{
 \t\t\tisa = PBXResourcesBuildPhase;
@@ -276,7 +272,7 @@ proj_common = {
     "CURRENT_PROJECT_VERSION": "1",
     "DEBUG_INFORMATION_FORMAT": "dwarf-with-dsym",
     "GCC_C_LANGUAGE_STANDARD": "gnu17",
-    "IPHONEOS_DEPLOYMENT_TARGET": "18.0",
+    "IPHONEOS_DEPLOYMENT_TARGET": "17.0",
     "LOCALIZATION_PREFS": '""',
     "MARKETING_VERSION": "9.0.0",
     "PRODUCT_BUNDLE_IDENTIFIER": "com.tifen.review",
@@ -298,7 +294,7 @@ tgt_common = {
     "ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME": "AccentColor",
     "CODE_SIGN_STYLE": "Automatic",
     "INFOPLIST_FILE": "StudyBot/Info.plist",
-    "IPHONEOS_DEPLOYMENT_TARGET": "18.0",
+    "IPHONEOS_DEPLOYMENT_TARGET": "17.0",
     "LD_RUNPATH_SEARCH_PATHS": '("$(inherited)", "@executable_path/Frameworks")',
     "PRODUCT_BUNDLE_IDENTIFIER": "com.tifen.review",
     "PRODUCT_NAME": '"$(TARGET_NAME)"',

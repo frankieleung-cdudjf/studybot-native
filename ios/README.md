@@ -24,7 +24,7 @@ ios/
     ├── PhysSimViews.swift    # 物理仿真：平抛 / 弹性碰撞 / 原电池 / 通用读数
     ├── TextbookBrowserProfileViews.swift  # 教材 / 内置浏览器 / 我的 / 设置
     ├── Info.plist            # 权限说明（相机/相册）、LaunchScreen、Bundle 信息
-    ├── LaunchScreen.storyboard
+
     ├── Assets.xcassets/      # AppIcon（1024）+ AccentColor
     └── Resources/            # shared-data 的只读拷贝（进 Bundle，不改源文件）
         ├── review-catalog.json / papers-index.json / formulas.json
@@ -35,7 +35,7 @@ ios/
 
 ## 已完成
 
-- 启动开屏：LaunchScreen + SwiftUI 开屏（Logo 缩放淡入约 1.0s 再过渡首页），冷启动首帧只许是开屏。
+- 启动开屏：SwiftUI 开屏（Logo 缩放淡入约 1.0s 再过渡首页），冷启动首帧只许是开屏。
 - 底部 Tab（5 个）：首页 / 习题 / 教材 / 搜索 / 我的；系统原生 TabView + toolbar 材质（ultraThinMaterial，降低透明度时改 regularMaterial）；Tab 切换保留状态。
 - 首页：五科卡片（模块数 / 考点数 / 已学进度）→ 册 → 章节 → 模块 → 考点五段式详情（核心结论 / 要点 / 公式 / 关键词 / 考频），可标记已学；顶部搜索栏即时筛选模块；工具区：公式搜索（140 条，表格展示）、图形演示、内置浏览器、+ 菜单（拍照 / 相册，PHPicker + Camera，权限提前申请；无 API Key 时只做本地占位提示，绝不假装已解出）。
 - 习题：向量库 119 道可做（单选点选、多选、判断、填空输入、解答/实验自评；判分、解析默认折叠展开、收藏/错题写入本地）；9115 道按 manifest 从 GitHub raw 按需下载（下载/暂停/续传/删除，解析失败友好提示）。
