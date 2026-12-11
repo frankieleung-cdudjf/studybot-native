@@ -1,5 +1,5 @@
 {
- "batch": "v9.9 Lane B 模拟卷入库（2026-12-11）：结构化 2 套（2025 平谷一模物理 20 题、2025 海淀一模数学 17 题，合计 +37 题）；新增搜索库 1 套（2025 平谷一模物理）；语文零新增（已彻底删除，本线只做 6 科）",
+ "batch": "v9.11 Lane D 模拟卷入库（2026-12-11）：新增 4 套（2023 石景山一模数学结构化 20 题、2024 延庆一模物理结构化 20 题、2024 西城一模物理结构化 20 题、2024 石景山一模物理仅索引未结构化）；语文零新增（已彻底删除，本线只做 6 科）",
  "excluded": [
   {
    "paper": "广东高考英语模拟卷05（黄金卷）",
@@ -40,6 +40,14 @@
   {
    "paper": "2024年北京重点校高三（上）期末物理汇编（gaokaotiku代理页）",
    "reason": "多校高三上期末题按章节汇编，非单场真实试卷，不计入模拟卷库"
+  },
+  {
+   "paper": "2022 年北京海淀/朝阳一模数学（faiusr 镜像）",
+   "reason": "扫描图、无文本层；虽含 in-file 参考答案，但题干公式需 OCR 重建，本批未处理，待后续 OCR lane"
+  },
+  {
+   "paper": "2026 年北京丰台高三二模物理（高考直通车）",
+   "reason": "高清试卷扫描图、无文本层，未结构化；仅搜索库缺口记录"
   }
  ],
  "gaps": [
@@ -84,7 +92,20 @@
   "2025 海淀一模化学：本批重查，试题文件仍未找到公开直链（仅答案文件 xschu CDN 直链；清华大学出版社《2025年度高三化学区域试题系统规划》为付费图书），暂未入库",
   "2024 广州三模生物：本批重查 intowz 来源页（2024年广州市普通高中毕业班冲刺训练题（一、二）），为全科打包 zip（82K，含语文），无生物单科直链，仍未结构化",
   "2026 年（2026 届）高三卷：本批实查 e-huaxue.com 中学化学资料网（点数/会员下载）、21世纪教育网（付费墙）、时而学小程序（无公开直链）、夜雨聆风黄冈三模（仅前 4 页预览、无答案直链），均未采用；2026 年数学、化学、生物、地理高三卷仍未入库",
-  "2025-2026 年高一、高二卷：本批实查 sjdaquan.com 试卷大全人教版通用卷（非单场真实考试，未采用）、时而学广州高一期末 41 套（微信小程序内取卷，无公开直链，未采用）；结构化仍为零"
+  "2025-2026 年高一、高二卷：本批实查 sjdaquan.com 试卷大全人教版通用卷（非单场真实考试，未采用）、时而学广州高一期末 41 套（微信小程序内取卷，无公开直链，未采用）；结构化仍为零",
+  "v9.11 Lane D（2026-12-11）：本批新增结构化 60 题（2023 石景山一模数学 20 题、2024 延庆一模物理 20 题、2024 西城一模物理 20 题），新增搜索库 1 套（2024 石景山一模物理，仅索引未结构化）；累计 26 套、结构化 19 套 366 题（数学 68、英语 83、物理 85、化学 44、生物 32、地理 54），距每科 5000 道目标合计差 29634 道；分科差距：数学 4932、英语 4917、物理 4915、化学 4956、生物 4968、地理 4946",
+  "2023 年卷：本批新增 1 套（2023 石景山一模数学 20 题结构化；第 7 题三角函数图象题未入库：按图读数得 φ=3π/10，不在选项之中，与官方答案 A（π/3）无法自洽还原）；2023 年其他科目卷（海淀/朝阳/东城等一模）未找到公开免费单场卷，gaokaotiku 多为按考点汇编、book118 试下载多为前半部分，均未采用",
+  "2024 年高三卷：本批新增 3 套（延庆一模物理 20 题、西城一模物理 20 题结构化，石景山一模物理仅索引）；2024 年海淀一模物理、广州三模英语等卷仍未找到公开直链；2024 年石景山一模物理试题页为扫描图（答案页为文本层），暂未结构化，需 OCR 后人工核对",
+  "物理：可匹配题数 45→85（新增延庆 20、西城 20）；2024 石景山一模物理仅索引（试题页扫描图）",
+  "数学：可匹配题数 48→68（新增 2023 石景山一模 20 题）；2022 海淀/朝阳一模数学与 2022 石景山一模数学均为扫描图（faiusr 镜像，含 in-file 参考答案），未 OCR 结构化，待后续处理",
+  "未确名试卷：gaokzx CDN 有一份 16 题/75 分钟高三物理试卷（202403 上传，含奇迹石、电蚊拍、神舟十七号、空气炸锅、动能回收、食品厂流水线等题，无区县与考试名页眉，无独立答案文件），已排除 2024 海淀/西城/延庆/石景山/房山一模，仍无法确名，未入库",
+  "2026 年（2026 届）高三卷：本批未新增；2026 届海淀/广州一模二模与丰台二模（gaokaozhitongche 高清扫描图）未找到公开免费文本层直链，时而学小程序取卷未采用",
+  "2025-2026 年高一、高二卷：结构化仍为零；本批未找到公开免费单场卷（时而学小程序、21世纪教育网付费墙等渠道均未采用）",
+  "答案文件：26 套中有独立答案直链的为 8 套（新增 2023 石景山一模数学 faiusr 镜像含官方答案及评分参考）；延庆/西城/石景山物理三套答案合刊于同一 PDF；其余答案或合刊于同一文件、或仅见于来源页、或未找到公开答案文件",
+  "目标差距：每科 5000 道左右；当前可匹配题数 366 道（数学 68、英语 83、物理 85、化学 44、生物 32、地理 54），距目标约 29634 道；分科差距：数学 4932、英语 4917、物理 4915、化学 4956、生物 4968、地理 4946",
+  "搜索库条目计数口径：本批重数核实——基线 main=9da4c11 时 papers-index.json 中 mock 条目实际为 26 条（试卷 21 条、答案 5 条），与 index.json 的 totals.searchIndexEntries=26 一致（此前记录的“实际 +2”口径在本基线已不成立）；本批新增 5 条（石景山数学试卷+答案各 1 条、延庆/西城/石景山物理试卷各 1 条），实际 31 条，totals.searchIndexEntries 记 31 条",
+  "化学/生物/地理：本批未新增可匹配题；化学可匹配仍为 44（2022 海淀/房山化学 14+10 题在并行线 v910-mock 中，未重复入库）；生物 32、地理 54，2024 广州三模生物试题仍无独立直链",
+  "并行线 v910-mock（2022 海淀化学 14 题、房山化学 10 题、海淀生物 20 题）未并入本分支，本批未重复入库上述三套；合入 main 后以实际 main 为准对账"
  ],
  "papers": [
   {
@@ -685,42 +706,151 @@
    "answerFile": null,
    "credibility": "公开转载",
    "note": "广州一模；book118试下载仅前11页（试题第1~22题完整，参考答案仅含第1~3题）；19题已结构化进考点匹配池（第1~5、7~17、20~22题）；第6题依赖原卷图、第18题面积公式文本层与待证结论矛盾、第19题题干数据缺损未入库"
+  },
+  {
+   "id": "mock-2023-shijingshan-math",
+   "title": "2023年北京市石景山区高三数学模拟卷",
+   "province": "北京市石景山区",
+   "year": 2023,
+   "subject": "数学",
+   "grade": "高三",
+   "examType": "mock",
+   "duration": 120,
+   "totalScore": 150,
+   "structure": {
+    "objective": 10,
+    "subjective": 6
+   },
+   "questionCount": 20,
+   "structuredFile": "2023-shijingshan-math.json",
+   "paperFile": {
+    "filename": "2023年北京市石景山区高三数学模拟卷.pdf",
+    "sourceName": "北京高考在线",
+    "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/79be1663-54d5-4362-bfaf-e3be78021354.pdf",
+    "url": "https://cdn.gaokzx.com/zixunzhan/202403/79be1663-54d5-4362-bfaf-e3be78021354.pdf"
+   },
+   "answerFile": {
+    "filename": "2023年北京市石景山区高三数学模拟卷答案及评分参考.pdf",
+    "sourceName": "北京高考在线（faiusr 镜像）",
+    "sourceUrl": "https://17094505.s21i.faiusr.com/61/ABUIABA9GAAglfuhsQYopJClugc.pdf",
+    "url": "https://17094505.s21i.faiusr.com/61/ABUIABA9GAAglfuhsQYopJClugc.pdf"
+   },
+   "credibility": "公开转载",
+   "note": "石景山一模（高三统一练习）；试卷与官方答案及评分参考各自独立文件，App内可下载；20题已结构化进考点匹配池（第7题三角函数图象题因图象读数与官方答案无法自洽还原未入库）"
+  },
+  {
+   "id": "mock-2024-yanqing-physics",
+   "title": "2024年北京市延庆区高三物理模拟卷",
+   "province": "北京市延庆区",
+   "year": 2024,
+   "subject": "物理",
+   "grade": "高三",
+   "examType": "mock",
+   "duration": 90,
+   "totalScore": 100,
+   "structure": {
+    "objective": 14,
+    "subjective": 6
+   },
+   "questionCount": 20,
+   "structuredFile": "2024-yanqing-physics.json",
+   "paperFile": {
+    "filename": "2024年北京市延庆区高三物理模拟卷.pdf",
+    "sourceName": "北京高考在线",
+    "sourceUrl": "https://cdn.gaokzx.com/17113498523142024%E5%8C%97%E4%BA%AC%E5%BB%B6%E5%BA%86%E9%AB%98%E4%B8%89%E4%B8%80%E6%A8%A1%E7%89%A9%E7%90%86%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
+    "url": "https://cdn.gaokzx.com/17113498523142024%E5%8C%97%E4%BA%AC%E5%BB%B6%E5%BA%86%E9%AB%98%E4%B8%89%E4%B8%80%E6%A8%A1%E7%89%A9%E7%90%86%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf"
+   },
+   "answerFile": null,
+   "credibility": "公开转载",
+   "note": "延庆一模；试卷与官方参考答案合刊于同一PDF，App内可下载；20题已结构化进考点匹配池"
+  },
+  {
+   "id": "mock-2024-xicheng-physics",
+   "title": "2024年北京市西城区高三物理模拟卷",
+   "province": "北京市西城区",
+   "year": 2024,
+   "subject": "物理",
+   "grade": "高三",
+   "examType": "mock",
+   "duration": 90,
+   "totalScore": 100,
+   "structure": {
+    "objective": 14,
+    "subjective": 6
+   },
+   "questionCount": 20,
+   "structuredFile": "2024-xicheng-physics.json",
+   "paperFile": {
+    "filename": "2024年北京市西城区高三物理模拟卷（教师版）.pdf",
+    "sourceName": "北京高考在线",
+    "sourceUrl": "https://cdn.zgkao.com/17126430342742024%E5%8C%97%E4%BA%AC%E8%A5%BF%E5%9F%8E%E9%AB%98%E4%B8%89%E4%B8%80%E6%A8%A1%E7%89%A9%E7%90%86%EF%BC%88%E6%95%99%E5%B8%88%E7%89%88%EF%BC%89.pdf",
+    "url": "https://cdn.zgkao.com/17126430342742024%E5%8C%97%E4%BA%AC%E8%A5%BF%E5%9F%8E%E9%AB%98%E4%B8%89%E4%B8%80%E6%A8%A1%E7%89%A9%E7%90%86%EF%BC%88%E6%95%99%E5%B8%88%E7%89%88%EF%BC%89.pdf"
+   },
+   "answerFile": null,
+   "credibility": "公开转载",
+   "note": "西城一模（教师版）；试卷与官方参考答案合刊于同一PDF，App内可下载；20题已结构化进考点匹配池"
+  },
+  {
+   "id": "mock-2024-shijingshan-physics",
+   "title": "2024年北京市石景山区高三物理模拟卷",
+   "province": "北京市石景山区",
+   "year": 2024,
+   "subject": "物理",
+   "grade": "高三",
+   "examType": "mock",
+   "duration": 90,
+   "totalScore": 100,
+   "structure": {
+    "objective": 14,
+    "subjective": 6
+   },
+   "questionCount": 0,
+   "structuredFile": null,
+   "paperFile": {
+    "filename": "2024年北京市石景山区高三物理模拟卷.pdf",
+    "sourceName": "北京高考在线",
+    "sourceUrl": "https://cdn.gaokzx.com/17119509280122024%E5%8C%97%E4%BA%AC%E7%9F%B3%E6%99%AF%E5%B1%B1%E9%AB%98%E4%B8%80%E6%A8%A1%E7%89%A9%E7%90%86%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
+    "url": "https://cdn.gaokzx.com/17119509280122024%E5%8C%97%E4%BA%AC%E7%9F%B3%E6%99%AF%E5%B1%B1%E9%AB%98%E4%B8%80%E6%A8%A1%E7%89%A9%E7%90%86%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf"
+   },
+   "answerFile": null,
+   "credibility": "公开转载",
+   "note": "石景山一模；试卷与答案及评分参考合刊于同一PDF（试题页为扫描图、答案页为文本层），App内可下载；暂未结构化（试题页无文本层，需 OCR 后人工核对）"
   }
  ],
  "perSubject": {
   "数学": {
-   "papers": 5,
-   "structured": 48
-  },
-  "物理": {
-   "papers": 3,
-   "structured": 45
-  },
-  "地理": {
-   "papers": 3,
-   "structured": 54
-  },
-  "生物": {
-   "papers": 3,
-   "structured": 32
+   "papers": 6,
+   "structured": 68
   },
   "英语": {
    "papers": 3,
    "structured": 83
   },
+  "物理": {
+   "papers": 6,
+   "structured": 85
+  },
   "化学": {
    "papers": 5,
    "structured": 44
+  },
+  "生物": {
+   "papers": 3,
+   "structured": 32
+  },
+  "地理": {
+   "papers": 3,
+   "structured": 54
   }
  },
  "scope": "2022-2026年全国各地高中模拟试卷，6科（数英物化生地），高一至高三",
  "targetPerSubject": 5000,
  "totals": {
-  "papers": 22,
-  "structuredPapers": 16,
-  "structuredQuestions": 306,
-  "directPdfUrls": 17,
-  "searchIndexEntries": 26
+  "papers": 26,
+  "structuredPapers": 19,
+  "structuredQuestions": 366,
+  "directPdfUrls": 22,
+  "searchIndexEntries": 31
  },
  "updatedAt": "2026-12-11",
  "version": 7
