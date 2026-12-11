@@ -154,6 +154,154 @@ enum True3D {
         return 9.0e9 * Q_uC * 1e-6 / (r * r) / 1000
     }
 
+    // MARK: v9.5 Lane 2 Batch 3/4 公式集（与 Batch 3/4 校验脚本同口径，默认参数已独立验算）
+    /// 牛顿第二定律：a = F/m
+    static func newtonAcc(F: Double, m: Double) -> Double { m > 0 ? F / m : 0 }
+    /// 匀变速：v = v₀+at，x = v₀t+½at²
+    static func uacc(v0: Double, a: Double, t: Double) -> (v: Double, x: Double) {
+        (v0 + a * t, v0 * t + 0.5 * a * t * t)
+    }
+    /// 摩擦力：f = μN = μmg
+    static func friction(mu: Double, m: Double) -> Double { mu * m * g }
+    /// 动量定理：I = FΔt，Δv = I/m
+    static func impulse(F: Double, dt: Double, m: Double) -> (I: Double, dv: Double) {
+        (F * dt, m > 0 ? F * dt / m : 0)
+    }
+    /// 胡克定律：F = kx
+    static func hookeForce(k: Double, x: Double) -> Double { k * x }
+    /// 机械能守恒：v = √(2gh)，E = mgh
+    static func mechEnergy(m: Double, h: Double) -> (v: Double, E: Double) {
+        (sqrt(2 * g * h), m * g * h)
+    }
+    /// 卡诺效率：η = 1 − T_C/T_H
+    static func carnotEta(TH: Double, TC: Double) -> Double { TH > 0 ? 1 - TC / TH : 0 }
+    /// 理想气体：p = nRT/V（V 以 L 计，p 以 kPa 计）
+    static func idealGasP(n: Double, T: Double, V_L: Double) -> Double {
+        V_L > 0 ? n * 8.314 * T / V_L : 0
+    }
+    /// 声波波长：λ = v/f（v = 340 m/s）
+    static func soundLambda(f: Double) -> Double { f > 0 ? 340 / f : 0 }
+    /// 驻波：λ = 2L/n，f = nv/(2L)（v 为弦上波速，默认 100 m/s）
+    static func standingWave(L: Double, n: Double, v: Double = 100) -> (lambda: Double, f: Double) {
+        n > 0 ? (2 * L / n, n * v / (2 * L)) : (0, 0)
+    }
+    /// 波的干涉条纹间距：Δx = Lλ/d
+    static func interferenceDx(L: Double, lam: Double, d: Double) -> Double {
+        d > 0 ? L * lam / d : 0
+    }
+    /// 多普勒效应（波源靠近）：f′ = f₀·v/(v−v_s)
+    static func dopplerF(f0: Double, vs: Double, v: Double = 340) -> Double {
+        v - vs != 0 ? f0 * v / (v - vs) : 0
+    }
+    /// 简谐运动：ω = 2π/T，v_max = Aω
+    static func harmonic(T: Double, A: Double) -> (omega: Double, vmax: Double) {
+        let w = T > 0 ? 2 * Double.pi / T : 0
+        return (w, A * w)
+    }
+    /// 向心力：F = mω²r，v = ωr
+    static func centripetal(m: Double, w: Double, r: Double) -> (F: Double, v: Double) {
+        (m * w * w * r, w * r)
+    }
+    /// 开普勒第三定律：T = √a³（a 以 AU 计，T 以年计）
+    static func keplerPeriod(aAU: Double) -> Double { sqrt(aAU * aAU * aAU) }
+    /// 卫星速度：v = √(GM/(R+h))（km/s）
+    static func satelliteV(hKm: Double) -> Double {
+        sqrt(3.986e14 / ((6371 + hKm) * 1000)) / 1000
+    }
+    /// 浮力：F = ρgV（ρ 以 g/cm³ 计，V 以 cm³ 计）
+    static func buoyancy(rho: Double, Vcm3: Double) -> Double { rho * Vcm3 * g * 1e-3 }
+    /// 压强：p = F/S（Pa）
+    static func pressure(F: Double, S: Double) -> Double { S > 0 ? F / S : 0 }
+    /// 电容器：Q = CU（μC），E = ½CU²（mJ；C 以 μF 计）
+    static func capacitor(C_uF: Double, U: Double) -> (Q: Double, E_mJ: Double) {
+        (C_uF * U, 0.5 * C_uF * U * U / 1000)
+    }
+    /// 变压器：U₂ = U₁·n₂/n₁
+    static func transformerU2(U1: Double, N1: Double, N2: Double) -> Double {
+        N1 > 0 ? U1 * N2 / N1 : 0
+    }
+    /// 交流电有效值：E = E_m/√2
+    static func acEff(Em: Double) -> Double { Em / sqrt(2) }
+    /// 电功率：P = U²/R，I = U/R
+    static func power(U: Double, R: Double) -> (P: Double, I: Double) {
+        R > 0 ? (U * U / R, U / R) : (0, 0)
+    }
+    /// 凸透镜成像：v = uf/(u−f)（u>f 时为实像），m = v/u
+    static func convexImage(f: Double, u: Double) -> (v: Double, m: Double) {
+        guard u != f else { return (Double.infinity, 0) }
+        let v = u * f / (u - f)
+        return (v, v / u)
+    }
+    /// 光电效应：E_k = hν − W₀（ν 以 ×10¹⁴ Hz 计，h = 4.136×10⁻¹⁵ eV·s）
+    static func photoEk(nu14: Double, W_eV: Double) -> Double { nu14 * 1e14 * 4.136e-15 - W_eV }
+    /// 放射性衰变：N = N₀·(1/2)^(t/T½)
+    static func decayN(N0: Double, t: Double, Thalf: Double) -> Double {
+        Thalf > 0 ? N0 * pow(0.5, t / Thalf) : 0
+    }
+    /// 单摆周期：T = 2π√(l/g)
+    static func pendulumT(L: Double) -> Double { 2 * Double.pi * sqrt(L / g) }
+    /// 双缝干涉条纹间距：Δx = lλ/d（l 以 m、λ 以 nm、d 以 mm 计，Δx 以 mm 计）
+    static func doubleslitDx(l: Double, lamNm: Double, dMm: Double) -> Double {
+        dMm > 0 ? l * lamNm * 1e-9 / (dMm * 1e-3) * 1000 : 0
+    }
+    /// 对心碰撞：弹性 v₁′=(m₁−m₂)v₁/(m₁+m₂)、v₂′=2m₁v₁/(m₁+m₂)；
+    /// 完全非弹性共速 V=m₁v₁/(m₁+m₂)，动能损失 ΔE_k
+    static func collision(m1: Double, m2: Double, v1: Double, mode: Double)
+        -> (v1p: Double, v2p: Double, dEk: Double) {
+        let s = m1 + m2
+        if mode < 0.5 {
+            let a = (m1 - m2) / s * v1, b = 2 * m1 / s * v1
+            return (a, b, 0)
+        }
+        let V = m1 * v1 / s
+        return (V, V, 0.5 * m1 * v1 * v1 - 0.5 * s * V * V)
+    }
+    /// 立体几何体积：正四面体 √2/12·a³；正八面体 √2/3·a³；圆锥 ⅓πr²h；
+    /// 圆柱 πr²h；球 4/3πr³；圆台 ⅓πh(R²+Rr+r²)；球截面 r=√(R²−d²)
+    static func solidVolume(shape: String, a: Double, b: Double, c: Double,
+                            R: Double, r: Double, h: Double) -> Double {
+        switch shape {
+        case "tetra": return sqrt(2) / 12 * a * a * a
+        case "octa": return sqrt(2) / 3 * a * a * a
+        case "cone": return Double.pi * r * r * h / 3
+        case "cylinder": return Double.pi * r * r * h
+        case "sphere": return 4 / 3 * Double.pi * r * r * r
+        case "frustum": return Double.pi * h * (R * R + R * r + r * r) / 3
+        case "cuboid": return a * b * c
+        case "prism-tri": return sqrt(3) / 4 * a * a * h
+        case "prism-hex": return 3 * sqrt(3) / 2 * a * a * h
+        case "pyramid-tri": return sqrt(3) / 4 * a * a * h / 3
+        case "pyramid-quad": return a * a * h / 3
+        default: return 0
+        }
+    }
+    /// 分子 CPK 配色（元素 → RGB）
+    static func cpkColor(_ el: String) -> (Double, Double, Double) {
+        switch el {
+        case "H": return (1, 1, 1)
+        case "C": return (0.25, 0.25, 0.25)
+        case "O": return (1, 0.2, 0.2)
+        case "N": return (0.2, 0.35, 1)
+        case "Cl": return (0.2, 0.85, 0.2)
+        case "S": return (1, 0.85, 0.2)
+        case "P": return (1, 0.55, 0.1)
+        default: return (0.6, 0.6, 0.6)
+        }
+    }
+    /// 分子原子半径（场景单位，按共价半径比例）
+    static func cpkRadius(_ el: String) -> Double {
+        switch el {
+        case "H": return 0.22
+        case "C": return 0.34
+        case "O": return 0.32
+        case "N": return 0.32
+        case "Cl": return 0.42
+        case "S": return 0.42
+        case "P": return 0.42
+        default: return 0.34
+        }
+    }
+
     /// 小球 + 光滑圆槽：共同速度、最大高度、是否冲出槽口（解析锚点）
     static func grooveReadouts(v0: Double, m: Double, M: Double, Rg: Double)
         -> (V1: Double, hMax: Double, leavesGroove: Bool) {
@@ -700,6 +848,18 @@ struct True3DSceneView: UIViewRepresentable {
         case "lens3d": return (buildLens(), SCNVector3(0, 0, 0))
         case "drop3d": return (buildDrop(), SCNVector3(0, 1.0, 0))
         case "efield3d": return (buildEfield(), SCNVector3(0, 0, 0))
+        // v9.5 Lane 2 Batch 3/4：轨道/活塞/波/轨道天体/容器/衰变/单摆/双缝/碰撞/立体几何/分子
+        case "track3d": return (buildTrack(), SCNVector3(0, 0.5, 0))
+        case "piston3d": return (buildPiston(), SCNVector3(0, 1.0, 0))
+        case "wave3d": return (buildWave(), SCNVector3(0, 0.5, 0))
+        case "orbit3d": return (buildOrbit(), SCNVector3(0, 0.5, 0))
+        case "vessel3d": return (buildVessel(), SCNVector3(0, 0.8, 0))
+        case "decay3d": return (buildDecay(), SCNVector3(0, 0.8, 0))
+        case "pendulum3d": return (buildPendulum(), SCNVector3(0, 1.2, 0))
+        case "doubleslit3d": return (buildDoubleslit(), SCNVector3(0, 0.8, 0))
+        case "collision3d": return (buildCollision(), SCNVector3(0, 0.5, 0))
+        case "solid3d": return (buildSolid(), SCNVector3(0, 1.0, 0))
+        case "mol3d": return (buildMol(), SCNVector3(0, 0, 0))
         default: return (SCNNode(), SCNVector3(0, 0.7, 0))
         }
     }
@@ -1458,6 +1618,141 @@ struct True3DSceneView: UIViewRepresentable {
             electronFlow(parent: g, corners: [
                 SCNVector3(-2.6, 1.6, 0), SCNVector3(2.6, 1.6, 0),
                 SCNVector3(2.6, -1.6, 0), SCNVector3(-2.6, -1.6, 0)], count: 8)
+        case "capacitor":
+            let C = p("C", 100), prog = p("prog", 50) / 100
+            let (Q, E) = True3D.capacitor(C_uF: C, U: U)
+            // 两极板（竖直）+ 介质 + 充放电电路
+            for (px, sign) in [(-0.55, "＋"), (0.55, "－")] {
+                let plate = boxNode(0.12, 2.0, 1.4, color: UIColor(red: 0.75, green: 0.78, blue: 0.82, alpha: 1))
+                plate.position = SCNVector3(Float(px), 0, 0); g.addChildNode(plate)
+                let ls = labelNode(sign, size: 0.16, kind: .letter)
+                ls.position = SCNVector3(Float(px) - 0.1, 1.25, 0); g.addChildNode(ls)
+            }
+            let diel = boxNode(0.98, 1.7, 1.2, color: UIColor(red: 0.6, green: 0.8, blue: 0.9, alpha: 1), alpha: 0.3)
+            diel.position = SCNVector3(0, 0, 0); g.addChildNode(diel)
+            let ld = labelNode("介质", size: 0.11, kind: .other)
+            ld.position = SCNVector3(-0.25, -1.25, 0); g.addChildNode(ld)
+            // 充电量随进程：极板间电荷点数量
+            for i in 0..<Int(prog * 8) {
+                let dot = sphereNode(r: 0.06, color: UIColor(red: 1, green: 0.85, blue: 0.3, alpha: 1))
+                dot.position = SCNVector3(-0.45, Float(-0.8 + Double(i % 4) * 0.5), Float(i < 4 ? 0.5 : -0.5))
+                g.addChildNode(dot)
+            }
+            g.addChildNode(wireNode(points: [SCNVector3(-0.55, -1.0, 0), SCNVector3(-2.6, -1.0, 0),
+                                             SCNVector3(-2.6, 1.6, 0), SCNVector3(0.55, 1.6, 0),
+                                             SCNVector3(0.55, 1.0, 0)]))
+            g.addChildNode(batteryNode(center: SCNVector3(-2.6, 0.3, 0),
+                                       voltage: "U=\(String(format: "%.0f", U))V"))
+            g.addChildNode(meterNode(center: SCNVector3(0, 1.6, 0), symbol: "V",
+                                     reading: "U_C=\(String(format: "%.1f", U * prog))V", frac: prog))
+            let lq = labelNode("Q=CU=\(String(format: "%.0f", Q))μC　E=½CU²=\(String(format: "%.1f", E))mJ",
+                               size: 0.12, kind: .number)
+            lq.position = SCNVector3(-2.2, 2.1, 0); g.addChildNode(lq)
+        case "transformer":
+            let N1 = p("N1", 200), N2 = p("N2", 400), U1 = p("U1", 110)
+            let U2 = True3D.transformerU2(U1: U1, N1: N1, N2: N2)
+            // 闭合铁芯（矩形框）+ 原副线圈（圆环）
+            let core = UIColor(red: 0.45, green: 0.48, blue: 0.52, alpha: 1)
+            for (x, y, w, h) in [(-1.6, 0, 0.35, 3.0), (1.6, 0, 0.35, 3.0),
+                                 (0, 1.5, 3.55, 0.35), (0, -1.5, 3.55, 0.35)] as [(Double, Double, Double, Double)] {
+                let bar = boxNode(CGFloat(w), CGFloat(h), 0.35, color: core)
+                bar.position = SCNVector3(Float(x), Float(y), 0); g.addChildNode(bar)
+            }
+            for (cx, n) in [(-1.6, Int(N1 / 50)), (1.6, Int(N2 / 50))] {
+                for i in 0..<min(n, 8) {
+                    let ring = SCNNode(geometry: SCNTorus(ringRadius: 0.3, tubeRadius: 0.06))
+                    ring.geometry?.firstMaterial = mat(UIColor(red: 0.85, green: 0.6, blue: 0.25, alpha: 1))
+                    ring.position = SCNVector3(Float(cx), Float(-1.0 + Double(i) * 0.28), 0)
+                    g.addChildNode(ring)
+                }
+            }
+            let l1 = labelNode("原线圈 n₁=\(String(format: "%.0f", N1))", size: 0.12, kind: .number)
+            l1.position = SCNVector3(-2.6, -1.6, 0); g.addChildNode(l1)
+            let l2 = labelNode("副线圈 n₂=\(String(format: "%.0f", N2))", size: 0.12, kind: .number)
+            l2.position = SCNVector3(0.9, -1.6, 0); g.addChildNode(l2)
+            g.addChildNode(meterNode(center: SCNVector3(-1.6, 2.0, 0), symbol: "V₁",
+                                     reading: "U₁=\(String(format: "%.0f", U1))V", frac: U1 / 220))
+            g.addChildNode(meterNode(center: SCNVector3(1.6, 2.0, 0), symbol: "V₂",
+                                     reading: "U₂=\(String(format: "%.0f", U2))V", frac: min(U2 / 220, 1)))
+            let lr = labelNode("U₁/U₂=n₁/n₂=\(String(format: "%.2f", N1 / N2))",
+                               size: 0.12, kind: .number)
+            lr.position = SCNVector3(-1.0, 2.45, 0); g.addChildNode(lr)
+        case "ac":
+            let f = p("f", 50), Em = p("Em", 220)
+            let eff = True3D.acEff(Em: Em)
+            // 旋转线圈（矩形框，随进程旋转）+ 磁极 N/S + e-t 正弦曲线
+            let coil = SCNNode()
+            for (x, y, w, h) in [(-0.9, 0, 0.08, 1.8), (0.9, 0, 0.08, 1.8),
+                                 (0, 0.9, 1.88, 0.08), (0, -0.9, 1.88, 0.08)] as [(Double, Double, Double, Double)] {
+                let bar = boxNode(CGFloat(w), CGFloat(h), 0.08, color: gold)
+                bar.position = SCNVector3(Float(x), Float(y), 0); coil.addChildNode(bar)
+            }
+            coil.eulerAngles = SCNVector3(0, 0, Float(progress * 2 * Double.pi))
+            coil.position = SCNVector3(-1.2, 0.6, 0)
+            g.addChildNode(coil)
+            let nPole = boxNode(0.3, 1.6, 0.5, color: UIColor(red: 1, green: 0.3, blue: 0.3, alpha: 1))
+            nPole.position = SCNVector3(-1.2, 2.0, 0); g.addChildNode(nPole)
+            let ln = labelNode("N", kind: .letter)
+            ln.position = SCNVector3(-1.35, 2.0, 0.3); g.addChildNode(ln)
+            let sPole = boxNode(0.3, 1.6, 0.5, color: UIColor(red: 0.3, green: 0.6, blue: 1, alpha: 1))
+            sPole.position = SCNVector3(-1.2, -0.8, 0); g.addChildNode(sPole)
+            let ls = labelNode("S", kind: .letter)
+            ls.position = SCNVector3(-1.35, -0.8, 0.3); g.addChildNode(ls)
+            var sine: [SCNVector3] = []
+            for i in 0...40 {
+                let ff = Double(i) / 40
+                sine.append(SCNVector3(Float(0.8 + ff * 2.2), Float(0.6 + sin(ff * 2 * Double.pi) * 0.8), -0.5))
+            }
+            g.addChildNode(lineNode(points: sine, color: gold, name: "fx"))
+            let le = labelNode("e=E_m·sin ωt　E_m=\(String(format: "%.0f", Em))V　有效值 \(String(format: "%.0f", eff))V",
+                               size: 0.12, kind: .number)
+            le.position = SCNVector3(0.6, 1.9, -0.5); g.addChildNode(le)
+            let lf = labelNode("f=\(String(format: "%.0f", f))Hz", size: 0.12, kind: .number)
+            lf.position = SCNVector3(0.6, -0.7, -0.5); g.addChildNode(lf)
+        case "power":
+            let (P, I) = True3D.power(U: U, R: p("R", 10))
+            g.addChildNode(wireNode(points: [SCNVector3(-2.6, 1.6, 0), SCNVector3(2.6, 1.6, 0)]))
+            g.addChildNode(wireNode(points: [SCNVector3(2.6, 1.6, 0), SCNVector3(2.6, -1.6, 0)]))
+            g.addChildNode(wireNode(points: [SCNVector3(2.6, -1.6, 0), SCNVector3(-2.6, -1.6, 0)]))
+            g.addChildNode(wireNode(points: [SCNVector3(-2.6, -1.6, 0), SCNVector3(-2.6, 1.6, 0)]))
+            g.addChildNode(batteryNode(center: SCNVector3(-2.6, 0, 0),
+                                       voltage: "U=\(String(format: "%.0f", U))V"))
+            g.addChildNode(switchNode(center: SCNVector3(-1.7, 1.6, 0)))
+            // 定值电阻（发热：红色光晕球，亮度随 P 变）
+            g.addChildNode(resistorNode(center: SCNVector3(0, 1.6, 0), label: "R",
+                                        value: "\(String(format: "%g", p("R", 10)))Ω"))
+            let glow = sphereNode(r: CGFloat(0.2 + min(P / 30, 0.4)),
+                                  color: UIColor(red: 1, green: 0.3, blue: 0.15, alpha: 1),
+                                  alpha: CGFloat(0.35 + min(P / 40, 0.5)))
+            glow.position = SCNVector3(0, 1.6, 0); g.addChildNode(glow)
+            g.addChildNode(meterNode(center: SCNVector3(0, -1.6, 0), symbol: "A",
+                                     reading: "I=\(String(format: "%.2f", I))A", frac: I / 2.0))
+            g.addChildNode(meterNode(center: SCNVector3(1.6, -1.6, 0), symbol: "V",
+                                     reading: "U=\(String(format: "%.0f", U))V", frac: U / 24.0))
+            let lp = labelNode("P=UI=\(String(format: "%.1f", P))W（电阻发热）", size: 0.13, kind: .number)
+            lp.position = SCNVector3(-1.6, 2.2, 0); g.addChildNode(lp)
+            electronFlow(parent: g, corners: [
+                SCNVector3(-2.6, 1.6, 0), SCNVector3(2.6, 1.6, 0),
+                SCNVector3(2.6, -1.6, 0), SCNVector3(-2.6, -1.6, 0)], count: 8)
+        case "current":
+            let R = p("R", 10)
+            let I = U / R
+            g.addChildNode(wireNode(points: [SCNVector3(-2.6, 1.6, 0), SCNVector3(2.6, 1.6, 0)]))
+            g.addChildNode(wireNode(points: [SCNVector3(2.6, 1.6, 0), SCNVector3(2.6, -1.6, 0)]))
+            g.addChildNode(wireNode(points: [SCNVector3(2.6, -1.6, 0), SCNVector3(-2.6, -1.6, 0)]))
+            g.addChildNode(wireNode(points: [SCNVector3(-2.6, -1.6, 0), SCNVector3(-2.6, 1.6, 0)]))
+            g.addChildNode(batteryNode(center: SCNVector3(-2.6, 0, 0),
+                                       voltage: "U=\(String(format: "%.0f", U))V"))
+            g.addChildNode(switchNode(center: SCNVector3(-1.7, 1.6, 0)))
+            g.addChildNode(resistorNode(center: SCNVector3(0.6, 1.6, 0), label: "R",
+                                        value: "\(String(format: "%g", R))Ω"))
+            g.addChildNode(meterNode(center: SCNVector3(0, -1.6, 0), symbol: "A",
+                                     reading: "I=\(String(format: "%.2f", I))A", frac: I / 1.5))
+            electronFlow(parent: g, corners: [
+                SCNVector3(-2.6, 1.6, 0), SCNVector3(2.6, 1.6, 0),
+                SCNVector3(2.6, -1.6, 0), SCNVector3(-2.6, -1.6, 0)], count: 10)
+            let li = labelNode("电流：电荷定向移动（常规电流方向）", size: 0.12, kind: .other)
+            li.position = SCNVector3(-2.2, 2.1, 0); g.addChildNode(li)
         default: // series
             let R1 = p("R1", 5), R2 = p("R2", 10)
             let (I, V1, V2) = True3D.seriesReadouts(U: U, R1: R1, R2: R2)
@@ -1661,6 +1956,7 @@ struct True3DSceneView: UIViewRepresentable {
         let g = SCNNode()
         let shape = model.data.shape ?? "concave"
         let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
+        let blue = UIColor(red: 0.5, green: 0.8, blue: 1, alpha: 1)
         if shape == "refraction" {
             // 两种介质分界面（空气在上、玻璃在下）+ 入射/折射光线 + 法线
             let theta1 = p("theta", 30), n = p("n", 1.5)
@@ -1708,6 +2004,177 @@ struct True3DSceneView: UIViewRepresentable {
             lg.position = SCNVector3(-2.7, -1.35, 0); g.addChildNode(lg)
             let lc = labelNode("临界角 C=\(String(format: "%.1f", crit))°", size: 0.12, kind: .number)
             lc.position = SCNVector3(1.3, 1.9, 0); g.addChildNode(lc)
+            return g
+        }
+        if shape == "lens" {
+            // 凸透镜成像：双凸透镜 + 蜡烛 + 光屏实像，像高按成像公式算
+            let f = p("f", 10), u = p("u", 30)
+            let (v, m) = True3D.convexImage(f: f, u: u)
+            let sc: CGFloat = 0.07
+            let uS = CGFloat(u) * sc, fS = CGFloat(f) * sc, vS = CGFloat(v) * sc
+            let objH: CGFloat = 0.9
+            g.addChildNode(lineNode(points: [SCNVector3(-3.4, 0, 0), SCNVector3(3.4, 0, 0)],
+                                    color: .lightGray))
+            // 双凸透镜（两段圆弧挤出）
+            let path = UIBezierPath()
+            path.move(to: CGPoint(x: 0, y: -1.4))
+            path.addQuadCurve(to: CGPoint(x: 0, y: 1.4), controlPoint: CGPoint(x: 0.35, y: 0))
+            path.addQuadCurve(to: CGPoint(x: 0, y: -1.4), controlPoint: CGPoint(x: -0.35, y: 0))
+            path.close()
+            let lensShape = SCNShape(path: path, extrusionDepth: 0.3)
+            lensShape.firstMaterial = mat(UIColor(red: 0.62, green: 0.84, blue: 0.91, alpha: 1),
+                                          roughness: 0.15, metalness: 0.05, alpha: 0.55)
+            let lensNode = SCNNode(geometry: lensShape)
+            lensNode.position = SCNVector3(0, 0, -0.15)
+            g.addChildNode(lensNode)
+            for (fx, name) in [(-fS, "F"), (fS, "F′"), (-2 * fS, "2F"), (2 * fS, "2F′")] {
+                let tick = boxNode(0.02, 0.22, 0.02, color: .white)
+                tick.position = SCNVector3(Float(fx), 0, 0); g.addChildNode(tick)
+                let lf = labelNode(name, kind: .letter)
+                lf.position = SCNVector3(Float(fx) - 0.06, -0.35, 0); g.addChildNode(lf)
+            }
+            let candle = cylinderNode(r: 0.09, h: objH, color: UIColor(white: 0.95, alpha: 1))
+            candle.position = SCNVector3(Float(-uS), objH / 2, 0); g.addChildNode(candle)
+            let flame = sphereNode(r: 0.09, color: UIColor(red: 1, green: 0.6, blue: 0.15, alpha: 1))
+            flame.position = SCNVector3(Float(-uS), objH + 0.1, 0); g.addChildNode(flame)
+            let imgH = objH * CGFloat(m)
+            let img = cylinderNode(r: 0.07, h: imgH, color: UIColor(red: 1, green: 0.6, blue: 0.3, alpha: 1))
+            img.position = SCNVector3(Float(vS), imgH / 2, 0); g.addChildNode(img)
+            let li = labelNode("实像（倒立缩小）", size: 0.12, kind: .other)
+            li.position = SCNVector3(Float(vS) - 0.5, imgH + 0.25, 0); g.addChildNode(li)
+            let topY = Float(objH)
+            // ① 平行光线 → 过像方焦点 F′；② 过光心 O 直进；③ 过物方焦点 F → 平行射出
+            g.addChildNode(lineNode(points: [SCNVector3(Float(-uS), topY, 0), SCNVector3(0, topY, 0)], color: gold))
+            let slope1 = (0 - topY) / (Float(fS) - 0)
+            g.addChildNode(arrowNode(from: SCNVector3(0, topY, 0),
+                                     to: SCNVector3(2.6, topY + slope1 * 2.6, 0), color: gold, name: nil))
+            let slope3 = (0 - topY) / (0 - Float(-uS))
+            g.addChildNode(arrowNode(from: SCNVector3(Float(-uS), topY, 0),
+                                     to: SCNVector3(2.6, Float(topY) + slope3 * (2.6 + Float(uS)), 0),
+                                     color: gold, name: nil))
+            let yAtLens = topY + (0 - topY) / (Float(uS) + Float(fS)) * Float(uS)
+            g.addChildNode(lineNode(points: [SCNVector3(Float(-uS), topY, 0), SCNVector3(0, yAtLens, 0)], color: gold))
+            g.addChildNode(arrowNode(from: SCNVector3(0, yAtLens, 0), to: SCNVector3(2.6, yAtLens, 0), color: gold, name: nil))
+            let lu = labelNode("u=\(String(format: "%.0f", u))cm　v=\(String(format: "%.1f", v))cm　m=\(String(format: "%.2f", m))",
+                               size: 0.12, kind: .number)
+            lu.position = SCNVector3(-2.6, -0.7, 0); g.addChildNode(lu)
+            return g
+        }
+        if shape == "reflection" {
+            // 平面镜反射：镜面 + 法线 + 入射/反射光线 + 物像对称虚线
+            let theta = p("theta", 45)
+            let t = theta * Double.pi / 180
+            let mirror = boxNode(0.1, 3.2, 1.2, color: UIColor(red: 0.75, green: 0.8, blue: 0.85, alpha: 1))
+            mirror.position = SCNVector3(0, 0.6, 0); g.addChildNode(mirror)
+            let lm = labelNode("平面镜", size: 0.12, kind: .other)
+            lm.position = SCNVector3(-0.1, 2.4, 0); g.addChildNode(lm)
+            g.addChildNode(rodNode(from: SCNVector3(-2.2, 0.6, 0), to: SCNVector3(2.2, 0.6, 0),
+                                   r: 0.015, color: UIColor(white: 1, alpha: 0.45)))
+            let ln = labelNode("法线", size: 0.12, kind: .other)
+            ln.position = SCNVector3(0.15, 0.75, 0); g.addChildNode(ln)
+            let inStart = SCNVector3(Float(-2.0 * sin(t)), Float(0.6 + 2.0 * cos(t)), 0)
+            g.addChildNode(arrowNode(from: inStart, to: SCNVector3(0, 0.6, 0), color: gold, name: nil))
+            let outEnd = SCNVector3(Float(2.0 * sin(t)), Float(0.6 + 2.0 * cos(t)), 0)
+            g.addChildNode(arrowNode(from: SCNVector3(0, 0.6, 0), to: outEnd,
+                                     color: UIColor(red: 0.5, green: 0.8, blue: 1, alpha: 1), name: nil))
+            // 物与像（镜后虚像，虚线）
+            let obj = cylinderNode(r: 0.09, h: 0.9, color: UIColor(white: 0.95, alpha: 1))
+            obj.position = SCNVector3(-1.2, 1.05, 0); g.addChildNode(obj)
+            let lo = labelNode("物", size: 0.12, kind: .letter)
+            lo.position = SCNVector3(-1.35, 1.65, 0); g.addChildNode(lo)
+            let img = cylinderNode(r: 0.07, h: 0.9, color: UIColor(red: 1, green: 0.6, blue: 0.3, alpha: 1), alpha: 0.5)
+            img.position = SCNVector3(1.2, 1.05, 0); g.addChildNode(img)
+            let li = labelNode("像（虚像，对称）", size: 0.12, kind: .other)
+            li.position = SCNVector3(0.8, 1.65, 0); g.addChildNode(li)
+            g.addChildNode(rodNode(from: SCNVector3(-1.2, 0.6, 0), to: SCNVector3(1.2, 0.6, 0),
+                                   r: 0.012, color: UIColor(white: 1, alpha: 0.45)))
+            let la = labelNode("θ入=θ反=\(String(format: "%.0f", theta))°", size: 0.13, kind: .number)
+            la.position = SCNVector3(-2.2, -0.7, 0); g.addChildNode(la)
+            return g
+        }
+        if shape == "total-reflection" {
+            // 全反射：半圆形玻璃砖，光从玻璃射向空气
+            let n = p("n", 1.5), theta = p("theta", 50)
+            let (_, crit) = True3D.refraction(theta1Deg: theta, n: n)
+            let total = theta >= crit
+            let t = theta * Double.pi / 180
+            // 半圆玻璃砖（半透明半圆柱）
+            let dome = SCNNode(geometry: SCNCylinder(topRadius: 0, bottomRadius: 1.6, height: 0.1))
+            dome.geometry?.firstMaterial = mat(UIColor(red: 0.3, green: 0.6, blue: 0.9, alpha: 1), alpha: 0.35)
+            dome.position = SCNVector3(0, 0, 0); g.addChildNode(dome)
+            var arc: [SCNVector3] = []
+            for i in 0...24 {
+                let a = Double(i) / 24 * Double.pi
+                arc.append(SCNVector3(Float(1.6 * cos(a)), Float(1.6 * sin(a)), 0))
+            }
+            g.addChildNode(lineNode(points: arc, color: blue, name: nil))
+            let lg = labelNode("玻璃 n=\(String(format: "%g", n))", size: 0.12, kind: .other)
+            lg.position = SCNVector3(-1.5, 1.0, 0); g.addChildNode(lg)
+            let la = labelNode("空气", size: 0.12, kind: .other)
+            la.position = SCNVector3(-1.5, -0.6, 0); g.addChildNode(la)
+            // 入射光线（从圆心向界面）
+            g.addChildNode(arrowNode(from: SCNVector3(0, 0, 0),
+                                     to: SCNVector3(Float(1.6 * sin(t)), Float(1.6 * cos(t)), 0),
+                                     color: gold, name: nil))
+            if total {
+                // 全反射：只有反射光
+                g.addChildNode(arrowNode(from: SCNVector3(Float(1.6 * sin(t)), Float(1.6 * cos(t)), 0),
+                                         to: SCNVector3(Float(1.6 * sin(t) + 1.4 * sin(t)), Float(1.6 * cos(t) - 1.4 * cos(t)), 0),
+                                         color: UIColor(red: 0.5, green: 0.8, blue: 1, alpha: 1), name: nil))
+                let lT = labelNode("θ≥C，全反射（无折射光）", size: 0.12, kind: .other)
+                lT.position = SCNVector3(-1.8, 2.0, 0); g.addChildNode(lT)
+            } else {
+                let (t2, _) = True3D.refraction(theta1Deg: theta, n: n)
+                let t2r = t2 * Double.pi / 180
+                g.addChildNode(arrowNode(from: SCNVector3(Float(1.6 * sin(t)), Float(1.6 * cos(t)), 0),
+                                         to: SCNVector3(Float(1.6 * sin(t) + 1.4 * sin(t2r)), Float(1.6 * cos(t) + 1.4 * cos(t2r)), 0),
+                                         color: UIColor(red: 0.5, green: 0.8, blue: 1, alpha: 1), name: nil))
+                let lR = labelNode("θ<C：有折射光，θ₂=\(String(format: "%.1f", t2))°", size: 0.12, kind: .number)
+                lR.position = SCNVector3(-1.8, 2.0, 0); g.addChildNode(lR)
+            }
+            let lc = labelNode("临界角 C=\(String(format: "%.1f", crit))°", size: 0.13, kind: .number)
+            lc.position = SCNVector3(-1.8, -1.0, 0); g.addChildNode(lc)
+            return g
+        }
+        if shape == "photoelectric" {
+            // 光电效应：光电管（阴极/阳极）+ 电流表 + 入射光
+            let nu = p("nu", 8), W = p("W", 2)
+            let ek = True3D.photoEk(nu14: nu, W_eV: W)
+            let hasCurrent = ek > 0
+            // 光电管玻璃壳
+            let tube = cylinderNode(r: 0.9, h: 2.4, color: UIColor(red: 0.6, green: 0.8, blue: 0.9, alpha: 1), alpha: 0.18)
+            tube.eulerAngles = SCNVector3(0, 0, Float.pi / 2)
+            tube.position = SCNVector3(0, 0.6, 0); g.addChildNode(tube)
+            let cathode = boxNode(0.1, 1.2, 1.2, color: UIColor(red: 0.85, green: 0.5, blue: 0.2, alpha: 1))
+            cathode.position = SCNVector3(-1.0, 0.6, 0); g.addChildNode(cathode)
+            let lk = labelNode("阴极 K", size: 0.12, kind: .letter)
+            lk.position = SCNVector3(-1.3, 1.5, 0); g.addChildNode(lk)
+            let anode = boxNode(0.1, 1.2, 1.2, color: UIColor(red: 0.7, green: 0.72, blue: 0.75, alpha: 1))
+            anode.position = SCNVector3(1.0, 0.6, 0); g.addChildNode(anode)
+            let la = labelNode("阳极 A", size: 0.12, kind: .letter)
+            la.position = SCNVector3(0.85, 1.5, 0); g.addChildNode(la)
+            // 入射光（金色箭头）+ 光电子（有电流时才有）
+            for i in 0..<3 {
+                g.addChildNode(arrowNode(from: SCNVector3(-2.6, Float(0.2 + Double(i) * 0.4), 0),
+                                         to: SCNVector3(-1.1, Float(0.2 + Double(i) * 0.4), 0),
+                                         color: gold, name: nil))
+            }
+            let ll = labelNode("入射光 ν=\(String(format: "%.1f", nu))×10¹⁴Hz", size: 0.12, kind: .number)
+            ll.position = SCNVector3(-2.9, 1.7, 0); g.addChildNode(ll)
+            if hasCurrent {
+                for i in 0..<5 {
+                    let f = progress * 0.6 + Double(i) / 5
+                    let dot = sphereNode(r: 0.06, color: UIColor(red: 0.3, green: 0.6, blue: 1, alpha: 1))
+                    dot.position = SCNVector3(Float(-0.9 + f.truncatingRemainder(dividingBy: 1) * 1.8), 0.6, 0)
+                    g.addChildNode(dot)
+                }
+                let le = labelNode("e⁻", size: 0.12, kind: .letter)
+                le.position = SCNVector3(0.3, 0.9, 0); g.addChildNode(le)
+            }
+            let lek = labelNode(hasCurrent
+                ? "E_k=hν−W₀=\(String(format: "%.2f", ek))eV，有光电流"
+                : "hν<W₀，无光电子（截止频率以下）", size: 0.12, kind: .number)
+            lek.position = SCNVector3(-1.8, -0.9, 0); g.addChildNode(lek)
             return g
         }
         // 凹透镜成像：边缘厚、中间薄（双凹）；像恒为正立缩小虚像（物在同侧）
@@ -1841,6 +2308,48 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 点电荷电场 3D：+Q 径向电场线 + 试探电荷（复核报告唯一"通过"项，原样迁移） ----
     private func buildEfield() -> SCNNode {
         let g = SCNNode()
+        let shape = model.data.shape ?? ""
+        if shape == "efield-lines" {
+            // 电场线：电荷符号生效（+Q 向外辐射、−Q 向内收敛）+ 等势面同心圆
+            let Q = p("Q", 2), r = p("r", 0.5)
+            let positive = Q >= 0
+            let E = True3D.pointE(Q_uC: abs(Q), r: r)
+            let qBall = sphereNode(r: 0.3, color: positive
+                ? UIColor(red: 1, green: 0.3, blue: 0.3, alpha: 1)
+                : UIColor(red: 0.3, green: 0.6, blue: 1, alpha: 1))
+            g.addChildNode(qBall)
+            let lq = labelNode(positive ? "+Q" : "−Q", kind: .letter)
+            lq.position = SCNVector3(0.42, 0.3, 0); g.addChildNode(lq)
+            let dirs: [(Double, Double, Double)] = [
+                (1, 0, 0), (0.5, 0.866, 0), (-0.5, 0.866, 0), (-1, 0, 0),
+                (-0.5, -0.866, 0), (0.5, -0.866, 0), (0, 0, 1), (0, 0, -1)]
+            for (dx, dy, dz) in dirs {
+                let a = SCNVector3(Float(dx * 0.45), Float(dy * 0.45), Float(dz * 0.45))
+                let b = SCNVector3(Float(dx * 2.1), Float(dy * 2.1), Float(dz * 2.1))
+                // +Q：箭头向外；−Q：箭头向内
+                let (from, to) = positive ? (a, b) : (b, a)
+                g.addChildNode(arrowNode(from: from, to: to,
+                                         color: positive
+                                            ? UIColor(red: 1, green: 0.4, blue: 0.4, alpha: 1)
+                                            : UIColor(red: 0.5, green: 0.8, blue: 1, alpha: 1),
+                                         name: nil))
+            }
+            for R in [1.2, 2.0] {
+                var pts: [SCNVector3] = []
+                for i in 0...48 {
+                    let a = Double(i) / 48 * 2 * Double.pi
+                    pts.append(SCNVector3(Float(R * cos(a)), Float(R * sin(a)), 0))
+                }
+                g.addChildNode(lineNode(points: pts,
+                                        color: UIColor(red: 0.5, green: 0.8, blue: 1, alpha: 0.5)))
+            }
+            let le = labelNode("E=\(String(format: "%.0f", E))kV/m", size: 0.13, kind: .number)
+            le.position = SCNVector3(-1.2, 2.4, 0); g.addChildNode(le)
+            let ld = labelNode(positive ? "+Q 电场线向外辐射" : "−Q 电场线向内收敛",
+                               size: 0.12, kind: .other)
+            ld.position = SCNVector3(-1.2, -2.4, 0); g.addChildNode(ld)
+            return g
+        }
         let Q = p("Q", 2), r = p("r", 0.5)
         let E = True3D.pointE(Q_uC: Q, r: r)
         // 中心 +Q
@@ -1884,6 +2393,1010 @@ struct True3DSceneView: UIViewRepresentable {
         le.position = SCNVector3(Float(rS) + 0.1, 0.45, 0); g.addChildNode(le)
         let lr = labelNode("r=\(String(format: "%g", r))m", size: 0.12, kind: .number)
         lr.position = SCNVector3(Float(rS / 2) - 0.2, 0.2, 0); g.addChildNode(lr)
+        return g
+    }
+
+    // ---- 轨道 3D：牛顿第二定律 / 匀变速 / 摩擦力 / 动量定理 / 胡克定律 / 机械能守恒 ----
+    private func buildTrack() -> SCNNode {
+        let g = SCNNode()
+        let shape = model.data.shape ?? "newton"
+        let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
+        let steel = UIColor(red: 0.75, green: 0.78, blue: 0.82, alpha: 1)
+        // 水平轨道（长 6.4）+ 地面 + 刻度标尺
+        let rail = boxNode(6.4, 0.12, 0.7, color: UIColor(red: 0.16, green: 0.22, blue: 0.26, alpha: 1))
+        rail.position = SCNVector3(0, 0.06, 0); g.addChildNode(rail)
+        for k in stride(from: -3.0, through: 3.0, by: 1.0) {
+            let tick = boxNode(0.03, 0.16, 0.72, color: .white)
+            tick.position = SCNVector3(Float(k), 0.14, 0); g.addChildNode(tick)
+            let ln = labelNode("\(Int(k + 3))m", size: 0.1, color: .lightGray, kind: .number)
+            ln.position = SCNVector3(Float(k) - 0.12, -0.35, 0.4); g.addChildNode(ln)
+        }
+        func cart(x: Float, rough: Bool = false) -> SCNNode {
+            let c = SCNNode()
+            let body = boxNode(0.7, 0.4, 0.6, color: UIColor(red: 0.2, green: 0.55, blue: 0.85, alpha: 1))
+            body.position = SCNVector3(0, 0.32, 0); c.addChildNode(body)
+            for (wx, wz) in [(-0.22, 0.31), (0.22, 0.31), (-0.22, -0.31), (0.22, -0.31)] {
+                let w = sphereNode(r: 0.09, color: UIColor(white: 0.15, alpha: 1))
+                w.position = SCNVector3(Float(wx), 0.12, Float(wz)); c.addChildNode(w)
+            }
+            if rough { // 粗糙面：颗粒纹理（小凸点）
+                for i in 0..<8 {
+                    let dot = sphereNode(r: 0.035, color: UIColor(red: 0.6, green: 0.5, blue: 0.35, alpha: 1))
+                    dot.position = SCNVector3(Float(-0.3 + Double(i % 4) * 0.2), 0.13, Float(i < 4 ? 0.36 : -0.36))
+                    c.addChildNode(dot)
+                }
+            }
+            c.position = SCNVector3(x, 0, 0)
+            return c
+        }
+        switch shape {
+        case "uacc":
+            let v0 = p("v0", 2), a = p("a", 2)
+            let t = progress * 4
+            let (v, x) = True3D.uacc(v0: v0, a: a, t: t)
+            let xS = Float(-2.8 + min(x, 5.6))
+            g.addChildNode(cart(x: xS))
+            g.addChildNode(arrowNode(from: SCNVector3(xS, 0.55, 0),
+                                     to: SCNVector3(xS + Float(min(v * 0.25, 1.2)), 0.55, 0),
+                                     color: gold))
+            let lv = labelNode("v=\(String(format: "%.1f", v))m/s", size: 0.13, kind: .number)
+            lv.position = SCNVector3(xS + 0.1, 0.85, 0); g.addChildNode(lv)
+            // 打点计时器纸带：点迹间距均匀增大 + v-t 图（右上）
+            for i in 0...10 {
+                let ti = Double(i) * 0.4
+                let xi = v0 * ti + 0.5 * a * ti * ti
+                let dot = sphereNode(r: 0.04, color: UIColor(white: 1, alpha: 0.7))
+                dot.position = SCNVector3(Float(-2.8 + min(xi, 5.6)), 0.02, -0.45)
+                g.addChildNode(dot)
+            }
+            var vt: [SCNVector3] = []
+            for i in 0...20 {
+                let ti = Double(i) / 20 * 4
+                vt.append(SCNVector3(Float(1.6 + ti * 0.28), Float(1.6 + (v0 + a * ti) * 0.18), -0.8))
+            }
+            g.addChildNode(lineNode(points: vt, color: gold, name: "fx"))
+            let lvt = labelNode("v-t 图（斜率=a）", size: 0.11, kind: .other)
+            lvt.position = SCNVector3(1.6, 2.6, -0.8); g.addChildNode(lvt)
+        case "friction":
+            let F = p("F", 8), mu = p("mu", 0.4), m = p("m", 2)
+            let f = True3D.friction(mu: mu, m: m)
+            let moving = F > f
+            let xS = Float(-1.2 + (moving ? progress * 2.4 : 0))
+            // 粗糙面（颗粒纹理条带）
+            let rough = boxNode(3.2, 0.05, 0.72, color: UIColor(red: 0.45, green: 0.35, blue: 0.22, alpha: 1))
+            rough.position = SCNVector3(-1.2, 0.15, 0); g.addChildNode(rough)
+            g.addChildNode(cart(x: xS, rough: true))
+            g.addChildNode(arrowNode(from: SCNVector3(xS + 0.4, 0.5, 0),
+                                     to: SCNVector3(xS + 1.3, 0.5, 0), color: gold))
+            let lf = labelNode("F=\(String(format: "%.0f", F))N", size: 0.13, kind: .number)
+            lf.position = SCNVector3(xS + 0.9, 0.75, 0); g.addChildNode(lf)
+            g.addChildNode(arrowNode(from: SCNVector3(xS - 0.4, 0.5, 0),
+                                     to: SCNVector3(xS - 1.3, 0.5, 0),
+                                     color: UIColor(red: 1, green: 0.4, blue: 0.4, alpha: 1)))
+            let lfr = labelNode("f=\(String(format: "%.2f", f))N", size: 0.13, kind: .number)
+            lfr.position = SCNVector3(xS - 1.5, 0.75, 0); g.addChildNode(lfr)
+            let ln = labelNode("N=mg=\(String(format: "%.0f", m * 9.8))N", size: 0.12, kind: .number)
+            ln.position = SCNVector3(xS - 0.3, -0.55, 0.4); g.addChildNode(ln)
+            let lm = labelNode(moving ? "F>f，木块滑动" : "F≤f，木块静止", size: 0.12, kind: .other)
+            lm.position = SCNVector3(-2.5, 1.6, 0); g.addChildNode(lm)
+        case "impulse":
+            let F = p("F", 10), dt = p("dt", 2), m = p("m", 2)
+            let (I, dv) = True3D.impulse(F: F, dt: dt, m: m)
+            let xS = Float(-2.2 + progress * 3.2)
+            g.addChildNode(cart(x: xS))
+            g.addChildNode(arrowNode(from: SCNVector3(xS, 0.55, 0),
+                                     to: SCNVector3(xS + 1.0, 0.55, 0), color: gold))
+            let lF = labelNode("F=\(String(format: "%.0f", F))N", size: 0.13, kind: .number)
+            lF.position = SCNVector3(xS + 0.3, 0.85, 0); g.addChildNode(lF)
+            // F-t 图（矩形，面积=冲量）
+            let bar = boxNode(CGFloat(dt * 0.5), CGFloat(F * 0.08), 0.1,
+                              color: UIColor(red: 0.2, green: 0.6, blue: 0.85, alpha: 0.8))
+            bar.position = SCNVector3(Float(1.8), Float(F * 0.04 + 1.4), -0.8)
+            g.addChildNode(bar)
+            let lI = labelNode("I=FΔt=\(String(format: "%.0f", I))N·s", size: 0.12, kind: .number)
+            lI.position = SCNVector3(1.2, 1.4 + Float(F * 0.08) + 0.2, -0.8); g.addChildNode(lI)
+            let ldv = labelNode("Δv=\(String(format: "%.0f", dv))m/s", size: 0.13, kind: .number)
+            ldv.position = SCNVector3(-2.5, 1.6, 0); g.addChildNode(ldv)
+        case "hooke":
+            let k = p("k", 100), x = p("x", 0.2)
+            let F = True3D.hookeForce(k: k, x: x)
+            // 弹簧（正弦波形线）+ 刻度标尺 + 拉力箭头
+            var spring: [SCNVector3] = []
+            let xEnd = -2.2 + Float(x * 4)
+            for i in 0...40 {
+                let f = Double(i) / 40
+                spring.append(SCNVector3(Float(-2.2 + Double(xEnd + 2.2) * f),
+                                         Float(0.55 + 0.18 * sin(f * 8 * Double.pi)), 0))
+            }
+            g.addChildNode(lineNode(points: spring, color: steel))
+            let anchor = boxNode(0.15, 1.0, 0.7, color: UIColor(red: 0.3, green: 0.35, blue: 0.4, alpha: 1))
+            anchor.position = SCNVector3(-2.35, 0.55, 0); g.addChildNode(anchor)
+            let block = boxNode(0.5, 0.5, 0.6, color: UIColor(red: 0.85, green: 0.5, blue: 0.2, alpha: 1))
+            block.position = SCNVector3(xEnd + 0.25, 0.55, 0); g.addChildNode(block)
+            g.addChildNode(arrowNode(from: SCNVector3(xEnd + 0.55, 0.55, 0),
+                                     to: SCNVector3(xEnd + 1.3, 0.55, 0), color: gold))
+            let lF = labelNode("F=kx=\(String(format: "%.0f", F))N", size: 0.13, kind: .number)
+            lF.position = SCNVector3(xEnd + 0.6, 0.95, 0); g.addChildNode(lF)
+            let lx = labelNode("x=\(String(format: "%.2f", x))m", size: 0.13, kind: .number)
+            lx.position = SCNVector3(-1.2, 1.35, 0); g.addChildNode(lx)
+            let l0 = labelNode("原长位置 0", size: 0.11, kind: .other)
+            l0.position = SCNVector3(-2.2, -0.35, 0.4); g.addChildNode(l0)
+        case "energy":
+            let m = p("m", 2), h = p("h", 5)
+            let (v, E) = True3D.mechEnergy(m: m, h: h)
+            // 斜面（倾斜长板）+ 小球下滑（进程驱动）+ 动能/势能条
+            let slope = boxNode(4.6, 0.12, 0.7, color: UIColor(red: 0.2, green: 0.55, blue: 0.85, alpha: 1))
+            slope.position = SCNVector3(-0.6, 1.15, 0)
+            slope.eulerAngles = SCNVector3(0, 0, -0.42)
+            g.addChildNode(slope)
+            let t = progress
+            let bx = Float(-2.4 + 3.6 * t), by = Float(2.1 - 1.9 * t)
+            let ball = sphereNode(r: 0.18, color: UIColor(red: 1, green: 0.55, blue: 0.25, alpha: 1))
+            ball.position = SCNVector3(bx, by, 0); g.addChildNode(ball)
+            let hh = labelNode("h=\(String(format: "%.0f", h))m", size: 0.13, kind: .number)
+            hh.position = SCNVector3(-2.9, 2.3, 0); g.addChildNode(hh)
+            let ek = boxNode(0.3, CGFloat(0.4 + 1.6 * t), 0.3,
+                             color: UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1))
+            ek.position = SCNVector3(2.3, Float(0.2 + 0.8 * t), -0.8); g.addChildNode(ek)
+            let ep = boxNode(0.3, CGFloat(0.4 + 1.6 * (1 - t)), 0.3,
+                             color: UIColor(red: 0.3, green: 0.7, blue: 0.9, alpha: 1))
+            ep.position = SCNVector3(1.8, Float(0.2 + 0.8 * (1 - t)), -0.8); g.addChildNode(ep)
+            let lek = labelNode("E_k", size: 0.12, kind: .letter)
+            lek.position = SCNVector3(2.15, 2.2, -0.8); g.addChildNode(lek)
+            let lep = labelNode("E_p", size: 0.12, kind: .letter)
+            lep.position = SCNVector3(1.65, 2.2, -0.8); g.addChildNode(lep)
+            let lv = labelNode("落地 v=\(String(format: "%.1f", v))m/s　mgh=\(String(format: "%.0f", E))J",
+                               size: 0.12, kind: .number)
+            lv.position = SCNVector3(-1.5, -0.6, 0.4); g.addChildNode(lv)
+        default: // newton
+            let F = p("F", 10), m = p("m", 2)
+            let a = True3D.newtonAcc(F: F, m: m)
+            let t = progress * 4
+            let x = 0.5 * a * t * t
+            let xS = Float(-2.6 + min(x, 5.2))
+            g.addChildNode(cart(x: xS))
+            // 定滑轮 + 砝码盘（右侧）+ 打点计时器（左侧）
+            let pulley = sphereNode(r: 0.16, color: steel)
+            pulley.position = SCNVector3(3.1, 0.9, 0); g.addChildNode(pulley)
+            g.addChildNode(rodNode(from: SCNVector3(Float(xS) + 0.35, 0.35, 0),
+                                   to: SCNVector3(3.1, 0.9, 0), r: 0.02, color: steel))
+            let pan = boxNode(0.5, 0.08, 0.5, color: UIColor(red: 0.85, green: 0.5, blue: 0.2, alpha: 1))
+            pan.position = SCNVector3(3.1, 0.3, 0); g.addChildNode(pan)
+            let timer = boxNode(0.4, 0.35, 0.5, color: UIColor(red: 0.3, green: 0.35, blue: 0.4, alpha: 1))
+            timer.position = SCNVector3(-2.9, 0.3, 0); g.addChildNode(timer)
+            let lt = labelNode("打点计时器", size: 0.11, kind: .other)
+            lt.position = SCNVector3(-3.2, 0.75, 0); g.addChildNode(lt)
+            g.addChildNode(arrowNode(from: SCNVector3(xS, 0.6, 0),
+                                     to: SCNVector3(xS + 1.0, 0.6, 0), color: gold))
+            let lF = labelNode("F=\(String(format: "%.0f", F))N", size: 0.13, kind: .number)
+            lF.position = SCNVector3(xS + 0.2, 0.9, 0); g.addChildNode(lF)
+            let la = labelNode("a=F/m=\(String(format: "%.1f", a))m/s²", size: 0.13, kind: .number)
+            la.position = SCNVector3(-2.5, 1.6, 0); g.addChildNode(la)
+        }
+        return g
+    }
+
+    // ---- 活塞 3D：等温 / 绝热 / 卡诺 / 理想气体 / 热力学第一定律 ----
+    private func buildPiston() -> SCNNode {
+        let g = SCNNode()
+        let shape = model.data.shape ?? "pv"
+        let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
+        // 透明气缸（圆柱壳示意：半透明圆柱 + 底座）+ 活塞
+        let V = p("V", 2)
+        let pistonY = Float(0.6 + V * 0.45)
+        let cyl = cylinderNode(r: 1.0, h: 3.2, color: UIColor(red: 0.6, green: 0.8, blue: 0.9, alpha: 1), alpha: 0.18)
+        cyl.position = SCNVector3(-1.2, 1.6, 0); g.addChildNode(cyl)
+        let piston = cylinderNode(r: 1.05, h: 0.18, color: UIColor(red: 0.7, green: 0.72, blue: 0.75, alpha: 1))
+        piston.position = SCNVector3(-1.2, pistonY, 0); g.addChildNode(piston)
+        let rod = cylinderNode(r: 0.09, h: 1.2, color: UIColor(red: 0.75, green: 0.78, blue: 0.82, alpha: 1))
+        rod.position = SCNVector3(-1.2, pistonY + 0.65, 0); g.addChildNode(rod)
+        let base = boxNode(2.6, 0.15, 2.2, color: UIColor(red: 0.16, green: 0.22, blue: 0.26, alpha: 1))
+        base.position = SCNVector3(-1.2, 0.07, 0); g.addChildNode(base)
+        // 气体分子（进程驱动：数量随 V 变）
+        let nMol = Int(6 + V * 4)
+        for i in 0..<nMol {
+            let ang = Double(i) * 2.4
+            let rr = 0.3 + 0.5 * abs(sin(Double(i) * 1.7))
+            let yy = 0.3 + (Double(pistonY) - 0.4) * (0.15 + 0.7 * abs(cos(Double(i) * 2.1)))
+            let mol = sphereNode(r: 0.07, color: UIColor(red: 1, green: 0.6, blue: 0.3, alpha: 1))
+            mol.position = SCNVector3(Float(-1.2 + rr * cos(ang)), Float(yy), Float(rr * sin(ang)))
+            g.addChildNode(mol)
+        }
+        switch shape {
+        case "adiabatic":
+            // 绝热层：隔热材料包裹（黄色斜纹框）
+            let ins = boxNode(2.5, 3.0, 2.4, color: UIColor(red: 0.85, green: 0.65, blue: 0.2, alpha: 1), alpha: 0.25)
+            ins.position = SCNVector3(-1.2, 1.6, 0); g.addChildNode(ins)
+            let li = labelNode("绝热层（Q=0）", size: 0.13, kind: .other)
+            li.position = SCNVector3(-2.6, 3.3, 0); g.addChildNode(li)
+            let lw = labelNode("ΔU=W：压缩→内能增，膨胀→内能减", size: 0.12, kind: .other)
+            lw.position = SCNVector3(-2.6, -0.5, 0.4); g.addChildNode(lw)
+        case "carnot":
+            let TH = p("TH", 600), TC = p("TC", 300)
+            let eta = True3D.carnotEta(TH: TH, TC: TC)
+            // 高低温双热源 + p-V 循环图（右上：四段闭合曲线）
+            let hot = boxNode(1.6, 0.3, 1.2, color: UIColor(red: 1, green: 0.35, blue: 0.2, alpha: 1))
+            hot.position = SCNVector3(-1.2, 3.6, 0); g.addChildNode(hot)
+            let lh = labelNode("高温热源 T_H=\(String(format: "%.0f", TH))K", size: 0.12, kind: .number)
+            lh.position = SCNVector3(-2.4, 3.95, 0); g.addChildNode(lh)
+            let cold = boxNode(1.6, 0.3, 1.2, color: UIColor(red: 0.3, green: 0.6, blue: 1, alpha: 1))
+            cold.position = SCNVector3(-1.2, -0.25, 0); g.addChildNode(cold)
+            let lc = labelNode("低温热源 T_C=\(String(format: "%.0f", TC))K", size: 0.12, kind: .number)
+            lc.position = SCNVector3(-2.4, -0.6, 0.4); g.addChildNode(lc)
+            var loop: [SCNVector3] = []
+            for i in 0...40 {
+                let f = Double(i) / 40 * 2 * Double.pi
+                loop.append(SCNVector3(Float(1.8 + 0.9 * cos(f)), Float(1.8 + 0.55 * sin(f) - 0.25 * sin(2 * f)), -0.8))
+            }
+            g.addChildNode(lineNode(points: loop, color: gold, name: "fx"))
+            let le = labelNode("η=1−T_C/T_H=\(String(format: "%.0f", eta * 100))%", size: 0.13, kind: .number)
+            le.position = SCNVector3(1.0, 2.9, -0.8); g.addChildNode(le)
+            let lph = labelNode("①等温膨胀 ②绝热膨胀 ③等温压缩 ④绝热压缩", size: 0.11, kind: .other)
+            lph.position = SCNVector3(0.2, 0.6, -0.8); g.addChildNode(lph)
+        case "ideal":
+            let n = p("n", 1), T = p("T", 300)
+            let pV = True3D.idealGasP(n: n, T: T, V_L: V)
+            let lp = labelNode("p=\(String(format: "%.0f", pV))kPa", size: 0.13, kind: .number)
+            lp.position = SCNVector3(0.6, 2.6, 0); g.addChildNode(lp)
+            let lt = labelNode("T=\(String(format: "%.0f", T))K　n=\(String(format: "%g", n))mol", size: 0.13, kind: .number)
+            lt.position = SCNVector3(0.6, 2.2, 0); g.addChildNode(lt)
+            let lv = labelNode("V=\(String(format: "%.1f", V))L　pV/T=nR", size: 0.12, kind: .number)
+            lv.position = SCNVector3(0.6, 1.8, 0); g.addChildNode(lv)
+        case "thermo1":
+            let Q = p("Q", 200), W = p("W", 120)
+            let dU = Q - W
+            // Q 箭头（入）与 W 箭头（出）
+            g.addChildNode(arrowNode(from: SCNVector3(1.2, 2.6, 0),
+                                     to: SCNVector3(-0.3, 2.2, 0),
+                                     color: UIColor(red: 1, green: 0.4, blue: 0.2, alpha: 1)))
+            let lq = labelNode("Q=\(String(format: "%.0f", Q))J（吸热）", size: 0.12, kind: .number)
+            lq.position = SCNVector3(1.3, 2.9, 0); g.addChildNode(lq)
+            g.addChildNode(arrowNode(from: SCNVector3(-1.2, pistonY + 1.3, 0),
+                                     to: SCNVector3(-1.2, pistonY + 2.0, 0), color: gold))
+            let lw = labelNode("W=\(String(format: "%.0f", W))J（对外做功）", size: 0.12, kind: .number)
+            lw.position = SCNVector3(-0.9, pistonY + 2.1, 0); g.addChildNode(lw)
+            let lu = labelNode("ΔU=Q−W=\(String(format: "%.0f", dU))J", size: 0.13, kind: .number)
+            lu.position = SCNVector3(0.6, 1.2, 0); g.addChildNode(lu)
+        default: // pv 等温
+            let p = p("p", 100)
+            let lp = labelNode("p=\(String(format: "%.0f", p))kPa", size: 0.13, kind: .number)
+            lp.position = SCNVector3(0.6, 2.6, 0); g.addChildNode(lp)
+            let lvv = labelNode("V=\(String(format: "%.1f", V))L　pV=\(String(format: "%.0f", p * V))kPa·L",
+                                size: 0.12, kind: .number)
+            lvv.position = SCNVector3(0.6, 2.2, 0); g.addChildNode(lvv)
+            var iso: [SCNVector3] = []
+            for i in 0...20 {
+                let vv = 1.0 + Double(i) / 20 * 4
+                iso.append(SCNVector3(Float(0.8 + vv * 0.35), Float(2.6 - (p * V / vv) * 0.008), -0.8))
+            }
+            g.addChildNode(lineNode(points: iso, color: gold, name: "fx"))
+            let li = labelNode("等温线 pV=C（双曲线）", size: 0.11, kind: .other)
+            li.position = SCNVector3(0.8, 1.0, -0.8); g.addChildNode(li)
+        }
+        return g
+    }
+
+    // ---- 波 3D：声波 / 驻波 / 干涉 / 多普勒 / 简谐运动 ----
+    private func buildWave() -> SCNNode {
+        let g = SCNNode()
+        let shape = model.data.shape ?? "sound"
+        let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
+        let blue = UIColor(red: 0.5, green: 0.8, blue: 1, alpha: 1)
+        switch shape {
+        case "standing":
+            let L = p("L", 1), n = p("n", 2)
+            let (lam, f) = True3D.standingWave(L: L, n: n)
+            // 两端固定弦 + 驻波包络（振幅随 x 变，波节处为零）
+            g.addChildNode(rodNode(from: SCNVector3(-2.4, 1.2, 0), to: SCNVector3(2.4, 1.2, 0),
+                                   r: 0.02, color: .white))
+            let t = progress * 2 * Double.pi
+            var wave: [SCNVector3] = []
+            for i in 0...60 {
+                let f0 = Double(i) / 60
+                let x = -2.4 + f0 * 4.8
+                let y = 1.2 + 0.8 * sin(n * Double.pi * f0) * cos(t)
+                wave.append(SCNVector3(Float(x), Float(y), 0))
+            }
+            g.addChildNode(lineNode(points: wave, color: gold, name: "fx"))
+            for k in 0...Int(n) {
+                let x = -2.4 + Double(k) / n * 4.8
+                let node = sphereNode(r: 0.06, color: .white)
+                node.position = SCNVector3(Float(x), 1.2, 0); g.addChildNode(node)
+                let ln = labelNode("波节", size: 0.11, kind: .other)
+                ln.position = SCNVector3(Float(x) - 0.15, 0.85, 0); g.addChildNode(ln)
+            }
+            let lm = labelNode("波腹（振幅最大）", size: 0.11, kind: .other)
+            lm.position = SCNVector3(-0.3, 2.25, 0); g.addChildNode(lm)
+            let lr = labelNode("λ=\(String(format: "%.2f", lam))m　f=\(String(format: "%.0f", f))Hz　n=\(String(format: "%.0f", n))",
+                               size: 0.12, kind: .number)
+            lr.position = SCNVector3(-2.4, 0.3, 0); g.addChildNode(lr)
+        case "interference":
+            let lam = p("lam", 1), d = p("d", 5), L = p("L", 30)
+            let dx = True3D.interferenceDx(L: L, lam: lam, d: d)
+            // 双波源 + 同心波纹 + 加强/减弱条纹
+            for (sx, name) in [(-1.2, "S₁"), (1.2, "S₂")] {
+                let src = sphereNode(r: 0.14, color: UIColor(red: 1, green: 0.4, blue: 0.4, alpha: 1))
+                src.position = SCNVector3(Float(sx), -1.4, 0); g.addChildNode(src)
+                let ls = labelNode(name, kind: .letter)
+                ls.position = SCNVector3(Float(sx) - 0.1, -1.85, 0); g.addChildNode(ls)
+                for k in 1...4 {
+                    var ring: [SCNVector3] = []
+                    let rr = Double(k) * 0.45 * (0.6 + progress * 0.4)
+                    for i in 0...36 {
+                        let a = Double(i) / 36 * 2 * Double.pi
+                        ring.append(SCNVector3(Float(sx) + Float(rr * cos(a)), Float(-1.4 + rr * sin(a)), 0))
+                    }
+                    g.addChildNode(lineNode(points: ring, color: blue))
+                }
+            }
+            for k in -2...2 {
+                let x = Float(k) * 0.55
+                let bar = boxNode(0.08, 2.2, 0.08,
+                                  color: k % 2 == 0 ? gold : UIColor(red: 0.3, green: 0.5, blue: 0.8, alpha: 1),
+                                  alpha: 0.7)
+                bar.position = SCNVector3(x, 1.0, -0.6); g.addChildNode(bar)
+            }
+            let lb = labelNode("亮纹：Δr=kλ　暗纹：Δr=(2k+1)λ/2", size: 0.12, kind: .other)
+            lb.position = SCNVector3(-1.6, 2.35, -0.6); g.addChildNode(lb)
+            let ldx = labelNode("条纹间距 Δx=\(String(format: "%.1f", dx))cm", size: 0.12, kind: .number)
+            ldx.position = SCNVector3(-1.6, -0.2, -0.6); g.addChildNode(ldx)
+        case "doppler":
+            let f0 = p("f0", 800), vs = p("vs", 20)
+            let f2 = True3D.dopplerF(f0: f0, vs: vs)
+            // 运动波源 + 前密后疏的波前
+            let sx = Float(-1.5 + progress * 2.0)
+            let src = sphereNode(r: 0.16, color: UIColor(red: 1, green: 0.4, blue: 0.4, alpha: 1))
+            src.position = SCNVector3(sx, 0.8, 0); g.addChildNode(src)
+            g.addChildNode(arrowNode(from: SCNVector3(sx, 0.8, 0),
+                                     to: SCNVector3(sx + 0.9, 0.8, 0), color: gold))
+            let lv = labelNode("v_s=\(String(format: "%.0f", vs))m/s", size: 0.12, kind: .number)
+            lv.position = SCNVector3(sx - 0.2, 1.3, 0); g.addChildNode(lv)
+            for k in 1...6 {
+                var ring: [SCNVector3] = []
+                let rr = Double(k) * 0.42
+                let cx = Double(sx) - Double(k) * 0.12 // 波前中心滞后：前方密、后方疏
+                for i in 0...36 {
+                    let a = Double(i) / 36 * 2 * Double.pi
+                    ring.append(SCNVector3(Float(cx + rr * cos(a)), Float(0.8 + rr * sin(a)), 0))
+                }
+                g.addChildNode(lineNode(points: ring, color: blue))
+            }
+            let lf = labelNode("靠近时 f′=\(String(format: "%.0f", f2))Hz（变高）", size: 0.12, kind: .number)
+            lf.position = SCNVector3(-2.4, -1.6, 0); g.addChildNode(lf)
+        case "harmonic":
+            let A = p("A", 0.3), T = p("T", 2)
+            let (omega, vmax) = True3D.harmonic(T: T, A: A)
+            let t = progress * T
+            let x = A * sin(omega * t)
+            // 弹簧振子（水平）+ 平衡位置 + 振幅标尺 + x-t 曲线
+            var spring: [SCNVector3] = []
+            let xS = Float(x * 3)
+            for i in 0...32 {
+                let f = Double(i) / 32
+                spring.append(SCNVector3(Float(-2.6 + (Double(xS) + 2.6) * f),
+                                         Float(1.2 + 0.15 * sin(f * 8 * Double.pi)), 0))
+            }
+            g.addChildNode(lineNode(points: spring, color: .white))
+            let ball = sphereNode(r: 0.2, color: UIColor(red: 1, green: 0.55, blue: 0.25, alpha: 1))
+            ball.position = SCNVector3(xS + 0.25, 1.2, 0); g.addChildNode(ball)
+            let rod2 = boxNode(4.8, 0.06, 0.3, color: UIColor(red: 0.3, green: 0.35, blue: 0.4, alpha: 1))
+            rod2.position = SCNVector3(0, 1.0, 0); g.addChildNode(rod2)
+            let lo = labelNode("O（平衡位置）", size: 0.12, kind: .letter)
+            lo.position = SCNVector3(-0.2, 0.7, 0); g.addChildNode(lo)
+            let la = labelNode("A=\(String(format: "%.2f", A))m", size: 0.12, kind: .number)
+            la.position = SCNVector3(Float(A * 3) + 0.3, 1.6, 0); g.addChildNode(la)
+            var xt: [SCNVector3] = []
+            for i in 0...40 {
+                let f = Double(i) / 40
+                xt.append(SCNVector3(Float(-2.4 + f * 4.8), Float(-0.6 + A * 3 * sin(omega * f * T)), 0))
+            }
+            g.addChildNode(lineNode(points: xt, color: gold, name: "fx"))
+            let lx = labelNode("x-t 曲线（正弦）　v_max=\(String(format: "%.2f", vmax))m/s",
+                               size: 0.12, kind: .number)
+            lx.position = SCNVector3(-2.4, -1.7, 0); g.addChildNode(lx)
+        default: // sound
+            let f = p("f", 440)
+            let lam = True3D.soundLambda(f: f)
+            // 扬声器 + 扩散波前环 + 空气分子疏密部
+            let cone = SCNNode(geometry: SCNCone(topRadius: 0.15, bottomRadius: 0.7, height: 0.6))
+            cone.geometry?.firstMaterial = mat(UIColor(red: 0.3, green: 0.35, blue: 0.4, alpha: 1))
+            cone.position = SCNVector3(-2.2, 0.8, 0)
+            cone.eulerAngles = SCNVector3(0, 0, -Float.pi / 2)
+            g.addChildNode(cone)
+            let ls = labelNode("扬声器（声源）", size: 0.12, kind: .other)
+            ls.position = SCNVector3(-2.9, 1.6, 0); g.addChildNode(ls)
+            for k in 1...4 {
+                var ring: [SCNVector3] = []
+                let rr = Double(k) * 0.55 * (0.7 + progress * 0.3)
+                for i in 0...36 {
+                    let a = Double(i) / 36 * 2 * Double.pi
+                    ring.append(SCNVector3(Float(-1.4 + rr * cos(a)), Float(0.8 + rr * sin(a)), 0))
+                }
+                g.addChildNode(lineNode(points: ring, color: blue))
+            }
+            for i in 0..<14 {
+                let xx = -1.0 + Double(i) * 0.32
+                let dense = sin(xx * 6) > 0
+                let mol = sphereNode(r: 0.05, color: dense ? gold : UIColor(white: 1, alpha: 0.5))
+                mol.position = SCNVector3(Float(xx), 0.8 + Float((i % 3 - 1)) * 0.25, 0)
+                g.addChildNode(mol)
+            }
+            let lm = labelNode("疏密相间（纵波）", size: 0.12, kind: .other)
+            lm.position = SCNVector3(-0.5, 1.9, 0); g.addChildNode(lm)
+            let ll = labelNode("f=\(String(format: "%.0f", f))Hz　λ=v/f=\(String(format: "%.2f", lam))m",
+                               size: 0.12, kind: .number)
+            ll.position = SCNVector3(-2.4, -1.2, 0); g.addChildNode(ll)
+        }
+        return g
+    }
+
+    // ---- 轨道天体 3D：向心力 / 开普勒 / 卫星 ----
+    private func buildOrbit() -> SCNNode {
+        let g = SCNNode()
+        let shape = model.data.shape ?? "centripetal"
+        let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
+        switch shape {
+        case "kepler":
+            let a = p("a", 2), e = p("e", 0.5)
+            let T = True3D.keplerPeriod(aAU: a)
+            // 椭圆轨道（太阳在焦点上）+ 行星 + 扫掠面积
+            let aS = 2.2, bS = aS * sqrt(1 - e * e), cS = aS * e
+            var orbit: [SCNVector3] = []
+            for i in 0...72 {
+                let f = Double(i) / 72 * 2 * Double.pi
+                orbit.append(SCNVector3(Float(aS * cos(f)), Float(bS * sin(f)), 0))
+            }
+            g.addChildNode(lineNode(points: orbit, color: gold, name: "fx"))
+            let sun = sphereNode(r: 0.35, color: UIColor(red: 1, green: 0.75, blue: 0.2, alpha: 1))
+            sun.position = SCNVector3(Float(cS), 0, 0); g.addChildNode(sun)
+            let lsu = labelNode("太阳（焦点）", size: 0.12, kind: .letter)
+            lsu.position = SCNVector3(Float(cS) - 0.5, -0.6, 0); g.addChildNode(lsu)
+            let th = progress * 2 * Double.pi
+            let px = aS * cos(th), py = bS * sin(th)
+            let planet = sphereNode(r: 0.16, color: UIColor(red: 0.3, green: 0.6, blue: 1, alpha: 1))
+            planet.position = SCNVector3(Float(px), Float(py), 0); g.addChildNode(planet)
+            // 扫掠面积（太阳—行星连线扇形示意：两条半径）
+            g.addChildNode(rodNode(from: SCNVector3(Float(cS), 0, 0),
+                                   to: SCNVector3(Float(px), Float(py), 0),
+                                   r: 0.015, color: UIColor(white: 1, alpha: 0.5)))
+            let lt = labelNode("a=\(String(format: "%.1f", a))AU　T=√a³=\(String(format: "%.2f", T))年",
+                               size: 0.12, kind: .number)
+            lt.position = SCNVector3(-2.2, -1.8, 0); g.addChildNode(lt)
+            let la = labelNode("近日点快、远日点慢（面积定律）", size: 0.12, kind: .other)
+            la.position = SCNVector3(-2.2, 2.2, 0); g.addChildNode(la)
+        case "satellite":
+            let h = p("h", 400)
+            let v = True3D.satelliteV(hKm: h)
+            let earth = sphereNode(r: 1.0, color: UIColor(red: 0.2, green: 0.55, blue: 0.9, alpha: 1))
+            g.addChildNode(earth)
+            let le = labelNode("地球", size: 0.13, kind: .letter)
+            le.position = SCNVector3(-0.3, -1.4, 0); g.addChildNode(le)
+            let rO = 1.0 + Float(h) / 400 * 1.2
+            var orbit: [SCNVector3] = []
+            for i in 0...72 {
+                let f = Double(i) / 72 * 2 * Double.pi
+                orbit.append(SCNVector3(Float(rO * cos(f)), Float(rO * sin(f)), 0))
+            }
+            g.addChildNode(lineNode(points: orbit, color: gold, name: "fx"))
+            let th = progress * 2 * Double.pi
+            let sat = boxNode(0.28, 0.2, 0.2, color: UIColor(red: 0.85, green: 0.85, blue: 0.9, alpha: 1))
+            sat.position = SCNVector3(Float(rO * cos(th)), Float(rO * sin(th)), 0)
+            g.addChildNode(sat)
+            let tx = -sin(th), ty = cos(th)
+            g.addChildNode(arrowNode(from: SCNVector3(Float(rO * cos(th)), Float(rO * sin(th)), 0),
+                                     to: SCNVector3(Float(rO * cos(th) + tx * 0.8), Float(rO * sin(th) + ty * 0.8), 0),
+                                     color: gold))
+            let lv = labelNode("v=\(String(format: "%.2f", v))km/s", size: 0.13, kind: .number)
+            lv.position = SCNVector3(Float(rO * cos(th)) - 0.4, Float(rO * sin(th)) + 0.5, 0)
+            g.addChildNode(lv)
+            let lh = labelNode("h=\(String(format: "%.0f", h))km　第一宇宙速度 7.9km/s",
+                               size: 0.12, kind: .number)
+            lh.position = SCNVector3(-2.2, -2.2, 0); g.addChildNode(lh)
+        default: // centripetal：转盘 + 圆锥摆
+            let m = p("m", 1), r = p("r", 1), w = p("w", 3)
+            let (F, v) = True3D.centripetal(m: m, w: w, r: r)
+            // 转盘
+            let disc = cylinderNode(r: 1.6, h: 0.12, color: UIColor(red: 0.3, green: 0.35, blue: 0.4, alpha: 1))
+            disc.position = SCNVector3(-1.4, 0.1, 0); g.addChildNode(disc)
+            let th = progress * 2 * Double.pi
+            let bx = -1.4 + Float(r) * 0.8 * Float(cos(th)), bz = Float(r) * 0.8 * Float(sin(th))
+            let block = boxNode(0.35, 0.3, 0.35, color: UIColor(red: 1, green: 0.55, blue: 0.25, alpha: 1))
+            block.position = SCNVector3(bx, 0.35, bz); g.addChildNode(block)
+            g.addChildNode(rodNode(from: SCNVector3(-1.4, 0.35, 0), to: SCNVector3(bx, 0.35, bz),
+                                   r: 0.02, color: .white))
+            g.addChildNode(arrowNode(from: SCNVector3(bx, 0.35, bz),
+                                     to: SCNVector3(-1.4, 0.35, 0),
+                                     color: UIColor(red: 1, green: 0.4, blue: 0.4, alpha: 1)))
+            let lF = labelNode("F=mω²r=\(String(format: "%.1f", F))N（指向圆心）", size: 0.12, kind: .number)
+            lF.position = SCNVector3(-2.8, 1.2, 0); g.addChildNode(lF)
+            let lt = labelNode("转盘", size: 0.12, kind: .other)
+            lt.position = SCNVector3(-1.7, -0.6, 0); g.addChildNode(lt)
+            // 圆锥摆（右侧）
+            let L: Double = 1.6
+            let theta = atan(r / 1.2)
+            let px2 = 1.6 + Float(L * sin(theta) * cos(th))
+            let pz2 = Float(L * sin(theta) * sin(th))
+            let py2 = Float(2.2 - L * cos(theta))
+            g.addChildNode(rodNode(from: SCNVector3(1.6, 2.2, 0),
+                                   to: SCNVector3(px2, py2, pz2), r: 0.02, color: .white))
+            let bob = sphereNode(r: 0.16, color: UIColor(red: 1, green: 0.55, blue: 0.25, alpha: 1))
+            bob.position = SCNVector3(px2, py2, pz2); g.addChildNode(bob)
+            g.addChildNode(rodNode(from: SCNVector3(1.6, 2.2, 0), to: SCNVector3(1.6, py2, 0),
+                                   r: 0.015, color: UIColor(white: 1, alpha: 0.5)))
+            let lc = labelNode("圆锥摆　v=ωr=\(String(format: "%.1f", v))m/s", size: 0.12, kind: .number)
+            lc.position = SCNVector3(0.6, 2.6, 0); g.addChildNode(lc)
+        }
+        return g
+    }
+
+    // ---- 容器 3D：浮力 / 压强 ----
+    private func buildVessel() -> SCNNode {
+        let g = SCNNode()
+        let shape = model.data.shape ?? "buoyancy"
+        let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
+        if shape == "pressure" {
+            let F = p("F", 50), S = p("S", 0.05)
+            let pp = True3D.pressure(F: F, S: S)
+            // 海绵 + 砝码（凹陷深度随 p 变）
+            let depth = min(max(pp / 1000 * 0.25, 0.05), 0.6)
+            let sponge = boxNode(2.4, 0.7, 1.4, color: UIColor(red: 1, green: 0.85, blue: 0.4, alpha: 1))
+            sponge.position = SCNVector3(0, 0.35 - Float(depth) / 2, 0); g.addChildNode(sponge)
+            let w = boxNode(CGFloat(S * 20), 0.5, 1.0, color: UIColor(red: 0.4, green: 0.45, blue: 0.5, alpha: 1))
+            w.position = SCNVector3(0, 0.7 - Float(depth) + 0.25, 0); g.addChildNode(w)
+            let lF = labelNode("F=\(String(format: "%.0f", F))N　S=\(String(format: "%.2f", S))m²",
+                               size: 0.13, kind: .number)
+            lF.position = SCNVector3(-1.4, 1.8, 0); g.addChildNode(lF)
+            let lp = labelNode("p=F/S=\(String(format: "%.0f", pp))Pa", size: 0.13, kind: .number)
+            lp.position = SCNVector3(-1.4, 1.4, 0); g.addChildNode(lp)
+            let ld = labelNode("海绵凹陷越深，压强越大", size: 0.12, kind: .other)
+            ld.position = SCNVector3(-1.4, -0.6, 0); g.addChildNode(ld)
+            return g
+        }
+        // 浮力：烧杯 + 液体 + 浸入物体 + 弹簧测力计
+        let rho = p("rho", 1.0), V = p("V", 500)
+        let fb = True3D.buoyancy(rho: rho, Vcm3: V)
+        let beaker = cylinderNode(r: 1.1, h: 2.2, color: UIColor(red: 0.6, green: 0.8, blue: 0.9, alpha: 1), alpha: 0.2)
+        beaker.position = SCNVector3(0, 1.1, 0); g.addChildNode(beaker)
+        let liquid = cylinderNode(r: 1.0, h: 1.4, color: UIColor(red: 0.2, green: 0.55, blue: 0.9, alpha: 1), alpha: 0.6)
+        liquid.position = SCNVector3(0, 0.7, 0); g.addChildNode(liquid)
+        let obj = boxNode(0.7, 0.7, 0.7, color: UIColor(red: 0.85, green: 0.5, blue: 0.2, alpha: 1))
+        obj.position = SCNVector3(0, 1.1, 0); g.addChildNode(obj)
+        // 弹簧测力计（上方）
+        let scale = boxNode(0.3, 0.8, 0.2, color: UIColor(white: 0.92, alpha: 1))
+        scale.position = SCNVector3(0, 2.9, 0); g.addChildNode(scale)
+        g.addChildNode(rodNode(from: SCNVector3(0, 2.5, 0), to: SCNVector3(0, 1.45, 0),
+                               r: 0.02, color: .white))
+        let lf = labelNode("F浮=ρgV排=\(String(format: "%.1f", fb))N", size: 0.13, kind: .number)
+        lf.position = SCNVector3(1.4, 1.6, 0); g.addChildNode(lf)
+        g.addChildNode(arrowNode(from: SCNVector3(0, 0.75, 0), to: SCNVector3(0, 1.5, 0), color: gold))
+        let lu = labelNode("浮力向上", size: 0.12, kind: .other)
+        lu.position = SCNVector3(0.5, 1.1, 0); g.addChildNode(lu)
+        let lv = labelNode("V排=\(String(format: "%.0f", V))cm³　ρ=\(String(format: "%g", rho))g/cm³",
+                           size: 0.12, kind: .number)
+        lv.position = SCNVector3(-1.8, 0.3, 0); g.addChildNode(lv)
+        return g
+    }
+
+    // ---- 衰变 3D：N-t 指数衰减曲线 + 半衰期标记 + 衰变链 ----
+    private func buildDecay() -> SCNNode {
+        let g = SCNNode()
+        let N0 = p("N0", 1000), T = p("T", 5)
+        let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
+        // 坐标轴
+        g.addChildNode(lineNode(points: [SCNVector3(-2.6, -1.2, 0), SCNVector3(2.6, -1.2, 0)],
+                                color: .lightGray))
+        g.addChildNode(lineNode(points: [SCNVector3(-2.6, -1.2, 0), SCNVector3(-2.6, 2.4, 0)],
+                                color: .lightGray))
+        let lx = labelNode("t", size: 0.13, kind: .letter)
+        lx.position = SCNVector3(2.7, -1.2, 0); g.addChildNode(lx)
+        let ly = labelNode("N", size: 0.13, kind: .letter)
+        ly.position = SCNVector3(-2.6, 2.6, 0); g.addChildNode(ly)
+        // N-t 曲线
+        var curve: [SCNVector3] = []
+        for i in 0...40 {
+            let t = Double(i) / 40 * 3 * T
+            let N = True3D.decayN(N0: N0, t: t, Thalf: T)
+            curve.append(SCNVector3(Float(-2.4 + t / (3 * T) * 4.6), Float(-1.2 + N / N0 * 3.2), 0))
+        }
+        g.addChildNode(lineNode(points: curve, color: gold, name: "fx"))
+        // 半衰期标记
+        for k in 1...2 {
+            let t = Double(k) * T
+            let N = True3D.decayN(N0: N0, t: t, Thalf: T)
+            let x = Float(-2.4 + t / (3 * T) * 4.6), y = Float(-1.2 + N / N0 * 3.2)
+            g.addChildNode(rodNode(from: SCNVector3(x, -1.2, 0), to: SCNVector3(x, y, 0),
+                                   r: 0.012, color: UIColor(white: 1, alpha: 0.45)))
+            let lm = labelNode("T½×\(k)：N=\(String(format: "%.0f", N))", size: 0.11, kind: .number)
+            lm.position = SCNVector3(x - 0.5, y + 0.2, 0); g.addChildNode(lm)
+        }
+        let lt = labelNode("N=N₀·(1/2)^(t/T½)　T½=\(String(format: "%.0f", T))",
+                           size: 0.12, kind: .number)
+        lt.position = SCNVector3(-2.4, -1.7, 0); g.addChildNode(lt)
+        // 衰变链（右上）：母核 → 子核
+        let m1 = sphereNode(r: 0.22, color: UIColor(red: 1, green: 0.4, blue: 0.4, alpha: 1))
+        m1.position = SCNVector3(1.6, 2.0, -0.8); g.addChildNode(m1)
+        let lm1 = labelNode("母核", size: 0.11, kind: .other)
+        lm1.position = SCNVector3(1.35, 1.6, -0.8); g.addChildNode(lm1)
+        g.addChildNode(arrowNode(from: SCNVector3(1.9, 2.0, -0.8), to: SCNVector3(2.4, 2.0, -0.8),
+                                 color: gold, name: nil))
+        let m2 = sphereNode(r: 0.18, color: UIColor(red: 0.3, green: 0.6, blue: 1, alpha: 1))
+        m2.position = SCNVector3(2.7, 2.0, -0.8); g.addChildNode(m2)
+        let lm2 = labelNode("子核", size: 0.11, kind: .other)
+        lm2.position = SCNVector3(2.55, 1.6, -0.8); g.addChildNode(lm2)
+        return g
+    }
+
+    // ---- 单摆 3D：支架 + 细线 + 金属小球，摆角 <5° ----
+    private func buildPendulum() -> SCNNode {
+        let g = SCNNode()
+        let L = p("L", 1), theta0 = p("theta", 5)
+        let T = True3D.pendulumT(L: L)
+        let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
+        let lS = Float(L) * 1.4 // 场景摆长
+        // 支架
+        let pole = boxNode(0.12, 3.4, 0.12, color: UIColor(red: 0.4, green: 0.45, blue: 0.5, alpha: 1))
+        pole.position = SCNVector3(-1.6, 1.7, 0); g.addChildNode(pole)
+        let arm = boxNode(1.7, 0.1, 0.1, color: UIColor(red: 0.4, green: 0.45, blue: 0.5, alpha: 1))
+        arm.position = SCNVector3(-0.8, 3.35, 0); g.addChildNode(arm)
+        let base = boxNode(1.2, 0.12, 0.8, color: UIColor(red: 0.3, green: 0.35, blue: 0.4, alpha: 1))
+        base.position = SCNVector3(-1.6, 0.06, 0); g.addChildNode(base)
+        // 摆角（进程驱动：θ = θ₀·cos(2πt/T)，t = progress·T）
+        let t = progress * T
+        let th = theta0 * Double.pi / 180 * cos(2 * Double.pi * t / T)
+        let ox: Float = 0, oy: Float = 3.3
+        let bx = ox + lS * Float(sin(th)), by = oy - lS * Float(cos(th))
+        g.addChildNode(rodNode(from: SCNVector3(ox, oy, 0), to: SCNVector3(bx, by, 0),
+                               r: 0.02, color: .white))
+        let bob = sphereNode(r: 0.18, color: UIColor(red: 1, green: 0.55, blue: 0.25, alpha: 1))
+        bob.position = SCNVector3(bx, by, 0); g.addChildNode(bob)
+        // 摆角弧线 + 标注
+        var arc: [SCNVector3] = []
+        for i in 0...12 {
+            let a = Double(i) / 12 * theta0 * Double.pi / 180
+            arc.append(SCNVector3(ox + Float(0.8 * sin(a)), oy - Float(0.8 * cos(a)), 0))
+        }
+        g.addChildNode(lineNode(points: arc, color: gold))
+        let lt = labelNode("θ₀=\(String(format: "%.0f", theta0))°", size: 0.12, kind: .number)
+        lt.position = SCNVector3(0.5, 2.9, 0); g.addChildNode(lt)
+        let lL = labelNode("l=\(String(format: "%.1f", L))m（悬点到球心）", size: 0.12, kind: .number)
+        lL.position = SCNVector3(0.6, 2.4, 0); g.addChildNode(lL)
+        let lT = labelNode("T=2π√(l/g)=\(String(format: "%.2f", T))s", size: 0.13, kind: .number)
+        lT.position = SCNVector3(-1.6, -0.5, 0); g.addChildNode(lT)
+        let lN = labelNode("摆角 <5° 时做简谐运动", size: 0.11, kind: .other)
+        lN.position = SCNVector3(-1.6, -0.85, 0); g.addChildNode(lN)
+        return g
+    }
+
+    // ---- 双缝干涉 3D：光具座（光源→滤光片→单缝→双缝→遮光筒→毛玻璃屏） ----
+    private func buildDoubleslit() -> SCNNode {
+        let g = SCNNode()
+        let lam = p("lam", 600), d = p("d", 0.25), l = p("l", 0.8)
+        let dx = True3D.doubleslitDx(l: l, lamNm: lam, dMm: d)
+        let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
+        // 光具座
+        let bench = boxNode(6.4, 0.1, 0.6, color: UIColor(red: 0.3, green: 0.35, blue: 0.4, alpha: 1))
+        bench.position = SCNVector3(0, -0.6, 0); g.addChildNode(bench)
+        // 光源
+        let src = sphereNode(r: 0.18, color: UIColor(red: 1, green: 0.9, blue: 0.5, alpha: 1))
+        src.position = SCNVector3(-3.0, 0.6, 0); g.addChildNode(src)
+        let ls = labelNode("光源", size: 0.11, kind: .other)
+        ls.position = SCNVector3(-3.2, 1.0, 0); g.addChildNode(ls)
+        // 滤光片
+        let filt = boxNode(0.08, 0.9, 0.9, color: UIColor(red: 1, green: 0.3, blue: 0.3, alpha: 1), alpha: 0.6)
+        filt.position = SCNVector3(-2.3, 0.6, 0); g.addChildNode(filt)
+        let lf = labelNode("滤光片", size: 0.11, kind: .other)
+        lf.position = SCNVector3(-2.55, 1.25, 0); g.addChildNode(lf)
+        // 单缝
+        let s1 = boxNode(0.08, 0.9, 0.9, color: UIColor(red: 0.5, green: 0.55, blue: 0.6, alpha: 1))
+        s1.position = SCNVector3(-1.6, 0.6, 0); g.addChildNode(s1)
+        let l1 = labelNode("单缝", size: 0.11, kind: .other)
+        l1.position = SCNVector3(-1.75, 1.25, 0); g.addChildNode(l1)
+        // 双缝 S₁/S₂
+        for (dz, name) in [(-0.12, "S₁"), (0.12, "S₂")] {
+            let slit = boxNode(0.08, 0.9, 0.08, color: UIColor(red: 0.7, green: 0.75, blue: 0.8, alpha: 1))
+            slit.position = SCNVector3(-0.9, 0.6, Float(dz)); g.addChildNode(slit)
+            let l = labelNode(name, kind: .letter)
+            l.position = SCNVector3(-0.9, 1.25, Float(dz) - 0.05); g.addChildNode(l)
+        }
+        let ld = labelNode("d=\(String(format: "%.2f", d))mm", size: 0.11, kind: .number)
+        ld.position = SCNVector3(-0.9, -1.0, 0); g.addChildNode(ld)
+        // 遮光筒（半透明管）
+        let tube = cylinderNode(r: 0.45, h: 2.2, color: UIColor(red: 0.2, green: 0.25, blue: 0.3, alpha: 1), alpha: 0.4)
+        tube.eulerAngles = SCNVector3(0, 0, Float.pi / 2)
+        tube.position = SCNVector3(0.6, 0.6, 0); g.addChildNode(tube)
+        // 毛玻璃屏 + 明暗条纹（中央亮纹 + 两侧等距）
+        let screen = boxNode(0.1, 2.2, 1.8, color: UIColor(white: 0.92, alpha: 1))
+        screen.position = SCNVector3(2.2, 0.6, 0); g.addChildNode(screen)
+        for k in -4...4 {
+            let bright = k % 2 == 0
+            let stripe = boxNode(0.02, 2.0, 0.09,
+                                 color: bright ? gold : UIColor(red: 0.15, green: 0.2, blue: 0.28, alpha: 1),
+                                 alpha: bright ? 1 : 0.9)
+            stripe.position = SCNVector3(2.26, 0.6, Float(k) * Float(dx) * 0.22)
+            g.addChildNode(stripe)
+        }
+        let lsc = labelNode("毛玻璃屏", size: 0.11, kind: .other)
+        lsc.position = SCNVector3(1.9, 1.95, 0); g.addChildNode(lsc)
+        let l0 = labelNode("中央亮纹", size: 0.11, kind: .other)
+        l0.position = SCNVector3(2.3, -0.7, 0); g.addChildNode(l0)
+        let ldx = labelNode("Δx=lλ/d=\(String(format: "%.2f", dx))mm", size: 0.13, kind: .number)
+        ldx.position = SCNVector3(0.2, 2.0, 0); g.addChildNode(ldx)
+        return g
+    }
+
+    // ---- 碰撞 3D：光滑轨道两小车对心碰撞（弹性 / 完全非弹性） ----
+    private func buildCollision() -> SCNNode {
+        let g = SCNNode()
+        let m1 = p("m1", 2), m2 = p("m2", 2), v1 = p("v1", 4), mode = p("mode", 0)
+        let (v1p, v2p, dEk) = True3D.collision(m1: m1, m2: m2, v1: v1, mode: mode)
+        let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
+        let elastic = mode < 0.5
+        // 轨道 + 标尺
+        let rail = boxNode(6.4, 0.12, 0.7, color: UIColor(red: 0.16, green: 0.22, blue: 0.26, alpha: 1))
+        rail.position = SCNVector3(0, 0.06, 0); g.addChildNode(rail)
+        // 进程：0–0.4 接近，0.4 碰撞，0.4–1 分离
+        let t = progress
+        let x1: Float, x2: Float
+        if t < 0.4 {
+            let f = t / 0.4
+            x1 = Float(-2.4 + f * 1.6); x2 = 0.4
+        } else {
+            let f = (t - 0.4) / 0.6
+            x1 = Float(-0.8 + v1p * 0.35 * f); x2 = Float(0.4 + v2p * 0.35 * f)
+        }
+        func cart(x: Float, color: UIColor, label: String, m: Double) -> SCNNode {
+            let c = SCNNode()
+            let body = boxNode(0.7, 0.4, 0.6, color: color)
+            body.position = SCNVector3(0, 0.32, 0); c.addChildNode(body)
+            for (wx, wz) in [(-0.22, 0.31), (0.22, 0.31), (-0.22, -0.31), (0.22, -0.31)] {
+                let w = sphereNode(r: 0.09, color: UIColor(white: 0.15, alpha: 1))
+                w.position = SCNVector3(Float(wx), 0.12, Float(wz)); c.addChildNode(w)
+            }
+            let l = labelNode("\(label) m=\(String(format: "%g", m))kg", size: 0.12, kind: .letter)
+            l.position = SCNVector3(-0.3, 0.65, 0); c.addChildNode(l)
+            c.position = SCNVector3(x, 0, 0)
+            return c
+        }
+        g.addChildNode(cart(x: x1, color: UIColor(red: 0.2, green: 0.55, blue: 0.85, alpha: 1), label: "m₁", m: m1))
+        g.addChildNode(cart(x: x2, color: UIColor(red: 1, green: 0.55, blue: 0.25, alpha: 1), label: "m₂", m: m2))
+        // 碰前/碰后速度箭头
+        if t < 0.4 {
+            g.addChildNode(arrowNode(from: SCNVector3(x1, 0.55, 0),
+                                     to: SCNVector3(x1 + Float(v1 * 0.2), 0.55, 0), color: gold))
+            let lv = labelNode("v₁=\(String(format: "%.1f", v1))m/s", size: 0.12, kind: .number)
+            lv.position = SCNVector3(x1, 0.9, 0); g.addChildNode(lv)
+        } else {
+            g.addChildNode(arrowNode(from: SCNVector3(x1, 0.55, 0),
+                                     to: SCNVector3(x1 + Float(v1p * 0.2), 0.55, 0), color: gold))
+            g.addChildNode(arrowNode(from: SCNVector3(x2, 0.55, 0),
+                                     to: SCNVector3(x2 + Float(v2p * 0.2), 0.55, 0),
+                                     color: UIColor(red: 1, green: 0.4, blue: 0.4, alpha: 1)))
+            let lv = labelNode("v₁′=\(String(format: "%.2f", v1p))　v₂′=\(String(format: "%.2f", v2p))m/s",
+                               size: 0.12, kind: .number)
+            lv.position = SCNVector3(-1.5, 1.4, 0); g.addChildNode(lv)
+        }
+        let lm = labelNode(elastic ? "弹性碰撞：动量与动能双守恒" : "完全非弹性：碰后共速，动能损失 \(String(format: "%.1f", dEk))J",
+                           size: 0.12, kind: .other)
+        lm.position = SCNVector3(-2.4, 1.9, 0); g.addChildNode(lm)
+        return g
+    }
+
+    // ---- 立体几何 3D（Batch 4）：15 个，顶点字母 + 隐藏棱虚实 + 体积读数 ----
+    private func buildSolid() -> SCNNode {
+        let g = SCNNode()
+        let shape = model.data.shape ?? "cuboid"
+        let solidColor = UIColor(red: 0.11, green: 0.60, blue: 0.67, alpha: 1)
+        let glassColor = UIColor(red: 0.62, green: 0.84, blue: 0.91, alpha: 1)
+        let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
+        func polyEdges(_ verts: [SCNVector3], _ edges: [(Int, Int)], labels: [String]) {
+            for (i, j) in edges {
+                g.addChildNode(rodNode(from: verts[i], to: verts[j], r: 0.02,
+                                       color: .white, edge: true))
+            }
+            for (i, v) in verts.enumerated() {
+                let s = sphereNode(r: 0.05, color: .white)
+                s.position = v; g.addChildNode(s)
+                let l = labelNode(labels[i], kind: .letter)
+                l.position = SCNVector3(v.x * 1.12 + 0.05, v.y + 0.12, v.z * 1.12)
+                g.addChildNode(l)
+            }
+        }
+        func triVerts(a: Double, y: CGFloat) -> [SCNVector3] {
+            let rb = a / sqrt(3)
+            return [SCNVector3(Float(rb), y, 0),
+                    SCNVector3(Float(-rb / 2), y, Float(rb * sqrt(3) / 2)),
+                    SCNVector3(Float(-rb / 2), y, Float(-rb * sqrt(3) / 2))]
+        }
+        switch shape {
+        case "cone":
+            let r = p("r", 2), h = p("h", 4)
+            let cone = SCNNode(geometry: SCNCone(topRadius: 0, bottomRadius: CGFloat(r) * 0.9,
+                                                 height: CGFloat(h) * 0.9))
+            cone.geometry?.firstMaterial = mat(solidColor, alpha: 0.85)
+            cone.position = SCNVector3(0, CGFloat(h) * 0.45, 0); g.addChildNode(cone)
+            let ls = labelNode("S", kind: .letter)
+            ls.position = SCNVector3(0.15, CGFloat(h) * 0.9 + 0.15, 0); g.addChildNode(ls)
+            let lO = labelNode("O", kind: .letter)
+            lO.position = SCNVector3(CGFloat(r) * 0.9 + 0.2, 0.15, 0); g.addChildNode(lO)
+            let ll = labelNode("l=√(r²+h²)=\(String(format: "%.2f", sqrt(r * r + h * h)))",
+                               size: 0.12, kind: .number)
+            ll.position = SCNVector3(-2.0, 0.4, 0); g.addChildNode(ll)
+        case "cylinder":
+            let r = p("r", 2), h = p("h", 4)
+            let cyl = cylinderNode(r: CGFloat(r) * 0.9, h: CGFloat(h) * 0.9, color: solidColor, alpha: 0.85)
+            cyl.position = SCNVector3(0, CGFloat(h) * 0.45, 0); g.addChildNode(cyl)
+            let lO = labelNode("O", kind: .letter)
+            lO.position = SCNVector3(CGFloat(r) * 0.9 + 0.2, CGFloat(h) * 0.45, 0); g.addChildNode(lO)
+            let lr = labelNode("r=\(String(format: "%g", r))　h=\(String(format: "%g", h))",
+                               size: 0.12, kind: .number)
+            lr.position = SCNVector3(-1.6, -0.4, 0); g.addChildNode(lr)
+        case "sphere":
+            let r = p("r", 3)
+            let sph = sphereNode(r: CGFloat(r) * 0.9, color: glassColor, alpha: 0.75)
+            g.addChildNode(sph)
+            let lO = labelNode("O", kind: .letter)
+            lO.position = SCNVector3(0.15, 0.15, 0); g.addChildNode(lO)
+            let lr = labelNode("R=\(String(format: "%g", r))", size: 0.13, kind: .number)
+            lr.position = SCNVector3(CGFloat(r) * 0.9 + 0.1, 0.3, 0); g.addChildNode(lr)
+            g.addChildNode(rodNode(from: SCNVector3(0, 0, 0),
+                                   to: SCNVector3(Float(r) * 0.9, 0, 0), r: 0.02, color: .white))
+        case "tetra":
+            let a = p("a", 3)
+            _ = tetra(a: a, color: solidColor, parent: g)
+        case "octa":
+            let a = p("a", 3)
+            let d = Float(a / sqrt(2)) * 0.9
+            let verts = [SCNVector3(d, 0, 0), SCNVector3(-d, 0, 0), SCNVector3(0, d, 0),
+                         SCNVector3(0, -d, 0), SCNVector3(0, 0, d), SCNVector3(0, 0, -d)]
+            var edges: [(Int, Int)] = []
+            for i in 0..<6 { for j in (i + 1)..<6 { if !(i == 0 && j == 1) && !(i == 2 && j == 3) && !(i == 4 && j == 5) { edges.append((i, j)) } } }
+            polyEdges(verts, edges, labels: ["A", "B", "C", "D", "E", "F"])
+            let lO = labelNode("O（中心）", size: 0.12, kind: .letter)
+            lO.position = SCNVector3(0.2, 0.2, 0); g.addChildNode(lO)
+        case "frustum":
+            let R = p("R", 3), r = p("r", 1), h = p("h", 3)
+            _ = frustum(shape: 0, R: R, r: r, h: h, color: solidColor, parent: g)
+        case "cube-section":
+            let a = p("a", 3), t = p("t", 0.5)
+            let s: CGFloat = 0.9
+            _ = cuboid(a: a, b: a, c: a, color: solidColor, parent: g)
+            // 截面：随 t 移动的斜切面（示意多边形）
+            let y = CGFloat(t) * CGFloat(a) * s
+            var sec: [SCNVector3] = []
+            let n = 3 + Int(t * 3.99) // t 越大边数越多（3→6）
+            for i in 0...n {
+                let f = Double(i) / Double(n) * 2 * Double.pi
+                sec.append(SCNVector3(Float(1.1 * cos(f)), Float(y), Float(1.1 * sin(f))))
+            }
+            g.addChildNode(lineNode(points: sec, color: UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1), name: "fx"))
+            let ln = labelNode("截面：\(n) 边形", size: 0.12, kind: .number)
+            ln.position = SCNVector3(1.3, y + 0.2, 0); g.addChildNode(ln)
+        case "cuboid":
+            let a = p("a", 3), b = p("b", 3), h = p("h", 2)
+            _ = cuboid(a: a, b: b, c: h, color: solidColor, parent: g)
+        case "prism-tri":
+            let a = p("a", 3), h = p("h", 4)
+            let bot = triVerts(a: a, y: 0), top = triVerts(a: a, y: CGFloat(h) * 0.9)
+            polyEdges(bot + top, [(0, 1), (1, 2), (2, 0), (3, 4), (4, 5), (5, 3), (0, 3), (1, 4), (2, 5)],
+                      labels: ["A", "B", "C", "A₁", "B₁", "C₁"])
+        case "pyramid-tri":
+            let a = p("a", 3), h = p("h", 3)
+            let bot = triVerts(a: a, y: 0)
+            let apex = SCNVector3(0, Float(h) * 0.9, 0)
+            polyEdges(bot + [apex], [(0, 1), (1, 2), (2, 0), (0, 3), (1, 3), (2, 3)],
+                      labels: ["A", "B", "C", "S"])
+        case "pyramid-quad":
+            let a = p("a", 3), h = p("h", 4)
+            let s = Float(a) * 0.45
+            let bot = [SCNVector3(-s, 0, -s), SCNVector3(s, 0, -s), SCNVector3(s, 0, s), SCNVector3(-s, 0, s)]
+            let apex = SCNVector3(0, Float(h) * 0.9, 0)
+            polyEdges(bot + [apex], [(0, 1), (1, 2), (2, 3), (3, 0), (0, 4), (1, 4), (2, 4), (3, 4)],
+                      labels: ["A", "B", "C", "D", "S"])
+        case "cylinder-unfold":
+            let r = p("r", 2), h = p("h", 3)
+            // 展开的矩形（长 2πr、宽 h）+ 进程驱动的卷起示意
+            let w = CGFloat(2 * Double.pi * r) * 0.45, hh = CGFloat(h) * 0.9
+            let rect = boxNode(w, hh, 0.05, color: glassColor, alpha: 0.7)
+            rect.position = SCNVector3(0, hh / 2, 0)
+            rect.eulerAngles = SCNVector3(0, Float((1 - progress) * 0.9), 0)
+            g.addChildNode(rect)
+            let lr = labelNode("长 2πr=\(String(format: "%.2f", 2 * Double.pi * r))　宽 h=\(String(format: "%g", h))",
+                               size: 0.12, kind: .number)
+            lr.position = SCNVector3(-1.4, -0.5, 0); g.addChildNode(lr)
+            let cyl = cylinderNode(r: CGFloat(r) * 0.9, h: CGFloat(h) * 0.9, color: solidColor, alpha: 0.25)
+            cyl.position = SCNVector3(Float(w / 2) + 1.6, hh / 2, 0); g.addChildNode(cyl)
+        case "cone-unfold":
+            let r = p("r", 2), h = p("h", 3)
+            let l = sqrt(r * r + h * h)
+            let theta = 2 * Double.pi * r / l // 扇形圆心角（弧度）
+            var sec: [SCNVector3] = [SCNVector3(0, 0, 0)]
+            for i in 0...24 {
+                let a = Double(i) / 24 * theta
+                sec.append(SCNVector3(Float(l * 0.9 * cos(a)), Float(l * 0.9 * sin(a)), 0))
+            }
+            sec.append(SCNVector3(0, 0, 0))
+            g.addChildNode(lineNode(points: sec, color: gold, name: "fx"))
+            let lt = labelNode("扇形圆心角 θ=2πr/l=\(String(format: "%.0f", theta * 180 / Double.pi))°",
+                               size: 0.12, kind: .number)
+            lt.position = SCNVector3(-1.2, Float(l) * 0.9 + 0.3, 0); g.addChildNode(lt)
+            let ll = labelNode("半径 l=\(String(format: "%.2f", l))　弧长 2πr", size: 0.12, kind: .number)
+            ll.position = SCNVector3(-1.2, -0.5, 0); g.addChildNode(ll)
+        case "sphere-section":
+            let R = p("R", 3), d = p("d", 1)
+            let sph = sphereNode(r: CGFloat(R) * 0.9, color: glassColor, alpha: 0.5)
+            g.addChildNode(sph)
+            let rr = sqrt(max(R * R - d * d, 0))
+            var circ: [SCNVector3] = []
+            for i in 0...48 {
+                let a = Double(i) / 48 * 2 * Double.pi
+                circ.append(SCNVector3(Float(rr * 0.9 * cos(a)), Float(d) * 0.9, Float(rr * 0.9 * sin(a))))
+            }
+            g.addChildNode(lineNode(points: circ, color: UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1), name: "fx"))
+            let lr = labelNode("截面圆 r=√(R²−d²)=\(String(format: "%.2f", rr))", size: 0.12, kind: .number)
+            lr.position = SCNVector3(0, Float(d) * 0.9 + 0.3, 0); g.addChildNode(lr)
+            let lO = labelNode("O", kind: .letter)
+            lO.position = SCNVector3(0.15, 0.15, 0); g.addChildNode(lO)
+        default: // prism-hex
+            let a = p("a", 2), h = p("h", 4)
+            func hexVerts(y: CGFloat) -> [SCNVector3] {
+                (0..<6).map { k in
+                    let f = Double(k) / 6 * 2 * Double.pi
+                    return SCNVector3(Float(a * 0.9 * cos(f)), y, Float(a * 0.9 * sin(f)))
+                }
+            }
+            let bot = hexVerts(y: 0), top = hexVerts(y: CGFloat(h) * 0.9)
+            var edges: [(Int, Int)] = []
+            for k in 0..<6 {
+                edges.append((k, (k + 1) % 6)); edges.append((k + 6, (k + 1) % 6 + 6)); edges.append((k, k + 6))
+            }
+            polyEdges(bot + top, edges, labels: ["A", "B", "C", "D", "E", "F", "A₁", "B₁", "C₁", "D₁", "E₁", "F₁"])
+        }
+        return g
+    }
+
+    // ---- 分子 3D（Batch 4）：球棍模型，数据驱动（atoms/bonds），CPK 配色 ----
+    private func buildMol() -> SCNNode {
+        let g = SCNNode()
+        let rot = p("rot", 0) * Double.pi / 180
+        let scale = p("scale", 1)
+        let inner = SCNNode()
+        inner.eulerAngles = SCNVector3(0, Float(rot), 0)
+        inner.scale = SCNVector3(Float(scale), Float(scale), Float(scale))
+        g.addChildNode(inner)
+        guard let atoms = model.data.atoms, !atoms.isEmpty else { return g }
+        var pos: [SCNVector3] = []
+        for at in atoms {
+            guard at.count >= 4 else { continue }
+            let el = at[0].stringValue
+            let p3 = SCNVector3(Float(at[1].doubleValue), Float(at[2].doubleValue), Float(at[3].doubleValue))
+            pos.append(p3)
+            let (cr, cg, cb) = True3D.cpkColor(el)
+            let ball = sphereNode(r: CGFloat(True3D.cpkRadius(el)),
+                                  color: UIColor(red: CGFloat(cr), green: CGFloat(cg), blue: CGFloat(cb), alpha: 1))
+            ball.position = p3; inner.addChildNode(ball)
+            let l = labelNode(el, size: 0.14, kind: .letter)
+            l.position = SCNVector3(p3.x + 0.18, p3.y + 0.18, p3.z); inner.addChildNode(l)
+        }
+        if let bonds = model.data.bonds {
+            for b in bonds where b.count >= 3 {
+                let i = b[0], j = b[1], order = b[2]
+                guard i >= 0, j >= 0, i < pos.count, j < pos.count else { continue }
+                let a = pos[i], c = pos[j]
+                let dir = SCNVector3(c.x - a.x, c.y - a.y, c.z - a.z)
+                let len = sqrt(dir.x * dir.x + dir.y * dir.y + dir.z * dir.z)
+                guard len > 1e-6 else { continue }
+                // 垂直偏移方向（双键/三键平行棍）
+                var perp = SCNVector3(-dir.y, dir.x, 0)
+                let plen = sqrt(perp.x * perp.x + perp.y * perp.y)
+                if plen < 1e-6 { perp = SCNVector3(1, 0, 0) } else { perp = SCNVector3(perp.x / plen, perp.y / plen, 0) }
+                let offs: [Float] = order == 1 ? [0] : (order == 2 ? [-0.09, 0.09] : [-0.14, 0, 0.14])
+                for off in offs {
+                    let a2 = SCNVector3(a.x + perp.x * off, a.y + perp.y * off, a.z + perp.z * off)
+                    let c2 = SCNVector3(c.x + perp.x * off, c.y + perp.y * off, c.z + perp.z * off)
+                    inner.addChildNode(rodNode(from: a2, to: c2, r: 0.05, color: UIColor(white: 0.85, alpha: 1)))
+                }
+            }
+        }
         return g
     }
 
@@ -2008,22 +3521,6 @@ struct True3DReadoutView: View {
             let m = True3D.mitosisReadouts(phase: Int(p("phase", 2)))
             return ["染色体 \(m.chromosomes) 条　染色单体 \(m.chromatids) 条　DNA \(m.dna)",
                     "时期：第 \(Int(p("phase", 2)) + 1) 期 / 共 5 期"]
-        case "circuit3d":
-            let U = p("U", 6)
-            switch model.data.shape ?? "series" {
-            case "parallel":
-                let (I, I1, I2) = True3D.parallelReadouts(U: U, R1: p("R1", 5), R2: p("R2", 10))
-                return ["总电流 I = \(String(format: "%.2f", I))A　支路 I₁ = \(String(format: "%.2f", I1))A　I₂ = \(String(format: "%.2f", I2))A",
-                        "各支路电压相等（= U = \(String(format: "%.0f", U))V），电流与电阻成反比：I₁/I₂ = R₂/R₁"]
-            case "ohm":
-                let (I, V) = True3D.ohmReadouts(U: U, R: p("R", 10), Rh: p("Rh", 5))
-                return ["电流 I = \(String(format: "%.2f", I))A　定值电阻两端电压 U_R = \(String(format: "%.2f", V))V",
-                        "I = U/(R+R滑)，滑片移动改变接入电阻，电流与电压同步变化"]
-            default:
-                let (I, V1, V2) = True3D.seriesReadouts(U: U, R1: p("R1", 5), R2: p("R2", 10))
-                return ["电流 I = \(String(format: "%.2f", I))A（处处相等）　U₁ = \(String(format: "%.2f", V1))V　U₂ = \(String(format: "%.2f", V2))V",
-                        "电压按电阻分配：U₁/U₂ = R₁/R₂，总电阻 R = R₁+R₂ = \(String(format: "%g", p("R1", 5) + p("R2", 10)))Ω"]
-            }
         case "magnet3d":
             switch model.data.shape ?? "bfield" {
             case "lorentz":
@@ -2037,21 +3534,221 @@ struct True3DReadoutView: View {
                 return ["距导线 r = \(String(format: "%.0f", p("r", 5)))cm 处 B = \(String(format: "%.1f", True3D.wireB(I: p("I", 5), rCm: p("r", 5))))μT",
                         "B = μ₀I/(2πr)，方向由安培定则（右手螺旋）判断：电流向上时磁感线俯视为逆时针"]
             }
-        case "lens3d":
-            if model.data.shape == "refraction" {
-                let (t2, crit) = True3D.refraction(theta1Deg: p("theta", 30), n: p("n", 1.5))
-                return ["入射角 θ₁ = \(String(format: "%.0f", p("theta", 30)))°　折射角 θ₂ = \(String(format: "%.1f", t2))°　n = \(String(format: "%g", p("n", 1.5)))",
-                        "n = sinθ₁/sinθ₂；临界角 C = \(String(format: "%.1f", crit))°（光密到光疏、入射角 ≥ C 时全反射）"]
-            }
-            let (v, m) = True3D.concaveImage(fAbs: p("f", 10), u: p("u", 20))
-            return ["像距 |v| = \(String(format: "%.1f", abs(v)))cm（虚像，物同侧）　放大率 m = \(String(format: "%.2f", m))",
-                    "凹透镜：像恒为正立、缩小、虚像；1/f = 1/u + 1/v（f 取负值）"]
         case "drop3d":
             let (tTotal, vLand) = True3D.freefall(h: p("h", 20), g: p("g", 9.8))
             let t = progress * tTotal
             return ["下落时间 t = \(String(format: "%.2f", t))s / \(String(format: "%.2f", tTotal))s　瞬时速度 v = \(String(format: "%.1f", p("g", 9.8) * t))m/s",
                     "h = ½gt²，v = gt；落地速度 \(String(format: "%.1f", vLand))m/s（与质量无关）"]
+        case "track3d":
+            switch model.data.shape ?? "newton" {
+            case "uacc":
+                let (v, x) = True3D.uacc(v0: p("v0", 2), a: p("a", 2), t: progress * 4)
+                return ["t = \(String(format: "%.1f", progress * 4))s　v = v₀+at = \(String(format: "%.1f", v))m/s　x = \(String(format: "%.1f", x))m",
+                        "v-t 图斜率 = 加速度 a = \(String(format: "%g", p("a", 2)))m/s²"]
+            case "friction":
+                let f = True3D.friction(mu: p("mu", 0.4), m: p("m", 2))
+                return ["摩擦力 f = μN = \(String(format: "%.2f", f))N　拉力 F = \(String(format: "%.0f", p("F", 8)))N",
+                        p("F", 8) > f ? "F > f，木块滑动" : "F ≤ f，木块静止（静摩擦力 = F）"]
+            case "impulse":
+                let (I, dv) = True3D.impulse(F: p("F", 10), dt: p("dt", 2), m: p("m", 2))
+                return ["冲量 I = FΔt = \(String(format: "%.0f", I))N·s　Δv = I/m = \(String(format: "%.0f", dv))m/s",
+                        "F-t 图矩形面积 = 冲量"]
+            case "hooke":
+                return ["弹力 F = kx = \(String(format: "%.0f", True3D.hookeForce(k: p("k", 100), x: p("x", 0.2))))N",
+                        "弹性限度内，弹力与形变量成正比"]
+            case "energy":
+                let (v, E) = True3D.mechEnergy(m: p("m", 2), h: p("h", 5))
+                return ["落地速度 v = √(2gh) = \(String(format: "%.1f", v))m/s　mgh = \(String(format: "%.0f", E))J",
+                        "动能与势能互化，总机械能守恒"]
+            default:
+                return ["加速度 a = F/m = \(String(format: "%.1f", True3D.newtonAcc(F: p("F", 10), m: p("m", 2))))m/s²",
+                        "a 与 F 成正比、与 m 成反比"]
+            }
+        case "piston3d":
+            switch model.data.shape ?? "pv" {
+            case "adiabatic":
+                return ["绝热：Q = 0，ΔU = W", "pV^γ = 常量（γ = 1.4），绝热线比等温线陡"]
+            case "carnot":
+                let eta = True3D.carnotEta(TH: p("TH", 600), TC: p("TC", 300))
+                return ["卡诺效率 η = 1−T_C/T_H = \(String(format: "%.0f", eta * 100))%",
+                        "两热源间最高效率；p-V 图包围面积 = 净功"]
+            case "ideal":
+                return ["p = nRT/V = \(String(format: "%.0f", True3D.idealGasP(n: p("n", 1), T: p("T", 300), V_L: p("V", 22.4))))kPa",
+                        "pV/T = nR = 常量"]
+            case "thermo1":
+                return ["ΔU = Q−W = \(String(format: "%.0f", p("Q", 200) - p("W", 120)))J",
+                        "吸热 Q > 0、对外做功 W > 0"]
+            default:
+                return ["pV = \(String(format: "%.0f", p("p", 100) * p("V", 2)))kPa·L（等温，pV = 常量）",
+                        "玻意耳定律：温度不变时 p 与 V 成反比"]
+            }
+        case "wave3d":
+            switch model.data.shape ?? "sound" {
+            case "standing":
+                let (lam, f) = True3D.standingWave(L: p("L", 1), n: p("n", 2))
+                return ["波长 λ = 2L/n = \(String(format: "%.2f", lam))m　频率 f = \(String(format: "%.0f", f))Hz",
+                        "波节处振幅为零，波腹处振幅最大"]
+            case "interference":
+                return ["条纹间距 Δx = Lλ/d = \(String(format: "%.1f", True3D.interferenceDx(L: p("L", 30), lam: p("lam", 1), d: p("d", 5))))cm",
+                        "Δr = kλ 加强、Δr = (2k+1)λ/2 减弱"]
+            case "doppler":
+                return ["接收频率 f′ = \(String(format: "%.0f", True3D.dopplerF(f0: p("f0", 800), vs: p("vs", 20))))Hz（波源靠近，变高）",
+                        "多普勒效应：波源与观察者相对运动所致"]
+            case "harmonic":
+                let (w, vmax) = True3D.harmonic(T: p("T", 2), A: p("A", 0.3))
+                return ["角频率 ω = 2π/T = \(String(format: "%.2f", w))rad/s　最大速度 v_max = Aω = \(String(format: "%.2f", vmax))m/s",
+                        "x = A·sin(ωt)，平衡位置速度最大"]
+            default:
+                return ["波长 λ = v/f = \(String(format: "%.2f", True3D.soundLambda(f: p("f", 440))))m（v = 340 m/s）",
+                        "声波是纵波：空气分子疏密相间传播"]
+            }
+        case "orbit3d":
+            switch model.data.shape ?? "centripetal" {
+            case "kepler":
+                return ["周期 T = √a³ = \(String(format: "%.2f", True3D.keplerPeriod(aAU: p("a", 2))))年",
+                        "太阳在椭圆焦点上；相等时间扫过相等面积"]
+            case "satellite":
+                return ["卫星速度 v = \(String(format: "%.2f", True3D.satelliteV(hKm: p("h", 400))))km/s",
+                        "第一宇宙速度 7.9 km/s，第二宇宙速度 11.2 km/s"]
+            default:
+                let (F, v) = True3D.centripetal(m: p("m", 1), w: p("w", 3), r: p("r", 1))
+                return ["向心力 F = mω²r = \(String(format: "%.1f", F))N　线速度 v = ωr = \(String(format: "%.1f", v))m/s",
+                        "向心力指向圆心，只改变速度方向"]
+            }
+        case "vessel3d":
+            if model.data.shape == "pressure" {
+                return ["压强 p = F/S = \(String(format: "%.0f", True3D.pressure(F: p("F", 50), S: p("S", 0.05))))Pa",
+                        "压力一定时，受力面积越小、压强越大"]
+            }
+            return ["浮力 F浮 = ρgV排 = \(String(format: "%.1f", True3D.buoyancy(rho: p("rho", 1.0), Vcm3: p("V", 500))))N",
+                    "浮力等于排开液体的重力（阿基米德原理）"]
+        case "decay3d":
+            return ["t = \(String(format: "%.0f", progress * 3 * p("T", 5))) 时 N = \(String(format: "%.0f", True3D.decayN(N0: p("N0", 1000), t: progress * 3 * p("T", 5), Thalf: p("T", 5))))",
+                    "每过一个半衰期 T½ = \(String(format: "%.0f", p("T", 5)))，核数减半"]
+        case "pendulum3d":
+            return ["周期 T = 2π√(l/g) = \(String(format: "%.2f", True3D.pendulumT(L: p("L", 1))))s",
+                    "摆角 < 5° 时做简谐运动；周期与质量、摆角无关"]
+        case "doubleslit3d":
+            return ["条纹间距 Δx = lλ/d = \(String(format: "%.2f", True3D.doubleslitDx(l: p("l", 0.8), lamNm: p("lam", 600), dMm: p("d", 0.25))))mm",
+                    "测 Δx 可算光的波长 λ = d·Δx/l"]
+        case "collision3d":
+            let (v1p, v2p, dEk) = True3D.collision(m1: p("m1", 2), m2: p("m2", 2), v1: p("v1", 4), mode: p("mode", 0))
+            if p("mode", 0) < 0.5 {
+                return ["弹性碰撞：v₁′ = \(String(format: "%.2f", v1p))m/s　v₂′ = \(String(format: "%.2f", v2p))m/s",
+                        "动量与动能双守恒；等质量时交换速度"]
+            }
+            return ["完全非弹性：共速 V = \(String(format: "%.2f", v1p))m/s　动能损失 ΔE_k = \(String(format: "%.1f", dEk))J",
+                    "动量守恒恒成立，动能损失最大"]
+        case "solid3d":
+            let shape = model.data.shape ?? "cuboid"
+            let V = True3D.solidVolume(shape: shape, a: p("a", 3), b: p("b", 3), c: p("h", 2),
+                                       R: p("R", 3), r: p("r", 2), h: p("h", 4))
+            switch shape {
+            case "tetra":
+                let t = True3D.tetraSphere(a: p("a", 3))
+                return ["体积 V = √2/12·a³ = \(String(format: "%.2f", V))　外接球 R = \(String(format: "%.2f", t.R))　内切球 r = \(String(format: "%.2f", t.rIn))",
+                        "R : r = 3 : 1"]
+            case "octa":
+                return ["体积 V = √2/3·a³ = \(String(format: "%.2f", V))", "顶点 6、棱 12、面 8，V−E+F = 2"]
+            case "cone":
+                return ["体积 V = ⅓πr²h = \(String(format: "%.2f", V))　母线 l = \(String(format: "%.2f", sqrt(p("r", 2) * p("r", 2) + p("h", 4) * p("h", 4))))",
+                        "侧面积 S = πrl"]
+            case "cylinder":
+                return ["体积 V = πr²h = \(String(format: "%.2f", V))　侧面积 S = 2πrh = \(String(format: "%.2f", 2 * Double.pi * p("r", 2) * p("h", 4)))",
+                        "侧面展开为矩形（长 2πr、宽 h）"]
+            case "sphere":
+                return ["表面积 S = 4πr² = \(String(format: "%.2f", 4 * Double.pi * p("r", 3) * p("r", 3)))　体积 V = 4/3πr³ = \(String(format: "%.2f", V))",
+                        "球的截面为圆，过球心时为大圆"]
+            case "frustum":
+                return ["体积 V = ⅓πh(R²+Rr+r²) = \(String(format: "%.2f", V))", "圆台由圆锥截得"]
+            case "cube-section":
+                return ["截面边数：\(3 + Int(p("t", 0.5) * 3.99)) 边形", "截面过三条棱时为三角形，过六条棱时为六边形"]
+            case "cylinder-unfold":
+                return ["侧面积 S = 2πrh = \(String(format: "%.2f", 2 * Double.pi * p("r", 2) * p("h", 3)))",
+                        "展开图：矩形，长 2πr、宽 h"]
+            case "cone-unfold":
+                let l = sqrt(p("r", 2) * p("r", 2) + p("h", 3) * p("h", 3))
+                return ["侧面积 S = πrl = \(String(format: "%.2f", Double.pi * p("r", 2) * l))　扇形圆心角 θ = \(String(format: "%.0f", 360 * p("r", 2) / l))°",
+                        "展开图：扇形，半径 l、弧长 2πr"]
+            case "sphere-section":
+                return ["截面圆半径 r = √(R²−d²) = \(String(format: "%.2f", sqrt(max(p("R", 3) * p("R", 3) - p("d", 1) * p("d", 1), 0))))",
+                        "d = 0 时截面为大圆（半径 R）"]
+            case "prism-tri", "prism-hex":
+                return ["体积 V = Sh = \(String(format: "%.2f", V))", "棱柱体积 = 底面积 × 高"]
+            case "pyramid-tri", "pyramid-quad":
+                return ["体积 V = Sh/3 = \(String(format: "%.2f", V))", "棱锥体积是等底等高棱柱的三分之一"]
+            default:
+                return ["体积 V = abh = \(String(format: "%.2f", V))　体对角线 = \(String(format: "%.2f", sqrt(p("a", 3) * p("a", 3) + p("b", 3) * p("b", 3) + p("h", 2) * p("h", 2))))",
+                        "外接球球心为体对角线中点"]
+            }
+        case "mol3d":
+            return ["当前：\(model.params.map { "\($0.label)：\(String(format: "%g", p($0.k, $0.def)))" }.joined(separator: "　"))",
+                    "原子按 CPK 配色：H 白、C 灰、O 红、N 蓝、Cl 绿、S 黄、P 橙；单键 1 根棍、双键 2 根、三键 3 根"]
+        case "circuit3d":
+            let U = p("U", 6)
+            switch model.data.shape ?? "series" {
+            case "capacitor":
+                let (Q, E) = True3D.capacitor(C_uF: p("C", 100), U: U)
+                return ["电荷量 Q = CU = \(String(format: "%.0f", Q))μC　电场能 E = ½CU² = \(String(format: "%.1f", E))mJ",
+                        "C = Q/U，充电时电压表读数上升"]
+            case "transformer":
+                return ["副线圈电压 U₂ = \(String(format: "%.0f", True3D.transformerU2(U1: p("U1", 110), N1: p("N1", 200), N2: p("N2", 400))))V",
+                        "U₁/U₂ = n₁/n₂（理想变压器）"]
+            case "ac":
+                return ["峰值 E_m = \(String(format: "%.0f", p("Em", 220)))V　有效值 E = \(String(format: "%.0f", True3D.acEff(Em: p("Em", 220))))V",
+                        "e = E_m·sin ωt，中性面时 e = 0"]
+            case "power":
+                let (P, I) = True3D.power(U: U, R: p("R", 10))
+                return ["电流 I = \(String(format: "%.2f", I))A　电功率 P = \(String(format: "%.1f", P))W",
+                        "P = UI = U²/R，焦耳热 Q = I²Rt"]
+            case "current":
+                return ["电流 I = U/R = \(String(format: "%.2f", U / p("R", 10)))A",
+                        "电流是电荷的定向移动，电子实际反向"]
+            case "parallel":
+                let (I, I1, I2) = True3D.parallelReadouts(U: U, R1: p("R1", 5), R2: p("R2", 10))
+                return ["总电流 I = \(String(format: "%.2f", I))A　支路 I₁ = \(String(format: "%.2f", I1))A　I₂ = \(String(format: "%.2f", I2))A",
+                        "各支路电压相等（= U = \(String(format: "%.0f", U))V），电流与电阻成反比：I₁/I₂ = R₂/R₁"]
+            case "ohm":
+                let (I, V) = True3D.ohmReadouts(U: U, R: p("R", 10), Rh: p("Rh", 5))
+                return ["电流 I = \(String(format: "%.2f", I))A　定值电阻两端电压 U_R = \(String(format: "%.2f", V))V",
+                        "I = U/(R+R滑)，滑片移动改变接入电阻，电流与电压同步变化"]
+            default: // series
+                let (I, V1, V2) = True3D.seriesReadouts(U: U, R1: p("R1", 5), R2: p("R2", 10))
+                return ["电流 I = \(String(format: "%.2f", I))A（处处相等）　U₁ = \(String(format: "%.2f", V1))V　U₂ = \(String(format: "%.2f", V2))V",
+                        "电压按电阻分配：U₁/U₂ = R₁/R₂，总电阻 R = R₁+R₂ = \(String(format: "%g", p("R1", 5) + p("R2", 10)))Ω"]
+            }
+        case "lens3d":
+            switch model.data.shape ?? "concave" {
+            case "lens":
+                let (v, m) = True3D.convexImage(f: p("f", 10), u: p("u", 30))
+                return ["像距 v = \(String(format: "%.1f", v))cm（实像）　放大率 m = \(String(format: "%.2f", m))",
+                        "u > 2f 成倒立缩小实像，f < u < 2f 成倒立放大实像"]
+            case "reflection":
+                return ["反射角 = 入射角 = \(String(format: "%.0f", p("theta", 45)))°",
+                        "物像关于镜面对称，像为虚像"]
+            case "total-reflection":
+                let (_, crit) = True3D.refraction(theta1Deg: p("theta", 50), n: p("n", 1.5))
+                return ["临界角 C = \(String(format: "%.1f", crit))°　入射角 θ = \(String(format: "%.0f", p("theta", 50)))°",
+                        p("theta", 50) >= crit ? "θ ≥ C，发生全反射" : "θ < C，有折射光"]
+            case "photoelectric":
+                let ek = True3D.photoEk(nu14: p("nu", 8), W_eV: p("W", 2))
+                return ["最大初动能 E_k = hν−W₀ = \(String(format: "%.2f", ek))eV",
+                        ek > 0 ? "hν > W₀，有光电流" : "hν ≤ W₀，无光电子"]
+            case "refraction":
+                let (t2, crit) = True3D.refraction(theta1Deg: p("theta", 30), n: p("n", 1.5))
+                return ["入射角 θ₁ = \(String(format: "%.0f", p("theta", 30)))°　折射角 θ₂ = \(String(format: "%.1f", t2))°　n = \(String(format: "%g", p("n", 1.5)))",
+                        "n = sinθ₁/sinθ₂；临界角 C = \(String(format: "%.1f", crit))°（光密到光疏、入射角 ≥ C 时全反射）"]
+            default: // concave
+                let (v, m) = True3D.concaveImage(fAbs: p("f", 10), u: p("u", 20))
+                return ["像距 |v| = \(String(format: "%.1f", abs(v)))cm（虚像，物同侧）　放大率 m = \(String(format: "%.2f", m))",
+                        "凹透镜：像恒为正立、缩小、虚像；1/f = 1/u + 1/v（f 取负值）"]
+            }
         case "efield3d":
+            if model.data.shape == "efield-lines" {
+                let E = True3D.pointE(Q_uC: abs(p("Q", 2)), r: p("r", 0.5))
+                return ["E = kQ/r² = \(String(format: "%.0f", E))kV/m",
+                        p("Q", 2) >= 0 ? "+Q 电场线向外辐射" : "−Q 电场线向内收敛；等势面为同心圆"]
+            }
             return ["距 +Q r = \(String(format: "%g", p("r", 0.5)))m 处 E = \(String(format: "%.0f", True3D.pointE(Q_uC: p("Q", 2), r: p("r", 0.5))))kV/m",
                     "E = kQ/r²，方向沿径向向外；等势面是以 +Q 为圆心的同心圆"]
         default: // reaction3d：参数回显 + 进程
