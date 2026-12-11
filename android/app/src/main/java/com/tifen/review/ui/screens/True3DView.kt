@@ -41,8 +41,13 @@ import kotlin.math.cos
 import kotlin.math.hypot
 import kotlin.math.max
 import kotlin.math.min
+import kotlin.math.pow
 import kotlin.math.sin
 import kotlin.math.sqrt
+import kotlinx.serialization.json.content
+import kotlinx.serialization.json.double
+import kotlinx.serialization.json.jsonArray
+import kotlinx.serialization.json.jsonPrimitive
 
 // =====================================================================
 // v9.3 Lane D 真 3D（Android）：OpenGL ES 2.0 自绘，无外部库。
@@ -413,6 +418,105 @@ object True3DMath {
         return 9.0e9 * Q_uC * 1e-6 / (r * r) / 1000
     }
 
+    // v9.5 Lane 2 Batch 3/4 公式集（与 iOS True3D / 校验脚本同一套公式）。
+    fun newtonAcc(F: Double, m: Double): Double = if (m > 0) F / m else 0.0
+    data class UaccResult(val v: Double, val x: Double)
+    fun uacc(v0: Double, a: Double, t: Double): UaccResult =
+        UaccResult(v0 + a * t, v0 * t + 0.5 * a * t * t)
+    fun friction(mu: Double, m: Double): Double = mu * m * G
+    data class ImpulseResult(val I: Double, val dv: Double)
+    fun impulse(F: Double, dt: Double, m: Double): ImpulseResult =
+        ImpulseResult(F * dt, if (m > 0) F * dt / m else 0.0)
+    fun hookeForce(k: Double, x: Double): Double = k * x
+    data class MechEnergyResult(val v: Double, val E: Double)
+    fun mechEnergy(m: Double, h: Double): MechEnergyResult =
+        MechEnergyResult(sqrt(2 * G * h), m * G * h)
+    fun carnotEta(TH: Double, TC: Double): Double = if (TH > 0) 1 - TC / TH else 0.0
+    fun idealGasP(n: Double, T: Double, vL: Double): Double =
+        if (vL > 0) n * 8.314 * T / vL else 0.0
+    fun soundLambda(f: Double): Double = if (f > 0) 340 / f else 0.0
+    data class StandingResult(val lambda: Double, val f: Double)
+    fun standingWave(L: Double, n: Double, v: Double = 100.0): StandingResult =
+        if (n > 0) StandingResult(2 * L / n, n * v / (2 * L)) else StandingResult(0.0, 0.0)
+    fun interferenceDx(L: Double, lam: Double, d: Double): Double = if (d > 0) L * lam / d else 0.0
+    fun dopplerF(f0: Double, vs: Double, v: Double = 340.0): Double =
+        if (v - vs != 0.0) f0 * v / (v - vs) else 0.0
+    data class HarmonicResult(val omega: Double, val vmax: Double)
+    fun harmonic(T: Double, A: Double): HarmonicResult {
+        val w = if (T > 0) 2 * PI / T else 0.0
+        return HarmonicResult(w, A * w)
+    }
+    data class CentripetalResult(val F: Double, val v: Double)
+    fun centripetal(m: Double, w: Double, r: Double): CentripetalResult = CentripetalResult(m * w * w * r, w * r)
+    fun keplerPeriod(aAU: Double): Double = sqrt(aAU * aAU * aAU)
+    fun satelliteV(hKm: Double): Double = sqrt(3.986e14 / ((6371 + hKm) * 1000)) / 1000
+    fun buoyancy(rho: Double, vCm3: Double): Double = rho * vCm3 * G * 1e-3
+    fun pressure(F: Double, S: Double): Double = if (S > 0) F / S else 0.0
+    data class CapacitorResult(val Q: Double, val eMJ: Double)
+    fun capacitor(cUF: Double, U: Double): CapacitorResult = CapacitorResult(cUF * U, 0.5 * cUF * U * U / 1000)
+    fun transformerU2(U1: Double, N1: Double, N2: Double): Double = if (N1 > 0) U1 * N2 / N1 else 0.0
+    fun acEff(Em: Double): Double = Em / sqrt(2.0)
+    data class PowerResult(val P: Double, val I: Double)
+    fun power(U: Double, R: Double): PowerResult = if (R > 0) PowerResult(U * U / R, U / R) else PowerResult(0.0, 0.0)
+    data class ConvexResult(val v: Double, val m: Double)
+    fun convexImage(f: Double, u: Double): ConvexResult {
+        if (u == f) return ConvexResult(Double.POSITIVE_INFINITY, 0.0)
+        val v = u * f / (u - f)
+        return ConvexResult(v, v / u)
+    }
+    fun photoEk(nu14: Double, wEv: Double): Double = nu14 * 1e14 * 4.136e-15 - wEv
+    fun decayN(N0: Double, t: Double, tHalf: Double): Double =
+        if (tHalf > 0) N0 * 0.5.pow(t / tHalf) else 0.0
+    fun pendulumT(L: Double): Double = 2 * PI * sqrt(L / G)
+    fun doubleslitDx(l: Double, lamNm: Double, dMm: Double): Double =
+        if (dMm > 0) l * lamNm * 1e-9 / (dMm * 1e-3) * 1000 else 0.0
+    data class CollisionResult(val v1p: Double, val v2p: Double, val dEk: Double)
+    fun collision(m1: Double, m2: Double, v1: Double, mode: Double): CollisionResult {
+        val s = m1 + m2
+        return if (mode < 0.5) {
+            CollisionResult((m1 - m2) / s * v1, 2 * m1 / s * v1, 0.0)
+        } else {
+            val V = m1 * v1 / s
+            CollisionResult(V, V, 0.5 * m1 * v1 * v1 - 0.5 * s * V * V)
+        }
+    }
+    fun solidVolume(shape: String, a: Double, b: Double, c: Double, R: Double, r: Double, h: Double): Double =
+        when (shape) {
+            "tetra" -> sqrt(2.0) / 12 * a * a * a
+            "octa" -> sqrt(2.0) / 3 * a * a * a
+            "cone" -> PI * r * r * h / 3
+            "cylinder" -> PI * r * r * h
+            "sphere" -> 4 / 3 * PI * r * r * r
+            "frustum" -> PI * h * (R * R + R * r + r * r) / 3
+            "cuboid" -> a * b * c
+            "prism-tri" -> sqrt(3.0) / 4 * a * a * h
+            "prism-hex" -> 3 * sqrt(3.0) / 2 * a * a * h
+            "pyramid-tri" -> sqrt(3.0) / 4 * a * a * h / 3
+            "pyramid-quad" -> a * a * h / 3
+            else -> 0.0
+        }
+    /** 分子 CPK 配色（元素 → RGB）。 */
+    fun cpkColor(el: String): FloatArray = when (el) {
+        "H" -> floatArrayOf(1f, 1f, 1f)
+        "C" -> floatArrayOf(0.25f, 0.25f, 0.25f)
+        "O" -> floatArrayOf(1f, 0.2f, 0.2f)
+        "N" -> floatArrayOf(0.2f, 0.35f, 1f)
+        "Cl" -> floatArrayOf(0.2f, 0.85f, 0.2f)
+        "S" -> floatArrayOf(1f, 0.85f, 0.2f)
+        "P" -> floatArrayOf(1f, 0.55f, 0.1f)
+        else -> floatArrayOf(0.6f, 0.6f, 0.6f)
+    }
+    fun cpkRadius(el: String): Float = when (el) {
+        "H" -> 0.22f
+        "C" -> 0.34f
+        "O" -> 0.32f
+        "N" -> 0.32f
+        "Cl" -> 0.42f
+        "S" -> 0.42f
+        "P" -> 0.42f
+        else -> 0.34f
+    }
+
     /** 有丝分裂：时期 →（染色体数，染色单体数，DNA 含量）。 */
     data class MitosisResult(val chromosomes: Int, val chromatids: Int, val dna: String)
     fun mitosisReadouts(phase: Int): MitosisResult = when (phase) {
@@ -744,6 +848,18 @@ private class True3DRenderer : GLSurfaceView.Renderer {
             "lens3d" -> buildLens(m, effProgress)
             "drop3d" -> buildDrop(m, effProgress)
             "efield3d" -> buildEfield(m, effProgress)
+            // v9.5 Lane 2 Batch 3/4
+            "track3d" -> buildTrack(m, effProgress)
+            "piston3d" -> buildPiston(m, effProgress)
+            "wave3d" -> buildWave(m, effProgress)
+            "orbit3d" -> buildOrbit(m, effProgress)
+            "vessel3d" -> buildVessel(m, effProgress)
+            "decay3d" -> buildDecay(m, effProgress)
+            "pendulum3d" -> buildPendulum(m, effProgress)
+            "doubleslit3d" -> buildDoubleslit(m, effProgress)
+            "collision3d" -> buildCollision(m, effProgress)
+            "solid3d" -> buildSolid(m)
+            "mol3d" -> buildMol(m)
             else -> emptyList()
         }
     }
@@ -1272,6 +1388,100 @@ private class True3DRenderer : GLSurfaceView.Renderer {
                 out += meterDraws(1.0f, 2.35f, res.V / 6.0)
                 out += electronDraws(loop, effProgress, 8)
             }
+            "capacitor" -> {
+                val C = p("C", 100.0); val prog = p("prog", 50.0) / 100
+                // 两极板（竖直）+ 介质 + 充放电电路
+                for ((px, _) in listOf(-0.55f to 0, 0.55f to 1)) {
+                    val plate = MeshBuilder(); plate.box(px, 0f, 0f, 0.12f, 2.0f, 1.4f)
+                    out += triDraw(plate.tris.toFloatArray(), floatArrayOf(0.75f, 0.78f, 0.82f))
+                }
+                val diel = MeshBuilder(); diel.box(0f, 0f, 0f, 0.98f, 1.7f, 1.2f)
+                out += triDraw(diel.tris.toFloatArray(), floatArrayOf(0.6f, 0.8f, 0.9f), alpha = 0.3f)
+                val nDots = (prog * 8).toInt()
+                for (i in 0 until nDots) {
+                    out += beadDraw(
+                        floatArrayOf(-0.45f, (-0.8 + (i % 4) * 0.5).toFloat(), if (i < 4) 0.5f else -0.5f),
+                        0.06f, floatArrayOf(1f, 0.85f, 0.3f)
+                    )
+                }
+                out += wireDraws(listOf(floatArrayOf(-0.55f, -1f, 0f), floatArrayOf(-2.6f, -1f, 0f),
+                    floatArrayOf(-2.6f, 1.6f, 0f), floatArrayOf(0.55f, 1.6f, 0f), floatArrayOf(0.55f, 1f, 0f)))
+                out += batteryDraws(-2.6f, 0.3f)
+                out += meterDraws(0f, 1.6f, prog)
+            }
+            "transformer" -> {
+                val N1 = p("N1", 200.0); val N2 = p("N2", 400.0); val U1 = p("U1", 110.0)
+                val U2 = True3DMath.transformerU2(U1, N1, N2)
+                // 闭合铁芯（矩形框）+ 原副线圈（短圆柱环）
+                for (q in listOf(
+                    floatArrayOf(-1.6f, 0f, 0.35f, 3.0f), floatArrayOf(1.6f, 0f, 0.35f, 3.0f),
+                    floatArrayOf(0f, 1.5f, 3.55f, 0.35f), floatArrayOf(0f, -1.5f, 3.55f, 0.35f)
+                )) {
+                    val bar = MeshBuilder(); bar.box(q[0], q[1], 0f, q[2], q[3], 0.35f)
+                    out += triDraw(bar.tris.toFloatArray(), floatArrayOf(0.45f, 0.48f, 0.52f))
+                }
+                for ((cx, n) in listOf(-1.6f to (N1 / 50).toInt(), 1.6f to (N2 / 50).toInt())) {
+                    for (i in 0 until min(n, 8)) {
+                        val ring = MeshBuilder()
+                        ring.cylinder(cx, (-1.0 + i * 0.28).toFloat(), 0f, 0.3f, 0.3f, 0.07f)
+                        out += triDraw(
+                            ring.tris.toFloatArray(), floatArrayOf(0.85f, 0.6f, 0.25f),
+                            model = matMul(translateMatrix(cx, (-1.0 + i * 0.28).toFloat(), 0f), rotMatrix(rz = 90f))
+                        )
+                    }
+                }
+                out += meterDraws(-1.6f, 2.0f, (U1 / 220).coerceIn(0.0, 1.0))
+                out += meterDraws(1.6f, 2.0f, (U2 / 220).coerceIn(0.0, 1.0))
+            }
+            "ac" -> {
+                val f = p("f", 50.0); val Em = p("Em", 220.0)
+                // 旋转线圈（矩形框，随进程旋转）+ 磁极 N/S + e-t 正弦曲线
+                val ang = effProgress * 2 * PI.toFloat() * 57.2958f
+                val coilModel = matMul(translateMatrix(-1.2f, 0.6f, 0f), rotMatrix(rz = ang))
+                for (q in listOf(
+                    floatArrayOf(-0.9f, 0f, 0.08f, 1.8f), floatArrayOf(0.9f, 0f, 0.08f, 1.8f),
+                    floatArrayOf(0f, 0.9f, 1.88f, 0.08f), floatArrayOf(0f, -0.9f, 1.88f, 0.08f)
+                )) {
+                    val bar = MeshBuilder(); bar.box(0f, 0f, 0f, q[2], q[3], 0.08f)
+                    out += triDraw(
+                        bar.tris.toFloatArray(), floatArrayOf(1f, 0.79f, 0.24f),
+                        model = matMul(coilModel, translateMatrix(q[0], q[1], 0f))
+                    )
+                }
+                val nPole = MeshBuilder(); nPole.box(-1.2f, 2.0f, 0f, 0.3f, 1.6f, 0.5f)
+                out += triDraw(nPole.tris.toFloatArray(), floatArrayOf(1f, 0.3f, 0.3f))
+                val sPole = MeshBuilder(); sPole.box(-1.2f, -0.8f, 0f, 0.3f, 1.6f, 0.5f)
+                out += triDraw(sPole.tris.toFloatArray(), floatArrayOf(0.3f, 0.6f, 1f))
+                val sine = ArrayList<FloatArray>()
+                for (i in 0..40) {
+                    val ff = i / 40.0
+                    sine += floatArrayOf((0.8 + ff * 2.2).toFloat(), (0.6 + sin(ff * 2 * PI) * 0.8).toFloat(), -0.5f)
+                }
+                out += lineDraw(sine, floatArrayOf(1f, 0.79f, 0.24f), "fx")
+            }
+            "power" -> {
+                val R = p("R", 10.0)
+                val res = True3DMath.power(U, R)
+                out += wireDraws(loop)
+                out += batteryDraws(-2.6f, 0f)
+                out += switchDraws(-1.7f, 1.6f)
+                out += resistorDraws(0f, 1.6f)
+                out += sphereDraw(floatArrayOf(0f, 1.6f, 0f), (0.2 + min(res.P / 30, 0.4)).toFloat(),
+                    floatArrayOf(1f, 0.3f, 0.15f), alpha = (0.35 + min(res.P / 40, 0.5)).toFloat())
+                out += meterDraws(0f, -1.6f, res.I / 2.0)
+                out += meterDraws(1.6f, -1.6f, U / 24.0)
+                out += electronDraws(loop, effProgress, 8)
+            }
+            "current" -> {
+                val R = p("R", 10.0)
+                val I = U / R
+                out += wireDraws(loop)
+                out += batteryDraws(-2.6f, 0f)
+                out += switchDraws(-1.7f, 1.6f)
+                out += resistorDraws(0.6f, 1.6f)
+                out += meterDraws(0f, -1.6f, I / 1.5)
+                out += electronDraws(loop, effProgress, 10)
+            }
             else -> { // series
                 val R1 = p("R1", 5.0); val R2 = p("R2", 10.0)
                 val res = True3DMath.seriesReadouts(U, R1, R2)
@@ -1472,6 +1682,163 @@ private class True3DRenderer : GLSurfaceView.Renderer {
             out += lineDraw(arc2, floatArrayOf(0.5f, 0.8f, 1f))
             return out
         }
+        if (shape == "lens") {
+            val f = p("f", 10.0); val u = p("u", 30.0)
+            val img = True3DMath.convexImage(f, u)
+            val sc = 0.09
+            val uS = (u * sc).toFloat(); val fS = (f * sc).toFloat()
+            val vS = (img.v * sc).toFloat()
+            val objH = 0.9f
+            out += lineDraw(
+                listOf(floatArrayOf(-3.4f, 0f, 0f), floatArrayOf(3.4f, 0f, 0f)),
+                floatArrayOf(0.8f, 0.8f, 0.8f)
+            )
+            // 凸透镜体：双凸轮廓挤出（与凹透镜镜像的贝塞尔采样）
+            fun quad(p0: Float, p1: Float, p2: Float, t: Double): Float {
+                val uu = 1 - t
+                return (uu * uu * p0 + 2 * uu * t * p1 + t * t * p2).toFloat()
+            }
+            val prof = ArrayList<FloatArray>()
+            for (i in 0..8) {
+                val t = i / 8.0
+                prof += floatArrayOf(quad(-0.08f, -0.24f, -0.08f, t), (-1.4 + 2.8 * t).toFloat(), 0f)
+            }
+            for (i in 0..8) {
+                val t = i / 8.0
+                prof += floatArrayOf(quad(0.08f, 0.24f, 0.08f, t), (1.4 - 2.8 * t).toFloat(), 0f)
+            }
+            val lens = MeshBuilder()
+            val c0 = floatArrayOf(0f, 0f, 0.15f); val c1 = floatArrayOf(0f, 0f, -0.15f)
+            for (i in prof.indices) {
+                val a = prof[i]; val b = prof[(i + 1) % prof.size]
+                lens.tri(floatArrayOf(a[0], a[1], 0.15f), floatArrayOf(b[0], b[1], 0.15f), c0)
+                lens.tri(floatArrayOf(b[0], b[1], -0.15f), floatArrayOf(a[0], a[1], -0.15f), c1)
+                lens.tri(floatArrayOf(a[0], a[1], 0.15f), floatArrayOf(a[0], a[1], -0.15f), floatArrayOf(b[0], b[1], -0.15f))
+                lens.tri(floatArrayOf(a[0], a[1], 0.15f), floatArrayOf(b[0], b[1], -0.15f), floatArrayOf(b[0], b[1], 0.15f))
+            }
+            out += triDraw(lens.tris.toFloatArray(), floatArrayOf(0.62f, 0.84f, 0.91f), alpha = 0.55f)
+            for (fx in listOf(-fS, fS)) {
+                val tick = MeshBuilder(); tick.box(fx, 0f, 0f, 0.02f, 0.22f, 0.02f)
+                out += triDraw(tick.tris.toFloatArray(), floatArrayOf(1f, 1f, 1f))
+            }
+            // 物与像
+            val candle = MeshBuilder()
+            candle.cylinder(-uS, objH / 2, 0f, 0.09f, 0.09f, objH)
+            out += triDraw(candle.tris.toFloatArray(), floatArrayOf(0.95f, 0.95f, 0.95f))
+            out += sphereDraw(floatArrayOf(-uS, objH + 0.1f, 0f), 0.09f, floatArrayOf(1f, 0.6f, 0.15f))
+            val imgH = objH * img.m.toFloat()
+            val imgCyl = MeshBuilder()
+            imgCyl.cylinder(vS, imgH / 2, 0f, 0.07f, 0.07f, imgH)
+            out += triDraw(imgCyl.tris.toFloatArray(), floatArrayOf(1f, 0.6f, 0.3f), alpha = 0.55f)
+            // 三条特殊光线：① 平行光 → 过像方焦点 F；② 过物方焦点 F′ → 平行射出；③ 过光心 O 直进
+            val topY = objH
+            val imgY = if (img.m < 0) -kotlin.math.abs(imgH) else kotlin.math.abs(imgH)
+            val slopeOut = (topY / fS).toFloat()
+            // ① 平行光 → 过像方焦点 F
+            out += lineDraw(listOf(floatArrayOf(-uS, topY, 0f), floatArrayOf(0f, topY, 0f)), gold)
+            out += arrowDraws(
+                floatArrayOf(0f, topY, 0f),
+                floatArrayOf(vS, topY - slopeOut * vS, 0f), gold, "model"
+            )
+            // ② 过物方焦点 F′ → 平行
+            out += lineDraw(listOf(floatArrayOf(-fS, 0f, 0f), floatArrayOf(0f, topY, 0f)), floatArrayOf(1f, 1f, 1f))
+            out += lineDraw(listOf(floatArrayOf(0f, topY, 0f), floatArrayOf(vS, topY, 0f)), floatArrayOf(1f, 1f, 1f))
+            // ③ 过光心 O 直进：物顶 → 像顶
+            out += arrowDraws(floatArrayOf(-uS, topY, 0f), floatArrayOf(vS, imgY, 0f), gold, "model")
+            return out
+        }
+        if (shape == "reflection") {
+            val theta = p("theta", 45.0)
+            val t = theta * PI / 180
+            // 平面镜（竖直面）+ 法线 + 入射/反射光线（等角）
+            val mirror = MeshBuilder(); mirror.box(0f, 0f, 0f, 0.08f, 3.2f, 1.6f)
+            out += triDraw(mirror.tris.toFloatArray(), floatArrayOf(0.75f, 0.8f, 0.85f), alpha = 0.7f)
+            out += lineDraw(
+                listOf(floatArrayOf(-1.8f, 0f, 0f), floatArrayOf(1.8f, 0f, 0f)),
+                floatArrayOf(0.8f, 0.8f, 0.8f)
+            )
+            out += arrowDraws(
+                floatArrayOf((-2.4 * sin(t)).toFloat(), (2.4 * cos(t)).toFloat(), 0f),
+                floatArrayOf(0f, 0f, 0f), gold, "model"
+            )
+            out += arrowDraws(
+                floatArrayOf(0f, 0f, 0f),
+                floatArrayOf((2.4 * sin(t)).toFloat(), (2.4 * cos(t)).toFloat(), 0f),
+                floatArrayOf(0.5f, 0.8f, 1f), "model"
+            )
+            return out
+        }
+        if (shape == "total-reflection") {
+            val theta = p("theta", 50.0); val n = p("n", 1.5)
+            val refr = True3DMath.refraction(theta, n)
+            val t = theta * PI / 180
+            val glass = MeshBuilder()
+            glass.box(0f, -0.85f, 0f, 6.4f, 1.7f, 0.1f)
+            out += triDraw(glass.tris.toFloatArray(), floatArrayOf(0.3f, 0.6f, 0.9f), alpha = 0.35f)
+            out += lineDraw(
+                listOf(floatArrayOf(-3.2f, 0f, 0f), floatArrayOf(3.2f, 0f, 0f)),
+                floatArrayOf(1f, 1f, 1f)
+            )
+            out += lineDraw(
+                listOf(floatArrayOf(0f, 2.4f, 0f), floatArrayOf(0f, -1.6f, 0f)),
+                floatArrayOf(1f, 1f, 1f)
+            )
+            val inStart = floatArrayOf((-2.2 * sin(t)).toFloat(), (-2.2 * cos(t)).toFloat(), 0f)
+            out += arrowDraws(inStart, floatArrayOf(0f, 0f, 0f), gold, "model")
+            if (theta < refr.critDeg) {
+                val t2 = refr.theta2Deg * PI / 180
+                out += arrowDraws(
+                    floatArrayOf(0f, 0f, 0f),
+                    floatArrayOf((2.0 * sin(t2)).toFloat(), (2.0 * cos(t2)).toFloat(), 0f),
+                    floatArrayOf(0.5f, 0.8f, 1f), "model"
+                )
+            } else {
+                // 全反射：入射角 = 反射角，回到玻璃一侧
+                out += arrowDraws(
+                    floatArrayOf(0f, 0f, 0f),
+                    floatArrayOf((2.2 * sin(t)).toFloat(), (-2.2 * cos(t)).toFloat(), 0f),
+                    floatArrayOf(1f, 0.3f, 0.3f), "model"
+                )
+            }
+            // 临界角弧线（θ < θc 时画 θc 弧）
+            val crit = refr.critDeg * PI / 180
+            val arc = ArrayList<FloatArray>()
+            for (i in 0..12) {
+                val a = i / 12.0 * crit
+                arc += floatArrayOf((-0.7 * sin(a)).toFloat(), (-0.7 * cos(a)).toFloat(), 0f)
+            }
+            out += lineDraw(arc, floatArrayOf(0.5f, 0.8f, 1f))
+            return out
+        }
+        if (shape == "photoelectric") {
+            val nu = p("nu", 8.0); val W = p("W", 2.0)
+            val ek = max(0.0, True3DMath.photoEk(nu, W))
+            // 光电管（圆柱壳）+ 锌板阴极（金）+ 光子箭头 + 逸出电子小球
+            val tube = MeshBuilder()
+            tube.cylinder(0f, 0f, 0f, 1.1f, 1.1f, 0.7f)
+            out += triDraw(
+                tube.tris.toFloatArray(), floatArrayOf(0.62f, 0.84f, 0.91f), alpha = 0.3f,
+                model = matMul(translateMatrix(0f, 0f, 0f), rotMatrix(rz = 90f))
+            )
+            val plate = MeshBuilder(); plate.box(-0.5f, 0f, 0f, 0.1f, 1.8f, 1.2f)
+            out += triDraw(plate.tris.toFloatArray(), gold)
+            for (i in 0 until 5) {
+                out += arrowDraws(
+                    floatArrayOf(-2.8f, (-0.8 + i * 0.4).toFloat(), 0f),
+                    floatArrayOf(-0.55f, (-0.8 + i * 0.4).toFloat(), 0f),
+                    floatArrayOf(1f, 0.85f, 0.3f), "fx"
+                )
+            }
+            val nE = if (ek > 0) 5 else 0
+            for (i in 0 until nE) {
+                val fx = -0.4f + effProgress * 1.6f
+                out += beadDraw(
+                    floatArrayOf(fx, (-0.6 + i * 0.3).toFloat(), 0f),
+                    0.08f, floatArrayOf(0.4f, 0.7f, 1f)
+                )
+            }
+            return out
+        }
         // 凹透镜成像：边缘厚、中间薄（双凹轮廓挤出）；像恒为正立缩小虚像
         val fAbs = p("f", 10.0); val u = p("u", 20.0)
         val img = True3DMath.concaveImage(fAbs, u)
@@ -1608,6 +1975,28 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     // ---- 点电荷电场 3D：+Q 径向电场线 + 试探电荷（复核报告唯一"通过"项） ----
     private fun buildEfield(m: DemoModel, effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
+        val shape = m.data.shape ?: "efield"
+        if (shape == "efield-lines") {
+            val Q = p("Q", 2.0)
+            val pos = Q >= 0
+            // 中心点电荷（+Q 红、−Q 蓝）+ 径向电场线：正电荷向外辐射，负电荷向内汇聚
+            val col = if (pos) floatArrayOf(1f, 0.3f, 0.3f) else floatArrayOf(0.3f, 0.6f, 1f)
+            out += sphereDraw(floatArrayOf(0f, 0f, 0f), 0.35f, col)
+            val dirs = listOf(
+                floatArrayOf(1f, 0f, 0f), floatArrayOf(0.5f, 0.866f, 0f),
+                floatArrayOf(-0.5f, 0.866f, 0f), floatArrayOf(-1f, 0f, 0f),
+                floatArrayOf(-0.5f, -0.866f, 0f), floatArrayOf(0.5f, -0.866f, 0f),
+                floatArrayOf(0f, 0f, 1f), floatArrayOf(0f, 0f, -1f)
+            )
+            for (d in dirs) {
+                val a = if (pos) floatArrayOf(d[0] * 0.45f, d[1] * 0.45f, d[2] * 0.45f)
+                        else floatArrayOf(d[0] * 2.1f, d[1] * 2.1f, d[2] * 2.1f)
+                val b = if (pos) floatArrayOf(d[0] * 2.1f, d[1] * 2.1f, d[2] * 2.1f)
+                        else floatArrayOf(d[0] * 0.45f, d[1] * 0.45f, d[2] * 0.45f)
+                out += arrowDraws(a, b, col, "model")
+            }
+            return out
+        }
         val Q = p("Q", 2.0); val r = p("r", 0.5)
         val E = True3DMath.pointE(Q, r)
         out += sphereDraw(floatArrayOf(0f, 0f, 0f), 0.3f, floatArrayOf(1f, 0.3f, 0.3f))
@@ -1638,6 +2027,1364 @@ private class True3DRenderer : GLSurfaceView.Renderer {
             floatArrayOf(1f, 0.79f, 0.24f), "model"
         )
         return out
+    }
+}
+
+    // ---- v9.5 Lane 2 Batch 3：牛顿/匀加速/摩擦/冲量/胡克/机械能 ----
+    private fun buildTrack(m: DemoModel, effProgress: Float): List<Draw> {
+        val out = ArrayList<Draw>()
+        val shape = m.data.shape ?: "newton"
+        val white = floatArrayOf(1f, 1f, 1f)
+        // 轨道（公共）
+        out += lineDraw(
+            listOf(floatArrayOf(-3.2f, -0.5f, 0f), floatArrayOf(3.2f, -0.5f, 0f)),
+            floatArrayOf(0.8f, 0.8f, 0.8f)
+        )
+        when (shape) {
+            "uacc" -> {
+                val v0 = p("v0", 2.0); val a = p("a", 2.0)
+                val t = effProgress * 4.0
+                val (v, x) = True3DMath.uacc(v0, a, t)
+                val xS = (-2.8 + min(x, 5.6)).toFloat()
+                val cart = MeshBuilder(); cart.box(xS, -0.25f, 0f, 0.7f, 0.5f, 0.5f)
+                out += triDraw(cart.tris.toFloatArray(), floatArrayOf(0.3f, 0.6f, 1f))
+                out += sphereDraw(floatArrayOf(xS - 0.2f, -0.62f, 0.25f), 0.09f, floatArrayOf(0.2f, 0.2f, 0.2f))
+                out += sphereDraw(floatArrayOf(xS + 0.2f, -0.62f, 0.25f), 0.09f, floatArrayOf(0.2f, 0.2f, 0.2f))
+                val vLen = min(0.3 + v * 0.35, 2.2).toFloat()
+                out += arrowDraws(floatArrayOf(xS + 0.45f, 0f, 0f), floatArrayOf(xS + 0.45f + vLen, 0f, 0f),
+                    floatArrayOf(1f, 0.79f, 0.24f), "fx")
+            }
+            "friction" -> {
+                val mu = p("mu", 0.4); val m = p("m", 2.0); val F = p("F", 8.0)
+                val f = True3DMath.friction(mu, m)
+                val moving = F > f
+                val xS = (-1.2 + if (moving) effProgress * 2.4 else 0.0).toFloat()
+                val blk = MeshBuilder(); blk.box(xS, -0.2f, 0f, 0.8f, 0.6f, 0.6f)
+                out += triDraw(blk.tris.toFloatArray(), floatArrayOf(0.3f, 0.6f, 1f))
+                // 粗糙面（锯齿折线）
+                val zig = ArrayList<FloatArray>()
+                for (i in 0..12) zig += floatArrayOf((-1.8 + i * 0.3).toFloat(), if (i % 2 == 0) -0.5f else -0.62f, 0f)
+                out += lineDraw(zig, floatArrayOf(1f, 0.79f, 0.24f))
+                out += arrowDraws(floatArrayOf(xS + 0.5f, 0f, 0f), floatArrayOf(xS + 1.6f, 0f, 0f),
+                    floatArrayOf(1f, 0.79f, 0.24f), "fx")
+                out += arrowDraws(floatArrayOf(xS - 0.5f, -0.2f, 0f), floatArrayOf(xS - 1.5f, -0.2f, 0f),
+                    floatArrayOf(1f, 0.3f, 0.3f), "fx")
+            }
+            "impulse" -> {
+                val F = p("F", 10.0); val dt = p("dt", 2.0); val m = p("m", 2.0)
+                val (I, _) = True3DMath.impulse(F, dt, m)
+                val xS = (-2.0 + effProgress * 3.6).toFloat()
+                val cart = MeshBuilder(); cart.box(xS, -0.25f, 0f, 0.7f, 0.5f, 0.5f)
+                out += triDraw(cart.tris.toFloatArray(), floatArrayOf(0.3f, 0.6f, 1f))
+                // F-t 矩形（面积 = 冲量）
+                val bar = MeshBuilder(); bar.box(-2.2f, 1.0f, -0.8f, (dt * 0.5).toFloat(), (F * 0.08).toFloat(), 0.1f)
+                out += triDraw(bar.tris.toFloatArray(), floatArrayOf(1f, 0.79f, 0.24f), alpha = 0.8f)
+                out += arrowDraws(floatArrayOf(xS - 0.45f, 0f, 0f), floatArrayOf(xS + 1.2f, 0f, 0f),
+                    floatArrayOf(1f, 0.79f, 0.24f), "fx")
+            }
+            "hooke" -> {
+                val k = p("k", 100.0); val x = p("x", 0.2)
+                val F = True3DMath.hookeForce(k, x)
+                val xs = min(x, 0.5)
+                val coil = ArrayList<FloatArray>()
+                val cStart = -2.8; val cEnd = -2.8 + 1.8 + xs * 2.4
+                for (i in 0..32) {
+                    val ff = i / 32.0
+                    coil += floatArrayOf(
+                        (cStart + ff * (cEnd - cStart)).toFloat(),
+                        (0.25 * sin(ff * PI * 8)).toFloat(), 0f
+                    )
+                }
+                out += lineDraw(coil, floatArrayOf(0.8f, 0.8f, 0.8f))
+                val blk = MeshBuilder(); blk.box((cEnd + 0.35).toFloat(), 0f, 0f, 0.7f, 0.5f, 0.5f)
+                out += triDraw(blk.tris.toFloatArray(), floatArrayOf(0.3f, 0.6f, 1f))
+                out += arrowDraws(floatArrayOf((cEnd + 0.8).toFloat(), 0f, 0f), floatArrayOf((cEnd + 1.6).toFloat(), 0f, 0f),
+                    floatArrayOf(1f, 0.79f, 0.24f), "fx")
+            }
+            "energy" -> {
+                val m = p("m", 2.0); val h = p("h", 5.0)
+                val (v, _) = True3DMath.mechEnergy(m, h)
+                val t = effProgress.toDouble()
+                val yBall = (2.0 - t * t * 0.5 * True3DMath.G * h / 5.0).coerceAtLeast(0.0)
+                // 高台 + 小球下落轨迹
+                val plat = MeshBuilder(); plat.box(-2.6f, 1.4f, 0f, 0.6f, 0.3f, 0.6f)
+                out += triDraw(plat.tris.toFloatArray(), floatArrayOf(0.6f, 0.6f, 0.65f))
+                out += lineDraw(
+                    listOf(floatArrayOf(-2.3f, 1.55f, 0f), floatArrayOf(-2.3f, -0.4f, 0f)),
+                    floatArrayOf(1f, 0.79f, 0.24f), "fx"
+                )
+                out += sphereDraw(floatArrayOf(-2.3f, yBall.toFloat() - 0.4f, 0f), 0.22f, floatArrayOf(1f, 0.3f, 0.3f))
+                // 能量条：势能（金）随高度减、动能（蓝）随速度增
+                val epH = (0.9 * (1 - t)).toFloat(); val ekH = (0.9 * t).toFloat()
+                val ep = MeshBuilder(); ep.box(1.2f, -0.05f + epH / 2, -0.8f, 0.35f, epH, 0.1f)
+                out += triDraw(ep.tris.toFloatArray(), floatArrayOf(1f, 0.79f, 0.24f))
+                val ek = MeshBuilder(); ek.box(2.0f, -0.05f + ekH / 2, -0.8f, 0.35f, ekH, 0.1f)
+                out += triDraw(ek.tris.toFloatArray(), floatArrayOf(0.3f, 0.6f, 1f))
+            }
+            else -> { // newton
+                val F = p("F", 10.0); val m = p("m", 2.0)
+                val a = True3DMath.newtonAcc(F, m)
+                val xS = (-2.6 + effProgress * 4.8).toFloat()
+                val cart = MeshBuilder(); cart.box(xS, -0.25f, 0f, 0.7f, 0.5f, 0.5f)
+                out += triDraw(cart.tris.toFloatArray(), floatArrayOf(0.3f, 0.6f, 1f))
+                val fLen = (0.4 + F * 0.15).toFloat()
+                out += arrowDraws(floatArrayOf(xS + 0.45f, 0f, 0f), floatArrayOf(xS + 0.45f + fLen, 0f, 0f),
+                    floatArrayOf(1f, 0.79f, 0.24f), "fx")
+            }
+        }
+        return out
+    }
+
+    // ---- v9.5 Lane 2 Batch 3：p-V 图 / 绝热 / 卡诺 / 理想气体 / 热力学第一定律 ----
+    private fun buildPiston(m: DemoModel, effProgress: Float): List<Draw> {
+        val out = ArrayList<Draw>()
+        val shape = m.data.shape ?: "pv"
+        val n = p("n", 1.0)
+        val V = p("V", 2.0)
+        // pv 模型直接给 p（数据参数），ideal 模型才用 nRT/V 算 p
+        val P = if (shape == "pv") p("p", 100.0) else True3DMath.idealGasP(n, p("T", 300.0), V)
+        val pistonY = (0.6 + V * 0.45).toFloat()
+        // 气缸筒身（半透明）+ 活塞板 + 分子小球
+        val cyl = MeshBuilder()
+        cyl.cylinder(0f, 1.1f, 0f, 1.05f, 1.05f, 2.2f)
+        out += triDraw(cyl.tris.toFloatArray(), floatArrayOf(0.62f, 0.84f, 0.91f), alpha = 0.25f)
+        val pist = MeshBuilder(); pist.box(0f, pistonY, 0f, 2.2f, 0.16f, 0.2f)
+        out += triDraw(pist.tris.toFloatArray(), floatArrayOf(0.75f, 0.78f, 0.82f))
+        val rod = MeshBuilder(); rod.box(0f, pistonY + 0.6f, 0f, 0.14f, 1.1f, 0.14f)
+        out += triDraw(rod.tris.toFloatArray(), floatArrayOf(0.6f, 0.6f, 0.65f))
+        for (i in 0 until 8) {
+            val a = i * PI / 4
+            val rr = 0.55
+            out += beadDraw(
+                floatArrayOf((rr * cos(a)).toFloat(), (0.3 + (i % 4) * 0.35).toFloat(), (rr * sin(a)).toFloat()),
+                0.09f, floatArrayOf(1f, 0.3f, 0.3f)
+            )
+        }
+        when (shape) {
+            "adiabatic" -> {
+                val v1 = p("V", 2.0); val v2 = v1 * 2
+                val p1 = p("p", 100.0)
+                val gamma = 1.4
+                val p2 = p1 * (v1 / v2).pow(gamma)
+                val curve = ArrayList<FloatArray>()
+                for (i in 0..24) {
+                    val ff = i / 24.0
+                    val vv = v1 + ff * (v2 - v1)
+                    val pp = p1 * (v1 / vv).pow(gamma)
+                    curve += floatArrayOf(
+                        (2.2 + ff * (v2 - v1) * 1.2).toFloat(), (-1.2 + pp / p1 * 1.6).toFloat(), 0f
+                    )
+                }
+                out += lineDraw(curve, floatArrayOf(1f, 0.79f, 0.24f), "fx")
+                out += arrowDraws(
+                    floatArrayOf((2.2 + (p2 / p1) * 1.2).toFloat(), -1.0f, 0f),
+                    floatArrayOf((2.2 + (v2 - v1) * 1.2).toFloat(), (-1.2 + p2 / p1 * 1.6).toFloat(), 0f),
+                    floatArrayOf(1f, 0.79f, 0.24f), "fx"
+                )
+            }
+            "carnot" -> {
+                val TH = p("TH", 600.0); val TC = p("TC", 300.0)
+                val eta = True3DMath.carnotEta(TH, TC)
+                // 四段循环：等温膨胀 → 绝热膨胀 → 等温压缩 → 绝热压缩（矩形示意）
+                val cyc = listOf(
+                    floatArrayOf(-2.6f, 1.2f, 0f), floatArrayOf(-0.4f, 1.2f, 0f),
+                    floatArrayOf(-0.4f, -0.6f, 0f), floatArrayOf(-2.6f, -0.6f, 0f),
+                    floatArrayOf(-2.6f, 1.2f, 0f)
+                )
+                out += lineDraw(cyc, floatArrayOf(1f, 0.79f, 0.24f), "fx")
+                // 高温热源（红）/ 低温热源（蓝）
+                val hot = MeshBuilder(); hot.box(-1.5f, 2.0f, -0.8f, 2.4f, 0.35f, 0.1f)
+                out += triDraw(hot.tris.toFloatArray(), floatArrayOf(1f, 0.3f, 0.3f))
+                val cold = MeshBuilder(); cold.box(-1.5f, -1.2f, -0.8f, 2.4f, 0.35f, 0.1f)
+                out += triDraw(cold.tris.toFloatArray(), floatArrayOf(0.3f, 0.6f, 1f))
+            }
+            "ideal" -> {
+                // 等容线：P-T 直线（过原点），斜率 nR/V
+                out += lineDraw(
+                    listOf(floatArrayOf(2.0f, -1.2f, 0f), floatArrayOf(2.0f, 1.4f, 0f)),
+                    floatArrayOf(0.8f, 0.8f, 0.8f)
+                )
+                out += arrowDraws(
+                    floatArrayOf(2.0f, -1.2f, 0f), floatArrayOf(2.0f, 1.2f, 0f),
+                    floatArrayOf(1f, 0.79f, 0.24f), "fx"
+                )
+                out += sphereDraw(floatArrayOf(2.0f, (-1.2 + P / 300 * 2.2).toFloat(), 0f), 0.1f, floatArrayOf(1f, 0.79f, 0.24f))
+            }
+            "thermo1" -> {
+                val Q = p("Q", 100.0); val W = p("W", 60.0)
+                val dU = Q - W
+                val qBar = MeshBuilder(); qBar.box(-1.8f, (Q / 100 * 0.8).toFloat(), -0.8f, 0.4f, (Q / 100 * 1.6).toFloat(), 0.1f)
+                out += triDraw(qBar.tris.toFloatArray(), floatArrayOf(1f, 0.79f, 0.24f))
+                val wBar = MeshBuilder(); wBar.box(-0.9f, (W / 100 * 0.8).toFloat(), -0.8f, 0.4f, (W / 100 * 1.6).toFloat(), 0.1f)
+                out += triDraw(wBar.tris.toFloatArray(), floatArrayOf(0.3f, 0.6f, 1f))
+                val uBar = MeshBuilder(); uBar.box(0f, (dU / 100 * 0.8).toFloat(), -0.8f, 0.4f, (dU / 100 * 1.6).toFloat(), 0.1f)
+                out += triDraw(uBar.tris.toFloatArray(), floatArrayOf(0.2f, 0.85f, 0.2f))
+            }
+            else -> { // pv
+                // p-V 等温线（双曲线）+ 当前状态点
+                val curve = ArrayList<FloatArray>()
+                for (i in 0..24) {
+                    val ff = i / 24.0
+                    val vv = 0.4 + ff * 1.6
+                    curve += floatArrayOf(
+                        (2.0 + vv * 0.9).toFloat(), (-1.2 + 1.6 / vv).toFloat(), 0f
+                    )
+                }
+                out += lineDraw(curve, floatArrayOf(1f, 0.79f, 0.24f), "fx")
+                out += sphereDraw(
+                    floatArrayOf((2.0 + V * 0.9).toFloat(), (-1.2 + 1.6 / V).toFloat(), 0f),
+                    0.12f, floatArrayOf(1f, 0.79f, 0.24f)
+                )
+            }
+        }
+        return out
+    }
+
+    // ---- v9.5 Lane 2 Batch 3：声波/驻波/干涉/多普勒/简谐运动 ----
+    private fun buildWave(m: DemoModel, effProgress: Float): List<Draw> {
+        val out = ArrayList<Draw>()
+        val shape = m.data.shape ?: "sound"
+        when (shape) {
+            "standing" -> {
+                val L = p("L", 1.0); val n = p("n", 2.0)
+                val (lam, _) = True3DMath.standingWave(L, n)
+                val tt = effProgress * 2 * PI
+                // 弦（两端固定）+ 驻波包络（虚线）+ 瞬时波形
+                out += lineDraw(
+                    listOf(floatArrayOf(-2.4f, 0f, 0f), floatArrayOf(2.4f, 0f, 0f)),
+                    floatArrayOf(0.8f, 0.8f, 0.8f)
+                )
+                val env = ArrayList<FloatArray>()
+                val wave = ArrayList<FloatArray>()
+                for (i in 0..40) {
+                    val ff = i / 40.0
+                    val x = -2.4 + ff * 4.8
+                    val amp = sin(n * PI * ff)
+                    env += floatArrayOf(x.toFloat(), (0.8 * kotlin.math.abs(amp)).toFloat(), 0f)
+                    wave += floatArrayOf(x.toFloat(), (0.8 * amp * sin(tt)).toFloat(), 0f)
+                }
+                out += lineDraw(env, floatArrayOf(0.8f, 0.8f, 0.8f))
+                out += lineDraw(wave, floatArrayOf(1f, 0.79f, 0.24f), "fx")
+                // 波节（固定点）
+                for (k in 0..n.toInt()) {
+                    out += sphereDraw(
+                        floatArrayOf((-2.4 + k / n * 4.8).toFloat(), 0f, 0f),
+                        0.08f, floatArrayOf(1f, 0.3f, 0.3f)
+                    )
+                }
+            }
+            "interference" -> {
+                val L = p("L", 30.0); val lam = p("lam", 1.0); val d = p("d", 5.0)
+                val dx = True3DMath.interferenceDx(L, lam, d)
+                val dxS = 0.55f
+                // 两相干波源（红/蓝圆）+ 同心波阵面 + 干涉条纹（屏幕，间距固定 0.55 场景单位，Δx 见读数）
+                for ((cx, col) in listOf(
+                    -0.9f to floatArrayOf(1f, 0.3f, 0.3f),
+                    0.9f to floatArrayOf(0.3f, 0.6f, 1f)
+                )) {
+                    out += sphereDraw(floatArrayOf(cx, 0f, 0f), 0.16f, col)
+                    for (k in 1..3) {
+                        out += circleDraws(cx, 0f, 0f, k * 0.5f, col)
+                    }
+                }
+                val scr = MeshBuilder(); scr.box(2.4f, 0f, 0f, 0.08f, 3.2f, 1.6f)
+                out += triDraw(scr.tris.toFloatArray(), floatArrayOf(0.75f, 0.8f, 0.85f), alpha = 0.7f)
+                for (k in -3..3) {
+                    val bar = MeshBuilder()
+                    bar.box(2.45f, k.toFloat() * dxS, 0f, 0.04f, (dxS * 0.45).toFloat(), 0.1f)
+                    out += triDraw(
+                        bar.tris.toFloatArray(),
+                        if (k % 2 == 0) floatArrayOf(1f, 0.79f, 0.24f) else floatArrayOf(0.3f, 0.3f, 0.35f)
+                    )
+                }
+            }
+            "doppler" -> {
+                val f0 = p("f0", 800.0); val vs = p("vs", 20.0)
+                val fFront = True3DMath.dopplerF(f0, vs)
+                // 声源小车（随进程向右）+ 前方压缩波阵面 / 后方稀疏波阵面
+                val sx = (-2.2 + effProgress * 2.0).toFloat()
+                val car = MeshBuilder(); car.box(sx, 0f, 0f, 0.6f, 0.4f, 0.4f)
+                out += triDraw(car.tris.toFloatArray(), floatArrayOf(1f, 0.3f, 0.3f))
+                for (k in 1..4) {
+                    out += circleDraws(sx, 0f, 0f, (k * 0.28).toFloat(), floatArrayOf(1f, 0.79f, 0.24f))
+                    out += circleDraws(sx, 0f, 0f, (k * 0.55).toFloat(), floatArrayOf(0.5f, 0.8f, 1f))
+                }
+                val obs = MeshBuilder(); obs.box(2.6f, 0f, 0f, 0.25f, 0.9f, 0.25f)
+                out += triDraw(obs.tris.toFloatArray(), floatArrayOf(0.2f, 0.85f, 0.2f))
+            }
+            "harmonic" -> {
+                val T = p("T", 2.0); val A = p("A", 0.3)
+                val (omega, _) = True3DMath.harmonic(T, A)
+                val tt = effProgress * T
+                val x = A * sin(omega * tt)
+                val xt = effProgress.toDouble()
+                // 弹簧振子：墙 + 弹簧（正弦线）+ 振子 + x-t 曲线
+                out += lineDraw(
+                    listOf(floatArrayOf(-2.8f, -0.8f, 0f), floatArrayOf(-2.8f, 0.8f, 0f)),
+                    floatArrayOf(0.8f, 0.8f, 0.8f)
+                )
+                val coil = ArrayList<FloatArray>()
+                for (i in 0..32) {
+                    val ff = i / 32.0
+                    coil += floatArrayOf(
+                        (-2.8 + ff * (1.2 + x)).toFloat(),
+                        (0.25 * sin(ff * PI * 8)).toFloat(), 0f
+                    )
+                }
+                out += lineDraw(coil, floatArrayOf(0.8f, 0.8f, 0.8f))
+                val blk = MeshBuilder(); blk.box((-1.3 + x).toFloat(), 0f, 0f, 0.7f, 0.5f, 0.5f)
+                out += triDraw(blk.tris.toFloatArray(), floatArrayOf(0.3f, 0.6f, 1f))
+                val curve = ArrayList<FloatArray>()
+                for (i in 0..40) {
+                    val ff = i / 40.0
+                    curve += floatArrayOf(
+                        (1.2 + ff * 1.6).toFloat(),
+                        (-1.2 + A * sin(omega * ff * T)).toFloat(), 0f
+                    )
+                }
+                out += lineDraw(curve, floatArrayOf(1f, 0.79f, 0.24f), "fx")
+                out += sphereDraw(
+                    floatArrayOf((1.2 + xt * 1.6).toFloat(), (-1.2 + A * sin(omega * xt * T)).toFloat(), 0f),
+                    0.09f, floatArrayOf(1f, 0.79f, 0.24f)
+                )
+            }
+            else -> { // sound
+                val f = p("f", 440.0)
+                val lam = True3DMath.soundLambda(f)
+                // 声源球 + 同心波阵面（半径随进程扩张）
+                out += sphereDraw(floatArrayOf(-2.2f, 0f, 0f), 0.25f, floatArrayOf(1f, 0.3f, 0.3f))
+                for (k in 1..4) {
+                    val r = (k * 0.6 * (0.6 + effProgress * 0.8)).toFloat()
+                    out += circleDraws(-2.2f, 0f, 0f, r, floatArrayOf(1f, 0.79f, 0.24f))
+                }
+            }
+        }
+        return out
+    }
+
+    // ---- v9.5 Lane 2 Batch 3：向心力（转盘/圆锥摆）/ 开普勒 / 卫星 ----
+    private fun buildOrbit(m: DemoModel, effProgress: Float): List<Draw> {
+        val out = ArrayList<Draw>()
+        val shape = m.data.shape ?: "centripetal"
+        val th = effProgress * 2 * PI
+        when (shape) {
+            "kepler" -> {
+                val a = p("a", 2.0); val e = p("e", 0.5)
+                val T = True3DMath.keplerPeriod(a)
+                val aS = 2.2; val bS = aS * sqrt(1 - e * e); val cS = aS * e
+                // 椭圆轨道（长轴 a、偏心率 e，太阳在焦点）+ 行星
+                val ell = ArrayList<FloatArray>()
+                for (i in 0..60) {
+                    val u = i / 60.0 * 2 * PI
+                    ell += floatArrayOf((aS * cos(u)).toFloat(), (bS * sin(u)).toFloat(), 0f)
+                }
+                out += lineDraw(ell, floatArrayOf(1f, 0.79f, 0.24f))
+                out += sphereDraw(floatArrayOf(cS.toFloat(), 0f, 0f), 0.35f, floatArrayOf(1f, 0.79f, 0.24f))
+                val px = (aS * cos(th) + cS).toFloat(); val py = (bS * sin(th)).toFloat()
+                out += sphereDraw(floatArrayOf(px, py, 0f), 0.16f, floatArrayOf(0.3f, 0.6f, 1f))
+                out += lineDraw(
+                    listOf(floatArrayOf(cS.toFloat(), 0f, 0f), floatArrayOf(px, py, 0f)),
+                    floatArrayOf(0.8f, 0.8f, 0.8f)
+                )
+                // 长半轴（金色线）与短半轴（蓝色线）
+                out += lineDraw(
+                    listOf(floatArrayOf(-aS.toFloat(), 0f, 0f), floatArrayOf(aS.toFloat(), 0f, 0f)),
+                    floatArrayOf(1f, 0.79f, 0.24f)
+                )
+                out += lineDraw(
+                    listOf(floatArrayOf(0f, -bS.toFloat(), 0f), floatArrayOf(0f, bS.toFloat(), 0f)),
+                    floatArrayOf(0.5f, 0.8f, 1f)
+                )
+            }
+            "satellite" -> {
+                val h = p("h", 400.0)
+                val v = True3DMath.satelliteV(h)
+                val rO = 1.0f + (h / 400 * 1.2).toFloat()
+                // 地球球体 + 圆形轨道 + 卫星（带太阳能板）
+                out += sphereDraw(floatArrayOf(0f, 0f, 0f), 1.0f, floatArrayOf(0.3f, 0.6f, 1f))
+                out += circleDraws(0f, 0f, 0f, rO, floatArrayOf(1f, 0.79f, 0.24f))
+                val sx = (rO * cos(th)).toFloat(); val sy = (rO * sin(th)).toFloat()
+                val sat = MeshBuilder(); sat.box(sx, sy, 0f, 0.25f, 0.25f, 0.25f)
+                out += triDraw(sat.tris.toFloatArray(), floatArrayOf(0.75f, 0.78f, 0.82f))
+                val panel = MeshBuilder(); panel.box(sx, sy + 0.3f, 0f, 0.7f, 0.04f, 0.3f)
+                out += triDraw(panel.tris.toFloatArray(), floatArrayOf(0.2f, 0.35f, 0.9f))
+                out += arrowDraws(
+                    floatArrayOf(sx, sy, 0f),
+                    floatArrayOf(sx + (-sin(th) * 0.8).toFloat(), sy + (cos(th) * 0.8).toFloat(), 0f),
+                    floatArrayOf(1f, 0.79f, 0.24f), "fx"
+                )
+            }
+            else -> { // centripetal：转盘 + 圆锥摆
+                val m = p("m", 1.0); val w = p("w", 3.0); val r = p("r", 1.0)
+                val (F, _) = True3DMath.centripetal(m, w, r)
+                // 转盘（圆柱薄盘）+ 物块 + 向心力箭头（指向圆心）
+                val disc = MeshBuilder()
+                disc.cylinder(-1.6f, -0.9f, 0f, 1.2f, 1.2f, 0.12f)
+                out += triDraw(disc.tris.toFloatArray(), floatArrayOf(0.6f, 0.6f, 0.65f))
+                val bx = (-1.6 + r * cos(th)).toFloat(); val bz = (r * sin(th)).toFloat()
+                val blk = MeshBuilder(); blk.box(bx, -0.6f, bz, 0.3f, 0.3f, 0.3f)
+                out += triDraw(blk.tris.toFloatArray(), floatArrayOf(0.3f, 0.6f, 1f))
+                out += arrowDraws(
+                    floatArrayOf(bx, -0.6f, bz), floatArrayOf(-1.6f, -0.6f, 0f),
+                    floatArrayOf(1f, 0.79f, 0.24f), "fx"
+                )
+                // 圆锥摆（右侧）：悬点 + 摆线 + 摆球（圆周运动）
+                val L = 1.6
+                val theta = kotlin.math.atan(r / 1.2)
+                val px2 = (1.6 + L * sin(theta) * cos(th)).toFloat()
+                val pz2 = (L * sin(theta) * sin(th)).toFloat()
+                val py2 = (2.2 - L * cos(theta)).toFloat()
+                out += sphereDraw(floatArrayOf(1.6f, 2.2f, 0f), 0.08f, floatArrayOf(1f, 1f, 1f))
+                out += lineDraw(
+                    listOf(floatArrayOf(1.6f, 2.2f, 0f), floatArrayOf(px2, py2, pz2)),
+                    floatArrayOf(0.9f, 0.9f, 0.9f)
+                )
+                out += sphereDraw(floatArrayOf(px2, py2, pz2), 0.2f, floatArrayOf(1f, 0.3f, 0.3f))
+                out += circleDraws(1.6f, py2, 0f, (L * sin(theta)).toFloat(), floatArrayOf(0.5f, 0.8f, 1f))
+            }
+        }
+        return out
+    }
+
+    // ---- v9.5 Lane 2 Batch 3：浮力 / 压强 ----
+    private fun buildVessel(m: DemoModel, effProgress: Float): List<Draw> {
+        val out = ArrayList<Draw>()
+        val shape = m.data.shape ?: "buoyancy"
+        // 水槽（半透明蓝）+ 水面线
+        val tank = MeshBuilder(); tank.box(0f, 0f, 0f, 3.6f, 2.4f, 1.6f)
+        out += triDraw(tank.tris.toFloatArray(), floatArrayOf(0.3f, 0.6f, 0.9f), alpha = 0.18f)
+        out += lineDraw(
+            listOf(floatArrayOf(-1.8f, 0.8f, 0.8f), floatArrayOf(1.8f, 0.8f, 0.8f)),
+            floatArrayOf(0.5f, 0.8f, 1f)
+        )
+        if (shape == "pressure") {
+            val F = p("F", 50.0); val S = p("S", 0.05)
+            val depth = min(max(F / (S * 100), 0.2), 1.0)
+            // 海绵（可压缩方块，深度随压强变）+ 压力箭头
+            val sponge = MeshBuilder()
+            sponge.box(0f, (0.35 - depth / 2).toFloat(), 0f, 1.2f, (1.0 - depth).toFloat(), 1.0f)
+            out += triDraw(sponge.tris.toFloatArray(), floatArrayOf(1f, 0.79f, 0.24f))
+            out += arrowDraws(
+                floatArrayOf(0f, 1.6f, 0f), floatArrayOf(0f, (0.35 + (1 - depth) / 2 + 0.1).toFloat(), 0f),
+                floatArrayOf(1f, 0.3f, 0.3f), "fx"
+            )
+            val area = MeshBuilder()
+            area.box(0f, -0.9f, 0f, (S * 2).toFloat(), 0.08f, 1.2f)
+            out += triDraw(area.tris.toFloatArray(), floatArrayOf(0.75f, 0.78f, 0.82f))
+        } else { // buoyancy
+            val rho = p("rho", 1.0); val V = p("V", 500.0)
+            val Fb = True3DMath.buoyancy(rho, V)
+            val ratio = min(max(V / 200, 0.1), 0.9)
+            val frac = min(Fb / (p("m", 1.0) * True3DMath.G), 1.0)
+            val y = (-0.4 + frac * 1.2).toFloat()
+            val blk = MeshBuilder(); blk.box(0f, y, 0f, 1.0f, 1.0f, 1.0f)
+            out += triDraw(blk.tris.toFloatArray(), floatArrayOf(0.85f, 0.6f, 0.25f))
+            // 水线（浮体浸入部分）
+            out += lineDraw(
+                listOf(floatArrayOf(-0.6f, 0.8f, 0.55f), floatArrayOf(0.6f, 0.8f, 0.55f)),
+                floatArrayOf(1f, 1f, 1f)
+            )
+            out += arrowDraws(
+                floatArrayOf(0f, y - 0.5f, 0f), floatArrayOf(0f, y + 0.9f, 0f),
+                floatArrayOf(0.3f, 0.6f, 1f), "fx"
+            )
+            out += arrowDraws(
+                floatArrayOf(0f, y + 0.5f, 0f), floatArrayOf(0f, y - 0.9f, 0f),
+                floatArrayOf(1f, 0.79f, 0.24f), "fx"
+            )
+        }
+        return out
+    }
+
+    // ---- v9.5 Lane 2 Batch 3：放射性衰变 ----
+    private fun buildDecay(m: DemoModel, effProgress: Float): List<Draw> {
+        val out = ArrayList<Draw>()
+        val N0 = p("N0", 1000.0); val t = p("T", 5.0); val tHalf = p("T", 5.0)
+        val N = True3DMath.decayN(N0, t, tHalf)
+        val frac = N / N0
+        // 衰变曲线（指数）+ 未衰变原子（红球）与已衰变原子（灰球）
+        val curve = ArrayList<FloatArray>()
+        for (i in 0..32) {
+            val tt = i / 32.0 * t * 2
+            curve += floatArrayOf(
+                (-2.4 + tt / (t * 2) * 4.8).toFloat(),
+                (-1.2 + 2.0 * True3DMath.decayN(1.0, tt, tHalf)).toFloat(), 0f
+            )
+        }
+        out += lineDraw(curve, floatArrayOf(1f, 0.79f, 0.24f), "fx")
+        val nLive = (frac * 12).toInt()
+        for (i in 0 until 12) {
+            val a = i * PI / 6
+            val col = if (i < nLive) floatArrayOf(1f, 0.3f, 0.3f) else floatArrayOf(0.6f, 0.6f, 0.65f)
+            out += beadDraw(
+                floatArrayOf((1.2 * cos(a)).toFloat(), (0.6 + 0.5 * sin(a)).toFloat(), 0f),
+                0.14f, col
+            )
+        }
+        // 半衰期刻度线（t = T₁/₂ 处 N = N₀/2）
+        val tickX = (-2.4 + tHalf / (t * 2) * 4.8).toFloat()
+        out += lineDraw(
+            listOf(floatArrayOf(tickX, -1.2f, 0f), floatArrayOf(tickX, -0.2f, 0f)),
+            floatArrayOf(0.8f, 0.8f, 0.8f)
+        )
+        return out
+    }
+
+    // ---- v9.5 Lane 2 Batch 3：单摆实验 ----
+    private fun buildPendulum(m: DemoModel, effProgress: Float): List<Draw> {
+        val out = ArrayList<Draw>()
+        val L = p("L", 1.0); val theta0 = p("theta", 5.0)
+        val T = True3DMath.pendulumT(L)
+        val th = theta0 * PI / 180 * cos(2 * PI * effProgress.toDouble())
+        val lS = (L * 1.4).toFloat()
+        val ox = 0f; val oy = 2.2f
+        val bx = ox + lS * sin(th).toFloat(); val by = oy - lS * cos(th).toFloat()
+        // 支架 + 摆线 + 摆球 + 摆角弧线
+        val bar = MeshBuilder(); bar.box(0f, 2.3f, 0f, 3.2f, 0.12f, 0.12f)
+        out += triDraw(bar.tris.toFloatArray(), floatArrayOf(0.6f, 0.6f, 0.65f))
+        val post = MeshBuilder(); post.box(-1.5f, 1.1f, 0f, 0.12f, 2.4f, 0.12f)
+        out += triDraw(post.tris.toFloatArray(), floatArrayOf(0.6f, 0.6f, 0.65f))
+        out += lineDraw(
+            listOf(floatArrayOf(ox, oy, 0f), floatArrayOf(bx, by, 0f)),
+            floatArrayOf(0.9f, 0.9f, 0.9f)
+        )
+        out += sphereDraw(floatArrayOf(bx, by, 0f), 0.22f, floatArrayOf(1f, 0.79f, 0.24f))
+        // 摆角弧线（悬点 → 摆角 θ）
+        val arc = ArrayList<FloatArray>()
+        for (i in 0..12) {
+            val a = -i / 12.0 * th
+            arc += floatArrayOf((ox.toDouble() + 0.6 * sin(a)).toFloat(), (oy.toDouble() - 0.6 * cos(a)).toFloat(), 0f)
+        }
+        out += lineDraw(arc, floatArrayOf(1f, 0.79f, 0.24f))
+        // 摆长标尺（悬点 → 球心，L = 摆线 + 球半径）
+        out += lineDraw(
+            listOf(floatArrayOf(ox + 0.3f, oy, 0f), floatArrayOf(bx + 0.3f, by, 0f)),
+            floatArrayOf(0.5f, 0.8f, 1f)
+        )
+        return out
+    }
+
+    // ---- v9.5 Lane 2 Batch 3：双缝干涉实验 ----
+    private fun buildDoubleslit(m: DemoModel, effProgress: Float): List<Draw> {
+        val out = ArrayList<Draw>()
+        val lam = p("lam", 600.0); val d = p("d", 0.25); val l = p("l", 0.8)
+        val dx = True3DMath.doubleslitDx(l, lam, d)
+        // 光源（激光器）→ 单缝 → 双缝板（S₁/S₂）→ 毛玻璃屏（干涉条纹）
+        val laser = MeshBuilder(); laser.box(-2.8f, 0f, 0f, 0.5f, 0.3f, 0.3f)
+        out += triDraw(laser.tris.toFloatArray(), floatArrayOf(0.75f, 0.78f, 0.82f))
+        out += arrowDraws(
+            floatArrayOf(-2.5f, 0f, 0f), floatArrayOf(-1.5f, 0f, 0f),
+            floatArrayOf(1f, 0.3f, 0.3f), "fx"
+        )
+        val single = MeshBuilder(); single.box(-1.5f, 0f, 0f, 0.08f, 1.6f, 1.2f)
+        out += triDraw(single.tris.toFloatArray(), floatArrayOf(0.6f, 0.6f, 0.65f), alpha = 0.8f)
+        out += lineDraw(
+            listOf(floatArrayOf(-1.5f, 0f, 0f), floatArrayOf(-1.5f, 0.5f, 0f)),
+            floatArrayOf(1f, 0.3f, 0.3f)
+        )
+        val plate = MeshBuilder(); plate.box(0f, 0f, 0f, 0.08f, 2.4f, 1.8f)
+        out += triDraw(plate.tris.toFloatArray(), floatArrayOf(0.6f, 0.6f, 0.65f), alpha = 0.8f)
+        for (dz in listOf(-0.12f, 0.12f)) {
+            out += sphereDraw(floatArrayOf(0.05f, 0f, dz), 0.08f, floatArrayOf(1f, 0.79f, 0.24f))
+        }
+        // 两缝发出的光（金色线）→ 屏幕
+        out += lineDraw(
+            listOf(floatArrayOf(0.05f, 0f, -0.12f), floatArrayOf(2.4f, 0.3f, 0f)),
+            floatArrayOf(1f, 0.79f, 0.24f), "fx"
+        )
+        out += lineDraw(
+            listOf(floatArrayOf(0.05f, 0f, 0.12f), floatArrayOf(2.4f, -0.3f, 0f)),
+            floatArrayOf(1f, 0.79f, 0.24f), "fx"
+        )
+        val scr = MeshBuilder(); scr.box(2.4f, 0f, 0f, 0.08f, 3.2f, 1.6f)
+        out += triDraw(scr.tris.toFloatArray(), floatArrayOf(0.75f, 0.8f, 0.85f), alpha = 0.7f)
+        // 干涉条纹：亮纹间距 Δx，中央亮纹最宽最亮
+        val dxS = (dx * 150).toFloat()
+        for (k in -4..4) {
+            val w = if (k == 0) dxS * 0.5f else dxS * 0.35f
+            val bar = MeshBuilder()
+            bar.box(2.45f, k.toFloat() * dxS, 0f, 0.04f, w, 0.1f)
+            out += triDraw(
+                bar.tris.toFloatArray(),
+                if (k % 2 == 0) floatArrayOf(1f, 0.79f, 0.24f) else floatArrayOf(0.3f, 0.3f, 0.35f)
+            )
+        }
+        return out
+    }
+
+    // ---- v9.5 Lane 2 Batch 3：碰撞系列（弹性 / 完全非弹性） ----
+    private fun buildCollision(m: DemoModel, effProgress: Float): List<Draw> {
+        val out = ArrayList<Draw>()
+        val shape = m.data.shape ?: "collision"
+        val m1 = p("m1", 2.0); val m2 = p("m2", 2.0); val v1 = p("v1", 4.0)
+        val mode = p("mode", 0.0)
+        val res = True3DMath.collision(m1, m2, v1, mode)
+        val t = effProgress.toDouble()
+        val tCol = 0.4
+        // 轨道
+        out += lineDraw(
+            listOf(floatArrayOf(-3.2f, -0.5f, 0f), floatArrayOf(3.2f, -0.5f, 0f)),
+            floatArrayOf(0.8f, 0.8f, 0.8f)
+        )
+        val (x1, x2) = if (t < tCol) {
+            val f = t / tCol
+            Pair((-2.4 + f * 1.6).toFloat(), -0.4f)
+        } else {
+            val f = (t - tCol) / (1 - tCol)
+            if (mode < 0.5) {
+                Pair((-0.8 + res.v1p * 0.35 * f).toFloat(), (-0.4 + res.v2p * 0.35 * f).toFloat())
+            } else {
+                Pair((-0.8 + res.v1p * 0.35 * f).toFloat(), (-0.4 + res.v1p * 0.35 * f).toFloat())
+            }
+        }
+        val c1 = MeshBuilder(); c1.box(x1, -0.25f, 0f, 0.7f, 0.5f, 0.5f)
+        out += triDraw(c1.tris.toFloatArray(), floatArrayOf(1f, 0.3f, 0.3f))
+        val c2 = MeshBuilder(); c2.box(x2, -0.25f, 0f, 0.7f, 0.5f, 0.5f)
+        out += triDraw(c2.tris.toFloatArray(), floatArrayOf(0.3f, 0.6f, 1f))
+        // 碰撞瞬间火花（金色小球）
+        if (t in tCol - 0.08..tCol + 0.12) {
+            out += sphereDraw(floatArrayOf(-0.6f, 0.2f, 0f), 0.18f, floatArrayOf(1f, 0.85f, 0.3f))
+        }
+        // 速度箭头（碰后）
+        if (t >= tCol) {
+            out += arrowDraws(
+                floatArrayOf(x1 + 0.4f, 0f, 0f),
+                floatArrayOf((x1 + 0.4 + res.v1p * 0.3).toFloat(), 0f, 0f),
+                floatArrayOf(1f, 0.79f, 0.24f), "fx"
+            )
+            out += arrowDraws(
+                floatArrayOf(x2 + 0.4f, 0f, 0f),
+                floatArrayOf((x2 + 0.4 + res.v2p * 0.3).toFloat(), 0f, 0f),
+                floatArrayOf(1f, 0.79f, 0.24f), "fx"
+            )
+        }
+        return out
+    }
+
+    // ---- v9.5 Lane 2 Batch 4：立体几何 15 个 ----
+    private fun buildSolid(m: DemoModel): List<Draw> {
+        val out = ArrayList<Draw>()
+        val shape = m.data.shape ?: "cuboid"
+        val a = p("a", 3.0); val b = p("b", 3.0); val h = p("h", 4.0)
+        val R = p("R", 3.0); val r = p("r", 2.0)
+        val white = floatArrayOf(1f, 1f, 1f)
+        val blue = floatArrayOf(0.3f, 0.6f, 1f)
+        fun edges(pts: List<FloatArray>, pairs: List<Pair<Int, Int>>, color: FloatArray = white) {
+            for ((i, j) in pairs) out += lineDraw(listOf(pts[i], pts[j]), color)
+        }
+        fun beads(pts: List<FloatArray>) {
+            for (pt in pts) out += beadDraw(pt, 0.07f, floatArrayOf(1f, 0.79f, 0.24f))
+        }
+        fun v(x: Float, y: Float, z: Float) = floatArrayOf(x, y, z)
+        when (shape) {
+            "cuboid" -> {
+                val w = (a * 0.45).toFloat(); val hh = (h * 0.45).toFloat(); val d = (b * 0.45).toFloat()
+                val box = MeshBuilder(); box.box(0f, hh / 2 + 0.2f, 0f, w, hh, d)
+                out += triDraw(box.tris.toFloatArray(), floatArrayOf(0.62f, 0.84f, 0.91f), alpha = 0.5f)
+                val y0 = 0.2f; val y1 = 0.2f + hh
+                val pts = listOf(
+                    v(-w / 2f, y0, -d / 2f), v(w / 2f, y0, -d / 2f),
+                    v(w / 2f, y0, d / 2f), v(-w / 2f, y0, d / 2f),
+                    v(-w / 2f, y1, -d / 2f), v(w / 2f, y1, -d / 2f),
+                    v(w / 2f, y1, d / 2f), v(-w / 2f, y1, d / 2f)
+                )
+                edges(pts, listOf(0 to 1, 1 to 2, 2 to 3, 3 to 0, 4 to 5, 5 to 6, 6 to 7, 7 to 4, 0 to 4, 1 to 5, 2 to 6, 3 to 7))
+                beads(pts)
+            }
+            "cylinder" -> {
+                val rr = (r * 0.45).toFloat(); val hh = (h * 0.45).toFloat()
+                val cyl = MeshBuilder(); cyl.cylinder(0f, hh / 2 + 0.2f, 0f, rr, rr, hh)
+                out += triDraw(cyl.tris.toFloatArray(), floatArrayOf(0.62f, 0.84f, 0.91f), alpha = 0.5f)
+                for (ang in listOf(0.0, PI / 2, PI, 3 * PI / 2)) {
+                    out += lineDraw(
+                        listOf(v((rr * cos(ang)).toFloat(), 0.2f, (rr * sin(ang)).toFloat()), v((rr * cos(ang)).toFloat(), 0.2f + hh, (rr * sin(ang)).toFloat())),
+                        white
+                    )
+                }
+                out += circleDraws(0f, 0.2f + hh, 0f, rr, white)
+            }
+            "cone" -> {
+                val rr = (r * 0.45).toFloat(); val hh = (h * 0.45).toFloat()
+                val cone = MeshBuilder(); cone.cylinder(0f, hh / 2 + 0.2f, 0f, 0.02f, rr, hh)
+                out += triDraw(cone.tris.toFloatArray(), floatArrayOf(0.62f, 0.84f, 0.91f), alpha = 0.5f)
+                out += circleDraws(0f, 0.2f, 0f, rr, white)
+                out += lineDraw(listOf(v(0f, 0.2f + hh, 0f), v(rr, 0.2f, 0f)), white)
+                out += lineDraw(listOf(v(0f, 0.2f + hh, 0f), v(-rr, 0.2f, 0f)), white)
+            }
+            "sphere" -> {
+                val rr = (r * 0.45).toFloat()
+                out += sphereDraw(floatArrayOf(0f, 1.0f, 0f), rr, floatArrayOf(0.62f, 0.84f, 0.91f), alpha = 0.5f)
+                out += circleDraws(0f, 1.0f, 0f, rr, white)
+                // 经线（半圆弧）
+                val mer = ArrayList<FloatArray>()
+                for (i in 0..24) {
+                    val u = i / 24.0 * PI
+                    mer += v((rr * cos(u)).toFloat(), 1.0f + (rr * sin(u)).toFloat(), 0f)
+                }
+                out += lineDraw(mer, white)
+            }
+            "frustum" -> {
+                val rTop = (r * 0.45).toFloat(); val rBot = (R * 0.45).toFloat(); val hh = (h * 0.45).toFloat()
+                val fr = MeshBuilder(); fr.cylinder(0f, hh / 2 + 0.2f, 0f, rTop, rBot, hh)
+                out += triDraw(fr.tris.toFloatArray(), floatArrayOf(0.62f, 0.84f, 0.91f), alpha = 0.5f)
+                out += circleDraws(0f, 0.2f + hh, 0f, rTop, white)
+                out += circleDraws(0f, 0.2f, 0f, rBot, white)
+            }
+            "tetra" -> {
+                val s = (a * 0.5).toFloat()
+                val pts = listOf(
+                    v(0f, 1.9f, 0f), v(-s, 0.2f, -s * 0.6f), v(s, 0.2f, -s * 0.6f), v(0f, 0.2f, s)
+                )
+                edges(pts, listOf(0 to 1, 0 to 2, 0 to 3, 1 to 2, 2 to 3, 3 to 1))
+                beads(pts)
+            }
+            "octa" -> {
+                val s = (a * 0.5).toFloat()
+                val pts = listOf(
+                    v(0f, 1.9f, 0f), v(0f, 0.2f, 0f),
+                    v(s, 1.05f, 0f), v(0f, 1.05f, s), v(-s, 1.05f, 0f), v(0f, 1.05f, -s)
+                )
+                edges(pts, listOf(0 to 2, 0 to 3, 0 to 4, 0 to 5, 1 to 2, 1 to 3, 1 to 4, 1 to 5, 2 to 3, 3 to 4, 4 to 5, 5 to 2))
+                beads(pts)
+            }
+            "prism-tri" -> {
+                val s = (a * 0.5).toFloat(); val hh = (h * 0.45).toFloat()
+                val bot = listOf(v(-s, 0.2f, -s * 0.5f), v(s, 0.2f, -s * 0.5f), v(0f, 0.2f, s))
+                val top = bot.map { v(it[0], 0.2f + hh, it[2]) }
+                val pts = bot + top
+                edges(pts, listOf(0 to 1, 1 to 2, 2 to 0, 3 to 4, 4 to 5, 5 to 3, 0 to 3, 1 to 4, 2 to 5))
+                beads(pts)
+            }
+            "prism-hex" -> {
+                val s = (a * 0.4).toFloat(); val hh = (h * 0.45).toFloat()
+                val bot = (0 until 6).map { k ->
+                    val ang = k * PI / 3
+                    v((s * cos(ang)).toFloat(), 0.2f, (s * sin(ang)).toFloat())
+                }
+                val top = bot.map { v(it[0], 0.2f + hh, it[2]) }
+                val pts = bot + top
+                val pairs = ArrayList<Pair<Int, Int>>()
+                for (k in 0 until 6) {
+                    pairs += k to (k + 1) % 6
+                    pairs += (k + 6) to ((k + 1) % 6 + 6)
+                    pairs += k to k + 6
+                }
+                edges(pts, pairs)
+                beads(pts)
+            }
+            "pyramid-tri" -> {
+                val s = (a * 0.5).toFloat(); val hh = (h * 0.45).toFloat()
+                val pts = listOf(
+                    v(0f, 0.2f + hh, 0f),
+                    v(-s, 0.2f, -s * 0.5f), v(s, 0.2f, -s * 0.5f), v(0f, 0.2f, s)
+                )
+                edges(pts, listOf(0 to 1, 0 to 2, 0 to 3, 1 to 2, 2 to 3, 3 to 1))
+                beads(pts)
+            }
+            "pyramid-quad" -> {
+                val s = (a * 0.45).toFloat(); val hh = (h * 0.45).toFloat()
+                val pts = listOf(
+                    v(0f, 0.2f + hh, 0f),
+                    v(-s, 0.2f, -s), v(s, 0.2f, -s), v(s, 0.2f, s), v(-s, 0.2f, s)
+                )
+                edges(pts, listOf(0 to 1, 0 to 2, 0 to 3, 0 to 4, 1 to 2, 2 to 3, 3 to 4, 4 to 1))
+                beads(pts)
+            }
+            "cube-section" -> {
+                val s = (a * 0.45).toFloat()
+                val t = p("t", 0.5)
+                val box = MeshBuilder(); box.box(0f, 1.0f, 0f, s, s, s)
+                out += triDraw(box.tris.toFloatArray(), floatArrayOf(0.62f, 0.84f, 0.91f), alpha = 0.35f)
+                // 截面：随 t 移动的斜切面（t 越大边数越多，3→6 边形）
+                val n = 3 + (t * 3.99).toInt()
+                val y = (t * a * 0.45).toFloat()
+                val sec = ArrayList<FloatArray>()
+                for (i in 0..n) {
+                    val f = i.toDouble() / n * 2 * PI
+                    sec += v((1.1 * cos(f)).toFloat(), 1.0f + y, (1.1 * sin(f)).toFloat())
+                }
+                out += lineDraw(sec, floatArrayOf(1f, 0.79f, 0.24f))
+                beads(sec)
+            }
+            "cylinder-unfold" -> {
+                val rr = (r * 0.45).toFloat(); val hh = (h * 0.45).toFloat()
+                val cyl = MeshBuilder(); cyl.cylinder(-1.2f, 1.0f, 0f, rr, rr, hh)
+                out += triDraw(cyl.tris.toFloatArray(), floatArrayOf(0.62f, 0.84f, 0.91f), alpha = 0.5f)
+                // 展开图（右侧）：矩形 + 两个底圆
+                val w = ((2 * PI).toFloat() * rr)
+                val rect = MeshBuilder(); rect.box(1.6f, 1.0f, 0f, w, hh, 0.05f)
+                out += triDraw(rect.tris.toFloatArray(), floatArrayOf(1f, 0.79f, 0.24f), alpha = 0.4f)
+                out += circleDraws(1.6f, 1.0f + hh / 2 + rr, 0f, rr, white)
+                out += circleDraws(1.6f, 1.0f - hh / 2 - rr, 0f, rr, white)
+            }
+            "cone-unfold" -> {
+                val rr = (r * 0.45).toFloat(); val hh = (h * 0.45).toFloat()
+                val cone = MeshBuilder(); cone.cylinder(-1.2f, 1.0f, 0f, 0.02f, rr, hh)
+                out += triDraw(cone.tris.toFloatArray(), floatArrayOf(0.62f, 0.84f, 0.91f), alpha = 0.5f)
+                // 展开扇形（右侧）：半径 = 母线长，圆心角 = 2πr/l
+                val l = sqrt(rr * rr + hh * hh)
+                val sweep = (2 * PI).toFloat() * rr / l
+                val sec = ArrayList<FloatArray>()
+                sec += v(1.6f, 1.0f, 0f)
+                for (i in 0..24) {
+                    val u = -sweep / 2 + i / 24.0 * sweep
+                    sec += v(1.6f + (l * cos(u)).toFloat(), 1.0f + (l * sin(u)).toFloat(), 0f)
+                }
+                sec += v(1.6f, 1.0f, 0f)
+                out += lineDraw(sec, floatArrayOf(1f, 0.79f, 0.24f))
+            }
+            "sphere-section" -> {
+                val RR = p("R", 3.0); val dd = p("d", 1.0)
+                val rr = (RR * 0.45).toFloat()
+                out += sphereDraw(floatArrayOf(0f, 1.0f, 0f), rr, floatArrayOf(0.62f, 0.84f, 0.91f), alpha = 0.5f)
+                // 截面圆（球心上方 d 处，半径 √(R²−d²)，按 0.45 缩放）
+                val dS = (dd * 0.45).toFloat()
+                val rSec = sqrt(max(rr * rr - dS * dS, 0f))
+                out += circleDraws(0f, 1.0f + dS, 0f, rSec, floatArrayOf(1f, 0.79f, 0.24f))
+                out += lineDraw(
+                    listOf(v(-rr, 1.0f + dS, 0f), v(rr, 1.0f + dS, 0f)),
+                    floatArrayOf(0.8f, 0.8f, 0.8f)
+                )
+            }
+            else -> {
+                // 默认：长方体
+                val w = (a * 0.45).toFloat(); val hh = (h * 0.45).toFloat(); val d = (b * 0.45).toFloat()
+                val box = MeshBuilder(); box.box(0f, hh / 2 + 0.2f, 0f, w, hh, d)
+                out += triDraw(box.tris.toFloatArray(), floatArrayOf(0.62f, 0.84f, 0.91f), alpha = 0.5f)
+            }
+        }
+        return out
+    }
+
+    // ---- v9.5 Lane 2 Batch 4：分子球棍模型（CPK 配色，数据驱动） ----
+    private fun buildMol(m: DemoModel): List<Draw> {
+        val out = ArrayList<Draw>()
+        val scale = p("scale", 1.0).toFloat()
+        val rot = p("rot", 0.0) * PI / 180
+        val pts = ArrayList<FloatArray>()
+        val els = ArrayList<String>()
+        for (el in m.data.atoms) {
+            runCatching {
+                val arr = el.jsonArray
+                els += arr[0].jsonPrimitive.content
+                val x = arr[1].jsonPrimitive.double.toFloat() * scale
+                val y = arr[2].jsonPrimitive.double.toFloat() * scale + 0.9f
+                val z = arr[3].jsonPrimitive.double.toFloat() * scale
+                // rot 参数：绕 Y 轴旋转（与 iOS eulerAngles.y 同口径）
+                val cosR = cos(rot).toFloat(); val sinR = sin(rot).toFloat()
+                pts += floatArrayOf(x * cosR + z * sinR, y, -x * sinR + z * cosR)
+            }
+        }
+        // 化学键（单/双/三键：平行细杆）
+        for (bond in m.data.bonds) {
+            if (bond.size < 2) continue
+            val i = bond[0]; val j = bond[1]
+            val order = if (bond.size > 2) bond[2] else 1
+            if (i !in pts.indices || j !in pts.indices) continue
+            val a = pts[i]; val b = pts[j]
+            val grey = floatArrayOf(0.7f, 0.7f, 0.75f)
+            when (order) {
+                1 -> {
+                    val rod = MeshBuilder(); rod.rod(a, b, 0.05f)
+                    out += triDraw(rod.tris.toFloatArray(), grey)
+                }
+                2 -> {
+                    // 两条平行杆：沿键轴垂直方向偏移 ±0.09
+                    val dx = b[0] - a[0]; val dy = b[1] - a[1]; val dz = b[2] - a[2]
+                    val len = sqrt(dx * dx + dy * dy + dz * dz)
+                    if (len > 1e-6f) {
+                        var ux = 0f; var uy = 0f; var uz = 1f
+                        if (kotlin.math.abs(dz / len) > 0.9f) { ux = 1f; uy = 0f; uz = 0f }
+                        for (s in listOf(-0.09f, 0.09f)) {
+                            val off = floatArrayOf(ux * s, uy * s, uz * s)
+                            val rod = MeshBuilder()
+                            rod.rod(
+                                floatArrayOf(a[0] + off[0], a[1] + off[1], a[2] + off[2]),
+                                floatArrayOf(b[0] + off[0], b[1] + off[1], b[2] + off[2]),
+                                0.04f
+                            )
+                            out += triDraw(rod.tris.toFloatArray(), grey)
+                        }
+                    }
+                }
+                else -> {
+                    val dx = b[0] - a[0]; val dy = b[1] - a[1]; val dz = b[2] - a[2]
+                    val len = sqrt(dx * dx + dy * dy + dz * dz)
+                    if (len > 1e-6f) {
+                        var ux = 0f; var uy = 0f; var uz = 1f
+                        if (kotlin.math.abs(dz / len) > 0.9f) { ux = 1f; uy = 0f; uz = 0f }
+                        for (s in listOf(-0.12f, 0f, 0.12f)) {
+                            val off = floatArrayOf(ux * s, uy * s, uz * s)
+                            val rod = MeshBuilder()
+                            rod.rod(
+                                floatArrayOf(a[0] + off[0], a[1] + off[1], a[2] + off[2]),
+                                floatArrayOf(b[0] + off[0], b[1] + off[1], b[2] + off[2]),
+                                0.035f
+                            )
+                            out += triDraw(rod.tris.toFloatArray(), grey)
+                        }
+                    }
+                }
+            }
+        }
+        // 原子球（CPK 配色 + 半径）
+        for ((idx, pt) in pts.withIndex()) {
+            val el = els.getOrNull(idx) ?: "C"
+            out += sphereDraw(pt, True3DMath.cpkRadius(el) * scale, True3DMath.cpkColor(el))
+        }
+        return out
+    }
+
+// ---------------------------------------------------------------------
+// v9.5 Lane 2：真 3D 实时读数（与 iOS True3DReadoutView 同口径；
+// Android GL 层无 3D 钉住文字，数字读数一律放下方读数面板）。
+// ---------------------------------------------------------------------
+
+/** 真 3D 模型的实时读数行（2 行，与 iOS 同口径）。 */
+fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Double): List<String> {
+    fun p(k: String, def: Double): Double = params[k] ?: def
+    fun f2(v: Double): String = "%.2f".format(v)
+    fun f1(v: Double): String = "%.1f".format(v)
+    fun f0(v: Double): String = "%.0f".format(v)
+    fun fg(v: Double): String = "%g".format(v)
+    val shape = model.data.shape ?: ""
+    return when (model.data.scene) {
+        "field3d" -> {
+            val v5 = p("v", 4.0); val B = p("B", 0.6); val E = p("E", 0.0)
+            val traj = True3DMath.fieldTrajectory(p("x0", 0.0), p("y0", 0.0), p("theta", 90.0), v5, B, E)
+            val idx = min(max((progress * (traj.points.size - 1)).toInt(), 0), traj.points.size - 1)
+            val pos = if (traj.points.isEmpty()) floatArrayOf(0f, 0f, 0f) else traj.points[idx]
+            val spd = if (traj.speeds.isEmpty()) 0.0 else traj.speeds[idx]
+            listOf(
+                "回旋半径 r = ${f2(True3DMath.protonRadiusCm(v5, B))} cm",
+                "回旋周期 T = ${f0(True3DMath.protonPeriodNs(B))} ns",
+                "当前位置 (x, y) = (${f2(pos[0].toDouble())}, ${f2(pos[1].toDouble())})",
+                "瞬时速率 v = ${f2(spd / 1e5)} ×10⁵ m/s　电场 E = ${f0(E)} V/m",
+                "注：画面轨迹半径为示意比例（已按 0.8–2.5 场景单位钳制），读数为真实值。"
+            )
+        }
+        "sphere3d" -> when (shape) {
+            "cuboid" -> {
+                val res = True3DMath.cuboidSphere(p("a", 3.0), p("b", 2.0), p("c", 4.0))
+                listOf(
+                    "外接球 R = ${f2(res.R)}（球心：体对角线中点）",
+                    res.rIn?.let { "内切球 r = ${f2(it)}" } ?: "内切球：无（仅正方体有内切球）"
+                )
+            }
+            "tetra" -> {
+                val t = True3DMath.tetraSphere(p("a", 2.0))
+                listOf(
+                    "外接球 R = ${f2(t.R)}　内切球 r = ${f2(t.rIn)}",
+                    "R : r = 3 : 1　球心在底面中心上方 h/4 = ${f2(t.h / 4)} 处"
+                )
+            }
+            "cylcone" -> {
+                val res = True3DMath.cylConeSphere(p("shape", 0.0), p("r", 1.0), p("h", 3.0))
+                listOf(
+                    "外接球 R = ${f2(res.R)}",
+                    res.rIn?.let { "内切球 r = ${f2(it)}" } ?: "内切球：无（圆柱须 h = 2r）"
+                )
+            }
+            else -> {
+                val f = True3DMath.frustumSphere(p("R", 2.0), p("r", 1.0), p("h", 3.0))
+                listOf(
+                    "外接球 R = ${f2(f.Rs)}　球心距下底 x = ${f2(f.x)}",
+                    f.rIn?.let { "内切球 r = ${f2(it)}（母线 l = R+r 时存在）" } ?: "内切球：无（须母线 l = R+r）"
+                )
+            }
+        }
+        "groove3d" -> {
+            val tl = True3DMath.grooveSimulate(p("v0", 8.0), p("m", 1.0), p("M", 3.0), p("Rg", 1.0))
+            val time = progress * tl.duration
+            val st = tl.stateAt(time)
+            val stage = tl.stageIndex(time)
+            val stageName = model.data.phases.getOrNull(stage) ?: ""
+            listOf(
+                "阶段 ${stage + 1}/7：$stageName",
+                "小球 vₓ = ${"%+.2f".format(st.vx)} m/s　v_y = ${"%+.2f".format(st.vy)} m/s　滑块 V = ${"%+.2f".format(st.V)} m/s",
+                "系统动量 p = ${f2(p("m", 1.0) * st.vx + p("M", 3.0) * st.V)} kg·m/s（初动量 ${f2(p("m", 1.0) * p("v0", 8.0))}，守恒）　滑块位移 Δx = ${f2(st.s)} m"
+            )
+        }
+        "mitosis3d" -> {
+            val m = True3DMath.mitosisReadouts(p("phase", 2.0).toInt())
+            listOf(
+                "染色体 ${m.chromosomes} 条　染色单体 ${m.chromatids} 条　DNA ${m.dna}",
+                "时期：第 ${p("phase", 2.0).toInt() + 1} 期 / 共 5 期"
+            )
+        }
+        "magnet3d" -> when (shape) {
+            "lorentz" -> listOf(
+                "回旋半径 r = ${f2(True3DMath.lorentzRadiusCm(p("v", 2.0), p("B", 0.5)))}cm（示意比例）　周期 T = ${f0(True3DMath.protonPeriodNs(p("B", 0.5)))}ns",
+                "洛伦兹力 f = qvB，方向指向圆心（左手定则：B 向里、v 向右时 F 向上）"
+            )
+            "em-induction" -> listOf(
+                "感应电动势 E = nΔΦ/Δt：匝数 n = ${f0(p("n", 100.0))}　ΔB/Δt = ${fg(p("dBdt", 0.5))}T/s",
+                "磁铁插入时磁通量增大、拔出时减小，感应电流方向相反（楞次定律）"
+            )
+            else -> listOf(
+                "距导线 r = ${f0(p("r", 5.0))}cm 处 B = ${f1(True3DMath.wireB(p("I", 5.0), p("r", 5.0)))}μT",
+                "B = μ₀I/(2πr)，方向由安培定则（右手螺旋）判断：电流向上时磁感线俯视为逆时针"
+            )
+        }
+        "drop3d" -> {
+            val ff = True3DMath.freefall(p("h", 20.0), p("g", 9.8))
+            val t = progress * ff.t
+            listOf(
+                "下落时间 t = ${f2(t)}s / ${f2(ff.t)}s　瞬时速度 v = ${f1(p("g", 9.8) * t)}m/s",
+                "h = ½gt²，v = gt；落地速度 ${f1(ff.vLand)}m/s（与质量无关）"
+            )
+        }
+        "track3d" -> when (shape) {
+            "uacc" -> {
+                val (v, x) = True3DMath.uacc(p("v0", 2.0), p("a", 2.0), progress * 4)
+                listOf(
+                    "t = ${f1(progress * 4)}s　v = v₀+at = ${f1(v)}m/s　x = ${f1(x)}m",
+                    "v-t 图斜率 = 加速度 a = ${fg(p("a", 2.0))}m/s²"
+                )
+            }
+            "friction" -> {
+                val f = True3DMath.friction(p("mu", 0.4), p("m", 2.0))
+                listOf(
+                    "摩擦力 f = μN = ${f2(f)}N　拉力 F = ${f0(p("F", 8.0))}N",
+                    if (p("F", 8.0) > f) "F > f，木块滑动" else "F ≤ f，木块静止（静摩擦力 = F）"
+                )
+            }
+            "impulse" -> {
+                val (I, dv) = True3DMath.impulse(p("F", 10.0), p("dt", 2.0), p("m", 2.0))
+                listOf(
+                    "冲量 I = FΔt = ${f0(I)}N·s　Δv = I/m = ${f0(dv)}m/s",
+                    "F-t 图矩形面积 = 冲量"
+                )
+            }
+            "hooke" -> listOf(
+                "弹力 F = kx = ${f0(True3DMath.hookeForce(p("k", 100.0), p("x", 0.2)))}N",
+                "弹性限度内，弹力与形变量成正比"
+            )
+            "energy" -> {
+                val (v, E) = True3DMath.mechEnergy(p("m", 2.0), p("h", 5.0))
+                listOf(
+                    "落地速度 v = √(2gh) = ${f1(v)}m/s　mgh = ${f0(E)}J",
+                    "动能与势能互化，总机械能守恒"
+                )
+            }
+            else -> listOf(
+                "加速度 a = F/m = ${f1(True3DMath.newtonAcc(p("F", 10.0), p("m", 2.0)))}m/s²",
+                "a 与 F 成正比、与 m 成反比"
+            )
+        }
+        "piston3d" -> when (shape) {
+            "adiabatic" -> {
+                val v1 = p("V", 2.0); val v2 = v1 * 2; val p1 = p("p", 100.0)
+                val p2 = p1 * (v1 / v2).pow(1.4)
+                listOf(
+                    "绝热膨胀到 2V：p₂ = p₁(V₁/V₂)^γ = ${f1(p2)}kPa（γ = 1.4）",
+                    "绝热过程 Q = 0，ΔU = −W（内能减少、温度降低）"
+                )
+            }
+            "carnot" -> {
+                val eta = True3DMath.carnotEta(p("TH", 600.0), p("TC", 300.0))
+                listOf(
+                    "卡诺效率 η = 1 − T_C/T_H = ${f0(eta * 100)}%（T_H = ${f0(p("TH", 600.0))}K，T_C = ${f0(p("TC", 300.0))}K）",
+                    "卡诺循环：等温膨胀 → 绝热膨胀 → 等温压缩 → 绝热压缩"
+                )
+            }
+            "ideal" -> {
+                val P = True3DMath.idealGasP(p("n", 1.0), p("T", 300.0), p("V", 22.4))
+                listOf(
+                    "pV = nRT：p = ${f1(P)}kPa（n = ${fg(p("n", 1.0))}mol，T = ${f0(p("T", 300.0))}K，V = ${fg(p("V", 22.4))}L）",
+                    "等容过程 p ∝ T，p-T 图为过原点的直线"
+                )
+            }
+            "thermo1" -> {
+                val dU = p("Q", 200.0) - p("W", 120.0)
+                listOf(
+                    "ΔU = Q − W = ${f0(p("Q", 200.0))} − ${f0(p("W", 120.0))} = ${f0(dU)}J",
+                    "吸热 Q > 0、对外做功 W > 0，内能变化 ΔU = ${f0(dU)}J"
+                )
+            }
+            else -> {
+                listOf(
+                    "pV = ${f0(p("p", 100.0) * p("V", 2.0))}kPa·L（等温，pV = 常量）",
+                    "玻意耳定律：温度不变时 p 与 V 成反比"
+                )
+            }
+        }
+        "wave3d" -> when (shape) {
+            "standing" -> {
+                val (lam, f) = True3DMath.standingWave(p("L", 1.0), p("n", 2.0))
+                listOf(
+                    "波长 λ = 2L/n = ${f2(lam)}m　频率 f = nv/(2L) = ${f0(f)}Hz（v = 100 m/s）",
+                    "两端固定：波节在两端，n = ${f0(p("n", 2.0))} 时有 ${p("n", 2.0).toInt() + 1} 个波节"
+                )
+            }
+            "interference" -> {
+                val dx = True3DMath.interferenceDx(p("L", 30.0), p("lam", 1.0), p("d", 5.0))
+                listOf(
+                    "条纹间距 Δx = Lλ/d = ${f1(dx)}cm（L = ${f0(p("L", 30.0))}cm，λ = ${fg(p("lam", 1.0))}，d = ${fg(p("d", 5.0))}mm）",
+                    "亮纹：Δr = kλ　暗纹：Δr = (2k+1)λ/2"
+                )
+            }
+            "doppler" -> {
+                val fFront = True3DMath.dopplerF(p("f0", 800.0), p("vs", 20.0))
+                listOf(
+                    "前方接收频率 f′ = f₀v/(v−v_s) = ${f0(fFront)}Hz（声源靠近，波长压缩）",
+                    "声源远离时 f′ = f₀v/(v+v_s) < f₀，音调变低"
+                )
+            }
+            "harmonic" -> {
+                val (omega, vmax) = True3DMath.harmonic(p("T", 2.0), p("A", 0.3))
+                listOf(
+                    "角频率 ω = 2π/T = ${f2(omega)}rad/s　最大速度 v_max = Aω = ${f2(vmax)}m/s",
+                    "x = A sin ωt，平衡位置速度最大、两端速度为零"
+                )
+            }
+            else -> listOf(
+                "波长 λ = v/f = ${f2(True3DMath.soundLambda(p("f", 440.0)))}m（v = 340 m/s，f = ${f0(p("f", 440.0))}Hz）",
+                "声波是纵波：疏密相间的振动在空气中传播"
+            )
+        }
+        "orbit3d" -> when (shape) {
+            "kepler" -> {
+                val T = True3DMath.keplerPeriod(p("a", 2.0))
+                listOf(
+                    "周期 T = √a³ = ${f2(T)} 年（a = ${fg(p("a", 2.0))} AU，太阳在椭圆焦点上）",
+                    "开普勒第三定律：T²/a³ = 恒量；近日点速度大、远日点速度小"
+                )
+            }
+            "satellite" -> {
+                val v = True3DMath.satelliteV(p("h", 400.0))
+                listOf(
+                    "环绕速度 v = √(GM/(R+h)) = ${f2(v)}km/s（h = ${f0(p("h", 400.0))}km）",
+                    "第一宇宙速度 7.9 km/s；高度越高，环绕速度越小"
+                )
+            }
+            else -> {
+                val (F, v) = True3DMath.centripetal(p("m", 1.0), p("w", 3.0), p("r", 1.0))
+                listOf(
+                    "向心力 F = mω²r = ${f2(F)}N　线速度 v = ωr = ${f2(v)}m/s",
+                    "向心力由静摩擦力提供，方向始终指向圆心"
+                )
+            }
+        }
+        "vessel3d" -> if (shape == "pressure") {
+            val pp = True3DMath.pressure(p("F", 50.0), p("S", 0.05))
+            listOf(
+                "压强 p = F/S = ${f0(pp)}Pa（F = ${f0(p("F", 50.0))}N，S = ${fg(p("S", 0.05))}m²）",
+                "受力面积越小，压强越大（海绵凹陷越深）"
+            )
+        } else {
+            val fb = True3DMath.buoyancy(p("rho", 1.0), p("V", 500.0))
+            listOf(
+                "浮力 F浮 = ρgV排 = ${f2(fb)}N（ρ = ${fg(p("rho", 1.0))}g/cm³，V排 = ${f0(p("V", 500.0))}cm³）",
+                "阿基米德原理：浮力 = 排开液体的重力"
+            )
+        }
+        "decay3d" -> listOf(
+            "t = ${f0(progress * 3 * p("T", 5.0))} 时 N = ${f0(True3DMath.decayN(p("N0", 1000.0), progress * 3 * p("T", 5.0), p("T", 5.0)))}",
+            "N = N₀(1/2)^(t/T₁/₂)，每过一个半衰期 T₁/₂ = ${f0(p("T", 5.0))}，剩余原子数减半"
+        )
+        "pendulum3d" -> listOf(
+            "周期 T = 2π√(l/g) = ${f2(True3DMath.pendulumT(p("L", 1.0)))}s（l = ${fg(p("L", 1.0))}m，摆角 ${fg(p("theta", 5.0))}° < 5°）",
+            "摆长 l = 摆线长 + 小球半径；周期与摆球质量、振幅无关"
+        )
+        "doubleslit3d" -> listOf(
+            "条纹间距 Δx = lλ/d = ${f2(True3DMath.doubleslitDx(p("l", 0.8), p("lam", 600.0), p("d", 0.25)))}mm",
+            "光源 → 滤光片 → 单缝 → 双缝 → 遮光筒 → 毛玻璃屏；Δx ∝ lλ、∝ 1/d"
+        )
+        "collision3d" -> {
+            val res = True3DMath.collision(
+                p("m1", 2.0), p("m2", 2.0), p("v1", 4.0), p("mode", 0.0)
+            )
+            if (p("mode", 0.0) < 0.5) listOf(
+                "弹性碰撞：v₁′ = ${f2(res.v1p)}m/s　v₂′ = ${f2(res.v2p)}m/s",
+                "动量与动能都守恒；m₁ = m₂ 时交换速度"
+            ) else listOf(
+                "碰后共同速度 V = m₁v₁/(m₁+m₂) = ${f2(res.v1p)}m/s　动能损失 ΔE_k = ${f2(res.dEk)}J",
+                "完全非弹性碰撞：动量守恒、动能损失最大，两车粘在一起"
+            )
+        }
+        "solid3d" -> {
+            val V = True3DMath.solidVolume(shape, p("a", 3.0), p("b", 3.0), p("h", 2.0), p("R", 3.0), p("r", 2.0), p("h", 4.0))
+            when (shape) {
+                "tetra" -> {
+                    val t = True3DMath.tetraSphere(p("a", 3.0))
+                    listOf(
+                        "体积 V = √2/12·a³ = ${f2(V)}　外接球 R = ${f2(t.R)}　内切球 r = ${f2(t.rIn)}",
+                        "R : r = 3 : 1"
+                    )
+                }
+                "octa" -> listOf(
+                    "体积 V = √2/3·a³ = ${f2(V)}",
+                    "顶点 6、棱 12、面 8，V−E+F = 2"
+                )
+                "cone" -> {
+                    val l = sqrt(p("r", 2.0) * p("r", 2.0) + p("h", 4.0) * p("h", 4.0))
+                    listOf(
+                        "体积 V = ⅓πr²h = ${f2(V)}　母线 l = ${f2(l)}",
+                        "侧面积 S = πrl"
+                    )
+                }
+                "cylinder" -> listOf(
+                    "体积 V = πr²h = ${f2(V)}　侧面积 S = 2πrh = ${f2(2 * PI * p("r", 2.0) * p("h", 4.0))}",
+                    "侧面展开为矩形（长 2πr、宽 h）"
+                )
+                "sphere" -> listOf(
+                    "表面积 S = 4πr² = ${f2(4 * PI * p("r", 3.0) * p("r", 3.0))}　体积 V = 4/3πr³ = ${f2(V)}",
+                    "球的截面为圆，过球心时为大圆"
+                )
+                "frustum" -> listOf(
+                    "体积 V = ⅓πh(R²+Rr+r²) = ${f2(V)}",
+                    "圆台由圆锥截得"
+                )
+                "cube-section" -> listOf(
+                    "截面边数：${3 + (p("t", 0.5) * 3.99).toInt()} 边形",
+                    "截面过三条棱时为三角形，过六条棱时为六边形"
+                )
+                "cylinder-unfold" -> listOf(
+                    "侧面积 S = 2πrh = ${f2(2 * PI * p("r", 2.0) * p("h", 3.0))}",
+                    "展开图：矩形，长 2πr、宽 h"
+                )
+                "cone-unfold" -> {
+                    val l = sqrt(p("r", 2.0) * p("r", 2.0) + p("h", 3.0) * p("h", 3.0))
+                    listOf(
+                        "侧面积 S = πrl = ${f2(PI * p("r", 2.0) * l)}　扇形圆心角 θ = ${f0(360 * p("r", 2.0) / l)}°",
+                        "展开图：扇形，半径 l、弧长 2πr"
+                    )
+                }
+                "sphere-section" -> listOf(
+                    "截面圆半径 r = √(R²−d²) = ${f2(sqrt(max(p("R", 3.0) * p("R", 3.0) - p("d", 1.0) * p("d", 1.0), 0.0)))}",
+                    "d = 0 时截面为大圆（半径 R）"
+                )
+                "prism-tri", "prism-hex" -> listOf(
+                    "体积 V = Sh = ${f2(V)}",
+                    "棱柱体积 = 底面积 × 高"
+                )
+                "pyramid-tri", "pyramid-quad" -> listOf(
+                    "体积 V = Sh/3 = ${f2(V)}",
+                    "棱锥体积是等底等高棱柱的三分之一"
+                )
+                else -> listOf(
+                    "体积 V = abh = ${f2(V)}　体对角线 = ${f2(sqrt(p("a", 3.0) * p("a", 3.0) + p("b", 3.0) * p("b", 3.0) + p("h", 2.0) * p("h", 2.0)))}",
+                    "外接球球心为体对角线中点"
+                )
+            }
+        }
+        "mol3d" -> {
+            val formula = model.data.note ?: model.id
+            listOf(
+                "分子式：$formula　原子数 ${model.data.atoms.size}　化学键 ${model.data.bonds.size} 条",
+                "球棍模型：球 = 原子（CPK 配色），棍 = 共价键（双键/三键为平行双棍/三棍）"
+            )
+        }
+        "circuit3d" -> when (shape) {
+            "parallel" -> {
+                val res = True3DMath.parallelReadouts(p("U", 6.0), p("R1", 5.0), p("R2", 10.0))
+                listOf(
+                    "干路电流 I = ${f2(res.I)}A　I₁ = ${f2(res.I1)}A　I₂ = ${f2(res.I2)}A",
+                    "并联：各支路电压相等，干路电流 = 各支路电流之和"
+                )
+            }
+            "ohm" -> {
+                val res = True3DMath.ohmReadouts(p("U", 6.0), p("R", 10.0), p("Rh", 5.0))
+                listOf(
+                    "电流 I = U/(R+R_h) = ${f2(res.I)}A　电压表示数 V = IR = ${f2(res.V)}V",
+                    "滑动变阻器滑片右移 → 接入电阻变小 → 电流变大"
+                )
+            }
+            "capacitor" -> {
+                val res = True3DMath.capacitor(p("C", 100.0), p("U", 6.0))
+                listOf(
+                    "电荷量 Q = CU = ${f0(res.Q)}μC　储能 E = ½CU² = ${f2(res.eMJ)}mJ",
+                    "充电：极板间电场建立；放电：电荷中和，电流反向"
+                )
+            }
+            "transformer" -> {
+                val U2 = True3DMath.transformerU2(p("U1", 110.0), p("N1", 200.0), p("N2", 400.0))
+                listOf(
+                    "副边电压 U₂ = U₁N₂/N₁ = ${f0(U2)}V（N₁ = ${f0(p("N1", 200.0))}，N₂ = ${f0(p("N2", 400.0))}）",
+                    "理想变压器：U₁/U₂ = N₁/N₂，功率不变（P₁ = P₂）"
+                )
+            }
+            "ac" -> {
+                val em = p("Em", 220.0)
+                listOf(
+                    "电动势峰值 E_m = ${f0(em)}V　有效值 E = E_m/√2 = ${f0(True3DMath.acEff(em))}V",
+                    "线圈匀速转动：e = E_m sin ωt，频率 f = ${f0(p("f", 50.0))}Hz"
+                )
+            }
+            "power" -> {
+                val res = True3DMath.power(p("U", 12.0), p("R", 10.0))
+                listOf(
+                    "电功率 P = U²/R = ${f2(res.P)}W　电流 I = U/R = ${f2(res.I)}A",
+                    "灯泡越亮，实际功率越大（亮度 ∝ P）"
+                )
+            }
+            "current" -> listOf(
+                "电流 I = U/R = ${f2(p("U", 6.0) / p("R", 10.0))}A",
+                "电流表串联在电路中，示数即电路电流"
+            )
+            else -> {
+                val res = True3DMath.seriesReadouts(p("U", 6.0), p("R1", 5.0), p("R2", 10.0))
+                listOf(
+                    "电流 I = ${f2(res.I)}A　U₁ = ${f2(res.V1)}V　U₂ = ${f2(res.V2)}V",
+                    "串联：电流处处相等，总电压 = 各部分电压之和"
+                )
+            }
+        }
+        "lens3d" -> when (shape) {
+            "refraction" -> {
+                val refr = True3DMath.refraction(p("theta", 30.0), p("n", 1.5))
+                listOf(
+                    "入射角 θ₁ = ${f0(p("theta", 30.0))}°　折射角 θ₂ = ${f1(refr.theta2Deg)}°　临界角 C = ${f1(refr.critDeg)}°",
+                    "折射定律：sinθ₁/sinθ₂ = n（n = ${fg(p("n", 1.5))}）"
+                )
+            }
+            "lens" -> {
+                val img = True3DMath.convexImage(p("f", 10.0), p("u", 30.0))
+                listOf(
+                    "像距 v = ${f1(img.v)}cm　放大率 m = ${f2(img.m)}（u = ${f0(p("u", 30.0))}cm，f = ${f0(p("f", 10.0))}cm）",
+                    "1/f = 1/u + 1/v；u > 2f 时成倒立缩小实像"
+                )
+            }
+            "reflection" -> listOf(
+                "入射角 = 反射角 = ${f0(p("theta", 45.0))}°",
+                "反射定律：入射光线、反射光线、法线在同一平面内，入射角 = 反射角"
+            )
+            "total-reflection" -> {
+                val refr = True3DMath.refraction(p("theta", 50.0), p("n", 1.5))
+                listOf(
+                    "入射角 θ = ${f0(p("theta", 50.0))}°　临界角 C = ${f1(refr.critDeg)}°（n = ${fg(p("n", 1.5))}）",
+                    if (p("theta", 50.0) >= refr.critDeg) "θ ≥ C：发生全反射，光全部回到玻璃一侧" else "θ < C：发生折射，折射角 ${f1(refr.theta2Deg)}°"
+                )
+            }
+            "photoelectric" -> {
+                val ek = max(0.0, True3DMath.photoEk(p("nu", 8.0), p("W", 2.0)))
+                listOf(
+                    "最大初动能 E_k = hν − W₀ = ${f2(ek)}eV（ν = ${fg(p("nu", 8.0))}×10¹⁴Hz，W₀ = ${fg(p("W", 2.0))}eV）",
+                    if (ek > 0) "hν > W₀：光电子逸出" else "hν ≤ W₀：无光电子逸出（低于极限频率）"
+                )
+            }
+            else -> {
+                val img = True3DMath.concaveImage(p("f", 10.0), p("u", 20.0))
+                listOf(
+                    "像距 v = ${f1(img.v)}cm　放大率 m = ${f2(img.m)}（虚像，正立缩小）",
+                    "凹透镜：1/f = 1/u + 1/v（f 取负值），像恒为正立缩小虚像"
+                )
+            }
+        }
+        "efield3d" -> if (shape == "efield-lines") {
+            val e = True3DMath.pointE(kotlin.math.abs(p("Q", 2.0)), p("r", 1.0))
+            listOf(
+                "点电荷 Q = ${fg(p("Q", 2.0))}μC　r = ${fg(p("r", 1.0))}m 处 E = ${f1(e)}kV/m",
+                if (p("Q", 2.0) >= 0) "正电荷：电场线向外辐射" else "负电荷：电场线向内汇聚"
+            )
+        } else {
+            listOf(
+                "场强 E = ${f1(True3DMath.pointE(p("Q", 2.0), p("r", 1.0)))}kV/m（Q = ${fg(p("Q", 2.0))}μC，r = ${fg(p("r", 1.0))}m）",
+                "E = kQ/r²，方向沿径向（正电荷向外）"
+            )
+        }
+        else -> model.params.map { "${it.label}=${"%.2f".format(params[it.k] ?: it.def)}" }
     }
 }
 

@@ -89,6 +89,26 @@
 - 地理除外：**16** 个，保留 2D，不计入真 3D 目标
 - 模型总数：**185** 个（172 既有 + 13 Batch 1；Batch 2 是替换，不新增总数）
 
+## v9.5 Lane 2 计数修正（2026-12-11）
+
+- **目标总量由 209 修正为 185**：净新增由 40 修正为 **16**（物理 3、数学 0、化学 11、
+  生物 2）。数化生逐项复核发现旧 40 口径把大量待新增项重复计数——物理 11、数学 12、
+  化学 3、生物 8 个待新增项经逐项对照均已并入既有模型（见 MATH/CHEMISTRY/BIOLOGY-
+  REFERENCE-REVIEW.md 的去重/合并方案），不再单独立项。既有 2D 待迁移 156 与
+  Batch 1 的 13 不变：156 + 13 + 16 = **185**。
+- **真 3D 已完成：89/185**（Batch 1 的 13 + Batch 2 的 10 + Batch 3 的 35 +
+  Batch 4 的 31）。Batch 3：物理 35（P1 返工 21 + 需补参照迁移 11 + 新立项 3，
+  其中电磁感应追加楞次定律第 5 步计入 Batch 2）；Batch 4：数学立体几何 15 + 化学
+  共价分子 16。物理 47/47 全部完成。
+- 剩余 **96** 个（89 + 96 = 185）：数学坐标类 50 + 化学 17（离子化合物晶格 7 +
+  反应装置 10）+ 生物 16 + 净新增化学 11 + 净新增生物 2。
+- 模型总数：**187** 个（Batch 3 新立项 3 个：单摆/双缝干涉/碰撞系列；数学
+  `math-func-cos-type` 与 `math-func-comp-cos` 重复，已删 1 个；其余均为替换既有
+  2D 条目，同 id，旧条目已从 demo-physics.json / demo-math.json / demo-chem.json
+  删除）。demo-physics.json 已清空（0 条，32 条旧 2D 全部由 Batch 3 替换）；
+  demo-math.json 65→49；demo-chem.json 33→17；demo-bio.json 16、demo-geo.json 16 未动。
+- 详见报告 V95-LANE2-REPORT.md。
+
 ## 演示空间样板对照（zhen-3dmo-xing-xiao-guo-yan-shi）
 
 演示空间已产出，可玩样板 **6 组场景 / 7 个模型**（Three.js，本地 three.min.js）：
