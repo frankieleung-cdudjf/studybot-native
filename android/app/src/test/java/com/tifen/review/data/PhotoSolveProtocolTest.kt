@@ -14,6 +14,8 @@ import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
+import java.io.IOException
+import java.net.SocketTimeoutException
 
 class PhotoSolveProtocolTest {
 
@@ -140,7 +142,36 @@ class PhotoSolveProtocolTest {
     fun mapHttpError_otherKeepsStatusAndServerMessage() {
         val body = """{"error":{"message":"model overloaded"}}"""
         val e = PhotoSolveProtocol.mapHttpError(500, body, "DeepSeek")
+        // v9.14：默认分支统一为 "HTTP $status：$serverMsg"，状态码与服务端信息须同时保留。
+        assertTrue(e.message!!.contains("500"))
         assertTrue(e.message!!.contains("model overloaded"))
+    }
+
+    @Test
+    fun mapHttpError_403KeepsStatusAndServerMessage() {
+        val body = """{"error":{"message":"insufficient permissions"}}"""
+        val e = PhotoSolveProtocol.mapHttpError(403, body, "DeepSeek")
+        assertTrue(e.message!!.contains("403"))
+        assertTrue(e.message!!.contains("insufficient permissions"))
+    }
+
+    @Test
+    fun classifyIOException_socketTimeoutIsTimeout() {
+        val e = PhotoSolveProtocol.classifyIOException(SocketTimeoutException("Read timed out"))
+        assertTrue(e.message!!.contains("超时"))
+    }
+
+    @Test
+    fun classifyIOException_plainIOExceptionWithTimeoutMessageIsTimeout() {
+        val e = PhotoSolveProtocol.classifyIOException(IOException("Read timed out"))
+        assertTrue(e.message!!.contains("超时"))
+    }
+
+    @Test
+    fun classifyIOException_otherIOExceptionIsNetworkError() {
+        val e = PhotoSolveProtocol.classifyIOException(IOException("Connection reset by peer"))
+        assertTrue(e.message!!.contains("网络连接失败"))
+        assertFalse(e.message!!.contains("超时"))
     }
 
     @Test

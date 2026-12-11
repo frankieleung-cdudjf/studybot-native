@@ -24,6 +24,8 @@ import kotlinx.serialization.json.jsonPrimitive
 import kotlinx.serialization.json.put
 import kotlinx.serialization.json.putJsonArray
 import kotlinx.serialization.json.putJsonObject
+import java.io.IOException
+import java.io.InterruptedIOException
 
 @Serializable
 data class PhotoSolveResult(
@@ -238,14 +240,18 @@ object PhotoSolveProtocol {
             else PhotoSolveException(
                 "模型不存在（接口返回 404）。请检查设置里的“模型 / 接入点”是否填错，或恢复默认值后重试。")
             else -> {
-                val detail = try {
+                // v9.14：默认分支统一为 "HTTP $status：$serverMsg"，状态码与服务端信息
+                // 同时保留；旧版有服务端信息时只剩 message，丢了状态码
+                //（500 + "model overloaded" 验不出 500）。无服务端信息时只剩 "HTTP $status"。
+                val serverMsg = try {
                     body?.let {
                         Json.parseToJsonElement(it).jsonObject["error"]
                             ?.jsonObject?.get("message")?.jsonPrimitive?.contentOrNull
                     }
                 } catch (_: Exception) {
                     null
-                } ?: "HTTP $status"
+                }?.takeIf { it.isNotBlank() }
+                val detail = if (serverMsg != null) "HTTP $status：$serverMsg" else "HTTP $status"
                 PhotoSolveException("接口返回异常：$detail。请重试；多次出现请检查 Key 与模型设置。")
             }
         }
@@ -259,6 +265,18 @@ object PhotoSolveProtocol {
 
     fun networkError(detail: String): PhotoSolveException =
         PhotoSolveException("网络连接失败：$detail。请检查网络后重试。")
+
+    /** v9.14：IOException 分类（纯函数，可 JVM 单测）。SocketTimeoutException 是
+     * InterruptedIOException 的子类；另有超时以普通 IOException + message 含
+     * "timeout" / "timed out" 出现（如 "Read timed out" 被包一层后），一律按超时处理；
+     * 其余 IOException 按网络错误处理。 */
+    fun classifyIOException(e: IOException): PhotoSolveException {
+        if (e is InterruptedIOException) return timeoutError()
+        val msg = e.message.orEmpty()
+        if (msg.contains("timeout", ignoreCase = true)
+            || msg.contains("timed out", ignoreCase = true)) return timeoutError()
+        return networkError(msg.ifEmpty { "未知网络错误" })
+    }
 
     fun timeoutError(): PhotoSolveException =
         PhotoSolveException("请求超时（60 秒无响应）。请检查网络后重试。")
