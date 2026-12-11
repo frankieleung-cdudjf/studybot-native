@@ -103,12 +103,241 @@ enum True3D {
         return (x, Rs, rIn)
     }
 
-    /// 小球 + 光滑圆槽：共同速度、最大高度、是否冲出槽口
+    /// 小球 + 光滑圆槽：共同速度、最大高度、是否冲出槽口（解析锚点）
     static func grooveReadouts(v0: Double, m: Double, M: Double, Rg: Double)
         -> (V1: Double, hMax: Double, leavesGroove: Bool) {
         let V1 = m * v0 / (m + M)
         let hMax = v0 * v0 / (2 * g) * M / (m + M)
         return (V1, hMax, hMax >= Rg)
+    }
+
+    // MARK: 圆槽真实约束动力学（v94-groove；与校验脚本 groove-verify.py 同一套算法）
+    //
+    // 几何（地面系，米）：弧半径 R，弧底 B 地面坐标 S，圆心 C=(S, R)；
+    // 球在弧上用角 φ（φ=0 弧底，φ=90° 弧口，弧口切线竖直）：
+    //   球心 x = S + R·sinφ，y = R·(1−cosφ)。
+    // 水平动量守恒：V = (m·v₀ − m·R·cosφ·φ̇)/(m+M)。
+    // 弧面约束拉格朗日方程：
+    //   φ̈ = [ −(m/(m+M))·sinφ·cosφ·φ̇² − (g/R)·sinφ ] / [ 1 − (m/(m+M))·cos²φ ]。
+    // RK4（dt=0.0005 s）积弧面段；离口后抛体用解析解（飞行时长 T=2·v_y/g，
+    // 落回点恰好在弧口）；最高点定格 0.4 s、末段 0.9 s。
+    // 质点模型：球心在半径 R 的弧上；渲染时球心沿同一 φ 向圆心偏置球半径
+    // rb=0.12 m（水平段渲染 y=rb），使球面贴合轨道，锚点数值不受影响。
+    static let grooveDt = 0.0005
+    static let grooveBallR = 0.12
+    static let grooveX0 = -2.2
+
+    struct GrooveSample {
+        var t: Double
+        var bx: Double; var by: Double   // 球心（质点模型，水平段 y=0）
+        var vx: Double; var vy: Double
+        var s: Double                    // 弧底 B 的地面坐标（滑块位置）
+        var V: Double                    // 滑块速度
+        var phi: Double                  // 在弧上时为角 φ（弧度），否则 −1
+        var phase: Int                   // 0 接近 / 1 弧面 / 2 最高点定格 / 3 空中 / 4 分离后
+    }
+
+    struct GrooveTimeline {
+        var samples: [GrooveSample]
+        var duration: Double
+        var hasExit: Bool
+        var stageStarts: [Double]        // 8 个边界（秒）：7 阶段 + 终点
+        var v1: Double                   // 共速 m·v₀/(m+M)
+        var hMax: Double
+        var vyExit: Double               // 离口竖直速度（无离口时为 0）
+        var apexY: Double                // 空中最高点高度（无离口时为 0）
+        var vxFinal: Double; var vFinal: Double
+        var tContact: Double; var tTurn: Double?
+        var tExit: Double?; var tApex: Double?; var tReentry: Double?; var tSep: Double
+
+        /// 线性插值取任意时刻的状态（progress 驱动渲染与读数）。
+        func state(at time: Double) -> GrooveSample {
+            guard !samples.isEmpty else {
+                return GrooveSample(t: 0, bx: True3D.grooveX0, by: 0, vx: 0, vy: 0,
+                                    s: 0, V: 0, phi: -1, phase: 0)
+            }
+            let t = min(max(time, 0), duration)
+            var lo = 0, hi = samples.count - 1
+            while lo < hi {
+                let mid = (lo + hi + 1) / 2
+                if samples[mid].t <= t { lo = mid } else { hi = mid - 1 }
+            }
+            let a = samples[lo]
+            guard lo + 1 < samples.count else { return a }
+            let b = samples[lo + 1]
+            let span = b.t - a.t
+            guard span > 1e-12 else { return a }
+            let f = (t - a.t) / span
+            func lerp(_ x: Double, _ y: Double) -> Double { x + (y - x) * f }
+            return GrooveSample(
+                t: t, bx: lerp(a.bx, b.bx), by: lerp(a.by, b.by),
+                vx: lerp(a.vx, b.vx), vy: lerp(a.vy, b.vy),
+                s: lerp(a.s, b.s), V: lerp(a.V, b.V),
+                phi: (a.phi >= 0 && b.phi >= 0) ? lerp(a.phi, b.phi) : a.phi,
+                phase: a.phase)
+        }
+
+        /// 当前阶段下标 0...6（阶段名见 JSON data.phases）。
+        func stageIndex(at time: Double) -> Int {
+            let t = min(max(time, 0), duration)
+            for i in 0..<7 where t < stageStarts[i + 1] { return i }
+            return 6
+        }
+    }
+
+    private static var grooveCacheKey = ""
+    private static var grooveCache: GrooveTimeline?
+
+    /// 弧面约束角加速度（与 groove-verify.py 的 phiddot 逐行对应）。
+    static func groovePhiDotDot(phi: Double, phidot: Double, m: Double, M: Double,
+                                R: Double) -> Double {
+        let mu = m / (m + M)
+        let num = -mu * sin(phi) * cos(phi) * phidot * phidot - (g / R) * sin(phi)
+        let den = 1 - mu * cos(phi) * cos(phi)
+        return num / den
+    }
+
+    /// 动量守恒给出的滑块速度。
+    static func grooveV(phi: Double, phidot: Double, v0: Double, m: Double, M: Double,
+                        R: Double) -> Double {
+        (m * v0 - m * R * cos(phi) * phidot) / (m + M)
+    }
+
+    /// 全过程时间线（参数变化时重算；同一参数缓存一次）。
+    static func grooveTimeline(v0: Double, m: Double, M: Double, Rg: Double) -> GrooveTimeline {
+        let key = "\(v0)/\(m)/\(M)/\(Rg)"
+        if key == grooveCacheKey, let cached = grooveCache { return cached }
+        let R = Rg
+        let dt = grooveDt
+        let ro = grooveReadouts(v0: v0, m: m, M: M, Rg: Rg)
+        var samples: [GrooveSample] = []
+        var t = 0.0
+        // ---- 阶段 A：水平接近 ----
+        var bx = grooveX0, by = 0.0
+        var S = 0.0
+        while bx < S {
+            samples.append(GrooveSample(t: t, bx: bx, by: by, vx: v0, vy: 0, s: S, V: 0,
+                                        phi: -1, phase: 0))
+            bx += v0 * dt
+            t += dt
+        }
+        let tContact = t
+        // ---- 阶段 B/C：弧面 + 抛体 ----
+        var phi = 0.0, phidot = v0 / R
+        var exited = false
+        var tTurn: Double? = nil
+        var tExit: Double? = nil, tApex: Double? = nil, tReentry: Double? = nil
+        var vyExit = 0.0, apexY = 0.0
+        var vxFinal = 0.0, vFinal = 0.0, tSep = 0.0
+        outer: while true {
+            func deriv(_ ph: Double, _ pd: Double) -> (Double, Double, Double) {
+                (pd, groovePhiDotDot(phi: ph, phidot: pd, m: m, M: M, R: R),
+                 grooveV(phi: ph, phidot: pd, v0: v0, m: m, M: M, R: R))
+            }
+            let k1 = deriv(phi, phidot)
+            let k2 = deriv(phi + 0.5 * dt * k1.0, phidot + 0.5 * dt * k1.1)
+            let k3 = deriv(phi + 0.5 * dt * k2.0, phidot + 0.5 * dt * k2.1)
+            let k4 = deriv(phi + dt * k3.0, phidot + dt * k3.1)
+            let phiN = phi + dt / 6 * (k1.0 + 2 * k2.0 + 2 * k3.0 + k4.0)
+            let phidotN = phidot + dt / 6 * (k1.1 + 2 * k2.1 + 2 * k3.1 + k4.1)
+            let sN = S + dt / 6 * (k1.2 + 2 * k2.2 + 2 * k3.2 + k4.2)
+            let prevPhidot = phidot
+            phi = phiN; phidot = phidotN; S = sN
+            t += dt
+            // 事件边界处先钳制 φ 再算 V（离口时 V 精确等于共速值）。
+            if phi >= Double.pi / 2 && phidot > 0 { phi = Double.pi / 2 }
+            if phi <= 0 && phidot < 0 { phi = 0 }
+            let V = grooveV(phi: phi, phidot: phidot, v0: v0, m: m, M: M, R: R)
+            bx = S + R * sin(phi)
+            by = R * (1 - cos(phi))
+            let vx = V + R * cos(phi) * phidot
+            let vy = R * sin(phi) * phidot
+            samples.append(GrooveSample(t: t, bx: bx, by: by, vx: vx, vy: vy, s: S, V: V,
+                                        phi: phi, phase: 1))
+            // 转向（最高点，不离口）：定格 0.4 s 后继续下滑
+            if !exited && prevPhidot > 0 && phidot <= 0 {
+                tTurn = t
+                let dwellSteps = Int(0.4 / dt)
+                for _ in 0..<dwellSteps {
+                    t += dt
+                    samples.append(GrooveSample(t: t, bx: bx, by: by, vx: vx, vy: vy, s: S,
+                                                V: V, phi: phi, phase: 2))
+                }
+            }
+            // 离口：抛体解析解
+            if phi >= Double.pi / 2 && phidot > 0 {
+                tExit = t
+                vyExit = R * phidot
+                exited = true
+                let vxF = V, vyF = vyExit
+                let bxExit = bx, sExit = S
+                let tauEnd = 2 * vyF / g
+                var tau = 0.0
+                while true {
+                    tau = min(tau + dt, tauEnd)
+                    t += dt
+                    let vyNow = vyF - g * tau
+                    bx = bxExit + vxF * tau
+                    by = R + vyF * tau - 0.5 * g * tau * tau
+                    S = sExit + V * tau
+                    if tApex == nil && vyNow <= 0 {
+                        tApex = t
+                        apexY = by
+                    }
+                    samples.append(GrooveSample(t: t, bx: bx, by: by, vx: vxF, vy: vyNow,
+                                                s: S, V: V, phi: -1, phase: 3))
+                    if tau >= tauEnd { break }
+                }
+                tReentry = t
+                phi = Double.pi / 2
+                phidot = -vyF / R
+                continue
+            }
+            // 回到底部：分离
+            if exited || tTurn != nil {
+                if phi <= 0 && phidot < 0 {
+                    vxFinal = V + R * phidot
+                    vFinal = V
+                    tSep = t
+                    break outer
+                }
+            }
+        }
+        // ---- 阶段 D：分离后各自匀速 0.9 s ----
+        let tEnd = tSep + 0.9
+        while t < tEnd {
+            bx += vxFinal * dt
+            S += vFinal * dt
+            t += dt
+            samples.append(GrooveSample(t: t, bx: bx, by: 0, vx: vxFinal, vy: 0, s: S,
+                                        V: vFinal, phi: -1, phase: 4))
+        }
+        let duration = t
+        let stageStarts: [Double]
+        if exited {
+            stageStarts = [0, tContact, tExit ?? 0, (tExit ?? 0) + 0.12, tApex ?? 0,
+                           tReentry ?? 0, tSep, duration]
+        } else {
+            let turn = tTurn ?? tContact
+            stageStarts = [0, tContact, turn, turn + 0.4, turn + 0.4, turn + 0.4, tSep, duration]
+        }
+        let timeline = GrooveTimeline(
+            samples: samples, duration: duration, hasExit: exited,
+            stageStarts: stageStarts, v1: ro.V1, hMax: ro.hMax, vyExit: vyExit, apexY: apexY,
+            vxFinal: vxFinal, vFinal: vFinal, tContact: tContact, tTurn: tTurn,
+            tExit: tExit, tApex: tApex, tReentry: tReentry, tSep: tSep)
+        grooveCacheKey = key
+        grooveCache = timeline
+        return timeline
+    }
+
+    /// 渲染用球心（球面贴合轨道的偏置；phi<0 时为水平段，y=球半径）。
+    static func grooveRenderBall(_ sample: GrooveSample, R: Double) -> (x: Double, y: Double) {
+        if sample.phi >= 0 {
+            let r = R - grooveBallR
+            return (sample.s + r * sin(sample.phi), R - r * cos(sample.phi))
+        }
+        return (sample.bx, grooveBallR)
     }
 
     /// 有丝分裂：时期 →（染色体数，染色单体数，DNA 含量）
@@ -270,6 +499,16 @@ struct True3DSceneView: UIViewRepresentable {
         context.coordinator.content = content
         context.coordinator.solidCenter = center
         scene.rootNode.addChildNode(content)
+        // 圆槽场景取景（只在切入该场景时调一次，不干扰用户手动旋转）：
+        // 平台横跨 x −4.2…3.4、空中最高点约 2.5 m，默认相机装不下。
+        let sceneKey = model.id + (model.data.scene ?? "")
+        if context.coordinator.sceneKey != sceneKey {
+            context.coordinator.sceneKey = sceneKey
+            if model.data.scene == "groove3d" {
+                context.coordinator.cameraNode?.position = SCNVector3(6.2, 3.8, 8.6)
+                context.coordinator.cameraNode?.look(at: SCNVector3(0.1, 1.0, 0))
+            }
+        }
         // 注册立体棱（name == "edge"）：Coordinator 每帧按相机位置切换虚实
         content.enumerateChildNodes { node, _ in
             if node.name == "edge" {
@@ -630,47 +869,152 @@ struct True3DSceneView: UIViewRepresentable {
         return g
     }
 
-    // ---- 小球 + 光滑圆槽：圆弧槽 + 小球（进程驱动上下）+ 槽体反冲 ----
+    // ---- 小球 + 光滑圆槽（v94-groove 重做）：实心四分之一圆弧滑块 + 标尺平台 ----
+    // 参照：抖音 @物理模型可视化《小球与弧面滑块》。
+    // 旧实现是悬空蓝色 U 形管（小球串拼成的圆弧、无实体滑块、无平台标尺），已废弃。
+    // 新实现：时间线由真实约束动力学数值积分算出（True3D.grooveTimeline），
+    // 场景只做渲染——滑块为实心挤出体（圆弧面 + 竖直背板 + 底座滑轨线），
+    // 青绿色实体 + 金色弧边 + 深色背板 + 螺钉 + 侧面 M；铜色小球；金色发光轨迹留痕。
     private func buildGroove() -> SCNNode {
         let g = SCNNode()
-        let v0 = p("v0", 5), m = p("m", 1), M = p("M", 2), Rg = p("Rg", 1)
-        let ro = True3D.grooveReadouts(v0: v0, m: m, M: M, Rg: Rg)
-        let prog = p("prog", 50) / 100
-        let s: CGFloat = 1.2
-        // 地面
-        let ground = boxNode(7, 0.12, 2.4, color: UIColor(red: 0.14, green: 0.18, blue: 0.21, alpha: 1))
-        ground.position = SCNVector3(0, -0.06, 0)
+        let v0 = p("v0", 8), m = p("m", 1), M = p("M", 3), Rg = p("Rg", 1)
+        let tl = True3D.grooveTimeline(v0: v0, m: m, M: M, Rg: Rg)
+        let R = Rg
+        let time = progress * tl.duration
+        let st = tl.state(at: time)
+        let stage = tl.stageIndex(at: time)
+        let rb = True3D.grooveBallR
+        let teal = UIColor(red: 0.13, green: 0.62, blue: 0.60, alpha: 1)   // 青绿实体
+        let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)     // 金色包边 / 轨迹
+        let darkPlate = UIColor(red: 0.10, green: 0.16, blue: 0.22, alpha: 1)
+        let copper = UIColor(red: 0.85, green: 0.55, blue: 0.25, alpha: 1) // 铜色小球
+        let pink = UIColor(red: 1, green: 0.55, blue: 0.75, alpha: 1)     // 滑块速度标签
+        let s = Float(st.s)
+
+        // ---- 光滑水平平台（带标尺刻度、初始位置标记）----
+        let ground = boxNode(7.6, 0.12, 2.6, color: UIColor(red: 0.16, green: 0.22, blue: 0.26, alpha: 1))
+        ground.position = SCNVector3(-0.4, -0.06, 0)
         g.addChildNode(ground)
-        // 圆槽：四分之一圆弧轨道（圆心在 (0, Rg·s)，从槽底到槽口 90°）
-        // SCNTorus 只有整圆，做不出四分之一弧，故用沿弧线排布的小球串表示轨道。
-        let recoil = Float(-0.4 * (m / (m + M)) * sin(Double.pi * prog))
-        for i in 0...24 {
-            let a = Double(i) / 24 * Double.pi / 2
-            let bead = sphereNode(r: 0.06,
-                                  color: UIColor(red: 0.11, green: 0.60, blue: 0.67, alpha: 1))
-            bead.position = SCNVector3(recoil + Float(Rg * s) * Float(sin(a)),
-                                       Float(Rg * s) * Float(1 - cos(a)) + 0.06, 0)
-            g.addChildNode(bead)
+        let ruler = boxNode(7.0, 0.015, 0.16, color: UIColor(red: 0.05, green: 0.08, blue: 0.11, alpha: 1))
+        ruler.position = SCNVector3(-0.4, 0.008, 1.08)
+        g.addChildNode(ruler)
+        for k in 0...14 {
+            let tick = boxNode(0.02, 0.02, 0.10, color: .white)
+            tick.position = SCNVector3(Float(-3.4 + Double(k) * 0.5), 0.02, 1.08)
+            g.addChildNode(tick)
         }
-        // 小球：沿圆弧上下，θ = θmax·sin(π·进程)
-        let thetaMax = ro.leavesGroove ? Double.pi / 2 : acos(max(-1, min(1, 1 - ro.hMax / Rg)))
-        let theta = thetaMax * sin(Double.pi * prog)
-        let ballR: CGFloat = 0.22
-        let bx = recoil + Float(Rg * s) * Float(sin(theta))
-        let by = Float(Rg * s) * Float(1 - cos(theta)) + Float(ballR)
-        let ball = sphereNode(r: ballR, color: UIColor(red: 1, green: 0.36, blue: 0.36, alpha: 1))
-        ball.position = SCNVector3(bx, by, 0)
+        for k in 0...5 { // 米数：0 对准小球初始位置
+            let num = labelNode("\(k)", size: 0.11, color: .lightGray)
+            num.position = SCNVector3(Float(True3D.grooveX0 + Double(k)) - 0.04, 0.03, 1.24)
+            g.addChildNode(num)
+        }
+        // 初始位置标记
+        g.addChildNode(rodNode(from: SCNVector3(Float(True3D.grooveX0), 0, 0.9),
+                               to: SCNVector3(Float(True3D.grooveX0), 0.35, 0.9),
+                               r: 0.015, color: .white))
+        let lStart = labelNode("初始位置", size: 0.12)
+        lStart.position = SCNVector3(Float(True3D.grooveX0) - 0.3, 0.42, 0.9)
+        g.addChildNode(lStart)
+        // 底座滑轨线（滑块沿此线滑动）
+        g.addChildNode(lineNode(points: [SCNVector3(-0.15, 0.015, 0),
+                                         SCNVector3(Float(R) + 1.2, 0.015, 0)],
+                                color: UIColor(white: 1, alpha: 0.25)))
+        // 滑块位移（粉色线：初始弧底 → 当前弧底）
+        if st.s > 0.02 {
+            g.addChildNode(lineNode(points: [SCNVector3(0, 0.02, 0.95),
+                                             SCNVector3(s, 0.02, 0.95)], color: pink))
+        }
+
+        // ---- 实心滑块：四分之一圆弧凹面（凹面朝左上）+ 竖直背板 + 底座 ----
+        let block = SCNNode()
+        block.position = SCNVector3(s, 0, 0)
+        let path = UIBezierPath()
+        path.move(to: CGPoint(x: 0, y: 0))
+        for i in 0...16 {
+            let a = Double(i) / 16 * Double.pi / 2
+            path.addLine(to: CGPoint(x: R * sin(a), y: R * (1 - cos(a))))
+        }
+        path.addLine(to: CGPoint(x: R + 0.18, y: R))
+        path.addLine(to: CGPoint(x: R + 0.18, y: 0))
+        path.close()
+        let shape = SCNShape(path: path, extrusionDepth: 0.9)
+        shape.firstMaterial = mat(teal, roughness: 0.35, metalness: 0.15)
+        let shapeNode = SCNNode(geometry: shape)
+        shapeNode.position.z = -0.45
+        block.addChildNode(shapeNode)
+        // 顶部银色盖板
+        let cap = boxNode(0.26, 0.12, 0.94, color: UIColor(red: 0.75, green: 0.78, blue: 0.82, alpha: 1))
+        cap.position = SCNVector3(Float(R) + 0.08, Float(R) + 0.06, 0)
+        block.addChildNode(cap)
+        // 竖直背板（深色，带螺钉）
+        let plate = boxNode(0.14, CGFloat(R) - 0.1, 0.04, color: darkPlate)
+        plate.position = SCNVector3(Float(R) + 0.10, Float(R) / 2, 0.47)
+        block.addChildNode(plate)
+        for fy in [0.25, 0.5, 0.75] {
+            let screw = cylinderNode(r: 0.035, h: 0.03, color: UIColor(white: 0.6, alpha: 1))
+            screw.position = SCNVector3(Float(R) + 0.10, Float(R * fy), 0.50)
+            screw.eulerAngles = SCNVector3(Float.pi / 2, 0, 0)
+            block.addChildNode(screw)
+        }
+        // 侧面大写 M
+        let lm = labelNode("M", size: 0.22, color: .white)
+        lm.position = SCNVector3(Float(R) * 0.42, Float(R) * 0.30, 0.47)
+        block.addChildNode(lm)
+        // 金色弧边包边
+        for i in 0...16 {
+            let a = Double(i) / 16 * Double.pi / 2
+            let bead = sphereNode(r: 0.03, color: gold)
+            bead.position = SCNVector3(Float((R + 0.02) * sin(a)),
+                                       Float(R - (R + 0.02) * cos(a)), 0.47)
+            block.addChildNode(bead)
+        }
+        g.addChildNode(block)
+
+        // ---- 铜色小球（球面贴合轨道的偏置渲染位置）----
+        let (renderX, renderY) = True3D.grooveRenderBall(st, R: R)
+        let ball = sphereNode(r: CGFloat(rb), color: copper)
+        ball.geometry?.firstMaterial?.metalness.contents = 0.7
+        ball.geometry?.firstMaterial?.roughness.contents = 0.25
+        ball.position = SCNVector3(Float(renderX), Float(renderY), 0)
         g.addChildNode(ball)
-        let lb = labelNode("小球 m=\(String(format: "%.1f", m))kg")
-        lb.position = SCNVector3(bx + 0.3, by + 0.3, 0)
+
+        // ---- 金色发光轨迹（球心对地轨迹，全程留痕）----
+        let idx = min(max(Int(time / True3D.grooveDt), 0), tl.samples.count - 1)
+        var trailPts: [SCNVector3] = []
+        for i in stride(from: 0, through: idx, by: 3) {
+            let smp = tl.samples[i]
+            let (tx, ty) = True3D.grooveRenderBall(smp, R: R)
+            trailPts.append(SCNVector3(Float(tx), Float(ty), 0))
+        }
+        if trailPts.count >= 2 {
+            g.addChildNode(lineNode(points: trailPts, color: gold))
+        }
+        // 空中最高点标记（飞出后）
+        if tl.hasExit, let tApex = tl.tApex, time >= tApex,
+           let apex = tl.samples.first(where: { $0.phase == 3 && $0.vy <= 0 }) {
+            let mark = sphereNode(r: 0.07, color: .white)
+            mark.position = SCNVector3(Float(apex.bx), Float(apex.by + rb), 0)
+            g.addChildNode(mark)
+            let la = labelNode("空中最高点 \(String(format: "%.2f", tl.apexY)) m", size: 0.13)
+            la.position = SCNVector3(Float(apex.bx) + 0.15, Float(apex.by + rb) + 0.3, 0)
+            g.addChildNode(la)
+        }
+
+        // ---- 实时速度标签（跟随运动）+ 右上角常驻初速度 ----
+        let lb = labelNode("小球 vₓ \(String(format: "%+.2f", st.vx)) m/s", size: 0.13)
+        lb.position = SCNVector3(Float(renderX) + 0.3, Float(renderY) + 0.35, 0)
         g.addChildNode(lb)
-        let lg = labelNode("圆槽 M=\(String(format: "%.1f", M))kg  h_max=\(String(format: "%.2f", ro.hMax))m")
-        lg.position = SCNVector3(-2.6, CGFloat(Rg) * s + 0.6, 0)
+        let lg = labelNode("滑块 V \(String(format: "%+.2f", st.V)) m/s", size: 0.13, color: pink)
+        lg.position = SCNVector3(s + Float(R) * 0.5, Float(R) + 0.75, 0)
         g.addChildNode(lg)
-        if ro.leavesGroove {
-            let lw = labelNode("⚠ h_max ≥ 槽半径，小球会冲出槽口")
-            lw.position = SCNVector3(-2.6, CGFloat(Rg) * s + 0.2, 0)
-            g.addChildNode(lw)
+        let lv0 = labelNode("小球初速度 \(String(format: "%.1f", v0)) m/s", size: 0.14, color: gold)
+        lv0.position = SCNVector3(2.3, 3.15, 0)
+        g.addChildNode(lv0)
+        // 共速提示（飞出瞬间 / 最高点定格）
+        if stage == 2 || stage == 3 {
+            let lc = labelNode("水平共速", size: 0.15, color: gold)
+            lc.position = SCNVector3(s + Float(R) + 0.25, Float(R) + 0.35, 0)
+            g.addChildNode(lc)
         }
         return g
     }
@@ -680,6 +1024,7 @@ struct True3DSceneView: UIViewRepresentable {
     class Coordinator: NSObject, SCNSceneRendererDelegate {
         var content: SCNNode?
         var cameraNode: SCNNode?
+        var sceneKey = ""
         /// （棱节点，棱中点相对立体中心的位置）：虚实判定用
         var edgeNodes: [(node: SCNNode, mid: SCNVector3)] = []
         var solidCenter = SCNVector3(0, 0.7, 0)
@@ -759,10 +1104,30 @@ struct True3DReadoutView: View {
                             ?? "内切球：无（须母线 l = R+r）"]
             }
         case "groove3d":
-            let ro = True3D.grooveReadouts(v0: p("v0", 5), m: p("m", 1), M: p("M", 2), Rg: p("Rg", 1))
-            return ["共同速度 V₁ = \(String(format: "%.2f", ro.V1)) m/s　系统动量 p = \(String(format: "%.2f", p("m", 1) * p("v0", 5))) kg·m/s",
-                    "最大高度 h_max = \(String(format: "%.2f", ro.hMax)) m（槽半径 \(String(format: "%.2f", p("Rg", 1))) m）"
-                        + (ro.leavesGroove ? "　⚠ 小球冲出槽口" : "")]
+            // v94-groove：时间线驱动的实时读数（与场景同一套数值积分结果）。
+            let tl = True3D.grooveTimeline(v0: p("v0", 8), m: p("m", 1), M: p("M", 3),
+                                           Rg: p("Rg", 1))
+            let time = progress * tl.duration
+            let st = tl.state(at: time)
+            let stage = tl.stageIndex(at: time)
+            let stageName = model.data.phases.map { $0[min(stage, $0.count - 1)] } ?? ""
+            var lines = [
+                "阶段 \(stage + 1)/7：\(stageName)",
+                "小球 vₓ = \(String(format: "%+.2f", st.vx)) m/s　v_y = \(String(format: "%+.2f", st.vy)) m/s　滑块 V = \(String(format: "%+.2f", st.V)) m/s",
+                "系统动量 p = \(String(format: "%.2f", p("m", 1) * st.vx + p("M", 3) * st.V)) kg·m/s（初动量 \(String(format: "%.2f", p("m", 1) * p("v0", 8)))，守恒）　滑块位移 Δx = \(String(format: "%.2f", st.s)) m",
+                "— 金色线：球心对地轨迹　— 粉色线：滑块位移",
+            ]
+            if stage == 2 || stage == 3 {
+                if tl.hasExit {
+                    lines.append("水平共速：小球水平速度 \(String(format: "%.2f", st.vx)) m/s / 滑块水平速度 \(String(format: "%.2f", st.V)) m/s / 水平速度相等，小球继续向上")
+                } else {
+                    lines.append("弧内最高点·共速：小球水平速度 \(String(format: "%.2f", st.vx)) m/s / 滑块水平速度 \(String(format: "%.2f", st.V)) m/s / 竖直速度为零，最大高度 \(String(format: "%.2f", tl.hMax)) m")
+                }
+            }
+            if progress >= 0.999 {
+                lines.append("完整对地轨迹·定格回看：末态小球 \(String(format: "%+.2f", tl.vxFinal)) m/s，滑块 \(String(format: "%+.2f", tl.vFinal)) m/s")
+            }
+            return lines
         case "mitosis3d":
             let m = True3D.mitosisReadouts(phase: Int(p("phase", 2)))
             return ["染色体 \(m.chromosomes) 条　染色单体 \(m.chromatids) 条　DNA \(m.dna)",
@@ -814,6 +1179,63 @@ struct True3DFieldNumberFields: View {
             for (key, _) in keys {
                 if Double(texts[key] ?? "") != newParams[key] {
                     texts[key] = String(format: "%g", newParams[key] ?? 0)
+                }
+            }
+        }
+    }
+}
+
+// MARK: - 圆槽分阶段控制（v94-groove）：初速度预设 + 阶段跳转
+
+struct GrooveStageControls: View {
+    var model: DemoModel
+    @Binding var params: [String: Double]
+    @Binding var progress: Double
+    @Binding var playing: Bool
+
+    private func timeline() -> True3D.GrooveTimeline {
+        True3D.grooveTimeline(v0: params["v0"] ?? 8, m: params["m"] ?? 1,
+                              M: params["M"] ?? 3, Rg: params["Rg"] ?? 1)
+    }
+
+    var body: some View {
+        let tl = timeline()
+        let stages = Array((model.data.phases ?? []).prefix(7))
+        let current = tl.stageIndex(at: progress * tl.duration)
+        VStack(alignment: .leading, spacing: 8) {
+            HStack(spacing: 8) {
+                Text("初速度预设").font(.subheadline)
+                ForEach([4.0, 8.0], id: \.self) { v in
+                    Button("\(String(format: "%.1f", v)) m/s") {
+                        params["v0"] = v
+                        progress = 0
+                        playing = false
+                    }
+                    .frame(minHeight: 44)
+                    .buttonStyle(.bordered)
+                    .tint((params["v0"] ?? 8) == v ? .blue : .secondary)
+                }
+                Spacer()
+                Text("共速 V₁ = \(String(format: "%.2f", tl.v1)) m/s")
+                    .font(.subheadline.monospacedDigit())
+            }
+            // 阶段跳转（无离口时 ④⑤ 为空阶段，不可点）
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 8) {
+                    ForEach(stages.indices, id: \.self) { idx in
+                        let start = tl.stageStarts[idx]
+                        let end = tl.stageStarts[idx + 1]
+                        let enabled = end - start > 1e-9
+                        Button("\(idx + 1). \(stages[idx])") {
+                            progress = start / tl.duration
+                            playing = false
+                        }
+                        .disabled(!enabled)
+                        .frame(minHeight: 44)
+                        .buttonStyle(.bordered)
+                        .tint(idx == current ? .blue : .secondary)
+                        .opacity(enabled ? 1 : 0.4)
+                    }
                 }
             }
         }

@@ -163,6 +163,11 @@ struct DemoDetailView: View {
                 if model.data.scene == "field3d" {
                     True3DFieldNumberFields(params: $params)
                 }
+                // v94-groove：圆槽专属控制（初速度预设 + 分阶段跳转）
+                if model.data.scene == "groove3d" {
+                    GrooveStageControls(model: model, params: $params, progress: $progress,
+                                        playing: $playing)
+                }
             } else {
                 // v9.2 实验场景画布（仪器/装置/场景 + 动态过程 + 标注），在精细画布之上
                 LabSceneCanvasView(model: model, params: currentParams, progress: progress, playing: playing)
@@ -176,8 +181,9 @@ struct DemoDetailView: View {
             if let phenomenon = model.data.phenomenon {
                 Text("现象：\(phenomenon)").font(.footnote).foregroundStyle(.secondary)
             }
-            // 阶段型模型（diagram）的阶段说明
-            if let phases = model.data.phases, !phases.isEmpty {
+            // 阶段型模型（diagram）的阶段说明（圆槽用专属阶段控制，此处跳过）
+            if model.data.scene != "groove3d",
+               let phases = model.data.phases, !phases.isEmpty {
                 let idx = min(max(Int(phase), 0), phases.count - 1)
                 Text("当前：\(phases[idx])").font(.subheadline)
                 if let readout = model.data.readout {
@@ -185,8 +191,9 @@ struct DemoDetailView: View {
                         .font(.footnote).foregroundStyle(.secondary)
                 }
             }
-            // v9.2 操作步骤（按进程高亮当前步）
-            if let steps = model.data.steps, !steps.isEmpty {
+            // v9.2 操作步骤（按进程高亮当前步；圆槽用专属阶段控制，此处跳过）
+            if model.data.scene != "groove3d",
+               let steps = model.data.steps, !steps.isEmpty {
                 VStack(alignment: .leading, spacing: 6) {
                     Text("操作步骤").font(.subheadline.bold())
                     ForEach(steps.indices, id: \.self) { idx in
@@ -214,6 +221,20 @@ struct DemoDetailView: View {
         }
         .onChange(of: params) { _, newParams in
             if let prog = newParams["prog"] { progress = prog / 100 }
+        }
+        // v94-groove：播放时按真实时长推进进程（此前 playing 对真 3D 不起作用，
+        // 进程只能手拖滑杆）。只对圆槽生效，其他模型不受影响。
+        .onReceive(Timer.publish(every: 0.05, on: .main, in: .common).autoconnect()) { _ in
+            guard playing, model.data.scene == "groove3d" else { return }
+            let tl = True3D.grooveTimeline(v0: params["v0"] ?? 8, m: params["m"] ?? 1,
+                                           M: params["M"] ?? 3, Rg: params["Rg"] ?? 1)
+            let next = progress + 0.05 / tl.duration
+            if next >= 1 {
+                progress = 1
+                playing = false
+            } else {
+                progress = next
+            }
         }
     }
 

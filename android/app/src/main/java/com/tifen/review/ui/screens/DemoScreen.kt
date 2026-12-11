@@ -7,6 +7,8 @@ import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.gestures.detectDragGestures
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.Column
@@ -22,15 +24,18 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Slider
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshots.SnapshotStateMap
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
@@ -51,6 +56,7 @@ import com.tifen.review.ui.LatexText
 import com.tifen.review.ui.SectionTitle
 import com.tifen.review.ui.glassCardBorder
 import com.tifen.review.ui.glassCardColors
+import kotlinx.coroutines.delay
 import kotlin.math.PI
 import kotlin.math.abs
 import kotlin.math.acos
@@ -319,6 +325,13 @@ private fun DemoDetail(model: DemoModel) {
         // 旧模型继续走 2D Canvas（LabSceneCanvas + 按 kind 分发的 Canvas）。
         if (model.engine == "scenekit") {
             True3DView(model, params, progress, playing)
+            // v94-groove：圆槽专属控制（初速度预设 + 分阶段跳转）
+            if (model.data.scene == "groove3d") {
+                GrooveStageControls(
+                    model, params, progress,
+                    onProgress = { progress = it }, onPlaying = { playing = it }
+                )
+            }
         } else {
             // v9.2 实验场景画布（仪器/装置/场景 + 动态过程 + 标注）
             LabSceneCanvas(model, params, progress, playing, intensity)
@@ -336,12 +349,31 @@ private fun DemoDetail(model: DemoModel) {
                 }
             }
         }
+        // v94-groove：播放时按真实时长推进进程（圆槽渲染器不用内置循环 playT，
+        // 此前 playing 对真 3D 不起作用，进程只能手拖滑杆）。只对圆槽生效。
+        LaunchedEffect(playing, model.id) {
+            if (model.data.scene != "groove3d" || !playing) return@LaunchedEffect
+            val tl = True3DMath.grooveSimulate(
+                params["v0"] ?: 8.0, params["m"] ?: 1.0,
+                params["M"] ?: 3.0, params["Rg"] ?: 1.0
+            )
+            while (playing) {
+                delay(50)
+                val next = progress + 0.05f / tl.duration.toFloat()
+                if (next >= 1f) {
+                    progress = 1f
+                    playing = false
+                } else {
+                    progress = next
+                }
+            }
+        }
         // v9.2 实时读数 + 现象
         val readout = model.params.joinToString(" · ") { "${it.label}=${formatNum(params[it.k] ?: it.def)}" }
         if (readout.isNotBlank()) Text("实时读数：$readout", style = MaterialTheme.typography.bodyMedium)
         model.data.phenomenon?.let { Text("现象：$it", style = MaterialTheme.typography.bodySmall) }
-        // v9.2 操作步骤（按进程高亮当前步）
-        if (model.data.steps.isNotEmpty()) {
+        // v9.2 操作步骤（按进程高亮当前步；圆槽用专属阶段控制，此处跳过）
+        if (model.data.scene != "groove3d" && model.data.steps.isNotEmpty()) {
             Spacer(Modifier.height(4.dp))
             Text("操作步骤", style = MaterialTheme.typography.titleSmall)
             val cur = (progress * model.data.steps.size.toFloat()).toInt().coerceIn(0, model.data.steps.size - 1)
@@ -357,6 +389,53 @@ private fun DemoDetail(model: DemoModel) {
 }
 
 private fun formatNum(v: Double): String = if (v == v.toLong().toDouble()) v.toLong().toString() else "%.2f".format(v)
+
+// ---- 圆槽分阶段控制（v94-groove）：初速度预设 + 阶段跳转 ----
+@Composable
+private fun GrooveStageControls(
+    model: DemoModel,
+    params: SnapshotStateMap<String, Double>,
+    progress: Float,
+    onProgress: (Float) -> Unit,
+    onPlaying: (Boolean) -> Unit
+) {
+    val tl = True3DMath.grooveSimulate(
+        params["v0"] ?: 8.0, params["m"] ?: 1.0, params["M"] ?: 3.0, params["Rg"] ?: 1.0
+    )
+    val stages = model.data.phases.take(7)
+    val current = tl.stageIndex(progress.toDouble() * tl.duration)
+    Column {
+        Row {
+            Text("初速度预设", style = MaterialTheme.typography.bodyMedium)
+            listOf(4.0, 8.0).forEach { v ->
+                OutlinedButton(
+                    onClick = { params["v0"] = v; onProgress(0f); onPlaying(false) },
+                    modifier = Modifier.height(44.dp).padding(start = 8.dp)
+                ) { Text("%.1f m/s".format(v)) }
+            }
+            Spacer(Modifier.weight(1f))
+            Text("共速 V₁ = %.2f m/s".format(tl.v1), style = MaterialTheme.typography.bodyMedium)
+        }
+        Row(Modifier.horizontalScroll(rememberScrollState())) {
+            stages.forEachIndexed { idx, name ->
+                val start = tl.stageStarts[idx]
+                val end = tl.stageStarts[idx + 1]
+                val enabled = end - start > 1e-9
+                OutlinedButton(
+                    onClick = { onProgress((start / tl.duration).toFloat()); onPlaying(false) },
+                    enabled = enabled,
+                    modifier = Modifier.height(44.dp).padding(end = 8.dp)
+                ) { Text("${idx + 1}. $name") }
+            }
+        }
+        if (current < stages.size) {
+            Text(
+                "当前：第 ${current + 1} 阶段",
+                style = MaterialTheme.typography.bodySmall
+            )
+        }
+    }
+}
 
 @Composable
 private fun animPhase(): Float {

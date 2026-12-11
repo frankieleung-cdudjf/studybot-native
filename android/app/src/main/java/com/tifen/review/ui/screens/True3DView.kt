@@ -139,12 +139,216 @@ object True3DMath {
         return FrustumResult(x, Rs, if (kotlin.math.abs(slant - (R + r)) < 0.05) h / 2 else null)
     }
 
-    /** 小球 + 光滑圆槽：共同速度、最大高度、是否冲出槽口。 */
+    /** 小球 + 光滑圆槽：共同速度、最大高度、是否冲出槽口（解析锚点）。 */
     data class GrooveResult(val V1: Double, val hMax: Double, val leavesGroove: Boolean)
     fun grooveReadouts(v0: Double, m: Double, M: Double, Rg: Double): GrooveResult {
         val V1 = m * v0 / (m + M)
         val hMax = v0 * v0 / (2 * G) * M / (m + M)
         return GrooveResult(V1, hMax, hMax >= Rg)
+    }
+
+    // ---- 圆槽真实约束动力学（v94-groove；与校验脚本 groove-verify.py、iOS True3D 同一套算法）----
+    // 几何（地面系，米）：弧半径 R，弧底 B 地面坐标 S，圆心 C=(S, R)；
+    // 球在弧上用角 phi（0 弧底，90° 弧口，弧口切线竖直）：
+    //   球心 x = S + R·sin(phi)，y = R·(1−cos(phi))。
+    // 水平动量守恒：V = (m·v0 − m·R·cos(phi)·phidot)/(m+M)。
+    // 弧面约束拉格朗日方程：
+    //   phiddot = [ −(m/(m+M))·sin(phi)·cos(phi)·phidot² − (g/R)·sin(phi) ]
+    //             / [ 1 − (m/(m+M))·cos²(phi) ]。
+    // RK4（dt=0.0005 s）积弧面段；离口后抛体用解析解（飞行时长 T=2·vy/g，
+    // 落回点恰好在弧口）；最高点定格 0.4 s、末段 0.9 s。
+    // 质点模型：球心在半径 R 的弧上；渲染时球心沿同一 phi 向圆心偏置球半径
+    // rb=0.12 m（水平段渲染 y=rb），使球面贴合轨道，锚点数值不受影响。
+    const val GROOVE_DT = 0.0005
+    const val GROOVE_BALL_R = 0.12
+    const val GROOVE_X0 = -2.2
+
+    /** phase: 0 接近 / 1 弧面 / 2 最高点定格 / 3 空中 / 4 分离后；phi 在弧外为 -1。 */
+    data class GrooveSample(
+        val t: Double, val bx: Double, val by: Double, val vx: Double, val vy: Double,
+        val s: Double, val V: Double, val phi: Double, val phase: Int
+    )
+
+    data class GrooveTimeline(
+        val samples: List<GrooveSample>, val duration: Double, val hasExit: Boolean,
+        val stageStarts: DoubleArray, // 8 个边界（秒）：7 阶段 + 终点
+        val v1: Double, val hMax: Double, val vyExit: Double, val apexY: Double,
+        val vxFinal: Double, val vFinal: Double,
+        val tContact: Double, val tTurn: Double?, val tExit: Double?,
+        val tApex: Double?, val tReentry: Double?, val tSep: Double
+    ) {
+        /** 线性插值取任意时刻的状态（progress 驱动渲染与读数）。 */
+        fun stateAt(time: Double): GrooveSample {
+            if (samples.isEmpty()) return GrooveSample(0.0, GROOVE_X0, 0.0, 0.0, 0.0, 0.0, 0.0, -1.0, 0)
+            val t = time.coerceIn(0.0, duration)
+            var lo = 0; var hi = samples.size - 1
+            while (lo < hi) {
+                val mid = (lo + hi + 1) / 2
+                if (samples[mid].t <= t) lo = mid else hi = mid - 1
+            }
+            val a = samples[lo]
+            if (lo + 1 >= samples.size) return a
+            val b = samples[lo + 1]
+            val span = b.t - a.t
+            if (span <= 1e-12) return a
+            val f = (t - a.t) / span
+            fun lerp(x: Double, y: Double) = x + (y - x) * f
+            return GrooveSample(
+                t, lerp(a.bx, b.bx), lerp(a.by, b.by), lerp(a.vx, b.vx), lerp(a.vy, b.vy),
+                lerp(a.s, b.s), lerp(a.V, b.V),
+                if (a.phi >= 0 && b.phi >= 0) lerp(a.phi, b.phi) else a.phi, a.phase
+            )
+        }
+
+        /** 当前阶段下标 0...6（阶段名见 JSON data.phases）。 */
+        fun stageIndex(time: Double): Int {
+            val t = time.coerceIn(0.0, duration)
+            for (i in 0 until 7) if (t < stageStarts[i + 1]) return i
+            return 6
+        }
+    }
+
+    private var grooveCacheKey = ""
+    private var grooveCache: GrooveTimeline? = null
+
+    /** 弧面约束角加速度（与 groove-verify.py 的 phiddot 逐行对应）。 */
+    fun groovePhiDotDot(phi: Double, phidot: Double, m: Double, M: Double, R: Double): Double {
+        val mu = m / (m + M)
+        val num = -mu * sin(phi) * cos(phi) * phidot * phidot - (G / R) * sin(phi)
+        val den = 1 - mu * cos(phi) * cos(phi)
+        return num / den
+    }
+
+    /** 动量守恒给出的滑块速度。 */
+    fun grooveV(phi: Double, phidot: Double, v0: Double, m: Double, M: Double, R: Double): Double =
+        (m * v0 - m * R * cos(phi) * phidot) / (m + M)
+
+    /** 全过程时间线（参数变化时重算；同一参数缓存一次）。 */
+    fun grooveSimulate(v0: Double, m: Double, M: Double, Rg: Double): GrooveTimeline {
+        val key = "$v0/$m/$M/$Rg"
+        if (key == grooveCacheKey) grooveCache?.let { return it }
+        val R = Rg
+        val dt = GROOVE_DT
+        val ro = grooveReadouts(v0, m, M, Rg)
+        val samples = ArrayList<GrooveSample>()
+        var t = 0.0
+        // ---- 阶段 A：水平接近 ----
+        var bx = GROOVE_X0; var by = 0.0
+        var S = 0.0
+        while (bx < S) {
+            samples.add(GrooveSample(t, bx, by, v0, 0.0, S, 0.0, -1.0, 0))
+            bx += v0 * dt
+            t += dt
+        }
+        val tContact = t
+        // ---- 阶段 B/C：弧面 + 抛体 ----
+        var phi = 0.0; var phidot = v0 / R
+        var exited = false
+        var tTurn: Double? = null
+        var tExit: Double? = null; var tApex: Double? = null; var tReentry: Double? = null
+        var vyExit = 0.0; var apexY = 0.0
+        var vxFinal = 0.0; var vFinal = 0.0; var tSep = 0.0
+        outer@ while (true) {
+            fun deriv(ph: Double, pd: Double): Triple<Double, Double, Double> =
+                Triple(pd, groovePhiDotDot(ph, pd, m, M, R), grooveV(ph, pd, v0, m, M, R))
+            val k1 = deriv(phi, phidot)
+            val k2 = deriv(phi + 0.5 * dt * k1.first, phidot + 0.5 * dt * k1.second)
+            val k3 = deriv(phi + 0.5 * dt * k2.first, phidot + 0.5 * dt * k2.second)
+            val k4 = deriv(phi + dt * k3.first, phidot + dt * k3.second)
+            val phiN = phi + dt / 6 * (k1.first + 2 * k2.first + 2 * k3.first + k4.first)
+            val phidotN = phidot + dt / 6 * (k1.second + 2 * k2.second + 2 * k3.second + k4.second)
+            val sN = S + dt / 6 * (k1.third + 2 * k2.third + 2 * k3.third + k4.third)
+            val prevPhidot = phidot
+            phi = phiN; phidot = phidotN; S = sN
+            t += dt
+            // 事件边界处先钳制 phi 再算 V（离口时 V 精确等于共速值）。
+            if (phi >= PI / 2 && phidot > 0) phi = PI / 2
+            if (phi <= 0 && phidot < 0) phi = 0.0
+            val V = grooveV(phi, phidot, v0, m, M, R)
+            bx = S + R * sin(phi)
+            by = R * (1 - cos(phi))
+            val vx = V + R * cos(phi) * phidot
+            val vy = R * sin(phi) * phidot
+            samples.add(GrooveSample(t, bx, by, vx, vy, S, V, phi, 1))
+            // 转向（最高点，不离口）：定格 0.4 s 后继续下滑
+            if (!exited && prevPhidot > 0 && phidot <= 0) {
+                tTurn = t
+                val dwellSteps = (0.4 / dt).toInt()
+                for (i in 0 until dwellSteps) {
+                    t += dt
+                    samples.add(GrooveSample(t, bx, by, vx, vy, S, V, phi, 2))
+                }
+            }
+            // 离口：抛体解析解
+            if (phi >= PI / 2 && phidot > 0) {
+                tExit = t
+                vyExit = R * phidot
+                exited = true
+                val vxF = V; val vyF = vyExit
+                val bxExit = bx; val sExit = S
+                val tauEnd = 2 * vyF / G
+                var tau = 0.0
+                while (true) {
+                    tau = min(tau + dt, tauEnd)
+                    t += dt
+                    val vyNow = vyF - G * tau
+                    bx = bxExit + vxF * tau
+                    by = R + vyF * tau - 0.5 * G * tau * tau
+                    S = sExit + V * tau
+                    if (tApex == null && vyNow <= 0) {
+                        tApex = t
+                        apexY = by
+                    }
+                    samples.add(GrooveSample(t, bx, by, vxF, vyNow, S, V, -1.0, 3))
+                    if (tau >= tauEnd) break
+                }
+                tReentry = t
+                phi = PI / 2
+                phidot = -vyF / R
+                continue
+            }
+            // 回到底部：分离
+            if (exited || tTurn != null) {
+                if (phi <= 0 && phidot < 0) {
+                    vxFinal = V + R * phidot
+                    vFinal = V
+                    tSep = t
+                    break@outer
+                }
+            }
+        }
+        // ---- 阶段 D：分离后各自匀速 0.9 s ----
+        val tEnd = tSep + 0.9
+        while (t < tEnd) {
+            bx += vxFinal * dt
+            S += vFinal * dt
+            t += dt
+            samples.add(GrooveSample(t, bx, 0.0, vxFinal, 0.0, S, vFinal, -1.0, 4))
+        }
+        val duration = t
+        val stageStarts: DoubleArray = if (exited) {
+            doubleArrayOf(0.0, tContact, tExit ?: 0.0, (tExit ?: 0.0) + 0.12, tApex ?: 0.0,
+                tReentry ?: 0.0, tSep, duration)
+        } else {
+            val turn = tTurn ?: tContact
+            doubleArrayOf(0.0, tContact, turn, turn + 0.4, turn + 0.4, turn + 0.4, tSep, duration)
+        }
+        val timeline = GrooveTimeline(
+            samples, duration, exited, stageStarts, ro.V1, ro.hMax, vyExit, apexY,
+            vxFinal, vFinal, tContact, tTurn, tExit, tApex, tReentry, tSep
+        )
+        grooveCacheKey = key
+        grooveCache = timeline
+        return timeline
+    }
+
+    /** 渲染用球心（球面贴合轨道的偏置；phi<0 时为水平段，y=球半径）。 */
+    fun grooveRenderBall(sample: GrooveSample, R: Double): Pair<Double, Double> {
+        if (sample.phi >= 0) {
+            val r = R - GROOVE_BALL_R
+            return Pair(sample.s + r * sin(sample.phi), R - r * cos(sample.phi))
+        }
+        return Pair(sample.bx, GROOVE_BALL_R)
     }
 
     /** 有丝分裂：时期 →（染色体数，染色单体数，DNA 含量）。 */
@@ -284,6 +488,7 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     private var uColor = 0
     private var aPos = 0
     private var playT = 0f
+    private var lastModelId: String? = null
     private var lastTime = System.nanoTime()
     private val proj = FloatArray(16)
     private val view = FloatArray(16)
@@ -331,17 +536,27 @@ private class True3DRenderer : GLSurfaceView.Renderer {
         val dt = ((now - lastTime) / 1e9).toFloat().coerceIn(0f, 0.1f)
         lastTime = now
         if (playing) { playT = (playT + dt * 0.12f) % 1f }
-        val effProgress = if (playing) playT else progress
+        val m0 = model ?: return
+        // v94-groove：圆槽的播放由详情页按真实时长推进 progress（见 DemoScreen），
+        // 渲染器内置的循环 playT 不适用（会循环、无真实时长），故圆槽始终用 progress。
+        val effProgress = if (playing && m0.data.scene != "groove3d") playT else progress
         android.opengl.GLES20.glClear(
             android.opengl.GLES20.GL_COLOR_BUFFER_BIT or android.opengl.GLES20.GL_DEPTH_BUFFER_BIT
         )
-        val m = model ?: return
+        val m = m0
+        // 切入圆槽时拉远相机、抬高注视点（平台横跨 x −4.2…3.4、空中最高点约 2.5 m）
+        if (m.id != lastModelId) {
+            lastModelId = m.id
+            if (m.data.scene == "groove3d") distance = 12.5f
+        }
+        val targetX = if (m.data.scene == "groove3d") 0.1f else 0f
+        val targetY = if (m.data.scene == "groove3d") 1.0f else 0.7f
         val eye = floatArrayOf(
             (distance * cos(elevation) * sin(azimuth)),
-            (distance * sin(elevation) + 0.7f),
+            (distance * sin(elevation) + targetY),
             (distance * cos(elevation) * cos(azimuth))
         )
-        Matrix.setLookAtM(view, 0, eye[0], eye[1], eye[2], 0f, 0.7f, 0f, 0f, 1f, 0f)
+        Matrix.setLookAtM(view, 0, eye[0], eye[1], eye[2], targetX, targetY, 0f, 0f, 1f, 0f)
         val draws = buildScene(m, effProgress)
         android.opengl.GLES20.glUseProgram(program)
         // 先画不透明，再画半透明
@@ -380,6 +595,12 @@ private class True3DRenderer : GLSurfaceView.Renderer {
 
     private fun sphereDraw(c: FloatArray, r: Float, color: FloatArray, alpha: Float = 1f): Draw {
         val b = MeshBuilder(); b.sphere(c[0], c[1], c[2], r)
+        return triDraw(b.tris.toFloatArray(), color, alpha)
+    }
+
+    /** 低分段小球（螺钉 / 金色包边 / 标记点；每帧重建场景时省三角数）。 */
+    private fun beadDraw(c: FloatArray, r: Float, color: FloatArray, alpha: Float = 1f): Draw {
+        val b = MeshBuilder(); b.sphere(c[0], c[1], c[2], r, lat = 8, lon = 12)
         return triDraw(b.tris.toFloatArray(), color, alpha)
     }
 
@@ -574,32 +795,119 @@ private class True3DRenderer : GLSurfaceView.Renderer {
         return out
     }
 
+    // ---- 小球 + 光滑圆槽（v94-groove 重做）：实心四分之一圆弧滑块 + 标尺平台 ----
+    // 参照：抖音 @物理模型可视化《小球与弧面滑块》。
+    // 旧实现是悬空蓝色 U 形管（小球串拼成的圆弧、无实体滑块、无平台标尺），已废弃。
+    // 新实现：时间线由真实约束动力学数值积分算出（True3DMath.grooveSimulate），
+    // 场景只做渲染——滑块为实心挤出体（圆弧面 + 竖直背板），青绿色实体 + 金色弧边
+    // + 深色背板 + 螺钉；铜色小球；金色发光轨迹留痕。
+    // 注意：OpenGL ES 自绘无 3D 钉住文字（既有诚实差异，见文件头），速度标签、
+    // 初速度与共速卡片放在下方读数面板；顶点字母 M 同样只在读数面板说明。
     private fun buildGroove(m: DemoModel, effProgress: Float): List<Draw> {
         val out = ArrayList<Draw>()
-        val v0 = p("v0", 5.0); val mm = p("m", 1.0); val M = p("M", 2.0); val Rg = p("Rg", 1.0)
-        val ro = True3DMath.grooveReadouts(v0, mm, M, Rg)
-        val s = 1.2f
+        val v0 = p("v0", 8.0); val mm = p("m", 1.0); val M = p("M", 3.0); val Rg = p("Rg", 1.0)
+        val tl = True3DMath.grooveSimulate(v0, mm, M, Rg)
+        val R = Rg
+        val time = effProgress.toDouble() * tl.duration
+        val st = tl.stateAt(time)
+        val s = st.s.toFloat()
+        val teal = floatArrayOf(0.13f, 0.62f, 0.60f)
+        val gold = floatArrayOf(1f, 0.79f, 0.24f)
+        val darkPlate = floatArrayOf(0.10f, 0.16f, 0.22f)
+        val copper = floatArrayOf(0.85f, 0.55f, 0.25f)
+        val pink = floatArrayOf(1f, 0.55f, 0.75f)
+
+        // ---- 光滑水平平台（带标尺刻度、初始位置标记）----
         val gb = MeshBuilder()
-        gb.box(0f, -0.06f, 0f, 7f, 0.12f, 2.4f)
-        out += triDraw(gb.tris.toFloatArray(), floatArrayOf(0.14f, 0.18f, 0.21f))
-        val recoil = (-0.4 * (mm / (mm + M)) * sin(PI * effProgress)).toFloat()
-        // 四分之一圆弧轨道（小球串）
-        for (i in 0..24) {
-            val a = i.toDouble() / 24 * PI / 2
-            out += sphereDraw(
-                floatArrayOf(
-                    recoil + (Rg * s * sin(a)).toFloat(),
-                    (Rg * s * (1 - cos(a))).toFloat() + 0.06f, 0f
-                ),
-                0.06f, floatArrayOf(0.11f, 0.60f, 0.67f)
-            )
+        gb.box(-0.4f, -0.06f, 0f, 7.6f, 0.12f, 2.6f)
+        out += triDraw(gb.tris.toFloatArray(), floatArrayOf(0.16f, 0.22f, 0.26f))
+        val rb2 = MeshBuilder()
+        rb2.box(-0.4f, 0.008f, 1.08f, 7.0f, 0.015f, 0.16f)
+        out += triDraw(rb2.tris.toFloatArray(), floatArrayOf(0.05f, 0.08f, 0.11f))
+        val tb = MeshBuilder()
+        for (k in 0..14) tb.box(-3.4f + k * 0.5f, 0.02f, 1.08f, 0.02f, 0.02f, 0.10f)
+        out += triDraw(tb.tris.toFloatArray(), floatArrayOf(1f, 1f, 1f))
+        // 初始位置标记（竖杆；“初始位置”文字见读数面板）
+        val mb = MeshBuilder()
+        mb.rod(floatArrayOf(True3DMath.GROOVE_X0.toFloat(), 0f, 0.9f),
+            floatArrayOf(True3DMath.GROOVE_X0.toFloat(), 0.35f, 0.9f), 0.015f)
+        out += triDraw(mb.tris.toFloatArray(), floatArrayOf(1f, 1f, 1f))
+        // 底座滑轨线 + 滑块位移（粉色线：初始弧底 → 当前弧底）
+        out += lineDraw(listOf(floatArrayOf(-0.15f, 0.015f, 0f),
+            floatArrayOf((R + 1.2).toFloat(), 0.015f, 0f)),
+            floatArrayOf(1f, 1f, 1f))
+        if (st.s > 0.02) {
+            out += lineDraw(listOf(floatArrayOf(0f, 0.02f, 0.95f), floatArrayOf(s, 0.02f, 0.95f)), pink)
         }
-        val thetaMax = if (ro.leavesGroove) PI / 2
-        else acos(max(-1.0, min(1.0, 1 - ro.hMax / Rg)))
-        val theta = thetaMax * sin(PI * effProgress)
-        val bx = recoil + (Rg * s * sin(theta)).toFloat()
-        val by = (Rg * s * (1 - cos(theta))).toFloat() + 0.22f
-        out += sphereDraw(floatArrayOf(bx, by, 0f), 0.22f, floatArrayOf(1f, 0.36f, 0.36f))
+
+        // ---- 实心滑块：四分之一圆弧凹面（凹面朝左上）+ 竖直背板 ----
+        val prof = ArrayList<FloatArray>()
+        prof.add(floatArrayOf(s, 0f, 0f))
+        for (i in 1..16) {
+            val a = i.toDouble() / 16 * PI / 2
+            prof.add(floatArrayOf((s + R * sin(a)).toFloat(), (R * (1 - cos(a))).toFloat(), 0f))
+        }
+        prof.add(floatArrayOf((s + R + 0.18).toFloat(), R.toFloat(), 0f))
+        prof.add(floatArrayOf((s + R + 0.18).toFloat(), 0f, 0f))
+        val bb = MeshBuilder()
+        fun at(p: FloatArray, z: Float) = floatArrayOf(p[0], p[1], z)
+        for (i in 1 until prof.size - 1) { // 前后面（扇形三角化；未开背面剔除，绕向不限）
+            bb.tri(at(prof[0], 0.45f), at(prof[i], 0.45f), at(prof[i + 1], 0.45f))
+            bb.tri(at(prof[0], -0.45f), at(prof[i + 1], -0.45f), at(prof[i], -0.45f))
+        }
+        for (i in 0 until prof.size - 1) { // 侧壁
+            val a0 = at(prof[i], 0.45f); val a1 = at(prof[i + 1], 0.45f)
+            val b0 = at(prof[i], -0.45f); val b1 = at(prof[i + 1], -0.45f)
+            bb.tri(a0, a1, b1); bb.tri(a0, b1, b0)
+        }
+        // 弧面本身再加一层三角带（与侧壁共面，颜色同体，仅为加厚弧边视觉）
+        out += triDraw(bb.tris.toFloatArray(), teal)
+        // 顶部银色盖板
+        val cb = MeshBuilder()
+        cb.box(s + R.toFloat() + 0.08f, R.toFloat() + 0.06f, 0f, 0.26f, 0.12f, 0.94f)
+        out += triDraw(cb.tris.toFloatArray(), floatArrayOf(0.75f, 0.78f, 0.82f))
+        // 竖直背板（深色）+ 螺钉（小球，低分段）
+        val pb = MeshBuilder()
+        pb.box(s + R.toFloat() + 0.10f, R.toFloat() / 2, 0.47f, 0.14f, (R - 0.1).toFloat(), 0.04f)
+        out += triDraw(pb.tris.toFloatArray(), darkPlate)
+        for (fy in listOf(0.25, 0.5, 0.75)) {
+            out += beadDraw(floatArrayOf(s + R.toFloat() + 0.10f, (R * fy).toFloat(), 0.50f),
+                0.035f, floatArrayOf(0.6f, 0.6f, 0.6f))
+        }
+        // 金色弧边包边（低分段小球串）
+        for (i in 0..16) {
+            val a = i.toDouble() / 16 * PI / 2
+            out += beadDraw(
+                floatArrayOf((s + (R + 0.02) * sin(a)).toFloat(),
+                    (R - (R + 0.02) * cos(a)).toFloat(), 0.47f),
+                0.03f, gold)
+        }
+
+        // ---- 铜色小球（球面贴合轨道的偏置渲染位置）----
+        val (renderX, renderY) = True3DMath.grooveRenderBall(st, R)
+        out += sphereDraw(floatArrayOf(renderX.toFloat(), renderY.toFloat(), 0f),
+            True3DMath.GROOVE_BALL_R.toFloat(), copper)
+
+        // ---- 金色发光轨迹（球心对地轨迹，全程留痕）----
+        val idx = min(max((time / True3DMath.GROOVE_DT).toInt(), 0), tl.samples.size - 1)
+        val trailPts = ArrayList<FloatArray>()
+        var i = 0
+        while (i <= idx) {
+            val smp = tl.samples[i]
+            val (tx, ty) = True3DMath.grooveRenderBall(smp, R)
+            trailPts.add(floatArrayOf(tx.toFloat(), ty.toFloat(), 0f))
+            i += 3
+        }
+        if (trailPts.size >= 2) out += lineDraw(trailPts, gold)
+        // 空中最高点标记（飞出后）
+        if (tl.hasExit && tl.tApex != null && time >= tl.tApex!!) {
+            val apex = tl.samples.firstOrNull { it.phase == 3 && it.vy <= 0 }
+            if (apex != null) {
+                out += beadDraw(
+                    floatArrayOf(apex.bx.toFloat(), (apex.by + True3DMath.GROOVE_BALL_R).toFloat(), 0f),
+                    0.07f, floatArrayOf(1f, 1f, 1f))
+            }
+        }
         return out
     }
 }
@@ -756,12 +1064,31 @@ private fun True3DReadout(model: DemoModel, params: Map<String, Double>, progres
             }
         }
         "groove3d" -> {
-            val ro = True3DMath.grooveReadouts(p("v0", 5.0), p("m", 1.0), p("M", 2.0), p("Rg", 1.0))
-            listOf(
-                "共同速度 V₁ = ${"%.2f".format(ro.V1)} m/s　系统动量 p = ${"%.2f".format(p("m", 1.0) * p("v0", 5.0))} kg·m/s",
-                "最大高度 h_max = ${"%.2f".format(ro.hMax)} m（槽半径 ${"%.2f".format(p("Rg", 1.0))} m）" +
-                    if (ro.leavesGroove) "　⚠ 小球冲出槽口" else ""
+            // v94-groove：时间线驱动的实时读数（与场景同一套数值积分结果）。
+            // 注意：OpenGL ES 自绘无 3D 钉住文字，速度标签与共速卡片只能放在这里
+            //（iOS SceneKit 版钉在场景里，两端有此差异）。
+            val tl = True3DMath.grooveSimulate(p("v0", 8.0), p("m", 1.0), p("M", 3.0), p("Rg", 1.0))
+            val time = progress.toDouble() * tl.duration
+            val st = tl.stateAt(time)
+            val stage = tl.stageIndex(time)
+            val stageName = model.data.phases.getOrNull(stage) ?: ""
+            val lines = mutableListOf(
+                "阶段 ${stage + 1}/7：$stageName",
+                "小球初速度 ${"%.1f".format(p("v0", 8.0))} m/s　小球 vₓ = ${"%+.2f".format(st.vx)} m/s　v_y = ${"%+.2f".format(st.vy)} m/s　滑块 V = ${"%+.2f".format(st.V)} m/s",
+                "系统动量 p = ${"%.2f".format(p("m", 1.0) * st.vx + p("M", 3.0) * st.V)} kg·m/s（初动量 ${"%.2f".format(p("m", 1.0) * p("v0", 8.0))}，守恒）　滑块位移 Δx = ${"%.2f".format(st.s)} m",
+                "— 金色线：球心对地轨迹　— 粉色线：滑块位移　初始位置在标尺 0 处"
             )
+            if (stage == 2 || stage == 3) {
+                if (tl.hasExit) {
+                    lines.add("水平共速：小球水平速度 ${"%.2f".format(st.vx)} m/s / 滑块水平速度 ${"%.2f".format(st.V)} m/s / 水平速度相等，小球继续向上")
+                } else {
+                    lines.add("弧内最高点·共速：小球水平速度 ${"%.2f".format(st.vx)} m/s / 滑块水平速度 ${"%.2f".format(st.V)} m/s / 竖直速度为零，最大高度 ${"%.2f".format(tl.hMax)} m")
+                }
+            }
+            if (progress >= 0.999f) {
+                lines.add("完整对地轨迹·定格回看：末态小球 ${"%+.2f".format(tl.vxFinal)} m/s，滑块 ${"%+.2f".format(tl.vFinal)} m/s")
+            }
+            lines
         }
         "mitosis3d" -> {
             val m = True3DMath.mitosisReadouts(p("phase", 2.0).toInt())
