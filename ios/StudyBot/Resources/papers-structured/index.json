@@ -510,9 +510,94 @@
       "subjective": 6,
       "totalScore": 100,
       "year": 2024
+    },
+    {
+      "id": "2026-zhejiang-physics",
+      "year": 2026,
+      "province": "浙江卷",
+      "subject": "物理",
+      "duration": 90,
+      "totalScore": 100,
+      "count": 18,
+      "objective": 13,
+      "subjective": 5,
+      "file": "2026-zhejiang-physics.json",
+      "bundled": true,
+      "paperIndexIds": [
+        "2026-ZJ-physics-paper"
+      ],
+      "answerNote": "答案与解析据 2026 年浙江卷物理答案解析文件逐题核对；Q14 为实验综合题（Ⅰ 6 分双缝干涉 + Ⅱ 8 分金属丝电阻率，共 14 分），试卷 PDF 切分版缺 14-Ⅱ题干页，题干据答案解析文件补全；含图题干已标注（见原卷图），公式与图示见原卷。"
+    },
+    {
+      "id": "2024-jiangsu-physics",
+      "year": 2024,
+      "province": "江苏卷",
+      "subject": "物理",
+      "duration": 75,
+      "totalScore": 100,
+      "count": 16,
+      "objective": 11,
+      "subjective": 5,
+      "file": "2024-jiangsu-physics.json",
+      "bundled": true,
+      "paperIndexIds": [
+        "2024-JS-physics-paper"
+      ],
+      "answerNote": "答案与解析据 2024 年江苏卷物理答案解析文件逐题核对；含图题干已标注（见原卷图），公式与图示见原卷。Q11 卷头虽标单项选择题，但答案解析逐项论证 B、D 两项均正确（故选 BD），本题按多选入库。"
+    },
+    {
+      "id": "2025-zhejiang-physics",
+      "year": 2025,
+      "province": "浙江卷",
+      "subject": "物理",
+      "duration": 90,
+      "totalScore": 100,
+      "count": 18,
+      "objective": 13,
+      "subjective": 5,
+      "file": "2025-zhejiang-physics.json",
+      "bundled": true,
+      "paperIndexIds": [
+        "2025-ZJ-physics-paper"
+      ],
+      "answerNote": "答案与解析据 2025 年浙江卷物理答案解析文件逐题核对；Q14 为实验综合题（Ⅰ、Ⅱ两部分共 14 分）；含图题干已标注（见原卷图），公式与图示见原卷。"
+    },
+    {
+      "id": "2025-jiangsu-physics",
+      "year": 2025,
+      "province": "江苏卷",
+      "subject": "物理",
+      "duration": 75,
+      "totalScore": 100,
+      "count": 15,
+      "objective": 10,
+      "subjective": 5,
+      "file": "2025-jiangsu-physics.json",
+      "bundled": true,
+      "paperIndexIds": [
+        "2025-JS-physics-paper"
+      ],
+      "answerNote": "答案与解析据 2025 年江苏卷物理答案解析文件逐题核对；含图题干已标注（见原卷图），公式与图示见原卷。"
+    },
+    {
+      "id": "2024-zhejiang-physics",
+      "year": 2024,
+      "province": "浙江卷",
+      "subject": "物理",
+      "duration": 90,
+      "totalScore": 100,
+      "count": 20,
+      "objective": 15,
+      "subjective": 5,
+      "file": "2024-zhejiang-physics.json",
+      "bundled": true,
+      "paperIndexIds": [
+        "2024-ZJ-physics-paper"
+      ],
+      "answerNote": "答案与解析据 2024 年浙江卷物理答案解析文件逐题核对；Q16 为实验综合题（Ⅰ 4 分验证机械能守恒 + Ⅱ 7 分测绘发光二极管伏安特性 + Ⅲ 3 分插针法测玻璃砖，共 14 分）；含图题干已标注（见原卷图），公式与图示见原卷。"
     }
   ],
-  "totalQuestions": 815,
+  "totalQuestions": 902,
   "updatedAt": "2026-12-11",
   "version": 4
 }
