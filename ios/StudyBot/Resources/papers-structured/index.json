@@ -612,9 +612,43 @@
         "2025-I-math-paper"
       ],
       "answerNote": "无官方答案 PDF，答案为据题重算核验（试卷 PDF 文本层完整，逐题看图复核；Q6 风速向量据图 2 读数，Q9(C) 为 AD∥A₁B₁，Q16 递推式据原图核对；Q18(2)② 最大值无简洁闭式，给出数值解约 5.51）。"
+    },
+    {
+      "id": "2023-newgaokao1-math",
+      "year": 2023,
+      "province": "新高考I卷",
+      "subject": "数学",
+      "duration": 120,
+      "totalScore": 150,
+      "count": 22,
+      "objective": 12,
+      "subjective": 10,
+      "file": "2023-newgaokao1-math.json",
+      "bundled": true,
+      "paperIndexIds": [
+        "2023-I-math-paper"
+      ],
+      "answerNote": "无官方答案 PDF，答案为据题重算核验（试卷 PDF 文本层完整，逐题看图复核；II 卷 Q16 由图读出周期、Q19 直方图数据据原图逐组读取）。"
+    },
+    {
+      "id": "2023-newgaokao2-math",
+      "year": 2023,
+      "province": "新高考II卷",
+      "subject": "数学",
+      "duration": 120,
+      "totalScore": 150,
+      "count": 22,
+      "objective": 12,
+      "subjective": 10,
+      "file": "2023-newgaokao2-math.json",
+      "bundled": true,
+      "paperIndexIds": [
+        "2023-II-math-paper"
+      ],
+      "answerNote": "无官方答案 PDF，答案为据题重算核验（试卷 PDF 文本层完整，逐题看图复核；II 卷 Q16 由图读出周期、Q19 直方图数据据原图逐组读取）。"
     }
   ],
-  "totalQuestions": 921,
+  "totalQuestions": 965,
   "updatedAt": "2026-12-11",
   "version": 4
 }
