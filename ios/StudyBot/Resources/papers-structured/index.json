@@ -867,9 +867,26 @@
       "subjective": 4,
       "totalScore": 100,
       "year": 2026
+    },
+    {
+      "answerNote": "2026 山东卷物理，18 题，90 分钟，满分 100 分。题干与解析据教师版答案 PDF 与 hehewo 试卷知识库（https://www.hehewo.com/papers/gaokao-2026-shandong-physics）逐题核对：选择题答案 1.C 2.B 3.D 4.A 5.C 6.A 7.D 8.B 9.BD 10.BCD 11.AD 12.AC 与教师版答案页一致。分值据山东卷常规结构推断（非官方公布）：单选每题 3 分、多选每题 4 分共 40 分；非选择题 Q13 8 分、Q14 8 分、Q15 10 分、Q16 10 分、Q17 12 分、Q18 12 分，合计 100 分。Q9 的波速按教师版答案解析为准：OM=2 m、v=0.5 m/s、T=8 s（hehewo 解析中“O 到 M 为 2.5 个波长”与图不符，未采用）。Q15(1) p₀=8ρgl/9 由物块长 l/9、气柱高 8l/9 推导，教师版解析 OCR 曾误读为 ρgl，已按图与公式核对修正；(2) 质量比 7/8 与教师版解析一致。Q18(3) 的触发点为 A 点（a 首次离开区域Ⅱ进入区域Ⅲ处），据教师版答案解析的时间方程（12πm/(60qB) 为 a 从 O 到 A 的时间）核定；P 点坐标 19mv/(30qB) 与 A、B 两点坐标均据教师版解析的轨迹图核对。",
+      "bundled": true,
+      "count": 18,
+      "duration": 90,
+      "file": "2026-shandong-physics.json",
+      "id": "2026-shandong-physics",
+      "objective": 12,
+      "paperIndexIds": [
+        "2026-SD-physics-paper"
+      ],
+      "province": "山东",
+      "subject": "物理",
+      "subjective": 6,
+      "totalScore": 100,
+      "year": 2026
     }
   ],
-  "totalQuestions": 1523,
+  "totalQuestions": 1541,
   "updatedAt": "2026-12-11",
   "version": 4
 }
