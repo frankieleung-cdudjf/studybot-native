@@ -1,0 +1,795 @@
+[
+ {
+  "id": "bio-dna",
+  "kind": "diagram",
+  "subject": "bio",
+  "grade": "高二",
+  "name": "bio-dna（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "turns",
+    "label": "螺旋圈数",
+    "min": 1,
+    "max": 3,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "bp",
+    "label": "碱基对（显示到第几对）",
+    "min": 1,
+    "max": 10,
+    "step": 1,
+    "def": 10
+   },
+   {
+    "k": "rot",
+    "label": "旋转角度 (°)",
+    "min": 0,
+    "max": 360,
+    "step": 5,
+    "def": 0
+   }
+  ],
+  "data": {
+   "scene": "bio3d",
+   "shape": "dna",
+   "steps": [
+    "① 看双螺旋：两条链反向平行，右手螺旋，磷酸—脱氧核糖骨架在外侧。",
+    "② 看碱基：A—T（2 个氢键）、G—C（3 个氢键），碱基在内侧。",
+    "③ 拖碱基对滑杆：逐对点亮碱基配对，核对互补配对原则。",
+    "④ 结论：DNA 是反向平行的双螺旋，碱基互补配对，遗传信息存在碱基序列中。"
+   ],
+   "note": "螺距 3.4 nm / 10 个碱基对；直径 2 nm；A—T 2 个氢键，G—C 3 个氢键",
+   "phases": [
+    "两条脱氧核苷酸链反向平行",
+    "磷酸与脱氧核糖交替连接在外侧",
+    "碱基在内侧，A 与 T 配对",
+    "G 与 C 配对，氢键连接",
+    "双螺旋：右手螺旋结构"
+   ],
+   "phenomenon": "碱基互补配对：A—T，G—C"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "bio-gene-expression",
+  "kind": "diagram",
+  "subject": "bio",
+  "grade": "高二",
+  "name": "bio-gene-expression（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "phase",
+    "label": "时期",
+    "min": 0,
+    "max": 3,
+    "step": 1,
+    "def": 0
+   },
+   {
+    "k": "speed",
+    "label": "播放速度 (×)",
+    "min": 0.5,
+    "max": 2,
+    "step": 0.5,
+    "def": 1
+   }
+  ],
+  "data": {
+   "scene": "bio3d",
+   "shape": "gene-expression",
+   "steps": [
+    "① 转录：DNA 解旋，RNA 聚合酶以一条链为模板合成 mRNA。",
+    "② 加工：mRNA 离开细胞核，进入细胞质。",
+    "③ 翻译：核糖体读 mRNA 的密码子，tRNA 搬运氨基酸。",
+    "④ 结论：DNA → mRNA → 蛋白质；密码子是 mRNA 上三个相邻碱基。"
+   ],
+   "note": "转录在细胞核，翻译在核糖体；密码子共 64 种",
+   "phases": [
+    "DNA 解旋，转录开始",
+    "mRNA 合成并出核",
+    "核糖体结合 mRNA",
+    "翻译合成多肽链"
+   ],
+   "phenomenon": "基因的表达：转录 + 翻译"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "bio-genetic-code",
+  "kind": "diagram",
+  "subject": "bio",
+  "grade": "高二",
+  "name": "bio-genetic-code（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "codon",
+    "label": "密码子（0=AUG，1=UUU，2=GCU，3=UAA）",
+    "min": 0,
+    "max": 3,
+    "step": 1,
+    "def": 0
+   }
+  ],
+  "data": {
+   "scene": "bio3d",
+   "shape": "genetic-code",
+   "steps": [
+    "① 看密码子表：mRNA 上三个相邻碱基决定一个氨基酸。",
+    "② 拖密码子滑杆：AUG（甲硫氨酸，起始）、UUU（苯丙氨酸）、GCU（丙氨酸）、UAA（终止）。",
+    "③ 密码子简并：一种氨基酸可对应多个密码子。",
+    "④ 结论：密码子 64 种，决定 20 种氨基酸；起始密码 AUG，终止密码 UAA/UAG/UGA。"
+   ],
+   "note": "AUG：甲硫氨酸（起始）；UUU：苯丙氨酸；GCU：丙氨酸；UAA：终止",
+   "phenomenon": "密码子决定氨基酸，基因通过蛋白质控制性状"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "bio-blood-type",
+  "kind": "diagram",
+  "subject": "bio",
+  "grade": "高二",
+  "name": "bio-blood-type（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "father",
+    "label": "父亲基因型（0=IAIA，1=IAi，2=IBIB，3=IBi，4=ii）",
+    "min": 0,
+    "max": 4,
+    "step": 1,
+    "def": 1
+   },
+   {
+    "k": "mother",
+    "label": "母亲基因型（0=IAIA，1=IAi，2=IBIB，3=IBi，4=ii）",
+    "min": 0,
+    "max": 4,
+    "step": 1,
+    "def": 4
+   }
+  ],
+  "data": {
+   "scene": "bio3d",
+   "shape": "blood-type",
+   "steps": [
+    "① 看棋盘格：父本与母本各提供一个基因，组合成子代基因型。",
+    "② 拖基因型滑杆：IAi × ii 的子代一半 A 型、一半 O 型。",
+    "③ 基因型与表现型：IAIA/IAi 为 A 型，IBIB/IBi 为 B 型，IAIB 为 AB 型，ii 为 O 型。",
+    "④ 结论：ABO 血型是复等位基因遗传，IA、IB 对 i 为显性。"
+   ],
+   "note": "IAi × ii → 子代 A 型 : O 型 = 1:1；IAIB 为 AB 型",
+   "phenomenon": "棋盘格：子代基因型由父母各一个基因组合而成"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "bio-mendel",
+  "kind": "diagram",
+  "subject": "bio",
+  "grade": "高二",
+  "name": "bio-mendel（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "phase",
+    "label": "时期",
+    "min": 0,
+    "max": 2,
+    "step": 1,
+    "def": 0
+   }
+  ],
+  "data": {
+   "scene": "bio3d",
+   "shape": "mendel",
+   "steps": [
+    "① P：高茎 DD × 矮茎 dd，F₁ 全为高茎 Dd。",
+    "② F₁ 自交：F₂ 高茎 : 矮茎 ≈ 3:1。",
+    "③ 看柱状图：F₂ 高茎 3 份、矮茎 1 份，基因型 DD:Dd:dd = 1:2:1。",
+    "④ 结论：等位基因分离，配子各带一个；分离定律是自由组合的基础。"
+   ],
+   "note": "F₂ 表现型 高:矮 = 3:1；基因型 DD:Dd:dd = 1:2:1",
+   "phases": [
+    "P：DD × dd",
+    "F₁：Dd 全为高茎",
+    "F₂：高 : 矮 = 3:1"
+   ],
+   "phenomenon": "分离定律：F₂ 高茎与矮茎之比约为 3:1"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "bio-evolution",
+  "kind": "diagram",
+  "subject": "bio",
+  "grade": "高二",
+  "name": "bio-evolution（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "t",
+    "label": "时间（代）",
+    "min": 0,
+    "max": 10,
+    "step": 1,
+    "def": 5
+   },
+   {
+    "k": "s",
+    "label": "选择强度",
+    "min": 0,
+    "max": 1,
+    "step": 0.1,
+    "def": 0.5
+   }
+  ],
+  "data": {
+   "scene": "bio3d",
+   "shape": "evolution",
+   "steps": [
+    "① 看基因频率曲线：A 的频率随时间定向改变。",
+    "② 拖时间：自然选择使有利基因频率上升、不利基因频率下降。",
+    "③ 拖选择强度：选择越强，频率变化越快。",
+    "④ 结论：生物进化的实质是种群基因频率的定向改变。"
+   ],
+   "note": "自然选择决定进化方向；基因频率定向改变即进化",
+   "phenomenon": "基因频率在自然选择下定向改变"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "bio-cell-structure",
+  "kind": "diagram",
+  "subject": "bio",
+  "grade": "高二",
+  "name": "bio-cell-structure（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "layer",
+    "label": "拆解层次（0=完整细胞，1=去膜，2=细胞器分离）",
+    "min": 0,
+    "max": 2,
+    "step": 1,
+    "def": 0
+   }
+  ],
+  "data": {
+   "scene": "bio3d",
+   "shape": "cell",
+   "steps": [
+    "① 看细胞：细胞膜、细胞质、细胞核三分法。",
+    "② 拖拆解滑杆：逐层拆开，看线粒体、内质网、高尔基体、核糖体、叶绿体（植物）。",
+    "③ 细胞核：核膜、核仁、染色质，遗传信息库。",
+    "④ 结论：动植物细胞共有的结构与特有结构（叶绿体、液泡、细胞壁）。"
+   ],
+   "note": "动物细胞无叶绿体、液泡、细胞壁；植物细胞有",
+   "phases": [
+    "完整细胞",
+    "细胞膜打开",
+    "细胞器分离展示"
+   ],
+   "phenomenon": "细胞器分工合作，共同完成生命活动"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "bio-photosynthesis",
+  "kind": "diagram",
+  "subject": "bio",
+  "grade": "高二",
+  "name": "bio-photosynthesis（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "phase",
+    "label": "时期",
+    "min": 0,
+    "max": 3,
+    "step": 1,
+    "def": 0
+   },
+   {
+    "k": "light",
+    "label": "光照强度",
+    "min": 0,
+    "max": 3,
+    "step": 1,
+    "def": 2
+   }
+  ],
+  "data": {
+   "scene": "bio3d",
+   "shape": "photosynthesis",
+   "steps": [
+    "① 光反应（类囊体）：水光解放 O₂，产生 ATP 与 NADPH。",
+    "② 暗反应（叶绿体基质）：CO₂ 固定与还原，生成糖类。",
+    "③ 拖光照：光越强，光反应越快（光饱和点之前）。",
+    "④ 结论：6CO₂ + 6H₂O = C₆H₁₂O₆ + 6O₂（光照、叶绿体）。"
+   ],
+   "note": "光反应在类囊体薄膜，暗反应在叶绿体基质；光反应为暗反应供 ATP 与 NADPH",
+   "phases": [
+    "光反应：水光解，产生 ATP 与 NADPH",
+    "暗反应：CO₂ 固定",
+    "暗反应：C₃ 还原，生成糖类",
+    "产物输出"
+   ],
+   "phenomenon": "叶绿体：光能 → 化学能"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "bio-respiration",
+  "kind": "diagram",
+  "subject": "bio",
+  "grade": "高二",
+  "name": "bio-respiration（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "phase",
+    "label": "时期",
+    "min": 0,
+    "max": 2,
+    "step": 1,
+    "def": 0
+   }
+  ],
+  "data": {
+   "scene": "bio3d",
+   "shape": "respiration",
+   "steps": [
+    "① 第一阶段（细胞质基质）：葡萄糖 → 丙酮酸，少量 ATP。",
+    "② 第二阶段（线粒体基质）：丙酮酸 → CO₂，少量 ATP。",
+    "③ 第三阶段（线粒体内膜）：[H] + O₂ → H₂O，大量 ATP。",
+    "④ 结论：C₆H₁₂O₆ + 6O₂ = 6CO₂ + 6H₂O + 能量（38 ATP，示意）。"
+   ],
+   "note": "三阶段场所：细胞质基质 → 线粒体基质 → 线粒体内膜；第三阶段放能最多",
+   "phases": [
+    "第一阶段：葡萄糖 → 丙酮酸",
+    "第二阶段：丙酮酸 → CO₂",
+    "第三阶段：[H] + O₂ → H₂O"
+   ],
+   "phenomenon": "有氧呼吸：有机物彻底氧化分解，释放能量"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "bio-meiosis",
+  "kind": "diagram",
+  "subject": "bio",
+  "grade": "高二",
+  "name": "bio-meiosis（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "phase",
+    "label": "时期",
+    "min": 0,
+    "max": 7,
+    "step": 1,
+    "def": 0
+   }
+  ],
+  "data": {
+   "scene": "bio3d",
+   "shape": "meiosis",
+   "steps": [
+    "① 间期：染色体复制，2n=46 条染色体、92 条染色单体。",
+    "② 减数第一次分裂：同源染色体联会、四分体、分离，染色体数减半。",
+    "③ 减数第二次分裂：着丝粒分裂，染色单体分开。",
+    "④ 结论：精原细胞 → 4 个精细胞，各 n=23 条染色体。"
+   ],
+   "note": "2n=46 → 复制后 92 条染色单体 → 减数分裂后 n=23；与有丝分裂对比：有丝分裂染色体数不变",
+   "phases": [
+    "间期：染色体复制",
+    "减数第一次分裂前期：联会",
+    "减数第一次分裂后期：同源染色体分离",
+    "减数第一次分裂末期：2 个次级精母细胞",
+    "减数第二次分裂中期",
+    "减数第二次分裂后期：染色单体分开",
+    "末期：4 个精细胞",
+    "结果：n=23"
+   ],
+   "phenomenon": "减数分裂：染色体复制一次，细胞连续分裂两次"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "bio-immunity",
+  "kind": "diagram",
+  "subject": "bio",
+  "grade": "高二",
+  "name": "bio-immunity（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "phase",
+    "label": "时期",
+    "min": 0,
+    "max": 3,
+    "step": 1,
+    "def": 0
+   },
+   {
+    "k": "line",
+    "label": "免疫路线（0=体液免疫，1=细胞免疫）",
+    "min": 0,
+    "max": 1,
+    "step": 1,
+    "def": 0
+   }
+  ],
+  "data": {
+   "scene": "bio3d",
+   "shape": "immunity",
+   "steps": [
+    "① 识别：抗原进入，巨噬细胞呈递，T 细胞识别。",
+    "② 体液免疫：B 细胞增殖分化为浆细胞，分泌抗体。",
+    "③ 细胞免疫：T 细胞增殖分化为效应 T 细胞，裂解靶细胞。",
+    "④ 结论：抗体与抗原特异性结合；记忆细胞使二次应答更快更强。"
+   ],
+   "note": "体液免疫主角是抗体，细胞免疫主角是效应 T 细胞；记忆细胞保留免疫记忆",
+   "phases": [
+    "抗原入侵",
+    "识别与呈递",
+    "增殖分化",
+    "清除抗原"
+   ],
+   "phenomenon": "特异性免疫：体液免疫 + 细胞免疫"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "bio-hormone",
+  "kind": "diagram",
+  "subject": "bio",
+  "grade": "高二",
+  "name": "bio-hormone（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "glucose",
+    "label": "血糖浓度 (mmol/L)",
+    "min": 3,
+    "max": 10,
+    "step": 0.5,
+    "def": 5.5
+   },
+   {
+    "k": "phase",
+    "label": "时期",
+    "min": 0,
+    "max": 2,
+    "step": 1,
+    "def": 0
+   }
+  ],
+  "data": {
+   "scene": "bio3d",
+   "shape": "hormone",
+   "steps": [
+    "① 血糖升高：胰岛 B 细胞分泌胰岛素，促进组织细胞摄取、储存葡萄糖。",
+    "② 血糖降低：胰岛 A 细胞分泌胰高血糖素，促进肝糖原分解。",
+    "③ 拖血糖滑杆：看胰岛素与胰高血糖素的分泌量此消彼长。",
+    "④ 结论：负反馈调节维持血糖在 3.9–6.1 mmol/L；胰岛素是唯一降血糖激素。"
+   ],
+   "note": "血糖正常 3.9–6.1 mmol/L；胰岛素降血糖，胰高血糖素升血糖",
+   "phases": [
+    "血糖变化",
+    "激素分泌",
+    "血糖恢复正常"
+   ],
+   "phenomenon": "反馈调节：血糖稳定在正常范围"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "bio-nerve",
+  "kind": "diagram",
+  "subject": "bio",
+  "grade": "高二",
+  "name": "bio-nerve（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "t",
+    "label": "时间（动作电位进程）",
+    "min": 0,
+    "max": 10,
+    "step": 1,
+    "def": 5
+   },
+   {
+    "k": "phase",
+    "label": "时期",
+    "min": 0,
+    "max": 3,
+    "step": 1,
+    "def": 0
+   }
+  ],
+  "data": {
+   "scene": "bio3d",
+   "shape": "nerve",
+   "steps": [
+    "① 静息电位：外正内负，K⁺ 外流维持。",
+    "② 动作电位：受刺激后 Na⁺ 内流，膜电位反转为外负内正。",
+    "③ 复极化：K⁺ 外流，恢复静息电位；兴奋沿神经纤维传导。",
+    "④ 突触：兴奋经突触前膜释放神经递质传到下一个神经元；结论：兴奋以电信号传导，突触处以化学信号传递。"
+   ],
+   "note": "静息电位外正内负（约 −70 mV）；动作电位峰值约 +30 mV",
+   "phases": [
+    "静息状态",
+    "刺激：Na⁺ 内流",
+    "动作电位峰值",
+    "复极化：K⁺ 外流"
+   ],
+   "phenomenon": "神经冲动：电信号 → 化学信号 → 电信号"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "bio-ecosystem",
+  "kind": "diagram",
+  "subject": "bio",
+  "grade": "高二",
+  "name": "bio-ecosystem（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "level",
+    "label": "营养级（0=生产者，1=初级消费者，2=次级消费者，3=分解者）",
+    "min": 0,
+    "max": 3,
+    "step": 1,
+    "def": 0
+   }
+  ],
+  "data": {
+   "scene": "bio3d",
+   "shape": "ecosystem",
+   "steps": [
+    "① 生产者：绿色植物，光合作用固定太阳能。",
+    "② 消费者：植食动物 → 肉食动物，食物链逐级传递。",
+    "③ 分解者：细菌与真菌，分解动植物遗体。",
+    "④ 结论：生态系统 = 生物群落 + 非生物环境；食物链与食物网交织。"
+   ],
+   "note": "生产者、消费者、分解者 + 非生物环境构成生态系统",
+   "phenomenon": "食物链：生产者 → 初级消费者 → 次级消费者"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "bio-energy-flow",
+  "kind": "diagram",
+  "subject": "bio",
+  "grade": "高二",
+  "name": "bio-energy-flow（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "level",
+    "label": "营养级（0=生产者，1=初级消费者，2=次级消费者）",
+    "min": 0,
+    "max": 2,
+    "step": 1,
+    "def": 0
+   }
+  ],
+  "data": {
+   "scene": "bio3d",
+   "shape": "energy-flow",
+   "steps": [
+    "① 生产者固定的太阳能是能量流动的起点。",
+    "② 能量逐级递减：传递效率约 10%–20%。",
+    "③ 能量金字塔：生产者能量最多，营养级越高能量越少。",
+    "④ 结论：能量流动单向、不循环、逐级递减。"
+   ],
+   "note": "传递效率 10%–20%；生产者 100 → 初级消费者约 10–20 → 次级消费者约 1–4（示意）",
+   "phenomenon": "能量金字塔：逐级递减"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "bio-population",
+  "kind": "diagram",
+  "subject": "bio",
+  "grade": "高二",
+  "name": "bio-population（真 3D）",
+  "kw": "",
+  "desc": "",
+  "formula": "",
+  "point": "",
+  "q": "",
+  "params": [
+   {
+    "k": "t",
+    "label": "时间",
+    "min": 0,
+    "max": 10,
+    "step": 1,
+    "def": 5
+   },
+   {
+    "k": "K",
+    "label": "环境容纳量 K",
+    "min": 100,
+    "max": 1000,
+    "step": 100,
+    "def": 500
+   }
+  ],
+  "data": {
+   "scene": "bio3d",
+   "shape": "population",
+   "steps": [
+    "① J 形增长：理想条件，指数增长，Nₜ=N₀λᵗ。",
+    "② S 形增长：资源有限，增长减慢，趋近 K 值。",
+    "③ K 值：环境容纳量，种群数量在 K 值上下波动。",
+    "④ 结论：J 形是理想模型，S 形是现实模型；K/2 时增长最快。"
+   ],
+   "note": "S 形曲线：K/2 时增长速率最大；K 值是环境容纳量",
+   "phenomenon": "种群数量在 K 值上下波动"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "bio-dna-replication",
+  "kind": "diagram",
+  "subject": "bio",
+  "grade": "高二",
+  "name": "DNA 复制：半保留复制（真 3D）",
+  "kw": "DNA复制 半保留复制 复制叉",
+  "desc": "DNA 半保留复制：解旋、合成新链",
+  "formula": "半保留复制：子代 DNA = 母链 + 新链",
+  "point": "考点：DNA 的复制（必修二·基因的本质）",
+  "q": "DNA复制",
+  "params": [
+   {
+    "k": "phase",
+    "label": "时期",
+    "min": 0,
+    "max": 3,
+    "step": 1,
+    "def": 0
+   },
+   {
+    "k": "rot",
+    "label": "旋转角度 (°)",
+    "min": 0,
+    "max": 360,
+    "step": 5,
+    "def": 0
+   }
+  ],
+  "data": {
+   "scene": "bio3d",
+   "shape": "dna-replication",
+   "steps": [
+    "① 解旋：解旋酶打开双螺旋，形成复制叉。",
+    "② 合成：DNA 聚合酶以每条链为模板，按碱基互补配对合成新链。",
+    "③ 半保留：每个新 DNA 一条旧链、一条新链。",
+    "④ 结论：DNA 复制是边解旋边复制、半保留复制。"
+   ],
+   "note": "半保留复制：子代 DNA 各含一条母链；复制需要模板、原料、能量、酶",
+   "phases": [
+    "解旋：形成复制叉",
+    "合成新链",
+    "两个子代 DNA",
+    "半保留复制完成"
+   ],
+   "phenomenon": "半保留复制：一条旧链 + 一条新链"
+  },
+  "engine": "scenekit"
+ },
+ {
+  "id": "bio-phototropism",
+  "kind": "diagram",
+  "subject": "bio",
+  "grade": "高二",
+  "name": "植物向光性（真 3D）",
+  "kw": "向光性 生长素 胚芽鞘",
+  "desc": "单侧光下生长素分布不均，胚芽鞘向光弯曲",
+  "formula": "单侧光 → 生长素分布不均 → 向光弯曲",
+  "point": "考点：植物激素调节（选必一·稳态与调节）",
+  "q": "植物向光性",
+  "params": [
+   {
+    "k": "light",
+    "label": "单侧光强度",
+    "min": 0,
+    "max": 3,
+    "step": 1,
+    "def": 2
+   },
+   {
+    "k": "t",
+    "label": "时间 (h)",
+    "min": 0,
+    "max": 12,
+    "step": 1,
+    "def": 6
+   }
+  ],
+  "data": {
+   "scene": "bio3d",
+   "shape": "phototropism",
+   "steps": [
+    "① 单侧光照射：向光侧生长素少，背光侧生长素多。",
+    "② 生长素分布不均：背光侧生长快，向光侧生长慢。",
+    "③ 胚芽鞘向光弯曲生长。",
+    "④ 结论：向光性是生长素分布不均引起的；生长素促进生长。"
+   ],
+   "note": "生长素在背光侧分布多，背光侧生长快，胚芽鞘向光弯曲",
+   "phenomenon": "向光弯曲：背光侧生长快"
+  },
+  "engine": "scenekit"
+ }
+]

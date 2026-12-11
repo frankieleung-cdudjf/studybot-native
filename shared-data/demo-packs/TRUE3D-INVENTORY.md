@@ -109,6 +109,37 @@
   demo-math.json 65→49；demo-chem.json 33→17；demo-bio.json 16、demo-geo.json 16 未动。
 - 详见报告 V95-LANE2-REPORT.md。
 
+## v9.6 Lane 2 完成（2026-12-11）：真 3D 89 → 185 / 185，全部完成
+
+- **Batch 5 化学 28**（`demo-true3d-batch5.json`）：离子晶格返工 7（NaCl/KCl/CaO/MgO/
+  Fe₂O₃/CaCO₃/石墨，全部由“单个分子”改画晶格，新场景 `lattice3d`）+ 反应装置 10
+  （新场景 `beaker3d`/`electro3d`：锌/铁置换、碳酸钙与盐酸、氢气燃烧、铝/镁与盐酸、
+  中和滴定、光合/呼吸、电解水）+ 净新增 11（晶体结构 CsCl/金刚石对比、盐类水解、
+  酯化反应、苯的硝化、电化学腐蚀、工业制硝酸、海水提溴/提镁、原电池系列扩展、
+  活化能曲线、分子间氢键、蛋白质结构）。其中 `chem-benzene-nitration` 新 id
+  （`chem-benzene` 已是 Batch 4 苯分子，避免重复 id）。
+- **Batch 6 数学 50**（`demo-true3d-batch6.json`）：49 个坐标类迁移（新场景
+  `curve3d`：函数 19 用表达式求值器采样、圆锥曲线 14 参数化、向量 7 箭头、
+  统计/数列 9 柱体与曲线）+ 新增 1 个圆锥截面（`math-conic-section`，待新增 #15
+  并入圆锥曲线路线，补足数学 50 个）。数据修正 2 处：`math-func-odd` 的 expr 去掉
+  无用 c（`a*x^3+b*x`，奇函数须过原点）；`math-vector-add` 的 point 乱码已修。
+- **Batch 7 生物 18**（`demo-true3d-batch7.json`）：16 个迁移（新场景 `bio3d`：
+  DNA 双螺旋首项，余 15 个按复核清单逐项重参数化）+ 净新增 2（DNA 复制、
+  植物向光性）。染色体数目口径统一：2n=46，复制后 92 条染色单体，减数分裂后 n=23。
+- **剩余 0 个**：demo-math/demo-physics/demo-chem/demo-bio.json 全部清空（0 条）；
+  真 3D 模型 185 个 id 唯一；App 模型总数 201（185 真 3D + 16 地理 2D）。
+- **捆绑包同步修复**：此前 ios/StudyBot/Resources/demo-packs/ 与
+  android/app/src/main/assets/demo-packs/ 是旧数据——Batch 3/4 的 JSON 从未同步进去，
+  demo-math.json 仍含 65 条旧 2D（含已迁移的 15 个立体几何）、demo-physics.json 仍含
+  32 条旧 2D、batch2 漏了楞次定律第 5 步。本轮把 shared-data/demo-packs/ 全部 12 个
+  JSON 同步进两端捆绑包（含 batch3–7），并注册 batch5/6/7（Stores.swift、
+  Repository.kt）。Xcode 工程对 demo-packs 是文件夹引用，新增文件自动进包。
+- **Android 读数双实现统一**：`True3DReadout` composable（旧版，只覆盖 Batch 1/2 的
+  9 个场景）与 DemoScreen 调用的 `true3DReadouts()`（全场景）此前并存，详情页会
+  渲染两份读数，且新场景在旧版里掉回参数回显。本轮旧版改为直接调用
+  `true3DReadouts()`，单份口径（删除旧版 when 约 536 行）。
+- 详见报告 V96-LANE2-REPORT.md。
+
 ## 演示空间样板对照（zhen-3dmo-xing-xiao-guo-yan-shi）
 
 演示空间已产出，可玩样板 **6 组场景 / 7 个模型**（Three.js，本地 three.min.js）：

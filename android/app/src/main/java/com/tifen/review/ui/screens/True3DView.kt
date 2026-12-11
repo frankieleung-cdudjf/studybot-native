@@ -37,6 +37,9 @@ import javax.microedition.khronos.egl.EGLConfig
 import javax.microedition.khronos.opengles.GL10
 import kotlin.math.PI
 import kotlin.math.acos
+import kotlin.math.atan2
+import kotlin.math.exp
+import kotlin.math.roundToInt
 import kotlin.math.cos
 import kotlin.math.hypot
 import kotlin.math.max
@@ -525,7 +528,67 @@ object True3DMath {
         3 -> MitosisResult(92, 0, "4C")
         else -> MitosisResult(46, 46, "2C（每子细胞）")
     }
+    // v9.6 Lane 2 Batch 5/6/7 纯函数（与 iOS True3D 同口径）
+    data class LatticeInfo(val a: String, val coord: Int, val cell: String, val rho: String)
+    fun latticeInfo(shape: String): LatticeInfo = when (shape) {
+        "nacl" -> LatticeInfo("563 pm", 6, "Na⁺ 4、Cl⁻ 4", "2.16 g/cm³")
+        "kcl" -> LatticeInfo("629 pm", 6, "K⁺ 4、Cl⁻ 4", "1.98 g/cm³")
+        "cao" -> LatticeInfo("481 pm", 6, "Ca²⁺ 4、O²⁻ 4", "3.34 g/cm³")
+        "mgo" -> LatticeInfo("421 pm", 6, "Mg²⁺ 4、O²⁻ 4", "3.58 g/cm³")
+        "fe2o3" -> LatticeInfo("a=503 pm、c=1375 pm", 6, "Fe³⁺:O²⁻ = 2:3", "5.26 g/cm³")
+        "caco3" -> LatticeInfo("方解石", 6, "Ca²⁺:CO₃²⁻ = 1:1", "2.71 g/cm³")
+        "graphite" -> LatticeInfo("层间距 335 pm", 3, "层内 C—C 142 pm", "2.26 g/cm³")
+        "crystal" -> LatticeInfo("CsCl 412 pm / 金刚石 357 pm", 8, "CsCl 配位 8；金刚石配位 4", "3.99 / 3.51 g/cm³")
+        else -> LatticeInfo("—", 6, "—", "—")
+    }
+    data class GasResult(val h2: Double, val o2: Double)
+    fun electrolysisGas(progress: Double, current: Double): GasResult {
+        val total = current * progress
+        return GasResult(2 * total / 3, total / 3)
+    }
+    fun normalPDF(x: Double, mu: Double, sigma: Double): Double {
+        if (sigma <= 0) return 0.0
+        val z = (x - mu) / sigma
+        return exp(-z * z / 2) / (sigma * sqrt(2 * PI))
+    }
+    fun factorial(n: Int): Double = if (n <= 1) 1.0 else (2..n).fold(1.0) { acc, i -> acc * i }
+    fun binomialPMF(n: Int, k: Int, p: Double): Double {
+        if (n < 0 || k < 0 || k > n || p < 0 || p > 1) return 0.0
+        return factorial(n) / (factorial(k) * factorial(n - k)) * p.pow(k) * (1 - p).pow(n - k)
+    }
+    fun geoSum(a1: Double, q: Double, n: Int): Double {
+        if (n <= 0) return 0.0
+        if (kotlin.math.abs(q - 1) < 1e-9) return a1 * n
+        return a1 * (1 - q.pow(n)) / (1 - q)
+    }
+    fun arithSum(a1: Double, d: Double, n: Int): Double = n * (2 * a1 + (n - 1) * d) / 2
+    data class MeiosisResult(val chrom: Int, val chromatids: Int)
+    fun meiosisCounts(phase: Int): MeiosisResult = when (phase) {
+        0, 1, 2 -> MeiosisResult(46, 92)
+        3, 4 -> MeiosisResult(23, 46)
+        5 -> MeiosisResult(46, 0)
+        else -> MeiosisResult(23, 0)
+    }
+    fun bloodTypeCross(father: Int, mother: Int): String {
+        val genes = listOf(listOf("IA", "IA"), listOf("IA", "i"), listOf("IB", "IB"), listOf("IB", "i"), listOf("i", "i"))
+        if (father !in genes.indices || mother !in genes.indices) return "—"
+        val counts = mutableMapOf<String, Int>()
+        for (g1 in genes[father]) for (g2 in genes[mother]) {
+            val pair = listOf(g1, g2).sorted().joinToString("")
+            counts[pair] = (counts[pair] ?: 0) + 1
+        }
+        fun pheno(g: String): String = when {
+            g.contains("IA") && g.contains("IB") -> "AB"
+            g.contains("IA") -> "A"
+            g.contains("IB") -> "B"
+            else -> "O"
+        }
+        val ph = mutableMapOf<String, Int>()
+        for ((g, c) in counts) ph[pheno(g)] = (ph[pheno(g)] ?: 0) + c
+        return ph.toSortedMap().map { (k, v) -> "${k}型 $v/4" }.joinToString("、")
+    }
 }
+
 
 // ---------------------------------------------------------------------
 // OpenGL ES 2.0 渲染器：单色着色器 + 三角网格 / 线带 + 轨道相机
@@ -859,6 +922,13 @@ private class True3DRenderer : GLSurfaceView.Renderer {
             "collision3d" -> buildCollision(m, effProgress)
             "solid3d" -> buildSolid(m)
             "mol3d" -> buildMol(m)
+            // v9.6 Lane 2 Batch 5/6/7：晶格 / 烧杯 / 电解 / 工业流程 / 数学曲线 / 生物
+            "lattice3d" -> buildLattice(m)
+            "beaker3d" -> buildBeaker(m, effProgress)
+            "electro3d" -> buildElectro(m, effProgress)
+            "plant3d" -> buildPlant(m, effProgress)
+            "curve3d" -> buildCurve(m)
+            "bio3d" -> buildBio(m)
             else -> emptyList()
         }
     }
@@ -2882,6 +2952,20 @@ private class True3DRenderer : GLSurfaceView.Renderer {
             val a = pts[i]; val b = pts[j]
             val grey = floatArrayOf(0.7f, 0.7f, 0.75f)
             when (order) {
+                0 -> {
+                    // 氢键（虚线）：沿键方向画 3 段短杆，中间留空
+                    val dx = b[0] - a[0]; val dy = b[1] - a[1]; val dz = b[2] - a[2]
+                    for (seg in 0 until 3) {
+                        val t0 = seg * 0.32f; val t1 = t0 + 0.2f
+                        val rod = MeshBuilder()
+                        rod.rod(
+                            floatArrayOf(a[0] + dx * t0, a[1] + dy * t0, a[2] + dz * t0),
+                            floatArrayOf(a[0] + dx * t1, a[1] + dy * t1, a[2] + dz * t1),
+                            0.035f
+                        )
+                        out += triDraw(rod.tris.toFloatArray(), grey)
+                    }
+                }
                 1 -> {
                     val rod = MeshBuilder(); rod.rod(a, b, 0.05f)
                     out += triDraw(rod.tris.toFloatArray(), grey)
@@ -2933,6 +3017,746 @@ private class True3DRenderer : GLSurfaceView.Renderer {
         return out
     }
 }
+
+    // ---- v9.6 Lane 2 Batch 5/6/7 新场景（Android GL 层无 3D 钉住文字，字母/数值读数放下方读数面板） ----
+
+    private fun ionColorF(ion: String): FloatArray = when (ion) {
+        "Na+" -> floatArrayOf(0.62f, 0.45f, 0.95f)
+        "Cl-" -> floatArrayOf(0.2f, 0.85f, 0.2f)
+        "K+" -> floatArrayOf(0.75f, 0.55f, 1f)
+        "Ca2+" -> floatArrayOf(1f, 0.6f, 0.1f)
+        "O2-" -> floatArrayOf(1f, 0.2f, 0.2f)
+        "Mg2+" -> floatArrayOf(0.1f, 0.8f, 0.8f)
+        "Fe3+" -> floatArrayOf(0.65f, 0.35f, 0.15f)
+        "Cs+" -> floatArrayOf(0.85f, 0.65f, 1f)
+        "C" -> floatArrayOf(0.25f, 0.25f, 0.25f)
+        else -> floatArrayOf(1f, 1f, 1f)
+    }
+
+    private fun axesDraws(len: Float = 3.4f): List<Draw> {
+        val grey = floatArrayOf(0.8f, 0.8f, 0.8f)
+        return listOf(
+            lineDraw(listOf(floatArrayOf(-len, 0f, 0f), floatArrayOf(len, 0f, 0f)), grey, "coords"),
+            lineDraw(listOf(floatArrayOf(0f, -len, 0f), floatArrayOf(0f, len, 0f)), grey, "coords"),
+            lineDraw(listOf(floatArrayOf(0f, 0f, -len), floatArrayOf(0f, 0f, len)), grey, "coords")
+        )
+    }
+
+    private fun MeshBuilder.sphereAt(out: MutableList<Draw>, x: Float, y: Float, z: Float, r: Float, color: FloatArray, alpha: Float = 1f) {
+        sphere(x, y, z, r)
+        out += triDraw(tris.toFloatArray(), color, alpha)
+        tris.clear()
+    }
+
+    private fun MeshBuilder.rodAt(out: MutableList<Draw>, a: FloatArray, b: FloatArray, r: Float, color: FloatArray, kind: String = "model") {
+        rod(a, b, r)
+        out += triDraw(tris.toFloatArray(), color, 1f, kind)
+        tris.clear()
+    }
+
+    private fun MeshBuilder.boxAt(out: MutableList<Draw>, cx: Float, cy: Float, cz: Float, sx: Float, sy: Float, sz: Float, color: FloatArray, alpha: Float = 1f) {
+        box(cx, cy, cz, sx, sy, sz)
+        out += triDraw(tris.toFloatArray(), color, alpha)
+        tris.clear()
+    }
+
+    private fun MeshBuilder.cylAt(out: MutableList<Draw>, cx: Float, cy: Float, cz: Float, rTop: Float, rBottom: Float, h: Float, color: FloatArray, alpha: Float = 1f) {
+        cylinder(cx, cy, cz, rTop, rBottom, h)
+        out += triDraw(tris.toFloatArray(), color, alpha)
+        tris.clear()
+    }
+
+    // ---- 晶格 ----
+    private fun buildLattice(m: DemoModel): List<Draw> {
+        val out = ArrayList<Draw>()
+        val shape = m.data.shape ?: "nacl"
+        val n = maxOf(2, p("n", 2.0).toInt())
+        val rot = p("rot", 0.0) * PI / 180
+        val cosR = cos(rot).toFloat(); val sinR = sin(rot).toFloat()
+        fun rotPt(x: Float, y: Float, z: Float) = floatArrayOf(x * cosR + z * sinR, y, -x * sinR + z * cosR)
+        fun ion(x: Double, y: Double, z: Double, r: Float, color: FloatArray) {
+            val pt = rotPt(x.toFloat(), y.toFloat(), z.toFloat())
+            val b = MeshBuilder(); b.sphereAt(out, pt[0], pt[1], pt[2], r, color)
+        }
+        fun rodP(ax: Double, ay: Double, az: Double, bx: Double, by: Double, bz: Double, r: Float, color: FloatArray) {
+            val b = MeshBuilder()
+            b.rodAt(out, rotPt(ax.toFloat(), ay.toFloat(), az.toFloat()), rotPt(bx.toFloat(), by.toFloat(), bz.toFloat()), r, color)
+        }
+        out += axesDraws(3.2f)
+        val white = floatArrayOf(1f, 1f, 1f)
+        when (shape) {
+            "nacl", "kcl", "cao", "mgo" -> {
+                val (cat, an) = when (shape) {
+                    "kcl" -> ionColorF("K+") to ionColorF("Cl-")
+                    "cao" -> ionColorF("Ca2+") to ionColorF("O2-")
+                    "mgo" -> ionColorF("Mg2+") to ionColorF("O2-")
+                    else -> ionColorF("Na+") to ionColorF("Cl-")
+                }
+                val d = 0.85; val o = -d * (n - 1) / 2
+                for (i in 0 until n) for (j in 0 until n) for (k in 0 until n) {
+                    val isCat = (i + j + k) % 2 == 0
+                    ion(o + i * d, o + j * d, o + k * d, if (isCat) 0.24f else 0.3f, if (isCat) cat else an)
+                }
+            }
+            "fe2o3" -> {
+                for (layer in 0 until 2) {
+                    val y = if (layer == 0) -0.7 else 0.7
+                    for (i in 0 until 3) {
+                        val a = i * 2 * PI / 3 + layer * PI / 3
+                        ion(cos(a) * 1.1, y, sin(a) * 1.1, 0.3f, ionColorF("O2-"))
+                    }
+                }
+                for (i in 0 until 4) {
+                    val a = i * PI / 2 + PI / 4
+                    ion(cos(a) * 0.55, 0.0, sin(a) * 0.55, 0.24f, ionColorF("Fe3+"))
+                }
+            }
+            "caco3" -> {
+                for (ix in 0 until 2) for (iz in 0 until 2) {
+                    val x = ix * 1.8 - 0.9; val z = iz * 1.8 - 0.9
+                    ion(x, 0.0, z, 0.26f, ionColorF("Ca2+"))
+                    val y = if ((ix + iz) % 2 == 0) 1.1 else -1.1
+                    ion(x, y, z, 0.16f, ionColorF("C"))
+                    for (i in 0 until 3) {
+                        val a = i * 2 * PI / 3
+                        val ox = x + cos(a) * 0.42; val oz = z + sin(a) * 0.42
+                        ion(ox, y, oz, 0.2f, ionColorF("O2-"))
+                        rodP(x, y, z, ox, y, oz, 0.04f, white)
+                    }
+                }
+            }
+            "graphite" -> {
+                for (layer in 0 until 2) {
+                    val y = if (layer == 0) -0.85 else 0.85
+                    var prev: FloatArray? = null; var first: FloatArray? = null
+                    for (i in 0 until 6) {
+                        val a = i * PI / 3
+                        val pt = floatArrayOf(cos(a).toFloat(), y.toFloat(), sin(a).toFloat())
+                        ion(pt[0].toDouble(), y, pt[2].toDouble(), 0.22f, ionColorF("C"))
+                        if (first == null) first = pt
+                        if (prev != null) rodP(prev[0].toDouble(), prev[1].toDouble(), prev[2].toDouble(), pt[0].toDouble(), pt[1].toDouble(), pt[2].toDouble(), 0.04f, white)
+                        prev = pt
+                    }
+                    if (prev != null && first != null) rodP(prev[0].toDouble(), prev[1].toDouble(), prev[2].toDouble(), first[0].toDouble(), first[1].toDouble(), first[2].toDouble(), 0.04f, white)
+                }
+                rodP(1.0, -0.85, 0.0, 1.0, 0.85, 0.0, 0.02f, floatArrayOf(0.8f, 0.8f, 0.8f))
+            }
+            else -> { // crystal：t=0 CsCl，t=1 金刚石
+                if (p("t", 0.0) < 0.5) {
+                    for (ix in 0 until 2) for (iy in 0 until 2) for (iz in 0 until 2) {
+                        val x = ix * 1.8 - 0.9; val y = iy * 1.8 - 0.9; val z = iz * 1.8 - 0.9
+                        ion(x, y, z, 0.26f, ionColorF("Cl-"))
+                        rodP(x, y, z, 0.0, 0.0, 0.0, 0.02f, white)
+                    }
+                    ion(0.0, 0.0, 0.0, 0.3f, ionColorF("Cs+"))
+                } else {
+                    for (ix in 0 until 2) for (iy in 0 until 2) for (iz in 0 until 2) {
+                        ion(ix * 1.8 - 0.9, iy * 1.8 - 0.9, iz * 1.8 - 0.9, 0.22f, ionColorF("C"))
+                    }
+                    val inners = listOf(
+                        Triple(0.45, 0.45, 0.45), Triple(0.45, -0.45, -0.45),
+                        Triple(-0.45, 0.45, -0.45), Triple(-0.45, -0.45, 0.45)
+                    )
+                    for ((qx, qy, qz) in inners) {
+                        ion(qx, qy, qz, 0.22f, ionColorF("C"))
+                        val vx = if (qx > 0) 0.9 else -0.9; val vy = if (qy > 0) 0.9 else -0.9; val vz = if (qz > 0) 0.9 else -0.9
+                        rodP(qx, qy, qz, vx, vy, vz, 0.04f, white)
+                    }
+                }
+            }
+        }
+        return out
+    }
+
+    // ---- 烧杯/试管反应 ----
+    private fun buildBeaker(m: DemoModel, effProgress: Float): List<Draw> {
+        val out = ArrayList<Draw>()
+        val shape = m.data.shape ?: "zn-cuso4"
+        val prog = effProgress.toDouble()
+        fun mix(a: FloatArray, b: FloatArray, t: Float): FloatArray =
+            floatArrayOf(a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t)
+        val (c0, c1) = when (shape) {
+            "zn-cuso4", "fe-cuso4" -> floatArrayOf(0.15f, 0.45f, 0.95f) to floatArrayOf(0.75f, 0.85f, 0.9f)
+            "neutralization" -> floatArrayOf(0.95f, 0.95f, 0.95f) to floatArrayOf(0.95f, 0.5f, 0.65f)
+            "photosynthesis" -> floatArrayOf(0.5f, 0.85f, 0.95f) to floatArrayOf(0.5f, 0.85f, 0.95f)
+            "esterification", "benzene" -> floatArrayOf(0.95f, 0.95f, 0.95f) to floatArrayOf(0.95f, 0.8f, 0.3f)
+            else -> floatArrayOf(0.95f, 0.95f, 0.95f) to floatArrayOf(0.95f, 0.95f, 0.95f)
+        }
+        val b = MeshBuilder()
+        // 烧杯玻璃（透明）+ 溶液
+        b.cylAt(out, 0f, 1.2f, 0f, 1.3f, 1.3f, 2.4f, floatArrayOf(0.9f, 0.9f, 0.9f), 0.16f)
+        b.cylAt(out, 0f, 0.85f, 0f, 1.15f, 1.15f, 1.6f, mix(c0, c1, effProgress), 0.85f)
+        when (shape) {
+            "zn-cuso4", "fe-cuso4" -> {
+                val stripCol = if (shape == "zn-cuso4") floatArrayOf(0.75f, 0.75f, 0.75f) else floatArrayOf(0.5f, 0.5f, 0.5f)
+                b.boxAt(out, -0.6f, 1.3f, 0.7f, 0.18f, 1.4f, 0.08f, stripCol)
+                b.sphereAt(out, -0.6f, 0.7f, 0.7f, (0.08f + effProgress * 0.22f), floatArrayOf(0.85f, 0.35f, 0.15f))
+            }
+            "caco3-hcl", "al-hcl", "mg-hcl" -> {
+                b.boxAt(out, 0f, (0.25f + (1 - effProgress) * 0.2f), 0f, 0.5f, 0.3f, 0.4f, floatArrayOf(0.85f, 0.85f, 0.85f))
+            }
+            "neutralization" -> {
+                b.cylAt(out, 0.9f, 3.0f, 0f, 0.09f, 0.09f, 1.6f, floatArrayOf(0.9f, 0.9f, 0.9f), 0.5f)
+            }
+            "h2-burn" -> {
+                b.cylAt(out, 0f, 0.9f, 0f, 0.0f, 0.35f, 1.2f, floatArrayOf(0.5f, 0.75f, 1f))
+                for (i in 0 until maxOf(1, (prog * 6).toInt())) {
+                    b.sphereAt(out, (-0.5f + i * 0.2f), 2.6f, 0.9f, 0.06f, floatArrayOf(0.7f, 0.9f, 1f))
+                }
+            }
+            "photosynthesis" -> {
+                for (i in 0 until 3) {
+                    b.boxAt(out, (-0.5f + i * 0.5f), 1.0f, 0f, 0.08f, 0.9f, 0.3f, floatArrayOf(0.15f, 0.7f, 0.3f))
+                }
+            }
+            "corrosion" -> {
+                b.rodAt(out, floatArrayOf(-0.5f, 0.3f, 0.5f), floatArrayOf(0.5f, 1.6f, 0.5f), 0.09f, floatArrayOf(0.55f, 0.55f, 0.55f))
+                for (i in 0 until maxOf(1, (prog * 5).toInt())) {
+                    b.sphereAt(out, (-0.3f + i * 0.18f), (0.7f + i * 0.14f), 0.5f, 0.09f, floatArrayOf(0.6f, 0.3f, 0.1f))
+                }
+            }
+        }
+        val gasShapes = setOf("caco3-hcl", "al-hcl", "mg-hcl", "photosynthesis", "respiration", "h2-burn")
+        if (shape in gasShapes || (shape == "corrosion" && p("t", 0.0) >= 0.5)) {
+            val nB = maxOf(1, (prog * 8).toInt())
+            for (i in 0 until nB) {
+                val ang = i * 2.4
+                b.sphereAt(out, (cos(ang) * 0.7).toFloat(), (0.5f + effProgress * 1.2f + (i % 3) * 0.3f), (sin(ang) * 0.7).toFloat(), 0.07f, floatArrayOf(1f, 1f, 1f), 0.7f)
+            }
+        }
+        if (shape == "esterification" || shape == "benzene") {
+            b.cylAt(out, 0f, 1.55f, 0f, 1.15f, 1.15f, (0.25f + effProgress * 0.3f), floatArrayOf(0.95f, 0.8f, 0.3f), 0.9f)
+        }
+        return out
+    }
+
+    // ---- 电解/原电池 ----
+    private fun buildElectro(m: DemoModel, effProgress: Float): List<Draw> {
+        val out = ArrayList<Draw>()
+        val shape = m.data.shape ?: "electrolysis-water"
+        val prog = effProgress.toDouble()
+        val b = MeshBuilder()
+        b.boxAt(out, 0f, 0.9f, 0f, 2.6f, 1.8f, 1.2f, floatArrayOf(0.9f, 0.9f, 0.9f), 0.14f)
+        b.boxAt(out, 0f, 0.65f, 0f, 2.4f, 1.2f, 1.0f, floatArrayOf(0.6f, 0.85f, 1f), 0.5f)
+        if (shape == "electrolysis-water") {
+            for ((x, _) in listOf(-0.9f to "c", 0.9f to "a")) {
+                b.boxAt(out, x, 1.2f, 0f, 0.12f, 1.5f, 0.8f, floatArrayOf(0.5f, 0.5f, 0.5f))
+            }
+            b.boxAt(out, 0f, 2.6f, 0f, 0.7f, 0.5f, 0.4f, floatArrayOf(0.9f, 0.3f, 0.2f))
+            for (i in 0 until maxOf(1, (prog * 8).toInt())) {
+                b.sphereAt(out, -0.9f, (0.4f + (i % 4) * 0.3f), 0.5f, 0.07f, floatArrayOf(1f, 1f, 1f), 0.75f)
+            }
+            for (i in 0 until maxOf(1, (prog * 4).toInt())) {
+                b.sphereAt(out, 0.9f, (0.4f + (i % 4) * 0.3f), 0.5f, 0.07f, floatArrayOf(1f, 1f, 1f), 0.75f)
+            }
+            // H⁺ 移向阴极、OH⁻ 移向阳极（箭头 fx）
+            val hx = (-0.9 + (1 - prog) * 0.8).toFloat()
+            out += arrowDraws(floatArrayOf(hx, 0.6f, 0.6f), floatArrayOf(-0.9f, 0.6f, 0.6f), floatArrayOf(0.3f, 0.85f, 1f))
+            val ox = (0.9 - (1 - prog) * 0.8).toFloat()
+            out += arrowDraws(floatArrayOf(ox, 1.1f, 0.6f), floatArrayOf(0.9f, 1.1f, 0.6f), floatArrayOf(1f, 0.6f, 0.6f))
+        } else {
+            b.boxAt(out, -0.9f, 1.2f, 0f, 0.12f, 1.5f, 0.8f, floatArrayOf(0.75f, 0.75f, 0.75f))
+            b.boxAt(out, 0.9f, 1.2f, 0f, 0.12f, 1.5f, 0.8f, floatArrayOf(0.85f, 0.4f, 0.2f))
+            b.rodAt(out, floatArrayOf(-0.9f, 2.0f, 0f), floatArrayOf(0.9f, 2.0f, 0f), 0.04f, floatArrayOf(1f, 0.8f, 0.2f))
+            b.sphereAt(out, 0f, 2.0f, 0f, 0.22f, floatArrayOf(1f, 0.85f, 0.3f))
+            for (i in 0 until 5) {
+                val fx = (-0.9 + ((prog + i * 0.2) % 1.0) * 1.8).toFloat()
+                b.sphereAt(out, fx, 2.0f, 0f, 0.06f, floatArrayOf(0.3f, 0.85f, 1f))
+            }
+            b.rodAt(out, floatArrayOf(-0.4f, 0.3f, -0.55f), floatArrayOf(0.4f, 0.3f, -0.55f), 0.08f, floatArrayOf(0.7f, 0.9f, 1f))
+        }
+        return out
+    }
+
+    // ---- 工业流程 ----
+    private fun buildPlant(m: DemoModel, effProgress: Float): List<Draw> {
+        val out = ArrayList<Draw>()
+        val shape = m.data.shape ?: "nitric-acid"
+        val stage = minOf(2, (effProgress * 3).toInt())
+        val b = MeshBuilder()
+        for (i in 0 until 3) {
+            val x = (i * 1.9f - 1.9f)
+            val col = if (i == stage) floatArrayOf(0.95f, 0.6f, 0.15f) else floatArrayOf(0.55f, 0.55f, 0.55f)
+            b.cylAt(out, x, 1.1f, 0f, 0.55f, 0.55f, 2.0f, col)
+            if (i < 2) {
+                out += arrowDraws(floatArrayOf(x + 0.6f, 1.1f, 0f), floatArrayOf(x + 1.3f, 1.1f, 0f), floatArrayOf(1f, 0.8f, 0.2f))
+            }
+        }
+        return out
+    }
+
+    // ---- 数学曲线 3D（Android：与 iOS 同口径；文字标注见读数面板） ----
+    private fun buildCurve(m: DemoModel): List<Draw> {
+        val out = ArrayList<Draw>()
+        val shape = m.data.shape ?: "func"
+        val s = 0.42f
+        fun M(x: Double, y: Double) = floatArrayOf((x * s).toFloat(), (y * s).toFloat(), 0f)
+        fun curveLine(pts: List<FloatArray>, color: FloatArray, kind: String = "model") {
+            if (pts.size >= 2) out += lineDraw(pts, color, kind)
+        }
+        fun dot(pt: FloatArray, color: FloatArray, r: Float = 0.09f) {
+            val b = MeshBuilder(); b.sphereAt(out, pt[0], pt[1], pt[2], r, color)
+        }
+        out += axesDraws(3.4f)
+        val cyan = floatArrayOf(0.3f, 0.85f, 1f)
+        val grey = floatArrayOf(0.7f, 0.7f, 0.7f)
+        val orange = floatArrayOf(1f, 0.6f, 0.2f)
+        val red = floatArrayOf(1f, 0.2f, 0.2f)
+        when (shape) {
+            "func" -> {
+                val expr = m.data.expr ?: ""
+                // 采样：与 iOS sampleFunction 同口径（|y|<=12，跳变>8 断开）
+                var segs = ArrayList<ArrayList<Pair<Double, Double>>>()
+                var cur = ArrayList<Pair<Double, Double>>()
+                for (i in 0..240) {
+                    val x = -6.0 + i * 12.0 / 240
+                    val y = ExprEval.eval(expr, x, params)
+                    if (y != null && kotlin.math.abs(y) <= 12) {
+                        if (cur.isNotEmpty() && kotlin.math.abs(y - cur.last().second) > 8) {
+                            segs.add(cur); cur = ArrayList()
+                        }
+                        cur.add(x to y)
+                    } else if (cur.isNotEmpty()) { segs.add(cur); cur = ArrayList() }
+                }
+                if (cur.isNotEmpty()) segs.add(cur)
+                for (seg in segs) {
+                    if (seg.size >= 2) curveLine(seg.map { M(it.first, it.second) }, cyan)
+                }
+                // 零点（绿点）与极值点（橙点）
+                for (seg in segs) {
+                    for (i in 1 until seg.size) {
+                        val (ax, ay) = seg[i - 1]; val (bx, by) = seg[i]
+                        if ((ay < 0 && by > 0) || (ay > 0 && by < 0)) {
+                            val t = kotlin.math.abs(ay) / (kotlin.math.abs(ay) + kotlin.math.abs(by))
+                            dot(M(ax + (bx - ax) * t, 0.0), floatArrayOf(0.2f, 0.9f, 0.2f))
+                        }
+                    }
+                }
+            }
+            "conic-ellipse", "conic-ellipse-focus" -> {
+                val a = p("a", 3.0); val b = p("b", 2.0)
+                val pts = (0..120).map { i -> val t = i / 120.0 * 2 * PI; M(a * cos(t), b * sin(t)) }
+                curveLine(pts, cyan)
+                val c = sqrt(maxOf(a * a - b * b, 0.0))
+                dot(M(c, 0.0), red); dot(M(-c, 0.0), red)
+            }
+            "conic-hyperbola", "conic-hyperbola-asym" -> {
+                val a = p("a", 2.0); val b = p("b", 2.0)
+                for (sgn in listOf(-1.0, 1.0)) {
+                    for (sgnY in listOf(1.0, -1.0)) {
+                        val pts = (0..60).map { i ->
+                            val x = a + i / 60.0 * 4
+                            val y = b * sqrt(maxOf(x * x / (a * a) - 1, 0.0))
+                            M(sgn * x, sgnY * y)
+                        }
+                        curveLine(pts, cyan)
+                    }
+                }
+                curveLine(listOf(M(-6.0, -6 * b / a), M(6.0, 6 * b / a)), grey, "fx")
+                curveLine(listOf(M(-6.0, 6 * b / a), M(6.0, -6 * b / a)), grey, "fx")
+                val c = sqrt(a * a + b * b)
+                dot(M(c, 0.0), red)
+            }
+            "conic-parabola-right" -> {
+                val pp = p("p", 2.0)
+                val pts = (0..80).map { i -> val y = -4 + i / 80.0 * 8; M(y * y / (2 * pp), y) }
+                curveLine(pts, cyan)
+                dot(M(pp / 2, 0.0), red)
+                curveLine(listOf(M(-pp / 2, -4.0), M(-pp / 2, 4.0)), grey, "fx")
+            }
+            "conic-parabola-left" -> {
+                val pp = p("p", 2.0)
+                val pts = (0..80).map { i -> val y = -4 + i / 80.0 * 8; M(-y * y / (2 * pp), y) }
+                curveLine(pts, cyan)
+                dot(M(-pp / 2, 0.0), red)
+                curveLine(listOf(M(pp / 2, -4.0), M(pp / 2, 4.0)), grey, "fx")
+            }
+            "conic-parabola-up", "conic-parabola-focus" -> {
+                val pp = p("p", 2.0)
+                val pts = (0..80).map { i -> val x = -4 + i / 80.0 * 8; M(x, x * x / (2 * pp)) }
+                curveLine(pts, cyan)
+                dot(M(0.0, pp / 2), red)
+                curveLine(listOf(M(-6.0, -pp / 2), M(6.0, -pp / 2)), grey, "fx")
+            }
+            "conic-parabola-down" -> {
+                val pp = p("p", 2.0)
+                val pts = (0..80).map { i -> val x = -4 + i / 80.0 * 8; M(x, -x * x / (2 * pp)) }
+                curveLine(pts, cyan)
+                dot(M(0.0, -pp / 2), red)
+                curveLine(listOf(M(-6.0, pp / 2), M(6.0, pp / 2)), grey, "fx")
+            }
+            "conic-circle-std" -> {
+                val r = p("r", 2.0); val a = p("a", 0.0); val b = p("b", 0.0)
+                val pts = (0..120).map { i -> val t = i / 120.0 * 2 * PI; M(a + r * cos(t), b + r * sin(t)) }
+                curveLine(pts, cyan)
+                dot(M(a, b), red)
+            }
+            "conic-line-circle" -> {
+                val r = p("r", 2.0); val d = p("d", 1.0)
+                val pts = (0..120).map { i -> val t = i / 120.0 * 2 * PI; M(r * cos(t), r * sin(t)) }
+                curveLine(pts, cyan)
+                curveLine(listOf(M(-5.0, d), M(5.0, d)), orange)
+            }
+            "conic-chord" -> {
+                val r = p("r", 2.0); val d = p("d", 1.0)
+                val pts = (0..120).map { i -> val t = i / 120.0 * 2 * PI; M(r * cos(t), r * sin(t)) }
+                curveLine(pts, cyan)
+                val half = sqrt(maxOf(r * r - d * d, 0.0))
+                curveLine(listOf(M(-half, d), M(half, d)), orange)
+                dot(M(-half, d), red); dot(M(half, d), red)
+            }
+            "conic-tangent" -> {
+                val r = p("r", 2.0); val k = p("k", 1.0)
+                val pts = (0..120).map { i -> val t = i / 120.0 * 2 * PI; M(r * cos(t), r * sin(t)) }
+                curveLine(pts, cyan)
+                val phi = atan2(-1.0, k)
+                val tx = r * cos(phi); val ty = r * sin(phi)
+                dot(M(tx, ty), red)
+                val dx = -sin(phi); val dy = cos(phi)
+                curveLine(listOf(M(tx - dx * 3, ty - dy * 3), M(tx + dx * 3, ty + dy * 3)), orange)
+                val b2 = MeshBuilder(); b2.rodAt(out, M(0.0, 0.0), M(tx, ty), 0.02f, floatArrayOf(1f, 1f, 1f))
+            }
+            "conic-line-ellipse" -> {
+                val a = p("a", 3.0); val b = p("b", 2.0); val k = p("k", 0.5); val d = p("d", 1.0)
+                val pts = (0..120).map { i -> val t = i / 120.0 * 2 * PI; M(a * cos(t), b * sin(t)) }
+                curveLine(pts, cyan)
+                curveLine(listOf(M(-5.0, -5 * k + d), M(5.0, 5 * k + d)), orange)
+            }
+            "conic-section" -> {
+                val b3 = MeshBuilder()
+                // 圆锥（顶细底粗）+ 切割平面（薄板，绕 X 轴倾斜）
+                b3.cylAt(out, 0f, 1.2f, 0f, 0.05f, 1.6f, 3.2f, floatArrayOf(0.4f, 0.7f, 1f), 0.55f)
+                val theta = p("theta", 60.0) * PI / 180
+                val plane = modelMatrix(0f, 1.6f, 0f, rx = ((PI / 2 - theta) * 180 / PI).toFloat())
+                val pb = MeshBuilder()
+                pb.box(0f, 0f, 0f, 3.2f, 0.06f, 2.4f)
+                out += triDraw(pb.tris.toFloatArray(), floatArrayOf(1f, 0.8f, 0.2f), 0.6f, model = plane)
+            }
+            "energy-curve" -> {
+                val ea = p("Ea", 100.0)
+                fun hump(x: Double, pk: Double) = pk * exp(-(x - 3) * (x - 3) / 2) - 92 * (x / 6) * (x / 6)
+                for ((pk, col, kind) in listOf(
+                    Triple(ea, grey, "model"),
+                    Triple(ea * 0.6, orange, "fx")
+                )) {
+                    val pts = (0..80).map { i -> val x = i / 80.0 * 6; M(x - 3, hump(x, pk) / 40) }
+                    curveLine(pts, col, kind)
+                }
+            }
+            "vector-add", "vector-proj", "vector-dot", "vector-angle", "vector-coord", "vector-decomp", "vector-collinear" -> {
+                val ax = p("ax", 2.0); val ay = p("ay", 1.0); val bx = p("bx", 1.0); val by = p("by", 2.0)
+                val o = M(0.0, 0.0)
+                out += arrowDraws(o, M(ax, ay), cyan)
+                if (shape != "vector-decomp") out += arrowDraws(o, M(bx, by), orange)
+                when (shape) {
+                    "vector-add", "vector-coord" -> {
+                        val sum = M(ax + bx, ay + by)
+                        out += arrowDraws(o, sum, floatArrayOf(0.2f, 0.9f, 0.2f))
+                        curveLine(listOf(M(ax, ay), sum), grey, "fx")
+                        curveLine(listOf(M(bx, by), sum), grey, "fx")
+                    }
+                    "vector-proj" -> {
+                        val dotAB = ax * bx + ay * by; val bb = bx * bx + by * by
+                        val t = if (bb > 0) dotAB / bb else 0.0
+                        val foot = M(bx * t, by * t)
+                        out += arrowDraws(o, foot, floatArrayOf(0.2f, 0.9f, 0.2f))
+                        curveLine(listOf(M(ax, ay), foot), grey, "fx")
+                    }
+                    "vector-decomp" -> {
+                        val x = p("x", 2.0); val y = p("y", 1.0)
+                        out += arrowDraws(o, M(2.0, 0.0), grey)
+                        out += arrowDraws(o, M(0.0, 2.0), grey)
+                        val avec = M(x, y)
+                        out += arrowDraws(o, avec, floatArrayOf(0.2f, 0.9f, 0.2f))
+                        curveLine(listOf(M(x, 0.0), avec), grey, "fx")
+                        curveLine(listOf(M(0.0, y), avec), grey, "fx")
+                    }
+                    "vector-collinear" -> {
+                        val k = p("k", 2.0)
+                        out += arrowDraws(o, M(ax * k, ay * k), orange)
+                    }
+                }
+            }
+            "chart-sum-geo", "chart-arith-sum" -> {
+                val isGeo = shape == "chart-sum-geo"
+                val n = maxOf(1, p("n", 5.0).toInt())
+                val a1 = p("a1", 1.0)
+                val b4 = MeshBuilder()
+                for (i in 0 until n) {
+                    val term = if (isGeo) a1 * p("q", 0.5).pow(i) else a1 + p("d", 2.0) * i
+                    val h = maxOf(term * 0.35, 0.05).toFloat()
+                    b4.boxAt(out, ((i - n / 2) * 0.7).toFloat(), h / 2, 0f, 0.45f, h, 0.45f, floatArrayOf(0.3f, 0.7f, 1f))
+                }
+            }
+            "chart-binomial" -> {
+                val n = maxOf(1, p("n", 5.0).toInt()); val pp = p("p", 0.5)
+                val b5 = MeshBuilder()
+                for (k in 0..n) {
+                    val pmf = True3DMath.binomialPMF(n, k, pp)
+                    val h = maxOf(pmf * 8, 0.05).toFloat()
+                    b5.boxAt(out, ((k - n / 2) * 0.7).toFloat(), h / 2, 0f, 0.45f, h, 0.45f, floatArrayOf(0.3f, 0.7f, 1f))
+                }
+            }
+            "chart-normal" -> {
+                val mu = p("mu", 0.0); val sigma = p("sigma", 1.0)
+                val pts = (0..120).map { i ->
+                    val x = mu - 4 * sigma + i / 120.0 * 8 * sigma
+                    M(x, True3DMath.normalPDF(x, mu, sigma) * 6)
+                }
+                curveLine(pts, cyan)
+                curveLine(listOf(M(mu - sigma, 0.0), M(mu - sigma, True3DMath.normalPDF(mu - sigma, mu, sigma) * 6)), grey, "fx")
+                curveLine(listOf(M(mu + sigma, 0.0), M(mu + sigma, True3DMath.normalPDF(mu + sigma, mu, sigma) * 6)), grey, "fx")
+            }
+            "chart-freq", "chart-freq-line", "chart-median" -> {
+                val freqs = listOf(0.1, 0.2, 0.4, 0.2, 0.1)
+                val b6 = MeshBuilder()
+                var midPts = ArrayList<FloatArray>()
+                var cumF = 0.0; var medianX = 0.0
+                for (i in 0 until 5) {
+                    val h = (freqs[i] * 6).toFloat()
+                    b6.boxAt(out, ((i - 2) * 0.75).toFloat(), h / 2, 0f, 0.6f, h, 0.45f, floatArrayOf(0.3f, 0.7f, 1f))
+                    midPts += floatArrayOf(((i - 2) * 0.75).toFloat(), h / 2, 0f)
+                    cumF += freqs[i]
+                    if (medianX == 0.0 && cumF >= 0.5) medianX = (i - 2) * 0.75
+                }
+                if (shape == "chart-freq-line") curveLine(midPts, orange)
+                if (shape == "chart-median") {
+                    curveLine(listOf(floatArrayOf(medianX.toFloat(), 0f, 0f), floatArrayOf(medianX.toFloat(), 3f, 0f)), orange, "fx")
+                }
+            }
+            "chart-scatter", "chart-regression" -> {
+                val r = p("r", 0.8); val n = maxOf(3, p("n", 10.0).toInt())
+                val spread = (1 - kotlin.math.abs(r)) * 1.5 + 0.15
+                for (i in 0 until n) {
+                    val x = -2.5 + i * 5.0 / maxOf(n - 1, 1)
+                    val y = x * 0.7 + sin(i * 2.3) * spread
+                    dot(M(x, y), cyan, 0.07f)
+                }
+                if (shape == "chart-regression") {
+                    val b = p("b", 0.7); val a = p("a", 0.0)
+                    curveLine(listOf(M(-3.0, -3 * b + a), M(3.0, 3 * b + a)), orange)
+                }
+            }
+        }
+        return out
+    }
+
+    // ---- 生物 3D（Android：与 iOS 同口径；文字标注见读数面板） ----
+    private fun buildBio(m: DemoModel): List<Draw> {
+        val out = ArrayList<Draw>()
+        val shape = m.data.shape ?: "dna"
+        val phase = p("phase", 0.0).toInt()
+        val b = MeshBuilder()
+        fun dot(x: Double, y: Double, z: Double, color: FloatArray, r: Float = 0.12f) {
+            b.sphereAt(out, x.toFloat(), y.toFloat(), z.toFloat(), r, color)
+        }
+        fun chrom(x: Double, y: Double, z: Double, color: FloatArray) {
+            b.rodAt(out, floatArrayOf((x - 0.18).toFloat(), (y - 0.3).toFloat(), z.toFloat()),
+                floatArrayOf((x + 0.18).toFloat(), (y + 0.3).toFloat(), z.toFloat()), 0.05f, color)
+            b.rodAt(out, floatArrayOf((x + 0.18).toFloat(), (y - 0.3).toFloat(), z.toFloat()),
+                floatArrayOf((x - 0.18).toFloat(), (y + 0.3).toFloat(), z.toFloat()), 0.05f, color)
+        }
+        fun rodP(a: FloatArray, bb: FloatArray, r: Float, color: FloatArray, kind: String = "model") {
+            b.rodAt(out, a, bb, r, color, kind)
+        }
+        when (shape) {
+            "dna", "dna-replication" -> {
+                val turns = p("turns", 2.0).toInt()
+                val bp = maxOf(1, p("bp", 10.0).toInt())
+                val rot = p("rot", 0.0) * PI / 180
+                val cosR = cos(rot).toFloat(); val sinR = sin(rot).toFloat()
+                val nPairs = minOf(bp, turns * 10)
+                for (i in 0 until nPairs) {
+                    val ang = i * PI / 5
+                    val y = -2.2 + i * 0.44
+                    val x1 = cos(ang); val z1 = sin(ang)
+                    val x2 = cos(ang + PI); val z2 = sin(ang + PI)
+                    val p1 = floatArrayOf((x1 * cosR + z1 * sinR).toFloat(), y.toFloat(), (-x1 * sinR + z1 * cosR).toFloat())
+                    val p2 = floatArrayOf((x2 * cosR + z2 * sinR).toFloat(), y.toFloat(), (-x2 * sinR + z2 * cosR).toFloat())
+                    b.sphereAt(out, p1[0], p1[1], p1[2], 0.13f, floatArrayOf(0.95f, 0.6f, 0.2f))
+                    b.sphereAt(out, p2[0], p2[1], p2[2], 0.13f, floatArrayOf(0.3f, 0.7f, 1f))
+                    rodP(p1, p2, 0.03f, floatArrayOf(1f, 1f, 1f))
+                }
+            }
+            "gene-expression" -> {
+                for (i in 0 until 6) dot(-2.0 + i * 0.3, 1.2, 0.0, floatArrayOf(0.95f, 0.6f, 0.2f), 0.14f)
+                for (i in 0 until 6) dot(-2.0 + i * 0.3, 0.2, 0.0, floatArrayOf(0.3f, 0.85f, 0.5f), 0.11f)
+                b.sphereAt(out, 1.2f, -0.8f, 0f, 0.45f, floatArrayOf(0.6f, 0.5f, 0.95f))
+                for (i in 0 until 5) dot(0.4 + i * 0.3, -1.6, 0.0, floatArrayOf(1f, 0.4f, 0.4f), 0.11f)
+                out += arrowDraws(floatArrayOf(-1.0f, 1.2f, 0f), floatArrayOf(-1.0f, 0.4f, 0f), floatArrayOf(1f, 1f, 1f))
+                out += arrowDraws(floatArrayOf(0.0f, 0.2f, 0f), floatArrayOf(0.8f, -0.6f, 0f), floatArrayOf(1f, 1f, 1f))
+            }
+            "genetic-code" -> {
+                val idx = minOf(maxOf(p("codon", 0.0).toInt(), 0), 3)
+                for (i in 0 until 4) {
+                    val col = if (i == idx) floatArrayOf(0.95f, 0.6f, 0.15f) else floatArrayOf(0.5f, 0.5f, 0.5f)
+                    b.boxAt(out, ((i % 2) * 1.4f - 0.7f), (1.0f - (i / 2) * 0.9f), 0f, 1.1f, 0.6f, 0.2f, col)
+                }
+            }
+            "blood-type" -> {
+                for (r in 0 until 2) for (c in 0 until 2) {
+                    b.boxAt(out, (c * 1.3f - 0.65f), (0.8f - r * 0.9f), 0f, 1.0f, 0.6f, 0.2f, floatArrayOf(0.3f, 0.7f, 1f))
+                }
+            }
+            "mendel" -> {
+                val heights = listOf(0.9, 1.8, 0.9)
+                for (i in 0 until 3) {
+                    val col = if (i == 2) floatArrayOf(0.9f, 0.5f, 0.3f) else floatArrayOf(0.3f, 0.7f, 1f)
+                    val h = heights[i].toFloat()
+                    b.boxAt(out, ((i - 1) * 1.0f), h / 2, 0f, 0.6f, h, 0.5f, col)
+                }
+            }
+            "evolution" -> {
+                val s = p("s", 0.5)
+                val pts = (0..60).map { i ->
+                    val tt = i / 60.0 * 10
+                    val freq = 0.5 / (1 + exp(-s * (tt - 5))) + 0.1
+                    floatArrayOf((tt * 0.4 - 2).toFloat(), (freq * 3 - 0.5).toFloat(), 0f)
+                }
+                out += lineDraw(pts, floatArrayOf(0.3f, 0.85f, 1f))
+                out += axesDraws(2.6f)
+            }
+            "cell" -> {
+                val layer = p("layer", 0.0).toInt()
+                b.sphereAt(out, 0f, 0.5f, 0f, 1.8f, floatArrayOf(0.5f, 0.8f, 1f), if (layer == 0) 0.25f else 0.08f)
+                b.sphereAt(out, -0.5f, 0.8f, 0f, 0.6f, floatArrayOf(0.7f, 0.5f, 0.95f))
+                b.sphereAt(out, 0.8f, 0.2f, 0.5f, 0.3f, floatArrayOf(0.95f, 0.6f, 0.2f))
+                b.boxAt(out, 0.3f, -0.8f, 0f, 0.9f, 0.15f, 0.4f, floatArrayOf(0.3f, 0.8f, 0.5f))
+                b.boxAt(out, -0.9f, -0.7f, 0.3f, 0.7f, 0.4f, 0.3f, floatArrayOf(1f, 0.8f, 0.3f))
+            }
+            "photosynthesis" -> {
+                val chloro = MeshBuilder()
+                chloro.sphere(0f, 0.5f, 0f, 1.1f)
+                out += triDraw(chloro.tris.toFloatArray(), floatArrayOf(0.15f, 0.7f, 0.3f), 0.55f)
+                for (i in 0 until 4) {
+                    b.cylAt(out, (-0.6f + i * 0.4f), 0.7f, 0f, 0.35f, 0.35f, 0.12f, floatArrayOf(0.1f, 0.55f, 0.25f))
+                }
+                out += arrowDraws(floatArrayOf(-2.0f, 2.2f, 0f), floatArrayOf(-0.8f, 1.2f, 0f), floatArrayOf(1f, 0.85f, 0.3f))
+            }
+            "respiration" -> {
+                val mito = MeshBuilder()
+                mito.sphere(0f, 0.5f, 0f, 1.0f)
+                out += triDraw(mito.tris.toFloatArray(), floatArrayOf(0.95f, 0.6f, 0.2f), 0.5f)
+                for (i in 0 until 3) {
+                    val col = if (i == phase) floatArrayOf(0.95f, 0.6f, 0.15f) else floatArrayOf(0.5f, 0.5f, 0.5f)
+                    b.sphereAt(out, (-1.5f + i * 1.5f), 1.8f, 0f, 0.18f, col)
+                }
+            }
+            "meiosis" -> {
+                val cols = listOf(floatArrayOf(0.95f, 0.4f, 0.4f), floatArrayOf(0.3f, 0.7f, 1f))
+                for (i in 0 until 4) chrom(-1.2 + (i % 2) * 1.2, 1.2 - (i / 2) * 1.2, 0.0, cols[i / 2])
+            }
+            "immunity" -> {
+                for (i in 0 until 4) {
+                    val col = if (i == phase) floatArrayOf(0.95f, 0.6f, 0.15f) else floatArrayOf(0.6f, 0.6f, 0.6f)
+                    dot(-1.8 + i * 1.2, 0.8, 0.0, col, 0.22f)
+                    if (i < 3) {
+                        out += arrowDraws(
+                            floatArrayOf((-1.8 + i * 1.2 + 0.25).toFloat(), 0.8f, 0f),
+                            floatArrayOf((-1.8 + (i + 1) * 1.2 - 0.25).toFloat(), 0.8f, 0f),
+                            floatArrayOf(1f, 1f, 1f)
+                        )
+                    }
+                }
+            }
+            "hormone" -> {
+                dot(0.0, 1.2, 0.0, floatArrayOf(1f, 0.8f, 0.3f), 0.3f)
+                dot(-1.6, -0.6, 0.0, floatArrayOf(0.3f, 0.8f, 1f), 0.22f)
+                dot(1.6, -0.6, 0.0, floatArrayOf(1f, 0.5f, 0.3f), 0.22f)
+                out += arrowDraws(floatArrayOf(0f, 0.9f, 0f), floatArrayOf(-1.4f, -0.4f, 0f), floatArrayOf(0.3f, 0.8f, 1f))
+                out += arrowDraws(floatArrayOf(0f, 0.9f, 0f), floatArrayOf(1.4f, -0.4f, 0f), floatArrayOf(1f, 0.5f, 0.3f))
+            }
+            "nerve" -> {
+                dot(-1.8, 0.8, 0.0, floatArrayOf(0.7f, 0.5f, 0.95f), 0.4f)
+                rodP(floatArrayOf(-1.4f, 0.8f, 0f), floatArrayOf(1.8f, 0.8f, 0f), 0.08f, floatArrayOf(0.95f, 0.7f, 0.3f))
+                for (i in 0 until 3) {
+                    b.boxAt(out, (-0.6f + i * 0.9f), 0.8f, 0f, 0.4f, 0.3f, 0.3f, floatArrayOf(0.95f, 0.85f, 0.6f))
+                }
+                val pts = (0..40).map { i ->
+                    val x = -1.8 + i / 40.0 * 3.6
+                    val y = -1.2 + exp(-(x + 0.5) * (x + 0.5) * 4) * 1.0 - exp(-(x - 0.8) * (x - 0.8) * 6) * 0.3
+                    floatArrayOf(x.toFloat(), y.toFloat(), 0f)
+                }
+                out += lineDraw(pts, floatArrayOf(0.3f, 0.85f, 1f))
+            }
+            "ecosystem" -> {
+                val lv = p("level", 0.0).toInt()
+                val nodes = listOf(
+                    Triple(-1.5, 1.0, floatArrayOf(0.2f, 0.8f, 0.3f)),
+                    Triple(0.0, 1.0, floatArrayOf(0.3f, 0.7f, 1f)),
+                    Triple(1.5, 1.0, floatArrayOf(0.95f, 0.5f, 0.2f)),
+                    Triple(0.0, -1.0, floatArrayOf(0.8f, 0.6f, 0.4f))
+                )
+                for ((i, n) in nodes.withIndex()) {
+                    dot(n.first, n.second, 0.0, if (i == lv) n.third else floatArrayOf(0.5f, 0.5f, 0.5f), 0.3f)
+                }
+                out += arrowDraws(floatArrayOf(-1.2f, 1.0f, 0f), floatArrayOf(-0.3f, 1.0f, 0f), floatArrayOf(1f, 1f, 1f))
+                out += arrowDraws(floatArrayOf(0.3f, 1.0f, 0f), floatArrayOf(1.2f, 1.0f, 0f), floatArrayOf(1f, 1f, 1f))
+                out += arrowDraws(floatArrayOf(1.5f, 0.7f, 0f), floatArrayOf(0.3f, -0.7f, 0f), floatArrayOf(1f, 1f, 1f))
+            }
+            "energy-flow" -> {
+                val lv = p("level", 0.0).toInt()
+                val widths = listOf(2.4f, 1.5f, 0.8f)
+                for (i in 0 until 3) {
+                    val col = if (i == lv) floatArrayOf(0.95f, 0.6f, 0.15f) else floatArrayOf(0.3f, 0.7f, 1f)
+                    b.boxAt(out, 0f, (1.2f - i * 0.8f), 0f, widths[i], 0.6f, 0.8f, col)
+                }
+            }
+            "population" -> {
+                val K = p("K", 500.0)
+                val jPts = (0..60).map { i ->
+                    val tt = i / 60.0 * 10
+                    floatArrayOf((tt * 0.4 - 2).toFloat(), (exp(tt * 0.35) * 0.25 - 0.5).toFloat(), 0f)
+                }
+                val sPts = (0..60).map { i ->
+                    val tt = i / 60.0 * 10
+                    val sVal = K / (1 + exp(-0.8 * (tt - 5))) / K * 2.2
+                    floatArrayOf((tt * 0.4 - 2).toFloat(), (sVal - 0.5).toFloat(), 0f)
+                }
+                out += lineDraw(jPts, floatArrayOf(0.6f, 0.6f, 0.6f), "fx")
+                out += lineDraw(sPts, floatArrayOf(0.3f, 0.85f, 1f))
+                out += axesDraws(2.6f)
+            }
+            "phototropism" -> {
+                val light = p("light", 2.0); val t = p("t", 6.0)
+                val bend = minOf(light * t * 2.5, 40.0) * PI / 180
+                var px = 0.0; var py = -1.5
+                var prev = floatArrayOf(0f, -1.5f, 0f)
+                for (i in 0 until 3) {
+                    val ang = bend * (i + 1) / 3
+                    px += sin(ang) * 0.7; py += cos(ang) * 0.7
+                    val cur = floatArrayOf(px.toFloat(), py.toFloat(), 0f)
+                    rodP(prev, cur, 0.12f, floatArrayOf(0.3f, 0.8f, 0.3f))
+                    prev = cur
+                }
+                dot(px + 0.1, py + 0.2, 0.0, floatArrayOf(1f, 0.85f, 0.3f), 0.18f)
+                out += arrowDraws(floatArrayOf(2.0f, 1.5f, 0f), floatArrayOf(0.8f, 0.5f, 0f), floatArrayOf(1f, 0.85f, 0.3f))
+                for (i in 0 until 6) dot(0.25, -1.0 + i * 0.35, 0.15, floatArrayOf(0.95f, 0.6f, 0.2f), 0.06f)
+                for (i in 0 until 2) dot(-0.25, -0.8 + i * 0.5, 0.15, floatArrayOf(0.95f, 0.6f, 0.2f), 0.06f)
+            }
+            "protein" -> {
+                val t = p("t", 1.0).toInt()
+                when (t) {
+                    0 -> for (i in 0 until 10) dot(-2.0 + i * 0.45, 0.5, 0.0, floatArrayOf((0.3 + i * 0.05).toFloat(), 0.7f, 1f), 0.14f)
+                    1 -> {
+                        for (i in 0 until 24) {
+                            val a = i * PI / 3
+                            dot(cos(a) * 0.7, -1.5 + i * 0.13, sin(a) * 0.7, floatArrayOf(0.95f, 0.6f, 0.2f), 0.12f)
+                        }
+                        for (i in 0 until 3) {
+                            b.boxAt(out, 1.2f, (-0.5f + i * 0.5f), 0f, 1.2f, 0.08f, 0.4f, floatArrayOf(0.3f, 0.7f, 1f))
+                        }
+                    }
+                    else -> for (i in 0 until 16) {
+                        val a = i * 1.7
+                        dot(cos(a) * (0.4 + (i % 4) * 0.2), -1.0 + i * 0.13, sin(a) * 0.5, floatArrayOf(0.95f, 0.6f, 0.2f), 0.13f)
+                    }
+                }
+            }
+        }
+        return out
+    }
+
 
 // ---------------------------------------------------------------------
 // v9.5 Lane 2：真 3D 实时读数（与 iOS True3DReadoutView 同口径；
@@ -3591,158 +4415,9 @@ private fun True3DReadout(
         Spacer(Modifier.height(4.dp))
         return
     }
-    fun p(k: String, def: Double): Double = params[k] ?: def
-    val lines: List<String> = when (model.data.scene) {
-        "field3d" -> {
-            val v5 = p("v", 4.0); val B = p("B", 0.6); val E = p("E", 0.0)
-            val traj = True3DMath.fieldTrajectory(p("x0", 0.0), p("y0", 0.0), p("theta", 90.0), v5, B, E)
-            val idx = (progress * (traj.points.size - 1)).toInt().coerceIn(0, traj.points.size - 1)
-            val pos = traj.points[idx]; val spd = traj.speeds[idx]
-            listOf(
-                "回旋半径 r = ${"%.2f".format(True3DMath.protonRadiusCm(v5, B))} cm",
-                "回旋周期 T = ${"%.0f".format(True3DMath.protonPeriodNs(B))} ns",
-                "当前位置 (x, y) = (${"%.2f".format(pos[0])}, ${"%.2f".format(pos[1])})",
-                "瞬时速率 v = ${"%.2f".format(spd / 1e5)} ×10⁵ m/s　电场 E = ${"%.0f".format(E)} V/m",
-                "注：画面轨迹半径为示意比例（已按 0.8–2.5 场景单位钳制），读数为真实值。"
-            )
-        }
-        "sphere3d" -> when (model.data.shape) {
-            "cuboid" -> {
-                val s = True3DMath.cuboidSphere(p("a", 3.0), p("b", 2.0), p("c", 4.0))
-                listOf(
-                    "外接球 R = ${"%.2f".format(s.R)}（球心：体对角线中点）",
-                    s.rIn?.let { "内切球 r = ${"%.2f".format(it)}" } ?: "内切球：无（仅正方体有内切球）"
-                )
-            }
-            "tetra" -> {
-                val t = True3DMath.tetraSphere(p("a", 2.0))
-                listOf(
-                    "外接球 R = ${"%.2f".format(t.R)}　内切球 r = ${"%.2f".format(t.rIn)}",
-                    "R : r = 3 : 1　球心在底面中心上方 h/4 = ${"%.2f".format(t.h / 4)} 处"
-                )
-            }
-            "cylcone" -> {
-                val s = True3DMath.cylConeSphere(p("shape", 0.0), p("r", 1.0), p("h", 3.0))
-                listOf(
-                    "外接球 R = ${"%.2f".format(s.R)}",
-                    s.rIn?.let { "内切球 r = ${"%.2f".format(it)}" } ?: "内切球：无（圆柱须 h = 2r）"
-                )
-            }
-            else -> {
-                val f = True3DMath.frustumSphere(p("R", 2.0), p("r", 1.0), p("h", 3.0))
-                listOf(
-                    "外接球 R = ${"%.2f".format(f.Rs)}　球心距下底 x = ${"%.2f".format(f.x)}",
-                    f.rIn?.let { "内切球 r = ${"%.2f".format(it)}（母线 l = R+r 时存在）" }
-                        ?: "内切球：无（须母线 l = R+r）"
-                )
-            }
-        }
-        "groove3d" -> {
-            // v94-groove：时间线驱动的实时读数（与场景同一套数值积分结果）。
-            // 注意：OpenGL ES 自绘无 3D 钉住文字，速度标签与共速卡片只能放在这里
-            //（iOS SceneKit 版钉在场景里，两端有此差异）。
-            val tl = True3DMath.grooveSimulate(p("v0", 8.0), p("m", 1.0), p("M", 3.0), p("Rg", 1.0))
-            val time = progress.toDouble() * tl.duration
-            val st = tl.stateAt(time)
-            val stage = tl.stageIndex(time)
-            val stageName = model.data.phases.getOrNull(stage) ?: ""
-            val lines = mutableListOf(
-                "阶段 ${stage + 1}/7：$stageName",
-                "小球初速度 ${"%.1f".format(p("v0", 8.0))} m/s　小球 vₓ = ${"%+.2f".format(st.vx)} m/s　v_y = ${"%+.2f".format(st.vy)} m/s　滑块 V = ${"%+.2f".format(st.V)} m/s",
-                "系统动量 p = ${"%.2f".format(p("m", 1.0) * st.vx + p("M", 3.0) * st.V)} kg·m/s（初动量 ${"%.2f".format(p("m", 1.0) * p("v0", 8.0))}，守恒）　滑块位移 Δx = ${"%.2f".format(st.s)} m",
-                "— 金色线：球心对地轨迹　— 粉色线：滑块位移　初始位置在标尺 0 处"
-            )
-            if (stage == 2 || stage == 3) {
-                if (tl.hasExit) {
-                    lines.add("水平共速：小球水平速度 ${"%.2f".format(st.vx)} m/s / 滑块水平速度 ${"%.2f".format(st.V)} m/s / 水平速度相等，小球继续向上")
-                } else {
-                    lines.add("弧内最高点·共速：小球水平速度 ${"%.2f".format(st.vx)} m/s / 滑块水平速度 ${"%.2f".format(st.V)} m/s / 竖直速度为零，最大高度 ${"%.2f".format(tl.hMax)} m")
-                }
-            }
-            if (progress >= 0.999f) {
-                lines.add("完整对地轨迹·定格回看：末态小球 ${"%+.2f".format(tl.vxFinal)} m/s，滑块 ${"%+.2f".format(tl.vFinal)} m/s")
-            }
-            lines
-        }
-        "mitosis3d" -> {
-            val m = True3DMath.mitosisReadouts(p("phase", 2.0).toInt())
-            listOf(
-                "染色体 ${m.chromosomes} 条　染色单体 ${m.chromatids} 条　DNA ${m.dna}",
-                "时期：第 ${p("phase", 2.0).toInt() + 1} 期 / 共 5 期"
-            )
-        }
-        "circuit3d" -> {
-            val U = p("U", 6.0)
-            when (model.data.shape ?: "series") {
-                "parallel" -> {
-                    val r = True3DMath.parallelReadouts(U, p("R1", 5.0), p("R2", 10.0))
-                    listOf(
-                        "总电流 I = ${"%.2f".format(r.I)}A　支路 I₁ = ${"%.2f".format(r.I1)}A　I₂ = ${"%.2f".format(r.I2)}A",
-                        "各支路电压相等（= U = ${"%.0f".format(U)}V），电流与电阻成反比：I₁/I₂ = R₂/R₁"
-                    )
-                }
-                "ohm" -> {
-                    val r = True3DMath.ohmReadouts(U, p("R", 10.0), p("Rh", 5.0))
-                    listOf(
-                        "电流 I = ${"%.2f".format(r.I)}A　定值电阻两端电压 U_R = ${"%.2f".format(r.V)}V",
-                        "I = U/(R+R滑)，滑片移动改变接入电阻，电流与电压同步变化"
-                    )
-                }
-                else -> {
-                    val r = True3DMath.seriesReadouts(U, p("R1", 5.0), p("R2", 10.0))
-                    listOf(
-                        "电流 I = ${"%.2f".format(r.I)}A（处处相等）　U₁ = ${"%.2f".format(r.V1)}V　U₂ = ${"%.2f".format(r.V2)}V",
-                        "电压按电阻分配：U₁/U₂ = R₁/R₂，总电阻 R = R₁+R₂ = ${formatTrue3DNum(p("R1", 5.0) + p("R2", 10.0))}Ω"
-                    )
-                }
-            }
-        }
-        "magnet3d" -> when (model.data.shape ?: "bfield") {
-            "lorentz" -> {
-                val v5 = p("v", 2.0); val B = p("B", 0.5)
-                listOf(
-                    "回旋半径 r = ${"%.2f".format(True3DMath.lorentzRadiusCm(v5, B))}cm（示意比例）　周期 T = ${"%.0f".format(True3DMath.protonPeriodNs(B))}ns",
-                    "洛伦兹力 f = qvB，方向指向圆心（左手定则：B 向里、v 向右时 F 向上）"
-                )
-            }
-            "em-induction" -> listOf(
-                "感应电动势 E = nΔΦ/Δt：匝数 n = ${"%.0f".format(p("n", 100.0))}　ΔB/Δt = ${formatTrue3DNum(p("dBdt", 0.5))}T/s",
-                "磁铁插入时磁通量增大、拔出时减小，感应电流方向相反（楞次定律）"
-            )
-            else -> listOf(
-                "距导线 r = ${"%.0f".format(p("r", 5.0))}cm 处 B = ${"%.1f".format(True3DMath.wireB(p("I", 5.0), p("r", 5.0)))}μT",
-                "B = μ₀I/(2πr)，方向由安培定则（右手螺旋）判断：电流向上时磁感线俯视为逆时针"
-            )
-        }
-        "lens3d" -> if (model.data.shape == "refraction") {
-            val r = True3DMath.refraction(p("theta", 30.0), p("n", 1.5))
-            listOf(
-                "入射角 θ₁ = ${"%.0f".format(p("theta", 30.0))}°　折射角 θ₂ = ${"%.1f".format(r.theta2Deg)}°　n = ${formatTrue3DNum(p("n", 1.5))}",
-                "n = sinθ₁/sinθ₂；临界角 C = ${"%.1f".format(r.critDeg)}°（光密到光疏、入射角 ≥ C 时全反射）"
-            )
-        } else {
-            val r = True3DMath.concaveImage(p("f", 10.0), p("u", 20.0))
-            listOf(
-                "像距 |v| = ${"%.1f".format(kotlin.math.abs(r.v))}cm（虚像，物同侧）　放大率 m = ${"%.2f".format(r.m)}",
-                "凹透镜：像恒为正立、缩小、虚像；1/f = 1/u + 1/v（f 取负值）"
-            )
-        }
-        "drop3d" -> {
-            val ff = True3DMath.freefall(p("h", 20.0), p("g", 9.8))
-            val t = progress.toDouble() * ff.t
-            listOf(
-                "下落时间 t = ${"%.2f".format(t)}s / ${"%.2f".format(ff.t)}s　瞬时速度 v = ${"%.1f".format(p("g", 9.8) * t)}m/s",
-                "h = ½gt²，v = gt；落地速度 ${"%.1f".format(ff.vLand)}m/s（与质量无关）"
-            )
-        }
-        "efield3d" -> listOf(
-            "距 +Q r = ${formatTrue3DNum(p("r", 0.5))}m 处 E = ${"%.0f".format(True3DMath.pointE(p("Q", 2.0), p("r", 0.5)))}kV/m",
-            "E = kQ/r²，方向沿径向向外；等势面是以 +Q 为圆心的同心圆"
-        )
-        else -> if (model.params.isEmpty()) emptyList() else listOf(
-            "当前：" + model.params.joinToString("　") { "${it.label}：${formatTrue3DNum(p(it.k, it.def))}" }
-        )
-    }
+    // v9.6 Lane 2：与 DemoScreen 共用同一份 true3DReadouts()，不再维护第二份旧版 when
+    //（旧版只覆盖 Batch 1/2 的 9 个场景，新场景会掉回参数回显，与计算读数不一致）。
+    val lines: List<String> = true3DReadouts(model, params, progress.toDouble())
     Column {
         lines.forEach { Text(it, style = MaterialTheme.typography.bodyMedium) }
     }

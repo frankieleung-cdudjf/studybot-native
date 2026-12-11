@@ -125,7 +125,8 @@ var all: [DemoModel] = []
 // 演示模型：7 个分包文件（v9.3 Lane D 新增 demo-true3d-batch1：真 3D 模型 13 个；
 // v9.4 Lane D 新增 demo-true3d-batch2：P0 返工 10 个，含 phys-efield 迁移）
 for name in ["demo-math", "demo-physics", "demo-chem", "demo-bio", "demo-geo",
-             "demo-true3d-batch1", "demo-true3d-batch2", "demo-true3d-batch3", "demo-true3d-batch4"] {
+             "demo-true3d-batch1", "demo-true3d-batch2", "demo-true3d-batch3", "demo-true3d-batch4",
+             "demo-true3d-batch5", "demo-true3d-batch6", "demo-true3d-batch7"] {
 if let list = decodeFromSubpath([DemoModel].self, subpath: "demo-packs", resource: name) {
 all += list
 }
