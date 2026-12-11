@@ -549,7 +549,81 @@ enum True3D {
         default: return (46, 46, "2C（每子细胞）")
         }
     }
+    // MARK: - v9.6 Lane 2 Batch 5/6/7 纯函数（与 Android True3DMath 同口径）
+    /// 晶格信息：晶胞边长 / 配位数 / 晶胞内容 / 密度（公开晶体结构表核对：
+    /// NaCl 563、KCl 629、MgO 421、CaO 481、CsCl 412、金刚石 357、石墨层间距 335 pm）
+    static func latticeInfo(shape: String) -> (a: String, coord: Int, cell: String, rho: String) {
+        switch shape {
+        case "nacl": return ("563 pm", 6, "Na⁺ 4、Cl⁻ 4", "2.16 g/cm³")
+        case "kcl": return ("629 pm", 6, "K⁺ 4、Cl⁻ 4", "1.98 g/cm³")
+        case "cao": return ("481 pm", 6, "Ca²⁺ 4、O²⁻ 4", "3.34 g/cm³")
+        case "mgo": return ("421 pm", 6, "Mg²⁺ 4、O²⁻ 4", "3.58 g/cm³")
+        case "fe2o3": return ("a=503 pm、c=1375 pm", 6, "Fe³⁺:O²⁻ = 2:3", "5.26 g/cm³")
+        case "caco3": return ("方解石", 6, "Ca²⁺:CO₃²⁻ = 1:1", "2.71 g/cm³")
+        case "graphite": return ("层间距 335 pm", 3, "层内 C—C 142 pm", "2.26 g/cm³")
+        case "crystal": return ("CsCl 412 pm / 金刚石 357 pm", 8, "CsCl 配位 8；金刚石配位 4", "3.99 / 3.51 g/cm³")
+        default: return ("—", 6, "—", "—")
+        }
+    }
+    /// 电解水：示意通电量 ∝ 电流 × 进程；H₂:O₂ 体积比恒为 2:1
+    static func electrolysisGas(progress: Double, current: Double) -> (h2: Double, o2: Double) {
+        let total = current * progress
+        return (2 * total / 3, total / 3)
+    }
+    static func normalPDF(x: Double, mu: Double, sigma: Double) -> Double {
+        guard sigma > 0 else { return 0 }
+        let z = (x - mu) / sigma
+        return exp(-z * z / 2) / (sigma * sqrt(2 * Double.pi))
+    }
+    static func factorial(_ n: Int) -> Double { n <= 1 ? 1 : (2...n).map(Double.init).reduce(1, *) }
+    static func binomialPMF(n: Int, k: Int, p: Double) -> Double {
+        guard n >= 0, k >= 0, k <= n, p >= 0, p <= 1 else { return 0 }
+        return factorial(n) / (factorial(k) * factorial(n - k)) * pow(p, Double(k)) * pow(1 - p, Double(n - k))
+    }
+    static func geoSum(a1: Double, q: Double, n: Int) -> Double {
+        if n <= 0 { return 0 }
+        if abs(q - 1) < 1e-9 { return a1 * Double(n) }
+        return a1 * (1 - pow(q, Double(n))) / (1 - q)
+    }
+    static func arithSum(a1: Double, d: Double, n: Int) -> Double {
+        Double(n) * (2 * a1 + Double(n - 1) * d) / 2
+    }
+    /// 减数分裂各时期染色体数（人体 2n=46；phase 与 bio-meiosis 的 phases 对应）
+    static func meiosisCounts(phase: Int) -> (chrom: Int, chromatids: Int) {
+        switch phase {
+        case 0: return (46, 92)   // 间期（复制后）
+        case 1: return (46, 92)   // 减一前期：联会
+        case 2: return (46, 92)   // 减一后期：同源染色体分离
+        case 3: return (23, 46)   // 减一末期：2 个次级精母细胞（每个）
+        case 4: return (23, 46)   // 减二中期
+        case 5: return (46, 0)    // 减二后期：着丝粒分裂（每个次级精母细胞内计数）
+        default: return (23, 0)   // 末期：4 个精细胞，各 n=23
+        }
+    }
+    /// 血型棋盘格：父本/母本基因型代号 → 子代基因型与表现型比例
+    static func bloodTypeCross(father: Int, mother: Int) -> String {
+        let genes = [["IA", "IA"], ["IA", "i"], ["IB", "IB"], ["IB", "i"], ["i", "i"]]
+        guard father >= 0, father < genes.count, mother >= 0, mother < genes.count else { return "—" }
+        var counts: [String: Int] = [:]
+        for g1 in genes[father] {
+            for g2 in genes[mother] {
+                let pair = [g1, g2].sorted().joined(separator: "")
+                counts[pair, default: 0] += 1
+            }
+        }
+        func pheno(_ g: String) -> String {
+            if g.contains("IA") && g.contains("IB") { return "AB" }
+            if g.contains("IA") { return "A" }
+            if g.contains("IB") { return "B" }
+            return "O"
+        }
+        var ph: [String: Int] = [:]
+        for (g, c) in counts { ph[pheno(g), default: 0] += c }
+        let parts = ph.sorted(by: { $0.key < $1.key }).map { "\($0.key)型 \($0.value)/4" }
+        return parts.joined(separator: "、")
+    }
 }
+
 
 // MARK: - 场景搭建小工具
 
@@ -860,6 +934,13 @@ struct True3DSceneView: UIViewRepresentable {
         case "collision3d": return (buildCollision(), SCNVector3(0, 0.5, 0))
         case "solid3d": return (buildSolid(), SCNVector3(0, 1.0, 0))
         case "mol3d": return (buildMol(), SCNVector3(0, 0, 0))
+        // v9.6 Lane 2 Batch 5/6/7：晶格 / 烧杯 / 电解 / 工业流程 / 数学曲线 / 生物
+        case "lattice3d": return (buildLattice(), SCNVector3(0, 0.5, 0))
+        case "beaker3d": return (buildBeaker(), SCNVector3(0, 1.2, 0))
+        case "electro3d": return (buildElectro(), SCNVector3(0, 1.2, 0))
+        case "plant3d": return (buildPlant(), SCNVector3(0, 1.1, 0))
+        case "curve3d": return (buildCurve(), SCNVector3(0, 0.5, 0))
+        case "bio3d": return (buildBio(), SCNVector3(0, 0.5, 0))
         default: return (SCNNode(), SCNVector3(0, 0.7, 0))
         }
     }
@@ -3389,6 +3470,16 @@ struct True3DSceneView: UIViewRepresentable {
                 var perp = SCNVector3(-dir.y, dir.x, 0)
                 let plen = sqrt(perp.x * perp.x + perp.y * perp.y)
                 if plen < 1e-6 { perp = SCNVector3(1, 0, 0) } else { perp = SCNVector3(perp.x / plen, perp.y / plen, 0) }
+                if order == 0 {
+                    // 氢键（虚线）：沿键方向画 3 段短棍，中间留空
+                    for seg in 0..<3 {
+                        let t0 = Float(seg) * 0.32, t1 = t0 + 0.2
+                        let a3 = SCNVector3(a.x + dir.x * t0, a.y + dir.y * t0, a.z + dir.z * t0)
+                        let c3 = SCNVector3(a.x + dir.x * t1, a.y + dir.y * t1, a.z + dir.z * t1)
+                        inner.addChildNode(rodNode(from: a3, to: c3, r: 0.035, color: UIColor(white: 0.7, alpha: 1)))
+                    }
+                    continue
+                }
                 let offs: [Float] = order == 1 ? [0] : (order == 2 ? [-0.09, 0.09] : [-0.14, 0, 0.14])
                 for off in offs {
                     let a2 = SCNVector3(a.x + perp.x * off, a.y + perp.y * off, a.z + perp.z * off)
@@ -3396,6 +3487,988 @@ struct True3DSceneView: UIViewRepresentable {
                     inner.addChildNode(rodNode(from: a2, to: c2, r: 0.05, color: UIColor(white: 0.85, alpha: 1)))
                 }
             }
+        }
+        return g
+    }
+
+    // MARK: - v9.6 Lane 2 Batch 5/6/7 新场景
+
+    /// 3D 坐标架（成组，name == "coords"，坐标系开关控制，默认关）
+    private func axesNode(len: CGFloat = 3.4, zLabel: String = "z") -> SCNNode {
+        let c = SCNNode(); c.name = "coords"
+        c.addChildNode(lineNode(points: [SCNVector3(-Float(len), 0, 0), SCNVector3(Float(len), 0, 0)], color: .lightGray))
+        c.addChildNode(lineNode(points: [SCNVector3(0, -Float(len), 0), SCNVector3(0, Float(len), 0)], color: .lightGray))
+        c.addChildNode(lineNode(points: [SCNVector3(0, 0, -Float(len)), SCNVector3(0, 0, Float(len))], color: .lightGray))
+        let lx = labelNode("x", kind: .letter); lx.position = SCNVector3(Float(len) + 0.2, 0, 0); c.addChildNode(lx)
+        let ly = labelNode("y", kind: .letter); ly.position = SCNVector3(0, Float(len) + 0.2, 0); c.addChildNode(ly)
+        let lz = labelNode(zLabel, kind: .letter); lz.position = SCNVector3(0, 0, Float(len) + 0.2); c.addChildNode(lz)
+        return c
+    }
+
+    private func ionColor(_ ion: String) -> UIColor {
+        switch ion {
+        case "Na+": return UIColor(red: 0.62, green: 0.45, blue: 0.95, alpha: 1)
+        case "Cl-": return UIColor(red: 0.2, green: 0.85, blue: 0.2, alpha: 1)
+        case "K+": return UIColor(red: 0.75, green: 0.55, blue: 1, alpha: 1)
+        case "Ca2+": return UIColor(red: 1, green: 0.6, blue: 0.1, alpha: 1)
+        case "O2-": return UIColor(red: 1, green: 0.2, blue: 0.2, alpha: 1)
+        case "Mg2+": return UIColor(red: 0.1, green: 0.8, blue: 0.8, alpha: 1)
+        case "Fe3+": return UIColor(red: 0.65, green: 0.35, blue: 0.15, alpha: 1)
+        case "Cs+": return UIColor(red: 0.85, green: 0.65, blue: 1, alpha: 1)
+        case "C": return UIColor(white: 0.25, alpha: 1)
+        default: return .white
+        }
+    }
+
+    // ---- 晶格：离子化合物画成晶格（返工：画成单个“分子”是概念错误）----
+    private func buildLattice() -> SCNNode {
+        let g = SCNNode()
+        let shape = model.data.shape ?? "nacl"
+        let n = max(2, Int(p("n", 2)))
+        let rot = p("rot", 0) * Double.pi / 180
+        let inner = SCNNode(); inner.eulerAngles = SCNVector3(0, Float(rot), 0); g.addChildNode(inner)
+        inner.addChildNode(axesNode(len: 3.2))
+        func ion(_ x: Double, _ y: Double, _ z: Double, r: Double, color: UIColor, label: String?) {
+            let s = sphereNode(r: CGFloat(r), color: color)
+            s.position = SCNVector3(Float(x), Float(y), Float(z)); inner.addChildNode(s)
+            if let lb = label {
+                let l = labelNode(lb, size: 0.13, kind: .letter)
+                l.position = SCNVector3(Float(x) + 0.24, Float(y) + 0.24, Float(z)); inner.addChildNode(l)
+            }
+        }
+        func numLabel(_ text: String, _ x: Double, _ y: Double, _ z: Double) {
+            let l = labelNode(text, size: 0.13, kind: .number)
+            l.position = SCNVector3(Float(x), Float(y), Float(z)); inner.addChildNode(l)
+        }
+        switch shape {
+        case "nacl", "kcl", "cao", "mgo":
+            // NaCl 型：阴阳离子交替的面心立方，间距 d，n×n×n 个晶胞示意
+            let (cat, an, catL, anL): (UIColor, UIColor, String, String)
+            switch shape {
+            case "kcl": (cat, an, catL, anL) = (ionColor("K+"), ionColor("Cl-"), "K⁺", "Cl⁻")
+            case "cao": (cat, an, catL, anL) = (ionColor("Ca2+"), ionColor("O2-"), "Ca²⁺", "O²⁻")
+            case "mgo": (cat, an, catL, anL) = (ionColor("Mg2+"), ionColor("O2-"), "Mg²⁺", "O²⁻")
+            default: (cat, an, catL, anL) = (ionColor("Na+"), ionColor("Cl-"), "Na⁺", "Cl⁻")
+            }
+            let d = 0.85, o = -d * Double(n - 1) / 2
+            for i in 0..<n { for j in 0..<n { for k in 0..<n {
+                let isCat = (i + j + k) % 2 == 0
+                let lb: String? = (i == 0 && j == 0 && k == 0) ? catL : ((i == 1 && j == 0 && k == 0) ? anL : nil)
+                ion(o + Double(i) * d, o + Double(j) * d, o + Double(k) * d,
+                    r: isCat ? 0.24 : 0.3, color: isCat ? cat : an, label: lb)
+            }}}
+            numLabel("配位数 6", 0, d * Double(n - 1) / 2 + 0.7, 0)
+        case "fe2o3":
+            // 赤铁矿示意：两层 O²⁻（三角形排布）+ 层间 Fe³⁺，Fe:O = 4:6 = 2:3
+            for layer in 0..<2 {
+                let y = layer == 0 ? -0.7 : 0.7
+                for i in 0..<3 {
+                    let a = Double(i) * 2 * Double.pi / 3 + Double(layer) * Double.pi / 3
+                    ion(cos(a) * 1.1, y, sin(a) * 1.1, r: 0.3, color: ionColor("O2-"),
+                        label: (layer == 0 && i == 0) ? "O²⁻" : nil)
+                }
+            }
+            for i in 0..<4 {
+                let a = Double(i) * Double.pi / 2 + Double.pi / 4
+                ion(cos(a) * 0.55, 0, sin(a) * 0.55, r: 0.24, color: ionColor("Fe3+"),
+                    label: i == 0 ? "Fe³⁺" : nil)
+            }
+            numLabel("Fe³⁺:O²⁻ = 2:3", 0, 1.6, 0)
+        case "caco3":
+            // 方解石示意：Ca²⁺ 与平面三角形 CO₃²⁻ 交替
+            for ix in 0..<2 { for iz in 0..<2 {
+                let x = Double(ix) * 1.8 - 0.9, z = Double(iz) * 1.8 - 0.9
+                ion(x, 0, z, r: 0.26, color: ionColor("Ca2+"), label: (ix == 0 && iz == 0) ? "Ca²⁺" : nil)
+                let y = (ix + iz) % 2 == 0 ? 1.1 : -1.1
+                let c = sphereNode(r: 0.16, color: ionColor("C"))
+                c.position = SCNVector3(Float(x), Float(y), Float(z)); inner.addChildNode(c)
+                for i in 0..<3 {
+                    let a = Double(i) * 2 * Double.pi / 3
+                    let ox = x + cos(a) * 0.42, oz = z + sin(a) * 0.42
+                    ion(ox, y, oz, r: 0.2, color: ionColor("O2-"), label: nil)
+                    inner.addChildNode(rodNode(from: SCNVector3(Float(x), Float(y), Float(z)),
+                                               to: SCNVector3(Float(ox), Float(y), Float(oz)),
+                                               r: 0.04, color: .white))
+                }
+                if ix == 0 && iz == 0 {
+                    let l = labelNode("CO₃²⁻", size: 0.13, kind: .letter)
+                    l.position = SCNVector3(Float(x) + 0.3, Float(y) + 0.3, Float(z)); inner.addChildNode(l)
+                }
+            }}
+            numLabel("CO₃²⁻ 平面三角形", 0, 1.9, 0)
+        case "graphite":
+            // 石墨：两层六边形碳网，层间距示意
+            for layer in 0..<2 {
+                let y = layer == 0 ? -0.85 : 0.85
+                var pts: [SCNVector3] = []
+                for i in 0..<6 {
+                    let a = Double(i) * Double.pi / 3
+                    let pt = SCNVector3(Float(cos(a) * 1.0), Float(y), Float(sin(a) * 1.0))
+                    pts.append(pt)
+                    ion(Double(pt.x), y, Double(pt.z), r: 0.22, color: ionColor("C"),
+                        label: (layer == 0 && i == 0) ? "C" : nil)
+                }
+                for i in 0..<6 {
+                    inner.addChildNode(rodNode(from: pts[i], to: pts[(i + 1) % 6], r: 0.04, color: .white))
+                }
+            }
+            inner.addChildNode(rodNode(from: SCNVector3(1.0, -0.85, 0), to: SCNVector3(1.0, 0.85, 0),
+                                       r: 0.02, color: .lightGray))
+            numLabel("层间距 335 pm", 1.5, 0, 0)
+        default: // crystal：t=0 CsCl，t=1 金刚石
+            if p("t", 0) < 0.5 {
+                for ix in 0..<2 { for iy in 0..<2 { for iz in 0..<2 {
+                    let x = Double(ix) * 1.8 - 0.9, y = Double(iy) * 1.8 - 0.9, z = Double(iz) * 1.8 - 0.9
+                    ion(x, y, z, r: 0.26, color: ionColor("Cl-"),
+                        label: (ix == 0 && iy == 0 && iz == 0) ? "Cl⁻" : nil)
+                    inner.addChildNode(rodNode(from: SCNVector3(Float(x), Float(y), Float(z)),
+                                               to: SCNVector3(0, 0, 0), r: 0.02, color: .white))
+                }}}
+                ion(0, 0, 0, r: 0.3, color: ionColor("Cs+"), label: "Cs⁺")
+                numLabel("配位数 8", 0, 1.7, 0)
+            } else {
+                // 金刚石：立方体顶点 + 4 个体内碳，正四面体配位
+                for ix in 0..<2 { for iy in 0..<2 { for iz in 0..<2 {
+                    let x = Double(ix) * 1.8 - 0.9, y = Double(iy) * 1.8 - 0.9, z = Double(iz) * 1.8 - 0.9
+                    ion(x, y, z, r: 0.22, color: ionColor("C"), label: nil)
+                }}}
+                let inners = [(0.45, 0.45, 0.45), (0.45, -0.45, -0.45), (-0.45, 0.45, -0.45), (-0.45, -0.45, 0.45)]
+                for (idx, q) in inners.enumerated() {
+                    ion(q.0, q.1, q.2, r: 0.22, color: ionColor("C"), label: idx == 0 ? "C" : nil)
+                    // 与最近的顶点成键（示意：连向同号角）
+                    let vx = q.0 > 0 ? 0.9 : -0.9, vy = q.1 > 0 ? 0.9 : -0.9, vz = q.2 > 0 ? 0.9 : -0.9
+                    inner.addChildNode(rodNode(from: SCNVector3(Float(q.0), Float(q.1), Float(q.2)),
+                                               to: SCNVector3(Float(vx), Float(vy), Float(vz)),
+                                               r: 0.04, color: .white))
+                }
+                numLabel("配位数 4 · C—C 154 pm", 0, 1.7, 0)
+            }
+        }
+        return g
+    }
+
+    // ---- 烧杯/试管反应：溶液颜色随进程变 + 气泡 + 金属条 + 离子标注 ----
+    private func buildBeaker() -> SCNNode {
+        let g = SCNNode()
+        let shape = model.data.shape ?? "zn-cuso4"
+        let prog = progress
+        // 溶液颜色（起始 → 终了），按 shape
+        let (c0, c1): (UIColor, UIColor)
+        switch shape {
+        case "zn-cuso4", "fe-cuso4": c0 = UIColor(red: 0.15, green: 0.45, blue: 0.95, alpha: 1); c1 = UIColor(red: 0.75, green: 0.85, blue: 0.9, alpha: 1)
+        case "neutralization": c0 = UIColor(white: 0.95, alpha: 1); c1 = UIColor(red: 0.95, green: 0.5, blue: 0.65, alpha: 1)
+        case "photosynthesis": c0 = UIColor(red: 0.5, green: 0.85, blue: 0.95, alpha: 1); c1 = UIColor(red: 0.5, green: 0.85, blue: 0.95, alpha: 1)
+        case "esterification", "benzene": c0 = UIColor(white: 0.95, alpha: 1); c1 = UIColor(red: 0.95, green: 0.8, blue: 0.3, alpha: 1)
+        default: c0 = UIColor(white: 0.95, alpha: 1); c1 = UIColor(white: 0.95, alpha: 1)
+        }
+        func mix(_ a: UIColor, _ b: UIColor, _ t: CGFloat) -> UIColor {
+            var ar: CGFloat = 0, ag: CGFloat = 0, ab: CGFloat = 0, aa: CGFloat = 0
+            var br: CGFloat = 0, bg: CGFloat = 0, bb: CGFloat = 0, ba: CGFloat = 0
+            a.getRed(&ar, green: &ag, blue: &ab, alpha: &aa)
+            b.getRed(&br, green: &bg, blue: &bb, alpha: &ba)
+            return UIColor(red: ar + (br - ar) * t, green: ag + (bg - ag) * t,
+                           blue: ab + (bb - ab) * t, alpha: 1)
+        }
+        // 烧杯玻璃（透明）+ 溶液
+        let glass = cylinderNode(r: 1.3, h: 2.4, color: UIColor(white: 0.9, alpha: 1), alpha: 0.16)
+        glass.position = SCNVector3(0, 1.2, 0); g.addChildNode(glass)
+        let sol = cylinderNode(r: 1.15, h: 1.6, color: mix(c0, c1, CGFloat(prog)), alpha: 0.85)
+        sol.position = SCNVector3(0, 0.85, 0); g.addChildNode(sol)
+        // 金属条 / 固体
+        switch shape {
+        case "zn-cuso4", "fe-cuso4":
+            let strip = boxNode(0.18, 1.4, 0.08, color: shape == "zn-cuso4" ? UIColor(white: 0.75, alpha: 1) : UIColor(white: 0.5, alpha: 1))
+            strip.position = SCNVector3(-0.6, 1.3, 0.7); strip.eulerAngles = SCNVector3(0, 0, 0.15); g.addChildNode(strip)
+            // 析出的红色铜（随进程长大）
+            let cu = sphereNode(r: CGFloat(0.08 + prog * 0.22), color: UIColor(red: 0.85, green: 0.35, blue: 0.15, alpha: 1))
+            cu.position = SCNVector3(-0.6, 0.7, 0.7); g.addChildNode(cu)
+            let l = labelNode(shape == "zn-cuso4" ? "Zn 片 + Cu 析出" : "Fe 钉 + Cu 析出", size: 0.13)
+            l.position = SCNVector3(-1.3, 2.6, 0); g.addChildNode(l)
+        case "caco3-hcl", "al-hcl", "mg-hcl":
+            let solid = boxNode(0.5, 0.3, 0.4, color: UIColor(white: 0.85, alpha: 1))
+            solid.position = SCNVector3(0, CGFloat(0.25 + (1 - prog) * 0.2), 0); g.addChildNode(solid)
+            let l = labelNode(shape == "caco3-hcl" ? "CaCO₃ 固体" : (shape == "al-hcl" ? "Al 片" : "Mg 条"), size: 0.13)
+            l.position = SCNVector3(-1.3, 2.6, 0); g.addChildNode(l)
+        case "neutralization":
+            let bur = cylinderNode(r: 0.09, h: 1.6, color: UIColor(white: 0.9, alpha: 1), alpha: 0.5)
+            bur.position = SCNVector3(0.9, 3.0, 0); g.addChildNode(bur)
+            let l = labelNode("滴定管 NaOH", size: 0.13); l.position = SCNVector3(0.4, 3.9, 0); g.addChildNode(l)
+        case "h2-burn":
+            // 淡蓝色火焰（圆锥）+ 上方干冷烧杯壁水雾
+            let flame = SCNNode(geometry: SCNCone(topRadius: 0, bottomRadius: 0.35, height: 1.2))
+            flame.geometry?.firstMaterial = mat(UIColor(red: 0.5, green: 0.75, blue: 1, alpha: 1))
+            flame.position = SCNVector3(0, 0.9, 0); g.addChildNode(flame)
+            for i in 0..<max(1, Int(prog * 6)) {
+                let drop = sphereNode(r: 0.06, color: UIColor(red: 0.7, green: 0.9, blue: 1, alpha: 1))
+                drop.position = SCNVector3(Float(-0.5 + Double(i) * 0.2), 2.6, 0.9); g.addChildNode(drop)
+            }
+            let l = labelNode("淡蓝色火焰 · 烧杯壁水雾", size: 0.13); l.position = SCNVector3(-1.3, 3.1, 0); g.addChildNode(l)
+        case "photosynthesis":
+            for i in 0..<3 {
+                let leaf = boxNode(0.08, 0.9, 0.3, color: UIColor(red: 0.15, green: 0.7, blue: 0.3, alpha: 1))
+                leaf.position = SCNVector3(Float(-0.5 + Double(i) * 0.5), 1.0, 0); leaf.eulerAngles = SCNVector3(0, 0, 0.2); g.addChildNode(leaf)
+            }
+            let l = labelNode("水草 + 光照 → O₂", size: 0.13); l.position = SCNVector3(-1.3, 2.6, 0); g.addChildNode(l)
+        case "corrosion":
+            let nail = rodNode(from: SCNVector3(-0.5, 0.3, 0.5), to: SCNVector3(0.5, 1.6, 0.5), r: 0.09, color: UIColor(white: 0.55, alpha: 1))
+            g.addChildNode(nail)
+            for i in 0..<max(1, Int(prog * 5)) {
+                let rust = sphereNode(r: 0.09, color: UIColor(red: 0.6, green: 0.3, blue: 0.1, alpha: 1))
+                rust.position = SCNVector3(Float(-0.3 + Double(i) * 0.18), Float(0.7 + Double(i) * 0.14), 0.5); g.addChildNode(rust)
+            }
+            let l = labelNode(p("t", 0) < 0.5 ? "吸氧腐蚀：铁锈" : "析氢腐蚀：H₂ 气泡", size: 0.13)
+            l.position = SCNVector3(-1.3, 2.6, 0); g.addChildNode(l)
+        default: break
+        }
+        // 气泡（产气反应：气泡数随进程增加，位置确定性分布）
+        let gasShapes: Set<String> = ["caco3-hcl", "al-hcl", "mg-hcl", "photosynthesis", "respiration", "h2-burn"]
+        if gasShapes.contains(shape) || (shape == "corrosion" && p("t", 0) >= 0.5) {
+            let nB = max(1, Int(prog * 8))
+            for i in 0..<nB {
+                let b = sphereNode(r: 0.07, color: UIColor(white: 1, alpha: 1), alpha: 0.7)
+                let ang = Double(i) * 2.4
+                b.position = SCNVector3(Float(cos(ang) * 0.7), Float(0.5 + prog * 1.2 + Double(i % 3) * 0.3), Float(sin(ang) * 0.7))
+                g.addChildNode(b)
+            }
+            let gl = labelNode(shape == "photosynthesis" ? "O₂↑" : (shape == "respiration" ? "CO₂↑" : "气体↑"), size: 0.13, kind: .letter)
+            gl.position = SCNVector3(1.0, 2.2, 0); g.addChildNode(gl)
+        }
+        // 酯化/硝化：分层（上层油状物随进程出现）
+        if shape == "esterification" || shape == "benzene" {
+            let top = cylinderNode(r: 1.15, h: CGFloat(0.25 + prog * 0.3),
+                                   color: UIColor(red: 0.95, green: 0.8, blue: 0.3, alpha: 1), alpha: 0.9)
+            top.position = SCNVector3(0, 1.55, 0); g.addChildNode(top)
+            let l = labelNode(shape == "esterification" ? "上层：乙酸乙酯（油状）" : "下层：硝基苯（黄色油状）", size: 0.13)
+            l.position = SCNVector3(-1.3, 2.6, 0); g.addChildNode(l)
+        }
+        // 离子身份标注（微观标准：离子带电荷标注）
+        let ionText: String
+        switch shape {
+        case "zn-cuso4": ionText = "Zn²⁺ / Cu²⁺ / SO₄²⁻"
+        case "fe-cuso4": ionText = "Fe²⁺ / Cu²⁺ / SO₄²⁻"
+        case "caco3-hcl": ionText = "Ca²⁺ / H⁺ / CO₃²⁻"
+        case "neutralization": ionText = "H⁺ + OH⁻ → H₂O"
+        case "salt-hydrolysis": ionText = "CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻"
+        case "photosynthesis": ionText = "CO₂ + H₂O → O₂"
+        case "respiration": ionText = "C₆H₁₂O₆ + O₂ → CO₂ + H₂O"
+        default: ionText = ""
+        }
+        if !ionText.isEmpty {
+            let il = labelNode(ionText, size: 0.12, kind: .letter)
+            il.position = SCNVector3(-1.3, -0.4, 0); g.addChildNode(il)
+        }
+        return g
+    }
+
+    // ---- 电解/原电池：电极 + 离子移动轨迹 + 电子流 ----
+    private func buildElectro() -> SCNNode {
+        let g = SCNNode()
+        let shape = model.data.shape ?? "electrolysis-water"
+        let prog = progress
+        // 电解槽（透明）+ 溶液
+        let cell = boxNode(2.6, 1.8, 1.2, color: UIColor(white: 0.9, alpha: 1), alpha: 0.14)
+        cell.position = SCNVector3(0, 0.9, 0); g.addChildNode(cell)
+        let sol = boxNode(2.4, 1.2, 1.0, color: UIColor(red: 0.6, green: 0.85, blue: 1, alpha: 1), alpha: 0.5)
+        sol.position = SCNVector3(0, 0.65, 0); g.addChildNode(sol)
+        if shape == "electrolysis-water" {
+            // 两电极 + 电源
+            for (x, name) in [(-0.9, "阴极 (−)"), (0.9, "阳极 (+)")] {
+                let plate = boxNode(0.12, 1.5, 0.8, color: UIColor(white: 0.5, alpha: 1))
+                plate.position = SCNVector3(Float(x), 1.2, 0); g.addChildNode(plate)
+                let l = labelNode(name, size: 0.13); l.position = SCNVector3(Float(x) - 0.3, 2.2, 0); g.addChildNode(l)
+            }
+            let bat = boxNode(0.7, 0.5, 0.4, color: UIColor(red: 0.9, green: 0.3, blue: 0.2, alpha: 1))
+            bat.position = SCNVector3(0, 2.6, 0); g.addChildNode(bat)
+            let bl = labelNode("直流电源", size: 0.13); bl.position = SCNVector3(-0.4, 3.0, 0); g.addChildNode(bl)
+            // 气泡：阴极 H₂ 是阳极 O₂ 的 2 倍
+            for i in 0..<max(1, Int(prog * 8)) {
+                let b = sphereNode(r: 0.07, color: .white, alpha: 0.75)
+                b.position = SCNVector3(-0.9, Float(0.4 + Double(i % 4) * 0.3), 0.5); g.addChildNode(b)
+            }
+            for i in 0..<max(1, Int(prog * 4)) {
+                let b = sphereNode(r: 0.07, color: .white, alpha: 0.75)
+                b.position = SCNVector3(0.9, Float(0.4 + Double(i % 4) * 0.3), 0.5); g.addChildNode(b)
+            }
+            let hl = labelNode("H₂↑（阴极，多）", size: 0.13, kind: .letter); hl.position = SCNVector3(-1.5, 2.2, 0); g.addChildNode(hl)
+            let ol = labelNode("O₂↑（阳极，少）", size: 0.13, kind: .letter); ol.position = SCNVector3(0.7, 2.2, 0); g.addChildNode(ol)
+            // 微观离子移动：H⁺ 移向阴极、OH⁻ 移向阳极（位置随进程移动，箭头 fx）
+            let hx = -0.9 + (1 - prog) * 0.8
+            g.addChildNode(arrowNode(from: SCNVector3(Float(hx), 0.6, 0.6), to: SCNVector3(-0.9, 0.6, 0.6), color: .cyan))
+            let hpl = labelNode("H⁺", size: 0.13, kind: .letter); hpl.position = SCNVector3(Float(hx), 0.85, 0.6); g.addChildNode(hpl)
+            let ox = 0.9 - (1 - prog) * 0.8
+            g.addChildNode(arrowNode(from: SCNVector3(Float(ox), 1.1, 0.6), to: SCNVector3(0.9, 1.1, 0.6), color: UIColor(red: 1, green: 0.6, blue: 0.6, alpha: 1)))
+            let ohl = labelNode("OH⁻", size: 0.13, kind: .letter); ohl.position = SCNVector3(Float(ox), 1.35, 0.6); g.addChildNode(ohl)
+        } else {
+            // 原电池系列：t=0 铜锌 / 1 银锌 / 2 氢氧燃料电池
+            let t = p("t", 0)
+            let (negL, posL): (String, String) = t < 0.5 ? ("Zn 负极" , "Cu 正极") : (t < 1.5 ? ("Zn 负极", "Ag 正极") : ("H₂ 负极", "O₂ 正极"))
+            for (x, name, col) in [(-0.9, negL, UIColor(white: 0.75, alpha: 1)), (0.9, posL, UIColor(red: 0.85, green: 0.4, blue: 0.2, alpha: 1))] {
+                let plate = boxNode(0.12, 1.5, 0.8, color: col)
+                plate.position = SCNVector3(Float(x), 1.2, 0); g.addChildNode(plate)
+                let l = labelNode(name, size: 0.13); l.position = SCNVector3(Float(x) - 0.35, 2.2, 0); g.addChildNode(l)
+            }
+            // 导线 + 用电器（灯泡示意）+ 电子流 e⁻
+            g.addChildNode(rodNode(from: SCNVector3(-0.9, 2.0, 0), to: SCNVector3(0.9, 2.0, 0), r: 0.04, color: UIColor(red: 1, green: 0.8, blue: 0.2, alpha: 1)))
+            let bulb = sphereNode(r: 0.22, color: UIColor(red: 1, green: 0.85, blue: 0.3, alpha: 1))
+            bulb.position = SCNVector3(0, 2.0, 0); g.addChildNode(bulb)
+            for i in 0..<5 {
+                let e = sphereNode(r: 0.06, color: .cyan)
+                let fx = -0.9 + (prog + Double(i) * 0.2).truncatingRemainder(dividingBy: 1.0) * 1.8
+                e.position = SCNVector3(Float(fx), 2.0, 0); g.addChildNode(e)
+            }
+            let el = labelNode("e⁻：负极 → 正极", size: 0.13, kind: .letter); el.position = SCNVector3(-0.7, 2.5, 0); g.addChildNode(el)
+            // 盐桥（U 形管示意）+ 离子
+            g.addChildNode(rodNode(from: SCNVector3(-0.4, 0.3, -0.55), to: SCNVector3(0.4, 0.3, -0.55), r: 0.08, color: UIColor(red: 0.7, green: 0.9, blue: 1, alpha: 1)))
+            let sl = labelNode("盐桥 K⁺ / NO₃⁻", size: 0.13, kind: .letter); sl.position = SCNVector3(-0.5, -0.3, -0.55); g.addChildNode(sl)
+            if t >= 1.5 {
+                let fl = labelNode("燃料电池：2H₂ + O₂ = 2H₂O", size: 0.13); fl.position = SCNVector3(-1.2, 2.9, 0); g.addChildNode(fl)
+            }
+        }
+        return g
+    }
+
+    // ---- 工业流程：塔器 + 管线 + 阶段高亮 ----
+    private func buildPlant() -> SCNNode {
+        let g = SCNNode()
+        let shape = model.data.shape ?? "nitric-acid"
+        let stage = min(2, Int(progress * 3))
+        let towers = shape == "nitric-acid"
+            ? ["氧化炉", "冷却氧化", "吸收塔"]
+            : (p("t", 0) < 0.5 ? ["浓缩氧化", "吹出 Br₂", "吸收蒸馏"] : ["晒盐母液", "沉淀 Mg(OH)₂", "电解 MgCl₂"])
+        for i in 0..<3 {
+            let x = Double(i) * 1.9 - 1.9
+            let tower = cylinderNode(r: 0.55, h: 2.0, color: i == stage ? UIColor(red: 0.95, green: 0.6, blue: 0.15, alpha: 1) : UIColor(white: 0.55, alpha: 1))
+            tower.position = SCNVector3(Float(x), 1.1, 0); g.addChildNode(tower)
+            let l = labelNode("\(i + 1). \(towers[i])", size: 0.13)
+            l.position = SCNVector3(Float(x) - 0.5, 2.5, 0); g.addChildNode(l)
+            if i < 2 {
+                g.addChildNode(arrowNode(from: SCNVector3(Float(x) + 0.6, 1.1, 0),
+                                         to: SCNVector3(Float(x) + 1.3, 1.1, 0),
+                                         color: UIColor(red: 1, green: 0.8, blue: 0.2, alpha: 1)))
+            }
+        }
+        let note = shape == "nitric-acid" ? "NH₃ → NO → NO₂ → HNO₃" : (p("t", 0) < 0.5 ? "Br⁻ → Br₂ → Br₂（提溴）" : "Mg²⁺ → Mg(OH)₂ → Mg（提镁）")
+        let nl = labelNode(note, size: 0.13, kind: .letter); nl.position = SCNVector3(-1.4, -0.5, 0); g.addChildNode(nl)
+        return g
+    }
+
+    // ---- 数学曲线 3D：平面曲线画在 3D 坐标面上（z=0），发光管状线 + 关键点标注 ----
+    private func buildCurve() -> SCNNode {
+        let g = SCNNode()
+        let shape = model.data.shape ?? "func"
+        let s: CGFloat = 0.42 // 数学单位 → 场景单位
+        func M(_ x: Double, _ y: Double) -> SCNVector3 { SCNVector3(Float(x * Double(s)), Float(y * Double(s)), 0) }
+        func M3(_ x: Double, _ y: Double, _ z: Double) -> SCNVector3 { SCNVector3(Float(x * Double(s)), Float(y * Double(s)), Float(z * Double(s))) }
+        g.addChildNode(axesNode(len: 3.4))
+        func curveLine(_ pts: [SCNVector3], color: UIColor, name: String? = nil) {
+            guard pts.count >= 2 else { return }
+            g.addChildNode(lineNode(points: pts, color: color, name: name))
+        }
+        func dot(_ pt: SCNVector3, color: UIColor, r: CGFloat = 0.09) {
+            let d = sphereNode(r: r, color: color); d.position = pt; g.addChildNode(d)
+        }
+        func lbl(_ text: String, _ pt: SCNVector3, kind: True3DLabelKind = .letter, size: CGFloat = 0.13) {
+            let l = labelNode(text, size: size, kind: kind)
+            l.position = SCNVector3(pt.x + 0.15, pt.y + 0.15, pt.z); g.addChildNode(l)
+        }
+        switch shape {
+        case "func":
+            if let expr = model.data.expr {
+                let segs = sampleFunction(expr, params: params, xRange: -6...6, steps: 240)
+                for seg in segs { curveLine(seg.map { M($0.x, $0.y) }, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1)) }
+                let feats = functionFeatures(segs)
+                for zx in feats.zeros { dot(M(zx, 0), color: .green); lbl(String(format: "零点 %.2f", zx), M(zx, 0), kind: .number) }
+                for ex in feats.extrema { dot(M(ex.x, ex.y), color: .orange); lbl(String(format: "(%.2f, %.2f)", ex.x, ex.y), M(ex.x, ex.y), kind: .number) }
+                // 渐近线（竖直）：从表达式里找分母为零的近似位置——用采样断点处标出
+                if segs.count >= 2 {
+                    let brk = ((segs[0].last?.x ?? 0) + (segs[1].first?.x ?? 0)) / 2
+                    curveLine([M(brk, -6), M(brk, 6)], color: UIColor(white: 0.7, alpha: 1), name: "fx")
+                    lbl("渐近线", M(brk, 5.5), kind: .letter)
+                }
+            }
+        case "conic-ellipse", "conic-ellipse-focus":
+            let a = p("a", 3), b = p("b", 2)
+            var pts: [SCNVector3] = []
+            for i in 0...120 { let t = Double(i) / 120 * 2 * Double.pi; pts.append(M(a * cos(t), b * sin(t))) }
+            curveLine(pts, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1))
+            let c = sqrt(max(a * a - b * b, 0))
+            dot(M(c, 0), color: .red); lbl("F₂", M(c, 0))
+            dot(M(-c, 0), color: .red); lbl("F₁", M(-c, 0))
+            lbl(String(format: "c=%.2f", c), M(0, -b - 0.8), kind: .number)
+        case "conic-hyperbola", "conic-hyperbola-asym":
+            let a = p("a", 2), b = p("b", 2)
+            for sgn in [-1.0, 1.0] {
+                var pts: [SCNVector3] = []
+                for i in 0...60 {
+                    let x = a + Double(i) / 60 * 4
+                    let y = b * sqrt(max(x * x / (a * a) - 1, 0))
+                    pts.append(M(sgn * x, y))
+                }
+                curveLine(pts, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1))
+                var pts2: [SCNVector3] = []
+                for i in 0...60 {
+                    let x = a + Double(i) / 60 * 4
+                    let y = b * sqrt(max(x * x / (a * a) - 1, 0))
+                    pts2.append(M(sgn * x, -y))
+                }
+                curveLine(pts2, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1))
+            }
+            curveLine([M(-6, -6 * b / a), M(6, 6 * b / a)], color: UIColor(white: 0.7, alpha: 1), name: "fx")
+            curveLine([M(-6, 6 * b / a), M(6, -6 * b / a)], color: UIColor(white: 0.7, alpha: 1), name: "fx")
+            lbl("渐近线 y=±(b/a)x", M(3.5, 3.5 * b / a), kind: .letter)
+            let c = sqrt(a * a + b * b)
+            dot(M(c, 0), color: .red); lbl("F₂", M(c, 0))
+        case "conic-parabola-right":
+            let pp = p("p", 2)
+            var pts: [SCNVector3] = []
+            for i in 0...80 { let y = -4 + Double(i) / 80 * 8; pts.append(M(y * y / (2 * pp), y)) }
+            curveLine(pts, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1))
+            dot(M(pp / 2, 0), color: .red); lbl("焦点 (p/2, 0)", M(pp / 2, 0))
+            curveLine([M(-pp / 2, -4), M(-pp / 2, 4)], color: UIColor(white: 0.7, alpha: 1), name: "fx")
+            lbl("准线 x=−p/2", M(-pp / 2, 4.5), kind: .letter)
+        case "conic-parabola-left":
+            let pp = p("p", 2)
+            var pts: [SCNVector3] = []
+            for i in 0...80 { let y = -4 + Double(i) / 80 * 8; pts.append(M(-y * y / (2 * pp), y)) }
+            curveLine(pts, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1))
+            dot(M(-pp / 2, 0), color: .red); lbl("焦点 (−p/2, 0)", M(-pp / 2, 0))
+            curveLine([M(pp / 2, -4), M(pp / 2, 4)], color: UIColor(white: 0.7, alpha: 1), name: "fx")
+            lbl("准线 x=p/2", M(pp / 2, 4.5), kind: .letter)
+        case "conic-parabola-up", "conic-parabola-focus":
+            let pp = p("p", 2)
+            var pts: [SCNVector3] = []
+            for i in 0...80 { let x = -4 + Double(i) / 80 * 8; pts.append(M(x, x * x / (2 * pp))) }
+            curveLine(pts, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1))
+            dot(M(0, pp / 2), color: .red); lbl("焦点 (0, p/2)", M(0, pp / 2))
+            curveLine([M(-6, -pp / 2), M(6, -pp / 2)], color: UIColor(white: 0.7, alpha: 1), name: "fx")
+            lbl("准线 y=−p/2", M(3, -pp / 2), kind: .letter)
+        case "conic-parabola-down":
+            let pp = p("p", 2)
+            var pts: [SCNVector3] = []
+            for i in 0...80 { let x = -4 + Double(i) / 80 * 8; pts.append(M(x, -x * x / (2 * pp))) }
+            curveLine(pts, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1))
+            dot(M(0, -pp / 2), color: .red); lbl("焦点 (0, −p/2)", M(0, -pp / 2))
+            curveLine([M(-6, pp / 2), M(6, pp / 2)], color: UIColor(white: 0.7, alpha: 1), name: "fx")
+            lbl("准线 y=p/2", M(3, pp / 2), kind: .letter)
+        case "conic-circle-std":
+            let r = p("r", 2), a = p("a", 0), b = p("b", 0)
+            var pts: [SCNVector3] = []
+            for i in 0...120 { let t = Double(i) / 120 * 2 * Double.pi; pts.append(M(a + r * cos(t), b + r * sin(t))) }
+            curveLine(pts, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1))
+            dot(M(a, b), color: .red); lbl(String(format: "圆心 (%.1f, %.1f)", a, b), M(a, b))
+            lbl(String(format: "r=%.1f", r), M(a + r, b), kind: .number)
+        case "conic-line-circle":
+            let r = p("r", 2), d = p("d", 1)
+            var pts: [SCNVector3] = []
+            for i in 0...120 { let t = Double(i) / 120 * 2 * Double.pi; pts.append(M(r * cos(t), r * sin(t))) }
+            curveLine(pts, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1))
+            curveLine([M(-5, d), M(5, d)], color: UIColor(red: 1, green: 0.6, blue: 0.2, alpha: 1))
+            lbl(d < r ? "相交" : (abs(d - r) < 1e-9 ? "相切" : "相离"), M(4, d), kind: .number)
+            lbl(String(format: "d=%.1f r=%.1f", d, r), M(-4, d + 0.8), kind: .number)
+        case "conic-chord":
+            let r = p("r", 2), d = p("d", 1)
+            var pts: [SCNVector3] = []
+            for i in 0...120 { let t = Double(i) / 120 * 2 * Double.pi; pts.append(M(r * cos(t), r * sin(t))) }
+            curveLine(pts, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1))
+            let half = sqrt(max(r * r - d * d, 0))
+            curveLine([M(-half, d), M(half, d)], color: UIColor(red: 1, green: 0.6, blue: 0.2, alpha: 1))
+            dot(M(-half, d), color: .red); dot(M(half, d), color: .red)
+            lbl(String(format: "弦长 l=%.2f", 2 * half), M(0, d + 0.8), kind: .number)
+        case "conic-tangent":
+            let r = p("r", 2), k = p("k", 1)
+            var pts: [SCNVector3] = []
+            for i in 0...120 { let t = Double(i) / 120 * 2 * Double.pi; pts.append(M(r * cos(t), r * sin(t))) }
+            curveLine(pts, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1))
+            let phi = atan2(-1, k)
+            let tx = r * cos(phi), ty = r * sin(phi)
+            dot(M(tx, ty), color: .red); lbl("切点", M(tx, ty))
+            // 切线方向与半径垂直：方向 (−sinφ, cosφ)
+            let dx = -sin(phi), dy = cos(phi)
+            curveLine([M(tx - dx * 3, ty - dy * 3), M(tx + dx * 3, ty + dy * 3)],
+                      color: UIColor(red: 1, green: 0.6, blue: 0.2, alpha: 1))
+            g.addChildNode(rodNode(from: M(0, 0), to: M(tx, ty), r: 0.02, color: .white))
+            lbl("切线 ⊥ 半径", M(tx + 1.5, ty + 1), kind: .letter)
+        case "conic-line-ellipse":
+            let a = p("a", 3), b = p("b", 2), k = p("k", 0.5), d = p("d", 1)
+            var pts: [SCNVector3] = []
+            for i in 0...120 { let t = Double(i) / 120 * 2 * Double.pi; pts.append(M(a * cos(t), b * sin(t))) }
+            curveLine(pts, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1))
+            curveLine([M(-5, -5 * k + d), M(5, 5 * k + d)], color: UIColor(red: 1, green: 0.6, blue: 0.2, alpha: 1))
+            // 联立判别式：(b²+a²k²)x²+2a²kd x+a²(d²−b²)=0
+            let A = b * b + a * a * k * k, B = 2 * a * a * k * d, C = a * a * (d * d - b * b)
+            let disc = B * B - 4 * A * C
+            lbl(disc > 0 ? "Δ>0 相交" : (abs(disc) < 1e-9 ? "Δ=0 相切" : "Δ<0 相离"), M(3, 3.5), kind: .number)
+            lbl(String(format: "Δ=%.2f", disc), M(3, 2.8), kind: .number)
+        case "conic-section":
+            // 圆锥 + 切割平面：截面类型由 θ 与 α 的比较决定
+            let alpha = p("alpha", 30) * Double.pi / 180, theta = p("theta", 60) * Double.pi / 180
+            let cone = SCNNode(geometry: SCNCone(topRadius: 0, bottomRadius: 1.6, height: 3.2))
+            cone.geometry?.firstMaterial = mat(UIColor(red: 0.4, green: 0.7, blue: 1, alpha: 1), alpha: 0.55)
+            cone.position = SCNVector3(0, 1.2, 0); g.addChildNode(cone)
+            let plane = boxNode(3.2, 0.06, 2.4, color: UIColor(red: 1, green: 0.8, blue: 0.2, alpha: 1), alpha: 0.6)
+            plane.position = SCNVector3(0, 1.6, 0); plane.eulerAngles = SCNVector3(Float(Double.pi / 2 - theta), 0, 0); g.addChildNode(plane)
+            let typeText: String
+            if abs(theta - Double.pi / 2) < 1e-6 || theta > Double.pi / 2 - 0.01 { typeText = "圆" }
+            else if theta > alpha + 0.01 { typeText = "椭圆" }
+            else if abs(theta - alpha) < 0.09 { typeText = "抛物线" }
+            else { typeText = "双曲线" }
+            lbl("截面：\(typeText)", SCNVector3(0, 3.2, 0), kind: .number, size: 0.16)
+            lbl(String(format: "θ=%.0f° α=%.0f°", p("theta", 60), p("alpha", 30)), SCNVector3(0, -0.6, 0), kind: .number)
+        case "energy-curve":
+            // 活化能曲线：反应进程 → 能量；无催化剂峰高，有催化剂峰低
+            let ea = p("Ea", 100), withCat = p("t", 0) >= 0.5
+            func hump(_ x: Double, _ pk: Double) -> Double {
+                // 反应物 0 → 峰顶 pk（x=3）→ 生成物 −92（x=6），高斯峰 + 线性下降
+                pk * exp(-pow(x - 3, 2) / 2) - 92 * (x / 6) * (x / 6)
+            }
+            for (pk, col, dashed) in [(ea, UIColor(white: 0.7, alpha: 1), false), (ea * 0.6, UIColor(red: 1, green: 0.6, blue: 0.2, alpha: 1), true)] as [(Double, UIColor, Bool)] {
+                var pts: [SCNVector3] = []
+                for i in 0...80 { let x = Double(i) / 80 * 6; pts.append(M(x - 3, hump(x, pk) / 40)) }
+                curveLine(pts, color: col, name: dashed ? "fx" : nil)
+            }
+            lbl(withCat ? "有催化剂：Ea 降低" : "无催化剂", M(0, 2.2), kind: .number)
+            lbl(String(format: "Ea=%.0f kJ/mol", withCat ? ea * 0.6 : ea), M(0, 1.6), kind: .number)
+            lbl("ΔH=−92 kJ/mol", M(2.5, -2.0), kind: .number)
+        case "vector-add", "vector-proj", "vector-dot", "vector-angle", "vector-coord", "vector-decomp", "vector-collinear":
+            let ax = p("ax", 2), ay = p("ay", 1), bx = p("bx", 1), by = p("by", 2)
+            let a = M(ax, ay), b = M(bx, by), o = M(0, 0)
+            g.addChildNode(arrowNode(from: o, to: a, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1)))
+            lbl("a", a)
+            if shape != "vector-decomp" {
+                g.addChildNode(arrowNode(from: o, to: b, color: UIColor(red: 1, green: 0.6, blue: 0.2, alpha: 1)))
+                lbl("b", b)
+            }
+            switch shape {
+            case "vector-add", "vector-coord":
+                let sum = M(ax + bx, ay + by)
+                g.addChildNode(arrowNode(from: o, to: sum, color: .green))
+                lbl("a+b", sum)
+                // 平行四边形（虚线边）
+                curveLine([a, sum], color: UIColor(white: 0.7, alpha: 1), name: "fx")
+                curveLine([b, sum], color: UIColor(white: 0.7, alpha: 1), name: "fx")
+            case "vector-proj":
+                let dotAB = ax * bx + ay * by, bb = bx * bx + by * by
+                let t = bb > 0 ? dotAB / bb : 0
+                let foot = M(bx * t, by * t)
+                g.addChildNode(arrowNode(from: o, to: foot, color: .green))
+                lbl("投影", foot)
+                curveLine([a, foot], color: UIColor(white: 0.7, alpha: 1), name: "fx")
+                lbl(String(format: "投影数量 %.2f", bb > 0 ? dotAB / sqrt(bb) : 0), M(0, -1.2), kind: .number)
+            case "vector-dot":
+                let dotAB = ax * bx + ay * by
+                lbl(String(format: "a·b=%.2f", dotAB), M(0, -1.2), kind: .number)
+            case "vector-angle":
+                let dotAB = ax * bx + ay * by
+                let ma = sqrt(ax * ax + ay * ay), mb = sqrt(bx * bx + by * by)
+                let cosT = (ma > 0 && mb > 0) ? max(-1, min(1, dotAB / (ma * mb))) : 1
+                lbl(String(format: "θ=%.1f°", acos(cosT) * 180 / Double.pi), M(1.5, 1.5), kind: .number)
+            case "vector-decomp":
+                let x = p("x", 2), y = p("y", 1)
+                let e1 = M(2, 0), e2 = M(0, 2)
+                g.addChildNode(arrowNode(from: o, to: e1, color: UIColor(white: 0.7, alpha: 1)))
+                lbl("e₁", e1)
+                g.addChildNode(arrowNode(from: o, to: e2, color: UIColor(white: 0.7, alpha: 1)))
+                lbl("e₂", e2)
+                let avec = M(x, y)
+                g.addChildNode(arrowNode(from: o, to: avec, color: .green))
+                lbl("a", avec)
+                curveLine([M(x, 0), avec], color: UIColor(white: 0.7, alpha: 1), name: "fx")
+                curveLine([M(0, y), avec], color: UIColor(white: 0.7, alpha: 1), name: "fx")
+                lbl(String(format: "a=%.0f·e₁+%.0f·e₂", x, y), M(0, -1.2), kind: .number)
+            case "vector-collinear":
+                let k = p("k", 2)
+                let bv = M(ax * k, ay * k)
+                g.addChildNode(arrowNode(from: o, to: bv, color: UIColor(red: 1, green: 0.6, blue: 0.2, alpha: 1)))
+                lbl("b=λa", bv)
+                lbl(String(format: "λ=%.1f", k), M(0, -1.2), kind: .number)
+            default: break
+            }
+        case "chart-sum-geo", "chart-arith-sum":
+            let isGeo = shape == "chart-sum-geo"
+            let n = max(1, Int(isGeo ? p("n", 5) : p("n", 5)))
+            let a1 = p("a1", 1)
+            var cum = 0.0
+            for i in 0..<n {
+                let term = isGeo ? a1 * pow(p("q", 0.5), Double(i)) : a1 + p("d", 2) * Double(i)
+                cum += term
+                let h = max(term * 0.35, 0.05)
+                let bar = boxNode(0.45, CGFloat(h), 0.45, color: UIColor(red: 0.3, green: 0.7, blue: 1, alpha: 1))
+                bar.position = SCNVector3(Float(Double(i - n / 2) * 0.7), Float(h / 2), 0); g.addChildNode(bar)
+                lbl(String(format: "%.1f", term), SCNVector3(Float(Double(i - n / 2) * 0.7), Float(h + 0.25), 0), kind: .number, size: 0.11)
+            }
+            let sum = isGeo ? True3D.geoSum(a1: a1, q: p("q", 0.5), n: n) : True3D.arithSum(a1: a1, d: p("d", 2), n: n)
+            lbl(String(format: "Sₙ=%.2f", sum), SCNVector3(0, 3.0, 0), kind: .number)
+        case "chart-binomial":
+            let n = max(1, Int(p("n", 5))), pp = p("p", 0.5)
+            for k in 0...n {
+                let pmf = True3D.binomialPMF(n: n, k: k, p: pp)
+                let h = max(pmf * 8, 0.05)
+                let bar = boxNode(0.45, CGFloat(h), 0.45, color: UIColor(red: 0.3, green: 0.7, blue: 1, alpha: 1))
+                bar.position = SCNVector3(Float(Double(k - n / 2) * 0.7), Float(h / 2), 0); g.addChildNode(bar)
+                lbl(String(format: "%.2f", pmf), SCNVector3(Float(Double(k - n / 2) * 0.7), Float(h + 0.25), 0), kind: .number, size: 0.11)
+            }
+            lbl(String(format: "E=np=%.1f", Double(n) * pp), SCNVector3(0, 3.0, 0), kind: .number)
+        case "chart-normal":
+            let mu = p("mu", 0), sigma = p("sigma", 1)
+            var pts: [SCNVector3] = []
+            for i in 0...120 {
+                let x = mu - 4 * sigma + Double(i) / 120 * 8 * sigma
+                pts.append(M(x, True3D.normalPDF(x: x, mu: mu, sigma: sigma) * 6))
+            }
+            curveLine(pts, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1))
+            curveLine([M(mu - sigma, 0), M(mu - sigma, True3D.normalPDF(x: mu - sigma, mu: mu, sigma: sigma) * 6)],
+                      color: UIColor(white: 0.7, alpha: 1), name: "fx")
+            curveLine([M(mu + sigma, 0), M(mu + sigma, True3D.normalPDF(x: mu + sigma, mu: mu, sigma: sigma) * 6)],
+                      color: UIColor(white: 0.7, alpha: 1), name: "fx")
+            lbl(String(format: "μ=%.1f σ=%.1f", mu, sigma), M(mu, 2.6), kind: .number)
+        case "chart-freq", "chart-freq-line", "chart-median":
+            // 示意频数：5 组，频率 [0.1, 0.2, 0.4, 0.2, 0.1]，面积和为 1（组距 w 归一）
+            let freqs = [0.1, 0.2, 0.4, 0.2, 0.1]
+            var midPts: [SCNVector3] = []
+            var cumF = 0.0
+            var medianX = 0.0
+            for i in 0..<5 {
+                let h = freqs[i] * 6
+                let bar = boxNode(0.6, CGFloat(h), 0.45, color: UIColor(red: 0.3, green: 0.7, blue: 1, alpha: 1))
+                bar.position = SCNVector3(Float(Double(i - 2) * 0.75), Float(h / 2), 0); g.addChildNode(bar)
+                lbl(String(format: "%.1f", freqs[i]), SCNVector3(Float(Double(i - 2) * 0.75), Float(h + 0.25), 0), kind: .number, size: 0.11)
+                midPts.append(SCNVector3(Float(Double(i - 2) * 0.75), Float(h / 2), 0))
+                cumF += freqs[i]
+                if medianX == 0 && cumF >= 0.5 { medianX = Double(i - 2) * 0.75 }
+            }
+            if shape == "chart-freq-line" { curveLine(midPts, color: UIColor(red: 1, green: 0.6, blue: 0.2, alpha: 1)) }
+            if shape == "chart-median" {
+                curveLine([SCNVector3(Float(medianX), 0, 0), SCNVector3(Float(medianX), 3, 0)],
+                          color: UIColor(red: 1, green: 0.6, blue: 0.2, alpha: 1), name: "fx")
+                lbl("中位数（面积平分点）", SCNVector3(Float(medianX), 3.2, 0), kind: .letter)
+            }
+        case "chart-scatter", "chart-regression":
+            let r = p("r", 0.8), n = max(3, Int(p("n", 10)))
+            let spread = (1 - abs(r)) * 1.5 + 0.15
+            for i in 0..<n {
+                let x = -2.5 + Double(i) * 5.0 / Double(max(n - 1, 1))
+                let y = x * 0.7 + sin(Double(i) * 2.3) * spread
+                dot(M(x, y), color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1), r: 0.07)
+            }
+            if shape == "chart-regression" {
+                let b = p("b", 0.7), a = p("a", 0)
+                curveLine([M(-3, -3 * b + a), M(3, 3 * b + a)], color: UIColor(red: 1, green: 0.6, blue: 0.2, alpha: 1))
+                lbl(String(format: "ŷ=%.2fx%+.2f", b, a), M(2, 2.5), kind: .number)
+            } else {
+                lbl(String(format: "r=%.1f", r), M(2, 2.5), kind: .number)
+            }
+        default:
+            break
+        }
+        return g
+    }
+
+    // ---- 生物 3D：DNA/细胞/生态等，染色体数目口径统一（2n=46，复制后 92 条染色单体）----
+    private func buildBio() -> SCNNode {
+        let g = SCNNode()
+        let shape = model.data.shape ?? "dna"
+        let phase = Int(p("phase", 0))
+        func dot(_ x: Double, _ y: Double, _ z: Double, color: UIColor, r: CGFloat = 0.12) {
+            let d = sphereNode(r: r, color: color); d.position = SCNVector3(Float(x), Float(y), Float(z)); g.addChildNode(d)
+        }
+        func lbl(_ text: String, _ x: Double, _ y: Double, _ z: Double = 0, kind: True3DLabelKind = .letter, size: CGFloat = 0.13) {
+            let l = labelNode(text, size: size, kind: kind)
+            l.position = SCNVector3(Float(x) + 0.15, Float(y) + 0.15, Float(z)); g.addChildNode(l)
+        }
+        func chrom(_ x: Double, _ y: Double, _ z: Double, color: UIColor) {
+            // 染色体（X 形）：两条染色单体交叉
+            g.addChildNode(rodNode(from: SCNVector3(Float(x) - 0.18, Float(y) - 0.3, Float(z)),
+                                   to: SCNVector3(Float(x) + 0.18, Float(y) + 0.3, Float(z)), r: 0.05, color: color))
+            g.addChildNode(rodNode(from: SCNVector3(Float(x) + 0.18, Float(y) - 0.3, Float(z)),
+                                   to: SCNVector3(Float(x) - 0.18, Float(y) + 0.3, Float(z)), r: 0.05, color: color))
+        }
+        switch shape {
+        case "dna", "dna-replication":
+            let turns = Int(p("turns", 2)), bp = max(1, Int(p("bp", 10)))
+            let rot = p("rot", 0) * Double.pi / 180
+            let inner = SCNNode(); inner.eulerAngles = SCNVector3(0, Float(rot), 0); g.addChildNode(inner)
+            let nPairs = min(bp, turns * 10)
+            let bases = ["A", "T", "G", "C"]
+            let comp = [1, 0, 3, 2] // A—T、T—A、G—C、C—G
+            for i in 0..<nPairs {
+                let ang = Double(i) * Double.pi / 5 // 每对转 36°
+                let y = -2.2 + Double(i) * 0.44
+                let x1 = cos(ang) * 1.0, z1 = sin(ang) * 1.0
+                let x2 = cos(ang + Double.pi) * 1.0, z2 = sin(ang + Double.pi) * 1.0
+                let b1 = sphereNode(r: 0.13, color: UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1))
+                b1.position = SCNVector3(Float(x1), Float(y), Float(z1)); inner.addChildNode(b1)
+                let b2 = sphereNode(r: 0.13, color: UIColor(red: 0.3, green: 0.7, blue: 1, alpha: 1))
+                b2.position = SCNVector3(Float(x2), Float(y), Float(z2)); inner.addChildNode(b2)
+                inner.addChildNode(rodNode(from: SCNVector3(Float(x1), Float(y), Float(z1)),
+                                           to: SCNVector3(Float(x2), Float(y), Float(z2)), r: 0.03, color: .white))
+                if i % 2 == 0 {
+                    let bl = labelNode("\(bases[i % 4])—\(bases[comp[i % 4]])", size: 0.11, kind: .letter)
+                    bl.position = SCNVector3(0, Float(y) + 0.15, 0); inner.addChildNode(bl)
+                }
+            }
+            lbl("磷酸—脱氧核糖骨架（外侧）", -1.6, 2.6)
+            lbl("碱基在内侧：A—T、G—C", -1.6, 2.2)
+            lbl(String(format: "螺距 3.4 nm / 10 对碱基 · 已显示 %d 对", nPairs), -1.6, -2.8, kind: .number)
+            if shape == "dna-replication" {
+                lbl("复制叉：解旋酶打开双链", 1.2, 2.6)
+                lbl("半保留：一条旧链 + 一条新链", 1.2, 2.2)
+                let stage = ["解旋", "合成新链", "两个子代 DNA", "完成"][min(phase, 3)]
+                lbl("当前：\(stage)", -1.6, -3.2, kind: .number)
+            }
+        case "gene-expression":
+            // DNA → mRNA → 核糖体 → 多肽链
+            for i in 0..<6 {
+                dot(-2.0 + Double(i) * 0.3, 1.2, 0, UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1), r: 0.14)
+            }
+            lbl("DNA（模板链）", -2.0, 1.7)
+            for i in 0..<6 {
+                dot(-2.0 + Double(i) * 0.3, 0.2, 0, UIColor(red: 0.3, green: 0.85, blue: 0.5, alpha: 1), r: 0.11)
+            }
+            lbl("mRNA（转录产物）", -2.0, 0.7)
+            let ribo = sphereNode(r: 0.45, color: UIColor(red: 0.6, green: 0.5, blue: 0.95, alpha: 1))
+            ribo.position = SCNVector3(1.2, -0.8, 0); g.addChildNode(ribo)
+            lbl("核糖体（翻译）", 1.2, -0.2)
+            for i in 0..<5 {
+                dot(0.4 + Double(i) * 0.3, -1.6, 0, UIColor(red: 1, green: 0.4, blue: 0.4, alpha: 1), r: 0.11)
+            }
+            lbl("多肽链（氨基酸）", 0.4, -2.1)
+            g.addChildNode(arrowNode(from: SCNVector3(-1.0, 1.2, 0), to: SCNVector3(-1.0, 0.4, 0), color: .white))
+            g.addChildNode(arrowNode(from: SCNVector3(0.0, 0.2, 0), to: SCNVector3(0.8, -0.6, 0), color: .white))
+        case "genetic-code":
+            let codons = [("AUG", "甲硫氨酸（起始）"), ("UUU", "苯丙氨酸"), ("GCU", "丙氨酸"), ("UAA", "终止")]
+            let idx = min(max(Int(p("codon", 0)), 0), 3)
+            for i in 0..<4 {
+                let box = boxNode(1.1, 0.6, 0.2, color: i == idx ? UIColor(red: 0.95, green: 0.6, blue: 0.15, alpha: 1) : UIColor(white: 0.5, alpha: 1))
+                box.position = SCNVector3(Float(Double(i % 2) * 1.4 - 0.7), Float(1.0 - Double(i / 2) * 0.9), 0); g.addChildNode(box)
+                lbl(codons[i].0, Double(i % 2) * 1.4 - 0.7, 1.0 - Double(i / 2) * 0.9 + 0.35)
+            }
+            lbl("当前：\(codons[idx].0) → \(codons[idx].1)", -1.6, -1.2, kind: .number)
+            lbl("密码子共 64 种，决定 20 种氨基酸", -1.6, -1.7)
+        case "blood-type":
+            let f = Int(p("father", 1)), m = Int(p("mother", 4))
+            let genes = [["IA", "IA"], ["IA", "i"], ["IB", "IB"], ["IB", "i"], ["i", "i"]]
+            let cross = True3D.bloodTypeCross(father: f, mother: m)
+            for r in 0..<2 { for c in 0..<2 {
+                let box = boxNode(1.0, 0.6, 0.2, color: UIColor(red: 0.3, green: 0.7, blue: 1, alpha: 1))
+                box.position = SCNVector3(Float(Double(c) * 1.3 - 0.65), Float(0.8 - Double(r) * 0.9), 0); g.addChildNode(box)
+                let g1 = genes[f][c], g2 = genes[m][r]
+                lbl("\(g1)\(g2)", Double(c) * 1.3 - 0.65, 0.8 - Double(r) * 0.9 + 0.1)
+            }}
+            lbl("父：\(genes[f].joined()) 母：\(genes[m].joined())", -1.6, 1.9, kind: .number)
+            lbl("子代：\(cross)", -1.6, -1.2, kind: .number)
+        case "mendel":
+            let bars = [("DD", 1.0), ("Dd", 2.0), ("dd", 1.0)]
+            for (i, b) in bars.enumerated() {
+                let h = b.1 * 0.9
+                let bar = boxNode(0.6, CGFloat(h), 0.5, color: i == 2 ? UIColor(red: 0.9, green: 0.5, blue: 0.3, alpha: 1) : UIColor(red: 0.3, green: 0.7, blue: 1, alpha: 1))
+                bar.position = SCNVector3(Float(Double(i - 1) * 1.0), Float(h / 2), 0); g.addChildNode(bar)
+                lbl("\(b.0)", Double(i - 1), h + 0.3)
+            }
+            lbl("F₂ 高 : 矮 = 3:1 · DD:Dd:dd = 1:2:1", -1.6, 2.6, kind: .number)
+        case "evolution":
+            let t = p("t", 5), s = p("s", 0.5)
+            var pts: [SCNVector3] = []
+            for i in 0...60 {
+                let tt = Double(i) / 60 * 10
+                let freq = 0.5 / (1 + exp(-s * (tt - 5))) + 0.1 // 示意：选择强度 s 越大上升越快
+                pts.append(SCNVector3(Float(tt * 0.4 - 2), Float(freq * 3 - 0.5), 0))
+            }
+            g.addChildNode(lineNode(points: pts, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1)))
+            g.addChildNode(axesNode(len: 2.6))
+            lbl("基因频率 A（随时间定向改变）", -1.8, 2.4)
+            lbl(String(format: "t=%.0f 代 · 选择强度 %.1f", t, s), -1.8, -1.6, kind: .number)
+        case "cell":
+            let layer = Int(p("layer", 0))
+            let membrane = sphereNode(r: 1.8, color: UIColor(red: 0.5, green: 0.8, blue: 1, alpha: 1), alpha: layer == 0 ? 0.25 : 0.08)
+            membrane.position = SCNVector3(0, 0.5, 0); g.addChildNode(membrane)
+            let nuc = sphereNode(r: 0.6, color: UIColor(red: 0.7, green: 0.5, blue: 0.95, alpha: 1))
+            nuc.position = SCNVector3(-0.5, 0.8, 0); g.addChildNode(nuc)
+            lbl("细胞核", -0.5, 1.6)
+            let mito = sphereNode(r: 0.3, color: UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1))
+            mito.position = SCNVector3(0.8, 0.2, 0.5); g.addChildNode(mito)
+            lbl("线粒体", 0.8, 0.7)
+            let er = boxNode(0.9, 0.15, 0.4, color: UIColor(red: 0.3, green: 0.8, blue: 0.5, alpha: 1))
+            er.position = SCNVector3(0.3, -0.8, 0); g.addChildNode(er)
+            lbl("内质网", 0.3, -0.4)
+            let golgi = boxNode(0.7, 0.4, 0.3, color: UIColor(red: 1, green: 0.8, blue: 0.3, alpha: 1))
+            golgi.position = SCNVector3(-0.9, -0.7, 0.3); g.addChildNode(golgi)
+            lbl("高尔基体", -0.9, -0.2)
+            if layer >= 1 { lbl("细胞膜已打开，细胞器可见", -1.6, 2.6) }
+            if layer >= 2 { lbl("细胞器分离展示", -1.6, 2.2) }
+        case "photosynthesis":
+            let chloro = sphereNode(r: 1.1, color: UIColor(red: 0.15, green: 0.7, blue: 0.3, alpha: 1), alpha: 0.55)
+            chloro.scale = SCNVector3(1.4, 0.7, 0.7); chloro.position = SCNVector3(0, 0.5, 0); g.addChildNode(chloro)
+            for i in 0..<4 {
+                let thyl = cylinderNode(r: 0.35, h: 0.12, color: UIColor(red: 0.1, green: 0.55, blue: 0.25, alpha: 1))
+                thyl.position = SCNVector3(Float(-0.6 + Double(i) * 0.4), 0.7, 0); g.addChildNode(thyl)
+            }
+            lbl("叶绿体", -1.4, 1.6)
+            lbl("类囊体（光反应）", -1.4, 1.2)
+            lbl("基质（暗反应）", 0.6, -0.6)
+            g.addChildNode(arrowNode(from: SCNVector3(-2.0, 2.2, 0), to: SCNVector3(-0.8, 1.2, 0), color: UIColor(red: 1, green: 0.85, blue: 0.3, alpha: 1)))
+            lbl("光", -2.0, 2.4)
+            lbl("光反应：H₂O → O₂ + ATP + NADPH", -1.8, -1.6)
+            lbl("暗反应：CO₂ → 糖类", -1.8, -2.0)
+        case "respiration":
+            let mito = sphereNode(r: 1.0, color: UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1), alpha: 0.5)
+            mito.scale = SCNVector3(1.5, 0.8, 0.8); mito.position = SCNVector3(0, 0.5, 0); g.addChildNode(mito)
+            let stages = ["① 细胞质基质：葡萄糖 → 丙酮酸", "② 线粒体基质：丙酮酸 → CO₂", "③ 线粒体内膜：[H]+O₂ → H₂O"]
+            for (i, s) in stages.enumerated() {
+                let l = labelNode(s, size: 0.12, kind: i == phase ? .number : .other)
+                l.position = SCNVector3(-1.9, Float(1.8 - Double(i) * 0.5), 0); g.addChildNode(l)
+            }
+            lbl("第三阶段放能最多", -1.9, -0.4)
+            lbl("C₆H₁₂O₆ + 6O₂ = 6CO₂ + 6H₂O + 能量", -1.9, -0.9, kind: .number)
+        case "meiosis":
+            let (chromN, chromatidN) = True3D.meiosisCounts(phase: phase)
+            // 示意：画 2 对同源染色体（4 条 X），真实数目在读数面板
+            let cols: [UIColor] = [UIColor(red: 0.95, green: 0.4, blue: 0.4, alpha: 1), UIColor(red: 0.3, green: 0.7, blue: 1, alpha: 1)]
+            for i in 0..<4 {
+                chrom(-1.2 + Double(i % 2) * 1.2, 1.2 - Double(i / 2) * 1.2, 0, cols[i / 2])
+            }
+            lbl("示意：2 对同源染色体", -1.8, 2.2)
+            lbl("染色体 \(chromN) 条 · 染色单体 \(chromatidN) 条", -1.8, -1.2, kind: .number)
+            let stageNames = ["间期：复制", "减一前期：联会", "减一后期：同源染色体分离", "减一末期", "减二中期", "减二后期：着丝粒分裂", "末期：4 个精细胞"]
+            lbl("当前：\(stageNames[min(phase, 6)])", -1.8, -1.7)
+        case "immunity":
+            let line = Int(p("line", 0))
+            let nodes = line == 0 ? ["抗原", "B 细胞", "浆细胞", "抗体"] : ["抗原", "T 细胞", "效应 T 细胞", "靶细胞裂解"]
+            for (i, n) in nodes.enumerated() {
+                dot(-1.8 + Double(i) * 1.2, 0.8, 0, i == phase ? UIColor(red: 0.95, green: 0.6, blue: 0.15, alpha: 1) : UIColor(white: 0.6, alpha: 1), r: 0.22)
+                lbl(n, -1.8 + Double(i) * 1.2, 1.2)
+                if i < 3 {
+                    g.addChildNode(arrowNode(from: SCNVector3(Float(-1.8 + Double(i) * 1.2 + 0.25), 0.8, 0),
+                                             to: SCNVector3(Float(-1.8 + Double(i + 1) * 1.2 - 0.25), 0.8, 0),
+                                             color: .white))
+                }
+            }
+            lbl(line == 0 ? "体液免疫（抗体）" : "细胞免疫（效应 T 细胞）", -1.8, 2.2)
+            lbl("记忆细胞：二次应答更快更强", -1.8, -1.2)
+        case "hormone":
+            let glu = p("glucose", 5.5)
+            dot(0, 1.2, 0, UIColor(red: 1, green: 0.8, blue: 0.3, alpha: 1), r: 0.3)
+            lbl("血糖", 0, 1.7)
+            lbl(String(format: "%.1f mmol/L", glu), 0, -0.2, kind: .number)
+            dot(-1.6, -0.6, 0, UIColor(red: 0.3, green: 0.8, blue: 1, alpha: 1), r: 0.22)
+            lbl("胰岛素（降血糖）", -1.6, -1.1)
+            dot(1.6, -0.6, 0, UIColor(red: 1, green: 0.5, blue: 0.3, alpha: 1), r: 0.22)
+            lbl("胰高血糖素（升血糖）", 1.6, -1.1)
+            g.addChildNode(arrowNode(from: SCNVector3(0, 0.9, 0), to: SCNVector3(-1.4, -0.4, 0), color: UIColor(red: 0.3, green: 0.8, blue: 1, alpha: 1)))
+            g.addChildNode(arrowNode(from: SCNVector3(0, 0.9, 0), to: SCNVector3(1.4, -0.4, 0), color: UIColor(red: 1, green: 0.5, blue: 0.3, alpha: 1)))
+            lbl(glu > 6.1 ? "血糖偏高 → 胰岛素分泌增加" : (glu < 3.9 ? "血糖偏低 → 胰高血糖素分泌增加" : "血糖正常 3.9–6.1"), -1.8, 2.4, kind: .number)
+        case "nerve":
+            dot(-1.8, 0.8, 0, UIColor(red: 0.7, green: 0.5, blue: 0.95, alpha: 1), r: 0.4)
+            lbl("细胞体", -1.8, 1.4)
+            g.addChildNode(rodNode(from: SCNVector3(-1.4, 0.8, 0), to: SCNVector3(1.8, 0.8, 0), r: 0.08, color: UIColor(red: 0.95, green: 0.7, blue: 0.3, alpha: 1)))
+            for i in 0..<3 {
+                let seg = boxNode(0.4, 0.3, 0.3, color: UIColor(red: 0.95, green: 0.85, blue: 0.6, alpha: 1))
+                seg.position = SCNVector3(Float(-0.6 + Double(i) * 0.9), 0.8, 0); g.addChildNode(seg)
+            }
+            lbl("轴突 + 髓鞘", 0.2, 1.3)
+            var pts: [SCNVector3] = []
+            for i in 0...40 {
+                let x = -1.8 + Double(i) / 40 * 3.6
+                let y = -1.2 + exp(-pow(x + 0.5, 2) * 4) * 1.0 - exp(-pow(x - 0.8, 2) * 6) * 0.3
+                pts.append(SCNVector3(Float(x), Float(y), 0))
+            }
+            g.addChildNode(lineNode(points: pts, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1)))
+            lbl("动作电位（外正内负 → 外负内正 → 恢复）", -1.8, -2.2)
+        case "ecosystem":
+            let lv = Int(p("level", 0))
+            let nodes = [("生产者", UIColor(red: 0.2, green: 0.8, blue: 0.3, alpha: 1), -1.5, 1.0),
+                         ("初级消费者", UIColor(red: 0.3, green: 0.7, blue: 1, alpha: 1), 0, 1.0),
+                         ("次级消费者", UIColor(red: 0.95, green: 0.5, blue: 0.2, alpha: 1), 1.5, 1.0),
+                         ("分解者", UIColor(red: 0.8, green: 0.6, blue: 0.4, alpha: 1), 0, -1.0)]
+            for (i, n) in nodes.enumerated() {
+                dot(n.2, n.3, 0, i == lv ? n.1 : UIColor(white: 0.5, alpha: 1), r: 0.3)
+                lbl(n.0, n.2, n.3 + 0.4)
+            }
+            g.addChildNode(arrowNode(from: SCNVector3(-1.2, 1.0, 0), to: SCNVector3(-0.3, 1.0, 0), color: .white))
+            g.addChildNode(arrowNode(from: SCNVector3(0.3, 1.0, 0), to: SCNVector3(1.2, 1.0, 0), color: .white))
+            g.addChildNode(arrowNode(from: SCNVector3(1.5, 0.7, 0), to: SCNVector3(0.3, -0.7, 0), color: .white))
+            lbl("非生物环境：阳光、空气、水、土壤", -1.8, -1.8)
+        case "energy-flow":
+            let lv = Int(p("level", 0))
+            let widths: [Double] = [2.4, 1.5, 0.8]
+            let energies = ["生产者 100", "初级消费者 10–20", "次级消费者 1–4"]
+            for i in 0..<3 {
+                let box = boxNode(CGFloat(widths[i]), 0.6, 0.8,
+                                  color: i == lv ? UIColor(red: 0.95, green: 0.6, blue: 0.15, alpha: 1) : UIColor(red: 0.3, green: 0.7, blue: 1, alpha: 1))
+                box.position = SCNVector3(0, Float(1.2 - Double(i) * 0.8), 0); g.addChildNode(box)
+                lbl(energies[i], widths[i] / 2 + 0.3, 1.2 - Double(i) * 0.8, kind: .number)
+            }
+            lbl("传递效率 10%–20% · 单向流动、逐级递减", -1.8, 2.2)
+        case "population":
+            let t = p("t", 5), K = p("K", 500)
+            var jPts: [SCNVector3] = [], sPts: [SCNVector3] = []
+            for i in 0...60 {
+                let tt = Double(i) / 60 * 10
+                jPts.append(SCNVector3(Float(tt * 0.4 - 2), Float(exp(tt * 0.35) * 0.25 - 0.5), 0))
+                let sVal = K / (1 + exp(-0.8 * (tt - 5))) / K * 2.2
+                sPts.append(SCNVector3(Float(tt * 0.4 - 2), Float(sVal - 0.5), 0))
+            }
+            g.addChildNode(lineNode(points: jPts, color: UIColor(white: 0.6, alpha: 1), name: "fx"))
+            g.addChildNode(lineNode(points: sPts, color: UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1)))
+            g.addChildNode(axesNode(len: 2.6))
+            lbl("J 形（理想）", 1.2, 2.2)
+            lbl("S 形（现实）", -1.8, 2.2)
+            lbl(String(format: "K=%.0f · t=%.0f", K, t), -1.8, -1.6, kind: .number)
+        case "phototropism":
+            let light = p("light", 2), t = p("t", 6)
+            let bend = min(light * t * 2.5, 40) * Double.pi / 180
+            // 胚芽鞘：弯曲的杆（3 段折线，弯向光源）
+            var px = 0.0, py = -1.5
+            var prev = SCNVector3(0, -1.5, 0)
+            for i in 0..<3 {
+                let ang = bend * Double(i + 1) / 3
+                px += sin(ang) * 0.7; py += cos(ang) * 0.7
+                let cur = SCNVector3(Float(px), Float(py), 0)
+                g.addChildNode(rodNode(from: prev, to: cur, r: 0.12, color: UIColor(red: 0.3, green: 0.8, blue: 0.3, alpha: 1)))
+                prev = cur
+            }
+            dot(px + 0.1, py + 0.2, 0, UIColor(red: 1, green: 0.85, blue: 0.3, alpha: 1), r: 0.18)
+            lbl("胚芽鞘顶端", px + 0.1, py + 0.5)
+            g.addChildNode(arrowNode(from: SCNVector3(2.0, 1.5, 0), to: SCNVector3(0.8, 0.5, 0), color: UIColor(red: 1, green: 0.85, blue: 0.3, alpha: 1)))
+            lbl("单侧光", 2.0, 1.8)
+            // 生长素：背光侧多（右侧点多）
+            for i in 0..<6 {
+                dot(0.25, -1.0 + Double(i) * 0.35, 0.15, UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1), r: 0.06)
+            }
+            for i in 0..<2 {
+                dot(-0.25, -0.8 + Double(i) * 0.5, 0.15, UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1), r: 0.06)
+            }
+            lbl("生长素：背光侧多 → 背光侧生长快", -1.8, -2.2)
+            lbl(String(format: "弯曲角 ≈%.0f°", bend * 180 / Double.pi), -1.8, 2.2, kind: .number)
+        case "protein":
+            let t = Int(p("t", 1))
+            if t == 0 {
+                for i in 0..<10 {
+                    dot(-2.0 + Double(i) * 0.45, 0.5, 0, UIColor(red: 0.3 + Double(i) * 0.05, green: 0.7, blue: 1, alpha: 1), r: 0.14)
+                    lbl("aa\(i + 1)", -2.0 + Double(i) * 0.45, 0.8, kind: .number, size: 0.09)
+                }
+                lbl("一级结构：氨基酸序列（肽键连接）", -1.8, 1.6)
+            } else if t == 1 {
+                for i in 0..<24 {
+                    let a = Double(i) * Double.pi / 3
+                    dot(cos(a) * 0.7, -1.5 + Double(i) * 0.13, sin(a) * 0.7, UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1), r: 0.12)
+                }
+                lbl("二级结构：α-螺旋（氢键维持）", -1.8, 2.2)
+                for i in 0..<3 {
+                    let sheet = boxNode(1.2, 0.08, 0.4, color: UIColor(red: 0.3, green: 0.7, blue: 1, alpha: 1))
+                    sheet.position = SCNVector3(1.2, Float(-0.5 + Double(i) * 0.5), 0); g.addChildNode(sheet)
+                }
+                lbl("β-折叠", 1.2, 1.3)
+            } else {
+                for i in 0..<16 {
+                    let a = Double(i) * 1.7
+                    dot(cos(a) * (0.4 + Double(i % 4) * 0.2), -1.0 + Double(i) * 0.13, sin(a) * 0.5,
+                        UIColor(red: 0.95, green: 0.6, blue: 0.2, alpha: 1), r: 0.13)
+                }
+                lbl("三级结构：整条链盘曲折叠", -1.8, 2.2)
+                lbl("维系：疏水作用、氢键、盐桥", -1.8, -1.8)
+            }
+        default:
+            break
         }
         return g
     }
@@ -3754,6 +4827,256 @@ struct True3DReadoutView: View {
             }
             return ["距 +Q r = \(String(format: "%g", p("r", 0.5)))m 处 E = \(String(format: "%.0f", True3D.pointE(Q_uC: p("Q", 2), r: p("r", 0.5))))kV/m",
                     "E = kQ/r²，方向沿径向向外；等势面是以 +Q 为圆心的同心圆"]
+        case "lattice3d":
+            let info = True3D.latticeInfo(shape: model.data.shape ?? "nacl")
+            let n = Int(p("n", 2))
+            return ["晶胞边长 a = \(info.a)　配位数 \(info.coord)",
+                    "晶胞内容：\(info.cell)　密度 ρ = \(info.rho)",
+                    "图中为 \(n)×\(n)×\(n) 个离子位置示意（晶格向三维无限延展）；离子化合物没有单个分子"]
+        case "beaker3d":
+            let shape = model.data.shape ?? "zn-cuso4"
+            let c = p("c", 1)
+            switch shape {
+            case "zn-cuso4":
+                return ["Cu²⁺ 剩余浓度 ≈ \(String(format: "%.2f", c * (1 - progress))) mol/L　Cu 析出量 ∝ 进程 \(Int(progress * 100))%",
+                        "Zn + Cu²⁺ = Zn²⁺ + Cu；溶液蓝色变浅说明 Cu²⁺ 减少"]
+            case "fe-cuso4":
+                return ["Cu²⁺ 剩余浓度 ≈ \(String(format: "%.2f", c * (1 - progress))) mol/L　溶液由蓝变浅绿（Fe²⁺ 生成）",
+                        "Fe + Cu²⁺ = Fe²⁺ + Cu"]
+            case "caco3-hcl":
+                return ["CaCO₃ 剩余 ≈ \(String(format: "%.0f", (1 - progress) * 100))%　CO₂ 生成量 ∝ 进程 \(Int(progress * 100))%",
+                        "CaCO₃ + 2H⁺ = Ca²⁺ + H₂O + CO₂↑；石灰水变浑浊检验 CO₂"]
+            case "al-hcl":
+                return ["Al 剩余 ≈ \(String(format: "%.0f", (1 - progress) * 100))%　H₂ 生成量 ∝ 进程 \(Int(progress * 100))%",
+                        "2Al + 6H⁺ = 2Al³⁺ + 3H₂↑"]
+            case "mg-hcl":
+                return ["Mg 剩余 ≈ \(String(format: "%.0f", (1 - progress) * 100))%　H₂ 生成量 ∝ 进程 \(Int(progress * 100))%",
+                        "Mg + 2H⁺ = Mg²⁺ + H₂↑；Mg 比 Al 活泼，反应更剧烈"]
+            case "neutralization":
+                return [progress < 0.95 ? "未到滴定终点：溶液仍无色（酸过量）" : "滴定终点：溶液恰变浅红，30 s 不褪色",
+                        "HCl + NaOH = NaCl + H₂O；酚酞遇碱变红"]
+            case "h2-burn":
+                return ["氢气燃烧：2H₂ + O₂ = 2H₂O（点燃），淡蓝色火焰",
+                        "烧杯内壁水雾证明生成了水；点燃前必须验纯"]
+            case "photosynthesis":
+                return ["O₂ 生成量 ∝ 光照 × 进程；光合作用：6CO₂ + 6H₂O = C₆H₁₂O₆ + 6O₂",
+                        "带火星木条复燃检验 O₂"]
+            case "respiration":
+                return ["CO₂ 生成量 ∝ 进程；有氧呼吸：C₆H₁₂O₆ + 6O₂ = 6CO₂ + 6H₂O + 能量",
+                        "澄清石灰水变浑浊检验 CO₂"]
+            case "salt-hydrolysis":
+                return ["CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻；溶液 pH > 7，呈碱性",
+                        "强碱弱酸盐水解呈碱性；越弱越水解"]
+            case "esterification":
+                return ["乙酸乙酯生成量 ∝ 进程 \(Int(progress * 100))%；酯化反应是可逆反应",
+                        "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O（浓硫酸、加热）"]
+            case "benzene":
+                return ["硝基苯生成量 ∝ 进程 \(Int(progress * 100))%；硝化反应是取代反应",
+                        "C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O（浓硫酸、50–60 ℃）"]
+            case "corrosion":
+                return [p("t", 0) < 0.5 ? "吸氧腐蚀：2Fe + O₂ + 2H₂O = 2Fe(OH)₂ → 铁锈" : "析氢腐蚀：Fe + 2H⁺ = Fe²⁺ + H₂↑",
+                        "吸氧腐蚀是钢铁腐蚀的主要形式；防腐：牺牲阳极、涂层"]
+            default:
+                return ["当前：\(model.params.map { "\($0.label)：\(String(format: "%g", p($0.k, $0.def)))" }.joined(separator: "　"))"]
+            }
+        case "electro3d":
+            if model.data.shape == "electrolysis-water" {
+                let (h2, o2) = True3D.electrolysisGas(progress: progress, current: p("c", 0.5))
+                return ["H₂ 体积（示意）\(String(format: "%.2f", h2))　O₂ 体积（示意）\(String(format: "%.2f", o2))　H₂:O₂ = 2:1",
+                        "阴极：2H⁺ + 2e⁻ = H₂↑；阳极：4OH⁻ − 4e⁻ = 2H₂O + O₂↑"]
+            }
+            let t = p("t", 0)
+            return [t < 0.5 ? "铜锌原电池：Zn − 2e⁻ = Zn²⁺（负极），Cu²⁺ + 2e⁻ = Cu（正极）"
+                    : (t < 1.5 ? "银锌电池：Zn + Ag₂O + H₂O = Zn(OH)₂ + 2Ag"
+                               : "氢氧燃料电池：2H₂ + O₂ = 2H₂O，产物只有水"),
+                    "电子走导线，离子走盐桥，共同构成回路"]
+        case "plant3d":
+            let stage = min(2, Int(progress * 3))
+            if model.data.shape == "nitric-acid" {
+                let stages = ["氧化炉：4NH₃ + 5O₂ = 4NO + 6H₂O（Pt、800 ℃）",
+                              "冷却氧化：2NO + O₂ = 2NO₂（红棕色）",
+                              "吸收塔：3NO₂ + H₂O = 2HNO₃ + NO"]
+                return ["当前阶段：\(stages[stage])", "氨氧化法制硝酸全流程；尾气须循环吸收处理"]
+            }
+            let t = p("t", 0)
+            if t < 0.5 {
+                let stages = ["浓缩氧化：2Br⁻ + Cl₂ = Br₂ + 2Cl⁻", "吹出：热空气吹出 Br₂ 蒸气", "吸收蒸馏：SO₂ 水溶液吸收，再氧化蒸馏得溴"]
+                return ["当前阶段：\(stages[stage])", "海水提溴：氧化 → 吹出 → 吸收 → 蒸馏"]
+            }
+            let stages = ["晒盐母液：Mg²⁺ 富集", "沉淀：Mg²⁺ + 2OH⁻ = Mg(OH)₂↓（石灰乳）", "电解：Mg(OH)₂ → MgCl₂ → 电解熔融 MgCl₂ 得 Mg"]
+            return ["当前阶段：\(stages[stage])", "海水提镁：沉淀 → 溶解 → 电解"]
+        case "curve3d":
+            let shape = model.data.shape ?? "func"
+            switch shape {
+            case "func":
+                guard let expr = model.data.expr else { return [] }
+                let segs = sampleFunction(expr, params: params, xRange: -6...6, steps: 240)
+                let feats = functionFeatures(segs)
+                let z = feats.zeros.map { String(format: "%.2f", $0) }.joined(separator: "、")
+                let e = feats.extrema.map { String(format: "(%.2f, %.2f)", $0.x, $0.y) }.joined(separator: "、")
+                return ["零点：\(z.isEmpty ? "无（采样区间内）" : z)　极值点：\(e.isEmpty ? "无" : e)",
+                        "曲线由表达式 \(expr) 采样绘制；渐近线处断开"]
+            case "conic-ellipse", "conic-ellipse-focus":
+                let a = p("a", 3), b = p("b", 2)
+                let c = sqrt(max(a * a - b * b, 0))
+                return ["c = √(a²−b²) = \(String(format: "%.2f", c))　焦距 2c = \(String(format: "%.2f", 2 * c))　离心率 e = \(String(format: "%.2f", a > 0 ? c / a : 0))",
+                        "椭圆上任意点到两焦点距离之和为 2a = \(String(format: "%.1f", 2 * a))"]
+            case "conic-hyperbola", "conic-hyperbola-asym":
+                let a = p("a", 2), b = p("b", 2)
+                let c = sqrt(a * a + b * b)
+                return ["c = √(a²+b²) = \(String(format: "%.2f", c))　渐近线 y = ±\(String(format: "%.2f", b / a))x　离心率 e = \(String(format: "%.2f", c / a))",
+                        "双曲线上任意点到两焦点距离之差的绝对值为 2a = \(String(format: "%.1f", 2 * a))"]
+            case "conic-parabola-right", "conic-parabola-left":
+                let pp = p("p", 2)
+                return ["焦点 (\(shape == "conic-parabola-right" ? "p/2" : "−p/2"), 0) = (\(String(format: "%.1f", shape == "conic-parabola-right" ? pp / 2 : -pp / 2)), 0)　准线 x = \(String(format: "%.1f", shape == "conic-parabola-right" ? -pp / 2 : pp / 2))",
+                        "抛物线：到焦点与准线等距，离心率 e = 1"]
+            case "conic-parabola-up", "conic-parabola-focus":
+                let pp = p("p", 2)
+                return ["焦点 (0, p/2) = (0, \(String(format: "%.1f", pp / 2)))　准线 y = \(String(format: "%.1f", -pp / 2))",
+                        "抛物线：到焦点与准线等距，离心率 e = 1"]
+            case "conic-parabola-down":
+                let pp = p("p", 2)
+                return ["焦点 (0, −p/2) = (0, \(String(format: "%.1f", -pp / 2)))　准线 y = \(String(format: "%.1f", pp / 2))",
+                        "抛物线：到焦点与准线等距，离心率 e = 1"]
+            case "conic-circle-std":
+                return ["圆心 (\(String(format: "%g", p("a", 0))), \(String(format: "%g", p("b", 0))))　半径 r = \(String(format: "%g", p("r", 2)))",
+                        "(x−a)²+(y−b)²=r²"]
+            case "conic-line-circle":
+                let r = p("r", 2), d = p("d", 1)
+                return ["d = \(String(format: "%g", d))　r = \(String(format: "%g", r))　\(d < r ? "d<r：相交" : (abs(d - r) < 1e-9 ? "d=r：相切" : "d>r：相离"))",
+                        "直线与圆的位置关系只看 d 与 r 的大小"]
+            case "conic-chord":
+                let r = p("r", 2), d = p("d", 1)
+                let l = 2 * sqrt(max(r * r - d * d, 0))
+                return ["弦长 l = 2√(r²−d²) = \(String(format: "%.2f", l))　d = \(String(format: "%g", d))",
+                        "垂径定理：弦心距、半弦、半径构成直角三角形"]
+            case "conic-tangent":
+                let r = p("r", 2), k = p("k", 1)
+                let phi = atan2(-1, k)
+                return ["切点 (\(String(format: "%.2f", r * cos(phi))), \(String(format: "%.2f", r * sin(phi))))　切线斜率 k = \(String(format: "%g", k))",
+                        "切线 ⊥ 过切点的半径"]
+            case "conic-line-ellipse":
+                let a = p("a", 3), b = p("b", 2), k = p("k", 0.5), d = p("d", 1)
+                let A = b * b + a * a * k * k, B = 2 * a * a * k * d, C = a * a * (d * d - b * b)
+                let disc = B * B - 4 * A * C
+                return ["判别式 Δ = \(String(format: "%.2f", disc))　\(disc > 0 ? "Δ>0：相交（两交点）" : (abs(disc) < 1e-9 ? "Δ=0：相切" : "Δ<0：相离"))",
+                        "直线 y=kx+d 与椭圆联立，消元后看 Δ"]
+            case "conic-section":
+                let alpha = p("alpha", 30), theta = p("theta", 60)
+                let typeText = theta > 89 ? "圆" : (theta > alpha + 0.01 ? "椭圆" : (abs(theta - alpha) < 5 ? "抛物线" : "双曲线"))
+                return ["切割角 θ = \(String(format: "%.0f", theta))°　圆锥半顶角 α = \(String(format: "%.0f", alpha))°　截面：\(typeText)",
+                        "θ>α 得椭圆（θ=90° 得圆），θ=α 得抛物线，θ<α 得双曲线"]
+            case "energy-curve":
+                let ea = p("Ea", 100), withCat = p("t", 0) >= 0.5
+                return ["活化能 Ea = \(String(format: "%.0f", withCat ? ea * 0.6 : ea)) kJ/mol（\(withCat ? "有催化剂，降低 40%" : "无催化剂")）　ΔH = −92 kJ/mol",
+                        "催化剂降低活化能，不改变 ΔH 与化学平衡"]
+            case "vector-add", "vector-coord":
+                let ax = p("ax", 2), ay = p("ay", 1), bx = p("bx", 1), by = p("by", 2)
+                return ["a+b = (\(String(format: "%g", ax + bx)), \(String(format: "%g", ay + by)))　|a| = \(String(format: "%.2f", sqrt(ax * ax + ay * ay)))　|b| = \(String(format: "%.2f", sqrt(bx * bx + by * by)))",
+                        "平行四边形法则：对角线即 a+b"]
+            case "vector-proj":
+                let ax = p("ax", 2), ay = p("ay", 1), bx = p("bx", 1), by = p("by", 2)
+                let dotAB = ax * bx + ay * by, bb = bx * bx + by * by
+                return ["投影数量 = \(String(format: "%.2f", bb > 0 ? dotAB / sqrt(bb) : 0))　a·b = \(String(format: "%.2f", dotAB))",
+                        "投影数量 = |a|cosθ；点到直线只用投影法"]
+            case "vector-dot":
+                let ax = p("ax", 2), ay = p("ay", 1), bx = p("bx", 1), by = p("by", 2)
+                return ["a·b = \(String(format: "%.2f", ax * bx + ay * by)) = |a||b|cosθ",
+                        "a·b = x₁x₂+y₁y₂；垂直时 a·b = 0"]
+            case "vector-angle":
+                let ax = p("ax", 2), ay = p("ay", 1), bx = p("bx", 1), by = p("by", 2)
+                let dotAB = ax * bx + ay * by
+                let ma = sqrt(ax * ax + ay * ay), mb = sqrt(bx * bx + by * by)
+                let cosT = (ma > 0 && mb > 0) ? max(-1, min(1, dotAB / (ma * mb))) : 1
+                return ["cosθ = \(String(format: "%.2f", cosT))　θ = \(String(format: "%.1f", acos(cosT) * 180 / Double.pi))°",
+                        "0° ≤ θ ≤ 180°；求夹角先求数量积与模长"]
+            case "vector-decomp":
+                return ["a = \(String(format: "%g", p("x", 2)))·e₁ + \(String(format: "%g", p("y", 1)))·e₂",
+                        "平面向量基本定理：不共线的 e₁、e₂ 表示平面内任一向量"]
+            case "vector-collinear":
+                let ax = p("ax", 2), ay = p("ay", 1), k = p("k", 2)
+                return ["b = λa = (\(String(format: "%g", ax * k)), \(String(format: "%g", ay * k)))　λ = \(String(format: "%g", k))",
+                        "b = λa 时两向量共线"]
+            case "chart-sum-geo":
+                let a1 = p("a1", 1), q = p("q", 0.5), n = max(1, Int(p("n", 5)))
+                return ["Sₙ = \(String(format: "%.2f", True3D.geoSum(a1: a1, q: q, n: n)))　a₁ = \(String(format: "%g", a1))　q = \(String(format: "%g", q))　n = \(n)",
+                        "q≠1 时 Sₙ = a₁(1−qⁿ)/(1−q)"]
+            case "chart-arith-sum":
+                let a1 = p("a1", 1), d = p("d", 2), n = max(1, Int(p("n", 5)))
+                return ["Sₙ = \(String(format: "%.2f", True3D.arithSum(a1: a1, d: d, n: n)))　a₁ = \(String(format: "%g", a1))　d = \(String(format: "%g", d))　n = \(n)",
+                        "Sₙ = n(a₁+aₙ)/2（倒序相加法）"]
+            case "chart-binomial":
+                let n = max(1, Int(p("n", 5))), pp = p("p", 0.5)
+                let kmax = max(0, Int(round(Double(n) * pp)))
+                return ["P(X=\(kmax)) = \(String(format: "%.3f", True3D.binomialPMF(n: n, k: kmax, p: pp)))　E(X) = np = \(String(format: "%.1f", Double(n) * pp))　D(X) = \(String(format: "%.2f", Double(n) * pp * (1 - pp)))",
+                        "P(X=k) = C(n,k)p^k(1−p)^(n−k)"]
+            case "chart-normal":
+                let mu = p("mu", 0), sigma = p("sigma", 1)
+                return ["X ~ N(\(String(format: "%g", mu)), \(String(format: "%g", sigma))²)　峰值 f(μ) = \(String(format: "%.2f", True3D.normalPDF(x: mu, mu: mu, sigma: sigma)))",
+                        "μ±σ 内约 68%，μ±2σ 内约 95%，μ±3σ 内约 99.7%"]
+            case "chart-freq", "chart-freq-line":
+                return ["频率之和 = 1（小矩形面积 = 频率）　众数在最高矩形处",
+                        "直方图看面积，不是看高度"]
+            case "chart-median":
+                return ["中位数：面积平分点，左右面积各 0.5",
+                        "中位数是累计频率 0.5 对应的横坐标"]
+            case "chart-scatter":
+                return ["相关系数 r = \(String(format: "%g", p("r", 0.8)))　|r| 越大，线性相关越强",
+                        "r>0 正相关，r<0 负相关，r≈0 不相关"]
+            case "chart-regression":
+                return ["回归直线 ŷ = \(String(format: "%.2f", p("b", 0.7)))x + \(String(format: "%.2f", p("a", 0)))　必过样本中心点 (x̄, ȳ)",
+                        "最小二乘法：残差平方和最小"]
+            default:
+                return ["当前：\(model.params.map { "\($0.label)：\(String(format: "%g", p($0.k, $0.def)))" }.joined(separator: "　"))"]
+            }
+        case "bio3d":
+            let shape = model.data.shape ?? "dna"
+            let phase = Int(p("phase", 0))
+            switch shape {
+            case "dna":
+                return ["已显示 \(min(max(Int(p("bp", 10)), 1), Int(p("turns", 2)) * 10)) 对碱基对　螺距 3.4 nm / 10 对　直径 2 nm",
+                        "A—T（2 个氢键）、G—C（3 个氢键）；反向平行双螺旋"]
+            case "dna-replication":
+                return ["半保留复制：每个子代 DNA 一条旧链、一条新链",
+                        "复制需要模板、原料（脱氧核苷酸）、能量、酶；边解旋边复制"]
+            case "meiosis":
+                let (c, cd) = True3D.meiosisCounts(phase: phase)
+                return ["染色体 \(c) 条　染色单体 \(cd) 条（人体 2n=46，减数分裂后 n=23）",
+                        "减数分裂：染色体复制一次，细胞连续分裂两次"]
+            case "population":
+                return ["环境容纳量 K = \(String(format: "%.0f", p("K", 500)))　时间 t = \(String(format: "%.0f", p("t", 5)))",
+                        "S 形曲线：K/2 时增长速率最大；J 形是理想模型"]
+            case "hormone":
+                let glu = p("glucose", 5.5)
+                return ["血糖 \(String(format: "%.1f", glu)) mmol/L（正常 3.9–6.1）　\(glu > 6.1 ? "偏高：胰岛素分泌增加" : (glu < 3.9 ? "偏低：胰高血糖素分泌增加" : "正常范围")",
+                        "胰岛素是唯一降血糖激素；负反馈调节"]
+            case "blood-type":
+                return ["子代：\(True3D.bloodTypeCross(father: Int(p("father", 1)), mother: Int(p("mother", 4))))",
+                        "ABO 血型：IA、IB 对 i 为显性；IAIB 为 AB 型"]
+            case "mendel":
+                return ["F₂ 高茎 : 矮茎 = 3:1　基因型 DD:Dd:dd = 1:2:1",
+                        "等位基因分离，配子各带一个"]
+            case "energy-flow":
+                return ["生产者 100 → 初级消费者 10–20 → 次级消费者 1–4（示意）　传递效率 10%–20%",
+                        "能量流动单向、不循环、逐级递减"]
+            case "genetic-code":
+                let codons = ["AUG：甲硫氨酸（起始）", "UUU：苯丙氨酸", "GCU：丙氨酸", "UAA：终止"]
+                let idx = min(max(Int(p("codon", 0)), 0), 3)
+                return ["当前密码子 \(codons[idx])　密码子共 64 种，决定 20 种氨基酸",
+                        "起始密码 AUG，终止密码 UAA/UAG/UGA"]
+            case "phototropism":
+                let bend = min(p("light", 2) * p("t", 6) * 2.5, 40)
+                return ["弯曲角 ≈ \(String(format: "%.0f", bend))°（示意）　单侧光越强、时间越长，弯曲越明显",
+                        "生长素背光侧多，背光侧生长快，胚芽鞘向光弯曲"]
+            case "nerve":
+                return ["静息电位外正内负（约 −70 mV）　动作电位峰值约 +30 mV",
+                        "兴奋以电信号传导，突触处以化学信号传递"]
+            case "gene-expression":
+                return ["转录在细胞核，翻译在核糖体；密码子是 mRNA 上三个相邻碱基",
+                        "DNA → mRNA → 蛋白质"]
+            default:
+                return ["当前：\(model.params.map { "\($0.label)：\(String(format: "%g", p($0.k, $0.def)))" }.joined(separator: "　"))"]
+            }
         default: // reaction3d：参数回显 + 进程
             guard !model.params.isEmpty else { return [] }
             return ["当前：\(model.params.map { "\($0.label)：\(String(format: "%g", p($0.k, $0.def)))" }.joined(separator: "　"))"]
