@@ -156,8 +156,12 @@ struct DemoData: Decodable, Hashable {
     var phases: [String]?
     var atoms: [[JSONScalar]]?
     var bonds: [[Int]]?
+    /// v9.3 Lane D 真 3D：装置名（reaction3d）与试剂清单（reaction3d）
+    var apparatus: String?
+    var reagents: [String]?
     /// v9.2 实验场景：beaker/testtube/flame/flask/galvanic/electrolysis/molecule/cell/dna/
     /// ecosystem/globe/atmosphere/water/mountain/coordinate/solid3d/circuit/lens/track/orbit/field/piston/wave
+    /// v9.3 真 3D 场景：field3d/sphere3d/reaction3d/mitosis3d/groove3d
     var scene: String?
     /// v9.2 操作步骤文案（3–5 步，按进程高亮当前步）
     var steps: [String]?
@@ -174,16 +178,20 @@ struct DemoModel: Decodable, Identifiable, Hashable {
     var formula: String?
     var point: String?
     var q: String?
+    /// v9.3 Lane D：真 3D 标记。"scenekit" = 真 3D 模型（iOS 用 SceneKit 直连，
+    /// Android 以此为标记用 OpenGL ES 自绘）；为空 = 沿用 2D Canvas。
+    var engine: String?
     var params: [DemoParam]
     var data: DemoData
 
     // 代码内置模型用
     init(id: String, kind: String, subject: String, grade: String? = nil, name: String,
          kw: String? = nil, desc: String? = nil, formula: String? = nil, point: String? = nil,
+         engine: String? = nil,
          params: [DemoParam] = [], data: DemoData) {
         self.id = id; self.kind = kind; self.subject = subject; self.grade = grade
         self.name = name; self.kw = kw; self.desc = desc; self.formula = formula
-        self.point = point; self.q = nil; self.params = params; self.data = data
+        self.point = point; self.q = nil; self.engine = engine; self.params = params; self.data = data
     }
 }
 

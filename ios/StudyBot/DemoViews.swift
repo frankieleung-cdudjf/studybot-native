@@ -8,7 +8,6 @@ import Charts
 
 struct DemosView: View {
     @EnvironmentObject private var store: DataStore
-    @EnvironmentObject private var tabVisibility: TabBarVisibility
     @State private var query = ""
     @State private var subjectFilter = "全部"
     @State private var gradeFilter = "全部"
@@ -94,14 +93,7 @@ struct DemosView: View {
                 .listStyle(.plain)
                 .scrollContentBackground(.hidden)
                 .tabBarAutoHide()
-                // v9.3：底部垫高跟随胶囊显隐，不再无条件留 74pt。
-                // 胶囊可见时留 DeviceAdapt.tabBarClearance（64+10pt），防最后一行被遮；
-                // 胶囊已隐藏时（向下滚动收起，或本页是从首页点进来的二级详情页，
-                // 见 HomeViews 的 .hideFloatingTabBarOnDetail()）垫高为 0，
-                // 否则列表底部多一段 74pt 死空白。安全区本身由系统计入，不另加。
-                .safeAreaInset(edge: .bottom, spacing: 0) {
-                    Color.clear.frame(height: tabVisibility.isTabBarHidden ? 0 : DeviceAdapt.tabBarClearance)
-                }
+                .floatingTabClearance()
             }
             .background(GlassBackground())
             .navigationTitle("图形演示")
@@ -161,19 +153,37 @@ struct DemoDetailView: View {
                         .frame(minHeight: 44)
                 }
             }
-            // v9.2 实验场景画布（仪器/装置/场景 + 动态过程 + 标注），在精细画布之上
-            LabSceneCanvasView(model: model, params: currentParams, progress: progress, playing: playing)
-                .frame(maxWidth: .infinity)
-            // 按 kind 分发渲染器（精细画布：函数图/分子/仿真等）
-            DemoCanvasView(model: model, params: currentParams, phase: $phase)
-                .frame(maxWidth: .infinity)
+            // v9.3 Lane D 真 3D：engine == "scenekit" 的模型走 SceneKit 原生渲染
+            // （轨道相机 + 实时读数 + 复合场数值输入）；旧模型继续走 2D Canvas。
+            if model.engine == "scenekit" {
+                True3DSceneView(model: model, params: $params, progress: progress, playing: playing)
+                    .frame(height: 320)
+                    .frame(maxWidth: .infinity)
+                True3DReadoutView(model: model, params: currentParams, progress: progress)
+                if model.data.scene == "field3d" {
+                    True3DFieldNumberFields(params: $params)
+                }
+                // v94-groove：圆槽专属控制（初速度预设 + 分阶段跳转）
+                if model.data.scene == "groove3d" {
+                    GrooveStageControls(model: model, params: $params, progress: $progress,
+                                        playing: $playing)
+                }
+            } else {
+                // v9.2 实验场景画布（仪器/装置/场景 + 动态过程 + 标注），在精细画布之上
+                LabSceneCanvasView(model: model, params: currentParams, progress: progress, playing: playing)
+                    .frame(maxWidth: .infinity)
+                // 按 kind 分发渲染器（精细画布：函数图/分子/仿真等）
+                DemoCanvasView(model: model, params: currentParams, phase: $phase)
+                    .frame(maxWidth: .infinity)
+            }
             // v9.2 实时读数（参数 + 现象）
             Text(readoutLine).font(.subheadline).foregroundStyle(.primary)
             if let phenomenon = model.data.phenomenon {
                 Text("现象：\(phenomenon)").font(.footnote).foregroundStyle(.secondary)
             }
-            // 阶段型模型（diagram）的阶段说明
-            if let phases = model.data.phases, !phases.isEmpty {
+            // 阶段型模型（diagram）的阶段说明（圆槽用专属阶段控制，此处跳过）
+            if model.data.scene != "groove3d",
+               let phases = model.data.phases, !phases.isEmpty {
                 let idx = min(max(Int(phase), 0), phases.count - 1)
                 Text("当前：\(phases[idx])").font(.subheadline)
                 if let readout = model.data.readout {
@@ -181,8 +191,9 @@ struct DemoDetailView: View {
                         .font(.footnote).foregroundStyle(.secondary)
                 }
             }
-            // v9.2 操作步骤（按进程高亮当前步）
-            if let steps = model.data.steps, !steps.isEmpty {
+            // v9.2 操作步骤（按进程高亮当前步；圆槽用专属阶段控制，此处跳过）
+            if model.data.scene != "groove3d",
+               let steps = model.data.steps, !steps.isEmpty {
                 VStack(alignment: .leading, spacing: 6) {
                     Text("操作步骤").font(.subheadline.bold())
                     ForEach(steps.indices, id: \.self) { idx in
@@ -210,6 +221,20 @@ struct DemoDetailView: View {
         }
         .onChange(of: params) { _, newParams in
             if let prog = newParams["prog"] { progress = prog / 100 }
+        }
+        // v94-groove：播放时按真实时长推进进程（此前 playing 对真 3D 不起作用，
+        // 进程只能手拖滑杆）。只对圆槽生效，其他模型不受影响。
+        .onReceive(Timer.publish(every: 0.05, on: .main, in: .common).autoconnect()) { _ in
+            guard playing, model.data.scene == "groove3d" else { return }
+            let tl = True3D.grooveTimeline(v0: params["v0"] ?? 8, m: params["m"] ?? 1,
+                                           M: params["M"] ?? 3, Rg: params["Rg"] ?? 1)
+            let next = progress + 0.05 / tl.duration
+            if next >= 1 {
+                progress = 1
+                playing = false
+            } else {
+                progress = next
+            }
         }
     }
 

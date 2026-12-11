@@ -122,7 +122,9 @@ manifest = decode(QuestionManifest.self, resource: "question-manifest")
 
 // 演示模型：5 个分包文件
 var all: [DemoModel] = []
-for name in ["demo-math", "demo-physics", "demo-chem", "demo-bio", "demo-geo"] {
+// 演示模型：6 个分包文件（v9.3 Lane D 新增 demo-true3d-batch1：真 3D 模型 13 个）
+for name in ["demo-math", "demo-physics", "demo-chem", "demo-bio", "demo-geo",
+             "demo-true3d-batch1"] {
 if let list = decodeFromSubpath([DemoModel].self, subpath: "demo-packs", resource: name) {
 all += list
 }
