@@ -152,8 +152,22 @@ object Repo {
         return hits.sortedWith(compareByDescending<PaperIndex> { it.year }.thenBy { it.subject })
     }
 
-    fun answerFor(paper: PaperIndex): PaperIndex? =
-        papers.firstOrNull { it.kind == "answer" && it.filename.startsWith(paper.filename.substringBefore("试卷")) && it.subject == paper.subject && it.year == paper.year }
+    /** 试卷文件名去后缀取“题头”：去掉扩展名后，在首次出现的“试卷”或“模拟卷”处截断。
+     * 真题如“2026年新高考II卷数学试卷.pdf”→“2026年新高考II卷数学”；
+     * 模拟卷如“2025年北京市海淀区高三数学模拟卷.pdf”→“2025年北京市海淀区高三数学”
+     * （旧逻辑只认“试卷”，模拟卷文件名不含“试卷”时截不断，答案永远匹配不上）。
+     * 无上述后缀时返回去扩展名的全名；空题头返回空串，调用方据此不匹配。 */
+    private fun paperBase(filename: String): String {
+        val stem = filename.substringBeforeLast(".")
+        val cut = listOf(stem.indexOf("试卷"), stem.indexOf("模拟卷")).filter { it >= 0 }.minOrNull()
+        return if (cut != null) stem.substring(0, cut) else stem
+    }
+
+    fun answerFor(paper: PaperIndex): PaperIndex? {
+        val base = paperBase(paper.filename)
+        if (base.isEmpty()) return null
+        return papers.firstOrNull { it.kind == "answer" && it.filename.startsWith(base) && it.subject == paper.subject && it.year == paper.year }
+    }
 
     // ---------- 考点匹配：分词 + 子串 + 同义词，对 119 道向量题 + 结构化真题 + 结构化模拟卷（见 index.json） ----------
     val synonyms: Map<String, List<String>> = mapOf(

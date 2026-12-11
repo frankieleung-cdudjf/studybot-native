@@ -618,7 +618,7 @@ SecureField("API Key（仅保存在本机）", text: $favorites.apiKey)
                     .font(.footnote).foregroundStyle(.secondary)
             }
             Section(header: Text("关于")) {
-                Text("StudyBot v9.1.0（构建 2）· iOS 18+ · SwiftUI 原生。Bundle ID：com.tifen.review。")
+                Text("StudyBot v9.2.0（构建 3）· iOS 18+ · SwiftUI 原生。Bundle ID：com.tifen.review。")
                     .font(.footnote).foregroundStyle(.secondary)
             }
         }

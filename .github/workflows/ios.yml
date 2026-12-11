@@ -92,7 +92,7 @@ jobs:
           name: StudyBot v9 latest
           body: |
             StudyBot v9 iOS 原生版（SwiftUI，未签名 IPA，需 SideStore 自签安装）。
-            Bundle ID: com.tifen.review，显示名：StudyBot，版本：9.0.0。
+            Bundle ID: com.tifen.review，显示名：StudyBot，版本：9.2.0。
             详见 ios/README.md。
           files: ios/StudyBot-v9.ipa
           fail_on_unmatched_files: true

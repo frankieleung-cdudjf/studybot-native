@@ -8,6 +8,7 @@ import Charts
 
 struct DemosView: View {
     @EnvironmentObject private var store: DataStore
+    @EnvironmentObject private var tabVisibility: TabBarVisibility
     @State private var query = ""
     @State private var subjectFilter = "全部"
     @State private var gradeFilter = "全部"
@@ -93,7 +94,14 @@ struct DemosView: View {
                 .listStyle(.plain)
                 .scrollContentBackground(.hidden)
                 .tabBarAutoHide()
-                .floatingTabClearance()
+                // v9.3：底部垫高跟随胶囊显隐，不再无条件留 74pt。
+                // 胶囊可见时留 DeviceAdapt.tabBarClearance（64+10pt），防最后一行被遮；
+                // 胶囊已隐藏时（向下滚动收起，或本页是从首页点进来的二级详情页，
+                // 见 HomeViews 的 .hideFloatingTabBarOnDetail()）垫高为 0，
+                // 否则列表底部多一段 74pt 死空白。安全区本身由系统计入，不另加。
+                .safeAreaInset(edge: .bottom, spacing: 0) {
+                    Color.clear.frame(height: tabVisibility.isTabBarHidden ? 0 : DeviceAdapt.tabBarClearance)
+                }
             }
             .background(GlassBackground())
             .navigationTitle("图形演示")
