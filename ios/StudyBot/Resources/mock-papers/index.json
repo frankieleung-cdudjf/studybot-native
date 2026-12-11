@@ -1,5 +1,5 @@
 {
-  "batch": "v9.3-C-batch2",
+  "batch": "v9.4-C-batch3",
   "excluded": [
     {
       "paper": "广东高考英语模拟卷05（黄金卷）",
@@ -11,13 +11,15 @@
     }
   ],
   "gaps": [
-    "2024 年高三卷：本批新增 3 套（海淀一模语文已结构化 22 题；广州三模化学、地理仅试题、无公开答案文件，未结构化）；2024 年英语、物理、生物高三卷尚未入库",
+    "2026 年高三卷：本批新增 4 套（石景山一模语文已结构化 22 题；海淀查漏补缺英语已结构化 44 题；长沙一模物理、延庆一模语文仅进搜索库，未结构化）；2026 年数学、化学、生物、地理高三卷尚未入库",
+    "2025 年高三卷：11 套（语文 3、数学 2、英语 1、物理 1、化学 2、生物 1、地理 1），仅语文 22 题、数学 12 题、物理 18 题结构化",
+    "2024 年高三卷：3 套（海淀一模语文已结构化 22 题；广州三模化学、地理仅试题、无公开答案文件，未结构化）；2024 年英语、物理、生物高三卷尚未入库",
     "2022-2023 年各科模拟卷：尚未开始，需后续批次按 2024 高三卷 → 高一高二卷 → 2022-2023 卷顺序入库",
     "2025-2026 年高一、高二模拟卷：仍为零",
-    "2026 年（2026届）高三模拟卷：仍为零（2026届广州/海淀一模二模待查）",
-    "英语、化学、生物、地理 4 科：可匹配题数仍为 0（仅语文 22 题、数学 12 题、物理 18 题结构化），缺口最大；化学/地理两套广州三模卷因无公开答案文件暂未结构化，待找到答案后补拆",
-    "答案文件：14 套中有独立答案直链的仍仅 2 套（海淀一模数学、海淀一模语文合刊），其余答案或合刊于同一文件、或仅见于来源页、或未找到公开答案文件",
-    "付费墙内试卷：学科网、菁优网、21世纪教育网、百度文库、网盘合集等渠道均未采用（付费/需积分/需登录），其覆盖的大量模拟卷暂无法入库"
+    "化学、生物、地理 3 科：可匹配题数仍为 0，缺口最大；化学/地理两套广州三模卷因无公开答案文件暂未结构化，待找到答案后补拆",
+    "答案文件：18 套中有独立答案直链的仍仅 2 套（海淀一模数学、海淀一模语文合刊），其余答案或合刊于同一文件、或仅见于来源页、或未找到公开答案文件；本批新增的 2 套结构化卷答案均刊于来源页，无独立直链",
+    "付费墙内试卷：学科网、菁优网、21世纪教育网、百度文库、网盘合集、学科云 VIP 等渠道均未采用（付费/需积分/需登录），其覆盖的大量模拟卷暂无法入库；2026 届东北三省三校一模物理因学科云 VIP 付费墙未入库",
+    "与每科 5000 道目标的差距：语文 44/5000，数学 12/5000，英语 44/5000，物理 18/5000，化学 0/5000，生物 0/5000，地理 0/5000；合计结构化 118/35000"
   ],
   "papers": [
     {
@@ -381,46 +383,150 @@
       "title": "2024年广东省广州市高三地理模拟卷（5月冲刺训练）",
       "totalScore": 100,
       "year": 2024
+    },
+    {
+      "id": "mock-2026-shijingshan-chinese",
+      "title": "2026年北京市石景山区高三语文模拟卷（一模）",
+      "province": "北京市石景山区",
+      "year": 2026,
+      "subject": "语文",
+      "grade": "高三",
+      "examType": "mock",
+      "duration": 150,
+      "totalScore": 150,
+      "structure": {
+        "objective": 12,
+        "subjective": 10
+      },
+      "questionCount": 22,
+      "structuredFile": "2026-shijingshan-chinese.json",
+      "paperFile": {
+        "filename": "2026年北京市石景山区高三语文模拟卷.pdf",
+        "sourceName": "高考题库",
+        "sourceUrl": "https://www.gaokaotiku.com/proxy-pdf.php?id=55117",
+        "url": null
+      },
+      "answerFile": null,
+      "credibility": "公开转载",
+      "note": "石景山一模；试卷与参考答案刊于同一来源页，22题已结构化进考点匹配池"
+    },
+    {
+      "id": "mock-2026-haidian-english",
+      "title": "2026年北京市海淀区高三英语模拟卷（查漏补缺）",
+      "province": "北京市海淀区",
+      "year": 2026,
+      "subject": "英语",
+      "grade": "高三",
+      "examType": "mock",
+      "duration": 100,
+      "totalScore": 100,
+      "structure": {
+        "objective": 29,
+        "subjective": 15
+      },
+      "questionCount": 44,
+      "structuredFile": "2026-haidian-english.json",
+      "paperFile": {
+        "filename": "2026年北京市海淀区高三英语模拟卷.pdf",
+        "sourceName": "高考题库",
+        "sourceUrl": "https://www.gaokaotiku.com/proxy-pdf.php?id=59072",
+        "url": null
+      },
+      "answerFile": null,
+      "credibility": "公开转载",
+      "note": "海淀高三查漏补缺练习；试卷与参考答案刊于同一来源页，44题已结构化进考点匹配池；时长未见于来源页，按北京卷英语常规100分钟计"
+    },
+    {
+      "id": "mock-2026-changsha-physics",
+      "title": "2026年湖南省长沙市高三物理模拟卷（一模）",
+      "province": "湖南省长沙市",
+      "year": 2026,
+      "subject": "物理",
+      "grade": "高三",
+      "examType": "mock",
+      "duration": 75,
+      "totalScore": 100,
+      "structure": {
+        "objective": 10,
+        "subjective": 5
+      },
+      "questionCount": 0,
+      "structuredFile": null,
+      "paperFile": {
+        "filename": "2026年湖南省长沙市高三物理模拟卷.pdf",
+        "sourceName": "sjds.net",
+        "sourceUrl": "https://www.sjds.net/a/465087.html",
+        "url": null
+      },
+      "answerFile": null,
+      "credibility": "公开转载",
+      "note": "长沙一模；来源页含完整试题与参考答案，未结构化（待后续批次拆题）"
+    },
+    {
+      "id": "mock-2026-yanqing-chinese",
+      "title": "2026年北京市延庆区高三语文模拟卷（一模）",
+      "province": "北京市延庆区",
+      "year": 2026,
+      "subject": "语文",
+      "grade": "高三",
+      "examType": "mock",
+      "duration": 150,
+      "totalScore": 150,
+      "structure": {
+        "objective": 12,
+        "subjective": 10
+      },
+      "questionCount": 0,
+      "structuredFile": null,
+      "paperFile": {
+        "filename": "2026年北京市延庆区高三语文模拟卷.pdf",
+        "sourceName": "高考题库",
+        "sourceUrl": "https://www.gaokaotiku.com/proxy-pdf.php?id=55110",
+        "url": null
+      },
+      "answerFile": null,
+      "credibility": "公开转载",
+      "note": "延庆一模；来源页含完整试题与参考答案，未结构化（待后续批次拆题）"
     }
   ],
   "perSubject": {
-    "化学": {
-      "papers": 3,
-      "structured": 0
-    },
-    "地理": {
-      "papers": 2,
-      "structured": 0
+    "语文": {
+      "papers": 5,
+      "structured": 44
     },
     "数学": {
       "papers": 2,
       "structured": 12
     },
+    "英语": {
+      "papers": 2,
+      "structured": 44
+    },
     "物理": {
-      "papers": 1,
+      "papers": 2,
       "structured": 18
+    },
+    "化学": {
+      "papers": 3,
+      "structured": 0
     },
     "生物": {
       "papers": 1,
       "structured": 0
     },
-    "英语": {
-      "papers": 1,
+    "地理": {
+      "papers": 2,
       "structured": 0
-    },
-    "语文": {
-      "papers": 4,
-      "structured": 22
     }
   },
   "scope": "2022-2026年全国各地高中模拟试卷，7科（语数英物化生地），高一至高三",
   "targetPerSubject": 5000,
   "totals": {
+    "papers": 18,
+    "structuredPapers": 5,
+    "structuredQuestions": 118,
     "directPdfUrls": 7,
-    "papers": 14,
-    "searchIndexEntries": 15,
-    "structuredPapers": 3,
-    "structuredQuestions": 52
+    "searchIndexEntries": 21
   },
   "updatedAt": "2026-12-11",
   "version": 2
