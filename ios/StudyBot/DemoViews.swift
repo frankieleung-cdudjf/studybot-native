@@ -400,7 +400,7 @@ struct SolidCanvasView: View {
                     // cube-section 等：画正方体线框 + 截面（虚线隐藏棱）
                     let s: CGFloat = 70
                     let o = CGPoint(x: cx - s / 2, y: cy - s / 2)
-                    var front = Path(rect: CGRect(origin: o, size: CGSize(width: s, height: s)))
+                    var front = Path(CGRect(origin: o, size: CGSize(width: s, height: s)))
                     ctx.stroke(front, with: .color(.blue), lineWidth: 2)
                     var back = Path(rect: CGRect(x: o.x + 26, y: o.y - 26, width: s, height: s))
                     ctx.stroke(back, with: .color(.blue), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
