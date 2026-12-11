@@ -386,7 +386,7 @@ struct ProfileView: View {
                     }
                 }
                 Section(header: Text("关于")) {
-                    Text("StudyBot v9 原生版（iOS SwiftUI）。复习目录 463 模块 / 2503 考点，公式 140 条，演示模型 100 个数据模型 + 4 个内置模型，结构化真题 \(store.structuredPapers.count) 套 / \(store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 题，真题索引 468 条。数据全部来自随包 Bundle，学习记录只存本机。")
+                    Text("StudyBot v9 原生版（iOS SwiftUI）。复习目录 463 模块 / 2503 考点，公式 140 条，演示模型 100 个数据模型 + 4 个内置模型，结构化真题 \(store.structuredPapers.count) 套 / \(store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 题，真题索引 442 条。数据全部来自随包 Bundle，学习记录只存本机。")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                 }

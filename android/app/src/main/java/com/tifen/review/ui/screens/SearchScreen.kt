@@ -203,7 +203,7 @@ private fun ExamListTab(onNavigate: (String) -> Unit) {
         item {
             SectionTitle("已结构化真题（${Repo.structuredIndex.totalQuestions} 题 / ${papers.size} 套，可演练）")
             Text(
-                "其余 ${243 - papers.size} 套仅有 PDF，未结构化成题级数据，暂不能进演练与考点匹配（与 v8.2 口径一致）。",
+                "其余 ${227 - papers.size} 套仅有 PDF，未结构化成题级数据，暂不能进演练与考点匹配（与 v8.2 口径一致）。",
                 style = MaterialTheme.typography.bodySmall,
                 modifier = Modifier.padding(horizontal = 16.dp)
             )
