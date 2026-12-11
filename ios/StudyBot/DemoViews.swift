@@ -292,7 +292,7 @@ struct ConicCanvasView: View {
                     var line = Path()
                     line.move(to: CGPoint(x: 8, y: lineY))
                     line.addLine(to: CGPoint(x: size.width - 8, y: lineY))
-                    ctx.stroke(line, with: .color(.red), style: StrokeStyle(dash: [6, 4]), lineWidth: 1.5)
+                    ctx.stroke(line, with: .color(.red), style: StrokeStyle(lineWidth: 1.5, dash: [6, 4]))
                     ctx.draw(Text("圆心 O").font(.caption), at: CGPoint(x: cx + 6, y: cy + 14))
                     ctx.draw(Text("d = \(formatNumber(d))，r = \(formatNumber(r))").font(.caption), at: CGPoint(x: cx, y: 16))
                     let relation = abs(d) < r ? "相交" : abs(d) == r ? "相切" : "相离"
@@ -332,7 +332,7 @@ struct SolidCanvasView: View {
                     let circle = Path(ellipseIn: CGRect(x: cx - r * scale, y: cy - r * scale, width: r * 2 * scale, height: r * 2 * scale))
                     ctx.stroke(circle, with: .color(.blue), lineWidth: 2)
                     let eq = Path(ellipseIn: CGRect(x: cx - r * scale, y: cy - r * scale * 0.35, width: r * 2 * scale, height: r * 2 * scale * 0.35))
-                    ctx.stroke(eq, with: .color(.blue), style: StrokeStyle(dash: [5, 4]), lineWidth: 1.5)
+                    ctx.stroke(eq, with: .color(.blue), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
                     ctx.draw(Text("球：r = \(formatNumber(Double(params["r"] ?? 2)))，V = 4/3πr³").font(.caption), at: CGPoint(x: cx, y: size.height - 12))
                 case "cone":
                     var path = Path()
@@ -368,7 +368,7 @@ struct SolidCanvasView: View {
                     hidden.move(to: inner); hidden.addLine(to: bl)
                     hidden.move(to: inner); hidden.addLine(to: br)
                     hidden.move(to: inner); hidden.addLine(to: top)
-                    ctx.stroke(hidden, with: .color(.gray), style: StrokeStyle(dash: [5, 4]), lineWidth: 1.5)
+                    ctx.stroke(hidden, with: .color(.gray), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
                     for (label, pt) in [("A", top), ("B", bl), ("C", br), ("D", inner)] {
                         ctx.draw(Text(label).font(.caption.bold()), at: CGPoint(x: pt.x, y: pt.y - 12))
                     }
@@ -385,7 +385,7 @@ struct SolidCanvasView: View {
                     ctx.stroke(path, with: .color(.blue), lineWidth: 2)
                     var hidden = Path()
                     hidden.move(to: top); hidden.addLine(to: bottom)
-                    ctx.stroke(hidden, with: .color(.gray), style: StrokeStyle(dash: [5, 4]), lineWidth: 1.5)
+                    ctx.stroke(hidden, with: .color(.gray), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
                     ctx.draw(Text("正八面体：棱长 a = \(formatNumber(Double(a)))").font(.caption), at: CGPoint(x: cx, y: size.height - 12))
                 case "frustum":
                     var path = Path()
@@ -403,7 +403,7 @@ struct SolidCanvasView: View {
                     var front = Path(rect: CGRect(origin: o, size: CGSize(width: s, height: s)))
                     ctx.stroke(front, with: .color(.blue), lineWidth: 2)
                     var back = Path(rect: CGRect(x: o.x + 26, y: o.y - 26, width: s, height: s))
-                    ctx.stroke(back, with: .color(.blue), style: StrokeStyle(dash: [5, 4]), lineWidth: 1.5)
+                    ctx.stroke(back, with: .color(.blue), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
                     var conn = Path()
                     conn.move(to: CGPoint(x: o.x, y: o.y)); conn.addLine(to: CGPoint(x: o.x + 26, y: o.y - 26))
                     conn.move(to: CGPoint(x: o.x + s, y: o.y)); conn.addLine(to: CGPoint(x: o.x + s + 26, y: o.y - 26))
@@ -448,7 +448,7 @@ struct VectorCanvasView: View {
                     let projEnd = CGPoint(x: cx + bx * CGFloat(t) * scale, y: cy - by * CGFloat(t) * scale)
                     var dashed = Path()
                     dashed.move(to: aEnd); dashed.addLine(to: projEnd)
-                    ctx.stroke(dashed, with: .color(.gray), style: StrokeStyle(dash: [5, 4]), lineWidth: 1.5)
+                    ctx.stroke(dashed, with: .color(.gray), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
                     ctx.draw(Text("a").font(.caption.bold()), at: CGPoint(x: aEnd.x + 10, y: aEnd.y - 8))
                     ctx.draw(Text("b").font(.caption.bold()), at: CGPoint(x: bEnd.x + 10, y: bEnd.y + 8))
                     ctx.draw(Text("a 在 b 上的投影 = \(formatNumber(t * sqrt(bLen2)))").font(.caption),

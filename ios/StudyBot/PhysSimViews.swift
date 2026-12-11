@@ -78,7 +78,7 @@ struct ProjectileView: View {
                         let pt = CGPoint(x: 20 + CGFloat(x) * scale, y: startY - CGFloat(max(y, 0)) * scale)
                         if i == 0 { path.move(to: pt) } else { path.addLine(to: pt) }
                     }
-                    ctx.stroke(path, with: .color(.blue), style: StrokeStyle(dash: [6, 4]), lineWidth: 1.5)
+                    ctx.stroke(path, with: .color(.blue), style: StrokeStyle(lineWidth: 1.5, dash: [6, 4]))
                     // 小球
                     let th = angleDeg * Double.pi / 180
                     let bx = v0 * cos(th) * t

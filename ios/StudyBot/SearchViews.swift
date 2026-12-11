@@ -437,6 +437,19 @@ struct ExamQuestionRow: View {
     @Binding var selfMark: Bool?
     @State private var showAnswer = false
 
+    @ViewBuilder
+    private func scoreButton(title: String, selected: Bool, action: @escaping () -> Void) -> some View {
+        if selected {
+            Button(title, action: action)
+                .frame(maxWidth: .infinity, minHeight: 44)
+                .buttonStyle(.borderedProminent)
+        } else {
+            Button(title, action: action)
+                .frame(maxWidth: .infinity, minHeight: 44)
+                .buttonStyle(.bordered)
+        }
+    }
+
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             HStack {
@@ -493,12 +506,8 @@ struct ExamQuestionRow: View {
                 .disabled(submitted)
                 if submitted {
                     HStack(spacing: 12) {
-                        Button("得分") { selfMark = true }
-                            .frame(maxWidth: .infinity, minHeight: 44)
-                            .buttonStyle(selfMark == true ? .borderedProminent : .bordered)
-                        Button("不得分") { selfMark = false }
-                            .frame(maxWidth: .infinity, minHeight: 44)
-                            .buttonStyle(selfMark == false ? .borderedProminent : .bordered)
+                        scoreButton(title: "得分", selected: selfMark == true) { selfMark = true }
+                        scoreButton(title: "不得分", selected: selfMark == false) { selfMark = false }
                     }
                 }
             }
