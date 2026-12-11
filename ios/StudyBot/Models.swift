@@ -47,6 +47,12 @@ struct PaperIndexEntry: Decodable, Identifiable, Hashable {
     var duration: Int?
     var structure: PaperStructure?
     var note: String?
+    // v9.2 Lane D：模拟卷条目扩展（真题条目无这些键，全部可选，向后兼容）
+    var grade: String?
+    var examType: String? // "mock" 为模拟卷
+    var source: String?
+    var credibility: String? // 官方公开 / 学校公开 / 公开转载
+    var sourceUrl: String?
 }
 
 // MARK: - 公式库 formulas.json（140 条）

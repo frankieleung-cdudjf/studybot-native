@@ -77,7 +77,7 @@ struct SearchView: View {
                         }
                         .buttonStyle(.bordered)
                     }
-                    Text("真题库：243 套试卷（468 条索引，试卷与答案分离），在线预览无需下载；结构化可演练 \(store.structuredPapers.count) 套 / \(store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 题。")
+                    Text("真题库：\(store.papers.filter { $0.kind == "paper" && $0.examType != "mock" }.count) 套试卷（\(store.papers.filter { $0.examType != "mock" }.count) 条索引，试卷与答案分离），模拟卷库：\(store.papers.filter { $0.kind == "paper" && $0.examType == "mock" }.count) 套（\(store.papers.filter { $0.examType == "mock" }.count) 条索引）；在线预览无需下载；结构化可演练 \(store.structuredPapers.count) 套 / \(store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 题。")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                         .frame(maxWidth: .infinity, alignment: .leading)
@@ -588,7 +588,7 @@ struct TopicMatchView: View {
                     .frame(maxWidth: .infinity, minHeight: 44)
                     .buttonStyle(GlassProminentButtonStyle())
                     .disabled(keyword.trimmingCharacters(in: .whitespaces).isEmpty)
-                    Text("匹配范围：向量库 119 道 + 结构化真题 \(store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 题（共 \(119 + store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 道可匹配题）；仅结构化拆成题级数据的真题进匹配池，仅有 PDF 的不算。分词 + 子串 + 同义词，0 命中时给出兜底推荐。")
+                    Text("匹配范围：向量库 \(store.vectorQuestions.count) 道 + 结构化真题 \(store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 题 + 结构化模拟卷 \(store.mockPapers.reduce(0) { $0 + $1.questions.count }) 题（共 \(store.allPracticeQuestions.count) 道可匹配题）；仅结构化拆成题级数据的真题与模拟卷进匹配池，仅有 PDF 的不算。分词 + 子串 + 同义词，0 命中时给出兜底推荐。")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                         .frame(maxWidth: .infinity, alignment: .leading)

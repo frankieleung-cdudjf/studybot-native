@@ -15,6 +15,7 @@ final class DataStore: ObservableObject {
 @Published var formulas: [FormulaItem] = []
 @Published var demos: [DemoModel] = []
 @Published var structuredPapers: [StructuredPaperFile] = []
+@Published var mockPapers: [StructuredPaperFile] = [] // v9.2 Lane D：结构化模拟卷（mock-papers/）
 @Published var vectorQuestions: [VectorQuestion] = []
 @Published var manifest: QuestionManifest?
 @Published var loadError: String?
@@ -44,6 +45,10 @@ var allPracticeQuestions: [PracticeQuestion] {
 var list = vectorQuestions.map { PracticeQuestion(vector: $0)}
 for sp in structuredPapers {
 list += sp.questions.map { PracticeQuestion(bank: $0, chapter: sp.paper.province + sp.paper.subject)}
+}
+// v9.2 Lane D：结构化模拟卷进同一匹配池（与真题同一套 matchQuestions 逻辑）
+for sp in mockPapers {
+list += sp.questions.map { PracticeQuestion(bank: $0, chapter: sp.paper.province + sp.paper.subject + "模拟")}
 }
 return list
 }
@@ -113,6 +118,9 @@ sps.append(sp)
 }
 }
 structuredPapers = sps.sorted { $0.paper.year > $1.paper.year}
+
+// 结构化模拟卷：按 mock-papers/index.json 索引加载（v9.2 Lane D）
+mockPapers = MockMatching.loadMockPapers()
 }
 
 /// 代码内置模型：演示数据里没有平抛 / 弹性碰撞 / 原电池 / 独立正弦函数，

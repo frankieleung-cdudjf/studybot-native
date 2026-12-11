@@ -40,6 +40,10 @@ object Repo {
         private set
     var structuredPapers: Map<String, StructuredPaper> = emptyMap()
         private set
+    var mockIndex: MockIndex = MockIndex()
+        private set
+    var mockPapers: Map<String, StructuredPaper> = emptyMap()
+        private set
     var vectorBank: List<BankQuestion> = emptyList()
         private set
 
@@ -82,6 +86,23 @@ object Repo {
                 if (p != null) map[entry.id] = p
             }
             structuredPapers = map
+            // v9.2 Lane D：结构化模拟卷（mock-papers/，与真题同一套 StructuredPaper 模型）
+            mockIndex = readAsset(
+                "mock-papers/index.json",
+                { json.decodeFromString<MockIndex>(it) },
+                MockIndex()
+            )
+            val mockMap = mutableMapOf<String, StructuredPaper>()
+            for (entry in mockIndex.papers) {
+                val f = entry.structuredFile ?: continue
+                val p = readAsset(
+                    "mock-papers/$f",
+                    { json.decodeFromString<StructuredPaper>(it) },
+                    null
+                )
+                if (p != null) mockMap[entry.id] = p
+            }
+            mockPapers = mockMap
             vectorBank = readAsset(
                 "questions/vector-bank.json",
                 { json.decodeFromString<List<BankQuestion>>(it) },
@@ -109,7 +130,7 @@ object Repo {
     fun answerFor(paper: PaperIndex): PaperIndex? =
         papers.firstOrNull { it.kind == "answer" && it.filename.startsWith(paper.filename.substringBefore("试卷")) && it.subject == paper.subject && it.year == paper.year }
 
-    // ---------- 考点匹配：分词 + 子串 + 同义词，对 119 道向量题 + 结构化真题（见 index.json） ----------
+    // ---------- 考点匹配：分词 + 子串 + 同义词，对 119 道向量题 + 结构化真题 + 结构化模拟卷（见 index.json） ----------
     val synonyms: Map<String, List<String>> = mapOf(
         "异面直线" to listOf("异面", "直线", "夹角"),
         "椭圆" to listOf("椭圆", "圆锥曲线", "焦点"),
@@ -147,7 +168,8 @@ object Repo {
         if (toks.isEmpty()) return emptyList()
         val pool: List<DoableQuestion> =
             vectorBank.mapIndexed { i, q -> q.toDoable(i) } +
-                structuredPapers.values.flatMap { it.questions.map { q -> q.toDoable() } }
+                structuredPapers.values.flatMap { it.questions.map { q -> q.toDoable() } } +
+                mockPapers.values.flatMap { it.questions.map { q -> q.toDoable() } }
         fun score(q: DoableQuestion): Int {
             val hay = q.stem + " " + q.source + " " + q.type
             var s = 0
@@ -164,7 +186,8 @@ object Repo {
 
     fun allDoable(): List<DoableQuestion> =
         vectorBank.mapIndexed { i, q -> q.toDoable(i) } +
-            structuredPapers.values.flatMap { it.questions.map { q -> q.toDoable() } }
+            structuredPapers.values.flatMap { it.questions.map { q -> q.toDoable() } } +
+            mockPapers.values.flatMap { it.questions.map { q -> q.toDoable() } }
 }
 
 // ---------- DataStore：只存 id，不存题面 ----------

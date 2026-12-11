@@ -98,7 +98,7 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
             modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp)
         )
         Text(
-            "真题索引 ${Repo.papers.count { it.kind == "paper" }} 套（试卷+答案共 ${Repo.papers.size} 条），命中 ${results.size} 套，按年份倒序",
+            "试卷索引 ${Repo.papers.count { it.kind == "paper" }} 套（含模拟卷 ${Repo.papers.count { it.examType == "mock" && it.kind == "paper" }} 套；试卷+答案共 ${Repo.papers.size} 条），命中 ${results.size} 套，按年份倒序",
             style = MaterialTheme.typography.bodySmall,
             modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
         )
@@ -118,6 +118,12 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                             "${paper.filename} · ${(paper.size / 1024)} KB · 考试时长 ${paper.duration} 分钟",
                             style = MaterialTheme.typography.bodySmall
                         )
+                        if (paper.url.isBlank()) {
+                            Text(
+                                "暂无直链：见模拟卷索引来源页免费下载（${paper.source}，${paper.credibility}）",
+                                style = MaterialTheme.typography.bodySmall
+                            )
+                        }
                         if (state?.startsWith("downloading") == true) {
                             LinearProgressIndicator(modifier = Modifier.fillMaxWidth().padding(vertical = 6.dp))
                         }
@@ -141,7 +147,7 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                                         dlState = dlState + (paper.id to if (ok) "下载完成" else "下载失败：请检查网络后重试")
                                     }
                                 },
-                                enabled = file == null,
+                                enabled = file == null && paper.url.isNotBlank(),
                                 modifier = Modifier.height(44.dp).padding(end = 6.dp)
                             ) { Text(if (file != null) "已下载" else "下载") }
                             if (file != null) {
@@ -362,7 +368,7 @@ private fun MatchingTab() {
                 modifier = Modifier.height(48.dp).padding(end = 8.dp)
             ) { Text("匹配出题") }
             Text(
-                "匹配池：向量库 119 道 + 结构化真题 ${Repo.structuredIndex.totalQuestions} 道（仅结构化真题可匹配，未结构化 PDF 不进池）",
+                "匹配池：向量库 ${Repo.vectorBank.size} 道 + 结构化真题 ${Repo.structuredPapers.values.sumOf { it.questions.size }} 道 + 结构化模拟卷 ${Repo.mockPapers.values.sumOf { it.questions.size }} 道（仅结构化题可匹配，未结构化 PDF 不进池）",
                 style = MaterialTheme.typography.bodySmall,
                 modifier = Modifier.align(Alignment.CenterVertically)
             )
