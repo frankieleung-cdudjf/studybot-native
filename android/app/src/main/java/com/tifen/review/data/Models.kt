@@ -50,7 +50,13 @@ data class PaperIndex(
     val url: String = "",
     val duration: Int = 0,
     val structure: PaperStructure? = null,
-    val note: String = ""
+    val note: String = "",
+    // v9.2 Lane D：模拟卷条目扩展（真题条目无这些键，全部带默认值，向后兼容）
+    val grade: String = "",
+    val examType: String = "", // "mock" 为模拟卷
+    val source: String = "",
+    val credibility: String = "", // 官方公开 / 学校公开 / 公开转载
+    val sourceUrl: String = ""
 )
 
 // ---------- 公式库：formulas.json（140 条） ----------
@@ -160,6 +166,41 @@ data class StructuredIndexEntry(
 
 @Serializable
 data class StructuredIndex(val papers: List<StructuredIndexEntry> = emptyList(), val totalQuestions: Int = 0)
+
+// ---------- 模拟卷库：mock-papers/index.json（v9.2 Lane D） ----------
+// 题级数据复用 StructuredPaper / StructuredQuestion；本索引只做来源追溯与计数。
+@Serializable
+data class MockPaperFile(
+    val filename: String = "",
+    val url: String? = null,
+    val sourceUrl: String? = null,
+    val sourceName: String = "",
+    val credibility: String = ""
+)
+
+@Serializable
+data class MockIndexEntry(
+    val id: String,
+    val title: String = "",
+    val year: Int = 0,
+    val province: String = "",
+    val grade: String = "",
+    val subject: String = "",
+    val examType: String = "",
+    val duration: Int? = null,
+    val totalScore: Int? = null,
+    val questionCount: Int = 0,
+    val structuredFile: String? = null,
+    val note: String = "",
+    val paperFile: MockPaperFile? = null,
+    val answerFile: MockPaperFile? = null
+)
+
+@Serializable
+data class MockIndex(
+    val version: Int = 0,
+    val papers: List<MockIndexEntry> = emptyList()
+)
 
 // ---------- 向量题库：questions/vector-bank.json（119 道） ----------
 @Serializable

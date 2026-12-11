@@ -2,8 +2,13 @@
 """Generate ios/StudyBot.xcodeproj/project.pbxproj (Xcode 16, iOS 18, SwiftUI app).
 
 Deterministic UUIDs (sha1 of the key), classic groups (no synchronised groups),
-top-level JSON files as flat bundle resources, demo-packs/ and papers-structured/
-as folder references so Bundle subdirectory lookup keeps working.
+top-level JSON files as flat bundle resources, demo-packs/, papers-structured/
+and mock-papers/ as folder references so Bundle subdirectory lookup keeps working.
+
+注意（v9.2 Lane D 发现）：已提交的 project.pbxproj 含本脚本列表之外的手工引用
+（DeviceAdapt.swift、MathFormula.swift、LiquidGlass.swift、LaunchScreen.storyboard），
+直接重跑本脚本会把这些引用删掉。本次只手工增补了 MockMatching.swift 与 mock-papers，
+重跑前必须先把手工引用并入 SWIFT_FILES / 顶层资源列表。
 """
 import hashlib
 import os
@@ -17,10 +22,11 @@ SWIFT_FILES = [
     "StudyBotApp.swift", "Models.swift", "Stores.swift", "ExprEval.swift",
     "HomeViews.swift", "ExerciseViews.swift", "SearchViews.swift",
     "DemoViews.swift", "PhysSimViews.swift", "TextbookBrowserProfileViews.swift",
+    "MockMatching.swift",
 ]
 TOP_JSON = ["review-catalog.json", "papers-index.json", "formulas.json",
             "question-manifest.json", "vector-bank.json"]
-FOLDER_REFS = ["demo-packs", "papers-structured"]
+FOLDER_REFS = ["demo-packs", "papers-structured", "mock-papers"]
 
 
 def uid(key: str) -> str:
