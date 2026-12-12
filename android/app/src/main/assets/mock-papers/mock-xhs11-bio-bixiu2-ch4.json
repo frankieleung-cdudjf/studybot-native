@@ -1,0 +1,364 @@
+{
+ "paper": {
+  "id": "mock-xhs11-bio-bixiu2-ch4",
+  "province": "全国",
+  "subject": "生物",
+  "year": 2025,
+  "duration": 75,
+  "totalScore": 40
+ },
+ "answerNote": "小红书第11批f025-f028倒序还原页序（f028→f025），2025人教版高中生物必修二单元卷第四章基因的表达，共12题（单选10+非选2），原卷无答案、无分值标注，单选每题2分、非选每题10分、总分40分、时长75分钟均为推定。入库11题全部自制参考答案并逐题独立复算。第9题跳过：花色代谢途径题中C项（白色杂合子bbDd与蓝色杂合子Bbdd杂交，子代紫∶蓝∶白=1∶1∶2，可验证分离定律与自由组合定律）与D项（BbDd自交子代紫花占9/16）均成立，单选题双解、命题缺陷，故不入库（入库分值合计38分，题号保留原卷编号）。图依赖题图面数据已转述入题干并配SVG figure。",
+ "questions": [
+  {
+   "id": "MOCK-XHS11-BIO-BIXIU2-CH4-01",
+   "no": 1,
+   "paperId": "mock-xhs11-bio-bixiu2-ch4",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "下列关于参与翻译过程的 mRNA 和 tRNA 的叙述正确的是（　）",
+   "options": [
+    "A. 当 mRNA 沿着核糖体移动至起始密码子时，翻译过程即开始",
+    "B. 进入核糖体的一个 tRNA 会先后占据 mRNA 上两个结合位点",
+    "C. 参与该过程的各种 RNA 均为单链结构，且没有氢键",
+    "D. mRNA 上的密码子种类发生改变可能导致蛋白质功能改变"
+   ],
+   "answer": "D",
+   "analysis": "核糖体沿 mRNA 移动；一个 tRNA 只与一个密码子配对；tRNA、rRNA 局部双链含氢键；密码子改变可能改变氨基酸从而影响蛋白质功能。故 D 正确。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修二第四章 基因的表达",
+    "翻译过程",
+    "mRNA",
+    "tRNA",
+    "密码子"
+   ],
+   "checkpointTags": [
+    "翻译的过程",
+    "密码子与反密码子",
+    "DNA 与 RNA 的比较"
+   ],
+   "source": "必修二第四章基因的表达单元卷（小红书公开帖，无答案，自制参考答案）第1题"
+  },
+  {
+   "id": "MOCK-XHS11-BIO-BIXIU2-CH4-02",
+   "no": 2,
+   "paperId": "mock-xhs11-bio-bixiu2-ch4",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "下图为基因表达过程示意图，Ⅰ、Ⅱ 表示基因表达的不同过程，X 表示某种酶（图示：Ⅰ为 DNA 双链解开、X 结合于 DNA 并合成一条 RNA 链；Ⅱ为同一条 mRNA 上结合多个核糖体，各核糖体下垂多肽链，左侧核糖体上的多肽链最长、右侧最短）。叙述正确的是（　）",
+   "options": [
+    "A. X 表示 RNA 聚合酶，能识别 DNA 上的遗传密码，移动方向是由右向左",
+    "B. 核糖体含有 rRNA，能识别 mRNA 特定序列，图中核糖体移动方向是由左向右",
+    "C. 过程Ⅱ中有多个核糖体和 mRNA 结合，每个核糖体上形成的肽链是不同的",
+    "D. 过程Ⅰ还未完成，过程Ⅱ即已开始，该现象可能发生在真核细胞的线粒体中"
+   ],
+   "answer": "D",
+   "analysis": "X 为 RNA 聚合酶，识别启动子而非遗传密码；由多肽链长短可知核糖体由右向左移动；同一 mRNA 上各核糖体合成相同肽链；转录与翻译偶联可发生于线粒体。故 D 正确。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修二第四章 基因的表达",
+    "转录与翻译偶联",
+    "RNA聚合酶",
+    "多聚核糖体",
+    "线粒体基因表达"
+   ],
+   "checkpointTags": [
+    "转录的过程",
+    "翻译的过程",
+    "多聚核糖体与翻译效率"
+   ],
+   "source": "必修二第四章基因的表达单元卷（小红书公开帖，无答案，自制参考答案）第2题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 146\" width=\"720\" height=\"146\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"360\" y=\"28\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"bold\">基因表达过程示意图</text><rect x=\"30\" y=\"44\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"64\" font-size=\"15\" text-anchor=\"middle\">Ⅰ：DNA解链，酶X结合DNA合成RNA（转录）</text><rect x=\"30\" y=\"78\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"98\" font-size=\"15\" text-anchor=\"middle\">Ⅱ：一条mRNA结合多个核糖体合成多肽链（翻译）</text><rect x=\"30\" y=\"112\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"132\" font-size=\"15\" text-anchor=\"middle\">左侧多肽链最长、右侧最短 → 核糖体由右向左移动</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS11-BIO-BIXIU2-CH4-03",
+   "no": 3,
+   "paperId": "mock-xhs11-bio-bixiu2-ch4",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "细胞内不同基因的表达效率存在差异，如图所示（图示：同一 DNA 上基因 A 经过程①产生多条 mRNA、再经过程②产生 12 个蛋白质 A；基因 B 经①产生 1 条 mRNA、经②产生 1 个蛋白质 B；注：A、B 代表蛋白质分子）。下列叙述错误的是（　）",
+   "options": [
+    "A. 细胞能在①②水平上调控基因表达，图中基因 A 的表达效率高于基因 B",
+    "B. 真核生物核基因表达的①和②过程分别发生在细胞核和细胞质中",
+    "C. 人的 mRNA、rRNA 和 tRNA 都是以 DNA 为模板进行转录的产物",
+    "D. ②过程中，rRNA 中含有与 mRNA 上密码子互补配对的反密码子"
+   ],
+   "answer": "D",
+   "analysis": "①为转录、②为翻译；反密码子位于 tRNA 上而非 rRNA，D 错误；其余均正确。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修二第四章 基因的表达",
+    "基因表达效率",
+    "转录",
+    "翻译",
+    "反密码子"
+   ],
+   "checkpointTags": [
+    "转录的过程",
+    "翻译的过程",
+    "密码子与反密码子",
+    "基因的选择性表达"
+   ],
+   "source": "必修二第四章基因的表达单元卷（小红书公开帖，无答案，自制参考答案）第3题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 146\" width=\"720\" height=\"146\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"360\" y=\"28\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"bold\">不同基因的表达效率</text><rect x=\"30\" y=\"44\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"64\" font-size=\"15\" text-anchor=\"middle\">基因A ─①→ 多条mRNA ─②→ 12个蛋白质A</text><rect x=\"30\" y=\"78\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"98\" font-size=\"15\" text-anchor=\"middle\">基因B ─①→ 1条mRNA ─②→ 1个蛋白质B</text><rect x=\"30\" y=\"112\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"132\" font-size=\"15\" text-anchor=\"middle\">注：A、B代表蛋白质分子</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS11-BIO-BIXIU2-CH4-04",
+   "no": 4,
+   "paperId": "mock-xhs11-bio-bixiu2-ch4",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "已知一个 DNA 分子被放射性元素标记，在不含有放射性的培养基内培养 n 次，消耗了 m 个游离的胞嘧啶脱氧核苷酸，那么（　）",
+   "options": [
+    "A. n 次复制之后，培养基内含有 n 个带放射性的 DNA 分子",
+    "B. 经过 n 次复制，最终产生了 2^n 个子代 DNA 分子",
+    "C. 该 DNA 分子含有 m(2^n+1)/(2^{2n}-1) 个鸟嘌呤",
+    "D. 以该 DNA 为模板进行转录和翻译，最终需要的氨基酸数为 6 个"
+   ],
+   "answer": "C",
+   "analysis": "带放射性的 DNA 分子始终为 2 个；子代 DNA 总数为 2^n 个。设原 DNA 中胞嘧啶（=鸟嘌呤）数为 x，复制 n 次消耗 x(2^n-1)=m，得 x=m/(2^n-1)=m(2^n+1)/(2^{2n}-1)，C 正确；氨基酸数无法由题给条件确定。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修二第四章 基因的表达",
+    "DNA复制计算",
+    "半保留复制",
+    "胞嘧啶脱氧核苷酸消耗",
+    "碱基数量计算"
+   ],
+   "checkpointTags": [
+    "DNA 复制的相关计算（子代 DNA 与链的标记）",
+    "碱基比例的相关计算",
+    "基因表达的相关计算"
+   ],
+   "source": "必修二第四章基因的表达单元卷（小红书公开帖，无答案，自制参考答案）第4题"
+  },
+  {
+   "id": "MOCK-XHS11-BIO-BIXIU2-CH4-05",
+   "no": 5,
+   "paperId": "mock-xhs11-bio-bixiu2-ch4",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "非选",
+   "score": 10,
+   "stem": "图甲是胰岛素基因控制合成胰岛素的示意图（胰岛素基因位于 DNA 分子上，经过程①形成 mRNA，再经过程②在 mRNA 上结合多个核糖体合成多肽链，左侧核糖体上的肽链最长、右侧最短），图乙是图甲中过程②的局部放大（mRNA 序列为 UGG ACU ACA GGG，核糖体中 tRNA 的反密码子为 UGA、携带苏氨酸；另一 tRNA 的反密码子为 UGU）。根据图回答：(1)胰岛素基因的本质是______，其独特的______结构为复制提供精确的模板。(2)图甲过程①所需的原料是______，将两条链都含 15N 的 DNA 放入含 14N 的环境中同步复制 3 次，子代中含 15N 的 DNA 分子占______。(3)图甲过程①称为______。图甲中②过程中核糖体的移动方向是______，一个 mRNA 上结合多个核糖体的意义是______。(4)图乙中决定苏氨酸的密码子是______，tRNA 的作用是______。(5)已知图甲过程①产生的 mRNA 中鸟嘌呤与尿嘧啶之和占碱基总数的 54%，其模板链对应区域中胞嘧啶占 29%，则模板链中腺嘌呤所占比例为______。",
+   "answer": "(1)有遗传效应的 DNA 片段；双螺旋 (2)4 种核糖核苷酸；1/4（25%） (3)转录；由右向左；少量 mRNA 可快速合成大量蛋白质 (4)ACU；识别密码子并转运氨基酸 (5)25%",
+   "analysis": "(1)基因本质为有遗传效应的 DNA 片段，双螺旋结构为复制提供精确模板。(2)转录原料为 4 种核糖核苷酸；复制 3 次共 8 个 DNA，含 15N 母链的为 2 个，占 1/4。(3)①为转录；由肽链长短知核糖体由右向左移动；多聚核糖体使少量 mRNA 快速合成大量蛋白质。(4)反密码子 UGA 与密码子 ACU 配对；tRNA 识别密码子并转运氨基酸。(5)mRNA 中 G+U=54%，模板链中 C+A=54%，C 占 29%，故 A 占 25%。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修二第四章 基因的表达",
+    "胰岛素基因",
+    "转录与翻译",
+    "多聚核糖体",
+    "碱基比例计算"
+   ],
+   "checkpointTags": [
+    "基因的概念",
+    "转录的过程",
+    "翻译的过程",
+    "多聚核糖体与翻译效率",
+    "碱基比例的相关计算"
+   ],
+   "source": "必修二第四章基因的表达单元卷（小红书公开帖，无答案，自制参考答案）第5题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 146\" width=\"720\" height=\"146\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"360\" y=\"28\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"bold\">胰岛素基因的表达</text><rect x=\"30\" y=\"44\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"64\" font-size=\"15\" text-anchor=\"middle\">甲：胰岛素基因(DNA) ─①→ mRNA ─②→ 多个核糖体合成肽链</text><rect x=\"30\" y=\"78\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"98\" font-size=\"15\" text-anchor=\"middle\">乙：mRNA序列 UGG ACU ACA GGG</text><rect x=\"30\" y=\"112\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"132\" font-size=\"15\" text-anchor=\"middle\">核糖体中tRNA反密码子UGA携带苏氨酸；另一tRNA反密码子UGU</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS11-BIO-BIXIU2-CH4-06",
+   "no": 6,
+   "paperId": "mock-xhs11-bio-bixiu2-ch4",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "在遗传学上，把遗传信息沿一定方向的流动叫做信息流。信息流的方向可以用下图表示（图示：①为 DNA 自我复制的环形箭头，②为 DNA→RNA，③为 RNA→蛋白质，④为 RNA 自我复制的虚线环形箭头，⑤为 RNA→DNA 的虚线箭头），则下列叙述不正确的是（　）",
+   "options": [
+    "A. ①②③④⑤过程均遵循碱基互补配对原则，但碱基配对的方式不完全相同",
+    "B. 正常情况下，人体内细胞都能发生①②③过程",
+    "C. ③过程发生在核糖体，有 3 种 RNA 参与",
+    "D. 一个 DNA 分子经过②过程可能形成多个、多种 RNA 分子"
+   ],
+   "answer": "B",
+   "analysis": "①DNA 复制、②转录、③翻译、④RNA 复制、⑤逆转录均遵循碱基互补配对；人体成熟红细胞无细胞核、多数细胞不分裂，不能都发生①②③，B 不正确；翻译在核糖体进行，mRNA、tRNA、rRNA 三种 RNA 参与。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修二第四章 基因的表达",
+    "中心法则",
+    "信息流",
+    "逆转录",
+    "RNA复制"
+   ],
+   "checkpointTags": [
+    "中心法则",
+    "转录、翻译与 DNA 复制的比较"
+   ],
+   "source": "必修二第四章基因的表达单元卷（小红书公开帖，无答案，自制参考答案）第6题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 146\" width=\"720\" height=\"146\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"360\" y=\"28\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"bold\">中心法则信息流</text><rect x=\"30\" y=\"44\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"64\" font-size=\"15\" text-anchor=\"middle\">① DNA自我复制　② DNA→RNA（转录）</text><rect x=\"30\" y=\"78\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"98\" font-size=\"15\" text-anchor=\"middle\">③ RNA→蛋白质（翻译）</text><rect x=\"30\" y=\"112\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"132\" font-size=\"15\" text-anchor=\"middle\">④ RNA自我复制　⑤ RNA→DNA（逆转录）</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS11-BIO-BIXIU2-CH4-07",
+   "no": 7,
+   "paperId": "mock-xhs11-bio-bixiu2-ch4",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "大肠杆菌乳糖操纵子包括 lacZ、lacY、lacA 三个结构基因（编码参与乳糖代谢的酶，其中酶 a 能够水解乳糖），以及操纵基因、启动子和调节基因。培养基中无乳糖存在时，调节基因表达的阻遏蛋白和操纵基因结合，导致 RNA 聚合酶不能与启动子结合，使结构基因无法转录；乳糖存在时，结构基因才能正常表达，调节过程如图所示（图 1：调节基因 R 经①转录、②翻译产生阻遏蛋白，阻遏蛋白与操纵基因 O 结合；α 链为 5′→3′ 方向的上链、β 链为下链，结构基因依次为 lacZ、lacY、lacA。图 2：乳糖与阻遏蛋白结合使其失活，RNA 聚合酶结合启动子 P，结构基因转录出 mRNA 并翻译出酶 a、酶 b、酶 c）。下列说法错误的是（　）",
+   "options": [
+    "A. 结构基因转录时只能以 β 链为模板，表达出来的酶 a 会使结构基因的表达受到抑制",
+    "B. 过程①的碱基配对方式与②不完全相同，参与过程②的氨基酸有的可被多种 tRNA 转运",
+    "C. 若调节基因被甲基化修饰，可能导致结构基因持续表达，造成大肠杆菌物质和能量的浪费",
+    "D. 据图可知，乳糖能够调节大肠杆菌中基因的选择性表达，该过程发生细胞的分化"
+   ],
+   "answer": "D",
+   "analysis": "转录以 3′→5′ 的 β 链为模板，酶 a 水解乳糖后阻遏蛋白重新结合操纵基因、抑制表达；转录与翻译碱基配对方式不完全相同；调节基因甲基化使阻遏蛋白减少、结构基因持续表达；大肠杆菌为单细胞生物，不发生细胞分化，D 错误。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修二第四章 基因的表达",
+    "乳糖操纵子",
+    "原核基因表达调控",
+    "阻遏蛋白",
+    "甲基化"
+   ],
+   "checkpointTags": [
+    "转录的过程",
+    "翻译的过程",
+    "基因的选择性表达",
+    "表观遗传"
+   ],
+   "source": "必修二第四章基因的表达单元卷（小红书公开帖，无答案，自制参考答案）第7题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 146\" width=\"720\" height=\"146\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"360\" y=\"28\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"bold\">乳糖操纵子调节</text><rect x=\"30\" y=\"44\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"64\" font-size=\"15\" text-anchor=\"middle\">图1 无乳糖：R─①转录─②翻译→阻遏蛋白结合操纵基因O，结构基因不转录</text><rect x=\"30\" y=\"78\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"98\" font-size=\"15\" text-anchor=\"middle\">图2 有乳糖：乳糖结合阻遏蛋白使其失活，RNA聚合酶结合P</text><rect x=\"30\" y=\"112\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"132\" font-size=\"15\" text-anchor=\"middle\">结构基因 lacZ、lacY、lacA 转录mRNA，翻译酶a、酶b、酶c</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS11-BIO-BIXIU2-CH4-08",
+   "no": 8,
+   "paperId": "mock-xhs11-bio-bixiu2-ch4",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "真核细胞内存在多种复杂的“纠错”机制，当遗传信息在复制、转录或翻译过程中出现差错时，绝大部分能被细胞及时发现并进行处理。如图是细胞对剪切与拼接错误的异常 mRNA 进行纠错的过程示意图（图示：基因经①形成前体 mRNA，前体 mRNA 经②剪切拼接形成正常 mRNA，再经③形成正常蛋白质；或经②形成含未“剪尽”片段的异常 mRNA，异常 mRNA 经④被细胞检测出并分解为核苷酸）。下列叙述错误的是（　）",
+   "options": [
+    "A. ①过程所需的酶是 RNA 聚合酶，②过程进行剪切时有水分子的消耗",
+    "B. ②过程发生了磷酸二酯键的断裂和形成，正常 mRNA 可编码蛋白质合成",
+    "C. 若③过程是翻译，需要 tRNA 转运氨基酸，异常 mRNA 的初步水解产物有 6 种",
+    "D. 前体 mRNA 中嘌呤碱基/嘧啶碱基的比值与其模板链中的该比值互为倒数"
+   ],
+   "answer": "C",
+   "analysis": "①为转录、②为剪切拼接（磷酸二酯键断裂消耗水、拼接形成新键）、③为翻译；异常 mRNA 初步水解产物为 4 种核糖核苷酸而非 6 种，C 错误；前体 mRNA 与模板链碱基互补，嘌呤/嘧啶比值互为倒数。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修二第四章 基因的表达",
+    "mRNA剪切拼接",
+    "纠错机制",
+    "磷酸二酯键",
+    "核酸水解产物"
+   ],
+   "checkpointTags": [
+    "转录的过程",
+    "翻译的过程",
+    "碱基互补配对原则",
+    "核酸的种类与分布"
+   ],
+   "source": "必修二第四章基因的表达单元卷（小红书公开帖，无答案，自制参考答案）第8题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 146\" width=\"720\" height=\"146\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"360\" y=\"28\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"bold\">异常mRNA纠错过程</text><rect x=\"30\" y=\"44\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"64\" font-size=\"15\" text-anchor=\"middle\">基因 ─①转录→ 前体mRNA</text><rect x=\"30\" y=\"78\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"98\" font-size=\"15\" text-anchor=\"middle\">前体mRNA ─②剪切拼接→ 正常mRNA ─③翻译→ 正常蛋白质</text><rect x=\"30\" y=\"112\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"132\" font-size=\"15\" text-anchor=\"middle\">前体mRNA ─②→ 异常mRNA（含未剪尽片段）─④被检测并分解→ 核苷酸</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS11-BIO-BIXIU2-CH4-10",
+   "no": 10,
+   "paperId": "mock-xhs11-bio-bixiu2-ch4",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "表观遗传现象普遍存在生物体的生长、发育和衰老等生命活动过程中。下列有关表观遗传的叙述错误的是（　）",
+   "options": [
+    "A. 在表观遗传中，基因表达和表型的变化可以遗传给后代",
+    "B. 在表观遗传机制中，生物体内基因的碱基序列保持不变",
+    "C. DNA 分子中碱基的甲基化修饰是随机的，是不可逆性",
+    "D. 染色体上组蛋白的甲基化、乙酰化会影响基因的表达"
+   ],
+   "answer": "C",
+   "analysis": "表观遗传中 DNA 序列不变而表达与表型改变且可遗传；DNA 甲基化修饰可逆，C 错误；组蛋白修饰会影响基因表达。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修二第四章 基因的表达",
+    "表观遗传",
+    "DNA甲基化",
+    "组蛋白修饰",
+    "基因表达调控"
+   ],
+   "checkpointTags": [
+    "表观遗传",
+    "基因的选择性表达"
+   ],
+   "source": "必修二第四章基因的表达单元卷（小红书公开帖，无答案，自制参考答案）第10题"
+  },
+  {
+   "id": "MOCK-XHS11-BIO-BIXIU2-CH4-11",
+   "no": 11,
+   "paperId": "mock-xhs11-bio-bixiu2-ch4",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "柳穿鱼 Lcyc 基因控制着花的形态结构，Lcyc 基因在开花时表达使花呈左右对称，该基因高度甲基化后不表达，柳穿鱼的花就呈中心对称。下列有关叙述正确的是（　）",
+   "options": [
+    "A. 甲基化直接抑制 Lcyc 基因的翻译过程",
+    "B. 甲基化导致 Lcyc 基因编码的蛋白质结构改变",
+    "C. Lcyc 基因的甲基化不改变基因储存的遗传信息",
+    "D. DNA 甲基化修饰后会使 DNA 聚合酶不能对其发挥作用"
+   ],
+   "answer": "C",
+   "analysis": "甲基化抑制转录而非直接抑制翻译，不改变碱基序列与蛋白质结构，也不影响 DNA 聚合酶的复制作用；基因储存的遗传信息不变。故 C 正确。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修二第四章 基因的表达",
+    "柳穿鱼Lcyc基因",
+    "DNA甲基化",
+    "表观遗传",
+    "转录抑制"
+   ],
+   "checkpointTags": [
+    "表观遗传",
+    "转录的过程"
+   ],
+   "source": "必修二第四章基因的表达单元卷（小红书公开帖，无答案，自制参考答案）第11题"
+  },
+  {
+   "id": "MOCK-XHS11-BIO-BIXIU2-CH4-12",
+   "no": 12,
+   "paperId": "mock-xhs11-bio-bixiu2-ch4",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "非选",
+   "score": 10,
+   "stem": "miRNA 是在真核生物中发现的一类能调控基因表达的非编码 RNA，其大小约 20~25 个核苷酸。研究发现，miRNA 只在特定的组织和发育阶段表达，在细胞的生长发育过程中具有重要作用。下图 1 为目的基因表达及 miRNA 发挥作用的过程（图示：目的基因经①形成 mRNA，mRNA 经②在核糖体上翻译；miRNA 基因经①形成前体 RNA，加工后形成 miRNA，miRNA 经③与目的基因的 mRNA 结合形成核酸杂交分子，从而抑制翻译。图 2 为 tRNA 结构图，其反密码子为 UCG），回答下列问题：(1)目的基因表达过程包括图 1 中的______（填序号）过程，它们都需要______（至少答出三点）。(2)目的基因表达过程中，其模板链上的碱基序列最终翻译的氨基酸如下表，则图 2 中的 tRNA 携带的氨基酸是______。（表：模板链 5′-GCT-3′ 对应丝氨酸，5′-TGC-3′ 对应丙氨酸，5′-TCG-3′ 对应精氨酸，5′-CGT-3′ 对应苏氨酸）(3)据图 1，miRNA 调控基因表达的途径是______；推测 miRNA 在细胞生长发育过程中的作用是______，从而使细胞发生分化，生物体表现出相应的性状。(4)研究发现，miRNA 不仅能调控基因的表达，还能在 DNA 编码不变的情况下传代，对基因组进行调整，使后代表现同样的表型，这属于______现象，判断依据是______。",
+   "answer": "(1)①②；模板、原料、酶、能量、碱基互补配对（任答三点） (2)丝氨酸 (3)miRNA 与目的基因的 mRNA 结合形成核酸杂交分子，抑制其翻译；选择性抑制某些基因的表达（调控基因的选择性表达） (4)表观遗传；DNA 序列（编码）不变，表型改变且可遗传给后代",
+   "analysis": "(1)目的基因表达包括①转录和②翻译，均需模板、原料、酶、能量并遵循碱基互补配对。(2)图 2 tRNA 反密码子 UCG 对应密码子 AGC，模板链为 3′-TCG-5′ 即表中 5′-GCT-3′，对应丝氨酸。(3)miRNA 与 mRNA 结合成杂交分子抑制翻译，从而选择性抑制某些基因表达、促使细胞分化。(4)DNA 编码不变而表型可遗传，属表观遗传。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修二第四章 基因的表达",
+    "miRNA",
+    "基因表达调控",
+    "反密码子",
+    "表观遗传"
+   ],
+   "checkpointTags": [
+    "转录的过程",
+    "翻译的过程",
+    "密码子与反密码子",
+    "基因的选择性表达",
+    "表观遗传"
+   ],
+   "source": "必修二第四章基因的表达单元卷（小红书公开帖，无答案，自制参考答案）第12题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 180\" width=\"720\" height=\"180\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"360\" y=\"28\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"bold\">miRNA调控基因表达</text><rect x=\"30\" y=\"44\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"64\" font-size=\"15\" text-anchor=\"middle\">图1 目的基因─①→mRNA─②翻译→蛋白质</text><rect x=\"30\" y=\"78\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"98\" font-size=\"15\" text-anchor=\"middle\">miRNA基因─①→前体RNA─加工→miRNA</text><rect x=\"30\" y=\"112\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"132\" font-size=\"15\" text-anchor=\"middle\">miRNA─③与目的基因mRNA结合→核酸杂交分子，抑制翻译</text><rect x=\"30\" y=\"146\" width=\"660\" height=\"30\" rx=\"5\" fill=\"#fff\" stroke=\"#333\"/><text x=\"360\" y=\"166\" font-size=\"15\" text-anchor=\"middle\">图2 tRNA反密码子为UCG</text></svg>"
+  }
+ ]
+}

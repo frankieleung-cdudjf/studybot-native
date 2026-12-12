@@ -1,0 +1,492 @@
+{
+ "answerNote": "2025年人教版高中物理单元卷第二章静电场中的能量（卷面印“选必三单元卷”，内容属必修三第十章），图片f063-f069，无答案，全部答案逐题独立复算自制（解析注明）。原卷选择60分（第1-8题单选、第9-12题多选，每题5分），非选择40分（13题8分、14题10分、15题10分、16题12分），满分100分，时长90分钟。第6题跳过：正方体c、d等量异号电荷题，复算c带正电（A错）、φ_a=-φ_b≠φ_b（B错）、a与b加速度大小相等但方向不同（C按矢量不成立）、动量并非先增后减（D不成立），无严格正确选项，属命题错误，按规则跳过不编造，入库15题共95分，题号保留原卷编号（缺6号）。",
+ "paper": {
+  "id": "mock-xhs11-phys-bixiu3-ch2",
+  "province": "全国",
+  "subject": "物理",
+  "year": 2025,
+  "duration": 90,
+  "totalScore": 95,
+  "title": "第二章 静电场中的能量"
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS11-PHYS-BIXIU3-CH2-01",
+   "paperId": "mock-xhs11-phys-bixiu3-ch2",
+   "no": 1,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "电容器的电容受哪些条件影响（　）",
+   "options": [
+    "A. 电容器两端电压",
+    "B. 电容器所带电荷量",
+    "C. 电容器两极板间的距离",
+    "D. 以上都错"
+   ],
+   "answer": "C",
+   "analysis": "公式先行：C=εrS/(4πkd)，电容由极板正对面积、间距、电介质决定，与电压、电荷量无关，选C。自制参考答案。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "电容决定式",
+    "极板间距",
+    "比值定义法"
+   ],
+   "checkpointTags": [
+    "平行板电容器的决定式 C=εrS/(4πkd)",
+    "电容的定义式 C=Q/U 与比值定义法辨析"
+   ],
+   "source": "2025年人教版高中物理单元卷·第二章 静电场中的能量第1题（小红书公开帖；无答案，自制参考答案）"
+  },
+  {
+   "id": "MOCK-XHS11-PHYS-BIXIU3-CH2-02",
+   "paperId": "mock-xhs11-phys-bixiu3-ch2",
+   "no": 2,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "如图所示，三条等势线上有a、b、c、d四点，若将一负电荷由c经a移到d，静电力做负功W₁，若由c经b移到d，静电力做负功W₂，则（　）",
+   "options": [
+    "A. W₁>W₂，φ_c>φ_d",
+    "B. W₁<W₂，φ_c<φ_d",
+    "C. W₁=W₂，φ_c>φ_d",
+    "D. W₁=W₂，φ_c<φ_d"
+   ],
+   "answer": "C",
+   "analysis": "公式先行：W=qU_cd，与路径无关，故W₁=W₂；负电荷静电力做负功，电势能增大，φ_c>φ_d，选C。自制参考答案。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "等势线",
+    "静电力做功与路径无关",
+    "电势高低"
+   ],
+   "checkpointTags": [
+    "静电力做功的特点（与路径无关）",
+    "电势与电势能的综合判断（正、负电荷分别讨论）"
+   ],
+   "source": "2025年人教版高中物理单元卷·第二章 静电场中的能量第2题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M120 190 Q150 120 175 55\" stroke-dasharray=\"4 4\"/><path d=\"M155 195 Q185 125 210 55\" stroke-dasharray=\"4 4\"/><path d=\"M195 200 Q225 130 250 55\" stroke-dasharray=\"4 4\"/><circle cx=\"172\" cy=\"70\" r=\"4\" fill=\"#222\"/><circle cx=\"207\" cy=\"70\" r=\"4\" fill=\"#222\"/><circle cx=\"178\" cy=\"140\" r=\"4\" fill=\"#222\"/><circle cx=\"232\" cy=\"135\" r=\"4\" fill=\"#222\"/><text x=\"150\" y=\"66\" font-size=\"13\" fill=\"#222\" stroke=\"none\">c</text><text x=\"213\" y=\"66\" font-size=\"13\" fill=\"#222\" stroke=\"none\">a</text><text x=\"160\" y=\"145\" font-size=\"13\" fill=\"#222\" stroke=\"none\">b</text><text x=\"240\" y=\"140\" font-size=\"13\" fill=\"#222\" stroke=\"none\">d</text><text x=\"95\" y=\"185\" font-size=\"13\" fill=\"#222\" stroke=\"none\">φ₁</text><text x=\"130\" y=\"205\" font-size=\"13\" fill=\"#222\" stroke=\"none\">φ₂</text><text x=\"170\" y=\"220\" font-size=\"13\" fill=\"#222\" stroke=\"none\">φ₃</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">三条等势线φ₁、φ₂、φ₃</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M120 190 Q150 120 175 55\" stroke-dasharray=\"4 4\"/><path d=\"M155 195 Q185 125 210 55\" stroke-dasharray=\"4 4\"/><path d=\"M195 200 Q225 130 250 55\" stroke-dasharray=\"4 4\"/><circle cx=\"172\" cy=\"70\" r=\"4\" fill=\"#222\"/><circle cx=\"207\" cy=\"70\" r=\"4\" fill=\"#222\"/><circle cx=\"178\" cy=\"140\" r=\"4\" fill=\"#222\"/><circle cx=\"232\" cy=\"135\" r=\"4\" fill=\"#222\"/><text x=\"150\" y=\"66\" font-size=\"13\" fill=\"#222\" stroke=\"none\">c</text><text x=\"213\" y=\"66\" font-size=\"13\" fill=\"#222\" stroke=\"none\">a</text><text x=\"160\" y=\"145\" font-size=\"13\" fill=\"#222\" stroke=\"none\">b</text><text x=\"240\" y=\"140\" font-size=\"13\" fill=\"#222\" stroke=\"none\">d</text><text x=\"95\" y=\"185\" font-size=\"13\" fill=\"#222\" stroke=\"none\">φ₁</text><text x=\"130\" y=\"205\" font-size=\"13\" fill=\"#222\" stroke=\"none\">φ₂</text><text x=\"170\" y=\"220\" font-size=\"13\" fill=\"#222\" stroke=\"none\">φ₃</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">三条等势线φ₁、φ₂、φ₃</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS11-PHYS-BIXIU3-CH2-03",
+   "paperId": "mock-xhs11-phys-bixiu3-ch2",
+   "no": 3,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "如图所示，M、N是匀强电场中的两点，一负电荷在M点时的速度与电场线方向成45°角，在M点时动能为E_kM，运动到N点时速度方向与电场线垂直。已知负电荷所带电荷量为-q，电荷仅受电场力作用，则M、N两点的电势差为（　）",
+   "options": [
+    "A. E_kM/q",
+    "B. 2E_kM/q",
+    "C. E_kM/(2q)",
+    "D. E_kM/(4q)"
+   ],
+   "answer": "C",
+   "analysis": "垂直电场线方向分速度不变：v_N=v_M·sin45°，E_kN=E_kM/2。由动能定理-qU_MN=E_kN-E_kM=-E_kM/2，得U_MN=E_kM/(2q)，选C。自制参考答案。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "匀强电场中运动",
+    "分速度不变",
+    "动能定理",
+    "电势差"
+   ],
+   "checkpointTags": [
+    "电场力做功的多种求法（W=qU、动能定理等）",
+    "带电粒子在电场中运动的能量问题"
+   ],
+   "source": "2025年人教版高中物理单元卷·第二章 静电场中的能量第3题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"70\" x2=\"310\" y2=\"70\"/><path d=\"M301.9 73.9 L310 70 L301.9 66.1\"/><line x1=\"60\" y1=\"115\" x2=\"310\" y2=\"115\"/><path d=\"M301.9 118.9 L310 115 L301.9 111.1\"/><line x1=\"60\" y1=\"160\" x2=\"310\" y2=\"160\"/><path d=\"M301.9 163.9 L310 160 L301.9 156.1\"/><circle cx=\"150\" cy=\"160\" r=\"4\" fill=\"#222\"/><circle cx=\"210\" cy=\"70\" r=\"4\" fill=\"#222\"/><text x=\"158\" y=\"165\" font-size=\"13\" fill=\"#222\" stroke=\"none\">M</text><text x=\"218\" y=\"75\" font-size=\"13\" fill=\"#222\" stroke=\"none\">N</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">匀强电场水平向右，M在下、N在上</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"70\" x2=\"310\" y2=\"70\"/><path d=\"M301.9 73.9 L310 70 L301.9 66.1\"/><line x1=\"60\" y1=\"115\" x2=\"310\" y2=\"115\"/><path d=\"M301.9 118.9 L310 115 L301.9 111.1\"/><line x1=\"60\" y1=\"160\" x2=\"310\" y2=\"160\"/><path d=\"M301.9 163.9 L310 160 L301.9 156.1\"/><circle cx=\"150\" cy=\"160\" r=\"4\" fill=\"#222\"/><circle cx=\"210\" cy=\"70\" r=\"4\" fill=\"#222\"/><text x=\"158\" y=\"165\" font-size=\"13\" fill=\"#222\" stroke=\"none\">M</text><text x=\"218\" y=\"75\" font-size=\"13\" fill=\"#222\" stroke=\"none\">N</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">匀强电场水平向右，M在下、N在上</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS11-PHYS-BIXIU3-CH2-04",
+   "paperId": "mock-xhs11-phys-bixiu3-ch2",
+   "no": 4,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "两个点电荷Q₁、Q₂固定于x轴上，将一带负电的试探电荷从足够远处沿x轴负方向移近Q₂（位于坐标原点O），在移动过程中，试探电荷的电势能随位置的变化关系如图所示。则下列判断正确的是（　）",
+   "options": [
+    "A. M点场强为零，N点电势为零",
+    "B. M点电势为零，N点场强为零",
+    "C. Q₁带正电，Q₂带负电，且Q₂电荷量较大",
+    "D. Q₁带负电，Q₂带正电，且Q₂电荷量较小"
+   ],
+   "answer": "B",
+   "analysis": "公式先行：E_p=-|q|φ，F=-dE_p/dx。M点E_p=0故φ_M=0；N点为E_p-x曲线最低点，斜率为零，电场力为零，场强为零，B对。由曲线近Q₂处E_p为正、远处E_p为负可知Q₂带负电、Q₁带正电且|Q₁|>|Q₂|，C、D错。自制参考答案。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "电势能图像",
+    "电势为零点",
+    "场强为零点",
+    "电荷正负判断"
+   ],
+   "checkpointTags": [
+    "电势的定义式 φ=Ep/q",
+    "场强为零点的位置判断",
+    "电势与电势能的综合判断（正、负电荷分别讨论）"
+   ],
+   "source": "2025年人教版高中物理单元卷·第二章 静电场中的能量第4题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"150\" y1=\"190\" x2=\"150\" y2=\"40\"/><path d=\"M153.9 48.1 L150 40 L146.1 48.1\"/><line x1=\"60\" y1=\"160\" x2=\"330\" y2=\"160\"/><path d=\"M321.9 163.9 L330 160 L321.9 156.1\"/><text x=\"158\" y=\"48\" font-size=\"13\" fill=\"#222\" stroke=\"none\">Eₚ</text><text x=\"335\" y=\"165\" font-size=\"13\" fill=\"#222\" stroke=\"none\">x</text><circle cx=\"95\" cy=\"160\" r=\"3\" fill=\"#222\"/><text x=\"82\" y=\"185\" font-size=\"13\" fill=\"#222\" stroke=\"none\">Q₁</text><text x=\"138\" y=\"185\" font-size=\"13\" fill=\"#222\" stroke=\"none\">O</text><text x=\"155\" y=\"185\" font-size=\"13\" fill=\"#222\" stroke=\"none\">Q₂</text><path d=\"M155 55 Q175 130 195 160 Q215 190 245 188 Q295 180 325 168\"/><text x=\"198\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">M</text><text x=\"228\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">N</text><line x1=\"238\" y1=\"160\" x2=\"238\" y2=\"188\" stroke-dasharray=\"5 4\"/><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">负试探电荷的Eₚ-x图像，N为最低点</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"150\" y1=\"190\" x2=\"150\" y2=\"40\"/><path d=\"M153.9 48.1 L150 40 L146.1 48.1\"/><line x1=\"60\" y1=\"160\" x2=\"330\" y2=\"160\"/><path d=\"M321.9 163.9 L330 160 L321.9 156.1\"/><text x=\"158\" y=\"48\" font-size=\"13\" fill=\"#222\" stroke=\"none\">Eₚ</text><text x=\"335\" y=\"165\" font-size=\"13\" fill=\"#222\" stroke=\"none\">x</text><circle cx=\"95\" cy=\"160\" r=\"3\" fill=\"#222\"/><text x=\"82\" y=\"185\" font-size=\"13\" fill=\"#222\" stroke=\"none\">Q₁</text><text x=\"138\" y=\"185\" font-size=\"13\" fill=\"#222\" stroke=\"none\">O</text><text x=\"155\" y=\"185\" font-size=\"13\" fill=\"#222\" stroke=\"none\">Q₂</text><path d=\"M155 55 Q175 130 195 160 Q215 190 245 188 Q295 180 325 168\"/><text x=\"198\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">M</text><text x=\"228\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">N</text><line x1=\"238\" y1=\"160\" x2=\"238\" y2=\"188\" stroke-dasharray=\"5 4\"/><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">负试探电荷的Eₚ-x图像，N为最低点</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS11-PHYS-BIXIU3-CH2-05",
+   "paperId": "mock-xhs11-phys-bixiu3-ch2",
+   "no": 5,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "如图，P为正四棱锥P-ABCD的顶点，在底面A、B两点上分别固定有等量的正、负点电荷，取无穷远为电势零点，则（　）",
+   "options": [
+    "A. C、D两点的电势相等",
+    "B. P点电场强度方向垂直于AB",
+    "C. 电子从C点沿直线运动到D点，电势能一直减小",
+    "D. 电子从P点沿直线运动到C点，电势能一直减小"
+   ],
+   "answer": "C",
+   "analysis": "D点靠近正电荷A、电势为正，C点靠近负电荷B、电势为负，φ_D>φ_C，A错；P点场强方向平行于AB（由A指向B），B错；电子由C到D电势升高，电势能一直减小，C对；φ_P=0>φ_C，电子由P到C电势能增大，D错。自制参考答案。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "正四棱锥",
+    "等量异种电荷",
+    "电势比较",
+    "电子电势能"
+   ],
+   "checkpointTags": [
+    "等量电荷连线与中垂线上电势的特点",
+    "电势的标量性、正负与高低判断"
+   ],
+   "source": "2025年人教版高中物理单元卷·第二章 静电场中的能量第5题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M180 40 L80 180 L255 180 Z\"/><path d=\"M180 40 L290 130 L255 180\"/><path d=\"M80 180 L150 130 L290 130\" stroke-dasharray=\"5 4\"/><path d=\"M180 40 L150 130\" stroke-dasharray=\"5 4\"/><text x=\"182\" y=\"38\" font-size=\"13\" fill=\"#222\" stroke=\"none\">P</text><text x=\"62\" y=\"190\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A(+ )</text><text x=\"258\" y=\"195\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B(−)</text><text x=\"295\" y=\"132\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><text x=\"132\" y=\"125\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">正四棱锥P-ABCD，A正电、B负电</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M180 40 L80 180 L255 180 Z\"/><path d=\"M180 40 L290 130 L255 180\"/><path d=\"M80 180 L150 130 L290 130\" stroke-dasharray=\"5 4\"/><path d=\"M180 40 L150 130\" stroke-dasharray=\"5 4\"/><text x=\"182\" y=\"38\" font-size=\"13\" fill=\"#222\" stroke=\"none\">P</text><text x=\"62\" y=\"190\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A(+ )</text><text x=\"258\" y=\"195\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B(−)</text><text x=\"295\" y=\"132\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><text x=\"132\" y=\"125\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">正四棱锥P-ABCD，A正电、B负电</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS11-PHYS-BIXIU3-CH2-07",
+   "paperId": "mock-xhs11-phys-bixiu3-ch2",
+   "no": 7,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "某电场等势面分布情况如图所示，A、B分别为场中两点，一带电粒子在此电场中的轨迹如虚线所示，下列判断正确的是（　）（等势面电势由内向外为0、-5V、-10V、-15V，A在内侧、B在-15V等势面上）",
+   "options": [
+    "A. 带电粒子带负电",
+    "B. 带电粒子在B点的加速度大于在A点的加速度",
+    "C. 带电粒子运动到B点的速度大于在A点的速度",
+    "D. 负的点电荷在B点由静止释放，只在电场力的作用下电荷将沿着等势面e运动"
+   ],
+   "answer": "A",
+   "analysis": "轨迹向电势升高（向内）一侧弯曲，电场力指向电势升高方向，粒子带负电，A对；B处等势面稀疏，场强小，加速度小，B错；负电荷由A到B电势降低、电势能增大、速度减小，C错；释放后沿电场线方向（垂直等势面）运动，D错。自制参考答案。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "等势面",
+    "轨迹弯曲",
+    "电荷正负",
+    "场强疏密"
+   ],
+   "checkpointTags": [
+    "等势面的疏密与场强大小",
+    "轨迹、电场线、等势面综合判断题",
+    "由等势面判断场强方向、电势高低与做功"
+   ],
+   "source": "2025年人教版高中物理单元卷·第二章 静电场中的能量第7题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><ellipse cx=\"190\" cy=\"120\" rx=\"150\" ry=\"72\"/><ellipse cx=\"205\" cy=\"120\" rx=\"118\" ry=\"58\"/><ellipse cx=\"218\" cy=\"120\" rx=\"82\" ry=\"42\"/><ellipse cx=\"235\" cy=\"120\" rx=\"48\" ry=\"27\"/><path d=\"M70 62 Q190 95 255 190\" stroke-dasharray=\"5 4\"/><circle cx=\"82\" cy=\"68\" r=\"3\" fill=\"#222\"/><circle cx=\"248\" cy=\"178\" r=\"3\" fill=\"#222\"/><text x=\"70\" y=\"58\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"255\" y=\"195\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"48\" y=\"125\" font-size=\"13\" fill=\"#222\" stroke=\"none\">e −15V</text><text x=\"105\" y=\"125\" font-size=\"13\" fill=\"#222\" stroke=\"none\">d −10V</text><text x=\"160\" y=\"125\" font-size=\"13\" fill=\"#222\" stroke=\"none\">c −5V</text><text x=\"215\" y=\"125\" font-size=\"13\" fill=\"#222\" stroke=\"none\">b 0</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">虚线为轨迹，A在内侧、B在−15V等势面上</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><ellipse cx=\"190\" cy=\"120\" rx=\"150\" ry=\"72\"/><ellipse cx=\"205\" cy=\"120\" rx=\"118\" ry=\"58\"/><ellipse cx=\"218\" cy=\"120\" rx=\"82\" ry=\"42\"/><ellipse cx=\"235\" cy=\"120\" rx=\"48\" ry=\"27\"/><path d=\"M70 62 Q190 95 255 190\" stroke-dasharray=\"5 4\"/><circle cx=\"82\" cy=\"68\" r=\"3\" fill=\"#222\"/><circle cx=\"248\" cy=\"178\" r=\"3\" fill=\"#222\"/><text x=\"70\" y=\"58\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"255\" y=\"195\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"48\" y=\"125\" font-size=\"13\" fill=\"#222\" stroke=\"none\">e −15V</text><text x=\"105\" y=\"125\" font-size=\"13\" fill=\"#222\" stroke=\"none\">d −10V</text><text x=\"160\" y=\"125\" font-size=\"13\" fill=\"#222\" stroke=\"none\">c −5V</text><text x=\"215\" y=\"125\" font-size=\"13\" fill=\"#222\" stroke=\"none\">b 0</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">虚线为轨迹，A在内侧、B在−15V等势面上</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS11-PHYS-BIXIU3-CH2-08",
+   "paperId": "mock-xhs11-phys-bixiu3-ch2",
+   "no": 8,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "一对平行正对的金属板C、D接入如图所示的电路中，电源电动势为E，C板固定，D板可左右平行移动，闭合开关，一段时间后再断开开关，从C板发射一电子，恰能运动到A点后再返回，已知A到D板的距离是板间距离的三分之一，电子质量为m，电荷量为-e，忽略电子的重力，则（　）",
+   "options": [
+    "A. 设定C板电势为0，电子在A点的电势能为-2eE/3",
+    "B. 若要让电子能够到达D板，可将D板向左平移至A点或A点左侧某位置",
+    "C. 若要让电子能够到达D板，可将D板向右平移至某位置",
+    "D. 若要让电子能够到达D板，可闭合开关，再将D板向右平移至某位置"
+   ],
+   "answer": "B",
+   "analysis": "断开开关后极板电荷量不变，板间场强不变。电子在A点（距C板2/3板距）速度为零，初动能为2eE/3；设定C板电势为0，则φ_A=-2E/3，电子电势能为+2eE/3，A错。将D板左移至A点或其左侧，电子到达D板所需克服的电势差不超过2E/3，可到达，B对；D板右移场强不变、所需电势差增大，C错；闭合开关后板间电压恒为E，电子初动能2eE/3<eE，仍不能到达，D错。自制参考答案。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "平行板电容器动态分析",
+    "电荷量不变",
+    "电子运动",
+    "电势能"
+   ],
+   "checkpointTags": [
+    "两类基本情形（始终接电源 U 不变 / 充电后断开 Q 不变）",
+    "改变板间距离 d 时各量变化",
+    "某点电势与带电粒子电势能的变化判断"
+   ],
+   "source": "2025年人教版高中物理单元卷·第二章 静电场中的能量第8题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"130\" y1=\"60\" x2=\"130\" y2=\"110\"/><line x1=\"235\" y1=\"60\" x2=\"235\" y2=\"110\"/><text x=\"124\" y=\"52\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><text x=\"230\" y=\"52\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D</text><line x1=\"130\" y1=\"85\" x2=\"235\" y2=\"85\" stroke-dasharray=\"5 4\"/><circle cx=\"200\" cy=\"85\" r=\"3\" fill=\"#222\"/><text x=\"195\" y=\"75\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><line x1=\"140\" y1=\"85\" x2=\"175\" y2=\"85\"/><path d=\"M166.9 88.9 L175 85 L166.9 81.1\"/><text x=\"150\" y=\"75\" font-size=\"13\" fill=\"#222\" stroke=\"none\">v</text><path d=\"M130 85 H70 V175 H150\"/><line x1=\"158\" y1=\"160\" x2=\"158\" y2=\"190\"/><line x1=\"150\" y1=\"175\" x2=\"166\" y2=\"175\"/><text x=\"145\" y=\"210\" font-size=\"13\" fill=\"#222\" stroke=\"none\">E</text><path d=\"M175 175 L205 160\"/><path d=\"M205 175 H235 V85\"/><text x=\"205\" y=\"195\" font-size=\"13\" fill=\"#222\" stroke=\"none\">K</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">C、D为平行金属板，电源电动势E，开关K</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"130\" y1=\"60\" x2=\"130\" y2=\"110\"/><line x1=\"235\" y1=\"60\" x2=\"235\" y2=\"110\"/><text x=\"124\" y=\"52\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><text x=\"230\" y=\"52\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D</text><line x1=\"130\" y1=\"85\" x2=\"235\" y2=\"85\" stroke-dasharray=\"5 4\"/><circle cx=\"200\" cy=\"85\" r=\"3\" fill=\"#222\"/><text x=\"195\" y=\"75\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><line x1=\"140\" y1=\"85\" x2=\"175\" y2=\"85\"/><path d=\"M166.9 88.9 L175 85 L166.9 81.1\"/><text x=\"150\" y=\"75\" font-size=\"13\" fill=\"#222\" stroke=\"none\">v</text><path d=\"M130 85 H70 V175 H150\"/><line x1=\"158\" y1=\"160\" x2=\"158\" y2=\"190\"/><line x1=\"150\" y1=\"175\" x2=\"166\" y2=\"175\"/><text x=\"145\" y=\"210\" font-size=\"13\" fill=\"#222\" stroke=\"none\">E</text><path d=\"M175 175 L205 160\"/><path d=\"M205 175 H235 V85\"/><text x=\"205\" y=\"195\" font-size=\"13\" fill=\"#222\" stroke=\"none\">K</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">C、D为平行金属板，电源电动势E，开关K</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS11-PHYS-BIXIU3-CH2-09",
+   "paperId": "mock-xhs11-phys-bixiu3-ch2",
+   "no": 9,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "如图，虚线为某电子显微镜中静电场中的等势线，A、B、C、D、E为电场中的5个点，下列说法正确的是（　）（等势线电势自左向右依次为1V、2V、3V、4V、5V、6V、7V，A、B、C、D、E分别位于2V、3V、4V、5V、6V等势线上）",
+   "options": [
+    "A. C点电场强度垂直于该点所在的等势线，方向向右",
+    "B. A、B、C、D、E五个点中，C点的电场强度大小最小",
+    "C. 一正电荷从A点移到E点，电势能增大",
+    "D. 一电子从E点移到A点，电场力做正功"
+   ],
+   "answer": "C",
+   "analysis": "电势向右升高，场强垂直等势线向左，A错；C处等势线最密，场强最大，B错；正电荷由A（2V）到E（6V）电势能增大，C对；电子由E到A电势能增大，电场力做负功，D错。选C。自制参考答案。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "等势线疏密",
+    "场强方向",
+    "电势能变化"
+   ],
+   "checkpointTags": [
+    "等势面与电场线的关系（处处垂直）",
+    "等势面的疏密与场强大小",
+    "由等势面判断场强方向、电势高低与做功"
+   ],
+   "source": "2025年人教版高中物理单元卷·第二章 静电场中的能量第9题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M55 45 Q37 120 55 195\"/><path d=\"M105 45 Q87 120 105 195\"/><path d=\"M150 45 Q132 120 150 195\"/><path d=\"M215 45 Q197 120 215 195\"/><path d=\"M260 45 Q242 120 260 195\"/><path d=\"M310 45 Q292 120 310 195\"/><line x1=\"182\" y1=\"45\" x2=\"182\" y2=\"195\"/><circle cx=\"105\" cy=\"120\" r=\"3\" fill=\"#222\"/><text x=\"101\" y=\"112\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"150\" cy=\"120\" r=\"3\" fill=\"#222\"/><text x=\"146\" y=\"112\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"182\" cy=\"120\" r=\"3\" fill=\"#222\"/><text x=\"178\" y=\"112\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"215\" cy=\"120\" r=\"3\" fill=\"#222\"/><text x=\"211\" y=\"112\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D</text><circle cx=\"260\" cy=\"120\" r=\"3\" fill=\"#222\"/><text x=\"256\" y=\"112\" font-size=\"13\" fill=\"#222\" stroke=\"none\">E</text><text x=\"43\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">1V</text><text x=\"93\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">2V</text><text x=\"138\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">3V</text><text x=\"170\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">4V</text><text x=\"203\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">5V</text><text x=\"248\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">6V</text><text x=\"298\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">7V</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">等势线电势自左向右1V至7V</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M55 45 Q37 120 55 195\"/><path d=\"M105 45 Q87 120 105 195\"/><path d=\"M150 45 Q132 120 150 195\"/><path d=\"M215 45 Q197 120 215 195\"/><path d=\"M260 45 Q242 120 260 195\"/><path d=\"M310 45 Q292 120 310 195\"/><line x1=\"182\" y1=\"45\" x2=\"182\" y2=\"195\"/><circle cx=\"105\" cy=\"120\" r=\"3\" fill=\"#222\"/><text x=\"101\" y=\"112\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"150\" cy=\"120\" r=\"3\" fill=\"#222\"/><text x=\"146\" y=\"112\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"182\" cy=\"120\" r=\"3\" fill=\"#222\"/><text x=\"178\" y=\"112\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"215\" cy=\"120\" r=\"3\" fill=\"#222\"/><text x=\"211\" y=\"112\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D</text><circle cx=\"260\" cy=\"120\" r=\"3\" fill=\"#222\"/><text x=\"256\" y=\"112\" font-size=\"13\" fill=\"#222\" stroke=\"none\">E</text><text x=\"43\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">1V</text><text x=\"93\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">2V</text><text x=\"138\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">3V</text><text x=\"170\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">4V</text><text x=\"203\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">5V</text><text x=\"248\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">6V</text><text x=\"298\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">7V</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">等势线电势自左向右1V至7V</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS11-PHYS-BIXIU3-CH2-10",
+   "paperId": "mock-xhs11-phys-bixiu3-ch2",
+   "no": 10,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "如图所示，曲线为一带电粒子仅在电场力作用下通过一个固定正点电荷产生的电场区域时的运动轨迹，a、b、c为这条轨迹上的三个点，且带电粒子在b点所受的电场力方向与速度方向垂直，由此可知下列说法正确的是（　）",
+   "options": [
+    "A. 粒子在a、c两点的加速度大小a_a<a_c",
+    "B. 粒子在a、c两点的加速度大小a_a>a_c",
+    "C. a、c两点的电场强度大小E_a<E_c",
+    "D. a、c两点的电势φ_a>φ_c"
+   ],
+   "answer": "BD",
+   "analysis": "公式先行：E=kQ/r²。由图a点距固定正点电荷比c点近，故E_a>E_c、φ_a>φ_c，粒子加速度a_a>a_c，选BD。自制参考答案。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "点电荷电场",
+    "轨迹分析",
+    "场强与电势比较"
+   ],
+   "checkpointTags": [
+    "点电荷的场强公式 E=kQ/r²",
+    "电场强度与电势的辨析（场强大处电势未必高）",
+    "轨迹、电场线、等势面综合判断题"
+   ],
+   "source": "2025年人教版高中物理单元卷·第二章 静电场中的能量第10题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M90 70 Q210 55 235 105 Q250 160 245 205\"/><circle cx=\"120\" cy=\"66\" r=\"4\" fill=\"#222\"/><circle cx=\"228\" cy=\"92\" r=\"4\" fill=\"#222\"/><circle cx=\"245\" cy=\"200\" r=\"4\" fill=\"#222\"/><text x=\"112\" y=\"88\" font-size=\"13\" fill=\"#222\" stroke=\"none\">a</text><text x=\"205\" y=\"100\" font-size=\"13\" fill=\"#222\" stroke=\"none\">b</text><text x=\"252\" y=\"205\" font-size=\"13\" fill=\"#222\" stroke=\"none\">c</text><circle cx=\"258\" cy=\"62\" r=\"11\" fill=\"none\"/><text x=\"253\" y=\"67\" font-size=\"13\" fill=\"#222\" stroke=\"none\">+</text><line x1=\"228\" y1=\"92\" x2=\"262\" y2=\"118\"/><path d=\"M253.2 116.2 L262 118 L257.9 110.0\"/><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">固定正点电荷在右上方，轨迹a→b→c</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M90 70 Q210 55 235 105 Q250 160 245 205\"/><circle cx=\"120\" cy=\"66\" r=\"4\" fill=\"#222\"/><circle cx=\"228\" cy=\"92\" r=\"4\" fill=\"#222\"/><circle cx=\"245\" cy=\"200\" r=\"4\" fill=\"#222\"/><text x=\"112\" y=\"88\" font-size=\"13\" fill=\"#222\" stroke=\"none\">a</text><text x=\"205\" y=\"100\" font-size=\"13\" fill=\"#222\" stroke=\"none\">b</text><text x=\"252\" y=\"205\" font-size=\"13\" fill=\"#222\" stroke=\"none\">c</text><circle cx=\"258\" cy=\"62\" r=\"11\" fill=\"none\"/><text x=\"253\" y=\"67\" font-size=\"13\" fill=\"#222\" stroke=\"none\">+</text><line x1=\"228\" y1=\"92\" x2=\"262\" y2=\"118\"/><path d=\"M253.2 116.2 L262 118 L257.9 110.0\"/><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">固定正点电荷在右上方，轨迹a→b→c</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS11-PHYS-BIXIU3-CH2-11",
+   "paperId": "mock-xhs11-phys-bixiu3-ch2",
+   "no": 11,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "如图所示，一质量为m、带正电的液滴，在水平向右的匀强电场中运动，运动轨迹在竖直平面内，A、B为其运动轨迹上的两点，已知该液滴在A点的速度大小为v₀，方向与竖直方向的夹角为30°，它运动到B点时速度大小仍为v₀，方向与竖直方向的夹角为60°，则液滴从A运动到B的过程（　）",
+   "options": [
+    "A. 液滴在水平方向和竖直方向的分位移相等",
+    "B. 重力势能增加mv₀²/2",
+    "C. 电势能增加mv₀²/4",
+    "D. 机械能增加mv₀²/4"
+   ],
+   "answer": "AD",
+   "analysis": "水平分速度由v₀sin30°增至v₀sin60°，竖直分速度由v₀cos30°减至v₀cos60°，变化量相等，得水平加速度等于g；平均分速度相等，故水平、竖直分位移相等，A对。竖直位移Δy=(v₀cos30°+v₀cos60°)/2·t，t=(v₀cos30°-v₀cos60°)/g，得mgΔy=mv₀²/4，重力势能增加mv₀²/4，B错；动能不变，电势能减少mv₀²/4，C错；机械能增加量等于电场力做功mv₀²/4，D对。选AD。自制参考答案。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "带电液滴",
+    "复合场运动",
+    "功能关系",
+    "分运动"
+   ],
+   "checkpointTags": [
+    "带电粒子在组合场（重力+电场）中的曲线运动定性分析",
+    "电场力做功与能量转化的综合计算",
+    "电场中的功能关系总结"
+   ],
+   "source": "2025年人教版高中物理单元卷·第二章 静电场中的能量第11题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"50\" y1=\"60\" x2=\"320\" y2=\"60\"/><path d=\"M311.9 63.9 L320 60 L311.9 56.1\"/><line x1=\"50\" y1=\"100\" x2=\"320\" y2=\"100\"/><path d=\"M311.9 103.9 L320 100 L311.9 96.1\"/><line x1=\"50\" y1=\"140\" x2=\"320\" y2=\"140\"/><path d=\"M311.9 143.9 L320 140 L311.9 136.1\"/><line x1=\"50\" y1=\"180\" x2=\"320\" y2=\"180\"/><path d=\"M311.9 183.9 L320 180 L311.9 176.1\"/><circle cx=\"150\" cy=\"165\" r=\"4\" fill=\"#222\"/><circle cx=\"235\" cy=\"85\" r=\"4\" fill=\"#222\"/><text x=\"140\" y=\"190\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"242\" y=\"80\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><line x1=\"150\" y1=\"165\" x2=\"178\" y2=\"118\"/><path d=\"M177.2 127.0 L178 118 L170.5 123.0\"/><line x1=\"235\" y1=\"85\" x2=\"285\" y2=\"60\"/><path d=\"M279.5 67.1 L285 60 L276.0 60.1\"/><text x=\"182\" y=\"115\" font-size=\"13\" fill=\"#222\" stroke=\"none\">v₀ 30°</text><text x=\"255\" y=\"55\" font-size=\"13\" fill=\"#222\" stroke=\"none\">60° v₀</text><line x1=\"150\" y1=\"165\" x2=\"150\" y2=\"110\" stroke-dasharray=\"5 4\"/><line x1=\"235\" y1=\"85\" x2=\"235\" y2=\"40\" stroke-dasharray=\"5 4\"/><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">匀强电场水平向右，液滴由A运动到B</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"50\" y1=\"60\" x2=\"320\" y2=\"60\"/><path d=\"M311.9 63.9 L320 60 L311.9 56.1\"/><line x1=\"50\" y1=\"100\" x2=\"320\" y2=\"100\"/><path d=\"M311.9 103.9 L320 100 L311.9 96.1\"/><line x1=\"50\" y1=\"140\" x2=\"320\" y2=\"140\"/><path d=\"M311.9 143.9 L320 140 L311.9 136.1\"/><line x1=\"50\" y1=\"180\" x2=\"320\" y2=\"180\"/><path d=\"M311.9 183.9 L320 180 L311.9 176.1\"/><circle cx=\"150\" cy=\"165\" r=\"4\" fill=\"#222\"/><circle cx=\"235\" cy=\"85\" r=\"4\" fill=\"#222\"/><text x=\"140\" y=\"190\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"242\" y=\"80\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><line x1=\"150\" y1=\"165\" x2=\"178\" y2=\"118\"/><path d=\"M177.2 127.0 L178 118 L170.5 123.0\"/><line x1=\"235\" y1=\"85\" x2=\"285\" y2=\"60\"/><path d=\"M279.5 67.1 L285 60 L276.0 60.1\"/><text x=\"182\" y=\"115\" font-size=\"13\" fill=\"#222\" stroke=\"none\">v₀ 30°</text><text x=\"255\" y=\"55\" font-size=\"13\" fill=\"#222\" stroke=\"none\">60° v₀</text><line x1=\"150\" y1=\"165\" x2=\"150\" y2=\"110\" stroke-dasharray=\"5 4\"/><line x1=\"235\" y1=\"85\" x2=\"235\" y2=\"40\" stroke-dasharray=\"5 4\"/><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">匀强电场水平向右，液滴由A运动到B</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS11-PHYS-BIXIU3-CH2-12",
+   "paperId": "mock-xhs11-phys-bixiu3-ch2",
+   "no": 12,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "如图所示，一直角三角形acd在竖直平面内，同一竖直面内的a、b两点关于水平边cd对称，点电荷Q₁、Q₂固定在c、d两点上。一质量为m、带负电的小球P在a点处于静止状态，取重力加速度为g，下列说法正确的是（　）（图示：∠acd=60°，∠adc=30°）",
+   "options": [
+    "A. Q₂对P的静电力大小为√3mg/2",
+    "B. Q₁、Q₂的电荷量之比为√3/3",
+    "C. 将P从a点移到b点，电场力做功为零",
+    "D. 将P从a点沿直线移到b点，电势能先增大后减小"
+   ],
+   "answer": "BC",
+   "analysis": "P静止，Q₁、Q₂须带正电。设Q₁、Q₂对P的静电力为F₁、F₂，水平方向F₁cos60°=F₂cos30°，竖直方向F₁sin60°+F₂sin30°=mg，解得F₂=mg/2，A错；ac、ad长度比为1∶√3，由F=kQ|q|/r²得Q₁/Q₂=√3/3，B对；a、b关于cd对称，φ_a=φ_b，电场力做功为零，C对；沿直线a到b电势先升高后降低，负电荷电势能先减小后增大，D错。选BC。自制参考答案。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "直角三角形平衡",
+    "电荷量之比",
+    "对称电势",
+    "电势能变化"
+   ],
+   "checkpointTags": [
+    "库仑力与弹力、重力的综合平衡",
+    "等量电荷连线与中垂线上电势的特点",
+    "静电力做功的特点（与路径无关）"
+   ],
+   "source": "2025年人教版高中物理单元卷·第二章 静电场中的能量第12题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"90\" y1=\"110\" x2=\"300\" y2=\"110\"/><line x1=\"90\" y1=\"110\" x2=\"150\" y2=\"190\"/><line x1=\"150\" y1=\"190\" x2=\"300\" y2=\"110\"/><line x1=\"150\" y1=\"35\" x2=\"150\" y2=\"215\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"110\" r=\"3\" fill=\"#222\"/><circle cx=\"300\" cy=\"110\" r=\"3\" fill=\"#222\"/><circle cx=\"150\" cy=\"190\" r=\"7\" fill=\"#222\"/><circle cx=\"150\" cy=\"55\" r=\"3\" fill=\"#222\"/><text x=\"78\" y=\"105\" font-size=\"13\" fill=\"#222\" stroke=\"none\">c Q₁</text><text x=\"305\" y=\"115\" font-size=\"13\" fill=\"#222\" stroke=\"none\">d Q₂</text><text x=\"158\" y=\"195\" font-size=\"13\" fill=\"#222\" stroke=\"none\">a P</text><text x=\"158\" y=\"52\" font-size=\"13\" fill=\"#222\" stroke=\"none\">b</text><text x=\"105\" y=\"132\" font-size=\"13\" fill=\"#222\" stroke=\"none\">60°</text><text x=\"255\" y=\"132\" font-size=\"13\" fill=\"#222\" stroke=\"none\">30°</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">∠c=60°、∠d=30°，a、b关于cd对称</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"90\" y1=\"110\" x2=\"300\" y2=\"110\"/><line x1=\"90\" y1=\"110\" x2=\"150\" y2=\"190\"/><line x1=\"150\" y1=\"190\" x2=\"300\" y2=\"110\"/><line x1=\"150\" y1=\"35\" x2=\"150\" y2=\"215\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"110\" r=\"3\" fill=\"#222\"/><circle cx=\"300\" cy=\"110\" r=\"3\" fill=\"#222\"/><circle cx=\"150\" cy=\"190\" r=\"7\" fill=\"#222\"/><circle cx=\"150\" cy=\"55\" r=\"3\" fill=\"#222\"/><text x=\"78\" y=\"105\" font-size=\"13\" fill=\"#222\" stroke=\"none\">c Q₁</text><text x=\"305\" y=\"115\" font-size=\"13\" fill=\"#222\" stroke=\"none\">d Q₂</text><text x=\"158\" y=\"195\" font-size=\"13\" fill=\"#222\" stroke=\"none\">a P</text><text x=\"158\" y=\"52\" font-size=\"13\" fill=\"#222\" stroke=\"none\">b</text><text x=\"105\" y=\"132\" font-size=\"13\" fill=\"#222\" stroke=\"none\">60°</text><text x=\"255\" y=\"132\" font-size=\"13\" fill=\"#222\" stroke=\"none\">30°</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">∠c=60°、∠d=30°，a、b关于cd对称</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS11-PHYS-BIXIU3-CH2-13",
+   "paperId": "mock-xhs11-phys-bixiu3-ch2",
+   "no": 13,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "实验",
+   "score": 8,
+   "stem": "在“用传感器观察电容器的充放电过程”实验中，按图1所示连接电路。电源电动势为8.0V，内阻可以忽略。单刀双掷开关S先跟2相接，某时刻开关改接1，一段时间后，把开关再改接2。实验中使用了电流传感器来采集电流随时间的变化情况。（1）如果用欧姆表直接连接待测电容器（未充电）两端，观察到指针的偏转情况是______；A. 偏转角度一直很小 B. 偏转角度一直很大 C. 偏转角度逐渐增大 D. 偏转角度先很大，再逐渐减小（2）电容器充电后，开关S改接2使电容器进行放电，此过程得到的I-t图像如图2所示，如果不改变电路其他参数，只减小电阻R的阻值，则此过程的I-t曲线与坐标轴所围成的面积将______（选填“减小”“不变”或“增大”）。（3）若实验中测得该电容器在整个放电过程中释放的电荷量Q=3.44×10⁻³C，则该电容器的电容为______μF。（4）关于电容器在整个充、放电过程中的q-t图像和U_AB-t图像的大致形状，可能正确的有______（q为电容器极板所带的电荷量，U_AB为A、B两板的电势差；选项图像见图）。",
+   "options": [],
+   "answer": "（1）D；（2）不变；（3）430；（4）AD",
+   "analysis": "公式先行：Q=∫I dt，C=Q/U。（1）欧姆表给电容器充电，初始电流大、指针偏转大，随充电电流减小、偏转逐渐减小，选D。（2）I-t图线与坐标轴所围面积等于放电电荷量，等于充电电荷量，与R无关，不变。（3）C=3.44×10⁻³/8.0=4.3×10⁻⁴F=430μF。（4）充电时q、U_AB增大且斜率减小，放电时减小且斜率绝对值减小，q-t选A、U_AB-t选D。自制参考答案。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "电容器充放电实验",
+    "电流传感器",
+    "I-t图像面积",
+    "电容测量"
+   ],
+   "checkpointTags": [
+    "电容器的结构与充电、放电过程",
+    "电容充放电过程中的电流与电荷量计算",
+    "电容的单位法拉与常用换算"
+   ],
+   "source": "2025年人教版高中物理单元卷·第二章 静电场中的能量第13题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"150\" y1=\"55\" x2=\"150\" y2=\"80\"/><line x1=\"150\" y1=\"80\" x2=\"135\" y2=\"62\"/><text x=\"128\" y=\"52\" font-size=\"13\" fill=\"#222\" stroke=\"none\">2</text><text x=\"160\" y=\"52\" font-size=\"13\" fill=\"#222\" stroke=\"none\">1</text><text x=\"162\" y=\"72\" font-size=\"13\" fill=\"#222\" stroke=\"none\">S</text><line x1=\"150\" y1=\"80\" x2=\"150\" y2=\"105\"/><line x1=\"132\" y1=\"105\" x2=\"168\" y2=\"105\"/><line x1=\"132\" y1=\"115\" x2=\"168\" y2=\"115\"/><text x=\"118\" y=\"112\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><text x=\"172\" y=\"108\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"172\" y=\"122\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><rect x=\"138\" y=\"128\" width=\"24\" height=\"34\"/><text x=\"122\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">R</text><path d=\"M150 162 V190 H70 V80 H128\"/><path d=\"M150 55 H245 V190 H162\"/><line x1=\"245\" y1=\"110\" x2=\"245\" y2=\"140\"/><line x1=\"237\" y1=\"125\" x2=\"253\" y2=\"125\"/><text x=\"255\" y=\"130\" font-size=\"13\" fill=\"#222\" stroke=\"none\">E</text><rect x=\"55\" y=\"95\" width=\"58\" height=\"42\"/><text x=\"60\" y=\"112\" font-size=\"11\" fill=\"#222\" stroke=\"none\">电流</text><text x=\"60\" y=\"128\" font-size=\"11\" fill=\"#222\" stroke=\"none\">传感器</text><text x=\"95\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">图1</text><line x1=\"275\" y1=\"190\" x2=\"275\" y2=\"45\"/><path d=\"M278.9 53.1 L275 45 L271.1 53.1\"/><line x1=\"275\" y1=\"190\" x2=\"350\" y2=\"190\"/><path d=\"M341.9 193.9 L350 190 L341.9 186.1\"/><text x=\"258\" y=\"42\" font-size=\"13\" fill=\"#222\" stroke=\"none\">I/mA</text><text x=\"345\" y=\"208\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t/s</text><text x=\"258\" y=\"75\" font-size=\"13\" fill=\"#222\" stroke=\"none\">2</text><text x=\"258\" y=\"120\" font-size=\"13\" fill=\"#222\" stroke=\"none\">1</text><text x=\"262\" y=\"205\" font-size=\"13\" fill=\"#222\" stroke=\"none\">0</text><text x=\"292\" y=\"208\" font-size=\"13\" fill=\"#222\" stroke=\"none\">2</text><text x=\"318\" y=\"208\" font-size=\"13\" fill=\"#222\" stroke=\"none\">4</text><path d=\"M278 62 Q292 150 330 185\"/><text x=\"305\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">图2</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">图1充放电电路；图2放电I-t图像（I单位mA，t单位s）</text></svg><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"35\" y1=\"95\" x2=\"35\" y2=\"25\"/><path d=\"M38.9 33.1 L35 25 L31.1 33.1\"/><line x1=\"35\" y1=\"95\" x2=\"105\" y2=\"95\"/><path d=\"M96.9 98.9 L105 95 L96.9 91.1\"/><text x=\"28\" y=\"20\" font-size=\"13\" fill=\"#222\" stroke=\"none\">q</text><text x=\"108\" y=\"100\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t</text><text x=\"15\" y=\"45\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><path d=\"M35 95 Q60 40 78 48 Q95 70 102 92\"/><line x1=\"140\" y1=\"95\" x2=\"140\" y2=\"25\"/><path d=\"M143.9 33.1 L140 25 L136.1 33.1\"/><line x1=\"140\" y1=\"95\" x2=\"210\" y2=\"95\"/><path d=\"M201.9 98.9 L210 95 L201.9 91.1\"/><text x=\"133\" y=\"20\" font-size=\"13\" fill=\"#222\" stroke=\"none\">q</text><text x=\"213\" y=\"100\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t</text><text x=\"120\" y=\"45\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><path d=\"M140 95 Q165 88 175 45 Q195 55 207 92\"/><line x1=\"35\" y1=\"200\" x2=\"35\" y2=\"130\"/><path d=\"M38.9 138.1 L35 130 L31.1 138.1\"/><line x1=\"35\" y1=\"200\" x2=\"105\" y2=\"200\"/><path d=\"M96.9 203.9 L105 200 L96.9 196.1\"/><text x=\"20\" y=\"125\" font-size=\"13\" fill=\"#222\" stroke=\"none\">U_AB</text><text x=\"108\" y=\"205\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t</text><text x=\"15\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><path d=\"M35 200 Q65 135 102 198\"/><line x1=\"140\" y1=\"200\" x2=\"140\" y2=\"130\"/><path d=\"M143.9 138.1 L140 130 L136.1 138.1\"/><line x1=\"140\" y1=\"200\" x2=\"210\" y2=\"200\"/><path d=\"M201.9 203.9 L210 200 L201.9 196.1\"/><text x=\"125\" y=\"125\" font-size=\"13\" fill=\"#222\" stroke=\"none\">U_AB</text><text x=\"213\" y=\"205\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t</text><text x=\"120\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D</text><path d=\"M140 200 Q160 140 178 150 Q195 185 207 198\"/><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">第13题（4）选项图像A、B为q-t，C、D为U_AB-t</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"150\" y1=\"55\" x2=\"150\" y2=\"80\"/><line x1=\"150\" y1=\"80\" x2=\"135\" y2=\"62\"/><text x=\"128\" y=\"52\" font-size=\"13\" fill=\"#222\" stroke=\"none\">2</text><text x=\"160\" y=\"52\" font-size=\"13\" fill=\"#222\" stroke=\"none\">1</text><text x=\"162\" y=\"72\" font-size=\"13\" fill=\"#222\" stroke=\"none\">S</text><line x1=\"150\" y1=\"80\" x2=\"150\" y2=\"105\"/><line x1=\"132\" y1=\"105\" x2=\"168\" y2=\"105\"/><line x1=\"132\" y1=\"115\" x2=\"168\" y2=\"115\"/><text x=\"118\" y=\"112\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><text x=\"172\" y=\"108\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"172\" y=\"122\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><rect x=\"138\" y=\"128\" width=\"24\" height=\"34\"/><text x=\"122\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">R</text><path d=\"M150 162 V190 H70 V80 H128\"/><path d=\"M150 55 H245 V190 H162\"/><line x1=\"245\" y1=\"110\" x2=\"245\" y2=\"140\"/><line x1=\"237\" y1=\"125\" x2=\"253\" y2=\"125\"/><text x=\"255\" y=\"130\" font-size=\"13\" fill=\"#222\" stroke=\"none\">E</text><rect x=\"55\" y=\"95\" width=\"58\" height=\"42\"/><text x=\"60\" y=\"112\" font-size=\"11\" fill=\"#222\" stroke=\"none\">电流</text><text x=\"60\" y=\"128\" font-size=\"11\" fill=\"#222\" stroke=\"none\">传感器</text><text x=\"95\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">图1</text><line x1=\"275\" y1=\"190\" x2=\"275\" y2=\"45\"/><path d=\"M278.9 53.1 L275 45 L271.1 53.1\"/><line x1=\"275\" y1=\"190\" x2=\"350\" y2=\"190\"/><path d=\"M341.9 193.9 L350 190 L341.9 186.1\"/><text x=\"258\" y=\"42\" font-size=\"13\" fill=\"#222\" stroke=\"none\">I/mA</text><text x=\"345\" y=\"208\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t/s</text><text x=\"258\" y=\"75\" font-size=\"13\" fill=\"#222\" stroke=\"none\">2</text><text x=\"258\" y=\"120\" font-size=\"13\" fill=\"#222\" stroke=\"none\">1</text><text x=\"262\" y=\"205\" font-size=\"13\" fill=\"#222\" stroke=\"none\">0</text><text x=\"292\" y=\"208\" font-size=\"13\" fill=\"#222\" stroke=\"none\">2</text><text x=\"318\" y=\"208\" font-size=\"13\" fill=\"#222\" stroke=\"none\">4</text><path d=\"M278 62 Q292 150 330 185\"/><text x=\"305\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">图2</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">图1充放电电路；图2放电I-t图像（I单位mA，t单位s）</text></svg><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"35\" y1=\"95\" x2=\"35\" y2=\"25\"/><path d=\"M38.9 33.1 L35 25 L31.1 33.1\"/><line x1=\"35\" y1=\"95\" x2=\"105\" y2=\"95\"/><path d=\"M96.9 98.9 L105 95 L96.9 91.1\"/><text x=\"28\" y=\"20\" font-size=\"13\" fill=\"#222\" stroke=\"none\">q</text><text x=\"108\" y=\"100\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t</text><text x=\"15\" y=\"45\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><path d=\"M35 95 Q60 40 78 48 Q95 70 102 92\"/><line x1=\"140\" y1=\"95\" x2=\"140\" y2=\"25\"/><path d=\"M143.9 33.1 L140 25 L136.1 33.1\"/><line x1=\"140\" y1=\"95\" x2=\"210\" y2=\"95\"/><path d=\"M201.9 98.9 L210 95 L201.9 91.1\"/><text x=\"133\" y=\"20\" font-size=\"13\" fill=\"#222\" stroke=\"none\">q</text><text x=\"213\" y=\"100\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t</text><text x=\"120\" y=\"45\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><path d=\"M140 95 Q165 88 175 45 Q195 55 207 92\"/><line x1=\"35\" y1=\"200\" x2=\"35\" y2=\"130\"/><path d=\"M38.9 138.1 L35 130 L31.1 138.1\"/><line x1=\"35\" y1=\"200\" x2=\"105\" y2=\"200\"/><path d=\"M96.9 203.9 L105 200 L96.9 196.1\"/><text x=\"20\" y=\"125\" font-size=\"13\" fill=\"#222\" stroke=\"none\">U_AB</text><text x=\"108\" y=\"205\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t</text><text x=\"15\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><path d=\"M35 200 Q65 135 102 198\"/><line x1=\"140\" y1=\"200\" x2=\"140\" y2=\"130\"/><path d=\"M143.9 138.1 L140 130 L136.1 138.1\"/><line x1=\"140\" y1=\"200\" x2=\"210\" y2=\"200\"/><path d=\"M201.9 203.9 L210 200 L201.9 196.1\"/><text x=\"125\" y=\"125\" font-size=\"13\" fill=\"#222\" stroke=\"none\">U_AB</text><text x=\"213\" y=\"205\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t</text><text x=\"120\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D</text><path d=\"M140 200 Q160 140 178 150 Q195 185 207 198\"/><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">第13题（4）选项图像A、B为q-t，C、D为U_AB-t</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS11-PHYS-BIXIU3-CH2-14",
+   "paperId": "mock-xhs11-phys-bixiu3-ch2",
+   "no": 14,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 10,
+   "stem": "如图所示的匀强电场中将电荷量q=+1.0×10⁻⁸C的点电荷放在电场中的A点，所受电场力的大小为F=1.0×10⁻⁴N。（1）求电场中A点的电场强度大小；（2）同一电场线上的A点与B点之间距离为2cm，求A、B两点间的电势差。",
+   "options": [],
+   "answer": "（1）1.0×10⁴N/C；（2）200V",
+   "analysis": "公式先行：E=F/q，U_AB=Ed。（1）E=1.0×10⁻⁴/(1.0×10⁻⁸)=1.0×10⁴N/C。（2）U_AB=1.0×10⁴×0.02=200V。自制参考答案。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "场强定义",
+    "匀强电场电势差",
+    "U=Ed"
+   ],
+   "checkpointTags": [
+    "电场强度的定义式 E=F/q 与比值定义法",
+    "公式 U=Ed 的推导"
+   ],
+   "source": "2025年人教版高中物理单元卷·第二章 静电场中的能量第14题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"70\" x2=\"315\" y2=\"70\"/><path d=\"M306.9 73.9 L315 70 L306.9 66.1\"/><line x1=\"60\" y1=\"120\" x2=\"315\" y2=\"120\"/><path d=\"M306.9 123.9 L315 120 L306.9 116.1\"/><line x1=\"60\" y1=\"170\" x2=\"315\" y2=\"170\"/><path d=\"M306.9 173.9 L315 170 L306.9 166.1\"/><circle cx=\"140\" cy=\"120\" r=\"4\" fill=\"#222\"/><circle cx=\"225\" cy=\"120\" r=\"4\" fill=\"#222\"/><text x=\"133\" y=\"145\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"218\" y=\"145\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"318\" y=\"75\" font-size=\"13\" fill=\"#222\" stroke=\"none\">E</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">匀强电场水平向右，A、B在同一电场线上相距2cm</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"70\" x2=\"315\" y2=\"70\"/><path d=\"M306.9 73.9 L315 70 L306.9 66.1\"/><line x1=\"60\" y1=\"120\" x2=\"315\" y2=\"120\"/><path d=\"M306.9 123.9 L315 120 L306.9 116.1\"/><line x1=\"60\" y1=\"170\" x2=\"315\" y2=\"170\"/><path d=\"M306.9 173.9 L315 170 L306.9 166.1\"/><circle cx=\"140\" cy=\"120\" r=\"4\" fill=\"#222\"/><circle cx=\"225\" cy=\"120\" r=\"4\" fill=\"#222\"/><text x=\"133\" y=\"145\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"218\" y=\"145\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"318\" y=\"75\" font-size=\"13\" fill=\"#222\" stroke=\"none\">E</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">匀强电场水平向右，A、B在同一电场线上相距2cm</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS11-PHYS-BIXIU3-CH2-15",
+   "paperId": "mock-xhs11-phys-bixiu3-ch2",
+   "no": 15,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 10,
+   "stem": "如图所示，圆心为O、半径为R的圆形区域内存在一个平行于该区域的匀强电场，MN为圆的一条直径。质量为m、电荷量为+q的粒子从M点以速度v射入电场，速度方向与MN夹角θ=45°，一段时间后粒子运动到N点，速度大小也为v，不计粒子重力，规定M点电势为零。求：（1）匀强电场的场强大小；（2）粒子电势能的最大值；（3）仅改变粒子速度大小，当粒子离开圆形区域的电势能最小时，粒子射入电场的速度大小。",
+   "options": [],
+   "answer": "（1）mv²/(2qR)；（2）mv²/4；（3）v/2",
+   "analysis": "沿MN方向与垂直MN方向分解。粒子由M到N动能不变，电场力做功为零，场强垂直于MN；沿MN分速度v/√2不变，运动时间t=2R/(v/√2)=2√2R/v；垂直MN分速度由v/√2变为-v/√2，加速度a=√2v/t=v²/(2R)，由qE=ma得E=mv²/(2qR)。（2）垂直MN方向最大位移为R/2（在MN中点处），电势能最大值qE·R/2=mv²/4。（3）离开圆形区域电势能最小时，出口为圆上垂直MN方向电势最低点（距M沿MN方向R、垂直方向-R处）；设入射速度u，由R=(u/√2)t、-R=(u/√2)t-(1/2)at²解得u=v/2。自制参考答案。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "圆形区域匀强电场",
+    "类抛体运动",
+    "电势能最大值",
+    "出口极值"
+   ],
+   "checkpointTags": [
+    "类平抛运动的分解方法",
+    "带电粒子在电场中运动的能量问题",
+    "偏转问题的临界条件（恰穿出/恰打板）"
+   ],
+   "source": "2025年人教版高中物理单元卷·第二章 静电场中的能量第15题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><circle cx=\"185\" cy=\"120\" r=\"82\" stroke-dasharray=\"5 4\"/><line x1=\"122\" y1=\"62\" x2=\"248\" y2=\"178\" stroke-dasharray=\"5 4\"/><circle cx=\"185\" cy=\"120\" r=\"3\" fill=\"#222\"/><text x=\"192\" y=\"125\" font-size=\"13\" fill=\"#222\" stroke=\"none\">O</text><circle cx=\"122\" cy=\"62\" r=\"3\" fill=\"#222\"/><circle cx=\"248\" cy=\"178\" r=\"3\" fill=\"#222\"/><text x=\"100\" y=\"58\" font-size=\"13\" fill=\"#222\" stroke=\"none\">M</text><text x=\"252\" y=\"192\" font-size=\"13\" fill=\"#222\" stroke=\"none\">N</text><line x1=\"122\" y1=\"62\" x2=\"185\" y2=\"45\"/><path d=\"M178.2 50.9 L185 45 L176.2 43.3\"/><text x=\"188\" y=\"42\" font-size=\"13\" fill=\"#222\" stroke=\"none\">v</text><text x=\"140\" y=\"72\" font-size=\"13\" fill=\"#222\" stroke=\"none\">θ=45°</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">圆形区域半径R，MN为直径，粒子由M射入</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><circle cx=\"185\" cy=\"120\" r=\"82\" stroke-dasharray=\"5 4\"/><line x1=\"122\" y1=\"62\" x2=\"248\" y2=\"178\" stroke-dasharray=\"5 4\"/><circle cx=\"185\" cy=\"120\" r=\"3\" fill=\"#222\"/><text x=\"192\" y=\"125\" font-size=\"13\" fill=\"#222\" stroke=\"none\">O</text><circle cx=\"122\" cy=\"62\" r=\"3\" fill=\"#222\"/><circle cx=\"248\" cy=\"178\" r=\"3\" fill=\"#222\"/><text x=\"100\" y=\"58\" font-size=\"13\" fill=\"#222\" stroke=\"none\">M</text><text x=\"252\" y=\"192\" font-size=\"13\" fill=\"#222\" stroke=\"none\">N</text><line x1=\"122\" y1=\"62\" x2=\"185\" y2=\"45\"/><path d=\"M178.2 50.9 L185 45 L176.2 43.3\"/><text x=\"188\" y=\"42\" font-size=\"13\" fill=\"#222\" stroke=\"none\">v</text><text x=\"140\" y=\"72\" font-size=\"13\" fill=\"#222\" stroke=\"none\">θ=45°</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">圆形区域半径R，MN为直径，粒子由M射入</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS11-PHYS-BIXIU3-CH2-16",
+   "paperId": "mock-xhs11-phys-bixiu3-ch2",
+   "no": 16,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "如图所示，两平行金属板A、B长L=8cm，两板间距离d=8cm，A板比B板电势高400V，一带正电的粒子电荷量q=10⁻¹⁰C，质量m=10⁻²⁰kg，沿两板中心线RO以初速度v₀=2×10⁶m/s飞入平行金属板，粒子飞出平行板电场后经过界面MN、PS间的无电场区域后，进入固定在O点的点电荷Q形成的电场区域，（设界面PS右边点电荷的电场分布不受界面的影响），已知两界面MN、PS相距为x₀=12cm，D是中心线RO与界面PS的交点，粒子穿过界面PS后的运动过程中速率保持不变，最后打在放置于中心线上的荧光屏bc上E点。（E点未画出，静电力常数k=9.0×10⁹N·m²/C²，粒子重力忽略不计）（1）求粒子到达PS界面时离D点多远？（2）确定点电荷Q的电性并求其电荷量的大小。（结果保留三位有效数字）（3）求出粒子从进入平行板电场到E点运动的总时间。",
+   "options": [],
+   "answer": "（1）16cm（在D点下方）；（2）Q带负电，|Q|=2.01×10⁻⁸C；（3）2.88×10⁻⁷s",
+   "analysis": "板间场强E=400/0.08=5000N/C，加速度a=qE/m=5×10¹³m/s²，板间时间t₁=L/v₀=4×10⁻⁸s，偏转量y₁=(1/2)at₁²=4cm，竖直分速度v_y=at₁=2×10⁶m/s=v₀；无场区时间t₂=x₀/v₀=6×10⁻⁸s，下落y₂=v_y t₂=12cm。（1）到达PS时离D点y₁+y₂=16cm。（2）速率不变说明粒子在Q的电场中做匀速圆周运动，Q带负电提供向心力；入射速度与水平成45°且与半径垂直，得OD=16cm，半径r=16√2cm，速度v=√2v₀，由k|Q|q/r²=mv²/r得|Q|=2.01×10⁻⁸C。（3）圆周运动转过135°，t₃=(3π/4)r/v=1.88×10⁻⁷s，总时间t₁+t₂+t₃=2.88×10⁻⁷s。自制参考答案。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "带电粒子偏转",
+    "无场区漂移",
+    "点电荷圆周运动",
+    "荧光屏"
+   ],
+   "checkpointTags": [
+    "类平抛运动的分解方法",
+    "偏转角 tanθ=qUL/(mdv₀²) 与速度反向延长线过水平位移中点",
+    "穿出电场后打在荧光屏上的侧移计算"
+   ],
+   "source": "2025年人教版高中物理单元卷·第二章 静电场中的能量第16题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"45\" y1=\"75\" x2=\"125\" y2=\"75\"/><line x1=\"45\" y1=\"125\" x2=\"125\" y2=\"125\"/><text x=\"30\" y=\"80\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"30\" y=\"130\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><line x1=\"125\" y1=\"60\" x2=\"125\" y2=\"140\" stroke-dasharray=\"5 4\"/><text x=\"128\" y=\"58\" font-size=\"13\" fill=\"#222\" stroke=\"none\">M</text><text x=\"128\" y=\"152\" font-size=\"13\" fill=\"#222\" stroke=\"none\">N</text><line x1=\"55\" y1=\"100\" x2=\"95\" y2=\"100\"/><path d=\"M86.9 103.9 L95 100 L86.9 96.1\"/><text x=\"70\" y=\"92\" font-size=\"13\" fill=\"#222\" stroke=\"none\">v₀</text><text x=\"52\" y=\"112\" font-size=\"13\" fill=\"#222\" stroke=\"none\">R</text><line x1=\"125\" y1=\"100\" x2=\"330\" y2=\"100\" stroke-dasharray=\"5 4\"/><line x1=\"215\" y1=\"35\" x2=\"215\" y2=\"175\" stroke-dasharray=\"5 4\"/><text x=\"208\" y=\"30\" font-size=\"13\" fill=\"#222\" stroke=\"none\">P</text><text x=\"208\" y=\"192\" font-size=\"13\" fill=\"#222\" stroke=\"none\">S</text><text x=\"218\" y=\"115\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D</text><circle cx=\"275\" cy=\"100\" r=\"3\" fill=\"#222\"/><text x=\"268\" y=\"120\" font-size=\"13\" fill=\"#222\" stroke=\"none\">O</text><line x1=\"282\" y1=\"96\" x2=\"335\" y2=\"96\"/><line x1=\"285\" y1=\"96\" x2=\"292\" y2=\"87\"/><line x1=\"295\" y1=\"96\" x2=\"302\" y2=\"87\"/><line x1=\"305\" y1=\"96\" x2=\"312\" y2=\"87\"/><line x1=\"315\" y1=\"96\" x2=\"322\" y2=\"87\"/><line x1=\"325\" y1=\"96\" x2=\"332\" y2=\"87\"/><text x=\"282\" y=\"88\" font-size=\"13\" fill=\"#222\" stroke=\"none\">b</text><text x=\"338\" y=\"100\" font-size=\"13\" fill=\"#222\" stroke=\"none\">c</text><line x1=\"125\" y1=\"145\" x2=\"215\" y2=\"145\"/><text x=\"158\" y=\"165\" font-size=\"13\" fill=\"#222\" stroke=\"none\">12cm</text><line x1=\"45\" y1=\"140\" x2=\"125\" y2=\"140\"/><text x=\"75\" y=\"158\" font-size=\"13\" fill=\"#222\" stroke=\"none\">L</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">A、B板长L，MN与PS相距12cm，荧光屏bc在中心线上</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"45\" y1=\"75\" x2=\"125\" y2=\"75\"/><line x1=\"45\" y1=\"125\" x2=\"125\" y2=\"125\"/><text x=\"30\" y=\"80\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"30\" y=\"130\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><line x1=\"125\" y1=\"60\" x2=\"125\" y2=\"140\" stroke-dasharray=\"5 4\"/><text x=\"128\" y=\"58\" font-size=\"13\" fill=\"#222\" stroke=\"none\">M</text><text x=\"128\" y=\"152\" font-size=\"13\" fill=\"#222\" stroke=\"none\">N</text><line x1=\"55\" y1=\"100\" x2=\"95\" y2=\"100\"/><path d=\"M86.9 103.9 L95 100 L86.9 96.1\"/><text x=\"70\" y=\"92\" font-size=\"13\" fill=\"#222\" stroke=\"none\">v₀</text><text x=\"52\" y=\"112\" font-size=\"13\" fill=\"#222\" stroke=\"none\">R</text><line x1=\"125\" y1=\"100\" x2=\"330\" y2=\"100\" stroke-dasharray=\"5 4\"/><line x1=\"215\" y1=\"35\" x2=\"215\" y2=\"175\" stroke-dasharray=\"5 4\"/><text x=\"208\" y=\"30\" font-size=\"13\" fill=\"#222\" stroke=\"none\">P</text><text x=\"208\" y=\"192\" font-size=\"13\" fill=\"#222\" stroke=\"none\">S</text><text x=\"218\" y=\"115\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D</text><circle cx=\"275\" cy=\"100\" r=\"3\" fill=\"#222\"/><text x=\"268\" y=\"120\" font-size=\"13\" fill=\"#222\" stroke=\"none\">O</text><line x1=\"282\" y1=\"96\" x2=\"335\" y2=\"96\"/><line x1=\"285\" y1=\"96\" x2=\"292\" y2=\"87\"/><line x1=\"295\" y1=\"96\" x2=\"302\" y2=\"87\"/><line x1=\"305\" y1=\"96\" x2=\"312\" y2=\"87\"/><line x1=\"315\" y1=\"96\" x2=\"322\" y2=\"87\"/><line x1=\"325\" y1=\"96\" x2=\"332\" y2=\"87\"/><text x=\"282\" y=\"88\" font-size=\"13\" fill=\"#222\" stroke=\"none\">b</text><text x=\"338\" y=\"100\" font-size=\"13\" fill=\"#222\" stroke=\"none\">c</text><line x1=\"125\" y1=\"145\" x2=\"215\" y2=\"145\"/><text x=\"158\" y=\"165\" font-size=\"13\" fill=\"#222\" stroke=\"none\">12cm</text><line x1=\"45\" y1=\"140\" x2=\"125\" y2=\"140\"/><text x=\"75\" y=\"158\" font-size=\"13\" fill=\"#222\" stroke=\"none\">L</text><text x=\"10\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">A、B板长L，MN与PS相距12cm，荧光屏bc在中心线上</text></svg>"
+  }
+ ]
+}

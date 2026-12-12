@@ -1,5 +1,5 @@
 {
- "batch": "v9.82工作包合入（2026-12-12，Victoria明确同意）新增18套/89题（英语34、化学20、生物13、数学12、物理10；终查重剔除3题，checkpointTags命中2503考点原文，图示闸门missing=0）；累计742套、结构化735套/10998题，距25000差14002道。三镜像已同步。语文/地理零新增。",
+ "batch": "小红书第11批OCR入库（2026-12-12）新增17套（15篇帖，英语阅读拆3套）/228题（生物28、化学78、物理52、数学56、英语14；双验闸门：独立复算+原答案对照，不一致/印刷错误/双解跳过明示，无答案自制参考答案，图依赖题figure_audit --gate通过）；逐张OCR+逐题多标签。累计759套、结构化752套/11226题，距25000差13774道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -22820,38 +22820,565 @@
    "title": "物理第十章 电势与电势差",
    "totalScore": 30,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "英语读后续写·个人成长专项（小红书图片套卷3张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 30,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs11-eng-continuation-vase",
+   "note": "小红书公开帖OCR入库第11批（3图含范文）；入库1篇；1题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "英语读后续写·个人成长专项（小红书图片套卷3张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（读后续写·个人成长）",
+   "questionCount": 1,
+   "structure": {
+    "objective": 0,
+    "subjective": 1
+   },
+   "structuredFile": "mock-xhs11-eng-continuation-vase.json",
+   "subject": "英语",
+   "title": "英语读后续写·个人成长专项",
+   "totalScore": 25,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "英语阅读理解AI陪伴专项（小红书图片套卷4张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 10,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs11-eng-reading-ai-friend",
+   "note": "小红书公开帖OCR入库第11批（阅读3篇之一，答案CBAC双验4/4）；入库4题；4题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "英语阅读理解AI陪伴专项（小红书图片套卷4张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（阅读理解C篇·AI陪伴）",
+   "questionCount": 4,
+   "structure": {
+    "objective": 4,
+    "subjective": 0
+   },
+   "structuredFile": "mock-xhs11-eng-reading-ai-friend.json",
+   "subject": "英语",
+   "title": "英语阅读理解AI陪伴专项",
+   "totalScore": 10,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "英语阅读理解艺术中的重复专项（小红书图片套卷4张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 10,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs11-eng-reading-repetition",
+   "note": "小红书公开帖OCR入库第11批（阅读3篇之一，答案CCAA双验4/4）；入库4题；4题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "英语阅读理解艺术中的重复专项（小红书图片套卷4张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "江苏南通（2026届高三9月调研测试·阅读C篇）",
+   "questionCount": 4,
+   "structure": {
+    "objective": 4,
+    "subjective": 0
+   },
+   "structuredFile": "mock-xhs11-eng-reading-repetition.json",
+   "subject": "英语",
+   "title": "英语阅读理解艺术中的重复专项",
+   "totalScore": 10,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "英语阅读理解狗的玩具分类专项（小红书图片套卷4张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 10,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs11-eng-reading-dogs",
+   "note": "小红书公开帖OCR入库第11批（阅读3篇之一，答案CBDA双验4/4）；入库4题；4题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "英语阅读理解狗的玩具分类专项（小红书图片套卷4张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（阅读理解C篇·狗的玩具分类）",
+   "questionCount": 4,
+   "structure": {
+    "objective": 4,
+    "subjective": 0
+   },
+   "structuredFile": "mock-xhs11-eng-reading-dogs.json",
+   "subject": "英语",
+   "title": "英语阅读理解狗的玩具分类专项",
+   "totalScore": 10,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "英语读后续写福州一检专项（小红书图片套卷6张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 30,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs11-eng-continuation-fuzhou",
+   "note": "小红书公开帖OCR入库第11批（6图含范文）；入库1篇；1题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "英语读后续写福州一检专项（小红书图片套卷6张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "福建福州（2027届高三一检·读后续写）",
+   "questionCount": 1,
+   "structure": {
+    "objective": 0,
+    "subjective": 1
+   },
+   "structuredFile": "mock-xhs11-eng-continuation-fuzhou.json",
+   "subject": "英语",
+   "title": "英语读后续写福州一检专项",
+   "totalScore": 25,
+   "year": 2027
+  },
+  {
+   "answerFile": {
+    "filename": "化学必修二期末卷（小红书图片套卷7张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs11-chem-bixiu2-final",
+   "note": "小红书公开帖OCR入库第11批（7图答案不全）；入库17题，缺失答案自制；17题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "化学必修二期末卷（小红书图片套卷7张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（高一化学必修二期末卷）",
+   "questionCount": 17,
+   "structure": {
+    "objective": 13,
+    "subjective": 4
+   },
+   "structuredFile": "mock-xhs11-chem-bixiu2-final.json",
+   "subject": "化学",
+   "title": "化学必修二期末卷",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "化学必修二第八章卷（小红书图片套卷11张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs11-chem-bixiu2-ch8",
+   "note": "小红书公开帖OCR入库第11批（11图无答案）；入库43题自制参考答案，双解1题跳过；43题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "化学必修二第八章卷（小红书图片套卷11张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（人教版必修二第八章单元卷）",
+   "questionCount": 43,
+   "structure": {
+    "objective": 36,
+    "subjective": 7
+   },
+   "structuredFile": "mock-xhs11-chem-bixiu2-ch8.json",
+   "subject": "化学",
+   "title": "化学必修二第八章卷",
+   "totalScore": 98,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "化学有机化合物基础卷（小红书图片套卷6张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs11-chem-organic-basic",
+   "note": "小红书公开帖OCR入库第11批（6图倒序无答案）；入库18题自制参考答案，双解1题跳过；18题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "化学有机化合物基础卷（小红书图片套卷6张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（有机化合物基础练习卷）",
+   "questionCount": 18,
+   "structure": {
+    "objective": 14,
+    "subjective": 4
+   },
+   "structuredFile": "mock-xhs11-chem-organic-basic.json",
+   "subject": "化学",
+   "title": "化学有机化合物基础卷",
+   "totalScore": 96,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "生物必修二第四章卷（小红书图片套卷4张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs11-bio-bixiu2-ch4",
+   "note": "小红书公开帖OCR入库第11批（4图倒序无答案）；入库11题自制参考答案，双解1题跳过；11题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "生物必修二第四章卷（小红书图片套卷4张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 11,
+   "structure": {
+    "objective": 9,
+    "subjective": 2
+   },
+   "structuredFile": "mock-xhs11-bio-bixiu2-ch4.json",
+   "subject": "生物",
+   "title": "生物必修二第四章卷",
+   "totalScore": 40,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "生物选必一第三章节选卷（小红书图片套卷4张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs11-bio-xuanbi1-ch3",
+   "note": "小红书公开帖OCR入库第11批（4图倒序节选页无答案）；入库7题自制参考答案，截断题跳过明示；7题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "生物选必一第三章节选卷（小红书图片套卷4张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 7,
+   "structure": {
+    "objective": 7,
+    "subjective": 0
+   },
+   "structuredFile": "mock-xhs11-bio-xuanbi1-ch3.json",
+   "subject": "生物",
+   "title": "生物选必一第三章节选卷",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "生物选必一第四章节选卷（小红书图片套卷4张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs11-bio-xuanbi1-ch4",
+   "note": "小红书公开帖OCR入库第11批（4图倒序节选页无答案）；入库10题自制参考答案，截断题跳过明示；10题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "生物选必一第四章节选卷（小红书图片套卷4张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 10,
+   "structure": {
+    "objective": 10,
+    "subjective": 0
+   },
+   "structuredFile": "mock-xhs11-bio-xuanbi1-ch4.json",
+   "subject": "生物",
+   "title": "生物选必一第四章节选卷",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "数学高二滚动卷（小红书图片套卷6张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs11-math-rolling",
+   "note": "小红书公开帖OCR入库第11批（PDF+5图倒序含解析）；入库19题双验一致；19题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "数学高二滚动卷（小红书图片套卷6张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-xhs11-math-rolling.json",
+   "subject": "数学",
+   "title": "数学高二滚动卷",
+   "totalScore": 150,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修二期末卷（小红书图片套卷6张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs11-math-bixiu2",
+   "note": "小红书公开帖OCR入库第11批（DOCX+5图倒序无答案）；入库16题自制参考答案，印刷错误2题跳过；16题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "数学必修二期末卷（小红书图片套卷6张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 16,
+   "structure": {
+    "objective": 9,
+    "subjective": 7
+   },
+   "structuredFile": "mock-xhs11-math-bixiu2.json",
+   "subject": "数学",
+   "title": "数学必修二期末卷",
+   "totalScore": 150,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "数学圆锥曲线章末卷（小红书图片套卷8张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs11-math-conic",
+   "note": "小红书公开帖OCR入库第11批（8图倒序解析不全）；入库21题，印刷错误1题跳过；21题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "数学圆锥曲线章末卷（小红书图片套卷8张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 21,
+   "structure": {
+    "objective": 12,
+    "subjective": 9
+   },
+   "structuredFile": "mock-xhs11-math-conic.json",
+   "subject": "数学",
+   "title": "数学圆锥曲线章末卷",
+   "totalScore": 150,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "物理必修三第一章卷（小红书图片套卷6张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs11-phys-bixiu3-ch1",
+   "note": "小红书公开帖OCR入库第11批（6图倒序无答案）；入库14题自制参考答案，双解1题跳过；14题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "物理必修三第一章卷（小红书图片套卷6张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 14,
+   "structure": {
+    "objective": 11,
+    "subjective": 3
+   },
+   "structuredFile": "mock-xhs11-phys-bixiu3-ch1.json",
+   "subject": "物理",
+   "title": "物理必修三第一章卷",
+   "totalScore": 95,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "物理必修三第二章卷（小红书图片套卷7张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs11-phys-bixiu3-ch2",
+   "note": "小红书公开帖OCR入库第11批（7图无答案）；入库15题自制参考答案，无正确选项1题跳过；15题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "物理必修三第二章卷（小红书图片套卷7张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 15,
+   "structure": {
+    "objective": 11,
+    "subjective": 4
+   },
+   "structuredFile": "mock-xhs11-phys-bixiu3-ch2.json",
+   "subject": "物理",
+   "title": "物理必修三第二章卷",
+   "totalScore": 95,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "物理选必三第二章B卷（小红书图片套卷8张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs11-phys-xuanbi3-ch2b",
+   "note": "小红书公开帖OCR入库第11批（8图无答案）；入库23题自制参考答案；23题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "物理选必三第二章B卷（小红书图片套卷8张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 23,
+   "structure": {
+    "objective": 16,
+    "subjective": 7
+   },
+   "structuredFile": "mock-xhs11-phys-xuanbi3-ch2b.json",
+   "subject": "物理",
+   "title": "物理选必三第二章B卷",
+   "totalScore": 100,
+   "year": 2025
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 147,
-   "structured": 1835
+   "papers": 150,
+   "structured": 1913
   },
   "数学": {
-   "papers": 158,
-   "structured": 2033
+   "papers": 161,
+   "structured": 2089
   },
   "物理": {
-   "papers": 108,
-   "structured": 1293
+   "papers": 111,
+   "structured": 1345
   },
   "生物": {
-   "papers": 139,
-   "structured": 1872
+   "papers": 142,
+   "structured": 1900
   },
   "英语": {
-   "papers": 190,
-   "structured": 3965
+   "papers": 195,
+   "structured": 3979
   }
  },
  "scope": "2022-2026年全国各地高中模拟试卷，5科（数英物化生），高一至高三",
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 742,
-  "searchIndexEntries": 635,
-  "structuredPapers": 735,
-  "structuredQuestions": 10998
+  "papers": 759,
+  "searchIndexEntries": 652,
+  "structuredPapers": 752,
+  "structuredQuestions": 11226
  },
  "updatedAt": "2026-12-12",
  "version": 88
