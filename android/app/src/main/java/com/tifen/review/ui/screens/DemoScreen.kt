@@ -11,6 +11,8 @@ import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.gestures.detectDragGestures
 import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -18,10 +20,12 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
@@ -183,7 +187,8 @@ private fun builtinDemos(): List<DemoModel> = listOf(
             DemoParam("v0", "初速度 v₀ (m/s)", 1.0, 20.0, 1.0, 10.0),
             DemoParam("h", "抛出高度 h (m)", 1.0, 20.0, 1.0, 10.0),
             DemoParam("g", "重力加速度 g", 1.0, 20.0, 0.5, 10.0)
-        )
+        ),
+        aliases = listOf("builtin-projectile", "平抛", "平抛运动", "抛体运动")
     )
 )
 
@@ -195,17 +200,35 @@ fun DemoScreen() {
     var query by remember { mutableStateOf("") }
     var subjectFilter by remember { mutableStateOf("全部") }
     var expandedId by remember { mutableStateOf<String?>(null) }
+    var expandedTabId by remember { mutableStateOf<String?>(null) }
     val all = remember { Repo.demos + builtinDemos() }
+    // B8 别名搜索：旧名/id 精确命中宿主页签优先排序，展开直达页签
+    fun matchedTab(m: DemoModel, q: String): com.tifen.review.data.DemoTab? {
+        if (q.isBlank()) return null
+        return m.data.tabs.firstOrNull { q in it.aliases }
+            ?: m.data.tabs.firstOrNull { t -> t.aliases.any { it.contains(q) } }
+    }
+    fun matchScore(m: DemoModel, q: String): Int? = when {
+        m.name == q || m.id == q -> 0
+        m.data.tabs.any { q in it.aliases } -> 1
+        q in m.aliases -> 2
+        matchedTab(m, q) != null -> 3
+        m.aliases.any { it.contains(q) } || m.id.contains(q) -> 4
+        m.name.contains(q) -> 5
+        m.kw.contains(q) || m.desc.contains(q) -> 6
+        else -> null
+    }
     val filtered = remember(query, subjectFilter) {
-        all.filter { m ->
-            (subjectFilter == "全部" || m.subject == subjectFilter) &&
-                (query.isBlank() || m.name.contains(query) || m.kw.contains(query) || m.desc.contains(query))
-        }
+        val q = query.trim()
+        val base = all.filter { subjectFilter == "全部" || it.subject == subjectFilter }
+        if (q.isBlank()) base
+        else base.mapNotNull { m -> matchScore(m, q)?.let { m to it } }
+            .sortedBy { it.second }.map { it.first }
     }
     Column(Modifier.fillMaxSize()) {
         ScreenTitle("图形演示")
         Text(
-            "数据包模型 ${Repo.demos.size} 个 + 内置仿真 3 个（平抛 / 弹性碰撞 / 原电池，数据包无此三项故代码内建）。点一行，在该行下方展开。",
+            "数据包模型 ${Repo.demos.size} 个 + 内置仿真 1 个（平抛）。旧模型名可搜别名直达宿主页签。点一行，在该行下方展开。",
             style = MaterialTheme.typography.bodySmall,
             modifier = Modifier.padding(horizontal = 16.dp)
         )
@@ -230,16 +253,28 @@ fun DemoScreen() {
             items(filtered, key = { it.id }) { model ->
                 Card(
                     Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 6.dp)
-                        .clickable { expandedId = if (expandedId == model.id) null else model.id },
+                        .clickable {
+                            if (expandedId == model.id) {
+                                expandedId = null; expandedTabId = null
+                            } else {
+                                expandedId = model.id
+                                expandedTabId = matchedTab(model, query.trim())?.tabId
+                            }
+                        },
                     colors = glassCardColors(),
                     border = glassCardBorder()
                 ) {
                     Column(Modifier.padding(12.dp)) {
                         Text(model.name, style = MaterialTheme.typography.titleMedium)
                         Text("${subjectName(model.subject)} · ${model.grade} · ${model.desc}", style = MaterialTheme.typography.bodySmall)
+                        matchedTab(model, query.trim())?.let { tab ->
+                            Text("「${query.trim()}」→ ${model.name} · ${tab.label}",
+                                 style = MaterialTheme.typography.bodySmall,
+                                 color = MaterialTheme.colorScheme.primary)
+                        }
                         if (expandedId == model.id) {
                             Spacer(Modifier.height(8.dp))
-                            DemoDetail(model)
+                            DemoDetail(model, expandedTabId)
                         }
                     }
                 }
@@ -253,10 +288,16 @@ fun DemoScreen() {
 // 详情：参数滑杆 + 动态画布（按 kind 分发）
 // =====================================================================
 @Composable
-private fun DemoDetail(model: DemoModel) {
+private fun DemoDetail(model: DemoModel, initialTabId: String? = null) {
     val params = remember(model.id) { mutableStateMapOf<String, Double>() }
+    var activeTabId by remember(model.id) { mutableStateOf<String?>(null) }
     if (params.isEmpty()) {
         model.params.forEach { params[it.k] = it.def }
+        // B8 深链页签：打开即预置参数并高亮
+        model.data.tabs.firstOrNull { it.tabId == initialTabId }?.let { tab ->
+            tab.presetParams.forEach { (k, v) -> params[k] = v }
+            activeTabId = tab.tabId
+        }
     }
     // v9.2 通用交互：播放/暂停 + 进程滑杆（与参数滑杆并列，每个模型 ≥2 个控件）
     var playing by remember(model.id) { mutableStateOf(false) }
@@ -276,62 +317,178 @@ private fun DemoDetail(model: DemoModel) {
         LatexText(model.formula, style = MaterialTheme.typography.bodyMedium)
         Text(model.point, style = MaterialTheme.typography.bodySmall)
         Spacer(Modifier.height(8.dp))
-        model.params.forEach { p ->
-            val v = params[p.k] ?: p.def
-            Text("${p.label}：${formatNum(v)}", style = MaterialTheme.typography.bodyMedium)
-            Slider(
-                value = v.toFloat(),
-                onValueChange = {
-                    params[p.k] = it.toDouble()
-                    // 滑杆联动：prog 参数滑杆与进程滑杆单数据源
-                    if (p.k == "prog") progress = (it / 100f).coerceIn(0f, 1f)
-                },
-                valueRange = p.min.toFloat()..p.max.toFloat(),
-                steps = if (p.step > 0) ((p.max - p.min) / p.step - 1).toInt().coerceAtLeast(0) else 0,
-                modifier = Modifier.fillMaxWidth().height(44.dp)
-            )
-        }
-        // v9.2 播放控制
-        Row {
-            Button(onClick = {
-                    if (!playing && progress >= 0.999f) progress = 0f
-                    playing = !playing
-                }, modifier = Modifier.height(44.dp)) {
-                Text(if (playing) "⏸ 暂停" else "▶ 播放")
-            }
-            Column(Modifier.weight(1f).padding(start = 12.dp)) {
-                Text("进程：${(progress * 100f).toInt()}%", style = MaterialTheme.typography.bodyMedium)
+        // B0 统一外壳（INVENTORY §1.1，与 iOS 同构）：真 3D 视口（左/上）+
+        // 参数面板（宽屏右侧 300dp / 窄屏底部：模型名·考点 / 参数滑杆 / 实时读数 /
+        // 步骤页签 / 播放坞），拖参数时模型始终可见。非真 3D 保持原布局。
+        @Composable
+        fun ParamSliders() {
+            model.params.forEach { p ->
+                val v = params[p.k] ?: p.def
+                Text("${p.label}：${formatNum(v)}", style = MaterialTheme.typography.bodyMedium)
                 Slider(
-                    value = progress,
+                    value = v.toFloat(),
                     onValueChange = {
-                        progress = it
-                        if (model.params.any { pp -> pp.k == "prog" }) {
-                            params["prog"] = (progress * 100f).toDouble()
-                        }
+                        params[p.k] = it.toDouble()
+                        if (p.k == "prog") progress = (it / 100f).coerceIn(0f, 1f)
                     },
+                    valueRange = p.min.toFloat()..p.max.toFloat(),
+                    steps = if (p.step > 0) ((p.max - p.min) / p.step - 1).toInt().coerceAtLeast(0) else 0,
                     modifier = Modifier.fillMaxWidth().height(44.dp)
                 )
             }
         }
-        // v9.3 Lane D 真 3D：engine == "scenekit" 的模型走 OpenGL ES 自绘；
-        // 旧模型继续走 2D Canvas（LabSceneCanvas + 按 kind 分发的 Canvas）。
-        if (model.engine == "scenekit") {
-            True3DDisplayBar(
-                flags = displayFlags,
-                onFlagsChange = { displayFlags = it },
-                onResetCamera = { cameraResetNonce++ }
-            )
-            True3DView(model, params, progress, playing, flags = displayFlags, resetNonce = cameraResetNonce)
-            // v94-groove：圆槽专属控制（初速度预设 + 分阶段跳转）
-            if (model.data.scene == "groove3d") {
-                GrooveStageControls(
-                    model, params, progress,
-                    onProgress = { progress = it }, onPlaying = { playing = it }
+        @Composable
+        fun PlaybackDock() {
+            Row {
+                Button(onClick = {
+                        if (!playing && progress >= 0.999f) progress = 0f
+                        playing = !playing
+                    }, modifier = Modifier.height(44.dp)) {
+                    Text(if (playing) "⏸ 暂停" else "▶ 播放")
+                }
+                Column(Modifier.weight(1f).padding(start = 12.dp)) {
+                    Text("进程：${(progress * 100f).toInt()}%", style = MaterialTheme.typography.bodyMedium)
+                    Slider(
+                        value = progress,
+                        onValueChange = {
+                            progress = it
+                            if (model.params.any { pp -> pp.k == "prog" }) {
+                                params["prog"] = (progress * 100f).toDouble()
+                            }
+                        },
+                        modifier = Modifier.fillMaxWidth().height(44.dp)
+                    )
+                }
+            }
+        }
+        @Composable
+        fun StepTabs() {
+            val steps = model.data.steps
+            if (steps.isEmpty() || model.data.scene == "groove3d") return
+            val cur = (progress * steps.size.toFloat()).toInt().coerceIn(0, steps.size - 1)
+            Text("步骤", style = MaterialTheme.typography.titleSmall)
+            Row(
+                modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
+                horizontalArrangement = Arrangement.spacedBy(6.dp)
+            ) {
+                steps.indices.forEach { idx ->
+                    Button(
+                        onClick = {
+                            playing = false
+                            progress = (idx + 0.5f) / steps.size
+                            if (model.params.any { it.k == "prog" }) {
+                                params["prog"] = (progress * 100f).toDouble()
+                            }
+                        },
+                        modifier = Modifier.height(44.dp),
+                        colors = androidx.compose.material3.ButtonDefaults.buttonColors(
+                            containerColor = if (idx == cur) MaterialTheme.colorScheme.tertiary
+                                             else MaterialTheme.colorScheme.surfaceVariant,
+                            contentColor = if (idx == cur) MaterialTheme.colorScheme.onTertiary
+                                           else MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    ) { Text("步骤${idx + 1}", style = MaterialTheme.typography.bodySmall) }
+                }
+            }
+            Text(steps[cur], style = MaterialTheme.typography.bodyMedium)
+        }
+        @Composable
+        fun HostTabs() {
+            val tabs = model.data.tabs
+            if (tabs.isEmpty()) return
+            Text("页签", style = MaterialTheme.typography.titleSmall)
+            Row(
+                modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
+                horizontalArrangement = Arrangement.spacedBy(6.dp)
+            ) {
+                tabs.forEach { tab ->
+                    Button(
+                        onClick = {
+                            activeTabId = tab.tabId
+                            tab.presetParams.forEach { (k, v) -> params[k] = v }
+                        },
+                        modifier = Modifier.height(44.dp),
+                        colors = androidx.compose.material3.ButtonDefaults.buttonColors(
+                            containerColor = if (tab.tabId == activeTabId)
+                                MaterialTheme.colorScheme.primary
+                                else MaterialTheme.colorScheme.surfaceVariant,
+                            contentColor = if (tab.tabId == activeTabId)
+                                MaterialTheme.colorScheme.onPrimary
+                                else MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    ) { Text(tab.label, style = MaterialTheme.typography.bodySmall) }
+                }
+            }
+            tabs.firstOrNull { it.tabId == activeTabId }?.let { tab ->
+                tab.readouts.forEach {
+                    Text(it, style = MaterialTheme.typography.bodySmall)
+                }
+                tab.steps.forEach {
+                    Text(it, style = MaterialTheme.typography.bodySmall)
+                }
+            }
+        }
+        @Composable
+        fun SceneColumn(modifier: Modifier = Modifier) {
+            Column(modifier) {
+                True3DDisplayBar(
+                    flags = displayFlags,
+                    onFlagsChange = { displayFlags = it },
+                    onResetCamera = { cameraResetNonce++ }
                 )
+                True3DView(model, params, progress, playing, flags = displayFlags,
+                           resetNonce = cameraResetNonce, showReadout = false)
+            }
+        }
+        @Composable
+        fun ControlPanel(modifier: Modifier = Modifier) {
+            Card(
+                modifier = modifier,
+                colors = glassCardColors(),
+                border = glassCardBorder()
+            ) {
+                Column(Modifier.padding(12.dp)) {
+                    Text(model.name, style = MaterialTheme.typography.titleMedium)
+                    if (model.point.isNotBlank()) {
+                        Text(model.point, style = MaterialTheme.typography.bodySmall)
+                    }
+                    HostTabs()
+                    ParamSliders()
+                    HorizontalDivider(Modifier.padding(vertical = 6.dp))
+                    Text("实时读数", style = MaterialTheme.typography.titleSmall)
+                    True3DReadout(model = model, params = params.toMap(),
+                                  progress = progress, flags = displayFlags)
+                    if (model.data.scene == "groove3d") {
+                        GrooveStageControls(
+                            model, params, progress,
+                            onProgress = { progress = it }, onPlaying = { playing = it }
+                        )
+                    } else {
+                        StepTabs()
+                    }
+                    HorizontalDivider(Modifier.padding(vertical = 6.dp))
+                    PlaybackDock()
+                }
+            }
+        }
+        if (model.engine == "scenekit") {
+            BoxWithConstraints(Modifier.fillMaxWidth()) {
+                if (maxWidth > 700.dp) {
+                    Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                        SceneColumn(Modifier.weight(1f))
+                        ControlPanel(Modifier.width(300.dp))
+                    }
+                } else {
+                    Column {
+                        SceneColumn()
+                        ControlPanel(Modifier.fillMaxWidth())
+                    }
+                }
             }
         } else {
-            // 实验场景画布只给数据明确写了 scene 的模型（地理 2D）；
-            // 内置平抛无 scene，此前推断「运动轨道」叠加错配，现不再推断。
+            HostTabs()
+            ParamSliders()
+            PlaybackDock()
             if (!model.data.scene.isNullOrBlank()) {
                 LabSceneCanvas(model, params, progress, playing, intensity)
             }
@@ -376,19 +533,14 @@ private fun DemoDetail(model: DemoModel) {
                 }
             }
         }
-        // v9.2 实时读数 + 现象（v9.5 Lane 2：真 3D 模型显示计算读数，与 iOS 读数面板同口径）
-        if (model.engine == "scenekit") {
-            Text("实时读数：进程 ${(progress * 100f).toInt()}%（播放/拖动进程滑杆实时变化）", style = MaterialTheme.typography.bodyMedium)
-            true3DReadouts(model, params, progress.toDouble()).forEach { line ->
-                Text("实时读数：$line", style = MaterialTheme.typography.bodyMedium)
-            }
-        } else {
+        // v9.2 实时读数 + 现象；真 3D 实时读数已在 B0 面板内，不再重复
+        if (model.engine != "scenekit") {
             val readout = model.params.joinToString(" · ") { "${it.label}=${formatNum(params[it.k] ?: it.def)}" }
             if (readout.isNotBlank()) Text("实时读数：$readout", style = MaterialTheme.typography.bodyMedium)
         }
         model.data.phenomenon?.let { Text("现象：$it", style = MaterialTheme.typography.bodySmall) }
         // v9.2 操作步骤（按进程高亮当前步；圆槽用专属阶段控制，此处跳过）
-        if (model.data.scene != "groove3d" && model.data.steps.isNotEmpty()) {
+        if (model.engine != "scenekit" && model.data.scene != "groove3d" && model.data.steps.isNotEmpty()) {
             Spacer(Modifier.height(4.dp))
             Text("操作步骤", style = MaterialTheme.typography.titleSmall)
             val cur = (progress * model.data.steps.size.toFloat()).toInt().coerceIn(0, model.data.steps.size - 1)

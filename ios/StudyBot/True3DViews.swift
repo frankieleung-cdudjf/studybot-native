@@ -627,31 +627,80 @@ enum True3D {
 
 // MARK: - 场景搭建小工具
 
+// B0 引擎点亮（ENGINE-UPGRADE §4.2 P0）：材质工厂统一切 .physicallyBased，
+// 此前默认 .blinn 下 roughness/metalness 是死代码（审计 §1.1）。半透明件按玻璃/液体
+// 处理：低粗糙度 + 菲涅尔边缘高光 + 双面 + 不写深度（避免玻璃套液体排序穿插，§7）。
+// 颜色/参数口径不变，只改"怎么画"。
 private func mat(_ color: UIColor, roughness: CGFloat = 0.4, metalness: CGFloat = 0.1,
                  alpha: CGFloat = 1) -> SCNMaterial {
     let m = SCNMaterial()
+    m.lightingModel = .physicallyBased
     m.diffuse.contents = color
-    m.roughness.contents = roughness
-    m.metalness.contents = metalness
+    m.roughness.contents = alpha < 1 ? min(roughness, 0.12) : roughness
+    m.metalness.contents = alpha < 1 ? 0 : metalness
     m.transparency = alpha
+    if alpha < 1 {
+        m.isDoubleSided = true
+        m.writesToDepthBuffer = false
+        m.fresnelExponent = 2.0
+        m.blendMode = .alpha
+    }
     return m
 }
 
+/// B0 程序化 IBL 环境图（equirect 512×256）：深蓝舞台渐变 + 主光窗亮面 + 青色侧光带。
+/// 金属/玻璃靠它出环境反射层次；零打包资源、离线可用（审计 §4.2-2、§8）。
+private func b0EnvironmentImage() -> UIImage {
+    let size = CGSize(width: 512, height: 256)
+    let renderer = UIGraphicsImageRenderer(size: size)
+    return renderer.image { ctx in
+        let cg = ctx.cgContext
+        let space = CGColorSpaceCreateDeviceRGB()
+        let colors = [UIColor(red: 0.03, green: 0.06, blue: 0.10, alpha: 1).cgColor,
+                      UIColor(red: 0.10, green: 0.20, blue: 0.30, alpha: 1).cgColor,
+                      UIColor(red: 0.05, green: 0.09, blue: 0.13, alpha: 1).cgColor] as CFArray
+        if let grad = CGGradient(colorsSpace: space, colors: colors, locations: [0, 0.45, 1]) {
+            cg.drawLinearGradient(grad, start: CGPoint(x: 0, y: size.height),
+                                  end: CGPoint(x: 0, y: 0), options: [])
+        }
+        // 主光窗（与主光方向同侧的亮面，金属高光来源）
+        cg.setFillColor(UIColor(white: 1, alpha: 0.95).cgColor)
+        cg.fillEllipse(in: CGRect(x: 300, y: 28, width: 130, height: 74))
+        cg.setFillColor(UIColor(white: 1, alpha: 0.35).cgColor)
+        cg.fillEllipse(in: CGRect(x: 282, y: 16, width: 166, height: 98))
+        // 青色轮廓光带（与 rim 光同侧）
+        cg.setFillColor(UIColor(red: 0.35, green: 0.75, blue: 0.85, alpha: 0.55).cgColor)
+        cg.fill(CGRect(x: 36, y: 60, width: 26, height: 120))
+        // 地面微反光带
+        cg.setFillColor(UIColor(red: 0.16, green: 0.26, blue: 0.34, alpha: 0.6).cgColor)
+        cg.fill(CGRect(x: 0, y: 218, width: size.width, height: 38))
+    }
+}
+
 private func sphereNode(r: CGFloat, color: UIColor, alpha: CGFloat = 1) -> SCNNode {
-    let n = SCNNode(geometry: SCNSphere(radius: r))
+    let geo = SCNSphere(radius: r)
+    geo.segmentCount = 48 // B0：INVENTORY §1.2 球 48 段（此前系统默认）
+    let n = SCNNode(geometry: geo)
     n.geometry?.firstMaterial = mat(color, alpha: alpha)
     return n
 }
 
 private func cylinderNode(r: CGFloat, h: CGFloat, color: UIColor, alpha: CGFloat = 1) -> SCNNode {
-    let n = SCNNode(geometry: SCNCylinder(radius: r, height: h))
+    let geo = SCNCylinder(radius: r, height: h)
+    geo.radialSegmentCount = 48 // B0：圆柱 48 段
+    geo.heightSegmentCount = 1
+    let n = SCNNode(geometry: geo)
     n.geometry?.firstMaterial = mat(color, roughness: 0.35, alpha: alpha)
     return n
 }
 
 private func boxNode(_ x: CGFloat, _ y: CGFloat, _ z: CGFloat, color: UIColor,
                      alpha: CGFloat = 1) -> SCNNode {
-    let n = SCNNode(geometry: SCNBox(width: x, height: y, length: z, chamferRadius: 0))
+    // B0 盒倒角：最小边 4%（上限 0.03），硬边出高光过渡，去廉价感（审计 §1.1）
+    let chamfer = min(min(x, y), z) * 0.04
+    let geo = SCNBox(width: x, height: y, length: z, chamferRadius: min(chamfer, 0.03))
+    geo.chamferSegmentCount = 2
+    let n = SCNNode(geometry: geo)
     n.geometry?.firstMaterial = mat(color, alpha: alpha)
     return n
 }
@@ -883,8 +932,8 @@ struct True3DSceneView: UIViewRepresentable {
         if scene == "groove3d" {
             return (SCNVector3(6.2, 5.9, 8.6), SCNVector3(0.1, 1.0, 0))
         }
-        if scene == "chembench3d" {
-            // 化学标杆装置横向展开（最宽氯气制备全流程），机位拉远保证整套装置入画
+        if ["chembench3d", "biobench3d", "physbench3d", "mathbench3d", "mol-explorer3d"].contains(scene) {
+            // bench 共享定义装置横向展开，机位拉远保证整套装置入画（B0 外壳同口径）
             return (SCNVector3(6.6, 5.6, 8.8), SCNVector3(0, 1.55, 0))
         }
         return (SCNVector3(5.4, 4.9, 7.2), SCNVector3(0, 0.7, 0))
@@ -896,15 +945,35 @@ struct True3DSceneView: UIViewRepresentable {
         let view = SCNView()
         view.allowsCameraControl = true
         view.autoenablesDefaultLighting = false
+        // B0：MSAA 4x + 120Hz（ProMotion）+ 持续渲染（相机惯性/播放跟手）
+        view.antialiasingMode = .multisampling4X
+        view.preferredFramesPerSecond = 120
+        view.rendersContinuously = true
         view.backgroundColor = UIColor(red: 0.06, green: 0.11, blue: 0.14, alpha: 1) // 演示空间舞台色 #101c24
         view.scene = SCNScene()
         view.delegate = context.coordinator
-        // 灯光：主光 + 环境光 + 青色轮廓光（与演示空间三光源一致）
+        // B0 程序化 IBL：PBR 金属/玻璃的环境反射来源（审计 §4.2-2）
+        view.scene?.lightingEnvironment.contents = b0EnvironmentImage()
+        view.scene?.lightingEnvironment.intensity = 0.6
+        // 相机约束：俯仰角钳制防翻转（距离约束挂相机节点，见下）
+        view.defaultCameraController.minimumVerticalAngle = -85
+        view.defaultCameraController.maximumVerticalAngle = 85
+        view.defaultCameraController.inertiaEnabled = true
+        // 灯光：主光（投阴影）+ 环境光（B0 降至 170，暗部交 IBL）+ 青色轮廓光
         let key = SCNLight(); key.type = .directional; key.intensity = 900
+        key.castsShadow = true
+        key.shadowMode = .deferred
+        key.shadowRadius = 4
+        key.shadowSampleCount = 16
+        key.shadowMapSize = CGSize(width: 2048, height: 2048)
+        key.shadowColor = UIColor(white: 0, alpha: 0.45)
+        key.shadowBias = 0.5
+        key.orthographicScale = 7
+        key.zNear = 1; key.zFar = 30
         let keyNode = SCNNode(); keyNode.light = key
         keyNode.position = SCNVector3(6, 9, 5); keyNode.look(at: SCNVector3Zero)
         view.scene?.rootNode.addChildNode(keyNode)
-        let amb = SCNLight(); amb.type = .ambient; amb.intensity = 350
+        let amb = SCNLight(); amb.type = .ambient; amb.intensity = 170
         let ambNode = SCNNode(); ambNode.light = amb
         view.scene?.rootNode.addChildNode(ambNode)
         let rim = SCNLight(); rim.type = .directional; rim.intensity = 350
@@ -916,12 +985,20 @@ struct True3DSceneView: UIViewRepresentable {
         // 双指缩放 + 双指拖动平移，用户可从任意角度看全过程）
         let cam = SCNNode(); cam.camera = SCNCamera()
         cam.camera?.fieldOfView = 42
+        cam.camera?.wantsHDR = true // B0：发光轨迹不过曝
+        cam.camera?.zNear = 0.1; cam.camera?.zFar = 100
         let defCam = Self.defaultCamera(for: model.data.scene ?? "")
         cam.position = defCam.position
         cam.look(at: defCam.target)
         view.scene?.rootNode.addChildNode(cam)
         view.pointOfView = cam
         context.coordinator.cameraNode = cam
+        // B0 相机距离约束：防拖进模型内部/拉到极远（审计 §1.3）；目标锚点随场景切换更新
+        let anchor = SCNNode(); anchor.position = defCam.target
+        view.scene?.rootNode.addChildNode(anchor)
+        cam.constraints = [SCNDistanceConstraint(target: anchor,
+                                                 minimumDistance: 3.5, maximumDistance: 26)]
+        context.coordinator.cameraAnchor = anchor
         return view
     }
 
@@ -930,6 +1007,7 @@ struct True3DSceneView: UIViewRepresentable {
         context.coordinator.content?.removeFromParentNode()
         context.coordinator.edgeNodes = []
         let (content, center) = buildContent()
+        b0InstallShadowCatcher(content) // B0 承影地面 + 投影体注册（须在 overlay 前算包围盒）
         content.addChildNode(buildProgressOverlay())
         applyDisplayFlags(content, flags: flags)
         context.coordinator.content = content
@@ -943,6 +1021,7 @@ struct True3DSceneView: UIViewRepresentable {
             let defCam = Self.defaultCamera(for: model.data.scene ?? "")
             context.coordinator.cameraNode?.position = defCam.position
             context.coordinator.cameraNode?.look(at: defCam.target)
+            context.coordinator.cameraAnchor?.position = defCam.target
         }
         if context.coordinator.lastResetNonce != resetNonce {
             context.coordinator.lastResetNonce = resetNonce
@@ -981,6 +1060,39 @@ struct True3DSceneView: UIViewRepresentable {
         }
     }
 
+    /// B0 阴影承影：场景最低点下方放 .shadowOnly 地面（只收影不显形，保留舞台纯色），
+    /// 不透明零件投影、半透明玻璃/标签/轨迹不投（审计 §4.2-3、§7 排序分层）。
+    private func b0InstallShadowCatcher(_ content: SCNNode) {
+        let bb = content.boundingBox
+        var groundY: Float = -0.02
+        if bb.max.y > bb.min.y { // 包围盒有效时贴场景底部，钳制防个别远点拉偏
+            groundY = min(max(bb.min.y - 0.01, -2.6), 0.05)
+        }
+        let plane = SCNPlane(width: 40, height: 40)
+        let gm = SCNMaterial()
+        gm.lightingModel = .shadowOnly
+        gm.diffuse.contents = UIColor.white
+        gm.writesToDepthBuffer = false
+        plane.firstMaterial = gm
+        let ground = SCNNode(geometry: plane)
+        ground.name = "b0-ground"
+        ground.eulerAngles.x = -Float.pi / 2
+        ground.position = SCNVector3(0, groundY, 0)
+        ground.renderingOrder = -10
+        ground.castsShadow = false
+        content.addChildNode(ground)
+        content.enumerateChildNodes { node, _ in
+            guard node !== ground, let geo = node.geometry else { return }
+            if let name = node.name, name.hasPrefix("lbl-") {
+                node.renderingOrder = 20 // 标签永远压在玻璃/轨迹之上
+                return
+            }
+            let alpha = geo.firstMaterial?.transparency ?? 1
+            node.castsShadow = alpha >= 0.9
+            if alpha < 1 { node.renderingOrder = max(node.renderingOrder, 10) } // 玻璃后画
+        }
+    }
+
     private func buildContent() -> (SCNNode, SCNVector3) {
         switch model.data.scene ?? "" {
         case "field3d": return (buildField(), SCNVector3(0, 0.7, 0))
@@ -1010,7 +1122,9 @@ struct True3DSceneView: UIViewRepresentable {
         case "lattice3d": return (buildLattice(), SCNVector3(0, 0.5, 0))
         case "beaker3d": return (buildBeaker(), SCNVector3(0, 1.2, 0))
         case "electro3d": return (buildElectro(), SCNVector3(0, 1.2, 0))
-        case "chembench3d": return (buildChemBench(), SCNVector3(0, 1.55, 0))
+        case "chembench3d", "biobench3d", "physbench3d", "mathbench3d", "mol-explorer3d":
+            // 通用 bench 解释器：B1 化学/B6 生物/B3+B45 物理/B7 数学/B8 探索器同走共享定义
+            return (buildChemBench(), SCNVector3(0, 1.55, 0))
         case "plant3d": return (buildPlant(), SCNVector3(0, 1.1, 0))
         case "curve3d": return (buildCurve(), SCNVector3(0, 0.5, 0))
         case "bio3d": return (buildBio(), SCNVector3(0, 0.5, 0))
@@ -1034,6 +1148,7 @@ struct True3DSceneView: UIViewRepresentable {
         let benchmarkShapes: Set<String> = ["centripetal", "em-induction", "dna",
                                             "photosynthesis", "conic-section", "cube-section"]
         if benchmarkShapes.contains(model.data.shape ?? "") { return g }
+        if ["chembench3d", "biobench3d", "physbench3d", "mathbench3d", "mol-explorer3d"].contains(model.data.scene ?? "") { return g }
         let t = progress
         func frac(_ x: Double) -> Double { x - floor(x) }
         func dot(_ x: Double, _ y: Double, _ z: Double, _ r: CGFloat,
@@ -4015,7 +4130,10 @@ struct True3DSceneView: UIViewRepresentable {
     // ---- 晶格：离子化合物画成晶格（返工：画成单个“分子”是概念错误）----
     private func buildLattice() -> SCNNode {
         let g = SCNNode()
-        let shape = model.data.shape ?? "nacl"
+        // B8 NaCl 型晶胞对比器：variant 页签切 NaCl/KCl/CaO/MgO（离子色/标签随变体）
+        let shape = model.id == "chem-nacl"
+            ? ["nacl", "kcl", "cao", "mgo"][min(max(Int(p("variant", 0)), 0), 3)]
+            : (model.data.shape ?? "nacl")
         let n = max(2, Int(p("n", 2)))
         let rot = p("rot", 0) * Double.pi / 180
         let inner = SCNNode(); inner.eulerAngles = SCNVector3(0, Float(rot), 0); g.addChildNode(inner)
@@ -4354,14 +4472,19 @@ struct True3DSceneView: UIViewRepresentable {
     // 坐标/字母/数值/纯模型开关照常生效（标注走 lbl-*、轨迹与引线走 fx）。
     private func benchShowOK(_ show: BenchShow?) -> Bool {
         guard let show else { return true }
-        let v = p(show.k, 0)
-        switch show.op {
-        case ">=": return v >= show.v
-        case "<": return v < show.v
-        case ">": return v > show.v
-        case "<=": return v <= show.v
-        default: return true
+        func ok(_ k: String?, _ op: String?, _ v: Double?) -> Bool {
+            guard let k, let op, let v else { return true }
+            let x = p(k, 0)
+            switch op {
+            case ">=": return x >= v
+            case "<": return x < v
+            case ">": return x > v
+            case "<=": return x <= v
+            default: return true
+            }
         }
+        return ok(show.k, show.op, show.v) && ok(show.k2, show.op2, show.v2)
+            && ok(show.k3, show.op3, show.v3)
     }
 
     private func benchColor(_ c: [Double], alpha: CGFloat = 1) -> UIColor {
@@ -4373,8 +4496,10 @@ struct True3DSceneView: UIViewRepresentable {
     private func benchMaterial(_ part: BenchPart, color: [Double], alpha: Double,
                                highlight: Bool) -> SCNMaterial {
         let m = SCNMaterial()
+        m.lightingModel = .physicallyBased // B0：标杆材质预设同走 PBR（flame/gas 下方改 constant）
         m.diffuse.contents = benchColor(color)
         m.transparency = CGFloat(alpha)
+        if alpha < 1 { m.writesToDepthBuffer = false; m.fresnelExponent = 2.0 }
         switch part.mat {
         case "glass":
             m.roughness.contents = 0.08; m.metalness.contents = 0.0
@@ -4419,6 +4544,12 @@ struct True3DSceneView: UIViewRepresentable {
             var color = part.color
             var size = part.size ?? []
             var needleDeg: Double? = nil
+            var moveOff = [0.0, 0.0, 0.0]
+            if let a = part.anim, a.kind == "move", let d = a.delta, d.count >= 3 {
+                let u = min(max((prog - a.t0) / max(a.t1 - a.t0, 1e-9), 0), 1)
+                moveOff = [d[0] * u, d[1] * u, d[2] * u]
+                if pos.count >= 3 { pos = [pos[0] + moveOff[0], pos[1] + moveOff[1], pos[2] + moveOff[2]] }
+            }
             if let a = part.anim {
                 let u = min(max((prog - a.t0) / max(a.t1 - a.t0, 1e-9), 0), 1)
                 switch a.kind {
@@ -4475,22 +4606,29 @@ struct True3DSceneView: UIViewRepresentable {
                                        length: CGFloat(size[2]), chamferRadius: 0.01)
             case "cyl":
                 guard size.count >= 3 else { continue }
-                node.geometry = SCNCone(topRadius: CGFloat(size[0]), bottomRadius: CGFloat(size[1]),
-                                        height: CGFloat(size[2]))
+                let geo = SCNCone(topRadius: CGFloat(size[0]), bottomRadius: CGFloat(size[1]),
+                                   height: CGFloat(size[2]))
+                geo.radialSegmentCount = 48
+                node.geometry = geo
             case "cone":
                 guard size.count >= 2 else { continue }
                 node.geometry = SCNCone(topRadius: 0, bottomRadius: CGFloat(size[0]),
                                         height: CGFloat(size[1]))
             case "sphere":
                 guard size.count >= 1 else { continue }
-                node.geometry = SCNSphere(radius: CGFloat(size[0]))
+                let geo = SCNSphere(radius: CGFloat(size[0])); geo.segmentCount = 48
+                node.geometry = geo
             case "torus":
                 guard size.count >= 2 else { continue }
                 // 规格约定：torus 默认环在 XY 平面；SCNTorus 环在 XZ 平面，先转 90° 对齐
-                node.geometry = SCNTorus(ringRadius: CGFloat(size[0]), pipeRadius: CGFloat(size[1]))
+                let geo = SCNTorus(ringRadius: CGFloat(size[0]), pipeRadius: CGFloat(size[1]))
+                geo.ringSegmentCount = 48; geo.pipeSegmentCount = 24
+                node.geometry = geo
                 node.eulerAngles = SCNVector3(Float.pi / 2, 0, 0)
             case "rod":
                 var a = v3(part.from), b = v3(part.to)
+                a = SCNVector3(a.x + Float(moveOff[0]), a.y + Float(moveOff[1]), a.z + Float(moveOff[2]))
+                b = SCNVector3(b.x + Float(moveOff[0]), b.y + Float(moveOff[1]), b.z + Float(moveOff[2]))
                 if let deg = needleDeg, let pivot = part.anim?.pivot, pivot.count >= 3 {
                     let th = deg * Double.pi / 180
                     func rotZ(_ q: SCNVector3) -> SCNVector3 {
@@ -4506,8 +4644,25 @@ struct True3DSceneView: UIViewRepresentable {
                                                             highlight: highlight)
                 g.addChildNode(rod)
                 continue
+            case "face":
+                // 数学面片（B7 立体几何面）：多边形扇形三角化，双面半透明
+                guard let pts = part.points, pts.count >= 3 else { continue }
+                let verts = pts.map { v3($0) }
+                var idx: [Int32] = []
+                for i in 1..<(verts.count - 1) { idx += [0, Int32(i), Int32(i + 1)] }
+                let src = SCNGeometrySource(vertices: verts)
+                let el = SCNGeometryElement(indices: idx, primitiveType: .triangles)
+                let geo = SCNGeometry(sources: [src], elements: [el])
+                let m = benchMaterial(part, color: color, alpha: alpha, highlight: highlight)
+                m.isDoubleSided = true
+                geo.firstMaterial = m
+                let fn = SCNNode(geometry: geo)
+                fn.position = SCNVector3(Float(moveOff[0]), Float(moveOff[1]), Float(moveOff[2]))
+                g.addChildNode(fn)
+                continue
             case "tube":
-                guard let pts = part.points, pts.count >= 2 else { continue }
+                guard let rawPts = part.points, rawPts.count >= 2 else { continue }
+                let pts = rawPts.map { [$0[0] + moveOff[0], $0[1] + moveOff[1], $0[2] + moveOff[2]] }
                 let m = benchMaterial(part, color: color, alpha: alpha, highlight: highlight)
                 for i in 0..<(pts.count - 1) {
                     let seg = rodNode(from: v3(pts[i]), to: v3(pts[i + 1]),
@@ -5557,6 +5712,7 @@ struct True3DSceneView: UIViewRepresentable {
     class Coordinator: NSObject, SCNSceneRendererDelegate {
         var content: SCNNode?
         var cameraNode: SCNNode?
+        var cameraAnchor: SCNNode? // B0 距离约束锚点
         var sceneKey = ""
         var lastResetNonce = 0
         /// （棱节点，棱中点相对立体中心的位置）：虚实判定用
@@ -5582,6 +5738,222 @@ struct True3DSceneView: UIViewRepresentable {
 }
 
 // MARK: - 真 3D 实时读数面板（与场景用同一套纯函数）
+
+// MARK: - bench 公式读数求值器（与 Android BenchExpr 同语法）
+// expr 只含参数键/prog 与 min/max/abs/sqrt/log10/log/exp/sin/cos/tan/asin/acos/atan、
+// 四则/乘方(^ 或 **)/比较与三元式 `a if cond else b`；未知变量/定义域外返回 nil。
+enum BenchExpr {
+    static func eval(_ expr: String, vars: [String: Double]) -> Double? {
+        var parser = Parser(s: Array(expr), vars: vars)
+        guard let v = parser.parseTernary() else { return nil }
+        parser.skip()
+        return parser.pos >= parser.s.count && v.isFinite ? v : nil
+    }
+
+    private struct Parser {
+        var s: [Character]
+        var vars: [String: Double]
+        var pos = 0
+        mutating func skip() { while pos < s.count && s[pos] == " " { pos += 1 } }
+        mutating func eat(_ c: Character) -> Bool {
+            skip()
+            if pos < s.count && s[pos] == c { pos += 1; return true }
+            return false
+        }
+        mutating func eatWord(_ w: String) -> Bool {
+            skip()
+            let save = pos
+            for c in w {
+                if pos < s.count && s[pos] == c { pos += 1 } else { pos = save; return false }
+            }
+            if pos < s.count && (s[pos].isLetter || s[pos].isNumber || s[pos] == "_") {
+                pos = save; return false
+            }
+            return true
+        }
+        mutating func parseTernary() -> Double? {
+            guard let a = parseComparison() else { return nil }
+            if eatWord("if") {
+                guard let cond = parseComparison(), eatWord("else"),
+                      let b = parseTernary() else { return nil }
+                return cond != 0 ? a : b
+            }
+            return a
+        }
+        mutating func parseComparison() -> Double? {
+            guard var a = parseAdditive() else { return nil }
+            while true {
+                skip()
+                var op: String? = nil
+                for cand in [">=", "<=", "==", "!=", ">", "<"] {
+                    let save = pos
+                    var ok = true
+                    for c in cand {
+                        if pos < s.count && s[pos] == c { pos += 1 } else { ok = false; break }
+                    }
+                    if ok { op = cand; break } else { pos = save }
+                }
+                guard let op, let b = parseAdditive() else { return a }
+                switch op {
+                case ">=": a = a >= b ? 1 : 0
+                case "<=": a = a <= b ? 1 : 0
+                case "==": a = a == b ? 1 : 0
+                case "!=": a = a != b ? 1 : 0
+                case ">": a = a > b ? 1 : 0
+                default: a = a < b ? 1 : 0
+                }
+            }
+        }
+        mutating func parseAdditive() -> Double? {
+            guard var a = parseMultiplicative() else { return nil }
+            while true {
+                if eat("+") { guard let b = parseMultiplicative() else { return nil }; a += b }
+                else if eat("-") { guard let b = parseMultiplicative() else { return nil }; a -= b }
+                else { return a }
+            }
+        }
+        mutating func parseMultiplicative() -> Double? {
+            guard var a = parsePower() else { return nil }
+            while true {
+                skip()
+                if pos < s.count && s[pos] == "*" && !(pos + 1 < s.count && s[pos + 1] == "*") {
+                    pos += 1
+                    guard let b = parsePower() else { return nil }; a *= b
+                } else if eat("/") {
+                    guard let b = parsePower(), b != 0 else { return nil }; a /= b
+                } else { return a }
+            }
+        }
+        mutating func parsePower() -> Double? {
+            guard let a = parseUnary() else { return nil }
+            skip()
+            let isPow = eat("^") || (pos + 1 < s.count && s[pos] == "*" && s[pos + 1] == "*")
+            if isPow {
+                if pos < s.count && s[pos] == "*" { pos += 2 }
+                guard let b = parsePower() else { return nil }
+                return pow(a, b)
+            }
+            return a
+        }
+        mutating func parseUnary() -> Double? {
+            if eat("-") { return parseUnary().map { -$0 } }
+            if eat("+") { return parseUnary() }
+            return parsePrimary()
+        }
+        mutating func parsePrimary() -> Double? {
+            skip()
+            guard pos < s.count else { return nil }
+            if eat("(") {
+                guard let v = parseTernary(), eat(")") else { return nil }
+                return v
+            }
+            if s[pos].isNumber || s[pos] == "." {
+                var text = ""
+                while pos < s.count && (s[pos].isNumber || s[pos] == ".") {
+                    text.append(s[pos]); pos += 1
+                }
+                if pos < s.count && (s[pos] == "e" || s[pos] == "E") {
+                    var j = pos + 1
+                    if j < s.count && (s[j] == "+" || s[j] == "-") { j += 1 }
+                    if j < s.count && s[j].isNumber {
+                        text.append(s[pos]); pos += 1
+                        if pos < s.count && (s[pos] == "+" || s[pos] == "-") {
+                            text.append(s[pos]); pos += 1
+                        }
+                        while pos < s.count && s[pos].isNumber { text.append(s[pos]); pos += 1 }
+                    }
+                }
+                return Double(text)
+            }
+            if s[pos].isLetter || s[pos] == "_" {
+                var name = ""
+                while pos < s.count && (s[pos].isLetter || s[pos].isNumber || s[pos] == "_") {
+                    name.append(s[pos]); pos += 1
+                }
+                if eat("(") {
+                    var args: [Double] = []
+                    if !eat(")") {
+                        while true {
+                            guard let v = parseTernary() else { return nil }
+                            args.append(v)
+                            if eat(")") { break }
+                            guard eat(",") else { return nil }
+                        }
+                    }
+                    return applyFunc(name, args)
+                }
+                if let v = vars[name] { return v }
+                if name == "pi" { return Double.pi }
+                if name == "e" { return exp(1) }
+                return nil
+            }
+            return nil
+        }
+        func applyFunc(_ name: String, _ args: [Double]) -> Double? {
+            guard let a = args.first else { return nil }
+            switch name {
+            case "sqrt": return a >= 0 ? sqrt(a) : nil
+            case "abs": return abs(a)
+            case "log10": return a > 0 ? log10(a) : nil
+            case "log", "ln": return a > 0 ? log(a) : nil
+            case "exp": return exp(a)
+            case "sin": return sin(a)
+            case "cos": return cos(a)
+            case "tan": return tan(a)
+            case "asin": return abs(a) <= 1 ? asin(a) : nil
+            case "acos": return abs(a) <= 1 ? acos(a) : nil
+            case "atan": return atan(a)
+            case "min": return args.min()
+            case "max": return args.max()
+            case "floor": return floor(a)
+            case "ceil": return ceil(a)
+            default: return nil
+            }
+        }
+    }
+}
+
+/// bench 读数派生占位符（B6 参考式，双端同式）：n2x2/n2half/codonsM1/f2hi/f2lo/
+/// gluO2/gluCO2/e1/e2/e3/Khalf/dnaCount/progPct
+func benchDerivedVars(model: DemoModel, params: [String: Double], progress: Double) -> [String: Double] {
+    var d: [String: Double] = [:]
+    for param in model.params { d[param.k] = params[param.k] ?? param.def }
+    d["prog"] = progress
+    d["progPct"] = progress * 100
+    if let n2 = d["n2"] { d["n2x2"] = n2 * 2; d["n2half"] = floor(n2 / 2) }
+    if let c = d["codons"] { d["codonsM1"] = c - 1 }
+    if let f2 = d["f2"] {
+        let hi = (f2 * 3 / 4).rounded(); d["f2hi"] = hi; d["f2lo"] = f2 - hi
+    }
+    if model.id == "bio-respiration", let glu = d["glu"] {
+        d["gluO2"] = glu * 6; d["gluCO2"] = glu * 6
+    }
+    if let input = d["input"], let eff = d["eff"] {
+        let e = eff / 100
+        d["e1"] = (input * e).rounded(); d["e2"] = (input * e * e).rounded()
+        d["e3"] = (input * e * e * e).rounded()
+    }
+    if let k = d["K"] { d["Khalf"] = floor(k / 2) }
+    if let r = d["rounds"] { d["dnaCount"] = pow(2, r) }
+    return d
+}
+
+func benchShowOKReadout(_ show: BenchShow?, vars: [String: Double]) -> Bool {
+    guard let show else { return true }
+    func ok(_ k: String?, _ op: String?, _ v: Double?) -> Bool {
+        guard let k, let op, let v else { return true }
+        let x = vars[k] ?? 0
+        switch op {
+        case ">=": return x >= v
+        case "<": return x < v
+        case ">": return x > v
+        case "<=": return x <= v
+        default: return true
+        }
+    }
+    return ok(show.k, show.op, show.v) && ok(show.k2, show.op2, show.v2)
+        && ok(show.k3, show.op3, show.v3)
+}
 
 struct True3DReadoutView: View {
     var model: DemoModel
@@ -6294,29 +6666,35 @@ struct True3DReadoutView: View {
                 return [T < 150 ? "主产物：乙醚（140℃附近，取代反应）" : (T >= 160 ? "主产物：乙烯（170℃，消去反应）" : "乙烯/乙醚混合（过渡温区）"),
                         "乙醇消去制乙烯须迅速升温到 170℃，温度计水银球浸入液面下"]
             }
-        case "chembench3d":
-            // 化学标杆读数：模板来自共享定义 bench.readouts（与 Android 同一份），
-            // {progPct} 与各参数 {T}/{c}/{V}/{m} 运行时替换，条件行按参数显隐。
-            guard let bench = model.data.bench else { return [] }
+        case "chembench3d", "biobench3d", "physbench3d", "mathbench3d", "mol-explorer3d":
+            // bench 共享定义读数（B1/B6/B3/B45/B7/B8 同口径）：文本行 {占位符} 替换 +
+            // readoutFormulas 实时求值 + phenomena 现象清单随进程点亮
+            guard let bench = model.data.bench else { return ["bench 定义缺失"] }
             let stepCount = max(model.data.steps?.count ?? 1, 1)
             let cur = min(Int(progress * Double(stepCount)), stepCount - 1)
-            var lines = ["当前步骤 \(cur + 1)/\(stepCount)（装置上金色高亮部件与标注即本步）"]
-            for r in bench.readouts {
-                if let show = r.show {
-                    let v = p(show.k, 0)
-                    let ok = show.op == ">=" ? v >= show.v
-                        : show.op == "<" ? v < show.v
-                        : show.op == ">" ? v > show.v : v <= show.v
-                    if !ok { continue }
-                }
-                var text = r.text.replacingOccurrences(
-                    of: "{progPct}", with: "\(Int(progress * 100))")
-                for param in model.params {
-                    text = text.replacingOccurrences(
-                        of: "{\(param.k)}",
-                        with: String(format: "%g", p(param.k, param.def)))
+            let vars = benchDerivedVars(model: model, params: params, progress: progress)
+            var lines = ["当前步骤 \(cur + 1)/\(stepCount)（装置上金色高亮部件即本步）"]
+            for r in bench.readouts where benchShowOKReadout(r.show, vars: vars) {
+                var text = r.text
+                // 长键先替换，避免 {e} 误伤 {e1}
+                for k in vars.keys.sorted(by: { $0.count > $1.count }) {
+                    text = text.replacingOccurrences(of: "{\(k)}", with: String(format: "%.4g", vars[k] ?? 0))
                 }
                 lines.append(text)
+            }
+            for f in bench.readoutFormulas ?? [] {
+                if let v = BenchExpr.eval(f.expr, vars: vars) {
+                    let basis = f.basis.map { "（\($0)）" } ?? ""
+                    lines.append("\(f.name) = \(String(format: "%.4g", v)) \(f.unit)\(basis)")
+                } else {
+                    lines.append("\(f.name)：当前参数下无定义（如全反射/定义域外）")
+                }
+            }
+            if let phens = bench.phenomena, !phens.isEmpty {
+                lines.append("现象清单：")
+                for ph in phens {
+                    lines.append(progress >= ph.at ? "☑ \(ph.text)" : "☐ \(ph.text)")
+                }
             }
             return lines
         default: // 其余场景：参数回显

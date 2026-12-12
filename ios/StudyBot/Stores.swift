@@ -180,7 +180,10 @@ var all: [DemoModel] = []
 for name in ["demo-math", "demo-physics", "demo-chem", "demo-bio", "demo-geo",
              "demo-true3d-batch1", "demo-true3d-batch2", "demo-true3d-batch3", "demo-true3d-batch4",
              "demo-true3d-batch5", "demo-true3d-batch6", "demo-true3d-batch7",
-             "demo-chem-benchmark"] {
+             "demo-chem-benchmark",
+             // 真3D全量合入：B1 化学20 / B6 生物17 / B3 物理25 / B45 电磁光学18 / B7 数学57 / B8 探索器2
+             "demo-chem-b1", "demo-bio-b6", "demo-phys-b3", "demo-phys-b45",
+             "demo-math-b7", "demo-b8-explorers"] {
 if let list = decodeFromSubpath([DemoModel].self, subpath: "demo-packs", resource: name) {
 all += list
 }
@@ -223,20 +226,9 @@ mockIndexEntries: MockMatching.loadMockIndexEntries(),
 mockPapers: mockPapers)
 }
 
-/// 代码内置模型：演示数据里没有平抛 / 独立正弦函数（弹性碰撞、原电池已有真 3D 模型 phys-collision / chem-galvanic-ext，不再保留平面重复内置版，免得搜原电池先撞上旧 2D 图），
-/// 在此补齐（不改 shared-data）。其余 203 个模型全部来自 JSON。
+/// 代码内置模型：只留平抛 1 个（B8：正弦并入 math-func-comp-cos 页签、弹性碰撞并入
+/// phys-collision、原电池并入 chem-galvanic-ext，旧名别名搜索仍可达）。其余 172 个来自 JSON。
 static var builtinDemos: [DemoModel] {
-let sine = DemoModel(
-id: "builtin-sine", kind: "func", subject: "math", grade: "高一", name: "正弦函数",
-kw: "正弦函数 周期 零点 极值", desc: "y = A·sin(ωx + φ) + k，拖动滑杆看振幅、周期、相位与零点/极值",
-formula: "y = A·sin(ωx + φ) + k", point: "考点：三角函数的图象与性质",
-params: [
-DemoParam(k: "A", label: "振幅 A", min: 0.5, max: 3, step: 0.5, def: 1),
-DemoParam(k: "w", label: "角频率 ω", min: 0.5, max: 3, step: 0.5, def: 1),
-DemoParam(k: "p", label: "相位 φ", min: -3, max: 3, step: 0.5, def: 0),
-DemoParam(k: "k", label: "上下平移 k", min: -2, max: 2, step: 0.5, def: 0)
-],
-data: DemoData(expr: "A*sin(w*x+p)+k", family: "sine"))
 let projectile = DemoModel(
 id: "builtin-projectile", kind: "sim", subject: "physics", grade: "高一", name: "平抛运动",
 kw: "平抛运动 水平分运动 竖直分运动", desc: "BENCHMARK-3D：平台水平抛出，水平匀速 + 竖直自由落体，发光轨迹、频闪点、vx/vy/v/g 矢量与实时读数",
@@ -246,8 +238,9 @@ DemoParam(k: "v0", label: "初速度 v₀ (m/s)", min: 1, max: 20, step: 1, def:
 DemoParam(k: "h", label: "抛出高度 h (m)", min: 1, max: 20, step: 1, def: 10),
 DemoParam(k: "g", label: "重力加速度 g", min: 1, max: 20, step: 0.5, def: 10)
 ],
-data: DemoData(sim: "projectile"))
-return [sine, projectile]
+data: DemoData(sim: "projectile"),
+aliases: ["builtin-projectile", "平抛", "平抛运动", "抛体运动"])
+return [projectile]
 }
 }
 

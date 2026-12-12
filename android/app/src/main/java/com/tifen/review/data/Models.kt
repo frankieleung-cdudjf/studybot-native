@@ -138,7 +138,9 @@ data class DemoModel(
     // v9.3 Lane D：真 3D 标记。"scenekit" = 真 3D 模型（iOS 用 SceneKit，Android 以此为标记用 OpenGL ES 自绘）
     val engine: String = "",
     val params: List<DemoParam> = emptyList(),
-    val data: DemoData = DemoData()
+    val data: DemoData = DemoData(),
+    // B8 别名搜索 token（旧名/id/同义词）：搜旧名命中宿主页并预置页签，不产生死链
+    val aliases: List<String> = emptyList()
 )
 
 @Serializable
@@ -164,12 +166,30 @@ data class DemoData(
     // 化学标杆共享场景定义（scene == "chembench3d"）：部件/材质/微观粒子/标注/读数
     // 全部写在 demo-chem-benchmark.json 一份文件里，Android 与 iOS 字节一致、
     // 各自用通用解释器渲染，改装置只改 JSON 不改双端代码。
-    val bench: BenchSpec? = null
+    val bench: BenchSpec? = null,
+    // B8 宿主页签（探索器变体/旧条目深链落点）
+    val tabs: List<DemoTab> = emptyList()
+)
+
+/** B8 页签：presetParams 为打开时预置参数（深链/别名命中同此），aliases 为旧名搜索 token。 */
+@Serializable
+data class DemoTab(
+    val tabId: String = "", val label: String = "",
+    val presetParams: Map<String, Double> = emptyMap(),
+    val readouts: List<String> = emptyList(),
+    val steps: List<String> = emptyList(),
+    val sourceOldIds: List<String> = emptyList(),
+    val aliases: List<String> = emptyList()
 )
 
 /** 共享定义中的条件显示（如乙烯 T>=155 显示乙烯、T<155 显示乙醚）。 */
 @Serializable
-data class BenchShow(val k: String = "", val op: String = ">=", val v: Double = 0.0)
+data class BenchShow(
+    val k: String = "", val op: String = ">=", val v: Double = 0.0,
+    // 第二/第三条件（与第一条件 AND，如 variant==i、mode/lonePair 开关）
+    val k2: String? = null, val op2: String? = null, val v2: Double? = null,
+    val k3: String? = null, val op3: String? = null, val v3: Double? = null
+)
 
 /**
  * 部件动画：由 progress(0..1) 在窗口 [t0,t1] 内驱动。
@@ -186,7 +206,9 @@ data class BenchAnim(
     val radius: Double? = null, val turns: Double? = null,
     val shrinkFrom: Double? = null, val shrinkTo: Double? = null,
     val alphaFrom: Double? = null, val alphaTo: Double? = null,
-    val pivot: List<Double>? = null
+    val pivot: List<Double>? = null,
+    // move 动画位移向量（B1/B6 统一规范化为 delta）
+    val delta: List<Double>? = null
 )
 
 /**
@@ -238,12 +260,25 @@ data class BenchLabel(
 @Serializable
 data class BenchReadout(val text: String = "", val show: BenchShow? = null)
 
+/** 公式读数：expr 只含参数键/prog 与常用函数，面板实时求值。 */
+@Serializable
+data class BenchFormula(
+    val name: String = "", val expr: String = "",
+    val unit: String = "", val basis: String? = null
+)
+
+/** 现象清单：进程 >= at 时点亮。 */
+@Serializable
+data class BenchPhenomenon(val text: String = "", val at: Double = 0.5, val step: Int = -1)
+
 @Serializable
 data class BenchSpec(
     val parts: List<BenchPart> = emptyList(),
     val particles: List<BenchParticle> = emptyList(),
     val labels: List<BenchLabel> = emptyList(),
-    val readouts: List<BenchReadout> = emptyList()
+    val readouts: List<BenchReadout> = emptyList(),
+    val readoutFormulas: List<BenchFormula> = emptyList(),
+    val phenomena: List<BenchPhenomenon> = emptyList()
 )
 
 // ---------- 结构化真题：papers-structured/*.json（套数/题数随入库变化，以 index.json 实测为准） ----------

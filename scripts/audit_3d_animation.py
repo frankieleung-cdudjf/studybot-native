@@ -31,7 +31,9 @@ SCENE2FN = {'field3d':'buildField','sphere3d':'buildSphere','reaction3d':'buildR
  'vessel3d':'buildVessel','decay3d':'buildDecay','pendulum3d':'buildPendulum',
  'doubleslit3d':'buildDoubleslit','collision3d':'buildCollision','solid3d':'buildSolid',
  'mol3d':'buildMol','lattice3d':'buildLattice','beaker3d':'buildBeaker',
- 'electro3d':'buildElectro','plant3d':'buildPlant','curve3d':'buildCurve','bio3d':'buildBio'}
+ 'electro3d':'buildElectro','plant3d':'buildPlant','curve3d':'buildCurve','bio3d':'buildBio',
+ 'chembench3d':'buildChemBench','biobench3d':'buildChemBench','physbench3d':'buildChemBench',
+ 'mathbench3d':'buildChemBench','mol-explorer3d':'buildChemBench'}
 
 def overlay_scenes(src, marker):
     """动态层函数里 switch/case 覆盖的场景集合。"""
@@ -44,7 +46,7 @@ def main():
     models = []
     for f in sorted(glob.glob(os.path.join(ROOT, 'ios/StudyBot/Resources/demo-packs/*.json'))):
         models += json.load(open(f))
-    builtin = 4  # Stores.builtinDemos: 正弦/平抛/弹性碰撞/原电池
+    builtin = 1  # Stores.builtinDemos: 只留平抛（B8 其余并入宿主页签）
     true3d = [m for m in models if m.get('engine') == 'scenekit']
     geo = [m for m in models if m.get('engine') != 'scenekit']
     ios_f, ios_src = funcs('ios/StudyBot/True3DViews.swift', r'private func (build\w+)\(\)')
@@ -75,7 +77,7 @@ def main():
                         scene_dynamic(m, and_f, and_overlay, r'effProgress|\bprog\b')))
     ios_dyn = sum(1 for _, a, _ in rows if a); and_dyn = sum(1 for _, _, b in rows if b)
     print(f"模型总数 {len(models)+builtin} = 真3D {len(true3d)} + 地理2D {len(geo)} + 内置 {builtin}")
-    print(f"科目分布 {dict(collections.Counter(m['subject'] for m in models))} + 内置 math1/physics2/chem1")
+    print(f"科目分布 {dict(collections.Counter(m['subject'] for m in models))} + 内置 physics1")
     print(f"iOS  播放驱动全量: {ios_driver_all} | 场景随进程变化: {ios_dyn}/{len(true3d)} | 滑杆prog同步: {ios_sync} | overlay场景: {sorted(ios_overlay)}")
     print(f"安卓 播放驱动全量: {and_driver_all} | 场景随进程变化: {and_dyn}/{len(true3d)} | 滑杆prog同步: {and_sync} | overlay场景: {sorted(and_overlay)}")
     by_scene = collections.Counter(m['data']['scene'] for m in true3d)
@@ -84,7 +86,7 @@ def main():
     print(f"场景静态（任一端不随进程）: {len(bad)}")
     for b in bad: print("  STATIC", *b)
     ok = ios_driver_all and and_driver_all and ios_sync and and_sync and not bad
-    print("AUDIT", "PASS 205/205 播放驱动+场景动态+滑杆联动" if ok else "FAIL")
+    print("AUDIT", "PASS 全量播放驱动+场景动态+滑杆联动" if ok else "FAIL")
     return 0 if ok else 1
 
 if __name__ == '__main__':

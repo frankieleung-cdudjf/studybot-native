@@ -106,7 +106,8 @@ struct FormulaItem: Decodable, Identifiable, Hashable {
     var grade: String?
 }
 
-// MARK: - 演示模型 demo-packs/*.json（共 203 个：真 3D 187 + 地理 2D 16；化学标杆 5 个走 chembench3d 共享定义）
+// MARK: - 演示模型 demo-packs/*.json（共 172 个数据模型：真 3D 156 + 地理 2D 16；
+// B1/B6/B3/B45/B7/B8 全量走 bench 共享定义通用解释器，另 + 1 个内置平抛 = 173 独立页）
 
 enum JSONScalar: Decodable, Hashable {
     case text(String)
@@ -169,6 +170,19 @@ struct DemoData: Decodable, Hashable {
     /// 全部写在 demo-chem-benchmark.json 一份文件里，iOS 与 Android 字节一致、
     /// 各自用通用解释器渲染，改装置只改 JSON 不改双端代码。
     var bench: BenchSpec?
+    /// B8 宿主页签（探索器变体/旧条目深链落点）：点页签预置参数，旧名别名见 DemoModel.aliases
+    var tabs: [DemoTab]? = nil
+}
+
+/// B8 页签：presetParams 为打开时预置的参数（深链/别名命中同此），aliases 为旧名搜索 token
+struct DemoTab: Decodable, Hashable {
+    var tabId: String
+    var label: String
+    var presetParams: [String: Double]?
+    var readouts: [String]?
+    var steps: [String]?
+    var sourceOldIds: [String]?
+    var aliases: [String]?
 }
 
 /// 共享定义中的条件显示（如乙烯 T>=155 显示乙烯、T<155 显示乙醚）
@@ -176,6 +190,13 @@ struct BenchShow: Decodable, Hashable {
     var k: String
     var op: String
     var v: Double
+    /// 第二/第三条件（与第一条件 AND，如 variant==i、mode/lonePair 开关）
+    var k2: String? = nil
+    var op2: String? = nil
+    var v2: Double? = nil
+    var k3: String? = nil
+    var op3: String? = nil
+    var v3: Double? = nil
 }
 
 /// 部件动画：由 progress(0...1) 在窗口 [t0,t1] 内驱动
@@ -198,6 +219,8 @@ struct BenchAnim: Decodable, Hashable {
     var alphaFrom: Double?
     var alphaTo: Double?
     var pivot: [Double]?
+    /// move 动画位移向量（B1 绝对起止/B6 偏移统一规范化为 delta，进程窗口内线性插值）
+    var delta: [Double]? = nil
 }
 
 /// 装置部件：type = box/cyl(rTop,rBot,h)/sphere(r)/cone(r,h)/torus(R,r)/rod(from,to)/tube(points)
@@ -264,11 +287,28 @@ struct BenchReadout: Decodable, Hashable {
     var show: BenchShow?
 }
 
+/// 公式读数：expr 只含参数键/prog 与 min/max/abs/sqrt/log10/exp/sin/cos 等，面板实时求值
+struct BenchFormula: Decodable, Hashable {
+    var name: String
+    var expr: String
+    var unit: String
+    var basis: String?
+}
+
+/// 现象清单：进程 >= at 时点亮
+struct BenchPhenomenon: Decodable, Hashable {
+    var text: String
+    var at: Double
+    var step: Int
+}
+
 struct BenchSpec: Decodable, Hashable {
     var parts: [BenchPart]
     var particles: [BenchParticle]
     var labels: [BenchLabel]
     var readouts: [BenchReadout]
+    var readoutFormulas: [BenchFormula]? = nil
+    var phenomena: [BenchPhenomenon]? = nil
 }
 
 struct DemoModel: Decodable, Identifiable, Hashable {
@@ -287,15 +327,18 @@ struct DemoModel: Decodable, Identifiable, Hashable {
     var engine: String?
     var params: [DemoParam]
     var data: DemoData
+    /// B8 别名搜索 token（旧名/id/同义词）：搜旧名命中宿主页并预置页签，不产生死链
+    var aliases: [String]?
 
     // 代码内置模型用
     init(id: String, kind: String, subject: String, grade: String? = nil, name: String,
          kw: String? = nil, desc: String? = nil, formula: String? = nil, point: String? = nil,
          engine: String? = nil,
-         params: [DemoParam] = [], data: DemoData) {
+         params: [DemoParam] = [], data: DemoData, aliases: [String]? = nil) {
         self.id = id; self.kind = kind; self.subject = subject; self.grade = grade
         self.name = name; self.kw = kw; self.desc = desc; self.formula = formula
         self.point = point; self.q = nil; self.engine = engine; self.params = params; self.data = data
+        self.aliases = aliases
     }
 }
 

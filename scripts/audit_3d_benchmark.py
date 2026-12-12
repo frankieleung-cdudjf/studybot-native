@@ -4,7 +4,7 @@
 校验：①共享规格 benchmark-3d-spec.json 的模型 id 在 demo 数据/内置中存在；
 ②双端 builder 都有 BENCHMARK-3D 标记与关键真实几何（非悬空假动态）；
 ③数值公式独立复算（平抛/向心/电磁感应/DNA 氢键/圆锥离心率/正方体截面边数）；
-④demo JSON 三镜像一致；⑤模型总数仍 205（不塞填充、不删模型）。
+④demo JSON 三镜像一致；⑤模型总数 173（172 数据 + 1 内置，B8 合并后口径）。
 退出码 0 = 全过。
 """
 import json, glob, math, os, sys, itertools
@@ -14,11 +14,9 @@ def read(p): return open(os.path.join(ROOT, p)).read()
 
 spec = json.load(open(os.path.join(ROOT, "shared-data/demo-packs/benchmark-3d-spec.json")))
 models = []
-for f in sorted(glob.glob(os.path.join(ROOT, "shared-data/demo-packs/demo-true3d-batch*.json"))):
+for f in sorted(glob.glob(os.path.join(ROOT, "shared-data/demo-packs/demo-*.json"))):
     models += json.load(open(f))
-models += json.load(open(os.path.join(ROOT,"shared-data/demo-packs/demo-chem-benchmark.json")))
-ids = {m["id"] for m in models} | {"builtin-projectile", "builtin-sine",
-                                   "builtin-collision", "builtin-galvanic"}
+ids = {m["id"] for m in models} | {"builtin-projectile"}
 ios = read("ios/StudyBot/True3DViews.swift")
 ios_proj = read("ios/StudyBot/PhysSimViews.swift") + read("ios/StudyBot/Stores.swift")
 andr = read("android/app/src/main/java/com/tifen/review/ui/screens/True3DView.kt")
@@ -93,7 +91,7 @@ check(f"ellipse c={c:.2f} e={e:.2f} directrix x=±{a/e:.2f} 2a=6",
       abs(a / e - 4.02) < 0.01)
 
 # ④ 三镜像一致
-for f in sorted(glob.glob(os.path.join(ROOT, "shared-data/demo-packs/demo-true3d-batch*.json"))):
+for f in sorted(glob.glob(os.path.join(ROOT, "shared-data/demo-packs/demo-*.json"))):
     base = os.path.basename(f)
     same = (open(f, "rb").read()
             == open(os.path.join(ROOT, "ios/StudyBot/Resources/demo-packs", base), "rb").read()
@@ -103,8 +101,8 @@ for f in sorted(glob.glob(os.path.join(ROOT, "shared-data/demo-packs/demo-true3d
 # ⑤ 总数不增不减
 geo = json.load(open(os.path.join(ROOT, "shared-data/demo-packs/demo-geo.json")))
 true3d = [x for x in models if x.get("engine") == "scenekit"]
-check(f"total 207 = true3d {len(true3d)} + geo {len(geo)} + builtin 4",
-      len(true3d) == 187 and len(geo) == 16)
+check(f"total 173 = true3d {len(true3d)} + geo {len(geo)} + builtin 1",
+      len(true3d) == 156 and len(geo) == 16)
 
 print("AUDIT", "PASS benchmark 7+1" if not fails else f"FAIL {fails}")
 sys.exit(0 if not fails else 1)

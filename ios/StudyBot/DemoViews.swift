@@ -1,4 +1,5 @@
-// StudyBot v9 — 图形演示：201 个数据模型（真 3D 185 + 地理 2D 16）+ 4 个内置模型（正弦/平抛/弹性碰撞/原电池）。
+// StudyBot v9 — 图形演示：172 个数据模型（真 3D 156 + 地理 2D 16）+ 1 个内置平抛 = 173 独立页。
+// B8：33 条旧条目并入宿主页签/探索器，旧名别名搜索直达页签，不产生死链。
 // 点一行在该行下方内联展开详情（紧贴该行，不跳页面底部）。
 // 函数图用 Swift Charts（含零点/极值标注、渐近线断开）；其余用 SwiftUI Canvas 动态画布，
 // 通用渲染器 + 参数滑杆，绝不只显示静态小球。
@@ -12,6 +13,8 @@ struct DemosView: View {
     @State private var subjectFilter = "全部"
     @State private var gradeFilter = "全部"
     @State private var expandedId: String?
+    /// B8 别名深链：展开时预置的页签（旧名命中宿主时直达对应页签）
+    @State private var expandedTabId: String?
 
     var subjects: [String] {
         ["全部"] + store.subjectOrder.map { store.subjectName($0) }
@@ -23,14 +26,37 @@ struct DemosView: View {
         return g
     }
 
+    /// B8 别名命中页签：页签别名精确/包含命中优先，其次模型别名
+    func matchedTab(_ m: DemoModel, _ q: String) -> DemoTab? {
+        guard !q.isEmpty else { return nil }
+        let tabs = m.data.tabs ?? []
+        if let t = tabs.first(where: { ($0.aliases ?? []).contains(q) }) { return t }
+        if let t = tabs.first(where: { ($0.aliases ?? []).contains { $0.contains(q) } }) { return t }
+        return nil
+    }
+
+    func matchScore(_ m: DemoModel, _ q: String) -> Int? {
+        if m.name == q || m.id == q { return 0 }
+        if matchedTab(m, q) != nil && (m.data.tabs ?? []).contains(where: {
+            ($0.aliases ?? []).contains(q) }) { return 1 }
+        if (m.aliases ?? []).contains(q) { return 2 }
+        if matchedTab(m, q) != nil { return 3 }
+        if (m.aliases ?? []).contains(where: { $0.contains(q) }) || m.id.contains(q) { return 4 }
+        if m.name.contains(q) { return 5 }
+        if (m.kw ?? "").contains(q) || (m.desc ?? "").contains(q) { return 6 }
+        return nil
+    }
+
     var filtered: [DemoModel] {
         let q = query.trimmingCharacters(in: .whitespacesAndNewlines)
-        return store.demos.filter { m in
+        let base = store.demos.filter { m in
             if subjectFilter != "全部" && store.subjectName(m.subject) != subjectFilter { return false }
             if gradeFilter != "全部" && m.grade != gradeFilter { return false }
-            guard !q.isEmpty else { return true }
-            return m.name.contains(q) || (m.kw ?? "").contains(q) || (m.desc ?? "").contains(q)
+            return true
         }
+        guard !q.isEmpty else { return base }
+        return base.compactMap { m in matchScore(m, q).map { (m, $0) } }
+            .sorted { $0.1 < $1.1 }.map { $0.0 }
     }
 
     private func demoTint(_ subject: String) -> Color {
@@ -82,7 +108,13 @@ struct DemosView: View {
                         VStack(alignment: .leading, spacing: 0) {
                             Button {
                                 withAnimation(SBAnim.spring) {
-                                    expandedId = (expandedId == model.id) ? nil : model.id
+                                    if expandedId == model.id {
+                                        expandedId = nil; expandedTabId = nil
+                                    } else {
+                                        expandedId = model.id
+                                        expandedTabId = matchedTab(model,
+                                            query.trimmingCharacters(in: .whitespacesAndNewlines))?.tabId
+                                    }
                                 }
                             } label: {
                                 HStack(alignment: .top, spacing: 12) {
@@ -103,6 +135,11 @@ struct DemosView: View {
                                         if let desc = model.desc {
                                             Text(desc).font(.subheadline).foregroundStyle(.secondary).lineLimit(2)
                                         }
+                                        if let tab = matchedTab(model,
+                                                query.trimmingCharacters(in: .whitespacesAndNewlines)) {
+                                            Text("「\(query.trimmingCharacters(in: .whitespacesAndNewlines))」→ \(model.name) · \(tab.label)")
+                                                .font(.caption).foregroundStyle(.blue)
+                                        }
                                     }
                                     Spacer(minLength: 0)
                                     Image(systemName: expandedId == model.id ? "chevron.up" : "chevron.down")
@@ -116,7 +153,7 @@ struct DemosView: View {
                             }
                             .buttonStyle(PressableButtonStyle())
                             if expandedId == model.id {
-                                DemoDetailView(model: model)
+                                DemoDetailView(model: model, initialTabId: expandedTabId)
                                     .padding(.top, 12)
                                     .sbAppear()
                             }
@@ -144,6 +181,9 @@ struct DemosView: View {
 
 struct DemoDetailView: View {
     var model: DemoModel
+    /// B8 深链页签：打开即预置该页签参数并高亮
+    var initialTabId: String? = nil
+    @State private var activeTabId: String?
     @State private var params: [String: Double] = [:]
     @State private var phase: Double = 0
     /// v9.2 通用交互：每个模型都有播放/暂停 + 进程滑杆（与参数滑杆并列为 ≥2 个控件）
@@ -152,6 +192,10 @@ struct DemoDetailView: View {
     /// v9.4 Lane D 真 3D 显示控制（坐标系/字母/数值/纯模型）与视角重置计数
     @State private var displayFlags = True3DDisplayFlags()
     @State private var cameraResetNonce = 0
+    // B0 面板外壳（INVENTORY §1.1）：横屏/iPad 右侧参数面板，竖屏底部面板
+    @Environment(\.horizontalSizeClass) private var hSizeClass
+    @Environment(\.verticalSizeClass) private var vSizeClass
+    private var sidePanel: Bool { vSizeClass == .compact || hSizeClass == .regular }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
@@ -164,62 +208,24 @@ struct DemoDetailView: View {
             if let point = model.point {
                 Text(point).font(.footnote).foregroundStyle(.secondary)
             }
-            // 参数滑杆
-            ForEach(model.params, id: \.k) { p in
-                VStack(alignment: .leading, spacing: 2) {
-                    HStack {
-                        Text(p.label).font(.subheadline)
-                        Spacer()
-                        Text(formatNumber(params[p.k] ?? p.def)).font(.subheadline.monospacedDigit())
-                    }
-                    Slider(value: Binding(
-                        get: { params[p.k] ?? p.def },
-                        set: { params[p.k] = $0 }
-                    ), in: p.min...p.max, step: p.step)
-                    .frame(minHeight: 44)
-                }
-            }
-            // v9.2 通用播放控制：播放/暂停 + 进程（驱动场景动画与步骤高亮）
-            HStack(spacing: 12) {
-                Button(playing ? "⏸ 暂停" : "▶ 播放") {
-                    if !playing && progress >= 0.999 { progress = 0 }
-                    playing.toggle()
-                }
-                    .frame(minWidth: 88, minHeight: 44)
-                    .buttonStyle(GlassProminentButtonStyle())
-                VStack(alignment: .leading, spacing: 2) {
-                    HStack {
-                        Text("进程").font(.subheadline)
-                        Spacer()
-                        Text("\(Int(progress * 100))%").font(.subheadline.monospacedDigit())
-                    }
-                    Slider(value: $progress, in: 0...1)
-                        .frame(minHeight: 44)
-                }
-            }
-            // v9.3 Lane D 真 3D：engine == "scenekit" 的模型走 SceneKit 原生渲染
-            // （轨道相机 + 实时读数 + 复合场数值输入）；旧模型继续走 2D Canvas。
             if model.engine == "scenekit" {
-                True3DDisplayBar(flags: $displayFlags) {
-                    cameraResetNonce += 1
-                }
-                True3DSceneView(model: model, params: $params, progress: progress,
-                                playing: playing, flags: displayFlags,
-                                resetNonce: cameraResetNonce)
-                    .frame(height: 320)
-                    .frame(maxWidth: .infinity)
-                True3DReadoutView(model: model, params: currentParams, progress: progress,
-                                  flags: displayFlags)
-                // 复合场数值输入只在坐标系打开时出现（演示空间口径：开着坐标系才输坐标换情况）
-                if model.data.scene == "field3d", displayFlags.coords {
-                    True3DFieldNumberFields(params: $params)
-                }
-                // v94-groove：圆槽专属控制（初速度预设 + 分阶段跳转）
-                if model.data.scene == "groove3d" {
-                    GrooveStageControls(model: model, params: $params, progress: $progress,
-                                        playing: $playing)
+                // B0 统一外壳：视口（左/上）+ 参数面板（右/下：模型名·考点 / 参数滑杆 /
+                // 实时读数 / 步骤页签 / 播放坞），拖参数时模型始终在同一视口内。
+                if sidePanel {
+                    HStack(alignment: .top, spacing: 12) {
+                        sceneColumn
+                        controlPanel.frame(width: 300)
+                    }
+                } else {
+                    VStack(alignment: .leading, spacing: 12) {
+                        sceneColumn
+                        controlPanel
+                    }
                 }
             } else {
+                hostTabs
+                paramSliders
+                playbackDock
                 // 实验场景画布只给数据里明确写了 scene 的模型（地理 2D 16 个）；
                 // 内置正弦/平抛无 scene，此前按 kind 推断成「运动轨道」小车叠在
                 // 原电池等模型上方错配（真机截图），现不再推断叠加。
@@ -231,8 +237,10 @@ struct DemoDetailView: View {
                 DemoCanvasView(model: model, params: currentParams, phase: $phase)
                     .frame(maxWidth: .infinity)
             }
-            // v9.2 实时读数（参数 + 现象）
-            Text(readoutLine).font(.subheadline).foregroundStyle(.primary)
+            // v9.2 实时读数（参数 + 现象）；真 3D 的实时读数在 B0 面板内，不再重复
+            if model.engine != "scenekit" {
+                Text(readoutLine).font(.subheadline).foregroundStyle(.primary)
+            }
             if let phenomenon = model.data.phenomenon {
                 Text("现象：\(phenomenon)").font(.footnote).foregroundStyle(.secondary)
             }
@@ -247,7 +255,7 @@ struct DemoDetailView: View {
                 }
             }
             // v9.2 操作步骤（按进程高亮当前步；圆槽用专属阶段控制，此处跳过）
-            if model.data.scene != "groove3d",
+            if model.engine != "scenekit", model.data.scene != "groove3d",
                let steps = model.data.steps, !steps.isEmpty {
                 VStack(alignment: .leading, spacing: 6) {
                     Text("操作步骤").font(.subheadline.bold())
@@ -270,6 +278,11 @@ struct DemoDetailView: View {
         .onAppear {
             var initial: [String: Double] = [:]
             for p in model.params { initial[p.k] = p.def }
+            if let tabId = initialTabId,
+               let tab = (model.data.tabs ?? []).first(where: { $0.tabId == tabId }) {
+                for (k, v) in tab.presetParams ?? [:] { initial[k] = v }
+                activeTabId = tabId
+            }
             params = initial
             phase = Double(model.params.first(where: { $0.k == "phase" })?.def ?? 0)
             progress = Double(model.params.first(where: { $0.k == "prog" })?.def ?? 50) / 100
@@ -306,6 +319,151 @@ struct DemoDetailView: View {
             } else {
                 let next = progress + 0.05 / 8.0
                 progress = next >= 1 ? next - 1 : next
+            }
+        }
+    }
+
+    // MARK: B0 面板外壳组件（双端同构，见 Android DemoScreen）
+
+    /// B8 宿主页签（探索器变体/旧条目落点）：点页签预置参数，显示页签读数与步骤
+    @ViewBuilder
+    private var hostTabs: some View {
+        if let tabs = model.data.tabs, !tabs.isEmpty {
+            VStack(alignment: .leading, spacing: 6) {
+                Text("页签").font(.subheadline.bold())
+                ScrollView(.horizontal, showsIndicators: false) {
+                    HStack(spacing: 6) {
+                        ForEach(tabs, id: \.tabId) { tab in
+                            Button {
+                                activeTabId = tab.tabId
+                                for (k, v) in tab.presetParams ?? [:] { params[k] = v }
+                            } label: {
+                                Text(tab.label)
+                                    .font(.caption)
+                                    .padding(.horizontal, 10)
+                                    .frame(minHeight: 44)
+                                    .background(activeTabId == tab.tabId
+                                                ? Color.blue.opacity(0.85)
+                                                : Color.primary.opacity(0.08),
+                                                in: Capsule())
+                                    .foregroundStyle(activeTabId == tab.tabId
+                                                     ? Color.white : Color.primary)
+                            }
+                            .buttonStyle(.plain)
+                        }
+                    }
+                }
+                if let tab = tabs.first(where: { $0.tabId == activeTabId }) {
+                    ForEach(tab.readouts ?? [], id: \.self) { line in
+                        Text(line).font(.footnote).foregroundStyle(.secondary)
+                    }
+                    ForEach(tab.steps ?? [], id: \.self) { line in
+                        Text(line).font(.footnote).foregroundStyle(.secondary)
+                    }
+                }
+            }
+        }
+    }
+
+    private var sceneColumn: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            True3DDisplayBar(flags: $displayFlags) { cameraResetNonce += 1 }
+            True3DSceneView(model: model, params: $params, progress: progress,
+                            playing: playing, flags: displayFlags,
+                            resetNonce: cameraResetNonce)
+                .frame(height: 320)
+                .frame(maxWidth: .infinity)
+        }
+        .frame(maxWidth: .infinity)
+    }
+
+    /// 右侧/底部参数面板：模型名+考点 → 参数滑杆 → 实时读数 → 步骤页签 → 播放坞
+    private var controlPanel: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Text(model.name).font(.headline)
+            if let point = model.point {
+                Text(point).font(.footnote).foregroundStyle(.secondary)
+            }
+            hostTabs
+            paramSliders
+            Divider()
+            Text("实时读数").font(.subheadline.bold())
+            True3DReadoutView(model: model, params: currentParams, progress: progress,
+                              flags: displayFlags)
+            if model.data.scene == "field3d", displayFlags.coords {
+                True3DFieldNumberFields(params: $params)
+            }
+            if model.data.scene == "groove3d" {
+                GrooveStageControls(model: model, params: $params, progress: $progress,
+                                    playing: $playing)
+            } else if let steps = model.data.steps, !steps.isEmpty {
+                stepTabs(steps)
+            }
+            Divider()
+            playbackDock
+        }
+        .padding(12)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .glassCard(cornerRadius: 16)
+    }
+
+    /// 步骤页签：点页签跳到该步进程中点并暂停；播放时页签随进程自动高亮（INVENTORY §1.1）
+    private func stepTabs(_ steps: [String]) -> some View {
+        let current = min(Int(progress * Double(steps.count)), steps.count - 1)
+        return VStack(alignment: .leading, spacing: 6) {
+            Text("步骤").font(.subheadline.bold())
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 6) {
+                    ForEach(steps.indices, id: \.self) { idx in
+                        Button("步骤\(idx + 1)") {
+                            playing = false
+                            progress = (Double(idx) + 0.5) / Double(steps.count)
+                        }
+                        .frame(minHeight: 44)
+                        .buttonStyle(.bordered)
+                        .tint(idx == current ? .orange : .secondary)
+                    }
+                }
+            }
+            Text(steps[current])
+                .font(.subheadline)
+                .frame(maxWidth: .infinity, alignment: .leading)
+        }
+    }
+
+    private var paramSliders: some View {
+        ForEach(model.params, id: \.k) { p in
+            VStack(alignment: .leading, spacing: 2) {
+                HStack {
+                    Text(p.label).font(.subheadline)
+                    Spacer()
+                    Text(formatNumber(params[p.k] ?? p.def)).font(.subheadline.monospacedDigit())
+                }
+                Slider(value: Binding(
+                    get: { params[p.k] ?? p.def },
+                    set: { params[p.k] = $0 }
+                ), in: p.min...p.max, step: p.step)
+                .frame(minHeight: 44)
+            }
+        }
+    }
+
+    private var playbackDock: some View {
+        HStack(spacing: 12) {
+            Button(playing ? "⏸ 暂停" : "▶ 播放") {
+                if !playing && progress >= 0.999 { progress = 0 }
+                playing.toggle()
+            }
+                .frame(minWidth: 88, minHeight: 44)
+                .buttonStyle(GlassProminentButtonStyle())
+            VStack(alignment: .leading, spacing: 2) {
+                HStack {
+                    Text("进程").font(.subheadline)
+                    Spacer()
+                    Text("\(Int(progress * 100))%").font(.subheadline.monospacedDigit())
+                }
+                Slider(value: $progress, in: 0...1)
+                    .frame(minHeight: 44)
             }
         }
     }
