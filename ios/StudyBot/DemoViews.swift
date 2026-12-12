@@ -143,7 +143,10 @@ struct DemoDetailView: View {
             }
             // v9.2 通用播放控制：播放/暂停 + 进程（驱动场景动画与步骤高亮）
             HStack(spacing: 12) {
-                Button(playing ? "⏸ 暂停" : "▶ 播放") { playing.toggle() }
+                Button(playing ? "⏸ 暂停" : "▶ 播放") {
+                    if !playing && progress >= 0.999 { progress = 0 }
+                    playing.toggle()
+                }
                     .frame(minWidth: 88, minHeight: 44)
                     .buttonStyle(GlassProminentButtonStyle())
                 VStack(alignment: .leading, spacing: 2) {
@@ -152,7 +155,7 @@ struct DemoDetailView: View {
                         Spacer()
                         Text("\(Int(progress * 100))%").font(.subheadline.monospacedDigit())
                     }
-                    Slider(value: $progress, in: 0...1, step: 0.05)
+                    Slider(value: $progress, in: 0...1)
                         .frame(minHeight: 44)
                 }
             }
@@ -230,20 +233,37 @@ struct DemoDetailView: View {
             progress = Double(model.params.first(where: { $0.k == "prog" })?.def ?? 50) / 100
         }
         .onChange(of: params) { _, newParams in
-            if let prog = newParams["prog"] { progress = prog / 100 }
+            if let prog = newParams["prog"], abs(prog / 100 - progress) > 0.0001 {
+                progress = prog / 100
+            }
         }
-        // v94-groove：播放时按真实时长推进进程（此前 playing 对真 3D 不起作用，
-        // 进程只能手拖滑杆）。只对圆槽生效，其他模型不受影响。
+        // 滑杆联动单数据源：进程滑杆/播放推进 progress 时回写 params["prog"]，
+        // 使读 prog 参数的场景（工业反应器/有丝分裂/电路充电）与进程滑杆同步。
+        .onChange(of: progress) { _, newProgress in
+            if model.params.contains(where: { $0.k == "prog" }) {
+                params["prog"] = progress * 100
+            }
+            _ = newProgress
+        }
+        // v9.87 播放驱动全量修复：此前定时器只对 groove3d 生效，其余 204 个模型
+        // 点播放纹丝不动（Victoria 真机截图）。现全部模型播放都推进 progress：
+        // 圆槽按真实物理时长播完停住；其余模型 8 秒一轮、播完自动循环，
+        // 进程滑杆、场景、实时读数、步骤高亮全部随 progress 同步变化。
         .onReceive(Timer.publish(every: 0.05, on: .main, in: .common).autoconnect()) { _ in
-            guard playing, model.data.scene == "groove3d" else { return }
-            let tl = True3D.grooveTimeline(v0: params["v0"] ?? 8, m: params["m"] ?? 1,
-                                           M: params["M"] ?? 3, Rg: params["Rg"] ?? 1)
-            let next = progress + 0.05 / tl.duration
-            if next >= 1 {
-                progress = 1
-                playing = false
+            guard playing else { return }
+            if model.data.scene == "groove3d" {
+                let tl = True3D.grooveTimeline(v0: params["v0"] ?? 8, m: params["m"] ?? 1,
+                                               M: params["M"] ?? 3, Rg: params["Rg"] ?? 1)
+                let next = progress + 0.05 / tl.duration
+                if next >= 1 {
+                    progress = 1
+                    playing = false
+                } else {
+                    progress = next
+                }
             } else {
-                progress = next
+                let next = progress + 0.05 / 8.0
+                progress = next >= 1 ? next - 1 : next
             }
         }
     }
@@ -1062,7 +1082,7 @@ struct LabSceneCanvasView: View {
     var body: some View {
         TimelineView(.animation) { timeline in
             Canvas { ctx, size in
-                let t = playing ? timeline.date.timeIntervalSinceReferenceDate : progress * 10
+                let t = progress * 10 // v9.87：与进程滑杆单数据源，播放推进 progress 即动画
                 let w = size.width, h = size.height
                 // 实验台
                 var bench = Path()
