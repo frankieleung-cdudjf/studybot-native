@@ -201,7 +201,7 @@ struct BrowserHomeView: View {
     @EnvironmentObject private var downloads: DownloadManager
     @StateObject private var historyStore = BrowserHistoryStore()
     @State private var address = ""
-    @State private var engine = "Bing"
+    @State private var engine = (UserDefaults.standard.string(forKey: "browserSearchEngine") == "baidu" ? "百度" : "Bing")
     @State private var safariURL: URL?
     @State private var fileURL = ""
     @State private var downloadMessage: String?
@@ -219,6 +219,9 @@ struct BrowserHomeView: View {
                     Text("百度").tag("百度")
                 }
                 .pickerStyle(.segmented)
+                .onChange(of: engine) { _, newValue in
+                    UserDefaults.standard.set(newValue == "百度" ? "baidu" : "bing", forKey: "browserSearchEngine")
+                }
                 Button("打开") { openAddress() }
                     .frame(maxWidth: .infinity, minHeight: 44)
                     .buttonStyle(GlassProminentButtonStyle())
@@ -603,8 +606,15 @@ struct DownloadRecordRow: View {
 
 struct SettingsView: View {
     @EnvironmentObject private var favorites: FavoritesStore
+    @EnvironmentObject private var downloads: DownloadManager
     @State private var showClearConfirm = false
     @State private var showCleared = false
+    // v9.52 备份与恢复
+    @State private var exportedBackupURL: URL?
+    @State private var showBackupImporter = false
+    @State private var pendingBackup: BackupFile?
+    @State private var backupMessage: String?
+    @State private var showBackupMessage = false
 
     // 版本号运行时读 Bundle（Info.plist 的 CFBundleShortVersionString / CFBundleVersion），不写死。
     private var appVersion: String {
@@ -636,6 +646,30 @@ SecureField("API Key（仅保存在本机）", text: $favorites.apiKey)
                 Text("Key 与模型只保存在本机 UserDefaults，不会上传到任何服务器。DeepSeek 用 deepseek-chat（纯文字，靠本机 OCR 识别题干）；豆包默认用视觉模型直接看图，若在火山引擎方舟建了推理接入点，请把接入点 ID（ep-…）填在上面。未填 Key 时拍照解题会明确提示去设置填写，不会假装已解出。")
                     .font(.footnote).foregroundStyle(.secondary)
             }
+            Section(header: Text("备份与恢复")) {
+                Text("导出 JSON 备份本机数据：学习进度（已学模块）、错题、收藏、试卷收藏、引用次数、合成套题、演练记录、浏览器收藏/历史与设置项。备份不含 API Key、密码、验证码等任何密钥；教材、下载文件与合成套题 PDF 本身不在备份内，仅含记录。")
+                    .font(.footnote).foregroundStyle(.secondary)
+                Button("导出备份（JSON）") {
+                    do {
+                        exportedBackupURL = try BackupStore.exportToFile(favorites: favorites, downloads: downloads)
+                        backupMessage = "备份已生成：\(exportedBackupURL?.lastPathComponent ?? "")。点下方「保存/分享备份文件」存到文件或其他应用。"
+                    } catch {
+                        backupMessage = "导出失败：\(error.localizedDescription)"
+                    }
+                    showBackupMessage = true
+                }
+                .frame(minHeight: 44)
+                if let url = exportedBackupURL {
+                    ShareLink(item: url) {
+                        Label("保存/分享备份文件", systemImage: "square.and.arrow.up")
+                    }
+                    .frame(minHeight: 44)
+                }
+                Button("导入备份（JSON）") { showBackupImporter = true }
+                    .frame(minHeight: 44)
+                Text("导入先校验格式、版本与 checksum 并展示摘要，确认后才恢复。默认合并：集合并集去重、数值取最大值（如引用次数）、时间取较新；覆盖为备选，覆盖前会自动备份当前数据。导入不会改动本机 API Key。")
+                    .font(.footnote).foregroundStyle(.secondary)
+            }
             Section(header: Text("数据")) {
                 Button("清除收藏与错题记录", role: .destructive) { showClearConfirm = true }
                     .frame(minHeight: 44)
@@ -663,5 +697,77 @@ showCleared = true
         .alert("已清除", isPresented: $showCleared) {
             Button("好的", role: .cancel) {}
         }
+        .fileImporter(isPresented: $showBackupImporter,
+                      allowedContentTypes: [.json],
+                      allowsMultipleSelection: false) { result in
+            switch result {
+            case .success(let urls):
+                guard let url = urls.first else { return }
+                let scoped = url.startAccessingSecurityScopedResource()
+                defer { if scoped { url.stopAccessingSecurityScopedResource() } }
+                do {
+                    let raw = try Data(contentsOf: url)
+                    pendingBackup = try BackupEngine.parseAndValidate(raw)
+                } catch let e as BackupError {
+                    backupMessage = e.errorDescription
+                    showBackupMessage = true
+                } catch {
+                    backupMessage = "读取备份文件失败：\(error.localizedDescription)，现有数据未改动。"
+                    showBackupMessage = true
+                }
+            case .failure(let error):
+                backupMessage = "选择文件失败：\(error.localizedDescription)，现有数据未改动。"
+                showBackupMessage = true
+            }
+        }
+        .confirmationDialog(
+            pendingBackup.map { "导入备份？导出于 \($0.exportedAt)（\($0.platform) · App \($0.appVersion)）" } ?? "导入备份？",
+            isPresented: Binding(get: { pendingBackup != nil },
+                                 set: { if !$0 { pendingBackup = nil } }),
+            titleVisibility: .visible
+        ) {
+            Button("合并恢复（推荐）") { restorePending(mode: .merge) }
+            Button("覆盖恢复", role: .destructive) { restorePending(mode: .overwrite) }
+            Button("取消", role: .cancel) { pendingBackup = nil }
+        } message: {
+            Text(pendingBackup.map { backupSummaryText($0) } ?? "")
+        }
+        .alert("备份与恢复", isPresented: $showBackupMessage) {
+            Button("好的", role: .cancel) {}
+        } message: {
+            Text(backupMessage ?? "")
+        }
+    }
+
+    private func backupSummaryText(_ f: BackupFile) -> String {
+        let s = f.summary
+        return "收藏 \(s.favoriteQuestions) 题 · 错题 \(s.wrongQuestions) 题 · 试卷收藏 \(s.favoritePapers) 套 · 已学模块 \(s.studiedModules) 个 · 引用计数 \(s.questionRefCounts) 题 · 合成套题 \(s.generatedSets) 套 · 教材记录 \(s.textbooks) 本 · 下载记录 \(s.downloadRecords) 条 · 演练记录 \(s.drillRecords) 条 · 浏览器历史 \(s.browserHistory) 条。备份不含 API Key。合并为默认（去重取最大值）；覆盖前会自动备份当前数据。"
+    }
+
+    private func restorePending(mode: BackupRestoreMode) {
+        guard let pending = pendingBackup else { return }
+        pendingBackup = nil
+        let snapshot = BackupStore.currentData(favorites: favorites, downloads: downloads)
+        do {
+            var autoBackupName = ""
+            if mode == .overwrite {
+                let url = try BackupStore.exportToFile(
+                    favorites: favorites, downloads: downloads, prefix: "StudyBot覆盖前自动备份")
+                autoBackupName = url.lastPathComponent
+                exportedBackupURL = url
+            }
+            let target = mode == .merge
+                ? BackupEngine.merge(current: snapshot, imported: pending.data)
+                : pending.data
+            try BackupStore.apply(target, favorites: favorites, downloads: downloads, snapshot: snapshot)
+            backupMessage = mode == .merge
+                ? "合并恢复完成：已去重合并，数值取最大值、时间取较新。本机 API Key 未改动。"
+                : "覆盖恢复完成。覆盖前当前数据已自动备份为 \(autoBackupName)（可在上方保存/分享）。本机 API Key 未改动。"
+        } catch let e as BackupError {
+            backupMessage = e.errorDescription
+        } catch {
+            backupMessage = "恢复失败：\(error.localizedDescription)。已尝试回滚到导入前数据。"
+        }
+        showBackupMessage = true
     }
 }

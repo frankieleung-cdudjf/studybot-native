@@ -229,7 +229,7 @@ final class FavoritesStore: ObservableObject {
 @Published var studiedModuleIds: Set<Int> = []
 @Published var generatedSets: [GeneratedSet] = []
 /// 考点匹配引用计数（v9.52）：key=题目稳定 id，单题 PDF / 生成套卷成功各 +1。
-@Published var questionRefCounts: [String: Int] = []
+@Published var questionRefCounts: [String: Int] = [:]
 @Published var textbooks: [TextbookFile] = []
 /// 拍照解题 API Key（仅本地保存，不会上传；未填时拍照解题提示去设置填写）
 @Published var apiKey: String = ""
@@ -319,6 +319,23 @@ studiedModuleIds.removeAll()
 save()
 }
 func saveApiSettings() { save() }
+
+/// v9.52 备份恢复写入（白名单字段；不触碰 apiKey）。调用方已全量校验。
+func applyBackupFields(favoriteQuestionIds: Set<String>, wrongQuestionIds: Set<String>,
+                       favoritePaperIds: Set<String>, studiedModuleIds: Set<Int>,
+                       generatedSets: [GeneratedSet], questionRefCounts: [String: Int],
+                       textbooks: [TextbookFile], apiProvider: String, apiModel: String) {
+    self.favoriteQuestionIds = favoriteQuestionIds
+    self.wrongQuestionIds = wrongQuestionIds
+    self.favoritePaperIds = favoritePaperIds
+    self.studiedModuleIds = studiedModuleIds
+    self.generatedSets = generatedSets
+    self.questionRefCounts = questionRefCounts
+    self.textbooks = textbooks
+    self.apiProvider = apiProvider
+    self.apiModel = apiModel
+    save()
+}
 func addTextbook(_ file: TextbookFile) { textbooks.insert(file, at: 0); save()}
 func removeTextbook(_ id: String) {
 if let tb = textbooks.first(where: { $0.id == id}) {
@@ -385,6 +402,13 @@ for r in v { states[r.id] = fileExists(r) ? .done : .failed}
 
 private func save() {
 defaults.set(try? JSONEncoder().encode(records), forKey: "downloadRecords")
+}
+
+/// v9.52 备份恢复：只写下载记录元数据（文件本身不在备份内，缺文件时状态如实为失败）。
+func applyBackupRecords(_ newRecords: [DownloadRecord]) {
+    records = newRecords
+    for r in newRecords { states[r.id] = fileExists(r) ? .done : .failed }
+    save()
 }
 
 func documentsURL() -> URL {

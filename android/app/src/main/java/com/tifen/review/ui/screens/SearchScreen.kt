@@ -55,7 +55,11 @@ import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
 
 @Serializable
-data class SyntheticSet(val name: String, val file: String, val count: Int, val createdAt: Long)
+data class SyntheticSet(
+    val name: String, val file: String, val count: Int, val createdAt: Long,
+    // v9.52 备份跨端字段（旧数据缺省兼容）：题目 id 列表与稳定 id
+    val questionIds: List<String> = emptyList(), val id: String = ""
+)
 
 private val synthJson = Json { ignoreUnknownKeys = true }
 
@@ -393,7 +397,8 @@ private fun MatchingTab() {
                     emptyList()
                 }
                 val updated = prev + SyntheticSet(
-                    name, file?.absolutePath ?: "", questions.size, System.currentTimeMillis()
+                    name, file?.absolutePath ?: "", questions.size, System.currentTimeMillis(),
+                    questionIds = questions.map { it.id }, id = java.util.UUID.randomUUID().toString()
                 )
                 Store.saveSynthetic(context, synthJson.encodeToString(updated))
                 // 引用计数（v9.52）：单题与套卷共用此成功分支，被引用每题 +1；失败分支不计。
