@@ -503,10 +503,12 @@ struct GeneratedSetsView: View {
                             Text("打开").font(.subheadline)
                         }
                         .buttonStyle(.bordered)
+                        // 系统分享面板含「存储到文件」：本地保存与分享到其他应用都在这里。
                         ShareLink(item: url) {
-                            Image(systemName: "square.and.arrow.up")
+                            Label("分享/保存", systemImage: "square.and.arrow.up")
+                                .font(.subheadline)
                         }
-                        .frame(minWidth: 44, minHeight: 44)
+                        .frame(minHeight: 44)
                         .buttonStyle(.bordered)
                     }
                 }
