@@ -1,5 +1,5 @@
 {
-  "batch": "小红书第5批OCR入库（2026-12-12）新增17套/467题（生物74、化学61、物理47、数学62、英语223；双验闸门：独立复算+原答案对照，不一致/印刷错误/无法核实跳过明示，无答案自制参考答案，英语听力信阳卷20题无音频无录音稿跳过、百师联盟听力20题依录音稿补录注明无音频）；逐张OCR+逐题多标签。累计359套、结构化352套/7043题，距25000差17957道。三镜像已同步。语文/地理零新增。",
+  "batch": "v9.67 Lane A英语模拟补缺（2026-12-12，分支v967-mock-eng，基线origin/main=f329647含小红书第5批）新增6套/91题：2025一模应用文通知演讲7题（通知1+演讲稿5+投稿1）、记叙文日记报道7题（日记1+报道1+投稿4+发言1）、体裁范文投诉启事4题（投诉信1+演讲稿1+启事1+倡议书1）、名词性从句20题、谓语非谓语单句50题、海报启事挖空重构3题（海报征集1+栏目征稿1+投稿1）。双验闸门：独立作答/要点复核与原答案对照一致才入库，挖空篇自制参考答案明示；跳过明示：调查报告篇人数不一致、真题示例防重复、预览截断部分、非优先子类。逐题多标签、英语checkpointTags保持空；与库内11277题查重无重复。累计365套、结构化358套/7134题，距25000差17866道。三镜像已同步。语文/地理零新增。",
   "excluded": [
     {
       "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -7,6 +7,7 @@
     }
   ],
   "gaps": [
+    "v9.67 Lane A英语：通知+2（活动通知/栏目征稿）、演讲稿+7、日记+1、报道+1、投诉信+1、启事+3（招聘/海报征集/栏目介绍）、倡议书+1、投稿+6、名词性从句+20、谓语非谓语单句+50；影评/书评/调查报告本轮未找到题干范文齐全且数据一致的公开来源（调查报告候选人数1200与范文one thousand不一致跳过），仍各1-2题待续补。",
     "v9.66 Lane A英语：感谢信2→6、道歉信1→5、申请信2→5、邀请信6→9、便条2→3、概要写作9→17、读后续写26→29、倒装句2→9（倒装标签存量5）、状语从句38→68、强调句17→22；投诉/通知/日记/报告/影评/海报/启事/演讲仍各1-2题待续补，名词性从句本轮未新增。",
     "v9.65 Lane A英语：便条/留言、调查报告、影评/观后感、读后感已破零（各1-2题仍薄弱待续补）；书评存量5题（含读后感兼书评1）。",
     "v9.63 Lane A英语：金山一模第52-55汉译英/56指导写作来源页未刊题干跳过，完形21-35超配额不入，阅读40-42/六选四47-50本轮不入；虚拟语气专项预览截断后题目未呈现跳过，真题实战练不入防重复；应用文日记/便条/报告/影评书评/海报启事仍零覆盖待补。",
@@ -10927,6 +10928,192 @@
       "title": "化学选必一化学反应原理基础卷（高二期末）",
       "totalScore": 100,
       "year": 2026
+    },
+    {
+      "answerFile": {
+        "filename": "2025年高考英语一模应用文汇编：通知/演讲稿/投稿（教师版公开预览）",
+        "sourceName": "夜雨聆风学习网",
+        "sourceUrl": "https://www.yeyulingfeng.com/wendang/91432129.html",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 60,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-2026-writing-notice-speech-english",
+      "note": "夜雨聆风公开预览前10页（共41页）入库7题补写作通知/演讲稿子类（通知1+演讲稿5+投稿1）；范文逐题独立要点复核一致，个别表达问题已在解析明示；预览后31页未呈现不入，写作02建议信/03感谢信等非本轮优先子类未入。满分105分（7×15）、时长60分钟为写作专项推定明示。",
+      "paperFile": {
+        "filename": "2025年高考英语一模应用文汇编：通知/演讲稿/投稿（教师版公开预览）",
+        "sourceName": "夜雨聆风学习网",
+        "sourceUrl": "https://www.yeyulingfeng.com/wendang/91432129.html",
+        "url": null
+      },
+      "province": "全国（写作专项）",
+      "questionCount": 7,
+      "structure": {
+        "objective": 0,
+        "subjective": 7
+      },
+      "structuredFile": "2026-writing-notice-speech-english.json",
+      "subject": "英语",
+      "title": "2025年高考英语一模应用文汇编：通知/演讲稿/投稿（教师版公开预览）",
+      "totalScore": 105,
+      "year": 2026
+    },
+    {
+      "answerFile": {
+        "filename": "记叙文写作专项：日记/报道/投稿/发言（解析版公开预览）",
+        "sourceName": "夜雨聆风学习网",
+        "sourceUrl": "https://www.yeyulingfeng.com/wendang/91628145.html",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 60,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-2026-writing-diary-report-english",
+      "note": "夜雨聆风公开预览前10页（共19页）入库7题补写作日记/报道子类（日记1+报道1+投稿4+发言1）；范文逐题独立要点复核一致，偏短范文已明示；2023浙江/全国甲真题示例不入防与真题库重复，Passage 3帖子观点、Passage 9预览截断、靖远分享信（非优先子类）未入。满分105分（7×15）、时长60分钟为写作专项推定明示。",
+      "paperFile": {
+        "filename": "记叙文写作专项：日记/报道/投稿/发言（解析版公开预览）",
+        "sourceName": "夜雨聆风学习网",
+        "sourceUrl": "https://www.yeyulingfeng.com/wendang/91628145.html",
+        "url": null
+      },
+      "province": "全国（写作专项）",
+      "questionCount": 7,
+      "structure": {
+        "objective": 0,
+        "subjective": 7
+      },
+      "structuredFile": "2026-writing-diary-report-english.json",
+      "subject": "英语",
+      "title": "记叙文写作专项：日记/报道/投稿/发言（解析版公开预览）",
+      "totalScore": 105,
+      "year": 2026
+    },
+    {
+      "answerFile": {
+        "filename": "应用文体裁范文精选：投诉信/竞选演讲/招聘启事/倡议书",
+        "sourceName": "广东中职生英语",
+        "sourceUrl": "https://www.gdxyxyedu.com/gzgkyy/2022=960.html",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 60,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-2026-writing-complaint-notice-english",
+      "note": "公开页17体裁范文中入库4题补写作投诉/启事/演讲子类（投诉信1+演讲稿1+启事1+倡议书1）；范文逐题独立要点复核一致，原页排版/个别表达问题已在解析明示；调查报告篇题干人数1200与范文one thousand不一致且含拼写错误跳过明示，其余体裁多为历年真题范文或非本轮优先子类未入防重复。满分60分（4×15）、时长60分钟为写作专项推定明示。",
+      "paperFile": {
+        "filename": "应用文体裁范文精选：投诉信/竞选演讲/招聘启事/倡议书",
+        "sourceName": "广东中职生英语",
+        "sourceUrl": "https://www.gdxyxyedu.com/gzgkyy/2022=960.html",
+        "url": null
+      },
+      "province": "全国（写作专项）",
+      "questionCount": 4,
+      "structure": {
+        "objective": 0,
+        "subjective": 4
+      },
+      "structuredFile": "2026-writing-complaint-notice-english.json",
+      "subject": "英语",
+      "title": "应用文体裁范文精选：投诉信/竞选演讲/招聘启事/倡议书",
+      "totalScore": 60,
+      "year": 2026
+    },
+    {
+      "answerFile": {
+        "filename": "2017年高考英语考点专项训练：名词性从句20题",
+        "sourceName": "百分网",
+        "sourceUrl": "https://www.oh100.com/kaoshi/gaokao/shiti/316988.html",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 30,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-2017-noun-clause-english",
+      "note": "百分网公开页全文（含答案解析）入库20题补名词性从句专项（主语/宾语/表语/同位语从句）；逐题独立作答与原答案对照一致，第5、6题原页句首/句中空缺已按选项恢复明示；与库内11277题题干关键词查重无重复。每题2分、满分40分、时长30分钟为专项推定明示。",
+      "paperFile": {
+        "filename": "2017年高考英语考点专项训练：名词性从句20题",
+        "sourceName": "百分网",
+        "sourceUrl": "https://www.oh100.com/kaoshi/gaokao/shiti/316988.html",
+        "url": null
+      },
+      "province": "全国（语法专项）",
+      "questionCount": 20,
+      "structure": {
+        "objective": 20,
+        "subjective": 0
+      },
+      "structuredFile": "2017-noun-clause-english.json",
+      "subject": "英语",
+      "title": "2017年高考英语考点专项训练：名词性从句20题",
+      "totalScore": 40,
+      "year": 2026
+    },
+    {
+      "answerFile": {
+        "filename": "高考英语单句语法填空：谓语与非谓语动词专项训练50题",
+        "sourceName": "夜雨聆风学习网",
+        "sourceUrl": "https://www.yeyulingfeng.com/a/1172765.html",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 60,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-2026-verb-nonfinite-english",
+      "note": "夜雨聆风公开页全文（含答案解析卷）入库50题补词汇与语法单句（谓语时态语态+非谓语动词）；逐题独立作答与原答案对照一致，第9/14/42题双答案并列保留明示；与库内题干查重无重复。每题2分、满分100分、时长60分钟为专项推定明示。",
+      "paperFile": {
+        "filename": "高考英语单句语法填空：谓语与非谓语动词专项训练50题",
+        "sourceName": "夜雨聆风学习网",
+        "sourceUrl": "https://www.yeyulingfeng.com/a/1172765.html",
+        "url": null
+      },
+      "province": "全国（语法专项）",
+      "questionCount": 50,
+      "structure": {
+        "objective": 50,
+        "subjective": 0
+      },
+      "structuredFile": "2026-verb-nonfinite-english.json",
+      "subject": "英语",
+      "title": "高考英语单句语法填空：谓语与非谓语动词专项训练50题",
+      "totalScore": 100,
+      "year": 2026
+    },
+    {
+      "answerFile": {
+        "filename": "书面表达挖空练习精选：海报征集启事/栏目介绍/劳动投稿",
+        "sourceName": "塾饭文档",
+        "sourceUrl": "https://doc.xyfan.com/forum.php?mod=viewthread&tid=948",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 45,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-2026-writing-poster-notice-english",
+      "note": "塾饭文档公开页挖空练习入库3题补写作海报/启事子类（海报征集启事1+栏目介绍征稿1+投稿1）；原页仅挖空范文，参考答案按提示逐空重构自制并明示，Marth印刷错误更正为March明示。满分45分（3×15）、时长45分钟为写作专项推定明示。",
+      "paperFile": {
+        "filename": "书面表达挖空练习精选：海报征集启事/栏目介绍/劳动投稿",
+        "sourceName": "塾饭文档",
+        "sourceUrl": "https://doc.xyfan.com/forum.php?mod=viewthread&tid=948",
+        "url": null
+      },
+      "province": "全国（写作专项）",
+      "questionCount": 3,
+      "structure": {
+        "objective": 0,
+        "subjective": 3
+      },
+      "structuredFile": "2026-writing-poster-notice-english.json",
+      "subject": "英语",
+      "title": "书面表达挖空练习精选：海报征集启事/栏目介绍/劳动投稿",
+      "totalScore": 45,
+      "year": 2026
     }
   ],
   "perSubject": {
@@ -10947,19 +11134,19 @@
       "structured": 1230
     },
     "英语": {
-      "papers": 74,
-      "structured": 2757
+      "papers": 80,
+      "structured": 2848
     }
   },
   "scope": "2022-2026年全国各地高中模拟试卷，5科（数英物化生），高一至高三",
   "targetPerSubject": 5000,
   "totals": {
     "directPdfUrls": 124,
-    "papers": 359,
+    "papers": 365,
     "searchIndexEntries": 355,
-    "structuredPapers": 352,
-    "structuredQuestions": 7043
+    "structuredPapers": 358,
+    "structuredQuestions": 7134
   },
   "updatedAt": "2026-12-12",
-  "version": 63
+  "version": 64
 }
