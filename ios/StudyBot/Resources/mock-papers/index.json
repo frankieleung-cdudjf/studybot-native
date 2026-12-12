@@ -1,5 +1,5 @@
 {
- "batch": "v9.35 Lane C（2026-12-12）：本批新增结构化15题、新增套数1套：2026-2027学年河南省实验中学高二上期中物理15题全入库（高考直通车全文＋参考答案逐题核对；Q6图形选项以文字描述B项特征，已明示）。累计71套、结构化64套/1140题（数学235、英语176、物理217、化学204、生物308），距每科5000道目标合计差23860道；高一高二结构化由240题增至255题。语文/地理零新增。本轮另核不合格候选：2026河南天一高二2月大联考化学（高考直通车页Q7选项错位、Q8–Q10题干缺失，仅答案完整），未用；清单已核不合格候选未重复核验。",
+ "batch": "v9.36 Lane C（2026-12-12）：本批新增结构化18题、新增套数1套：雅礼中学2026年下学期高二期中化学18题全入库（高考直通车全文＋参考答案逐题核对；Q16(1)源页印作Pt(T)，据答案解析为Pt(I)，已明示）。累计72套、结构化65套/1158题（数学235、英语176、物理217、化学222、生物308），距每科5000道目标合计差23842道；高一高二结构化由255题增至273题。语文/地理零新增。本轮另核不合格候选：21cnjy多套高二化学（需登录）、夜雨聆风高二化学开学考两套（仅前5页预览）、e-huaxue点数下载、时而学小程序，均未用；清单已核不合格候选未重复核验。",
  "excluded": [
   {
    "paper": "广东高考英语模拟卷05（黄金卷）",
@@ -2115,12 +2115,38 @@
    "title": "2026-2027学年河南省实验中学高二上期中物理试题",
    "totalScore": 100,
    "year": 2026
+  },
+  {
+   "answerFile": null,
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-2026-yali-chemistry-g2",
+   "note": "雅礼中学2026年下学期高二期中化学；高考直通车来源页全文＋参考答案逐题核对；18题全入库（单选14＋解答4）；Q16(1)源页印作Pt(T)，据答案解析为Pt(I)，已明示",
+   "paperFile": {
+    "filename": "雅礼中学2026年下学期高二期中化学试题.pdf",
+    "sourceName": "高考直通车",
+    "sourceUrl": "https://app.gaokaozhitongche.com/newsexam/h/EMQ487vD",
+    "url": null
+   },
+   "province": "湖南",
+   "questionCount": 18,
+   "structure": {
+    "objective": 14,
+    "subjective": 4
+   },
+   "structuredFile": "2026-yali-chemistry-g2.json",
+   "subject": "化学",
+   "title": "雅礼中学2026年下学期高二期中化学试题",
+   "totalScore": 100,
+   "year": 2026
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 15,
-   "structured": 204
+   "papers": 16,
+   "structured": 222
   },
   "数学": {
    "papers": 16,
@@ -2143,10 +2169,10 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 35,
-  "papers": 71,
+  "papers": 72,
   "searchIndexEntries": 72,
-  "structuredPapers": 64,
-  "structuredQuestions": 1140
+  "structuredPapers": 65,
+  "structuredQuestions": 1158
  },
  "updatedAt": "2026-12-12",
  "version": 20

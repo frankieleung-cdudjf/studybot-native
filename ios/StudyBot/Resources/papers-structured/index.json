@@ -2983,9 +2983,45 @@
       "subjective": 5,
       "totalScore": 100,
       "year": 2021
+    },
+    {
+      "answerNote": "2021年湖南化学（75分钟，19题，满分100分：单选10×3＋多选4×4＋必考39分（Q15 12、Q16 13、Q17 14，按湖南卷惯例分配）＋选考Q18/Q19各15分二选一）。选择题答案1.A 2.B 3.C 4.C 5.D 6.D 7.B 8.A 9.C 10.B 11.BC 12.B 13.AD 14.D。试卷8页全部渲染逐页转录核对，答案据本地答案解析核对，Q18密度、Q19同分异构体结构据推导核定，图题作文字描述。",
+      "bundled": true,
+      "count": 19,
+      "duration": 75,
+      "file": "2021-hunan-chemistry.json",
+      "id": "2021-hunan-chemistry",
+      "objective": 14,
+      "paperIndexIds": [
+        "2021-HUN-chemistry-paper",
+        "2021-HUN-chemistry-answer"
+      ],
+      "province": "湖南",
+      "subject": "化学",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2021
+    },
+    {
+      "answerNote": "2021年湖南物理（75分钟，18题，满分100分：单选6×4＋多选4×5＋实验6/9＋解答13/15＋选考(15+16)/(17+18)各13分二选一）。选择题答案1.D 2.D 3.C 4.B 5.C 6.A 7.AC 8.ABD 9.AB 10.CD 15.BDE 17.ACE。本地学生卷中文字体未嵌入，题干据公开全文（gengsan PDF文本）与本地教师版公式层交叉核对，图题作文字描述；Q11数据表、Q12电路图以文字描述关键信息。",
+      "bundled": true,
+      "count": 18,
+      "duration": 75,
+      "file": "2021-hunan-physics.json",
+      "id": "2021-hunan-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2021-HUN-physics-paper",
+        "2021-HUN-physics-answer"
+      ],
+      "province": "湖南",
+      "subject": "物理",
+      "subjective": 8,
+      "totalScore": 100,
+      "year": 2021
     }
   ],
-  "totalQuestions": 3664,
+  "totalQuestions": 3701,
   "updatedAt": "2026-12-12",
   "version": 4
 }
