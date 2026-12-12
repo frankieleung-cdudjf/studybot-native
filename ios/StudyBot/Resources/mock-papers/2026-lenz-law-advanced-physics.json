@@ -1,0 +1,200 @@
+{
+ "answerNote": "公开免费源专项(补选必二第二章68/221):公开全文例题共6题,逐题独立复算与原答案一致入库,图依赖题重绘SVG;自测题与例题同型重复者未重复收录。总分60、时长60分钟为专项推定明示。来源:多练网公开全文《第27章·电磁感应现象与楞次定律》https://www.iduolian.com/hs-physics/32-induction-lenz/",
+ "paper": {
+  "duration": 60,
+  "id": "mock-2026-lenz-law-advanced-physics",
+  "province": "全国（专项练习）",
+  "subject": "物理",
+  "totalScore": 60,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "线框闭合,只看磁通量变不变。导线右侧磁场垂直纸面向里、离导线越远越弱。A各处距离不变,磁通量不变;C绕导线转动时磁感线始终垂直穿过线框且条数不变;B远离导线磁通量减小,D转动时夹角变化磁通量变化。选BD,与原答案一致。",
+   "answer": "BD",
+   "checkpointTags": [
+    "感应电流的方向与判断流程",
+    "楞次定律的内容",
+    "楞次定律的理解——增反减同",
+    "感应电流产生的条件",
+    "判断磁通量是否变化的典型题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M80 30 V190 M68 55 l12 -22 l12 22\" stroke=\"#c0392b\"/><rect x=\"160\" y=\"65\" width=\"130\" height=\"95\"/><g fill=\"#2471a3\" stroke=\"none\" font-size=\"16\"><text x=\"185\" y=\"100\">×</text><text x=\"225\" y=\"100\">×</text><text x=\"265\" y=\"100\">×</text><text x=\"185\" y=\"140\">×</text><text x=\"225\" y=\"140\">×</text><text x=\"265\" y=\"140\">×</text></g><g fill=\"#222\" stroke=\"none\"><text x=\"86\" y=\"45\">I</text><text x=\"152\" y=\"60\">a</text><text x=\"292\" y=\"60\">b</text><text x=\"292\" y=\"178\">c</text><text x=\"152\" y=\"178\">d</text><text x=\"95\" y=\"212\">导线电流向上,线框abcd在右侧</text></g></svg>",
+   "id": "MOCK-2026-LENZ-LAW-ADVANCED-PHYSICS-01",
+   "no": 1,
+   "options": [
+    "A. 线框向上平移(与导线平行)",
+    "B. 线框向右平移(远离导线)",
+    "C. 线框以直导线为轴转动,线框平面始终包含直导线",
+    "D. 线框以bc边为轴转动"
+   ],
+   "paperId": "mock-2026-lenz-law-advanced-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "多练网公开全文《第27章·电磁感应现象与楞次定律》https://www.iduolian.com/hs-physics/32-induction-lenz/ 27.2例1",
+   "stem": "(多选)如图,长直导线中通有向上的恒定电流I,矩形线框abcd与导线在同一平面内,位于导线右侧。下列情形中,线框中有感应电流的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "电磁感应",
+    "感应电流条件",
+    "磁通量变化",
+    "多选题",
+    "考点匹配"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "规定开始时磁感线穿入面为正。(1)Φ1=BS=0.4×0.5Wb=0.2Wb。(2)Φ2=BS·cos60°=0.1Wb,变化量大小0.1Wb。(3)Φ3=BS·cos180°=-0.2Wb,变化量大小|-0.2-0.2|Wb=0.4Wb。与原答案一致。",
+   "answer": "(1)0.2Wb;(2)0.1Wb;(3)0.4Wb",
+   "checkpointTags": [
+    "磁通量的定义 Φ=BS",
+    "有效面积与投影 Φ=BScosθ",
+    "磁通量是标量但有正负"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M90 35 V95 M78 78 l12 20 l12 -20 M180 35 V95 M168 78 l12 20 l12 -20 M270 35 V95 M258 78 l12 20 l12 -20\" stroke=\"#2471a3\"/><path d=\"M70 130 H290\" stroke-width=\"2.4\"/><path d=\"M180 130 L285 75\" stroke-dasharray=\"7 5\"/><path d=\"M180 130 V70 M168 86 l12 -18 l12 18\" stroke=\"#c0392b\"/><g fill=\"#222\" stroke=\"none\"><text x=\"96\" y=\"32\">B竖直向下</text><text x=\"188\" y=\"68\">n</text><text x=\"288\" y=\"70\">转60°</text><text x=\"70\" y=\"155\">实线初位置(水平),虚线转过位置</text></g></svg>",
+   "id": "MOCK-2026-LENZ-LAW-ADVANCED-PHYSICS-02",
+   "no": 2,
+   "options": [],
+   "paperId": "mock-2026-lenz-law-advanced-physics",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "多练网公开全文《第27章·电磁感应现象与楞次定律》https://www.iduolian.com/hs-physics/32-induction-lenz/ 27.2例2",
+   "stem": "如图,匀强磁场竖直向下,磁感应强度B=0.4T。面积S=0.5m²的线框开始时水平放置,绕过其中心、垂直纸面的水平轴转动。求:(1)开始时的磁通量;(2)转过60°时磁通量的变化量大小;(3)转过180°时磁通量的变化量大小。",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "电磁感应",
+    "磁通量",
+    "翻转180度",
+    "解答题",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "原磁场向里。进入时在磁场中的面积增大、磁通量增大,增反,感应电流磁场向外,电流逆时针;完全在内时磁通量不变,无电流;离开时磁通量减小,减同,感应电流磁场向里,电流顺时针。与原答案一致。",
+   "answer": "进入时逆时针,完全在内时无电流,离开时顺时针",
+   "checkpointTags": [
+    "感应电流的方向与判断流程",
+    "楞次定律的内容",
+    "楞次定律的理解——增反减同",
+    "线框进出磁场问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"150\" y=\"35\" width=\"150\" height=\"150\" fill=\"#d6eaf8\"/><g fill=\"#2471a3\" stroke=\"none\" font-size=\"16\"><text x=\"175\" y=\"75\">×</text><text x=\"225\" y=\"75\">×</text><text x=\"175\" y=\"130\">×</text><text x=\"225\" y=\"130\">×</text></g><rect x=\"95\" y=\"75\" width=\"90\" height=\"90\"/><path d=\"M205 120 H320 M298 108 l24 12 l-24 12\" stroke=\"#c0392b\"/><g fill=\"#222\" stroke=\"none\"><text x=\"160\" y=\"205\">有界磁场向里,宽于边长</text><text x=\"285\" y=\"105\">v</text></g></svg>",
+   "id": "MOCK-2026-LENZ-LAW-ADVANCED-PHYSICS-03",
+   "no": 3,
+   "options": [],
+   "paperId": "mock-2026-lenz-law-advanced-physics",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "多练网公开全文《第27章·电磁感应现象与楞次定律》https://www.iduolian.com/hs-physics/32-induction-lenz/ 27.4例2",
+   "stem": "如图,正方形线框向右匀速穿过垂直纸面向里的有界匀强磁场,磁场宽度大于线框边长。判断线框进入磁场、完全在磁场中、离开磁场三个阶段的感应电流方向。",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "电磁感应",
+    "线框进出磁场",
+    "增反减同",
+    "解答题",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "逐段看原磁场方向与磁通量增减:0~2s向里增大,增反,感应磁场向外,电流逆时针;2~4s不变,无电流;4~6s向里减小,减同,感应磁场向里,电流顺时针;6~8s向外增大,增反,感应磁场向里,电流仍顺时针。B过零反向但斜率不变,电流方向不变。与原答案一致。",
+   "answer": "0~2s逆时针,2~4s无电流,4~6s与6~8s均顺时针",
+   "checkpointTags": [
+    "感应电流的方向与判断流程",
+    "楞次定律的内容",
+    "楞次定律的理解——增反减同",
+    "Φ-t 与 B-t 图像"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M55 110 H335 M55 195 V25\"/><path d=\"M55 110 L125 45 H195 L335 175\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><path d=\"M55 45 H335 M55 175 H335\" stroke-dasharray=\"5 5\" stroke=\"#888\"/><g fill=\"#222\" stroke=\"none\" font-size=\"12\"><text x=\"30\" y=\"50\">0.4</text><text x=\"18\" y=\"180\">-0.4</text><text x=\"118\" y=\"205\">2</text><text x=\"188\" y=\"205\">4</text><text x=\"258\" y=\"205\">6</text><text x=\"328\" y=\"205\">8</text><text x=\"318\" y=\"100\">t/s</text><text x=\"38\" y=\"28\">B/T</text><text x=\"150\" y=\"218\">B-t图,向里为正</text></g></svg>",
+   "id": "MOCK-2026-LENZ-LAW-ADVANCED-PHYSICS-04",
+   "no": 4,
+   "options": [],
+   "paperId": "mock-2026-lenz-law-advanced-physics",
+   "province": "全国（专项练习）",
+   "score": 12,
+   "source": "多练网公开全文《第27章·电磁感应现象与楞次定律》https://www.iduolian.com/hs-physics/32-induction-lenz/ 27.4例4",
+   "stem": "如图,一个闭合线框放在纸面内,处于垂直纸面的匀强磁场中,取垂直纸面向里为B的正方向,B随时间的变化为:0~2s由0均匀增大到0.4T,2~4s保持0.4T,4~8s由0.4T均匀减小到-0.4T。判断0~2s、2~4s、4~6s、6~8s各段线框中的感应电流方向。",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "电磁感应",
+    "B-t图像",
+    "增反减同",
+    "解答题",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "由来拒去留:靠近时相互排斥,环对磁铁的力向上;远离时相互吸引,环在上方,力仍向上。重力mg=1N。取向下为正,mg-F=ma,得a1=(1-0.3)/0.1m/s²=7m/s²,a2=(1-0.2)/0.1m/s²=8m/s²,均小于g。与原答案一致。",
+   "answer": "两处加速度均竖直向下,大小分别为7m/s²、8m/s²",
+   "checkpointTags": [
+    "感应电流的方向与判断流程",
+    "楞次定律的内容",
+    "楞次定律的理解——增反减同",
+    "楞次定律的理解——来拒去留与增缩减扩",
+    "楞次定律与能量守恒"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"150\" y=\"25\" width=\"55\" height=\"70\" fill=\"#f5b7b1\"/><path d=\"M150 60 H205\"/><ellipse cx=\"178\" cy=\"145\" rx=\"95\" ry=\"22\"/><path d=\"M178 95 V125 M166 112 l12 16 l12 -16\" stroke=\"#c0392b\"/><path d=\"M250 145 V105 M238 120 l12 -18 l12 18\" stroke=\"#2471a3\"/><g fill=\"#222\" stroke=\"none\"><text x=\"160\" y=\"52\">N</text><text x=\"163\" y=\"86\">S</text><text x=\"258\" y=\"108\">F</text><text x=\"95\" y=\"195\">磁铁N极朝下穿过固定圆环</text></g></svg>",
+   "id": "MOCK-2026-LENZ-LAW-ADVANCED-PHYSICS-05",
+   "no": 5,
+   "options": [],
+   "paperId": "mock-2026-lenz-law-advanced-physics",
+   "province": "全国（专项练习）",
+   "score": 12,
+   "source": "多练网公开全文《第27章·电磁感应现象与楞次定律》https://www.iduolian.com/hs-physics/32-induction-lenz/ 27.5例1",
+   "stem": "如图,质量m=0.1kg的条形磁铁N极朝下,从固定的水平金属圆环正上方由静止下落,竖直穿过圆环。磁铁在环上方某位置时,圆环对磁铁的作用力大小为0.3N;穿过圆环后在环下方某位置时,作用力大小为0.2N。不计空气阻力,求这两个位置磁铁的加速度。(g取10m/s²)",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "电磁感应",
+    "来拒去留",
+    "磁铁穿环",
+    "加速度",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "右手定则:掌心迎向里的磁感线,拇指向右,四指向上,ab中电流由b到a,回路逆时针,cd中电流由c到d。左手定则:cd电流向下,受安培力向右,由静止向右运动;ab电流向上,受安培力向左,与运动方向相反。与原答案一致。",
+   "answer": "ab中电流由b到a;cd受安培力向右并向右运动;ab受安培力向左",
+   "checkpointTags": [
+    "感应电流的方向与判断流程",
+    "楞次定律的内容",
+    "楞次定律的理解——增反减同",
+    "右手定则",
+    "双杆模型"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M55 65 H320 M55 165 H320\"/><path d=\"M130 55 V175 M220 55 V175\" stroke-width=\"2.6\"/><g fill=\"#2471a3\" stroke=\"none\" font-size=\"16\"><text x=\"80\" y=\"105\">×</text><text x=\"170\" y=\"105\">×</text><text x=\"275\" y=\"105\">×</text><text x=\"80\" y=\"145\">×</text><text x=\"170\" y=\"145\">×</text><text x=\"275\" y=\"145\">×</text></g><path d=\"M140 115 H195 M175 103 l22 12 l-22 12\" stroke=\"#c0392b\"/><g fill=\"#222\" stroke=\"none\"><text x=\"120\" y=\"48\">a</text><text x=\"120\" y=\"195\">b</text><text x=\"210\" y=\"48\">c</text><text x=\"210\" y=\"195\">d</text><text x=\"150\" y=\"100\">ab向右</text></g></svg>",
+   "id": "MOCK-2026-LENZ-LAW-ADVANCED-PHYSICS-06",
+   "no": 6,
+   "options": [],
+   "paperId": "mock-2026-lenz-law-advanced-physics",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "多练网公开全文《第27章·电磁感应现象与楞次定律》https://www.iduolian.com/hs-physics/32-induction-lenz/ 27.6例1",
+   "stem": "如图,光滑水平导轨上放两根导体棒ab、cd,磁场垂直纸面向里。用外力使ab向右运动,判断ab中感应电流的方向、cd受安培力的方向和cd的运动方向,以及ab受安培力的方向。",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "电磁感应",
+    "双棒",
+    "右手定则",
+    "左手定则",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

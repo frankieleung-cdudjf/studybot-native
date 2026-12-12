@@ -1,0 +1,167 @@
+{
+ "answerNote": "公开免费源专项(补选必三第三章32/117):公开预览与公开全文例题共5题,逐题独立复算与原答案一致入库,图依赖题重绘SVG;跳过明示:热现象不可逆单选题与库内已有题完全重复(查重命中)跳过;选项未刊且无法由解析唯一还原者不收;第4题原选项未刊,改解答题并自制核定明示。总分40、时长50分钟为专项推定明示。来源:DOC985公开预览《高考物理复习第33讲热力学定律与能量守恒(解析版)》https://www.doc985.com/doc/286352.html等,逐题标注",
+ "paper": {
+  "duration": 50,
+  "id": "mock-2026-thermodynamics-physics",
+  "province": "全国（专项练习）",
+  "subject": "物理",
+  "totalScore": 40,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "温度降低,理想气体内能减小,B错误;体积不变气体不做功,由ΔU=W+Q知Q<0,向外界放热,C正确;等容过程压强随温度降低而减小,A错误;体积与质量不变,分子数密度不变,D错误。选C,与原答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "热力学第一定律与符号规则",
+    "ΔU、W、Q 的综合计算",
+    "气体等值过程与第一定律"
+   ],
+   "id": "MOCK-2026-THERMODYNAMICS-PHYSICS-01",
+   "no": 1,
+   "options": [
+    "A. 压强变大",
+    "B. 内能增加",
+    "C. 向外界放热",
+    "D. 分子数密度减小"
+   ],
+   "paperId": "mock-2026-thermodynamics-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "DOC985公开预览《高考物理复习第33讲热力学定律与能量守恒(解析版)》https://www.doc985.com/doc/286352.html 例题1",
+   "stem": "游泳浮漂内置双气囊,充气后体积可视为不变且不漏气,气囊内气体可视为理想气体。当充气浮漂在水中温度降低时,浮漂气囊内气体（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第三册·第三章 热力学定律",
+    "热力学",
+    "等容过程",
+    "内能",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "温度降低,气体内能减小;瓶变扁即体积减小,外界对气体做功。由热力学第一定律,气体同时放出热量。选D,与原答案一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "热力学第一定律与符号规则",
+    "ΔU、W、Q 的综合计算"
+   ],
+   "id": "MOCK-2026-THERMODYNAMICS-PHYSICS-02",
+   "no": 2,
+   "options": [
+    "A. 内能增大,放出热量",
+    "B. 内能减小,吸收热量",
+    "C. 内能增大,对外界做功",
+    "D. 内能减小,外界对其做功"
+   ],
+   "paperId": "mock-2026-thermodynamics-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "公开全文《第三章热力学定律》基础过关练第1题 http://downloads.whzhjy.cn/edu-whzhjy-pro-V1-6/2023/05/24/21/33/93215202-22fe-4f9a-a6ea-001ef2f213cb_docx.pdf",
+   "stem": "密闭有空气的薄塑料瓶因降温而变扁,此过程中瓶内空气(不计分子势能)（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第三册·第三章 热力学定律",
+    "热力学",
+    "降温变扁",
+    "做功判断",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "外界做功W=200J,放热Q=-100J,ΔU=W+Q=100J,内能增加100J;理想气体内能只由温度决定,温度升高。选A,与原答案一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "热力学第一定律与符号规则",
+    "ΔU、W、Q 的综合计算"
+   ],
+   "id": "MOCK-2026-THERMODYNAMICS-PHYSICS-03",
+   "no": 3,
+   "options": [
+    "A. 温度升高,内能增加100J",
+    "B. 温度升高,内能减少200J",
+    "C. 温度降低,内能增加100J",
+    "D. 温度降低,内能减少200J"
+   ],
+   "paperId": "mock-2026-thermodynamics-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "DOC985公开预览《热力学定律与能量守恒基础版》例题2 https://www.doc985.com/doc/115437.html",
+   "stem": "密闭的汽缸中,外力推动活塞压缩理想气体,对缸内气体做功200J,同时气体向外界放热100J,则缸内气体的（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第三册·第三章 热力学定律",
+    "热力学",
+    "符号规则",
+    "内能变化",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "外界做功W=8×10⁴J,内能变化ΔU=-1.2×10⁵J。由ΔU=W+Q得Q=ΔU-W=-1.2×10⁵J-8×10⁴J=-2×10⁵J,负号表示气体向外界放热2×10⁵J。与原答案一致(原选项未刊,改解答题自制核定)。",
+   "answer": "气体向外界放出热量2×10⁵J",
+   "checkpointTags": [
+    "热力学第一定律与符号规则",
+    "ΔU、W、Q 的综合计算"
+   ],
+   "id": "MOCK-2026-THERMODYNAMICS-PHYSICS-04",
+   "no": 4,
+   "options": [],
+   "paperId": "mock-2026-thermodynamics-physics",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "公开全文《第三章热力学定律》基础过关练第3题 http://downloads.whzhjy.cn/edu-whzhjy-pro-V1-6/2023/05/24/21/33/93215202-22fe-4f9a-a6ea-001ef2f213cb_docx.pdf",
+   "stem": "一定质量的理想气体在某一过程中,外界对气体做功8×10⁴J,气体内能减少1.2×10⁵J。求此过程中气体吸收或放出的热量。",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第三册·第三章 热力学定律",
+    "热力学",
+    "热量计算",
+    "符号规则",
+    "解答题",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "p-V图循环图线所围面积等于净功大小。三角形底为3V0-V0=2V0,高为3p0-p0=2p0,面积为2V0·2p0/2=2p0V0;顺时针循环气体对外做净功2p0V0。循环过程ΔU=0,由ΔU=W+Q(W为外界做功-2p0V0)得Q=2p0V0,即净吸热2p0V0。与原答案(净功2p0V0)一致,热量为自制核定。",
+   "answer": "净功2p0V0,净吸热2p0V0",
+   "checkpointTags": [
+    "热力学第一定律与符号规则",
+    "ΔU、W、Q 的综合计算",
+    "p-V 图像中功的计算",
+    "循环过程的能量分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M60 185 H330 M60 185 V30\"/><path d=\"M110 150 L280 55 V150 Z\" fill=\"#fdebd0\"/><path d=\"M180 98 l22 -12 M192 82 l12 2 l-4 12\" stroke=\"#c0392b\"/><g fill=\"#222\" stroke=\"none\"><text x=\"98\" y=\"168\">A(V0,p0)</text><text x=\"252\" y=\"48\">B(3V0,3p0)</text><text x=\"252\" y=\"168\">C(3V0,p0)</text><text x=\"318\" y=\"205\">V</text><text x=\"42\" y=\"36\">p</text><text x=\"120\" y=\"212\">顺时针三角循环ABCA</text></g></svg>",
+   "id": "MOCK-2026-THERMODYNAMICS-PHYSICS-05",
+   "no": 5,
+   "options": [],
+   "paperId": "mock-2026-thermodynamics-physics",
+   "province": "全国（专项练习）",
+   "score": 15,
+   "source": "公开全文理想气体循环ABCA https://questions.collegedunia.com/exams/questions/an-ideal-gas-is-taken-through-a-cyclic-process-abc-6a295c591eda135fc7dba8cc",
+   "stem": "如图,一定量的理想气体经历顺时针三角循环ABCA,其中A(V0,p0)、B(3V0,3p0)、C(3V0,p0)。求一个循环中气体对外做的净功,并判断整个循环气体是净吸热还是净放热、净热量为多少。",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第三册·第三章 热力学定律",
+    "热力学",
+    "p-V图像",
+    "循环过程",
+    "净功",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}
