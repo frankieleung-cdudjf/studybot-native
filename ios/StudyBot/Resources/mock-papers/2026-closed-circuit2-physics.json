@@ -1,0 +1,80 @@
+{
+ "answerNote": "公开免费源专项（补第十二章）：DOC985公开预览《2025版三维设计一轮复习物理 第2讲 闭合电路的欧姆定律》https://www.doc985.com/doc/160133.html 考点一题1-2，逐题独立复算与原答案一致入库；草稿后2题（灯泡亮度、输液提示器，doc/89298）经全库查重确认与既有2024-closed-circuit-ohm-physics第2、4题同源重复，剔除不入。总分10、时长15分钟为专项推定明示。",
+ "paper": {
+  "duration": 15,
+  "id": "mock-2026-closed-circuit2-physics",
+  "province": "全国（专项练习）",
+  "subject": "物理",
+  "totalScore": 10,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "R1阻值最大时电压2V、电流0.1A,R1max=2/0.1=20Ω,A 正确;由 E=2+0.1(R2+r),E=1+0.3(R2+r),解得 E=2.5V,R2+r=5Ω,R2与r均小于5Ω,B、C、D 错误。选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "电源的 U-I 图像",
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导",
+    "路端电压 U=E−Ir 与外电阻的函数关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 210\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"55\" y1=\"170\" x2=\"300\" y2=\"170\"/><line x1=\"55\" y1=\"170\" x2=\"55\" y2=\"25\"/><line x1=\"55\" y1=\"45\" x2=\"255\" y2=\"170\"/><circle cx=\"95\" cy=\"70\" r=\"3\" fill=\"#222\"/><circle cx=\"175\" cy=\"120\" r=\"3\" fill=\"#222\"/><text x=\"28\" y=\"42\" font-size=\"13\" fill=\"#222\" stroke=\"none\">U/V</text><text x=\"262\" y=\"188\" font-size=\"13\" fill=\"#222\" stroke=\"none\">I/A</text><text x=\"62\" y=\"66\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A(0.1A,2V)</text><text x=\"182\" y=\"116\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B(0.3A,1V)</text><text x=\"120\" y=\"196\" font-size=\"13\" fill=\"#222\" stroke=\"none\">图线AB为U-I图像</text></svg>",
+   "id": "MOCK-2026-CLOSED-CIRCUIT2-PHYSICS-01",
+   "no": 1,
+   "options": [
+    "A. R1的最大阻值为20Ω",
+    "B. R2的阻值为5Ω",
+    "C. 电源电动势为2V",
+    "D. 电源内阻为5Ω"
+   ],
+   "paperId": "mock-2026-closed-circuit2-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "DOC985公开预览《2025版三维设计一轮复习物理 第2讲 闭合电路的欧姆定律》https://www.doc985.com/doc/160133.html 考点一题1",
+   "stem": "某小组用电路做实验,电路中R1是滑动变阻器,R2是定值电阻,滑动变阻器的滑片从左端往右滑动,记录多组电流表和电压表的示数,得到的U-I图像为线段AB,其中A点对应电压2V、电流0.1A,B点对应电压1V、电流0.3A(图示数据已文字转述)。下列说法中正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 闭合电路欧姆定律",
+    "U-I图像",
+    "电动势与内阻",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "R减小使总电阻减小、干路电流增大,路端电压 U=E-Ir 减小,V1减小;R1支路电流减小,故滑动变阻器支路电流增大,A增大;路端电压减小而滑动变阻器两端电压增大,故R2两端电压减小,V2减小。选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "结论法“串反并同”及其适用条件",
+    "程序法标准推理链",
+    "路端电压 U=E−Ir 与外电阻的函数关系",
+    "电表示数变化量分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 210\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"60\" y=\"55\" width=\"220\" height=\"105\"/><line x1=\"60\" y1=\"107\" x2=\"280\" y2=\"107\"/><circle cx=\"170\" cy=\"55\" r=\"13\"/><circle cx=\"120\" cy=\"107\" r=\"13\"/><circle cx=\"235\" cy=\"107\" r=\"13\"/><text x=\"162\" y=\"60\" font-size=\"13\" fill=\"#222\" stroke=\"none\">V1</text><text x=\"104\" y=\"112\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"219\" y=\"112\" font-size=\"13\" fill=\"#222\" stroke=\"none\">V2</text><text x=\"66\" y=\"48\" font-size=\"13\" fill=\"#222\" stroke=\"none\">E,r</text><text x=\"120\" y=\"190\" font-size=\"13\" fill=\"#222\" stroke=\"none\">R1定值支路;R滑变与R2、A、V2支路(按解析转述)</text></svg>",
+   "id": "MOCK-2026-CLOSED-CIRCUIT2-PHYSICS-02",
+   "no": 2,
+   "options": [
+    "A. 电压表V1、电压表V2和电流表A的示数均减小",
+    "B. 电压表V1和电压表V2的示数减小,电流表A的示数增大",
+    "C. 电压表V1的示数减小,电流表A和电压表V2的示数增大",
+    "D. 电压表V2的示数减小,电流表A和电压表V1的示数增大"
+   ],
+   "paperId": "mock-2026-closed-circuit2-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "DOC985公开预览《2025版三维设计一轮复习物理 第2讲 闭合电路的欧姆定律》https://www.doc985.com/doc/160133.html 考点一题2",
+   "stem": "电源的电动势E恒定不变且内阻r不可忽略,R1、R2和R3都是定值电阻,R是滑动变阻器,电压表V1测路端电压,电流表A与电压表V2在滑动变阻器支路中(V2测R2两端电压),电压表、电流表都是理想电表。闭合开关S,当滑动变阻器的滑片向左缓慢移动使R阻值减小时,下列说法正确的是（　）（电路拓扑按原解析转述）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 闭合电路欧姆定律",
+    "电路动态分析",
+    "串反并同",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}
