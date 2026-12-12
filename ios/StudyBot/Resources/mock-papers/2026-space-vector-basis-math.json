@@ -1,0 +1,265 @@
+{
+ "answerNote": "公开网页全文（21世纪教育网人教A版选择性必修第一册1.2课件练习1/3/4与例1/2/3/5/6/7）参考答案逐题独立复算双验一致入库9题（补选必一第一章72/295最缺章）；向量字母脱落处据解析上下文还原并在题干注明；跳过明示：练习2选项C向量脱落无法唯一还原、例4解析截断，均不编造；图依赖题补绘SVG（虚实线分明、字母齐全）；总分85、时长60分钟为专项推定明示。 来源：https://zy.21cnjy.com/26882286",
+ "paper": {
+  "duration": 60,
+  "id": "mock-2026-space-vector-basis-math",
+  "province": "全国（专项练习）",
+  "subject": "数学",
+  "totalScore": 85,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "p=a+b、q=a−b 都可由 a、b 线性表示，即 p、q 与 a、b 共面；c 不在 a、b 确定的平面内（否则 {a，b，c} 共面，与基底矛盾），故 {p，q，c} 不共面，构成空间的另一个基底。",
+   "answer": "选 c",
+   "checkpointTags": [
+    "空间向量基本定理与基底",
+    "共线向量定理与共面向量定理"
+   ],
+   "id": "MOCK-2026-SPACE-VECTOR-BASIS-MATH-01",
+   "no": 1,
+   "options": [],
+   "paperId": "mock-2026-space-vector-basis-math",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "空间向量基本定理课件（公开网页全文）练习1",
+   "stem": "已知 {a，b，c} 是空间的一个基底，从 a、b、c 中选哪一个向量，一定可以与向量 p=a+b、q=a−b 构成空间的另一个基底？说明理由。（原课件向量字母脱落，据解析还原）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "空间向量基本定理",
+    "基底判定",
+    "共面向量",
+    "线性表示",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "假设 a+b、b+c、c+a 共面，则存在实数 λ、μ 使 a+b=λ(b+c)+μ(c+a)=μa+λb+(λ+μ)c。由基底表示的唯一性得 μ=1、λ=1、λ+μ=0，三式矛盾，故三向量不共面，能构成空间的一个基底。",
+   "answer": "能构成基底",
+   "checkpointTags": [
+    "空间向量基本定理与基底",
+    "共线向量定理与共面向量定理"
+   ],
+   "id": "MOCK-2026-SPACE-VECTOR-BASIS-MATH-02",
+   "no": 2,
+   "options": [],
+   "paperId": "mock-2026-space-vector-basis-math",
+   "province": "全国（专项练习）",
+   "score": 8,
+   "source": "空间向量基本定理课件（公开网页全文）练习3",
+   "stem": "若 {a，b，c} 构成空间的一个基底，判断 a+b、b+c、c+a 能否构成空间中的一个基底，并证明。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "基底判定",
+    "反证法",
+    "表示唯一性",
+    "共面假设",
+    "证明题"
+   ],
+   "type": "证明",
+   "year": 2026
+  },
+  {
+   "analysis": "a、b 不共线；三向量不能构成基底说明 c 与 a、b 共面，设 c=xa+yb，则 e₁+te₃=x(e₁+e₂)+y(e₂−e₃)=xe₁+(x+y)e₂−ye₃。由唯一性得 x=1、x+y=0、t=−y，解得 y=−1、t=1。",
+   "answer": "1",
+   "checkpointTags": [
+    "空间向量基本定理与基底",
+    "共线向量定理与共面向量定理"
+   ],
+   "id": "MOCK-2026-SPACE-VECTOR-BASIS-MATH-03",
+   "no": 3,
+   "options": [],
+   "paperId": "mock-2026-space-vector-basis-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "空间向量基本定理课件（公开网页全文）练习4",
+   "stem": "若 {e₁，e₂，e₃} 是空间的一个基底，且向量 a=e₁+e₂，b=e₂−e₃，c=e₁+te₃ 不能构成空间的一个基底，则 t=________。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "基底判定",
+    "共面条件",
+    "待定系数",
+    "方程组",
+    "填空题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "由平行六面体棱的平行关系：OB=OA+OC=a+b，故 OB′=OB+OO′=a+b+c；CA′=CO+OA+AA′=−b+a+c；AC′=AO+OC+CC′=−a+b+c；G 为侧面 BB′C′C 中心，OG=OB+(1/2)(BB′+BC)=(a+b)+(1/2)(c−a)=(1/2)a+b+(1/2)c。",
+   "answer": "OB′=a+b+c；CA′=a−b+c；AC′=−a+b+c；OG=(1/2)a+b+(1/2)c",
+   "checkpointTags": [
+    "空间向量基本定理与基底",
+    "空间向量的概念与线性运算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"170\" y1=\"132\" x2=\"253\" y2=\"170\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"132\" x2=\"113\" y2=\"158\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"132\" x2=\"180\" y2=\"71\" stroke-dasharray=\"5 4\"/><line x1=\"253\" y1=\"170\" x2=\"196\" y2=\"197\"/><line x1=\"196\" y1=\"197\" x2=\"113\" y2=\"158\"/><line x1=\"253\" y1=\"170\" x2=\"264\" y2=\"109\"/><line x1=\"196\" y1=\"197\" x2=\"206\" y2=\"135\"/><line x1=\"113\" y1=\"158\" x2=\"123\" y2=\"97\"/><line x1=\"180\" y1=\"71\" x2=\"264\" y2=\"109\"/><line x1=\"264\" y1=\"109\" x2=\"206\" y2=\"135\"/><line x1=\"206\" y1=\"135\" x2=\"123\" y2=\"97\"/><line x1=\"123\" y1=\"97\" x2=\"180\" y2=\"71\"/><text x=\"175\" y=\"128\" font-size=\"13\" fill=\"#222\" stroke=\"none\">O</text><text x=\"258\" y=\"166\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"201\" y=\"193\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"118\" y=\"154\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><text x=\"185\" y=\"67\" font-size=\"13\" fill=\"#222\" stroke=\"none\">O′</text><text x=\"269\" y=\"105\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A′</text><text x=\"211\" y=\"131\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B′</text><text x=\"128\" y=\"93\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C′</text><text x=\"227\" y=\"152\" font-size=\"13\" fill=\"#222\" stroke=\"none\">G</text></svg>",
+   "id": "MOCK-2026-SPACE-VECTOR-BASIS-MATH-04",
+   "no": 4,
+   "options": [],
+   "paperId": "mock-2026-space-vector-basis-math",
+   "province": "全国（专项练习）",
+   "score": 12,
+   "source": "空间向量基本定理课件（公开网页全文）例1",
+   "stem": "如图，已知平行六面体 OABC−O′A′B′C′，点 G 是侧面 BB′C′C 的中心，且向量 OA=a、OC=b、OO′=c。用 {a，b，c} 表示向量 OB′、CA′、AC′、OG。（原课件向量记号脱落，据解析还原）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "平行六面体",
+    "基底表示",
+    "向量加减法",
+    "中心点",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "M 为 BC 中点，OM=(1/2)(OB+OC)；MN=(1/2)ON 得 ON=(2/3)OM=(1/3)(OB+OC)。OP=OA+AP=OA+(3/4)(ON−OA)=(1/4)OA+(3/4)ON=(1/4)OA+(1/4)OB+(1/4)OC。",
+   "answer": "OP=(1/4)(OA+OB+OC)",
+   "checkpointTags": [
+    "空间向量基本定理与基底",
+    "空间向量的概念与线性运算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"170\" y1=\"132\" x2=\"97\" y2=\"175\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"132\" x2=\"180\" y2=\"53\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"132\" x2=\"269\" y2=\"178\"/><line x1=\"269\" y1=\"178\" x2=\"97\" y2=\"175\"/><line x1=\"180\" y1=\"53\" x2=\"269\" y2=\"178\"/><line x1=\"180\" y1=\"53\" x2=\"97\" y2=\"175\"/><line x1=\"170\" y1=\"132\" x2=\"183\" y2=\"176\"/><line x1=\"180\" y1=\"53\" x2=\"179\" y2=\"162\"/><text x=\"175\" y=\"128\" font-size=\"13\" fill=\"#222\" stroke=\"none\">O</text><text x=\"185\" y=\"49\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"274\" y=\"174\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"102\" y=\"171\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><text x=\"188\" y=\"172\" font-size=\"13\" fill=\"#222\" stroke=\"none\">M</text><text x=\"184\" y=\"158\" font-size=\"13\" fill=\"#222\" stroke=\"none\">N</text><text x=\"176\" y=\"80\" font-size=\"13\" fill=\"#222\" stroke=\"none\">P</text></svg>",
+   "id": "MOCK-2026-SPACE-VECTOR-BASIS-MATH-05",
+   "no": 5,
+   "options": [],
+   "paperId": "mock-2026-space-vector-basis-math",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "空间向量基本定理课件（公开网页全文）例2",
+   "stem": "如图，M 是四面体 OABC 的棱 BC 的中点，点 N 在线段 OM 上且 MN=(1/2)ON，点 P 在线段 AN 上且 AP=(3/4)AN。用向量 OA、OB、OC 表示向量 OP。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "四面体",
+    "中点向量",
+    "基底表示",
+    "定比分点",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "设 AB=a、AD=b、AA′=c，则 BC′=BC+BB′=b+c，CA′=CB+BA+AA′=−b−a+c。BC′·CA′=(b+c)·(−a−b+c)=−a·b−|b|²+b·c−a·c−b·c+|c|²。其中 a·b=2·2·cos60°=2，a·c=2·3·cos60°=3，|b|²=4，|c|²=9，代入得 −2−4+9−3=0，故 BC′⊥CA′。",
+   "answer": "证明见解析",
+   "checkpointTags": [
+    "空间向量的数量积",
+    "用向量证明线线、线面、面面垂直",
+    "空间向量运算的综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"170\" y1=\"132\" x2=\"253\" y2=\"170\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"132\" x2=\"113\" y2=\"158\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"132\" x2=\"180\" y2=\"71\" stroke-dasharray=\"5 4\"/><line x1=\"253\" y1=\"170\" x2=\"196\" y2=\"197\"/><line x1=\"196\" y1=\"197\" x2=\"113\" y2=\"158\"/><line x1=\"253\" y1=\"170\" x2=\"264\" y2=\"109\"/><line x1=\"196\" y1=\"197\" x2=\"206\" y2=\"135\"/><line x1=\"113\" y1=\"158\" x2=\"123\" y2=\"97\"/><line x1=\"180\" y1=\"71\" x2=\"264\" y2=\"109\"/><line x1=\"264\" y1=\"109\" x2=\"206\" y2=\"135\"/><line x1=\"206\" y1=\"135\" x2=\"123\" y2=\"97\"/><line x1=\"123\" y1=\"97\" x2=\"180\" y2=\"71\"/><text x=\"175\" y=\"128\" font-size=\"13\" fill=\"#222\" stroke=\"none\">O</text><text x=\"258\" y=\"166\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"201\" y=\"193\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"118\" y=\"154\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><text x=\"185\" y=\"67\" font-size=\"13\" fill=\"#222\" stroke=\"none\">O′</text><text x=\"269\" y=\"105\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A′</text><text x=\"211\" y=\"131\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B′</text><text x=\"128\" y=\"93\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C′</text><text x=\"227\" y=\"152\" font-size=\"13\" fill=\"#222\" stroke=\"none\">G</text></svg>",
+   "id": "MOCK-2026-SPACE-VECTOR-BASIS-MATH-06",
+   "no": 6,
+   "options": [],
+   "paperId": "mock-2026-space-vector-basis-math",
+   "province": "全国（专项练习）",
+   "score": 12,
+   "source": "空间向量基本定理课件（公开网页全文）例3",
+   "stem": "如图，在平行六面体 ABCD−A′B′C′D′ 中，AB=2，AD=2，AA′=3，∠BAD=∠BAA′=∠DAA′=60°。证明：BC′⊥CA′。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "平行六面体",
+    "数量积证垂直",
+    "基底法",
+    "夹角60度",
+    "证明题"
+   ],
+   "type": "证明",
+   "year": 2026
+  },
+  {
+   "analysis": "设 DA=a、DC=b、DD′=c，{a，b，c} 为单位正交基底。(1) EF=D′F−D′E=(1/2)a−(1/2)b，CA=DA−DC=a−b，故 EF=(1/2)CA，EF∥AC。(2) CE=CC′+C′E=−(1/2)b+c，AG=AD+DG=−a+(1/2)c。CE·AG=1/2，|CE|=|AG|=√5/2，故 cos∠(CE，AG)=(1/2)/(5/4)=2/5，CE 与 AG 所成角的余弦值为 2/5。",
+   "answer": "(1) 证明见解析；(2) 2/5",
+   "checkpointTags": [
+    "用向量证明线线、线面、面面平行",
+    "异面直线所成的角",
+    "数量积求夹角与模"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"170\" y1=\"132\" x2=\"248\" y2=\"168\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"132\" x2=\"92\" y2=\"168\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"132\" x2=\"170\" y2=\"39\" stroke-dasharray=\"5 4\"/><line x1=\"248\" y1=\"168\" x2=\"170\" y2=\"204\"/><line x1=\"170\" y1=\"204\" x2=\"92\" y2=\"168\"/><line x1=\"248\" y1=\"168\" x2=\"248\" y2=\"75\"/><line x1=\"170\" y1=\"204\" x2=\"170\" y2=\"111\"/><line x1=\"92\" y1=\"168\" x2=\"92\" y2=\"75\"/><line x1=\"170\" y1=\"39\" x2=\"248\" y2=\"75\"/><line x1=\"248\" y1=\"75\" x2=\"170\" y2=\"111\"/><line x1=\"170\" y1=\"111\" x2=\"92\" y2=\"75\"/><line x1=\"92\" y1=\"75\" x2=\"170\" y2=\"39\"/><line x1=\"131\" y1=\"57\" x2=\"209\" y2=\"57\"/><line x1=\"92\" y1=\"168\" x2=\"131\" y2=\"57\"/><line x1=\"248\" y1=\"168\" x2=\"170\" y2=\"86\"/><text x=\"175\" y=\"128\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D</text><text x=\"253\" y=\"164\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"175\" y=\"200\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"97\" y=\"164\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><text x=\"175\" y=\"35\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D′</text><text x=\"253\" y=\"71\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A′</text><text x=\"175\" y=\"107\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B′</text><text x=\"97\" y=\"71\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C′</text><text x=\"136\" y=\"53\" font-size=\"13\" fill=\"#222\" stroke=\"none\">E</text><text x=\"214\" y=\"53\" font-size=\"13\" fill=\"#222\" stroke=\"none\">F</text><text x=\"175\" y=\"82\" font-size=\"13\" fill=\"#222\" stroke=\"none\">G</text></svg>",
+   "id": "MOCK-2026-SPACE-VECTOR-BASIS-MATH-07",
+   "no": 7,
+   "options": [],
+   "paperId": "mock-2026-space-vector-basis-math",
+   "province": "全国（专项练习）",
+   "score": 12,
+   "source": "空间向量基本定理课件（公开网页全文）例5",
+   "stem": "如图，正方体 ABCD−A′B′C′D′ 的棱长为 1，E、F、G 分别为 C′D′、A′D′、D′D 的中点。(1) 求证：EF∥AC；(2) 求 CE 与 AG 所成角的余弦值。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "正方体",
+    "单位正交基底",
+    "证平行",
+    "异面直线夹角",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "设 AB=a、AD=b、AP=c，{a，b，c} 构成基底。BM=BC+CM=b+(1/2)(c−a−b)=−(1/2)a+(1/2)b+(1/2)c。|BM|²=(1/4)(|a|²+|b|²+|c|²)−(1/2)a·b+(1/2)b·c−(1/2)a·c=(1/4)(1+1+4)−0+(1/2)(2·1·cos60°)−(1/2)(2·1·cos60°)=3/2，故 BM=√6/2。",
+   "answer": "√6/2",
+   "checkpointTags": [
+    "数量积求夹角与模",
+    "空间向量运算的综合",
+    "空间向量基本定理与基底"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"170\" y1=\"132\" x2=\"87\" y2=\"170\" stroke-dasharray=\"5 4\"/><line x1=\"87\" y1=\"170\" x2=\"170\" y2=\"209\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"132\" x2=\"253\" y2=\"170\"/><line x1=\"253\" y1=\"170\" x2=\"170\" y2=\"209\"/><line x1=\"170\" y1=\"36\" x2=\"170\" y2=\"132\"/><line x1=\"170\" y1=\"36\" x2=\"253\" y2=\"170\"/><line x1=\"170\" y1=\"36\" x2=\"170\" y2=\"209\"/><line x1=\"170\" y1=\"36\" x2=\"87\" y2=\"170\"/><line x1=\"253\" y1=\"170\" x2=\"170\" y2=\"122\"/><text x=\"175\" y=\"128\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"258\" y=\"166\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"175\" y=\"205\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><text x=\"92\" y=\"166\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D</text><text x=\"175\" y=\"32\" font-size=\"13\" fill=\"#222\" stroke=\"none\">P</text><text x=\"175\" y=\"118\" font-size=\"13\" fill=\"#222\" stroke=\"none\">M</text></svg>",
+   "id": "MOCK-2026-SPACE-VECTOR-BASIS-MATH-08",
+   "no": 8,
+   "options": [],
+   "paperId": "mock-2026-space-vector-basis-math",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "空间向量基本定理课件（公开网页全文）例6",
+   "stem": "如图，四棱锥 P−ABCD 中，底面 ABCD 是边长为 1 的正方形，侧棱 PA=2，且 PA 与 AB、AD 的夹角均为 60°，点 M 是 PC 的中点。求 BM 的长。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "四棱锥",
+    "基底法求长度",
+    "数量积",
+    "中点",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "以 {PA，AD，DC} 为基底，PC=PA+AD+DC。|PC|²=|PA|²+|AD|²+|DC|²+2PA·AD+2AD·DC+2DC·PA。PA⊥平面 ABCD 故 PA·AD=DC·PA=0；AD 与 DC 的夹角为 180°−60°=120°，AD·DC=4·3·cos120°=−6。于是 |PC|²=36+16+9−12=49，PC=7。",
+   "answer": "7",
+   "checkpointTags": [
+    "数量积求夹角与模",
+    "空间向量运算的综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"170\" y1=\"132\" x2=\"87\" y2=\"170\" stroke-dasharray=\"5 4\"/><line x1=\"87\" y1=\"170\" x2=\"170\" y2=\"209\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"132\" x2=\"253\" y2=\"170\"/><line x1=\"253\" y1=\"170\" x2=\"170\" y2=\"209\"/><line x1=\"170\" y1=\"36\" x2=\"170\" y2=\"132\"/><line x1=\"170\" y1=\"36\" x2=\"253\" y2=\"170\"/><line x1=\"170\" y1=\"36\" x2=\"170\" y2=\"209\"/><line x1=\"170\" y1=\"36\" x2=\"87\" y2=\"170\"/><line x1=\"253\" y1=\"170\" x2=\"170\" y2=\"122\"/><text x=\"175\" y=\"128\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"258\" y=\"166\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"175\" y=\"205\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><text x=\"92\" y=\"166\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D</text><text x=\"175\" y=\"32\" font-size=\"13\" fill=\"#222\" stroke=\"none\">P</text><text x=\"175\" y=\"118\" font-size=\"13\" fill=\"#222\" stroke=\"none\">M</text></svg>",
+   "id": "MOCK-2026-SPACE-VECTOR-BASIS-MATH-09",
+   "no": 9,
+   "options": [],
+   "paperId": "mock-2026-space-vector-basis-math",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "空间向量基本定理课件（公开网页全文）例7",
+   "stem": "如图，在平行四边形 ABCD 中，AD=4，CD=3，∠ADC=60°，PA⊥平面 ABCD，PA=6。求线段 PC 的长。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "基底法求长度",
+    "线面垂直",
+    "数量积",
+    "平行四边形",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

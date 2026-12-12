@@ -1,0 +1,168 @@
+{
+ "answerNote": "公开网页全文（book118专题2.8电磁感应中的平衡、动力学问题例1/例3/变式1-1/2-1/3-3）参考答案逐题独立复算双验一致入库5题（补选必二第二章31/221）；跳过明示：变式1-3原解析拉力取2BIL与受力平衡复算不一致（双验不通过）、例2选项C/D公式脱落、变式2-2/2-3图线数据脱落，均不编造；例1 B−t图读数据原解析在题干注明；图依赖题补绘SVG；总分48、时长45分钟为专项推定明示。 来源：https://max.book118.com/try_down/316225035001010140.pdf",
+ "paper": {
+  "duration": 45,
+  "id": "mock-2023-em-induction-dynamics-physics",
+  "province": "全国（专项练习）",
+  "subject": "物理",
+  "totalScore": 48,
+  "year": 2023
+ },
+ "questions": [
+  {
+   "analysis": "(1) 磁场向里且增强，由楞次定律感应电流磁场向外，电流为逆时针。(2) 磁场只穿过线圈下半部，有效面积为 L²/2，E=n(ΔB/Δt)(L²/2)=10·0.1·0.5=0.5 V，P=E²/r=0.25 W。(3) I=E/r=0.5 A，t=4 s 时 B=0.6 T，下边所受安培力 F安=nBIL=10·0.6·0.5·1=3 N，方向向上；平衡得 F线=mg−F安=4.2−3=1.2 N。",
+   "answer": "(1) 逆时针；(2) 0.25 W；(3) 1.2 N",
+   "checkpointTags": [
+    "楞次定律的内容",
+    "法拉第电磁感应定律",
+    "安培力作用下导体的平衡问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"70\" y=\"60\" width=\"110\" height=\"110\"/><line x1=\"50\" y1=\"115\" x2=\"220\" y2=\"115\" stroke-dasharray=\"6 4\"/><line x1=\"125\" y1=\"60\" x2=\"125\" y2=\"25\"/><text x=\"118\" y=\"20\" font-size=\"13\" fill=\"#222\" stroke=\"none\">细线</text><text x=\"60\" y=\"110\" font-size=\"13\" fill=\"#222\" stroke=\"none\">磁场区</text><line x1=\"245\" y1=\"170\" x2=\"245\" y2=\"60\"/><line x1=\"245\" y1=\"170\" x2=\"325\" y2=\"170\"/><line x1=\"245\" y1=\"140\" x2=\"315\" y2=\"80\"/><text x=\"228\" y=\"66\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B/T</text><text x=\"318\" y=\"186\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t/s</text><text x=\"262\" y=\"96\" font-size=\"13\" fill=\"#222\" stroke=\"none\">斜率0.1</text></svg>",
+   "id": "MOCK-2023-EM-INDUCTION-DYNAMICS-PHYSICS-01",
+   "no": 1,
+   "options": [],
+   "paperId": "mock-2023-em-induction-dynamics-physics",
+   "province": "全国（专项练习）",
+   "score": 12,
+   "source": "电磁感应中的平衡、动力学问题专题（公开网页全文）例1",
+   "stem": "如图，轻质细线吊着一质量为 m=0.42 kg、边长为 L=1 m、匝数 n=10 的正方形线圈，其总电阻为 r=1 Ω。在线圈的中间位置以下区域分布着磁场，磁场方向垂直纸面向里，磁感应强度大小随时间均匀增大（B−t 图线斜率为 0.1 T/s，t=4 s 时 B=0.6 T，据原图读数）。g 取 10 m/s²。(1) 判断线圈中产生的感应电流的方向是顺时针还是逆时针；(2) 求线圈的电功率；(3) 求在 t=4 s 时轻质细线的拉力大小。",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "楞次定律",
+    "法拉第电磁感应定律",
+    "有效面积",
+    "安培力平衡",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2023
+  },
+  {
+   "analysis": "(1) E=Bdv。(2) I=E/(R+r)=Bdv/(R+r)。(3) 匀速运动合力为零：F−F安−mgsinθ=0，F安=BId=B²d²v/(R+r)，故 F=mgsinθ+B²d²v/(R+r)。",
+   "answer": "(1) Bdv；(2) Bdv/(R+r)；(3) mgsinθ+B²d²v/(R+r)",
+   "checkpointTags": [
+    "导体棒切割磁感线",
+    "单杆切割模型（恒力作用）",
+    "感应电路的等效与分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"180\" x2=\"250\" y2=\"70\"/><line x1=\"110\" y1=\"200\" x2=\"300\" y2=\"90\"/><line x1=\"60\" y1=\"180\" x2=\"110\" y2=\"200\"/><rect x=\"72\" y=\"172\" width=\"30\" height=\"16\"/><line x1=\"170\" y1=\"125\" x2=\"220\" y2=\"145\" stroke-width=\"3\"/><text x=\"52\" y=\"172\" font-size=\"13\" fill=\"#222\" stroke=\"none\">M</text><text x=\"104\" y=\"218\" font-size=\"13\" fill=\"#222\" stroke=\"none\">P</text><text x=\"246\" y=\"64\" font-size=\"13\" fill=\"#222\" stroke=\"none\">N</text><text x=\"296\" y=\"84\" font-size=\"13\" fill=\"#222\" stroke=\"none\">Q</text><text x=\"196\" y=\"118\" font-size=\"13\" fill=\"#222\" stroke=\"none\">金属棒</text><text x=\"58\" y=\"162\" font-size=\"13\" fill=\"#222\" stroke=\"none\">R</text></svg>",
+   "id": "MOCK-2023-EM-INDUCTION-DYNAMICS-PHYSICS-02",
+   "no": 2,
+   "options": [],
+   "paperId": "mock-2023-em-induction-dynamics-physics",
+   "province": "全国（专项练习）",
+   "score": 12,
+   "source": "电磁感应中的平衡、动力学问题专题（公开网页全文）变式1-1",
+   "stem": "如图，MN、PQ 是两根足够长的光滑平行金属导轨，导轨间距为 d，导轨所在平面与水平面成 θ 角，M、P 间接阻值为 R 的电阻。匀强磁场的方向与导轨所在平面垂直，磁感应强度大小为 B。质量为 m、阻值为 r 的金属棒放在两导轨上，在平行于导轨的拉力作用下，以速度 v 匀速向上运动。金属棒与导轨始终垂直并且保持良好接触，重力加速度为 g。求：(1) 金属棒产生的感应电动势 E；(2) 通过电阻 R 的电流 I；(3) 拉力 F 的大小。",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "导体棒切割",
+    "斜面导轨",
+    "匀速平衡",
+    "安培力",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2023
+  },
+  {
+   "analysis": "沿导轨方向：F−mgsin37°−BIL=ma，I=BLv/R=v（数值），v=at。t=0 时 F 最小：8−6=ma，a=2 m/s²，D 对。F=8+2t 随时间均匀增加，A 错、B 对。t=2 s 时 F=12 N，C 对。选 BCD。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "单杆切割模型（恒力作用）",
+    "导体棒切割磁感线",
+    "牛顿第二定律的内容与表达式 F=ma"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"180\" x2=\"250\" y2=\"70\"/><line x1=\"110\" y1=\"200\" x2=\"300\" y2=\"90\"/><line x1=\"60\" y1=\"180\" x2=\"110\" y2=\"200\"/><rect x=\"72\" y=\"172\" width=\"30\" height=\"16\"/><line x1=\"170\" y1=\"125\" x2=\"220\" y2=\"145\" stroke-width=\"3\"/><text x=\"52\" y=\"172\" font-size=\"13\" fill=\"#222\" stroke=\"none\">M</text><text x=\"104\" y=\"218\" font-size=\"13\" fill=\"#222\" stroke=\"none\">P</text><text x=\"246\" y=\"64\" font-size=\"13\" fill=\"#222\" stroke=\"none\">N</text><text x=\"296\" y=\"84\" font-size=\"13\" fill=\"#222\" stroke=\"none\">Q</text><text x=\"196\" y=\"118\" font-size=\"13\" fill=\"#222\" stroke=\"none\">金属棒</text><text x=\"58\" y=\"162\" font-size=\"13\" fill=\"#222\" stroke=\"none\">R</text></svg>",
+   "id": "MOCK-2023-EM-INDUCTION-DYNAMICS-PHYSICS-03",
+   "no": 3,
+   "options": [
+    "A. 拉力 F 是恒力",
+    "B. 拉力 F 随时间 t 均匀增加",
+    "C. 金属杆运动到导轨最上端时拉力 F 为 12 N",
+    "D. 金属杆运动的加速度大小为 2 m/s²"
+   ],
+   "paperId": "mock-2023-em-induction-dynamics-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "电磁感应中的平衡、动力学问题专题（公开网页全文）例3",
+   "stem": "如图，U 形光滑金属导轨与水平面成 37° 角倾斜放置，现将一金属杆垂直放置在导轨上且与两导轨接触良好，在与金属杆垂直且沿着导轨向上的外力 F 的作用下，金属杆从静止开始做匀加速直线运动。整个装置处于垂直导轨平面向上的匀强磁场中，外力 F 的最小值为 8 N，经过 2 s 金属杆运动到导轨最上端并离开导轨。已知 U 形金属导轨两轨道之间的距离为 1 m，导轨电阻可忽略不计，金属杆的质量为 1 kg、电阻为 1 Ω，磁感应强度大小为 1 T，g=10 m/s²，sin37°=0.6，cos37°=0.8。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "斜面导轨",
+    "匀加速",
+    "安培力随速度变化",
+    "多选题",
+    "选必二第二章"
+   ],
+   "type": "多选",
+   "year": 2023
+  },
+  {
+   "analysis": "刚释放时 v=0 无安培力，a=(mgsin37°−μmgcos37°)/m=g(0.6−0.25·0.8)=4 m/s²，B 对 A 错。稳定时合力为零：mgsin37°−μmgcos37°=BIL，左边=0.8 N，BL=1 T·m，得 I=0.8 A。灯泡正常发光电压 4 V，E=U+Ir=4.8 V，又 E=BLv=v（数值），v=4.8 m/s，D 对 C 错。选 BD。",
+   "answer": "BD",
+   "checkpointTags": [
+    "单杆切割模型（恒力作用）",
+    "导体棒切割磁感线",
+    "感应电路的等效与分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"180\" x2=\"250\" y2=\"70\"/><line x1=\"110\" y1=\"200\" x2=\"300\" y2=\"90\"/><line x1=\"60\" y1=\"180\" x2=\"110\" y2=\"200\"/><rect x=\"72\" y=\"172\" width=\"30\" height=\"16\"/><line x1=\"170\" y1=\"125\" x2=\"220\" y2=\"145\" stroke-width=\"3\"/><text x=\"52\" y=\"172\" font-size=\"13\" fill=\"#222\" stroke=\"none\">M</text><text x=\"104\" y=\"218\" font-size=\"13\" fill=\"#222\" stroke=\"none\">P</text><text x=\"246\" y=\"64\" font-size=\"13\" fill=\"#222\" stroke=\"none\">N</text><text x=\"296\" y=\"84\" font-size=\"13\" fill=\"#222\" stroke=\"none\">Q</text><text x=\"196\" y=\"118\" font-size=\"13\" fill=\"#222\" stroke=\"none\">金属棒</text><text x=\"58\" y=\"162\" font-size=\"13\" fill=\"#222\" stroke=\"none\">R</text></svg>",
+   "id": "MOCK-2023-EM-INDUCTION-DYNAMICS-PHYSICS-04",
+   "no": 4,
+   "options": [
+    "A. 金属棒刚开始运动时的加速度大小为 3 m/s²",
+    "B. 金属棒刚开始运动时的加速度大小为 4 m/s²",
+    "C. 金属棒稳定下滑时的速度大小为 9.6 m/s",
+    "D. 金属棒稳定下滑时的速度大小为 4.8 m/s"
+   ],
+   "paperId": "mock-2023-em-induction-dynamics-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "电磁感应中的平衡、动力学问题专题（公开网页全文）变式3-3",
+   "stem": "如图，两根足够长、电阻不计且相距 L=0.2 m 的平行金属导轨固定在倾角 θ=37° 的绝缘斜面上，顶端接有一盏额定电压 U=4 V 的小灯泡，两导轨间有一磁感应强度大小 B=5 T、方向垂直斜面向上的匀强磁场。今将一根长为 L、质量为 m=0.2 kg、电阻 r=1.0 Ω 的金属棒垂直于导轨放置在顶端附近无初速度释放，金属棒与导轨接触良好，金属棒与导轨间的动摩擦因数 μ=0.25，已知金属棒下滑到速度稳定时，小灯泡恰能正常发光，g 取 10 m/s²，sin37°=0.6，cos37°=0.8，则（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "斜面导轨",
+    "稳定速度",
+    "小灯泡额定电压",
+    "多选题",
+    "摩擦力"
+   ],
+   "type": "多选",
+   "year": 2023
+  },
+  {
+   "analysis": "(1) 进入磁场前 F−μmg=ma，v=at₀=t₀(F−μmg)/m，电动势 E=Blv=Blt₀(F−μmg)/m。(2) 磁场中匀速：F−μmg−F安=0，F安=BlI，I=E/R，联立解得 R=B²l²t₀/m。",
+   "answer": "(1) Blt₀(F−μmg)/m；(2) B²l²t₀/m",
+   "checkpointTags": [
+    "单杆切割模型（恒力作用）",
+    "导体棒切割磁感线",
+    "感应电路的等效与分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"180\" x2=\"250\" y2=\"70\"/><line x1=\"110\" y1=\"200\" x2=\"300\" y2=\"90\"/><line x1=\"60\" y1=\"180\" x2=\"110\" y2=\"200\"/><rect x=\"72\" y=\"172\" width=\"30\" height=\"16\"/><line x1=\"170\" y1=\"125\" x2=\"220\" y2=\"145\" stroke-width=\"3\"/><text x=\"52\" y=\"172\" font-size=\"13\" fill=\"#222\" stroke=\"none\">M</text><text x=\"104\" y=\"218\" font-size=\"13\" fill=\"#222\" stroke=\"none\">P</text><text x=\"246\" y=\"64\" font-size=\"13\" fill=\"#222\" stroke=\"none\">N</text><text x=\"296\" y=\"84\" font-size=\"13\" fill=\"#222\" stroke=\"none\">Q</text><text x=\"196\" y=\"118\" font-size=\"13\" fill=\"#222\" stroke=\"none\">金属棒</text><text x=\"58\" y=\"162\" font-size=\"13\" fill=\"#222\" stroke=\"none\">R</text></svg>",
+   "id": "MOCK-2023-EM-INDUCTION-DYNAMICS-PHYSICS-05",
+   "no": 5,
+   "options": [],
+   "paperId": "mock-2023-em-induction-dynamics-physics",
+   "province": "全国（专项练习）",
+   "score": 12,
+   "source": "电磁感应中的平衡、动力学问题专题（公开网页全文）变式2-1",
+   "stem": "如图，水平面（纸面）内间距为 l 的平行金属导轨间接一电阻，质量为 m、长度为 l 的金属杆置于导轨上，t=0 时，金属杆在水平向右、大小为 F 的恒定拉力作用下由静止开始运动，t₀ 时刻，金属杆进入磁感应强度大小为 B、方向垂直于纸面向里的匀强磁场区域，且在磁场中恰好能保持匀速运动。杆与导轨的电阻均忽略不计，两者始终保持垂直且接触良好，两者之间的动摩擦因数为 μ。重力加速度大小为 g。求：(1) 金属杆在磁场中运动时产生的电动势的大小；(2) 电阻的阻值。",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "水平导轨",
+    "恒力拉杆",
+    "匀速条件求电阻",
+    "解答题",
+    "摩擦力"
+   ],
+   "type": "解答",
+   "year": 2023
+  }
+ ]
+}

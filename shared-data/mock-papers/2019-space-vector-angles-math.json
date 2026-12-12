@@ -1,0 +1,219 @@
+{
+ "answerNote": "公开网页全文（天天资源网立体几何空间向量法训练第3/4/13/21/24题+21世纪教育网1.4.2课件练习1/3，https://zy.21cnjy.com/26882289）逐题独立复算与原解析法向量/结论对照一致入库7题（补选必一第一章72/295）；跳过明示：1.4.2练习2原解析sin值与题干坐标复算不一致（双验不通过）、天天资源网其余题公式/数据脱落无法唯一还原，均不编造；第13题第(2)问记号脱落按解析法向量对照表述并注明；图依赖题补绘SVG（虚实线分明、字母齐全）；总分70、时长60分钟为专项推定明示。 来源：https://www.ttzyw.com/news1/2019/142472.html",
+ "paper": {
+  "duration": 60,
+  "id": "mock-2019-space-vector-angles-math",
+  "province": "全国（专项练习）",
+  "subject": "数学",
+  "totalScore": 70,
+  "year": 2019
+ },
+ "questions": [
+  {
+   "analysis": "|u₁|=|u₂|=√2，u₁·u₂=−1。设所成角为 θ，则 cosθ=|u₁·u₂|/(|u₁||u₂|)=1/2，θ∈(0°，90°]，故 θ=60°。选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "异面直线所成的角",
+    "数量积的坐标表示与夹角、距离"
+   ],
+   "id": "MOCK-2019-SPACE-VECTOR-ANGLES-MATH-01",
+   "no": 1,
+   "options": [
+    "A. 60°",
+    "B. 90°",
+    "C. 120°",
+    "D. 150°"
+   ],
+   "paperId": "mock-2019-space-vector-angles-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "空间向量夹角课件（公开网页）练习1",
+   "stem": "若两异面直线 l₁ 与 l₂ 的方向向量分别是 u₁=(1，0，−1)，u₂=(0，−1，1)，则异面直线 l₁ 与 l₂ 所成的角为（　）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "异面直线夹角",
+    "方向向量",
+    "数量积坐标表示",
+    "绝对值",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2019
+  },
+  {
+   "analysis": "设棱长为 2，以 D 为原点、DA、DC、DD′ 为坐标轴建系：D(0，0，0)、B(2，2，0)、C(0，2，0)、C′(0，2，2)。设平面 C′DB 的法向量 n=(x，y，z)，由 n·DB=0、n·DC′=0 得 2x+2y=0、2y+2z=0，取 x=1 得 n=(1，−1，1)。平面 DBC 的一个法向量为 DD′=(0，0，2)。cos∠(n，DD′)=2/(√3·2)=√3/3，二面角 C′−DB−C 为锐角，余弦值为 √3/3。",
+   "answer": "√3/3",
+   "checkpointTags": [
+    "二面角的向量求法",
+    "法向量的求法",
+    "二面角的平面角与法向量夹角的辨析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"170\" y1=\"132\" x2=\"248\" y2=\"168\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"132\" x2=\"92\" y2=\"168\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"132\" x2=\"170\" y2=\"39\" stroke-dasharray=\"5 4\"/><line x1=\"248\" y1=\"168\" x2=\"170\" y2=\"204\"/><line x1=\"170\" y1=\"204\" x2=\"92\" y2=\"168\"/><line x1=\"248\" y1=\"168\" x2=\"248\" y2=\"75\"/><line x1=\"170\" y1=\"204\" x2=\"170\" y2=\"111\"/><line x1=\"92\" y1=\"168\" x2=\"92\" y2=\"75\"/><line x1=\"170\" y1=\"39\" x2=\"248\" y2=\"75\"/><line x1=\"248\" y1=\"75\" x2=\"170\" y2=\"111\"/><line x1=\"170\" y1=\"111\" x2=\"92\" y2=\"75\"/><line x1=\"92\" y1=\"75\" x2=\"170\" y2=\"39\"/><line x1=\"248\" y1=\"168\" x2=\"170\" y2=\"39\"/><line x1=\"170\" y1=\"39\" x2=\"92\" y2=\"122\"/><line x1=\"248\" y1=\"168\" x2=\"92\" y2=\"122\"/><line x1=\"248\" y1=\"75\" x2=\"131\" y2=\"93\"/><text x=\"175\" y=\"128\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D</text><text x=\"253\" y=\"164\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"175\" y=\"200\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"97\" y=\"164\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><text x=\"175\" y=\"35\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D1</text><text x=\"253\" y=\"71\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A1</text><text x=\"175\" y=\"107\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B1</text><text x=\"97\" y=\"71\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C1</text><text x=\"97\" y=\"118\" font-size=\"13\" fill=\"#222\" stroke=\"none\">E</text><text x=\"136\" y=\"89\" font-size=\"13\" fill=\"#222\" stroke=\"none\">F</text></svg>",
+   "id": "MOCK-2019-SPACE-VECTOR-ANGLES-MATH-02",
+   "no": 2,
+   "options": [],
+   "paperId": "mock-2019-space-vector-angles-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "空间向量夹角课件（公开网页）练习3",
+   "stem": "如图，在正方体 ABCD−A′B′C′D′ 中，二面角 C′−DB−C 的余弦值为________。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "正方体",
+    "二面角",
+    "法向量方程组",
+    "坐标法",
+    "填空题"
+   ],
+   "type": "填空",
+   "year": 2019
+  },
+  {
+   "analysis": "以 A 为原点，AD、AB、AP 为 x、y、z 轴建系，设 PA=AB=BC=2AD=2，则 P(0，0，2)、D(1，0，0)、B(0，2，0)、C(2，2，0)、E(1，1，1)。(1) DE=(0，1，1)，PB=(0，2，−2)，PC=(2，2，−2)，DE·PB=0、DE·PC=0，故 DE⊥PB、DE⊥PC，又 PB∩PC=P，所以 DE⊥平面 PBC。(2) 平面 PAD 的一个法向量为 (0，1，0)。设平面 PCD 的法向量 n=(x，y，z)，由 n·PC=0、n·PD=0（PD=(1，0，−2)）得 2x+2y−2z=0、x−2z=0，取 z=1 得 n=(2，−1，1)。两法向量夹角余弦为 −1/√6；由图知二面角 A−PD−E 为钝角，余弦值为 −√6/6。",
+   "answer": "(1) 证明见解析；(2) −√6/6",
+   "checkpointTags": [
+    "用向量证明线线、线面、面面垂直",
+    "二面角的向量求法",
+    "法向量的求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"170\" y1=\"132\" x2=\"217\" y2=\"154\" stroke-dasharray=\"5 4\"/><line x1=\"217\" y1=\"154\" x2=\"170\" y2=\"218\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"132\" x2=\"76\" y2=\"175\"/><line x1=\"76\" y1=\"175\" x2=\"170\" y2=\"218\"/><line x1=\"170\" y1=\"20\" x2=\"170\" y2=\"132\"/><line x1=\"170\" y1=\"20\" x2=\"76\" y2=\"175\"/><line x1=\"170\" y1=\"20\" x2=\"170\" y2=\"218\"/><line x1=\"170\" y1=\"20\" x2=\"217\" y2=\"154\"/><line x1=\"217\" y1=\"154\" x2=\"170\" y2=\"119\"/><text x=\"175\" y=\"128\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"81\" y=\"171\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"175\" y=\"214\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><text x=\"222\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D</text><text x=\"175\" y=\"16\" font-size=\"13\" fill=\"#222\" stroke=\"none\">P</text><text x=\"175\" y=\"115\" font-size=\"13\" fill=\"#222\" stroke=\"none\">E</text></svg>",
+   "id": "MOCK-2019-SPACE-VECTOR-ANGLES-MATH-03",
+   "no": 3,
+   "options": [],
+   "paperId": "mock-2019-space-vector-angles-math",
+   "province": "全国（专项练习）",
+   "score": 12,
+   "source": "立体几何空间向量法训练（公开网页全文）第3题",
+   "stem": "如图，在四棱锥 P−ABCD 中，PA⊥底面 ABCD，且 AB⊥BC，AD∥BC，PA=AB=BC=2AD，E 是 PC 的中点。(1) 求证：DE⊥平面 PBC；(2) 求二面角 A−PD−E 的余弦值。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "四棱锥",
+    "线面垂直",
+    "二面角钝角",
+    "法向量方程组",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2019
+  },
+  {
+   "analysis": "以 C 为原点，CA、CB、CC₁ 为 x、y、z 轴建系：A(1，0，0)、B(0，1，0)、A₁(1，0，2)、B₁(0，1，2)。(1) BA₁=(1，−1，2)，CB₁=(0，1，2)，BA₁·CB₁=3，|BA₁|=√6，|CB₁|=√5，异面直线所成角余弦为 3/√30=√30/10。(2) 设平面 CAB₁ 的法向量 n=(x，y，z)，由 n·CA=0、n·CB₁=0 得 x=0、y+2z=0，取 n=(0，2，−1)；设平面 BAB₁ 的法向量 m=(x，y，z)，由 m·AB=0、m·BB₁=0（AB=(−1，1，0)，BB₁=(0，0，2)）得 −x+y=0、z=0，取 m=(1，1，0)。cos∠(n，m)=2/(√5·√2)=√10/5，二面角 B−AB₁−C 的平面角为锐角，余弦值为 √10/5。",
+   "answer": "(1) √30/10；(2) √10/5",
+   "checkpointTags": [
+    "异面直线所成的角",
+    "二面角的向量求法",
+    "法向量的求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"170\" y1=\"132\" x2=\"248\" y2=\"168\" stroke-dasharray=\"5 4\"/><line x1=\"248\" y1=\"168\" x2=\"92\" y2=\"168\"/><line x1=\"92\" y1=\"168\" x2=\"170\" y2=\"132\"/><line x1=\"248\" y1=\"168\" x2=\"248\" y2=\"56\"/><line x1=\"92\" y1=\"168\" x2=\"92\" y2=\"56\"/><line x1=\"170\" y1=\"132\" x2=\"170\" y2=\"20\"/><line x1=\"248\" y1=\"56\" x2=\"92\" y2=\"56\"/><line x1=\"92\" y1=\"56\" x2=\"170\" y2=\"20\"/><line x1=\"170\" y1=\"20\" x2=\"248\" y2=\"56\"/><line x1=\"92\" y1=\"168\" x2=\"248\" y2=\"56\"/><line x1=\"170\" y1=\"132\" x2=\"92\" y2=\"56\"/><line x1=\"248\" y1=\"168\" x2=\"92\" y2=\"56\"/><text x=\"253\" y=\"164\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"97\" y=\"164\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"175\" y=\"128\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><text x=\"253\" y=\"52\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A1</text><text x=\"97\" y=\"52\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B1</text><text x=\"175\" y=\"16\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C1</text></svg>",
+   "id": "MOCK-2019-SPACE-VECTOR-ANGLES-MATH-04",
+   "no": 4,
+   "options": [],
+   "paperId": "mock-2019-space-vector-angles-math",
+   "province": "全国（专项练习）",
+   "score": 12,
+   "source": "立体几何空间向量法训练（公开网页全文）第4题",
+   "stem": "如图，在直三棱柱 ABC−A₁B₁C₁ 中，已知 CA=CB=1，AA₁=2，∠BCA=90°。(1) 求异面直线 BA₁ 与 CB₁ 所成角的余弦值；(2) 求二面角 B−AB₁−C 的平面角的余弦值。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "直三棱柱",
+    "异面直线夹角",
+    "二面角",
+    "法向量方程组",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2019
+  },
+  {
+   "analysis": "设棱长为 1，以 D 为原点，DA、DC、DD₁ 为 x、y、z 轴建系：A(1，0，0)、A₁(1，0，1)、D₁(0，0，1)、E(0，1，1/2)、F(1/2，1，1)。设平面 AD₁E 的法向量 n=(x，y，z)，由 n·AD₁=0、n·D₁E=0（AD₁=(−1，0，1)，D₁E=(0，1，−1/2)）得 −x+z=0、y−z/2=0，取 z=2 得 n=(2，1，2)。(1) A₁F=(−1/2，1，0)，A₁F·n=0，且 A₁F 不在平面 AD₁E 内，故 A₁F∥平面 AD₁E。(2) 平面 ADC 的一个法向量为 (0，0，1)，cos=2/(3·1)=2/3，锐二面角余弦值为 2/3。",
+   "answer": "(1) 证明见解析；(2) 2/3",
+   "checkpointTags": [
+    "用向量证明线线、线面、面面平行",
+    "二面角的向量求法",
+    "法向量的求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"170\" y1=\"132\" x2=\"248\" y2=\"168\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"132\" x2=\"92\" y2=\"168\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"132\" x2=\"170\" y2=\"39\" stroke-dasharray=\"5 4\"/><line x1=\"248\" y1=\"168\" x2=\"170\" y2=\"204\"/><line x1=\"170\" y1=\"204\" x2=\"92\" y2=\"168\"/><line x1=\"248\" y1=\"168\" x2=\"248\" y2=\"75\"/><line x1=\"170\" y1=\"204\" x2=\"170\" y2=\"111\"/><line x1=\"92\" y1=\"168\" x2=\"92\" y2=\"75\"/><line x1=\"170\" y1=\"39\" x2=\"248\" y2=\"75\"/><line x1=\"248\" y1=\"75\" x2=\"170\" y2=\"111\"/><line x1=\"170\" y1=\"111\" x2=\"92\" y2=\"75\"/><line x1=\"92\" y1=\"75\" x2=\"170\" y2=\"39\"/><line x1=\"248\" y1=\"168\" x2=\"170\" y2=\"39\"/><line x1=\"170\" y1=\"39\" x2=\"92\" y2=\"122\"/><line x1=\"248\" y1=\"168\" x2=\"92\" y2=\"122\"/><line x1=\"248\" y1=\"75\" x2=\"131\" y2=\"93\"/><text x=\"175\" y=\"128\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D</text><text x=\"253\" y=\"164\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"175\" y=\"200\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"97\" y=\"164\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><text x=\"175\" y=\"35\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D1</text><text x=\"253\" y=\"71\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A1</text><text x=\"175\" y=\"107\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B1</text><text x=\"97\" y=\"71\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C1</text><text x=\"97\" y=\"118\" font-size=\"13\" fill=\"#222\" stroke=\"none\">E</text><text x=\"136\" y=\"89\" font-size=\"13\" fill=\"#222\" stroke=\"none\">F</text></svg>",
+   "id": "MOCK-2019-SPACE-VECTOR-ANGLES-MATH-05",
+   "no": 5,
+   "options": [],
+   "paperId": "mock-2019-space-vector-angles-math",
+   "province": "全国（专项练习）",
+   "score": 12,
+   "source": "立体几何空间向量法训练（公开网页全文）第13题",
+   "stem": "如图，在正方体 ABCD−A₁B₁C₁D₁ 中，E、F 分别是 CC₁、B₁C₁ 的中点。(1) 求证：A₁F∥平面 AD₁E；(2) 求平面 AD₁E 与平面 ADC 所成锐二面角的余弦值。（原题第(2)问记号脱落，按解析法向量对照表述）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "正方体",
+    "线面平行",
+    "二面角",
+    "法向量方程组",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2019
+  },
+  {
+   "analysis": "以 A 为原点，AB、AD、AP 为 x、y、z 轴建系：B(a，0，0)、C(a，a，0)、D(0，2a，0)、P(0，0，a)。(1) CD=(−a，a，0)，AC=(a，a，0)，CD·AC=0；PA⊥平面 ABCD 得 CD⊥PA；AC∩PA=A，故 CD⊥平面 PAC。(2) 设平面 PBD 的法向量 n=(x，y，z)，由 n·PB=0、n·PD=0（PB=(a，0，−a)，PD=(0，2a，−a)）得 x=z、2y=z，取 z=2 得 n=(2，1，2)。PC=(a，a，−a)，点 C 到平面 PBD 的距离 d=|PC·n|/|n|=|2a+a−2a|/3=a/3。",
+   "answer": "(1) 证明见解析；(2) a/3",
+   "checkpointTags": [
+    "用向量证明线线、线面、面面垂直",
+    "点到平面的距离",
+    "法向量的求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"170\" y1=\"132\" x2=\"14\" y2=\"204\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"132\" x2=\"248\" y2=\"168\"/><line x1=\"248\" y1=\"168\" x2=\"170\" y2=\"204\"/><line x1=\"170\" y1=\"204\" x2=\"14\" y2=\"204\"/><line x1=\"170\" y1=\"39\" x2=\"170\" y2=\"132\"/><line x1=\"170\" y1=\"39\" x2=\"248\" y2=\"168\"/><line x1=\"170\" y1=\"39\" x2=\"14\" y2=\"204\"/><line x1=\"170\" y1=\"132\" x2=\"170\" y2=\"204\"/><text x=\"175\" y=\"128\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"253\" y=\"164\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"175\" y=\"200\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><text x=\"19\" y=\"200\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D</text><text x=\"175\" y=\"35\" font-size=\"13\" fill=\"#222\" stroke=\"none\">P</text></svg>",
+   "id": "MOCK-2019-SPACE-VECTOR-ANGLES-MATH-06",
+   "no": 6,
+   "options": [],
+   "paperId": "mock-2019-space-vector-angles-math",
+   "province": "全国（专项练习）",
+   "score": 12,
+   "source": "立体几何空间向量法训练（公开网页全文）第24题",
+   "stem": "如图，ABCD 为直角梯形，∠DAB=∠ABC=90°，AB=BC=a，AD=2a，PA⊥平面 ABCD，PA=a。(1) 求证：CD⊥平面 PAC；(2) 求点 C 到平面 PBD 的距离。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "直角梯形",
+    "线面垂直",
+    "点面距离",
+    "法向量方程组",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2019
+  },
+  {
+   "analysis": "(1) 底面 ABCD 为正方形，BD⊥AC；侧棱垂直底面，CC₁⊥BD；AC∩CC₁=C，故 BD⊥平面 ACC₁A₁。(2) 设棱长为 1，以 D 为原点，DA、DC、DD₁ 为 x、y、z 轴建系：B(1，1，0)、C(0，1，0)、C₁(0，1，1)。设平面 BC₁D 的法向量 n=(x，y，z)，由 n·DB=0、n·DC₁=0 得 x+y=0、y+z=0，取 n=(1，−1，1)；平面 C₁DC 的一个法向量为 (1，0，0)。cos=1/√3，二面角 B−C₁D−C 为锐角，余弦值为 √3/3。",
+   "answer": "(1) 证明见解析；(2) √3/3",
+   "checkpointTags": [
+    "用向量证明线线、线面、面面垂直",
+    "二面角的向量求法",
+    "法向量的求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"170\" y1=\"132\" x2=\"248\" y2=\"168\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"132\" x2=\"92\" y2=\"168\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"132\" x2=\"170\" y2=\"39\" stroke-dasharray=\"5 4\"/><line x1=\"248\" y1=\"168\" x2=\"170\" y2=\"204\"/><line x1=\"170\" y1=\"204\" x2=\"92\" y2=\"168\"/><line x1=\"248\" y1=\"168\" x2=\"248\" y2=\"75\"/><line x1=\"170\" y1=\"204\" x2=\"170\" y2=\"111\"/><line x1=\"92\" y1=\"168\" x2=\"92\" y2=\"75\"/><line x1=\"170\" y1=\"39\" x2=\"248\" y2=\"75\"/><line x1=\"248\" y1=\"75\" x2=\"170\" y2=\"111\"/><line x1=\"170\" y1=\"111\" x2=\"92\" y2=\"75\"/><line x1=\"92\" y1=\"75\" x2=\"170\" y2=\"39\"/><line x1=\"248\" y1=\"168\" x2=\"170\" y2=\"39\"/><line x1=\"170\" y1=\"39\" x2=\"92\" y2=\"122\"/><line x1=\"248\" y1=\"168\" x2=\"92\" y2=\"122\"/><line x1=\"248\" y1=\"75\" x2=\"131\" y2=\"93\"/><text x=\"175\" y=\"128\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D</text><text x=\"253\" y=\"164\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"175\" y=\"200\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"97\" y=\"164\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><text x=\"175\" y=\"35\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D1</text><text x=\"253\" y=\"71\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A1</text><text x=\"175\" y=\"107\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B1</text><text x=\"97\" y=\"71\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C1</text><text x=\"97\" y=\"118\" font-size=\"13\" fill=\"#222\" stroke=\"none\">E</text><text x=\"136\" y=\"89\" font-size=\"13\" fill=\"#222\" stroke=\"none\">F</text></svg>",
+   "id": "MOCK-2019-SPACE-VECTOR-ANGLES-MATH-07",
+   "no": 7,
+   "options": [],
+   "paperId": "mock-2019-space-vector-angles-math",
+   "province": "全国（专项练习）",
+   "score": 12,
+   "source": "立体几何空间向量法训练（公开网页全文）第21题",
+   "stem": "如图，四棱柱 ABCD−A₁B₁C₁D₁ 的底面是正方形，且侧棱和底面垂直。(1) 求证：BD⊥平面 ACC₁A₁；(2) 当 ABCD−A₁B₁C₁D₁ 为正方体时，求二面角 B−C₁D−C 的余弦值。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "正四棱柱",
+    "线面垂直",
+    "二面角",
+    "法向量方程组",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2019
+  }
+ ]
+}
