@@ -17,6 +17,7 @@ import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.decodeFromString
+import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
 
 val Context.dataStore: DataStore<Preferences> by preferencesDataStore(name = "studybot")
@@ -238,6 +239,7 @@ object Store {
     private val WRONG = stringSetPreferencesKey("wrong_questions")
     private val FAV_PAPERS = stringSetPreferencesKey("fav_papers")
     private val SYNTHETIC = stringPreferencesKey("synthetic_sets_json") // [{name, ids:[...], createdAt}]
+    private val REF_COUNTS = stringPreferencesKey("question_ref_counts_json") // {题id: 引用次数}（v9.52）
     private val ENGINE = stringPreferencesKey("search_engine") // bing | baidu
     private val HISTORY = stringSetPreferencesKey("browser_history")
     private val BOOKMARKS = stringSetPreferencesKey("browser_bookmarks")
@@ -249,6 +251,17 @@ object Store {
     fun wrongFlow(ctx: Context): Flow<Set<String>> = ctx.dataStore.data.map { it[WRONG] ?: emptySet() }
     fun favPapersFlow(ctx: Context): Flow<Set<String>> = ctx.dataStore.data.map { it[FAV_PAPERS] ?: emptySet() }
     fun syntheticFlow(ctx: Context): Flow<String> = ctx.dataStore.data.map { it[SYNTHETIC] ?: "[]" }
+
+    private fun decodeRefCounts(raw: String?): Map<String, Int> = try {
+        if (raw.isNullOrBlank()) emptyMap()
+        else json.decodeFromString<Map<String, Int>>(raw)
+            .filterKeys { it.isNotBlank() }.filterValues { it > 0 }
+    } catch (e: Exception) {
+        emptyMap()
+    }
+
+    fun refCountsFlow(ctx: Context): Flow<Map<String, Int>> =
+        ctx.dataStore.data.map { decodeRefCounts(it[REF_COUNTS]) }
     fun engineFlow(ctx: Context): Flow<String> = ctx.dataStore.data.map { it[ENGINE] ?: "bing" }
     fun historyFlow(ctx: Context): Flow<Set<String>> = ctx.dataStore.data.map { it[HISTORY] ?: emptySet() }
     fun bookmarksFlow(ctx: Context): Flow<Set<String>> = ctx.dataStore.data.map { it[BOOKMARKS] ?: emptySet() }
@@ -302,6 +315,18 @@ object Store {
     }
 
     suspend fun readSynthetic(ctx: Context): String = ctx.dataStore.data.first()[SYNTHETIC] ?: "[]"
+
+    /** PDF 生成成功后调用：被引用每题 +1（同批重复 id 只计一次，空 id 跳过）。
+     *  DataStore edit 为原子事务，写入后 Flow 发射新值，列表即时刷新。 */
+    suspend fun recordQuestionReferences(ctx: Context, ids: Collection<String>) {
+        val uniq = ids.filter { it.isNotBlank() }.distinct()
+        if (uniq.isEmpty()) return
+        ctx.dataStore.edit { prefs ->
+            val cur = decodeRefCounts(prefs[REF_COUNTS]).toMutableMap()
+            uniq.forEach { cur[it] = (cur[it] ?: 0) + 1 }
+            prefs[REF_COUNTS] = json.encodeToString<Map<String, Int>>(cur)
+        }
+    }
 }
 
 // ---------- 下载文件目录：应用私有目录 ----------

@@ -669,17 +669,27 @@ let q = item.question
                             }
                             .buttonStyle(.plain)
                             // 单题下载成 PDF（生成后可分享 / 保存到文件，并归入合成套题）
-                            Button {
-                                generateSingle(q)
-                            } label: {
-                                VStack(spacing: 2) {
-                                    Image(systemName: "arrow.down.doc")
-                                    Text("单题PDF").font(.caption2)
+                            // 下方小字为引用次数（v9.52）：单题/套卷生成成功 +1，预览不计。
+                            VStack(alignment: .trailing, spacing: 2) {
+                                Button {
+                                    generateSingle(q)
+                                } label: {
+                                    VStack(spacing: 2) {
+                                        Image(systemName: "arrow.down.doc")
+                                        Text("单题PDF").font(.caption2)
+                                    }
                                 }
+                                .buttonStyle(.plain)
+                                .frame(minWidth: 52, minHeight: 44)
+                                .accessibilityLabel("把这道题下载成 PDF")
+                                Text(favorites.refCountLabel(for: q.id))
+                                    .font(.caption2)
+                                    .foregroundStyle(.secondary)
+                                    .lineLimit(1)
+                                    .minimumScaleFactor(0.8)
+                                    .accessibilityLabel(favorites.refCountLabel(for: q.id))
                             }
-                            .buttonStyle(.plain)
-                            .frame(minWidth: 52, minHeight: 44)
-                            .accessibilityLabel("把这道题下载成 PDF")
+                            .frame(width: 72, alignment: .trailing)
                         }
                         .padding(.vertical, 4)
                     }
@@ -746,6 +756,8 @@ let q = item.question
                                questionIds: questions.map { $0.id },
                                createdAt: Date(), filename: url.lastPathComponent)
         favorites.addGeneratedSet(set)
+        // 引用计数（v9.52）：单题与套卷共用此成功入口，被引用每题 +1；失败走 guard 不到此。
+        favorites.recordQuestionReferences(ids: questions.map { $0.id })
         // 生成成功直接弹出面板：打开预览 / 分享到其他应用 / 保存到「文件」。
         generatedItem = GeneratedPDFItem(url: url, name: name, count: questions.count)
     }

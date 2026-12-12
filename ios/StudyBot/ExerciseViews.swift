@@ -316,6 +316,8 @@ struct QuestionPracticeView: View {
         favorites.addGeneratedSet(GeneratedSet(
             id: UUID().uuidString, name: name, questionIds: [question.id],
             createdAt: Date(), filename: url.lastPathComponent))
+        // 引用计数（v9.52）：预览页导出单题 PDF 成功同样计 1 次（失败走 guard 不到此）。
+        favorites.recordQuestionReferences(ids: [question.id])
         generatedItem = GeneratedPDFItem(url: url, name: name, count: 1)
     }
 
