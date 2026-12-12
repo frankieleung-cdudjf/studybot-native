@@ -247,7 +247,7 @@ struct HomeView: View {
                     .glassCard()
             } else {
                 ForEach(store.subjectOrder, id: \.self) { key in
-                    let modules = Array(filteredModules.filter { $0.subject == key }.prefix(20))
+                    let modules = filteredModules.filter { $0.subject == key }
                     if !modules.isEmpty {
                         VStack(alignment: .leading, spacing: 10) {
                             Text(store.subjectName(key))
@@ -272,7 +272,7 @@ struct HomeView: View {
                     }
                 }
                 if filteredModules.count > 20 {
-                    Text("结果较多，每科先显示前 20 个，输入更具体的关键词可缩小范围。")
+                    Text("结果较多，输入更具体的关键词可缩小范围。")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                 }

@@ -230,6 +230,11 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                     }
                 }
             }
+            if (visibleCount < displayResults.size) item {
+                TextButton(onClick = { visibleCount += 100 }, modifier = Modifier.fillMaxWidth().height(48.dp)) {
+                    Text("加载更多（还剩 ${displayResults.size - visibleCount} 题）")
+                }
+            }
             item { Spacer(Modifier.height(24.dp)) }
         }
     }
@@ -604,10 +609,11 @@ private fun MatchingTab() {
     var sourceFilter by remember { mutableStateOf("全部来源") }
     var sortMode by remember { mutableStateOf("相关度") }
     var history by remember { mutableStateOf<List<String>>(emptyList()) }
+    var visibleCount by remember { mutableStateOf(100) } // 分页加载：总数真实全量
     val displayResults = results.filter { (typeFilter == "全部题型" || it.type.contains(typeFilter)) && (sourceFilter == "全部来源" || it.sourceKind == sourceFilter) }
         .let { r -> when (sortMode) { "年份新→旧" -> r.sortedByDescending { it.year }; "分值高→低" -> r.sortedByDescending { it.score }; else -> r } }
     fun runSearch() {
-        results = Repo.matchQuestions(query, subjectFilter); searched = true; selected.clear(); lastPdf = null; exportMsg = null
+        results = Repo.matchQuestions(query, subjectFilter); searched = true; selected.clear(); lastPdf = null; exportMsg = null; visibleCount = 100
         if (query.isNotBlank()) history = (listOf(query) + history.filter { it != query }).take(8)
     }
 
@@ -779,8 +785,8 @@ private fun MatchingTab() {
         }
         LazyColumn(Modifier.weight(1f)) {
             if (searched && results.isEmpty()) item { EmptyHint("没有强相关题，已尝试同义词与兜底推荐仍无命中，换个关键词试试。") }
-            if (searched) item { SectionTitle("匹配结果（${results.size} 题）") }
-            items(displayResults, key = { it.id }) { q ->
+            if (searched) item { SectionTitle("匹配结果（共 ${displayResults.size} 题，已显示 ${minOf(visibleCount, displayResults.size)} 题）") }
+            items(displayResults.take(visibleCount), key = { it.id }) { q ->
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Top) {
                     Checkbox(
                         checked = selected[q.id] == true,

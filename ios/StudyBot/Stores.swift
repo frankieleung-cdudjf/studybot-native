@@ -647,7 +647,7 @@ if hits > 0 { fallback.append((q, hits))}
 fallback.sort { $0.1 > $1.1}
 return Array(fallback.prefix(10)).map { ($0.0, $0.1)}
 }
-return Array(scored.prefix(100))
+return scored // 全量真实匹配，不设上限；列表分页加载
 }
 
 // MARK: - 套题 / 单题 PDF 生成（UIGraphicsPDFRenderer，纯本地）

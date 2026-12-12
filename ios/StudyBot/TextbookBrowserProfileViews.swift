@@ -316,7 +316,7 @@ struct BrowserHomeView: View {
             }
             if !historyStore.history.isEmpty {
                 Section(header: SBSectionHeader(title: "历史")) {
-                    ForEach(historyStore.history.prefix(20)) { entry in
+                    ForEach(historyStore.history) { entry in
                         HStack(spacing: 12) {
                             SBIconTile(systemImage: "globe", tint: .blue, size: 32)
                             Button(entry.url) { openURLString(entry.url) }

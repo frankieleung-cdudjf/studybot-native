@@ -1336,6 +1336,7 @@ struct TopicMatchView: View {
     @State private var typeFilter = "全部题型"
     @State private var sourceFilter = "全部来源"
     @State private var sortMode = "相关度"
+    @State private var visibleCount = 100 // 分页加载：总数真实全量，列表逐页展开
     @AppStorage("topicMatchHistory") private var historyRaw = ""
     private var displayResults: [(question: PracticeQuestion, score: Int)] {
         var r = results.filter { (typeFilter == "全部题型" || $0.question.type.contains(typeFilter)) && (sourceFilter == "全部来源" || $0.question.sourceKind == sourceFilter) }
@@ -1345,7 +1346,7 @@ struct TopicMatchView: View {
     }
     private func runSearch() {
         results = matchQuestions(keyword: keyword, pool: store.allPracticeQuestions, subject: subjectFilter)
-        selectedIds.removeAll(); hasSearched = true
+        selectedIds.removeAll(); hasSearched = true; visibleCount = 100
         var h = historyRaw.split(separator: "|").map(String.init).filter { $0 != keyword }
         h.insert(keyword, at: 0); historyRaw = h.prefix(8).joined(separator: "|")
     }
@@ -1389,7 +1390,7 @@ struct TopicMatchView: View {
                 .padding()
                 if hasSearched {
                     HStack {
-                        Text("共匹配 \(displayResults.count) 题，已选篮子 \(selectedIds.count) 题")
+                        Text("共匹配 \(displayResults.count) 题（已显示 \(min(visibleCount, displayResults.count)) 题），已选篮子 \(selectedIds.count) 题")
                             .font(.subheadline).foregroundStyle(.secondary)
                         Spacer()
                         Button(selectedIds.count == results.count ? "取消全选" : "全选") {
@@ -1407,7 +1408,7 @@ struct TopicMatchView: View {
                     if hasSearched && results.isEmpty {
                         EmptyStateView(text: "没有匹配到题目，换个关键词试试", systemImage: "magnifyingglass")
                     }
-ForEach(displayResults.indices, id: \.self) { rIdx in
+ForEach(Array(displayResults.prefix(visibleCount)).indices, id: \.self) { rIdx in
 let item = displayResults[rIdx]
 let q = item.question
                         let selected = selectedIds.contains(q.id)
@@ -1465,6 +1466,11 @@ let q = item.question
                         .listRowBackground(Color.clear)
                         .listRowSeparator(.hidden)
                         .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
+                    }
+                    if visibleCount < displayResults.count {
+                        Button("加载更多（还剩 \(displayResults.count - visibleCount) 题）") { visibleCount += 100 }
+                            .frame(maxWidth: .infinity, minHeight: 44)
+                            .listRowBackground(Color.clear).listRowSeparator(.hidden)
                     }
                 }
                 .listStyle(.plain)

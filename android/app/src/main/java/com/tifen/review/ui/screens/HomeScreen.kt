@@ -921,19 +921,20 @@ private fun ToolsSection(
             )
             val hits = remember(formulaQuery) {
                 val q = formulaQuery.trim()
-                if (q.isEmpty()) Repo.formulas.take(20)
+                if (q.isEmpty()) Repo.formulas
                 else Repo.formulas.filter {
                     it.name.contains(q) || it.topic.contains(q) ||
                         it.latex.contains(q) || it.subject.contains(q)
                 }
             }
+            var formulaVisible by remember(formulaQuery) { mutableStateOf(30) }
             Text(
-                "共 ${Repo.formulas.size} 条公式，命中 ${hits.size} 条",
+                "共 ${Repo.formulas.size} 条公式，命中 ${hits.size} 条（已显示 ${minOf(formulaVisible, hits.size)} 条）",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(vertical = 8.dp)
             )
-            hits.take(30).forEach { f ->
+            hits.take(formulaVisible).forEach { f ->
                 Card(
                     Modifier.fillMaxWidth().padding(vertical = 4.dp),
                     shape = RoundedCornerShape(UiTokens.cardRadius),
@@ -956,6 +957,11 @@ private fun ToolsSection(
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
                     }
+                }
+            }
+            if (formulaVisible < hits.size) {
+                TextButton(onClick = { formulaVisible += 30 }, modifier = Modifier.fillMaxWidth().height(48.dp)) {
+                    Text("加载更多公式（还剩 ${hits.size - formulaVisible} 条）")
                 }
             }
         }
