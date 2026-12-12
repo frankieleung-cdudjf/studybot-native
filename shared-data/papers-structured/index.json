@@ -2803,9 +2803,45 @@
       "subjective": 2,
       "totalScore": 120,
       "year": 2021
+    },
+    {
+      "answerNote": "2021 北京卷物理 20 题，教师版 PDF 逐题核对，图题文字描述",
+      "bundled": true,
+      "count": 20,
+      "duration": 90,
+      "file": "2021-beijing-physics.json",
+      "id": "2021-beijing-physics",
+      "objective": 14,
+      "paperIndexIds": [
+        "2021-BJ-physics-paper",
+        "2021-BJ-physics-answer"
+      ],
+      "province": "北京",
+      "subject": "物理",
+      "subjective": 6,
+      "totalScore": 100,
+      "year": 2021
+    },
+    {
+      "answerNote": "2021 天津卷物理 12 题，教师版 PDF 逐题核对，Q6 解析已更正",
+      "bundled": true,
+      "count": 12,
+      "duration": 60,
+      "file": "2021-tianjin-physics.json",
+      "id": "2021-tianjin-physics",
+      "objective": 8,
+      "paperIndexIds": [
+        "2021-TJ-physics-paper",
+        "2021-TJ-physics-answer"
+      ],
+      "province": "天津",
+      "subject": "物理",
+      "subjective": 4,
+      "totalScore": 100,
+      "year": 2021
     }
   ],
-  "totalQuestions": 3476,
+  "totalQuestions": 3508,
   "updatedAt": "2026-12-12",
   "version": 4
 }
