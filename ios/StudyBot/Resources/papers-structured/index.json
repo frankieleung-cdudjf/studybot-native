@@ -3577,9 +3577,26 @@
       "subjective": 7,
       "totalScore": 100,
       "year": 2017
+    },
+    {
+      "answerNote": "2020 上海物理（60 分钟，20 题，满分 100 分）。题干据公开回忆版全文（pth111《2020年上海市高中毕业统一学业考试物理试卷（word回忆版）》）与本地 titleROC 学生版/教师版 PDF 的公式、图、数值逐题交叉核对；回忆版 OCR 误处已按教师版更正：Q8 选项 B 为“以 bc 为转轴”、Q10 选项 B 为 9.6×10⁷ J、Q17 答案 60.1 cm³（回忆版作 51.16）、Q18(3) 0.0045 J/0.40 m（回忆版作 0.060/0.439）、Q20 μ=0.25（回忆版作 0.5）。选择题答案 1.A 2.D 3.A 4.C 5.B 6.B 7.B 8.D 9.B 10.C 11.C 12.C，与教师版一致；分值：选择 Q1–8 每题 3 分、Q9–12 每题 4 分（共 40 分），填空 5×4=20 分，综合 Q18 10 分、Q19 15 分、Q20 15 分，合计 100 分；图题已用文字描述。",
+      "bundled": true,
+      "count": 20,
+      "duration": 60,
+      "file": "2020-shanghai-physics.json",
+      "id": "2020-shanghai-physics",
+      "objective": 12,
+      "paperIndexIds": [
+        "2020-SH-physics-paper"
+      ],
+      "province": "上海",
+      "subject": "物理",
+      "subjective": 8,
+      "totalScore": 100,
+      "year": 2020
     }
   ],
-  "totalQuestions": 4172,
+  "totalQuestions": 4192,
   "updatedAt": "2026-12-12",
   "version": 4
 }
