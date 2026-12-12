@@ -1,0 +1,450 @@
+{
+ "answerNote": "原卷无参考答案，全部独立求解复算。页面核对：p114-025为第1页（1-7题，校名被遮挡、省份不可辨，province留空不编造），p113-025为第2页（8-15题），p115-025为第3页（16-17题）；第4页缺失，第18、19题跳过未入库、不编造。第1题B选项在原图上空白不可辨，为避免缺陷题入库，跳过未入库、不编造（其余选项可辨，独立求解结果为C.{2}，仅作记录）。已入库第2-17题共16题。命题范围：人教A版必修第一册第一章至第五章5.5.1。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin10-math-g1-final",
+  "province": "",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$\\frac{1}{x+2}<2\\iff\\frac{2x+3}{x+2}>0\\iff x<-2$或$x>-\\frac{3}{2}$。$x<-2$能推出该不等式，反之不然，故为充分不必要条件。",
+   "answer": "A",
+   "checkpointTags": [
+    "充分条件、必要条件与充要条件的概念",
+    "充要关系的判断方法（定义法、集合法、等价转化）",
+    "分式不等式与高次不等式（穿针引线）*"
+   ],
+   "id": "mock-douyin10-math-g1-final-2",
+   "no": "2",
+   "options": [
+    "A. 充分不必要条件",
+    "B. 必要不充分条件",
+    "C. 充要条件",
+    "D. 既不充分也不必要条件"
+   ],
+   "paperId": "mock-douyin10-math-g1-final",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十批数学高一期末卷第2题",
+   "stem": "“$x<-2$”是“$\\frac{1}{x+2}<2$”的",
+   "subject": "数学",
+   "tags": [
+    "充分必要条件",
+    "分式不等式"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "弧长$l=10-2\\times3=4$，面积$S=\\frac{1}{2}lr=\\frac{1}{2}\\times4\\times3=6$。",
+   "answer": "B",
+   "checkpointTags": [
+    "扇形的弧长与面积公式",
+    "弧度制的概念与角度互化"
+   ],
+   "id": "mock-douyin10-math-g1-final-3",
+   "no": "3",
+   "options": [
+    "A. $3$",
+    "B. $6$",
+    "C. $9$",
+    "D. $12$"
+   ],
+   "paperId": "mock-douyin10-math-g1-final",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十批数学高一期末卷第3题",
+   "stem": "已知一扇形的半径为$3$，周长为$10$，则该扇形的面积为",
+   "subject": "数学",
+   "tags": [
+    "扇形弧长",
+    "扇形面积"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "幂函数系数为$1$：$m^2+3m-3=1$，得$m=1$或$m=-4$；在$(0,+\\infty)$上递减需指数$m-2<0$，两值均满足，故$m=-4$或$1$。",
+   "answer": "C",
+   "checkpointTags": [
+    "幂函数的概念",
+    "幂函数含参问题",
+    "五个常见幂函数的图像与性质"
+   ],
+   "id": "mock-douyin10-math-g1-final-4",
+   "no": "4",
+   "options": [
+    "A. $4$或$-1$",
+    "B. $-1$",
+    "C. $-4$或$1$",
+    "D. $-4$"
+   ],
+   "paperId": "mock-douyin10-math-g1-final",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十批数学高一期末卷第4题",
+   "stem": "已知幂函数$f(x)=(m^2+3m-3)x^{m-2}$在$(0,+\\infty)$上是减函数，则$m$的值为",
+   "subject": "数学",
+   "tags": [
+    "幂函数",
+    "单调性"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "区间$(-2,-1)$的中点为$-\\frac{3}{2}$，$f(-\\frac{3}{2})=-\\frac{27}{8}+3+2=\\frac{13}{8}>0$，与$f(-2)<0$异号，下一步考察$(-2,-\\frac{3}{2})$。",
+   "answer": "C",
+   "checkpointTags": [
+    "用二分法求方程的近似解",
+    "零点存在定理",
+    "判断零点个数与所在区间"
+   ],
+   "id": "mock-douyin10-math-g1-final-5",
+   "no": "5",
+   "options": [
+    "A. $(-\\frac{3}{2},-1)$",
+    "B. $(-2,-\\frac{5}{4})$",
+    "C. $(-2,-\\frac{3}{2})$",
+    "D. $(-\\frac{5}{4},-1)$"
+   ],
+   "paperId": "mock-douyin10-math-g1-final",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十批数学高一期末卷第5题",
+   "stem": "用二分法研究函数$f(x)=x^3-2x+2$的零点时，通过计算得到$f(-1)>0$，$f(-2)<0$，则下一步应考察的区间为",
+   "subject": "数学",
+   "tags": [
+    "二分法",
+    "函数零点"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "需$2\\sin x+1>0$，即$\\sin x>-\\frac{1}{2}$，解得$2k\\pi-\\frac{\\pi}{6}<x<2k\\pi+\\frac{7\\pi}{6}$，$k\\in\\mathbf{Z}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "对数函数的概念与定义域",
+    "三角函数的定义域与值域综合"
+   ],
+   "id": "mock-douyin10-math-g1-final-6",
+   "no": "6",
+   "options": [
+    "A. $\\{x\\mid k\\pi+\\frac{\\pi}{6}<x<k\\pi+\\frac{5\\pi}{6},k\\in\\mathbf{Z}\\}$",
+    "B. $\\{x\\mid k\\pi+\\frac{\\pi}{6}<x<k\\pi+\\frac{7\\pi}{6},k\\in\\mathbf{Z}\\}$",
+    "C. $\\{x\\mid 2k\\pi+\\frac{\\pi}{6}<x<2k\\pi+\\frac{5\\pi}{6},k\\in\\mathbf{Z}\\}$",
+    "D. $\\{x\\mid 2k\\pi-\\frac{\\pi}{6}<x<2k\\pi+\\frac{7\\pi}{6},k\\in\\mathbf{Z}\\}$"
+   ],
+   "paperId": "mock-douyin10-math-g1-final",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十批数学高一期末卷第6题",
+   "stem": "函数$y=\\lg(2\\sin x+1)$的定义域为",
+   "subject": "数学",
+   "tags": [
+    "对数函数定义域",
+    "三角不等式"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "偶函数给出$f(-2\\sqrt{3})=f(2\\sqrt{3})$。$0<2\\sqrt{2}<\\pi<2\\sqrt{3}$且$f$在$[0,+\\infty)$上递减，故$f(2\\sqrt{2})>f(\\pi)>f(2\\sqrt{3})=f(-2\\sqrt{3})$。",
+   "answer": "C",
+   "checkpointTags": [
+    "奇偶性与单调性的综合应用",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "mock-douyin10-math-g1-final-7",
+   "no": "7",
+   "options": [
+    "A. $f(\\pi)>f(-2\\sqrt{3})>f(2\\sqrt{2})$",
+    "B. $f(\\pi)>f(2\\sqrt{2})>f(-2\\sqrt{3})$",
+    "C. $f(2\\sqrt{2})>f(\\pi)>f(-2\\sqrt{3})$",
+    "D. $f(2\\sqrt{2})<f(\\pi)<f(-2\\sqrt{3})$"
+   ],
+   "paperId": "mock-douyin10-math-g1-final",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十批数学高一期末卷第7题",
+   "stem": "已知偶函数$f(x)$的定义域为$\\mathbf{R}$，当$x\\in[0,+\\infty)$时，$f(x)$单调递减，则$f(-2\\sqrt{3})$，$f(\\pi)$，$f(2\\sqrt{2})$的大小关系是",
+   "subject": "数学",
+   "tags": [
+    "偶函数",
+    "单调性比较大小"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$f(-1)=\\frac{1}{\\mathrm{e}}-1<0$，$f(0)=1>0$，且$f$递增，故$a\\in(-1,0)$；$g$的定义域为$(0,+\\infty)$且递增，零点$b>0$；$h(x)=\\sin x+x$递增且$h(0)=0$，故$c=0$。于是$a<c<b$。",
+   "answer": "A",
+   "checkpointTags": [
+    "函数零点的概念",
+    "判断零点个数与所在区间",
+    "零点存在定理"
+   ],
+   "id": "mock-douyin10-math-g1-final-8",
+   "no": "8",
+   "options": [
+    "A. $a<c<b$",
+    "B. $b<c<a$",
+    "C. $c<b<a$",
+    "D. $c<a<b$"
+   ],
+   "paperId": "mock-douyin10-math-g1-final",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十批数学高一期末卷第8题",
+   "stem": "已知函数$f(x)=\\mathrm{e}^x+x$，$g(x)=\\ln x+x$，$h(x)=\\sin x+x$的零点分别为$a,b,c$，则$a,b,c$的大小顺序为",
+   "subject": "数学",
+   "tags": [
+    "函数零点",
+    "零点比较"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "A：$ac<0<bc$，成立。B：$c<b<0$时$\\frac{1}{c}>\\frac{1}{b}$，不成立。C：取$c=-10,b=-1$则$3c=-30<4b=-4$，不一定成立。D：$a-c>b-c>0$，取倒数得$\\frac{1}{b-c}>\\frac{1}{a-c}$，成立。故选AD。",
+   "answer": "AD",
+   "checkpointTags": [
+    "不等式的性质体系",
+    "不等式性质的辨析与证明"
+   ],
+   "id": "mock-douyin10-math-g1-final-9",
+   "no": "9",
+   "options": [
+    "A. $ac<bc$",
+    "B. $\\frac{1}{c}<\\frac{1}{b}$",
+    "C. $3c>4b$",
+    "D. $\\frac{1}{b-c}>\\frac{1}{a-c}$"
+   ],
+   "paperId": "mock-douyin10-math-g1-final",
+   "province": "",
+   "score": 6,
+   "source": "抖音第十批数学高一期末卷第9题",
+   "stem": "若$a,b,c\\in\\mathbf{R}$，$a>0$，$c<b<0$，则下列不等式一定成立的是",
+   "subject": "数学",
+   "tags": [
+    "不等式性质",
+    "倒数不等式"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$|\\sin(x+\\pi)|=|-\\sin x|=|\\sin x|$，最小正周期为$\\pi$，B对A错；在$[\\pi,\\frac{3\\pi}{2}]$上$f(x)=-\\sin x$，随$x$增大由$0$增至$1$，C对；$f(-x)=f(x)$为偶函数，D错。故选BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "正弦、余弦函数的周期性与奇偶性",
+    "正弦、余弦函数的单调性与最值",
+    "对称变换（翻折：|f(x)| 与 f(|x|)）"
+   ],
+   "id": "mock-douyin10-math-g1-final-10",
+   "no": "10",
+   "options": [
+    "A. $f(x)$的最小正周期为$2\\pi$",
+    "B. $f(x)$的最小正周期为$\\pi$",
+    "C. $f(x)$在区间$[\\pi,\\frac{3\\pi}{2}]$上单调递增",
+    "D. $f(x)$为奇函数"
+   ],
+   "paperId": "mock-douyin10-math-g1-final",
+   "province": "",
+   "score": 6,
+   "source": "抖音第十批数学高一期末卷第10题",
+   "stem": "已知函数$f(x)=|\\sin x|$，则",
+   "subject": "数学",
+   "tags": [
+    "绝对值三角函数",
+    "周期性",
+    "奇偶性"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "A：$f(3)=f(2)=f(1)=f(0)=-1$，错。B：$f$的定义域为$(-\\infty,4]$，由$x+1\\le4$得$x\\le3$，对。C：$x<1$时$3^x-2\\in(-2,1)$，$1\\le x\\le4$时函数值重复此前取值，值域为$(-2,1)$，对。D：$x<1$时零点为$\\log_3 2$，其后依次平移$1,2,3$个单位得零点$\\log_3 2,1+\\log_3 2,2+\\log_3 2,3+\\log_3 2$，和为$6+4\\log_3 2$，对。故选BCD。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "函数的三种表示法与分段函数",
+    "分段函数的求值与图像",
+    "分段函数的单调性与值域",
+    "抽象函数的定义域",
+    "函数零点的概念"
+   ],
+   "id": "mock-douyin10-math-g1-final-11",
+   "no": "11",
+   "options": [
+    "A. $f(3)=1$",
+    "B. 若函数$g(x)=f(x+1)$，则$g(x)$的定义域为$(-\\infty,3]$",
+    "C. 函数$f(x)$的值域为$(-2,1)$",
+    "D. 函数$f(x)$的所有零点之和为$6+4\\log_3 2$"
+   ],
+   "paperId": "mock-douyin10-math-g1-final",
+   "province": "",
+   "score": 6,
+   "source": "抖音第十批数学高一期末卷第11题",
+   "stem": "已知函数$f(x)=\\begin{cases}3^x-2,&x<1,\\\\ f(x-1),&1\\le x\\le4,\\end{cases}$则下列选项正确的是",
+   "subject": "数学",
+   "tags": [
+    "分段函数",
+    "定义域值域",
+    "函数零点"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "原式$=\\cos(37.5^\\circ+7.5^\\circ)=\\cos45^\\circ=\\frac{\\sqrt{2}}{2}$。",
+   "answer": "$\\frac{\\sqrt{2}}{2}$",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "给角求值与化简证明"
+   ],
+   "id": "mock-douyin10-math-g1-final-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-douyin10-math-g1-final",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十批数学高一期末卷第12题",
+   "stem": "计算$\\cos37.5^\\circ\\cos7.5^\\circ-\\sin37.5^\\circ\\sin7.5^\\circ=$________。",
+   "subject": "数学",
+   "tags": [
+    "两角和余弦"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$x+\\frac{1}{x-1}=(x-1)+\\frac{1}{x-1}+1\\ge2+1=3$，当$x-1=1$即$x=2$时取等号，最小值为$3$。",
+   "answer": "$3$",
+   "checkpointTags": [
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "配凑法（凑项、凑系数）"
+   ],
+   "id": "mock-douyin10-math-g1-final-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin10-math-g1-final",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十批数学高一期末卷第13题",
+   "stem": "已知$x>1$，则$x+\\frac{1}{x-1}$的最小值为________。",
+   "subject": "数学",
+   "tags": [
+    "基本不等式求最值"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "记$g(x)=2026^x-2026^{-x}+\\log_{2026}(\\sqrt{x^2+1}+x)$，则$g$为奇函数且在$\\mathbf{R}$上单调递增，$f(x)=g(x)+2026$。原不等式化为$g(x)+g(4x+5)>0$，即$g(4x+5)>g(-x)$，由单调性得$4x+5>-x$，解得$x>-1$，解集为$(-1,+\\infty)$。",
+   "answer": "$(-1,+\\infty)$",
+   "checkpointTags": [
+    "奇偶性与单调性的综合应用",
+    "利用单调性比较大小与解不等式",
+    "对数的运算性质"
+   ],
+   "id": "mock-douyin10-math-g1-final-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-douyin10-math-g1-final",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十批数学高一期末卷第14题",
+   "stem": "已知函数$f(x)=2026^x-2026^{-x}+\\log_{2026}(\\sqrt{x^2+1}+x)+2026$，则不等式$f(x)+f(4x+5)>4052$的解集为________。",
+   "subject": "数学",
+   "tags": [
+    "奇函数",
+    "单调性解不等式",
+    "指数对数函数"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)分子：$\\sin(2\\pi-\\theta)=-\\sin\\theta$，$\\cos(3\\pi-\\theta)=-\\cos\\theta$，$\\cos(\\frac{3\\pi}{2}+\\theta)=\\sin\\theta$，乘积为$\\sin^2\\theta\\cos\\theta$；分母：$\\sin(\\theta-\\pi)=-\\sin\\theta$，$\\sin(3\\pi+\\theta)=-\\sin\\theta$，$\\cos(-\\theta-\\pi)=-\\cos\\theta$，乘积为$-\\sin^2\\theta\\cos\\theta$。故原式$=-1$。(2)$(\\sqrt{2}\\times\\sqrt[3]{3})^6=8\\times9=72$，$\\lg25+\\lg4=\\lg100=2$，$7^{\\log_7 2}=2$，$\\sqrt{(\\pi-3)^2}=\\pi-3$，故原式$=72-2-2-(\\pi-3)=71-\\pi$。",
+   "answer": "(1)$-1$；(2)$71-\\pi$",
+   "checkpointTags": [
+    "诱导公式的体系（奇变偶不变，符号看象限）",
+    "用诱导公式化简求值",
+    "指数幂的化简求值",
+    "对数化简求值"
+   ],
+   "id": "mock-douyin10-math-g1-final-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin10-math-g1-final",
+   "province": "",
+   "score": 13,
+   "source": "抖音第十批数学高一期末卷第15题",
+   "stem": "(1)化简求值：$\\frac{\\sin(2\\pi-\\theta)\\cos(3\\pi-\\theta)\\cos(\\frac{3\\pi}{2}+\\theta)}{\\sin(\\theta-\\pi)\\sin(3\\pi+\\theta)\\cos(-\\theta-\\pi)}$；(2)计算：$(\\sqrt{2}\\times\\sqrt[3]{3})^6-\\lg25-\\lg4-7^{\\log_7 2}-\\sqrt{(\\pi-3)^2}$。",
+   "subject": "数学",
+   "tags": [
+    "诱导公式",
+    "指数对数运算"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)$2\\in A$得$1<2<-a-1$，即$a<-3$；$3\\notin A$得$3\\ge-a-1$，即$a\\ge-4$。故$-4\\le a<-3$。(2)$p$是$q$的必要不充分条件，相当于$B$是$A$的真子集。由$B\\subseteq A$得$-a-1\\ge3$，即$a\\le-4$（此时$A$的左端点$1<2$，真包含自动成立）。故$a$的取值范围为$(-\\infty,-4]$。",
+   "answer": "(1)$[-4,-3)$；(2)$(-\\infty,-4]$",
+   "checkpointTags": [
+    "元素与集合的属于关系及求参问题",
+    "充分、必要条件与集合包含的对应",
+    "由包含关系求参数范围",
+    "由条件关系求参数范围"
+   ],
+   "id": "mock-douyin10-math-g1-final-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-douyin10-math-g1-final",
+   "province": "",
+   "score": 15,
+   "source": "抖音第十批数学高一期末卷第16题",
+   "stem": "已知集合$A=\\{x\\mid1<x<-a-1\\}$，$B=\\{x\\mid2<x<3\\}$。(1)若$2\\in A$且$3\\notin A$，求实数$a$的取值范围；(2)设$p:x\\in A$，$q:x\\in B$，若$p$是$q$的必要不充分条件，求实数$a$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "集合含参",
+    "必要不充分条件"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)由三角函数定义，$\\tan\\alpha=\\frac{\\sqrt{3}/2}{1/2}=\\sqrt{3}$，且锐角$\\alpha=\\frac{\\pi}{3}$。(2)点$B$对应角为$\\alpha+\\theta=\\theta+\\frac{\\pi}{3}$，其横坐标$f(\\theta)=\\cos(\\theta+\\frac{\\pi}{3})$。$f(\\frac{5\\pi}{6})=\\cos\\frac{7\\pi}{6}=-\\frac{\\sqrt{3}}{2}$。(3)$f(\\theta-\\frac{\\pi}{3})=\\cos\\theta=\\frac{1}{3}$。$\\theta\\in(-\\pi,0)$时$\\sin\\theta<0$，$\\sin\\theta=-\\sqrt{1-\\frac{1}{9}}=-\\frac{2\\sqrt{2}}{3}$，故$\\tan\\theta=\\frac{\\sin\\theta}{\\cos\\theta}=-2\\sqrt{2}$。",
+   "answer": "(1)$\\sqrt{3}$；(2)$f(\\theta)=\\cos(\\theta+\\frac{\\pi}{3})$，$f(\\frac{5\\pi}{6})=-\\frac{\\sqrt{3}}{2}$；(3)$-2\\sqrt{2}$",
+   "checkpointTags": [
+    "三角函数的定义（单位圆与终边上点）",
+    "同角三角函数的基本关系",
+    "已知一个三角函数值求其他值",
+    "两角和与差的正弦、余弦、正切公式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\"><line x1=\"20\" y1=\"120\" x2=\"300\" y2=\"120\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"225\" x2=\"160\" y2=\"15\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"160\" cy=\"120\" r=\"85\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"120\" x2=\"202.5\" y2=\"46.4\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"120\" x2=\"117.5\" y2=\"46.4\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"202.5\" cy=\"46.4\" r=\"3\" fill=\"#333\"/><circle cx=\"117.5\" cy=\"46.4\" r=\"3\" fill=\"#333\"/><text x=\"208\" y=\"42\" font-size=\"16\">A</text><text x=\"98\" y=\"42\" font-size=\"16\">B</text><text x=\"166\" y=\"138\" font-size=\"16\">O</text><text x=\"296\" y=\"112\" font-size=\"16\">x</text><text x=\"168\" y=\"26\" font-size=\"16\">y</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\"><line x1=\"20\" y1=\"120\" x2=\"300\" y2=\"120\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"225\" x2=\"160\" y2=\"15\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"160\" cy=\"120\" r=\"85\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"120\" x2=\"202.5\" y2=\"46.4\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"120\" x2=\"117.5\" y2=\"46.4\" stroke=\"#333\" stroke-width=\"1.5\"/><circle cx=\"202.5\" cy=\"46.4\" r=\"3\" fill=\"#333\"/><circle cx=\"117.5\" cy=\"46.4\" r=\"3\" fill=\"#333\"/><text x=\"208\" y=\"42\" font-size=\"16\">A</text><text x=\"98\" y=\"42\" font-size=\"16\">B</text><text x=\"166\" y=\"138\" font-size=\"16\">O</text><text x=\"296\" y=\"112\" font-size=\"16\">x</text><text x=\"168\" y=\"26\" font-size=\"16\">y</text></svg>",
+   "id": "mock-douyin10-math-g1-final-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-douyin10-math-g1-final",
+   "province": "",
+   "score": 15,
+   "source": "抖音第十批数学高一期末卷第17题",
+   "stem": "如图，在平面直角坐标系$xOy$中，锐角$\\alpha$的终边与单位圆交于点$A(\\frac{1}{2},\\frac{\\sqrt{3}}{2})$，射线$OA$绕点$O$按逆时针方向旋转角$\\theta$后交单位圆于点$B$，点$B$的横坐标为$f(\\theta)$（图：单位圆，$A$在第一象限，$B$在第二象限）。(1)求$\\tan\\alpha$的值；(2)求$f(\\theta)$的表达式，并求$f(\\frac{5\\pi}{6})$的值；(3)若$f(\\theta-\\frac{\\pi}{3})=\\frac{1}{3}$，$\\theta\\in(-\\pi,0)$，求$\\tan\\theta$的值。",
+   "subject": "数学",
+   "tags": [
+    "单位圆",
+    "三角函数定义",
+    "同角关系"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

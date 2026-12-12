@@ -1,5 +1,5 @@
 {
- "batch": "小红书第15批剩余OCR入库（2026-12-13，英语收网）新增9套/154题（物理54、化学56、生物44；终查重剔除4题，独立复算+原答案对照，3题复算矛盾跳过明示，图依赖题重绘figureSvg）；逐张OCR+逐题多标签。累计981套、结构化974套/13510题，距25000差11490道。三镜像已同步。语文/地理零新增。",
+ "batch": "抖音第十批合入（2026-12-13，Victoria明确同意）新增5套/59题（生物6、化学2、数学36、物理15；终查重剔除26题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计986套、结构化979套/13569题，距25000差11431道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -30230,24 +30230,179 @@
    "title": "2027届高三年级七校12月联合学业质量评价生物学",
    "totalScore": 100,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "郑州高二生物期末卷（抖音第十批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-douyin10-bio-zhengzhou-g2",
+   "note": "抖音第十批合入（双验闸门，终查重后入库6题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "郑州高二生物期末卷（抖音第十批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "河南郑州",
+   "questionCount": 6,
+   "structure": {
+    "objective": 6,
+    "subjective": 0
+   },
+   "structuredFile": "mock-douyin10-bio-zhengzhou-g2.json",
+   "subject": "生物",
+   "title": "郑州高二生物期末卷（抖音第十批）",
+   "totalScore": 12,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "2024～2025学年度上期高中2024级期末考试化学（抖音第十批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-douyin10-chem-g1-final",
+   "note": "抖音第十批合入（双验闸门，终查重后入库2题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2024～2025学年度上期高中2024级期末考试化学（抖音第十批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（期末考试）",
+   "questionCount": 2,
+   "structure": {
+    "objective": 1,
+    "subjective": 1
+   },
+   "structuredFile": "mock-douyin10-chem-g1-final.json",
+   "subject": "化学",
+   "title": "2024～2025学年度上期高中2024级期末考试化学（抖音第十批）",
+   "totalScore": 17,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "2025-2026学年第一学期高一年级期末考试数学（抖音第十批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-douyin10-math-g1-final",
+   "note": "抖音第十批合入（双验闸门，终查重后入库16题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2025-2026学年第一学期高一年级期末考试数学（抖音第十批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "",
+   "questionCount": 16,
+   "structure": {
+    "objective": 10,
+    "subjective": 6
+   },
+   "structuredFile": "mock-douyin10-math-g1-final.json",
+   "subject": "数学",
+   "title": "2025-2026学年第一学期高一年级期末考试数学（抖音第十批）",
+   "totalScore": 111,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高二数学试卷（湘教版选必二，抖音第十批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-douyin10-math-g2",
+   "note": "抖音第十批合入（双验闸门，终查重后入库20题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高二数学试卷（湘教版选必二，抖音第十批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "未知",
+   "questionCount": 20,
+   "structure": {
+    "objective": 13,
+    "subjective": 7
+   },
+   "structuredFile": "mock-douyin10-math-g2.json",
+   "subject": "数学",
+   "title": "高二数学试卷（湘教版选必二，抖音第十批）",
+   "totalScore": 144,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "2025—2026学年高二（上）期末教学质量检测物理必修3（抖音第十批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-douyin10-phys-bixiu3",
+   "note": "抖音第十批合入（双验闸门，终查重后入库15题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2025—2026学年高二（上）期末教学质量检测物理必修3（抖音第十批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（期末教学质量检测）",
+   "questionCount": 15,
+   "structure": {
+    "objective": 8,
+    "subjective": 7
+   },
+   "structuredFile": "mock-douyin10-phys-bixiu3.json",
+   "subject": "物理",
+   "title": "2025—2026学年高二（上）期末教学质量检测物理必修3（抖音第十批）",
+   "totalScore": 100,
+   "year": 2026
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 190,
-   "structured": 2385
+   "papers": 191,
+   "structured": 2387
   },
   "数学": {
-   "papers": 223,
-   "structured": 2793
+   "papers": 225,
+   "structured": 2829
   },
   "物理": {
-   "papers": 173,
-   "structured": 1997
+   "papers": 174,
+   "structured": 2012
   },
   "生物": {
-   "papers": 177,
-   "structured": 2250
+   "papers": 178,
+   "structured": 2256
   },
   "英语": {
    "papers": 218,
@@ -30258,11 +30413,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 981,
+  "papers": 986,
   "searchIndexEntries": 728,
-  "structuredPapers": 974,
-  "structuredQuestions": 13510
+  "structuredPapers": 979,
+  "structuredQuestions": 13569
  },
  "updatedAt": "2026-12-13",
- "version": 97
+ "version": 98
 }

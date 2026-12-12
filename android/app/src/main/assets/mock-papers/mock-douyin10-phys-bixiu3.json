@@ -1,0 +1,476 @@
+{
+ "answerNote": "页码逐图核对（-025清晰版，-023模糊版弃用）：试卷6页齐全——p129=第1页（1~3题）、p126=第2页（4~7题）、p122=第3页（8~10题）、p130=第4页（11~12题）、p119=第5页（12题(2)(3)、13~14题）、p132=第6页（15题）；参考答案3页齐全——p120=答案第1页（选择题答案及9~13题）、p125=答案第2页（14题、15题(1)(2)）、p121=答案第3页（15题(3)）。无缺页。原答案：单选1~4为C C D A，双选5~8为BD CD BD AD；9题小于、3；10题变小、变亮；11题(1)1、有，(2)1.0×10^-3；12题(1)B、9.0，(2)C，(3)6.0×10^-5、小于；13题3.2×10^-6J、4V/m；14题E=20V、r=1Ω、Rm=7.5Ω、Pm=40W；15题vA=8m/s、Ep=3.1J、R=2m会脱轨。15题逐题独立复算与原答案全部一致，无不一致题，无跳过题，15题全入库。分值：单选每题4分共16分，双选每题6分共24分，非选择题共60分（9、10题各4分，11题6分，12题8分，13题10分，14题12分，15题16分），总分100分，考试时间75分钟。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin10-phys-bixiu3",
+  "province": "全国（期末教学质量检测）",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "线框平面与 $\\vec B$ 平行，初始磁通量 $\\Phi=0$。增大 $B$ 或水平平移时 $\\Phi$ 仍为零；绕水平轴 $cd$（与 $\\vec B$ 平行）转动时线框法线始终与 $\\vec B$ 垂直，$\\Phi$ 仍为零；绕竖直轴 $ab$ 转动时线框平面与 $\\vec B$ 的夹角改变，$\\Phi$ 变化，产生感应电流。原答案C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "感应电流产生的条件",
+    "磁通量变化的三种方式",
+    "判断磁通量是否变化的典型题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M20 40 H320 M20 80 H320 M20 120 H320 M20 160 H320\"/><path d=\"M310 35 l12 5 -12 5 M310 75 l12 5 -12 5 M310 115 l12 5 -12 5\"/><rect x=\"120\" y=\"55\" width=\"110\" height=\"90\"/><line x1=\"175\" y1=\"15\" x2=\"175\" y2=\"180\" stroke-dasharray=\"5\"/><line x1=\"70\" y1=\"100\" x2=\"285\" y2=\"100\" stroke-dasharray=\"5\"/><text x=\"180\" y=\"22\" font-size=\"13\" stroke=\"none\" fill=\"black\">a</text><text x=\"180\" y=\"182\" font-size=\"13\" stroke=\"none\" fill=\"black\">b</text><text x=\"55\" y=\"105\" font-size=\"13\" stroke=\"none\" fill=\"black\">c</text><text x=\"288\" y=\"105\" font-size=\"13\" stroke=\"none\" fill=\"black\">d</text><text x=\"300\" y=\"140\" font-size=\"13\" stroke=\"none\" fill=\"black\">B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M20 40 H320 M20 80 H320 M20 120 H320 M20 160 H320\"/><path d=\"M310 35 l12 5 -12 5 M310 75 l12 5 -12 5 M310 115 l12 5 -12 5\"/><rect x=\"120\" y=\"55\" width=\"110\" height=\"90\"/><line x1=\"175\" y1=\"15\" x2=\"175\" y2=\"180\" stroke-dasharray=\"5\"/><line x1=\"70\" y1=\"100\" x2=\"285\" y2=\"100\" stroke-dasharray=\"5\"/><text x=\"180\" y=\"22\" font-size=\"13\" stroke=\"none\" fill=\"black\">a</text><text x=\"180\" y=\"182\" font-size=\"13\" stroke=\"none\" fill=\"black\">b</text><text x=\"55\" y=\"105\" font-size=\"13\" stroke=\"none\" fill=\"black\">c</text><text x=\"288\" y=\"105\" font-size=\"13\" stroke=\"none\" fill=\"black\">d</text><text x=\"300\" y=\"140\" font-size=\"13\" stroke=\"none\" fill=\"black\">B</text></g></svg>",
+   "id": "mock-douyin10-phys-bixiu3-1",
+   "no": "1",
+   "options": [
+    "A. 增大磁感应强度 $B$",
+    "B. 使导线框水平向右移动",
+    "C. 使导线框绕 $ab$ 轴转动",
+    "D. 使导线框绕 $cd$ 轴转动"
+   ],
+   "paperId": "mock-douyin10-phys-bixiu3",
+   "province": "全国（期末教学质量检测）",
+   "score": 4,
+   "source": "抖音第十批物理卷（2025—2026学年高二上学期期末教学质量检测，物理必修3）",
+   "stem": "如图，匀强磁场方向水平向右。矩形导线框置于磁场中，可绕固定轴 $ab$ 或 $cd$ 转动，其中 $ab$、$cd$ 轴均在纸面内，$cd$ 轴水平，两轴相互垂直。下列操作中，能使导线框产生感应电流的是（图示数据：磁感线水平向右穿过纸面内的矩形线框，$ab$ 为竖直虚线轴，$cd$ 为水平虚线轴，线框平面与磁场方向平行）",
+   "subject": "物理",
+   "tags": [
+    "电磁感应",
+    "磁通量",
+    "感应电流条件",
+    "必修三"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "铜丝与铝片间电场明显不均匀，A错；铜丝接负极，越靠近铜丝电势越低，B错；强电场使空气电离，烟尘吸附电子带负电，被正极铝片吸引，C对；负电荷向电势高处运动，电场力做正功，电势能减小，D错。原答案C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "静电的利用（静电除尘、喷涂、复印原理）",
+    "沿电场线电势逐渐降低",
+    "静电力做功与电势能变化的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M140 30 h60 v25 l15 25 v90 h-90 v-90 l15-25 z\"/><line x1=\"170\" y1=\"35\" x2=\"170\" y2=\"130\"/><rect x=\"128\" y=\"105\" width=\"10\" height=\"65\" fill=\"#ccc\"/><rect x=\"202\" y=\"105\" width=\"10\" height=\"65\" fill=\"#ccc\"/><rect x=\"158\" y=\"140\" width=\"24\" height=\"30\"/><path d=\"M60 45 h80 M60 45 v60 h65 M280 45 h-70\"/><text x=\"150\" y=\"25\" font-size=\"13\" stroke=\"none\" fill=\"black\">铜丝(-)</text><text x=\"95\" y=\"180\" font-size=\"13\" stroke=\"none\" fill=\"black\">铝片(+)</text><text x=\"190\" y=\"185\" font-size=\"13\" stroke=\"none\" fill=\"black\">艾柱</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M140 30 h60 v25 l15 25 v90 h-90 v-90 l15-25 z\"/><line x1=\"170\" y1=\"35\" x2=\"170\" y2=\"130\"/><rect x=\"128\" y=\"105\" width=\"10\" height=\"65\" fill=\"#ccc\"/><rect x=\"202\" y=\"105\" width=\"10\" height=\"65\" fill=\"#ccc\"/><rect x=\"158\" y=\"140\" width=\"24\" height=\"30\"/><path d=\"M60 45 h80 M60 45 v60 h65 M280 45 h-70\"/><text x=\"150\" y=\"25\" font-size=\"13\" stroke=\"none\" fill=\"black\">铜丝(-)</text><text x=\"95\" y=\"180\" font-size=\"13\" stroke=\"none\" fill=\"black\">铝片(+)</text><text x=\"190\" y=\"185\" font-size=\"13\" stroke=\"none\" fill=\"black\">艾柱</text></g></svg>",
+   "id": "mock-douyin10-phys-bixiu3-2",
+   "no": "2",
+   "options": [
+    "A. 矿泉水瓶内部的电场可视为匀强电场",
+    "B. 矿泉水瓶内，越靠近铜丝的位置电势越高",
+    "C. 矿泉水瓶内的空气被电离，使烟尘颗粒带负电",
+    "D. 在烟尘颗粒向铝片运动的过程中，其电势能逐渐增大"
+   ],
+   "paperId": "mock-douyin10-phys-bixiu3",
+   "province": "全国（期末教学质量检测）",
+   "score": 4,
+   "source": "抖音第十批物理卷（2025—2026学年高二上学期期末教学质量检测，物理必修3）",
+   "stem": "简易静电除尘装置如图所示。去除底部的矿泉水瓶侧壁贴有铝片，铜丝穿过瓶盖伸入瓶内。高压电源的正极接铝片，负极接铜丝。将点燃的艾柱置于瓶底，闭合开关S，可观察到烟尘颗粒被吸附到铝片上。则（图示数据：瓶内中央为接负极的铜丝，两侧壁铝片接正极，艾柱在瓶底中央）",
+   "subject": "物理",
+   "tags": [
+    "静电除尘",
+    "电势",
+    "电势能",
+    "必修三"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "$B$ 处电场线较 $A$ 处密集，$E_B>E_A$，A错；沿电场线方向电势降低，$A$ 在下游，$\\varphi_A<\\varphi_B$，B错；电子带负电，由 $A$ 到 $B$ 电势升高、电势能 $E_p=-e\\varphi$ 减小，电场力做正功，速率增大，C错、D对。原答案D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "电场线疏密与切线方向的读图",
+    "沿电场线电势逐渐降低",
+    "电势与电势能的综合判断（正、负电荷分别讨论）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><rect x=\"35\" y=\"35\" width=\"22\" height=\"120\" fill=\"#999\"/><rect x=\"285\" y=\"35\" width=\"22\" height=\"120\" fill=\"#999\"/><path d=\"M60 55 Q170 85 283 55 M60 85 Q170 95 283 85 M60 110 H283 M60 140 Q170 125 283 140 M60 165 Q170 135 283 165\"/><path d=\"M250 140 Q235 85 175 78\" stroke-dasharray=\"5\"/><circle cx=\"175\" cy=\"78\" r=\"4\" fill=\"black\"/><circle cx=\"250\" cy=\"140\" r=\"4\" fill=\"black\"/><text x=\"160\" y=\"70\" font-size=\"13\" stroke=\"none\" fill=\"black\">B</text><text x=\"255\" y=\"155\" font-size=\"13\" stroke=\"none\" fill=\"black\">A</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><rect x=\"35\" y=\"35\" width=\"22\" height=\"120\" fill=\"#999\"/><rect x=\"285\" y=\"35\" width=\"22\" height=\"120\" fill=\"#999\"/><path d=\"M60 55 Q170 85 283 55 M60 85 Q170 95 283 85 M60 110 H283 M60 140 Q170 125 283 140 M60 165 Q170 135 283 165\"/><path d=\"M250 140 Q235 85 175 78\" stroke-dasharray=\"5\"/><circle cx=\"175\" cy=\"78\" r=\"4\" fill=\"black\"/><circle cx=\"250\" cy=\"140\" r=\"4\" fill=\"black\"/><text x=\"160\" y=\"70\" font-size=\"13\" stroke=\"none\" fill=\"black\">B</text><text x=\"255\" y=\"155\" font-size=\"13\" stroke=\"none\" fill=\"black\">A</text></g></svg>",
+   "id": "mock-douyin10-phys-bixiu3-3",
+   "no": "3",
+   "options": [
+    "A. $A$ 点的电场强度比 $B$ 点的大",
+    "B. $A$ 点的电势比 $B$ 点的高",
+    "C. 电子从 $A$ 点运动到 $B$ 点，电势能不断增大",
+    "D. 电子从 $A$ 点运动到 $B$ 点，速率不断增大"
+   ],
+   "paperId": "mock-douyin10-phys-bixiu3",
+   "province": "全国（期末教学质量检测）",
+   "score": 4,
+   "source": "抖音第十批物理卷（2025—2026学年高二上学期期末教学质量检测，物理必修3）",
+   "stem": "电子显微镜利用电场控制电子的运动，其电场分布简化示意图如图所示，实线为电场线，虚线为一电子的运动轨迹。则（图示数据：电场线由左向右、中间收束，$B$ 点位于左上方一条电场线上，$A$ 点位于右下方，电子轨迹为由 $A$ 向 $B$ 弯曲的虚线）",
+   "subject": "物理",
+   "tags": [
+    "电场线",
+    "电势",
+    "电势能",
+    "电子轨迹"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "两球间库仑力大小相等、方向相反。设线与竖直方向夹角为 $\\theta$，平衡时 $\\tan\\theta=\\dfrac{F}{mg}$；两线等长、两球同高故 $\\theta$ 相等，又 $F$ 相等，所以 $m_A=m_B$，A对。库仑力只决定电荷量乘积，两球电荷量未必相等，B错；两球带同种电荷，但可同为正电或同为负电，C、D错。原答案A，复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "悬挂带电小球的共点力平衡",
+    "库仑力与弹力、重力的综合平衡",
+    "库仑定律的内容与表达式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"30\" x2=\"290\" y2=\"30\"/><path d=\"M70 30 l-8-8 M110 30 l-8-8 M150 30 l-8-8 M190 30 l-8-8 M230 30 l-8-8 M270 30 l-8-8\"/><line x1=\"175\" y1=\"30\" x2=\"95\" y2=\"140\"/><line x1=\"175\" y1=\"30\" x2=\"255\" y2=\"140\"/><circle cx=\"95\" cy=\"150\" r=\"13\"/><circle cx=\"255\" cy=\"150\" r=\"13\"/><line x1=\"60\" y1=\"150\" x2=\"290\" y2=\"150\" stroke-dasharray=\"5\"/><text x=\"178\" y=\"25\" font-size=\"13\" stroke=\"none\" fill=\"black\">O</text><text x=\"72\" y=\"145\" font-size=\"13\" stroke=\"none\" fill=\"black\">A</text><text x=\"270\" y=\"145\" font-size=\"13\" stroke=\"none\" fill=\"black\">B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"30\" x2=\"290\" y2=\"30\"/><path d=\"M70 30 l-8-8 M110 30 l-8-8 M150 30 l-8-8 M190 30 l-8-8 M230 30 l-8-8 M270 30 l-8-8\"/><line x1=\"175\" y1=\"30\" x2=\"95\" y2=\"140\"/><line x1=\"175\" y1=\"30\" x2=\"255\" y2=\"140\"/><circle cx=\"95\" cy=\"150\" r=\"13\"/><circle cx=\"255\" cy=\"150\" r=\"13\"/><line x1=\"60\" y1=\"150\" x2=\"290\" y2=\"150\" stroke-dasharray=\"5\"/><text x=\"178\" y=\"25\" font-size=\"13\" stroke=\"none\" fill=\"black\">O</text><text x=\"72\" y=\"145\" font-size=\"13\" stroke=\"none\" fill=\"black\">A</text><text x=\"270\" y=\"145\" font-size=\"13\" stroke=\"none\" fill=\"black\">B</text></g></svg>",
+   "id": "mock-douyin10-phys-bixiu3-4",
+   "no": "4",
+   "options": [
+    "A. 质量一定相等",
+    "B. 所带电荷量一定相等",
+    "C. 一定都带正电",
+    "D. 一定都带负电"
+   ],
+   "paperId": "mock-douyin10-phys-bixiu3",
+   "province": "全国（期末教学质量检测）",
+   "score": 4,
+   "source": "抖音第十批物理卷（2025—2026学年高二上学期期末教学质量检测，物理必修3）",
+   "stem": "如图，在 $O$ 点用两根长度相同的绝缘细线分别悬挂带电小球 $A$ 和 $B$，系统稳定后两球处于同一水平高度。则 $A$、$B$ 两球（图示数据：两线等长、与竖直方向夹角相等，两球同高、互相排斥分开）",
+   "subject": "物理",
+   "tags": [
+    "库仑力",
+    "悬挂小球平衡",
+    "共点力平衡"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "由安培定则：$M$ 处向里电流在右侧 $O$ 点产生的磁场竖直向下；$N$ 处向外电流在左侧 $O$ 点产生的磁场也竖直向下。两者等大同向叠加，$O$ 点磁感应强度不为零、方向竖直向下。原答案BD，复算一致。",
+   "answer": "BD",
+   "checkpointTags": [
+    "安培定则的应用",
+    "磁感应强度是矢量及其叠加",
+    "常见磁场的磁感线分布"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><circle cx=\"90\" cy=\"95\" r=\"16\"/><path d=\"M80 85 l20 20 M100 85 l-20 20\"/><circle cx=\"260\" cy=\"95\" r=\"16\"/><circle cx=\"260\" cy=\"95\" r=\"3\" fill=\"black\"/><line x1=\"106\" y1=\"95\" x2=\"244\" y2=\"95\" stroke-dasharray=\"5\"/><circle cx=\"175\" cy=\"95\" r=\"4\" fill=\"black\"/><path d=\"M175 110 v35 M168 137 l7 10 7-10\"/><text x=\"82\" y=\"70\" font-size=\"13\" stroke=\"none\" fill=\"black\">M</text><text x=\"168\" y=\"82\" font-size=\"13\" stroke=\"none\" fill=\"black\">O</text><text x=\"252\" y=\"70\" font-size=\"13\" stroke=\"none\" fill=\"black\">N</text><text x=\"55\" y=\"100\" font-size=\"13\" stroke=\"none\" fill=\"black\">I</text><text x=\"285\" y=\"100\" font-size=\"13\" stroke=\"none\" fill=\"black\">I</text><text x=\"185\" y=\"140\" font-size=\"13\" stroke=\"none\" fill=\"black\">B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><circle cx=\"90\" cy=\"95\" r=\"16\"/><path d=\"M80 85 l20 20 M100 85 l-20 20\"/><circle cx=\"260\" cy=\"95\" r=\"16\"/><circle cx=\"260\" cy=\"95\" r=\"3\" fill=\"black\"/><line x1=\"106\" y1=\"95\" x2=\"244\" y2=\"95\" stroke-dasharray=\"5\"/><circle cx=\"175\" cy=\"95\" r=\"4\" fill=\"black\"/><path d=\"M175 110 v35 M168 137 l7 10 7-10\"/><text x=\"82\" y=\"70\" font-size=\"13\" stroke=\"none\" fill=\"black\">M</text><text x=\"168\" y=\"82\" font-size=\"13\" stroke=\"none\" fill=\"black\">O</text><text x=\"252\" y=\"70\" font-size=\"13\" stroke=\"none\" fill=\"black\">N</text><text x=\"55\" y=\"100\" font-size=\"13\" stroke=\"none\" fill=\"black\">I</text><text x=\"285\" y=\"100\" font-size=\"13\" stroke=\"none\" fill=\"black\">I</text><text x=\"185\" y=\"140\" font-size=\"13\" stroke=\"none\" fill=\"black\">B</text></g></svg>",
+   "id": "mock-douyin10-phys-bixiu3-5",
+   "no": "5",
+   "options": [
+    "A. $O$ 点处的磁感应强度为零",
+    "B. $O$ 点处的磁感应强度不为零",
+    "C. $O$ 点处的磁感应强度方向水平向右",
+    "D. $O$ 点处的磁感应强度方向竖直向下"
+   ],
+   "paperId": "mock-douyin10-phys-bixiu3",
+   "province": "全国（期末教学质量检测）",
+   "score": 6,
+   "source": "抖音第十批物理卷（2025—2026学年高二上学期期末教学质量检测，物理必修3）",
+   "stem": "如图，两根平行的长直导线垂直纸面固定于 $M$、$N$ 两点，$O$ 为 $MN$ 连线的中点。两导线中通有等大反向的恒定电流 $I$，则（图示数据：$M$ 处电流垂直纸面向里，$N$ 处电流垂直纸面向外）",
+   "subject": "物理",
+   "tags": [
+    "安培定则",
+    "磁场叠加",
+    "通电直导线"
+   ],
+   "type": "multiple_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "电流由电源正极流向上极板，上极板正电荷增多，电容器充电，A错；电源输出电压恒定，板间电压不变，B错；充电使 $Q$ 增大，由 $C=\\dfrac{Q}{U}$ 知电容增大，C对；由 $C=\\dfrac{\\varepsilon_r S}{4\\pi kd}$ 知板间距离 $d$ 减小（材料受热膨胀把下极板顶起），D对。原答案CD，复算一致。",
+   "answer": "CD",
+   "checkpointTags": [
+    "电容式传感器",
+    "平行板电容器的决定式 C=εrS/(4πkd)",
+    "两类基本情形（始终接电源 U 不变 / 充电后断开 Q 不变）",
+    "改变板间距离 d 时各量变化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><rect x=\"60\" y=\"70\" width=\"130\" height=\"10\"/><rect x=\"60\" y=\"125\" width=\"130\" height=\"10\"/><rect x=\"95\" y=\"135\" width=\"60\" height=\"35\" fill=\"#ddd\"/><path d=\"M190 75 h45 v-25 h55 M262 50 h-40 M232 43 l-12 7 12 7 M290 50 v70 h-100 M290 95 h18 M290 110 h18\"/><text x=\"238\" y=\"42\" font-size=\"13\" stroke=\"none\" fill=\"black\">I</text><text x=\"235\" y=\"75\" font-size=\"13\" stroke=\"none\" fill=\"black\">电流传感器</text><text x=\"312\" y=\"100\" font-size=\"13\" stroke=\"none\" fill=\"black\">电源</text><text x=\"25\" y=\"155\" font-size=\"13\" stroke=\"none\" fill=\"black\">被测材料</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><rect x=\"60\" y=\"70\" width=\"130\" height=\"10\"/><rect x=\"60\" y=\"125\" width=\"130\" height=\"10\"/><rect x=\"95\" y=\"135\" width=\"60\" height=\"35\" fill=\"#ddd\"/><path d=\"M190 75 h45 v-25 h55 M262 50 h-40 M232 43 l-12 7 12 7 M290 50 v70 h-100 M290 95 h18 M290 110 h18\"/><text x=\"238\" y=\"42\" font-size=\"13\" stroke=\"none\" fill=\"black\">I</text><text x=\"235\" y=\"75\" font-size=\"13\" stroke=\"none\" fill=\"black\">电流传感器</text><text x=\"312\" y=\"100\" font-size=\"13\" stroke=\"none\" fill=\"black\">电源</text><text x=\"25\" y=\"155\" font-size=\"13\" stroke=\"none\" fill=\"black\">被测材料</text></g></svg>",
+   "id": "mock-douyin10-phys-bixiu3-6",
+   "no": "6",
+   "options": [
+    "A. 电容器处于放电过程",
+    "B. 两极板间的电压增大",
+    "C. 电容器的电容增大",
+    "D. 两极板间的距离减小"
+   ],
+   "paperId": "mock-douyin10-phys-bixiu3",
+   "province": "全国（期末教学质量检测）",
+   "score": 6,
+   "source": "抖音第十批物理卷（2025—2026学年高二上学期期末教学质量检测，物理必修3）",
+   "stem": "某实验小组为探究新材料的热膨胀特性，设计了如图所示的装置，平行板电容器的上极板固定，下极板通过该材料支撑，可随其尺寸变化上下移动。电容器与输出电压恒定的电源连接，并接入电流传感器。若材料温度升高，电流传感器检测到如图所示的电流方向，则（图示数据：上极板经电流传感器接电源正极，下极板接电源负极，传感器中电流方向为由电源正极流向上极板；被测材料在下极板下方、加热器之上）",
+   "subject": "物理",
+   "tags": [
+    "平行板电容器",
+    "电容式传感器",
+    "充电过程",
+    "动态分析"
+   ],
+   "type": "multiple_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "试探电荷沿中垂线做直线运动，说明中垂线上场强沿 $MN$ 方向，$P$、$Q$ 应为等量同种电荷，A错。速度在 $t_1$ 最大，此后减速，故 $t_1$ 时通过中点 $O$（此处场强为零、加速度为零），B对；由对称性，$t_2$ 时到达与 $C$ 关于 $O$ 对称的位置且速度为零，并未回到 $C$，C错；$v$-$t$ 图斜率即加速度，从 $C$ 到 $O$ 斜率先增大后减小到零，故场强先增大后减小，D对。原答案BD，复算一致。",
+   "answer": "BD",
+   "checkpointTags": [
+    "等量同种电荷连线与中垂线上的场强",
+    "等量电荷连线与中垂线上电势的特点",
+    "v–t 图像的斜率与面积"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><circle cx=\"55\" cy=\"105\" r=\"10\"/><circle cx=\"185\" cy=\"105\" r=\"10\"/><line x1=\"65\" y1=\"105\" x2=\"175\" y2=\"105\" stroke-dasharray=\"5\"/><line x1=\"120\" y1=\"25\" x2=\"120\" y2=\"175\" stroke-dasharray=\"5\"/><circle cx=\"120\" cy=\"55\" r=\"4\" fill=\"black\"/><circle cx=\"120\" cy=\"105\" r=\"3\" fill=\"black\"/><path d=\"M215 160 V35 M215 160 H325 M215 160 Q255 155 272 70 Q290 155 318 160\"/><line x1=\"272\" y1=\"70\" x2=\"272\" y2=\"160\" stroke-dasharray=\"4\"/><text x=\"42\" y=\"92\" font-size=\"13\" stroke=\"none\" fill=\"black\">P</text><text x=\"188\" y=\"92\" font-size=\"13\" stroke=\"none\" fill=\"black\">Q</text><text x=\"105\" y=\"50\" font-size=\"13\" stroke=\"none\" fill=\"black\">C</text><text x=\"126\" y=\"100\" font-size=\"13\" stroke=\"none\" fill=\"black\">O</text><text x=\"126\" y=\"32\" font-size=\"13\" stroke=\"none\" fill=\"black\">M</text><text x=\"126\" y=\"180\" font-size=\"13\" stroke=\"none\" fill=\"black\">N</text><text x=\"200\" y=\"45\" font-size=\"13\" stroke=\"none\" fill=\"black\">v</text><text x=\"265\" y=\"178\" font-size=\"13\" stroke=\"none\" fill=\"black\">t₁</text><text x=\"312\" y=\"178\" font-size=\"13\" stroke=\"none\" fill=\"black\">t₂</text><text x=\"110\" y=\"188\" font-size=\"13\" stroke=\"none\" fill=\"black\">甲</text><text x=\"268\" y=\"188\" font-size=\"13\" stroke=\"none\" fill=\"black\">乙</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><circle cx=\"55\" cy=\"105\" r=\"10\"/><circle cx=\"185\" cy=\"105\" r=\"10\"/><line x1=\"65\" y1=\"105\" x2=\"175\" y2=\"105\" stroke-dasharray=\"5\"/><line x1=\"120\" y1=\"25\" x2=\"120\" y2=\"175\" stroke-dasharray=\"5\"/><circle cx=\"120\" cy=\"55\" r=\"4\" fill=\"black\"/><circle cx=\"120\" cy=\"105\" r=\"3\" fill=\"black\"/><path d=\"M215 160 V35 M215 160 H325 M215 160 Q255 155 272 70 Q290 155 318 160\"/><line x1=\"272\" y1=\"70\" x2=\"272\" y2=\"160\" stroke-dasharray=\"4\"/><text x=\"42\" y=\"92\" font-size=\"13\" stroke=\"none\" fill=\"black\">P</text><text x=\"188\" y=\"92\" font-size=\"13\" stroke=\"none\" fill=\"black\">Q</text><text x=\"105\" y=\"50\" font-size=\"13\" stroke=\"none\" fill=\"black\">C</text><text x=\"126\" y=\"100\" font-size=\"13\" stroke=\"none\" fill=\"black\">O</text><text x=\"126\" y=\"32\" font-size=\"13\" stroke=\"none\" fill=\"black\">M</text><text x=\"126\" y=\"180\" font-size=\"13\" stroke=\"none\" fill=\"black\">N</text><text x=\"200\" y=\"45\" font-size=\"13\" stroke=\"none\" fill=\"black\">v</text><text x=\"265\" y=\"178\" font-size=\"13\" stroke=\"none\" fill=\"black\">t₁</text><text x=\"312\" y=\"178\" font-size=\"13\" stroke=\"none\" fill=\"black\">t₂</text><text x=\"110\" y=\"188\" font-size=\"13\" stroke=\"none\" fill=\"black\">甲</text><text x=\"268\" y=\"188\" font-size=\"13\" stroke=\"none\" fill=\"black\">乙</text></g></svg>",
+   "id": "mock-douyin10-phys-bixiu3-7",
+   "no": "7",
+   "options": [
+    "A. $P$、$Q$ 为等量异种电荷",
+    "B. $t_1$ 时刻，试探电荷通过 $O$ 点",
+    "C. $t_2$ 时刻，试探电荷回到 $C$ 点",
+    "D. 从 $C$ 到 $O$，电场强度先增大后减小"
+   ],
+   "paperId": "mock-douyin10-phys-bixiu3",
+   "province": "全国（期末教学质量检测）",
+   "score": 6,
+   "source": "抖音第十批物理卷（2025—2026学年高二上学期期末教学质量检测，物理必修3）",
+   "stem": "如图甲，真空中固定两点电荷 $P$、$Q$，$O$ 为 $PQ$ 连线的中点，$MN$ 为 $PQ$ 连线的中垂线。一试探电荷从中垂线上 $C$ 点静止释放，仅在电场力作用下沿 $MN$ 做直线运动，其速度 $v$ 随时间 $t$ 变化的图像如图乙所示，该图像关于虚线对称，则（图示数据：图甲 $P$、$Q$ 分居 $O$ 两侧，$C$ 在中垂线上方；图乙 $v$-$t$ 曲线从原点上升、$t_1$ 时刻达最大值、$t_2$ 时刻回到零，关于 $t=t_1$ 虚线对称）",
+   "subject": "物理",
+   "tags": [
+    "等量同种电荷",
+    "中垂线场强",
+    "v-t图像"
+   ],
+   "type": "multiple_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "加速：$qU_1=\\dfrac12mv^2$，$v=\\sqrt{\\dfrac{2qU_1}{m}}$，A对。偏转时间 $t=\\dfrac{L}{v}=L\\sqrt{\\dfrac{m}{2qU_1}}$，B错。竖直加速度 $a=\\dfrac{qU_2}{mL}$，偏移 $y=\\dfrac12at^2=\\dfrac{U_2L}{4U_1}$，C错。不打板需 $y<\\dfrac{L}{2}$，得 $U_2<2U_1$，D对。原答案AD，复算一致。",
+   "answer": "AD",
+   "checkpointTags": [
+    "加速电场与动能定理 qU=¹⁄₂mv²−¹⁄₂mv₀²",
+    "偏转位移公式 y=qUL²/(2mdv₀²) 的推导",
+    "先加速后偏转的综合计算（y 与加速电压、偏转电压的关系）",
+    "偏转问题的临界条件（恰穿出/恰打板）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"70\" y1=\"35\" x2=\"70\" y2=\"85 M70 105 V155\"/><line x1=\"105\" y1=\"35\" x2=\"105\" y2=\"85 M105 105 V155\"/><line x1=\"105\" y1=\"40\" x2=\"285\" y2=\"40\"/><line x1=\"105\" y1=\"150\" x2=\"285\" y2=\"150\"/><line x1=\"70\" y1=\"95\" x2=\"300\" y2=\"95\" stroke-dasharray=\"5\"/><rect x=\"300\" y=\"82\" width=\"34\" height=\"26\"/><path d=\"M70 168 h35 M105 178 h180\"/><text x=\"62\" y=\"28\" font-size=\"13\" stroke=\"none\" fill=\"black\">P</text><text x=\"98\" y=\"28\" font-size=\"13\" stroke=\"none\" fill=\"black\">Q</text><text x=\"190\" y=\"32\" font-size=\"13\" stroke=\"none\" fill=\"black\">M</text><text x=\"190\" y=\"168\" font-size=\"13\" stroke=\"none\" fill=\"black\">N</text><text x=\"52\" y=\"100\" font-size=\"13\" stroke=\"none\" fill=\"black\">A</text><text x=\"110\" y=\"90\" font-size=\"13\" stroke=\"none\" fill=\"black\">B</text><text x=\"282\" y=\"90\" font-size=\"13\" stroke=\"none\" fill=\"black\">C</text><text x=\"302\" y=\"99\" font-size=\"11\" stroke=\"none\" fill=\"black\">探测器</text><text x=\"80\" y=\"185\" font-size=\"13\" stroke=\"none\" fill=\"black\">d</text><text x=\"185\" y=\"190\" font-size=\"13\" stroke=\"none\" fill=\"black\">L</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"70\" y1=\"35\" x2=\"70\" y2=\"85 M70 105 V155\"/><line x1=\"105\" y1=\"35\" x2=\"105\" y2=\"85 M105 105 V155\"/><line x1=\"105\" y1=\"40\" x2=\"285\" y2=\"40\"/><line x1=\"105\" y1=\"150\" x2=\"285\" y2=\"150\"/><line x1=\"70\" y1=\"95\" x2=\"300\" y2=\"95\" stroke-dasharray=\"5\"/><rect x=\"300\" y=\"82\" width=\"34\" height=\"26\"/><path d=\"M70 168 h35 M105 178 h180\"/><text x=\"62\" y=\"28\" font-size=\"13\" stroke=\"none\" fill=\"black\">P</text><text x=\"98\" y=\"28\" font-size=\"13\" stroke=\"none\" fill=\"black\">Q</text><text x=\"190\" y=\"32\" font-size=\"13\" stroke=\"none\" fill=\"black\">M</text><text x=\"190\" y=\"168\" font-size=\"13\" stroke=\"none\" fill=\"black\">N</text><text x=\"52\" y=\"100\" font-size=\"13\" stroke=\"none\" fill=\"black\">A</text><text x=\"110\" y=\"90\" font-size=\"13\" stroke=\"none\" fill=\"black\">B</text><text x=\"282\" y=\"90\" font-size=\"13\" stroke=\"none\" fill=\"black\">C</text><text x=\"302\" y=\"99\" font-size=\"11\" stroke=\"none\" fill=\"black\">探测器</text><text x=\"80\" y=\"185\" font-size=\"13\" stroke=\"none\" fill=\"black\">d</text><text x=\"185\" y=\"190\" font-size=\"13\" stroke=\"none\" fill=\"black\">L</text></g></svg>",
+   "id": "mock-douyin10-phys-bixiu3-8",
+   "no": "8",
+   "options": [
+    "A. 离子从 $B$ 孔射出时的速度大小为 $\\sqrt{\\dfrac{2qU_1}{m}}$",
+    "B. 离子在 $M$、$N$ 板间的运动时间为 $L\\sqrt{\\dfrac{m}{qU_1}}$",
+    "C. 离子离开偏转电场时，竖直方向偏移的距离为 $\\dfrac{U_2L^2}{4dU_1}$",
+    "D. 为使离子不打在 $M$、$N$ 板上，须满足 $U_2<2U_1$"
+   ],
+   "paperId": "mock-douyin10-phys-bixiu3",
+   "province": "全国（期末教学质量检测）",
+   "score": 6,
+   "source": "抖音第十批物理卷（2025—2026学年高二上学期期末教学质量检测，物理必修3）",
+   "stem": "如图，加速电场的极板 $P$、$Q$ 竖直放置，间距为 $d$，电压为 $U_1$。偏转电场的极板 $M$、$N$ 水平放置，板长和板间距均为 $L$，电压为 $U_2$。$P$、$Q$ 上分别开有小孔 $A$、$B$，$AB$ 连线与偏转电场的中心线 $BC$ 共线。一质量为 $m$、电荷量为 $q$ 的正离子从 $A$ 孔由静止释放，经加速后进入偏转电场，最后到达右侧探测器（探测器可上下移动）。装置处于真空中，离子重力不计，则（图示数据：$P$、$Q$ 为左侧竖直极板，间距 $d$；$M$ 上、$N$ 下为水平极板，长 $L$、间距 $L$；探测器在右侧可上下移动）",
+   "subject": "物理",
+   "tags": [
+    "加速电场",
+    "偏转电场",
+    "类平抛",
+    "示波管"
+   ],
+   "type": "multiple_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "$O$、$B$ 时串联电阻更大，量程更大，故 $O$、$A$ 量程小于 $O$、$B$ 量程。$O$、$A$ 量程 $U=I_g(R_g+R_1)=1\\times10^{-3}\\times(100+2900)\\ \\text{V}=3\\ \\text{V}$。原答案“小于、3”，复算一致。",
+   "answer": "小于；3",
+   "checkpointTags": [
+    "改装为电压表",
+    "双量程电压表、双量程电流表的内部电路分析与接法判断",
+    "表头的三个参数 Ig、Rg、Ug=IgRg"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><circle cx=\"80\" cy=\"80\" r=\"20\"/><path d=\"M60 80 H35 V140 M100 80 h45 M145 68 h55 v24 h-55 z M200 80 h25 M225 68 h55 v24 h-55 z M280 80 h25 V140 M225 80 V140\"/><circle cx=\"35\" cy=\"145\" r=\"5\"/><circle cx=\"225\" cy=\"145\" r=\"5\"/><circle cx=\"305\" cy=\"145\" r=\"5\"/><text x=\"73\" y=\"86\" font-size=\"13\" stroke=\"none\" fill=\"black\">G</text><text x=\"158\" y=\"60\" font-size=\"13\" stroke=\"none\" fill=\"black\">R₁</text><text x=\"238\" y=\"60\" font-size=\"13\" stroke=\"none\" fill=\"black\">R₂</text><text x=\"45\" y=\"150\" font-size=\"13\" stroke=\"none\" fill=\"black\">O</text><text x=\"235\" y=\"150\" font-size=\"13\" stroke=\"none\" fill=\"black\">A</text><text x=\"315\" y=\"150\" font-size=\"13\" stroke=\"none\" fill=\"black\">B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><circle cx=\"80\" cy=\"80\" r=\"20\"/><path d=\"M60 80 H35 V140 M100 80 h45 M145 68 h55 v24 h-55 z M200 80 h25 M225 68 h55 v24 h-55 z M280 80 h25 V140 M225 80 V140\"/><circle cx=\"35\" cy=\"145\" r=\"5\"/><circle cx=\"225\" cy=\"145\" r=\"5\"/><circle cx=\"305\" cy=\"145\" r=\"5\"/><text x=\"73\" y=\"86\" font-size=\"13\" stroke=\"none\" fill=\"black\">G</text><text x=\"158\" y=\"60\" font-size=\"13\" stroke=\"none\" fill=\"black\">R₁</text><text x=\"238\" y=\"60\" font-size=\"13\" stroke=\"none\" fill=\"black\">R₂</text><text x=\"45\" y=\"150\" font-size=\"13\" stroke=\"none\" fill=\"black\">O</text><text x=\"235\" y=\"150\" font-size=\"13\" stroke=\"none\" fill=\"black\">A</text><text x=\"315\" y=\"150\" font-size=\"13\" stroke=\"none\" fill=\"black\">B</text></g></svg>",
+   "id": "mock-douyin10-phys-bixiu3-9",
+   "no": "9",
+   "options": [],
+   "paperId": "mock-douyin10-phys-bixiu3",
+   "province": "全国（期末教学质量检测）",
+   "score": 4,
+   "source": "抖音第十批物理卷（2025—2026学年高二上学期期末教学质量检测，物理必修3）",
+   "stem": "如图，将表头 $G$（内阻 $R_g=100\\ \\Omega$，满偏电流 $I_g=1\\ \\text{mA}$）与电阻 $R_1=2.9\\ \\text{k}\\Omega$、$R_2$ 连接，改装成双量程电压表。接线柱 $O$ 为公共端，$A$、$B$ 为两个量程接线端。则使用 $O$、$A$ 两接线柱时的量程______（填“大于”或“小于”）使用 $O$、$B$ 两接线柱时的量程；使用 $O$、$A$ 两接线柱时的量程为______V。（图示数据：$G$ 与 $R_1$、$R_2$ 依次串联，$O$ 在 $G$ 左端，$A$ 接在 $R_1$ 与 $R_2$ 之间，$B$ 在 $R_2$ 右端）",
+   "subject": "物理",
+   "tags": [
+    "电压表改装",
+    "双量程",
+    "表头"
+   ],
+   "type": "fill_blank",
+   "year": 2026
+  },
+  {
+   "analysis": "光照减弱，$R_2$ 阻值增大，并联部分等效电阻增大，总电阻增大，干路电流减小，$R_1$ 两端电压（电压表示数）变小；并联部分电压 $U_{\\text{并}}=E-I(R_1+r)$ 增大，小灯泡功率增大、变亮。原答案“变小、变亮”，复算一致。",
+   "answer": "变小；变亮",
+   "checkpointTags": [
+    "光敏电阻",
+    "光控开关电路",
+    "结论法“串反并同”及其适用条件",
+    "灯泡亮度变化判断"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M70 160 V60 h35 M185 60 h45 V160 H70\"/><rect x=\"105\" y=\"48\" width=\"80\" height=\"24\"/><circle cx=\"145\" cy=\"25\" r=\"16\"/><path d=\"M110 60 V38 M180 60 V38 M230 60 V160 M185 160 h45 M230 85 l-18 18 M212 85 l18 18\"/><rect x=\"218\" y=\"85\" width=\"24\" height=\"45\"/><circle cx=\"275\" cy=\"95\" r=\"16\"/><path d=\"M230 95 h29 M275 111 v20 M263 131 h24 v29 h-57\"/><text x=\"132\" y=\"65\" font-size=\"13\" stroke=\"none\" fill=\"black\">R₁</text><text x=\"138\" y=\"31\" font-size=\"13\" stroke=\"none\" fill=\"black\">V</text><text x=\"245\" y=\"115\" font-size=\"13\" stroke=\"none\" fill=\"black\">R₂</text><text x=\"295\" y=\"100\" font-size=\"13\" stroke=\"none\" fill=\"black\">L</text><text x=\"292\" y=\"150\" font-size=\"13\" stroke=\"none\" fill=\"black\">R₃</text><text x=\"48\" y=\"115\" font-size=\"13\" stroke=\"none\" fill=\"black\">E,r</text><text x=\"150\" y=\"185\" font-size=\"11\" stroke=\"none\" fill=\"black\">乙（甲为路灯实物图）</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M70 160 V60 h35 M185 60 h45 V160 H70\"/><rect x=\"105\" y=\"48\" width=\"80\" height=\"24\"/><circle cx=\"145\" cy=\"25\" r=\"16\"/><path d=\"M110 60 V38 M180 60 V38 M230 60 V160 M185 160 h45 M230 85 l-18 18 M212 85 l18 18\"/><rect x=\"218\" y=\"85\" width=\"24\" height=\"45\"/><circle cx=\"275\" cy=\"95\" r=\"16\"/><path d=\"M230 95 h29 M275 111 v20 M263 131 h24 v29 h-57\"/><text x=\"132\" y=\"65\" font-size=\"13\" stroke=\"none\" fill=\"black\">R₁</text><text x=\"138\" y=\"31\" font-size=\"13\" stroke=\"none\" fill=\"black\">V</text><text x=\"245\" y=\"115\" font-size=\"13\" stroke=\"none\" fill=\"black\">R₂</text><text x=\"295\" y=\"100\" font-size=\"13\" stroke=\"none\" fill=\"black\">L</text><text x=\"292\" y=\"150\" font-size=\"13\" stroke=\"none\" fill=\"black\">R₃</text><text x=\"48\" y=\"115\" font-size=\"13\" stroke=\"none\" fill=\"black\">E,r</text><text x=\"150\" y=\"185\" font-size=\"11\" stroke=\"none\" fill=\"black\">乙（甲为路灯实物图）</text></g></svg>",
+   "id": "mock-douyin10-phys-bixiu3-10",
+   "no": "10",
+   "options": [],
+   "paperId": "mock-douyin10-phys-bixiu3",
+   "province": "全国（期末教学质量检测）",
+   "score": 4,
+   "source": "抖音第十批物理卷（2025—2026学年高二上学期期末教学质量检测，物理必修3）",
+   "stem": "如图甲，节能路灯通过光控开关实现自动控制电灯亮度，图乙为其内部电路简化示意图。电源电动势为 $E$，内阻为 $r$，$R_1$、$R_3$ 为定值电阻，$R_2$ 为光敏电阻（其阻值随光照强度增加而减小）。当外界光照强度减弱时，电压表的示数______（填“变大”或“变小”），小灯泡的亮度______（填“变亮”或“变暗”）。（图示数据：图乙中 $R_1$ 与并联支路串联，电压表测 $R_1$ 两端电压；并联的两支路一为光敏电阻 $R_2$，另一为小灯泡 $L$ 与 $R_3$ 串联）",
+   "subject": "物理",
+   "tags": [
+    "光敏电阻",
+    "电路动态分析",
+    "串反并同"
+   ],
+   "type": "fill_blank",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$S$ 合向1时电容器与电源相连充电。插入有机玻璃（电介质）使电容增大，电压不变故电荷量 $Q=CU$ 增大，电源继续充电，$R$ 中有电流。（2）放电初始电流 $I_0=4.0\\ \\text{mA}$，电容器电压 $U=I_0R=4.0\\times10^{-3}\\times4500\\ \\text{V}=18\\ \\text{V}$，$C=\\dfrac{Q}{U}=\\dfrac{1.8\\times10^{-2}}{18}\\ \\text{F}=1.0\\times10^{-3}\\ \\text{F}$。原答案（1）1、有，（2）$1.0\\times10^{-3}$，复算一致。",
+   "answer": "（1）1；有；（2）$1.0\\times10^{-3}$",
+   "checkpointTags": [
+    "电容器的结构与充电、放电过程",
+    "改变正对面积 S 或插入电介质时各量变化",
+    "电容充放电过程中的电流与电荷量计算",
+    "电容的定义式 C=Q/U 与比值定义法辨析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M40 60 h70 M40 60 v70 h110 M150 130 V95 M125 95 h50 M125 82 h50 M150 82 V55 M185 40 h35 v90 h-70 M110 40 l35 8 M145 40 v8\"/><rect x=\"15\" y=\"55\" width=\"25\" height=\"45\"/><path d=\"M225 160 V30 M225 160 H330 M225 55 Q245 60 255 105 Q268 150 300 158\"/><text x=\"8\" y=\"48\" font-size=\"10\" stroke=\"none\" fill=\"black\">传感器</text><text x=\"140\" y=\"35\" font-size=\"13\" stroke=\"none\" fill=\"black\">2</text><text x=\"182\" y=\"35\" font-size=\"13\" stroke=\"none\" fill=\"black\">1</text><text x=\"138\" y=\"72\" font-size=\"13\" stroke=\"none\" fill=\"black\">S</text><text x=\"158\" y=\"120\" font-size=\"13\" stroke=\"none\" fill=\"black\">R</text><text x=\"225\" y=\"90\" font-size=\"13\" stroke=\"none\" fill=\"black\">E</text><text x=\"205\" y=\"40\" font-size=\"11\" stroke=\"none\" fill=\"black\">I/mA</text><text x=\"205\" y=\"62\" font-size=\"13\" stroke=\"none\" fill=\"black\">4</text><text x=\"320\" y=\"178\" font-size=\"11\" stroke=\"none\" fill=\"black\">t/s</text><text x=\"70\" y=\"185\" font-size=\"13\" stroke=\"none\" fill=\"black\">甲</text><text x=\"270\" y=\"185\" font-size=\"13\" stroke=\"none\" fill=\"black\">乙</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M40 60 h70 M40 60 v70 h110 M150 130 V95 M125 95 h50 M125 82 h50 M150 82 V55 M185 40 h35 v90 h-70 M110 40 l35 8 M145 40 v8\"/><rect x=\"15\" y=\"55\" width=\"25\" height=\"45\"/><path d=\"M225 160 V30 M225 160 H330 M225 55 Q245 60 255 105 Q268 150 300 158\"/><text x=\"8\" y=\"48\" font-size=\"10\" stroke=\"none\" fill=\"black\">传感器</text><text x=\"140\" y=\"35\" font-size=\"13\" stroke=\"none\" fill=\"black\">2</text><text x=\"182\" y=\"35\" font-size=\"13\" stroke=\"none\" fill=\"black\">1</text><text x=\"138\" y=\"72\" font-size=\"13\" stroke=\"none\" fill=\"black\">S</text><text x=\"158\" y=\"120\" font-size=\"13\" stroke=\"none\" fill=\"black\">R</text><text x=\"225\" y=\"90\" font-size=\"13\" stroke=\"none\" fill=\"black\">E</text><text x=\"205\" y=\"40\" font-size=\"11\" stroke=\"none\" fill=\"black\">I/mA</text><text x=\"205\" y=\"62\" font-size=\"13\" stroke=\"none\" fill=\"black\">4</text><text x=\"320\" y=\"178\" font-size=\"11\" stroke=\"none\" fill=\"black\">t/s</text><text x=\"70\" y=\"185\" font-size=\"13\" stroke=\"none\" fill=\"black\">甲</text><text x=\"270\" y=\"185\" font-size=\"13\" stroke=\"none\" fill=\"black\">乙</text></g></svg>",
+   "id": "mock-douyin10-phys-bixiu3-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-douyin10-phys-bixiu3",
+   "province": "全国（期末教学质量检测）",
+   "score": 6,
+   "source": "抖音第十批物理卷（2025—2026学年高二上学期期末教学质量检测，物理必修3）",
+   "stem": "某同学用如图甲所示装置探究平行板电容器的充放电特性。（图示数据：图甲开关 $S$ 可接 $1$（接电源 $E$）或 $2$（接电流传感器），电容器与电阻 $R$ 串联；图乙为放电电流 $I$ 随时间 $t$ 变化的曲线，纵轴 $I/\\text{mA}$、横轴 $t/\\text{s}$，$t=0$ 时 $I=4.0\\ \\text{mA}$，曲线逐渐衰减到零）\n（1）将开关 $S$ 合向______（填“1”或“2”），可对电容器进行充电。充电结束后，将一块有机玻璃插入电容器两板之间，在插入过程中，电阻 $R$ 中______（填“有”或“无”）电流通过；\n（2）取出有机玻璃，待电路稳定，将开关 $S$ 合向另一侧进行放电，计算机记录的放电电流 $I$ 随时间 $t$ 变化的关系如图乙所示，并通过图线与坐标轴围成的面积得到该过程中电容器释放的电荷量为 $Q=1.8\\times10^{-2}\\ \\text{C}$。若电阻 $R=4500\\ \\Omega$，则该电容器的电容 $C=$______F。",
+   "subject": "物理",
+   "tags": [
+    "电容器充放电",
+    "I-t图像面积",
+    "电介质"
+   ],
+   "type": "experiment",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）测内径用内测量爪B；图丙读数 $9.0\\ \\text{mm}$，即 $d_2=9.0\\ \\text{mm}$。（2）$R_x$ 约几欧姆，电流表内阻约 $3\\ \\Omega$ 与之可比、电压表内阻约 $3\\ \\text{k}\\Omega$ 远大于 $R_x$，应采用电流表外接法（电压表只测 $R_x$）；滑动变阻器最大 $10\\ \\Omega$，限流接法即可调节，故选C。（3）$R_x=\\dfrac{U}{I}=2.0\\ \\Omega$，横截面积 $S=\\dfrac{\\pi}{4}(d_1^2-d_2^2)=\\dfrac{\\pi}{4}(10.0^2-9.0^2)\\times10^{-6}\\ \\text{m}^2\\approx1.49\\times10^{-5}\\ \\text{m}^2$，由 $R_x=\\rho\\dfrac{L}{S}$ 得 $\\rho=\\dfrac{R_xS}{L}\\approx6.0\\times10^{-5}\\ \\Omega\\cdot\\text{m}$。外接法中电流表示数包含电压表支路电流，$R_x$ 测量值偏小，电阻率测得值小于真实值。原答案（1）B、9.0，（2）C，（3）$6.0\\times10^{-5}$、小于，复算一致。",
+   "answer": "（1）B；9.0；（2）C；（3）$6.0\\times10^{-5}$；小于",
+   "checkpointTags": [
+    "游标卡尺的读数",
+    "伏安法内接法与外接法的选择判据",
+    "滑动变阻器限流接法与分压接法的选择判据",
+    "实验原理与合成式 ρ=πd²R/(4L)",
+    "误差分析之伏安法（电流表外接，相对电源）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><circle cx=\"70\" cy=\"85\" r=\"45\"/><circle cx=\"70\" cy=\"85\" r=\"32\"/><path d=\"M25 145 h90 M38 132 h64\"/><path d=\"M150 120 h170 M150 120 v-35 h18 v20 M300 105 h25\"/><path d=\"M150 160 h180 M165 160 v-18 M205 160 v-12 M245 160 v-12 M285 160 v-18\"/><text x=\"60\" y=\"158\" font-size=\"13\" stroke=\"none\" fill=\"black\">d₁</text><text x=\"60\" y=\"138\" font-size=\"13\" stroke=\"none\" fill=\"black\">d₂</text><text x=\"62\" y=\"185\" font-size=\"13\" stroke=\"none\" fill=\"black\">甲</text><text x=\"160\" y=\"78\" font-size=\"13\" stroke=\"none\" fill=\"black\">B</text><text x=\"160\" y=\"140\" font-size=\"13\" stroke=\"none\" fill=\"black\">A</text><text x=\"322\" y=\"112\" font-size=\"13\" stroke=\"none\" fill=\"black\">C</text><text x=\"230\" y=\"185\" font-size=\"13\" stroke=\"none\" fill=\"black\">乙</text><text x=\"158\" y=\"185\" font-size=\"11\" stroke=\"none\" fill=\"black\">丙：9.0mm</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><circle cx=\"70\" cy=\"85\" r=\"45\"/><circle cx=\"70\" cy=\"85\" r=\"32\"/><path d=\"M25 145 h90 M38 132 h64\"/><path d=\"M150 120 h170 M150 120 v-35 h18 v20 M300 105 h25\"/><path d=\"M150 160 h180 M165 160 v-18 M205 160 v-12 M245 160 v-12 M285 160 v-18\"/><text x=\"60\" y=\"158\" font-size=\"13\" stroke=\"none\" fill=\"black\">d₁</text><text x=\"60\" y=\"138\" font-size=\"13\" stroke=\"none\" fill=\"black\">d₂</text><text x=\"62\" y=\"185\" font-size=\"13\" stroke=\"none\" fill=\"black\">甲</text><text x=\"160\" y=\"78\" font-size=\"13\" stroke=\"none\" fill=\"black\">B</text><text x=\"160\" y=\"140\" font-size=\"13\" stroke=\"none\" fill=\"black\">A</text><text x=\"322\" y=\"112\" font-size=\"13\" stroke=\"none\" fill=\"black\">C</text><text x=\"230\" y=\"185\" font-size=\"13\" stroke=\"none\" fill=\"black\">乙</text><text x=\"158\" y=\"185\" font-size=\"11\" stroke=\"none\" fill=\"black\">丙：9.0mm</text></g></svg>",
+   "id": "mock-douyin10-phys-bixiu3-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-douyin10-phys-bixiu3",
+   "province": "全国（期末教学质量检测）",
+   "score": 8,
+   "source": "抖音第十批物理卷（2025—2026学年高二上学期期末教学质量检测，物理必修3）",
+   "stem": "有一长为 $L=50.0\\ \\text{cm}$ 的中心对称圆筒形合金管（阻值 $R_x$ 约几欧姆），其横截面如图甲所示，某研究小组为测量该合金管的电阻率，提供了如下器材：电源 $E$（$3.0\\ \\text{V}$，内阻不计），电流表A（量程 $0.6\\ \\text{A}$，内阻约 $3\\ \\Omega$），电压表V（量程 $3.0\\ \\text{V}$，内阻约 $3\\ \\text{k}\\Omega$），滑动变阻器 $R$（$0\\sim10\\ \\Omega$），游标卡尺，开关，导线若干。（图示数据：图甲合金管横截面为圆环，外径 $d_1$、内径 $d_2$；图乙游标卡尺部件A为外测量爪、B为内测量爪、C为深度尺；图丙游标尺读数主尺约 $9\\ \\text{mm}$；第（2）问四个电路中，A、B为滑动变阻器分压接法，C、D为限流接法，A、C电压表只测 $R_x$，B、D电压表测 $R_x$ 与电流表串联部分）\n（1）用游标卡尺测得合金管外径 $d_1=10.0\\ \\text{mm}$，测量内径 $d_2$ 时，应使用图乙中的部件______（填“A”或“B”或“C”），某次测量的示数如图丙所示，则读数为______mm；\n（2）为减少实验误差，本实验的电路设计最合理的是______（填正确答案标号）；\n（3）选用最合理的电路进行实验，某次测量时电压表示数 $U=1.00\\ \\text{V}$，电流表示数 $I=0.50\\ \\text{A}$，则合金管的电阻率为______$\\Omega\\cdot\\text{m}$（结果保留2位有效数字）。若考虑电表内阻影响，本实验测得电阻率______（填“大于”、“小于”或“等于”）真实值。",
+   "subject": "物理",
+   "tags": [
+    "电阻率测量",
+    "游标卡尺",
+    "伏安法外接",
+    "误差分析"
+   ],
+   "type": "experiment",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$W=qU_{AB}=4\\times10^{-7}\\times8\\ \\text{J}=3.2\\times10^{-6}\\ \\text{J}$。（2）$A$、$B$ 沿电场方向的距离 $d=L\\cos60^\\circ=4\\times0.5\\ \\text{m}=2\\ \\text{m}$，由 $U_{AB}=Ed$ 得 $E=\\dfrac{U_{AB}}{d}=\\dfrac{8}{2}\\ \\text{V/m}=4\\ \\text{V/m}$。原答案一致，复算无误。",
+   "answer": "（1）$W=3.2\\times10^{-6}\\ \\text{J}$；（2）$E=4\\ \\text{V/m}$",
+   "checkpointTags": [
+    "电场力做功的多种求法（W=qU、动能定理等）",
+    "用 U=Ed 求匀强电场场强",
+    "匀强电场"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M40 45 H310 M40 85 H310 M40 125 H310 M40 160 H310\"/><path d=\"M298 40 l12 5 -12 5 M298 80 l12 5 -12 5 M298 120 l12 5 -12 5 M298 155 l12 5 -12 5\"/><line x1=\"120\" y1=\"160\" x2=\"230\" y2=\"45\" stroke-dasharray=\"5\"/><circle cx=\"120\" cy=\"160\" r=\"4\" fill=\"black\"/><circle cx=\"230\" cy=\"45\" r=\"4\" fill=\"black\"/><path d=\"M165 125 a45 45 0 0 0 18-25\"/><text x=\"128\" y=\"158\" font-size=\"13\" stroke=\"none\" fill=\"black\">A</text><text x=\"238\" y=\"42\" font-size=\"13\" stroke=\"none\" fill=\"black\">B</text><text x=\"185\" y=\"120\" font-size=\"13\" stroke=\"none\" fill=\"black\">60°</text><text x=\"285\" y=\"150\" font-size=\"13\" stroke=\"none\" fill=\"black\">E</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M40 45 H310 M40 85 H310 M40 125 H310 M40 160 H310\"/><path d=\"M298 40 l12 5 -12 5 M298 80 l12 5 -12 5 M298 120 l12 5 -12 5 M298 155 l12 5 -12 5\"/><line x1=\"120\" y1=\"160\" x2=\"230\" y2=\"45\" stroke-dasharray=\"5\"/><circle cx=\"120\" cy=\"160\" r=\"4\" fill=\"black\"/><circle cx=\"230\" cy=\"45\" r=\"4\" fill=\"black\"/><path d=\"M165 125 a45 45 0 0 0 18-25\"/><text x=\"128\" y=\"158\" font-size=\"13\" stroke=\"none\" fill=\"black\">A</text><text x=\"238\" y=\"42\" font-size=\"13\" stroke=\"none\" fill=\"black\">B</text><text x=\"185\" y=\"120\" font-size=\"13\" stroke=\"none\" fill=\"black\">60°</text><text x=\"285\" y=\"150\" font-size=\"13\" stroke=\"none\" fill=\"black\">E</text></g></svg>",
+   "id": "mock-douyin10-phys-bixiu3-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin10-phys-bixiu3",
+   "province": "全国（期末教学质量检测）",
+   "score": 10,
+   "source": "抖音第十批物理卷（2025—2026学年高二上学期期末教学质量检测，物理必修3）",
+   "stem": "如图，水平向右的匀强电场中，$A$、$B$ 间电势差 $U_{AB}=8\\ \\text{V}$，$AB$ 连线距离 $L=4\\ \\text{m}$，与水平方向夹角为 $60^\\circ$。将电荷量 $q=4\\times10^{-7}\\ \\text{C}$ 的正点电荷从 $A$ 点移至 $B$ 点，求：（图示数据：电场线水平向右，$A$ 在左下方、$B$ 在右上方，虚线 $AB$ 与水平方向成 $60^\\circ$）\n（1）此过程中电场力所做的功 $W$；\n（2）匀强电场的电场强度大小 $E$。",
+   "subject": "物理",
+   "tags": [
+    "匀强电场",
+    "电场力做功",
+    "U=Ed"
+   ],
+   "type": "calculation",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$U$-$I$ 图线斜率绝对值为内阻：$r=\\dfrac{18-12}{8-2}\\ \\Omega=1\\ \\Omega$；由 $E=U+Ir=18+2\\times1=20\\ \\text{V}$。（2）$I_1=2\\ \\text{A}$、$U_1=18\\ \\text{V}$ 时 $R_2$ 阻值最大，$U_1=I_1(R_1+R_m)$，得 $R_m=\\dfrac{18}{2}-1.5=7.5\\ \\Omega$。（3）把 $R_1$ 并入等效电源内阻，当 $R_2=R_1+r=2.5\\ \\Omega$（在可调范围内）时 $R_2$ 功率最大，$P_m=\\dfrac{E^2}{4(R_1+r)}=\\dfrac{400}{4\\times2.5}\\ \\text{W}=40\\ \\text{W}$。原答案一致，复算无误。",
+   "answer": "（1）$E=20\\ \\text{V}$，$r=1\\ \\Omega$；（2）$R_m=7.5\\ \\Omega$；（3）$P_m=40\\ \\text{W}$",
+   "checkpointTags": [
+    "电源的 U-I 图像",
+    "路端电压 U=E−Ir 与外电阻的函数关系",
+    "最大输出功率条件 R=r、Pmax=E²/(4r)",
+    "用电器获得最大功率问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M35 70 h30 M65 58 h55 v24 h-55 z M120 70 h25 M145 58 h55 v24 h-55 z M200 70 h35 V140 H150 M95 140 H35 V70 M150 140 l22-14\"/><path d=\"M175 58 q12-18 25 0\"/><path d=\"M255 165 V25 M255 165 H335 M262 55 L325 105 M262 55 V165 M325 105 V165\" stroke-dasharray=\"0\"/><text x=\"78\" y=\"100\" font-size=\"13\" stroke=\"none\" fill=\"black\">R₁</text><text x=\"158\" y=\"100\" font-size=\"13\" stroke=\"none\" fill=\"black\">R₂</text><text x=\"55\" y=\"158\" font-size=\"13\" stroke=\"none\" fill=\"black\">E r</text><text x=\"160\" y=\"158\" font-size=\"13\" stroke=\"none\" fill=\"black\">S</text><text x=\"110\" y=\"185\" font-size=\"13\" stroke=\"none\" fill=\"black\">甲</text><text x=\"240\" y=\"40\" font-size=\"11\" stroke=\"none\" fill=\"black\">U/V</text><text x=\"238\" y=\"60\" font-size=\"13\" stroke=\"none\" fill=\"black\">18</text><text x=\"238\" y=\"110\" font-size=\"13\" stroke=\"none\" fill=\"black\">12</text><text x=\"258\" y=\"180\" font-size=\"13\" stroke=\"none\" fill=\"black\">2</text><text x=\"320\" y=\"180\" font-size=\"13\" stroke=\"none\" fill=\"black\">8</text><text x=\"318\" y=\"158\" font-size=\"11\" stroke=\"none\" fill=\"black\">I/A</text><text x=\"292\" y=\"185\" font-size=\"13\" stroke=\"none\" fill=\"black\">乙</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M35 70 h30 M65 58 h55 v24 h-55 z M120 70 h25 M145 58 h55 v24 h-55 z M200 70 h35 V140 H150 M95 140 H35 V70 M150 140 l22-14\"/><path d=\"M175 58 q12-18 25 0\"/><path d=\"M255 165 V25 M255 165 H335 M262 55 L325 105 M262 55 V165 M325 105 V165\" stroke-dasharray=\"0\"/><text x=\"78\" y=\"100\" font-size=\"13\" stroke=\"none\" fill=\"black\">R₁</text><text x=\"158\" y=\"100\" font-size=\"13\" stroke=\"none\" fill=\"black\">R₂</text><text x=\"55\" y=\"158\" font-size=\"13\" stroke=\"none\" fill=\"black\">E r</text><text x=\"160\" y=\"158\" font-size=\"13\" stroke=\"none\" fill=\"black\">S</text><text x=\"110\" y=\"185\" font-size=\"13\" stroke=\"none\" fill=\"black\">甲</text><text x=\"240\" y=\"40\" font-size=\"11\" stroke=\"none\" fill=\"black\">U/V</text><text x=\"238\" y=\"60\" font-size=\"13\" stroke=\"none\" fill=\"black\">18</text><text x=\"238\" y=\"110\" font-size=\"13\" stroke=\"none\" fill=\"black\">12</text><text x=\"258\" y=\"180\" font-size=\"13\" stroke=\"none\" fill=\"black\">2</text><text x=\"320\" y=\"180\" font-size=\"13\" stroke=\"none\" fill=\"black\">8</text><text x=\"318\" y=\"158\" font-size=\"11\" stroke=\"none\" fill=\"black\">I/A</text><text x=\"292\" y=\"185\" font-size=\"13\" stroke=\"none\" fill=\"black\">乙</text></g></svg>",
+   "id": "mock-douyin10-phys-bixiu3-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-douyin10-phys-bixiu3",
+   "province": "全国（期末教学质量检测）",
+   "score": 12,
+   "source": "抖音第十批物理卷（2025—2026学年高二上学期期末教学质量检测，物理必修3）",
+   "stem": "便携式加热垫的简化电路如图甲所示。电路中电源为可充电电池（电动势 $E$、内阻 $r$），加热元件 $R_1=1.5\\ \\Omega$（阻值恒定），滑动变阻器 $R_2$ 用于调节加热功率。闭合开关S，将 $R_2$ 的滑片从最右端滑至最左端，测得电源的路端电压 $U$ 随电流 $I$ 的变化关系如图乙所示。求：（图示数据：图甲 $R_1$、$R_2$ 与电源、开关串联；图乙 $U$-$I$ 图线为斜向下直线，经过 $(2\\ \\text{A},\\ 18\\ \\text{V})$ 与 $(8\\ \\text{A},\\ 12\\ \\text{V})$ 两点）\n（1）电源的电动势 $E$ 和内阻 $r$；\n（2）$R_2$ 的最大阻值 $R_m$；\n（3）$R_2$ 消耗的最大功率 $P_m$。",
+   "subject": "物理",
+   "tags": [
+    "闭合电路欧姆定律",
+    "U-I图像",
+    "最大输出功率",
+    "等效电源"
+   ],
+   "type": "calculation",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$A$ 到 $B$ 为平抛，$B$ 点速度方向与水平方向成 $37^\\circ$：$\\tan37^\\circ=\\dfrac{v_y}{v_A}$，$v_y^2=2gh=36$，$v_y=6\\ \\text{m/s}$，得 $v_A=8\\ \\text{m/s}$。（2）释放点到 $A$：$E_p=\\mu mgL+\\dfrac12mv_A^2=0.75\\times0.05\\times10\\times4+\\dfrac12\\times0.05\\times64=1.5+1.6=3.1\\ \\text{J}$。（3）轨道区域内 $qE=0.375\\ \\text{N}$、$mg=0.5\\ \\text{N}$，等效重力 $F=\\sqrt{(mg)^2+(qE)^2}=0.625\\ \\text{N}=\\dfrac54mg$，方向与竖直方向成 $\\alpha$，$\\tan\\alpha=\\dfrac{qE}{mg}=0.75$，$\\alpha=37^\\circ$。$B$ 点为等效重力场最低点，与 $B$ 对径的 $M$ 点为最高点。情形一：恰好通过 $M$ 点不脱离，$F=m\\dfrac{v_M^2}{R}$，且 $mgh-F\\cdot2R=\\dfrac12mv_M^2-\\dfrac12mv_A^2$，解得 $R=1.6\\ \\text{m}$；情形二：运动到与 $BM$ 垂直的 $N$ 点时速度恰好为零，$mgh-F\\cdot R=0-\\dfrac12mv_A^2$，解得 $R=4\\ \\text{m}$。不脱轨需 $0<R\\le1.6\\ \\text{m}$ 或 $R\\ge4\\ \\text{m}$；$R=2\\ \\text{m}$ 不在此范围，故物块会脱离轨道。原答案一致，复算无误。",
+   "answer": "（1）$v_A=8\\ \\text{m/s}$；（2）$E_p=3.1\\ \\text{J}$；（3）会脱离轨道",
+   "checkpointTags": [
+    "平抛运动的综合计算",
+    "弹性势能与弹力做功",
+    "带电粒子在复合场中的直线与圆周运动",
+    "圆周运动临界问题的一般方法",
+    "功能关系的综合应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M25 105 H150 M150 105 Q185 108 205 140\"/><path d=\"M205 140 A62 62 0 1 0 235 32\"/><line x1=\"235\" y1=\"32\" x2=\"235\" y2=\"155\" stroke-dasharray=\"4\"/><line x1=\"205\" y1=\"140\" x2=\"258\" y2=\"95\" stroke-dasharray=\"4\"/><circle cx=\"150\" cy=\"105\" r=\"4\" fill=\"black\"/><circle cx=\"205\" cy=\"140\" r=\"4\" fill=\"black\"/><path d=\"M45 90 h105 M45 84 v12 M150 84 v12\"/><text x=\"82\" y=\"82\" font-size=\"13\" stroke=\"none\" fill=\"black\">L</text><text x=\"70\" y=\"125\" font-size=\"13\" stroke=\"none\" fill=\"black\">平台</text><text x=\"140\" y=\"98\" font-size=\"13\" stroke=\"none\" fill=\"black\">A</text><text x=\"185\" y=\"158\" font-size=\"13\" stroke=\"none\" fill=\"black\">B</text><text x=\"228\" y=\"168\" font-size=\"13\" stroke=\"none\" fill=\"black\">C</text><text x=\"232\" y=\"24\" font-size=\"13\" stroke=\"none\" fill=\"black\">D</text><text x=\"262\" y=\"92\" font-size=\"13\" stroke=\"none\" fill=\"black\">O</text><text x=\"240\" y=\"130\" font-size=\"13\" stroke=\"none\" fill=\"black\">37°</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><rect width=\"340\" height=\"190\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M25 105 H150 M150 105 Q185 108 205 140\"/><path d=\"M205 140 A62 62 0 1 0 235 32\"/><line x1=\"235\" y1=\"32\" x2=\"235\" y2=\"155\" stroke-dasharray=\"4\"/><line x1=\"205\" y1=\"140\" x2=\"258\" y2=\"95\" stroke-dasharray=\"4\"/><circle cx=\"150\" cy=\"105\" r=\"4\" fill=\"black\"/><circle cx=\"205\" cy=\"140\" r=\"4\" fill=\"black\"/><path d=\"M45 90 h105 M45 84 v12 M150 84 v12\"/><text x=\"82\" y=\"82\" font-size=\"13\" stroke=\"none\" fill=\"black\">L</text><text x=\"70\" y=\"125\" font-size=\"13\" stroke=\"none\" fill=\"black\">平台</text><text x=\"140\" y=\"98\" font-size=\"13\" stroke=\"none\" fill=\"black\">A</text><text x=\"185\" y=\"158\" font-size=\"13\" stroke=\"none\" fill=\"black\">B</text><text x=\"228\" y=\"168\" font-size=\"13\" stroke=\"none\" fill=\"black\">C</text><text x=\"232\" y=\"24\" font-size=\"13\" stroke=\"none\" fill=\"black\">D</text><text x=\"262\" y=\"92\" font-size=\"13\" stroke=\"none\" fill=\"black\">O</text><text x=\"240\" y=\"130\" font-size=\"13\" stroke=\"none\" fill=\"black\">37°</text></g></svg>",
+   "id": "mock-douyin10-phys-bixiu3-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin10-phys-bixiu3",
+   "province": "全国（期末教学质量检测）",
+   "score": 16,
+   "source": "抖音第十批物理卷（2025—2026学年高二上学期期末教学质量检测，物理必修3）",
+   "stem": "如图，粗糙水平绝缘平台左侧通过固定弹射装置锁定一质量 $m=5\\times10^{-2}\\ \\text{kg}$、带电量 $q=+1\\times10^{-6}\\ \\text{C}$ 的物块（可视为质点），平台右侧有一竖直放置的光滑绝缘圆弧轨道，轨道最左端 $B$ 点距平台的高度差为 $h=1.8\\ \\text{m}$，$C$、$D$ 分别是轨道最低点和最高点，圆弧 $BC$ 对应的圆心角 $\\theta=37^\\circ$，轨道处在水平向左的匀强电场中（未画出），电场强度大小 $E=3.75\\times10^5\\ \\text{N/C}$，平台与轨道间的空间无电场。某时刻弹射装置解除锁定，物块从释放点经 $L=4\\ \\text{m}$ 后从平台右端 $A$ 点离开，并恰好沿切线方向进入轨道。已知物块与平台间的动摩擦因数 $\\mu=0.75$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$，$g$ 取 $10\\ \\text{m/s}^2$。求：（图示数据：平台在左，释放点到 $A$ 点距离为 $L$；物块平抛后在 $B$ 点沿切线进入圆弧轨道，$B$ 比平台低 $h$，圆心为 $O$，$OB$ 与竖直方向成 $37^\\circ$，$C$ 为轨道最低点、$D$ 为最高点）\n（1）物块离开 $A$ 点时的速度大小 $v_A$；\n（2）弹射装置锁定时具有的弹性势能 $E_p$；\n（3）若轨道半径 $R=2\\ \\text{m}$，请计算并判断物块在圆弧轨道上运动过程中是否会脱离轨道。",
+   "subject": "物理",
+   "tags": [
+    "平抛运动",
+    "弹性势能",
+    "等效重力",
+    "复合场圆周运动",
+    "脱轨临界"
+   ],
+   "type": "calculation",
+   "year": 2026
+  }
+ ]
+}
