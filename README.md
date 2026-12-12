@@ -4,12 +4,12 @@ iOS 27 HIG / Liquid Glass 规范原生重构：iOS SwiftUI + 安卓 Kotlin/Compo
 
 - `ios/` — iOS SwiftUI 工程（Xcode 16+，iOS 18+，Xcode Cloud / GitHub Actions macOS runner 构建未签名 IPA，SideStore 自签）
 - `android/` — 安卓 Kotlin + Jetpack Compose 工程（GitHub Actions 构建签名 APK）
-- `shared-data/` — 只读复用的真实数据（从 v8 混合版只读拷贝，不改源数据；以下计数为 2026-12-12 v9.46 合入后实测；真题/模拟卷计数随入库变化，以各自 index.json 与 PENDING.md 实测为准，三份 README 口径一致）：
+- `shared-data/` — 只读复用的真实数据（从 v8 混合版只读拷贝，不改源数据；以下计数为 2026-12-12 v9.47 合入后实测；真题/模拟卷计数随入库变化，以各自 index.json 与 PENDING.md 实测为准，三份 README 口径一致）：
   - `review-catalog.json` — 五科复习系统 463 模块 / 2503 考点（物理 150/868、数学 91/463、生物 88/503、化学 70/360、地理 64/309）
   - `review-lessons.json` — 2503 考点五段式全文（核心结论 / 推导过程·理解技巧 / 形象图示 SVG 预渲染 /
     对应例题完整解答+点评 / 易错提醒；另 210 条带本节方程式），键 "<moduleId>-<pointIndex>"。
     来源：五科完整版原始 DATA（lessons）逐字段原样接入；v9.2 Lane E 恢复 v9 导数据时丢掉的字段。
-  - `papers-index.json` — 试卷索引 514 条（309 套试卷 + 205 份答案；分科物理 303、化学 63、数学 62、生物 52、英语 34；其中模拟卷 102 条=97 套试卷+5 份答案，非模拟卷 412 条；12 套真题试卷暂无对应答案文件，见 iOS README）
+  - `papers-index.json` — 试卷索引 519 条（314 套试卷 + 205 份答案；分科物理 305、化学 65、数学 62、生物 53、英语 34；其中模拟卷 107 条=102 套试卷+5 份答案，非模拟卷 412 条；12 套真题试卷暂无对应答案文件，见 iOS README）
   - `papers-structured/` — 已结构化真题 210 套 / 4234 题；目标 211 套，剩余 1 套待结构化（见 `papers-structured/PENDING.md`；App 内未结构化数按 211 目标口径动态计算）
   - `mock-papers/` — 模拟卷 111 套，其中结构化 104 套 / 2124 题（化学 429、物理 427、英语 425、数学 425、生物 418 题），另 7 套仅索引（以 `mock-papers/index.json` totals 实测为准）
   - `formulas.json` — 公式库 140 条
