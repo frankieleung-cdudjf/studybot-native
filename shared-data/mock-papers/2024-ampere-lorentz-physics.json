@@ -1,0 +1,233 @@
+{
+ "answerNote": "公开网页全文答案逐题独立复算双验一致入库7题（补选必二第一章24/182）；图依赖题按题干补绘SVG图示资产（电磁船/导线ab/轨道炮/电流天平/斜面导线/磁流体发电机，字母标注齐全）；跳过明示：第4-7、9-12、14、17、18题选项公式脱落或图示细节无法由文本核实，不编造；原卷90分钟100分。 来源：https://zy.21cnjy.com/27214573",
+ "paper": {
+  "duration": 90,
+  "id": "mock-2024-ampere-lorentz-physics",
+  "province": "全国（单元检测）",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "MN 接负极时海水中电流由 CD 指向 MN，海水受安培力向左，船体受反作用力向右前进，A 正确；改变磁场方向或电流方向可改变推力方向，B 正确；由 F=ILB，控制电流大小可控制推力与航速，C 正确；其原理是安培力与牛顿第三定律，不是电磁感应，D 错误。选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "安培力的大小",
+    "安培力的方向——左手定则",
+    "安培力作用下导体的运动与做功"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><text x=\"30\" y=\"30\" font-size=\"13\" fill=\"#222\" stroke=\"none\">M</text><text x=\"30\" y=\"170\" font-size=\"13\" fill=\"#222\" stroke=\"none\">N</text><text x=\"260\" y=\"30\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><text x=\"260\" y=\"170\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D</text><line x1=\"45\" y1=\"35\" x2=\"45\" y2=\"165\"/><line x1=\"255\" y1=\"35\" x2=\"255\" y2=\"165\"/><text x=\"90\" y=\"60\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"90\" y=\"100\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"90\" y=\"140\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"140\" y=\"60\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"140\" y=\"100\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"140\" y=\"140\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"190\" y=\"60\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"190\" y=\"100\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"190\" y=\"140\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"110\" y=\"190\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B 垂直纸面向里，海水在 MN、CD 间</text><line x1=\"200\" y1=\"100\" x2=\"120\" y2=\"100\"/><path d=\"M120 100 l12 -5 v10 z\" fill=\"#222\"/></svg>",
+   "id": "MOCK-2024-AMPERE-LORENTZ-PHYSICS-01",
+   "no": 1,
+   "options": [
+    "A. 要使船前进，图中 MN 应接直流电源的负极",
+    "B. 改变超导线圈中的电流方向或电极的正负，可控制船前进或倒退",
+    "C. 控制超导线圈中的电流大小和电极间的电流大小，就可以控制船航行的速度大小",
+    "D. 该超导电磁船应用的是电磁感应原理"
+   ],
+   "paperId": "mock-2024-ampere-lorentz-physics",
+   "province": "全国（单元检测）",
+   "score": 3,
+   "source": "单元检测卷(一) 安培力与洛伦兹力（21世纪教育网公开全文）第1题",
+   "stem": "超导电磁船是一种不需要螺旋桨推进的低噪音新型船，如图是电磁船的简化原理图，MN 和 CD 是与电源相连的两个电极，MN 与 CD 之间部分区域有垂直于纸面向里的匀强磁场（磁场由超导线圈产生，其独立电路部分未画出），通电的海水会受到安培力的作用，船体就在海水的反作用力推动下向前运动。下列说法错误的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "安培力应用",
+    "左手定则",
+    "电磁船",
+    "牛顿第三定律",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "电荷运动方向与磁场平行时不受洛伦兹力，A 错误；运动方向与磁场方向可成任意角度，B 错误；洛伦兹力始终与速度垂直、不做功，C 错误；v=0 时 f=qvB=0，D 正确。选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "洛伦兹力的大小",
+    "洛伦兹力不做功",
+    "洛伦兹力公式的适用条件与估算"
+   ],
+   "id": "MOCK-2024-AMPERE-LORENTZ-PHYSICS-02",
+   "no": 2,
+   "options": [
+    "A. 运动电荷在某点不受洛伦兹力作用，这点的磁感应强度必为零",
+    "B. 电荷的运动方向、磁感应强度方向和电荷所受洛伦兹力的方向一定互相垂直",
+    "C. 电子射线由于受到垂直于它的磁场作用而偏转，这是洛伦兹力对电子做功的结果",
+    "D. 电荷与磁场没有相对运动，电荷就一定不受磁场的作用力"
+   ],
+   "paperId": "mock-2024-ampere-lorentz-physics",
+   "province": "全国（单元检测）",
+   "score": 3,
+   "source": "单元检测卷(一) 安培力与洛伦兹力（21世纪教育网公开全文）第2题",
+   "stem": "关于运动电荷和磁场的说法中，正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "洛伦兹力",
+    "不做功",
+    "平行不受力",
+    "概念辨析",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "I=q/t=nqvS，A 正确；安培力方向用左手定则判断，B 错误；导线内电荷总数为 nLS，安培力 F=nLSqvB=ILB，C 错误；洛伦兹力反向则安培力随之反向，D 错误。选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "洛伦兹力与安培力的关系",
+    "安培力的大小",
+    "安培力的方向——左手定则"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><text x=\"40\" y=\"60\" font-size=\"13\" fill=\"#222\" stroke=\"none\">a</text><text x=\"260\" y=\"60\" font-size=\"13\" fill=\"#222\" stroke=\"none\">b</text><line x1=\"55\" y1=\"55\" x2=\"255\" y2=\"55\"/><path d=\"M160 55 l-12 -5 v10 z\" fill=\"#222\"/><text x=\"80\" y=\"100\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"80\" y=\"140\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"130\" y=\"100\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"130\" y=\"140\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"100\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"140\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"230\" y=\"100\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"230\" y=\"140\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"70\" y=\"185\" font-size=\"13\" fill=\"#222\" stroke=\"none\">导线 ab，电流向右，B 垂直纸面向里</text></svg>",
+   "id": "MOCK-2024-AMPERE-LORENTZ-PHYSICS-03",
+   "no": 3,
+   "options": [
+    "A. 由题目已知条件可以算得通过导线的电流为 I=nqvS",
+    "B. 题中导线受到的安培力的方向可用安培定则判断",
+    "C. 每个粒子所受的洛伦兹力为 f=qvB，通电导线所受的安培力为 F=nqvB",
+    "D. 改变适当的条件，有可能使图中带电粒子受到的洛伦兹力方向反向，而导线受到的安培力方向保持不变"
+   ],
+   "paperId": "mock-2024-ampere-lorentz-physics",
+   "province": "全国（单元检测）",
+   "score": 3,
+   "source": "单元检测卷(一) 安培力与洛伦兹力（21世纪教育网公开全文）第3题",
+   "stem": "导线中带电粒子的定向运动形成了电流，带电粒子定向运动时所受洛伦兹力的矢量和，在宏观上表现为导线所受的安培力。如图所示，设导线 ab 中自由电荷定向运动的速度都是 v，单位体积内的自由电荷数为 n，每个自由电荷的电荷量为 q，导线的长度为 L、横截面积为 S，磁感应强度大小为 B、方向垂直纸面向里，则下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "安培力微观解释",
+    "电流微观表达式",
+    "左手定则",
+    "洛伦兹力求和",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "由牛顿第二定律 F−mgsinθ=ma，安培力做功 W=FL=maL+mgLsinθ，A 正确；I²R 是焦耳热功率量纲且不等于安培力做功，B 错误；F 恒定、v 增大，功率 P=Fv 一直增大，C、D 错误。选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "安培力作用下导体的运动与做功",
+    "安培力的大小"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"70\" y1=\"170\" x2=\"230\" y2=\"60\"/><line x1=\"110\" y1=\"185\" x2=\"270\" y2=\"75\"/><rect x=\"150\" y=\"105\" width=\"34\" height=\"34\" transform=\"rotate(-34 167 122)\"/><text x=\"120\" y=\"60\" font-size=\"13\" fill=\"#222\" stroke=\"none\">导轨长 L，间距 d，与水平面夹角 θ</text><text x=\"200\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">弹丸 m</text><text x=\"60\" y=\"195\" font-size=\"13\" fill=\"#222\" stroke=\"none\">恒流电源 I</text></svg>",
+   "id": "MOCK-2024-AMPERE-LORENTZ-PHYSICS-04",
+   "no": 4,
+   "options": [
+    "A. 将弹丸弹出过程中，安培力做的功为 maL+mgLsinθ",
+    "B. 将弹丸弹出过程中，安培力做的功为 I²R",
+    "C. 将弹丸弹出过程中，安培力的功率先增大后减小",
+    "D. 将弹丸弹出过程中，安培力的功率不变"
+   ],
+   "paperId": "mock-2024-ampere-lorentz-physics",
+   "province": "全国（单元检测）",
+   "score": 3,
+   "source": "单元检测卷(一) 安培力与洛伦兹力（21世纪教育网公开全文）第8题",
+   "stem": "某电磁轨道炮的简化模型如图所示，两圆柱形固定导轨相互平行，其对称轴所在平面与水平面的夹角为 θ，两导轨长为 L，间距为 d，一质量为 m 的金属弹丸置于两导轨间，弹丸直径为 d，电阻为 R，与导轨接触良好且不计摩擦阻力，导轨下端连接理想恒流电源，电流大小恒为 I，弹丸在安培力作用下从导轨底端由静止开始做匀加速运动，加速度大小为 a。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "安培力做功",
+    "电磁轨道炮",
+    "牛顿第二定律",
+    "功率变化",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "设左、右砝码质量为 m₁、m₂，线圈质量 m₀。电流正向时 m₁g=(m₀+m₂)g−nILB；反向后 (m₁+m)g=(m₀+m₂)g+nILB。两式相减得 mg=2nILB，B=mg/(2nIL)。代入数据 B=(0.01×10)/(2×5×0.1×0.1)=1 T。",
+   "answer": "(1) mg/(2nIL)；(2) 1",
+   "checkpointTags": [
+    "安培力作用下导体的平衡问题",
+    "安培力的大小"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"40\" y1=\"50\" x2=\"280\" y2=\"50\"/><path d=\"M160 50 L140 110 L180 110 Z\"/><line x1=\"70\" y1=\"50\" x2=\"70\" y2=\"95\"/><rect x=\"45\" y=\"95\" width=\"50\" height=\"14\"/><line x1=\"250\" y1=\"50\" x2=\"250\" y2=\"85\"/><rect x=\"220\" y=\"85\" width=\"60\" height=\"45\"/><text x=\"35\" y=\"130\" font-size=\"13\" fill=\"#222\" stroke=\"none\">左盘砝码</text><text x=\"205\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">矩形线圈 n 匝</text><text x=\"215\" y=\"170\" font-size=\"13\" fill=\"#222\" stroke=\"none\">bc 边长 L 在磁场中</text></svg>",
+   "id": "MOCK-2024-AMPERE-LORENTZ-PHYSICS-05",
+   "no": 5,
+   "options": [],
+   "paperId": "mock-2024-ampere-lorentz-physics",
+   "province": "全国（单元检测）",
+   "score": 6,
+   "source": "单元检测卷(一) 安培力与洛伦兹力（21世纪教育网公开全文）第13题",
+   "stem": "如图所示，利用电流天平可以测量匀强磁场的磁感应强度，电流天平的右臂挂着矩形线圈，匝数为 n，线圈的水平边长为 L，bc 边处于匀强磁场内，磁感应强度 B 的方向与线圈平面垂直，当线圈中通过电流 I 时，调节砝码使两臂达到平衡，然后使电流反向，大小不变，这时需要在左盘中增加质量为 m 的砝码，才能使两臂达到新的平衡。(1) 用已知量和可测量 n、m、L、I 计算 B 的表达式为________；(2) 当 n=5，L=10 cm，I=0.1 A，m=10 g 时，磁感应强度的大小为 B=________T。（g 取 10 m/s²）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "电流天平",
+    "安培力平衡",
+    "测磁感应强度",
+    "反向电流",
+    "填空题"
+   ],
+   "type": "填空",
+   "year": 2024
+  },
+  {
+   "analysis": "PQ 受重力、斜面支持力与水平方向安培力 F=ILB。沿斜面方向平衡：ILBcosθ=Gsinθ，得 G=ILBcosθ/sinθ=(5×0.2×0.6×0.8)/0.6=0.8 N。",
+   "answer": "0.8 N",
+   "checkpointTags": [
+    "安培力作用下导体的平衡问题",
+    "安培力的大小",
+    "安培力与电流方向、磁场方向的空间关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M40 170 L260 45 L260 170 Z\"/><line x1=\"105\" y1=\"112\" x2=\"205\" y2=\"112\"/><text x=\"140\" y=\"100\" font-size=\"13\" fill=\"#222\" stroke=\"none\">P        Q</text><text x=\"45\" y=\"190\" font-size=\"13\" fill=\"#222\" stroke=\"none\">光滑斜面 θ=37°，PQ 水平放置，B 竖直向上</text><line x1=\"155\" y1=\"150\" x2=\"155\" y2=\"115\"/><path d=\"M155 112 l-5 12 h10 z\" fill=\"#222\"/><text x=\"162\" y=\"140\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text></svg>",
+   "id": "MOCK-2024-AMPERE-LORENTZ-PHYSICS-06",
+   "no": 6,
+   "options": [],
+   "paperId": "mock-2024-ampere-lorentz-physics",
+   "province": "全国（单元检测）",
+   "score": 6,
+   "source": "单元检测卷(一) 安培力与洛伦兹力（21世纪教育网公开全文）第15题",
+   "stem": "如图所示，在倾角为 θ=37° 的光滑斜面上水平放置一根长为 L=0.2 m 的直导线 PQ，两端以很软的轻质导线通入 I=5 A 的电流。将整个装置放入一个竖直向上的 B=0.6 T 的匀强磁场中时，PQ 恰好平衡，求导线 PQ 的重力大小。（sin37°=0.6，cos37°=0.8）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "安培力平衡",
+    "斜面导线",
+    "受力分析",
+    "竖直磁场",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2024
+  },
+  {
+   "analysis": "(1) 由左手定则正离子向 B 板偏转、负离子向 A 板偏转，A 板电势低；稳定时 qvB=qE/d，得 E=Bvd。(2) 气体内阻 r=ρd/(Lh)，由闭合电路欧姆定律 U=ER/(R+r)=BvdR/[R+ρd/(Lh)]。(3) 开关断开时电容器电压等于电动势，Q=CE=CBvd。",
+   "answer": "(1) 低，Bvd；(2) U=BvdR/[R+ρd/(Lh)]；(3) Q=CBvd",
+   "checkpointTags": [
+    "磁流体发电机",
+    "洛伦兹力的方向",
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"70\" y=\"55\" width=\"180\" height=\"80\"/><line x1=\"70\" y1=\"55\" x2=\"250\" y2=\"55\"/><line x1=\"70\" y1=\"135\" x2=\"250\" y2=\"135\"/><text x=\"150\" y=\"45\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A 板</text><text x=\"150\" y=\"160\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B 板</text><text x=\"255\" y=\"100\" font-size=\"13\" fill=\"#222\" stroke=\"none\">v →</text><text x=\"100\" y=\"85\" font-size=\"15\" fill=\"#222\" stroke=\"none\">×</text><text x=\"100\" y=\"115\" font-size=\"15\" fill=\"#222\" stroke=\"none\">×</text><text x=\"150\" y=\"85\" font-size=\"15\" fill=\"#222\" stroke=\"none\">×</text><text x=\"150\" y=\"115\" font-size=\"15\" fill=\"#222\" stroke=\"none\">×</text><text x=\"200\" y=\"85\" font-size=\"15\" fill=\"#222\" stroke=\"none\">×</text><text x=\"200\" y=\"115\" font-size=\"15\" fill=\"#222\" stroke=\"none\">×</text><text x=\"60\" y=\"190\" font-size=\"13\" fill=\"#222\" stroke=\"none\">板长 L、宽 h、间距 d，电离气体向右喷入</text></svg>",
+   "id": "MOCK-2024-AMPERE-LORENTZ-PHYSICS-07",
+   "no": 7,
+   "options": [],
+   "paperId": "mock-2024-ampere-lorentz-physics",
+   "province": "全国（单元检测）",
+   "score": 12,
+   "source": "单元检测卷(一) 安培力与洛伦兹力（21世纪教育网公开全文）第16题",
+   "stem": "如图是磁流体发电机的装置，A、B 组成一对长为 L、宽为 h 的平行电极，两板间距为 d，内有磁感应强度为 B 的匀强磁场。发电通道内有电阻率为 ρ 的电离气体（含有正、负离子）持续垂直喷入磁场，负载电阻的阻值为 R，电离气体沿导管高速向右流动，运动的电离气体受到磁场作用，产生了电动势，电离气体以不变的流速 v 通过发电通道。电容器的电容为 C，不计电离气体所受的摩擦阻力。(1) A 板的电势比 B 板________（填“高”或“低”），发电机的电动势 E=________；(2) 开关闭合，当发电机稳定发电时，求 A、B 两端的电压 U；(3) 开关断开，求稳定后电容器所带的电荷量 Q。",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "磁流体发电机",
+    "洛伦兹力偏转",
+    "等效电源",
+    "闭合电路",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2024
+  }
+ ]
+}
