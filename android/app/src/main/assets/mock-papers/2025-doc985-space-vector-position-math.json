@@ -1,0 +1,195 @@
+{
+ "answerNote": "DOC985公开预览解析版，逐题独立复算与官方答案对照双验一致后入库6题（第3、4、5、6、8、9题，补选择性必修第一册第一章空间向量；向量法只用坐标运算与数量积）；跳过明示：第1、2、7、10题向量坐标公式脱落，第11题起预览截断，均无法完整核实不编造；总分100、时长60分钟、每题5分均为同步练习推定明示。 来源：https://www.doc985.com/doc/276315.html",
+ "paper": {
+  "duration": 60,
+  "id": "mock-2025-doc985-space-vector-position-math",
+  "province": "全国（同步练习）",
+  "subject": "数学",
+  "totalScore": 100,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "AB＝(－2，－2，2)，CD＝(1，1，－1)，有AB＝－2CD，两直线方向向量共线；又C不在直线AB上（若在，则AC与AB共线，而AC＝(2，－2，1)与AB不成比例），故AB与CD平行。选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "空间向量的坐标运算",
+    "用向量证明线线、线面、面面平行",
+    "方向向量与法向量"
+   ],
+   "id": "MOCK-2025-DOC985-SPACE-VECTOR-POSITION-MATH-03",
+   "no": 3,
+   "options": [
+    "A. 平行",
+    "B. 垂直",
+    "C. 相交但不垂直",
+    "D. 无法确定"
+   ],
+   "paperId": "mock-2025-doc985-space-vector-position-math",
+   "province": "全国（同步练习）",
+   "score": 5,
+   "source": "高中数学选修1新教材精创1.4.1用空间向量研究直线、平面的位置关系（2）A基础练（解析版）（DOC985公开预览）第3题",
+   "stem": "（2020甘肃武威一中高二期末）空间直角坐标系中A(1，2，3)，B(－1，0，5)，C(3，0，4)，D(4，1，3)，则直线AB与CD的位置关系是（　）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "方向向量",
+    "共线向量",
+    "线线平行",
+    "坐标运算"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "以D为原点、DA、DC、DD₁所在直线为x、y、z轴建系，设棱长为1，则E(1/3，0，1/3)、F(2/3，1/3，0)，EF＝(1/3，1/3，－1/3)。DA₁＝(1，0，1)，EF·DA₁＝0；AC＝(－1，1，0)，EF·AC＝0，故EF⊥A₁D且EF⊥AC。又BD₁＝(－1，－1，1)＝－3EF，EF与BD₁平行，C、D错误。选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "空间向量的数量积",
+    "数量积的坐标表示与夹角、距离",
+    "用向量证明线线、线面、面面垂直"
+   ],
+   "id": "MOCK-2025-DOC985-SPACE-VECTOR-POSITION-MATH-04",
+   "no": 4,
+   "options": [
+    "A. EF至多与A₁D、AC之一垂直",
+    "B. EF⊥A₁D，EF⊥AC",
+    "C. EF与BD₁相交",
+    "D. EF与BD₁异面"
+   ],
+   "paperId": "mock-2025-doc985-space-vector-position-math",
+   "province": "全国（同步练习）",
+   "score": 5,
+   "source": "高中数学选修1新教材精创1.4.1用空间向量研究直线、平面的位置关系（2）A基础练（解析版）（DOC985公开预览）第4题",
+   "stem": "在正方体ABCD－A₁B₁C₁D₁中，点E、F分别在A₁D、AC上，且A₁E＝(2/3)A₁D，AF＝(1/3)AC，则（　）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "建系",
+    "数量积",
+    "线线垂直",
+    "正方体"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "两平面平行（垂直）等价于其法向量平行（垂直），A、B正确；v∥n₁等价于l⊥α，C错误；v⊥n₁等价于l∥α或l在α内，D错误。选AB。",
+   "answer": "AB",
+   "checkpointTags": [
+    "方向向量与法向量",
+    "用向量证明线线、线面、面面平行",
+    "用向量证明线线、线面、面面垂直"
+   ],
+   "id": "MOCK-2025-DOC985-SPACE-VECTOR-POSITION-MATH-05",
+   "no": 5,
+   "options": [
+    "A. n₁∥n₂⇔α∥β",
+    "B. n₁⊥n₂⇔α⊥β",
+    "C. v∥n₁⇔l∥α",
+    "D. v⊥n₁⇔l⊥α"
+   ],
+   "paperId": "mock-2025-doc985-space-vector-position-math",
+   "province": "全国（同步练习）",
+   "score": 5,
+   "source": "高中数学选修1新教材精创1.4.1用空间向量研究直线、平面的位置关系（2）A基础练（解析版）（DOC985公开预览）第5题",
+   "stem": "已知v为直线l的方向向量，n₁、n₂分别为平面α、β的法向量（α、β不重合），那么下列说法中正确的有（　）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "法向量",
+    "方向向量",
+    "面面平行",
+    "面面垂直"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "PA⊥平面ABCD，故PA·AB＝0、PA·CD＝0，A、D成立；菱形对角线AC⊥BD，又BD⊥PA，AC与PA相交，故BD⊥平面PAC，从而PC·BD＝0，B成立；PC·AB＝(PA＋AC)·AB＝AC·AB，一般不为0，C不一定成立。选ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "方向向量与法向量",
+    "空间向量的数量积",
+    "用向量证明线线、线面、面面垂直"
+   ],
+   "id": "MOCK-2025-DOC985-SPACE-VECTOR-POSITION-MATH-06",
+   "no": 6,
+   "options": [
+    "A. PA·AB＝0",
+    "B. PC·BD＝0",
+    "C. PC·AB＝0",
+    "D. PA·CD＝0"
+   ],
+   "paperId": "mock-2025-doc985-space-vector-position-math",
+   "province": "全国（同步练习）",
+   "score": 5,
+   "source": "高中数学选修1新教材精创1.4.1用空间向量研究直线、平面的位置关系（2）A基础练（解析版）（DOC985公开预览）第6题",
+   "stem": "（2020全国高二课时练习）在菱形ABCD中，若PA是平面ABCD的法向量，则以下等式中一定成立的是（　）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "法向量",
+    "数量积为零",
+    "菱形",
+    "线面垂直"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "AB＝(－1，－1，－1)，AC＝(2，0，1)，PA＝(－x，1，－z)。PA⊥平面ABC等价于PA·AB＝0且PA·AC＝0，即x－1＋z＝0、－2x－z＝0，解得x＝－1、z＝2，故P(－1，0，2)。",
+   "answer": "(-1,0,2)",
+   "checkpointTags": [
+    "空间向量的坐标运算",
+    "用向量证明线线、线面、面面垂直",
+    "法向量的求法"
+   ],
+   "id": "MOCK-2025-DOC985-SPACE-VECTOR-POSITION-MATH-08",
+   "no": 8,
+   "options": [],
+   "paperId": "mock-2025-doc985-space-vector-position-math",
+   "province": "全国（同步练习）",
+   "score": 5,
+   "source": "高中数学选修1新教材精创1.4.1用空间向量研究直线、平面的位置关系（2）A基础练（解析版）（DOC985公开预览）第8题",
+   "stem": "已知A(0，1，0)，B(－1，0，－1)，C(2，1，1)，点P(x，0，z)，若PA⊥平面ABC，则点P的坐标为________。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "线面垂直",
+    "数量积",
+    "坐标运算",
+    "方程组"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "以A为原点、AB、AD、AP所在直线为x、y、z轴建系，设Q(1，x，0)、P(0，0，z)，则PQ＝(1，x，－z)，QD＝(－1，a－x，0)。PQ⊥QD即PQ·QD＝－1＋x(a－x)＝0，整理得x²－ax＋1＝0。Q只有一个等价于该方程有重根，判别式a²－4＝0，结合a＞0得a＝2。",
+   "answer": "2",
+   "checkpointTags": [
+    "空间向量的坐标运算",
+    "数量积的坐标表示与夹角、距离",
+    "用向量证明线线、线面、面面垂直"
+   ],
+   "id": "MOCK-2025-DOC985-SPACE-VECTOR-POSITION-MATH-09",
+   "no": 9,
+   "options": [],
+   "paperId": "mock-2025-doc985-space-vector-position-math",
+   "province": "全国（同步练习）",
+   "score": 5,
+   "source": "高中数学选修1新教材精创1.4.1用空间向量研究直线、平面的位置关系（2）A基础练（解析版）（DOC985公开预览）第9题",
+   "stem": "已知矩形ABCD，AB＝1，BC＝a（a＞0），PA⊥平面ABCD，若在BC上只有一个点Q满足PQ⊥QD，则a的值等于________。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "建系",
+    "数量积",
+    "线线垂直",
+    "判别式"
+   ],
+   "type": "填空",
+   "year": 2025
+  }
+ ]
+}
