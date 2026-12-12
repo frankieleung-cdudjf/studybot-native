@@ -1,0 +1,188 @@
+{
+ "answerNote": "公开免费源专项(补选必三第三章70/211,全科最缺):公开全文例题共6题,逐题独立复算与原答案一致入库,图依赖题重绘SVG;散点图类型例题因原图四幅拓扑仅文字说明跳过明示。总分51、时长60分钟为专项推定明示。来源:多练网公开全文《第38章·成对数据的统计分析》https://www.iduolian.com/hs-math/45-paired-data/",
+ "paper": {
+  "duration": 60,
+  "id": "mock-2026-paired-correlation-regression-math",
+  "province": "全国（专项练习）",
+  "subject": "数学",
+  "totalScore": 51,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "x的平均数为3,y的平均数为5。离差乘积之和为6+2+0+1+10=19,x离差平方和为10,y离差平方和为40,故r=19/√(10·40)=19/20=0.95,接近1,正相关且线性相关很强。与原答案一致。",
+   "answer": "r=0.95,正相关且线性相关很强",
+   "checkpointTags": [
+    "样本相关系数",
+    "相关系数的意义与相关性强弱判断",
+    "成对数据与散点图"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M55 185 H325 M55 185 V30\"/><path d=\"M70 168 L310 48\" stroke=\"#c0392b\" stroke-dasharray=\"6 4\"/><g fill=\"#2471a3\" stroke=\"none\"><circle cx=\"95\" cy=\"158\" r=\"5\"/><circle cx=\"145\" cy=\"142\" r=\"5\"/><circle cx=\"195\" cy=\"126\" r=\"5\"/><circle cx=\"245\" cy=\"94\" r=\"5\"/><circle cx=\"295\" cy=\"46\" r=\"5\"/></g><g fill=\"#222\" stroke=\"none\"><text x=\"318\" y=\"205\">x</text><text x=\"38\" y=\"34\">y</text><text x=\"88\" y=\"205\">1</text><text x=\"188\" y=\"205\">3</text><text x=\"288\" y=\"205\">5</text><text x=\"105\" y=\"212\">广告费x与销售额增加量y散点</text></g></svg>",
+   "id": "MOCK-2026-PAIRED-CORRELATION-REGRESSION-MATH-01",
+   "no": 1,
+   "options": [],
+   "paperId": "mock-2026-paired-correlation-regression-math",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "多练网公开全文《第38章·成对数据的统计分析》https://www.iduolian.com/hs-math/45-paired-data/ 38.2例2",
+   "stem": "如图,某商店5个月的广告费x(万元)与销售额增加量y(万元)数据为:x依次取1、2、3、4、5,y依次取2、3、4、6、10。求样本相关系数r,并判断线性相关的强弱。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第三章 成对数据的统计分析",
+    "成对数据",
+    "相关系数计算",
+    "正相关",
+    "解答题",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "换单位是正数倍线性变换,r不变,A正确;y作负系数线性变换,r变号而绝对值不变,B正确;(3,5)为样本中心,加入后各和式不变,r不变,C错误;比较强弱看绝对值,0.97>0.95,D错误。选AB,与原答案一致。",
+   "answer": "AB",
+   "checkpointTags": [
+    "样本相关系数",
+    "相关系数的意义与相关性强弱判断"
+   ],
+   "id": "MOCK-2026-PAIRED-CORRELATION-REGRESSION-MATH-02",
+   "no": 2,
+   "options": [
+    "A. 把广告费单位由万元改成元,r不变",
+    "B. 令y'=-2y+3,则x与y'的样本相关系数为-0.95",
+    "C. 增加一个样本点(3,5)后,r变大",
+    "D. 另一组数据相关系数为-0.97,它的线性相关比本组弱"
+   ],
+   "paperId": "mock-2026-paired-correlation-regression-math",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "多练网公开全文《第38章·成对数据的统计分析》https://www.iduolian.com/hs-math/45-paired-data/ 38.2例3",
+   "stem": "(多选)沿用上题数据,其样本相关系数r=0.95。下列说法正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第三章 成对数据的统计分析",
+    "成对数据",
+    "相关系数性质",
+    "线性变换",
+    "多选题",
+    "考点匹配"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "x平均数为3,y平均数为6。回归系数估计值=(107-5·3·6)/(55-5·9)=17/10=1.7,截距估计值=6-1.7·3=0.9,方程为y的估计值=1.7x+0.9。2026年x=6,估计值=11.1,即预计约11.1千个。与原答案一致。",
+   "answer": "y的估计值=1.7x+0.9;2026年预计约11.1千个",
+   "checkpointTags": [
+    "一元线性回归模型与经验回归方程",
+    "最小二乘法与回归系数的求法",
+    "利用回归方程进行预测"
+   ],
+   "id": "MOCK-2026-PAIRED-CORRELATION-REGRESSION-MATH-03",
+   "no": 3,
+   "options": [],
+   "paperId": "mock-2026-paired-correlation-regression-math",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "多练网公开全文《第38章·成对数据的统计分析》https://www.iduolian.com/hs-math/45-paired-data/ 38.3例1",
+   "stem": "某市2021年到2025年新能源汽车充电桩数量y(千个)依次为3、4、6、7、10,年份代码x依次取1、2、3、4、5。已知各x与y乘积之和为107,各x平方之和为55。求y关于x的经验回归方程,并预测2026年的充电桩数量。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第三章 成对数据的统计分析",
+    "成对数据",
+    "经验回归方程",
+    "预测",
+    "解答题",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "x平均数为4,经验回归直线过样本中心,故y平均数=2·4+1=9。于是4+6+m+10+16=45,m=9。与原答案一致。",
+   "answer": "9",
+   "checkpointTags": [
+    "一元线性回归模型与经验回归方程",
+    "最小二乘法与回归系数的求法",
+    "利用回归方程进行预测"
+   ],
+   "id": "MOCK-2026-PAIRED-CORRELATION-REGRESSION-MATH-04",
+   "no": 4,
+   "options": [],
+   "paperId": "mock-2026-paired-correlation-regression-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "多练网公开全文《第38章·成对数据的统计分析》https://www.iduolian.com/hs-math/45-paired-data/ 38.3例2",
+   "stem": "某种商品价格指数x依次为1、3、4、5、7,销量指数y依次为4、6、m、10、16,其中m被污损。已知y关于x的经验回归方程为y的估计值=2x+1,则m=________。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第三章 成对数据的统计分析",
+    "成对数据",
+    "样本中心",
+    "回归直线",
+    "填空题",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "由离差和19与10得斜率估计值1.9,截距估计值=5-1.9·3=-0.7。预测值依次1.2、3.1、5.0、6.9、8.8,残差为观测值减预测值,依次0.8、-0.1、-1.0、-0.9、1.2。残差平方和3.9,y离差平方和40,R²=1-3.9/40=0.9025。模型②的R²约为1-0.87/40=0.978,更大,拟合更好。与原答案一致。",
+   "answer": "(1)y的估计值=1.9x-0.7,残差依次0.8、-0.1、-1.0、-0.9、1.2;(2)R²=0.9025;(3)模型②更好",
+   "checkpointTags": [
+    "一元线性回归模型与经验回归方程",
+    "最小二乘法与回归系数的求法",
+    "利用回归方程进行预测",
+    "残差与决定系数 R²"
+   ],
+   "id": "MOCK-2026-PAIRED-CORRELATION-REGRESSION-MATH-05",
+   "no": 5,
+   "options": [],
+   "paperId": "mock-2026-paired-correlation-regression-math",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "多练网公开全文《第38章·成对数据的统计分析》https://www.iduolian.com/hs-math/45-paired-data/ 38.3例3",
+   "stem": "对数据x:1、2、3、4、5,y:2、3、4、6、10建立线性回归模型①。(1)求模型①的经验回归方程与各点残差;(2)求模型①的决定系数R²;(3)另一模型②的残差平方和约为0.87,哪个模型拟合效果更好?",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第三章 成对数据的统计分析",
+    "成对数据",
+    "残差",
+    "决定系数",
+    "模型比较",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "取对数得z=dx+ln c。x平均数3,z平均数2.0,x离差平方和10,故d估计值=5.0/10=0.5,ln c估计值=2.0-0.5·3=0.5,z的估计值=0.5x+0.5。换回得y的估计值=e的(0.5x+0.5)次方。x=6时为e的3.5次方,约33.1百个。与原答案一致。",
+   "answer": "y的估计值=e的(0.5x+0.5)次方;x=6时预计约33.1百个,即约3310个",
+   "checkpointTags": [
+    "一元线性回归模型与经验回归方程",
+    "最小二乘法与回归系数的求法",
+    "利用回归方程进行预测",
+    "非线性回归的转化处理初步"
+   ],
+   "id": "MOCK-2026-PAIRED-CORRELATION-REGRESSION-MATH-06",
+   "no": 6,
+   "options": [],
+   "paperId": "mock-2026-paired-correlation-regression-math",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "多练网公开全文《第38章·成对数据的统计分析》https://www.iduolian.com/hs-math/45-paired-data/ 38.3例4",
+   "stem": "某种细菌培养x小时后的数量y(百个):x依次1、2、3、4、5,y依次2.5、5.0、8.2、11.0、20.1。用y=c·e的dx次方拟合,令z=ln y,z依次约为0.9、1.6、2.1、2.4、3.0,已算得x与z离差乘积之和为5.0。求y关于x的经验回归方程,并预测x=6时的数量(e的3.5次方约为33.1)。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第三章 成对数据的统计分析",
+    "成对数据",
+    "非线性回归",
+    "换元",
+    "指数模型",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

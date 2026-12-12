@@ -1,0 +1,189 @@
+{
+ "answerNote": "公开免费源专项(补第十二章56/272):公开全文例题共6题,逐题独立复算与原答案一致入库,图依赖题重绘SVG;DOC985预览题因公式与图数据截断跳过明示。总分55、时长60分钟为专项推定明示。来源:多练网公开全文《第18章·闭合电路欧姆定律》https://www.iduolian.com/hs-physics/21-closed-circuits/",
+ "paper": {
+  "duration": 60,
+  "id": "mock-2026-closed-circuit-physics",
+  "province": "全国（专项练习）",
+  "subject": "物理",
+  "totalScore": 55,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "由E=W非/q,q=1C时非静电力做功数值等于E,B正确。接通电路时电压表测路端电压,小于E,A错误;电动势由电源本身决定,C错误;两者做功来源与能量转化方向不同,D错误。选B,与原答案一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "电动势的物理意义与定义式 E=W非/q",
+    "电动势与电压的区别"
+   ],
+   "id": "MOCK-2026-CLOSED-CIRCUIT-PHYSICS-01",
+   "no": 1,
+   "options": [
+    "A. 电源的电动势就是接在电源两极间的电压表的示数",
+    "B. 电动势越大的电源,非静电力把1C正电荷从负极移到正极做的功越多",
+    "C. 外电路的电阻越大,电源的电动势越大",
+    "D. 电动势和电压的单位都是伏特,所以它们是同一个物理量"
+   ],
+   "paperId": "mock-2026-closed-circuit-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "多练网公开全文《第18章·闭合电路欧姆定律》https://www.iduolian.com/hs-physics/21-closed-circuits/ 18.2例1",
+   "stem": "关于电源电动势的物理意义与它和两极电压的区别,下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "闭合电路欧姆定律",
+    "电动势",
+    "概念辨析",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)电荷量q=4000×10⁻³A×3600s=1.44×10⁴C,储存电能W=Eq=3.7×1.44×10⁴J,约5.3×10⁴J。(2)t=q/I=4000mA·h/20mA=200h。与原答案一致。",
+   "answer": "(1)约5.3×10⁴J;(2)200h",
+   "checkpointTags": [
+    "电动势的物理意义与定义式 E=W非/q",
+    "电动势与电压的区别",
+    "电源总功率 P总=EI"
+   ],
+   "id": "MOCK-2026-CLOSED-CIRCUIT-PHYSICS-02",
+   "no": 2,
+   "options": [],
+   "paperId": "mock-2026-closed-circuit-physics",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "多练网公开全文《第18章·闭合电路欧姆定律》https://www.iduolian.com/hs-physics/21-closed-circuits/ 18.2例2",
+   "stem": "某手机电池标有3.7V、4000mA·h。(1)这块电池充满后储存多少电能?(2)手机待机平均电流为20mA,充满一次能待机多长时间?",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "闭合电路欧姆定律",
+    "电池容量",
+    "电能",
+    "解答题",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "外电阻R=3×6/(3+6)Ω=2Ω,干路电流I=E/(R+r)=6/3A=2A,路端电压U=E-Ir=4V。支路电流I1=U/R1=4/3A约1.33A,I2=U/R2=2/3A约0.67A,两者和为2A。与原答案一致。",
+   "answer": "干路电流2A,路端电压4V,通过R1电流约1.33A、R2约0.67A",
+   "checkpointTags": [
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导",
+    "路端电压 U=E−Ir 与外电阻的函数关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"70\" y=\"45\" width=\"230\" height=\"130\"/><path d=\"M70 110 H300\" stroke=\"#2471a3\"/><g fill=\"#fff\"><rect x=\"150\" y=\"32\" width=\"60\" height=\"26\"/><rect x=\"150\" y=\"97\" width=\"60\" height=\"26\"/><rect x=\"150\" y=\"162\" width=\"60\" height=\"26\"/></g><g fill=\"#222\" stroke=\"none\"><text x=\"160\" y=\"50\">R1=3Ω</text><text x=\"160\" y=\"115\">R2=6Ω</text><text x=\"145\" y=\"180\">E=6V r=1Ω</text><text x=\"95\" y=\"212\">R1、R2并联接电源</text></g></svg>",
+   "id": "MOCK-2026-CLOSED-CIRCUIT-PHYSICS-03",
+   "no": 3,
+   "options": [],
+   "paperId": "mock-2026-closed-circuit-physics",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "多练网公开全文《第18章·闭合电路欧姆定律》https://www.iduolian.com/hs-physics/21-closed-circuits/ 18.3例1",
+   "stem": "如图,电源电动势E=6V、内阻r=1Ω,R1=3Ω与R2=6Ω并联。求干路电流、路端电压和通过R1、R2的电流。",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "闭合电路欧姆定律",
+    "并联电路",
+    "路端电压",
+    "解答题",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "两状态分别列E=1.0×(4+r),E=0.50×(9+r)。联立得4+r=4.5+0.5r,解得r=1Ω,E=5V。与原答案一致。",
+   "answer": "电动势5V,内阻1Ω",
+   "checkpointTags": [
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导",
+    "路端电压 U=E−Ir 与外电阻的函数关系",
+    "安阻法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"70\" y=\"55\" width=\"230\" height=\"115\"/><g fill=\"#fff\"><rect x=\"145\" y=\"42\" width=\"70\" height=\"26\"/><rect x=\"145\" y=\"157\" width=\"70\" height=\"26\"/></g><g fill=\"#222\" stroke=\"none\"><text x=\"152\" y=\"60\">电阻箱R</text><text x=\"152\" y=\"175\">电源E,r</text><text x=\"78\" y=\"48\">S</text><text x=\"300\" y=\"120\">A</text><text x=\"105\" y=\"205\">电阻箱、电流表、开关与电源串联</text></g></svg>",
+   "id": "MOCK-2026-CLOSED-CIRCUIT-PHYSICS-04",
+   "no": 4,
+   "options": [],
+   "paperId": "mock-2026-closed-circuit-physics",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "多练网公开全文《第18章·闭合电路欧姆定律》https://www.iduolian.com/hs-physics/21-closed-circuits/ 18.3例2",
+   "stem": "如图,电流表为理想电表。闭合开关S,电阻箱阻值调为4Ω时电流表示数1.0A;调为9Ω时示数0.50A。求电源的电动势和内阻。",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "闭合电路欧姆定律",
+    "安阻法",
+    "电动势内阻",
+    "解答题",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "图线a纵截距6V为电动势,横截距3A为短路电流,内阻r=6/3Ω=2Ω。图线b斜率即电阻R=6/1.5Ω=4Ω。两线交点为1A、4V,即工作电流1A、路端电压4V;公式I=6/(4+2)A=1A核对一致。与原答案一致。",
+   "answer": "电动势6V,内阻2Ω,电阻4Ω;电流1A,路端电压4V",
+   "checkpointTags": [
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导",
+    "路端电压 U=E−Ir 与外电阻的函数关系",
+    "电源的 U-I 图像",
+    "电源与定值电阻两图线交点的含义"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M60 185 H330 M60 185 V25\"/><path d=\"M60 45 L285 185\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><path d=\"M60 185 L210 45\" stroke=\"#2471a3\" stroke-width=\"2.2\"/><circle cx=\"150\" cy=\"101\" r=\"5\" fill=\"#222\"/><g fill=\"#222\" stroke=\"none\"><text x=\"30\" y=\"50\">6V</text><text x=\"270\" y=\"205\">3A</text><text x=\"158\" y=\"98\">交点(1A,4V)</text><text x=\"235\" y=\"120\">a电源</text><text x=\"205\" y=\"40\">b电阻</text><text x=\"315\" y=\"205\">I</text><text x=\"42\" y=\"30\">U</text></g></svg>",
+   "id": "MOCK-2026-CLOSED-CIRCUIT-PHYSICS-05",
+   "no": 5,
+   "options": [],
+   "paperId": "mock-2026-closed-circuit-physics",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "多练网公开全文《第18章·闭合电路欧姆定律》https://www.iduolian.com/hs-physics/21-closed-circuits/ 18.3例3",
+   "stem": "如图,直线a是某电源的U-I图线,直线b是某定值电阻的U-I图线。求电源电动势、内阻和电阻阻值;把该电阻接在该电源两端,电路电流和路端电压各是多少?",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "闭合电路欧姆定律",
+    "U-I图像",
+    "工作点",
+    "解答题",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)纯电阻外电路R=r=2Ω时输出功率最大,Pmax=E²/(4r)=36/8W=4.5W,效率R/(R+r)=50%。(2)R=8Ω时I=0.6A,P出=I²R=2.88W,效率8/10=80%。同一输出功率两电阻满足乘积等于r²,另一阻值=4/8Ω=0.5Ω。与原答案一致。",
+   "answer": "(1)R=2Ω时最大4.5W,效率50%;(2)2.88W,效率80%,另一阻值0.5Ω",
+   "checkpointTags": [
+    "输出功率 P出=UI 随外电阻 R 的变化规律与图像",
+    "最大输出功率条件 R=r、Pmax=E²/(4r)",
+    "电源效率 η=P出/P总=R/(R+r) 及其随 R 的变化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"70\" y=\"55\" width=\"230\" height=\"115\"/><g fill=\"#fff\"><rect x=\"140\" y=\"42\" width=\"80\" height=\"26\"/><rect x=\"140\" y=\"157\" width=\"80\" height=\"26\"/></g><g fill=\"#222\" stroke=\"none\"><text x=\"148\" y=\"60\">R可调</text><text x=\"140\" y=\"175\">E=6V r=2Ω</text><text x=\"115\" y=\"205\">电源只接滑动变阻器R(最大10Ω)</text></g></svg>",
+   "id": "MOCK-2026-CLOSED-CIRCUIT-PHYSICS-06",
+   "no": 6,
+   "options": [],
+   "paperId": "mock-2026-closed-circuit-physics",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "多练网公开全文《第18章·闭合电路欧姆定律》https://www.iduolian.com/hs-physics/21-closed-circuits/ 18.5例1",
+   "stem": "如图,电源电动势E=6V、内阻r=2Ω,滑动变阻器R最大阻值10Ω。(1)R调到多大时电源输出功率最大?最大值和此时效率各是多少?(2)R=8Ω时输出功率和效率各是多少?R还可以取什么值使输出功率与此相同?",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "闭合电路欧姆定律",
+    "最大输出功率",
+    "电源效率",
+    "解答题",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

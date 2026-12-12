@@ -1,0 +1,193 @@
+{
+ "answerNote": "公开免费源专项(补选必二第一章38/182):公开全文例题共6题,逐题独立复算与原答案一致入库,图依赖题重绘SVG;真题汇编题因与存量真题可能重复跳过明示。总分55、时长60分钟为专项推定明示。来源:多练网公开全文《第25章·磁场与安培力》https://www.iduolian.com/hs-physics/30-magnetic-field/",
+ "paper": {
+  "duration": 60,
+  "id": "mock-2026-ampere-force-physics",
+  "province": "全国（专项练习）",
+  "subject": "物理",
+  "totalScore": 55,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "F=BILsin30°=0.4×2×0.5×0.5N=0.2N。安培力垂直于B与I所在平面,由左手定则方向垂直纸面向里。与原答案一致。",
+   "answer": "0.2N,方向垂直纸面向里",
+   "checkpointTags": [
+    "安培力的大小",
+    "安培力的方向——左手定则",
+    "安培力与电流方向、磁场方向的空间关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M45 150 H315 M292 140 l24 10 l-24 10\" stroke=\"#2471a3\"/><path d=\"M80 185 L275 72 M252 76 l25 -6 l-8 24\" stroke=\"#c0392b\"/><g fill=\"#222\" stroke=\"none\"><text x=\"300\" y=\"140\">B</text><text x=\"278\" y=\"62\">I</text><text x=\"150\" y=\"160\">30°</text><text x=\"90\" y=\"212\">导线与磁场成30°,均在纸面内</text></g></svg>",
+   "id": "MOCK-2026-AMPERE-FORCE-PHYSICS-01",
+   "no": 1,
+   "options": [],
+   "paperId": "mock-2026-ampere-force-physics",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "多练网公开全文《第25章·磁场与安培力》https://www.iduolian.com/hs-physics/30-magnetic-field/ 25.5例1",
+   "stem": "如图,在B=0.4T的匀强磁场中,一根长0.5m的直导线与磁场方向成30°角,导线和磁场都在纸面内,电流为2A且沿导线斜向右上,磁场水平向右。求导线所受安培力的大小和方向。",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "安培力",
+    "安培力公式",
+    "左手定则",
+    "解答题",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "由左手定则:(1)磁感线向外穿入掌心、四指向左,拇指向上;(2)磁感线向上穿入掌心、四指向右,拇指向外;(3)电流与磁场平行,F=BILsin0°=0。与原答案一致。",
+   "answer": "(1)竖直向上;(2)垂直纸面向外;(3)不受力",
+   "checkpointTags": [
+    "安培力的大小",
+    "安培力的方向——左手定则",
+    "安培力与电流方向、磁场方向的空间关系"
+   ],
+   "id": "MOCK-2026-AMPERE-FORCE-PHYSICS-02",
+   "no": 2,
+   "options": [],
+   "paperId": "mock-2026-ampere-force-physics",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "多练网公开全文《第25章·磁场与安培力》https://www.iduolian.com/hs-physics/30-magnetic-field/ 25.5例2",
+   "stem": "判断下列三种情况中导线所受安培力的方向:(1)磁场垂直纸面向外,水平导线中电流向左;(2)磁场在纸面内竖直向上,水平导线中电流向右;(3)磁场水平向右,导线中电流也水平向右。",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "安培力",
+    "方向判断",
+    "左手定则",
+    "解答题",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "弯曲导线有效长度为首尾连线直径ab,长0.2m,F=BI·2R=0.5×2×0.2N=0.2N。由左手定则,方向垂直于ab向上。与原答案一致。",
+   "answer": "0.2N,方向垂直于ab向上",
+   "checkpointTags": [
+    "安培力的大小",
+    "安培力的方向——左手定则",
+    "安培力与电流方向、磁场方向的空间关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M80 150 A100 100 0 0 1 280 150\"/><path d=\"M80 150 H280\" stroke-dasharray=\"6 4\"/><g fill=\"#2471a3\" stroke=\"none\" font-size=\"16\"><text x=\"120\" y=\"90\">×</text><text x=\"180\" y=\"70\">×</text><text x=\"235\" y=\"90\">×</text></g><path d=\"M180 150 V95 M168 110 l12 -16 l12 16\" stroke=\"#c0392b\"/><g fill=\"#222\" stroke=\"none\"><text x=\"68\" y=\"172\">a</text><text x=\"284\" y=\"172\">b</text><text x=\"188\" y=\"100\">F</text><text x=\"85\" y=\"205\">半圆ab半径0.1m,B向里,I由a到b</text></g></svg>",
+   "id": "MOCK-2026-AMPERE-FORCE-PHYSICS-03",
+   "no": 3,
+   "options": [],
+   "paperId": "mock-2026-ampere-force-physics",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "多练网公开全文《第25章·磁场与安培力》https://www.iduolian.com/hs-physics/30-magnetic-field/ 25.5例3",
+   "stem": "如图,一根导线弯成半径R=0.1m的半圆ab,放在B=0.5T、垂直纸面向里的匀强磁场中,半圆所在平面与磁场垂直,电流I=2A由a流向b。求半圆导线所受安培力的大小和方向。",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "安培力",
+    "有效长度",
+    "半圆导线",
+    "解答题",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "铁芯与磁极间为辐向磁场,不是匀强磁场,A错误;线圈两边始终与磁场垂直,安培力大小不变,B错误;力矩与电流成正比、游丝阻力矩与转角成正比,转角与电流成正比,刻度均匀,C正确;电流反向安培力反向,D错误。选C,与原答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "安培力的大小",
+    "安培力的方向——左手定则",
+    "安培力与电流方向、磁场方向的空间关系",
+    "磁电式电流表的工作原理"
+   ],
+   "id": "MOCK-2026-AMPERE-FORCE-PHYSICS-04",
+   "no": 4,
+   "options": [
+    "A. 线圈所在处的磁场是匀强磁场",
+    "B. 线圈转动时,两边所受安培力的大小随转角变化",
+    "C. 线圈转过的角度与通过的电流成正比,所以表盘刻度均匀",
+    "D. 线圈中电流方向改变时,指针偏转方向不变"
+   ],
+   "paperId": "mock-2026-ampere-force-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "多练网公开全文《第25章·磁场与安培力》https://www.iduolian.com/hs-physics/30-magnetic-field/ 25.5例4",
+   "stem": "关于磁电式电流表辐向磁场中线圈的受力与指针偏转,下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "安培力",
+    "磁电式电流表",
+    "辐向磁场",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "磁场竖直,安培力水平。平衡时安培力与重力、支持力构成三角形,F安=mgtan37°=2×0.75N=1.5N,I=F安/(BL)=1.5/(0.5×0.5)A=6A。安培力须水平指向斜面,由左手定则电流垂直纸面向里。与原答案一致。",
+   "answer": "电流6A,方向垂直纸面向里(按截面图视角)",
+   "checkpointTags": [
+    "安培力的大小",
+    "安培力的方向——左手定则",
+    "安培力与电流方向、磁场方向的空间关系",
+    "安培力作用下导体的平衡问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M55 185 H320 L320 55 Z\"/><circle cx=\"205\" cy=\"118\" r=\"16\" fill=\"#fff\"/><path d=\"M205 118 V55 M193 72 l12 -18 l12 18\" stroke=\"#2471a3\"/><path d=\"M205 118 H275 M255 106 l22 12 l-22 12\" stroke=\"#c0392b\"/><path d=\"M205 134 V185 M193 168 l12 18 l12 -18\" stroke=\"#555\"/><g fill=\"#222\" stroke=\"none\"><text x=\"212\" y=\"60\">B竖直向上</text><text x=\"252\" y=\"100\">F安</text><text x=\"212\" y=\"175\">mg</text><text x=\"196\" y=\"124\">×</text><text x=\"80\" y=\"210\">37°光滑斜面截面,电流向里</text></g></svg>",
+   "id": "MOCK-2026-AMPERE-FORCE-PHYSICS-05",
+   "no": 5,
+   "options": [],
+   "paperId": "mock-2026-ampere-force-physics",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "多练网公开全文《第25章·磁场与安培力》https://www.iduolian.com/hs-physics/30-magnetic-field/ 25.6例1",
+   "stem": "如图,两根光滑平行金属导轨与水平面成37°角,间距L=0.5m,处在竖直向上的匀强磁场中,B=0.5T。质量m=0.2kg的导体棒垂直导轨放置,通电后恰好静止。求导体棒中电流的大小和方向。(g取10m/s²,sin37°=0.6,cos37°=0.8;图中为沿导体棒方向看的截面)",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "安培力",
+    "导体棒平衡",
+    "倾斜导轨",
+    "解答题",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "沿斜面方向列平衡,安培力沿斜面向上时最小,F安min=mgsin30°=0.5N,Bmin=F安min/(IL)=0.5/(2×0.5)T=0.5T。此时由左手定则,磁场方向垂直斜面向上。与原答案一致。",
+   "answer": "最小0.5T,方向垂直斜面向上",
+   "checkpointTags": [
+    "安培力的大小",
+    "安培力的方向——左手定则",
+    "安培力与电流方向、磁场方向的空间关系",
+    "安培力作用下导体的平衡问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M55 185 H320 L320 75 Z\"/><circle cx=\"205\" cy=\"130\" r=\"16\" fill=\"#fff\"/><path d=\"M185 118 L130 82 M142 78 l-14 2 l6 13\" stroke=\"#2471a3\"/><path d=\"M192 142 L118 168\" stroke=\"#c0392b\"/><g fill=\"#222\" stroke=\"none\"><text x=\"105\" y=\"72\">B垂直斜面</text><text x=\"95\" y=\"190\">F安沿斜面向上</text><text x=\"196\" y=\"136\">×</text><text x=\"235\" y=\"210\">30°光滑斜面,电流向里</text></g></svg>",
+   "id": "MOCK-2026-AMPERE-FORCE-PHYSICS-06",
+   "no": 6,
+   "options": [],
+   "paperId": "mock-2026-ampere-force-physics",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "多练网公开全文《第25章·磁场与安培力》https://www.iduolian.com/hs-physics/30-magnetic-field/ 25.6例3",
+   "stem": "如图,光滑斜面倾角30°,质量m=0.1kg、长L=0.5m的导体棒水平放在斜面上,通以I=2A电流(截面图中垂直纸面向里)。要使导体棒静止,所加匀强磁场的磁感应强度最小是多少?方向如何?(g取10m/s²)",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "安培力",
+    "最小磁感应强度",
+    "平衡极值",
+    "解答题",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}
