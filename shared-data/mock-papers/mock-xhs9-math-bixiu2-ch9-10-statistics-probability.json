@@ -1,0 +1,675 @@
+{
+ "answerNote": "图片8张（f030-f037）为试卷8页，无答案，全部自制参考答案并逐题独立复算。22题：单选8（每题5分）、多选4（每题5分）、填空4（每题5分）、解答6（共70分），总分150分、120分钟（卷面标注）；解答题分值未逐题标注，推定第17题10分、其余每题12分。第2题按三人结果互不影响计算；第7题D选项概率等式不能推出互斥；第22题第（3）问中位数约73.3，原始分取整数故答约74分。图依赖题（第1、5、8、12、16、17、21、22题）带重绘图表SVG。查重：对照存量检索特征词无命中，为新增。",
+ "paper": {
+  "id": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+  "province": "全国",
+  "subject": "数学",
+  "year": 2025,
+  "duration": 120,
+  "totalScore": 150
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-01",
+   "no": 1,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2023·贵州·统考模拟预测）从某班57名同学中选出4人参加户外活动，利用随机数表法抽取样本时，先将57名同学按01、02、…、57进行编号，然后从随机数表第一行的第7列和第8列数字开始往右依次选取两个数字，则选出的第3个同学的编号为（　）随机数表第一、二行见图。",
+   "options": [
+    "A. 36",
+    "B. 42",
+    "C. 57",
+    "D. 46"
+   ],
+   "answer": "D",
+   "analysis": "自制参考答案（原卷无答案，下同）。从第一行第7、8列起依次读两位数：73、86、36、96、47、36、61、46…，其中大于57的跳过，重复的36跳过，依次选出36、47、46，第3个为46。故选D。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "随机数表法",
+    "简单随机抽样",
+    "编号",
+    "跳过重复"
+   ],
+   "checkpointTags": [
+    "简单随机抽样（抽签法、随机数法）",
+    "抽样方法的选择与辨析",
+    "获取数据的基本途径"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第1题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 104\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"12\" y=\"25\" width=\"42\" height=\"32\"/><text x=\"33.0\" y=\"46.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">0347</text><rect x=\"54\" y=\"25\" width=\"42\" height=\"32\"/><text x=\"75.0\" y=\"46.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">4373</text><rect x=\"96\" y=\"25\" width=\"42\" height=\"32\"/><text x=\"117.0\" y=\"46.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">8636</text><rect x=\"138\" y=\"25\" width=\"42\" height=\"32\"/><text x=\"159.0\" y=\"46.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">9647</text><rect x=\"180\" y=\"25\" width=\"42\" height=\"32\"/><text x=\"201.0\" y=\"46.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">3661</text><rect x=\"222\" y=\"25\" width=\"42\" height=\"32\"/><text x=\"243.0\" y=\"46.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">4698</text><rect x=\"264\" y=\"25\" width=\"42\" height=\"32\"/><text x=\"285.0\" y=\"46.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">6371</text><rect x=\"306\" y=\"25\" width=\"42\" height=\"32\"/><text x=\"327.0\" y=\"46.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">6297</text><rect x=\"12\" y=\"57\" width=\"42\" height=\"32\"/><text x=\"33.0\" y=\"78.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">7424</text><rect x=\"54\" y=\"57\" width=\"42\" height=\"32\"/><text x=\"75.0\" y=\"78.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">6292</text><rect x=\"96\" y=\"57\" width=\"42\" height=\"32\"/><text x=\"117.0\" y=\"78.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">4281</text><rect x=\"138\" y=\"57\" width=\"42\" height=\"32\"/><text x=\"159.0\" y=\"78.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1457</text><rect x=\"180\" y=\"57\" width=\"42\" height=\"32\"/><text x=\"201.0\" y=\"78.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">2042</text><rect x=\"222\" y=\"57\" width=\"42\" height=\"32\"/><text x=\"243.0\" y=\"78.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">5332</text><rect x=\"264\" y=\"57\" width=\"42\" height=\"32\"/><text x=\"285.0\" y=\"78.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">3732</text><rect x=\"306\" y=\"57\" width=\"42\" height=\"32\"/><text x=\"327.0\" y=\"78.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1676</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-02",
+   "no": 2,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2023·全国·校联考模拟预测）某老师为了奖励考试成绩优异的同学，在微信群里发了一个拼手气红包。已知甲、乙、丙三人抢到的红包金额超过1元的概率分别为2/3、1/2、1/4，则这三人中至少有两人抢到的红包超过1元的概率为（　）",
+   "options": [
+    "A. 11/24",
+    "B. 3/8",
+    "C. 1/2",
+    "D. 1/3"
+   ],
+   "answer": "A",
+   "analysis": "三人抢红包结果互不影响。恰有两人超过1元的概率为(2/3)(1/2)(3/4)+(2/3)(1/2)(1/4)+(1/3)(1/2)(1/4)=3/8；三人都超过1元的概率为(2/3)(1/2)(1/4)=1/12。所求概率为3/8+1/12=11/24。故选A。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "相互独立事件",
+    "至少两人",
+    "分类讨论",
+    "红包概率"
+   ],
+   "checkpointTags": [
+    "独立事件概率的计算",
+    "相互独立事件的概念与判断",
+    "独立事件模型的应用题"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第2题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-03",
+   "no": 3,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2023秋·辽宁·高一校联考期末）已知某运动员每次投篮命中的概率都为40%，现采用随机模拟的方式估计该运动员三次投篮恰有两次命中的概率：先由计算机产生0到9之间取整数值的随机数，指定1、2、3、4表示命中，5、6、7、8、9、0表示不命中；再以三个随机数为一组，代表三次投篮结果，经随机模拟产生了如下12组随机数：137　960　197　925　271　815　952　683　829　436　730　257，据此估计，该运动员三次投篮恰有两次命中的概率为（　）",
+   "options": [
+    "A. 1/4",
+    "B. 3/8",
+    "C. 5/12",
+    "D. 5/8"
+   ],
+   "answer": "A",
+   "analysis": "12组中恰有两个数字属于1、2、3、4的是137、271、436，共3组，频率为3/12=1/4，以频率估计概率得1/4。故选A。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "随机模拟",
+    "频率估计概率",
+    "投篮命中",
+    "随机数"
+   ],
+   "checkpointTags": [
+    "用随机数模拟估计概率",
+    "频率的稳定性与频率估计概率",
+    "概率模型的建立与辨析"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第3题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-04",
+   "no": 4,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2023·青海玉树·统考模拟预测）已知样本数据x₁，x₂，…，x₂₀₂₂的平均数和方差分别为3和56，若yᵢ=2xᵢ+3（i=1，2，…，2022），则y₁，y₂，…，y₂₀₂₂的平均数和方差分别是（　）",
+   "options": [
+    "A. 12，115",
+    "B. 12，224",
+    "C. 9，115",
+    "D. 9，224"
+   ],
+   "answer": "D",
+   "analysis": "平均数变为2·3+3=9，方差变为2²·56=224。故选D。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "平均数",
+    "方差",
+    "线性变换",
+    "样本数据"
+   ],
+   "checkpointTags": [
+    "样本数字特征的计算与性质（线性变换的影响）",
+    "众数、中位数、平均数",
+    "极差、方差与标准差"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第4题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-05",
+   "no": 5,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（河南省豫南名校2023届高三下学期四月联考理科数学试题）某科研团队通过电催化结合生物合成的方式，将二氧化碳和水高效合成高纯度乙酸，并进一步利用微生物合成葡萄糖和脂肪酸（油脂），该工作的突破，为人工和半人工合成“粮食”提供了新技术。在对照实验过程中，科研人员将收集到的实验组与对照组的实验数据进行记录如图（茎叶图，○为被腐蚀的数据），由于不小心被化学物质腐蚀了两个数据，已知被腐蚀前对照组的数据总值比实验组大35，被腐蚀后实验组的中位数增加了1，则对照组与实验组被腐蚀数据分别是（　）",
+   "options": [
+    "A. 17；14",
+    "B. 15；14",
+    "C. 17；15",
+    "D. 16；13"
+   ],
+   "answer": "D",
+   "analysis": "设对照组被腐蚀数据为10+u、实验组为10+v（u、v为0至9的整数）。对照组已知数据之和为199，实验组已知数据之和为167，由总值差35得(209+u)-(177+v)=35，即u-v=3，排除B、C。实验组数据排序后中间两数为第6、7个数：v=4时中位数为(14+15)/2=14.5，删去14后中位数为15，只增加0.5；v=3时中位数为(13+15)/2=14，删去13后中位数为15，恰增加1。故两数据为16、13，选D。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "茎叶图",
+    "中位数",
+    "数据总值",
+    "腐蚀数据"
+   ],
+   "checkpointTags": [
+    "其他统计图表（条形图、折线图、扇形图、茎叶图）",
+    "众数、中位数、平均数",
+    "统计中的易混读数与估算"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第5题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><text x=\"95\" y=\"28\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">对照组</text><text x=\"255\" y=\"28\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">实验组</text><line x1=\"20\" y1=\"40\" x2=\"340\" y2=\"40\"/><line x1=\"165\" y1=\"18\" x2=\"165\" y2=\"175\"/><line x1=\"195\" y1=\"18\" x2=\"195\" y2=\"175\"/><text x=\"140\" y=\"72\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">2</text><text x=\"180\" y=\"72\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">0</text><text x=\"222\" y=\"72\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">6　9</text><text x=\"88\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">7　○　4　4　4</text><text x=\"180\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1</text><text x=\"262\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">0　2　2　○　5　6</text><text x=\"82\" y=\"152\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">6　4　3　3　2　0</text><text x=\"180\" y=\"152\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">2</text><text x=\"240\" y=\"152\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1　1　2　3</text><text x=\"180\" y=\"200\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">○ 为被腐蚀的数据</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-06",
+   "no": 6,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2022·高一单元测试）某市场监管局对所管辖的某超市在售的40种冷冻饮品中抽取了20种冷冻饮品，对其质量进行了抽检，则（　）",
+   "options": [
+    "A. 该市场监管局的调查方法是普查",
+    "B. 样本的个体是每种冷冻饮品的质量",
+    "C. 样本的总体是超市在售的40种冷冻饮品",
+    "D. 样本容量是该超市的20种冷冻饮品数"
+   ],
+   "answer": "B",
+   "analysis": "这是抽样调查而非普查，A错误；总体是40种冷冻饮品的质量，C错误；样本容量是20（不带单位），D错误；样本个体是每种冷冻饮品的质量，B正确。故选B。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "抽样调查",
+    "总体与样本",
+    "样本容量",
+    "冷冻饮品"
+   ],
+   "checkpointTags": [
+    "抽样方法的选择与辨析",
+    "获取数据的基本途径",
+    "简单随机抽样（抽签法、随机数法）"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第6题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-07",
+   "no": 7,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2022·高一单元测试）下列命题中正确的是（　）",
+   "options": [
+    "A. 事件A发生的概率P(A)等于事件A发生的频率fₙ(A)",
+    "B. 一个质地均匀的骰子掷一次得到3点的概率是1/6，说明这个骰子掷6次一定会出现一次3点",
+    "C. 掷两枚质地均匀的硬币，事件A为“一枚正面朝上，一枚反面朝上”，事件B为“两枚都是正面朝上”，则P(A)=2P(B)",
+    "D. 对于两个事件A、B，若P(A∪B)=P(A)+P(B)，则事件A与事件B互斥"
+   ],
+   "answer": "C",
+   "analysis": "频率是随机量、概率是确定值，A错误；概率不保证6次必出现一次，B错误；P(A)=2/4=1/2，P(B)=1/4，C正确；概率等式只说明P(A∩B)=0，不能推出A∩B为空集，D错误。故选C。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "频率与概率",
+    "硬币试验",
+    "互斥事件",
+    "命题辨析"
+   ],
+   "checkpointTags": [
+    "频率的稳定性与频率估计概率",
+    "互斥事件与对立事件",
+    "概率的基本性质"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第7题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-08",
+   "no": 8,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2023·陕西安康·陕西省安康中学统考模拟预测）为了解开学后大学生的身体健康状况，2023年寒假开学后，某学校统计了学生在假期期间每天的学习时间（单位：分钟），并根据样本数据绘制得到下图所示的频率分布直方图。图中数值a、b、c是公差为0.002的等差数列，则估计样本数据的中位数为（　）",
+   "options": [
+    "A. 120",
+    "B. 125",
+    "C. 160",
+    "D. 165"
+   ],
+   "answer": "C",
+   "analysis": "各组频率之和为1：40·(0.0005+2a+2b+c+0.0065)=1，又b=a+0.002、c=a+0.004，解得a=0.002、b=0.004、c=0.006。前三组频率和为40·(0.0005+0.002+0.004)=0.26，第四组[120，160)频率为40·0.006=0.24，累计恰为0.50，故中位数估计为160。故选C。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "频率分布直方图",
+    "等差数列",
+    "中位数估计",
+    "学习时间"
+   ],
+   "checkpointTags": [
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "众数、中位数、平均数"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第8题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 385 250\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"55\" y1=\"215\" x2=\"363\" y2=\"215\"/><line x1=\"55\" y1=\"215\" x2=\"55\" y2=\"32\"/><text x=\"73\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">频率/组距</text><rect x=\"55.0\" y=\"203.96321070234114\" width=\"41.42857142857143\" height=\"11.036789297658865\" fill=\"#d9d9d9\"/><line x1=\"55\" y1=\"203.96321070234114\" x2=\"55.0\" y2=\"203.96321070234114\" stroke-dasharray=\"4 3\"/><text x=\"51\" y=\"207.96321070234114\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">0.0005</text><rect x=\"96.42857142857143\" y=\"170.85284280936455\" width=\"41.42857142857143\" height=\"44.14715719063546\" fill=\"#d9d9d9\"/><line x1=\"55\" y1=\"170.85284280936455\" x2=\"96.42857142857143\" y2=\"170.85284280936455\" stroke-dasharray=\"4 3\"/><text x=\"51\" y=\"174.85284280936455\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">a</text><rect x=\"137.85714285714286\" y=\"126.70568561872908\" width=\"41.42857142857143\" height=\"88.29431438127092\" fill=\"#d9d9d9\"/><line x1=\"55\" y1=\"126.70568561872908\" x2=\"137.85714285714286\" y2=\"126.70568561872908\" stroke-dasharray=\"4 3\"/><text x=\"51\" y=\"130.7056856187291\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">b</text><rect x=\"179.28571428571428\" y=\"82.55852842809364\" width=\"41.42857142857143\" height=\"132.44147157190636\" fill=\"#d9d9d9\"/><line x1=\"55\" y1=\"82.55852842809364\" x2=\"179.28571428571428\" y2=\"82.55852842809364\" stroke-dasharray=\"4 3\"/><text x=\"51\" y=\"86.55852842809364\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">c</text><rect x=\"220.71428571428572\" y=\"71.52173913043475\" width=\"41.42857142857143\" height=\"143.47826086956525\" fill=\"#d9d9d9\"/><line x1=\"55\" y1=\"71.52173913043475\" x2=\"220.71428571428572\" y2=\"71.52173913043475\" stroke-dasharray=\"4 3\"/><text x=\"51\" y=\"75.52173913043475\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">0.0065</text><rect x=\"262.14285714285717\" y=\"126.70568561872908\" width=\"41.42857142857143\" height=\"88.29431438127092\" fill=\"#d9d9d9\"/><rect x=\"303.57142857142856\" y=\"170.85284280936455\" width=\"41.42857142857143\" height=\"44.14715719063546\" fill=\"#d9d9d9\"/><text x=\"55.0\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">0</text><text x=\"96.42857142857143\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">40</text><text x=\"137.85714285714286\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">80</text><text x=\"179.28571428571428\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">120</text><text x=\"220.71428571428572\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">160</text><text x=\"262.14285714285717\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">200</text><text x=\"303.57142857142856\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">240</text><text x=\"345.0\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">280</text><text x=\"47\" y=\"229\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-09",
+   "no": 9,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2023·高一单元测试）下列说法正确的是（　）",
+   "options": [
+    "A. 数据1，2，3，3，4，5的平均数和中位数相同",
+    "B. 数据6，5，4，3，3，3，2，2，1的众数为3",
+    "C. 有甲、乙、丙三种个体按3∶1∶2的比例分层抽样调查，如果抽取的甲个体数为9，则样本容量为30",
+    "D. 甲组数据的方差为4，乙组数据为5，6，9，10，5，则这两组数据中较稳定的是乙组"
+   ],
+   "answer": "AB",
+   "analysis": "A：平均数与中位数均为3，正确。B：3出现3次最多，众数为3，正确。C：甲占3/6=1/2，样本容量为18，错误。D：乙组平均数为7，方差为[(5-7)²+(6-7)²+(9-7)²+(10-7)²+(5-7)²]/5=22/5=4.4>4，甲组较稳定，错误。故选AB。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "平均数与中位数",
+    "众数",
+    "分层抽样",
+    "方差与稳定性"
+   ],
+   "checkpointTags": [
+    "众数、中位数、平均数",
+    "极差、方差与标准差",
+    "分层抽样的样本量分配与总体估计"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第9题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-10",
+   "no": 10,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2022·高一单元测试）连掷一枚均匀的骰子两次，向上的点数分别为m、n，记t=m+n，则下列说法错误的是（　）",
+   "options": [
+    "A. 事件“t=12”的概率为1/21",
+    "B. 事件“t是奇数”与“m=n”互为对立事件",
+    "C. 事件“t=2”与“t≠3”为互斥事件",
+    "D. 事件“t>8且mn<32”的概率为1/4"
+   ],
+   "answer": "ABC",
+   "analysis": "样本点共36个。A：t=12只有(6，6)，概率1/36，说法错误。B：m=n时t为偶数，但t为偶数时未必m=n，两事件不对立，说法错误。C：t=2时t≠3同时成立，两事件不互斥，说法错误。D：t>8且mn<32的样本点为(3，6)、(4，5)、(5，4)、(6，3)、(4，6)、(5，5)、(6，4)、(5，6)、(6，5)共9个，概率9/36=1/4，说法正确。故错误的是ABC。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "骰子点数和",
+    "对立事件",
+    "互斥事件",
+    "古典概型"
+   ],
+   "checkpointTags": [
+    "古典概型的特征与计算公式",
+    "互斥事件与对立事件",
+    "样本点与样本空间"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第10题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-11",
+   "no": 11,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2023·全国·高三专题练习）先后两次掷一枚质地均匀的骰子，事件A=“两次掷出的点数之和是6”，事件B=“第一次掷出的点数是奇数”，事件C=“两次掷出的点数相同”，则（　）",
+   "options": [
+    "A. A与B互斥",
+    "B. B与C相互独立",
+    "C. P(A)=1/6",
+    "D. P(AC)=1/36"
+   ],
+   "answer": "BD",
+   "analysis": "样本点36个。A含(1，5)等，与B可同时发生，A错误。P(B)=1/2，P(C)=6/36=1/6，P(BC)=3/36=1/12=P(B)P(C)，B、C独立，B正确。A含5个样本点，P(A)=5/36，C错误。AC={(3，3)}，P(AC)=1/36，D正确。故选BD。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "骰子试验",
+    "事件独立性",
+    "点数之和",
+    "古典概型"
+   ],
+   "checkpointTags": [
+    "相互独立事件的概念与判断",
+    "独立性与互斥、对立的辨析",
+    "古典概型的常见模型（摸球、骰子、抽取）"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第11题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-12",
+   "no": 12,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2023·安徽合肥·二模）下图是某汽车公司100家销售商2022年新能源汽车销售数据频率分布直方图（单位：辆），则（　）。",
+   "options": [
+    "A. a的值为0.004",
+    "B. 估计这100家销售商新能源汽车销量的平均数为135",
+    "C. 估计这100家销售商新能源汽车销量的80%分位数为212.5",
+    "D. 若按分层抽样原则从这100家销售商抽取20家，则销量在[200，300]内的销售商应抽取5家"
+   ],
+   "answer": "ACD",
+   "analysis": "由50·(0.002+0.003+a+0.006+a+0.001)=1得a=0.004，A正确。各组频率依次为0.1、0.15、0.2、0.3、0.2、0.05，平均数估计为25·0.1+75·0.15+125·0.2+175·0.3+225·0.2+275·0.05=150，B错误。累计频率至200为0.75，80%分位数在[200，250)内，为200+50·(0.80-0.75)/0.2=212.5，C正确。[200，300]内频率为0.25，应抽20·0.25=5家，D正确。故选ACD。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "频率分布直方图",
+    "平均数估计",
+    "百分位数",
+    "分层抽样"
+   ],
+   "checkpointTags": [
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "百分位数的概念与求法",
+    "分层抽样的样本量分配与总体估计"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第12题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 385 250\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"55\" y1=\"215\" x2=\"363\" y2=\"215\"/><line x1=\"55\" y1=\"215\" x2=\"55\" y2=\"32\"/><text x=\"73\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">频率/组距</text><rect x=\"55.0\" y=\"167.17391304347825\" width=\"48.333333333333336\" height=\"47.82608695652174\" fill=\"#d9d9d9\"/><line x1=\"55\" y1=\"167.17391304347825\" x2=\"55.0\" y2=\"167.17391304347825\" stroke-dasharray=\"4 3\"/><text x=\"51\" y=\"171.17391304347825\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">0.002</text><rect x=\"103.33333333333334\" y=\"143.26086956521738\" width=\"48.333333333333336\" height=\"71.73913043478261\" fill=\"#d9d9d9\"/><line x1=\"55\" y1=\"143.26086956521738\" x2=\"103.33333333333334\" y2=\"143.26086956521738\" stroke-dasharray=\"4 3\"/><text x=\"51\" y=\"147.26086956521738\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">0.003</text><rect x=\"151.66666666666669\" y=\"119.34782608695652\" width=\"48.333333333333336\" height=\"95.65217391304348\" fill=\"#d9d9d9\"/><line x1=\"55\" y1=\"119.34782608695652\" x2=\"151.66666666666669\" y2=\"119.34782608695652\" stroke-dasharray=\"4 3\"/><text x=\"51\" y=\"123.34782608695652\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">a</text><rect x=\"200.0\" y=\"71.52173913043478\" width=\"48.333333333333336\" height=\"143.47826086956522\" fill=\"#d9d9d9\"/><line x1=\"55\" y1=\"71.52173913043478\" x2=\"200.0\" y2=\"71.52173913043478\" stroke-dasharray=\"4 3\"/><text x=\"51\" y=\"75.52173913043478\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">0.006</text><rect x=\"248.33333333333334\" y=\"119.34782608695652\" width=\"48.333333333333336\" height=\"95.65217391304348\" fill=\"#d9d9d9\"/><rect x=\"296.6666666666667\" y=\"191.08695652173913\" width=\"48.333333333333336\" height=\"23.91304347826087\" fill=\"#d9d9d9\"/><line x1=\"55\" y1=\"191.08695652173913\" x2=\"296.6666666666667\" y2=\"191.08695652173913\" stroke-dasharray=\"4 3\"/><text x=\"51\" y=\"195.08695652173913\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">0.001</text><text x=\"55.0\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">0</text><text x=\"103.33333333333334\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">50</text><text x=\"151.66666666666669\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">100</text><text x=\"200.0\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">150</text><text x=\"248.33333333333334\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">200</text><text x=\"296.6666666666667\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">250</text><text x=\"345.0\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">300</text><text x=\"47\" y=\"229\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-13",
+   "no": 13,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "（2023·湖北十堰·统考二模）甲、乙两位同学玩游戏：给定实数a₁=3，按下列方法操作一次产生一个新的实数，由甲掷一枚骰子，若朝上的点数为1、2、3，则a₂=2a₁-4；若朝上的点数为4，则a₂=a₁；若朝上的点数为5、6，则a₂=a₁+2。对实数a₂重复上述操作，得到新的实数a₃，若a₃>a₁，则甲获胜，否则乙获胜，那么甲获胜的概率为______。",
+   "options": [],
+   "answer": "5/9",
+   "analysis": "第一次操作：以概率1/2得a₂=2，以概率1/6得a₂=3，以概率1/3得a₂=5。第二次操作后：a₂=2时a₃可为0、2、4，大于3的概率为1/3；a₂=3时a₃可为2、3、5，大于3的概率为1/3；a₂=5时a₃可为6、5、7，必大于3。甲获胜概率为(1/2)(1/3)+(1/6)(1/3)+(1/3)·1=5/9。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "骰子游戏",
+    "两步操作",
+    "分类概率",
+    "获胜概率"
+   ],
+   "checkpointTags": [
+    "独立事件概率的计算",
+    "列举法（列表、树状图、计数原理辅助）",
+    "概率性质的应用计算"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第13题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-14",
+   "no": 14,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "（2023春·重庆沙坪坝·高二重庆八中校考期中）棉花的纤维长度是棉花质量的重要指标，在一批棉花中随机抽到50根棉花的纤维长度（单位：mm），按从小到大排序结果如下：28　33　50　52　58　60　61　62　82　86　113　140　143　146　170　175　202　206　233　236　238　260　263　264　265　293　294　296　301　302　303　305　306　321　323　325　328　340　343　346　348　352　355　357　357　358　370　380　383　385。请你估算这批棉花的第90百分位数是______。",
+   "options": [],
+   "answer": "357.5",
+   "analysis": "50·90%=45为整数，第90百分位数为第45个数与第46个数的平均数，即(357+358)/2=357.5（mm）。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "百分位数",
+    "棉花纤维长度",
+    "排序数据",
+    "样本估计总体"
+   ],
+   "checkpointTags": [
+    "百分位数的概念与求法",
+    "用样本的百分位数估计总体",
+    "频率分布表与频率分布直方图"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第14题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-15",
+   "no": 15,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "（广西壮族自治区玉林市2023届高三二模数学（文）试题）某市市场监督管理局组织开展市本级食品安全监督抽检，涉及粮食加工品（252批次）、食用油（240批次）、调味品（180批次）、乳制品（198批次）等20类食品（共2712批次），要从这2712批次食品中按照品类分层抽检452批次样品，则乳制品类要被抽检______批次样品。",
+   "options": [],
+   "answer": "33",
+   "analysis": "抽样比为452/2712=1/6，乳制品应抽198·(1/6)=33批次。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "分层抽样",
+    "抽样比",
+    "食品安全抽检",
+    "乳制品"
+   ],
+   "checkpointTags": [
+    "分层随机抽样",
+    "分层抽样的样本量分配与总体估计",
+    "抽样方法的选择与辨析"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第15题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-16",
+   "no": 16,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "（2022·高一课时练习）辛普森悖论（Simpson's Paradox）有人译为辛普森诡论，在统计学中亦有人称之为“逆论”，甚至有人视之为“魔术”。辛普森悖论为英国统计学家E.H.辛普森（E.H.Simpson）于1951年提出的，辛普森悖论的内容大意是“在某个条件下的两组数据，分别讨论时都会满足某种性质，可是一旦合并考虑，却可能导致相反的结论。”下面这个案例可以让我们感受到这个悖论：关于某高校法学院和商学院新学期已完成的招生情况，现有如下数据（见图）。对于此次招生，给出下列四个结论：①法学院的录取率小于商学院的录取率；②这两个学院所有男生的录取率小于这两个学院所有女生的录取率；③这两个学院所有男生的录取率不一定小于这两个学院所有女生的录取率；④法学院的录取率不一定小于这两个学院所有学生的录取率。其中，所有正确结论的序号是______。",
+   "options": [],
+   "answer": "②④",
+   "analysis": "各学院男女申请人数未给出。①法学院录取率介于50%与70%之间，商学院介于60%与90%之间，大小不能确定，①错误。②男生录取率是50%与60%的加权平均，不超过60%；女生录取率是70%与90%的加权平均，不低于70%，故男生录取率必小于女生，②正确、③错误。④全校录取率是两学院录取率的加权平均，法学院录取率可能高于也可能低于全校录取率，④正确。故填②④。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "辛普森悖论",
+    "加权平均",
+    "录取率",
+    "结论判断"
+   ],
+   "checkpointTags": [
+    "多种统计图表的综合辨析",
+    "统计中的易混读数与估算",
+    "统计案例的完整分析流程"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第16题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 195\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"25\" y=\"20\" width=\"80\" height=\"32\"/><text x=\"65.0\" y=\"41.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">某高校</text><rect x=\"105\" y=\"20\" width=\"90\" height=\"32\"/><text x=\"150.0\" y=\"41.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">申请人数</text><rect x=\"195\" y=\"20\" width=\"60\" height=\"32\"/><text x=\"225.0\" y=\"41.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">性别</text><rect x=\"255\" y=\"20\" width=\"80\" height=\"32\"/><text x=\"295.0\" y=\"41.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">录取率</text><rect x=\"25\" y=\"52\" width=\"80\" height=\"32\"/><text x=\"65.0\" y=\"73.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">法学院</text><rect x=\"105\" y=\"52\" width=\"90\" height=\"32\"/><text x=\"150.0\" y=\"73.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">200人</text><rect x=\"195\" y=\"52\" width=\"60\" height=\"32\"/><text x=\"225.0\" y=\"73.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">男</text><rect x=\"255\" y=\"52\" width=\"80\" height=\"32\"/><text x=\"295.0\" y=\"73.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">50%</text><rect x=\"25\" y=\"84\" width=\"80\" height=\"32\"/><text x=\"65.0\" y=\"105.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">法学院</text><rect x=\"105\" y=\"84\" width=\"90\" height=\"32\"/><text x=\"150.0\" y=\"105.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">200人</text><rect x=\"195\" y=\"84\" width=\"60\" height=\"32\"/><text x=\"225.0\" y=\"105.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">女</text><rect x=\"255\" y=\"84\" width=\"80\" height=\"32\"/><text x=\"295.0\" y=\"105.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">70%</text><rect x=\"25\" y=\"116\" width=\"80\" height=\"32\"/><text x=\"65.0\" y=\"137.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">商学院</text><rect x=\"105\" y=\"116\" width=\"90\" height=\"32\"/><text x=\"150.0\" y=\"137.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">300人</text><rect x=\"195\" y=\"116\" width=\"60\" height=\"32\"/><text x=\"225.0\" y=\"137.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">男</text><rect x=\"255\" y=\"116\" width=\"80\" height=\"32\"/><text x=\"295.0\" y=\"137.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">60%</text><rect x=\"25\" y=\"148\" width=\"80\" height=\"32\"/><text x=\"65.0\" y=\"169.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">商学院</text><rect x=\"105\" y=\"148\" width=\"90\" height=\"32\"/><text x=\"150.0\" y=\"169.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">300人</text><rect x=\"195\" y=\"148\" width=\"60\" height=\"32\"/><text x=\"225.0\" y=\"169.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">女</text><rect x=\"255\" y=\"148\" width=\"80\" height=\"32\"/><text x=\"295.0\" y=\"169.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">90%</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-17",
+   "no": 17,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "解答",
+   "score": 10,
+   "stem": "（2023春·全国·高一专题练习）对一批西装进行了多次检查，并记录结果如下表（见图）：（1）根据表中数据，计算并填写每次检出次品的频率；（2）从这批西装中任意抽取一件，抽到次品的经验概率是多少？（3）如果要销售1000件西装，至少要额外准备多少件正品西装以供买到次品的顾客调换？",
+   "options": [],
+   "answer": "（1）0.10、0.07、0.06、0.075、0.07、0.075；（2）约0.07；（3）约70件",
+   "analysis": "（1）频率依次为5/50=0.10、7/100=0.07、9/150=0.06、15/200=0.075、21/300=0.07、30/400=0.075。（2）抽取件数增大时频率稳定在0.07附近，故抽到次品的经验概率约为0.07。（3）1000件中次品约有1000·0.07=70件，至少要额外准备约70件正品西装。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "次品频率",
+    "经验概率",
+    "频率稳定性",
+    "西装检查"
+   ],
+   "checkpointTags": [
+    "频率的稳定性与频率估计概率",
+    "概率的统计定义与游戏公平性",
+    "概率模型的建立与辨析"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第17题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 395 142\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"10\" y=\"25\" width=\"105\" height=\"34\"/><text x=\"62.5\" y=\"47.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">抽取件数</text><rect x=\"115\" y=\"25\" width=\"45\" height=\"34\"/><text x=\"137.5\" y=\"47.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">50</text><rect x=\"160\" y=\"25\" width=\"45\" height=\"34\"/><text x=\"182.5\" y=\"47.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">100</text><rect x=\"205\" y=\"25\" width=\"45\" height=\"34\"/><text x=\"227.5\" y=\"47.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">150</text><rect x=\"250\" y=\"25\" width=\"45\" height=\"34\"/><text x=\"272.5\" y=\"47.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">200</text><rect x=\"295\" y=\"25\" width=\"45\" height=\"34\"/><text x=\"317.5\" y=\"47.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">300</text><rect x=\"340\" y=\"25\" width=\"45\" height=\"34\"/><text x=\"362.5\" y=\"47.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">400</text><rect x=\"10\" y=\"59\" width=\"105\" height=\"34\"/><text x=\"62.5\" y=\"81.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">检出次品件数</text><rect x=\"115\" y=\"59\" width=\"45\" height=\"34\"/><text x=\"137.5\" y=\"81.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">5</text><rect x=\"160\" y=\"59\" width=\"45\" height=\"34\"/><text x=\"182.5\" y=\"81.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">7</text><rect x=\"205\" y=\"59\" width=\"45\" height=\"34\"/><text x=\"227.5\" y=\"81.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">9</text><rect x=\"250\" y=\"59\" width=\"45\" height=\"34\"/><text x=\"272.5\" y=\"81.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">15</text><rect x=\"295\" y=\"59\" width=\"45\" height=\"34\"/><text x=\"317.5\" y=\"81.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">21</text><rect x=\"340\" y=\"59\" width=\"45\" height=\"34\"/><text x=\"362.5\" y=\"81.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">30</text><rect x=\"10\" y=\"93\" width=\"105\" height=\"34\"/><text x=\"62.5\" y=\"115.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">检出次品频率</text><rect x=\"115\" y=\"93\" width=\"45\" height=\"34\"/><text x=\"137.5\" y=\"115.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\"></text><rect x=\"160\" y=\"93\" width=\"45\" height=\"34\"/><text x=\"182.5\" y=\"115.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\"></text><rect x=\"205\" y=\"93\" width=\"45\" height=\"34\"/><text x=\"227.5\" y=\"115.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\"></text><rect x=\"250\" y=\"93\" width=\"45\" height=\"34\"/><text x=\"272.5\" y=\"115.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\"></text><rect x=\"295\" y=\"93\" width=\"45\" height=\"34\"/><text x=\"317.5\" y=\"115.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\"></text><rect x=\"340\" y=\"93\" width=\"45\" height=\"34\"/><text x=\"362.5\" y=\"115.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\"></text></svg>"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-18",
+   "no": 18,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "（2023·西藏拉萨·统考一模）某足球俱乐部举办新一届足球联赛，按比赛规则，进入淘汰赛的两支球队如果在120分钟内未分出胜负，则需进行点球大战。点球大战规则如下：第一阶段，双方各派5名球员轮流罚球，双方各罚一球为一轮，球员每罚进一球则为本方获得1分，未罚进不得分，当分差拉大到即使落后一方剩下的球员全部罚进也不能追上的时候，比赛即告结束，剩下的球员无需出场罚球。若5名球员全部罚球后双方得分一样，则进入第二阶段，双方每轮各派一名球员罚球，直到出现某一轮一方罚进而另一方未罚进的局面，则罚进的一方获胜。设甲、乙两支球队进入点球大战，由甲队球员先罚球，甲队每位球员罚进点球的概率均为1/2，乙队每位球员罚进点球的概率均为2/3。假设每轮罚球中，两队进球与否互不影响，各轮结果也互不影响。（1）求每一轮罚球中，甲、乙两队打成平局的概率；（2）若在点球大战的第一阶段，甲队前两名球员均得分而乙队前两名球员均未得分，甲队暂时以2∶0领先，求甲队第5个球员需出场罚球的概率。",
+   "options": [],
+   "answer": "（1）1/2；（2）4/9",
+   "analysis": "（1）一轮打平包括两队都罚进与都未罚进，概率为(1/2)(2/3)+(1/2)(1/3)=1/2。（2）甲第5名球员需出场，当且仅当4轮后甲的领先优势不超过1分（否则乙队剩下1人全部罚进也追不上，比赛提前结束；乙队在第3、4轮最多追平，不可能提前获胜）。每轮甲乙得分差的变化为+1、0、-1的概率依次为(1/2)(1/3)=1/6、1/2、(1/2)(2/3)=1/3。第3、4轮得分差总变化为-1的概率为2·(1/2)(1/3)=1/3，为-2的概率为(1/3)²=1/9，故所求概率为1/3+1/9=4/9。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "点球大战",
+    "独立事件",
+    "提前结束",
+    "领先优势"
+   ],
+   "checkpointTags": [
+    "独立事件概率的计算",
+    "独立事件模型的应用题",
+    "概率性质的应用计算"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第18题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-19",
+   "no": 19,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "（江西省景德镇市2023届高三第二次质检试题数学（理）试题）世界杯小组赛中，A、B、C、D四支球队被分到同一小组进行循环赛（每两队间进行一场比赛，获胜的球队积3分，平局两队各积1分，落败的球队积0分）。已知四支球队实力相当，每支球队在每场比赛中胜、负、平的概率分别为0.4、0.4、0.2。（1）求A队踢完三场比赛后积分不少于6分的概率；（2）求四支球队比完后积分相同的概率。",
+   "options": [],
+   "answer": "（1）0.352；（2）97/15625",
+   "analysis": "（1）A队积分不少于6分包括三胜（9分）、两胜一平（7分）、两胜一负（6分），概率为0.4³+3·0.4²·0.2+3·0.4³=0.064+0.096+0.192=0.352。（2）6场比赛总积分等于18减去平局场数。四队积分相同，则总积分能被4整除，平局场数只能为2或6。6场全平的概率为0.2⁶=1/15625，此时每队3分。恰有2场平局时每队须积4分：两场平局不能有公共球队（否则该队积分只能为2或5），只能是两组互不相交的对阵平局，其余4场构成一个四队循环、每队一胜一负，共有3·2=6种结果，每种概率为0.2²·0.4⁴=16/15625。所求概率为1/15625+6·16/15625=97/15625。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "世界杯循环赛",
+    "积分概率",
+    "平局场数",
+    "分类枚举"
+   ],
+   "checkpointTags": [
+    "独立事件概率的计算",
+    "列举法（列表、树状图、计数原理辅助）",
+    "概率性质的应用计算"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第19题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-20",
+   "no": 20,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "（2023春·上海长宁·高二上海市延安中学校考期中）柜子里有2双不同的鞋，记第1双鞋左右脚编号为aₗ、aᵣ，记第2双鞋左右脚编号为bₗ、bᵣ，如果从中随机取出2只：（1）写出试验的样本空间；（2）求事件D“取出的鞋子是一只左脚一只右脚的，但不是一双鞋”的概率。",
+   "options": [],
+   "answer": "（1）Ω={aₗaᵣ，aₗbₗ，aₗbᵣ，aᵣbₗ，aᵣbᵣ，bₗbᵣ}；（2）1/3",
+   "analysis": "（1）从4只鞋中任取2只，样本空间Ω={aₗaᵣ，aₗbₗ，aₗbᵣ，aᵣbₗ，aᵣbᵣ，bₗbᵣ}，共6个样本点。（2）事件D含aₗbᵣ、aᵣbₗ共2个样本点，概率为2/6=1/3。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "样本空间",
+    "取鞋问题",
+    "古典概型",
+    "列举法"
+   ],
+   "checkpointTags": [
+    "样本点与样本空间",
+    "古典概型的特征与计算公式",
+    "列举法（列表、树状图、计数原理辅助）"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第20题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-21",
+   "no": 21,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "（广西壮族自治区防城港市2023届高三下学期4月月考数学（文）试题）德化瓷器是泉州的一张名片，已知瓷器产品T的质量采用综合指标值M进行衡量，M∈[8，10]为一等品；M∈[4，8)为二等品；M∈[0，4)为三等品。某瓷器厂准备购进新型窑炉以提高生产效益，在某供应商提供的窑炉中任选一个试用，烧制了一批产品并统计相关数据，得到下边的频率分布直方图（见图）。根据陶瓷厂的记录，产品各等次的销售率（某等次产品销量与其对应产量的比值）及单件售价情况如下：一等品销售率8/9、单件售价20元；二等品销售率2/3、单件售价16元；三等品销售率2/5、单件售价12元。（1）求综合指标值的平均数（同一组中的数据用该组区间的中点值作代表）；（2）若该新型窑炉烧制产品T的成本为10元/件，月产量为2000件，若未售出的产品统一按原售价的50%全部处理完，在销售方案不变的情况下，根据以上图表数据，判断能否达到单件平均利润不低于4元？",
+   "options": [],
+   "answer": "（1）6.84；（2）能，单件平均利润约4.84元",
+   "analysis": "（1）各组频率依次为0.02、0.08、0.22、0.32、0.36，平均数为1·0.02+3·0.08+5·0.22+7·0.32+9·0.36=6.84。（2）一、二、三等品所占比例依次为0.36、0.54、0.10。计入未售出产品按半价处理，每件一等品平均收入为20·(8/9)+10·(1/9)=170/9元，利润80/9元；每件二等品平均收入为16·(2/3)+8·(1/3)=40/3元，利润10/3元；每件三等品平均收入为12·(2/5)+6·(3/5)=42/5元，利润-8/5元。单件平均利润为0.36·(80/9)+0.54·(10/3)+0.10·(-8/5)=3.2+1.8-0.16=4.84元，不低于4元，能达到。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "频率分布直方图",
+    "平均数",
+    "销售率与利润",
+    "瓷器产品"
+   ],
+   "checkpointTags": [
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "用样本估计总体的数字特征综合题",
+    "统计案例的完整分析流程"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第21题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 385 250\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"55\" y1=\"215\" x2=\"363\" y2=\"215\"/><line x1=\"55\" y1=\"215\" x2=\"55\" y2=\"32\"/><text x=\"73\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">频率/组距</text><rect x=\"55.0\" y=\"207.02898550724638\" width=\"58.0\" height=\"7.971014492753624\" fill=\"#d9d9d9\"/><line x1=\"55\" y1=\"207.02898550724638\" x2=\"55.0\" y2=\"207.02898550724638\" stroke-dasharray=\"4 3\"/><text x=\"51\" y=\"211.02898550724638\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">0.01</text><rect x=\"113.0\" y=\"183.1159420289855\" width=\"58.0\" height=\"31.884057971014496\" fill=\"#d9d9d9\"/><line x1=\"55\" y1=\"183.1159420289855\" x2=\"113.0\" y2=\"183.1159420289855\" stroke-dasharray=\"4 3\"/><text x=\"51\" y=\"187.1159420289855\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">0.04</text><rect x=\"171.0\" y=\"127.31884057971014\" width=\"58.0\" height=\"87.68115942028986\" fill=\"#d9d9d9\"/><line x1=\"55\" y1=\"127.31884057971014\" x2=\"171.0\" y2=\"127.31884057971014\" stroke-dasharray=\"4 3\"/><text x=\"51\" y=\"131.31884057971013\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">0.11</text><rect x=\"229.0\" y=\"87.46376811594202\" width=\"58.0\" height=\"127.53623188405798\" fill=\"#d9d9d9\"/><line x1=\"55\" y1=\"87.46376811594202\" x2=\"229.0\" y2=\"87.46376811594202\" stroke-dasharray=\"4 3\"/><text x=\"51\" y=\"91.46376811594202\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">0.16</text><rect x=\"287.0\" y=\"71.52173913043478\" width=\"58.0\" height=\"143.47826086956522\" fill=\"#d9d9d9\"/><line x1=\"55\" y1=\"71.52173913043478\" x2=\"287.0\" y2=\"71.52173913043478\" stroke-dasharray=\"4 3\"/><text x=\"51\" y=\"75.52173913043478\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">0.18</text><text x=\"55.0\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">0</text><text x=\"113.0\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">2</text><text x=\"171.0\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">4</text><text x=\"229.0\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">6</text><text x=\"287.0\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">8</text><text x=\"345.0\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">10</text><text x=\"47\" y=\"229\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH9-10-STATISTICS-PROBABILITY-22",
+   "no": 22,
+   "paperId": "mock-xhs9-math-bixiu2-ch9-10-statistics-probability",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "（2023秋·辽宁抚顺·高一抚顺一中校考期末）2022年起，某省将实行“3+1+2”高考模式，为让学生适应新高考的赋分模式，某校在一次校考中使用赋分制给高三年级学生的生物成绩进行赋分，具体赋分方案如下：先按照考生原始分从高到低按比例划定A、B、C、D、E共五个等级，然后在相应赋分区间内利用转换公式进行赋分。A等级排名占比15%，赋分分数区间是86-100；B等级排名占比35%，赋分分数区间是71-85；C等级排名占比35%，赋分分数区间是56-70；D等级排名占比13%，赋分分数区间是41-55；E等级排名占比2%，赋分分数区间是30-40。现从全年级的生物成绩中随机抽取100名学生的原始成绩（未赋分）进行分析，其频率分布直方图如图所示（见图）：（1）求图中a的值；（2）求抽取的这100名学生的原始成绩的众数、平均数和中位数；（3）用样本估计总体的方法，估计该校本次生物成绩原始分不少于多少分才能达到赋分后的B等级及以上（含B等级）？（结果保留整数）",
+   "options": [],
+   "answer": "（1）a=0.030；（2）众数75，平均数71，中位数约73.3；（3）约74分",
+   "analysis": "（1）组距为10，由10·(0.010+0.015+0.015+a+0.025+0.005)=1得a=0.030。（2）最高矩形在[70，80)，众数估计为75。各组频率依次为0.10、0.15、0.15、0.30、0.25、0.05，平均数为45·0.10+55·0.15+65·0.15+75·0.30+85·0.25+95·0.05=71。累计频率至70为0.40，中位数在[70，80)内，为70+10·(0.50-0.40)/0.30≈73.3。（3）B等级及以上占比15%+35%=50%，即原始分须达到中位数约73.3分以上，原始分为整数时至少约74分。",
+   "tags": [
+    "必修第二册·第九章 统计·第十章 概率",
+    "频率分布直方图",
+    "众数平均数中位数",
+    "赋分等级",
+    "样本估计总体"
+   ],
+   "checkpointTags": [
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "用样本的百分位数估计总体"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第九章统计第十章概率第22题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 385 250\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"55\" y1=\"215\" x2=\"363\" y2=\"215\"/><line x1=\"55\" y1=\"215\" x2=\"55\" y2=\"32\"/><text x=\"73\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">频率/组距</text><rect x=\"55.0\" y=\"167.17391304347825\" width=\"48.333333333333336\" height=\"47.82608695652175\" fill=\"#d9d9d9\"/><line x1=\"55\" y1=\"167.17391304347825\" x2=\"55.0\" y2=\"167.17391304347825\" stroke-dasharray=\"4 3\"/><text x=\"51\" y=\"171.17391304347825\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">0.010</text><rect x=\"103.33333333333334\" y=\"143.26086956521738\" width=\"48.333333333333336\" height=\"71.73913043478262\" fill=\"#d9d9d9\"/><line x1=\"55\" y1=\"143.26086956521738\" x2=\"103.33333333333334\" y2=\"143.26086956521738\" stroke-dasharray=\"4 3\"/><text x=\"51\" y=\"147.26086956521738\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">0.015</text><rect x=\"151.66666666666669\" y=\"143.26086956521738\" width=\"48.333333333333336\" height=\"71.73913043478262\" fill=\"#d9d9d9\"/><rect x=\"200.0\" y=\"71.52173913043475\" width=\"48.333333333333336\" height=\"143.47826086956525\" fill=\"#d9d9d9\"/><line x1=\"55\" y1=\"71.52173913043475\" x2=\"200.0\" y2=\"71.52173913043475\" stroke-dasharray=\"4 3\"/><text x=\"51\" y=\"75.52173913043475\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">a</text><rect x=\"248.33333333333334\" y=\"95.43478260869564\" width=\"48.333333333333336\" height=\"119.56521739130436\" fill=\"#d9d9d9\"/><line x1=\"55\" y1=\"95.43478260869564\" x2=\"248.33333333333334\" y2=\"95.43478260869564\" stroke-dasharray=\"4 3\"/><text x=\"51\" y=\"99.43478260869564\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">0.025</text><rect x=\"296.6666666666667\" y=\"191.08695652173913\" width=\"48.333333333333336\" height=\"23.913043478260875\" fill=\"#d9d9d9\"/><line x1=\"55\" y1=\"191.08695652173913\" x2=\"296.6666666666667\" y2=\"191.08695652173913\" stroke-dasharray=\"4 3\"/><text x=\"51\" y=\"195.08695652173913\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">0.005</text><text x=\"55.0\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">40</text><text x=\"103.33333333333334\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">50</text><text x=\"151.66666666666669\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">60</text><text x=\"200.0\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">70</text><text x=\"248.33333333333334\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">80</text><text x=\"296.6666666666667\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">90</text><text x=\"345.0\" y=\"233\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">100</text><text x=\"47\" y=\"229\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text></svg>"
+  }
+ ]
+}

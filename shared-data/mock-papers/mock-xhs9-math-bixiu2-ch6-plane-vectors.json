@@ -1,0 +1,673 @@
+{
+ "answerNote": "图片6张（f094-f099）为试卷6页，无答案，全部自制参考答案并逐题独立复算。22题：单选8（每题5分）、多选4（每题5分）、填空4（每题5分，第16题两空2+3分）、解答6（第17题10分、其余每题12分，卷面标注），总分150分；时长卷面未标注，推定120分钟。第1题B选项右端为数0而非零向量、D正确；第4题原卷cos后有印刷杂点，按cosB理解并已注明；第12题四选项均正确。图依赖题（第7、8、14、16、20、21题）带重绘SVG（第7题为示意图、顶点字母齐全）。向量解析只用坐标、数量积与投影。查重：对照存量检索特征词无命中，为新增。",
+ "paper": {
+  "id": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+  "province": "全国",
+  "subject": "数学",
+  "year": 2025,
+  "duration": 120,
+  "totalScore": 150
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-01",
+   "no": 1,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2023上·新疆·高二校考阶段练习）下列说法正确的是（　）",
+   "options": [
+    "A. 若|a|<|b|，则a<b（向量）",
+    "B. 若a、b互为相反向量，则a+b=0",
+    "C. 空间中两平行向量相等",
+    "D. 在四边形ABCD中，AB-AD=DB（向量）"
+   ],
+   "answer": "D",
+   "analysis": "自制参考答案（原卷无答案，下同）。向量不能比较大小，A错误；相反向量之和为零向量而非数0，B按卷面写法错误；平行向量方向相同或相反、长度未必相等，C错误；AB-AD=DB，D正确。故选D。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "向量概念",
+    "相反向量",
+    "平行向量",
+    "向量减法"
+   ],
+   "checkpointTags": [
+    "向量概念的辨析题",
+    "零向量、单位向量、相等向量与共线向量",
+    "向量的加法与减法（三角形法则、平行四边形法则）"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第1题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-02",
+   "no": 2,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2023·云南·高二学业考试）化简AC-BD+CD-AB得（向量）（　）",
+   "options": [
+    "A. AB",
+    "B. DA",
+    "C. BC",
+    "D. 0（零向量）"
+   ],
+   "answer": "D",
+   "analysis": "AC-BD+CD-AB=(AC+CD)-(AB+BD)=AD-AD=0（零向量）。故选D。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "向量加减法",
+    "化简",
+    "三角形法则",
+    "零向量"
+   ],
+   "checkpointTags": [
+    "向量的加法与减法（三角形法则、平行四边形法则）",
+    "向量概念的辨析题",
+    "零向量、单位向量、相等向量与共线向量"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第2题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-03",
+   "no": 3,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2023上·湖北黄冈·高三校联考期中）在平行四边形ABCD中，点M、N分别在线段AB和CD上，满足AM=λMB，CN=λND（向量），若MN=-(1/2)AB+AD（向量），则实数λ=（　）",
+   "options": [
+    "A. 4",
+    "B. 3",
+    "C. 2",
+    "D. 1"
+   ],
+   "answer": "B",
+   "analysis": "以AB、AD为基底：AM=[λ/(1+λ)]AB，DN=[1/(1+λ)]DC=[1/(1+λ)]AB，故MN=MA+AD+DN=[(1-λ)/(1+λ)]AB+AD。由(1-λ)/(1+λ)=-1/2解得λ=3。故选B。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "平行四边形",
+    "基底表示",
+    "分点向量",
+    "求参数"
+   ],
+   "checkpointTags": [
+    "平面向量基本定理与基底",
+    "向量的数乘运算",
+    "向量共线定理"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第3题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-04",
+   "no": 4,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2023上·河南焦作·高二石家庄市第九中学校考期末）在△ABC中，∠A、∠B、∠C的对边分别为a、b、c，若bcos(A+B)=(c-2a)cosB，则∠B=（　）",
+   "options": [
+    "A. π/6",
+    "B. π/3",
+    "C. π/2",
+    "D. 2π/3"
+   ],
+   "answer": "B",
+   "analysis": "cos(A+B)=-cosC，由正弦定理得-sinBcosC=(sinC-2sinA)cosB，整理得-sin(B+C)=-2sinAcosB，即sinA=2sinAcosB。sinA≠0，故cosB=1/2，B=π/3。故选B。注：原卷“cos? B”中问号为印刷杂点，按cosB理解。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "正弦定理",
+    "边角互化",
+    "诱导公式",
+    "求角"
+   ],
+   "checkpointTags": [
+    "正弦定理",
+    "边角互化与齐次式处理",
+    "解三角形与三角恒等变换的综合"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第4题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-05",
+   "no": 5,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2023上·黑龙江哈尔滨·高三哈尔滨三中校考期中）已知△ABC中，角A、B、C所对的边分别是a、b、c，若sinC=2sinBcosA，且(a+b-c)(b+c+a)=2ab，那么△ABC是（　）",
+   "options": [
+    "A. 直角三角形",
+    "B. 等腰三角形",
+    "C. 等边三角形",
+    "D. 等腰直角三角形"
+   ],
+   "answer": "D",
+   "analysis": "sinC=sin(A+B)=sinAcosB+cosAsinB=2sinBcosA，得sinAcosB=cosAsinB，即sin(A-B)=0，A=B。又(a+b-c)(a+b+c)=(a+b)²-c²=2ab，得a²+b²=c²，C为直角。故△ABC为等腰直角三角形，选D。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "判断三角形形状",
+    "正弦定理",
+    "勾股定理",
+    "等腰直角"
+   ],
+   "checkpointTags": [
+    "判断三角形的形状",
+    "边角互化与齐次式处理",
+    "解三角形与三角恒等变换的综合"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第5题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-06",
+   "no": 6,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2023上·广东梅州·高三校考阶段练习）已知集合M={(x，y)|y=f(x)}，若对于任意实数对(x₁，y₁)∈M，存在(x₂，y₂)∈M，使得x₁x₂+y₁y₂=0成立，则称集合M是“垂直对点集”。给出下列四个集合：①M={(x，y)|y=1/x}；②M={(x，y)|y=eˣ-2}；③M={(x，y)|y=cosx}；④M={(x，y)|y=lnx}。其中是“垂直对点集”的序号是（　）",
+   "options": [
+    "A. ①②④",
+    "B. ②③",
+    "C. ③④",
+    "D. ①③④"
+   ],
+   "answer": "B",
+   "analysis": "①须x₁x₂+1/(x₁x₂)=0，实数t+1/t不可能为0，不合。②固定(x₁，y₁)，函数h(t)=x₁t+(e^{x₁}-2)(eᵗ-2)连续：y₁>0时t→-∞、+∞时h分别趋于负、正；y₁<0且x₁>0时h(ln2)=x₁ln2>0而t→+∞时h趋于负；x₁≤0时两端异号或可直接取t=ln2，均存在零点，符合。③x₁≠0时h(t)=x₁t+cosx₁cost两端异号，x₁=0时取t=π/2，符合。④取x₁=0.9，x₁x₂+lnx₁lnx₂对一切x₂>0均为正（最小值在x₂=-lnx₁/x₁处取得且为正），不存在垂直点，不合。故选B。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "垂直对点集",
+    "数量积为零",
+    "函数图像",
+    "存在性判断"
+   ],
+   "checkpointTags": [
+    "数量积判定垂直与求投影",
+    "向量的数量积的概念与几何意义",
+    "平面向量综合问题（几何图形中的向量表示与最值）"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第6题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-07",
+   "no": 7,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2023上·黑龙江齐齐哈尔·高三统考期中）世界上最大的球形建筑是位于瑞典斯德哥尔摩的爱立信球形体育馆（瑞典语：Ericsson Globe），在世界上最大的瑞典太阳系模型中，由该体育馆代表太阳的位置，其外形像一个大高尔夫球，可容纳16000名观众观看表演和演唱会，或14119名观众观看冰上曲棍球比赛。某数学兴趣小组为了测得爱立信体育馆的直径，在体育馆外围测得AB=40√6m，CD=80m，∠ACB=45°，∠ABC=∠ACD=60°（其中A、B、C、D四点共面），据此可估计该体育馆的直径AD大约为（　）（参考数据：√3≈1.732，√7≈2.646）",
+   "options": [
+    "A. 98m",
+    "B. 102m",
+    "C. 106m",
+    "D. 122m"
+   ],
+   "answer": "C",
+   "analysis": "在△ABC中由正弦定理AC/sin60°=AB/sin45°，得AC=40√6·(√3/2)/(√2/2)=120m。在△ACD中由余弦定理AD²=AC²+CD²-2·AC·CD·cos60°=120²+80²-120·80=11200，AD=40√7≈105.8m，约为106m。故选C。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "测量问题",
+    "正弦定理",
+    "余弦定理",
+    "体育馆直径"
+   ],
+   "checkpointTags": [
+    "测量问题（距离、高度、角度建模）",
+    "正弦定理",
+    "余弦定理及其推论"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第7题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M70 190 A95 95 0 0 1 285 190\" fill=\"#e8e8e8\"/><line x1=\"45\" y1=\"215\" x2=\"330\" y2=\"215\"/><circle cx=\"78\" cy=\"120\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"66\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"285\" cy=\"175\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"297\" y=\"179\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><circle cx=\"70\" cy=\"215\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"70\" y=\"235\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"185\" cy=\"215\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"185\" y=\"235\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><line x1=\"70\" y1=\"215\" x2=\"78\" y2=\"120\"/><line x1=\"185\" y1=\"215\" x2=\"78\" y2=\"120\"/><line x1=\"185\" y1=\"215\" x2=\"285\" y2=\"175\"/><line x1=\"78\" y1=\"120\" x2=\"285\" y2=\"175\" stroke-dasharray=\"5 4\"/><text x=\"180\" y=\"245\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A、D 为直径两端（示意图，不按比例）</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-08",
+   "no": 8,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2023上·黑龙江双鸭山·高三双鸭山一中校考阶段练习）如图，在△ABC中，BD=(2/3)BC（向量），E为线段AD上的动点，且CE=xCA+yCB（向量），则2/x+6/y的最小值为（　）",
+   "options": [
+    "A. 8",
+    "B. 12",
+    "C. 32",
+    "D. 16"
+   ],
+   "answer": "C",
+   "analysis": "设E在AD上且AE=tAD（0≤t≤1），用CA、CB表示得CE=(1-t)CA+(t/3)CB，故x=1-t、y=t/3，x+3y=1且x、y>0（端点处表达式无意义，取内点）。2/x+6/y=(2/x+6/y)(x+3y)=20+6(y/x+x/y)≥20+12=32，当x=y=1/4时取等号。故选C。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "基底表示",
+    "动点问题",
+    "基本不等式",
+    "最小值"
+   ],
+   "checkpointTags": [
+    "平面向量基本定理与基底",
+    "平面向量综合问题（几何图形中的向量表示与最值）",
+    "向量法与坐标法的选择"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第8题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 235\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"45\" y1=\"200\" x2=\"315\" y2=\"200\"/><line x1=\"45\" y1=\"200\" x2=\"150\" y2=\"60\"/><line x1=\"150\" y1=\"60\" x2=\"315\" y2=\"200\"/><line x1=\"150\" y1=\"60\" x2=\"235\" y2=\"200\"/><line x1=\"315\" y1=\"200\" x2=\"185\" y2=\"140\"/><circle cx=\"150\" cy=\"60\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"150\" y=\"50\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"45\" cy=\"200\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"33\" y=\"205\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"315\" cy=\"200\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"328\" y=\"205\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"235\" cy=\"200\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"235\" y=\"220\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><circle cx=\"185\" cy=\"140\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"172\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-09",
+   "no": 9,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2023上·福建龙岩·高三校联考期中）已知向量a=(1，-2)，b=(x，y)，c=b-a，下列结论正确的是（　）",
+   "options": [
+    "A. 若a∥b，则y=-2x",
+    "B. 若a∥b，则x=2y",
+    "C. 若a⊥b，x+y=3，则a在c上的投影向量为-(1/2)c",
+    "D. 若a⊥b，x+y=3，则a在c上的投影向量为-(√10/2)c"
+   ],
+   "answer": "AC",
+   "analysis": "a∥b等价于1·y-(-2)·x=0，即y=-2x，A正确、B错误。a⊥b得x-2y=0，又x+y=3，解得x=2、y=1，c=b-a=(1，3)。a在c上的投影向量为[(a·c)/|c|²]c，a·c=1-6=-5，|c|²=10，故为-(1/2)c，C正确、D错误。故选AC。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "向量平行坐标",
+    "向量垂直",
+    "投影向量",
+    "坐标运算"
+   ],
+   "checkpointTags": [
+    "向量共线的坐标表示",
+    "数量积的坐标表示（模、夹角、垂直）",
+    "数量积判定垂直与求投影"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第9题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-10",
+   "no": 10,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2023·安徽·池州市第一中学校联考模拟预测）在△ABC中，AB=√3，B=60°，若满足条件的三角形有两个，则AC边的取值可能是（　）",
+   "options": [
+    "A. 1.5",
+    "B. 1.6",
+    "C. 1.7",
+    "D. 1.8"
+   ],
+   "answer": "BC",
+   "analysis": "A到BC所在直线的距离为AB·sin60°=3/2。已知角B、邻边AB与对边AC时，有两解当且仅当3/2<AC<AB=√3≈1.732，故AC可取1.6、1.7。故选BC。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "解三角形个数",
+    "正弦定理",
+    "两解条件",
+    "边长范围"
+   ],
+   "checkpointTags": [
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "正弦定理",
+    "解三角形中的范围与最值问题"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第10题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-11",
+   "no": 11,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2024上·广东深圳·高三深圳中学校考阶段练习）在平面直角坐标系中，O为坐标原点，已知向量OA=(1，-3)，OB=(2，-1)，OC=(k+1，k-1)，若∠BAC为锐角，则实数k的值可以是（　）",
+   "options": [
+    "A. -2",
+    "B. -1",
+    "C. 1",
+    "D. 2"
+   ],
+   "answer": "BC",
+   "analysis": "AB=(1，2)，AC=(k，k+2)。∠BAC为锐角须AB·AC=k+2(k+2)=3k+4>0且A、B、C不共线。3k+4>0得k>-4/3；共线时1·(k+2)-2k=0得k=2，须排除。故k可取-1、1，选BC。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "锐角条件",
+    "数量积坐标",
+    "共线排除",
+    "参数取值"
+   ],
+   "checkpointTags": [
+    "数量积的坐标表示（模、夹角、垂直）",
+    "向量的坐标表示与坐标运算",
+    "向量共线的坐标表示"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第11题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-12",
+   "no": 12,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2023上·湖北黄石·高二阳新县第一中学校联考期中）△ABC的内角A、B、C的对边分别为a、b、c，已知A=π/3，a=√3（　）",
+   "options": [
+    "A. 若三角形ABC的面积为√3/2，则sinBsinC=1/2",
+    "B. 若△ABC仅有一解，则b∈(0，√3]",
+    "C. 若b-c=(√3/3)a，则△ABC为直角三角形",
+    "D. 若BC边上的中线AD长为√11/2，则三角形ABC的面积为√3"
+   ],
+   "answer": "ABCD",
+   "analysis": "由正弦定理2R=a/sinA=2。A：面积(1/2)bcsinA=√3/2得bc=2，又b=2sinB、c=2sinC，故sinBsinC=1/2，正确。B：A为锐角，b≤a时仅有一解，b∈(0，√3]，正确。C：b-c=1，即2(sinB-sinC)=1，结合B+C=2π/3得sin[(B-C)/2]=1/2，B-C=π/3，解得B=π/2、C=π/6，为直角三角形，正确。D：中线长公式给出b²+c²=2·(11/4)+a²/2=7，余弦定理a²=b²+c²-bc得bc=4，面积为(1/2)·4·sin(π/3)=√3，正确。故选ABCD。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "正弦定理",
+    "解的个数",
+    "中线长",
+    "三角形面积"
+   ],
+   "checkpointTags": [
+    "正弦定理",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "三角形面积公式体系"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第12题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-13",
+   "no": 13,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "（2022上·黑龙江鸡西·高三校考期末）设a=(1，2)，b=(2，λ)，a·b=4，则a在b方向上的投影为______。",
+   "options": [],
+   "answer": "4√5/5",
+   "analysis": "a·b=2+2λ=4得λ=1，b=(2，1)，|b|=√5。a在b方向上的投影为(a·b)/|b|=4/√5=4√5/5。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "数量积坐标",
+    "投影",
+    "求参数",
+    "向量模"
+   ],
+   "checkpointTags": [
+    "数量积的坐标表示（模、夹角、垂直）",
+    "数量积判定垂直与求投影",
+    "向量的坐标表示与坐标运算"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第13题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-14",
+   "no": 14,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "（2023上·全国·高三专题练习）如图，小刚同学从楼顶A处看楼下公园的湖边D处的俯角为65°，看另一边B处的俯角为25°，楼高AC为25米，则楼下公园的湖宽BD=______m。（结果精确到1米，参考数据：sin25°≈0.42，tan25°≈0.47，sin65°≈0.91，tan65°≈2.14）",
+   "options": [],
+   "answer": "42",
+   "analysis": "CD=AC/tan65°≈25/2.14，CB=AC/tan25°≈25/0.47，湖宽BD=CB-CD≈53.2-11.7=41.5m，精确到1米为42m。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "俯角",
+    "测量问题",
+    "正切",
+    "湖宽"
+   ],
+   "checkpointTags": [
+    "测量问题（距离、高度、角度建模）",
+    "解三角形的综合计算（多小问递进）",
+    "正弦定理"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第14题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"20\" y1=\"205\" x2=\"120\" y2=\"205\"/><rect x=\"52\" y=\"45\" width=\"20\" height=\"160\"/><circle cx=\"72\" cy=\"45\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"86\" y=\"41\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"62\" cy=\"205\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"62\" y=\"225\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"125\" cy=\"205\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"125\" y=\"225\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><circle cx=\"325\" cy=\"205\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"335\" y=\"210\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><line x1=\"72\" y1=\"45\" x2=\"125\" y2=\"205\"/><line x1=\"72\" y1=\"45\" x2=\"325\" y2=\"205\"/><line x1=\"72\" y1=\"45\" x2=\"150\" y2=\"45\" stroke-dasharray=\"5 4\"/><ellipse cx=\"225\" cy=\"200\" rx=\"95\" ry=\"16\" fill=\"#d9d9d9\"/><text x=\"225\" y=\"192\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">湖</text><text x=\"95\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">65°/25° 俯角</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-15",
+   "no": 15,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "（2023上·湖南永州·高三校考阶段练习）已知平面向量a=(2，2)，b=(1，m)，且|2a-b|=|a+b|，则m=______。",
+   "options": [],
+   "answer": "1",
+   "analysis": "2a-b=(3，4-m)，a+b=(3，2+m)。由模相等得9+(4-m)²=9+(2+m)²，即16-8m=4+4m，解得m=1。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "向量模坐标",
+    "坐标运算",
+    "求参数",
+    "等式求解"
+   ],
+   "checkpointTags": [
+    "数量积的坐标表示（模、夹角、垂直）",
+    "向量的坐标表示与坐标运算",
+    "数量积的运算律与夹角、模的计算"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第15题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-16",
+   "no": 16,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "（2022下·江苏南通·高一海安市曲塘中学校考期中）克罗狄斯·托勒密（Ptolemy）所著的《天文集》中讲述了制作弦表的原理，其中涉及如下定理：任意凸四边形中，两条对角线的乘积小于或等于两组对边乘积之和，当且仅当对角互补时取等号。根据以上材料，完成下题：如图，半圆O的半径为1，A为直径延长线上的一点，OA=2，B为半圆上一点，以AB为一边作等边三角形ABC，则线段OC最大值=______，此时∠AOC=______。",
+   "options": [],
+   "answer": "3；π/3",
+   "analysis": "以O为原点、OA为x轴正方向建系，A=(2，0)，设B=(cosθ，sinθ)（0≤θ≤π）。按图示方位，C由B绕A顺时针旋转60°得到，计算得C=(1，√3)+(cos(θ-60°)，sin(θ-60°))。第一项是长为2、方向角60°的向量，第二项是单位向量，故OC≤2+1=3，当θ-60°=60°即θ=120°时取等号，此时OC方向角为60°，∠AOC=π/3。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "等边三角形",
+    "旋转变换",
+    "坐标法",
+    "线段最大值"
+   ],
+   "checkpointTags": [
+    "用坐标法解决平面几何问题",
+    "平面向量综合问题（几何图形中的向量表示与最值）",
+    "向量在平面几何证明中的应用"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第16题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 245\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M35 195 A85 85 0 0 1 205 195\"/><line x1=\"20\" y1=\"195\" x2=\"330\" y2=\"195\"/><circle cx=\"120\" cy=\"195\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"120\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><circle cx=\"290\" cy=\"195\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"290\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"78\" cy=\"122\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"65\" y=\"118\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"275\" cy=\"55\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"287\" y=\"49\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><line x1=\"78\" y1=\"122\" x2=\"290\" y2=\"195\"/><line x1=\"290\" y1=\"195\" x2=\"275\" y2=\"55\"/><line x1=\"78\" y1=\"122\" x2=\"275\" y2=\"55\"/><line x1=\"120\" y1=\"195\" x2=\"78\" y2=\"122\"/><line x1=\"120\" y1=\"195\" x2=\"275\" y2=\"55\" stroke-dasharray=\"5 4\"/><text x=\"180\" y=\"230\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">半圆半径1，OA=2，△ABC为等边三角形</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-17",
+   "no": 17,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "解答",
+   "score": 10,
+   "stem": "（2019下·河南鹤壁·高一统考期末）已知|a|=2，|b|=3，(2a-3b)·(2a+b)=-7。（1）求|a+b|；（2）求向量a与a+b的夹角的余弦值。",
+   "options": [],
+   "answer": "（1）√15；（2）√15/6",
+   "analysis": "（1）(2a-3b)·(2a+b)=4|a|²-4a·b-3|b|²=16-4a·b-27=-7，得a·b=1。|a+b|²=|a|²+|b|²+2a·b=4+9+2=15，|a+b|=√15。（2）a·(a+b)=|a|²+a·b=5，夹角余弦为5/(|a||a+b|)=5/(2√15)=√15/6。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "数量积运算律",
+    "向量模",
+    "夹角余弦",
+    "展开计算"
+   ],
+   "checkpointTags": [
+    "数量积的运算律与夹角、模的计算",
+    "向量的数量积的概念与几何意义",
+    "数量积判定垂直与求投影"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第17题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-18",
+   "no": 18,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "（2023上·云南·高三校联考阶段练习）△ABC的内角A、B、C的对边分别为a、b、c，已知(a cosB-b cosA)/(a cosB+b cosA)=(b+c)/c。（1）求角A的值；（2）若△ABC的面积为√3，BC边上的中线长为1，求a的值。",
+   "options": [],
+   "answer": "（1）A=2π/3；（2）a=2√3",
+   "analysis": "（1）由投影关系a cosB+b cosA=c，且a cosB-b cosA=(a²-b²)/c（用余弦定理代入可得）。原式化为(a²-b²)/c²=(b+c)/c，即a²-b²=bc+c²，a²=b²+c²+bc。由余弦定理cosA=(b²+c²-a²)/(2bc)=-1/2，A=2π/3。（2）面积(1/2)bcsinA=√3得bc=4。BC边中线长为1给出b²+c²=2·1²+a²/2，又a²=b²+c²+bc=b²+c²+4，联立得b²+c²=8、a²=12，a=2√3。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "余弦定理",
+    "投影关系",
+    "中线长",
+    "三角形面积"
+   ],
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "边角互化与齐次式处理",
+    "三角形面积公式体系"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第18题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-19",
+   "no": 19,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "（2022上·河南省直辖县级单位·高二河南省济源第一中学校考期末）在①向量m=(b，√3a)，n=(sinA，-cosB)，且m⊥n；②b/(√3cosB)=c/sinC；③a²+c²-b²+2ac=2√3bc sinA，这三个条件中任选一个，补充在下面问题的横线上，并加以解答。已知△ABC中，内角A、B、C所对的边分别为a、b、c，______。（1）求角B的大小；（2）若b=3，a-c=2，求△ABC的面积。",
+   "options": [],
+   "answer": "（1）B=π/3（任选一条件均可）；（2）5√3/4",
+   "analysis": "选①：m⊥n得b sinA-√3a cosB=0，由正弦定理sinBsinA=√3sinAcosB，tanB=√3，B=π/3。选②：c/sinC=2R，b=2RsinB，原式化为sinB/(√3cosB)=1，tanB=√3，B=π/3。选③：a²+c²-b²=2ac cosB，原式化为2ac(cosB+1)=2√3bc sinA，由正弦定理约去公共因子得cosB+1=√3sinB，即2sin(B-π/6)=1，B∈(0，π)得B=π/3。（2）由余弦定理b²=a²+c²-2ac cosB=(a-c)²+ac，即9=4+ac，ac=5。面积为(1/2)ac sinB=5√3/4。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "三选一条件",
+    "向量垂直",
+    "正弦定理",
+    "余弦定理面积"
+   ],
+   "checkpointTags": [
+    "数量积的坐标表示（模、夹角、垂直）",
+    "正弦定理",
+    "余弦定理及其推论"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第19题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-20",
+   "no": 20,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "（2023下·河北沧州·高一校联考期中）如图，在△OAB中，点C是AB的中点，点D在线段OB上，且OD=2DB，设OA=a，OB=b（向量）。（1）若|a|=2，|b|=3，且a与b的夹角为π/6，求(2a+b)·(a-b)；（2）若向量OA与OC+kDA共线，求实数k的值。",
+   "options": [],
+   "answer": "（1）-1-3√3；（2）k=3/4",
+   "analysis": "（1）a·b=|a||b|cos(π/6)=3√3。(2a+b)·(a-b)=2|a|²-a·b-|b|²=8-3√3-9=-1-3√3。（2）OC=(a+b)/2，OD=(2/3)b，DA=a-(2/3)b，故OC+kDA=(1/2+k)a+(1/2-2k/3)b。它与OA=a共线且a、b不共线，须b的系数为0：1/2-2k/3=0，k=3/4。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "中点向量",
+    "数量积",
+    "向量共线",
+    "基底表示"
+   ],
+   "checkpointTags": [
+    "平面向量基本定理与基底",
+    "数量积的运算律与夹角、模的计算",
+    "向量共线定理"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第20题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 235\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"40\" y1=\"200\" x2=\"325\" y2=\"200\"/><line x1=\"40\" y1=\"200\" x2=\"190\" y2=\"55\"/><line x1=\"190\" y1=\"55\" x2=\"325\" y2=\"200\"/><line x1=\"40\" y1=\"200\" x2=\"258\" y2=\"128\"/><line x1=\"190\" y1=\"55\" x2=\"235\" y2=\"200\"/><circle cx=\"40\" cy=\"200\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"28\" y=\"205\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><circle cx=\"190\" cy=\"55\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"190\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"325\" cy=\"200\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"338\" y=\"205\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"258\" cy=\"128\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"272\" y=\"124\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"235\" cy=\"200\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"235\" y=\"220\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-21",
+   "no": 21,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "（2023下·上海杨浦·高一上海市控江中学校考期末）如图，设ABCDEF是半径为1的圆O的内接正六边形，M是圆O上的动点。（1）求|AB+BC-AM|的最大值（向量）；（2）求证：MA²+MD²为定值；（3）对于平面中的点P，存在实数x与y，使得OP=xOE+yOF（向量），若点P是正六边形ABCDEF内的动点（包含边界），求x-y的最小值。",
+   "options": [],
+   "answer": "（1）2；（2）定值为4，证明见解析；（3）-2",
+   "analysis": "（1）AB+BC-AM=AC-AM=MC，M在圆O上，|MC|最大为直径长2。（2）A、D为对径点，O为AD中点。由中线长公式MA²+MD²=2MO²+AD²/2=2·1+4/2=4，为定值。（3）以O为原点建系，由图示方位OE=(√3/2，-1/2)、OF=(√3/2，1/2)。设P=(X，Y)，由OP=xOE+yOF得Y=(y-x)/2，即x-y=-2Y。P在正六边形内时Y最大为A点纵坐标1，故x-y最小值为-2。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "正六边形",
+    "向量化简",
+    "定值证明",
+    "坐标表示最值"
+   ],
+   "checkpointTags": [
+    "向量的加法与减法（三角形法则、平行四边形法则）",
+    "用坐标法解决平面几何问题",
+    "平面向量综合问题（几何图形中的向量表示与最值）"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第21题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 315\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><circle cx=\"180\" cy=\"155\" r=\"122\"/><line x1=\"180\" y1=\"35\" x2=\"75\" y2=\"95\"/><line x1=\"75\" y1=\"95\" x2=\"75\" y2=\"215\"/><line x1=\"75\" y1=\"215\" x2=\"180\" y2=\"275\"/><line x1=\"180\" y1=\"275\" x2=\"285\" y2=\"215\"/><line x1=\"285\" y1=\"215\" x2=\"285\" y2=\"95\"/><line x1=\"285\" y1=\"95\" x2=\"180\" y2=\"35\"/><circle cx=\"180\" cy=\"35\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"180\" y=\"25\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"75\" cy=\"95\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"61\" y=\"99\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"75\" cy=\"215\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"61\" y=\"219\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"180\" cy=\"275\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"180\" y=\"295\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><circle cx=\"285\" cy=\"215\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"299\" y=\"219\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><circle cx=\"285\" cy=\"95\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"299\" y=\"99\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">F</text><circle cx=\"180\" cy=\"155\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"194\" y=\"159\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS9-MATH-BIXIU2-CH6-PLANE-VECTORS-22",
+   "no": 22,
+   "paperId": "mock-xhs9-math-bixiu2-ch6-plane-vectors",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "（2023上·安徽合肥·高三合肥一中校考阶段练习）在△ABC中，角A、B、C的对边分别为a、b、c，且sinC=(c/3)cos(B/2)，b=3。（1）求△ABC外接圆的面积；（2）若△ABC为锐角三角形，求(b²+c²)/a²的取值范围。",
+   "options": [],
+   "answer": "（1）3π；（2）(1，7)",
+   "analysis": "（1）设外接圆半径为R。c=2RsinC代入已知式得1=(2R/3)cos(B/2)；又b=2RsinB=4Rsin(B/2)cos(B/2)=3。两式联立消去R得6sin(B/2)=3，sin(B/2)=1/2，B/2∈(0，π/2)得B=π/3。进而R=3/[2cos(π/6)]=√3，外接圆面积为πR²=3π。（2）B=π/3且三角形为锐角，A∈(π/6，π/2)，C=2π/3-A。记t=c/a=sinC/sinA=(√3/2)cotA+1/2，随A增大而减小，t∈(1/2，2)。由余弦定理9=b²=a²+c²-ac，得9/a²=1+t²-t，故(b²+c²)/a²=9/a²+t²=2t²-t+1，在t>1/2时单调递增，取值范围为(1，7)。",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "正弦定理",
+    "外接圆半径",
+    "锐角三角形",
+    "比值范围"
+   ],
+   "checkpointTags": [
+    "正弦定理",
+    "解三角形中的范围与最值问题",
+    "余弦定理及其推论"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第六章平面向量及其应用第22题（小红书公开帖）"
+  }
+ ]
+}
