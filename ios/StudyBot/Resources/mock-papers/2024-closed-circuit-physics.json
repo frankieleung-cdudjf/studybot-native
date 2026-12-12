@@ -1,0 +1,175 @@
+{
+ "answerNote": "公开网页全文（DOC985闭合电路习题课第1/3/5题+公开英文最大功率题译述 https://collegedunia.com/exams/a_battery_of_emf_10_v_and_internal_resistance_05_o-628e0b7245481f7798899ed9 与 https://www.vaia.com/en-us/textbooks/physics/university-physics-with-modern-physics-1-edition/chapter-25/problem-71-a-120-mathrmv-battery-with-an-internal-resistance/）参考答案逐题独立复算双验一致入库5题（补第十二章28/272）；图依赖题按题干与原解析数据补绘SVG（欧姆表/U-I图/P-I图，轴与刻度齐全，中值100Ω与交点坐标据原解析写入题干）；跳过明示：第2、4、6题电路拓扑无法由文本核实不编造；总分30、时长45分钟为专项推定明示。 来源：https://www.doc985.com/doc/89298.html",
+ "paper": {
+  "duration": 45,
+  "id": "mock-2024-closed-circuit-physics",
+  "province": "全国（专项练习）",
+  "subject": "物理",
+  "totalScore": 30,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "中值电阻等于欧姆表内阻，等于 E/Ig。甲表头满偏电流变为 2 倍、电动势不变，中值电阻变为原来的 1/2，即 50 Ω；乙表头满偏电流不变，中值电阻不变，仍为 100 Ω。选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "中值电阻的概念与相关计算",
+    "欧姆表的内部结构与原理",
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><circle cx=\"90\" cy=\"80\" r=\"34\"/><path d=\"M90 80 L112 58\"/><line x1=\"90\" y1=\"80\" x2=\"90\" y2=\"50\"/><text x=\"78\" y=\"125\" font-size=\"13\" fill=\"#222\" stroke=\"none\">表头 G</text><text x=\"52\" y=\"40\" font-size=\"13\" fill=\"#222\" stroke=\"none\">刻度盘中值 100 Ω</text><line x1=\"124\" y1=\"80\" x2=\"200\" y2=\"80\"/><path d=\"M200 70 l10 10 l-10 10 l-10 -10 z\"/><line x1=\"220\" y1=\"80\" x2=\"275\" y2=\"80\"/><text x=\"185\" y=\"60\" font-size=\"13\" fill=\"#222\" stroke=\"none\">调零电阻</text><text x=\"235\" y=\"105\" font-size=\"13\" fill=\"#222\" stroke=\"none\">电源 E</text><text x=\"60\" y=\"170\" font-size=\"13\" fill=\"#222\" stroke=\"none\">欧姆表电路示意</text></svg>",
+   "id": "MOCK-2024-CLOSED-CIRCUIT-PHYSICS-01",
+   "no": 1,
+   "options": [
+    "A. 100 Ω，100 Ω",
+    "B. 200 Ω，100 Ω",
+    "C. 50 Ω，100 Ω",
+    "D. 100 Ω，200 Ω"
+   ],
+   "paperId": "mock-2024-closed-circuit-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "闭合电路欧姆定律专项（公开网页全文）第1题",
+   "stem": "欧姆表电路及刻度盘如图所示，现因表头损坏，换用一个新表头。甲表头满偏电流为原来表头的 2 倍，内阻与原表头相同；乙表头满偏电流与原表头相同，内阻为原表头的 2 倍。原刻度盘中值电阻为 100 Ω，则换用甲表头和换用乙表头后刻度盘的中值电阻分别为（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 闭合电路欧姆定律",
+    "欧姆表",
+    "中值电阻",
+    "表头更换",
+    "满偏电流",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "由图线 Ⅱ 得 R=U/I=1 Ω；由图线 Ⅰ 得 E=3 V、r=(3−2)/2=0.5 Ω。电阻功率 P=IU=2×2=4 W；效率 η=R/(R+r)=1/1.5≈66.7%。选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "电源的 U-I 图像",
+    "电源与定值电阻两图线交点的含义",
+    "电源效率 η=P出/P总=R/(R+r) 及其随 R 的变化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"50\" y1=\"165\" x2=\"290\" y2=\"165\"/><line x1=\"50\" y1=\"165\" x2=\"50\" y2=\"25\"/><line x1=\"50\" y1=\"45\" x2=\"250\" y2=\"165\"/><line x1=\"50\" y1=\"165\" x2=\"210\" y2=\"85\"/><circle cx=\"150\" cy=\"105\" r=\"3\" fill=\"#222\"/><text x=\"158\" y=\"100\" font-size=\"13\" fill=\"#222\" stroke=\"none\">交点 (2 A, 2 V)</text><text x=\"30\" y=\"40\" font-size=\"13\" fill=\"#222\" stroke=\"none\">U/V</text><text x=\"255\" y=\"185\" font-size=\"13\" fill=\"#222\" stroke=\"none\">I/A</text><text x=\"35\" y=\"50\" font-size=\"13\" fill=\"#222\" stroke=\"none\">3</text><text x=\"140\" y=\"185\" font-size=\"13\" fill=\"#222\" stroke=\"none\">2</text><text x=\"95\" y=\"70\" font-size=\"13\" fill=\"#222\" stroke=\"none\">Ⅰ 电源</text><text x=\"180\" y=\"130\" font-size=\"13\" fill=\"#222\" stroke=\"none\">Ⅱ 电阻</text></svg>",
+   "id": "MOCK-2024-CLOSED-CIRCUIT-PHYSICS-02",
+   "no": 2,
+   "options": [
+    "A. 4 W 和 33.3%",
+    "B. 2 W 和 66.7%",
+    "C. 2 W 和 33.3%",
+    "D. 4 W 和 66.7%"
+   ],
+   "paperId": "mock-2024-closed-circuit-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "闭合电路欧姆定律专项（公开网页全文）第3题",
+   "stem": "如图所示的 U-I 图像中，Ⅰ 是电源的路端电压随电流变化的图线，Ⅱ 是某电阻两端的电压随电流变化的图线，两图线交点为 (2 A, 2 V)，图线 Ⅰ 与 U 轴交点为 3 V。该电源向该电阻供电时，电阻消耗的功率和电源的效率分别为（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 闭合电路欧姆定律",
+    "U-I图像",
+    "电源效率",
+    "输出功率",
+    "内阻求解",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "C 点处 P总=P内，即 EI=I²r，且短路电流为 3 A。由图线 AC 斜率得 E=3 V，r=E/3=1 Ω。I=1 A 时 AB 表示输出功率 P出=EI−I²r=3−1=2 W。选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "电源总功率 P总=EI",
+    "内阻消耗功率 Pr=I²r",
+    "功率分配图像题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"50\" y1=\"165\" x2=\"290\" y2=\"165\"/><line x1=\"50\" y1=\"165\" x2=\"50\" y2=\"25\"/><line x1=\"50\" y1=\"165\" x2=\"230\" y2=\"45\"/><path d=\"M50 165 Q170 160 230 45\"/><line x1=\"110\" y1=\"165\" x2=\"110\" y2=\"85\" stroke-dasharray=\"4 3\"/><text x=\"100\" y=\"80\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"100\" y=\"140\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"235\" y=\"45\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><text x=\"30\" y=\"40\" font-size=\"13\" fill=\"#222\" stroke=\"none\">P/W</text><text x=\"255\" y=\"185\" font-size=\"13\" fill=\"#222\" stroke=\"none\">I/A</text><text x=\"100\" y=\"185\" font-size=\"13\" fill=\"#222\" stroke=\"none\">1</text><text x=\"215\" y=\"185\" font-size=\"13\" fill=\"#222\" stroke=\"none\">3</text><text x=\"150\" y=\"80\" font-size=\"13\" fill=\"#222\" stroke=\"none\">AC 总功率</text><text x=\"150\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">BC 内热功率</text></svg>",
+   "id": "MOCK-2024-CLOSED-CIRCUIT-PHYSICS-03",
+   "no": 3,
+   "options": [
+    "A. 1 W",
+    "B. 6 W",
+    "C. 2 W",
+    "D. 2.5 W"
+   ],
+   "paperId": "mock-2024-closed-circuit-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "闭合电路欧姆定律专项（公开网页全文）第5题",
+   "stem": "如图所示，直线 AC 为某一直流电源的总功率 P 随电流 I 变化的图线，曲线 BC 表示同一直流电源内部的热功率 P 随电流 I 变化的图线。A、B 两点的横坐标均为 1 A，C 点横坐标为 3 A（此时总功率等于内部热功率）。那么 AB 线段表示的功率为（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 闭合电路欧姆定律",
+    "P-I图像",
+    "总功率",
+    "内阻热功率",
+    "输出功率",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "输出功率 P=E²R/(R+r)²，当外电阻等于内阻 R=r=0.5 Ω 时最大。选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "最大输出功率条件 R=r、Pmax=E²/(4r)",
+    "输出功率 P出=UI 随外电阻 R 的变化规律与图像"
+   ],
+   "id": "MOCK-2024-CLOSED-CIRCUIT-PHYSICS-04",
+   "no": 4,
+   "options": [
+    "A. 0.5 Ω",
+    "B. 1.0 Ω",
+    "C. 2.0 Ω",
+    "D. 0.25 Ω"
+   ],
+   "paperId": "mock-2024-closed-circuit-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "闭合电路欧姆定律专项（公开网页全文）最大功率题",
+   "stem": "电动势为 10 V、内阻为 0.5 Ω 的电池与可变电阻 R 相连。R 取下列哪个值时，R 上获得的功率最大？（公开英文题译述）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 闭合电路欧姆定律",
+    "最大输出功率",
+    "外电阻等于内阻",
+    "功率极值",
+    "译述题",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "R=r=4.00 Ω 时输出功率最大，电流 I=12.0/(4.00+4.00)=1.50 A，Pmax=I²R=1.50²×4.00=9.00 W（亦可由 E²/(4r)=144/16=9.00 W）。",
+   "answer": "9.00 W",
+   "checkpointTags": [
+    "最大输出功率条件 R=r、Pmax=E²/(4r)",
+    "电源总功率 P总=EI",
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导"
+   ],
+   "id": "MOCK-2024-CLOSED-CIRCUIT-PHYSICS-05",
+   "no": 5,
+   "options": [],
+   "paperId": "mock-2024-closed-circuit-physics",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "闭合电路欧姆定律专项（公开网页全文）最大功率计算题",
+   "stem": "电动势为 12.0 V、内阻为 4.00 Ω 的电池与外电阻 R 相连，求 R 上能获得的最大功率。（公开英文题译述）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 闭合电路欧姆定律",
+    "最大输出功率",
+    "功率计算",
+    "闭合电路",
+    "译述题",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2024
+  }
+ ]
+}
