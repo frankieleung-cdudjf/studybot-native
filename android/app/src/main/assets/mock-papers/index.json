@@ -1,5 +1,5 @@
 {
- "batch": "抖音第八批OCR入库（2026-12-13）新增5套/90题（数学38、物理27、生物25；截图PDF内嵌原图提取逐题转录，终查重剔除2题真题重复，缺页/不一致跳过明示，无答案自制参考答案，checkpointTags命中2503考点原文，图示闸门missing=0）；累计941套、结构化934套/13011题，距25000差11989道。三镜像已同步。语文/地理/英语零新增。",
+ "batch": "v9.89工作包合入（2026-12-13，Victoria明确同意）新增19套/145题（数学42、物理72、生物16、化学15；终查重剔除1题，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计960套、结构化953套/13156题，距25000差11844道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -28990,24 +28990,613 @@
    "title": "名校联盟2025年高二6月份联合考试物理（选必三）",
    "totalScore": 100,
    "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修一第四章 指对复合与方程不等式摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "http://hzj-lesson.github.io/lessons/1235.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 60,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v989-math-composite-equation",
+   "note": "v9.89工作包合入（双验闸门，终查重后入库8题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修一第四章 指对复合与方程不等式摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "http://hzj-lesson.github.io/lessons/1235.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 8,
+   "structure": {
+    "objective": 0,
+    "subjective": 8
+   },
+   "structuredFile": "mock-v989-math-composite-equation.json",
+   "subject": "数学",
+   "title": "数学必修一第四章 指对复合与方程不等式摘录",
+   "totalScore": 89,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修一第四章 指数幂运算摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "http://hzj-lesson.github.io/lessons/1235.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 50,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v989-math-exp-arithmetic",
+   "note": "v9.89工作包合入（双验闸门，终查重后入库8题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修一第四章 指数幂运算摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "http://hzj-lesson.github.io/lessons/1235.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 8,
+   "structure": {
+    "objective": 1,
+    "subjective": 7
+   },
+   "structuredFile": "mock-v989-math-exp-arithmetic.json",
+   "subject": "数学",
+   "title": "数学必修一第四章 指数幂运算摘录",
+   "totalScore": 40,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修一第四章 指数函数概念与性质摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/275203.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 55,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v989-math-exp-function",
+   "note": "v9.89工作包合入（双验闸门，终查重后入库6题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修一第四章 指数函数概念与性质摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/275203.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 6,
+   "structure": {
+    "objective": 0,
+    "subjective": 6
+   },
+   "structuredFile": "mock-v989-math-exp-function.json",
+   "subject": "数学",
+   "title": "数学必修一第四章 指数函数概念与性质摘录",
+   "totalScore": 44,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修一第四章 对数概念与运算摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/275235.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 50,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v989-math-log-arithmetic",
+   "note": "v9.89工作包合入（双验闸门，终查重后入库5题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修一第四章 对数概念与运算摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/275235.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 5,
+   "structure": {
+    "objective": 0,
+    "subjective": 5
+   },
+   "structuredFile": "mock-v989-math-log-arithmetic.json",
+   "subject": "数学",
+   "title": "数学必修一第四章 对数概念与运算摘录",
+   "totalScore": 32,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修一第四章 对数函数性质摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/98260.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 55,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v989-math-log-function",
+   "note": "v9.89工作包合入（双验闸门，终查重后入库9题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修一第四章 对数函数性质摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/98260.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 9,
+   "structure": {
+    "objective": 0,
+    "subjective": 9
+   },
+   "structuredFile": "mock-v989-math-log-function.json",
+   "subject": "数学",
+   "title": "数学必修一第四章 对数函数性质摘录",
+   "totalScore": 73,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修一第四章 零点与函数模型摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/275215.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 55,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v989-math-zero-model",
+   "note": "v9.89工作包合入（双验闸门，终查重后入库6题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修一第四章 零点与函数模型摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/275215.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 6,
+   "structure": {
+    "objective": 3,
+    "subjective": 3
+   },
+   "structuredFile": "mock-v989-math-zero-model.json",
+   "subject": "数学",
+   "title": "数学必修一第四章 零点与函数模型摘录",
+   "totalScore": 44,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理必修三第十二章 恒定电流与闭合电路专题",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91291429.html）第3题",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-2024-closed-circuit-advanced-physics",
+   "note": "v9.89工作包合入（双验闸门，终查重后入库11题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理必修三第十二章 恒定电流与闭合电路专题",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91291429.html）第3题",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 11,
+   "structure": {
+    "objective": 11,
+    "subjective": 0
+   },
+   "structuredFile": "mock-2024-closed-circuit-advanced-physics.json",
+   "subject": "物理",
+   "title": "物理必修三第十二章 恒定电流与闭合电路专题",
+   "totalScore": 66,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "物理电学实验 压轴题13测量测电源改装创新专题",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91319057.html）01测量类第1题",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-2024-elec-experiment-physics",
+   "note": "v9.89工作包合入（双验闸门，终查重后入库8题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理电学实验 压轴题13测量测电源改装创新专题",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91319057.html）01测量类第1题",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 8,
+   "structure": {
+    "objective": 0,
+    "subjective": 8
+   },
+   "structuredFile": "mock-2024-elec-experiment-physics.json",
+   "subject": "物理",
+   "title": "物理电学实验 压轴题13测量测电源改装创新专题",
+   "totalScore": 80,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "物理选必三第四章 光电效应与物质波专题",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91310194.html）类型1例1",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-2024-photoelectric-physics",
+   "note": "v9.89工作包合入（双验闸门，终查重后入库9题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理选必三第四章 光电效应与物质波专题",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91310194.html）类型1例1",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 9,
+   "structure": {
+    "objective": 9,
+    "subjective": 0
+   },
+   "structuredFile": "mock-2024-photoelectric-physics.json",
+   "subject": "物理",
+   "title": "物理选必三第四章 光电效应与物质波专题",
+   "totalScore": 54,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "物理选必二第三章 理想变压器与远距离输电专题",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91311994.html）第2题",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-2024-transformer-transmission-physics",
+   "note": "v9.89工作包合入（双验闸门，终查重后入库11题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理选必二第三章 理想变压器与远距离输电专题",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91311994.html）第2题",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 11,
+   "structure": {
+    "objective": 11,
+    "subjective": 0
+   },
+   "structuredFile": "mock-2024-transformer-transmission-physics.json",
+   "subject": "物理",
+   "title": "物理选必二第三章 理想变压器与远距离输电专题",
+   "totalScore": 66,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "物理选必一第二章 简谐运动专题",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91287644.html）例2",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-2025-simple-harmonic-physics",
+   "note": "v9.89工作包合入（双验闸门，终查重后入库11题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理选必一第二章 简谐运动专题",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91287644.html）例2",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 11,
+   "structure": {
+    "objective": 11,
+    "subjective": 0
+   },
+   "structuredFile": "mock-2025-simple-harmonic-physics.json",
+   "subject": "物理",
+   "title": "物理选必一第二章 简谐运动专题",
+   "totalScore": 66,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "物理选必二第二章 楞次定律与自感专题",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91376967.html）考向4例4（查重替换）",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-2026-lenz-selfinduction-physics",
+   "note": "v9.89工作包合入（双验闸门，终查重后入库12题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理选必二第二章 楞次定律与自感专题",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91376967.html）考向4例4（查重替换）",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 12,
+   "structure": {
+    "objective": 11,
+    "subjective": 1
+   },
+   "structuredFile": "mock-2026-lenz-selfinduction-physics.json",
+   "subject": "物理",
+   "title": "物理选必二第二章 楞次定律与自感专题",
+   "totalScore": 76,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "物理必修三第十章 电势能和电势专题",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91828416.html）第15题（查重替换）",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-2026-potential-energy-physics",
+   "note": "v9.89工作包合入（双验闸门，终查重后入库10题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理必修三第十章 电势能和电势专题",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91828416.html）第15题（查重替换）",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 10,
+   "structure": {
+    "objective": 9,
+    "subjective": 1
+   },
+   "structuredFile": "mock-2026-potential-energy-physics.json",
+   "subject": "物理",
+   "title": "物理必修三第十章 电势能和电势专题",
+   "totalScore": 64,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "生物必修一第五章 细胞能量供应A卷摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/274382.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 25,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v989-bio-bx1ch5-a-doc985",
+   "note": "v9.89工作包合入（双验闸门，终查重后入库5题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "生物必修一第五章 细胞能量供应A卷摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/274382.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 5,
+   "structure": {
+    "objective": 5,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v989-bio-bx1ch5-a-doc985.json",
+   "subject": "生物",
+   "title": "生物必修一第五章 细胞能量供应A卷摘录",
+   "totalScore": 20,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "生物必修一第五章 细胞能量供应B卷摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/97130.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 20,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v989-bio-bx1ch5-b-doc985",
+   "note": "v9.89工作包合入（双验闸门，终查重后入库4题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "生物必修一第五章 细胞能量供应B卷摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/97130.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 4,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v989-bio-bx1ch5-b-doc985.json",
+   "subject": "生物",
+   "title": "生物必修一第五章 细胞能量供应B卷摘录",
+   "totalScore": 16,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "生物必修一第五章 细胞能量供应单元测摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://zy.21cnjy.com/26965581",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 35,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v989-bio-bx1ch5-unit-21cnjy",
+   "note": "v9.89工作包合入（双验闸门，终查重后入库7题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "生物必修一第五章 细胞能量供应单元测摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://zy.21cnjy.com/26965581",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 7,
+   "structure": {
+    "objective": 7,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v989-bio-bx1ch5-unit-21cnjy.json",
+   "subject": "生物",
+   "title": "生物必修一第五章 细胞能量供应单元测摘录",
+   "totalScore": 21,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "化学选必三第一章 有机化合物中共价键摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91727365.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 20,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v989-chem-xb3ch1-covalent-yeyu",
+   "note": "v9.89工作包合入（双验闸门，终查重后入库4题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "化学选必三第一章 有机化合物中共价键摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91727365.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 4,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v989-chem-xb3ch1-covalent-yeyu.json",
+   "subject": "化学",
+   "title": "化学选必三第一章 有机化合物中共价键摘录",
+   "totalScore": 12,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "化学选必三第一章 研究有机物一般方法摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://max.book118.com/try_down/188055101076007014.pdf",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 30,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v989-chem-xb3ch1-method-book118",
+   "note": "v9.89工作包合入（双验闸门，终查重后入库5题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "化学选必三第一章 研究有机物一般方法摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://max.book118.com/try_down/188055101076007014.pdf",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 5,
+   "structure": {
+    "objective": 5,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v989-chem-xb3ch1-method-book118.json",
+   "subject": "化学",
+   "title": "化学选必三第一章 研究有机物一般方法摘录",
+   "totalScore": 15,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "化学选必三第一章 有机命名与同分异构摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://max.book118.com/try_down/295142204212011333.pdf",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 30,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v989-chem-xb3ch1-naming-book118",
+   "note": "v9.89工作包合入（双验闸门，终查重后入库6题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "化学选必三第一章 有机命名与同分异构摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://max.book118.com/try_down/295142204212011333.pdf",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 6,
+   "structure": {
+    "objective": 6,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v989-chem-xb3ch1-naming-book118.json",
+   "subject": "化学",
+   "title": "化学选必三第一章 有机命名与同分异构摘录",
+   "totalScore": 18,
+   "year": 2024
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 183,
-   "structured": 2299
+   "papers": 186,
+   "structured": 2314
   },
   "数学": {
-   "papers": 209,
-   "structured": 2626
+   "papers": 215,
+   "structured": 2668
   },
   "物理": {
-   "papers": 160,
-   "structured": 1836
+   "papers": 167,
+   "structured": 1908
   },
   "生物": {
-   "papers": 171,
-   "structured": 2165
+   "papers": 174,
+   "structured": 2181
   },
   "英语": {
    "papers": 218,
@@ -29018,11 +29607,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 941,
+  "papers": 960,
   "searchIndexEntries": 721,
-  "structuredPapers": 934,
-  "structuredQuestions": 13011
+  "structuredPapers": 953,
+  "structuredQuestions": 13156
  },
  "updatedAt": "2026-12-13",
- "version": 95
+ "version": 96
 }

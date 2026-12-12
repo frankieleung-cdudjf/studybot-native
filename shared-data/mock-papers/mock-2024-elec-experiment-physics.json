@@ -1,0 +1,236 @@
+{
+ "answerNote": "原解析版公开预览答案与独立复算双验一致；公式图未转出而重构/跳过的小问已在题干、解析或REPORT.md明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-2024-elec-experiment-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 80,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "d=0.5mm+0.0×0.01mm=0.500mm。电流表内阻已知、电压表内阻未知，内接可修正，选a。U=I(Rx+RA)，斜率Rx+0.5=4.5，Rx=4.0Ω；ρ=Rx·πd²/(4l)=4.0×3.14×(5.00×10⁻⁴)²/(4×0.5000)≈1.6×10⁻⁶Ω·m。通电发热温度升高，金属电阻率增大。",
+   "answer": "(1)0.500；(2)a；(3)4.0，1.6×10⁻⁶；(4)变大",
+   "checkpointTags": [
+    "实验原理与合成式 ρ=πd²R/(4L)",
+    "螺旋测微器的读数",
+    "内接法与外接法的误差及修正方法",
+    "数据处理与有效数字、图像法求电阻"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Rx 金属丝</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V 并联于 Rx+A 两端</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Rx 金属丝</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V 并联于 Rx+A 两端</text></g></svg>",
+   "id": "MOCK-2024-ELEC-EXPERIMENT-PHYSICS-01",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-2024-elec-experiment-physics",
+   "province": "全国（专题）",
+   "score": 10,
+   "source": "2024年高考物理压轴题·压轴题13电学实验（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91319057.html）01测量类第1题",
+   "stem": "测量粗细均匀金属丝的电阻率：金属丝Rx，电源E=3V、内阻不计，电流表0~0.6A、内阻0.5Ω，电压表0~3V、内阻约3kΩ，滑动变阻器最大15Ω。接入电路的金属丝长l=50.00cm，螺旋测微器示数转述：固定刻度0.5mm、可动刻度0.0格。（1）直径d=____mm；（2）图乙a为电流表内接、b为电流表外接，为减小误差应选____；（3）U-I图像为过原点直线、斜率4.5Ω，则Rx=____Ω，电阻率ρ=____Ω·m（π=3.14，两位有效数字）；（4）电路闭合测量时间较长，电阻率测量结果____（变大/变小/不变）。",
+   "subject": "物理",
+   "tags": [
+    "电阻率测量",
+    "螺旋测微器",
+    "内接法修正"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "测电压前机械调零、无需欧姆调零；两节干电池约3V选直流10V挡，读数2.7V。U=E−I(r+R)，截距E=3.00V，斜率r+R=5.56Ω，r=5.56−4.00=1.56Ω。图线数据据原解析转述。",
+   "answer": "(1)机械调零；直流10V；2.7；(2)3.00；1.56",
+   "checkpointTags": [
+    "伏安法原理 U=E−Ir 与实验电路",
+    "U-I 图像处理",
+    "机械调零与欧姆调零的区别、欧姆调零的时机",
+    "定值电阻的妙用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I/A</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U/V</text><path d=\"M60 55 L330 240\"/><text x=\"85\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">3.00</text><text x=\"250\" y=\"190\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">斜率 5.56Ω</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I/A</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U/V</text><path d=\"M60 55 L330 240\"/><text x=\"85\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">3.00</text><text x=\"250\" y=\"190\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">斜率 5.56Ω</text></g></svg>",
+   "id": "MOCK-2024-ELEC-EXPERIMENT-PHYSICS-02",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-2024-elec-experiment-physics",
+   "province": "全国（专题）",
+   "score": 10,
+   "source": "2024年高考物理压轴题·压轴题13电学实验（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91319057.html）02第2题",
+   "stem": "“测量电源电动势和内阻”：两节干电池串联。（1）用多用电表粗测电动势，实验前需____（机械调零/欧姆调零），选择开关旋转至____挡；指针位置转述：直流10V挡读得2.7V，则粗测电动势为____V。（2）进一步用定值电阻R=4.00Ω与电压表、电流表测量，电路转述：电压表测路端电压U，电流表测干路电流I，定值电阻串联在干路中。U-I图线纵截距3.00V、斜率绝对值5.56Ω，则电动势E=____V，内阻r=____Ω（三位有效数字）。",
+   "subject": "物理",
+   "tags": [
+    "测电源电动势和内阻",
+    "多用电表",
+    "U-I图像"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "并联分流：250μA×1200Ω=750μA×R1，R1=400Ω；改装电流表等效内阻300Ω。3V挡：3V=1mA×(300+R2)，R2=2700Ω；15V挡：15=0.001×(300+2700+R3)，R3=12000Ω。200/250=0.8，2.8=0.8U，U=3.5V。示数偏大说明改装表内阻偏小：表头实际内阻大于标记值使分流支路电流偏大，或R1偏小使表头分流比例偏大，选AC。",
+   "answer": "(1)400，2700，12000；(2)D；(3)AC",
+   "checkpointTags": [
+    "表头的三个参数 Ig、Rg、Ug=IgRg",
+    "改装为电压表",
+    "改装为大量程电流表",
+    "双量程电压表、双量程电流表的内部电路分析与接法判断",
+    "改装电表的校准"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R2/R3 串联</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">G</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R1 与 G 并联</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R2/R3 串联</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">G</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R1 与 G 并联</text></g></svg>",
+   "id": "MOCK-2024-ELEC-EXPERIMENT-PHYSICS-03",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-2024-elec-experiment-physics",
+   "province": "全国（专题）",
+   "score": 10,
+   "source": "2024年高考物理压轴题·压轴题13电学实验（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91319057.html）03第3题",
+   "stem": "改装和校准电压表：表头G满偏电流250μA、标记内阻1200Ω。R1与表头并联构成1mA电流表，再串联R2构成3V量程（a、b接线柱）、再串联R3构成15V量程（a、c接线柱）。（1）R1=____Ω，R2=____Ω，R3=____Ω；（2）用3V标准表校准3V挡，标准表示数2.8V时微安表示数200μA（满偏250μA），推测改装表实际量程为（ ）A.1.5V B.2.0V C.2.5V D.3.5V；（3）产生该问题的原因可能是（ ）A.微安表实际内阻大于1200Ω B.微安表实际内阻小于1200Ω C.R1接入偏小 D.R1接入偏大。",
+   "subject": "物理",
+   "tags": [
+    "电表改装",
+    "双量程电压表",
+    "校准"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "扩程分流：0.3×20=(6−0.3)R′，R′=6/5.7≈1.05Ω。G示零时两中点等电势，R1与Rx两端电压相等：I1R1=I2Rx，Rx=(I1/I2)R1。A1、A2在桥路右侧干路中，其内阻不改变桥臂电压相等条件，无影响。",
+   "answer": "(1)1.05，4.3；(2)(I1/I2)R1；无",
+   "checkpointTags": [
+    "电阻测量方法的选择与比较类问题",
+    "改装为大量程电流表",
+    "改装后量程与倍率 n 的关系计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R1 电阻箱</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A1/A2</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">G 桥路示零</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R1 电阻箱</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A1/A2</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">G 桥路示零</text></g></svg>",
+   "id": "MOCK-2024-ELEC-EXPERIMENT-PHYSICS-04",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-2024-elec-experiment-physics",
+   "province": "全国（专题）",
+   "score": 10,
+   "source": "2024年高考物理压轴题·压轴题13电学实验（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91319057.html）04第4题",
+   "stem": "精确测量金属导体电阻的创新电路（图转述：两支路并联，左支路由电阻箱R1与滑动变阻器R2串联、电流表A1测该支路电流I1；右支路由待测Rx与定值电阻R0串联、电流表A2测该支路电流I2；灵敏电流计G接在两支路中点之间构成电桥）。调节使G示数为零，记录I1、I2、R1。（1）需两个6A电流表，实验室只有0.3A、内阻20Ω的电流表，扩程应并联阻值R′=____Ω的电阻；改装表指针位置转述读得4.3A，则电流为____A；（2）Rx=____（用所测物理量表示）；电流表内阻对测量结果____（有/无）影响。",
+   "subject": "物理",
+   "tags": [
+    "电桥法",
+    "电流表扩程",
+    "创新实验"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "分压接法选小阻值变阻器A。外接法电压表（传感器支路）分流使电流测量偏大，R测=U/I偏小。电压升高灯丝温度升高、电阻增大，电阻率变大。并联R后等效电源：U=1.5−0.75I（等效电动势1.5V、等效内阻0.75Ω），与灯泡曲线交点I=1.2A、U=0.6V，P=UI=0.72W。双验：1.5−0.75×1.2=0.6，0.6×1.2=0.72，自洽。",
+   "answer": "(1)A，分压；(2)小；(3)大；(4)1.2，0.72",
+   "checkpointTags": [
+    "实验电路",
+    "伏安特性曲线为曲线的原因",
+    "小灯泡与定值电阻或电源组合时的工作点求法",
+    "内接法与外接法的误差及修正方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U/V</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I/A</text><path d=\"M60 240 C150 235,240 190,340 80\"/><path d=\"M60 90 L300 240\"/><text x=\"215\" y=\"175\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">工作点(0.6,1.2)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U/V</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I/A</text><path d=\"M60 240 C150 235,240 190,340 80\"/><path d=\"M60 90 L300 240\"/><text x=\"215\" y=\"175\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">工作点(0.6,1.2)</text></g></svg>",
+   "id": "MOCK-2024-ELEC-EXPERIMENT-PHYSICS-05",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-2024-elec-experiment-physics",
+   "province": "全国（专题）",
+   "score": 10,
+   "source": "2024年高考物理压轴题·压轴题13电学实验（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91319057.html）综合第3题（2024全国三模）",
+   "stem": "（2024·全国·三模）描绘小灯泡伏安特性曲线并研究灯丝导电特点，用电流传感器代替电流表。（1）滑动变阻器规格：A.最大5Ω B.最大1000Ω，应选____，且应采用____（分压/限流）接法使电压从零变化；（2）某次测量由U/I算得小灯泡电阻测量值0.75Ω（原数值小问公式图未转出、此处转述结果），因电流传感器为外接法，测量值比真实值偏____；（3）I-U曲线割线斜率随电压增大而减小，得灯丝电阻率随温度升高而变____；（4）小灯泡与R=1.5Ω定值电阻并联后接E=3.0V、r=1.5Ω电源，由伏安曲线与等效电源图线交点读得工作点，则小灯泡电流为____A，实际功率为____W。",
+   "subject": "物理",
+   "tags": [
+    "小灯泡伏安特性",
+    "工作点",
+    "等效电源"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "干路电流不变且A电流为满偏1/3，则R2电流为2/3满偏，并联电压相等：(1/3)RA=(2/3)×2.0，RA=4.0Ω；总电流严格不变，无系统误差。闭合电路E=I(R1+R2并联等效+RA支路…)，整理1/I=R1/E+(常数)/E，斜率1/E=1/6得E=6.0V；由截距反推r≈2.7Ω（原解析值）。方案无系统误差，E、r均相等。",
+   "answer": "(1)R1和R2，4.0，相等；(2)6.0，2.7，相等",
+   "checkpointTags": [
+    "半偏法测电流表内阻",
+    "安阻法",
+    "创新方案设计",
+    "误差分析之内接法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R1 电阻箱</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A1</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A 与 R2 并联</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R1 电阻箱</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A1</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A 与 R2 并联</text></g></svg>",
+   "id": "MOCK-2024-ELEC-EXPERIMENT-PHYSICS-06",
+   "no": "6",
+   "options": [],
+   "paperId": "mock-2024-elec-experiment-physics",
+   "province": "全国（专题）",
+   "score": 10,
+   "source": "2024年高考物理压轴题·压轴题13电学实验（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91319057.html）综合第4题（2024湖北一模）",
+   "stem": "（2024·湖北·一模）测定电流表内阻和电源电动势、内阻：器材有电阻箱R1、R2，待测电流表A，标准电流表A1，待测电源。（1）测A内阻电路转述：A与R2并联后与R1串联，A1测干路电流。先调R1使A满偏、记A1示数I0；闭合R2支路开关，调节____（R1/R2/R1和R2）使A1示数仍为I0且A读数为满刻度1/3，读出R2=2.0Ω，则RA=____Ω，测量值与真实值相比____（偏大/偏小/相等）；（2）保持R2不变、调节R1记录I，作1/I-R1图像（图线数据据原解析转述：斜率1/6 A⁻¹·Ω⁻¹、纵截距约1.45A⁻¹），则E=____V，r=____Ω（两位有效数字），E、r测量值与真实值相比均____。",
+   "subject": "物理",
+   "tags": [
+    "电流表内阻",
+    "测电源",
+    "无系统误差"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "E=5V选5V电压表A；Rx约20Ω电流约5/21≈0.24A选0.3A表C。G示零时电阻箱支路无电流，电压表内阻约20kΩ分压条件给出保护阻值2000.0Ω（原解析：满足分压比时G电流为零）。G示零时U恰为Rx两端电压、I恰为Rx电流，Rx=U/I，无系统误差，等于真实值。",
+   "answer": "(1)A，C；(2)2000.0Ω；(3)U/I；(4)等于",
+   "checkpointTags": [
+    "器材选择与量程匹配",
+    "电阻测量方法的选择与比较类问题",
+    "创新方案设计"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Rx≈20Ω</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V+R+G 并联 Rx</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Rx≈20Ω</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V+R+G 并联 Rx</text></g></svg>",
+   "id": "MOCK-2024-ELEC-EXPERIMENT-PHYSICS-07",
+   "no": "7",
+   "options": [],
+   "paperId": "mock-2024-elec-experiment-physics",
+   "province": "全国（专题）",
+   "score": 10,
+   "source": "2024年高考物理压轴题·压轴题13电学实验（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91319057.html）综合第5题（2024山西二模）",
+   "stem": "（2024·山西·二模）补偿法测Rx（约20Ω）：电源E=5V、r约1Ω，灵敏电流计G量程100μA、内阻约1kΩ，电阻箱R（0~9999.9Ω）。电路转述：Rx与电流表串联，电压表经电阻箱R与G串联后并联在Rx两端。器材：A.电压表0~5V、内阻约20kΩ；B.电压表0~15V、内阻约50kΩ；C.电流表0~0.3A、内阻约2Ω；D.电流表0~0.6A、内阻约1Ω。（1）电压表选____，电流表选____；（2）为保护G，闭合S前电阻箱应调至____（0/2000.0Ω/9999.9Ω）；（3）调节电阻箱使G示数为零，电阻箱阻值R、电压表示数U、电流表示数I，则Rx=____；（4）测得值____真实值（大于/等于/小于）。",
+   "subject": "物理",
+   "tags": [
+    "补偿法",
+    "器材选择",
+    "电桥平衡"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "一节干电池约1.5V选3V表A；变阻器最大10Ω最小电流约0.15A、电流可达0.6A选C。原理U=E−Ir，截距E=1.48V、斜率r=0.750Ω。外接法电压表分流使电流测量偏小，E测<E真、r测<r真。",
+   "answer": "(1)C，A；(2)U=E−Ir；(3)1.48，0.750，偏小，偏小",
+   "checkpointTags": [
+    "伏安法原理 U=E−Ir 与实验电路",
+    "U-I 图像处理",
+    "误差分析之伏安法（电流表外接，相对电源）",
+    "器材选择与量程匹配"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I/A</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U/V</text><path d=\"M60 60 L340 235\"/><text x=\"90\" y=\"55\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">1.48</text><text x=\"250\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">斜率0.750Ω</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I/A</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U/V</text><path d=\"M60 60 L340 235\"/><text x=\"90\" y=\"55\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">1.48</text><text x=\"250\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">斜率0.750Ω</text></g></svg>",
+   "id": "MOCK-2024-ELEC-EXPERIMENT-PHYSICS-08",
+   "no": "8",
+   "options": [],
+   "paperId": "mock-2024-elec-experiment-physics",
+   "province": "全国（专题）",
+   "score": 10,
+   "source": "2024年高考物理压轴题·压轴题13电学实验（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91319057.html）综合第6题（2024安徽安庆三模）",
+   "stem": "（2024·安徽安庆·三模）测一节干电池电动势和内阻，器材：A.电压表0~3V、内阻约3kΩ；B.电压表0~15V、内阻约3kΩ；C.电流表0~0.6A、内阻约0.1Ω；D.电流表0~3A、内阻约0.01Ω；E.滑动变阻器0~10Ω。电路为电流表外接法（相对电源）。（1）电流表选____，电压表选____；（2）实验原理公式为____；（3）U-I图像转述：纵截距1.48V、斜率绝对值0.750Ω，则E=____V，r=____Ω（三位有效数字）；与真实值相比E测量值____，r测量值____（偏大/偏小/相等）。",
+   "subject": "物理",
+   "tags": [
+    "测电源",
+    "外接法误差",
+    "器材选择"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  }
+ ]
+}

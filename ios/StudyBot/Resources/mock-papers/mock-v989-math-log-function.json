@@ -1,0 +1,262 @@
+{
+ "answerNote": "逐题独立复算与原答案对照：8题与原答案一致，通通好课能力提升第13题原解析截断自制参考答案并注明。跳过明示：DOC985 4.4.1第2、3、4、5、7、8、10、11、12题公式预览脱落不能唯一还原，跳过；第9题单位与游速数值据原解析转述（v=1.5）；通通好课作业第7题题干据原解析还原。查重剔除与库内同题后以未收题补足（见REPORT）。分值与时长为摘录推定。来源：DOC985《高一数学4.4.1对数函数的概念练习（1）（解析版）》公开预览 https://www.doc985.com/doc/98260.html；通通好课《3.2习题课（对数函数）》公开PDF https://cdn.att.tthaoke.com/testpaper/release/6/668573911e8b9bf7dd4d96f911011b14/3.2习题课.pdf；教师备课助手《指数函数与对数函数》公开页 http://hzj-lesson.github.io/lessons/1235.html",
+ "paper": {
+  "duration": 55,
+  "id": "mock-v989-math-log-function",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 73,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "1.5=(1/2)log₃(O/100)得log₃(O/100)=3，O/100=27，O=2700。原答案一致，复算通过。",
+   "answer": "2700",
+   "checkpointTags": [
+    "对数型与幂型函数模型",
+    "对数方程与对数不等式"
+   ],
+   "id": "MOCK-V989-MATH-LOG-FUNCTION-1",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-v989-math-log-function",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "DOC985《高一数学4.4.1对数函数的概念练习（1）（解析版）》公开预览 https://www.doc985.com/doc/98260.html 填空第9题",
+   "stem": "大西洋鲑鱼的游速v可表示为函数v=(1/2)log₃(O/100)，其中O表示鱼的耗氧量单位数．当一条鲑鱼的游速v=1.5时，这条鲑鱼的耗氧量是________个单位．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数型与幂型函数模型",
+    "对数方程与对数不等式",
+    "对数模型",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "0<a<1时y=log_ax递减，由log_am<log_an<0=log_a1得m>n>1，即1<n<m。原答案一致，复算通过。",
+   "answer": "1<n<m",
+   "checkpointTags": [
+    "对数型函数比较大小",
+    "对数函数的图像与性质",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "MOCK-V989-MATH-LOG-FUNCTION-2",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-v989-math-log-function",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《3.2习题课（对数函数）》公开PDF https://cdn.att.tthaoke.com/testpaper/release/6/668573911e8b9bf7dd4d96f911011b14/3.2习题课.pdf 双基演练第2题",
+   "stem": "已知0<a<1，log_am<log_an<0，则1，m，n的大小关系为________．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数型函数比较大小",
+    "对数函数的图像与性质",
+    "利用单调性比较大小与解不等式",
+    "递减反号",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "log₃8-2log₃6=3log₃2-2(1+log₃2)=3a-2-2a=a-2。原答案一致，复算通过。",
+   "answer": "a-2",
+   "checkpointTags": [
+    "对数的运算性质",
+    "对数化简求值"
+   ],
+   "id": "MOCK-V989-MATH-LOG-FUNCTION-3",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-v989-math-log-function",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《3.2习题课（对数函数）》公开PDF https://cdn.att.tthaoke.com/testpaper/release/6/668573911e8b9bf7dd4d96f911011b14/3.2习题课.pdf 双基演练第6题",
+   "stem": "若log₃2=a，则log₃8-2log₃6=________．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数的运算性质",
+    "对数化简求值",
+    "拆真数",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "log_(ab)b=log_(ab)(ab)-log_(ab)a=1-p，故log_(ab)(a/b)=p-(1-p)=2p-1。原答案一致，复算通过。",
+   "answer": "2p-1",
+   "checkpointTags": [
+    "对数的运算性质",
+    "对数化简求值"
+   ],
+   "id": "MOCK-V989-MATH-LOG-FUNCTION-4",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-v989-math-log-function",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《3.2习题课（对数函数）》公开PDF https://cdn.att.tthaoke.com/testpaper/release/6/668573911e8b9bf7dd4d96f911011b14/3.2习题课.pdf 作业设计第7题",
+   "stem": "设log_(ab)a=p（a>0，b>0，ab≠1），则log_(ab)(a/b)=________．（题干据原解析还原）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数的运算性质",
+    "对数化简求值",
+    "商的对数",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）log_a4=2得a²=4，a>0且a≠1得a=2。（2）f(x)=log₂x递增，不等式等价于0<2x-1<1-x，解得1/2<x<2/3。原答案一致，复算通过。",
+   "answer": "（1）a=2；（2）(1/2，2/3)",
+   "checkpointTags": [
+    "对数函数的图像与性质",
+    "对数方程与对数不等式",
+    "对数函数的概念与定义域"
+   ],
+   "id": "MOCK-V989-MATH-LOG-FUNCTION-5",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-v989-math-log-function",
+   "province": "全国（专题练习）",
+   "score": 12,
+   "source": "教师备课助手《指数函数与对数函数》公开页 http://hzj-lesson.github.io/lessons/1235.html 例题3",
+   "stem": "已知函数f(x)=log_ax（a>0且a≠1）的图象经过点(4，2)．（1）求a的值；（2）解不等式f(2x-1)<f(1-x)．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数函数的图像与性质",
+    "对数方程与对数不等式",
+    "对数函数的概念与定义域",
+    "真数优先",
+    "过点求底数",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "a>1时log_a4-log_a2=log_a2=1得a=2；0<a<1时log_a2-log_a4=log_a(1/2)=1得a=1/2。故a=2或1/2。原答案一致，复算通过。",
+   "answer": "a=2或a=1/2",
+   "checkpointTags": [
+    "对数函数的图像与性质",
+    "函数的最大（小）值",
+    "单调性含参问题"
+   ],
+   "id": "MOCK-V989-MATH-LOG-FUNCTION-6",
+   "no": "6",
+   "options": [],
+   "paperId": "mock-v989-math-log-function",
+   "province": "全国（专题练习）",
+   "score": 12,
+   "source": "教师备课助手《指数函数与对数函数》公开页 http://hzj-lesson.github.io/lessons/1235.html 综合作业第4题",
+   "stem": "已知f(x)=log_ax（a>0且a≠1）在[2，4]上的最大值比最小值大1，求a．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数函数的图像与性质",
+    "函数的最大（小）值",
+    "单调性含参问题",
+    "底数分类",
+    "区间最值",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "a>1时f在(0，+∞)递增且a+1>2，得f(a+1)>f(2)；0<a<1时f在(0，+∞)递减且a+1<2，仍得f(a+1)>f(2)。原答案一致，复算通过。",
+   "answer": "f(a+1)>f(2)",
+   "checkpointTags": [
+    "对数型函数比较大小",
+    "对数函数的图像与性质",
+    "单调性含参问题"
+   ],
+   "id": "MOCK-V989-MATH-LOG-FUNCTION-7",
+   "no": "7",
+   "options": [],
+   "paperId": "mock-v989-math-log-function",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《3.2习题课（对数函数）》公开PDF https://cdn.att.tthaoke.com/testpaper/release/6/668573911e8b9bf7dd4d96f911011b14/3.2习题课.pdf 双基演练第5题",
+   "stem": "设函数f(x)=log_a|x|（a>0，a≠1），则f(a+1)与f(2)的大小关系是________．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数型函数比较大小",
+    "对数函数的图像与性质",
+    "单调性含参问题",
+    "底数分类",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "log₄(x+a)<1得0<x+a<4，B={x|-a<x<4-a}；A∩B=∅须B⊆[-2，3]，即-a≥-2且4-a≤3，解得1≤a≤2。原答案一致，复算通过。",
+   "answer": "1≤a≤2",
+   "checkpointTags": [
+    "对数方程与对数不等式",
+    "Venn 图法解集合运算",
+    "对数函数的概念与定义域"
+   ],
+   "id": "MOCK-V989-MATH-LOG-FUNCTION-8",
+   "no": "8",
+   "options": [],
+   "paperId": "mock-v989-math-log-function",
+   "province": "全国（专题练习）",
+   "score": 12,
+   "source": "通通好课《3.2习题课（对数函数）》公开PDF https://cdn.att.tthaoke.com/testpaper/release/6/668573911e8b9bf7dd4d96f911011b14/3.2习题课.pdf 作业设计第10题",
+   "stem": "已知集合A={x|x<-2或x>3}，B={x|log₄(x+a)<1}，若A∩B=∅，求实数a的取值范围．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数方程与对数不等式",
+    "Venn 图法解集合运算",
+    "对数函数的概念与定义域",
+    "先解对数不等式",
+    "集合包含",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "[f(0)+f(1)]/2=(0+log_a2)/2=log_a√2，f(1/2)=log_a(3/2)；a>1递增且√2<3/2，故前者小于后者。自制参考答案，复算注明。",
+   "answer": "[f(0)+f(1)]/2<f(1/2)",
+   "checkpointTags": [
+    "对数型函数比较大小",
+    "对数的运算性质",
+    "对数函数的图像与性质"
+   ],
+   "id": "MOCK-V989-MATH-LOG-FUNCTION-9",
+   "no": "9",
+   "options": [],
+   "paperId": "mock-v989-math-log-function",
+   "province": "全国（专题练习）",
+   "score": 12,
+   "source": "通通好课《3.2习题课（对数函数）》公开PDF https://cdn.att.tthaoke.com/testpaper/release/6/668573911e8b9bf7dd4d96f911011b14/3.2习题课.pdf 能力提升第13题第(1)问",
+   "stem": "已知函数f(x)=log_a(1+x)，其中a>1．比较[f(0)+f(1)]/2与f(1/2)的大小．（原解析预览截断，参考答案自制）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数型函数比较大小",
+    "对数的运算性质",
+    "对数函数的图像与性质",
+    "化同底比较",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

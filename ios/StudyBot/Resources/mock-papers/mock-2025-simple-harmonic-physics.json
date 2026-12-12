@@ -1,0 +1,353 @@
+{
+ "answerNote": "原解析版公开预览答案与独立复算双验一致；公式图未转出而重构/跳过的小问已在题干、解析或REPORT.md明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-2025-simple-harmonic-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 66,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "振幅A=BC/2=5cm不变，最大位移5cm，A、B错C对；一个完整振动路程4A=20cm，D对。",
+   "answer": "CD",
+   "checkpointTags": [
+    "振幅",
+    "位移、路程的计算",
+    "机械振动与平衡位置"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 60 V220 M50 140 l18 -16 l18 32 l18 -32 l18 32 l18 -16 H190\"/><rect x=\"190\" y=\"105\" width=\"70\" height=\"70\" fill=\"#fff\"/><text x=\"225\" y=\"148\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">m</text><path d=\"M60 240 H370\" stroke-dasharray=\"6 5\"/><text x=\"225\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B—O—C，BC=10cm</text><text x=\"120\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">k</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 60 V220 M50 140 l18 -16 l18 32 l18 -32 l18 32 l18 -16 H190\"/><rect x=\"190\" y=\"105\" width=\"70\" height=\"70\" fill=\"#fff\"/><text x=\"225\" y=\"148\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">m</text><path d=\"M60 240 H370\" stroke-dasharray=\"6 5\"/><text x=\"225\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B—O—C，BC=10cm</text><text x=\"120\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">k</text></g></svg>",
+   "id": "MOCK-2025-SIMPLE-HARMONIC-PHYSICS-01",
+   "no": "1",
+   "options": [
+    "A.小球的最大位移是10cm",
+    "B.只有在B、C两点时振幅是5cm，在O点时振幅是0",
+    "C.无论小球在哪个位置，振幅都是5cm",
+    "D.从任意时刻起，一个完整的振动过程内小球经过的路程都是20cm"
+   ],
+   "paperId": "mock-2025-simple-harmonic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2025年高中高考物理模型与方法·专题05简谐运动实例（一）弹簧振子模型（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91287644.html）例2",
+   "stem": "（多选）小球在B、C之间做简谐运动，O为BC中点，B、C间距离10cm。下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "振幅",
+    "路程"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "振幅0.1m，ω=2.5π，T=2π/ω=0.8s，A、B错；t=0.2s时x=0.1m为最大位移，速度为零，C对；B初相π/2超前A，A滞后B π/2，D对。",
+   "answer": "CD",
+   "checkpointTags": [
+    "简谐运动的表达式",
+    "相位与相位差",
+    "周期与频率"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t/s</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">x/m</text><polyline points=\"60,150 64,138 68,127 72,116 76,106 80,97 84,89 88,83 92,79 96,76 100,75 104,76 108,79 112,83 116,89 120,97 124,106 128,116 132,127 136,138 140,150 144,162 148,173 152,184 156,194 160,203 164,211 168,217 172,221 176,224 180,225 184,224 188,221 192,217 196,211 200,203 204,194 208,184 212,173 216,162 220,150 224,138 228,127 232,116 236,106 240,97 244,89 248,83 252,79 256,76 260,75 264,76 268,79 272,83 276,89 280,97 284,106 288,116 292,127 296,138 300,150 304,162 308,173 312,184 316,194 320,203 324,211 328,217 332,221 336,224 340,225 344,224 348,221 352,217 356,211 360,203 364,194 368,184 372,173 376,162 380,150 384,138 388,127\" stroke-width=\"2.2\"/><path d=\"M60 150 H390\" stroke-dasharray=\"5 5\"/><text x=\"215\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">x=0.1sin(2.5πt)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t/s</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">x/m</text><polyline points=\"60,150 64,138 68,127 72,116 76,106 80,97 84,89 88,83 92,79 96,76 100,75 104,76 108,79 112,83 116,89 120,97 124,106 128,116 132,127 136,138 140,150 144,162 148,173 152,184 156,194 160,203 164,211 168,217 172,221 176,224 180,225 184,224 188,221 192,217 196,211 200,203 204,194 208,184 212,173 216,162 220,150 224,138 228,127 232,116 236,106 240,97 244,89 248,83 252,79 256,76 260,75 264,76 268,79 272,83 276,89 280,97 284,106 288,116 292,127 296,138 300,150 304,162 308,173 312,184 316,194 320,203 324,211 328,217 332,221 336,224 340,225 344,224 348,221 352,217 356,211 360,203 364,194 368,184 372,173 376,162 380,150 384,138 388,127\" stroke-width=\"2.2\"/><path d=\"M60 150 H390\" stroke-dasharray=\"5 5\"/><text x=\"215\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">x=0.1sin(2.5πt)</text></g></svg>",
+   "id": "MOCK-2025-SIMPLE-HARMONIC-PHYSICS-02",
+   "no": "2",
+   "options": [
+    "A.振幅为0.2m",
+    "B.周期为1.25s",
+    "C.t=0.2s时振子速度为零",
+    "D.若振子B的x=0.2sin(2.5πt+π/2)m，则A滞后B"
+   ],
+   "paperId": "mock-2025-simple-harmonic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2025年高中高考物理模型与方法·专题05简谐运动实例（一）弹簧振子模型（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91287644.html）例3",
+   "stem": "（多选）（2024·山东临沂高二检测）弹簧振子A位移x=0.1sin(2.5πt)m。则（ ）（D项相位据原解析重构）",
+   "subject": "物理",
+   "tags": [
+    "振动方程",
+    "相位差"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "若初速向M：O到最大位移处T/4=0.3+0.1=0.4s，T=1.6s，第三次还要1.6−0.2=1.4s。若初速背离M：由对称性得T=8/3s，第三次还要8/3−0.2=37/15s。故AC。",
+   "answer": "AC",
+   "checkpointTags": [
+    "简谐运动的对称性与多解",
+    "周期与频率"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 60 V220 M50 140 l18 -16 l18 32 l18 -32 l18 32 l18 -16 H190\"/><rect x=\"190\" y=\"105\" width=\"70\" height=\"70\" fill=\"#fff\"/><text x=\"225\" y=\"148\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">m</text><path d=\"M60 240 H370\" stroke-dasharray=\"6 5\"/><text x=\"225\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O 平衡位置，M 在 O 右侧</text><text x=\"120\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">k</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 60 V220 M50 140 l18 -16 l18 32 l18 -32 l18 32 l18 -16 H190\"/><rect x=\"190\" y=\"105\" width=\"70\" height=\"70\" fill=\"#fff\"/><text x=\"225\" y=\"148\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">m</text><path d=\"M60 240 H370\" stroke-dasharray=\"6 5\"/><text x=\"225\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O 平衡位置，M 在 O 右侧</text><text x=\"120\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">k</text></g></svg>",
+   "id": "MOCK-2025-SIMPLE-HARMONIC-PHYSICS-03",
+   "no": "3",
+   "options": [
+    "A.37/15 s",
+    "B.0.8 s",
+    "C.1.4 s",
+    "D.1.6 s"
+   ],
+   "paperId": "mock-2025-simple-harmonic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2025年高中高考物理模型与方法·专题05简谐运动实例（一）弹簧振子模型（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91287644.html）例4",
+   "stem": "（多选）弹簧振子O为平衡位置，经过O点时开始计时，经过0.3s第一次到达M点，再经过0.2s第二次到达M点，则第三次到达M点还要经过的时间可能为（ ）（A、B选项据原解析重构）",
+   "subject": "物理",
+   "tags": [
+    "周期多解",
+    "对称性"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "A水平方向只受B的静摩擦力，回复力由静摩擦力提供，A对；B回复力为弹力与A对B摩擦力的合力，B错；整体F=−kx，比值k，C对；最大静摩擦μmg=ma，kA=(M+m)a，得最大振幅μ(M+m)g/k，D对。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "回复力的特点与来源",
+    "回复力",
+    "弹簧振子模型"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 60 V220 M50 140 l18 -16 l18 32 l18 -32 l18 32 l18 -16 H190\"/><rect x=\"190\" y=\"105\" width=\"70\" height=\"70\" fill=\"#fff\"/><text x=\"225\" y=\"148\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">m</text><path d=\"M60 240 H370\" stroke-dasharray=\"6 5\"/><text x=\"225\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A 叠放在 B 上，整体振动</text><text x=\"120\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">k</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 60 V220 M50 140 l18 -16 l18 32 l18 -32 l18 32 l18 -16 H190\"/><rect x=\"190\" y=\"105\" width=\"70\" height=\"70\" fill=\"#fff\"/><text x=\"225\" y=\"148\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">m</text><path d=\"M60 240 H370\" stroke-dasharray=\"6 5\"/><text x=\"225\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A 叠放在 B 上，整体振动</text><text x=\"120\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">k</text></g></svg>",
+   "id": "MOCK-2025-SIMPLE-HARMONIC-PHYSICS-04",
+   "no": "4",
+   "options": [
+    "A.A的回复力由B对A的摩擦力提供",
+    "B.B的回复力由弹簧弹力提供",
+    "C.A、B看成一个振子，回复力大小跟位移大小之比为k",
+    "D.A、B间动摩擦因数μ，则无相对滑动的最大振幅为μ(M+m)g/k"
+   ],
+   "paperId": "mock-2025-simple-harmonic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2025年高中高考物理模型与方法·专题05简谐运动实例（一）弹簧振子模型（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91287644.html）例5",
+   "stem": "（多选）（2024·山东潍坊高二期末）物体A与滑块B一起在光滑水平面上做简谐运动，A、B无相对滑动，弹簧劲度系数k，A、B质量m、M。下列说法正确的是（ ）（D项公式据原解析重构）",
+   "subject": "物理",
+   "tags": [
+    "回复力来源",
+    "整体法",
+    "最大振幅"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "t1到t2位移减小，动能增大、势能减小，A对；0到t2位移减小，B错；t2到t3回复力先增大再减小，C错；t1、t4位移相同则动能相同，但速度等大反向，D错。",
+   "answer": "A",
+   "checkpointTags": [
+    "简谐运动的位移-时间图像",
+    "动能与势能的转化",
+    "振动图像的分析与应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">x</text><polyline points=\"60,150 64,138 68,127 72,116 76,106 80,97 84,89 88,83 92,79 96,76 100,75 104,76 108,79 112,83 116,89 120,97 124,106 128,116 132,127 136,138 140,150 144,162 148,173 152,184 156,194 160,203 164,211 168,217 172,221 176,224 180,225 184,224 188,221 192,217 196,211 200,203 204,194 208,184 212,173 216,162 220,150 224,138 228,127 232,116 236,106 240,97 244,89 248,83 252,79 256,76 260,75 264,76 268,79 272,83 276,89 280,97 284,106 288,116 292,127 296,138 300,150 304,162 308,173 312,184 316,194 320,203 324,211 328,217 332,221 336,224 340,225 344,224 348,221 352,217 356,211 360,203 364,194 368,184 372,173 376,162 380,150 384,138 388,127\" stroke-width=\"2.2\"/><path d=\"M60 150 H390\" stroke-dasharray=\"5 5\"/><text x=\"215\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t1 t2 t3 t4</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">x</text><polyline points=\"60,150 64,138 68,127 72,116 76,106 80,97 84,89 88,83 92,79 96,76 100,75 104,76 108,79 112,83 116,89 120,97 124,106 128,116 132,127 136,138 140,150 144,162 148,173 152,184 156,194 160,203 164,211 168,217 172,221 176,224 180,225 184,224 188,221 192,217 196,211 200,203 204,194 208,184 212,173 216,162 220,150 224,138 228,127 232,116 236,106 240,97 244,89 248,83 252,79 256,76 260,75 264,76 268,79 272,83 276,89 280,97 284,106 288,116 292,127 296,138 300,150 304,162 308,173 312,184 316,194 320,203 324,211 328,217 332,221 336,224 340,225 344,224 348,221 352,217 356,211 360,203 364,194 368,184 372,173 376,162 380,150 384,138 388,127\" stroke-width=\"2.2\"/><path d=\"M60 150 H390\" stroke-dasharray=\"5 5\"/><text x=\"215\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t1 t2 t3 t4</text></g></svg>",
+   "id": "MOCK-2025-SIMPLE-HARMONIC-PHYSICS-05",
+   "no": "5",
+   "options": [
+    "A.t1到t2时间内系统动能不断增大、势能不断减小",
+    "B.0到t2时间内振子位移增大、速度增大",
+    "C.t2到t3时间内回复力先减小再增大",
+    "D.t1、t4时刻振子动能、速度都相同"
+   ],
+   "paperId": "mock-2025-simple-harmonic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2025年高中高考物理模型与方法·专题05简谐运动实例（一）弹簧振子模型（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91287644.html）例6",
+   "stem": "弹簧振子振动图像转述：t1时刻位移为正且正在减小，t2时刻位移为零，t2~t3位移先增大（负向）再减小，t1、t4时刻位移相同。下列判断正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "振动图像",
+    "能量转化"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "T=60/30=2s，振幅4cm，f=0.5Hz，一次全振动路程4A=16cm；过O计时3s=1.5T，路程1.5×16=24cm，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "周期与频率",
+    "振幅",
+    "位移、路程的计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 60 V220 M50 140 l18 -16 l18 32 l18 -32 l18 32 l18 -16 H190\"/><rect x=\"190\" y=\"105\" width=\"70\" height=\"70\" fill=\"#fff\"/><text x=\"225\" y=\"148\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">m</text><path d=\"M60 240 H370\" stroke-dasharray=\"6 5\"/><text x=\"225\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A—O—B，AB=8cm</text><text x=\"120\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">k</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 60 V220 M50 140 l18 -16 l18 32 l18 -32 l18 32 l18 -16 H190\"/><rect x=\"190\" y=\"105\" width=\"70\" height=\"70\" fill=\"#fff\"/><text x=\"225\" y=\"148\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">m</text><path d=\"M60 240 H370\" stroke-dasharray=\"6 5\"/><text x=\"225\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A—O—B，AB=8cm</text><text x=\"120\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">k</text></g></svg>",
+   "id": "MOCK-2025-SIMPLE-HARMONIC-PHYSICS-06",
+   "no": "6",
+   "options": [
+    "A.周期2s，振幅8cm",
+    "B.频率2Hz",
+    "C.完成一次全振动路程8cm",
+    "D.过O点开始计时，3s内路程24cm"
+   ],
+   "paperId": "mock-2025-simple-harmonic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2025年高中高考物理模型与方法·专题05简谐运动实例（一）弹簧振子模型（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91287644.html）单选第4题",
+   "stem": "弹簧振子在A、B之间做简谐运动，O为平衡位置，A、B间距8cm，小球完成30次全振动用时60s。则（ ）",
+   "subject": "物理",
+   "tags": [
+    "周期频率",
+    "路程"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "B经O到C为半个全振动，T=2s，振幅5cm；两次全振动路程2×4A=40cm；从B经3s=1.5T路程1.5×4×5=30cm，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "机械振动与平衡位置",
+    "周期与频率",
+    "位移、路程的计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 60 V220 M50 140 l18 -16 l18 32 l18 -32 l18 32 l18 -16 H190\"/><rect x=\"190\" y=\"105\" width=\"70\" height=\"70\" fill=\"#fff\"/><text x=\"225\" y=\"148\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">m</text><path d=\"M60 240 H370\" stroke-dasharray=\"6 5\"/><text x=\"225\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B—O—C，BO=OC=5cm</text><text x=\"120\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">k</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 60 V220 M50 140 l18 -16 l18 32 l18 -32 l18 32 l18 -16 H190\"/><rect x=\"190\" y=\"105\" width=\"70\" height=\"70\" fill=\"#fff\"/><text x=\"225\" y=\"148\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">m</text><path d=\"M60 240 H370\" stroke-dasharray=\"6 5\"/><text x=\"225\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B—O—C，BO=OC=5cm</text><text x=\"120\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">k</text></g></svg>",
+   "id": "MOCK-2025-SIMPLE-HARMONIC-PHYSICS-07",
+   "no": "7",
+   "options": [
+    "A.从B经O到C完成一次全振动",
+    "B.周期1s，振幅10cm",
+    "C.经过两次全振动路程20cm",
+    "D.从B开始经过3s路程30cm"
+   ],
+   "paperId": "mock-2025-simple-harmonic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2025年高中高考物理模型与方法·专题05简谐运动实例（一）弹簧振子模型（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91287644.html）单选第6题",
+   "stem": "弹簧振子在B、C间振动，O为平衡位置，BO=OC=5cm，振子从B到C运动时间1s。下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "全振动",
+    "周期"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "t=0.2s在B点不在O点，A错；t=0.1s与0.3s速度等大反向，B错；0~0.2s位移增大、弹性势能增大、动能持续减小，C对；0.2s与0.6s加速度等大反向，D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "振动图像的分析与应用",
+    "加速度与位移的关系",
+    "动能与势能的转化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t/s</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">x</text><polyline points=\"60,150 64,138 68,127 72,116 76,106 80,97 84,89 88,83 92,79 96,76 100,75 104,76 108,79 112,83 116,89 120,97 124,106 128,116 132,127 136,138 140,150 144,162 148,173 152,184 156,194 160,203 164,211 168,217 172,221 176,224 180,225 184,224 188,221 192,217 196,211 200,203 204,194 208,184 212,173 216,162 220,150 224,138 228,127 232,116 236,106 240,97 244,89 248,83 252,79 256,76 260,75 264,76 268,79 272,83 276,89 280,97 284,106 288,116 292,127 296,138 300,150 304,162 308,173 312,184 316,194 320,203 324,211 328,217 332,221 336,224 340,225 344,224 348,221 352,217 356,211 360,203 364,194 368,184 372,173 376,162 380,150 384,138 388,127\" stroke-width=\"2.2\"/><path d=\"M60 150 H390\" stroke-dasharray=\"5 5\"/><text x=\"215\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">0.2s 最大位移，0.6s 负最大</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t/s</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">x</text><polyline points=\"60,150 64,138 68,127 72,116 76,106 80,97 84,89 88,83 92,79 96,76 100,75 104,76 108,79 112,83 116,89 120,97 124,106 128,116 132,127 136,138 140,150 144,162 148,173 152,184 156,194 160,203 164,211 168,217 172,221 176,224 180,225 184,224 188,221 192,217 196,211 200,203 204,194 208,184 212,173 216,162 220,150 224,138 228,127 232,116 236,106 240,97 244,89 248,83 252,79 256,76 260,75 264,76 268,79 272,83 276,89 280,97 284,106 288,116 292,127 296,138 300,150 304,162 308,173 312,184 316,194 320,203 324,211 328,217 332,221 336,224 340,225 344,224 348,221 352,217 356,211 360,203 364,194 368,184 372,173 376,162 380,150 384,138 388,127\" stroke-width=\"2.2\"/><path d=\"M60 150 H390\" stroke-dasharray=\"5 5\"/><text x=\"215\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">0.2s 最大位移，0.6s 负最大</text></g></svg>",
+   "id": "MOCK-2025-SIMPLE-HARMONIC-PHYSICS-08",
+   "no": "8",
+   "options": [
+    "A.t=0.2s时振子运动到O位置",
+    "B.t=0.1s与t=0.3s速度相同",
+    "C.t=0到0.2s动能持续减小",
+    "D.t=0.2s与t=0.6s加速度相同"
+   ],
+   "paperId": "mock-2025-simple-harmonic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2025年高中高考物理模型与方法·专题05简谐运动实例（一）弹簧振子模型（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91287644.html）单选第7题",
+   "stem": "弹簧振子以O为平衡位置在A、B间振动，向右为正，振动图像转述：t=0在O点向右运动，t=0.2s到达B点（正向最大位移），t=0.6s到达负向最大位移。由图可知（ ）",
+   "subject": "物理",
+   "tags": [
+    "振动图像",
+    "加速度"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "a、b速度相同则关于O对称，O到b用时0.1s；b回到a最短0.4s则b到最大位移处0.1s，T/4=0.1+0.1=0.2s，T=0.8s。",
+   "answer": "B",
+   "checkpointTags": [
+    "简谐运动的对称性与多解",
+    "周期与频率"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 60 V220 M50 140 l18 -16 l18 32 l18 -32 l18 32 l18 -16 H190\"/><rect x=\"190\" y=\"105\" width=\"70\" height=\"70\" fill=\"#fff\"/><text x=\"225\" y=\"148\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">m</text><path d=\"M60 240 H370\" stroke-dasharray=\"6 5\"/><text x=\"225\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">d—a—O—b—c</text><text x=\"120\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">k</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 60 V220 M50 140 l18 -16 l18 32 l18 -32 l18 32 l18 -16 H190\"/><rect x=\"190\" y=\"105\" width=\"70\" height=\"70\" fill=\"#fff\"/><text x=\"225\" y=\"148\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">m</text><path d=\"M60 240 H370\" stroke-dasharray=\"6 5\"/><text x=\"225\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">d—a—O—b—c</text><text x=\"120\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">k</text></g></svg>",
+   "id": "MOCK-2025-SIMPLE-HARMONIC-PHYSICS-09",
+   "no": "9",
+   "options": [
+    "A.0.6s",
+    "B.0.8s",
+    "C.1.0s",
+    "D.1.2s"
+   ],
+   "paperId": "mock-2025-simple-harmonic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2025年高中高考物理模型与方法·专题05简谐运动实例（一）弹簧振子模型（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91287644.html）单选第13题",
+   "stem": "弹簧振子在d、c间振动，振子从a到b历时0.2s，经a、b两点时速度相同，若从b再回到a的最短时间为0.4s，则振动周期为（ ）",
+   "subject": "物理",
+   "tags": [
+    "对称性",
+    "周期"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "A、B关于O对称，O到B用时0.5s，B到最大位移处0.5s，T=4×(0.5+0.5)=4s；2s路程为2A=12cm，A=6cm。",
+   "answer": "B",
+   "checkpointTags": [
+    "简谐运动的对称性与多解",
+    "振幅",
+    "位移、路程的计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 60 V220 M50 140 l18 -16 l18 32 l18 -32 l18 32 l18 -16 H190\"/><rect x=\"190\" y=\"105\" width=\"70\" height=\"70\" fill=\"#fff\"/><text x=\"225\" y=\"148\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">m</text><path d=\"M60 240 H370\" stroke-dasharray=\"6 5\"/><text x=\"225\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A—O—B 对称</text><text x=\"120\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">k</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 60 V220 M50 140 l18 -16 l18 32 l18 -32 l18 32 l18 -16 H190\"/><rect x=\"190\" y=\"105\" width=\"70\" height=\"70\" fill=\"#fff\"/><text x=\"225\" y=\"148\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">m</text><path d=\"M60 240 H370\" stroke-dasharray=\"6 5\"/><text x=\"225\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A—O—B 对称</text><text x=\"120\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">k</text></g></svg>",
+   "id": "MOCK-2025-SIMPLE-HARMONIC-PHYSICS-10",
+   "no": "10",
+   "options": [
+    "A.2s，6cm",
+    "B.4s，6cm",
+    "C.4s，9cm",
+    "D.2s，8cm"
+   ],
+   "paperId": "mock-2025-simple-harmonic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2025年高中高考物理模型与方法·专题05简谐运动实例（一）弹簧振子模型（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91287644.html）单选第14题",
+   "stem": "质点做简谐运动，先后以相同速度依次通过A、B两点历时1s，通过B点后再经1s第二次通过B点，这2s内总路程12cm，则周期和振幅分别为（ ）",
+   "subject": "物理",
+   "tags": [
+    "对称性",
+    "振幅"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "F=−kx随x变化不可能是恒力，A错；a方向与位移相反，B对；向平衡位置运动时回复力与速度同向，C错；平衡位置回复力为零，D对。",
+   "answer": "BD",
+   "checkpointTags": [
+    "回复力",
+    "回复力的特点与来源",
+    "加速度与位移的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 60 V220 M50 140 l18 -16 l18 32 l18 -32 l18 32 l18 -16 H190\"/><rect x=\"190\" y=\"105\" width=\"70\" height=\"70\" fill=\"#fff\"/><text x=\"225\" y=\"148\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">m</text><path d=\"M60 240 H370\" stroke-dasharray=\"6 5\"/><text x=\"225\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">F=−kx 指向 O</text><text x=\"120\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">k</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 60 V220 M50 140 l18 -16 l18 32 l18 -32 l18 32 l18 -16 H190\"/><rect x=\"190\" y=\"105\" width=\"70\" height=\"70\" fill=\"#fff\"/><text x=\"225\" y=\"148\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">m</text><path d=\"M60 240 H370\" stroke-dasharray=\"6 5\"/><text x=\"225\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">F=−kx 指向 O</text><text x=\"120\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">k</text></g></svg>",
+   "id": "MOCK-2025-SIMPLE-HARMONIC-PHYSICS-11",
+   "no": "11",
+   "options": [
+    "A.回复力可能是恒力",
+    "B.加速度方向与位移方向总是相反",
+    "C.回复力方向总是跟速度方向相反",
+    "D.每次经过平衡位置回复力一定为零"
+   ],
+   "paperId": "mock-2025-simple-harmonic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2025年高中高考物理模型与方法·专题05简谐运动实例（一）弹簧振子模型（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91287644.html）多选第16题",
+   "stem": "（多选）关于简谐运动的回复力，下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "回复力",
+    "加速度"
+   ],
+   "type": "多选",
+   "year": 2024
+  }
+ ]
+}

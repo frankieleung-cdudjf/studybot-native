@@ -1,0 +1,347 @@
+{
+ "answerNote": "原解析版公开预览答案与独立复算双验一致；公式图未转出而重构/跳过的小问已在题干、解析或REPORT.md明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-2024-transformer-transmission-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 66,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "周期0.02s角速度100π，A项表达式错误（原选项公式未转出）；t=0.01s磁通量变化率为零、磁通量最大，B错；Rt温度升高阻值减小、副线圈电压不变、电流增大，R分压增大、Rt分压减小，V1/V2增大，C错；电流表示数变大、输入功率变大，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "变压器的动态分析",
+    "交变电流的表达式",
+    "中性面与峰值面"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Rt 热敏电阻 + R</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Rt 热敏电阻 + R</text></g></svg>",
+   "id": "MOCK-2024-TRANSFORMER-TRANSMISSION-PHYSICS-01",
+   "no": "1",
+   "options": [
+    "A.原线圈电压瞬时表达式为u=Umsin50πt",
+    "B.t=0.01s时穿过线圈磁通量为零",
+    "C.Rt温度升高时V1、V2示数之比不变",
+    "D.Rt温度升高时电流表示数变大、输入功率变大"
+   ],
+   "paperId": "mock-2024-transformer-transmission-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习·专题70理想变压器与远距离输电（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91311994.html）第2题",
+   "stem": "矩形线圈在匀强磁场中绕垂直磁场轴匀速转动产生正弦交流电（u-t图转述：周期0.02s、峰值使原线圈电压表达式含sin100πt），接理想变压器A、B端，副线圈接热敏电阻Rt（温度升高阻值减小）与定值电阻R串联，V1测原线圈电压、V2测Rt电压、电流表测副线圈电流。下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "变压器动态",
+    "热敏电阻"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "P不动输出电压不变，Q右移R增大、电流减小、R1功率减小，A对B错；Q不动P下移输出电压减小、R1功率减小，C错；P上移输出电压增大、功率增大、输入电流增大，两表都变大，D对。",
+   "answer": "AD",
+   "checkpointTags": [
+    "变压器的动态分析",
+    "电压比与电流比"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">自耦变压器 P，负载 R+R1</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">自耦变压器 P，负载 R+R1</text></g></svg>",
+   "id": "MOCK-2024-TRANSFORMER-TRANSMISSION-PHYSICS-02",
+   "no": "2",
+   "options": [
+    "A.P不变Q右移，R1功率变小",
+    "B.P不变Q右移，两表示数都变小",
+    "C.Q不变P下移，R1功率变大",
+    "D.Q不变P上移，两表示数都变大"
+   ],
+   "paperId": "mock-2024-transformer-transmission-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习·专题70理想变压器与远距离输电（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91311994.html）第4题",
+   "stem": "（多选）理想自耦变压器副线圈接滑动变阻器R与定值电阻R1串联，Q为R滑片，P为自耦变压器触头（P上移副线圈匝数增大），原线圈接电压有效值恒定交流电，电压表测副线圈电压、电流表测原线圈电流。则（ ）",
+   "subject": "物理",
+   "tags": [
+    "自耦变压器",
+    "动态分析"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "U2=U1n2/n1：增n1则U2减小，A错；减n2则U2减小，B对；断开S副线圈电阻增大但U2不变，C错；P下移电阻增大、U2不变、输出功率变小，D对。",
+   "answer": "BD",
+   "checkpointTags": [
+    "电压比与电流比",
+    "变压器的功率关系与多副线圈"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈滑动变阻器 P</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈滑动变阻器 P</text></g></svg>",
+   "id": "MOCK-2024-TRANSFORMER-TRANSMISSION-PHYSICS-03",
+   "no": "3",
+   "options": [
+    "A.只增加原线圈匝数输出电压变大",
+    "B.只减少副线圈匝数输出电压变小",
+    "C.只断开S输出电压变大",
+    "D.只将P下移输出功率变小"
+   ],
+   "paperId": "mock-2024-transformer-transmission-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习·专题70理想变压器与远距离输电（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91311994.html）第5题",
+   "stem": "（多选）理想变压器输入端接正弦交流电、保持U1不变，副线圈接滑动变阻器与开关S控制的并联支路，P为滑片（P下移接入电阻增大，转述）。闭合S，下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "变压比",
+    "功率"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "等效分析：副线圈电流增大，R0功率增大，A错；R0分压增大、原线圈电压减小、电压表示数变小，B对；输入功率随接入电阻先增后减（等效电阻匹配时最大），C对；最大功率不在滑片正中间，D错。",
+   "answer": "BC",
+   "checkpointTags": [
+    "变压器的动态分析",
+    "变压器的功率关系与多副线圈"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈串 R0，n1:n2=2:1</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈串 R0，n1:n2=2:1</text></g></svg>",
+   "id": "MOCK-2024-TRANSFORMER-TRANSMISSION-PHYSICS-04",
+   "no": "4",
+   "options": [
+    "A.R0消耗功率减小",
+    "B.电压表示数变小",
+    "C.输入功率先增大后减小",
+    "D.滑片在正中间时滑动变阻器功率最大"
+   ],
+   "paperId": "mock-2024-transformer-transmission-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习·专题70理想变压器与远距离输电（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91311994.html）第6题",
+   "stem": "（多选）理想变压器n1:n2=2:1，原线圈串联定值电阻R0后接输出电压恒定交流电源，副线圈滑动变阻器最大阻值等于R0，电压表测副线圈电压。滑片从最上端向下滑动（接入电阻减小），则（ ）",
+   "subject": "物理",
+   "tags": [
+    "等效电阻",
+    "最大功率"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "电压互感器是降压变压器，匝数多的cd接高压MN、匝数少的ab接PQ，且Uab<Ucd，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "电压互感器与电流互感器",
+    "电压比与电流比"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">MN 高压 / PQ 电压表</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">MN 高压 / PQ 电压表</text></g></svg>",
+   "id": "MOCK-2024-TRANSFORMER-TRANSMISSION-PHYSICS-05",
+   "no": "5",
+   "options": [
+    "A.ab接MN、cd接PQ，Uab>Ucd",
+    "B.ab接MN、cd接PQ，Uab<Ucd",
+    "C.ab接PQ、cd接MN，Uab>Ucd",
+    "D.ab接PQ、cd接MN，Uab<Ucd"
+   ],
+   "paperId": "mock-2024-transformer-transmission-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习·专题70理想变压器与远距离输电（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91311994.html）第10题",
+   "stem": "电压互感器ab侧匝数较少、cd侧匝数较多，MN为高压输电线、PQ接电压表。为使电压表正常工作，下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "电压互感器"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "甲串联测电流、乙并联测电压，a为电流表、b为电压表，A错；乙匝数比220000/100=2200:1，B对；输电电流100×1=100A，C错；功率220kV×100A=2.2×10⁷W，D错（原选项数值据解析重构）。",
+   "answer": "B",
+   "checkpointTags": [
+    "电压互感器与电流互感器",
+    "远距离输电的模型与计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">甲串联测流，乙并联测压</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">甲串联测流，乙并联测压</text></g></svg>",
+   "id": "MOCK-2024-TRANSFORMER-TRANSMISSION-PHYSICS-06",
+   "no": "6",
+   "options": [
+    "A.a是电压表、b是电流表",
+    "B.乙原副匝数比2200:1",
+    "C.高压线路输送电流1A",
+    "D.高压线路输送功率2.2×10⁵W"
+   ],
+   "paperId": "mock-2024-transformer-transmission-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习·专题70理想变压器与远距离输电（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91311994.html）第11题",
+   "stem": "互感器监测高压输电：甲串联在输电线上、乙并联在两根输电线间（转述），a、b为交流电表，高压线间电压220kV，乙原副匝数比2200:1（据220kV与电压表示数100V转述），甲原副匝数比100:1（据原解析转述），电压表示数100V、电流表示数1A。则（ ）",
+   "subject": "物理",
+   "tags": [
+    "互感器",
+    "输电功率"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "甲是电压互感器、乙是电流互感器，A错；输电电流80A，损耗功率80²×20=128kW，B错；升压副线圈电压44000V，输出功率3520kW，用户功率3520−128=3392kW，C对；用电增多输电电流增大、线损压降增大、U4变小，D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "电压互感器与电流互感器",
+    "输电线上的功率损失",
+    "输电线路的动态分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">升压→输电线 r=20Ω→降压</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">升压→输电线 r=20Ω→降压</text></g></svg>",
+   "id": "MOCK-2024-TRANSFORMER-TRANSMISSION-PHYSICS-07",
+   "no": "7",
+   "options": [
+    "A.甲是电流互感器、乙是电压互感器",
+    "B.线路损耗功率320W",
+    "C.用户得到功率3392kW",
+    "D.用电增多降压输出电压U4变大"
+   ],
+   "paperId": "mock-2024-transformer-transmission-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习·专题70理想变压器与远距离输电（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91311994.html）第12题",
+   "stem": "小型发电站高压输电：甲互感器原线圈并联在升压变压器副线圈两端、匝数比200:1，乙互感器原线圈串联在输电线中、匝数比1:20，电压表示数220V、电流表示数4A，输电线总电阻r=20Ω。下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "互感器",
+    "线损功率"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "无二极管支路电流20/10=2.0A，B对；二极管支路半波导通，焦耳热等效电流2/√2=√2A≠1.0A，A错；R1滑片下移电阻减小、副线圈电流增大、A1变大，C错；滑片上移电阻增大、输入功率变小，D对。数值据原答案反推转述。",
+   "answer": "BD",
+   "checkpointTags": [
+    "有效值的计算",
+    "变压器的动态分析",
+    "交变电流的四值辨析与电表读数"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈二极管支路 + 电阻支路</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈二极管支路 + 电阻支路</text></g></svg>",
+   "id": "MOCK-2024-TRANSFORMER-TRANSMISSION-PHYSICS-08",
+   "no": "8",
+   "options": [
+    "A.A2示数1.0A",
+    "B.A3示数2.0A",
+    "C.R1滑片下移A1示数变小",
+    "D.R1滑片上移输入功率变小"
+   ],
+   "paperId": "mock-2024-transformer-transmission-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习·专题70理想变压器与远距离输电（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91311994.html）第15题",
+   "stem": "（多选）理想变压器原线圈接交流电源，副线圈电压有效值20V（据原解析转述），副线圈两条支路各串10Ω定值电阻，其中一支路串理想二极管，A2测二极管支路电流、A3测无二极管支路电流，另有滑动变阻器R1支路，A1测原线圈电流。则（ ）",
+   "subject": "物理",
+   "tags": [
+    "二极管",
+    "有效值"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "角速度100π，表达式u=100√2sin100πt，A错；副线圈电压200V、R2功率400W、R1功率200W，R1电流1A，B错；电压表示数100V、R1=100Ω，C错；输入功率200+400=600W，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "变压器的功率关系与多副线圈",
+    "交变电流的表达式",
+    "有效值的计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">n1:n2=1:2，R1 原侧 R2 副侧</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">n1:n2=1:2，R1 原侧 R2 副侧</text></g></svg>",
+   "id": "MOCK-2024-TRANSFORMER-TRANSMISSION-PHYSICS-09",
+   "no": "9",
+   "options": [
+    "A.瞬时表达式u=100√2sin50πt V",
+    "B.通过R1电流4A",
+    "C.电压表示数100√2V、R1=50Ω",
+    "D.a、b端输入功率600W"
+   ],
+   "paperId": "mock-2024-transformer-transmission-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习·专题70理想变压器与远距离输电（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91311994.html）第16题",
+   "stem": "变压器电路：理想变压器n1:n2=1:2，a、b输入交变电流图乙转述峰值100√2V、周期0.02s，R1在原线圈侧、R2在副线圈侧，电流表测R2支路电流2A，电压表测R1两端电压，R1功率是R2功率一半。则（ ）",
+   "subject": "物理",
+   "tags": [
+    "变压器功率",
+    "有效值"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "升压副线圈电压300kV，输电电流9.0×10⁶/3.0×10⁵=30A，A错；线损30²×50=4.5×10⁴W，C对；降压原线圈电压300000−30×50=298500V，匝数比298500:220=14925:11，B对；1000kV输电电流9A、线损4050W，减少损失40950W，D错。",
+   "answer": "BC",
+   "checkpointTags": [
+    "远距离输电的模型与计算",
+    "输电线上的功率损失",
+    "降低输电损耗的途径"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">300V→升压1:1000→用户220V</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">300V→升压1:1000→用户220V</text></g></svg>",
+   "id": "MOCK-2024-TRANSFORMER-TRANSMISSION-PHYSICS-10",
+   "no": "10",
+   "options": [
+    "A.输电线电流150A",
+    "B.降压变压器匝数比14925:11",
+    "C.输电线损失功率4.5×10⁴W",
+    "D.改用1000kV输电可减少损失4050W"
+   ],
+   "paperId": "mock-2024-transformer-transmission-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习·专题70理想变压器与远距离输电（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91311994.html）第19题",
+   "stem": "（多选）特高压输电：发电机输出电压300V，输电线总电阻50Ω，升压变压器n1:n2=1:1000，用户电压220V，发电厂输出功率9.0×10⁶W。下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "特高压输电",
+    "线损"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "升压副线圈电压不变V1不变、输电电流减小A1减小，A错；线损压降减小、降压原线圈电压增大、V2增大、A2减小，B对；线损功率减小，C错；用户功率占比增大，D对。",
+   "answer": "BD",
+   "checkpointTags": [
+    "输电线路的动态分析",
+    "输电线上的功率损失"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">发电厂→升压→输电线→降压→用户</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M185 50 V230 M235 50 V230\"/><path d=\"M185 75 a16 14 0 0 1 0 28 M235 75 a16 14 0 0 0 0 28\"/><path d=\"M185 103 a16 14 0 0 1 0 28 M235 103 a16 14 0 0 0 0 28\"/><path d=\"M185 131 a16 14 0 0 1 0 28 M235 131 a16 14 0 0 0 0 28\"/><path d=\"M185 159 a16 14 0 0 1 0 28 M235 159 a16 14 0 0 0 0 28\"/><path d=\"M185 187 a16 14 0 0 1 0 28 M235 187 a16 14 0 0 0 0 28\"/><path d=\"M185 215 a16 14 0 0 1 0 28 M235 215 a16 14 0 0 0 0 28\"/><path d=\"M60 90 H169 M60 190 H169 M251 90 H360 M251 190 H360\"/><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">原线圈 n1</text><text x=\"315\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">副线圈 n2</text><text x=\"210\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">发电厂→升压→输电线→降压→用户</text></g></svg>",
+   "id": "MOCK-2024-TRANSFORMER-TRANSMISSION-PHYSICS-11",
+   "no": "11",
+   "options": [
+    "A.V1减小、A1减小",
+    "B.V2增大、A2减小",
+    "C.输电线损耗功率增大",
+    "D.用户总功率与输出功率比值增大"
+   ],
+   "paperId": "mock-2024-transformer-transmission-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习·专题70理想变压器与远距离输电（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91311994.html）第21题",
+   "stem": "（多选）远距离输电电路：发电厂输出电压和输电线电阻不变，变压器、电表理想，V1测升压变压器副线圈电压、A1测输电线电流，V2测降压变压器副线圈电压、A2测用户电流（转述）。发电厂输出功率减小，则（ ）",
+   "subject": "物理",
+   "tags": [
+    "输电动态",
+    "效率"
+   ],
+   "type": "多选",
+   "year": 2024
+  }
+ ]
+}

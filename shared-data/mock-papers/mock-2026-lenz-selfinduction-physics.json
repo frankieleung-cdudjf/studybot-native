@@ -1,0 +1,372 @@
+{
+ "answerNote": "原解析版公开预览答案与独立复算双验一致；公式图未转出而重构/跳过的小问已在题干、解析或REPORT.md明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-2026-lenz-selfinduction-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 76,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "电流先减小后增大，磁通量先减小后增大，A错；两阶段感应电流均为逆时针，B错；增缩减扩：先扩张后收缩，C对；安培力合力先向下后向上，D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "楞次定律的理解——来拒去留与增缩减扩",
+    "Φ-t 与 B-t 图像"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">i</text><path d=\"M60 90 L200 240 L340 90\"/><text x=\"200\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t1</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">i</text><path d=\"M60 90 L200 240 L340 90\"/><text x=\"200\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t1</text></g></svg>",
+   "id": "MOCK-2026-LENZ-SELFINDUCTION-PHYSICS-01",
+   "no": "1",
+   "options": [
+    "A.磁通量先增大后减小",
+    "B.始终顺时针感应电流",
+    "C.先扩张后收缩趋势",
+    "D.安培力合力始终向上"
+   ],
+   "paperId": "mock-2026-lenz-selfinduction-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2027年高考物理一轮·第30讲电磁感应现象楞次定律（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91376967.html）考向4例4（查重替换）",
+   "stem": "（25-26高二下·黑龙江哈尔滨）长直导线与闭合金属线框在同一竖直平面，线框在导线下方（转述），导线电流i-t图转述：0~t1电流向左且减小到零，t1~t2电流向右且增大（向右为正）。0~t2内下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "i-t图像",
+    "增缩减扩"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "有线圈时感应电流阻碍运动、更快停止，A错；磁铁靠近线圈时线圈收缩，B错；线圈有远离磁铁趋势、对桌面压力大于重力，C错；两次最终静止位置相同、下降高度相同，系统损失机械能相同，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "电磁阻尼",
+    "楞次定律与能量守恒"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"80\"/><path d=\"M210 60 V25 M150 85 L115 45 M270 85 L305 45\"/><path d=\"M285 115 a80 80 0 0 1 8 45\"/><path d=\"M293 160 l-12 -2 l6 11 Z\" fill=\"#111\"/><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N↑</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">弹簧磁铁在铜线圈上方</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"80\"/><path d=\"M210 60 V25 M150 85 L115 45 M270 85 L305 45\"/><path d=\"M285 115 a80 80 0 0 1 8 45\"/><path d=\"M293 160 l-12 -2 l6 11 Z\" fill=\"#111\"/><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N↑</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">弹簧磁铁在铜线圈上方</text></g></svg>",
+   "id": "MOCK-2026-LENZ-SELFINDUCTION-PHYSICS-02",
+   "no": "2",
+   "options": [
+    "A.有无线圈停止时间相同",
+    "B.磁铁靠近时线圈扩张",
+    "C.磁铁靠近时线圈对桌面压力小于重力",
+    "D.有无线圈系统损失机械能相同"
+   ],
+   "paperId": "mock-2026-lenz-selfinduction-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2027年高考物理一轮·第30讲电磁感应现象楞次定律（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91376967.html）考向4变式1（查重替换）",
+   "stem": "（25-26高二上·辽宁大连）绝缘轻弹簧上端固定、下端悬挂磁铁，从原长位置静止释放振动最终停止；现将闭合铜线圈固定在磁铁正下方桌面，仍从原长位置释放。则（ ）",
+   "subject": "物理",
+   "tags": [
+    "电磁阻尼",
+    "能量"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "运动电荷形成电流产生磁场，磁针偏转，A对；不能说明圆盘产生感应电流，B错为所选；b点N极向上、c点N极向下，C、D对。",
+   "answer": "B",
+   "checkpointTags": [
+    "导体切割磁感线与感应电流",
+    "感应电流产生的条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"80\"/><path d=\"M210 60 V25 M150 85 L115 45 M270 85 L305 45\"/><path d=\"M285 115 a80 80 0 0 1 8 45\"/><path d=\"M293 160 l-12 -2 l6 11 Z\" fill=\"#111\"/><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N↑</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">带负电圆盘旋转，b 上 c 右</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"80\"/><path d=\"M210 60 V25 M150 85 L115 45 M270 85 L305 45\"/><path d=\"M285 115 a80 80 0 0 1 8 45\"/><path d=\"M293 160 l-12 -2 l6 11 Z\" fill=\"#111\"/><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N↑</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">带负电圆盘旋转，b 上 c 右</text></g></svg>",
+   "id": "MOCK-2026-LENZ-SELFINDUCTION-PHYSICS-03",
+   "no": "3",
+   "options": [
+    "A.磁针偏转说明运动电荷能产生磁场",
+    "B.磁针偏转说明圆盘产生了感应电流",
+    "C.磁针悬挂b点N极竖直向上",
+    "D.磁针悬挂c点N极竖直向下"
+   ],
+   "paperId": "mock-2026-lenz-selfinduction-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2027年高考物理一轮·第30讲电磁感应现象楞次定律（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91376967.html）考点一变式2",
+   "stem": "（25-26高二上·江苏无锡）罗兰实验：橡胶圆盘带大量负电荷，a点悬挂小磁针，圆盘绕中心轴在水平面内高速旋转（转述：负电荷等效电流方向使中心轴处磁场向上），b在圆盘正上方、c在正右方。下列说法错误的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "运动电荷磁场",
+    "安培定则"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "M上移板距增大、U不变则E=U/d减小，油滴向下，A错；O为正极、板间电场向上，油滴电场力向上带正电，B错；b电势高于c，C错；电动势Bωr²/2，总电阻3R，电流Bωr²/(6R)，R2功率I²R=B²r⁴ω²/(36R)，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "导体棒切割磁感线",
+    "感生电动势与动生电动势",
+    "感应电路的等效与分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"80\"/><path d=\"M210 60 V25 M150 85 L115 45 M270 85 L305 45\"/><path d=\"M285 115 a80 80 0 0 1 8 45\"/><path d=\"M293 160 l-12 -2 l6 11 Z\" fill=\"#111\"/><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N↑</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">圆盘 O-a，R1=R2=R</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"80\"/><path d=\"M210 60 V25 M150 85 L115 45 M270 85 L305 45\"/><path d=\"M285 115 a80 80 0 0 1 8 45\"/><path d=\"M293 160 l-12 -2 l6 11 Z\" fill=\"#111\"/><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N↑</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">圆盘 O-a，R1=R2=R</text></g></svg>",
+   "id": "MOCK-2026-LENZ-SELFINDUCTION-PHYSICS-04",
+   "no": "4",
+   "options": [
+    "A.M上移油滴向上运动",
+    "B.油滴带负电",
+    "C.c点电势高于b点",
+    "D.R2消耗功率B²r⁴ω²/(36R)"
+   ],
+   "paperId": "mock-2026-lenz-selfinduction-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2027年高考物理一轮·第30讲电磁感应现象楞次定律（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91376967.html）考点二例1",
+   "stem": "（2026·黑龙江哈尔滨·模拟预测）法拉第圆盘发电机半径r，O、a电刷接外电路，R1=R2=R，电容器并联在R2两端（M上极板、N下极板，N接高电势侧），带电油滴静止在极板间，圆盘等效电阻R，磁感应强度B，圆盘逆时针匀速转动角速度ω，不计其他电阻。下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "圆盘发电机",
+    "动生电动势",
+    "电容器"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "u=nBLv，t=1s v=0.2/(10×0.05×0.10)=4m/s，A对；t=2s v=8m/s，加速度4m/s²，B错；进入时b端电势高于a端，C错；原理是电磁感应，D错。",
+   "answer": "A",
+   "checkpointTags": [
+    "导体棒切割磁感线",
+    "电磁感应中的图像问题初步",
+    "感应电路的等效与分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t/s</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">u/V</text><path d=\"M60 240 L200 150 L340 60\"/><text x=\"200\" y=\"140\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">(1,0.2) (2,0.4)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t/s</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">u/V</text><path d=\"M60 240 L200 150 L340 60\"/><text x=\"200\" y=\"140\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">(1,0.2) (2,0.4)</text></g></svg>",
+   "id": "MOCK-2026-LENZ-SELFINDUCTION-PHYSICS-05",
+   "no": "5",
+   "options": [
+    "A.t=1s时速度4m/s",
+    "B.以2m/s²匀加速运动",
+    "C.磁场进入时b端电势低于a端",
+    "D.运用电流磁效应原理"
+   ],
+   "paperId": "mock-2026-lenz-selfinduction-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2027年高考物理一轮·第30讲电磁感应现象楞次定律（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91376967.html）考点二变式1",
+   "stem": "（25-26高二上·辽宁）高铁首节车厢下固定矩形匀强磁场B=0.05T竖直向下、宽20cm，铁轨中央固定n=10匝长方形线圈宽L=10cm，线圈电阻不计。u-t图像转述：磁场进入线圈阶段t=1s时ab间电压0.2V、t=2s时0.4V。高铁向右经过线圈，下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "电磁感应应用",
+    "切割电动势"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "t1电流最大、磁场能最大，A错；t1~t2电流减小、磁场能转电场能、电容器充电，B对；顺时针电流使右极板带正电，C错；周期变小频率增大、L减小，工件远离，D错。",
+   "answer": "B",
+   "checkpointTags": [
+    "自感系数与磁场能量",
+    "自感现象的图像问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">i</text><polyline points=\"60,150 64,138 68,127 72,116 76,106 80,97 84,89 88,83 92,79 96,76 100,75 104,76 108,79 112,83 116,89 120,97 124,106 128,116 132,127 136,138 140,150 144,162 148,173 152,184 156,194 160,203 164,211 168,217 172,221 176,224 180,225 184,224 188,221 192,217 196,211 200,203 204,194 208,184 212,173 216,162 220,150 224,138 228,127 232,116 236,106 240,97 244,89 248,83 252,79 256,76 260,75 264,76 268,79 272,83 276,89 280,97 284,106 288,116 292,127 296,138 300,150 304,162 308,173 312,184 316,194 320,203 324,211 328,217 332,221 336,224 340,225 344,224 348,221 352,217 356,211 360,203 364,194 368,184 372,173 376,162 380,150 384,138 388,127\" stroke-width=\"2.2\"/><path d=\"M60 150 H390\" stroke-dasharray=\"5 5\"/><text x=\"215\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t1 电流最大</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">i</text><polyline points=\"60,150 64,138 68,127 72,116 76,106 80,97 84,89 88,83 92,79 96,76 100,75 104,76 108,79 112,83 116,89 120,97 124,106 128,116 132,127 136,138 140,150 144,162 148,173 152,184 156,194 160,203 164,211 168,217 172,221 176,224 180,225 184,224 188,221 192,217 196,211 200,203 204,194 208,184 212,173 216,162 220,150 224,138 228,127 232,116 236,106 240,97 244,89 248,83 252,79 256,76 260,75 264,76 268,79 272,83 276,89 280,97 284,106 288,116 292,127 296,138 300,150 304,162 308,173 312,184 316,194 320,203 324,211 328,217 332,221 336,224 340,225 344,224 348,221 352,217 356,211 360,203 364,194 368,184 372,173 376,162 380,150 384,138 388,127\" stroke-width=\"2.2\"/><path d=\"M60 150 H390\" stroke-dasharray=\"5 5\"/><text x=\"215\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t1 电流最大</text></g></svg>",
+   "id": "MOCK-2026-LENZ-SELFINDUCTION-PHYSICS-06",
+   "no": "6",
+   "options": [
+    "A.t1时刻线圈磁场能为零",
+    "B.t1~t2电容器充电",
+    "C.t1~t2电容器左极板带正电",
+    "D.金属工件正靠近检测电路"
+   ],
+   "paperId": "mock-2026-lenz-selfinduction-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2027年高考物理一轮·第30讲电磁感应现象楞次定律（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91376967.html）考向3变式2（查重替换）",
+   "stem": "（25-26高二下·四川成都）LC振荡检测电路：金属工件靠近线圈上方时自感系数增大、频率变小。规定顺时针电流为正，i-t图转述：t1时刻电流最大，t1~t2电流为正且减小，t3后振荡周期明显小于0~t3周期。下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "LC振荡",
+    "自感"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "向上运动磁通量减小，环有扩张趋势，A错；俯视感应电流逆时针，B错；至最高点速度为零、电动势为零，变化率减小，C错；弹性势能减少量转化为焦耳热与重力势能增加量，焦耳热小于弹性势能减少量，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "楞次定律的理解——来拒去留与增缩减扩",
+    "楞次定律与能量守恒",
+    "电磁感应中的能量转化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"80\"/><path d=\"M210 60 V25 M150 85 L115 45 M270 85 L305 45\"/><path d=\"M285 115 a80 80 0 0 1 8 45\"/><path d=\"M293 160 l-12 -2 l6 11 Z\" fill=\"#111\"/><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N↑</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">铝环在 N 极上方振动</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"80\"/><path d=\"M210 60 V25 M150 85 L115 45 M270 85 L305 45\"/><path d=\"M285 115 a80 80 0 0 1 8 45\"/><path d=\"M293 160 l-12 -2 l6 11 Z\" fill=\"#111\"/><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N↑</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">铝环在 N 极上方振动</text></g></svg>",
+   "id": "MOCK-2026-LENZ-SELFINDUCTION-PHYSICS-07",
+   "no": "7",
+   "options": [
+    "A.圆环一直有收缩趋势",
+    "B.俯视圆环中顺时针电流",
+    "C.感应电动势一直增大",
+    "D.焦耳热小于弹簧弹性势能减少量"
+   ],
+   "paperId": "mock-2026-lenz-selfinduction-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2027年高考物理一轮·第30讲电磁感应现象楞次定律（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91376967.html）考向2例2",
+   "stem": "（2026·安徽·模拟预测）铝圆环用绝缘细线吊在轻弹簧下静止，环面水平，条形磁铁竖直固定在环正下方、上端N极。向下拉环一小段后静止释放，环第一次向上运动到最高点过程，下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "增缩减扩",
+    "能量守恒"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "地下线圈磁场竖直向上，A错；进入时磁通量向上增大，感应电流磁场向下、俯视顺时针即abcd，B对；离开时逆时针，C错；安培力阻碍进入/离开与速度反向，D错。",
+   "answer": "B",
+   "checkpointTags": [
+    "楞次定律的理解——增反减同",
+    "楞次定律的应用综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"80\"/><path d=\"M210 60 V25 M150 85 L115 45 M270 85 L305 45\"/><path d=\"M285 115 a80 80 0 0 1 8 45\"/><path d=\"M293 160 l-12 -2 l6 11 Z\" fill=\"#111\"/><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N↑</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">地下线圈逆时针电流，汽车线圈 abcd</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"80\"/><path d=\"M210 60 V25 M150 85 L115 45 M270 85 L305 45\"/><path d=\"M285 115 a80 80 0 0 1 8 45\"/><path d=\"M293 160 l-12 -2 l6 11 Z\" fill=\"#111\"/><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N↑</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">地下线圈逆时针电流，汽车线圈 abcd</text></g></svg>",
+   "id": "MOCK-2026-LENZ-SELFINDUCTION-PHYSICS-08",
+   "no": "8",
+   "options": [
+    "A.地下线圈磁场竖直向下",
+    "B.进入过程感应电流方向abcd",
+    "C.离开过程感应电流方向abcd",
+    "D.进入过程安培力与速度同向"
+   ],
+   "paperId": "mock-2026-lenz-selfinduction-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2027年高考物理一轮·第30讲电磁感应现象楞次定律（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91376967.html）考向2变式1",
+   "stem": "（25-26高三上·内蒙古呼和浩特）汽车测速：汽车简化为矩形线圈abcd（俯视顺时针为abcd方向），地下线圈通逆时针（俯视）恒定电流。汽车经过地下线圈时（ ）",
+   "subject": "物理",
+   "tags": [
+    "增反减同",
+    "安培力阻碍"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "磁通量增加感应磁场与原磁场相反，电流从正接线柱流入指针右偏；抽出时感应磁场向下，二极管单向导电使B短暂发光。",
+   "answer": "(1)向右；相反；(2)D",
+   "checkpointTags": [
+    "感应电流的方向与判断流程",
+    "楞次定律的内容"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"80\"/><path d=\"M210 60 V25 M150 85 L115 45 M270 85 L305 45\"/><path d=\"M285 115 a80 80 0 0 1 8 45\"/><path d=\"M293 160 l-12 -2 l6 11 Z\" fill=\"#111\"/><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N↑</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">磁铁插入/抽出线圈</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"80\"/><path d=\"M210 60 V25 M150 85 L115 45 M270 85 L305 45\"/><path d=\"M285 115 a80 80 0 0 1 8 45\"/><path d=\"M293 160 l-12 -2 l6 11 Z\" fill=\"#111\"/><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N↑</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">磁铁插入/抽出线圈</text></g></svg>",
+   "id": "MOCK-2026-LENZ-SELFINDUCTION-PHYSICS-09",
+   "no": "9",
+   "options": [],
+   "paperId": "mock-2026-lenz-selfinduction-physics",
+   "province": "全国（专题）",
+   "score": 10,
+   "source": "2026年高考物理一轮·第33讲电磁感应及高科技问题（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91477092.html）考点一典例2（查重替换）",
+   "stem": "（2025·湖北黄石二中·二模）探究影响感应电流方向因素：电流从电流计正接线柱流入时指针右偏，条形磁铁插入线圈（转述绕向使感应电流从正接线柱流入）。（1）指针____偏转，感应电流磁场与磁铁磁场方向____；（2）电路中灯泡A、B各串二极管反向并联，将磁铁从线圈中快速向上抽出，现象是（ ）A.A、B均不发光 B.A、B交替短暂发光 C.A短暂发光、B不发光 D.B短暂发光、A不发光",
+   "subject": "物理",
+   "tags": [
+    "探究实验",
+    "二极管"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "来拒去留：N极或S极靠近A环均被排斥，A错C对；B环磁通量变化有感应电动势只是无电流，B错；N、S极靠近时磁通量方向相反，感应电流方向相反，D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "楞次定律的理解——来拒去留与增缩减扩",
+    "感应电流产生的条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"80\"/><path d=\"M210 60 V25 M150 85 L115 45 M270 85 L305 45\"/><path d=\"M285 115 a80 80 0 0 1 8 45\"/><path d=\"M293 160 l-12 -2 l6 11 Z\" fill=\"#111\"/><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N↑</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A 闭合环 / B 断开环</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"80\"/><path d=\"M210 60 V25 M150 85 L115 45 M270 85 L305 45\"/><path d=\"M285 115 a80 80 0 0 1 8 45\"/><path d=\"M293 160 l-12 -2 l6 11 Z\" fill=\"#111\"/><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N↑</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A 闭合环 / B 断开环</text></g></svg>",
+   "id": "MOCK-2026-LENZ-SELFINDUCTION-PHYSICS-10",
+   "no": "10",
+   "options": [
+    "A.N极靠近A环，A环被吸引",
+    "B.N极靠近B环，B环无感应电动势",
+    "C.N极和S极靠近A环，A环均被排斥",
+    "D.N极和S极靠近A环，感应电流方向相同"
+   ],
+   "paperId": "mock-2026-lenz-selfinduction-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2027年高考物理一轮·第30讲电磁感应现象楞次定律（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91376967.html）考向3例3",
+   "stem": "（2026·北京丰台·二模）A、B都是铝环，A闭合、B断开，固定在可绕支点转动的横梁两端。下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "来拒去留",
+    "感应电动势"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "滑出时向下磁通量减少，感应电流磁场向下，俯视顺时针，A对。",
+   "answer": "A",
+   "checkpointTags": [
+    "电磁阻尼",
+    "涡流的产生"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"80\"/><path d=\"M210 60 V25 M150 85 L115 45 M270 85 L305 45\"/><path d=\"M285 115 a80 80 0 0 1 8 45\"/><path d=\"M293 160 l-12 -2 l6 11 Z\" fill=\"#111\"/><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N↑</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">金属物品滑出向下磁场</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"80\"/><path d=\"M210 60 V25 M150 85 L115 45 M270 85 L305 45\"/><path d=\"M285 115 a80 80 0 0 1 8 45\"/><path d=\"M293 160 l-12 -2 l6 11 Z\" fill=\"#111\"/><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N↑</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">金属物品滑出向下磁场</text></g></svg>",
+   "id": "MOCK-2026-LENZ-SELFINDUCTION-PHYSICS-11",
+   "no": "11",
+   "options": [
+    "A.顺时针",
+    "B.逆时针",
+    "C.无感应电流",
+    "D.先顺时针后逆时针"
+   ],
+   "paperId": "mock-2026-lenz-selfinduction-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2026年高考物理一轮·第33讲电磁感应及高科技问题（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91477092.html）考点三典例1（查重替换）",
+   "stem": "（2025·河北·三模）水平传送带电磁阻尼紧急制动：传送带突然停止，金属物品因惯性向前滑动并滑出磁场方向竖直向下的匀强磁场区域。滑出过程中感应电流方向（从上向下看）是（ ）",
+   "subject": "物理",
+   "tags": [
+    "电磁阻尼",
+    "涡流"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "S闭合时线圈L有电流，S断开时L自感电动势阻碍电流减小、相当于电源，与U共同加在电池两端且二极管导通，实现升压充电，B对；其余电路断开后不能充电或不能升压。",
+   "answer": "B",
+   "checkpointTags": [
+    "通电自感与断电自感",
+    "自感现象"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">线圈 L</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">二极管</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">动力电池</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">线圈 L</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">二极管</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">动力电池</text></g></svg>",
+   "id": "MOCK-2026-LENZ-SELFINDUCTION-PHYSICS-12",
+   "no": "12",
+   "options": [
+    "A.S断开后整个电路断开仍可充电",
+    "B.S断开时L自感电动势与U叠加经二极管给电池充电",
+    "C.仅靠U直接给高压电池充电",
+    "D.二极管反向导通实现升压"
+   ],
+   "paperId": "mock-2026-lenz-selfinduction-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2026年高考物理一轮·第33讲电磁感应及高科技问题（教师版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91477092.html）考点三典例2（查重替换）",
+   "stem": "（2025·湖北黄石二中·二模）新能源汽车能量回收：输出电压U低于动力电池充电电压，通过不断打开闭合开关S实现低压向高压充电。正确电路原理是（ ）（选项据原解析重构）",
+   "subject": "物理",
+   "tags": [
+    "自感升压",
+    "能量回收"
+   ],
+   "type": "单选",
+   "year": 2024
+  }
+ ]
+}

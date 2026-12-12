@@ -1,0 +1,200 @@
+{
+ "answerNote": "逐题独立复算与原答案对照：5题与原答案一致；通通好课抽气机题原解析预览未给答案，自制参考答案8次并注明。跳过明示：DOC985 4.5.1第2、5、6、7、8、9、10、11、12题公式或表格预览脱落不能唯一还原，跳过。图示据题干转述重绘figureSvg。查重剔除与库内同题后以未收题补足（见REPORT）。分值与时长为摘录推定。来源：DOC985《高中数学必修1 4.5.1函数的零点与方程的解练习（1）（解析版）》公开预览 https://www.doc985.com/doc/275215.html；DOC985《高中数学必修1 4.2.1指数函数的概念练习（解析版）》公开预览 https://www.doc985.com/doc/275203.html；教师备课助手《指数函数与对数函数》公开页 http://hzj-lesson.github.io/lessons/1235.html；通通好课《3.2习题课（对数函数）》公开PDF https://cdn.att.tthaoke.com/testpaper/release/6/668573911e8b9bf7dd4d96f911011b14/3.2习题课.pdf",
+ "paper": {
+  "duration": 55,
+  "id": "mock-v989-math-zero-model",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 44,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "f(1)=-3<0，f(2)=5>0，f连续且f(1)f(2)<0，零点在(1，2)内，选B。原答案一致，复算通过。",
+   "answer": "B",
+   "checkpointTags": [
+    "零点存在定理",
+    "判断零点个数与所在区间",
+    "函数零点的概念"
+   ],
+   "id": "MOCK-V989-MATH-ZERO-MODEL-1",
+   "no": "1",
+   "options": [
+    "A. (0，1)",
+    "B. (1，2)",
+    "C. (2，3)",
+    "D. (3，4)"
+   ],
+   "paperId": "mock-v989-math-zero-model",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "DOC985《高中数学必修1 4.5.1函数的零点与方程的解练习（1）（解析版）》公开预览 https://www.doc985.com/doc/275215.html 选择第1题（函数式据原解析）",
+   "stem": "函数f(x)=x³+x-5的零点所在区间为（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "零点存在定理",
+    "判断零点个数与所在区间",
+    "函数零点的概念",
+    "端点异号",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "零点即|x|=k的解：k>0时两解x=±k，k=0时一解，k<0时无解，故k>0，选B。原答案一致，复算通过。图据题干重绘。",
+   "answer": "B",
+   "checkpointTags": [
+    "判断零点个数与所在区间",
+    "零点问题含参讨论",
+    "图像交点与方程根的个数"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\"><line x1=\"20\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"205\" x2=\"160\" y2=\"15\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"292\" y=\"144\">x</text><text x=\"166\" y=\"22\">y</text><text x=\"146\" y=\"166\">O</text><path d=\"M50,40 L160,150 L270,40\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><line x1=\"20\" y1=\"95\" x2=\"300\" y2=\"95\" stroke=\"#2471a3\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><text x=\"250\" y=\"88\">y=k (k&gt;0)</text><text x=\"205\" y=\"70\">y=|x|</text><circle cx=\"105\" cy=\"95\" r=\"3.5\" fill=\"#2471a3\"/><circle cx=\"215\" cy=\"95\" r=\"3.5\" fill=\"#2471a3\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\"><line x1=\"20\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"160\" y1=\"205\" x2=\"160\" y2=\"15\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"292\" y=\"144\">x</text><text x=\"166\" y=\"22\">y</text><text x=\"146\" y=\"166\">O</text><path d=\"M50,40 L160,150 L270,40\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><line x1=\"20\" y1=\"95\" x2=\"300\" y2=\"95\" stroke=\"#2471a3\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><text x=\"250\" y=\"88\">y=k (k&gt;0)</text><text x=\"205\" y=\"70\">y=|x|</text><circle cx=\"105\" cy=\"95\" r=\"3.5\" fill=\"#2471a3\"/><circle cx=\"215\" cy=\"95\" r=\"3.5\" fill=\"#2471a3\"/></svg>",
+   "id": "MOCK-V989-MATH-ZERO-MODEL-2",
+   "no": "2",
+   "options": [
+    "A. k=0",
+    "B. k>0",
+    "C. 0≤k<1",
+    "D. k<0"
+   ],
+   "paperId": "mock-v989-math-zero-model",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "DOC985《高中数学必修1 4.5.1函数的零点与方程的解练习（1）（解析版）》公开预览 https://www.doc985.com/doc/275215.html 选择第3题",
+   "stem": "函数f(x)=|x|-k有两个零点，则（　）（图示转述：y=|x|的V形图象与水平线y=k相交于两点）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "判断零点个数与所在区间",
+    "零点问题含参讨论",
+    "图像交点与方程根的个数",
+    "水平线交点",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "逐个代入：x=0时f(g(0))=f(2)=3，x=1时f(g(1))=f(1)=0，x=2时f(g(2))=f(0)=2，x=3时f(g(3))=f(3)=1，零点为x=1，选B。原答案一致，复算通过。",
+   "answer": "B",
+   "checkpointTags": [
+    "函数零点的概念",
+    "函数的三种表示法与分段函数"
+   ],
+   "id": "MOCK-V989-MATH-ZERO-MODEL-3",
+   "no": "3",
+   "options": [
+    "A. 0",
+    "B. 1",
+    "C. 2",
+    "D. 3"
+   ],
+   "paperId": "mock-v989-math-zero-model",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "DOC985《高中数学必修1 4.5.1函数的零点与方程的解练习（1）（解析版）》公开预览 https://www.doc985.com/doc/275215.html 选择第4题",
+   "stem": "已知函数f(x)、g(x)的对应值表：x取0、1、2、3时，f(x)依次为2、0、3、1，g(x)依次为2、1、0、3．则函数y=f(g(x))的零点是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "函数零点的概念",
+    "函数的三种表示法与分段函数",
+    "复合代入",
+    "表格函数",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "抽n次后剩余比例为0.4ⁿ，须0.4ⁿ<0.001，取常用对数得n>lg0.001/lg0.4=-3/(2lg2-1)≈7.54，n为正整数，故至少8次。自制参考答案，复算注明。",
+   "answer": "8次",
+   "checkpointTags": [
+    "指数型函数模型（增长、衰减、复利）",
+    "对数的运算性质",
+    "指数方程与指数不等式"
+   ],
+   "id": "MOCK-V989-MATH-ZERO-MODEL-4",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-v989-math-zero-model",
+   "province": "全国（专题练习）",
+   "score": 12,
+   "source": "通通好课《3.2习题课（对数函数）》公开PDF https://cdn.att.tthaoke.com/testpaper/release/6/668573911e8b9bf7dd4d96f911011b14/3.2习题课.pdf 作业设计第11题",
+   "stem": "抽气机每次抽出容器内空气的60%，要使容器内的空气少于原来的0.1%，则至少要抽几次？（lg2≈0.3010）（原解析预览未给答案，参考答案自制）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "指数型函数模型（增长、衰减、复利）",
+    "对数的运算性质",
+    "指数方程与指数不等式",
+    "取对数解指数不等式",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "0<m=0.9^5.1<1，n=5.1^0.9>1，p=log_(0.9)5.1<log_(0.9)1=0，故p<m<n。原答案一致，复算通过。",
+   "answer": "p<m<n",
+   "checkpointTags": [
+    "指数型函数比较大小",
+    "对数型函数比较大小",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "MOCK-V989-MATH-ZERO-MODEL-5",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-v989-math-zero-model",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《3.2习题课（对数函数）》公开PDF https://cdn.att.tthaoke.com/testpaper/release/6/668573911e8b9bf7dd4d96f911011b14/3.2习题课.pdf 双基演练第1题",
+   "stem": "已知m=0.9^5.1，n=5.1^0.9，p=log_(0.9)5.1，则这三个数的大小关系是________．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "指数型函数比较大小",
+    "对数型函数比较大小",
+    "利用单调性比较大小与解不等式",
+    "中间量0与1",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "2^0.3>2⁰=1，0.3²=0.09∈(0，1)，log₂0.3<log₂1=0，故log₂0.3<0.3²<2^0.3。原答案一致，复算通过。图为反函数示意重绘。",
+   "answer": "log₂0.3<0.3²<2^0.3",
+   "checkpointTags": [
+    "指数型函数比较大小",
+    "对数型函数比较大小",
+    "指数函数与对数函数互为反函数"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\"><line x1=\"20\" y1=\"170\" x2=\"300\" y2=\"170\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"90\" y1=\"205\" x2=\"90\" y2=\"15\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"292\" y=\"164\">x</text><text x=\"96\" y=\"22\">y</text><text x=\"76\" y=\"186\">O</text><path d=\"M30,165 Q90,150 130,110 Q165,70 185,25\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><path d=\"M100,200 Q115,140 150,115 Q210,85 285,70\" fill=\"none\" stroke=\"#2471a3\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"200\" x2=\"260\" y2=\"20\" stroke=\"#888\" stroke-dasharray=\"5,4\"/><text x=\"190\" y=\"35\">y=2^x</text><text x=\"235\" y=\"62\">y=log2 x</text><text x=\"245\" y=\"42\">y=x</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\"><line x1=\"20\" y1=\"170\" x2=\"300\" y2=\"170\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"90\" y1=\"205\" x2=\"90\" y2=\"15\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"292\" y=\"164\">x</text><text x=\"96\" y=\"22\">y</text><text x=\"76\" y=\"186\">O</text><path d=\"M30,165 Q90,150 130,110 Q165,70 185,25\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><path d=\"M100,200 Q115,140 150,115 Q210,85 285,70\" fill=\"none\" stroke=\"#2471a3\" stroke-width=\"2.5\"/><line x1=\"40\" y1=\"200\" x2=\"260\" y2=\"20\" stroke=\"#888\" stroke-dasharray=\"5,4\"/><text x=\"190\" y=\"35\">y=2^x</text><text x=\"235\" y=\"62\">y=log2 x</text><text x=\"245\" y=\"42\">y=x</text></svg>",
+   "id": "MOCK-V989-MATH-ZERO-MODEL-6",
+   "no": "6",
+   "options": [],
+   "paperId": "mock-v989-math-zero-model",
+   "province": "全国（专题练习）",
+   "score": 12,
+   "source": "教师备课助手《指数函数与对数函数》公开页 http://hzj-lesson.github.io/lessons/1235.html 重点二例题",
+   "stem": "比较0.3²、log₂0.3、2^0.3三个数的大小．（图示转述：y=2^x与y=log₂x互为反函数，图象关于直线y=x对称）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "指数型函数比较大小",
+    "对数型函数比较大小",
+    "指数函数与对数函数互为反函数",
+    "中间量0与1",
+    "反函数图象",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "answerNote": "原解析版公开预览答案与独立复算双验一致；公式图未转出而重构/跳过的小问已在题干、解析或REPORT.md明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-2024-photoelectric-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 54,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "发生光电效应条件是频率大于极限频率，与强度、照射时间无关，A、C对；Ek=hν−W0与频率线性相关不成正比，B错；频率越高最大初动能越大、初动能不一定大，D错。",
+   "answer": "AC",
+   "checkpointTags": [
+    "光电效应现象与实验规律",
+    "极限频率与逸出功",
+    "爱因斯坦光电效应方程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">ν</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Ek</text><path d=\"M120 240 L340 60\"/><text x=\"120\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">νc</text><text x=\"250\" y=\"120\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Ek=hν−W0</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">ν</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Ek</text><path d=\"M120 240 L340 60\"/><text x=\"120\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">νc</text><text x=\"250\" y=\"120\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Ek=hν−W0</text></g></svg>",
+   "id": "MOCK-2024-PHOTOELECTRIC-PHYSICS-01",
+   "no": "1",
+   "options": [
+    "A.无论光强多强，频率小于极限频率不能产生光电效应",
+    "B.光电子最大初动能与入射光频率成正比",
+    "C.无论照射时间多长，频率小于极限频率不能产生光电效应",
+    "D.频率越高光电子初动能就越大"
+   ],
+   "paperId": "mock-2024-photoelectric-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习·专题32近代物理初步（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91310194.html）类型1例1",
+   "stem": "（多选）（2023·天津红桥·高三统考期中）光电效应实验结论：对于某种金属（ ）",
+   "subject": "物理",
+   "tags": [
+    "光电效应规律",
+    "极限频率"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "逸出功由材料决定与光色无关，A错；最大初动能与频率有关与强度无关，B错；正向电压增大电流可能一直增大至饱和，C对；电源反接加反向电压，滑片右移电流可能一直减小，D对。",
+   "answer": "CD",
+   "checkpointTags": [
+    "光电管与光电流：饱和电流与遏止电压",
+    "爱因斯坦光电效应方程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">光电管 K-A</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">μA</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">分压电路</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">光电管 K-A</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">μA</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">分压电路</text></g></svg>",
+   "id": "MOCK-2024-PHOTOELECTRIC-PHYSICS-02",
+   "no": "2",
+   "options": [
+    "A.蓝光照射比红光需要克服逸出功更大",
+    "B.仅增大强度最大初动能可能增大",
+    "C.滑片左向右滑动电流表示数可能一直增大",
+    "D.电源反接后滑片左向右滑动电流表示数可能一直减小"
+   ],
+   "paperId": "mock-2024-photoelectric-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习·专题32近代物理初步（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91310194.html）类型1例2",
+   "stem": "（多选）（2023·山东·模拟预测）电路研究光电效应：光电管K极逸出电子、A极收集，滑动变阻器分压给光电管加正向电压（转述），用红光照射有光电子逸出。下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "光电管",
+    "饱和电流"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "Ek=hν−W0线性不成正比，A错；测遏止电压需反向电压，电源左端为正极，B对；极限频率为ν1，C错；eUc=hν−W0斜率k=h/e，h=ke，D对。",
+   "answer": "BD",
+   "checkpointTags": [
+    "光电效应图像问题",
+    "光电管与光电流：饱和电流与遏止电压"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">ν</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Uc</text><path d=\"M120 240 L340 60\"/><text x=\"120\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">ν1</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">ν</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Uc</text><path d=\"M120 240 L340 60\"/><text x=\"120\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">ν1</text></g></svg>",
+   "id": "MOCK-2024-PHOTOELECTRIC-PHYSICS-03",
+   "no": "3",
+   "options": [
+    "A.最大初动能与频率成正比",
+    "B.电源左端为正极",
+    "C.极限频率为ν2",
+    "D.普朗克常量h=ke（k为图线斜率）"
+   ],
+   "paperId": "mock-2024-photoelectric-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习·专题32近代物理初步（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91310194.html）类型2例1",
+   "stem": "（多选）（2023春·宁夏银川·高三校考期中）探究光电效应：测得遏止电压Uc与入射光频率ν关系图转述为直线、横截距ν1、斜率k，电子电荷量e。下列说法正确的是（ ）（D项公式据原解析重构）",
+   "subject": "物理",
+   "tags": [
+    "遏止电压图像",
+    "普朗克常量"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "Uc与ν线性不成正比，A错；斜率h/e，B对；W0=hνc≈6.63×10⁻³⁴×5.5×10¹⁴≈3.6×10⁻¹⁹J≈2.3eV，C对；8×10¹⁴Hz时Ek=hν−W0≈1.7×10⁻¹⁹J量级（约3.0eV），D项数值不符。",
+   "answer": "BC",
+   "checkpointTags": [
+    "极限频率与逸出功",
+    "光电效应图像问题",
+    "光电效应综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">ν/10¹⁴Hz</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Uc/V</text><path d=\"M140 240 L340 55\"/><text x=\"140\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">5.5</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">ν/10¹⁴Hz</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Uc/V</text><path d=\"M140 240 L340 55\"/><text x=\"140\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">5.5</text></g></svg>",
+   "id": "MOCK-2024-PHOTOELECTRIC-PHYSICS-04",
+   "no": "4",
+   "options": [
+    "A.遏止电压与频率成正比",
+    "B.图像斜率为h/e",
+    "C.钠逸出功约2.3eV",
+    "D.8×10¹⁴Hz光照射时最大初动能约9.6×10⁻¹⁹J"
+   ],
+   "paperId": "mock-2024-photoelectric-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习·专题32近代物理初步（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91310194.html）类型2例2",
+   "stem": "（多选）（2023·河北张家口·统考一模）钠金属板遏止电压U与入射光频率ν图线转述：横截距约5.5×10¹⁴Hz，h=6.63×10⁻³⁴J·s，e=1.60×10⁻¹⁹C。由图可知（ ）（D项数值据原解析重构为错误值）",
+   "subject": "物理",
+   "tags": [
+    "逸出功计算",
+    "遏止电压"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "温度升高辐射极大值向波长较短方向移动，A错；最大初动能与频率有关与光强无关，B错；丙斜率h/e、横截距极限频率ν0，C对；甲乙频率相等、丙频率最大，D对。",
+   "answer": "CD",
+   "checkpointTags": [
+    "黑体辐射的实验规律",
+    "光电效应图像问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">ν</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Uc</text><path d=\"M120 240 L340 60\"/><text x=\"120\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">ν0</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">ν</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Uc</text><path d=\"M120 240 L340 60\"/><text x=\"120\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">ν0</text></g></svg>",
+   "id": "MOCK-2024-PHOTOELECTRIC-PHYSICS-05",
+   "no": "5",
+   "options": [
+    "A.温度升高辐射极大值向波长较长方向移动",
+    "B.入射光越强最大初动能越大",
+    "C.丙图斜率h/e、横截距为极限频率",
+    "D.甲乙光频率相等、丙光频率最大"
+   ],
+   "paperId": "mock-2024-photoelectric-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习·专题32近代物理初步（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91310194.html）类型2例3（唐山）",
+   "stem": "（多选）（2023春·河北唐山·高三阶段练习）近代物理图像：甲黑体辐射强度—波长，乙Ek—ν，丙Uc—ν（横截距ν0），丁同一光电管三条光电流—电压曲线甲、乙、丙光（甲乙遏止电压相等、丙最大，转述）。解释正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "黑体辐射",
+    "光电图像"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "a、c遏止电压相等频率相等，b频率最大、波长最小，A、B错；开关断开U=0时电流不为零，C错；光强相同时b光子能量最大、光子数最少、饱和电流最小，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "光电管与光电流：饱和电流与遏止电压",
+    "光电效应图像问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I</text><path d=\"M90 240 C150 150,220 110,360 105\"/><path d=\"M140 240 C190 170,250 150,360 145\"/><text x=\"250\" y=\"95\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a/c</text><text x=\"250\" y=\"140\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">b</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I</text><path d=\"M90 240 C150 150,220 110,360 105\"/><path d=\"M140 240 C190 170,250 150,360 145\"/><text x=\"250\" y=\"95\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a/c</text><text x=\"250\" y=\"140\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">b</text></g></svg>",
+   "id": "MOCK-2024-PHOTOELECTRIC-PHYSICS-06",
+   "no": "6",
+   "options": [
+    "A.a光频率大于c光",
+    "B.b光波长大于c光",
+    "C.开关断开电流表示数为零",
+    "D.光强相同时b光饱和电流最小"
+   ],
+   "paperId": "mock-2024-photoelectric-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习·专题32近代物理初步（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91310194.html）类型2例5",
+   "stem": "（2023春·全国·高三期末）图甲研究光电效应电路，图乙a、b、c光照射光电管I-U图线转述：a、c遏止电压相等、b遏止电压最大，饱和电流a最大、b最小。下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "光电流图像",
+    "饱和电流"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "eUc=hc/λ−W0，Uc=0时W0=hca，A错；λ=1/(2a)时Ek=hc·2a−hca=hca，B对；极限波长1/a，λ=1/(2a)小于极限波长能发生光电效应，C错；Ek与1/λ线性不成正比，D错。",
+   "answer": "B",
+   "checkpointTags": [
+    "光电效应图像问题",
+    "极限频率与逸出功"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">1/λ</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Uc</text><path d=\"M140 240 L340 55\"/><text x=\"140\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">1/λ</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Uc</text><path d=\"M140 240 L340 55\"/><text x=\"140\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text></g></svg>",
+   "id": "MOCK-2024-PHOTOELECTRIC-PHYSICS-07",
+   "no": "7",
+   "options": [
+    "A.逸出功为hck",
+    "B.波长1/(2a)光照射时最大初动能hca",
+    "C.波长1/(2a)光照射时不发生光电效应",
+    "D.最大初动能与1/λ成正比"
+   ],
+   "paperId": "mock-2024-photoelectric-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习·专题32近代物理初步（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91310194.html）类型2例6",
+   "stem": "（2023·山东·模拟预测）遏止电压Uc与入射光波长λ的1/λ图像转述：直线横截距a（1/λ=a时Uc=0）、斜率k，电子电荷量e、光速c。下列说法正确的是（ ）（选项公式据原解析重构）",
+   "subject": "物理",
+   "tags": [
+    "波长图像",
+    "逸出功"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "衍射说明电子波动性，A错；不确定性关系位置动量不能同时确定，B错；加速电压越大德布罗意波长越短，C错；相同加速电场电子质量小、波长更长，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "概率波",
+    "不确定性关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"80\"/><path d=\"M210 60 V25 M150 85 L115 45 M270 85 L305 45\"/><path d=\"M285 115 a80 80 0 0 1 8 45\"/><path d=\"M293 160 l-12 -2 l6 11 Z\" fill=\"#111\"/><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N↑</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电子衍射图样</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"80\"/><path d=\"M210 60 V25 M150 85 L115 45 M270 85 L305 45\"/><path d=\"M285 115 a80 80 0 0 1 8 45\"/><path d=\"M293 160 l-12 -2 l6 11 Z\" fill=\"#111\"/><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N↑</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电子衍射图样</text></g></svg>",
+   "id": "MOCK-2024-PHOTOELECTRIC-PHYSICS-08",
+   "no": "8",
+   "options": [
+    "A.图样说明电子粒子性",
+    "B.电子位置和动量可同时确定",
+    "C.加速电压越大德布罗意波长越长",
+    "D.相同加速电场电子波长比质子更长"
+   ],
+   "paperId": "mock-2024-photoelectric-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习·专题32近代物理初步（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91310194.html）类型3例1",
+   "stem": "（2023春·广东广州·高三校考阶段练习）静止电子束经电场加速后通过多晶薄膜得到衍射图样。则（ ）",
+   "subject": "物理",
+   "tags": [
+    "物质波",
+    "衍射"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "衍射说明波动性，A错；λ=h/√(2meU)，B项公式错误；相同动能质子波长更小、衍射不明显，C错；U越小波长越长、衍射越明显，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "概率波",
+    "光电效应综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"80\"/><path d=\"M210 60 V25 M150 85 L115 45 M270 85 L305 45\"/><path d=\"M285 115 a80 80 0 0 1 8 45\"/><path d=\"M293 160 l-12 -2 l6 11 Z\" fill=\"#111\"/><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N↑</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电子束→金属晶格→衍射</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"80\"/><path d=\"M210 60 V25 M150 85 L115 45 M270 85 L305 45\"/><path d=\"M285 115 a80 80 0 0 1 8 45\"/><path d=\"M293 160 l-12 -2 l6 11 Z\" fill=\"#111\"/><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N↑</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电子束→金属晶格→衍射</text></g></svg>",
+   "id": "MOCK-2024-PHOTOELECTRIC-PHYSICS-09",
+   "no": "9",
+   "options": [
+    "A.实验说明电子粒子性",
+    "B.德布罗意波长h/√(meU)",
+    "C.相同动能质子衍射更明显",
+    "D.加速电压U越小衍射越明显"
+   ],
+   "paperId": "mock-2024-photoelectric-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习·专题32近代物理初步（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91310194.html）类型3例2",
+   "stem": "（2023春·江苏苏州·高三校考阶段练习）金属晶格作障碍物观察电子衍射：电子质量m、电荷量e、初速度0、加速电压U、普朗克常量h。下列说法正确的是（ ）（B项公式据原解析重构）",
+   "subject": "物理",
+   "tags": [
+    "德布罗意波长"
+   ],
+   "type": "单选",
+   "year": 2024
+  }
+ ]
+}

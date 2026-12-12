@@ -1,0 +1,312 @@
+{
+ "answerNote": "原解析版公开预览答案与独立复算双验一致；公式图未转出而重构/跳过的小问已在题干、解析或REPORT.md明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-2026-potential-energy-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 64,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "正离子受力指向根部，电场方向由悬挂电极指向地面，悬挂电极接正极，A对；A、B场强方向不同，B错；正离子向根部电场力做正功、电势能减小，C错；负尘埃轨迹不与弯曲电场线重合，D错。",
+   "answer": "A",
+   "checkpointTags": [
+    "沿电场线电势逐渐降低",
+    "静电力做功与电势能变化的关系",
+    "电场线与带电粒子运动轨迹的区别"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">悬挂电极 → 地面（根部）</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">悬挂电极 → 地面（根部）</text></g></svg>",
+   "id": "MOCK-2026-POTENTIAL-ENERGY-PHYSICS-01",
+   "no": "1",
+   "options": [
+    "A.悬挂电极应接电源正极",
+    "B.A、B两点场强相同",
+    "C.钾、钙离子向根部聚集电势能增大",
+    "D.负尘埃都沿电场线向悬挂电极聚集"
+   ],
+   "paperId": "mock-2026-potential-energy-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "人教版必修第三册10.1电势能和电势分层作业（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91828416.html）第15题（查重替换）",
+   "stem": "“空间电场防病促生”技术：直流电源在悬挂电极和地面间产生空间电场，加速植物体内带正电钾、钙离子向根部聚集，电场线由悬挂电极指向地面（转述），A、B两点电场线切线方向不同。下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "空间电场",
+    "电势能"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "+q受力向右、位移向右，做功qEL；−q受力向左、位移向左，做功qEL；总功2qEL。",
+   "answer": "C",
+   "checkpointTags": [
+    "静电力做功的特点（与路径无关）",
+    "静电力做功与电势能变化的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">+q ——— O ——— −q，E →</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">+q ——— O ——— −q，E →</text></g></svg>",
+   "id": "MOCK-2026-POTENTIAL-ENERGY-PHYSICS-02",
+   "no": "2",
+   "options": [
+    "A.0",
+    "B.qEL",
+    "C.2qEL",
+    "D.4qEL"
+   ],
+   "paperId": "mock-2026-potential-energy-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "人教版必修第三册10.1电势能和电势分层作业（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91828416.html）第2题",
+   "stem": "两带电小球电量分别为+q和−q，固定在长L绝缘细杆两端，置于场强E的匀强电场中，杆与场强平行（+q在左、−q在右，E向右）。杆绕中点O垂直于杆的轴转180°，电场力做功为（ ）",
+   "subject": "物理",
+   "tags": [
+    "电场力做功",
+    "转动"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "电场向右且均向右加速，均带正电，A错；a电场力做正功、电势能减小，B对；减小电压场强减小、加速度减小、时间增大，C错；沿电场线电势降低，a在左电势更高，D错。",
+   "answer": "B",
+   "checkpointTags": [
+    "电势的标量性、正负与高低判断",
+    "静电力做功与电势能变化的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">样品槽 a  b → 右侧极板，E 向右</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">样品槽 a  b → 右侧极板，E 向右</text></g></svg>",
+   "id": "MOCK-2026-POTENTIAL-ENERGY-PHYSICS-03",
+   "no": "3",
+   "options": [
+    "A.a与b均带负电",
+    "B.a电势能减小",
+    "C.减小电压a到达右侧时间减小",
+    "D.a所在位置电势比b低"
+   ],
+   "paperId": "mock-2026-potential-energy-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "人教版必修第三册10.1电势能和电势分层作业（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91828416.html）第16题（查重替换）",
+   "stem": "电泳分离：样品槽两端电压使电场方向向右（转述），大分子a在b左侧，a、b均向右加速运动。下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "电泳",
+    "电势高低"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "轨迹凹侧指向AB，电场力指向AB而电场线背离AB方向指向外侧，故粉尘带负电，A错；电场力持续做正功，落板前速度最大，B错；M处电场线最疏、加速度最小，C错；M到P电场力做正功、电势能减小，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "电场线与带电粒子运动轨迹的区别",
+    "由电场线判断场强、电场力与加速度",
+    "静电力做功与电势能变化的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">M ··· P → AB 收尘板</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">M ··· P → AB 收尘板</text></g></svg>",
+   "id": "MOCK-2026-POTENTIAL-ENERGY-PHYSICS-04",
+   "no": "4",
+   "options": [
+    "A.粉尘带正电",
+    "B.粉尘在P点速度最大",
+    "C.粉尘在M点加速度最大",
+    "D.粉尘从M到P电势能不断减小"
+   ],
+   "paperId": "mock-2026-potential-energy-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "人教版必修第三册10.1电势能和电势分层作业（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91828416.html）第5题",
+   "stem": "静电除尘器收尘板AB为长条形金属板，左侧电场线转述：越靠近AB越密；粉尘仅在电场力作用下从M沿虚线经P落到AB上，轨迹向AB弯曲。下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "轨迹判断",
+    "电势能"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "受力指向凹侧且与场强同向，粒子带正电，A错；a处场强更大、加速度更大，B错；电场力做负功、电势能增大，C对D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "根据电场线判断电荷正负与场源",
+    "电场线疏密与切线方向的读图",
+    "静电力做功与电势能变化的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a（密）→ b（疏），轨迹虚线</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a（密）→ b（疏），轨迹虚线</text></g></svg>",
+   "id": "MOCK-2026-POTENTIAL-ENERGY-PHYSICS-05",
+   "no": "5",
+   "options": [
+    "A.粒子带负电",
+    "B.a点加速度小于b点加速度",
+    "C.电场力对粒子做负功",
+    "D.粒子电势能减小"
+   ],
+   "paperId": "mock-2026-potential-energy-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "人教版必修第三册10.1电势能和电势分层作业（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91828416.html）第6题",
+   "stem": "电场线分布转述：a点电场线比b点密集，带电粒子（不计重力）从a到b轨迹为虚线，轨迹凹侧与电场线方向同侧，电场力与速度夹角为钝角。下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "轨迹",
+    "电场力做功"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "电场线越密场强越大，EA<EB，A错；EB≠EC，B错；沿电场线电势降低，φB>φA>φC，故φA<φB，C对；φB≠φC，D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "电场线疏密与切线方向的读图",
+    "沿电场线电势逐渐降低",
+    "电势的标量性、正负与高低判断"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B → A → C，B 处最密</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B → A → C，B 处最密</text></g></svg>",
+   "id": "MOCK-2026-POTENTIAL-ENERGY-PHYSICS-06",
+   "no": "6",
+   "options": [
+    "A.EA>EB",
+    "B.EB=EC",
+    "C.φA<φB",
+    "D.φB=φC"
+   ],
+   "paperId": "mock-2026-potential-energy-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "人教版必修第三册10.1电势能和电势分层作业（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91828416.html）第8题",
+   "stem": "电场线分布转述：A、B、C三点场强大小EB>EA>EC，沿电场线方向依次经B、A、C。以下判断正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "场强电势比较"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "a、b场强等大反向，A错；a、b电势相等，正电荷a到b静电力不做功，B错；O点场强为零、电势大于零，C对D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "等量电荷连线与中垂线上电势的特点",
+    "电势与电势能的综合判断（正、负电荷分别讨论）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">+q   a  O  b   +q</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">+q   a  O  b   +q</text></g></svg>",
+   "id": "MOCK-2026-POTENTIAL-ENERGY-PHYSICS-07",
+   "no": "7",
+   "options": [
+    "A.a、b两点电场强度相同",
+    "B.正电荷从a移到b静电力做正功",
+    "C.O点电场强度为零",
+    "D.O点电势为零"
+   ],
+   "paperId": "mock-2026-potential-energy-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "人教版必修第三册10.1电势能和电势分层作业（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91828416.html）第10题",
+   "stem": "真空中等量正点电荷，O为连线中点，a、b关于O对称，规定无限远电势为0。下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "等量正电荷",
+    "中点"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "M、N场强等大同向、电势均为零（中垂面等势），A对；B、C场强相同但电势不等，A、D场强相同但φA>φD，M与O电势同为零但场强不等。",
+   "answer": "A",
+   "checkpointTags": [
+    "等量电荷连线与中垂线上电势的特点",
+    "等势面的定义与基本特点"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">+q  A B O C D  −q，M/N 在中垂线</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">+q  A B O C D  −q，M/N 在中垂线</text></g></svg>",
+   "id": "MOCK-2026-POTENTIAL-ENERGY-PHYSICS-08",
+   "no": "8",
+   "options": [
+    "A.M点和N点",
+    "B.B点和C点",
+    "C.A点和D点",
+    "D.M点和O点"
+   ],
+   "paperId": "mock-2026-potential-energy-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "人教版必修第三册10.1电势能和电势分层作业（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91828416.html）第11题",
+   "stem": "等量异种点电荷电场中，O为连线中点，M、N为中垂线上关于O对称两点，B、C和A、D也关于O对称（A在正电荷侧、D在负电荷侧）。电场强度和电势都相同的点是（ ）",
+   "subject": "物理",
+   "tags": [
+    "等量异种电荷",
+    "中垂面"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "尘埃带负电附着集尘极，集尘极接正极、充电极接负极，A对；c、d间电场线由c指向d，负尘埃受力向上，B错；原理是静电吸附不是屏蔽，C错；a、b间尘埃向a运动电势升高、电势能下降，D错。",
+   "answer": "A",
+   "checkpointTags": [
+    "电势与电势能的综合判断（正、负电荷分别讨论）",
+    "静电力做功与电势能变化的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">集尘极 a c e / 充电极 b d</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">集尘极 a c e / 充电极 b d</text></g></svg>",
+   "id": "MOCK-2026-POTENTIAL-ENERGY-PHYSICS-09",
+   "no": "9",
+   "options": [
+    "A.充电极接负极、集尘极接正极",
+    "B.c、d间尘埃电场力向下",
+    "C.运用静电屏蔽原理",
+    "D.a、b间尘埃电势能逐渐增加"
+   ],
+   "paperId": "mock-2026-potential-energy-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "人教版必修第三册10.1电势能和电势分层作业（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91828416.html）第17题（查重替换）",
+   "stem": "家用空气净化器：a、c、e为集尘极，b、d为充电极，尘埃与电子结合带负电后附着于集尘极，极板排列转述为a-b、c-d相邻且电场线由集尘极指向充电极。下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "静电吸附",
+    "电势能"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "动能定理−eEd=0−mv0²/2，E=mv0²/(2ed)；WAB=EpA−EpB，EpB=−WAB=mv0²/2；φB=EpB/e=mv0²/(2e)。",
+   "answer": "(1)mv0²/(2ed)；(2)mv0²/2；(3)mv0²/(2e)",
+   "checkpointTags": [
+    "带电粒子在电场中运动的能量问题",
+    "电势的定义式 φ=Ep/q",
+    "电场力做功的多种求法（W=qU、动能定理等）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A 膜外 → B 膜内，厚度 d，v0→0</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A 膜外 → B 膜内，厚度 d，v0→0</text></g></svg>",
+   "id": "MOCK-2026-POTENTIAL-ENERGY-PHYSICS-10",
+   "no": "10",
+   "options": [],
+   "paperId": "mock-2026-potential-energy-physics",
+   "province": "全国（专题）",
+   "score": 10,
+   "source": "人教版必修第三册10.1电势能和电势分层作业（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91828416.html）第18题",
+   "stem": "细胞膜双分子层间存在膜电位，初速度v0的正一价钠离子仅在电场力作用下从膜外A刚好运动到膜内B，膜内为匀强电场，取A为零势能面，钠离子质量m、电荷量e、膜厚d。求：（1）膜内场强E；（2）钠离子在B点电势能；（3）B点电势。",
+   "subject": "物理",
+   "tags": [
+    "动能定理",
+    "膜电位"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  }
+ ]
+}

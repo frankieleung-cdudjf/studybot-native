@@ -1,0 +1,149 @@
+{
+ "answerNote": "公开预览解析版含答案，逐题独立作答与原答案双验一致收录第1、2、3、5题（每题4分）；第2题能量曲线按原解析转述figureSvg重绘（非原图），第5题ATP图1图2按原解析转述题干明示。第4题酶活性曲线图数据无法忠实重绘跳过，第6题后预览截断未收，非选择题未收。推定20分钟明示。",
+ "paper": {
+  "duration": 20,
+  "id": "mock-v989-bio-bx1ch5-b-doc985",
+  "province": "全国",
+  "subject": "生物",
+  "totalScore": 16,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "双验：原答案D；独立复算：2、3对照说明酶的高效性，3、4对照说明高温使酶失活；证明专一性需改变底物或酶种类，本实验不能说明，D错误。表格按题干转述。",
+   "answer": "D",
+   "checkpointTags": [
+    "酶的特性（高效性、专一性、作用条件温和）",
+    "探究影响酶活性的条件（实验设计与变量控制）",
+    "细胞代谢与活化能"
+   ],
+   "id": "mock-v989-bio-bx1ch5-b-doc985-1",
+   "no": "1",
+   "options": [
+    "A. 该实验中pH为无关变量",
+    "B. 2号和3号对照，说明过氧化氢酶具有高效性",
+    "C. 3号和4号对照，说明酶的活性受温度的影响",
+    "D. 该实验能说明过氧化氢酶具有专一性"
+   ],
+   "paperId": "mock-v989-bio-bx1ch5-b-doc985",
+   "province": "全国（章节B卷）",
+   "score": 4,
+   "source": "DOC985公开预览 https://www.doc985.com/doc/97130.html 必修1第5章细胞的能量供应和利用B卷（解析版）第1题",
+   "stem": "分析下表实验，下列叙述错误的是（　　）序号1：质量分数20%过氧化氢＋常温，氧气泡少；序号2：质量分数20%过氧化氢＋FeCl₃溶液，氧气泡较多；序号3：质量分数20%过氧化氢＋鲜肝提取液，氧气泡最多；序号4：质量分数20%过氧化氢＋煮沸后冷却的鲜肝提取液，氧气泡少。",
+   "subject": "生物",
+   "tags": [
+    "必修第一册 · 第五章 细胞的能量供应和利用",
+    "过氧化氢酶高效性实验",
+    "鲜肝提取液对照",
+    "生物",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验：原答案C；独立复算：Ⅱ峰值b较低为酶促反应，活化能为(a－c)，酶降低的活化能为(a－b)，酶促反应历时更短，C正确。曲线与标号按原解析转述重绘明示。",
+   "answer": "C",
+   "checkpointTags": [
+    "细胞代谢与活化能",
+    "酶的作用机理",
+    "酶的特性（高效性、专一性、作用条件温和）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"620\" height=\"360\" viewBox=\"0 0 620 360\"><rect width=\"620\" height=\"360\" fill=\"white\"/><g stroke=\"#333\" stroke-width=\"2\"><path d=\"M80,300 L560,300\"/><path d=\"M80,300 L80,40\"/></g><path d=\"M100,210 C200,210 230,60 320,60 C410,60 440,250 540,250\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M100,210 C200,210 240,130 320,130 C410,130 440,250 540,250\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><g font-size=\"17\"><text x=\"430\" y=\"55\">Ⅰ 无酶催化</text><text x=\"430\" y=\"125\">Ⅱ 有酶催化</text><text x=\"315\" y=\"50\">a</text><text x=\"315\" y=\"122\">b</text><text x=\"60\" y=\"215\">c</text><text x=\"545\" y=\"255\">d</text><text x=\"90\" y=\"335\">反应进程</text><text x=\"15\" y=\"60\">能量</text></g><text x=\"110\" y=\"355\" font-size=\"14\">酶催化与无酶催化能量变化转述重绘（非原图）：a、b为两曲线峰值，c为反应物能级，d为产物能级</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"620\" height=\"360\" viewBox=\"0 0 620 360\"><rect width=\"620\" height=\"360\" fill=\"white\"/><g stroke=\"#333\" stroke-width=\"2\"><path d=\"M80,300 L560,300\"/><path d=\"M80,300 L80,40\"/></g><path d=\"M100,210 C200,210 230,60 320,60 C410,60 440,250 540,250\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"3\"/><path d=\"M100,210 C200,210 240,130 320,130 C410,130 440,250 540,250\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><g font-size=\"17\"><text x=\"430\" y=\"55\">Ⅰ 无酶催化</text><text x=\"430\" y=\"125\">Ⅱ 有酶催化</text><text x=\"315\" y=\"50\">a</text><text x=\"315\" y=\"122\">b</text><text x=\"60\" y=\"215\">c</text><text x=\"545\" y=\"255\">d</text><text x=\"90\" y=\"335\">反应进程</text><text x=\"15\" y=\"60\">能量</text></g><text x=\"110\" y=\"355\" font-size=\"14\">酶催化与无酶催化能量变化转述重绘（非原图）：a、b为两曲线峰值，c为反应物能级，d为产物能级</text></svg>",
+   "id": "mock-v989-bio-bx1ch5-b-doc985-2",
+   "no": "2",
+   "options": [
+    "A. Ⅰ曲线表示酶促反应过程",
+    "B. (a－d)的值表示反应所需的活化能",
+    "C. (a－b)的值表示酶催化时降低的活化能",
+    "D. 曲线Ⅰ、Ⅱ表示的反应过程所经历的时间相同"
+   ],
+   "paperId": "mock-v989-bio-bx1ch5-b-doc985",
+   "province": "全国（章节B卷）",
+   "score": 4,
+   "source": "DOC985公开预览 https://www.doc985.com/doc/97130.html 必修1第5章细胞的能量供应和利用B卷（解析版）第2题",
+   "stem": "如图表示有酶催化和无酶催化反应过程中的能量变化（见figureSvg重绘图）。下列相关叙述正确的是（　　）",
+   "subject": "生物",
+   "tags": [
+    "必修第一册 · 第五章 细胞的能量供应和利用",
+    "酶降低活化能曲线",
+    "活化能差值",
+    "生物",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验：原答案D；独立复算：淀粉在酸性条件下水解不宜探究pH，碘液不能检测蔗糖分解，斐林试剂需加热干扰温度变量；与无机催化剂FeCl₃对照可验证高效性，D正确。",
+   "answer": "D",
+   "checkpointTags": [
+    "探究影响酶活性的条件（实验设计与变量控制）",
+    "酶的特性（高效性、专一性、作用条件温和）",
+    "温度与 pH 对酶活性的影响（曲线）"
+   ],
+   "id": "mock-v989-bio-bx1ch5-b-doc985-3",
+   "no": "3",
+   "options": [
+    "A. 在探究pH对酶活性的影响时，不宜选用过氧化氢酶，宜选用淀粉酶",
+    "B. 若用淀粉和蔗糖来验证淀粉酶的专一性，可用碘液来检测底物是否被分解",
+    "C. 若用淀粉和淀粉酶来探究酶的最适温度，可用斐林试剂来检测底物是否被分解",
+    "D. 验证过氧化氢酶的高效性时，可在过氧化氢溶液中加入FeCl₃溶液作为对照组"
+   ],
+   "paperId": "mock-v989-bio-bx1ch5-b-doc985",
+   "province": "全国（章节B卷）",
+   "score": 4,
+   "source": "DOC985公开预览 https://www.doc985.com/doc/97130.html 必修1第5章细胞的能量供应和利用B卷（解析版）第3题",
+   "stem": "下列有关酶的实验叙述，正确的是（　　）",
+   "subject": "生物",
+   "tags": [
+    "必修第一册 · 第五章 细胞的能量供应和利用",
+    "酶实验选材与检测",
+    "斐林试剂干扰温度",
+    "生物",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验：原答案A；独立复算：图1的A代表腺嘌呤，ATP中的A代表腺苷，二者不是同一种物质，A错误；ATP水解断裂远离腺苷的高能磷酸键c并放能，B、C、D正确。",
+   "answer": "A",
+   "checkpointTags": [
+    "ATP 的结构与结构简式",
+    "ATP 与 ADP 的相互转化",
+    "ATP 与 ADP 转化关系的辨析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 220\" font-family=\"sans-serif\"><rect width=\"640\" height=\"220\" fill=\"white\"/><text x=\"20\" y=\"30\" font-size=\"16\">图1 ATP结构简图</text><circle cx=\"90\" cy=\"100\" r=\"34\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"78\" y=\"106\" font-size=\"18\">A</text><text x=\"62\" y=\"155\" font-size=\"13\">腺苷</text><line x1=\"124\" y1=\"100\" x2=\"160\" y2=\"100\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"186\" cy=\"100\" r=\"26\" fill=\"#bfdbfe\" stroke=\"#1e40af\"/><text x=\"179\" y=\"106\" font-size=\"17\">P</text><line x1=\"212\" y1=\"100\" x2=\"248\" y2=\"100\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"274\" cy=\"100\" r=\"26\" fill=\"#bfdbfe\" stroke=\"#1e40af\"/><text x=\"267\" y=\"106\" font-size=\"17\">P</text><text x=\"220\" y=\"82\" font-size=\"15\" fill=\"#b91c1c\">b</text><line x1=\"300\" y1=\"100\" x2=\"336\" y2=\"100\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"362\" cy=\"100\" r=\"26\" fill=\"#bfdbfe\" stroke=\"#1e40af\"/><text x=\"355\" y=\"106\" font-size=\"17\">P</text><text x=\"308\" y=\"82\" font-size=\"15\" fill=\"#b91c1c\">c</text><text x=\"20\" y=\"195\" font-size=\"14\">b、c 为高能磷酸键，c 远离腺苷</text><text x=\"420\" y=\"30\" font-size=\"16\">图2 ATP与ADP转化</text><text x=\"420\" y=\"90\" font-size=\"18\">ATP</text><line x1=\"475\" y1=\"84\" x2=\"545\" y2=\"84\" stroke=\"#111\" marker-end=\"url(#a)\"/><text x=\"488\" y=\"72\" font-size=\"13\">水解</text><line x1=\"545\" y1=\"104\" x2=\"475\" y2=\"104\" stroke=\"#111\" marker-end=\"url(#a)\"/><text x=\"488\" y=\"126\" font-size=\"13\">合成</text><text x=\"555\" y=\"90\" font-size=\"18\">ADP</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L8,3 L0,6 Z\" fill=\"#111\"/></marker></defs></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 220\" font-family=\"sans-serif\"><rect width=\"640\" height=\"220\" fill=\"white\"/><text x=\"20\" y=\"30\" font-size=\"16\">图1 ATP结构简图</text><circle cx=\"90\" cy=\"100\" r=\"34\" fill=\"#fde68a\" stroke=\"#92400e\"/><text x=\"78\" y=\"106\" font-size=\"18\">A</text><text x=\"62\" y=\"155\" font-size=\"13\">腺苷</text><line x1=\"124\" y1=\"100\" x2=\"160\" y2=\"100\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"186\" cy=\"100\" r=\"26\" fill=\"#bfdbfe\" stroke=\"#1e40af\"/><text x=\"179\" y=\"106\" font-size=\"17\">P</text><line x1=\"212\" y1=\"100\" x2=\"248\" y2=\"100\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"274\" cy=\"100\" r=\"26\" fill=\"#bfdbfe\" stroke=\"#1e40af\"/><text x=\"267\" y=\"106\" font-size=\"17\">P</text><text x=\"220\" y=\"82\" font-size=\"15\" fill=\"#b91c1c\">b</text><line x1=\"300\" y1=\"100\" x2=\"336\" y2=\"100\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"362\" cy=\"100\" r=\"26\" fill=\"#bfdbfe\" stroke=\"#1e40af\"/><text x=\"355\" y=\"106\" font-size=\"17\">P</text><text x=\"308\" y=\"82\" font-size=\"15\" fill=\"#b91c1c\">c</text><text x=\"20\" y=\"195\" font-size=\"14\">b、c 为高能磷酸键，c 远离腺苷</text><text x=\"420\" y=\"30\" font-size=\"16\">图2 ATP与ADP转化</text><text x=\"420\" y=\"90\" font-size=\"18\">ATP</text><line x1=\"475\" y1=\"84\" x2=\"545\" y2=\"84\" stroke=\"#111\" marker-end=\"url(#a)\"/><text x=\"488\" y=\"72\" font-size=\"13\">水解</text><line x1=\"545\" y1=\"104\" x2=\"475\" y2=\"104\" stroke=\"#111\" marker-end=\"url(#a)\"/><text x=\"488\" y=\"126\" font-size=\"13\">合成</text><text x=\"555\" y=\"90\" font-size=\"18\">ADP</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L8,3 L0,6 Z\" fill=\"#111\"/></marker></defs></svg>",
+   "id": "mock-v989-bio-bx1ch5-b-doc985-4",
+   "no": "4",
+   "options": [
+    "A. 图1的A与ATP中的A为同一种物质，b、c为高能磷酸键",
+    "B. 图2中反应向右进行时，图1中的c断裂并释放能量",
+    "C. 酶1和酶2的作用机理都是降低化学反应所需的活化能",
+    "D. ATP与ADP快速转化依赖于酶的高效性"
+   ],
+   "paperId": "mock-v989-bio-bx1ch5-b-doc985",
+   "province": "全国（章节B卷）",
+   "score": 4,
+   "source": "DOC985公开预览 https://www.doc985.com/doc/97130.html 必修1第5章细胞的能量供应和利用B卷（解析版）第5题",
+   "stem": "图1为ATP的结构简图（A—P—P—P，b、c为两个高能磷酸键标号，c为远离腺苷一侧），图2为ATP与ADP相互转化的关系式（向右为ATP水解为ADP），以下说法错误的是（　　）（图示按原解析转述明示）",
+   "subject": "生物",
+   "tags": [
+    "必修第一册 · 第五章 细胞的能量供应和利用",
+    "腺嘌呤与腺苷辨析",
+    "ATP水解断键",
+    "生物",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2024
+  }
+ ]
+}

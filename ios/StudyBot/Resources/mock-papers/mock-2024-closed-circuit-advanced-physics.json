@@ -1,0 +1,361 @@
+{
+ "answerNote": "原解析版公开预览答案与独立复算双验一致；公式图未转出而重构/跳过的小问已在题干、解析或REPORT.md明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-2024-closed-circuit-advanced-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 66,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "电机线圈内阻发热，总功率未知，不能算电流，A错；同电量时间比8/0.4=20，超快充功率为正常20倍，B错；消耗电能约72kW·h（原解析：0.8×81/0.9=72），C对；功率恒定加速时牵引力减小、加速度减小，D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "电功 W=UIt 与电功率 P=UI",
+    "非纯电阻电路的能量关系",
+    "额定功率与实际功率、用电器正常发光/烧坏的判断"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电机 M</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">充电器 η=90%</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电机 M</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">充电器 η=90%</text></g></svg>",
+   "id": "MOCK-2024-CLOSED-CIRCUIT-ADVANCED-PHYSICS-01",
+   "no": "1",
+   "options": [
+    "A.驱动电机正常工作电流约231A",
+    "B.超快充功率为正常充电的18倍",
+    "C.从零充80%需消耗约72kW·h电能",
+    "D.水平面加速且功率不变时加速度增大"
+   ],
+   "paperId": "mock-2024-closed-circuit-advanced-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024届高考物理二轮复习·专题10恒定电流（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91291429.html）第3题",
+   "stem": "国产新能源汽车驱动电机额定功率80kW（输出功率），充电器充电效率90%，从零电量充到额定容量的80%，正常充电8h、超快充0.4h。铭牌数据转述：电池额定容量对应电能约81kW·h量级（原图）。下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "电功率",
+    "充电效率"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "输出功率UI，A错（原选项为U²/r类错误式，据解析重构）；充电宝内阻未知，热功率不可知，B错；手机焦耳热I²rt，C错；化学能=UIt−I²rt，D对。选项公式据原解析重构。",
+   "answer": "D",
+   "checkpointTags": [
+    "非纯电阻电路的能量关系",
+    "焦耳定律 Q=I²Rt 与热功率 P热=I²R",
+    "电解槽、电镀等化学能转化情境"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">手机电池 r</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">充电宝 U、I 恒定</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">手机电池 r</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">充电宝 U、I 恒定</text></g></svg>",
+   "id": "MOCK-2024-CLOSED-CIRCUIT-ADVANCED-PHYSICS-02",
+   "no": "2",
+   "options": [
+    "A.充电宝输出电功率为U²/r",
+    "B.充电宝产生的热功率为I²r",
+    "C.手机电池焦耳热为UIt",
+    "D.手机电池储存化学能为UIt−I²rt"
+   ],
+   "paperId": "mock-2024-closed-circuit-advanced-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024届高考物理二轮复习·专题10恒定电流（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91291429.html）第5题",
+   "stem": "充电宝为手机电池充电，等效电路：充电宝输出电压U、电流I恒定，手机电池内阻r，时间t内（ ）",
+   "subject": "物理",
+   "tags": [
+    "非纯电阻",
+    "能量守恒"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "铜丝电阻过小、示数变化不明显，A错；最大值2.5V而非2.7V，B错；由平衡与分压推导U与水质量m成正比，C对；刻度均匀，D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "压力与位移传感器",
+    "路端电压 U=E−Ir 与外电阻的函数关系",
+    "串联分压公式及应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R 滑动变阻器</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">水量↑ R↑</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R 滑动变阻器</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">水量↑ R↑</text></g></svg>",
+   "id": "MOCK-2024-CLOSED-CIRCUIT-ADVANCED-PHYSICS-03",
+   "no": "3",
+   "options": [
+    "A.金属丝可选铜丝",
+    "B.电压表示数范围约0~2.7V",
+    "C.电压表示数U与水的质量m成正比",
+    "D.改成质量刻度盘后刻度不均匀"
+   ],
+   "paperId": "mock-2024-closed-circuit-advanced-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024届高考物理二轮复习·专题10恒定电流（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91291429.html）第7题",
+   "stem": "水量计原理：电源E=3V、r=0.5Ω，电压表量程3V、内阻约3kΩ，定值电阻与滑动变阻器R串联，电压表测R两端电压；R由长3m金属丝绕制，容器无水时滑片在上端a、水量增大滑片下移接入电阻增大。图b参数计算转述：选用镍铬合金丝时R最大值使电压表示数最大值2.5V，铜丝电阻过小。下列分析正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "传感器",
+    "闭合电路",
+    "线性刻度"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "负载阻值R=U/I=1.80V/1.80mA=1kΩ，A错；电动势约2.80V，B错；效率η=U/E=1.80/2.80≈64%，C对；曲线斜率变化说明内阻变化，D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "电源的 U-I 图像",
+    "电源与定值电阻两图线交点的含义",
+    "电源效率 η=P出/P总=R/(R+r) 及其随 R 的变化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I/mA</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U/V</text><path d=\"M60 70 C180 75,280 130,350 235\"/><path d=\"M60 240 L300 60\"/><text x=\"215\" y=\"165\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">交点(1.80,1.80)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I/mA</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U/V</text><path d=\"M60 70 C180 75,280 130,350 235\"/><path d=\"M60 240 L300 60\"/><text x=\"215\" y=\"165\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">交点(1.80,1.80)</text></g></svg>",
+   "id": "MOCK-2024-CLOSED-CIRCUIT-ADVANCED-PHYSICS-04",
+   "no": "4",
+   "options": [
+    "A.负载阻值为2kΩ",
+    "B.电动势为3.00V",
+    "C.外电阻1kΩ时电源效率约64%",
+    "D.内阻恒定不变"
+   ],
+   "paperId": "mock-2024-closed-circuit-advanced-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024届高考物理二轮复习·专题10恒定电流（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91291429.html）第8题",
+   "stem": "太阳能电池板路端电压与干路电流关系为曲线，负载图线为倾斜直线，转述数据：两线交点(1.80mA，1.80V)，曲线纵截距约2.80V，负载直线斜率对应1.0kΩ。下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "电源U-I图像",
+    "效率"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "总电阻增大、干路电流减小，灯泡变暗，A错；路端电压增大，电容器电荷量Q=CU增大，B对；效率η=R外/(R外+r)增大，C错；ΔU/ΔI=r不变，D错。",
+   "answer": "B",
+   "checkpointTags": [
+    "程序法标准推理链",
+    "电表示数变化量分析",
+    "电容器两端电压等于与之并联部分的电压",
+    "电源效率 η=P出/P总=R/(R+r) 及其随 R 的变化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">灯泡+变阻器</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C 并联电源两端</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">灯泡+变阻器</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C 并联电源两端</text></g></svg>",
+   "id": "MOCK-2024-CLOSED-CIRCUIT-ADVANCED-PHYSICS-05",
+   "no": "5",
+   "options": [
+    "A.灯泡变亮",
+    "B.电容器带电量变大",
+    "C.电源效率可能减小",
+    "D.ΔU/ΔI变大"
+   ],
+   "paperId": "mock-2024-closed-circuit-advanced-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024届高考物理二轮复习·专题10恒定电流（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91291429.html）第9题",
+   "stem": "电路转述：灯泡（电阻恒定）与滑动变阻器串联在干路，电容器直接并联在电源两端，电压表测路端电压、电流表测干路电流，电源内阻不可忽略。闭合S，滑片P缓慢向左移动使变阻器阻值增大，电压表示数变化量绝对值ΔU、电流表示数变化量绝对值ΔI。则（ ）",
+   "subject": "物理",
+   "tags": [
+    "动态分析",
+    "含容电路",
+    "效率"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "质量越大上半部分电阻越大、电压表示数越大，A错；总电阻越大总功率P=EI越小，B错；U-m关系非线性且dU/dm随m增大而减小，等质量间隔刻度右端更密，C对；换弹簧量程改变，D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "压力与位移传感器",
+    "程序法标准推理链",
+    "路端电压 U=E−Ir 与外电阻的函数关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">滑动变阻器 R</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">托盘+弹簧 k</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">滑动变阻器 R</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">托盘+弹簧 k</text></g></svg>",
+   "id": "MOCK-2024-CLOSED-CIRCUIT-ADVANCED-PHYSICS-06",
+   "no": "6",
+   "options": [
+    "A.电压表示数越小质量越大",
+    "B.质量越大电路总功率越大",
+    "C.改写为等质量间隔表盘后右端刻度更密",
+    "D.换不同劲度系数弹簧量程不变"
+   ],
+   "paperId": "mock-2024-closed-circuit-advanced-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024届高考物理二轮复习·专题10恒定电流（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91291429.html）第10题",
+   "stem": "自制电子秤：理想电压表测滑动变阻器上半部分电压，托盘与弹簧相连，滑片与弹簧上端连接，无物体时滑片在最上端、电压表为0。变阻器总电阻R、总长l，电源E、内阻r，限流电阻R0，弹簧劲度系数k。下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "电子秤",
+    "动态分析"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "调R2滑片接入阻值不变、路端电压不变，电容器电压减小微粒向下，A错；调R3滑片总电阻不变、R1功率不变、电容器电压不变R3中无电流，B错；光照增强R1减小、电流增大，R0功率与电源总功率增大，C对；断开S电容器放电、场强减小微粒向下，D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "含容电路中的充放电方向判断",
+    "电容器与带电粒子/液滴平衡综合",
+    "金属温度计与热敏电阻、光敏电阻的应用原理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R1 光敏+R0</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电容器中微粒静止</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R1 光敏+R0</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电容器中微粒静止</text></g></svg>",
+   "id": "MOCK-2024-CLOSED-CIRCUIT-ADVANCED-PHYSICS-07",
+   "no": "7",
+   "options": [
+    "A.只调R2滑片上移，电压表示数变大、微粒向上",
+    "B.只调R3滑片上移，R1功率变大、R3中有向上电流",
+    "C.只增大光照，R0功率变大、电源总功率变大",
+    "D.断开S，电容器电荷量变小、微粒向上"
+   ],
+   "paperId": "mock-2024-closed-circuit-advanced-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024届高考物理二轮复习·专题10恒定电流（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91291429.html）第11题",
+   "stem": "电路转述：R2、R3为总阻值一定的滑动变阻器（滑片移动不改变接入总阻值，电容器接在R3滑片与一端之间），R0定值，R1光敏电阻（光照增强阻值减小），开关S闭合时电容器中带电微粒静止。下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "含容电路",
+    "光敏电阻",
+    "微粒平衡"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "增大R1使R0电压减小、电容器本应放电但二极管不导通，电荷量与场强不变，仍打O点，A错；减小R2不改变R0电压，仍打O点，B错；断开S电荷量不变，M上移场强E=Q/(εS)不变、竖直距离不变，仍打O点，C错；N下移场强不变但竖直距离增大、飞行时间增大、水平位移增大，打在O点右侧，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "开关通断或滑片移动前后两稳态对比求通过电阻的电荷量",
+    "含容电路中的充放电方向判断",
+    "电容器两端电压等于与之并联部分的电压"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">M 上板 / N 下板，P→O</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 70 C160 35,260 105,360 70\"/><path d=\"M360 70 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 120 C160 85,260 155,360 120\"/><path d=\"M360 120 l-14 -5 v10 Z\" fill=\"#111\"/><path d=\"M60 170 C160 135,260 205,360 170\"/><path d=\"M360 170 l-14 -5 v10 Z\" fill=\"#111\"/><text x=\"210\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">M 上板 / N 下板，P→O</text></g></svg>",
+   "id": "MOCK-2024-CLOSED-CIRCUIT-ADVANCED-PHYSICS-08",
+   "no": "8",
+   "options": [
+    "A.保持S闭合增大R1，打在O点右侧",
+    "B.保持S闭合减小R2，打在O点左侧",
+    "C.断开S、M上移，打在O点右侧",
+    "D.断开S、N下移，打在O点右侧"
+   ],
+   "paperId": "mock-2024-closed-circuit-advanced-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024届高考物理二轮复习·专题10恒定电流（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91291429.html）第12题",
+   "stem": "电路含定值电阻R0、可变电阻R1/R2、理想二极管、水平金属板M（上）/N（下），电容器两端电压等于R0两端电压且二极管使上极板只能充电不能放电（转述）。闭合S稳定后质量m带正电微粒从P以v0水平射入打在N板O点。调整后微粒仍从P以v0射入，打在N板位置说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "含容电路",
+    "二极管",
+    "类平抛"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "灯泡正常发光电流I=P/U=0.5A<IC，超导部件电阻为零、电流0.5A，R2电流为零，A对B错；灯泡短路时超导转正常态，R1电流6/6=1A、R2电流6/12=0.5A，C、D对。本题选不正确项。",
+   "answer": "B",
+   "checkpointTags": [
+    "超导现象及其应用",
+    "并联分流公式及应用",
+    "短路的特征"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">L 6V 3W</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R1∥R2 限流器</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">L 6V 3W</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R1∥R2 限流器</text></g></svg>",
+   "id": "MOCK-2024-CLOSED-CIRCUIT-ADVANCED-PHYSICS-09",
+   "no": "9",
+   "options": [
+    "A.灯泡正常发光时通过L电流0.5A",
+    "B.灯泡正常发光时通过R2电流0.5A",
+    "C.灯泡短路时通过R1电流1A",
+    "D.灯泡短路时通过R2电流0.5A"
+   ],
+   "paperId": "mock-2024-closed-circuit-advanced-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024届高考物理二轮复习·专题10恒定电流（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91291429.html）第13题",
+   "stem": "超导限流器由超导部件（正常态电阻R1=6Ω、临界电流IC=0.6A）与限流电阻R2=12Ω并联，再与灯泡L（6V，3W）串联，电源E=6V、内阻不计。下列判断不正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "超导",
+    "并联分流",
+    "故障"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "两灯全熄且单故障只能是断路（短路另一灯会变亮）。电压表并联cd有示数说明cd断路，A错；并联ac示数0说明ac外断路、ac完好，B错；电流表并联ac示数0同样说明ac外断路，不能判cd，C错；并联ad有示数且ac为0，综合得cd断路，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "断路的特征",
+    "电流表、电压表逐段检测法",
+    "单故障假设下的唯一故障判断"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">L1（a-b） L2（c-d）</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">检测点 a c d</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"42\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\"/><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">L1（a-b） L2（c-d）</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"235\" y=\"248\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">检测点 a c d</text></g></svg>",
+   "id": "MOCK-2024-CLOSED-CIRCUIT-ADVANCED-PHYSICS-10",
+   "no": "10",
+   "options": [
+    "A.电压表并联cd有示数说明cd完好",
+    "B.电压表并联ac示数0说明ac断路",
+    "C.电流表并联ac示数0说明cd完好",
+    "D.电压表并联ad有示数、ac示数0说明cd断路"
+   ],
+   "paperId": "mock-2024-closed-circuit-advanced-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024届高考物理二轮复习·专题10恒定电流（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91291429.html）第14题",
+   "stem": "接通电键S灯泡L1、L2都正常发光，某时刻故障两灯突然熄灭，故障只有一处。电路转述：a-b段为L1、c-d段为L2串联，a、c、d为检测点。下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "电路故障",
+    "断路检测"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "L曲线割线斜率增大，灯丝电阻随温度升高增大，A对；只闭合S时U=2V即电源电压2V，C对；并联R后R电流0.2A、总电流0.7A，B错；电源3V时总功率3×(0.58+0.3)=2.64W，D错。本题选不正确项。",
+   "answer": "BD",
+   "checkpointTags": [
+    "由曲线求某电压下灯丝电阻",
+    "小灯泡与定值电阻或电源组合时的工作点求法",
+    "并联电路的电流、电压、总电阻规律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U/V</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I/A</text><path d=\"M60 240 C160 230,260 180,350 70\"/><path d=\"M60 240 L350 110\"/><text x=\"230\" y=\"180\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">L 曲线 / R 直线</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"392\" y=\"264\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U/V</text><text x=\"36\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I/A</text><path d=\"M60 240 C160 230,260 180,350 70\"/><path d=\"M60 240 L350 110\"/><text x=\"230\" y=\"180\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">L 曲线 / R 直线</text></g></svg>",
+   "id": "MOCK-2024-CLOSED-CIRCUIT-ADVANCED-PHYSICS-11",
+   "no": "11",
+   "options": [
+    "A.灯丝电阻随温度升高而增大",
+    "B.电路总电流为0.6A",
+    "C.电源电压为2V",
+    "D.电源电压3V时总功率3.15W"
+   ],
+   "paperId": "mock-2024-closed-circuit-advanced-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024届高考物理二轮复习·专题10恒定电流（解析版，夜雨聆风公开预览 https://www.yeyulingfeng.com/wendang/91291429.html）多选第16题",
+   "stem": "（多选）小灯泡L和电阻R的U-I图像转述：R为过原点直线，3V时R电流0.3A；L为曲线，2V时电流0.5A、功率1W，3V时电流约0.58A。电路：电源（不计内阻）经开关S、电流表接L，开关S1控制R与L并联。只闭合S时L实际功率1W；再闭合S1，下列说法不正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "伏安特性",
+    "并联",
+    "工作点"
+   ],
+   "type": "多选",
+   "year": 2024
+  }
+ ]
+}

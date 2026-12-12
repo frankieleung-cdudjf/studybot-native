@@ -1,0 +1,236 @@
+{
+ "answerNote": "逐题独立复算与原答案对照，入库题均一致。跳过明示：21世纪教育网4.1第1、3、4、5、6、7、8、9、10、14、15题公式在预览中脱落且不能唯一还原，跳过不收。查重剔除与库内同题后以未收题补足（见REPORT）。分值与时长为摘录推定。来源：教师备课助手《指数函数与对数函数》公开页 http://hzj-lesson.github.io/lessons/1235.html；21世纪教育网《必修第一册第四章4.1指数（练习+课件）》公开预览 https://mip.21cnjy.com/P/18470419.html",
+ "paper": {
+  "duration": 50,
+  "id": "mock-v989-math-exp-arithmetic",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 40,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "27^(2/3)=(∛27)²=9，(1/2)^(-3)=2³=8，log₂4=2，原式=9+8-2=15。原答案一致，复算通过。",
+   "answer": "15",
+   "checkpointTags": [
+    "指数幂的化简求值",
+    "根式与分数指数幂",
+    "对数化简求值"
+   ],
+   "id": "MOCK-V989-MATH-EXP-ARITHMETIC-1",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-v989-math-exp-arithmetic",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "教师备课助手《指数函数与对数函数》公开页 http://hzj-lesson.github.io/lessons/1235.html 重点一例题",
+   "stem": "计算：27^(2/3)+(1/2)^(-3)-log₂4．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "指数幂的化简求值",
+    "根式与分数指数幂",
+    "对数化简求值",
+    "分块化简",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "4^(-1/2)=1/2，(∛8)²=4，lg25+lg4=lg100=2，log₂(log₂16)=log₂4=2，原式=2+2-2=2。原答案一致，复算通过。",
+   "answer": "2",
+   "checkpointTags": [
+    "指数幂的化简求值",
+    "对数的运算性质",
+    "对数化简求值",
+    "对数的概念与常用对数、自然对数"
+   ],
+   "id": "MOCK-V989-MATH-EXP-ARITHMETIC-2",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-v989-math-exp-arithmetic",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "教师备课助手《指数函数与对数函数》公开页 http://hzj-lesson.github.io/lessons/1235.html 例题1",
+   "stem": "计算：4^(-1/2)·(∛8)²+lg25+lg4-log₂(log₂16)．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "指数幂的化简求值",
+    "对数的运算性质",
+    "对数化简求值",
+    "对数的概念与常用对数、自然对数",
+    "嵌套对数",
+    "常用对数合并",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "奇次方根可直接去根号得-8；偶次方根取绝对值，∜(3⁴)=|3|=3。原答案一致，复算通过。",
+   "answer": "∛((-8)³)=-8，∜(3⁴)=3",
+   "checkpointTags": [
+    "根式与分数指数幂",
+    "有理数指数幂的运算性质"
+   ],
+   "id": "MOCK-V989-MATH-EXP-ARITHMETIC-3",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-v989-math-exp-arithmetic",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "教师备课助手《指数函数与对数函数》公开页 http://hzj-lesson.github.io/lessons/1235.html 基础作业第1题",
+   "stem": "计算∛((-8)³)与∜(3⁴)．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "根式与分数指数幂",
+    "有理数指数幂的运算性质",
+    "奇偶次方根",
+    "绝对值",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "27^(2/3)=9，√2·2^(3/2)=2^(1/2+3/2)=4，lg0.01=-2，原式=9-4-2=3。原答案一致，复算通过。",
+   "answer": "3",
+   "checkpointTags": [
+    "指数幂的化简求值",
+    "有理数指数幂的运算性质",
+    "对数化简求值"
+   ],
+   "id": "MOCK-V989-MATH-EXP-ARITHMETIC-4",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-v989-math-exp-arithmetic",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "教师备课助手《指数函数与对数函数》公开页 http://hzj-lesson.github.io/lessons/1235.html 中等作业第1题",
+   "stem": "计算：27^(2/3)-√2·2^(3/2)+lg0.01．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "指数幂的化简求值",
+    "有理数指数幂的运算性质",
+    "对数化简求值",
+    "同底合并",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "指数相加减：1/3+1/2-1/6=2/3，故原式=a^(2/3)=∛(a²)。原答案一致，复算通过。",
+   "answer": "a^(2/3)（即∛(a²)）",
+   "checkpointTags": [
+    "有理数指数幂的运算性质",
+    "根式与分数指数幂"
+   ],
+   "id": "MOCK-V989-MATH-EXP-ARITHMETIC-5",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-v989-math-exp-arithmetic",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "教师备课助手《指数函数与对数函数》公开页 http://hzj-lesson.github.io/lessons/1235.html 中等作业第2题",
+   "stem": "化简a^(1/3)·a^(1/2)÷a^(1/6)（a>0）．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "有理数指数幂的运算性质",
+    "根式与分数指数幂",
+    "指数加减",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "n为奇数时b的n次方根唯一为a，A、B正确；n为偶数时b的n次方根为±a（a≠0），C错误；n为偶数时ⁿ√(aⁿ)=|a|，D正确。原答案一致，复算通过。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "根式与分数指数幂"
+   ],
+   "id": "MOCK-V989-MATH-EXP-ARITHMETIC-6",
+   "no": "6",
+   "options": [
+    "A. 当n为奇数时，b的n次方根为a",
+    "B. 当n为奇数时，ⁿ√b=a",
+    "C. 当n为偶数时，b的n次方根为a",
+    "D. 当n为偶数时，ⁿ√(aⁿ)=|a|"
+   ],
+   "paperId": "mock-v989-math-exp-arithmetic",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "21世纪教育网《必修第一册第四章4.1指数（练习+课件）》公开预览 https://mip.21cnjy.com/P/18470419.html B级第11题",
+   "stem": "（多选）若aⁿ=b（a≠0，n>1，n∈N*），则下列说法中正确的有（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "根式与分数指数幂",
+    "n次方根个数",
+    "考点匹配"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "互化时底数、指数（对数值）、真数（幂值）对应：2⁵=32化为log₂32=5，log₅25=2化为5²=25。原答案一致，复算通过。",
+   "answer": "log₂32=5；5²=25",
+   "checkpointTags": [
+    "对数与指数的互化综合",
+    "对数的概念与常用对数、自然对数"
+   ],
+   "id": "MOCK-V989-MATH-EXP-ARITHMETIC-7",
+   "no": "7",
+   "options": [],
+   "paperId": "mock-v989-math-exp-arithmetic",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "教师备课助手《指数函数与对数函数》公开页 http://hzj-lesson.github.io/lessons/1235.html 基础作业第2题",
+   "stem": "把指数式2⁵=32化为对数式，把对数式log₅25=2化为指数式．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数与指数的互化综合",
+    "对数的概念与常用对数、自然对数",
+    "三量对应",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "2^(1/2+3/2)=2²=4；27^(2/3)=(∛27)²=9。原答案一致，复算通过。",
+   "answer": "4；9",
+   "checkpointTags": [
+    "有理数指数幂的运算性质",
+    "指数幂的化简求值",
+    "根式与分数指数幂"
+   ],
+   "id": "MOCK-V989-MATH-EXP-ARITHMETIC-8",
+   "no": "8",
+   "options": [],
+   "paperId": "mock-v989-math-exp-arithmetic",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "教师备课助手《指数函数与对数函数》公开页 http://hzj-lesson.github.io/lessons/1235.html 基础作业第4题",
+   "stem": "计算2^(1/2)·2^(3/2)与27^(2/3)．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "有理数指数幂的运算性质",
+    "指数幂的化简求值",
+    "根式与分数指数幂",
+    "同底合并",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  }
+ ]
+}

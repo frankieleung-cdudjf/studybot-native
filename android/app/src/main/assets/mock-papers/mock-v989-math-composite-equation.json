@@ -1,0 +1,231 @@
+{
+ "answerNote": "逐题独立复算与原答案对照：7题与原答案一致；通通好课能力提升第12题原解析预览截断未给最终解集，自制参考答案x>2并注明。跳过明示：教师备课助手例题2比较大小中c与a的次序原解析依赖计算器近似、无严格证明，跳过不收。查重剔除与库内同题后以未收题补足（见REPORT）。分值与时长为摘录推定。来源：教师备课助手《指数函数与对数函数》公开页 http://hzj-lesson.github.io/lessons/1235.html；DOC985《高一数学第4章指数函数与对数函数练习（2）（解析版）》公开预览 https://www.doc985.com/doc/98099.html；通通好课《3.2习题课（对数函数）》公开PDF https://cdn.att.tthaoke.com/testpaper/release/6/668573911e8b9bf7dd4d96f911011b14/3.2习题课.pdf",
+ "paper": {
+  "duration": 60,
+  "id": "mock-v989-math-composite-equation",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 89,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "合并得log₂(x²-1)=3，x²-1=8，x=±3；定义域须x-1>0且x+1>0即x>1，舍去-3，解为x=3。原答案一致，复算通过。",
+   "answer": "x=3",
+   "checkpointTags": [
+    "对数方程与对数不等式",
+    "对数的运算性质"
+   ],
+   "id": "MOCK-V989-MATH-COMPOSITE-EQUATION-1",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-v989-math-composite-equation",
+   "province": "全国（专题练习）",
+   "score": 12,
+   "source": "教师备课助手《指数函数与对数函数》公开页 http://hzj-lesson.github.io/lessons/1235.html 难点一例题",
+   "stem": "解方程log₂(x-1)+log₂(x+1)=3．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数方程与对数不等式",
+    "对数的运算性质",
+    "合并验根",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "合并得log₂[(x-2)(x-3)]=1，(x-2)(x-3)=2即x²-5x+4=0，x=1或4；定义域须x>3，舍去1，解为x=4。原答案一致，复算通过。",
+   "answer": "x=4",
+   "checkpointTags": [
+    "对数方程与对数不等式",
+    "对数的运算性质"
+   ],
+   "id": "MOCK-V989-MATH-COMPOSITE-EQUATION-2",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-v989-math-composite-equation",
+   "province": "全国（专题练习）",
+   "score": 12,
+   "source": "教师备课助手《指数函数与对数函数》公开页 http://hzj-lesson.github.io/lessons/1235.html 难作业第1题",
+   "stem": "解方程log₂(x-2)+log₂(x-3)=1．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数方程与对数不等式",
+    "对数的运算性质",
+    "合并验根",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "定义域须x²-2x-3>0得x<-1或x>3；内层u=x²-2x-3在(-∞，-1)递减、(3，+∞)递增，外层log₂u递增，同增异减得递增区间为(3，+∞)。原答案一致，复算通过。",
+   "answer": "(3，+∞)",
+   "checkpointTags": [
+    "对数型复合函数的单调性与最值",
+    "对数函数的概念与定义域",
+    "单调性的判断（图像法、复合函数同增异减）"
+   ],
+   "id": "MOCK-V989-MATH-COMPOSITE-EQUATION-3",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-v989-math-composite-equation",
+   "province": "全国（专题练习）",
+   "score": 12,
+   "source": "教师备课助手《指数函数与对数函数》公开页 http://hzj-lesson.github.io/lessons/1235.html 难点二例题",
+   "stem": "求函数y=log₂(x²-2x-3)的单调递增区间．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数型复合函数的单调性与最值",
+    "对数函数的概念与定义域",
+    "单调性的判断（图像法、复合函数同增异减）",
+    "先定义域",
+    "同增异减",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "内层u=x²-4x=(x-2)²-4在(-∞，2)递减、(2，+∞)递增；外层(1/2)^u递减，同增异减得y递增区间为(-∞，2)。原答案一致，复算通过。",
+   "answer": "(-∞，2)",
+   "checkpointTags": [
+    "指数型复合函数的单调性与值域",
+    "单调性的判断（图像法、复合函数同增异减）"
+   ],
+   "id": "MOCK-V989-MATH-COMPOSITE-EQUATION-4",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-v989-math-composite-equation",
+   "province": "全国（专题练习）",
+   "score": 12,
+   "source": "教师备课助手《指数函数与对数函数》公开页 http://hzj-lesson.github.io/lessons/1235.html 难作业第2题",
+   "stem": "求函数y=(1/2)^(x²-4x)的单调递增区间．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "指数型复合函数的单调性与值域",
+    "单调性的判断（图像法、复合函数同增异减）",
+    "同增异减",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "u=x²-2x+5=(x-1)²+4≥4，f(x)=log₂u≥log₂4=2，x=1时取等，最小值为2。原答案一致，复算通过。",
+   "answer": "2",
+   "checkpointTags": [
+    "对数型复合函数的单调性与最值",
+    "函数的最大（小）值"
+   ],
+   "id": "MOCK-V989-MATH-COMPOSITE-EQUATION-5",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-v989-math-composite-equation",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "教师备课助手《指数函数与对数函数》公开页 http://hzj-lesson.github.io/lessons/1235.html 综合作业第1题",
+   "stem": "求函数f(x)=log₂(x²-2x+5)的最小值．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数型复合函数的单调性与最值",
+    "函数的最大（小）值",
+    "内层配方",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "不等式即log_a(1/2)>log_aa。a>1时须1/2>a，与a>1矛盾；0<a<1时须1/2<a。合并得1/2<a<1。原答案一致，复算通过。",
+   "answer": "1/2<a<1",
+   "checkpointTags": [
+    "对数方程与对数不等式",
+    "对数函数的图像与性质",
+    "单调性含参问题"
+   ],
+   "id": "MOCK-V989-MATH-COMPOSITE-EQUATION-6",
+   "no": "6",
+   "options": [],
+   "paperId": "mock-v989-math-composite-equation",
+   "province": "全国（专题练习）",
+   "score": 12,
+   "source": "教师备课助手《指数函数与对数函数》公开页 http://hzj-lesson.github.io/lessons/1235.html 难作业第3题",
+   "stem": "已知log_a(1/2)>1，求a的取值范围．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数方程与对数不等式",
+    "对数函数的图像与性质",
+    "单调性含参问题",
+    "底数分类",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "x>0时(1/a)^x>1得1/a>1即0<a<1，log_a递减，不等式化为x-1≥x²+x-6即x²≤5；又须x-1>0且x²+x-6>0得x>2。合并得2<x≤√5。原答案一致，复算通过。",
+   "answer": "{x|2<x≤√5}",
+   "checkpointTags": [
+    "对数方程与对数不等式",
+    "指数函数的图像与性质",
+    "对数函数的概念与定义域"
+   ],
+   "id": "MOCK-V989-MATH-COMPOSITE-EQUATION-7",
+   "no": "7",
+   "options": [],
+   "paperId": "mock-v989-math-composite-equation",
+   "province": "全国（专题练习）",
+   "score": 12,
+   "source": "DOC985《高一数学第4章指数函数与对数函数练习（2）（解析版）》公开预览 https://www.doc985.com/doc/98099.html 解答第17题",
+   "stem": "已知指数函数y=(1/a)^x，当x∈(0，+∞)时有y>1，解关于x的不等式log_a(x-1)≤log_a(x²+x-6)．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数方程与对数不等式",
+    "指数函数的图像与性质",
+    "对数函数的概念与定义域",
+    "先定底数范围",
+    "真数优先",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "u=x²-2x+3=(x-1)²+2≥2。a>1时f最小值为loga2；0<a<1时u可任意大、f无下界无最小值。故a>1，loga(x-1)>0=loga1得x-1>1，解集为{x|x>2}。自制参考答案，复算注明。",
+   "answer": "{x|x>2}",
+   "checkpointTags": [
+    "对数型复合函数的单调性与最值",
+    "对数方程与对数不等式",
+    "单调性含参问题"
+   ],
+   "id": "MOCK-V989-MATH-COMPOSITE-EQUATION-8",
+   "no": "8",
+   "options": [],
+   "paperId": "mock-v989-math-composite-equation",
+   "province": "全国（专题练习）",
+   "score": 12,
+   "source": "通通好课《3.2习题课（对数函数）》公开PDF https://cdn.att.tthaoke.com/testpaper/release/6/668573911e8b9bf7dd4d96f911011b14/3.2习题课.pdf 能力提升第12题",
+   "stem": "设a>0，a≠1，函数f(x)=loga(x²-2x+3)有最小值，求不等式loga(x-1)>0的解集．（原解析预览截断，参考答案自制）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数型复合函数的单调性与最值",
+    "对数方程与对数不等式",
+    "单调性含参问题",
+    "由最值定底数",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}
