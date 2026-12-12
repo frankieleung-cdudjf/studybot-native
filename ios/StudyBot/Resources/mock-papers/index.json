@@ -1,5 +1,5 @@
 {
-  "batch": "v9.56 Lane A（2026-12-12，分支v956-mock，基线origin/main=dba9b62含小红书第3批8套/181题）按QUOTA-5000配额缺口新增6套/167题：2022丰台高二（下）期末英语44题（gaokzx合刊详解，全卷入库）、2022丰台高二（上）期末英语42题（gaokzx合刊详解；第17、19题语法填空与库内2024牛栏山一中高二英语重复跳过）、2024福州三中高一（下）期末化学20题（21cnjy全文页，必修二第二章化学反应与能量为主，全卷入库）、2023丰台高一（下）期末化学18题（gaokzx合刊扫描版逐页渲染转录，必修二第二章为主；第1题与2022年广东高考化学第2题重复跳过）、2026武汉江岸区高一（下）期末生物21题（21cnjy全文页，必修二遗传为主；第13题官方答案CD双错按印刷错误标准跳过）、2023武汉中学高二五月月考数学22题（公开镜像仅试题，参考答案逐题自制复算，选必三概率统计与成对数据统计分析为主，全卷入库）。逐题核对官方答案+独立复算，无答案套卷自做参考答案随题入库；新题逐题多考点标签+checkpointTags挂2503二级考点原文（英语无catalog考点，仅tags板块标签）；与现有8182题（含真题结构化与向量库）查重，重复3题跳过明示；物理本轮零新增，语文/地理零新增；生物选必三第四章本轮未找到合适公开全文卷未补。累计184套、结构化177套/3996题（英语1131、生物805、数学795、化学680、物理585），距每科5000道目标合计差21004道；搜索库条目180，直链文件104个（去重后）。三镜像已同步。",
+  "batch": "v9.57 Lane A（2026-12-12，分支v957-mock，基线origin/main=0b7c706）按QUOTA-5000配额缺口新增6套/176题：2025仁寿县高二上1月期末联考生物29题（21cnjy全文页，选必一内环境稳态+神经调节；第20题与2023甲卷生物真题重复跳过）、2026莆田一中高二下期中生物14题（21cnjy全文页，选必二第四章生态+选必三；第10、11、12、13、18、19题原图数值无法转述核实跳过）、2024牛栏山一中高一（下）期末化学24题（gaokzx合刊PDF 23页含详解，必修二有机基础+反应与能量/速率限度；第13题官方答案A与独立复算D不一致按加严闸门跳过，第6、27题图/表缺失无法核实跳过）、2024通州区高二（下）期末数学12题（gaokzx合刊答案卷+公开试题PDF，选必三条件概率/全概率/二项/正态/独立性；第2、3、4、6、9、10、11、14、15题双栏扫描公式乱序无法确证跳过）、2023海淀区高二上期末英语25题（book118公开试下载解析版前半卷部分入库：完形10+语法填空10+阅读5，补词汇与语法；第25题选项截断跳过）、2021西城高二上期末英语72题（我爱学习全文页，完形15+阅读15+选词7+语法填空10+完成句子5+阅读表达4+书面表达1+听力15依录音稿核定注明无音频）。逐题独立复算+原答案对照双验，不一致/无法核实跳过明示，绝不编造；新题逐题多标签+checkpointTags挂2503二级考点原文（英语题型/语法细标签）；查重零重复（重复1题跳过）；物理本轮零新增，语文/地理零新增。累计190套、结构化183套/4172题（英语1228、生物848、数学807、化学704、物理585），距每科5000道目标合计差20828道；搜索库条目186，直链文件107个（去重后）。三镜像已同步。",
   "excluded": [
     {
       "paper": "广东高考英语模拟卷05（黄金卷）",
@@ -5622,39 +5622,225 @@
         "sourceUrl": "https://zjh-space.oss-cn-hangzhou.aliyuncs.com/space/content/330683/2023/06/06/647ea0f9e1c27/1686020345_9246_27808.pdf",
         "url": "https://zjh-space.oss-cn-hangzhou.aliyuncs.com/space/content/330683/2023/06/06/647ea0f9e1c27/1686020345_9246_27808.pdf"
       }
+    },
+    {
+      "id": "mock-2025-renshou-bio-g2up",
+      "title": "四川省眉山市仁寿县2024-2025学年高二上学期1月期末联考生物试卷",
+      "year": 2025,
+      "province": "四川省眉山市仁寿县",
+      "subject": "生物",
+      "grade": "高二",
+      "duration": 90,
+      "totalScore": 100,
+      "questionCount": 29,
+      "structure": {
+        "objective": 24,
+        "subjective": 5
+      },
+      "structuredFile": "2025-renshou-bio-g2up.json",
+      "note": "21世纪教育网公开全文页（含官方参考答案）逐题核对官方答案并独立复算，全卷30题（25单选+5非选择）入库29题：第20题与库内2023年甲卷生物真题题干完全重复，查重跳过并明示，选必一内环境稳态+神经调节为主。原卷未刊分值与时长：单选每题2分、非选择每题10分、满分100分、时长90分钟为推定并明示。图信息文字转述入题干；第12题受体名称来源OCR作GaIRI，按GABAA转述。",
+      "credibility": "公开转载",
+      "examType": "mock",
+      "paperFile": {
+        "filename": "四川省眉山市仁寿县2024-2025学年高二上学期1月期末联考生物试卷（21世纪教育网）",
+        "sourceName": "21世纪教育网",
+        "sourceUrl": "https://zy.21cnjy.com/23858625",
+        "url": null
+      },
+      "answerFile": {
+        "filename": "四川省眉山市仁寿县2024-2025学年高二上学期1月期末联考生物试卷（21世纪教育网）",
+        "sourceName": "21世纪教育网",
+        "sourceUrl": "https://zy.21cnjy.com/23858625",
+        "url": null
+      }
+    },
+    {
+      "id": "mock-2026-putian1-bio-g2down",
+      "title": "福建省莆田第一中学2025-2026学年高二下学期期中考试生物试卷",
+      "year": 2026,
+      "province": "福建省莆田市",
+      "subject": "生物",
+      "grade": "高二",
+      "duration": 75,
+      "totalScore": 100,
+      "questionCount": 14,
+      "structure": {
+        "objective": 11,
+        "subjective": 3
+      },
+      "structuredFile": "2026-putian1-bio-g2down.json",
+      "note": "21世纪教育网公开全文页（图片版含官方参考答案）逐题核对官方答案并独立复算，原卷20题（15单选+5解答）入库14题：选必二第四章生态+选必三为主。第10、11、12、13、18、19题依赖原图数据（杀虫剂含量图、碳循环路径图、植物应对曲线、滨螺密度曲线、能量流动数值图、鸟类监测图），来源文本未给出图中数值、无法转述核实，按准确度闸门跳过并明示。原卷未刊分值与时长：单选每题2分、解答每题14分、满分100分、时长75分钟为推定并明示。",
+      "credibility": "公开转载",
+      "examType": "mock",
+      "paperFile": {
+        "filename": "福建省莆田第一中学2025-2026学年高二下学期期中考试生物试卷（21世纪教育网）",
+        "sourceName": "21世纪教育网",
+        "sourceUrl": "https://zy.21cnjy.com/25766539",
+        "url": null
+      },
+      "answerFile": {
+        "filename": "福建省莆田第一中学2025-2026学年高二下学期期中考试生物试卷（21世纪教育网）",
+        "sourceName": "21世纪教育网",
+        "sourceUrl": "https://zy.21cnjy.com/25766539",
+        "url": null
+      }
+    },
+    {
+      "id": "mock-2024-niulanshan-chem-g1down",
+      "title": "北京牛栏山一中2024年高一（下）期末化学试卷",
+      "year": 2024,
+      "province": "北京市顺义区",
+      "subject": "化学",
+      "grade": "高一",
+      "duration": 90,
+      "totalScore": 100,
+      "questionCount": 24,
+      "structure": {
+        "objective": 19,
+        "subjective": 5
+      },
+      "structuredFile": "2024-niulanshan-chem-g1down.json",
+      "note": "北京高考在线（gaokzx）合刊PDF 23页（试题+参考答案详解）逐题核对官方答案并独立复算，原卷27题（21选择+6非选择）入库24题，必修二有机基础+反应与能量/速率限度为主。跳过3题并明示：第6题EPR结构简式与单体结构图在来源文本中缺失、无法转述核实；第13题官方答案A与独立复算不一致（⑤保持压强不变充入N2使浓度减小、速率减慢，不能加快的应为①③⑤即D），按加严闸门跳过；第27题实验Ⅰ-Ⅳ操作表在来源文本中缺失、无法完整转述核实。非选择题分值未逐题刊出，按10/10/10/10/10/9推定（入库5题合计49分）；时长90分钟推定。图信息文字转述入题干。",
+      "credibility": "公开转载",
+      "examType": "mock",
+      "paperFile": {
+        "filename": "北京牛栏山一中2024年高一（下）期末化学试卷（北京高考在线）",
+        "sourceName": "北京高考在线",
+        "sourceUrl": "https://cdn.gaokzx.com/17212896620222024%E5%8C%97%E4%BA%AC%E7%89%9B%E6%A0%8F%E5%B1%B1%E4%B8%80%E4%B8%AD%E9%AB%98%E4%B8%80%EF%BC%88%E4%B8%8B%EF%BC%89%E6%9C%9F%E6%9C%AB%E5%8C%96%E5%AD%A6%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
+        "url": "https://cdn.gaokzx.com/17212896620222024%E5%8C%97%E4%BA%AC%E7%89%9B%E6%A0%8F%E5%B1%B1%E4%B8%80%E4%B8%AD%E9%AB%98%E4%B8%80%EF%BC%88%E4%B8%8B%EF%BC%89%E6%9C%9F%E6%9C%AB%E5%8C%96%E5%AD%A6%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf"
+      },
+      "answerFile": {
+        "filename": "北京牛栏山一中2024年高一（下）期末化学试卷（北京高考在线）",
+        "sourceName": "北京高考在线",
+        "sourceUrl": "https://cdn.gaokzx.com/17212896620222024%E5%8C%97%E4%BA%AC%E7%89%9B%E6%A0%8F%E5%B1%B1%E4%B8%80%E4%B8%AD%E9%AB%98%E4%B8%80%EF%BC%88%E4%B8%8B%EF%BC%89%E6%9C%9F%E6%9C%AB%E5%8C%96%E5%AD%A6%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
+        "url": "https://cdn.gaokzx.com/17212896620222024%E5%8C%97%E4%BA%AC%E7%89%9B%E6%A0%8F%E5%B1%B1%E4%B8%80%E4%B8%AD%E9%AB%98%E4%B8%80%EF%BC%88%E4%B8%8B%EF%BC%89%E6%9C%9F%E6%9C%AB%E5%8C%96%E5%AD%A6%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf"
+      }
+    },
+    {
+      "id": "mock-2024-tongzhou-math-g2down",
+      "title": "北京市通州区2023-2024学年第二学期高二年级期末质量检测数学试卷",
+      "year": 2024,
+      "province": "北京市通州区",
+      "subject": "数学",
+      "grade": "高二",
+      "duration": 120,
+      "totalScore": 150,
+      "questionCount": 12,
+      "structure": {
+        "objective": 4,
+        "subjective": 8
+      },
+      "structuredFile": "2024-tongzhou-math-g2down.json",
+      "note": "北京高考在线（gaokzx）合刊PDF（参考答案及评分标准）+公开试题PDF逐题核对官方答案并独立复算，选择题官方答案DCABADBBCC。原卷21题入库12题，选必三条件概率/全概率/二项/正态/独立性为主。跳过9题并明示：第2、3、4、6、9、10、11、14、15题试题PDF为双栏扫描、公式文本乱序，题干细节无法确证转述，按准确度闸门跳过（官方答案分别为C、A、B、D、C、C、见答案卷、见答案卷、①②④）；第18题直方图各组频率、第20、21题函数式按官方答案转述并在题干明示。满分150分、时长120分钟为原卷标注。",
+      "credibility": "公开转载",
+      "examType": "mock",
+      "paperFile": {
+        "filename": "北京市通州区2023-2024学年第二学期高二年级期末质量检测数学试卷（北京高考在线）",
+        "sourceName": "北京高考在线",
+        "sourceUrl": "https://cdn.gaokzx.com/17211176239582024北京通州高二（下）期末数学试题及答案.pdf",
+        "url": "https://cdn.gaokzx.com/17211176239582024北京通州高二（下）期末数学试题及答案.pdf"
+      },
+      "answerFile": {
+        "filename": "北京市通州区2023-2024学年第二学期高二年级期末质量检测数学试卷（北京高考在线）",
+        "sourceName": "北京高考在线",
+        "sourceUrl": "https://cdn.gaokzx.com/17211176239582024北京通州高二（下）期末数学试题及答案.pdf",
+        "url": "https://cdn.gaokzx.com/17211176239582024北京通州高二（下）期末数学试题及答案.pdf"
+      }
+    },
+    {
+      "id": "mock-2023-haidian-english-g2up",
+      "title": "北京市海淀区2022-2023学年高二上学期期末练习英语试题",
+      "year": 2023,
+      "province": "北京市海淀区",
+      "subject": "英语",
+      "grade": "高二",
+      "duration": 90,
+      "totalScore": 100,
+      "questionCount": 25,
+      "structure": {
+        "objective": 15,
+        "subjective": 10
+      },
+      "structuredFile": "2023-haidian-english-g2up.json",
+      "note": "book118公开试下载解析版（前半卷）逐题核对官方答案并独立复算，仅前半卷25题部分入库并明示：完形填空10题+语法填空10题+阅读理解5题（A篇3题+B篇2题），补词汇与语法板块；试下载部分以外题目未入库。第25题D选项在试下载文本中截断、无法确证，按准确度闸门跳过并明示。满分与时长原卷未刊，按100分/90分钟推定。",
+      "credibility": "公开转载",
+      "examType": "mock",
+      "paperFile": {
+        "filename": "北京市海淀区2022-2023学年高二上学期期末练习英语试题（book118）",
+        "sourceName": "book118",
+        "sourceUrl": "https://max.book118.com/try_down/977046053114006151.pdf",
+        "url": "https://max.book118.com/try_down/977046053114006151.pdf"
+      },
+      "answerFile": {
+        "filename": "北京市海淀区2022-2023学年高二上学期期末练习英语试题（book118）",
+        "sourceName": "book118",
+        "sourceUrl": "https://max.book118.com/try_down/977046053114006151.pdf",
+        "url": "https://max.book118.com/try_down/977046053114006151.pdf"
+      }
+    },
+    {
+      "id": "mock-2021-xicheng-english-g2up",
+      "title": "北京市西城区2020-2021学年上学期高二年级期末考试英语试卷",
+      "year": 2021,
+      "province": "北京市西城区",
+      "subject": "英语",
+      "grade": "高二",
+      "duration": 120,
+      "totalScore": 140,
+      "questionCount": 72,
+      "structure": {
+        "objective": 40,
+        "subjective": 32
+      },
+      "structuredFile": "2021-xicheng-english-g2up.json",
+      "note": "我爱学习公开全文页（含参考答案、范文与听力录音材料）逐题核对官方答案并独立复算，全卷72题全部入库：听力15题（有录音稿、无音频，按库内口径依录音稿核定并注明）、完形填空15题、阅读理解15题、选词填空7题、语法填空10题、完成句子5题、阅读表达4题、书面表达1题。满分140分、时长120分钟为原卷标注。第40题官方答案A（C亦为文中细节），按官方答案入库并在解析明示。",
+      "credibility": "公开转载",
+      "examType": "mock",
+      "paperFile": {
+        "filename": "北京市西城区2020-2021学年上学期高二年级期末考试英语试卷（我爱学习）",
+        "sourceName": "我爱学习",
+        "sourceUrl": "https://www.woilearn.com/english/2021/13969/",
+        "url": null
+      },
+      "answerFile": {
+        "filename": "北京市西城区2020-2021学年上学期高二年级期末考试英语试卷（我爱学习）",
+        "sourceName": "我爱学习",
+        "sourceUrl": "https://www.woilearn.com/english/2021/13969/",
+        "url": null
+      }
     }
   ],
   "perSubject": {
     "数学": {
-      "papers": 45,
-      "structured": 795
+      "papers": 46,
+      "structured": 807
     },
     "物理": {
       "papers": 33,
       "structured": 585
     },
     "生物": {
-      "papers": 43,
-      "structured": 805
+      "papers": 45,
+      "structured": 848
     },
     "英语": {
-      "papers": 24,
-      "structured": 1131
+      "papers": 26,
+      "structured": 1228
     },
     "化学": {
-      "papers": 39,
-      "structured": 680
+      "papers": 40,
+      "structured": 704
     }
   },
   "scope": "2022-2026年全国各地高中模拟试卷，5科（数英物化生），高一至高三",
   "targetPerSubject": 5000,
   "totals": {
-    "papers": 184,
-    "structuredPapers": 177,
-    "structuredQuestions": 3996,
-    "searchIndexEntries": 180,
-    "directPdfUrls": 104
+    "papers": 190,
+    "structuredPapers": 183,
+    "structuredQuestions": 4172,
+    "searchIndexEntries": 186,
+    "directPdfUrls": 107
   },
   "updatedAt": "2026-12-12",
-  "version": 41
+  "version": 42
 }
