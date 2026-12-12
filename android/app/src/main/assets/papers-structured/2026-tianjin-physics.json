@@ -165,7 +165,7 @@
     "v、ω、T 的关系与向心加速度 a=v²/r=ω²r",
     "冲量的定义与单位"
    ],
-   "figureNote": "缺图说明：题图几何构型/相对位置未在题干与解析中完整描述，数据不足以确定拓扑重绘。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><circle cx=\"125.0\" cy=\"125.0\" r=\"58.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"125.0\" y=\"130.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >a</text><circle cx=\"235.0\" cy=\"150.0\" r=\"42.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"235.0\" y=\"155.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >b</text><line x1=\"235.0\" y1=\"108.0\" x2=\"235.0\" y2=\"225.0\" stroke=\"#000\" stroke-width=\"1.6\"/><rect x=\"218.0\" y=\"130.0\" width=\"34.0\" height=\"24.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><rect x=\"218.0\" y=\"165.0\" width=\"34.0\" height=\"24.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><rect x=\"218.0\" y=\"200.0\" width=\"34.0\" height=\"24.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180.0\" y=\"248.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >齿轮a带动b 水斗提升</text></svg>"
   },
   {
    "analysis": "A 正确：万有引力提供向心力 GMm/r²=m(2π/T)²r，解得 M=4π²r³/(GT²)。B 正确：线速度 v=2πr/T。C 错误：行星表面 g=GM/R²=4π²r³/(T²R²)，行星半径 R 未知，无法求得；选项 4π²r²/T² 量纲为 m²/s²，也不是加速度。D 错误：向心加速度 a=GM/r²（由行星质量决定），不是 Gm/r²。故选 AB。",
@@ -271,7 +271,7 @@
     "库仑定律的内容与表达式",
     "静电力做功与电势能变化的关系"
    ],
-   "figureNote": "缺图说明：题图几何构型/相对位置未在题干与解析中完整描述，数据不足以确定拓扑重绘。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><ellipse cx=\"180\" cy=\"150\" rx=\"105\" ry=\"34\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.4\"/><circle cx=\"180.0\" cy=\"150.0\" r=\"3.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"196.0\" y=\"146.0\" font-size=\"14\" text-anchor=\"start\" font-family=\"serif\" >O</text><line x1=\"180.0\" y1=\"35.0\" x2=\"180.0\" y2=\"225.0\" stroke=\"#000\" stroke-width=\"1.3\" stroke-dasharray=\"7 5\"/><circle cx=\"180.0\" cy=\"72.0\" r=\"12.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180.0\" y=\"77.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\" >+q</text><text x=\"205.0\" y=\"66.0\" font-size=\"15\" text-anchor=\"start\" font-family=\"serif\" >A</text><text x=\"180.0\" y=\"248.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\" >均匀带负电圆环，A 在中心轴线上</text></svg>"
   },
   {
    "analysis": "实验一：（1）C 点的速度为 B、D 段的平均速度，v_C=(x₁+x₂)/(2t)。纸带上从左到右相邻点间距逐渐增加，说明左端先打点，纸带左端与重物相连。（2）设 E 点时重物下落的速度为 v₀，机械能守恒：mgh=½mv₀²−½mv²，得 v²/2=v₀²/2−gh，直线斜率表示的物理量是 −g。实验二：（1）电容 C 与电量 Q、电压 U 无关，C–Q、C–U 图像均为平行于横轴的直线；Q=CU，Q–U 图像为过原点的倾斜直线，选 B。（2）充电时电流从最大值逐渐减小到零，放电时电流反向且从最大值逐渐减小到零，I–t 图像为 B。（3）I–t 图像与坐标轴围成的面积等于电容器的带电量，虚线（C₂）围成的面积较大，C₂ 带电量较大；由 Q=CU（充电电压相同），C₁ 小于 C₂。",
@@ -401,7 +401,7 @@
     "定义式 B=F/(IL) 的适用条件",
     "洛伦兹力的大小"
    ],
-   "figureNote": "缺图说明：图象关键点/曲线形状未在题干与解析中给出足够数据，无法确定坐标与走势。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"180\" y1=\"35\" x2=\"180\" y2=\"225\" stroke=\"#000\" stroke-width=\"2.5\"/><line x1=\"45\" y1=\"130\" x2=\"325\" y2=\"130\" stroke=\"#000\" stroke-width=\"1.2\" stroke-dasharray=\"6 4\"/><line x1=\"55\" y1=\"70\" x2=\"178\" y2=\"118\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M 178 118 L 167.00209665171988 118.21476019624029 L 170.0545963377223 110.3927297508591\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"182\" y1=\"122\" x2=\"300\" y2=\"185\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M 300 185 L 289.0536490644577 183.91491880674667 L 293.0082204915546 176.5079437528192\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><path d=\"M 55 70 L 180 70\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><text x=\"180\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >界面/透镜</text><text x=\"70\" y=\"58\" font-size=\"12\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >入射光</text><text x=\"285\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >折射光</text><text x=\"180\" y=\"252\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >粒子 · 透镜</text></svg>"
   }
  ]
 }

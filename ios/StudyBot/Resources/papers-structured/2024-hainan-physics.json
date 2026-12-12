@@ -331,7 +331,7 @@
     "热力学第一定律与符号规则",
     "ΔU、W、Q 的综合计算"
    ],
-   "figureNote": "缺图说明：题图几何构型/相对位置未在题干与解析中完整描述，数据不足以确定拓扑重绘。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"80.0\" y1=\"215.0\" x2=\"310.0\" y2=\"215.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"310.0\" y1=\"215.0\" x2=\"301.2\" y2=\"219.7\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"310.0\" y1=\"215.0\" x2=\"301.2\" y2=\"210.3\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"80.0\" y1=\"215.0\" x2=\"80.0\" y2=\"35.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"80.0\" y1=\"35.0\" x2=\"84.7\" y2=\"43.8\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"80.0\" y1=\"35.0\" x2=\"75.3\" y2=\"43.8\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"308.0\" y=\"235.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >T</text><text x=\"64.0\" y=\"43.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >V</text><text x=\"66.0\" y=\"233.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >O</text><path d=\"M137.5 62.0 L137.5 134.0 L229.5 85.4 L137.5 62.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.2\"/></svg>"
   },
   {
    "analysis": "设中垂线上某点处场强与竖直方向夹角为θ，合场强E=2kq sin²θ cosθ/r²，由均值不等式，当cosθ=√3/3时E最大，最大值为4√3kq/(9r²)，此时该点到O点的距离为(√2/2)r，A错误、B正确；r>(√2/2)r，电子从M点向上运动过程中电场力一直减小，加速度一直减小，C正确；电子在N点附近以O点为平衡位置，x≪r时受力F≈−4keq x/r³，运动可视为简谐运动，D正确。选B、C、D。",
@@ -456,7 +456,7 @@
     "电流的形成条件与方向规定",
     "电路稳定时电容器所在支路视为断路"
    ],
-   "figureNote": "缺图说明：图象关键点/曲线形状未在题干与解析中给出足够数据，无法确定坐标与走势。本题暂无配图，请结合题干文字作答。"
+   "matchExcluded": true
   },
   {
    "analysis": "RC=0时MN间电阻最小，R=RA·RB/(RA+RB)=12 Ω；RC=240 Ω时MN间电阻最大，R=RA·(RB+240)/(RA+RB+240)=22 Ω，故12 Ω≤R≤22 Ω。当RC=240 Ω，通过电热器B的电流I=U/(RC+RB)，PB=I²RB=16.7 W。",

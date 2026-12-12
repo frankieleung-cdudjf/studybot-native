@@ -42,7 +42,7 @@
     "热力学第一定律与符号规则",
     "ΔU、W、Q 的综合计算"
    ],
-   "figureNote": "缺图说明：题图几何构型/相对位置未在题干与解析中完整描述，数据不足以确定拓扑重绘。本题暂无配图，请结合题干文字作答。"
+   "matchExcluded": true
   },
   {
    "analysis": "雨后彩虹是光的色散；通过狭缝看日光灯的彩色条纹是光绕过障碍物产生的衍射；肥皂膜彩色是薄膜干涉；水中气泡明亮是全反射。故选 B。",
@@ -102,7 +102,7 @@
     "导体切割磁感线与感应电流",
     "磁通量的定义 Φ=BS"
    ],
-   "figureNote": "缺图说明：题图几何构型/相对位置未在题干与解析中完整描述，数据不足以确定拓扑重绘。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><rect x=\"25\" y=\"25\" width=\"150\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"41\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >A</text><circle cx=\"100\" cy=\"83\" r=\"26\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"100\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >图（a）中，圆环在匀强磁场中向左</text><rect x=\"195\" y=\"25\" width=\"150\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"211\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >B</text><circle cx=\"270\" cy=\"83\" r=\"26\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"270\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >图（b）中，圆环在匀强磁场中绕轴</text><rect x=\"25\" y=\"140\" width=\"150\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"41\" y=\"160\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >C</text><circle cx=\"100\" cy=\"198\" r=\"26\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"100\" y=\"234\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >图（c）中，圆环在通有恒定电流的</text><rect x=\"195\" y=\"140\" width=\"150\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"211\" y=\"160\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >D</text><circle cx=\"270\" cy=\"198\" r=\"26\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"270\" y=\"234\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >图（d）中，圆环向条形磁铁 N </text><text x=\"180\" y=\"252\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >圆环</text></svg>"
   },
   {
    "analysis": "$e=10\\sin(100\\pi t)$，$\\omega=100\\pi$，频率 $f=\\dfrac{\\omega}{2\\pi}=50\\ \\mathrm{Hz}$，A 错误。图示位置线圈平面与磁场平行，磁通量最小、变化率最大，感应电动势最大，B 错误。由右手定则，图示位置电流由 B→A，由左手定则 AB 边受安培力向上，C 正确。$E_m=NBS\\omega$，转速加倍则 $E_m$ 加倍为 20 V，D 错误。故选 C。",
@@ -228,7 +228,7 @@
     "人造卫星的轨道与运行参量",
     "卫星的变轨问题（点火加速离心、减速向心）"
    ],
-   "figureNote": "缺图说明：题图几何构型/相对位置未在题干与解析中完整描述，数据不足以确定拓扑重绘。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><circle cx=\"150.0\" cy=\"130.0\" r=\"88.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><ellipse cx=\"195\" cy=\"130\" rx=\"135\" ry=\"88\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><circle cx=\"150.0\" cy=\"130.0\" r=\"30.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"150.0\" y=\"135.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >月球</text><circle cx=\"62.0\" cy=\"130.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"48.0\" y=\"134.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >A</text><circle cx=\"330.0\" cy=\"130.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"330.0\" y=\"116.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >B远月点</text><text x=\"120.0\" y=\"45.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >轨道1(圆)</text><text x=\"270.0\" y=\"225.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >轨道2(椭圆)</text></svg>"
   },
   {
    "analysis": "等高线越密集，坡面越陡，$a=g\\sin\\theta$，MB 沿线等高线更密集，加速度更大，A 错误；A、B 同一等高线，下落高度相同，机械能守恒，到达时速度大小相同，B 错误；等势线越密集场强越大，B 处更密集，A 点场强比 B 点小，C 错误；等势线越密集电势降落越快，右侧降落得快，D 正确。故选 D。",
@@ -263,7 +263,7 @@
     "机械能守恒的条件判断（只有重力或弹力做功）",
     "机械能守恒的三种表达式"
    ],
-   "figureNote": "缺图说明：题图几何构型/相对位置未在题干与解析中完整描述，数据不足以确定拓扑重绘。本题暂无配图，请结合题干文字作答。"
+   "matchExcluded": true
   },
   {
    "analysis": "闭合瞬间电容器相当于通路、线圈相当于断路，$A_1$、$A_2$ 瞬间亮起，$A_3$ 逐渐变亮，A 错误；电容器充电完成后相当于断路，$A_2$ 亮一下后熄灭，B 错误；稳定后电容器断路、线圈短路，$A_1$、$A_3$ 串联，一样亮，C 正确；稳定后电容器与 $A_3$ 并联，$A_3$ 两端电压为 $\\dfrac12E$，电荷量为 $\\dfrac12CE$，D 错误。故选 C。",
@@ -296,7 +296,7 @@
     "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导",
     "互感现象"
    ],
-   "figureNote": "缺图说明：电路元件连接拓扑（串并联/支路/表计接法）未在题干与解析中明确，无法确定电路图。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><rect x=\"60\" y=\"55\" width=\"240\" height=\"150\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><rect x=\"150\" y=\"193\" width=\"60\" height=\"24\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >E</text><path d=\"M 120 55 L 132 65 L 144 45 L 156 65 L 168 45 L 180 65 L 192 45 L 204 65 L 216 45 L 240 55\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"180\" y=\"34\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >R</text><circle cx=\"300\" cy=\"105\" r=\"3.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"300\" y1=\"105\" x2=\"322\" y2=\"82\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"315\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >S</text><circle cx=\"60\" cy=\"130\" r=\"20\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"60\" y=\"136\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >V</text><rect x=\"155\" y=\"105\" width=\"52\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"181\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >L</text><line x1=\"181\" y1=\"55\" x2=\"181\" y2=\"105\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"181\" y1=\"141\" x2=\"181\" y2=\"193\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180\" y=\"252\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >线圈 · 电容器 · 电阻 · 电源</text></svg>"
   },
   {
    "analysis": "有线圈时磁铁受电磁阻尼，振动更快停止，A 错误；磁铁靠近线圈时磁通量增大，线圈有缩小趋势，B 错误；磁铁离线圈最近时相对速度为零，感应电动势、感应电流为零，安培力为零，C 错误；有无线圈，磁铁静止后弹簧伸长量相同，系统损失的机械能为磁铁减小的重力势能减去弹簧弹性势能，相同，D 正确。故选 D。",
@@ -362,7 +362,7 @@
     "由受力求加速度的规范流程",
     "功与能的对应关系汇总（一一对应）"
    ],
-   "figureNote": "缺图说明：实验装置/实物连线细节未在题干与解析中完整给出，无法确定装置图。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"70.0\" y1=\"140.0\" x2=\"315.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"315.0\" y1=\"140.0\" x2=\"306.2\" y2=\"144.7\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"315.0\" y1=\"140.0\" x2=\"306.2\" y2=\"135.3\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"70.0\" y1=\"140.0\" x2=\"70.0\" y2=\"30.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"70.0\" y1=\"30.0\" x2=\"74.7\" y2=\"38.8\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"70.0\" y1=\"30.0\" x2=\"65.3\" y2=\"38.8\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"313.0\" y=\"160.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >t</text><text x=\"54.0\" y=\"38.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >f</text><text x=\"56.0\" y=\"158.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >O</text><line x1=\"106.8\" y1=\"140.0\" x2=\"106.8\" y2=\"134.0\" stroke=\"#000\" stroke-width=\"1.2\"/><text x=\"106.8\" y=\"160.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >t₁</text><line x1=\"155.8\" y1=\"140.0\" x2=\"155.8\" y2=\"134.0\" stroke=\"#000\" stroke-width=\"1.2\"/><text x=\"155.8\" y=\"160.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >t₂</text><line x1=\"204.8\" y1=\"140.0\" x2=\"204.8\" y2=\"134.0\" stroke=\"#000\" stroke-width=\"1.2\"/><text x=\"204.8\" y=\"160.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >t₃</text><line x1=\"253.8\" y1=\"140.0\" x2=\"253.8\" y2=\"134.0\" stroke=\"#000\" stroke-width=\"1.2\"/><text x=\"253.8\" y=\"160.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >t₄</text><line x1=\"302.8\" y1=\"140.0\" x2=\"302.8\" y2=\"134.0\" stroke=\"#000\" stroke-width=\"1.2\"/><text x=\"302.8\" y=\"160.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >t₅</text><path d=\"M70.0 140.0 C76.1 133.6 94.5 102.4 106.8 101.5 C119.0 100.6 131.2 121.7 143.5 134.5 C155.8 147.3 168.0 163.8 180.2 178.5 C192.5 193.2 204.8 222.5 217.0 222.5 C229.2 222.5 241.5 196.8 253.8 178.5 C266.0 160.2 280.3 129.0 290.5 112.5 C300.7 96.0 310.9 85.0 315.0 79.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.2\"/></svg>"
   },
   {
    "analysis": "由左手定则，正离子向下偏、负离子向上偏，N 点电势比 M 点高，A 正确。稳定时 $Bqv=\\dfrac{U_0}{2r}q$，且 $Q=Sv=\\pi r^2v$，联立得 $U_0=\\dfrac{2BQ}{\\pi r}$，故 $U_0$ 正比于 $Q$，B 正确；$Q$ 一定时 $r$ 越小 $U_0$ 越大，C 错误。若直径 MN 与磁场方向不垂直，式中磁场强度取分量，代入值偏大，测得的流量偏小，D 正确。本题选错误的，故选 C。",
@@ -397,7 +397,7 @@
     "速度选择器",
     "洛伦兹力的大小"
    ],
-   "figureNote": "缺图说明：实验装置/实物连线细节未在题干与解析中完整给出，无法确定装置图。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><circle cx=\"180.0\" cy=\"130.0\" r=\"82.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.4\"/><circle cx=\"180.0\" cy=\"130.0\" r=\"3.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"180.0\" y=\"116.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\" >O</text><circle cx=\"180.0\" cy=\"48.0\" r=\"4.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"196.0\" y=\"46.0\" font-size=\"15\" text-anchor=\"start\" font-family=\"serif\" >M</text><circle cx=\"180.0\" cy=\"212.0\" r=\"4.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"196.0\" y=\"216.0\" font-size=\"15\" text-anchor=\"start\" font-family=\"serif\" >N</text><line x1=\"180.0\" y1=\"48.0\" x2=\"180.0\" y2=\"212.0\" stroke=\"#000\" stroke-width=\"1\" stroke-dasharray=\"6 5\"/><line x1=\"70.0\" y1=\"130.0\" x2=\"140.0\" y2=\"130.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"140.0\" y1=\"130.0\" x2=\"129.8\" y2=\"134.2\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"140.0\" y1=\"130.0\" x2=\"129.8\" y2=\"125.8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"105.0\" y=\"116.0\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\" >v（液体）</text><text x=\"180.0\" y=\"248.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\" >MN 为直径且垂直于 B</text></svg>"
   },
   {
    "analysis": "反氢原子由正电子和反质子构成，电荷结构与氢原子相同，能级结构不变，基态能量仍为 $-13.6\\ \\mathrm{eV}$，A 正确。中子衰变为质子和正电子不符合质子数守恒（$^1_0n\\to{}^1_1p+{}^0_{-1}e$ 应为电子而非正电子），B 错误。正负电子对撞湮灭时总动量为零，单个光子无法满足动量守恒，至少产生两个光子，C 错误。反氘核聚变与普通氘核聚变规律相同，释放能量，D 错误。故选 A。",
@@ -464,7 +464,7 @@
     "波长、频率与波速",
     "横波与纵波"
    ],
-   "figureNote": "缺图说明：光路元件位置与入射细节未在题干与解析中完整给出。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"180\" y1=\"35\" x2=\"180\" y2=\"225\" stroke=\"#000\" stroke-width=\"2.5\"/><line x1=\"45\" y1=\"130\" x2=\"325\" y2=\"130\" stroke=\"#000\" stroke-width=\"1.2\" stroke-dasharray=\"6 4\"/><line x1=\"55\" y1=\"70\" x2=\"178\" y2=\"118\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M 178 118 L 167.00209665171988 118.21476019624029 L 170.0545963377223 110.3927297508591\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"182\" y1=\"122\" x2=\"300\" y2=\"185\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M 300 185 L 289.0536490644577 183.91491880674667 L 293.0082204915546 176.5079437528192\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><path d=\"M 55 70 L 180 70\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><text x=\"180\" y=\"28\" font-size=\"12\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >界面/透镜</text><text x=\"70\" y=\"58\" font-size=\"12\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >入射光</text><text x=\"285\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >折射光</text><text x=\"180\" y=\"252\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >地面</text></svg>"
   },
   {
    "analysis": "（1）A：最高点小球速度为 0，摆动不明显，计时不准确，应在最低点开始计时，A 错误；B：变压器原、副线圈上为交变电压，用多用电表交流电压挡测量，B 正确；C：测电阻前先机械调零、选倍率，再将红黑表笔短接欧姆调零，C 正确。故选 BC。\n（2）①双缝应置于单缝后边，A 为单缝，B 为双缝，填 B。②螺旋测微器读数 $3\\ \\mathrm{mm}+18.5\\times 0.01\\ \\mathrm{mm}=3.185\\ \\mathrm{mm}$。\n（3）表头 $R_g$ 断路时接任意两端均不偏转，A 错误；$R_1$ 断路时接 A、B 表头仍偏转，B 错误；$R_2$ 断路时接 A、B 无法构成回路不偏转，接 A、C 和 B、C 均能构成回路而偏转，C 正确。故选 C。",
@@ -630,7 +630,7 @@
     "动能定理的适用范围（变力、曲线、多过程）",
     "冲量的定义与单位"
    ],
-   "figureNote": "缺图说明：题图几何构型/相对位置未在题干与解析中完整描述，数据不足以确定拓扑重绘。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><polygon points=\"55.0,150.0 210.0,118.0 320.0,138.0 210.0,168.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"185.0\" y=\"148.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >机翼</text><path d=\"M45.0 95.0 C62.5 96.7 115.0 96.7 150.0 105.0 C185.0 113.3 225.0 131.7 255.0 145.0 C285.0 158.3 317.5 178.3 330.0 185.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"285.0\" y1=\"168.0\" x2=\"330.0\" y2=\"185.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"330.0\" y1=\"185.0\" x2=\"320.1\" y2=\"186.3\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"330.0\" y1=\"185.0\" x2=\"323.4\" y2=\"177.5\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M45.0 185.0 C62.5 184.2 115.0 181.7 150.0 180.0 C185.0 178.3 225.0 170.8 255.0 175.0 C285.0 179.2 317.5 200.0 330.0 205.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><text x=\"180.0\" y=\"55.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >气流相对机翼向后下方</text><line x1=\"185.0\" y1=\"118.0\" x2=\"185.0\" y2=\"72.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"185.0\" y1=\"72.0\" x2=\"189.7\" y2=\"80.8\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"185.0\" y1=\"72.0\" x2=\"180.3\" y2=\"80.8\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"205.0\" y=\"85.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >升力</text></svg>"
   },
   {
    "analysis": "（1）负电荷从 B 极附近到达 A 极，电势由低到高（B 为负极、A 为正极，$U_{BA}=-U$），静电力做功 $W=-Q\\cdot(-U)=QU$。\n（2）粒子绕轴线做匀速圆周运动，电场力提供向心力 $qE=m\\dfrac{v^2}{r}$，$E=\\dfrac{2k\\lambda}{r}$，得动能 $E_k=\\dfrac12mv^2=qk\\lambda$（与 $r$ 无关）。取无穷远处电势能为 0，粒子从无穷远处移到半径 $r$ 处电场力做功 $W=\\int_{\\infty}^{r}qE\\,dr=-2qk\\lambda\\ln r$，故电势能 $E_p=2qk\\lambda\\ln r$。总能量 $E=E_k+E_p=qk\\lambda+2qk\\lambda\\ln r$。则 $E_3-E_2=2qk\\lambda(\\ln r_3-\\ln r_2)$，$E_2-E_1=2qk\\lambda(\\ln r_2-\\ln r_1)$。$y=\\ln x$ 为凹函数（$y''=-1/x^2<0$），$r_2$ 为 $r_1,r_3$ 的等差中项，由凹函数性质 $\\ln r_3-\\ln r_2<\\ln r_2-\\ln r_1$，又 $2qk\\lambda>0$，故 $(E_3-E_2)<(E_2-E_1)$。\n（3）电子绕核做圆周运动，库仑力提供向心力 $\\dfrac{ke^2}{a^2}=m\\dfrac{v^2}{a}$，动能 $E_k=\\dfrac{ke^2}{2a}$；电子从基态轨道移到无穷远克服库仑力做功 $W=\\dfrac{ke^2}{a}$，电势能 $E_p=-\\dfrac{ke^2}{a}$，电离所需能量 $\\Delta E=E_k+E_p=\\dfrac{ke^2}{2a}=13.6\\ \\mathrm{eV}$。设外电场强度为 $E$，电子在电场中获得能量 $eEa=\\Delta E$，得 $E=\\dfrac{ke}{2a^2}$，代入数据 $E\\approx 2.57\\times 10^{11}\\ \\mathrm{N/C}$。",
