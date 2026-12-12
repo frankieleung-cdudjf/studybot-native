@@ -1,0 +1,175 @@
+{
+ "answerNote": "公开网页全文（DOC985高中物理必修第三册习题课闭合电路欧姆定律的应用，含答案解析）取第1-5题，参考答案逐题独立复算双验一致入库（补第十二章32/272最缺章）；原图未随文本，电路拓扑与图线读数据解析还原并在题干注明、补绘SVG（坐标轴/刻度/字母齐全）；跳过明示：第6题多用电表题干在预览中截断不编造；总分30、时长30分钟为专项推定明示。 来源：https://www.doc985.com/doc/89298.html",
+ "paper": {
+  "duration": 30,
+  "id": "mock-2024-closed-circuit-ohm-physics",
+  "province": "全国（专项练习）",
+  "subject": "物理",
+  "totalScore": 30,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "中值电阻等于欧姆表内阻。电动势不变时甲满偏电流加倍，内阻变为原来的一半，中值电阻为 50 Ω；乙满偏电流不变，内阻不变，中值电阻仍为 100 Ω。选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导",
+    "内阻的概念与电源的串联模型"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"60\" y=\"60\" width=\"120\" height=\"90\" fill=\"none\"/><line x1=\"60\" y1=\"105\" x2=\"30\" y2=\"105\"/><line x1=\"180\" y1=\"105\" x2=\"250\" y2=\"105\"/><text x=\"78\" y=\"92\" font-size=\"13\" fill=\"#222\" stroke=\"none\">欧姆表</text><text x=\"70\" y=\"125\" font-size=\"13\" fill=\"#222\" stroke=\"none\">中值 100 Ω</text><text x=\"235\" y=\"98\" font-size=\"13\" fill=\"#222\" stroke=\"none\">表笔</text><text x=\"40\" y=\"80\" font-size=\"13\" fill=\"#222\" stroke=\"none\">表头</text></svg>",
+   "id": "MOCK-2024-CLOSED-CIRCUIT-OHM-PHYSICS-01",
+   "no": 1,
+   "options": [
+    "A. 100 Ω，100 Ω",
+    "B. 200 Ω，100 Ω",
+    "C. 50 Ω，100 Ω",
+    "D. 100 Ω，200 Ω"
+   ],
+   "paperId": "mock-2024-closed-circuit-ohm-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "闭合电路欧姆定律的应用习题课（公开网页全文）第1题",
+   "stem": "如图，欧姆表刻度盘的中值电阻为 100 Ω（原图数据据解析还原）。现因表头损坏，换用一个新表头。甲表头满偏电流为原来表头的 2 倍，内阻与原表头相同；乙表头满偏电流与原表头相同，内阻为原表头的 2 倍，则换用甲表头和换用乙表头后刻度盘的中值电阻分别为（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "欧姆表",
+    "中值电阻",
+    "闭合电路欧姆定律",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "P 向右移动阻值增大，总电阻增大，干路电流减小、路端电压增大，电流表示数变小、电压表示数变大，C、D 错。L1 在干路，电流减小变暗；并联部分电压增大，L3 变亮；流过 L2 的电流减小，L2 变暗。选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "路端电压 U=E−Ir 与外电阻的函数关系",
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"40\" y1=\"180\" x2=\"300\" y2=\"180\"/><line x1=\"40\" y1=\"180\" x2=\"40\" y2=\"60\"/><line x1=\"40\" y1=\"60\" x2=\"110\" y2=\"60\"/><circle cx=\"130\" cy=\"60\" r=\"16\"/><text x=\"124\" y=\"65\" font-size=\"13\" fill=\"#222\" stroke=\"none\">L1</text><line x1=\"146\" y1=\"60\" x2=\"200\" y2=\"60\"/><line x1=\"200\" y1=\"60\" x2=\"200\" y2=\"110\"/><circle cx=\"200\" cy=\"128\" r=\"16\"/><text x=\"214\" y=\"132\" font-size=\"13\" fill=\"#222\" stroke=\"none\">L3</text><line x1=\"200\" y1=\"144\" x2=\"200\" y2=\"180\"/><line x1=\"200\" y1=\"60\" x2=\"270\" y2=\"60\"/><line x1=\"270\" y1=\"60\" x2=\"270\" y2=\"95\"/><circle cx=\"270\" cy=\"112\" r=\"14\"/><text x=\"286\" y=\"116\" font-size=\"13\" fill=\"#222\" stroke=\"none\">L2</text><rect x=\"258\" y=\"128\" width=\"24\" height=\"34\" fill=\"none\"/><text x=\"240\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">R 滑片P</text><line x1=\"270\" y1=\"162\" x2=\"270\" y2=\"180\"/><text x=\"30\" y=\"205\" font-size=\"13\" fill=\"#222\" stroke=\"none\">E、r</text><text x=\"150\" y=\"45\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A 表测干路，V 表测路端电压</text></svg>",
+   "id": "MOCK-2024-CLOSED-CIRCUIT-OHM-PHYSICS-02",
+   "no": 2,
+   "options": [
+    "A. L1 变亮，L2 变暗，L3 变暗",
+    "B. L1 变暗，L2 变暗，L3 变亮",
+    "C. 电流表 A 的示数变大，电压表 V 的示数变小",
+    "D. 电流表 A 的示数变小，电压表 V 的示数变小"
+   ],
+   "paperId": "mock-2024-closed-circuit-ohm-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "闭合电路欧姆定律的应用习题课（公开网页全文）第2题",
+   "stem": "如图，电源电动势为 E、内阻为 r，电流表、电压表均为理想电表（电流表测干路电流，电压表测路端电压；电路拓扑据解析还原补绘：L1 在干路，L3 与“L2 和滑动变阻器串联支路”并联），当开关闭合后，三个小灯泡均能正常发光，当滑动变阻器的触头 P 向右移动时，关于灯泡的亮度和电表示数变化情况，下列说法正确的是（小灯泡不会烧坏）（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "动态电路",
+    "路端电压",
+    "灯泡亮度",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "由图像得电阻 R=U/I=1 Ω，电源电动势 E=3 V、内阻 r=0.5 Ω。交点处 I=2 A、U=2 V，电阻功率 P=IU=4 W，效率 η=U/E=2/3≈66.7%。选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "电源的 U-I 图像",
+    "电源与定值电阻两图线交点的含义",
+    "电源效率 η=P出/P总=R/(R+r) 及其随 R 的变化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"50\" y1=\"200\" x2=\"300\" y2=\"200\"/><line x1=\"50\" y1=\"200\" x2=\"50\" y2=\"30\"/><text x=\"302\" y=\"204\" font-size=\"13\" fill=\"#222\" stroke=\"none\">I/A</text><text x=\"36\" y=\"26\" font-size=\"13\" fill=\"#222\" stroke=\"none\">U/V</text><line x1=\"50\" y1=\"65\" x2=\"290\" y2=\"200\"/><line x1=\"50\" y1=\"200\" x2=\"215\" y2=\"65\"/><circle cx=\"170\" cy=\"132\" r=\"3\"/><text x=\"58\" y=\"58\" font-size=\"13\" fill=\"#222\" stroke=\"none\">Ⅰ 电源 U=E−Ir</text><text x=\"200\" y=\"58\" font-size=\"13\" fill=\"#222\" stroke=\"none\">Ⅱ 电阻</text><text x=\"176\" y=\"128\" font-size=\"13\" fill=\"#222\" stroke=\"none\">(2,2)</text><line x1=\"170\" y1=\"132\" x2=\"170\" y2=\"200\" stroke-dasharray=\"5 4\"/><line x1=\"50\" y1=\"132\" x2=\"170\" y2=\"132\" stroke-dasharray=\"5 4\"/><text x=\"162\" y=\"216\" font-size=\"13\" fill=\"#222\" stroke=\"none\">2</text><text x=\"34\" y=\"136\" font-size=\"13\" fill=\"#222\" stroke=\"none\">2</text><text x=\"34\" y=\"69\" font-size=\"13\" fill=\"#222\" stroke=\"none\">3</text></svg>",
+   "id": "MOCK-2024-CLOSED-CIRCUIT-OHM-PHYSICS-03",
+   "no": 3,
+   "options": [
+    "A. 4 W 和 33.3%",
+    "B. 2 W 和 66.7%",
+    "C. 2 W 和 33.3%",
+    "D. 4 W 和 66.7%"
+   ],
+   "paperId": "mock-2024-closed-circuit-ohm-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "闭合电路欧姆定律的应用习题课（公开网页全文）第3题",
+   "stem": "如图，U-I 图像中，Ⅰ 是电源的路端电压随电流变化的图线，Ⅱ 是某电阻两端的电压随电流变化的图线（交点 (2 A,2 V)、电源图线纵截距 3 V，据解析读数补绘），该电源向该电阻供电时，电阻消耗的功率和电源的效率分别为（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "U-I图像",
+    "电源效率",
+    "输出功率",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "药液减少时滑片上滑，变阻器接入电阻减小，总电阻减小，电流增大，灯泡变亮；电压表示数 U=E−I(R灯+r) 减小。选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "路端电压 U=E−Ir 与外电阻的函数关系",
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"60\" y=\"50\" width=\"110\" height=\"120\" fill=\"none\"/><line x1=\"60\" y1=\"90\" x2=\"170\" y2=\"90\" stroke-dasharray=\"5 4\"/><text x=\"72\" y=\"75\" font-size=\"13\" fill=\"#222\" stroke=\"none\">输液袋</text><line x1=\"115\" y1=\"170\" x2=\"115\" y2=\"200\"/><line x1=\"115\" y1=\"200\" x2=\"260\" y2=\"200\"/><rect x=\"210\" y=\"168\" width=\"26\" height=\"32\" fill=\"none\"/><text x=\"196\" y=\"160\" font-size=\"13\" fill=\"#222\" stroke=\"none\">变阻器</text><circle cx=\"160\" cy=\"184\" r=\"15\"/><text x=\"152\" y=\"189\" font-size=\"13\" fill=\"#222\" stroke=\"none\">灯</text><text x=\"238\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">滑片 P 随液面升降</text><text x=\"60\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">电压表测变阻器两端电压</text></svg>",
+   "id": "MOCK-2024-CLOSED-CIRCUIT-OHM-PHYSICS-04",
+   "no": 4,
+   "options": [
+    "A. 电压表示数减小，灯泡亮度变暗",
+    "B. 电压表示数减小，灯泡亮度变亮",
+    "C. 电压表示数增大，灯泡亮度变暗",
+    "D. 电压表示数增大，灯泡亮度变亮"
+   ],
+   "paperId": "mock-2024-closed-circuit-ohm-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "闭合电路欧姆定律的应用习题课（公开网页全文）第4题",
+   "stem": "（2021重庆十八中月考）如图，小华设计了输液提示器（电路拓扑据解析还原补绘：灯泡与滑动变阻器串联，电压表测变阻器两端电压，药液减少时滑片上滑、接入电阻减小），在护士站能够观察到药液量的变化。当袋中药液量减少时（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "动态电路",
+    "传感器应用",
+    "路端电压",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "C 点总功率等于内热功率，电动势 E=3 V，短路电流 3 A，内阻 r=E/I短=1 Ω。I=1 A 时 AB 表示输出功率 P出=P总−I²r=3−1=2 W。选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "功率分配图像题",
+    "电源总功率 P总=EI",
+    "输出功率 P出=UI 随外电阻 R 的变化规律与图像"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"50\" y1=\"200\" x2=\"300\" y2=\"200\"/><line x1=\"50\" y1=\"200\" x2=\"50\" y2=\"30\"/><text x=\"302\" y=\"204\" font-size=\"13\" fill=\"#222\" stroke=\"none\">I/A</text><text x=\"36\" y=\"26\" font-size=\"13\" fill=\"#222\" stroke=\"none\">P/W</text><line x1=\"50\" y1=\"200\" x2=\"260\" y2=\"40\"/><text x=\"240\" y=\"34\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A 总功率</text><path d=\"M50 200 Q170 190 260 40\" fill=\"none\"/><text x=\"180\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">BC 内热功率</text><line x1=\"120\" y1=\"200\" x2=\"120\" y2=\"110\" stroke-dasharray=\"5 4\"/><circle cx=\"120\" cy=\"110\" r=\"3\"/><circle cx=\"120\" cy=\"168\" r=\"3\"/><text x=\"126\" y=\"106\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A(1,3)</text><text x=\"126\" y=\"172\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B(1,1)</text><text x=\"112\" y=\"216\" font-size=\"13\" fill=\"#222\" stroke=\"none\">1</text><text x=\"252\" y=\"216\" font-size=\"13\" fill=\"#222\" stroke=\"none\">3</text></svg>",
+   "id": "MOCK-2024-CLOSED-CIRCUIT-OHM-PHYSICS-05",
+   "no": 5,
+   "options": [
+    "A. 1 W",
+    "B. 6 W",
+    "C. 2 W",
+    "D. 2.5 W"
+   ],
+   "paperId": "mock-2024-closed-circuit-ohm-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "闭合电路欧姆定律的应用习题课（公开网页全文）第5题",
+   "stem": "如图，直线 AC 为某一直流电源的总功率 P 随电流 I 变化的图线，曲线 BC 表示同一直流电源内部的热功率 P 随电流 I 变化的图线（C 点对应短路电流 3 A、总功率 9 W，据解析读数补绘）。若 A、B 点的横坐标均为 1 A，那么 AB 线段表示的功率为（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "功率图像",
+    "输出功率",
+    "电源总功率",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2024
+  }
+ ]
+}

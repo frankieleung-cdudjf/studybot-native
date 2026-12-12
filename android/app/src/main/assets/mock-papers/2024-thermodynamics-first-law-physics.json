@@ -1,0 +1,225 @@
+{
+ "answerNote": "公开网页全文（DOC985高中物理选择性必修第三册热力学第一定律课后习题）取第1-6、8题共7题；原网页预览未含参考答案，自制参考答案并双路复算（符号规则与能量守恒两路核对）注明，入库补选必三第三章16/117；图依赖题按题干补绘SVG（字母齐全）；跳过明示：第7/9题p-V图数据未随文本无法唯一还原、第10题放热10J与温度降低及压缩做功40J经热力学第一定律复算矛盾（数据不一致），均不编造；总分48、时长45分钟为专项推定明示。 来源：https://www.doc985.com/doc/89544.html",
+ "paper": {
+  "duration": 45,
+  "id": "mock-2024-thermodynamics-first-law-physics",
+  "province": "全国（专项练习）",
+  "subject": "物理",
+  "totalScore": 48,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "外界对气体做功 W=8×10⁴ J，内能减少 ΔU=−1.2×10⁵ J，由 ΔU=W+Q 得 Q=ΔU−W=−2×10⁵ J（气体放热）。选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "热力学第一定律与符号规则",
+    "ΔU、W、Q 的综合计算"
+   ],
+   "id": "MOCK-2024-THERMODYNAMICS-FIRST-LAW-PHYSICS-01",
+   "no": 1,
+   "options": [
+    "A. W=8×10⁴ J，ΔU=1.2×10⁵ J，Q=4×10⁴ J",
+    "B. W=8×10⁴ J，ΔU=−1.2×10⁵ J，Q=−2×10⁵ J",
+    "C. W=−8×10⁴ J，ΔU=1.2×10⁵ J，Q=2×10⁵ J",
+    "D. W=−8×10⁴ J，ΔU=−1.2×10⁵ J，Q=−4×10⁴ J"
+   ],
+   "paperId": "mock-2024-thermodynamics-first-law-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "热力学第一定律课后习题（公开网页全文，自制参考答案）第1题",
+   "stem": "（2022甘肃舟曲第一中学高二期末）一定量的气体在某一过程中，外界对气体做了 8×10⁴ J 的功，气体的内能减少了 1.2×10⁵ J，则下列各式正确的是（　）（自制参考答案，双路复算）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第三册·第三章 热力学定律",
+    "热力学第一定律",
+    "符号规则",
+    "内能变化",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "放水时胎内气体体积增大、对外做正功，B 错；温度不变，分子平均动能不变、内能不变，C、D 错；由 ΔU=W+Q（W<0、ΔU=0）得 Q>0，从外界吸热。选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "气体等值过程与第一定律",
+    "热力学第一定律与符号规则"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"50\" y=\"70\" width=\"150\" height=\"70\" fill=\"none\"/><circle cx=\"90\" cy=\"160\" r=\"22\"/><circle cx=\"180\" cy=\"160\" r=\"22\"/><line x1=\"30\" y1=\"182\" x2=\"300\" y2=\"182\"/><text x=\"70\" y=\"105\" font-size=\"13\" fill=\"#222\" stroke=\"none\">储水罐</text><text x=\"60\" y=\"200\" font-size=\"13\" fill=\"#222\" stroke=\"none\">缓慢放水，胎内气体温度不变</text></svg>",
+   "id": "MOCK-2024-THERMODYNAMICS-FIRST-LAW-PHYSICS-02",
+   "no": 2,
+   "options": [
+    "A. 从外界吸热",
+    "B. 对外界做负功",
+    "C. 分子平均动能减小",
+    "D. 内能增加"
+   ],
+   "paperId": "mock-2024-thermodynamics-first-law-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "热力学第一定律课后习题（公开网页全文，自制参考答案）第2题",
+   "stem": "如图，给旱区送水的消防车停于水平地面。在缓慢放水过程中，若车胎不漏气，胎内气体温度不变，不计分子间势能，则胎内气体（　）（自制参考答案，双路复算；图示按题干补绘）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第三册·第三章 热力学定律",
+    "等温过程",
+    "热力学第一定律",
+    "内能",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "导热良好且缓慢拉动，气体温度与环境相同保持不变，A、B 错，内能不变 D 错；气体体积增大对外做功，由 ΔU=0=W+Q（W<0）得 Q>0，气体吸热。选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "气体等值过程与第一定律",
+    "功、热量与内能改变的辨析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"80\" y1=\"30\" x2=\"260\" y2=\"30\"/><line x1=\"110\" y1=\"30\" x2=\"110\" y2=\"90\"/><line x1=\"230\" y1=\"30\" x2=\"230\" y2=\"90\"/><rect x=\"110\" y=\"90\" width=\"120\" height=\"16\" fill=\"none\"/><text x=\"140\" y=\"82\" font-size=\"13\" fill=\"#222\" stroke=\"none\">理想气体</text><text x=\"238\" y=\"102\" font-size=\"13\" fill=\"#222\" stroke=\"none\">活塞</text><line x1=\"170\" y1=\"106\" x2=\"170\" y2=\"150\"/><text x=\"176\" y=\"135\" font-size=\"13\" fill=\"#222\" stroke=\"none\">F 向下缓慢拉</text><text x=\"96\" y=\"22\" font-size=\"13\" fill=\"#222\" stroke=\"none\">天花板（导热汽缸悬挂）</text></svg>",
+   "id": "MOCK-2024-THERMODYNAMICS-FIRST-LAW-PHYSICS-03",
+   "no": 3,
+   "options": [
+    "A. 缸内气体的温度可能降低",
+    "B. 缸内气体分子的平均动能会减小",
+    "C. 缸内气体会吸热",
+    "D. 若拉力 F 对活塞做的功为 W，则缸内气体的内能减少了 W"
+   ],
+   "paperId": "mock-2024-thermodynamics-first-law-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "热力学第一定律课后习题（公开网页全文，自制参考答案）第3题",
+   "stem": "如图，一个内壁光滑、导热良好的汽缸悬挂在天花板上，轻质活塞上方封闭着理想气体，外界环境温度不变，若用向下的力 F 缓慢将活塞向下拉动一小段距离，则（　）（自制参考答案，双路复算；图示按题干补绘）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第三册·第三章 热力学定律",
+    "等温膨胀",
+    "导热汽缸",
+    "热力学第一定律",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "下沉时压强增大、温度降低，体积减小，外界对气体做正功（W>0），内能减少（ΔU<0），A、B 错。Q=ΔU−W<0 放热，且 |Q|=|ΔU|+W>|ΔU|，减少的内能小于放出的热量。选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "ΔU、W、Q 的综合计算",
+    "热力学第一定律与符号规则"
+   ],
+   "id": "MOCK-2024-THERMODYNAMICS-FIRST-LAW-PHYSICS-04",
+   "no": 4,
+   "options": [
+    "A. 内能增加",
+    "B. 对外界做正功",
+    "C. 减少的内能小于放出的热量",
+    "D. 减少的内能大于放出的热量"
+   ],
+   "paperId": "mock-2024-thermodynamics-first-law-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "热力学第一定律课后习题（公开网页全文，自制参考答案）第4题",
+   "stem": "（2022山东菏泽一模）一个充气气球用绳子系着一块石头正在湖水中缓慢下沉，越往下水温越低，气球导热良好，则气球内气体（　）（自制参考答案，双路复算）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第三册·第三章 热力学定律",
+    "热力学第一定律",
+    "压缩放热",
+    "内能",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "温度不变，理想气体内能不变；喷水时气体体积增大对外做功，由 ΔU=0=W+Q（W<0）得 Q>0，从外界吸热。",
+   "answer": "不变；从外界吸热",
+   "checkpointTags": [
+    "气体等值过程与第一定律",
+    "内能的概念"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"70\" y=\"60\" width=\"130\" height=\"100\" fill=\"none\"/><line x1=\"70\" y1=\"100\" x2=\"200\" y2=\"100\" stroke-dasharray=\"5 4\"/><text x=\"84\" y=\"86\" font-size=\"13\" fill=\"#222\" stroke=\"none\">储水罐气体</text><text x=\"84\" y=\"135\" font-size=\"13\" fill=\"#222\" stroke=\"none\">水</text><line x1=\"200\" y1=\"120\" x2=\"280\" y2=\"120\"/><text x=\"232\" y=\"112\" font-size=\"13\" fill=\"#222\" stroke=\"none\">阀门 M</text><text x=\"60\" y=\"195\" font-size=\"13\" fill=\"#222\" stroke=\"none\">喷水时罐内气体温度不变</text></svg>",
+   "id": "MOCK-2024-THERMODYNAMICS-FIRST-LAW-PHYSICS-05",
+   "no": 5,
+   "options": [],
+   "paperId": "mock-2024-thermodynamics-first-law-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "热力学第一定律课后习题（公开网页全文，自制参考答案）第5题",
+   "stem": "（2022广东江门一模）如图，水枪是孩子们喜爱的玩具，常见的气压式水枪储水罐的示意图如图所示。从储水罐充气口充入气体，达到一定压强后，关闭充气口，将阀门 M 打开，水即从枪口喷出。若在水不断喷出的过程中，罐内气体温度始终保持不变，则气体的内能________（选填“变大”“变小”或“不变”），要________（选填“对外界放热”或“从外界吸热”）。（自制参考答案，双路复算；图示按题干补绘）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第三册·第三章 热力学定律",
+    "等温膨胀",
+    "内能",
+    "吸热",
+    "填空题"
+   ],
+   "type": "填空",
+   "year": 2024
+  },
+  {
+   "analysis": "活塞平衡：pS+G+G0=p0S，气体压强 p=p0−(G+G0)/S 恒定，为等压过程。气柱由 h 变为 2h，体积加倍，由盖-吕萨克定律末温 T2=2T1，升高 T1。气体对外做功 W出=pSh=[p0S−(G+G0)]h，由 ΔU=Q−W出 得内能增加 Q−[p0S−(G+G0)]h。",
+   "answer": "(1) 升高 T1（末温 2T1）；(2) Q−[p0S−(G+G0)]h",
+   "checkpointTags": [
+    "气体实验定律与热力学第一定律综合",
+    "ΔU、W、Q 的综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"110\" y=\"35\" width=\"120\" height=\"110\" fill=\"none\"/><rect x=\"110\" y=\"105\" width=\"120\" height=\"14\" fill=\"none\"/><text x=\"140\" y=\"75\" font-size=\"13\" fill=\"#222\" stroke=\"none\">理想气体</text><line x1=\"170\" y1=\"119\" x2=\"170\" y2=\"165\"/><rect x=\"150\" y=\"165\" width=\"40\" height=\"30\" fill=\"none\"/><text x=\"196\" y=\"185\" font-size=\"13\" fill=\"#222\" stroke=\"none\">重物 G</text><line x1=\"60\" y1=\"200\" x2=\"290\" y2=\"200\"/><text x=\"70\" y=\"55\" font-size=\"13\" fill=\"#222\" stroke=\"none\">绝热汽缸</text><text x=\"238\" y=\"112\" font-size=\"13\" fill=\"#222\" stroke=\"none\">活塞 G0</text><text x=\"120\" y=\"160\" font-size=\"13\" fill=\"#222\" stroke=\"none\">气柱高 h</text></svg>",
+   "id": "MOCK-2024-THERMODYNAMICS-FIRST-LAW-PHYSICS-06",
+   "no": 6,
+   "options": [],
+   "paperId": "mock-2024-thermodynamics-first-law-physics",
+   "province": "全国（专项练习）",
+   "score": 12,
+   "source": "热力学第一定律课后习题（公开网页全文，自制参考答案）第6题",
+   "stem": "如图，绝热汽缸倒扣在水平地面上（汽缸顶部侧壁有一小口），缸内装有一电热丝，缸内有一光滑的绝热活塞，封闭一定质量的理想气体，活塞下吊着一重力为 G 的重物，活塞重力为 G0，活塞的截面积为 S，开始时封闭气柱的高为 h，气体的温度为 T1，大气压强为 p0。现给电热丝缓慢加热，若气体吸收热量 Q 时，活塞下降了 h，问：(1) 气体的温度升高多少？(2) 气体的内能增加多少？（自制参考答案，双路复算；图示按题干补绘）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第三册·第三章 热力学定律",
+    "等压过程",
+    "热力学第一定律",
+    "活塞平衡",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2024
+  },
+  {
+   "analysis": "a→b 等温膨胀，内能不变、对外做功，气体吸热，A 错；温度不变只是分子平均动能不变，不能说每个分子动能都增大，B 错；b→c 等容升温，不做功、内能增加，C 错；d 在 Oa 延长线上且温度高于 a，内能增加，D 对。选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "气体等值过程与第一定律",
+    "p-V 图像中功的计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"50\" y1=\"200\" x2=\"300\" y2=\"200\"/><line x1=\"50\" y1=\"200\" x2=\"50\" y2=\"30\"/><text x=\"302\" y=\"204\" font-size=\"13\" fill=\"#222\" stroke=\"none\">V</text><text x=\"36\" y=\"26\" font-size=\"13\" fill=\"#222\" stroke=\"none\">T</text><line x1=\"50\" y1=\"200\" x2=\"265\" y2=\"45\"/><text x=\"250\" y=\"40\" font-size=\"13\" fill=\"#222\" stroke=\"none\">O-a-d</text><circle cx=\"110\" cy=\"155\" r=\"3\"/><text x=\"96\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">a</text><circle cx=\"205\" cy=\"155\" r=\"3\"/><text x=\"208\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">b</text><circle cx=\"205\" cy=\"68\" r=\"3\"/><text x=\"208\" y=\"64\" font-size=\"13\" fill=\"#222\" stroke=\"none\">c</text><circle cx=\"235\" cy=\"68\" r=\"3\"/><text x=\"240\" y=\"64\" font-size=\"13\" fill=\"#222\" stroke=\"none\">d</text><line x1=\"110\" y1=\"155\" x2=\"205\" y2=\"155\"/><line x1=\"205\" y1=\"155\" x2=\"205\" y2=\"68\"/><line x1=\"205\" y1=\"68\" x2=\"235\" y2=\"68\"/></svg>",
+   "id": "MOCK-2024-THERMODYNAMICS-FIRST-LAW-PHYSICS-07",
+   "no": 7,
+   "options": [
+    "A. 从状态 a 到状态 b，气体放热",
+    "B. 从状态 a 到状态 b，每个气体分子的动能都增大",
+    "C. 从状态 b 到状态 c，气体对外做功，内能减小",
+    "D. 从状态 a 到状态 d，气体内能增加"
+   ],
+   "paperId": "mock-2024-thermodynamics-first-law-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "热力学第一定律课后习题（公开网页全文，自制参考答案）第8题",
+   "stem": "如图，一定质量的理想气体由状态 a 经状态 b、c 到状态 d，其体积 V（横轴）与热力学温度 T（纵轴）关系如图所示，O、a、d 三点在同一直线上，ab 和 cd 平行于横轴，bc 平行于纵轴，则下列说法正确的是（　）（自制参考答案，双路复算；坐标轴与图示按题干描述补绘）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第三册·第三章 热力学定律",
+    "V-T图像",
+    "等温膨胀",
+    "等容过程",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2024
+  }
+ ]
+}

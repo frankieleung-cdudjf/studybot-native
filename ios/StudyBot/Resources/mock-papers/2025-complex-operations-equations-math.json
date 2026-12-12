@@ -1,0 +1,252 @@
+{
+ "answerNote": "公开网页全文（21世纪教育网专题21复数含答案）取题型03/04/06共8题，参考答案逐题独立复算双验一致入库（补必修二第二章64/211）；括号/根号/上标/共轭线脱落处据解析还原并在题干注明；图依赖题补绘复平面SVG（坐标轴与字母齐全）；跳过明示：题型06第22题公式大面积脱落、模拟精练四元数题超纲，均不编造；总分40、时长40分钟为专项推定明示。 来源：https://zy.21cnjy.com/21044171",
+ "paper": {
+  "duration": 40,
+  "id": "mock-2025-complex-operations-equations-math",
+  "province": "全国（专项练习）",
+  "subject": "数学",
+  "totalScore": 40,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "代入 x=i：ai³+bi²+2i+1=(2−a)i+(1−b)=0，得 a=2，b=1，|a+bi|=|2+i|=√5。选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "在复数范围内解实系数一元二次方程",
+    "复数相等的充要条件"
+   ],
+   "id": "MOCK-2025-COMPLEX-OPERATIONS-EQUATIONS-MATH-01",
+   "no": 1,
+   "options": [
+    "A. √2",
+    "B. 2",
+    "C. √5",
+    "D. 5"
+   ],
+   "paperId": "mock-2025-complex-operations-equations-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "专题21复数（公开网页全文）题型03第10题",
+   "stem": "（2024·湖南岳阳·三模）若虚数单位 i 是关于 x 的方程 ax³+bx²+2x+1=0（a、b∈R）的一个根，则 |a+bi|=（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第二章 复数",
+    "复数方程",
+    "复数相等",
+    "复数的模",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "代入 x=i：−2+pi+q=0，得 p=0，q=2，p+q=2。选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "在复数范围内解实系数一元二次方程",
+    "复数相等的充要条件"
+   ],
+   "id": "MOCK-2025-COMPLEX-OPERATIONS-EQUATIONS-MATH-02",
+   "no": 2,
+   "options": [
+    "A. 0",
+    "B. −2",
+    "C. 2",
+    "D. 1"
+   ],
+   "paperId": "mock-2025-complex-operations-equations-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "专题21复数（公开网页全文）题型03第11题",
+   "stem": "（23-24高三上·湖北武汉·期末）已知 i 是关于 x 的方程 2x²+px+q=0（p、q∈R）的一个根，则 p+q=（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第二章 复数",
+    "实系数方程",
+    "虚根",
+    "复数相等",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "b+bi=−a+(a+2)i，由复数相等得 b=−a 且 b=a+2，解得 a=−1，b=1。两根为 ±1 的方程是 x²−1=0。选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "复数相等的充要条件",
+    "在复数范围内解实系数一元二次方程"
+   ],
+   "id": "MOCK-2025-COMPLEX-OPERATIONS-EQUATIONS-MATH-03",
+   "no": 3,
+   "options": [
+    "A. x²−1=0",
+    "B. x²+x=2",
+    "C. x²−x=0",
+    "D. x²+x=0"
+   ],
+   "paperId": "mock-2025-complex-operations-equations-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "专题21复数（公开网页全文）题型03第12题",
+   "stem": "（2024·全国·模拟预测）已知 (1+i)b=a(i−1)+2i，其中 a、b∈R，i 为虚数单位（原网页括号脱落，据解析还原），则以 a、b 为根的一个一元二次方程是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第二章 复数",
+    "复数相等",
+    "一元二次方程",
+    "参数求解",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "z=a(1−i)/2=a/2−(a/2)i，|z|=|a|/√2=√2，得 a²=4，a=±2。选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "复数的模"
+   ],
+   "id": "MOCK-2025-COMPLEX-OPERATIONS-EQUATIONS-MATH-04",
+   "no": 4,
+   "options": [
+    "A. 2",
+    "B. ±2",
+    "C. 2√2",
+    "D. ±2√2"
+   ],
+   "paperId": "mock-2025-complex-operations-equations-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "专题21复数（公开网页全文）题型04第13题",
+   "stem": "（2023·陕西榆林·模拟预测）已知复数 z 满足 z=a/(1+i)（a∈R，i 为虚数单位），且 |z|=√2（原网页根号与模线脱落，据解析还原），则 a=（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第二章 复数",
+    "复数除法",
+    "复数的模",
+    "参数求解",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "|3+4i|=5，z=5/(3−4i)=5(3+4i)/25=(3+4i)/5。选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "复数的模"
+   ],
+   "id": "MOCK-2025-COMPLEX-OPERATIONS-EQUATIONS-MATH-05",
+   "no": 5,
+   "options": [
+    "A. 3+4i",
+    "B. (3−4i)/5",
+    "C. (3+4i)/5",
+    "D. (−7+24i)/25"
+   ],
+   "paperId": "mock-2025-complex-operations-equations-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "专题21复数（公开网页全文）题型04第14题",
+   "stem": "（2024·安徽芜湖·模拟预测）已知复数 z 满足 z(3−4i)=|3+4i|，则 z=（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第二章 复数",
+    "复数除法",
+    "复数的模",
+    "单选题",
+    "共轭化简"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "z³−1=(z−1)(z²+z+1)=0 且 z 为虚数，故 z²+z+1=0，A 对；z=−1/2±(√3/2)i，|z|=1，B 对；z² 为 z 的共轭复数，C 对；z+z²+…+z²⁰²⁴ 中 2024=3·674+2，和为 z+z²=−1≠0，D 错。选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "复数运算的综合问题",
+    "i 的幂的周期性"
+   ],
+   "id": "MOCK-2025-COMPLEX-OPERATIONS-EQUATIONS-MATH-06",
+   "no": 6,
+   "options": [
+    "A. z²+z+1=0",
+    "B. |z|=1",
+    "C. z² 等于 z 的共轭复数",
+    "D. z+z²+z³+…+z²⁰²⁴=0"
+   ],
+   "paperId": "mock-2025-complex-operations-equations-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "专题21复数（公开网页全文）题型04第15题",
+   "stem": "（2024·四川宜宾·模拟预测）已知虚数 z 满足 z³−1=0，则下列结论错误的是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第二章 复数",
+    "立方根",
+    "共轭复数",
+    "等比求和",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "|z−2−3i|=1 表示动点到 A(2,3) 距离为 1 的圆；|z+1+i| 表示动点到 B(−1,−1) 的距离。AB=√[(−1−2)²+(−1−3)²]=5，最小值为 AB−1=4。",
+   "answer": "4",
+   "checkpointTags": [
+    "复数模的最值问题",
+    "模的几何意义与轨迹问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"40\" y1=\"200\" x2=\"300\" y2=\"200\"/><line x1=\"90\" y1=\"215\" x2=\"90\" y2=\"25\"/><text x=\"302\" y=\"204\" font-size=\"13\" fill=\"#222\" stroke=\"none\">x</text><text x=\"78\" y=\"22\" font-size=\"13\" fill=\"#222\" stroke=\"none\">y</text><text x=\"78\" y=\"214\" font-size=\"13\" fill=\"#222\" stroke=\"none\">O</text><circle cx=\"190\" cy=\"95\" r=\"25\"/><circle cx=\"190\" cy=\"95\" r=\"2\"/><text x=\"196\" y=\"92\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A(2,3)</text><circle cx=\"65\" cy=\"185\" r=\"2\"/><text x=\"8\" y=\"182\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B(−1,−1)</text><line x1=\"65\" y1=\"185\" x2=\"190\" y2=\"95\" stroke-dasharray=\"5 4\"/><text x=\"120\" y=\"128\" font-size=\"13\" fill=\"#222\" stroke=\"none\">AB=5</text></svg>",
+   "id": "MOCK-2025-COMPLEX-OPERATIONS-EQUATIONS-MATH-07",
+   "no": 7,
+   "options": [],
+   "paperId": "mock-2025-complex-operations-equations-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "专题21复数（公开网页全文）题型06第24题",
+   "stem": "（23-24高三下·安徽合肥·阶段练习）如图，已知复数 z 满足 |z−2−3i|=1，则 |z+1+i| 的最小值为________。（图示按题干补绘：圆心 A(2,3)、半径 1，定点 B(−1,−1)）",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第二章 复数",
+    "模的几何意义",
+    "轨迹圆",
+    "最值",
+    "填空题"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "复数能比较大小须均为实数：z1 为实数得 m²−5m+6=0；z2 的共轭复数为 10+(m²−3m)i，为实数得 m²−3m=0；且 m²<10。联立得 m=3，取值集合为 {3}。",
+   "answer": "{3}",
+   "checkpointTags": [
+    "由复数分类求参数",
+    "共轭复数及其性质"
+   ],
+   "id": "MOCK-2025-COMPLEX-OPERATIONS-EQUATIONS-MATH-08",
+   "no": 8,
+   "options": [],
+   "paperId": "mock-2025-complex-operations-equations-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "专题21复数（公开网页全文）题型06第25题",
+   "stem": "（2024·湖南永州·三模）已知复数 z1=m²−(m²−5m+6)i，z2=10−(m²−3m)i（m∈R，原网页上标与共轭线脱落，据解析还原），若 z1 小于 z2 的共轭复数，则实数 m 的取值集合为________。",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第二章 复数",
+    "复数分类",
+    "共轭复数",
+    "参数求解",
+    "填空题"
+   ],
+   "type": "填空",
+   "year": 2025
+  }
+ ]
+}
