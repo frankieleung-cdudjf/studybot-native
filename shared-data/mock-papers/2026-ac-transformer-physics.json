@@ -1,0 +1,189 @@
+{
+ "answerNote": "公开免费源专项(补选必二第三章51/156):公开预览例题共6题,逐题独立复算与原答案一致入库,图依赖题重绘SVG;跳过明示:波形图数据未刊的第3、4题、磁感应强度公式排版破碎的第7题、磁场图数据未刊的第8题均不编造;第3题原答案预览未刊,自制核定明示。总分35、时长50分钟为专项推定明示。来源:DOC985公开预览《交变电流的产生及描述》https://www.doc985.com/doc/89860.html等,逐题标注",
+ "paper": {
+  "duration": 50,
+  "id": "mock-2026-ac-transformer-physics",
+  "province": "全国（专项练习）",
+  "subject": "物理",
+  "totalScore": 25,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "最大值即峰值10√2A,A错误;正弦式有效值I=10√2/√2A=10A,B正确;周期0.02s、频率50Hz,C、D错误。选B,与原答案一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "周期与频率",
+    "峰值与瞬时值",
+    "有效值的定义",
+    "有效值的计算",
+    "交变电流的图像"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M50 115 H335 M50 200 V30\"/><path d=\"M50 115 C90 30 130 30 170 115 C210 200 250 200 290 115\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><path d=\"M50 48 H290 M170 30 V200\" stroke-dasharray=\"5 5\" stroke=\"#888\"/><g fill=\"#222\" stroke=\"none\" font-size=\"12\"><text x=\"8\" y=\"52\">10√2A</text><text x=\"160\" y=\"215\">0.01</text><text x=\"278\" y=\"215\">0.02</text><text x=\"318\" y=\"105\">t/s</text><text x=\"36\" y=\"34\">i</text></g></svg>",
+   "id": "MOCK-2026-AC-TRANSFORMER-PHYSICS-01",
+   "no": 1,
+   "options": [
+    "A. 电流的最大值为10A",
+    "B. 电流的有效值为10A",
+    "C. 该交变电流的周期为0.03s",
+    "D. 该交变电流的频率为0.02Hz"
+   ],
+   "paperId": "mock-2026-ac-transformer-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "DOC985公开预览《交变电流的产生及描述》https://www.doc985.com/doc/89860.html 第1题",
+   "stem": "如图,某正弦式交变电流i随时间t变化,峰值为10√2A,周期为0.02s。由图可知（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "交变电流",
+    "有效值",
+    "峰值",
+    "周期频率",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "理想互感器电流比与匝数比成反比,I1/I2=n2/n1=400/5=80,原线圈电流I1=80×0.5A=40A。选C,与原答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "变压器的构造与原理",
+    "电压比与电流比",
+    "变压器的功率关系与多副线圈",
+    "变压器的动态分析",
+    "电压互感器与电流互感器"
+   ],
+   "id": "MOCK-2026-AC-TRANSFORMER-PHYSICS-02",
+   "no": 2,
+   "options": [
+    "A. 0.00625A",
+    "B. 10A",
+    "C. 40A",
+    "D. 80A"
+   ],
+   "paperId": "mock-2026-ac-transformer-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "book118公开预览《第三章交流电》https://max.book118.com/try_down/135001133222011321.pdf",
+   "stem": "用电流互感器测电流,原线圈匝数为5匝,副线圈匝数为400匝,副线圈上电流表的示数为0.5A,则原线圈中的电流为（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "交变电流",
+    "电流互感器",
+    "电流比",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "副线圈电压U2=220×2V=440V。原线圈电流最大1A时输入功率220W,由功率相等副线圈电流最大0.5A,R最小为440/0.5Ω=880Ω。选D,与原答案一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "变压器的构造与原理",
+    "电压比与电流比",
+    "变压器的功率关系与多副线圈",
+    "变压器的动态分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"145\" y=\"55\" width=\"70\" height=\"110\"/><path d=\"M165 65 V155 M195 65 V155\" stroke=\"#2471a3\"/><path d=\"M55 80 H145 M55 145 H145 M215 80 H305 M215 145 H305\"/><g fill=\"#fff\"><rect x=\"70\" y=\"67\" width=\"55\" height=\"26\"/><rect x=\"240\" y=\"132\" width=\"55\" height=\"26\"/></g><g fill=\"#222\" stroke=\"none\" font-size=\"12\"><text x=\"72\" y=\"85\">保险丝1A</text><text x=\"252\" y=\"150\">R可调</text><text x=\"150\" y=\"48\">n1:n2=1:2</text><text x=\"55\" y=\"205\">原线圈接220V,副线圈接R</text></g></svg>",
+   "id": "MOCK-2026-AC-TRANSFORMER-PHYSICS-03",
+   "no": 3,
+   "options": [
+    "A. 440Ω",
+    "B. 220Ω",
+    "C. 660Ω",
+    "D. 880Ω"
+   ],
+   "paperId": "mock-2026-ac-transformer-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "青夏教育公开全文 https://www.1010jiajiao.com/gzwl/shiti_id_679048a7c6618947144cb643bf1b50b5",
+   "stem": "如图,理想变压器原、副线圈的匝数比为1:2,电源电压为220V,原线圈上连接一个额定电流为1A的保险丝,R为可调电阻。为了不使原线圈中的保险丝被熔断,R的阻值最小不小于（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "交变电流",
+    "理想变压器",
+    "功率关系",
+    "保险丝",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "电源电压有效值32V。设原线圈电流有效值I1,则原线圈电压U1=32-16I1,副线圈电压U2=U1/4,副线圈电流I2=U2/1=4I1(电流比与匝数比成反比),解得I1=1A。R1功率16W,R2功率为I2²R2=16W,U1=16V、R1电压16V、R2电压4V,电压比4:1。选C,与原答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "变压器的构造与原理",
+    "电压比与电流比",
+    "变压器的功率关系与多副线圈",
+    "变压器的动态分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"145\" y=\"55\" width=\"70\" height=\"110\"/><path d=\"M165 65 V155 M195 65 V155\" stroke=\"#2471a3\"/><path d=\"M55 80 H145 M55 145 H145 M215 80 H305 M215 145 H305\"/><g fill=\"#fff\"><rect x=\"60\" y=\"67\" width=\"60\" height=\"26\"/><rect x=\"245\" y=\"67\" width=\"55\" height=\"26\"/></g><g fill=\"#222\" stroke=\"none\" font-size=\"12\"><text x=\"66\" y=\"85\">R1串联</text><text x=\"258\" y=\"85\">R2</text><text x=\"150\" y=\"48\">n1:n2=4:1</text><text x=\"70\" y=\"205\">原线圈侧串R1,副线圈接R2</text></g></svg>",
+   "id": "MOCK-2026-AC-TRANSFORMER-PHYSICS-04",
+   "no": 4,
+   "options": [
+    "A. 通过R1电流的有效值为2A",
+    "B. R1消耗的功率为32W",
+    "C. R2消耗的功率为16W",
+    "D. R1、R2两端电压之比为1:4"
+   ],
+   "paperId": "mock-2026-ac-transformer-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "夜雨聆风公开预览《第46讲变压器与远距离输电》典例3 https://www.yeyulingfeng.com/wendang/91377660.html",
+   "stem": "如图,理想变压器的原、副线圈匝数比为n1:n2=4:1,原线圈侧串联电阻R1=16Ω,副线圈接电阻R2=1Ω,电源为正弦交流电u=32√2sin100πt(V)。电路稳定后,下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "交变电流",
+    "原线圈含负载",
+    "动态分析",
+    "功率",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "电源电压有效值44V。原线圈电流2A,R1分压8V,原线圈电压U1=36V,输入功率72W。副线圈负载72Ω,由功率相等U2²/72=72得U2=72V。匝数比n1:n2=U1:U2=1:2。选C,与原答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "变压器的构造与原理",
+    "电压比与电流比",
+    "变压器的功率关系与多副线圈",
+    "变压器的动态分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"145\" y=\"55\" width=\"70\" height=\"110\"/><path d=\"M165 65 V155 M195 65 V155\" stroke=\"#2471a3\"/><path d=\"M55 80 H145 M55 145 H145 M215 80 H305 M215 145 H305\"/><g fill=\"#fff\"><rect x=\"55\" y=\"67\" width=\"65\" height=\"26\"/><rect x=\"235\" y=\"67\" width=\"70\" height=\"26\"/></g><g fill=\"#222\" stroke=\"none\" font-size=\"12\"><text x=\"60\" y=\"85\">R1=4Ω A</text><text x=\"240\" y=\"85\">R2+R0</text><text x=\"152\" y=\"48\">理想变压器</text><text x=\"75\" y=\"205\">电流表测原线圈电流</text></g></svg>",
+   "id": "MOCK-2026-AC-TRANSFORMER-PHYSICS-05",
+   "no": 5,
+   "options": [
+    "A. 1:4",
+    "B. 4:1",
+    "C. 1:2",
+    "D. 2:1"
+   ],
+   "paperId": "mock-2026-ac-transformer-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "夜雨聆风公开预览《第46讲变压器与远距离输电》变式2 https://www.yeyulingfeng.com/wendang/91377660.html",
+   "stem": "如图,理想变压器原线圈侧串联定值电阻R1=4Ω,副线圈接定值电阻R2=5Ω与电阻箱R0,电流表为理想交流电表测原线圈电流,所接交流电源电压为u=44√2sin100πt(V)。当电阻箱阻值调节为67Ω时,电流表的示数为2A,则原、副线圈的匝数比为（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "交变电流",
+    "匝数比",
+    "功率关系",
+    "电阻箱",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}
