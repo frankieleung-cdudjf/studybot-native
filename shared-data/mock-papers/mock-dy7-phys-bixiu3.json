@@ -1,0 +1,498 @@
+{
+ "paper": {
+  "id": "mock-dy7-phys-bixiu3",
+  "province": "全国",
+  "subject": "物理",
+  "year": 2025,
+  "duration": 75,
+  "totalScore": 100
+ },
+ "questions": [
+  {
+   "id": "MOCK-DY7-PHYS-BIXIU3-01",
+   "no": 1,
+   "paperId": "mock-dy7-phys-bixiu3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "关于静电场，下列说法正确的是（　）",
+   "options": [
+    "A. 随着电场强度的大小逐渐减小，电势也一定逐渐降低",
+    "B. 电场中 A、B 两点间的电势差与将试探电荷从 A 点移动到 B 点电场力所做的功成正比",
+    "C. 静电场的电场线总是与等势面垂直，且从电势低的等势面指向电势高的等势面",
+    "D. 正电荷仅受电场力的作用从静止开始运动，其轨迹不一定与电场线重合"
+   ],
+   "answer": "D",
+   "analysis": "独立复算与原答案 D 一致：场强大小与电势高低无必然对应，A 错；U_AB=W_AB/q 由电场本身决定、与试探电荷无关，B 错；电场线由高电势指向低电势，C 错；电场线弯曲时正电荷从静止出发的轨迹一般不与电场线重合（速度方向与加速度方向不一致），D 对。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "电势",
+    "电场线与等势面",
+    "运动轨迹"
+   ],
+   "checkpointTags": [
+    "沿电场线电势逐渐降低",
+    "等势面与电场线的关系（处处垂直）",
+    "电场线与带电粒子运动轨迹的区别",
+    "电场强度与电势的辨析（场强大处电势未必高）"
+   ],
+   "source": "2025-2026学年高二物理上学期期中模拟卷（人教版2019必修第三册第9-12章，抖音公开帖试题页+参考答案页）第1题"
+  },
+  {
+   "id": "MOCK-DY7-PHYS-BIXIU3-02",
+   "no": 2,
+   "paperId": "mock-dy7-phys-bixiu3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "如图所示，实线为某电场的电场线，虚线为等势面，A、B 为电场线上的两个点，下列判断正确的是（　）（图示转述：电场线方向由右向左下方弯曲，A 在左侧电场线较密、等势面间距较小处，B 在右侧同一条电场线上、等势面间距较大处）",
+   "options": [
+    "A. A 点的场强比 B 点的场强小",
+    "B. A 点电势比 B 点电势高",
+    "C. 带正电的检验电荷从 A 点移动到 B 点电势能增加",
+    "D. 带负电的检验电荷从 A 点移动到 B 点动能减少"
+   ],
+   "answer": "C",
+   "analysis": "独立复算与原答案 C 一致：A 处电场线较密，E_A>E_B，A 错；沿电场线方向（由 B 侧指向 A 侧）电势降低，故 φ_B>φ_A，B 错；正电荷由 A 到 B 逆电场方向、电场力做负功，电势能增加，C 对；负电荷由 A 到 B 电势能减少、动能增加，D 错。",
+   "tags": [
+    "必修三·第九章 静电场及其应用",
+    "电场线",
+    "等势面",
+    "电势能"
+   ],
+   "checkpointTags": [
+    "电场线疏密与切线方向的读图",
+    "沿电场线电势逐渐降低",
+    "电势与电势能的综合判断（正、负电荷分别讨论）",
+    "由电场线判断场强、电场力与加速度"
+   ],
+   "source": "2025-2026学年高二物理上学期期中模拟卷（人教版2019必修第三册第9-12章，抖音公开帖试题页+参考答案页）第2题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M320 45 Q200 55 55 130\" marker-end=\"url(#ar)\"/><path d=\"M320 95 Q210 100 60 160\" marker-end=\"url(#ar)\"/><path d=\"M320 145 Q215 145 65 190\" marker-end=\"url(#ar)\"/><path d=\"M320 195 Q220 190 75 218\" marker-end=\"url(#ar)\"/><path d=\"M105 55 Q85 140 95 225\" stroke=\"#1899b8\" stroke-dasharray=\"6 5\"/><path d=\"M165 45 Q150 135 160 220\" stroke=\"#1899b8\" stroke-dasharray=\"6 5\"/><path d=\"M235 40 Q225 130 235 215\" stroke=\"#1899b8\" stroke-dasharray=\"6 5\"/><circle cx=\"105\" cy=\"142\" r=\"3.5\" fill=\"#222\"/><circle cx=\"215\" cy=\"146\" r=\"3.5\" fill=\"#222\"/><text x=\"105\" y=\"132\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"215\" y=\"168\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"330\" y=\"90\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" stroke=\"none\">E</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M320 45 Q200 55 55 130\" marker-end=\"url(#ar)\"/><path d=\"M320 95 Q210 100 60 160\" marker-end=\"url(#ar)\"/><path d=\"M320 145 Q215 145 65 190\" marker-end=\"url(#ar)\"/><path d=\"M320 195 Q220 190 75 218\" marker-end=\"url(#ar)\"/><path d=\"M105 55 Q85 140 95 225\" stroke=\"#1899b8\" stroke-dasharray=\"6 5\"/><path d=\"M165 45 Q150 135 160 220\" stroke=\"#1899b8\" stroke-dasharray=\"6 5\"/><path d=\"M235 40 Q225 130 235 215\" stroke=\"#1899b8\" stroke-dasharray=\"6 5\"/><circle cx=\"105\" cy=\"142\" r=\"3.5\" fill=\"#222\"/><circle cx=\"215\" cy=\"146\" r=\"3.5\" fill=\"#222\"/><text x=\"105\" y=\"132\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"215\" y=\"168\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"330\" y=\"90\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" stroke=\"none\">E</text></svg>"
+  },
+  {
+   "id": "MOCK-DY7-PHYS-BIXIU3-03",
+   "no": 3,
+   "paperId": "mock-dy7-phys-bixiu3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "如图所示，电阻 R₁、R₂、R₃、R₄ 满足 R₁:R₂:R₃:R₄=1:2:3:4，则当 A、B 间接上直流电压时，流过 R₁、R₂、R₃、R₄ 的电流之比 I₁:I₂:I₃:I₄ 为（　）（图示转述：R₁、R₂、R₃ 三者并联后与 R₄ 串联，A、B 为两端）",
+   "options": [
+    "A. 1:2:3:4",
+    "B. 3:2:1:6",
+    "C. 6:3:2:11",
+    "D. 3:2:1:4"
+   ],
+   "answer": "C",
+   "analysis": "独立复算与原答案 C 一致：R₁、R₂、R₃ 并联，电流与电阻成反比，I₁:I₂:I₃=1:1/2:1/3=6:3:2；流过 R₄ 的电流为三支路之和，I₄=I₁+I₂+I₃，故 I₁:I₂:I₃:I₄=6:3:2:11。",
+   "tags": [
+    "必修三·第十一章 电路及其应用",
+    "串并联电路",
+    "并联分流",
+    "电流之比"
+   ],
+   "checkpointTags": [
+    "并联分流公式及应用",
+    "串联电路的电流、电压、总电阻规律",
+    "混联电路的等效电阻计算与电路简化"
+   ],
+   "source": "2025-2026学年高二物理上学期期中模拟卷（人教版2019必修第三册第9-12章，抖音公开帖试题页+参考答案页）第3题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 220\" width=\"520\" height=\"220\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M45 110 H110 M110 45 V175 M110 45 H150 M110 110 H150 M110 175 H150\"/><rect x=\"150\" y=\"36\" width=\"70\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"185.0\" y=\"31\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₁</text><rect x=\"150\" y=\"101\" width=\"70\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"185.0\" y=\"96\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₂</text><rect x=\"150\" y=\"166\" width=\"70\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"185.0\" y=\"161\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₃</text><path d=\"M220 45 H285 V175 M220 110 H285 M220 175 H285 M285 110 H330\"/><rect x=\"330\" y=\"101\" width=\"70\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"365.0\" y=\"96\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₄</text><path d=\"M400 110 H465\"/><circle cx=\"45\" cy=\"110\" r=\"4\" fill=\"white\"/><circle cx=\"465\" cy=\"110\" r=\"4\" fill=\"white\"/><circle cx=\"110\" cy=\"110\" r=\"3.5\" fill=\"#222\"/><circle cx=\"285\" cy=\"110\" r=\"3.5\" fill=\"#222\"/><text x=\"35\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"478\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 220\" width=\"520\" height=\"220\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M45 110 H110 M110 45 V175 M110 45 H150 M110 110 H150 M110 175 H150\"/><rect x=\"150\" y=\"36\" width=\"70\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"185.0\" y=\"31\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₁</text><rect x=\"150\" y=\"101\" width=\"70\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"185.0\" y=\"96\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₂</text><rect x=\"150\" y=\"166\" width=\"70\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"185.0\" y=\"161\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₃</text><path d=\"M220 45 H285 V175 M220 110 H285 M220 175 H285 M285 110 H330\"/><rect x=\"330\" y=\"101\" width=\"70\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"365.0\" y=\"96\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₄</text><path d=\"M400 110 H465\"/><circle cx=\"45\" cy=\"110\" r=\"4\" fill=\"white\"/><circle cx=\"465\" cy=\"110\" r=\"4\" fill=\"white\"/><circle cx=\"110\" cy=\"110\" r=\"3.5\" fill=\"#222\"/><circle cx=\"285\" cy=\"110\" r=\"3.5\" fill=\"#222\"/><text x=\"35\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"478\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text></svg>"
+  },
+  {
+   "id": "MOCK-DY7-PHYS-BIXIU3-04",
+   "no": 4,
+   "paperId": "mock-dy7-phys-bixiu3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "如图所示，电源的电动势为 E，内阻为 r，R₁ 为定值电阻，R₂ 为光敏电阻（阻值随光照强度增大而减小），C 为电容器，L 为小灯泡，电表均为理想电表，闭合开关 S 电路达到稳定状态后，若增大照射光强度，则（　）（图示转述：R₁ 与并联组合串联接在电源上；电压表并联在 R₁ 两端；电容器 C 与“小灯泡 L 和光敏电阻 R₂ 串联支路”并联；电流表在干路上）",
+   "options": [
+    "A. 小灯泡的功率减小",
+    "B. 电容器极板上的电荷量增加",
+    "C. 电源的输出功率一定增大",
+    "D. 两表示数变化量的比值 ΔU/ΔI 不变"
+   ],
+   "answer": "D",
+   "analysis": "独立复算与原答案 D 一致：光照增强 R₂ 减小，总电阻减小，干路电流增大，小灯泡功率 I²R_L 增大，A 错；并联部分电压 U=E−I(R₁+r) 减小，电容器电荷量 Q=CU 减小，B 错；输出功率随外电阻变化不单调，不一定增大，C 错；电压表示数为 IR₁，故 |ΔU/ΔI|=R₁ 不变，D 对。",
+   "tags": [
+    "必修三·第十二章 电能 能量守恒定律",
+    "电路动态分析",
+    "光敏电阻",
+    "含电容器电路",
+    "输出功率"
+   ],
+   "checkpointTags": [
+    "程序法标准推理链",
+    "电容器两端电压等于与之并联部分的电压",
+    "电表示数变化量分析",
+    "金属温度计与热敏电阻、光敏电阻的应用原理"
+   ],
+   "source": "2025-2026学年高二物理上学期期中模拟卷（人教版2019必修第三册第9-12章，抖音公开帖试题页+参考答案页）第4题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" width=\"420\" height=\"280\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M70 60 H110 M240 60 H340 V105 M340 150 V230 H70 M70 230 V185\"/><rect x=\"110\" y=\"51\" width=\"70\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"145.0\" y=\"46\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₁</text><path d=\"M180 60 H240\"/><path d=\"M95 60 V110 M225 60 V110 M95 110 H125 M195 110 H225\"/><circle cx=\"160\" cy=\"110\" r=\"16\" fill=\"#fdf3c9\"/><text x=\"160\" y=\"115\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">V</text><path d=\"M285 60 V115 M262 115 H308 M262 128 H308 M285 128 V230\"/><text x=\"250\" y=\"125\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"340\" cy=\"128\" r=\"16\" fill=\"#fdf3c9\"/><text x=\"340\" y=\"133\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">L</text><path d=\"M340 144 V165\"/><rect x=\"331\" y=\"165\" width=\"18\" height=\"55\" fill=\"#fdf3c9\"/><text x=\"372\" y=\"198\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₂</text><path d=\"M70 150 H52 M70 165 H58 M61 150 V185\"/><text x=\"38\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><text x=\"38\" y=\"172\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">r</text><path d=\"M105 230 L140 212\"/><circle cx=\"100\" cy=\"230\" r=\"3.5\" fill=\"white\"/><text x=\"122\" y=\"252\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">S</text><path d=\"M140 230 H185 M225 230 H340\"/><circle cx=\"205\" cy=\"230\" r=\"16\" fill=\"#fdf3c9\"/><text x=\"205\" y=\"235\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"240\" cy=\"60\" r=\"3.5\" fill=\"#222\"/><circle cx=\"285\" cy=\"230\" r=\"3.5\" fill=\"#222\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" width=\"420\" height=\"280\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M70 60 H110 M240 60 H340 V105 M340 150 V230 H70 M70 230 V185\"/><rect x=\"110\" y=\"51\" width=\"70\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"145.0\" y=\"46\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₁</text><path d=\"M180 60 H240\"/><path d=\"M95 60 V110 M225 60 V110 M95 110 H125 M195 110 H225\"/><circle cx=\"160\" cy=\"110\" r=\"16\" fill=\"#fdf3c9\"/><text x=\"160\" y=\"115\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">V</text><path d=\"M285 60 V115 M262 115 H308 M262 128 H308 M285 128 V230\"/><text x=\"250\" y=\"125\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"340\" cy=\"128\" r=\"16\" fill=\"#fdf3c9\"/><text x=\"340\" y=\"133\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">L</text><path d=\"M340 144 V165\"/><rect x=\"331\" y=\"165\" width=\"18\" height=\"55\" fill=\"#fdf3c9\"/><text x=\"372\" y=\"198\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₂</text><path d=\"M70 150 H52 M70 165 H58 M61 150 V185\"/><text x=\"38\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><text x=\"38\" y=\"172\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">r</text><path d=\"M105 230 L140 212\"/><circle cx=\"100\" cy=\"230\" r=\"3.5\" fill=\"white\"/><text x=\"122\" y=\"252\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">S</text><path d=\"M140 230 H185 M225 230 H340\"/><circle cx=\"205\" cy=\"230\" r=\"16\" fill=\"#fdf3c9\"/><text x=\"205\" y=\"235\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"240\" cy=\"60\" r=\"3.5\" fill=\"#222\"/><circle cx=\"285\" cy=\"230\" r=\"3.5\" fill=\"#222\"/></svg>"
+  },
+  {
+   "id": "MOCK-DY7-PHYS-BIXIU3-05",
+   "no": 5,
+   "paperId": "mock-dy7-phys-bixiu3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "如图装置是由粒子加速器和平移器组成，平移器由两对水平放置、间距为 Δd 的相同平行金属板构成，极板间距离和板长均为 L。加速电压为 U₀，两对极板间偏转电压大小相等均为 U₀，电场方向相反。质量为 m，电荷量为 +q 的粒子无初速地进入加速电场，被加速器加速后，从平移器下板边缘水平进入平移器，最终从平移器上板边缘水平离开，不计重力。下列说法正确的是（　）（图示转述：左侧一对极板上板电势为 −U₀、下板接地，右侧一对极板上板电势为 +U₀、下板接地；两对极板水平间距为 Δd，粒子轨迹在左侧向上弯曲、中间斜向上、右侧弯曲后水平射出）",
+   "options": [
+    "A. 粒子离开加速器时速度 v₀=√(qU₀/m)",
+    "B. 粒子通过左侧平移器时，竖直方向位移 y₁=L/4",
+    "C. Δd 与 2L 相等",
+    "D. 只增加加速电压，粒子将不能从平移器离开"
+   ],
+   "answer": "B",
+   "analysis": "独立复算与原答案 B 一致：qU₀=½mv₀²，v₀=√(2qU₀/m)，A 错；左侧 a=qU₀/(mL)，t=L/v₀，y₁=½at²=L/4，B 对；出左侧时 v_y=at=v₀/2，中间漂移上升 (v_y/v₀)Δd=Δd/2，右侧上升同为 L/4 且末速度水平，总上升 L/4+Δd/2+L/4=L，得 Δd=L，C 错；只增大加速电压，各段上升量均减小，粒子仍能从平移器离开（只是不再贴上板边缘），D 错。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "粒子加速",
+    "类平抛偏转",
+    "平移器"
+   ],
+   "checkpointTags": [
+    "加速电场与动能定理 qU=½mv²−½mv₀²",
+    "类平抛运动的分解方法",
+    "偏转位移公式 y=qUL²/(2mdv₀²) 的推导",
+    "偏转角 tanθ=qUL/(mdv₀²) 与速度反向延长线过水平位移中点"
+   ],
+   "source": "2025-2026学年高二物理上学期期中模拟卷（人教版2019必修第三册第9-12章，抖音公开帖试题页+参考答案页）第5题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 260\" width=\"640\" height=\"260\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M60 70 V190 M130 70 V190 M60 130 H95\" marker-end=\"url(#ar)\"/><text x=\"95\" y=\"155\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">m、+q</text><path d=\"M60 190 V225 H130 V190\"/><text x=\"95\" y=\"245\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">U₀</text><path d=\"M185 75 H330 M185 185 H330 M415 75 H560 M415 185 H560\" stroke-width=\"3\"/><path d=\"M185 75 H330 M415 75 H560\" stroke=\"#1899b8\" stroke-dasharray=\"5 4\" stroke-width=\"1.2\"/><text x=\"257\" y=\"55\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">−U₀</text><text x=\"487\" y=\"55\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">+U₀</text><text x=\"372\" y=\"55\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Δd</text><path d=\"M185 40 V60 M330 40 V60 M415 40 V60 M560 40 V60 M185 50 H330 M330 50 H415 M415 50 H560\" stroke-width=\"1\"/><text x=\"257\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">L</text><text x=\"487\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">L</text><path d=\"M257 185 V205 M240 205 H274 M247 212 H267 M415 185 M487 185 V205 M470 205 H504 M477 212 H497\"/><path d=\"M95 130 H185 Q260 128 330 102 Q372 88 415 82 Q490 76 560 75\" stroke-width=\"1.4\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 260\" width=\"640\" height=\"260\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M60 70 V190 M130 70 V190 M60 130 H95\" marker-end=\"url(#ar)\"/><text x=\"95\" y=\"155\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">m、+q</text><path d=\"M60 190 V225 H130 V190\"/><text x=\"95\" y=\"245\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">U₀</text><path d=\"M185 75 H330 M185 185 H330 M415 75 H560 M415 185 H560\" stroke-width=\"3\"/><path d=\"M185 75 H330 M415 75 H560\" stroke=\"#1899b8\" stroke-dasharray=\"5 4\" stroke-width=\"1.2\"/><text x=\"257\" y=\"55\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">−U₀</text><text x=\"487\" y=\"55\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">+U₀</text><text x=\"372\" y=\"55\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Δd</text><path d=\"M185 40 V60 M330 40 V60 M415 40 V60 M560 40 V60 M185 50 H330 M330 50 H415 M415 50 H560\" stroke-width=\"1\"/><text x=\"257\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">L</text><text x=\"487\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">L</text><path d=\"M257 185 V205 M240 205 H274 M247 212 H267 M415 185 M487 185 V205 M470 205 H504 M477 212 H497\"/><path d=\"M95 130 H185 Q260 128 330 102 Q372 88 415 82 Q490 76 560 75\" stroke-width=\"1.4\"/></svg>"
+  },
+  {
+   "id": "MOCK-DY7-PHYS-BIXIU3-06",
+   "no": 6,
+   "paperId": "mock-dy7-phys-bixiu3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "在如图所示的 U-I 图像中，直线 I 为某一电源的路端电压与电流的关系图像，直线 II 为某一电阻 R 的伏安特性曲线。用该电源与电阻 R 组成闭合电路，由图像可知下列说法正确的是（　）（图示转述：直线 I 与 U 轴交于 3V、与 I 轴交于 6A；直线 II 过原点，两线交点为 I=2A、U=2V）",
+   "options": [
+    "A. 电源的电动势为 6V",
+    "B. 电阻 R 的阻值为 1Ω",
+    "C. 电源的内阻为 2Ω",
+    "D. 电源的输出功率为 6W"
+   ],
+   "answer": "B",
+   "analysis": "独立复算与原答案 B 一致：直线 I 的纵截距为电动势 E=3V，A 错；内阻 r=3V/6A=0.5Ω，C 错；交点即工作点，R=U/I=2V/2A=1Ω，B 对；输出功率 P=UI=2×2W=4W，D 错。",
+   "tags": [
+    "必修三·第十二章 电能 能量守恒定律",
+    "U-I图像",
+    "电动势与内阻",
+    "工作点"
+   ],
+   "checkpointTags": [
+    "电源的 U-I 图像",
+    "路端电压 U=E−Ir 与外电阻的函数关系",
+    "电源与定值电阻两图线交点的含义",
+    "输出功率 P出=UI 随外电阻 R 的变化规律与图像"
+   ],
+   "source": "2025-2026学年高二物理上学期期中模拟卷（人教版2019必修第三册第9-12章，抖音公开帖试题页+参考答案页）第6题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" width=\"360\" height=\"280\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M60 240 V35 M60 240 H330\" marker-end=\"url(#ar)\"/><text x=\"85\" y=\"42\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" stroke=\"none\">U/V</text><text x=\"322\" y=\"262\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">I/A</text><path d=\"M60 60 L265 240\"/><text x=\"215\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">I</text><path d=\"M60 240 L185 55\"/><text x=\"195\" y=\"70\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">II</text><path d=\"M128 240 V120 H60\" stroke=\"#1899b8\" stroke-dasharray=\"5 4\"/><text x=\"48\" y=\"66\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">3</text><text x=\"48\" y=\"126\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">2</text><text x=\"48\" y=\"186\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">1</text><text x=\"48\" y=\"246\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">0</text><text x=\"128\" y=\"262\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">2</text><text x=\"197\" y=\"262\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">4</text><text x=\"265\" y=\"262\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">6</text><path d=\"M55 60 H65 M55 120 H65 M55 180 H65 M128 235 V245 M197 235 V245 M265 235 V245\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" width=\"360\" height=\"280\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M60 240 V35 M60 240 H330\" marker-end=\"url(#ar)\"/><text x=\"85\" y=\"42\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" stroke=\"none\">U/V</text><text x=\"322\" y=\"262\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">I/A</text><path d=\"M60 60 L265 240\"/><text x=\"215\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">I</text><path d=\"M60 240 L185 55\"/><text x=\"195\" y=\"70\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">II</text><path d=\"M128 240 V120 H60\" stroke=\"#1899b8\" stroke-dasharray=\"5 4\"/><text x=\"48\" y=\"66\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">3</text><text x=\"48\" y=\"126\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">2</text><text x=\"48\" y=\"186\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">1</text><text x=\"48\" y=\"246\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">0</text><text x=\"128\" y=\"262\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">2</text><text x=\"197\" y=\"262\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">4</text><text x=\"265\" y=\"262\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">6</text><path d=\"M55 60 H65 M55 120 H65 M55 180 H65 M128 235 V245 M197 235 V245 M265 235 V245\"/></svg>"
+  },
+  {
+   "id": "MOCK-DY7-PHYS-BIXIU3-07",
+   "no": 7,
+   "paperId": "mock-dy7-phys-bixiu3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "如图甲所示的电路，其中电源电动势 E=6V，内阻 r=2Ω，定值电阻 R=4Ω，已知滑动变阻器消耗的功率 P 与其接入电路的阻值 Rₚ 的关系如图乙所示。则下列说法中错误的是（　）（图示转述：甲图中滑动变阻器滑片端与左端相连、接入电阻为滑片右侧部分，滑片在最右端时接入阻值为零、滑到最左端时接入阻值最大，Rₚ 与 R、电源、开关串联；乙图 P-Rₚ 曲线在 Rₚ=3Ω 与 Rₚ=R₂ 时功率同为 P₁，在 Rₚ=R₁ 时功率最大为 P₂）",
+   "options": [
+    "A. 图乙中滑动变阻器的最大功率 P₂=1.5W",
+    "B. 图乙中 R₁=6Ω，R₂=12Ω",
+    "C. 滑动变阻器消耗功率 P 最大时，定值电阻 R 消耗的功率也最大",
+    "D. 调整滑动变阻器 Rₚ 的阻值从最右端滑到最左端，电源的效率一直增大"
+   ],
+   "answer": "C",
+   "analysis": "独立复算与原答案 C 一致（本题选错误项）：把 R+r=6Ω 看作等效内阻，Rₚ=R+r=6Ω 时 P 最大，P₂=E²/[4(R+r)]=36/24W=1.5W，R₁=6Ω，A 对；Rₚ=3Ω 时 P₁=[6/(3+6)]²×3W=4/3W，由 P₁=[6/(R₂+6)]²R₂ 解得 R₂=12Ω（另一解 3Ω），B 对；R 的功率 I²R 在电流最大（Rₚ 最小）时最大，不在 Rₚ=6Ω 时，C 错误；滑片由最右端滑到最左端时接入阻值增大，外电阻增大，电源效率 η=(R+Rₚ)/(R+Rₚ+r) 一直增大，D 对。",
+   "tags": [
+    "必修三·第十二章 电能 能量守恒定律",
+    "滑动变阻器功率",
+    "最大功率",
+    "电源效率",
+    "P-R图像"
+   ],
+   "checkpointTags": [
+    "输出功率 P出=UI 随外电阻 R 的变化规律与图像",
+    "最大输出功率条件 R=r、Pmax=E²/(4r)",
+    "电源效率 η=P出/P总=R/(R+r) 及其随 R 的变化",
+    "功率分配图像题"
+   ],
+   "source": "2025-2026学年高二物理上学期期中模拟卷（人教版2019必修第三册第9-12章，抖音公开帖试题页+参考答案页）第7题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 280\" width=\"640\" height=\"280\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M45 60 H70 M70 60 V80 M45 60 V200 H130 M250 200 H330 V95 M300 95 H330\"/><rect x=\"70\" y=\"76\" width=\"80\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"110\" y=\"115\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Rₚ</text><rect x=\"190\" y=\"76\" width=\"80\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"230\" y=\"115\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R</text><path d=\"M150 85 H190 M270 85 H330\"/><path d=\"M115 42 H45 M115 42 V72\" marker-end=\"url(#ar)\"/><circle cx=\"45\" cy=\"85\" r=\"3.5\" fill=\"#222\"/><path d=\"M130 185 V215 M145 192 V208 M145 200 H205 M250 200 L220 182\"/><text x=\"120\" y=\"180\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E,r</text><text x=\"235\" y=\"222\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">S</text><text x=\"185\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">甲</text><path d=\"M400 220 V40 M400 220 H610\" marker-end=\"url(#ar)\"/><text x=\"430\" y=\"48\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" stroke=\"none\">P/W</text><text x=\"600\" y=\"245\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Rₚ/Ω</text><path d=\"M425 195 Q455 85 510 78 Q560 85 595 175\"/><path d=\"M445 220 V150 H400 M510 220 V78 H400 M575 220 V150 H445\" stroke=\"#1899b8\" stroke-dasharray=\"5 4\"/><text x=\"390\" y=\"85\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">P₂</text><text x=\"390\" y=\"156\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">P₁</text><text x=\"445\" y=\"242\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">3</text><text x=\"510\" y=\"242\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₁</text><text x=\"575\" y=\"242\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₂</text><text x=\"395\" y=\"242\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">O</text><text x=\"505\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">乙</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 280\" width=\"640\" height=\"280\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M45 60 H70 M70 60 V80 M45 60 V200 H130 M250 200 H330 V95 M300 95 H330\"/><rect x=\"70\" y=\"76\" width=\"80\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"110\" y=\"115\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Rₚ</text><rect x=\"190\" y=\"76\" width=\"80\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"230\" y=\"115\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R</text><path d=\"M150 85 H190 M270 85 H330\"/><path d=\"M115 42 H45 M115 42 V72\" marker-end=\"url(#ar)\"/><circle cx=\"45\" cy=\"85\" r=\"3.5\" fill=\"#222\"/><path d=\"M130 185 V215 M145 192 V208 M145 200 H205 M250 200 L220 182\"/><text x=\"120\" y=\"180\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E,r</text><text x=\"235\" y=\"222\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">S</text><text x=\"185\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">甲</text><path d=\"M400 220 V40 M400 220 H610\" marker-end=\"url(#ar)\"/><text x=\"430\" y=\"48\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" stroke=\"none\">P/W</text><text x=\"600\" y=\"245\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Rₚ/Ω</text><path d=\"M425 195 Q455 85 510 78 Q560 85 595 175\"/><path d=\"M445 220 V150 H400 M510 220 V78 H400 M575 220 V150 H445\" stroke=\"#1899b8\" stroke-dasharray=\"5 4\"/><text x=\"390\" y=\"85\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">P₂</text><text x=\"390\" y=\"156\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">P₁</text><text x=\"445\" y=\"242\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">3</text><text x=\"510\" y=\"242\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₁</text><text x=\"575\" y=\"242\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₂</text><text x=\"395\" y=\"242\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">O</text><text x=\"505\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">乙</text></svg>"
+  },
+  {
+   "id": "MOCK-DY7-PHYS-BIXIU3-08",
+   "no": 8,
+   "paperId": "mock-dy7-phys-bixiu3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "如图所示，在直角坐标系 xOy 中有 a、b、c、d 四点，c 点坐标为 (−4cm，3cm)。现加上一方向平行于 xOy 平面的匀强电场，b、c、d 三点电势分别为 9V、25V、16V，将一电荷量为 2×10⁻⁵C 的点电荷从 a 点沿 abcd 移动到 d 点，下列说法正确的是（　）（图示转述：坐标单位为 cm，b 在 y 轴上 (0,3)，c 为 (−4,3)，d 为 (−4,0)，a 为 (2,0)，虚线连 c-b、c-d、b-a）",
+   "options": [
+    "A. 坐标原点 O 的电势为 7V",
+    "B. 电场强度的大小为 500V/m",
+    "C. 该点电荷在 a 点的电势能为 2×10⁻⁴J",
+    "D. 该点电荷从 a 点移动到 d 点的过程中，电场力做功为 8×10⁻⁴J"
+   ],
+   "answer": "B",
+   "analysis": "独立复算与原答案 B 一致：由 c、b 电势差得场强 x 分量大小为 (25−9)V/0.04m=400V/m，由 c、d 得 y 分量大小为 (25−16)V/0.03m=300V/m，故 E=√(400²+300²)V/m=500V/m，B 对；电势分布 φ(x,y)=−400x+300y（x、y 以 m 计）给出 φ_O=0，A 错；φ_a=−8V，电势能 E_p=qφ_a=−1.6×10⁻⁴J，C 错；电场力做功 W=q(φ_a−φ_d)=2×10⁻⁵×(−8−16)J=−4.8×10⁻⁴J，D 错。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "匀强电场",
+    "电势分布",
+    "电场力做功"
+   ],
+   "checkpointTags": [
+    "匀强电场中等分法找等势点、作等势线定场强方向",
+    "公式 U=Ed 的推导",
+    "电势差与静电力做功 UAB=WAB/q",
+    "电势的定义式 φ=Ep/q"
+   ],
+   "source": "2025-2026学年高二物理上学期期中模拟卷（人教版2019必修第三册第9-12章，抖音公开帖试题页+参考答案页）第8题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 300\" width=\"440\" height=\"300\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M60 245 H410 M235 275 V35\" marker-end=\"url(#ar)\"/><text x=\"262\" y=\"45\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" stroke=\"none\">y/cm</text><text x=\"398\" y=\"268\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x/cm</text><path d=\"M95 85 H235 M95 85 V245 M235 85 L320 245\" stroke=\"#1899b8\" stroke-dasharray=\"6 5\"/><circle cx=\"95\" cy=\"85\" r=\"4\" fill=\"#222\"/><circle cx=\"235\" cy=\"85\" r=\"4\" fill=\"#222\"/><circle cx=\"95\" cy=\"245\" r=\"4\" fill=\"#222\"/><circle cx=\"320\" cy=\"245\" r=\"4\" fill=\"#222\"/><text x=\"78\" y=\"82\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">c</text><text x=\"252\" y=\"82\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">b</text><text x=\"78\" y=\"242\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">d</text><text x=\"338\" y=\"242\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">a</text><text x=\"95\" y=\"268\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">−4</text><text x=\"165\" y=\"268\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">−2</text><text x=\"222\" y=\"268\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">0</text><text x=\"320\" y=\"268\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">2</text><text x=\"218\" y=\"92\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">3</text><text x=\"218\" y=\"145\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">2</text><text x=\"218\" y=\"198\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">1</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 300\" width=\"440\" height=\"300\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M60 245 H410 M235 275 V35\" marker-end=\"url(#ar)\"/><text x=\"262\" y=\"45\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" stroke=\"none\">y/cm</text><text x=\"398\" y=\"268\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x/cm</text><path d=\"M95 85 H235 M95 85 V245 M235 85 L320 245\" stroke=\"#1899b8\" stroke-dasharray=\"6 5\"/><circle cx=\"95\" cy=\"85\" r=\"4\" fill=\"#222\"/><circle cx=\"235\" cy=\"85\" r=\"4\" fill=\"#222\"/><circle cx=\"95\" cy=\"245\" r=\"4\" fill=\"#222\"/><circle cx=\"320\" cy=\"245\" r=\"4\" fill=\"#222\"/><text x=\"78\" y=\"82\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">c</text><text x=\"252\" y=\"82\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">b</text><text x=\"78\" y=\"242\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">d</text><text x=\"338\" y=\"242\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">a</text><text x=\"95\" y=\"268\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">−4</text><text x=\"165\" y=\"268\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">−2</text><text x=\"222\" y=\"268\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">0</text><text x=\"320\" y=\"268\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">2</text><text x=\"218\" y=\"92\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">3</text><text x=\"218\" y=\"145\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">2</text><text x=\"218\" y=\"198\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">1</text></svg>"
+  },
+  {
+   "id": "MOCK-DY7-PHYS-BIXIU3-09",
+   "no": 9,
+   "paperId": "mock-dy7-phys-bixiu3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 4,
+   "stem": "如图，用灵敏电流表 G 和电阻箱 R 串联改装成一个电压表，灵敏电流表 G 的满偏电流为 I_g=2mA，内阻为 R_g=300Ω，电阻箱 R 接入电路的阻值为 R=1200Ω，则（　）（图示转述：表头 G 与可变电阻 R 串联后引出两接线端）",
+   "options": [
+    "A. 灵敏电流表 G 的满偏电压为 U_g=600V",
+    "B. 改装后的电压表的量程为 3V",
+    "C. 灵敏电流表 G 原表盘上 1mA 刻度线对应的电压值为 1.5V",
+    "D. 若减小电阻箱 R 接入电路的阻值，则改装后的电压表的量程增大"
+   ],
+   "answer": "BC",
+   "analysis": "独立复算与原答案 BC 一致：U_g=I_gR_g=2×10⁻³×300V=0.6V，A 错；量程 U=I_g(R_g+R)=2×10⁻³×1500V=3V，B 对；电流 1mA 时电压为 1×10⁻³×1500V=1.5V，C 对；减小 R 则量程减小，D 错。",
+   "tags": [
+    "必修三·第十一章 电路及其应用",
+    "电表改装",
+    "电压表量程",
+    "表头参数"
+   ],
+   "checkpointTags": [
+    "表头的三个参数 Ig、Rg、Ug=IgRg",
+    "改装为电压表",
+    "改装后量程与倍率 n 的关系计算"
+   ],
+   "source": "2025-2026学年高二物理上学期期中模拟卷（人教版2019必修第三册第9-12章，抖音公开帖试题页+参考答案页）第9题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 200\" width=\"400\" height=\"200\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M60 160 V70 H105 M145 70 H180 M250 70 H320 V160\"/><circle cx=\"125\" cy=\"70\" r=\"17\" fill=\"#fdf3c9\"/><text x=\"125\" y=\"75\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">G</text><rect x=\"180\" y=\"61\" width=\"70\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"215\" y=\"102\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R</text><path d=\"M195 92 L245 42\" marker-end=\"url(#ar)\"/><circle cx=\"60\" cy=\"165\" r=\"4\" fill=\"white\"/><circle cx=\"320\" cy=\"165\" r=\"4\" fill=\"white\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 200\" width=\"400\" height=\"200\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M60 160 V70 H105 M145 70 H180 M250 70 H320 V160\"/><circle cx=\"125\" cy=\"70\" r=\"17\" fill=\"#fdf3c9\"/><text x=\"125\" y=\"75\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">G</text><rect x=\"180\" y=\"61\" width=\"70\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"215\" y=\"102\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R</text><path d=\"M195 92 L245 42\" marker-end=\"url(#ar)\"/><circle cx=\"60\" cy=\"165\" r=\"4\" fill=\"white\"/><circle cx=\"320\" cy=\"165\" r=\"4\" fill=\"white\"/></svg>"
+  },
+  {
+   "id": "MOCK-DY7-PHYS-BIXIU3-10",
+   "no": 10,
+   "paperId": "mock-dy7-phys-bixiu3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 4,
+   "stem": "如图所示，M、N 是两块水平放置的平行金属板，R₀ 为定值电阻，R₁ 和 R₂ 为可变电阻，开关 S 闭合。质量为 m 的带正电荷的微粒从 P 点以水平速度 v₀ 射入金属板间，沿曲线打在 N 板上的 O 点。若经下列调整后，微粒仍从 P 点以水平速度 v₀ 射入，则关于微粒打在 N 板上的位置说法正确的是（　）（图示转述：M 为上板、N 为下板，M 经 R₂ 接到 R₀ 与 R₁ 的公共上端，N 经开关 S 接到 R₀ 下端与电源正极（长线），R₁ 下端接电源负极（短线），即 R₀ 与 R₁ 串联、极板间电压等于 R₀ 两端电压且 M 板电势低于 N 板，板间电场方向向上、与重力方向相反）",
+   "options": [
+    "A. 断开开关 S，M 极板稍微上移，粒子打在 O 点右侧",
+    "B. 断开开关 S，N 极板稍微下移，粒子打在 O 点右侧",
+    "C. 保持开关 S 闭合，增大 R₁，粒子打在 O 点左侧",
+    "D. 保持开关 S 闭合，增大 R₂，粒子打在 O 点左侧"
+   ],
+   "answer": "BC",
+   "analysis": "独立复算与原答案 BC 一致：极板间电场向上，正电荷受电场力向上、与重力反向，合加速度向下。断开 S 后极板电荷量不变，板间场强 E 由面电荷密度决定、不随板距改变；M 上移时微粒到 N 板的竖直距离不变，仍打在 O 点，A 错；N 下移时下落距离增大、时间变长，打在 O 点右侧，B 对；S 闭合时极板电压等于 R₀ 两端电压，增大 R₁ 使电流减小、R₀ 电压减小、向上电场力减小，向下合加速度增大、下落时间变短，打在 O 点左侧，C 对；R₂ 所在支路无电流，改变 R₂ 不影响极板电压，仍打在 O 点，D 错。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "平行板电容器动态分析",
+    "含容电路",
+    "类平抛"
+   ],
+   "checkpointTags": [
+    "两类基本情形（始终接电源 U 不变 / 充电后断开 Q 不变）",
+    "改变板间距离 d 时各量变化",
+    "电容器两端电压等于与之并联部分的电压",
+    "类平抛运动的分解方法",
+    "电路稳定时电容器所在支路视为断路"
+   ],
+   "source": "2025-2026学年高二物理上学期期中模拟卷（人教版2019必修第三册第9-12章，抖音公开帖试题页+参考答案页）第10题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 300\" width=\"560\" height=\"300\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M70 105 H300 M70 195 H300\" stroke-width=\"3\"/><text x=\"55\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M</text><text x=\"55\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">N</text><circle cx=\"45\" cy=\"150\" r=\"4\" fill=\"#222\"/><path d=\"M55 150 H115\" marker-end=\"url(#ar)\"/><text x=\"85\" y=\"138\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">v₀</text><text x=\"45\" y=\"175\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P</text><circle cx=\"215\" cy=\"190\" r=\"4\" fill=\"#222\"/><text x=\"215\" y=\"178\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><path d=\"M150 105 V55 H195 M275 55 H375 M375 55 H470 V95\"/><rect x=\"195\" y=\"46\" width=\"80\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"235\" y=\"40\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₂</text><path d=\"M210 72 L262 30\" marker-end=\"url(#ar)\"/><path d=\"M375 55 V105 M470 55 V95\"/><rect x=\"364\" y=\"105\" width=\"22\" height=\"80\" fill=\"#fdf3c9\"/><text x=\"405\" y=\"150\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₀</text><rect x=\"459\" y=\"95\" width=\"22\" height=\"80\" fill=\"#fdf3c9\"/><text x=\"500\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₁</text><path d=\"M448 168 L505 108\" marker-end=\"url(#ar)\"/><path d=\"M375 185 V250 M470 175 V250 H420 M355 250 H320 M180 250 H120 V195\"/><path d=\"M385 228 V272 M405 238 V262\"/><text x=\"400\" y=\"292\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><path d=\"M255 250 L300 232\"/><circle cx=\"250\" cy=\"250\" r=\"3.5\" fill=\"white\"/><text x=\"275\" y=\"272\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">S</text><circle cx=\"375\" cy=\"55\" r=\"3.5\" fill=\"#222\"/><circle cx=\"375\" cy=\"250\" r=\"3.5\" fill=\"#222\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 300\" width=\"560\" height=\"300\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M70 105 H300 M70 195 H300\" stroke-width=\"3\"/><text x=\"55\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M</text><text x=\"55\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">N</text><circle cx=\"45\" cy=\"150\" r=\"4\" fill=\"#222\"/><path d=\"M55 150 H115\" marker-end=\"url(#ar)\"/><text x=\"85\" y=\"138\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">v₀</text><text x=\"45\" y=\"175\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P</text><circle cx=\"215\" cy=\"190\" r=\"4\" fill=\"#222\"/><text x=\"215\" y=\"178\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><path d=\"M150 105 V55 H195 M275 55 H375 M375 55 H470 V95\"/><rect x=\"195\" y=\"46\" width=\"80\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"235\" y=\"40\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₂</text><path d=\"M210 72 L262 30\" marker-end=\"url(#ar)\"/><path d=\"M375 55 V105 M470 55 V95\"/><rect x=\"364\" y=\"105\" width=\"22\" height=\"80\" fill=\"#fdf3c9\"/><text x=\"405\" y=\"150\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₀</text><rect x=\"459\" y=\"95\" width=\"22\" height=\"80\" fill=\"#fdf3c9\"/><text x=\"500\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₁</text><path d=\"M448 168 L505 108\" marker-end=\"url(#ar)\"/><path d=\"M375 185 V250 M470 175 V250 H420 M355 250 H320 M180 250 H120 V195\"/><path d=\"M385 228 V272 M405 238 V262\"/><text x=\"400\" y=\"292\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><path d=\"M255 250 L300 232\"/><circle cx=\"250\" cy=\"250\" r=\"3.5\" fill=\"white\"/><text x=\"275\" y=\"272\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">S</text><circle cx=\"375\" cy=\"55\" r=\"3.5\" fill=\"#222\"/><circle cx=\"375\" cy=\"250\" r=\"3.5\" fill=\"#222\"/></svg>"
+  },
+  {
+   "id": "MOCK-DY7-PHYS-BIXIU3-11",
+   "no": 11,
+   "paperId": "mock-dy7-phys-bixiu3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 4,
+   "stem": "如图所示，在地面上方的水平匀强电场中，一个质量为 m、带正电的电荷量为 q 的小球，系在一根长为 R 的绝缘细线的一端，可以在竖直平面内绕 O 点做圆周运动。AB 为圆周的水平直径，CD 为竖直直径。已知重力加速度的大小为 g，电场强度 E=√3mg/q。若小球恰能在竖直平面内绕 O 点做圆周运动，不计空气阻力，则下列说法正确的是（　）（图示转述：电场方向水平向右，A 在圆周最左点、B 在最右点、D 在最高点、C 在最低点，小球图示位置在 A 点）",
+   "options": [
+    "A. 小球运动到 C 点时细线的拉力最大",
+    "B. 小球运动到 B 点时的电势能最大",
+    "C. 小球运动到 B 点时的机械能最大",
+    "D. 小球运动过程中的最小速度为 √(2gR)"
+   ],
+   "answer": "CD",
+   "analysis": "独立复算与原答案 CD 一致：qE=√3mg 与重力合成等效重力 mg′=2mg，方向与竖直方向成 60° 指向右下方。拉力最大在等效最低点（B、C 之间），不在 C 点，A 错；B 点电势最低，正电荷电势能最小，B 错；机械能变化等于电场力做功，B 点电势能最小故机械能最大，C 对；恰能做圆周运动时最小速度在等效最高点，v_min=√(g′R)=√(2gR)，D 对。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "等效重力",
+    "竖直面圆周运动",
+    "机械能与电势能"
+   ],
+   "checkpointTags": [
+    "电场力做功与能量转化的综合计算",
+    "带电粒子在组合场（重力+电场）中的曲线运动定性分析",
+    "电势与电势能的综合判断（正、负电荷分别讨论）"
+   ],
+   "source": "2025-2026学年高二物理上学期期中模拟卷（人教版2019必修第三册第9-12章，抖音公开帖试题页+参考答案页）第11题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" width=\"420\" height=\"280\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M35 45 H385\" marker-end=\"url(#ar)\"/><path d=\"M35 105 H385\" marker-end=\"url(#ar)\"/><path d=\"M35 185 H385\" marker-end=\"url(#ar)\"/><path d=\"M35 245 H385\" marker-end=\"url(#ar)\"/><text x=\"365\" y=\"90\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><circle cx=\"200\" cy=\"145\" r=\"85\" stroke=\"#1899b8\" stroke-dasharray=\"6 5\"/><path d=\"M115 145 H285 M200 60 V230\" stroke-dasharray=\"5 4\"/><circle cx=\"115\" cy=\"145\" r=\"9\" fill=\"#bbb\"/><circle cx=\"200\" cy=\"145\" r=\"3.5\" fill=\"#222\"/><path d=\"M124 145 H196\"/><text x=\"95\" y=\"150\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"305\" y=\"150\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"200\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><text x=\"200\" y=\"252\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><text x=\"215\" y=\"138\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" width=\"420\" height=\"280\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M35 45 H385\" marker-end=\"url(#ar)\"/><path d=\"M35 105 H385\" marker-end=\"url(#ar)\"/><path d=\"M35 185 H385\" marker-end=\"url(#ar)\"/><path d=\"M35 245 H385\" marker-end=\"url(#ar)\"/><text x=\"365\" y=\"90\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><circle cx=\"200\" cy=\"145\" r=\"85\" stroke=\"#1899b8\" stroke-dasharray=\"6 5\"/><path d=\"M115 145 H285 M200 60 V230\" stroke-dasharray=\"5 4\"/><circle cx=\"115\" cy=\"145\" r=\"9\" fill=\"#bbb\"/><circle cx=\"200\" cy=\"145\" r=\"3.5\" fill=\"#222\"/><path d=\"M124 145 H196\"/><text x=\"95\" y=\"150\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"305\" y=\"150\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"200\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><text x=\"200\" y=\"252\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><text x=\"215\" y=\"138\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text></svg>"
+  },
+  {
+   "id": "MOCK-DY7-PHYS-BIXIU3-14",
+   "no": 14,
+   "paperId": "mock-dy7-phys-bixiu3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "实验",
+   "score": 9,
+   "stem": "（9 分）某同学用伏安法测一节干电池的电动势和内阻，现备有下列器材：A. 待测干电池一节；B. 电流表 1：量程 0~0.6A，内阻 r=0.2Ω；C. 电流表 2：量程 0~0.6A，内阻约为 0.1Ω；D. 电压表 1：量程 0~3V，内阻未知；E. 电压表 2：量程 0~15V，内阻未知；F. 滑动变阻器：0~10Ω，2A；G. 开关、导线若干。(1) 伏安法测电池电动势和内阻的实验中，由于电流表和电压表内阻的影响，测量结果存在系统误差。在现有器材的条件下，要尽可能准确地测量电池的电动势和内阻。在上述器材中请选择适当的器材：电流表____、电压表____（填写选项前的字母）；(2) 实验电路图应选择图中的____（填“甲”或“乙”）；(3) 根据实验中电流表和电压表的示数得到了如图丙所示的 U-I 图象，则在修正了实验系统误差后，干电池的电动势 E=____V，内电阻=____Ω。（图示转述：甲图电流表在干路中与电源串联、电压表并联在滑动变阻器两端；乙图电流表与滑动变阻器串联成一支路、电压表并联在该支路两端；丙图 U-I 图线纵轴从 1.0V 起，延长线与纵轴交于 1.5V，图线在 U=1.0V 时 I=0.5A）",
+   "options": [],
+   "answer": "(1) B；D　(2) 甲　(3) 1.5；0.8",
+   "analysis": "独立复算与原答案一致：干电池电动势约 1.5V，电压表选 0~3V 的 D；要修正系统误差需用内阻已知的电流表 B，并用甲图（电流表测干路总电流、电压表测滑动变阻器电压），此时 U=E−I(r+r_A)，图线纵截距即 E=1.5V，斜率大小 (1.5−1.0)/0.5Ω=1.0Ω=r+0.2Ω，故内电阻 r=0.8Ω。",
+   "tags": [
+    "必修三·第十二章 电能 能量守恒定律",
+    "实验：测量电源的电动势和内阻",
+    "系统误差修正",
+    "U-I图像"
+   ],
+   "checkpointTags": [
+    "伏安法原理 U=E−Ir 与实验电路",
+    "U-I 图像处理",
+    "器材选择与量程匹配",
+    "图像纵轴不从零开始时的截距与斜率处理"
+   ],
+   "source": "2025-2026学年高二物理上学期期中模拟卷（人教版2019必修第三册第9-12章，抖音公开帖试题页+参考答案页）第14题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 280\" width=\"720\" height=\"280\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M35 70 H70 M140 70 H185 V170 M35 70 V140 M185 140 H35 M35 170 H185\"/><rect x=\"70\" y=\"61\" width=\"70\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"105\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R</text><path d=\"M105 38 H55 M105 38 V57\" marker-end=\"url(#ar)\"/><circle cx=\"110\" cy=\"140\" r=\"15\" fill=\"#fdf3c9\"/><text x=\"110\" y=\"145\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">V</text><circle cx=\"65\" cy=\"170\" r=\"15\" fill=\"#fdf3c9\"/><text x=\"65\" y=\"175\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><path d=\"M80 170 H185\"/><path d=\"M97 158 V182 M109 164 V176 M140 170 L167 155\"/><text x=\"103\" y=\"200\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E,r</text><text x=\"167\" y=\"188\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">S</text><text x=\"110\" y=\"228\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">甲</text><path d=\"M265 70 H300 M370 70 H415 V170 M265 70 V140 M415 140 H265 M265 170 H415\"/><rect x=\"300\" y=\"61\" width=\"70\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"335\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R</text><path d=\"M335 38 H285 M335 38 V57\" marker-end=\"url(#ar)\"/><circle cx=\"340\" cy=\"140\" r=\"15\" fill=\"#fdf3c9\"/><text x=\"340\" y=\"145\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">V</text><circle cx=\"393\" cy=\"70\" r=\"15\" fill=\"#fdf3c9\"/><text x=\"393\" y=\"75\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><path d=\"M265 170 H320 M350 170 H415\"/><path d=\"M327 158 V182 M339 164 V176 M370 170 L397 155\"/><text x=\"333\" y=\"200\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E,r</text><text x=\"397\" y=\"188\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">S</text><text x=\"340\" y=\"228\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">乙</text><path d=\"M520 220 V45 M520 220 H695\" marker-end=\"url(#ar)\"/><text x=\"548\" y=\"55\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" stroke=\"none\">U/V</text><text x=\"685\" y=\"242\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">I/A</text><path d=\"M520 70 L610 220\"/><text x=\"508\" y=\"76\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">1.5</text><text x=\"508\" y=\"226\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">1.0</text><text x=\"610\" y=\"242\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">0.5</text><text x=\"512\" y=\"242\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">0</text><text x=\"605\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">丙</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 280\" width=\"720\" height=\"280\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M35 70 H70 M140 70 H185 V170 M35 70 V140 M185 140 H35 M35 170 H185\"/><rect x=\"70\" y=\"61\" width=\"70\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"105\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R</text><path d=\"M105 38 H55 M105 38 V57\" marker-end=\"url(#ar)\"/><circle cx=\"110\" cy=\"140\" r=\"15\" fill=\"#fdf3c9\"/><text x=\"110\" y=\"145\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">V</text><circle cx=\"65\" cy=\"170\" r=\"15\" fill=\"#fdf3c9\"/><text x=\"65\" y=\"175\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><path d=\"M80 170 H185\"/><path d=\"M97 158 V182 M109 164 V176 M140 170 L167 155\"/><text x=\"103\" y=\"200\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E,r</text><text x=\"167\" y=\"188\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">S</text><text x=\"110\" y=\"228\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">甲</text><path d=\"M265 70 H300 M370 70 H415 V170 M265 70 V140 M415 140 H265 M265 170 H415\"/><rect x=\"300\" y=\"61\" width=\"70\" height=\"18\" fill=\"#fdf3c9\"/><text x=\"335\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R</text><path d=\"M335 38 H285 M335 38 V57\" marker-end=\"url(#ar)\"/><circle cx=\"340\" cy=\"140\" r=\"15\" fill=\"#fdf3c9\"/><text x=\"340\" y=\"145\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">V</text><circle cx=\"393\" cy=\"70\" r=\"15\" fill=\"#fdf3c9\"/><text x=\"393\" y=\"75\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><path d=\"M265 170 H320 M350 170 H415\"/><path d=\"M327 158 V182 M339 164 V176 M370 170 L397 155\"/><text x=\"333\" y=\"200\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E,r</text><text x=\"397\" y=\"188\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">S</text><text x=\"340\" y=\"228\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">乙</text><path d=\"M520 220 V45 M520 220 H695\" marker-end=\"url(#ar)\"/><text x=\"548\" y=\"55\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" stroke=\"none\">U/V</text><text x=\"685\" y=\"242\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">I/A</text><path d=\"M520 70 L610 220\"/><text x=\"508\" y=\"76\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">1.5</text><text x=\"508\" y=\"226\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">1.0</text><text x=\"610\" y=\"242\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">0.5</text><text x=\"512\" y=\"242\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">0</text><text x=\"605\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">丙</text></svg>"
+  },
+  {
+   "id": "MOCK-DY7-PHYS-BIXIU3-15",
+   "no": 15,
+   "paperId": "mock-dy7-phys-bixiu3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 11,
+   "stem": "（11 分）如图所示，电源电动势为 E=6V、内阻为 r，电压表和电流表都可看作理想电表。调节变阻箱阻值为 27.5Ω，此时电机没有转动、电压表和电流表的示数分别为 0.4V 和 0.2A；再次调节变阻箱阻值为 R₁，电机正常工作，电压表示数和电流表示数分别变为 3V 和 0.3A。求：(1) 电源的内阻 r 和电动机的内阻 r_M；(2) 电动机正常工作时的输出功率；(3) 在变阻箱阻值为 R₁ 的情况下，正在运行的电动机因某原因突然卡住不转，但没有烧坏，此时电动机的发热功率又为多少？（图示转述：电动机 M 与变阻箱 R、电流表、开关、电源串联成回路，电压表并联在电动机两端）",
+   "options": [],
+   "answer": "(1) r=0.5Ω，r_M=2Ω；(2) 0.72W；(3) 0.5W",
+   "analysis": "独立复算与原答案一致：(1) 电机不转时为纯电阻，r_M=U₁/I₁=0.4/0.2Ω=2Ω；r=E/I₁−27.5Ω−r_M=30−27.5−2=0.5Ω。(2) 正常工作时输入功率 P_M=U₂I₂=0.9W，发热功率 I₂²r_M=0.18W，输出功率 P_出=0.9−0.18=0.72W。(3) 正常工作时 R₁=(E−U₂)/I₂−r=9.5Ω；卡住后电流 I₃=E/(r+r_M+R₁)=6/12A=0.5A，发热功率 I₃²r_M=0.5W。",
+   "tags": [
+    "必修三·第十二章 电能 能量守恒定律",
+    "非纯电阻电路",
+    "电动机模型",
+    "输出功率与发热功率"
+   ],
+   "checkpointTags": [
+    "非纯电阻电路的能量关系",
+    "电动机模型",
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导",
+    "焦耳定律 Q=I²Rt 与热功率 P热=I²R"
+   ],
+   "source": "2025-2026学年高二物理上学期期中模拟卷（人教版2019必修第三册第9-12章，抖音公开帖试题页+参考答案页）第15题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 300\" width=\"440\" height=\"300\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M90 55 H270 M270 55 V95 M270 160 V195 M270 240 H150 M90 240 V205 M90 55 V120\"/><circle cx=\"270\" cy=\"128\" r=\"18\" fill=\"#fdf3c9\"/><text x=\"270\" y=\"133\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M</text><circle cx=\"360\" cy=\"128\" r=\"18\" fill=\"#fdf3c9\"/><text x=\"360\" y=\"133\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">V</text><path d=\"M270 55 H360 V110 M360 146 V195 H270\"/><rect x=\"258\" y=\"195\" width=\"24\" height=\"50\" fill=\"#fdf3c9\"/><text x=\"305\" y=\"225\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R</text><path d=\"M252 238 L300 198\" marker-end=\"url(#ar)\"/><path d=\"M72 120 H108 M80 135 H100 M90 135 V175\"/><text x=\"48\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E,r</text><path d=\"M90 205 L118 182\"/><circle cx=\"90\" cy=\"205\" r=\"3.5\" fill=\"white\"/><text x=\"72\" y=\"230\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">S</text><path d=\"M150 240 H185 M225 240 H270\"/><circle cx=\"205\" cy=\"240\" r=\"16\" fill=\"#fdf3c9\"/><text x=\"205\" y=\"245\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"270\" cy=\"55\" r=\"3.5\" fill=\"#222\"/><circle cx=\"270\" cy=\"195\" r=\"3.5\" fill=\"#222\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 300\" width=\"440\" height=\"300\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M90 55 H270 M270 55 V95 M270 160 V195 M270 240 H150 M90 240 V205 M90 55 V120\"/><circle cx=\"270\" cy=\"128\" r=\"18\" fill=\"#fdf3c9\"/><text x=\"270\" y=\"133\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M</text><circle cx=\"360\" cy=\"128\" r=\"18\" fill=\"#fdf3c9\"/><text x=\"360\" y=\"133\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">V</text><path d=\"M270 55 H360 V110 M360 146 V195 H270\"/><rect x=\"258\" y=\"195\" width=\"24\" height=\"50\" fill=\"#fdf3c9\"/><text x=\"305\" y=\"225\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R</text><path d=\"M252 238 L300 198\" marker-end=\"url(#ar)\"/><path d=\"M72 120 H108 M80 135 H100 M90 135 V175\"/><text x=\"48\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E,r</text><path d=\"M90 205 L118 182\"/><circle cx=\"90\" cy=\"205\" r=\"3.5\" fill=\"white\"/><text x=\"72\" y=\"230\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">S</text><path d=\"M150 240 H185 M225 240 H270\"/><circle cx=\"205\" cy=\"240\" r=\"16\" fill=\"#fdf3c9\"/><text x=\"205\" y=\"245\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"270\" cy=\"55\" r=\"3.5\" fill=\"#222\"/><circle cx=\"270\" cy=\"195\" r=\"3.5\" fill=\"#222\"/></svg>"
+  },
+  {
+   "id": "MOCK-DY7-PHYS-BIXIU3-16",
+   "no": 16,
+   "paperId": "mock-dy7-phys-bixiu3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "（12 分）如图，用一长 L=20cm、不可伸长的绝缘轻绳将一带电小球悬挂于 O 点，O 点离水平地面高 h=48cm，小球质量 m=1.0×10⁻³kg。加一范围足够大的水平向左的匀强电场，场强大小 E=3.0×10⁵N/C，平衡时小球静止于 A 点，此时轻绳与竖直方向夹角 θ=37°。现将小球拉到 O 点正下方 B 点（绳子刚好伸直），由静止释放。带电小球可视为质点，sin37°=0.6，g 取 10m/s²，求：(1) 小球所带电性和电荷量 q；(2) 小球第一次经过 A 点时的速度大小；(3) 当小球第一次运动到 A 点时立即剪断轻绳，小球运动到与 A 点等高处时与 A 点的水平距离 x。（图示转述：电场方向水平向左，A 在 O 点右下方、绳与竖直方向成 θ 角，B 在 O 点正下方）",
+   "options": [],
+   "answer": "(1) 带负电，q=2.5×10⁻⁸C；(2) 1m/s；(3) 0.15m",
+   "analysis": "独立复算与原答案一致：(1) 平衡时电场力水平向右、与场强反向，小球带负电；tanθ=qE/(mg)，q=mg·tan37°/E=1.0×10⁻³×10×0.75/(3.0×10⁵)C=2.5×10⁻⁸C。(2) B 到 A 由动能定理 qELsinθ−mgL(1−cosθ)=½mv_A²，代入 qE=0.75mg、L=0.20m 得 v_A=1m/s。(3) 剪断后小球速度方向与绳垂直、与水平方向成 37° 斜向上，竖直分量 v_A·sin37°=0.6m/s，回到等高处用时 t=2×0.6/10s=0.12s；水平方向初速 v_A·cos37°=0.8m/s、加速度 a=qE/m=7.5m/s² 向右，x=0.8×0.12+½×7.5×0.12²=0.15m。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "带电小球平衡",
+    "动能定理",
+    "剪断绳后类抛体运动"
+   ],
+   "checkpointTags": [
+    "悬挂带电小球的共点力平衡",
+    "电场力做功与能量转化的综合计算",
+    "类平抛运动的分解方法"
+   ],
+   "source": "2025-2026学年高二物理上学期期中模拟卷（人教版2019必修第三册第9-12章，抖音公开帖试题页+参考答案页）第16题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 320\" width=\"440\" height=\"320\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M120 35 H300 M60 290 H380\" stroke-width=\"2\"/><path d=\"M120 35 L108 22\"/><path d=\"M138 35 L126 22\"/><path d=\"M156 35 L144 22\"/><path d=\"M174 35 L162 22\"/><path d=\"M192 35 L180 22\"/><path d=\"M210 35 L198 22\"/><path d=\"M228 35 L216 22\"/><path d=\"M246 35 L234 22\"/><path d=\"M80 290 L68 303\"/><path d=\"M116 290 L104 303\"/><path d=\"M152 290 L140 303\"/><path d=\"M188 290 L176 303\"/><path d=\"M224 290 L212 303\"/><path d=\"M260 290 L248 303\"/><path d=\"M296 290 L284 303\"/><path d=\"M332 290 L320 303\"/><path d=\"M350 80 H80\" marker-end=\"url(#ar)\"/><path d=\"M350 130 H80\" marker-end=\"url(#ar)\"/><path d=\"M350 180 H80\" marker-end=\"url(#ar)\"/><path d=\"M350 230 H80\" marker-end=\"url(#ar)\"/><path d=\"M350 270 H80\" marker-end=\"url(#ar)\"/><text x=\"65\" y=\"125\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><path d=\"M185 35 V290 M185 35 L285 185\" stroke-dasharray=\"1 0\"/><path d=\"M185 90 V210\" stroke=\"#1899b8\" stroke-dasharray=\"5 4\"/><circle cx=\"285\" cy=\"190\" r=\"10\" fill=\"#bbb\"/><circle cx=\"185\" cy=\"210\" r=\"10\" fill=\"#bbb\"/><text x=\"168\" y=\"55\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"215\" y=\"80\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">θ</text><text x=\"252\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">L</text><text x=\"308\" y=\"195\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"185\" y=\"235\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><path d=\"M110 290 V35\" marker-end=\"url(#ar)\"/><text x=\"95\" y=\"170\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">h</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 320\" width=\"440\" height=\"320\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M120 35 H300 M60 290 H380\" stroke-width=\"2\"/><path d=\"M120 35 L108 22\"/><path d=\"M138 35 L126 22\"/><path d=\"M156 35 L144 22\"/><path d=\"M174 35 L162 22\"/><path d=\"M192 35 L180 22\"/><path d=\"M210 35 L198 22\"/><path d=\"M228 35 L216 22\"/><path d=\"M246 35 L234 22\"/><path d=\"M80 290 L68 303\"/><path d=\"M116 290 L104 303\"/><path d=\"M152 290 L140 303\"/><path d=\"M188 290 L176 303\"/><path d=\"M224 290 L212 303\"/><path d=\"M260 290 L248 303\"/><path d=\"M296 290 L284 303\"/><path d=\"M332 290 L320 303\"/><path d=\"M350 80 H80\" marker-end=\"url(#ar)\"/><path d=\"M350 130 H80\" marker-end=\"url(#ar)\"/><path d=\"M350 180 H80\" marker-end=\"url(#ar)\"/><path d=\"M350 230 H80\" marker-end=\"url(#ar)\"/><path d=\"M350 270 H80\" marker-end=\"url(#ar)\"/><text x=\"65\" y=\"125\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><path d=\"M185 35 V290 M185 35 L285 185\" stroke-dasharray=\"1 0\"/><path d=\"M185 90 V210\" stroke=\"#1899b8\" stroke-dasharray=\"5 4\"/><circle cx=\"285\" cy=\"190\" r=\"10\" fill=\"#bbb\"/><circle cx=\"185\" cy=\"210\" r=\"10\" fill=\"#bbb\"/><text x=\"168\" y=\"55\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"215\" y=\"80\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">θ</text><text x=\"252\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">L</text><text x=\"308\" y=\"195\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"185\" y=\"235\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><path d=\"M110 290 V35\" marker-end=\"url(#ar)\"/><text x=\"95\" y=\"170\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">h</text></svg>"
+  },
+  {
+   "id": "MOCK-DY7-PHYS-BIXIU3-17",
+   "no": 17,
+   "paperId": "mock-dy7-phys-bixiu3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 14,
+   "stem": "（14 分）如图所示，竖直平面 xOy 内，第一象限和第三象限有水平向右的匀强电场，场强大小均为 E。悬点在 A(0,L)，长为 L 的绝缘细绳悬挂着质量为 m 的带电小球（可视为质点），小球静止时，细绳与竖直方向的夹角 θ=37°。现将小球拉至 B(L,L)，由静止释放，当小球摆到 O 点时（第一次穿过 y 轴），细绳恰好断裂。小球在第三象限中运动一段时间后，再次穿过 y 轴上的 C 点（图上未标出）。重力加速度大小为 g，sin37°=0.6，cos37°=0.8，求：(1) 小球运动到 O 点的速度大小；(2) C 点的坐标；(3) 小球在第三象限运动过程中，动能最小值是多少？求小球从 O 点到动能最小的位置所用时间。（图示转述：第一、三象限电场方向水平向右，第二、四象限无电场；A 在 y 轴上 (0,L)，B 在 (L,L)，虚线为静止时细绳方向、与竖直方向成 θ 角）",
+   "options": [],
+   "answer": "(1) v₀=√(gL/2)；(2) C(0,−16L/9)；(3) E_kmin=4mgL/25，t=(6/25)√(2L/g)",
+   "analysis": "独立复算与原答案一致：(1) 静止时 qE=mg·tan37°=3mg/4；B 到 O 由动能定理 mgL−qEL=½mv₀²，得 v₀=√(gL/2)，方向水平向左。(2) 第三象限中水平加速度 a_x=qE/m=3g/4 向右，小球水平方向先减速后加速、回到 y 轴用时为水平速度减为零时间的 2 倍；竖直方向自由下落，落距 y=½g(2v₀/a_x)²=16L/9，故 C 点坐标为 (0,−16L/9)。(3) 等效重力 G′=√[(qE)²+(mg)²]=5mg/4，等效加速度 g′=5g/4；将 v₀ 沿等效重力方向与垂直方向分解，垂直分量为 4v₀/5 且保持不变，沿等效重力方向分量减为零时动能最小，E_kmin=½m(4v₀/5)²=4mgL/25；所用时间 t=(3v₀/5)/g′=12v₀/(25g)=(6/25)√(2L/g)。",
+   "tags": [
+    "必修三·第十章 静电场中的能量",
+    "等效重力",
+    "分象限电场",
+    "动能最小值"
+   ],
+   "checkpointTags": [
+    "悬挂带电小球的共点力平衡",
+    "电场力做功与能量转化的综合计算",
+    "带电粒子在组合场（重力+电场）中的曲线运动定性分析"
+   ],
+   "source": "2025-2026学年高二物理上学期期中模拟卷（人教版2019必修第三册第9-12章，抖音公开帖试题页+参考答案页）第17题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 340\" width=\"440\" height=\"340\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M70 190 H410 M200 320 V35\" marker-end=\"url(#ar)\"/><text x=\"218\" y=\"48\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" stroke=\"none\">y</text><text x=\"398\" y=\"212\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x</text><text x=\"182\" y=\"212\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">O</text><path d=\"M205 70 H370\" marker-end=\"url(#ar)\"/><path d=\"M205 115 H370\" marker-end=\"url(#ar)\"/><path d=\"M205 160 H370\" marker-end=\"url(#ar)\"/><path d=\"M85 230 H195\" marker-end=\"url(#ar)\"/><path d=\"M85 270 H195\" marker-end=\"url(#ar)\"/><path d=\"M85 310 H195\" marker-end=\"url(#ar)\"/><text x=\"355\" y=\"150\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><text x=\"95\" y=\"332\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><path d=\"M200 85 H300 M200 85 L255 160\" stroke-dasharray=\"6 5\"/><circle cx=\"305\" cy=\"85\" r=\"7\" fill=\"white\"/><text x=\"182\" y=\"90\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">A</text><text x=\"325\" y=\"90\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"222\" y=\"125\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">θ</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 340\" width=\"440\" height=\"340\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L8 3 L0 6 Z\" fill=\"#222\" stroke=\"none\"/></marker></defs><path d=\"M70 190 H410 M200 320 V35\" marker-end=\"url(#ar)\"/><text x=\"218\" y=\"48\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" stroke=\"none\">y</text><text x=\"398\" y=\"212\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x</text><text x=\"182\" y=\"212\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">O</text><path d=\"M205 70 H370\" marker-end=\"url(#ar)\"/><path d=\"M205 115 H370\" marker-end=\"url(#ar)\"/><path d=\"M205 160 H370\" marker-end=\"url(#ar)\"/><path d=\"M85 230 H195\" marker-end=\"url(#ar)\"/><path d=\"M85 270 H195\" marker-end=\"url(#ar)\"/><path d=\"M85 310 H195\" marker-end=\"url(#ar)\"/><text x=\"355\" y=\"150\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><text x=\"95\" y=\"332\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><path d=\"M200 85 H300 M200 85 L255 160\" stroke-dasharray=\"6 5\"/><circle cx=\"305\" cy=\"85\" r=\"7\" fill=\"white\"/><text x=\"182\" y=\"90\" font-size=\"15\" text-anchor=\"end\" fill=\"#222\" stroke=\"none\">A</text><text x=\"325\" y=\"90\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"222\" y=\"125\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">θ</text></svg>"
+  }
+ ]
+}

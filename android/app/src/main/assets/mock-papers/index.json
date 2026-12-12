@@ -1,5 +1,5 @@
 {
- "batch": "小红书第13批OCR入库（2026-12-13，英语收网数理优先）新增15套/269题（数学95、化学72、物理79、生物23；双验闸门：独立复算+原答案对照，不一致/印刷错误/双解/缺页截断跳过明示，无答案自制参考答案，图依赖题figure_audit --gate通过）；逐张OCR+逐题多标签。累计879套、结构化872套/12318题，距25000差12682道。三镜像已同步。语文/地理零新增。",
+ "batch": "抖音第七批OCR入库（2026-12-13）新增5套/75题（数学35、物理30、化学10；截图PDF内嵌原图提取逐题转录，双验闸门：独立复算+原答案对照，缺页/不一致/题面矛盾跳过明示，无答案自制参考答案，图依赖题带SVG图示）；逐题多标签。累计884套、结构化877套/12393题，距25000差12607道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -27067,20 +27067,175 @@
    "title": "生物必修一第四章细胞的物质输入和输出章末达标卷",
    "totalScore": 74,
    "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "高一数学期末试卷（抖音图片套卷4张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dy7-math-gaoyi",
+   "note": "抖音公开帖OCR入库第七批（试题3页齐、第4页内嵌缺失Q21-22跳过，无答案自制参考答案独立复算）；20题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "高一数学期末试卷（抖音图片套卷4张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "未知",
+   "questionCount": 20,
+   "structure": {
+    "objective": 12,
+    "subjective": 8
+   },
+   "structuredFile": "mock-dy7-math-gaoyi.json",
+   "subject": "数学",
+   "title": "高一数学期末试卷",
+   "totalScore": 150,
+   "year": 2021
+  },
+  {
+   "answerFile": {
+    "filename": "高二物理上学期期中模拟卷（必修三）（抖音图片套卷12张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dy7-phys-bixiu3",
+   "note": "抖音公开帖OCR入库第七批（含答案，Q12缺题干/Q13缺页跳过，独立复算与原答案双验一致）；15题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "高二物理上学期期中模拟卷（必修三）（抖音图片套卷12张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 15,
+   "structure": {
+    "objective": 11,
+    "subjective": 4
+   },
+   "structuredFile": "mock-dy7-phys-bixiu3.json",
+   "subject": "物理",
+   "title": "高二物理上学期期中模拟卷（必修三）",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "高二数学期中质量检测（选择性必修一）（抖音图片套卷6张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dy7-math-xuanbi1",
+   "note": "抖音公开帖OCR入库第七批（含答案表，Q14复算与答案不一致跳过、Q17-19缺题干跳过，双验一致）；15题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "高二数学期中质量检测（选择性必修一）（抖音图片套卷6张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 15,
+   "structure": {
+    "objective": 11,
+    "subjective": 4
+   },
+   "structuredFile": "mock-dy7-math-xuanbi1.json",
+   "subject": "数学",
+   "title": "高二数学期中质量检测（选择性必修一）",
+   "totalScore": 150,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高一物理下学期第一次月考卷（必修二）（抖音图片套卷12张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dy7-phys-bixiu2",
+   "note": "抖音公开帖OCR入库第七批（含答案，缺页Q7-9/15/20跳过，独立复算与原答案双验一致）；15题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "高一物理下学期第一次月考卷（必修二）（抖音图片套卷12张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "未知",
+   "questionCount": 15,
+   "structure": {
+    "objective": 11,
+    "subjective": 4
+   },
+   "structuredFile": "mock-dy7-phys-bixiu2.json",
+   "subject": "物理",
+   "title": "高一物理下学期第一次月考卷（必修二）",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高二年级化学期末监测（抖音图片套卷6张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dy7-chem-gaoer",
+   "note": "抖音公开帖OCR入库第七批（第2/5页内嵌缺失跳过8题，无答案自制参考答案独立复算）；10题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "高二年级化学期末监测（抖音图片套卷6张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 10,
+   "structure": {
+    "objective": 8,
+    "subjective": 2
+   },
+   "structuredFile": "mock-dy7-chem-gaoer.json",
+   "subject": "化学",
+   "title": "高二年级化学期末监测",
+   "totalScore": 100,
+   "year": 2026
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 173,
-   "structured": 2163
+   "papers": 174,
+   "structured": 2173
   },
   "数学": {
-   "papers": 188,
-   "structured": 2391
+   "papers": 190,
+   "structured": 2426
   },
   "物理": {
-   "papers": 138,
-   "structured": 1595
+   "papers": 140,
+   "structured": 1625
   },
   "生物": {
    "papers": 162,
@@ -27095,10 +27250,10 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 879,
-  "searchIndexEntries": 696,
-  "structuredPapers": 872,
-  "structuredQuestions": 12318
+  "papers": 884,
+  "searchIndexEntries": 701,
+  "structuredPapers": 877,
+  "structuredQuestions": 12393
  },
  "updatedAt": "2026-12-13",
  "version": 92

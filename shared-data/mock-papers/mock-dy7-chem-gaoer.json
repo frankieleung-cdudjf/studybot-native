@@ -1,0 +1,332 @@
+{
+ "paper": {
+  "id": "mock-dy7-chem-gaoer",
+  "province": "全国",
+  "subject": "化学",
+  "year": 2026,
+  "duration": 75,
+  "totalScore": 100
+ },
+ "questions": [
+  {
+   "id": "MOCK-DY7-CHEM-GAOER-01",
+   "no": 1,
+   "paperId": "mock-dy7-chem-gaoer",
+   "province": "全国",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "下列基态原子或基态离子的价层电子排布式正确的是",
+   "options": [
+    "A. N：2s²2p⁵",
+    "B. Si：3s²3p²",
+    "C. Fe²⁺：3d⁵4s¹",
+    "D. Cr：3d⁴4s²"
+   ],
+   "answer": "B",
+   "analysis": "A项N为1s²2s²2p³，价层应为2s²2p³，错；B项Si为[Ne]3s²3p²，正确；C项Fe为[Ar]3d⁶4s²，失电子先失4s电子，Fe²⁺为[Ar]3d⁶，价层3d⁶，错；D项Cr因3d半满稳定为[Ar]3d⁵4s¹，错。选B。",
+   "tags": [
+    "选择性必修第二册·第一章 原子结构与元素的性质",
+    "价层电子排布式",
+    "Cr、Cu半满全满",
+    "离子电子排布"
+   ],
+   "checkpointTags": [
+    "基态原子电子排布式的书写",
+    "核外电子排布的特例（Cr、Cu 的半满全满）",
+    "电子排布式与轨道表示式的正误判断"
+   ],
+   "source": "2025-2026学年第一学期高中期末监测高二年级化学试题第1题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）"
+  },
+  {
+   "id": "MOCK-DY7-CHEM-GAOER-02",
+   "no": 2,
+   "paperId": "mock-dy7-chem-gaoer",
+   "province": "全国",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "稀氨水中存在如下平衡：NH₃·H₂O ⇌ NH₄⁺＋OH⁻。使平衡逆向移动，且OH⁻的浓度增大的措施是",
+   "options": [
+    "A. 加热",
+    "B. 加水",
+    "C. 加入Ca(OH)₂固体",
+    "D. 加入MgCl₂溶液"
+   ],
+   "answer": "C",
+   "analysis": "A项加热促进弱电解质电离，平衡正向移动，错；B项加水稀释促进电离（正向移动）且c(OH⁻)减小，错；C项加入Ca(OH)₂固体，c(OH⁻)增大，同离子效应使平衡逆向移动，正确；D项MgCl₂与OH⁻生成Mg(OH)₂沉淀，c(OH⁻)减小、平衡正向移动，错。选C。",
+   "tags": [
+    "选择性必修第一册·第三章 水溶液中的离子反应与平衡",
+    "弱电解质电离平衡",
+    "同离子效应",
+    "平衡移动"
+   ],
+   "checkpointTags": [
+    "影响电离平衡的因素（稀释、温度、同离子效应）",
+    "电离平衡的建立与特征",
+    "浓度变化对平衡移动的影响"
+   ],
+   "source": "2025-2026学年第一学期高中期末监测高二年级化学试题第2题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）"
+  },
+  {
+   "id": "MOCK-DY7-CHEM-GAOER-03",
+   "no": 3,
+   "paperId": "mock-dy7-chem-gaoer",
+   "province": "全国",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "天然气属于化石燃料，它的主要成分是CH₄。CH₄的燃烧热为890 kJ·mol⁻¹，则下列热化学方程式中正确的是",
+   "options": [
+    "A. 2CH₄(g)＋4O₂(g)＝2CO₂(g)＋4H₂O(g)　ΔH＝−1780 kJ·mol⁻¹",
+    "B. 1/2CH₄(g)＋O₂(g)＝1/2CO₂(g)＋H₂O(l)　ΔH＝＋445 kJ·mol⁻¹",
+    "C. CH₄(g)＋2O₂(g)＝CO₂(g)＋2H₂O(g)　ΔH＝＋890 kJ·mol⁻¹",
+    "D. CH₄(g)＋2O₂(g)＝CO₂(g)＋2H₂O(l)　ΔH＝−890 kJ·mol⁻¹"
+   ],
+   "answer": "D",
+   "analysis": "燃烧热指1 mol可燃物完全燃烧生成指定产物（C→CO₂(g)、H→H₂O(l)）放出的热量，故CH₄(g)＋2O₂(g)＝CO₂(g)＋2H₂O(l)，ΔH＝−890 kJ·mol⁻¹，D正确。A项生成H₂O(g)不是指定产物，放热应小于1780 kJ，错；B、C项放热反应ΔH应为负值，错。选D。",
+   "tags": [
+    "选择性必修第一册·第一章 化学反应的热效应",
+    "燃烧热",
+    "热化学方程式",
+    "焓变符号"
+   ],
+   "checkpointTags": [
+    "燃烧热（定义、条件、计算）",
+    "热化学方程式的书写规范与正误判断",
+    "焓变的比较（状态、系数、方向的影响）"
+   ],
+   "source": "2025-2026学年第一学期高中期末监测高二年级化学试题第3题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）"
+  },
+  {
+   "id": "MOCK-DY7-CHEM-GAOER-04",
+   "no": 4,
+   "paperId": "mock-dy7-chem-gaoer",
+   "province": "全国",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "50 mL浓度为2 mol·L⁻¹的盐酸与过量的锌粉反应，若加入适量的下列物质，能减慢反应速率但又不影响氢气生成量的是",
+   "options": [
+    "A. KCl溶液",
+    "B. NaHSO₄固体",
+    "C. CuSO₄固体",
+    "D. NaNO₃固体"
+   ],
+   "answer": "A",
+   "analysis": "A项加入KCl溶液稀释盐酸，c(H⁺)减小、速率减慢，H⁺总物质的量不变，生成H₂量不变，正确；B项NaHSO₄电离出H⁺，速率加快且H₂量增多，错；C项Zn置换出Cu形成原电池，速率加快，错；D项酸性条件下NO₃⁻氧化性强，与Zn反应不生成H₂，错。选A。",
+   "tags": [
+    "选择性必修第一册·第二章 化学反应速率与化学平衡",
+    "反应速率影响因素",
+    "浓度与速率",
+    "原电池加快反应"
+   ],
+   "checkpointTags": [
+    "浓度、压强对速率的影响（本质：单位体积内活化分子数）",
+    "影响反应速率的因素（浓度、温度、压强、催化剂、接触面积）",
+    "原电池原理的应用（比较金属活泼性、加快反应速率）"
+   ],
+   "source": "2025-2026学年第一学期高中期末监测高二年级化学试题第4题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）"
+  },
+  {
+   "id": "MOCK-DY7-CHEM-GAOER-11",
+   "no": 11,
+   "paperId": "mock-dy7-chem-gaoer",
+   "province": "全国",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "常温下，已知AgCl和AgBr的Ksp分别为1.8×10⁻¹⁰、5.0×10⁻¹³。下列说法错误的是",
+   "options": [
+    "A. 常温下，AgCl的溶解度大于AgBr的溶解度",
+    "B. 常温下，向AgBr的饱和溶液中加入AgNO₃固体，Ksp(AgBr)增大",
+    "C. 常温下，AgCl饱和溶液中，c(Cl⁻)＝√1.8×10⁻⁵ mol·L⁻¹",
+    "D. 常温下，AgCl(s)＋Br⁻(aq)⇌AgBr(s)＋Cl⁻(aq)的平衡常数K＝360"
+   ],
+   "answer": "B",
+   "analysis": "A项两者均为AB型难溶盐，Ksp(AgCl)＞Ksp(AgBr)，故AgCl溶解度大于AgBr，正确；B项Ksp只与温度有关，加AgNO₃固体Ksp不变（同离子效应使溶解度减小），错误；C项AgCl饱和溶液中c(Cl⁻)＝c(Ag⁺)＝√Ksp＝√1.8×10⁻⁵ mol·L⁻¹，正确；D项AgCl(s)＋Br⁻(aq)⇌AgBr(s)＋Cl⁻(aq)的K＝Ksp(AgCl)/Ksp(AgBr)＝1.8×10⁻¹⁰/(5.0×10⁻¹³)＝360，正确。选B。",
+   "tags": [
+    "选择性必修第一册·第三章 水溶液中的离子反应与平衡",
+    "沉淀溶解平衡",
+    "溶度积Ksp",
+    "沉淀转化平衡常数"
+   ],
+   "checkpointTags": [
+    "沉淀溶解平衡的建立与 Ksp 的表达式",
+    "Ksp 的计算（由溶解度、由离子浓度）",
+    "沉淀的转化（向 Ksp 更小的方向）与应用（水垢、除杂）*"
+   ],
+   "source": "2025-2026学年第一学期高中期末监测高二年级化学试题第11题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）"
+  },
+  {
+   "id": "MOCK-DY7-CHEM-GAOER-12",
+   "no": 12,
+   "paperId": "mock-dy7-chem-gaoer",
+   "province": "全国",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "已知X、Y、Z是原子序数依次增大的前四周期元素。其中X元素基态原子K层有1个未成对电子；Y元素原子第二能层的最高能级不同轨道上都有电子，且仅有1个未成对电子；Z⁺的3d轨道处于全充满状态。下列各项叙述中错误的是（图示转述：选项B中基态Y原子的轨道表示式为1s框↑↓、2s框↑↓、2p三框依次↑↓、↑↓、↑）",
+   "options": [
+    "A. X、Y元素的电负性：Y＞X",
+    "B. 基态Y原子的轨道表示式为1s↑↓、2s↑↓、2p↑↓↑↓↑（方框图示）",
+    "C. 基态Z原子的简化电子排布式为[Ar]3d⁹4s²",
+    "D. 与X属同一主族的短周期元素中，第一电离能最小的是Na"
+   ],
+   "answer": "C",
+   "analysis": "X的K层有1个未成对电子，即1s¹，为H；Y第二能层最高能级2p的三个轨道都有电子且仅1个未成对，即2p⁵，Y为F（1s²2s²2p⁵）；Z⁺的3d全充满，按命题所指Z为Cu，基态Cu因3d全满稳定为[Ar]3d¹⁰4s¹。A项电负性F＞H，正确；B项F的轨道表示式为1s↑↓、2s↑↓、2p↑↓↑↓↑，正确；C项写成[Ar]3d⁹4s²，错误；D项与H同主族（ⅠA）的短周期元素有H、Li、Na，第一电离能自上而下减小，最小的是Na，正确。选C。",
+   "tags": [
+    "选择性必修第二册·第一章 原子结构与元素的性质",
+    "元素推断",
+    "轨道表示式",
+    "电负性与第一电离能",
+    "Cu电子排布特例"
+   ],
+   "checkpointTags": [
+    "轨道表示式的书写",
+    "电负性的递变规律与应用（键型判断、化合价）",
+    "第一电离能的递变与反常（ⅡA、ⅤA 高于相邻主族）",
+    "核外电子排布的特例（Cr、Cu 的半满全满）"
+   ],
+   "source": "2025-2026学年第一学期高中期末监测高二年级化学试题第12题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 180\" width=\"460\" height=\"180\"><rect width=\"460\" height=\"180\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><rect x=\"70\" y=\"60\" width=\"52\" height=\"52\"/><text x=\"96\" y=\"52\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">1s</text><text x=\"96\" y=\"95\" font-size=\"20\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">↑↓</text><rect x=\"128\" y=\"60\" width=\"52\" height=\"52\"/><text x=\"154\" y=\"52\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">2s</text><text x=\"154\" y=\"95\" font-size=\"20\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">↑↓</text><rect x=\"186\" y=\"60\" width=\"52\" height=\"52\"/><text x=\"212\" y=\"52\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">2p</text><text x=\"212\" y=\"95\" font-size=\"20\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">↑↓</text><rect x=\"238\" y=\"60\" width=\"52\" height=\"52\"/><text x=\"264\" y=\"52\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\"></text><text x=\"264\" y=\"95\" font-size=\"20\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">↑↓</text><rect x=\"290\" y=\"60\" width=\"52\" height=\"52\"/><text x=\"316\" y=\"52\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\"></text><text x=\"316\" y=\"95\" font-size=\"20\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">↑</text><text x=\"230\" y=\"150\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">基态 Y 原子轨道表示式（选项 B 图示转述）</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 180\" width=\"460\" height=\"180\"><rect width=\"460\" height=\"180\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><rect x=\"70\" y=\"60\" width=\"52\" height=\"52\"/><text x=\"96\" y=\"52\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">1s</text><text x=\"96\" y=\"95\" font-size=\"20\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">↑↓</text><rect x=\"128\" y=\"60\" width=\"52\" height=\"52\"/><text x=\"154\" y=\"52\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">2s</text><text x=\"154\" y=\"95\" font-size=\"20\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">↑↓</text><rect x=\"186\" y=\"60\" width=\"52\" height=\"52\"/><text x=\"212\" y=\"52\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">2p</text><text x=\"212\" y=\"95\" font-size=\"20\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">↑↓</text><rect x=\"238\" y=\"60\" width=\"52\" height=\"52\"/><text x=\"264\" y=\"52\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\"></text><text x=\"264\" y=\"95\" font-size=\"20\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">↑↓</text><rect x=\"290\" y=\"60\" width=\"52\" height=\"52\"/><text x=\"316\" y=\"52\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\"></text><text x=\"316\" y=\"95\" font-size=\"20\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">↑</text><text x=\"230\" y=\"150\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">基态 Y 原子轨道表示式（选项 B 图示转述）</text></g></svg>"
+  },
+  {
+   "id": "MOCK-DY7-CHEM-GAOER-13",
+   "no": 13,
+   "paperId": "mock-dy7-chem-gaoer",
+   "province": "全国",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "碱性锌锰电池的总反应为Zn＋2MnO₂＋2H₂O＝Zn(OH)₂＋2MnO(OH)，电池构造示意图如图所示（图示转述：电池顶部为正极“＋”、底部为负极“−”，内部中央为锌粉和KOH，外层为MnO₂和KOH，两者之间有隔膜）。下列有关说法错误的是",
+   "options": [
+    "A. 电池工作时，Zn发生氧化反应",
+    "B. 电池工作时，OH⁻通过隔膜向负极移动",
+    "C. 环境温度过低，不利于电池放电",
+    "D. 反应中每生成88 g MnO(OH)，转移电子数为2×6.02×10²³"
+   ],
+   "answer": "D",
+   "analysis": "A项Zn由0价升至＋2价，发生氧化反应（负极），正确；B项原电池中阴离子向负极移动，OH⁻通过隔膜向负极移动，正确；C项温度过低反应速率慢、内阻增大，不利于放电，正确；D项MnO(OH)的摩尔质量为55＋16＋17＝88 g·mol⁻¹，88 g为1 mol，Mn由＋4价降至＋3价，每生成1 mol MnO(OH)转移1 mol电子，即6.02×10²³个，而非2×6.02×10²³，错误。选D。",
+   "tags": [
+    "选择性必修第一册·第四章 化学反应与电能",
+    "碱性锌锰电池",
+    "原电池离子移向",
+    "电子转移计算"
+   ],
+   "checkpointTags": [
+    "一次电池（锌锰干电池、锌银电池）",
+    "原电池的工作原理深化（电子流向、离子移向、盐桥作用）",
+    "氧化还原计算（电子转移守恒）"
+   ],
+   "source": "2025-2026学年第一学期高中期末监测高二年级化学试题第13题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 310\" width=\"460\" height=\"310\"><rect width=\"460\" height=\"310\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><rect x=\"150\" y=\"55\" width=\"110\" height=\"200\"/><rect x=\"185\" y=\"75\" width=\"40\" height=\"160\" fill=\"#dddddd\"/><line x1=\"205\" y1=\"35\" x2=\"205\" y2=\"75\"/><line x1=\"205\" y1=\"255\" x2=\"205\" y2=\"278\"/><text x=\"205\" y=\"28\" font-size=\"20\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">+</text><text x=\"205\" y=\"295\" font-size=\"20\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">−</text><line x1=\"225\" y1=\"110\" x2=\"300\" y2=\"110\"/><line x1=\"260\" y1=\"170\" x2=\"300\" y2=\"170\"/><line x1=\"260\" y1=\"225\" x2=\"300\" y2=\"225\"/><text x=\"305\" y=\"115\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">锌粉和KOH</text><text x=\"305\" y=\"175\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">MnO₂和KOH</text><text x=\"305\" y=\"230\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">隔膜</text><text x=\"205\" y=\"160\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">Zn</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 310\" width=\"460\" height=\"310\"><rect width=\"460\" height=\"310\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><rect x=\"150\" y=\"55\" width=\"110\" height=\"200\"/><rect x=\"185\" y=\"75\" width=\"40\" height=\"160\" fill=\"#dddddd\"/><line x1=\"205\" y1=\"35\" x2=\"205\" y2=\"75\"/><line x1=\"205\" y1=\"255\" x2=\"205\" y2=\"278\"/><text x=\"205\" y=\"28\" font-size=\"20\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">+</text><text x=\"205\" y=\"295\" font-size=\"20\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">−</text><line x1=\"225\" y1=\"110\" x2=\"300\" y2=\"110\"/><line x1=\"260\" y1=\"170\" x2=\"300\" y2=\"170\"/><line x1=\"260\" y1=\"225\" x2=\"300\" y2=\"225\"/><text x=\"305\" y=\"115\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">锌粉和KOH</text><text x=\"305\" y=\"175\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">MnO₂和KOH</text><text x=\"305\" y=\"230\" font-size=\"15\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">隔膜</text><text x=\"205\" y=\"160\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">Zn</text></g></svg>"
+  },
+  {
+   "id": "MOCK-DY7-CHEM-GAOER-14",
+   "no": 14,
+   "paperId": "mock-dy7-chem-gaoer",
+   "province": "全国",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "在恒容刚性密闭容器中，充入等体积的CO和H₂发生反应：H₂(g)＋CO(g)⇌C(s)＋H₂O(g)　ΔH，测得CO物质的量分数与温度关系如图所示（图示转述：横轴为时间/min，纵轴为CO物质的量分数；两曲线均由0.5下降，T₂曲线下降较快、约3 min后在0.10处水平，T₁曲线下降较慢、约6 min后在0.06处水平；a、b分别为T₂、T₁曲线上CO物质的量分数均为0.15的点，c、d分别为6 min时T₂、T₁曲线上的平衡点，对应CO物质的量分数约0.10、0.06）。下列说法错误的是",
+   "options": [
+    "A. T₂＞T₁",
+    "B. ΔH＜0",
+    "C. v正(a)＝v正(b)",
+    "D. K(d)＞K(c)"
+   ],
+   "answer": "C",
+   "analysis": "T₂曲线先达到平衡，故T₂＞T₁，A正确；温度越高（T₂）平衡时CO物质的量分数越大，升温平衡逆向移动，正反应放热，ΔH＜0，B正确；a、b两点CO物质的量分数相同但温度T₂＞T₁，温度高正反应速率大，v正(a)＞v正(b)，C错误；c、d为平衡点，T₁＜T₂且正反应放热，温度低K大，故K(d)＞K(c)，D正确。选C。",
+   "tags": [
+    "选择性必修第一册·第二章 化学反应速率与化学平衡",
+    "含量-时间图像",
+    "温度对平衡的影响",
+    "平衡常数与温度"
+   ],
+   "checkpointTags": [
+    "平衡移动的综合图像（速率—时间图、含量—时间图）",
+    "温度变化对平衡移动的影响（结合 ΔH）",
+    "K 与温度的关系、K 的意义",
+    "速率大小的比较（换算到同一物质）"
+   ],
+   "source": "2025-2026学年第一学期高中期末监测高二年级化学试题第14题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 310\" width=\"460\" height=\"310\"><rect width=\"460\" height=\"310\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><line x1=\"70\" y1=\"260\" x2=\"430\" y2=\"260\"/><line x1=\"70\" y1=\"260\" x2=\"70\" y2=\"30\"/><text x=\"62\" y=\"265.0\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">0.0</text><text x=\"62\" y=\"225.0\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">0.1</text><text x=\"62\" y=\"185.0\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">0.2</text><text x=\"62\" y=\"145.0\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">0.3</text><text x=\"62\" y=\"105.0\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">0.4</text><text x=\"62\" y=\"65.0\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">0.5</text><text x=\"70.0\" y=\"282\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">0</text><text x=\"157.5\" y=\"282\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">2</text><text x=\"245.0\" y=\"282\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">4</text><text x=\"332.5\" y=\"282\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">6</text><text x=\"420.0\" y=\"282\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">8</text><text x=\"400\" y=\"300\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">时间/min</text><text x=\"28\" y=\"150\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">CO物质的量分数</text><path d=\"M70.0,60.0 C96.25,148.0 131.25,196.0 183.75,218.0 L420.0,220.0\"/><path d=\"M70.0,60.0 C105.0,124.0 166.25,184.0 227.5,216.0 C271.25,232.0 306.25,236.0 L420.0,236.0\"/><line x1=\"144.375\" y1=\"200.0\" x2=\"358.75\" y2=\"200.0\" stroke-dasharray=\"5,4\"/><line x1=\"332.5\" y1=\"252.0\" x2=\"332.5\" y2=\"188.0\" stroke-dasharray=\"5,4\"/><circle cx=\"157.5\" cy=\"200.0\" r=\"3.5\" fill=\"black\"/><circle cx=\"201.25\" cy=\"200.0\" r=\"3.5\" fill=\"black\"/><circle cx=\"332.5\" cy=\"220.0\" r=\"3.5\" fill=\"black\"/><circle cx=\"332.5\" cy=\"236.0\" r=\"3.5\" fill=\"black\"/><text x=\"153.5\" y=\"192.0\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">a</text><text x=\"209.25\" y=\"205.0\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">b</text><text x=\"340.5\" y=\"225.0\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">c</text><text x=\"340.5\" y=\"241.0\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">d</text><text x=\"118.125\" y=\"172.0\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">T₂</text><text x=\"205.625\" y=\"172.0\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">T₁</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 310\" width=\"460\" height=\"310\"><rect width=\"460\" height=\"310\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><line x1=\"70\" y1=\"260\" x2=\"430\" y2=\"260\"/><line x1=\"70\" y1=\"260\" x2=\"70\" y2=\"30\"/><text x=\"62\" y=\"265.0\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">0.0</text><text x=\"62\" y=\"225.0\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">0.1</text><text x=\"62\" y=\"185.0\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">0.2</text><text x=\"62\" y=\"145.0\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">0.3</text><text x=\"62\" y=\"105.0\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">0.4</text><text x=\"62\" y=\"65.0\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">0.5</text><text x=\"70.0\" y=\"282\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">0</text><text x=\"157.5\" y=\"282\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">2</text><text x=\"245.0\" y=\"282\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">4</text><text x=\"332.5\" y=\"282\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">6</text><text x=\"420.0\" y=\"282\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">8</text><text x=\"400\" y=\"300\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">时间/min</text><text x=\"28\" y=\"150\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">CO物质的量分数</text><path d=\"M70.0,60.0 C96.25,148.0 131.25,196.0 183.75,218.0 L420.0,220.0\"/><path d=\"M70.0,60.0 C105.0,124.0 166.25,184.0 227.5,216.0 C271.25,232.0 306.25,236.0 L420.0,236.0\"/><line x1=\"144.375\" y1=\"200.0\" x2=\"358.75\" y2=\"200.0\" stroke-dasharray=\"5,4\"/><line x1=\"332.5\" y1=\"252.0\" x2=\"332.5\" y2=\"188.0\" stroke-dasharray=\"5,4\"/><circle cx=\"157.5\" cy=\"200.0\" r=\"3.5\" fill=\"black\"/><circle cx=\"201.25\" cy=\"200.0\" r=\"3.5\" fill=\"black\"/><circle cx=\"332.5\" cy=\"220.0\" r=\"3.5\" fill=\"black\"/><circle cx=\"332.5\" cy=\"236.0\" r=\"3.5\" fill=\"black\"/><text x=\"153.5\" y=\"192.0\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">a</text><text x=\"209.25\" y=\"205.0\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">b</text><text x=\"340.5\" y=\"225.0\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">c</text><text x=\"340.5\" y=\"241.0\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">d</text><text x=\"118.125\" y=\"172.0\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">T₂</text><text x=\"205.625\" y=\"172.0\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">T₁</text></g></svg>"
+  },
+  {
+   "id": "MOCK-DY7-CHEM-GAOER-15",
+   "no": 15,
+   "paperId": "mock-dy7-chem-gaoer",
+   "province": "全国",
+   "subject": "化学",
+   "year": 2026,
+   "type": "解答",
+   "score": 14,
+   "stem": "元素周期表前四周期部分元素的有关信息如下表所示：T——短周期主族元素中原子半径最大；X——基态原子最外层电子数比次外层少1，且常温常压下单质为气体；Y——核外共有13种运动状态不同的电子；Z——基态原子3d轨道有4个未成对电子；W——核外有5种不同能量的电子且其中有三个未成对的电子。回答下列问题：(1)上述元素中与其他元素不在同一周期的是________（填元素符号）。(2)基态T原子最高能级电子的电子云形状为________，Y的价层电子轨道表示式为________，写出Y、T的最高价氧化物对应水化物反应的离子方程式：________。(3)非金属性：X________（填“＞”“＜”或“＝”）W，可以证明这一结论的事实是________（任写一种）。(4)Z的第三电离能小于质子数比其小1的元素的第三电离能，原因是________。",
+   "answer": "(1)Fe；(2)球形；3s框↑↓、3p三框↑、空、空；Al(OH)₃＋OH⁻＝[Al(OH)₄]⁻；(3)＞；HClO₄的酸性强于H₃PO₄（或其他合理事实）；(4)Fe²⁺为3d⁶，失去第三个电子后形成3d⁵半充满稳定结构，而质子数小1的Mn的Mn²⁺为3d⁵半充满稳定结构，再失去电子需破坏半充满结构、耗能更多，故Fe的第三电离能较小",
+   "analysis": "推断：T为短周期主族中半径最大者，是Na；X最外层比次外层少1且单质为气体，是Cl（2、8、7）；Y有13个电子，是Al；Z的3d有4个未成对电子（3d⁶），是Fe；W有5个能级（1s、2s、2p、3s、3p）且3个未成对电子（3p³），是P。(1)Na、Cl、Al、P均在第三周期，Fe在第四周期。(2)Na最高能级为3s，s轨道电子云为球形；Al价层为3s²3p¹，轨道表示式3s↑↓、3p↑□□；Y、T最高价氧化物对应水化物为Al(OH)₃与NaOH，离子方程式Al(OH)₃＋OH⁻＝[Al(OH)₄]⁻。(3)Cl与P同周期、Cl在右，非金属性Cl＞P，可由最高价含氧酸酸性HClO₄＞H₃PO₄证明（或气态氢化物稳定性HCl＞PH₃、Cl₂能置换磷化物中的P等合理事实）。(4)Fe²⁺为[Ar]3d⁶，失第三个电子得Fe³⁺的3d⁵半充满稳定结构；Mn²⁺本身为3d⁵半充满，再失电子破坏半充满结构需更多能量，故I₃(Fe)＜I₃(Mn)。",
+   "tags": [
+    "选择性必修第二册·第一章 原子结构与元素的性质",
+    "元素推断",
+    "电子云形状",
+    "轨道表示式",
+    "非金属性比较",
+    "电离能与半充满"
+   ],
+   "checkpointTags": [
+    "元素性质的综合比较与推断",
+    "原子轨道的形状（s 球形、p 哑铃形）与伸展方向",
+    "轨道表示式的书写",
+    "最高价氧化物对应水化物的酸碱性与气态氢化物的稳定性",
+    "洪特规则（简并轨道分占、特例）",
+    "氧化铝与氢氧化铝的两性"
+   ],
+   "source": "2025-2026学年第一学期高中期末监测高二年级化学试题第15题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）"
+  },
+  {
+   "id": "MOCK-DY7-CHEM-GAOER-18",
+   "no": 18,
+   "paperId": "mock-dy7-chem-gaoer",
+   "province": "全国",
+   "subject": "化学",
+   "year": 2026,
+   "type": "解答",
+   "score": 15,
+   "stem": "开展碳一（CO₂、CO、CH₄）化学研究对保障我国能源安全，具有重要意义。回答下列问题：(1)根据下表相关信息，反应CO₂(g)＋3H₂(g)⇌CH₃OH(g)＋H₂O(g)的ΔH＝________（用含ΔH₁、ΔH₂的代数式表示）；K＝________（用含K₁、K₂的代数式表示）。表中：ⅰ　CO(g)＋2H₂(g)⇌CH₃OH(g)，ΔH₁，K₁；ⅱ　CO₂(g)＋H₂(g)⇌CO(g)＋H₂O(g)，ΔH₂，K₂。(2)一定温度下，反应CO(g)＋H₂O(g)⇌CO₂(g)＋H₂(g)的平衡常数为1.0，保持温度不变，向1 L固定体积的密闭容器中充入各1 mol的CO和H₂O(g)，5 min后达到平衡，则0～5 min内用H₂表示的化学反应速率为________mol·L⁻¹·min⁻¹；CO的转化率为________。(3)一定温度下，CO₂和CH₄反应可制备合成气（CO和H₂）：CO₂(g)＋CH₄(g)⇌2CO(g)＋2H₂(g)　ΔH＝＋245.4 kJ·mol⁻¹。该反应能够自发进行的条件是________（填“高温”或“低温”）。在恒温恒压下进行该反应，下列能说明该反应达到平衡状态的是________（填字母）。A.容器内CO₂和CH₄的物质的量浓度之比是1∶1　B.CO₂的消耗速率等于CO的生成速率的0.5倍　C.容器的体积保持恒定　D.容器中混合气体的平均摩尔质量保持不变。(4)在密闭容器中投入1 mol CO和2 mol H₂，发生反应CO(g)＋2H₂(g)⇌CH₃OH(g)。实验测得CO的平衡转化率随温度（T）、压强（p）的变化如图所示（图示转述：横轴为T/K，纵轴为CO的平衡转化率/%；两条曲线均随温度升高而下降，p₁曲线在p₂曲线上方；m为p₁曲线上低温端一点，n为p₂曲线上转化率80%的点）。①该反应的正反应为________（填“吸热”或“放热”）反应。②p₁________（填“＞”或“＜”）p₂。③设n点对应平衡体系的容积为2 L，该温度下反应的平衡常数K＝________mol⁻²·L²。",
+   "answer": "(1)ΔH₁＋ΔH₂；K₁K₂；(2)0.1；50%；(3)高温；CD；(4)①放热；②＞；③100",
+   "analysis": "(1)目标反应＝ⅰ＋ⅱ，故ΔH＝ΔH₁＋ΔH₂，K＝K₁K₂。(2)设CO转化x mol，三段式平衡时CO、H₂O各(1−x)mol，CO₂、H₂各x mol，K＝x²/(1−x)²＝1.0，解得x＝0.5；v(H₂)＝0.5 mol/(1 L×5 min)＝0.1 mol·L⁻¹·min⁻¹，CO转化率＝0.5/1×100%＝50%。(3)该反应ΔH＞0、气体分子数增多ΔS＞0，由ΔG＝ΔH−TΔS＜0知高温自发。恒温恒压下：A项浓度比恒为投料比，不能判断；B项两速率均为正反应速率、恒成计量数之比，不能判断；C项气体总物质的量变化使体积变化，体积恒定说明平衡；D项总质量不变、总物质的量变化，平均摩尔质量恒定说明平衡。故选CD。(4)①升温CO平衡转化率下降，平衡逆向移动，正反应放热。②正反应气体分子数减小，增大压强转化率增大，p₁曲线在上方，故p₁＞p₂。③n点转化率80%，平衡时CO 0.2 mol、H₂ 0.4 mol、CH₃OH 0.8 mol，容积2 L，浓度依次0.1、0.2、0.4 mol·L⁻¹，K＝0.4/(0.1×0.2²)＝100 mol⁻²·L²。",
+   "tags": [
+    "选择性必修第一册·第二章 化学反应速率与化学平衡",
+    "盖斯定律与平衡常数叠加",
+    "三段式计算",
+    "反应自发性",
+    "平衡状态判断",
+    "转化率-温度-压强图像"
+   ],
+   "checkpointTags": [
+    "盖斯定律的应用（方程式叠加消元法）",
+    "K 的计算（起始—变化—平衡三段式）",
+    "复合判据 ΔG=ΔH−TΔS",
+    "平衡状态的判断（变量法：某量由变到定）",
+    "压强变化对平衡移动的影响（仅气体体积变化的反应）",
+    "温度变化对平衡移动的影响（结合 ΔH）",
+    "反应速率的表示与计算（不同物质速率之比等于化学计量数之比）"
+   ],
+   "source": "2025-2026学年第一学期高中期末监测高二年级化学试题第18题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 300\" width=\"470\" height=\"300\"><rect width=\"470\" height=\"300\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><line x1=\"80\" y1=\"260\" x2=\"430\" y2=\"260\"/><line x1=\"80\" y1=\"260\" x2=\"80\" y2=\"30\"/><text x=\"72\" y=\"249.28571428571428\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">40</text><text x=\"72\" y=\"217.85714285714286\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">50</text><text x=\"72\" y=\"186.42857142857144\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">60</text><text x=\"72\" y=\"155.0\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">70</text><text x=\"72\" y=\"123.57142857142856\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">80</text><text x=\"72\" y=\"92.14285714285714\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">90</text><text x=\"72\" y=\"60.714285714285694\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">100</text><text x=\"415\" y=\"285\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">T/K</text><text x=\"255\" y=\"22\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">CO的平衡转化率(%)</text><path d=\"M105.6,62.0 C208.0,68.28571428571428 304.0,99.71428571428572 400,162.57142857142856\"/><path d=\"M105.6,65.14285714285714 C192.0,77.7142857142857 256.0,118.57142857142856 320.0,175.14285714285714 L400,222.28571428571428\"/><line x1=\"80\" y1=\"118.57142857142856\" x2=\"256.0\" y2=\"118.57142857142856\" stroke-dasharray=\"5,4\"/><line x1=\"256.0\" y1=\"118.57142857142856\" x2=\"256.0\" y2=\"260\" stroke-dasharray=\"5,4\"/><circle cx=\"256.0\" cy=\"118.57142857142856\" r=\"3.5\" fill=\"black\"/><circle cx=\"150.4\" cy=\"65.14285714285714\" r=\"3.5\" fill=\"black\"/><text x=\"158.4\" y=\"59.14285714285714\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">m</text><text x=\"264.0\" y=\"112.57142857142856\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">n</text><text x=\"404\" y=\"167.57142857142856\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">p₁</text><text x=\"404\" y=\"227.28571428571428\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">p₂</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 300\" width=\"470\" height=\"300\"><rect width=\"470\" height=\"300\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\" font-family=\"serif\"><line x1=\"80\" y1=\"260\" x2=\"430\" y2=\"260\"/><line x1=\"80\" y1=\"260\" x2=\"80\" y2=\"30\"/><text x=\"72\" y=\"249.28571428571428\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">40</text><text x=\"72\" y=\"217.85714285714286\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">50</text><text x=\"72\" y=\"186.42857142857144\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">60</text><text x=\"72\" y=\"155.0\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">70</text><text x=\"72\" y=\"123.57142857142856\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">80</text><text x=\"72\" y=\"92.14285714285714\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">90</text><text x=\"72\" y=\"60.714285714285694\" font-size=\"13\" fill=\"black\" stroke=\"none\" text-anchor=\"end\">100</text><text x=\"415\" y=\"285\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">T/K</text><text x=\"255\" y=\"22\" font-size=\"14\" fill=\"black\" stroke=\"none\" text-anchor=\"middle\">CO的平衡转化率(%)</text><path d=\"M105.6,62.0 C208.0,68.28571428571428 304.0,99.71428571428572 400,162.57142857142856\"/><path d=\"M105.6,65.14285714285714 C192.0,77.7142857142857 256.0,118.57142857142856 320.0,175.14285714285714 L400,222.28571428571428\"/><line x1=\"80\" y1=\"118.57142857142856\" x2=\"256.0\" y2=\"118.57142857142856\" stroke-dasharray=\"5,4\"/><line x1=\"256.0\" y1=\"118.57142857142856\" x2=\"256.0\" y2=\"260\" stroke-dasharray=\"5,4\"/><circle cx=\"256.0\" cy=\"118.57142857142856\" r=\"3.5\" fill=\"black\"/><circle cx=\"150.4\" cy=\"65.14285714285714\" r=\"3.5\" fill=\"black\"/><text x=\"158.4\" y=\"59.14285714285714\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">m</text><text x=\"264.0\" y=\"112.57142857142856\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">n</text><text x=\"404\" y=\"167.57142857142856\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">p₁</text><text x=\"404\" y=\"227.28571428571428\" font-size=\"16\" fill=\"black\" stroke=\"none\" text-anchor=\"start\">p₂</text></g></svg>"
+  }
+ ]
+}
