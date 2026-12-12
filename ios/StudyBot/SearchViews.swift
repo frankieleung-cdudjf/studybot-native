@@ -526,27 +526,6 @@ struct SearchView: View {
                         }
                         .buttonStyle(SBGlassCapsuleButtonStyle())
                     }
-                    SBStatGrid {
-                        SBStatCard(title: "真题试卷", value: realPaperCount, unit: "套",
-                                   icon: "doc.text.fill", tint: .blue,
-                                   subtitle: "\(store.papers.filter { $0.examType != "mock" }.count) 条索引 · 试卷与答案分离")
-                        SBStatCard(title: "模拟试卷", value: mockPaperCount, unit: "套",
-                                   icon: "doc.on.doc.fill", tint: .indigo,
-                                   subtitle: "\(store.papers.filter { $0.examType == "mock" }.count) 条索引 · 试卷与答案分离")
-                    }
-                    .sbAppear(0.05)
-                    VStack(alignment: .leading, spacing: 8) {
-                        SBProportionBar(label: "可预览占比（本地整卷 / 在线原卷）",
-                                        value: previewableCount, total: store.papers.count,
-                                        tint: .teal)
-                        Text("预览无需下载：有结构化数据的本地整卷预览（题目/答案可切换），其余有直链的在线预览；结构化可演练 \(store.structuredPapers.count) 套 / \(store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 题。")
-                            .font(.footnote)
-                            .foregroundStyle(.secondary)
-                            .frame(maxWidth: .infinity, alignment: .leading)
-                    }
-                    .padding(14)
-                    .glassCard(cornerRadius: 24)
-                    .sbAppear(0.1)
                 }
                 .padding()
                 List {
@@ -895,12 +874,14 @@ struct StructuredPreviewQuestionRow: View {
                     FigureSVGView(svg: figure)
                         .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                 }
+                if let note = question.figureNote, !note.isEmpty { Text(note).font(.footnote).foregroundStyle(.secondary) }
             } else {
                 Text(LatexRenderer.renderMixed(question.stem)).font(.body)
                 if let figure = question.figure, !figure.isEmpty {
                     FigureSVGView(svg: figure)
                         .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                 }
+                if let note = question.figureNote, !note.isEmpty { Text(note).font(.footnote).foregroundStyle(.secondary) }
                 ForEach(question.options ?? [], id: \.self) { opt in
                     Text(LatexRenderer.renderMixed(opt)).font(.body)
                         .frame(maxWidth: .infinity, alignment: .leading)
@@ -1235,6 +1216,7 @@ struct ExamQuestionRow: View {
                 FigureSVGView(svg: figure)
                     .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
             }
+            if let note = question.figureNote, !note.isEmpty { Text(note).font(.footnote).foregroundStyle(.secondary) }
             if question.isChoice {
                 ForEach(question.options, id: \.self) { opt in
                     let letter = String(opt.prefix(1))
@@ -1281,7 +1263,8 @@ struct ExamQuestionRow: View {
                     }
                 }
             }
-            // 每题查看答案默认折叠，点击展开
+            // 演练模式交卷前严禁查看答案，交卷后才显示
+            if submitted {
             DisclosureGroup("查看答案", isExpanded: $showAnswer) {
                 VStack(alignment: .leading, spacing: 6) {
                     Text("答案：\(question.answer.isEmpty ? "见解析" : LatexRenderer.renderMixed(question.answer))")
@@ -1291,6 +1274,7 @@ struct ExamQuestionRow: View {
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(.top, 4)
+            }
             }
         }
         .sbCardRow()
@@ -1330,6 +1314,23 @@ struct TopicMatchView: View {
     @State private var saveMessage = ""
     /// 刚生成的 PDF（单题或套卷）：弹出面板供打开预览 / 分享 / 保存到文件。
     @State private var generatedItem: GeneratedPDFItem?
+    @AppStorage("topicMatchSubject") private var subjectFilter = "全部"
+    @State private var typeFilter = "全部题型"
+    @State private var sourceFilter = "全部来源"
+    @State private var sortMode = "相关度"
+    @AppStorage("topicMatchHistory") private var historyRaw = ""
+    private var displayResults: [(question: PracticeQuestion, score: Int)] {
+        var r = results.filter { (typeFilter == "全部题型" || $0.question.type.contains(typeFilter)) && (sourceFilter == "全部来源" || $0.question.sourceKind == sourceFilter) }
+        if sortMode == "年份新→旧" { r.sort { $0.question.year > $1.question.year } }
+        if sortMode == "分值高→低" { r.sort { $0.question.score > $1.question.score } }
+        return r
+    }
+    private func runSearch() {
+        results = matchQuestions(keyword: keyword, pool: store.allPracticeQuestions, subject: subjectFilter)
+        selectedIds.removeAll(); hasSearched = true
+        var h = historyRaw.split(separator: "|").map(String.init).filter { $0 != keyword }
+        h.insert(keyword, at: 0); historyRaw = h.prefix(8).joined(separator: "|")
+    }
 
     var body: some View {
         NavigationStack {
@@ -1337,40 +1338,40 @@ struct TopicMatchView: View {
                 VStack(spacing: 10) {
                     TextField("输入考点关键词，例如：异面直线夹角、椭圆动点、弦长", text: $keyword)
                         .glassField()
-                    Button("匹配题目") {
-                        results = matchQuestions(keyword: keyword, pool: store.allPracticeQuestions)
-                        // 换关键词重搜：清掉上一轮已选，避免已选数与新结果对不上。
-                        selectedIds.removeAll()
-                        hasSearched = true
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack(spacing: 8) {
+                            ForEach(["全部", "数学", "英语", "物理", "化学", "生物"], id: \.self) { subj in
+                                Button(subj) { subjectFilter = subj; if hasSearched { runSearch() } }
+                                    .buttonStyle(SBGlassCapsuleButtonStyle(filled: subjectFilter == subj))
+                                    .frame(minHeight: 44)
+                            }
+                        }
                     }
+                    HStack(spacing: 8) {
+                        Picker("题型", selection: $typeFilter) { ForEach(["全部题型", "单选", "多选", "填空", "解答"], id: \.self) { Text($0).tag($0) } }.pickerStyle(.menu)
+                        Picker("来源", selection: $sourceFilter) { ForEach(["全部来源", "真题", "模拟", "题库"], id: \.self) { Text($0).tag($0) } }.pickerStyle(.menu)
+                        Picker("排序", selection: $sortMode) { ForEach(["相关度", "年份新→旧", "分值高→低"], id: \.self) { Text($0).tag($0) } }.pickerStyle(.menu)
+                        Button("随机抽10题") { results.shuffle(); selectedIds = Set(results.prefix(10).map { $0.question.id }) }.frame(minHeight: 44)
+                    }
+                    ScrollView(.horizontal, showsIndicators: false) {
+                        HStack(spacing: 8) {
+                            ForEach(["外接球", "导数", "数列", "电磁感应", "原电池", "遗传"], id: \.self) { hot in
+                                Button(hot) { keyword = hot; runSearch() }.buttonStyle(SBGlassCapsuleButtonStyle()).frame(minHeight: 44)
+                            }
+                            ForEach(historyRaw.split(separator: "|").map(String.init), id: \.self) { h in
+                                Button(h) { keyword = h; runSearch() }.buttonStyle(SBGlassCapsuleButtonStyle()).frame(minHeight: 44)
+                            }
+                        }
+                    }
+                    Button("匹配题目") { runSearch() }
                     .frame(maxWidth: .infinity, minHeight: 44)
                     .buttonStyle(GlassProminentButtonStyle())
                     .disabled(keyword.trimmingCharacters(in: .whitespaces).isEmpty)
-                    VStack(alignment: .leading, spacing: 8) {
-                        SBSectionHeader(title: "匹配池构成",
-                                        subtitle: "共 \(store.allPracticeQuestions.count) 道可匹配题")
-                        SBBarChart(items: [
-                            SBBarItem(label: "向量库", value: store.vectorQuestions.count, tint: .purple),
-                            SBBarItem(label: "结构化真题",
-                                      value: store.structuredPapers.reduce(0) { $0 + $1.questions.count },
-                                      tint: .blue),
-                            SBBarItem(label: "结构化模拟卷",
-                                      value: store.mockPapers.reduce(0) { $0 + $1.questions.count },
-                                      tint: .indigo),
-                        ])
-                        Text("仅结构化拆成题级数据的真题与模拟卷进匹配池，仅有 PDF 的不算。分词 + 子串 + 同义词，0 命中时给出兜底推荐。")
-                            .font(.footnote)
-                            .foregroundStyle(.secondary)
-                            .frame(maxWidth: .infinity, alignment: .leading)
-                    }
-                    .padding(14)
-                    .glassCard(cornerRadius: 24)
-                    .sbAppear(0.05)
                 }
                 .padding()
                 if hasSearched {
                     HStack {
-                        Text("共匹配 \(results.count) 题，已选 \(selectedIds.count) 题")
+                        Text("共匹配 \(displayResults.count) 题，已选篮子 \(selectedIds.count) 题")
                             .font(.subheadline).foregroundStyle(.secondary)
                         Spacer()
                         Button(selectedIds.count == results.count ? "取消全选" : "全选") {
@@ -1388,8 +1389,8 @@ struct TopicMatchView: View {
                     if hasSearched && results.isEmpty {
                         EmptyStateView(text: "没有匹配到题目，换个关键词试试", systemImage: "magnifyingglass")
                     }
-ForEach(results.indices, id: \.self) { rIdx in
-let item = results[rIdx]
+ForEach(displayResults.indices, id: \.self) { rIdx in
+let item = displayResults[rIdx]
 let q = item.question
                         let selected = selectedIds.contains(q.id)
                         HStack(alignment: .top, spacing: 10) {
@@ -1406,6 +1407,8 @@ let q = item.question
                                 VStack(alignment: .leading, spacing: 4) {
                                     HStack(spacing: 6) {
                                         SBChip(text: q.type, tint: .indigo)
+                                        if !q.subject.isEmpty { SBChip(text: q.subject, tint: .teal) }
+                                        SBChip(text: q.year > 0 ? "\(q.year) \(q.sourceKind)" : q.sourceKind, tint: .orange)
                                         Text(q.id).font(.caption).foregroundStyle(.secondary).lineLimit(1)
                                     }
                                     Text(LatexRenderer.renderMixed(q.stem)).font(.subheadline).lineLimit(3)

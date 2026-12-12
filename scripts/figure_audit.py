@@ -11,7 +11,8 @@
 import json, glob, re, sys, collections, os
 
 ROOT = os.path.join(os.path.dirname(__file__), '..')
-PAT = re.compile(r'如图|见图|下图|图中|图示|见原卷图|如图所示|图甲|图乙|图丙|图丁|图[1-6①②③④]')
+PAT = re.compile(r'如图|见图|下图|图中|图示|如图所示|图甲|图乙|图丙|图丁|图[1-6①②③④]')
+PHRASE = re.compile(r'见原卷|原卷图(?![片面])|见原图')  # 2026-12-13 清零, 入库再现即拦截
 
 def load_questions(paths):
     for f in paths:
@@ -73,6 +74,10 @@ def audit():
 def gate(paths):
     unable = unable_ids()
     bad = []
+    for f in paths:
+        if PHRASE.search(open(f, encoding='utf-8', errors='ignore').read()):
+            print(f'入库闸门拦截: {f} 含「见原卷」类文案（图必须随题走: 补 figure 或登记 unable+figureNote）')
+            return 1
     for f, q in load_questions(paths):
         if is_fig_dependent(q) and not q.get('figure') and q['id'] not in unable:
             bad.append((q['id'], f))

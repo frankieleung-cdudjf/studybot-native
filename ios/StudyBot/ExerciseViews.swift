@@ -320,6 +320,7 @@ struct QuestionPracticeView: View {
                     FigureSVGView(svg: figure)
                         .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                 }
+                if let note = question.figureNote, !note.isEmpty { FigureNoteView(text: note) }
                 answerInput
                 if submitted {
                     resultSection
@@ -536,13 +537,13 @@ struct QuestionPracticeView: View {
     }
 }
 
+/// 缺图/缺材料说明（图随题走：有图直接显示，无图在此明示原因，不写「见原卷」）。
 struct FigureNoteView: View {
-    var texts: [String]
+    var text: String
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {
-            Label("本题配有题图（原图为 SVG，App 内以文字要点呈现）", systemImage: "photo")
+            Label(text, systemImage: "photo")
                 .font(.footnote).foregroundStyle(.secondary)
-            ForEach(texts, id: \.self) { t in Text("• \(t)").font(.subheadline) }
         }
         .padding()
         .frame(maxWidth: .infinity, alignment: .leading)

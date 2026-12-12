@@ -160,7 +160,90 @@ data class DemoData(
     val reagents: List<String> = emptyList(),
     val steps: List<String> = emptyList(),
     val atoms: List<JsonElement> = emptyList(), // 形如 ["C", -0.6, 0, 0, 0.5]，混合类型故用 JsonElement
-    val bonds: List<List<Int>> = emptyList()
+    val bonds: List<List<Int>> = emptyList(),
+    // 化学标杆共享场景定义（scene == "chembench3d"）：部件/材质/微观粒子/标注/读数
+    // 全部写在 demo-chem-benchmark.json 一份文件里，Android 与 iOS 字节一致、
+    // 各自用通用解释器渲染，改装置只改 JSON 不改双端代码。
+    val bench: BenchSpec? = null
+)
+
+/** 共享定义中的条件显示（如乙烯 T>=155 显示乙烯、T<155 显示乙醚）。 */
+@Serializable
+data class BenchShow(val k: String = "", val op: String = ">=", val v: Double = 0.0)
+
+/**
+ * 部件动画：由 progress(0..1) 在窗口 [t0,t1] 内驱动。
+ * kind: grow/shrink/growFade/fade/level(底锚定液面)/levelTop(顶锚定气柱)/
+ * flame(火焰抖动)/orbit(钠球游动)/needle(表针)/colorTo(溶液变色)/move
+ */
+@Serializable
+data class BenchAnim(
+    val kind: String = "", val t0: Double = 0.0, val t1: Double = 1.0,
+    @kotlinx.serialization.SerialName("from") val fromV: Double? = null,
+    @kotlinx.serialization.SerialName("to") val toV: Double? = null,
+    val base: Double? = null, val top: Double? = null,
+    val color2: List<Double>? = null, val center: List<Double>? = null,
+    val radius: Double? = null, val turns: Double? = null,
+    val shrinkFrom: Double? = null, val shrinkTo: Double? = null,
+    val alphaFrom: Double? = null, val alphaTo: Double? = null,
+    val pivot: List<Double>? = null
+)
+
+/**
+ * 装置部件：type = box/cyl(rTop,rBot,h)/sphere(r)/cone(r,h)/torus(R,r)/rod(from,to)/tube(points)；
+ * mat = glass/liquid/metal/rubber/plastic/ceramic/flame/gas；
+ * step = 所属步骤下标（-1 不高亮），当前步部件高亮，与步骤文案同步。
+ */
+@Serializable
+data class BenchPart(
+    val id: String = "", val type: String = "",
+    val pos: List<Double>? = null, val size: List<Double>? = null,
+    @kotlinx.serialization.SerialName("from") val fromP: List<Double>? = null,
+    @kotlinx.serialization.SerialName("to") val toP: List<Double>? = null,
+    val points: List<List<Double>>? = null,
+    val color: List<Double> = listOf(1.0, 1.0, 1.0), val alpha: Double = 1.0,
+    val mat: String = "plastic", val rot: List<Double>? = null,
+    val scale: List<Double>? = null, val step: Int = -1,
+    val anim: BenchAnim? = null, val show: BenchShow? = null
+)
+
+@Serializable
+data class BenchAtom(
+    val label: String = "", val off: List<Double> = listOf(0.0, 0.0, 0.0),
+    val r: Double = 0.08, val color: List<Double> = listOf(1.0, 1.0, 1.0)
+)
+
+/** 微观粒子流：沿 path 折线按进程循环移动；atoms 非空时画球棍分子。 */
+@Serializable
+data class BenchParticle(
+    val label: String = "", val color: List<Double> = listOf(1.0, 1.0, 1.0),
+    val r: Double = 0.07, val count: Int = 1, val speed: Double = 1.0,
+    val alpha: Double = 1.0, val step: Int = -1,
+    val path: List<List<Double>> = emptyList(), val jitter: Double = 0.0,
+    val trail: Boolean = true, val atoms: List<BenchAtom>? = null,
+    val bonds: List<List<Int>>? = null, val show: BenchShow? = null,
+    val gate: List<Double>? = null
+)
+
+/** 钉在装置上的标注（带引线 leader 指向部件；step 同步高亮）。安卓 GL 无 3D 文字，标注进读数区图例。 */
+@Serializable
+data class BenchLabel(
+    val text: String = "", val pos: List<Double> = listOf(0.0, 0.0, 0.0),
+    val kind: String = "other", val step: Int = -1, val size: Double = 0.14,
+    val leader: List<Double>? = null, val show: BenchShow? = null,
+    val color: List<Double>? = null
+)
+
+/** 读数模板：{progPct} 与参数 {T}/{c} 等占位符运行时替换。 */
+@Serializable
+data class BenchReadout(val text: String = "", val show: BenchShow? = null)
+
+@Serializable
+data class BenchSpec(
+    val parts: List<BenchPart> = emptyList(),
+    val particles: List<BenchParticle> = emptyList(),
+    val labels: List<BenchLabel> = emptyList(),
+    val readouts: List<BenchReadout> = emptyList()
 )
 
 // ---------- 结构化真题：papers-structured/*.json（套数/题数随入库变化，以 index.json 实测为准） ----------
@@ -210,7 +293,9 @@ data class StructuredQuestion(
     val checkpointTags: List<String> = emptyList(),
     val source: String = "",
     // 题图 SVG（图依赖题必备，2026-12-12 致命缺陷修复；旧数据缺字段走默认值）
-    val figure: String = ""
+    val figure: String = "",
+    // 缺图/缺材料说明（2026-12-13「见原卷」清零：无法重绘随题标注原因）
+    val figureNote: String = ""
 )
 
 @Serializable
@@ -305,7 +390,11 @@ data class DoableQuestion(
     val tags: List<String> = emptyList(),
     val checkpointTags: List<String> = emptyList(),
     // 题图 SVG，作答/演练/匹配页真渲染，PDF 矢量绘制
-    val figure: String = ""
+    val figure: String = "",
+    val figureNote: String = "",
+    val subject: String = "",
+    val year: Int = 0,
+    val sourceKind: String = "题库"
 ) {
     val isChoice: Boolean get() = options.isNotEmpty()
     /** 客观题才可自动判分：有选项且答案为单个字母/简短标识。 */
@@ -314,11 +403,12 @@ data class DoableQuestion(
 
 fun BankQuestion.toDoable(index: Int): DoableQuestion = DoableQuestion(
     id = id, no = index + 1, type = type, stem = stem, options = options,
-    answer = answer, analysis = analysis, score = 0.0, source = source, figure = figure
+    answer = answer, analysis = analysis, score = 0.0, source = source, figure = figure, subject = subject
 )
 
-fun StructuredQuestion.toDoable(): DoableQuestion = DoableQuestion(
+fun StructuredQuestion.toDoable(paperSubject: String = "", year: Int = 0, sourceKind: String = "真题"): DoableQuestion = DoableQuestion(
     id = id, no = no, type = type, stem = stem, options = options,
     answer = answer, analysis = analysis, score = score, source = source,
-    tags = tags, checkpointTags = checkpointTags, figure = figure
+    tags = tags, checkpointTags = checkpointTags, figure = figure,
+    figureNote = figureNote, subject = subject.ifBlank { paperSubject }, year = year, sourceKind = sourceKind
 )

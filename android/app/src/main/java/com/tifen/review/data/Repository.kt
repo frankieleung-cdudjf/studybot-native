@@ -142,7 +142,7 @@ object Repo {
             papers = readAsset("papers-index.json", { json.decodeFromString<List<PaperIndex>>(it) }, emptyList())
             formulas = readAsset("formulas.json", { json.decodeFromString<FormulaBook>(it).formulas }, emptyList())
             // v9.3 Lane D：真 3D 模型分包（13 个，数理化生四科；地理不在真 3D 范围内）
-            val demoFiles = listOf("demo-math.json", "demo-physics.json", "demo-chem.json", "demo-bio.json", "demo-geo.json", "demo-true3d-batch1.json", "demo-true3d-batch2.json", "demo-true3d-batch3.json", "demo-true3d-batch4.json", "demo-true3d-batch5.json", "demo-true3d-batch6.json", "demo-true3d-batch7.json")
+            val demoFiles = listOf("demo-math.json", "demo-physics.json", "demo-chem.json", "demo-bio.json", "demo-geo.json", "demo-true3d-batch1.json", "demo-true3d-batch2.json", "demo-true3d-batch3.json", "demo-true3d-batch4.json", "demo-true3d-batch5.json", "demo-true3d-batch6.json", "demo-true3d-batch7.json", "demo-chem-benchmark.json")
             demos = demoFiles.flatMap { f ->
                 readAsset("demo-packs/$f", { json.decodeFromString<List<DemoModel>>(it) }, emptyList())
             }
@@ -277,13 +277,14 @@ object Repo {
     }
 
     /** 强相关 = 任一 token 命中题干/标签/来源；无强相关时返回按 token 命中数排序的前 10 道兜底推荐。 */
-    fun matchQuestions(query: String): List<DoableQuestion> {
+    fun matchQuestions(query: String, subject: String = "全部"): List<DoableQuestion> {
         val toks = tokens(query)
         if (toks.isEmpty()) return emptyList()
-        val pool: List<DoableQuestion> =
+        val poolAll: List<DoableQuestion> =
             vectorBank.mapIndexed { i, q -> q.toDoable(i) } +
-                structuredPapers.values.flatMap { it.questions.map { q -> q.toDoable() } } +
-                mockPapers.values.flatMap { it.questions.map { q -> q.toDoable() } }
+                structuredPapers.values.flatMap { sp -> sp.questions.map { q -> q.toDoable(sp.paper.subject, sp.paper.year, "真题") } } +
+                mockPapers.values.flatMap { sp -> sp.questions.map { q -> q.toDoable(sp.paper.subject, sp.paper.year, "模拟") } }
+        val pool = if (subject == "全部") poolAll else poolAll.filter { it.subject.contains(subject) || subject.contains(it.subject) && it.subject.isNotBlank() }
         fun score(q: DoableQuestion): Int {
             // v9.50: hay 纳入 tags+checkpointTags (原只搜题干/来源/题型, 多考点标签搜不到)
             val hay = q.stem + " " + q.source + " " + q.type + " " +
@@ -302,8 +303,8 @@ object Repo {
 
     fun allDoable(): List<DoableQuestion> =
         vectorBank.mapIndexed { i, q -> q.toDoable(i) } +
-            structuredPapers.values.flatMap { it.questions.map { q -> q.toDoable() } } +
-            mockPapers.values.flatMap { it.questions.map { q -> q.toDoable() } }
+            structuredPapers.values.flatMap { sp -> sp.questions.map { q -> q.toDoable(sp.paper.subject, sp.paper.year, "真题") } } +
+            mockPapers.values.flatMap { sp -> sp.questions.map { q -> q.toDoable(sp.paper.subject, sp.paper.year, "模拟") } }
 }
 
 // ---------- DataStore：只存 id，不存题面 ----------

@@ -26,89 +26,159 @@ struct PhysSimView: View {
 // MARK: - 平抛运动
 
 struct ProjectileView: View {
+    // BENCHMARK-3D builtin-projectile 平抛：平台桌沿 + 小球 + 发光轨迹/等时频闪点 +
+    // vx/vy/v/g 矢量 + x/y 投影虚线 + 标尺 + 实时读数。参数与安卓统一 v0/h/g（spec 同口径）。
+    // 旧版坐标双重扣除导致小球落地悬空、t 读数不走，现废弃。
     var params: [String: Double]
     @State private var playing = false
-    @State private var playhead: Double = 0
+    @State private var playhead: Double = 0 // 暂停时的时刻（s）
+    @State private var startDate: Date? = nil
 
     var v0: Double { params["v0"] ?? 10 }
-    var angleDeg: Double { params["ang"] ?? 0 }
-    var g: Double { 9.8 }
-
-    /// 地面斜抛：射程 / 射高 / 飞行时间；0° 时按 h=20m 水平抛出处理。
-    var flightTime: Double {
-        let th = angleDeg * Double.pi / 180
-        if angleDeg <= 0 { return sqrt(2 * 20 / g) }
-        return 2 * v0 * sin(th) / g
-    }
-
-    var range: Double {
-        let th = angleDeg * Double.pi / 180
-        if angleDeg <= 0 { return v0 * flightTime }
-        return v0 * v0 * sin(2 * th) / g
-    }
-
-    var maxHeight: Double {
-        let th = angleDeg * Double.pi / 180
-        if angleDeg <= 0 { return 20 }
-        return pow(v0 * sin(th), 2) / (2 * g)
-    }
+    var h: Double { params["h"] ?? 10 }
+    var g: Double { params["g"] ?? 10 }
+    var flightTime: Double { sqrt(2 * h / max(g, 0.1)) }
+    var range: Double { v0 * flightTime }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
             TimelineView(.animation) { timeline in
                 Canvas { ctx, size in
-                    let t = playing ? (timeline.date.timeIntervalSinceReferenceDate.truncatingRemainder(dividingBy: max(flightTime, 0.1))) : playhead
-                    let groundY = size.height - 24
-                    let scaleX = (size.width - 40) / CGFloat(max(range, 1))
-                    let scaleY = (size.height - 60) / CGFloat(max(maxHeight, 1))
-                    let scale = min(scaleX, scaleY)
-                    // 地面
+                    let tNow: Double
+                    if playing, let sd = startDate {
+                        tNow = min(timeline.date.timeIntervalSince(sd), flightTime)
+                    } else { tNow = min(playhead, flightTime) }
+                    let groundY = size.height - 34
+                    let originX: CGFloat = 64
+                    let scale = min((size.width - originX - 30) / CGFloat(max(range, 1)),
+                                    (size.height - 84) / CGFloat(max(h, 1)))
+                    func pt(_ x: Double, _ yUp: Double) -> CGPoint {
+                        CGPoint(x: originX + CGFloat(x) * scale, y: groundY - CGFloat(yUp) * scale)
+                    }
+                    // 地面 + 斜纹
                     var ground = Path()
                     ground.move(to: CGPoint(x: 8, y: groundY))
                     ground.addLine(to: CGPoint(x: size.width - 8, y: groundY))
                     ctx.stroke(ground, with: .color(.secondary), lineWidth: 2)
-                    // 轨迹
-                    var path = Path()
-                    let startY = angleDeg <= 0 ? groundY - CGFloat(20) * scale : groundY
-                    for i in 0...100 {
-                        let tt = flightTime * Double(i) / 100
-                        let th = angleDeg * Double.pi / 180
-                        let x = v0 * cos(th) * tt
-                        let y = angleDeg <= 0 ? 20 - 0.5 * g * tt * tt : v0 * sin(th) * tt - 0.5 * g * tt * tt
-                        let pt = CGPoint(x: 20 + CGFloat(x) * scale, y: startY - CGFloat(max(y, 0)) * scale)
-                        if i == 0 { path.move(to: pt) } else { path.addLine(to: pt) }
+                    for i in 0..<14 {
+                        let gx = 16 + CGFloat(i) * (size.width - 32) / 14
+                        var hatch = Path()
+                        hatch.move(to: CGPoint(x: gx, y: groundY))
+                        hatch.addLine(to: CGPoint(x: gx - 7, y: groundY + 9))
+                        ctx.stroke(hatch, with: .color(.secondary.opacity(0.6)), lineWidth: 1)
                     }
-                    ctx.stroke(path, with: .color(.blue), style: StrokeStyle(lineWidth: 1.5, dash: [6, 4]))
-                    // 小球
-                    let th = angleDeg * Double.pi / 180
-                    let bx = v0 * cos(th) * t
-                    let by = angleDeg <= 0 ? 20 - 0.5 * g * t * t : v0 * sin(th) * t - 0.5 * g * t * t
-                    let ball = CGPoint(x: 20 + CGFloat(bx) * scale, y: startY - CGFloat(max(by, 0)) * scale)
-                    ctx.fill(Path(ellipseIn: CGRect(x: ball.x - 7, y: ball.y - 7, width: 14, height: 14)), with: .color(.red))
-                    ctx.draw(Text("v₀ = \(formatNumber(v0)) m/s，θ = \(formatNumber(angleDeg))°").font(.caption),
-                             at: CGPoint(x: size.width / 2, y: 14))
+                    // 平台（桌体+桌沿）与竖直标尺 h
+                    let platTop = pt(0, h)
+                    ctx.fill(Path(CGRect(x: 14, y: platTop.y, width: originX - 14, height: 8)),
+                             with: .color(.brown))
+                    ctx.fill(Path(CGRect(x: 20, y: platTop.y + 8, width: 8, height: groundY - platTop.y - 8)),
+                             with: .color(.brown.opacity(0.7)))
+                    ctx.draw(Text("平台 h=\(formatNumber(h))m").font(.caption2),
+                             at: CGPoint(x: 34, y: platTop.y - 12))
+                    var ruler = Path()
+                    ruler.move(to: CGPoint(x: originX - 8, y: platTop.y))
+                    ruler.addLine(to: CGPoint(x: originX - 8, y: groundY))
+                    ctx.stroke(ruler, with: .color(.secondary),
+                               style: StrokeStyle(lineWidth: 1, dash: [4, 3]))
+                    // 全轨迹（淡）+ 已走轨迹（发光粗线）
+                    func trajPath(upTo tt: Double) -> Path {
+                        var path = Path()
+                        let steps = max(2, Int(tt / flightTime * 100))
+                        for i in 0...steps {
+                            let ti = tt * Double(i) / Double(steps)
+                            let p = pt(v0 * ti, h - 0.5 * g * ti * ti)
+                            if i == 0 { path.move(to: p) } else { path.addLine(to: p) }
+                        }
+                        return path
+                    }
+                    ctx.stroke(trajPath(upTo: flightTime), with: .color(.blue.opacity(0.35)),
+                               style: StrokeStyle(lineWidth: 1.5, dash: [6, 4]))
+                    ctx.stroke(trajPath(upTo: tNow), with: .color(.orange), lineWidth: 3.5)
+                    // 等时频闪点（每 T/8 一个，看水平等距、竖直间距增大）
+                    for i in 0...8 {
+                        let ti = flightTime * Double(i) / 8
+                        let p = pt(v0 * ti, h - 0.5 * g * ti * ti)
+                        ctx.fill(Path(ellipseIn: CGRect(x: p.x - 3.5, y: p.y - 3.5, width: 7, height: 7)),
+                                 with: .color(.blue.opacity(0.75)))
+                    }
+                    // 小球（带高光）+ 投影虚线到地面/平台高度线
+                    let bx = v0 * tNow, drop = 0.5 * g * tNow * tNow
+                    let ball = pt(bx, h - drop)
+                    var projV = Path(); projV.move(to: ball); projV.addLine(to: CGPoint(x: ball.x, y: groundY))
+                    ctx.stroke(projV, with: .color(.secondary.opacity(0.7)),
+                               style: StrokeStyle(lineWidth: 1, dash: [4, 3]))
+                    var projH = Path(); projH.move(to: ball); projH.addLine(to: CGPoint(x: originX, y: ball.y))
+                    ctx.stroke(projH, with: .color(.secondary.opacity(0.7)),
+                               style: StrokeStyle(lineWidth: 1, dash: [4, 3]))
+                    ctx.fill(Path(ellipseIn: CGRect(x: ball.x - 9, y: ball.y - 9, width: 18, height: 18)),
+                             with: .color(.red))
+                    ctx.fill(Path(ellipseIn: CGRect(x: ball.x - 5, y: ball.y - 6, width: 6, height: 6)),
+                             with: .color(.white.opacity(0.85)))
+                    // 矢量：vx 水平恒定 / vy 竖直增大 / v 合速度 / g 向下
+                    let vx = v0, vy = g * tNow
+                    let vScale: CGFloat = 3.2
+                    func arrow(_ from: CGPoint, _ dx: CGFloat, _ dy: CGFloat,
+                               _ color: Color, _ label: String) {
+                        let to = CGPoint(x: from.x + dx, y: from.y + dy)
+                        var p = Path(); p.move(to: from); p.addLine(to: to)
+                        ctx.stroke(p, with: .color(color), lineWidth: 2.5)
+                        let ang = atan2(dy, dx)
+                        for sgn in [CGFloat(2.65), CGFloat(-2.65)] {
+                            var head = Path(); head.move(to: to)
+                            head.addLine(to: CGPoint(x: to.x + 9 * cos(ang + sgn),
+                                                     y: to.y + 9 * sin(ang + sgn)))
+                            ctx.stroke(head, with: .color(color), lineWidth: 2.5)
+                        }
+                        ctx.draw(Text(label).font(.caption.bold()).foregroundStyle(color),
+                                 at: CGPoint(x: to.x + 12, y: to.y - 4))
+                    }
+                    arrow(ball, CGFloat(vx) * vScale, 0, .orange, "vx")
+                    if vy > 0.3 { arrow(ball, 0, CGFloat(vy) * vScale, .blue, "vy") }
+                    arrow(ball, CGFloat(vx) * vScale, CGFloat(vy) * vScale, .red, "v")
+                    arrow(CGPoint(x: ball.x - 22, y: ball.y), 0, 30, .green, "g")
+                    // 落点标记 + 射程标注
+                    let land = pt(range, 0)
+                    ctx.fill(Path(ellipseIn: CGRect(x: land.x - 4, y: groundY - 4, width: 8, height: 8)),
+                             with: .color(.green))
+                    ctx.draw(Text("落点 R=\(formatNumber(range))m").font(.caption2),
+                             at: CGPoint(x: land.x - 18, y: groundY + 20))
+                    let speed = sqrt(vx * vx + vy * vy)
+                    let angDeg = atan2(vy, vx) * 180 / Double.pi
+                    ctx.draw(Text("t=\(String(format: "%.2f", tNow))s  x=\(String(format: "%.1f", bx))m  下落=\(String(format: "%.1f", drop))m")
+                        .font(.caption.monospacedDigit()), at: CGPoint(x: size.width / 2, y: 14))
+                    ctx.draw(Text("vx=\(String(format: "%.1f", vx))  vy=\(String(format: "%.1f", vy))  |v|=\(String(format: "%.1f", speed))m/s  偏角=\(String(format: "%.0f", angDeg))°")
+                        .font(.caption.monospacedDigit()), at: CGPoint(x: size.width / 2, y: 32))
                 }
             }
-            .frame(height: 200)
+            .frame(height: 250)
             HStack(spacing: 12) {
                 Button(playing ? "暂停" : "播放") {
-                    playing.toggle()
-                    if !playing { playhead = 0 }
+                    if playing {
+                        if let sd = startDate {
+                            playhead = min(Date().timeIntervalSince(sd), flightTime)
+                        }
+                        playing = false; startDate = nil
+                    } else {
+                        if playhead >= flightTime - 0.001 { playhead = 0 }
+                        startDate = Date().addingTimeInterval(-playhead)
+                        playing = true
+                    }
                 }
                 .frame(minWidth: 80, minHeight: 44)
                 .buttonStyle(GlassProminentButtonStyle())
-                Button("重置") { playing = false; playhead = 0 }
+                Button("重置") { playing = false; startDate = nil; playhead = 0 }
                     .frame(minHeight: 44)
                     .buttonStyle(.bordered)
                 Spacer()
-                Text("t = \(formatNumber(playhead)) s").font(.subheadline.monospacedDigit())
+                Text("T=\(String(format: "%.2f", flightTime))s").font(.subheadline.monospacedDigit())
             }
-            Text("射程 R = \(formatNumber(range)) m · 最大高度 H = \(formatNumber(maxHeight)) m · 飞行时间 T = \(formatNumber(flightTime)) s")
-                .font(.footnote).foregroundStyle(.secondary)
-            Text("水平分运动匀速，竖直分运动自由落体（0° 时按抛出高度 20 m 计算）。")
+            Slider(value: $playhead, in: 0...max(flightTime, 0.01)) { editing in
+                if editing { playing = false; startDate = nil }
+            }
+            Text("水平方向匀速（vx=v₀ 不变，等时频闪点水平等距）；竖直方向自由落体（vy=gt，间距越来越大）。轨迹是抛物线。")
                 .font(.footnote).foregroundStyle(.secondary)
         }
-        .onChange(of: params) { _, _ in playhead = 0 }
+        .onChange(of: params) { _, _ in playing = false; startDate = nil; playhead = 0 }
     }
 }
 

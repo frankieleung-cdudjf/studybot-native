@@ -129,11 +129,11 @@ self.lessonsLoading = false
 var allPracticeQuestions: [PracticeQuestion] {
 var list = vectorQuestions.map { PracticeQuestion(vector: $0)}
 for sp in structuredPapers {
-list += sp.questions.map { PracticeQuestion(bank: $0, chapter: sp.paper.province + sp.paper.subject)}
+list += sp.questions.map { PracticeQuestion(bank: $0, chapter: sp.paper.province + sp.paper.subject, paperSubject: sp.paper.subject, year: sp.paper.year, sourceKind: "真题")}
 }
 // v9.2 Lane D：结构化模拟卷进同一匹配池（与真题同一套 matchQuestions 逻辑）
 for sp in mockPapers {
-list += sp.questions.map { PracticeQuestion(bank: $0, chapter: sp.paper.province + sp.paper.subject + "模拟")}
+list += sp.questions.map { PracticeQuestion(bank: $0, chapter: sp.paper.province + sp.paper.subject + "模拟", paperSubject: sp.paper.subject, year: sp.paper.year, sourceKind: "模拟")}
 }
 return list
 }
@@ -179,7 +179,8 @@ var all: [DemoModel] = []
 // v9.4 Lane D 新增 demo-true3d-batch2：P0 返工 10 个，含 phys-efield 迁移）
 for name in ["demo-math", "demo-physics", "demo-chem", "demo-bio", "demo-geo",
              "demo-true3d-batch1", "demo-true3d-batch2", "demo-true3d-batch3", "demo-true3d-batch4",
-             "demo-true3d-batch5", "demo-true3d-batch6", "demo-true3d-batch7"] {
+             "demo-true3d-batch5", "demo-true3d-batch6", "demo-true3d-batch7",
+             "demo-chem-benchmark"] {
 if let list = decodeFromSubpath([DemoModel].self, subpath: "demo-packs", resource: name) {
 all += list
 }
@@ -223,7 +224,7 @@ mockPapers: mockPapers)
 }
 
 /// 代码内置模型：演示数据里没有平抛 / 弹性碰撞 / 原电池 / 独立正弦函数，
-/// 在此补齐（不改 shared-data）。其余 201 个模型全部来自 JSON。
+/// 在此补齐（不改 shared-data）。其余 203 个模型全部来自 JSON。
 static var builtinDemos: [DemoModel] {
 let sine = DemoModel(
 id: "builtin-sine", kind: "func", subject: "math", grade: "高一", name: "正弦函数",
@@ -238,11 +239,12 @@ DemoParam(k: "k", label: "上下平移 k", min: -2, max: 2, step: 0.5, def: 0)
 data: DemoData(expr: "A*sin(w*x+p)+k", family: "sine"))
 let projectile = DemoModel(
 id: "builtin-projectile", kind: "sim", subject: "physics", grade: "高一", name: "平抛运动",
-kw: "平抛运动 水平分运动 竖直分运动", desc: "水平匀速 + 竖直自由落体，轨迹为抛物线，可播放小球运动",
-formula: "x = v₀t，y = ½gt²，轨迹 y = gx² / (2v₀²)", point: "考点：平抛运动（必修二·抛体运动）",
+kw: "平抛运动 水平分运动 竖直分运动", desc: "BENCHMARK-3D：平台水平抛出，水平匀速 + 竖直自由落体，发光轨迹、频闪点、vx/vy/v/g 矢量与实时读数",
+formula: "x = v₀t，下落 = ½gt²，T = √(2h/g)，R = v₀T", point: "考点：平抛运动（必修二·抛体运动）",
 params: [
-DemoParam(k: "v0", label: "初速度 v₀ (m/s)", min: 2, max: 20, step: 1, def: 10),
-DemoParam(k: "ang", label: "抛出角 (°)", min: 0, max: 80, step: 5, def: 0)
+DemoParam(k: "v0", label: "初速度 v₀ (m/s)", min: 1, max: 20, step: 1, def: 10),
+DemoParam(k: "h", label: "抛出高度 h (m)", min: 1, max: 20, step: 1, def: 10),
+DemoParam(k: "g", label: "重力加速度 g", min: 1, max: 20, step: 0.5, def: 10)
 ],
 data: DemoData(sim: "projectile"))
 let collision = DemoModel(
@@ -625,8 +627,9 @@ let topicSynonyms: [String: [String]] = [
 ]
 
 /// 考点匹配：分词（按 2 字滑窗 + 同义词扩展）+ 子串命中 + 兜底推荐。
-func matchQuestions(keyword: String, pool: [PracticeQuestion]) -> [(question: PracticeQuestion, score: Int)] {
+func matchQuestions(keyword: String, pool poolAll: [PracticeQuestion], subject: String = "全部") -> [(question: PracticeQuestion, score: Int)] {
 let kw = keyword.trimmingCharacters(in:.whitespacesAndNewlines)
+let pool = subject == "全部" ? poolAll : poolAll.filter { $0.subject.contains(subject) }
 guard !kw.isEmpty else { return [] }
 var terms: Set<String> = [kw]
 for (key, syns) in topicSynonyms {
@@ -774,6 +777,10 @@ enum PDFBuilder {
                                        width: figW, height: figH),
                             ctx: ctx.cgContext)
                         y += figH + 8
+                    }
+                    if let note = q.figureNote, !note.isEmpty {
+                        drawBlock(note, attrs: smallAttrs, indent: 18,
+                                  lineHeight: 16, spacingAfter: 2)
                     }
                     for opt in q.options {
                         drawBlock(LatexRenderer.renderMixed(opt), attrs: bodyAttrs,

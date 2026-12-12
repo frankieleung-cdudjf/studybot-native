@@ -1,6 +1,6 @@
 // StudyBot v9 — 数据模型（全部对应 shared-data 只读 JSON 的实际结构）
-// 注意：演示模型在 shared-data 中为 201 个（真 3D 185 + 地理 2D 16；旧 demo-math/physics/chem/bio.json 已为空数组），
-// DataStore 会如实加载 201 个 + 4 个代码内置模型（正弦/平抛/弹性碰撞/原电池）。
+// 注意：演示模型在 shared-data 中为 203 个（真 3D 187 + 地理 2D 16；旧 demo-math/physics/chem/bio.json 已为空数组），
+// DataStore 会如实加载 203 个 + 4 个代码内置模型（正弦/平抛/弹性碰撞/原电池）。
 
 import Foundation
 
@@ -106,7 +106,7 @@ struct FormulaItem: Decodable, Identifiable, Hashable {
     var grade: String?
 }
 
-// MARK: - 演示模型 demo-packs/*.json（共 201 个：真 3D 185 + 地理 2D 16）
+// MARK: - 演示模型 demo-packs/*.json（共 203 个：真 3D 187 + 地理 2D 16；化学标杆 5 个走 chembench3d 共享定义）
 
 enum JSONScalar: Decodable, Hashable {
     case text(String)
@@ -165,6 +165,110 @@ struct DemoData: Decodable, Hashable {
     var scene: String?
     /// v9.2 操作步骤文案（3–5 步，按进程高亮当前步）
     var steps: [String]?
+    /// 化学标杆共享场景定义（scene == "chembench3d"）：部件/材质/微观粒子/标注/读数
+    /// 全部写在 demo-chem-benchmark.json 一份文件里，iOS 与 Android 字节一致、
+    /// 各自用通用解释器渲染，改装置只改 JSON 不改双端代码。
+    var bench: BenchSpec?
+}
+
+/// 共享定义中的条件显示（如乙烯 T>=155 显示乙烯、T<155 显示乙醚）
+struct BenchShow: Decodable, Hashable {
+    var k: String
+    var op: String
+    var v: Double
+}
+
+/// 部件动画：由 progress(0...1) 在窗口 [t0,t1] 内驱动
+/// kind: grow/shrink/growFade/fade/level(底锚定液面)/levelTop(顶锚定气柱)/
+/// flame(火焰抖动)/orbit(钠球游动)/needle(表针)/colorTo(溶液变色)/move
+struct BenchAnim: Decodable, Hashable {
+    var kind: String
+    var t0: Double
+    var t1: Double
+    var from: Double?
+    var to: Double?
+    var base: Double?
+    var top: Double?
+    var color2: [Double]?
+    var center: [Double]?
+    var radius: Double?
+    var turns: Double?
+    var shrinkFrom: Double?
+    var shrinkTo: Double?
+    var alphaFrom: Double?
+    var alphaTo: Double?
+    var pivot: [Double]?
+}
+
+/// 装置部件：type = box/cyl(rTop,rBot,h)/sphere(r)/cone(r,h)/torus(R,r)/rod(from,to)/tube(points)
+/// mat = glass/liquid/metal/rubber/plastic/ceramic/flame/gas（决定粗糙度/金属度/透明）
+/// step = 所属步骤下标（-1 不高亮），当前步部件发光高亮，与步骤文案同步
+struct BenchPart: Decodable, Hashable {
+    var id: String
+    var type: String
+    var pos: [Double]?
+    var size: [Double]?
+    var from: [Double]?
+    var to: [Double]?
+    var points: [[Double]]?
+    var color: [Double]
+    var alpha: Double
+    var mat: String
+    var rot: [Double]?
+    var scale: [Double]?
+    var step: Int
+    var anim: BenchAnim?
+    var show: BenchShow?
+}
+
+struct BenchAtom: Decodable, Hashable {
+    var label: String
+    var off: [Double]
+    var r: Double
+    var color: [Double]
+}
+
+/// 微观粒子流：沿 path 折线按进程循环移动；atoms 非空时画球棍分子
+struct BenchParticle: Decodable, Hashable {
+    var label: String
+    var color: [Double]
+    var r: Double
+    var count: Int
+    var speed: Double
+    var alpha: Double
+    var step: Int
+    var path: [[Double]]
+    var jitter: Double
+    var trail: Bool
+    var atoms: [BenchAtom]?
+    var bonds: [[Int]]?
+    var show: BenchShow?
+    var gate: [Double]?
+}
+
+/// 钉在装置上的标注（带引线 leader 指向部件；step 同步高亮）
+struct BenchLabel: Decodable, Hashable {
+    var text: String
+    var pos: [Double]
+    var kind: String
+    var step: Int
+    var size: Double
+    var leader: [Double]?
+    var show: BenchShow?
+    var color: [Double]?
+}
+
+/// 读数模板：{progPct} 与参数 {T}/{c} 等占位符运行时替换
+struct BenchReadout: Decodable, Hashable {
+    var text: String
+    var show: BenchShow?
+}
+
+struct BenchSpec: Decodable, Hashable {
+    var parts: [BenchPart]
+    var particles: [BenchParticle]
+    var labels: [BenchLabel]
+    var readouts: [BenchReadout]
 }
 
 struct DemoModel: Decodable, Identifiable, Hashable {
@@ -232,12 +336,15 @@ struct BankQuestion: Decodable, Identifiable, Hashable {
     var chapter: String?
     /// 题图 SVG（图依赖题必备，2026-12-12 致命缺陷修复；旧数据缺字段为 nil）
     var figure: String?
+    /// 缺图/缺材料说明（2026-12-13「见原卷」清零：无法重绘的题随题标注原因，
+    /// 不让学生翻套卷找图；旧数据缺字段为 nil）
+    var figureNote: String?
 }
 
 extension BankQuestion {
     private enum CodingKeys: String, CodingKey {
         case id, no, type, stem, options, answer, analysis, score, tags
-        case checkpointTags, elective, electiveNote, paperId, subject, chapter, figure
+        case checkpointTags, elective, electiveNote, paperId, subject, chapter, figure, figureNote
     }
 
     /// 容错解码：部分模拟卷批次把题号写成字符串（"1"），严格 Int 解码会让整套卷
@@ -267,6 +374,7 @@ extension BankQuestion {
         subject = try c.decodeIfPresent(String.self, forKey: .subject)
         chapter = try c.decodeIfPresent(String.self, forKey: .chapter)
         figure = try c.decodeIfPresent(String.self, forKey: .figure)
+        figureNote = try c.decodeIfPresent(String.self, forKey: .figureNote)
     }
 }
 
@@ -327,6 +435,10 @@ struct PracticeQuestion: Identifiable, Hashable {
     var elective: Bool = false
     /// 题图 SVG（图依赖题必备）；作答/演练/匹配页以 FigureSVGView 真渲染，PDF 矢量绘制。
     var figure: String? = nil
+    /// 缺图/缺材料说明，随题显示于匹配/预览/演练/PDF。
+    var figureNote: String? = nil
+    var year: Int = 0
+    var sourceKind: String = "题库"
 
     var isChoice: Bool { type.contains("单选") || type.contains("多选") }
     var isJudge: Bool { type.contains("判断") }
@@ -382,13 +494,13 @@ extension PracticeQuestion {
                   analysis: q.analysis ?? "", score: 0, tags: [], source: q.source, figure: q.figure)
     }
 
-    init(bank q: BankQuestion, chapter: String = "") {
-        self.init(id: q.id, no: q.no, subject: q.subject ?? "", chapter: chapter,
+    init(bank q: BankQuestion, chapter: String = "", paperSubject: String = "", year: Int = 0, sourceKind: String = "真题") {
+        self.init(id: q.id, no: q.no, subject: (q.subject?.isEmpty == false ? q.subject! : paperSubject), chapter: chapter,
                   type: q.type, stem: q.stem, options: q.options ?? [],
                   answer: q.answer ?? "", analysis: q.analysis ?? "",
                   score: q.score, tags: q.tags ?? [], checkpointTags: q.checkpointTags ?? [],
                   source: nil, elective: q.elective ?? false,
-                  figure: q.figure)
+                  figure: q.figure, figureNote: q.figureNote, year: year, sourceKind: sourceKind)
     }
 }
 

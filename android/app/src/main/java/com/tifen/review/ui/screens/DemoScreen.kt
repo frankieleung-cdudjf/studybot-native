@@ -176,7 +176,7 @@ private fun builtinDemos(): List<DemoModel> = listOf(
     DemoModel(
         id = "builtin-projectile", kind = "builtin", subject = "physics", grade = "高一",
         name = "平抛运动（内置仿真）", kw = "平抛 抛体运动 射程",
-        desc = "调节初速度与抛出高度，看抛物线轨迹、射程与落地时间实时变化",
+        desc = "BENCHMARK-3D：平台水平抛出，水平匀速 + 竖直自由落体，发光轨迹、频闪点、vx/vy/v/g 矢量与实时读数",
         formula = "x=v₀t，y=h-½gt²，射程=v₀√(2h/g)",
         point = "考点：平抛运动（必修二·抛体运动）",
         params = listOf(
@@ -866,38 +866,104 @@ private fun FuncCanvas(model: DemoModel, params: Map<String, Double>) {
     }
 }
 
-// ---------------- 平抛 ----------------
+// ---------------- 平抛（BENCHMARK-3D builtin-projectile，与 iOS 同口径 v0/h/g） ----------------
 @Composable
 private fun ProjectileCanvas(params: Map<String, Double>) {
+    // 平台桌沿 + 小球(高光) + 发光已走轨迹/淡全轨迹 + 等时频闪点 + vx/vy/v/g 矢量 +
+    // 投影虚线 + 标尺 + 实时读数（t/x/下落/vx/vy/|v|/偏角/R/T）
     val t = animPhase()
     val v0 = params["v0"] ?: 10.0
     val h = params["h"] ?: 10.0
     val g = params["g"] ?: 10.0
-    val tFall = sqrt(2 * h / g)
+    val tFall = sqrt(2 * h / maxOf(g, 0.1))
     val range = v0 * tFall
     val textMeasurer = rememberTextMeasurer()
-    Canvas(Modifier.fillMaxWidth().height(280.dp).padding(4.dp)) {
+    Canvas(Modifier.fillMaxWidth().height(300.dp).padding(4.dp)) {
         val w = size.width; val hPx = size.height
-        val scale = minOf(w / (range * 1.15), hPx / (h * 1.3)).toFloat()
-        val ox = 40f
-        drawLine(Color.Gray, Offset(ox, hPx - 30), Offset(w - 10, hPx - 30), strokeWidth = 2f)
-        drawLine(Color.Gray, Offset(ox, 10f), Offset(ox, hPx - 30), strokeWidth = 2f)
-        // 轨迹
-        val path = Path()
-        var tt = 0.0
-        while (tt <= tFall) {
-            val px = ox + (v0 * tt * scale).toFloat()
-            val yPx = (hPx - 30 - (h - 0.5 * g * tt * tt) * scale).toFloat()
-            if (tt == 0.0) path.moveTo(px, yPx) else path.lineTo(px, yPx)
-            tt += 0.05
+        val groundY = hPx - 44f
+        val originX = 120f
+        val scale = minOf((w - originX - 60) / maxOf(range, 1.0),
+            (hPx - 150) / maxOf(h, 1.0)).toFloat()
+        fun pt(x: Double, yUp: Double) = Offset(
+            originX + (x * scale).toFloat(), groundY - (yUp * scale).toFloat())
+        val orange = Color(0xFFF76B15)
+        val brown = Color(0xFF8D6E63)
+        // 地面 + 斜纹
+        drawLine(Color.Gray, Offset(8f, groundY), Offset(w - 8, groundY), strokeWidth = 3f)
+        for (i in 0 until 14) {
+            val gx = 24f + i * (w - 48) / 14
+            drawLine(Color.Gray, Offset(gx, groundY), Offset(gx - 12, groundY + 16), strokeWidth = 2f)
         }
-        drawPath(path, BLUE, style = Stroke(width = 3f))
-        // 运动小球
+        // 平台桌体 + 竖直标尺
+        val platTop = pt(0.0, h)
+        drawRect(brown, topLeft = Offset(16f, platTop.y), size = androidx.compose.ui.geometry.Size(originX - 16, 14f))
+        drawRect(brown.copy(alpha = 0.7f), topLeft = Offset(28f, platTop.y + 14),
+            size = androidx.compose.ui.geometry.Size(14f, groundY - platTop.y - 14))
+        drawText(textMeasurer, "平台 h=${"%.0f".format(h)}m", topLeft = Offset(16f, platTop.y - 36))
+        drawLine(Color.Gray, Offset(originX - 14, platTop.y), Offset(originX - 14, groundY),
+            strokeWidth = 2f, pathEffect = PathEffect.dashPathEffect(floatArrayOf(8f, 6f)))
+        // 全轨迹（淡虚线）+ 已走轨迹（橙粗发光）
+        fun trajPath(upTo: Double): Path {
+            val path = Path()
+            val steps = maxOf(2, (upTo / tFall * 100).toInt())
+            for (i in 0..steps) {
+                val ti = upTo * i / steps
+                val p = pt(v0 * ti, h - 0.5 * g * ti * ti)
+                if (i == 0) path.moveTo(p.x, p.y) else path.lineTo(p.x, p.y)
+            }
+            return path
+        }
         val ct = (t * tFall).coerceAtMost(tFall)
-        val bx = ox + (v0 * ct * scale).toFloat()
-        val by = (hPx - 30 - (h - 0.5 * g * ct * ct) * scale).toFloat()
-        drawCircle(RED, radius = 12f, center = Offset(bx, by))
-        drawText(textMeasurer, "射程 ${"%.1f".format(range)} m · 落地时间 ${"%.2f".format(tFall)} s · t=${"%.2f".format(ct)} s", topLeft = Offset(8f, 8f))
+        drawPath(trajPath(tFall), BLUE.copy(alpha = 0.35f),
+            style = Stroke(width = 3f, pathEffect = PathEffect.dashPathEffect(floatArrayOf(12f, 8f))))
+        drawPath(trajPath(ct), orange, style = Stroke(width = 7f))
+        // 等时频闪点 T/8
+        for (i in 0..8) {
+            val ti = tFall * i / 8
+            drawCircle(BLUE.copy(alpha = 0.75f), radius = 7f,
+                center = pt(v0 * ti, h - 0.5 * g * ti * ti))
+        }
+        // 小球 + 投影虚线
+        val bx = v0 * ct; val drop = 0.5 * g * ct * ct
+        val ball = pt(bx, h - drop)
+        drawLine(Color.Gray, ball, Offset(ball.x, groundY), strokeWidth = 2f,
+            pathEffect = PathEffect.dashPathEffect(floatArrayOf(8f, 6f)))
+        drawLine(Color.Gray, ball, Offset(originX, ball.y), strokeWidth = 2f,
+            pathEffect = PathEffect.dashPathEffect(floatArrayOf(8f, 6f)))
+        drawCircle(RED, radius = 18f, center = ball)
+        drawCircle(Color.White.copy(alpha = 0.85f), radius = 6f,
+            center = Offset(ball.x - 6, ball.y - 7))
+        // 矢量 vx/vy/v/g
+        val vx = v0; val vy = g * ct
+        val vScale = 6f
+        fun arrow(from: Offset, dx: Float, dy: Float, color: Color, label: String) {
+            val to = Offset(from.x + dx, from.y + dy)
+            drawLine(color, from, to, strokeWidth = 5f)
+            val ang = kotlin.math.atan2(dy, dx)
+            for (sgn in listOf(2.65, -2.65)) {
+                drawLine(color, to, Offset(
+                    to.x + (18 * kotlin.math.cos(ang + sgn)).toFloat(),
+                    to.y + (18 * kotlin.math.sin(ang + sgn)).toFloat()), strokeWidth = 5f)
+            }
+            drawText(textMeasurer, label, topLeft = Offset(to.x + 14, to.y - 14))
+        }
+        arrow(ball, (vx * vScale).toFloat(), 0f, orange, "vx")
+        if (vy > 0.3) arrow(ball, 0f, (vy * vScale).toFloat(), BLUE, "vy")
+        arrow(ball, (vx * vScale).toFloat(), (vy * vScale).toFloat(), RED, "v")
+        arrow(Offset(ball.x - 44, ball.y), 0f, 56f, GREEN, "g")
+        // 落点 + 读数
+        val land = pt(range, 0.0)
+        drawCircle(GREEN, radius = 9f, center = Offset(land.x, groundY))
+        drawText(textMeasurer, "落点 R=${"%.1f".format(range)}m",
+            topLeft = Offset(land.x - 60, groundY + 18))
+        val speed = sqrt(vx * vx + vy * vy)
+        val angDeg = kotlin.math.atan2(vy, vx) * 180 / PI
+        drawText(textMeasurer,
+            "t=${"%.2f".format(ct)}s  x=${"%.1f".format(bx)}m  下落=${"%.1f".format(drop)}m  T=${"%.2f".format(tFall)}s",
+            topLeft = Offset(8f, 8f))
+        drawText(textMeasurer,
+            "vx=${"%.1f".format(vx)}  vy=${"%.1f".format(vy)}  |v|=${"%.1f".format(speed)}m/s  偏角=${"%.0f".format(angDeg)}°",
+            topLeft = Offset(8f, 44f))
     }
 }
 

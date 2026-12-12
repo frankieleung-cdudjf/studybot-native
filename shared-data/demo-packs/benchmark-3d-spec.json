@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "note": "StudyBot 3D 精细化标杆共享定义：双端 builder 以 BENCHMARK-3D 标记镜像本文件常量/公式/标注；scripts/audit_3d_benchmark.py 校验双端一致。本文件不进安装包（不塞填充），是合入评审与审计的单一口径。",
+  "models": [
+    {
+      "id": "builtin-projectile",
+      "name": "平抛运动",
+      "subject": "physics",
+      "params": {
+        "v0": 10,
+        "h": 10,
+        "g": 10
+      },
+      "formulas": [
+        "x=v0*t",
+        "drop=0.5*g*t^2",
+        "vx=v0",
+        "vy=g*t",
+        "T=sqrt(2h/g)",
+        "R=v0*T"
+      ],
+      "objects": [
+        "平台/桌沿",
+        "小球(高光)",
+        "地面斜纹",
+        "竖直标尺",
+        "等时频闪点"
+      ],
+      "vectors": [
+        "v0",
+        "vx",
+        "vy",
+        "v",
+        "g"
+      ],
+      "readouts": [
+        "t",
+        "x",
+        "下落高度",
+        "vx",
+        "vy",
+        "|v|",
+        "速度偏角",
+        "R",
+        "T"
+      ]
+    },
+    {
+      "id": "phys-centripetal",
+      "name": "圆周运动/向心力",
+      "subject": "physics",
+      "params": {
+        "m": 1,
+        "r": 1,
+        "w": 3
+      },
+      "formulas": [
+        "v=w*r",
+        "a=w^2*r",
+        "F=m*w^2*r",
+        "T=2pi/w"
+      ],
+      "objects": [
+        "转盘+中心轴",
+        "绳",
+        "物块",
+        "圆锥摆支架/摆球",
+        "发光圆轨迹+已走弧"
+      ],
+      "vectors": [
+        "v(切向)",
+        "a_n(向心)",
+        "F(向心)",
+        "T(绳拉力)",
+        "mg"
+      ],
+      "readouts": [
+        "v",
+        "a_n",
+        "F",
+        "T周期",
+        "圆锥摆角"
+      ]
+    },
+    {
+      "id": "phys-em-induction",
+      "name": "电磁感应",
+      "subject": "physics",
+      "params": {
+        "n": 100,
+        "dBdt": 0.5,
+        "coilArea_m2": 0.01
+      },
+      "formulas": [
+        "E=n*S*dBdt",
+        "Phi增大/减小决定电流方向(楞次定律)"
+      ],
+      "objects": [
+        "条形磁铁N/S",
+        "螺线管骨架+螺旋绕组",
+        "导线",
+        "灵敏电流计G(刻度+指针)",
+        "磁感线箭头"
+      ],
+      "vectors": [
+        "磁铁速度",
+        "B",
+        "感应电流方向(线圈弧箭头,随插拔翻转)",
+        "电子流"
+      ],
+      "readouts": [
+        "E(V)",
+        "磁通量增减",
+        "电流方向",
+        "指针偏转"
+      ]
+    },
+    {
+      "id": "bio-dna",
+      "name": "DNA双螺旋",
+      "subject": "bio",
+      "params": {
+        "turns": 2,
+        "bp": 10,
+        "pitch_nm": 3.4,
+        "diameter_nm": 2.0
+      },
+      "formulas": [
+        "A-T:2氢键",
+        "G-C:3氢键",
+        "每对转36度",
+        "反向平行5'->3'"
+      ],
+      "objects": [
+        "磷酸(橙球)-脱氧核糖(五边形块)交替骨架",
+        "A/T/G/C四色碱基半档",
+        "氢键虚线(2/3条)",
+        "螺距/直径尺寸线"
+      ],
+      "vectors": [
+        "5'->3'方向箭头(两链反向)"
+      ],
+      "readouts": [
+        "已显示碱基对",
+        "当前高亮对",
+        "氢键数"
+      ]
+    },
+    {
+      "id": "bio-photosynthesis",
+      "name": "光合作用",
+      "subject": "bio",
+      "params": {
+        "phase": 0,
+        "light": 2
+      },
+      "formulas": [
+        "6CO2+6H2O=C6H12O6+6O2"
+      ],
+      "objects": [
+        "叶绿体双层膜",
+        "基粒(类囊体堆叠)",
+        "基质",
+        "卡尔文循环环",
+        "太阳光线"
+      ],
+      "vectors": [
+        "光",
+        "H2O入",
+        "O2出(气泡上升)",
+        "ATP/NADPH粒子流",
+        "CO2入",
+        "糖类出"
+      ],
+      "readouts": [
+        "当前阶段",
+        "光照强度",
+        "光反应/暗反应场所"
+      ]
+    },
+    {
+      "id": "math-conic-section",
+      "name": "圆锥曲线截面",
+      "subject": "math",
+      "companion": "math-conic-ellipse",
+      "params": {
+        "theta": 60,
+        "alpha": 30
+      },
+      "formulas": [
+        "e=cos(theta)/cos(alpha)",
+        "theta>alpha椭圆",
+        "theta=alpha抛物线",
+        "theta<alpha双曲线",
+        "theta=90圆"
+      ],
+      "objects": [
+        "双圆锥(半顶角alpha真实锥面)",
+        "切割平面",
+        "平面-锥面真实交线(发光)",
+        "动点P描迹"
+      ],
+      "vectors": [
+        "轴线(虚线)",
+        "母线"
+      ],
+      "readouts": [
+        "截面类型",
+        "e",
+        "theta",
+        "alpha"
+      ],
+      "companion_detail": "椭圆:顶点A1/A2/B1/B2,焦点F1/F2,准线x=+-a^2/e(虚线),动点P,|PF1|+|PF2|=2a"
+    },
+    {
+      "id": "math-solid-cube-section",
+      "name": "正方体截面(空间几何)",
+      "subject": "math",
+      "params": {
+        "a": 3,
+        "t": 0.5
+      },
+      "formulas": [
+        "截平面 x+0.7y+0.45z=c, c=(0.1+1.95t)a",
+        "截面多边形=平面与12条棱的真实交点",
+        "边数随t真实3-4-5-6-5-4-3"
+      ],
+      "objects": [
+        "正方体A-H顶点字母",
+        "虚实棱(远侧变淡/虚线)",
+        "截面多边形填充+发光边",
+        "截面顶点P_i"
+      ],
+      "vectors": [],
+      "readouts": [
+        "截面边数(真实交点数)",
+        "截面面积",
+        "c"
+      ]
+    }
+  ]
+}

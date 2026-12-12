@@ -171,7 +171,7 @@
    "province": "全国甲卷",
    "score": 5,
    "source": "2023年全国甲卷文科数学 第6题",
-   "stem": "执行下边的程序框图，则输出的 $B=$（ ）（程序框图见原卷：输入 $n=3$，$A=1$，$B=2$，$k=1$；当 $k\\le n$ 时，$A=A+B$，$B=A+B$，$k=k+1$；否则输出 $B$）",
+   "stem": "执行下边的程序框图，则输出的 $B=$（）（程序框图：输入 $n=3$，$A=1$，$B=2$，$k=1$；当 $k\\le n$ 时，$A=A+B$，$B=A+B$，$k=k+1$；否则输出 $B$）",
    "subject": "数学",
    "tags": [
     "程序框图",
@@ -180,7 +180,8 @@
    ],
    "type": "单选",
    "year": 2023,
-   "checkpointTags": []
+   "checkpointTags": [],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 248\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"248\" fill=\"#fff\"/><text x=\"180\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" font-family=\"sans-serif\">程序框图（是：循环；否：输出 B）</text><polygon points=\"118,40 242,40 228,74 104,74\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"180\" y=\"61\" font-size=\"11.5\" text-anchor=\"middle\" font-family=\"sans-serif\">输入 n=3，A=1，B=2，k=1</text><line x1=\"180\" y1=\"74\" x2=\"180\" y2=\"88\" stroke=\"#000\" stroke-width=\"1.6\"/><polygon points=\"180,88 176.2,79.9 183.8,79.9\" fill=\"#000\"/><polygon points=\"180,88 268,112 180,136 92,112\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"180\" y=\"116\" font-size=\"11.5\" text-anchor=\"middle\" font-family=\"sans-serif\">k≤n？</text><text x=\"282\" y=\"116\" font-size=\"11.5\" text-anchor=\"start\" font-family=\"sans-serif\">是</text><line x1=\"268\" y1=\"112\" x2=\"316\" y2=\"112\" stroke=\"#000\" stroke-width=\"1.6\"/><polygon points=\"316,112 307.9,115.8 307.9,108.2\" fill=\"#000\"/><line x1=\"316\" y1=\"112\" x2=\"316\" y2=\"184\" stroke=\"#000\" stroke-width=\"1.6\"/><text x=\"192\" y=\"150\" font-size=\"11.5\" text-anchor=\"start\" font-family=\"sans-serif\">否</text><line x1=\"180\" y1=\"136\" x2=\"180\" y2=\"150\" stroke=\"#000\" stroke-width=\"1.6\"/><polygon points=\"180,150 176.2,141.9 183.8,141.9\" fill=\"#000\"/><rect x=\"104\" y=\"150\" width=\"152\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"180\" y=\"171\" font-size=\"11.5\" text-anchor=\"middle\" font-family=\"sans-serif\">A=A+B，B=A+B，k=k+1</text><line x1=\"180\" y1=\"184\" x2=\"180\" y2=\"198\" stroke=\"#000\" stroke-width=\"1.6\"/><polygon points=\"180,198 176.2,189.9 183.8,189.9\" fill=\"#000\"/><polygon points=\"118,198 242,198 228,232 104,232\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"180\" y=\"219\" font-size=\"11.5\" text-anchor=\"middle\" font-family=\"sans-serif\">输出 B</text></svg>"
   },
   {
    "analysis": "$|PF_1|+|PF_2|=2\\sqrt{5}$，$|F_1F_2|=4$；$\\overrightarrow{PF_1}\\cdot\\overrightarrow{PF_2}=0$ 得 $|PF_1|^2+|PF_2|^2=16$，故 $|PF_1|\\cdot|PF_2|=\\dfrac{(2\\sqrt{5})^2-16}{2}=2$，选 B。",

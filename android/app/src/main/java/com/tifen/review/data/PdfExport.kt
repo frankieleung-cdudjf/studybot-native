@@ -135,6 +135,9 @@ object PdfExport {
                         margin + (pageWidth - margin * 2 - figW) / 2f, y, figW, figH)
                     y += figH + 8f
                 }
+                if (q.figureNote.isNotBlank()) {
+                    drawWrapped(q.figureNote, 16f, smallPaint, 16f)
+                }
                 q.options.forEach { opt ->
                     drawWrapped(Latex.renderMixed(opt), 16f, paint, 20f)
                 }

@@ -170,7 +170,7 @@
    "province": "全国乙卷",
    "score": 5,
    "source": "2022年全国乙卷理科数学 第6题",
-   "stem": "执行下边的程序框图，输出的 $n=$（ ）（程序框图见原卷：输入 $a=1$，$b=1$，$n=1$；$b=b+2a$；$a=b-a$，$n=n+1$；判断 $\\left|\\dfrac{b^2}{a^2}-2\\right|<0.01$，否则循环）",
+   "stem": "执行下边的程序框图，输出的 $n=$（）（程序框图：输入 $a=1$，$b=1$，$n=1$；$b=b+2a$；$a=b-a$，$n=n+1$；判断 $\\left|\\dfrac{b^2}{a^2}-2\\right|<0.01$，否则循环）",
    "subject": "数学",
    "tags": [
     "程序框图",
@@ -179,7 +179,8 @@
    ],
    "type": "单选",
    "year": 2022,
-   "checkpointTags": []
+   "checkpointTags": [],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 296\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"296\" fill=\"#fff\"/><text x=\"180\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" font-family=\"sans-serif\">程序框图（否：返回 b=b+2a）</text><polygon points=\"118,40 242,40 228,74 104,74\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"180\" y=\"61\" font-size=\"11.5\" text-anchor=\"middle\" font-family=\"sans-serif\">输入 a=1，b=1，n=1</text><line x1=\"180\" y1=\"74\" x2=\"180\" y2=\"88\" stroke=\"#000\" stroke-width=\"1.6\"/><polygon points=\"180,88 176.2,79.9 183.8,79.9\" fill=\"#000\"/><rect x=\"104\" y=\"88\" width=\"152\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"180\" y=\"109\" font-size=\"11.5\" text-anchor=\"middle\" font-family=\"sans-serif\">b=b+2a</text><line x1=\"180\" y1=\"122\" x2=\"180\" y2=\"136\" stroke=\"#000\" stroke-width=\"1.6\"/><polygon points=\"180,136 176.2,127.9 183.8,127.9\" fill=\"#000\"/><rect x=\"104\" y=\"136\" width=\"152\" height=\"34\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"180\" y=\"157\" font-size=\"11.5\" text-anchor=\"middle\" font-family=\"sans-serif\">a=b−a，n=n+1</text><line x1=\"180\" y1=\"170\" x2=\"180\" y2=\"184\" stroke=\"#000\" stroke-width=\"1.6\"/><polygon points=\"180,184 176.2,175.9 183.8,175.9\" fill=\"#000\"/><polygon points=\"180,184 268,208 180,232 92,208\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"180\" y=\"212\" font-size=\"11.5\" text-anchor=\"middle\" font-family=\"sans-serif\">|b²/a²−2|&lt;0.01？</text><text x=\"282\" y=\"212\" font-size=\"11.5\" text-anchor=\"start\" font-family=\"sans-serif\">是</text><line x1=\"268\" y1=\"208\" x2=\"316\" y2=\"208\" stroke=\"#000\" stroke-width=\"1.6\"/><polygon points=\"316,208 307.9,211.8 307.9,204.2\" fill=\"#000\"/><line x1=\"316\" y1=\"208\" x2=\"316\" y2=\"280\" stroke=\"#000\" stroke-width=\"1.6\"/><text x=\"192\" y=\"246\" font-size=\"11.5\" text-anchor=\"start\" font-family=\"sans-serif\">否</text><line x1=\"180\" y1=\"232\" x2=\"180\" y2=\"246\" stroke=\"#000\" stroke-width=\"1.6\"/><polygon points=\"180,246 176.2,237.9 183.8,237.9\" fill=\"#000\"/><polygon points=\"118,246 242,246 228,280 104,280\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"180\" y=\"267\" font-size=\"11.5\" text-anchor=\"middle\" font-family=\"sans-serif\">输出 n</text></svg>"
   },
   {
    "analysis": "$EF\\parallel AC$，$AC\\perp$ 平面 $BDD_1$，故 $EF\\perp$ 平面 $BDD_1$，从而平面 $B_1EF\\perp$ 平面 $BDD_1$，选 A。",

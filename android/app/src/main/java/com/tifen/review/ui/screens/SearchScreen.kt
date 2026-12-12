@@ -14,6 +14,9 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Checkbox
+import androidx.compose.material3.FilterChip
+import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.items as lazyItems
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
@@ -112,7 +115,7 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
             modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp)
         )
         Text(
-            "试卷索引 ${Repo.papers.count { it.kind == "paper" }} 套（含模拟卷 ${Repo.papers.count { it.examType == "mock" && it.kind == "paper" }} 套；试卷+答案共 ${Repo.papers.size} 条），命中 ${results.size} 套，按年份倒序；预览无需下载：有结构化数据的本地整卷预览（题目/答案可切换），其余有直链的在线预览，可预览 ${Repo.papers.count { Repo.previewPaperByEntryId.containsKey(it.id) || it.url.isNotBlank() }}/${Repo.papers.size} 条",
+            "命中 ${results.size} 套，按年份倒序",
             style = MaterialTheme.typography.bodySmall,
             modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
         )
@@ -325,9 +328,17 @@ private fun PaperPreviewTab(entry: PaperIndex, onBack: () -> Unit) {
                                         style = MaterialTheme.typography.bodyMedium)
                                 }
                                 if (q.figure.isNotBlank()) FigureSvgView(q.figure)
+                                if (q.figureNote.isNotBlank()) {
+                                    Text(q.figureNote, style = MaterialTheme.typography.bodySmall,
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                }
                             } else {
                                 LatexText(q.stem, style = MaterialTheme.typography.bodyLarge)
                                 if (q.figure.isNotBlank()) FigureSvgView(q.figure)
+                                if (q.figureNote.isNotBlank()) {
+                                    Text(q.figureNote, style = MaterialTheme.typography.bodySmall,
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                }
                                 q.options.forEach { opt ->
                                     LatexText(opt, style = MaterialTheme.typography.bodyMedium)
                                 }
@@ -523,6 +534,10 @@ fun ExamScreen(paperId: String) {
                             if (q.figure.isNotBlank()) {
                                 FigureSvgView(q.figure)
                             }
+                            if (q.figureNote.isNotBlank()) {
+                                Text(q.figureNote, style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant)
+                            }
                             if (q.options.isNotEmpty()) {
                                 q.options.forEach { opt ->
                                     val letter = opt.trim().firstOrNull()?.toString() ?: ""
@@ -550,11 +565,11 @@ fun ExamScreen(paperId: String) {
                                 val ok = answers[q.id]?.trim()?.uppercase()?.firstOrNull() == q.answer.trim().uppercase().firstOrNull()
                                 LatexText(if (ok) "✓ 正确" else "✗ 错误，正确答案：${q.answer}", style = MaterialTheme.typography.bodyMedium)
                             }
-                            TextButton(
+                            if (submitted) TextButton(
                                 onClick = { showAnswer[q.id] = !(showAnswer[q.id] ?: false) },
                                 modifier = Modifier.height(44.dp)
                             ) { Text(if (showAnswer[q.id] == true) "收起答案" else "查看答案") }
-                            if (showAnswer[q.id] == true) {
+                            if (submitted && showAnswer[q.id] == true) {
                                 LatexText("答案：${q.answer}\n${q.analysis}", style = MaterialTheme.typography.bodyMedium)
                             }
                         }
@@ -584,6 +599,17 @@ private fun MatchingTab() {
     val favs by Store.favFlow(context).collectAsState(initial = emptySet())
     val refCounts by Store.refCountsFlow(context).collectAsState(initial = emptyMap())
     val selectedCount = results.count { selected[it.id] == true }
+    var subjectFilter by remember { mutableStateOf("全部") }
+    var typeFilter by remember { mutableStateOf("全部题型") }
+    var sourceFilter by remember { mutableStateOf("全部来源") }
+    var sortMode by remember { mutableStateOf("相关度") }
+    var history by remember { mutableStateOf<List<String>>(emptyList()) }
+    val displayResults = results.filter { (typeFilter == "全部题型" || it.type.contains(typeFilter)) && (sourceFilter == "全部来源" || it.sourceKind == sourceFilter) }
+        .let { r -> when (sortMode) { "年份新→旧" -> r.sortedByDescending { it.year }; "分值高→低" -> r.sortedByDescending { it.score }; else -> r } }
+    fun runSearch() {
+        results = Repo.matchQuestions(query, subjectFilter); searched = true; selected.clear(); lastPdf = null; exportMsg = null
+        if (query.isNotBlank()) history = (listOf(query) + history.filter { it != query }).take(8)
+    }
 
     // 生成 PDF 并登记到「我的 → 合成套题」，成功后保留文件供打开/分享/保存。
     fun registerPdf(name: String, questions: List<DoableQuestion>, single: Boolean) {
@@ -624,22 +650,30 @@ private fun MatchingTab() {
             singleLine = true,
             modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp)
         )
+        LazyRow(Modifier.padding(horizontal = 16.dp)) {
+            lazyItems(listOf("全部", "数学", "英语", "物理", "化学", "生物")) { subj ->
+                FilterChip(selected = subjectFilter == subj, onClick = { subjectFilter = subj; if (searched) runSearch() }, label = { Text(subj) }, modifier = Modifier.padding(end = 8.dp).height(44.dp))
+            }
+        }
+        LazyRow(Modifier.padding(horizontal = 16.dp)) {
+            lazyItems(listOf("全部题型", "单选", "多选", "填空", "解答")) { t ->
+                FilterChip(selected = typeFilter == t, onClick = { typeFilter = t }, label = { Text(t) }, modifier = Modifier.padding(end = 8.dp).height(44.dp))
+            }
+            lazyItems(listOf("全部来源", "真题", "模拟", "题库")) { t ->
+                FilterChip(selected = sourceFilter == t, onClick = { sourceFilter = t }, label = { Text(t) }, modifier = Modifier.padding(end = 8.dp).height(44.dp))
+            }
+            lazyItems(listOf("相关度", "年份新→旧", "分值高→低")) { t ->
+                FilterChip(selected = sortMode == t, onClick = { sortMode = t }, label = { Text(t) }, modifier = Modifier.padding(end = 8.dp).height(44.dp))
+            }
+        }
+        LazyRow(Modifier.padding(horizontal = 16.dp)) {
+            lazyItems(listOf("外接球", "导数", "数列", "电磁感应", "原电池", "遗传") + history) { hot ->
+                FilterChip(selected = false, onClick = { query = hot; runSearch() }, label = { Text(hot) }, modifier = Modifier.padding(end = 8.dp).height(44.dp))
+            }
+        }
         Row(Modifier.padding(horizontal = 16.dp)) {
-            Button(
-                onClick = {
-                    results = Repo.matchQuestions(query)
-                    searched = true
-                    selected.clear()
-                    lastPdf = null
-                    exportMsg = null
-                },
-                modifier = Modifier.height(48.dp).padding(end = 8.dp)
-            ) { Text("匹配出题") }
-            Text(
-                "匹配池：向量库 ${Repo.vectorBank.size} 道 + 结构化真题 ${Repo.structuredPapers.values.sumOf { it.questions.size }} 道 + 结构化模拟卷 ${Repo.mockPapers.values.sumOf { it.questions.size }} 道（仅结构化题可匹配，未结构化 PDF 不进池）",
-                style = MaterialTheme.typography.bodySmall,
-                modifier = Modifier.align(Alignment.CenterVertically)
-            )
+            Button(onClick = { runSearch() }, modifier = Modifier.height(48.dp).padding(end = 8.dp)) { Text("匹配出题") }
+            TextButton(onClick = { results = results.shuffled(); selected.clear(); results.take(10).forEach { selected[it.id] = true } }, modifier = Modifier.height(48.dp)) { Text("随机抽10题") }
         }
         if (searched && results.isNotEmpty()) {
             Row(
@@ -647,7 +681,7 @@ private fun MatchingTab() {
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text(
-                    "共匹配 ${results.size} 题，已选 $selectedCount 题；点开卡片即可预览题干/选项并立即看解析",
+                    "共匹配 ${displayResults.size} 题，已选篮子 $selectedCount 题；点开卡片即可预览题干/选项并立即看解析",
                     style = MaterialTheme.typography.bodySmall,
                     modifier = Modifier.weight(1f)
                 )
@@ -746,7 +780,7 @@ private fun MatchingTab() {
         LazyColumn(Modifier.weight(1f)) {
             if (searched && results.isEmpty()) item { EmptyHint("没有强相关题，已尝试同义词与兜底推荐仍无命中，换个关键词试试。") }
             if (searched) item { SectionTitle("匹配结果（${results.size} 题）") }
-            items(results, key = { it.id }) { q ->
+            items(displayResults, key = { it.id }) { q ->
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Top) {
                     Checkbox(
                         checked = selected[q.id] == true,
