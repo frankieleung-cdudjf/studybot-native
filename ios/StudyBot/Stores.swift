@@ -533,7 +533,7 @@ for i in 0..<(chars.count - 1) { terms.insert(String(chars[i...i + 1]))}
 }
 var scored: [(PracticeQuestion, Int)] = []
 for q in pool {
-let hay = q.stem + " " + q.chapter + " " + q.tags.joined(separator: " ") + " " + q.subject
+let hay = q.stem + " " + q.chapter + " " + q.tags.joined(separator: " ") + " " + q.checkpointTags.joined(separator: " ") + " " + q.subject
 var score = 0
 for t in terms where t.count >= 2 {
 if hay.contains(t) { score += t.count * 2}
@@ -546,7 +546,7 @@ if scored.isEmpty {
 // 兜底：按任一单字命中推荐前 10 条，避免“出不了题”
 var fallback: [(PracticeQuestion, Int)] = []
 for q in pool {
-let hay = q.stem + q.chapter + q.tags.joined()
+let hay = q.stem + q.chapter + q.tags.joined() + q.checkpointTags.joined()
 let hits = chars.filter { hay.contains($0)}.count
 if hits > 0 { fallback.append((q, hits))}
 }

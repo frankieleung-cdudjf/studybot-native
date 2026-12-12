@@ -222,6 +222,8 @@ struct BankQuestion: Decodable, Identifiable, Hashable {
     var analysis: String?
     var score: Double
     var tags: [String]?
+    /// v9.50 多考点标签: review-catalog 二级考点原文名 (旧数据缺字段为 nil, 向后兼容)
+    var checkpointTags: [String]?
     /// 选考题（二选一）：Q22/Q23 等只计其中一道，演练总分按 paper.totalScore 计（见 ExamView）。
     var elective: Bool?
     var electiveNote: String?
@@ -280,6 +282,8 @@ struct PracticeQuestion: Identifiable, Hashable {
     var analysis: String
     var score: Double
     var tags: [String]
+    /// v9.50 多考点标签: review-catalog 二级考点原文名, 参与考点匹配
+    var checkpointTags: [String] = []
     var source: String?
     /// 选考题（二选一）：只计其中一道（取较高分），见 ExamView 计分。
     var elective: Bool = false
@@ -344,7 +348,8 @@ extension PracticeQuestion {
         self.init(id: q.id, no: q.no, subject: q.subject ?? "", chapter: chapter,
                   type: q.type, stem: q.stem, options: q.options ?? [],
                   answer: q.answer ?? "", analysis: q.analysis ?? "",
-                  score: q.score, tags: q.tags ?? [], source: nil, elective: q.elective ?? false,
+                  score: q.score, tags: q.tags ?? [], checkpointTags: q.checkpointTags ?? [],
+                  source: nil, elective: q.elective ?? false,
                   figure: nil)
     }
 }

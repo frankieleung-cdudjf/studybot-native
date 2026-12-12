@@ -211,7 +211,9 @@ object Repo {
                 structuredPapers.values.flatMap { it.questions.map { q -> q.toDoable() } } +
                 mockPapers.values.flatMap { it.questions.map { q -> q.toDoable() } }
         fun score(q: DoableQuestion): Int {
-            val hay = q.stem + " " + q.source + " " + q.type
+            // v9.50: hay 纳入 tags+checkpointTags (原只搜题干/来源/题型, 多考点标签搜不到)
+            val hay = q.stem + " " + q.source + " " + q.type + " " +
+                q.tags.joinToString(" ") + " " + q.checkpointTags.joinToString(" ")
             var s = 0
             for (t in toks) {
                 if (hay.contains(t)) s += if (t.length >= 3) 3 else 2
