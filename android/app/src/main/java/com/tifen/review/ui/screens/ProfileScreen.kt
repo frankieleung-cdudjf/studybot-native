@@ -213,6 +213,15 @@ fun SettingsScreen() {
         apiModelLoaded = true
     }
     var saved by remember { mutableStateOf(false) }
+    // 版本号运行时读已安装包信息（versionName），不写死，避免发版后关于页过期。
+    val appVersion = remember {
+        try {
+            @Suppress("DEPRECATION")
+            context.packageManager.getPackageInfo(context.packageName, 0).versionName ?: "未知"
+        } catch (e: Exception) {
+            "未知"
+        }
+    }
 
     LazyColumn(Modifier.fillMaxSize()) {
         item {
@@ -278,7 +287,7 @@ fun SettingsScreen() {
                 if (saved) Text("已保存到本机 DataStore。拍照解题的联网调用已接通（v9.6）。", style = MaterialTheme.typography.bodyMedium)
                 Spacer(Modifier.height(16.dp))
                 Text("关于", style = MaterialTheme.typography.titleMedium)
-                Text("StudyBot v9.2.0（安卓原生）· 包名 com.tifen.review\n数据：复习目录 463 模块 / 2503 考点、真题索引 227 套、公式 140 条、模型见图形演示、结构化真题 ${Repo.structuredIndex.papers.size} 套 / ${Repo.structuredIndex.totalQuestions} 题、向量库 119 道。", style = MaterialTheme.typography.bodySmall)
+                Text("StudyBot v$appVersion（安卓原生）· 包名 com.tifen.review\n数据：复习目录 ${Repo.catalog.modules.size} 模块 / ${Repo.catalog.modules.sumOf { it.points.size }} 考点、真题索引 ${Repo.papers.size} 条、公式 ${Repo.formulas.size} 条、模型见图形演示、结构化真题 ${Repo.structuredIndex.papers.size} 套 / ${Repo.structuredIndex.totalQuestions} 题、向量库 ${Repo.vectorBank.size} 道。", style = MaterialTheme.typography.bodySmall)
                 if (Repo.loadErrors.isNotEmpty()) {
                     Spacer(Modifier.height(8.dp))
                     Text("数据加载问题：", style = MaterialTheme.typography.titleSmall)

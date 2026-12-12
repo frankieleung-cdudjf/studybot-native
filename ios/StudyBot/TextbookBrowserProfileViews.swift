@@ -3,6 +3,7 @@
 // 下载管理 / 设置独立页；打卡、目标、成就等已删除功能不出现）。
 
 import SwiftUI
+import Foundation
 import UIKit
 import SafariServices
 import UniformTypeIdentifiers
@@ -357,6 +358,15 @@ struct ProfileView: View {
     @EnvironmentObject private var favorites: FavoritesStore
     @EnvironmentObject private var downloads: DownloadManager
 
+    // 关于页计数一律运行时动态读取随包数据（DataStore 已加载的 Bundle JSON），
+    // 不再写死数字，避免题库/索引增量入库后关于页条数过期。
+    private var moduleCount: Int { store.catalog?.modules.count ?? 0 }
+    private var pointCount: Int { store.catalog?.modules.reduce(0) { $0 + $1.points.count } ?? 0 }
+    private var dataDemoCount: Int { store.demos.filter { !$0.id.hasPrefix("builtin-") }.count }
+    private var true3DDemoCount: Int { store.demos.filter { $0.engine == "scenekit" }.count }
+    private var geoDemoCount: Int { store.demos.filter { $0.subject == "geo" }.count }
+    private var builtinDemoCount: Int { store.demos.filter { $0.id.hasPrefix("builtin-") }.count }
+
     var body: some View {
         NavigationStack {
             List {
@@ -386,7 +396,7 @@ struct ProfileView: View {
                     }
                 }
                 Section(header: Text("关于")) {
-                    Text("StudyBot v9 原生版（iOS SwiftUI）。复习目录 463 模块 / 2503 考点，公式 140 条，演示模型 201 个数据模型（真 3D 185 + 地理 2D 16）+ 4 个内置模型，结构化真题 \(store.structuredPapers.count) 套 / \(store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 题，真题索引 480 条。数据全部来自随包 Bundle，学习记录只存本机。")
+                    Text("StudyBot v9 原生版（iOS SwiftUI）。复习目录 \(moduleCount) 模块 / \(pointCount) 考点，公式 \(store.formulas.count) 条，演示模型 \(dataDemoCount) 个数据模型（真 3D \(true3DDemoCount) + 地理 2D \(geoDemoCount)）+ \(builtinDemoCount) 个内置模型，结构化真题 \(store.structuredPapers.count) 套 / \(store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 题，真题索引 \(store.papers.count) 条。数据全部来自随包 Bundle，学习记录只存本机。")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                 }
@@ -594,6 +604,14 @@ struct SettingsView: View {
     @State private var showClearConfirm = false
     @State private var showCleared = false
 
+    // 版本号运行时读 Bundle（Info.plist 的 CFBundleShortVersionString / CFBundleVersion），不写死。
+    private var appVersion: String {
+        Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "未知"
+    }
+    private var appBuild: String {
+        Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String ?? "未知"
+    }
+
     var body: some View {
         List {
             Section(header: Text("拍照解题")) {
@@ -623,7 +641,7 @@ SecureField("API Key（仅保存在本机）", text: $favorites.apiKey)
                     .font(.footnote).foregroundStyle(.secondary)
             }
             Section(header: Text("关于")) {
-                Text("StudyBot v9.2.0（构建 3）· iOS 18+ · SwiftUI 原生。Bundle ID：com.tifen.review。")
+                Text("StudyBot v\(appVersion)（构建 \(appBuild)）· iOS 18+ · SwiftUI 原生。Bundle ID：com.tifen.review。")
                     .font(.footnote).foregroundStyle(.secondary)
             }
         }
