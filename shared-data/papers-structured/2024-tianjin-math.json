@@ -1,604 +1,606 @@
 {
-  "answerNote": "答案据 2024 年天津卷数学官方答案解析逐题核对（答案 PDF 为文本型解析，关键数字与原卷图片 OCR 交叉复核；Q14 第一空经坐标重算确认为 4/3，解析排版中 4/3 与第二空 -5/18 的数字易混淆，已按重算结果入库；Q7 答案 D 由区间单调性重算确认）。来源：图片 OCR + 官方解析复核，非 PDF 文本层直接提取。",
-  "paper": {
-    "duration": 120,
-    "id": "2024-tianjin-math",
-    "province": "天津",
-    "subject": "数学",
-    "totalScore": 150,
-    "year": 2024
+ "answerNote": "答案据 2024 年天津卷数学官方答案解析逐题核对（答案 PDF 为文本型解析，关键数字与原卷图片 OCR 交叉复核；Q14 第一空经坐标重算确认为 4/3，解析排版中 4/3 与第二空 -5/18 的数字易混淆，已按重算结果入库；Q7 答案 D 由区间单调性重算确认）。来源：图片 OCR + 官方解析复核，非 PDF 文本层直接提取。",
+ "paper": {
+  "duration": 120,
+  "id": "2024-tianjin-math",
+  "province": "天津",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "$A\\cap B=\\{2,3,4\\}$，选 B。",
+   "answer": "B",
+   "id": "2024-TJ-MATH-01",
+   "no": 1,
+   "options": [
+    "A. $\\{1,2,3,4\\}$",
+    "B. $\\{2,3,4\\}$",
+    "C. $\\{2,4\\}$",
+    "D. $\\{1\\}$"
+   ],
+   "paperId": "2024-tianjin-math",
+   "province": "天津",
+   "score": 5,
+   "source": "2024年天津卷数学 第1题",
+   "stem": "已知集合 $A=\\{1,2,3,4\\}$，$B=\\{2,3,4,5\\}$，则 $A\\cap B=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "集合",
+    "交集",
+    "集合运算"
+   ],
+   "type": "单选",
+   "year": 2024,
+   "checkpointTags": [
+    "并集与交集",
+    "用数轴求交、并、补"
+   ]
   },
-  "questions": [
-    {
-      "analysis": "$A\\cap B=\\{2,3,4\\}$，选 B。",
-      "answer": "B",
-      "id": "2024-TJ-MATH-01",
-      "no": 1,
-      "options": [
-        "A. $\\{1,2,3,4\\}$",
-        "B. $\\{2,3,4\\}$",
-        "C. $\\{2,4\\}$",
-        "D. $\\{1\\}$"
-      ],
-      "paperId": "2024-tianjin-math",
-      "province": "天津",
-      "score": 5,
-      "source": "2024年天津卷数学 第1题",
-      "stem": "已知集合 $A=\\{1,2,3,4\\}$，$B=\\{2,3,4,5\\}$，则 $A\\cap B=$（ ）",
-      "subject": "数学",
-      "tags": [
-        "集合",
-        "交集",
-        "集合运算"
-      ],
-      "type": "单选",
-      "year": 2024,
-      "checkpointTags": [
-        "并集与交集",
-        "用数轴求交、并、补"
-      ]
-    },
-    {
-      "analysis": "$a^3=b^3$ 与 $3^a=3^b$ 都当且仅当 $a=b$，故互为充要条件，选 C。",
-      "answer": "C",
-      "id": "2024-TJ-MATH-02",
-      "no": 2,
-      "options": [
-        "A. 充分不必要条件",
-        "B. 必要不充分条件",
-        "C. 充要条件",
-        "D. 既不充分也不必要条件"
-      ],
-      "paperId": "2024-tianjin-math",
-      "province": "天津",
-      "score": 5,
-      "source": "2024年天津卷数学 第2题",
-      "stem": "已知 $a,b\\in\\mathbf{R}$，则“$a^3=b^3$”是“$3^a=3^b$”的（ ）",
-      "subject": "数学",
-      "tags": [
-        "充分必要条件",
-        "常用逻辑用语"
-      ],
-      "type": "单选",
-      "year": 2024,
-      "checkpointTags": [
-        "充分条件、必要条件与充要条件的概念",
-        "充要关系的判断方法（定义法、集合法、等价转化）"
-      ]
-    },
-    {
-      "analysis": "图 A 的散点最集中在一条上升直线附近，线性相关程度最强，相关性系数最大，选 A。",
-      "answer": "A",
-      "id": "2024-TJ-MATH-03",
-      "no": 3,
-      "options": [
-        "A. 图 A",
-        "B. 图 B",
-        "C. 图 C",
-        "D. 图 D"
-      ],
-      "paperId": "2024-tianjin-math",
-      "province": "天津",
-      "score": 5,
-      "source": "2024年天津卷数学 第3题",
-      "stem": "下列图中，线性相关性系数最大的是（ ）（四个选项为四幅散点图，见原卷）",
-      "subject": "数学",
-      "tags": [
-        "散点图",
-        "相关系数"
-      ],
-      "type": "单选",
-      "year": 2024,
-      "checkpointTags": [
-        "成对数据与散点图",
-        "样本相关系数"
-      ]
-    },
-    {
-      "analysis": "B 中 $g(-x)=\\dfrac{\\cos(-x)+(-x)^2}{(-x)^2+1}=g(x)$，为偶函数；A 中 $f(-1)\\ne f(1)$；C 定义域不关于原点对称；D 中 $\\varphi(1)\\ne\\varphi(-1)$。选 B。",
-      "answer": "B",
-      "id": "2024-TJ-MATH-04",
-      "no": 4,
-      "options": [
-        "A. $y=\\dfrac{e^x-x^2}{x^2+1}$",
-        "B. $y=\\dfrac{\\cos x+x^2}{x^2+1}$",
-        "C. $y=\\dfrac{e^x-x}{x+1}$",
-        "D. $y=\\dfrac{\\sin x+4x}{e^{|x|}}$"
-      ],
-      "paperId": "2024-tianjin-math",
-      "province": "天津",
-      "score": 5,
-      "source": "2024年天津卷数学 第4题",
-      "stem": "下列函数是偶函数的是（ ）",
-      "subject": "数学",
-      "tags": [
-        "函数奇偶性",
-        "三角恒等变换"
-      ],
-      "type": "单选",
-      "year": 2024,
-      "checkpointTags": [
-        "奇偶性的概念与图像特征",
-        "奇偶性的判断与证明",
-        "三角恒等变换的综合应用",
-        "两角和与差的正弦、余弦、正切公式"
-      ]
-    },
-    {
-      "analysis": "$y=4.2^x$ 单调递增，$0<4.2^{-0.3}<1<4.2^{0.3}$，即 $0<a<1<b$；$y=\\log_{4.2}x$ 单调递增，$c=\\log_{4.2}0.2<0$。故 $b>a>c$，选 B。",
-      "answer": "B",
-      "id": "2024-TJ-MATH-05",
-      "no": 5,
-      "options": [
-        "A. $a>b>c$",
-        "B. $b>a>c$",
-        "C. $c>a>b$",
-        "D. $b>c>a$"
-      ],
-      "paperId": "2024-tianjin-math",
-      "province": "天津",
-      "score": 5,
-      "source": "2024年天津卷数学 第5题",
-      "stem": "设 $a=4.2^{-0.3}$，$b=4.2^{0.3}$，$c=\\log_{4.2}0.2$，则 $a$，$b$，$c$ 的大小关系为（ ）",
-      "subject": "数学",
-      "tags": [
-        "比较大小",
-        "对数运算",
-        "指数运算"
-      ],
-      "type": "单选",
-      "year": 2024,
-      "checkpointTags": [
-        "比较两数（式）大小（作差法、作商法）",
-        "对数的运算性质",
-        "对数化简求值",
-        "有理数指数幂的运算性质"
-      ]
-    },
-    {
-      "analysis": "A、B 中 $m$、$n$ 可能平行、异面或相交；C：过 $m$ 作平面 $\\beta$ 使 $\\beta\\cap\\alpha=s$，则 $m\\parallel s$，$n\\perp s$，故 $m\\perp n$，正确；D 中 $m$ 与 $n$ 可能相交或异面。选 C。",
-      "answer": "C",
-      "id": "2024-TJ-MATH-06",
-      "no": 6,
-      "options": [
-        "A. 若 $m\\parallel\\alpha$，$n\\parallel\\alpha$，则 $m\\perp n$",
-        "B. 若 $m\\parallel\\alpha$，$n\\parallel\\alpha$，则 $m\\parallel n$",
-        "C. 若 $m\\parallel\\alpha$，$n\\perp\\alpha$，则 $m\\perp n$",
-        "D. 若 $m\\parallel\\alpha$，$n\\perp\\alpha$，则 $m$ 与 $n$ 相交"
-      ],
-      "paperId": "2024-tianjin-math",
-      "province": "天津",
-      "score": 5,
-      "source": "2024年天津卷数学 第6题",
-      "stem": "已知 $m$，$n$ 是两条直线，$\\alpha$ 是一个平面。下列命题正确的是（ ）",
-      "subject": "数学",
-      "tags": [
-        "立体几何"
-      ],
-      "type": "单选",
-      "year": 2024,
-      "checkpointTags": [
-        "证明与计算综合大题的结构"
-      ]
-    },
-    {
-      "analysis": "$T=\\pi$ 得 $\\omega=2$，$f(x)=3\\sin\\left(2x+\\dfrac{\\pi}{3}\\right)$；$x\\in\\left[-\\dfrac{\\pi}{12},\\dfrac{\\pi}{6}\\right]$ 时 $2x+\\dfrac{\\pi}{3}\\in\\left[\\dfrac{\\pi}{6},\\dfrac{2\\pi}{3}\\right]$，$\\sin$ 的最小值为 $\\dfrac{1}{2}$，故最小值为 $\\dfrac{3}{2}$，选 D。",
-      "answer": "D",
-      "id": "2024-TJ-MATH-07",
-      "no": 7,
-      "options": [
-        "A. $-\\dfrac{3\\sqrt{3}}{2}$",
-        "B. $-\\dfrac{3}{2}$",
-        "C. $0$",
-        "D. $\\dfrac{3}{2}$"
-      ],
-      "paperId": "2024-tianjin-math",
-      "province": "天津",
-      "score": 5,
-      "source": "2024年天津卷数学 第7题",
-      "stem": "已知函数 $f(x)=3\\sin\\left(\\omega x+\\dfrac{\\pi}{3}\\right)(\\omega>0)$ 的最小正周期为 $\\pi$，则 $f(x)$ 在区间 $\\left[-\\dfrac{\\pi}{12},\\dfrac{\\pi}{6}\\right]$ 上的最小值为（ ）",
-      "subject": "数学",
-      "tags": [
-        "函数最值",
-        "三角函数图象",
-        "三角函数性质",
-        "函数周期性"
-      ],
-      "type": "单选",
-      "year": 2024,
-      "checkpointTags": [
-        "函数的最大（小）值",
-        "正弦函数的图像与五点法",
-        "由图像求解析式",
-        "三角函数性质的综合应用（含参）",
-        "正弦、余弦函数的单调性与最值",
-        "正弦、余弦函数的周期性与奇偶性"
-      ]
-    },
-    {
-      "analysis": "$P$ 在第四象限，$\\angle F_1PF_2=90^\\circ$，$k_{PF_1}\\cdot k_{PF_2}=-1$ 得 $k_{PF_1}=-\\dfrac{1}{2}$；设 $|PF_2|=m$，由面积与勾股定理及双曲线定义可得 $c^2=10$，$a^2=2$，$b^2=8$，方程为 $\\dfrac{x^2}{2}-\\dfrac{y^2}{8}=1$，选 A。",
-      "answer": "A",
-      "id": "2024-TJ-MATH-08",
-      "no": 8,
-      "options": [
-        "A. $\\dfrac{x^2}{2}-\\dfrac{y^2}{8}=1$",
-        "B. $\\dfrac{x^2}{4}-\\dfrac{y^2}{8}=1$",
-        "C. $\\dfrac{x^2}{8}-\\dfrac{y^2}{2}=1$",
-        "D. $\\dfrac{x^2}{8}-\\dfrac{y^2}{4}=1$"
-      ],
-      "paperId": "2024-tianjin-math",
-      "province": "天津",
-      "score": 5,
-      "source": "2024年天津卷数学 第8题",
-      "stem": "双曲线 $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1(a>0,b>0)$ 的左、右焦点分别为 $F_1$，$F_2$，点 $P$ 在双曲线右支上，直线 $PF_2$ 的斜率为 2。若 $\\triangle PF_1F_2$ 是直角三角形，且面积为 8，则双曲线的方程为（ ）",
-      "subject": "数学",
-      "tags": [
-        "圆锥曲线",
-        "双曲线",
-        "焦点",
-        "直线与圆锥曲线",
-        "直线与双曲线",
-        "双曲线动点",
-        "三角形面积"
-      ],
-      "type": "单选",
-      "year": 2024,
-      "checkpointTags": [
-        "圆锥曲线的统一性质与对照表",
-        "双曲线的定义与标准方程",
-        "圆锥曲线中的焦点、准线问题",
-        "直线与圆锥曲线联立与韦达定理",
-        "直线与双曲线的位置关系初步",
-        "双曲线的几何性质与渐近线",
-        "范围与最值问题",
-        "三角形面积公式体系"
-      ]
-    },
-    {
-      "analysis": "用一个完全相同的五面体与该五面体相嵌，拼成一个三棱柱，其直截面为边长为 1 的等边三角形，侧棱长为 $1+3=2+2=3+1=4$，故五面体体积为三棱柱体积的一半：$\\dfrac{1}{2}\\times\\dfrac{1}{2}\\times1\\times1\\times\\dfrac{\\sqrt{3}}{2}\\times4=\\dfrac{\\sqrt{3}}{2}$，选 C。",
-      "answer": "C",
-      "id": "2024-TJ-MATH-09",
-      "no": 9,
-      "options": [
-        "A. $\\dfrac{\\sqrt{3}}{6}$",
-        "B. $\\dfrac{\\sqrt{3}}{4}+\\dfrac{1}{2}$",
-        "C. $\\dfrac{\\sqrt{3}}{2}$",
-        "D. $\\dfrac{\\sqrt{3}}{4}-\\dfrac{1}{2}$"
-      ],
-      "paperId": "2024-tianjin-math",
-      "province": "天津",
-      "score": 5,
-      "source": "2024年天津卷数学 第9题",
-      "stem": "在如图五面体中，棱 $AD$，$BE$，$CF$ 互相平行，且两两之间的距离均为 1。若 $AD=1$，$BE=2$，$CF=3$，则该五面体的体积为（ ）",
-      "subject": "数学",
-      "tags": [
-        "立体几何",
-        "体积"
-      ],
-      "type": "单选",
-      "year": 2024,
-      "checkpointTags": [
-        "证明与计算综合大题的结构",
-        "柱、锥、台的表面积与体积"
-      ]
-    },
-    {
-      "analysis": "$(\\sqrt{5}+i)(\\sqrt{5}-2i)=5-2\\sqrt{5}i+\\sqrt{5}i+2=7-\\sqrt{5}i$。",
-      "answer": "$7-\\sqrt{5}i$",
-      "id": "2024-TJ-MATH-10",
-      "no": 10,
-      "options": null,
-      "paperId": "2024-tianjin-math",
-      "province": "天津",
-      "score": 5,
-      "source": "2024年天津卷数学 第10题",
-      "stem": "$i$ 是虚数单位，复数 $(\\sqrt{5}+i)(\\sqrt{5}-2i)=$______.",
-      "subject": "数学",
-      "tags": [
-        "复数",
-        "复数运算"
-      ],
-      "type": "填空",
-      "year": 2024,
-      "checkpointTags": [
-        "复数的代数形式与分类",
-        "复数的乘、除法运算"
-      ]
-    },
-    {
-      "analysis": "通项 $T_{r+1}=C_6^r\\left(\\dfrac{3}{x^3}\\right)^{6-r}\\left(\\dfrac{x^3}{3}\\right)^r$，$x$ 的指数为 $6(r-3)$，令其为 0 得 $r=3$，常数项为 $C_6^3=20$。",
-      "answer": "$20$",
-      "id": "2024-TJ-MATH-11",
-      "no": 11,
-      "options": null,
-      "paperId": "2024-tianjin-math",
-      "province": "天津",
-      "score": 5,
-      "source": "2024年天津卷数学 第11题",
-      "stem": "在 $\\left(\\dfrac{3}{x^3}+\\dfrac{x^3}{3}\\right)^6$ 的展开式中，常数项为______.",
-      "subject": "数学",
-      "tags": [
-        "二项式定理",
-        "计数原理"
-      ],
-      "type": "填空",
-      "year": 2024,
-      "checkpointTags": [
-        "二项式定理与通项公式",
-        "求特定项与特定项的系数",
-        "分类加法计数原理",
-        "分步乘法计数原理"
-      ]
-    },
-    {
-      "analysis": "圆心为 $(1,0)$，故 $F(1,0)$，$\\dfrac{p}{2}=1$，$p=2$，抛物线为 $y^2=4x$；联立圆与抛物线得第一象限交点 $A(4,4)$，直线 $AF$：$4x-3y-4=0$，原点到其距离为 $\\dfrac{4}{5}$。",
-      "answer": "$\\dfrac{4}{5}$",
-      "id": "2024-TJ-MATH-12",
-      "no": 12,
-      "options": null,
-      "paperId": "2024-tianjin-math",
-      "province": "天津",
-      "score": 5,
-      "source": "2024年天津卷数学 第12题",
-      "stem": "已知圆 $(x-1)^2+y^2=25$ 的圆心与抛物线 $y^2=2px$ 的焦点 $F$ 重合，且两曲线在第一象限的交点为 $A$，则原点到直线 $AF$ 的距离为______.",
-      "subject": "数学",
-      "tags": [
-        "点到直线距离",
-        "圆的方程",
-        "直线与圆",
-        "圆锥曲线",
-        "抛物线",
-        "焦点",
-        "二项式定理"
-      ],
-      "type": "填空",
-      "year": 2024,
-      "checkpointTags": [
-        "两点间距离与点到直线的距离",
-        "圆的标准方程",
-        "求圆的方程（待定系数与几何法）",
-        "直线与圆的位置关系判断",
-        "圆锥曲线的统一性质与对照表",
-        "抛物线的定义与标准方程",
-        "圆锥曲线中的焦点、准线问题",
-        "二项式定理与通项公式",
-        "求特定项与特定项的系数"
-      ]
-    },
-    {
-      "analysis": "从 5 个项目中选 3 个共 $C_5^3=10$ 种，含“整地做畦”的有 $C_4^2=6$ 种，概率为 $\\dfrac{3}{5}$；乙已参加“整地做畦”，再从其余 4 个中选 2 个，含“田间灌溉”的概率为 $\\dfrac{1}{2}$。",
-      "answer": "（1）$\\dfrac{3}{5}$；（2）$\\dfrac{1}{2}$",
-      "id": "2024-TJ-MATH-13",
-      "no": 13,
-      "options": null,
-      "paperId": "2024-tianjin-math",
-      "province": "天津",
-      "score": 5,
-      "source": "2024年天津卷数学 第13题",
-      "stem": "某校组织学生参加农业实践活动，期间安排了劳动技能比赛，比赛共 5 个项目，分别为整地做畦、旱田播种、作物移栽、田间灌溉、藤架搭建，规定每人参加其中 3 个项目。假设每人参加每个项目的可能性相同，则甲同学参加“整地做畦”项目的概率为______；已知乙同学参加的 3 个项目中有“整地做畦”，则他还参加“田间灌溉”项目的概率为______.",
-      "subject": "数学",
-      "tags": [
-        "概率计算",
-        "概率统计"
-      ],
-      "type": "填空",
-      "year": 2024,
-      "checkpointTags": [
-        "概率的基本性质",
-        "统计与概率结合的综合问题"
-      ]
-    },
-    {
-      "analysis": "以 $B$ 为原点建系：$B(0,0)$，$A(-1,0)$，$C(0,1)$，$D(-1,1)$，$E\\left(-\\dfrac{1}{3},1\\right)$；$\\overrightarrow{BE}=\\left(-\\dfrac{1}{3},1\\right)=\\lambda(-1,0)+\\mu(0,1)$，得 $\\lambda=\\dfrac{1}{3}$，$\\mu=1$，故 $\\lambda+\\mu=\\dfrac{4}{3}$。设 $F(a,-3a)$，$a\\in\\left[-\\dfrac{1}{3},0\\right]$，则 $\\overrightarrow{AF}\\cdot\\overrightarrow{DG}=\\dfrac{10a^2+8a+1}{2}$，在 $a=-\\dfrac{1}{3}$ 处取最小值 $-\\dfrac{5}{18}$。",
-      "answer": "（1）$\\dfrac{4}{3}$；（2）$-\\dfrac{5}{18}$",
-      "id": "2024-TJ-MATH-14",
-      "no": 14,
-      "options": null,
-      "paperId": "2024-tianjin-math",
-      "province": "天津",
-      "score": 5,
-      "source": "2024年天津卷数学 第14题",
-      "stem": "已知正方形 $ABCD$ 的边长为 1，$DE=2EC$。若 $\\overrightarrow{BE}=\\lambda\\overrightarrow{BA}+\\mu\\overrightarrow{BC}$，其中 $\\lambda$，$\\mu$ 为实数，则 $\\lambda+\\mu=$______；设 $F$ 是线段 $BE$ 上的动点，$G$ 为线段 $AF$ 的中点，则 $\\overrightarrow{AF}\\cdot\\overrightarrow{DG}$ 的最小值为______.",
-      "subject": "数学",
-      "tags": [
-        "平面向量",
-        "数量积"
-      ],
-      "type": "填空",
-      "year": 2024,
-      "checkpointTags": [
-        "向量的数量积的概念与几何意义",
-        "数量积的运算律与夹角、模的计算"
-      ]
-    },
-    {
-      "analysis": "令 $g(x)=2x^2-ax$，$h(x)=|ax-2|-1$，$f(x)=0$ 等价于 $g(x)=h(x)$；画图分析两函数图象恰有一个交点的条件，得 $a\\in(-3,-1)\\cup(1,3)$（见官方解析）。",
-      "answer": "$(-3,-1)\\cup(1,3)$",
-      "id": "2024-TJ-MATH-15",
-      "no": 15,
-      "options": null,
-      "paperId": "2024-tianjin-math",
-      "province": "天津",
-      "score": 5,
-      "source": "2024年天津卷数学 第15题",
-      "stem": "设 $a\\in\\mathbf{R}$，函数 $f(x)=2x^2-ax-|ax-2|+1$。若 $f(x)$ 恰有一个零点，则 $a$ 的取值范围是______.",
-      "subject": "数学",
-      "tags": [
-        "函数零点",
-        "零点个数"
-      ],
-      "type": "填空",
-      "year": 2024,
-      "checkpointTags": [
-        "函数的零点与方程的根",
-        "判断零点个数与所在区间"
-      ]
-    },
-    {
-      "analysis": "（1）设 $a=2k$，$c=3k$，由余弦定理 $25=4k^2+9k^2-2\\cdot6k^2\\cdot\\dfrac{9}{16}=\\dfrac{25}{4}k^2$，得 $k=2$，$a=4$，$c=6$。（2）$\\sin B=\\dfrac{5\\sqrt{7}}{16}$，由正弦定理 $\\sin A=\\dfrac{a\\sin B}{b}=\\dfrac{\\sqrt{7}}{4}$。（3）$A$ 为锐角，$\\cos A=\\dfrac{3}{4}$，$\\sin2A=\\dfrac{3\\sqrt{7}}{8}$，$\\cos2A=\\dfrac{1}{8}$，$\\cos(B-2A)=\\cos B\\cos2A+\\sin B\\sin2A=\\dfrac{9}{128}+\\dfrac{105}{128}=\\dfrac{57}{64}$。",
-      "answer": "（1）$a=4$；（2）$\\sin A=\\dfrac{\\sqrt{7}}{4}$；（3）$\\cos(B-2A)=\\dfrac{57}{64}$",
-      "id": "2024-TJ-MATH-16",
-      "no": 16,
-      "options": null,
-      "paperId": "2024-tianjin-math",
-      "province": "天津",
-      "score": 14,
-      "source": "2024年天津卷数学 第16题",
-      "stem": "在 $\\triangle ABC$ 中，角 $A$，$B$，$C$ 所对的边分别为 $a$，$b$，$c$。已知 $\\cos B=\\dfrac{9}{16}$，$b=5$，$\\dfrac{a}{c}=\\dfrac{2}{3}$。（1）求 $a$ 的值；（2）求 $\\sin A$ 的值；（3）求 $\\cos(B-2A)$ 的值.",
-      "subject": "数学",
-      "tags": [
-        "正弦定理",
-        "余弦定理",
-        "解三角形",
-        "三角恒等变换"
-      ],
-      "type": "解答",
-      "year": 2024,
-      "checkpointTags": [
-        "正弦定理",
-        "余弦定理及其推论",
-        "用正、余弦定理解三角形（已知类型与解的个数）",
-        "解三角形的综合计算（多小问递进）",
-        "三角恒等变换的综合应用",
-        "两角和与差的正弦、余弦、正切公式"
-      ]
-    },
-    {
-      "analysis": "（1）取 $B_1C$ 中点 $E$，证 $D_1N\\parallel ME$ 且 $ME\\subset$ 平面 $CB_1M$。（2）以 $A$ 为原点建系，平面 $CB_1M$ 的法向量为 $(1,3,1)$，平面 $BB_1C_1C$ 的法向量为 $(1,0,0)$（或等价向量），夹角余弦值为 $\\dfrac{2\\sqrt{22}}{11}$。（3）$\\overrightarrow{BB_1}=(0,0,2)$，点 $B$ 到平面 $CB_1M$ 的距离为 $\\dfrac{|\\overrightarrow{BB_1}\\cdot\\vec{m}|}{|\\vec{m}|}=\\dfrac{2\\sqrt{11}}{11}$。",
-      "answer": "（1）证明见解析；（2）$\\dfrac{2\\sqrt{22}}{11}$；（3）$\\dfrac{2\\sqrt{11}}{11}$",
-      "id": "2024-TJ-MATH-17",
-      "no": 17,
-      "options": null,
-      "paperId": "2024-tianjin-math",
-      "province": "天津",
-      "score": 15,
-      "source": "2024年天津卷数学 第17题",
-      "stem": "如图，在四棱柱 $ABCD-A_1B_1C_1D_1$ 中，$AA_1\\perp$ 平面 $ABCD$，$AB\\perp AD$，$AB\\parallel DC$，$AB=AA_1=2$，$AD=DC=1$，$M$，$N$ 分别为 $DD_1$，$B_1C_1$ 的中点。（1）求证：$D_1N\\parallel$ 平面 $CB_1M$；（2）求平面 $CB_1M$ 与平面 $BB_1C_1C$ 夹角的余弦值；（3）求点 $B$ 到平面 $CB_1M$ 的距离.",
-      "subject": "数学",
-      "tags": [
-        "立体几何",
-        "点到平面距离",
-        "空间向量",
-        "法向量"
-      ],
-      "type": "解答",
-      "year": 2024,
-      "checkpointTags": [
-        "证明与计算综合大题的结构",
-        "点到平面的距离",
-        "空间向量的坐标运算",
-        "方向向量与法向量",
-        "法向量的求法"
-      ]
-    },
-    {
-      "analysis": "（1）$e=\\dfrac{1}{2}$ 得 $a=2c$，$b=\\sqrt{3}c$；$S_{\\triangle ABC}=\\dfrac{1}{2}a\\cdot\\dfrac{b}{2}=\\dfrac{3\\sqrt{3}}{2}$ 得 $c=\\sqrt{3}$，$a=2\\sqrt{3}$，$b=3$，椭圆为 $\\dfrac{x^2}{12}+\\dfrac{y^2}{9}=1$。（2）设 $T(0,t)$，直线 $y=kx-\\dfrac{3}{2}$，联立椭圆由韦达定理得 $\\overrightarrow{TP}\\cdot\\overrightarrow{TQ}=\\dfrac{-27-k^2(45+12t)}{3+4k^2}+\\left(\\dfrac{3}{2}+t\\right)^2\\le0$ 对一切 $k$ 成立，结合斜率不存在的情形，得 $-3\\le t\\le\\dfrac{3}{2}$。",
-      "answer": "（1）$\\dfrac{x^2}{12}+\\dfrac{y^2}{9}=1$；（2）存在，$T(0,t)$，$-3\\le t\\le\\dfrac{3}{2}$",
-      "id": "2024-TJ-MATH-18",
-      "no": 18,
-      "options": null,
-      "paperId": "2024-tianjin-math",
-      "province": "天津",
-      "score": 15,
-      "source": "2024年天津卷数学 第18题",
-      "stem": "已知椭圆 $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 的离心率为 $\\dfrac{1}{2}$。左顶点为 $A$，下顶点为 $B$，点 $C$ 为线段 $OB$ 的中点（$O$ 为原点），$\\triangle ABC$ 的面积为 $\\dfrac{3\\sqrt{3}}{2}$。（1）求椭圆的方程；（2）过点 $C$ 的动直线与椭圆相交于 $P$，$Q$ 两点。在 $y$ 轴上是否存在点 $T$，使得 $\\overrightarrow{TP}\\cdot\\overrightarrow{TQ}\\le0$ 恒成立？若存在，求出点 $T$ 纵坐标的取值范围；若不存在，请说明理由.",
-      "subject": "数学",
-      "tags": [
-        "平面向量",
-        "数量积",
-        "圆的方程",
-        "直线与圆",
-        "圆锥曲线",
-        "椭圆",
-        "离心率",
-        "圆锥曲线离心率",
-        "直线与圆锥曲线",
-        "直线与椭圆",
-        "韦达定理",
-        "范围与最值",
-        "三角形面积"
-      ],
-      "type": "解答",
-      "year": 2024,
-      "checkpointTags": [
-        "向量的数量积的概念与几何意义",
-        "数量积的运算律与夹角、模的计算",
-        "圆的标准方程",
-        "求圆的方程（待定系数与几何法）",
-        "直线与圆的位置关系判断",
-        "圆锥曲线的统一性质与对照表",
-        "椭圆的定义与标准方程",
-        "离心率的求值与范围问题",
-        "直线与圆锥曲线联立与韦达定理",
-        "直线与椭圆的位置关系初步",
-        "一元二次方程根与系数的关系（韦达定理）",
-        "范围与最值问题",
-        "三角形面积公式体系"
-      ]
-    },
-    {
-      "analysis": "（1）设公比为 $q>0$，$S_2=1+q=a_3-1=q^2-1$，得 $q=2$（舍负根），故 $a_n=2^{n-1}$，$S_n=2^n-1$。（2）①由 $b_n$ 的递推定义直接放缩可得 $b_{n-1}\\ge a_kb_n$（见官方解析）。②由 $\\dfrac{S_i}{b_i}$ 的分段求和与错位相减，得 $\\sum\\limits_{i=1}^{n}\\dfrac{S_i}{b_i}=\\dfrac{(3n-1)4^n+1}{9}$。",
-      "answer": "（1）$a_n=2^{n-1}$，$S_n=2^n-1$；（2）①证明见解析；②$\\sum\\limits_{i=1}^{n}\\dfrac{S_i}{b_i}=\\dfrac{(3n-1)4^n+1}{9}$",
-      "id": "2024-TJ-MATH-19",
-      "no": 19,
-      "options": null,
-      "paperId": "2024-tianjin-math",
-      "province": "天津",
-      "score": 15,
-      "source": "2024年天津卷数学 第19题",
-      "stem": "已知 $\\{a_n\\}$ 为公比大于 0 的等比数列，其前 $n$ 项和为 $S_n$，且 $a_1=1$，$S_2=a_3-1$。（1）求 $\\{a_n\\}$ 的通项公式及 $S_n$；（2）设数列 $\\{b_n\\}$ 满足 $b_n=\\begin{cases}k, & n=a_k,\\\\ b_{n-1}+2k, & a_k<n<a_{k+1},\\end{cases}$ 其中 $k\\in\\mathbf{N}^*$。①求证：当 $n=a_{k+1}(k\\in\\mathbf{N}^*,\\text{且 }k>1)$ 时，$b_{n-1}\\ge a_kb_n$；②求 $\\sum\\limits_{i=1}^{n}\\dfrac{S_i}{b_i}$.",
-      "subject": "数学",
-      "tags": [
-        "等比数列",
-        "数列通项公式",
-        "前n项和",
-        "错位相减法",
-        "数列求和",
-        "数列放缩"
-      ],
-      "type": "解答",
-      "year": 2024,
-      "checkpointTags": [
-        "等比数列的定义与通项公式",
-        "等比数列的前 n 项和公式",
-        "数列的概念与通项公式",
-        "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
-        "错位相减法",
-        "公式法与分组求和",
-        "求和方法的选择与综合",
-        "数列与不等式（放缩证明）"
-      ]
-    },
-    {
-      "analysis": "（1）$f(1)=0$，$f'(x)=\\ln x+1$，$f'(1)=1$，切线为 $y=x-1$。（2）令 $t=\\sqrt{x}$，不等式化为 $g(t)=2t\\ln t-a(t-1)\\ge0$（$t>0$）；$g(1)=0$，$g'(1)=0$ 得 $a=2$，再证 $a=2$ 时成立。（3）由 $f$ 在 $(0,1)$ 上的单调性与 $f'$ 的估计，分 $x_1,x_2$ 的大小情形讨论可得 $|f(x_1)-f(x_2)|\\le|x_1-x_2|^{1/2}$（见官方解析）。",
-      "answer": "（1）$y=x-1$；（2）$a=2$；（3）证明见解析",
-      "id": "2024-TJ-MATH-20",
-      "no": 20,
-      "options": null,
-      "paperId": "2024-tianjin-math",
-      "province": "天津",
-      "score": 16,
-      "source": "2024年天津卷数学 第20题",
-      "stem": "已知函数 $f(x)=x\\ln x$。（1）求曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线方程；（2）若 $f(x)\\ge a(x-\\sqrt{x})$ 对任意 $x\\in(0,+\\infty)$ 成立，求实数 $a$ 的值；（3）若 $x_1,x_2\\in(0,1)$，求证：$|f(x_1)-f(x_2)|\\le|x_1-x_2|^{1/2}$.",
-      "subject": "数学",
-      "tags": [
-        "导数",
-        "导数切线问题",
-        "切线方程",
-        "导数恒成立",
-        "恒成立问题",
-        "导数证明不等式",
-        "导数构造"
-      ],
-      "type": "解答",
-      "year": 2024,
-      "checkpointTags": [
-        "导数的概念与导函数",
-        "切线问题（在点处、过点、公切线）",
-        "导数的几何意义与切线方程",
-        "恒成立与能成立问题的导数处理初步",
-        "构造函数证明不等式"
-      ]
-    }
-  ]
+  {
+   "analysis": "$a^3=b^3$ 与 $3^a=3^b$ 都当且仅当 $a=b$，故互为充要条件，选 C。",
+   "answer": "C",
+   "id": "2024-TJ-MATH-02",
+   "no": 2,
+   "options": [
+    "A. 充分不必要条件",
+    "B. 必要不充分条件",
+    "C. 充要条件",
+    "D. 既不充分也不必要条件"
+   ],
+   "paperId": "2024-tianjin-math",
+   "province": "天津",
+   "score": 5,
+   "source": "2024年天津卷数学 第2题",
+   "stem": "已知 $a,b\\in\\mathbf{R}$，则“$a^3=b^3$”是“$3^a=3^b$”的（ ）",
+   "subject": "数学",
+   "tags": [
+    "充分必要条件",
+    "常用逻辑用语"
+   ],
+   "type": "单选",
+   "year": 2024,
+   "checkpointTags": [
+    "充分条件、必要条件与充要条件的概念",
+    "充要关系的判断方法（定义法、集合法、等价转化）"
+   ]
+  },
+  {
+   "analysis": "图 A 的散点最集中在一条上升直线附近，线性相关程度最强，相关性系数最大，选 A。",
+   "answer": "A",
+   "id": "2024-TJ-MATH-03",
+   "no": 3,
+   "options": [
+    "A. 图 A",
+    "B. 图 B",
+    "C. 图 C",
+    "D. 图 D"
+   ],
+   "paperId": "2024-tianjin-math",
+   "province": "天津",
+   "score": 5,
+   "source": "2024年天津卷数学 第3题",
+   "stem": "下列图中，线性相关性系数最大的是（ ）（四个选项为四幅散点图，见原卷）",
+   "subject": "数学",
+   "tags": [
+    "散点图",
+    "相关系数"
+   ],
+   "type": "单选",
+   "year": 2024,
+   "checkpointTags": [
+    "成对数据与散点图",
+    "样本相关系数"
+   ]
+  },
+  {
+   "analysis": "B 中 $g(-x)=\\dfrac{\\cos(-x)+(-x)^2}{(-x)^2+1}=g(x)$，为偶函数；A 中 $f(-1)\\ne f(1)$；C 定义域不关于原点对称；D 中 $\\varphi(1)\\ne\\varphi(-1)$。选 B。",
+   "answer": "B",
+   "id": "2024-TJ-MATH-04",
+   "no": 4,
+   "options": [
+    "A. $y=\\dfrac{e^x-x^2}{x^2+1}$",
+    "B. $y=\\dfrac{\\cos x+x^2}{x^2+1}$",
+    "C. $y=\\dfrac{e^x-x}{x+1}$",
+    "D. $y=\\dfrac{\\sin x+4x}{e^{|x|}}$"
+   ],
+   "paperId": "2024-tianjin-math",
+   "province": "天津",
+   "score": 5,
+   "source": "2024年天津卷数学 第4题",
+   "stem": "下列函数是偶函数的是（ ）",
+   "subject": "数学",
+   "tags": [
+    "函数奇偶性",
+    "三角恒等变换"
+   ],
+   "type": "单选",
+   "year": 2024,
+   "checkpointTags": [
+    "奇偶性的概念与图像特征",
+    "奇偶性的判断与证明",
+    "三角恒等变换的综合应用",
+    "两角和与差的正弦、余弦、正切公式"
+   ]
+  },
+  {
+   "analysis": "$y=4.2^x$ 单调递增，$0<4.2^{-0.3}<1<4.2^{0.3}$，即 $0<a<1<b$；$y=\\log_{4.2}x$ 单调递增，$c=\\log_{4.2}0.2<0$。故 $b>a>c$，选 B。",
+   "answer": "B",
+   "id": "2024-TJ-MATH-05",
+   "no": 5,
+   "options": [
+    "A. $a>b>c$",
+    "B. $b>a>c$",
+    "C. $c>a>b$",
+    "D. $b>c>a$"
+   ],
+   "paperId": "2024-tianjin-math",
+   "province": "天津",
+   "score": 5,
+   "source": "2024年天津卷数学 第5题",
+   "stem": "设 $a=4.2^{-0.3}$，$b=4.2^{0.3}$，$c=\\log_{4.2}0.2$，则 $a$，$b$，$c$ 的大小关系为（ ）",
+   "subject": "数学",
+   "tags": [
+    "比较大小",
+    "对数运算",
+    "指数运算"
+   ],
+   "type": "单选",
+   "year": 2024,
+   "checkpointTags": [
+    "比较两数（式）大小（作差法、作商法）",
+    "对数的运算性质",
+    "对数化简求值",
+    "有理数指数幂的运算性质"
+   ]
+  },
+  {
+   "analysis": "A、B 中 $m$、$n$ 可能平行、异面或相交；C：过 $m$ 作平面 $\\beta$ 使 $\\beta\\cap\\alpha=s$，则 $m\\parallel s$，$n\\perp s$，故 $m\\perp n$，正确；D 中 $m$ 与 $n$ 可能相交或异面。选 C。",
+   "answer": "C",
+   "id": "2024-TJ-MATH-06",
+   "no": 6,
+   "options": [
+    "A. 若 $m\\parallel\\alpha$，$n\\parallel\\alpha$，则 $m\\perp n$",
+    "B. 若 $m\\parallel\\alpha$，$n\\parallel\\alpha$，则 $m\\parallel n$",
+    "C. 若 $m\\parallel\\alpha$，$n\\perp\\alpha$，则 $m\\perp n$",
+    "D. 若 $m\\parallel\\alpha$，$n\\perp\\alpha$，则 $m$ 与 $n$ 相交"
+   ],
+   "paperId": "2024-tianjin-math",
+   "province": "天津",
+   "score": 5,
+   "source": "2024年天津卷数学 第6题",
+   "stem": "已知 $m$，$n$ 是两条直线，$\\alpha$ 是一个平面。下列命题正确的是（ ）",
+   "subject": "数学",
+   "tags": [
+    "立体几何"
+   ],
+   "type": "单选",
+   "year": 2024,
+   "checkpointTags": [
+    "证明与计算综合大题的结构"
+   ]
+  },
+  {
+   "analysis": "$T=\\pi$ 得 $\\omega=2$，$f(x)=3\\sin\\left(2x+\\dfrac{\\pi}{3}\\right)$；$x\\in\\left[-\\dfrac{\\pi}{12},\\dfrac{\\pi}{6}\\right]$ 时 $2x+\\dfrac{\\pi}{3}\\in\\left[\\dfrac{\\pi}{6},\\dfrac{2\\pi}{3}\\right]$，$\\sin$ 的最小值为 $\\dfrac{1}{2}$，故最小值为 $\\dfrac{3}{2}$，选 D。",
+   "answer": "D",
+   "id": "2024-TJ-MATH-07",
+   "no": 7,
+   "options": [
+    "A. $-\\dfrac{3\\sqrt{3}}{2}$",
+    "B. $-\\dfrac{3}{2}$",
+    "C. $0$",
+    "D. $\\dfrac{3}{2}$"
+   ],
+   "paperId": "2024-tianjin-math",
+   "province": "天津",
+   "score": 5,
+   "source": "2024年天津卷数学 第7题",
+   "stem": "已知函数 $f(x)=3\\sin\\left(\\omega x+\\dfrac{\\pi}{3}\\right)(\\omega>0)$ 的最小正周期为 $\\pi$，则 $f(x)$ 在区间 $\\left[-\\dfrac{\\pi}{12},\\dfrac{\\pi}{6}\\right]$ 上的最小值为（ ）",
+   "subject": "数学",
+   "tags": [
+    "函数最值",
+    "三角函数图象",
+    "三角函数性质",
+    "函数周期性"
+   ],
+   "type": "单选",
+   "year": 2024,
+   "checkpointTags": [
+    "函数的最大（小）值",
+    "正弦函数的图像与五点法",
+    "由图像求解析式",
+    "三角函数性质的综合应用（含参）",
+    "正弦、余弦函数的单调性与最值",
+    "正弦、余弦函数的周期性与奇偶性"
+   ]
+  },
+  {
+   "analysis": "$P$ 在第四象限，$\\angle F_1PF_2=90^\\circ$，$k_{PF_1}\\cdot k_{PF_2}=-1$ 得 $k_{PF_1}=-\\dfrac{1}{2}$；设 $|PF_2|=m$，由面积与勾股定理及双曲线定义可得 $c^2=10$，$a^2=2$，$b^2=8$，方程为 $\\dfrac{x^2}{2}-\\dfrac{y^2}{8}=1$，选 A。",
+   "answer": "A",
+   "id": "2024-TJ-MATH-08",
+   "no": 8,
+   "options": [
+    "A. $\\dfrac{x^2}{2}-\\dfrac{y^2}{8}=1$",
+    "B. $\\dfrac{x^2}{4}-\\dfrac{y^2}{8}=1$",
+    "C. $\\dfrac{x^2}{8}-\\dfrac{y^2}{2}=1$",
+    "D. $\\dfrac{x^2}{8}-\\dfrac{y^2}{4}=1$"
+   ],
+   "paperId": "2024-tianjin-math",
+   "province": "天津",
+   "score": 5,
+   "source": "2024年天津卷数学 第8题",
+   "stem": "双曲线 $\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1(a>0,b>0)$ 的左、右焦点分别为 $F_1$，$F_2$，点 $P$ 在双曲线右支上，直线 $PF_2$ 的斜率为 2。若 $\\triangle PF_1F_2$ 是直角三角形，且面积为 8，则双曲线的方程为（ ）",
+   "subject": "数学",
+   "tags": [
+    "圆锥曲线",
+    "双曲线",
+    "焦点",
+    "直线与圆锥曲线",
+    "直线与双曲线",
+    "双曲线动点",
+    "三角形面积"
+   ],
+   "type": "单选",
+   "year": 2024,
+   "checkpointTags": [
+    "圆锥曲线的统一性质与对照表",
+    "双曲线的定义与标准方程",
+    "圆锥曲线中的焦点、准线问题",
+    "直线与圆锥曲线联立与韦达定理",
+    "直线与双曲线的位置关系初步",
+    "双曲线的几何性质与渐近线",
+    "范围与最值问题",
+    "三角形面积公式体系"
+   ]
+  },
+  {
+   "analysis": "用一个完全相同的五面体与该五面体相嵌，拼成一个三棱柱，其直截面为边长为 1 的等边三角形，侧棱长为 $1+3=2+2=3+1=4$，故五面体体积为三棱柱体积的一半：$\\dfrac{1}{2}\\times\\dfrac{1}{2}\\times1\\times1\\times\\dfrac{\\sqrt{3}}{2}\\times4=\\dfrac{\\sqrt{3}}{2}$，选 C。",
+   "answer": "C",
+   "id": "2024-TJ-MATH-09",
+   "no": 9,
+   "options": [
+    "A. $\\dfrac{\\sqrt{3}}{6}$",
+    "B. $\\dfrac{\\sqrt{3}}{4}+\\dfrac{1}{2}$",
+    "C. $\\dfrac{\\sqrt{3}}{2}$",
+    "D. $\\dfrac{\\sqrt{3}}{4}-\\dfrac{1}{2}$"
+   ],
+   "paperId": "2024-tianjin-math",
+   "province": "天津",
+   "score": 5,
+   "source": "2024年天津卷数学 第9题",
+   "stem": "在如图五面体中，棱 $AD$，$BE$，$CF$ 互相平行，且两两之间的距离均为 1。若 $AD=1$，$BE=2$，$CF=3$，则该五面体的体积为（ ）",
+   "subject": "数学",
+   "tags": [
+    "立体几何",
+    "体积"
+   ],
+   "type": "单选",
+   "year": 2024,
+   "checkpointTags": [
+    "证明与计算综合大题的结构",
+    "柱、锥、台的表面积与体积"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"204.4\" y1=\"215.7\" x2=\"149.4\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"149.4\" y1=\"230.0\" x2=\"210.6\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"210.6\" y1=\"230.0\" x2=\"204.4\" y2=\"215.7\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"149.4\" y1=\"168.8\" x2=\"210.6\" y2=\"107.5\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"210.6\" y1=\"107.5\" x2=\"204.4\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"204.4\" y1=\"32.0\" x2=\"149.4\" y2=\"168.8\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"149.4\" y1=\"230.0\" x2=\"149.4\" y2=\"168.8\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"210.6\" y1=\"230.0\" x2=\"210.6\" y2=\"107.5\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"204.4\" y1=\"215.7\" x2=\"204.4\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"142.8\" y=\"245.2\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">A</text><text x=\"214.8\" y=\"246.3\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">B</text><text x=\"208.3\" y=\"232.1\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">C</text><text x=\"136.5\" y=\"174.4\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">D</text><text x=\"215.4\" y=\"99.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">E</text><text x=\"206.0\" y=\"23.1\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">F</text></svg>"
+  },
+  {
+   "analysis": "$(\\sqrt{5}+i)(\\sqrt{5}-2i)=5-2\\sqrt{5}i+\\sqrt{5}i+2=7-\\sqrt{5}i$。",
+   "answer": "$7-\\sqrt{5}i$",
+   "id": "2024-TJ-MATH-10",
+   "no": 10,
+   "options": null,
+   "paperId": "2024-tianjin-math",
+   "province": "天津",
+   "score": 5,
+   "source": "2024年天津卷数学 第10题",
+   "stem": "$i$ 是虚数单位，复数 $(\\sqrt{5}+i)(\\sqrt{5}-2i)=$______.",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "复数运算"
+   ],
+   "type": "填空",
+   "year": 2024,
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "复数的乘、除法运算"
+   ]
+  },
+  {
+   "analysis": "通项 $T_{r+1}=C_6^r\\left(\\dfrac{3}{x^3}\\right)^{6-r}\\left(\\dfrac{x^3}{3}\\right)^r$，$x$ 的指数为 $6(r-3)$，令其为 0 得 $r=3$，常数项为 $C_6^3=20$。",
+   "answer": "$20$",
+   "id": "2024-TJ-MATH-11",
+   "no": 11,
+   "options": null,
+   "paperId": "2024-tianjin-math",
+   "province": "天津",
+   "score": 5,
+   "source": "2024年天津卷数学 第11题",
+   "stem": "在 $\\left(\\dfrac{3}{x^3}+\\dfrac{x^3}{3}\\right)^6$ 的展开式中，常数项为______.",
+   "subject": "数学",
+   "tags": [
+    "二项式定理",
+    "计数原理"
+   ],
+   "type": "填空",
+   "year": 2024,
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "求特定项与特定项的系数",
+    "分类加法计数原理",
+    "分步乘法计数原理"
+   ]
+  },
+  {
+   "analysis": "圆心为 $(1,0)$，故 $F(1,0)$，$\\dfrac{p}{2}=1$，$p=2$，抛物线为 $y^2=4x$；联立圆与抛物线得第一象限交点 $A(4,4)$，直线 $AF$：$4x-3y-4=0$，原点到其距离为 $\\dfrac{4}{5}$。",
+   "answer": "$\\dfrac{4}{5}$",
+   "id": "2024-TJ-MATH-12",
+   "no": 12,
+   "options": null,
+   "paperId": "2024-tianjin-math",
+   "province": "天津",
+   "score": 5,
+   "source": "2024年天津卷数学 第12题",
+   "stem": "已知圆 $(x-1)^2+y^2=25$ 的圆心与抛物线 $y^2=2px$ 的焦点 $F$ 重合，且两曲线在第一象限的交点为 $A$，则原点到直线 $AF$ 的距离为______.",
+   "subject": "数学",
+   "tags": [
+    "点到直线距离",
+    "圆的方程",
+    "直线与圆",
+    "圆锥曲线",
+    "抛物线",
+    "焦点",
+    "二项式定理"
+   ],
+   "type": "填空",
+   "year": 2024,
+   "checkpointTags": [
+    "两点间距离与点到直线的距离",
+    "圆的标准方程",
+    "求圆的方程（待定系数与几何法）",
+    "直线与圆的位置关系判断",
+    "圆锥曲线的统一性质与对照表",
+    "抛物线的定义与标准方程",
+    "圆锥曲线中的焦点、准线问题",
+    "二项式定理与通项公式",
+    "求特定项与特定项的系数"
+   ]
+  },
+  {
+   "analysis": "从 5 个项目中选 3 个共 $C_5^3=10$ 种，含“整地做畦”的有 $C_4^2=6$ 种，概率为 $\\dfrac{3}{5}$；乙已参加“整地做畦”，再从其余 4 个中选 2 个，含“田间灌溉”的概率为 $\\dfrac{1}{2}$。",
+   "answer": "（1）$\\dfrac{3}{5}$；（2）$\\dfrac{1}{2}$",
+   "id": "2024-TJ-MATH-13",
+   "no": 13,
+   "options": null,
+   "paperId": "2024-tianjin-math",
+   "province": "天津",
+   "score": 5,
+   "source": "2024年天津卷数学 第13题",
+   "stem": "某校组织学生参加农业实践活动，期间安排了劳动技能比赛，比赛共 5 个项目，分别为整地做畦、旱田播种、作物移栽、田间灌溉、藤架搭建，规定每人参加其中 3 个项目。假设每人参加每个项目的可能性相同，则甲同学参加“整地做畦”项目的概率为______；已知乙同学参加的 3 个项目中有“整地做畦”，则他还参加“田间灌溉”项目的概率为______.",
+   "subject": "数学",
+   "tags": [
+    "概率计算",
+    "概率统计"
+   ],
+   "type": "填空",
+   "year": 2024,
+   "checkpointTags": [
+    "概率的基本性质",
+    "统计与概率结合的综合问题"
+   ]
+  },
+  {
+   "analysis": "以 $B$ 为原点建系：$B(0,0)$，$A(-1,0)$，$C(0,1)$，$D(-1,1)$，$E\\left(-\\dfrac{1}{3},1\\right)$；$\\overrightarrow{BE}=\\left(-\\dfrac{1}{3},1\\right)=\\lambda(-1,0)+\\mu(0,1)$，得 $\\lambda=\\dfrac{1}{3}$，$\\mu=1$，故 $\\lambda+\\mu=\\dfrac{4}{3}$。设 $F(a,-3a)$，$a\\in\\left[-\\dfrac{1}{3},0\\right]$，则 $\\overrightarrow{AF}\\cdot\\overrightarrow{DG}=\\dfrac{10a^2+8a+1}{2}$，在 $a=-\\dfrac{1}{3}$ 处取最小值 $-\\dfrac{5}{18}$。",
+   "answer": "（1）$\\dfrac{4}{3}$；（2）$-\\dfrac{5}{18}$",
+   "id": "2024-TJ-MATH-14",
+   "no": 14,
+   "options": null,
+   "paperId": "2024-tianjin-math",
+   "province": "天津",
+   "score": 5,
+   "source": "2024年天津卷数学 第14题",
+   "stem": "已知正方形 $ABCD$ 的边长为 1，$DE=2EC$。若 $\\overrightarrow{BE}=\\lambda\\overrightarrow{BA}+\\mu\\overrightarrow{BC}$，其中 $\\lambda$，$\\mu$ 为实数，则 $\\lambda+\\mu=$______；设 $F$ 是线段 $BE$ 上的动点，$G$ 为线段 $AF$ 的中点，则 $\\overrightarrow{AF}\\cdot\\overrightarrow{DG}$ 的最小值为______.",
+   "subject": "数学",
+   "tags": [
+    "平面向量",
+    "数量积"
+   ],
+   "type": "填空",
+   "year": 2024,
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "数量积的运算律与夹角、模的计算"
+   ]
+  },
+  {
+   "analysis": "令 $g(x)=2x^2-ax$，$h(x)=|ax-2|-1$，$f(x)=0$ 等价于 $g(x)=h(x)$；画图分析两函数图象恰有一个交点的条件，得 $a\\in(-3,-1)\\cup(1,3)$（见官方解析）。",
+   "answer": "$(-3,-1)\\cup(1,3)$",
+   "id": "2024-TJ-MATH-15",
+   "no": 15,
+   "options": null,
+   "paperId": "2024-tianjin-math",
+   "province": "天津",
+   "score": 5,
+   "source": "2024年天津卷数学 第15题",
+   "stem": "设 $a\\in\\mathbf{R}$，函数 $f(x)=2x^2-ax-|ax-2|+1$。若 $f(x)$ 恰有一个零点，则 $a$ 的取值范围是______.",
+   "subject": "数学",
+   "tags": [
+    "函数零点",
+    "零点个数"
+   ],
+   "type": "填空",
+   "year": 2024,
+   "checkpointTags": [
+    "函数的零点与方程的根",
+    "判断零点个数与所在区间"
+   ]
+  },
+  {
+   "analysis": "（1）设 $a=2k$，$c=3k$，由余弦定理 $25=4k^2+9k^2-2\\cdot6k^2\\cdot\\dfrac{9}{16}=\\dfrac{25}{4}k^2$，得 $k=2$，$a=4$，$c=6$。（2）$\\sin B=\\dfrac{5\\sqrt{7}}{16}$，由正弦定理 $\\sin A=\\dfrac{a\\sin B}{b}=\\dfrac{\\sqrt{7}}{4}$。（3）$A$ 为锐角，$\\cos A=\\dfrac{3}{4}$，$\\sin2A=\\dfrac{3\\sqrt{7}}{8}$，$\\cos2A=\\dfrac{1}{8}$，$\\cos(B-2A)=\\cos B\\cos2A+\\sin B\\sin2A=\\dfrac{9}{128}+\\dfrac{105}{128}=\\dfrac{57}{64}$。",
+   "answer": "（1）$a=4$；（2）$\\sin A=\\dfrac{\\sqrt{7}}{4}$；（3）$\\cos(B-2A)=\\dfrac{57}{64}$",
+   "id": "2024-TJ-MATH-16",
+   "no": 16,
+   "options": null,
+   "paperId": "2024-tianjin-math",
+   "province": "天津",
+   "score": 14,
+   "source": "2024年天津卷数学 第16题",
+   "stem": "在 $\\triangle ABC$ 中，角 $A$，$B$，$C$ 所对的边分别为 $a$，$b$，$c$。已知 $\\cos B=\\dfrac{9}{16}$，$b=5$，$\\dfrac{a}{c}=\\dfrac{2}{3}$。（1）求 $a$ 的值；（2）求 $\\sin A$ 的值；（3）求 $\\cos(B-2A)$ 的值.",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "余弦定理",
+    "解三角形",
+    "三角恒等变换"
+   ],
+   "type": "解答",
+   "year": 2024,
+   "checkpointTags": [
+    "正弦定理",
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "解三角形的综合计算（多小问递进）",
+    "三角恒等变换的综合应用",
+    "两角和与差的正弦、余弦、正切公式"
+   ]
+  },
+  {
+   "analysis": "（1）取 $B_1C$ 中点 $E$，证 $D_1N\\parallel ME$ 且 $ME\\subset$ 平面 $CB_1M$。（2）以 $A$ 为原点建系，平面 $CB_1M$ 的法向量为 $(1,3,1)$，平面 $BB_1C_1C$ 的法向量为 $(1,0,0)$（或等价向量），夹角余弦值为 $\\dfrac{2\\sqrt{22}}{11}$。（3）$\\overrightarrow{BB_1}=(0,0,2)$，点 $B$ 到平面 $CB_1M$ 的距离为 $\\dfrac{|\\overrightarrow{BB_1}\\cdot\\vec{m}|}{|\\vec{m}|}=\\dfrac{2\\sqrt{11}}{11}$。",
+   "answer": "（1）证明见解析；（2）$\\dfrac{2\\sqrt{22}}{11}$；（3）$\\dfrac{2\\sqrt{11}}{11}$",
+   "id": "2024-TJ-MATH-17",
+   "no": 17,
+   "options": null,
+   "paperId": "2024-tianjin-math",
+   "province": "天津",
+   "score": 15,
+   "source": "2024年天津卷数学 第17题",
+   "stem": "如图，在四棱柱 $ABCD-A_1B_1C_1D_1$ 中，$AA_1\\perp$ 平面 $ABCD$，$AB\\perp AD$，$AB\\parallel DC$，$AB=AA_1=2$，$AD=DC=1$，$M$，$N$ 分别为 $DD_1$，$B_1C_1$ 的中点。（1）求证：$D_1N\\parallel$ 平面 $CB_1M$；（2）求平面 $CB_1M$ 与平面 $BB_1C_1C$ 夹角的余弦值；（3）求点 $B$ 到平面 $CB_1M$ 的距离.",
+   "subject": "数学",
+   "tags": [
+    "立体几何",
+    "点到平面距离",
+    "空间向量",
+    "法向量"
+   ],
+   "type": "解答",
+   "year": 2024,
+   "checkpointTags": [
+    "证明与计算综合大题的结构",
+    "点到平面的距离",
+    "空间向量的坐标运算",
+    "方向向量与法向量",
+    "法向量的求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"220.1\" y1=\"206.4\" x2=\"132.9\" y2=\"206.4\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"132.9\" y1=\"206.4\" x2=\"92.8\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"132.9\" y1=\"206.4\" x2=\"132.9\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"92.8\" y1=\"230.0\" x2=\"267.2\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"267.2\" y1=\"230.0\" x2=\"220.1\" y2=\"206.4\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"92.8\" y1=\"55.6\" x2=\"267.2\" y2=\"55.6\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"267.2\" y1=\"55.6\" x2=\"220.1\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"220.1\" y1=\"32.0\" x2=\"132.9\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"132.9\" y1=\"32.0\" x2=\"92.8\" y2=\"55.6\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"92.8\" y1=\"230.0\" x2=\"92.8\" y2=\"55.6\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"267.2\" y1=\"230.0\" x2=\"267.2\" y2=\"55.6\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"220.1\" y1=\"206.4\" x2=\"220.1\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"220.1\" y1=\"206.4\" x2=\"267.2\" y2=\"55.6\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"267.2\" y1=\"55.6\" x2=\"132.9\" y2=\"119.2\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"132.9\" y1=\"119.2\" x2=\"220.1\" y2=\"206.4\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"132.9\" y1=\"32.0\" x2=\"243.7\" y2=\"43.8\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"84.6\" y=\"244.1\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">A</text><text x=\"275.3\" y=\"244.2\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">B</text><text x=\"225.6\" y=\"222.2\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">C</text><text x=\"126.6\" y=\"221.8\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">D</text><text x=\"82.4\" y=\"51.8\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">A₁</text><text x=\"277.6\" y=\"51.7\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">B₁</text><text x=\"225.4\" y=\"24.1\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">C₁</text><text x=\"126.8\" y=\"24.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">D₁</text><text x=\"119.9\" y=\"122.7\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">M</text><text x=\"251.9\" y=\"37.7\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">N</text></svg>"
+  },
+  {
+   "analysis": "（1）$e=\\dfrac{1}{2}$ 得 $a=2c$，$b=\\sqrt{3}c$；$S_{\\triangle ABC}=\\dfrac{1}{2}a\\cdot\\dfrac{b}{2}=\\dfrac{3\\sqrt{3}}{2}$ 得 $c=\\sqrt{3}$，$a=2\\sqrt{3}$，$b=3$，椭圆为 $\\dfrac{x^2}{12}+\\dfrac{y^2}{9}=1$。（2）设 $T(0,t)$，直线 $y=kx-\\dfrac{3}{2}$，联立椭圆由韦达定理得 $\\overrightarrow{TP}\\cdot\\overrightarrow{TQ}=\\dfrac{-27-k^2(45+12t)}{3+4k^2}+\\left(\\dfrac{3}{2}+t\\right)^2\\le0$ 对一切 $k$ 成立，结合斜率不存在的情形，得 $-3\\le t\\le\\dfrac{3}{2}$。",
+   "answer": "（1）$\\dfrac{x^2}{12}+\\dfrac{y^2}{9}=1$；（2）存在，$T(0,t)$，$-3\\le t\\le\\dfrac{3}{2}$",
+   "id": "2024-TJ-MATH-18",
+   "no": 18,
+   "options": null,
+   "paperId": "2024-tianjin-math",
+   "province": "天津",
+   "score": 15,
+   "source": "2024年天津卷数学 第18题",
+   "stem": "已知椭圆 $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 的离心率为 $\\dfrac{1}{2}$。左顶点为 $A$，下顶点为 $B$，点 $C$ 为线段 $OB$ 的中点（$O$ 为原点），$\\triangle ABC$ 的面积为 $\\dfrac{3\\sqrt{3}}{2}$。（1）求椭圆的方程；（2）过点 $C$ 的动直线与椭圆相交于 $P$，$Q$ 两点。在 $y$ 轴上是否存在点 $T$，使得 $\\overrightarrow{TP}\\cdot\\overrightarrow{TQ}\\le0$ 恒成立？若存在，求出点 $T$ 纵坐标的取值范围；若不存在，请说明理由.",
+   "subject": "数学",
+   "tags": [
+    "平面向量",
+    "数量积",
+    "圆的方程",
+    "直线与圆",
+    "圆锥曲线",
+    "椭圆",
+    "离心率",
+    "圆锥曲线离心率",
+    "直线与圆锥曲线",
+    "直线与椭圆",
+    "韦达定理",
+    "范围与最值",
+    "三角形面积"
+   ],
+   "type": "解答",
+   "year": 2024,
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "数量积的运算律与夹角、模的计算",
+    "圆的标准方程",
+    "求圆的方程（待定系数与几何法）",
+    "直线与圆的位置关系判断",
+    "圆锥曲线的统一性质与对照表",
+    "椭圆的定义与标准方程",
+    "离心率的求值与范围问题",
+    "直线与圆锥曲线联立与韦达定理",
+    "直线与椭圆的位置关系初步",
+    "一元二次方程根与系数的关系（韦达定理）",
+    "范围与最值问题",
+    "三角形面积公式体系"
+   ]
+  },
+  {
+   "analysis": "（1）设公比为 $q>0$，$S_2=1+q=a_3-1=q^2-1$，得 $q=2$（舍负根），故 $a_n=2^{n-1}$，$S_n=2^n-1$。（2）①由 $b_n$ 的递推定义直接放缩可得 $b_{n-1}\\ge a_kb_n$（见官方解析）。②由 $\\dfrac{S_i}{b_i}$ 的分段求和与错位相减，得 $\\sum\\limits_{i=1}^{n}\\dfrac{S_i}{b_i}=\\dfrac{(3n-1)4^n+1}{9}$。",
+   "answer": "（1）$a_n=2^{n-1}$，$S_n=2^n-1$；（2）①证明见解析；②$\\sum\\limits_{i=1}^{n}\\dfrac{S_i}{b_i}=\\dfrac{(3n-1)4^n+1}{9}$",
+   "id": "2024-TJ-MATH-19",
+   "no": 19,
+   "options": null,
+   "paperId": "2024-tianjin-math",
+   "province": "天津",
+   "score": 15,
+   "source": "2024年天津卷数学 第19题",
+   "stem": "已知 $\\{a_n\\}$ 为公比大于 0 的等比数列，其前 $n$ 项和为 $S_n$，且 $a_1=1$，$S_2=a_3-1$。（1）求 $\\{a_n\\}$ 的通项公式及 $S_n$；（2）设数列 $\\{b_n\\}$ 满足 $b_n=\\begin{cases}k, & n=a_k,\\\\ b_{n-1}+2k, & a_k<n<a_{k+1},\\end{cases}$ 其中 $k\\in\\mathbf{N}^*$。①求证：当 $n=a_{k+1}(k\\in\\mathbf{N}^*,\\text{且 }k>1)$ 时，$b_{n-1}\\ge a_kb_n$；②求 $\\sum\\limits_{i=1}^{n}\\dfrac{S_i}{b_i}$.",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "数列通项公式",
+    "前n项和",
+    "错位相减法",
+    "数列求和",
+    "数列放缩"
+   ],
+   "type": "解答",
+   "year": 2024,
+   "checkpointTags": [
+    "等比数列的定义与通项公式",
+    "等比数列的前 n 项和公式",
+    "数列的概念与通项公式",
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
+    "错位相减法",
+    "公式法与分组求和",
+    "求和方法的选择与综合",
+    "数列与不等式（放缩证明）"
+   ]
+  },
+  {
+   "analysis": "（1）$f(1)=0$，$f'(x)=\\ln x+1$，$f'(1)=1$，切线为 $y=x-1$。（2）令 $t=\\sqrt{x}$，不等式化为 $g(t)=2t\\ln t-a(t-1)\\ge0$（$t>0$）；$g(1)=0$，$g'(1)=0$ 得 $a=2$，再证 $a=2$ 时成立。（3）由 $f$ 在 $(0,1)$ 上的单调性与 $f'$ 的估计，分 $x_1,x_2$ 的大小情形讨论可得 $|f(x_1)-f(x_2)|\\le|x_1-x_2|^{1/2}$（见官方解析）。",
+   "answer": "（1）$y=x-1$；（2）$a=2$；（3）证明见解析",
+   "id": "2024-TJ-MATH-20",
+   "no": 20,
+   "options": null,
+   "paperId": "2024-tianjin-math",
+   "province": "天津",
+   "score": 16,
+   "source": "2024年天津卷数学 第20题",
+   "stem": "已知函数 $f(x)=x\\ln x$。（1）求曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线方程；（2）若 $f(x)\\ge a(x-\\sqrt{x})$ 对任意 $x\\in(0,+\\infty)$ 成立，求实数 $a$ 的值；（3）若 $x_1,x_2\\in(0,1)$，求证：$|f(x_1)-f(x_2)|\\le|x_1-x_2|^{1/2}$.",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "导数切线问题",
+    "切线方程",
+    "导数恒成立",
+    "恒成立问题",
+    "导数证明不等式",
+    "导数构造"
+   ],
+   "type": "解答",
+   "year": 2024,
+   "checkpointTags": [
+    "导数的概念与导函数",
+    "切线问题（在点处、过点、公切线）",
+    "导数的几何意义与切线方程",
+    "恒成立与能成立问题的导数处理初步",
+    "构造函数证明不等式"
+   ]
+  }
+ ]
 }

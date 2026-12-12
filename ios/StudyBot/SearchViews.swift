@@ -506,6 +506,10 @@ struct ExamQuestionRow: View {
             }
             // v9.1：题干可能含 $...$ 行内公式，转 Unicode 后再显示，不露 LaTeX 源码
             Text(LatexRenderer.renderMixed(question.stem)).font(.body)
+            if let figure = question.figure, !figure.isEmpty {
+                FigureSVGView(svg: figure)
+                    .clipShape(RoundedRectangle(cornerRadius: 10))
+            }
             if question.isChoice {
                 ForEach(question.options, id: \.self) { opt in
                     let letter = String(opt.prefix(1))

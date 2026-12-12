@@ -700,6 +700,18 @@ enum PDFBuilder {
                 for (idx, q) in questions.enumerated() {
                     let head = "\(idx + 1). （\(q.type)）" + LatexRenderer.renderMixed(q.stem)
                     drawBlock(head, attrs: bodyAttrs, lineHeight: 19, spacingAfter: 4)
+                    // 题图矢量绘制（2026-12-12 修复：PDF 此前无图）
+                    if let figure = q.figure, !figure.isEmpty {
+                        let figW = min(contentWidth, 420)
+                        let figH = figW / SVGFigureDrawer.aspect(figure)
+                        if y + figH > pageRect.height - margin { beginPage() }
+                        SVGFigureDrawer.draw(
+                            figure,
+                            in: CGRect(x: margin + (contentWidth - figW) / 2, y: y,
+                                       width: figW, height: figH),
+                            ctx: ctx.cgContext)
+                        y += figH + 8
+                    }
                     for opt in q.options {
                         drawBlock(LatexRenderer.renderMixed(opt), attrs: bodyAttrs,
                                   indent: 18, lineHeight: 19, spacingAfter: 2)
@@ -739,4 +751,221 @@ struct StructuredPaperIndex: Decodable {
 struct StructuredPaperIndexEntry: Decodable {
     var id: String
     var file: String
+}
+
+// MARK: - 题图 SVG 矢量绘制（PDF 用，2026-12-12 图示缺陷修复）
+// 支持补图引擎产出的 SVG 子集: line/circle/ellipse/rect/polyline/polygon/
+// path(M L H V C Q Z)/text, 属性 stroke/fill/stroke-width/stroke-dasharray/
+// font-size/text-anchor。未知元素跳过, 不中断 PDF 生成。
+enum SVGFigureDrawer {
+    static func aspect(_ svg: String) -> CGFloat {
+        guard let r = svg.range(of: "viewBox=\"") else { return 360.0 / 260.0 }
+        let rest = svg[r.upperBound...]
+        guard let e = rest.firstIndex(of: "\"") else { return 360.0 / 260.0 }
+        let p = rest[..<e].split(separator: " ").compactMap { Double($0) }
+        guard p.count == 4, p[2] > 0, p[3] > 0 else { return 360.0 / 260.0 }
+        return CGFloat(p[2] / p[3])
+    }
+
+    private static func attrs(_ tag: String) -> [String: String] {
+        var out: [String: String] = [:]
+        let pattern = "([\\w-]+)=\"([^\"]*)\""
+        guard let re = try? NSRegularExpression(pattern: pattern) else { return out }
+        let ns = tag as NSString
+        for m in re.matches(in: tag, range: NSRange(location: 0, length: ns.length)) {
+            out[ns.substring(with: m.range(at: 1))] = ns.substring(with: m.range(at: 2))
+        }
+        return out
+    }
+
+    private static func color(_ s: String?) -> UIColor? {
+        guard let s, s != "none", !s.isEmpty else { return nil }
+        let named: [String: UIColor] = ["black": .black, "white": .white, "red": .red,
+                                        "blue": .blue, "gray": .gray, "grey": .gray]
+        if let c = named[s.lowercased()] { return c }
+        if s.hasPrefix("#"), s.count == 7, let v = UInt64(s.dropFirst(), radix: 16) {
+            return UIColor(red: CGFloat((v >> 16) & 0xff) / 255,
+                           green: CGFloat((v >> 8) & 0xff) / 255,
+                           blue: CGFloat(v & 0xff) / 255, alpha: 1)
+        }
+        if s.hasPrefix("#"), s.count == 4 {
+            let h = Array(s.dropFirst())
+            if let r = UInt64(String(repeating: h[0], count: 2), radix: 16),
+               let g = UInt64(String(repeating: h[1], count: 2), radix: 16),
+               let b = UInt64(String(repeating: h[2], count: 2), radix: 16) {
+                return UIColor(red: CGFloat(r) / 255, green: CGFloat(g) / 255,
+                               blue: CGFloat(b) / 255, alpha: 1)
+            }
+        }
+        return .black
+    }
+
+    /// 在 rect 内等比绘制 SVG（白底）。
+    static func draw(_ svg: String, in rect: CGRect, ctx: CGContext) {
+        let vb: [Double] = {
+            guard let r = svg.range(of: "viewBox=\"") else { return [0, 0, 360, 260] }
+            let rest = svg[r.upperBound...]
+            guard let e = rest.firstIndex(of: "\"") else { return [0, 0, 360, 260] }
+            let p = rest[..<e].split(separator: " ").compactMap { Double($0) }
+            return p.count == 4 ? p : [0, 0, 360, 260]
+        }()
+        let scale = min(rect.width / CGFloat(vb[2]), rect.height / CGFloat(vb[3]))
+        ctx.saveGState()
+        UIColor.white.setFill()
+        ctx.fill(rect)
+        ctx.translateBy(x: rect.minX - CGFloat(vb[0]) * scale,
+                        y: rect.minY - CGFloat(vb[1]) * scale)
+        ctx.scaleBy(x: scale, y: scale)
+        ctx.setLineCap(.round)
+        ctx.setLineJoin(.round)
+
+        func num(_ a: [String: String], _ k: String, _ d: Double = 0) -> CGFloat {
+            CGFloat(Double(a[k] ?? "") ?? d)
+        }
+        func style(_ a: [String: String], defaultFill: Bool) {
+            ctx.setLineWidth(CGFloat(Double(a["stroke-width"] ?? "") ?? 1.5))
+            if let dash = a["stroke-dasharray"] {
+                let parts = dash.split(whereSeparator: { $0 == "," || $0 == " " })
+                    .compactMap { Double($0) }.map { CGFloat($0) }
+                ctx.setLineDash(phase: 0, lengths: parts)
+            } else {
+                ctx.setLineDash(phase: 0, lengths: [])
+            }
+            _ = defaultFill
+        }
+        func paint(_ a: [String: String], defaultFill: Bool = false) {
+            let fill = color(a["fill"]) ?? (defaultFill ? .black : nil)
+            let stroke = color(a["stroke"]) ?? (a["stroke"] == "none" ? nil : .black)
+            if let fill, let stroke {
+                ctx.setFillColor(fill.cgColor); ctx.setStrokeColor(stroke.cgColor)
+                ctx.drawPath(using: .fillStroke)
+            } else if let fill {
+                ctx.setFillColor(fill.cgColor); ctx.fillPath()
+            } else if let stroke {
+                ctx.setStrokeColor(stroke.cgColor); ctx.strokePath()
+            } else {
+                ctx.beginPath()
+            }
+        }
+        func points(_ s: String) -> [CGPoint] {
+            let nums = s.split(whereSeparator: { $0 == "," || $0 == " " })
+                .compactMap { Double($0) }
+            return stride(from: 0, to: nums.count - 1, by: 2)
+                .map { CGPoint(x: nums[$0], y: nums[$0 + 1]) }
+        }
+
+        let tagPattern = "<(line|circle|ellipse|rect|polyline|polygon|path|text)\\b([^>]*?)(/>|>([^<]*)</\\1>)"
+        guard let re = try? NSRegularExpression(pattern: tagPattern) else {
+            ctx.restoreGState(); return
+        }
+        let ns = svg as NSString
+        for m in re.matches(in: svg, range: NSRange(location: 0, length: ns.length)) {
+            let name = ns.substring(with: m.range(at: 1))
+            let a = attrs(ns.substring(with: m.range(at: 2)))
+            style(a, defaultFill: false)
+            switch name {
+            case "line":
+                ctx.beginPath()
+                ctx.move(to: CGPoint(x: num(a, "x1"), y: num(a, "y1")))
+                ctx.addLine(to: CGPoint(x: num(a, "x2"), y: num(a, "y2")))
+                paint(a)
+            case "circle":
+                let r = num(a, "r")
+                ctx.beginPath()
+                ctx.addEllipse(in: CGRect(x: num(a, "cx") - r, y: num(a, "cy") - r,
+                                          width: r * 2, height: r * 2))
+                paint(a)
+            case "ellipse":
+                ctx.beginPath()
+                ctx.addEllipse(in: CGRect(x: num(a, "cx") - num(a, "rx"),
+                                          y: num(a, "cy") - num(a, "ry"),
+                                          width: num(a, "rx") * 2, height: num(a, "ry") * 2))
+                paint(a)
+            case "rect":
+                ctx.beginPath()
+                ctx.addRect(CGRect(x: num(a, "x"), y: num(a, "y"),
+                                   width: num(a, "width"), height: num(a, "height")))
+                paint(a)
+            case "polyline", "polygon":
+                let pts = points(a["points"] ?? "")
+                guard let first = pts.first else { continue }
+                ctx.beginPath(); ctx.move(to: first)
+                pts.dropFirst().forEach { ctx.addLine(to: $0) }
+                if name == "polygon" { ctx.closePath() }
+                paint(a)
+            case "path":
+                ctx.beginPath()
+                var cur = CGPoint.zero
+                var start = CGPoint.zero
+                let tokens = (a["d"] ?? "").replacingOccurrences(
+                    of: "([MLHVCQZmlhvcqz])", with: " $1 ", options: .regularExpression)
+                    .split(whereSeparator: { $0 == "," || $0 == " " }).map(String.init)
+                var i = 0
+                func nextNum() -> CGFloat {
+                    defer { i += 1 }
+                    return CGFloat(Double(i < tokens.count ? tokens[i] : "0") ?? 0)
+                }
+                while i < tokens.count {
+                    let t = tokens[i]; i += 1
+                    switch t {
+                    case "M":
+                        cur = CGPoint(x: nextNum(), y: nextNum()); start = cur
+                        ctx.move(to: cur)
+                        while i < tokens.count, Double(tokens[i]) != nil {
+                            cur = CGPoint(x: nextNum(), y: nextNum()); ctx.addLine(to: cur)
+                        }
+                    case "L":
+                        while i < tokens.count, Double(tokens[i]) != nil {
+                            cur = CGPoint(x: nextNum(), y: nextNum()); ctx.addLine(to: cur)
+                        }
+                    case "H":
+                        while i < tokens.count, Double(tokens[i]) != nil {
+                            cur.x = nextNum(); ctx.addLine(to: cur)
+                        }
+                    case "V":
+                        while i < tokens.count, Double(tokens[i]) != nil {
+                            cur.y = nextNum(); ctx.addLine(to: cur)
+                        }
+                    case "C":
+                        while i < tokens.count, Double(tokens[i]) != nil {
+                            let c1 = CGPoint(x: nextNum(), y: nextNum())
+                            let c2 = CGPoint(x: nextNum(), y: nextNum())
+                            cur = CGPoint(x: nextNum(), y: nextNum())
+                            ctx.addCurve(to: cur, control1: c1, control2: c2)
+                        }
+                    case "Q":
+                        while i < tokens.count, Double(tokens[i]) != nil {
+                            let c = CGPoint(x: nextNum(), y: nextNum())
+                            cur = CGPoint(x: nextNum(), y: nextNum())
+                            ctx.addQuadCurve(to: cur, control: c)
+                        }
+                    case "Z", "z":
+                        ctx.closePath(); cur = start
+                    default:
+                        break
+                    }
+                }
+                paint(a)
+            case "text":
+                let content = m.range(at: 4).location != NSNotFound
+                    ? ns.substring(with: m.range(at: 4)) : ""
+                guard !content.isEmpty else { continue }
+                let size = CGFloat(Double(a["font-size"] ?? "") ?? 13)
+                let font = UIFont.systemFont(ofSize: size)
+                let attrs: [NSAttributedString.Key: Any] = [
+                    .font: font,
+                    .foregroundColor: color(a["fill"]) ?? .black,
+                ]
+                let w = (content as NSString).size(withAttributes: attrs).width
+                var x = num(a, "x")
+                if a["text-anchor"] == "middle" { x -= w / 2 }
+                if a["text-anchor"] == "end" { x -= w }
+                (content as NSString).draw(
+                    at: CGPoint(x: x, y: num(a, "y") - size), withAttributes: attrs)
+            default:
+                break
+            }
+        }
+        ctx.restoreGState()
+    }
 }

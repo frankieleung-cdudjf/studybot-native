@@ -41,6 +41,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import com.tifen.review.data.DoableQuestion
 import com.tifen.review.ui.LatexText
+import com.tifen.review.ui.screens.FigureSvgView
 
 @Composable
 fun LoadingView(text: String = "加载中…") {
@@ -120,6 +121,11 @@ fun QuestionCard(
             }
             // v9.1：题干/解析可能含 $...$ 行内公式，转 Unicode 后再显示
             LatexText(q.stem, style = MaterialTheme.typography.bodyLarge)
+            // 题图真渲染（2026-12-12 修复：图依赖题此前无图）
+            if (q.figure.isNotBlank()) {
+                Spacer(Modifier.height(8.dp))
+                FigureSvgView(q.figure)
+            }
             Spacer(Modifier.height(8.dp))
 
             if (q.isChoice) {

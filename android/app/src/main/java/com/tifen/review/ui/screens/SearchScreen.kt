@@ -319,6 +319,9 @@ fun ExamScreen(paperId: String) {
                         Column(Modifier.padding(14.dp)) {
                             Text("${q.no}. （${q.type} · ${q.score} 分${if (q.elective) " · 选考" else ""}）", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
                             LatexText(q.stem, style = MaterialTheme.typography.bodyLarge)
+                            if (q.figure.isNotBlank()) {
+                                FigureSvgView(q.figure)
+                            }
                             if (q.options.isNotEmpty()) {
                                 q.options.forEach { opt ->
                                     val letter = opt.trim().firstOrNull()?.toString() ?: ""

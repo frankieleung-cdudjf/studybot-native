@@ -467,14 +467,14 @@ private extension String {
 struct FigureSVGView: View {
     var svg: String
 
-    /// viewBox 高（SVG 一律 320 宽）；解析失败默认 180
-    private var svgHeight: CGFloat {
-        guard let start = svg.range(of: "viewBox=\"") else { return 180 }
+    /// viewBox 宽高比（题图 360 宽、考点图 320 宽均可）；解析失败默认 320/180
+    private var svgAspect: CGFloat {
+        guard let start = svg.range(of: "viewBox=\"") else { return 320 / 180 }
         let rest = svg[start.upperBound...]
-        guard let end = rest.firstIndex(of: "\"") else { return 180 }
+        guard let end = rest.firstIndex(of: "\"") else { return 320 / 180 }
         let parts = rest[..<end].split(separator: " ").compactMap { Double($0) }
-        guard parts.count == 4, parts[3] > 0 else { return 180 }
-        return CGFloat(parts[3])
+        guard parts.count == 4, parts[2] > 0, parts[3] > 0 else { return 320 / 180 }
+        return CGFloat(parts[2] / parts[3])
     }
 
     private static func html(for svg: String) -> String {
@@ -484,7 +484,7 @@ struct FigureSVGView: View {
     var body: some View {
         SVGWebView(html: Self.html(for: svg))
             .frame(maxWidth: .infinity)
-            .aspectRatio(320 / svgHeight, contentMode: .fit)
+            .aspectRatio(svgAspect, contentMode: .fit)
             .background(Color.white)
             .accessibilityLabel("形象图示")
     }

@@ -125,6 +125,16 @@ object PdfExport {
             // 试题部分：只含题干与选项，答案解析在后面分区，避免做题时瞥见答案。
             questions.forEachIndexed { idx, q ->
                 drawWrapped("${idx + 1}. （${q.type}）${Latex.renderMixed(q.stem)}", 0f, paint, 20f)
+                // 题图矢量绘制（2026-12-12 修复：PDF 此前无图）
+                if (q.figure.isNotBlank()) {
+                    val figW = minOf(pageWidth - margin * 2, 420f)
+                    val figH = figW / SvgFigureDrawer.aspect(q.figure)
+                    if (y + figH > pageHeight - 56) newPage()
+                    SvgFigureDrawer.draw(
+                        canvas, q.figure,
+                        margin + (pageWidth - margin * 2 - figW) / 2f, y, figW, figH)
+                    y += figH + 8f
+                }
                 q.options.forEach { opt ->
                     drawWrapped(Latex.renderMixed(opt), 16f, paint, 20f)
                 }
@@ -210,5 +220,182 @@ object PdfExport {
         } catch (e: Exception) {
             null
         }
+    }
+}
+
+/**
+ * 题图 SVG 矢量绘制（PDF 用，2026-12-12 图示缺陷修复）。
+ * 支持补图引擎产出的 SVG 子集: line/circle/ellipse/rect/polyline/polygon/
+ * path(M L H V C Q Z)/text。未知元素跳过，不中断 PDF 生成。
+ */
+object SvgFigureDrawer {
+    fun aspect(svg: String): Float {
+        val m = Regex("""viewBox="([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+)"""").find(svg)
+            ?: return 360f / 260f
+        val w = m.groupValues[3].toFloatOrNull()?.takeIf { it > 0 } ?: return 360f / 260f
+        val h = m.groupValues[4].toFloatOrNull()?.takeIf { it > 0 } ?: return 360f / 260f
+        return w / h
+    }
+
+    private fun parseColor(s: String?): Int? {
+        if (s.isNullOrBlank() || s == "none") return null
+        return when (s.lowercase()) {
+            "black" -> android.graphics.Color.BLACK
+            "white" -> android.graphics.Color.WHITE
+            "red" -> android.graphics.Color.RED
+            "blue" -> android.graphics.Color.BLUE
+            "gray", "grey" -> android.graphics.Color.GRAY
+            else -> try {
+                android.graphics.Color.parseColor(s)
+            } catch (e: Exception) {
+                android.graphics.Color.BLACK
+            }
+        }
+    }
+
+    fun draw(canvas: Canvas, svg: String, left: Float, top: Float, width: Float, height: Float) {
+        val vb = Regex("""viewBox="([\d.]+) ([\d.]+) ([\d.]+) ([\d.]+)"""").find(svg)
+        val minX = vb?.groupValues?.get(1)?.toFloatOrNull() ?: 0f
+        val minY = vb?.groupValues?.get(2)?.toFloatOrNull() ?: 0f
+        val vbW = vb?.groupValues?.get(3)?.toFloatOrNull()?.takeIf { it > 0 } ?: 360f
+        val vbH = vb?.groupValues?.get(4)?.toFloatOrNull()?.takeIf { it > 0 } ?: 260f
+        val scale = minOf(width / vbW, height / vbH)
+        canvas.save()
+        val bg = Paint().apply { color = android.graphics.Color.WHITE }
+        canvas.drawRect(left, top, left + width, top + height, bg)
+        canvas.translate(left - minX * scale, top - minY * scale)
+        canvas.scale(scale, scale)
+
+        val tagRe = Regex("""<(line|circle|ellipse|rect|polyline|polygon|path|text)\b([^>]*?)(/>|>([^<]*)</\1>)""")
+        val attrRe = Regex("""([\w-]+)="([^"]*)"""")
+        for (m in tagRe.findAll(svg)) {
+            val name = m.groupValues[1]
+            val a = attrRe.findAll(m.groupValues[2])
+                .associate { it.groupValues[1] to it.groupValues[2] }
+            fun num(k: String, d: Float = 0f) = a[k]?.toFloatOrNull() ?: d
+            val strokeColor = if (a["stroke"] == "none") null
+                else parseColor(a["stroke"]) ?: android.graphics.Color.BLACK
+            val fillColor = parseColor(a["fill"])
+            fun paint(fill: Boolean): Paint? {
+                val c = if (fill) fillColor else strokeColor
+                return c?.let {
+                    Paint().apply {
+                        color = it
+                        style = if (fill) Paint.Style.FILL else Paint.Style.STROKE
+                        strokeWidth = a["stroke-width"]?.toFloatOrNull() ?: 1.5f
+                        isAntiAlias = true
+                        strokeCap = Paint.Cap.ROUND
+                        strokeJoin = Paint.Join.ROUND
+                        a["stroke-dasharray"]?.let { dash ->
+                            val parts = dash.split(',', ' ')
+                                .mapNotNull { p -> p.toFloatOrNull() }.toFloatArray()
+                            if (parts.isNotEmpty()) {
+                                pathEffect = android.graphics.DashPathEffect(parts, 0f)
+                            }
+                        }
+                    }
+                }
+            }
+            fun drawPath(path: android.graphics.Path) {
+                paint(true)?.let { canvas.drawPath(path, it) }
+                paint(false)?.let { canvas.drawPath(path, it) }
+            }
+            when (name) {
+                "line" -> paint(false)?.let {
+                    canvas.drawLine(num("x1"), num("y1"), num("x2"), num("y2"), it)
+                }
+                "circle" -> {
+                    paint(true)?.let { canvas.drawCircle(num("cx"), num("cy"), num("r"), it) }
+                    paint(false)?.let { canvas.drawCircle(num("cx"), num("cy"), num("r"), it) }
+                }
+                "ellipse" -> {
+                    val rect = android.graphics.RectF(
+                        num("cx") - num("rx"), num("cy") - num("ry"),
+                        num("cx") + num("rx"), num("cy") + num("ry"))
+                    paint(true)?.let { canvas.drawOval(rect, it) }
+                    paint(false)?.let { canvas.drawOval(rect, it) }
+                }
+                "rect" -> {
+                    val rect = android.graphics.RectF(
+                        num("x"), num("y"), num("x") + num("width"), num("y") + num("height"))
+                    paint(true)?.let { canvas.drawRect(rect, it) }
+                    paint(false)?.let { canvas.drawRect(rect, it) }
+                }
+                "polyline", "polygon" -> {
+                    val nums = (a["points"] ?: "").split(',', ' ')
+                        .mapNotNull { it.toFloatOrNull() }
+                    if (nums.size >= 4) {
+                        val path = android.graphics.Path()
+                        path.moveTo(nums[0], nums[1])
+                        var i = 2
+                        while (i + 1 < nums.size) {
+                            path.lineTo(nums[i], nums[i + 1]); i += 2
+                        }
+                        if (name == "polygon") path.close()
+                        drawPath(path)
+                    }
+                }
+                "path" -> {
+                    val tokens = (a["d"] ?: "")
+                        .replace(Regex("([MLHVCQZmlhvcqz])"), " $1 ")
+                        .split(',', ' ').filter { it.isNotBlank() }
+                    val path = android.graphics.Path()
+                    var i = 0
+                    var curX = 0f; var curY = 0f
+                    fun nextNum(): Float =
+                        if (i < tokens.size) tokens[i++].toFloatOrNull() ?: 0f else 0f
+                    fun hasNum() = i < tokens.size && tokens[i].toFloatOrNull() != null
+                    while (i < tokens.size) {
+                        when (tokens[i++]) {
+                            "M" -> {
+                                curX = nextNum(); curY = nextNum(); path.moveTo(curX, curY)
+                                while (hasNum()) {
+                                    curX = nextNum(); curY = nextNum(); path.lineTo(curX, curY)
+                                }
+                            }
+                            "L" -> while (hasNum()) {
+                                curX = nextNum(); curY = nextNum(); path.lineTo(curX, curY)
+                            }
+                            "H" -> while (hasNum()) {
+                                curX = nextNum(); path.lineTo(curX, curY)
+                            }
+                            "V" -> while (hasNum()) {
+                                curY = nextNum(); path.lineTo(curX, curY)
+                            }
+                            "C" -> while (hasNum()) {
+                                val c1x = nextNum(); val c1y = nextNum()
+                                val c2x = nextNum(); val c2y = nextNum()
+                                curX = nextNum(); curY = nextNum()
+                                path.cubicTo(c1x, c1y, c2x, c2y, curX, curY)
+                            }
+                            "Q" -> while (hasNum()) {
+                                val cx = nextNum(); val cy = nextNum()
+                                curX = nextNum(); curY = nextNum()
+                                path.quadTo(cx, cy, curX, curY)
+                            }
+                            "Z", "z" -> path.close()
+                        }
+                    }
+                    drawPath(path)
+                }
+                "text" -> {
+                    val content = m.groupValues[4]
+                    if (content.isNotBlank()) {
+                        val p = Paint().apply {
+                            color = parseColor(a["fill"]) ?: android.graphics.Color.BLACK
+                            textSize = a["font-size"]?.toFloatOrNull() ?: 13f
+                            isAntiAlias = true
+                            textAlign = when (a["text-anchor"]) {
+                                "middle" -> Paint.Align.CENTER
+                                "end" -> Paint.Align.RIGHT
+                                else -> Paint.Align.LEFT
+                            }
+                        }
+                        canvas.drawText(content, num("x"), num("y"), p)
+                    }
+                }
+            }
+        }
+        canvas.restore()
     }
 }

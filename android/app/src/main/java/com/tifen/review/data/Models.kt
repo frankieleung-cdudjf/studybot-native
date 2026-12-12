@@ -185,7 +185,9 @@ data class StructuredQuestion(
     val tags: List<String> = emptyList(),
     // v9.50 多考点标签: review-catalog 二级考点原文名 (旧数据缺字段走默认值, 向后兼容)
     val checkpointTags: List<String> = emptyList(),
-    val source: String = ""
+    val source: String = "",
+    // 题图 SVG（图依赖题必备，2026-12-12 致命缺陷修复；旧数据缺字段走默认值）
+    val figure: String = ""
 )
 
 @Serializable
@@ -258,7 +260,8 @@ data class BankQuestion(
     val options: List<String> = emptyList(),
     val answer: String = "",
     val analysis: String = "",
-    val source: String = ""
+    val source: String = "",
+    val figure: String = ""
 )
 
 // ---------- 通用做题模型（向量库 + 结构化真题统一） ----------
@@ -274,7 +277,9 @@ data class DoableQuestion(
     val source: String,
     // v9.50: 考点匹配标签 (tags + checkpointTags), 旧构造默认空
     val tags: List<String> = emptyList(),
-    val checkpointTags: List<String> = emptyList()
+    val checkpointTags: List<String> = emptyList(),
+    // 题图 SVG，作答/演练/匹配页真渲染，PDF 矢量绘制
+    val figure: String = ""
 ) {
     val isChoice: Boolean get() = options.isNotEmpty()
     /** 客观题才可自动判分：有选项且答案为单个字母/简短标识。 */
@@ -283,11 +288,11 @@ data class DoableQuestion(
 
 fun BankQuestion.toDoable(index: Int): DoableQuestion = DoableQuestion(
     id = id, no = index + 1, type = type, stem = stem, options = options,
-    answer = answer, analysis = analysis, score = 0.0, source = source
+    answer = answer, analysis = analysis, score = 0.0, source = source, figure = figure
 )
 
 fun StructuredQuestion.toDoable(): DoableQuestion = DoableQuestion(
     id = id, no = no, type = type, stem = stem, options = options,
     answer = answer, analysis = analysis, score = score, source = source,
-    tags = tags, checkpointTags = checkpointTags
+    tags = tags, checkpointTags = checkpointTags, figure = figure
 )
