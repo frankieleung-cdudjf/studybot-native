@@ -230,11 +230,6 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                     }
                 }
             }
-            if (visibleCount < displayResults.size) item {
-                TextButton(onClick = { visibleCount += 100 }, modifier = Modifier.fillMaxWidth().height(48.dp)) {
-                    Text("加载更多（还剩 ${displayResults.size - visibleCount} 题）")
-                }
-            }
             item { Spacer(Modifier.height(24.dp)) }
         }
     }
@@ -819,6 +814,11 @@ private fun MatchingTab() {
                             )
                         }
                     }
+                }
+            }
+            if (visibleCount < displayResults.size) item {
+                TextButton(onClick = { visibleCount += 100 }, modifier = Modifier.fillMaxWidth().height(48.dp)) {
+                    Text("加载更多（还剩 ${displayResults.size - visibleCount} 题）")
                 }
             }
             item { Spacer(Modifier.height(24.dp)) }
