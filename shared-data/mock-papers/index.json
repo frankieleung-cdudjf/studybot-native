@@ -1,5 +1,5 @@
 {
- "batch": "v9.86工作包合入（2026-12-13，Victoria明确同意）新增18套/110题（数学35、物理48、生物11、化学16；终查重剔除0题，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计860套、结构化853套/11979题，距25000差13021道。三镜像已同步。语文/地理零新增。",
+ "batch": "抖音第六批OCR入库（2026-12-13）新增4套/70题（数学19、化学14、生物22、物理15；截图PDF内嵌原图提取逐题转录，双验闸门：独立复算+原答案对照，缺页/不一致/题面矛盾跳过明示，无答案自制参考答案，图依赖题带SVG图示）；逐题多标签。累计864套、结构化857套/12049题，距25000差12951道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -26478,24 +26478,148 @@
    "title": "化学选必一第二章 单元检测卷摘录",
    "totalScore": 15,
    "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "吉林市高二上期中数学试卷（抖音图片套卷9张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dy6-math-jilin",
+   "note": "抖音公开帖OCR入库第六批（试题5页+手写压轴解析4页，19题独立复算与手写解析一致）；19题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "吉林市高二上期中数学试卷（抖音图片套卷9张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "吉林",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-dy6-math-jilin.json",
+   "subject": "数学",
+   "title": "吉林市高二上期中数学试卷",
+   "totalScore": 150,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "厦门质检高二下期末化学试卷（抖音图片套卷8张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dy6-chem-xiamen",
+   "note": "抖音公开帖OCR入库第六批（8页齐，无印刷答案自制参考答案复算）；14题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "厦门质检高二下期末化学试卷（抖音图片套卷8张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "福建",
+   "questionCount": 14,
+   "structure": {
+    "objective": 10,
+    "subjective": 4
+   },
+   "structuredFile": "mock-dy6-chem-xiamen.json",
+   "subject": "化学",
+   "title": "厦门质检高二下期末化学试卷",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "郑州市高二上期末生物试卷（抖音图片套卷13张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dy6-bio-zhengzhou",
+   "note": "抖音公开帖OCR入库第六批（试题缺第2/9页，Q2-5/25/26缺页跳过、Q10双解跳过明示，独立作答与参考答案双验一致）；22题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "郑州市高二上期末生物试卷（抖音图片套卷13张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "河南",
+   "questionCount": 22,
+   "structure": {
+    "objective": 19,
+    "subjective": 3
+   },
+   "structuredFile": "mock-dy6-bio-zhengzhou.json",
+   "subject": "生物",
+   "title": "郑州市高二上期末生物试卷",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "高二下物理期中模拟卷（选必二）（抖音图片套卷13张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dy6-phys-xuanbi2",
+   "note": "抖音公开帖OCR入库第六批（第16题题干与答案不对应跳过明示，其余独立复算与答案双验一致）；15题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "高二下物理期中模拟卷（选必二）（抖音图片套卷13张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 15,
+   "structure": {
+    "objective": 11,
+    "subjective": 4
+   },
+   "structuredFile": "mock-dy6-phys-xuanbi2.json",
+   "subject": "物理",
+   "title": "高二下物理期中模拟卷（选必二）",
+   "totalScore": 100,
+   "year": 2025
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 169,
-   "structured": 2077
+   "papers": 170,
+   "structured": 2091
   },
   "数学": {
-   "papers": 182,
-   "structured": 2277
+   "papers": 183,
+   "structured": 2296
   },
   "物理": {
-   "papers": 132,
-   "structured": 1501
+   "papers": 133,
+   "structured": 1516
   },
   "生物": {
-   "papers": 159,
-   "structured": 2039
+   "papers": 160,
+   "structured": 2061
   },
   "英语": {
    "papers": 218,
@@ -26506,10 +26630,10 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 860,
-  "searchIndexEntries": 677,
-  "structuredPapers": 853,
-  "structuredQuestions": 11979
+  "papers": 864,
+  "searchIndexEntries": 681,
+  "structuredPapers": 857,
+  "structuredQuestions": 12049
  },
  "updatedAt": "2026-12-13",
  "version": 92
