@@ -5012,9 +5012,15 @@ struct True3DReadoutView: View {
         case "lens3d":
             switch model.data.shape ?? "concave" {
             case "lens":
-                let (v, m) = True3D.convexImage(f: p("f", 10), u: p("u", 30))
-                return ["像距 v = \(String(format: "%.1f", v))cm（实像）　放大率 m = \(String(format: "%.2f", m))",
-                        "u > 2f 成倒立缩小实像，f < u < 2f 成倒立放大实像"]
+                let f = p("f", 10), u = p("u", 30)
+                let (v, m) = True3D.convexImage(f: f, u: u)
+                if u == f {
+                    return ["u = f：不成像（像在无穷远）　放大率 m = —",
+                            "物在焦点上，出射光为平行光；u > f 成实像，u < f 成虚像"]
+                }
+                let kind = u > f ? "实像" : "虚像，物同侧"
+                return ["像距 \(u > f ? "v" : "|v|") = \(String(format: "%.1f", abs(v)))cm（\(kind)）　放大率 m = \(String(format: "%.2f", m))",
+                        "u > 2f 成倒立缩小实像，f < u < 2f 成倒立放大实像，u < f 成正立放大虚像"]
             case "reflection":
                 return ["反射角 = 入射角 = \(String(format: "%.0f", p("theta", 45)))°",
                         "物像关于镜面对称，像为虚像"]

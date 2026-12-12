@@ -4360,11 +4360,21 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
                 )
             }
             "lens" -> {
-                val img = True3DMath.convexImage(p("f", 10.0), p("u", 30.0))
-                listOf(
-                    "像距 v = ${f1(img.v)}cm　放大率 m = ${f2(img.m)}（u = ${f0(p("u", 30.0))}cm，f = ${f0(p("f", 10.0))}cm）",
-                    "1/f = 1/u + 1/v；u > 2f 时成倒立缩小实像"
-                )
+                val f = p("f", 10.0); val u = p("u", 30.0)
+                val img = True3DMath.convexImage(f, u)
+                if (u == f) {
+                    listOf(
+                        "u = f：不成像（像在无穷远）　放大率 m = —（u = ${f0(u)}cm，f = ${f0(f)}cm）",
+                        "物在焦点上，出射光为平行光；u > f 成实像，u < f 成虚像"
+                    )
+                } else {
+                    val kind = if (u > f) "实像" else "虚像，物同侧"
+                    val vLabel = if (u > f) "v" else "|v|"
+                    listOf(
+                        "像距 $vLabel = ${f1(kotlin.math.abs(img.v))}cm（$kind）　放大率 m = ${f2(img.m)}（u = ${f0(u)}cm，f = ${f0(f)}cm）",
+                        "1/f = 1/u + 1/v；u > 2f 成倒立缩小实像，f < u < 2f 成倒立放大实像，u < f 成正立放大虚像"
+                    )
+                }
             }
             "reflection" -> listOf(
                 "入射角 = 反射角 = ${f0(p("theta", 45.0))}°",
