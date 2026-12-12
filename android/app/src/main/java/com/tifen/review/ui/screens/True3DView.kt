@@ -766,7 +766,7 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     private var uMvp = 0
     private var uColor = 0
     private var aPos = 0
-    private var playT = 0f
+    // v9.87 复核发现2：playT 死字段已删（播放统一由 progress 单数据源驱动）
     private var lastModelId: String? = null
     private var lastTime = System.nanoTime()
     private val proj = FloatArray(16)

@@ -962,6 +962,8 @@ struct True3DSceneView: UIViewRepresentable {
         func dot(_ x: Double, _ y: Double, _ z: Double, _ r: CGFloat,
                  _ c: UIColor, alpha: CGFloat = 1) {
             let d = sphereNode(r: r, color: c, alpha: alpha)
+            // v9.87 复核发现1：overlay 粒子须标 fx，纯模型开关才能一并隐藏
+            d.name = "fx"
             d.position = SCNVector3(Float(x), Float(y), Float(z)); g.addChildNode(d)
         }
         func lbl(_ text: String, _ x: Double, _ y: Double, _ z: Double = 0) {
@@ -982,6 +984,7 @@ struct True3DSceneView: UIViewRepresentable {
             let sedH = CGFloat(0.04 + t * 0.34)
             let sed = cylinderNode(r: 1.02, h: sedH,
                                    color: UIColor(red: 0.95, green: 0.62, blue: 0.2, alpha: 1), alpha: 0.9)
+            sed.name = "fx"  // v9.87 复核发现1：沉淀层同标 fx
             sed.position = SCNVector3(0, sedH / 2 + 0.02, 0); g.addChildNode(sed)
             for i in 0..<6 {
                 let a = Double(i) * 1.7

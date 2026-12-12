@@ -1,5 +1,5 @@
 {
- "batch": "抖音第七批OCR入库（2026-12-13）新增5套/75题（数学35、物理30、化学10；截图PDF内嵌原图提取逐题转录，双验闸门：独立复算+原答案对照，缺页/不一致/题面矛盾跳过明示，无答案自制参考答案，图依赖题带SVG图示）；逐题多标签。累计884套、结构化877套/12393题，距25000差12607道。三镜像已同步。语文/地理零新增。",
+ "batch": "v9.87工作包合入（2026-12-13，Victoria blanket授权同意）新增18套/88题（数学31、物理34、生物9、化学14；终查重剔除1题，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计902套、结构化895套/12481题，距25000差12519道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -27222,24 +27222,582 @@
    "title": "高二年级化学期末监测",
    "totalScore": 100,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学选必三第三章 独立性检验摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91593997.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 60,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v987-math-independence",
+   "note": "v9.87工作包合入（双验闸门，终查重后入库5题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学选必三第三章 独立性检验摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91593997.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 5,
+   "structure": {
+    "objective": 0,
+    "subjective": 5
+   },
+   "structuredFile": "mock-v987-math-independence.json",
+   "subject": "数学",
+   "title": "数学选必三第三章 独立性检验摘录",
+   "totalScore": 60,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学选必三第三章 回归与独立性检验综合摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91593997.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v987-math-regression-independence",
+   "note": "v9.87工作包合入（双验闸门，终查重后入库3题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学选必三第三章 回归与独立性检验综合摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91593997.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 3,
+   "structure": {
+    "objective": 0,
+    "subjective": 3
+   },
+   "structuredFile": "mock-v987-math-regression-independence.json",
+   "subject": "数学",
+   "title": "数学选必三第三章 回归与独立性检验综合摘录",
+   "totalScore": 36,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学选必三第三章 线性回归方程摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91593997.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 50,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v987-math-regression-linear",
+   "note": "v9.87工作包合入（双验闸门，终查重后入库4题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学选必三第三章 线性回归方程摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91593997.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 0,
+    "subjective": 4
+   },
+   "structuredFile": "mock-v987-math-regression-linear.json",
+   "subject": "数学",
+   "title": "数学选必三第三章 线性回归方程摘录",
+   "totalScore": 48,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学选必三第三章 残差与决定系数摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91593997.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 50,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v987-math-residual-r2",
+   "note": "v9.87工作包合入（双验闸门，终查重后入库4题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学选必三第三章 残差与决定系数摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91593997.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 0,
+    "subjective": 4
+   },
+   "structuredFile": "mock-v987-math-residual-r2.json",
+   "subject": "数学",
+   "title": "数学选必三第三章 残差与决定系数摘录",
+   "totalScore": 48,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修二第一章 平面向量基本定理与数量积摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.cnblogs.com/zhgmaths/p/15969516.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 35,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v987-math-vector-basis-dot",
+   "note": "v9.87工作包合入（双验闸门，终查重后入库8题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修二第一章 平面向量基本定理与数量积摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.cnblogs.com/zhgmaths/p/15969516.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 8,
+   "structure": {
+    "objective": 2,
+    "subjective": 6
+   },
+   "structuredFile": "mock-v987-math-vector-basis-dot.json",
+   "subject": "数学",
+   "title": "数学必修二第一章 平面向量基本定理与数量积摘录",
+   "totalScore": 40,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修二第一章 平面向量概念与坐标摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/73326.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 35,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v987-math-vector-doc985",
+   "note": "v9.87工作包合入（双验闸门，终查重后入库7题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修二第一章 平面向量概念与坐标摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/73326.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 7,
+   "structure": {
+    "objective": 3,
+    "subjective": 4
+   },
+   "structuredFile": "mock-v987-math-vector-doc985.json",
+   "subject": "数学",
+   "title": "数学必修二第一章 平面向量概念与坐标摘录",
+   "totalScore": 47,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理选必二第三章 交变电流的描述摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/73631.html。补选必二第三章",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v987-phys-acdesc",
+   "note": "v9.87工作包合入（双验闸门，终查重后入库3题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理选必二第三章 交变电流的描述摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/73631.html。补选必二第三章",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 3,
+   "structure": {
+    "objective": 2,
+    "subjective": 1
+   },
+   "structuredFile": "mock-v987-phys-acdesc.json",
+   "subject": "物理",
+   "title": "物理选必二第三章 交变电流的描述摘录",
+   "totalScore": 21,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理选必二第二章 电磁感应现象与楞次定律摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/89224.html。补选必二第二章",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v987-phys-lenz",
+   "note": "v9.87工作包合入（双验闸门，终查重后入库4题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理选必二第二章 电磁感应现象与楞次定律摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/89224.html。补选必二第二章",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 4,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v987-phys-lenz.json",
+   "subject": "物理",
+   "title": "物理选必二第二章 电磁感应现象与楞次定律摘录",
+   "totalScore": 21,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理选必二第一章 磁场对运动电荷的作用摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/115274.html。补选必二第一章",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v987-phys-lorentz",
+   "note": "v9.87工作包合入（双验闸门，终查重后入库3题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理选必二第一章 磁场对运动电荷的作用摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/115274.html。补选必二第一章",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 3,
+   "structure": {
+    "objective": 3,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v987-phys-lorentz.json",
+   "subject": "物理",
+   "title": "物理选必二第一章 磁场对运动电荷的作用摘录",
+   "totalScore": 17,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理选必三第一章 分子动理论的基本内容摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/73771.html。补选必三第一章",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v987-phys-molecular",
+   "note": "v9.87工作包合入（双验闸门，终查重后入库8题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理选必三第一章 分子动理论的基本内容摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/73771.html。补选必三第一章",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 8,
+   "structure": {
+    "objective": 7,
+    "subjective": 1
+   },
+   "structuredFile": "mock-v987-phys-molecular.json",
+   "subject": "物理",
+   "title": "物理选必三第一章 分子动理论的基本内容摘录",
+   "totalScore": 48,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理必修三第十章 电势能和电势摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/73687.html。补必修三第十章",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v987-phys-potential",
+   "note": "v9.87工作包合入（双验闸门，终查重后入库6题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理必修三第十章 电势能和电势摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/73687.html。补必修三第十章",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 6,
+   "structure": {
+    "objective": 4,
+    "subjective": 2
+   },
+   "structuredFile": "mock-v987-phys-potential.json",
+   "subject": "物理",
+   "title": "物理必修三第十章 电势能和电势摘录",
+   "totalScore": 40,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理选必三第三章 热力学第一定律与能量守恒摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/73780.html。补选必三第三章",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v987-phys-thermo1",
+   "note": "v9.87工作包合入（双验闸门，终查重后入库10题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理选必三第三章 热力学第一定律与能量守恒摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/73780.html。补选必三第三章",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 10,
+   "structure": {
+    "objective": 7,
+    "subjective": 3
+   },
+   "structuredFile": "mock-v987-phys-thermo1.json",
+   "subject": "物理",
+   "title": "物理选必三第三章 热力学第一定律与能量守恒摘录",
+   "totalScore": 68,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "生物必修一第四章 主动运输与胞吞胞吐摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/97003.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 20,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v987-bio-bx1ch4-active-doc985",
+   "note": "v9.87工作包合入（双验闸门，终查重后入库3题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "生物必修一第四章 主动运输与胞吞胞吐摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/97003.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 3,
+   "structure": {
+    "objective": 3,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v987-bio-bx1ch4-active-doc985.json",
+   "subject": "生物",
+   "title": "生物必修一第四章 主动运输与胞吞胞吐摘录",
+   "totalScore": 9,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "生物必修一第四章 细胞的物质输入和输出A卷摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/274422.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 10,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v987-bio-bx1ch4-osmosis-a-doc985",
+   "note": "v9.87工作包合入（双验闸门，终查重后入库1题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "生物必修一第四章 细胞的物质输入和输出A卷摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/274422.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 1,
+   "structure": {
+    "objective": 1,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v987-bio-bx1ch4-osmosis-a-doc985.json",
+   "subject": "生物",
+   "title": "生物必修一第四章 细胞的物质输入和输出A卷摘录",
+   "totalScore": 3,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "生物必修一第四章 被动运输摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/89886.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 25,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v987-bio-bx1ch4-passive-doc985",
+   "note": "v9.87工作包合入（双验闸门，终查重后入库5题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "生物必修一第四章 被动运输摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/89886.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 5,
+   "structure": {
+    "objective": 5,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v987-bio-bx1ch4-passive-doc985.json",
+   "subject": "生物",
+   "title": "生物必修一第四章 被动运输摘录",
+   "totalScore": 15,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "化学必修二第一章 甲烷与烷烃摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://ww.douhua.net/wendang/qitafanwen/572238.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 25,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v987-chem-bx2ch1-alkane-douhua",
+   "note": "v9.87工作包合入（双验闸门，终查重后入库7题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "化学必修二第一章 甲烷与烷烃摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://ww.douhua.net/wendang/qitafanwen/572238.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 7,
+   "structure": {
+    "objective": 7,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v987-chem-bx2ch1-alkane-douhua.json",
+   "subject": "化学",
+   "title": "化学必修二第一章 甲烷与烷烃摘录",
+   "totalScore": 21,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "化学必修二第一章 苯与芳香烃摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91616787.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 25,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v987-chem-bx2ch1-benzene-yeyu",
+   "note": "v9.87工作包合入（双验闸门，终查重后入库6题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "化学必修二第一章 苯与芳香烃摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91616787.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 6,
+   "structure": {
+    "objective": 6,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v987-chem-bx2ch1-benzene-yeyu.json",
+   "subject": "化学",
+   "title": "化学必修二第一章 苯与芳香烃摘录",
+   "totalScore": 18,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "化学必修二第一章 乙醇与乙酸摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91763739.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 30,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v987-chem-bx2ch1-ethanol-acetic-yeyu",
+   "note": "v9.87工作包合入（双验闸门，终查重后入库1题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "化学必修二第一章 乙醇与乙酸摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91763739.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 1,
+   "structure": {
+    "objective": 1,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v987-chem-bx2ch1-ethanol-acetic-yeyu.json",
+   "subject": "化学",
+   "title": "化学必修二第一章 乙醇与乙酸摘录",
+   "totalScore": 3,
+   "year": 2023
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 174,
-   "structured": 2173
+   "papers": 177,
+   "structured": 2187
   },
   "数学": {
-   "papers": 190,
-   "structured": 2426
+   "papers": 196,
+   "structured": 2457
   },
   "物理": {
-   "papers": 140,
-   "structured": 1625
+   "papers": 146,
+   "structured": 1659
   },
   "生物": {
-   "papers": 162,
-   "structured": 2084
+   "papers": 165,
+   "structured": 2093
   },
   "英语": {
    "papers": 218,
@@ -27250,11 +27808,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 884,
+  "papers": 902,
   "searchIndexEntries": 701,
-  "structuredPapers": 877,
-  "structuredQuestions": 12393
+  "structuredPapers": 895,
+  "structuredQuestions": 12481
  },
  "updatedAt": "2026-12-13",
- "version": 92
+ "version": 93
 }
