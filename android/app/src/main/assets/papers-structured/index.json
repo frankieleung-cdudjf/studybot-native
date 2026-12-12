@@ -3019,9 +3019,63 @@
       "subjective": 8,
       "totalScore": 100,
       "year": 2021
+    },
+    {
+      "answerNote": "2021年福建物理（75分钟，15题，满分100分：单选4×4＋多选4×6＋填空2×4＋实验6/6＋解答12/12/16）。选择题答案1.C 2.B 3.D 4.B 5.BD 6.BD 7.AD 8.BCD。本地学生卷/教师版正文中文缺字（字体未嵌入、渲染空白），题干、答案与解析据同一titleROC公开仓库LaTeX源码逐题转录，与封面选择题答案及DOC985公开预览交叉核对一致；Q2选项C源文件漏“氘”字，已据公开预览补为氘核；图题作文字描述，Q10/Q14/Q15图数据据原图核对。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2021-fujian-physics.json",
+      "id": "2021-fujian-physics",
+      "objective": 8,
+      "paperIndexIds": [
+        "2021-FJ-physics-paper",
+        "2021-FJ-physics-answer"
+      ],
+      "province": "福建",
+      "subject": "物理",
+      "subjective": 7,
+      "totalScore": 100,
+      "year": 2021
+    },
+    {
+      "answerNote": "2021年辽宁物理（75分钟，15题，满分100分：单选7×4＋多选3×6＋实验6/8＋解答11/10/19）。选择题答案1.D 2.C 3.A 4.C 5.B 6.D 7.A 8.AB 9.BC 10.CD。本地学生卷/教师版正文中文缺字（字体未嵌入、渲染空白），题干、答案与解析据同一titleROC公开仓库LaTeX源码逐题转录，与封面选择题答案及DOC985公开预览交叉核对一致；图题作文字描述，Q3/Q7/Q9/Q10/Q11图数据据原图核对。",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2021-liaoning-physics.json",
+      "id": "2021-liaoning-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2021-LN-physics-paper",
+        "2021-LN-physics-answer"
+      ],
+      "province": "辽宁",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2021
+    },
+    {
+      "answerNote": "2021年重庆物理（75分钟，16题，满分100分：单选7×4＋多选3×5＋实验6/9＋解答12/18＋选考Q15/Q16各12分二选一，计分和112、按二选一计100）。选择题答案1.D 2.B 3.A 4.C 5.D 6.B 7.C 8.AD 9.BC 10.ABC 15(1).D 16(1).C。本地学生卷/教师版正文中文缺字（字体未嵌入、渲染空白），题干、答案与解析据同一titleROC公开仓库LaTeX源码逐题转录，与封面选择题答案及DOC985公开预览交叉核对一致；Q10选项B、Q12(3)最大功率、Q14(3)速度解集源文件附编者校注，已按其推导入库并在解析注明；图题作文字描述。",
+      "bundled": true,
+      "count": 16,
+      "duration": 75,
+      "file": "2021-chongqing-physics.json",
+      "id": "2021-chongqing-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2021-CQ-physics-paper",
+        "2021-CQ-physics-answer"
+      ],
+      "province": "重庆",
+      "subject": "物理",
+      "subjective": 6,
+      "totalScore": 100,
+      "year": 2021
     }
   ],
-  "totalQuestions": 3701,
+  "totalQuestions": 3747,
   "updatedAt": "2026-12-12",
   "version": 4
 }

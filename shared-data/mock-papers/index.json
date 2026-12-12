@@ -1,5 +1,5 @@
 {
- "batch": "v9.36 Lane C（2026-12-12）：本批新增结构化18题、新增套数1套：雅礼中学2026年下学期高二期中化学18题全入库（高考直通车全文＋参考答案逐题核对；Q16(1)源页印作Pt(T)，据答案解析为Pt(I)，已明示）。累计72套、结构化65套/1158题（数学235、英语176、物理217、化学222、生物308），距每科5000道目标合计差23842道；高一高二结构化由255题增至273题。语文/地理零新增。本轮另核不合格候选：21cnjy多套高二化学（需登录）、夜雨聆风高二化学开学考两套（仅前5页预览）、e-huaxue点数下载、时而学小程序，均未用；清单已核不合格候选未重复核验。",
+ "batch": "v9.37 Lane C（2026-12-12）：本批新增结构化94题、新增套数3套：2026广州名校联盟高三英语47题（sjds详解版全文＋参考答案逐题核对）、2022东城高二（下）期末化学20题（北京题库合刊，19题部分小问，非选题分值为估算）、2022丰台高一（上）期末物理27题（北京高考在线合刊PDF，非选题分值为估算）。累计75套、结构化68套/1252题（数学235、英语223、物理244、化学242、生物308），距每科5000道目标合计差23748道；高一高二结构化由273题增至320题。语文/地理零新增。本轮另核不合格候选：2026常德化学、2022朝阳高二化学、2026榆林四模数学均为库内已有（重复）；时而学小程序取卷、21世纪教育网付费墙、夜雨聆风仅前几页预览的卷子均未采用。",
  "excluded": [
   {
    "paper": "广东高考英语模拟卷05（黄金卷）",
@@ -2141,38 +2141,121 @@
    "title": "雅礼中学2026年下学期高二期中化学试题",
    "totalScore": 100,
    "year": 2026
+  },
+  {
+   "answerFile": null,
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2026-guangzhou-mingxiao-english",
+   "note": "广州名校联盟2026届2月调研一模；来源页试题全文+参考答案+逐题解析同页；47题已结构化进考点匹配池（阅读15+七选五5+完形15+语法10+写作2）；第7题解析字母误标以答案键为准",
+   "paperFile": {
+    "filename": "2026年广东省广州名校联盟高三英语模拟卷（一模）.pdf",
+    "sourceName": "sjds（详解版）",
+    "sourceUrl": "https://c.sjds.net/a/497601.html",
+    "url": null
+   },
+   "province": "广东省广州市",
+   "questionCount": 47,
+   "structure": {
+    "objective": 45,
+    "subjective": 2
+   },
+   "structuredFile": "2026-guangzhou-mingxiao-english.json",
+   "subject": "英语",
+   "title": "2026年广东省广州名校联盟高三英语模拟卷（2月调研一模）",
+   "totalScore": 120,
+   "year": 2026
+  },
+  {
+   "answerFile": null,
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-2022-dongcheng-chem-g2",
+   "note": "东城高二（下）期末；试题与逐题详解合刊；20题已结构化（单选14+解答6，19题部分小问）；非选题分值为估算",
+   "paperFile": {
+    "filename": "2022年北京市东城区高二（下）期末化学试题及答案.pdf",
+    "sourceName": "北京题库（gaokaotiku）",
+    "sourceUrl": "https://www.gaokaotiku.com/proxy-pdf.php?id=51158",
+    "url": null
+   },
+   "province": "北京市东城区",
+   "questionCount": 20,
+   "structure": {
+    "objective": 14,
+    "subjective": 6
+   },
+   "structuredFile": "2022-dongcheng-chem-g2.json",
+   "subject": "化学",
+   "title": "2022年北京市东城区高二化学期末卷（下学期）",
+   "totalScore": 100,
+   "year": 2022
+  },
+  {
+   "answerFile": {
+    "filename": "2022年北京市丰台区高一（上）期末物理试题及答案.pdf",
+    "sourceName": "北京高考在线（gaokzx CDN）",
+    "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/6ce45691-448b-473e-ac5f-fe8875fca20f.pdf",
+    "url": "https://cdn.gaokzx.com/zixunzhan/202403/6ce45691-448b-473e-ac5f-fe8875fca20f.pdf"
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-2022-fengtai-physics-g1",
+   "note": "丰台高一（上）期末；试题与参考答案合刊PDF；27题已结构化（单选20+填空2+计算5）；非选题分值为估算",
+   "paperFile": {
+    "filename": "2022年北京市丰台区高一（上）期末物理试题及答案.pdf",
+    "sourceName": "北京高考在线（gaokzx CDN）",
+    "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/6ce45691-448b-473e-ac5f-fe8875fca20f.pdf",
+    "url": "https://cdn.gaokzx.com/zixunzhan/202403/6ce45691-448b-473e-ac5f-fe8875fca20f.pdf"
+   },
+   "province": "北京市丰台区",
+   "questionCount": 27,
+   "structure": {
+    "objective": 20,
+    "subjective": 7
+   },
+   "structuredFile": "2022-fengtai-physics-g1.json",
+   "subject": "物理",
+   "title": "2022年北京市丰台区高一物理期末卷（上学期）",
+   "totalScore": 100,
+   "year": 2022
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 16,
-   "structured": 222
+   "papers": 17,
+   "structured": 242
   },
   "数学": {
    "papers": 16,
    "structured": 235
   },
   "物理": {
-   "papers": 15,
-   "structured": 217
+   "papers": 16,
+   "structured": 244
   },
   "生物": {
    "papers": 21,
    "structured": 308
   },
   "英语": {
-   "papers": 4,
-   "structured": 176
+   "papers": 5,
+   "structured": 223
   }
  },
  "scope": "2022-2026年全国各地高中模拟试卷，5科（数英物化生），高一至高三",
  "targetPerSubject": 5000,
  "totals": {
-  "directPdfUrls": 35,
-  "papers": 72,
-  "searchIndexEntries": 72,
-  "structuredPapers": 65,
-  "structuredQuestions": 1158
+  "directPdfUrls": 36,
+  "papers": 75,
+  "searchIndexEntries": 75,
+  "structuredPapers": 68,
+  "structuredQuestions": 1252
  },
  "updatedAt": "2026-12-12",
  "version": 20
