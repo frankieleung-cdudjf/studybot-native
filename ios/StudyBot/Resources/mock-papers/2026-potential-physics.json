@@ -1,0 +1,80 @@
+{
+ "answerNote": "公开免费源专项（补第十章）：DOC985公开预览《高考物理复习 第17讲 电场能的性质》https://www.doc985.com/doc/286384.html 例题3与《讲义第七章第2讲 电场能的性质》https://www.doc985.com/doc/286705.html 第3题，逐题独立复算与原答案一致入库，图依赖题按题干数据补绘SVG并标注；草稿例题1与2023年全国乙卷物理第6题同源、例题2与既有2024-fangshan-physics第8题（2024房山一模）重复，经全库查重剔除不入。总分10、时长15分钟为专项推定明示。",
+ "paper": {
+  "duration": 15,
+  "id": "mock-2026-potential-physics",
+  "province": "全国（专项练习）",
+  "subject": "物理",
+  "totalScore": 10,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "同种电荷相斥,库仑力做正功,电势能减小,A 正确;由动能定理 qUAB-μmgL=-mv0²/2,得 UAB=m(2μgL-v0²)/(2q),B 错误;速度最大时库仑力与摩擦力平衡,kQq/r²=μmg,r=√(kQq/(μmg)),C 正确;D 中减速的加速度大小随库仑力减小而增大,v-t 图线下凹,平均速度小于 v0/2,D 错误。选 AC。",
+   "answer": "AC",
+   "checkpointTags": [
+    "静电力做功与电势能变化的关系",
+    "电势差与静电力做功 UAB=WAB/q",
+    "两点电荷库仑力计算",
+    "电场力做功的多种求法（W=qU、动能定理等）"
+   ],
+   "id": "MOCK-2026-POTENTIAL-PHYSICS-01",
+   "no": 1,
+   "options": [
+    "A. 该过程中小金属块的电势能增大",
+    "B. A、B 两点间的电势差为 m(v0²-2μgL)/(2q)",
+    "C. 若在 A 处库仑力大于摩擦力,则小金属块速度最大时距 O 点的距离为 √(kQq/(μmg))",
+    "D. 若在 A 处库仑力小于摩擦力,则小金属块由 A 向 B 运动过程的平均速度大于 v0/2"
+   ],
+   "paperId": "mock-2026-potential-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "DOC985公开预览《高考物理复习 第17讲 电场能的性质(解析版)》https://www.doc985.com/doc/286384.html 例题3",
+   "stem": "（多选）（2024·江门一模）O、A、B 为一粗糙绝缘水平面上的三点,不计空气阻力,一电荷量为 +Q 的点电荷固定在 O 点,现有一质量为 m、电荷量为 +q 的小金属块(可视为质点),从 A 点以速度 v0 向右运动(远离 O),最后停止在 B 点,已知小金属块与水平面间的动摩擦因数为 μ,A、B 间距离为 L,静电力常量为 k,重力加速度为 g,则下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十章 静电场中的能量",
+    "电势差",
+    "动能定理",
+    "库仑定律",
+    "多选题"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "C、D 沿电场方向距离为 10-2-3=5cm,UDC=E×0.05=1000V,UCD=-1000V,A 错误;B 接地时 φC=E×0.03=600V,B 正确;A 接地时 φD=-E×0.02=-400V,C 错误;静电力做功与路径无关,D 错误。选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "U=Ed 的适用条件与 d 的含义（沿场强方向的距离）",
+    "电势的标量性、正负与高低判断",
+    "静电力做功的特点（与路径无关）",
+    "电势差的定义 UAB=φA−φB 及其正负"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 210\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"70\" y1=\"45\" x2=\"270\" y2=\"45\"/><line x1=\"70\" y1=\"165\" x2=\"270\" y2=\"165\"/><line x1=\"170\" y1=\"50\" x2=\"170\" y2=\"160\"/><path d=\"M162 148 L170 162 L178 148\"/><text x=\"276\" y=\"49\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A板</text><text x=\"276\" y=\"169\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B板</text><text x=\"178\" y=\"100\" font-size=\"13\" fill=\"#222\" stroke=\"none\">E=2×10⁴ V/m 向下</text><text x=\"96\" y=\"80\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D(距A板2cm)</text><text x=\"96\" y=\"140\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C(距B板3cm)</text><text x=\"120\" y=\"196\" font-size=\"13\" fill=\"#222\" stroke=\"none\">板距10cm</text></svg>",
+   "id": "MOCK-2026-POTENTIAL-PHYSICS-02",
+   "no": 2,
+   "options": [
+    "A. UCD=1000V",
+    "B. 让B板接地,则C点的电势 φC=600V",
+    "C. 让A板接地,则D点的电势 φD=400V",
+    "D. 将一个电子从C点移到D点静电力做的功,与将电子先从C点移到P点再移到D点静电力做的功数值不同"
+   ],
+   "paperId": "mock-2026-potential-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "DOC985公开预览《高考物理复习 讲义第七章第2讲 电场能的性质(含解析)》https://www.doc985.com/doc/286705.html 思维辨析后第3题",
+   "stem": "带有等量异号电荷、相距10cm的平行板A和B之间有一匀强电场,如图所示,电场强度E=2×10⁴V/m,方向向下(A板在上、B板在下)。电场中C点距B板为3cm,D点距A板为2cm。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十章 静电场中的能量",
+    "匀强电场U=Ed",
+    "电势",
+    "静电力做功与路径无关",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}

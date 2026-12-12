@@ -1,0 +1,180 @@
+{
+ "answerNote": "公开免费源专项(补选必二第二章50/221):夜雨聆风预览前10页文本完整题中5题,逐题独立复算与原答案一致入库;公式在预览文本中缺失且无法由题干唯一核实者(例2/3/5/7/8/9/10/11/12/13/14等)跳过明示,不编造。图依赖题按题干补绘SVG。总分25、时长35分钟为专项推定明示。来源:夜雨聆风公开预览《2025高考物理一轮复习能力提升专题复习(20)电磁感应(1)(教师版)》https://www.yeyulingfeng.com/wendang/91281095.html 全库查重：例题6（U形导轨双磁场）与2018年江苏物理第9题同源重复，剔除不入。",
+ "paper": {
+  "duration": 35,
+  "id": "mock-2026-em-induction-physics",
+  "province": "全国（专项练习）",
+  "subject": "物理",
+  "totalScore": 25,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "圆盘逆时针加速时感应电流由边缘流向圆心且增大,线圈A磁场向上增强,由楞次定律线圈B感应磁场向下,ab中电流由b到a,在向外磁场中受安培力向右,D 正确;A、B 情形ab受力向左;C 情形线圈B磁通量不变,ab无电流不运动。选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "楞次定律的内容",
+    "楞次定律的应用综合",
+    "安培力的方向——左手定则",
+    "互感现象"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 210\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><circle cx=\"80\" cy=\"95\" r=\"48\"/><circle cx=\"80\" cy=\"95\" r=\"4\" fill=\"#222\"/><path d=\"M80 47 A48 48 0 0 1 122 122\" stroke-dasharray=\"5 4\"/><rect x=\"160\" y=\"45\" width=\"70\" height=\"34\"/><rect x=\"160\" y=\"95\" width=\"70\" height=\"34\"/><line x1=\"195\" y1=\"79\" x2=\"195\" y2=\"95\"/><line x1=\"150\" y1=\"165\" x2=\"300\" y2=\"165\"/><line x1=\"150\" y1=\"185\" x2=\"300\" y2=\"185\"/><line x1=\"235\" y1=\"158\" x2=\"235\" y2=\"192\"/><text x=\"52\" y=\"160\" font-size=\"13\" fill=\"#222\" stroke=\"none\">金属圆盘</text><text x=\"168\" y=\"66\" font-size=\"13\" fill=\"#222\" stroke=\"none\">线圈A</text><text x=\"168\" y=\"116\" font-size=\"13\" fill=\"#222\" stroke=\"none\">线圈B</text><text x=\"240\" y=\"152\" font-size=\"13\" fill=\"#222\" stroke=\"none\">棒ab</text><text x=\"150\" y=\"205\" font-size=\"13\" fill=\"#222\" stroke=\"none\">导轨处磁场垂直纸面向外</text></svg>",
+   "id": "MOCK-2026-EM-INDUCTION-PHYSICS-01",
+   "no": 1,
+   "options": [
+    "A. 圆盘顺时针加速转动时,ab棒将向右运动",
+    "B. 圆盘逆时针减速转动时,ab棒将向右运动",
+    "C. 圆盘顺时针匀速转动时,ab棒将向右运动",
+    "D. 圆盘逆时针加速转动时,ab棒将向右运动"
+   ],
+   "paperId": "mock-2026-em-induction-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "夜雨聆风公开预览《2025高考物理一轮复习能力提升专题复习(20)电磁感应(1)(教师版)》https://www.yeyulingfeng.com/wendang/91281095.html 例题1",
+   "stem": "置于匀强磁场中的金属圆盘中央和边缘各引出一根导线,与套在铁芯上部的线圈A相连,套在铁芯下部的线圈B引出两根导线接在两根水平光滑导轨上,导轨上有一根金属棒ab静止处在垂直于纸面向外的匀强磁场中,下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "楞次定律",
+    "右手定则",
+    "安培力",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "电容器阶段加速度 a=v0/t=2m/s²,充电电流 I=CBL·a=2A,安培力 BIL=2N,F=ma+BIL=4N,A 错误;t=2s时电容器电压=BLv0=4V,电荷量 Q=CU=4C,B 错误;后一阶段电阻R与导体棒串联,电流方向相同,C 错误;前2s位移 x1=½at²=4m,后一阶段由动量定理 mv0=BLq、q=BLx2/R,得 x2=mv0R/(B²L²)=8m,总位移12m,D 正确。选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "含电容器的单杆模型",
+    "法拉第电磁感应定律",
+    "安培力的冲量与动量观点",
+    "感应电路的等效与分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 210\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"70\" x2=\"310\" y2=\"70\"/><line x1=\"60\" y1=\"150\" x2=\"310\" y2=\"150\"/><line x1=\"220\" y1=\"62\" x2=\"220\" y2=\"158\"/><path d=\"M235 110 L285 110\"/><path d=\"M272 102 L287 110 L272 118\"/><text x=\"196\" y=\"56\" font-size=\"13\" fill=\"#222\" stroke=\"none\">导体棒</text><text x=\"248\" y=\"100\" font-size=\"13\" fill=\"#222\" stroke=\"none\">F</text><text x=\"60\" y=\"52\" font-size=\"13\" fill=\"#222\" stroke=\"none\">S1串电容器C=1F / S2串R=2Ω</text><text x=\"60\" y=\"190\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B=1T垂直导轨平面向里,L=1m,m=1kg</text></svg>",
+   "id": "MOCK-2026-EM-INDUCTION-PHYSICS-02",
+   "no": 2,
+   "options": [
+    "A. 恒力F的大小为2N",
+    "B. t=2s时,电容器极板所带电荷量为2C",
+    "C. t=2s至导体棒停下的过程中,电阻R上的电流方向与导体棒中电流方向相反",
+    "D. 从0时刻起至导体棒最终停下,导体棒运动的总位移为12m"
+   ],
+   "paperId": "mock-2026-em-induction-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "夜雨聆风公开预览《2025高考物理一轮复习能力提升专题复习(20)电磁感应(1)(教师版)》https://www.yeyulingfeng.com/wendang/91281095.html 例题4",
+   "stem": "间距为L=1m的足够长光滑平行金属导轨间存在垂直于导轨平面向里的匀强磁场,磁感应强度B=1T。导轨左侧有两个开关S1、S2,S1与电容C=1F的电容器串联,S2与阻值R=2Ω的定值电阻串联。一质量m=1kg、电阻不计的导体棒垂直导轨放置,闭合S1断开S2,导体棒在恒力F作用下由静止开始运动,t=2s时速度v0=4m/s,此时断开S1、闭合S2,并撤去F。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "法拉第电磁感应定律",
+    "电容器",
+    "动量定理",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "磁铁靠近时磁通量增加,由楞次定律线圈受安培力斜向右下方,FN>mg,静摩擦力向左;磁铁远离时磁通量减小,安培力斜向右上方,FN<mg,静摩擦力仍向左;感应电流方向前后相反。选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "楞次定律的理解——来拒去留与增缩减扩",
+    "感应电流的方向与判断流程",
+    "楞次定律的应用综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 210\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"40\" y1=\"160\" x2=\"310\" y2=\"160\"/><ellipse cx=\"175\" cy=\"148\" rx=\"55\" ry=\"12\"/><rect x=\"130\" y=\"55\" width=\"90\" height=\"26\"/><path d=\"M120 68 L230 68\"/><path d=\"M216 60 L232 68 L216 76\"/><text x=\"150\" y=\"72\" font-size=\"13\" fill=\"#222\" stroke=\"none\">条形磁铁</text><text x=\"140\" y=\"140\" font-size=\"13\" fill=\"#222\" stroke=\"none\">铜质闭合线圈</text><text x=\"60\" y=\"190\" font-size=\"13\" fill=\"#222\" stroke=\"none\">磁铁沿中轴线等高匀速由左向右经过</text></svg>",
+   "id": "MOCK-2026-EM-INDUCTION-PHYSICS-03",
+   "no": 3,
+   "options": [
+    "A. f先向右,后向左",
+    "B. FN一直大于mg",
+    "C. FN先大于mg,后小于mg",
+    "D. 线圈中感应电流的方向始终不变"
+   ],
+   "paperId": "mock-2026-em-induction-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "夜雨聆风公开预览《2025高考物理一轮复习能力提升专题复习(20)电磁感应(1)(教师版)》https://www.yeyulingfeng.com/wendang/91281095.html 巩固练习15",
+   "stem": "质量为m的铜质小闭合线圈静置于粗糙水平桌面上。当一个竖直放置的条形磁铁贴近线圈,沿线圈中轴线由左至右从线圈正上方等高、匀速经过时,线圈始终保持不动。设线圈在此过程中受到的支持力为FN,摩擦力为f。以下判断正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "楞次定律",
+    "来拒去留",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "接通瞬间磁通量增大,由楞次定律圆板顺时针转动(自上而下看),A、B 错误;小球电性改变时转动方向反向,C 错误;断开瞬间磁通量减小,转动方向与接通时相反,D 正确。选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "楞次定律的内容",
+    "楞次定律与能量守恒",
+    "感应电流的方向与判断流程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><circle cx=\"180\" cy=\"105\" r=\"78\"/><circle cx=\"180\" cy=\"105\" r=\"30\"/><text x=\"158\" y=\"100\" font-size=\"12\" fill=\"#222\" stroke=\"none\">线圈</text><text x=\"150\" y=\"118\" font-size=\"11\" fill=\"#222\" stroke=\"none\">下端N极</text><circle cx=\"248\" cy=\"105\" r=\"7\" fill=\"#222\"/><text x=\"244\" y=\"109\" font-size=\"11\" fill=\"#fff\" stroke=\"none\">−</text><circle cx=\"228\" cy=\"153\" r=\"7\" fill=\"#222\"/><text x=\"224\" y=\"157\" font-size=\"11\" fill=\"#fff\" stroke=\"none\">−</text><circle cx=\"180\" cy=\"173\" r=\"7\" fill=\"#222\"/><text x=\"176\" y=\"177\" font-size=\"11\" fill=\"#fff\" stroke=\"none\">−</text><circle cx=\"132\" cy=\"153\" r=\"7\" fill=\"#222\"/><text x=\"128\" y=\"157\" font-size=\"11\" fill=\"#fff\" stroke=\"none\">−</text><circle cx=\"112\" cy=\"105\" r=\"7\" fill=\"#222\"/><text x=\"108\" y=\"109\" font-size=\"11\" fill=\"#fff\" stroke=\"none\">−</text><circle cx=\"132\" cy=\"57\" r=\"7\" fill=\"#222\"/><text x=\"128\" y=\"61\" font-size=\"11\" fill=\"#fff\" stroke=\"none\">−</text><circle cx=\"180\" cy=\"37\" r=\"7\" fill=\"#222\"/><text x=\"176\" y=\"41\" font-size=\"11\" fill=\"#fff\" stroke=\"none\">−</text><circle cx=\"228\" cy=\"57\" r=\"7\" fill=\"#222\"/><text x=\"224\" y=\"61\" font-size=\"11\" fill=\"#fff\" stroke=\"none\">−</text><path d=\"M262 60 A95 95 0 0 1 275 105\" stroke-dasharray=\"5,4\"/><path d=\"M268 92 L275 108 L260 104\" fill=\"none\"/><text x=\"70\" y=\"205\" font-size=\"12\" fill=\"#222\" stroke=\"none\">绝缘圆板俯视图：四周固定负电小球，中央线圈接电源（按题干补绘）</text></svg>",
+   "id": "MOCK-2026-EM-INDUCTION-PHYSICS-04",
+   "no": 4,
+   "options": [
+    "A. 逆时针转动一下",
+    "B. 静止不动",
+    "C. 不管板上小球的电性如何,开关闭合瞬间圆板转动方向都是一样的",
+    "D. 电路稳定情况下,断开开关瞬间圆板转动方向与开关接通瞬间圆板转动方向相反"
+   ],
+   "paperId": "mock-2026-em-induction-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "夜雨聆风公开预览《2025高考物理一轮复习能力提升专题复习(20)电磁感应(1)(教师版)》https://www.yeyulingfeng.com/wendang/91281095.html 巩固练习16",
+   "stem": "费曼设计的一个实验:在一块绝缘板中部安装一个线圈,并接有电源,板的四周有许多固定的带负电的小球,整个装置悬挂起来。在接通开关瞬间,整个圆板将(自上而下看)（　）（线圈绕向使接通瞬间螺线管下端为N极,图示信息已文字转述）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "楞次定律",
+    "角动量思想",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "四种情况下磁通量均减小,感应电流均为顺时针,ab边电流方向相同,A 错误;电荷量 q=ΔΦ/R,ΔΦ与R相同,q相等,B 正确;只有ab边切割时ab为电源、Uab为路端电压,其余情形Uab为外电路电压,不相等,C 错误;四种情况下感应电动势、电流相同,安培力功率相等,D 错误。选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "感应电荷量",
+    "楞次定律的理解——增反减同",
+    "感应电流与电荷量计算",
+    "电磁感应中的能量转化"
+   ],
+   "id": "MOCK-2026-EM-INDUCTION-PHYSICS-05",
+   "no": 5,
+   "options": [
+    "A. 四种情况下流过ab边的电流的方向都不相同",
+    "B. 四种情况下流过线框的电量都相等",
+    "C. 四种情况下a、b两端的电势差都相等",
+    "D. 四种情况下磁场力对线框做的功率都不相等"
+   ],
+   "paperId": "mock-2026-em-induction-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "夜雨聆风公开预览《2025高考物理一轮复习能力提升专题复习(20)电磁感应(1)(教师版)》https://www.yeyulingfeng.com/wendang/91281095.html 巩固练习27",
+   "stem": "粗细均匀的电阻丝围成的正方形线框整体置于有界匀强磁场中,磁场方向垂直于线框平面向里,其边界与正方形线框的边平行。现使线框以同样大小的速度沿四个不同方向(向上、向下、向左、向右)分别平移出磁场,则在线框移出磁场的整个过程中,下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "楞次定律",
+    "电荷量q=ΔΦ/R",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}

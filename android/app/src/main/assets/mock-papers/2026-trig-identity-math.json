@@ -1,0 +1,150 @@
+{
+ "answerNote": "公开免费源专项(补必修一第五章104/359):夜雨聆风预览文本完整题+DOC985预览题,选项在预览文本中缺失者改填空并明示,逐题独立复算与原答案一致入库;公式缺失无法核实者跳过不编造。总分25、时长30分钟为专项推定明示。 全库查重：DOC985典例1（2022浙江sinx=1充分必要）与真题库2022-zhejiang-math第4题重复，剔除不入。",
+ "paper": {
+  "duration": 30,
+  "id": "mock-2026-trig-identity-math",
+  "province": "全国（专项练习）",
+  "subject": "数学",
+  "totalScore": 25,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "α+5π/6=π-(π/6-α),故 cos(α+5π/6)=-cos(π/6-α)=√2/4。",
+   "answer": "√2/4",
+   "checkpointTags": [
+    "用诱导公式化简求值",
+    "给值求值的角变换意识",
+    "诱导公式的体系（奇变偶不变，符号看象限）"
+   ],
+   "id": "MOCK-2026-TRIG-IDENTITY-MATH-01",
+   "no": 1,
+   "options": [],
+   "paperId": "mock-2026-trig-identity-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "夜雨聆风公开预览《专题4.1同角三角函数关系式、诱导公式与三角恒等变换(解析版)》https://www.yeyulingfeng.com/wendang/91446364.html 题型3例3",
+   "stem": "已知 α∈(π/2,π),若 cos(π/6-α)=-√2/4,则 cos(α+5π/6) 的值为____（原题选项预览文本缺失,改填空）。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第五章 三角函数",
+    "诱导公式",
+    "整体代换",
+    "填空题",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "π/3-α=π/2-(π/6+α),故 cos(π/3-α)=sin(π/6+α)=1/3。",
+   "answer": "1/3",
+   "checkpointTags": [
+    "用诱导公式化简求值",
+    "给值求值的角变换意识"
+   ],
+   "id": "MOCK-2026-TRIG-IDENTITY-MATH-02",
+   "no": 2,
+   "options": [],
+   "paperId": "mock-2026-trig-identity-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "夜雨聆风公开预览《专题4.1同角三角函数关系式、诱导公式与三角恒等变换(解析版)》https://www.yeyulingfeng.com/wendang/91446364.html 变式3-1",
+   "stem": "已知 sin(π/6+α)=1/3,且 α∈(π/3,π),则 cos(π/3-α) 的值为____（原题选项预览文本缺失,改填空）。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第五章 三角函数",
+    "诱导公式",
+    "余角关系",
+    "填空题",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "由 sin(π-α)=sinα 得 sinα=1/3;sin(α-2021π)=sin(α-π)=-sinα=-1/3。",
+   "answer": "-1/3",
+   "checkpointTags": [
+    "诱导公式的体系（奇变偶不变，符号看象限）",
+    "用诱导公式化简求值"
+   ],
+   "id": "MOCK-2026-TRIG-IDENTITY-MATH-03",
+   "no": 3,
+   "options": [],
+   "paperId": "mock-2026-trig-identity-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "夜雨聆风公开预览《专题4.1同角三角函数关系式、诱导公式与三角恒等变换(解析版)》https://www.yeyulingfeng.com/wendang/91446364.html 变式3-2",
+   "stem": "已知 sin(π-α)=1/3,则 sin(α-2021π) 的值为____（原题选项预览文本缺失,改填空）。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第五章 三角函数",
+    "诱导公式",
+    "周期性",
+    "填空题",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "(sinα-cosα)²=1-2sinαcosα=1/25,得 sinαcosα=12/25>0;α∈(-π/2,π/2) 时 cosα>0,故 sinα>0,sinα+cosα>0。(sinα+cosα)²=1+2sinαcosα=49/25,sinα+cosα=7/5。所求=(12/25)/(7/5)=12/35。",
+   "answer": "12/35",
+   "checkpointTags": [
+    "同角三角函数的基本关系",
+    "诱导公式与同角关系的综合",
+    "三角函数值的符号规律"
+   ],
+   "id": "MOCK-2026-TRIG-IDENTITY-MATH-04",
+   "no": 4,
+   "options": [],
+   "paperId": "mock-2026-trig-identity-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "夜雨聆风公开预览《专题4.1同角三角函数关系式、诱导公式与三角恒等变换(解析版)》https://www.yeyulingfeng.com/wendang/91446364.html 变式2-2",
+   "stem": "已知 sinα-cosα=1/5,α∈(-π/2,π/2),则 sinαcosα/(sinα+cosα) 的值为____（原题选项预览文本缺失,改填空）。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第五章 三角函数",
+    "同角关系",
+    "和积转换",
+    "符号判断",
+    "填空题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "A+B=π-C,故 sin(A+B)=sinC,cos(A+B)=-cosC,tan(A+B)=-tanC,sin((A+B)/2)=sin(π/2-C/2)=cos(C/2)。D 不正确。选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "用诱导公式化简求值",
+    "诱导公式与同角关系的综合"
+   ],
+   "id": "MOCK-2026-TRIG-IDENTITY-MATH-05",
+   "no": 5,
+   "options": [
+    "A. sin(A+B)=sinC",
+    "B. sin((A+B)/2)=cos(C/2)",
+    "C. tan(A+B)=-tanC",
+    "D. cos(A+B)=cosC"
+   ],
+   "paperId": "mock-2026-trig-identity-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "DOC985公开预览《第26讲 同角三角函数的基本关系及诱导公式(解析版)》https://www.doc985.com/doc/222582.html 练习3",
+   "stem": "在 △ABC 中,下列结论不正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第五章 三角函数",
+    "诱导公式",
+    "三角形内角和",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}
