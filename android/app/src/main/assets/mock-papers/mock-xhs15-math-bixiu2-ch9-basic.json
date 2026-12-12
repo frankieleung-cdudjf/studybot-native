@@ -1,0 +1,551 @@
+{
+ "paper": {
+  "id": "mock-xhs15-math-bixiu2-ch9-basic",
+  "province": "全国",
+  "subject": "数学",
+  "year": 2025,
+  "duration": 120,
+  "totalScore": 133,
+  "title": "数学必修第二册第九章《统计》基础巩固卷",
+  "answerNote": "图片f01-f08为试卷（f01为首页），无答案，全部自制参考答案并逐题独立复算，解析以「（自制参考答案）」开头。原卷19题150分（单选8题、多选3题、填空3题、解答5题，13/15/15/17/17分）；入库18题，跳过第19题（17分）：第(2)问题干「成绩位于内的同学成绩方差为12，成绩位于内的同学成绩方差为10」两处区间在图片中均为空白缺失，属印刷缺失，无法忠实转录与核实，故整题跳过。保留题分值合计133分，totalScore按133入库。卷头标注考试时间120分钟、满分150分，但考卷信息中又写「限时150分钟」，两者矛盾，duration按卷头120分钟入库并在此明示；year按2025、province按全国入库。第3、5、6、7、10、11、17题为图依赖题，题干已转述图中全部数据并附figureSvg。第15题(3)为开放性抽样方法选择，参考答案采用按年龄分层的分层抽样并说明理由。"
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-BASIC-01",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-basic",
+   "no": 1,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2025高二·全国·课后作业）要了解一批电视机的使用寿命，从中任意抽取40台电视机进行试验，在这个问题中，40是（　）。",
+   "options": [
+    "A. 个体",
+    "B. 总体",
+    "C. 样本容量",
+    "D. 总体的一个样本"
+   ],
+   "answer": "C",
+   "analysis": "（自制参考答案）抽取的40台电视机组成样本，样本中个体的数目40称为样本容量。故选C。",
+   "tags": [
+    "必修二第九章·统计",
+    "获取数据的基本途径",
+    "抽样方法的选择与辨析",
+    "样本容量"
+   ],
+   "checkpointTags": [
+    "获取数据的基本途径",
+    "抽样方法的选择与辨析"
+   ],
+   "source": "数学必修第二册第九章《统计》基础巩固卷第1题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-BASIC-02",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-basic",
+   "no": 2,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（24-25高一上·江西九江·期末）总体由编号为01，02，……，19，20的20个个体组成。利用下列随机数表，从20个个体中选取6个个体选取方法；从随机数表的第1行第5列开始，从左至右依次选取两个数字（作为个体编号），则选出的第6个个体编号是（　）\n随机数表第1行：7816 6572 0802 6314 0702 4369 9728 0198\n随机数表第2行：3204 9234 4935 0807 3623 4869 6938 7481",
+   "options": [
+    "A. 08",
+    "B. 04",
+    "C. 02",
+    "D. 01"
+   ],
+   "answer": "B",
+   "analysis": "（自制参考答案）从第1行第5列起依次读两位数：65，72（大于20，舍去），08（第1个），02（第2个），63（舍去），14（第3个），07（第4个），02（重复，舍去），43，69，97，28（舍去），01（第5个），98（舍去）；转入第2行：32（舍去），04（第6个）。故选B。",
+   "tags": [
+    "必修二第九章·统计",
+    "简单随机抽样（抽签法、随机数法）",
+    "抽样方法的选择与辨析",
+    "随机数表法"
+   ],
+   "checkpointTags": [
+    "简单随机抽样（抽签法、随机数法）",
+    "抽样方法的选择与辨析"
+   ],
+   "source": "数学必修第二册第九章《统计》基础巩固卷第2题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-BASIC-03",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-basic",
+   "no": 3,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2025·四川达州·二模）下图是某地区2016-2023年旅游收入（单位：亿元）的条形图，各年收入依次为：2016年3.94，2017年4.57，2018年5.13，2019年5.73，2020年2.23，2021年2.92，2022年2.04，2023年4.91。则下列说法错误的是（　）",
+   "options": [
+    "A. 该地区2016-2019年旅游收入逐年递增",
+    "B. 该地区2016-2023年旅游收入的中位数是4.30",
+    "C. 经历了疫情之后，该地区2023年旅游收入恢复到接近2018年水平",
+    "D. 该地区2016-2023年旅游收入的极差是3.69"
+   ],
+   "answer": "B",
+   "analysis": "（自制参考答案）A：3.94<4.57<5.13<5.73，正确。B：8个数据从小到大为2.04，2.23，2.92，3.94，4.57，4.91，5.13，5.73，中位数为(3.94+4.57)/2=4.255，不是4.30，错误。C：2023年4.91接近2018年5.13，正确。D：极差=5.73-2.04=3.69，正确。故选B。",
+   "tags": [
+    "必修二第九章·统计",
+    "其他统计图表（条形图、折线图、扇形图、茎叶图）",
+    "众数、中位数、平均数",
+    "极差、方差与标准差",
+    "条形图读图"
+   ],
+   "checkpointTags": [
+    "其他统计图表（条形图、折线图、扇形图、茎叶图）",
+    "众数、中位数、平均数",
+    "极差、方差与标准差"
+   ],
+   "source": "数学必修第二册第九章《统计》基础巩固卷第3题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 300\" font-family=\"serif\" font-size=\"13\"><line x1=\"60\" y1=\"250\" x2=\"456\" y2=\"250\" stroke=\"#000\"/><polygon points=\"456,250 446,246 446,254\" fill=\"#000\"/><line x1=\"60\" y1=\"250\" x2=\"60\" y2=\"34\" stroke=\"#000\"/><polygon points=\"60,34 56,44 64,44\" fill=\"#000\"/><text x=\"66\" y=\"46\">旅游收入/亿元</text><text x=\"434\" y=\"284\">年份</text><text x=\"44\" y=\"266\">O</text><text x=\"170\" y=\"20\">2016-2023年旅游收入</text><rect x=\"68.5\" y=\"135.8\" width=\"30.4\" height=\"114.2\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"83.8\" y=\"130.8\" text-anchor=\"middle\">3.94</text><text x=\"83.8\" y=\"266\" text-anchor=\"middle\">2016</text><rect x=\"116.0\" y=\"117.5\" width=\"30.4\" height=\"132.5\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"131.2\" y=\"112.5\" text-anchor=\"middle\">4.57</text><text x=\"131.2\" y=\"266\" text-anchor=\"middle\">2017</text><rect x=\"163.6\" y=\"101.3\" width=\"30.4\" height=\"148.7\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"178.8\" y=\"96.3\" text-anchor=\"middle\">5.13</text><text x=\"178.8\" y=\"266\" text-anchor=\"middle\">2018</text><rect x=\"211.1\" y=\"83.9\" width=\"30.4\" height=\"166.1\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"226.2\" y=\"78.9\" text-anchor=\"middle\">5.73</text><text x=\"226.2\" y=\"266\" text-anchor=\"middle\">2019</text><rect x=\"258.6\" y=\"185.4\" width=\"30.4\" height=\"64.6\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"273.8\" y=\"180.4\" text-anchor=\"middle\">2.23</text><text x=\"273.8\" y=\"266\" text-anchor=\"middle\">2020</text><rect x=\"306.1\" y=\"165.4\" width=\"30.4\" height=\"84.6\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"321.2\" y=\"160.4\" text-anchor=\"middle\">2.92</text><text x=\"321.2\" y=\"266\" text-anchor=\"middle\">2021</text><rect x=\"353.6\" y=\"190.9\" width=\"30.4\" height=\"59.1\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"368.8\" y=\"185.9\" text-anchor=\"middle\">2.04</text><text x=\"368.8\" y=\"266\" text-anchor=\"middle\">2022</text><rect x=\"401.1\" y=\"107.7\" width=\"30.4\" height=\"142.3\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"416.2\" y=\"102.7\" text-anchor=\"middle\">4.91</text><text x=\"416.2\" y=\"266\" text-anchor=\"middle\">2023</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 300\" font-family=\"serif\" font-size=\"13\"><line x1=\"60\" y1=\"250\" x2=\"456\" y2=\"250\" stroke=\"#000\"/><polygon points=\"456,250 446,246 446,254\" fill=\"#000\"/><line x1=\"60\" y1=\"250\" x2=\"60\" y2=\"34\" stroke=\"#000\"/><polygon points=\"60,34 56,44 64,44\" fill=\"#000\"/><text x=\"66\" y=\"46\">旅游收入/亿元</text><text x=\"434\" y=\"284\">年份</text><text x=\"44\" y=\"266\">O</text><text x=\"170\" y=\"20\">2016-2023年旅游收入</text><rect x=\"68.5\" y=\"135.8\" width=\"30.4\" height=\"114.2\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"83.8\" y=\"130.8\" text-anchor=\"middle\">3.94</text><text x=\"83.8\" y=\"266\" text-anchor=\"middle\">2016</text><rect x=\"116.0\" y=\"117.5\" width=\"30.4\" height=\"132.5\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"131.2\" y=\"112.5\" text-anchor=\"middle\">4.57</text><text x=\"131.2\" y=\"266\" text-anchor=\"middle\">2017</text><rect x=\"163.6\" y=\"101.3\" width=\"30.4\" height=\"148.7\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"178.8\" y=\"96.3\" text-anchor=\"middle\">5.13</text><text x=\"178.8\" y=\"266\" text-anchor=\"middle\">2018</text><rect x=\"211.1\" y=\"83.9\" width=\"30.4\" height=\"166.1\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"226.2\" y=\"78.9\" text-anchor=\"middle\">5.73</text><text x=\"226.2\" y=\"266\" text-anchor=\"middle\">2019</text><rect x=\"258.6\" y=\"185.4\" width=\"30.4\" height=\"64.6\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"273.8\" y=\"180.4\" text-anchor=\"middle\">2.23</text><text x=\"273.8\" y=\"266\" text-anchor=\"middle\">2020</text><rect x=\"306.1\" y=\"165.4\" width=\"30.4\" height=\"84.6\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"321.2\" y=\"160.4\" text-anchor=\"middle\">2.92</text><text x=\"321.2\" y=\"266\" text-anchor=\"middle\">2021</text><rect x=\"353.6\" y=\"190.9\" width=\"30.4\" height=\"59.1\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"368.8\" y=\"185.9\" text-anchor=\"middle\">2.04</text><text x=\"368.8\" y=\"266\" text-anchor=\"middle\">2022</text><rect x=\"401.1\" y=\"107.7\" width=\"30.4\" height=\"142.3\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"416.2\" y=\"102.7\" text-anchor=\"middle\">4.91</text><text x=\"416.2\" y=\"266\" text-anchor=\"middle\">2023</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-BASIC-04",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-basic",
+   "no": 4,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2025高一·全国·课后作业）某市新上了一批便民公共自行车，有绿色和橙黄色两种颜色，且绿色公共自行车和橙黄色公共自行车的数量比为2:1，现在按照分层抽样的方法抽取36辆这样的公共自行车放在某校门口，则其中绿色公共自行车的辆数是（　）",
+   "options": [
+    "A. 8",
+    "B. 12",
+    "C. 16",
+    "D. 24"
+   ],
+   "answer": "D",
+   "analysis": "（自制参考答案）按比例分配，绿色应抽36·(2/3)=24辆。故选D。",
+   "tags": [
+    "必修二第九章·统计",
+    "分层随机抽样",
+    "分层抽样的样本量分配与总体估计",
+    "按比例分配"
+   ],
+   "checkpointTags": [
+    "分层随机抽样",
+    "分层抽样的样本量分配与总体估计"
+   ],
+   "source": "数学必修第二册第九章《统计》基础巩固卷第4题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-BASIC-05",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-basic",
+   "no": 5,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2025高三下·河南·阶段练习）高二年级进行消防知识竞赛，统计所有参赛同学的成绩，成绩都在[50,100]内，频率分布直方图（纵轴为频率/组距，组距为10）各组高度依次为：[50,60)为0.2a，[60,70)为0.3a，[70,80)为0.7a，[80,90)为0.6a，[90,100]为0.2a。估计所有参赛同学成绩的第75百分位数为（　）",
+   "options": [
+    "A. 65",
+    "B. 75",
+    "C. 85",
+    "D. 95"
+   ],
+   "answer": "C",
+   "analysis": "（自制参考答案）各组频率之和为1：10·(0.2a+0.3a+0.7a+0.6a+0.2a)=20a=1，得a=0.05。各组频率依次为0.1，0.15，0.35，0.3，0.1。累计频率：80分以下为0.6，90分以下为0.9，故第75百分位数位于[80,90)内，估计为80+[(0.75-0.6)/0.3]·10=85。故选C。",
+   "tags": [
+    "必修二第九章·统计",
+    "频率分布表与频率分布直方图",
+    "百分位数的概念与求法",
+    "用样本的百分位数估计总体",
+    "直方图估百分位数"
+   ],
+   "checkpointTags": [
+    "频率分布表与频率分布直方图",
+    "百分位数的概念与求法",
+    "用样本的百分位数估计总体"
+   ],
+   "source": "数学必修第二册第九章《统计》基础巩固卷第5题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 300\" font-family=\"serif\" font-size=\"13\"><line x1=\"70\" y1=\"250\" x2=\"438\" y2=\"250\" stroke=\"#000\"/><polygon points=\"438,250 428,246 428,254\" fill=\"#000\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"32\" stroke=\"#000\"/><polygon points=\"70,32 66,42 74,42\" fill=\"#000\"/><text x=\"76\" y=\"44\">频率/组距</text><text x=\"410\" y=\"284\">成绩/分</text><text x=\"54\" y=\"266\">O</text><rect x=\"70.0\" y=\"200.3\" width=\"70.0\" height=\"49.7\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"140.0\" y=\"175.5\" width=\"70.0\" height=\"74.5\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"210.0\" y=\"76.1\" width=\"70.0\" height=\"173.9\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"280.0\" y=\"100.9\" width=\"70.0\" height=\"149.1\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"350.0\" y=\"200.3\" width=\"70.0\" height=\"49.7\" fill=\"#d9d9d9\" stroke=\"#000\"/><text x=\"70.0\" y=\"266\" text-anchor=\"middle\">50</text><text x=\"140.0\" y=\"266\" text-anchor=\"middle\">60</text><text x=\"210.0\" y=\"266\" text-anchor=\"middle\">70</text><text x=\"280.0\" y=\"266\" text-anchor=\"middle\">80</text><text x=\"350.0\" y=\"266\" text-anchor=\"middle\">90</text><text x=\"420.0\" y=\"266\" text-anchor=\"middle\">100</text><line x1=\"70\" y1=\"200.3\" x2=\"420.0\" y2=\"200.3\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"204.3\" text-anchor=\"end\">0.2a</text><line x1=\"70\" y1=\"175.5\" x2=\"420.0\" y2=\"175.5\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"179.5\" text-anchor=\"end\">0.3a</text><line x1=\"70\" y1=\"100.9\" x2=\"420.0\" y2=\"100.9\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"104.9\" text-anchor=\"end\">0.6a</text><line x1=\"70\" y1=\"76.1\" x2=\"420.0\" y2=\"76.1\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"80.1\" text-anchor=\"end\">0.7a</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 300\" font-family=\"serif\" font-size=\"13\"><line x1=\"70\" y1=\"250\" x2=\"438\" y2=\"250\" stroke=\"#000\"/><polygon points=\"438,250 428,246 428,254\" fill=\"#000\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"32\" stroke=\"#000\"/><polygon points=\"70,32 66,42 74,42\" fill=\"#000\"/><text x=\"76\" y=\"44\">频率/组距</text><text x=\"410\" y=\"284\">成绩/分</text><text x=\"54\" y=\"266\">O</text><rect x=\"70.0\" y=\"200.3\" width=\"70.0\" height=\"49.7\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"140.0\" y=\"175.5\" width=\"70.0\" height=\"74.5\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"210.0\" y=\"76.1\" width=\"70.0\" height=\"173.9\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"280.0\" y=\"100.9\" width=\"70.0\" height=\"149.1\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"350.0\" y=\"200.3\" width=\"70.0\" height=\"49.7\" fill=\"#d9d9d9\" stroke=\"#000\"/><text x=\"70.0\" y=\"266\" text-anchor=\"middle\">50</text><text x=\"140.0\" y=\"266\" text-anchor=\"middle\">60</text><text x=\"210.0\" y=\"266\" text-anchor=\"middle\">70</text><text x=\"280.0\" y=\"266\" text-anchor=\"middle\">80</text><text x=\"350.0\" y=\"266\" text-anchor=\"middle\">90</text><text x=\"420.0\" y=\"266\" text-anchor=\"middle\">100</text><line x1=\"70\" y1=\"200.3\" x2=\"420.0\" y2=\"200.3\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"204.3\" text-anchor=\"end\">0.2a</text><line x1=\"70\" y1=\"175.5\" x2=\"420.0\" y2=\"175.5\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"179.5\" text-anchor=\"end\">0.3a</text><line x1=\"70\" y1=\"100.9\" x2=\"420.0\" y2=\"100.9\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"104.9\" text-anchor=\"end\">0.6a</text><line x1=\"70\" y1=\"76.1\" x2=\"420.0\" y2=\"76.1\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"80.1\" text-anchor=\"end\">0.7a</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-BASIC-06",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-basic",
+   "no": 6,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2025·河南开封·一模）某省普通高中学业水平考试成绩按人数所占比例依次由高到低分为A，B，C，D，E五个等级，A等级15%，B等级30%，C等级30%，D，E等级共25%。其中E等级为不合格，原则上比例不超过5%。该省某校高二年级学生都参加学业水平考试，先从中随机抽取了部分学生的考试成绩进行统计，统计结果如图所示：条形图显示样本中A等级10人、C等级12人（B、D等级无条形标注）；扇形图显示样本中B等级占46%、A等级占20%（C、D等级扇区未标注百分比）。若该校高二年级共有1000名学生，则估计该年级拿到C级及以上级别的学生人数有（　）",
+   "options": [
+    "A. 45人",
+    "B. 660人",
+    "C. 880人",
+    "D. 900人"
+   ],
+   "answer": "D",
+   "analysis": "（自制参考答案）样本中A等级10人占20%，故样本容量为10/0.2=50。B等级人数为50·46%=23，C等级12人，故样本中C级及以上共10+23+12=45人，占45/50=90%。估计全年级1000名学生中C级及以上约有1000·90%=900人。故选D。",
+   "tags": [
+    "必修二第九章·统计",
+    "其他统计图表（条形图、折线图、扇形图、茎叶图）",
+    "多种统计图表的综合辨析",
+    "用样本估计总体的数字特征综合题",
+    "条形图与扇形图综合"
+   ],
+   "checkpointTags": [
+    "其他统计图表（条形图、折线图、扇形图、茎叶图）",
+    "多种统计图表的综合辨析",
+    "用样本估计总体的数字特征综合题"
+   ],
+   "source": "数学必修第二册第九章《统计》基础巩固卷第6题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" font-family=\"serif\" font-size=\"14\"><line x1=\"60\" y1=\"250\" x2=\"290\" y2=\"250\" stroke=\"#000\"/><polygon points=\"290,250 280,246 280,254\" fill=\"#000\"/><line x1=\"60\" y1=\"250\" x2=\"60\" y2=\"40\" stroke=\"#000\"/><polygon points=\"60,40 56,50 64,50\" fill=\"#000\"/><text x=\"66\" y=\"52\">人数</text><text x=\"252\" y=\"270\">等级</text><text x=\"44\" y=\"266\">O</text><text x=\"54\" y=\"224\" text-anchor=\"end\">5</text><text x=\"54\" y=\"194\" text-anchor=\"end\">10</text><text x=\"54\" y=\"164\" text-anchor=\"end\">15</text><text x=\"54\" y=\"134\" text-anchor=\"end\">20</text><text x=\"54\" y=\"104\" text-anchor=\"end\">25</text><text x=\"54\" y=\"74\" text-anchor=\"end\">30</text><rect x=\"85\" y=\"190\" width=\"30\" height=\"60\" fill=\"#fff\" stroke=\"#000\"/><line x1=\"60\" y1=\"190\" x2=\"115\" y2=\"190\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"100\" y=\"185\" text-anchor=\"middle\">10</text><text x=\"100\" y=\"268\" text-anchor=\"middle\">A</text><text x=\"152\" y=\"268\" text-anchor=\"middle\">B</text><rect x=\"189\" y=\"178\" width=\"30\" height=\"72\" fill=\"#fff\" stroke=\"#000\"/><line x1=\"60\" y1=\"178\" x2=\"219\" y2=\"178\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"204\" y=\"173\" text-anchor=\"middle\">12</text><text x=\"204\" y=\"268\" text-anchor=\"middle\">C</text><text x=\"256\" y=\"268\" text-anchor=\"middle\">D</text><path d=\"M410,150 L426.5,56.4 A95,95 0 0 1 504.4,160.6 Z\" fill=\"#fff\" stroke=\"#000\"/><text x=\"454.1\" y=\"117.0\" text-anchor=\"middle\">C</text><path d=\"M410,150 L504.4,160.6 A95,95 0 0 1 480.2,214.1 Z\" fill=\"#fff\" stroke=\"#000\"/><text x=\"460.2\" y=\"172.8\" text-anchor=\"middle\">D</text><path d=\"M410,150 L480.2,214.1 A95,95 0 0 1 370.8,236.5 Z\" fill=\"#fff\" stroke=\"#000\"/><text x=\"421.1\" y=\"204.0\" text-anchor=\"middle\">A</text><text x=\"421.1\" y=\"221.0\" text-anchor=\"middle\">20%</text><path d=\"M410,150 L370.8,236.5 A95,95 0 0 1 426.5,56.4 Z\" fill=\"#fff\" stroke=\"#000\"/><text x=\"357.4\" y=\"133.7\" text-anchor=\"middle\">B</text><text x=\"357.4\" y=\"150.7\" text-anchor=\"middle\">46%</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" font-family=\"serif\" font-size=\"14\"><line x1=\"60\" y1=\"250\" x2=\"290\" y2=\"250\" stroke=\"#000\"/><polygon points=\"290,250 280,246 280,254\" fill=\"#000\"/><line x1=\"60\" y1=\"250\" x2=\"60\" y2=\"40\" stroke=\"#000\"/><polygon points=\"60,40 56,50 64,50\" fill=\"#000\"/><text x=\"66\" y=\"52\">人数</text><text x=\"252\" y=\"270\">等级</text><text x=\"44\" y=\"266\">O</text><text x=\"54\" y=\"224\" text-anchor=\"end\">5</text><text x=\"54\" y=\"194\" text-anchor=\"end\">10</text><text x=\"54\" y=\"164\" text-anchor=\"end\">15</text><text x=\"54\" y=\"134\" text-anchor=\"end\">20</text><text x=\"54\" y=\"104\" text-anchor=\"end\">25</text><text x=\"54\" y=\"74\" text-anchor=\"end\">30</text><rect x=\"85\" y=\"190\" width=\"30\" height=\"60\" fill=\"#fff\" stroke=\"#000\"/><line x1=\"60\" y1=\"190\" x2=\"115\" y2=\"190\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"100\" y=\"185\" text-anchor=\"middle\">10</text><text x=\"100\" y=\"268\" text-anchor=\"middle\">A</text><text x=\"152\" y=\"268\" text-anchor=\"middle\">B</text><rect x=\"189\" y=\"178\" width=\"30\" height=\"72\" fill=\"#fff\" stroke=\"#000\"/><line x1=\"60\" y1=\"178\" x2=\"219\" y2=\"178\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"204\" y=\"173\" text-anchor=\"middle\">12</text><text x=\"204\" y=\"268\" text-anchor=\"middle\">C</text><text x=\"256\" y=\"268\" text-anchor=\"middle\">D</text><path d=\"M410,150 L426.5,56.4 A95,95 0 0 1 504.4,160.6 Z\" fill=\"#fff\" stroke=\"#000\"/><text x=\"454.1\" y=\"117.0\" text-anchor=\"middle\">C</text><path d=\"M410,150 L504.4,160.6 A95,95 0 0 1 480.2,214.1 Z\" fill=\"#fff\" stroke=\"#000\"/><text x=\"460.2\" y=\"172.8\" text-anchor=\"middle\">D</text><path d=\"M410,150 L480.2,214.1 A95,95 0 0 1 370.8,236.5 Z\" fill=\"#fff\" stroke=\"#000\"/><text x=\"421.1\" y=\"204.0\" text-anchor=\"middle\">A</text><text x=\"421.1\" y=\"221.0\" text-anchor=\"middle\">20%</text><path d=\"M410,150 L370.8,236.5 A95,95 0 0 1 426.5,56.4 Z\" fill=\"#fff\" stroke=\"#000\"/><text x=\"357.4\" y=\"133.7\" text-anchor=\"middle\">B</text><text x=\"357.4\" y=\"150.7\" text-anchor=\"middle\">46%</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-BASIC-07",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-basic",
+   "no": 7,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2025高一下·全国·课后作业）为了了解工厂的1000名工人的生产情况，从中抽取100名工人进行统计，得到如下频率分布直方图（纵轴为频率/组距，组距为10）：[45,55)高度0.020，[55,65)高度0.040，[65,75)高度0.025，[75,85)高度0.010，[85,95)高度0.005（产品数量单位：件）。由此可估计该工厂产量在75件以上（含75件）的工人数为（　）",
+   "options": [
+    "A. 50",
+    "B. 100",
+    "C. 150",
+    "D. 250"
+   ],
+   "answer": "C",
+   "analysis": "（自制参考答案）样本中产量在75件以上的频率为(0.010+0.005)·10=0.15，估计全厂1000名工人中约有1000·0.15=150人。故选C。",
+   "tags": [
+    "必修二第九章·统计",
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "用样本估计总体"
+   ],
+   "checkpointTags": [
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）"
+   ],
+   "source": "数学必修第二册第九章《统计》基础巩固卷第7题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 300\" font-family=\"serif\" font-size=\"13\"><line x1=\"70\" y1=\"250\" x2=\"438\" y2=\"250\" stroke=\"#000\"/><polygon points=\"438,250 428,246 428,254\" fill=\"#000\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"32\" stroke=\"#000\"/><polygon points=\"70,32 66,42 74,42\" fill=\"#000\"/><text x=\"76\" y=\"44\">频率/组距</text><text x=\"410\" y=\"284\">产品数量</text><text x=\"54\" y=\"266\">O</text><rect x=\"70.0\" y=\"163.0\" width=\"70.0\" height=\"87.0\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"140.0\" y=\"76.1\" width=\"70.0\" height=\"173.9\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"210.0\" y=\"141.3\" width=\"70.0\" height=\"108.7\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"280.0\" y=\"206.5\" width=\"70.0\" height=\"43.5\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"350.0\" y=\"228.3\" width=\"70.0\" height=\"21.7\" fill=\"#d9d9d9\" stroke=\"#000\"/><text x=\"70.0\" y=\"266\" text-anchor=\"middle\">45</text><text x=\"140.0\" y=\"266\" text-anchor=\"middle\">55</text><text x=\"210.0\" y=\"266\" text-anchor=\"middle\">65</text><text x=\"280.0\" y=\"266\" text-anchor=\"middle\">75</text><text x=\"350.0\" y=\"266\" text-anchor=\"middle\">85</text><text x=\"420.0\" y=\"266\" text-anchor=\"middle\">95</text><line x1=\"70\" y1=\"228.3\" x2=\"420.0\" y2=\"228.3\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"232.3\" text-anchor=\"end\">0.005</text><line x1=\"70\" y1=\"206.5\" x2=\"420.0\" y2=\"206.5\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"210.5\" text-anchor=\"end\">0.010</text><line x1=\"70\" y1=\"184.8\" x2=\"420.0\" y2=\"184.8\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"188.8\" text-anchor=\"end\">0.015</text><line x1=\"70\" y1=\"163.0\" x2=\"420.0\" y2=\"163.0\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"167.0\" text-anchor=\"end\">0.020</text><line x1=\"70\" y1=\"141.3\" x2=\"420.0\" y2=\"141.3\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"145.3\" text-anchor=\"end\">0.025</text><line x1=\"70\" y1=\"119.6\" x2=\"420.0\" y2=\"119.6\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"123.6\" text-anchor=\"end\">0.030</text><line x1=\"70\" y1=\"97.8\" x2=\"420.0\" y2=\"97.8\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"101.8\" text-anchor=\"end\">0.035</text><line x1=\"70\" y1=\"76.1\" x2=\"420.0\" y2=\"76.1\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"80.1\" text-anchor=\"end\">0.040</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 300\" font-family=\"serif\" font-size=\"13\"><line x1=\"70\" y1=\"250\" x2=\"438\" y2=\"250\" stroke=\"#000\"/><polygon points=\"438,250 428,246 428,254\" fill=\"#000\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"32\" stroke=\"#000\"/><polygon points=\"70,32 66,42 74,42\" fill=\"#000\"/><text x=\"76\" y=\"44\">频率/组距</text><text x=\"410\" y=\"284\">产品数量</text><text x=\"54\" y=\"266\">O</text><rect x=\"70.0\" y=\"163.0\" width=\"70.0\" height=\"87.0\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"140.0\" y=\"76.1\" width=\"70.0\" height=\"173.9\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"210.0\" y=\"141.3\" width=\"70.0\" height=\"108.7\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"280.0\" y=\"206.5\" width=\"70.0\" height=\"43.5\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"350.0\" y=\"228.3\" width=\"70.0\" height=\"21.7\" fill=\"#d9d9d9\" stroke=\"#000\"/><text x=\"70.0\" y=\"266\" text-anchor=\"middle\">45</text><text x=\"140.0\" y=\"266\" text-anchor=\"middle\">55</text><text x=\"210.0\" y=\"266\" text-anchor=\"middle\">65</text><text x=\"280.0\" y=\"266\" text-anchor=\"middle\">75</text><text x=\"350.0\" y=\"266\" text-anchor=\"middle\">85</text><text x=\"420.0\" y=\"266\" text-anchor=\"middle\">95</text><line x1=\"70\" y1=\"228.3\" x2=\"420.0\" y2=\"228.3\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"232.3\" text-anchor=\"end\">0.005</text><line x1=\"70\" y1=\"206.5\" x2=\"420.0\" y2=\"206.5\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"210.5\" text-anchor=\"end\">0.010</text><line x1=\"70\" y1=\"184.8\" x2=\"420.0\" y2=\"184.8\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"188.8\" text-anchor=\"end\">0.015</text><line x1=\"70\" y1=\"163.0\" x2=\"420.0\" y2=\"163.0\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"167.0\" text-anchor=\"end\">0.020</text><line x1=\"70\" y1=\"141.3\" x2=\"420.0\" y2=\"141.3\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"145.3\" text-anchor=\"end\">0.025</text><line x1=\"70\" y1=\"119.6\" x2=\"420.0\" y2=\"119.6\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"123.6\" text-anchor=\"end\">0.030</text><line x1=\"70\" y1=\"97.8\" x2=\"420.0\" y2=\"97.8\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"101.8\" text-anchor=\"end\">0.035</text><line x1=\"70\" y1=\"76.1\" x2=\"420.0\" y2=\"76.1\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"80.1\" text-anchor=\"end\">0.040</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-BASIC-08",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-basic",
+   "no": 8,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2025高三·云南昆明·阶段练习）根据气象学上的标准，连续5天的日平均气温低于10℃即为入冬，将连续5天的日平均温度的记录数据（记录数据都是自然数）作为一组样本，现有4组样本①、②、③、④，依次计算得到结果如下：\n①平均数x̄<4；\n②平均数x̄<4且极差小于或等于3；\n③平均数x̄<4且标准差s≤4；\n④众数等于5且极差小于或等于4。\n则4组样本中一定符合入冬指标的共有（　）",
+   "options": [
+    "A. 1组",
+    "B. 2组",
+    "C. 3组",
+    "D. 4组"
+   ],
+   "answer": "B",
+   "analysis": "（自制参考答案）入冬要求5个数据全部小于10。①不一定：如10，0，0，0，0平均数为2<4，但有一个数据为10。②一定：若某个数据不小于10，则由极差不大于3知每个数据都不小于7，平均数不小于7，与平均数<4矛盾，故5个数据都小于10。③不一定：数据10，0，0，0，0的平均数为2<4，方差为[(10-2)^2+4·(0-2)^2]/5=16，标准差s=4，满足③但不符合入冬指标。④一定：众数为5说明数据中有5且5出现次数最多；若某个数据不小于10，则由极差不大于4知每个数据都不小于6，与数据中含有5矛盾，故5个数据都小于10。综上一定符合入冬指标的是②④，共2组。故选B。",
+   "tags": [
+    "必修二第九章·统计",
+    "众数、中位数、平均数",
+    "极差、方差与标准差",
+    "统计中的易混读数与估算",
+    "反例构造"
+   ],
+   "checkpointTags": [
+    "众数、中位数、平均数",
+    "极差、方差与标准差",
+    "统计中的易混读数与估算"
+   ],
+   "source": "数学必修第二册第九章《统计》基础巩固卷第8题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-BASIC-09",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-basic",
+   "no": 9,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 6,
+   "stem": "（2025高一上·全国·课后作业）下列说法正确的是（　）",
+   "options": [
+    "A. 普查是要对所有的对象进行调查",
+    "B. 我国的人口普查是为了了解我国人口的分布情况",
+    "C. 当普查的对象很少时，普查是很好的调查方式，但当普查的对象很多时，则要耗费大量的人力、物力和财力",
+    "D. 普查不是在任何情况下都能实现的"
+   ],
+   "answer": "ABCD",
+   "analysis": "（自制参考答案）普查是对总体中每个个体都进行调查，A正确；人口普查可了解人口分布等情况，B正确；普查对象很多时耗费大量人力、物力和财力，C正确；如调查电视机的使用寿命等具有破坏性的调查不能用普查，D正确。故选ABCD。",
+   "tags": [
+    "必修二第九章·统计",
+    "获取数据的基本途径",
+    "抽样方法的选择与辨析",
+    "普查与抽样调查"
+   ],
+   "checkpointTags": [
+    "获取数据的基本途径",
+    "抽样方法的选择与辨析"
+   ],
+   "source": "数学必修第二册第九章《统计》基础巩固卷第9题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-BASIC-10",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-basic",
+   "no": 10,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 6,
+   "stem": "（2025·全国·模拟预测）亚洲奥林匹克理事会宣布，原定于2022年9月10日至25日举行的杭州2022年第19届亚运会于2023年9月23日至10月8日举行，名称仍为杭州2022年第19届亚运会。为了加大宣传力度，杭州某社区进行了以“中国特色、浙江风采、杭州韵味”为主题的知识竞赛，现随机抽取30名选手，其得分如图所示：条形图显示得分3分2人、4分3人、5分10人、6分6人、7分3人、8分2人、9分2人、10分2人。设得分的中位数为m，众数为n，平均数为x̄，则（　）",
+   "options": [
+    "A. m=5",
+    "B. n=5",
+    "C. m>x̄",
+    "D. n<x̄"
+   ],
+   "answer": "BD",
+   "analysis": "（自制参考答案）30个数据按从小到大排列，第15个为5、第16个为6，中位数m=(5+6)/2=5.5，A错误。5分人数最多（10人），众数n=5，B正确。平均数x̄=(3·2+4·3+5·10+6·6+7·3+8·2+9·2+10·2)/30=179/30≈5.97，故m<x̄，C错误；n=5<x̄，D正确。故选BD。",
+   "tags": [
+    "必修二第九章·统计",
+    "其他统计图表（条形图、折线图、扇形图、茎叶图）",
+    "众数、中位数、平均数",
+    "条形图读数"
+   ],
+   "checkpointTags": [
+    "其他统计图表（条形图、折线图、扇形图、茎叶图）",
+    "众数、中位数、平均数"
+   ],
+   "source": "数学必修第二册第九章《统计》基础巩固卷第10题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 300\" font-family=\"serif\" font-size=\"13\"><line x1=\"60\" y1=\"250\" x2=\"456\" y2=\"250\" stroke=\"#000\"/><polygon points=\"456,250 446,246 446,254\" fill=\"#000\"/><line x1=\"60\" y1=\"250\" x2=\"60\" y2=\"34\" stroke=\"#000\"/><polygon points=\"60,34 56,44 64,44\" fill=\"#000\"/><text x=\"66\" y=\"46\">频数</text><text x=\"434\" y=\"284\">得分</text><text x=\"44\" y=\"266\">O</text><rect x=\"68.5\" y=\"218.4\" width=\"30.4\" height=\"31.6\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"83.8\" y=\"213.4\" text-anchor=\"middle\">2</text><text x=\"83.8\" y=\"266\" text-anchor=\"middle\">3</text><rect x=\"116.0\" y=\"202.6\" width=\"30.4\" height=\"47.4\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"131.2\" y=\"197.6\" text-anchor=\"middle\">3</text><text x=\"131.2\" y=\"266\" text-anchor=\"middle\">4</text><rect x=\"163.6\" y=\"91.9\" width=\"30.4\" height=\"158.1\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"178.8\" y=\"86.9\" text-anchor=\"middle\">10</text><text x=\"178.8\" y=\"266\" text-anchor=\"middle\">5</text><rect x=\"211.1\" y=\"155.1\" width=\"30.4\" height=\"94.9\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"226.2\" y=\"150.1\" text-anchor=\"middle\">6</text><text x=\"226.2\" y=\"266\" text-anchor=\"middle\">6</text><rect x=\"258.6\" y=\"202.6\" width=\"30.4\" height=\"47.4\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"273.8\" y=\"197.6\" text-anchor=\"middle\">3</text><text x=\"273.8\" y=\"266\" text-anchor=\"middle\">7</text><rect x=\"306.1\" y=\"218.4\" width=\"30.4\" height=\"31.6\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"321.2\" y=\"213.4\" text-anchor=\"middle\">2</text><text x=\"321.2\" y=\"266\" text-anchor=\"middle\">8</text><rect x=\"353.6\" y=\"218.4\" width=\"30.4\" height=\"31.6\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"368.8\" y=\"213.4\" text-anchor=\"middle\">2</text><text x=\"368.8\" y=\"266\" text-anchor=\"middle\">9</text><rect x=\"401.1\" y=\"218.4\" width=\"30.4\" height=\"31.6\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"416.2\" y=\"213.4\" text-anchor=\"middle\">2</text><text x=\"416.2\" y=\"266\" text-anchor=\"middle\">10</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 300\" font-family=\"serif\" font-size=\"13\"><line x1=\"60\" y1=\"250\" x2=\"456\" y2=\"250\" stroke=\"#000\"/><polygon points=\"456,250 446,246 446,254\" fill=\"#000\"/><line x1=\"60\" y1=\"250\" x2=\"60\" y2=\"34\" stroke=\"#000\"/><polygon points=\"60,34 56,44 64,44\" fill=\"#000\"/><text x=\"66\" y=\"46\">频数</text><text x=\"434\" y=\"284\">得分</text><text x=\"44\" y=\"266\">O</text><rect x=\"68.5\" y=\"218.4\" width=\"30.4\" height=\"31.6\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"83.8\" y=\"213.4\" text-anchor=\"middle\">2</text><text x=\"83.8\" y=\"266\" text-anchor=\"middle\">3</text><rect x=\"116.0\" y=\"202.6\" width=\"30.4\" height=\"47.4\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"131.2\" y=\"197.6\" text-anchor=\"middle\">3</text><text x=\"131.2\" y=\"266\" text-anchor=\"middle\">4</text><rect x=\"163.6\" y=\"91.9\" width=\"30.4\" height=\"158.1\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"178.8\" y=\"86.9\" text-anchor=\"middle\">10</text><text x=\"178.8\" y=\"266\" text-anchor=\"middle\">5</text><rect x=\"211.1\" y=\"155.1\" width=\"30.4\" height=\"94.9\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"226.2\" y=\"150.1\" text-anchor=\"middle\">6</text><text x=\"226.2\" y=\"266\" text-anchor=\"middle\">6</text><rect x=\"258.6\" y=\"202.6\" width=\"30.4\" height=\"47.4\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"273.8\" y=\"197.6\" text-anchor=\"middle\">3</text><text x=\"273.8\" y=\"266\" text-anchor=\"middle\">7</text><rect x=\"306.1\" y=\"218.4\" width=\"30.4\" height=\"31.6\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"321.2\" y=\"213.4\" text-anchor=\"middle\">2</text><text x=\"321.2\" y=\"266\" text-anchor=\"middle\">8</text><rect x=\"353.6\" y=\"218.4\" width=\"30.4\" height=\"31.6\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"368.8\" y=\"213.4\" text-anchor=\"middle\">2</text><text x=\"368.8\" y=\"266\" text-anchor=\"middle\">9</text><rect x=\"401.1\" y=\"218.4\" width=\"30.4\" height=\"31.6\" fill=\"#c9c9c9\" stroke=\"#000\"/><text x=\"416.2\" y=\"213.4\" text-anchor=\"middle\">2</text><text x=\"416.2\" y=\"266\" text-anchor=\"middle\">10</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-BASIC-11",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-basic",
+   "no": 11,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 6,
+   "stem": "（2025·浙江·模拟预测）用分层随机抽样法从某校高一年级学生的数学竞赛成绩（满分150分）中抽取一个容量为120的样本，其中男生成绩的数据有80个，女生成绩的数据有40个，将这80个男生的成绩分为6组，绘制得到如图所示的频率分布直方图（纵轴为频率/组距，组距为20）：[30,50)高度0.0025，[50,70)高度0.0075，[70,90)高度0.0075，[90,110)高度高于0.0125（未标注数值），[110,130)高度0.0125，[130,150]高度0.0050。下列说法正确的是（　）",
+   "options": [
+    "A. 男生成绩的样本数据在[90,110)内的频率为0.015",
+    "B. 男生成绩的样本数据的平均数为97",
+    "C. 男生成绩的样本数据的第75百分位数为118",
+    "D. 女生成绩的样本数据的平均数为91，则总样本的平均数为95"
+   ],
+   "answer": "BCD",
+   "analysis": "（自制参考答案）由各组频率之和为1，[90,110)组的高度为1/20-(0.0025+0.0075+0.0075+0.0125+0.0050)=0.015，其频率为0.015·20=0.30，A错误。各组频率依次为0.05，0.15，0.15，0.30，0.25，0.10，男生平均数估计为40·0.05+60·0.15+80·0.15+100·0.30+120·0.25+140·0.10=97，B正确。累计频率：110分以下为0.65，130分以下为0.90，第75百分位数位于[110,130)内，估计为110+[(0.75-0.65)/0.25]·20=118，C正确。总样本平均数为(80·97+40·91)/120=95，D正确。故选BCD。",
+   "tags": [
+    "必修二第九章·统计",
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "百分位数的概念与求法",
+    "样本数字特征的计算与性质（线性变换的影响）"
+   ],
+   "checkpointTags": [
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "百分位数的概念与求法",
+    "样本数字特征的计算与性质（线性变换的影响）"
+   ],
+   "source": "数学必修第二册第九章《统计》基础巩固卷第11题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 300\" font-family=\"serif\" font-size=\"13\"><line x1=\"70\" y1=\"250\" x2=\"438\" y2=\"250\" stroke=\"#000\"/><polygon points=\"438,250 428,246 428,254\" fill=\"#000\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"32\" stroke=\"#000\"/><polygon points=\"70,32 66,42 74,42\" fill=\"#000\"/><text x=\"76\" y=\"44\">频率/组距</text><text x=\"410\" y=\"284\">成绩/分</text><text x=\"54\" y=\"266\">O</text><rect x=\"70.0\" y=\"221.0\" width=\"58.3\" height=\"29.0\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"128.3\" y=\"163.0\" width=\"58.3\" height=\"87.0\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"186.7\" y=\"163.0\" width=\"58.3\" height=\"87.0\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"245.0\" y=\"76.1\" width=\"58.3\" height=\"173.9\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"303.3\" y=\"105.1\" width=\"58.3\" height=\"144.9\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"361.7\" y=\"192.0\" width=\"58.3\" height=\"58.0\" fill=\"#d9d9d9\" stroke=\"#000\"/><text x=\"70.0\" y=\"266\" text-anchor=\"middle\">30</text><text x=\"128.3\" y=\"266\" text-anchor=\"middle\">50</text><text x=\"186.7\" y=\"266\" text-anchor=\"middle\">70</text><text x=\"245.0\" y=\"266\" text-anchor=\"middle\">90</text><text x=\"303.3\" y=\"266\" text-anchor=\"middle\">110</text><text x=\"361.7\" y=\"266\" text-anchor=\"middle\">130</text><text x=\"420.0\" y=\"266\" text-anchor=\"middle\">150</text><line x1=\"70\" y1=\"221.0\" x2=\"420.0\" y2=\"221.0\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"225.0\" text-anchor=\"end\">0.0025</text><line x1=\"70\" y1=\"192.0\" x2=\"420.0\" y2=\"192.0\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"196.0\" text-anchor=\"end\">0.0050</text><line x1=\"70\" y1=\"163.0\" x2=\"420.0\" y2=\"163.0\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"167.0\" text-anchor=\"end\">0.0075</text><line x1=\"70\" y1=\"105.1\" x2=\"420.0\" y2=\"105.1\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"109.1\" text-anchor=\"end\">0.0125</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 300\" font-family=\"serif\" font-size=\"13\"><line x1=\"70\" y1=\"250\" x2=\"438\" y2=\"250\" stroke=\"#000\"/><polygon points=\"438,250 428,246 428,254\" fill=\"#000\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"32\" stroke=\"#000\"/><polygon points=\"70,32 66,42 74,42\" fill=\"#000\"/><text x=\"76\" y=\"44\">频率/组距</text><text x=\"410\" y=\"284\">成绩/分</text><text x=\"54\" y=\"266\">O</text><rect x=\"70.0\" y=\"221.0\" width=\"58.3\" height=\"29.0\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"128.3\" y=\"163.0\" width=\"58.3\" height=\"87.0\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"186.7\" y=\"163.0\" width=\"58.3\" height=\"87.0\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"245.0\" y=\"76.1\" width=\"58.3\" height=\"173.9\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"303.3\" y=\"105.1\" width=\"58.3\" height=\"144.9\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"361.7\" y=\"192.0\" width=\"58.3\" height=\"58.0\" fill=\"#d9d9d9\" stroke=\"#000\"/><text x=\"70.0\" y=\"266\" text-anchor=\"middle\">30</text><text x=\"128.3\" y=\"266\" text-anchor=\"middle\">50</text><text x=\"186.7\" y=\"266\" text-anchor=\"middle\">70</text><text x=\"245.0\" y=\"266\" text-anchor=\"middle\">90</text><text x=\"303.3\" y=\"266\" text-anchor=\"middle\">110</text><text x=\"361.7\" y=\"266\" text-anchor=\"middle\">130</text><text x=\"420.0\" y=\"266\" text-anchor=\"middle\">150</text><line x1=\"70\" y1=\"221.0\" x2=\"420.0\" y2=\"221.0\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"225.0\" text-anchor=\"end\">0.0025</text><line x1=\"70\" y1=\"192.0\" x2=\"420.0\" y2=\"192.0\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"196.0\" text-anchor=\"end\">0.0050</text><line x1=\"70\" y1=\"163.0\" x2=\"420.0\" y2=\"163.0\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"167.0\" text-anchor=\"end\">0.0075</text><line x1=\"70\" y1=\"105.1\" x2=\"420.0\" y2=\"105.1\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"109.1\" text-anchor=\"end\">0.0125</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-BASIC-12",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-basic",
+   "no": 12,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "（2025高一·全国·单元测试）为了了解当前高中生对垃圾分类工作的认识，某区教育局准备从该地区的5所高中抽取100人进行垃圾分类知识竞赛，已知该区的5所学校在校人数分别为2720，2180，1760，3360，1980，则人数最多的学校应抽取____人。",
+   "options": null,
+   "answer": "28",
+   "analysis": "（自制参考答案）5所学校总人数为2720+2180+1760+3360+1980=12000。按分层抽样比例分配，人数最多的学校（3360人）应抽取100·(3360/12000)=28人。",
+   "tags": [
+    "必修二第九章·统计",
+    "分层随机抽样",
+    "分层抽样的样本量分配与总体估计",
+    "按比例分配"
+   ],
+   "checkpointTags": [
+    "分层随机抽样",
+    "分层抽样的样本量分配与总体估计"
+   ],
+   "source": "数学必修第二册第九章《统计》基础巩固卷第12题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-BASIC-13",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-basic",
+   "no": 13,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "（2025·上海·模拟预测）某校抽取100名学生测身高，其中身高最大值为186cm，最小值为154cm，根据身高数据绘制频率组距分布直方图，组距为5，且第一组下限为153.5，则组数为__________。",
+   "options": null,
+   "answer": "7",
+   "analysis": "（自制参考答案）第一组为[153.5,158.5)，依次每组宽5：[158.5,163.5)，[163.5,168.5)，[168.5,173.5)，[173.5,178.5)，[178.5,183.5)，[183.5,188.5)，最大值186落在第7组，故组数为7。",
+   "tags": [
+    "必修二第九章·统计",
+    "频率分布表与频率分布直方图",
+    "统计中的易混读数与估算",
+    "分组组数"
+   ],
+   "checkpointTags": [
+    "频率分布表与频率分布直方图",
+    "统计中的易混读数与估算"
+   ],
+   "source": "数学必修第二册第九章《统计》基础巩固卷第13题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-BASIC-14",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-basic",
+   "no": 14,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "（2025高二上·上海徐汇·阶段练习）由8个整数形成的样本数据中，至少有六个互不相同的整数，若平均数、中位数、唯一的众数和全距（即样本中最大数与最小数之差）都是8，则可能成为样本数据中的最大整数是______。",
+   "options": null,
+   "answer": "11或12或13",
+   "analysis": "（自制参考答案）设8个整数从小到大排列，平均数为8故总和为64，中位数为8故第4、5个数的和为16，唯一众数为8、全距为8。至少有六个互不相同的整数，说明8至多出现3次（出现4次则至多有5个不同整数），且8至少出现2次（只出现1次则众数不唯一）。按8出现2次或3次分类枚举满足总和64、第4与第5个数之和16、全距8的整数列，可得最大整数只能是11、12或13，且三者都能实现：11可由3，7，8，8，8，9，10，11实现（总和64，中位数8，众数8，全距8，有6个不同整数）；12可由4，5，6，8，8，10，11，12实现；13可由5，6，7，8，8，8，9，13实现。故最大整数可能为11或12或13。",
+   "tags": [
+    "必修二第九章·统计",
+    "众数、中位数、平均数",
+    "极差、方差与标准差",
+    "统计中的易混读数与估算",
+    "整数数据构造"
+   ],
+   "checkpointTags": [
+    "众数、中位数、平均数",
+    "极差、方差与标准差",
+    "统计中的易混读数与估算"
+   ],
+   "source": "数学必修第二册第九章《统计》基础巩固卷第14题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-BASIC-15",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-basic",
+   "no": 15,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 13,
+   "stem": "（2025高一·全国·课后作业）下列问题中，采用怎样的抽样方法较为合理？\n(1)从一个班级的30名学生中抽取5人做授课教师满意度问卷；\n(2)从动物园的所有动物中抽取10%的样本进行动物健康测试；\n(3)从某市的全体市民中抽取1%的样本调查通过电视收看新闻的时长。",
+   "options": null,
+   "answer": "(1)简单随机抽样；(2)分层抽样（按动物种类分层）；(3)分层抽样（按年龄等分层）",
+   "analysis": "（自制参考答案）(1)总体容量较小（30名学生），个体间无明显层次差异，采用简单随机抽样（如抽签法或随机数法）较为合理。(2)动物园中动物种类繁多，不同种类动物的健康状况差异明显，应先按动物种类分层，再在各层内按比例抽取，即分层抽样。(3)全市市民数量庞大，且不同年龄、职业的市民收看新闻的时长差异明显，应按年龄（或职业）分层后按比例抽取1%，即分层抽样，这样样本更具代表性。",
+   "tags": [
+    "必修二第九章·统计",
+    "简单随机抽样（抽签法、随机数法）",
+    "分层随机抽样",
+    "抽样方法的选择与辨析"
+   ],
+   "checkpointTags": [
+    "简单随机抽样（抽签法、随机数法）",
+    "分层随机抽样",
+    "抽样方法的选择与辨析"
+   ],
+   "source": "数学必修第二册第九章《统计》基础巩固卷第15题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-BASIC-16",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-basic",
+   "no": 16,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 15,
+   "stem": "（2025高一·全国·专题练习）某高级中学共有学生3000名，各年级男、女生的人数如下表：高一年级女生487人、男生513人；高二年级女生x人、男生560人；高三年级女生y人、男生z人。已知高二年级女生比高一年级女生多53人。\n(1)高二年级有多少名女生？\n(2)现对各年级用比例分配的分层随机抽样的方法从全校抽取300名学生，应从高三年级抽取多少名学生？",
+   "options": null,
+   "answer": "(1)540名；(2)90名",
+   "analysis": "（自制参考答案）(1)高二年级女生人数x=487+53=540名。(2)高一年级共487+513=1000人，高二年级共540+560=1100人，故高三年级共3000-1000-1100=900人。按比例分配的分层随机抽样抽取300名，应从高三年级抽取300·(900/3000)=90名。",
+   "tags": [
+    "必修二第九章·统计",
+    "分层随机抽样",
+    "分层抽样的样本量分配与总体估计",
+    "表格数据"
+   ],
+   "checkpointTags": [
+    "分层随机抽样",
+    "分层抽样的样本量分配与总体估计"
+   ],
+   "source": "数学必修第二册第九章《统计》基础巩固卷第16题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-BASIC-17",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-basic",
+   "no": 17,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 15,
+   "stem": "（2025高一·全国·单元测试）中秋佳节来临之际，小李准备销售一种农特产，这段时间内，每售出1箱该特产获利50元，未售出的，每箱亏损30元。经调查，市场需求量的频率分布直方图如图所示（纵轴为频率/组距，组距为20）：[100,120)高度0.0050，[120,140)高度0.0100，[140,160)高度0.0150，[160,180)高度0.0125，[180,200]高度0.0075（需求量单位：箱）。小李购进了160箱该特产，以x（单位：箱，100≤x≤200）表示市场需求量，y（单位：元）表示经销该特产的利润。\n(1)根据频率分布直方图估计市场需求量的众数和平均数；\n(2)将y表示为x的函数；\n(3)根据频率分布直方图求利润不少于4800元的频率。",
+   "options": null,
+   "answer": "(1)众数150箱，平均数153箱；(2)y=80x-4800（100≤x<160），y=8000（160≤x≤200）；(3)0.9",
+   "analysis": "（自制参考答案）(1)各组频率依次为0.0050·20=0.1，0.0100·20=0.2，0.0150·20=0.3，0.0125·20=0.25，0.0075·20=0.15。频率最高组为[140,160)，众数估计为该组中点150箱；平均数估计为110·0.1+130·0.2+150·0.3+170·0.25+190·0.15=153箱。(2)当100≤x<160时，售出x箱、未售出(160-x)箱，y=50x-30(160-x)=80x-4800；当160≤x≤200时，160箱全部售出，y=50·160=8000。(3)利润不少于4800元：当x<160时由80x-4800≥4800得x≥120；当x≥160时利润8000≥4800恒成立。故x≥120，其频率为0.2+0.3+0.25+0.15=0.9。",
+   "tags": [
+    "必修二第九章·统计",
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "统计与概率结合的综合问题",
+    "分段函数建模"
+   ],
+   "checkpointTags": [
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "统计与概率结合的综合问题"
+   ],
+   "source": "数学必修第二册第九章《统计》基础巩固卷第17题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 300\" font-family=\"serif\" font-size=\"13\"><line x1=\"70\" y1=\"250\" x2=\"438\" y2=\"250\" stroke=\"#000\"/><polygon points=\"438,250 428,246 428,254\" fill=\"#000\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"32\" stroke=\"#000\"/><polygon points=\"70,32 66,42 74,42\" fill=\"#000\"/><text x=\"76\" y=\"44\">频率/组距</text><text x=\"410\" y=\"284\">需求量/箱</text><text x=\"54\" y=\"266\">O</text><rect x=\"70.0\" y=\"192.0\" width=\"70.0\" height=\"58.0\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"140.0\" y=\"134.1\" width=\"70.0\" height=\"115.9\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"210.0\" y=\"76.1\" width=\"70.0\" height=\"173.9\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"280.0\" y=\"105.1\" width=\"70.0\" height=\"144.9\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"350.0\" y=\"163.0\" width=\"70.0\" height=\"87.0\" fill=\"#d9d9d9\" stroke=\"#000\"/><text x=\"70.0\" y=\"266\" text-anchor=\"middle\">100</text><text x=\"140.0\" y=\"266\" text-anchor=\"middle\">120</text><text x=\"210.0\" y=\"266\" text-anchor=\"middle\">140</text><text x=\"280.0\" y=\"266\" text-anchor=\"middle\">160</text><text x=\"350.0\" y=\"266\" text-anchor=\"middle\">180</text><text x=\"420.0\" y=\"266\" text-anchor=\"middle\">200</text><line x1=\"70\" y1=\"192.0\" x2=\"420.0\" y2=\"192.0\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"196.0\" text-anchor=\"end\">0.0050</text><line x1=\"70\" y1=\"163.0\" x2=\"420.0\" y2=\"163.0\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"167.0\" text-anchor=\"end\">0.0075</text><line x1=\"70\" y1=\"134.1\" x2=\"420.0\" y2=\"134.1\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"138.1\" text-anchor=\"end\">0.0100</text><line x1=\"70\" y1=\"105.1\" x2=\"420.0\" y2=\"105.1\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"109.1\" text-anchor=\"end\">0.0125</text><line x1=\"70\" y1=\"76.1\" x2=\"420.0\" y2=\"76.1\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"80.1\" text-anchor=\"end\">0.0150</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 300\" font-family=\"serif\" font-size=\"13\"><line x1=\"70\" y1=\"250\" x2=\"438\" y2=\"250\" stroke=\"#000\"/><polygon points=\"438,250 428,246 428,254\" fill=\"#000\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"32\" stroke=\"#000\"/><polygon points=\"70,32 66,42 74,42\" fill=\"#000\"/><text x=\"76\" y=\"44\">频率/组距</text><text x=\"410\" y=\"284\">需求量/箱</text><text x=\"54\" y=\"266\">O</text><rect x=\"70.0\" y=\"192.0\" width=\"70.0\" height=\"58.0\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"140.0\" y=\"134.1\" width=\"70.0\" height=\"115.9\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"210.0\" y=\"76.1\" width=\"70.0\" height=\"173.9\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"280.0\" y=\"105.1\" width=\"70.0\" height=\"144.9\" fill=\"#d9d9d9\" stroke=\"#000\"/><rect x=\"350.0\" y=\"163.0\" width=\"70.0\" height=\"87.0\" fill=\"#d9d9d9\" stroke=\"#000\"/><text x=\"70.0\" y=\"266\" text-anchor=\"middle\">100</text><text x=\"140.0\" y=\"266\" text-anchor=\"middle\">120</text><text x=\"210.0\" y=\"266\" text-anchor=\"middle\">140</text><text x=\"280.0\" y=\"266\" text-anchor=\"middle\">160</text><text x=\"350.0\" y=\"266\" text-anchor=\"middle\">180</text><text x=\"420.0\" y=\"266\" text-anchor=\"middle\">200</text><line x1=\"70\" y1=\"192.0\" x2=\"420.0\" y2=\"192.0\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"196.0\" text-anchor=\"end\">0.0050</text><line x1=\"70\" y1=\"163.0\" x2=\"420.0\" y2=\"163.0\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"167.0\" text-anchor=\"end\">0.0075</text><line x1=\"70\" y1=\"134.1\" x2=\"420.0\" y2=\"134.1\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"138.1\" text-anchor=\"end\">0.0100</text><line x1=\"70\" y1=\"105.1\" x2=\"420.0\" y2=\"105.1\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"109.1\" text-anchor=\"end\">0.0125</text><line x1=\"70\" y1=\"76.1\" x2=\"420.0\" y2=\"76.1\" stroke=\"#000\" stroke-dasharray=\"4 3\" stroke-width=\"0.6\"/><text x=\"66\" y=\"80.1\" text-anchor=\"end\">0.0150</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-BASIC-18",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-basic",
+   "no": 18,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 17,
+   "stem": "（2025高一下·全国·专题练习）据了解，某公司的33名职工月工资（单位：元）如下表：董事长1人、工资11000；副董事长1人、工资10000；董事2人、工资9000；总经理1人、工资8000；经理5人、工资6500；管理员3人、工资5500；职员20人、工资4000。\n(1)求该公司职工月工资的平均数、中位数、众数。\n(2)假设副董事长的工资从10000元提升到20000元，董事长的工资从11000元提升到30000元，那么新的平均数、中位数、众数又是什么？（精确到元）\n(3)你认为哪个统计量更能反映这个公司员工的工资水平？结合此问题谈一谈你的看法。",
+   "options": null,
+   "answer": "(1)平均数约5333元，中位数4000元，众数4000元；(2)平均数约6212元，中位数4000元，众数4000元；(3)中位数（或众数）更能反映",
+   "analysis": "（自制参考答案）(1)工资总和为11000+10000+2·9000+8000+5·6500+3·5500+20·4000=176000元，平均数为176000/33≈5333元。33个数据从小到大排列，第17个为4000（职员20人工资均为4000），中位数为4000元；4000出现次数最多（20次），众数为4000元。(2)工资总和增加(20000-10000)+(30000-11000)=29000元，新总和为205000元，新平均数为205000/33≈6212元；排序后第17个仍为4000，中位数仍为4000元，众数仍为4000元。(3)中位数（或众数）更能反映该公司员工的工资水平。平均数受董事长、副董事长等少数高工资的极端值影响较大，5333元（涨薪后6212元）明显高于大多数员工（20名职员）的实际工资4000元；而中位数和众数均为4000元，不受极端值影响，更能代表大多数员工的工资水平。",
+   "tags": [
+    "必修二第九章·统计",
+    "众数、中位数、平均数",
+    "两组数据数字特征的比较",
+    "统计案例的完整分析流程",
+    "极端值影响"
+   ],
+   "checkpointTags": [
+    "众数、中位数、平均数",
+    "两组数据数字特征的比较",
+    "统计案例的完整分析流程"
+   ],
+   "source": "数学必修第二册第九章《统计》基础巩固卷第18题（小红书公开帖）"
+  }
+ ]
+}

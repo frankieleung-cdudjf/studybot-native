@@ -1,0 +1,663 @@
+{
+ "paper": {
+  "id": "mock-xhs15-math-bixiu2-ch6-a",
+  "province": "全国",
+  "subject": "数学",
+  "year": 2025,
+  "duration": 120,
+  "title": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）",
+  "answerNote": "图片f14-f19为试卷（卷面标题未印A卷字样，A卷为批次标识）；无答案，全部自制参考答案并逐题独立复算，解析以「（自制参考答案）」开头。单选8题、多选4题、填空4题、解答6题（第17题10分，其余解答题每题12分），入库22题，跳过0题，分值合计150分。卷面未标注时长，duration按120分钟入库。第3、11、14题等图依赖题已在题干转述图形构成并附重绘SVG；第9题C选项含t=1/2时两向量同向（夹角为0）的情形、第12题C选项面积未被比例条件唯一确定，解析已明示。",
+  "totalScore": 150
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-01",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 1,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "下列说法正确的是（　）",
+   "options": [
+    "A. 若|a⃗|>|b⃗|，则a⃗>b⃗",
+    "B. 若|a⃗|=|b⃗|，则a⃗=b⃗",
+    "C. 若a⃗=b⃗，则a⃗//b⃗",
+    "D. 若a⃗≠b⃗，则a⃗、b⃗不是共线向量"
+   ],
+   "answer": "C",
+   "analysis": "（自制参考答案）向量不能比较大小，A错；模相等方向未必相同，B错；相等向量方向相同，故共线（平行），C对；不相等的向量仍可共线，D错。故选C。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "零向量、单位向量、相等向量与共线向量",
+    "向量概念的辨析题",
+    "相等向量与共线向量"
+   ],
+   "checkpointTags": [
+    "零向量、单位向量、相等向量与共线向量",
+    "向量概念的辨析题"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第1题（2023·全国·高三专题练习，小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-02",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 2,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "如图，在四边形ABCD中，E、F分别为AB、CD的中点，若向量AD=a⃗，向量BC=b⃗，则向量EF=（　）",
+   "options": [
+    "A. (1/2)a⃗+(1/2)b⃗",
+    "B. (1/2)a⃗-(1/2)b⃗",
+    "C. (1/2)a⃗+(3/2)b⃗",
+    "D. (1/2)a⃗-(3/2)b⃗"
+   ],
+   "answer": "A",
+   "analysis": "（自制参考答案）向量EF=向量EA+向量AD+向量DF=-(1/2)向量AB+a⃗+(1/2)向量CD；又向量EF=向量EB+向量BC+向量CF=(1/2)向量AB+b⃗-(1/2)向量CD。两式相加得2向量EF=a⃗+b⃗，故向量EF=(1/2)a⃗+(1/2)b⃗。故选A。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "向量的加法与减法（三角形法则、平行四边形法则）",
+    "定比分点与中点坐标 *",
+    "中点向量公式"
+   ],
+   "checkpointTags": [
+    "向量的加法与减法（三角形法则、平行四边形法则）",
+    "定比分点与中点坐标 *"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第2题（2023春·全国·高三校联考开学考试，小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"250\" viewBox=\"0 0 400 250\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"400\" height=\"250\" fill=\"white\"/><polygon points=\"70.0,210.0 330.0,210.0 290.0,110.0 185.0,55.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linejoin=\"round\" /><line x1=\"200.0\" y1=\"210.0\" x2=\"237.5\" y2=\"82.5\" stroke=\"#111\" stroke-width=\"1.8\" /><circle cx=\"200.0\" cy=\"210.0\" r=\"3\" fill=\"#111\"/><circle cx=\"237.5\" cy=\"82.5\" r=\"3\" fill=\"#111\"/><text x=\"55.0\" y=\"225.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">A</text><text x=\"345.0\" y=\"225.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">B</text><text x=\"308.0\" y=\"112.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">C</text><text x=\"185.0\" y=\"40.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">D</text><text x=\"200.0\" y=\"232.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">E</text><text x=\"253.5\" y=\"78.5\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">F</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"250\" viewBox=\"0 0 400 250\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"400\" height=\"250\" fill=\"white\"/><polygon points=\"70.0,210.0 330.0,210.0 290.0,110.0 185.0,55.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linejoin=\"round\" /><line x1=\"200.0\" y1=\"210.0\" x2=\"237.5\" y2=\"82.5\" stroke=\"#111\" stroke-width=\"1.8\" /><circle cx=\"200.0\" cy=\"210.0\" r=\"3\" fill=\"#111\"/><circle cx=\"237.5\" cy=\"82.5\" r=\"3\" fill=\"#111\"/><text x=\"55.0\" y=\"225.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">A</text><text x=\"345.0\" y=\"225.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">B</text><text x=\"308.0\" y=\"112.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">C</text><text x=\"185.0\" y=\"40.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">D</text><text x=\"200.0\" y=\"232.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">E</text><text x=\"253.5\" y=\"78.5\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">F</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-03",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 3,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "2022年北京冬奥会开幕式中，当《雪花》这个节目开始后，一片巨大的“雪花”呈现在舞台中央，十分壮观。理论上，一片雪花的周长可以无限长，围成雪花的曲线称作“雪花曲线”，又称“科赫曲线”，是瑞典数学家科赫在1904年研究的一种分形曲线。如图是“雪花曲线”的一种形成过程：从一个正三角形开始，把每条边分成三等份，然后以各边的中间一段为底边分别向外作正三角形，再去掉底边，重复进行这一过程。已知图①中正三角形的边长为3，则图③中向量OM·向量ON的值为（　）（图③中O为原正三角形的左下顶点，M、N为图中标出的两个顶点，见图）",
+   "options": [
+    "A. 3√3",
+    "B. 6√3",
+    "C. 6",
+    "D. 6√2"
+   ],
+   "answer": "C",
+   "analysis": "（自制参考答案）以O为原点、原正三角形底边为x轴建立坐标系，原正三角形另两顶点为(3,0)、(3/2,3√3/2)。两次迭代后，由图形的顶点位置可读得M(1,√3)、N(5/2,7√3/6)（M为左上方凹顶点，N为右上边小正三角形的顶点）。故向量OM·向量ON=1·(5/2)+√3·(7√3/6)=5/2+7/2=6。故选C。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "数量积的坐标表示（模、夹角、垂直）",
+    "向量的数量积的概念与几何意义",
+    "科赫雪花曲线",
+    "坐标法求数量积"
+   ],
+   "checkpointTags": [
+    "数量积的坐标表示（模、夹角、垂直）",
+    "向量的数量积的概念与几何意义"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第3题（2023·江苏苏州·苏州中学校考模拟预测，小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"430\" height=\"385\" viewBox=\"0 0 430 385\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"430\" height=\"385\" fill=\"white\"/><polygon points=\"60.0,290.0 91.7,290.0 107.5,317.4 123.3,290.0 155.0,290.0 170.8,317.4 155.0,344.8 186.7,344.8 202.5,372.3 218.3,344.8 250.0,344.8 234.2,317.4 250.0,290.0 281.7,290.0 297.5,317.4 313.3,290.0 345.0,290.0 329.2,262.6 345.0,235.2 313.3,235.2 297.5,207.7 313.3,180.3 345.0,180.3 329.2,152.9 345.0,125.5 313.3,125.5 297.5,98.0 281.7,125.5 250.0,125.5 234.2,98.0 250.0,70.6 218.3,70.6 202.5,43.2 186.7,70.6 155.0,70.6 170.8,98.0 155.0,125.5 123.3,125.5 107.5,98.0 91.7,125.5 60.0,125.5 75.8,152.9 60.0,180.3 91.7,180.3 107.5,207.7 91.7,235.2 60.0,235.2 75.8,262.6\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linejoin=\"round\" /><line x1=\"60.0\" y1=\"290.0\" x2=\"155.0\" y2=\"125.5\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"60.0\" y1=\"290.0\" x2=\"297.5\" y2=\"98.0\" stroke=\"#111\" stroke-width=\"1.8\" /><circle cx=\"60.0\" cy=\"290.0\" r=\"3\" fill=\"#111\"/><circle cx=\"155.0\" cy=\"125.5\" r=\"3\" fill=\"#111\"/><circle cx=\"297.5\" cy=\"98.0\" r=\"3\" fill=\"#111\"/><text x=\"46.0\" y=\"296.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">O</text><text x=\"171.0\" y=\"129.5\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">M</text><text x=\"311.5\" y=\"92.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">N</text><text x=\"215.0\" y=\"372.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">图③（第二次迭代）</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"430\" height=\"385\" viewBox=\"0 0 430 385\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"430\" height=\"385\" fill=\"white\"/><polygon points=\"60.0,290.0 91.7,290.0 107.5,317.4 123.3,290.0 155.0,290.0 170.8,317.4 155.0,344.8 186.7,344.8 202.5,372.3 218.3,344.8 250.0,344.8 234.2,317.4 250.0,290.0 281.7,290.0 297.5,317.4 313.3,290.0 345.0,290.0 329.2,262.6 345.0,235.2 313.3,235.2 297.5,207.7 313.3,180.3 345.0,180.3 329.2,152.9 345.0,125.5 313.3,125.5 297.5,98.0 281.7,125.5 250.0,125.5 234.2,98.0 250.0,70.6 218.3,70.6 202.5,43.2 186.7,70.6 155.0,70.6 170.8,98.0 155.0,125.5 123.3,125.5 107.5,98.0 91.7,125.5 60.0,125.5 75.8,152.9 60.0,180.3 91.7,180.3 107.5,207.7 91.7,235.2 60.0,235.2 75.8,262.6\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linejoin=\"round\" /><line x1=\"60.0\" y1=\"290.0\" x2=\"155.0\" y2=\"125.5\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"60.0\" y1=\"290.0\" x2=\"297.5\" y2=\"98.0\" stroke=\"#111\" stroke-width=\"1.8\" /><circle cx=\"60.0\" cy=\"290.0\" r=\"3\" fill=\"#111\"/><circle cx=\"155.0\" cy=\"125.5\" r=\"3\" fill=\"#111\"/><circle cx=\"297.5\" cy=\"98.0\" r=\"3\" fill=\"#111\"/><text x=\"46.0\" y=\"296.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">O</text><text x=\"171.0\" y=\"129.5\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">M</text><text x=\"311.5\" y=\"92.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">N</text><text x=\"215.0\" y=\"372.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">图③（第二次迭代）</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-04",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 4,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "若向量a⃗、b⃗满足|a⃗|=1，|b⃗|=√2，a⃗⊥(a⃗+b⃗)，则a⃗与b⃗的夹角为（　）",
+   "options": [
+    "A. π/4",
+    "B. π/3",
+    "C. 3π/4",
+    "D. 5π/6"
+   ],
+   "answer": "C",
+   "analysis": "（自制参考答案）由a⃗·(a⃗+b⃗)=0得|a⃗|²+a⃗·b⃗=0，即1+1·√2cosθ=0，cosθ=-√2/2。夹角θ∈[0,π]，故θ=3π/4。故选C。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "数量积判定垂直与求投影",
+    "数量积的运算律与夹角、模的计算",
+    "垂直求夹角"
+   ],
+   "checkpointTags": [
+    "数量积判定垂直与求投影",
+    "数量积的运算律与夹角、模的计算"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第4题（2023·全国·高三专题练习，小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-05",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 5,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "已知△ABC的三个内角A、B、C的对边分别为a、b、c，且6a=5c+6b·cosC，则cosB=（　）",
+   "options": [
+    "A. 7/8",
+    "B. 5/6",
+    "C. 3/4",
+    "D. 2/3"
+   ],
+   "answer": "B",
+   "analysis": "（自制参考答案）由余弦定理cosC=(a²+b²-c²)/(2ab)，代入6a=5c+6b·cosC得6a=5c+3(a²+b²-c²)/a，整理得a²-b²+c²=5ac/3。故cosB=(a²+c²-b²)/(2ac)=(5ac/3)/(2ac)=5/6。故选B。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "余弦定理及其推论",
+    "边角互化与齐次式处理",
+    "余弦定理边角互化"
+   ],
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "边角互化与齐次式处理"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第5题（2023·全国·高三专题练习，小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-06",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 6,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "已知O是平面上的一个定点，A、B、C是平面上不共线的三点，动点P满足向量OP=向量OA+λ(向量AB/|向量AB|+向量AC/|向量AC|)（λ∈R），则点P的轨迹一定经过△ABC的（　）",
+   "options": [
+    "A. 重心",
+    "B. 外心",
+    "C. 内心",
+    "D. 垂心"
+   ],
+   "answer": "C",
+   "analysis": "（自制参考答案）向量AB/|向量AB|与向量AC/|向量AC|是沿AB、AC方向的单位向量，其和的方向平分∠BAC。故点P在∠BAC的平分线上，轨迹一定经过△ABC的内心。故选C。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "向量的加法与减法（三角形法则、平行四边形法则）",
+    "平面向量综合问题（几何图形中的向量表示与最值）",
+    "单位向量与角平分线",
+    "内心"
+   ],
+   "checkpointTags": [
+    "向量的加法与减法（三角形法则、平行四边形法则）",
+    "平面向量综合问题（几何图形中的向量表示与最值）"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第6题（2023·全国·高三专题练习，小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-07",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 7,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "已知△ABC的内角A、B、C所对的边分别为a、b、c，且C=60°，a=3，S△ABC=15√3/4，则AB边上的中线长为（　）",
+   "options": [
+    "A. 49",
+    "B. 7",
+    "C. 49/4",
+    "D. 7/2"
+   ],
+   "answer": "D",
+   "analysis": "（自制参考答案）S△ABC=(1/2)ab·sinC=(1/2)·3·b·(√3/2)=15√3/4，得b=5。由余弦定理c²=a²+b²-2ab·cosC=9+25-15=19。设AB边上的中线长为m，由中线长公式m²=(2a²+2b²-c²)/4=(18+50-19)/4=49/4，故m=7/2。故选D。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "三角形面积公式体系",
+    "余弦定理及其推论",
+    "中线长公式"
+   ],
+   "checkpointTags": [
+    "三角形面积公式体系",
+    "余弦定理及其推论"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第7题（2023·全国·高三专题练习，小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-08",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 8,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "奔驰定理：已知O是△ABC内的一点，若△BOC、△AOC、△AOB的面积分别记为S₁、S₂、S₃，则S₁·向量OA+S₂·向量OB+S₃·向量OC=0⃗。“奔驰定理”是平面向量中一个非常优美的结论，这个定理对应的图形与“奔驰”轿车的logo很相似，故形象地称其为“奔驰定理”。如图，已知O是△ABC的垂心，且向量OA+2向量OB+4向量OC=0⃗，则cosB=（　）",
+   "options": [
+    "A. √2/3",
+    "B. 1/3",
+    "C. 2/3",
+    "D. √3/3"
+   ],
+   "answer": "A",
+   "analysis": "（自制参考答案）由奔驰定理与已知式比较系数得S₁:S₂:S₃=1:2:4。O为垂心时S₁:S₂:S₃=tanA:tanB:tanC（由S△BOC=2R²sinA·cosB·cosC等三式相除可得），故tanB=2tanA，tanC=4tanA。由A+B+C=π得tan(A+B)=-tanC，即3tanA/(1-2tan²A)=-4tanA，解得tan²A=7/8（A为锐角）。于是tanB=2tanA=√14/2，cosB=1/√(1+tan²B)=√2/3。故选A。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "平面向量综合问题（几何图形中的向量表示与最值）",
+    "三角形面积公式体系",
+    "奔驰定理",
+    "垂心与面积比"
+   ],
+   "checkpointTags": [
+    "平面向量综合问题（几何图形中的向量表示与最值）",
+    "三角形面积公式体系"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第8题（2023·全国·高三专题练习，小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"270\" viewBox=\"0 0 400 270\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"400\" height=\"270\" fill=\"white\"/><polygon points=\"215.0,45.0 55.0,235.0 330.0,235.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linejoin=\"round\" /><line x1=\"215.0\" y1=\"45.0\" x2=\"235.0\" y2=\"185.0\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"55.0\" y1=\"235.0\" x2=\"235.0\" y2=\"185.0\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"330.0\" y1=\"235.0\" x2=\"235.0\" y2=\"185.0\" stroke=\"#111\" stroke-width=\"1.8\" /><circle cx=\"235.0\" cy=\"185.0\" r=\"3\" fill=\"#111\"/><text x=\"215.0\" y=\"32.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">A</text><text x=\"42.0\" y=\"252.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">B</text><text x=\"345.0\" y=\"252.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">C</text><text x=\"252.0\" y=\"190.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">O</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"270\" viewBox=\"0 0 400 270\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"400\" height=\"270\" fill=\"white\"/><polygon points=\"215.0,45.0 55.0,235.0 330.0,235.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linejoin=\"round\" /><line x1=\"215.0\" y1=\"45.0\" x2=\"235.0\" y2=\"185.0\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"55.0\" y1=\"235.0\" x2=\"235.0\" y2=\"185.0\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"330.0\" y1=\"235.0\" x2=\"235.0\" y2=\"185.0\" stroke=\"#111\" stroke-width=\"1.8\" /><circle cx=\"235.0\" cy=\"185.0\" r=\"3\" fill=\"#111\"/><text x=\"215.0\" y=\"32.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">A</text><text x=\"42.0\" y=\"252.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">B</text><text x=\"345.0\" y=\"252.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">C</text><text x=\"252.0\" y=\"190.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">O</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-09",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 9,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "已知向量a⃗=(-2,1)，b⃗=(-1,t)，则下列说法正确的是（　）",
+   "options": [
+    "A. 若a⃗⊥b⃗，则t的值为-2",
+    "B. 若a⃗//b⃗，则t的值为1/2",
+    "C. 若0<t<2，则a⃗与b⃗的夹角为锐角",
+    "D. 若(a⃗+b⃗)⊥(a⃗-b⃗)，则|a⃗+b⃗|/|a⃗-b⃗|=1"
+   ],
+   "answer": "AB",
+   "analysis": "（自制参考答案）A：a⃗·b⃗=2+t=0得t=-2，正确。B：由(-2)t-1·(-1)=0得t=1/2，正确。C：t=1/2时a⃗=2b⃗，两向量同向、夹角为0，不是锐角，故C错误。D：(a⃗+b⃗)·(a⃗-b⃗)=|a⃗|²-|b⃗|²=5-(1+t²)=0得t=±2；t=2时|a⃗+b⃗|/|a⃗-b⃗|=|(-3,3)|/|(-1,-1)|=3≠1，故D错误。故选AB。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "数量积的坐标表示（模、夹角、垂直）",
+    "向量共线的坐标表示",
+    "坐标运算辨析"
+   ],
+   "checkpointTags": [
+    "数量积的坐标表示（模、夹角、垂直）",
+    "向量共线的坐标表示"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第9题（2023·全国·高三专题练习，小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-10",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 10,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "已知△ABC中，角A、B、C所对的边分别为a、b、c，下列条件中，能使△ABC的形状唯一确定的有（　）",
+   "options": [
+    "A. a=2，b=3，∠C=60°",
+    "B. a=1，b=√2，∠A=30°",
+    "C. a=1，∠B=30°，∠C=45°",
+    "D. a=3，b=2，∠A=30°"
+   ],
+   "answer": "ACD",
+   "analysis": "（自制参考答案）A为两边及夹角，三角形唯一确定；C为两角及一边，唯一确定；D中由正弦定理sinB=b·sinA/a=1/3且a>b得B<A=30°，B唯一确定，三角形唯一确定。B中sinB=b·sinA/a=√2/2，B=45°或135°均合题意，有两解。故选ACD。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "正弦定理",
+    "解的个数判定"
+   ],
+   "checkpointTags": [
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "正弦定理"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第10题（2023·全国·高三专题练习，小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-11",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 11,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "中华人民共和国的国旗图案是由五颗五角星组成，这些五角星的位置关系象征着中国共产党领导下的革命与人民大团结。如图，五角星是由五个全等且顶角为36°的等腰三角形和一个正五边形组成。已知当AB=2时，BD=√5-1，则下列结论正确的为（　）（图中A为上方顶点，C、I为左右顶点，E、G为下方顶点，B、J为CI与两腰的交点，D、H、F为内部交点，见图）",
+   "options": [
+    "A. |向量DE|=|向量DH|",
+    "B. 向量AF·向量BJ=0",
+    "C. 向量AH=((√5+1)/2)向量AB",
+    "D. 向量CB+向量CD=向量JC-向量JH"
+   ],
+   "answer": "AB",
+   "analysis": "（自制参考答案）由正五角星的黄金分割关系及对称性：DE与DH均为五角星一条边被交点分出的较长段，长度相等，A正确；AF沿五角星的对称轴方向，BJ为水平方向（正五边形上边），两者垂直，数量积为0，B正确；|AH|/|AB|=(√5+1)/2只对长度成立，向量AH与向量AB方向不同（分别沿AG、AE方向），向量等式不成立，C错误；由坐标或对称性可验向量CB+向量CD=-(向量JC-向量JH)≠向量JC-向量JH，D错误。故选AB。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "向量的数量积的概念与几何意义",
+    "平面向量综合问题（几何图形中的向量表示与最值）",
+    "五角星黄金分割",
+    "向量等式与长度等式辨析"
+   ],
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "平面向量综合问题（几何图形中的向量表示与最值）"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第11题（2023·全国·高三专题练习，小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"330\" viewBox=\"0 0 400 330\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"400\" height=\"330\" fill=\"white\"/><line x1=\"200.0\" y1=\"35.0\" x2=\"123.6\" y2=\"270.2\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"123.6\" y1=\"270.2\" x2=\"323.6\" y2=\"124.8\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"323.6\" y1=\"124.8\" x2=\"76.4\" y2=\"124.8\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"76.4\" y1=\"124.8\" x2=\"276.4\" y2=\"270.2\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"276.4\" y1=\"270.2\" x2=\"200.0\" y2=\"35.0\" stroke=\"#111\" stroke-width=\"1.8\" /><circle cx=\"200.0\" cy=\"35.0\" r=\"3\" fill=\"#111\"/><text x=\"200.0\" y=\"25.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">A</text><circle cx=\"323.6\" cy=\"124.8\" r=\"3\" fill=\"#111\"/><text x=\"339.6\" y=\"129.8\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">I</text><circle cx=\"276.4\" cy=\"270.2\" r=\"3\" fill=\"#111\"/><text x=\"284.4\" y=\"292.2\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">G</text><circle cx=\"123.6\" cy=\"270.2\" r=\"3\" fill=\"#111\"/><text x=\"115.6\" y=\"292.2\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">E</text><circle cx=\"76.4\" cy=\"124.8\" r=\"3\" fill=\"#111\"/><text x=\"60.4\" y=\"129.8\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">C</text><circle cx=\"170.8\" cy=\"124.8\" r=\"3\" fill=\"#111\"/><text x=\"166.8\" y=\"116.8\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">B</text><circle cx=\"229.2\" cy=\"124.8\" r=\"3\" fill=\"#111\"/><text x=\"235.2\" y=\"116.8\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">J</text><circle cx=\"152.8\" cy=\"180.3\" r=\"3\" fill=\"#111\"/><text x=\"136.8\" y=\"184.3\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">D</text><circle cx=\"247.2\" cy=\"180.3\" r=\"3\" fill=\"#111\"/><text x=\"263.2\" y=\"184.3\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">H</text><circle cx=\"200.0\" cy=\"214.7\" r=\"3\" fill=\"#111\"/><text x=\"200.0\" y=\"234.7\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">F</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"330\" viewBox=\"0 0 400 330\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"400\" height=\"330\" fill=\"white\"/><line x1=\"200.0\" y1=\"35.0\" x2=\"123.6\" y2=\"270.2\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"123.6\" y1=\"270.2\" x2=\"323.6\" y2=\"124.8\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"323.6\" y1=\"124.8\" x2=\"76.4\" y2=\"124.8\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"76.4\" y1=\"124.8\" x2=\"276.4\" y2=\"270.2\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"276.4\" y1=\"270.2\" x2=\"200.0\" y2=\"35.0\" stroke=\"#111\" stroke-width=\"1.8\" /><circle cx=\"200.0\" cy=\"35.0\" r=\"3\" fill=\"#111\"/><text x=\"200.0\" y=\"25.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">A</text><circle cx=\"323.6\" cy=\"124.8\" r=\"3\" fill=\"#111\"/><text x=\"339.6\" y=\"129.8\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">I</text><circle cx=\"276.4\" cy=\"270.2\" r=\"3\" fill=\"#111\"/><text x=\"284.4\" y=\"292.2\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">G</text><circle cx=\"123.6\" cy=\"270.2\" r=\"3\" fill=\"#111\"/><text x=\"115.6\" y=\"292.2\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">E</text><circle cx=\"76.4\" cy=\"124.8\" r=\"3\" fill=\"#111\"/><text x=\"60.4\" y=\"129.8\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">C</text><circle cx=\"170.8\" cy=\"124.8\" r=\"3\" fill=\"#111\"/><text x=\"166.8\" y=\"116.8\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">B</text><circle cx=\"229.2\" cy=\"124.8\" r=\"3\" fill=\"#111\"/><text x=\"235.2\" y=\"116.8\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">J</text><circle cx=\"152.8\" cy=\"180.3\" r=\"3\" fill=\"#111\"/><text x=\"136.8\" y=\"184.3\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">D</text><circle cx=\"247.2\" cy=\"180.3\" r=\"3\" fill=\"#111\"/><text x=\"263.2\" y=\"184.3\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">H</text><circle cx=\"200.0\" cy=\"214.7\" r=\"3\" fill=\"#111\"/><text x=\"200.0\" y=\"234.7\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">F</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-12",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 12,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "已知△ABC的内角分别为A、B、C，满足sinA:sinB:sinC=ln2:ln4:lnt（t>0），且向量CA·向量CB=m·|向量AB|²（m∈R），则以下说法中正确的有（　）",
+   "options": [
+    "A. 若△ABC为直角三角形，则t=2^√5",
+    "B. 若m=1/8，则△ABC为等腰三角形",
+    "C. 若t=4，则△ABC的面积为(√15/4)ln²2",
+    "D. 若C>π/2，则-2/9<m<0"
+   ],
+   "answer": "BD",
+   "analysis": "（自制参考答案）由正弦定理a:b:c=ln2:ln4:lnt=1:2:k，其中k=lnt/ln2。向量CA·向量CB=(a²+b²-c²)/2，|向量AB|²=c²，故按比例取a=1、b=2、c=k得m=(5-k²)/(2k²)。A：直角三角形可为b为斜边（1+k²=4，t=2^√3）或c为斜边（k²=5，t=2^√5），A错误。B：m=1/8得k²=4，k=2，b=c，等腰，B正确。C：t=4只确定三边之比1:2:2，面积随相似比变化、未被唯一确定，C错误。D：C>π/2得k²>5，又三角形不等式k<3，故m=5/(2k²)-1/2∈(-2/9,0)，D正确。故选BD。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "正弦定理",
+    "边角互化与齐次式处理",
+    "数量积的运算律与夹角、模的计算",
+    "对数比与边比",
+    "面积未定辨析"
+   ],
+   "checkpointTags": [
+    "正弦定理",
+    "边角互化与齐次式处理",
+    "数量积的运算律与夹角、模的计算"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第12题（2022秋·湖北武汉·高一华中师大一附中校考期中，小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-13",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 13,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "已知a⃗=(2,-1)，b⃗=(0,1)，则2a⃗-b⃗与b⃗夹角的余弦值为______。",
+   "options": null,
+   "answer": "-3/5",
+   "analysis": "（自制参考答案）2a⃗-b⃗=(4,-3)，(2a⃗-b⃗)·b⃗=-3，|2a⃗-b⃗|=5，|b⃗|=1，故夹角余弦值为-3/(5·1)=-3/5。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "数量积的坐标表示（模、夹角、垂直）",
+    "向量的坐标表示与坐标运算",
+    "坐标求夹角余弦"
+   ],
+   "checkpointTags": [
+    "数量积的坐标表示（模、夹角、垂直）",
+    "向量的坐标表示与坐标运算"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第13题（2023春·山东济南·高三统考期中，小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-14",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 14,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "赵爽是我国古代数学家，大约在公元222年，他为《周髀算经》一书作序时，介绍了“赵爽弦图”——由四个全等的直角三角形与一个小正方形拼成的一个大正方形，如图1所示。类比“赵爽弦图”，可构造如图2所示的图形，它是由3个全等的三角形与中间一个小等边三角形拼成的一个大等边三角形。在△ABC中，若AF=2，FD=4，则AB=______。（图2中大等边三角形为ABC，中间小等边三角形为DEF，三个全等三角形为△ABD、△BCE、△CAF，F在AD上，见图）",
+   "options": null,
+   "answer": "2√13",
+   "analysis": "（自制参考答案）由拼图关系，三个全等三角形为△ABD、△BCE、△CAF，中间小等边三角形为△DEF，且F在AD上、E在CF上。由全等关系EC=AF=2，故FC=FE+EC=FD+EC=4+2=6。∠AFC与小等边三角形的内角∠EFD互补（FA与FD反向、FC与FE同向），故∠AFC=120°。在△CAF中由余弦定理AC²=AF²+FC²-2·AF·FC·cos120°=4+36+12=52，故AB=AC=2√13。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "余弦定理及其推论",
+    "平面向量综合问题（几何图形中的向量表示与最值）",
+    "赵爽弦图类比",
+    "全等三角形拼图"
+   ],
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "平面向量综合问题（几何图形中的向量表示与最值）"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第14题（2023·全国·高三专题练习，小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"232\" viewBox=\"0 0 520 232\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"520\" height=\"232\" fill=\"white\"/><polygon points=\"30.0,165.0 170.0,165.0 170.0,25.0 30.0,25.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linejoin=\"round\" /><polygon points=\"80.4,97.8 102.8,114.6 119.6,92.2 97.2,75.4\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linejoin=\"round\" /><line x1=\"30.0\" y1=\"165.0\" x2=\"80.4\" y2=\"97.8\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"170.0\" y1=\"165.0\" x2=\"80.4\" y2=\"97.8\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"170.0\" y1=\"165.0\" x2=\"102.8\" y2=\"114.6\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"170.0\" y1=\"25.0\" x2=\"102.8\" y2=\"114.6\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"170.0\" y1=\"25.0\" x2=\"119.6\" y2=\"92.2\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"30.0\" y1=\"25.0\" x2=\"119.6\" y2=\"92.2\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"30.0\" y1=\"25.0\" x2=\"97.2\" y2=\"75.4\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"30.0\" y1=\"165.0\" x2=\"97.2\" y2=\"75.4\" stroke=\"#111\" stroke-width=\"1.8\" /><text x=\"100.0\" y=\"200.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">图1</text><polygon points=\"240.0,198.0 441.9,198.0 341.0,23.1\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linejoin=\"round\" /><polygon points=\"403.1,157.6 325.4,76.9 294.4,184.5\" fill=\"#bbb\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linejoin=\"round\" /><line x1=\"240.0\" y1=\"198.0\" x2=\"403.1\" y2=\"157.6\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"441.9\" y1=\"198.0\" x2=\"325.4\" y2=\"76.9\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"341.0\" y1=\"23.1\" x2=\"294.4\" y2=\"184.5\" stroke=\"#111\" stroke-width=\"1.8\" /><text x=\"228.0\" y=\"204.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">A</text><text x=\"453.9\" y=\"204.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">B</text><text x=\"341.0\" y=\"13.1\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">C</text><text x=\"417.1\" y=\"161.6\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">D</text><text x=\"339.4\" y=\"76.9\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">E</text><text x=\"280.4\" y=\"188.5\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">F</text><text x=\"360.0\" y=\"220.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">图2</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"232\" viewBox=\"0 0 520 232\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"520\" height=\"232\" fill=\"white\"/><polygon points=\"30.0,165.0 170.0,165.0 170.0,25.0 30.0,25.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linejoin=\"round\" /><polygon points=\"80.4,97.8 102.8,114.6 119.6,92.2 97.2,75.4\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linejoin=\"round\" /><line x1=\"30.0\" y1=\"165.0\" x2=\"80.4\" y2=\"97.8\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"170.0\" y1=\"165.0\" x2=\"80.4\" y2=\"97.8\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"170.0\" y1=\"165.0\" x2=\"102.8\" y2=\"114.6\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"170.0\" y1=\"25.0\" x2=\"102.8\" y2=\"114.6\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"170.0\" y1=\"25.0\" x2=\"119.6\" y2=\"92.2\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"30.0\" y1=\"25.0\" x2=\"119.6\" y2=\"92.2\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"30.0\" y1=\"25.0\" x2=\"97.2\" y2=\"75.4\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"30.0\" y1=\"165.0\" x2=\"97.2\" y2=\"75.4\" stroke=\"#111\" stroke-width=\"1.8\" /><text x=\"100.0\" y=\"200.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">图1</text><polygon points=\"240.0,198.0 441.9,198.0 341.0,23.1\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linejoin=\"round\" /><polygon points=\"403.1,157.6 325.4,76.9 294.4,184.5\" fill=\"#bbb\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linejoin=\"round\" /><line x1=\"240.0\" y1=\"198.0\" x2=\"403.1\" y2=\"157.6\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"441.9\" y1=\"198.0\" x2=\"325.4\" y2=\"76.9\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"341.0\" y1=\"23.1\" x2=\"294.4\" y2=\"184.5\" stroke=\"#111\" stroke-width=\"1.8\" /><text x=\"228.0\" y=\"204.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">A</text><text x=\"453.9\" y=\"204.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">B</text><text x=\"341.0\" y=\"13.1\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">C</text><text x=\"417.1\" y=\"161.6\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">D</text><text x=\"339.4\" y=\"76.9\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">E</text><text x=\"280.4\" y=\"188.5\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">F</text><text x=\"360.0\" y=\"220.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">图2</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-15",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 15,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "已知|a⃗|=√2，|b⃗|=1，a⃗与b⃗的夹角为45°，若向量(2a⃗-λb⃗)与(λa⃗-3b⃗)的夹角是锐角，则实数λ的取值范围是______。",
+   "options": null,
+   "answer": "(1,√6)∪(√6,6)",
+   "analysis": "（自制参考答案）a⃗·b⃗=√2·1·cos45°=1。(2a⃗-λb⃗)·(λa⃗-3b⃗)=2λ|a⃗|²-(6+λ²)a⃗·b⃗+3λ|b⃗|²=-λ²+7λ-6。夹角为锐角需数量积大于0且两向量不同向：-λ²+7λ-6>0得1<λ<6；两向量同向共线时由系数比2/λ=λ/3得λ=√6（在该区间内），须排除。故λ∈(1,√6)∪(√6,6)。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "数量积的运算律与夹角、模的计算",
+    "向量共线定理",
+    "锐角条件与共线排除"
+   ],
+   "checkpointTags": [
+    "数量积的运算律与夹角、模的计算",
+    "向量共线定理"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第15题（2023·全国·高三专题练习，小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-16",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 16,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "在△ABC中，角A、B、C所对的边分别是a、b、c，已知(2sinA-sinC)/sinC=(a²+b²-c²)/(a²+c²-b²)，则sin²A+sin²C的最大值为______；设D是AC上一点，且AD:DC=1:2，BD=1，则a+3c的最大值为______。",
+   "options": null,
+   "answer": "3/2；√21",
+   "analysis": "（自制参考答案）右边=(2ab·cosC)/(2ac·cosB)=sinB·cosC/(sinC·cosB)，故2sinA-sinC=sinB·cosC/cosB。由sinA=sin(B+C)展开整理得(2cosB-1)sinA=0，故cosB=1/2，B=60°，A+C=120°。sin²A+sin²C=1-(cos2A+cos2C)/2=1-cos(A+C)cos(A-C)=1+(1/2)cos(A-C)≤3/2。由D分AC为1:2及向量关系得|2向量BA+向量BC|=3，平方得4c²+a²+2ac=9。由恒等式(7/3)(a²+2ac+4c²)-(a+3c)²=(2a-c)²/3≥0得(a+3c)²≤(7/3)·9=21（等号在c=2a时成立），故a+3c的最大值为√21。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "边角互化与齐次式处理",
+    "解三角形中的范围与最值问题",
+    "余弦定理及其推论",
+    "定比分点向量",
+    "柯西不等式求最值"
+   ],
+   "checkpointTags": [
+    "边角互化与齐次式处理",
+    "解三角形中的范围与最值问题",
+    "余弦定理及其推论"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第16题（2023·全国·高三专题练习，小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-17",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 17,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 10,
+   "stem": "已知向量a⃗=(2,3)，|b⃗|=2√13。(1)若a⃗//b⃗，求b⃗的坐标；(2)若(5a⃗-2b⃗)⊥(a⃗+b⃗)，求a⃗与b⃗的夹角。",
+   "options": null,
+   "answer": "(1)b⃗=(4,6)或(-4,-6)；(2)π/3",
+   "analysis": "（自制参考答案）(1)设b⃗=λa⃗=(2λ,3λ)，由|b⃗|=|λ|√13=2√13得λ=±2，故b⃗=(4,6)或b⃗=(-4,-6)。(2)由(5a⃗-2b⃗)·(a⃗+b⃗)=5|a⃗|²+3a⃗·b⃗-2|b⃗|²=65+3a⃗·b⃗-104=0得a⃗·b⃗=13。设夹角为θ，cosθ=13/(√13·2√13)=1/2，θ∈[0,π]，故夹角为π/3。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "向量共线的坐标表示",
+    "数量积的坐标表示（模、夹角、垂直）",
+    "共线设参",
+    "垂直求夹角"
+   ],
+   "checkpointTags": [
+    "向量共线的坐标表示",
+    "数量积的坐标表示（模、夹角、垂直）"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第17题（2023·全国·高三专题练习，小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-18",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 18,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "已知两个不共线的向量a⃗、b⃗的夹角为θ，且|a⃗|=3，|b⃗|=1。(1)若a⃗-2b⃗与a⃗+4b⃗垂直，求tanθ；(2)若θ=π/6，求|xa⃗+b⃗|的最小值及对应的x的值，并指出此时向量a⃗与xa⃗+b⃗的位置关系。",
+   "options": null,
+   "answer": "(1)tanθ=-√35；(2)x=-√3/6时最小值1/2，此时a⃗⊥(xa⃗+b⃗)",
+   "analysis": "（自制参考答案）(1)由(a⃗-2b⃗)·(a⃗+4b⃗)=|a⃗|²+2a⃗·b⃗-8|b⃗|²=9+6cosθ-8=0得cosθ=-1/6。θ∈(0,π)，sinθ=√35/6，故tanθ=-√35。(2)θ=π/6时a⃗·b⃗=3·1·cos(π/6)=3√3/2，|xa⃗+b⃗|²=9x²+3√3x+1=9(x+√3/6)²+1/4。故x=-√3/6时|xa⃗+b⃗|取得最小值1/2。此时a⃗·(xa⃗+b⃗)=9x+3√3/2=0，即a⃗⊥(xa⃗+b⃗)。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "数量积判定垂直与求投影",
+    "数量积的运算律与夹角、模的计算",
+    "模的二次函数最值"
+   ],
+   "checkpointTags": [
+    "数量积判定垂直与求投影",
+    "数量积的运算律与夹角、模的计算"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第18题（2023·全国·高三专题练习，小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-19",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 19,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "在△ABC中，内角A、B、C所对的边分别为a、b、c，且2(a·cosB-b·cosA)=c。(1)证明：tanA=3tanB；(2)若a²-b²=bc，求B。",
+   "options": null,
+   "answer": "(1)见解析；(2)B=π/6",
+   "analysis": "（自制参考答案）(1)由正弦定理得2(sinA·cosB-sinB·cosA)=sinC=sin(A+B)=sinA·cosB+cosA·sinB，整理得sinA·cosB=3cosA·sinB。cosA、cosB均不为0（否则上式左、右一侧为0而另一侧不为0），两边同除以cosA·cosB得tanA=3tanB。(2)由a²-b²=bc及正弦定理得sin²A-sin²B=sinB·sinC。左边=sin(A+B)sin(A-B)=sinC·sin(A-B)，故sin(A-B)=sinB，得A-B=B或A-B=π-B（后者使A=π，不可能），故A=2B。由tan2B=3tanB得2tanB/(1-tan²B)=3tanB，tanB≠0，解得tan²B=1/3。又tanA=3tanB且A=2B<π可知A、B均为锐角，tanB=1/√3，故B=π/6。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "正弦定理",
+    "边角互化与齐次式处理",
+    "解三角形与三角恒等变换的综合",
+    "正弦定理证明正切关系"
+   ],
+   "checkpointTags": [
+    "正弦定理",
+    "边角互化与齐次式处理",
+    "解三角形与三角恒等变换的综合"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第19题（2023春·山东济南·高三统考期中，小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-20",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 20,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "如图，在四边形ABCD中，CA=CD=(1/2)AB=1，sin∠BCD=3/5，且______；在①、②、③中选一个作为条件，解答下列问题：①AB²+AC²-BC²=AB·AC；②AC/sinB=2；③向量AB·向量AC=1。(1)求四边形ABCD的面积；(2)求sinD的值。（图中B、C在下方，A在C上方，D在A右侧，AC为对角线，见图）",
+   "options": null,
+   "answer": "(1)√3/2+2/5；(2)2√5/5（选①②③任一结论相同）",
+   "analysis": "（自制参考答案）AB=2。选①：4+1-BC²=2得BC²=3，cos∠ACB=(AC²+BC²-AB²)/(2·AC·BC)=0，∠ACB=90°。选②：AC/sinB=2R=2，sin∠ACB=AB/(2R)=1，∠ACB=90°，BC=√(AB²-AC²)=√3。选③：向量AB·向量AC=2·1·cosA=1得cosA=1/2，BC²=AB²+AC²-2·AB·AC·cosA=3，同样∠ACB=90°。三种选法均得BC=√3、∠ACB=90°。(1)∠BCD=∠ACB+∠ACD=90°+∠ACD，sin∠BCD=cos∠ACD=3/5，故sin∠ACD=4/5。四边形面积=S△ABC+S△ACD=(1/2)·1·√3+(1/2)·1·1·(4/5)=√3/2+2/5。(2)在△ACD中AD²=CA²+CD²-2·CA·CD·cos∠ACD=2-6/5=4/5，AD=2/√5。由正弦定理AC/sinD=AD/sin∠ACD，得sinD=1·(4/5)/(2/√5)=2√5/5。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "余弦定理及其推论",
+    "正弦定理",
+    "三角形面积公式体系",
+    "条件选做",
+    "四边形面积分割"
+   ],
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "正弦定理",
+    "三角形面积公式体系"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第20题（2023·全国·高三专题练习，小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"255\" viewBox=\"0 0 400 255\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"400\" height=\"255\" fill=\"white\"/><polygon points=\"55.0,215.0 245.0,215.0 335.0,105.0 245.0,70.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linejoin=\"round\" /><line x1=\"245.0\" y1=\"70.0\" x2=\"245.0\" y2=\"215.0\" stroke=\"#111\" stroke-width=\"1.8\" /><text x=\"42.0\" y=\"232.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">B</text><text x=\"245.0\" y=\"238.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">C</text><text x=\"245.0\" y=\"55.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">A</text><text x=\"352.0\" y=\"108.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">D</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"255\" viewBox=\"0 0 400 255\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"400\" height=\"255\" fill=\"white\"/><polygon points=\"55.0,215.0 245.0,215.0 335.0,105.0 245.0,70.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linejoin=\"round\" /><line x1=\"245.0\" y1=\"70.0\" x2=\"245.0\" y2=\"215.0\" stroke=\"#111\" stroke-width=\"1.8\" /><text x=\"42.0\" y=\"232.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">B</text><text x=\"245.0\" y=\"238.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">C</text><text x=\"245.0\" y=\"55.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">A</text><text x=\"352.0\" y=\"108.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">D</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-21",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 21,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "在①cosB/cosC=-b/(2a+c)，②sinA/(sinB-sinC)=(b+c)/(a+c)，③2S=-√3·向量BA·向量BC三个条件中任选一个补充在下面的横线上，并加以解答。在△ABC中，角A、B、C的对边分别为a、b、c且______，BD是∠ABC的平分线交AC于点D，若BD=1，求：(1)求角B；(2)求4a+c的最小值。",
+   "options": null,
+   "answer": "(1)B=2π/3；(2)最小值9（选①②③任一结论相同）",
+   "analysis": "（自制参考答案）(1)选①：由正弦定理cosB/cosC=-sinB/(2sinA+sinC)，移项通分，分子化为(2cosB+1)sin(B+C)=0，得cosB=-1/2。选②：由正弦定理a/(b-c)=(b+c)/(a+c)，得a²+ac=b²-c²，即b²=a²+c²+ac，cosB=(a²+c²-b²)/(2ac)=-1/2。选③：2S=ca·sinB，向量BA·向量BC=ca·cosB，故ca·sinB=-√3ca·cosB，tanB=-√3。三种选法均得B=2π/3。(2)由S△ABC=S△ABD+S△CBD得(1/2)ac·sin(2π/3)=(1/2)c·1·sin(π/3)+(1/2)a·1·sin(π/3)，化简得ac=a+c，即1/a+1/c=1。于是4a+c=(4a+c)(1/a+1/c)=5+4a/c+c/a≥5+2√4=9，等号在c/a=2且1/a+1/c=1即a=3/2、c=3时成立。故4a+c的最小值为9。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "正弦定理",
+    "余弦定理及其推论",
+    "解三角形中的范围与最值问题",
+    "条件选做",
+    "角平分线面积法",
+    "基本不等式"
+   ],
+   "checkpointTags": [
+    "正弦定理",
+    "余弦定理及其推论",
+    "解三角形中的范围与最值问题"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第21题（2023春·辽宁·高三校联考期中，小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH6-A-22",
+   "paperId": "mock-xhs15-math-bixiu2-ch6-a",
+   "no": 22,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "如图，某城市有一条(MO)从正西方通过市中心O后转向东偏北60°方向(ON)的公路，为了缓解城市交通压力，现准备修建一条绕城高速公路L，并在MO、NO上分别设置两个出口A、B，B在A的东偏北θ方向（A、B两点之间的高速路可近似看成直线段），由于A、B之间相距较远，计划在A、B之间设置一个服务区P。(1)若P在O的正北方向且OP=2km，求A、B到市中心O的距离和最小时tanθ的值；(2)若B到市中心O的距离为10km，此时P设在∠AOB的平分线与AB的交点位置，且满足|向量OP|²+|向量BP|²≥11·向量OP·向量BP，则求A到市中心O的距离最大时tanθ的值。（图中M、A、O自西向东在同一直线上，ON为东偏北60°方向，B在ON上，P在AB上，见图）",
+   "options": null,
+   "answer": "(1)tanθ=√6-√3；(2)tanθ=√3/5",
+   "analysis": "（自制参考答案）以O为原点、正东为x轴、正北为y轴建系，则A在负x轴上，B在射线y=√3x（x>0）上，∠AOB=120°。(1)P=(0,2)，直线AB：y-2=(tanθ)x。令t=tanθ>0，与y=0交于A得OA=2/t；与y=√3x交于B得B的横坐标为2/(√3-t)（须t<√3），OB=4/(√3-t)。距离和S(t)=2/t+4/(√3-t)，S′(t)=-2/t²+4/(√3-t)²，令S′(t)=0得√3-t=√2t，t=√3/(1+√2)=√6-√3；S′先负后正，故此时距离和最小，tanθ=√6-√3。(2)设OA=x，OB=10。P在∠AOB平分线上，由角平分线定理AP:PB=x:10。记向量OA=u⃗、向量OB=v⃗，则|u⃗|=x，|v⃗|=10，u⃗·v⃗=10x·cos120°=-5x；向量OP=(10u⃗+xv⃗)/(x+10)，向量BP=10(u⃗-v⃗)/(x+10)。代入计算得|向量OP|²+|向量BP|²-11·向量OP·向量BP=-50(x-20)(7x+10)/(x+10)²。由已知该式≥0，得x≤20，故OA最大为20km。此时A=(-20,0)，B=(5,5√3)，向量AB=(25,5√3)，tanθ=5√3/25=√3/5。",
+   "tags": [
+    "必修二第六章·平面向量及其应用",
+    "解三角形的综合计算（多小问递进）",
+    "测量问题（距离、高度、角度建模）",
+    "平面向量综合问题（几何图形中的向量表示与最值）",
+    "方位角建模",
+    "导数求最值",
+    "角平分线定理"
+   ],
+   "checkpointTags": [
+    "解三角形的综合计算（多小问递进）",
+    "测量问题（距离、高度、角度建模）",
+    "平面向量综合问题（几何图形中的向量表示与最值）"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷 第六章 平面向量及其应用（A卷）第22题（2023·全国·高三专题练习，小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"255\" viewBox=\"0 0 400 255\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"400\" height=\"255\" fill=\"white\"/><line x1=\"35.0\" y1=\"215.0\" x2=\"245.0\" y2=\"215.0\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"245.0\" y1=\"215.0\" x2=\"345.0\" y2=\"35.0\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"120.0\" y1=\"215.0\" x2=\"365.0\" y2=\"70.0\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"245.0\" y1=\"215.0\" x2=\"235.0\" y2=\"150.0\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"120.0\" y1=\"215.0\" x2=\"80.0\" y2=\"130.0\" stroke=\"#111\" stroke-width=\"1.8\" /><text x=\"25.0\" y=\"232.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">M</text><text x=\"120.0\" y=\"238.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">A</text><text x=\"245.0\" y=\"238.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">O</text><text x=\"340.0\" y=\"88.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">B</text><text x=\"355.0\" y=\"32.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">N</text><text x=\"222.0\" y=\"145.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">P</text><text x=\"68.0\" y=\"150.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">L</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"255\" viewBox=\"0 0 400 255\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"400\" height=\"255\" fill=\"white\"/><line x1=\"35.0\" y1=\"215.0\" x2=\"245.0\" y2=\"215.0\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"245.0\" y1=\"215.0\" x2=\"345.0\" y2=\"35.0\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"120.0\" y1=\"215.0\" x2=\"365.0\" y2=\"70.0\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"245.0\" y1=\"215.0\" x2=\"235.0\" y2=\"150.0\" stroke=\"#111\" stroke-width=\"1.8\" /><line x1=\"120.0\" y1=\"215.0\" x2=\"80.0\" y2=\"130.0\" stroke=\"#111\" stroke-width=\"1.8\" /><text x=\"25.0\" y=\"232.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">M</text><text x=\"120.0\" y=\"238.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">A</text><text x=\"245.0\" y=\"238.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">O</text><text x=\"340.0\" y=\"88.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">B</text><text x=\"355.0\" y=\"32.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">N</text><text x=\"222.0\" y=\"145.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">P</text><text x=\"68.0\" y=\"150.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\">L</text></svg>"
+  }
+ ]
+}

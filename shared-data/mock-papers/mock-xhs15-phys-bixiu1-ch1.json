@@ -1,0 +1,574 @@
+{
+ "paper": {
+  "id": "mock-xhs15-phys-bixiu1-ch1",
+  "province": "全国",
+  "subject": "物理",
+  "year": 2025,
+  "duration": 90,
+  "totalScore": 100,
+  "title": "物理必修第一册第一章《运动的描述》单元测试卷",
+  "answerNote": "图片f37-f42为试卷共6页，f36.pdf经逐题核对与f37-f42为同一套物理卷（题序、题干、选项一致），去重后只入库一套。考试时间90分钟、满分100分。无答案，全部自制参考答案并逐题独立复算，解析以「（自制参考答案）」开头。单选8题、多选4题（每题4分），实验2题共14分（卷面未标单题分值，按7分+7分分配），计算4题共38分（卷面未标单题分值，按8/9/10/11分分配），入库18题，跳过0题，分值合计100分。卷面未标注年份与省份，year按2025、province按全国入库。第1、2、3、6题为照片场景题，题干已转述场景要素并配示意SVG；其余图依赖题题干转述全部数据并配重绘SVG。第11题D选项按加速度大小理解，解析已明示。"
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS15-PHYS-BIXIU1-CH1-01",
+   "paperId": "mock-xhs15-phys-bixiu1-ch1",
+   "no": 1,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "杭州亚运会顺利举行，如图所示为运动会中的四个比赛场景：图甲为田径接力赛跑，图乙为乒乓球运动员发球，图丙为花样游泳，图丁为公路自行车比赛。在下列研究中可将运动员视为质点的是（　）",
+   "options": [
+    "A. 研究甲图中接力运动员的接力动作",
+    "B. 研究乙图中运动员发旋转球的技巧动作",
+    "C. 研究丙图中花样游泳运动员技术动作",
+    "D. 研究丁图中公路自行车运动员的平均速度"
+   ],
+   "answer": "D",
+   "analysis": "（自制参考答案）接力动作、发旋转球技巧、花样游泳技术动作都与运动员的形状和各部分运动有关，不能看作质点；研究公路自行车运动员的平均速度时，运动员的大小形状可忽略，可视为质点。故选D。",
+   "tags": [
+    "必修一第一章·运动的描述",
+    "质点的概念与理想化模型",
+    "物体能看作质点的条件",
+    "质点条件"
+   ],
+   "checkpointTags": [
+    "质点的概念与理想化模型",
+    "物体能看作质点的条件"
+   ],
+   "source": "物理必修第一册第一章《运动的描述》单元测试卷第1题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"185\" viewBox=\"0 0 560 185\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"185\" fill=\"white\"/><text x=\"280.0\" y=\"24.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" >四个比赛场景（示意）</text><rect x=\"15\" y=\"40\" width=\"125\" height=\"95\" fill=\"#eef3f8\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"77.0\" y=\"82.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >接力赛跑</text><text x=\"77.0\" y=\"160.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >图甲</text><rect x=\"150\" y=\"40\" width=\"125\" height=\"95\" fill=\"#eef3f8\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"212.0\" y=\"82.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >乒乓球发球</text><text x=\"212.0\" y=\"160.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >图乙</text><rect x=\"285\" y=\"40\" width=\"125\" height=\"95\" fill=\"#eef3f8\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"347.0\" y=\"82.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >花样游泳</text><text x=\"347.0\" y=\"160.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >图丙</text><rect x=\"420\" y=\"40\" width=\"125\" height=\"95\" fill=\"#eef3f8\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"482.0\" y=\"82.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >公路自行车</text><text x=\"482.0\" y=\"160.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >图丁</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"185\" viewBox=\"0 0 560 185\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"185\" fill=\"white\"/><text x=\"280.0\" y=\"24.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" >四个比赛场景（示意）</text><rect x=\"15\" y=\"40\" width=\"125\" height=\"95\" fill=\"#eef3f8\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"77.0\" y=\"82.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >接力赛跑</text><text x=\"77.0\" y=\"160.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >图甲</text><rect x=\"150\" y=\"40\" width=\"125\" height=\"95\" fill=\"#eef3f8\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"212.0\" y=\"82.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >乒乓球发球</text><text x=\"212.0\" y=\"160.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >图乙</text><rect x=\"285\" y=\"40\" width=\"125\" height=\"95\" fill=\"#eef3f8\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"347.0\" y=\"82.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >花样游泳</text><text x=\"347.0\" y=\"160.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >图丙</text><rect x=\"420\" y=\"40\" width=\"125\" height=\"95\" fill=\"#eef3f8\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"482.0\" y=\"82.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >公路自行车</text><text x=\"482.0\" y=\"160.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >图丁</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-PHYS-BIXIU1-CH1-02",
+   "paperId": "mock-xhs15-phys-bixiu1-ch1",
+   "no": 2,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "如图，一艘正在高速行驶的游艇上，乘客用手触摸了正在飞行的野鸭，感觉到野鸭停在空中，对此下列说法正确的是（　）",
+   "options": [
+    "A. 乘客以野鸭为参考系是在高速运动的",
+    "B. 研究飞行的野鸭相对乘客静止原因时，不能将野鸭看成质点",
+    "C. 野鸭能相对乘客静止，是由于挥动翅膀时对空气有作用力",
+    "D. 乘客感觉到野鸭停在空中是以静止湖水为参考系的"
+   ],
+   "answer": "C",
+   "analysis": "（自制参考答案）野鸭与游艇同速同向飞行，以乘客（或游艇）为参考系野鸭静止，以野鸭为参考系乘客也静止，A、D错误；研究野鸭相对乘客静止的原因时可将野鸭看作质点，B错误；野鸭靠挥动翅膀对空气的作用力维持飞行并与游艇同速，C正确。故选C。",
+   "tags": [
+    "必修一第一章·运动的描述",
+    "参考系的选择与相对运动初步",
+    "质点概念的辨析题",
+    "参考系与相对静止"
+   ],
+   "checkpointTags": [
+    "参考系的选择与相对运动初步",
+    "质点概念的辨析题"
+   ],
+   "source": "物理必修第一册第一章《运动的描述》单元测试卷第2题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"230\" viewBox=\"0 0 560 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"230\" fill=\"white\"/><text x=\"280.0\" y=\"26.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" >高速游艇与同速飞行的野鸭（示意）</text><line x1=\"60.0\" y1=\"185.0\" x2=\"500.0\" y2=\"185.0\" stroke=\"#4a7ca5\" stroke-width=\"2\"/><text x=\"480.0\" y=\"205.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >湖水</text><polygon points=\"120,175 300,175 260,145 160,145\" fill=\"#d9d9d9\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"210.0\" y=\"168.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >游艇</text><ellipse cx=\"390\" cy=\"95\" rx=\"42\" ry=\"14\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><polygon points=\"375,88 345,55 395,80\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.4\"/><circle cx=\"432\" cy=\"90\" r=\"8\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"390.0\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >野鸭</text><line x1=\"250.0\" y1=\"145.0\" x2=\"360.0\" y2=\"105.0\" stroke=\"#111\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"300.0\" y=\"118.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >乘客伸手触摸</text><line x1=\"120.0\" y1=\"205.0\" x2=\"300.0\" y2=\"205.0\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"300,205 288,200 288,210\" fill=\"#111\"/><text x=\"210.0\" y=\"225.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >运动方向</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"230\" viewBox=\"0 0 560 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"230\" fill=\"white\"/><text x=\"280.0\" y=\"26.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" >高速游艇与同速飞行的野鸭（示意）</text><line x1=\"60.0\" y1=\"185.0\" x2=\"500.0\" y2=\"185.0\" stroke=\"#4a7ca5\" stroke-width=\"2\"/><text x=\"480.0\" y=\"205.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >湖水</text><polygon points=\"120,175 300,175 260,145 160,145\" fill=\"#d9d9d9\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"210.0\" y=\"168.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >游艇</text><ellipse cx=\"390\" cy=\"95\" rx=\"42\" ry=\"14\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><polygon points=\"375,88 345,55 395,80\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.4\"/><circle cx=\"432\" cy=\"90\" r=\"8\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"390.0\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >野鸭</text><line x1=\"250.0\" y1=\"145.0\" x2=\"360.0\" y2=\"105.0\" stroke=\"#111\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"300.0\" y=\"118.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >乘客伸手触摸</text><line x1=\"120.0\" y1=\"205.0\" x2=\"300.0\" y2=\"205.0\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"300,205 288,200 288,210\" fill=\"#111\"/><text x=\"210.0\" y=\"225.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >运动方向</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-PHYS-BIXIU1-CH1-03",
+   "paperId": "mock-xhs15-phys-bixiu1-ch1",
+   "no": 3,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "如图所示是某同学问路时的一段对话：问路者问“你好，请问到邮局怎么走？需要走多久？”，对方答“从这个位置向南走600 m到红绿灯路口，再向东走400 m就到了。大约需要15分钟，10:00前能到。”对图中对话的内容理解正确的是（　）",
+   "options": [
+    "A. 对话中的“15分钟”表示时刻",
+    "B. 对话中的“10:00”表示时间",
+    "C. 从问路所在位置走到邮局，位移大于1000 m",
+    "D. 从问路所在位置走到邮局，位移小于1000 m"
+   ],
+   "answer": "D",
+   "analysis": "（自制参考答案）“15分钟”是时间间隔，“10:00”是时刻，A、B错误。位移大小为√(600²+400²) m≈721 m＜1000 m（路程为1000 m），C错误、D正确。故选D。",
+   "tags": [
+    "必修一第一章·运动的描述",
+    "时刻与时间间隔",
+    "位移的概念与矢量性",
+    "时刻时间间隔与位移"
+   ],
+   "checkpointTags": [
+    "时刻与时间间隔",
+    "位移的概念与矢量性"
+   ],
+   "source": "物理必修第一册第一章《运动的描述》单元测试卷第3题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"300\" viewBox=\"0 0 560 300\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"300\" fill=\"white\"/><text x=\"280.0\" y=\"26.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" >问路对话与路线（示意）</text><rect x=\"30\" y=\"45\" width=\"235\" height=\"70\" rx=\"10\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"147.0\" y=\"75.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >你好，请问到邮局怎么走？</text><text x=\"147.0\" y=\"98.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >需要走多久？</text><rect x=\"285\" y=\"45\" width=\"255\" height=\"95\" rx=\"10\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"412.0\" y=\"70.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >从这个位置向南走600 m</text><text x=\"412.0\" y=\"92.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >到红绿灯路口，再向东走400 m</text><text x=\"412.0\" y=\"114.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >大约需要15分钟，10:00前能到</text><line x1=\"150.0\" y1=\"190.0\" x2=\"150.0\" y2=\"255.0\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"150,262 144,250 156,250\" fill=\"#111\"/><text x=\"120.0\" y=\"225.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >南600 m</text><line x1=\"150.0\" y1=\"255.0\" x2=\"330.0\" y2=\"255.0\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"338,255 326,249 326,261\" fill=\"#111\"/><text x=\"240.0\" y=\"278.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >东400 m</text><text x=\"150.0\" y=\"182.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >问路处</text><text x=\"355.0\" y=\"248.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >邮局</text><line x1=\"150.0\" y1=\"190.0\" x2=\"330.0\" y2=\"255.0\" stroke=\"#666\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\"/><text x=\"255.0\" y=\"205.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >位移</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"300\" viewBox=\"0 0 560 300\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"300\" fill=\"white\"/><text x=\"280.0\" y=\"26.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" >问路对话与路线（示意）</text><rect x=\"30\" y=\"45\" width=\"235\" height=\"70\" rx=\"10\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"147.0\" y=\"75.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >你好，请问到邮局怎么走？</text><text x=\"147.0\" y=\"98.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >需要走多久？</text><rect x=\"285\" y=\"45\" width=\"255\" height=\"95\" rx=\"10\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"412.0\" y=\"70.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >从这个位置向南走600 m</text><text x=\"412.0\" y=\"92.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >到红绿灯路口，再向东走400 m</text><text x=\"412.0\" y=\"114.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >大约需要15分钟，10:00前能到</text><line x1=\"150.0\" y1=\"190.0\" x2=\"150.0\" y2=\"255.0\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"150,262 144,250 156,250\" fill=\"#111\"/><text x=\"120.0\" y=\"225.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >南600 m</text><line x1=\"150.0\" y1=\"255.0\" x2=\"330.0\" y2=\"255.0\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"338,255 326,249 326,261\" fill=\"#111\"/><text x=\"240.0\" y=\"278.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >东400 m</text><text x=\"150.0\" y=\"182.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >问路处</text><text x=\"355.0\" y=\"248.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >邮局</text><line x1=\"150.0\" y1=\"190.0\" x2=\"330.0\" y2=\"255.0\" stroke=\"#666\" stroke-width=\"1.4\" stroke-dasharray=\"6 4\"/><text x=\"255.0\" y=\"205.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >位移</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-PHYS-BIXIU1-CH1-04",
+   "paperId": "mock-xhs15-phys-bixiu1-ch1",
+   "no": 4,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "如图，从高出地面3 m的A点竖直向上抛出一个小球，它上升5 m后到达B点，然后回落，最后到达地面C。以竖直向上为正方向，下列叙述正确的是（　）",
+   "options": [
+    "A. 若取地面C为坐标原点，A点的坐标x_A=3 m，整个过程中，小球的位移为0",
+    "B. 无论选择A、B、C中的哪一点作为坐标原点，整个过程中，小球的位移都等于-3 m",
+    "C. 从A到B的位移大于从B到C的位移，因为正数大于负数",
+    "D. 因为位移是矢量，从A到B的位移与从B到C的位移的大小无法比较"
+   ],
+   "answer": "B",
+   "analysis": "（自制参考答案）整个过程初位置A、末位置C，位移为-3 m，与坐标原点选择无关，A错误、B正确。A到B位移+5 m，B到C位移-8 m，比较大小看绝对值，5 m＜8 m，C、D错误。故选B。",
+   "tags": [
+    "必修一第一章·运动的描述",
+    "直线坐标系与位置、坐标变化",
+    "位移的计算（坐标变化量）",
+    "坐标系与位移"
+   ],
+   "checkpointTags": [
+    "直线坐标系与位置、坐标变化",
+    "位移的计算（坐标变化量）"
+   ],
+   "source": "物理必修第一册第一章《运动的描述》单元测试卷第4题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"340\" viewBox=\"0 0 360 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"360\" height=\"340\" fill=\"white\"/><line x1=\"150.0\" y1=\"300.0\" x2=\"300.0\" y2=\"300.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"150.0\" y1=\"300.0\" x2=\"150.0\" y2=\"35.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"300,300 291,296 291,304\" fill=\"#111\"/><polygon points=\"150,35 146,44 154,44\" fill=\"#111\"/><text x=\"298.0\" y=\"322.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" ></text><text x=\"156.0\" y=\"39.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >x/m</text><text x=\"142.0\" y=\"316.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><line x1=\"150.0\" y1=\"300.0\" x2=\"150.0\" y2=\"300.0\" stroke=\"#111\" stroke-width=\"1\"/><text x=\"170.0\" y=\"298.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >C（地面）</text><text x=\"170.0\" y=\"205.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >A</text><text x=\"170.0\" y=\"62.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >B</text><circle cx=\"150\" cy=\"200\" r=\"7\" fill=\"#111\"/><line x1=\"110.0\" y1=\"200.0\" x2=\"110.0\" y2=\"300.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"100.0\" y=\"255.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >3 m</text><line x1=\"110.0\" y1=\"60.0\" x2=\"110.0\" y2=\"200.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"100.0\" y=\"135.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >5 m</text><line x1=\"195.0\" y1=\"200.0\" x2=\"195.0\" y2=\"62.0\" stroke=\"#666\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><polygon points=\"195,55 189,67 201,67\" fill=\"#666\"/><text x=\"230.0\" y=\"135.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >竖直上抛后回落</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"340\" viewBox=\"0 0 360 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"360\" height=\"340\" fill=\"white\"/><line x1=\"150.0\" y1=\"300.0\" x2=\"300.0\" y2=\"300.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"150.0\" y1=\"300.0\" x2=\"150.0\" y2=\"35.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"300,300 291,296 291,304\" fill=\"#111\"/><polygon points=\"150,35 146,44 154,44\" fill=\"#111\"/><text x=\"298.0\" y=\"322.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" ></text><text x=\"156.0\" y=\"39.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >x/m</text><text x=\"142.0\" y=\"316.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><line x1=\"150.0\" y1=\"300.0\" x2=\"150.0\" y2=\"300.0\" stroke=\"#111\" stroke-width=\"1\"/><text x=\"170.0\" y=\"298.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >C（地面）</text><text x=\"170.0\" y=\"205.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >A</text><text x=\"170.0\" y=\"62.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >B</text><circle cx=\"150\" cy=\"200\" r=\"7\" fill=\"#111\"/><line x1=\"110.0\" y1=\"200.0\" x2=\"110.0\" y2=\"300.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"100.0\" y=\"255.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >3 m</text><line x1=\"110.0\" y1=\"60.0\" x2=\"110.0\" y2=\"200.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"100.0\" y=\"135.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >5 m</text><line x1=\"195.0\" y1=\"200.0\" x2=\"195.0\" y2=\"62.0\" stroke=\"#666\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/><polygon points=\"195,55 189,67 201,67\" fill=\"#666\"/><text x=\"230.0\" y=\"135.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >竖直上抛后回落</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-PHYS-BIXIU1-CH1-05",
+   "paperId": "mock-xhs15-phys-bixiu1-ch1",
+   "no": 5,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "三个质点A、B、C的运动轨迹如图所示：N、M为左右两点，质点A沿上弧由N到M，质点B沿直线由N到M，质点C沿下弧由N到M，三个质点同时从N点出发，同时到达M点，下列说法正确的是（　）",
+   "options": [
+    "A. 三个质点从N点到M点的平均速度相同",
+    "B. 质点A、C从N点到M点的平均速度方向不断变化",
+    "C. 到达M点时的瞬时速度的值一定是A的大",
+    "D. 三个质点到达M点时的瞬时速度的值相同"
+   ],
+   "answer": "A",
+   "analysis": "（自制参考答案）三质点位移相同（均为N指向M）、时间相同，平均速度相同，A正确、B错误。瞬时速度大小由到达M点时的运动状态决定，与轨迹长短无必然关系，无法比较，C、D错误。故选A。",
+   "tags": [
+    "必修一第一章·运动的描述",
+    "平均速度",
+    "瞬时速度",
+    "平均速度与瞬时速度"
+   ],
+   "checkpointTags": [
+    "平均速度",
+    "瞬时速度"
+   ],
+   "source": "物理必修第一册第一章《运动的描述》单元测试卷第5题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"260\" viewBox=\"0 0 560 260\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"260\" fill=\"white\"/><ellipse cx=\"280\" cy=\"130\" rx=\"210\" ry=\"80\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"70.0\" y1=\"130.0\" x2=\"490.0\" y2=\"130.0\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"45.0\" y=\"138.0\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" >N</text><text x=\"512.0\" y=\"138.0\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" >M</text><text x=\"280.0\" y=\"38.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >A</text><text x=\"280.0\" y=\"122.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >B</text><text x=\"280.0\" y=\"238.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >C</text><polygon points=\"295,50 282,44 284,58\" fill=\"#111\"/><polygon points=\"295,130 282,124 282,136\" fill=\"#111\"/><polygon points=\"295,210 282,204 284,218\" fill=\"#111\"/><text x=\"280.0\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >三质点轨迹：A沿上弧、B沿直线、C沿下弧</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"260\" viewBox=\"0 0 560 260\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"260\" fill=\"white\"/><ellipse cx=\"280\" cy=\"130\" rx=\"210\" ry=\"80\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"70.0\" y1=\"130.0\" x2=\"490.0\" y2=\"130.0\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"45.0\" y=\"138.0\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" >N</text><text x=\"512.0\" y=\"138.0\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" >M</text><text x=\"280.0\" y=\"38.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >A</text><text x=\"280.0\" y=\"122.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >B</text><text x=\"280.0\" y=\"238.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >C</text><polygon points=\"295,50 282,44 284,58\" fill=\"#111\"/><polygon points=\"295,130 282,124 282,136\" fill=\"#111\"/><polygon points=\"295,210 282,204 284,218\" fill=\"#111\"/><text x=\"280.0\" y=\"20.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >三质点轨迹：A沿上弧、B沿直线、C沿下弧</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-PHYS-BIXIU1-CH1-06",
+   "paperId": "mock-xhs15-phys-bixiu1-ch1",
+   "no": 6,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "滨州市黄河五路作为市区的东西方向交通大动脉，全线交通压力大，十字路口排队时间长，停车次数多，车辆通行效率不高。2017年滨州市交警部门在此路段上设置了绿波速度。绿波速度是为了控制车流的行车速度，车辆按照绿波速度提示的速度行驶，能最大限度的保证驾驶路上的每一个信号灯是绿灯。有关绿波速度，下列说法正确的是（　）",
+   "options": [
+    "A. 绿波速度指的是汽车行驶过程中的平均速度",
+    "B. 绿波速度指的是汽车行驶过程中的平均速率",
+    "C. 绿波速度指的是汽车行驶过程中的最大速度",
+    "D. 绿波速度指的是汽车行驶过程中的最小速度"
+   ],
+   "answer": "A",
+   "analysis": "（自制参考答案）绿波速度是为使车辆在各路口恰遇绿灯而建议保持的通行速度，对应一段路程位移与所用时间之比，即平均速度，不是最大或最小速度。故选A。",
+   "tags": [
+    "必修一第一章·运动的描述",
+    "平均速度",
+    "瞬时速度",
+    "速率与平均速率",
+    "速度的方向与位移方向的关系",
+    "绿波速度与平均速度"
+   ],
+   "checkpointTags": [
+    "平均速度",
+    "瞬时速度",
+    "速率与平均速率",
+    "速度的方向与位移方向的关系"
+   ],
+   "source": "物理必修第一册第一章《运动的描述》单元测试卷第6题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"240\" viewBox=\"0 0 560 240\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"240\" fill=\"white\"/><text x=\"280.0\" y=\"26.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" >绿波速度提示路段（示意）</text><line x1=\"60.0\" y1=\"90.0\" x2=\"500.0\" y2=\"90.0\" stroke=\"#111\" stroke-width=\"3\"/><rect x=\"110\" y=\"55\" width=\"26\" height=\"62\" rx=\"6\" fill=\"#222\"/><circle cx=\"123\" cy=\"70\" r=\"7\" fill=\"#c0392b\"/><circle cx=\"123\" cy=\"88\" r=\"7\" fill=\"#f1c40f\"/><circle cx=\"123\" cy=\"106\" r=\"7\" fill=\"#27ae60\"/><rect x=\"270\" y=\"55\" width=\"26\" height=\"62\" rx=\"6\" fill=\"#222\"/><circle cx=\"283\" cy=\"70\" r=\"7\" fill=\"#c0392b\"/><circle cx=\"283\" cy=\"88\" r=\"7\" fill=\"#f1c40f\"/><circle cx=\"283\" cy=\"106\" r=\"7\" fill=\"#27ae60\"/><rect x=\"430\" y=\"55\" width=\"26\" height=\"62\" rx=\"6\" fill=\"#222\"/><circle cx=\"443\" cy=\"70\" r=\"7\" fill=\"#c0392b\"/><circle cx=\"443\" cy=\"88\" r=\"7\" fill=\"#f1c40f\"/><circle cx=\"443\" cy=\"106\" r=\"7\" fill=\"#27ae60\"/><circle cx=\"490\" cy=\"85\" r=\"24\" fill=\"white\" stroke=\"#c0392b\" stroke-width=\"4\"/><text x=\"490.0\" y=\"92.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" >60</text><line x1=\"60.0\" y1=\"190.0\" x2=\"500.0\" y2=\"190.0\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"280.0\" y=\"215.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >东西方向交通干道 · 信号灯绿波协调</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"240\" viewBox=\"0 0 560 240\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"240\" fill=\"white\"/><text x=\"280.0\" y=\"26.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" >绿波速度提示路段（示意）</text><line x1=\"60.0\" y1=\"90.0\" x2=\"500.0\" y2=\"90.0\" stroke=\"#111\" stroke-width=\"3\"/><rect x=\"110\" y=\"55\" width=\"26\" height=\"62\" rx=\"6\" fill=\"#222\"/><circle cx=\"123\" cy=\"70\" r=\"7\" fill=\"#c0392b\"/><circle cx=\"123\" cy=\"88\" r=\"7\" fill=\"#f1c40f\"/><circle cx=\"123\" cy=\"106\" r=\"7\" fill=\"#27ae60\"/><rect x=\"270\" y=\"55\" width=\"26\" height=\"62\" rx=\"6\" fill=\"#222\"/><circle cx=\"283\" cy=\"70\" r=\"7\" fill=\"#c0392b\"/><circle cx=\"283\" cy=\"88\" r=\"7\" fill=\"#f1c40f\"/><circle cx=\"283\" cy=\"106\" r=\"7\" fill=\"#27ae60\"/><rect x=\"430\" y=\"55\" width=\"26\" height=\"62\" rx=\"6\" fill=\"#222\"/><circle cx=\"443\" cy=\"70\" r=\"7\" fill=\"#c0392b\"/><circle cx=\"443\" cy=\"88\" r=\"7\" fill=\"#f1c40f\"/><circle cx=\"443\" cy=\"106\" r=\"7\" fill=\"#27ae60\"/><circle cx=\"490\" cy=\"85\" r=\"24\" fill=\"white\" stroke=\"#c0392b\" stroke-width=\"4\"/><text x=\"490.0\" y=\"92.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" >60</text><line x1=\"60.0\" y1=\"190.0\" x2=\"500.0\" y2=\"190.0\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"280.0\" y=\"215.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >东西方向交通干道 · 信号灯绿波协调</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-PHYS-BIXIU1-CH1-07",
+   "paperId": "mock-xhs15-phys-bixiu1-ch1",
+   "no": 7,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "关于速度、速度变化量和加速度的关系，下列说法中正确的是（　）",
+   "options": [
+    "A. 物体加速度增大，速度一定越来越大",
+    "B. 速度越来越大，加速度一定越来越大",
+    "C. 只要加速度大小不变，在任何相等时间内速度变化量一定相同",
+    "D. 物体的加速度很大，速度可能为零"
+   ],
+   "answer": "D",
+   "analysis": "（自制参考答案）加速度与速度反向时加速度增大速度减小，A错误；速度增大只要求加速度与速度同向，加速度可以减小，B错误；速度变化量是矢量，加速度方向改变时即使大小不变，相等时间内速度变化量也不相同，C错误；加速度很大时速度可以为零（如刚起动的瞬间），D正确。故选D。",
+   "tags": [
+    "必修一第一章·运动的描述",
+    "速度、速度变化量与加速度的辨析",
+    "加速与减速的判断（a 与 v 的方向关系）",
+    "速度变化量与加速度辨析"
+   ],
+   "checkpointTags": [
+    "速度、速度变化量与加速度的辨析",
+    "加速与减速的判断（a 与 v 的方向关系）"
+   ],
+   "source": "物理必修第一册第一章《运动的描述》单元测试卷第7题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-PHYS-BIXIU1-CH1-08",
+   "paperId": "mock-xhs15-phys-bixiu1-ch1",
+   "no": 8,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "如图所示为甲、乙两物体运动的位移-时间图像：横轴t/s，纵轴x/m，两物体均从原点出发，乙的图线为直线，30 s末到达x=20 m处；甲的图线为曲线，先升至20 m以上再回落，30 s末也到达x=20 m处。在0～30 s内（　）",
+   "options": [
+    "A. 甲做曲线运动，乙做直线运动",
+    "B. 两物体运动路程均为20 m",
+    "C. 乙物体运动位移大小为30 m",
+    "D. 甲、乙两物体的平均速度大小相等"
+   ],
+   "answer": "D",
+   "analysis": "（自制参考答案）x-t图线是位移随时间变化的图线，不是运动轨迹，A错误。甲的位移先增后减，路程大于20 m，乙路程为20 m，B错误。乙位移大小为20 m，C错误。两物体位移均为20 m、时间均为30 s，平均速度大小相等，D正确。故选D。",
+   "tags": [
+    "必修一第一章·运动的描述",
+    "x–t 图像的物理意义与斜率",
+    "由图像描述运动过程",
+    "位移时间图像"
+   ],
+   "checkpointTags": [
+    "x–t 图像的物理意义与斜率",
+    "由图像描述运动过程"
+   ],
+   "source": "物理必修第一册第一章《运动的描述》单元测试卷第8题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"520.0\" y2=\"285.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"45.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,285 511,281 511,289\" fill=\"#111\"/><polygon points=\"85,45 81,54 89,54\" fill=\"#111\"/><text x=\"518.0\" y=\"307.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >t/s</text><text x=\"91.0\" y=\"49.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >x/m</text><text x=\"77.0\" y=\"301.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><text x=\"70.0\" y=\"105.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >20</text><line x1=\"85.0\" y1=\"105.0\" x2=\"445.0\" y2=\"105.0\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"445.0\" y1=\"285.0\" x2=\"445.0\" y2=\"105.0\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"205.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >10</text><text x=\"325.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >20</text><text x=\"445.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >30</text><path d=\"M85,285 Q 301,42 445,105\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"445.0\" y2=\"105.0\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"373.0\" y=\"42.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >甲</text><text x=\"289.0\" y=\"204.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >乙</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"520.0\" y2=\"285.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"45.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,285 511,281 511,289\" fill=\"#111\"/><polygon points=\"85,45 81,54 89,54\" fill=\"#111\"/><text x=\"518.0\" y=\"307.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >t/s</text><text x=\"91.0\" y=\"49.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >x/m</text><text x=\"77.0\" y=\"301.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><text x=\"70.0\" y=\"105.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >20</text><line x1=\"85.0\" y1=\"105.0\" x2=\"445.0\" y2=\"105.0\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"445.0\" y1=\"285.0\" x2=\"445.0\" y2=\"105.0\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"205.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >10</text><text x=\"325.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >20</text><text x=\"445.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >30</text><path d=\"M85,285 Q 301,42 445,105\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"445.0\" y2=\"105.0\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"373.0\" y=\"42.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >甲</text><text x=\"289.0\" y=\"204.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >乙</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-PHYS-BIXIU1-CH1-09",
+   "paperId": "mock-xhs15-phys-bixiu1-ch1",
+   "no": 9,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 4,
+   "stem": "一物体做加速度恒定的直线运动，某时刻速度的大小为4 m/s，1 s后速度的大小变为10 m/s，在这1 s内该物体的（　）",
+   "options": [
+    "A. 速度变化量的大小可能小于4 m/s",
+    "B. 速度变化量的大小可能大于10 m/s",
+    "C. 加速度的大小可能小于4 m/s²",
+    "D. 加速度的大小可能大于10 m/s²"
+   ],
+   "answer": "BD",
+   "analysis": "（自制参考答案）取初速度方向为正，初速度4 m/s，末速度可能为10 m/s或-10 m/s，速度变化量为6 m/s或-14 m/s，大小为6 m/s或14 m/s；加速度大小为6 m/s²或14 m/s²。故速度变化量大小、加速度大小都可能大于10（对应单位），B、D正确，A、C错误。故选BD。",
+   "tags": [
+    "必修一第一章·运动的描述",
+    "加速度的定义与物理意义",
+    "加速度的方向与速度变化量",
+    "速度变化量与加速度计算"
+   ],
+   "checkpointTags": [
+    "加速度的定义与物理意义",
+    "加速度的方向与速度变化量"
+   ],
+   "source": "物理必修第一册第一章《运动的描述》单元测试卷第9题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-PHYS-BIXIU1-CH1-10",
+   "paperId": "mock-xhs15-phys-bixiu1-ch1",
+   "no": 10,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 4,
+   "stem": "如图所示，周长为400 m的操场跑道由直道AB、CD和半圆弯道BC、DA组成，其中AB=CD=120 m（A、B为右侧直道两端，C、D为左侧直道两端，BC为上半圆弯道，DA为下半圆弯道）。甲、乙两同学均从A点开始沿逆时针方向分别练习200 m、400 m赛跑，甲同学用时50 s，乙同学用时80 s。则（　）",
+   "options": [
+    "A. 乙同学的位移小于甲同学的位移",
+    "B. 甲同学的位移大小为200 m",
+    "C. 甲同学的平均速度小于乙同学的平均速度",
+    "D. 甲同学的平均速度大于乙同学的平均速度"
+   ],
+   "answer": "AD",
+   "analysis": "（自制参考答案）半圆弯道长为(400-2·120)/2=80 m。甲跑200 m：沿直道AB跑120 m再沿半圆弯道BC跑80 m到达C点，位移大小为A、C两点间距离，大于120 m而小于200 m，B错误。乙跑400 m回到A点，位移为零，小于甲的位移，A正确。乙平均速度为零，甲平均速度不为零，甲大于乙，C错误、D正确。故选AD。",
+   "tags": [
+    "必修一第一章·运动的描述",
+    "位移的概念与矢量性",
+    "路程与位移的区别与联系",
+    "平均速度",
+    "瞬时速度",
+    "跑道位移与平均速度"
+   ],
+   "checkpointTags": [
+    "位移的概念与矢量性",
+    "路程与位移的区别与联系",
+    "平均速度",
+    "瞬时速度"
+   ],
+   "source": "物理必修第一册第一章《运动的描述》单元测试卷第10题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"380\" viewBox=\"0 0 420 380\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"420\" height=\"380\" fill=\"white\"/><path d=\"M130,70 L130,310 A90,55 0 0 0 310,310 L310,70 A90,55 0 0 0 130,70 Z\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\"/><line x1=\"130.0\" y1=\"115.0\" x2=\"310.0\" y2=\"115.0\" stroke=\"#888\" stroke-width=\"1.2\" stroke-dasharray=\"6 4\"/><line x1=\"130.0\" y1=\"265.0\" x2=\"310.0\" y2=\"265.0\" stroke=\"#888\" stroke-width=\"1.2\" stroke-dasharray=\"6 4\"/><text x=\"112.0\" y=\"122.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >C</text><text x=\"328.0\" y=\"122.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >B</text><text x=\"112.0\" y=\"272.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >D</text><text x=\"328.0\" y=\"272.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >A</text><text x=\"220.0\" y=\"40.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >操场跑道（直道AB、CD，半圆弯道BC、DA）</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"380\" viewBox=\"0 0 420 380\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"420\" height=\"380\" fill=\"white\"/><path d=\"M130,70 L130,310 A90,55 0 0 0 310,310 L310,70 A90,55 0 0 0 130,70 Z\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\"/><line x1=\"130.0\" y1=\"115.0\" x2=\"310.0\" y2=\"115.0\" stroke=\"#888\" stroke-width=\"1.2\" stroke-dasharray=\"6 4\"/><line x1=\"130.0\" y1=\"265.0\" x2=\"310.0\" y2=\"265.0\" stroke=\"#888\" stroke-width=\"1.2\" stroke-dasharray=\"6 4\"/><text x=\"112.0\" y=\"122.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >C</text><text x=\"328.0\" y=\"122.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >B</text><text x=\"112.0\" y=\"272.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >D</text><text x=\"328.0\" y=\"272.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >A</text><text x=\"220.0\" y=\"40.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >操场跑道（直道AB、CD，半圆弯道BC、DA）</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-PHYS-BIXIU1-CH1-11",
+   "paperId": "mock-xhs15-phys-bixiu1-ch1",
+   "no": 11,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 4,
+   "stem": "某质点在某段时间内运动的v-t图像如图所示：t=0时速度为v_1，速度随时间减小，t_1时刻速度为零，之后速度为负，t_2时刻速度为-v_1，图线斜率的绝对值逐渐增大。关于该质点在0～t_2时间内的运动，下列说法正确的是（　）",
+   "options": [
+    "A. 0～t_1和t_1～t_2这两段时间内，质点的速度方向相同",
+    "B. 0～t_1和t_1～t_2这两段时间内，质点的加速度方向相同",
+    "C. 0～t_1时间内，质点的加速度逐渐减小",
+    "D. 质点在t_1时刻的加速度小于t_2时刻的加速度"
+   ],
+   "answer": "BD",
+   "analysis": "（自制参考答案）0～t_1速度为正、t_1～t_2速度为负，方向相反，A错误。v-t图线斜率始终为负，加速度方向相同（均为负方向），B正确。图线斜率绝对值逐渐增大，加速度大小逐渐增大，C错误；t_1时刻斜率绝对值小于t_2时刻，即t_1时刻加速度大小小于t_2时刻，D正确（按加速度大小理解）。故选BD。",
+   "tags": [
+    "必修一第一章·运动的描述",
+    "v–t 图像的斜率与面积",
+    "两种图像的对照与辨析",
+    "速度时间图像斜率"
+   ],
+   "checkpointTags": [
+    "v–t 图像的斜率与面积",
+    "两种图像的对照与辨析"
+   ],
+   "source": "物理必修第一册第一章《运动的描述》单元测试卷第11题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"110.0\" y1=\"180.0\" x2=\"520.0\" y2=\"180.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"110.0\" y1=\"180.0\" x2=\"110.0\" y2=\"40.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,180 511,176 511,184\" fill=\"#111\"/><polygon points=\"110,40 106,49 114,49\" fill=\"#111\"/><text x=\"518.0\" y=\"202.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >t</text><text x=\"116.0\" y=\"44.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >v</text><text x=\"102.0\" y=\"196.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><text x=\"95.0\" y=\"72.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >v₁</text><text x=\"95.0\" y=\"292.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >-v₁</text><path d=\"M110,65 Q 300,75 360,180 T 445,285\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\"/><text x=\"360.0\" y=\"205.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >t₁</text><text x=\"445.0\" y=\"205.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >t₂</text><line x1=\"445.0\" y1=\"180.0\" x2=\"445.0\" y2=\"285.0\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"110.0\" y1=\"285.0\" x2=\"445.0\" y2=\"285.0\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"110.0\" y1=\"180.0\" x2=\"520.0\" y2=\"180.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"110.0\" y1=\"180.0\" x2=\"110.0\" y2=\"40.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,180 511,176 511,184\" fill=\"#111\"/><polygon points=\"110,40 106,49 114,49\" fill=\"#111\"/><text x=\"518.0\" y=\"202.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >t</text><text x=\"116.0\" y=\"44.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >v</text><text x=\"102.0\" y=\"196.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><text x=\"95.0\" y=\"72.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >v₁</text><text x=\"95.0\" y=\"292.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >-v₁</text><path d=\"M110,65 Q 300,75 360,180 T 445,285\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\"/><text x=\"360.0\" y=\"205.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >t₁</text><text x=\"445.0\" y=\"205.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >t₂</text><line x1=\"445.0\" y1=\"180.0\" x2=\"445.0\" y2=\"285.0\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"110.0\" y1=\"285.0\" x2=\"445.0\" y2=\"285.0\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-PHYS-BIXIU1-CH1-12",
+   "paperId": "mock-xhs15-phys-bixiu1-ch1",
+   "no": 12,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 4,
+   "stem": "若汽车的加速度方向与速度方向一致，当加速度减小时，则（　）",
+   "options": [
+    "A. 汽车的速度也减小",
+    "B. 汽车的速度仍在增大",
+    "C. 当加速度减小到零时，汽车的速度达到最大",
+    "D. 当加速度减小到零时，汽车的速度达到最小"
+   ],
+   "answer": "BC",
+   "analysis": "（自制参考答案）加速度与速度同向时汽车加速，加速度减小只是速度增大得越来越慢，速度仍在增大，A错误、B正确；加速度减小到零时速度不再增大，达到最大，C正确、D错误。故选BC。",
+   "tags": [
+    "必修一第一章·运动的描述",
+    "速度、速度变化量与加速度的辨析",
+    "加速与减速的判断（a 与 v 的方向关系）",
+    "加速度减小速度仍增大"
+   ],
+   "checkpointTags": [
+    "速度、速度变化量与加速度的辨析",
+    "加速与减速的判断（a 与 v 的方向关系）"
+   ],
+   "source": "物理必修第一册第一章《运动的描述》单元测试卷第12题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-PHYS-BIXIU1-CH1-13",
+   "paperId": "mock-xhs15-phys-bixiu1-ch1",
+   "no": 13,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "实验",
+   "score": 7,
+   "stem": "打点计时器是一种使用______（填“直流”或“交流”）电源的计时仪器。某同学用打点计时器做探究小车匀加速直线运动的实验时，得到一条纸带。在纸带上按时间顺序取A、B、C三个计数点，相邻两计数点间的时间间隔为0.1 s，测出A、B之间的距离为2.40 cm，B、C之间的距离为3.60 cm，如图所示。则在打出A、C两个点的时间间隔中，小车的平均速度为______ m/s；打B点时小车的速度为______ m/s。",
+   "options": [],
+   "answer": "交流；0.30；0.30",
+   "analysis": "（自制参考答案）打点计时器使用交流电源。A、C间距离6.00 cm=0.0600 m，时间0.2 s，平均速度0.0600/0.2=0.30 m/s。小车做匀加速直线运动，B点为A、C时间中点，打B点时速度等于A、C间平均速度0.30 m/s。",
+   "tags": [
+    "必修一第一章·运动的描述",
+    "打点计时器与纸带处理",
+    "实验误差与注意事项",
+    "由纸带求瞬时速度与加速度（逐差法）",
+    "纸带平均速度与中点速度"
+   ],
+   "checkpointTags": [
+    "打点计时器与纸带处理",
+    "实验误差与注意事项",
+    "由纸带求瞬时速度与加速度（逐差法）"
+   ],
+   "source": "物理必修第一册第一章《运动的描述》单元测试卷第13题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"200\" viewBox=\"0 0 560 200\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"200\" fill=\"white\"/><rect x=\"50\" y=\"70\" width=\"460\" height=\"55\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"98\" r=\"4\" fill=\"#111\"/><text x=\"110.0\" y=\"60.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >A</text><circle cx=\"250\" cy=\"98\" r=\"4\" fill=\"#111\"/><text x=\"250.0\" y=\"60.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >B</text><circle cx=\"440\" cy=\"98\" r=\"4\" fill=\"#111\"/><text x=\"440.0\" y=\"60.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >C</text><line x1=\"110.0\" y1=\"150.0\" x2=\"250.0\" y2=\"150.0\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"180.0\" y=\"172.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >2.40 cm</text><line x1=\"250.0\" y1=\"150.0\" x2=\"440.0\" y2=\"150.0\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"345.0\" y=\"172.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >3.60 cm</text><line x1=\"110.0\" y1=\"125.0\" x2=\"110.0\" y2=\"158.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"250.0\" y1=\"125.0\" x2=\"250.0\" y2=\"158.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"440.0\" y1=\"125.0\" x2=\"440.0\" y2=\"158.0\" stroke=\"#111\" stroke-width=\"1.2\"/></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"200\" viewBox=\"0 0 560 200\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"200\" fill=\"white\"/><rect x=\"50\" y=\"70\" width=\"460\" height=\"55\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.8\"/><circle cx=\"110\" cy=\"98\" r=\"4\" fill=\"#111\"/><text x=\"110.0\" y=\"60.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >A</text><circle cx=\"250\" cy=\"98\" r=\"4\" fill=\"#111\"/><text x=\"250.0\" y=\"60.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >B</text><circle cx=\"440\" cy=\"98\" r=\"4\" fill=\"#111\"/><text x=\"440.0\" y=\"60.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >C</text><line x1=\"110.0\" y1=\"150.0\" x2=\"250.0\" y2=\"150.0\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"180.0\" y=\"172.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >2.40 cm</text><line x1=\"250.0\" y1=\"150.0\" x2=\"440.0\" y2=\"150.0\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"345.0\" y=\"172.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >3.60 cm</text><line x1=\"110.0\" y1=\"125.0\" x2=\"110.0\" y2=\"158.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"250.0\" y1=\"125.0\" x2=\"250.0\" y2=\"158.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"440.0\" y1=\"125.0\" x2=\"440.0\" y2=\"158.0\" stroke=\"#111\" stroke-width=\"1.2\"/></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-PHYS-BIXIU1-CH1-14",
+   "paperId": "mock-xhs15-phys-bixiu1-ch1",
+   "no": 14,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "实验",
+   "score": 7,
+   "stem": "打点计时器是高中物理实验中常用的实验器材，请你完成下列有关问题。图中甲为带墨粉纸盒、压纸条、纸盘轴、纸带与电源插头的计时器，乙为带振针、永久磁铁、线圈、复写纸、振片与限位孔的计时器。（1）乙图是______（填“电磁打点计时器”或者“电火花计时器”）；（2）电火花打点计时器使用的电源是______（填“交变8 V”或“交变220 V”）电源，实验室使用我国民用电（频率50 Hz）时，如果每相邻的计数点间还有2个点未标出，则相邻两个计数点的时间间隔为______；（3）关于本实验，下列说法正确的是______；A. 纸带上打的点越密，说明物体运动的速度越小 B. 使用的电源频率越高，打点的时间间隔就越小 C. 在测量物体速度时，先让物体运动，后接通打点计时器的电源 D. 两种打点计时器使用时都必须用复写纸（4）如果当时电网中交变电流的频率与正常频率（50 Hz）稍有减小，而做实验的同学并不知道，仍按照50 Hz进行数据处理，那么速度的测量值与实际值相比______。（选填：偏大、偏小、不变）",
+   "options": [],
+   "answer": "(1)电磁打点计时器；(2)交变220 V，0.06 s；(3)AB；(4)偏大",
+   "analysis": "（自制参考答案）(1)乙图有振针、永久磁铁、线圈与复写纸，是电磁打点计时器（甲图为电火花计时器）。(2)电火花打点计时器使用交变220 V电源；打点周期0.02 s，相邻计数点间还有2个点未标出，时间间隔为3·0.02 s=0.06 s。(3)点越密说明相同时间内位移越小、速度越小，A正确；频率越高打点间隔越小，B正确；应先接通电源再让物体运动，C错误；电火花计时器用墨粉纸盒不用复写纸，D错误。故选AB。(4)实际频率减小则实际打点周期变大、实际速度比按50 Hz算出的小，测量值偏大。",
+   "tags": [
+    "必修一第一章·运动的描述",
+    "打点计时器与纸带处理",
+    "实验误差与注意事项",
+    "两种打点计时器与误差"
+   ],
+   "checkpointTags": [
+    "打点计时器与纸带处理",
+    "实验误差与注意事项"
+   ],
+   "source": "物理必修第一册第一章《运动的描述》单元测试卷第14题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"620\" height=\"260\" viewBox=\"0 0 620 260\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"620\" height=\"260\" fill=\"white\"/><text x=\"155.0\" y=\"28.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >甲：墨粉纸盒、压纸条、纸带、电源插头</text><text x=\"465.0\" y=\"28.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >乙：振针、永久磁铁、线圈、复写纸、振片、限位孔</text><rect x=\"45\" y=\"70\" width=\"220\" height=\"110\" fill=\"#eef3f8\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"155.0\" y=\"105.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >电火花计时器外形</text><text x=\"155.0\" y=\"132.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >墨粉纸盒</text><text x=\"155.0\" y=\"155.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >纸带穿过压纸条</text><text x=\"155.0\" y=\"205.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >甲</text><rect x=\"355\" y=\"70\" width=\"220\" height=\"110\" fill=\"#f8f3ee\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"465.0\" y=\"100.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >振针 · 永久磁铁 · 线圈</text><text x=\"465.0\" y=\"126.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >复写纸 · 振片</text><text x=\"465.0\" y=\"152.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >限位孔</text><text x=\"465.0\" y=\"205.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >乙</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"620\" height=\"260\" viewBox=\"0 0 620 260\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"620\" height=\"260\" fill=\"white\"/><text x=\"155.0\" y=\"28.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >甲：墨粉纸盒、压纸条、纸带、电源插头</text><text x=\"465.0\" y=\"28.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >乙：振针、永久磁铁、线圈、复写纸、振片、限位孔</text><rect x=\"45\" y=\"70\" width=\"220\" height=\"110\" fill=\"#eef3f8\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"155.0\" y=\"105.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >电火花计时器外形</text><text x=\"155.0\" y=\"132.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >墨粉纸盒</text><text x=\"155.0\" y=\"155.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >纸带穿过压纸条</text><text x=\"155.0\" y=\"205.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >甲</text><rect x=\"355\" y=\"70\" width=\"220\" height=\"110\" fill=\"#f8f3ee\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"465.0\" y=\"100.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >振针 · 永久磁铁 · 线圈</text><text x=\"465.0\" y=\"126.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >复写纸 · 振片</text><text x=\"465.0\" y=\"152.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >限位孔</text><text x=\"465.0\" y=\"205.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >乙</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-PHYS-BIXIU1-CH1-15",
+   "paperId": "mock-xhs15-phys-bixiu1-ch1",
+   "no": 15,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 8,
+   "stem": "为测定滑块沿斜面下滑的加速度，在滑块上安装了宽度为d的遮光板，如图所示，滑块由静止释放后依次通过固定在斜面上的两个光电门A和B，用光电计时器记录了遮光板通过光电门A的时间为Δt_1，通过光电门B的时间为Δt_2，遮光板从开始遮住光电门A到开始遮住光电门B的时间间隔为Δt。（1）试求滑块经过A、B光电门的速度；（2）求出滑块的加速度。",
+   "options": [],
+   "answer": "(1)v_A=d/Δt_1，v_B=d/Δt_2；(2)a=(d/Δt_2-d/Δt_1)/Δt，方向沿斜面向下",
+   "analysis": "（自制参考答案）(1)遮光板宽度d很小，通过光电门的平均速度近似为瞬时速度，v_A=d/Δt_1，v_B=d/Δt_2。(2)由加速度定义a=(v_B-v_A)/Δt=(d/Δt_2-d/Δt_1)/Δt，方向沿斜面向下。",
+   "tags": [
+    "必修一第一章·运动的描述",
+    "瞬时速度",
+    "加速度的计算与单位",
+    "光电门测速与加速度"
+   ],
+   "checkpointTags": [
+    "瞬时速度",
+    "加速度的计算与单位"
+   ],
+   "source": "物理必修第一册第一章《运动的描述》单元测试卷第15题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"300\" viewBox=\"0 0 560 300\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"300\" fill=\"white\"/><line x1=\"60.0\" y1=\"255.0\" x2=\"520.0\" y2=\"255.0\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"70.0\" y1=\"255.0\" x2=\"55.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"106.0\" y1=\"255.0\" x2=\"91.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"142.0\" y1=\"255.0\" x2=\"127.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"178.0\" y1=\"255.0\" x2=\"163.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"214.0\" y1=\"255.0\" x2=\"199.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"250.0\" y1=\"255.0\" x2=\"235.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"286.0\" y1=\"255.0\" x2=\"271.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"322.0\" y1=\"255.0\" x2=\"307.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"358.0\" y1=\"255.0\" x2=\"343.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"394.0\" y1=\"255.0\" x2=\"379.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"430.0\" y1=\"255.0\" x2=\"415.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"466.0\" y1=\"255.0\" x2=\"451.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><polygon points=\"110,90 480,225 480,240 110,105\" fill=\"#d9d9d9\" stroke=\"#111\" stroke-width=\"1.8\"/><rect x=\"105\" y=\"105\" width=\"16\" height=\"150\" fill=\"#bbb\" stroke=\"#111\"/><rect x=\"140\" y=\"88\" width=\"34\" height=\"20\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\" transform=\"rotate(20 157 98)\"/><text x=\"157.0\" y=\"72.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >遮光板 d</text><rect x=\"275\" y=\"128\" width=\"26\" height=\"34\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\" transform=\"rotate(20 288 145)\"/><text x=\"288.0\" y=\"118.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >A</text><rect x=\"395\" y=\"172\" width=\"26\" height=\"34\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\" transform=\"rotate(20 408 189)\"/><text x=\"408.0\" y=\"162.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >B</text><text x=\"280.0\" y=\"290.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >斜面与两个光电门A、B（示意）</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"300\" viewBox=\"0 0 560 300\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"300\" fill=\"white\"/><line x1=\"60.0\" y1=\"255.0\" x2=\"520.0\" y2=\"255.0\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"70.0\" y1=\"255.0\" x2=\"55.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"106.0\" y1=\"255.0\" x2=\"91.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"142.0\" y1=\"255.0\" x2=\"127.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"178.0\" y1=\"255.0\" x2=\"163.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"214.0\" y1=\"255.0\" x2=\"199.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"250.0\" y1=\"255.0\" x2=\"235.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"286.0\" y1=\"255.0\" x2=\"271.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"322.0\" y1=\"255.0\" x2=\"307.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"358.0\" y1=\"255.0\" x2=\"343.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"394.0\" y1=\"255.0\" x2=\"379.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"430.0\" y1=\"255.0\" x2=\"415.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"466.0\" y1=\"255.0\" x2=\"451.0\" y2=\"270.0\" stroke=\"#111\" stroke-width=\"1.2\"/><polygon points=\"110,90 480,225 480,240 110,105\" fill=\"#d9d9d9\" stroke=\"#111\" stroke-width=\"1.8\"/><rect x=\"105\" y=\"105\" width=\"16\" height=\"150\" fill=\"#bbb\" stroke=\"#111\"/><rect x=\"140\" y=\"88\" width=\"34\" height=\"20\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\" transform=\"rotate(20 157 98)\"/><text x=\"157.0\" y=\"72.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >遮光板 d</text><rect x=\"275\" y=\"128\" width=\"26\" height=\"34\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\" transform=\"rotate(20 288 145)\"/><text x=\"288.0\" y=\"118.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >A</text><rect x=\"395\" y=\"172\" width=\"26\" height=\"34\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\" transform=\"rotate(20 408 189)\"/><text x=\"408.0\" y=\"162.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" >B</text><text x=\"280.0\" y=\"290.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >斜面与两个光电门A、B（示意）</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-PHYS-BIXIU1-CH1-16",
+   "paperId": "mock-xhs15-phys-bixiu1-ch1",
+   "no": 16,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 9,
+   "stem": "如图所示为一质点沿直线运动的位移—时间图像：t=0时x=10 m，0～2 s内x由10 m均匀增大到30 m，2～3 s内x保持30 m不变，3～5 s内x由30 m均匀减小到0。根据图像，求：（1）0～2 s内质点的位移；（2）0～5 s内质点的平均速度；（3）画出与位置—时刻图像对应的速度—时刻图像。",
+   "options": [],
+   "answer": "(1)20 m（沿正方向）；(2)-2 m/s；(3)v-t图像：0～2 s内v=10 m/s，2～3 s内v=0，3～5 s内v=-15 m/s（均为水平线段）",
+   "analysis": "（自制参考答案）(1)0～2 s内位移Δx=30 m-10 m=20 m，沿正方向。(2)0～5 s内位移为0-10 m=-10 m，平均速度-10/5 m/s=-2 m/s。(3)各段速度等于x-t图线斜率：0～2 s内v=(30-10)/2 m/s=10 m/s，2～3 s内v=0，3～5 s内v=(0-30)/2 m/s=-15 m/s，v-t图像为三段水平线段。",
+   "tags": [
+    "必修一第一章·运动的描述",
+    "x–t 图像的物理意义与斜率",
+    "由图像描述运动过程",
+    "v–t 图像的斜率与面积",
+    "两种图像的对照与辨析",
+    "由x-t图像求位移与v-t图像"
+   ],
+   "checkpointTags": [
+    "x–t 图像的物理意义与斜率",
+    "由图像描述运动过程",
+    "v–t 图像的斜率与面积",
+    "两种图像的对照与辨析"
+   ],
+   "source": "物理必修第一册第一章《运动的描述》单元测试卷第16题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"520.0\" y2=\"285.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"45.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,285 511,281 511,289\" fill=\"#111\"/><polygon points=\"85,45 81,54 89,54\" fill=\"#111\"/><text x=\"518.0\" y=\"307.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >t/s</text><text x=\"91.0\" y=\"49.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >x/m</text><text x=\"77.0\" y=\"301.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><text x=\"85.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >0</text><text x=\"155.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >1</text><text x=\"225.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >2</text><text x=\"295.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >3</text><text x=\"365.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >4</text><text x=\"435.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >5</text><text x=\"72.0\" y=\"219.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >10</text><text x=\"72.0\" y=\"149.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >20</text><text x=\"72.0\" y=\"79.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >30</text><line x1=\"85.0\" y1=\"75.0\" x2=\"225.0\" y2=\"75.0\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"225.0\" y1=\"285.0\" x2=\"225.0\" y2=\"75.0\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"295.0\" y1=\"285.0\" x2=\"295.0\" y2=\"75.0\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><polyline points=\"85,215 225,75 295,75 435,285\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.4\"/></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"520.0\" y2=\"285.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"45.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,285 511,281 511,289\" fill=\"#111\"/><polygon points=\"85,45 81,54 89,54\" fill=\"#111\"/><text x=\"518.0\" y=\"307.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >t/s</text><text x=\"91.0\" y=\"49.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >x/m</text><text x=\"77.0\" y=\"301.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><text x=\"85.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >0</text><text x=\"155.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >1</text><text x=\"225.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >2</text><text x=\"295.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >3</text><text x=\"365.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >4</text><text x=\"435.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >5</text><text x=\"72.0\" y=\"219.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >10</text><text x=\"72.0\" y=\"149.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >20</text><text x=\"72.0\" y=\"79.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >30</text><line x1=\"85.0\" y1=\"75.0\" x2=\"225.0\" y2=\"75.0\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"225.0\" y1=\"285.0\" x2=\"225.0\" y2=\"75.0\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"295.0\" y1=\"285.0\" x2=\"295.0\" y2=\"75.0\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><polyline points=\"85,215 225,75 295,75 435,285\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.4\"/></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-PHYS-BIXIU1-CH1-17",
+   "paperId": "mock-xhs15-phys-bixiu1-ch1",
+   "no": 17,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 10,
+   "stem": "物体从光滑斜面A点出发，以5 m/s的速度沿斜面向上做直线运动，经过2 s减速为零，滑至最高点B，A、B相距5 m，然后立即用相同时间返回A点，过A点速度大小是5 m/s，物体第二次经过A点后继续下滑15 m到达C点，用时2 s，以A点为坐标原点，沿斜面向上为正方向。求：（1）物体从A点运动至最高点B过程中的加速度；（2）前4 s物体的平均速度；（3）物体从A运动到C整个过程中的平均速率及平均速度。",
+   "options": [],
+   "answer": "(1)-2.5 m/s²（大小2.5 m/s²，方向沿斜面向下）；(2)0；(3)平均速率约4.17 m/s，平均速度-2.5 m/s",
+   "analysis": "（自制参考答案）(1)a=(0-5)/2 m/s²=-2.5 m/s²，负号表示方向沿斜面向下。(2)前4 s物体由A到B再返回A，位移为零，平均速度为零。(3)全程路程5 m+5 m+15 m=25 m，用时2 s+2 s+2 s=6 s，平均速率25/6 m/s≈4.17 m/s；全程位移-15 m，平均速度-15/6 m/s=-2.5 m/s，负号表示方向沿斜面向下。",
+   "tags": [
+    "必修一第一章·运动的描述",
+    "加速度的定义与物理意义",
+    "加速度的方向与速度变化量",
+    "速率与平均速率",
+    "速度的方向与位移方向的关系",
+    "斜面往返平均速度与平均速率"
+   ],
+   "checkpointTags": [
+    "加速度的定义与物理意义",
+    "加速度的方向与速度变化量",
+    "速率与平均速率",
+    "速度的方向与位移方向的关系"
+   ],
+   "source": "物理必修第一册第一章《运动的描述》单元测试卷第17题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-PHYS-BIXIU1-CH1-18",
+   "paperId": "mock-xhs15-phys-bixiu1-ch1",
+   "no": 18,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 11,
+   "stem": "如图，在一个短边长为a，长边长为b的矩形场地上（长边水平、短边竖直），运动员（可视为质点）从A点出发以恒定速率v沿场地边缘顺时针到达B点（A、B分别为上、下长边的中点），求整个过程中：（1）跑步者总位移大小x；（2）跑步者运动的平均速度大小v̄；（3）跑步者运动的平均加速度大小ā。",
+   "options": [],
+   "answer": "(1)a；(2)av/(a+b)；(3)2v²/(a+b)",
+   "analysis": "（自制参考答案）(1)A、B两点间距离为短边长a，总位移大小x=a。(2)路程为半个周长a+b，用时t=(a+b)/v，平均速度大小v̄=x/t=av/(a+b)。(3)出发时速度沿上边向右、到达B时速度沿下边向左，速度变化量大小为2v，平均加速度大小ā=2v/t=2v²/(a+b)。",
+   "tags": [
+    "必修一第一章·运动的描述",
+    "位移的概念与矢量性",
+    "路程与位移的区别与联系",
+    "加速度的定义与物理意义",
+    "加速度的方向与速度变化量",
+    "矩形场地平均速度与平均加速度"
+   ],
+   "checkpointTags": [
+    "位移的概念与矢量性",
+    "路程与位移的区别与联系",
+    "加速度的定义与物理意义",
+    "加速度的方向与速度变化量"
+   ],
+   "source": "物理必修第一册第一章《运动的描述》单元测试卷第18题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"320\" viewBox=\"0 0 560 320\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"320\" fill=\"white\"/><rect x=\"110\" y=\"60\" width=\"340\" height=\"190\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\"/><circle cx=\"280\" cy=\"60\" r=\"4.5\" fill=\"#111\"/><circle cx=\"280\" cy=\"250\" r=\"4.5\" fill=\"#111\"/><text x=\"280.0\" y=\"42.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >A</text><text x=\"280.0\" y=\"278.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >B</text><line x1=\"80.0\" y1=\"60.0\" x2=\"80.0\" y2=\"250.0\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"62.0\" y=\"160.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >a</text><line x1=\"110.0\" y1=\"282.0\" x2=\"450.0\" y2=\"282.0\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"280.0\" y=\"305.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >b</text><text x=\"380.0\" y=\"92.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >顺时针 →</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"320\" viewBox=\"0 0 560 320\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"320\" fill=\"white\"/><rect x=\"110\" y=\"60\" width=\"340\" height=\"190\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\"/><circle cx=\"280\" cy=\"60\" r=\"4.5\" fill=\"#111\"/><circle cx=\"280\" cy=\"250\" r=\"4.5\" fill=\"#111\"/><text x=\"280.0\" y=\"42.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >A</text><text x=\"280.0\" y=\"278.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >B</text><line x1=\"80.0\" y1=\"60.0\" x2=\"80.0\" y2=\"250.0\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"62.0\" y=\"160.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >a</text><line x1=\"110.0\" y1=\"282.0\" x2=\"450.0\" y2=\"282.0\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"280.0\" y=\"305.0\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" >b</text><text x=\"380.0\" y=\"92.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >顺时针 →</text></svg>"
+  }
+ ]
+}

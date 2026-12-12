@@ -1,0 +1,606 @@
+{
+ "paper": {
+  "id": "mock-xhs15-math-bixiu2-ch9-advanced",
+  "province": "全国",
+  "subject": "数学",
+  "year": 2025,
+  "duration": 120,
+  "totalScore": 150,
+  "title": "数学必修第二册第九章《统计》（能力提升/培优卷）",
+  "answerNote": "图片f27为大字遮挡首页、f28为干净首页，f29-f35为后续页；f36.pdf经核对实为物理卷（与套F同卷），不是本数学卷的PDF，故本卷仅以f27-f35图片为准去重转录。卷面题头考试时间120分钟、满分150分（考卷信息中“限时150分钟”与题头不一致，按题头120分钟入库并在此明示）。无答案，全部自制参考答案并逐题独立复算，解析以「（自制参考答案）」开头。单选8题、多选3题、填空3题、解答5题（13/15/15/17/17分），入库19题，跳过0题，分值合计150分。第3题随机数表法按舍去超范围数与重复数读数；图依赖题（第5、7、8、11、16、17、18、19题）题干已转述全部数据并配重绘SVG。"
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-ADVANCED-01",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-advanced",
+   "no": 1,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2025高一下·全国·课后作业）某学校有教师100人，不到35岁的有45人，35岁到49岁的有25人，剩下的为50岁以上（包括50岁）的人，用分层随机抽样的方法从中抽取20人，从低到高各年龄段分别抽取的人数为（　）",
+   "options": [
+    "A. 7，5，8",
+    "B. 9，5，6",
+    "C. 6，5，9",
+    "D. 8，5，7"
+   ],
+   "answer": "B",
+   "analysis": "（自制参考答案）50岁以上有100-45-25=30人。抽样比为20/100=1/5，三段分别抽45/5=9人、25/5=5人、30/5=6人。故选B。",
+   "tags": [
+    "必修二第九章·统计",
+    "分层随机抽样",
+    "分层抽样的样本量分配与总体估计",
+    "分层抽样按比例分配"
+   ],
+   "checkpointTags": [
+    "分层随机抽样",
+    "分层抽样的样本量分配与总体估计"
+   ],
+   "source": "数学必修第二册第九章《统计》（能力提升/培优卷）第1题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-ADVANCED-02",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-advanced",
+   "no": 2,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2025高一·全国·课后作业）下面表格记录了甲、乙两组各五名学生的一次英语听力测试中的成绩（单位：分）。甲组：9，12，x，24，27；乙组：9，15，18，y，24。已知甲组数据的中位数为15，乙组数据的平均数为16.8，则x，y的值分别为（　）",
+   "options": [
+    "A. 15，18",
+    "B. 14，19",
+    "C. 16，17",
+    "D. 13，10"
+   ],
+   "answer": "A",
+   "analysis": "（自制参考答案）甲组五个数中已知9、12小于15，24、27大于15，中位数为15只能是x=15。乙组总分16.8·5=84，已知四数和9+15+18+24=66，故y=84-66=18。故选A。",
+   "tags": [
+    "必修二第九章·统计",
+    "众数、中位数、平均数",
+    "极差、方差与标准差",
+    "中位数与平均数"
+   ],
+   "checkpointTags": [
+    "众数、中位数、平均数",
+    "极差、方差与标准差"
+   ],
+   "source": "数学必修第二册第九章《统计》（能力提升/培优卷）第2题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-ADVANCED-03",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-advanced",
+   "no": 3,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2025·陕西西安·一模）某高校对中文系新生进行体测，利用随机数表法对650名学生进行抽样，先将650名学生进行编号，001，002，…，649，650。从中抽取50个样本，下图提供随机数表的第4行到第6行（每行50个数字）：第4行：3221183429 7864540732 5242064438 1223435677 3578905642；第5行：8442125331 3457860736 2530073286 2345788907 2368960804；第6行：3256780843 6789535577 3489948375 2253557832 4577892345。若从表中第5行第6列开始向右读取数据，则得到的第6个样本编号是（　）",
+   "options": [
+    "A. 623",
+    "B. 328",
+    "C. 072",
+    "D. 457"
+   ],
+   "answer": "A",
+   "analysis": "（自制参考答案）第5行第6列起三位一组读数：253，313，457，860（大于650舍去），736（舍去），253（重复舍去），007，328，623。依次得样本编号253、313、457、007、328、623，第6个为623。故选A。",
+   "tags": [
+    "必修二第九章·统计",
+    "简单随机抽样（抽签法、随机数法）",
+    "抽样方法的选择与辨析",
+    "随机数表法"
+   ],
+   "checkpointTags": [
+    "简单随机抽样（抽签法、随机数法）",
+    "抽样方法的选择与辨析"
+   ],
+   "source": "数学必修第二册第九章《统计》（能力提升/培优卷）第3题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 110\" width=\"640\" height=\"110\"><rect x=\"2\" y=\"2\" width=\"636\" height=\"106\" fill=\"white\" stroke=\"black\"/><text x=\"10\" y=\"18\" font-size=\"13\">随机数表（第4行至第6行）</text><text x=\"10\" y=\"42\" font-size=\"13\" font-family=\"monospace\">32 21 18 34 29  78 64 54 07 32  52 42 06 44 38  12 23 43 56 77  35 78 90 56 42</text><text x=\"10\" y=\"68\" font-size=\"13\" font-family=\"monospace\">84 42 12 53 31  34 57 86 07 36  25 30 07 32 86  23 45 78 89 07  23 68 96 08 04</text><text x=\"10\" y=\"94\" font-size=\"13\" font-family=\"monospace\">32 56 78 08 43  67 89 53 55 77  34 89 94 83 75  22 53 55 78 32  45 77 89 23 45</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 110\" width=\"640\" height=\"110\"><rect x=\"2\" y=\"2\" width=\"636\" height=\"106\" fill=\"white\" stroke=\"black\"/><text x=\"10\" y=\"18\" font-size=\"13\">随机数表（第4行至第6行）</text><text x=\"10\" y=\"42\" font-size=\"13\" font-family=\"monospace\">32 21 18 34 29  78 64 54 07 32  52 42 06 44 38  12 23 43 56 77  35 78 90 56 42</text><text x=\"10\" y=\"68\" font-size=\"13\" font-family=\"monospace\">84 42 12 53 31  34 57 86 07 36  25 30 07 32 86  23 45 78 89 07  23 68 96 08 04</text><text x=\"10\" y=\"94\" font-size=\"13\" font-family=\"monospace\">32 56 78 08 43  67 89 53 55 77  34 89 94 83 75  22 53 55 78 32  45 77 89 23 45</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-ADVANCED-04",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-advanced",
+   "no": 4,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2025高三下·安徽亳州·开学考试）现有甲、乙两组数据，每组数据均由六个数组成，其中甲组数据的平均数为3，方差为5，乙组数据的平均数为5，方差为3。若将这两组数据混合成一组，则新的一组数据的方差为（　）",
+   "options": [
+    "A. 3.5",
+    "B. 4",
+    "C. 4.5",
+    "D. 5"
+   ],
+   "answer": "D",
+   "analysis": "（自制参考答案）混合后平均数为(6·3+6·5)/12=4。方差为[6(5+(3-4)²)+6(3+(5-4)²)]/12=(36+24)/12=5。故选D。",
+   "tags": [
+    "必修二第九章·统计",
+    "极差、方差与标准差",
+    "样本数字特征的计算与性质（线性变换的影响）",
+    "两组数据混合的方差"
+   ],
+   "checkpointTags": [
+    "极差、方差与标准差",
+    "样本数字特征的计算与性质（线性变换的影响）"
+   ],
+   "source": "数学必修第二册第九章《统计》（能力提升/培优卷）第4题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-ADVANCED-05",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-advanced",
+   "no": 5,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2025高一·全国·课后作业）某棉纺厂为了了解一批棉花的质量，从中随机抽取了100根棉花纤维的长度（棉花纤维的长度是棉花质量的重要指标），所得数据都在区间[5，40]中，其频率分布直方图如图所示：组距为5，各组[5，10)，[10，15)，[15，20)，[20，25)，[25，30)，[30，35)，[35，40]的频率/组距依次为0.01，0.01，0.04，0.06，0.05，0.02，0.01。估计棉花纤维的长度的样本数据的80%分位数是（　）",
+   "options": [
+    "A. 28 mm",
+    "B. 28.5 mm",
+    "C. 29 mm",
+    "D. 29.5 mm"
+   ],
+   "answer": "C",
+   "analysis": "（自制参考答案）各组频率依次为0.05，0.05，0.20，0.30，0.25，0.10，0.05。小于25的频率为0.60，小于30的频率为0.85，80%分位数落在[25，30)内，估计为25+5·(0.80-0.60)/0.25=29（mm）。故选C。",
+   "tags": [
+    "必修二第九章·统计",
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "百分位数的概念与求法",
+    "用样本的百分位数估计总体",
+    "直方图估计百分位数"
+   ],
+   "checkpointTags": [
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "百分位数的概念与求法",
+    "用样本的百分位数估计总体"
+   ],
+   "source": "数学必修第二册第九章《统计》（能力提升/培优卷）第5题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"520.0\" y2=\"285.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"45.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,285 511,281 511,289\" fill=\"#111\"/><polygon points=\"85,45 81,54 89,54\" fill=\"#111\"/><text x=\"518.0\" y=\"307.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >长度/mm</text><text x=\"91.0\" y=\"49.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >频率/组距</text><text x=\"77.0\" y=\"301.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><line x1=\"85.0\" y1=\"253.2\" x2=\"490.0\" y2=\"253.2\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"257.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.01</text><line x1=\"85.0\" y1=\"221.4\" x2=\"490.0\" y2=\"221.4\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"225.4\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.02</text><line x1=\"85.0\" y1=\"189.7\" x2=\"490.0\" y2=\"189.7\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"193.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.03</text><line x1=\"85.0\" y1=\"157.9\" x2=\"490.0\" y2=\"157.9\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"161.9\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.04</text><line x1=\"85.0\" y1=\"126.1\" x2=\"490.0\" y2=\"126.1\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"130.1\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.05</text><line x1=\"85.0\" y1=\"94.3\" x2=\"490.0\" y2=\"94.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"98.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.06</text><rect x=\"85.0\" y=\"253.2\" width=\"57.9\" height=\"31.8\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"142.9\" y=\"253.2\" width=\"57.9\" height=\"31.8\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"200.7\" y=\"157.9\" width=\"57.9\" height=\"127.1\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"258.6\" y=\"94.3\" width=\"57.9\" height=\"190.7\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"316.4\" y=\"126.1\" width=\"57.9\" height=\"158.9\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"374.3\" y=\"221.4\" width=\"57.9\" height=\"63.6\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"432.1\" y=\"253.2\" width=\"57.9\" height=\"31.8\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"85.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >5</text><line x1=\"142.9\" y1=\"285.0\" x2=\"142.9\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"142.9\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >10</text><line x1=\"200.7\" y1=\"285.0\" x2=\"200.7\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"200.7\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >15</text><line x1=\"258.6\" y1=\"285.0\" x2=\"258.6\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"258.6\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >20</text><line x1=\"316.4\" y1=\"285.0\" x2=\"316.4\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"316.4\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >25</text><line x1=\"374.3\" y1=\"285.0\" x2=\"374.3\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"374.3\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >30</text><line x1=\"432.1\" y1=\"285.0\" x2=\"432.1\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"432.1\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >35</text><line x1=\"490.0\" y1=\"285.0\" x2=\"490.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"490.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >40</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"520.0\" y2=\"285.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"45.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,285 511,281 511,289\" fill=\"#111\"/><polygon points=\"85,45 81,54 89,54\" fill=\"#111\"/><text x=\"518.0\" y=\"307.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >长度/mm</text><text x=\"91.0\" y=\"49.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >频率/组距</text><text x=\"77.0\" y=\"301.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><line x1=\"85.0\" y1=\"253.2\" x2=\"490.0\" y2=\"253.2\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"257.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.01</text><line x1=\"85.0\" y1=\"221.4\" x2=\"490.0\" y2=\"221.4\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"225.4\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.02</text><line x1=\"85.0\" y1=\"189.7\" x2=\"490.0\" y2=\"189.7\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"193.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.03</text><line x1=\"85.0\" y1=\"157.9\" x2=\"490.0\" y2=\"157.9\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"161.9\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.04</text><line x1=\"85.0\" y1=\"126.1\" x2=\"490.0\" y2=\"126.1\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"130.1\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.05</text><line x1=\"85.0\" y1=\"94.3\" x2=\"490.0\" y2=\"94.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"98.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.06</text><rect x=\"85.0\" y=\"253.2\" width=\"57.9\" height=\"31.8\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"142.9\" y=\"253.2\" width=\"57.9\" height=\"31.8\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"200.7\" y=\"157.9\" width=\"57.9\" height=\"127.1\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"258.6\" y=\"94.3\" width=\"57.9\" height=\"190.7\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"316.4\" y=\"126.1\" width=\"57.9\" height=\"158.9\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"374.3\" y=\"221.4\" width=\"57.9\" height=\"63.6\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"432.1\" y=\"253.2\" width=\"57.9\" height=\"31.8\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"85.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >5</text><line x1=\"142.9\" y1=\"285.0\" x2=\"142.9\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"142.9\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >10</text><line x1=\"200.7\" y1=\"285.0\" x2=\"200.7\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"200.7\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >15</text><line x1=\"258.6\" y1=\"285.0\" x2=\"258.6\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"258.6\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >20</text><line x1=\"316.4\" y1=\"285.0\" x2=\"316.4\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"316.4\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >25</text><line x1=\"374.3\" y1=\"285.0\" x2=\"374.3\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"374.3\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >30</text><line x1=\"432.1\" y1=\"285.0\" x2=\"432.1\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"432.1\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >35</text><line x1=\"490.0\" y1=\"285.0\" x2=\"490.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"490.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >40</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-ADVANCED-06",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-advanced",
+   "no": 6,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2025高一·江苏·课后作业）数据3.2，3.4，3.8，4.2，4.3，4.5，x，6.6的第65百分位数是4.5，则实数x的取值范围是（　）",
+   "options": [
+    "A. [4.5，+∞)",
+    "B. [4.5，6.6)",
+    "C. (4.5，+∞)",
+    "D. [4.5，6.6]"
+   ],
+   "answer": "A",
+   "analysis": "（自制参考答案）共8个数据，8·65%=5.2，第65百分位数为从小到大第6个数。已知小于4.5的数有3.2，3.4，3.8，4.2，4.3共5个，要使第6个数为4.5，须x≥4.5（x再大也不影响第6个数）。故选A。",
+   "tags": [
+    "必修二第九章·统计",
+    "百分位数的概念与求法",
+    "用样本的百分位数估计总体",
+    "百分位数与未知数范围"
+   ],
+   "checkpointTags": [
+    "百分位数的概念与求法",
+    "用样本的百分位数估计总体"
+   ],
+   "source": "数学必修第二册第九章《统计》（能力提升/培优卷）第6题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-ADVANCED-07",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-advanced",
+   "no": 7,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2025·四川成都·一模）如图所示是小王与小张二人参加某射击比赛的预赛的五次测试成绩的折线图（横轴为第一次至第五次，纵轴为得分环数）：小王五次成绩依次为9，10，5，7，8环；小张五次成绩依次为6，7，5，5，7环。设小王与小张成绩的样本平均数分别为x̄_A和x̄_B，方差分别为s_A²和s_B²，则（　）",
+   "options": [
+    "A. x̄_A＜x̄_B，s_A²＞s_B²",
+    "B. x̄_A＜x̄_B，s_A²＜s_B²",
+    "C. x̄_A＞x̄_B，s_A²＞s_B²",
+    "D. x̄_A＞x̄_B，s_A²＜s_B²"
+   ],
+   "answer": "C",
+   "analysis": "（自制参考答案）x̄_A=(9+10+5+7+8)/5=7.8，x̄_B=(6+7+5+5+7)/5=6，故x̄_A＞x̄_B。s_A²=[1.2²+2.2²+(-2.8)²+(-0.8)²+0.2²]/5=14.8/5=2.96，s_B²=[0²+1²+(-1)²+(-1)²+1²]/5=0.8，故s_A²＞s_B²。故选C。",
+   "tags": [
+    "必修二第九章·统计",
+    "其他统计图表（条形图、折线图、扇形图、茎叶图）",
+    "多种统计图表的综合辨析",
+    "众数、中位数、平均数",
+    "极差、方差与标准差",
+    "折线图读数比较平均数方差"
+   ],
+   "checkpointTags": [
+    "其他统计图表（条形图、折线图、扇形图、茎叶图）",
+    "多种统计图表的综合辨析",
+    "众数、中位数、平均数",
+    "极差、方差与标准差"
+   ],
+   "source": "数学必修第二册第九章《统计》（能力提升/培优卷）第7题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"520.0\" y2=\"285.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"45.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,285 511,281 511,289\" fill=\"#111\"/><polygon points=\"85,45 81,54 89,54\" fill=\"#111\"/><text x=\"518.0\" y=\"307.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >次数</text><text x=\"91.0\" y=\"49.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >得分环</text><text x=\"77.0\" y=\"301.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><text x=\"85.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >第一次</text><text x=\"180.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >第二次</text><text x=\"275.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >第三次</text><text x=\"370.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >第四次</text><text x=\"465.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >第五次</text><line x1=\"85.0\" y1=\"285.0\" x2=\"465.0\" y2=\"285.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"289.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0</text><line x1=\"85.0\" y1=\"263.0\" x2=\"465.0\" y2=\"263.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"267.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >1</text><line x1=\"85.0\" y1=\"241.0\" x2=\"465.0\" y2=\"241.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"245.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >2</text><line x1=\"85.0\" y1=\"219.0\" x2=\"465.0\" y2=\"219.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"223.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >3</text><line x1=\"85.0\" y1=\"197.0\" x2=\"465.0\" y2=\"197.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"201.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >4</text><line x1=\"85.0\" y1=\"175.0\" x2=\"465.0\" y2=\"175.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"179.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >5</text><line x1=\"85.0\" y1=\"153.0\" x2=\"465.0\" y2=\"153.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"157.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >6</text><line x1=\"85.0\" y1=\"131.0\" x2=\"465.0\" y2=\"131.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"135.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >7</text><line x1=\"85.0\" y1=\"109.0\" x2=\"465.0\" y2=\"109.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"113.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >8</text><line x1=\"85.0\" y1=\"87.0\" x2=\"465.0\" y2=\"87.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"91.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >9</text><line x1=\"85.0\" y1=\"65.0\" x2=\"465.0\" y2=\"65.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"69.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >10</text><polyline points=\"85,87 180,65 275,175 370,131 465,109\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"85,153 180,131 275,175 370,175 465,131\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\" stroke-dasharray=\"7 4\"/><circle cx=\"85\" cy=\"87\" r=\"4\" fill=\"#111\"/><circle cx=\"180\" cy=\"65\" r=\"4\" fill=\"#111\"/><circle cx=\"275\" cy=\"175\" r=\"4\" fill=\"#111\"/><circle cx=\"370\" cy=\"131\" r=\"4\" fill=\"#111\"/><circle cx=\"465\" cy=\"109\" r=\"4\" fill=\"#111\"/><circle cx=\"85\" cy=\"153\" r=\"4\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"131\" r=\"4\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"275\" cy=\"175\" r=\"4\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"370\" cy=\"175\" r=\"4\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"465\" cy=\"131\" r=\"4\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"400.0\" y=\"70.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >小王：实线●</text><text x=\"400.0\" y=\"95.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >小张：虚线○</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"520.0\" y2=\"285.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"45.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,285 511,281 511,289\" fill=\"#111\"/><polygon points=\"85,45 81,54 89,54\" fill=\"#111\"/><text x=\"518.0\" y=\"307.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >次数</text><text x=\"91.0\" y=\"49.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >得分环</text><text x=\"77.0\" y=\"301.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><text x=\"85.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >第一次</text><text x=\"180.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >第二次</text><text x=\"275.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >第三次</text><text x=\"370.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >第四次</text><text x=\"465.0\" y=\"307.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >第五次</text><line x1=\"85.0\" y1=\"285.0\" x2=\"465.0\" y2=\"285.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"289.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0</text><line x1=\"85.0\" y1=\"263.0\" x2=\"465.0\" y2=\"263.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"267.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >1</text><line x1=\"85.0\" y1=\"241.0\" x2=\"465.0\" y2=\"241.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"245.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >2</text><line x1=\"85.0\" y1=\"219.0\" x2=\"465.0\" y2=\"219.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"223.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >3</text><line x1=\"85.0\" y1=\"197.0\" x2=\"465.0\" y2=\"197.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"201.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >4</text><line x1=\"85.0\" y1=\"175.0\" x2=\"465.0\" y2=\"175.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"179.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >5</text><line x1=\"85.0\" y1=\"153.0\" x2=\"465.0\" y2=\"153.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"157.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >6</text><line x1=\"85.0\" y1=\"131.0\" x2=\"465.0\" y2=\"131.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"135.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >7</text><line x1=\"85.0\" y1=\"109.0\" x2=\"465.0\" y2=\"109.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"113.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >8</text><line x1=\"85.0\" y1=\"87.0\" x2=\"465.0\" y2=\"87.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"91.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >9</text><line x1=\"85.0\" y1=\"65.0\" x2=\"465.0\" y2=\"65.0\" stroke=\"#bbb\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"78.0\" y=\"69.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >10</text><polyline points=\"85,87 180,65 275,175 370,131 465,109\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"85,153 180,131 275,175 370,175 465,131\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\" stroke-dasharray=\"7 4\"/><circle cx=\"85\" cy=\"87\" r=\"4\" fill=\"#111\"/><circle cx=\"180\" cy=\"65\" r=\"4\" fill=\"#111\"/><circle cx=\"275\" cy=\"175\" r=\"4\" fill=\"#111\"/><circle cx=\"370\" cy=\"131\" r=\"4\" fill=\"#111\"/><circle cx=\"465\" cy=\"109\" r=\"4\" fill=\"#111\"/><circle cx=\"85\" cy=\"153\" r=\"4\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"131\" r=\"4\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"275\" cy=\"175\" r=\"4\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"370\" cy=\"175\" r=\"4\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><circle cx=\"465\" cy=\"131\" r=\"4\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"400.0\" y=\"70.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >小王：实线●</text><text x=\"400.0\" y=\"95.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" >小张：虚线○</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-ADVANCED-08",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-advanced",
+   "no": 8,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2025高一·全国·课后作业）为了了解某外贸企业职工对“一带一路”的认知程度，随机抽取了110名职工组织了“一带一路”知识竞赛，满分为100分（80分及以上为认知程度较高），并将所得成绩分组得到了如图所示的频率分布折线图：横轴为成绩/分，纵轴为频率/组距，折线依次经过点(45，0)，(55，1/110)，(65，1/55)，(75，2/55)，(85，3/110)，(95，1/110)，(105，0)，组距为10，各点横坐标为各组成绩区间的中点。从频率分布折线图中得到的这110名职工成绩的信息正确的是（　）",
+   "options": [
+    "A. 成绩是100分的人数比成绩是50分的人数多",
+    "B. 对“一带一路”认知程度较高的人数是40",
+    "C. 成绩是75分的人数为40",
+    "D. 成绩落在[70，80)内的人数为20"
+   ],
+   "answer": "B",
+   "analysis": "（自制参考答案）各组人数=110·10·(频率/组距)：[50，60)为10人，[60，70)为20人，[70，80)为40人，[80，90)为30人，[90，100]为10人。80分及以上共30+10=40人，B正确；折线图只能给出各组人数，不能得到恰为50分、75分、100分的人数，A、C错误；[70，80)内为40人，D错误。故选B。",
+   "tags": [
+    "必修二第九章·统计",
+    "其他统计图表（条形图、折线图、扇形图、茎叶图）",
+    "多种统计图表的综合辨析",
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "频率分布折线图"
+   ],
+   "checkpointTags": [
+    "其他统计图表（条形图、折线图、扇形图、茎叶图）",
+    "多种统计图表的综合辨析",
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）"
+   ],
+   "source": "数学必修第二册第九章《统计》（能力提升/培优卷）第8题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"95.0\" y1=\"285.0\" x2=\"520.0\" y2=\"285.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"95.0\" y1=\"285.0\" x2=\"95.0\" y2=\"45.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,285 511,281 511,289\" fill=\"#111\"/><polygon points=\"95,45 91,54 99,54\" fill=\"#111\"/><text x=\"518.0\" y=\"307.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >成绩/分</text><text x=\"101.0\" y=\"49.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >频率/组距</text><text x=\"87.0\" y=\"301.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><line x1=\"95.0\" y1=\"236.1\" x2=\"420.0\" y2=\"236.1\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"89.0\" y=\"240.1\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >1/110</text><line x1=\"95.0\" y1=\"187.2\" x2=\"420.0\" y2=\"187.2\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"89.0\" y=\"191.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >1/55</text><line x1=\"95.0\" y1=\"138.3\" x2=\"420.0\" y2=\"138.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"89.0\" y=\"142.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >3/110</text><line x1=\"95.0\" y1=\"89.3\" x2=\"420.0\" y2=\"89.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"89.0\" y=\"93.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >2/55</text><text x=\"95.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >45</text><text x=\"160.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >55</text><text x=\"225.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >65</text><text x=\"290.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >75</text><text x=\"355.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >85</text><text x=\"420.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >95</text><text x=\"485.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >105</text><polyline points=\"95.0,285.0 160.0,236.1 225.0,187.2 290.0,89.3 355.0,138.3 420.0,236.1 485.0,285.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"160.0\" y1=\"285.0\" x2=\"160.0\" y2=\"236.1\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><circle cx=\"160.0\" cy=\"236.1\" r=\"3.5\" fill=\"#111\"/><line x1=\"225.0\" y1=\"285.0\" x2=\"225.0\" y2=\"187.2\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><circle cx=\"225.0\" cy=\"187.2\" r=\"3.5\" fill=\"#111\"/><line x1=\"290.0\" y1=\"285.0\" x2=\"290.0\" y2=\"89.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><circle cx=\"290.0\" cy=\"89.3\" r=\"3.5\" fill=\"#111\"/><line x1=\"355.0\" y1=\"285.0\" x2=\"355.0\" y2=\"138.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><circle cx=\"355.0\" cy=\"138.3\" r=\"3.5\" fill=\"#111\"/><line x1=\"420.0\" y1=\"285.0\" x2=\"420.0\" y2=\"236.1\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><circle cx=\"420.0\" cy=\"236.1\" r=\"3.5\" fill=\"#111\"/></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"95.0\" y1=\"285.0\" x2=\"520.0\" y2=\"285.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"95.0\" y1=\"285.0\" x2=\"95.0\" y2=\"45.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,285 511,281 511,289\" fill=\"#111\"/><polygon points=\"95,45 91,54 99,54\" fill=\"#111\"/><text x=\"518.0\" y=\"307.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >成绩/分</text><text x=\"101.0\" y=\"49.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >频率/组距</text><text x=\"87.0\" y=\"301.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><line x1=\"95.0\" y1=\"236.1\" x2=\"420.0\" y2=\"236.1\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"89.0\" y=\"240.1\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >1/110</text><line x1=\"95.0\" y1=\"187.2\" x2=\"420.0\" y2=\"187.2\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"89.0\" y=\"191.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >1/55</text><line x1=\"95.0\" y1=\"138.3\" x2=\"420.0\" y2=\"138.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"89.0\" y=\"142.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >3/110</text><line x1=\"95.0\" y1=\"89.3\" x2=\"420.0\" y2=\"89.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"89.0\" y=\"93.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >2/55</text><text x=\"95.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >45</text><text x=\"160.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >55</text><text x=\"225.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >65</text><text x=\"290.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >75</text><text x=\"355.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >85</text><text x=\"420.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >95</text><text x=\"485.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >105</text><polyline points=\"95.0,285.0 160.0,236.1 225.0,187.2 290.0,89.3 355.0,138.3 420.0,236.1 485.0,285.0\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"160.0\" y1=\"285.0\" x2=\"160.0\" y2=\"236.1\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><circle cx=\"160.0\" cy=\"236.1\" r=\"3.5\" fill=\"#111\"/><line x1=\"225.0\" y1=\"285.0\" x2=\"225.0\" y2=\"187.2\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><circle cx=\"225.0\" cy=\"187.2\" r=\"3.5\" fill=\"#111\"/><line x1=\"290.0\" y1=\"285.0\" x2=\"290.0\" y2=\"89.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><circle cx=\"290.0\" cy=\"89.3\" r=\"3.5\" fill=\"#111\"/><line x1=\"355.0\" y1=\"285.0\" x2=\"355.0\" y2=\"138.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><circle cx=\"355.0\" cy=\"138.3\" r=\"3.5\" fill=\"#111\"/><line x1=\"420.0\" y1=\"285.0\" x2=\"420.0\" y2=\"236.1\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><circle cx=\"420.0\" cy=\"236.1\" r=\"3.5\" fill=\"#111\"/></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-ADVANCED-09",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-advanced",
+   "no": 9,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 6,
+   "stem": "（2025高一·全国·专题练习）在一次歌手大赛上，七位评委为歌手打出的分数如下：9.4，8.4，9.4，9.9，9.6，9.4，9.7，去掉一个最高分和一个最低分后，则（　）",
+   "options": [
+    "A. 所剩数据的平均数是9.4",
+    "B. 所剩数据的平均数是9.5",
+    "C. 所剩数据的方差是0.016",
+    "D. 所剩数据的方差是0.04"
+   ],
+   "answer": "BC",
+   "analysis": "（自制参考答案）去掉最高分9.9与最低分8.4，剩下9.4，9.4，9.6，9.4，9.7，和为47.5，平均数47.5/5=9.5，B正确、A错误。方差=[3·(0.1)²+(0.1)²+(0.2)²]/5=(0.03+0.01+0.04)/5=0.016，C正确、D错误。故选BC。",
+   "tags": [
+    "必修二第九章·统计",
+    "众数、中位数、平均数",
+    "极差、方差与标准差",
+    "去极值后平均数方差"
+   ],
+   "checkpointTags": [
+    "众数、中位数、平均数",
+    "极差、方差与标准差"
+   ],
+   "source": "数学必修第二册第九章《统计》（能力提升/培优卷）第9题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-ADVANCED-10",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-advanced",
+   "no": 10,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 6,
+   "stem": "（24-25高二上·广东广州·期末）某公司为了了解用户对其产品的满意度，随机调查了10个用户，得到用户对产品的满意度评分如下表所示（依次为7，8，9，7，5，4，10，9，4，7），评分用区间[0，10]内的一个数来表示，该数越接近10表示满意度越高，则下列说法正确的是（　）",
+   "options": [
+    "A. 这组数据的平均数为6",
+    "B. 这组数据的众数为7",
+    "C. 这组数据的极差为6",
+    "D. 这组数据的75%分位数为9"
+   ],
+   "answer": "BCD",
+   "analysis": "（自制参考答案）数据和为70，平均数7，A错误；7出现3次最多，众数为7，B正确；极差10-4=6，C正确；排序为4，4，5，7，7，7，8，9，9，10，10·75%=7.5，75%分位数为第8个数9，D正确。故选BCD。",
+   "tags": [
+    "必修二第九章·统计",
+    "众数、中位数、平均数",
+    "极差、方差与标准差",
+    "百分位数的概念与求法",
+    "用样本的百分位数估计总体",
+    "众数极差百分位数"
+   ],
+   "checkpointTags": [
+    "众数、中位数、平均数",
+    "极差、方差与标准差",
+    "百分位数的概念与求法",
+    "用样本的百分位数估计总体"
+   ],
+   "source": "数学必修第二册第九章《统计》（能力提升/培优卷）第10题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-ADVANCED-11",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-advanced",
+   "no": 11,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 6,
+   "stem": "（2025高三上·湖南长沙·阶段练习）某科技学校组织全体学生参加了主题为“创意之匠心，技能动天下”的文创大赛，随机抽取了400名学生进行成绩统计，发现抽取的学生的成绩都在50分至100分之间，进行适当分组后（每组的取值区间均为左闭右开），画出频率分布直方图（如图）：组距为10，[50，60)，[60，70)，[70，80)，[80，90)，[90，100)的频率/组距依次为0.005，0.010，0.015，x，0.040。下列说法正确的是（　）",
+   "options": [
+    "A. 在被抽取的学生中，成绩在区间[90，100)内的学生有160人",
+    "B. 图中x的值为0.020",
+    "C. 估计全校学生成绩的中位数约为86.7",
+    "D. 估计全校学生成绩的80%分位数为95"
+   ],
+   "answer": "ACD",
+   "analysis": "（自制参考答案）由10·(0.005+0.010+0.015+x+0.040)=1得x=0.030，B错误。各组频率依次为0.05，0.10，0.15，0.30，0.40，[90，100)内有400·0.40=160人，A正确。小于80的频率为0.30，中位数落在[80，90)内，估计为80+10·(0.50-0.30)/0.30≈86.7，C正确。小于90的频率为0.60，80%分位数估计为90+10·(0.80-0.60)/0.40=95，D正确。故选ACD。",
+   "tags": [
+    "必修二第九章·统计",
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "百分位数的概念与求法",
+    "用样本的百分位数估计总体",
+    "直方图求未知高度与分位数"
+   ],
+   "checkpointTags": [
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "百分位数的概念与求法",
+    "用样本的百分位数估计总体"
+   ],
+   "source": "数学必修第二册第九章《统计》（能力提升/培优卷）第11题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"520.0\" y2=\"285.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"45.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,285 511,281 511,289\" fill=\"#111\"/><polygon points=\"85,45 81,54 89,54\" fill=\"#111\"/><text x=\"518.0\" y=\"307.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >成绩/分</text><text x=\"91.0\" y=\"49.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >频率/组距</text><text x=\"77.0\" y=\"301.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><line x1=\"85.0\" y1=\"261.2\" x2=\"490.0\" y2=\"261.2\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"265.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.005</text><line x1=\"85.0\" y1=\"237.3\" x2=\"490.0\" y2=\"237.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"241.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.010</text><line x1=\"85.0\" y1=\"213.5\" x2=\"490.0\" y2=\"213.5\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"217.5\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.015</text><line x1=\"85.0\" y1=\"94.3\" x2=\"490.0\" y2=\"94.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"98.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.040</text><rect x=\"85.0\" y=\"261.2\" width=\"81.0\" height=\"23.8\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"166.0\" y=\"237.3\" width=\"81.0\" height=\"47.7\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"247.0\" y=\"213.5\" width=\"81.0\" height=\"71.5\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"328.0\" y=\"142.0\" width=\"81.0\" height=\"143.0\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"368.5\" y=\"136.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >x</text><rect x=\"409.0\" y=\"94.3\" width=\"81.0\" height=\"190.7\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"85.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >50</text><line x1=\"166.0\" y1=\"285.0\" x2=\"166.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"166.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >60</text><line x1=\"247.0\" y1=\"285.0\" x2=\"247.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"247.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >70</text><line x1=\"328.0\" y1=\"285.0\" x2=\"328.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"328.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >80</text><line x1=\"409.0\" y1=\"285.0\" x2=\"409.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"409.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >90</text><line x1=\"490.0\" y1=\"285.0\" x2=\"490.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"490.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >100</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"520.0\" y2=\"285.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"45.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,285 511,281 511,289\" fill=\"#111\"/><polygon points=\"85,45 81,54 89,54\" fill=\"#111\"/><text x=\"518.0\" y=\"307.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >成绩/分</text><text x=\"91.0\" y=\"49.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >频率/组距</text><text x=\"77.0\" y=\"301.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><line x1=\"85.0\" y1=\"261.2\" x2=\"490.0\" y2=\"261.2\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"265.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.005</text><line x1=\"85.0\" y1=\"237.3\" x2=\"490.0\" y2=\"237.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"241.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.010</text><line x1=\"85.0\" y1=\"213.5\" x2=\"490.0\" y2=\"213.5\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"217.5\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.015</text><line x1=\"85.0\" y1=\"94.3\" x2=\"490.0\" y2=\"94.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"98.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.040</text><rect x=\"85.0\" y=\"261.2\" width=\"81.0\" height=\"23.8\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"166.0\" y=\"237.3\" width=\"81.0\" height=\"47.7\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"247.0\" y=\"213.5\" width=\"81.0\" height=\"71.5\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"328.0\" y=\"142.0\" width=\"81.0\" height=\"143.0\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"368.5\" y=\"136.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >x</text><rect x=\"409.0\" y=\"94.3\" width=\"81.0\" height=\"190.7\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"85.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >50</text><line x1=\"166.0\" y1=\"285.0\" x2=\"166.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"166.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >60</text><line x1=\"247.0\" y1=\"285.0\" x2=\"247.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"247.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >70</text><line x1=\"328.0\" y1=\"285.0\" x2=\"328.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"328.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >80</text><line x1=\"409.0\" y1=\"285.0\" x2=\"409.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"409.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >90</text><line x1=\"490.0\" y1=\"285.0\" x2=\"490.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"490.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >100</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-ADVANCED-12",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-advanced",
+   "no": 12,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "（24-25高三上·广东中山·期末）某班运动队由足球运动员18人、篮球运动员12人、乒乓球运动员6人组成（每人只参加一项），现从这些运动员中抽取一个容量为n的样本，若分别采用系统抽样法和分层抽样法，则都不用剔除个体；当样本容量为n+1时，若采用系统抽样法，则需要剔除1个个体，那么样本容量n为______。",
+   "options": [],
+   "answer": "6",
+   "analysis": "（自制参考答案）总人数36。分层抽样不用剔除要求三层抽取数n/2，n/3，n/6均为整数，即n为6的倍数；系统抽样不用剔除要求n整除36。容量n+1时系统抽样需剔除1个，即36-1=35能被n+1整除，n+1为35的约数。结合n为6的倍数且n<36，得n=6（n+1=7）。",
+   "tags": [
+    "必修二第九章·统计",
+    "分层随机抽样",
+    "分层抽样的样本量分配与总体估计",
+    "简单随机抽样（抽签法、随机数法）",
+    "抽样方法的选择与辨析",
+    "系统抽样与分层抽样"
+   ],
+   "checkpointTags": [
+    "分层随机抽样",
+    "分层抽样的样本量分配与总体估计",
+    "简单随机抽样（抽签法、随机数法）",
+    "抽样方法的选择与辨析"
+   ],
+   "source": "数学必修第二册第九章《统计》（能力提升/培优卷）第12题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-ADVANCED-13",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-advanced",
+   "no": 13,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "（2025高一下·全国·课堂例题）若数据x_1，x_2，x_3，x_4，x_5的平均数为10，方差为6，则数据2x_1-3，2x_2-3，2x_3-3，2x_4-3，2x_5-3的平均数为______，方差为______。",
+   "options": [],
+   "answer": "17；24",
+   "analysis": "（自制参考答案）线性变换y=2x-3下平均数变为2·10-3=17，方差变为2²·6=24。",
+   "tags": [
+    "必修二第九章·统计",
+    "极差、方差与标准差",
+    "样本数字特征的计算与性质（线性变换的影响）",
+    "线性变换对平均数方差的影响"
+   ],
+   "checkpointTags": [
+    "极差、方差与标准差",
+    "样本数字特征的计算与性质（线性变换的影响）"
+   ],
+   "source": "数学必修第二册第九章《统计》（能力提升/培优卷）第13题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-ADVANCED-14",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-advanced",
+   "no": 14,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "（24-25高一下·广东肇庆·期末）一所初级中学为了估计全体学生的平均身高和方差，通过抽样的方法从初一年级随机抽取了30人，计算得这30人的平均身高为154 cm，方差为30；从初二年级随机抽取了40人，计算得这40人的平均身高为167 cm，方差为20；从初三年级随机抽取了30人，计算得这30人的平均身高为170 cm，方差为10。依据以上数据，若用样本的方差估计全校学生身高的方差，则全校学生身高方差的估计值为______。",
+   "options": [],
+   "answer": "64.4",
+   "analysis": "（自制参考答案）合并样本平均身高为(30·154+40·167+30·170)/100=164（cm）。合并方差=[30(30+(154-164)²)+40(20+(167-164)²)+30(10+(170-164)²)]/100=(3900+1160+1380)/100=64.4。",
+   "tags": [
+    "必修二第九章·统计",
+    "极差、方差与标准差",
+    "样本数字特征的计算与性质（线性变换的影响）",
+    "用样本估计总体的数字特征综合题",
+    "统计案例的完整分析流程",
+    "三组数据合并方差"
+   ],
+   "checkpointTags": [
+    "极差、方差与标准差",
+    "样本数字特征的计算与性质（线性变换的影响）",
+    "用样本估计总体的数字特征综合题",
+    "统计案例的完整分析流程"
+   ],
+   "source": "数学必修第二册第九章《统计》（能力提升/培优卷）第14题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-ADVANCED-15",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-advanced",
+   "no": 15,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 13,
+   "stem": "（2025高三·全国·专题练习）某班20位女同学平均分为甲、乙两组，她们的劳动技术课考试成绩如下（单位：分）：甲组60，90，85，75，65，70，80，90，95，80；乙组85，95，75，70，85，80，85，65，90，85。（1）试分别计算两组数据的极差、方差和标准差；（2）哪一组的成绩较稳定？",
+   "options": [],
+   "answer": "(1)甲组极差35、方差119、标准差约10.91；乙组极差30、方差75.25、标准差约8.67；(2)乙组较稳定",
+   "analysis": "（自制参考答案）甲组平均数79，极差95-60=35，方差=[(-19)²+11²+6²+(-4)²+(-14)²+(-9)²+1²+11²+16²+1²]/10=1190/10=119，标准差√119≈10.91。乙组平均数81.5，极差95-65=30，方差=[3.5²+13.5²+(-6.5)²+(-11.5)²+3.5²+(-1.5)²+3.5²+(-16.5)²+8.5²+3.5²]/10=752.5/10=75.25，标准差√75.25≈8.67。乙组方差与标准差均较小，成绩较稳定。",
+   "tags": [
+    "必修二第九章·统计",
+    "众数、中位数、平均数",
+    "极差、方差与标准差",
+    "极差方差标准差比较稳定性"
+   ],
+   "checkpointTags": [
+    "众数、中位数、平均数",
+    "极差、方差与标准差"
+   ],
+   "source": "数学必修第二册第九章《统计》（能力提升/培优卷）第15题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-ADVANCED-16",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-advanced",
+   "no": 16,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 15,
+   "stem": "（2025高二上·湖北宜昌·阶段练习）从某企业的某种产品中抽取500件，测量这些产品的一项质量指标值，由测量结果得如下频率分布直方图：组距为10，[165，175)，[175，185)，[185，195)，[195，205)，[205，215)，[215，225)，[225，235)的频率/组距依次为0.002，0.009，0.022，0.033，0.024，0.008，0.002。（1）求这500件产品质量指标值的样本平均数x̄和样本方差s²（同一组数据用该区间的中点值作代表）；（2）产品质量指标值在185与215之间的每个盈利200元，在175与185或215与225之间的每个亏损50元，其余的每个亏损300元。该企业共生产这种产品10000个，估计这批产品可获利或亏损多少元？",
+   "options": [],
+   "answer": "(1)x̄=200，s²=150；(2)估计可获利1375000元",
+   "analysis": "（自制参考答案）各组频率依次为0.02，0.09，0.22，0.33，0.24，0.08，0.02，中点值依次为170，180，190，200，210，220，230。(1)x̄=170·0.02+180·0.09+190·0.22+200·0.33+210·0.24+220·0.08+230·0.02=200。s²=30²·0.02+20²·0.09+10²·0.22+0+10²·0.24+20²·0.08+30²·0.02=18+36+22+24+32+18=150。(2)指标值在185与215之间的频率为0.22+0.33+0.24=0.79，在175与185或215与225之间的频率为0.09+0.08=0.17，其余频率为0.04。每个产品平均盈利估计为0.79·200-0.17·50-0.04·300=137.5（元），10000个估计可获利1375000元。",
+   "tags": [
+    "必修二第九章·统计",
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "用样本估计总体的数字特征综合题",
+    "统计案例的完整分析流程",
+    "直方图平均数方差与盈利估计"
+   ],
+   "checkpointTags": [
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "用样本估计总体的数字特征综合题",
+    "统计案例的完整分析流程"
+   ],
+   "source": "数学必修第二册第九章《统计》（能力提升/培优卷）第16题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"520.0\" y2=\"285.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"45.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,285 511,281 511,289\" fill=\"#111\"/><polygon points=\"85,45 81,54 89,54\" fill=\"#111\"/><text x=\"518.0\" y=\"307.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >质量指标值</text><text x=\"91.0\" y=\"49.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >频率/组距</text><text x=\"77.0\" y=\"301.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><line x1=\"85.0\" y1=\"273.4\" x2=\"490.0\" y2=\"273.4\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"277.4\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.002</text><line x1=\"85.0\" y1=\"238.8\" x2=\"490.0\" y2=\"238.8\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"242.8\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.008</text><line x1=\"85.0\" y1=\"233.0\" x2=\"490.0\" y2=\"233.0\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"237.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.009</text><line x1=\"85.0\" y1=\"157.9\" x2=\"490.0\" y2=\"157.9\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"161.9\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.022</text><line x1=\"85.0\" y1=\"146.3\" x2=\"490.0\" y2=\"146.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"150.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.024</text><line x1=\"85.0\" y1=\"94.3\" x2=\"490.0\" y2=\"94.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"98.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.033</text><rect x=\"85.0\" y=\"273.4\" width=\"57.9\" height=\"11.6\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"142.9\" y=\"233.0\" width=\"57.9\" height=\"52.0\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"200.7\" y=\"157.9\" width=\"57.9\" height=\"127.1\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"258.6\" y=\"94.3\" width=\"57.9\" height=\"190.7\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"316.4\" y=\"146.3\" width=\"57.9\" height=\"138.7\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"374.3\" y=\"238.8\" width=\"57.9\" height=\"46.2\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"432.1\" y=\"273.4\" width=\"57.9\" height=\"11.6\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"85.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >165</text><line x1=\"142.9\" y1=\"285.0\" x2=\"142.9\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"142.9\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >175</text><line x1=\"200.7\" y1=\"285.0\" x2=\"200.7\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"200.7\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >185</text><line x1=\"258.6\" y1=\"285.0\" x2=\"258.6\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"258.6\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >195</text><line x1=\"316.4\" y1=\"285.0\" x2=\"316.4\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"316.4\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >205</text><line x1=\"374.3\" y1=\"285.0\" x2=\"374.3\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"374.3\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >215</text><line x1=\"432.1\" y1=\"285.0\" x2=\"432.1\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"432.1\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >225</text><line x1=\"490.0\" y1=\"285.0\" x2=\"490.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"490.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >235</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"520.0\" y2=\"285.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"45.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,285 511,281 511,289\" fill=\"#111\"/><polygon points=\"85,45 81,54 89,54\" fill=\"#111\"/><text x=\"518.0\" y=\"307.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >质量指标值</text><text x=\"91.0\" y=\"49.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >频率/组距</text><text x=\"77.0\" y=\"301.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><line x1=\"85.0\" y1=\"273.4\" x2=\"490.0\" y2=\"273.4\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"277.4\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.002</text><line x1=\"85.0\" y1=\"238.8\" x2=\"490.0\" y2=\"238.8\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"242.8\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.008</text><line x1=\"85.0\" y1=\"233.0\" x2=\"490.0\" y2=\"233.0\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"237.0\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.009</text><line x1=\"85.0\" y1=\"157.9\" x2=\"490.0\" y2=\"157.9\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"161.9\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.022</text><line x1=\"85.0\" y1=\"146.3\" x2=\"490.0\" y2=\"146.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"150.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.024</text><line x1=\"85.0\" y1=\"94.3\" x2=\"490.0\" y2=\"94.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"98.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.033</text><rect x=\"85.0\" y=\"273.4\" width=\"57.9\" height=\"11.6\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"142.9\" y=\"233.0\" width=\"57.9\" height=\"52.0\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"200.7\" y=\"157.9\" width=\"57.9\" height=\"127.1\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"258.6\" y=\"94.3\" width=\"57.9\" height=\"190.7\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"316.4\" y=\"146.3\" width=\"57.9\" height=\"138.7\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"374.3\" y=\"238.8\" width=\"57.9\" height=\"46.2\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"432.1\" y=\"273.4\" width=\"57.9\" height=\"11.6\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"85.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >165</text><line x1=\"142.9\" y1=\"285.0\" x2=\"142.9\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"142.9\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >175</text><line x1=\"200.7\" y1=\"285.0\" x2=\"200.7\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"200.7\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >185</text><line x1=\"258.6\" y1=\"285.0\" x2=\"258.6\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"258.6\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >195</text><line x1=\"316.4\" y1=\"285.0\" x2=\"316.4\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"316.4\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >205</text><line x1=\"374.3\" y1=\"285.0\" x2=\"374.3\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"374.3\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >215</text><line x1=\"432.1\" y1=\"285.0\" x2=\"432.1\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"432.1\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >225</text><line x1=\"490.0\" y1=\"285.0\" x2=\"490.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"490.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >235</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-ADVANCED-17",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-advanced",
+   "no": 17,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 15,
+   "stem": "（2025高一·全国·课后作业）某校为了了解全校高中学生五一假期参加实践活动的情况，抽查了100名学生，统计他们假期参加实践活动的时间，绘成的频率分布直方图如图所示：组距为2小时，[2，4)，[4，6)，[6，8)，[8，10)，[10，12)的频率/组距依次为0.04，0.12，0.15，a，0.05。（1）估计这100名学生参加实践活动时间的众数、中位数和平均数；（2）估计这100名学生参加实践活动时间的第三四分位数。",
+   "options": [],
+   "answer": "(1)众数约7小时，中位数约7.2小时，平均数约7.16小时；(2)第三四分位数约8.93小时",
+   "analysis": "（自制参考答案）由2·(0.04+0.12+0.15+a+0.05)=1得a=0.14，各组频率依次为0.08，0.24，0.30，0.28，0.10。(1)频率最高组为[6，8)，众数估计为中点7小时。小于6的频率为0.32，中位数落在[6，8)内，估计为6+2·(0.50-0.32)/0.30=7.2（小时）。平均数估计为3·0.08+5·0.24+7·0.30+9·0.28+11·0.10=7.16（小时）。(2)第三四分位数即75%分位数，小于8的频率为0.62，落在[8，10)内，估计为8+2·(0.75-0.62)/0.28≈8.93（小时）。",
+   "tags": [
+    "必修二第九章·统计",
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "百分位数的概念与求法",
+    "用样本的百分位数估计总体",
+    "众数中位数平均数与四分位数"
+   ],
+   "checkpointTags": [
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "百分位数的概念与求法",
+    "用样本的百分位数估计总体"
+   ],
+   "source": "数学必修第二册第九章《统计》（能力提升/培优卷）第17题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"520.0\" y2=\"285.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"45.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,285 511,281 511,289\" fill=\"#111\"/><polygon points=\"85,45 81,54 89,54\" fill=\"#111\"/><text x=\"518.0\" y=\"307.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >时间/小时</text><text x=\"91.0\" y=\"49.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >频率/组距</text><text x=\"77.0\" y=\"301.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><line x1=\"85.0\" y1=\"234.2\" x2=\"490.0\" y2=\"234.2\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"238.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.04</text><line x1=\"85.0\" y1=\"221.4\" x2=\"490.0\" y2=\"221.4\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"225.4\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.05</text><line x1=\"85.0\" y1=\"132.5\" x2=\"490.0\" y2=\"132.5\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"136.5\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.12</text><line x1=\"85.0\" y1=\"94.3\" x2=\"490.0\" y2=\"94.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"98.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.15</text><rect x=\"85.0\" y=\"234.2\" width=\"81.0\" height=\"50.8\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"166.0\" y=\"132.5\" width=\"81.0\" height=\"152.5\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"247.0\" y=\"94.3\" width=\"81.0\" height=\"190.7\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"328.0\" y=\"107.0\" width=\"81.0\" height=\"178.0\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"368.5\" y=\"101.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >a</text><rect x=\"409.0\" y=\"221.4\" width=\"81.0\" height=\"63.6\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"85.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >2</text><line x1=\"166.0\" y1=\"285.0\" x2=\"166.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"166.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >4</text><line x1=\"247.0\" y1=\"285.0\" x2=\"247.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"247.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >6</text><line x1=\"328.0\" y1=\"285.0\" x2=\"328.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"328.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >8</text><line x1=\"409.0\" y1=\"285.0\" x2=\"409.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"409.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >10</text><line x1=\"490.0\" y1=\"285.0\" x2=\"490.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"490.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >12</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"520.0\" y2=\"285.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"45.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,285 511,281 511,289\" fill=\"#111\"/><polygon points=\"85,45 81,54 89,54\" fill=\"#111\"/><text x=\"518.0\" y=\"307.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >时间/小时</text><text x=\"91.0\" y=\"49.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >频率/组距</text><text x=\"77.0\" y=\"301.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><line x1=\"85.0\" y1=\"234.2\" x2=\"490.0\" y2=\"234.2\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"238.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.04</text><line x1=\"85.0\" y1=\"221.4\" x2=\"490.0\" y2=\"221.4\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"225.4\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.05</text><line x1=\"85.0\" y1=\"132.5\" x2=\"490.0\" y2=\"132.5\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"136.5\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.12</text><line x1=\"85.0\" y1=\"94.3\" x2=\"490.0\" y2=\"94.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"98.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.15</text><rect x=\"85.0\" y=\"234.2\" width=\"81.0\" height=\"50.8\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"166.0\" y=\"132.5\" width=\"81.0\" height=\"152.5\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"247.0\" y=\"94.3\" width=\"81.0\" height=\"190.7\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"328.0\" y=\"107.0\" width=\"81.0\" height=\"178.0\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"368.5\" y=\"101.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >a</text><rect x=\"409.0\" y=\"221.4\" width=\"81.0\" height=\"63.6\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"85.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >2</text><line x1=\"166.0\" y1=\"285.0\" x2=\"166.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"166.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >4</text><line x1=\"247.0\" y1=\"285.0\" x2=\"247.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"247.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >6</text><line x1=\"328.0\" y1=\"285.0\" x2=\"328.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"328.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >8</text><line x1=\"409.0\" y1=\"285.0\" x2=\"409.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"409.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >10</text><line x1=\"490.0\" y1=\"285.0\" x2=\"490.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"490.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >12</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-ADVANCED-18",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-advanced",
+   "no": 18,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 17,
+   "stem": "（2025高一·全国·单元测试）2022年“中国航天日”线上启动仪式在4月24日上午举行，为普及航天知识，某校开展了“航天知识竞赛”活动，现从参加该竞赛的学生中随机抽取了60名，统计他们的成绩（满分100分），其中成绩不低于80分的学生被评为“航天达人”，将数据整理后绘制成如图所示的频率分布直方图：组距为10，[40，50)，[50，60)，[60，70)，[70，80)，[80，90)，[90，100]的频率/组距依次为0.005，0.015，0.020，0.030，0.020，0.010。（1）若该中学参加这次竞赛的共有2000名学生，试估计全校这次竞赛中“航天达人”的人数；（2）估计参加这次竞赛的学生成绩的80%分位数；（3）若在抽取的60名学生中，利用分层随机抽样的方法从成绩不低于70分的学生中随机抽取6人，则从成绩在[70，80)，[80，90)，[90，100]内的学生中分别抽取了多少人？",
+   "options": [],
+   "answer": "(1)约600人；(2)85分；(3)分别抽取3人、2人、1人",
+   "analysis": "（自制参考答案）各组频率依次为0.05，0.15，0.20，0.30，0.20，0.10。(1)不低于80分的频率为0.20+0.10=0.30，估计“航天达人”有2000·0.30=600人。(2)小于80的频率为0.70，80%分位数落在[80，90)内，估计为80+10·(0.80-0.70)/0.20=85（分）。(3)60名中[70，80)，[80，90)，[90，100]内分别有18人、12人、6人，共36人，分层抽取6人应分别抽6·18/36=3人、6·12/36=2人、6·6/36=1人。",
+   "tags": [
+    "必修二第九章·统计",
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "分层随机抽样",
+    "分层抽样的样本量分配与总体估计",
+    "直方图估计总体与分层抽样"
+   ],
+   "checkpointTags": [
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "分层随机抽样",
+    "分层抽样的样本量分配与总体估计"
+   ],
+   "source": "数学必修第二册第九章《统计》（能力提升/培优卷）第18题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"520.0\" y2=\"285.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"45.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,285 511,281 511,289\" fill=\"#111\"/><polygon points=\"85,45 81,54 89,54\" fill=\"#111\"/><text x=\"518.0\" y=\"307.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >成绩/分</text><text x=\"91.0\" y=\"49.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >频率/组距</text><text x=\"77.0\" y=\"301.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><line x1=\"85.0\" y1=\"253.2\" x2=\"490.0\" y2=\"253.2\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"257.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.005</text><line x1=\"85.0\" y1=\"221.4\" x2=\"490.0\" y2=\"221.4\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"225.4\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.010</text><line x1=\"85.0\" y1=\"189.7\" x2=\"490.0\" y2=\"189.7\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"193.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.015</text><line x1=\"85.0\" y1=\"157.9\" x2=\"490.0\" y2=\"157.9\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"161.9\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.020</text><line x1=\"85.0\" y1=\"94.3\" x2=\"490.0\" y2=\"94.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"98.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.030</text><rect x=\"85.0\" y=\"253.2\" width=\"67.5\" height=\"31.8\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"152.5\" y=\"189.7\" width=\"67.5\" height=\"95.3\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"220.0\" y=\"157.9\" width=\"67.5\" height=\"127.1\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"287.5\" y=\"94.3\" width=\"67.5\" height=\"190.7\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"355.0\" y=\"157.9\" width=\"67.5\" height=\"127.1\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"422.5\" y=\"221.4\" width=\"67.5\" height=\"63.6\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"85.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >40</text><line x1=\"152.5\" y1=\"285.0\" x2=\"152.5\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"152.5\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >50</text><line x1=\"220.0\" y1=\"285.0\" x2=\"220.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"220.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >60</text><line x1=\"287.5\" y1=\"285.0\" x2=\"287.5\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"287.5\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >70</text><line x1=\"355.0\" y1=\"285.0\" x2=\"355.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"355.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >80</text><line x1=\"422.5\" y1=\"285.0\" x2=\"422.5\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"422.5\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >90</text><line x1=\"490.0\" y1=\"285.0\" x2=\"490.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"490.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >100</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"520.0\" y2=\"285.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"45.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,285 511,281 511,289\" fill=\"#111\"/><polygon points=\"85,45 81,54 89,54\" fill=\"#111\"/><text x=\"518.0\" y=\"307.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >成绩/分</text><text x=\"91.0\" y=\"49.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >频率/组距</text><text x=\"77.0\" y=\"301.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><line x1=\"85.0\" y1=\"253.2\" x2=\"490.0\" y2=\"253.2\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"257.2\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.005</text><line x1=\"85.0\" y1=\"221.4\" x2=\"490.0\" y2=\"221.4\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"225.4\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.010</text><line x1=\"85.0\" y1=\"189.7\" x2=\"490.0\" y2=\"189.7\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"193.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.015</text><line x1=\"85.0\" y1=\"157.9\" x2=\"490.0\" y2=\"157.9\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"161.9\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.020</text><line x1=\"85.0\" y1=\"94.3\" x2=\"490.0\" y2=\"94.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"98.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.030</text><rect x=\"85.0\" y=\"253.2\" width=\"67.5\" height=\"31.8\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"152.5\" y=\"189.7\" width=\"67.5\" height=\"95.3\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"220.0\" y=\"157.9\" width=\"67.5\" height=\"127.1\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"287.5\" y=\"94.3\" width=\"67.5\" height=\"190.7\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"355.0\" y=\"157.9\" width=\"67.5\" height=\"127.1\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"422.5\" y=\"221.4\" width=\"67.5\" height=\"63.6\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"85.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >40</text><line x1=\"152.5\" y1=\"285.0\" x2=\"152.5\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"152.5\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >50</text><line x1=\"220.0\" y1=\"285.0\" x2=\"220.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"220.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >60</text><line x1=\"287.5\" y1=\"285.0\" x2=\"287.5\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"287.5\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >70</text><line x1=\"355.0\" y1=\"285.0\" x2=\"355.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"355.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >80</text><line x1=\"422.5\" y1=\"285.0\" x2=\"422.5\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"422.5\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >90</text><line x1=\"490.0\" y1=\"285.0\" x2=\"490.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"490.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >100</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS15-MATH-BIXIU2-CH9-ADVANCED-19",
+   "paperId": "mock-xhs15-math-bixiu2-ch9-advanced",
+   "no": 19,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 17,
+   "stem": "（2025高二上·云南楚雄·阶段练习）镇海中学为了学生的身心健康，加强食堂用餐质量（简称“美食”）的过程中，后勤部门需了解学生对“美食”工作的认可程度，若学生认可系数（认可系数=认可程度平均分/100）不低于0.85，“美食”工作按原方案继续实施，否则需进一步整改。为此该部门随机调查了600名学生，根据这600名学生对“美食”工作认可程度给出的评分，分成[50，60)，[60，70)，[70，80)，[80，90)，[90，100]五组，得到如图所示的频率分布直方图：组距为10，五组的频率/组距依次为x，0.015，0.020，0.030，0.025。（1）求直方图中x的值和中位数（保留2位小数）；（2）为了解部分学生给“美食”工作评分较低的原因，该部门从评分低于80分的学生中用分层抽样的方法随机选取30人进行座谈，求应选取评分在[60，70)的学生人数；（3）根据你所学的统计知识，结合认可系数，判断“美食”工作是否需要进一步整改，并说明理由。",
+   "options": [],
+   "answer": "(1)x=0.010，中位数约81.67；(2)10人；(3)平均分约79.5，认可系数约0.795＜0.85，需要进一步整改",
+   "analysis": "（自制参考答案）(1)由10·(x+0.015+0.020+0.030+0.025)=1得x=0.010。各组频率依次为0.10，0.15，0.20，0.30，0.25，小于80的频率为0.45，中位数落在[80，90)内，估计为80+10·(0.50-0.45)/0.30≈81.67。(2)600名中低于80分的三组分别有60人、90人、120人，共270人，分层选取30人中[60，70)应选30·90/270=10人。(3)平均分估计为55·0.10+65·0.15+75·0.20+85·0.30+95·0.25=79.5，认可系数约79.5/100=0.795＜0.85，故“美食”工作需要进一步整改。",
+   "tags": [
+    "必修二第九章·统计",
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "用样本估计总体的数字特征综合题",
+    "统计案例的完整分析流程",
+    "认可系数与整改判断"
+   ],
+   "checkpointTags": [
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "用样本估计总体的数字特征综合题",
+    "统计案例的完整分析流程"
+   ],
+   "source": "数学必修第二册第九章《统计》（能力提升/培优卷）第19题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"520.0\" y2=\"285.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"45.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,285 511,281 511,289\" fill=\"#111\"/><polygon points=\"85,45 81,54 89,54\" fill=\"#111\"/><text x=\"518.0\" y=\"307.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >评分</text><text x=\"91.0\" y=\"49.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >频率/组距</text><text x=\"77.0\" y=\"301.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><line x1=\"85.0\" y1=\"189.7\" x2=\"490.0\" y2=\"189.7\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"193.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.015</text><line x1=\"85.0\" y1=\"157.9\" x2=\"490.0\" y2=\"157.9\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"161.9\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.020</text><line x1=\"85.0\" y1=\"126.1\" x2=\"490.0\" y2=\"126.1\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"130.1\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.025</text><line x1=\"85.0\" y1=\"94.3\" x2=\"490.0\" y2=\"94.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"98.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.030</text><rect x=\"85.0\" y=\"221.4\" width=\"81.0\" height=\"63.6\" fill=\"#c9c9c9\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"125.5\" y=\"215.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >x</text><rect x=\"166.0\" y=\"189.7\" width=\"81.0\" height=\"95.3\" fill=\"#c9c9c9\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"247.0\" y=\"157.9\" width=\"81.0\" height=\"127.1\" fill=\"#c9c9c9\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"328.0\" y=\"94.3\" width=\"81.0\" height=\"190.7\" fill=\"#c9c9c9\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"409.0\" y=\"126.1\" width=\"81.0\" height=\"158.9\" fill=\"#c9c9c9\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"85.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >50</text><line x1=\"166.0\" y1=\"285.0\" x2=\"166.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"166.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >60</text><line x1=\"247.0\" y1=\"285.0\" x2=\"247.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"247.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >70</text><line x1=\"328.0\" y1=\"285.0\" x2=\"328.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"328.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >80</text><line x1=\"409.0\" y1=\"285.0\" x2=\"409.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"409.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >90</text><line x1=\"490.0\" y1=\"285.0\" x2=\"490.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"490.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >100</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"340\" viewBox=\"0 0 560 340\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif\"><rect width=\"560\" height=\"340\" fill=\"white\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"520.0\" y2=\"285.0\" stroke=\"#111\" stroke-width=\"1.8\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"45.0\" stroke=\"#111\" stroke-width=\"1.8\"/><polygon points=\"520,285 511,281 511,289\" fill=\"#111\"/><polygon points=\"85,45 81,54 89,54\" fill=\"#111\"/><text x=\"518.0\" y=\"307.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" >评分</text><text x=\"91.0\" y=\"49.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" >频率/组距</text><text x=\"77.0\" y=\"301.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-style=\"italic\">O</text><line x1=\"85.0\" y1=\"189.7\" x2=\"490.0\" y2=\"189.7\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"193.7\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.015</text><line x1=\"85.0\" y1=\"157.9\" x2=\"490.0\" y2=\"157.9\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"161.9\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.020</text><line x1=\"85.0\" y1=\"126.1\" x2=\"490.0\" y2=\"126.1\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"130.1\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.025</text><line x1=\"85.0\" y1=\"94.3\" x2=\"490.0\" y2=\"94.3\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"79.0\" y=\"98.3\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" >0.030</text><rect x=\"85.0\" y=\"221.4\" width=\"81.0\" height=\"63.6\" fill=\"#c9c9c9\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"125.5\" y=\"215.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >x</text><rect x=\"166.0\" y=\"189.7\" width=\"81.0\" height=\"95.3\" fill=\"#c9c9c9\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"247.0\" y=\"157.9\" width=\"81.0\" height=\"127.1\" fill=\"#c9c9c9\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"328.0\" y=\"94.3\" width=\"81.0\" height=\"190.7\" fill=\"#c9c9c9\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"409.0\" y=\"126.1\" width=\"81.0\" height=\"158.9\" fill=\"#c9c9c9\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"85.0\" y1=\"285.0\" x2=\"85.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"85.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >50</text><line x1=\"166.0\" y1=\"285.0\" x2=\"166.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"166.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >60</text><line x1=\"247.0\" y1=\"285.0\" x2=\"247.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"247.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >70</text><line x1=\"328.0\" y1=\"285.0\" x2=\"328.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"328.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >80</text><line x1=\"409.0\" y1=\"285.0\" x2=\"409.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"409.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >90</text><line x1=\"490.0\" y1=\"285.0\" x2=\"490.0\" y2=\"280.0\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"490.0\" y=\"303.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" >100</text></svg>"
+  }
+ ]
+}
