@@ -247,6 +247,9 @@ struct QuestionPracticeView: View {
     @State private var isCorrect: Bool?
     @State private var showAnalysis = false
     @State private var selfMarked: Bool?
+    /// 单题 PDF 导出（v9.50）：生成后弹出分享/保存面板，并归入合成套题。
+    @State private var generatedItem: GeneratedPDFItem?
+    @State private var showExportFailed = false
 
     var body: some View {
         ScrollView {
@@ -284,6 +287,36 @@ struct QuestionPracticeView: View {
         .navigationTitle("做题")
         .navigationBarTitleDisplayMode(.inline)
         .hideFloatingTabBarOnDetail()
+        .toolbar {
+            ToolbarItem(placement: .primaryAction) {
+                Button {
+                    exportSinglePDF()
+                } label: {
+                    Label("导出PDF", systemImage: "arrow.down.doc")
+                }
+                .accessibilityLabel("把这道题下载成 PDF")
+            }
+        }
+        .sheet(item: $generatedItem) { item in
+            GeneratedPDFSheet(item: item)
+        }
+        .alert("导出失败", isPresented: $showExportFailed) {
+            Button("好的", role: .cancel) {}
+        } message: {
+            Text("PDF 生成失败，请重试。")
+        }
+    }
+
+    private func exportSinglePDF() {
+        let name = "单题-\(question.type)-\(question.id)"
+        guard let url = PDFBuilder.makeQuestionsPDF(title: name, questions: [question]) else {
+            showExportFailed = true
+            return
+        }
+        favorites.addGeneratedSet(GeneratedSet(
+            id: UUID().uuidString, name: name, questionIds: [question.id],
+            createdAt: Date(), filename: url.lastPathComponent))
+        generatedItem = GeneratedPDFItem(url: url, name: name, count: 1)
     }
 
     @ViewBuilder

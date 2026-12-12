@@ -598,6 +598,8 @@ struct TopicMatchView: View {
     @State private var setName = ""
     @State private var showSaveResult = false
     @State private var saveMessage = ""
+    /// 刚生成的 PDF（单题或套卷）：弹出面板供打开预览 / 分享 / 保存到文件。
+    @State private var generatedItem: GeneratedPDFItem?
 
     var body: some View {
         NavigationStack {
@@ -607,6 +609,8 @@ struct TopicMatchView: View {
                         .glassField()
                     Button("匹配题目") {
                         results = matchQuestions(keyword: keyword, pool: store.allPracticeQuestions)
+                        // 换关键词重搜：清掉上一轮已选，避免已选数与新结果对不上。
+                        selectedIds.removeAll()
                         hasSearched = true
                     }
                     .frame(maxWidth: .infinity, minHeight: 44)
@@ -659,9 +663,23 @@ let q = item.question
                                         Text(q.id).font(.caption).foregroundStyle(.secondary)
                                     }
                                     Text(LatexRenderer.renderMixed(q.stem)).font(.subheadline).lineLimit(3)
+                                    Text("点开预览：题干 / 选项 / 立即看解析")
+                                        .font(.caption2).foregroundStyle(.secondary)
                                 }
                             }
                             .buttonStyle(.plain)
+                            // 单题下载成 PDF（生成后可分享 / 保存到文件，并归入合成套题）
+                            Button {
+                                generateSingle(q)
+                            } label: {
+                                VStack(spacing: 2) {
+                                    Image(systemName: "arrow.down.doc")
+                                    Text("单题PDF").font(.caption2)
+                                }
+                            }
+                            .buttonStyle(.plain)
+                            .frame(minWidth: 52, minHeight: 44)
+                            .accessibilityLabel("把这道题下载成 PDF")
                         }
                         .padding(.vertical, 4)
                     }
@@ -671,13 +689,18 @@ let q = item.question
                     VStack(spacing: 8) {
                         TextField("套题名称（可重命名）", text: $setName)
                             .glassField()
-                        Button("一键生成套题 PDF（\(selectedIds.count) 题）") {
+                        Button("生成套卷 PDF（已选 \(selectedIds.count) 题）") {
                             generateSet()
                         }
                         .frame(maxWidth: .infinity, minHeight: 44)
                         .buttonStyle(GlassProminentButtonStyle())
                     }
                     .padding()
+                } else if hasSearched && !results.isEmpty {
+                    Text("勾选多道题后，这里会出现「生成套卷」按钮；单题可点右侧「单题PDF」直接下载。")
+                        .font(.footnote).foregroundStyle(.secondary)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .padding(.horizontal).padding(.vertical, 8)
                 }
             }
             .background(GlassBackground())
@@ -692,6 +715,9 @@ let q = item.question
             } message: {
                 Text(saveMessage)
             }
+            .sheet(item: $generatedItem) { item in
+                GeneratedPDFSheet(item: item)
+            }
             .onAppear {
                 setName = "考点匹配套题"
             }
@@ -702,16 +728,71 @@ let q = item.question
         let chosen = results.map { $0.question }.filter { selectedIds.contains($0.id) }
         guard !chosen.isEmpty else { return }
         let name = setName.trimmingCharacters(in: .whitespaces).isEmpty ? "考点匹配套题" : setName
-        guard let url = PDFBuilder.makeQuestionsPDF(title: name, questions: chosen) else {
+        registerPDF(name: name, questions: chosen)
+    }
+
+    /// 单题 PDF：标题带题型与题目 id，生成后同样归入「我的 → 合成套题」便于找回。
+    private func generateSingle(_ q: PracticeQuestion) {
+        registerPDF(name: "单题-\(q.type)-\(q.id)", questions: [q])
+    }
+
+    private func registerPDF(name: String, questions: [PracticeQuestion]) {
+        guard let url = PDFBuilder.makeQuestionsPDF(title: name, questions: questions) else {
             saveMessage = "PDF 生成失败，请重试。"
             showSaveResult = true
             return
         }
         let set = GeneratedSet(id: UUID().uuidString, name: name,
-                               questionIds: chosen.map { $0.id },
+                               questionIds: questions.map { $0.id },
                                createdAt: Date(), filename: url.lastPathComponent)
         favorites.addGeneratedSet(set)
-        saveMessage = "已生成“\(name)”（\(chosen.count) 题），存入“我的 → 合成套题”，可分享到其他软件。"
-        showSaveResult = true
+        // 生成成功直接弹出面板：打开预览 / 分享到其他应用 / 保存到「文件」。
+        generatedItem = GeneratedPDFItem(url: url, name: name, count: questions.count)
+    }
+}
+
+/// 刚生成的 PDF（单题或套卷），供分享面板使用。
+struct GeneratedPDFItem: Identifiable {
+    let id = UUID()
+    var url: URL
+    var name: String
+    var count: Int
+}
+
+/// 生成成功面板：本地已存入「我的 → 合成套题」，这里可立即预览、分享或保存到文件。
+struct GeneratedPDFSheet: View {
+    var item: GeneratedPDFItem
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
+        NavigationStack {
+            VStack(alignment: .leading, spacing: 16) {
+                Label("PDF 已生成", systemImage: "checkmark.circle.fill")
+                    .font(.headline).foregroundStyle(.green)
+                Text("“\(item.name)”（\(item.count) 题）已存入「我的 → 合成套题」，本地文件：\(item.url.lastPathComponent)")
+                    .font(.subheadline).foregroundStyle(.secondary)
+                NavigationLink(destination: LocalPDFView(url: item.url, title: item.name)) {
+                    Label("打开预览", systemImage: "doc.text.magnifyingglass")
+                        .frame(maxWidth: .infinity, minHeight: 44)
+                }
+                .buttonStyle(.bordered)
+                // ShareLink 系统分享面板含「存储到文件」与各 App 分享，一并覆盖保存与分享。
+                ShareLink(item: item.url) {
+                    Label("分享 / 保存到文件", systemImage: "square.and.arrow.up")
+                        .frame(maxWidth: .infinity, minHeight: 44)
+                }
+                .buttonStyle(GlassProminentButtonStyle())
+                Spacer()
+            }
+            .padding()
+            .navigationTitle("合成套题")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) {
+                    Button("关闭") { dismiss() }
+                }
+            }
+        }
+        .presentationDetents([.medium, .large])
     }
 }

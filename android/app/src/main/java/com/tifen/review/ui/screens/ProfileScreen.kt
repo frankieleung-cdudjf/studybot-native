@@ -27,6 +27,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import com.tifen.review.data.DownloadDirs
+import com.tifen.review.data.PdfExport
 import com.tifen.review.data.Repo
 import com.tifen.review.data.Store
 import com.tifen.review.ui.EmptyHint
@@ -56,6 +57,7 @@ fun ProfileScreen(onNavigate: (String) -> Unit) {
         try { Json.decodeFromString<List<SyntheticSet>>(syntheticRaw) } catch (e: Exception) { emptyList() }
     }
     var section by remember { mutableStateOf("收藏") }
+    var syntheticMsg by remember { mutableStateOf<String?>(null) }
 
     val allQuestions = remember { Repo.allDoable() }
     val favQuestions = allQuestions.filter { favs.contains(it.id) }
@@ -123,7 +125,14 @@ fun ProfileScreen(onNavigate: (String) -> Unit) {
                 }
                 "合成套题" -> {
                     item { SectionTitle("合成套题（${synthetic.size} 套）") }
-                    if (synthetic.isEmpty()) item { EmptyHint("还没有合成套题。在搜索 → 考点匹配里勾选题后点“合成套题 PDF”。") }
+                    if (synthetic.isEmpty()) item { EmptyHint("还没有合成套题。在搜索 → 考点匹配里勾选题后点“生成套卷”，或点单题 PDF 下载。") }
+                    if (syntheticMsg != null) item {
+                        Text(
+                            syntheticMsg ?: "",
+                            style = MaterialTheme.typography.bodyMedium,
+                            modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
+                        )
+                    }
                     items(synthetic) { s ->
                         val f = File(s.file)
                         Column(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 6.dp)) {
@@ -135,6 +144,35 @@ fun ProfileScreen(onNavigate: (String) -> Unit) {
                                     enabled = f.exists(),
                                     modifier = Modifier.height(44.dp).padding(end = 8.dp)
                                 ) { Text("打开 PDF") }
+                                TextButton(
+                                    onClick = {
+                                        if (f.exists()) {
+                                            PdfExport.sharePdfIntent(context, f)?.let { intent ->
+                                                try {
+                                                    context.startActivity(
+                                                        android.content.Intent.createChooser(
+                                                            intent, "分享 / 用其他应用打开"
+                                                        )
+                                                    )
+                                                } catch (e: Exception) {
+                                                    syntheticMsg = "分享失败：${e.message ?: "未知错误"}"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    enabled = f.exists(),
+                                    modifier = Modifier.height(44.dp)
+                                ) { Text("分享/其他应用") }
+                                TextButton(
+                                    onClick = {
+                                        if (f.exists()) {
+                                            syntheticMsg = PdfExport.saveToDownloads(context, f)
+                                                ?: "保存到下载目录失败，可用「分享/其他应用」另存。"
+                                        }
+                                    },
+                                    enabled = f.exists(),
+                                    modifier = Modifier.height(44.dp)
+                                ) { Text("保存到下载") }
                                 TextButton(
                                     onClick = {
                                         if (f.delete()) {

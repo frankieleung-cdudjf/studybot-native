@@ -533,7 +533,7 @@ for i in 0..<(chars.count - 1) { terms.insert(String(chars[i...i + 1]))}
 }
 var scored: [(PracticeQuestion, Int)] = []
 for q in pool {
-let hay = q.stem + " " + q.chapter + " " + q.tags.joined(separator: " ") + " " + q.subject
+let hay = q.stem + " " + q.chapter + " " + q.tags.joined(separator: " ") + " " + q.checkpointTags.joined(separator: " ") + " " + q.subject
 var score = 0
 for t in terms where t.count >= 2 {
 if hay.contains(t) { score += t.count * 2}
@@ -546,7 +546,7 @@ if scored.isEmpty {
 // 兜底：按任一单字命中推荐前 10 条，避免“出不了题”
 var fallback: [(PracticeQuestion, Int)] = []
 for q in pool {
-let hay = q.stem + q.chapter + q.tags.joined()
+let hay = q.stem + q.chapter + q.tags.joined() + q.checkpointTags.joined()
 let hits = chars.filter { hay.contains($0)}.count
 if hits > 0 { fallback.append((q, hits))}
 }
@@ -556,64 +556,133 @@ return Array(fallback.prefix(10)).map { ($0.0, $0.1)}
 return Array(scored.prefix(100))
 }
 
-// MARK: - 套题 PDF 生成（UIGraphicsPDFRenderer，纯本地）
+// MARK: - 套题 / 单题 PDF 生成（UIGraphicsPDFRenderer，纯本地）
+// v9.50 Lane F：单题与批量套卷共用同一生成器。排版分区：标题/元信息 →
+// 试题（题号+题型+题干+选项）→ 另起一页「参考答案与解析」（答案+解析逐题）。
+// 公式经 LatexRenderer.renderMixed 转 Unicode 可读文本；逐行折行分页，长题干/
+// 长解析跨页不截断；文件名用重命名后的标题（清洗非法字符）+ 时间戳防重名。
 
 enum PDFBuilder {
-static func makeQuestionsPDF(title: String, questions: [PracticeQuestion]) -> URL? {
-let dir = FileManager.default.urls(for:.documentDirectory, in:.userDomainMask).first?
-.appendingPathComponent("GeneratedSets")
-guard let dir else { return nil}
-try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
-let filename = "套题-\(Int(Date().timeIntervalSince1970)).pdf"
-let url = dir.appendingPathComponent(filename)
-let pageRect = CGRect(x: 0, y: 0, width: 595, height: 842) // A4
-let renderer = UIGraphicsPDFRenderer(bounds: pageRect)
-do {
-try renderer.writePDF(to: url) { ctx in
-var y: CGFloat = 48
-func newPageIfNeeded(_ needed: CGFloat) {
-if y + needed > pageRect.height - 48 {
-ctx.beginPage()
-y = 48
-}
-}
-ctx.beginPage()
-let titleAttrs: [NSAttributedString.Key: Any] = [.font: UIFont.boldSystemFont(ofSize: 20)]
-(title as NSString).draw(at: CGPoint(x: 48, y: y), withAttributes: titleAttrs)
-y += 36
-let metaAttrs: [NSAttributedString.Key: Any] = [.font: UIFont.systemFont(ofSize: 12),.foregroundColor: UIColor.secondaryLabel]
-let meta = "StudyBot 合成套题 · 共 \(questions.count) 题 · \(DateFormatter.localizedString(from: Date(), dateStyle:.medium, timeStyle:.short))"
-(meta as NSString).draw(at: CGPoint(x: 48, y: y), withAttributes: metaAttrs)
-y += 28
-let bodyAttrs: [NSAttributedString.Key: Any] = [.font: UIFont.systemFont(ofSize: 13)]
-let smallAttrs: [NSAttributedString.Key: Any] = [.font: UIFont.systemFont(ofSize: 12),.foregroundColor: UIColor.secondaryLabel]
-for (idx, q) in questions.enumerated() {
-let stemText = "\(idx + 1). \(q.stem)"
-let stemRect = stemText.boundingRect(with: CGSize(width: pageRect.width - 96, height:.greatestFiniteMagnitude),
-options: [.usesLineFragmentOrigin], attributes: bodyAttrs, context: nil)
-newPageIfNeeded(stemRect.height + 90)
-(stemText as NSString).draw(in: CGRect(x: 48, y: y, width: pageRect.width - 96, height: stemRect.height), withAttributes: bodyAttrs)
-y += stemRect.height + 6
-for opt in q.options {
-let r = opt.boundingRect(with: CGSize(width: pageRect.width - 96, height:.greatestFiniteMagnitude),
-options: [.usesLineFragmentOrigin], attributes: bodyAttrs, context: nil)
-newPageIfNeeded(r.height + 30)
-(opt as NSString).draw(in: CGRect(x: 64, y: y, width: pageRect.width - 112, height: r.height), withAttributes: bodyAttrs)
-y += r.height + 2
-}
-let ansText = "答案：\(q.answer.isEmpty ? "见解析" : q.answer)"
-let ar = ansText.boundingRect(with: CGSize(width: pageRect.width - 96, height:.greatestFiniteMagnitude),
-options: [.usesLineFragmentOrigin], attributes: smallAttrs, context: nil)
-newPageIfNeeded(ar.height + 24)
-(ansText as NSString).draw(in: CGRect(x: 48, y: y, width: pageRect.width - 96, height: ar.height), withAttributes: smallAttrs)
-y += ar.height + 18
-}
-}
-return url
-} catch {
-return nil
-}
-}
+    /// 生成 PDF 并存入 Documents/GeneratedSets，返回文件 URL（失败 nil）。
+    static func makeQuestionsPDF(title: String, questions: [PracticeQuestion]) -> URL? {
+        guard !questions.isEmpty else { return nil }
+        let dir = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first?
+            .appendingPathComponent("GeneratedSets")
+        guard let dir else { return nil }
+        try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        let safeTitle = title
+            .components(separatedBy: CharacterSet(charactersIn: "\\/:*?\"<>|\n\r\t"))
+            .joined(separator: "_")
+            .trimmingCharacters(in: .whitespaces)
+        let base = safeTitle.isEmpty ? "合成套题" : String(safeTitle.prefix(60))
+        let filename = "\(base)-\(Int(Date().timeIntervalSince1970)).pdf"
+        let url = dir.appendingPathComponent(filename)
+        let pageRect = CGRect(x: 0, y: 0, width: 595, height: 842) // A4
+        let margin: CGFloat = 48
+        let contentWidth = pageRect.width - margin * 2
+        let renderer = UIGraphicsPDFRenderer(bounds: pageRect)
+
+        let titleAttrs: [NSAttributedString.Key: Any] = [.font: UIFont.boldSystemFont(ofSize: 20)]
+        let sectionAttrs: [NSAttributedString.Key: Any] = [.font: UIFont.boldSystemFont(ofSize: 16)]
+        let metaAttrs: [NSAttributedString.Key: Any] = [.font: UIFont.systemFont(ofSize: 12),
+                                                        .foregroundColor: UIColor.secondaryLabel]
+        let bodyAttrs: [NSAttributedString.Key: Any] = [.font: UIFont.systemFont(ofSize: 13)]
+        let smallAttrs: [NSAttributedString.Key: Any] = [.font: UIFont.systemFont(ofSize: 12),
+                                                         .foregroundColor: UIColor.secondaryLabel]
+
+        // 逐字折行（中文无空格分词；尊重原文换行），返回可逐行绘制的行数组。
+        func wrap(_ text: String, width: CGFloat, attrs: [NSAttributedString.Key: Any]) -> [String] {
+            var lines: [String] = []
+            for paragraph in text.components(separatedBy: "\n") {
+                if paragraph.isEmpty { lines.append(""); continue }
+                var line = ""
+                var lineWidth: CGFloat = 0
+                for ch in paragraph {
+                    // 增量累加单字宽度，避免整行反复测量（百题套卷时 O(n²) 卡顿）。
+                    let chWidth = (String(ch) as NSString).size(withAttributes: attrs).width
+                    if lineWidth + chWidth > width && !line.isEmpty {
+                        lines.append(line)
+                        line = String(ch)
+                        lineWidth = chWidth
+                    } else {
+                        line += String(ch)
+                        lineWidth += chWidth
+                    }
+                }
+                if !line.isEmpty { lines.append(line) }
+            }
+            return lines.isEmpty ? [""] : lines
+        }
+
+        do {
+            try renderer.writePDF(to: url) { ctx in
+                var pageNo = 0
+                var y: CGFloat = margin
+                func beginPage() {
+                    ctx.beginPage()
+                    pageNo += 1
+                    y = margin
+                    let footer = "第 \(pageNo) 页"
+                    let fw = (footer as NSString).size(withAttributes: smallAttrs).width
+                    (footer as NSString).draw(
+                        at: CGPoint(x: (pageRect.width - fw) / 2, y: pageRect.height - 36),
+                        withAttributes: smallAttrs)
+                }
+                func drawBlock(_ text: String, attrs: [NSAttributedString.Key: Any],
+                               indent: CGFloat = 0, lineHeight: CGFloat, spacingAfter: CGFloat) {
+                    let width = contentWidth - indent
+                    for line in wrap(text, width: width, attrs: attrs) {
+                        if y + lineHeight > pageRect.height - margin {
+                            beginPage()
+                        }
+                        if !line.isEmpty {
+                            (line as NSString).draw(at: CGPoint(x: margin + indent, y: y),
+                                                    withAttributes: attrs)
+                        }
+                        y += lineHeight
+                    }
+                    y += spacingAfter
+                }
+
+                beginPage()
+                drawBlock(title, attrs: titleAttrs, lineHeight: 26, spacingAfter: 4)
+                let meta = "StudyBot 合成套题 · 共 \(questions.count) 题 · "
+                    + DateFormatter.localizedString(from: Date(), dateStyle: .medium, timeStyle: .short)
+                drawBlock(meta, attrs: metaAttrs, lineHeight: 16, spacingAfter: 14)
+
+                // 试题部分：只含题干与选项，答案解析在后面分区，避免做题时瞥见答案。
+                for (idx, q) in questions.enumerated() {
+                    let head = "\(idx + 1). （\(q.type)）" + LatexRenderer.renderMixed(q.stem)
+                    drawBlock(head, attrs: bodyAttrs, lineHeight: 19, spacingAfter: 4)
+                    for opt in q.options {
+                        drawBlock(LatexRenderer.renderMixed(opt), attrs: bodyAttrs,
+                                  indent: 18, lineHeight: 19, spacingAfter: 2)
+                    }
+                    if let source = q.source,
+                       !source.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+                        drawBlock("来源：\(source)", attrs: smallAttrs,
+                                  indent: 18, lineHeight: 16, spacingAfter: 2)
+                    }
+                    y += 10
+                }
+
+                // 参考答案与解析：另起一页逐题分区。
+                beginPage()
+                drawBlock("参考答案与解析", attrs: sectionAttrs, lineHeight: 22, spacingAfter: 12)
+                for (idx, q) in questions.enumerated() {
+                    let answer = q.answer.trimmingCharacters(in: .whitespacesAndNewlines)
+                    drawBlock("\(idx + 1). 答案：\(answer.isEmpty ? "见解析" : LatexRenderer.renderMixed(answer))",
+                              attrs: bodyAttrs, lineHeight: 19, spacingAfter: 2)
+                    let analysis = q.analysis.trimmingCharacters(in: .whitespacesAndNewlines)
+                    drawBlock("解析：\(analysis.isEmpty ? "本题暂无解析。" : LatexRenderer.renderMixed(analysis))",
+                              attrs: bodyAttrs, indent: 18, lineHeight: 19, spacingAfter: 12)
+                }
+            }
+            return url
+        } catch {
+            return nil
+        }
+    }
 }
 
 // MARK: - 结构化真题索引 papers-structured/index.json（增量加载用）

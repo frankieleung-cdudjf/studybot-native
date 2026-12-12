@@ -359,6 +359,9 @@ fun ExamScreen(paperId: String) {
 }
 
 // ---------------- 考点匹配 ----------------
+// v9.50 Lane F 交互：结果逐题卡片直接预览（题干/选项/查看解析）；每题可单题
+// 下载 PDF；勾选多题后出现「生成套卷」按钮（可重命名，归入我的→合成套题）；
+// 生成后可打开 / 分享到其他应用 / 保存到系统下载目录。
 @Composable
 private fun MatchingTab() {
     val context = LocalContext.current
@@ -369,7 +372,37 @@ private fun MatchingTab() {
     val selected = remember { mutableStateMapOf<String, Boolean>() }
     var setName by remember { mutableStateOf("") }
     var exportMsg by remember { mutableStateOf<String?>(null) }
+    var lastPdf by remember { mutableStateOf<File?>(null) }
     val favs by Store.favFlow(context).collectAsState(initial = emptySet())
+    val selectedCount = results.count { selected[it.id] == true }
+
+    // 生成 PDF 并登记到「我的 → 合成套题」，成功后保留文件供打开/分享/保存。
+    fun registerPdf(name: String, questions: List<DoableQuestion>, single: Boolean) {
+        scope.launch {
+            val res = if (single) {
+                PdfExport.exportSingleQuestion(context, name, questions.first())
+            } else {
+                PdfExport.exportSyntheticSet(context, name, questions)
+            }
+            if (res.isSuccess) {
+                val file = res.getOrNull()
+                val prev: List<SyntheticSet> = try {
+                    synthJson.decodeFromString<List<SyntheticSet>>(Store.readSynthetic(context))
+                } catch (e: Exception) {
+                    emptyList()
+                }
+                val updated = prev + SyntheticSet(
+                    name, file?.absolutePath ?: "", questions.size, System.currentTimeMillis()
+                )
+                Store.saveSynthetic(context, synthJson.encodeToString(updated))
+                lastPdf = file
+                exportMsg = "已生成 PDF：${file?.name}（${questions.size} 题），归入“我的 → 合成套题”。"
+            } else {
+                lastPdf = null
+                exportMsg = "生成失败：${res.exceptionOrNull()?.message ?: "未知错误"}"
+            }
+        }
+    }
 
     Column(Modifier.fillMaxSize()) {
         OutlinedTextField(
@@ -385,6 +418,8 @@ private fun MatchingTab() {
                     results = Repo.matchQuestions(query)
                     searched = true
                     selected.clear()
+                    lastPdf = null
+                    exportMsg = null
                 },
                 modifier = Modifier.height(48.dp).padding(end = 8.dp)
             ) { Text("匹配出题") }
@@ -395,52 +430,116 @@ private fun MatchingTab() {
             )
         }
         if (searched && results.isNotEmpty()) {
-            Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-                OutlinedTextField(
-                    value = setName,
-                    onValueChange = { setName = it },
-                    label = { Text("套题名") },
-                    singleLine = true,
+            Row(
+                Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Text(
+                    "共匹配 ${results.size} 题，已选 $selectedCount 题；点开卡片即可预览题干/选项并立即看解析",
+                    style = MaterialTheme.typography.bodySmall,
                     modifier = Modifier.weight(1f)
                 )
-                Button(
+                TextButton(
                     onClick = {
-                        val chosen = results.filter { selected[it.id] == true }
-                        if (chosen.isEmpty()) {
-                            exportMsg = "请先勾选要合成的题目。"
-                            return@Button
-                        }
-                        val name = setName.ifBlank { "考点匹配套题" }
-                        scope.launch {
-                            val res = PdfExport.exportSyntheticSet(context, name, chosen)
-                            if (res.isSuccess) {
-                                val file = res.getOrNull()
-                                val prev: List<SyntheticSet> = try {
-                                    synthJson.decodeFromString<List<SyntheticSet>>(Store.readSynthetic(context))
-                                } catch (e: Exception) {
-                                    emptyList()
-                                }
-                                val updated = prev + SyntheticSet(name, file?.absolutePath ?: "", chosen.size, System.currentTimeMillis())
-                                Store.saveSynthetic(context, synthJson.encodeToString(updated))
-                                exportMsg = "已生成 PDF：${file?.name}，归入“我的 → 合成套题”。"
-                            } else {
-                                exportMsg = "生成失败：${res.exceptionOrNull()?.message ?: "未知错误"}"
-                            }
+                        if (selectedCount == results.size) {
+                            selected.clear()
+                        } else {
+                            results.forEach { selected[it.id] = true }
                         }
                     },
-                    modifier = Modifier.height(48.dp).padding(start = 8.dp)
-                ) { Text("合成套题 PDF") }
+                    modifier = Modifier.height(44.dp)
+                ) { Text(if (selectedCount == results.size) "取消全选" else "全选") }
             }
-            if (exportMsg != null) Text(exportMsg ?: "", style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(horizontal = 16.dp))
+            if (selectedCount > 0) {
+                // 批量选择后才出现重命名 + 「生成套卷」按钮（规格 13:55）。
+                Row(
+                    Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    OutlinedTextField(
+                        value = setName,
+                        onValueChange = { setName = it },
+                        label = { Text("套卷名称（可重命名）") },
+                        singleLine = true,
+                        modifier = Modifier.weight(1f)
+                    )
+                    Button(
+                        onClick = {
+                            val chosen = results.filter { selected[it.id] == true }
+                            if (chosen.isEmpty()) {
+                                exportMsg = "请先勾选要合成的题目。"
+                                return@Button
+                            }
+                            registerPdf(setName.ifBlank { "考点匹配套题" }, chosen, single = false)
+                        },
+                        modifier = Modifier.height(48.dp).padding(start = 8.dp)
+                    ) { Text("生成套卷（$selectedCount 题）") }
+                }
+            } else {
+                Text(
+                    "勾选多道题后，这里会出现「生成套卷」按钮；单题可点卡片下方「单题 PDF」直接下载。",
+                    style = MaterialTheme.typography.bodySmall,
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
+                )
+            }
+            if (exportMsg != null) {
+                Text(
+                    exportMsg ?: "",
+                    style = MaterialTheme.typography.bodyMedium,
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
+                )
+            }
+            val pdf = lastPdf
+            if (pdf != null && pdf.exists()) {
+                Row(
+                    Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Button(
+                        onClick = {
+                            DownloadDirs.viewPdfIntent(context, pdf)?.let {
+                                try {
+                                    context.startActivity(it)
+                                } catch (e: Exception) {
+                                    exportMsg = "没有可打开 PDF 的应用，可先分享或保存到下载目录。"
+                                }
+                            }
+                        },
+                        modifier = Modifier.height(44.dp).padding(end = 6.dp)
+                    ) { Text("打开 PDF") }
+                    Button(
+                        onClick = {
+                            PdfExport.sharePdfIntent(context, pdf)?.let { intent ->
+                                try {
+                                    context.startActivity(
+                                        android.content.Intent.createChooser(intent, "分享 / 用其他应用打开")
+                                    )
+                                } catch (e: Exception) {
+                                    exportMsg = "分享失败：${e.message ?: "未知错误"}"
+                                }
+                            }
+                        },
+                        modifier = Modifier.height(44.dp).padding(end = 6.dp)
+                    ) { Text("分享/其他应用") }
+                    TextButton(
+                        onClick = {
+                            exportMsg = PdfExport.saveToDownloads(context, pdf)
+                                ?: "保存到下载目录失败，可用「分享/其他应用」另存。"
+                        },
+                        modifier = Modifier.height(44.dp)
+                    ) { Text("保存到下载") }
+                }
+            }
         }
         LazyColumn(Modifier.weight(1f)) {
             if (searched && results.isEmpty()) item { EmptyHint("没有强相关题，已尝试同义词与兜底推荐仍无命中，换个关键词试试。") }
             if (searched) item { SectionTitle("匹配结果（${results.size} 题）") }
             items(results, key = { it.id }) { q ->
-                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Top) {
                     Checkbox(
                         checked = selected[q.id] == true,
-                        onCheckedChange = { selected[q.id] = it }
+                        onCheckedChange = { selected[q.id] = it },
+                        modifier = Modifier.padding(top = 10.dp)
                     )
                     Column(Modifier.weight(1f)) {
                         QuestionCard(
@@ -449,6 +548,10 @@ private fun MatchingTab() {
                             onToggleFav = { scope.launch { Store.toggleFav(context, q.id) } },
                             onWrong = { wrong -> scope.launch { Store.addWrong(context, wrong.id) } }
                         )
+                        TextButton(
+                            onClick = { registerPdf("单题-${q.type}-${q.id}", listOf(q), single = true) },
+                            modifier = Modifier.height(44.dp).padding(start = 12.dp)
+                        ) { Text("单题 PDF 下载") }
                     }
                 }
             }
