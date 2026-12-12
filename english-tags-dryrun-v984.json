@@ -1,0 +1,183 @@
+{
+ "english_questions": 4949,
+ "changed_questions": 515,
+ "added_tag_instances": 577,
+ "mean_before": 8.1798,
+ "mean_after": 8.2964,
+ "min_before": 6,
+ "added_by_tag": {
+  "时态": 185,
+  "因果关系": 174,
+  "语态": 54,
+  "数字信息": 50,
+  "地点信息": 29,
+  "时间信息": 20,
+  "目的关系": 19,
+  "例证关系": 14,
+  "人物信息": 11,
+  "图表信息": 9,
+  "构词法": 8,
+  "同义替换": 2,
+  "顺序信息": 1,
+  "段落大意": 1
+ },
+ "recall_before_after": {
+  "目的关系": [
+   0,
+   19
+  ],
+  "因果关系": [
+   16,
+   190
+  ],
+  "时间信息": [
+   29,
+   49
+  ],
+  "地点信息": [
+   31,
+   60
+  ],
+  "人物信息": [
+   18,
+   29
+  ],
+  "数字信息": [
+   35,
+   85
+  ],
+  "顺序信息": [
+   0,
+   1
+  ],
+  "段落大意": [
+   26,
+   27
+  ],
+  "同义替换": [
+   10,
+   12
+  ],
+  "例证关系": [
+   0,
+   14
+  ],
+  "文章结构": [
+   0,
+   0
+  ],
+  "图表信息": [
+   0,
+   9
+  ],
+  "语态": [
+   0,
+   54
+  ],
+  "时态": [
+   10,
+   195
+  ],
+  "短语动词": [
+   20,
+   20
+  ],
+  "构词法": [
+   0,
+   8
+  ],
+  "信息匹配": [
+   0,
+   0
+  ]
+ },
+ "examples": [
+  {
+   "id": "2021-yi-english-q09",
+   "adds": [
+    "因果关系"
+   ],
+   "segment": "Why does the author discuss plastic straws in paragraph 3?（见原卷短文）\nWhy does the author discuss plastic straws in paragraph 3?"
+  },
+  {
+   "id": "2021-yi-english-q12",
+   "adds": [
+    "因果关系"
+   ],
+   "segment": "Why does the interviewer prefer a coworking space?（见原卷短文）\nWhy does the interviewer prefer a coworking space?"
+  },
+  {
+   "id": "2021-yi-english-q22",
+   "adds": [
+    "数字信息"
+   ],
+   "segment": "And it came to me then how much easier it would be if we had a range of words that express different ___22___ of gratitude.（见原卷短文）"
+  },
+  {
+   "id": "2021-yi-english-q51",
+   "adds": [
+    "时态"
+   ],
+   "segment": "at they are like and it improves the family relationship. What's most, doing housework can be a form of mentally relaxation from study. That's our view on housework. And hopes this can inspire more thinking on the topic!"
+  },
+  {
+   "id": "2022-jia-english-q47",
+   "adds": [
+    "时态"
+   ],
+   "segment": "In the last five years, Cao ___47___ (walk) through 34 countries in six continents, and in 2016, he reached the top of Kilimanjaro, Africa's ___48___ (high) mountain."
+  },
+  {
+   "id": "2022-jia-english-q51",
+   "adds": [
+    "时态"
+   ],
+   "segment": " late. The disagreement was too sharp that neither he nor I knew what to settle it. One day, he talked with me or hoped to mend our relations. With the efforts made by all sides, we began to understand each other better."
+  },
+  {
+   "id": "2022-newgaokao1-english-13",
+   "adds": [
+    "因果关系"
+   ],
+   "segment": "Why was it difficult for ancient human adults to produce labiodentals?（见原卷短文）\nWhy was it difficult for ancient human adults to produce labiodentals?"
+  },
+  {
+   "id": "2022-newgaokao1-english-38",
+   "adds": [
+    "时态"
+   ],
+   "segment": "ection to a significant number of areas that ___ (be) previously unprotected, bringing many of the existing protected areas for giant pandas under one authority ___ effectiveness and reduce inconsistencies in management."
+  },
+  {
+   "id": "2022-newgaokao1-english-40",
+   "adds": [
+    "语态",
+    "时态"
+   ],
+   "segment": "ple of “protecting the authenticity and integrity (完整性) of natural ecosystems, preserving biological diversity, protecting ecological buffer zones, ___ leaving behind precious natural assets (资产) for future generations”."
+  },
+  {
+   "id": "2022-newgaokao2-english-04",
+   "adds": [
+    "因果关系"
+   ],
+   "segment": "Why does the man make the phone call?\nWhy does the man make the phone call?"
+  },
+  {
+   "id": "2022-newgaokao2-english-06",
+   "adds": [
+    "因果关系"
+   ],
+   "segment": "Why does the woman come to the man?\nWhy does the woman come to the man?"
+  },
+  {
+   "id": "2022-newgaokao2-english-11",
+   "adds": [
+    "因果关系"
+   ],
+   "segment": "Why did Tracy bring dogs to the children?\nWhy did Tracy bring dogs to the children?"
+  }
+ ],
+ "applied": true,
+ "note": "v9.84合入线--apply实测（基线含抖音第4批英语+6与本批英语+14，故514->515题、576->577标签）；apply后复跑dry-run changed=0幂等"
+}

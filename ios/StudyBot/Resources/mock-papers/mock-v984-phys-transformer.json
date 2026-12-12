@@ -1,0 +1,100 @@
+{
+ "answerNote": "公开预览无答案，按用户标准自制参考答案逐题独立复算入库3题（补物理选择性必修二第三章63/156）。跳过明示：第1、3、4、6、8、9题电路拓扑或滑片方向依赖原图且预览文本未刊全，不编造；第2题电压表测一个电阻电压据原图位置在题干中明示。分值时长为专题推定明示。来源：高中物理选择性必修第二册课后习题习题课：变压器与电能的输送公开预览（DOC985，无答案自制参考答案）https://www.doc985.com/doc/90016.html合入线补图：第2题按题干拓扑重绘SVG（原线圈串电流表、副线圈两20Ω串联、电压表测一个电阻），图闸门missing归零。",
+ "paper": {
+  "duration": 40,
+  "id": "mock-v984-phys-transformer",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 22,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "副线圈电流为5/20=0.25 A，原线圈电流为0.125 A，A错误；变压器不改变频率，B错误；副线圈电压为10 V，原线圈电压为20 V，最大值为20√2 V，C正确；输出功率为10·0.25=2.5 W，D正确。选CD。自制参考答案，独立复算。",
+   "answer": "CD",
+   "checkpointTags": [
+    "电压比与电流比",
+    "变压器的功率关系与多副线圈"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"185\" y=\"45\" width=\"50\" height=\"150\"/><path d=\"M185 65 q-18 10 0 20 q-18 10 0 20 q-18 10 0 20 q-18 10 0 20 q-18 10 0 20\"/><path d=\"M235 75 q18 10 0 20 q18 10 0 20 q18 10 0 20 q18 10 0 20\"/><path d=\"M185 65 H70 V105 M70 145 V195 H185 M185 175 H70\"/><circle cx=\"70\" cy=\"125\" r=\"20\"/><text x=\"63\" y=\"132\" fill=\"#222\" stroke=\"none\">~</text><circle cx=\"120\" cy=\"195\" r=\"14\" fill=\"#fff\"/><text x=\"115\" y=\"200\" fill=\"#222\" stroke=\"none\">A</text><path d=\"M235 75 H330 V95 M330 125 V145 M330 175 V195 H235 M235 155 H330\"/><rect x=\"318\" y=\"95\" width=\"24\" height=\"30\" fill=\"#fff\"/><rect x=\"318\" y=\"145\" width=\"24\" height=\"30\" fill=\"#fff\"/><path d=\"M330 95 H375 V160 H330\"/><circle cx=\"375\" cy=\"128\" r=\"14\" fill=\"#fff\"/><text x=\"370\" y=\"133\" fill=\"#222\" stroke=\"none\">V</text><text x=\"135\" y=\"60\" fill=\"#222\" stroke=\"none\">n₁=200</text><text x=\"245\" y=\"60\" fill=\"#222\" stroke=\"none\">n₂=100</text><text x=\"288\" y=\"115\" fill=\"#222\" stroke=\"none\">20Ω</text><text x=\"288\" y=\"165\" fill=\"#222\" stroke=\"none\">20Ω</text><text x=\"45\" y=\"225\" fill=\"#222\" stroke=\"none\">50 Hz交流电源</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"185\" y=\"45\" width=\"50\" height=\"150\"/><path d=\"M185 65 q-18 10 0 20 q-18 10 0 20 q-18 10 0 20 q-18 10 0 20 q-18 10 0 20\"/><path d=\"M235 75 q18 10 0 20 q18 10 0 20 q18 10 0 20 q18 10 0 20\"/><path d=\"M185 65 H70 V105 M70 145 V195 H185 M185 175 H70\"/><circle cx=\"70\" cy=\"125\" r=\"20\"/><text x=\"63\" y=\"132\" fill=\"#222\" stroke=\"none\">~</text><circle cx=\"120\" cy=\"195\" r=\"14\" fill=\"#fff\"/><text x=\"115\" y=\"200\" fill=\"#222\" stroke=\"none\">A</text><path d=\"M235 75 H330 V95 M330 125 V145 M330 175 V195 H235 M235 155 H330\"/><rect x=\"318\" y=\"95\" width=\"24\" height=\"30\" fill=\"#fff\"/><rect x=\"318\" y=\"145\" width=\"24\" height=\"30\" fill=\"#fff\"/><path d=\"M330 95 H375 V160 H330\"/><circle cx=\"375\" cy=\"128\" r=\"14\" fill=\"#fff\"/><text x=\"370\" y=\"133\" fill=\"#222\" stroke=\"none\">V</text><text x=\"135\" y=\"60\" fill=\"#222\" stroke=\"none\">n₁=200</text><text x=\"245\" y=\"60\" fill=\"#222\" stroke=\"none\">n₂=100</text><text x=\"288\" y=\"115\" fill=\"#222\" stroke=\"none\">20Ω</text><text x=\"288\" y=\"165\" fill=\"#222\" stroke=\"none\">20Ω</text><text x=\"45\" y=\"225\" fill=\"#222\" stroke=\"none\">50 Hz交流电源</text></svg>",
+   "id": "MOCK-V984-PHYS-TRANSFORMER-2",
+   "no": "2",
+   "options": [
+    "A. 电流表的示数为0.5 A",
+    "B. 流过电阻的交变电流的频率为100 Hz",
+    "C. 交流电源的输出电压的最大值为20√2 V",
+    "D. 交流电源的输出功率为2.5 W"
+   ],
+   "paperId": "mock-v984-phys-transformer",
+   "province": "全国（专题练习）",
+   "score": 6,
+   "source": "高中物理选择性必修第二册课后习题习题课：变压器与电能的输送公开预览（DOC985，无答案自制参考答案）https://www.doc985.com/doc/90016.html 第2题",
+   "stem": "一理想变压器原线圈与频率为50 Hz的正弦交流电源相连，两个阻值均为20 Ω的电阻串联后接在副线圈的两端，图中的电流表、电压表均为理想交流电表（电压表测一个电阻两端的电压），原、副线圈匝数分别为200匝和100匝，电压表的示数为5 V。则（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "变压器",
+    "电压比与电流比",
+    "考点匹配"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "负载电阻不变，输出电压减半则电流减半、功率变为四分之一，调节前后电流比2∶1、功率比4∶1，A、B、D错误；原线圈电压不变，输出电压与副线圈接入匝数成正比，匝数比2∶1，C正确。选C。自制参考答案，独立复算。",
+   "answer": "C",
+   "checkpointTags": [
+    "变压器的动态分析",
+    "电压比与电流比"
+   ],
+   "id": "MOCK-V984-PHYS-TRANSFORMER-5",
+   "no": "5",
+   "options": [
+    "A. 副线圈中的电流比为1∶2",
+    "B. 副线圈输出功率比为2∶1",
+    "C. 副线圈的接入匝数比为2∶1",
+    "D. 原线圈输入功率比为1∶2"
+   ],
+   "paperId": "mock-v984-phys-transformer",
+   "province": "全国（专题练习）",
+   "score": 4,
+   "source": "高中物理选择性必修第二册课后习题习题课：变压器与电能的输送公开预览（DOC985，无答案自制参考答案）https://www.doc985.com/doc/90016.html 第5题",
+   "stem": "气流加热装置使用电阻丝加热导气管，视变压器为理想变压器。原线圈接入电压有效值恒定的交流电并保持匝数不变，调节触头P，使输出电压有效值由220 V降至110 V，调节前后（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "变压器",
+    "变压器动态分析",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "输电线总电阻R=ρ·2L/S=1.7×10⁻⁸·8.0×10⁵/(4.25×10⁻⁴)=32 Ω。由I²R=5.0×10⁵ W得输电电流I=125 A，送电电压U=P/I=3.2×10⁴ V，升压变压器匝数比n1∶n2=2000∶32000=1∶16。降压变压器原线圈电压为U-IR=32000-125·32=28000 V。自制参考答案，独立复算。",
+   "answer": "(1)1∶16；(2)2.8×10⁴ V",
+   "checkpointTags": [
+    "输电线上的功率损失",
+    "远距离输电的模型与计算"
+   ],
+   "id": "MOCK-V984-PHYS-TRANSFORMER-7",
+   "no": "7",
+   "options": [],
+   "paperId": "mock-v984-phys-transformer",
+   "province": "全国（专题练习）",
+   "score": 12,
+   "source": "高中物理选择性必修第二册课后习题习题课：变压器与电能的输送公开预览（DOC985，无答案自制参考答案）https://www.doc985.com/doc/90016.html 第7题",
+   "stem": "某发电机输出电压为2000 V，在变压器升压后，用横截面积为4.25 cm²的铜导线，把4.0×10⁶ W的电能送到400 km远处，线路损耗的功率为5.0×10⁵ W。若已知铜的电阻率ρ=1.7×10⁻⁸ Ω·m，求：(1)应选用匝数比为多少的升压变压器；(2)用户方使用的降压变压器原线圈两端的电压。",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "电能的输送",
+    "远距离输电",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}
