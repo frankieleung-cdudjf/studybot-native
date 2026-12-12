@@ -1,4 +1,4 @@
-// StudyBot v9 — 习题：向量库 119 道可做 + 9115 道按需下载包。
+// StudyBot v9 — 习题：向量库内置可做 + 按需下载包（道数均界面动态计数：向量库取 vector-bank.json 实测，按需下载取 manifest downloadable 各包 count 求和）。
 // 作答：单选点选 / 多选 / 判断 / 填空输入 / 解答自评；判分、完整解析折叠展开、
 // 收藏与错题写入本地（“我的”可查可展开）。
 
@@ -8,6 +8,11 @@ struct ExercisesView: View {
     @EnvironmentObject private var store: DataStore
     @EnvironmentObject private var downloads: DownloadManager
     @State private var showDownloadError = false
+
+    /// 按需下载题数：manifest downloadable 各包 count 求和（不含内置向量库）。
+    var downloadableCount: Int {
+        store.manifest?.downloadable.reduce(0) { $0 + ($1.count ?? 0) } ?? 0
+    }
 
     var vectorChapters: [(name: String, questions: [PracticeQuestion])] {
         let qs = store.vectorQuestions.map { PracticeQuestion(vector: $0) }
@@ -24,16 +29,16 @@ struct ExercisesView: View {
         NavigationStack {
             List {
                 Section(header: Text("内置题库")) {
-                    NavigationLink(destination: QuestionListView(title: "向量题库 · 全部 119 道",
+                    NavigationLink(destination: QuestionListView(title: "向量题库 · 全部 \(store.vectorQuestions.count) 道",
                                                                questions: store.vectorQuestions.map { PracticeQuestion(vector: $0) })) {
                         HStack {
                             VStack(alignment: .leading, spacing: 4) {
                                 Text("向量题库").font(.headline)
-                                Text("物理 · 电流与恒定电流 / 电阻 · 119 道（已随包离线）")
+                                Text("物理 · 电流与恒定电流 / 电阻 · \(store.vectorQuestions.count) 道（已随包离线）")
                                     .font(.subheadline).foregroundStyle(.secondary)
                             }
                             Spacer()
-                            Text("119 道").font(.subheadline).foregroundStyle(.secondary)
+                            Text("\(store.vectorQuestions.count) 道").font(.subheadline).foregroundStyle(.secondary)
                         }
                         .frame(minHeight: 44)
                     }
@@ -49,7 +54,7 @@ let group = vectorChapters[idx]
                         }
                     }
                 }
-                Section(header: Text("按需下载（共 9115 道，GitHub raw）")) {
+                Section(header: Text("按需下载（共 \(downloadableCount) 道，GitHub raw）")) {
                     if let manifest = store.manifest {
                         ForEach(manifest.downloadable) { pack in
                             DownloadablePackRow(pack: pack)
@@ -59,7 +64,7 @@ let group = vectorChapters[idx]
                     }
                 }
                 Section(header: Text("说明")) {
-                    Text("其余 9115 道按 manifest 从 GitHub raw 按需下载到本地后可做；下载管理见“我的 → 下载管理”。18 道第九章三电荷题未动，等用户定夺。")
+                    Text("其余 \(downloadableCount) 道按 manifest 从 GitHub raw 按需下载到本地后可做；下载管理见“我的 → 下载管理”。18 道第九章三电荷题未动，等用户定夺。")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                 }

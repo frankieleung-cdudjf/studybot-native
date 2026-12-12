@@ -199,11 +199,15 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
 @Composable
 private fun ExamListTab(onNavigate: (String) -> Unit) {
     val papers = remember { Repo.structuredIndex.papers.sortedByDescending { it.year } }
+    // 真题结构化目标 211 套（口径见 shared-data/papers-structured/PENDING.md：5 科数英物化生）；
+    // papers-index 非模拟卷试卷条目比目标多 1 套（2024 浙江 1 月化学，目标内计 6 月卷），
+    // 故未结构化数按目标口径动态计算，不直接用索引条目数相减。
+    val unstructuredCount = (211 - papers.size).coerceAtLeast(0)
     LazyColumn(Modifier.fillMaxSize()) {
         item {
             SectionTitle("已结构化真题（${Repo.structuredIndex.totalQuestions} 题 / ${papers.size} 套，可演练）")
             Text(
-                "其余 ${227 - papers.size} 套仅有 PDF，未结构化成题级数据，暂不能进演练与考点匹配（与 v8.2 口径一致）。",
+                "其余 $unstructuredCount 套（目标 211 套中尚未结构化）仅有 PDF，未结构化成题级数据，暂不能进演练与考点匹配。",
                 style = MaterialTheme.typography.bodySmall,
                 modifier = Modifier.padding(horizontal = 16.dp)
             )

@@ -98,7 +98,7 @@ fun BrowserScreen() {
                     ) { Text("删除") }
                 }
             }
-            item { SectionTitle("历史（最近 100 条）") }
+            item { SectionTitle("历史（${history.size} 条）") }
             if (history.isEmpty()) item { EmptyHint("暂无浏览历史。") }
             items(history.toList().reversed()) { url ->
                 Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp)) {

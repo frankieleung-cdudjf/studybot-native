@@ -62,7 +62,7 @@ struct ReviewLessonsFile: Decodable {
     var lessons: [String: ReviewLesson]
 }
 
-// MARK: - 真题索引 papers-index.json（472 条：226 套试卷 + 246 份答案）
+// MARK: - 真题索引 papers-index.json（条数随入库变化，以文件实测为准、界面动态计数；kind=paper/answer，examType=mock 为模拟卷）
 
 struct PaperStructure: Decodable, Hashable {
     var objective: Int?
@@ -89,7 +89,7 @@ struct PaperIndexEntry: Decodable, Identifiable, Hashable {
     var sourceUrl: String?
 }
 
-// MARK: - 公式库 formulas.json（140 条）
+// MARK: - 公式库 formulas.json（条数以文件实测为准、界面动态计数）
 
 struct FormulaFile: Decodable {
     var formulas: [FormulaItem]
@@ -195,7 +195,7 @@ struct DemoModel: Decodable, Identifiable, Hashable {
     }
 }
 
-// MARK: - 结构化真题 papers-structured/*.json（73 套 / 1794 题，见 index.json）
+// MARK: - 结构化真题 papers-structured/*.json（套数/题数随入库变化，以 index.json 实测为准）
 
 struct StructuredPaperFile: Decodable {
     var paper: StructuredPaperMeta
@@ -230,7 +230,7 @@ struct BankQuestion: Decodable, Identifiable, Hashable {
     var chapter: String?
 }
 
-// MARK: - 向量题库 questions/vector-bank.json（119 道，顶层数组）
+// MARK: - 向量题库 questions/vector-bank.json（道数以文件实测为准、界面动态计数，顶层数组）
 
 struct VectorQuestion: Decodable, Identifiable, Hashable {
     var id: String
@@ -246,7 +246,7 @@ struct VectorQuestion: Decodable, Identifiable, Hashable {
     var solutionFigure: String?
 }
 
-// MARK: - 题库清单 question-manifest.json（9115 道，按需下载）
+// MARK: - 题库清单 question-manifest.json（totalStructured = 内置 + 按需下载之和；按需下载数由 downloadable 各包 count 求和，界面动态计数）
 
 struct QuestionManifest: Decodable {
     var builtin: [ManifestPack]

@@ -66,7 +66,7 @@ struct HomeView: View {
                                 .padding(.horizontal)
                             VStack(spacing: 0) {
                                 NavigationLink(destination: FormulaSearchView()) {
-                                    ToolRowView(icon: "function", title: "公式搜索", subtitle: "140 条基础公式，关键词速查")
+                                    ToolRowView(icon: "function", title: "公式搜索", subtitle: "\(store.formulas.count) 条基础公式，关键词速查")
                                 }
                                 Divider().padding(.leading, 52)
                                 NavigationLink(destination: DemosView().hideFloatingTabBarOnDetail()) {
@@ -507,7 +507,7 @@ private struct SVGWebView: UIViewRepresentable {
     func updateUIView(_ uiView: WKWebView, context: Context) {}
 }
 
-// MARK: - 公式搜索（140 条，表格展示）
+// MARK: - 公式搜索（条数以 formulas.json 实测为准，表格展示）
 
 struct FormulaSearchView: View {
     @EnvironmentObject private var store: DataStore

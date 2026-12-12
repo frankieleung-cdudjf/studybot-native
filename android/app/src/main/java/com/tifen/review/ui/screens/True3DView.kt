@@ -62,7 +62,7 @@ import kotlinx.serialization.json.jsonPrimitive
 // 代价（诚实说明）：无光照模型（平面着色，靠面色深浅区分前后），无 3D 钉住文字
 // 标注（顶点字母与球心读数放在下方读数面板；iOS SceneKit 有 SCNText 可钉住，
 // 两端有差异）；虚实线按初始视角的明暗区分，不随旋转重算。
-// engine == "scenekit" 的模型走这里；旧 172 条（engine 为空）继续走 2D Canvas。
+// engine == "scenekit" 的模型走这里；engine 为空的地理 2D 模型继续走 2D Canvas（个数以 demo-packs 实测为准）。
 // 地理 16 个模型不在真 3D 范围内（用户 2026-12-11 修正：地理保留 2D）。
 // =====================================================================
 
