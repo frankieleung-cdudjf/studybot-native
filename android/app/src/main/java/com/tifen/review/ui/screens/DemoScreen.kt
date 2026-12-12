@@ -184,30 +184,6 @@ private fun builtinDemos(): List<DemoModel> = listOf(
             DemoParam("h", "抛出高度 h (m)", 1.0, 20.0, 1.0, 10.0),
             DemoParam("g", "重力加速度 g", 1.0, 20.0, 0.5, 10.0)
         )
-    ),
-    DemoModel(
-        id = "builtin-collision", kind = "builtin", subject = "physics", grade = "高一",
-        name = "弹性碰撞（内置仿真）", kw = "弹性碰撞 动量守恒 机械能守恒",
-        desc = "两小球正碰，动量与动能双守恒，碰后速度按公式实时计算",
-        formula = "v₁'=[(m₁-m₂)v₁+2m₂v₂]/(m₁+m₂)，v₂'=[(m₂-m₁)v₂+2m₁v₁]/(m₁+m₂)",
-        point = "考点：动量守恒与弹性碰撞（选择性必修一·动量）",
-        params = listOf(
-            DemoParam("m1", "质量 m₁ (kg)", 1.0, 5.0, 1.0, 2.0),
-            DemoParam("m2", "质量 m₂ (kg)", 1.0, 5.0, 1.0, 1.0),
-            DemoParam("v1", "初速度 v₁ (m/s)", 0.0, 5.0, 0.5, 3.0),
-            DemoParam("v2", "初速度 v₂ (m/s)", -5.0, 0.0, 0.5, 0.0)
-        )
-    ),
-    DemoModel(
-        id = "builtin-galvanic", kind = "builtin", subject = "chem", grade = "高一",
-        name = "原电池（内置互动仿真）", kw = "原电池 电化学 锌铜电池",
-        desc = "可上手点的原电池：点导线开关通断，电流表指针走停，电子与离子实时流动",
-        formula = "Zn + Cu²⁺ = Zn²⁺ + Cu，E≈1.10 V，I=E/(R+r)",
-        point = "考点：原电池原理（必修二·化学反应与能量）",
-        params = listOf(
-            DemoParam("R", "外电路电阻 R (Ω)", 1.0, 20.0, 1.0, 5.0),
-            DemoParam("r", "内阻 r (Ω)", 0.1, 2.0, 0.1, 0.5)
-        )
     )
 )
 
@@ -354,12 +330,13 @@ private fun DemoDetail(model: DemoModel) {
                 )
             }
         } else {
-            // v9.2 实验场景画布（仪器/装置/场景 + 动态过程 + 标注）
-            LabSceneCanvas(model, params, progress, playing, intensity)
+            // 实验场景画布只给数据明确写了 scene 的模型（地理 2D）；
+            // 内置平抛无 scene，此前推断「运动轨道」叠加错配，现不再推断。
+            if (!model.data.scene.isNullOrBlank()) {
+                LabSceneCanvas(model, params, progress, playing, intensity)
+            }
             when (model.id) {
                 "builtin-projectile" -> ProjectileCanvas(params)
-                "builtin-collision" -> CollisionCanvas(params)
-                "builtin-galvanic" -> GalvanicCanvas(params)
                 else -> when (model.kind) {
                     "func" -> FuncCanvas(model, params)
                     "mol" -> MoleculeCanvas(model, params)

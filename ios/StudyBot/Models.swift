@@ -1,6 +1,6 @@
 // StudyBot v9 — 数据模型（全部对应 shared-data 只读 JSON 的实际结构）
 // 注意：演示模型在 shared-data 中为 203 个（真 3D 187 + 地理 2D 16；旧 demo-math/physics/chem/bio.json 已为空数组），
-// DataStore 会如实加载 203 个 + 4 个代码内置模型（正弦/平抛/弹性碰撞/原电池）。
+// DataStore 会如实加载 203 个 + 2 个代码内置模型（正弦/平抛）。
 
 import Foundation
 

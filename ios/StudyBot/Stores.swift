@@ -223,7 +223,7 @@ mockIndexEntries: MockMatching.loadMockIndexEntries(),
 mockPapers: mockPapers)
 }
 
-/// 代码内置模型：演示数据里没有平抛 / 弹性碰撞 / 原电池 / 独立正弦函数，
+/// 代码内置模型：演示数据里没有平抛 / 独立正弦函数（弹性碰撞、原电池已有真 3D 模型 phys-collision / chem-galvanic-ext，不再保留平面重复内置版，免得搜原电池先撞上旧 2D 图），
 /// 在此补齐（不改 shared-data）。其余 203 个模型全部来自 JSON。
 static var builtinDemos: [DemoModel] {
 let sine = DemoModel(
@@ -247,25 +247,7 @@ DemoParam(k: "h", label: "抛出高度 h (m)", min: 1, max: 20, step: 1, def: 10
 DemoParam(k: "g", label: "重力加速度 g", min: 1, max: 20, step: 0.5, def: 10)
 ],
 data: DemoData(sim: "projectile"))
-let collision = DemoModel(
-id: "builtin-collision", kind: "sim", subject: "physics", grade: "高一", name: "弹性碰撞",
-kw: "弹性碰撞 动量守恒 机械能守恒", desc: "一维弹性碰撞：动量与动能同时守恒，碰后速度可算、可播放",
-formula: "m₁v₁ + m₂v₂ = m₁v₁′ + m₂v₂′，½m₁v₁² + ½m₂v₂² = ½m₁v₁′² + ½m₂v₂′²",
-point: "考点：动量守恒与弹性碰撞（选择性必修一·动量）",
-params: [
-DemoParam(k: "m1", label: "质量 m₁ (kg)", min: 1, max: 10, step: 1, def: 2),
-DemoParam(k: "m2", label: "质量 m₂ (kg)", min: 1, max: 10, step: 1, def: 1),
-DemoParam(k: "v1", label: "速度 v₁ (m/s)", min: 1, max: 10, step: 1, def: 5),
-DemoParam(k: "v2", label: "速度 v₂ (m/s)", min: -5, max: 5, step: 1, def: 0)
-],
-data: DemoData(sim: "collision"))
-let galvanic = DemoModel(
-id: "builtin-galvanic", kind: "sim", subject: "chem", grade: "高二", name: "原电池（锌铜原电池）",
-kw: "原电池 锌铜 电极反应 电子流动 电流表", desc: "可上手点的原电池：点导线开关通断，电流表指针走停，电子与离子流动实时可见",
-formula: "Zn + Cu²⁺ = Zn²⁺ + Cu，E ≈ 1.10 V", point: "考点：原电池原理（选择性必修一·电化学）",
-params: [],
-data: DemoData(sim: "galvanic"))
-return [sine, projectile, collision, galvanic]
+return [sine, projectile]
 }
 }
 

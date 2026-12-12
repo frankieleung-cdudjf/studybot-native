@@ -1264,17 +1264,35 @@ struct ExamQuestionRow: View {
             }
             // 演练模式交卷前严禁查看答案，交卷后才显示
             if submitted {
-            DisclosureGroup("查看答案", isExpanded: $showAnswer) {
-                VStack(alignment: .leading, spacing: 6) {
-                    RichMathText("答案：\(question.answer.isEmpty ? "见解析" : question.answer)",
-                                 fontSize: 17)
-                    if !question.analysis.isEmpty {
-                        RichMathText(question.analysis, fontSize: 15, color: .secondary)
+                // 自定义展开（不用 DisclosureGroup：它在 List 行内会把
+                // RichMathText 流式布局压成一行省略号且点不开，真机截图）。
+                Button {
+                    withAnimation(.easeInOut(duration: 0.2)) { showAnswer.toggle() }
+                } label: {
+                    HStack {
+                        Text(showAnswer ? "收起答案" : "查看答案")
+                        Spacer()
+                        Image(systemName: showAnswer ? "chevron.up" : "chevron.down")
                     }
+                    .frame(maxWidth: .infinity, minHeight: 44)
+                    .contentShape(Rectangle())
                 }
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(.top, 4)
-            }
+                .buttonStyle(.plain)
+                if showAnswer {
+                    VStack(alignment: .leading, spacing: 6) {
+                        RichMathText("答案：\(question.answer.isEmpty ? "见解析" : question.answer)",
+                                     fontSize: 17)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .fixedSize(horizontal: false, vertical: true)
+                        if !question.analysis.isEmpty {
+                            RichMathText(question.analysis, fontSize: 15, color: .secondary)
+                                .frame(maxWidth: .infinity, alignment: .leading)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(.top, 4)
+                }
             }
         }
         .sbCardRow()

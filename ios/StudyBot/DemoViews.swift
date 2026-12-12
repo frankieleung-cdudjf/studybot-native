@@ -220,9 +220,13 @@ struct DemoDetailView: View {
                                         playing: $playing)
                 }
             } else {
-                // v9.2 实验场景画布（仪器/装置/场景 + 动态过程 + 标注），在精细画布之上
-                LabSceneCanvasView(model: model, params: currentParams, progress: progress, playing: playing)
-                    .frame(maxWidth: .infinity)
+                // 实验场景画布只给数据里明确写了 scene 的模型（地理 2D 16 个）；
+                // 内置正弦/平抛无 scene，此前按 kind 推断成「运动轨道」小车叠在
+                // 原电池等模型上方错配（真机截图），现不再推断叠加。
+                if let s = model.data.scene, !s.isEmpty {
+                    LabSceneCanvasView(model: model, params: currentParams, progress: progress, playing: playing)
+                        .frame(maxWidth: .infinity)
+                }
                 // 按 kind 分发渲染器（精细画布：函数图/分子/仿真等）
                 DemoCanvasView(model: model, params: currentParams, phase: $phase)
                     .frame(maxWidth: .infinity)

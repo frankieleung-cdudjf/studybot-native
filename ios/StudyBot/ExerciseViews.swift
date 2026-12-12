@@ -328,11 +328,26 @@ struct QuestionPracticeView: View {
                     resultSection
                 }
                 actionRow
-                DisclosureGroup("查看解析", isExpanded: $showAnalysis) {
-                    RichMathText(question.analysis.isEmpty ? "本题暂无解析。" : question.analysis,
-                                 fontSize: 15)
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                        .padding(.top, 4)
+                VStack(alignment: .leading, spacing: 6) {
+                    Button {
+                        withAnimation(.easeInOut(duration: 0.2)) { showAnalysis.toggle() }
+                    } label: {
+                        HStack {
+                            Text(showAnalysis ? "收起解析" : "查看解析")
+                            Spacer()
+                            Image(systemName: showAnalysis ? "chevron.up" : "chevron.down")
+                        }
+                        .frame(maxWidth: .infinity, minHeight: 44)
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                    if showAnalysis {
+                        RichMathText(question.analysis.isEmpty ? "本题暂无解析。" : question.analysis,
+                                     fontSize: 15)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .fixedSize(horizontal: false, vertical: true)
+                            .padding(.top, 4)
+                    }
                 }
                 .padding(14)
                 .frame(maxWidth: .infinity, alignment: .leading)
