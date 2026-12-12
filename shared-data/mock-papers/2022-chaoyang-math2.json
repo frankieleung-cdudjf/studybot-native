@@ -103,21 +103,21 @@
    ]
   },
   {
-   "analysis": "|OP|=1，sinα=4/5，cosα=-3/5，sin2α=2sinαcosα=-24/25。",
+   "analysis": "|OP|=1，sinα=$\\frac{4}{5}$，cosα=-$\\frac{3}{5}$，sin2α=2sinαcosα=-$\\frac{24}{25}$。",
    "answer": "A",
    "id": "mock-2022-chaoyang-math2-4",
    "no": 4,
    "options": [
-    "A. -24/25",
-    "B. -7/25",
-    "C. 7/25",
-    "D. 24/25"
+    "A. -$\\frac{24}{25}$",
+    "B. -$\\frac{7}{25}$",
+    "C. $\\frac{7}{25}$",
+    "D. $\\frac{24}{25}$"
    ],
    "paperId": "mock-2022-chaoyang-math2",
    "province": "北京市朝阳区",
    "score": 4,
    "source": "2022年北京市朝阳区高三数学模拟卷（二模）第4题",
-   "stem": "4. 已知角 α 的终边经过点 P(-3/5,4/5)，则 sin2α=",
+   "stem": "4. 已知角 α 的终边经过点 P(-$\\frac{3}{5}$,$\\frac{4}{5}$)，则 sin2α=",
    "subject": "数学",
    "tags": [
     "三角恒等变换",
@@ -225,8 +225,8 @@
    "id": "mock-2022-chaoyang-math2-8",
    "no": 8,
    "options": [
-    "A. 1/2",
-    "B. √2/2",
+    "A. $\\frac{1}{2}$",
+    "B. $\\frac{\\sqrt{2}}{2}$",
     "C. √2",
     "D. 2"
    ],
@@ -234,7 +234,7 @@
    "province": "北京市朝阳区",
    "score": 4,
    "source": "2022年北京市朝阳区高三数学模拟卷（二模）第8题",
-   "stem": "8. ISO 216 是国际标准化组织所定义的纸张尺寸国际标准，该标准定义了 A,B 系列的纸张尺寸。设型号为 A0，A1，A2，A3，A4，A5，A6 的纸张的面积分别是 a₀,a₁,a₂,a₃,a₄,a₅,a₆，它们组成一个公比为 1/2 的等比数列，设型号为 B1，B2，B3，B4，B5，B6 的纸张的面积分别是 b₁,b₂,b₃,b₄,b₅,b₆，已知 bᵢ²=aᵢ₋₁aᵢ（i=1,2,3,4,5,6），则 a₄/b₅ 的值为",
+   "stem": "8. ISO 216 是国际标准化组织所定义的纸张尺寸国际标准，该标准定义了 A,B 系列的纸张尺寸。设型号为 A0，A1，A2，A3，A4，A5，A6 的纸张的面积分别是 a₀,a₁,a₂,a₃,a₄,a₅,a₆，它们组成一个公比为 $\\frac{1}{2}$ 的等比数列，设型号为 B1，B2，B3，B4，B5，B6 的纸张的面积分别是 b₁,b₂,b₃,b₄,b₅,b₆，已知 bᵢ²=aᵢ₋₁aᵢ（i=1,2,3,4,5,6），则 a₄/b₅ 的值为",
    "subject": "数学",
    "tags": [
     "等比数列",
@@ -250,7 +250,7 @@
    ]
   },
   {
-   "analysis": "向量CA=向量CB-向量AB=向量CB-向量MB-向量MC；又向量CB=向量MB-向量MC，故向量CA=-2向量MC。于是向量CA·向量CB=-2向量MC·(向量MB-向量MC)=-2(-1/2-1)=3。",
+   "analysis": "向量CA=向量CB-向量AB=向量CB-向量MB-向量MC；又向量CB=向量MB-向量MC，故向量CA=-2向量MC。于是向量CA·向量CB=-2向量MC·(向量MB-向量MC)=-2(-$\\frac{1}{2}$-1)=3。",
    "answer": "D",
    "id": "mock-2022-chaoyang-math2-9",
    "no": 9,
@@ -264,7 +264,7 @@
    "province": "北京市朝阳区",
    "score": 4,
    "source": "2022年北京市朝阳区高三数学模拟卷（二模）第9题",
-   "stem": "9. 已知 M 为 △ABC 所在平面内的一点，|向量MB|=|向量MC|=1，且向量AB=向量MB+向量MC，向量MB·向量MC=-1/2，则向量CA·向量CB=",
+   "stem": "9. 已知 M 为 △ABC 所在平面内的一点，|向量MB|=|向量MC|=1，且向量AB=向量MB+向量MC，向量MB·向量MC=-$\\frac{1}{2}$，则向量CA·向量CB=",
    "subject": "数学",
    "tags": [
     "平面向量",
@@ -278,7 +278,7 @@
    ]
   },
   {
-   "analysis": "前 10h 后剩余 81%，即 e^(-10k)=0.81；15h 后剩余比例为 e^(-15k)=0.81^(3/2)=0.729，即 72.9%。",
+   "analysis": "前 10h 后剩余 81%，即 e^{-10k}=0.81；15h 后剩余比例为 e^{-15k}=0.81^{\\frac{3}{2}}=0.729，即 72.9%。",
    "answer": "D",
    "id": "mock-2022-chaoyang-math2-10",
    "no": 10,
@@ -292,7 +292,7 @@
    "province": "北京市朝阳区",
    "score": 4,
    "source": "2022年北京市朝阳区高三数学模拟卷（二模）第10题",
-   "stem": "10. 某工厂产生的废气经过滤后排放，过滤过程中废气的污染物含量 P（单位：mg/L）与时间 t（单位：h）间的关系为 P=P₀e^(-kt)，其中 P₀，k 是正的常数。如果在前 10h 污染物减少 19%，那么再过 5h 后污染物还剩余",
+   "stem": "10. 某工厂产生的废气经过滤后排放，过滤过程中废气的污染物含量 P（单位：mg/L）与时间 t（单位：h）间的关系为 P=P₀e^{-kt}，其中 P₀，k 是正的常数。如果在前 10h 污染物减少 19%，那么再过 5h 后污染物还剩余",
    "subject": "数学",
    "tags": [
     "指数函数",
@@ -330,7 +330,7 @@
    ]
   },
   {
-   "analysis": "通项 C(5,k)x^(5-k)(√x)^k=C(5,k)x^(5-k/2)，令 5-k/2=3 得 k=4，系数 C(5,4)=5。",
+   "analysis": "通项 C(5,k)x^{5-k}(√x)^k=C(5,k)x^{5-\\frac{k}{2}}，令 5-k/2=3 得 k=4，系数 C(5,4)=5。",
    "answer": "5",
    "id": "mock-2022-chaoyang-math2-12",
    "no": 12,
@@ -408,7 +408,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><text x=\"180.0\" y=\"42.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">1</text><text x=\"154.0\" y=\"78.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">1</text><text x=\"206.0\" y=\"78.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">1</text><text x=\"128.0\" y=\"114.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">1</text><text x=\"180.0\" y=\"114.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">2</text><text x=\"232.0\" y=\"114.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">1</text><text x=\"102.0\" y=\"150.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">1</text><text x=\"154.0\" y=\"150.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">3</text><text x=\"206.0\" y=\"150.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">3</text><text x=\"258.0\" y=\"150.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">1</text><text x=\"76.0\" y=\"186.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">1</text><text x=\"128.0\" y=\"186.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">4</text><text x=\"180.0\" y=\"186.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">6</text><text x=\"232.0\" y=\"186.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">4</text><text x=\"284.0\" y=\"186.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">1</text><text x=\"50.0\" y=\"222.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">1</text><text x=\"102.0\" y=\"222.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">5</text><text x=\"154.0\" y=\"222.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">10</text><text x=\"206.0\" y=\"222.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">10</text><text x=\"258.0\" y=\"222.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">5</text><text x=\"310.0\" y=\"222.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">1</text><text x=\"180.0\" y=\"250.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">⋯</text></svg>"
   },
   {
-   "analysis": "以 A₁ 为原点、三棱为坐标轴，设 E,F,G 坐标参数为 e,f,g。①平面方程 x/e+y/f+z/g=1，中点时距离为 1/√(4+4+4)=√3/6；②平行截面可为六边形；③三边平方两两之差显示三内角均为锐角，不可能为直角；④由点到平面距离公式 1/A₁H²=1/e²+1/f²+1/g²。",
+   "analysis": "以 A₁ 为原点、三棱为坐标轴，设 E,F,G 坐标参数为 e,f,g。①平面方程 x/e+y/f+z/g=1，中点时距离为 1/√(4+4+4)=$\\frac{\\sqrt{3}}{6}$；②平行截面可为六边形；③三边平方两两之差显示三内角均为锐角，不可能为直角；④由点到平面距离公式 1/A₁H²=1/e²+1/f²+1/g²。",
    "answer": "①④",
    "id": "mock-2022-chaoyang-math2-15",
    "no": 15,
@@ -417,7 +417,7 @@
    "province": "北京市朝阳区",
    "score": 5,
    "source": "2022年北京市朝阳区高三数学模拟卷（二模）第15题",
-   "stem": "15. 如图，在正方体 ABCD-A₁B₁C₁D₁ 中，E,F,G 分别为棱 A₁A,A₁B₁,A₁D₁ 上的点（与正方体顶点不重合），过 A₁ 作 A₁H⊥平面 EFG，垂足为 H。设正方体 ABCD-A₁B₁C₁D₁ 的棱长为 1，给出以下四个结论：①若 E,F,G 分别是 A₁A,A₁B₁,A₁D₁ 的中点，则 A₁H=√3/6；②若 E,F,G 分别是 A₁A,A₁B₁,A₁D₁ 的中点，则用平行于平面 EFG 的平面去截正方体 ABCD-A₁B₁C₁D₁，得到的截面图形一定是等边三角形；③△EFG 可能为直角三角形；④1/A₁E²+1/A₁F²+1/A₁G²=1/A₁H²。其中所有正确结论的序号是___________。",
+   "stem": "15. 如图，在正方体 ABCD-A₁B₁C₁D₁ 中，E,F,G 分别为棱 A₁A,A₁B₁,A₁D₁ 上的点（与正方体顶点不重合），过 A₁ 作 A₁H⊥平面 EFG，垂足为 H。设正方体 ABCD-A₁B₁C₁D₁ 的棱长为 1，给出以下四个结论：①若 E,F,G 分别是 A₁A,A₁B₁,A₁D₁ 的中点，则 A₁H=$\\frac{\\sqrt{3}}{6}$；②若 E,F,G 分别是 A₁A,A₁B₁,A₁D₁ 的中点，则用平行于平面 EFG 的平面去截正方体 ABCD-A₁B₁C₁D₁，得到的截面图形一定是等边三角形；③△EFG 可能为直角三角形；④1/A₁E²+1/A₁F²+1/A₁G²=1/A₁H²。其中所有正确结论的序号是___________。",
    "subject": "数学",
    "tags": [
     "立体几何",
@@ -440,7 +440,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"293.8\" y1=\"187.9\" x2=\"137.9\" y2=\"187.9\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"137.9\" y1=\"187.9\" x2=\"66.2\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"137.9\" y1=\"187.9\" x2=\"137.9\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"66.2\" y1=\"230.0\" x2=\"222.1\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"222.1\" y1=\"230.0\" x2=\"293.8\" y2=\"187.9\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"66.2\" y1=\"74.1\" x2=\"222.1\" y2=\"74.1\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"222.1\" y1=\"74.1\" x2=\"293.8\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"293.8\" y1=\"32.0\" x2=\"137.9\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"137.9\" y1=\"32.0\" x2=\"66.2\" y2=\"74.1\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"66.2\" y1=\"230.0\" x2=\"66.2\" y2=\"74.1\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"222.1\" y1=\"230.0\" x2=\"222.1\" y2=\"74.1\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"293.8\" y1=\"187.9\" x2=\"293.8\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"66.2\" y1=\"152.0\" x2=\"144.1\" y2=\"74.1\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"144.1\" y1=\"74.1\" x2=\"102.0\" y2=\"53.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"102.0\" y1=\"53.0\" x2=\"66.2\" y2=\"152.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"66.2\" y1=\"74.1\" x2=\"104.1\" y2=\"93.1\" stroke=\"#000\" stroke-width=\"1.2\" stroke-linecap=\"round\"/><text x=\"58.1\" y=\"244.2\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">A</text><text x=\"228.8\" y=\"245.1\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">B</text><text x=\"305.4\" y=\"197.7\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">C</text><text x=\"134.9\" y=\"204.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">D</text><text x=\"51.2\" y=\"68.1\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">A₁</text><text x=\"233.0\" y=\"71.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">B₁</text><text x=\"304.9\" y=\"29.1\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">C₁</text><text x=\"135.4\" y=\"23.2\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">D₁</text><text x=\"52.2\" y=\"156.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">E</text><text x=\"150.1\" y=\"61.1\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">F</text><text x=\"96.0\" y=\"39.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">G</text><text x=\"117.1\" y=\"105.1\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">H</text></svg>"
   },
   {
-   "analysis": "f(x)=(√3/2)sin2ωx+(1/2)cos2ωx+m+1/2=sin(2ωx+π/6)+m+1/2。选①②：周期 π 得 ω=1，f(0)=1+m=1/2 得 m=-1/2，f(x)=sin(2x+π/6)，最小值 -1；零点 x=kπ/2-π/12，正零点依次为 5π/12,11π/12，故 5π/12≤t<11π/12。选①③：ω=1，最大值 m+3/2=3/2 得 m=0，f(x)=sin(2x+π/6)+1/2，最小值 -1/2；正零点依次为 π/2,5π/6，故 π/2≤t<5π/6。",
+   "analysis": "f(x)=($\\frac{\\sqrt{3}}{2}$)sin2ωx+($\\frac{1}{2}$)cos2ωx+m+$\\frac{1}{2}$=sin(2ωx+π/6)+m+$\\frac{1}{2}$。选①②：周期 π 得 ω=1，f(0)=1+m=$\\frac{1}{2}$ 得 m=-$\\frac{1}{2}$，f(x)=sin(2x+π/6)，最小值 -1；零点 x=kπ/2-π/12，正零点依次为 5π/12,11π/12，故 5π/12≤t<11π/12。选①③：ω=1，最大值 m+$\\frac{3}{2}$=$\\frac{3}{2}$ 得 m=0，f(x)=sin(2x+π/6)+$\\frac{1}{2}$，最小值 -$\\frac{1}{2}$；正零点依次为 π/2,5π/6，故 π/2≤t<5π/6。",
    "answer": "选①②：f(x)=sin(2x+π/6)，最小值 -1，t∈[5π/12,11π/12)；选①③：f(x)=sin(2x+π/6)+1/2，最小值 -1/2，t∈[π/2,5π/6)（两种选法均可，见解析）",
    "id": "mock-2022-chaoyang-math2-16",
    "no": 16,
@@ -449,7 +449,7 @@
    "province": "北京市朝阳区",
    "score": 13,
    "source": "2022年北京市朝阳区高三数学模拟卷（二模）第16题",
-   "stem": "16. 已知函数 f(x)=cos²(ωx)+√3 sin(ωx)cos(ωx)+m（ω>0,m∈R）。再从条件①、条件②、条件③这三个条件中选择能确定函数 f(x) 的解析式的两个作为已知。（Ⅰ）求 f(x) 的解析式及最小值；（Ⅱ）若函数 f(x) 在区间 [0,t]（t>0）上有且仅有 1 个零点，求 t 的取值范围。条件①：函数 f(x) 的最小正周期为 π；条件②：函数 f(x) 的图象经过点 (0,1/2)；条件③：函数 f(x) 的最大值为 3/2。注：如果选择的条件不符合要求，得 0 分；如果选择多组符合要求的条件分别解答，按第一组解答计分。",
+   "stem": "16. 已知函数 f(x)=cos²(ωx)+√3 sin(ωx)cos(ωx)+m（ω>0,m∈R）。再从条件①、条件②、条件③这三个条件中选择能确定函数 f(x) 的解析式的两个作为已知。（Ⅰ）求 f(x) 的解析式及最小值；（Ⅱ）若函数 f(x) 在区间 [0,t]（t>0）上有且仅有 1 个零点，求 t 的取值范围。条件①：函数 f(x) 的最小正周期为 π；条件②：函数 f(x) 的图象经过点 (0,$\\frac{1}{2}$)；条件③：函数 f(x) 的最大值为 $\\frac{3}{2}$。注：如果选择的条件不符合要求，得 0 分；如果选择多组符合要求的条件分别解答，按第一组解答计分。",
    "subject": "数学",
    "tags": [
     "函数零点",
@@ -481,7 +481,7 @@
    ]
   },
   {
-   "analysis": "（Ⅰ）连接 A₁D 交 AD₁ 于 O，连接 OE,EF,B₁C。A₁B₁CD 为平行四边形得 A₁D∥B₁C；E,F 为中点得 FE∥B₁C 且 FE=B₁C/2=A₁O，故 A₁OEF 为平行四边形，A₁F∥OE，OE 在平面 AED₁ 内、A₁F 不在该平面内，故 A₁F∥平面 AED₁。（Ⅱ）建系 D-xyz：D(0,0,0),A(2,0,0),D₁(0,0,4),E(0,2,2),H(2,2,1),N(0,1,0)。向量AD₁=(-2,0,4)，向量D₁E=(0,2,-2)。设平面 AED₁ 的法向量 n=(x,y,z)，由 n·向量AD₁=0、n·向量D₁E=0 得 -2x+4z=0、2y-2z=0，取 z=1 得 n=(2,1,1)。向量NH=(2,1,1)=n，故 NH⊥平面 AED₁。向量NA=(2,-1,0)，sinθ=|向量NA·n|/(|向量NA||n|)=3/√30=√30/10。",
+   "analysis": "（Ⅰ）连接 A₁D 交 AD₁ 于 O，连接 OE,EF,B₁C。A₁B₁CD 为平行四边形得 A₁D∥B₁C；E,F 为中点得 FE∥B₁C 且 FE=B₁C/2=A₁O，故 A₁OEF 为平行四边形，A₁F∥OE，OE 在平面 AED₁ 内、A₁F 不在该平面内，故 A₁F∥平面 AED₁。（Ⅱ）建系 D-xyz：D(0,0,0),A(2,0,0),D₁(0,0,4),E(0,2,2),H(2,2,1),N(0,1,0)。向量AD₁=(-2,0,4)，向量D₁E=(0,2,-2)。设平面 AED₁ 的法向量 n=(x,y,z)，由 n·向量AD₁=0、n·向量D₁E=0 得 -2x+4z=0、2y-2z=0，取 z=1 得 n=(2,1,1)。向量NH=(2,1,1)=n，故 NH⊥平面 AED₁。向量NA=(2,-1,0)，sinθ=|向量NA·n|/(|向量NA||n|)=3/√30=$\\frac{\\sqrt{30}}{10}$。",
    "answer": "（Ⅰ）（Ⅱ）证明见解析；直线 AN 与平面 AED₁ 所成角的正弦值为 √30/10",
    "id": "mock-2022-chaoyang-math2-17",
    "no": 17,
@@ -490,7 +490,7 @@
    "province": "北京市朝阳区",
    "score": 14,
    "source": "2022年北京市朝阳区高三数学模拟卷（二模）第17题",
-   "stem": "17. 如图，在长方体 ABCD-A₁B₁C₁D₁ 中，底面 ABCD 是边长为 2 的正方形，DD₁=4，E,F 分别是 CC₁,B₁C₁ 的中点。（Ⅰ）求证：A₁F∥平面 AED₁；（Ⅱ）设 H 在棱 BB₁ 上，且 BH=(1/4)BB₁，N 为 CD 的中点，求证：NH⊥平面 AED₁；并求直线 AN 与平面 AED₁ 所成角的正弦值。",
+   "stem": "17. 如图，在长方体 ABCD-A₁B₁C₁D₁ 中，底面 ABCD 是边长为 2 的正方形，DD₁=4，E,F 分别是 CC₁,B₁C₁ 的中点。（Ⅰ）求证：A₁F∥平面 AED₁；（Ⅱ）设 H 在棱 BB₁ 上，且 BH=($\\frac{1}{4}$)BB₁，N 为 CD 的中点，求证：NH⊥平面 AED₁；并求直线 AN 与平面 AED₁ 所成角的正弦值。",
    "subject": "数学",
    "tags": [
     "立体几何",
@@ -544,7 +544,7 @@
    ]
   },
   {
-   "analysis": "（Ⅰ）b=1，c/a=√2/2，a²=b²+c²，解得 a²=2，椭圆方程 x²/2+y²=1。（Ⅱ）设 A(x₁,y₁),B(x₂,y₂)。若 x₁=x₂ 则或 k₁=k₂ 或 k₁k₂=1/2，均不合题意，故 AB 斜率存在，设 AB：y=kx+m，代入椭圆得 (1+2k²)x²+4kmx+2m²-2=0，x₁+x₂=-4km/(1+2k²)，x₁x₂=(2m²-2)/(1+2k²)。由 k₁k₂=((y₁-1)/x₁)·((y₂-1)/x₂)=1 化简得 (m-1)(-m-3)=0，m=1 舍去，得 m=-3，故 AB 过定点 (0,-3)。",
+   "analysis": "（Ⅰ）b=1，c/a=$\\frac{\\sqrt{2}}{2}$，a²=b²+c²，解得 a²=2，椭圆方程 x²/2+y²=1。（Ⅱ）设 A(x₁,y₁),B(x₂,y₂)。若 x₁=x₂ 则或 k₁=k₂ 或 k₁k₂=$\\frac{1}{2}$，均不合题意，故 AB 斜率存在，设 AB：y=kx+m，代入椭圆得 (1+2k²)x²+4kmx+2m²-2=0，x₁+x₂=-4km/(1+2k²)，x₁x₂=$\\frac{2m²-2}{1+2k²}$。由 k₁k₂=((y₁-1)/x₁)·((y₂-1)/x₂)=1 化简得 (m-1)(-m-3)=0，m=1 舍去，得 m=-3，故 AB 过定点 (0,-3)。",
    "answer": "（Ⅰ）x²/2+y²=1；（Ⅱ）直线 AB 经过定点 (0,-3)，证明见解析",
    "id": "mock-2022-chaoyang-math2-19",
    "no": 19,
@@ -553,7 +553,7 @@
    "province": "北京市朝阳区",
    "score": 15,
    "source": "2022年北京市朝阳区高三数学模拟卷（二模）第19题",
-   "stem": "19. 已知椭圆 C：x²/a²+y²/b²=1（a>b>0）的一个顶点为 P(0,1)，离心率为 √2/2。（Ⅰ）求椭圆 C 的方程；（Ⅱ）过点 P 作斜率为 k₁ 的直线 l₁ 交椭圆 C 于另一点 A，过点 P 作斜率为 k₂（k₂≠k₁）的直线 l₂ 交椭圆 C 于另一点 B。若 k₁k₂=1，求证：直线 AB 经过定点。",
+   "stem": "19. 已知椭圆 C：x²/a²+y²/b²=1（a>b>0）的一个顶点为 P(0,1)，离心率为 $\\frac{\\sqrt{2}}{2}$。（Ⅰ）求椭圆 C 的方程；（Ⅱ）过点 P 作斜率为 k₁ 的直线 l₁ 交椭圆 C 于另一点 A，过点 P 作斜率为 k₂（k₂≠k₁）的直线 l₂ 交椭圆 C 于另一点 B。若 k₁k₂=1，求证：直线 AB 经过定点。",
    "subject": "数学",
    "tags": [
     "圆锥曲线",
@@ -578,7 +578,7 @@
    ]
   },
   {
-   "analysis": "（Ⅰ）f′(x)=x cosx，x∈(0,π/2) 时 f′>0 递增，x∈(π/2,π) 时 f′<0 递减。（Ⅱ）f 为偶函数，在 [-π,π] 上最大值 f(π/2)=π/2，故 (1/(2π))f(x) 最大值为 1/4；条件等价于 g 在 [0,1] 上最大值不小于 1/4。a≤0 时 g 最大值 g(0)=0 不合；0<a<1 时最大值 g(a)=a²≥1/4 得 1/2≤a<1；a≥1 时最大值 g(1)=2a-1≥1/4 恒成立。综上 a≥1/2。",
+   "analysis": "（Ⅰ）f′(x)=x cosx，x∈(0,π/2) 时 f′>0 递增，x∈(π/2,π) 时 f′<0 递减。（Ⅱ）f 为偶函数，在 [-π,π] 上最大值 f(π/2)=π/2，故 (1/(2π))f(x) 最大值为 $\\frac{1}{4}$；条件等价于 g 在 [0,1] 上最大值不小于 $\\frac{1}{4}$。a≤0 时 g 最大值 g(0)=0 不合；0<a<1 时最大值 g(a)=a²≥$\\frac{1}{4}$ 得 $\\frac{1}{2}$≤a<1；a≥1 时最大值 g(1)=2a-1≥$\\frac{1}{4}$ 恒成立。综上 a≥$\\frac{1}{2}$。",
    "answer": "（Ⅰ）递增区间 (0,π/2)，递减区间 (π/2,π)；（Ⅱ）a≥1/2",
    "id": "mock-2022-chaoyang-math2-20",
    "no": 20,
@@ -587,7 +587,7 @@
    "province": "北京市朝阳区",
    "score": 15,
    "source": "2022年北京市朝阳区高三数学模拟卷（二模）第20题",
-   "stem": "20. 已知函数 f(x)=x sinx+cosx。（Ⅰ）当 x∈(0,π) 时，求函数 f(x) 的单调区间；（Ⅱ）设函数 g(x)=-(1/2)x²+2ax，若对任意 x₁∈[-π,π]，存在 x₂∈[0,1]，使得 (1/(2π))f(x₁)≤g(x₂) 成立，求实数 a 的取值范围。",
+   "stem": "20. 已知函数 f(x)=x sinx+cosx。（Ⅰ）当 x∈(0,π) 时，求函数 f(x) 的单调区间；（Ⅱ）设函数 g(x)=-($\\frac{1}{2}$)x²+2ax，若对任意 x₁∈[-π,π]，存在 x₂∈[0,1]，使得 (1/(2π))f(x₁)≤g(x₂) 成立，求实数 a 的取值范围。",
    "subject": "数学",
    "tags": [
     "三角恒等变换",

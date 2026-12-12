@@ -44,7 +44,7 @@
    "year": 2026
   },
   {
-   "analysis": "电容器阶段加速度 a=v0/t=2m/s²,充电电流 I=CBL·a=2A,安培力 BIL=2N,F=ma+BIL=4N,A 错误;t=2s时电容器电压=BLv0=4V,电荷量 Q=CU=4C,B 错误;后一阶段电阻R与导体棒串联,电流方向相同,C 错误;前2s位移 x1=½at²=4m,后一阶段由动量定理 mv0=BLq、q=BLx2/R,得 x2=mv0R/(B²L²)=8m,总位移12m,D 正确。选 D。",
+   "analysis": "电容器阶段加速度 a=v0/t=2m/s²,充电电流 I=CBL·a=2A,安培力 BIL=2N,F=ma+BIL=4N,A 错误;t=2s时电容器电压=BLv0=4V,电荷量 Q=CU=4C,B 错误;后一阶段电阻R与导体棒串联,电流方向相同,C 错误;前2s位移 x1=$\\frac{1}{2}$at²=4m,后一阶段由动量定理 mv0=BLq、q=BLx2/R,得 x2=mv0R/(B²L²)=8m,总位移12m,D 正确。选 D。",
    "answer": "D",
    "checkpointTags": [
     "含电容器的单杆模型",

@@ -186,7 +186,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><rect x=\"25\" y=\"25\" width=\"150\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"41\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >A</text><circle cx=\"100\" cy=\"83\" r=\"26\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"100\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >图A</text><rect x=\"195\" y=\"25\" width=\"150\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"211\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >B</text><circle cx=\"270\" cy=\"83\" r=\"26\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"270\" y=\"119\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >图B</text><rect x=\"25\" y=\"140\" width=\"150\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"41\" y=\"160\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >C</text><circle cx=\"100\" cy=\"198\" r=\"26\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"100\" y=\"234\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >图C</text><rect x=\"195\" y=\"140\" width=\"150\" height=\"100\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"211\" y=\"160\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >D</text><circle cx=\"270\" cy=\"198\" r=\"26\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"270\" y=\"234\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >图D</text></svg>"
   },
   {
-   "analysis": "恰好全反射：sinθ=1/n，方格几何给出sinθ=5/6，故n=1.2。故选A。",
+   "analysis": "恰好全反射：sinθ=1/n，方格几何给出sinθ=$\\frac{5}{6}$，故n=1.2。故选A。",
    "answer": "A",
    "id": "2021-jiangsu-physics-q07",
    "no": 7,
@@ -200,7 +200,7 @@
    "province": "江苏",
    "score": 4,
    "source": "2021年江苏卷物理 第7题",
-   "stem": "半圆形透明砖平放在方格纸上，激光束垂直于直径面AC射入，从圆弧面ABC出射；沿AC方向缓慢平移该砖，在图示位置（出射点法线与入射光夹角的正弦由方格读得5/6）时出射光束恰好消失，该材料的折射率为（ ）",
+   "stem": "半圆形透明砖平放在方格纸上，激光束垂直于直径面AC射入，从圆弧面ABC出射；沿AC方向缓慢平移该砖，在图示位置（出射点法线与入射光夹角的正弦由方格读得$\\frac{5}{6}$）时出射光束恰好消失，该材料的折射率为（ ）",
    "subject": "物理",
    "tags": [
     "光的折射",
@@ -460,7 +460,7 @@
     "点电荷的场强公式 E=kQ/r²",
     "电容的定义式 C=Q/U 与比值定义法辨析",
     "平行板电容器的决定式 C=εrS/(4πkd)",
-    "加速电场与动能定理 qU=½mv²−½mv₀²",
+    "加速电场与动能定理 qU=¹⁄₂mv²−¹⁄₂mv₀²",
     "质谱仪的原理"
    ]
   }

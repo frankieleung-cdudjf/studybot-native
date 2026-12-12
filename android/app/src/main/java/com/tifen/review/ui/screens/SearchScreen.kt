@@ -479,15 +479,15 @@ private fun PaperPreviewTab(entry: PaperIndex, onBack: () -> Unit) {
                                 }
                                 if (q.figure.isNotBlank()) FigureSvgView(q.figure)
                                 if (q.figureNote.isNotBlank()) {
-                                    Text(q.figureNote, style = MaterialTheme.typography.bodySmall,
-                                        color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                    LatexText(q.figureNote, style = MaterialTheme.typography.bodySmall
+                                        .copy(color = MaterialTheme.colorScheme.onSurfaceVariant))
                                 }
                             } else {
                                 LatexText(q.stem, style = MaterialTheme.typography.bodyLarge)
                                 if (q.figure.isNotBlank()) FigureSvgView(q.figure)
                                 if (q.figureNote.isNotBlank()) {
-                                    Text(q.figureNote, style = MaterialTheme.typography.bodySmall,
-                                        color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                    LatexText(q.figureNote, style = MaterialTheme.typography.bodySmall
+                                        .copy(color = MaterialTheme.colorScheme.onSurfaceVariant))
                                 }
                                 q.options.forEach { opt ->
                                     LatexText(opt, style = MaterialTheme.typography.bodyMedium)
@@ -530,7 +530,7 @@ private fun PaperPreviewTab(entry: PaperIndex, onBack: () -> Unit) {
                         modifier = Modifier.padding(top = 8.dp))
                 }
                 if (entry.note.isNotBlank()) {
-                    Text(entry.note, style = MaterialTheme.typography.bodySmall,
+                    LatexText(entry.note, style = MaterialTheme.typography.bodySmall,
                         modifier = Modifier.padding(top = 8.dp))
                 }
                 if (entry.sourceUrl.startsWith("http")) {
@@ -588,7 +588,7 @@ private fun ExamListTab(onNavigate: (String) -> Unit) {
                 Column(Modifier.padding(12.dp)) {
                     Text("${p.year}年 ${p.province} ${p.subject}", style = MaterialTheme.typography.titleMedium)
                     Text("${p.count} 题 · ${p.duration} 分钟 · 满分 ${"%g".format(p.totalScore)} · 客观 ${p.objective} / 主观 ${p.subjective}", style = MaterialTheme.typography.bodySmall)
-                    if (p.answerNote.isNotBlank()) Text(p.answerNote, style = MaterialTheme.typography.bodySmall)
+                    if (p.answerNote.isNotBlank()) LatexText(p.answerNote, style = MaterialTheme.typography.bodySmall)
                     Spacer(Modifier.height(6.dp))
                     Button(onClick = { onNavigate("exam/${p.id}") }, modifier = Modifier.height(44.dp)) { Text("开始演练") }
                 }
@@ -685,8 +685,8 @@ fun ExamScreen(paperId: String) {
                                 FigureSvgView(q.figure)
                             }
                             if (q.figureNote.isNotBlank()) {
-                                Text(q.figureNote, style = MaterialTheme.typography.bodySmall,
-                                    color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                LatexText(q.figureNote, style = MaterialTheme.typography.bodySmall
+                                    .copy(color = MaterialTheme.colorScheme.onSurfaceVariant))
                             }
                             if (q.options.isNotEmpty()) {
                                 q.options.forEach { opt ->

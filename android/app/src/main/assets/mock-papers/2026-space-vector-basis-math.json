@@ -91,7 +91,7 @@
    "year": 2026
   },
   {
-   "analysis": "由平行六面体棱的平行关系：OB=OA+OC=a+b，故 OB′=OB+OO′=a+b+c；CA′=CO+OA+AA′=−b+a+c；AC′=AO+OC+CC′=−a+b+c；G 为侧面 BB′C′C 中心，OG=OB+(1/2)(BB′+BC)=(a+b)+(1/2)(c−a)=(1/2)a+b+(1/2)c。",
+   "analysis": "由平行六面体棱的平行关系：OB=OA+OC=a+b，故 OB′=OB+OO′=a+b+c；CA′=CO+OA+AA′=−b+a+c；AC′=AO+OC+CC′=−a+b+c；G 为侧面 BB′C′C 中心，OG=OB+($\\frac{1}{2}$)(BB′+BC)=(a+b)+($\\frac{1}{2}$)(c−a)=($\\frac{1}{2}$)a+b+($\\frac{1}{2}$)c。",
    "answer": "OB′=a+b+c；CA′=a−b+c；AC′=−a+b+c；OG=(1/2)a+b+(1/2)c",
    "checkpointTags": [
     "空间向量基本定理与基底",
@@ -119,7 +119,7 @@
    "year": 2026
   },
   {
-   "analysis": "M 为 BC 中点，OM=(1/2)(OB+OC)；MN=(1/2)ON 得 ON=(2/3)OM=(1/3)(OB+OC)。OP=OA+AP=OA+(3/4)(ON−OA)=(1/4)OA+(3/4)ON=(1/4)OA+(1/4)OB+(1/4)OC。",
+   "analysis": "M 为 BC 中点，OM=($\\frac{1}{2}$)(OB+OC)；MN=($\\frac{1}{2}$)ON 得 ON=($\\frac{2}{3}$)OM=($\\frac{1}{3}$)(OB+OC)。OP=OA+AP=OA+($\\frac{3}{4}$)(ON−OA)=($\\frac{1}{4}$)OA+($\\frac{3}{4}$)ON=($\\frac{1}{4}$)OA+($\\frac{1}{4}$)OB+($\\frac{1}{4}$)OC。",
    "answer": "OP=(1/4)(OA+OB+OC)",
    "checkpointTags": [
     "空间向量基本定理与基底",
@@ -133,7 +133,7 @@
    "province": "全国（专项练习）",
    "score": 10,
    "source": "空间向量基本定理课件（公开网页全文）例2",
-   "stem": "如图，M 是四面体 OABC 的棱 BC 的中点，点 N 在线段 OM 上且 MN=(1/2)ON，点 P 在线段 AN 上且 AP=(3/4)AN。用向量 OA、OB、OC 表示向量 OP。",
+   "stem": "如图，M 是四面体 OABC 的棱 BC 的中点，点 N 在线段 OM 上且 MN=($\\frac{1}{2}$)ON，点 P 在线段 AN 上且 AP=($\\frac{3}{4}$)AN。用向量 OA、OB、OC 表示向量 OP。",
    "subject": "数学",
    "tags": [
     "选择性必修第一册·第一章 空间向量与立体几何",
@@ -176,7 +176,7 @@
    "year": 2026
   },
   {
-   "analysis": "设 DA=a、DC=b、DD′=c，{a，b，c} 为单位正交基底。(1) EF=D′F−D′E=(1/2)a−(1/2)b，CA=DA−DC=a−b，故 EF=(1/2)CA，EF∥AC。(2) CE=CC′+C′E=−(1/2)b+c，AG=AD+DG=−a+(1/2)c。CE·AG=1/2，|CE|=|AG|=√5/2，故 cos∠(CE，AG)=(1/2)/(5/4)=2/5，CE 与 AG 所成角的余弦值为 2/5。",
+   "analysis": "设 DA=a、DC=b、DD′=c，{a，b，c} 为单位正交基底。(1) EF=D′F−D′E=($\\frac{1}{2}$)a−($\\frac{1}{2}$)b，CA=DA−DC=a−b，故 EF=($\\frac{1}{2}$)CA，EF∥AC。(2) CE=CC′+C′E=−($\\frac{1}{2}$)b+c，AG=AD+DG=−a+($\\frac{1}{2}$)c。CE·AG=$\\frac{1}{2}$，|CE|=|AG|=$\\frac{\\sqrt{5}}{2}$，故 cos∠(CE，AG)=($\\frac{1}{2}$)/($\\frac{5}{4}$)=$\\frac{2}{5}$，CE 与 AG 所成角的余弦值为 $\\frac{2}{5}$。",
    "answer": "(1) 证明见解析；(2) 2/5",
    "checkpointTags": [
     "用向量证明线线、线面、面面平行",
@@ -205,7 +205,7 @@
    "year": 2026
   },
   {
-   "analysis": "设 AB=a、AD=b、AP=c，{a，b，c} 构成基底。BM=BC+CM=b+(1/2)(c−a−b)=−(1/2)a+(1/2)b+(1/2)c。|BM|²=(1/4)(|a|²+|b|²+|c|²)−(1/2)a·b+(1/2)b·c−(1/2)a·c=(1/4)(1+1+4)−0+(1/2)(2·1·cos60°)−(1/2)(2·1·cos60°)=3/2，故 BM=√6/2。",
+   "analysis": "设 AB=a、AD=b、AP=c，{a，b，c} 构成基底。BM=BC+CM=b+($\\frac{1}{2}$)(c−a−b)=−($\\frac{1}{2}$)a+($\\frac{1}{2}$)b+($\\frac{1}{2}$)c。|BM|²=($\\frac{1}{4}$)(|a|²+|b|²+|c|²)−($\\frac{1}{2}$)a·b+($\\frac{1}{2}$)b·c−($\\frac{1}{2}$)a·c=($\\frac{1}{4}$)(1+1+4)−0+($\\frac{1}{2}$)(2·1·cos60°)−($\\frac{1}{2}$)(2·1·cos60°)=$\\frac{3}{2}$，故 BM=$\\frac{\\sqrt{6}}{2}$。",
    "answer": "√6/2",
    "checkpointTags": [
     "数量积求夹角与模",

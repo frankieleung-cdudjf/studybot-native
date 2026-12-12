@@ -569,9 +569,9 @@ struct QuestionPracticeView: View {
 struct FigureNoteView: View {
     var text: String
     var body: some View {
-        VStack(alignment: .leading, spacing: 4) {
-            Label(text, systemImage: "photo")
-                .font(.footnote).foregroundStyle(.secondary)
+        HStack(alignment: .top, spacing: 6) {
+            Image(systemName: "photo").foregroundStyle(.secondary)
+            RichMathText(text, fontSize: 13, color: .secondary)
         }
         .padding()
         .frame(maxWidth: .infinity, alignment: .leading)

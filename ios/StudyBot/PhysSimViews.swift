@@ -519,7 +519,7 @@ struct PhysGenericView: View {
                             let s = (t * 50 + Double(k) * 50).truncatingRemainder(dividingBy: 300)
                             ctx.fill(Path(ellipseIn: CGRect(x: x0 + CGFloat(s) * (x1 - x0) / 300 - 3, y: y0 - 3, width: 6, height: 6)), with: .color(.blue))
                         }
-                        ctx.draw(Text(sim == "series" ? "串联：电流处处相等" : sim == "parallel" ? "并联：各支路电压相等" : sim == "transformer" ? "变压器：U₁/U₂=n₁/n₂" : "交流电：u=Uₘ·sin(ωt)").font(.caption),
+                        ctx.draw(Text(LatexRenderer.renderMixed(sim == "series" ? "串联：电流处处相等" : sim == "parallel" ? "并联：各支路电压相等" : sim == "transformer" ? "变压器：U₁/U₂=n₁/n₂" : "交流电：u=Uₘ·sin(ωt)")).font(.caption),
                                  at: CGPoint(x: size.width / 2, y: 14))
                     case "pv", "adiabatic", "carnot", "ideal-gas", "thermo1":
                         // 气缸活塞：活塞随参数移动，气体分子运动
@@ -565,9 +565,9 @@ struct PhysGenericView: View {
 ForEach(readouts.indices, id: \.self) { rIdx in
 let item = readouts[rIdx]
 HStack {
-Text(item.0).font(.subheadline)
+RichMathText(item.0, fontSize: 15)
 Spacer()
-Text(item.1).font(.subheadline.monospacedDigit())
+RichMathText(item.1, fontSize: 15)
 }
 }
         }

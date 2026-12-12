@@ -842,7 +842,7 @@ private fun PhotoSolveResultContent(
                                 color = MaterialTheme.colorScheme.primary)
                             Spacer(Modifier.height(8.dp))
                             followUps.forEach { (q, a) ->
-                                Text(
+                                LatexText(
                                     "问：$q",
                                     style = MaterialTheme.typography.bodyMedium
                                         .copy(fontWeight = FontWeight.Bold))

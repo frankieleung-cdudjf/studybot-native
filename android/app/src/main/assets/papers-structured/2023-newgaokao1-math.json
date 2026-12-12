@@ -596,7 +596,7 @@
    "stem": "甲、乙两人投篮，每次由其中一人投篮，规则如下：若命中则此人继续投篮，若未命中则换为对方投篮。无论之前投篮情况如何，甲每次投篮的命中率均为 $0.6$，乙每次投篮的命中率均为 $0.8$。由抽签确定第 $1$ 次投篮的人选，第 $1$ 次投篮的人是甲、乙的概率各为 $0.5$。（1）求第 $2$ 次投篮的人是乙的概率；（2）求第 $i$ 次投篮的人是甲的概率；（3）已知：若随机变量 $X_i$ 服从两点分布，且 $P(X_i=1)=1-P(X_i=0)=q_i$，$i=1,2,\\cdots,n$，则 $E\\left(\\sum_{i=1}^nX_i\\right)=\\sum_{i=1}^nq_i$。记前 $n$ 次（即从第 $1$ 次到第 $n$ 次投篮）中甲投篮的次数为 $Y$，求 $E(Y)$。",
    "options": null,
    "answer": "（1）$0.6$；（2）$\\frac13+\\frac16\\left(\\frac25\\right)^{i-1}$；（3）$E(Y)=\\frac{n}{3}+\\frac{5}{18}\\left[1-\\left(\\frac25\\right)^n\\right]$。",
-   "analysis": "（1）$P=0.5\\times0.4+0.5\\times0.8=0.6$。（2）设 $p_i$ 为第 $i$ 次投篮的人是甲的概率，则 $p_{i+1}=0.6p_i+0.2(1-p_i)=0.2+0.4p_i$，$p_1=0.5$；$p_i-\\frac13=\\left(\\frac25\\right)^{i-1}\\left(p_1-\\frac13\\right)$，故 $p_i=\\frac13+\\frac16\\left(\\frac25\\right)^{i-1}$。（3）$E(Y)=\\sum_{i=1}^np_i=\\frac{n}{3}+\\frac16\\cdot\\frac{1-(2/5)^n}{1-2/5}=\\frac{n}{3}+\\frac{5}{18}\\left[1-\\left(\\frac25\\right)^n\\right]$。",
+   "analysis": "（1）$P=0.5\\times0.4+0.5\\times0.8=0.6$。（2）设 $p_i$ 为第 $i$ 次投篮的人是甲的概率，则 $p_{i+1}=0.6p_i+0.2(1-p_i)=0.2+0.4p_i$，$p_1=0.5$；$p_i-\\frac13=\\left(\\frac25\\right)^{i-1}\\left(p_1-\\frac13\\right)$，故 $p_i=\\frac13+\\frac16\\left(\\frac25\\right)^{i-1}$。（3）$E(Y)=\\sum_{i=1}^np_i=\\frac{n}{3}+\\frac16\\cdot\\frac{1-(\\frac{2}{5})^n}{1-\\frac{2}{5}}=\\frac{n}{3}+\\frac{5}{18}\\left[1-\\left(\\frac25\\right)^n\\right]$。",
    "tags": [
     "古典概型",
     "概率计算",
@@ -621,7 +621,7 @@
    "stem": "在直角坐标系 $xOy$ 中，点 $P$ 到 $x$ 轴的距离等于点 $P$ 到点 $\\left(0,\\frac12\\right)$ 的距离，记动点 $P$ 的轨迹为 $W$。（1）求 $W$ 的方程；（2）已知矩形 $ABCD$ 有三个顶点在 $W$ 上，证明：矩形 $ABCD$ 的周长大于 $3\\sqrt3$。",
    "options": null,
    "answer": "（1）$y=x^2+\\frac14$；（2）证明见解析。",
-   "analysis": "（1）设 $P(x,y)$，由 $|y|=\\sqrt{x^2+\\left(y-\\frac12\\right)^2}$ 得 $y=x^2+\\frac14$。（2）设在 $W$ 上的三个顶点中，$B$ 与另两点相邻，$B(b,b^2+\\frac14)$，$AB$ 斜率为 $m\\ne0$，则 $A$、$C$ 为直线 $AB$、$BC$ 与 $W$ 的另一交点，$A(m-b,(m-b)^2+\\frac14)$，$C\\left(-\\frac1m-b,\\left(-\\frac1m-b\\right)^2+\\frac14\\right)$；记 $u=2b$，则 $|AB|=|m-u|\\sqrt{1+m^2}$，$|BC|=\\frac{|1+um|}{m^2}\\sqrt{1+m^2}$，周长 $L=2\\sqrt{1+m^2}\\left(|m-u|+\\frac{|1+um|}{m^2}\\right)=\\frac{2\\sqrt{1+m^2}}{m^2}\\left(|m||m^2-v|+|1+v|\\right)$（$v=um$）；$|m||m^2-v|+|1+v|\\geqslant(1+m^2)\\min(1,|m|)$，故 $L\\geqslant\\frac{2(1+m^2)^{3/2}\\min(1,|m|)}{m^2}$；若 $|m|\\geqslant1$，$L\\geqslant\\frac{2(1+m^2)^{3/2}}{m^2}\\geqslant3\\sqrt3$（在 $m^2=2$ 处取最小值 $3\\sqrt3$，此时等号要求 $A=B$ 或 $C=B$，不可能）；若 $|m|<1$，$L\\geqslant\\frac{2(1+m^2)^{3/2}}{|m|}>4\\sqrt2>3\\sqrt3$。故矩形周长大于 $3\\sqrt3$。",
+   "analysis": "（1）设 $P(x,y)$，由 $|y|=\\sqrt{x^2+\\left(y-\\frac12\\right)^2}$ 得 $y=x^2+\\frac14$。（2）设在 $W$ 上的三个顶点中，$B$ 与另两点相邻，$B(b,b^2+\\frac14)$，$AB$ 斜率为 $m\\ne0$，则 $A$、$C$ 为直线 $AB$、$BC$ 与 $W$ 的另一交点，$A(m-b,(m-b)^2+\\frac14)$，$C\\left(-\\frac1m-b,\\left(-\\frac1m-b\\right)^2+\\frac14\\right)$；记 $u=2b$，则 $|AB|=|m-u|\\sqrt{1+m^2}$，$|BC|=\\frac{|1+um|}{m^2}\\sqrt{1+m^2}$，周长 $L=2\\sqrt{1+m^2}\\left(|m-u|+\\frac{|1+um|}{m^2}\\right)=\\frac{2\\sqrt{1+m^2}}{m^2}\\left(|m||m^2-v|+|1+v|\\right)$（$v=um$）；$|m||m^2-v|+|1+v|\\geqslant(1+m^2)\\min(1,|m|)$，故 $L\\geqslant\\frac{2(1+m^2)^{\\frac{3}{2}}\\min(1,|m|)}{m^2}$；若 $|m|\\geqslant1$，$L\\geqslant\\frac{2(1+m^2)^{\\frac{3}{2}}}{m^2}\\geqslant3\\sqrt3$（在 $m^2=2$ 处取最小值 $3\\sqrt3$，此时等号要求 $A=B$ 或 $C=B$，不可能）；若 $|m|<1$，$L\\geqslant\\frac{2(1+m^2)^{\\frac{3}{2}}}{|m|}>4\\sqrt2>3\\sqrt3$。故矩形周长大于 $3\\sqrt3$。",
    "tags": [
     "不等式证明",
     "圆锥曲线",

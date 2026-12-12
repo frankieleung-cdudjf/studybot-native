@@ -604,7 +604,7 @@
   },
   {
    "analysis": "（1）根据动能定理 $W-fx=\\dfrac12mv^2$，牵引力做功 $W=\\dfrac12mv^2+fx$。\n（2）加速过程：设起飞速度为 $v_m$，$v_m^2=2a_1d$；减速过程：$v_m^2=2a_2(L-d)$。联立解得 $d=\\dfrac{a_2L}{a_1+a_2}$。\n（3）建立模型：气流掠过机翼改变方向，对机翼产生升力。由动量定理 $F\\Delta t=\\Delta p$，$\\Delta p=m\\Delta v$，单位时间流过机翼的气流质量 $m=\\rho S\\Delta v\\cdot\\Delta t$（$S$ 为机翼有效面积），代入得 $F=\\rho S\\Delta v^2$；又 $\\Delta v\\propto u$，故 $F\\propto u^2$，即 $\\alpha=2$。",
-   "answer": "（1）W=½mv²+fx；（2）d=a₂L/(a₁+a₂)；（3）α=2",
+   "answer": "（1）W=$\\frac{1}{2}$mv²+fx；（2）d=a₂L/(a₁+a₂)；（3）α=2",
    "id": "2025-BJ-PHYS-19",
    "no": 19,
    "options": null,

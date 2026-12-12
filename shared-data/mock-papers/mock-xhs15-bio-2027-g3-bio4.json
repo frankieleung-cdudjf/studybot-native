@@ -141,8 +141,8 @@
     "ATP 的合成来源",
     "细胞呼吸与线粒体结构的联系"
    ],
-   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">膜间隙 H⁺ H⁺ H⁺ H⁺ H⁺</text><text x=\"12\" y=\"52\" font-size=\"14\">线粒体内膜 ①②③电子链 ④ATP合酶 ⑤H⁺转运</text><text x=\"12\" y=\"76\" font-size=\"14\">基质 NADH→NAD⁺，½O₂+2H⁺→H₂O</text><text x=\"12\" y=\"100\" font-size=\"14\">ADP+Pi→ATP（④）；H⁺经⑤回流产热</text></svg>",
-   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">膜间隙 H⁺ H⁺ H⁺ H⁺ H⁺</text><text x=\"12\" y=\"52\" font-size=\"14\">线粒体内膜 ①②③电子链 ④ATP合酶 ⑤H⁺转运</text><text x=\"12\" y=\"76\" font-size=\"14\">基质 NADH→NAD⁺，½O₂+2H⁺→H₂O</text><text x=\"12\" y=\"100\" font-size=\"14\">ADP+Pi→ATP（④）；H⁺经⑤回流产热</text></svg>"
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">膜间隙 H⁺ H⁺ H⁺ H⁺ H⁺</text><text x=\"12\" y=\"52\" font-size=\"14\">线粒体内膜 ①②③电子链 ④ATP合酶 ⑤H⁺转运</text><text x=\"12\" y=\"76\" font-size=\"14\">基质 NADH→NAD⁺，¹⁄₂O₂+2H⁺→H₂O</text><text x=\"12\" y=\"100\" font-size=\"14\">ADP+Pi→ATP（④）；H⁺经⑤回流产热</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">膜间隙 H⁺ H⁺ H⁺ H⁺ H⁺</text><text x=\"12\" y=\"52\" font-size=\"14\">线粒体内膜 ①②③电子链 ④ATP合酶 ⑤H⁺转运</text><text x=\"12\" y=\"76\" font-size=\"14\">基质 NADH→NAD⁺，¹⁄₂O₂+2H⁺→H₂O</text><text x=\"12\" y=\"100\" font-size=\"14\">ADP+Pi→ATP（④）；H⁺经⑤回流产热</text></svg>"
   },
   {
    "id": "mock-xhs15-bio-2027-g3-bio4-5",
@@ -186,11 +186,11 @@
    "options": [
     "A. 该稻瘟病抗性至少受2对等位基因控制，其遗传遵循自由组合定律",
     "B. 感病基因与抗病基因相比可能发生了碱基对的缺失",
-    "C. F₂抗病植株中，有1/5的植株自交所得后代全为抗病",
+    "C. F₂抗病植株中，有$\\frac{1}{5}$的植株自交所得后代全为抗病",
     "D. F₂抗病植株中任取两株杂交，可能与品系R和品系S的杂交实验结果相同"
    ],
    "answer": "C",
-   "analysis": "15∶1为两对基因自由组合，A正确；感病条带更小可能缺失碱基对，B正确；F₂抗病中只要一对基因显性纯合自交后代全抗病，占7/15而非1/5，C错误；如AAbb×aaBB结果与R×S相同，D正确。原答案C，复算一致。",
+   "analysis": "15∶1为两对基因自由组合，A正确；感病条带更小可能缺失碱基对，B正确；F₂抗病中只要一对基因显性纯合自交后代全抗病，占$\\frac{7}{15}$而非$\\frac{1}{5}$，C错误；如AAbb×aaBB结果与R×S相同，D正确。原答案C，复算一致。",
    "tags": [
     "自由组合",
     "15比1",
@@ -289,7 +289,7 @@
     "D. 基因突变可能对个体有害，故基因突变不利于生物进化"
    ],
    "answer": "B",
-   "analysis": "只呈现一种突变结果未体现不定向性，A错；T、t基因中嘌呤与嘧啶比例均为1/2，B对；肽链变短与终止密码子出现在145位不符，C错；基因突变为进化提供原材料，D错。原答案B，复算一致。",
+   "analysis": "只呈现一种突变结果未体现不定向性，A错；T、t基因中嘌呤与嘧啶比例均为$\\frac{1}{2}$，B对；肽链变短与终止密码子出现在145位不符，C错；基因突变为进化提供原材料，D错。原答案B，复算一致。",
    "tags": [
     "基因突变",
     "碱基替换",
@@ -485,11 +485,11 @@
    "options": [
     "A. 长翅和灰体均为显性性状",
     "B. 控制体色的基因位于常染色体上",
-    "C. F₂长翅雌果蝇中杂合子所占比例为5/6",
-    "D. F₂中长翅果蝇随机杂交，后代中出现黑体的概率为1/4"
+    "C. F₂长翅雌果蝇中杂合子所占比例为$\\frac{5}{6}$",
+    "D. F₂中长翅果蝇随机杂交，后代中出现黑体的概率为$\\frac{1}{4}$"
    ],
    "answer": "AC",
-   "analysis": "长翅∶短翅雌雄均为3∶1为常染色体显性；黑体仅雄性出现为伴X隐性，A正确、B错误；F₂长翅雌AA∶Aa=1∶2、XᴮXᴮ∶XᴮXᵇ=1∶1，纯合子1/6、杂合子5/6，C正确；长翅果蝇随机交配后代黑体概率3/16，D错误。原答案AC，复算一致。",
+   "analysis": "长翅∶短翅雌雄均为3∶1为常染色体显性；黑体仅雄性出现为伴X隐性，A正确、B错误；F₂长翅雌AA∶Aa=1∶2、XᴮXᴮ∶XᴮXᵇ=1∶1，纯合子$\\frac{1}{6}$、杂合子$\\frac{5}{6}$，C正确；长翅果蝇随机交配后代黑体概率$\\frac{3}{16}$，D错误。原答案AC，复算一致。",
    "tags": [
     "伴X隐性",
     "显隐性判断",

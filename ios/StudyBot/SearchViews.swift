@@ -878,7 +878,7 @@ struct StructuredPaperPreviewView: View {
                 if let note = paperFile.answerNote, !note.isEmpty {
                     HStack(alignment: .top, spacing: 8) {
                         Image(systemName: "info.circle.fill").foregroundStyle(.blue)
-                        Text(note).font(.footnote).foregroundStyle(.secondary)
+                        RichMathText(note, fontSize: 13, color: .secondary)
                     }
                     .padding(12)
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -941,14 +941,14 @@ struct StructuredPreviewQuestionRow: View {
                     FigureSVGView(svg: figure)
                         .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                 }
-                if let note = question.figureNote, !note.isEmpty { Text(note).font(.footnote).foregroundStyle(.secondary) }
+                if let note = question.figureNote, !note.isEmpty { RichMathText(note, fontSize: 13, color: .secondary) }
             } else {
                 RichMathText(question.stem, fontSize: 17)
                 if let figure = question.figure, !figure.isEmpty {
                     FigureSVGView(svg: figure)
                         .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                 }
-                if let note = question.figureNote, !note.isEmpty { Text(note).font(.footnote).foregroundStyle(.secondary) }
+                if let note = question.figureNote, !note.isEmpty { RichMathText(note, fontSize: 13, color: .secondary) }
                 ForEach(question.options ?? [], id: \.self) { opt in
                     RichMathText(opt, fontSize: 17)
                         .frame(maxWidth: .infinity, alignment: .leading)
@@ -984,7 +984,7 @@ struct NoPreviewGuideView: View {
                         .font(.subheadline).foregroundStyle(.secondary)
                 }
                 if let note = entry.note, !note.isEmpty {
-                    Text(note).font(.footnote).foregroundStyle(.secondary)
+                    RichMathText(note, fontSize: 13, color: .secondary)
                 }
                 if let url = sourceURL {
                     Link(destination: url) {
@@ -1161,8 +1161,7 @@ struct ExamView: View {
                             .padding(14)
                             .glassCard(cornerRadius: 24)
                         if hasElective, let note = electiveNote {
-                            Text(note)
-                                .font(.footnote).foregroundStyle(.secondary)
+                            RichMathText(note, fontSize: 13, color: .secondary)
                         }
                         Text("主观题请逐题对照答案自评：点“得分”或“不得分”。")
                             .font(.footnote).foregroundStyle(.secondary)
@@ -1283,7 +1282,7 @@ struct ExamQuestionRow: View {
                 FigureSVGView(svg: figure)
                     .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
             }
-            if let note = question.figureNote, !note.isEmpty { Text(note).font(.footnote).foregroundStyle(.secondary) }
+            if let note = question.figureNote, !note.isEmpty { RichMathText(note, fontSize: 13, color: .secondary) }
             if question.isChoice {
                 ForEach(question.options, id: \.self) { opt in
                     let letter = String(opt.prefix(1))

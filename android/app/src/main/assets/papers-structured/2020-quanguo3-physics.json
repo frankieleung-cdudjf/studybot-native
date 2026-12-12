@@ -40,7 +40,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><rect x=\"45.0\" y=\"105.0\" width=\"150.0\" height=\"52.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"60.0\" y1=\"105.0\" x2=\"60.0\" y2=\"157.0\" stroke=\"#000\" stroke-width=\"1.4\"/><line x1=\"80.0\" y1=\"105.0\" x2=\"80.0\" y2=\"157.0\" stroke=\"#000\" stroke-width=\"1.4\"/><line x1=\"100.0\" y1=\"105.0\" x2=\"100.0\" y2=\"157.0\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"120.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\" >线圈</text><circle cx=\"258.0\" cy=\"131.0\" r=\"34.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"258.0\" y=\"186.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\" >金属圆环</text><line x1=\"70.0\" y1=\"105.0\" x2=\"70.0\" y2=\"60.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"105.0\" y1=\"44.0\" x2=\"105.0\" y2=\"76.0\" stroke=\"#000\" stroke-width=\"2.6\"/><line x1=\"114.0\" y1=\"52.0\" x2=\"114.0\" y2=\"68.0\" stroke=\"#000\" stroke-width=\"5\"/><text x=\"109.0\" y=\"94.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\" >E</text><line x1=\"145.0\" y1=\"60.0\" x2=\"205.0\" y2=\"60.0\" stroke=\"#000\" stroke-width=\"1.8\"/><circle cx=\"205.0\" cy=\"60.0\" r=\"3.2\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"205.0\" y=\"45.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\" >M</text><circle cx=\"235.0\" cy=\"60.0\" r=\"3.2\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"235.0\" y=\"45.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\" >N</text><line x1=\"175.0\" y1=\"60.0\" x2=\"202.0\" y2=\"50.0\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"168.0\" y=\"42.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\" >S</text><line x1=\"235.0\" y1=\"60.0\" x2=\"235.0\" y2=\"105.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"235.0\" y1=\"105.0\" x2=\"195.0\" y2=\"105.0\" stroke=\"#000\" stroke-width=\"1.8\"/></svg>"
   },
   {
-   "analysis": "动量守恒：1×5+m乙×1=1×(−1)+m乙×2，得m乙=6 kg。损失机械能ΔE=½×1×5²+½×6×1²−½×1×1²−½×6×2²=3 J。故选A。",
+   "analysis": "动量守恒：1×5+m乙×1=1×(−1)+m乙×2，得m乙=6 kg。损失机械能ΔE=$\\frac{1}{2}$×1×5²+$\\frac{1}{2}$×6×1²−$\\frac{1}{2}$×1×1²−$\\frac{1}{2}$×6×2²=3 J。故选A。",
    "answer": "A",
    "id": "2020-quanguo3-physics-q02",
    "no": 2,
@@ -187,7 +187,7 @@
    ]
   },
   {
-   "analysis": "f=1/0.02=50 Hz；R₂电流有效值1 A，副线圈电压10 V，原线圈100 V，R₁电压120 V；R₃电流0.5 A；功率P=10×(1+0.5)=15.0 W。故选AD。",
+   "analysis": "f=$\\frac{1}{0}$.02=50 Hz；R₂电流有效值1 A，副线圈电压10 V，原线圈100 V，R₁电压120 V；R₃电流0.5 A；功率P=10×(1+0.5)=15.0 W。故选AD。",
    "answer": "AD",
    "id": "2020-quanguo3-physics-q07",
    "no": 7,
@@ -349,7 +349,7 @@
    "province": "全国III卷",
    "score": 20,
    "source": "2020年全国III卷物理",
-   "stem": "如图，相距L=11.5 m的两平台位于同一水平面内，二者之间用传送带相接。传送带向右匀速运动，速度大小v可设定。质量m=10 kg的载物箱（可视为质点）以初速度v₀=5.0 m/s自左侧平台滑上传送带。载物箱与传送带间动摩擦因数μ=0.10，g=10 m/s²。(1)若v=4.0 m/s，求载物箱通过传送带所需时间；(2)求载物箱到达右侧平台时所能达到的最大速度和最小速度；(3)若v=6.0 m/s，载物箱滑上传送带Δt=13/12 s后传送带速度突然变为零，求载物箱从左侧平台向右侧平台运动过程中传送带对它的冲量。",
+   "stem": "如图，相距L=11.5 m的两平台位于同一水平面内，二者之间用传送带相接。传送带向右匀速运动，速度大小v可设定。质量m=10 kg的载物箱（可视为质点）以初速度v₀=5.0 m/s自左侧平台滑上传送带。载物箱与传送带间动摩擦因数μ=0.10，g=10 m/s²。(1)若v=4.0 m/s，求载物箱通过传送带所需时间；(2)求载物箱到达右侧平台时所能达到的最大速度和最小速度；(3)若v=6.0 m/s，载物箱滑上传送带Δt=$\\frac{13}{12}$ s后传送带速度突然变为零，求载物箱从左侧平台向右侧平台运动过程中传送带对它的冲量。",
    "subject": "物理",
    "tags": [
     "质点",

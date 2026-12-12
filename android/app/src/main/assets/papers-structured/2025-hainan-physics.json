@@ -135,7 +135,7 @@
    ]
   },
   {
-   "analysis": "A：由图可知波长为 10 cm，错误；B、C：t=0 到 t=0.5 s 的过程中 Δt=nT+3T/4（n=0,1,2,…），已知 T>0.5 s，则 n 只能取 0，T=2/3 s，波速 v=λ/T=15 cm/s，错误；D：简谐横波沿 x 轴正方向传播，根据同侧法，t=0 时刻质点 M 向下振动，正确。选 D。",
+   "analysis": "A：由图可知波长为 10 cm，错误；B、C：t=0 到 t=0.5 s 的过程中 Δt=nT+3T/4（n=0,1,2,…），已知 T>0.5 s，则 n 只能取 0，T=$\\frac{2}{3}$ s，波速 v=λ/T=15 cm/s，错误；D：简谐横波沿 x 轴正方向传播，根据同侧法，t=0 时刻质点 M 向下振动，正确。选 D。",
    "answer": "D",
    "id": "2025-hainan-physics-q05",
    "no": 5,
@@ -286,7 +286,7 @@
    ]
   },
   {
-   "analysis": "A：输入电压最大值 U_m=220√2 V，有效值 U₁=U_m/√2=220 V，正确；B：理想变压器 U₁/U₂=n₁/n₂，I₁/I₂=n₂/n₁，U₂=10 V，I₂=4 A，可得 I₁=2/11 A，错误；C：原线圈输入电压不变、匝数比不变，副线圈两端电压不变，电压表读数不变，错误；D：滑动变阻器向上滑动，接入阻值减小，副线圈电压不变，由 I₂=U/R 可知电流增大，电流表读数增大，正确。选 AD。",
+   "analysis": "A：输入电压最大值 U_m=220√2 V，有效值 U₁=U_m/√2=220 V，正确；B：理想变压器 U₁/U₂=n₁/n₂，I₁/I₂=n₂/n₁，U₂=10 V，I₂=4 A，可得 I₁=$\\frac{2}{11}$ A，错误；C：原线圈输入电压不变、匝数比不变，副线圈两端电压不变，电压表读数不变，错误；D：滑动变阻器向上滑动，接入阻值减小，副线圈电压不变，由 I₂=U/R 可知电流增大，电流表读数增大，正确。选 AD。",
    "answer": "AD",
    "id": "2025-hainan-physics-q10",
    "no": 10,
@@ -321,13 +321,13 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><rect x=\"150.0\" y=\"60.0\" width=\"50.0\" height=\"130.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M150 75 a14 12 0 0 0 0 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M200 75 a14 12 0 0 1 0 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M150 99 a14 12 0 0 0 0 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M200 99 a14 12 0 0 1 0 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M150 123 a14 12 0 0 0 0 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M200 123 a14 12 0 0 1 0 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M150 147 a14 12 0 0 0 0 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M200 147 a14 12 0 0 1 0 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M150 171 a14 12 0 0 0 0 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M200 171 a14 12 0 0 1 0 24\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"55.0\" y1=\"75.0\" x2=\"150.0\" y2=\"75.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"55.0\" y1=\"175.0\" x2=\"150.0\" y2=\"175.0\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"52.0\" y=\"130.0\" font-size=\"10\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >220√2sin100πt</text><line x1=\"200.0\" y1=\"75.0\" x2=\"305.0\" y2=\"75.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"200.0\" y1=\"175.0\" x2=\"305.0\" y2=\"175.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"305.0\" y1=\"75.0\" x2=\"305.0\" y2=\"175.0\" stroke=\"#000\" stroke-width=\"1.8\"/><rect x=\"298.0\" y=\"103.0\" width=\"14.0\" height=\"44.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"327.0\" y=\"130.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >R滑</text><circle cx=\"255.0\" cy=\"75.0\" r=\"15.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"255.0\" y=\"80.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >A</text><circle cx=\"255.0\" cy=\"175.0\" r=\"15.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"255.0\" y=\"180.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >V</text><text x=\"180.0\" y=\"240.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >电压表10V 电流表4A</text></svg>"
   },
   {
-   "analysis": "A：匀加速的最大速度 v_m=at，正确；B：动能增加量 ΔE_k=½mv_m²=½ma²t²，上升高度 h=½at²，重力势能增加量 ΔE_p=mgh=½mgat²，机械能增加 ΔE=½m(g+a)at²，错误；C、D：由牛顿第二定律 F−mg=ma，得起重机对集装箱的作用力 F=m(g+a)，最大输出功率 P=Fv_m=m(g+a)at，C 正确、D 错误。选 AC。",
+   "analysis": "A：匀加速的最大速度 v_m=at，正确；B：动能增加量 ΔE_k=$\\frac{1}{2}$mv_m²=$\\frac{1}{2}$ma²t²，上升高度 h=$\\frac{1}{2}$at²，重力势能增加量 ΔE_p=mgh=$\\frac{1}{2}$mgat²，机械能增加 ΔE=$\\frac{1}{2}$m(g+a)at²，错误；C、D：由牛顿第二定律 F−mg=ma，得起重机对集装箱的作用力 F=m(g+a)，最大输出功率 P=Fv_m=m(g+a)at，C 正确、D 错误。选 AC。",
    "answer": "AC",
    "id": "2025-hainan-physics-q11",
    "no": 11,
    "options": [
     "A. 匀加速的最大速度为 at",
-    "B. 集装箱的机械能增加 ½mgat²",
+    "B. 集装箱的机械能增加 $\\frac{1}{2}$mgat²",
     "C. 起重机的最大输出功率为 m(g+a)at",
     "D. 起重机对集装箱的作用力为 ma"
    ],
@@ -357,7 +357,7 @@
    ]
   },
   {
-   "analysis": "A：初始时弹簧弹力等于 N 的重力，弹簧处于压缩状态，kx₁=mg，x₁=mg/k；释放 M 时弹簧弹力不突变，对 M 和 N 由牛顿第二定律 Eq+mg sin30°−mg+kx₁=2ma，解得释放时 M 的加速度为 a=g，错误；B：M、N 加速度为零时 M 速度最大，此时弹簧伸长量 x₂=mg/k；x₁=x₂，弹簧弹性势能不变，由动能定理 Eq(x₁+x₂)+mg sin30°(x₁+x₂)−mg(x₁+x₂)=½·2mv_m²，解得 v_m=√(2mg/k)，正确；C、D：以速度最大位置为原点、斜面向上为正方向，M、N 所受合外力与位移满足 F_合=kx−mg，M、N 做简谐运动，周期 T=2t；刚释放时加速度 a=g，由对称性，下滑最大距离时加速度大小也为 g，解得最大距离 x₃=4mg/k，C 错误；位移随时间 x=(x₃/2)cos(2πt′/T)=(2mg/k)cos(πt′/t)，下滑距离 mg/k 时 cos(πt′/t)=1/2，得 t′=t/3，D 正确。选 BD。",
+   "analysis": "A：初始时弹簧弹力等于 N 的重力，弹簧处于压缩状态，kx₁=mg，x₁=mg/k；释放 M 时弹簧弹力不突变，对 M 和 N 由牛顿第二定律 Eq+mg sin30°−mg+kx₁=2ma，解得释放时 M 的加速度为 a=g，错误；B：M、N 加速度为零时 M 速度最大，此时弹簧伸长量 x₂=mg/k；x₁=x₂，弹簧弹性势能不变，由动能定理 Eq(x₁+x₂)+mg sin30°(x₁+x₂)−mg(x₁+x₂)=$\\frac{1}{2}$·2mv_m²，解得 v_m=√(2mg/k)，正确；C、D：以速度最大位置为原点、斜面向上为正方向，M、N 所受合外力与位移满足 F_合=kx−mg，M、N 做简谐运动，周期 T=2t；刚释放时加速度 a=g，由对称性，下滑最大距离时加速度大小也为 g，解得最大距离 x₃=4mg/k，C 错误；位移随时间 x=(x₃/2)cos(2πt′/T)=(2mg/k)cos(πt′/t)，下滑距离 mg/k 时 cos(πt′/t)=$\\frac{1}{2}$，得 t′=t/3，D 正确。选 BD。",
    "answer": "BD",
    "id": "2025-hainan-physics-q12",
    "no": 12,
@@ -393,14 +393,14 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><polygon points=\"55.0,215.0 305.0,70.7 305.0,215.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"35.0\" y1=\"215.0\" x2=\"330.0\" y2=\"215.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"41.0\" y1=\"215.0\" x2=\"34.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"57.0\" y1=\"215.0\" x2=\"50.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"73.0\" y1=\"215.0\" x2=\"66.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"89.0\" y1=\"215.0\" x2=\"82.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"105.0\" y1=\"215.0\" x2=\"98.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"121.0\" y1=\"215.0\" x2=\"114.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"137.0\" y1=\"215.0\" x2=\"130.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"153.0\" y1=\"215.0\" x2=\"146.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"169.0\" y1=\"215.0\" x2=\"162.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"185.0\" y1=\"215.0\" x2=\"178.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"201.0\" y1=\"215.0\" x2=\"194.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"217.0\" y1=\"215.0\" x2=\"210.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"233.0\" y1=\"215.0\" x2=\"226.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"249.0\" y1=\"215.0\" x2=\"242.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"265.0\" y1=\"215.0\" x2=\"258.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"281.0\" y1=\"215.0\" x2=\"274.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"297.0\" y1=\"215.0\" x2=\"290.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"313.0\" y1=\"215.0\" x2=\"306.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><polygon points=\"156.4,129.9 194.6,107.9 209.6,133.9 171.4,155.9\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"183.0\" y=\"136.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">m</text><text x=\"107.0\" y=\"207.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">30°</text><path d=\"M 93.0 215.0 L 93.0 214.2 L 93.0 213.3 L 92.9 212.5 L 92.9 211.7 L 92.8 210.9 L 92.7 210.0 L 92.6 209.2 L 92.5 208.4 L 92.3 207.6 L 92.1 206.8 L 92.0 206.0 L 91.7 205.2 L 91.5 204.4 L 91.3 203.6 L 91.0 202.8 L 90.8 202.0 L 90.5 201.2 L 90.2 200.5 L 89.9 199.7 L 89.5 198.9 L 89.2 198.2 L 88.8 197.5 L 88.4 196.7 L 88.0 196.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"183.0\" y1=\"131.9\" x2=\"138.0\" y2=\"157.9\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"138.0\" y1=\"157.9\" x2=\"144.1\" y2=\"149.9\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"138.0\" y1=\"157.9\" x2=\"147.9\" y2=\"156.5\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180.0\" y=\"242.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\"></text><rect x=\"6\" y=\"4\" width=\"209\" height=\"20\" fill=\"#fff\" fill-opacity=\"0.85\"/><text x=\"10\" y=\"19\" font-size=\"13\" fill=\"#000\">E=3m，质量为m，电荷量为q</text></svg>"
   },
   {
-   "analysis": "B、C：两粒子在Ⅰ区域沿 x 轴方向做匀加速直线运动，在 yOz 平面做匀速圆周运动；沿 x 轴方向分速度均为 v_乙x=v_甲x=v₀cos30°=(√3/2)v₀；甲在 z 轴方向分速度 v_甲z=v₀/2，由 tan60°=v_乙z/v_乙x 得 v_乙z=(3/2)v₀；乙以最短时间到达 O₁(d,d,0)，则乙在Ⅰ区域运动时间为圆周运动周期的一半，半径 r₁=d/2；由 qB₁v_乙z=mv_乙z²/r₁ 得 B₁=3mv₀/(qd)，在Ⅰ区域运动时间 t₁=πr₁/v_乙z=πd/(3v₀)；沿 x 正方向 d=(v_乙x+v_x)/2·t₁，解得乙通过 O₁ 点时沿 x 轴方向速度分量 v_x=(6/π−√3/2)v₀，C 错误；乙进入Ⅱ区域后沿 z 轴负方向做匀速直线运动，在 xOy 平面做匀速圆周运动，恰好到达接收屏，半径 r₂=d，由 qB₂v_x=mv_x²/r₂ 得 B₂/B₁=2/π−√3/6，B 正确；A、D：两粒子在Ⅰ区域沿 x 轴方向速度分量相同，在Ⅰ区域运动时间相等，甲在Ⅰ区域也是运动半个周期，两粒子刚进入Ⅱ区域时 z 轴坐标均为零，沿 z 轴负方向做匀速直线运动、在 xOy 平面做匀速圆周运动的情况也相同，运动时间相等，能同时到达接收屏 P，A 错误；Ⅱ区域运动时间 t₂=(2πr₂/v_x)·(1/4)，Δz=(v_乙z−v_甲z)t₂=π²d/(12−π√3)，D 正确。选 BD。",
+   "analysis": "B、C：两粒子在Ⅰ区域沿 x 轴方向做匀加速直线运动，在 yOz 平面做匀速圆周运动；沿 x 轴方向分速度均为 v_乙x=v_甲x=v₀cos30°=($\\frac{\\sqrt{3}}{2}$)v₀；甲在 z 轴方向分速度 v_甲z=v₀/2，由 tan60°=v_乙z/v_乙x 得 v_乙z=($\\frac{3}{2}$)v₀；乙以最短时间到达 O₁(d,d,0)，则乙在Ⅰ区域运动时间为圆周运动周期的一半，半径 r₁=d/2；由 qB₁v_乙z=mv_乙z²/r₁ 得 B₁=3mv₀/(qd)，在Ⅰ区域运动时间 t₁=πr₁/v_乙z=πd/(3v₀)；沿 x 正方向 d=(v_乙x+v_x)/2·t₁，解得乙通过 O₁ 点时沿 x 轴方向速度分量 v_x=(6/π−$\\frac{\\sqrt{3}}{2}$)v₀，C 错误；乙进入Ⅱ区域后沿 z 轴负方向做匀速直线运动，在 xOy 平面做匀速圆周运动，恰好到达接收屏，半径 r₂=d，由 qB₂v_x=mv_x²/r₂ 得 B₂/B₁=2/π−$\\frac{\\sqrt{3}}{6}$，B 正确；A、D：两粒子在Ⅰ区域沿 x 轴方向速度分量相同，在Ⅰ区域运动时间相等，甲在Ⅰ区域也是运动半个周期，两粒子刚进入Ⅱ区域时 z 轴坐标均为零，沿 z 轴负方向做匀速直线运动、在 xOy 平面做匀速圆周运动的情况也相同，运动时间相等，能同时到达接收屏 P，A 错误；Ⅱ区域运动时间 t₂=(2πr₂/v_x)·($\\frac{1}{4}$)，Δz=(v_乙z−v_甲z)t₂=π²d/(12−π√3)，D 正确。选 BD。",
    "answer": "BD",
    "id": "2025-hainan-physics-q13",
    "no": 13,
    "options": [
     "A. 两粒子不能同时到达接收屏 P",
-    "B. 两个区域磁感应强度大小之比 B₂/B₁=2/π−√3/6",
-    "C. 乙粒子通过 O₁ 点时沿 x 轴方向速度分量 v_x=(6/π+√3/2)v₀",
+    "B. 两个区域磁感应强度大小之比 B₂/B₁=2/π−$\\frac{\\sqrt{3}}{6}$",
+    "C. 乙粒子通过 O₁ 点时沿 x 轴方向速度分量 v_x=(6/π+$\\frac{\\sqrt{3}}{2}$)v₀",
     "D. 甲乙粒子在接收屏 P 上位置的 z 坐标之差 Δz=π²d/(12−π√3)"
    ],
    "paperId": "2025-hainan-physics",
@@ -423,7 +423,7 @@
    "matchExcluded": true
   },
   {
-   "analysis": "（1）①单摆摆长 L=l+d/2=80.00 cm；②为减小计时误差，需小球经过最低点时开始计时；单摆周期 T=t/n=54/30 s=1.8 s；由 T=2π√(L/g) 得 g=4π²L/T²，代入数值得 g=9.88 m/s²；（2）（1）激光从 D 点入射到 O 点，在 AB 面下方光屏上恰好消失，是光在 AB 面发生全反射，选 C；（2）此时入射角等于临界角，∠DOE=C，sinC=DE/OD=DE/OB=5/8，由 sinC=1/n 得 n=1.6。",
+   "analysis": "（1）①单摆摆长 L=l+d/2=80.00 cm；②为减小计时误差，需小球经过最低点时开始计时；单摆周期 T=t/n=$\\frac{54}{30}$ s=1.8 s；由 T=2π√(L/g) 得 g=4π²L/T²，代入数值得 g=9.88 m/s²；（2）（1）激光从 D 点入射到 O 点，在 AB 面下方光屏上恰好消失，是光在 AB 面发生全反射，选 C；（2）此时入射角等于临界角，∠DOE=C，sinC=DE/OD=DE/OB=$\\frac{5}{8}$，由 sinC=1/n 得 n=1.6。",
    "answer": "（1）①80.00；②最低，1.8，9.88；（2）（1）C；（2）1.6",
    "id": "2025-hainan-physics-q14",
    "no": 14,
@@ -461,7 +461,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><rect x=\"130.0\" y=\"55.0\" width=\"110.0\" height=\"150.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"185.0\" y=\"240.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">平行玻璃砖</text><line x1=\"55.0\" y1=\"85.0\" x2=\"130.0\" y2=\"120.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"130.0\" y1=\"120.0\" x2=\"120.0\" y2=\"119.5\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"130.0\" y1=\"120.0\" x2=\"123.2\" y2=\"112.6\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"130.0\" y1=\"120.0\" x2=\"205.0\" y2=\"150.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"205.0\" y1=\"150.0\" x2=\"295.0\" y2=\"192.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"295.0\" y1=\"192.0\" x2=\"285.0\" y2=\"191.5\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"295.0\" y1=\"192.0\" x2=\"288.2\" y2=\"184.6\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"130.0\" y1=\"80.0\" x2=\"130.0\" y2=\"160.0\" stroke=\"#000\" stroke-width=\"1.1\" stroke-dasharray=\"5 4\"/><line x1=\"240.0\" y1=\"110.0\" x2=\"240.0\" y2=\"190.0\" stroke=\"#000\" stroke-width=\"1.1\" stroke-dasharray=\"5 4\"/><rect x=\"6\" y=\"4\" width=\"348\" height=\"20\" fill=\"#fff\" fill-opacity=\"0.85\"/><text x=\"10\" y=\"19\" font-size=\"13\" fill=\"#000\">d=20mm，l=79cm，t=54.00s，B=4.00cm</text></svg>"
   },
   {
-   "analysis": "（1）为了提高测量精度、方便调节电路，滑动变阻器选择最大阻值较小的 R₁；（2）在坐标纸上补完数据点并绘制 U−I 图像；（3）由闭合电路欧姆定律 U=E₁−I(R₀+r)，结合图线得 E₁=2.90 V，R₀+r=(2.50−1.00)/(0.38−0.08)Ω=5.00 Ω，解得 r=2.00 Ω；（4）将电压表和电源等效为新的电源，等效电源的电动势 E_测=E_真·R_V/(r_真+R₀+R_V)，故 E_测<E_真；图线斜率的绝对值为电压表与电源支路并联的等效电阻，按第（3）问，电源内阻测量值等于该值再减去串联的 R₀，故 r_测=(r_真+R₀)R_V/(r_真+R₀+R_V)−R₀。",
+   "analysis": "（1）为了提高测量精度、方便调节电路，滑动变阻器选择最大阻值较小的 R₁；（2）在坐标纸上补完数据点并绘制 U−I 图像；（3）由闭合电路欧姆定律 U=E₁−I(R₀+r)，结合图线得 E₁=2.90 V，R₀+r=$\\frac{2.50−1.00}{0.38−0.08}$Ω=5.00 Ω，解得 r=2.00 Ω；（4）将电压表和电源等效为新的电源，等效电源的电动势 E_测=E_真·R_V/(r_真+R₀+R_V)，故 E_测<E_真；图线斜率的绝对值为电压表与电源支路并联的等效电阻，按第（3）问，电源内阻测量值等于该值再减去串联的 R₀，故 r_测=(r_真+R₀)R_V/(r_真+R₀+R_V)−R₀。",
    "answer": "（1）R₁；（2）作图；（3）2.90，2.00；（4）小于，r_测=(r_真+R₀)R_V/(r_真+R₀+R_V)−R₀",
    "id": "2025-hainan-physics-q15",
    "no": 15,
@@ -521,7 +521,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"130.0\" y1=\"45.0\" x2=\"130.0\" y2=\"215.0\" stroke=\"#000\" stroke-width=\"2.2\"/><line x1=\"235.0\" y1=\"45.0\" x2=\"235.0\" y2=\"215.0\" stroke=\"#000\" stroke-width=\"2.2\"/><line x1=\"130.0\" y1=\"215.0\" x2=\"235.0\" y2=\"215.0\" stroke=\"#000\" stroke-width=\"2.2\"/><rect x=\"130.0\" y=\"95.0\" width=\"105.0\" height=\"20.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"248.0\" y=\"110.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#000\">活塞</text><text x=\"182.0\" y=\"170.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">气体</text><rect x=\"6\" y=\"4\" width=\"326\" height=\"20\" fill=\"#fff\" fill-opacity=\"0.85\"/><text x=\"10\" y=\"19\" font-size=\"13\" fill=\"#000\">S=0.01m，T₀=300，V₀=5，p₀=1</text></svg>"
   },
   {
-   "analysis": "（1）A 从开始到滑到圆弧最低点，由机械能守恒 m_A g(R−Rcos53°)=½m_A v₀²，解得 v₀=2 m/s；在最低点由牛顿第二定律 F_N−m_A g=m_A v₀²/R，解得 F_N=72 N，方向竖直向上；（2）AB 碰后成一整体，由动量守恒 m_A v₀=(m_A+m_B)v_共，解得 v_共=1.6 m/s；碰撞过程中损失的机械能 ΔE=½m_A v₀²−½(m_A+m_B)v_共²=1.6 J；（3）传送带速度 v 小于 v_共 时，AB 滑上传送带后先减速后匀速，设经时间 t₁ 后与传送带共速，v=v_共−at₁，AB 位移 x₁=(v+v_共)t₁/2，传送带位移 x₂=vt₁，Q=μ(m_A+m_B)g(x₁−x₂)，联立解得 v=0.6 m/s（另一解大于 v_共 舍去）；传送带速度 v 大于 v_共 时，AB 先加速后匀速，同理可得 v=2.6 m/s（另一解小于 v_共 舍去）。",
+   "analysis": "（1）A 从开始到滑到圆弧最低点，由机械能守恒 m_A g(R−Rcos53°)=$\\frac{1}{2}$m_A v₀²，解得 v₀=2 m/s；在最低点由牛顿第二定律 F_N−m_A g=m_A v₀²/R，解得 F_N=72 N，方向竖直向上；（2）AB 碰后成一整体，由动量守恒 m_A v₀=(m_A+m_B)v_共，解得 v_共=1.6 m/s；碰撞过程中损失的机械能 ΔE=$\\frac{1}{2}$m_A v₀²−$\\frac{1}{2}$(m_A+m_B)v_共²=1.6 J；（3）传送带速度 v 小于 v_共 时，AB 滑上传送带后先减速后匀速，设经时间 t₁ 后与传送带共速，v=v_共−at₁，AB 位移 x₁=(v+v_共)t₁/2，传送带位移 x₂=vt₁，Q=μ(m_A+m_B)g(x₁−x₂)，联立解得 v=0.6 m/s（另一解大于 v_共 舍去）；传送带速度 v 大于 v_共 时，AB 先加速后匀速，同理可得 v=2.6 m/s（另一解小于 v_共 舍去）。",
    "answer": "（1）72 N，方向竖直向上；（2）1.6 J；（3）0.6 m/s 或 2.6 m/s",
    "id": "2025-hainan-physics-q17",
    "no": 17,
@@ -553,7 +553,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"55.0\" y1=\"185.0\" x2=\"305.0\" y2=\"185.0\" stroke=\"#000\" stroke-width=\"2.4\"/><line x1=\"55.0\" y1=\"205.0\" x2=\"305.0\" y2=\"205.0\" stroke=\"#000\" stroke-width=\"1.4\"/><circle cx=\"55.0\" cy=\"195.0\" r=\"16.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><circle cx=\"305.0\" cy=\"195.0\" r=\"16.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><rect x=\"126.0\" y=\"149.0\" width=\"48.0\" height=\"34.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"210.0\" y1=\"168.0\" x2=\"262.0\" y2=\"168.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"262.0\" y1=\"168.0\" x2=\"252.8\" y2=\"171.8\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"262.0\" y1=\"168.0\" x2=\"252.8\" y2=\"164.2\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"238.0\" y=\"158.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">v</text><rect x=\"6\" y=\"4\" width=\"326\" height=\"20\" fill=\"#fff\" fill-opacity=\"0.85\"/><text x=\"10\" y=\"19\" font-size=\"13\" fill=\"#000\">R=0.5m，θ=53°，A=4kg，B=1kg</text></svg>"
   },
   {
-   "analysis": "（1）ab 棒静止在倾斜导轨上，由平衡条件 F_安=mg sin30°，F_安ab=BI_ab L，解得通过 ab 棒的电流 I_ab=mg/(2BL)；设 ab 棒下滑距离 x₀ 时速度为 v₀，cd 棒开始运动时回路电流为 I₁，此时对 cd 棒 F_安cd=μmg，F_安cd=BI₁L，I₁=BLv₀/(2R)，解得 v₀=mgR/(2B²L²)；cd 棒从解除锁定到开始运动过程中，cd 棒产生的焦耳热与 ab 棒产生的焦耳热相等，由能量守恒 mgx₀sin30°−½mv₀²=2Q_cd，联立解得 Q_cd=(1/4)mgx₀−m³g²R²/(16B⁴L⁴)；（2）ab 棒下滑产生的电动势与 cd 棒向左运动产生的电动势方向相反，电流达到稳定时两棒速度差恒定、加速度相等；两棒受安培力大小相等，对两棒有 mg sin30°−F_安=ma，F_安−μmg=ma，F_安=BIL，I=BLΔv/(2R)，联立解得 Δv=3mgR/(4B²L²)；（3）从开始到 t₁ 时刻，两棒整体所受合外力为零，系统动量守恒，设 t₁ 时刻 ab 棒速度为 v₁′，mΔv=mv₁′，解得 v₁′=Δv=3mgR/(4B²L²)；设某时刻 ab 棒速度为 v₁″、cd 棒速度为 v_cd，cd 棒加速度为零时 F_安cd2=μmg，F_安cd2=BI₂L，I₂=BL(v₁″−v_cd)/(2R)；从 t₁ 时刻到该时刻，对两棒分别用动量定理并相加得 2BLq=mv₁′−m(v₁″−v_cd)，又 q=ΔΦ/(2R)=BLΔs/(2R)，联立解得从 t₁ 到该时刻 ab、cd 的路程之差 Δs=m²gR²/(4B⁴L⁴)。",
+   "analysis": "（1）ab 棒静止在倾斜导轨上，由平衡条件 F_安=mg sin30°，F_安ab=BI_{ab} L，解得通过 ab 棒的电流 I_{ab}=mg/(2BL)；设 ab 棒下滑距离 x₀ 时速度为 v₀，cd 棒开始运动时回路电流为 I₁，此时对 cd 棒 F_安cd=μmg，F_安cd=BI₁L，I₁=BLv₀/(2R)，解得 v₀=mgR/(2B²L²)；cd 棒从解除锁定到开始运动过程中，cd 棒产生的焦耳热与 ab 棒产生的焦耳热相等，由能量守恒 mgx₀sin30°−$\\frac{1}{2}$mv₀²=2Q_{cd}，联立解得 Q_{cd}=($\\frac{1}{4}$)mgx₀−m³g²R²/(16B⁴L⁴)；（2）ab 棒下滑产生的电动势与 cd 棒向左运动产生的电动势方向相反，电流达到稳定时两棒速度差恒定、加速度相等；两棒受安培力大小相等，对两棒有 mg sin30°−F_安=ma，F_安−μmg=ma，F_安=BIL，I=BLΔv/(2R)，联立解得 Δv=3mgR/(4B²L²)；（3）从开始到 t₁ 时刻，两棒整体所受合外力为零，系统动量守恒，设 t₁ 时刻 ab 棒速度为 v₁′，mΔv=mv₁′，解得 v₁′=Δv=3mgR/(4B²L²)；设某时刻 ab 棒速度为 v₁″、cd 棒速度为 v_{cd}，cd 棒加速度为零时 F_安cd2=μmg，F_安cd2=BI₂L，I₂=BL$\\frac{v₁″−v_{cd}}{2R}$；从 t₁ 时刻到该时刻，对两棒分别用动量定理并相加得 2BLq=mv₁′−m(v₁″−v_{cd})，又 q=ΔΦ/(2R)=BLΔs/(2R)，联立解得从 t₁ 到该时刻 ab、cd 的路程之差 Δs=m²gR²/(4B⁴L⁴)。",
    "answer": "（1）mg/(2BL)，(1/4)mgx₀−m³g²R²/(16B⁴L⁴)；（2）3mgR/(4B²L²)；（3）m²gR²/(4B⁴L⁴)",
    "id": "2025-hainan-physics-q18",
    "no": 18,

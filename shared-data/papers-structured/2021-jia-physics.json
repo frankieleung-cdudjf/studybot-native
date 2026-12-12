@@ -10,7 +10,7 @@
  },
  "questions": [
   {
-   "analysis": "设 PQ 水平距离 L，L/cosθ=(1/2)gsinθ·t²，得 t²=4L/(gsin2θ)，θ=45° 时 t 最小，故先减小后增大。故选 D。",
+   "analysis": "设 PQ 水平距离 L，L/cosθ=($\\frac{1}{2}$)gsinθ·t²，得 t²=4L/(gsin2θ)，θ=45° 时 t 最小，故先减小后增大。故选 D。",
    "answer": "D",
    "id": "2021-jia-physics-q01",
    "no": 1,
@@ -313,7 +313,7 @@
    ]
   },
   {
-   "analysis": "（1）斜面上 a=gsinθ，v2²-v1²=2ad，ΔE=(1/2)m(v2²-v1²)=mgdsinθ。（2）水平段 -μmgs=-(1/2)mv1²；开始到过第 30 个：mg(L+29d)sinθ-ΔE总=(1/2)mv1²，得平均 ΔE′=[mg(L+29d)sinθ-μmgs]/30。（3）ΔE′＞ΔE 得 L＞d+μs/sinθ。",
+   "analysis": "（1）斜面上 a=gsinθ，v2²-v1²=2ad，ΔE=($\\frac{1}{2}$)m(v2²-v1²)=mgdsinθ。（2）水平段 -μmgs=-($\\frac{1}{2}$)mv1²；开始到过第 30 个：mg(L+29d)sinθ-ΔE总=($\\frac{1}{2}$)mv1²，得平均 ΔE′=[mg(L+29d)sinθ-μmgs]/30。（3）ΔE′＞ΔE 得 L＞d+μs/sinθ。",
    "answer": "（1）mgdsinθ（2）mg(L+29d)sinθ-μmgs 除以 30（3）L＞d+μs/sinθ",
    "id": "2021-jia-physics-q11",
    "no": 11,
@@ -340,7 +340,7 @@
    ]
   },
   {
-   "analysis": "（1）类平抛 x=v0t、y=qEt²/(2m)，tan30°=vy/v0，s=√(x²+y²)=√13 mv0²/(6qE)。（2）入磁场速度 v=2√3v0/3；临界半径 rmin=√3l/3、rmax=(√3+1)l，由 qvB=mv²/r 得 B 范围如答案。（3）几何关系 sinθ=√5/5、r3=(5l/4)/cos(30°+θ)，最近距离 dmin=r3sin30°+l-r3=(39-10√3)l/44。",
+   "analysis": "（1）类平抛 x=v0t、y=qEt²/(2m)，tan30°=vy/v0，s=√(x²+y²)=√13 mv0²/(6qE)。（2）入磁场速度 v=2√3v0/3；临界半径 rmin=√3l/3、rmax=(√3+1)l，由 qvB=mv²/r 得 B 范围如答案。（3）几何关系 sinθ=$\\frac{\\sqrt{5}}{5}$、r3=(5l/4)/cos(30°+θ)，最近距离 dmin=r3sin30°+l-r3=(39-10√3)l/44。",
    "answer": "（1）√13 mv0²/(6qE)（2）2mv0/((3+√3)ql)≤B≤2mv0/(ql)（3）(39-10√3)l/44",
    "id": "2021-jia-physics-q12",
    "no": 12,
@@ -398,7 +398,7 @@
    ]
   },
   {
-   "analysis": "（1）v=c/n=2×10⁸ m/s；垂直入射时间最短 d/v=5×10⁻¹⁰ s；入射角 90° 时折射角满足 sinθ=1/n，路程 d/cosθ，时间最长 3√5×10⁻¹⁰ s。（2）T=2Δt=1.2 s、λ=vT=24 cm；波峰由 A 传到 B 需 16/20=0.8 s；t1 时 y=cos(πx/12) cm，xB=16 cm 得 yB=-0.5 cm。",
+   "analysis": "（1）v=c/n=2×10⁸ m/s；垂直入射时间最短 d/v=5×10⁻¹⁰ s；入射角 90° 时折射角满足 sinθ=1/n，路程 d/cosθ，时间最长 3√5×10⁻¹⁰ s。（2）T=2Δt=1.2 s、λ=vT=24 cm；波峰由 A 传到 B 需 $\\frac{16}{20}$=0.8 s；t1 时 y=cos(πx/12) cm，xB=16 cm 得 yB=-0.5 cm。",
    "answer": "（1）2×10⁸；5×10⁻¹⁰；3√5×10⁻¹⁰（2）①0.8 s ②-0.5 cm",
    "id": "2021-jia-physics-q14",
    "no": 14,

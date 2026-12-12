@@ -38,7 +38,7 @@
    ]
   },
   {
-   "analysis": "开普勒第三定律T∝r^(3/2)，半径比4∶1，故周期比8∶1。",
+   "analysis": "开普勒第三定律T∝r^{\\frac{3}{2}}，半径比4∶1，故周期比8∶1。",
    "answer": "C",
    "id": "2018-quanguo3-physics-q02",
    "no": 2,
@@ -250,7 +250,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"90.0\" y1=\"75.0\" x2=\"285.0\" y2=\"75.0\" stroke=\"#000\" stroke-width=\"3.2\"/><line x1=\"90.0\" y1=\"185.0\" x2=\"285.0\" y2=\"185.0\" stroke=\"#000\" stroke-width=\"3.2\"/><text x=\"180\" y=\"248\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">平行板电场</text></svg>"
   },
   {
-   "analysis": "自由落体L−L₁=(1/2)gt²，代入得t=0.20 s。",
+   "analysis": "自由落体L−L₁=($\\frac{1}{2}$)gt²，代入得t=0.20 s。",
    "answer": "（2）√[2(L−L₁)/g]；（3）0.20；（4）多次测量取平均值（或初始时乙手指尽可能接近尺子）",
    "id": "2018-quanguo3-physics-q09",
    "no": 9,
@@ -298,7 +298,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"55.0\" y1=\"65.0\" x2=\"310.0\" y2=\"65.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"310.0\" y1=\"65.0\" x2=\"310.0\" y2=\"200.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"310.0\" y1=\"200.0\" x2=\"55.0\" y2=\"200.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"55.0\" y1=\"200.0\" x2=\"55.0\" y2=\"65.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"80.0\" y1=\"49.0\" x2=\"80.0\" y2=\"81.0\" stroke=\"#000\" stroke-width=\"2.6\"/><line x1=\"89.0\" y1=\"57.0\" x2=\"89.0\" y2=\"73.0\" stroke=\"#000\" stroke-width=\"5\"/><text x=\"84.0\" y=\"99.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\" >E</text><text x=\"140.0\" y=\"52.0\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\" >S₁</text><line x1=\"128.0\" y1=\"65.0\" x2=\"152.0\" y2=\"52.0\" stroke=\"#000\" stroke-width=\"2\"/><polyline points=\"185.0,200.0 189.7,191.0 199.0,209.0 208.3,191.0 217.7,209.0 227.0,191.0 236.3,209.0 241.0,200.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"213.0\" y=\"184.0\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\" >R（滑动变阻器）</text><line x1=\"255.0\" y1=\"65.0\" x2=\"255.0\" y2=\"200.0\" stroke=\"#000\" stroke-width=\"1.4\"/><polyline points=\"255.0,80.0 246.0,83.7 264.0,91.0 246.0,98.3 264.0,105.7 246.0,113.0 264.0,120.3 255.0,124.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"277.0\" y=\"107.0\" font-size=\"15\" text-anchor=\"start\" font-family=\"serif\" >R₀</text><polyline points=\"255.0,140.0 246.0,143.7 264.0,151.0 246.0,158.3 264.0,165.7 246.0,173.0 264.0,180.3 255.0,184.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"277.0\" y=\"167.0\" font-size=\"15\" text-anchor=\"start\" font-family=\"serif\" >Rx</text><circle cx=\"255.0\" cy=\"65.0\" r=\"3.2\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"255.0\" cy=\"132.0\" r=\"3.2\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"255.0\" cy=\"200.0\" r=\"3.2\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"160.0\" cy=\"132.0\" r=\"17.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"160.0\" y=\"138.0\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\" >V</text><line x1=\"177.0\" y1=\"132.0\" x2=\"225.0\" y2=\"132.0\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"232.0\" y=\"122.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\" >S₂</text><line x1=\"225.0\" y1=\"132.0\" x2=\"252.0\" y2=\"66.0\" stroke=\"#000\" stroke-width=\"1.6\"/><text x=\"262.0\" y=\"60.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\" >1</text><line x1=\"225.0\" y1=\"132.0\" x2=\"252.0\" y2=\"198.0\" stroke=\"#000\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><text x=\"262.0\" y=\"208.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\" >2</text><line x1=\"143.0\" y1=\"132.0\" x2=\"90.0\" y2=\"132.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"90.0\" y1=\"132.0\" x2=\"90.0\" y2=\"200.0\" stroke=\"#000\" stroke-width=\"1.8\"/></svg>"
   },
   {
-   "analysis": "甲半径l/2，由q₁U=(1/2)m₁v₁²、q₁v₁B=m₁v₁²/(l/2)得B=4U/(lv₁)；乙半径l/4，同理比荷比1∶4。",
+   "analysis": "甲半径l/2，由q₁U=($\\frac{1}{2}$)m₁v₁²、q₁v₁B=m₁v₁²/(l/2)得B=4U/(lv₁)；乙半径l/4，同理比荷比1∶4。",
    "answer": "（1）4U/(lv₁)；（2）1∶4",
    "id": "2018-quanguo3-physics-q11",
    "no": 11,
@@ -317,7 +317,7 @@
    "type": "解答",
    "year": 2018,
    "checkpointTags": [
-    "加速电场与动能定理 qU=½mv²−½mv₀²",
+    "加速电场与动能定理 qU=¹⁄₂mv²−¹⁄₂mv₀²",
     "定义式 B=F/(IL) 的适用条件",
     "匀速圆周运动的半径与周期",
     "圆心的确定"
@@ -334,7 +334,7 @@
    "province": "全国III卷",
    "score": 20,
    "source": "2018年全国III卷物理",
-   "stem": "如图，在竖直平面内，一半径为R的光滑圆弧轨道ABC和水平轨道PA在A点相切，BC为圆弧轨道的直径，O为圆心，OA和OB间夹角为α，sinα=3/5。一质量为m的小球沿水平轨道向右运动，经A点沿圆弧轨道通过C点，落至水平轨道；全过程除重力及轨道作用力外，还一直受一水平恒力作用，已知小球在C点所受合力方向指向圆心，且此时对轨道压力恰好为零。重力加速度为g。求：（1）水平恒力大小和小球到达C点速度大小；（2）小球到达A点时动量大小；（3）小球从C点落至水平轨道所用时间。",
+   "stem": "如图，在竖直平面内，一半径为R的光滑圆弧轨道ABC和水平轨道PA在A点相切，BC为圆弧轨道的直径，O为圆心，OA和OB间夹角为α，sinα=$\\frac{3}{5}$。一质量为m的小球沿水平轨道向右运动，经A点沿圆弧轨道通过C点，落至水平轨道；全过程除重力及轨道作用力外，还一直受一水平恒力作用，已知小球在C点所受合力方向指向圆心，且此时对轨道压力恰好为零。重力加速度为g。求：（1）水平恒力大小和小球到达C点速度大小；（2）小球到达A点时动量大小；（3）小球从C点落至水平轨道所用时间。",
    "subject": "物理",
    "tags": [
     "力的合成与分解",
@@ -386,7 +386,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"75.0\" y1=\"210.0\" x2=\"325.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"325.0\" y1=\"210.0\" x2=\"315.8\" y2=\"213.8\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"325.0\" y1=\"210.0\" x2=\"315.8\" y2=\"206.2\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"75.0\" y1=\"210.0\" x2=\"75.0\" y2=\"35.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"75.0\" y1=\"35.0\" x2=\"78.8\" y2=\"44.2\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"75.0\" y1=\"35.0\" x2=\"71.2\" y2=\"44.2\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"332.0\" y=\"215.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#000\">V</text><text x=\"62.0\" y=\"42.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">p</text><text x=\"62.0\" y=\"228.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">O</text><line x1=\"75.0\" y1=\"180.0\" x2=\"300.0\" y2=\"60.0\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"6\" y=\"4\" width=\"261\" height=\"20\" fill=\"#fff\" fill-opacity=\"0.85\"/><text x=\"10\" y=\"19\" font-size=\"13\" fill=\"#000\">l₁=18.0cm，l₂=12.0cm</text></svg>"
   },
   {
-   "analysis": "λ=0.16 m，(n+1/2)T=0.20 s且T>0.20 s得T=0.4 s、v=0.40 m/s；换介质频率不变λ=0.32 m。棱镜：入射角30°、折射角60°，n=sin60°/sin30°=√3。",
+   "analysis": "λ=0.16 m，(n+$\\frac{1}{2}$)T=0.20 s且T>0.20 s得T=0.4 s、v=0.40 m/s；换介质频率不变λ=0.32 m。棱镜：入射角30°、折射角60°，n=sin60°/sin30°=√3。",
    "answer": "ACE；√3",
    "id": "2018-quanguo3-physics-q14",
    "no": 14,

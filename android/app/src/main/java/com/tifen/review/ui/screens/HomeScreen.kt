@@ -107,6 +107,7 @@ import com.tifen.review.ui.EmptyHint
 import com.tifen.review.ui.GlassCircleButton
 import com.tifen.review.ui.GroupedCard
 import com.tifen.review.ui.GroupedRow
+import com.tifen.review.ui.Latex
 import com.tifen.review.ui.LatexText
 import com.tifen.review.ui.MathFormula
 import com.tifen.review.ui.SectionTitle
@@ -1074,7 +1075,7 @@ private fun ModuleDetailContent(m: CatalogModule) {
                         )
                     }
                     if (!p.note.isNullOrBlank()) {
-                        Text(p.note, style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 2.dp))
+                        LatexText(p.note, style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 2.dp))
                     }
                     AnimatedVisibility(
                         visible = isOpen,
@@ -1108,10 +1109,10 @@ private fun ModuleDetailContent(m: CatalogModule) {
         }
         if (m.keywords.isNotBlank()) {
             Spacer(Modifier.height(8.dp))
-            Text("关键词：${m.keywords}", style = MaterialTheme.typography.bodyMedium)
+            LatexText("关键词：${m.keywords}", style = MaterialTheme.typography.bodyMedium)
         }
         if (m.frequency.isNotBlank()) {
-            Text("考频：${m.frequency}", style = MaterialTheme.typography.bodyMedium)
+            LatexText("考频：${m.frequency}", style = MaterialTheme.typography.bodyMedium)
         }
         Spacer(Modifier.height(12.dp))
         LinearProgressIndicator(
@@ -1238,9 +1239,16 @@ private fun LessonSection(label: String, content: @Composable () -> Unit) {
 fun FigureSvgView(svg: String) {
     val height = remember(svg) { parseSvgHeight(svg) }
     val html = remember(svg) {
+        // 图示标注走公式规范：SVG <text> 内容经 renderMixed 归一
+        // （½→¹⁄₂、1/2→¹⁄₂、log_2→log₂、x^2→x²），单行标注不撑破图面
+        val normalizedSvg = Regex("(<text\\b[^>]*>)([^<]*)(</text>)").replace(svg) { m ->
+            val content = Latex.renderMixed(m.groupValues[2])
+                .replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+            m.groupValues[1] + content + m.groupValues[3]
+        }
         "<html><head><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\">" +
             "<style>html,body{margin:0;padding:0;background:#fff}svg{width:100%;height:auto;display:block}</style></head>" +
-            "<body>$svg</body></html>"
+            "<body>$normalizedSvg</body></html>"
     }
     AndroidView(
         factory = { ctx ->

@@ -44,7 +44,7 @@
    "year": 2026,
    "type": "解答",
    "score": 6,
-   "stem": "新型芳香聚酰胺树脂Ⅰ的合成路线：苯酚A—HCHO/NaOH→B（2-羟甲基苯酚）—H2O、Pd/SBA-15/80℃→C（2-羟基苯甲醛）—DMF/Br2→D（C7H3Br2O2）—CH3OH/一定条件→E（4-醛基-2-甲氧基苯酚）—HOOCCH2COOH→F（4-(2-羧基乙烯基)-2-甲氧基苯酚，苯环上—CH=CHCOOH）—ClCH2COOH/NaOH→G—H+→H[苯环上含—CH=CHCOOH、—OCH3、—OCH2COOH]—J（对苯二胺）/LiCl、NMP、Py、TPP→聚酰胺I。结合以上信息，用对甲基苯甲醛（CH3—C6H4—CHO，对位）和丙二酸为原料（无机试剂任选），设计合成聚酯 HO—[CO—CH=CH—C6H4—CH2—O]n—H（对位连接）的路线。",
+   "stem": "新型芳香聚酰胺树脂Ⅰ的合成路线：苯酚A—HCHO/NaOH→B（2-羟甲基苯酚）—H2O、Pd/SBA-$\\frac{15}{80}$℃→C（2-羟基苯甲醛）—DMF/Br2→D（C7H3Br2O2）—CH3OH/一定条件→E（4-醛基-2-甲氧基苯酚）—HOOCCH2COOH→F（4-(2-羧基乙烯基)-2-甲氧基苯酚，苯环上—CH=CHCOOH）—ClCH2COOH/NaOH→G—H+→H[苯环上含—CH=CHCOOH、—OCH3、—OCH2COOH]—J（对苯二胺）/LiCl、NMP、Py、TPP→聚酰胺I。结合以上信息，用对甲基苯甲醛（CH3—C6H4—CHO，对位）和丙二酸为原料（无机试剂任选），设计合成聚酯 HO—[CO—CH=CH—C6H4—CH2—O]n—H（对位连接）的路线。",
    "answer": "对甲基苯甲醛—Cl2/光照→对氯甲基苯甲醛（ClCH2—C6H4—CHO）—NaOH水溶液/△→对羟甲基苯甲醛（HOCH2—C6H4—CHO）—HOOCCH2COOH（仿路线E→F的缩合脱羧）→HOCH2—C6H4—CH=CHCOOH—一定条件（缩聚）→HO—[CO—CH=CH—C6H4—CH2—O]n—H。",
    "analysis": "目标聚酯单体为HOCH2—C6H4—CH=CHCOOH：甲基先自由基氯代再水解为羟甲基，醛基与丙二酸缩合（Knoevenagel型，仿E→F）得丙烯酸侧链，最后羟基与羧基缩聚。",
    "tags": [

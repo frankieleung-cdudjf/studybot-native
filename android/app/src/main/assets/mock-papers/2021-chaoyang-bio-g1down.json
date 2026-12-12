@@ -299,7 +299,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><text x=\"180\" y=\"22\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">噬菌体侵染细菌是研究 DNA 是遗传物质的经典实</text><rect x=\"25\" y=\"55\" width=\"78\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"64\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" >标记噬菌体</text><line x1=\"105\" y1=\"81.0\" x2=\"143\" y2=\"81.0\" stroke=\"#000\" stroke-width=\"1.5\" /><path d=\"M 143.0 81.0 L 136.0 84.0 L 136.0 78.0 Z\" fill=\"#000\"/><rect x=\"145\" y=\"55\" width=\"78\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"184\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" >侵染细菌</text><line x1=\"225\" y1=\"81.0\" x2=\"263\" y2=\"81.0\" stroke=\"#000\" stroke-width=\"1.5\" /><path d=\"M 263.0 81.0 L 256.0 84.0 L 256.0 78.0 Z\" fill=\"#000\"/><rect x=\"265\" y=\"55\" width=\"78\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"304\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" >搅拌</text><line x1=\"304.0\" y1=\"109\" x2=\"304.0\" y2=\"163\" stroke=\"#000\" stroke-width=\"1.5\" /><path d=\"M 304.0 163.0 L 301.0 156.0 L 307.0 156.0 Z\" fill=\"#000\"/><rect x=\"265\" y=\"165\" width=\"78\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"304\" y=\"195\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" >离心</text><line x1=\"263\" y1=\"191.0\" x2=\"225\" y2=\"191.0\" stroke=\"#000\" stroke-width=\"1.5\" /><path d=\"M 225.0 191.0 L 232.0 188.0 L 232.0 194.0 Z\" fill=\"#000\"/><rect x=\"145\" y=\"165\" width=\"78\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"184\" y=\"195\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" >检测放射性</text></svg>"
   },
   {
-   "analysis": "自制参考答案：不同 DNA 分子中 (A+T)/(G+C) 的值一般不同，体现 DNA 的特异性，C 错误；两链反向平行互补，D 正确。",
+   "analysis": "自制参考答案：不同 DNA 分子中 $\\frac{A+T}{G+C}$ 的值一般不同，体现 DNA 的特异性，C 错误；两链反向平行互补，D 正确。",
    "answer": "C",
    "checkpointTags": [
     "DNA 的结构特点",
@@ -310,7 +310,7 @@
    "options": [
     "A. 1 和 2 交替连接，构成了 DNA 分子的基本骨架",
     "B. 1、2、3 构成一个脱氧核苷酸，其种类由 3 决定",
-    "C. 不同 DNA 分子中，(A+T)/(G+C) 的值相同",
+    "C. 不同 DNA 分子中，$\\frac{A+T}{G+C}$ 的值相同",
     "D. 若甲链碱基序列 5'-CAG-3'，则乙链是 5'-GTC-3'"
    ],
    "paperId": "mock-2021-chaoyang-bio-g1down",
@@ -586,7 +586,7 @@
    "year": 2021
   },
   {
-   "analysis": "自制参考答案：（1）Ⅰ-2 无致病基因而子女患病、患病父亲有正常女儿与患病儿子，排除伴 X 遗传，为常染色体显性遗传。（2）非模板链 CGG→TGG，即 C→T 碱基替换，mRNA 密码子 CGG→UGG，氨基酸由精氨酸变为色氨酸，蛋白质结构和功能异常。（3）Ⅱ-3 为杂合子、配偶正常，子女患病概率 1/2；电泳中患者有 589 bp 条带而Ⅲ-1 无此条带，故Ⅲ-1 无致病基因。",
+   "analysis": "自制参考答案：（1）Ⅰ-2 无致病基因而子女患病、患病父亲有正常女儿与患病儿子，排除伴 X 遗传，为常染色体显性遗传。（2）非模板链 CGG→TGG，即 C→T 碱基替换，mRNA 密码子 CGG→UGG，氨基酸由精氨酸变为色氨酸，蛋白质结构和功能异常。（3）Ⅱ-3 为杂合子、配偶正常，子女患病概率 $\\frac{1}{2}$；电泳中患者有 589 bp 条带而Ⅲ-1 无此条带，故Ⅲ-1 无致病基因。",
    "answer": "（1）常，显；（2）C 碱基变为 T 碱基（碱基对替换），密码子（CGG 变为 UGG），精氨酸，色氨酸，结构（空间结构）；（3）1/2，基因检测（PCR 扩增及电泳检测），Ⅲ-1 无 589 bp 条带、与健康人一致，说明其不含致病基因",
    "checkpointTags": [
     "遗传系谱图的分析方法",

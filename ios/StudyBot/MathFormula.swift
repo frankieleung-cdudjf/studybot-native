@@ -9,6 +9,9 @@
 //   - 纯文本兜底：LatexRenderer.renderMixed（列表截断行/PDF/无障碍，分数上标⁄下标式）
 
 import SwiftUI
+#if canImport(UIKit)
+import UIKit
+#endif
 
 // MARK: - 节点树
 
@@ -218,14 +221,58 @@ enum LatexParser {
             }
         }
 
-        /// 上/下标参数：{...} 分组、\命令（如 ^\circ、_\text{甲}）、单个字符
+        /// 上/下标参数：{...} 分组、(...) 平衡括号组（^(1/2)、^(-2x)、
+        /// log_(1/2)、log_(0.5)——题库大量此写法，此前只吃 "(" 一个字符，
+        /// 余下 "1/2)" 全落基线错位）、带符号小数/整数（2^2.1、x^-1、
+        /// a_12，此前只吃首字符成 2².1）、\命令、单个字符。
+        /// 括号组外层括号在上下标位置不再保留（2^(1/2) → 2 的 1/2 次方
+        /// 上标内分数横杠结构，log_(1/2) → log 下标分数）。
         mutating func scriptArg() -> [MathNode] {
             if i < chars.count, chars[i] == "{" {
                 i += 1
                 return parse(stop: "}")
             }
+            if i < chars.count, chars[i] == "(" {
+                var depth = 0
+                var j = i
+                while j < chars.count {
+                    if chars[j] == "(" { depth += 1 }
+                    if chars[j] == ")" {
+                        depth -= 1
+                        if depth == 0 { break }
+                    }
+                    j += 1
+                }
+                if j < chars.count, depth == 0, j > i + 1 {
+                    let inner = String(chars[(i + 1)..<j])
+                    i = j + 1
+                    return LatexParser.parse(inner)
+                }
+            }
             if i < chars.count, chars[i] == LatexParser.backslash {
                 return command()
+            }
+            // 带符号数：^-2.1 / ^2.1 / _12 / ^-x（符号+单字母）整段入上下标；
+            // 小数点只在后跟数字时吃（x^2. 句末句点不入指数）。
+            if i < chars.count {
+                var j = i
+                if chars[j] == "-" || chars[j] == "+" || chars[j] == "−" { j += 1 }
+                if j < chars.count, chars[j].isNumber {
+                    while j < chars.count, chars[j].isNumber { j += 1 }
+                    if j + 1 < chars.count, chars[j] == ".",
+                       chars[j + 1].isNumber {
+                        j += 1
+                        while j < chars.count, chars[j].isNumber { j += 1 }
+                    }
+                    let num = String(chars[i..<j])
+                    i = j
+                    return num.map { MathNode.text(String($0)) }
+                }
+                if j > i, j < chars.count, chars[j].isLetter {
+                    let txt = String(chars[i...j])
+                    i = j + 1
+                    return txt.map { MathNode.text(String($0)) }
+                }
             }
             if i < chars.count {
                 let ch = chars[i]
@@ -345,14 +392,17 @@ enum LatexRenderer {
         "+": "⁺", "-": "⁻", "=": "⁼", "(": "⁽", ")": "⁾",
         "a": "ᵃ", "b": "ᵇ", "c": "ᶜ", "d": "ᵈ", "e": "ᵉ", "f": "ᶠ", "g": "ᵍ", "h": "ʰ",
         "i": "ⁱ", "j": "ʲ", "k": "ᵏ", "l": "ˡ", "m": "ᵐ", "n": "ⁿ", "o": "ᵒ", "p": "ᵖ",
+        ".": "˙", "/": "⁄",
         "r": "ʳ", "s": "ˢ", "t": "ᵗ", "u": "ᵘ", "v": "ᵛ", "w": "ʷ", "x": "ˣ", "y": "ʸ", "z": "ᶻ",
     ]
 
     static let combiningArrow = "\u{20D7}"
 
     static func plain(_ latex: String) -> String {
-        // 公式内手写斜杠分数（$x/y$、$\sqrt{3}/2$）同样转上标⁄下标式
-        slashConvertedPlain(plain(nodes: LatexParser.parse(latex)), prose: false)
+        // 先走与富排版同一套规范化（½→分数、2^2.1/^(1/2)/log_(1/2)
+        // 上下标、分数/小数底数括号、√ 覆盖），再降为上标⁄下标纯文本，
+        // 保证列表/PDF 兜底/无障碍与 RichMathText 口径一致。
+        plain(nodes: convertingSlashFractions(LatexParser.parse(latex), prose: false))
     }
 
     static func plain(nodes: [MathNode]) -> String {
@@ -375,14 +425,29 @@ enum LatexRenderer {
                 out += scriptSide(num, map: supMap, isSup: true) + "⁄"
                     + scriptSide(den, map: subMap, isSup: false)
             case .sqrt(let children):
-                let inner = plain(nodes: children)
-                // 简单被开方数不带括号：√3 而非 √(3)（Victoria 截图乱码类）；
-                // 复合式保留括号标明范围：√(2gh)
-                let simple = inner.range(
-                    of: "^[0-9]+(\\.[0-9]+)?$|^[A-Za-zα-ωΑ-Ω]$",
-                    options: .regularExpression) != nil
-                out += simple ? "√" + inner : "√(" + inner + ")"
-            case .sum(let sub, let sup):
+            // 根号带横线且横线覆盖全部被开方数：被开方数含分数/上下标时
+            // √ 字形按内容高度放大并垂直居中，不再小√配高分数上下错位；
+            // 横线（vinculum）压在被开方数正上方、宽度=被开方数宽度。
+            HStack(alignment: .center, spacing: 0) {
+                Text("√")
+                    .font(.system(size: fontSize * Self.sqrtGlyphScale(children),
+                                  weight: weight))
+                    .foregroundStyle(color)
+                    .fixedSize()
+                HStack(spacing: 0) {
+                    ForEach(Array(children.enumerated()), id: \.offset) { _, child in
+                        MathNodeView(node: child, fontSize: fontSize,
+                                     weight: weight, color: color)
+                    }
+                }
+                .padding(.top, 3)
+                .overlay(alignment: .top) {
+                    Rectangle().fill(color).frame(height: 1)
+                        .padding(.leading, -2)
+                }
+                .fixedSize(horizontal: true, vertical: false)
+            }
+        case .sum(let sub, let sup):
                 out += "∑"
                 if let sub { out += scriptText(sub, map: subMap, open: "₍", close: "₎") }
                 if let sup { out += scriptText(sup, map: supMap, open: "⁽", close: "⁾") }
@@ -423,6 +488,17 @@ enum LatexRenderer {
     private static func scriptText(_ nodes: [MathNode], map: [Character: Character],
                                    open: String, close: String) -> String {
         let raw = plain(nodes: nodes)
+        // 上下标内含分数/根号/方程组时无 Unicode 形态，写 ^(¹⁄₂)/_(¹⁄₂)
+        // 明确范围，绝不逐字套 ⁽⁾ 成 ⁽¹⁾⁽⁄⁾⁽²⁾ 乱码。
+        let structural = nodes.contains { node in
+            switch node {
+            case .fraction, .sqrt, .cases, .sum: return true
+            default: return false
+            }
+        }
+        if structural {
+            return (open == "⁽" ? "^(" : "_(") + raw + ")"
+        }
         var out = ""
         for ch in raw {
             if ch == " " { out += " "; continue }
@@ -482,12 +558,15 @@ enum LatexRenderer {
                         || segContainsSubscript(seg) {
                 out += plain(seg)
             } else {
-                // 纯文本斜杠分数（√3/2、1/2、(a+b)/(c+d)、x/y）转上标⁄下标式；
-                // 单位 m/s、km/h、mol/L 等保留斜杠（见 convertingSlashFractions）
-                out += slashConvertedPlain(seg, prose: true)
+                // 纯文本段同样全量规范化：斜杠分数/½⅓¼ 转上标⁄下标式、
+                // 2²·¹ 指数小数点归位、√ 覆盖；单位 m/s、km/h、mol/L
+                // 等保留斜杠（见 convertingSlashFractions 的单位排除表）。
+                out += plain(nodes: convertingSlashFractions(
+                    seg.map { MathNode.text(String($0)) }, prose: true))
             }
         }
         // 独立变量 l 显示为 ℓ，与大写 I / 数字 1 彻底区分（侧棱长为 ℓ）
+        guard out.contains("l") else { return out }
         return out.replacingOccurrences(
             of: "(?<![A-Za-z])l(?![A-Za-z])", with: "ℓ",
             options: .regularExpression)
@@ -519,48 +598,240 @@ enum LatexRenderer {
     /// （and/or）、散文日期链（2026/12/13）、两侧带空格的斜杠（DeepSeek / 豆包）。
     /// prose=true 为散文口径（更保守）；公式段内口径放宽（sinx/cosx 也转）。
     static func convertingSlashFractions(_ nodes: [MathNode], prose: Bool) -> [MathNode] {
-        var result: [MathNode] = nodes.map { node in
+        // 全局公式规范化入口（RichMathText / MathFormulaView / renderMixed /
+        // PDF 绘制器共用，改一处全覆盖）：
+        // ① 递归子节点 ② Unicode 分数字符 ½⅓¼… 与 ¹⁄₂ 式 → .fraction
+        // ③ Unicode 上/下标串（x²、2²·¹、v₀、log₂、Zn²⁺）→ .sup/.sub
+        //    真上下角（小字抬升/沉降，不再靠字形自带位置错位）
+        // ④ √ 文本 → 带横线根号节点（覆盖被开方数，含 √½、√x²）
+        // ⑤ 斜杠分数 → .fraction 横杠上下结构（单位/日期/英文词组排除）
+        // ⑥ 分数/小数作幂底数补小括号：(½)²、(0.5)ˣ（已有括号不重复）
+        var result: [MathNode] = nodes.flatMap { node -> [MathNode] in
             switch node {
-            case .group(let c): return .group(convertingSlashFractions(c, prose: prose))
-            case .sub(let c): return .sub(convertingSlashFractions(c, prose: prose))
-            case .sup(let c): return .sup(convertingSlashFractions(c, prose: prose))
+            case .group(let c): return [.group(convertingSlashFractions(c, prose: prose))]
+            case .sub(let c): return [.sub(convertingSlashFractions(c, prose: prose))]
+            case .sup(let c): return [.sup(convertingSlashFractions(c, prose: prose))]
             case .fraction(let n, let d):
-                return .fraction(convertingSlashFractions(n, prose: prose),
-                                 convertingSlashFractions(d, prose: prose))
-            case .sqrt(let c): return .sqrt(convertingSlashFractions(c, prose: prose))
-            case .vec(let c): return .vec(convertingSlashFractions(c, prose: prose))
+                return [.fraction(convertingSlashFractions(n, prose: prose),
+                                  convertingSlashFractions(d, prose: prose))]
+            case .sqrt(let c): return [.sqrt(convertingSlashFractions(c, prose: prose))]
+            case .vec(let c): return [.vec(convertingSlashFractions(c, prose: prose))]
             case .cases(let rows):
-                return .cases(rows.map { convertingSlashFractions($0, prose: prose) })
-            case .text, .sum:
-                return node
+                return [.cases(rows.map { convertingSlashFractions($0, prose: prose) })]
+            case .sum(let sub, let sup):
+                return [.sum(sub.map { convertingSlashFractions($0, prose: prose) },
+                             sup.map { convertingSlashFractions($0, prose: prose) })]
+            case .text(let t):
+                // 拆单字，后续各步按字扫描（"log"/脚本数字等合并文本同理）
+                return t.map { MathNode.text(String($0)) }
             }
         }
-        result = convertingSqrtText(result)
+        result = expandingUnicodeFractions(result)
+        result = convertingUnicodeScripts(result)
+        result = convertingSqrtText(result, prose: prose)
         var i = 0
         while i < result.count {
-            if result[i] == .text("/"),
-               let replacement = slashReplacement(in: result, slash: i, prose: prose) {
-                result.replaceSubrange(replacement.range, with: [replacement.node])
-                i = replacement.range.lowerBound + 1
-            } else {
-                i += 1
+            if result[i] == .text("/") || result[i] == .text("⁄")
+                || result[i] == .text("∕") {
+                if result[i] != .text("/") { result[i] = .text("/") }
+                if let replacement = slashReplacement(in: result, slash: i, prose: prose) {
+                    result.replaceSubrange(replacement.range, with: [replacement.node])
+                    i = replacement.range.lowerBound + 1
+                    continue
+                }
             }
+            i += 1
         }
+        result = wrappingPowerBases(result)
         return result
     }
 
+    /// Unicode 分数字符 → .fraction（横杠上下结构）；¹⁄₂ 式
+    /// （上标串+分数斜杠 U+2044+下标串）同样还原为分数节点。
+    private static let vulgarFractions: [Character: (String, String)] = [
+        "¼": ("1", "4"), "½": ("1", "2"), "¾": ("3", "4"),
+        "⅐": ("1", "7"), "⅑": ("1", "9"), "⅒": ("1", "10"),
+        "⅓": ("1", "3"), "⅔": ("2", "3"),
+        "⅕": ("1", "5"), "⅖": ("2", "5"), "⅗": ("3", "5"), "⅘": ("4", "5"),
+        "⅙": ("1", "6"), "⅚": ("5", "6"),
+        "⅛": ("1", "8"), "⅜": ("3", "8"), "⅝": ("5", "8"), "⅞": ("7", "8"),
+        "↉": ("0", "3"),
+    ]
+
+    private static func fractionNode(_ num: String, _ den: String) -> MathNode {
+        .fraction(num.map { MathNode.text(String($0)) },
+                  den.map { MathNode.text(String($0)) })
+    }
+
+    private static func expandingUnicodeFractions(_ nodes: [MathNode]) -> [MathNode] {
+        var out: [MathNode] = []
+        var i = 0
+        while i < nodes.count {
+            // ¹⁄₂ / ⁻¹⁄₂ 式：上标串 + ⁄ + 下标串
+            if let first = textValue(nodes[i]), first.count == 1,
+               let fc = first.first, supGlyphToChar[fc] != nil {
+                var j = i
+                var num = ""
+                while j < nodes.count, let t = textValue(nodes[j]), t.count == 1,
+                      let c = t.first, let plain = supGlyphToChar[c] {
+                    num.append(plain); j += 1
+                }
+                if j < nodes.count, textValue(nodes[j]) == "⁄",
+                   j + 1 < nodes.count,
+                   let t = textValue(nodes[j + 1]), t.count == 1,
+                   let c = t.first, subGlyphToChar[c] != nil {
+                    var k = j + 1
+                    var den = ""
+                    while k < nodes.count, let t2 = textValue(nodes[k]),
+                          t2.count == 1, let c2 = t2.first,
+                          let plain = subGlyphToChar[c2] {
+                        den.append(plain); k += 1
+                    }
+                    out.append(fractionNode(num, den))
+                    i = k
+                    continue
+                }
+            }
+            if let t = textValue(nodes[i]), t.count == 1, let c = t.first,
+               let (num, den) = vulgarFractions[c] {
+                out.append(fractionNode(num, den))
+                i += 1
+                continue
+            }
+            out.append(nodes[i])
+            i += 1
+        }
+        return out
+    }
+
+    /// Unicode 上/下标字形 → 普通字符（与 supMap/subMap 互逆，另含 ˙→.）
+    private static let supGlyphToChar: [Character: Character] = [
+        "⁰": "0", "¹": "1", "²": "2", "³": "3", "⁴": "4", "⁵": "5",
+        "⁶": "6", "⁷": "7", "⁸": "8", "⁹": "9", "⁺": "+", "⁻": "-",
+        "⁼": "=", "⁽": "(", "⁾": ")", "˙": ".",
+        "ᵃ": "a", "ᵇ": "b", "ᶜ": "c", "ᵈ": "d", "ᵉ": "e", "ᶠ": "f",
+        "ᵍ": "g", "ʰ": "h", "ⁱ": "i", "ʲ": "j", "ᵏ": "k", "ˡ": "l",
+        "ᵐ": "m", "ⁿ": "n", "ᵒ": "o", "ᵖ": "p", "ʳ": "r", "ˢ": "s",
+        "ᵗ": "t", "ᵘ": "u", "ᵛ": "v", "ʷ": "w", "ˣ": "x", "ʸ": "y", "ᶻ": "z",
+    ]
+    private static let subGlyphToChar: [Character: Character] = [
+        "₀": "0", "₁": "1", "₂": "2", "₃": "3", "₄": "4", "₅": "5",
+        "₆": "6", "₇": "7", "₈": "8", "₉": "9", "₊": "+", "₋": "-",
+        "₌": "=", "₍": "(", "₎": ")",
+        "ₐ": "a", "ₑ": "e", "ₕ": "h", "ᵢ": "i", "ⱼ": "j", "ₖ": "k",
+        "ₗ": "l", "ₘ": "m", "ₙ": "n", "ₒ": "o", "ₚ": "p", "ᵣ": "r",
+        "ₛ": "s", "ₜ": "t", "ᵤ": "u", "ᵥ": "v", "ₓ": "x",
+    ]
+
+    /// Unicode 上/下标串 → .sup/.sub 节点：2²·¹ 中间的 · 是指数小数点
+    /// （上标数字·上标数字），归入上标成 2 的 2.1 次方，不再基线错位；
+    /// x²、eˣ、10⁻³、v₀、aₙ、log₂、H₂O、Zn²⁺ 同理真上下角。
+    private static func convertingUnicodeScripts(_ nodes: [MathNode]) -> [MathNode] {
+        var out: [MathNode] = []
+        var i = 0
+        while i < nodes.count {
+            var consumed = false
+            for (map, isSup) in [(supGlyphToChar, true), (subGlyphToChar, false)] {
+                guard let t = textValue(nodes[i]), t.count == 1,
+                      let c = t.first, map[c] != nil else { continue }
+                var j = i
+                var body: [MathNode] = []
+                while j < nodes.count {
+                    if let t2 = textValue(nodes[j]), t2.count == 1,
+                       let c2 = t2.first, let plain = map[c2] {
+                        body.append(.text(String(plain)))
+                        j += 1
+                        continue
+                    }
+                    if (textValue(nodes[j]) == "·" || textValue(nodes[j]) == "."),
+                       j + 1 < nodes.count,
+                       let t3 = textValue(nodes[j + 1]), t3.count == 1,
+                       let c3 = t3.first, map[c3] != nil,
+                       let last = body.last, case .text(let lt) = last,
+                       lt.first?.isNumber == true {
+                        body.append(.text("."))
+                        j += 1
+                        continue
+                    }
+                    break
+                }
+                out.append(isSup ? .sup(body) : .sub(body))
+                i = j
+                consumed = true
+                break
+            }
+            if !consumed {
+                out.append(nodes[i])
+                i += 1
+            }
+        }
+        return out
+    }
+
+    /// 分数/小数作幂底数补小括号：½²→(½)²、\frac{1}{2}^2→(1/2 横杠)²、
+    /// 0.5ˣ→(0.5)ˣ、2.1²→(2.1)²。已有括号包住（(½)²）不重复；
+    /// 整数/字母底数（2²、x²）不加。log 下标分数不属幂底数，不加。
+    private static func wrappingPowerBases(_ nodes: [MathNode]) -> [MathNode] {
+        var out: [MathNode] = []
+        var i = 0
+        while i < nodes.count {
+            // 分数节点紧跟上标
+            if case .fraction = nodes[i], i + 1 < nodes.count,
+               case .sup = nodes[i + 1],
+               !(out.last == .text("(")) {
+                out.append(.text("("))
+                out.append(nodes[i])
+                out.append(.text(")"))
+                i += 1
+                continue
+            }
+            // 小数（数字串.数字串）紧跟上标：整段小数作底数
+            if let t = textValue(nodes[i]), t.count == 1,
+               let c = t.first, c.isNumber {
+                var j = i
+                var seenDot = false
+                var digitsAfterDot = false
+                while j < nodes.count, let t2 = textValue(nodes[j]),
+                      t2.count == 1, let c2 = t2.first,
+                      c2.isNumber || (c2 == "." && !seenDot) {
+                    if c2 == "." { seenDot = true }
+                    else if seenDot { digitsAfterDot = true }
+                    j += 1
+                }
+                if seenDot, digitsAfterDot, j < nodes.count,
+                   case .sup = nodes[j],
+                   !(out.last == .text("(")) {
+                    out.append(.text("("))
+                    out.append(contentsOf: nodes[i..<j])
+                    out.append(.text(")"))
+                    i = j
+                    continue
+                }
+            }
+            out.append(nodes[i])
+            i += 1
+        }
+        return out
+    }
 
     /// 纯文本根号转真根号节点（带横线）：√3、√x₁、√(a+b)。
     /// 数字只吃数字串（√3x = √3·x），字母只吃单字母+下标符号。
-    private static func convertingSqrtText(_ nodes: [MathNode]) -> [MathNode] {
+    private static func convertingSqrtText(_ nodes: [MathNode], prose: Bool) -> [MathNode] {
         var out: [MathNode] = []
         var i = 0
         while i < nodes.count {
             if textValue(nodes[i]) == "√", i + 1 < nodes.count {
+                // √½、√(横杠分数)：分数整体作被开方数，横线覆盖全部分数
+                if case .fraction = nodes[i + 1] {
+                    out.append(.sqrt([nodes[i + 1]]))
+                    i += 2
+                    continue
+                }
                 if textValue(nodes[i + 1]) == "(",
                    let close = matchingCloseParen(nodes, open: i + 1),
                    close > i + 1 {
-                    out.append(.sqrt(Array(nodes[(i + 2)..<close])))
+                    out.append(.sqrt(convertingSlashFractions(
+                        Array(nodes[(i + 2)..<close]), prose: prose)))
                     i = close + 1
                     continue
                 }
@@ -585,7 +856,19 @@ enum LatexRenderer {
                             end += 1
                         }
                     }
-                    out.append(.sqrt(Array(nodes[(i + 1)...end])))
+                    var radicand = Array(nodes[(i + 1)...end])
+                    // √x²、√2²：无括号写法上标属被开方数，横线一并覆盖；
+                    // (√x)² 的括号写法不在此列（上标跟在 ")" 后）。
+                    if end + 1 < nodes.count {
+                        switch nodes[end + 1] {
+                        case .sup, .sub:
+                            radicand.append(nodes[end + 1])
+                            end += 1
+                        default:
+                            break
+                        }
+                    }
+                    out.append(.sqrt(radicand))
                     i = end + 1
                     continue
                 }
@@ -831,6 +1114,32 @@ enum LatexRenderer {
         return out
     }
 
+    /// 题图 SVG 内 <text> 标签公式规范化（图示调用点）：½/1/2/x^2/log_2
+    /// 等经 renderMixed 降为上标⁄下标式（SVG 单行标签无法上下结构，
+    /// 但绝不留斜杠分数/裸记号）；结果重新 XML 转义防破坏 SVG。
+    static func normalizingSVGTextLabels(_ svg: String) -> String {
+        guard svg.contains("<text"),
+              let re = try? NSRegularExpression(
+                pattern: "(<text\\b[^>]*>)([^<]*)(</text>)") else { return svg }
+        let ns = svg as NSString
+        var out = ""
+        var last = 0
+        for m in re.matches(in: svg, range: NSRange(location: 0, length: ns.length)) {
+            out += ns.substring(with: NSRange(location: last,
+                                              length: m.range.location - last))
+            let raw = ns.substring(with: m.range(at: 2))
+            let rendered = renderMixed(raw)
+                .replacingOccurrences(of: "&", with: "&amp;")
+                .replacingOccurrences(of: "<", with: "&lt;")
+                .replacingOccurrences(of: ">", with: "&gt;")
+            out += ns.substring(with: m.range(at: 1)) + rendered
+                + ns.substring(with: m.range(at: 3))
+            last = m.range.location + m.range.length
+        }
+        out += ns.substring(from: last)
+        return out
+    }
+
     /// 兜底校验：渲染结果含裸露 _ \ { } 即不合格
     static func containsRawLatex(_ rendered: String) -> Bool {
         rendered.contains("_") || rendered.contains(LatexParser.backslash)
@@ -913,12 +1222,14 @@ struct MathNodeView: View {
                                      weight: weight, color: color)
                     }
                 }
+                .frame(minHeight: fontSize * 0.98)
                 HStack(spacing: 0) {
                     ForEach(Array(den.enumerated()), id: \.offset) { _, child in
                         MathNodeView(node: child, fontSize: fontSize * 0.85,
                                      weight: weight, color: color)
                     }
                 }
+                .frame(minHeight: fontSize * 0.98)
             }
             .padding(.horizontal, 3)
             .overlay(alignment: .center) {
@@ -1005,6 +1316,23 @@ struct MathNodeView: View {
             }
             .fixedSize(horizontal: true, vertical: false)
         }
+    }
+    /// 被开方数高度系数：分数/方程组最高，上下标次之，普通字符 1.12
+    private static func sqrtGlyphScale(_ nodes: [MathNode]) -> CGFloat {
+        var scale: CGFloat = 1.12
+        for node in nodes {
+            switch node {
+            case .fraction, .cases:
+                scale = max(scale, 1.95)
+            case .sup, .sub, .sqrt, .sum:
+                scale = max(scale, 1.45)
+            case .group(let c), .vec(let c):
+                scale = max(scale, sqrtGlyphScale(c))
+            case .text:
+                break
+            }
+        }
+        return scale
     }
 }
 
@@ -1260,13 +1588,35 @@ enum RichMathAtomizer {
         return out
     }
 
-    /// 拆出文本尾部记号（连续字母数字或最后一个字符）作上下标基底
+    /// 拆出文本尾部记号作上下标基底：小数整段（0.5ˣ 不拆成 0.+5ˣ）、
+    /// 平衡括号组（(a+b)²、(0.5)ˣ）、连续字母数字（log₂ 的 log、x₁ 的 x），
+    /// 其余取最后一个字符。
     private static func splitTailToken(_ s: String) -> (head: String, tail: String) {
         let chars = Array(s)
+        if chars.last == ")" {
+            var depth = 0
+            var j = chars.count - 1
+            while j >= 0 {
+                if chars[j] == ")" { depth += 1 }
+                if chars[j] == "(" {
+                    depth -= 1
+                    if depth == 0 {
+                        return (String(chars[0..<j]), String(chars[j..<chars.count]))
+                    }
+                }
+                j -= 1
+            }
+        }
         var start = chars.count
+        var seenDot = false
         while start > 0 {
             let c = chars[start - 1]
             if c.isASCII, c.isLetter || c.isNumber {
+                start -= 1
+            } else if c == ".", !seenDot, start >= 2,
+                      chars[start - 2].isNumber,
+                      start < chars.count, chars[start].isNumber {
+                seenDot = true
                 start -= 1
             } else {
                 break
@@ -1434,3 +1784,323 @@ enum RichMathAtomizer {
         }
     }
 }
+
+// MARK: - PDF 公式绘制器（与 RichMathText 同一原子/节点口径）
+//
+// 合成套题/单题 PDF 此前把公式降为 renderMixed 纯文本逐字绘制
+// （¹⁄₂ 式），与 App 内横杠上下结构不一致。现 PDF 直接按节点绘制：
+// 分数分子/横杠/分母、指数右上角小字、log 下标、根号横线覆盖、
+// ½⅓¼ 与斜杠分数先经 convertingSlashFractions 规范化——
+// 题目/选项/答案/解析/图注全部经此绘制（Stores.PDFBuilder 调用）。
+
+#if canImport(UIKit)
+enum MathPDFDrawer {
+    struct Line {
+        var atoms: [RichAtom] = []
+        var width: CGFloat = 0
+        var ascent: CGFloat = 0
+        var descent: CGFloat = 0
+        var height: CGFloat { ascent + descent }
+    }
+
+    private struct Metrics {
+        var width: CGFloat = 0
+        var ascent: CGFloat = 0
+        var descent: CGFloat = 0
+        var height: CGFloat { ascent + descent }
+    }
+
+    private static func font(_ size: CGFloat, bold: Bool) -> UIFont {
+        bold ? UIFont.boldSystemFont(ofSize: size) : UIFont.systemFont(ofSize: size)
+    }
+
+    /// 按可用宽度贪心折行（原子不可拆：分数/根号整块换行）
+    static func lines(text: String, width: CGFloat, fontSize: CGFloat,
+                      bold: Bool) -> [Line] {
+        let atoms = RichMathAtomizer.atoms(from: text)
+        var lines: [Line] = []
+        var current = Line()
+        func flush(force: Bool = false) {
+            if current.atoms.isEmpty {
+                if force {
+                    lines.append(Line(atoms: [], width: 0,
+                                      ascent: fontSize, descent: fontSize * 0.3))
+                }
+            } else {
+                lines.append(current)
+            }
+            current = Line()
+        }
+        for atom in atoms {
+            if atom.isLineBreak {
+                flush(force: true)
+                continue
+            }
+            let m = measure(atom: atom, fontSize: fontSize, bold: bold)
+            let space: CGFloat = current.atoms.isEmpty || !atom.spaceBefore
+                ? 0 : fontSize * 0.28
+            if !current.atoms.isEmpty, current.width + space + m.width > width {
+                flush()
+            }
+            let leading: CGFloat = current.atoms.isEmpty || !atom.spaceBefore
+                ? 0 : fontSize * 0.28
+            current.atoms.append(atom)
+            current.width += leading + m.width
+            current.ascent = max(current.ascent, m.ascent)
+            current.descent = max(current.descent, m.descent)
+        }
+        flush()
+        return lines.isEmpty
+            ? [Line(atoms: [], width: 0, ascent: fontSize, descent: fontSize * 0.3)]
+            : lines
+    }
+
+    /// 在 origin（行左上角）绘制一行，返回行高
+    @discardableResult
+    static func draw(line: Line, at origin: CGPoint, fontSize: CGFloat,
+                     bold: Bool, color: UIColor) -> CGFloat {
+        var x = origin.x
+        let baseline = origin.y + line.ascent
+        for (idx, atom) in line.atoms.enumerated() {
+            if idx > 0, atom.spaceBefore { x += fontSize * 0.28 }
+            let m = measure(atom: atom, fontSize: fontSize, bold: bold)
+            switch atom.kind {
+            case .text(let s):
+                drawText(s, x: x, baseline: baseline, fontSize: fontSize,
+                         bold: bold, color: color)
+            case .node(let node):
+                drawNode(node, x: x, baseline: baseline, fontSize: fontSize,
+                         bold: bold, color: color)
+            case .lineBreak:
+                break
+            }
+            x += m.width
+        }
+        return line.height
+    }
+
+    private static func measure(atom: RichAtom, fontSize: CGFloat,
+                                bold: Bool) -> Metrics {
+        switch atom.kind {
+        case .text(let s):
+            return measureText(s, fontSize: fontSize, bold: bold)
+        case .node(let node):
+            return measure(node: node, fontSize: fontSize, bold: bold)
+        case .lineBreak:
+            return Metrics()
+        }
+    }
+
+    private static func measureText(_ s: String, fontSize: CGFloat,
+                                    bold: Bool) -> Metrics {
+        let f = font(fontSize, bold: bold)
+        let w = (s as NSString).size(withAttributes: [.font: f]).width
+        return Metrics(width: w, ascent: f.ascender, descent: -f.descender)
+    }
+
+    private static func measure(nodes: [MathNode], fontSize: CGFloat,
+                                bold: Bool) -> Metrics {
+        var out = Metrics()
+        for node in nodes {
+            let m = measure(node: node, fontSize: fontSize, bold: bold)
+            out.width += m.width
+            out.ascent = max(out.ascent, m.ascent)
+            out.descent = max(out.descent, m.descent)
+        }
+        if out.ascent == 0 { out.ascent = font(fontSize, bold: bold).ascender }
+        if out.descent == 0 { out.descent = -font(fontSize, bold: bold).descender }
+        return out
+    }
+
+    private static func measure(node: MathNode, fontSize: CGFloat,
+                                bold: Bool) -> Metrics {
+        switch node {
+        case .text(let s):
+            return measureText(s, fontSize: fontSize, bold: bold)
+        case .group(let children):
+            return measure(nodes: children, fontSize: fontSize, bold: bold)
+        case .sub(let children):
+            let m = measure(nodes: children, fontSize: fontSize * 0.7, bold: bold)
+            return Metrics(width: m.width,
+                           ascent: max(m.ascent - fontSize * 0.22, fontSize * 0.3),
+                           descent: m.descent + fontSize * 0.22)
+        case .sup(let children):
+            if LatexRenderer.plain(nodes: children) == "°" {
+                return measureText("°", fontSize: fontSize, bold: bold)
+            }
+            let m = measure(nodes: children, fontSize: fontSize * 0.7, bold: bold)
+            return Metrics(width: m.width,
+                           ascent: m.ascent + fontSize * 0.38,
+                           descent: max(m.descent - fontSize * 0.38, 0))
+        case .fraction(let num, let den):
+            let n = measure(nodes: num, fontSize: fontSize * 0.85, bold: bold)
+            let d = measure(nodes: den, fontSize: fontSize * 0.85, bold: bold)
+            let axis = fontSize * 0.32
+            let gap: CGFloat = 3
+            return Metrics(width: max(n.width, d.width) + 6,
+                           ascent: axis + gap + n.height,
+                           descent: max(gap + d.height - axis, fontSize * 0.3))
+        case .sqrt(let children):
+            let m = measure(nodes: children, fontSize: fontSize, bold: bold)
+            let g = measureText("√", fontSize: fontSize * sqrtScale(children),
+                                bold: bold)
+            return Metrics(width: g.width + m.width + 2,
+                           ascent: max(m.ascent + 4, g.ascent),
+                           descent: max(m.descent, g.descent))
+        case .vec(let children):
+            let m = measure(nodes: children, fontSize: fontSize, bold: bold)
+            return Metrics(width: m.width, ascent: m.ascent + fontSize * 0.34,
+                           descent: m.descent)
+        case .sum(let sub, let sup):
+            let g = measureText("∑", fontSize: fontSize, bold: bold)
+            let s1 = sup.map { measure(nodes: $0, fontSize: fontSize * 0.62, bold: bold) }
+            let s2 = sub.map { measure(nodes: $0, fontSize: fontSize * 0.62, bold: bold) }
+            return Metrics(width: max(g.width, s1?.width ?? 0, s2?.width ?? 0),
+                           ascent: g.ascent + (s1?.height ?? 0),
+                           descent: g.descent + (s2?.height ?? 0))
+        case .cases(let rows):
+            var w: CGFloat = 0
+            var h: CGFloat = 0
+            for row in rows {
+                let m = measure(nodes: row, fontSize: fontSize * 0.92, bold: bold)
+                w = max(w, m.width)
+                h += m.height + 3
+            }
+            let brace = measureText("{", fontSize: fontSize, bold: bold)
+            return Metrics(width: brace.width + w + 4,
+                           ascent: h * 0.62, descent: h * 0.38)
+        }
+    }
+
+    private static func sqrtScale(_ nodes: [MathNode]) -> CGFloat {
+        var scale: CGFloat = 1.12
+        for node in nodes {
+            switch node {
+            case .fraction, .cases: scale = max(scale, 1.95)
+            case .sup, .sub, .sqrt, .sum: scale = max(scale, 1.45)
+            case .group(let c), .vec(let c): scale = max(scale, sqrtScale(c))
+            case .text: break
+            }
+        }
+        return scale
+    }
+
+    private static func drawText(_ s: String, x: CGFloat, baseline: CGFloat,
+                                 fontSize: CGFloat, bold: Bool, color: UIColor) {
+        let f = font(fontSize, bold: bold)
+        (s as NSString).draw(at: CGPoint(x: x, y: baseline - f.ascender),
+                             withAttributes: [.font: f, .foregroundColor: color])
+    }
+
+    private static func drawNodes(_ nodes: [MathNode], x: CGFloat,
+                                  baseline: CGFloat, fontSize: CGFloat,
+                                  bold: Bool, color: UIColor) {
+        var cx = x
+        for node in nodes {
+            drawNode(node, x: cx, baseline: baseline, fontSize: fontSize,
+                     bold: bold, color: color)
+            cx += measure(node: node, fontSize: fontSize, bold: bold).width
+        }
+    }
+
+    private static func drawLine(from: CGPoint, to: CGPoint, color: UIColor) {
+        guard let ctx = UIGraphicsGetCurrentContext() else { return }
+        ctx.saveGState()
+        color.setStroke()
+        ctx.setLineWidth(1)
+        ctx.move(to: from)
+        ctx.addLine(to: to)
+        ctx.strokePath()
+        ctx.restoreGState()
+    }
+
+    private static func drawNode(_ node: MathNode, x: CGFloat,
+                                 baseline: CGFloat, fontSize: CGFloat,
+                                 bold: Bool, color: UIColor) {
+        switch node {
+        case .text(let s):
+            drawText(s, x: x, baseline: baseline, fontSize: fontSize,
+                     bold: bold, color: color)
+        case .group(let children):
+            drawNodes(children, x: x, baseline: baseline, fontSize: fontSize,
+                      bold: bold, color: color)
+        case .sub(let children):
+            drawNodes(children, x: x, baseline: baseline + fontSize * 0.22,
+                      fontSize: fontSize * 0.7, bold: bold, color: color)
+        case .sup(let children):
+            if LatexRenderer.plain(nodes: children) == "°" {
+                drawText("°", x: x, baseline: baseline, fontSize: fontSize,
+                         bold: bold, color: color)
+            } else {
+                drawNodes(children, x: x, baseline: baseline - fontSize * 0.38,
+                          fontSize: fontSize * 0.7, bold: bold, color: color)
+            }
+        case .fraction(let num, let den):
+            let total = measure(node: node, fontSize: fontSize, bold: bold)
+            let n = measure(nodes: num, fontSize: fontSize * 0.85, bold: bold)
+            let d = measure(nodes: den, fontSize: fontSize * 0.85, bold: bold)
+            let axis = fontSize * 0.32
+            let barY = baseline - axis
+            drawLine(from: CGPoint(x: x, y: barY),
+                     to: CGPoint(x: x + total.width, y: barY), color: color)
+            drawNodes(num, x: x + (total.width - n.width) / 2,
+                      baseline: barY - 3 - n.descent,
+                      fontSize: fontSize * 0.85, bold: bold, color: color)
+            drawNodes(den, x: x + (total.width - d.width) / 2,
+                      baseline: barY + 3 + d.ascent,
+                      fontSize: fontSize * 0.85, bold: bold, color: color)
+        case .sqrt(let children):
+            let m = measure(nodes: children, fontSize: fontSize, bold: bold)
+            let gSize = fontSize * sqrtScale(children)
+            let g = measureText("√", fontSize: gSize, bold: bold)
+            let topY = baseline - m.ascent - 3
+            drawText("√", x: x, baseline: topY + g.ascent, fontSize: gSize,
+                     bold: bold, color: color)
+            drawLine(from: CGPoint(x: x + g.width - 2, y: topY),
+                     to: CGPoint(x: x + g.width + m.width + 2, y: topY),
+                     color: color)
+            drawNodes(children, x: x + g.width + 1, baseline: baseline,
+                      fontSize: fontSize, bold: bold, color: color)
+        case .vec(let children):
+            let m = measure(nodes: children, fontSize: fontSize, bold: bold)
+            drawNodes(children, x: x, baseline: baseline, fontSize: fontSize,
+                      bold: bold, color: color)
+            let arrow = measureText("→", fontSize: fontSize * 0.8, bold: bold)
+            drawText("→", x: x + max((m.width - arrow.width) / 2, 0),
+                     baseline: baseline - m.ascent - fontSize * 0.08,
+                     fontSize: fontSize * 0.8, bold: bold, color: color)
+        case .sum(let sub, let sup):
+            let total = measure(node: node, fontSize: fontSize, bold: bold)
+            let g = measureText("∑", fontSize: fontSize, bold: bold)
+            drawText("∑", x: x + (total.width - g.width) / 2, baseline: baseline,
+                     fontSize: fontSize, bold: bold, color: color)
+            if let sup {
+                let m = measure(nodes: sup, fontSize: fontSize * 0.62, bold: bold)
+                drawNodes(sup, x: x + (total.width - m.width) / 2,
+                          baseline: baseline - g.ascent - m.descent,
+                          fontSize: fontSize * 0.62, bold: bold, color: color)
+            }
+            if let sub {
+                let m = measure(nodes: sub, fontSize: fontSize * 0.62, bold: bold)
+                drawNodes(sub, x: x + (total.width - m.width) / 2,
+                          baseline: baseline + g.descent + m.ascent,
+                          fontSize: fontSize * 0.62, bold: bold, color: color)
+            }
+        case .cases(let rows):
+            let total = measure(node: node, fontSize: fontSize, bold: bold)
+            let braceSize = fontSize * CGFloat(max(1, rows.count)) * 1.02
+            drawText("{", x: x, baseline: baseline + total.descent,
+                     fontSize: braceSize, bold: bold, color: color)
+            let brace = measureText("{", fontSize: fontSize, bold: bold)
+            var rowBaseline = baseline - total.ascent
+            for row in rows {
+                let m = measure(nodes: row, fontSize: fontSize * 0.92, bold: bold)
+                rowBaseline += m.ascent
+                drawNodes(row, x: x + brace.width + 4, baseline: rowBaseline,
+                          fontSize: fontSize * 0.92, bold: bold, color: color)
+                rowBaseline += m.descent + 3
+            }
+        }
+    }
+}
+#endif

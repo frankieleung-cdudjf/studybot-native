@@ -7,10 +7,18 @@
 // 字母上方、\begin{cases} 方程组大括号多行、上下标缩小偏移。
 // - 纯文本斜杠分数自动转上下（如 √3/2、1/2、(a+b)/(c+d)、x/y）；
 // 单位 m/s、km/h、mol/L 等不转，英文 and/or、日期 12/13日不转。
+// - 公式规范（2026-12-13 全局）：Unicode 分数字形 ½⅓¼ 等一律转横杠上下
+// Frac 节点（不再原样显示字形）；上/下标字形（²、₀、log₂ 的 ₂）转真
+// Sup/Sub 节点（指数右上角、log 底数右下角）；√ 字形后跟括号式/单项式
+// 转 Sqrt 节点，横线覆盖全部被开方数；分数或小数作底数带指数时自动
+// 加括号（(½)²、(0.5)²）。以上都在节点管线 normalizeNodes 里完成，
+// LatexText / MathFormula / PDF 富绘制共用同一棵节点树，全入口同步。
 // 兜底规则：渲染结果绝不含裸露 _ \ {}（cases 纯文本用 ⎧⎩，不用花括号）。
 package com.tifen.review.ui
 
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -186,19 +194,36 @@ private class Parser(private val chars: CharArray) {
         }
     }
 
-    // 上/下标参数：{...} 分组、\命令（如 ^\circ、_\text{甲}）、单个字符
-    private fun scriptArg(): List<Node> {
+    // 上/下标参数：{...} 分组、\命令（如 ^\circ、_\text{甲}）、单个字符。
+    // 公式规范：无花括号的带符号/多位指数整体进上标（e^-x、10^-5、x^12、
+    // a_12），此前只吃一个字符，e^-x 渲染成 e⁻x、10^-5 渲染成 10⁻5。
+    // allowRun=false 供 \frac12 这类无花括号单字符参数用，避免吞掉分母。
+    private fun scriptArg(allowRun: Boolean = true): List<Node> {
         if (i < chars.size && chars[i] == '{') {
             i++
             return parse('}')
         }
         if (i < chars.size && chars[i] == BS) return command()
-        if (i < chars.size) {
-            val ch = chars[i]
+        if (i >= chars.size) return emptyList()
+        val ch = chars[i]
+        if (allowRun && (ch == '-' || ch == '+')) {
             i++
-            return listOf(Node.Txt(ch.toString()))
+            val rest = scriptArg()
+            return if (rest.isEmpty()) listOf(Node.Txt(ch.toString()))
+            else listOf(Node.Txt(ch.toString())) + rest
         }
-        return emptyList()
+        if (allowRun && ch.isDigit()) {
+            val start = i
+            while (i < chars.size && chars[i].isDigit()) i++
+            // 小数指数 x^0.5 整体进上标；句号后无数字不吞（x^2. 句末）
+            if (i + 1 < chars.size && chars[i] == '.' && chars[i + 1].isDigit()) {
+                i++
+                while (i < chars.size && chars[i].isDigit()) i++
+            }
+            return listOf(Node.Txt(chars.concatToString(start, i)))
+        }
+        i++
+        return listOf(Node.Txt(ch.toString()))
     }
 
     private fun braced(): List<Node> {
@@ -206,7 +231,7 @@ private class Parser(private val chars: CharArray) {
             i++
             return parse('}')
         }
-        return scriptArg()
+        return scriptArg(allowRun = false)
     }
 
     /** 读 {…} 原始文本（环境名用，不做公式解析）。 */
@@ -374,7 +399,29 @@ object Latex {
 
     private fun parse(raw: String): List<Node> {
         val s = DOUBLE_ESCAPED_COMMAND.replace(raw) { BS.toString() }
-        return convertSlashFractions(Parser(s.toCharArray()).parse(), prose = false)
+        return normalizeNodes(Parser(s.toCharArray()).parse(), prose = false)
+    }
+
+    /**
+     * 散文 + $...$ 公式混合文本 → 统一节点流（与 renderMixed 同一切分规则）。
+     * LatexText 行内排版、MathFormula 独立公式、PDF 富绘制共用，保证
+     * 题目/图注/答案/公式搜索/拍照/复习/PDF 公式规范完全一致。
+     */
+    internal fun mixedNodes(s: String): List<Node> {
+        if (s.isEmpty()) return emptyList()
+        val out = mutableListOf<Node>()
+        val parts = decodeEntities(s).split('$')
+        for ((idx, seg) in parts.withIndex()) {
+            if (seg.isEmpty()) continue
+            out.addAll(
+                when {
+                    idx % 2 == 1 -> nodes(seg)
+                    segHasLatex(seg) -> nodes(seg)
+                    else -> proseNodes(seg)
+                }
+            )
+        }
+        return out
     }
 
     fun plain(latex: String): String = plainNodes(parse(latex))
@@ -383,9 +430,9 @@ object Latex {
 
     internal fun plainNodesPub(nodes: List<Node>): String = plainNodes(nodes)
 
-    /** 纯散文段的节点：逐字 Txt + 斜杠分数转换（散文规则，见 convertSlashFractions）。 */
+    /** 纯散文段的节点：逐字 Txt + 公式规范归一化（散文规则，见 convertSlashFractions）。 */
     internal fun proseNodes(seg: String): List<Node> =
-    convertSlashFractions(seg.map { Node.Txt(it.toString())}, prose = true)
+    normalizeNodes(seg.map { Node.Txt(it.toString())}, prose = true)
 
     internal fun segHasLatex(seg: String): Boolean =
     seg.contains(BS) || seg.contains('^') || segContainsSubscript(seg)
@@ -728,17 +775,322 @@ object Latex {
     // 纯散文段做斜杠分数转换（1/2 → ¹⁄₂，单位/英文/日期不转），其余原文。
     fun renderMixed(s: String): String {
         if (s.isEmpty()) return ""
-        val parts = decodeEntities(s).split('$')
-        val sb = StringBuilder()
-        for ((idx, seg) in parts.withIndex()) {
-            when {
-                idx % 2 == 1 -> sb.append(plain(seg))
-                segHasLatex(seg) -> sb.append(plain(seg))
-                else -> sb.append(plainNodes(proseNodes(seg)))
+        // 独立变量 l 显示为 ℓ，与大写 I / 数字 1 彻底区分（侧棱长为 ℓ）
+        return plainNodes(mixedNodes(s))
+            .replace(Regex("(?<![A-Za-z])l(?![A-Za-z])"), "ℓ")
+    }
+
+
+    // ---------- 公式规范归一化：Unicode 分数 / 上下标字形 / √ / 底数括号 ----------
+
+    // Unicode 分数字形 → (分子, 分母)：½ 一律横杠上下，不再原样显示字形
+    private val VULGAR_FRACTIONS = mapOf(
+        '½' to ("1" to "2"), '⅓' to ("1" to "3"), '⅔' to ("2" to "3"),
+        '¼' to ("1" to "4"), '¾' to ("3" to "4"),
+        '⅕' to ("1" to "5"), '⅖' to ("2" to "5"), '⅗' to ("3" to "5"),
+        '⅘' to ("4" to "5"), '⅙' to ("1" to "6"), '⅚' to ("5" to "6"),
+        '⅛' to ("1" to "8"), '⅜' to ("3" to "8"), '⅝' to ("5" to "8"),
+        '⅞' to ("7" to "8"), '⅐' to ("1" to "7"), '⅑' to ("1" to "9"),
+        '⅒' to ("1" to "10")
+    )
+
+    // 上标字形 → 普通字符（x²、10⁻¹⁰ 转真 Sup，指数落在右上角）
+    private val SUP_GLYPHS = mapOf(
+        '⁰' to '0', '¹' to '1', '²' to '2', '³' to '3', '⁴' to '4',
+        '⁵' to '5', '⁶' to '6', '⁷' to '7', '⁸' to '8', '⁹' to '9',
+        '⁺' to '+', '⁻' to '-', '⁼' to '=', '⁽' to '(', '⁾' to ')',
+        'ᵃ' to 'a', 'ᵇ' to 'b', 'ᶜ' to 'c', 'ᵈ' to 'd', 'ᵉ' to 'e',
+        'ᶠ' to 'f', 'ᵍ' to 'g', 'ʰ' to 'h', 'ⁱ' to 'i', 'ʲ' to 'j',
+        'ᵏ' to 'k', 'ˡ' to 'l', 'ᵐ' to 'm', 'ⁿ' to 'n', 'ᵒ' to 'o',
+        'ᵖ' to 'p', 'ʳ' to 'r', 'ˢ' to 's', 'ᵗ' to 't', 'ᵘ' to 'u',
+        'ᵛ' to 'v', 'ʷ' to 'w', 'ˣ' to 'x', 'ʸ' to 'y', 'ᶻ' to 'z',
+        'ᴬ' to 'A', 'ᴮ' to 'B', 'ᴰ' to 'D', 'ᴱ' to 'E', 'ᴳ' to 'G',
+        'ᴴ' to 'H', 'ᴵ' to 'I', 'ᴶ' to 'J', 'ᴷ' to 'K', 'ᴸ' to 'L',
+        'ᴹ' to 'M', 'ᴺ' to 'N', 'ᴼ' to 'O', 'ᴾ' to 'P', 'ᴿ' to 'R',
+        'ᵀ' to 'T', 'ᵁ' to 'U', 'ⱽ' to 'V', 'ᵂ' to 'W',
+        'ᵅ' to 'α', 'ᵝ' to 'β', 'ᵞ' to 'γ', 'ᵟ' to 'δ', 'ᵋ' to 'ε',
+        'ᶿ' to 'θ', 'ᶥ' to 'ι', 'ᵠ' to 'φ', 'ᵡ' to 'χ'
+    )
+
+    // 下标字形 → 普通字符（v₀、log₂ 的 ₂ 转真 Sub，log 底数落在右下角）
+    private val SUB_GLYPHS = mapOf(
+        '₀' to '0', '₁' to '1', '₂' to '2', '₃' to '3', '₄' to '4',
+        '₅' to '5', '₆' to '6', '₇' to '7', '₈' to '8', '₉' to '9',
+        '₊' to '+', '₋' to '-', '₌' to '=', '₍' to '(', '₎' to ')',
+        'ₐ' to 'a', 'ₑ' to 'e', 'ₕ' to 'h', 'ᵢ' to 'i', 'ₖ' to 'k',
+        'ₗ' to 'l', 'ₘ' to 'm', 'ₙ' to 'n', 'ₒ' to 'o', 'ₚ' to 'p',
+        'ᵣ' to 'r', 'ₛ' to 's', 'ₜ' to 't', 'ᵤ' to 'u', 'ᵥ' to 'v',
+        'ₓ' to 'x', 'ᵦ' to 'β', 'ᵧ' to 'γ', 'ᵨ' to 'ρ', 'ᵩ' to 'φ',
+        'ᵪ' to 'χ'
+    )
+
+    /**
+     * 节点管线总入口：归一化（Unicode 分数/上下标字形/√ 覆盖）→ 斜杠分数
+     * 转上下 → 分数/小数底数加括号。parse 与 proseNodes 都走这里，
+     * 容器节点（Frac/Sqrt/Sub/Sup/Group/Cases…）内部递归同一管线，
+     * 故 \frac{½}{2}、\sqrt{½}、log_{½}、cases 行内同样生效。
+     */
+    private fun normalizeNodes(nodes: List<Node>, prose: Boolean): List<Node> =
+        wrapPowerBases(convertSlashFractions(normalizeSequence(nodes, prose), prose))
+
+    private fun normalizeSequence(nodes: List<Node>, prose: Boolean): List<Node> {
+        // 容器内部先递归归一化
+        val mapped = nodes.map { node ->
+            when (node) {
+                is Node.Group -> Node.Group(normalizeNodes(node.children, prose))
+                is Node.Sub -> Node.Sub(normalizeNodes(node.children, prose))
+                is Node.Sup -> Node.Sup(normalizeNodes(node.children, prose))
+                is Node.Frac -> Node.Frac(
+                    normalizeNodes(node.num, prose), normalizeNodes(node.den, prose))
+                is Node.Sqrt -> Node.Sqrt(normalizeNodes(node.children, prose))
+                is Node.Vec -> Node.Vec(normalizeNodes(node.children, prose))
+                is Node.Blackboard ->
+                    Node.Blackboard(normalizeNodes(node.children, prose))
+                is Node.Cases -> Node.Cases(
+                    node.rows.map { normalizeNodes(it, prose) }, node.brace)
+                is Node.Sum -> Node.Sum(
+                    node.sub?.let { normalizeNodes(it, prose) },
+                    node.sup?.let { normalizeNodes(it, prose) })
+                is Node.Txt -> node
             }
         }
-        // 独立变量 l 显示为 ℓ，与大写 I / 数字 1 彻底区分（侧棱长为 ℓ）
-        return sb.toString().replace(Regex("(?<![A-Za-z])l(?![A-Za-z])"), "ℓ")
+        // 原子化：Txt 逐字拆开，½ 等转 Frac，分数斜线 ⁄/∕ 归一为 /
+        val atomic = mutableListOf<Node>()
+        for (node in mapped) {
+            if (node is Node.Txt) {
+                for (ch in node.s) {
+                    val vulgar = VULGAR_FRACTIONS[ch]
+                    when {
+                        vulgar != null -> atomic.add(
+                            Node.Frac(
+                                listOf(Node.Txt(vulgar.first)),
+                                listOf(Node.Txt(vulgar.second))))
+                        ch == '⁄' || ch == '∕' -> atomic.add(Node.Txt("/"))
+                        else -> atomic.add(Node.Txt(ch.toString()))
+                    }
+                }
+            } else {
+                atomic.add(node)
+            }
+        }
+        // 上/下标字形连排合并为真 Sup/Sub；¹⁄₂ 形态整体转横杠分数
+        val scripted = mutableListOf<Node>()
+        var i = 0
+        while (i < atomic.size) {
+            val node = atomic[i]
+            val glyph = (node as? Node.Txt)?.s?.singleOrNull()
+            when {
+                glyph != null && SUP_GLYPHS.containsKey(glyph) -> {
+                    val run = StringBuilder()
+                    var j = i
+                    while (j < atomic.size) {
+                        val g = (atomic[j] as? Node.Txt)?.s?.singleOrNull()
+                        val plain = g?.let { SUP_GLYPHS[it] } ?: break
+                        run.append(plain)
+                        j++
+                    }
+                    // ¹⁄₂：上标串 + / + 下标串 → Frac（横杠上下）
+                    val denRun = StringBuilder()
+                    var k = j
+                    if (k < atomic.size && atomic[k] == Node.Txt("/")) {
+                        k++
+                        while (k < atomic.size) {
+                            val g = (atomic[k] as? Node.Txt)?.s?.singleOrNull()
+                            val plain = g?.let { SUB_GLYPHS[it] } ?: break
+                            denRun.append(plain)
+                            k++
+                        }
+                    }
+                    if (denRun.isNotEmpty()) {
+                        scripted.add(
+                            Node.Frac(
+                                listOf(Node.Txt(run.toString())),
+                                listOf(Node.Txt(denRun.toString()))))
+                        i = k
+                    } else {
+                        scripted.add(Node.Sup(listOf(Node.Txt(run.toString()))))
+                        i = j
+                    }
+                }
+                glyph != null && SUB_GLYPHS.containsKey(glyph) -> {
+                    val run = StringBuilder()
+                    var j = i
+                    while (j < atomic.size) {
+                        val g = (atomic[j] as? Node.Txt)?.s?.singleOrNull()
+                        val plain = g?.let { SUB_GLYPHS[it] } ?: break
+                        run.append(plain)
+                        j++
+                    }
+                    scripted.add(Node.Sub(listOf(Node.Txt(run.toString()))))
+                    i = j
+                }
+                else -> {
+                    scripted.add(node)
+                    i++
+                }
+            }
+        }
+        return consumeRadicals(scripted, prose)
+    }
+
+    /**
+     * √ 字形 → Sqrt 节点，横线覆盖全部被开方数：
+     * √(2h/g) 括号内整体（含内部分数）、√3、√2gh、√gr 单项式整体、
+     * √a² 上标随被开方数、√½ 分数整体。此前 √ 只是普通字形，
+     * 后面的式子不在根号横线之下。
+     */
+    private fun consumeRadicals(nodes: List<Node>, prose: Boolean): List<Node> {
+        val out = mutableListOf<Node>()
+        var i = 0
+        while (i < nodes.size) {
+            val node = nodes[i]
+            if (node != Node.Txt("√") || i + 1 >= nodes.size) {
+                out.add(node)
+                i++
+                continue
+            }
+            val next = nodes[i + 1]
+            when {
+                next == Node.Txt("(") -> {
+                    var depth = 0
+                    var match = -1
+                    for (k in i + 1 until nodes.size) {
+                        if (nodes[k] == Node.Txt("(")) depth++
+                        if (nodes[k] == Node.Txt(")")) {
+                            depth--
+                            if (depth == 0) {
+                                match = k
+                                break
+                            }
+                        }
+                    }
+                    if (match < 0) {
+                        out.add(node)
+                        i++
+                    } else {
+                        val inner = nodes.subList(i + 2, match)
+                        out.add(Node.Sqrt(normalizeNodes(inner, prose)))
+                        i = match + 1
+                    }
+                }
+                next is Node.Frac || next is Node.Sqrt || next is Node.Group ||
+                next is Node.Vec || next is Node.Blackboard -> {
+                    out.add(Node.Sqrt(listOf(next)))
+                    i += 2
+                }
+                isCollectableTxt(next) && next != Node.Txt("√") -> {
+                    var j = i + 1
+                    while (j < nodes.size && isCollectableTxt(nodes[j]) &&
+                        nodes[j] != Node.Txt("√")) j++
+                    var radicand = nodes.subList(i + 1, j).toMutableList()
+                    // 尾随句号不进根号（√3. 句末）
+                    var trailingDot: Node? = null
+                    if (radicand.size > 1 && radicand.last() == Node.Txt(".")) {
+                        trailingDot = radicand.removeAt(radicand.lastIndex)
+                        j--
+                    }
+                    // √3sinθ：函数名不进根号，只覆盖前面的单项式
+                    val text = plainNodes(radicand)
+                    val funcAt = listOf("sin", "cos", "tan", "cot", "log", "ln", "lg", "exp")
+                        .mapNotNull { f ->
+                            val at = text.indexOf(f, 1)
+                            if (at > 0) at else null
+                        }.minOrNull()
+                    var remainder: List<Node> = emptyList()
+                    if (funcAt != null) {
+                        remainder = radicand.subList(funcAt, radicand.size).toList()
+                        radicand = radicand.subList(0, funcAt).toMutableList()
+                    }
+                    // √f(x)：函数式整体进根号
+                    if (remainder.isEmpty() && text.all { it.isLetter() } &&
+                        j < nodes.size && nodes[j] == Node.Txt("(")) {
+                        var depth = 0
+                        var match = -1
+                        for (k in j until nodes.size) {
+                            if (nodes[k] == Node.Txt("(")) depth++
+                            if (nodes[k] == Node.Txt(")")) {
+                                depth--
+                                if (depth == 0) {
+                                    match = k
+                                    break
+                                }
+                            }
+                        }
+                        if (match >= 0) {
+                            radicand.addAll(nodes.subList(j, match + 1))
+                            j = match + 1
+                        }
+                    }
+                    // √a² / √x₁：上下标随被开方数一起在横线之下
+                    if (remainder.isEmpty() && j < nodes.size &&
+                        (nodes[j] is Node.Sup || nodes[j] is Node.Sub)) {
+                        radicand.add(nodes[j])
+                        j++
+                    }
+                    out.add(Node.Sqrt(radicand))
+                    out.addAll(remainder)
+                    trailingDot?.let { out.add(it) }
+                    i = j
+                }
+                else -> {
+                    out.add(node)
+                    i++
+                }
+            }
+        }
+        return out
+    }
+
+    /**
+     * 分数/小数作底数带指数时加括号：(½)²、(\frac{1}{2})^2、(0.5)²、(0.5)^x。
+     * 已带括号的 (1/2)^2 底数是右括号，不重复加；整数/字母底数不加。
+     */
+    private fun wrapPowerBases(nodes: List<Node>): List<Node> {
+        val mapped = nodes.map { node ->
+            when (node) {
+                is Node.Group -> Node.Group(wrapPowerBases(node.children))
+                is Node.Sub -> Node.Sub(wrapPowerBases(node.children))
+                is Node.Sup -> Node.Sup(wrapPowerBases(node.children))
+                is Node.Frac -> Node.Frac(
+                    wrapPowerBases(node.num), wrapPowerBases(node.den))
+                is Node.Sqrt -> Node.Sqrt(wrapPowerBases(node.children))
+                is Node.Vec -> Node.Vec(wrapPowerBases(node.children))
+                is Node.Blackboard -> Node.Blackboard(wrapPowerBases(node.children))
+                is Node.Cases -> Node.Cases(
+                    node.rows.map { wrapPowerBases(it) }, node.brace)
+                is Node.Sum -> Node.Sum(
+                    node.sub?.let { wrapPowerBases(it) },
+                    node.sup?.let { wrapPowerBases(it) })
+                is Node.Txt -> node
+            }
+        }
+        val out = mutableListOf<Node>()
+        for (node in mapped) {
+            if (node is Node.Sup && out.isNotEmpty()) {
+                val prev = out.last()
+                if (prev is Node.Frac) {
+                    out[out.lastIndex] = Node.Txt("(")
+                    out.add(prev)
+                    out.add(Node.Txt(")"))
+                } else {
+                    // 小数底数：尾随 collectable 串以小数结尾（0.5、10.25、.5）
+                    var start = out.size
+                    while (start > 0 && isCollectableTxt(out[start - 1])) start--
+                    val runText = plainNodes(out.subList(start, out.size))
+                    val dec = Regex("""(?:\d+\.\d+|\.\d+)$""").find(runText)
+                    if (dec != null) {
+                        val decStart = out.size - dec.value.length
+                        // 小数前若紧贴字母（如 a0.5 的系数写法）仍只括小数部分
+                        if (decStart >= start) {
+                            out.add(decStart, Node.Txt("("))
+                            out.add(Node.Txt(")"))
+                        }
+                    }
+                }
+            }
+            out.add(node)
+        }
+        return out
     }
 
     private fun segContainsSubscript(seg: String): Boolean {
@@ -925,16 +1277,7 @@ private fun flattenNodes(nodes: List<Node>, builder: AtomBuilder) {
 /** 一段（无换行）散文+$...$公式 → 行内原子流。 */
 private fun inlineAtoms(paragraph: String): List<InlineAtom> {
     val builder = AtomBuilder()
-    val parts = Latex.decodeEntities(paragraph).split('$')
-    for ((idx, seg) in parts.withIndex()) {
-        if (seg.isEmpty()) continue
-        val nodes = when {
-            idx % 2 == 1 -> Latex.nodes(seg)
-            Latex.segHasLatex(seg) -> Latex.nodes(seg)
-            else -> Latex.proseNodes(seg)
-        }
-        flattenNodes(nodes, builder)
-    }
+    flattenNodes(Latex.mixedNodes(paragraph), builder)
     return builder.finish()
 }
 
@@ -1005,8 +1348,14 @@ fun LatexText(
 @Composable
 fun MathFormula(raw: String, modifier: Modifier = Modifier, fontSize: Float = 17f) {
     val style = MaterialTheme.typography.bodyLarge
-    Row(modifier, verticalAlignment = Alignment.CenterVertically) {
-        Latex.nodes(raw).forEach { MathNodeView(it, fontSize, style)}
+    // mixedNodes 与 LatexText/PDF 同管线：½、斜杠分数、√、log 下标、
+    // 分数/小数底数括号在公式搜索里同样生效；超宽公式横向滚动不裁切。
+    val nodes = remember(raw) { Latex.mixedNodes(raw) }
+    Row(
+        modifier.horizontalScroll(rememberScrollState()),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        nodes.forEach { MathNodeView(it, fontSize, style) }
     }
 }
 
@@ -1058,20 +1407,7 @@ private fun MathNodeView(node: Node, fontSize: Float, style: TextStyle) {
             )
             MathNodeRow(node.den, fontSize * 0.85f, style)
         }
-        is Node.Sqrt -> Row(
-            verticalAlignment = Alignment.Top,
-            modifier = Modifier.padding(horizontal = 1.dp)
-        ) {
-            MathText("√", fontSize * 1.05f, style)
-            Column(Modifier.width(IntrinsicSize.Max)) {
-                // 根号横线只覆盖被开方数宽度
-                Box(
-                    Modifier.fillMaxWidth().height(1.dp)
-                        .background(LocalContentColor.current)
-                )
-                MathNodeRow(node.children, fontSize, style)
-            }
-        }
+        is Node.Sqrt -> SqrtView(node, fontSize, style)
         is Node.Sum -> Column(horizontalAlignment = Alignment.CenterHorizontally) {
             node.sup?.let { MathNodeRow(it, fontSize * 0.62f, style)}
             MathText("∑", fontSize, style)
@@ -1083,6 +1419,38 @@ private fun MathNodeView(node: Node, fontSize: Float, style: TextStyle) {
             MathText(BLACKBOARD[txt]?: txt, fontSize, style)
         }
         is Node.Cases -> CasesView(node, fontSize, style)
+    }
+}
+
+/** 根号：Canvas 折线根号随被开方数高度拉伸，顶横线只覆盖被开方数宽度
+ * （含分数等高内容时根号不再矮一截、横线不缺口）。 */
+@Composable
+private fun SqrtView(node: Node.Sqrt, fontSize: Float, style: TextStyle) {
+    val color = LocalContentColor.current
+    Row(
+        Modifier.height(IntrinsicSize.Min).padding(horizontal = 1.dp),
+        verticalAlignment = Alignment.Top
+    ) {
+        Canvas(Modifier.width((fontSize * 0.55f).dp).fillMaxHeight()) {
+            val w = size.width
+            val h = size.height
+            val stroke = 1.4.dp.toPx()
+            val path = Path().apply {
+                moveTo(0f, h * 0.58f)
+                lineTo(w * 0.32f, h * 0.58f)
+                lineTo(w * 0.58f, h - stroke)
+                lineTo(w * 0.92f, stroke)
+                lineTo(w, stroke)
+            }
+            drawPath(path, color, style = Stroke(width = stroke, cap = StrokeCap.Round))
+        }
+        Column(Modifier.width(IntrinsicSize.Max)) {
+            Box(
+                Modifier.fillMaxWidth().height(1.dp)
+                    .background(color)
+            )
+            MathNodeRow(node.children, fontSize, style)
+        }
     }
 }
 

@@ -74,7 +74,7 @@
    "year": 2024
   },
   {
-   "analysis": "AB、BC电压相等均为3.5V，两段电流相等，由R的U-I曲线得电流1.5mA时R电压2V，R=2/0.0015≈1333Ω。选BC。",
+   "analysis": "AB、BC电压相等均为3.5V，两段电流相等，由R的U-I曲线得电流1.5mA时R电压2V，R=$\\frac{2}{0}$.0015≈1333Ω。选BC。",
    "answer": "BC",
    "checkpointTags": [
     "非线性元件的 U-I 图像",
@@ -234,7 +234,7 @@
    "year": 2024
   },
   {
-   "analysis": "R1最大时R1=U/I=2/0.1=20Ω，A对。由U=E−I(r+R2)，截距E=2.5V，斜率绝对值r+R2=5Ω，故r、R2都小于5Ω，B、C、D错。选A。",
+   "analysis": "R1最大时R1=U/I=$\\frac{2}{0}$.1=20Ω，A对。由U=E−I(r+R2)，截距E=2.5V，斜率绝对值r+R2=5Ω，故r、R2都小于5Ω，B、C、D错。选A。",
    "answer": "A",
    "checkpointTags": [
     "电源的 U-I 图像",

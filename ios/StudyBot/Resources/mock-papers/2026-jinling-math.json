@@ -39,13 +39,13 @@
    ]
   },
   {
-   "analysis": "官方答案A。z=(3-6i)/(2+i)=(3-6i)(2-i)/5=-3i，故|z|=3。",
+   "analysis": "官方答案A。z=$\\frac{3-6i}{2+i}$=(3-6i)(2-i)/5=-3i，故|z|=3。",
    "answer": "A",
    "id": "mock-2026-jinling-math-2",
    "no": 2,
    "options": [
     "A. 3",
-    "B. 9/5",
+    "B. $\\frac{9}{5}$",
     "C. 1",
     "D. 5"
    ],
@@ -128,21 +128,21 @@
    ]
   },
   {
-   "analysis": "官方答案B。sin(2α+π/4)=sin[2(α-π/8)+π/2]=cos2(α-π/8)=2·(1/9)-1=-7/9。",
+   "analysis": "官方答案B。sin(2α+π/4)=sin[2(α-π/8)+π/2]=cos2(α-π/8)=2·($\\frac{1}{9}$)-1=-$\\frac{7}{9}$。",
    "answer": "B",
    "id": "mock-2026-jinling-math-5",
    "no": 5,
    "options": [
-    "A. 7/9",
-    "B. -7/9",
-    "C. 2√2/9",
-    "D. -2√2/9"
+    "A. $\\frac{7}{9}$",
+    "B. -$\\frac{7}{9}$",
+    "C. 2$\\frac{\\sqrt{2}}{9}$",
+    "D. -2$\\frac{\\sqrt{2}}{9}$"
    ],
    "paperId": "mock-2026-jinling-math",
    "province": "江苏省南京市",
    "score": 5,
    "source": "2026年江苏省南京市金陵中学高三数学模拟卷（3月适应性训练）第5题",
-   "stem": "5. 已知角α满足cos(α-π/8)=-1/3，则sin(2α+π/4)=（ ）",
+   "stem": "5. 已知角α满足cos(α-π/8)=-$\\frac{1}{3}$，则sin(2α+π/4)=（ ）",
    "subject": "数学",
    "tags": [
     "三角恒等变换",
@@ -157,7 +157,7 @@
    ]
   },
   {
-   "analysis": "官方答案B。sin((A+B)/2)=cos(C/2)，由正弦定理得sinB·cos(C/2)=sinC·sinB=2sin(C/2)cos(C/2)sinB，约去sinB、cos(C/2)得sin(C/2)=1/2，故C=π/3。",
+   "analysis": "官方答案B。sin((A+B)/2)=cos(C/2)，由正弦定理得sinB·cos(C/2)=sinC·sinB=2sin(C/2)cos(C/2)sinB，约去sinB、cos(C/2)得sin(C/2)=$\\frac{1}{2}$，故C=π/3。",
    "answer": "B",
    "id": "mock-2026-jinling-math-6",
    "no": 6,
@@ -186,7 +186,7 @@
    ]
   },
   {
-   "analysis": "官方答案B。A在直线2x-y+2=0上，|OA|≥2√5/5；B在直线x+2y-4=0上，|OB|≥4√5/5；故|OA|²+|OB|²≥4/5+16/5=4，等号成立时A、B位置唯一，(s,t)唯一。A、C、D均不能唯一确定(s,t)（如D仅表示OA与OB同向，仍有无穷多组）。",
+   "analysis": "官方答案B。A在直线2x-y+2=0上，|OA|≥2$\\frac{\\sqrt{5}}{5}$；B在直线x+2y-4=0上，|OB|≥4$\\frac{\\sqrt{5}}{5}$；故|OA|²+|OB|²≥$\\frac{4}{5}$+$\\frac{16}{5}$=4，等号成立时A、B位置唯一，(s,t)唯一。A、C、D均不能唯一确定(s,t)（如D仅表示OA与OB同向，仍有无穷多组）。",
    "answer": "B",
    "id": "mock-2026-jinling-math-7",
    "no": 7,
@@ -214,7 +214,7 @@
    ]
   },
   {
-   "analysis": "官方答案A。由xlny=zx得z=lny，即y=e^z>z（e^z>z对z>0恒成立）；由ye^z=zx得x=e^(2z)/z，x-y=e^z(e^z-z)/z>0，故x>y>z。",
+   "analysis": "官方答案A。由xlny=zx得z=lny，即y=e^z>z（e^z>z对z>0恒成立）；由ye^z=zx得x=e^{2z}/z，x-y=e^z(e^z-z)/z>0，故x>y>z。",
    "answer": "A",
    "id": "mock-2026-jinling-math-8",
    "no": 8,
@@ -244,7 +244,7 @@
    ]
   },
   {
-   "analysis": "官方答案AD。回归系数28>0，A正确；6×40%=2.4，第40百分位数为第3个数据43，B错误；x̄=3.5，ȳ=211/3，得ŷ=28x-83/3，x=3时残差绝对值40/3，x=2时为10/3更小，C错误；散点呈指数增长趋势，D正确。",
+   "analysis": "官方答案AD。回归系数28>0，A正确；6×40%=2.4，第40百分位数为第3个数据43，B错误；x̄=3.5，ȳ=211/3，得ŷ=28x-$\\frac{83}{3}$，x=3时残差绝对值$\\frac{40}{3}$，x=2时为$\\frac{10}{3}$更小，C错误；散点呈指数增长趋势，D正确。",
    "answer": "AD",
    "id": "mock-2026-jinling-math-9",
    "no": 9,
@@ -252,7 +252,7 @@
     "A. y与x成正相关",
     "B. 样本数据y的第40百分位数为34",
     "C. 当x=3时，残差的绝对值最小",
-    "D. 用模型y=e^(nx+m)描述y与x的关系更合适"
+    "D. 用模型y=e^{nx+m}描述y与x的关系更合适"
    ],
    "paperId": "mock-2026-jinling-math",
    "province": "江苏省南京市",
@@ -433,7 +433,7 @@
    "province": "江苏省南京市",
    "score": 13,
    "source": "2026年江苏省南京市金陵中学高三数学模拟卷（3月适应性训练）第15题",
-   "stem": "15. 记Sₙ是公差不为0的等差数列{aₙ}的前n项和，若a₃=S₅，a₂a₄=S₄．(1)求{aₙ}的通项公式；(2)设bₙ=(aₙ+3)/2^(n+1)，记Tₙ为数列{bₙ}的前n项和，证明：∀n∈N*，Tₙ<2．",
+   "stem": "15. 记Sₙ是公差不为0的等差数列{aₙ}的前n项和，若a₃=S₅，a₂a₄=S₄．(1)求{aₙ}的通项公式；(2)设bₙ=(aₙ+3)/2^{n+1}，记Tₙ为数列{bₙ}的前n项和，证明：∀n∈N*，Tₙ<2．",
    "subject": "数学",
    "tags": [
     "全称量词",
@@ -459,7 +459,7 @@
    ]
   },
   {
-   "analysis": "官方答案如上。P(M)=5/7，P(MN)=1/7，故P(N|M)=1/5；P(N)=3/7≠P(N|M)，M与N不独立。专利产出大于6件的企业有4家，X服从超几何分布，期望12/7。",
+   "analysis": "官方答案如上。P(M)=$\\frac{5}{7}$，P(MN)=$\\frac{1}{7}$，故P(N|M)=$\\frac{1}{5}$；P(N)=$\\frac{3}{7}$≠P(N|M)，M与N不独立。专利产出大于6件的企业有4家，X服从超几何分布，期望$\\frac{12}{7}$。",
    "answer": "(1)(i)1/5；(ii)不相互独立；(2)X的分布列为P(X=0)=1/35，P(X=1)=12/35，P(X=2)=18/35，P(X=3)=4/35，E(X)=12/7",
    "id": "mock-2026-jinling-math-16",
    "no": 16,
@@ -493,7 +493,7 @@
    ]
   },
   {
-   "analysis": "官方答案如上。(1)f在x=1处切线y=x-1，与g联立得2ax²-3x+1=0，判别式9-8a=0，a=9/8。(2)(i)交点方程化为lnx-2ax+2=0，令h(x)=lnx-2ax+2，最大值h(1/(2a))=1-ln(2a)>0得0<a<e/2。(ii)两式相加、相减消去a，记t=x₂/x₁≥2，得ln(x₁x₂)+4=(t+1)lnt/(t-1)≥3ln2，故x₁x₂≥8/e⁴，x₁+x₂>2√(x₁x₂)=4√2/e²。",
+   "analysis": "官方答案如上。(1)f在x=1处切线y=x-1，与g联立得2ax²-3x+1=0，判别式9-8a=0，a=$\\frac{9}{8}$。(2)(i)交点方程化为lnx-2ax+2=0，令h(x)=lnx-2ax+2，最大值h(1/(2a))=1-ln(2a)>0得0<a<e/2。(ii)两式相加、相减消去a，记t=x₂/x₁≥2，得ln(x₁x₂)+4=(t+1)lnt/(t-1)≥3ln2，故x₁x₂≥8/e⁴，x₁+x₂>2√(x₁x₂)=4√2/e²。",
    "answer": "(1)a=9/8；(2)(i)0<a<e/2；(ii)证明见解析",
    "id": "mock-2026-jinling-math-17",
    "no": 17,
@@ -527,7 +527,7 @@
    ]
   },
   {
-   "analysis": "官方答案如上。(1)△BCD中∠BDC=30°，BC=√(2-√3)=(√6-√2)/2=BE，∠DBE=45°，由正弦定理得DE=√3-1。(2)(i)β+2γ=π，得1-4cos²γ=2cosβ-1；由余弦定理化简得BC²=1-DE，故左边等于DE；又cosα=AD/2，cos(α+β)=DE/(2AD)，右边也等于DE。(ii)由(i)整理得cos(2α+β)=-1/2，结合0<2α+β<π得2α+β=2π/3。",
+   "analysis": "官方答案如上。(1)△BCD中∠BDC=30°，BC=√(2-√3)=(√6-√2)/2=BE，∠DBE=45°，由正弦定理得DE=√3-1。(2)(i)β+2γ=π，得1-4cos²γ=2cosβ-1；由余弦定理化简得BC²=1-DE，故左边等于DE；又cosα=AD/2，cos(α+β)=DE/(2AD)，右边也等于DE。(ii)由(i)整理得cos(2α+β)=-$\\frac{1}{2}$，结合0<2α+β<π得2α+β=2π/3。",
    "answer": "(1)DE=√3-1；(2)(i)证明见解析；(ii)2α+β=2π/3",
    "id": "mock-2026-jinling-math-18",
    "no": 18,
@@ -556,7 +556,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"115.3\" y1=\"228.0\" x2=\"115.3\" y2=\"98.7\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"115.3\" y1=\"98.7\" x2=\"132.7\" y2=\"34.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"132.7\" y1=\"34.0\" x2=\"244.7\" y2=\"98.7\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"244.7\" y1=\"98.7\" x2=\"115.3\" y2=\"228.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"115.3\" y1=\"98.7\" x2=\"244.7\" y2=\"98.7\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"115.3\" y1=\"228.0\" x2=\"162.7\" y2=\"51.3\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"115.3\" y1=\"98.7\" x2=\"162.7\" y2=\"51.3\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"111.5\" y=\"244.4\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">A</text><text x=\"102.4\" y=\"101.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">B</text><text x=\"128.8\" y=\"25.6\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">C</text><text x=\"257.7\" y=\"102.2\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">D</text><text x=\"164.8\" y=\"42.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">E</text></svg>"
   },
   {
-   "analysis": "官方答案如上。(1)短半轴b=√3，离心率1/2得长半轴a=2，长轴长4，椭圆方程x²/4+y²/3=1，母线OO₁=3。(2)(i)设M(x₁,y₁)，N(x₂,y₂)，Q(x₀,y₀)，由S为MN与OQ的共同中点得x₀=-8ab/(3+4a²)，y₀=6b/(3+4a²)，代入椭圆方程化简得4b²=3+4a²。(ii)O到MN的距离d=|b|/√(1+a²)≥√3/2，由OO₁⊥底面及三垂线关系得h=3d/√(9+d²)，随d增大而增大，d最小时h最小，为3√13/13。",
+   "analysis": "官方答案如上。(1)短半轴b=√3，离心率$\\frac{1}{2}$得长半轴a=2，长轴长4，椭圆方程x²/4+y²/3=1，母线OO₁=3。(2)(i)设M(x₁,y₁)，N(x₂,y₂)，Q(x₀,y₀)，由S为MN与OQ的共同中点得x₀=-8ab/(3+4a²)，y₀=6b/(3+4a²)，代入椭圆方程化简得4b²=3+4a²。(ii)O到MN的距离d=|b|/√(1+a²)≥$\\frac{\\sqrt{3}}{2}$，由OO₁⊥底面及三垂线关系得h=3d/√(9+d²)，随d增大而增大，d最小时h最小，为3$\\frac{\\sqrt{13}}{13}$。",
    "answer": "(1)长轴长为4；(2)(i)4b²=3+4a²；(ii)h的最小值为3√13/13",
    "id": "mock-2026-jinling-math-19",
    "no": 19,

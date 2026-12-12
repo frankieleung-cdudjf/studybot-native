@@ -132,13 +132,13 @@
    "year": 2024
   },
   {
-   "analysis": "双验（官方答案C，独立复算一致）：由图示数值C(s)+2H₂(g)===CH₄(g) ΔH=890.3-965.1=-74.8 kJ·mol⁻¹；CO(g)+½O₂(g)===CO₂(g) ΔH=854.5-965.1=-110.6 kJ·mol⁻¹，C正确；B、D由图示信息不能得出。故选C。",
+   "analysis": "双验（官方答案C，独立复算一致）：由图示数值C(s)+2H₂(g)===CH₄(g) ΔH=890.3-965.1=-74.8 kJ·mol⁻¹；CO(g)+$\\frac{1}{2}$O₂(g)===CO₂(g) ΔH=854.5-965.1=-110.6 kJ·mol⁻¹，C正确；B、D由图示信息不能得出。故选C。",
    "answer": "C",
    "checkpointTags": [
     "焓变与图像（能量—反应过程图）",
     "燃烧热（定义、条件、计算）"
    ],
-   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M60 200 L60 40 M60 200 L520 200\"/><path d=\"M90 80 L200 80 M300 140 L410 140\" stroke=\"#2471a3\"/><path d=\"M200 80 L300 140\" stroke=\"#c0392b\" stroke-dasharray=\"5 4\"/><text x=\"70\" y=\"30\" fill=\"#222\" stroke=\"none\">能量</text><text x=\"90\" y=\"70\" fill=\"#222\" stroke=\"none\">C(s)+2H₂(g)/CO(g)+½O₂(g)</text><text x=\"300\" y=\"130\" fill=\"#222\" stroke=\"none\">CH₄(g)/CO₂(g)</text><text x=\"200\" y=\"180\" fill=\"#222\" stroke=\"none\">ΔH(CH₄生成)=-74.8  ΔH(CO燃烧)=-110.6 kJ·mol⁻¹</text><text x=\"150\" y=\"228\" fill=\"#222\" stroke=\"none\">含碳化合物转化能量关系示意(据原解析数值重绘)</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M60 200 L60 40 M60 200 L520 200\"/><path d=\"M90 80 L200 80 M300 140 L410 140\" stroke=\"#2471a3\"/><path d=\"M200 80 L300 140\" stroke=\"#c0392b\" stroke-dasharray=\"5 4\"/><text x=\"70\" y=\"30\" fill=\"#222\" stroke=\"none\">能量</text><text x=\"90\" y=\"70\" fill=\"#222\" stroke=\"none\">C(s)+2H₂(g)/CO(g)+¹⁄₂O₂(g)</text><text x=\"300\" y=\"130\" fill=\"#222\" stroke=\"none\">CH₄(g)/CO₂(g)</text><text x=\"200\" y=\"180\" fill=\"#222\" stroke=\"none\">ΔH(CH₄生成)=-74.8  ΔH(CO燃烧)=-110.6 kJ·mol⁻¹</text><text x=\"150\" y=\"228\" fill=\"#222\" stroke=\"none\">含碳化合物转化能量关系示意(据原解析数值重绘)</text></svg>",
    "id": "mock-2024-chem-xuanbi1-ch1-chapter-test-yeyu-6",
    "no": 6,
    "options": [
@@ -331,7 +331,7 @@
    "province": "全国（章节卷）",
    "score": 3,
    "source": "化学专项·选择性必修一第一章章末检测（反应热）（夜雨聆风学习网公开源）第14题",
-   "stem": "丙烯是重要的有机化工原料，烯烃歧化法主要反应为C₄H₈(g)+C₂H₄(g)===2C₃H₆(g)。已知：①C₂H₄(g)+3O₂(g)===2CO₂(g)+2H₂O(l) ΔH₁=-1411 kJ·mol⁻¹；②C₃H₆(g)+9/2O₂(g)===3CO₂(g)+3H₂O(l) ΔH₂=-2049 kJ·mol⁻¹；③C₄H₈(g)+6O₂(g)===4CO₂(g)+4H₂O(l) ΔH₃=-2539 kJ·mol⁻¹（②氧气系数据配平还原）。下列说法不正确的是（　　）",
+   "stem": "丙烯是重要的有机化工原料，烯烃歧化法主要反应为C₄H₈(g)+C₂H₄(g)===2C₃H₆(g)。已知：①C₂H₄(g)+3O₂(g)===2CO₂(g)+2H₂O(l) ΔH₁=-1411 kJ·mol⁻¹；②C₃H₆(g)+$\\frac{9}{2}$O₂(g)===3CO₂(g)+3H₂O(l) ΔH₂=-2049 kJ·mol⁻¹；③C₄H₈(g)+6O₂(g)===4CO₂(g)+4H₂O(l) ΔH₃=-2539 kJ·mol⁻¹（②氧气系数据配平还原）。下列说法不正确的是（　　）",
    "subject": "化学",
    "tags": [
     "选择性必修第一册 · 第一章 化学反应的热效应",
@@ -408,7 +408,7 @@
    "province": "全国（章节卷）",
    "score": 13,
    "source": "化学专项·选择性必修一第一章章末检测（反应热）（夜雨聆风学习网公开源）第18题",
-   "stem": "（13分）（1）下列反应中属于吸热反应的是____。A.Na₂O与水反应 B.甲烷燃烧 C.CaCO₃受热分解 D.锌与盐酸反应（2）①键能/(kJ·mol⁻¹)：H—H 436、O==O 498、O—H 463.4（表格转述），则2H₂(g)+O₂(g)===2H₂O(g) ΔH=____kJ·mol⁻¹。②反应A+B===C+D中各物质所含能量为E_A、E_B、E_C、E_D，该反应ΔH=____。③已知2Na(s)+½O₂(g)===Na₂O(s) ΔH=-414 kJ·mol⁻¹，2Na(s)+O₂(g)===Na₂O₂(s) ΔH=-511 kJ·mol⁻¹（氧气系数据配平还原），写出Na₂O₂与Na反应生成Na₂O的热化学方程式。④测量盐酸与NaOH溶液反应热量变化，若取50 mL 0.50 mol·L⁻¹盐酸，还需加入____。A.50 mL 0.50 mol·L⁻¹ NaOH溶液 B.50 mL 0.55 mol·L⁻¹ NaOH溶液 C.1.0 g NaOH固体",
+   "stem": "（13分）（1）下列反应中属于吸热反应的是____。A.Na₂O与水反应 B.甲烷燃烧 C.CaCO₃受热分解 D.锌与盐酸反应（2）①键能/(kJ·mol⁻¹)：H—H 436、O==O 498、O—H 463.4（表格转述），则2H₂(g)+O₂(g)===2H₂O(g) ΔH=____kJ·mol⁻¹。②反应A+B===C+D中各物质所含能量为E_A、E_B、E_C、E_D，该反应ΔH=____。③已知2Na(s)+$\\frac{1}{2}$O₂(g)===Na₂O(s) ΔH=-414 kJ·mol⁻¹，2Na(s)+O₂(g)===Na₂O₂(s) ΔH=-511 kJ·mol⁻¹（氧气系数据配平还原），写出Na₂O₂与Na反应生成Na₂O的热化学方程式。④测量盐酸与NaOH溶液反应热量变化，若取50 mL 0.50 mol·L⁻¹盐酸，还需加入____。A.50 mL 0.50 mol·L⁻¹ NaOH溶液 B.50 mL 0.55 mol·L⁻¹ NaOH溶液 C.1.0 g NaOH固体",
    "subject": "化学",
    "tags": [
     "选择性必修第一册 · 第一章 化学反应的热效应",

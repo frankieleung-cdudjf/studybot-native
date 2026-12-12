@@ -163,8 +163,8 @@ fun QuestionCard(
             }
             if (q.figureNote.isNotBlank()) {
                 Spacer(Modifier.height(6.dp))
-                Text(q.figureNote, style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant)
+                LatexText(q.figureNote, style = MaterialTheme.typography.bodySmall
+                    .copy(color = MaterialTheme.colorScheme.onSurfaceVariant))
             }
             Spacer(Modifier.height(8.dp))
 

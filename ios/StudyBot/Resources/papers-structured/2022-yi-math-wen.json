@@ -95,7 +95,7 @@
    ]
   },
   {
-   "analysis": "甲的中位数为 $(7.3+7.5)/2=7.4$，A 正确；乙的总和为 136.1，平均数 $136.1/16\\approx8.51>8$，B 正确；甲大于 8 的有 6 个，概率估计值为 $6/16=0.375<0.4$，C 错误；乙大于 8 的有 13 个，概率估计值为 $13/16=0.8125>0.6$，D 正确。故选 C。",
+   "analysis": "甲的中位数为 $(7.3+7.5)/2=7.4$，A 正确；乙的总和为 136.1，平均数 $136.1/16\\approx8.51>8$，B 正确；甲大于 8 的有 6 个，概率估计值为 $\\frac{6}{16}=0.375<0.4$，C 错误；乙大于 8 的有 13 个，概率估计值为 $\\frac{13}{16}=0.8125>0.6$，D 正确。故选 C。",
    "answer": "C",
    "id": "2022-YB-W-MATH-04",
    "no": 4,
@@ -182,7 +182,7 @@
    ]
   },
   {
-   "analysis": "第 1 次循环：$b=3$，$a=2$，$n=2$，$|9/4-2|=0.25\\ge0.01$；第 2 次：$b=7$，$a=5$，$n=3$，$|49/25-2|=0.04\\ge0.01$；第 3 次：$b=17$，$a=12$，$n=4$，$|289/144-2|\\approx0.0069<0.01$，输出 $n=4$，选 B。",
+   "analysis": "第 1 次循环：$b=3$，$a=2$，$n=2$，$|\\frac{9}{4}-2|=0.25\\ge0.01$；第 2 次：$b=7$，$a=5$，$n=3$，$|\\frac{49}{25}-2|=0.04\\ge0.01$；第 3 次：$b=17$，$a=12$，$n=4$，$|289/144-2|\\approx0.0069<0.01$，输出 $n=4$，选 B。",
    "answer": "B",
    "id": "2022-YB-W-MATH-07",
    "no": 7,
@@ -274,7 +274,7 @@
    ]
   },
   {
-   "analysis": "设首项为 $a$，公比为 $q$。$a(1+q+q^2)=168$，$aq-aq^4=aq(1-q^3)=42$，两式相除得 $q(1-q)=1/4$，解得 $q=1/2$，$a=96$，$a_6=96\\times(1/2)^5=3$，选 D。",
+   "analysis": "设首项为 $a$，公比为 $q$。$a(1+q+q^2)=168$，$aq-aq^4=aq(1-q^3)=42$，两式相除得 $q(1-q)=\\frac{1}{4}$，解得 $q=\\frac{1}{2}$，$a=96$，$a_6=96\\times(\\frac{1}{2})^5=3$，选 D。",
    "answer": "D",
    "id": "2022-YB-W-MATH-10",
    "no": 10,
@@ -394,7 +394,7 @@
    ]
   },
   {
-   "analysis": "从 5 名同学中选 3 名共 $C_5^3=10$ 种，甲、乙都入选的选法为 $C_3^1=3$ 种，概率为 $3/10=0.3$。",
+   "analysis": "从 5 名同学中选 3 名共 $C_5^3=10$ 种，甲、乙都入选的选法为 $C_3^1=3$ 种，概率为 $\\frac{3}{10}=0.3$。",
    "answer": "0.3",
    "id": "2022-YB-W-MATH-14",
    "no": 14,
@@ -441,7 +441,7 @@
    ]
   },
   {
-   "analysis": "由 $f(0)=0$ 得 $\\ln|a+1|+b=0$；由 $f(-x)=-f(x)$ 得 $\\left|a+\\dfrac{1}{1+x}\\right|\\left|a+\\dfrac{1}{1-x}\\right|=e^{-2b}$ 为常数，而乘积 $=a^2+\\dfrac{2a+1}{1-x^2}$，故 $2a+1=0$，$a=-\\frac{1}{2}$，此时乘积为 $1/4$，$b=\\ln2$。检验：$f(x)=\\ln\\left|\\dfrac{1+x}{1-x}\\right|$，定义域 $(-1,1)$，为奇函数。",
+   "analysis": "由 $f(0)=0$ 得 $\\ln|a+1|+b=0$；由 $f(-x)=-f(x)$ 得 $\\left|a+\\dfrac{1}{1+x}\\right|\\left|a+\\dfrac{1}{1-x}\\right|=e^{-2b}$ 为常数，而乘积 $=a^2+\\dfrac{2a+1}{1-x^2}$，故 $2a+1=0$，$a=-\\frac{1}{2}$，此时乘积为 $\\frac{1}{4}$，$b=\\ln2$。检验：$f(x)=\\ln\\left|\\dfrac{1+x}{1-x}\\right|$，定义域 $(-1,1)$，为奇函数。",
    "answer": "$a=-\\dfrac{1}{2}$，$b=\\ln2$",
    "id": "2022-YB-W-MATH-16",
    "no": 16,
@@ -491,7 +491,7 @@
    ]
   },
   {
-   "analysis": "（1）在 $\\triangle ABD$ 与 $\\triangle CBD$ 中，$AD=CD$，$\\angle ADB=\\angle BDC$，$BD$ 为公共边，故 $\\triangle ABD\\cong\\triangle CBD$，$AB=CB$。$E$ 为 $AC$ 中点，$AD=CD$ 得 $DE\\perp AC$，$AB=CB$ 得 $BE\\perp AC$，故 $AC\\perp$ 平面 $BED$；$AC\\subset$ 平面 $ACD$，故平面 $BED\\perp$ 平面 $ACD$。（2）$AB=CB$ 且 $\\angle ACB=60°$，故 $\\triangle ABC$ 为等边三角形，$AC=2$；$\\triangle ADC$ 为等腰直角三角形，$DE=1$；$BE=\\sqrt{AB^2-AE^2}=\\sqrt{3}$，$DE^2+BE^2=BD^2$，故 $DE\\perp BE$。$AC\\perp$ 平面 $BED$，$F$ 到 $AC$ 的距离等于 $FE$，故 $\\triangle AFC$ 面积最小时 $FE\\perp BD$，$FE_{\\min}=DE\\cdot BE/BD=\\sqrt{3}/2$，此时 $BF=BE^2/BD=3/2$。$DE\\perp AC$ 且 $DE\\perp BE$，故 $DE\\perp$ 平面 $ABC$，$D$ 到平面 $ABC$ 的距离为 $DE=1$；$B$ 在平面 $ABC$ 内，故 $F$ 到平面 $ABC$ 的距离为 $(BF/BD)\\times1=3/4$。$S_{\\triangle ABC}=\\sqrt{3}$，体积 $V=\\frac{1}{3}\\times\\sqrt{3}\\times\\frac{3}{4}=\\frac{\\sqrt{3}}{4}$。",
+   "analysis": "（1）在 $\\triangle ABD$ 与 $\\triangle CBD$ 中，$AD=CD$，$\\angle ADB=\\angle BDC$，$BD$ 为公共边，故 $\\triangle ABD\\cong\\triangle CBD$，$AB=CB$。$E$ 为 $AC$ 中点，$AD=CD$ 得 $DE\\perp AC$，$AB=CB$ 得 $BE\\perp AC$，故 $AC\\perp$ 平面 $BED$；$AC\\subset$ 平面 $ACD$，故平面 $BED\\perp$ 平面 $ACD$。（2）$AB=CB$ 且 $\\angle ACB=60°$，故 $\\triangle ABC$ 为等边三角形，$AC=2$；$\\triangle ADC$ 为等腰直角三角形，$DE=1$；$BE=\\sqrt{AB^2-AE^2}=\\sqrt{3}$，$DE^2+BE^2=BD^2$，故 $DE\\perp BE$。$AC\\perp$ 平面 $BED$，$F$ 到 $AC$ 的距离等于 $FE$，故 $\\triangle AFC$ 面积最小时 $FE\\perp BD$，$FE_{\\min}=DE\\cdot BE/BD=\\sqrt{3}/2$，此时 $BF=BE^2/BD=\\frac{3}{2}$。$DE\\perp AC$ 且 $DE\\perp BE$，故 $DE\\perp$ 平面 $ABC$，$D$ 到平面 $ABC$ 的距离为 $DE=1$；$B$ 在平面 $ABC$ 内，故 $F$ 到平面 $ABC$ 的距离为 $(BF/BD)\\times1=\\frac{3}{4}$。$S_{\\triangle ABC}=\\sqrt{3}$，体积 $V=\\frac{1}{3}\\times\\sqrt{3}\\times\\frac{3}{4}=\\frac{\\sqrt{3}}{4}$。",
    "answer": "（1）证明见解析；（2）$\\dfrac{\\sqrt{3}}{4}$",
    "id": "2022-YB-W-MATH-18",
    "no": 18,
@@ -580,7 +580,7 @@
    ]
   },
   {
-   "analysis": "（1）设 $E$：$x^2/m+y^2/n=1$（$m,n>0$）。过 $A(0,-2)$ 得 $n=4$；过 $B(3/2,-1)$ 得 $(9/4)/m+1/4=1$，$m=3$，故 $E$：$x^2/3+y^2/4=1$。（2）①若过 $P$ 的直线斜率不存在，直线为 $x=1$，交 $E$ 于 $(1,\\pm2\\sqrt{6}/3)$。过 $M$ 的水平线与线段 $AB$ 相交的只能是 $M(1,-2\\sqrt{6}/3)$，$N(1,2\\sqrt{6}/3)$；$AB$：$y=\\frac{2}{3}x-2$，得 $T(3-\\sqrt{6},-2\\sqrt{6}/3)$，由 $\\overrightarrow{MT}=\\overrightarrow{TH}$得 $H(5-2\\sqrt{6},-2\\sqrt{6}/3)$，直线 $HN$ 的斜率为 $(2\\sqrt{6}+6)/3$，过点 $(0,-2)$。②若斜率存在，设直线为 $y=k(x-1)-2$（$k\\ne0$），$M(x_1,y_1)$，$N(x_2,y_2)$。由 $T$ 在 $AB$ 上且 $y_T=y_1$ 得 $T\\left(\\frac{3}{2}(y_1+2),y_1\\right)$，由 $\\overrightarrow{MT}=\\overrightarrow{TH}$ 得 $H(3(y_1+2)-x_1,y_1)$。联立直线与 $E$ 得 $(4+3k^2)x^2-6k(k+2)x+3(k+2)^2-12=0$，$x_1+x_2=\\frac{6k(k+2)}{4+3k^2}$，$x_1x_2=\\frac{3(k^2+4k)}{4+3k^2}$。由 $y_1+2=k(x_1-1)$，$y_2+2=k(x_2-1)$，$A$，$H$，$N$ 共线等价于 $(3k(x_1-1)-x_1)(x_2-1)=x_2(x_1-1)$，即 $3k(x_1-1)(x_2-1)=2x_1x_2-x_1-x_2$；代入韦达定理，两边均为 $\\frac{12k}{4+3k^2}$，等式成立。故直线 $HN$ 过定点 $A(0,-2)$。（注：$k=0$ 时直线 $y=-2$ 与 $E$ 切于 $A$，为退化情形，不单独讨论。）",
+   "analysis": "（1）设 $E$：$x^2/m+y^2/n=1$（$m,n>0$）。过 $A(0,-2)$ 得 $n=4$；过 $B(\\frac{3}{2},-1)$ 得 $(\\frac{9}{4})/m+\\frac{1}{4}=1$，$m=3$，故 $E$：$x^2/3+y^2/4=1$。（2）①若过 $P$ 的直线斜率不存在，直线为 $x=1$，交 $E$ 于 $(1,\\pm2\\sqrt{6}/3)$。过 $M$ 的水平线与线段 $AB$ 相交的只能是 $M(1,-2\\sqrt{6}/3)$，$N(1,2\\sqrt{6}/3)$；$AB$：$y=\\frac{2}{3}x-2$，得 $T(3-\\sqrt{6},-2\\sqrt{6}/3)$，由 $\\overrightarrow{MT}=\\overrightarrow{TH}$得 $H(5-2\\sqrt{6},-2\\sqrt{6}/3)$，直线 $HN$ 的斜率为 $(2\\sqrt{6}+6)/3$，过点 $(0,-2)$。②若斜率存在，设直线为 $y=k(x-1)-2$（$k\\ne0$），$M(x_1,y_1)$，$N(x_2,y_2)$。由 $T$ 在 $AB$ 上且 $y_T=y_1$ 得 $T\\left(\\frac{3}{2}(y_1+2),y_1\\right)$，由 $\\overrightarrow{MT}=\\overrightarrow{TH}$ 得 $H(3(y_1+2)-x_1,y_1)$。联立直线与 $E$ 得 $(4+3k^2)x^2-6k(k+2)x+3(k+2)^2-12=0$，$x_1+x_2=\\frac{6k(k+2)}{4+3k^2}$，$x_1x_2=\\frac{3(k^2+4k)}{4+3k^2}$。由 $y_1+2=k(x_1-1)$，$y_2+2=k(x_2-1)$，$A$，$H$，$N$ 共线等价于 $(3k(x_1-1)-x_1)(x_2-1)=x_2(x_1-1)$，即 $3k(x_1-1)(x_2-1)=2x_1x_2-x_1-x_2$；代入韦达定理，两边均为 $\\frac{12k}{4+3k^2}$，等式成立。故直线 $HN$ 过定点 $A(0,-2)$。（注：$k=0$ 时直线 $y=-2$ 与 $E$ 切于 $A$，为退化情形，不单独讨论。）",
    "answer": "（1）$\\dfrac{x^2}{3}+\\dfrac{y^2}{4}=1$；（2）直线 $HN$ 过定点 $(0,-2)$（即点 $A$），证明见解析",
    "id": "2022-YB-W-MATH-21",
    "no": 21,
@@ -620,7 +620,7 @@
    ]
   },
   {
-   "analysis": "（1）$\\rho\\sin\\left(\\theta+\\frac{\\pi}{3}\\right)=\\frac{\\sqrt{3}}{2}x+\\frac{1}{2}y$，故 $l$：$\\sqrt{3}x+y+2m=0$。（2）由 $y=2\\sin t$ 得 $\\cos2t=1-\\frac{y^2}{2}$，故 $C$：$x=\\sqrt{3}-\\frac{\\sqrt{3}}{2}y^2$，$y\\in[-2,2]$。代入 $l$ 得 $2m=\\frac{3}{2}y^2-y-3$；记 $g(y)=\\frac{3}{2}y^2-y-3$，$g'(y)=3y-1$，$g$ 在 $y=1/3$ 处取最小值 $-19/6$，在 $y=-2$ 处取最大值 $5$，故 $2m\\in[-19/6,5]$，$m\\in[-19/12,5/2]$。",
+   "analysis": "（1）$\\rho\\sin\\left(\\theta+\\frac{\\pi}{3}\\right)=\\frac{\\sqrt{3}}{2}x+\\frac{1}{2}y$，故 $l$：$\\sqrt{3}x+y+2m=0$。（2）由 $y=2\\sin t$ 得 $\\cos2t=1-\\frac{y^2}{2}$，故 $C$：$x=\\sqrt{3}-\\frac{\\sqrt{3}}{2}y^2$，$y\\in[-2,2]$。代入 $l$ 得 $2m=\\frac{3}{2}y^2-y-3$；记 $g(y)=\\frac{3}{2}y^2-y-3$，$g'(y)=3y-1$，$g$ 在 $y=\\frac{1}{3}$ 处取最小值 $-\\frac{19}{6}$，在 $y=-2$ 处取最大值 $5$，故 $2m\\in[-\\frac{19}{6},5]$，$m\\in[-\\frac{19}{12},\\frac{5}{2}]$。",
    "answer": "（1）$\\sqrt{3}x+y+2m=0$；（2）$-\\dfrac{19}{12}\\le m\\le\\dfrac{5}{2}$",
    "elective": true,
    "id": "2022-YB-W-MATH-22",
@@ -650,7 +650,7 @@
    ]
   },
   {
-   "analysis": "（1）由均值不等式，$1=a^{3/2}+b^{3/2}+c^{3/2}\\ge3\\sqrt[3]{a^{3/2}b^{3/2}c^{3/2}}=3\\sqrt{abc}$，故 $abc\\le1/9$，当且仅当 $a=b=c=(1/3)^{2/3}$ 时取等号。（2）由均值不等式，$b+c\\ge2\\sqrt{bc}$，故 $\\frac{a}{b+c}\\le\\frac{a}{2\\sqrt{bc}}=\\frac{a^{3/2}}{2\\sqrt{abc}}$；同理 $\\frac{b}{a+c}\\le\\frac{b^{3/2}}{2\\sqrt{abc}}$，$\\frac{c}{a+b}\\le\\frac{c^{3/2}}{2\\sqrt{abc}}$；三式相加得 $\\frac{a}{b+c}+\\frac{b}{a+c}+\\frac{c}{a+b}\\le\\frac{a^{3/2}+b^{3/2}+c^{3/2}}{2\\sqrt{abc}}=\\frac{1}{2\\sqrt{abc}}$。",
+   "analysis": "（1）由均值不等式，$1=a^{\\frac{3}{2}}+b^{\\frac{3}{2}}+c^{\\frac{3}{2}}\\ge3\\sqrt[3]{a^{\\frac{3}{2}}b^{\\frac{3}{2}}c^{\\frac{3}{2}}}=3\\sqrt{abc}$，故 $abc\\le1/9$，当且仅当 $a=b=c=(\\frac{1}{3})^{\\frac{2}{3}}$ 时取等号。（2）由均值不等式，$b+c\\ge2\\sqrt{bc}$，故 $\\frac{a}{b+c}\\le\\frac{a}{2\\sqrt{bc}}=\\frac{a^{\\frac{3}{2}}}{2\\sqrt{abc}}$；同理 $\\frac{b}{a+c}\\le\\frac{b^{\\frac{3}{2}}}{2\\sqrt{abc}}$，$\\frac{c}{a+b}\\le\\frac{c^{\\frac{3}{2}}}{2\\sqrt{abc}}$；三式相加得 $\\frac{a}{b+c}+\\frac{b}{a+c}+\\frac{c}{a+b}\\le\\frac{a^{\\frac{3}{2}}+b^{\\frac{3}{2}}+c^{\\frac{3}{2}}}{2\\sqrt{abc}}=\\frac{1}{2\\sqrt{abc}}$。",
    "answer": "（1）$abc\\le\\dfrac{1}{9}$；（2）$\\dfrac{a}{b+c}+\\dfrac{b}{a+c}+\\dfrac{c}{a+b}\\le\\dfrac{1}{2\\sqrt{abc}}$，证明见解析",
    "elective": true,
    "id": "2022-YB-W-MATH-23",

@@ -67,7 +67,7 @@
    ]
   },
   {
-   "analysis": "设恒星半径为 R，行星轨道半径 r=nR。万有引力提供向心力 GMm/r²=m·4π²r/T²，整理得恒星质量 M=4π²r³/(GT²)；恒星体积 V=(4/3)πR³，平均密度 ρ=M/V=3πn³/(GT²)。选 C。",
+   "analysis": "设恒星半径为 R，行星轨道半径 r=nR。万有引力提供向心力 GMm/r²=m·4π²r/T²，整理得恒星质量 M=4π²r³/(GT²)；恒星体积 V=($\\frac{4}{3}$)πR³，平均密度 ρ=M/V=3πn³/(GT²)。选 C。",
    "answer": "C",
    "id": "2026-hunan-physics-q03",
    "no": 3,
@@ -99,7 +99,7 @@
    ]
   },
   {
-   "analysis": "A、B 两点波程差应满足半波长的奇数倍 Δr=(n+1/2)λ（n=0,1,2,…）。若波源在 (0,0)，r_A=√(4²+3²) m=5 m，r_B=4 m，Δr=1 m，λ=2/(2n+1) m；λ=1 m 时 2n+1=2 无整数解，λ=2 m 时 n=0，故 A 错，B 对；若波源在 (0,3)，r_A′=4 m，r_B′=√(4²+3²) m=5 m，Δr 仍为 1 m，λ=3 m 时 2n+1=2/3、λ=4 m 时 2n+1=1/2，均无整数解，C、D 错。选 B。",
+   "analysis": "A、B 两点波程差应满足半波长的奇数倍 Δr=(n+$\\frac{1}{2}$)λ（n=0,1,2,…）。若波源在 (0,0)，r_A=√(4²+3²) m=5 m，r_B=4 m，Δr=1 m，λ=2/(2n+1) m；λ=1 m 时 2n+1=2 无整数解，λ=2 m 时 n=0，故 A 错，B 对；若波源在 (0,3)，r_A′=4 m，r_B′=√(4²+3²) m=5 m，Δr 仍为 1 m，λ=3 m 时 2n+1=$\\frac{2}{3}$、λ=4 m 时 2n+1=$\\frac{1}{2}$，均无整数解，C、D 错。选 B。",
    "answer": "B",
    "id": "2026-hunan-physics-q04",
    "no": 4,
@@ -252,7 +252,7 @@
    "matchExcluded": true
   },
   {
-   "analysis": "设每根绳子的拉力为 T，两根绳子之间的夹角为 2α，每个气球受到空气阻力 f=kv、浮力为 F_浮，对整体受力分析，竖直方向 2F_浮=2G+2T·cosα·sinθ，水平方向 2kv=2T·cosα·cosθ，整理可得 tanθ=(F_浮−G)/(kv)；运动速度缓慢增大，tanθ 减小，则 θ 减小，T 增大，A 错，B 对；对单个气球由平衡条件 T·sinα=F，α 不变，T 增大，则 F 增大，C 对，D 错。选 BC。",
+   "analysis": "设每根绳子的拉力为 T，两根绳子之间的夹角为 2α，每个气球受到空气阻力 f=kv、浮力为 F_浮，对整体受力分析，竖直方向 2F_浮=2G+2T·cosα·sinθ，水平方向 2kv=2T·cosα·cosθ，整理可得 tanθ=$\\frac{F_浮−G}{kv}$；运动速度缓慢增大，tanθ 减小，则 θ 减小，T 增大，A 错，B 对；对单个气球由平衡条件 T·sinα=F，α 不变，T 增大，则 F 增大，C 对，D 错。选 BC。",
    "answer": "BC",
    "id": "2026-hunan-physics-q09",
    "no": 9,
@@ -375,7 +375,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"75.0\" y1=\"210.0\" x2=\"325.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"325.0\" y1=\"210.0\" x2=\"315.8\" y2=\"213.8\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"325.0\" y1=\"210.0\" x2=\"315.8\" y2=\"206.2\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"75.0\" y1=\"210.0\" x2=\"75.0\" y2=\"35.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"75.0\" y1=\"35.0\" x2=\"78.8\" y2=\"44.2\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"75.0\" y1=\"35.0\" x2=\"71.2\" y2=\"44.2\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"332.0\" y=\"215.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#000\">U</text><text x=\"62.0\" y=\"42.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">z</text><text x=\"62.0\" y=\"228.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">O</text><line x1=\"75.0\" y1=\"180.0\" x2=\"300.0\" y2=\"60.0\" stroke=\"#000\" stroke-width=\"2\"/></svg>"
   },
   {
-   "analysis": "（1）由几何关系，光线 1 的折射角为 60°，入射角为 90°，由折射定律 n=sin90°/sin60°=2√3/3。（2）由几何关系，光线 2 在介质中的折射角为 β=30°，由折射定律 n′=sinθ/sinβ，其中 n′=1.8，解得 sinθ=0.9。",
+   "analysis": "（1）由几何关系，光线 1 的折射角为 60°，入射角为 90°，由折射定律 n=sin90°/sin60°=2$\\frac{\\sqrt{3}}{3}$。（2）由几何关系，光线 2 在介质中的折射角为 β=30°，由折射定律 n′=sinθ/sinβ，其中 n′=1.8，解得 sinθ=0.9。",
    "answer": "（1）2√3/3；（2）sinθ=0.9",
    "id": "2026-hunan-physics-q13",
    "no": 13,
@@ -399,7 +399,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><rect x=\"75.0\" y=\"55.0\" width=\"210.0\" height=\"150.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180.0\" y=\"80.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >均匀透明介质</text><rect x=\"155.0\" y=\"150.0\" width=\"50.0\" height=\"42.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180.0\" y=\"176.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >摄像头</text><text x=\"180.0\" y=\"215.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >拍摄角120°</text><line x1=\"40.0\" y1=\"70.0\" x2=\"120.0\" y2=\"105.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"120.0\" y1=\"105.0\" x2=\"110.0\" y2=\"105.8\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"120.0\" y1=\"105.0\" x2=\"113.8\" y2=\"97.1\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M120.0 105.0 L165.0 150.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"62.0\" y=\"58.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >光线1</text><line x1=\"325.0\" y1=\"190.0\" x2=\"250.0\" y2=\"150.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"250.0\" y1=\"150.0\" x2=\"260.0\" y2=\"150.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"250.0\" y1=\"150.0\" x2=\"255.6\" y2=\"158.3\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M250.0 150.0 L205.0 150.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"305.0\" y=\"205.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >光线2</text></svg>"
   },
   {
-   "analysis": "（1）t₀ 时刻开关 S 与 a 连接，流过导体棒的电流 I=E/r，导体棒所受安培力 F=BIL，由牛顿第二定律 F=ma₀，联立得 a₀=BEL/(mr)。（2）当导体棒匀速运动时，导体棒产生的电动势等于电源电动势，设此时导体棒速度为 v₀，即 E=BLv₀；当储能器电压为 U₀ 时，对导体棒由动量定理 −ΣBIL·Δt=mv−mv₀，又 q=ΣI·Δt，得 −BLq=mv−mv₀；由 U=kq，联立得 v=E/(BL)−BLU₀/(mk)。（3）从 t₀~t₁ 过程对导体棒由动量定理 BIL·Δt=mv₀，又 q′=Ī·Δt，得 q′=mE/(B²L²)；导体棒上产生的焦耳热 Q₁=q′E−(1/2)mv₀²=mE²/(2B²L²)；从 t₁ 时刻到导体棒静止过程中，由能量守恒，电路中产生的焦耳热为 Q_总=(1/2)mv₀²，导体棒产生的焦耳热为 Q₂=(r/(R+r))·Q_总=mrE²/(2(R+r)B²L²)；从 t₀ 时刻起到导体棒静止，导体棒上产生的焦耳热 Q=Q₁+Q₂=(R+2r)mE²/(2(R+r)B²L²)。",
+   "analysis": "（1）t₀ 时刻开关 S 与 a 连接，流过导体棒的电流 I=E/r，导体棒所受安培力 F=BIL，由牛顿第二定律 F=ma₀，联立得 a₀=BEL/(mr)。（2）当导体棒匀速运动时，导体棒产生的电动势等于电源电动势，设此时导体棒速度为 v₀，即 E=BLv₀；当储能器电压为 U₀ 时，对导体棒由动量定理 −ΣBIL·Δt=mv−mv₀，又 q=ΣI·Δt，得 −BLq=mv−mv₀；由 U=kq，联立得 v=E/(BL)−BLU₀/(mk)。（3）从 t₀~t₁ 过程对导体棒由动量定理 BIL·Δt=mv₀，又 q′=Ī·Δt，得 q′=mE/(B²L²)；导体棒上产生的焦耳热 Q₁=q′E−($\\frac{1}{2}$)mv₀²=mE²/(2B²L²)；从 t₁ 时刻到导体棒静止过程中，由能量守恒，电路中产生的焦耳热为 Q_总=($\\frac{1}{2}$)mv₀²，导体棒产生的焦耳热为 Q₂=(r/(R+r))·Q_总=mrE²/(2(R+r)B²L²)；从 t₀ 时刻起到导体棒静止，导体棒上产生的焦耳热 Q=Q₁+Q₂=(R+2r)mE²/(2(R+r)B²L²)。",
    "answer": "（1）a₀=BEL/(mr)；（2）v=E/(BL)−BLU₀/(mk)；（3）Q=(R+2r)mE²/(2(R+r)B²L²)",
    "id": "2026-hunan-physics-q14",
    "no": 14,
@@ -432,7 +432,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"130.0\" y1=\"40.0\" x2=\"130.0\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2.2\"/><line x1=\"235.0\" y1=\"40.0\" x2=\"235.0\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2.2\"/><line x1=\"130.0\" y1=\"40.0\" x2=\"235.0\" y2=\"40.0\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M 160.0 40.0 L 166.3 32.0 L 172.6 48.0 L 178.9 32.0 L 185.1 48.0 L 191.4 32.0 L 197.7 48.0 L 204.0 40.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><text x=\"182.0\" y=\"30.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">R</text><line x1=\"130.0\" y1=\"140.0\" x2=\"235.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"248.0\" y=\"145.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#000\">ab</text><rect x=\"6\" y=\"4\" width=\"170\" height=\"20\" fill=\"#fff\" fill-opacity=\"0.85\"/><text x=\"10\" y=\"19\" font-size=\"13\" fill=\"#000\">质量为m，磁感应强度为B</text></svg>"
   },
   {
-   "analysis": "（1）由机械能守恒定律 mgL=(1/2)mv²，解得小球接触地面瞬间的速度大小 v=√(2gL)。（2）设小球脱离轻杆时，轻杆与竖直方向的夹角为 β，此时小球的速度为 v₁，由机械能守恒 mgL(1−cosβ)=(1/2)mv₁²；对小球由牛顿第二定律 mg·cosβ=mv₁²/L，解得 cosβ=2/3，v₁=√(2gL/3)；此时小球水平分速度 v_x1=v₁·cosβ，竖直分速度 v_y1=v₁·sinβ；竖直方向由速度位移关系 v_y²−v_y1²=2g·L·cosβ，tanα=v_y/v_x1，联立解得 tanα=√23/2。（3）（i）设其中一部分的质量为 m₀，则另一部分质量为 km₀；由动量守恒 km₀v₂·sinθ=m₀v₃·sinθ，km₀v₂·cosθ+m₀v₃·cosθ=mv；弹射装置释放的能量 E=(1/2)km₀v₂²+(1/2)m₀v₃²−(1/2)mv²，联立可得 E=[(1+k)²/(4k·cos²θ)−1]mgL。（ii）由数学知识，当 k=1 时，E 最小为 E_min=mgL·tan²θ；此时 m₀v₂·sinθ=m₀v₃·sinθ，m₀v₂·cosθ+m₀v₃·cosθ=mv；两部分第一次落地时刻相同，竖直分速度相等，各自的竖直分速度等于分裂前的 v·sinα，运动时间 t=2v·sinα/g=2v/(g·cosθ)·sinα；两部分速度相对原速度方向的分量大小相等、方向相反，且均为水平，两部分第一次落地点间距 d=2v₂·sinθ·t；由 tanα=√23/2 可得 sinα=√(23/27)，联立可得 d=(8/9)√69·L·tanθ。",
+   "analysis": "（1）由机械能守恒定律 mgL=($\\frac{1}{2}$)mv²，解得小球接触地面瞬间的速度大小 v=√(2gL)。（2）设小球脱离轻杆时，轻杆与竖直方向的夹角为 β，此时小球的速度为 v₁，由机械能守恒 mgL(1−cosβ)=($\\frac{1}{2}$)mv₁²；对小球由牛顿第二定律 mg·cosβ=mv₁²/L，解得 cosβ=$\\frac{2}{3}$，v₁=√(2gL/3)；此时小球水平分速度 v_x1=v₁·cosβ，竖直分速度 v_y1=v₁·sinβ；竖直方向由速度位移关系 v_y²−v_y1²=2g·L·cosβ，tanα=v_y/v_x1，联立解得 tanα=$\\frac{\\sqrt{23}}{2}$。（3）（i）设其中一部分的质量为 m₀，则另一部分质量为 km₀；由动量守恒 km₀v₂·sinθ=m₀v₃·sinθ，km₀v₂·cosθ+m₀v₃·cosθ=mv；弹射装置释放的能量 E=($\\frac{1}{2}$)km₀v₂²+($\\frac{1}{2}$)m₀v₃²−($\\frac{1}{2}$)mv²，联立可得 E=[(1+k)²/(4k·cos²θ)−1]mgL。（ii）由数学知识，当 k=1 时，E 最小为 E_{min}=mgL·tan²θ；此时 m₀v₂·sinθ=m₀v₃·sinθ，m₀v₂·cosθ+m₀v₃·cosθ=mv；两部分第一次落地时刻相同，竖直分速度相等，各自的竖直分速度等于分裂前的 v·sinα，运动时间 t=2v·sinα/g=2v/(g·cosθ)·sinα；两部分速度相对原速度方向的分量大小相等、方向相反，且均为水平，两部分第一次落地点间距 d=2v₂·sinθ·t；由 tanα=$\\frac{\\sqrt{23}}{2}$ 可得 sinα=√($\\frac{23}{27}$)，联立可得 d=($\\frac{8}{9}$)√69·L·tanθ。",
    "answer": "（1）v=√(2gL)；（2）tanα=√23/2；（3）(i)E=[(1+k)²/(4k·cos²θ)−1]mgL；(ii)d=(8/9)√69·L·tanθ",
    "id": "2026-hunan-physics-q15",
    "no": 15,

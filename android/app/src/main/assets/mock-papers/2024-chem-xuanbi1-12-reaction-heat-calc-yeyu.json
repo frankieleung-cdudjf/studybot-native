@@ -34,7 +34,7 @@
    "year": 2024
   },
   {
-   "analysis": "双验（官方答案一致，独立复算）：1 g丁烷为1/58 mol，放热2900/58=50 kJ。",
+   "analysis": "双验（官方答案一致，独立复算）：1 g丁烷为$\\frac{1}{58}$ mol，放热2900/58=50 kJ。",
    "answer": "50 kJ",
    "checkpointTags": [
     "燃烧热（定义、条件、计算）",
@@ -93,7 +93,7 @@
     "焓变与图像（能量—反应过程图）",
     "盖斯定律的内容与本质（途径无关）"
    ],
-   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M60 200 L60 40 M60 200 L520 200\"/><path d=\"M90 80 L200 80 M300 140 L410 140\" stroke=\"#2471a3\"/><path d=\"M200 80 L300 140\" stroke=\"#c0392b\" stroke-dasharray=\"5 4\"/><text x=\"70\" y=\"30\" fill=\"#222\" stroke=\"none\">能量</text><text x=\"95\" y=\"70\" fill=\"#222\" stroke=\"none\">C(s)+O₂(g)</text><text x=\"300\" y=\"130\" fill=\"#222\" stroke=\"none\">CO(g)+½O₂(g)</text><text x=\"330\" y=\"185\" fill=\"#222\" stroke=\"none\">CO₂(g)  ΔH总=-393.5 kJ·mol⁻¹</text><text x=\"210\" y=\"105\" fill=\"#222\" stroke=\"none\">ΔH=-110.5 kJ·mol⁻¹</text><text x=\"150\" y=\"228\" fill=\"#222\" stroke=\"none\">碳燃烧能量变化示意(据原解析数值重绘)</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M60 200 L60 40 M60 200 L520 200\"/><path d=\"M90 80 L200 80 M300 140 L410 140\" stroke=\"#2471a3\"/><path d=\"M200 80 L300 140\" stroke=\"#c0392b\" stroke-dasharray=\"5 4\"/><text x=\"70\" y=\"30\" fill=\"#222\" stroke=\"none\">能量</text><text x=\"95\" y=\"70\" fill=\"#222\" stroke=\"none\">C(s)+O₂(g)</text><text x=\"300\" y=\"130\" fill=\"#222\" stroke=\"none\">CO(g)+¹⁄₂O₂(g)</text><text x=\"330\" y=\"185\" fill=\"#222\" stroke=\"none\">CO₂(g)  ΔH总=-393.5 kJ·mol⁻¹</text><text x=\"210\" y=\"105\" fill=\"#222\" stroke=\"none\">ΔH=-110.5 kJ·mol⁻¹</text><text x=\"150\" y=\"228\" fill=\"#222\" stroke=\"none\">碳燃烧能量变化示意(据原解析数值重绘)</text></svg>",
    "id": "mock-2024-chem-xuanbi1-12-reaction-heat-calc-yeyu-104",
    "no": 104,
    "options": [
@@ -106,7 +106,7 @@
    "province": "全国（章节卷）",
    "score": 3,
    "source": "化学专项·反应热的计算（选必一第一章第二节）（夜雨聆风学习网公开源）第104题",
-   "stem": "例4：碳燃烧过程如图所示（据原解析数值重绘：C(s)+½O₂(g)===CO(g) ΔH=-110.5 kJ·mol⁻¹，C(s)+O₂(g)===CO₂(g) ΔH=-393.5 kJ·mol⁻¹）。下列说法正确的是（　　）",
+   "stem": "例4：碳燃烧过程如图所示（据原解析数值重绘：C(s)+$\\frac{1}{2}$O₂(g)===CO(g) ΔH=-110.5 kJ·mol⁻¹，C(s)+O₂(g)===CO₂(g) ΔH=-393.5 kJ·mol⁻¹）。下列说法正确的是（　　）",
    "subject": "化学",
    "tags": [
     "选择性必修第一册 · 第一章 化学反应的热效应",
@@ -251,7 +251,7 @@
    "province": "全国（章节卷）",
    "score": 3,
    "source": "化学专项·反应热的计算（选必一第一章第二节）（夜雨聆风学习网公开源）第6题",
-   "stem": "CH₄—CO₂催化重整CH₄(g)+CO₂(g)===2CO(g)+2H₂(g) ΔH。已知：①C(s)+2H₂(g)===CH₄(g) ΔH₁=-75 kJ·mol⁻¹；②C(s)+O₂(g)===CO₂(g) ΔH₂=-394 kJ·mol⁻¹；③C(s)+½O₂(g)===CO(g) ΔH₃=-111 kJ·mol⁻¹（氧气系数据配平还原）。则ΔH为（　　）",
+   "stem": "CH₄—CO₂催化重整CH₄(g)+CO₂(g)===2CO(g)+2H₂(g) ΔH。已知：①C(s)+2H₂(g)===CH₄(g) ΔH₁=-75 kJ·mol⁻¹；②C(s)+O₂(g)===CO₂(g) ΔH₂=-394 kJ·mol⁻¹；③C(s)+$\\frac{1}{2}$O₂(g)===CO(g) ΔH₃=-111 kJ·mol⁻¹（氧气系数据配平还原）。则ΔH为（　　）",
    "subject": "化学",
    "tags": [
     "选择性必修第一册 · 第一章 化学反应的热效应",
@@ -304,13 +304,13 @@
     "A. c>d",
     "B. 0.5a<b",
     "C. 氢气的燃烧热为ΔH=-b kJ·mol⁻¹",
-    "D. CO(g)+½O₂(g)===CO₂(g) ΔH=-(d-c) kJ·mol⁻¹"
+    "D. CO(g)+$\\frac{1}{2}$O₂(g)===CO₂(g) ΔH=-(d-c) kJ·mol⁻¹"
    ],
    "paperId": "mock-2024-chem-xuanbi1-12-reaction-heat-calc-yeyu",
    "province": "全国（章节卷）",
    "score": 3,
    "source": "化学专项·反应热的计算（选必一第一章第二节）（夜雨聆风学习网公开源）第8题",
-   "stem": "（2023·重庆高二检测）已知：①2H₂(g)+O₂(g)===2H₂O(l) ΔH₁=-a kJ·mol⁻¹；②H₂(g)+½O₂(g)===H₂O(g) ΔH₂=-b kJ·mol⁻¹；③C(s)+½O₂(g)===CO(g) ΔH₃=-c kJ·mol⁻¹；④C(s)+O₂(g)===CO₂(g) ΔH₄=-d kJ·mol⁻¹（氧气系数据配平还原）。下列说法正确的是（　　）",
+   "stem": "（2023·重庆高二检测）已知：①2H₂(g)+O₂(g)===2H₂O(l) ΔH₁=-a kJ·mol⁻¹；②H₂(g)+$\\frac{1}{2}$O₂(g)===H₂O(g) ΔH₂=-b kJ·mol⁻¹；③C(s)+$\\frac{1}{2}$O₂(g)===CO(g) ΔH₃=-c kJ·mol⁻¹；④C(s)+O₂(g)===CO₂(g) ΔH₄=-d kJ·mol⁻¹（氧气系数据配平还原）。下列说法正确的是（　　）",
    "subject": "化学",
    "tags": [
     "选择性必修第一册 · 第一章 化学反应的热效应",
@@ -339,7 +339,7 @@
    "province": "全国（章节卷）",
    "score": 3,
    "source": "化学专项·反应热的计算（选必一第一章第二节）（夜雨聆风学习网公开源）第11题",
-   "stem": "已知2H₂(g)+O₂(g)===2H₂O(l) ΔH=-571.6 kJ·mol⁻¹，CO(g)+½O₂(g)===CO₂(g) ΔH=-282.8 kJ·mol⁻¹（氧气系数据配平还原）。现有CO、H₂、CO₂混合气体67.2 L（标准状况），完全燃烧放热710.0 kJ并生成18 g液态水，则燃烧前混合气体中CO的体积分数为（　　）",
+   "stem": "已知2H₂(g)+O₂(g)===2H₂O(l) ΔH=-571.6 kJ·mol⁻¹，CO(g)+$\\frac{1}{2}$O₂(g)===CO₂(g) ΔH=-282.8 kJ·mol⁻¹（氧气系数据配平还原）。现有CO、H₂、CO₂混合气体67.2 L（标准状况），完全燃烧放热710.0 kJ并生成18 g液态水，则燃烧前混合气体中CO的体积分数为（　　）",
    "subject": "化学",
    "tags": [
     "选择性必修第一册 · 第一章 化学反应的热效应",
@@ -363,7 +363,7 @@
    "province": "全国（章节卷）",
    "score": 14,
    "source": "化学专项·反应热的计算（选必一第一章第二节）（夜雨聆风学习网公开源）第13题",
-   "stem": "（1）已知H₂(g)+½O₂(g)===H₂O(l) ΔH₁=-a kJ·mol⁻¹，C₈H₁₈(l)+25/2O₂(g)===8CO₂(g)+9H₂O(l) ΔH₂=-b kJ·mol⁻¹（氧气系数据配平还原），写出25 ℃、101 kPa下CO₂与H₂反应生成汽油（C₈H₁₈）的热化学方程式。（2）已知N₂(g)+O₂(g)===2NO(g) ΔH=+180.5，2C(s)+O₂(g)===2CO(g) ΔH=-221.0，CO₂(g)===C(s)+O₂(g) ΔH=+393.5 kJ·mol⁻¹，则2NO(g)+2CO(g)===N₂(g)+2CO₂(g)的ΔH=____kJ·mol⁻¹。（3）已知2I₂(s)+5O₂(g)===2I₂O₅(s) ΔH=-76，2CO(g)+O₂(g)===2CO₂(g) ΔH=-566 kJ·mol⁻¹，写出I₂O₅测定CO含量的热化学方程式。（4）已知CO(g)+NO₂(g)===NO(g)+CO₂(g) ΔH=-a，2CO(g)+2NO(g)===N₂(g)+2CO₂(g) ΔH=-b kJ·mol⁻¹（a,b>0），用CO将NO₂还原为N₂，消耗标准状况下3.36 L CO放热____kJ（用a、b表示）。",
+   "stem": "（1）已知H₂(g)+$\\frac{1}{2}$O₂(g)===H₂O(l) ΔH₁=-a kJ·mol⁻¹，C₈H₁₈(l)+$\\frac{25}{2}$O₂(g)===8CO₂(g)+9H₂O(l) ΔH₂=-b kJ·mol⁻¹（氧气系数据配平还原），写出25 ℃、101 kPa下CO₂与H₂反应生成汽油（C₈H₁₈）的热化学方程式。（2）已知N₂(g)+O₂(g)===2NO(g) ΔH=+180.5，2C(s)+O₂(g)===2CO(g) ΔH=-221.0，CO₂(g)===C(s)+O₂(g) ΔH=+393.5 kJ·mol⁻¹，则2NO(g)+2CO(g)===N₂(g)+2CO₂(g)的ΔH=____kJ·mol⁻¹。（3）已知2I₂(s)+5O₂(g)===2I₂O₅(s) ΔH=-76，2CO(g)+O₂(g)===2CO₂(g) ΔH=-566 kJ·mol⁻¹，写出I₂O₅测定CO含量的热化学方程式。（4）已知CO(g)+NO₂(g)===NO(g)+CO₂(g) ΔH=-a，2CO(g)+2NO(g)===N₂(g)+2CO₂(g) ΔH=-b kJ·mol⁻¹（a,b>0），用CO将NO₂还原为N₂，消耗标准状况下3.36 L CO放热____kJ（用a、b表示）。",
    "subject": "化学",
    "tags": [
     "选择性必修第一册 · 第一章 化学反应的热效应",
@@ -375,7 +375,7 @@
    "year": 2024
   },
   {
-   "analysis": "双验（官方答案一致，独立复算）：5 g甲醇为5/32 mol，燃烧热113.5×32/5=726.4 kJ·mol⁻¹；生成气态水放热少a>b；a=945+3×436-6×391=-93。",
+   "analysis": "双验（官方答案一致，独立复算）：5 g甲醇为$\\frac{5}{32}$ mol，燃烧热113.5×$\\frac{32}{5}$=726.4 kJ·mol⁻¹；生成气态水放热少a>b；a=945+3×436-6×391=-93。",
    "answer": "(1)CH₃OH(l)+3/2O₂(g)===CO₂(g)+2H₂O(l) ΔH=-726.4 kJ·mol⁻¹ (2)> (3)-93",
    "checkpointTags": [
     "燃烧热（定义、条件、计算）",

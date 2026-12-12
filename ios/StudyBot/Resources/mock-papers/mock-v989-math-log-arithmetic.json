@@ -89,7 +89,7 @@
    "year": 2026
   },
   {
-   "analysis": "①底数0.5<1递减，2.7<2.8故成立；②log₃4>1>log₆5成立；③log₃4=1+log₃(4/3)，log₅6=1+log₅(6/5)，log₃(4/3)>log₃(6/5)>log₅(6/5)故成立；④log_πe<1<log_eπ不成立。原答案一致，复算通过。",
+   "analysis": "①底数0.5<1递减，2.7<2.8故成立；②log₃4>1>log₆5成立；③log₃4=1+log₃($\\frac{4}{3}$)，log₅6=1+log₅($\\frac{6}{5}$)，log₃($\\frac{4}{3}$)>log₃($\\frac{6}{5}$)>log₅($\\frac{6}{5}$)故成立；④log_πe<1<log_eπ不成立。原答案一致，复算通过。",
    "answer": "①②③",
    "checkpointTags": [
     "对数型函数比较大小",
@@ -103,7 +103,7 @@
    "province": "全国（专题练习）",
    "score": 5,
    "source": "通通好课《3.2习题课（对数函数）》公开PDF https://cdn.att.tthaoke.com/testpaper/release/6/668573911e8b9bf7dd4d96f911011b14/3.2习题课.pdf 作业设计第1题",
-   "stem": "下列不等号连接正确的是________．（填序号）①log_(0.5)2.7>log_(0.5)2.8；②log₃4>log₆5；③log₃4>log₅6；④log_πe>log_eπ．",
+   "stem": "下列不等号连接正确的是________．（填序号）①log_{0.5}2.7>$\\log_{0.5}$2.8；②log₃4>log₆5；③log₃4>log₅6；④log_πe>log_eπ．",
    "subject": "数学",
    "tags": [
     "必修第一册·第四章 指数函数与对数函数",

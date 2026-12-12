@@ -12,6 +12,7 @@ import android.os.Environment
 import android.provider.MediaStore
 import androidx.core.content.FileProvider
 import com.tifen.review.ui.Latex
+import com.tifen.review.ui.Node
 import java.io.File
 import java.text.SimpleDateFormat
 import java.util.Date
@@ -22,8 +23,10 @@ import java.util.Locale
  * 存入应用私有「合成套题」目录。排版分区：标题/元信息 → 试题（题号+题型+
  * 题干+选项）→ 另起一页「参考答案与解析」（答案+解析逐题）。mode 可只出
  * 题目卷（QUESTIONS_ONLY，不含任何答案）或只出答案卷（ANSWERS_ONLY，
- * 答案+解析逐题、不含题干），默认 COMBINED 与旧行为一致。公式经
- * Latex.renderMixed 转 Unicode 可读文本；逐行折行分页，长题干/长解析跨页
+ * 答案+解析逐题、不含题干），默认 COMBINED 与旧行为一致。公式与屏幕
+ * 共用 Latex.mixedNodes 节点树富绘制（分数横杠上下、根号横线覆盖、
+ * 指数右上角、log 下标、分数/小数底数括号，½ 等 Unicode 分数同样
+ * 转横杠），不再降级为 ¹⁄₂ 纯文本；逐行折行分页，长题干/长解析跨页
  * 不截断；文件名用重命名后的标题（清洗非法字符）+ 时间戳防重名。
  */
 object PdfExport {
@@ -72,6 +75,7 @@ object PdfExport {
             lateinit var page: PdfDocument.Page
             lateinit var canvas: Canvas
             var y = 60f
+            var lastBottom = 40f // 上一行底边，富公式行高按上下伸展防重叠
 
             fun newPage() {
                 if (pageNo > 0) doc.finishPage(page)
@@ -81,6 +85,7 @@ object PdfExport {
                 )
                 canvas = page.canvas
                 y = 56f
+                lastBottom = 40f
                 val footer = "第 $pageNo 页"
                 canvas.drawText(
                     footer,
@@ -104,6 +109,7 @@ object PdfExport {
                         if (line.isEmpty()) return
                         if (y > pageHeight - 56) newPage()
                         canvas.drawText(line.toString(), margin + indent, y, p)
+                        lastBottom = y + 4f
                         y += lineHeight
                         line = StringBuilder()
                         lineWidth = 0f
@@ -124,6 +130,56 @@ object PdfExport {
                 }
             }
 
+
+            // 富文本折行：节点原子（汉字逐字、英文整词、分数/根号整块、
+            // 上下标贴底数）按实测宽度折行，行高随分数/根号上下伸展，
+            // 与屏幕 LatexText 同一节点树，公式规范 PDF 同步生效。
+            fun drawWrappedRich(text: String, indent: Float, p: Paint, minLineHeight: Float) {
+                val maxWidth = pageWidth - margin * 2 - indent
+                val size = p.textSize
+                for (paragraph in text.split("\n")) {
+                    if (paragraph.isBlank()) {
+                        y += minLineHeight
+                        lastBottom = y
+                        continue
+                    }
+                    val atoms = PdfFormulaLayout.atomize(Latex.mixedNodes(paragraph))
+                    val boxes = atoms.map { PdfFormulaLayout.measure(it, size, p) }
+                    var lineStart = 0
+                    while (lineStart < atoms.size) {
+                        // 跳过行首空格
+                        while (lineStart < atoms.size &&
+                            PdfFormulaLayout.isSpaceAtom(atoms[lineStart])) lineStart++
+                        if (lineStart >= atoms.size) break
+                        var lineEnd = lineStart
+                        var lineWidth = 0f
+                        while (lineEnd < atoms.size) {
+                            val w = boxes[lineEnd].width
+                            if (lineEnd > lineStart && lineWidth + w > maxWidth) break
+                            lineWidth += w
+                            lineEnd++
+                        }
+                        val lineAtoms = atoms.subList(lineStart, lineEnd)
+                        val lineBoxes = boxes.subList(lineStart, lineEnd)
+                        val above = lineBoxes.maxOfOrNull { it.above } ?: size
+                        val below = lineBoxes.maxOfOrNull { it.below } ?: 0f
+                        var baseline = maxOf(y, lastBottom + above + 3f, 44f + above)
+                        if (baseline + below > pageHeight - 48f) {
+                            newPage()
+                            baseline = maxOf(56f, 44f + above)
+                        }
+                        var x = margin + indent
+                        for ((atom, box) in lineAtoms.zip(lineBoxes)) {
+                            PdfFormulaLayout.draw(canvas, atom, x, baseline, size, p)
+                            x += box.width
+                        }
+                        lastBottom = baseline + below
+                        y = baseline + below + maxOf(12f, minLineHeight - above)
+                        lineStart = lineEnd
+                    }
+                }
+            }
+
             newPage()
             drawWrapped(title, 0f, titlePaint, 28f)
             y += 2f
@@ -138,7 +194,7 @@ object PdfExport {
             // 试题部分：只含题干与选项，答案解析在后面分区，避免做题时瞥见答案。
             // ANSWERS_ONLY 跳过整段（答案卷不带题干）。
             if (mode != Mode.ANSWERS_ONLY) questions.forEachIndexed { idx, q ->
-                drawWrapped("${idx + 1}. （${q.type}）${Latex.renderMixed(q.stem)}", 0f, paint, 20f)
+                drawWrappedRich("${idx + 1}. （${q.type}）${q.stem}", 0f, paint, 20f)
                 // 题图矢量绘制（2026-12-12 修复：PDF 此前无图）
                 if (q.figure.isNotBlank()) {
                     val figW = minOf(pageWidth - margin * 2, 420f)
@@ -148,12 +204,13 @@ object PdfExport {
                         canvas, q.figure,
                         margin + (pageWidth - margin * 2 - figW) / 2f, y, figW, figH)
                     y += figH + 8f
+                    lastBottom = y - 8f
                 }
                 if (q.figureNote.isNotBlank()) {
-                    drawWrapped(q.figureNote, 16f, smallPaint, 16f)
+                    drawWrappedRich(q.figureNote, 16f, smallPaint, 16f)
                 }
                 q.options.forEach { opt ->
-                    drawWrapped(Latex.renderMixed(opt), 16f, paint, 20f)
+                    drawWrappedRich(opt, 16f, paint, 20f)
                 }
                 if (q.source.isNotBlank()) {
                     drawWrapped("来源：${q.source}", 16f, smallPaint, 16f)
@@ -169,13 +226,13 @@ object PdfExport {
                 y += 8f
                 questions.forEachIndexed { idx, q ->
                     val answer = q.answer.trim()
-                    drawWrapped(
-                        "${idx + 1}. 答案：${if (answer.isEmpty()) "见解析" else Latex.renderMixed(answer)}",
+                    drawWrappedRich(
+                        "${idx + 1}. 答案：${if (answer.isEmpty()) "见解析" else answer}",
                         0f, paint, 20f
                     )
                     val analysis = q.analysis.trim()
-                    drawWrapped(
-                        "解析：${if (analysis.isEmpty()) "本题暂无解析。" else Latex.renderMixed(analysis)}",
+                    drawWrappedRich(
+                        "解析：${if (analysis.isEmpty()) "本题暂无解析。" else analysis}",
                         16f, paint, 20f
                     )
                     y += 10f
@@ -239,6 +296,280 @@ object PdfExport {
             }
         } catch (e: Exception) {
             null
+        }
+    }
+}
+
+
+/**
+ * PDF 公式富绘制：与屏幕 LatexText/MathFormula 共用 Latex.mixedNodes
+ * 节点树。分数横杠上下（横线只覆盖分子/分母较宽者）、根号折线 +
+ * 顶横线覆盖被开方数、指数右上角、log 底数右下角、向量箭头、
+ * cases 大括号多行。measure 给出相对基线的上/下伸展供折行算行高。
+ */
+internal object PdfFormulaLayout {
+
+    data class Box(val width: Float, val above: Float, val below: Float)
+
+    fun isSpaceAtom(atom: List<Node>): Boolean =
+        atom.size == 1 && (atom[0] as? Node.Txt)?.s?.isBlank() == true
+
+    /** 节点流 → 折行原子：汉字逐字、英文/数字整词、公式整块、上下标贴底数。 */
+    fun atomize(nodes: List<Node>): List<List<Node>> {
+        val atoms = mutableListOf<MutableList<Node>>()
+        fun isWordChar(ch: Char): Boolean =
+            ch in 'a'..'z' || ch in 'A'..'Z' || ch in '0'..'9' || ch == 'ℓ' ||
+            ch in 'α'..'ω' || ch in 'Α'..'Ω'
+        for (node in nodes) {
+            when (node) {
+                is Node.Txt -> {
+                    for (ch in node.s) {
+                        val last = atoms.lastOrNull()
+                        val lastTxt = last?.lastOrNull() as? Node.Txt
+                        when {
+                            ch.isWhitespace() -> atoms.add(mutableListOf(Node.Txt(" ")))
+                            // 英文/数字整词不拆行（如 sin、3.14、and/or 的词段）
+                            isWordChar(ch) && last != null && lastTxt != null &&
+                                lastTxt.s.length == 1 && isWordChar(lastTxt.s[0]) ->
+                                last.add(Node.Txt(ch.toString()))
+                            (ch == '.' || ch == '/') && last != null && lastTxt != null &&
+                                lastTxt.s.length == 1 && isWordChar(lastTxt.s[0]) ->
+                                last.add(Node.Txt(ch.toString()))
+                            // 闭合标点贴回前一原子，不落行首
+                            ch in "，。；：、？！）】」』)]}>％%′" && last != null ->
+                                last.add(Node.Txt(ch.toString()))
+                            else -> atoms.add(mutableListOf(Node.Txt(ch.toString())))
+                        }
+                    }
+                }
+                is Node.Sub, is Node.Sup -> {
+                    val last = atoms.lastOrNull()
+                    if (last != null) last.add(node)
+                    else atoms.add(mutableListOf(node))
+                }
+                else -> {
+                    val last = atoms.lastOrNull()
+                    // 开口括号与紧随的公式整块不拆（(½)² 不在括号后断行）
+                    if (last != null && last.size == 1 && last[0] == Node.Txt("(")) {
+                        last.add(node)
+                    } else {
+                        atoms.add(mutableListOf(node))
+                    }
+                }
+            }
+        }
+        return atoms
+    }
+
+    fun measure(nodes: List<Node>, size: Float, paint: Paint): Box {
+        var width = 0f
+        var above = size * 0.8f
+        var below = size * 0.2f
+        for (node in nodes) {
+            val b = measureNode(node, size, paint)
+            width += b.width
+            above = maxOf(above, b.above)
+            below = maxOf(below, b.below)
+        }
+        return Box(width, above, below)
+    }
+
+    private fun textBox(text: String, size: Float, paint: Paint): Box {
+        val p = Paint(paint).apply { textSize = size }
+        return Box(p.measureText(text), size * 0.8f, size * 0.2f)
+    }
+
+    private fun measureNode(node: Node, size: Float, paint: Paint): Box = when (node) {
+        is Node.Txt -> textBox(if (node.s == "l") "ℓ" else node.s, size, paint)
+        is Node.Group -> measure(node.children, size, paint)
+        is Node.Sub -> {
+            val b = measure(node.children, size * 0.7f, paint)
+            Box(b.width, maxOf(0f, b.above - size * 0.22f), b.below + size * 0.22f)
+        }
+        is Node.Sup -> {
+            val b = measure(node.children, size * 0.7f, paint)
+            Box(b.width, b.above + size * 0.32f, maxOf(0f, b.below - size * 0.32f))
+        }
+        is Node.Frac -> {
+            val num = measure(node.num, size * 0.85f, paint)
+            val den = measure(node.den, size * 0.85f, paint)
+            Box(
+                maxOf(num.width, den.width) + 6f,
+                size * 0.28f + 3f + num.above + num.below,
+                den.above + den.below + 3f - size * 0.28f
+            )
+        }
+        is Node.Sqrt -> {
+            val b = measure(node.children, size, paint)
+            Box(size * 0.55f + b.width + 2f, b.above + 4f, b.below)
+        }
+        is Node.Vec -> {
+            val b = measure(node.children, size, paint)
+            Box(b.width + 2f, b.above + 6f, b.below)
+        }
+        is Node.Sum -> {
+            val sym = textBox("∑", size, paint)
+            val sup = node.sup?.let { measure(it, size * 0.62f, paint) }
+            val sub = node.sub?.let { measure(it, size * 0.62f, paint) }
+            Box(
+                maxOf(sym.width, sup?.width ?: 0f, sub?.width ?: 0f),
+                sym.above + (sup?.let { it.above + it.below + 1f } ?: 0f),
+                sym.below + (sub?.let { it.above + it.below + 1f } ?: 0f)
+            )
+        }
+        is Node.Blackboard -> textBox(Latex.plainNodesPub(listOf(node)), size, paint)
+        is Node.Cases -> {
+            val rows = node.rows.map { measure(it, size * 0.94f, paint) }
+            val height = rows.sumOf { (it.above + it.below + 2f).toDouble() }.toFloat()
+            Box(
+                (if (node.brace) 10f else 0f) + (rows.maxOfOrNull { it.width } ?: 0f),
+                height * 0.55f, height * 0.45f
+            )
+        }
+    }
+
+    fun draw(
+        canvas: Canvas, nodes: List<Node>, x: Float, baseline: Float,
+        size: Float, paint: Paint
+    ): Float {
+        var cx = x
+        for (node in nodes) {
+            cx += drawNode(canvas, node, cx, baseline, size, paint)
+        }
+        return cx - x
+    }
+
+    private fun drawText(
+        canvas: Canvas, text: String, x: Float, baseline: Float,
+        size: Float, paint: Paint
+    ): Float {
+        val p = Paint(paint).apply {
+            textSize = size
+            style = Paint.Style.FILL
+        }
+        canvas.drawText(text, x, baseline, p)
+        return p.measureText(text)
+    }
+
+    private fun strokePaint(paint: Paint, width: Float = 1.1f): Paint =
+        Paint(paint).apply {
+            style = Paint.Style.STROKE
+            strokeWidth = width
+            strokeCap = Paint.Cap.ROUND
+            strokeJoin = Paint.Join.ROUND
+        }
+
+    private fun drawNode(
+        canvas: Canvas, node: Node, x: Float, baseline: Float,
+        size: Float, paint: Paint
+    ): Float = when (node) {
+        is Node.Txt -> drawText(
+            canvas, if (node.s == "l") "ℓ" else node.s, x, baseline, size, paint)
+        is Node.Group -> draw(canvas, node.children, x, baseline, size, paint)
+        is Node.Sub -> draw(
+            canvas, node.children, x, baseline + size * 0.22f, size * 0.7f, paint)
+        is Node.Sup -> {
+            if (Latex.plainNodesPub(node.children) == "°") {
+                drawText(canvas, "°", x, baseline, size, paint)
+            } else {
+                draw(canvas, node.children, x, baseline - size * 0.32f, size * 0.7f, paint)
+            }
+        }
+        is Node.Frac -> {
+            val box = measureNode(node, size, paint)
+            val num = measure(node.num, size * 0.85f, paint)
+            val den = measure(node.den, size * 0.85f, paint)
+            val barY = baseline - size * 0.28f
+            // 横线只覆盖分子/分母较宽者并居中紧凑，不拉满整行
+            canvas.drawLine(x + 1f, barY, x + box.width - 1f, barY, strokePaint(paint))
+            draw(
+                canvas, node.num, x + (box.width - num.width) / 2f,
+                barY - 3f - num.below, size * 0.85f, paint)
+            draw(
+                canvas, node.den, x + (box.width - den.width) / 2f,
+                barY + 3f + den.above, size * 0.85f, paint)
+            box.width
+        }
+        is Node.Sqrt -> {
+            val box = measureNode(node, size, paint)
+            val top = baseline - box.above + 1f
+            val bottom = baseline + box.below
+            val radicalW = size * 0.55f
+            val path = android.graphics.Path().apply {
+                moveTo(x, baseline - size * 0.28f)
+                lineTo(x + radicalW * 0.32f, baseline - size * 0.28f)
+                lineTo(x + radicalW * 0.58f, bottom)
+                lineTo(x + radicalW * 0.92f, top)
+                lineTo(x + radicalW, top)
+            }
+            canvas.drawPath(path, strokePaint(paint))
+            // 顶横线覆盖全部被开方数
+            canvas.drawLine(
+                x + radicalW, top, x + box.width, top, strokePaint(paint))
+            draw(canvas, node.children, x + radicalW + 1f, baseline, size, paint)
+            box.width
+        }
+        is Node.Vec -> {
+            val box = measureNode(node, size, paint)
+            val y = baseline - box.above + 2f
+            val xEnd = x + box.width - 1f
+            canvas.drawLine(x + 1f, y, xEnd, y, strokePaint(paint))
+            canvas.drawLine(xEnd, y, xEnd - 4f, y - 2.2f, strokePaint(paint))
+            canvas.drawLine(xEnd, y, xEnd - 4f, y + 2.2f, strokePaint(paint))
+            draw(canvas, node.children, x + 1f, baseline, size, paint)
+            box.width
+        }
+        is Node.Sum -> {
+            val box = measureNode(node, size, paint)
+            val sym = textBox("∑", size, paint)
+            drawText(
+                canvas, "∑", x + (box.width - sym.width) / 2f, baseline, size, paint)
+            node.sup?.let {
+                val b = measure(it, size * 0.62f, paint)
+                draw(
+                    canvas, it, x + (box.width - b.width) / 2f,
+                    baseline - sym.above - 1f - b.below, size * 0.62f, paint)
+            }
+            node.sub?.let {
+                val b = measure(it, size * 0.62f, paint)
+                draw(
+                    canvas, it, x + (box.width - b.width) / 2f,
+                    baseline + sym.below + 1f + b.above, size * 0.62f, paint)
+            }
+            box.width
+        }
+        is Node.Blackboard -> drawText(
+            canvas, Latex.plainNodesPub(listOf(node)), x, baseline, size, paint)
+        is Node.Cases -> {
+            val box = measureNode(node, size, paint)
+            val top = baseline - box.above
+            val bottom = baseline + box.below
+            if (node.brace) {
+                val mid = (top + bottom) / 2f
+                val path = android.graphics.Path().apply {
+                    moveTo(x + 8f, top + 1f)
+                    cubicTo(x + 3f, top + 1f, x + 4f, top + (bottom - top) * 0.16f,
+                        x + 4f, top + (bottom - top) * 0.33f)
+                    cubicTo(x + 4f, top + (bottom - top) * 0.44f, x + 2f,
+                        top + (bottom - top) * 0.47f, x, mid)
+                    cubicTo(x + 2f, top + (bottom - top) * 0.53f, x + 4f,
+                        top + (bottom - top) * 0.56f, x + 4f,
+                        top + (bottom - top) * 0.67f)
+                    cubicTo(x + 4f, top + (bottom - top) * 0.84f, x + 3f,
+                        bottom - 1f, x + 8f, bottom - 1f)
+                }
+                canvas.drawPath(path, strokePaint(paint, 1.3f))
+            }
+            var rowBaseline = top
+            for (row in node.rows) {
+                val b = measure(row, size * 0.94f, paint)
+                rowBaseline += b.above
+                draw(
+                    canvas, row, x + if (node.brace) 10f else 0f,
+                    rowBaseline, size * 0.94f, paint)
+                rowBaseline += b.below + 2f
+            }
+            box.width
         }
     }
 }
@@ -401,7 +732,9 @@ object SvgFigureDrawer {
                 "text" -> {
                     // SVG 文本实体必须解码再绘制（B&#x27; → B′、pH&lt;4.6 → pH<4.6），
                     // 此前原样 drawText 是合成套题 PDF 顶点乱码的根源。
-                    val content = Latex.decodeEntities(m.groupValues[4])
+                    // 图示标注同样走公式规范：½→¹⁄₂、1/2→¹⁄₂、log_2→log₂、
+                    // x^2→x²（SVG 单行标注内用上标⁄下标形态，不撑破图面布局）
+                    val content = Latex.renderMixed(m.groupValues[4])
                         .replace(Regex("([A-Za-z])'"), "$1′")
                     if (content.isNotBlank()) {
                         val p = Paint().apply {

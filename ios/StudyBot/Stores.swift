@@ -647,7 +647,8 @@ return scored // 全量真实匹配，不设上限；列表分页加载
 // MARK: - 套题 / 单题 PDF 生成（UIGraphicsPDFRenderer，纯本地）
 // v9.50 Lane F：单题与批量套卷共用同一生成器。排版分区：标题/元信息 →
 // 试题（题号+题型+题干+选项）→ 另起一页「参考答案与解析」（答案+解析逐题）。
-// 公式经 LatexRenderer.renderMixed 转 Unicode 可读文本；逐行折行分页，长题干/
+// 公式经 MathPDFDrawer 按节点真绘制（分数横杠上下/指数右上角/log 下标/
+// 根号横线，与 App 内 RichMathText 同口径）；逐行折行分页，长题干/
 // 长解析跨页不截断；文件名用重命名后的标题（清洗非法字符）+ 时间戳防重名。
 
 enum PDFBuilder {
@@ -687,30 +688,6 @@ enum PDFBuilder {
         let smallAttrs: [NSAttributedString.Key: Any] = [.font: UIFont.systemFont(ofSize: 12),
                                                          .foregroundColor: UIColor.secondaryLabel]
 
-        // 逐字折行（中文无空格分词；尊重原文换行），返回可逐行绘制的行数组。
-        func wrap(_ text: String, width: CGFloat, attrs: [NSAttributedString.Key: Any]) -> [String] {
-            var lines: [String] = []
-            for paragraph in text.components(separatedBy: "\n") {
-                if paragraph.isEmpty { lines.append(""); continue }
-                var line = ""
-                var lineWidth: CGFloat = 0
-                for ch in paragraph {
-                    // 增量累加单字宽度，避免整行反复测量（百题套卷时 O(n²) 卡顿）。
-                    let chWidth = (String(ch) as NSString).size(withAttributes: attrs).width
-                    if lineWidth + chWidth > width && !line.isEmpty {
-                        lines.append(line)
-                        line = String(ch)
-                        lineWidth = chWidth
-                    } else {
-                        line += String(ch)
-                        lineWidth += chWidth
-                    }
-                }
-                if !line.isEmpty { lines.append(line) }
-            }
-            return lines.isEmpty ? [""] : lines
-        }
-
         do {
             try renderer.writePDF(to: url) { ctx in
                 var pageNo = 0
@@ -727,16 +704,27 @@ enum PDFBuilder {
                 }
                 func drawBlock(_ text: String, attrs: [NSAttributedString.Key: Any],
                                indent: CGFloat = 0, lineHeight: CGFloat, spacingAfter: CGFloat) {
+                    // 公式真绘制：原文（含 $...$/½/斜杠分数）交 MathPDFDrawer
+                    // 规范化+节点绘制，不再先降为 renderMixed 纯文本。
+                    let uiFont = attrs[.font] as? UIFont
+                        ?? UIFont.systemFont(ofSize: 13)
+                    let isBold = uiFont.fontDescriptor.symbolicTraits
+                        .contains(.traitBold)
+                    let color = attrs[.foregroundColor] as? UIColor ?? .black
                     let width = contentWidth - indent
-                    for line in wrap(text, width: width, attrs: attrs) {
-                        if y + lineHeight > pageRect.height - margin {
+                    for line in MathPDFDrawer.lines(text: text, width: width,
+                                                    fontSize: uiFont.pointSize,
+                                                    bold: isBold) {
+                        let height = max(line.height + 2, lineHeight)
+                        if y + height > pageRect.height - margin {
                             beginPage()
                         }
-                        if !line.isEmpty {
-                            (line as NSString).draw(at: CGPoint(x: margin + indent, y: y),
-                                                    withAttributes: attrs)
-                        }
-                        y += lineHeight
+                        MathPDFDrawer.draw(
+                            line: line,
+                            at: CGPoint(x: margin + indent, y: y),
+                            fontSize: uiFont.pointSize, bold: isBold,
+                            color: color)
+                        y += height
                     }
                     y += spacingAfter
                 }
@@ -757,7 +745,7 @@ enum PDFBuilder {
                 // answersOnly（答案卷）整段跳过，不留空白页。
                 if mode != .answersOnly {
                 for (idx, q) in questions.enumerated() {
-                    let head = "\(idx + 1). （\(q.type)）" + LatexRenderer.renderMixed(q.stem)
+                    let head = "\(idx + 1). （\(q.type)）" + q.stem
                     drawBlock(head, attrs: bodyAttrs, lineHeight: 19, spacingAfter: 4)
                     // 题图矢量绘制（2026-12-12 修复：PDF 此前无图）
                     if let figure = q.figure, !figure.isEmpty {
@@ -776,7 +764,7 @@ enum PDFBuilder {
                                   lineHeight: 16, spacingAfter: 2)
                     }
                     for opt in q.options {
-                        drawBlock(LatexRenderer.renderMixed(opt), attrs: bodyAttrs,
+                        drawBlock(opt, attrs: bodyAttrs,
                                   indent: 18, lineHeight: 19, spacingAfter: 2)
                     }
                     if let source = q.source,
@@ -795,10 +783,10 @@ enum PDFBuilder {
                 drawBlock("参考答案与解析", attrs: sectionAttrs, lineHeight: 22, spacingAfter: 12)
                 for (idx, q) in questions.enumerated() {
                     let answer = q.answer.trimmingCharacters(in: .whitespacesAndNewlines)
-                    drawBlock("\(idx + 1). 答案：\(answer.isEmpty ? "见解析" : LatexRenderer.renderMixed(answer))",
+                    drawBlock("\(idx + 1). 答案：\(answer.isEmpty ? "见解析" : answer)",
                               attrs: bodyAttrs, lineHeight: 19, spacingAfter: 2)
                     let analysis = q.analysis.trimmingCharacters(in: .whitespacesAndNewlines)
-                    drawBlock("解析：\(analysis.isEmpty ? "本题暂无解析。" : LatexRenderer.renderMixed(analysis))",
+                    drawBlock("解析：\(analysis.isEmpty ? "本题暂无解析。" : analysis)",
                               attrs: bodyAttrs, indent: 18, lineHeight: 19, spacingAfter: 12)
                 }
                 }
@@ -1020,7 +1008,7 @@ enum SVGFigureDrawer {
                 // 此前原样 drawText 是合成套题 PDF 顶点乱码的根源。
                 let rawContent = m.range(at: 4).location != NSNotFound
                     ? ns.substring(with: m.range(at: 4)) : ""
-                let content = LatexRenderer.decodeEntities(rawContent)
+                let content = LatexRenderer.renderMixed(rawContent)
                     .replacingOccurrences(
                         of: "([A-Za-z])'", with: "$1′",
                         options: .regularExpression)

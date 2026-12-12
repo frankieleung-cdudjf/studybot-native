@@ -752,13 +752,24 @@ private func lineNode(points: [SCNVector3], color: UIColor, name: String? = nil)
 private func labelNode(_ text: String, size: CGFloat = 0.16,
                        color: UIColor = .white,
                        kind: True3DLabelKind = .other) -> SCNNode {
-    let t = SCNText(string: text, extrusionDepth: 0.01)
+    // 标注公式规范化：½/1/2/E_m/U₁/U₂ 等降为上标⁄下标式（SCNText
+    // 单行无法上下结构，但不留斜杠分数/裸下划线），与全局口径一致。
+    let t = SCNText(string: LatexRenderer.renderMixed(text), extrusionDepth: 0.01)
     t.font = UIFont.boldSystemFont(ofSize: size)
     t.firstMaterial = mat(color, roughness: 0.3)
     t.firstMaterial?.lightingModel = .constant
     let n = SCNNode(geometry: t)
     n.scale = SCNVector3(1, 1, 1)
     n.name = "lbl-" + kind.rawValue
+    // 标注重叠/可读性清理：以文字中心为锚点（此前左下角锚点，长标签
+    // 向右压住相邻标注）+ 广告牌约束始终面向相机（旋转 360° 不再
+    // 看到镜像/侧边文字）。
+    let bb = n.boundingBox
+    n.pivot = SCNMatrix4MakeTranslation((bb.min.x + bb.max.x) / 2,
+                                        (bb.min.y + bb.max.y) / 2, 0)
+    let billboard = SCNBillboardConstraint()
+    billboard.freeAxes = .all
+    n.constraints = [billboard]
     return n
 }
 
@@ -1015,6 +1026,7 @@ struct True3DSceneView: UIViewRepresentable {
         context.coordinator.content = content
         context.coordinator.solidCenter = center
         scene.rootNode.addChildNode(content)
+        declutterLabels(content)
         // 场景切换时恢复该场景的默认机位（只在切入时调一次，不干扰用户手动旋转）；
         // "重置视角"按钮（resetNonce 变化）同样恢复默认机位。
         let sceneKey = model.id + (model.data.scene ?? "")
@@ -1059,6 +1071,72 @@ struct True3DSceneView: UIViewRepresentable {
             case "lbl-number": node.isHidden = !flags.numbers
             default: break
             }
+        }
+    }
+
+    /// 标注重叠清理（力所能及）：同文案近距离重复标注隐藏其一；
+    /// 不同标注锚点过近时低优先级（数值/结构）逐级上移避让，
+    /// 仍重叠则隐藏低优先级标注，点位字母永远保留。
+    /// 锚点已居中+广告牌（见 labelNode），此处只处理锚点碰撞。
+    private func declutterLabels(_ root: SCNNode) {
+        var labels: [(node: SCNNode, priority: Int, text: String)] = []
+        root.enumerateChildNodes { node, _ in
+            guard let name = node.name, name.hasPrefix("lbl-"),
+                  !node.isHidden else { return }
+            var ancestor = node.parent
+            while let a = ancestor {
+                if a.isHidden { return }
+                ancestor = a.parent
+            }
+            let priority = name == "lbl-letter" ? 0 : (name == "lbl-number" ? 1 : 2)
+            let text = (node.geometry as? SCNText)?.string as? String ?? ""
+            labels.append((node, priority, text))
+        }
+        labels.sort { $0.priority < $1.priority }
+        var placed: [(pos: SCNVector3, text: String)] = []
+        for label in labels {
+            var pos = label.node.worldPosition
+            func collides(_ p: SCNVector3) -> Bool {
+                placed.contains { other in
+                    let dx = p.x - other.pos.x
+                    let dy = p.y - other.pos.y
+                    let dz = p.z - other.pos.z
+                    let sameText = !label.text.isEmpty && label.text == other.text
+                    let threshold: Float = sameText ? 0.45 : 0.30
+                    return dx * dx + dy * dy + dz * dz < threshold * threshold
+                }
+            }
+            if collides(pos) {
+                let duplicate = placed.contains { other in
+                    guard !label.text.isEmpty, other.text == label.text
+                    else { return false }
+                    let dx = pos.x - other.pos.x
+                    let dy = pos.y - other.pos.y
+                    let dz = pos.z - other.pos.z
+                    return dx * dx + dy * dy + dz * dz < 0.45 * 0.45
+                }
+                if duplicate || label.priority == 0 {
+                    if duplicate { label.node.isHidden = true; continue }
+                } else {
+                    var resolved = false
+                    for step in 1...3 {
+                        let shifted = SCNVector3(pos.x,
+                                                 pos.y + Float(step) * 0.24,
+                                                 pos.z)
+                        if !collides(shifted) {
+                            label.node.position.y += Float(step) * 0.24
+                            pos = shifted
+                            resolved = true
+                            break
+                        }
+                    }
+                    if !resolved {
+                        label.node.isHidden = true
+                        continue
+                    }
+                }
+            }
+            placed.append((pos, label.text))
         }
     }
 
@@ -5971,7 +6049,7 @@ struct True3DReadoutView: View {
             Text("进程 \(Int(progress * 100))%（播放/拖动进程滑杆实时变化）")
                 .font(.subheadline.monospacedDigit())
             ForEach(readouts, id: \.self) { line in
-                Text(line).font(.subheadline.monospacedDigit())
+                RichMathText(line, fontSize: 15)
             }
         }
         .frame(maxWidth: .infinity, alignment: .leading)

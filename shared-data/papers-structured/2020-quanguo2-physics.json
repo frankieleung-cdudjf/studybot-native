@@ -70,7 +70,7 @@
    ]
   },
   {
-   "analysis": "平抛：h=½gt₁²，h=v₁t₁；0.5h=½gt₂²，3h=v₂t₂，得v₂²/v₁²=18，即E₂/E₁=18。故选B。",
+   "analysis": "平抛：h=$\\frac{1}{2}$gt₁²，h=v₁t₁；0.5h=$\\frac{1}{2}$gt₂²，3h=v₂t₂，得v₂²/v₁²=18，即E₂/E₁=18。故选B。",
    "answer": "B",
    "id": "2020-quanguo2-physics-q03",
    "no": 3,
@@ -127,7 +127,7 @@
    "year": 2020,
    "checkpointTags": [
     "静电力做功与电势能变化的关系",
-    "加速电场与动能定理 qU=½mv²−½mv₀²",
+    "加速电场与动能定理 qU=¹⁄₂mv²−¹⁄₂mv₀²",
     "定义式 B=F/(IL) 的适用条件",
     "感应电动势与磁通量变化率",
     "法拉第电磁感应定律",
@@ -258,7 +258,7 @@
    ]
   },
   {
-   "analysis": "h₀−h=½aT²得a=1.84 m/s²；a′=(mB−mA)g/(mA+mB)=1.96 m/s²；实际偏小源于滑轮摩擦/质量等阻力。",
+   "analysis": "h₀−h=$\\frac{1}{2}$aT²得a=1.84 m/s²；a′=(mB−mA)g/(mA+mB)=1.96 m/s²；实际偏小源于滑轮摩擦/质量等阻力。",
    "answer": "a=1.84 m/s²；a′=1.96 m/s²；滑轮的轴不光滑（或滑轮有质量、绳与滑轮间有摩擦）",
    "id": "2020-quanguo2-physics-q09",
    "no": 9,
@@ -316,7 +316,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><rect x=\"60\" y=\"55\" width=\"240\" height=\"150\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><rect x=\"150\" y=\"193\" width=\"60\" height=\"24\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >E</text><path d=\"M 120 55 L 132 65 L 144 45 L 156 65 L 168 45 L 180 65 L 192 45 L 204 65 L 216 45 L 240 55\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"180\" y=\"34\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >R</text><circle cx=\"300\" cy=\"105\" r=\"3.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><line x1=\"300\" y1=\"105\" x2=\"322\" y2=\"82\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"315\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >S</text><circle cx=\"60\" cy=\"130\" r=\"20\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"60\" y=\"136\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >A</text><rect x=\"155\" y=\"105\" width=\"52\" height=\"36\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"181\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >L</text><line x1=\"181\" y1=\"55\" x2=\"181\" y2=\"105\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"181\" y1=\"141\" x2=\"181\" y2=\"193\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"132\" y1=\"78\" x2=\"228\" y2=\"78\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M 228 78 L 217.8326738350429 82.19827091257565 L 217.8326738350429 73.80172908742435\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"180\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >滑动变阻器</text><text x=\"180\" y=\"252\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >电阻 · 电源 · 导线</text><text x=\"14\" y=\"22\" font-size=\"11\" fill=\"#000\" font-family=\"sans-serif\">R₀=10.0 Ω</text><text x=\"14\" y=\"38\" font-size=\"11\" fill=\"#000\" font-family=\"sans-serif\">I₁=173 m</text></svg>"
   },
   {
-   "analysis": "(1)粒子受向上洛伦兹力，磁场向里；R=mv₀/(qB)≤h，B最小对应R=h，Bm=mv₀/(qh)。(2)B=Bm/2时R′=2h，sinα=h/(2h)=1/2，α=π/6；y=2h(1−cosα)=(2−√3)h。",
+   "analysis": "(1)粒子受向上洛伦兹力，磁场向里；R=mv₀/(qB)≤h，B最小对应R=h，Bm=mv₀/(qh)。(2)B=Bm/2时R′=2h，sinα=h/(2h)=$\\frac{1}{2}$，α=π/6；y=2h(1−cosα)=(2−√3)h。",
    "answer": "(1)垂直于纸面向里，Bm=mv₀/(qh)；(2)夹角π/6，距离(2−√3)h",
    "id": "2020-quanguo2-physics-q11",
    "no": 11,
@@ -399,7 +399,7 @@
    ]
   },
   {
-   "analysis": "弧长x=80×5π/180≈6.97 cm，不超过6.9 cm；10T′=11T得L′=80×(11/10)²=96.8 cm。棱镜：BC边入射角θ=90°−(30°−r)>60°，sinθ>sin60°>1/n，故全反射；由折射定律与几何关系得sinr′=(2√2−√3)/4。",
+   "analysis": "弧长x=80×5π/180≈6.97 cm，不超过6.9 cm；10T′=11T得L′=80×($\\frac{11}{10}$)²=96.8 cm。棱镜：BC边入射角θ=90°−(30°−r)>60°，sinθ>sin60°>1/n，故全反射；由折射定律与几何关系得sinr′=(2√2−√3)/4。",
    "answer": "6.9 cm；96.8 cm；(1)会发生全反射；(2)(2√2−√3)/4",
    "id": "2020-quanguo2-physics-q14",
    "no": 14,

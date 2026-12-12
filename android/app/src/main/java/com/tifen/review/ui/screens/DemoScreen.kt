@@ -1,5 +1,24 @@
 package com.tifen.review.ui.screens
 
+import android.app.Activity
+import android.content.Context
+import android.content.ContextWrapper
+import android.content.pm.ActivityInfo
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalView
+import androidx.compose.ui.window.Dialog
+import androidx.compose.ui.window.DialogProperties
+import androidx.compose.ui.window.DialogWindowProvider
+import androidx.core.view.WindowCompat
+import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.WindowInsetsControllerCompat
+
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.animateFloat
@@ -307,6 +326,29 @@ private fun DemoDetail(model: DemoModel, initialTabId: String? = null) {
     // v9.4 Lane D 真 3D 显示控制（坐标系/字母/数值/纯模型）与视角重置计数
     var displayFlags by remember(model.id) { mutableStateOf(True3DDisplayFlags()) }
     var cameraResetNonce by remember(model.id) { mutableStateOf(0) }
+    // 3D 全屏横屏：全屏只有模型视角 + 右侧菜单栏参数调整；进入锁横屏，
+    // 退出（按钮/返回键）恢复进入前的方向。参数/进度/显示开关与内联
+    // 详情共用同一份状态，全屏调参退出后保留。
+    var fullscreen by remember(model.id) { mutableStateOf(false) }
+    var fullscreenMenuVisible by remember(model.id) { mutableStateOf(true) }
+    val demoContext = LocalContext.current
+    val demoActivity = remember(demoContext) {
+        var ctx: Context? = demoContext
+        while (ctx is ContextWrapper && ctx !is Activity) ctx = ctx.baseContext
+        ctx as? Activity
+    }
+    DisposableEffect(fullscreen, demoActivity) {
+        val activity = demoActivity
+        if (fullscreen && activity != null) {
+            val previousOrientation = activity.requestedOrientation
+            activity.requestedOrientation =
+                ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE
+            onDispose { activity.requestedOrientation = previousOrientation }
+        } else {
+            onDispose { }
+        }
+    }
+    BackHandler(enabled = fullscreen) { fullscreen = false }
     val intensity = remember(params) {
         val p = model.params.firstOrNull()
         if (p == null || p.max <= p.min) 0.5f
@@ -315,7 +357,7 @@ private fun DemoDetail(model: DemoModel, initialTabId: String? = null) {
     Column {
         // v9.1：模型公式统一走 LatexText（纯文本原样通过，含 LaTeX 记号时转排版）
         LatexText(model.formula, style = MaterialTheme.typography.bodyMedium)
-        Text(model.point, style = MaterialTheme.typography.bodySmall)
+        LatexText(model.point, style = MaterialTheme.typography.bodySmall)
         Spacer(Modifier.height(8.dp))
         // B0 统一外壳（INVENTORY §1.1，与 iOS 同构）：真 3D 视口（左/上）+
         // 参数面板（宽屏右侧 300dp / 窄屏底部：模型名·考点 / 参数滑杆 / 实时读数 /
@@ -324,7 +366,7 @@ private fun DemoDetail(model: DemoModel, initialTabId: String? = null) {
         fun ParamSliders() {
             model.params.forEach { p ->
                 val v = params[p.k] ?: p.def
-                Text("${p.label}：${formatNum(v)}", style = MaterialTheme.typography.bodyMedium)
+                LatexText("${p.label}：${formatNum(v)}", style = MaterialTheme.typography.bodyMedium)
                 Slider(
                     value = v.toFloat(),
                     onValueChange = {
@@ -390,7 +432,7 @@ private fun DemoDetail(model: DemoModel, initialTabId: String? = null) {
                     ) { Text("步骤${idx + 1}", style = MaterialTheme.typography.bodySmall) }
                 }
             }
-            Text(steps[cur], style = MaterialTheme.typography.bodyMedium)
+            LatexText(steps[cur], style = MaterialTheme.typography.bodyMedium)
         }
         @Composable
         fun HostTabs() {
@@ -421,16 +463,30 @@ private fun DemoDetail(model: DemoModel, initialTabId: String? = null) {
             }
             tabs.firstOrNull { it.tabId == activeTabId }?.let { tab ->
                 tab.readouts.forEach {
-                    Text(it, style = MaterialTheme.typography.bodySmall)
+                    LatexText(it, style = MaterialTheme.typography.bodySmall)
                 }
                 tab.steps.forEach {
-                    Text(it, style = MaterialTheme.typography.bodySmall)
+                    LatexText(it, style = MaterialTheme.typography.bodySmall)
                 }
             }
         }
         @Composable
         fun SceneColumn(modifier: Modifier = Modifier) {
             Column(modifier) {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween
+                ) {
+                    Button(
+                        onClick = { fullscreen = true },
+                        modifier = Modifier.height(44.dp)
+                    ) { Text("⛶ 全屏横屏") }
+                    Text(
+                        "全屏只有模型视角 + 菜单栏调参",
+                        style = MaterialTheme.typography.bodySmall,
+                        modifier = Modifier.padding(top = 12.dp)
+                    )
+                }
                 True3DDisplayBar(
                     flags = displayFlags,
                     onFlagsChange = { displayFlags = it },
@@ -450,7 +506,7 @@ private fun DemoDetail(model: DemoModel, initialTabId: String? = null) {
                 Column(Modifier.padding(12.dp)) {
                     Text(model.name, style = MaterialTheme.typography.titleMedium)
                     if (model.point.isNotBlank()) {
-                        Text(model.point, style = MaterialTheme.typography.bodySmall)
+                        LatexText(model.point, style = MaterialTheme.typography.bodySmall)
                     }
                     HostTabs()
                     ParamSliders()
@@ -472,16 +528,144 @@ private fun DemoDetail(model: DemoModel, initialTabId: String? = null) {
             }
         }
         if (model.engine == "scenekit") {
-            BoxWithConstraints(Modifier.fillMaxWidth()) {
-                if (maxWidth > 700.dp) {
-                    Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                        SceneColumn(Modifier.weight(1f))
-                        ControlPanel(Modifier.width(300.dp))
+            if (fullscreen) {
+                // 全屏期间内联视口卸载，避免两个 GLSurfaceView 同时渲染同一模型
+                Box(
+                    Modifier.fillMaxWidth().height(320.dp),
+                    contentAlignment = androidx.compose.ui.Alignment.Center
+                ) {
+                    Text("已进入全屏横屏，退出后回到这里。", style = MaterialTheme.typography.bodyMedium)
+                }
+                Dialog(
+                    onDismissRequest = { fullscreen = false },
+                    properties = DialogProperties(
+                        usePlatformDefaultWidth = false,
+                        decorFitsSystemWindows = false
+                    )
+                ) {
+                    val dialogView = LocalView.current
+                    DisposableEffect(dialogView) {
+                        val window =
+                            (dialogView.parent as? DialogWindowProvider)?.window
+                        if (window != null) {
+                            WindowCompat.setDecorFitsSystemWindows(window, false)
+                            val controller =
+                                WindowCompat.getInsetsController(window, dialogView)
+                            controller.systemBarsBehavior =
+                                WindowInsetsControllerCompat
+                                    .BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
+                            controller.hide(WindowInsetsCompat.Type.systemBars())
+                        }
+                        onDispose {
+                            if (window != null) {
+                                WindowCompat.getInsetsController(window, dialogView)
+                                    .show(WindowInsetsCompat.Type.systemBars())
+                            }
+                        }
                     }
-                } else {
-                    Column {
-                        SceneColumn()
-                        ControlPanel(Modifier.fillMaxWidth())
+                    Box(
+                        Modifier.fillMaxSize()
+                            .background(MaterialTheme.colorScheme.background)
+                    ) {
+                        Row(Modifier.fillMaxSize()) {
+                            Box(Modifier.weight(1f).fillMaxHeight()) {
+                                True3DView(
+                                    model, params, progress, playing,
+                                    flags = displayFlags,
+                                    resetNonce = cameraResetNonce,
+                                    showReadout = false,
+                                    viewportModifier = Modifier.fillMaxSize(),
+                                    showChrome = false
+                                )
+                                if (!fullscreenMenuVisible) {
+                                    Row(
+                                        Modifier.padding(12.dp),
+                                        horizontalArrangement =
+                                            Arrangement.spacedBy(8.dp)
+                                    ) {
+                                        Button(
+                                            onClick = { fullscreen = false },
+                                            modifier = Modifier.height(44.dp)
+                                        ) { Text("退出全屏") }
+                                        Button(
+                                            onClick = { fullscreenMenuVisible = true },
+                                            modifier = Modifier.height(44.dp)
+                                        ) { Text("菜单") }
+                                    }
+                                }
+                            }
+                            if (fullscreenMenuVisible) {
+                                Column(
+                                    Modifier.width(300.dp).fillMaxHeight()
+                                        .background(
+                                            MaterialTheme.colorScheme.surfaceVariant)
+                                        .verticalScroll(rememberScrollState())
+                                        .padding(12.dp)
+                                ) {
+                                    Row(
+                                        Modifier.fillMaxWidth(),
+                                        horizontalArrangement =
+                                            Arrangement.SpaceBetween
+                                    ) {
+                                        Text(
+                                            model.name,
+                                            style = MaterialTheme.typography.titleMedium,
+                                            modifier = Modifier.weight(1f)
+                                        )
+                                        Button(
+                                            onClick = { fullscreen = false },
+                                            modifier = Modifier.height(44.dp)
+                                        ) { Text("退出全屏") }
+                                    }
+                                    Button(
+                                        onClick = { fullscreenMenuVisible = false },
+                                        modifier = Modifier.height(44.dp)
+                                    ) { Text("隐藏菜单（纯模型）") }
+                                    LatexText(
+                                        model.formula,
+                                        style = MaterialTheme.typography.bodyMedium)
+                                    True3DDisplayBar(
+                                        flags = displayFlags,
+                                        onFlagsChange = { displayFlags = it },
+                                        onResetCamera = { cameraResetNonce++ }
+                                    )
+                                    ParamSliders()
+                                    HorizontalDivider(
+                                        Modifier.padding(vertical = 6.dp))
+                                    if (model.data.scene == "groove3d") {
+                                        GrooveStageControls(
+                                            model, params, progress,
+                                            onProgress = { progress = it },
+                                            onPlaying = { playing = it }
+                                        )
+                                    } else {
+                                        PlaybackDock()
+                                    }
+                                    HorizontalDivider(
+                                        Modifier.padding(vertical = 6.dp))
+                                    Text(
+                                        "实时读数",
+                                        style = MaterialTheme.typography.titleSmall)
+                                    True3DReadout(
+                                        model = model, params = params.toMap(),
+                                        progress = progress, flags = displayFlags)
+                                }
+                            }
+                        }
+                    }
+                }
+            } else {
+                BoxWithConstraints(Modifier.fillMaxWidth()) {
+                    if (maxWidth > 700.dp) {
+                        Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                            SceneColumn(Modifier.weight(1f))
+                            ControlPanel(Modifier.width(300.dp))
+                        }
+                    } else {
+                        Column {
+                            SceneColumn()
+                            ControlPanel(Modifier.fillMaxWidth())
+                        }
                     }
                 }
             }
@@ -536,16 +720,16 @@ private fun DemoDetail(model: DemoModel, initialTabId: String? = null) {
         // v9.2 实时读数 + 现象；真 3D 实时读数已在 B0 面板内，不再重复
         if (model.engine != "scenekit") {
             val readout = model.params.joinToString(" · ") { "${it.label}=${formatNum(params[it.k] ?: it.def)}" }
-            if (readout.isNotBlank()) Text("实时读数：$readout", style = MaterialTheme.typography.bodyMedium)
+            if (readout.isNotBlank()) LatexText("实时读数：$readout", style = MaterialTheme.typography.bodyMedium)
         }
-        model.data.phenomenon?.let { Text("现象：$it", style = MaterialTheme.typography.bodySmall) }
+        model.data.phenomenon?.let { LatexText("现象：$it", style = MaterialTheme.typography.bodySmall) }
         // v9.2 操作步骤（按进程高亮当前步；圆槽用专属阶段控制，此处跳过）
         if (model.engine != "scenekit" && model.data.scene != "groove3d" && model.data.steps.isNotEmpty()) {
             Spacer(Modifier.height(4.dp))
             Text("操作步骤", style = MaterialTheme.typography.titleSmall)
             val cur = (progress * model.data.steps.size.toFloat()).toInt().coerceIn(0, model.data.steps.size - 1)
             model.data.steps.forEachIndexed { idx, step ->
-                Text(
+                LatexText(
                     "${if (idx == cur) "▶" else "○"} $step",
                     style = if (idx == cur) MaterialTheme.typography.bodyMedium else MaterialTheme.typography.bodySmall
                 )
@@ -581,7 +765,7 @@ private fun GrooveStageControls(
                 ) { Text("%.1f m/s".format(v)) }
             }
             Spacer(Modifier.weight(1f))
-            Text("共速 V₁ = %.2f m/s".format(tl.v1), style = MaterialTheme.typography.bodyMedium)
+            LatexText("共速 V₁ = %.2f m/s".format(tl.v1), style = MaterialTheme.typography.bodyMedium)
         }
         Row(Modifier.horizontalScroll(rememberScrollState())) {
             stages.forEachIndexed { idx, name ->

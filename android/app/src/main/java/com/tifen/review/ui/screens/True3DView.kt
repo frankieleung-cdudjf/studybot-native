@@ -30,6 +30,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
 import com.tifen.review.data.DemoModel
+import com.tifen.review.ui.LatexText
 import java.nio.ByteBuffer
 import java.nio.ByteOrder
 import java.nio.FloatBuffer
@@ -6299,7 +6300,11 @@ fun True3DView(
     flags: True3DDisplayFlags = True3DDisplayFlags(),
     resetNonce: Int = 0,
     // B0 面板外壳：实时读数移入右侧/底部面板时传 false，避免画布下方重复一份
-    showReadout: Boolean = true
+    showReadout: Boolean = true,
+    // 全屏横屏：视口铺满剩余空间；showChrome=false 时只留模型视角，
+    // 提示文案/数值输入/读数全部收进全屏菜单栏，不占画面。
+    viewportModifier: Modifier = Modifier.fillMaxWidth().height(320.dp),
+    showChrome: Boolean = true
 ) {
     var rendererRef by remember { mutableStateOf<True3DRenderer?>(null) }
     var lastResetNonce by remember { mutableStateOf(0) }
@@ -6438,8 +6443,9 @@ fun True3DView(
                 }
             }
         },
-        modifier = Modifier.fillMaxWidth().height(320.dp)
+        modifier = viewportModifier
     )
+    if (!showChrome) return
     Text(
         "真 3D（OpenGL ES PBR 自绘）· 单指拖动旋转，双指缩放/平移，双击复位",
         style = MaterialTheme.typography.bodySmall
@@ -6567,13 +6573,14 @@ fun True3DReadout(
             // v9.6 Lane 2：与 DemoScreen 共用同一份 true3DReadouts()，不再维护第二份旧版 when
             //（旧版只覆盖 Batch 1/2 的 9 个场景，新场景会掉回参数回显，与计算读数不一致）。
             val lines: List<String> = true3DReadouts(model, params, progress.toDouble())
-            lines.forEach { Text(it, style = MaterialTheme.typography.bodyMedium) }
+            // 读数含 ½、⅓、√2/12、E_m 等公式，一律走 LatexText 公式规范
+            lines.forEach { LatexText(it, style = MaterialTheme.typography.bodyMedium) }
         }
         // 点位字母关闭：只留提示行；打开时显示本场景的点位字母标注（见 true3DLetterLines）。
         if (!flags.letters) {
             Text("点位字母已关闭——打开「点位字母」查看点位标注。", style = MaterialTheme.typography.bodyMedium)
         } else {
-            true3DLetterLines(model, params).forEach { Text(it, style = MaterialTheme.typography.bodyMedium) }
+            true3DLetterLines(model, params).forEach { LatexText(it, style = MaterialTheme.typography.bodyMedium) }
         }
     }
     Spacer(Modifier.height(4.dp))

@@ -38,7 +38,7 @@
    ]
   },
   {
-   "analysis": "由z(1-i)=1+i，得z=(1+i)/(1-i)=(1+i)(1+i)/((1-i)(1+i))=2i/2=i，所以|z|=1。选B。",
+   "analysis": "由z(1-i)=1+i，得z=$\\frac{1+i}{1-i}$=(1+i)(1+i)/((1-i)(1+i))=2i/2=i，所以|z|=1。选B。",
    "answer": "B",
    "id": "2026-SD-MOCK-MATH-02",
    "no": 2,
@@ -128,15 +128,15 @@
    ]
   },
   {
-   "analysis": "圆C:x²+(y-2)²=4，圆心为(0,2)，半径r=2，圆心到直线l:2x-y+4=0的距离d=|-2+4|/√5=2/√5，所以|AB|=2√(r²-d²)=2√(4-4/5)=8√5/5。选A。",
+   "analysis": "圆C:x²+(y-2)²=4，圆心为(0,2)，半径r=2，圆心到直线l:2x-y+4=0的距离d=|-2+4|/√5=2/√5，所以|AB|=2√(r²-d²)=2√(4-$\\frac{4}{5}$)=8$\\frac{\\sqrt{5}}{5}$。选A。",
    "answer": "A",
    "id": "2026-SD-MOCK-MATH-05",
    "no": 5,
    "options": [
-    "A. 8√5/5",
-    "B. 4√5/5",
+    "A. 8$\\frac{\\sqrt{5}}{5}$",
+    "B. 4$\\frac{\\sqrt{5}}{5}$",
     "C. 1",
-    "D. 2√5/5"
+    "D. 2$\\frac{\\sqrt{5}}{5}$"
    ],
    "paperId": "mock-2026-shunde2-math",
    "province": "广东省佛山市顺德区",
@@ -162,14 +162,14 @@
    ]
   },
   {
-   "analysis": "C₁:y=sin(ωx-ωπ/6+φ)，C₂:y=sin(ωx+ωπ/3+φ)。两曲线都过原点且关于y轴对称，联立-ωπ/6+φ=k₁π，ωπ/3+φ=k₂π，φ=π/2-ωπ/12+kπ，结合0<ω<4、0<φ<π得ω=2，φ=π/3，即f(x)=sin(2x+π/3)，则f(π/6)=sin(2π/3)=√3/2。选C。",
+   "analysis": "C₁:y=sin(ωx-ωπ/6+φ)，C₂:y=sin(ωx+ωπ/3+φ)。两曲线都过原点且关于y轴对称，联立-ωπ/6+φ=k₁π，ωπ/3+φ=k₂π，φ=π/2-ωπ/12+kπ，结合0<ω<4、0<φ<π得ω=2，φ=π/3，即f(x)=sin(2x+π/3)，则f(π/6)=sin(2π/3)=$\\frac{\\sqrt{3}}{2}$。选C。",
    "answer": "C",
    "id": "2026-SD-MOCK-MATH-06",
    "no": 6,
    "options": [
-    "A. 1/2",
-    "B. √2/2",
-    "C. √3/2",
+    "A. $\\frac{1}{2}$",
+    "B. $\\frac{\\sqrt{2}}{2}$",
+    "C. $\\frac{\\sqrt{3}}{2}$",
     "D. 1"
    ],
    "paperId": "mock-2026-shunde2-math",
@@ -201,21 +201,21 @@
    ]
   },
   {
-   "analysis": "f(x)为R上的偶函数，不等式等价于f(|2-x|)<[f(|x|)]³，即e^(-|2-x|)<e^(-3|x|)，即|2-x|>3|x|，整理得2x²+x-1<0，解得-1<x<1/2。选D。",
+   "analysis": "f(x)为R上的偶函数，不等式等价于f(|2-x|)<[f(|x|)]³，即e^{-|2-x|}<e^{-3|x|}，即|2-x|>3|x|，整理得2x²+x-1<0，解得-1<x<$\\frac{1}{2}$。选D。",
    "answer": "D",
    "id": "2026-SD-MOCK-MATH-07",
    "no": 7,
    "options": [
     "A. (-∞,1)",
     "B. (1,+∞)",
-    "C. (-1/2,1)",
-    "D. (-1,1/2)"
+    "C. (-$\\frac{1}{2}$,1)",
+    "D. (-1,$\\frac{1}{2}$)"
    ],
    "paperId": "mock-2026-shunde2-math",
    "province": "广东省佛山市顺德区",
    "score": 5,
    "source": "2026年广东省佛山市顺德区高三数学模拟卷（二模）第7题",
-   "stem": "7. 已知函数f(x)={e^(-x)，x≥0；e^x，x<0}，则不等式f(2-x)<[f(x)]³的解集为（ ）",
+   "stem": "7. 已知函数f(x)={e^{-x}，x≥0；e^x，x<0}，则不等式f(2-x)<[f(x)]³的解集为（ ）",
    "subject": "数学",
    "tags": [
     "分段函数",
@@ -228,21 +228,21 @@
    ]
   },
   {
-   "analysis": "设P(A)=2a，P(B)=a，则P(AB̄∪ĀB)/P(A∪B)=(2a(1-a)+(1-2a)a)/(2a+a-2a·a)=4/5，解得a=1/4，即P(B)=1/4。选A。",
+   "analysis": "设P(A)=2a，P(B)=a，则P(AB̄∪ĀB)/P(A∪B)=(2a(1-a)+(1-2a)a)/(2a+a-2a·a)=$\\frac{4}{5}$，解得a=$\\frac{1}{4}$，即P(B)=$\\frac{1}{4}$。选A。",
    "answer": "A",
    "id": "2026-SD-MOCK-MATH-08",
    "no": 8,
    "options": [
-    "A. 1/4",
-    "B. 1/5",
-    "C. 1/8",
-    "D. 1/10"
+    "A. $\\frac{1}{4}$",
+    "B. $\\frac{1}{5}$",
+    "C. $\\frac{1}{8}$",
+    "D. $\\frac{1}{10}$"
    ],
    "paperId": "mock-2026-shunde2-math",
    "province": "广东省佛山市顺德区",
    "score": 5,
    "source": "2026年广东省佛山市顺德区高三数学模拟卷（二模）第8题",
-   "stem": "8. 设A，B为两个相互独立的随机事件，且P(A)=2P(B)。已知在A，B至少一个发生的条件下，A，B恰有一个发生的概率是4/5，则P(B)=（ ）",
+   "stem": "8. 设A，B为两个相互独立的随机事件，且P(A)=2P(B)。已知在A，B至少一个发生的条件下，A，B恰有一个发生的概率是$\\frac{4}{5}$，则P(B)=（ ）",
    "subject": "数学",
    "tags": [
     "古典概型",
@@ -291,7 +291,7 @@
    "matchExcluded": true
   },
   {
-   "analysis": "令x=y=0，则g(0)+g(0)=g(0)/(1-g²(0))，化简得g(0)(1+g²(0))=0，又1+g²(0)≠0，所以g(0)=0，A对；令x=y=0，f(0)f(0)=f(0)/(1-g²(0))，化简得f(0)(f(0)-1)=0，又f(0)≠0，所以f(0)=1，B对；令y=-x，则g(x)+g(-x)=0，故g(x)为奇函数，C错；令x=y=a，则f²(a)=f(2a)/(1-g²(a))，又f²(a)=f(0)/(1+g²(a))=4/3，结合g(a)=√3/3得f²(a)=(2/3)f(2a)，解得f(2a)=2，D对。",
+   "analysis": "令x=y=0，则g(0)+g(0)=g(0)/(1-g²(0))，化简得g(0)(1+g²(0))=0，又1+g²(0)≠0，所以g(0)=0，A对；令x=y=0，f(0)f(0)=f(0)/(1-g²(0))，化简得f(0)(f(0)-1)=0，又f(0)≠0，所以f(0)=1，B对；令y=-x，则g(x)+g(-x)=0，故g(x)为奇函数，C错；令x=y=a，则f²(a)=f(2a)/(1-g²(a))，又f²(a)=f(0)/(1+g²(a))=$\\frac{4}{3}$，结合g(a)=$\\frac{\\sqrt{3}}{3}$得f²(a)=($\\frac{2}{3}$)f(2a)，解得f(2a)=2，D对。",
    "answer": "ABD",
    "id": "2026-SD-MOCK-MATH-10",
    "no": 10,
@@ -299,7 +299,7 @@
     "A. g(0)=0",
     "B. f(0)=1",
     "C. g(x)为偶函数",
-    "D. 若g(a)=√3/3，则f(2a)=2"
+    "D. 若g(a)=$\\frac{\\sqrt{3}}{3}$，则f(2a)=2"
    ],
    "paperId": "mock-2026-shunde2-math",
    "province": "广东省佛山市顺德区",
@@ -325,7 +325,7 @@
    ]
   },
   {
-   "analysis": "由双曲线的光学性质可知，点P处的切线平分∠F₁PF₂，因此直线l即为双曲线在点P处的切线。对A：当PF₁⊥x轴时，切线方程为cx+ay+a²=0（原文如此），原点O(0,0)代入得a²≠0，O不在直线l上，A错。对B：l的方程为y=-(c/a)x-a，F₂H的方程为y=(a/c)(x-a)，联立得交点H(0,-a)，横坐标为0，H在y轴上，B对。对C：延长F₂H交PF₁于Q，l是角平分线且F₂H⊥l，△PQF₂是等腰三角形，H是F₂Q中点，O是F₁F₂中点，OH是△F₁F₂Q的中位线，|OH|=(1/2)|F₁Q|=(1/2)|PF₁-PF₂|=a，H在圆x²+y²=a²上，C对。对D：直线l为双曲线在点P处的切线，与双曲线C的公共点只有1个，D对。",
+   "analysis": "由双曲线的光学性质可知，点P处的切线平分∠F₁PF₂，因此直线l即为双曲线在点P处的切线。对A：当PF₁⊥x轴时，切线方程为cx+ay+a²=0（原文如此），原点O(0,0)代入得a²≠0，O不在直线l上，A错。对B：l的方程为y=-(c/a)x-a，F₂H的方程为y=(a/c)(x-a)，联立得交点H(0,-a)，横坐标为0，H在y轴上，B对。对C：延长F₂H交PF₁于Q，l是角平分线且F₂H⊥l，△PQF₂是等腰三角形，H是F₂Q中点，O是F₁F₂中点，OH是△F₁F₂Q的中位线，|OH|=($\\frac{1}{2}$)|F₁Q|=($\\frac{1}{2}$)|PF₁-PF₂|=a，H在圆x²+y²=a²上，C对。对D：直线l为双曲线在点P处的切线，与双曲线C的公共点只有1个，D对。",
    "answer": "BCD",
    "id": "2026-SD-MOCK-MATH-11",
    "no": 11,
@@ -363,7 +363,7 @@
    ]
   },
   {
-   "analysis": "由tanβ=2得sinβ=2cosβ，结合sin²β+cos²β=1，β为第一象限角，解得sinβ=2√5/5，cosβ=√5/5，所以cos(β-π/4)=(√2/2)(cosβ+sinβ)=3√10/10。",
+   "analysis": "由tanβ=2得sinβ=2cosβ，结合sin²β+cos²β=1，β为第一象限角，解得sinβ=2$\\frac{\\sqrt{5}}{5}$，cosβ=$\\frac{\\sqrt{5}}{5}$，所以cos(β-π/4)=($\\frac{\\sqrt{2}}{2}$)(cosβ+sinβ)=3$\\frac{\\sqrt{10}}{10}$。",
    "answer": "3√10/10",
    "id": "2026-SD-MOCK-MATH-12",
    "no": 12,
@@ -415,7 +415,7 @@
    ]
   },
   {
-   "analysis": "取AC中点O₂，O₁为△AB′C的外心，由AB′=B′C=AC=2得B′O₂⊥AC，B′O₂=√3，O₁O₂=√3/3；由AD⊥DC得O₂是△ACD的外心，令三棱锥B′-ACD的外接球球心为O，则OO₂=√(OA²-AO₂²)=√3；∠B′O₂E是二面角B′-AC-D的平面角，sin∠B′O₂E=cos∠OO₂O₁=O₁O₂/OO₂=1/3。",
+   "analysis": "取AC中点O₂，O₁为△AB′C的外心，由AB′=B′C=AC=2得B′O₂⊥AC，B′O₂=√3，O₁O₂=$\\frac{\\sqrt{3}}{3}$；由AD⊥DC得O₂是△ACD的外心，令三棱锥B′-ACD的外接球球心为O，则OO₂=√(OA²-AO₂²)=√3；∠B′O₂E是二面角B′-AC-D的平面角，sin∠B′O₂E=cos∠OO₂O₁=O₁O₂/OO₂=$\\frac{1}{3}$。",
    "answer": "1/3",
    "id": "2026-SD-MOCK-MATH-14",
    "no": 14,
@@ -446,7 +446,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"38.0\" y1=\"220.9\" x2=\"165.6\" y2=\"187.7\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"123.4\" y1=\"41.1\" x2=\"165.6\" y2=\"187.7\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"38.0\" y1=\"220.9\" x2=\"322.0\" y2=\"220.9\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"322.0\" y1=\"220.9\" x2=\"165.6\" y2=\"187.7\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"38.0\" y1=\"220.9\" x2=\"123.4\" y2=\"41.1\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"322.0\" y1=\"220.9\" x2=\"123.4\" y2=\"41.1\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"26.1\" y=\"230.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">A</text><text x=\"334.3\" y=\"229.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">C</text><text x=\"154.6\" y=\"179.7\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">D</text><text x=\"119.6\" y=\"32.7\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">B′</text></svg>"
   },
   {
-   "analysis": "（1）由图象经过(π/2,-1)，得-1=√3·tan(π/2+φ)，tan(π/2+φ)=-√3/3，且|φ|<π/2，所以π/2+φ=5π/6，φ=π/3，即f(x)=√3·tan(x+π/3)。（2）由√3·tan(A-B+π/3)=-√3得tan(A-B+π/3)=-√3，A-B∈(0,π)，所以A-B+π/3=2π/3，A-B=π/3；由正弦定理a/sinA=b/sinB得(2√3+2)/sin(B+π/3)=4/sinB，解得tanB=1，B=π/4，所以tanC=-tan(A+B)=-tan(5π/6)=√3/3。",
+   "analysis": "（1）由图象经过(π/2,-1)，得-1=√3·tan(π/2+φ)，tan(π/2+φ)=-$\\frac{\\sqrt{3}}{3}$，且|φ|<π/2，所以π/2+φ=5π/6，φ=π/3，即f(x)=√3·tan(x+π/3)。（2）由√3·tan(A-B+π/3)=-√3得tan(A-B+π/3)=-√3，A-B∈(0,π)，所以A-B+π/3=2π/3，A-B=π/3；由正弦定理a/sinA=b/sinB得(2√3+2)/sin(B+π/3)=4/sinB，解得tanB=1，B=π/4，所以tanC=-tan(A+B)=-tan(5π/6)=$\\frac{\\sqrt{3}}{3}$。",
    "answer": "（1）f(x)=√3·tan(x+π/3)；（2）√3/3。",
    "id": "2026-SD-MOCK-MATH-15",
    "no": 15,
@@ -472,7 +472,7 @@
    ]
   },
   {
-   "analysis": "（1）X₁的可能取值为1，2，4，P(X₁=1)=1/2，P(X₁=2)=1/3，P(X₁=4)=1/6，数学期望E(X₁)=1×(1/2)+2×(1/3)+4×(1/6)=11/6。（2）X₄=16为以下3个互斥事件的和：4次点数都是2，概率(1/3)⁴=1/81；4次中1次为1、2次为2、1次为4，概率C(4,1)×(1/2)×C(3,1)×(1/6)×(1/3)²=1/9；4次中2次为1、2次为4，概率C(4,2)×(1/2)²×(1/6)²=1/24；所以P(X₄=16)=1/81+1/9+1/24=107/648。",
+   "analysis": "（1）X₁的可能取值为1，2，4，P(X₁=1)=$\\frac{1}{2}$，P(X₁=2)=$\\frac{1}{3}$，P(X₁=4)=$\\frac{1}{6}$，数学期望E(X₁)=1×($\\frac{1}{2}$)+2×($\\frac{1}{3}$)+4×($\\frac{1}{6}$)=$\\frac{11}{6}$。（2）X₄=16为以下3个互斥事件的和：4次点数都是2，概率($\\frac{1}{3}$)⁴=$\\frac{1}{81}$；4次中1次为1、2次为2、1次为4，概率C(4,1)×($\\frac{1}{2}$)×C(3,1)×($\\frac{1}{6}$)×($\\frac{1}{3}$)²=$\\frac{1}{9}$；4次中2次为1、2次为4，概率C(4,2)×($\\frac{1}{2}$)²×($\\frac{1}{6}$)²=$\\frac{1}{24}$；所以P(X₄=16)=$\\frac{1}{81}$+$\\frac{1}{9}$+$\\frac{1}{24}$=107/648。",
    "answer": "（1）分布列：X₁取1，2，4，对应概率分别为1/2，1/3，1/6；E(X₁)=11/6；（2）107/648。",
    "id": "2026-SD-MOCK-MATH-16",
    "no": 16,
@@ -501,7 +501,7 @@
    ]
   },
   {
-   "analysis": "（1）在正方形ABCD中，由CE=DF得BE=CF，tan∠BAE=BE/AB=CF/BC=tan∠CBF，则∠BAE=∠CBF，∠BAE+∠FBA=90°，因此AE⊥BF；由PB是圆柱OO₁的母线得PB⊥平面ABCD，AE⊥PB，又BF∩PB=B，所以AE⊥平面PBF。（2）（i）设圆柱底面圆半径为r，πr²·PB=π，PB=2，解得r=√2/2，则AB=BC=1；以B为原点，直线BA，BC，BP分别为x，y，z轴建立空间直角坐标系，A(1,0,0)，C(0,1,0)，D(1,1,0)，P(0,0,2)，设BE=t（0<t<1），则E(0,t,0)，F(t,1,0)，由点A到直线PF的距离是1，解得t=2/3，所以CE=BC-BE=1/3。（ii）设平面PAE的法向量为n⃗=(x,y,z)，由n⃗·AP⃗=0、n⃗·AE⃗=0列方程组解得n⃗=(2,3,1)，直线CD与平面PAE所成角为θ，则sinθ=|n⃗·CD⃗|/(|n⃗||CD⃗|)=2/(√14×1)=√14/7。",
+   "analysis": "（1）在正方形ABCD中，由CE=DF得BE=CF，tan∠BAE=BE/AB=CF/BC=tan∠CBF，则∠BAE=∠CBF，∠BAE+∠FBA=90°，因此AE⊥BF；由PB是圆柱OO₁的母线得PB⊥平面ABCD，AE⊥PB，又BF∩PB=B，所以AE⊥平面PBF。（2）（i）设圆柱底面圆半径为r，πr²·PB=π，PB=2，解得r=$\\frac{\\sqrt{2}}{2}$，则AB=BC=1；以B为原点，直线BA，BC，BP分别为x，y，z轴建立空间直角坐标系，A(1,0,0)，C(0,1,0)，D(1,1,0)，P(0,0,2)，设BE=t（0<t<1），则E(0,t,0)，F(t,1,0)，由点A到直线PF的距离是1，解得t=$\\frac{2}{3}$，所以CE=BC-BE=$\\frac{1}{3}$。（ii）设平面PAE的法向量为n⃗=(x,y,z)，由n⃗·AP⃗=0、n⃗·AE⃗=0列方程组解得n⃗=(2,3,1)，直线CD与平面PAE所成角为θ，则sinθ=|n⃗·CD⃗|/(|n⃗||CD⃗|)=2/(√14×1)=$\\frac{\\sqrt{14}}{7}$。",
    "answer": "（1）证明见解析；（2）（i）CE=1/3；（ii）√14/7。",
    "id": "2026-SD-MOCK-MATH-17",
    "no": 17,
@@ -535,7 +535,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"247.7\" y1=\"205.0\" x2=\"155.0\" y2=\"205.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"155.0\" y1=\"205.0\" x2=\"112.3\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"180.0\" y1=\"217.5\" x2=\"180.0\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"112.3\" y1=\"230.0\" x2=\"205.0\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"205.0\" y1=\"230.0\" x2=\"247.7\" y2=\"205.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"205.0\" y1=\"44.5\" x2=\"205.0\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"205.0\" y1=\"44.5\" x2=\"192.1\" y2=\"205.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"205.0\" y1=\"44.5\" x2=\"112.3\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"112.3\" y1=\"230.0\" x2=\"230.6\" y2=\"215.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"205.0\" y1=\"230.0\" x2=\"192.1\" y2=\"205.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><polyline points=\"245.6,217.5 249.1,215.0 251.3,212.6 252.2,210.3 251.6,208.1 249.6,206.1 246.3,204.3 241.7,202.8 235.9,201.6 228.9,200.6 221.1,200.0 212.4,199.8 203.1,199.9 193.4,200.3 183.4,201.1 173.3,202.1 163.4,203.5 153.8,205.2 144.7,207.1 136.3,209.2 128.7,211.4 122.1,213.8 116.7,216.2 112.5,218.7 109.6,221.2 108.1,223.5 107.9,225.8 109.2,227.9 111.9,229.8 115.9,231.4 121.1,232.8 127.5,233.9 134.9,234.7 143.2,235.1 152.1,235.2 161.7,234.9 171.6,234.3 181.6,233.4 191.7,232.2 201.5,230.6 210.8,228.9 219.6,226.9 227.6,224.7 234.7,222.4 240.7,219.9 245.6,217.5\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"245.6,32.0 249.1,29.5 251.3,27.1 252.2,24.8 251.6,22.6 249.6,20.6 246.3,18.8 241.7,17.3 235.9,16.1 228.9,15.2 221.1,14.6 212.4,14.3 203.1,14.4 193.4,14.8 183.4,15.6 173.3,16.7 163.4,18.0 153.8,19.7 144.7,21.6 136.3,23.7 128.7,25.9 122.1,28.3 116.7,30.8 112.5,33.2 109.6,35.7 108.1,38.1 107.9,40.3 109.2,42.4 111.9,44.3 115.9,46.0 121.1,47.3 127.5,48.4 134.9,49.2 143.2,49.6 152.1,49.7 161.7,49.4 171.6,48.8 181.6,47.9 191.7,46.7 201.5,45.2 210.8,43.4 219.6,41.4 227.6,39.2 234.7,36.9 240.7,34.5 245.6,32.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"114.4\" y1=\"217.5\" x2=\"114.4\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"245.6\" y1=\"217.5\" x2=\"245.6\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"101.6\" y=\"241.4\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">A</text><text x=\"208.6\" y=\"246.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">B</text><text x=\"259.3\" y=\"214.8\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">C</text><text x=\"145.0\" y=\"217.3\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">D</text><text x=\"206.5\" y=\"35.6\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">P</text><text x=\"177.0\" y=\"234.1\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">O</text><text x=\"179.1\" y=\"23.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">O₁</text><text x=\"240.0\" y=\"227.9\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">E</text><text x=\"193.1\" y=\"221.9\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">F</text></svg>"
   },
   {
-   "analysis": "（1）由左顶点A(-2,0)、上顶点B(0,1)得a=2，b=1，椭圆E的方程为x²/4+y²=1，直线AB的方程为y=x/2+1。（2）（i）直线AC斜率存在，设其方程为y=k(x+2)，联立椭圆得点C((2-8k²)/(4k²+1)，4k/(4k²+1))；直线CM交直线AB于点M，M是线段CN的中点得点N，直线AD的斜率k′=1-k，即k+k′=1，直线AC，AD的斜率之和为定值1。（ii）S=8t/(t⁴+4)（t=1-4kk′>0），求导得t=⁴√(4/3)时S取得最大值，最大值为⁴√108/2。",
+   "analysis": "（1）由左顶点A(-2,0)、上顶点B(0,1)得a=2，b=1，椭圆E的方程为x²/4+y²=1，直线AB的方程为y=x/2+1。（2）（i）直线AC斜率存在，设其方程为y=k(x+2)，联立椭圆得点C($\\frac{2-8k²}{4k²+1}$，4k/(4k²+1))；直线CM交直线AB于点M，M是线段CN的中点得点N，直线AD的斜率k′=1-k，即k+k′=1，直线AC，AD的斜率之和为定值1。（ii）S=8t/(t⁴+4)（t=1-4kk′>0），求导得t=⁴√($\\frac{4}{3}$)时S取得最大值，最大值为⁴$\\frac{\\sqrt{108}}{2}$。",
    "answer": "（1）x²/4+y²=1，y=x/2+1；（2）（i）证明见解析；（ii）⁴√108/2。",
    "id": "2026-SD-MOCK-MATH-18",
    "no": 18,
@@ -568,8 +568,8 @@
    ]
   },
   {
-   "analysis": "（1）a=1时f′(x)=-2sinx/e^x，x∈[2kπ,π+2kπ]（k∈N）时sinx≥0，f′(x)≤0；x∈[π+2kπ,2π+2kπ]时sinx≤0，f′(x)≥0。（2）（i）f′(x)=0得tanx=(1-a)/(1+a)∈(-1,0)，sinxₙ+cosxₙ=(-1)ⁿ·√2/√(2(1+a²))，x_{n+1}=xₙ+π，所以f(x_{n+1})/f(xₙ)=-1/e^(aπ)，为常数，数列{f(xₙ)}为等比数列。（ii）由（i）得f(x_{2n})=√2/√(2(1+a²))·e^(2anπ)·e^(a·arctan((1-a)/(1+a)))，构造函数g(a)=a·arctan((a-1)/(1+a))-(1/2)ln((1+a²)/2)-2π(a-1)（a>1），g′(a)=arctan((a-1)/(1+a))-2π<0，g(a)<g(1)=0，可得f(x_{2n})<e^(-2π(a(n-1)+1))≤e^(-2nπ)。",
-   "answer": "（1）f(x)在[2kπ,π+2kπ]（k∈N）上单调递减，在[π+2kπ,2π+2kπ]（k∈N）上单调递增；（2）（i）证明见解析；（ii）f(x_{2n})<e^(-2nπ)。",
+   "analysis": "（1）a=1时f′(x)=-2sinx/e^x，x∈[2kπ,π+2kπ]（k∈N）时sinx≥0，f′(x)≤0；x∈[π+2kπ,2π+2kπ]时sinx≤0，f′(x)≥0。（2）（i）f′(x)=0得tanx=$\\frac{1-a}{1+a}$∈(-1,0)，sinxₙ+cosxₙ=(-1)ⁿ·√2/√(2(1+a²))，x_{n+1}=xₙ+π，所以f(x_{n+1})/f(xₙ)=-1/e^{aπ}，为常数，数列{f(xₙ)}为等比数列。（ii）由（i）得f(x_{2n})=√2/√(2(1+a²))·e^{2anπ}·e^(a·arctan($\\frac{1-a}{1+a}$))，构造函数g(a)=a·arctan($\\frac{a-1}{1+a}$)-($\\frac{1}{2}$)ln((1+a²)/2)-2π(a-1)（a>1），g′(a)=arctan($\\frac{a-1}{1+a}$)-2π<0，g(a)<g(1)=0，可得f(x_{2n})<e^(-2π(a(n-1)+1))≤e^{-2nπ}。",
+   "answer": "（1）f(x)在[2kπ,π+2kπ]（k∈N）上单调递减，在[π+2kπ,2π+2kπ]（k∈N）上单调递增；（2）（i）证明见解析；（ii）f(x_{2n})<e^{-2nπ}。",
    "id": "2026-SD-MOCK-MATH-19",
    "no": 19,
    "options": null,
@@ -577,7 +577,7 @@
    "province": "广东省佛山市顺德区",
    "score": 17,
    "source": "2026年广东省佛山市顺德区高三数学模拟卷（二模）第19题",
-   "stem": "19. 已知函数f(x)=(sinx+cosx)/e^(ax)（x≥0）。（1）若a=1，讨论f(x)的单调性；（2）若a>1，记xₙ为f′(x)在区间((n-1)π,nπ)（n∈N*）上的零点。（i）证明：数列{f(xₙ)}为等比数列；（ii）对任意n∈N*，比较f(x_{2n})与e^(-2nπ)的大小。",
+   "stem": "19. 已知函数f(x)=(sinx+cosx)/e^{ax}（x≥0）。（1）若a=1，讨论f(x)的单调性；（2）若a>1，记xₙ为f′(x)在区间((n-1)π,nπ)（n∈N*）上的零点。（i）证明：数列{f(xₙ)}为等比数列；（ii）对任意n∈N*，比较f(x_{2n})与e^{-2nπ}的大小。",
    "subject": "数学",
    "tags": [
     "比较大小",

@@ -10,7 +10,7 @@
  },
  "questions": [
   {
-   "analysis": "官方答案B。V=(1/3)×2×2×3=4。",
+   "analysis": "官方答案B。V=($\\frac{1}{3}$)×2×2×3=4。",
    "answer": "B",
    "checkpointTags": [
     "多面体（棱柱、棱锥、棱台）",
@@ -147,7 +147,7 @@
    "year": 2022
   },
   {
-   "analysis": "官方答案C。y=(1-cos2x)/2，周期π，对称中心(kπ/2+π/4,1/2)。",
+   "analysis": "官方答案C。y=(1-cos2x)/2，周期π，对称中心(kπ/2+π/4,$\\frac{1}{2}$)。",
    "answer": "C",
    "checkpointTags": [
     "正弦、余弦函数的周期性与奇偶性"
@@ -155,9 +155,9 @@
    "id": "mock-2022-haidian-math-g1down-6",
    "no": 6,
    "options": [
-    "A. 2π，(kπ+π/4,1/2)(k∈Z)",
+    "A. 2π，(kπ+π/4,$\\frac{1}{2}$)(k∈Z)",
     "B. 2π，(kπ+π/4,0)(k∈Z)",
-    "C. π，(kπ/2+π/4,1/2)(k∈Z)",
+    "C. π，(kπ/2+π/4,$\\frac{1}{2}$)(k∈Z)",
     "D. π，(kπ/2+π/4,0)(k∈Z)"
    ],
    "paperId": "mock-2022-haidian-math-g1down",
@@ -213,10 +213,10 @@
    "id": "mock-2022-haidian-math-g1down-8",
    "no": 8,
    "options": [
-    "A. (-∞,-9/2]∪[6,+∞)",
-    "B. (-∞,-9/2]∪[3/2,+∞)",
+    "A. (-∞,-$\\frac{9}{2}$]∪[6,+∞)",
+    "B. (-∞,-$\\frac{9}{2}$]∪[$\\frac{3}{2}$,+∞)",
     "C. (-∞,-2]∪[6,+∞)",
-    "D. (-∞,-2]∪[3/2,+∞)"
+    "D. (-∞,-2]∪[$\\frac{3}{2}$,+∞)"
    ],
    "paperId": "mock-2022-haidian-math-g1down",
    "province": "北京市海淀区",
@@ -311,7 +311,7 @@
    "year": 2022
   },
   {
-   "analysis": "官方答案2/3。ta-b=(2t-2,-2t)，由数量积为0得6t-4=0。仅用坐标运算与数量积。",
+   "analysis": "官方答案$\\frac{2}{3}$。ta-b=(2t-2,-2t)，由数量积为0得6t-4=0。仅用坐标运算与数量积。",
    "answer": "2/3",
    "checkpointTags": [
     "数量积的坐标表示（模、夹角、垂直）",
@@ -358,7 +358,7 @@
    "year": 2022
   },
   {
-   "analysis": "官方答案[-1,√3/2]。f(x)=sin(x-π/6)，x-π/6∈[-2π/3,π/3]。",
+   "analysis": "官方答案[-1,$\\frac{\\sqrt{3}}{2}$]。f(x)=sin(x-π/6)，x-π/6∈[-2π/3,π/3]。",
    "answer": "[-1,√3/2]",
    "checkpointTags": [
     "同角三角函数的基本关系"
@@ -381,7 +381,7 @@
    "year": 2022
   },
   {
-   "analysis": "官方答案①④。①底面B₁BD₁固定、E到该平面距离恒定；④截面面积最小值√6/2；②③不成立。",
+   "analysis": "官方答案①④。①底面B₁BD₁固定、E到该平面距离恒定；④截面面积最小值$\\frac{\\sqrt{6}}{2}$；②③不成立。",
    "answer": "①④",
    "checkpointTags": [
     "截面问题（作截面与截面计算）",
@@ -395,7 +395,7 @@
    "province": "北京市海淀区",
    "score": 4,
    "source": "2022年北京市海淀区高一数学期末卷（下学期）第15题",
-   "stem": "15. 如图，在棱长为1的正方体ABCD-A₁B₁C₁D₁中，E是棱AA₁上的一个动点，给出下列四个结论：①三棱锥B₁-BED₁的体积为定值；②存在点E，使得B₁D⊥平面BED₁；③对每一个点E，在棱DC上总存在一点P，使得AP∥平面BED₁；④M是线段BC₁上的一个动点，过点A₁的截面α垂直于DM，则截面α的面积的最小值为√6/2。其中所有正确结论的序号是________。",
+   "stem": "15. 如图，在棱长为1的正方体ABCD-A₁B₁C₁D₁中，E是棱AA₁上的一个动点，给出下列四个结论：①三棱锥B₁-BED₁的体积为定值；②存在点E，使得B₁D⊥平面BED₁；③对每一个点E，在棱DC上总存在一点P，使得AP∥平面BED₁；④M是线段BC₁上的一个动点，过点A₁的截面α垂直于DM，则截面α的面积的最小值为$\\frac{\\sqrt{6}}{2}$。其中所有正确结论的序号是________。",
    "subject": "数学",
    "tags": [
     "立体几何",
@@ -434,7 +434,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"309.7\" y1=\"185.8\" x2=\"125.6\" y2=\"185.8\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"125.6\" y1=\"185.8\" x2=\"50.3\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"145.4\" y1=\"32.0\" x2=\"125.6\" y2=\"185.8\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"227.6\" y1=\"108.9\" x2=\"135.5\" y2=\"108.9\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"135.5\" y1=\"108.9\" x2=\"97.8\" y2=\"131.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"50.3\" y1=\"230.0\" x2=\"275.4\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"275.4\" y1=\"230.0\" x2=\"309.7\" y2=\"185.8\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"145.4\" y1=\"32.0\" x2=\"50.3\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"145.4\" y1=\"32.0\" x2=\"275.4\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"145.4\" y1=\"32.0\" x2=\"309.7\" y2=\"185.8\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"97.8\" y1=\"131.0\" x2=\"210.4\" y2=\"131.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"210.4\" y1=\"131.0\" x2=\"227.6\" y2=\"108.9\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"39.3\" y=\"241.1\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">A</text><text x=\"285.5\" y=\"242.2\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">B</text><text x=\"322.3\" y=\"193.2\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">C</text><text x=\"115.1\" y=\"197.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">D</text><text x=\"142.2\" y=\"23.4\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">P</text><text x=\"85.2\" y=\"132.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">E</text><text x=\"221.9\" y=\"129.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">F</text><text x=\"237.9\" y=\"105.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">H</text><text x=\"126.4\" y=\"103.6\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">G</text></svg>"
   },
   {
-   "analysis": "官方答案如上。由正弦定理得cosB=1/2；cosA=13/14，sinC=4√3/7，a=3，面积(1/2)×3×8×(√3/2)=6√3。",
+   "analysis": "官方答案如上。由正弦定理得cosB=$\\frac{1}{2}$；cosA=$\\frac{13}{14}$，sinC=4$\\frac{\\sqrt{3}}{7}$，a=3，面积($\\frac{1}{2}$)×3×8×($\\frac{\\sqrt{3}}{2}$)=6√3。",
    "answer": "(Ⅰ)B=π/3；(Ⅱ)6√3",
    "checkpointTags": [
     "正弦定理",
@@ -448,7 +448,7 @@
    "province": "北京市海淀区",
    "score": 10,
    "source": "2022年北京市海淀区高一数学期末卷（下学期）第17题",
-   "stem": "17.（10分）在△ABC中，2b cosA+a=2c，c=8，sinA=3√3/14。（Ⅰ）求∠B；（Ⅱ）求△ABC的面积。",
+   "stem": "17.（10分）在△ABC中，2b cosA+a=2c，c=8，sinA=3$\\frac{\\sqrt{3}}{14}$。（Ⅰ）求∠B；（Ⅱ）求△ABC的面积。",
    "subject": "数学",
    "tags": [
     "解三角形",
@@ -511,7 +511,7 @@
    "year": 2022
   },
   {
-   "analysis": "官方答案如上。(Ⅰ)sint+cost=√2 sin(t+π/4)；(Ⅱ)比较系数得R₁=1/2Ω；(Ⅲ)化为关于sint的二次函数求最大值，取R₁=1、R₂=3-√7满足。",
+   "analysis": "官方答案如上。(Ⅰ)sint+cost=√2 sin(t+π/4)；(Ⅱ)比较系数得R₁=$\\frac{1}{2}$Ω；(Ⅲ)化为关于sint的二次函数求最大值，取R₁=1、R₂=3-√7满足。",
    "answer": "(Ⅰ)√2；(Ⅱ)1/2Ω；(Ⅲ)R₁=1Ω，R₂=(3-√7)Ω（答案不唯一）",
    "checkpointTags": [
     "同角三角函数的基本关系"
@@ -523,7 +523,7 @@
    "province": "北京市海淀区",
    "score": 0,
    "source": "2022年北京市海淀区高一数学期末卷（下学期）第20题",
-   "stem": "20. 选做题：（本题满分0分。所得分数可计入总分，但整份试卷得分不超过100分）正弦信号是频率成分最为单一的信号，复杂的信号，例如电信号，都可以分解为许多频率不同、幅度不等的正弦型信号的叠加。正弦信号的波形可以用数学上的正弦型函数来描述：V(t)=A sin(2πft+φ)，其中V(t)表示正弦信号的瞬时大小电压V（单位：V）是关于时间t（单位：s）的函数，而A>0表示正弦信号的幅度，f是正弦信号的频率，相应的T=1/f为正弦信号的周期，φ为正弦信号的初相。如图是一种典型的加法器电路图，图中的三角形图标是一个运算放大器，电路中有四个电阻，电阻值分别为R₁，R₂，R₃，R₄（单位：Ω），V₁(t)和V₂(t)是两个输入信号，V₀(t)表示输出信号，根据加法器的工作原理，V₀(t)与V₁(t)和V₂(t)的关系为：V₀(t)=(1+R₄/R₃)·(R₂·V₁(t)+R₁·V₂(t))/(R₁+R₂)。例如当R₁=R₂=R₃=R₄=1Ω，输入信号V₁(t)=sint，V₂(t)=cost时，输出信号V₀(t)=sint+cost。（Ⅰ）若R₁=R₂=R₃=R₄=1Ω，输入信号V₁(t)=sint，V₂(t)=cost，则V₀(t)的最大值为________；（Ⅱ）已知R₂=1Ω，R₃=2Ω，R₄=3Ω，输入信号V₁(t)=sin(t+π/6)，V₂(t)=cos(t+π/3)。若V₀(t)=A sin(t+π/3)（其中A>0），则R₁=________；（Ⅲ）已知R₃=1Ω，R₄=1Ω，0<R₂<R₁≤1Ω，且V₁(t)=sint，V₂(t)=cos2t。若V₀(t)的最大值为3/2，则满足条件的一组电阻值R₁，R₂分别是________。",
+   "stem": "20. 选做题：（本题满分0分。所得分数可计入总分，但整份试卷得分不超过100分）正弦信号是频率成分最为单一的信号，复杂的信号，例如电信号，都可以分解为许多频率不同、幅度不等的正弦型信号的叠加。正弦信号的波形可以用数学上的正弦型函数来描述：V(t)=A sin(2πft+φ)，其中V(t)表示正弦信号的瞬时大小电压V（单位：V）是关于时间t（单位：s）的函数，而A>0表示正弦信号的幅度，f是正弦信号的频率，相应的T=1/f为正弦信号的周期，φ为正弦信号的初相。如图是一种典型的加法器电路图，图中的三角形图标是一个运算放大器，电路中有四个电阻，电阻值分别为R₁，R₂，R₃，R₄（单位：Ω），V₁(t)和V₂(t)是两个输入信号，V₀(t)表示输出信号，根据加法器的工作原理，V₀(t)与V₁(t)和V₂(t)的关系为：V₀(t)=(1+R₄/R₃)·(R₂·V₁(t)+R₁·V₂(t))/(R₁+R₂)。例如当R₁=R₂=R₃=R₄=1Ω，输入信号V₁(t)=sint，V₂(t)=cost时，输出信号V₀(t)=sint+cost。（Ⅰ）若R₁=R₂=R₃=R₄=1Ω，输入信号V₁(t)=sint，V₂(t)=cost，则V₀(t)的最大值为________；（Ⅱ）已知R₂=1Ω，R₃=2Ω，R₄=3Ω，输入信号V₁(t)=sin(t+π/6)，V₂(t)=cos(t+π/3)。若V₀(t)=A sin(t+π/3)（其中A>0），则R₁=________；（Ⅲ）已知R₃=1Ω，R₄=1Ω，0<R₂<R₁≤1Ω，且V₁(t)=sint，V₂(t)=cos2t。若V₀(t)的最大值为$\\frac{3}{2}$，则满足条件的一组电阻值R₁，R₂分别是________。",
    "subject": "数学",
    "tags": [
     "三角函数应用",

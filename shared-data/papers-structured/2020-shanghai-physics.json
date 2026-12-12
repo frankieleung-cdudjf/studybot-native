@@ -155,7 +155,7 @@
    ]
   },
   {
-   "analysis": "钥匙下落时间 t=√(2h/g)=√(2×20/10)=2 s，竹筏前进 2×2=4 m，故竹筏至少长 4 m，B 正确。",
+   "analysis": "钥匙下落时间 t=√(2h/g)=√(2×$\\frac{20}{10}$)=2 s，竹筏前进 2×2=4 m，故竹筏至少长 4 m，B 正确。",
    "answer": "B",
    "id": "2020-shanghai-physics-q06",
    "no": 6,
@@ -267,7 +267,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><circle cx=\"45.0\" cy=\"130.0\" r=\"11.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"45.0\" y=\"162.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\" >激光器</text><line x1=\"130.0\" y1=\"50.0\" x2=\"130.0\" y2=\"118.0\" stroke=\"#000\" stroke-width=\"3\"/><line x1=\"130.0\" y1=\"142.0\" x2=\"130.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"130.0\" y=\"38.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\" >单缝</text><line x1=\"265.0\" y1=\"45.0\" x2=\"265.0\" y2=\"215.0\" stroke=\"#000\" stroke-width=\"2.6\"/><text x=\"265.0\" y=\"35.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\" >光屏</text><line x1=\"288.0\" y1=\"69.0\" x2=\"288.0\" y2=\"81.0\" stroke=\"#000\" stroke-width=\"4\"/><line x1=\"288.0\" y1=\"96.0\" x2=\"288.0\" y2=\"108.0\" stroke=\"#000\" stroke-width=\"4\"/><line x1=\"288.0\" y1=\"124.0\" x2=\"288.0\" y2=\"136.0\" stroke=\"#000\" stroke-width=\"4\"/><line x1=\"288.0\" y1=\"152.0\" x2=\"288.0\" y2=\"164.0\" stroke=\"#000\" stroke-width=\"4\"/><line x1=\"288.0\" y1=\"179.0\" x2=\"288.0\" y2=\"191.0\" stroke=\"#000\" stroke-width=\"4\"/><line x1=\"60.0\" y1=\"130.0\" x2=\"120.0\" y2=\"130.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"120.0\" y1=\"130.0\" x2=\"109.8\" y2=\"134.2\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"120.0\" y1=\"130.0\" x2=\"109.8\" y2=\"125.8\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"140.0\" y1=\"130.0\" x2=\"255.0\" y2=\"130.0\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"255.0\" y1=\"130.0\" x2=\"244.8\" y2=\"134.2\" stroke=\"#000\" stroke-width=\"1.5\"/><line x1=\"255.0\" y1=\"130.0\" x2=\"244.8\" y2=\"125.8\" stroke=\"#000\" stroke-width=\"1.5\"/></svg>"
   },
   {
-   "analysis": "每车行驶 3.2 km，v²=2as=2×0.25×3200，v=40 m/s；总动能 Ek=2×½mv²=1.2×10⁵×1600=1.92×10⁸ J，C 正确。",
+   "analysis": "每车行驶 3.2 km，v²=2as=2×0.25×3200，v=40 m/s；总动能 Ek=2×$\\frac{1}{2}$mv²=1.2×10⁵×1600=1.92×10⁸ J，C 正确。",
    "answer": "C",
    "id": "2020-shanghai-physics-q10",
    "no": 10,
@@ -424,7 +424,7 @@
    "province": "上海",
    "score": 4,
    "source": "2020年上海卷物理试卷.pdf",
-   "stem": "质量 m=1.67×10⁻²⁷ kg 的质子在高能粒子加速器中加速为动能 Ek=1.6×10⁻¹⁰ J。某同学根据 Ek=½mv² 算出质子的速度为 v=4.38×10⁸ m/s，该同学得出的数值____（选填“合理”或“不合理”），原因是____。",
+   "stem": "质量 m=1.67×10⁻²⁷ kg 的质子在高能粒子加速器中加速为动能 Ek=1.6×10⁻¹⁰ J。某同学根据 Ek=$\\frac{1}{2}$mv² 算出质子的速度为 v=4.38×10⁸ m/s，该同学得出的数值____（选填“合理”或“不合理”），原因是____。",
    "subject": "物理",
    "tags": [
     "狭义相对论",
@@ -435,7 +435,7 @@
    "checkpointTags": []
   },
   {
-   "analysis": "t₁ 为最高点、t₃ 为最低点，相隔四分之一周期，T=4(t₃-t₁)。最低点 Ek=E₀=½mv²，向心加速度 a=v²/L=2E₀/(mL)。",
+   "analysis": "t₁ 为最高点、t₃ 为最低点，相隔四分之一周期，T=4(t₃-t₁)。最低点 Ek=E₀=$\\frac{1}{2}$mv²，向心加速度 a=v²/L=2E₀/(mL)。",
    "answer": "4(t₃-t₁)；2E₀/(mL)",
    "id": "2020-shanghai-physics-q16",
    "no": 16,
@@ -467,7 +467,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"120.0\" y1=\"42.0\" x2=\"240.0\" y2=\"42.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"126.0\" y1=\"42.0\" x2=\"119.0\" y2=\"51.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"142.0\" y1=\"42.0\" x2=\"135.0\" y2=\"51.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"158.0\" y1=\"42.0\" x2=\"151.0\" y2=\"51.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"174.0\" y1=\"42.0\" x2=\"167.0\" y2=\"51.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"190.0\" y1=\"42.0\" x2=\"183.0\" y2=\"51.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"206.0\" y1=\"42.0\" x2=\"199.0\" y2=\"51.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"222.0\" y1=\"42.0\" x2=\"215.0\" y2=\"51.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"180.0\" y1=\"42.0\" x2=\"180.0\" y2=\"150.0\" stroke=\"#000\" stroke-width=\"1.8\"/><circle cx=\"180.0\" cy=\"168.0\" r=\"17.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180.0\" y=\"173.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">m</text><text x=\"196.0\" y=\"100.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#000\">L</text><rect x=\"6\" y=\"4\" width=\"170\" height=\"20\" fill=\"#fff\" fill-opacity=\"0.85\"/><text x=\"10\" y=\"19\" font-size=\"13\" fill=\"#000\">k=0，p=0，质量为m</text></svg>"
   },
   {
-   "analysis": "V-t 曲线斜率绝对值逐渐减小，泡沫上表面下降速度减小。t=0 时 V₀≈170 cm³，经过 1.5 个半衰期 V=V₀/2^1.5≈170/2.828≈60.1 cm³。",
+   "analysis": "V-t 曲线斜率绝对值逐渐减小，泡沫上表面下降速度减小。t=0 时 V₀≈170 cm³，经过 1.5 个半衰期 V=V₀/2^{1.5}≈170/2.828≈60.1 cm³。",
    "answer": "减小；60.1",
    "id": "2020-shanghai-physics-q17",
    "no": 17,
@@ -521,7 +521,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"120.0\" y1=\"42.0\" x2=\"240.0\" y2=\"42.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"126.0\" y1=\"42.0\" x2=\"119.0\" y2=\"51.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"142.0\" y1=\"42.0\" x2=\"135.0\" y2=\"51.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"158.0\" y1=\"42.0\" x2=\"151.0\" y2=\"51.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"174.0\" y1=\"42.0\" x2=\"167.0\" y2=\"51.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"190.0\" y1=\"42.0\" x2=\"183.0\" y2=\"51.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"206.0\" y1=\"42.0\" x2=\"199.0\" y2=\"51.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"222.0\" y1=\"42.0\" x2=\"215.0\" y2=\"51.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"180.0\" y1=\"42.0\" x2=\"180.0\" y2=\"190.0\" stroke=\"#000\" stroke-width=\"1.1\" stroke-dasharray=\"5 4\"/><line x1=\"180.0\" y1=\"42.0\" x2=\"248.9\" y2=\"152.2\" stroke=\"#000\" stroke-width=\"1.8\"/><circle cx=\"248.9\" cy=\"166.2\" r=\"15.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"205.0\" y=\"105.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">32°</text><rect x=\"6\" y=\"4\" width=\"261\" height=\"20\" fill=\"#fff\" fill-opacity=\"0.85\"/><text x=\"10\" y=\"19\" font-size=\"13\" fill=\"#000\">θ=32°，θ=0，θ=50°，k=0</text></svg>"
   },
   {
-   "analysis": "(1) 电源与导体棒串联，电流相同，Q₁=I²rt、Q₂=I²Rt，r∶R=Q₁∶Q₂=1∶9。(2) 能量守恒 Es=Q₁+Q₂+½mv²，10=0.5+4.5+0.5×0.1×v²，得 v=10 m/s。稳定时电流为 0，感应电动势等于电源电动势，E=BLv，3=B×0.5×10，得 B=0.6 T。(3) 闭合瞬间电流最大，安培力 F=BIL 最大，棒加速；速度增大，感应电动势 BLv 增大，回路电流 I=(E-BLv)/(R+r) 减小，安培力与加速度减小，棒做加速度减小的加速运动；当 BLv=E 时电流为零、安培力为零，棒匀速运动。能量上电源提供的电能一部分转化为焦耳热（电源内阻与导体棒），其余转化为导体棒的动能。",
+   "analysis": "(1) 电源与导体棒串联，电流相同，Q₁=I²rt、Q₂=I²Rt，r∶R=Q₁∶Q₂=1∶9。(2) 能量守恒 Es=Q₁+Q₂+$\\frac{1}{2}$mv²，10=0.5+4.5+0.5×0.1×v²，得 v=10 m/s。稳定时电流为 0，感应电动势等于电源电动势，E=BLv，3=B×0.5×10，得 B=0.6 T。(3) 闭合瞬间电流最大，安培力 F=BIL 最大，棒加速；速度增大，感应电动势 BLv 增大，回路电流 I=$\\frac{E-BLv}{R+r}$ 减小，安培力与加速度减小，棒做加速度减小的加速运动；当 BLv=E 时电流为零、安培力为零，棒匀速运动。能量上电源提供的电能一部分转化为焦耳热（电源内阻与导体棒），其余转化为导体棒的动能。",
    "answer": "(1) r∶R=1∶9。(2) v=10 m/s，B=0.6 T。(3) 见解析。",
    "id": "2020-shanghai-physics-q19",
    "no": 19,
@@ -558,7 +558,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"70.0\" y1=\"85.0\" x2=\"320.0\" y2=\"85.0\" stroke=\"#000\" stroke-width=\"2.2\"/><line x1=\"70.0\" y1=\"185.0\" x2=\"320.0\" y2=\"185.0\" stroke=\"#000\" stroke-width=\"2.2\"/><line x1=\"70.0\" y1=\"85.0\" x2=\"70.0\" y2=\"113.0\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M 70.0 113.0 L 62.0 119.3 L 78.0 125.6 L 62.0 131.9 L 78.0 138.1 L 62.0 144.4 L 78.0 150.7 L 70.0 157.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><line x1=\"70.0\" y1=\"157.0\" x2=\"70.0\" y2=\"185.0\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"48.0\" y=\"140.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">R</text><line x1=\"215.0\" y1=\"85.0\" x2=\"215.0\" y2=\"185.0\" stroke=\"#000\" stroke-width=\"3.2\"/><text x=\"215.0\" y=\"72.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">a</text><text x=\"215.0\" y=\"205.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">b</text><line x1=\"91.0\" y1=\"101.0\" x2=\"101.0\" y2=\"111.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"91.0\" y1=\"111.0\" x2=\"101.0\" y2=\"101.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"129.0\" y1=\"101.0\" x2=\"139.0\" y2=\"111.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"129.0\" y1=\"111.0\" x2=\"139.0\" y2=\"101.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"167.0\" y1=\"101.0\" x2=\"177.0\" y2=\"111.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"167.0\" y1=\"111.0\" x2=\"177.0\" y2=\"101.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"205.0\" y1=\"101.0\" x2=\"215.0\" y2=\"111.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"205.0\" y1=\"111.0\" x2=\"215.0\" y2=\"101.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"243.0\" y1=\"101.0\" x2=\"253.0\" y2=\"111.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"243.0\" y1=\"111.0\" x2=\"253.0\" y2=\"101.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"281.0\" y1=\"101.0\" x2=\"291.0\" y2=\"111.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"281.0\" y1=\"111.0\" x2=\"291.0\" y2=\"101.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"91.0\" y1=\"139.0\" x2=\"101.0\" y2=\"149.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"91.0\" y1=\"149.0\" x2=\"101.0\" y2=\"139.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"129.0\" y1=\"139.0\" x2=\"139.0\" y2=\"149.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"129.0\" y1=\"149.0\" x2=\"139.0\" y2=\"139.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"167.0\" y1=\"139.0\" x2=\"177.0\" y2=\"149.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"167.0\" y1=\"149.0\" x2=\"177.0\" y2=\"139.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"205.0\" y1=\"139.0\" x2=\"215.0\" y2=\"149.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"205.0\" y1=\"149.0\" x2=\"215.0\" y2=\"139.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"243.0\" y1=\"139.0\" x2=\"253.0\" y2=\"149.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"243.0\" y1=\"149.0\" x2=\"253.0\" y2=\"139.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"281.0\" y1=\"139.0\" x2=\"291.0\" y2=\"149.0\" stroke=\"#000\" stroke-width=\"1.3\"/><line x1=\"281.0\" y1=\"149.0\" x2=\"291.0\" y2=\"139.0\" stroke=\"#000\" stroke-width=\"1.3\"/><text x=\"330.0\" y=\"140.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#000\">L</text><rect x=\"6\" y=\"4\" width=\"339\" height=\"20\" fill=\"#fff\" fill-opacity=\"0.85\"/><text x=\"10\" y=\"19\" font-size=\"13\" fill=\"#000\">L=0.5m，E=3V，m=0.1kg，s=10J</text></svg>"
   },
   {
-   "analysis": "摩擦力 f=μmgcosθ=0.25×2×10×0.8=4 N，重力沿斜面分力 mgsinθ=12 N。(1) 有 F 时 a₁=(F-mgsinθ-f)/m=(24-12-4)/2=4 m/s²，2 s 末 v=8 m/s，位移 s₁=8 m；撤去 F 后 a₂=(mgsinθ+f)/m=8 m/s²，减速时间 1 s，位移 s₂=4 m；上行总时间 3 s，最高点距底端 12 m。(2) 摩擦力大小不变，做功之比等于位移之比，k=s₁/s₂=2。(3) 减速阶段 s-t 图像为 t 从 2 s 到 3 s、s 从 8 m 到 12 m 的抛物线段，斜率由 8 m/s 减小到 0。(4) 以斜面底端为零势能面。上行加速阶段 Ek=½m(2a₁s)=8s，Ep=mgs·sinθ=12s，Ek<Ep；上行减速阶段 Ek 减小、Ep 增大，仍 Ek<Ep；下滑阶段 Ek 增大、Ep 减小，二者必相等一次。设该位置距底端 L，下滑距离为 12-L，下滑加速度 a₃=(mgsinθ-f)/m=4 m/s²，Ek=½m·2a₃(12-L)=8(12-L)，Ep=12L，令相等得 L=4.8 m。",
+   "analysis": "摩擦力 f=μmgcosθ=0.25×2×10×0.8=4 N，重力沿斜面分力 mgsinθ=12 N。(1) 有 F 时 a₁=(F-mgsinθ-f)/m=(24-12-4)/2=4 m/s²，2 s 末 v=8 m/s，位移 s₁=8 m；撤去 F 后 a₂=(mgsinθ+f)/m=8 m/s²，减速时间 1 s，位移 s₂=4 m；上行总时间 3 s，最高点距底端 12 m。(2) 摩擦力大小不变，做功之比等于位移之比，k=s₁/s₂=2。(3) 减速阶段 s-t 图像为 t 从 2 s 到 3 s、s 从 8 m 到 12 m 的抛物线段，斜率由 8 m/s 减小到 0。(4) 以斜面底端为零势能面。上行加速阶段 Ek=$\\frac{1}{2}$m(2a₁s)=8s，Ep=mgs·sinθ=12s，Ek<Ep；上行减速阶段 Ek 减小、Ep 增大，仍 Ek<Ep；下滑阶段 Ek 增大、Ep 减小，二者必相等一次。设该位置距底端 L，下滑距离为 12-L，下滑加速度 a₃=(mgsinθ-f)/m=4 m/s²，Ek=$\\frac{1}{2}$m·2a₃(12-L)=8(12-L)，Ep=12L，令相等得 L=4.8 m。",
    "answer": "(1) 3 s。(2) k=2（撤去前∶撤去后=2∶1）。(3) 见解析。(4) L=4.8 m。",
    "id": "2020-shanghai-physics-q20",
    "no": 20,

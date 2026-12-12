@@ -272,7 +272,7 @@
    ]
   },
   {
-   "analysis": "（1）最高点后平抛：h=½gt²，x=v₀t，解得 t=1 s，x=20 m。（2）v_y=gt=10 m/s，v=√(v₀²+v_y²)=10√5 m/s。（3）由动能定理（踢出前静止、落地与踢出同高，重力做功为零）W=½mv²=½×0.4×500=100 J。与参考答案一致。",
+   "analysis": "（1）最高点后平抛：h=$\\frac{1}{2}$gt²，x=v₀t，解得 t=1 s，x=20 m。（2）v_y=gt=10 m/s，v=√(v₀²+v_y²)=10√5 m/s。（3）由动能定理（踢出前静止、落地与踢出同高，重力做功为零）W=$\\frac{1}{2}$mv²=$\\frac{1}{2}$×0.4×500=100 J。与参考答案一致。",
    "answer": "（1）x=20 m；（2）v=10√5 m/s；（3）W=100 J",
    "id": "2026-FT-MOCK-PHY-17",
    "no": 17,
@@ -297,7 +297,7 @@
    ]
   },
   {
-   "analysis": "（1）动能定理 qU=½mv²，U=mv²/(2q)。（2）几何关系 sinθ=d/R，R=2√3 d/3；qvB=mv²/R，B=√3 mv/(2qd)。（3）粒子带负电（左手定则），匀速直线需 Eq=qvB，E=√3 mv²/(2qd)，方向沿磁场边界向左。",
+   "analysis": "（1）动能定理 qU=$\\frac{1}{2}$mv²，U=mv²/(2q)。（2）几何关系 sinθ=d/R，R=2√3 d/3；qvB=mv²/R，B=√3 mv/(2qd)。（3）粒子带负电（左手定则），匀速直线需 Eq=qvB，E=√3 mv²/(2qd)，方向沿磁场边界向左。",
    "answer": "（1）U=mv²/(2q)；（2）B=√3 mv/(2qd)；（3）E=√3 mv²/(2qd)，方向沿磁场边界方向向左",
    "id": "2026-FT-MOCK-PHY-18",
    "no": 18,
@@ -319,7 +319,7 @@
    "checkpointTags": [
     "电场强度的定义式 E=F/q 与比值定义法",
     "点电荷的场强公式 E=kQ/r²",
-    "加速电场与动能定理 qU=½mv²−½mv₀²",
+    "加速电场与动能定理 qU=¹⁄₂mv²−¹⁄₂mv₀²",
     "带电液滴/小球在板间的平衡（密立根实验思想）",
     "定义式 B=F/(IL) 的适用条件",
     "匀速圆周运动的半径与周期",
@@ -355,7 +355,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"55.0\" y1=\"105.0\" x2=\"305.0\" y2=\"105.0\" stroke=\"#000\" stroke-width=\"3.4\"/><rect x=\"55.0\" y=\"78.0\" width=\"250.0\" height=\"24.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><rect x=\"55.0\" y=\"108.0\" width=\"250.0\" height=\"24.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180.0\" y=\"94.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >上层海水 d</text><text x=\"180.0\" y=\"124.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >下层海水 d</text><line x1=\"305.0\" y1=\"105.0\" x2=\"340.0\" y2=\"105.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"340.0\" y1=\"105.0\" x2=\"331.2\" y2=\"109.7\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"340.0\" y1=\"105.0\" x2=\"331.2\" y2=\"100.3\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"300.0\" y=\"88.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >v</text><text x=\"180.0\" y=\"165.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >机翼长l 宽c</text><polygon points=\"180.0,190.0 120.0,245.0 240.0,245.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180.0\" y=\"205.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >声波束θ</text></svg>"
   },
   {
-   "analysis": "（1）右手定则 φ₁<φ₂；E=B(r₂−r₁)·(v₁+v₂)/2，v₁=ωr₁、v₂=ωr₂，U=Bω(r₂²−r₁²)/2。（2）a. ΔR=ρ_rΔr/(2πrd)=krΔr/(2πd)，求和 R=k(r₂²−r₁²)/(4πd)，令 R=R₀ 解得 ρ₀=k(r₂²−r₁²)/[2(ln r₂−ln r₁)]。b. P_r=I²ΔR，V_r=2πrdΔr，p=P_r/V_r=kI²/(4π²d²) 为定值，不认同。与参考答案一致。",
+   "analysis": "（1）右手定则 φ₁<φ₂；E=B(r₂−r₁)·(v₁+v₂)/2，v₁=ωr₁、v₂=ωr₂，U=Bω(r₂²−r₁²)/2。（2）a. ΔR=ρ_rΔr/(2πrd)=krΔr/(2πd)，求和 R=k$\\frac{r₂²−r₁²}{4πd}$，令 R=R₀ 解得 ρ₀=k(r₂²−r₁²)/[2(ln r₂−ln r₁)]。b. P_r=I²ΔR，V_r=2πrdΔr，p=P_r/V_r=kI²/(4π²d²) 为定值，不认同。与参考答案一致。",
    "answer": "（1）φ₁<φ₂，U=Bω(r₂²−r₁²)/2；（2）a. ρ₀=k(r₂²−r₁²)/[2(ln r₂−ln r₁)]；b. 不认同，单位体积发热功率为定值 kI²/(4π²d²)，内外相等",
    "id": "2026-FT-MOCK-PHY-20",
    "no": 20,

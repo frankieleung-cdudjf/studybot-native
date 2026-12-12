@@ -65,15 +65,15 @@
    ]
   },
   {
-   "analysis": "波沿 x 轴正方向传播，P 点在波峰左侧上升段，速度沿 y 轴正方向，A 正确；P 点位移为正，加速度指向平衡位置沿 y 轴负方向，B 错误；P 不在平衡位置或波峰处，此后 1/4 周期路程不等于 A，C 错误；质点不随波迁移，D 错误。",
+   "analysis": "波沿 x 轴正方向传播，P 点在波峰左侧上升段，速度沿 y 轴正方向，A 正确；P 点位移为正，加速度指向平衡位置沿 y 轴负方向，B 错误；P 不在平衡位置或波峰处，此后 $\\frac{1}{4}$ 周期路程不等于 A，C 错误；质点不随波迁移，D 错误。",
    "answer": "A",
    "id": "2022-liaoning-physics-q03",
    "no": 3,
    "options": [
     "A. 该时刻速度沿 y 轴正方向",
     "B. 该时刻加速度沿 y 轴正方向",
-    "C. 此后 1/4 周期内通过的路程为 A（A 为振幅）",
-    "D. 此后 1/2 周期内沿 x 轴正方向迁移为 λ/2"
+    "C. 此后 $\\frac{1}{4}$ 周期内通过的路程为 A（A 为振幅）",
+    "D. 此后 $\\frac{1}{2}$ 周期内沿 x 轴正方向迁移为 λ/2"
    ],
    "paperId": "2022-liaoning-physics",
    "province": "辽宁",
@@ -292,7 +292,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><circle cx=\"180.0\" cy=\"130.0\" r=\"6.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"180.0\" y=\"156.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >太阳</text><circle cx=\"180.0\" cy=\"130.0\" r=\"48.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><circle cx=\"180.0\" cy=\"130.0\" r=\"82.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><circle cx=\"180.0\" cy=\"130.0\" r=\"118.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><circle cx=\"298.0\" cy=\"130.0\" r=\"5.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"298.0\" y=\"154.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >地球</text><circle cx=\"205.0\" cy=\"92.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"223.0\" y=\"84.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >水星</text><circle cx=\"238.0\" cy=\"72.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"256.0\" y=\"64.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >金星</text><line x1=\"298.0\" y1=\"130.0\" x2=\"205.0\" y2=\"92.0\" stroke=\"#000\" stroke-width=\"1.1\" stroke-dasharray=\"5 4\"/><line x1=\"298.0\" y1=\"130.0\" x2=\"238.0\" y2=\"72.0\" stroke=\"#000\" stroke-width=\"1.1\" stroke-dasharray=\"5 4\"/><line x1=\"298.0\" y1=\"130.0\" x2=\"180.0\" y2=\"130.0\" stroke=\"#000\" stroke-width=\"1.1\" stroke-dasharray=\"5 4\"/><text x=\"255.0\" y=\"118.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >α/β</text></svg>"
   },
   {
-   "analysis": "球 1 与球 3 间作用力大于球 2 与球 3 间作用力且弹簧压缩，球 1、3 间为斥力，球 3 带正电，A 错误；b→a 过程弹簧弹性势能不变、球 2 静电力做功为零，由动能定理 mgL sin30°=½mv²，得 v=√(gL)，B 正确；由 b 点平衡得弹簧弹力 9mg/4，a 点由牛顿第二定律得加速度 2g，C 正确；ab 中点弹簧弹力为零，球 2 静电力为 2mg/3，支持力 FN=mg cos30°−2mg/3=(√3/2−2/3)mg，压力大小与之相等，D 正确。",
+   "analysis": "球 1 与球 3 间作用力大于球 2 与球 3 间作用力且弹簧压缩，球 1、3 间为斥力，球 3 带正电，A 错误；b→a 过程弹簧弹性势能不变、球 2 静电力做功为零，由动能定理 mgL sin30°=$\\frac{1}{2}$mv²，得 v=√(gL)，B 正确；由 b 点平衡得弹簧弹力 9mg/4，a 点由牛顿第二定律得加速度 2g，C 正确；ab 中点弹簧弹力为零，球 2 静电力为 2mg/3，支持力 FN=mg cos30°−2mg/3=($\\frac{\\sqrt{3}}{2}$−$\\frac{2}{3}$)mg，压力大小与之相等，D 正确。",
    "answer": "BCD",
    "id": "2022-liaoning-physics-q10",
    "no": 10,
@@ -300,7 +300,7 @@
     "A. 带负电",
     "B. 运动至 a 点的速度大小为 √(gL)",
     "C. 运动至 a 点的加速度大小为 2g",
-    "D. 运动至 ab 中点时对斜面的压力大小为 (√3/2−2/3)mg"
+    "D. 运动至 ab 中点时对斜面的压力大小为 ($\\frac{\\sqrt{3}}{2}$−$\\frac{2}{3}$)mg"
    ],
    "paperId": "2022-liaoning-physics",
    "province": "辽宁",
@@ -417,8 +417,8 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"30\" y1=\"222\" x2=\"330\" y2=\"222\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"38\" y1=\"222\" x2=\"30\" y2=\"231\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"60\" y1=\"222\" x2=\"52\" y2=\"231\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"82\" y1=\"222\" x2=\"74\" y2=\"231\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"104\" y1=\"222\" x2=\"96\" y2=\"231\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"126\" y1=\"222\" x2=\"118\" y2=\"231\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"148\" y1=\"222\" x2=\"140\" y2=\"231\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"170\" y1=\"222\" x2=\"162\" y2=\"231\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"192\" y1=\"222\" x2=\"184\" y2=\"231\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"214\" y1=\"222\" x2=\"206\" y2=\"231\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"236\" y1=\"222\" x2=\"228\" y2=\"231\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"258\" y1=\"222\" x2=\"250\" y2=\"231\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"280\" y1=\"222\" x2=\"272\" y2=\"231\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"302\" y1=\"222\" x2=\"294\" y2=\"231\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"324\" y1=\"222\" x2=\"316\" y2=\"231\" stroke=\"#000\" stroke-width=\"1.2\"/><path d=\"M 40 165 L 170 165 L 170.0 165.0 L 174.8644639351264 164.80887469145392 L 179.69893683249433 164.23667711689853 L 184.47361255906614 163.28693506465595 L 189.15905365124675 161.96550401029953 L 193.72637280663557 160.28053101569978 L 198.1474109838519 158.2424044996788 L 202.39491101238883 155.86369018995373 L 206.44268564213334 153.15905365124675 L 210.2657789964714 150.1451698672019 L 213.84062043356596 146.84062043356596 L 217.14516986720193 143.2657789964714 L 220.15905365124675 139.44268564213334 L 222.86369018995373 135.39491101238883 L 225.2424044996788 131.1474109838519 L 227.28053101569978 126.72637280663557 L 228.96550401029953 122.15905365124675 L 230.28693506465595 117.47361255906614 L 231.23667711689853 112.69893683249431 L 231.80887469145392 107.8644639351264 L 232.0 103.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><circle cx=\"90\" cy=\"150\" r=\"14\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"90\" y=\"155\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >m</text><line x1=\"108\" y1=\"150\" x2=\"155\" y2=\"150\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M 155 150 L 144.8326738350429 154.19827091257565 L 144.8326738350429 145.80172908742435\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"132\" y=\"138\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >v</text><text x=\"40\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >a</text><text x=\"170\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >b</text><text x=\"242\" y=\"95\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >c</text><text x=\"180\" y=\"252\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >轨道</text><text x=\"14\" y=\"22\" font-size=\"11\" fill=\"#000\" font-family=\"sans-serif\">v=9 m/s</text><text x=\"14\" y=\"38\" font-size=\"11\" fill=\"#000\" font-family=\"sans-serif\">x=15 m</text></svg>"
   },
   {
-   "analysis": "(1) 由能量守恒 Ep=½mvB²=½mgR。(2) B→O 由动能定理 −mgR+√2mg·√2R=½mvO²−½mvB²，得 vO=√(3gR)，方向竖直向上。(3) O 点后 ax=qE cos45°/m=g，ay=(qE sin45°−mg)/m=0，做类平抛运动，x=½gt²、y=vOt，轨迹方程 y²=6Rx。",
-   "answer": "(1) ½mgR。(2) √(3gR)。(3) y²=6Rx。",
+   "analysis": "(1) 由能量守恒 Ep=$\\frac{1}{2}$mvB²=$\\frac{1}{2}$mgR。(2) B→O 由动能定理 −mgR+√2mg·√2R=$\\frac{1}{2}$mvO²−$\\frac{1}{2}$mvB²，得 vO=√(3gR)，方向竖直向上。(3) O 点后 ax=qE cos45°/m=g，ay=(qE sin45°−mg)/m=0，做类平抛运动，x=$\\frac{1}{2}$gt²、y=vOt，轨迹方程 y²=6Rx。",
+   "answer": "(1) $\\frac{1}{2}$mgR。(2) √(3gR)。(3) y²=6Rx。",
    "id": "2022-liaoning-physics-q14",
    "no": 14,
    "options": null,
@@ -426,7 +426,7 @@
    "province": "辽宁",
    "score": 12,
    "source": "2022年辽宁卷物理试卷.pdf",
-   "stem": "如图所示，光滑水平面 AB 和竖直面内的光滑 1/4 圆弧导轨在 B 点平滑连接，导轨半径为 R。质量为 m 的带正电小球将轻质弹簧压缩至 A 点后由静止释放，脱离弹簧后经过 B 点时的速度大小为 √(gR)，之后沿轨道 BO 运动。以 O 为坐标原点建立直角坐标系 xOy，在 x≥−R 区域有方向与 x 轴夹角为 θ=45° 的匀强电场，进入电场后小球受到的电场力大小为 √2mg。小球在运动过程中电荷量保持不变，重力加速度为 g。求：\n(1) 弹簧压缩至 A 点时的弹性势能；\n(2) 小球经过 O 点时的速度大小；\n(3) 小球过 O 点后运动的轨迹方程。",
+   "stem": "如图所示，光滑水平面 AB 和竖直面内的光滑 $\\frac{1}{4}$ 圆弧导轨在 B 点平滑连接，导轨半径为 R。质量为 m 的带正电小球将轻质弹簧压缩至 A 点后由静止释放，脱离弹簧后经过 B 点时的速度大小为 √(gR)，之后沿轨道 BO 运动。以 O 为坐标原点建立直角坐标系 xOy，在 x≥−R 区域有方向与 x 轴夹角为 θ=45° 的匀强电场，进入电场后小球受到的电场力大小为 √2mg。小球在运动过程中电荷量保持不变，重力加速度为 g。求：\n(1) 弹簧压缩至 A 点时的弹性势能；\n(2) 小球经过 O 点时的速度大小；\n(3) 小球过 O 点后运动的轨迹方程。",
    "subject": "物理",
    "tags": [
     "重力势能",

@@ -5,9 +5,44 @@
 // 工具区是纯白不透明大卡片；v9.1 按 iOS 27 HIG 用系统材质 + 折射亮边 + 选中 pill 重做。
 
 import SwiftUI
+import UIKit
+
+/// 方向锁（3D 全屏横屏）：默认全方向（与 Info.plist 一致，浏览器/视频
+/// 横屏不受影响）；进 3D 全屏锁横屏并主动转横，退出恢复并转回竖屏。
+enum OrientationLock {
+    static var mask: UIInterfaceOrientationMask = .allButUpsideDown
+
+    static func enterLandscape() {
+        mask = .landscape
+        request(.landscapeRight)
+    }
+
+    static func exitToPortrait() {
+        mask = .allButUpsideDown
+        request(.portrait)
+    }
+
+    private static func request(_ orientations: UIInterfaceOrientationMask) {
+        guard let scene = UIApplication.shared.connectedScenes
+            .compactMap({ $0 as? UIWindowScene }).first else { return }
+        scene.requestGeometryUpdate(.iOS(interfaceOrientations: orientations)) { _ in }
+        scene.keyWindow?.rootViewController?
+            .setNeedsUpdateOfSupportedInterfaceOrientations()
+    }
+}
+
+final class StudyBotAppDelegate: NSObject, UIApplicationDelegate {
+    func application(_ application: UIApplication,
+                     supportedInterfaceOrientationsFor window: UIWindow?)
+        -> UIInterfaceOrientationMask {
+        OrientationLock.mask
+    }
+}
 
 @main
 struct StudyBotApp: App {
+    @UIApplicationDelegateAdaptor(StudyBotAppDelegate.self)
+    private var appDelegate
     @StateObject private var store = DataStore()
     @StateObject private var favorites = FavoritesStore()
     @StateObject private var downloads = DownloadManager()
@@ -213,7 +248,7 @@ func svgTextContent(_ svg: String) -> [String] {
     while let start = rest.range(of: "<text"),
           let gt = rest[start.upperBound...].firstIndex(of: ">"),
           let end = rest[gt...].range(of: "</text>") {
-        let text = LatexRenderer.decodeEntities(
+        let text = LatexRenderer.renderMixed(
             String(rest[rest.index(after: gt)..<end.lowerBound]))
             .trimmingCharacters(in: .whitespacesAndNewlines)
         if !text.isEmpty { out.append(text) }

@@ -369,7 +369,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><rect x=\"45.0\" y=\"55.0\" width=\"270.0\" height=\"150.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"31.0\" y1=\"126.0\" x2=\"59.0\" y2=\"126.0\" stroke=\"#000\" stroke-width=\"2.4\"/><line x1=\"38.0\" y1=\"135.0\" x2=\"52.0\" y2=\"135.0\" stroke=\"#000\" stroke-width=\"3.4\"/><text x=\"75.0\" y=\"135.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >E</text><circle cx=\"150.0\" cy=\"55.0\" r=\"15.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"150.0\" y=\"60.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >A</text><circle cx=\"315.0\" cy=\"105.0\" r=\"13.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"306.0\" y1=\"96.0\" x2=\"324.0\" y2=\"114.0\" stroke=\"#000\" stroke-width=\"1.4\"/><line x1=\"306.0\" y1=\"114.0\" x2=\"324.0\" y2=\"96.0\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"315.0\" y=\"85.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >灯泡</text><circle cx=\"240.0\" cy=\"205.0\" r=\"15.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"240.0\" y=\"210.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >V</text><rect x=\"158.0\" y=\"198.0\" width=\"44.0\" height=\"14.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180.0\" y=\"191.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >滑动变阻器(限流)</text><text x=\"180.0\" y=\"245.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >电流表接“3”量程挡</text></svg>"
   },
   {
-   "analysis": "离子经电压 U 加速：qU = ½mv² → v = √(2qU/m)；电流 I = （单位时间喷出的离子数）× q；推力 F = （单位时间喷出的离子数）× mv = (I/q)·m·√(2qU/m) = I√(2mU/q)。",
+   "analysis": "离子经电压 U 加速：qU = $\\frac{1}{2}$mv² → v = √(2qU/m)；电流 I = （单位时间喷出的离子数）× q；推力 F = （单位时间喷出的离子数）× mv = (I/q)·m·√(2qU/m) = I√(2mU/q)。",
    "answer": "A",
    "id": "2024-YQ-MOCK-PHYS-12",
    "no": 12,
@@ -392,7 +392,7 @@
    "type": "单选",
    "year": 2024,
    "checkpointTags": [
-    "加速电场与动能定理 qU=½mv²−½mv₀²",
+    "加速电场与动能定理 qU=¹⁄₂mv²−¹⁄₂mv₀²",
     "冲量的定义与单位"
    ],
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><rect x=\"70.0\" y=\"65.0\" width=\"150.0\" height=\"130.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"145.0\" y=\"52.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\" >真空室</text><text x=\"145.0\" y=\"125.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\" >氢离子</text><line x1=\"220.0\" y1=\"85.0\" x2=\"220.0\" y2=\"175.0\" stroke=\"#000\" stroke-width=\"4\"/><line x1=\"255.0\" y1=\"85.0\" x2=\"255.0\" y2=\"175.0\" stroke=\"#000\" stroke-width=\"4\"/><text x=\"238.0\" y=\"72.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\" >加速电场</text><line x1=\"270.0\" y1=\"130.0\" x2=\"330.0\" y2=\"130.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"330.0\" y1=\"130.0\" x2=\"319.8\" y2=\"134.2\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"330.0\" y1=\"130.0\" x2=\"319.8\" y2=\"125.8\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"300.0\" y=\"118.0\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\" >喷出</text></svg>"
@@ -488,7 +488,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><rect x=\"130.0\" y=\"55.0\" width=\"110.0\" height=\"150.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"185.0\" y=\"240.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">平行玻璃砖</text><line x1=\"55.0\" y1=\"85.0\" x2=\"130.0\" y2=\"120.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"130.0\" y1=\"120.0\" x2=\"120.0\" y2=\"119.5\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"130.0\" y1=\"120.0\" x2=\"123.2\" y2=\"112.6\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"130.0\" y1=\"120.0\" x2=\"205.0\" y2=\"150.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"205.0\" y1=\"150.0\" x2=\"295.0\" y2=\"192.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"295.0\" y1=\"192.0\" x2=\"285.0\" y2=\"191.5\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"295.0\" y1=\"192.0\" x2=\"288.2\" y2=\"184.6\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"130.0\" y1=\"80.0\" x2=\"130.0\" y2=\"160.0\" stroke=\"#000\" stroke-width=\"1.1\" stroke-dasharray=\"5 4\"/><line x1=\"240.0\" y1=\"110.0\" x2=\"240.0\" y2=\"190.0\" stroke=\"#000\" stroke-width=\"1.1\" stroke-dasharray=\"5 4\"/></svg>"
   },
   {
-   "analysis": "（1）打点计时器须用交流电源，A 错；先接通电源再释放纸带，B 对；纸带与限位孔在同一竖直线上可减小摩擦，C 对；验证机械能守恒时质量 m 可约去，不必用天平，D 错。（2）C 点距起始点 O 的距离为 S0 + S1，ΔEP = mg(S0 + S1)；vC = (S1 + S2)/4T，ΔEk = ½mvC² = (m/2)((S1 + S2)/4T)²。（3）由 v² = 2gh，v²-h 图线为过原点的直线，斜率 k = 2g；据图 18 拟合直线斜率约 19.3，得 g ≈ 9.64m/s²（官方答案 9.60~9.70 均可）。（4）挡光条通过光电门的速度 v = d/t，系统动能增加量 ΔEk = ½(M + m)v² = (M + m)d²/2t²。",
+   "analysis": "（1）打点计时器须用交流电源，A 错；先接通电源再释放纸带，B 对；纸带与限位孔在同一竖直线上可减小摩擦，C 对；验证机械能守恒时质量 m 可约去，不必用天平，D 错。（2）C 点距起始点 O 的距离为 S0 + S1，ΔEP = mg(S0 + S1)；vC = (S1 + S2)/4T，ΔEk = $\\frac{1}{2}$mvC² = (m/2)((S1 + S2)/4T)²。（3）由 v² = 2gh，v²-h 图线为过原点的直线，斜率 k = 2g；据图 18 拟合直线斜率约 19.3，得 g ≈ 9.64m/s²（官方答案 9.60~9.70 均可）。（4）挡光条通过光电门的速度 v = d/t，系统动能增加量 ΔEk = $\\frac{1}{2}$(M + m)v² = (M + m)d²/2t²。",
    "answer": "（1）BC（2）mg(S0+S1)，(m/2)·((S1+S2)/4T)²（3）9.64m/s²（4）(M+m)d²/2t²",
    "id": "2024-YQ-MOCK-PHYS-16",
    "no": 16,
@@ -556,7 +556,7 @@
    ]
   },
   {
-   "analysis": "（1）A 匀加速：F − μm1g = m1a → a = 5m/s²；v1 = at = 10m/s。（2）碰撞动量守恒 m1v1 = (m1 + m2)v → v = 6m/s；ΔE = ½m1v1² − ½(m1 + m2)v² = 15 − 9 = 6J。（3）恰好到达最高点 c：(m1 + m2)g = (m1 + m2)vc²/R → vc² = gR = 4；由能量守恒 Q = ½(m1 + m2)v² − ½(m1 + m2)vc² − (m1 + m2)g·2R = 9 − 1 − 4 = 4J。",
+   "analysis": "（1）A 匀加速：F − μm1g = m1a → a = 5m/s²；v1 = at = 10m/s。（2）碰撞动量守恒 m1v1 = (m1 + m2)v → v = 6m/s；ΔE = $\\frac{1}{2}$m1v1² − $\\frac{1}{2}$(m1 + m2)v² = 15 − 9 = 6J。（3）恰好到达最高点 c：(m1 + m2)g = (m1 + m2)vc²/R → vc² = gR = 4；由能量守恒 Q = $\\frac{1}{2}$(m1 + m2)v² − $\\frac{1}{2}$(m1 + m2)vc² − (m1 + m2)g·2R = 9 − 1 − 4 = 4J。",
    "answer": "（1）10m/s（2）6J（3）4J",
    "id": "2024-YQ-MOCK-PHYS-18",
    "no": 18,
@@ -619,7 +619,7 @@
    ]
   },
   {
-   "analysis": "（1）磁场中匀速直线：evB = eE，E = U/d → v = U/(Bd)；磁场中圆周运动 evB = mv²/r → e/m = v/(Br) = U/(B²dr)。（2）加速：½mv² = eU0；螺旋运动周期 T = 2πm/(eB)，螺距 l = vT（v2 ≈ v）→ e/m = 8π²U0/(l²B²)。（3）能测：刹车时载流子受电场力 qΔU/L = ma → q/m = aL/ΔU；还需用电压表测导体前后电势差 ΔU、用刻度尺测导体沿运动方向的长度 L。",
+   "analysis": "（1）磁场中匀速直线：evB = eE，E = U/d → v = U/(Bd)；磁场中圆周运动 evB = mv²/r → e/m = v/(Br) = U/(B²dr)。（2）加速：$\\frac{1}{2}$mv² = eU0；螺旋运动周期 T = 2πm/(eB)，螺距 l = vT（v2 ≈ v）→ e/m = 8π²U0/(l²B²)。（3）能测：刹车时载流子受电场力 qΔU/L = ma → q/m = aL/ΔU；还需用电压表测导体前后电势差 ΔU、用刻度尺测导体沿运动方向的长度 L。",
    "answer": "（1）e/m = U/(B²dr)（2）e/m = 8π²U0/(l²B²)（3）能测，q/m = aL/ΔU，还需测电势差 ΔU（电压表）与导体长度 L（刻度尺）",
    "id": "2024-YQ-MOCK-PHYS-20",
    "no": 20,
@@ -652,7 +652,7 @@
     "线速度与角速度",
     "v、ω、T 的关系与向心加速度 a=v²/r=ω²r",
     "电势差的定义 UAB=φA−φB 及其正负",
-    "加速电场与动能定理 qU=½mv²−½mv₀²",
+    "加速电场与动能定理 qU=¹⁄₂mv²−¹⁄₂mv₀²",
     "热力学第一定律与符号规则",
     "ΔU、W、Q 的综合计算"
    ],

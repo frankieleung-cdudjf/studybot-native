@@ -10,7 +10,7 @@
  },
  "questions": [
   {
-   "analysis": "R1阻值最大时电压2V、电流0.1A,R1max=2/0.1=20Ω,A 正确;由 E=2+0.1(R2+r),E=1+0.3(R2+r),解得 E=2.5V,R2+r=5Ω,R2与r均小于5Ω,B、C、D 错误。选 A。",
+   "analysis": "R1阻值最大时电压2V、电流0.1A,R1max=$\\frac{2}{0}$.1=20Ω,A 正确;由 E=2+0.1(R2+r),E=1+0.3(R2+r),解得 E=2.5V,R2+r=5Ω,R2与r均小于5Ω,B、C、D 错误。选 A。",
    "answer": "A",
    "checkpointTags": [
     "电源的 U-I 图像",

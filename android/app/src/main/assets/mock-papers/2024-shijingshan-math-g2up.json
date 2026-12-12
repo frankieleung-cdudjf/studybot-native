@@ -18,8 +18,8 @@
    "id": "mock-2024-shijingshan-math-g2up-1",
    "no": 1,
    "options": [
-    "A. √3/3",
-    "B. -√3/3",
+    "A. $\\frac{\\sqrt{3}}{3}$",
+    "B. -$\\frac{\\sqrt{3}}{3}$",
     "C. √3",
     "D. -√3"
    ],
@@ -49,8 +49,8 @@
    "options": [
     "A. y=-2x+1",
     "B. y=-2x-1",
-    "C. y=(1/2)x-1",
-    "D. y=(1/2)x+1"
+    "C. y=($\\frac{1}{2}$)x-1",
+    "D. y=($\\frac{1}{2}$)x+1"
    ],
    "paperId": "mock-2024-shijingshan-math-g2up",
    "province": "北京市石景山区",
@@ -164,8 +164,8 @@
    "no": 7,
    "options": [
     "A. -3",
-    "B. -1/3",
-    "C. 1/3",
+    "B. -$\\frac{1}{3}$",
+    "C. $\\frac{1}{3}$",
     "D. 3"
    ],
    "paperId": "mock-2024-shijingshan-math-g2up",
@@ -183,7 +183,7 @@
    "year": 2024
   },
   {
-   "analysis": "建系取 D(0，0，0)、A(2，0，0)、B(2，2，0)、C(0，2，0)、A₁(2，0，2)、C₁(0，2，2)，则 P(1，2，1)。向量 DP=(1，2，1)，A₁B=(0，2，-2)，|DP·A₁B|=|4-2|=2，|DP|=√6，|A₁B|=2√2，cosθ=2/(√6·2√2)=√3/6。",
+   "analysis": "建系取 D(0，0，0)、A(2，0，0)、B(2，2，0)、C(0，2，0)、A₁(2，0，2)、C₁(0，2，2)，则 P(1，2，1)。向量 DP=(1，2，1)，A₁B=(0，2，-2)，|DP·A₁B|=|4-2|=2，|DP|=√6，|A₁B|=2√2，cosθ=2/(√6·2√2)=$\\frac{\\sqrt{3}}{6}$。",
    "answer": "A",
    "checkpointTags": [
     "异面直线所成的角",
@@ -192,10 +192,10 @@
    "id": "mock-2024-shijingshan-math-g2up-8",
    "no": 8,
    "options": [
-    "A. √3/6",
-    "B. √2/6",
-    "C. √3/3",
-    "D. √2/3"
+    "A. $\\frac{\\sqrt{3}}{6}$",
+    "B. $\\frac{\\sqrt{2}}{6}$",
+    "C. $\\frac{\\sqrt{3}}{3}$",
+    "D. $\\frac{\\sqrt{2}}{3}$"
    ],
    "paperId": "mock-2024-shijingshan-math-g2up",
    "province": "北京市石景山区",
@@ -223,8 +223,8 @@
    "no": 9,
    "options": [
     "A. √3",
-    "B. √3/3",
-    "C. -√3/3",
+    "B. $\\frac{\\sqrt{3}}{3}$",
+    "C. -$\\frac{\\sqrt{3}}{3}$",
     "D. -√3"
    ],
    "paperId": "mock-2024-shijingshan-math-g2up",
@@ -298,7 +298,7 @@
    "year": 2024
   },
   {
-   "analysis": "两平行直线距离 d=|1-(-1)|/√(2²+(-1)²)=2/√5=2√5/5。",
+   "analysis": "两平行直线距离 d=|1-(-1)|/√(2²+(-1)²)=2/√5=2$\\frac{\\sqrt{5}}{5}$。",
    "answer": "2√5/5",
    "checkpointTags": [
     "两条平行直线间的距离",
@@ -395,7 +395,7 @@
    "year": 2024
   },
   {
-   "analysis": "（Ⅰ）菱形中 BC∥AD，且 C、P 均在 BC 所在直线上，k_BC=k_CP=(-1+5)/(4-6)=-2。BC 方程 y+5=-2(x-6)，即 2x+y-7=0；AD 过 A 且斜率 -2，方程 y-7=-2(x+4)，即 2x+y+1=0。（Ⅱ）AC 中点为 (1，1)，k_AC=(-5-7)/(6+4)=-6/5。菱形对角线互相垂直且互相平分，故 BD 过 (1，1) 且斜率 5/6，方程 y-1=(5/6)(x-1)，即 5x-6y+1=0。",
+   "analysis": "（Ⅰ）菱形中 BC∥AD，且 C、P 均在 BC 所在直线上，k_{BC}=k_{CP}=$\\frac{-1+5}{4-6}$=-2。BC 方程 y+5=-2(x-6)，即 2x+y-7=0；AD 过 A 且斜率 -2，方程 y-7=-2(x+4)，即 2x+y+1=0。（Ⅱ）AC 中点为 (1，1)，k_{AC}=$\\frac{-5-7}{6+4}$=-$\\frac{6}{5}$。菱形对角线互相垂直且互相平分，故 BD 过 (1，1) 且斜率 $\\frac{5}{6}$，方程 y-1=($\\frac{5}{6}$)(x-1)，即 5x-6y+1=0。",
    "answer": "（Ⅰ）BC：2x+y-7=0，AD：2x+y+1=0；（Ⅱ）BD：5x-6y+1=0",
    "checkpointTags": [
     "直线方程的五种形式",
@@ -420,7 +420,7 @@
    "year": 2024
   },
   {
-   "analysis": "（Ⅰ）平面 ADD₁A₁∥平面 BCC₁B₁，平面 AD₁EF 与两平行平面的交线分别为 AD₁ 与 EF，故 AD₁∥EF。又 ABC₁D₁ 为平行四边形，AD₁∥BC₁，故 EF∥BC₁。E 是 B₁C₁ 中点，由中位线定理的逆定理，F 是 BB₁ 中点。（Ⅱ）以 D 为原点，DA、DC、DD₁ 为 x、y、z 轴建系：D(0，0，0)，A(2，0，0)，D₁(0，0，2)，E(1，2，2)。设平面 AD₁E 的法向量 n=(x，y，z)，由 n·AD₁=0、n·AE=0 得 -2x+2z=0、-x+2y+2z=0，取 x=1 得 n=(1，-1/2，1)。点 D 到平面的距离 d=|DA·n|/|n|=2/√(1+1/4+1)=4/3。",
+   "analysis": "（Ⅰ）平面 ADD₁A₁∥平面 BCC₁B₁，平面 AD₁EF 与两平行平面的交线分别为 AD₁ 与 EF，故 AD₁∥EF。又 ABC₁D₁ 为平行四边形，AD₁∥BC₁，故 EF∥BC₁。E 是 B₁C₁ 中点，由中位线定理的逆定理，F 是 BB₁ 中点。（Ⅱ）以 D 为原点，DA、DC、DD₁ 为 x、y、z 轴建系：D(0，0，0)，A(2，0，0)，D₁(0，0，2)，E(1，2，2)。设平面 AD₁E 的法向量 n=(x，y，z)，由 n·AD₁=0、n·AE=0 得 -2x+2z=0、-x+2y+2z=0，取 x=1 得 n=(1，-$\\frac{1}{2}$，1)。点 D 到平面的距离 d=|DA·n|/|n|=2/√(1+$\\frac{1}{4}$+1)=$\\frac{4}{3}$。",
    "answer": "（Ⅰ）证明见解析；（Ⅱ）4/3",
    "checkpointTags": [
     "点到平面的距离",
@@ -471,7 +471,7 @@
    "year": 2024
   },
   {
-   "analysis": "（Ⅰ）取 PC 中点 M，连 FM、BM。M、F 为 PC、PD 中点，故 MF∥DC 且 MF=DC/2；菱形中 BE∥DC 且 BE=DC/2，故 BE∥MF 且 BE=MF，四边形 BEMF 为平行四边形，EF∥BM。又 EF 不在平面 PBC 内、BM 在平面 PBC 内，故 EF∥平面 PBC。（Ⅱ）选①：PD⊥平面 ABCD，PB=PC 蕴含 BD=DC，菱形中 △ABD 为正三角形，E 为 AB 中点故 DE⊥DC 且 DE=3。选②：DE⊥PC 且 DE⊥PD，故 DE⊥平面 PCD，得 DE⊥DC，同理 △ABD 为正三角形、DE=3。以 D 为原点，DE、DC、DP 为 x、y、z 轴建系：F(0，0，2)，E(3，0，0)，C(0，2√3，0)。平面 FCD 的法向量可取 n₁=(1，0，0)；设平面 EFC 的法向量 n₂=(x，y，z)，由 n₂·EF=0、n₂·EC=0 得 -3x+2z=0、-3x+2√3y=0，取 x=2 得 n₂=(2，√3，3)。cos〈n₁，n₂〉=2/(1×4)=1/2，结合图形二面角为锐角，故二面角 E-FC-D 的大小为 60°。",
+   "analysis": "（Ⅰ）取 PC 中点 M，连 FM、BM。M、F 为 PC、PD 中点，故 MF∥DC 且 MF=DC/2；菱形中 BE∥DC 且 BE=DC/2，故 BE∥MF 且 BE=MF，四边形 BEMF 为平行四边形，EF∥BM。又 EF 不在平面 PBC 内、BM 在平面 PBC 内，故 EF∥平面 PBC。（Ⅱ）选①：PD⊥平面 ABCD，PB=PC 蕴含 BD=DC，菱形中 △ABD 为正三角形，E 为 AB 中点故 DE⊥DC 且 DE=3。选②：DE⊥PC 且 DE⊥PD，故 DE⊥平面 PCD，得 DE⊥DC，同理 △ABD 为正三角形、DE=3。以 D 为原点，DE、DC、DP 为 x、y、z 轴建系：F(0，0，2)，E(3，0，0)，C(0，2√3，0)。平面 FCD 的法向量可取 n₁=(1，0，0)；设平面 EFC 的法向量 n₂=(x，y，z)，由 n₂·EF=0、n₂·EC=0 得 -3x+2z=0、-3x+2√3y=0，取 x=2 得 n₂=(2，√3，3)。cos〈n₁，n₂〉=2/(1×4)=$\\frac{1}{2}$，结合图形二面角为锐角，故二面角 E-FC-D 的大小为 60°。",
    "answer": "（Ⅰ）证明见解析；（Ⅱ）60°（选①或②均得 60°）",
    "checkpointTags": [
     "二面角的向量求法",
@@ -497,7 +497,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"38.0\" y1=\"217.4\" x2=\"172.4\" y2=\"182.4\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"38.0\" y1=\"44.6\" x2=\"172.4\" y2=\"182.4\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"172.4\" y1=\"182.4\" x2=\"322.0\" y2=\"182.4\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"322.0\" y1=\"182.4\" x2=\"187.6\" y2=\"217.4\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"187.6\" y1=\"217.4\" x2=\"38.0\" y2=\"217.4\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"38.0\" y1=\"44.6\" x2=\"322.0\" y2=\"182.4\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"38.0\" y1=\"44.6\" x2=\"187.6\" y2=\"217.4\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"38.0\" y1=\"44.6\" x2=\"38.0\" y2=\"217.4\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"247.2\" y1=\"182.4\" x2=\"38.0\" y2=\"131.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"38.0\" y1=\"131.0\" x2=\"187.6\" y2=\"217.4\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"26.2\" y=\"226.9\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">D</text><text x=\"195.3\" y=\"231.8\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">C</text><text x=\"182.9\" y=\"194.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">A</text><text x=\"334.9\" y=\"187.7\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">B</text><text x=\"29.2\" y=\"39.1\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">P</text><text x=\"260.0\" y=\"188.6\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">E</text><text x=\"25.6\" y=\"131.2\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">F</text></svg>"
   },
   {
-   "analysis": "（Ⅰ）a=√6，e=c/a=√6/3 得 c=2，b²=a²-c²=2，椭圆方程 x²/6+y²/2=1。（Ⅱ）F(2，0)，设 P(3，m)。m=0 时 MN 为 x=2，H 与 F 重合，MH/HN=1。m≠0 时 PF 斜率为 m，过 F 与 PF 垂直的直线方程 y=-(1/m)(x-2)，与椭圆联立得 (m²+3)x²-12x+12-6m²=0，设 M(x₁，y₁)，N(x₂，y₂)，则 x₁+x₂=12/(m²+3)。直线 OP 方程 y=(m/3)x，与 MN 联立解得 x_H=6/(m²+3)=(x₁+x₂)/2，故 H 为 MN 中点，MH/HN=1。综上 MH/HN=1。",
+   "analysis": "（Ⅰ）a=√6，e=c/a=$\\frac{\\sqrt{6}}{3}$ 得 c=2，b²=a²-c²=2，椭圆方程 x²/6+y²/2=1。（Ⅱ）F(2，0)，设 P(3，m)。m=0 时 MN 为 x=2，H 与 F 重合，MH/HN=1。m≠0 时 PF 斜率为 m，过 F 与 PF 垂直的直线方程 y=-(1/m)(x-2)，与椭圆联立得 (m²+3)x²-12x+12-6m²=0，设 M(x₁，y₁)，N(x₂，y₂)，则 x₁+x₂=12/(m²+3)。直线 OP 方程 y=(m/3)x，与 MN 联立解得 x_H=6/(m²+3)=(x₁+x₂)/2，故 H 为 MN 中点，MH/HN=1。综上 MH/HN=1。",
    "answer": "（Ⅰ）x²/6+y²/2=1；（Ⅱ）1",
    "checkpointTags": [
     "直线与圆锥曲线联立与韦达定理",
@@ -510,7 +510,7 @@
    "province": "北京市石景山区",
    "score": 8,
    "source": "石景山区2023—2024学年第一学期高二期末数学试卷第20题",
-   "stem": "已知椭圆 C：x²/a²+y²/b²=1（a>b>0）过点 A(√6，0)，且离心率 e=√6/3。（Ⅰ）求椭圆 C 的方程；（Ⅱ）F 为椭圆 C 的右焦点，P 为直线 x=3 上一点，过点 F 作 PF 的垂线交椭圆 C 于 M，N 两点，连接 OP 与 MN 交于点 H（O 为坐标原点），求 MH/HN 的值。",
+   "stem": "已知椭圆 C：x²/a²+y²/b²=1（a>b>0）过点 A(√6，0)，且离心率 e=$\\frac{\\sqrt{6}}{3}$。（Ⅰ）求椭圆 C 的方程；（Ⅱ）F 为椭圆 C 的右焦点，P 为直线 x=3 上一点，过点 F 作 PF 的垂线交椭圆 C 于 M，N 两点，连接 OP 与 MN 交于点 H（O 为坐标原点），求 MH/HN 的值。",
    "subject": "数学",
    "tags": [
     "选择性必修第一册 · 第三章 圆锥曲线的方程",

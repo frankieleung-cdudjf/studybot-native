@@ -81,14 +81,14 @@
    "matchExcluded": true
   },
   {
-   "analysis": "由F1全为黑色、F2为9:3:4可知黑色为显性，米白色为双隐性或单隐性组合。A错：米白色相对于黑色为隐性。B对：F2米白色犬基因型有aaBB、aaBb、aabb共3种。C错：F2巧克力色犬（A_bb，AAbb占1/3、Aabb占2/3）相互交配，后代米白色（aa__）比例为(2/3)×(2/3)×(1/4)=1/9，不是1/16。D错：米白色犬均为aa，后代仍为米白色，不发生性状分离。",
+   "analysis": "由F1全为黑色、F2为9:3:4可知黑色为显性，米白色为双隐性或单隐性组合。A错：米白色相对于黑色为隐性。B对：F2米白色犬基因型有aaBB、aaBb、aabb共3种。C错：F2巧克力色犬（A_bb，AAbb占$\\frac{1}{3}$、Aabb占$\\frac{2}{3}$）相互交配，后代米白色（aa__）比例为($\\frac{2}{3}$)×($\\frac{2}{3}$)×($\\frac{1}{4}$)=$\\frac{1}{9}$，不是$\\frac{1}{16}$。D错：米白色犬均为aa，后代仍为米白色，不发生性状分离。",
    "answer": "B",
    "id": "2022-HD-MOCK-BIO-04",
    "no": 4,
    "options": [
     "A. 米白色相对于黑色为显性",
     "B. F2米白色犬有3种基因型",
-    "C. F2巧克力色犬相互交配，后代米白色犬比例为1/16",
+    "C. F2巧克力色犬相互交配，后代米白色犬比例为$\\frac{1}{16}$",
     "D. F2米白色犬相互交配，后代可能发生性状分离"
    ],
    "paperId": "mock-2022-haidian-bio",
@@ -630,7 +630,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><text x=\"180\" y=\"22\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-weight=\"bold\">生物图示</text><rect x=\"25\" y=\"55\" width=\"78\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"64\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" >标记噬菌体</text><line x1=\"105\" y1=\"81.0\" x2=\"143\" y2=\"81.0\" stroke=\"#000\" stroke-width=\"1.5\" /><path d=\"M 143.0 81.0 L 136.0 84.0 L 136.0 78.0 Z\" fill=\"#000\"/><rect x=\"145\" y=\"55\" width=\"78\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"184\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" >侵染细菌</text><line x1=\"225\" y1=\"81.0\" x2=\"263\" y2=\"81.0\" stroke=\"#000\" stroke-width=\"1.5\" /><path d=\"M 263.0 81.0 L 256.0 84.0 L 256.0 78.0 Z\" fill=\"#000\"/><rect x=\"265\" y=\"55\" width=\"78\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"304\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" >搅拌</text><line x1=\"304.0\" y1=\"109\" x2=\"304.0\" y2=\"163\" stroke=\"#000\" stroke-width=\"1.5\" /><path d=\"M 304.0 163.0 L 301.0 156.0 L 307.0 156.0 Z\" fill=\"#000\"/><rect x=\"265\" y=\"165\" width=\"78\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"304\" y=\"195\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" >离心</text><line x1=\"263\" y1=\"191.0\" x2=\"225\" y2=\"191.0\" stroke=\"#000\" stroke-width=\"1.5\" /><path d=\"M 225.0 191.0 L 232.0 188.0 L 232.0 194.0 Z\" fill=\"#000\"/><rect x=\"145\" y=\"165\" width=\"78\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"184\" y=\"195\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" >检测放射性</text></svg>"
   },
   {
-   "analysis": "（3）①N（AARR）×M（aarr）→F1 AaRr全抗病；F2中aaR_（3/16）易感病，其余13/16抗病，故抗病︰易感病=13︰3。答案均据官方参考答案核对。",
+   "analysis": "（3）①N（AARR）×M（aarr）→F1 AaRr全抗病；F2中aaR_（$\\frac{3}{16}$）易感病，其余$\\frac{13}{16}$抗病，故抗病︰易感病=13︰3。答案均据官方参考答案核对。",
    "answer": "（1）隐。（2）G—C碱基对；数目和排列顺序。（3）①抗病︰易感病=13︰3。②方案二更合理；方案二中植株N具有正常R基因，敲除A基因后能检测R基因表达情况，可验证A基因是否抑制R基因；方案一中突变体M的R基因发生突变，无法表达正常R蛋白，不适合作为实验材料。（4）WT植株：没有A基因→R基因正常表达R蛋白→促进过氧化氢酶催化过氧化氢分解，故过氧化氢不积累；突变体M：没有A基因→R基因碱基对缺失，表达异常R蛋白→无法促进过氧化氢酶催化过氧化氢分解，导致过氧化氢积累；植株N：有A基因→A基因抑制R基因，R基因不能正常表达R蛋白→无法促进过氧化氢酶催化过氧化氢分解，导致过氧化氢积累。",
    "id": "2022-HD-MOCK-BIO-21",
    "no": 21,

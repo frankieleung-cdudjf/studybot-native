@@ -121,7 +121,7 @@ struct DemosView: View {
                                     SBIconTile(systemImage: model.engine == "scenekit" ? "cube.transparent.fill" : "waveform.path.ecg",
                                                tint: demoTint(model.subject), size: 40)
                                     VStack(alignment: .leading, spacing: 5) {
-                                        Text(model.name).font(.headline)
+                                        Text(LatexRenderer.renderMixed(model.name)).font(.headline)
                                         HStack(spacing: 6) {
                                             SBChip(text: store.subjectName(model.subject), tint: demoTint(model.subject))
                                             if let grade = model.grade, !grade.isEmpty {
@@ -133,7 +133,7 @@ struct DemosView: View {
                                             }
                                         }
                                         if let desc = model.desc {
-                                            Text(desc).font(.subheadline).foregroundStyle(.secondary).lineLimit(2)
+                                            Text(LatexRenderer.renderMixed(desc)).font(.subheadline).foregroundStyle(.secondary).lineLimit(2)
                                         }
                                         if let tab = matchedTab(model,
                                                 query.trimmingCharacters(in: .whitespacesAndNewlines)) {
@@ -192,6 +192,8 @@ struct DemoDetailView: View {
     /// v9.4 Lane D 真 3D 显示控制（坐标系/字母/数值/纯模型）与视角重置计数
     @State private var displayFlags = True3DDisplayFlags()
     @State private var cameraResetNonce = 0
+    /// 3D 全屏（横屏）呈现开关：全屏只有模型视角+参数菜单栏
+    @State private var showFullscreen = false
     // B0 面板外壳（INVENTORY §1.1）：横屏/iPad 右侧参数面板，竖屏底部面板
     @Environment(\.horizontalSizeClass) private var hSizeClass
     @Environment(\.verticalSizeClass) private var vSizeClass
@@ -206,19 +208,19 @@ struct DemoDetailView: View {
                     .glassCard(cornerRadius: 16)
             }
             if let point = model.point {
-                Text(point).font(.footnote).foregroundStyle(.secondary)
+                RichMathText(point, fontSize: 13, color: .secondary)
             }
             if model.engine == "scenekit" {
                 // B0 统一外壳：视口（左/上）+ 参数面板（右/下：模型名·考点 / 参数滑杆 /
                 // 实时读数 / 步骤页签 / 播放坞），拖参数时模型始终在同一视口内。
                 if sidePanel {
                     HStack(alignment: .top, spacing: 12) {
-                        sceneColumn
+                        sceneColumn(fullscreen: false)
                         controlPanel.frame(width: 300)
                     }
                 } else {
                     VStack(alignment: .leading, spacing: 12) {
-                        sceneColumn
+                        sceneColumn(fullscreen: false)
                         controlPanel
                     }
                 }
@@ -239,19 +241,19 @@ struct DemoDetailView: View {
             }
             // v9.2 实时读数（参数 + 现象）；真 3D 的实时读数在 B0 面板内，不再重复
             if model.engine != "scenekit" {
-                Text(readoutLine).font(.subheadline).foregroundStyle(.primary)
+                RichMathText(readoutLine, fontSize: 15)
             }
             if let phenomenon = model.data.phenomenon {
-                Text("现象：\(phenomenon)").font(.footnote).foregroundStyle(.secondary)
+                RichMathText("现象：\(phenomenon)", fontSize: 13, color: .secondary)
             }
             // 阶段型模型（diagram）的阶段说明（圆槽用专属阶段控制，此处跳过）
             if model.data.scene != "groove3d",
                let phases = model.data.phases, !phases.isEmpty {
                 let idx = min(max(Int(phase), 0), phases.count - 1)
-                Text("当前：\(phases[idx])").font(.subheadline)
+                RichMathText("当前：\(phases[idx])", fontSize: 15)
                 if let readout = model.data.readout {
-                    Text(readout.replacingOccurrences(of: "{{phaseName}}", with: phases[idx]))
-                        .font(.footnote).foregroundStyle(.secondary)
+                    RichMathText(readout.replacingOccurrences(of: "{{phaseName}}", with: phases[idx]),
+                                 fontSize: 13, color: .secondary)
                 }
             }
             // v9.2 操作步骤（按进程高亮当前步；圆槽用专属阶段控制，此处跳过）
@@ -264,9 +266,8 @@ struct DemoDetailView: View {
                         HStack(alignment: .top, spacing: 8) {
                             Image(systemName: current ? "arrow.right.circle.fill" : "circle")
                                 .foregroundStyle(current ? .blue : .secondary)
-                            Text(steps[idx])
-                                .font(current ? .subheadline.bold() : .subheadline)
-                                .foregroundStyle(current ? .primary : .secondary)
+                            RichMathText(steps[idx], fontSize: 15, bold: current,
+                                         color: current ? .primary : .secondary)
                         }
                         .frame(maxWidth: .infinity, alignment: .leading)
                     }
@@ -275,6 +276,9 @@ struct DemoDetailView: View {
         }
         .padding(14)
         .glassCard(cornerRadius: 16)
+        .fullScreenCover(isPresented: $showFullscreen) {
+            fullscreenView
+        }
         .onAppear {
             var initial: [String: Double] = [:]
             for p in model.params { initial[p.k] = p.def }
@@ -355,34 +359,124 @@ struct DemoDetailView: View {
                 }
                 if let tab = tabs.first(where: { $0.tabId == activeTabId }) {
                     ForEach(tab.readouts ?? [], id: \.self) { line in
-                        Text(line).font(.footnote).foregroundStyle(.secondary)
+                        RichMathText(line, fontSize: 13, color: .secondary)
                     }
                     ForEach(tab.steps ?? [], id: \.self) { line in
-                        Text(line).font(.footnote).foregroundStyle(.secondary)
+                        RichMathText(line, fontSize: 13, color: .secondary)
                     }
                 }
             }
         }
     }
 
-    private var sceneColumn: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            True3DDisplayBar(flags: $displayFlags) { cameraResetNonce += 1 }
+    /// 模型视口列：内联版带显示控制条+全屏入口；全屏版只有模型视角
+    /// （显示控制/参数都在右侧或底部菜单栏），铺满剩余空间。
+    @ViewBuilder
+    private func sceneColumn(fullscreen: Bool) -> some View {
+        if fullscreen {
             True3DSceneView(model: model, params: $params, progress: progress,
                             playing: playing, flags: displayFlags,
                             resetNonce: cameraResetNonce)
-                .frame(height: 320)
-                .frame(maxWidth: .infinity)
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+        } else {
+            VStack(alignment: .leading, spacing: 8) {
+                True3DDisplayBar(flags: $displayFlags) { cameraResetNonce += 1 }
+                if showFullscreen {
+                    // 全屏期间内联视口卸载，避免双 SceneKit 同步渲染；
+                    // 参数/进程/播放状态由本页 @State 持有，退出无缝恢复。
+                    RoundedRectangle(cornerRadius: 16)
+                        .fill(Color.primary.opacity(0.06))
+                        .frame(height: 320)
+                        .frame(maxWidth: .infinity)
+                        .overlay {
+                            Text("全屏演示中").foregroundStyle(.secondary)
+                        }
+                } else {
+                    True3DSceneView(model: model, params: $params,
+                                    progress: progress, playing: playing,
+                                    flags: displayFlags,
+                                    resetNonce: cameraResetNonce)
+                        .frame(height: 320)
+                        .frame(maxWidth: .infinity)
+                        .overlay(alignment: .topTrailing) {
+                            Button {
+                                showFullscreen = true
+                            } label: {
+                                Label("全屏", systemImage: "arrow.up.left.and.arrow.down.right")
+                                    .font(.subheadline.bold())
+                                    .padding(.horizontal, 12)
+                                    .frame(minHeight: 44)
+                                    .background(.ultraThinMaterial, in: Capsule())
+                            }
+                            .buttonStyle(.plain)
+                            .padding(8)
+                            .accessibilityLabel("全屏横屏演示")
+                        }
+                }
+            }
+            .frame(maxWidth: .infinity)
         }
-        .frame(maxWidth: .infinity)
+    }
+
+    /// 3D 全屏页：只有模型视角 + 菜单栏（显示控制/页签/参数滑杆/
+    /// 实时读数/步骤/播放坞，复用 controlPanel 与同一份 @State，
+    /// 全屏调参退出后内联页同步）。横屏菜单栏在右侧，竖屏在底部；
+    /// 进入锁横屏并主动转横，退出恢复方向并转回竖屏。
+    private var fullscreenView: some View {
+        GeometryReader { geo in
+            let landscape = geo.size.width > geo.size.height
+            ZStack(alignment: .topLeading) {
+                Color.black.ignoresSafeArea()
+                if landscape {
+                    HStack(spacing: 0) {
+                        sceneColumn(fullscreen: true)
+                        fullscreenPanel
+                            .frame(width: min(340, geo.size.width * 0.38))
+                    }
+                } else {
+                    VStack(spacing: 0) {
+                        sceneColumn(fullscreen: true)
+                        fullscreenPanel
+                            .frame(maxHeight: geo.size.height * 0.46)
+                    }
+                }
+                Button {
+                    showFullscreen = false
+                } label: {
+                    Label("退出全屏", systemImage: "arrow.down.right.and.arrow.up.left")
+                        .font(.subheadline.bold())
+                        .padding(.horizontal, 12)
+                        .frame(minHeight: 44)
+                        .background(.ultraThinMaterial, in: Capsule())
+                }
+                .buttonStyle(.plain)
+                .padding(12)
+                .accessibilityLabel("退出全屏")
+            }
+        }
+        .statusBarHidden(true)
+        .persistentSystemOverlays(.hidden)
+        .onAppear { OrientationLock.enterLandscape() }
+        .onDisappear { OrientationLock.exitToPortrait() }
+    }
+
+    private var fullscreenPanel: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 10) {
+                True3DDisplayBar(flags: $displayFlags) { cameraResetNonce += 1 }
+                controlPanel
+            }
+            .padding(12)
+        }
+        .background(.ultraThinMaterial)
     }
 
     /// 右侧/底部参数面板：模型名+考点 → 参数滑杆 → 实时读数 → 步骤页签 → 播放坞
     private var controlPanel: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Text(model.name).font(.headline)
+            RichMathText(model.name, fontSize: 17, bold: true)
             if let point = model.point {
-                Text(point).font(.footnote).foregroundStyle(.secondary)
+                RichMathText(point, fontSize: 13, color: .secondary)
             }
             hostTabs
             paramSliders
@@ -425,8 +519,7 @@ struct DemoDetailView: View {
                     }
                 }
             }
-            Text(steps[current])
-                .font(.subheadline)
+            RichMathText(steps[current], fontSize: 15)
                 .frame(maxWidth: .infinity, alignment: .leading)
         }
     }
@@ -435,7 +528,7 @@ struct DemoDetailView: View {
         ForEach(model.params, id: \.k) { p in
             VStack(alignment: .leading, spacing: 2) {
                 HStack {
-                    Text(p.label).font(.subheadline)
+                    Text(LatexRenderer.renderMixed(p.label)).font(.subheadline)
                     Spacer()
                     Text(formatNumber(params[p.k] ?? p.def)).font(.subheadline.monospacedDigit())
                 }
@@ -600,7 +693,7 @@ struct ConicCanvasView: View {
                     }
                     ctx.stroke(path, with: .color(.blue), lineWidth: 2)
                     ctx.draw(Text("y² = 2px，p = \(formatNumber(p))").font(.caption), at: CGPoint(x: cx, y: 16))
-                    ctx.draw(Text("焦点 (p/2, 0)").font(.caption), at: CGPoint(x: cx + CGFloat(p / 2) * scale + hShift, y: cy + 16))
+                    ctx.draw(Text(LatexRenderer.renderMixed("焦点 (p/2, 0)")).font(.caption), at: CGPoint(x: cx + CGFloat(p / 2) * scale + hShift, y: cy + 16))
                 } else if type == "ellipse" || type == "ellipse-line" {
                     // v9.2：椭圆 x²/a²+y²/b²=1，焦点 (±c,0)，c=√(a²−b²)
                     let a = params["a"] ?? 3, b = params["b"] ?? 2
@@ -613,7 +706,7 @@ struct ConicCanvasView: View {
                         ctx.fill(Path(ellipseIn: CGRect(x: fx - 4, y: cy - 4, width: 8, height: 8)), with: .color(.red))
                         ctx.draw(Text("F").font(.caption.bold()), at: CGPoint(x: fx, y: cy - 14))
                     }
-                    ctx.draw(Text("椭圆：a = \(formatNumber(a))，b = \(formatNumber(b))，c = √(a²−b²) = \(formatNumber(c))，e = c/a = \(formatNumber(c / max(a, 0.01)))").font(.caption), at: CGPoint(x: cx, y: 16))
+                    ctx.draw(Text(LatexRenderer.renderMixed("椭圆：a = \(formatNumber(a))，b = \(formatNumber(b))，c = √(a²−b²) = \(formatNumber(c))，e = c/a = \(formatNumber(c / max(a, 0.01)))")).font(.caption), at: CGPoint(x: cx, y: 16))
                     if type == "ellipse-line" {
                         let kk = params["k"] ?? 0, dd = params["d"] ?? 1
                         var line = Path()
@@ -656,12 +749,12 @@ struct ConicCanvasView: View {
                     ctx.stroke(path, with: .color(.blue), lineWidth: 2)
                     let fx = cx + hShift, fy = cy - CGFloat(p / 2) * scale + 30
                     ctx.fill(Path(ellipseIn: CGRect(x: fx - 4, y: fy - 4, width: 8, height: 8)), with: .color(.red))
-                    ctx.draw(Text("焦点 F(0, p/2)").font(.caption), at: CGPoint(x: fx + 52, y: fy))
+                    ctx.draw(Text(LatexRenderer.renderMixed("焦点 F(0, p/2)")).font(.caption), at: CGPoint(x: fx + 52, y: fy))
                     var directrix = Path()
                     directrix.move(to: CGPoint(x: 8, y: cy + CGFloat(p / 2) * scale + 30))
                     directrix.addLine(to: CGPoint(x: size.width - 8, y: cy + CGFloat(p / 2) * scale + 30))
                     ctx.stroke(directrix, with: .color(.gray), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
-                    ctx.draw(Text("准线 y = −p/2").font(.caption), at: CGPoint(x: cx, y: cy + CGFloat(p / 2) * scale + 44))
+                    ctx.draw(Text(LatexRenderer.renderMixed("准线 y = −p/2")).font(.caption), at: CGPoint(x: cx, y: cy + CGFloat(p / 2) * scale + 44))
                     ctx.draw(Text("x² = 2py，p = \(formatNumber(p))").font(.caption), at: CGPoint(x: cx, y: 16))
                 } else if type == "circle-std" {
                     // v9.2：圆的标准方程 (x−a)²+(y−b)²=r²
@@ -724,7 +817,7 @@ struct SolidCanvasView: View {
                     ctx.stroke(circle, with: .color(.blue), lineWidth: 2)
                     let eq = Path(ellipseIn: CGRect(x: cx - r * scale, y: cy - r * scale * 0.35, width: r * 2 * scale, height: r * 2 * scale * 0.35))
                     ctx.stroke(eq, with: .color(.blue), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
-                    ctx.draw(Text("球：r = \(formatNumber(Double(params["r"] ?? 2)))，V = 4/3πr³").font(.caption), at: CGPoint(x: cx, y: size.height - 12))
+                    ctx.draw(Text(LatexRenderer.renderMixed("球：r = \(formatNumber(Double(params["r"] ?? 2)))，V = 4/3πr³")).font(.caption), at: CGPoint(x: cx, y: size.height - 12))
                 case "cone":
                     var path = Path()
                     path.move(to: CGPoint(x: cx - r * scale, y: cy + h * scale / 2))
@@ -828,7 +921,7 @@ struct SolidCanvasView: View {
                     pyrH.move(to: apex3); pyrH.addLine(to: base3[2])
                     pyrH.move(to: base3[0]); pyrH.addLine(to: base3[2]); pyrH.addLine(to: base3[1])
                     ctx.stroke(pyrH, with: .color(.gray), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
-                    ctx.draw(Text("正三棱锥：底面边长 a = \(formatNumber(Double(a)))，高 h = \(formatNumber(Double(h)))，V = Sh/3").font(.caption), at: CGPoint(x: cx, y: size.height - 12))
+                    ctx.draw(Text(LatexRenderer.renderMixed("正三棱锥：底面边长 a = \(formatNumber(Double(a)))，高 h = \(formatNumber(Double(h)))，V = Sh/3")).font(.caption), at: CGPoint(x: cx, y: size.height - 12))
                 case "pyramid-quad":
                     // v9.2 正四棱锥：顶点 + 正方形底面
                     let apex4 = CGPoint(x: cx, y: cy - 58)
@@ -1111,7 +1204,7 @@ struct ChartCanvasView: View {
                         ctx.fill(Path(CGRect(x: x, y: cy - hgt, width: barW, height: max(hgt, 2))), with: .color(.blue))
                         ctx.draw(Text("\(formatNumber(term))").font(.caption2), at: CGPoint(x: x + barW / 2, y: cy - hgt - 10))
                     }
-                    ctx.draw(Text("等差数列前 \(n) 项和 Sₙ = \(formatNumber(total))（Sₙ = n(a₁+aₙ)/2）").font(.caption), at: CGPoint(x: cx, y: 16))
+                    ctx.draw(Text(LatexRenderer.renderMixed("等差数列前 \(n) 项和 Sₙ = \(formatNumber(total))（Sₙ = n(a₁+aₙ)/2）")).font(.caption), at: CGPoint(x: cx, y: 16))
                 } else if type == "median" {
                     // v9.2 中位数与众数：直方图 + 中位数竖线（面积平分点示意）
                     let w = params["w"] ?? 1, n = Int(params["n"] ?? 5)
@@ -1231,7 +1324,7 @@ struct MoleculeCanvasView: View {
                 .font(.footnote).foregroundStyle(.secondary)
             if model.kind == "reaction" {
                 if let phenomenon = model.data.phenomenon, progress > 0.3 {
-                    Text("现象：\(phenomenon)").font(.subheadline).foregroundStyle(.secondary)
+                    RichMathText("现象：\(phenomenon)", fontSize: 15, color: .secondary)
                 }
             }
         }
@@ -1782,7 +1875,7 @@ struct GenericCanvasView: View {
                 }
             }
             .frame(height: 160)
-            Text(readoutText).font(.footnote).foregroundStyle(.secondary)
+            RichMathText(readoutText, fontSize: 13, color: .secondary)
         }
     }
 

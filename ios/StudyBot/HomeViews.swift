@@ -801,7 +801,7 @@ struct ModuleDetailView: View {
                             }
                             .buttonStyle(.plain)
                             if let note = p.note, !note.isEmpty {
-                                Text(note).font(.footnote).foregroundStyle(.secondary)
+                                RichMathText(note, fontSize: 13, color: .secondary)
                                     .padding(.top, 2)
                             }
                             if expandedPoints.contains(key) {
@@ -839,9 +839,9 @@ struct ModuleDetailView: View {
                 }
                 Group {
                     Text("关键词").font(.headline)
-                    Text(module.keywords ?? "—").foregroundStyle(.secondary)
+                    RichMathText(module.keywords ?? "—", fontSize: 15, color: .secondary)
                     Text("考频").font(.headline)
-                    Text(module.frequency ?? "—").foregroundStyle(.secondary)
+                    RichMathText(module.frequency ?? "—", fontSize: 15, color: .secondary)
                 }
                 Button {
                     favorites.markStudied(moduleId: module.id)
@@ -898,7 +898,7 @@ struct LessonFivePartView: View {
                 VStack(alignment: .leading, spacing: 0) {
                     FigureSVGView(svg: lesson.figureSvg)
                     Divider()
-                    Text(lesson.figureCaption)
+                    RichMathText(lesson.figureCaption, fontSize: 13, color: .secondary)
                         .font(.system(size: 12.5))
                         .foregroundStyle(.secondary)
                         .padding(8)
@@ -994,7 +994,7 @@ struct FigureSVGView: View {
     }
 
     private static func html(for svg: String) -> String {
-        "<html><head><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\"><style>html,body{margin:0;padding:0;background:#fff}svg{width:100%;height:auto;display:block}</style></head><body>\(svg)</body></html>"
+        "<html><head><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\"><style>html,body{margin:0;padding:0;background:#fff}svg{width:100%;height:auto;display:block}</style></head><body>\(LatexRenderer.normalizingSVGTextLabels(svg))</body></html>"
     }
 
     var body: some View {
@@ -1064,7 +1064,7 @@ struct FormulaSearchView: View {
                 ForEach(filtered) { f in
                     VStack(alignment: .leading, spacing: 4) {
                         HStack {
-                            Text(f.name).font(.headline)
+                            RichMathText(f.name, fontSize: 17, bold: true)
                             Spacer()
                             Text(store.subjectName(f.subject))
                                 .font(.caption)

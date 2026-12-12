@@ -100,7 +100,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><polygon points=\"130.0,80.0 235.0,105.0 235.0,185.0 130.0,160.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"182.0\" y1=\"45.0\" x2=\"182.0\" y2=\"215.0\" stroke=\"#000\" stroke-width=\"1.2\" stroke-dasharray=\"6 4\"/><text x=\"182.0\" y=\"35.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">转轴</text></svg>"
   },
   {
-   "analysis": "设最大速度为 v_m，若全程无匀速段，位移 (1/2)v_m·5=20 得 v_m=8 m/s，为速度上限，9 m/s 不可能，C、D 错误。若含匀速段，A 可能：以 2 m/s² 加速 3 s 达到 6 m/s（位移 9 m），再以 18 m/s² 减速 1/3 s（位移 1 m），其余 5/3 s 以 6 m/s 匀速（位移 10 m），总时间 5 s、总位移 20 m，A 正确。B 中若以 1 m/s² 加速到 6 m/s 需 6 s，超过全程 5 s，B 错误。故选 A。",
+   "analysis": "设最大速度为 v_m，若全程无匀速段，位移 ($\\frac{1}{2}$)v_m·5=20 得 v_m=8 m/s，为速度上限，9 m/s 不可能，C、D 错误。若含匀速段，A 可能：以 2 m/s² 加速 3 s 达到 6 m/s（位移 9 m），再以 18 m/s² 减速 $\\frac{1}{3}$ s（位移 1 m），其余 $\\frac{5}{3}$ s 以 6 m/s 匀速（位移 10 m），总时间 5 s、总位移 20 m，A 正确。B 中若以 1 m/s² 加速到 6 m/s 需 6 s，超过全程 5 s，B 错误。故选 A。",
    "answer": "A",
    "id": "2026-guangdong-physics-q4",
    "no": 4,
@@ -129,7 +129,7 @@
    ]
   },
   {
-   "analysis": "飞行器关闭动力后做平抛运动。飞过坑边（抵达坑口前不落地）：下落高度 H，H=½gt₁²，t₁=√(2×1280/1.6)=40 s，水平位移须大于 l，v₀>l/t₁=1200/40=30 m/s。不撞坑对壁（抵达着陆线前不超过坑的远端）：下落高度 H+h，H+h=½gt₂²，t₂=√(2×2880/1.6)=60 s，水平位移须小于 l+d，v₀<(l+d)/t₂=4200/60=70 m/s。故 30 m/s≤v₀≤70 m/s，只有 50 m/s 符合，选 B。",
+   "analysis": "飞行器关闭动力后做平抛运动。飞过坑边（抵达坑口前不落地）：下落高度 H，H=$\\frac{1}{2}$gt₁²，t₁=√(2×1280/1.6)=40 s，水平位移须大于 l，v₀>l/t₁=1200/40=30 m/s。不撞坑对壁（抵达着陆线前不超过坑的远端）：下落高度 H+h，H+h=$\\frac{1}{2}$gt₂²，t₂=√(2×2880/1.6)=60 s，水平位移须小于 l+d，v₀<(l+d)/t₂=4200/60=70 m/s。故 30 m/s≤v₀≤70 m/s，只有 50 m/s 符合，选 B。",
    "answer": "B",
    "id": "2026-guangdong-physics-q5",
    "no": 5,
@@ -159,7 +159,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><circle cx=\"180\" cy=\"132\" r=\"28\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"180\" y=\"137\" font-size=\"12\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >中心</text><circle cx=\"180\" cy=\"132\" r=\"72\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><circle cx=\"180\" cy=\"132\" r=\"108\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><circle cx=\"252\" cy=\"132\" r=\"10\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"24\" r=\"10\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"252\" y1=\"122\" x2=\"252\" y2=\"82\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M 252 82 L 256.19827091257565 92.1673261649571 L 247.80172908742435 92.1673261649571\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"264\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >v</text><text x=\"252\" y=\"158\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >H</text><text x=\"180\" y=\"14\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >P</text><text x=\"180\" y=\"252\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >月球</text><text x=\"14\" y=\"22\" font-size=\"11\" fill=\"#000\" font-family=\"sans-serif\">H=1.28 km</text><text x=\"14\" y=\"38\" font-size=\"11\" fill=\"#000\" font-family=\"sans-serif\">l=1.2 km</text><text x=\"14\" y=\"54\" font-size=\"11\" fill=\"#000\" font-family=\"sans-serif\">d=3 km</text></svg>"
   },
   {
-   "analysis": "万有引力提供向心力 GMm/r²=m(2π/T)²r，得 r³=GMT²/(4π²)，即 r³∝T²，故 r_P/r_Q=(T_P/T_Q)^(2/3)=8^(2/3)=4。由 ΔF=kMR/r³ 得 ΔF_P/ΔF_Q=(R_P/R_Q)(r_Q/r_P)³=2×(1/4)³=2/64=1/32，选 C。",
+   "analysis": "万有引力提供向心力 GMm/r²=m(2π/T)²r，得 r³=GMT²/(4π²)，即 r³∝T²，故 r_P/r_Q=(T_P/T_Q)^{\\frac{2}{3}}=8^{\\frac{2}{3}}=4。由 ΔF=kMR/r³ 得 ΔF_P/ΔF_Q=(R_P/R_Q)(r_Q/r_P)³=2×($\\frac{1}{4}$)³=$\\frac{2}{64}$=$\\frac{1}{32}$，选 C。",
    "answer": "C",
    "id": "2026-guangdong-physics-q6",
    "no": 6,
@@ -220,7 +220,7 @@
    ]
   },
   {
-   "analysis": "P、Q 在绳两端、绕中点 O 转动，半径 r₁=L₁/2=1 m，由 a₁=ω²r₁ 得 ω=√(a₁/r₁)=2 rad/s，A 正确；M、N 半径 r₂=L₂/2，由 a₂=ω²r₂ 得 L₂/2=a₂/ω²=1/4，L₂=0.5 m，B 正确；P 的线速度 v₁=ωr₁=2×1=2 m/s，C 错误；绳对 P（或 Q）的拉力提供向心力 F₁=ma₁=4m，绳对 M（或 N）的拉力 F₂=ma₂=m，两者不相等，D 错误。故选 AB。",
+   "analysis": "P、Q 在绳两端、绕中点 O 转动，半径 r₁=L₁/2=1 m，由 a₁=ω²r₁ 得 ω=√(a₁/r₁)=2 rad/s，A 正确；M、N 半径 r₂=L₂/2，由 a₂=ω²r₂ 得 L₂/2=a₂/ω²=$\\frac{1}{4}$，L₂=0.5 m，B 正确；P 的线速度 v₁=ωr₁=2×1=2 m/s，C 错误；绳对 P（或 Q）的拉力提供向心力 F₁=ma₁=4m，绳对 M（或 N）的拉力 F₂=ma₂=m，两者不相等，D 错误。故选 AB。",
    "answer": "AB",
    "id": "2026-guangdong-physics-q8",
    "no": 8,
@@ -262,7 +262,7 @@
    "no": 9,
    "options": [
     "A. 此光纤对该单色光的折射率为 √2",
-    "B. 该单色光在此光纤中的传播速度是真空中光速的 1/2",
+    "B. 该单色光在此光纤中的传播速度是真空中光速的 $\\frac{1}{2}$",
     "C. 锥面浸入液体过程中，探测到的光强相对于浸入液体前变强",
     "D. 锥面完全浸入液体后，若探测到的光强在变强，说明检测到气泡"
    ],
@@ -287,7 +287,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><polygon points=\"120.0,35.0 240.0,35.0 240.0,150.0 180.0,215.0 120.0,150.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.4\"/><text x=\"180.0\" y=\"60.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\" >光纤</text><text x=\"180.0\" y=\"235.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\" >锥形底端顶角 90°</text><line x1=\"145.0\" y1=\"35.0\" x2=\"145.0\" y2=\"168.0\" stroke=\"#000\" stroke-width=\"1.9\"/><line x1=\"145.0\" y1=\"168.0\" x2=\"140.8\" y2=\"157.8\" stroke=\"#000\" stroke-width=\"1.9\"/><line x1=\"145.0\" y1=\"168.0\" x2=\"149.2\" y2=\"157.8\" stroke=\"#000\" stroke-width=\"1.9\"/><line x1=\"145.0\" y1=\"168.0\" x2=\"205.0\" y2=\"120.0\" stroke=\"#000\" stroke-width=\"1.9\"/><line x1=\"205.0\" y1=\"120.0\" x2=\"205.0\" y2=\"45.0\" stroke=\"#000\" stroke-width=\"1.9\"/><line x1=\"205.0\" y1=\"45.0\" x2=\"209.2\" y2=\"55.2\" stroke=\"#000\" stroke-width=\"1.9\"/><line x1=\"205.0\" y1=\"45.0\" x2=\"200.8\" y2=\"55.2\" stroke=\"#000\" stroke-width=\"1.9\"/><text x=\"128.0\" y=\"28.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\" >入射</text><text x=\"218.0\" y=\"28.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\" >探测器</text></svg>"
   },
   {
-   "analysis": "电子带负电、磁场向上，进入磁场后向宽 b 方向偏转。电子 1 转过半圆打回左侧面，运动时间 t=(180°/360°)T=πm/(eB)，B 正确；其轨道半径 r₁=x₁/2。电子 2 打在上侧面，转过的圆心角对应水平位移 x₂、竖直位移 b，由几何关系 (r₂−b)²+x₂²=r₂² 得 r₂=(x₂²+b²)/(2b)，动能 E_k2=(1/2)m(eBr₂/m)²=e²B²(x₂²+b²)²/(8mb²)，C 正确。电子 3 打在右侧端面，水平位移 a、竖直位移 x₃，由 (r₃−x₃)²+a²=r₃² 得 r₃=(x₃²+a²)/(2x₃)，动量 p₃=eBr₃=eB(x₃²+a²)/(2x₃)，D 正确。由于 r₃>r₁，电子 1 动能比电子 3 小，A 错误。故选 BCD。",
+   "analysis": "电子带负电、磁场向上，进入磁场后向宽 b 方向偏转。电子 1 转过半圆打回左侧面，运动时间 t=(180°/360°)T=πm/(eB)，B 正确；其轨道半径 r₁=x₁/2。电子 2 打在上侧面，转过的圆心角对应水平位移 x₂、竖直位移 b，由几何关系 (r₂−b)²+x₂²=r₂² 得 r₂=$\\frac{x₂²+b²}{2b}$，动能 E_k2=($\\frac{1}{2}$)m(eBr₂/m)²=e²B²(x₂²+b²)²/(8mb²)，C 正确。电子 3 打在右侧端面，水平位移 a、竖直位移 x₃，由 (r₃−x₃)²+a²=r₃² 得 r₃=$\\frac{x₃²+a²}{2x₃}$，动量 p₃=eBr₃=eB$\\frac{x₃²+a²}{2x₃}$，D 正确。由于 r₃>r₁，电子 1 动能比电子 3 小，A 错误。故选 BCD。",
    "answer": "BCD",
    "id": "2026-guangdong-physics-q10",
    "no": 10,
@@ -295,7 +295,7 @@
     "A. 电子 1 的动能比电子 3 的大",
     "B. 电子 1 在磁场中的运动时间为 πm/(eB)",
     "C. 电子 2 的动能为 e²B²(x₂²+b²)²/(8mb²)",
-    "D. 电子 3 的动量大小为 eB(x₃²+a²)/(2x₃)"
+    "D. 电子 3 的动量大小为 eB$\\frac{x₃²+a²}{2x₃}$"
    ],
    "paperId": "2026-guangdong-physics",
    "province": "广东",
@@ -319,7 +319,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><rect x=\"65.0\" y=\"45.0\" width=\"235.0\" height=\"175.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180.0\" y=\"35.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >磁谱仪 B垂直底面向上</text><line x1=\"35.0\" y1=\"205.0\" x2=\"65.0\" y2=\"205.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"65.0\" y1=\"205.0\" x2=\"56.2\" y2=\"209.7\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"65.0\" y1=\"205.0\" x2=\"56.2\" y2=\"200.3\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"42.0\" y=\"190.0\" font-size=\"10\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >电子束</text><path d=\"M65.0 205.0 C74.2 195.8 113.3 170.8 120.0 150.0 C126.7 129.2 114.2 93.3 105.0 80.0 C95.8 66.7 71.7 71.7 65.0 70.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"82.0\" y=\"62.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >x₁</text><path d=\"M65.0 205.0 C80.8 197.5 135.0 186.7 160.0 160.0 C185.0 133.3 205.8 64.2 215.0 45.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"222.0\" y=\"58.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >x₂</text><path d=\"M65.0 205.0 C85.8 201.7 150.8 199.2 190.0 185.0 C229.2 170.8 281.7 130.8 300.0 120.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"282.0\" y=\"105.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >x₃</text><text x=\"180.0\" y=\"248.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >磁场区域长a 宽b</text></svg>"
   },
   {
-   "analysis": "③由刻度尺读数 s₁=262.6−200.0=62.6 mm=6.26 cm。B 位置为 A、C 的中间时刻，v₁=(s₁+s₂)/(2T)；小球匀加速下落，s₂−s₁=gT²，v₂=v₁+gT=(3s₂−s₁)/(2T)。④由 F−I_p 图线（直线），I_p=158 a.u. 处读得 F≈100 N。⑤v₂=(3×6.66−6.26)/(2×0.02)=343 cm/s=3.43 m/s；由动量定理 Ft=2mv₂（小球反弹，动量变化量为 2mv₂），t=2mv₂/F=2×0.030×3.43/100=2.06×10⁻³ s。",
+   "analysis": "③由刻度尺读数 s₁=262.6−200.0=62.6 mm=6.26 cm。B 位置为 A、C 的中间时刻，v₁=$\\frac{s₁+s₂}{2T}$；小球匀加速下落，s₂−s₁=gT²，v₂=v₁+gT=$\\frac{3s₂−s₁}{2T}$。④由 F−I_p 图线（直线），I_p=158 a.u. 处读得 F≈100 N。⑤v₂=$\\frac{3×6.66−6.26}{2×0.02}$=343 cm/s=3.43 m/s；由动量定理 Ft=2mv₂（小球反弹，动量变化量为 2mv₂），t=2mv₂/F=2×0.030×3.43/100=2.06×10⁻³ s。",
    "answer": "s₁=6.26 cm；v₁=(s₁+s₂)/(2T)；v₂=(3s₂−s₁)/(2T)；F=100 N；t=2.06×10⁻³ s。",
    "id": "2026-guangdong-physics-q11",
    "no": 11,
@@ -372,7 +372,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"75.0\" y1=\"210.0\" x2=\"325.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"325.0\" y1=\"210.0\" x2=\"315.8\" y2=\"213.8\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"325.0\" y1=\"210.0\" x2=\"315.8\" y2=\"206.2\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"75.0\" y1=\"210.0\" x2=\"75.0\" y2=\"35.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"75.0\" y1=\"35.0\" x2=\"78.8\" y2=\"44.2\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"75.0\" y1=\"35.0\" x2=\"71.2\" y2=\"44.2\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"332.0\" y=\"215.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#000\">x</text><text x=\"62.0\" y=\"42.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">F</text><text x=\"62.0\" y=\"228.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">O</text><line x1=\"75.0\" y1=\"180.0\" x2=\"300.0\" y2=\"60.0\" stroke=\"#000\" stroke-width=\"2\"/></svg>"
   },
   {
-   "analysis": "（1）充气后每个气室体积 V=πr²h，10 个气室总体积 V₁=10πr²h。气体等温，由玻意耳定律 p₀V₀=p₁V₁，得 p₁=p₀V₀/(10πr²h)。（2）挤压变形后横截面为“跑道”形：周长不变 C=2πr；两端半圆直径为 d，弧长之和 C₁=πd；直段总长 C₂=C−C₁=2πr−πd；横截面积 S₂=π(d/2)²+(C₂/2)d=πd(4r−d)/4。变形后总体积 V₂=10S₂h=(5/2)πdh(4r−d)。等温变化 p₁V₁=p₂V₂，得 p₂=2p₀V₀/[5πdh(4r−d)]。（3）变形后体积不变，气体做等容变化，由查理定律 p₂/T₀=p_c/T_c，得 T_c=p_cT₀/p₂=5πdh(4r−d)p_cT₀/(2p₀V₀)。",
+   "analysis": "（1）充气后每个气室体积 V=πr²h，10 个气室总体积 V₁=10πr²h。气体等温，由玻意耳定律 p₀V₀=p₁V₁，得 p₁=p₀V₀/(10πr²h)。（2）挤压变形后横截面为“跑道”形：周长不变 C=2πr；两端半圆直径为 d，弧长之和 C₁=πd；直段总长 C₂=C−C₁=2πr−πd；横截面积 S₂=π(d/2)²+(C₂/2)d=πd(4r−d)/4。变形后总体积 V₂=10S₂h=($\\frac{5}{2}$)πdh(4r−d)。等温变化 p₁V₁=p₂V₂，得 p₂=2p₀V₀/[5πdh(4r−d)]。（3）变形后体积不变，气体做等容变化，由查理定律 p₂/T₀=p_c/T_c，得 T_c=p_cT₀/p₂=5πdh(4r−d)p_cT₀/(2p₀V₀)。",
    "answer": "（1）p₁=p₀V₀/(10πr²h)；（2）p₂=2p₀V₀/[5πdh(4r−d)]；（3）T_c=5πdh(4r−d)p_cT₀/(2p₀V₀)。",
    "id": "2026-guangdong-physics-q13",
    "no": 13,
@@ -399,7 +399,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"35\" y1=\"218\" x2=\"325\" y2=\"218\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"43\" y1=\"218\" x2=\"35\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"218\" x2=\"57\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"87\" y1=\"218\" x2=\"79\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"109\" y1=\"218\" x2=\"101\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"131\" y1=\"218\" x2=\"123\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"153\" y1=\"218\" x2=\"145\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"175\" y1=\"218\" x2=\"167\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"197\" y1=\"218\" x2=\"189\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"219\" y1=\"218\" x2=\"211\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"241\" y1=\"218\" x2=\"233\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"263\" y1=\"218\" x2=\"255\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"285\" y1=\"218\" x2=\"277\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"307\" y1=\"218\" x2=\"299\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><rect x=\"140\" y=\"140\" width=\"80\" height=\"62\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >物体</text><text x=\"60\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >T₀</text><circle cx=\"60\" cy=\"62\" r=\"4\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"140\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >V₀</text><circle cx=\"140\" cy=\"62\" r=\"4\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"220\" y=\"45\" font-size=\"15\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >T</text><circle cx=\"220\" cy=\"62\" r=\"4\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/></svg>"
   },
   {
-   "analysis": "（1）两摆锤从最低点摆到水平位置（挡板处），机械能守恒：(1/2)mv₀²=(1/2)mv₁²+mgR，得 v₁²=v₀²−2gR=16−8=8，v₁=2√2 m/s（竖直向上）。两摆锤与外壳碰后共速：竖直方向动量守恒 2mv₁=MV，得 V=2×1×2√2/4=√2 m/s。机器人动能 E_k=(1/2)MV²=4 J。（2）整体竖直上抛，0−V²=−2gh，h=V²/(2g)=2/20=0.1 m。（3）初始机械能 E₁=2×(1/2)mv₀²=16 J（地面为零势能点，摆锤在最低点）。摆锤与挡板碰撞损失：碰前两摆锤动能 2×(1/2)mv₁²=8 J，碰后整体动能 4 J，损失 4 J。外壳落地静止损失：外壳质量 M−2m=2 kg，以 V=√2 m/s 着地静止，损失 (1/2)(M−2m)V²=2 J。总机械能损失 ΔE=4+2=6 J。",
+   "analysis": "（1）两摆锤从最低点摆到水平位置（挡板处），机械能守恒：($\\frac{1}{2}$)mv₀²=($\\frac{1}{2}$)mv₁²+mgR，得 v₁²=v₀²−2gR=16−8=8，v₁=2√2 m/s（竖直向上）。两摆锤与外壳碰后共速：竖直方向动量守恒 2mv₁=MV，得 V=2×1×2$\\frac{\\sqrt{2}}{4}$=√2 m/s。机器人动能 E_k=($\\frac{1}{2}$)MV²=4 J。（2）整体竖直上抛，0−V²=−2gh，h=V²/(2g)=$\\frac{2}{20}$=0.1 m。（3）初始机械能 E₁=2×($\\frac{1}{2}$)mv₀²=16 J（地面为零势能点，摆锤在最低点）。摆锤与挡板碰撞损失：碰前两摆锤动能 2×($\\frac{1}{2}$)mv₁²=8 J，碰后整体动能 4 J，损失 4 J。外壳落地静止损失：外壳质量 M−2m=2 kg，以 V=√2 m/s 着地静止，损失 ($\\frac{1}{2}$)(M−2m)V²=2 J。总机械能损失 ΔE=4+2=6 J。",
    "answer": "（1）4 J；（2）0.1 m；（3）6 J。",
    "id": "2026-guangdong-physics-q14",
    "no": 14,
@@ -432,7 +432,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><circle cx=\"180.0\" cy=\"125.0\" r=\"88.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><circle cx=\"180.0\" cy=\"125.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"166.0\" y=\"117.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >O</text><line x1=\"92.0\" y1=\"125.0\" x2=\"268.0\" y2=\"125.0\" stroke=\"#000\" stroke-width=\"1.6\"/><line x1=\"180.0\" y1=\"125.0\" x2=\"125.0\" y2=\"190.0\" stroke=\"#000\" stroke-width=\"1.8\"/><circle cx=\"118.0\" cy=\"200.0\" r=\"14.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"118.0\" y=\"205.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >m</text><line x1=\"180.0\" y1=\"125.0\" x2=\"235.0\" y2=\"190.0\" stroke=\"#000\" stroke-width=\"1.8\"/><circle cx=\"242.0\" cy=\"200.0\" r=\"14.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"242.0\" y=\"205.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >m</text><rect x=\"88.0\" y=\"108.0\" width=\"16.0\" height=\"34.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><rect x=\"256.0\" y=\"108.0\" width=\"16.0\" height=\"34.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180.0\" y=\"248.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >摆锤绳长R 挡板在水平线上</text></svg>"
   },
   {
-   "analysis": "两绳等长且夹角 90°、球与横杆距离 d，两悬点对称分布于横杆上，小球被约束在以横杆中点为圆心、半径 d 的竖直圆弧上运动（圆弧平面与电场平行），N 板处对应圆心角 θ=30°（sinθ=(d/2)/d=1/2）。（1）缓慢移动每个时刻平衡，接触 N 瞬间沿切向：qE=mg tanθ，E=U/d，tan30°=1/√3，得 U=mgd/(√3 q)=√3 mgd/(3q)。（2）第一次碰撞 N 前瞬间，按教师版解析取电场做功 qU=(1/2)mv²，得 v²=2qU/m=2√3 gd/3。法向由牛顿第二定律：2Tcos45°=mg cosθ+qE sinθ+mv²/d=2mg/√3+2√3 mg/3=4√3 mg/3，得 T=2√6 mg/3。（3）球碰 M 后带 +q、从 M 板（圆心角 −30°，以偏向 N 为正角）静止出发，电场力大小 kqU/d=kmg/√3 指向 N。球沿圆弧运动，在圆心角 φ 处：E_k(φ)=mgd(cosφ−cos30°)+(kmgd/√3)(sinφ+sin30°)；法向由牛顿第二定律，绳不松弛（张力 T≥0）要求 2Tcos45°=mg cosφ+(kmg/√3)sinφ+mv²/d≥0，该式在 φ∈[−30°,30°] 单调递增，最小值在出发点 φ=−30° 处：2Tcos45°=mg(3−k)/(2√3)≥0，得 k≤3，结合 k>0，故 k 的取值范围为 0<k<3。最大动能位置由 dE_k/dφ=0 确定：tanφ=k/√3，φ*=arctan(k/√3)；当 0<k≤1 时 φ*≤30°（在弧上），E_kmax=[(√3/6)k+√(1+k²/3)−√3/2]mgd；当 1<k<3 时 φ* 超出圆弧范围，最大动能在 N 板碰撞前瞬间（φ=30°），E_kmax=(√3/3)kmgd。",
+   "analysis": "两绳等长且夹角 90°、球与横杆距离 d，两悬点对称分布于横杆上，小球被约束在以横杆中点为圆心、半径 d 的竖直圆弧上运动（圆弧平面与电场平行），N 板处对应圆心角 θ=30°（sinθ=(d/2)/d=$\\frac{1}{2}$）。（1）缓慢移动每个时刻平衡，接触 N 瞬间沿切向：qE=mg tanθ，E=U/d，tan30°=1/√3，得 U=mgd/(√3 q)=√3 mgd/(3q)。（2）第一次碰撞 N 前瞬间，按教师版解析取电场做功 qU=($\\frac{1}{2}$)mv²，得 v²=2qU/m=2√3 gd/3。法向由牛顿第二定律：2Tcos45°=mg cosθ+qE sinθ+mv²/d=2mg/√3+2√3 mg/3=4√3 mg/3，得 T=2√6 mg/3。（3）球碰 M 后带 +q、从 M 板（圆心角 −30°，以偏向 N 为正角）静止出发，电场力大小 kqU/d=kmg/√3 指向 N。球沿圆弧运动，在圆心角 φ 处：E_k(φ)=mgd(cosφ−cos30°)+(kmgd/√3)(sinφ+sin30°)；法向由牛顿第二定律，绳不松弛（张力 T≥0）要求 2Tcos45°=mg cosφ+(kmg/√3)sinφ+mv²/d≥0，该式在 φ∈[−30°,30°] 单调递增，最小值在出发点 φ=−30° 处：2Tcos45°=mg$\\frac{3−k}{2\\sqrt{3}}$≥0，得 k≤3，结合 k>0，故 k 的取值范围为 0<k<3。最大动能位置由 dE_k/dφ=0 确定：tanφ=k/√3，φ*=arctan(k/√3)；当 0<k≤1 时 φ*≤30°（在弧上），E_{kmax}=[($\\frac{\\sqrt{3}}{6}$)k+√(1+k²/3)−$\\frac{\\sqrt{3}}{2}$]mgd；当 1<k<3 时 φ* 超出圆弧范围，最大动能在 N 板碰撞前瞬间（φ=30°），E_{kmax}=($\\frac{\\sqrt{3}}{3}$)kmgd。",
    "answer": "（1）U=√3 mgd/(3q)；（2）T=2√6 mg/3；（3）0<k<3；当 0<k≤1 时，E_k=[(√3/6)k+√(1+k²/3)−√3/2]mgd；当 1<k<3 时，E_k=(√3/3)kmgd。",
    "id": "2026-guangdong-physics-q15",
    "no": 15,

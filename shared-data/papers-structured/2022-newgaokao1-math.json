@@ -536,7 +536,7 @@
    ]
   },
   {
-   "analysis": "（1）右边 $=\\tan B$，左边 $=\\tan\\left(\\dfrac{\\pi}{4}-\\dfrac{A}{2}\\right)$，得 $A+2B=\\dfrac{\\pi}{2}$；$C=\\dfrac{2\\pi}{3}$ 时 $A+B=\\dfrac{\\pi}{3}$，解得 $B=\\dfrac{\\pi}{6}$。（2）由（1）$\\sin B=-\\cos C$，$\\dfrac{a^2+b^2}{c^2}=\\dfrac{\\sin^2A+\\sin^2B}{\\sin^2C}=\\dfrac{\\cos^22C+\\cos^2C}{\\sin^2C}$，令 $t=\\sin^2C$ 化简求导（或均值）得最小值 $4\\sqrt{2}-5$。",
+   "analysis": "（1）右边 $=\\tan B$，左边 $=\\tan\\left(\\dfrac{\\pi}{4}-\\dfrac{A}{2}\\right)$，得 $A+2B=\\dfrac{\\pi}{2}$；$C=\\dfrac{2\\pi}{3}$ 时 $A+B=\\dfrac{\\pi}{3}$，解得 $B=\\dfrac{\\pi}{6}$。（2）由（1）$\\sin B=-\\cos C$，$\\dfrac{a^2+b^2}{c^2}=\\dfrac{\\sin^2A+\\sin^2B}{\\sin^2C}=\\dfrac{\\cos^{22}C+\\cos^2C}{\\sin^2C}$，令 $t=\\sin^2C$ 化简求导（或均值）得最小值 $4\\sqrt{2}-5$。",
    "answer": "（1）$B=\\dfrac{\\pi}{6}$；（2）$4\\sqrt{2}-5$",
    "id": "2022-I-MATH-18",
    "no": 18,
