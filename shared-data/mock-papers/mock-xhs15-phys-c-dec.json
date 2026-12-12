@@ -1,0 +1,476 @@
+{
+ "answerNote": "试卷6页、答案4页齐全，共15题，逐题独立复算与原答案全部一致，无跳过。原答案选择题1～10：B D B B A D A ACD AD BD。注：第8题题干滑动变阻器下标与图示R₅不一致，转录以图示为准。分值：单选每题4分、多选每题6分，11题6分、12题9分、13题10分、14题12分、15题17分，总分100分。",
+ "paper": {
+  "id": "mock-xhs15-phys-c-dec",
+  "subject": "物理",
+  "year": 2026,
+  "province": "全国（过程性作业评价）",
+  "duration": 75,
+  "totalScore": 100
+ },
+ "questions": [
+  {
+   "id": "mock-xhs15-phys-c-dec-1",
+   "no": 1,
+   "type": "single_choice",
+   "stem": "如图所示，毛毛虫沿弯曲的树枝缓慢向上爬（树枝保持不动，树枝由左下向右上弯曲、倾角逐渐减小），在爬动过程中，树枝对毛毛虫的作用力",
+   "options": [
+    "A. 不断减小",
+    "B. 保持不变",
+    "C. 不断增大",
+    "D. 先减小后增大"
+   ],
+   "answer": "B",
+   "analysis": "毛毛虫缓慢爬行始终处于平衡状态，树枝对它的作用力（支持力与摩擦力的合力）与重力等大反向，大小保持不变，B对。原答案B，复算一致。",
+   "tags": [
+    "共点力平衡",
+    "合力与重力",
+    "缓慢运动",
+    "联合：支持力与摩擦力合成"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（过程性作业评价）",
+   "paperId": "mock-xhs15-phys-c-dec",
+   "source": "小红书第15批物理卷（2026年12月高三年级过程性作业评价物理C卷）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><path d=\"M70 170 Q150 120 215 55 Q260 25 320 25\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"285\" y=\"18\" font-size=\"13\">树枝</text><ellipse cx=\"128\" cy=\"132\" rx=\"16\" ry=\"7\" fill=\"none\" stroke=\"black\" transform=\"rotate(-38 128 132)\"/><text x=\"140\" y=\"155\" font-size=\"13\">毛毛虫</text><text x=\"10\" y=\"192\" font-size=\"12\">弯曲树枝，毛毛虫在左下方缓慢上爬</text></svg>",
+   "checkpointTags": [
+    "共点力与平衡状态、平衡条件",
+    "合力与分力、等效替代"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><path d=\"M70 170 Q150 120 215 55 Q260 25 320 25\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"285\" y=\"18\" font-size=\"13\">树枝</text><ellipse cx=\"128\" cy=\"132\" rx=\"16\" ry=\"7\" fill=\"none\" stroke=\"black\" transform=\"rotate(-38 128 132)\"/><text x=\"140\" y=\"155\" font-size=\"13\">毛毛虫</text><text x=\"10\" y=\"192\" font-size=\"12\">弯曲树枝，毛毛虫在左下方缓慢上爬</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-c-dec-2",
+   "no": 2,
+   "type": "single_choice",
+   "stem": "如图所示，不带电的金属棒放在带正电的点电荷附近，A、B是金属棒内两点，与点电荷在同一直线上，A点到点电荷的距离是B点到点电荷距离的二分之一，则金属棒中的感应电荷在A、B两点产生的电场强度大小之比为",
+   "options": [
+    "A. 1∶1",
+    "B. 2∶1",
+    "C. 3∶1",
+    "D. 4∶1"
+   ],
+   "answer": "D",
+   "analysis": "静电平衡时金属棒内合场强为零，感应电荷在A、B处产生的场强与点电荷在该处产生的场强等大反向。点电荷场强E=kq/r²，rA=rB/2，故EA∶EB=4∶1，D对。原答案D，复算一致。",
+   "tags": [
+    "静电平衡",
+    "感应电荷场强",
+    "点电荷场强",
+    "联合：合场强为零"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（过程性作业评价）",
+   "paperId": "mock-xhs15-phys-c-dec",
+   "source": "小红书第15批物理卷（2026年12月高三年级过程性作业评价物理C卷）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><circle cx=\"60\" cy=\"95\" r=\"14\" fill=\"none\" stroke=\"black\"/><text x=\"55\" y=\"100\" font-size=\"14\">+</text><rect x=\"150\" y=\"78\" width=\"150\" height=\"34\" rx=\"17\" fill=\"none\" stroke=\"black\"/><circle cx=\"185\" cy=\"95\" r=\"3\" fill=\"black\"/><text x=\"178\" y=\"130\" font-size=\"13\">A</text><circle cx=\"270\" cy=\"95\" r=\"3\" fill=\"black\"/><text x=\"263\" y=\"130\" font-size=\"13\">B</text><line x1=\"74\" y1=\"95\" x2=\"300\" y2=\"95\" stroke=\"black\" stroke-dasharray=\"4\"/><text x=\"10\" y=\"192\" font-size=\"12\">正点电荷在左，金属棒在右，A距电荷为B距离的一半</text></svg>",
+   "checkpointTags": [
+    "静电平衡状态与导体的电荷分布",
+    "点电荷的场强公式 E=kQ/r²",
+    "静电感应现象"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><circle cx=\"60\" cy=\"95\" r=\"14\" fill=\"none\" stroke=\"black\"/><text x=\"55\" y=\"100\" font-size=\"14\">+</text><rect x=\"150\" y=\"78\" width=\"150\" height=\"34\" rx=\"17\" fill=\"none\" stroke=\"black\"/><circle cx=\"185\" cy=\"95\" r=\"3\" fill=\"black\"/><text x=\"178\" y=\"130\" font-size=\"13\">A</text><circle cx=\"270\" cy=\"95\" r=\"3\" fill=\"black\"/><text x=\"263\" y=\"130\" font-size=\"13\">B</text><line x1=\"74\" y1=\"95\" x2=\"300\" y2=\"95\" stroke=\"black\" stroke-dasharray=\"4\"/><text x=\"10\" y=\"192\" font-size=\"12\">正点电荷在左，金属棒在右，A距电荷为B距离的一半</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-c-dec-3",
+   "no": 3,
+   "type": "single_choice",
+   "stem": "一质量为m的物块静止在光滑的水平面上，t=0时开始给物块施加一个方向恒定的水平力F，力的大小随时间变化的规律为F=kt（k为常量），则0～t₀时间内，拉力对物块做的功为",
+   "options": [
+    "A. k²t₀⁴/(4m)",
+    "B. k²t₀⁴/(8m)",
+    "C. k²t₀³/(8m)",
+    "D. k²t₀³/(4m)"
+   ],
+   "answer": "B",
+   "analysis": "由动量定理，F-t图像面积½kt₀·t₀=mv，得v=kt₀²/(2m)；由动能定理W=½mv²=k²t₀⁴/(8m)，B对。原答案B，复算一致。",
+   "tags": [
+    "变力做功",
+    "动量定理",
+    "F-t图像面积",
+    "联合：动能定理"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（过程性作业评价）",
+   "paperId": "mock-xhs15-phys-c-dec",
+   "source": "小红书第15批物理卷（2026年12月高三年级过程性作业评价物理C卷）",
+   "checkpointTags": [
+    "变力的冲量与 F-t 图像",
+    "动量定理的内容与应用流程",
+    "变力做功的求法（图像法、平均力法、动能定理法）"
+   ]
+  },
+  {
+   "id": "mock-xhs15-phys-c-dec-4",
+   "no": 4,
+   "type": "single_choice",
+   "stem": "如图所示，两极板不平行的电容器与电源相连（左端极板间距小、右端间距大），板间两条虚线为等势线，一带电粒子从A点出发，仅在电场力作用下在电场中的运动轨迹如图中曲线所示。B、C分别是运动轨迹与两等势线的交点（A、B在同一条等势线上，C在另一条等势线上且位于极板间距较大处）。粒子在A、B、C三点的速度大小分别为vA、vB、vC，加速度大小分别为aA、aB、aC，则下列关系式正确的是",
+   "options": [
+    "A. vA＜vB＜vC",
+    "B. vA=vB＜vC",
+    "C. aA＜aB＜aC",
+    "D. aA=aB＜aC"
+   ],
+   "answer": "B",
+   "analysis": "A、B在同一等势线上电势相等，电势能相等、动能相等，vA=vB；由轨迹弯曲方向知粒子带正电，从B到C电场力做正功，vC更大，B对。极板间距越小处场强越大，A点场强最大、C点最小，aA最大、aC最小，C、D错。原答案B，复算一致。",
+   "tags": [
+    "等势线",
+    "电势能与动能",
+    "场强大小比较",
+    "联合：轨迹判断电性"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（过程性作业评价）",
+   "paperId": "mock-xhs15-phys-c-dec",
+   "source": "小红书第15批物理卷（2026年12月高三年级过程性作业评价物理C卷）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"90\" y1=\"70\" x2=\"300\" y2=\"35\" stroke=\"black\"/><line x1=\"90\" y1=\"125\" x2=\"300\" y2=\"160\" stroke=\"black\"/><line x1=\"120\" y1=\"82\" x2=\"280\" y2=\"62\" stroke=\"black\" stroke-dasharray=\"5\"/><line x1=\"120\" y1=\"112\" x2=\"280\" y2=\"132\" stroke=\"black\" stroke-dasharray=\"5\"/><path d=\"M130 98 Q190 60 235 88 Q265 108 275 135\" fill=\"none\" stroke=\"black\"/><text x=\"125\" y=\"92\" font-size=\"13\">A</text><text x=\"205\" y=\"72\" font-size=\"13\">B</text><text x=\"278\" y=\"128\" font-size=\"13\">C</text><text x=\"10\" y=\"192\" font-size=\"12\">不平行极板电容器，两条虚线等势线，轨迹过A、B、C</text></svg>",
+   "checkpointTags": [
+    "等势面的疏密与场强大小",
+    "轨迹、电场线、等势面综合判断题",
+    "非匀强电场中用 U/d 定性比较场强大小"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"90\" y1=\"70\" x2=\"300\" y2=\"35\" stroke=\"black\"/><line x1=\"90\" y1=\"125\" x2=\"300\" y2=\"160\" stroke=\"black\"/><line x1=\"120\" y1=\"82\" x2=\"280\" y2=\"62\" stroke=\"black\" stroke-dasharray=\"5\"/><line x1=\"120\" y1=\"112\" x2=\"280\" y2=\"132\" stroke=\"black\" stroke-dasharray=\"5\"/><path d=\"M130 98 Q190 60 235 88 Q265 108 275 135\" fill=\"none\" stroke=\"black\"/><text x=\"125\" y=\"92\" font-size=\"13\">A</text><text x=\"205\" y=\"72\" font-size=\"13\">B</text><text x=\"278\" y=\"128\" font-size=\"13\">C</text><text x=\"10\" y=\"192\" font-size=\"12\">不平行极板电容器，两条虚线等势线，轨迹过A、B、C</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-c-dec-5",
+   "no": 5,
+   "type": "single_choice",
+   "stem": "如图所示，一个质点做匀加速直线运动，A、B、C、D是质点运动过程中依次经过的四个点。已知质点从A点到B点运动时间为t，位移大小为x₁，从C点到D点运动时间也为t，位移大小为x₂，则质点从B点到C点运动过程的平均速度大小为",
+   "options": [
+    "A. (x₁+x₂)/(2t)",
+    "B. (x₁+x₂)/(4t)",
+    "C. 2(x₁+x₂)/(3t)",
+    "D. 3(x₁+x₂)/(4t)"
+   ],
+   "answer": "A",
+   "analysis": "AB中间时刻速度v₁=x₁/t，B点速度vB=v₁+½at；CD中间时刻速度v₂=x₂/t，C点速度vC=v₂−½at。BC平均速度=(vB+vC)/2=(x₁+x₂)/(2t)，A对。原答案A，复算一致。",
+   "tags": [
+    "匀加速直线运动",
+    "中间时刻速度",
+    "平均速度",
+    "联合：推论应用"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（过程性作业评价）",
+   "paperId": "mock-xhs15-phys-c-dec",
+   "source": "小红书第15批物理卷（2026年12月高三年级过程性作业评价物理C卷）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"40\" y1=\"100\" x2=\"320\" y2=\"100\" stroke=\"black\"/><circle cx=\"70\" cy=\"100\" r=\"4\" fill=\"black\"/><text x=\"63\" y=\"125\" font-size=\"14\">A</text><circle cx=\"120\" cy=\"100\" r=\"4\" fill=\"black\"/><text x=\"113\" y=\"125\" font-size=\"14\">B</text><circle cx=\"220\" cy=\"100\" r=\"4\" fill=\"black\"/><text x=\"213\" y=\"125\" font-size=\"14\">C</text><circle cx=\"275\" cy=\"100\" r=\"4\" fill=\"black\"/><text x=\"268\" y=\"125\" font-size=\"14\">D</text><text x=\"10\" y=\"192\" font-size=\"12\">质点依次经过A、B、C、D四点</text></svg>",
+   "checkpointTags": [
+    "平均速度公式与中间时刻速度",
+    "匀变速直线运动的定义与特点"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"40\" y1=\"100\" x2=\"320\" y2=\"100\" stroke=\"black\"/><circle cx=\"70\" cy=\"100\" r=\"4\" fill=\"black\"/><text x=\"63\" y=\"125\" font-size=\"14\">A</text><circle cx=\"120\" cy=\"100\" r=\"4\" fill=\"black\"/><text x=\"113\" y=\"125\" font-size=\"14\">B</text><circle cx=\"220\" cy=\"100\" r=\"4\" fill=\"black\"/><text x=\"213\" y=\"125\" font-size=\"14\">C</text><circle cx=\"275\" cy=\"100\" r=\"4\" fill=\"black\"/><text x=\"268\" y=\"125\" font-size=\"14\">D</text><text x=\"10\" y=\"192\" font-size=\"12\">质点依次经过A、B、C、D四点</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-c-dec-6",
+   "no": 6,
+   "type": "single_choice",
+   "stem": "已知火星自转的角速度大小为ω，火星赤道表面的重力加速度大小为g火，火星的半径为R，则火星静止轨道卫星的轨道半径为",
+   "options": [
+    "A. ∛(g火R²/ω²)",
+    "B. R+∛(g火R²/ω²)",
+    "C. R+√(g火R/ω²)",
+    "D. ∛(R³+g火R²/ω²)"
+   ],
+   "answer": "D",
+   "analysis": "赤道表面物体满足GMm/R²−mg火=mRω²；静止卫星满足GMm′/r²=m′rω²。联立消去GM得r³=R³+g火R²/ω²，D对。原答案D，复算一致。",
+   "tags": [
+    "静止轨道卫星",
+    "万有引力与重力",
+    "自转影响",
+    "联合：黄金代换修正"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（过程性作业评价）",
+   "paperId": "mock-xhs15-phys-c-dec",
+   "source": "小红书第15批物理卷（2026年12月高三年级过程性作业评价物理C卷）",
+   "checkpointTags": [
+    "万有引力与重力的区别（考虑自转）*",
+    "地球同步卫星（五定性）",
+    "黄金代换 GM=gR²"
+   ]
+  },
+  {
+   "id": "mock-xhs15-phys-c-dec-7",
+   "no": 7,
+   "type": "single_choice",
+   "stem": "如图所示，离地面足够高的P点与竖直墙面间的距离为1.6 m，在P点沿垂直墙面的方向以大小为v₀=4 m/s的初速度抛出一个小球，小球与竖直墙面碰撞前瞬间的速度大小为v。保持小球在P点抛出的初速度方向不变，大小变为v₁，小球与竖直墙面碰撞前瞬间的速度大小为v′。不计小球的大小和空气阻力，重力加速度大小为10 m/s²，则下列说法正确的是",
+   "options": [
+    "A. 若v₁＞v₀，一定有v′＞v",
+    "B. 若v₁＞v₀，有可能v′=v",
+    "C. 若v₁＜v₀，有可能v′=v",
+    "D. 若v₁＜v₀，有可能v′＜v"
+   ],
+   "answer": "A",
+   "analysis": "水平初速度为vx时，到墙时间t=1.6/vx，碰前速度u=√(vx²+(gt)²)=√(vx²+256/vx²)（单位m/s）。vx=4 m/s时vx²=256/vx²，u取最小值v；vx增大或减小u均大于v。故只有A正确。原答案A，复算一致。",
+   "tags": [
+    "平抛运动",
+    "速度最小值",
+    "均值不等式",
+    "联合：水平与竖直分运动"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（过程性作业评价）",
+   "paperId": "mock-xhs15-phys-c-dec",
+   "source": "小红书第15批物理卷（2026年12月高三年级过程性作业评价物理C卷）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><circle cx=\"70\" cy=\"80\" r=\"8\" fill=\"none\" stroke=\"black\"/><text x=\"58\" y=\"105\" font-size=\"13\">P</text><line x1=\"82\" y1=\"80\" x2=\"150\" y2=\"80\" stroke=\"black\"/><text x=\"105\" y=\"70\" font-size=\"13\">v₀</text><line x1=\"270\" y1=\"30\" x2=\"270\" y2=\"170\" stroke=\"black\" stroke-width=\"3\"/><text x=\"150\" y=\"105\" font-size=\"13\">1.6 m</text><text x=\"10\" y=\"192\" font-size=\"12\">P点距竖直墙面1.6m，水平抛出小球</text></svg>",
+   "checkpointTags": [
+    "平抛的速度规律与速度偏角、位移偏角",
+    "平抛运动的特点与分解方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><circle cx=\"70\" cy=\"80\" r=\"8\" fill=\"none\" stroke=\"black\"/><text x=\"58\" y=\"105\" font-size=\"13\">P</text><line x1=\"82\" y1=\"80\" x2=\"150\" y2=\"80\" stroke=\"black\"/><text x=\"105\" y=\"70\" font-size=\"13\">v₀</text><line x1=\"270\" y1=\"30\" x2=\"270\" y2=\"170\" stroke=\"black\" stroke-width=\"3\"/><text x=\"150\" y=\"105\" font-size=\"13\">1.6 m</text><text x=\"10\" y=\"192\" font-size=\"12\">P点距竖直墙面1.6m，水平抛出小球</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-c-dec-8",
+   "no": 8,
+   "type": "multiple_choice",
+   "stem": "如图所示的电路中，电源电动势为E、内阻为r，电压表V和电流表A均为理想电表。R₁、R₂、R₃、R₄均为定值电阻，R₅为滑动变阻器（原卷题干滑动变阻器下标与图示不一致，以图示R₅为准），C为电容器。电路结构：电源、开关、电流表与R₁串联在干路；R₂与电容器C串联支路、电压表、R₃支路、R₄与R₅串联支路四者并联。设电流表的示数为I，示数变化量为ΔI，电压表的示数为U，示数变化量为ΔU，闭合开关，电路稳定后，将滑动变阻器的滑片从图示位置缓慢滑向b端（R₅接入电阻减小）的过程中，下列说法正确的是",
+   "options": [
+    "A. I变大",
+    "B. U变大",
+    "C. |ΔU/ΔI|不变",
+    "D. 电容器放电"
+   ],
+   "answer": "ACD",
+   "analysis": "滑片向b端移动，R₅接入电阻减小，总电阻减小，总电流I变大，A对；内电压与R₁两端电压增大，并联部分电压U减小，B错，电容器电压减小而放电，D对；由E=I(R₁+r)+U得|ΔU/ΔI|=R₁+r不变，C对。原答案ACD，复算一致。",
+   "tags": [
+    "电路动态分析",
+    "含容电路",
+    "电压变化量比值",
+    "联合：串反并同"
+   ],
+   "score": 6,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（过程性作业评价）",
+   "paperId": "mock-xhs15-phys-c-dec",
+   "source": "小红书第15批物理卷（2026年12月高三年级过程性作业评价物理C卷）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><rect x=\"60\" y=\"50\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"black\"/><text x=\"75\" y=\"42\" font-size=\"12\">E，r，S，A，R₁（干路）</text><text x=\"80\" y=\"90\" font-size=\"12\">R₂+C</text><circle cx=\"160\" cy=\"85\" r=\"13\" fill=\"white\" stroke=\"black\"/><text x=\"154\" y=\"90\" font-size=\"12\">V</text><text x=\"195\" y=\"90\" font-size=\"12\">R₃</text><text x=\"235\" y=\"90\" font-size=\"12\">R₄+R₅</text><text x=\"10\" y=\"192\" font-size=\"12\">干路R1与电流表，并联支路含R2与C、电压表、R3、R4与R5</text></svg>",
+   "checkpointTags": [
+    "程序法标准推理链",
+    "含容电路中的充放电方向判断",
+    "电表示数变化量分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><rect x=\"60\" y=\"50\" width=\"230\" height=\"100\" fill=\"none\" stroke=\"black\"/><text x=\"75\" y=\"42\" font-size=\"12\">E，r，S，A，R₁（干路）</text><text x=\"80\" y=\"90\" font-size=\"12\">R₂+C</text><circle cx=\"160\" cy=\"85\" r=\"13\" fill=\"white\" stroke=\"black\"/><text x=\"154\" y=\"90\" font-size=\"12\">V</text><text x=\"195\" y=\"90\" font-size=\"12\">R₃</text><text x=\"235\" y=\"90\" font-size=\"12\">R₄+R₅</text><text x=\"10\" y=\"192\" font-size=\"12\">干路R1与电流表，并联支路含R2与C、电压表、R3、R4与R5</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-c-dec-9",
+   "no": 9,
+   "type": "multiple_choice",
+   "stem": "如图所示，四分之一圆弧体静止在水平面上，圆弧面光滑，最低点切线水平，圆弧半径为R。将一质量为m的小球在圆弧面最高点由静止释放，小球在圆弧面上运动过程中，圆弧体相对水平面始终保持静止。不计小球大小，重力加速度为g，则小球从圆弧面上最高点运动到最低点的过程中，下列说法正确的是",
+   "options": [
+    "A. 小球重力的瞬时功率先变大后变小",
+    "B. 小球重力的瞬时功率最大值为mg√(2gR)",
+    "C. 水平面对圆弧体的摩擦力越来越大",
+    "D. 水平面对圆弧体的摩擦力最大值为3mg/2"
+   ],
+   "answer": "AD",
+   "analysis": "小球速度竖直分量先增大后减小，重力瞬时功率P=mgvy先变大后变小，A对；vy始终小于最低点速度√(2gR)，B错。设小球与圆心连线和水平方向夹角为θ，由机械能守恒v=√(2gRsinθ)，支持力FN=3mgsinθ，水平面对圆弧体的摩擦力f=FNcosθ=(3mg/2)sin2θ，先增大后减小，最大值3mg/2，C错、D对。原答案AD，复算一致。",
+   "tags": [
+    "重力瞬时功率",
+    "圆弧面压力",
+    "摩擦力最大值",
+    "联合：机械能守恒与牛顿第二定律"
+   ],
+   "score": 6,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（过程性作业评价）",
+   "paperId": "mock-xhs15-phys-c-dec",
+   "source": "小红书第15批物理卷（2026年12月高三年级过程性作业评价物理C卷）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><path d=\"M255 45 A110 110 0 0 1 145 155\" fill=\"none\" stroke=\"black\"/><line x1=\"255\" y1=\"45\" x2=\"255\" y2=\"155\" stroke=\"black\"/><line x1=\"60\" y1=\"155\" x2=\"300\" y2=\"155\" stroke=\"black\"/><circle cx=\"255\" cy=\"45\" r=\"8\" fill=\"none\" stroke=\"black\"/><text x=\"268\" y=\"42\" font-size=\"13\">m</text><text x=\"130\" y=\"50\" font-size=\"13\">O</text><line x1=\"145\" y1=\"45\" x2=\"255\" y2=\"45\" stroke=\"black\" stroke-dasharray=\"4\"/><text x=\"135\" y=\"105\" font-size=\"13\">R</text><text x=\"10\" y=\"192\" font-size=\"12\">四分之一圆弧体，圆心O，半径R，小球m在最高点</text></svg>",
+   "checkpointTags": [
+    "瞬时功率 P=Fvcosα",
+    "向心力的来源分析（受力分析找指向圆心合力）",
+    "单个物体的机械能守恒计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><path d=\"M255 45 A110 110 0 0 1 145 155\" fill=\"none\" stroke=\"black\"/><line x1=\"255\" y1=\"45\" x2=\"255\" y2=\"155\" stroke=\"black\"/><line x1=\"60\" y1=\"155\" x2=\"300\" y2=\"155\" stroke=\"black\"/><circle cx=\"255\" cy=\"45\" r=\"8\" fill=\"none\" stroke=\"black\"/><text x=\"268\" y=\"42\" font-size=\"13\">m</text><text x=\"130\" y=\"50\" font-size=\"13\">O</text><line x1=\"145\" y1=\"45\" x2=\"255\" y2=\"45\" stroke=\"black\" stroke-dasharray=\"4\"/><text x=\"135\" y=\"105\" font-size=\"13\">R</text><text x=\"10\" y=\"192\" font-size=\"12\">四分之一圆弧体，圆心O，半径R，小球m在最高点</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-c-dec-10",
+   "no": 10,
+   "type": "multiple_choice",
+   "stem": "如图，A、B两个完全相同的正方体木块并放在光滑的水平面上，图甲中A、B粘在一起不分开；图乙中A、B靠在一起不粘连。现用相同的子弹分别以v₁、v₂的水平速度从左向右射入木块，结果子弹均刚好不射穿木块B，图甲中子弹的最终速度为v₁′，系统损失的机械能为ΔE₁，子弹从射入木块到与木块共速所用时间为t₁；图乙中子弹的最终速度为v₂′，系统损失的机械能为ΔE₂，子弹从射入木块到与木块共速所用时间为t₂。假定子弹在木块中运动时受到的阻力大小恒定，不计空气阻力和子弹重力势能的变化。下列关系式正确的是",
+   "options": [
+    "A. v₁＞v₂",
+    "B. v₁′＜v₂′",
+    "C. ΔE₁＞ΔE₂",
+    "D. t₁＞t₂"
+   ],
+   "answer": "BD",
+   "analysis": "两次子弹相对木块位移均为两木块厚度2d，阻力f相同，ΔE=2fd相同，C错。子弹加速度大小均为f/m；甲中木块加速度恒为f/(2M)，乙中子弹穿过A后B的加速度变为f/M。由v-t图像面积（相对位移）相等可判断v₁＜v₂、v₁′＜v₂′、t₁＞t₂，A错、B和D对。原答案BD，复算一致。",
+   "tags": [
+    "子弹打木块",
+    "相对位移与能量损失",
+    "v-t图像",
+    "联合：粘连与不粘连对比"
+   ],
+   "score": 6,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（过程性作业评价）",
+   "paperId": "mock-xhs15-phys-c-dec",
+   "source": "小红书第15批物理卷（2026年12月高三年级过程性作业评价物理C卷）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><rect x=\"70\" y=\"95\" width=\"38\" height=\"38\" fill=\"none\" stroke=\"black\"/><text x=\"83\" y=\"119\" font-size=\"14\">A</text><rect x=\"108\" y=\"95\" width=\"38\" height=\"38\" fill=\"none\" stroke=\"black\"/><text x=\"121\" y=\"119\" font-size=\"14\">B</text><text x=\"85\" y=\"160\" font-size=\"13\">甲 v₁</text><rect x=\"215\" y=\"95\" width=\"38\" height=\"38\" fill=\"none\" stroke=\"black\"/><text x=\"228\" y=\"119\" font-size=\"14\">A</text><rect x=\"253\" y=\"95\" width=\"38\" height=\"38\" fill=\"none\" stroke=\"black\"/><text x=\"266\" y=\"119\" font-size=\"14\">B</text><text x=\"230\" y=\"160\" font-size=\"13\">乙 v₂</text><line x1=\"35\" y1=\"133\" x2=\"320\" y2=\"133\" stroke=\"black\"/><text x=\"10\" y=\"192\" font-size=\"12\">甲：A、B粘连；乙：A、B靠在一起不粘连，子弹从左射入</text></svg>",
+   "checkpointTags": [
+    "子弹打木块模型",
+    "摩擦生热与相对路程 Q=f·s相对",
+    "v–t 图像的斜率与面积"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><rect x=\"70\" y=\"95\" width=\"38\" height=\"38\" fill=\"none\" stroke=\"black\"/><text x=\"83\" y=\"119\" font-size=\"14\">A</text><rect x=\"108\" y=\"95\" width=\"38\" height=\"38\" fill=\"none\" stroke=\"black\"/><text x=\"121\" y=\"119\" font-size=\"14\">B</text><text x=\"85\" y=\"160\" font-size=\"13\">甲 v₁</text><rect x=\"215\" y=\"95\" width=\"38\" height=\"38\" fill=\"none\" stroke=\"black\"/><text x=\"228\" y=\"119\" font-size=\"14\">A</text><rect x=\"253\" y=\"95\" width=\"38\" height=\"38\" fill=\"none\" stroke=\"black\"/><text x=\"266\" y=\"119\" font-size=\"14\">B</text><text x=\"230\" y=\"160\" font-size=\"13\">乙 v₂</text><line x1=\"35\" y1=\"133\" x2=\"320\" y2=\"133\" stroke=\"black\"/><text x=\"10\" y=\"192\" font-size=\"12\">甲：A、B粘连；乙：A、B靠在一起不粘连，子弹从左射入</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-c-dec-11",
+   "no": 11,
+   "type": "experiment",
+   "stem": "（6分）某同学设计了如图甲所示的装置验证机械能守恒定律。两个相同的遮光条固定在铁杆上，与铁杆垂直且关于铁杆中轴线对称。测得两遮光条中心间的距离为L，两遮光条和铁杆的总质量为m，用铁夹夹住铁杆，保持铁杆竖直。已知当地的重力加速度为g。（1）用20分度的游标卡尺测量遮光条的宽度，示数如图乙所示（主尺读数5 mm，游标第11条刻线与主尺刻线对齐），则遮光条的宽度d=____mm；（2）松开铁夹，使铁杆自由下落，光电门记录到遮光条1、2通过光电门时的挡光时间分别为t₁、t₂，则从遮光条1通过光电门到遮光条2通过光电门的过程中，两遮光条和铁杆整体动能的增加量ΔEk=____，重力势能的减少量ΔEp=____；（均用题中所给物理量符号表示）（3）仅改变光电门的位置，其他条件不变，多次重复实验，记录每次实验过程中遮光条1、2通过光电门时的挡光时间t₁、t₂，根据测得的多组数据，作出1/t₂²−1/t₁²图像，如果图像的纵截距为____（用题中所给物理量符号表示），图像的斜率等于____，表明铁杆和遮光条下落过程中机械能守恒。",
+   "options": [],
+   "answer": "（1）5.55（2）½md²(1/t₂²−1/t₁²)；mgL（3）2gL/d²；1",
+   "analysis": "（1）d=5 mm+11×0.05 mm=5.55 mm。（2）两遮光条过光电门速度分别为d/t₁、d/t₂，ΔEk=½md²(1/t₂²−1/t₁²)，下落高度L，ΔEp=mgL。（3）机械能守恒时½md²(1/t₂²−1/t₁²)=mgL，即1/t₂²=1/t₁²+2gL/d²，纵截距2gL/d²、斜率1。原答案与复算一致。",
+   "tags": [
+    "验证机械能守恒",
+    "游标卡尺读数",
+    "光电门测速",
+    "联合：图像截距与斜率"
+   ],
+   "score": 6,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（过程性作业评价）",
+   "paperId": "mock-xhs15-phys-c-dec",
+   "source": "小红书第15批物理卷（2026年12月高三年级过程性作业评价物理C卷）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"120\" y1=\"25\" x2=\"120\" y2=\"160\" stroke=\"black\"/><line x1=\"85\" y1=\"55\" x2=\"155\" y2=\"55\" stroke=\"black\" stroke-width=\"4\"/><text x=\"160\" y=\"58\" font-size=\"12\">遮光条2</text><line x1=\"85\" y1=\"115\" x2=\"155\" y2=\"115\" stroke=\"black\" stroke-width=\"4\"/><text x=\"160\" y=\"118\" font-size=\"12\">遮光条1</text><rect x=\"95\" y=\"138\" width=\"50\" height=\"16\" fill=\"none\" stroke=\"black\"/><text x=\"150\" y=\"151\" font-size=\"12\">光电门</text><text x=\"240\" y=\"100\" font-size=\"13\">d=5.55 mm</text><text x=\"10\" y=\"192\" font-size=\"12\">甲：铁杆上两遮光条与光电门；乙：20分度游标卡尺读数5.55mm</text></svg>",
+   "checkpointTags": [
+    "游标卡尺的读数",
+    "实验原理与器材选择（纸带、重物）",
+    "速度测量与机械能的计算（不用公式 v=√2gh 的原因）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"120\" y1=\"25\" x2=\"120\" y2=\"160\" stroke=\"black\"/><line x1=\"85\" y1=\"55\" x2=\"155\" y2=\"55\" stroke=\"black\" stroke-width=\"4\"/><text x=\"160\" y=\"58\" font-size=\"12\">遮光条2</text><line x1=\"85\" y1=\"115\" x2=\"155\" y2=\"115\" stroke=\"black\" stroke-width=\"4\"/><text x=\"160\" y=\"118\" font-size=\"12\">遮光条1</text><rect x=\"95\" y=\"138\" width=\"50\" height=\"16\" fill=\"none\" stroke=\"black\"/><text x=\"150\" y=\"151\" font-size=\"12\">光电门</text><text x=\"240\" y=\"100\" font-size=\"13\">d=5.55 mm</text><text x=\"10\" y=\"192\" font-size=\"12\">甲：铁杆上两遮光条与光电门；乙：20分度游标卡尺读数5.55mm</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-c-dec-12",
+   "no": 12,
+   "type": "experiment",
+   "stem": "（9分）要测量一节新干电池的电动势和内阻，实验小组选取合适的器材设计了如图甲所示的电路，电路中定值电阻R₀=2 Ω，电压表V₁、V₂的量程均为0～3 V，电流表的量程为0～0.6 A，滑动变阻器R的最大阻值为10 Ω。电路结构：电源、开关S₁、滑动变阻器R、定值电阻R₀与电流表串联成回路；电压表V₂测滑动变阻器与R₀、电流表串联部分两端电压（即路端电压）；开关S₂闭合时电压表V₁测R₀与电流表串联部分两端电压。图丙为U-I坐标系，图线a为下降直线（U轴截距1.5 V，I轴截距0.5 A），图线b为过原点上升直线（I=0.4 A时U=1.0 V）。（1）实验开始时，将滑动变阻器接入电路的阻值调到____（填“最大”或“最小”），闭合开关S₂、S₁，调节滑动变阻器滑片，记录每次调节后电压表V₁的示数U₁和电流表的示数I，某次电流表的示数如图乙所示（指针指在0.30 A刻度处），则其读数为____A，根据测得的多组U₁、I数据，在图丙的U-I坐标系中作出图像；（2）断开开关S₂，多次调节滑动变阻器滑片，记录每次调节后电压表V₂的示数U₂及电流表的示数I，根据测得的多组U₂、I数据，在图丙的U-I坐标系中作出图像；（3）步骤（1）中作出的图像应是____（填“a”或“b”）图线；根据图像可求得电池的电动势E=____V，内阻r=____Ω。",
+   "options": [],
+   "answer": "（1）最大；0.30（2）略（作图）（3）b；1.5；0.5",
+   "analysis": "（1）保护电路应调到最大，电流表读数0.30 A。（3）步骤（1）中U₁与I成正比，对应图线b，由图线b得R₀+rA=1.0/0.4 Ω=2.5 Ω；图线a满足U=E−I(R₀+rA+r)，电动势E=1.5 V，(R₀+rA+r)=1.5/0.5 Ω=3 Ω，解得r=0.5 Ω。原答案与复算一致。",
+   "tags": [
+    "测电动势和内阻",
+    "定值电阻妙用",
+    "U-I图像",
+    "联合：双电压表"
+   ],
+   "score": 9,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（过程性作业评价）",
+   "paperId": "mock-xhs15-phys-c-dec",
+   "source": "小红书第15批物理卷（2026年12月高三年级过程性作业评价物理C卷）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"black\"/><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"15\" stroke=\"black\"/><text x=\"310\" y=\"165\" font-size=\"13\">I/A</text><text x=\"45\" y=\"25\" font-size=\"13\">U/V</text><line x1=\"60\" y1=\"35\" x2=\"240\" y2=\"170\" stroke=\"black\"/><text x=\"150\" y=\"70\" font-size=\"13\">a</text><line x1=\"60\" y1=\"170\" x2=\"255\" y2=\"65\" stroke=\"black\"/><text x=\"190\" y=\"145\" font-size=\"13\">b</text><text x=\"10\" y=\"192\" font-size=\"12\">丙：图线a截距1.5V/0.5A，图线b过原点且过(0.4A,1.0V)</text></svg>",
+   "checkpointTags": [
+    "定值电阻的妙用",
+    "伏安法原理 U=E−Ir 与实验电路",
+    "U-I 图像处理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"black\"/><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"15\" stroke=\"black\"/><text x=\"310\" y=\"165\" font-size=\"13\">I/A</text><text x=\"45\" y=\"25\" font-size=\"13\">U/V</text><line x1=\"60\" y1=\"35\" x2=\"240\" y2=\"170\" stroke=\"black\"/><text x=\"150\" y=\"70\" font-size=\"13\">a</text><line x1=\"60\" y1=\"170\" x2=\"255\" y2=\"65\" stroke=\"black\"/><text x=\"190\" y=\"145\" font-size=\"13\">b</text><text x=\"10\" y=\"192\" font-size=\"12\">丙：图线a截距1.5V/0.5A，图线b过原点且过(0.4A,1.0V)</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-c-dec-13",
+   "no": 13,
+   "type": "calculation",
+   "stem": "（10分）如图所示，半径为R、内壁光滑的半圆管固定在竖直面内，两管口向下且在同一水平线上，管的内径远小于R，穿过半圆管的轻质细线两端分别连接A、B两个小球。用外力控制A球，B球恰好静止在右侧管口，B球的直径比管的内径略小，重力加速度为g，球的大小忽略不计，细线不可伸长。B在管中运动过程中，A始终未触地。可认为细线的张力始终沿圆弧切线方向。（1）若A、B两球的质量之比为2∶1，求撤去作用在A球上的外力瞬间，A球的加速度大小；（2）若撤去作用在A球上的外力后，A、B均由静止开始运动，B球在半圆管右侧沿管上升R/2高度时受到管壁的作用力恰好为零，求A、B两球的质量之比。",
+   "options": [],
+   "answer": "（1）g/3（2）9/(2π−3)",
+   "analysis": "（1）撤去外力瞬间对A：mAg−T=mAa；对B：T−mBg=mBa；mA=2mB，解得a=g/3。（2）B上升R/2时与圆心连线和水平方向夹角θ满足sinθ=1/2，管壁作用力为零时mBgsinθ=mBv′²/R；A下降弧长πR/6，由机械能守恒mAg·πR/6−mBg·R/2=½(mA+mB)v′²，解得mA/mB=9/(2π−3)。原答案与复算一致。",
+   "tags": [
+    "半圆管连接体",
+    "瞬时加速度",
+    "机械能守恒",
+    "联合：向心力临界"
+   ],
+   "score": 10,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（过程性作业评价）",
+   "paperId": "mock-xhs15-phys-c-dec",
+   "source": "小红书第15批物理卷（2026年12月高三年级过程性作业评价物理C卷）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><path d=\"M80 130 A95 95 0 0 1 270 130\" fill=\"none\" stroke=\"black\"/><line x1=\"80\" y1=\"130\" x2=\"270\" y2=\"130\" stroke=\"black\" stroke-dasharray=\"4\"/><circle cx=\"175\" cy=\"130\" r=\"3\" fill=\"black\"/><text x=\"168\" y=\"150\" font-size=\"13\">O</text><line x1=\"80\" y1=\"130\" x2=\"80\" y2=\"168\" stroke=\"black\"/><circle cx=\"80\" cy=\"176\" r=\"8\" fill=\"none\" stroke=\"black\"/><text x=\"58\" y=\"180\" font-size=\"13\">A</text><text x=\"272\" y=\"150\" font-size=\"13\">B</text><text x=\"10\" y=\"192\" font-size=\"12\">半圆管半径R，B在右侧管口，细线经管连接左侧悬挂的A</text></svg>",
+   "checkpointTags": [
+    "连接体问题（整体法求 a、隔离法求内力）",
+    "系统（连接体、弹簧）的机械能守恒",
+    "圆周运动临界问题的一般方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><path d=\"M80 130 A95 95 0 0 1 270 130\" fill=\"none\" stroke=\"black\"/><line x1=\"80\" y1=\"130\" x2=\"270\" y2=\"130\" stroke=\"black\" stroke-dasharray=\"4\"/><circle cx=\"175\" cy=\"130\" r=\"3\" fill=\"black\"/><text x=\"168\" y=\"150\" font-size=\"13\">O</text><line x1=\"80\" y1=\"130\" x2=\"80\" y2=\"168\" stroke=\"black\"/><circle cx=\"80\" cy=\"176\" r=\"8\" fill=\"none\" stroke=\"black\"/><text x=\"58\" y=\"180\" font-size=\"13\">A</text><text x=\"272\" y=\"150\" font-size=\"13\">B</text><text x=\"10\" y=\"192\" font-size=\"12\">半圆管半径R，B在右侧管口，细线经管连接左侧悬挂的A</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-c-dec-14",
+   "no": 14,
+   "type": "calculation",
+   "stem": "（12分）如图所示，PM和PN是匀强电场中的两条直线，两直线的夹角为37°，匀强电场和两直线所在平面平行。将一个电荷量为0.1 C的带正电的粒子在P点第一次射出，粒子从P点运动到PM上的A点的过程中，动能增量为2 J，将该粒子在P点第二次射出，粒子从P点运动到PN上的B点的过程中，动能增量为4 J。已知PA长为4 cm，PB长为10 cm，sin37°=0.6，cos37°=0.8，不计粒子的重力。（1）求A、B两点的电势差；（2）求匀强电场的电场强度；（3）若该粒子从P点沿垂直PM方向射出并能到达B点，求粒子到达B点时的动能。",
+   "options": [],
+   "answer": "（1）UAB=20 V（2）500 V/m，方向由P指向A（沿PM方向）（3）73/16 J",
+   "analysis": "（1）qUPA=2 J、qUPB=4 J得UPA=20 V、UPB=40 V，UAB=UPB−UPA=20 V。（2）取PB中点C，UPC=20 V=UPA，AC为等势线且与PA垂直，电场沿PM方向，E=UPA/PA=20/0.04 V/m=500 V/m。（3）类平抛：平行PM方向½(qE/m)t²=PBcos37°，垂直PM方向v₀t=PBsin37°，得初动能½mv₀²=9/16 J；到B动能增量4 J，故EkB=73/16 J。原答案与复算一致。",
+   "tags": [
+    "电势差与动能增量",
+    "匀强电场等势线",
+    "类平抛运动",
+    "联合：等分法找等势点"
+   ],
+   "score": 12,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（过程性作业评价）",
+   "paperId": "mock-xhs15-phys-c-dec",
+   "source": "小红书第15批物理卷（2026年12月高三年级过程性作业评价物理C卷）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"70\" y1=\"155\" x2=\"300\" y2=\"155\" stroke=\"black\"/><line x1=\"70\" y1=\"155\" x2=\"255\" y2=\"35\" stroke=\"black\"/><text x=\"55\" y=\"172\" font-size=\"13\">P</text><text x=\"260\" y=\"30\" font-size=\"13\">M</text><text x=\"305\" y=\"160\" font-size=\"13\">N</text><circle cx=\"140\" cy=\"110\" r=\"3\" fill=\"black\"/><text x=\"145\" y=\"125\" font-size=\"13\">A</text><circle cx=\"255\" cy=\"155\" r=\"3\" fill=\"black\"/><text x=\"248\" y=\"175\" font-size=\"13\">B</text><text x=\"95\" y=\"148\" font-size=\"12\">37°</text><text x=\"10\" y=\"192\" font-size=\"12\">PM与PN夹角37°，PA=4cm，PB=10cm</text></svg>",
+   "checkpointTags": [
+    "电势差与静电力做功 UAB=WAB/q",
+    "匀强电场中等分法找等势点、作等势线定场强方向",
+    "类平抛运动的分解方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"70\" y1=\"155\" x2=\"300\" y2=\"155\" stroke=\"black\"/><line x1=\"70\" y1=\"155\" x2=\"255\" y2=\"35\" stroke=\"black\"/><text x=\"55\" y=\"172\" font-size=\"13\">P</text><text x=\"260\" y=\"30\" font-size=\"13\">M</text><text x=\"305\" y=\"160\" font-size=\"13\">N</text><circle cx=\"140\" cy=\"110\" r=\"3\" fill=\"black\"/><text x=\"145\" y=\"125\" font-size=\"13\">A</text><circle cx=\"255\" cy=\"155\" r=\"3\" fill=\"black\"/><text x=\"248\" y=\"175\" font-size=\"13\">B</text><text x=\"95\" y=\"148\" font-size=\"12\">37°</text><text x=\"10\" y=\"192\" font-size=\"12\">PM与PN夹角37°，PA=4cm，PB=10cm</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-c-dec-15",
+   "no": 15,
+   "type": "calculation",
+   "stem": "（17分）如图所示，质量为0.5 kg的足够长平板小车静止在光滑水平面上，平板车与右侧竖直墙面间的距离足够大，质量为1 kg的物块C静止在平板车上表面的左端，质量为1 kg的物块A套在水平固定的光滑直杆上处于静止状态，质量为2 kg的小球B用长为1.35 m的轻绳与物块A相连。将小球B向左拉至轻绳刚好水平伸直，由静止释放小球B，当小球B运动至最低点时刚好沿水平方向与物块C发生弹性碰撞，碰后撤去小球B。已知物块C与平板车上表面间的动摩擦因数为0.1，小车与竖直墙壁的碰撞时间极短，每次碰撞后小车速度反向，速度大小减小为碰撞前的一半。不计球和物块的大小，轻绳不可伸长，取重力加速度g=10 m/s²，求：（1）小球B从释放至第一次摆到最低点过程中，物块A沿杆移动的距离；（2）小球B与物块C碰撞后瞬间，物块C的速度大小；（3）从与竖直墙壁第一次碰撞后直至停止运动的过程中，小车运动的总路程。",
+   "options": [],
+   "answer": "（1）0.9 m（2）4 m/s（3）32/27 m",
+   "analysis": "（1）A、B系统水平方向动量守恒，mAxA=mBxB，xA+xB=1.35 m，解得xA=0.9 m。（2）B到最低点时mAv₁=mBv₂，mBgL=½mAv₁²+½mBv₂²，解得v₂=3 m/s；B与C弹性碰撞由动量与能量守恒解得C速度4 m/s。（3）C与小车共速时速度8/3 m/s；小车第一次碰墙后速度4/3 m/s反向，此后每次碰墙前C与小车恰好共速，小车加速度a=μmCg/m车=2 m/s²，第一次碰墙后到第二次碰墙前路程s₁=(4/3)²/(2×2)×2 m=8/9 m，其后每段为前段的1/4，总路程s=s₁/(1−1/4)=32/27 m。原答案与复算一致。",
+   "tags": [
+    "人船模型",
+    "弹性碰撞",
+    "滑块—木板模型",
+    "联合：多次碰墙与等比级数"
+   ],
+   "score": 17,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（过程性作业评价）",
+   "paperId": "mock-xhs15-phys-c-dec",
+   "source": "小红书第15批物理卷（2026年12月高三年级过程性作业评价物理C卷）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><circle cx=\"55\" cy=\"60\" r=\"9\" fill=\"none\" stroke=\"black\"/><text x=\"35\" y=\"55\" font-size=\"13\">B</text><line x1=\"64\" y1=\"60\" x2=\"185\" y2=\"60\" stroke=\"black\"/><rect x=\"185\" y=\"48\" width=\"26\" height=\"24\" fill=\"none\" stroke=\"black\"/><text x=\"192\" y=\"42\" font-size=\"13\">A</text><line x1=\"150\" y1=\"60\" x2=\"300\" y2=\"60\" stroke=\"black\" stroke-dasharray=\"3\"/><rect x=\"95\" y=\"118\" width=\"28\" height=\"24\" fill=\"none\" stroke=\"black\"/><text x=\"103\" y=\"112\" font-size=\"13\">C</text><rect x=\"80\" y=\"142\" width=\"170\" height=\"12\" fill=\"none\" stroke=\"black\"/><line x1=\"35\" y1=\"162\" x2=\"320\" y2=\"162\" stroke=\"black\"/><line x1=\"310\" y1=\"100\" x2=\"310\" y2=\"162\" stroke=\"black\" stroke-width=\"3\"/><text x=\"10\" y=\"192\" font-size=\"12\">B用1.35m轻绳连A（套在水平杆上），C在平板车左端，右侧竖直墙</text></svg>",
+   "checkpointTags": [
+    "人船模型",
+    "弹性碰撞及其规律",
+    "滑块—木板模型"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><circle cx=\"55\" cy=\"60\" r=\"9\" fill=\"none\" stroke=\"black\"/><text x=\"35\" y=\"55\" font-size=\"13\">B</text><line x1=\"64\" y1=\"60\" x2=\"185\" y2=\"60\" stroke=\"black\"/><rect x=\"185\" y=\"48\" width=\"26\" height=\"24\" fill=\"none\" stroke=\"black\"/><text x=\"192\" y=\"42\" font-size=\"13\">A</text><line x1=\"150\" y1=\"60\" x2=\"300\" y2=\"60\" stroke=\"black\" stroke-dasharray=\"3\"/><rect x=\"95\" y=\"118\" width=\"28\" height=\"24\" fill=\"none\" stroke=\"black\"/><text x=\"103\" y=\"112\" font-size=\"13\">C</text><rect x=\"80\" y=\"142\" width=\"170\" height=\"12\" fill=\"none\" stroke=\"black\"/><line x1=\"35\" y1=\"162\" x2=\"320\" y2=\"162\" stroke=\"black\"/><line x1=\"310\" y1=\"100\" x2=\"310\" y2=\"162\" stroke=\"black\" stroke-width=\"3\"/><text x=\"10\" y=\"192\" font-size=\"12\">B用1.35m轻绳连A（套在水平杆上），C在平板车左端，右侧竖直墙</text></svg>"
+  }
+ ]
+}
