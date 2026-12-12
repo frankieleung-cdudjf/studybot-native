@@ -996,8 +996,10 @@ struct True3DSceneView: UIViewRepresentable {
         // B0 相机距离约束：防拖进模型内部/拉到极远（审计 §1.3）；目标锚点随场景切换更新
         let anchor = SCNNode(); anchor.position = defCam.target
         view.scene?.rootNode.addChildNode(anchor)
-        cam.constraints = [SCNDistanceConstraint(target: anchor,
-                                                 minimumDistance: 3.5, maximumDistance: 26)]
+        let distConstraint = SCNDistanceConstraint(target: anchor)
+        distConstraint.minimumDistance = 3.5
+        distConstraint.maximumDistance = 26
+        cam.constraints = [distConstraint]
         context.coordinator.cameraAnchor = anchor
         return view
     }
