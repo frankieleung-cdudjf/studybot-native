@@ -1,5 +1,5 @@
 {
- "batch": "v9.67 final（2026-12-12，基线f329647含小红书第5批）：三线扩库新增17套/154题（英语6套/91题写作投诉通知日记演讲海报启事扩量+名词性从句20+谓语非谓语50；化生5套/27题化学工具/选必三第五章/生物选必二第一章；数物6套/36题成对数据/平面向量/复数/热力学/闭合电路/电磁感应），双验闸门跳过存疑明示、绝不编造；英语细标签209题（倒装召回6→36、名词性从句40→59）；拍照解题1923用例；真3D抽查32/32。累计模拟376套、结构化369套/7197题（英语2848、数学1282、生物1237、化学1073、物理757），距25000差17803。影评/书评/调查报告仍各1-2题待续补。语文/地理零新增。",
+ "batch": "v9.68 Lane A（2026-12-12，分支v968-mock-eng，基线origin/main=6f8bf29）英语扩库新增6套/50题：江西书面表达35调查报告/读后感3+江西状语从句25+广东天河特殊句式强调倒装省略15（真题典例13跳过防重复）+菁优书评读后感2+2026二模读后续写3+调查报告便条2；图表数据转录入题干非图依赖，影评新源质量差未收明示；双验一致，多标签，checkpointTags空，查重零重复。三镜像已同步。 | v9.67 final（2026-12-12，基线f329647含小红书第5批）：三线扩库新增17套/154题（英语6套/91题写作投诉通知日记演讲海报启事扩量+名词性从句20+谓语非谓语50；化生5套/27题化学工具/选必三第五章/生物选必二第一章；数物6套/36题成对数据/平面向量/复数/热力学/闭合电路/电磁感应），双验闸门跳过存疑明示、绝不编造；英语细标签209题（倒装召回6→36、名词性从句40→59）；拍照解题1923用例；真3D抽查32/32。累计模拟376套、结构化369套/7197题（英语2848、数学1282、生物1237、化学1073、物理757），距25000差17803。影评/书评/调查报告仍各1-2题待续补。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -11455,6 +11455,192 @@
    "title": "高二物理单元试题·电磁感应现象与楞次定律",
    "totalScore": 100,
    "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "2017届江西高三英语三轮专项冲刺专题检测卷35·书面表达3题",
+    "sourceName": "求学网",
+    "sourceUrl": "https://yingyu.7139.com/4841/11/62862.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 60,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2017-jiangxi-writing35-english",
+   "note": "求学网公开全文（含参考范文）入库3题补最缺子类调查报告/读后感：旅游问卷调查报告（原题图表未刊，图表数据据参考范文逐项转录为数据表写入题干，非图依赖、无需图示资产，明示）+《蛙》读后感交流致歉信+节约型社会投稿；范文逐题独立要点复核一致。每题15分、满分45分、时长60分钟为专项推定明示。",
+   "paperFile": {
+    "filename": "2017届江西高三英语三轮专项冲刺专题检测卷35·书面表达3题",
+    "sourceName": "求学网",
+    "sourceUrl": "https://yingyu.7139.com/4841/11/62862.html",
+    "url": null
+   },
+   "province": "江西省",
+   "questionCount": 3,
+   "structure": {
+    "objective": 0,
+    "subjective": 3
+   },
+   "structuredFile": "2017-jiangxi-writing35-english.json",
+   "subject": "英语",
+   "title": "2017届江西高三英语三轮专项冲刺专题检测卷35·书面表达3题",
+   "totalScore": 45,
+   "year": 2017
+  },
+  {
+   "answerFile": {
+    "filename": "2017届江西高三英语三轮专项冲刺专题检测卷11·句法第3讲状语从句25题",
+    "sourceName": "求学网",
+    "sourceUrl": "https://yingyu.7139.com/4841/10/62708.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 30,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2017-jiangxi-adverbial-english",
+   "note": "求学网公开全文（含答案解析）入库25题补状语从句专项（时间/地点/让步/条件/目的/原因，含倒装与同位语从句联合1题）；原页空缺下划线脱落已按选项位置恢复____明示，第12题原页诺贝尔奖年份标注有误已删年份明示；变式训练3题未入。每题2分、满分50分、时长30分钟为专项推定明示。逐题独立作答与原答案对照一致。",
+   "paperFile": {
+    "filename": "2017届江西高三英语三轮专项冲刺专题检测卷11·句法第3讲状语从句25题",
+    "sourceName": "求学网",
+    "sourceUrl": "https://yingyu.7139.com/4841/10/62708.html",
+    "url": null
+   },
+   "province": "江西省",
+   "questionCount": 25,
+   "structure": {
+    "objective": 25,
+    "subjective": 0
+   },
+   "structuredFile": "2017-jiangxi-adverbial-english.json",
+   "subject": "英语",
+   "title": "2017届江西高三英语三轮专项冲刺专题检测卷11·句法第3讲状语从句25题",
+   "totalScore": 50,
+   "year": 2017
+  },
+  {
+   "answerFile": {
+    "filename": "2016届广东天河区重点高中高考英语专题训练·特殊句式15题",
+    "sourceName": "查字典英语网",
+    "sourceUrl": "https://yy.chazidian.com/mip/show-233413/",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 30,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2016-tianhe-special-english",
+   "note": "查字典公开全文（含解析）入库15题补强调句/倒装/省略/虚拟倒装（前置练习6题+新题预测9题）；中间真题典例13题为高考原题示例，跳过防与真题库重复明示。每题2分、满分30分、时长30分钟为专项推定明示。逐题独立作答与原解析答案对照一致。",
+   "paperFile": {
+    "filename": "2016届广东天河区重点高中高考英语专题训练·特殊句式15题",
+    "sourceName": "查字典英语网",
+    "sourceUrl": "https://yy.chazidian.com/mip/show-233413/",
+    "url": null
+   },
+   "province": "广东省广州市天河区",
+   "questionCount": 15,
+   "structure": {
+    "objective": 15,
+    "subjective": 0
+   },
+   "structuredFile": "2016-tianhe-special-english.json",
+   "subject": "英语",
+   "title": "2016届广东天河区重点高中高考英语专题训练·特殊句式15题",
+   "totalScore": 30,
+   "year": 2016
+  },
+  {
+   "answerFile": {
+    "filename": "书评/读后感写作2题：《雾都孤儿》读书交流+《狼来了》寓言读后感（菁优网公开页）",
+    "sourceName": "菁优网",
+    "sourceUrl": "https://www.jyeoo.com/shiti/110f0cd5-a115-4215-5385-7f3c67069925",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2026-writing-book-review2-english",
+   "note": "菁优网公开页（题干+参考答案完整）入库2题补书评/读后感最缺子类：《雾都孤儿》读书交流（范文中作品情况/故事梗概/读后感标注已保留）+《狼来了》寓言读后感（第二题来源https://www.jyeoo.com/shiti/c107edb3-c15d-4115-b75c-e52550b3f83d/）；范文逐题独立要点复核一致。每题15分、满分30分、时长40分钟为写作专项推定明示，年份为入库年份推定。",
+   "paperFile": {
+    "filename": "书评/读后感写作2题：《雾都孤儿》读书交流+《狼来了》寓言读后感（菁优网公开页）",
+    "sourceName": "菁优网",
+    "sourceUrl": "https://www.jyeoo.com/shiti/110f0cd5-a115-4215-5385-7f3c67069925",
+    "url": null
+   },
+   "province": "全国（写作专项）",
+   "questionCount": 2,
+   "structure": {
+    "objective": 0,
+    "subjective": 2
+   },
+   "structuredFile": "2026-writing-book-review2-english.json",
+   "subject": "英语",
+   "title": "书评/读后感写作2题：《雾都孤儿》读书交流+《狼来了》寓言读后感（菁优网公开页）",
+   "totalScore": 30,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2026年高考英语二模读后续写3题：芜湖奶奶竹编/合肥Ricky求学/济南爷爷象棋（夜雨聆风公开预览）",
+    "sourceName": "夜雨聆风学习网",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91430398.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2026-continuation-ermo-english",
+   "note": "夜雨聆风公开预览（专题08读后续写汇编共150页，公开展示前10页）入库Passage1-3共3题补读后续写：2026安徽芜湖二模（奶奶竹编）+安徽合肥二模（Ricky求学）+山东济南二模（爷爷象棋）；预览后140页未展示不入明示。范文逐题独立情节复核与段首句衔接一致。每题25分、满分75分、时长90分钟为专项推定明示。",
+   "paperFile": {
+    "filename": "2026年高考英语二模读后续写3题：芜湖奶奶竹编/合肥Ricky求学/济南爷爷象棋（夜雨聆风公开预览）",
+    "sourceName": "夜雨聆风学习网",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91430398.html",
+    "url": null
+   },
+   "province": "全国（写作专项）",
+   "questionCount": 3,
+   "structure": {
+    "objective": 0,
+    "subjective": 3
+   },
+   "structuredFile": "2026-continuation-ermo-english.json",
+   "subject": "英语",
+   "title": "2026年高考英语二模读后续写3题：芜湖奶奶竹编/合肥Ricky求学/济南爷爷象棋（夜雨聆风公开预览）",
+   "totalScore": 75,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "调查报告+便条写作2题：学生兴趣喜好调查+外教Lynne提醒便条（公开页）",
+    "sourceName": "星火英语网/英语作文大全",
+    "sourceUrl": "https://www.lxhfw.com/news/202606/8005.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-2026-writing-survey-note-english",
+   "note": "公开页入库2题补调查报告/便条最缺子类：学生兴趣喜好调查（星火英语，原饼图数据据范文转录为表入题干，非图依赖；范文pie chat误植更正为pie chart、only句首大写更正，明示）+外教Lynne提醒便条（英语作文大全http://www.dioenglish.com/writing/gaozhong/773.html，范文机译中文部分未入）；范文逐题独立要点复核一致。每题15分、满分30分、时长40分钟为写作专项推定明示，年份为入库年份推定。",
+   "paperFile": {
+    "filename": "调查报告+便条写作2题：学生兴趣喜好调查+外教Lynne提醒便条（公开页）",
+    "sourceName": "星火英语网/英语作文大全",
+    "sourceUrl": "https://www.lxhfw.com/news/202606/8005.html",
+    "url": null
+   },
+   "province": "全国（写作专项）",
+   "questionCount": 2,
+   "structure": {
+    "objective": 0,
+    "subjective": 2
+   },
+   "structuredFile": "2026-writing-survey-note-english.json",
+   "subject": "英语",
+   "title": "调查报告+便条写作2题：学生兴趣喜好调查+外教Lynne提醒便条（公开页）",
+   "totalScore": 30,
+   "year": 2026
   }
  ],
  "perSubject": {
@@ -11475,19 +11661,19 @@
    "structured": 1237
   },
   "英语": {
-   "papers": 80,
-   "structured": 2848
+   "papers": 86,
+   "structured": 2898
   }
  },
  "scope": "2022-2026年全国各地高中模拟试卷，5科（数英物化生），高一至高三",
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 376,
-  "searchIndexEntries": 372,
-  "structuredPapers": 369,
-  "structuredQuestions": 7197
+  "papers": 382,
+  "searchIndexEntries": 378,
+  "structuredPapers": 375,
+  "structuredQuestions": 7247
  },
  "updatedAt": "2026-12-12",
- "version": 64
+ "version": 65
 }
