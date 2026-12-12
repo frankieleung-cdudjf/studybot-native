@@ -170,7 +170,17 @@ struct DownloadedPackQuestionsView: View {
     var body: some View {
         Group {
             if let parseError {
-                EmptyStateView(text: parseError, systemImage: "exclamationmark.triangle")
+                VStack(spacing: 16) {
+                    EmptyStateView(text: parseError, systemImage: "exclamationmark.triangle")
+                    if let url = pack.downloadUrl {
+                        Button("重新下载该题库包") {
+                            downloads.startDownload(id: pack.id, title: pack.title, group: "题库",
+                                                    filename: "\(pack.id).json", urlString: url, size: pack.bytes)
+                        }
+                        .buttonStyle(SBGlassCapsuleButtonStyle())
+                        .frame(minHeight: 44)
+                    }
+                }
             } else if questions.isEmpty {
                 LoadingView(text: "正在解析题库包…")
             } else {
@@ -184,7 +194,7 @@ struct DownloadedPackQuestionsView: View {
 
     private func load() {
         guard let record = downloads.record(id: pack.id) else {
-            parseError = "找不到已下载的题库包文件。"
+            parseError = "题库包文件不在本地（可能被清理），点下方重新下载即可。"
             return
         }
         let url = downloads.localURL(for: record)

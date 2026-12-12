@@ -438,6 +438,34 @@ struct VectorQuestion: Decodable, Identifiable, Hashable {
     var source: String?
     var figure: String?
     var solutionFigure: String?
+
+    enum CodingKeys: String, CodingKey {
+        case id, subject, chapter, type, stem, options, answer, analysis, source, figure, solutionFigure
+    }
+
+    // figure/solutionFigure 数据里既有单图字符串也有多图数组（3 道 solutionFigure 为数组）；
+    // 旧版按 String? 解码，一道类型不符整库 119 道归零（真机内置题库 0 道根因）。
+    // 容错解码：字符串原样，数组拼接，缺失为 nil，绝不因单题字段形态拖垮整库。
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        id = try c.decode(String.self, forKey: .id)
+        subject = try c.decodeIfPresent(String.self, forKey: .subject) ?? ""
+        chapter = try c.decodeIfPresent(String.self, forKey: .chapter) ?? ""
+        type = try c.decodeIfPresent(String.self, forKey: .type) ?? ""
+        stem = try c.decode(String.self, forKey: .stem)
+        options = try c.decodeIfPresent([String].self, forKey: .options)
+        answer = try c.decodeIfPresent(String.self, forKey: .answer) ?? ""
+        analysis = try c.decodeIfPresent(String.self, forKey: .analysis)
+        source = try c.decodeIfPresent(String.self, forKey: .source)
+        figure = Self.flexibleString(c, .figure)
+        solutionFigure = Self.flexibleString(c, .solutionFigure)
+    }
+
+    private static func flexibleString(_ c: KeyedDecodingContainer<CodingKeys>, _ key: CodingKeys) -> String? {
+        if let s = try? c.decodeIfPresent(String.self, forKey: key) { return s }
+        if let list = try? c.decodeIfPresent([String].self, forKey: key) { return list.joined(separator: "\n") }
+        return nil
+    }
 }
 
 // MARK: - 题库清单 question-manifest.json（totalStructured = 内置 + 按需下载之和；按需下载数由 downloadable 各包 count 求和，界面动态计数）
