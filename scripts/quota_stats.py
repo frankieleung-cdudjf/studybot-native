@@ -108,7 +108,8 @@ def main():
     dist, unclass = collections.Counter(), 0
     for q in eng:
         hay = ' '.join(q.get('tags') or []) + ' ' + (q.get('type') or '') + ' ' + (q.get('stem') or '')[:60]
-        hit = next((k for k in ENG_QUOTA if k in hay), None)
+        # 具体板块优先：七选五/写作题常同时带「阅读理解」标签，先匹配具体板块再落阅读
+        hit = next((k for k in ['七选五','完形填空','语法填空','听力','写作','词汇与语法','阅读理解'] if k in hay), None)
         if hit:
             dist[hit] += 1
         else:
