@@ -1,0 +1,518 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-dy8-math-xuanbi3",
+  "province": "未知",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "二项分布的均值 E(X)=9p=3，得 p=1/3。选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "伯努利试验与二项分布",
+    "二项分布的均值与方差",
+    "离散型随机变量的均值（期望）"
+   ],
+   "id": "MOCK-DY8-MATH-XUANBI3-01",
+   "no": 1,
+   "options": [
+    "A. 1/3",
+    "B. 2/3",
+    "C. 1/9",
+    "D. 2/9"
+   ],
+   "paperId": "mock-dy8-math-xuanbi3",
+   "province": "未知",
+   "score": 5,
+   "source": "2025-2026学年度高二数学期末复习卷（选修三全册，省份卷面未标明）第1题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）",
+   "stem": "设随机变量 X~B(9,p)，且 E(X)=3，则 p=（　）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第二章 随机变量及其分布",
+    "二项分布",
+    "二项分布均值",
+    "随机变量期望"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "X 服从超几何分布，E(X)=4·(5/8)=2.5。选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "超几何分布",
+    "离散型随机变量的均值（期望）",
+    "二项分布与超几何分布的辨析与选择"
+   ],
+   "id": "MOCK-DY8-MATH-XUANBI3-02",
+   "no": 2,
+   "options": [
+    "A. 2",
+    "B. 2.5",
+    "C. 3",
+    "D. 3.5"
+   ],
+   "paperId": "mock-dy8-math-xuanbi3",
+   "province": "未知",
+   "score": 5,
+   "source": "2025-2026学年度高二数学期末复习卷（选修三全册，省份卷面未标明）第2题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）",
+   "stem": "有 8 名学生，其中有 5 名男生。从中选出 4 名代表，选出的代表中男生人数为 X，则其数学期望为 E(X)=（　）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第二章 随机变量及其分布",
+    "超几何分布",
+    "超几何分布期望",
+    "不放回抽样"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设 A 为中途停车修理。由全概率公式 P(A)=(2/3)·0.02+(1/3)·0.01=0.05/3；所求概率为 [(2/3)·0.02]/P(A)=0.8。选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "全概率公式",
+    "贝叶斯公式 *",
+    "条件概率的概念与计算"
+   ],
+   "id": "MOCK-DY8-MATH-XUANBI3-03",
+   "no": 3,
+   "options": [
+    "A. 0.2",
+    "B. 0.8",
+    "C. 0.3",
+    "D. 0.7"
+   ],
+   "paperId": "mock-dy8-math-xuanbi3",
+   "province": "未知",
+   "score": 5,
+   "source": "2025-2026学年度高二数学期末复习卷（选修三全册，省份卷面未标明）第3题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）",
+   "stem": "已知某公路上经过的货车与客车的数量之比为 2:1，货车和客车中途停车修理的概率分别为 0.02，0.01，今有一辆汽车中途停车修理，则该汽车是货车的概率为（　）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第二章 条件概率与全概率公式",
+    "全概率公式",
+    "贝叶斯公式",
+    "条件概率"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设 A 为刮东风，B 为下雨。P(A|B)=P(AB)/P(B)=(4/15)/(11/30)=8/11。选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "条件概率的概念与计算",
+    "概率的乘法公式",
+    "条件概率与独立性的辨析"
+   ],
+   "id": "MOCK-DY8-MATH-XUANBI3-04",
+   "no": 4,
+   "options": [
+    "A. 2/5",
+    "B. 8/9",
+    "C. 8/11",
+    "D. 9/11"
+   ],
+   "paperId": "mock-dy8-math-xuanbi3",
+   "province": "未知",
+   "score": 5,
+   "source": "2025-2026学年度高二数学期末复习卷（选修三全册，省份卷面未标明）第4题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）",
+   "stem": "根据历年气象统计资料，某地四月份某日刮东风的概率为 3/10，下雨的概率为 11/30，既刮东风又下雨的概率为 4/15，则在下雨条件下刮东风的概率为（　）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第二章 条件概率与全概率公式",
+    "条件概率",
+    "条件概率公式",
+    "气象概率"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "通项为 C(4,k)(x²)⁴⁻ᵏ(-1/x)ᵏ，x 的指数为 8-3k。令 8-3k=-1，得 k=3，系数为 C(4,3)·(-1)³=-4。选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "求特定项与特定项的系数",
+    "组合与组合数公式"
+   ],
+   "id": "MOCK-DY8-MATH-XUANBI3-05",
+   "no": 5,
+   "options": [
+    "A. 2",
+    "B. -4",
+    "C. 6",
+    "D. -8"
+   ],
+   "paperId": "mock-dy8-math-xuanbi3",
+   "province": "未知",
+   "score": 5,
+   "source": "2025-2026学年度高二数学期末复习卷（选修三全册，省份卷面未标明）第5题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）",
+   "stem": "(x²-1/x)⁴ 展开式中，x⁻¹ 的系数是（　）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第一章 计数原理",
+    "二项式定理",
+    "二项展开式通项",
+    "特定项系数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "从 4 个选项中选 2 个共有 C(4,2)=6 种等可能结果，其中恰好选对 2 个正确选项只有 1 种，概率为 1/6。选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "组合与组合数公式",
+    "简单的组合问题",
+    "古典概型的特征与计算公式"
+   ],
+   "id": "MOCK-DY8-MATH-XUANBI3-06",
+   "no": 6,
+   "options": [
+    "A. 1/2",
+    "B. 1/3",
+    "C. 1/4",
+    "D. 1/6"
+   ],
+   "paperId": "mock-dy8-math-xuanbi3",
+   "province": "未知",
+   "score": 5,
+   "source": "2025-2026学年度高二数学期末复习卷（选修三全册，省份卷面未标明）第6题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）",
+   "stem": "已知一道多选题的 4 个选项中有 2 个选项正确，现从中随机选出 2 个选项作答，则回答正确的概率是（　）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第一章 计数原理",
+    "组合数",
+    "古典概型",
+    "多选题概率"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "按个位分类：个位为 0 时，其余 4 位任意排列，有 4!=24 种；个位为 2 或 4 时，个位 2 种选法，万位从其余 3 个非零数字中选 1 个，中间 3 位任意排列，有 2·3·3!=36 种。共 24+36=60 种。选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "分类加法计数原理",
+    "特殊元素与特殊位置（优先法）",
+    "排列组合综合应用题"
+   ],
+   "id": "MOCK-DY8-MATH-XUANBI3-08",
+   "no": 8,
+   "options": [
+    "A. 24",
+    "B. 48",
+    "C. 60",
+    "D. 62"
+   ],
+   "paperId": "mock-dy8-math-xuanbi3",
+   "province": "未知",
+   "score": 5,
+   "source": "2025-2026学年度高二数学期末复习卷（选修三全册，省份卷面未标明）第8题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）",
+   "stem": "由 0，1，2，3，4 这 5 个数组成无重复数字的五位数且为偶数，共有多少种排法（　）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第一章 计数原理",
+    "排列问题",
+    "分类加法计数原理",
+    "偶数排法",
+    "特殊位置优先法"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由分布列性质 a+b=1/2，又 E(ξ)=a+2·(1/2)+3b=2，解得 a=1/4，b=1/4，故 A 错误、B 正确。E(η)=3E(ξ)+1=7，C 正确。E(ξ²)=1/4+4·(1/2)+9/4=9/2，D(ξ)=9/2-2²=1/2，D(η)=9D(ξ)=9/2，D 正确。选 BCD。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "分布列及其性质",
+    "均值的性质与实际意义（决策问题）",
+    "方差的性质与计算技巧"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 130\" width=\"300\" height=\"130\"><rect width=\"300\" height=\"130\" fill=\"white\"/><rect x=\"30\" y=\"20\" width=\"60\" height=\"45\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"60\" y=\"49\" font-size=\"18\" text-anchor=\"middle\" font-family=\"serif\">ξ</text><rect x=\"90\" y=\"20\" width=\"60\" height=\"45\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"120\" y=\"49\" font-size=\"18\" text-anchor=\"middle\" font-family=\"serif\">1</text><rect x=\"150\" y=\"20\" width=\"60\" height=\"45\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"180\" y=\"49\" font-size=\"18\" text-anchor=\"middle\" font-family=\"serif\">2</text><rect x=\"210\" y=\"20\" width=\"60\" height=\"45\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"240\" y=\"49\" font-size=\"18\" text-anchor=\"middle\" font-family=\"serif\">3</text><rect x=\"30\" y=\"65\" width=\"60\" height=\"45\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"60\" y=\"94\" font-size=\"18\" text-anchor=\"middle\" font-family=\"serif\">P</text><rect x=\"90\" y=\"65\" width=\"60\" height=\"45\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"120\" y=\"94\" font-size=\"18\" text-anchor=\"middle\" font-family=\"serif\">a</text><rect x=\"150\" y=\"65\" width=\"60\" height=\"45\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"180\" y=\"94\" font-size=\"18\" text-anchor=\"middle\" font-family=\"serif\">1/2</text><rect x=\"210\" y=\"65\" width=\"60\" height=\"45\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"240\" y=\"94\" font-size=\"18\" text-anchor=\"middle\" font-family=\"serif\">b</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 130\" width=\"300\" height=\"130\"><rect width=\"300\" height=\"130\" fill=\"white\"/><rect x=\"30\" y=\"20\" width=\"60\" height=\"45\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"60\" y=\"49\" font-size=\"18\" text-anchor=\"middle\" font-family=\"serif\">ξ</text><rect x=\"90\" y=\"20\" width=\"60\" height=\"45\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"120\" y=\"49\" font-size=\"18\" text-anchor=\"middle\" font-family=\"serif\">1</text><rect x=\"150\" y=\"20\" width=\"60\" height=\"45\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"180\" y=\"49\" font-size=\"18\" text-anchor=\"middle\" font-family=\"serif\">2</text><rect x=\"210\" y=\"20\" width=\"60\" height=\"45\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"240\" y=\"49\" font-size=\"18\" text-anchor=\"middle\" font-family=\"serif\">3</text><rect x=\"30\" y=\"65\" width=\"60\" height=\"45\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"60\" y=\"94\" font-size=\"18\" text-anchor=\"middle\" font-family=\"serif\">P</text><rect x=\"90\" y=\"65\" width=\"60\" height=\"45\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"120\" y=\"94\" font-size=\"18\" text-anchor=\"middle\" font-family=\"serif\">a</text><rect x=\"150\" y=\"65\" width=\"60\" height=\"45\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"180\" y=\"94\" font-size=\"18\" text-anchor=\"middle\" font-family=\"serif\">1/2</text><rect x=\"210\" y=\"65\" width=\"60\" height=\"45\" fill=\"none\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"240\" y=\"94\" font-size=\"18\" text-anchor=\"middle\" font-family=\"serif\">b</text></svg>",
+   "id": "MOCK-DY8-MATH-XUANBI3-09",
+   "no": 9,
+   "options": [
+    "A. a=1/3",
+    "B. b=1/4",
+    "C. E(η)=7",
+    "D. D(η)=9/2"
+   ],
+   "paperId": "mock-dy8-math-xuanbi3",
+   "province": "未知",
+   "score": 6,
+   "source": "2025-2026学年度高二数学期末复习卷（选修三全册，省份卷面未标明）第9题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）",
+   "stem": "已知随机变量 η 和 ξ 满足：η=3ξ+1，且 E(ξ)=2，若 ξ 的分布列如下表（ξ 取 1，2，3 的概率依次为 a，1/2，b），则下列说法正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第二章 随机变量及其分布",
+    "分布列",
+    "期望的性质",
+    "方差的性质"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "μ=0.2，σ=0.3，D(X)=σ²=0.09，A 错误。由正态曲线关于 x=μ 对称，P(X≥0.2)=0.5，B 正确。按常用近似值 P(μ-σ<X<μ+σ)≈0.683，得 P(X>0.5)=P(X>μ+σ)≈(1-0.683)/2=0.1585，C 正确；P(μ-2σ<X<μ+2σ)≈0.954，得 P(X<-0.4)=P(X<μ-2σ)≈(1-0.954)/2=0.023，D 正确。选 BCD。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "正态曲线与正态分布",
+    "正态分布的均值、方差与 3σ 原则",
+    "正态分布的概率计算"
+   ],
+   "id": "MOCK-DY8-MATH-XUANBI3-10",
+   "no": 10,
+   "options": [
+    "A. E(X)=0.2，D(X)=0.3",
+    "B. P(X≥0.2)=0.5",
+    "C. P(X>0.5)=0.1585",
+    "D. P(X<-0.4)=0.023"
+   ],
+   "paperId": "mock-dy8-math-xuanbi3",
+   "province": "未知",
+   "score": 6,
+   "source": "2025-2026学年度高二数学期末复习卷（选修三全册，省份卷面未标明）第10题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）",
+   "stem": "某厂生产了一红外自动测温门，其测量体温误差服从正态分布，设 X 表示其测量体温误差，且 X~N(0.2,0.3²)，则（　）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第二章 随机变量及其分布",
+    "正态分布",
+    "3σ原则",
+    "正态分布概率计算"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "A：由对称性 P(-1≤ξ≤0)=0.5-P(ξ>1)=0.34，正确。B：数据作变换 2x-1 后方差变为原来的 4 倍，即 4，错误。C：两点残差相等，即 m-(4+â)=3-(2n+â)，得 m+2n=7，正确。D：P(AB)=P(A)P(B|A)=0.24，P(B|Ā)=[P(B)-P(AB)]/P(Ā)=(0.3-0.24)/0.4=0.15，正确。选 ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "正态分布的概率计算",
+    "样本数字特征的计算与性质（线性变换的影响）",
+    "残差与决定系数 R²",
+    "条件概率的概念与计算"
+   ],
+   "id": "MOCK-DY8-MATH-XUANBI3-11",
+   "no": 11,
+   "options": [
+    "A. 已知 ξ~N(0,1)，若 P(ξ>1)=0.16，则 P(-1≤ξ≤0)=0.34",
+    "B. 若样本数据 x₁，x₂，x₃，…，x₁₀ 的方差为 1，则数据 2x₁-1，2x₂-1，2x₃-1，…，2x₁₀-1 的方差为 2",
+    "C. 已知样本点 (xᵢ,yᵢ)(i=1,2,3…) 的经验回归方程为 ŷ=2x+â，若样本点 (2,m) 与 (n,3) 的残差相等，则 m+2n=7",
+    "D. 若 A，B 是两个随机事件，P(A)=0.6，P(B)=0.3，P(B|A)=0.4，则 P(B|Ā)=0.15"
+   ],
+   "paperId": "mock-dy8-math-xuanbi3",
+   "province": "未知",
+   "score": 6,
+   "source": "2025-2026学年度高二数学期末复习卷（选修三全册，省份卷面未标明）第11题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）",
+   "stem": "下列说法正确的有（　）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第二章 随机变量及其分布",
+    "选择性必修第三册·第三章 成对数据的统计分析",
+    "正态分布对称性",
+    "样本方差线性变换",
+    "残差",
+    "条件概率"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "设球的总数为 N=4+m+n。两球都是红球的概率为 C(4,2)/C(N,2)=12/[N(N-1)]=1/6，得 N(N-1)=72，N=9。一红一黄的概率为 4m/C(9,2)=m/9=1/3，得 m=3，于是 n=2，m-n=1。ξ 服从超几何分布，E(ξ)=2·(4/9)=8/9。",
+   "answer": "1；8/9",
+   "checkpointTags": [
+    "超几何分布",
+    "组合与组合数公式",
+    "离散型随机变量的均值（期望）"
+   ],
+   "id": "MOCK-DY8-MATH-XUANBI3-12",
+   "no": 12,
+   "options": [],
+   "paperId": "mock-dy8-math-xuanbi3",
+   "province": "未知",
+   "score": 5,
+   "source": "2025-2026学年度高二数学期末复习卷（选修三全册，省份卷面未标明）第12题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）",
+   "stem": "袋中有 4 个红球、m 个黄球、n 个绿球。现从中任取两个球，记取出的红球数为 ξ，若取出的两个球都是红球的概率为 1/6，一红一黄的概率为 1/3，则 m-n=______，E(ξ)=______。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第二章 随机变量及其分布",
+    "超几何分布",
+    "组合数方程",
+    "超几何分布期望"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "第 n 行从左到右第 3 个数是 C(n,2)，第 5 个数是 C(n,4)。由 C(n,2)/C(n,4)=12/[(n-2)(n-3)]=3/5，得 (n-2)(n-3)=20，解得 n=7（n=0 舍去，且须 n≥4）。",
+   "answer": "7",
+   "checkpointTags": [
+    "组合与组合数公式",
+    "组合数的性质",
+    "二项式系数的性质与最大值"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"white\"/><text x=\"10\" y=\"30\" font-size=\"15\" font-family=\"serif\">第0行</text><text x=\"235\" y=\"30\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"10\" y=\"60\" font-size=\"15\" font-family=\"serif\">第1行</text><text x=\"213\" y=\"60\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"257\" y=\"60\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"10\" y=\"90\" font-size=\"15\" font-family=\"serif\">第2行</text><text x=\"191\" y=\"90\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"235\" y=\"90\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">2</text><text x=\"279\" y=\"90\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"10\" y=\"120\" font-size=\"15\" font-family=\"serif\">第3行</text><text x=\"169\" y=\"120\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"213\" y=\"120\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">3</text><text x=\"257\" y=\"120\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">3</text><text x=\"301\" y=\"120\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"10\" y=\"150\" font-size=\"15\" font-family=\"serif\">第4行</text><text x=\"147\" y=\"150\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"191\" y=\"150\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">4</text><text x=\"235\" y=\"150\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">6</text><text x=\"279\" y=\"150\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">4</text><text x=\"323\" y=\"150\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"10\" y=\"180\" font-size=\"15\" font-family=\"serif\">第5行</text><text x=\"125\" y=\"180\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"169\" y=\"180\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">5</text><text x=\"213\" y=\"180\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">10</text><text x=\"257\" y=\"180\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">10</text><text x=\"301\" y=\"180\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">5</text><text x=\"345\" y=\"180\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 210\" width=\"420\" height=\"210\"><rect width=\"420\" height=\"210\" fill=\"white\"/><text x=\"10\" y=\"30\" font-size=\"15\" font-family=\"serif\">第0行</text><text x=\"235\" y=\"30\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"10\" y=\"60\" font-size=\"15\" font-family=\"serif\">第1行</text><text x=\"213\" y=\"60\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"257\" y=\"60\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"10\" y=\"90\" font-size=\"15\" font-family=\"serif\">第2行</text><text x=\"191\" y=\"90\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"235\" y=\"90\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">2</text><text x=\"279\" y=\"90\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"10\" y=\"120\" font-size=\"15\" font-family=\"serif\">第3行</text><text x=\"169\" y=\"120\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"213\" y=\"120\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">3</text><text x=\"257\" y=\"120\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">3</text><text x=\"301\" y=\"120\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"10\" y=\"150\" font-size=\"15\" font-family=\"serif\">第4行</text><text x=\"147\" y=\"150\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"191\" y=\"150\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">4</text><text x=\"235\" y=\"150\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">6</text><text x=\"279\" y=\"150\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">4</text><text x=\"323\" y=\"150\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"10\" y=\"180\" font-size=\"15\" font-family=\"serif\">第5行</text><text x=\"125\" y=\"180\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"169\" y=\"180\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">5</text><text x=\"213\" y=\"180\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">10</text><text x=\"257\" y=\"180\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">10</text><text x=\"301\" y=\"180\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">5</text><text x=\"345\" y=\"180\" font-size=\"17\" text-anchor=\"middle\" font-family=\"serif\">1</text></svg>",
+   "id": "MOCK-DY8-MATH-XUANBI3-13",
+   "no": 13,
+   "options": [],
+   "paperId": "mock-dy8-math-xuanbi3",
+   "province": "未知",
+   "score": 5,
+   "source": "2025-2026学年度高二数学期末复习卷（选修三全册，省份卷面未标明）第13题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）",
+   "stem": "如图是一个 5 阶杨辉三角（第 0 行：1；第 1 行：1，1；第 2 行：1，2，1；第 3 行：1，3，3，1；第 4 行：1，4，6，4，1；第 5 行：1，5，10，10，5，1）。若第 n 行中从左到右第 3 个数与第 5 个数的比为 3:5，则 n 的值为______。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第一章 计数原理",
+    "杨辉三角",
+    "组合数",
+    "组合数方程"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "X 服从超几何分布（总体 8 个球、白球 3 个、抽取 2 个），E(X)=2·(3/8)=3/4。",
+   "answer": "3/4",
+   "checkpointTags": [
+    "超几何分布",
+    "离散型随机变量的均值（期望）",
+    "分布模型的综合应用"
+   ],
+   "id": "MOCK-DY8-MATH-XUANBI3-14",
+   "no": 14,
+   "options": [],
+   "paperId": "mock-dy8-math-xuanbi3",
+   "province": "未知",
+   "score": 5,
+   "source": "2025-2026学年度高二数学期末复习卷（选修三全册，省份卷面未标明）第14题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）",
+   "stem": "从一个装有 3 个白球和 5 个黑球的袋子中无放回地取球 2 次，每次取球 1 个，记 X 为取得白球的次数，则 E(X)=______。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第二章 随机变量及其分布",
+    "超几何分布",
+    "无放回取球",
+    "超几何分布期望"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) x̄=(2+3+4+5+6)/5=4，ȳ=(1+1.1+1.5+1.8+2.1)/5=1.5。Σ(xᵢ-x̄)(yᵢ-ȳ)=(-2)(-0.5)+(-1)(-0.4)+0·0+1·0.3+2·0.6=2.9，Σ(xᵢ-x̄)²=4+1+0+1+4=10，故 b̂=2.9/10=0.29，â=1.5-0.29·4=0.34，经验回归方程为 ŷ=0.29x+0.34。(2) 日营销费用 1000 元即 x=10（百元），ŷ=0.29·10+0.34=3.24，估计日销售量约为 3.24 百件。",
+   "answer": "(1) ŷ=0.29x+0.34；(2) 约 3.24 百件",
+   "checkpointTags": [
+    "一元线性回归模型与经验回归方程",
+    "最小二乘法与回归系数的求法",
+    "利用回归方程进行预测"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 300\" width=\"440\" height=\"300\"><rect width=\"440\" height=\"300\" fill=\"white\"/><defs><marker id=\"ax\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"black\"/></marker></defs><line x1=\"60\" y1=\"260\" x2=\"420\" y2=\"260\" stroke=\"black\" stroke-width=\"1.4\" marker-end=\"url(#ax)\"/><line x1=\"60\" y1=\"260\" x2=\"60\" y2=\"18\" stroke=\"black\" stroke-width=\"1.4\" marker-end=\"url(#ax)\"/><text x=\"405\" y=\"282\" font-size=\"15\" font-family=\"serif\">x/百元</text><text x=\"8\" y=\"30\" font-size=\"15\" font-family=\"serif\">y/百件</text><line x1=\"60.0\" y1=\"260\" x2=\"60.0\" y2=\"266\" stroke=\"black\"/><text x=\"60.0\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">0</text><line x1=\"108.6\" y1=\"260\" x2=\"108.6\" y2=\"266\" stroke=\"black\"/><text x=\"108.6\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">1</text><line x1=\"157.1\" y1=\"260\" x2=\"157.1\" y2=\"266\" stroke=\"black\"/><text x=\"157.1\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">2</text><line x1=\"205.7\" y1=\"260\" x2=\"205.7\" y2=\"266\" stroke=\"black\"/><text x=\"205.7\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">3</text><line x1=\"254.3\" y1=\"260\" x2=\"254.3\" y2=\"266\" stroke=\"black\"/><text x=\"254.3\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">4</text><line x1=\"302.9\" y1=\"260\" x2=\"302.9\" y2=\"266\" stroke=\"black\"/><text x=\"302.9\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">5</text><line x1=\"351.4\" y1=\"260\" x2=\"351.4\" y2=\"266\" stroke=\"black\"/><text x=\"351.4\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">6</text><line x1=\"400.0\" y1=\"260\" x2=\"400.0\" y2=\"266\" stroke=\"black\"/><text x=\"400.0\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">7</text><line x1=\"54\" y1=\"260.0\" x2=\"60\" y2=\"260.0\" stroke=\"black\"/><text x=\"48\" y=\"264.0\" font-size=\"13\" text-anchor=\"end\" font-family=\"serif\">0</text><line x1=\"60\" y1=\"260.0\" x2=\"400\" y2=\"260.0\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><line x1=\"54\" y1=\"215.8\" x2=\"60\" y2=\"215.8\" stroke=\"black\"/><text x=\"48\" y=\"219.8\" font-size=\"13\" text-anchor=\"end\" font-family=\"serif\">0.5</text><line x1=\"60\" y1=\"215.8\" x2=\"400\" y2=\"215.8\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><line x1=\"54\" y1=\"171.5\" x2=\"60\" y2=\"171.5\" stroke=\"black\"/><text x=\"48\" y=\"175.5\" font-size=\"13\" text-anchor=\"end\" font-family=\"serif\">1</text><line x1=\"60\" y1=\"171.5\" x2=\"400\" y2=\"171.5\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><line x1=\"54\" y1=\"127.3\" x2=\"60\" y2=\"127.3\" stroke=\"black\"/><text x=\"48\" y=\"131.3\" font-size=\"13\" text-anchor=\"end\" font-family=\"serif\">1.5</text><line x1=\"60\" y1=\"127.3\" x2=\"400\" y2=\"127.3\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><line x1=\"54\" y1=\"83.1\" x2=\"60\" y2=\"83.1\" stroke=\"black\"/><text x=\"48\" y=\"87.1\" font-size=\"13\" text-anchor=\"end\" font-family=\"serif\">2</text><line x1=\"60\" y1=\"83.1\" x2=\"400\" y2=\"83.1\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><line x1=\"54\" y1=\"38.8\" x2=\"60\" y2=\"38.8\" stroke=\"black\"/><text x=\"48\" y=\"42.8\" font-size=\"13\" text-anchor=\"end\" font-family=\"serif\">2.5</text><line x1=\"60\" y1=\"38.8\" x2=\"400\" y2=\"38.8\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><line x1=\"108.6\" y1=\"204.3\" x2=\"400.0\" y2=\"50.3\" stroke=\"black\" stroke-width=\"1.4\"/><text x=\"274\" y=\"43\" font-size=\"14\" font-family=\"serif\">ŷ=0.29x+0.34</text><circle cx=\"157.1\" cy=\"171.5\" r=\"4.5\" fill=\"black\"/><text x=\"165.1\" y=\"163.5\" font-size=\"12\" font-family=\"serif\">(2,1)</text><circle cx=\"205.7\" cy=\"162.7\" r=\"4.5\" fill=\"black\"/><text x=\"213.7\" y=\"154.7\" font-size=\"12\" font-family=\"serif\">(3,1.1)</text><circle cx=\"254.3\" cy=\"127.3\" r=\"4.5\" fill=\"black\"/><text x=\"262.3\" y=\"119.3\" font-size=\"12\" font-family=\"serif\">(4,1.5)</text><circle cx=\"302.9\" cy=\"100.8\" r=\"4.5\" fill=\"black\"/><text x=\"310.9\" y=\"92.8\" font-size=\"12\" font-family=\"serif\">(5,1.8)</text><circle cx=\"351.4\" cy=\"74.2\" r=\"4.5\" fill=\"black\"/><text x=\"359.4\" y=\"66.2\" font-size=\"12\" font-family=\"serif\">(6,2.1)</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 300\" width=\"440\" height=\"300\"><rect width=\"440\" height=\"300\" fill=\"white\"/><defs><marker id=\"ax\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"black\"/></marker></defs><line x1=\"60\" y1=\"260\" x2=\"420\" y2=\"260\" stroke=\"black\" stroke-width=\"1.4\" marker-end=\"url(#ax)\"/><line x1=\"60\" y1=\"260\" x2=\"60\" y2=\"18\" stroke=\"black\" stroke-width=\"1.4\" marker-end=\"url(#ax)\"/><text x=\"405\" y=\"282\" font-size=\"15\" font-family=\"serif\">x/百元</text><text x=\"8\" y=\"30\" font-size=\"15\" font-family=\"serif\">y/百件</text><line x1=\"60.0\" y1=\"260\" x2=\"60.0\" y2=\"266\" stroke=\"black\"/><text x=\"60.0\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">0</text><line x1=\"108.6\" y1=\"260\" x2=\"108.6\" y2=\"266\" stroke=\"black\"/><text x=\"108.6\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">1</text><line x1=\"157.1\" y1=\"260\" x2=\"157.1\" y2=\"266\" stroke=\"black\"/><text x=\"157.1\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">2</text><line x1=\"205.7\" y1=\"260\" x2=\"205.7\" y2=\"266\" stroke=\"black\"/><text x=\"205.7\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">3</text><line x1=\"254.3\" y1=\"260\" x2=\"254.3\" y2=\"266\" stroke=\"black\"/><text x=\"254.3\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">4</text><line x1=\"302.9\" y1=\"260\" x2=\"302.9\" y2=\"266\" stroke=\"black\"/><text x=\"302.9\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">5</text><line x1=\"351.4\" y1=\"260\" x2=\"351.4\" y2=\"266\" stroke=\"black\"/><text x=\"351.4\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">6</text><line x1=\"400.0\" y1=\"260\" x2=\"400.0\" y2=\"266\" stroke=\"black\"/><text x=\"400.0\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">7</text><line x1=\"54\" y1=\"260.0\" x2=\"60\" y2=\"260.0\" stroke=\"black\"/><text x=\"48\" y=\"264.0\" font-size=\"13\" text-anchor=\"end\" font-family=\"serif\">0</text><line x1=\"60\" y1=\"260.0\" x2=\"400\" y2=\"260.0\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><line x1=\"54\" y1=\"215.8\" x2=\"60\" y2=\"215.8\" stroke=\"black\"/><text x=\"48\" y=\"219.8\" font-size=\"13\" text-anchor=\"end\" font-family=\"serif\">0.5</text><line x1=\"60\" y1=\"215.8\" x2=\"400\" y2=\"215.8\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><line x1=\"54\" y1=\"171.5\" x2=\"60\" y2=\"171.5\" stroke=\"black\"/><text x=\"48\" y=\"175.5\" font-size=\"13\" text-anchor=\"end\" font-family=\"serif\">1</text><line x1=\"60\" y1=\"171.5\" x2=\"400\" y2=\"171.5\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><line x1=\"54\" y1=\"127.3\" x2=\"60\" y2=\"127.3\" stroke=\"black\"/><text x=\"48\" y=\"131.3\" font-size=\"13\" text-anchor=\"end\" font-family=\"serif\">1.5</text><line x1=\"60\" y1=\"127.3\" x2=\"400\" y2=\"127.3\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><line x1=\"54\" y1=\"83.1\" x2=\"60\" y2=\"83.1\" stroke=\"black\"/><text x=\"48\" y=\"87.1\" font-size=\"13\" text-anchor=\"end\" font-family=\"serif\">2</text><line x1=\"60\" y1=\"83.1\" x2=\"400\" y2=\"83.1\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><line x1=\"54\" y1=\"38.8\" x2=\"60\" y2=\"38.8\" stroke=\"black\"/><text x=\"48\" y=\"42.8\" font-size=\"13\" text-anchor=\"end\" font-family=\"serif\">2.5</text><line x1=\"60\" y1=\"38.8\" x2=\"400\" y2=\"38.8\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><line x1=\"108.6\" y1=\"204.3\" x2=\"400.0\" y2=\"50.3\" stroke=\"black\" stroke-width=\"1.4\"/><text x=\"274\" y=\"43\" font-size=\"14\" font-family=\"serif\">ŷ=0.29x+0.34</text><circle cx=\"157.1\" cy=\"171.5\" r=\"4.5\" fill=\"black\"/><text x=\"165.1\" y=\"163.5\" font-size=\"12\" font-family=\"serif\">(2,1)</text><circle cx=\"205.7\" cy=\"162.7\" r=\"4.5\" fill=\"black\"/><text x=\"213.7\" y=\"154.7\" font-size=\"12\" font-family=\"serif\">(3,1.1)</text><circle cx=\"254.3\" cy=\"127.3\" r=\"4.5\" fill=\"black\"/><text x=\"262.3\" y=\"119.3\" font-size=\"12\" font-family=\"serif\">(4,1.5)</text><circle cx=\"302.9\" cy=\"100.8\" r=\"4.5\" fill=\"black\"/><text x=\"310.9\" y=\"92.8\" font-size=\"12\" font-family=\"serif\">(5,1.8)</text><circle cx=\"351.4\" cy=\"74.2\" r=\"4.5\" fill=\"black\"/><text x=\"359.4\" y=\"66.2\" font-size=\"12\" font-family=\"serif\">(6,2.1)</text></svg>",
+   "id": "MOCK-DY8-MATH-XUANBI3-15",
+   "no": 15,
+   "options": [],
+   "paperId": "mock-dy8-math-xuanbi3",
+   "province": "未知",
+   "score": null,
+   "source": "2025-2026学年度高二数学期末复习卷（选修三全册，省份卷面未标明）第15题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）",
+   "stem": "端午节将至，某商家统计了去年某商品的日营销费用 x（单位：百元）与日销售量 y（单位：百件），为今年的营销方案制定提供相关的数据参考，得到的数据如下表：x 依次为 2，3，4，5，6 时，y 依次为 1，1.1，1.5，1.8，2.1。已知 y 与 x 线性相关。(1) 根据上表数据，求 y 关于 x 的经验回归方程；(2) 请利用 (1) 中的经验回归方程，试估计当今的日营销费用为 1000 元时，日销售量为多少百件。参考公式：经验回归直线 ŷ=b̂x+â 的斜率和截距的最小二乘估计公式分别为 b̂=[Σ(xᵢ-x̄)(yᵢ-ȳ)]/[Σ(xᵢ-x̄)²]=[Σxᵢyᵢ-nx̄ȳ]/[Σxᵢ²-nx̄²]，â=ȳ-b̂x̄。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第三章 成对数据的统计分析",
+    "经验回归方程",
+    "最小二乘法",
+    "回归预测"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "记 A₁，A₂，A₃ 分别表示此人选自甲、乙、丙地区，B 表示此人患流感。P(A₁)=5/10，P(A₂)=3/10，P(A₃)=2/10，P(B|A₁)=0.06，P(B|A₂)=0.05，P(B|A₃)=0.04。(1) 由全概率公式，P(B)=0.5·0.06+0.3·0.05+0.2·0.04=0.03+0.015+0.008=0.053。(2) P(A₁|B)=P(A₁)P(B|A₁)/P(B)=0.03/0.053=30/53。",
+   "answer": "(1) 0.053；(2) 30/53",
+   "checkpointTags": [
+    "全概率公式",
+    "贝叶斯公式 *",
+    "条件概率的概念与计算"
+   ],
+   "id": "MOCK-DY8-MATH-XUANBI3-16",
+   "no": 16,
+   "options": [],
+   "paperId": "mock-dy8-math-xuanbi3",
+   "province": "未知",
+   "score": null,
+   "source": "2025-2026学年度高二数学期末复习卷（选修三全册，省份卷面未标明）第16题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）",
+   "stem": "在甲、乙、丙三个地区爆发了流感，这三个地区分别有 6%、5%、4% 的人患了流感，假设这三个地区的人口数的比为 5:3:2，现从这三个地区中任意选取一个人。(1) 求这个人患流感的概率；(2) 如果此人患流感，求此人选自甲地区的概率。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第二章 条件概率与全概率公式",
+    "全概率公式",
+    "贝叶斯公式",
+    "条件概率"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) 把甲、乙捆绑成一个整体（内部 2 种顺序），与另外 3 人共 4 个单位任意排列，有 2·4!=48 种。(2) 每人有 3 种选择，由分步乘法计数原理共有 3⁵=243 种。(3) 先把 5 人分成 3 组（分组方式为 3+1+1 或 2+2+1）：3+1+1 型有 C(5,3)=10 种，2+2+1 型有 C(5,2)C(3,2)/2=15 种，共 25 种分组；再把 3 组分配到 3 个城市，有 3!=6 种。共有 25·6=150 种。",
+   "answer": "(1) 48 种；(2) 243 种；(3) 150 种",
+   "checkpointTags": [
+    "捆绑法与插空法",
+    "分步乘法计数原理",
+    "隔板法与分组分配问题"
+   ],
+   "id": "MOCK-DY8-MATH-XUANBI3-18",
+   "no": 18,
+   "options": [],
+   "paperId": "mock-dy8-math-xuanbi3",
+   "province": "未知",
+   "score": null,
+   "source": "2025-2026学年度高二数学期末复习卷（选修三全册，省份卷面未标明）第18题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）",
+   "stem": "甲乙丙丁戊五个同学：(1) 排成一排，甲乙相邻，共有多少种不同排列方法？(2) 去三个城市游览，每人只能去一个城市，可以有城市没人去，共有多少种不同游览方法？(3) 分配到三个城市参加活动，每个城市至少去一人，共有多少种不同分配方法？",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第一章 计数原理",
+    "捆绑法",
+    "分步乘法计数原理",
+    "分组分配问题"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) 样本中时长不少于 1 小时的人数为 (42+3+1)+(137+40+27)=250，占样本的 250/580。估计该地区 29000 名学生中时长不少于 1 小时的人数约为 29000·(250/580)=12500 人。(2) 各区间人数依次为 139，191，179，43，28，取组中值 0.25，0.75，1.25，1.75，2.25 估计平均时长为 (139·0.25+191·0.75+179·1.25+43·1.75+28·2.25)/580=540/580≈0.93，精确到 0.1 约为 0.9 小时。(3) 列 2·2 列联表：时长在 [1,2) 内优秀 45 人、不优秀 177 人；时长不在 [1,2) 内优秀 50 人、不优秀 308 人。χ²=580·(45·308-50·177)²/(95·485·222·358)≈3.976>3.841，故有 95% 的把握认为学业成绩优秀与日均体育锻炼时长不少于 1 小时且小于 2 小时有关。",
+   "answer": "(1) 约 12500 人；(2) 约 0.9 小时；(3) 有 95% 的把握认为有关",
+   "checkpointTags": [
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "分类变量与列联表",
+    "χ² 的计算与临界值比较",
+    "独立性检验的规范答题流程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"520\" height=\"320\" fill=\"white\"/><defs><marker id=\"ax19\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"black\"/></marker></defs><line x1=\"55\" y1=\"270\" x2=\"505\" y2=\"270\" stroke=\"black\" stroke-width=\"1.4\" marker-end=\"url(#ax19)\"/><line x1=\"55\" y1=\"270\" x2=\"55\" y2=\"25\" stroke=\"black\" stroke-width=\"1.4\" marker-end=\"url(#ax19)\"/><text x=\"10\" y=\"35\" font-size=\"14\" font-family=\"serif\">人数</text><rect x=\"330\" y=\"18\" width=\"16\" height=\"12\" fill=\"black\"/><text x=\"352\" y=\"29\" font-size=\"14\" font-family=\"serif\">优秀</text><rect x=\"410\" y=\"18\" width=\"16\" height=\"12\" fill=\"white\" stroke=\"black\"/><text x=\"432\" y=\"29\" font-size=\"14\" font-family=\"serif\">不优秀</text><text x=\"48\" y=\"274.0\" font-size=\"12\" text-anchor=\"end\" font-family=\"serif\">0</text><line x1=\"55\" y1=\"270.0\" x2=\"495\" y2=\"270.0\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><text x=\"48\" y=\"219.0\" font-size=\"12\" text-anchor=\"end\" font-family=\"serif\">40</text><line x1=\"55\" y1=\"215.0\" x2=\"495\" y2=\"215.0\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><text x=\"48\" y=\"164.0\" font-size=\"12\" text-anchor=\"end\" font-family=\"serif\">80</text><line x1=\"55\" y1=\"160.0\" x2=\"495\" y2=\"160.0\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><text x=\"48\" y=\"109.0\" font-size=\"12\" text-anchor=\"end\" font-family=\"serif\">120</text><line x1=\"55\" y1=\"105.0\" x2=\"495\" y2=\"105.0\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><text x=\"48\" y=\"54.0\" font-size=\"12\" text-anchor=\"end\" font-family=\"serif\">160</text><line x1=\"55\" y1=\"50.0\" x2=\"495\" y2=\"50.0\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><rect x=\"75\" y=\"263.1\" width=\"28\" height=\"6.9\" fill=\"black\"/><rect x=\"107\" y=\"85.8\" width=\"28\" height=\"184.2\" fill=\"white\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"89\" y=\"258.1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">5</text><text x=\"121\" y=\"80.8\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">134</text><text x=\"105\" y=\"292\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">[0,0.5)</text><rect x=\"163\" y=\"209.5\" width=\"28\" height=\"60.5\" fill=\"black\"/><rect x=\"195\" y=\"67.9\" width=\"28\" height=\"202.1\" fill=\"white\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"177\" y=\"204.5\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">44</text><text x=\"209\" y=\"62.9\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">147</text><text x=\"193\" y=\"292\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">[0.5,1)</text><rect x=\"251\" y=\"212.2\" width=\"28\" height=\"57.8\" fill=\"black\"/><rect x=\"283\" y=\"81.6\" width=\"28\" height=\"188.4\" fill=\"white\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"265\" y=\"207.2\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">42</text><text x=\"297\" y=\"76.6\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">137</text><text x=\"281\" y=\"292\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">[1,1.5)</text><rect x=\"339\" y=\"265.9\" width=\"28\" height=\"4.1\" fill=\"black\"/><rect x=\"371\" y=\"215.0\" width=\"28\" height=\"55.0\" fill=\"white\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"353\" y=\"260.9\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">3</text><text x=\"385\" y=\"210.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">40</text><text x=\"369\" y=\"292\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">[1.5,2)</text><rect x=\"427\" y=\"268.6\" width=\"28\" height=\"1.4\" fill=\"black\"/><rect x=\"459\" y=\"232.9\" width=\"28\" height=\"37.1\" fill=\"white\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"441\" y=\"263.6\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"473\" y=\"227.9\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">27</text><text x=\"457\" y=\"292\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">[2,2.5)</text><text x=\"430\" y=\"312\" font-size=\"13\" font-family=\"serif\">日均锻炼时长/小时</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 320\" width=\"520\" height=\"320\"><rect width=\"520\" height=\"320\" fill=\"white\"/><defs><marker id=\"ax19\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"black\"/></marker></defs><line x1=\"55\" y1=\"270\" x2=\"505\" y2=\"270\" stroke=\"black\" stroke-width=\"1.4\" marker-end=\"url(#ax19)\"/><line x1=\"55\" y1=\"270\" x2=\"55\" y2=\"25\" stroke=\"black\" stroke-width=\"1.4\" marker-end=\"url(#ax19)\"/><text x=\"10\" y=\"35\" font-size=\"14\" font-family=\"serif\">人数</text><rect x=\"330\" y=\"18\" width=\"16\" height=\"12\" fill=\"black\"/><text x=\"352\" y=\"29\" font-size=\"14\" font-family=\"serif\">优秀</text><rect x=\"410\" y=\"18\" width=\"16\" height=\"12\" fill=\"white\" stroke=\"black\"/><text x=\"432\" y=\"29\" font-size=\"14\" font-family=\"serif\">不优秀</text><text x=\"48\" y=\"274.0\" font-size=\"12\" text-anchor=\"end\" font-family=\"serif\">0</text><line x1=\"55\" y1=\"270.0\" x2=\"495\" y2=\"270.0\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><text x=\"48\" y=\"219.0\" font-size=\"12\" text-anchor=\"end\" font-family=\"serif\">40</text><line x1=\"55\" y1=\"215.0\" x2=\"495\" y2=\"215.0\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><text x=\"48\" y=\"164.0\" font-size=\"12\" text-anchor=\"end\" font-family=\"serif\">80</text><line x1=\"55\" y1=\"160.0\" x2=\"495\" y2=\"160.0\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><text x=\"48\" y=\"109.0\" font-size=\"12\" text-anchor=\"end\" font-family=\"serif\">120</text><line x1=\"55\" y1=\"105.0\" x2=\"495\" y2=\"105.0\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><text x=\"48\" y=\"54.0\" font-size=\"12\" text-anchor=\"end\" font-family=\"serif\">160</text><line x1=\"55\" y1=\"50.0\" x2=\"495\" y2=\"50.0\" stroke=\"#cccccc\" stroke-dasharray=\"3 3\"/><rect x=\"75\" y=\"263.1\" width=\"28\" height=\"6.9\" fill=\"black\"/><rect x=\"107\" y=\"85.8\" width=\"28\" height=\"184.2\" fill=\"white\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"89\" y=\"258.1\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">5</text><text x=\"121\" y=\"80.8\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">134</text><text x=\"105\" y=\"292\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">[0,0.5)</text><rect x=\"163\" y=\"209.5\" width=\"28\" height=\"60.5\" fill=\"black\"/><rect x=\"195\" y=\"67.9\" width=\"28\" height=\"202.1\" fill=\"white\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"177\" y=\"204.5\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">44</text><text x=\"209\" y=\"62.9\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">147</text><text x=\"193\" y=\"292\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">[0.5,1)</text><rect x=\"251\" y=\"212.2\" width=\"28\" height=\"57.8\" fill=\"black\"/><rect x=\"283\" y=\"81.6\" width=\"28\" height=\"188.4\" fill=\"white\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"265\" y=\"207.2\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">42</text><text x=\"297\" y=\"76.6\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">137</text><text x=\"281\" y=\"292\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">[1,1.5)</text><rect x=\"339\" y=\"265.9\" width=\"28\" height=\"4.1\" fill=\"black\"/><rect x=\"371\" y=\"215.0\" width=\"28\" height=\"55.0\" fill=\"white\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"353\" y=\"260.9\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">3</text><text x=\"385\" y=\"210.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">40</text><text x=\"369\" y=\"292\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">[1.5,2)</text><rect x=\"427\" y=\"268.6\" width=\"28\" height=\"1.4\" fill=\"black\"/><rect x=\"459\" y=\"232.9\" width=\"28\" height=\"37.1\" fill=\"white\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"441\" y=\"263.6\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"473\" y=\"227.9\" font-size=\"12\" text-anchor=\"middle\" font-family=\"serif\">27</text><text x=\"457\" y=\"292\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">[2,2.5)</text><text x=\"430\" y=\"312\" font-size=\"13\" font-family=\"serif\">日均锻炼时长/小时</text></svg>",
+   "id": "MOCK-DY8-MATH-XUANBI3-19",
+   "no": 19,
+   "options": [],
+   "paperId": "mock-dy8-math-xuanbi3",
+   "province": "未知",
+   "score": null,
+   "source": "2025-2026学年度高二数学期末复习卷（选修三全册，省份卷面未标明）第19题（抖音公开帖，试题页转录、无原答案，自制参考答案独立复算）",
+   "stem": "为了了解某地初中学生体育锻炼时长与学业成绩的关系，从该地区 29000 名学生中抽取 580 人，得到日均体育锻炼时长与学业成绩的数据如下表所示：时长在 [0,0.5)，[0.5,1)，[1,1.5)，[1.5,2)，[2,2.5)（单位：小时）内，学业成绩优秀的人数依次为 5，44，42，3，1，不优秀的人数依次为 134，147，137，40，27。(1) 该地区 29000 名学生中体育锻炼时长不少于 1 小时人数约为多少？(2) 估计该地区初中学生日均体育锻炼的时长（精确到 0.1）；(3) 是否有 95% 的把握认为学业成绩优秀与日均体育锻炼时长不少于 1 小时且小于 2 小时有关？（附：χ²=n(ad-bc)²/[(a+b)(c+d)(a+c)(b+d)]，其中 n=a+b+c+d，P(χ²≥3.841)≈0.05。）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册·第三章 成对数据的统计分析",
+    "用样本估计总体",
+    "分组数据平均数",
+    "列联表",
+    "独立性检验"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

@@ -1,0 +1,391 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-dy8-phys-nanjing-gaoyi",
+  "note": "南京市高一上学期期末物理试卷（2025-2026学年上学期，抖音公开帖手写答卷6页）；第1页未捕获（Q1-4缺页跳过），duration=75为江苏高一物理常规时长、待合入时核对",
+  "province": "江苏",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "独立复算与手写答案 B 一致：垂直河岸方向的位移（河宽）相同；沿 AC 轨迹时船相对静水做匀加速运动，该方向平均速度大于 v₀，故渡河时间较短，A 错、B 对。到达对岸时 AC 轨迹的垂直河岸分速度大于 v₀，而沿水流方向分速度相同，故合速率较大，C、D 错。",
+   "answer": "B",
+   "checkpointTags": [
+    "小船过河模型（最短时间与最短位移）",
+    "运动的合成与分解（等时性、独立性）",
+    "合运动轨迹的判断",
+    "位移公式 x=v₀t+½at²"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><line x1=\"40\" y1=\"180\" x2=\"330\" y2=\"180\"/><line x1=\"40\" y1=\"40\" x2=\"330\" y2=\"40\"/><path d=\"M70 180 Q120 110 185 40\" stroke-dasharray=\"6 4\"/><line x1=\"70\" y1=\"180\" x2=\"300\" y2=\"40\" stroke-dasharray=\"6 4\"/><line x1=\"70\" y1=\"180\" x2=\"70\" y2=\"120\"/><path d=\"M64 132 L70 118 L76 132\"/><line x1=\"215\" y1=\"150\" x2=\"285\" y2=\"150\"/><path d=\"M273 144 L287 150 L273 156\"/><text x=\"58\" y=\"200\" font-size=\"15\" fill=\"black\" stroke=\"none\">A</text><text x=\"180\" y=\"32\" font-size=\"15\" fill=\"black\" stroke=\"none\">C</text><text x=\"300\" y=\"32\" font-size=\"15\" fill=\"black\" stroke=\"none\">B</text><text x=\"76\" y=\"140\" font-size=\"15\" fill=\"black\" stroke=\"none\">v₀</text><text x=\"215\" y=\"140\" font-size=\"15\" fill=\"black\" stroke=\"none\">水流方向</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><line x1=\"40\" y1=\"180\" x2=\"330\" y2=\"180\"/><line x1=\"40\" y1=\"40\" x2=\"330\" y2=\"40\"/><path d=\"M70 180 Q120 110 185 40\" stroke-dasharray=\"6 4\"/><line x1=\"70\" y1=\"180\" x2=\"300\" y2=\"40\" stroke-dasharray=\"6 4\"/><line x1=\"70\" y1=\"180\" x2=\"70\" y2=\"120\"/><path d=\"M64 132 L70 118 L76 132\"/><line x1=\"215\" y1=\"150\" x2=\"285\" y2=\"150\"/><path d=\"M273 144 L287 150 L273 156\"/><text x=\"58\" y=\"200\" font-size=\"15\" fill=\"black\" stroke=\"none\">A</text><text x=\"180\" y=\"32\" font-size=\"15\" fill=\"black\" stroke=\"none\">C</text><text x=\"300\" y=\"32\" font-size=\"15\" fill=\"black\" stroke=\"none\">B</text><text x=\"76\" y=\"140\" font-size=\"15\" fill=\"black\" stroke=\"none\">v₀</text><text x=\"215\" y=\"140\" font-size=\"15\" fill=\"black\" stroke=\"none\">水流方向</text></g></svg>",
+   "id": "MOCK-DY8-PHYS-NANJING-GAOYI-05",
+   "no": 5,
+   "options": [
+    "A. 小船沿两条不同轨迹渡河的时间相同",
+    "B. 小船沿 AC 轨迹渡河的时间较小",
+    "C. 小船沿两条不同轨迹到达河对岸时的速率相同",
+    "D. 小船沿 AC 轨迹运动到达河对岸时的速率较小"
+   ],
+   "paperId": "mock-dy8-phys-nanjing-gaoyi",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京市高一上学期期末物理试卷（抖音公开帖手写答卷页，第2页）第5题",
+   "stem": "一只小船渡河，它相对于静水以初速度 v₀ 分别做匀速运动和匀加速运动，船头方向始终垂直于河岸，水流速度各处相同且恒定不变。运动轨迹如图所示，则（　）（图示转述：小船从 A 点出发，船头指向对岸；匀速运动的轨迹为直线 AB，匀加速运动的轨迹为曲线 AC，C 在 B 的上游一侧，水流方向向右）",
+   "subject": "物理",
+   "tags": [
+    "必修二·曲线运动",
+    "小船渡河",
+    "运动的合成与分解",
+    "匀加速运动"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "独立复算与手写答案 C 一致：弹簧秤读数等于弹簧所受拉力。下秤弹簧只承受砝码重力 3N，读数 3N；上秤弹簧承受下秤外壳重 1N 与砝码 3N 之和，读数 4N。故选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "胡克定律与弹簧问题",
+    "轻绳、轻杆、轻弹簧的弹力特点",
+    "共点力与平衡状态、平衡条件",
+    "作用力与反作用力"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><line x1=\"150\" y1=\"25\" x2=\"230\" y2=\"25\"/><rect x=\"178\" y=\"25\" width=\"24\" height=\"70\"/><rect x=\"178\" y=\"95\" width=\"24\" height=\"70\"/><rect x=\"168\" y=\"165\" width=\"44\" height=\"34\"/><text x=\"212\" y=\"65\" font-size=\"15\" fill=\"black\" stroke=\"none\">上秤</text><text x=\"212\" y=\"135\" font-size=\"15\" fill=\"black\" stroke=\"none\">下秤</text><text x=\"220\" y=\"188\" font-size=\"15\" fill=\"black\" stroke=\"none\">3N</text><text x=\"60\" y=\"110\" font-size=\"15\" fill=\"black\" stroke=\"none\">外壳重1N</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><line x1=\"150\" y1=\"25\" x2=\"230\" y2=\"25\"/><rect x=\"178\" y=\"25\" width=\"24\" height=\"70\"/><rect x=\"178\" y=\"95\" width=\"24\" height=\"70\"/><rect x=\"168\" y=\"165\" width=\"44\" height=\"34\"/><text x=\"212\" y=\"65\" font-size=\"15\" fill=\"black\" stroke=\"none\">上秤</text><text x=\"212\" y=\"135\" font-size=\"15\" fill=\"black\" stroke=\"none\">下秤</text><text x=\"220\" y=\"188\" font-size=\"15\" fill=\"black\" stroke=\"none\">3N</text><text x=\"60\" y=\"110\" font-size=\"15\" fill=\"black\" stroke=\"none\">外壳重1N</text></g></svg>",
+   "id": "MOCK-DY8-PHYS-NANJING-GAOYI-06",
+   "no": 6,
+   "options": [
+    "A. 5N，4N",
+    "B. 5N，3N",
+    "C. 4N，3N",
+    "D. 3N，3N"
+   ],
+   "paperId": "mock-dy8-phys-nanjing-gaoyi",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京市高一上学期期末物理试卷（抖音公开帖手写答卷页，第2页）第6题",
+   "stem": "实验室常用的弹簧秤如图甲所示，弹簧秤最大量程为 5N。弹簧的一端与拉杆、挂钩相连，另一端固定在外壳上的 O 点，外壳上固定一个圆环，整个外壳重为 1N，弹簧和拉杆的质量忽略不计。现将两弹簧秤以如图乙方式悬挂起来，下端挂一重为 3N 的砝码，则稳定后上、下两弹簧秤的读数分别为（　）（图示转述：图甲为弹簧秤结构，圆环在上、挂钩在下；图乙为两只相同的弹簧秤上下串联悬挂，下秤挂钩挂 3N 砝码）",
+   "subject": "物理",
+   "tags": [
+    "必修一·相互作用",
+    "弹簧秤读数",
+    "弹力",
+    "共点力平衡"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "独立复算与手写答案 D 一致：航天员做初速度为零的匀加速运动，x=½at² 可由 x、t 求出加速度 a=2x/t²，再由牛顿第二定律 m=F/a 求质量，必须同时知道 F、x、t。A、C 缺力，B 缺时间均无法求出加速度。故选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "牛顿第二定律的内容与表达式 F=ma",
+    "位移公式 x=v₀t+½at²",
+    "惯性及其量度（质量）",
+    "已知运动情况求受力"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><rect x=\"50\" y=\"60\" width=\"16\" height=\"110\"/><line x1=\"66\" y1=\"90\" x2=\"180\" y2=\"90\"/><circle cx=\"205\" cy=\"90\" r=\"24\"/><line x1=\"180\" y1=\"90\" x2=\"150\" y2=\"90\"/><path d=\"M162 84 L148 90 L162 96\"/><text x=\"38\" y=\"52\" font-size=\"15\" fill=\"black\" stroke=\"none\">舱壁</text><text x=\"120\" y=\"78\" font-size=\"15\" fill=\"black\" stroke=\"none\">恒定拉力F</text><text x=\"188\" y=\"132\" font-size=\"15\" fill=\"black\" stroke=\"none\">航天员</text><text x=\"120\" y=\"190\" font-size=\"15\" fill=\"black\" stroke=\"none\">位移x，时间t</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><rect x=\"50\" y=\"60\" width=\"16\" height=\"110\"/><line x1=\"66\" y1=\"90\" x2=\"180\" y2=\"90\"/><circle cx=\"205\" cy=\"90\" r=\"24\"/><line x1=\"180\" y1=\"90\" x2=\"150\" y2=\"90\"/><path d=\"M162 84 L148 90 L162 96\"/><text x=\"38\" y=\"52\" font-size=\"15\" fill=\"black\" stroke=\"none\">舱壁</text><text x=\"120\" y=\"78\" font-size=\"15\" fill=\"black\" stroke=\"none\">恒定拉力F</text><text x=\"188\" y=\"132\" font-size=\"15\" fill=\"black\" stroke=\"none\">航天员</text><text x=\"120\" y=\"190\" font-size=\"15\" fill=\"black\" stroke=\"none\">位移x，时间t</text></g></svg>",
+   "id": "MOCK-DY8-PHYS-NANJING-GAOYI-07",
+   "no": 7,
+   "options": [
+    "A. 航天员返回到舱壁的位移 x、时间 t",
+    "B. 恒力 F、航天员返回到舱壁的位移 x",
+    "C. 航天员返回到舱壁的速度 v、位移 x、时间 t",
+    "D. 恒力 F、航天员返回到舱壁的位移 x、时间 t"
+   ],
+   "paperId": "mock-dy8-phys-nanjing-gaoyi",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京市高一上学期期末物理试卷（抖音公开帖手写答卷页，第2页）第7题",
+   "stem": "如图所示为太空中进行测量质量的实验：航天员把自己固定在支架的一端，另外一名航天员将支架拉开到指定的位置。松手后，支架拉着航天员从静止返回到舱壁，支架能够产生一个恒定的拉力 F。下列选项中哪组物理量能够算出航天员的质量（　）",
+   "subject": "物理",
+   "tags": [
+    "必修一·牛顿运动定律",
+    "牛顿第二定律",
+    "太空测质量",
+    "匀加速运动"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "独立复算与手写答案 A 一致：货物相对车厢静止，m 对车厢压力 N=mgcosθ，θ 增大时变小，A 对；m 所受静摩擦力 f=mgsinθ，随 θ 增大而变大，C 错；整车对地面压力等于总重力 (M+m)g 不变，B 错；系统水平方向无外力，M 受地面摩擦力为零不变，D 错。",
+   "answer": "A",
+   "checkpointTags": [
+    "动态平衡的解析法 *",
+    "力的分解（按效果分解）",
+    "静摩擦力的特点与取值范围",
+    "整体法与隔离法的选择"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><line x1=\"30\" y1=\"185\" x2=\"340\" y2=\"185\"/><path d=\"M70 175 L230 105 L230 175 Z\"/><rect x=\"205\" y=\"72\" width=\"52\" height=\"30\" transform=\"rotate(-24 231 87)\"/><circle cx=\"110\" cy=\"178\" r=\"13\"/><circle cx=\"215\" cy=\"178\" r=\"13\"/><rect x=\"255\" y=\"105\" width=\"55\" height=\"70\"/><text x=\"222\" y=\"92\" font-size=\"15\" fill=\"black\" stroke=\"none\">m</text><text x=\"120\" y=\"165\" font-size=\"15\" fill=\"black\" stroke=\"none\">θ</text><text x=\"268\" y=\"145\" font-size=\"15\" fill=\"black\" stroke=\"none\">M</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><line x1=\"30\" y1=\"185\" x2=\"340\" y2=\"185\"/><path d=\"M70 175 L230 105 L230 175 Z\"/><rect x=\"205\" y=\"72\" width=\"52\" height=\"30\" transform=\"rotate(-24 231 87)\"/><circle cx=\"110\" cy=\"178\" r=\"13\"/><circle cx=\"215\" cy=\"178\" r=\"13\"/><rect x=\"255\" y=\"105\" width=\"55\" height=\"70\"/><text x=\"222\" y=\"92\" font-size=\"15\" fill=\"black\" stroke=\"none\">m</text><text x=\"120\" y=\"165\" font-size=\"15\" fill=\"black\" stroke=\"none\">θ</text><text x=\"268\" y=\"145\" font-size=\"15\" fill=\"black\" stroke=\"none\">M</text></g></svg>",
+   "id": "MOCK-DY8-PHYS-NANJING-GAOYI-08",
+   "no": 8,
+   "options": [
+    "A. m 对车厢的压力变小",
+    "B. M 对地面的压力变小",
+    "C. m 受到的摩擦力变小",
+    "D. M 受到的摩擦力变小"
+   ],
+   "paperId": "mock-dy8-phys-nanjing-gaoyi",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京市高一上学期期末物理试卷（抖音公开帖手写答卷页，第2页）第8题",
+   "stem": "如图所示，自动卸货车 M 静止在水平地面上，车厢在液压机的作用下，倾角 θ 缓慢增大，货物 m 在该过程中相对车厢保持静止，下列说法正确的是（　）（图示转述：货车车厢向左下方倾斜，货物 m 静置于倾斜车厢上，倾角为 θ）",
+   "subject": "物理",
+   "tags": [
+    "必修一·相互作用",
+    "斜面平衡",
+    "动态平衡",
+    "整体法"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "独立复算与手写答案 C 一致：弹簧拉力向右大于最大静摩擦力。木箱向右加速时 A 需向右的合力，弹簧拉力与摩擦力之差可提供该加速度，A 可以；木箱向上加速或在物块上加重物都使支持力增大、最大静摩擦力增大，B、D 可以；木箱向下加速使支持力减小、最大静摩擦力减小，更不能静止，C 一定不可以。故选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "静摩擦力的特点与取值范围",
+    "超重与失重",
+    "牛顿第二定律的内容与表达式 F=ma",
+    "连接体问题（整体法求 a、隔离法求内力）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><rect x=\"45\" y=\"55\" width=\"275\" height=\"120\"/><rect x=\"95\" y=\"128\" width=\"72\" height=\"42\"/><path d=\"M167 149 h12 l6-10 l8 20 l8-20 l8 20 l8-20 l8 20 l6-10 h14\"/><text x=\"122\" y=\"155\" font-size=\"15\" fill=\"black\" stroke=\"none\">A</text><text x=\"235\" y=\"140\" font-size=\"15\" fill=\"black\" stroke=\"none\">弹簧拉A向右</text><text x=\"45\" y=\"200\" font-size=\"15\" fill=\"black\" stroke=\"none\">静止木箱</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><rect x=\"45\" y=\"55\" width=\"275\" height=\"120\"/><rect x=\"95\" y=\"128\" width=\"72\" height=\"42\"/><path d=\"M167 149 h12 l6-10 l8 20 l8-20 l8 20 l8-20 l8 20 l6-10 h14\"/><text x=\"122\" y=\"155\" font-size=\"15\" fill=\"black\" stroke=\"none\">A</text><text x=\"235\" y=\"140\" font-size=\"15\" fill=\"black\" stroke=\"none\">弹簧拉A向右</text><text x=\"45\" y=\"200\" font-size=\"15\" fill=\"black\" stroke=\"none\">静止木箱</text></g></svg>",
+   "id": "MOCK-DY8-PHYS-NANJING-GAOYI-09",
+   "no": 9,
+   "options": [
+    "A. 让木箱向右加速",
+    "B. 让木箱向上加速",
+    "C. 让木箱向下加速",
+    "D. 在物块上加重物"
+   ],
+   "paperId": "mock-dy8-phys-nanjing-gaoyi",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京市高一上学期期末物理试卷（抖音公开帖手写答卷页，第2页）第9题",
+   "stem": "如图，物块 A 放在一个静止的木箱内，由于 A 受到弹簧拉力大于最大静摩擦力而不能保持静止，设最大静摩擦力等于滑动摩擦力。要使 A 相对木箱静止不动，下列情况中一定不可以的是（　）（图示转述：木箱静止，物块 A 在箱底，右侧弹簧一端连 A、另一端固定在木箱右壁，弹簧拉 A 向右）",
+   "subject": "物理",
+   "tags": [
+    "必修一·牛顿运动定律",
+    "最大静摩擦力",
+    "超重与失重",
+    "连接体"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "独立复算与手写答案 B 一致：甲到最高点用时 t=v₁/g。此时甲、乙竖直方向距离为 v₁²/g，水平方向距离为 v₂v₁/g，故 tanα=v₁/v₂；乙的速度水平分量为 v₂、竖直分量为 gt=v₁，故 tanβ=v₁/v₂。于是 α=β，选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "竖直上抛运动的全程法与分段法",
+    "平抛的速度规律与速度偏角、位移偏角",
+    "平抛的位移规律",
+    "参考系的选择与相对运动初步"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><circle cx=\"110\" cy=\"70\" r=\"24\"/><circle cx=\"245\" cy=\"125\" r=\"24\"/><line x1=\"110\" y1=\"46\" x2=\"110\" y2=\"18\"/><path d=\"M104 30 L110 16 L116 30\"/><line x1=\"269\" y1=\"125\" x2=\"315\" y2=\"125\"/><path d=\"M303 119 L317 125 L303 131\"/><line x1=\"110\" y1=\"70\" x2=\"245\" y2=\"125\" stroke-dasharray=\"6 4\"/><text x=\"96\" y=\"76\" font-size=\"15\" fill=\"black\" stroke=\"none\">甲</text><text x=\"231\" y=\"131\" font-size=\"15\" fill=\"black\" stroke=\"none\">乙</text><text x=\"116\" y=\"30\" font-size=\"15\" fill=\"black\" stroke=\"none\">v₁</text><text x=\"290\" y=\"115\" font-size=\"15\" fill=\"black\" stroke=\"none\">v₂</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><circle cx=\"110\" cy=\"70\" r=\"24\"/><circle cx=\"245\" cy=\"125\" r=\"24\"/><line x1=\"110\" y1=\"46\" x2=\"110\" y2=\"18\"/><path d=\"M104 30 L110 16 L116 30\"/><line x1=\"269\" y1=\"125\" x2=\"315\" y2=\"125\"/><path d=\"M303 119 L317 125 L303 131\"/><line x1=\"110\" y1=\"70\" x2=\"245\" y2=\"125\" stroke-dasharray=\"6 4\"/><text x=\"96\" y=\"76\" font-size=\"15\" fill=\"black\" stroke=\"none\">甲</text><text x=\"231\" y=\"131\" font-size=\"15\" fill=\"black\" stroke=\"none\">乙</text><text x=\"116\" y=\"30\" font-size=\"15\" fill=\"black\" stroke=\"none\">v₁</text><text x=\"290\" y=\"115\" font-size=\"15\" fill=\"black\" stroke=\"none\">v₂</text></g></svg>",
+   "id": "MOCK-DY8-PHYS-NANJING-GAOYI-10",
+   "no": 10,
+   "options": [
+    "A. α 一定大于 β",
+    "B. α 一定等于 β",
+    "C. α 一定小于 β",
+    "D. α 与 β 的大小关系取决于 v₁、v₂ 的大小"
+   ],
+   "paperId": "mock-dy8-phys-nanjing-gaoyi",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京市高一上学期期末物理试卷（抖音公开帖手写答卷页，第3页）第10题",
+   "stem": "甲、乙两只篮球（可视为质点）同时从同一位置分别以初速度 v₁、v₂ 做竖直上抛和平抛运动，当甲运动到最高点时（乙仍在空中），设甲、乙两球的连线与水平面的夹角为 α，乙的速度和水平面的夹角为 β，则（　）",
+   "subject": "物理",
+   "tags": [
+    "必修二·抛体运动",
+    "竖直上抛",
+    "平抛运动",
+    "相对运动"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "独立复算与手写答案 C 一致：v≥2v₀ 时碳块全程匀加速，t₀ 内末速度 2v₀，加速度 a=2v₀/t₀，P、Q 距离 L=½at₀²=v₀t₀，A 错；摩擦力 f=ma=2mv₀/t₀，B 错；v=v₀ 时碳块加速 t₀/2 达到 v₀、走过 v₀t₀/4，其余 3v₀t₀/4 匀速用时 3t₀/4，总时间 5t₀/4，C 对；v=2v₀ 时痕迹长等于带与碳块位移差 2v₀t₀−v₀t₀=v₀t₀，D 错。",
+   "answer": "C",
+   "checkpointTags": [
+    "传送带模型初步",
+    "滑动摩擦力与公式 f=μN",
+    "位移公式 x=v₀t+½at²",
+    "已知受力情况求运动"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" width=\"360\" height=\"210\"><rect width=\"360\" height=\"210\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><circle cx=\"80\" cy=\"150\" r=\"34\"/><circle cx=\"250\" cy=\"150\" r=\"34\"/><line x1=\"80\" y1=\"116\" x2=\"250\" y2=\"116\"/><rect x=\"62\" y=\"92\" width=\"30\" height=\"24\"/><line x1=\"120\" y1=\"138\" x2=\"190\" y2=\"138\"/><path d=\"M178 132 L192 138 L178 144\"/><text x=\"70\" y=\"160\" font-size=\"15\" fill=\"black\" stroke=\"none\">P</text><text x=\"240\" y=\"160\" font-size=\"15\" fill=\"black\" stroke=\"none\">Q</text><text x=\"150\" y=\"130\" font-size=\"15\" fill=\"black\" stroke=\"none\">v</text><text x=\"40\" y=\"60\" font-size=\"15\" fill=\"black\" stroke=\"none\">图甲：传送带</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" width=\"360\" height=\"210\"><rect width=\"360\" height=\"210\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><circle cx=\"80\" cy=\"150\" r=\"34\"/><circle cx=\"250\" cy=\"150\" r=\"34\"/><line x1=\"80\" y1=\"116\" x2=\"250\" y2=\"116\"/><rect x=\"62\" y=\"92\" width=\"30\" height=\"24\"/><line x1=\"120\" y1=\"138\" x2=\"190\" y2=\"138\"/><path d=\"M178 132 L192 138 L178 144\"/><text x=\"70\" y=\"160\" font-size=\"15\" fill=\"black\" stroke=\"none\">P</text><text x=\"240\" y=\"160\" font-size=\"15\" fill=\"black\" stroke=\"none\">Q</text><text x=\"150\" y=\"130\" font-size=\"15\" fill=\"black\" stroke=\"none\">v</text><text x=\"40\" y=\"60\" font-size=\"15\" fill=\"black\" stroke=\"none\">图甲：传送带</text></g></svg>",
+   "id": "MOCK-DY8-PHYS-NANJING-GAOYI-11",
+   "no": 11,
+   "options": [
+    "A. P、Q 间的距离为 2v₀t₀",
+    "B. 小碳块与传送带间的摩擦力为 mv₀/t₀",
+    "C. 当传送带速度为 v₀ 时，小碳块运动的时间为 5t₀/4",
+    "D. 当传送带速度为 2v₀ 时，小碳块在传送带上的痕迹长为 2v₀t₀"
+   ],
+   "paperId": "mock-dy8-phys-nanjing-gaoyi",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京市高一上学期期末物理试卷（抖音公开帖手写答卷页，第3页）第11题",
+   "stem": "如图甲所示，水平传送带以速度 v 匀速运动，现将一质量为 m 的小碳块从传送带的左端 P 点由静止释放，运动到右端 Q 点所用的时间为 t。改变传送带的速度 v，小碳块的运动时间 t 也随之改变，测得 t 与 v 之间的关系如图乙所示，图中 ABC 段为曲线，CD 段为水平直线，m、t₀、v₀ 为已知量。下列说法正确的是（　）（图示转述：图甲传送带左端 P、右端 Q，带速 v 向右；图乙 t-v 图像中 B 点对应 v=v₀，C 点对应 v=2v₀、t=t₀，CD 段 t=t₀ 不变）",
+   "subject": "物理",
+   "tags": [
+    "必修一·牛顿运动定律",
+    "传送带模型",
+    "t-v图像",
+    "滑动摩擦力"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "独立复算与手写答案一致：(1)需 m≪M 才能近似认为拉力等于重物重力，②中 m/M 最大为 40/500=0.08，最符合条件；(2)相邻计数点间有 5 个打点间隔，T=5/50=0.10s，逐差法 a=[(s₃+s₄)−(s₁+s₂)]/(4T²)=[(4.18+4.75)−(3.00+3.60)]×10⁻²/(4×0.10²)=0.58m/s²；(3)描点连成斜率渐减的平滑曲线；(4)斜率减小→a 减小→由 F−f=ma 得 f 增大，同意。",
+   "answer": "(1)②；(2)T=0.10s，a=0.58m/s²；(3)v-t 图像为过各数据点、斜率逐渐减小的平滑曲线（t=0 时 v=0.08m/s，t=2.50s 时 v=0.24m/s，曲线渐趋平缓）；(4)同意。v-t 图像斜率表示加速度，斜率随速度增大而减小，即加速度减小；由 F−f=ma（F 为重物拉力近似恒定）知空气阻力 f 随速度增大而变大。",
+   "checkpointTags": [
+    "平衡摩擦力与槽码质量远小于小车质量的条件",
+    "打点计时器与纸带处理",
+    "由纸带求瞬时速度与加速度（逐差法）",
+    "v–t 图像的斜率与面积"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><path d=\"M45 150 L285 105\"/><rect x=\"165\" y=\"105\" width=\"52\" height=\"24\" transform=\"rotate(-10 191 117)\"/><circle cx=\"60\" cy=\"128\" r=\"13\"/><line x1=\"60\" y1=\"141\" x2=\"60\" y2=\"180\"/><rect x=\"42\" y=\"180\" width=\"36\" height=\"28\"/><rect x=\"235\" y=\"82\" width=\"62\" height=\"24\"/><line x1=\"217\" y1=\"112\" x2=\"330\" y2=\"112\"/><text x=\"150\" y=\"95\" font-size=\"15\" fill=\"black\" stroke=\"none\">小车</text><text x=\"235\" y=\"72\" font-size=\"15\" fill=\"black\" stroke=\"none\">打点计时器</text><text x=\"300\" y=\"132\" font-size=\"15\" fill=\"black\" stroke=\"none\">纸带</text><text x=\"18\" y=\"195\" font-size=\"15\" fill=\"black\" stroke=\"none\">重物</text><text x=\"40\" y=\"135\" font-size=\"15\" fill=\"black\" stroke=\"none\">滑轮</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><path d=\"M45 150 L285 105\"/><rect x=\"165\" y=\"105\" width=\"52\" height=\"24\" transform=\"rotate(-10 191 117)\"/><circle cx=\"60\" cy=\"128\" r=\"13\"/><line x1=\"60\" y1=\"141\" x2=\"60\" y2=\"180\"/><rect x=\"42\" y=\"180\" width=\"36\" height=\"28\"/><rect x=\"235\" y=\"82\" width=\"62\" height=\"24\"/><line x1=\"217\" y1=\"112\" x2=\"330\" y2=\"112\"/><text x=\"150\" y=\"95\" font-size=\"15\" fill=\"black\" stroke=\"none\">小车</text><text x=\"235\" y=\"72\" font-size=\"15\" fill=\"black\" stroke=\"none\">打点计时器</text><text x=\"300\" y=\"132\" font-size=\"15\" fill=\"black\" stroke=\"none\">纸带</text><text x=\"18\" y=\"195\" font-size=\"15\" fill=\"black\" stroke=\"none\">重物</text><text x=\"40\" y=\"135\" font-size=\"15\" fill=\"black\" stroke=\"none\">滑轮</text></g></svg>",
+   "id": "MOCK-DY8-PHYS-NANJING-GAOYI-12",
+   "no": 12,
+   "paperId": "mock-dy8-phys-nanjing-gaoyi",
+   "province": "江苏",
+   "score": 15,
+   "source": "南京市高一上学期期末物理试卷（抖音公开帖手写答卷页，第3页）第12题",
+   "stem": "某实验小组利用如图甲所示的实验装置探究加速度与力、质量的关系。（图示转述：图甲为带滑轮的倾斜长木板，小车在板上经纸带连打点计时器，细线绕过滑轮挂重物，木板右端垫垫块平衡摩擦力；图乙为纸带，计数点 0、1、2、3、4，相邻计数点间距依次为 s₁、s₂、s₃、s₄）\n(1)小车质量 M 和重物质量 m 分别选取下列四组值，选用哪一组值测量后所作出的图像较准确____。\n①M=500g，m 分别为 70g、100g、125g、150g；②M=500g，m 分别为 10g、20g、30g、40g；③M=200g，m 分别为 70g、75g、100g、125g；④M=200g，m 分别为 30g、40g、50g、60g。\n(2)图乙为打点计时器打出的部分纸带，打点计时器的频率为 50Hz，则相邻计数点的时间间隔 T=____s；若 s₁=3.00cm，s₂=3.60cm，s₃=4.18cm，s₄=4.75cm，则小车的加速度大小 a=____m/s²（结果均保留两位有效数字）；\n(3)某同学采用上述装置探究空气阻力与速度的关系，如图丙所示。实验时，平衡小车与木板之间的摩擦力后，在小车上安装一挡板，以增大空气对小车运动的阻力。（图丙转述：装置同图甲，小车上加装挡板）从纸带上选取若干计数点进行测量，计算得出各计数点的时间 t 与速度 v 的数据：t/s 依次为 0、0.50、1.00、1.50、2.00、2.50，v/(m·s⁻¹) 依次为 0.08、0.16、0.20、0.22、0.23、0.24。请根据实验数据在坐标纸中作出小车的 v-t 图像。\n(4)通过对实验结果的分析，该同学认为，随着运动速度的增大，小车所受的空气阻力将变大。你是否同意他的观点？请根据图像简要阐述理由。",
+   "subject": "物理",
+   "tags": [
+    "必修一·实验",
+    "探究加速度与力质量关系",
+    "打点计时器",
+    "v-t图像"
+   ],
+   "type": "实验",
+   "year": 2026
+  },
+  {
+   "analysis": "独立复算与手写答案一致：取向下为正，h=−v₀t+½gt²，即 15=−10t+5t²，解得 t=3s（舍负根）；落地速度 v=−v₀+gt=20m/s。(2)上升高度 v₀²/(2g)=5m，路程 s=15+2×5=25m。",
+   "answer": "(1)3s，落地速度大小 20m/s；(2)25m。",
+   "checkpointTags": [
+    "竖直上抛运动的全程法与分段法",
+    "自由落体与竖直上抛的综合计算",
+    "位移公式 x=v₀t+½at²",
+    "速度公式 v=v₀+at"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><line x1=\"60\" y1=\"195\" x2=\"320\" y2=\"195\"/><circle cx=\"150\" cy=\"70\" r=\"11\"/><line x1=\"150\" y1=\"59\" x2=\"150\" y2=\"25\"/><path d=\"M144 37 L150 23 L156 37\"/><line x1=\"105\" y1=\"70\" x2=\"105\" y2=\"195\"/><path d=\"M99 82 L105 68 L111 82\"/><path d=\"M99 183 L105 197 L111 183\"/><text x=\"160\" y=\"42\" font-size=\"15\" fill=\"black\" stroke=\"none\">10m/s</text><text x=\"62\" y=\"140\" font-size=\"15\" fill=\"black\" stroke=\"none\">15m</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><line x1=\"60\" y1=\"195\" x2=\"320\" y2=\"195\"/><circle cx=\"150\" cy=\"70\" r=\"11\"/><line x1=\"150\" y1=\"59\" x2=\"150\" y2=\"25\"/><path d=\"M144 37 L150 23 L156 37\"/><line x1=\"105\" y1=\"70\" x2=\"105\" y2=\"195\"/><path d=\"M99 82 L105 68 L111 82\"/><path d=\"M99 183 L105 197 L111 183\"/><text x=\"160\" y=\"42\" font-size=\"15\" fill=\"black\" stroke=\"none\">10m/s</text><text x=\"62\" y=\"140\" font-size=\"15\" fill=\"black\" stroke=\"none\">15m</text></g></svg>",
+   "id": "MOCK-DY8-PHYS-NANJING-GAOYI-13",
+   "no": 13,
+   "paperId": "mock-dy8-phys-nanjing-gaoyi",
+   "province": "江苏",
+   "score": 6,
+   "source": "南京市高一上学期期末物理试卷（抖音公开帖手写答卷页，第5页）第13题",
+   "stem": "将物块从 15m 高的平台上，以 10m/s 的速度竖直向上抛出，不计空气阻力，取重力加速度 g=10m/s²。（图示转述：物块在 15m 高平台边缘以 10m/s 竖直上抛）\n(1)求小球从抛出到落地所需时间及落地时的速度大小。\n(2)从抛出到落地所经历的路程是多少？",
+   "subject": "物理",
+   "tags": [
+    "必修一·匀变速直线运动",
+    "竖直上抛",
+    "全程法",
+    "路程与位移"
+   ],
+   "type": "计算",
+   "year": 2026
+  },
+  {
+   "analysis": "独立复算与手写答案一致：(1)匀速下滑 mgsinθ=μmgcosθ，μ=tan37°=0.75。(2)沿斜面向上：F−mgsinθ−μmgcosθ=ma，F=12+12+4=28N。(3)水平推力下支持力 N=mgcosθ+Fsinθ，沿斜面方向 Fcosθ−mgsinθ−μN=ma，即 0.8F−12−0.75(16+0.6F)=4，解得 F=80N。（手写稿第(3)问所列方程有省略/笔误，但结果 80N 经独立复算正确。）",
+   "answer": "(1)μ=0.75；(2)F=28N；(3)F=80N。",
+   "checkpointTags": [
+    "滑动摩擦力与公式 f=μN",
+    "正交分解法",
+    "牛顿第二定律的内容与表达式 F=ma",
+    "已知受力情况求运动"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><path d=\"M45 185 L320 185 L320 60 Z\"/><rect x=\"185\" y=\"88\" width=\"58\" height=\"34\" transform=\"rotate(-37 214 105)\"/><text x=\"205\" y=\"110\" font-size=\"15\" fill=\"black\" stroke=\"none\">2kg</text><text x=\"80\" y=\"178\" font-size=\"15\" fill=\"black\" stroke=\"none\">θ=37°</text><text x=\"120\" y=\"60\" font-size=\"15\" fill=\"black\" stroke=\"none\">固定斜面</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><path d=\"M45 185 L320 185 L320 60 Z\"/><rect x=\"185\" y=\"88\" width=\"58\" height=\"34\" transform=\"rotate(-37 214 105)\"/><text x=\"205\" y=\"110\" font-size=\"15\" fill=\"black\" stroke=\"none\">2kg</text><text x=\"80\" y=\"178\" font-size=\"15\" fill=\"black\" stroke=\"none\">θ=37°</text><text x=\"120\" y=\"60\" font-size=\"15\" fill=\"black\" stroke=\"none\">固定斜面</text></g></svg>",
+   "id": "MOCK-DY8-PHYS-NANJING-GAOYI-14",
+   "no": 14,
+   "paperId": "mock-dy8-phys-nanjing-gaoyi",
+   "province": "江苏",
+   "score": 10,
+   "source": "南京市高一上学期期末物理试卷（抖音公开帖手写答卷页，第5页）第14题",
+   "stem": "如图甲所示，质量为 2kg 的物体在倾角 θ=37° 的固定斜面上恰好做匀速直线运动。取重力加速度 g=10m/s²。求：（图示转述：图甲物体在斜面上匀速下滑；图乙沿斜面向上的力 F 拉物体；图丙水平向右的力 F 推物体，sin37°=0.6，cos37°=0.8）\n(1)物体与斜面间的动摩擦因数。\n(2)若施加如图乙所示的沿斜面向上的力 F，使物体沿斜面向上做加速度为 2m/s² 的匀加速运动，则 F 为多少？\n(3)若施加如图丙所示的水平向右的 F，使物体沿斜面向上做加速度为 2m/s² 的匀加速运动，则 F 又为多少？",
+   "subject": "物理",
+   "tags": [
+    "必修一·牛顿运动定律",
+    "斜面动力学",
+    "动摩擦因数",
+    "正交分解"
+   ],
+   "type": "计算",
+   "year": 2026
+  },
+  {
+   "analysis": "独立复算与手写答案一致：(1)平抛下落 1.8m 用时 t₁=√(2×1.8/10)=0.6s，竖直分速度 v_y=gt₁=6m/s，落地速度 v=√(3²+6²)=3√5m/s，tanθ=v_y/3=2。(2)反弹后竖直方向做竖直上抛，上升到最高点 0.8m（触网时速度水平即在最高点），由 0.8=½gt₂² 得 t₂=0.4s，总时间 t=0.6+0.4=1s。(3)水平距离 x=3×1=3m。",
+   "answer": "(1)3√5 m/s，方向与水平面成 θ 角斜向下，tanθ=2（θ≈63°）；(2)1s；(3)3m。",
+   "checkpointTags": [
+    "平抛运动的特点与分解方法",
+    "平抛的速度规律与速度偏角、位移偏角",
+    "平抛的位移规律",
+    "竖直上抛运动的全程法与分段法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><line x1=\"35\" y1=\"190\" x2=\"340\" y2=\"190\"/><circle cx=\"70\" cy=\"45\" r=\"10\"/><path d=\"M70 45 Q150 55 195 190\" stroke-dasharray=\"6 4\"/><path d=\"M195 190 Q255 105 310 140\" stroke-dasharray=\"6 4\"/><line x1=\"310\" y1=\"95\" x2=\"310\" y2=\"190\"/><circle cx=\"302\" cy=\"140\" r=\"9\"/><line x1=\"80\" y1=\"45\" x2=\"130\" y2=\"45\"/><path d=\"M118 39 L132 45 L118 51\"/><text x=\"135\" y=\"50\" font-size=\"15\" fill=\"black\" stroke=\"none\">3m/s</text><text x=\"45\" y=\"32\" font-size=\"15\" fill=\"black\" stroke=\"none\">1.8m</text><text x=\"312\" y=\"130\" font-size=\"15\" fill=\"black\" stroke=\"none\">网0.8m</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><line x1=\"35\" y1=\"190\" x2=\"340\" y2=\"190\"/><circle cx=\"70\" cy=\"45\" r=\"10\"/><path d=\"M70 45 Q150 55 195 190\" stroke-dasharray=\"6 4\"/><path d=\"M195 190 Q255 105 310 140\" stroke-dasharray=\"6 4\"/><line x1=\"310\" y1=\"95\" x2=\"310\" y2=\"190\"/><circle cx=\"302\" cy=\"140\" r=\"9\"/><line x1=\"80\" y1=\"45\" x2=\"130\" y2=\"45\"/><path d=\"M118 39 L132 45 L118 51\"/><text x=\"135\" y=\"50\" font-size=\"15\" fill=\"black\" stroke=\"none\">3m/s</text><text x=\"45\" y=\"32\" font-size=\"15\" fill=\"black\" stroke=\"none\">1.8m</text><text x=\"312\" y=\"130\" font-size=\"15\" fill=\"black\" stroke=\"none\">网0.8m</text></g></svg>",
+   "id": "MOCK-DY8-PHYS-NANJING-GAOYI-15",
+   "no": 15,
+   "paperId": "mock-dy8-phys-nanjing-gaoyi",
+   "province": "江苏",
+   "score": 12,
+   "source": "南京市高一上学期期末物理试卷（抖音公开帖手写答卷页，第5页）第15题",
+   "stem": "运动员将质量为 m 的网球（网球视为质点）从高度为 1.8m 处以 3m/s 的速度水平向右击出，假设网球与地面碰撞前后瞬间水平速度不变，反弹后，小球刚好沿水平方向击中距地面高度为 0.8m 中间隔隔离网某位置。取重力加速度 g=10m/s²，设小球和地面碰撞时间极短。求：（图示转述：网球从 1.8m 高处水平击出，做平抛落到地面反弹，再上升到 0.8m 高处恰水平击中隔离网）\n(1)网球落地时的速度大小和方向；\n(2)网球从击出到触网的时间；\n(3)运动员击球处距隔离网的水平距离。",
+   "subject": "物理",
+   "tags": [
+    "必修二·抛体运动",
+    "平抛运动",
+    "反弹",
+    "竖直上抛"
+   ],
+   "type": "计算",
+   "year": 2026
+  },
+  {
+   "analysis": "独立复算与手写答案一致：(1)木块恰静止在后壁，竖直方向摩擦力与重力平衡 μ₂N=m₂g，N=10/0.5=20N。(2)木块水平方向 N=m₂a 得 a=20m/s²；整体 F−μ₁(m₁+m₂)g=(m₁+m₂)a，F=0.7×30+3×20=81N。(3)撤力后木块在箱底减速 a₂=μ₂g=5m/s²，铁箱减速由 μ₁(m₁+m₂)g−μ₂m₂g=m₁a₁ 得 a₁=8m/s²，铁箱 0.75s 先停，位移 6²/(2×8)=2.25m；木块 1s 位移 6×1−½×5×1²=3.5m，相对距离 3.5−2.25=1.25m。",
+   "answer": "(1)N=20N；(2)F=81N；(3)1.25m。",
+   "checkpointTags": [
+    "整体法与隔离法的选择",
+    "连接体问题（整体法求 a、隔离法求内力）",
+    "滑动摩擦力与公式 f=μN",
+    "板块模型初步 *"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><rect x=\"70\" y=\"45\" width=\"230\" height=\"135\"/><rect x=\"70\" y=\"125\" width=\"26\" height=\"34\"/><line x1=\"45\" y1=\"180\" x2=\"340\" y2=\"180\"/><line x1=\"300\" y1=\"105\" x2=\"345\" y2=\"105\"/><path d=\"M333 99 L347 105 L333 111\"/><text x=\"76\" y=\"118\" font-size=\"15\" fill=\"black\" stroke=\"none\">m₂</text><text x=\"160\" y=\"80\" font-size=\"15\" fill=\"black\" stroke=\"none\">铁箱m₁</text><text x=\"322\" y=\"95\" font-size=\"15\" fill=\"black\" stroke=\"none\">F</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><rect x=\"70\" y=\"45\" width=\"230\" height=\"135\"/><rect x=\"70\" y=\"125\" width=\"26\" height=\"34\"/><line x1=\"45\" y1=\"180\" x2=\"340\" y2=\"180\"/><line x1=\"300\" y1=\"105\" x2=\"345\" y2=\"105\"/><path d=\"M333 99 L347 105 L333 111\"/><text x=\"76\" y=\"118\" font-size=\"15\" fill=\"black\" stroke=\"none\">m₂</text><text x=\"160\" y=\"80\" font-size=\"15\" fill=\"black\" stroke=\"none\">铁箱m₁</text><text x=\"322\" y=\"95\" font-size=\"15\" fill=\"black\" stroke=\"none\">F</text></g></svg>",
+   "id": "MOCK-DY8-PHYS-NANJING-GAOYI-16",
+   "no": 16,
+   "paperId": "mock-dy8-phys-nanjing-gaoyi",
+   "province": "江苏",
+   "score": 13,
+   "source": "南京市高一上学期期末物理试卷（抖音公开帖手写答卷页，第6页）第16题",
+   "stem": "如图，质量 m₁ 为 2kg 的一只长方体空铁箱在水平拉力 F 作用下沿水平面向右匀加速运动，铁箱与水平面间的动摩擦因数 μ₁ 为 0.7。这时铁箱内一个质量 m₂ 为 1kg 的木块恰好能静止在后壁上。木块与铁箱内壁间的动摩擦因数 μ₂ 为 0.5。设最大静摩擦力等于滑动摩擦力，取 g=10m/s²。（图示转述：铁箱在水平面上，右壁受水平拉力 F 向右，木块贴在铁箱左侧后壁上）\n(1)求木块对铁箱压力 N 的大小；\n(2)求水平拉力 F 的大小；\n(3)减小拉力 F 使木块沿铁箱左侧壁落到底部且不反弹，当铁箱的速度为 6m/s 时撤去拉力 F，求此后 1s 时间木块相对铁箱运动的距离。",
+   "subject": "物理",
+   "tags": [
+    "必修一·牛顿运动定律",
+    "整体法与隔离法",
+    "临界问题",
+    "板块模型"
+   ],
+   "type": "计算",
+   "year": 2026
+  }
+ ]
+}
