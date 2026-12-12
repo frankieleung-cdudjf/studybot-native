@@ -1,0 +1,691 @@
+{
+ "paper": {
+  "id": "mock-xhs12-math-xuanbi3-ch6",
+  "province": "全国",
+  "subject": "数学",
+  "year": 2025,
+  "duration": 120,
+  "totalScore": 150,
+  "title": "2025人教A版高中数学选必三单元卷 第六章 计数原理",
+  "answerNote": "图片f044-f048为试卷5页，无答案；全部自制参考答案并逐题独立复算，解析以「（自制参考答案）」开头。卷面未标注考试时长，按120分钟入库。入库22题全，跳过0题，分值合计150分。第8题书法图、第16题染色图、第18题空格图、第21题方格图均已转述入题干，其中第16、18、21题另带重绘figureSvg。第20题为条件任选题，参考答案选条件③（选①②同样得n=8）。"
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-01",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 1,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "在(1-2x)(1-x)^5的展开式中，x^3的系数为（　）",
+   "options": [
+    "A. 10",
+    "B. -10",
+    "C. 30",
+    "D. -30"
+   ],
+   "answer": "D",
+   "analysis": "（自制参考答案）(1-x)^5中x^2、x^3的系数分别为10、-10，故所求系数为-10+(-2)·10=-30。故选D。",
+   "tags": [
+    "选必三第六章·二项式定理",
+    "二项式定理与通项公式",
+    "组合与组合数公式",
+    "展开式系数",
+    "乘积展开"
+   ],
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "组合与组合数公式"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第1题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-02",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 2,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "教育部于2022年开展全国高校书记校长访企拓岗促就业专项行动，某市3所高校的校长计划拜访当地企业，共有4家企业可供选择。若每名校长拜访3家企业，每家企业至少接待1名校长，则不同的安排方法共有（　）",
+   "options": [
+    "A. 60种",
+    "B. 64种",
+    "C. 72种",
+    "D. 80种"
+   ],
+   "answer": "A",
+   "analysis": "（自制参考答案）每名校长恰有1家企业未拜访。按未拜访的企业计数：3名校长各有4种选择，共4^3种；其中3人未拜访同一家企业时该企业无人接待，有4种，应排除。故有64-4=60种。故选A。",
+   "tags": [
+    "选必三第六章·计数原理",
+    "计数原理与实际情境建模",
+    "排列组合综合应用题",
+    "补集思想",
+    "每家至少一人"
+   ],
+   "checkpointTags": [
+    "计数原理与实际情境建模",
+    "排列组合综合应用题"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第2题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-03",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 3,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "(1+x)(x+2/x)^4的展开式中，常数项为（　）",
+   "options": [
+    "A. 8",
+    "B. 16",
+    "C. 18",
+    "D. 24"
+   ],
+   "answer": "D",
+   "analysis": "（自制参考答案）(x+2/x)^4的通项指数为4-2k。常数项只能由1乘k=2的项得到：C(4,2)·2^2=24；x乘该展开式无x^(-1)项。故选D。",
+   "tags": [
+    "选必三第六章·二项式定理",
+    "二项式定理与通项公式",
+    "组合与组合数公式",
+    "常数项",
+    "通项公式"
+   ],
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "组合与组合数公式"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第3题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-04",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 4,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "若A(6,3)=m!·A(5,2)，则m=（　）",
+   "options": [
+    "A. 6",
+    "B. 5",
+    "C. 4",
+    "D. 3"
+   ],
+   "answer": "D",
+   "analysis": "（自制参考答案）A(6,3)=120，A(5,2)=20，故m!=6，m=3。故选D。",
+   "tags": [
+    "选必三第六章·排列",
+    "排列与排列数公式",
+    "简单的排列问题",
+    "排列数公式",
+    "阶乘"
+   ],
+   "checkpointTags": [
+    "排列与排列数公式",
+    "简单的排列问题"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第4题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-05",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 5,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "为庆祝共青团建团100周年，团市委就“为什么出发”“怎样走到现在”“如何走向未来”进行主题知识宣讲。现派4名团员去学习，每人参加一个主题，每个主题有人参加，则甲参加“如何走向未来”的安排有（　）",
+   "options": [
+    "A. 6种",
+    "B. 12种",
+    "C. 18种",
+    "D. 24种"
+   ],
+   "answer": "B",
+   "analysis": "（自制参考答案）甲已固定，其余3人参加3个主题且另外两个主题至少各有1人。总数3^3，减去某个指定主题无人参加的2^3（两个主题各一次），再加回两个主题均无人的1，得27-16+1=12种。故选B。",
+   "tags": [
+    "选必三第六章·计数原理",
+    "计数原理与实际情境建模",
+    "隔板法与分组分配问题",
+    "容斥原理",
+    "主题分配"
+   ],
+   "checkpointTags": [
+    "计数原理与实际情境建模",
+    "隔板法与分组分配问题"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第5题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-06",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 6,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "援鄂医护人员A，B，C，D，E，F共6人（其中A是队长）圆满完成抗击新冠肺炎疫情任务返回本地，他们受到当地群众与领导的热烈欢迎。当地媒体为了宣传他们的优秀事迹，让这6名医护人员和当地的一位领导共7人站成一排拍照，则领导和队长A相邻且不站两端，B与C相邻，B与D不相邻的排法种数为（　）。",
+   "options": [
+    "A. 120",
+    "B. 240",
+    "C. 288",
+    "D. 360"
+   ],
+   "answer": "B",
+   "analysis": "（自制参考答案）把领导与A看成一个整体、BC看成一个整体，共5个整体；领导与A的整体不在两端有3个位置，其余4个整体全排列，两个整体内部各2种顺序，得3·4!·2·2=288种。其中B与D相邻时，D、B、C按D-B-C或C-B-D成整体，与其余共4个整体且领导与A的整体不在两端，有2·3!·2·2=48种。故288-48=240种。故选B。",
+   "tags": [
+    "选必三第六章·排列",
+    "排列与排列数公式",
+    "排列组合综合应用题",
+    "简单的排列问题",
+    "相邻捆绑",
+    "不相邻问题",
+    "两端限制"
+   ],
+   "checkpointTags": [
+    "排列与排列数公式",
+    "排列组合综合应用题",
+    "简单的排列问题"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第6题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-07",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 7,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "用0，1，2，3，4，5这六个数字可以组成无重复数字的四位偶数有（　）",
+   "options": [
+    "A. 60个",
+    "B. 106个",
+    "C. 156个",
+    "D. 216个"
+   ],
+   "answer": "C",
+   "analysis": "（自制参考答案）个位为0时有A(5,3)=60个；个位为2或4时，个位2种、千位4种、中间两位A(4,2)=12种，共96个。合计156个。故选C。",
+   "tags": [
+    "选必三第六章·排列",
+    "排列与排列数公式",
+    "排列组合综合应用题",
+    "分类加法计数原理",
+    "数字排列",
+    "偶数",
+    "首位限制"
+   ],
+   "checkpointTags": [
+    "排列与排列数公式",
+    "排列组合综合应用题",
+    "分类加法计数原理"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第7题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-08",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 8,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "我国书法大体可分为篆、隶、楷、行、草五种书体，如图（五种书体的“国”字），现有5张分别写有一种书体的临摹纸，将其全部分给3名书法爱好者，每人至少1张，则不同的分法种数为（　）",
+   "options": [
+    "A. 60",
+    "B. 90",
+    "C. 120",
+    "D. 150"
+   ],
+   "answer": "D",
+   "analysis": "（自制参考答案）5张不同的纸分给3人且每人至少1张：先按3、1、1或2、2、1分组，分别为C(5,3)=10组、C(5,2)·C(3,2)/2=15组，共25组，再分给3人有3!种，共150种。故选D。",
+   "tags": [
+    "选必三第六章·分组分配",
+    "隔板法与分组分配问题",
+    "组合与组合数公式",
+    "排列组合综合应用题",
+    "不同元素分配",
+    "每人至少一张"
+   ],
+   "checkpointTags": [
+    "隔板法与分组分配问题",
+    "组合与组合数公式",
+    "排列组合综合应用题"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第8题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"340\" height=\"230\" fill=\"#ffffff\"/><rect x=\"8\" y=\"52\" width=\"58\" height=\"92\" rx=\"4\" fill=\"#fffdf5\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"37\" y=\"112\" font-size=\"42\" text-anchor=\"middle\" fill=\"#222\" font-family=\"serif\" font-weight=\"normal\">国</text><text x=\"37\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">篆书</text><rect x=\"74\" y=\"52\" width=\"58\" height=\"92\" rx=\"4\" fill=\"#fffdf5\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"103\" y=\"112\" font-size=\"42\" text-anchor=\"middle\" fill=\"#222\" font-family=\"serif\" font-weight=\"bold\">国</text><text x=\"103\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">隶书</text><rect x=\"140\" y=\"52\" width=\"58\" height=\"92\" rx=\"4\" fill=\"#fffdf5\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"169\" y=\"112\" font-size=\"42\" text-anchor=\"middle\" fill=\"#222\" font-family=\"serif\" font-weight=\"normal\">国</text><text x=\"169\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">楷书</text><rect x=\"206\" y=\"52\" width=\"58\" height=\"92\" rx=\"4\" fill=\"#fffdf5\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"0\" y=\"0\" font-size=\"42\" text-anchor=\"middle\" fill=\"#222\" font-family=\"cursive, serif\" transform=\"translate(235,112) skewX(-6)\">国</text><text x=\"235\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">行书</text><rect x=\"272\" y=\"52\" width=\"58\" height=\"92\" rx=\"4\" fill=\"#fffdf5\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"0\" y=\"0\" font-size=\"42\" text-anchor=\"middle\" fill=\"#222\" font-family=\"cursive, serif\" transform=\"translate(301,112) skewX(-12)\">国</text><text x=\"301\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">草书</text><text x=\"170\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">五种书体的“国”字</text><text x=\"170\" y=\"198\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#555\">篆、隶、楷、行、草五种书体临摹纸</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"340\" height=\"230\" fill=\"#ffffff\"/><rect x=\"8\" y=\"52\" width=\"58\" height=\"92\" rx=\"4\" fill=\"#fffdf5\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"37\" y=\"112\" font-size=\"42\" text-anchor=\"middle\" fill=\"#222\" font-family=\"serif\" font-weight=\"normal\">国</text><text x=\"37\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">篆书</text><rect x=\"74\" y=\"52\" width=\"58\" height=\"92\" rx=\"4\" fill=\"#fffdf5\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"103\" y=\"112\" font-size=\"42\" text-anchor=\"middle\" fill=\"#222\" font-family=\"serif\" font-weight=\"bold\">国</text><text x=\"103\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">隶书</text><rect x=\"140\" y=\"52\" width=\"58\" height=\"92\" rx=\"4\" fill=\"#fffdf5\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"169\" y=\"112\" font-size=\"42\" text-anchor=\"middle\" fill=\"#222\" font-family=\"serif\" font-weight=\"normal\">国</text><text x=\"169\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">楷书</text><rect x=\"206\" y=\"52\" width=\"58\" height=\"92\" rx=\"4\" fill=\"#fffdf5\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"0\" y=\"0\" font-size=\"42\" text-anchor=\"middle\" fill=\"#222\" font-family=\"cursive, serif\" transform=\"translate(235,112) skewX(-6)\">国</text><text x=\"235\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">行书</text><rect x=\"272\" y=\"52\" width=\"58\" height=\"92\" rx=\"4\" fill=\"#fffdf5\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"0\" y=\"0\" font-size=\"42\" text-anchor=\"middle\" fill=\"#222\" font-family=\"cursive, serif\" transform=\"translate(301,112) skewX(-12)\">国</text><text x=\"301\" y=\"168\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">草书</text><text x=\"170\" y=\"34\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">五种书体的“国”字</text><text x=\"170\" y=\"198\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#555\">篆、隶、楷、行、草五种书体临摹纸</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-09",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 9,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "已知二项式(∛x-3/x)^n的展开式中各项系数的和为-128，则下列结论正确的是（　）",
+   "options": [
+    "A. n=8",
+    "B. 展开式中二项式系数和为128",
+    "C. 展开式中x项的系数为21",
+    "D. 展开式中有3项有理项"
+   ],
+   "answer": "BD",
+   "analysis": "（自制参考答案）令x=1得(1-3)^n=-128，故n=7，A错误；二项式系数和为2^7=128，B正确。通项指数为(7-4k)/3，x项对应k=1，系数为C(7,1)·(-3)=-21，C错误。指数为整数时k=1，4，7，共3项有理项，D正确。故选BD。",
+   "tags": [
+    "选必三第六章·二项式定理",
+    "二项式定理与通项公式",
+    "赋值法求系数和",
+    "二项式系数的性质与最大值",
+    "系数和",
+    "有理项",
+    "赋值法"
+   ],
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "赋值法求系数和",
+    "二项式系数的性质与最大值"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第9题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-10",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 10,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "有一项活动，需在3名老师、8名男学生和5名女学生中选人参加，则下列结论正确的是（　）。",
+   "options": [
+    "A. 若只需1人参加，则有16种不同的选法",
+    "B. 若需老师、男学生、女学生各1人参加，则有16种不同的选法",
+    "C. 若需老师、男学生、女学生各1人参加，则有120种不同的选法",
+    "D. 若需1名老师、1名学生参加，则有16种不同的选法"
+   ],
+   "answer": "AC",
+   "analysis": "（自制参考答案）只选1人有3+8+5=16种，A正确；三类各1人有3·8·5=120种，B错误、C正确；1名老师、1名学生有3·13=39种，D错误。故选AC。",
+   "tags": [
+    "选必三第六章·计数原理",
+    "分类加法计数原理",
+    "分步乘法计数原理",
+    "计数原理与实际情境建模",
+    "分类加法",
+    "分步乘法"
+   ],
+   "checkpointTags": [
+    "分类加法计数原理",
+    "分步乘法计数原理",
+    "计数原理与实际情境建模"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第10题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-11",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 11,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "下列说法正确的是（　）",
+   "options": [
+    "A. 若(2x-1)^10=a0+a1x+a2x^2+…+a10x^10，则|a1|+|a2|+…+|a10|=3^10-1",
+    "B. 1.05^10精确到0.1的近似值为1.6",
+    "C. 55^55被8除的余数为1",
+    "D. C(9,1)(1+x)^8+C(9,2)(1+x)^7+C(9,8)(1+x)+C(9,9)(1+x)^0的展开式中含x^3项的系数为5292"
+   ],
+   "answer": "AB",
+   "analysis": "（自制参考答案）A：各项系数绝对值之和为(2+1)^10=3^10，a0=1，故|a1|+…+|a10|=3^10-1，正确。B：1.05^10=(1+0.05)^10，用二项式定理估算约为1.629，精确到0.1为1.6，正确。C：55除以8余7，55^55除以8的余数与7^55相同，7^2除以8余1，故余数为7，错误。D：x^3系数为C(9,1)C(8,3)+C(9,2)C(7,3)=504+1260=1764，错误。故选AB。",
+   "tags": [
+    "选必三第六章·二项式定理",
+    "二项式定理与通项公式",
+    "赋值法求系数和",
+    "二项展开式的综合问题（整除、近似）*",
+    "系数绝对值和",
+    "近似计算",
+    "整除余数"
+   ],
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "赋值法求系数和",
+    "二项展开式的综合问题（整除、近似）*"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第11题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-12",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 12,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "下面结论正确的是（　）",
+   "options": [
+    "A. 有4个不同的小球，放入编号为1，2，3，4的盒子，每个盒中仅放一球的放法共有24种",
+    "B. 有4个相同的小球，放入编号为1，2，3，4的盒子，恰有两个空盒的放法共有18种",
+    "C. 有8个相同的小球，放入编号为1，2，3，4的盒子，每个盒中所放球的个数不限的放法共有35种",
+    "D. 有8个相同的小球，放入编号为1，2，3，4的盒子，每个盒中不空的放法共有35种"
+   ],
+   "answer": "ABD",
+   "analysis": "（自制参考答案）A：4!=24，正确。B：选2个盒子放球有C(4,2)=6种，4个相同小球放入2个盒子且均非空有3种，共18种，正确。C：8个相同小球放入4个不同盒子可空，用隔板法有C(11,3)=165种，错误。D：每盒不空，先每盒放1个，余下4个任意放入，用隔板法有C(7,3)=35种，正确。故选ABD。",
+   "tags": [
+    "选必三第六章·小球盒子",
+    "隔板法与分组分配问题",
+    "组合与组合数公式",
+    "排列组合综合应用题",
+    "相同元素分配",
+    "隔板法",
+    "空盒"
+   ],
+   "checkpointTags": [
+    "隔板法与分组分配问题",
+    "组合与组合数公式",
+    "排列组合综合应用题"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第12题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-13",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 13,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "若(3x-1/x)^n展开式的二项式系数之和为64，则展开式的常数项为________。",
+   "options": null,
+   "answer": "-540",
+   "analysis": "（自制参考答案）2^n=64，n=6。通项为C(6,k)(3x)^(6-k)(-1/x)^k，指数6-2k=0得k=3，常数项为C(6,3)·3^3·(-1)^3=-540。",
+   "tags": [
+    "选必三第六章·二项式定理",
+    "二项式定理与通项公式",
+    "二项式系数的性质与最大值",
+    "常数项",
+    "二项式系数和"
+   ],
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "二项式系数的性质与最大值"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第13题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-14",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 14,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "我校去年11月份，高二年级有9人参加了赴日本交流访问团，其中3人只会唱歌，2人只会跳舞，其余4人既能唱歌又能跳舞。现要从中选6人上台表演，3人唱歌，3人跳舞，有________种不同的选法。",
+   "options": null,
+   "answer": "216",
+   "analysis": "（自制参考答案）按既会唱歌又会跳舞的4人中派去唱歌、跳舞的人数分类计数（只会唱歌3人、只会跳舞2人补足名额），各情形分别为20、120、72、4种，合计216种。",
+   "tags": [
+    "选必三第六章·组合",
+    "组合与组合数公式",
+    "排列组合综合应用题",
+    "分类加法计数原理",
+    "分类计数",
+    "人员选派"
+   ],
+   "checkpointTags": [
+    "组合与组合数公式",
+    "排列组合综合应用题",
+    "分类加法计数原理"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第14题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-15",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 15,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "(1+x+1/x)^6的展开式中常数项为________。",
+   "options": null,
+   "answer": "141",
+   "analysis": "（自制参考答案）设取x、1/x、1的因子个数分别为a、b、c，则a=b，a+b+c=6。a=0，1，2，3时项数分别为1、30、90、20，合计141。",
+   "tags": [
+    "选必三第六章·二项式定理",
+    "三项展开式初步 *",
+    "二项式定理与通项公式",
+    "三项展开",
+    "常数项"
+   ],
+   "checkpointTags": [
+    "三项展开式初步 *",
+    "二项式定理与通项公式"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第15题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-16",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 16,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "给图中A，B，C，D，E，F六个区域进行染色，每个区域只染一种颜色，且相邻的区域不同色。若有5种颜色可供选择，则共有________种不同的染色方案。图示转述：A为中心圆，B、C、D、E依次位于其右、下、左、上并构成环形相邻关系，F为包围B、C、D、E的外层环形区域，与B、C、D、E均相邻，与A不相邻。",
+   "options": null,
+   "answer": "780",
+   "analysis": "（自制参考答案）A、F均与B、C、D、E相邻，A与F不相邻。若A、F同色：5种选色，B、C、D、E成四边环用其余4色染色有84种，共420种。若A、F异色：5·4=20种选色，环用其余3色染色有18种，共360种。合计780种。",
+   "tags": [
+    "选必三第六章·涂色问题",
+    "计数原理与实际情境建模",
+    "排列组合综合应用题",
+    "区域染色",
+    "分类讨论"
+   ],
+   "checkpointTags": [
+    "计数原理与实际情境建模",
+    "排列组合综合应用题"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第16题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"340\" height=\"230\" fill=\"#ffffff\"/><circle cx=\"170\" cy=\"115\" r=\"98\" fill=\"#f7f7f7\" stroke=\"#333\" stroke-width=\"1.4\"/><circle cx=\"170\" cy=\"115\" r=\"66\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"91.0\" x2=\"216.7\" y2=\"68.3\" stroke=\"#333\" stroke-width=\"1.4\"/><line x1=\"146.0\" y1=\"91.0\" x2=\"123.3\" y2=\"68.3\" stroke=\"#333\" stroke-width=\"1.4\"/><line x1=\"146.0\" y1=\"139.0\" x2=\"123.3\" y2=\"161.7\" stroke=\"#333\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"139.0\" x2=\"216.7\" y2=\"161.7\" stroke=\"#333\" stroke-width=\"1.4\"/><circle cx=\"170\" cy=\"115\" r=\"34\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.4\"/><text x=\"170\" y=\"121\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">A</text><text x=\"220\" y=\"121\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">B</text><text x=\"170\" y=\"171\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">C</text><text x=\"120\" y=\"121\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">D</text><text x=\"170\" y=\"71\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">E</text><text x=\"252\" y=\"49\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">F</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"340\" height=\"230\" fill=\"#ffffff\"/><circle cx=\"170\" cy=\"115\" r=\"98\" fill=\"#f7f7f7\" stroke=\"#333\" stroke-width=\"1.4\"/><circle cx=\"170\" cy=\"115\" r=\"66\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"91.0\" x2=\"216.7\" y2=\"68.3\" stroke=\"#333\" stroke-width=\"1.4\"/><line x1=\"146.0\" y1=\"91.0\" x2=\"123.3\" y2=\"68.3\" stroke=\"#333\" stroke-width=\"1.4\"/><line x1=\"146.0\" y1=\"139.0\" x2=\"123.3\" y2=\"161.7\" stroke=\"#333\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"139.0\" x2=\"216.7\" y2=\"161.7\" stroke=\"#333\" stroke-width=\"1.4\"/><circle cx=\"170\" cy=\"115\" r=\"34\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.4\"/><text x=\"170\" y=\"121\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">A</text><text x=\"220\" y=\"121\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">B</text><text x=\"170\" y=\"171\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">C</text><text x=\"120\" y=\"121\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">D</text><text x=\"170\" y=\"71\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">E</text><text x=\"252\" y=\"49\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">F</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-17",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 17,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 10,
+   "stem": "将4个不同的小球放入2个不同的袋子中。(1)若每个袋子中放2个小球，有多少种放法？(2)若每个袋子中至少放1个小球，有多少种放法？",
+   "options": null,
+   "answer": "(1)6种；(2)14种",
+   "analysis": "（自制参考答案）(1)从4个小球中选2个放入第一个袋子，其余放入第二个袋子，有C(4,2)=6种。(2)每个小球有2个袋子可选，共2^4=16种，减去全部放入同一袋子的2种，得14种。",
+   "tags": [
+    "选必三第六章·分组分配",
+    "隔板法与分组分配问题",
+    "组合与组合数公式",
+    "分步乘法计数原理",
+    "不同小球入袋",
+    "至少一个"
+   ],
+   "checkpointTags": [
+    "隔板法与分组分配问题",
+    "组合与组合数公式",
+    "分步乘法计数原理"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第17题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-18",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 18,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "(1)①计算：[A(5,2)+C(5,2)]/[A(3,3)-A(4,2)]；②已知C(17,3x)=C(17,2x+2)（x∈N*），求x。(2)一场小型晚会有2个唱歌节目和3个相声节目，要求排出一个节目单。①3个相声节目要排在一起，有多少种排法？（结果用数值表示）②2个唱歌节目不相邻，有多少种排法？（结果用数值表示）(3)如图，从左到右共有5个空格，用4种不同颜色给5个空格涂色，要求相邻空格用不同的颜色涂色，一共有多少种涂色方案？（结果用数值表示）",
+   "options": null,
+   "answer": "(1)①-5；②x=2或x=3。(2)①36种；②72种。(3)324种",
+   "analysis": "（自制参考答案）(1)①分子为20+10=30，分母为6-12=-6，结果为-5。②由组合数性质，3x=2x+2或3x+(2x+2)=17，解得x=2或x=3，均符合x∈N*。(2)①3个相声捆绑成整体，与2个唱歌共3个元素全排列，整体内部3!种，共3!·3!=36种。②先排3个相声有3!种，4个空档中选2个按顺序插入唱歌节目有A(4,2)=12种，共72种。(3)第一个空格4种颜色，其后每个空格均有3种颜色，共4·3^4=324种。",
+   "tags": [
+    "选必三第六章·排列组合",
+    "排列与排列数公式",
+    "组合数的性质",
+    "排列组合综合应用题",
+    "组合数性质",
+    "捆绑法",
+    "插空法",
+    "涂色"
+   ],
+   "checkpointTags": [
+    "排列与排列数公式",
+    "组合数的性质",
+    "排列组合综合应用题"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第18题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"340\" height=\"230\" fill=\"#ffffff\"/><rect x=\"30\" y=\"82\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"86\" y=\"82\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"142\" y=\"82\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"198\" y=\"82\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"254\" y=\"82\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"170\" y=\"60\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#222\">从左到右共5个空格</text><text x=\"170\" y=\"172\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#555\">相邻空格用不同的颜色涂色（共4种颜色）</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"340\" height=\"230\" fill=\"#ffffff\"/><rect x=\"30\" y=\"82\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"86\" y=\"82\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"142\" y=\"82\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"198\" y=\"82\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.5\"/><rect x=\"254\" y=\"82\" width=\"56\" height=\"56\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"170\" y=\"60\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#222\">从左到右共5个空格</text><text x=\"170\" y=\"172\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#555\">相邻空格用不同的颜色涂色（共4种颜色）</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-19",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 19,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "(1-2x)^2022=a0+a1x+a2x^2+…+a2022x^2022（x∈R）。求：(1)a0+a1+a2+…+a2022；(2)a1+a3+a5+…+a2021；(3)|a0|+|a1|+|a2|+…+|a2022|；(4)展开式中二项式系数和以及偶数项的二项式系数和；(5)求展开式二项式系数最大的项是第几项？(6)a1+2a2+3a3+…+2022a2022。",
+   "options": null,
+   "answer": "(1)1；(2)(1-3^2022)/2；(3)3^2022；(4)二项式系数和2^2022，偶数项二项式系数和2^2021；(5)第1012项；(6)4044",
+   "analysis": "（自制参考答案）记f(x)=(1-2x)^2022。(1)f(1)=1。(2)[f(1)-f(-1)]/2=(1-3^2022)/2。(3)系数绝对值之和为(1+2)^2022=3^2022。(4)二项式系数和为2^2022，奇数项与偶数项的二项式系数和相等，均为2^2021。(5)n=2022为偶数，中间一项即第1012项的二项式系数最大。(6)对f(x)求导得f'(x)=-4044(1-2x)^2021，令x=1得a1+2a2+…+2022a2022=f'(1)=4044。",
+   "tags": [
+    "选必三第六章·二项式定理",
+    "二项式定理与通项公式",
+    "赋值法求系数和",
+    "二项式系数的性质与最大值",
+    "赋值法",
+    "奇偶项系数和",
+    "求导赋值"
+   ],
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "赋值法求系数和",
+    "二项式系数的性质与最大值"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第19题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-20",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 20,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "在下面三个条件中任选一个，补充在下面的问题中，并对其求解。条件①：第3项与第7项的二项式系数相等；条件②：只有第5项的二项式系数最大；条件③：所有项的二项式系数的和为256。问题：在(ax-1/∛x)^n（a>0）的展开式中，____。(1)求n的值；(2)若其展开式中的常数项为112，求其展开式中系数的绝对值最大的项。",
+   "options": null,
+   "answer": "选条件③：(1)n=8；(2)系数绝对值最大的项为1792x^(16/3)与-1792x^4",
+   "analysis": "（自制参考答案）选条件③。(1)2^n=256，n=8。(2)通项为C(8,k)(ax)^(8-k)(-1/∛x)^k，x的指数为8-4k/3。常数项对应k=6：C(8,6)a^2=28a^2=112，结合a>0得a=2。第k+1项系数绝对值为C(8,k)2^(8-k)，k=0，1，…，8时依次为256，1024，1792，1792，1120，448，112，16，1，最大值为1792，对应k=2，3两项，分别为1792x^(16/3)与-1792x^4。（注：选条件①或②同样得n=8，结论相同。）",
+   "tags": [
+    "选必三第六章·二项式定理",
+    "二项式定理与通项公式",
+    "二项式系数的性质与最大值",
+    "条件选择",
+    "常数项",
+    "系数绝对值最大"
+   ],
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "二项式系数的性质与最大值"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第20题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-21",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 21,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "如图，已知图形ABCDEF，内部连有线段。（用数字作答）图示转述：以A为原点、单位长度为1建系，A(0,0)，B(5,0)，C(5,4)，D(3,4)，E(3,3)，F(0,3)；下部为5列3行的方格网，上部为第4、5列上方再加1行方格。(1)由点A沿着图中的线段到达点E的最近路线有多少条？(2)由点A沿着图中的线段到达点C的最近路线有多少条？(3)求出图中总计有多少个矩形？",
+   "options": null,
+   "answer": "(1)20条；(2)111条；(3)102个",
+   "analysis": "（自制参考答案）(1)最近路线需向右3步、向上3步，共C(6,3)=20条。(2)用逐点计数：到达下部顶边各格点（自左向右）的路线数依次为1，4，10，20，35，56；上部一行的格点路线数依次为20，55，111，故到达C有111条。(3)下部5列3行方格中矩形有C(6,2)·C(4,2)=90个；上边在最上层、左右边在第4至6条竖线之间的矩形有C(3,2)·4=12个。合计102个。",
+   "tags": [
+    "选必三第六章·计数原理",
+    "组合与组合数公式",
+    "排列组合综合应用题",
+    "计数原理与实际情境建模",
+    "格点路径",
+    "矩形计数",
+    "组合计数"
+   ],
+   "checkpointTags": [
+    "组合与组合数公式",
+    "排列组合综合应用题",
+    "计数原理与实际情境建模"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第21题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"340\" height=\"230\" fill=\"#ffffff\"/><line x1=\"58\" y1=\"196\" x2=\"278\" y2=\"196\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"58\" y1=\"152\" x2=\"278\" y2=\"152\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"58\" y1=\"108\" x2=\"278\" y2=\"108\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"58\" y1=\"64\" x2=\"278\" y2=\"64\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"190\" y1=\"20\" x2=\"278\" y2=\"20\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"58\" y1=\"196\" x2=\"58\" y2=\"64\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"102\" y1=\"196\" x2=\"102\" y2=\"64\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"146\" y1=\"196\" x2=\"146\" y2=\"64\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"190\" y1=\"196\" x2=\"190\" y2=\"20\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"234\" y1=\"196\" x2=\"234\" y2=\"20\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"278\" y1=\"196\" x2=\"278\" y2=\"20\" stroke=\"#333\" stroke-width=\"1.2\"/><path d=\"M58,196 L278,196 L278,20 L190,20 L190,64 L58,64 Z\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"46\" y=\"210\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">A</text><text x=\"290\" y=\"210\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">B</text><text x=\"290\" y=\"16\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">C</text><text x=\"186\" y=\"10\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">D</text><text x=\"204\" y=\"80\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">E</text><text x=\"44\" y=\"60\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">F</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"340\" height=\"230\" fill=\"#ffffff\"/><line x1=\"58\" y1=\"196\" x2=\"278\" y2=\"196\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"58\" y1=\"152\" x2=\"278\" y2=\"152\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"58\" y1=\"108\" x2=\"278\" y2=\"108\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"58\" y1=\"64\" x2=\"278\" y2=\"64\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"190\" y1=\"20\" x2=\"278\" y2=\"20\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"58\" y1=\"196\" x2=\"58\" y2=\"64\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"102\" y1=\"196\" x2=\"102\" y2=\"64\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"146\" y1=\"196\" x2=\"146\" y2=\"64\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"190\" y1=\"196\" x2=\"190\" y2=\"20\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"234\" y1=\"196\" x2=\"234\" y2=\"20\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"278\" y1=\"196\" x2=\"278\" y2=\"20\" stroke=\"#333\" stroke-width=\"1.2\"/><path d=\"M58,196 L278,196 L278,20 L190,20 L190,64 L58,64 Z\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"46\" y=\"210\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">A</text><text x=\"290\" y=\"210\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">B</text><text x=\"290\" y=\"16\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">C</text><text x=\"186\" y=\"10\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">D</text><text x=\"204\" y=\"80\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">E</text><text x=\"44\" y=\"60\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">F</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-MATH-XUANBI3-CH6-22",
+   "paperId": "mock-xhs12-math-xuanbi3-ch6",
+   "no": 22,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "(1)把6个相同的小球放入4个相同的箱子中，每个箱子都不空，共有多少种放法？(2)把6个相同的小球放入4个不同的箱子中，每个箱子都不空，共有多少种放法？(3)把6个不同的小球放入4个相同的箱子中，每个箱子都不空，共有多少种放法？(4)把6个不同的小球放入4个不同的箱子中，每个箱子都不空，共有多少种放法？",
+   "options": null,
+   "answer": "(1)2种；(2)10种；(3)65种；(4)1560种",
+   "analysis": "（自制参考答案）(1)6拆成4个正整数之和（不计顺序）只有3+1+1+1与2+2+1+1，共2种。(2)隔板法：C(5,3)=10种。(3)按3、1、1、1分组有C(6,3)=20种，按2、2、1、1分组有C(6,2)·C(4,2)/2=45种，共65种。(4)在(3)的基础上把4组分给4个不同箱子，有65·4!=1560种。",
+   "tags": [
+    "选必三第六章·小球盒子",
+    "隔板法与分组分配问题",
+    "组合与组合数公式",
+    "排列组合综合应用题",
+    "相同与不同",
+    "隔板法",
+    "分组分配"
+   ],
+   "checkpointTags": [
+    "隔板法与分组分配问题",
+    "组合与组合数公式",
+    "排列组合综合应用题"
+   ],
+   "source": "2025人教A版高中数学选必三单元卷第六章计数原理第22题（小红书公开帖）"
+  }
+ ]
+}

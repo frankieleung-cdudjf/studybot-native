@@ -1,5 +1,5 @@
 {
- "batch": "v9.85工作包合入（2026-12-13，Victoria明确同意）新增18套/93题（英语16、生物15、化学21、数学26、物理15；终查重剔除3题，checkpointTags命中2503考点原文（模块名已映射），英语细标签补齐，图示闸门missing=0）；累计822套、结构化815套/11544题，距25000差13456道。三镜像已同步。语文/地理零新增。",
+ "batch": "小红书第12批OCR入库（2026-12-12）新增15套/204题（数学62、化学57、物理44、生物34、英语7；双验闸门：独立复算+原答案对照，不一致/印刷错误/双解/缺页截断跳过明示，无答案自制参考答案，图依赖题figure_audit --gate通过）；逐张OCR+逐题多标签。累计837套、结构化830套/11748题，距25000差13252道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -25300,39 +25300,504 @@
    "title": "物理第十二章 欧姆表与测电阻摘录",
    "totalScore": 30,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "化学选必一第三章水溶液中的离子反应与平衡检测（小红书图片套卷8张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs12-chem-xuanbi1-ch3",
+   "note": "小红书公开帖OCR入库第12批（8图含答案，双验一致）；入库19题，缺题未编造；19题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "化学选必一第三章水溶液中的离子反应与平衡检测（小红书图片套卷8张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（化学选必一第三章单元检测）",
+   "questionCount": 19,
+   "structure": {
+    "objective": 15,
+    "subjective": 4
+   },
+   "structuredFile": "mock-xhs12-chem-xuanbi1-ch3.json",
+   "subject": "化学",
+   "title": "化学选必一第三章水溶液中的离子反应与平衡检测",
+   "totalScore": 90,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "化学选必一第四章化学反应与电能B卷（小红书图片套卷8张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs12-chem-xuanbi1-ch4b",
+   "note": "小红书公开帖OCR入库第12批（8图无答案）；入库20题自制参考答案，印刷错误1题跳过；20题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "化学选必一第四章化学反应与电能B卷（小红书图片套卷8张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（2024人教版选必一第四章单元卷B）",
+   "questionCount": 20,
+   "structure": {
+    "objective": 16,
+    "subjective": 4
+   },
+   "structuredFile": "mock-xhs12-chem-xuanbi1-ch4b.json",
+   "subject": "化学",
+   "title": "化学选必一第四章化学反应与电能B卷",
+   "totalScore": 88,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "化学选必一第四章化学反应与电能章末检测（小红书图片套卷9张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs12-chem-xuanbi1-ch4test",
+   "note": "小红书公开帖OCR入库第12批（9图无答案）；入库18题自制参考答案，双解1题跳过；18题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "化学选必一第四章化学反应与电能章末检测（小红书图片套卷9张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（化学选必一第四章章末检测卷）",
+   "questionCount": 18,
+   "structure": {
+    "objective": 15,
+    "subjective": 3
+   },
+   "structuredFile": "mock-xhs12-chem-xuanbi1-ch4test.json",
+   "subject": "化学",
+   "title": "化学选必一第四章化学反应与电能章末检测",
+   "totalScore": 87,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "生物选必三第一章发酵工程单元测试（小红书图片套卷4张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs12-bio-xuanbi3-ch1",
+   "note": "小红书公开帖OCR入库第12批（4图无答案，部分页缺失）；入库9题自制参考答案，缺页/截断11题跳过明示；9题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "生物选必三第一章发酵工程单元测试（小红书图片套卷4张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（选必三第一章单元测试）",
+   "questionCount": 9,
+   "structure": {
+    "objective": 7,
+    "subjective": 2
+   },
+   "structuredFile": "mock-xhs12-bio-xuanbi3-ch1.json",
+   "subject": "生物",
+   "title": "生物选必三第一章发酵工程单元测试",
+   "totalScore": 43,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "生物选必三第二章细胞工程单元卷（小红书图片套卷7张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs12-bio-xuanbi3-ch2b",
+   "note": "小红书公开帖OCR入库第12批（7图无答案）；入库15题自制参考答案；15题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "生物选必三第二章细胞工程单元卷（小红书图片套卷7张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（2025人教版选必三第二章单元卷）",
+   "questionCount": 15,
+   "structure": {
+    "objective": 11,
+    "subjective": 4
+   },
+   "structuredFile": "mock-xhs12-bio-xuanbi3-ch2b.json",
+   "subject": "生物",
+   "title": "生物选必三第二章细胞工程单元卷",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "生物小题狂练人与环境（小红书图片套卷2张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs12-bio-human-env",
+   "note": "小红书公开帖OCR入库第12批（2图无答案）；入库10题自制参考答案；10题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "生物小题狂练人与环境（小红书图片套卷2张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（小题狂练第9期 人与环境）",
+   "questionCount": 10,
+   "structure": {
+    "objective": 10,
+    "subjective": 0
+   },
+   "structuredFile": "mock-xhs12-bio-human-env.json",
+   "subject": "生物",
+   "title": "生物小题狂练人与环境",
+   "totalScore": 20,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "数学选必三第六章计数原理单元卷（小红书图片套卷5张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs12-math-xuanbi3-ch6",
+   "note": "小红书公开帖OCR入库第12批（5图无答案）；入库22题自制参考答案；22题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "数学选必三第六章计数原理单元卷（小红书图片套卷5张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 22,
+   "structure": {
+    "objective": 12,
+    "subjective": 10
+   },
+   "structuredFile": "mock-xhs12-math-xuanbi3-ch6.json",
+   "subject": "数学",
+   "title": "数学选必三第六章计数原理单元卷",
+   "totalScore": 150,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修一月考A卷（小红书图片套卷10张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs12-math-bixiu1-monthly",
+   "note": "小红书公开帖OCR入库第12批（10图含解析，双验一致）；入库18题，开放填空1题跳过；18题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "数学必修一月考A卷（小红书图片套卷10张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 18,
+   "structure": {
+    "objective": 11,
+    "subjective": 7
+   },
+   "structuredFile": "mock-xhs12-math-bixiu1-monthly.json",
+   "subject": "数学",
+   "title": "数学必修一月考A卷",
+   "totalScore": 145,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "数学选必三第七章随机变量及其分布单元卷（小红书图片套卷8张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs12-math-xuanbi3-ch7",
+   "note": "小红书公开帖OCR入库第12批（8图无答案）；入库22题自制参考答案；22题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "数学选必三第七章随机变量及其分布单元卷（小红书图片套卷8张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 22,
+   "structure": {
+    "objective": 12,
+    "subjective": 10
+   },
+   "structuredFile": "mock-xhs12-math-xuanbi3-ch7.json",
+   "subject": "数学",
+   "title": "数学选必三第七章随机变量及其分布单元卷",
+   "totalScore": 150,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "物理机械波单元测试（小红书图片套卷7张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "MOCK-XHS12-PHYS-WAVE",
+   "note": "小红书公开帖OCR入库第12批（PDF+6图同卷无答案）；入库14题自制参考答案，双解1题跳过；14题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "物理机械波单元测试（小红书图片套卷7张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 14,
+   "structure": {
+    "objective": 9,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs12-phys-wave.json",
+   "subject": "物理",
+   "title": "物理机械波单元测试",
+   "totalScore": 96,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "物理光单元测试（小红书图片套卷7张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "MOCK-XHS12-PHYS-LIGHT",
+   "note": "小红书公开帖OCR入库第12批（PDF+6图同卷无答案）；入库15题自制参考答案；15题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "物理光单元测试（小红书图片套卷7张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 15,
+   "structure": {
+    "objective": 10,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs12-phys-light.json",
+   "subject": "物理",
+   "title": "物理光单元测试",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "物理选择性必修第一册全册综合测试（小红书图片套卷8张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "MOCK-XHS12-PHYS-XUANBI1",
+   "note": "小红书公开帖OCR入库第12批（PDF+7图同卷无答案）；入库15题自制参考答案；15题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "物理选择性必修第一册全册综合测试（小红书图片套卷8张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 15,
+   "structure": {
+    "objective": 10,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs12-phys-xuanbi1-all.json",
+   "subject": "物理",
+   "title": "物理选择性必修第一册全册综合测试",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "英语概要写作The Future's Bright专项（小红书图片套卷6张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 30,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "MOCK-XHS12-ENG-SUMMARY1",
+   "note": "小红书公开帖OCR入库第12批（PDF+5图同材料含范文）；入库1篇；1题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "英语概要写作The Future's Bright专项（小红书图片套卷6张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 1,
+   "structure": {
+    "objective": 0,
+    "subjective": 1
+   },
+   "structuredFile": "mock-xhs12-eng-summary1.json",
+   "subject": "英语",
+   "title": "英语概要写作The Future's Bright专项",
+   "totalScore": 25,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "英语阅读理解D篇互联网与认知卸载专项（小红书图片套卷3张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 10,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "MOCK-XHS12-ENG-READING-D",
+   "note": "小红书公开帖OCR入库第12批（3图含解析，答案BADB双验4/4）；入库4题；4题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "英语阅读理解D篇互联网与认知卸载专项（小红书图片套卷3张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 4,
+    "subjective": 0
+   },
+   "structuredFile": "mock-xhs12-eng-reading-d.json",
+   "subject": "英语",
+   "title": "英语阅读理解D篇互联网与认知卸载专项",
+   "totalScore": 10,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "英语概要写作与读后续写专项（小红书图片套卷3张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 45,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "MOCK-XHS12-ENG-SUMMARY-CONTINUATION",
+   "note": "小红书公开帖OCR入库第12批（PDF+2图倒序同材料含范文）；入库2篇；2题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "英语概要写作与读后续写专项（小红书图片套卷3张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 2,
+   "structure": {
+    "objective": 0,
+    "subjective": 2
+   },
+   "structuredFile": "mock-xhs12-eng-summary-continuation.json",
+   "subject": "英语",
+   "title": "英语概要写作与读后续写专项",
+   "totalScore": 40,
+   "year": 2025
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 162,
-   "structured": 1987
+   "papers": 165,
+   "structured": 2044
   },
   "数学": {
-   "papers": 172,
-   "structured": 2164
+   "papers": 175,
+   "structured": 2226
   },
   "物理": {
-   "papers": 122,
-   "structured": 1396
+   "papers": 125,
+   "structured": 1440
   },
   "生物": {
-   "papers": 152,
-   "structured": 1969
+   "papers": 155,
+   "structured": 2003
   },
   "英语": {
-   "papers": 214,
-   "structured": 4028
+   "papers": 217,
+   "structured": 4035
   }
  },
  "scope": "2022-2026年全国各地高中模拟试卷，5科（数英物化生），高一至高三",
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 822,
-  "searchIndexEntries": 657,
-  "structuredPapers": 815,
-  "structuredQuestions": 11544
+  "papers": 837,
+  "searchIndexEntries": 672,
+  "structuredPapers": 830,
+  "structuredQuestions": 11748
  },
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-12",
  "version": 91
 }

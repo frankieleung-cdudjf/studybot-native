@@ -1,0 +1,470 @@
+{
+ "paper": {
+  "id": "mock-xhs12-bio-xuanbi3-ch2b",
+  "province": "全国（2025人教版选必三第二章单元卷）",
+  "subject": "生物",
+  "year": 2025,
+  "duration": 75,
+  "totalScore": 100,
+  "title": "2025人教版高中生物选必三单元卷 第二章 细胞工程（小红书第12批）",
+  "answerNote": "原卷无答案，全部为自制参考答案并逐题独立复算；totalScore为入库题分值合计。"
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS12-BIO-XUANBI3-CH2B-01",
+   "paperId": "mock-xhs12-bio-xuanbi3-ch2b",
+   "no": 1,
+   "subject": "生物",
+   "province": "全国（2025人教版选必三第二章单元卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "紫罗兰（2n=14）花色丰富、抗虫性强、种子富含亚麻酸。为了让油菜（2n=38）具有紫罗兰的诸多优良性状，科研人员进行了下图所示实验。下列有关叙述错误的是（ ）（图转述：紫罗兰下胚轴细胞、油菜下胚轴细胞经处理得各自原生质体→PEG诱导融合→融合原生质体→杂种细胞→愈伤组织→紫罗兰—油菜植株）",
+   "options": [
+    "A. 制备原生质体时，可使植物细胞处于微弱的质壁分离状态后再用酶解法处理",
+    "B. 原生质体融合依赖膜的流动性，融合的原生质体形成细胞壁后再进行有丝分裂",
+    "C. 制备人工种子时，需将愈伤组织和养分、生长调节剂等物质一起用人工种皮包裹",
+    "D. 融合原生质体后，可以利用选择培养基从混合细胞群体中筛选出所需杂种植株"
+   ],
+   "answer": "C",
+   "analysis": "【自制参考答案，逐题独立复算】微弱质壁分离利于酶解去壁，A正确；融合依赖膜流动性，再生细胞壁后分裂，B正确；人工种子包裹的是胚状体（或不定芽、顶芽等），不是愈伤组织，C错误；选择培养基可筛选杂种，D正确。",
+   "tags": [
+    "植物体细胞杂交",
+    "原生质体",
+    "PEG融合",
+    "人工种子"
+   ],
+   "checkpointTags": [
+    "植物体细胞杂交技术",
+    "植物细胞工程的应用"
+   ],
+   "source": "小红书第12批 2025人教版高中生物选必三单元卷 第二章 细胞工程第1题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"340\" height=\"230\" fill=\"#ffffff\"/><rect x=\"6\" y=\"14\" width=\"104\" height=\"42\" rx=\"6\" fill=\"#f3e8f5\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"58.0\" y=\"32.0\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">紫罗兰下胚轴细胞</text><text x=\"58.0\" y=\"45.5\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">2n＝14</text><rect x=\"6\" y=\"86\" width=\"104\" height=\"42\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"58.0\" y=\"104.0\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">油菜下胚轴细胞</text><text x=\"58.0\" y=\"117.5\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">2n＝38</text><line x1=\"110\" y1=\"35\" x2=\"128\" y2=\"35\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"128\" y=\"14\" width=\"84\" height=\"42\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"170.0\" y=\"32.0\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">紫罗兰</text><text x=\"170.0\" y=\"45.5\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">原生质体</text><line x1=\"110\" y1=\"107\" x2=\"128\" y2=\"107\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"128\" y=\"86\" width=\"84\" height=\"42\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"170.0\" y=\"104.0\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">油菜</text><text x=\"170.0\" y=\"117.5\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">原生质体</text><path d=\"M212,35 L230,35 L230,64\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><path d=\"M212,107 L230,107 L230,78\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><line x1=\"230\" y1=\"71\" x2=\"246\" y2=\"71\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"290\" y=\"40\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">PEG诱导融合</text><rect x=\"246\" y=\"48\" width=\"88\" height=\"46\" rx=\"6\" fill=\"#fdf6e3\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"290.0\" y=\"74.8\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">融合原生质体</text><path d=\"M290,94 L290,152 L276,152\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"204\" y=\"134\" width=\"72\" height=\"36\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"240.0\" y=\"155.8\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">杂种细胞</text><line x1=\"204\" y1=\"152\" x2=\"192\" y2=\"152\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"120\" y=\"134\" width=\"72\" height=\"36\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"156.0\" y=\"155.8\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">愈伤组织</text><line x1=\"120\" y1=\"152\" x2=\"108\" y2=\"152\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"6\" y=\"132\" width=\"102\" height=\"40\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"57.0\" y=\"149.0\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">紫罗兰—油菜</text><text x=\"57.0\" y=\"162.5\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">植株</text><text x=\"170\" y=\"202\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#555\">植物体细胞杂交流程</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"340\" height=\"230\" fill=\"#ffffff\"/><rect x=\"6\" y=\"14\" width=\"104\" height=\"42\" rx=\"6\" fill=\"#f3e8f5\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"58.0\" y=\"32.0\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">紫罗兰下胚轴细胞</text><text x=\"58.0\" y=\"45.5\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">2n＝14</text><rect x=\"6\" y=\"86\" width=\"104\" height=\"42\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"58.0\" y=\"104.0\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">油菜下胚轴细胞</text><text x=\"58.0\" y=\"117.5\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">2n＝38</text><line x1=\"110\" y1=\"35\" x2=\"128\" y2=\"35\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"128\" y=\"14\" width=\"84\" height=\"42\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"170.0\" y=\"32.0\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">紫罗兰</text><text x=\"170.0\" y=\"45.5\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">原生质体</text><line x1=\"110\" y1=\"107\" x2=\"128\" y2=\"107\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"128\" y=\"86\" width=\"84\" height=\"42\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"170.0\" y=\"104.0\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">油菜</text><text x=\"170.0\" y=\"117.5\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">原生质体</text><path d=\"M212,35 L230,35 L230,64\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><path d=\"M212,107 L230,107 L230,78\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><line x1=\"230\" y1=\"71\" x2=\"246\" y2=\"71\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"290\" y=\"40\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">PEG诱导融合</text><rect x=\"246\" y=\"48\" width=\"88\" height=\"46\" rx=\"6\" fill=\"#fdf6e3\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"290.0\" y=\"74.8\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">融合原生质体</text><path d=\"M290,94 L290,152 L276,152\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"204\" y=\"134\" width=\"72\" height=\"36\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"240.0\" y=\"155.8\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">杂种细胞</text><line x1=\"204\" y1=\"152\" x2=\"192\" y2=\"152\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"120\" y=\"134\" width=\"72\" height=\"36\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"156.0\" y=\"155.8\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">愈伤组织</text><line x1=\"120\" y1=\"152\" x2=\"108\" y2=\"152\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"6\" y=\"132\" width=\"102\" height=\"40\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"57.0\" y=\"149.0\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">紫罗兰—油菜</text><text x=\"57.0\" y=\"162.5\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">植株</text><text x=\"170\" y=\"202\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#555\">植物体细胞杂交流程</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-BIO-XUANBI3-CH2B-02",
+   "paperId": "mock-xhs12-bio-xuanbi3-ch2b",
+   "no": 2,
+   "subject": "生物",
+   "province": "全国（2025人教版选必三第二章单元卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "下图所示为利用玉米（2n=20）的幼苗芽尖细胞（基因型AaBb）进行实验的流程示意图。下列分析错误的是（ ）（图转述：芽尖细胞经①培养得幼苗1→植株甲；植株甲雄花花粉经②离体培养得幼苗2；幼苗2经秋水仙素处理得植株乙，正常培育得植株丙）",
+   "options": [
+    "A. 在正常情况下，植株甲的基因型是AaBb",
+    "B. 植株丙是由花粉发育而来的单倍体，基因型可能有4种",
+    "C. 获得幼苗1和2的过程可体现出体细胞和生殖细胞的全能性",
+    "D. 秋水仙素能抑制纺锤体的形成，则植株乙的体细胞可能都含有四个染色体组"
+   ],
+   "answer": "D",
+   "analysis": "【自制参考答案，逐题独立复算】芽尖组织培养得植株甲基因型AaBb，A正确；花粉单倍体基因型AB、Ab、aB、ab共4种，B正确；体细胞与生殖细胞均发育成植株体现全能性，C正确；单倍体幼苗2含1个染色体组，秋水仙素加倍后植株乙含2个染色体组，D错误。",
+   "tags": [
+    "植物组织培养",
+    "花药离体培养",
+    "单倍体",
+    "秋水仙素"
+   ],
+   "checkpointTags": [
+    "植物组织培养技术",
+    "细胞的全能性",
+    "多倍体育种与单倍体育种"
+   ],
+   "source": "小红书第12批 2025人教版高中生物选必三单元卷 第二章 细胞工程第2题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"340\" height=\"230\" fill=\"#ffffff\"/><rect x=\"4\" y=\"88\" width=\"92\" height=\"52\" rx=\"6\" fill=\"#fdf6e3\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"50.0\" y=\"111.1\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">玉米幼苗芽尖细胞</text><text x=\"50.0\" y=\"124.1\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">基因型AaBb</text><line x1=\"96\" y1=\"100\" x2=\"122\" y2=\"100\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"120\" y=\"154\" font-size=\"9.5\" text-anchor=\"end\" fill=\"#222\">①培养</text><rect x=\"122\" y=\"80\" width=\"62\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"153.0\" y=\"104.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">幼苗1</text><line x1=\"184\" y1=\"100\" x2=\"200\" y2=\"100\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"200\" y=\"80\" width=\"62\" height=\"40\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"231.0\" y=\"104.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">植株甲</text><text x=\"300\" y=\"100\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">雄花</text><text x=\"300\" y=\"114\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">花粉</text><path d=\"M262,107 L284,107\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><path d=\"M300,120 L300,152 L196,152\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><line x1=\"196\" y1=\"152\" x2=\"186\" y2=\"152\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"230\" y=\"142\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">②离体培养</text><rect x=\"122\" y=\"132\" width=\"64\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"154.0\" y=\"156.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">幼苗2</text><path d=\"M138,132 L138,44 L118,44\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><line x1=\"118\" y1=\"44\" x2=\"108\" y2=\"44\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"138\" y=\"34\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">秋水仙素处理</text><rect x=\"36\" y=\"24\" width=\"72\" height=\"40\" rx=\"6\" fill=\"#e8f4f8\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"72.0\" y=\"48.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">植株乙</text><path d=\"M170,172 L170,202 L118,202\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><line x1=\"118\" y1=\"202\" x2=\"108\" y2=\"202\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"150\" y=\"192\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">正常培育</text><rect x=\"36\" y=\"182\" width=\"72\" height=\"40\" rx=\"6\" fill=\"#f3e8f5\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"72.0\" y=\"206.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">植株丙</text><text x=\"286\" y=\"206\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#555\">玉米 2n＝20</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"340\" height=\"230\" fill=\"#ffffff\"/><rect x=\"4\" y=\"88\" width=\"92\" height=\"52\" rx=\"6\" fill=\"#fdf6e3\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"50.0\" y=\"111.1\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">玉米幼苗芽尖细胞</text><text x=\"50.0\" y=\"124.1\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">基因型AaBb</text><line x1=\"96\" y1=\"100\" x2=\"122\" y2=\"100\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"120\" y=\"154\" font-size=\"9.5\" text-anchor=\"end\" fill=\"#222\">①培养</text><rect x=\"122\" y=\"80\" width=\"62\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"153.0\" y=\"104.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">幼苗1</text><line x1=\"184\" y1=\"100\" x2=\"200\" y2=\"100\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"200\" y=\"80\" width=\"62\" height=\"40\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"231.0\" y=\"104.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">植株甲</text><text x=\"300\" y=\"100\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">雄花</text><text x=\"300\" y=\"114\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">花粉</text><path d=\"M262,107 L284,107\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><path d=\"M300,120 L300,152 L196,152\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><line x1=\"196\" y1=\"152\" x2=\"186\" y2=\"152\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"230\" y=\"142\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">②离体培养</text><rect x=\"122\" y=\"132\" width=\"64\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"154.0\" y=\"156.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">幼苗2</text><path d=\"M138,132 L138,44 L118,44\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><line x1=\"118\" y1=\"44\" x2=\"108\" y2=\"44\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"138\" y=\"34\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">秋水仙素处理</text><rect x=\"36\" y=\"24\" width=\"72\" height=\"40\" rx=\"6\" fill=\"#e8f4f8\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"72.0\" y=\"48.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">植株乙</text><path d=\"M170,172 L170,202 L118,202\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><line x1=\"118\" y1=\"202\" x2=\"108\" y2=\"202\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"150\" y=\"192\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">正常培育</text><rect x=\"36\" y=\"182\" width=\"72\" height=\"40\" rx=\"6\" fill=\"#f3e8f5\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"72.0\" y=\"206.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">植株丙</text><text x=\"286\" y=\"206\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#555\">玉米 2n＝20</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-BIO-XUANBI3-CH2B-03",
+   "paperId": "mock-xhs12-bio-xuanbi3-ch2b",
+   "no": 3,
+   "subject": "生物",
+   "province": "全国（2025人教版选必三第二章单元卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "甲品种青花菜具有由核基因控制的多种优良性状，另一远缘植物乙的细胞质中存在抗除草剂基因，欲将乙细胞质中的抗性基因引入甲中。相关叙述错误的是（ ）（图转述：甲、乙植株顶芽细胞经A得甲、乙原生质体；甲原生质体经R-6G处理原生质失去活力，乙原生质体经紫外线照射细胞核失去活力；经B融合得融合的原生质体→杂种细胞→C培养筛选→D愈伤组织→杂种植株）",
+   "options": [
+    "A. 操作过程中生物材料、培养基、培养环境都要严格的灭菌",
+    "B. 过程A中取顶芽细胞进行体细胞杂交有利于获得脱毒苗",
+    "C. 过程B中可以用物理法或化学法诱导原生质体融合",
+    "D. 过程C中只有活性部位互补的融合细胞，才可以正常生长"
+   ],
+   "answer": "A",
+   "analysis": "【自制参考答案，逐题独立复算】生物材料为活体只能消毒不能灭菌，培养基和环境需灭菌，A错误；顶芽分生区病毒少利于脱毒，B正确；物理法或化学法均可诱导融合，C正确；甲原生质失活、乙核失活，只有互补融合细胞能正常生长，D正确。",
+   "tags": [
+    "体细胞杂交",
+    "脱毒苗",
+    "原生质体融合",
+    "灭菌消毒"
+   ],
+   "checkpointTags": [
+    "植物体细胞杂交技术",
+    "无菌技术",
+    "植物细胞工程的应用"
+   ],
+   "source": "小红书第12批 2025人教版高中生物选必三单元卷 第二章 细胞工程第3题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1050 120\" width=\"1050\" height=\"120\"><rect x=\"10\" y=\"35\" width=\"130\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#333\"/><text x=\"75\" y=\"65\" text-anchor=\"middle\" font-size=\"14\">顶芽细胞</text><text x=\"150\" y=\"65\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"160\" y=\"35\" width=\"130\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#333\"/><text x=\"225\" y=\"65\" text-anchor=\"middle\" font-size=\"14\">原生质体</text><text x=\"300\" y=\"65\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"310\" y=\"35\" width=\"130\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#333\"/><text x=\"375\" y=\"65\" text-anchor=\"middle\" font-size=\"14\">诱导融合</text><text x=\"450\" y=\"65\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"460\" y=\"35\" width=\"130\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#333\"/><text x=\"525\" y=\"65\" text-anchor=\"middle\" font-size=\"14\">杂种细胞</text><text x=\"600\" y=\"65\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"610\" y=\"35\" width=\"130\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#333\"/><text x=\"675\" y=\"65\" text-anchor=\"middle\" font-size=\"14\">培养筛选</text><text x=\"750\" y=\"65\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"760\" y=\"35\" width=\"130\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#333\"/><text x=\"825\" y=\"65\" text-anchor=\"middle\" font-size=\"14\">愈伤组织</text><text x=\"900\" y=\"65\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"910\" y=\"35\" width=\"130\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#333\"/><text x=\"975\" y=\"65\" text-anchor=\"middle\" font-size=\"14\">杂种植株</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-BIO-XUANBI3-CH2B-04",
+   "paperId": "mock-xhs12-bio-xuanbi3-ch2b",
+   "no": 4,
+   "subject": "生物",
+   "province": "全国（2025人教版选必三第二章单元卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "下列有关体细胞核移植过程的叙述，不正确的是（ ）",
+   "options": [
+    "A. 在体外将从卵巢采集到的卵母细胞培养到减数第二次分裂中期",
+    "B. 通过显微操作技术去除卵母细胞的细胞核和第一极体",
+    "C. 使用电刺激等方法激活重组细胞使其完成细胞分裂和发育",
+    "D. 动物胚胎细胞核移植的难度高于体细胞核移植"
+   ],
+   "answer": "D",
+   "analysis": "【自制参考答案，逐题独立复算】卵母细胞培养至MⅡ期，A正确；去核同时去除第一极体，B正确；电刺激激活重构胚，C正确；胚胎细胞分化程度低，核移植难度低于体细胞，D不正确。",
+   "tags": [
+    "核移植",
+    "卵母细胞",
+    "MⅡ期",
+    "重构胚"
+   ],
+   "checkpointTags": [
+    "动物体细胞核移植技术",
+    "胚胎工程的综合流程分析"
+   ],
+   "source": "小红书第12批 2025人教版高中生物选必三单元卷 第二章 细胞工程第4题"
+  },
+  {
+   "id": "MOCK-XHS12-BIO-XUANBI3-CH2B-05",
+   "paperId": "mock-xhs12-bio-xuanbi3-ch2b",
+   "no": 5,
+   "subject": "生物",
+   "province": "全国（2025人教版选必三第二章单元卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "下列属于动物细胞培养与植物组织培养区别的是（ ）",
+   "options": [
+    "A. 动物细胞培养基与植物细胞培养基的成分有所不同",
+    "B. 动物细胞培养不需要在无菌条件下进行",
+    "C. 动物细胞培养可发生遗传物质改变，而植物组织培养不能",
+    "D. 植物组织培养和动物细胞培养都体现了细胞的全能性"
+   ],
+   "answer": "A",
+   "analysis": "【自制参考答案，逐题独立复算】动物培养基含血清等、植物培养基含激素等，成分不同，A正确；两者均需无菌，B错误；两者均可发生遗传物质改变，C错误；动物细胞培养不体现全能性（核移植体现细胞核全能性），D错误。",
+   "tags": [
+    "动物细胞培养",
+    "植物组织培养",
+    "培养基",
+    "全能性"
+   ],
+   "checkpointTags": [
+    "动物细胞培养",
+    "植物组织培养技术",
+    "细胞的全能性"
+   ],
+   "source": "小红书第12批 2025人教版高中生物选必三单元卷 第二章 细胞工程第5题"
+  },
+  {
+   "id": "MOCK-XHS12-BIO-XUANBI3-CH2B-06",
+   "paperId": "mock-xhs12-bio-xuanbi3-ch2b",
+   "no": 6,
+   "subject": "生物",
+   "province": "全国（2025人教版选必三第二章单元卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "生物技术的发展速度很快，已灭绝生物的“复生”将不再是神话。如果世界上最后一头野驴刚死亡，以下提供的“复生”野驴个体的方法中能够成功的是（ ）",
+   "options": [
+    "A. 将野驴的体细胞取出，利用细胞培养技术，可培育成新个体",
+    "B. 取出野驴的体细胞核移植到母家驴的去核卵母细胞中，经孕育培养成新个体",
+    "C. 将野驴的体细胞两两融合，再经组织培养培育成新个体",
+    "D. 将野驴的一个基因导入家驴的受精卵中，培育成新个体"
+   ],
+   "answer": "B",
+   "analysis": "【自制参考答案，逐题独立复算】动物细胞培养不能培育成个体，A错误；体细胞核移植到去核卵母细胞可克隆出野驴，B正确；体细胞融合后染色体加倍且动物组织培养不能成个体，C错误；导入一个基因得到的是转基因家驴，D错误。",
+   "tags": [
+    "克隆",
+    "核移植",
+    "去核卵母细胞",
+    "细胞培养"
+   ],
+   "checkpointTags": [
+    "动物体细胞核移植技术",
+    "动物细胞培养"
+   ],
+   "source": "小红书第12批 2025人教版高中生物选必三单元卷 第二章 细胞工程第6题"
+  },
+  {
+   "id": "MOCK-XHS12-BIO-XUANBI3-CH2B-07",
+   "paperId": "mock-xhs12-bio-xuanbi3-ch2b",
+   "no": 7,
+   "subject": "生物",
+   "province": "全国（2025人教版选必三第二章单元卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "下列为克隆羊“多莉”的培育过程示意图。下列各项有关表述错误的是（ ）（图转述：甲羊的乳腺细胞核+乙羊的去核卵母细胞经核移植得重组细胞→适宜条件得早期胚胎→植入丙羊发育分娩得克隆羊多莉）",
+   "options": [
+    "A. 克隆羊“多莉”的性状主要与甲羊一致，因其细胞核基因来自甲羊",
+    "B. 此过程说明高度分化的动物细胞具有全能性",
+    "C. 乙羊的去核卵母细胞为重组细胞基因表达提供了细胞内的环境条件",
+    "D. 克隆羊“多莉”的培育过程中采用的生物技术有核移植和胚胎移植"
+   ],
+   "answer": "B",
+   "analysis": "【自制参考答案，逐题独立复算】核基因来自甲羊性状主要与甲一致，A正确；该过程说明高度分化的动物细胞核具有全能性，而非细胞全能性，B错误；去核卵母细胞提供细胞质环境，C正确；采用核移植和胚胎移植，D正确。",
+   "tags": [
+    "克隆羊多莉",
+    "核移植",
+    "细胞核全能性",
+    "胚胎移植"
+   ],
+   "checkpointTags": [
+    "动物体细胞核移植技术",
+    "胚胎移植",
+    "细胞的全能性"
+   ],
+   "source": "小红书第12批 2025人教版高中生物选必三单元卷 第二章 细胞工程第7题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 120\" width=\"900\" height=\"120\"><rect x=\"10\" y=\"35\" width=\"130\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#333\"/><text x=\"75\" y=\"65\" text-anchor=\"middle\" font-size=\"14\">乳腺细胞核</text><text x=\"150\" y=\"65\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"160\" y=\"35\" width=\"130\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#333\"/><text x=\"225\" y=\"65\" text-anchor=\"middle\" font-size=\"14\">去核卵母细胞</text><text x=\"300\" y=\"65\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"310\" y=\"35\" width=\"130\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#333\"/><text x=\"375\" y=\"65\" text-anchor=\"middle\" font-size=\"14\">重组细胞</text><text x=\"450\" y=\"65\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"460\" y=\"35\" width=\"130\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#333\"/><text x=\"525\" y=\"65\" text-anchor=\"middle\" font-size=\"14\">早期胚胎</text><text x=\"600\" y=\"65\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"610\" y=\"35\" width=\"130\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#333\"/><text x=\"675\" y=\"65\" text-anchor=\"middle\" font-size=\"14\">丙羊代孕</text><text x=\"750\" y=\"65\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"760\" y=\"35\" width=\"130\" height=\"50\" rx=\"8\" fill=\"none\" stroke=\"#333\"/><text x=\"825\" y=\"65\" text-anchor=\"middle\" font-size=\"14\">克隆羊</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-BIO-XUANBI3-CH2B-08",
+   "paperId": "mock-xhs12-bio-xuanbi3-ch2b",
+   "no": 8,
+   "subject": "生物",
+   "province": "全国（2025人教版选必三第二章单元卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "科学家培育克隆羊时，使用了三种细胞核的供体细胞，分别将这些细胞核移入去核卵母细胞的细胞质中，形成重组细胞，发育成重构胚，这些重构胚的发育情况如下：细胞核的供体细胞类型/妊娠数/受体母羊数：乳腺上皮细胞 1/13；胚胎成纤维细胞 4/10；早期胚胎细胞 14/27。据此分析错误的是（ ）",
+   "options": [
+    "A. 早期胚胎细胞作为细胞核的供体细胞妊娠成功率最高",
+    "B. 克隆羊的遗传信息与供核细胞完全相同",
+    "C. 体细胞核移植难度高于胚胎细胞核移植",
+    "D. 重构胚的性别与去核卵母细胞的细胞质无关"
+   ],
+   "answer": "B",
+   "analysis": "【自制参考答案，逐题独立复算】14/27成功率最高，A正确；克隆羊线粒体DNA来自卵母细胞，遗传信息与供核细胞不完全相同，B错误；体细胞分化程度高核移植更难，C正确；性别由核内性染色体决定，D正确。注：原表胚胎成纤维细胞一行印作“4/10/”，多一斜杠，按4/10转录。",
+   "tags": [
+    "克隆羊",
+    "核移植成功率",
+    "线粒体DNA",
+    "供体细胞"
+   ],
+   "checkpointTags": [
+    "动物体细胞核移植技术",
+    "动物细胞工程的综合分析"
+   ],
+   "source": "小红书第12批 2025人教版高中生物选必三单元卷 第二章 细胞工程第8题"
+  },
+  {
+   "id": "MOCK-XHS12-BIO-XUANBI3-CH2B-09",
+   "paperId": "mock-xhs12-bio-xuanbi3-ch2b",
+   "no": 9,
+   "subject": "生物",
+   "province": "全国（2025人教版选必三第二章单元卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "下列有关细胞工程的叙述，正确的是（ ）",
+   "options": [
+    "A. PEG是促细胞融合剂，可直接诱导植物细胞融合",
+    "B. 作物脱毒依据的原理是植物顶端成熟区附近几乎无病毒",
+    "C. 骨髓瘤细胞经免疫处理，可直接获得单克隆抗体",
+    "D. 核移植克隆的动物，其线粒体DNA来自供卵母体"
+   ],
+   "answer": "D",
+   "analysis": "【自制参考答案，逐题独立复算】植物细胞有细胞壁，须先去壁得原生质体再融合，A错误；顶端分生区附近几乎无病毒，B错误；单克隆抗体需B细胞与骨髓瘤细胞融合筛选，C错误；线粒体DNA来自供卵母体细胞质，D正确。",
+   "tags": [
+    "细胞工程",
+    "PEG",
+    "脱毒",
+    "单克隆抗体",
+    "线粒体DNA"
+   ],
+   "checkpointTags": [
+    "植物体细胞杂交技术",
+    "单克隆抗体的制备与应用",
+    "动物体细胞核移植技术"
+   ],
+   "source": "小红书第12批 2025人教版高中生物选必三单元卷 第二章 细胞工程第9题"
+  },
+  {
+   "id": "MOCK-XHS12-BIO-XUANBI3-CH2B-10",
+   "paperId": "mock-xhs12-bio-xuanbi3-ch2b",
+   "no": 10,
+   "subject": "生物",
+   "province": "全国（2025人教版选必三第二章单元卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "下图为烟草植物组织培养过程的示意图。下列有关叙述正确的是（ ）（图转述：烟草植株经①得烟草根组织块，经②得愈伤组织；愈伤组织经④得X细胞，经③得胚状体，经⑤得幼苗）",
+   "options": [
+    "A. 对过程①获取的根组织块应做较彻底的灭菌处理",
+    "B. 过程②应使用适宜的培养基，在有光环境中进行",
+    "C. 过程③发生脱分化，其实质是基因的选择性表达",
+    "D. 从根组织块到幼苗形成的过程说明植物根细胞具有全能性"
+   ],
+   "answer": "D",
+   "analysis": "【自制参考答案，逐题独立复算】外植体只能消毒不能灭菌，A错误；②脱分化需避光，B错误；③为再分化，C错误；根组织块发育成幼苗说明根细胞具有全能性，D正确。",
+   "tags": [
+    "植物组织培养",
+    "脱分化",
+    "再分化",
+    "愈伤组织"
+   ],
+   "checkpointTags": [
+    "植物组织培养技术",
+    "细胞的全能性"
+   ],
+   "source": "小红书第12批 2025人教版高中生物选必三单元卷 第二章 细胞工程第10题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"340\" height=\"230\" fill=\"#ffffff\"/><rect x=\"6\" y=\"94\" width=\"66\" height=\"42\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"39.0\" y=\"118.8\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">烟草植株</text><line x1=\"72\" y1=\"115\" x2=\"90\" y2=\"115\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"81\" y=\"105\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">①</text><rect x=\"90\" y=\"94\" width=\"78\" height=\"42\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"129.0\" y=\"119.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">根组织块</text><line x1=\"168\" y1=\"115\" x2=\"186\" y2=\"115\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"177\" y=\"105\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">②</text><rect x=\"186\" y=\"94\" width=\"82\" height=\"42\" rx=\"6\" fill=\"#fdf6e3\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"227.0\" y=\"119.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">愈伤组织</text><line x1=\"227\" y1=\"94\" x2=\"227\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"240\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">③</text><rect x=\"186\" y=\"28\" width=\"82\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"227.0\" y=\"52.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">胚状体</text><line x1=\"268\" y1=\"48\" x2=\"282\" y2=\"48\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"275\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">⑤</text><rect x=\"282\" y=\"28\" width=\"52\" height=\"40\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"308.0\" y=\"52.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">幼苗</text><line x1=\"227\" y1=\"136\" x2=\"227\" y2=\"162\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"240\" y=\"152\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">④</text><rect x=\"186\" y=\"162\" width=\"82\" height=\"40\" rx=\"6\" fill=\"#f3e8f5\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"227.0\" y=\"186.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">X细胞</text><text x=\"90\" y=\"196\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#555\">烟草植物组织培养过程</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"340\" height=\"230\" fill=\"#ffffff\"/><rect x=\"6\" y=\"94\" width=\"66\" height=\"42\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"39.0\" y=\"118.8\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">烟草植株</text><line x1=\"72\" y1=\"115\" x2=\"90\" y2=\"115\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"81\" y=\"105\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">①</text><rect x=\"90\" y=\"94\" width=\"78\" height=\"42\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"129.0\" y=\"119.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">根组织块</text><line x1=\"168\" y1=\"115\" x2=\"186\" y2=\"115\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"177\" y=\"105\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">②</text><rect x=\"186\" y=\"94\" width=\"82\" height=\"42\" rx=\"6\" fill=\"#fdf6e3\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"227.0\" y=\"119.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">愈伤组织</text><line x1=\"227\" y1=\"94\" x2=\"227\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"240\" y=\"84\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">③</text><rect x=\"186\" y=\"28\" width=\"82\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"227.0\" y=\"52.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">胚状体</text><line x1=\"268\" y1=\"48\" x2=\"282\" y2=\"48\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"275\" y=\"38\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">⑤</text><rect x=\"282\" y=\"28\" width=\"52\" height=\"40\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"308.0\" y=\"52.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">幼苗</text><line x1=\"227\" y1=\"136\" x2=\"227\" y2=\"162\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"240\" y=\"152\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">④</text><rect x=\"186\" y=\"162\" width=\"82\" height=\"40\" rx=\"6\" fill=\"#f3e8f5\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"227.0\" y=\"186.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">X细胞</text><text x=\"90\" y=\"196\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#555\">烟草植物组织培养过程</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-BIO-XUANBI3-CH2B-11",
+   "paperId": "mock-xhs12-bio-xuanbi3-ch2b",
+   "no": 11,
+   "subject": "生物",
+   "province": "全国（2025人教版选必三第二章单元卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "胚胎干细胞是哺乳动物或人早期胚胎中的细胞，可以分裂，分化形成各种组织干细胞，再进一步分化形成各种不同的组织细胞。下列叙述错误的是（ ）",
+   "options": [
+    "A. 培养胚胎干细胞可以维持不分化的状态，也可以诱导分化为不同类型的组织细胞",
+    "B. 胚胎干细胞可用于治疗人类的某些顽症",
+    "C. 造血干细胞分化形成白细胞的过程是不可逆的",
+    "D. 如果通过转基因技术，成功改造了某血友病女性的造血干细胞，使其凝血功能全部恢复正常，当她与正常男性结婚，婚后所生子女的表现型都正常"
+   ],
+   "answer": "D",
+   "analysis": "【自制参考答案，逐题独立复算】胚胎干细胞可维持未分化或诱导分化，A正确；可用于治疗顽症，B正确；细胞分化一般不可逆，C正确；改造造血干细胞不改变生殖细胞基因，血友病女性儿子仍会患病，子女表现型并非都正常，D错误。",
+   "tags": [
+    "胚胎干细胞",
+    "造血干细胞",
+    "血友病",
+    "细胞分化"
+   ],
+   "checkpointTags": [
+    "胚胎干细胞及其应用",
+    "干细胞及其应用",
+    "细胞分化的概念与实质"
+   ],
+   "source": "小红书第12批 2025人教版高中生物选必三单元卷 第二章 细胞工程第11题"
+  },
+  {
+   "id": "MOCK-XHS12-BIO-XUANBI3-CH2B-12",
+   "paperId": "mock-xhs12-bio-xuanbi3-ch2b",
+   "no": 12,
+   "subject": "生物",
+   "province": "全国（2025人教版选必三第二章单元卷）",
+   "year": 2025,
+   "type": "解答",
+   "score": 14,
+   "stem": "（14分）植物组织培养技术在科学研究和生产实践中得到了广泛的应用。回答下列问题。(1)植物微型繁殖是植物繁殖的一种途径。与常规的种子繁殖方法相比，这种微型繁殖技术的特点有____。（答出2点即可）。(2)用脱毒苗进行繁殖，可以减少作物感染病毒。为了获得脱毒苗，可以选取植物的____进行组织培养。(3)植物组织培养技术可与基因工程技术相结合获得转基因植株。将含有目的基因的细胞培养成一个完整植株的基本程序是____（用流程图表示）。",
+   "options": null,
+   "answer": "(1)繁殖速度快、不受季节气候和地域限制、能保持亲本优良性状（答2点）。(2)茎尖（或根尖）分生区组织（顶端分生组织）。(3)含有目的基因的细胞→脱分化→愈伤组织→再分化→胚状体（或丛芽）→完整植株。",
+   "analysis": "【自制参考答案，逐题独立复算】微型繁殖快、不受季节地域限制、保持优良性状；茎尖分生区病毒极少可获脱毒苗；转基因细胞经脱分化、再分化培育成植株。",
+   "tags": [
+    "微型繁殖",
+    "脱毒苗",
+    "植物组织培养",
+    "转基因植株"
+   ],
+   "checkpointTags": [
+    "植物组织培养技术",
+    "植物细胞工程的应用"
+   ],
+   "source": "小红书第12批 2025人教版高中生物选必三单元卷 第二章 细胞工程第12题"
+  },
+  {
+   "id": "MOCK-XHS12-BIO-XUANBI3-CH2B-13",
+   "paperId": "mock-xhs12-bio-xuanbi3-ch2b",
+   "no": 13,
+   "subject": "生物",
+   "province": "全国（2025人教版选必三第二章单元卷）",
+   "year": 2025,
+   "type": "解答",
+   "score": 14,
+   "stem": "（14分）随着生物科学技术的发展，动物的生殖方式变得越来越多样化。如图是胚胎工程技术研究及应用的相关情况，供体1是良种荷斯坦高产奶牛，供体2是健康的黄牛，请据图回答下列问题：(1)应用1中获得的良种小牛，遗传物质来源于____个个体，性别为____。(2)在应用2、3、4中，若要使精子和卵母细胞在体外成功结合，需要对精子进行处理，使其____。(3)应用3可解决良种动物快速大量繁殖的问题；对囊胚阶段的胚胎进行分割时，要注意将____均等分割，否则将影响分割后胚胎的恢复和进一步发育，如需做性别鉴定，还需从____细胞取样做DNA分析。(4)应用4中细胞进行定向诱导，可分化形成各种组织和器官。在胚胎干细胞培养过程中除需要适宜的温度、无菌、无毒等环境条件以外，培养液通常含有葡萄糖、氨基酸、无机盐、维生素、核苷酸，还要加入____；向培养液中通入95%空气和5%二氧化碳，空气中的氧气参与细胞的代谢，二氧化碳可以维持培养液的____。（图转述：供体1提供细胞A，供体2提供细胞B（卵母细胞），A核移入去核B得重组细胞→早期胚胎→应用1移入受体分娩小牛；优良公牛与供体1卵细胞受精得受精卵→早期胚胎→应用2移入受体；受精卵发育为囊胚→二分胚→应用3移入受体；囊胚→应用4胚胎干细胞分离培养→组织和器官）",
+   "options": null,
+   "answer": "(1)2；雌性。(2)获能。(3)内细胞团；滋养层。(4)血清（动物血清）；pH（相对稳定）。",
+   "analysis": "【自制参考答案，逐题独立复算】应用1为核移植，核遗传物质来自供体1、线粒体DNA来自供体2，共2个个体，性别与供核奶牛一致为雌性；体外受精精子须获能；囊胚分割须均等分割内细胞团，性别鉴定取滋养层细胞；动物细胞培养液加血清，CO2维持pH。",
+   "tags": [
+    "胚胎工程",
+    "核移植",
+    "胚胎分割",
+    "胚胎干细胞",
+    "精子获能"
+   ],
+   "checkpointTags": [
+    "胚胎工程的综合流程分析",
+    "胚胎分割",
+    "胚胎干细胞及其应用"
+   ],
+   "source": "小红书第12批 2025人教版高中生物选必三单元卷 第二章 细胞工程第13题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"340\" height=\"230\" fill=\"#ffffff\"/><text x=\"170\" y=\"16\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">胚胎工程技术研究及应用</text><rect x=\"4\" y=\"26\" width=\"86\" height=\"38\" rx=\"6\" fill=\"#fdf6e3\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"47.0\" y=\"42.2\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">供体1 荷斯坦</text><text x=\"47.0\" y=\"54.7\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">奶牛 细胞A</text><rect x=\"4\" y=\"72\" width=\"86\" height=\"38\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"47.0\" y=\"88.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#222\">供体2 黄牛</text><text x=\"47.0\" y=\"100.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#222\">细胞B（卵母细胞）</text><path d=\"M90,45 L106,45 L106,62\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><path d=\"M90,91 L106,91 L106,74\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"98\" y=\"40\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">核</text><text x=\"98\" y=\"106\" font-size=\"9\" text-anchor=\"middle\" fill=\"#222\">去核</text><line x1=\"106\" y1=\"68\" x2=\"120\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"120\" y=\"50\" width=\"62\" height=\"36\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"151.0\" y=\"71.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">重组细胞</text><line x1=\"182\" y1=\"68\" x2=\"194\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"194\" y=\"50\" width=\"62\" height=\"36\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"225.0\" y=\"71.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">早期胚胎</text><line x1=\"256\" y1=\"68\" x2=\"268\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"268\" y=\"42\" width=\"68\" height=\"52\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"302.0\" y=\"58.9\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">应用1</text><text x=\"302.0\" y=\"71.4\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">移入受体</text><text x=\"302.0\" y=\"83.9\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">→小牛</text><rect x=\"4\" y=\"124\" width=\"86\" height=\"38\" rx=\"6\" fill=\"#fdf6e3\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"47.0\" y=\"140.2\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">优良公牛精子</text><text x=\"47.0\" y=\"152.7\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">供体1卵细胞</text><line x1=\"90\" y1=\"143\" x2=\"120\" y2=\"143\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"105\" y=\"134\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">受精</text><rect x=\"120\" y=\"125\" width=\"62\" height=\"36\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"151.0\" y=\"146.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">受精卵</text><line x1=\"182\" y1=\"143\" x2=\"194\" y2=\"143\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"194\" y=\"125\" width=\"62\" height=\"36\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"225.0\" y=\"146.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">早期胚胎</text><line x1=\"256\" y1=\"143\" x2=\"268\" y2=\"143\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"268\" y=\"124\" width=\"68\" height=\"38\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"302.0\" y=\"140.2\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">应用2</text><text x=\"302.0\" y=\"152.7\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">移入受体</text><path d=\"M151,161 L151,182 L120,182\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><line x1=\"120\" y1=\"182\" x2=\"108\" y2=\"182\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"46\" y=\"166\" width=\"62\" height=\"34\" rx=\"6\" fill=\"#e8f4f8\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"77.0\" y=\"186.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">囊胚</text><line x1=\"108\" y1=\"176\" x2=\"140\" y2=\"176\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"140\" y=\"160\" width=\"58\" height=\"32\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"169.0\" y=\"179.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">二分胚</text><line x1=\"198\" y1=\"176\" x2=\"210\" y2=\"176\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"210\" y=\"158\" width=\"60\" height=\"36\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"240.0\" y=\"173.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#222\">应用3</text><text x=\"240.0\" y=\"185.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#222\">移入受体</text><path d=\"M77,200 L77,214 L108,214\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><rect x=\"100\" y=\"198\" width=\"128\" height=\"28\" rx=\"6\" fill=\"#f3e8f5\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"164.0\" y=\"215.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#222\">应用4 胚胎干细胞分离培养</text><line x1=\"228\" y1=\"212\" x2=\"236\" y2=\"212\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"236\" y=\"198\" width=\"100\" height=\"28\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"286.0\" y=\"215.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">组织和器官</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"340\" height=\"230\" fill=\"#ffffff\"/><text x=\"170\" y=\"16\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">胚胎工程技术研究及应用</text><rect x=\"4\" y=\"26\" width=\"86\" height=\"38\" rx=\"6\" fill=\"#fdf6e3\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"47.0\" y=\"42.2\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">供体1 荷斯坦</text><text x=\"47.0\" y=\"54.7\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">奶牛 细胞A</text><rect x=\"4\" y=\"72\" width=\"86\" height=\"38\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"47.0\" y=\"88.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#222\">供体2 黄牛</text><text x=\"47.0\" y=\"100.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#222\">细胞B（卵母细胞）</text><path d=\"M90,45 L106,45 L106,62\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><path d=\"M90,91 L106,91 L106,74\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"98\" y=\"40\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">核</text><text x=\"98\" y=\"106\" font-size=\"9\" text-anchor=\"middle\" fill=\"#222\">去核</text><line x1=\"106\" y1=\"68\" x2=\"120\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"120\" y=\"50\" width=\"62\" height=\"36\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"151.0\" y=\"71.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">重组细胞</text><line x1=\"182\" y1=\"68\" x2=\"194\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"194\" y=\"50\" width=\"62\" height=\"36\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"225.0\" y=\"71.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">早期胚胎</text><line x1=\"256\" y1=\"68\" x2=\"268\" y2=\"68\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"268\" y=\"42\" width=\"68\" height=\"52\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"302.0\" y=\"58.9\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">应用1</text><text x=\"302.0\" y=\"71.4\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">移入受体</text><text x=\"302.0\" y=\"83.9\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">→小牛</text><rect x=\"4\" y=\"124\" width=\"86\" height=\"38\" rx=\"6\" fill=\"#fdf6e3\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"47.0\" y=\"140.2\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">优良公牛精子</text><text x=\"47.0\" y=\"152.7\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">供体1卵细胞</text><line x1=\"90\" y1=\"143\" x2=\"120\" y2=\"143\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"105\" y=\"134\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">受精</text><rect x=\"120\" y=\"125\" width=\"62\" height=\"36\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"151.0\" y=\"146.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">受精卵</text><line x1=\"182\" y1=\"143\" x2=\"194\" y2=\"143\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"194\" y=\"125\" width=\"62\" height=\"36\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"225.0\" y=\"146.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">早期胚胎</text><line x1=\"256\" y1=\"143\" x2=\"268\" y2=\"143\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"268\" y=\"124\" width=\"68\" height=\"38\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"302.0\" y=\"140.2\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">应用2</text><text x=\"302.0\" y=\"152.7\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">移入受体</text><path d=\"M151,161 L151,182 L120,182\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><line x1=\"120\" y1=\"182\" x2=\"108\" y2=\"182\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"46\" y=\"166\" width=\"62\" height=\"34\" rx=\"6\" fill=\"#e8f4f8\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"77.0\" y=\"186.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">囊胚</text><line x1=\"108\" y1=\"176\" x2=\"140\" y2=\"176\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"140\" y=\"160\" width=\"58\" height=\"32\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"169.0\" y=\"179.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">二分胚</text><line x1=\"198\" y1=\"176\" x2=\"210\" y2=\"176\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"210\" y=\"158\" width=\"60\" height=\"36\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"240.0\" y=\"173.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#222\">应用3</text><text x=\"240.0\" y=\"185.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#222\">移入受体</text><path d=\"M77,200 L77,214 L108,214\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><rect x=\"100\" y=\"198\" width=\"128\" height=\"28\" rx=\"6\" fill=\"#f3e8f5\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"164.0\" y=\"215.2\" font-size=\"9\" text-anchor=\"middle\" fill=\"#222\">应用4 胚胎干细胞分离培养</text><line x1=\"228\" y1=\"212\" x2=\"236\" y2=\"212\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"236\" y=\"198\" width=\"100\" height=\"28\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"286.0\" y=\"215.6\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">组织和器官</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-BIO-XUANBI3-CH2B-14",
+   "paperId": "mock-xhs12-bio-xuanbi3-ch2b",
+   "no": 14,
+   "subject": "生物",
+   "province": "全国（2025人教版选必三第二章单元卷）",
+   "year": 2025,
+   "type": "解答",
+   "score": 14,
+   "stem": "（14分）2015年2月3日，英国议会下院通过一项历史性法案，允许以医学手段培育“三亲婴儿”。三亲婴儿的培育过程可选用如下技术路线。(1)过程①采用的是细胞工程中的____技术。图中“三亲婴儿”的染色体来自____和父亲提供的细胞核。(2)进行过程②时，所用的父亲精子是经过____处理的。判断卵子是否受精的重要标志是____。(3)过程③采用的是胚胎工程中的____技术，该过程所用培养液的成分除一些无机盐和有机盐类外，还需添加维生素、氨基酸、核苷酸等营养成分以及____等物质。(4)若捐献者携带红绿色盲基因，则该基因____（“能”或“不能”）遗传给“三亲婴儿”。(5)该项技术可以帮助哪些人群？____。（图转述：捐献者卵母细胞去核，母亲卵母细胞取核，母亲核移入捐献者去核卵母细胞经①得重组卵母细胞，体外培养至MⅡ期卵母细胞，与父亲精子经②受精得受精卵，经③发育为囊胚→三亲婴儿）",
+   "options": null,
+   "answer": "(1)核移植；母亲提供的细胞核。(2)获能；卵黄膜和透明带间隙出现两个极体。(3)早期胚胎培养；血清。(4)不能。(5)患线粒体遗传病（线粒体DNA缺陷）的女性及其家庭（避免将致病线粒体DNA传给后代）。",
+   "analysis": "【自制参考答案，逐题独立复算】母亲核移入捐献者去核卵细胞为核移植，染色体来自母亲核与父亲核；精子须获能，受精标志为两极体；受精卵早期胚胎培养需加血清；红绿色盲基因在捐献者核染色体上已被去除，不能遗传；该技术帮助线粒体遗传病家庭。",
+   "tags": [
+    "三亲婴儿",
+    "核移植",
+    "体外受精",
+    "早期胚胎培养",
+    "线粒体遗传病"
+   ],
+   "checkpointTags": [
+    "动物体细胞核移植技术",
+    "体外受精",
+    "胚胎工程的综合流程分析"
+   ],
+   "source": "小红书第12批 2025人教版高中生物选必三单元卷 第二章 细胞工程第14题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"340\" height=\"230\" fill=\"#ffffff\"/><rect x=\"6\" y=\"14\" width=\"112\" height=\"42\" rx=\"6\" fill=\"#e8f4f8\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"62.0\" y=\"32.0\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">捐献者卵母细胞</text><text x=\"62.0\" y=\"45.5\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">去核</text><rect x=\"6\" y=\"70\" width=\"112\" height=\"42\" rx=\"6\" fill=\"#fdf6e3\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"62.0\" y=\"88.0\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">母亲卵母细胞</text><text x=\"62.0\" y=\"101.5\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">取核</text><path d=\"M118,35 L136,35 L136,56\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><path d=\"M118,91 L136,91 L136,70\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><line x1=\"136\" y1=\"63\" x2=\"152\" y2=\"63\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"144\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">①</text><rect x=\"152\" y=\"42\" width=\"92\" height=\"42\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"198.0\" y=\"66.8\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">重组卵母细胞</text><line x1=\"244\" y1=\"63\" x2=\"258\" y2=\"63\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"258\" y=\"36\" width=\"76\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"296.0\" y=\"53.9\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">体外培养至</text><text x=\"296.0\" y=\"66.4\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">MⅡ期</text><text x=\"296.0\" y=\"78.9\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">卵母细胞</text><path d=\"M296,90 L296,124 L272,124\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><line x1=\"272\" y1=\"124\" x2=\"262\" y2=\"124\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"282\" y=\"114\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">②</text><text x=\"224\" y=\"142\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">与父亲精子受精</text><rect x=\"178\" y=\"148\" width=\"92\" height=\"38\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"224.0\" y=\"171.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">受精卵</text><line x1=\"178\" y1=\"167\" x2=\"162\" y2=\"167\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"170\" y=\"157\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">③</text><rect x=\"84\" y=\"148\" width=\"78\" height=\"38\" rx=\"6\" fill=\"#e8f4f8\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"123.0\" y=\"171.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">囊胚</text><line x1=\"84\" y1=\"167\" x2=\"72\" y2=\"167\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"6\" y=\"148\" width=\"66\" height=\"38\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"39.0\" y=\"170.8\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">三亲婴儿</text><text x=\"170\" y=\"212\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#555\">“三亲婴儿”培育技术路线</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"340\" height=\"230\" fill=\"#ffffff\"/><rect x=\"6\" y=\"14\" width=\"112\" height=\"42\" rx=\"6\" fill=\"#e8f4f8\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"62.0\" y=\"32.0\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">捐献者卵母细胞</text><text x=\"62.0\" y=\"45.5\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">去核</text><rect x=\"6\" y=\"70\" width=\"112\" height=\"42\" rx=\"6\" fill=\"#fdf6e3\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"62.0\" y=\"88.0\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">母亲卵母细胞</text><text x=\"62.0\" y=\"101.5\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">取核</text><path d=\"M118,35 L136,35 L136,56\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><path d=\"M118,91 L136,91 L136,70\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><line x1=\"136\" y1=\"63\" x2=\"152\" y2=\"63\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"144\" y=\"52\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">①</text><rect x=\"152\" y=\"42\" width=\"92\" height=\"42\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"198.0\" y=\"66.8\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">重组卵母细胞</text><line x1=\"244\" y1=\"63\" x2=\"258\" y2=\"63\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"258\" y=\"36\" width=\"76\" height=\"54\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"296.0\" y=\"53.9\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">体外培养至</text><text x=\"296.0\" y=\"66.4\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">MⅡ期</text><text x=\"296.0\" y=\"78.9\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">卵母细胞</text><path d=\"M296,90 L296,124 L272,124\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><line x1=\"272\" y1=\"124\" x2=\"262\" y2=\"124\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"282\" y=\"114\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">②</text><text x=\"224\" y=\"142\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">与父亲精子受精</text><rect x=\"178\" y=\"148\" width=\"92\" height=\"38\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"224.0\" y=\"171.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">受精卵</text><line x1=\"178\" y1=\"167\" x2=\"162\" y2=\"167\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"170\" y=\"157\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">③</text><rect x=\"84\" y=\"148\" width=\"78\" height=\"38\" rx=\"6\" fill=\"#e8f4f8\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"123.0\" y=\"171.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">囊胚</text><line x1=\"84\" y1=\"167\" x2=\"72\" y2=\"167\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"6\" y=\"148\" width=\"66\" height=\"38\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"39.0\" y=\"170.8\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">三亲婴儿</text><text x=\"170\" y=\"212\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#555\">“三亲婴儿”培育技术路线</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-BIO-XUANBI3-CH2B-15",
+   "paperId": "mock-xhs12-bio-xuanbi3-ch2b",
+   "no": 15,
+   "subject": "生物",
+   "province": "全国（2025人教版选必三第二章单元卷）",
+   "year": 2025,
+   "type": "解答",
+   "score": 14,
+   "stem": "（14分）科学家通过转基因技术获得了含有人生长激素基因的奶牛，如果要加速转基因奶牛的繁育，可以对此转基因奶牛进行克隆（如图所示）。请结合图示回答下列相关问题：(1)在进行细胞培养之前，要对取自转基因奶牛的组织细胞进行分离，形成单个细胞，这个过程中需要利用____酶处理。(2)用于核移植的供体细胞，一般选用传代10代以内的细胞，原因是____。(3)在进行原代培养时，细胞增殖的方式是____，此外，细胞增殖还表现出____和接触抑制等特点。(4)将进行培养的供体细胞注入去核的卵母细胞中，去除卵母细胞的细胞核的目的是____。(5)将重组细胞在培养液中培养成的重组胚胎移入受体母牛后，该母牛就会生出与供体奶牛遗传物质相同的犊牛，但也不是100%的复制，原因最可能是____。（图转述：含有人生长激素基因的奶牛体细胞经细胞培养，取供体细胞注入去核的采集卵母细胞得重组细胞→重组胚胎→犊牛）",
+   "options": null,
+   "answer": "(1)胰蛋白酶（或胶原蛋白酶）。(2)传代过多细胞遗传物质可能发生改变（保持细胞正常的二倍体核型/遗传性状稳定）。(3)有丝分裂；贴壁生长（锚定依赖）。(4)保证克隆犊牛的核遗传物质全部来自供体奶牛（避免卵母细胞核遗传物质干扰）。(5)犊牛细胞质中的线粒体DNA来自卵母细胞供体，与供体奶牛不同（且受环境影响）。",
+   "analysis": "【自制参考答案，逐题独立复算】组织分散用胰蛋白酶；10代以内遗传物质较稳定；原代培养有丝分裂、贴壁生长、接触抑制；去核保证核基因来自供体；线粒体DNA来自卵母细胞故非100%复制。",
+   "tags": [
+    "转基因奶牛克隆",
+    "动物细胞培养",
+    "核移植",
+    "贴壁生长",
+    "线粒体DNA"
+   ],
+   "checkpointTags": [
+    "动物细胞培养",
+    "动物体细胞核移植技术"
+   ],
+   "source": "小红书第12批 2025人教版高中生物选必三单元卷 第二章 细胞工程第15题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"340\" height=\"230\" fill=\"#ffffff\"/><rect x=\"4\" y=\"22\" width=\"106\" height=\"46\" rx=\"6\" fill=\"#fdf6e3\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"57.0\" y=\"35.9\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">转基因奶牛</text><text x=\"57.0\" y=\"48.4\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">（含人生长激素基因）</text><text x=\"57.0\" y=\"60.9\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">体细胞</text><line x1=\"110\" y1=\"45\" x2=\"126\" y2=\"45\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"118\" y=\"16\" font-size=\"9\" text-anchor=\"middle\" fill=\"#222\">细胞培养</text><rect x=\"126\" y=\"25\" width=\"76\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"164.0\" y=\"48.8\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">供体细胞</text><rect x=\"4\" y=\"100\" width=\"106\" height=\"42\" rx=\"6\" fill=\"#e8f4f8\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"57.0\" y=\"118.0\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">采集卵母细胞</text><text x=\"57.0\" y=\"131.5\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">去核</text><path d=\"M164,65 L164,88 L198,88\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><path d=\"M110,121 L198,121 L198,102\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><line x1=\"198\" y1=\"95\" x2=\"214\" y2=\"95\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"206\" y=\"84\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">注入</text><rect x=\"214\" y=\"75\" width=\"74\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"251.0\" y=\"98.8\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">重组细胞</text><path d=\"M251,115 L251,152 L238,152\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><line x1=\"238\" y1=\"152\" x2=\"228\" y2=\"152\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"246\" y=\"142\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">培养</text><rect x=\"144\" y=\"134\" width=\"84\" height=\"36\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"186.0\" y=\"155.8\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">重组胚胎</text><line x1=\"144\" y1=\"152\" x2=\"128\" y2=\"152\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"28\" y=\"134\" width=\"100\" height=\"36\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"78.0\" y=\"155.8\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">受体母牛</text><path d=\"M78,170 L78,194 L94,194\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"94\" y=\"180\" width=\"72\" height=\"32\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"130.0\" y=\"200.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">犊牛</text><text x=\"262\" y=\"202\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">转基因奶牛克隆流程</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><defs><marker id=\"ar\" viewBox=\"0 0 10 10\" refX=\"8.5\" refY=\"5\" markerWidth=\"6.5\" markerHeight=\"6.5\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#333\"/></marker></defs><rect x=\"0\" y=\"0\" width=\"340\" height=\"230\" fill=\"#ffffff\"/><rect x=\"4\" y=\"22\" width=\"106\" height=\"46\" rx=\"6\" fill=\"#fdf6e3\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"57.0\" y=\"35.9\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">转基因奶牛</text><text x=\"57.0\" y=\"48.4\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">（含人生长激素基因）</text><text x=\"57.0\" y=\"60.9\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">体细胞</text><line x1=\"110\" y1=\"45\" x2=\"126\" y2=\"45\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"118\" y=\"16\" font-size=\"9\" text-anchor=\"middle\" fill=\"#222\">细胞培养</text><rect x=\"126\" y=\"25\" width=\"76\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"164.0\" y=\"48.8\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">供体细胞</text><rect x=\"4\" y=\"100\" width=\"106\" height=\"42\" rx=\"6\" fill=\"#e8f4f8\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"57.0\" y=\"118.0\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">采集卵母细胞</text><text x=\"57.0\" y=\"131.5\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">去核</text><path d=\"M164,65 L164,88 L198,88\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><path d=\"M110,121 L198,121 L198,102\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><line x1=\"198\" y1=\"95\" x2=\"214\" y2=\"95\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"206\" y=\"84\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">注入</text><rect x=\"214\" y=\"75\" width=\"74\" height=\"40\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"251.0\" y=\"98.8\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">重组细胞</text><path d=\"M251,115 L251,152 L238,152\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\"/><line x1=\"238\" y1=\"152\" x2=\"228\" y2=\"152\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><text x=\"246\" y=\"142\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#222\">培养</text><rect x=\"144\" y=\"134\" width=\"84\" height=\"36\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"186.0\" y=\"155.8\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">重组胚胎</text><line x1=\"144\" y1=\"152\" x2=\"128\" y2=\"152\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"28\" y=\"134\" width=\"100\" height=\"36\" rx=\"6\" fill=\"#ffffff\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"78.0\" y=\"155.8\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#222\">受体母牛</text><path d=\"M78,170 L78,194 L94,194\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.3\" marker-end=\"url(#ar)\"/><rect x=\"94\" y=\"180\" width=\"72\" height=\"32\" rx=\"6\" fill=\"#eef7ee\" stroke=\"#333\" stroke-width=\"1.3\"/><text x=\"130.0\" y=\"200.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">犊牛</text><text x=\"262\" y=\"202\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">转基因奶牛克隆流程</text></svg>"
+  }
+ ]
+}

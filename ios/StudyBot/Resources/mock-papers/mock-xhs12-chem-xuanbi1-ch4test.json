@@ -1,0 +1,571 @@
+{
+ "paper": {
+  "id": "mock-xhs12-chem-xuanbi1-ch4test",
+  "province": "全国（化学选必一第四章章末检测卷）",
+  "subject": "化学",
+  "year": 2025,
+  "duration": 75,
+  "totalScore": 87,
+  "title": "化学选必一第四章 化学反应与电能 章末检测卷",
+  "answerNote": "原卷无答案，自制参考答案逐题独立复算。原卷选择题15小题每题3分共45分，非选择题16—19题共55分（原卷未标注各题分值，入库按16题15分、17题14分、18题13分、19题13分分配）；第18题因双解跳过（见report），实际入库18题，totalScore=87。f017为带大字水印的封面页，与f018内容重复，以f018为准转录。"
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS12-CHEM-XB1CH4TEST-01",
+   "paperId": "mock-xhs12-chem-xuanbi1-ch4test",
+   "no": 1,
+   "subject": "化学",
+   "province": "全国（化学选必一第四章章末检测卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 3,
+   "stem": "下列各装置能构成原电池的是（ ）。",
+   "options": [
+    "A. Zn、Zn电极插入稀H₂SO₄，导线连接电流计",
+    "B. Ag、Cu电极插入AgNO₃溶液，导线连接电流计",
+    "C. Zn、C电极插入蔗糖溶液，导线连接电流计",
+    "D. Zn插入稀H₂SO₄、Cu插入另一烧杯溶液，两电极导线连接但两溶液不连通"
+   ],
+   "answer": "B",
+   "analysis": "自制参考答案（原卷无答案，逐题独立复算）。A电极相同，C蔗糖溶液为非电解质溶液，D无盐桥不构成闭合回路；B可构成原电池。",
+   "tags": [
+    "化学选必一第四章",
+    "化学反应与电能",
+    "原电池构成条件",
+    "高中化学"
+   ],
+   "checkpointTags": [
+    "原电池的工作原理深化（电子流向、离子移向、盐桥作用）",
+    "强电解质与弱电解质的比较（电离程度、粒子种类）"
+   ],
+   "source": "小红书第12批·化学选必一第四章化学反应与电能章末检测卷第1题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"220\" viewBox=\"0 0 360 220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><text x=\"180\" y=\"20\" text-anchor=\"middle\" font-size=\"13\">原电池装置B</text><path d=\"M70 60 L85 180 L165 180 L180 60\" fill=\"none\" stroke=\"black\"/><path d=\"M200 60 L215 180 L295 180 L310 60\" fill=\"none\" stroke=\"black\"/><rect x=\"105\" y=\"55\" width=\"12\" height=\"95\" fill=\"#999\"/><rect x=\"250\" y=\"55\" width=\"12\" height=\"95\" fill=\"#ccc\"/><line x1=\"111\" y1=\"55\" x2=\"256\" y2=\"55\" stroke=\"black\"/><text x=\"90\" y=\"48\" font-size=\"12\">Ag</text><text x=\"245\" y=\"48\" font-size=\"12\">Cu</text><text x=\"180\" y=\"205\" text-anchor=\"middle\" font-size=\"11\">AgNO₃溶液</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-CHEM-XB1CH4TEST-02",
+   "paperId": "mock-xhs12-chem-xuanbi1-ch4test",
+   "no": 2,
+   "subject": "化学",
+   "province": "全国（化学选必一第四章章末检测卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 3,
+   "stem": "某学生设计了一个“黑笔写红字”的趣味实验。滤纸先用氯化钠、无色酚酞的混合液浸湿，然后平铺在一块铂片上，接通电源后，用铅笔在滤纸上写字，会出现红色字迹（图示铅笔端经a点、铂片端经b点连接直流电源）。据此，下列叙述正确的是（ ）。",
+   "options": [
+    "A. 铅笔端作阳极，发生还原反应",
+    "B. 铂片端作阴极，发生氧化反应",
+    "C. 铅笔端有少量的氯气产生",
+    "D. a点是负极，b点是正极"
+   ],
+   "answer": "D",
+   "analysis": "自制参考答案（原卷无答案，逐题独立复算）。铅笔端生成OH⁻使酚酞变红，为阴极，连接电源负极a；铂片为阳极产生Cl₂，连接正极b。",
+   "tags": [
+    "化学选必一第四章",
+    "化学反应与电能",
+    "电解池电极判断",
+    "高中化学"
+   ],
+   "checkpointTags": [
+    "电解池的构成与工作原理（阴阳极、离子放电）",
+    "放电顺序（阳极：活泼电极>S²⁻>I⁻>Br⁻>Cl⁻>OH⁻；阴极：金属阳离子顺序）"
+   ],
+   "source": "小红书第12批·化学选必一第四章化学反应与电能章末检测卷第2题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><rect x=\"70\" y=\"150\" width=\"200\" height=\"16\" rx=\"0\" fill=\"#d1d5db\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"262\" y=\"184\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">铂片</text><rect x=\"82\" y=\"132\" width=\"176\" height=\"18\" rx=\"0\" fill=\"#fdf2f8\" stroke=\"#9d174d\" stroke-width=\"1.3\"/><text x=\"170\" y=\"145\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#111\">NaCl、无色酚酞混合液浸湿的滤纸</text><text x=\"128\" y=\"124\" font-size=\"13\" text-anchor=\"middle\" fill=\"#dc2626\" font-weight=\"bold\">红字</text><path d=\"M128,132 L196,44 L212,56 L146,140 Z\" fill=\"#fde68a\" stroke=\"#111\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M128,132 L146,140 L136,122 Z\" fill=\"#374151\" stroke=\"#111\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"222\" y=\"44\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#111\">铅笔</text><line x1=\"38\" y1=\"46\" x2=\"66\" y2=\"46\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"44\" y=\"55\" width=\"16\" height=\"4\" rx=\"0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.5\"/><line x1=\"52\" y1=\"36\" x2=\"52\" y2=\"46\" stroke=\"#111\" stroke-width=\"1.5\"/><line x1=\"52\" y1=\"59\" x2=\"52\" y2=\"68\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"72\" y=\"56\" font-size=\"10\" text-anchor=\"start\" fill=\"#111\">直流电源</text><polyline points=\"204,50 150,30 70,30 52,36\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"150\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">a</text><polyline points=\"270,158 308,158 308,74 60,74 52,68\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"308\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">b</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><rect x=\"70\" y=\"150\" width=\"200\" height=\"16\" rx=\"0\" fill=\"#d1d5db\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"262\" y=\"184\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">铂片</text><rect x=\"82\" y=\"132\" width=\"176\" height=\"18\" rx=\"0\" fill=\"#fdf2f8\" stroke=\"#9d174d\" stroke-width=\"1.3\"/><text x=\"170\" y=\"145\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#111\">NaCl、无色酚酞混合液浸湿的滤纸</text><text x=\"128\" y=\"124\" font-size=\"13\" text-anchor=\"middle\" fill=\"#dc2626\" font-weight=\"bold\">红字</text><path d=\"M128,132 L196,44 L212,56 L146,140 Z\" fill=\"#fde68a\" stroke=\"#111\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M128,132 L146,140 L136,122 Z\" fill=\"#374151\" stroke=\"#111\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"222\" y=\"44\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#111\">铅笔</text><line x1=\"38\" y1=\"46\" x2=\"66\" y2=\"46\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"44\" y=\"55\" width=\"16\" height=\"4\" rx=\"0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.5\"/><line x1=\"52\" y1=\"36\" x2=\"52\" y2=\"46\" stroke=\"#111\" stroke-width=\"1.5\"/><line x1=\"52\" y1=\"59\" x2=\"52\" y2=\"68\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"72\" y=\"56\" font-size=\"10\" text-anchor=\"start\" fill=\"#111\">直流电源</text><polyline points=\"204,50 150,30 70,30 52,36\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"150\" y=\"22\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">a</text><polyline points=\"270,158 308,158 308,74 60,74 52,68\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"308\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-style=\"italic\">b</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-CHEM-XB1CH4TEST-03",
+   "paperId": "mock-xhs12-chem-xuanbi1-ch4test",
+   "no": 3,
+   "subject": "化学",
+   "province": "全国（化学选必一第四章章末检测卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 3,
+   "stem": "下列装置或过程能实现化学能转化为电能的是（ ）。",
+   "options": [
+    "A. 银锌纽扣电池",
+    "B. 冶炼金属钠（电解熔融NaCl，阴极析出Na、阳极放出Cl₂）",
+    "C. 太阳能电池",
+    "D. 天然气燃烧"
+   ],
+   "answer": "A",
+   "analysis": "自制参考答案（原卷无答案，逐题独立复算）。银锌电池为原电池，化学能转化为电能；B为电能转化为化学能，C为光能转化为电能，D为化学能转化为热能。",
+   "tags": [
+    "化学选必一第四章",
+    "化学反应与电能",
+    "能量转化",
+    "一次电池"
+   ],
+   "checkpointTags": [
+    "一次电池（锌锰干电池、锌银电池）",
+    "原电池的工作原理深化（电子流向、离子移向、盐桥作用）"
+   ],
+   "source": "小红书第12批·化学选必一第四章化学反应与电能章末检测卷第3题"
+  },
+  {
+   "id": "MOCK-XHS12-CHEM-XB1CH4TEST-04",
+   "paperId": "mock-xhs12-chem-xuanbi1-ch4test",
+   "no": 4,
+   "subject": "化学",
+   "province": "全国（化学选必一第四章章末检测卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 3,
+   "stem": "2022年10月31日，梦天实验舱在我国文昌航天发射场成功发射，中国空间站“T”字基本构型即将在轨组装完成，空间站内能量转化关系如图所示（白天太阳能电池供电并驱动水电解系统生成O₂、H₂，夜晚燃料电池系统利用O₂、H₂发电驱动工作马达，生成H₂O循环）。下列说法正确的是（ ）。",
+   "options": [
+    "A. 太阳能电池的工作原理与氢氧燃料电池工作原理相同",
+    "B. 水电解系统将电能转化为化学能，该过程中的ΔH>0",
+    "C. 燃料电池系统内部H₂与O₂剧烈燃烧，释放大量的热能",
+    "D. 水电解系统和燃料电池系统工作时均发生了自发的氧化还原反应"
+   ],
+   "answer": "B",
+   "analysis": "自制参考答案（原卷无答案，逐题独立复算）。水电解为电能转化为化学能且吸热ΔH>0；太阳能电池为光伏原理；燃料电池中H₂、O₂不直接燃烧；水电解反应非自发。",
+   "tags": [
+    "化学选必一第四章",
+    "化学反应与电能",
+    "燃料电池",
+    "电解水",
+    "能量转化"
+   ],
+   "checkpointTags": [
+    "燃料电池（氢氧、甲烷、甲醇在酸碱介质中的电极反应）",
+    "电解池的构成与工作原理（阴阳极、离子放电）",
+    "反应热与焓变 ΔH（符号、单位、与键能的关系）"
+   ],
+   "source": "小红书第12批·化学选必一第四章化学反应与电能章末检测卷第4题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><circle cx=\"52\" cy=\"44\" r=\"12\" fill=\"#fde047\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><line x1=\"67.0\" y1=\"44.0\" x2=\"72.0\" y2=\"44.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"62.6\" y1=\"54.6\" x2=\"66.1\" y2=\"58.1\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"59.0\" x2=\"52.0\" y2=\"64.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"41.4\" y1=\"54.6\" x2=\"37.9\" y2=\"58.1\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"37.0\" y1=\"44.0\" x2=\"32.0\" y2=\"44.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"41.4\" y1=\"33.4\" x2=\"37.9\" y2=\"29.9\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"29.0\" x2=\"52.0\" y2=\"24.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"62.6\" y1=\"33.4\" x2=\"66.1\" y2=\"29.9\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><text x=\"52\" y=\"74\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#111\">太阳光</text><rect x=\"96\" y=\"22\" width=\"92\" height=\"40\" rx=\"4\" fill=\"#fef3c7\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"142.0\" y=\"39.0\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">太阳能电池</text><text x=\"142.0\" y=\"53.0\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">(白天供电)</text><line x1=\"72\" y1=\"42\" x2=\"94\" y2=\"42\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><rect x=\"216\" y=\"22\" width=\"104\" height=\"40\" rx=\"4\" fill=\"#dbeafe\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"268.0\" y=\"39.0\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">水电解系统</text><text x=\"268.0\" y=\"53.0\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">生成O₂、H₂</text><line x1=\"188\" y1=\"42\" x2=\"214\" y2=\"42\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><polyline points=\"268,62 268,88\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\" marker-end=\"url(#ar)\"/><text x=\"276\" y=\"80\" font-size=\"9.5\" text-anchor=\"start\" fill=\"#111\">储存</text><rect x=\"216\" y=\"90\" width=\"104\" height=\"40\" rx=\"4\" fill=\"#dcfce7\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"268.0\" y=\"107.0\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">燃料电池系统</text><text x=\"268.0\" y=\"121.0\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">(夜晚发电)</text><line x1=\"216\" y1=\"110\" x2=\"190\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><rect x=\"96\" y=\"90\" width=\"92\" height=\"40\" rx=\"4\" fill=\"#f1f5f9\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"142.0\" y=\"114.0\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">工作马达</text><polyline points=\"142,130 142,158 268,158 268,132\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\" marker-end=\"url(#ar)\"/><text x=\"205\" y=\"172\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">生成H₂O，循环利用</text><text x=\"170\" y=\"204\" font-size=\"9.3\" text-anchor=\"middle\" fill=\"#444\">白天：光能→电能→化学能；夜晚：化学能→电能</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><circle cx=\"52\" cy=\"44\" r=\"12\" fill=\"#fde047\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><line x1=\"67.0\" y1=\"44.0\" x2=\"72.0\" y2=\"44.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"62.6\" y1=\"54.6\" x2=\"66.1\" y2=\"58.1\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"59.0\" x2=\"52.0\" y2=\"64.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"41.4\" y1=\"54.6\" x2=\"37.9\" y2=\"58.1\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"37.0\" y1=\"44.0\" x2=\"32.0\" y2=\"44.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"41.4\" y1=\"33.4\" x2=\"37.9\" y2=\"29.9\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"29.0\" x2=\"52.0\" y2=\"24.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"62.6\" y1=\"33.4\" x2=\"66.1\" y2=\"29.9\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><text x=\"52\" y=\"74\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#111\">太阳光</text><rect x=\"96\" y=\"22\" width=\"92\" height=\"40\" rx=\"4\" fill=\"#fef3c7\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"142.0\" y=\"39.0\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">太阳能电池</text><text x=\"142.0\" y=\"53.0\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">(白天供电)</text><line x1=\"72\" y1=\"42\" x2=\"94\" y2=\"42\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><rect x=\"216\" y=\"22\" width=\"104\" height=\"40\" rx=\"4\" fill=\"#dbeafe\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"268.0\" y=\"39.0\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">水电解系统</text><text x=\"268.0\" y=\"53.0\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">生成O₂、H₂</text><line x1=\"188\" y1=\"42\" x2=\"214\" y2=\"42\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><polyline points=\"268,62 268,88\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\" marker-end=\"url(#ar)\"/><text x=\"276\" y=\"80\" font-size=\"9.5\" text-anchor=\"start\" fill=\"#111\">储存</text><rect x=\"216\" y=\"90\" width=\"104\" height=\"40\" rx=\"4\" fill=\"#dcfce7\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"268.0\" y=\"107.0\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">燃料电池系统</text><text x=\"268.0\" y=\"121.0\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">(夜晚发电)</text><line x1=\"216\" y1=\"110\" x2=\"190\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><rect x=\"96\" y=\"90\" width=\"92\" height=\"40\" rx=\"4\" fill=\"#f1f5f9\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"142.0\" y=\"114.0\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">工作马达</text><polyline points=\"142,130 142,158 268,158 268,132\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\" marker-end=\"url(#ar)\"/><text x=\"205\" y=\"172\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">生成H₂O，循环利用</text><text x=\"170\" y=\"204\" font-size=\"9.3\" text-anchor=\"middle\" fill=\"#444\">白天：光能→电能→化学能；夜晚：化学能→电能</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-CHEM-XB1CH4TEST-05",
+   "paperId": "mock-xhs12-chem-xuanbi1-ch4test",
+   "no": 5,
+   "subject": "化学",
+   "province": "全国（化学选必一第四章章末检测卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 3,
+   "stem": "2023年2月5日，广东佛山举行了科技感十足的楼宇灯光秀，将电能与现代科技手段结合，打造了一场视觉盛宴。下列有关电的说法正确的是（ ）。",
+   "options": [
+    "A. 原电池可将化学能完全转化为电能",
+    "B. 煤炭较为便宜，应增大火力发电总量",
+    "C. 发展氢能源电动汽车可减少环境污染",
+    "D. 水力发电利用了原电池原理"
+   ],
+   "answer": "C",
+   "analysis": "自制参考答案（原卷无答案，逐题独立复算）。原电池能量转化率不可能达100%；增大火力发电加重污染；水力发电为机械能转化为电能；氢能源汽车排放水，污染小。",
+   "tags": [
+    "化学选必一第四章",
+    "化学反应与电能",
+    "能量转化",
+    "氢能源"
+   ],
+   "checkpointTags": [
+    "原电池的工作原理深化（电子流向、离子移向、盐桥作用）",
+    "燃料电池（氢氧、甲烷、甲醇在酸碱介质中的电极反应）"
+   ],
+   "source": "小红书第12批·化学选必一第四章化学反应与电能章末检测卷第5题"
+  },
+  {
+   "id": "MOCK-XHS12-CHEM-XB1CH4TEST-06",
+   "paperId": "mock-xhs12-chem-xuanbi1-ch4test",
+   "no": 6,
+   "subject": "化学",
+   "province": "全国（化学选必一第四章章末检测卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 3,
+   "stem": "对于放热反应Zn+H₂SO₄=ZnSO₄+H₂↑，下列叙述正确的是（ ）（图示能量—反应过程图：反应物总能量高于生成物总能量，差值为反应过程中放出的能量）。",
+   "options": [
+    "A. 反应过程中的能量关系可用上图表示",
+    "B. 1 mol Zn的能量大于1 mol H₂的能量",
+    "C. 若将其设计为原电池，则其能量转化形式为电能转化为化学能",
+    "D. 若将其设计为原电池，当有32.5 g Zn溶解时，正极放出的气体一定为11.2 L"
+   ],
+   "answer": "A",
+   "analysis": "自制参考答案（原卷无答案，逐题独立复算）。放热反应反应物总能量高于生成物，A正确；B应比较反应物与生成物总能量；原电池为化学能转化为电能；D未注明标准状况。",
+   "tags": [
+    "化学选必一第四章",
+    "化学反应与电能",
+    "焓变图像",
+    "原电池"
+   ],
+   "checkpointTags": [
+    "焓变与图像（能量—反应过程图）",
+    "原电池的工作原理深化（电子流向、离子移向、盐桥作用）"
+   ],
+   "source": "小红书第12批·化学选必一第四章化学反应与电能章末检测卷第6题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><line x1=\"52\" y1=\"192\" x2=\"318\" y2=\"192\" stroke=\"#111\" stroke-width=\"1.7\" marker-end=\"url(#ar)\"/><line x1=\"52\" y1=\"192\" x2=\"52\" y2=\"28\" stroke=\"#111\" stroke-width=\"1.7\" marker-end=\"url(#ar)\"/><text x=\"312\" y=\"212\" font-size=\"11\" text-anchor=\"end\" fill=\"#111\">反应过程</text><text x=\"30\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">能量</text><line x1=\"76\" y1=\"66\" x2=\"168\" y2=\"66\" stroke=\"#111\" stroke-width=\"2.4\"/><line x1=\"212\" y1=\"158\" x2=\"306\" y2=\"158\" stroke=\"#111\" stroke-width=\"2.4\"/><path d=\"M168,66 C186,66 192,96 196,118 C200,142 204,158 212,158\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"122\" y=\"54\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">反应物总能量</text><text x=\"258\" y=\"146\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">生成物总能量</text><text x=\"64\" y=\"70\" font-size=\"11\" text-anchor=\"end\" fill=\"#111\"></text><text x=\"200\" y=\"162\" font-size=\"11\" text-anchor=\"end\" fill=\"#111\"></text><line x1=\"292\" y1=\"66\" x2=\"292\" y2=\"156\" stroke=\"#111\" stroke-width=\"1.4\" marker-end=\"url(#ar)\"/><text x=\"292\" y=\"52\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#111\">反应放出的能量</text><line x1=\"212\" y1=\"66\" x2=\"306\" y2=\"66\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"4,3\"/></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><line x1=\"52\" y1=\"192\" x2=\"318\" y2=\"192\" stroke=\"#111\" stroke-width=\"1.7\" marker-end=\"url(#ar)\"/><line x1=\"52\" y1=\"192\" x2=\"52\" y2=\"28\" stroke=\"#111\" stroke-width=\"1.7\" marker-end=\"url(#ar)\"/><text x=\"312\" y=\"212\" font-size=\"11\" text-anchor=\"end\" fill=\"#111\">反应过程</text><text x=\"30\" y=\"32\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">能量</text><line x1=\"76\" y1=\"66\" x2=\"168\" y2=\"66\" stroke=\"#111\" stroke-width=\"2.4\"/><line x1=\"212\" y1=\"158\" x2=\"306\" y2=\"158\" stroke=\"#111\" stroke-width=\"2.4\"/><path d=\"M168,66 C186,66 192,96 196,118 C200,142 204,158 212,158\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"122\" y=\"54\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">反应物总能量</text><text x=\"258\" y=\"146\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">生成物总能量</text><text x=\"64\" y=\"70\" font-size=\"11\" text-anchor=\"end\" fill=\"#111\"></text><text x=\"200\" y=\"162\" font-size=\"11\" text-anchor=\"end\" fill=\"#111\"></text><line x1=\"292\" y1=\"66\" x2=\"292\" y2=\"156\" stroke=\"#111\" stroke-width=\"1.4\" marker-end=\"url(#ar)\"/><text x=\"292\" y=\"52\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#111\">反应放出的能量</text><line x1=\"212\" y1=\"66\" x2=\"306\" y2=\"66\" stroke=\"#888\" stroke-width=\"1\" stroke-dasharray=\"4,3\"/></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-CHEM-XB1CH4TEST-07",
+   "paperId": "mock-xhs12-chem-xuanbi1-ch4test",
+   "no": 7,
+   "subject": "化学",
+   "province": "全国（化学选必一第四章章末检测卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 3,
+   "stem": "下列说法中正确的是（ ）。",
+   "options": [
+    "A. 原电池是把化学能转化为电能的装置",
+    "B. 原电池中电子流出的一极是正极，发生氧化反应",
+    "C. 原电池两极均发生氧化还原反应",
+    "D. 原电池中电流从负极流出"
+   ],
+   "answer": "A",
+   "analysis": "自制参考答案（原卷无答案，逐题独立复算）。电子流出的一极为负极发生氧化反应，正极发生还原反应；外电路电流由正极流向负极。",
+   "tags": [
+    "化学选必一第四章",
+    "化学反应与电能",
+    "原电池原理",
+    "高中化学"
+   ],
+   "checkpointTags": [
+    "原电池的工作原理深化（电子流向、离子移向、盐桥作用）",
+    "电极反应式的书写方法（总反应拆分、介质参与）"
+   ],
+   "source": "小红书第12批·化学选必一第四章化学反应与电能章末检测卷第7题"
+  },
+  {
+   "id": "MOCK-XHS12-CHEM-XB1CH4TEST-08",
+   "paperId": "mock-xhs12-chem-xuanbi1-ch4test",
+   "no": 8,
+   "subject": "化学",
+   "province": "全国（化学选必一第四章章末检测卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 3,
+   "stem": "Garnet型固态电解质被认为是锂电池最佳性能固态电解质。LiLaZrTaO材料是目前能达到最高电导率的Garnet型电解质。某Garnet型可充电锂电池放电时工作原理如图所示（a极材料LiₓC₆，b极材料LiLaZrTaO与Li₁₋ₓLaZrTaO，中间为LiLaZrTaO固态电解质，Li⁺由a向b迁移，电子经外电路由a流向b），反应方程式为：LiₓC₆+Li₁₋ₓLaZrTaO⇌（放电/充电）LiLaZrTaO+6C，下列说法不正确的是（ ）。",
+   "options": [
+    "A. 放电时，a极为负极，发生氧化反应",
+    "B. LiLaZrTaO固态电解质起到传导Li⁺的作用",
+    "C. 充电时，b极反应为：LiLaZrTaO−xe⁻=xLi⁺+Li₁₋ₓLaZrTaO",
+    "D. 充电时，每转移x mol电子，a极增重7 g"
+   ],
+   "answer": "D",
+   "analysis": "自制参考答案（原卷无答案，逐题独立复算）。充电时a极嵌入x mol Li⁺（转移x mol e⁻），增重7x g而非7 g，D不正确；其余正确。",
+   "tags": [
+    "化学选必一第四章",
+    "化学反应与电能",
+    "锂离子电池",
+    "二次电池"
+   ],
+   "checkpointTags": [
+    "二次电池（铅酸蓄电池、锂离子电池的充放电反应）",
+    "新型化学电源的综合题"
+   ],
+   "source": "小红书第12批·化学选必一第四章化学反应与电能章末检测卷第8题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><rect x=\"52\" y=\"70\" width=\"64\" height=\"104\" rx=\"0\" fill=\"#fde68a\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"84\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">a极</text><text x=\"84\" y=\"130\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">LiₓC₆</text><rect x=\"116\" y=\"70\" width=\"108\" height=\"104\" rx=\"0\" fill=\"url(#hatch)\" stroke=\"#92400e\" stroke-width=\"1.5\"/><text x=\"170\" y=\"112\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">LiLaZrTaO</text><text x=\"170\" y=\"130\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">固态电解质</text><rect x=\"224\" y=\"70\" width=\"64\" height=\"104\" rx=\"0\" fill=\"#bfdbfe\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"256\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">b极</text><text x=\"256\" y=\"120\" font-size=\"8.8\" text-anchor=\"middle\" fill=\"#111\">LiLaZrTaO</text><text x=\"256\" y=\"136\" font-size=\"8.8\" text-anchor=\"middle\" fill=\"#111\">Li₁₋ₓ</text><text x=\"256\" y=\"150\" font-size=\"8.8\" text-anchor=\"middle\" fill=\"#111\">LaZrTaO</text><polyline points=\"84,70 84,38 146,38\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"148.0\" y=\"29.0\" width=\"44\" height=\"18\" rx=\"3\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"170\" y=\"42\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">负载</text><polyline points=\"194,38 256,38 256,70\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"84\" y1=\"24\" x2=\"256\" y2=\"24\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"170\" y=\"16\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">e⁻（放电）</text><line x1=\"128\" y1=\"156\" x2=\"212\" y2=\"156\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"146\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">Li⁺</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><rect x=\"52\" y=\"70\" width=\"64\" height=\"104\" rx=\"0\" fill=\"#fde68a\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"84\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">a极</text><text x=\"84\" y=\"130\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">LiₓC₆</text><rect x=\"116\" y=\"70\" width=\"108\" height=\"104\" rx=\"0\" fill=\"url(#hatch)\" stroke=\"#92400e\" stroke-width=\"1.5\"/><text x=\"170\" y=\"112\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">LiLaZrTaO</text><text x=\"170\" y=\"130\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">固态电解质</text><rect x=\"224\" y=\"70\" width=\"64\" height=\"104\" rx=\"0\" fill=\"#bfdbfe\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"256\" y=\"104\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">b极</text><text x=\"256\" y=\"120\" font-size=\"8.8\" text-anchor=\"middle\" fill=\"#111\">LiLaZrTaO</text><text x=\"256\" y=\"136\" font-size=\"8.8\" text-anchor=\"middle\" fill=\"#111\">Li₁₋ₓ</text><text x=\"256\" y=\"150\" font-size=\"8.8\" text-anchor=\"middle\" fill=\"#111\">LaZrTaO</text><polyline points=\"84,70 84,38 146,38\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"148.0\" y=\"29.0\" width=\"44\" height=\"18\" rx=\"3\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"170\" y=\"42\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">负载</text><polyline points=\"194,38 256,38 256,70\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"84\" y1=\"24\" x2=\"256\" y2=\"24\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"170\" y=\"16\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">e⁻（放电）</text><line x1=\"128\" y1=\"156\" x2=\"212\" y2=\"156\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"146\" y=\"150\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">Li⁺</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-CHEM-XB1CH4TEST-09",
+   "paperId": "mock-xhs12-chem-xuanbi1-ch4test",
+   "no": 9,
+   "subject": "化学",
+   "province": "全国（化学选必一第四章章末检测卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 3,
+   "stem": "海水是一个巨大的资源宝库，科研人员利用电解原理富集海水中的锂离子，其原理如图所示（a、b均为惰性电极，左室为海水、电极a，右室为盐酸、电极b，两室以锂离子交换膜隔开，两电极连接电源）。下列有关说法正确的是（ ）。",
+   "options": [
+    "A. b电极有氯气生成",
+    "B. 电解时a电极上发生还原反应",
+    "C. 一段时间后，b电极附近溶液的pH降低",
+    "D. 当有1 mol Li⁺通过交换膜，b电极产生气体的体积为11.2 L（标准状况）"
+   ],
+   "answer": "D",
+   "analysis": "自制参考答案（原卷无答案，逐题独立复算）。Li⁺向阴极室迁移富集，b为阴极生成H₂、消耗H⁺使pH升高，a为阳极发生氧化反应；1 mol Li⁺迁移对应转移1 mol e⁻，生成0.5 mol H₂即11.2 L。",
+   "tags": [
+    "化学选必一第四章",
+    "化学反应与电能",
+    "电解原理应用",
+    "离子交换膜"
+   ],
+   "checkpointTags": [
+    "电解池的构成与工作原理（阴阳极、离子放电）",
+    "电解计算（电子守恒、pH 变化、电解后恢复）"
+   ],
+   "source": "小红书第12批·化学选必一第四章化学反应与电能章末检测卷第9题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><rect x=\"42\" y=\"80\" width=\"256\" height=\"100\" rx=\"0\" fill=\"#dbeafe\" stroke=\"#111\" stroke-width=\"1.7\"/><rect x=\"164.0\" y=\"80\" width=\"12\" height=\"100\" rx=\"0\" fill=\"url(#hatch)\" stroke=\"#92400e\" stroke-width=\"1.4\"/><text x=\"170\" y=\"198\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">锂离子交换膜</text><rect x=\"87.0\" y=\"50\" width=\"10\" height=\"104\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"92\" y=\"43\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">a（惰性电极）</text><rect x=\"243.0\" y=\"50\" width=\"10\" height=\"104\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"248\" y=\"43\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">b（惰性电极）</text><polyline points=\"92,50 92,28 150,28\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"156\" y1=\"22\" x2=\"184\" y2=\"22\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"162\" y=\"31\" width=\"16\" height=\"4\" rx=\"0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.5\"/><line x1=\"170\" y1=\"12\" x2=\"170\" y2=\"22\" stroke=\"#111\" stroke-width=\"1.5\"/><line x1=\"170\" y1=\"35\" x2=\"170\" y2=\"44\" stroke=\"#111\" stroke-width=\"1.5\"/><polyline points=\"190,28 248,28 248,50\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"106\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">海水</text><text x=\"234\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">盐酸</text><line x1=\"128\" y1=\"152\" x2=\"212\" y2=\"152\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"146\" y=\"144\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">Li⁺</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><rect x=\"42\" y=\"80\" width=\"256\" height=\"100\" rx=\"0\" fill=\"#dbeafe\" stroke=\"#111\" stroke-width=\"1.7\"/><rect x=\"164.0\" y=\"80\" width=\"12\" height=\"100\" rx=\"0\" fill=\"url(#hatch)\" stroke=\"#92400e\" stroke-width=\"1.4\"/><text x=\"170\" y=\"198\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">锂离子交换膜</text><rect x=\"87.0\" y=\"50\" width=\"10\" height=\"104\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"92\" y=\"43\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">a（惰性电极）</text><rect x=\"243.0\" y=\"50\" width=\"10\" height=\"104\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"248\" y=\"43\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">b（惰性电极）</text><polyline points=\"92,50 92,28 150,28\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"156\" y1=\"22\" x2=\"184\" y2=\"22\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"162\" y=\"31\" width=\"16\" height=\"4\" rx=\"0\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.5\"/><line x1=\"170\" y1=\"12\" x2=\"170\" y2=\"22\" stroke=\"#111\" stroke-width=\"1.5\"/><line x1=\"170\" y1=\"35\" x2=\"170\" y2=\"44\" stroke=\"#111\" stroke-width=\"1.5\"/><polyline points=\"190,28 248,28 248,50\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"106\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">海水</text><text x=\"234\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">盐酸</text><line x1=\"128\" y1=\"152\" x2=\"212\" y2=\"152\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"146\" y=\"144\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">Li⁺</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-CHEM-XB1CH4TEST-10",
+   "paperId": "mock-xhs12-chem-xuanbi1-ch4test",
+   "no": 10,
+   "subject": "化学",
+   "province": "全国（化学选必一第四章章末检测卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 3,
+   "stem": "氟离子电池是一种安全高效的新型可充电电池，工作示意图如图所示（甲电极材料BiF₃/Bi，乙电极材料Mg/MgF₂，F⁻在两极间迁移）。充电时，甲电极连接外加电源的正极。下列说法正确的是（ ）。",
+   "options": [
+    "A. 放电时，电子从甲电极流向乙电极",
+    "B. 放电时，乙电极的电极反应式为MgF₂+2e⁻=Mg+2F⁻",
+    "C. 充电时，装置将化学能转化为电能",
+    "D. 充电时，导线上每通过0.1 mol电子，乙电极质量减少1.9 g"
+   ],
+   "answer": "D",
+   "analysis": "自制参考答案（原卷无答案，逐题独立复算）。充电甲接正极则放电甲为正极、乙为负极，电子由乙流向甲；放电乙极Mg−2e⁻+2F⁻=MgF₂；充电为电能转化为化学能；充电乙极MgF₂+2e⁻=Mg+2F⁻，通过0.1 mol e⁻逸出0.1 mol F⁻，电极减重1.9 g。",
+   "tags": [
+    "化学选必一第四章",
+    "化学反应与电能",
+    "新型化学电源",
+    "二次电池"
+   ],
+   "checkpointTags": [
+    "新型化学电源的综合题",
+    "二次电池（铅酸蓄电池、锂离子电池的充放电反应）"
+   ],
+   "source": "小红书第12批·化学选必一第四章化学反应与电能章末检测卷第10题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><rect x=\"52\" y=\"76\" width=\"236\" height=\"104\" rx=\"0\" fill=\"#f1f5f9\" stroke=\"#111\" stroke-width=\"1.7\"/><rect x=\"62\" y=\"88\" width=\"72\" height=\"80\" rx=\"0\" fill=\"#e9d5ff\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"98\" y=\"116\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">甲电极</text><text x=\"98\" y=\"136\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">BiF₃/Bi</text><rect x=\"206\" y=\"88\" width=\"72\" height=\"80\" rx=\"0\" fill=\"#fde68a\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"242\" y=\"116\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">乙电极</text><text x=\"242\" y=\"136\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">Mg/MgF₂</text><text x=\"170\" y=\"116\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">电解质</text><line x1=\"142\" y1=\"140\" x2=\"198\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"198\" y1=\"152\" x2=\"142\" y2=\"152\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"170\" y=\"134\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">F⁻</text><polyline points=\"98,88 98,44 146,44\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"148.0\" y=\"35.0\" width=\"44\" height=\"18\" rx=\"3\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"170\" y=\"48\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">外电路</text><polyline points=\"194,44 242,44 242,88\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"170\" y=\"204\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#444\">充电时甲电极接外加电源正极</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><rect x=\"52\" y=\"76\" width=\"236\" height=\"104\" rx=\"0\" fill=\"#f1f5f9\" stroke=\"#111\" stroke-width=\"1.7\"/><rect x=\"62\" y=\"88\" width=\"72\" height=\"80\" rx=\"0\" fill=\"#e9d5ff\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"98\" y=\"116\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">甲电极</text><text x=\"98\" y=\"136\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">BiF₃/Bi</text><rect x=\"206\" y=\"88\" width=\"72\" height=\"80\" rx=\"0\" fill=\"#fde68a\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"242\" y=\"116\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">乙电极</text><text x=\"242\" y=\"136\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">Mg/MgF₂</text><text x=\"170\" y=\"116\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">电解质</text><line x1=\"142\" y1=\"140\" x2=\"198\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"198\" y1=\"152\" x2=\"142\" y2=\"152\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"170\" y=\"134\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">F⁻</text><polyline points=\"98,88 98,44 146,44\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"148.0\" y=\"35.0\" width=\"44\" height=\"18\" rx=\"3\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"170\" y=\"48\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">外电路</text><polyline points=\"194,44 242,44 242,88\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"170\" y=\"204\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#444\">充电时甲电极接外加电源正极</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-CHEM-XB1CH4TEST-11",
+   "paperId": "mock-xhs12-chem-xuanbi1-ch4test",
+   "no": 11,
+   "subject": "化学",
+   "province": "全国（化学选必一第四章章末检测卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 3,
+   "stem": "下列叙述中正确的是（ ）。①电解池是将化学能转变为电能的装置 ②原电池是将电能转变成化学能的装置 ③不能自发进行的氧化还原反应，通过电解的原理有可能实现 ④电镀过程相当于金属的“迁移”，可视为物理变化",
+   "options": [
+    "A. ③",
+    "B. ③④",
+    "C. ②③④",
+    "D. ①②③④"
+   ],
+   "answer": "A",
+   "analysis": "自制参考答案（原卷无答案，逐题独立复算）。①②能量转化方向说反；电镀为化学变化；只有③正确。",
+   "tags": [
+    "化学选必一第四章",
+    "化学反应与电能",
+    "原电池与电解池",
+    "高中化学"
+   ],
+   "checkpointTags": [
+    "原电池的工作原理深化（电子流向、离子移向、盐桥作用）",
+    "电解池的构成与工作原理（阴阳极、离子放电）"
+   ],
+   "source": "小红书第12批·化学选必一第四章化学反应与电能章末检测卷第11题"
+  },
+  {
+   "id": "MOCK-XHS12-CHEM-XB1CH4TEST-12",
+   "paperId": "mock-xhs12-chem-xuanbi1-ch4test",
+   "no": 12,
+   "subject": "化学",
+   "province": "全国（化学选必一第四章章末检测卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 3,
+   "stem": "氢氧燃料电池可以使用在航天飞机上，其反应原理如图所示（电极a通入H₂，电极b通入O₂（空气），电解质中H⁺由a向b迁移，两极连接灯泡，生成H₂O）。下列有关氢氧燃料电池的说法不正确的是（ ）。",
+   "options": [
+    "A. 该电池工作时化学能转化为电能",
+    "B. 该电池中电极b是正极",
+    "C. 外电路中电子由电极b通过导线流向电极a",
+    "D. 该电池的总反应为：2H₂+O₂=2H₂O"
+   ],
+   "answer": "C",
+   "analysis": "自制参考答案（原卷无答案，逐题独立复算）。a为负极、b为正极，外电路电子由a流向b，C不正确。",
+   "tags": [
+    "化学选必一第四章",
+    "化学反应与电能",
+    "氢氧燃料电池",
+    "高中化学"
+   ],
+   "checkpointTags": [
+    "燃料电池（氢氧、甲烷、甲醇在酸碱介质中的电极反应）",
+    "原电池的工作原理深化（电子流向、离子移向、盐桥作用）"
+   ],
+   "source": "小红书第12批·化学选必一第四章化学反应与电能章末检测卷第12题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><rect x=\"52\" y=\"76\" width=\"236\" height=\"106\" rx=\"0\" fill=\"#dbeafe\" stroke=\"#111\" stroke-width=\"1.7\"/><rect x=\"98.0\" y=\"46\" width=\"12\" height=\"108\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"95.0\" y=\"50\" font-size=\"10.5\" text-anchor=\"end\" fill=\"#111\">电极a</text><rect x=\"230.0\" y=\"46\" width=\"12\" height=\"108\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"227.0\" y=\"50\" font-size=\"10.5\" text-anchor=\"end\" fill=\"#111\">电极b</text><polyline points=\"104,46 104,26 158,26\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"170\" cy=\"26\" r=\"12\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.5\"/><path d=\"M164,20 L176,32 M176,20 L164,32\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"182,26 236,26 236,46\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"78\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">H₂</text><text x=\"262\" y=\"108\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">O₂(空气)</text><line x1=\"132\" y1=\"140\" x2=\"208\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"170\" y=\"132\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">H⁺</text><text x=\"170\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">电解质</text><text x=\"170\" y=\"202\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">生成H₂O</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><rect x=\"52\" y=\"76\" width=\"236\" height=\"106\" rx=\"0\" fill=\"#dbeafe\" stroke=\"#111\" stroke-width=\"1.7\"/><rect x=\"98.0\" y=\"46\" width=\"12\" height=\"108\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"95.0\" y=\"50\" font-size=\"10.5\" text-anchor=\"end\" fill=\"#111\">电极a</text><rect x=\"230.0\" y=\"46\" width=\"12\" height=\"108\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"227.0\" y=\"50\" font-size=\"10.5\" text-anchor=\"end\" fill=\"#111\">电极b</text><polyline points=\"104,46 104,26 158,26\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"170\" cy=\"26\" r=\"12\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.5\"/><path d=\"M164,20 L176,32 M176,20 L164,32\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"182,26 236,26 236,46\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"78\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">H₂</text><text x=\"262\" y=\"108\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">O₂(空气)</text><line x1=\"132\" y1=\"140\" x2=\"208\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"170\" y=\"132\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">H⁺</text><text x=\"170\" y=\"168\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">电解质</text><text x=\"170\" y=\"202\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">生成H₂O</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-CHEM-XB1CH4TEST-13",
+   "paperId": "mock-xhs12-chem-xuanbi1-ch4test",
+   "no": 13,
+   "subject": "化学",
+   "province": "全国（化学选必一第四章章末检测卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 3,
+   "stem": "火星大气中含有大量CO₂，一种有CO₂参加反应的新型全固态电池有望为火星探测器供电。电池以金属钠为负极，碳纳米管为正极。放电时，下列说法正确的是（ ）（图示Na⁺在电池内部由负极向正极迁移，CO₂在碳纳米管正极处反应）。",
+   "options": [
+    "A. 负极上发生还原反应",
+    "B. CO₂在正极上得电子",
+    "C. 工作时电子由碳纳米管经外电路流向金属钠",
+    "D. 将电能转化为化学能"
+   ],
+   "answer": "B",
+   "analysis": "自制参考答案（原卷无答案，逐题独立复算）。负极Na失电子发生氧化反应，电子经外电路由负极流向正极，CO₂在正极得电子被还原，化学能转化为电能。",
+   "tags": [
+    "化学选必一第四章",
+    "化学反应与电能",
+    "新型化学电源",
+    "高中化学"
+   ],
+   "checkpointTags": [
+    "新型化学电源的综合题",
+    "原电池的工作原理深化（电子流向、离子移向、盐桥作用）"
+   ],
+   "source": "小红书第12批·化学选必一第四章化学反应与电能章末检测卷第13题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><rect x=\"52\" y=\"76\" width=\"236\" height=\"104\" rx=\"0\" fill=\"#f1f5f9\" stroke=\"#111\" stroke-width=\"1.7\"/><rect x=\"62\" y=\"88\" width=\"64\" height=\"80\" rx=\"0\" fill=\"#e5e7eb\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"94\" y=\"118\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">金属钠</text><text x=\"94\" y=\"138\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">负极</text><rect x=\"214\" y=\"88\" width=\"64\" height=\"80\" rx=\"0\" fill=\"#374151\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"246\" y=\"118\" font-size=\"10\" text-anchor=\"middle\" fill=\"white\">碳纳米管</text><text x=\"246\" y=\"138\" font-size=\"10\" text-anchor=\"middle\" fill=\"white\" font-weight=\"bold\">正极</text><text x=\"170\" y=\"112\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">全固态电解质</text><line x1=\"136\" y1=\"148\" x2=\"204\" y2=\"148\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"170\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">Na⁺</text><polyline points=\"94,88 94,44 146,44\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"148.0\" y=\"35.0\" width=\"44\" height=\"18\" rx=\"3\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"170\" y=\"48\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">负载</text><polyline points=\"194,44 246,44 246,88\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"94\" y1=\"30\" x2=\"246\" y2=\"30\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"170\" y=\"22\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">e⁻</text><text x=\"240\" y=\"58\" font-size=\"10.5\" text-anchor=\"end\" fill=\"#111\">CO₂</text><line x1=\"248\" y1=\"64\" x2=\"282\" y2=\"64\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><rect x=\"52\" y=\"76\" width=\"236\" height=\"104\" rx=\"0\" fill=\"#f1f5f9\" stroke=\"#111\" stroke-width=\"1.7\"/><rect x=\"62\" y=\"88\" width=\"64\" height=\"80\" rx=\"0\" fill=\"#e5e7eb\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"94\" y=\"118\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">金属钠</text><text x=\"94\" y=\"138\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">负极</text><rect x=\"214\" y=\"88\" width=\"64\" height=\"80\" rx=\"0\" fill=\"#374151\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"246\" y=\"118\" font-size=\"10\" text-anchor=\"middle\" fill=\"white\">碳纳米管</text><text x=\"246\" y=\"138\" font-size=\"10\" text-anchor=\"middle\" fill=\"white\" font-weight=\"bold\">正极</text><text x=\"170\" y=\"112\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">全固态电解质</text><line x1=\"136\" y1=\"148\" x2=\"204\" y2=\"148\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"170\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">Na⁺</text><polyline points=\"94,88 94,44 146,44\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"148.0\" y=\"35.0\" width=\"44\" height=\"18\" rx=\"3\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"170\" y=\"48\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">负载</text><polyline points=\"194,44 246,44 246,88\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"94\" y1=\"30\" x2=\"246\" y2=\"30\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"170\" y=\"22\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">e⁻</text><text x=\"240\" y=\"58\" font-size=\"10.5\" text-anchor=\"end\" fill=\"#111\">CO₂</text><line x1=\"248\" y1=\"64\" x2=\"282\" y2=\"64\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-CHEM-XB1CH4TEST-14",
+   "paperId": "mock-xhs12-chem-xuanbi1-ch4test",
+   "no": 14,
+   "subject": "化学",
+   "province": "全国（化学选必一第四章章末检测卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 3,
+   "stem": "科学工作者研发了一种SUNCAT的系统，借助锂循环可持续合成氨，其原理如下图所示（过程Ⅰ：Li与N₂生成Li₃N；过程Ⅱ：Li₃N与H₂O生成W和NH₃；过程Ⅲ：W电解生成Li并放出O₂+H₂O，中心物质为W）。下列说法错误是（ ）。",
+   "options": [
+    "A. 过程Ⅰ得到的Li₃N中N元素−3价",
+    "B. 过程Ⅱ生成W的反应为Li₃N+3H₂O=3LiOH+NH₃↑",
+    "C. 过程Ⅲ涉及的反应为4OH⁻−4e⁻=O₂↑+2H₂O",
+    "D. 过程Ⅲ中能量的转化形式为化学能转化为电能"
+   ],
+   "answer": "D",
+   "analysis": "自制参考答案（原卷无答案，逐题独立复算）。W为LiOH，过程Ⅲ为电解LiOH溶液再生Li，能量转化形式为电能转化为化学能，D错误；其余正确。",
+   "tags": [
+    "化学选必一第四章",
+    "化学反应与电能",
+    "电解应用",
+    "合成氨循环"
+   ],
+   "checkpointTags": [
+    "电解的应用（氯碱工业、电镀、粗铜精炼、冶炼活泼金属）",
+    "电解方程式的书写（电解水、NaCl 溶液、CuSO₄ 溶液等典型）"
+   ],
+   "source": "小红书第12批·化学选必一第四章化学反应与电能章末检测卷第14题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><rect x=\"36\" y=\"36\" width=\"64\" height=\"36\" rx=\"4\" fill=\"#fef3c7\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"68.0\" y=\"58.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">Li</text><circle cx=\"170\" cy=\"116\" r=\"34\" fill=\"#e0e7ff\" stroke=\"#3730a3\" stroke-width=\"1.8\"/><text x=\"170\" y=\"112\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">W</text><text x=\"170\" y=\"130\" font-size=\"8.5\" text-anchor=\"middle\" fill=\"#111\">(中心物质)</text><rect x=\"240\" y=\"36\" width=\"64\" height=\"36\" rx=\"4\" fill=\"#dcfce7\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"272.0\" y=\"58.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\">Li₃N</text><path d=\"M100,48 Q170,10 238,48\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#ar)\"/><text x=\"170\" y=\"24\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">过程Ⅰ  +N₂</text><path d=\"M258,72 Q232,104 206,108\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#ar)\"/><text x=\"258\" y=\"100\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">过程Ⅱ</text><text x=\"258\" y=\"116\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#111\">+H₂O</text><line x1=\"272\" y1=\"132\" x2=\"300\" y2=\"156\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"302\" y=\"172\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#111\">NH₃↑</text><path d=\"M140,132 Q92,118 76,76\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#ar)\"/><text x=\"66\" y=\"118\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">过程Ⅲ</text><text x=\"66\" y=\"134\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#111\">电解</text><line x1=\"128\" y1=\"148\" x2=\"104\" y2=\"176\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"100\" y=\"194\" font-size=\"10\" text-anchor=\"end\" fill=\"#111\">O₂↑+H₂O</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><rect x=\"36\" y=\"36\" width=\"64\" height=\"36\" rx=\"4\" fill=\"#fef3c7\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"68.0\" y=\"58.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">Li</text><circle cx=\"170\" cy=\"116\" r=\"34\" fill=\"#e0e7ff\" stroke=\"#3730a3\" stroke-width=\"1.8\"/><text x=\"170\" y=\"112\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">W</text><text x=\"170\" y=\"130\" font-size=\"8.5\" text-anchor=\"middle\" fill=\"#111\">(中心物质)</text><rect x=\"240\" y=\"36\" width=\"64\" height=\"36\" rx=\"4\" fill=\"#dcfce7\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"272.0\" y=\"58.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\">Li₃N</text><path d=\"M100,48 Q170,10 238,48\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#ar)\"/><text x=\"170\" y=\"24\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">过程Ⅰ  +N₂</text><path d=\"M258,72 Q232,104 206,108\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#ar)\"/><text x=\"258\" y=\"100\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">过程Ⅱ</text><text x=\"258\" y=\"116\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#111\">+H₂O</text><line x1=\"272\" y1=\"132\" x2=\"300\" y2=\"156\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"302\" y=\"172\" font-size=\"10.5\" text-anchor=\"start\" fill=\"#111\">NH₃↑</text><path d=\"M140,132 Q92,118 76,76\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" marker-end=\"url(#ar)\"/><text x=\"66\" y=\"118\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">过程Ⅲ</text><text x=\"66\" y=\"134\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#111\">电解</text><line x1=\"128\" y1=\"148\" x2=\"104\" y2=\"176\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"100\" y=\"194\" font-size=\"10\" text-anchor=\"end\" fill=\"#111\">O₂↑+H₂O</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-CHEM-XB1CH4TEST-15",
+   "paperId": "mock-xhs12-chem-xuanbi1-ch4test",
+   "no": 15,
+   "subject": "化学",
+   "province": "全国（化学选必一第四章章末检测卷）",
+   "year": 2025,
+   "type": "单选",
+   "score": 3,
+   "stem": "我国科研人员将单独脱除SO₂的反应与H₂O₂的制备反应相结合，实现协同转化。①单独制备H₂O₂：2H₂O+O₂=2H₂O₂，不能自发进行；②单独脱除SO₂：4OH⁻+2SO₂+O₂=2SO₄²⁻+2H₂O，能自发进行。协同转化装置如图（左室NaOH溶液中通入SO₂、光催化电极，SO₃²⁻转化为SO₄²⁻并放出电子；中间双极膜中H₂O解离为OH⁻和H⁺并向两极迁移；右室稀硫酸中通入O₂生成H₂O₂；两电极经电流表连接）。下列分析不正确的是（ ）。",
+   "options": [
+    "A. 反应②释放的能量可以用于反应①",
+    "B. 产生H₂O₂的电极反应：O₂+2e⁻+2H⁺=H₂O₂",
+    "C. 反应过程中不需补加稀H₂SO₄",
+    "D. 协同转化总反应：SO₂+O₂+2H₂O=H₂O₂+H₂SO₄"
+   ],
+   "answer": "D",
+   "analysis": "自制参考答案（原卷无答案，逐题独立复算）。由两极反应与双极膜水解离叠加，净反应为SO₂+O₂+2OH⁻=SO₄²⁻+H₂O₂，消耗NaOH、生成硫酸盐而非H₂SO₄，D不正确；双极膜提供H⁺故不需补加稀硫酸。",
+   "tags": [
+    "化学选必一第四章",
+    "化学反应与电能",
+    "新型化学电源",
+    "电极反应式"
+   ],
+   "checkpointTags": [
+    "新型化学电源的综合题",
+    "电极反应式的书写方法（总反应拆分、介质参与）"
+   ],
+   "source": "小红书第12批·化学选必一第四章化学反应与电能章末检测卷第15题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><rect x=\"36\" y=\"80\" width=\"268\" height=\"100\" rx=\"0\" fill=\"#dbeafe\" stroke=\"#111\" stroke-width=\"1.7\"/><rect x=\"164.0\" y=\"80\" width=\"12\" height=\"100\" rx=\"0\" fill=\"url(#hatch)\" stroke=\"#92400e\" stroke-width=\"1.4\"/><text x=\"170\" y=\"198\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">双极膜</text><rect x=\"78.0\" y=\"50\" width=\"12\" height=\"104\" rx=\"0\" fill=\"#f59e0b\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"92\" y=\"72\" font-size=\"9.5\" text-anchor=\"start\" fill=\"#111\">光催化电极</text><rect x=\"250.0\" y=\"50\" width=\"12\" height=\"104\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"264\" y=\"72\" font-size=\"10\" text-anchor=\"start\" fill=\"#111\">电极</text><polyline points=\"84,50 84,28 146,28\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"170\" cy=\"28\" r=\"13\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"170\" y=\"32.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">A</text><path d=\"M163,34 L175,22\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"194,28 256,28 256,50\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"44\" r=\"9\" fill=\"#fde047\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><line x1=\"56.0\" y1=\"44.0\" x2=\"61.0\" y2=\"44.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"52.5\" y1=\"52.5\" x2=\"56.0\" y2=\"56.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"44.0\" y1=\"56.0\" x2=\"44.0\" y2=\"61.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"35.5\" y1=\"52.5\" x2=\"32.0\" y2=\"56.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"32.0\" y1=\"44.0\" x2=\"27.0\" y2=\"44.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"35.5\" y1=\"35.5\" x2=\"32.0\" y2=\"32.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"44.0\" y1=\"32.0\" x2=\"44.0\" y2=\"27.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"52.5\" y1=\"35.5\" x2=\"56.0\" y2=\"32.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"44\" y1=\"58\" x2=\"64\" y2=\"84\" stroke=\"#ca8a04\" stroke-width=\"1.4\" marker-end=\"url(#ar)\"/><line x1=\"58\" y1=\"58\" x2=\"78\" y2=\"84\" stroke=\"#ca8a04\" stroke-width=\"1.4\" marker-end=\"url(#ar)\"/><text x=\"22\" y=\"100\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#111\">SO₂</text><line x1=\"42\" y1=\"112\" x2=\"74\" y2=\"112\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"114\" y=\"140\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">NaOH溶液</text><text x=\"116\" y=\"162\" font-size=\"8.5\" text-anchor=\"middle\" fill=\"#111\">SO₃²⁻→SO₄²⁻</text><text x=\"236\" y=\"108\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">O₂</text><text x=\"236\" y=\"140\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">稀硫酸</text><text x=\"228\" y=\"162\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#111\">生成H₂O₂</text><line x1=\"158\" y1=\"118\" x2=\"128\" y2=\"118\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"143\" y=\"110\" font-size=\"9\" text-anchor=\"middle\" fill=\"#111\">OH⁻</text><line x1=\"182\" y1=\"146\" x2=\"212\" y2=\"146\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"197\" y=\"138\" font-size=\"9\" text-anchor=\"middle\" fill=\"#111\">H⁺</text><text x=\"170\" y=\"72\" font-size=\"8.8\" text-anchor=\"middle\" fill=\"#111\">H₂O解离</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><rect x=\"36\" y=\"80\" width=\"268\" height=\"100\" rx=\"0\" fill=\"#dbeafe\" stroke=\"#111\" stroke-width=\"1.7\"/><rect x=\"164.0\" y=\"80\" width=\"12\" height=\"100\" rx=\"0\" fill=\"url(#hatch)\" stroke=\"#92400e\" stroke-width=\"1.4\"/><text x=\"170\" y=\"198\" font-size=\"10\" text-anchor=\"middle\" fill=\"#111\">双极膜</text><rect x=\"78.0\" y=\"50\" width=\"12\" height=\"104\" rx=\"0\" fill=\"#f59e0b\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"92\" y=\"72\" font-size=\"9.5\" text-anchor=\"start\" fill=\"#111\">光催化电极</text><rect x=\"250.0\" y=\"50\" width=\"12\" height=\"104\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"264\" y=\"72\" font-size=\"10\" text-anchor=\"start\" fill=\"#111\">电极</text><polyline points=\"84,50 84,28 146,28\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"170\" cy=\"28\" r=\"13\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"170\" y=\"32.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">A</text><path d=\"M163,34 L175,22\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"194,28 256,28 256,50\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"44\" r=\"9\" fill=\"#fde047\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/><line x1=\"56.0\" y1=\"44.0\" x2=\"61.0\" y2=\"44.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"52.5\" y1=\"52.5\" x2=\"56.0\" y2=\"56.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"44.0\" y1=\"56.0\" x2=\"44.0\" y2=\"61.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"35.5\" y1=\"52.5\" x2=\"32.0\" y2=\"56.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"32.0\" y1=\"44.0\" x2=\"27.0\" y2=\"44.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"35.5\" y1=\"35.5\" x2=\"32.0\" y2=\"32.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"44.0\" y1=\"32.0\" x2=\"44.0\" y2=\"27.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"52.5\" y1=\"35.5\" x2=\"56.0\" y2=\"32.0\" stroke=\"#ca8a04\" stroke-width=\"1.6\"/><line x1=\"44\" y1=\"58\" x2=\"64\" y2=\"84\" stroke=\"#ca8a04\" stroke-width=\"1.4\" marker-end=\"url(#ar)\"/><line x1=\"58\" y1=\"58\" x2=\"78\" y2=\"84\" stroke=\"#ca8a04\" stroke-width=\"1.4\" marker-end=\"url(#ar)\"/><text x=\"22\" y=\"100\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#111\">SO₂</text><line x1=\"42\" y1=\"112\" x2=\"74\" y2=\"112\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"114\" y=\"140\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">NaOH溶液</text><text x=\"116\" y=\"162\" font-size=\"8.5\" text-anchor=\"middle\" fill=\"#111\">SO₃²⁻→SO₄²⁻</text><text x=\"236\" y=\"108\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">O₂</text><text x=\"236\" y=\"140\" font-size=\"9.8\" text-anchor=\"middle\" fill=\"#111\">稀硫酸</text><text x=\"228\" y=\"162\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#111\">生成H₂O₂</text><line x1=\"158\" y1=\"118\" x2=\"128\" y2=\"118\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"143\" y=\"110\" font-size=\"9\" text-anchor=\"middle\" fill=\"#111\">OH⁻</text><line x1=\"182\" y1=\"146\" x2=\"212\" y2=\"146\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"197\" y=\"138\" font-size=\"9\" text-anchor=\"middle\" fill=\"#111\">H⁺</text><text x=\"170\" y=\"72\" font-size=\"8.8\" text-anchor=\"middle\" fill=\"#111\">H₂O解离</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-CHEM-XB1CH4TEST-16",
+   "paperId": "mock-xhs12-chem-xuanbi1-ch4test",
+   "no": 16,
+   "subject": "化学",
+   "province": "全国（化学选必一第四章章末检测卷）",
+   "year": 2025,
+   "type": "解答",
+   "score": 15,
+   "stem": "雾霾天气多次肆虐我国中东部地区。其中，汽车尾气和燃煤尾气是造成空气污染的原因之一。（1）汽车尾气净化的主要原理为2NO(g)+2CO(g)⇌（催化剂）2CO₂(g)+N₂(g)。在密闭容器中发生该反应时，c(CO₂)随温度（T）、催化剂的表面积（S）和时间（t）的变化曲线如图所示（T₁、S₁曲线先达到平台c(CO₂)=0.2 mol·L⁻¹，t=2 s时已达平衡；T₂、S₁曲线速率较慢但平衡c(CO₂)更高）。据此判断：①该反应的ΔH____0（填“>”或“<”），ΔS____0（填“>”或“<”）。②在T₁温度下，0~2 s内的平均反应速率v(N₂)=____。③当固体催化剂的质量一定时，增大其表面积可提高化学反应速率。若增大催化剂的表面积，则CO转化率____（填“增大”“减少”或“不变”）。④若该反应在绝热、恒容的密闭体系中进行，下列示意图正确且能说明反应在进行到t₁时刻达到平衡状态的是____（填字母；a：v正随t先增大后减小、t₁时最大；b：K（平衡常数）随t减小、t₁后不变；c：n(CO₂)与n(NO)曲线在t₁相交后继续变化；d：ω(NO)随t减小且在t₁前已不变）。（2）直接排放煤燃烧产生的烟气会引起严重的环境问题。①煤燃烧产生的烟气含氮的氧化物，用CH₄催化还原NO₂可以消除氮氧化物的污染。例如：CH₄(g)+2NO₂(g)=N₂(g)+CO₂(g)+2H₂O(g) ΔH=−867.0 kJ·mol⁻¹；2NO₂(g)⇌N₂O₄(g) ΔH=−56.9 kJ·mol⁻¹。写出CH₄催化还原N₂O₄(g)生成N₂和H₂O(g)的热化学方程式：____。②将燃煤产生的二氧化碳回收利用，可达到低碳排放的目的。下图是通过人工光合作用，以CO₂和H₂O为原料制备HCOOH和O₂的原理示意图（电极a侧通入H₂O、放出O₂，电极b侧通入CO₂、生成HCOOH，中间为质子交换膜，H⁺由a向b迁移）。电极a、b表面发生的电极反应式分别为a：____；b：____。",
+   "options": null,
+   "answer": "（1）①<；< ②0.05 mol·L⁻¹·s⁻¹ ③不变 ④b（2）①CH₄(g)+N₂O₄(g)=N₂(g)+CO₂(g)+2H₂O(g) ΔH=−810.1 kJ·mol⁻¹ ②a：2H₂O−4e⁻=O₂↑+4H⁺；b：CO₂+2H⁺+2e⁻=HCOOH",
+   "analysis": "自制参考答案（原卷无答案，逐题独立复算）。T₁速率快故T₁>T₂，升温平衡c(CO₂)减小为放热反应ΔH<0，气体分子数减少ΔS<0；v(CO₂)=0.2/2=0.1，v(N₂)=0.05 mol·L⁻¹·s⁻¹；催化剂不改变平衡转化率；绝热放热体系温度升高K减小，t₁后K不变说明达平衡，选b。盖斯定律：第一式减第二式得ΔH=−867.0+56.9=−810.1 kJ·mol⁻¹。",
+   "tags": [
+    "化学选必一第二章",
+    "化学选必一第四章",
+    "化学反应速率与平衡",
+    "盖斯定律"
+   ],
+   "checkpointTags": [
+    "反应速率的表示与计算（不同物质速率之比等于化学计量数之比）",
+    "焓判据与熵判据（熵增、熵减）",
+    "盖斯定律的应用（方程式叠加消元法）"
+   ],
+   "source": "小红书第12批·化学选必一第四章化学反应与电能章末检测卷第16题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><line x1=\"44\" y1=\"196\" x2=\"164\" y2=\"196\" stroke=\"#111\" stroke-width=\"1.7\" marker-end=\"url(#ar)\"/><line x1=\"44\" y1=\"196\" x2=\"44\" y2=\"30\" stroke=\"#111\" stroke-width=\"1.7\" marker-end=\"url(#ar)\"/><text x=\"164\" y=\"216\" font-size=\"11\" text-anchor=\"end\" fill=\"#111\">t/s</text><text x=\"24\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">c(CO₂)</text><text x=\"24\" y=\"46\" font-size=\"8\" text-anchor=\"middle\" fill=\"#111\">/(mol·L⁻¹)</text><line x1=\"39\" y1=\"118\" x2=\"44\" y2=\"118\" stroke=\"#111\" stroke-width=\"1.3\"/><text x=\"36\" y=\"122\" font-size=\"9\" text-anchor=\"end\" fill=\"#111\">0.2</text><line x1=\"84\" y1=\"196\" x2=\"84\" y2=\"201\" stroke=\"#111\" stroke-width=\"1.3\"/><text x=\"84\" y=\"214\" font-size=\"9\" text-anchor=\"middle\" fill=\"#111\">2</text><path d=\"M48,192 C62,150 72,124 84,118 L160,118\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M48,192 C78,140 112,92 160,84\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"140\" y=\"110\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#111\">T₁、S₁</text><text x=\"140\" y=\"68\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#111\">T₂、S₁</text><rect x=\"196\" y=\"44\" width=\"118\" height=\"62\" rx=\"0\" fill=\"#dbeafe\" stroke=\"#111\" stroke-width=\"1.5\"/><rect x=\"250.5\" y=\"44\" width=\"9\" height=\"62\" rx=\"0\" fill=\"url(#hatch)\" stroke=\"#92400e\" stroke-width=\"1.4\"/><rect x=\"215.5\" y=\"28\" width=\"9\" height=\"64\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"212.5\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#111\">a</text><rect x=\"285.5\" y=\"28\" width=\"9\" height=\"64\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"282.5\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#111\">b</text><polyline points=\"220,28 220,16 290,16 290,28\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"240\" y=\"72\" font-size=\"9\" text-anchor=\"middle\" fill=\"#111\">H₂O</text><text x=\"240\" y=\"88\" font-size=\"9\" text-anchor=\"middle\" fill=\"#111\">O₂↑</text><text x=\"278\" y=\"72\" font-size=\"8.5\" text-anchor=\"middle\" fill=\"#111\">CO₂</text><text x=\"278\" y=\"88\" font-size=\"7.8\" text-anchor=\"middle\" fill=\"#111\">HCOOH</text><line x1=\"236\" y1=\"98\" x2=\"274\" y2=\"98\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"244\" y=\"94\" font-size=\"8.5\" text-anchor=\"middle\" fill=\"#111\">H⁺</text><text x=\"255\" y=\"120\" font-size=\"8.8\" text-anchor=\"middle\" fill=\"#111\">质子交换膜</text><text x=\"186\" y=\"144\" font-size=\"9.5\" text-anchor=\"start\" fill=\"#111\" font-weight=\"bold\">a</text><line x1=\"198\" y1=\"168\" x2=\"252\" y2=\"168\" stroke=\"#111\" stroke-width=\"1.2\" marker-end=\"url(#ar)\"/><line x1=\"198\" y1=\"168\" x2=\"198\" y2=\"138\" stroke=\"#111\" stroke-width=\"1.2\" marker-end=\"url(#ar)\"/><text x=\"252\" y=\"178\" font-size=\"8\" text-anchor=\"end\" fill=\"#111\">t</text><text x=\"201\" y=\"144\" font-size=\"7.8\" text-anchor=\"start\" fill=\"#111\">v正</text><line x1=\"226\" y1=\"168\" x2=\"226\" y2=\"146\" stroke=\"#888\" stroke-width=\"0.9\" stroke-dasharray=\"3,2\"/><text x=\"226\" y=\"178\" font-size=\"8\" text-anchor=\"middle\" fill=\"#111\">t₁</text><polyline points=\"198.0,160.28 206.68,144.68 215.36,150.92 225.28,157.16\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"264\" y=\"144\" font-size=\"9.5\" text-anchor=\"start\" fill=\"#111\" font-weight=\"bold\">b</text><line x1=\"276\" y1=\"168\" x2=\"330\" y2=\"168\" stroke=\"#111\" stroke-width=\"1.2\" marker-end=\"url(#ar)\"/><line x1=\"276\" y1=\"168\" x2=\"276\" y2=\"138\" stroke=\"#111\" stroke-width=\"1.2\" marker-end=\"url(#ar)\"/><text x=\"330\" y=\"178\" font-size=\"8\" text-anchor=\"end\" fill=\"#111\">t</text><text x=\"279\" y=\"144\" font-size=\"7.8\" text-anchor=\"start\" fill=\"#111\">K</text><line x1=\"304\" y1=\"168\" x2=\"304\" y2=\"146\" stroke=\"#888\" stroke-width=\"0.9\" stroke-dasharray=\"3,2\"/><text x=\"304\" y=\"178\" font-size=\"8\" text-anchor=\"middle\" fill=\"#111\">t₁</text><polyline points=\"276.0,144.68 284.68,152.48 293.36,158.72 303.28,158.72\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"186\" y=\"190\" font-size=\"9.5\" text-anchor=\"start\" fill=\"#111\" font-weight=\"bold\">c</text><line x1=\"198\" y1=\"214\" x2=\"252\" y2=\"214\" stroke=\"#111\" stroke-width=\"1.2\" marker-end=\"url(#ar)\"/><line x1=\"198\" y1=\"214\" x2=\"198\" y2=\"184\" stroke=\"#111\" stroke-width=\"1.2\" marker-end=\"url(#ar)\"/><text x=\"252\" y=\"224\" font-size=\"8\" text-anchor=\"end\" fill=\"#111\">t</text><text x=\"201\" y=\"190\" font-size=\"7.8\" text-anchor=\"start\" fill=\"#111\">n</text><line x1=\"226\" y1=\"214\" x2=\"226\" y2=\"192\" stroke=\"#888\" stroke-width=\"0.9\" stroke-dasharray=\"3,2\"/><text x=\"226\" y=\"224\" font-size=\"8\" text-anchor=\"middle\" fill=\"#111\">t₁</text><polyline points=\"198.0,204.72 211.64,196.92 225.28,190.68\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"198,190 212,200 225,210\" fill=\"none\" stroke=\"#666\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"246\" y=\"190\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#111\">CO₂</text><text x=\"246\" y=\"214\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#111\">NO</text><text x=\"264\" y=\"190\" font-size=\"9.5\" text-anchor=\"start\" fill=\"#111\" font-weight=\"bold\">d</text><line x1=\"276\" y1=\"214\" x2=\"330\" y2=\"214\" stroke=\"#111\" stroke-width=\"1.2\" marker-end=\"url(#ar)\"/><line x1=\"276\" y1=\"214\" x2=\"276\" y2=\"184\" stroke=\"#111\" stroke-width=\"1.2\" marker-end=\"url(#ar)\"/><text x=\"330\" y=\"224\" font-size=\"8\" text-anchor=\"end\" fill=\"#111\">t</text><text x=\"279\" y=\"190\" font-size=\"7.8\" text-anchor=\"start\" fill=\"#111\">ω(NO)</text><line x1=\"304\" y1=\"214\" x2=\"304\" y2=\"192\" stroke=\"#888\" stroke-width=\"0.9\" stroke-dasharray=\"3,2\"/><text x=\"304\" y=\"224\" font-size=\"8\" text-anchor=\"middle\" fill=\"#111\">t₁</text><polyline points=\"276.0,190.68 284.68,203.16 303.28,203.16\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><line x1=\"44\" y1=\"196\" x2=\"164\" y2=\"196\" stroke=\"#111\" stroke-width=\"1.7\" marker-end=\"url(#ar)\"/><line x1=\"44\" y1=\"196\" x2=\"44\" y2=\"30\" stroke=\"#111\" stroke-width=\"1.7\" marker-end=\"url(#ar)\"/><text x=\"164\" y=\"216\" font-size=\"11\" text-anchor=\"end\" fill=\"#111\">t/s</text><text x=\"24\" y=\"34\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">c(CO₂)</text><text x=\"24\" y=\"46\" font-size=\"8\" text-anchor=\"middle\" fill=\"#111\">/(mol·L⁻¹)</text><line x1=\"39\" y1=\"118\" x2=\"44\" y2=\"118\" stroke=\"#111\" stroke-width=\"1.3\"/><text x=\"36\" y=\"122\" font-size=\"9\" text-anchor=\"end\" fill=\"#111\">0.2</text><line x1=\"84\" y1=\"196\" x2=\"84\" y2=\"201\" stroke=\"#111\" stroke-width=\"1.3\"/><text x=\"84\" y=\"214\" font-size=\"9\" text-anchor=\"middle\" fill=\"#111\">2</text><path d=\"M48,192 C62,150 72,124 84,118 L160,118\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M48,192 C78,140 112,92 160,84\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"140\" y=\"110\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#111\">T₁、S₁</text><text x=\"140\" y=\"68\" font-size=\"9.5\" text-anchor=\"middle\" fill=\"#111\">T₂、S₁</text><rect x=\"196\" y=\"44\" width=\"118\" height=\"62\" rx=\"0\" fill=\"#dbeafe\" stroke=\"#111\" stroke-width=\"1.5\"/><rect x=\"250.5\" y=\"44\" width=\"9\" height=\"62\" rx=\"0\" fill=\"url(#hatch)\" stroke=\"#92400e\" stroke-width=\"1.4\"/><rect x=\"215.5\" y=\"28\" width=\"9\" height=\"64\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"212.5\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#111\">a</text><rect x=\"285.5\" y=\"28\" width=\"9\" height=\"64\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"282.5\" y=\"22\" font-size=\"10\" text-anchor=\"end\" fill=\"#111\">b</text><polyline points=\"220,28 220,16 290,16 290,28\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"240\" y=\"72\" font-size=\"9\" text-anchor=\"middle\" fill=\"#111\">H₂O</text><text x=\"240\" y=\"88\" font-size=\"9\" text-anchor=\"middle\" fill=\"#111\">O₂↑</text><text x=\"278\" y=\"72\" font-size=\"8.5\" text-anchor=\"middle\" fill=\"#111\">CO₂</text><text x=\"278\" y=\"88\" font-size=\"7.8\" text-anchor=\"middle\" fill=\"#111\">HCOOH</text><line x1=\"236\" y1=\"98\" x2=\"274\" y2=\"98\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"244\" y=\"94\" font-size=\"8.5\" text-anchor=\"middle\" fill=\"#111\">H⁺</text><text x=\"255\" y=\"120\" font-size=\"8.8\" text-anchor=\"middle\" fill=\"#111\">质子交换膜</text><text x=\"186\" y=\"144\" font-size=\"9.5\" text-anchor=\"start\" fill=\"#111\" font-weight=\"bold\">a</text><line x1=\"198\" y1=\"168\" x2=\"252\" y2=\"168\" stroke=\"#111\" stroke-width=\"1.2\" marker-end=\"url(#ar)\"/><line x1=\"198\" y1=\"168\" x2=\"198\" y2=\"138\" stroke=\"#111\" stroke-width=\"1.2\" marker-end=\"url(#ar)\"/><text x=\"252\" y=\"178\" font-size=\"8\" text-anchor=\"end\" fill=\"#111\">t</text><text x=\"201\" y=\"144\" font-size=\"7.8\" text-anchor=\"start\" fill=\"#111\">v正</text><line x1=\"226\" y1=\"168\" x2=\"226\" y2=\"146\" stroke=\"#888\" stroke-width=\"0.9\" stroke-dasharray=\"3,2\"/><text x=\"226\" y=\"178\" font-size=\"8\" text-anchor=\"middle\" fill=\"#111\">t₁</text><polyline points=\"198.0,160.28 206.68,144.68 215.36,150.92 225.28,157.16\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"264\" y=\"144\" font-size=\"9.5\" text-anchor=\"start\" fill=\"#111\" font-weight=\"bold\">b</text><line x1=\"276\" y1=\"168\" x2=\"330\" y2=\"168\" stroke=\"#111\" stroke-width=\"1.2\" marker-end=\"url(#ar)\"/><line x1=\"276\" y1=\"168\" x2=\"276\" y2=\"138\" stroke=\"#111\" stroke-width=\"1.2\" marker-end=\"url(#ar)\"/><text x=\"330\" y=\"178\" font-size=\"8\" text-anchor=\"end\" fill=\"#111\">t</text><text x=\"279\" y=\"144\" font-size=\"7.8\" text-anchor=\"start\" fill=\"#111\">K</text><line x1=\"304\" y1=\"168\" x2=\"304\" y2=\"146\" stroke=\"#888\" stroke-width=\"0.9\" stroke-dasharray=\"3,2\"/><text x=\"304\" y=\"178\" font-size=\"8\" text-anchor=\"middle\" fill=\"#111\">t₁</text><polyline points=\"276.0,144.68 284.68,152.48 293.36,158.72 303.28,158.72\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"186\" y=\"190\" font-size=\"9.5\" text-anchor=\"start\" fill=\"#111\" font-weight=\"bold\">c</text><line x1=\"198\" y1=\"214\" x2=\"252\" y2=\"214\" stroke=\"#111\" stroke-width=\"1.2\" marker-end=\"url(#ar)\"/><line x1=\"198\" y1=\"214\" x2=\"198\" y2=\"184\" stroke=\"#111\" stroke-width=\"1.2\" marker-end=\"url(#ar)\"/><text x=\"252\" y=\"224\" font-size=\"8\" text-anchor=\"end\" fill=\"#111\">t</text><text x=\"201\" y=\"190\" font-size=\"7.8\" text-anchor=\"start\" fill=\"#111\">n</text><line x1=\"226\" y1=\"214\" x2=\"226\" y2=\"192\" stroke=\"#888\" stroke-width=\"0.9\" stroke-dasharray=\"3,2\"/><text x=\"226\" y=\"224\" font-size=\"8\" text-anchor=\"middle\" fill=\"#111\">t₁</text><polyline points=\"198.0,204.72 211.64,196.92 225.28,190.68\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"198,190 212,200 225,210\" fill=\"none\" stroke=\"#666\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"246\" y=\"190\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#111\">CO₂</text><text x=\"246\" y=\"214\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#111\">NO</text><text x=\"264\" y=\"190\" font-size=\"9.5\" text-anchor=\"start\" fill=\"#111\" font-weight=\"bold\">d</text><line x1=\"276\" y1=\"214\" x2=\"330\" y2=\"214\" stroke=\"#111\" stroke-width=\"1.2\" marker-end=\"url(#ar)\"/><line x1=\"276\" y1=\"214\" x2=\"276\" y2=\"184\" stroke=\"#111\" stroke-width=\"1.2\" marker-end=\"url(#ar)\"/><text x=\"330\" y=\"224\" font-size=\"8\" text-anchor=\"end\" fill=\"#111\">t</text><text x=\"279\" y=\"190\" font-size=\"7.8\" text-anchor=\"start\" fill=\"#111\">ω(NO)</text><line x1=\"304\" y1=\"214\" x2=\"304\" y2=\"192\" stroke=\"#888\" stroke-width=\"0.9\" stroke-dasharray=\"3,2\"/><text x=\"304\" y=\"224\" font-size=\"8\" text-anchor=\"middle\" fill=\"#111\">t₁</text><polyline points=\"276.0,190.68 284.68,203.16 303.28,203.16\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-CHEM-XB1CH4TEST-17",
+   "paperId": "mock-xhs12-chem-xuanbi1-ch4test",
+   "no": 17,
+   "subject": "化学",
+   "province": "全国（化学选必一第四章章末检测卷）",
+   "year": 2025,
+   "type": "解答",
+   "score": 14,
+   "stem": "已知：2H₂+O₂=（点燃）2H₂O。（1）该反应1 g氢气完全燃烧放出热量121.6 kJ，其中断裂1 mol H−H键吸收436 kJ，断裂1 mol O=O键吸收496 kJ，那么形成1 mol H−O键放出热量____。（2）原电池是直接把化学能转化为电能的装置。Ⅰ航天技术上使用的氢−氧燃料电池具有高能、轻便和不污染环境等优点。下图是氢−氧燃料电池的装置图（电极a通入H₂、电极b通入O₂，电解质为KOH溶液，两极连接负载）。则：①溶液中OH⁻移向____电极（填“a”或“b”）。②b电极附近pH____（填“增大”“减小”或“不变”）。③如把H₂改为甲烷，则电极反应式为：正极：____，负极：____。Ⅱ将锌片和银片浸入稀硫酸中组成原电池，两电极间连接一个电流计。若该电池中两电极的总质量为60 g，工作一段时间后，取出锌片和银片洗净干燥后称重，总质量为47 g，试计算：产生氢气的体积____（标准状况）L。",
+   "options": null,
+   "answer": "（1）402.8 kJ（2）Ⅰ①a ②增大 ③正极：O₂+2H₂O+4e⁻=4OH⁻；负极：CH₄−8e⁻+10OH⁻=CO₃²⁻+7H₂O Ⅱ4.48",
+   "analysis": "自制参考答案（原卷无答案，逐题独立复算）。2 mol H₂燃烧放热243.2 kJ，断键吸热2×436+496=1368 kJ，形成4 mol H−O键放热1368+243.2=1611.2 kJ，每摩尔402.8 kJ。碱性燃料电池OH⁻移向负极a，b极生成OH⁻使pH增大。电极总质量减少13 g即溶解Zn 0.2 mol，生成H₂ 0.2 mol即4.48 L。",
+   "tags": [
+    "化学选必一第一章",
+    "化学选必一第四章",
+    "键能计算",
+    "燃料电池"
+   ],
+   "checkpointTags": [
+    "由键能计算焓变",
+    "燃料电池（氢氧、甲烷、甲醇在酸碱介质中的电极反应）",
+    "原电池的工作原理深化（电子流向、离子移向、盐桥作用）"
+   ],
+   "source": "小红书第12批·化学选必一第四章化学反应与电能章末检测卷第17题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><rect x=\"52\" y=\"76\" width=\"236\" height=\"106\" rx=\"0\" fill=\"#dbeafe\" stroke=\"#111\" stroke-width=\"1.7\"/><rect x=\"98.0\" y=\"46\" width=\"12\" height=\"108\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"95.0\" y=\"50\" font-size=\"10.5\" text-anchor=\"end\" fill=\"#111\">电极a</text><rect x=\"230.0\" y=\"46\" width=\"12\" height=\"108\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"227.0\" y=\"50\" font-size=\"10.5\" text-anchor=\"end\" fill=\"#111\">电极b</text><polyline points=\"104,46 104,24 146,24\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"148.0\" y=\"15.0\" width=\"44\" height=\"18\" rx=\"3\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"170\" y=\"28\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">负载</text><polyline points=\"194,24 236,24 236,46\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"76\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">H₂</text><text x=\"264\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">O₂</text><line x1=\"208\" y1=\"146\" x2=\"132\" y2=\"146\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"170\" y=\"138\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">OH⁻</text><text x=\"170\" y=\"202\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">KOH溶液</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><rect x=\"52\" y=\"76\" width=\"236\" height=\"106\" rx=\"0\" fill=\"#dbeafe\" stroke=\"#111\" stroke-width=\"1.7\"/><rect x=\"98.0\" y=\"46\" width=\"12\" height=\"108\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"95.0\" y=\"50\" font-size=\"10.5\" text-anchor=\"end\" fill=\"#111\">电极a</text><rect x=\"230.0\" y=\"46\" width=\"12\" height=\"108\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"227.0\" y=\"50\" font-size=\"10.5\" text-anchor=\"end\" fill=\"#111\">电极b</text><polyline points=\"104,46 104,24 146,24\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"148.0\" y=\"15.0\" width=\"44\" height=\"18\" rx=\"3\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.5\"/><text x=\"170\" y=\"28\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">负载</text><polyline points=\"194,24 236,24 236,46\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"76\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">H₂</text><text x=\"264\" y=\"108\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\">O₂</text><line x1=\"208\" y1=\"146\" x2=\"132\" y2=\"146\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"170\" y=\"138\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">OH⁻</text><text x=\"170\" y=\"202\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#111\">KOH溶液</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS12-CHEM-XB1CH4TEST-19",
+   "paperId": "mock-xhs12-chem-xuanbi1-ch4test",
+   "no": 19,
+   "subject": "化学",
+   "province": "全国（化学选必一第四章章末检测卷）",
+   "year": 2025,
+   "type": "解答",
+   "score": 13,
+   "stem": "能源是现代文明的原动力，通过化学方法可以使能量按人们所期望的形式转化，从而开辟新能源和提高能源的利用率，请回答下列问题。（1）①工业合成氨反应：N₂+3H₂⇌2NH₃是放热的可逆反应，反应条件是高温、高压，并且需要合适的催化剂。已知1 mol N₂完全反应生成NH₃可放出92 kJ热量。如果将10 mol N₂和足量H₂混合，使其充分反应，放出的热量____（填“大于”“小于”或“等于”）920 kJ。②已知断开1 mol N≡N键吸收的能量为945.6 kJ，形成1 mol N−H键放出的能量为391 kJ，根据化学方程式N₂+3H₂⇌（催化剂/高温、高压）2NH₃，生成标准状况下44.8 L NH₃时放出的能量为92.4 kJ，则断开1 mol H−H键吸收的能量是____。（2）某实验小组同学进行如图1所示实验，以检验化学反应中的能量变化（①铝条与稀盐酸反应，②Ba(OH)₂·8H₂O与NH₄Cl固体混合搅拌）。请根据你掌握的反应原理判断，②中的温度____（填“升高”或“降低”）。反应过程____（填“①”或“②”）的能量变化可用图2表示（图2能量—反应过程图：反应物总能量E₁高于生成物总能量E₂）。（3）已知化学反应A₂(g)+B₂(g)=2AB(g)的能量变化如图2所示，该反应是____（填“吸热”或“放热”）反应。（4）用CH₃OH和O₂组合形成的质子交换膜燃料电池的结构如图3所示（a口通入CH₃OH至催化剂电极c，b口通入O₂至催化剂电极d，中间为质子交换膜，H⁺由c向d迁移，电子经负载由c流向d）：①则d电极是____（填“正极”或“负极”），c电极的电极反应式为____。②若线路中转移2 mol电子，则该燃料电池理论上消耗的O₂在标准状况下的体积为____L。",
+   "options": null,
+   "answer": "（1）①小于 ②436 kJ（2）降低；①（3）放热（4）①正极；CH₃OH−6e⁻+H₂O=CO₂↑+6H⁺ ②11.2",
+   "analysis": "自制参考答案（原卷无答案，逐题独立复算）。可逆反应N₂不能完全转化，放热小于920 kJ；由945.6+3E(H−H)−6×391=−92.4得E(H−H)=436 kJ。②为吸热反应温度降低，图2为放热对应①。质子交换膜甲醇燃料电池d为正极，转移2 mol e⁻消耗0.5 mol O₂即11.2 L。",
+   "tags": [
+    "化学选必一第一章",
+    "化学选必一第四章",
+    "键能计算",
+    "燃料电池"
+   ],
+   "checkpointTags": [
+    "由键能计算焓变",
+    "焓变与图像（能量—反应过程图）",
+    "燃料电池（氢氧、甲烷、甲醇在酸碱介质中的电极反应）"
+   ],
+   "source": "小红书第12批·化学选必一第四章化学反应与电能章末检测卷第19题",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><text x=\"56\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">图1</text><text x=\"150\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">图2</text><text x=\"262\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">图3</text><path d=\"M34,44 L34,104 Q34,118 46,118 Q58,118 58,104 L58,44\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M36,76 L56,76 L56,104 Q56,116 46,116 Q36,116 36,104 Z\" fill=\"#dbeafe\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"36\" y1=\"76\" x2=\"56\" y2=\"76\" stroke=\"#2563eb\" stroke-width=\"1.1\"/><rect x=\"41\" y=\"84\" width=\"10\" height=\"26\" rx=\"0\" fill=\"#d1d5db\" stroke=\"#111\" stroke-width=\"1.1\"/><circle cx=\"40\" cy=\"68\" r=\"3\" fill=\"white\" stroke=\"#2563eb\" stroke-width=\"1\"/><circle cx=\"50\" cy=\"60\" r=\"3\" fill=\"white\" stroke=\"#2563eb\" stroke-width=\"1\"/><circle cx=\"45\" cy=\"52\" r=\"3\" fill=\"white\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"44\" y=\"134\" font-size=\"8.5\" text-anchor=\"middle\" fill=\"#111\">①铝+稀盐酸</text><polygon points=\"70.8,91.6 117.2,91.6 115.3,114 72.7,114\" fill=\"#f1f5f9\" stroke=\"none\"/><path d=\"M68,58 L72.68,114 L115.32,114 L120,58\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"70.80799999999999\" y1=\"91.6\" x2=\"117.19200000000001\" y2=\"91.6\" stroke=\"#2563eb\" stroke-width=\"1.1\"/><line x1=\"112\" y1=\"40\" x2=\"94\" y2=\"92\" stroke=\"#475569\" stroke-width=\"2.4\"/><text x=\"94\" y=\"150\" font-size=\"8\" text-anchor=\"middle\" fill=\"#111\">②Ba(OH)₂·8H₂O</text><text x=\"94\" y=\"163\" font-size=\"8.3\" text-anchor=\"middle\" fill=\"#111\">+NH₄Cl固体</text><line x1=\"132\" y1=\"158\" x2=\"196\" y2=\"158\" stroke=\"#111\" stroke-width=\"1.5\" marker-end=\"url(#ar)\"/><line x1=\"132\" y1=\"158\" x2=\"132\" y2=\"40\" stroke=\"#111\" stroke-width=\"1.5\" marker-end=\"url(#ar)\"/><text x=\"196\" y=\"172\" font-size=\"8.8\" text-anchor=\"end\" fill=\"#111\">反应过程</text><text x=\"140\" y=\"36\" font-size=\"9\" text-anchor=\"middle\" fill=\"#111\">能量</text><line x1=\"140\" y1=\"62\" x2=\"168\" y2=\"62\" stroke=\"#111\" stroke-width=\"2.4\"/><line x1=\"182\" y1=\"128\" x2=\"196\" y2=\"128\" stroke=\"#111\" stroke-width=\"2.4\"/><path d=\"M168,62 C176,62 178,92 182,128\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"126\" y=\"66\" font-size=\"10\" text-anchor=\"end\" fill=\"#111\">E₁</text><text x=\"176\" y=\"132\" font-size=\"10\" text-anchor=\"end\" fill=\"#111\">E₂</text><text x=\"154\" y=\"52\" font-size=\"8.8\" text-anchor=\"middle\" fill=\"#111\">反应物</text><text x=\"189\" y=\"118\" font-size=\"8.5\" text-anchor=\"middle\" fill=\"#111\">生成物</text><rect x=\"212\" y=\"58\" width=\"116\" height=\"92\" rx=\"0\" fill=\"#dbeafe\" stroke=\"#111\" stroke-width=\"1.5\"/><rect x=\"265.0\" y=\"58\" width=\"10\" height=\"92\" rx=\"0\" fill=\"url(#hatch)\" stroke=\"#92400e\" stroke-width=\"1.4\"/><rect x=\"233.0\" y=\"40\" width=\"10\" height=\"88\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"230.0\" y=\"34\" font-size=\"11\" text-anchor=\"end\" fill=\"#111\">c</text><rect x=\"297.0\" y=\"40\" width=\"10\" height=\"88\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"294.0\" y=\"34\" font-size=\"11\" text-anchor=\"end\" fill=\"#111\">d</text><polyline points=\"238,40 238,28 302,28 302,40\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"238\" y1=\"50\" x2=\"302\" y2=\"50\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"270\" y=\"46\" font-size=\"8.5\" text-anchor=\"middle\" fill=\"#111\">e⁻</text><text x=\"225\" y=\"86\" font-size=\"8.5\" text-anchor=\"middle\" fill=\"#111\">a口</text><text x=\"225\" y=\"100\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#111\">CH₃OH</text><text x=\"316\" y=\"86\" font-size=\"8.8\" text-anchor=\"middle\" fill=\"#111\">b口</text><text x=\"316\" y=\"100\" font-size=\"9\" text-anchor=\"middle\" fill=\"#111\">O₂</text><line x1=\"248\" y1=\"128\" x2=\"292\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"256\" y=\"122\" font-size=\"9\" text-anchor=\"middle\" fill=\"#111\">H⁺</text><text x=\"270\" y=\"166\" font-size=\"9\" text-anchor=\"middle\" fill=\"#111\">质子交换膜</text><text x=\"170\" y=\"214\" font-size=\"9.3\" text-anchor=\"middle\" fill=\"#444\">图2：反应物总能量E₁高于生成物总能量E₂</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"230\" viewBox=\"0 0 340 230\" font-family=\"'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','DejaVu Sans',sans-serif\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5.5\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker><pattern id=\"hatch\" width=\"6\" height=\"6\" patternTransform=\"rotate(45)\" patternUnits=\"userSpaceOnUse\"><rect width=\"6\" height=\"6\" fill=\"#fef3c7\"/><line x1=\"0\" y1=\"0\" x2=\"0\" y2=\"6\" stroke=\"#b45309\" stroke-width=\"1.2\"/></pattern></defs><rect width=\"340\" height=\"230\" fill=\"white\"/><text x=\"56\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">图1</text><text x=\"150\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">图2</text><text x=\"262\" y=\"20\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">图3</text><path d=\"M34,44 L34,104 Q34,118 46,118 Q58,118 58,104 L58,44\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M36,76 L56,76 L56,104 Q56,116 46,116 Q36,116 36,104 Z\" fill=\"#dbeafe\" stroke=\"none\" stroke-width=\"0\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"36\" y1=\"76\" x2=\"56\" y2=\"76\" stroke=\"#2563eb\" stroke-width=\"1.1\"/><rect x=\"41\" y=\"84\" width=\"10\" height=\"26\" rx=\"0\" fill=\"#d1d5db\" stroke=\"#111\" stroke-width=\"1.1\"/><circle cx=\"40\" cy=\"68\" r=\"3\" fill=\"white\" stroke=\"#2563eb\" stroke-width=\"1\"/><circle cx=\"50\" cy=\"60\" r=\"3\" fill=\"white\" stroke=\"#2563eb\" stroke-width=\"1\"/><circle cx=\"45\" cy=\"52\" r=\"3\" fill=\"white\" stroke=\"#2563eb\" stroke-width=\"1\"/><text x=\"44\" y=\"134\" font-size=\"8.5\" text-anchor=\"middle\" fill=\"#111\">①铝+稀盐酸</text><polygon points=\"70.8,91.6 117.2,91.6 115.3,114 72.7,114\" fill=\"#f1f5f9\" stroke=\"none\"/><path d=\"M68,58 L72.68,114 L115.32,114 L120,58\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"70.80799999999999\" y1=\"91.6\" x2=\"117.19200000000001\" y2=\"91.6\" stroke=\"#2563eb\" stroke-width=\"1.1\"/><line x1=\"112\" y1=\"40\" x2=\"94\" y2=\"92\" stroke=\"#475569\" stroke-width=\"2.4\"/><text x=\"94\" y=\"150\" font-size=\"8\" text-anchor=\"middle\" fill=\"#111\">②Ba(OH)₂·8H₂O</text><text x=\"94\" y=\"163\" font-size=\"8.3\" text-anchor=\"middle\" fill=\"#111\">+NH₄Cl固体</text><line x1=\"132\" y1=\"158\" x2=\"196\" y2=\"158\" stroke=\"#111\" stroke-width=\"1.5\" marker-end=\"url(#ar)\"/><line x1=\"132\" y1=\"158\" x2=\"132\" y2=\"40\" stroke=\"#111\" stroke-width=\"1.5\" marker-end=\"url(#ar)\"/><text x=\"196\" y=\"172\" font-size=\"8.8\" text-anchor=\"end\" fill=\"#111\">反应过程</text><text x=\"140\" y=\"36\" font-size=\"9\" text-anchor=\"middle\" fill=\"#111\">能量</text><line x1=\"140\" y1=\"62\" x2=\"168\" y2=\"62\" stroke=\"#111\" stroke-width=\"2.4\"/><line x1=\"182\" y1=\"128\" x2=\"196\" y2=\"128\" stroke=\"#111\" stroke-width=\"2.4\"/><path d=\"M168,62 C176,62 178,92 182,128\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"126\" y=\"66\" font-size=\"10\" text-anchor=\"end\" fill=\"#111\">E₁</text><text x=\"176\" y=\"132\" font-size=\"10\" text-anchor=\"end\" fill=\"#111\">E₂</text><text x=\"154\" y=\"52\" font-size=\"8.8\" text-anchor=\"middle\" fill=\"#111\">反应物</text><text x=\"189\" y=\"118\" font-size=\"8.5\" text-anchor=\"middle\" fill=\"#111\">生成物</text><rect x=\"212\" y=\"58\" width=\"116\" height=\"92\" rx=\"0\" fill=\"#dbeafe\" stroke=\"#111\" stroke-width=\"1.5\"/><rect x=\"265.0\" y=\"58\" width=\"10\" height=\"92\" rx=\"0\" fill=\"url(#hatch)\" stroke=\"#92400e\" stroke-width=\"1.4\"/><rect x=\"233.0\" y=\"40\" width=\"10\" height=\"88\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"230.0\" y=\"34\" font-size=\"11\" text-anchor=\"end\" fill=\"#111\">c</text><rect x=\"297.0\" y=\"40\" width=\"10\" height=\"88\" rx=\"0\" fill=\"#9ca3af\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"294.0\" y=\"34\" font-size=\"11\" text-anchor=\"end\" fill=\"#111\">d</text><polyline points=\"238,40 238,28 302,28 302,40\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"238\" y1=\"50\" x2=\"302\" y2=\"50\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"270\" y=\"46\" font-size=\"8.5\" text-anchor=\"middle\" fill=\"#111\">e⁻</text><text x=\"225\" y=\"86\" font-size=\"8.5\" text-anchor=\"middle\" fill=\"#111\">a口</text><text x=\"225\" y=\"100\" font-size=\"7.5\" text-anchor=\"middle\" fill=\"#111\">CH₃OH</text><text x=\"316\" y=\"86\" font-size=\"8.8\" text-anchor=\"middle\" fill=\"#111\">b口</text><text x=\"316\" y=\"100\" font-size=\"9\" text-anchor=\"middle\" fill=\"#111\">O₂</text><line x1=\"248\" y1=\"128\" x2=\"292\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"256\" y=\"122\" font-size=\"9\" text-anchor=\"middle\" fill=\"#111\">H⁺</text><text x=\"270\" y=\"166\" font-size=\"9\" text-anchor=\"middle\" fill=\"#111\">质子交换膜</text><text x=\"170\" y=\"214\" font-size=\"9.3\" text-anchor=\"middle\" fill=\"#444\">图2：反应物总能量E₁高于生成物总能量E₂</text></svg>"
+  }
+ ]
+}
