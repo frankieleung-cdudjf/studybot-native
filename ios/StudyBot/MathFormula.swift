@@ -46,6 +46,14 @@ enum LatexParser {
         "emptyset": "∅", "forall": "∀", "exists": "∃", "rightarrow": "→",
         "leftarrow": "←", "Rightarrow": "⇒", "Leftarrow": "⇐", "to": "→",
         "angle": "∠", "triangle": "△", "degree": "°", "prime": "′",
+        // 2026-12-13 字母乱码大修：此前缺 le/ge/dfrac 等常用命令，未知命令被静默
+        // 丢弃，$3\\le l\\le3\\sqrt{3}$ 渲染成「3 l3√(3)」。下表与安卓 SYMBOLS 同步，
+        // 新增命令须先过 scripts/garbled_text_audit.py 闸门（未知命令拦截入库）。
+        "le": "≤", "ge": "≥", "ne": "≠", "leqslant": "≤", "geqslant": "≥",
+        "mid": "|", "odot": "⊙", "complement": "∁", "propto": "∝",
+        "langle": "⟨", "rangle": "⟩", "neg": "¬", "dots": "…", "cong": "≅",
+        "int": "∫", "gg": "≫", "ll": "≪", "bmod": " mod ", "quad": " ", "qquad": "  ",
+        "varnothing": "∅", "nmid": "∤", "nparallel": "∦", "because": "∵", "therefore": "∴",
         // \circ 在本题库中只作角度单位（90^\circ），按度数渲染
         "circ": "°",
     ]
@@ -72,6 +80,7 @@ enum LatexParser {
     struct Parser {
         var chars: [Character]
         var i: Int = 0
+        var inCases = false
 
         init(_ chars: [Character]) { self.chars = chars }
 
@@ -94,6 +103,9 @@ enum LatexParser {
                 } else if c == "'" {
                     i += 1
                     out.append(.text("′"))
+                } else if c == "&" && inCases {
+                    i += 1
+                    out.append(.text("，"))
                 } else {
                     i += 1
                     out.append(.text(String(c)))
@@ -135,21 +147,43 @@ enum LatexParser {
                 i += 1
                 if c == "," || c == ";" || c == ":" || c == " " { return [.text(" ")] }
                 if c == "{" || c == "}" { return [.text(String(c))] }
-                if c == LatexParser.backslash { return [.text(" ")] }
+                if c == LatexParser.backslash { return [.text(inCases ? "；" : " ")] }
                 return [.text(String(c))]
             }
             let start = i
             while i < chars.count, chars[i].isLetter { i += 1 }
             let name = String(chars[start..<i])
             switch name {
-            case "frac":
+            case "frac", "dfrac", "tfrac", "cfrac":
                 return [.fraction(braced(), braced())]
             case "sqrt":
+                var index = ""
                 if i < chars.count, chars[i] == "[" {
-                    while i < chars.count, chars[i] != "]" { i += 1 }
+                    i += 1
+                    while i < chars.count, chars[i] != "]" {
+                        index.append(chars[i]); i += 1
+                    }
                     if i < chars.count { i += 1 }
                 }
-                return [.sqrt(braced())]
+                let root = MathNode.sqrt(braced())
+                if index.isEmpty || index == "2" { return [root] }
+                // 三次根等：指数以 Unicode 上标前置（³√），不再静默丢弃
+                let sup: [Character: Character] = LatexRenderer.supMap
+                let idx = String(index.map { sup[$0] ?? $0 })
+                return [.text(idx), root]
+            case "bar", "overline":
+                return [.group(braced()), .text("\u{304}")]
+            case "hat", "widehat":
+                return [.group(braced()), .text("\u{302}")]
+            case "binom":
+                let n = braced(); let k = braced()
+                return [.text("C"), .sub(k), .sup(n)]
+            case "begin":
+                _ = braced(); inCases = true
+                return [.text("{")]
+            case "end":
+                _ = braced(); inCases = false
+                return [.text("}")]
             case "sum":
                 var sub: [MathNode]?
                 var sup: [MathNode]?
@@ -158,7 +192,8 @@ enum LatexParser {
                 return [.sum(sub, sup)]
             case "vec", "overrightarrow":
                 return [.vec(braced())]
-            case "text", "mathrm", "mathbf", "mathit":
+            case "text", "mathrm", "mathbf", "mathit", "boldsymbol", "mathcal",
+                 "operatorname", "textbf", "textit":
                 return [.group(braced())]
             case "mathbb":
                 let arg = braced()
@@ -166,7 +201,7 @@ enum LatexParser {
                 return [.text(LatexParser.blackboard[txt] ?? txt)]
             case "left", "right":
                 return [] // 定界符本身随后作为普通字符出现
-            case "displaystyle":
+            case "displaystyle", "textstyle", "limits", "nolimits":
                 return []
             default:
                 if let g = LatexParser.greek[name] { return [.text(g)] }
@@ -219,7 +254,13 @@ enum LatexRenderer {
             case .fraction(let num, let den):
                 out += "(" + plain(nodes: num) + ")/(" + plain(nodes: den) + ")"
             case .sqrt(let children):
-                out += "√(" + plain(nodes: children) + ")"
+                let inner = plain(nodes: children)
+                // 简单被开方数不带括号：√3 而非 √(3)（Victoria 截图乱码类）；
+                // 复合式保留括号标明范围：√(2gh)
+                let simple = inner.range(
+                    of: "^[0-9]+(\\.[0-9]+)?$|^[A-Za-zα-ωΑ-Ω]$",
+                    options: .regularExpression) != nil
+                out += simple ? "√" + inner : "√(" + inner + ")"
             case .sum(let sub, let sup):
                 out += "∑"
                 if let sub { out += scriptText(sub, map: subMap, open: "₍", close: "₎") }
@@ -244,10 +285,49 @@ enum LatexRenderer {
         return out
     }
 
+    /// HTML 实体解码（防御层）：数据层已由闸门脚本拦截实体，此处保证任何
+    /// 残留实体（如 SVG 文本 B&#x27;）在界面/PDF 上也不以乱码呈现。
+    static func decodeEntities(_ s: String) -> String {
+        guard s.contains("&") else { return s }
+        var out = s
+        let named: [(String, String)] = [
+            ("&lt;", "<"), ("&gt;", ">"), ("&quot;", "\""), ("&apos;", "′"),
+            ("&nbsp;", " "), ("&le;", "≤"), ("&ge;", "≥"), ("&ne;", "≠"),
+            ("&times;", "×"), ("&divide;", "÷"), ("&plusmn;", "±"),
+            ("&deg;", "°"), ("&prime;", "′"), ("&middot;", "·"),
+            ("&hellip;", "…"), ("&amp;", "&"),
+        ]
+        for (k, v) in named { out = out.replacingOccurrences(of: k, with: v) }
+        // 数字实体 &#x27; / &#39;：撇号统一为数学撇 ′，其余按码点解码
+        if let re = try? NSRegularExpression(
+            pattern: "&#(x[0-9a-fA-F]+|[0-9]+);") {
+            var result = ""
+            var last = out.startIndex
+            let ns = out as NSString
+            for m in re.matches(in: out, range: NSRange(location: 0, length: ns.length)) {
+                guard let r = Range(m.range, in: out),
+                      let gr = Range(m.range(at: 1), in: out) else { continue }
+                result += out[last..<r.lowerBound]
+                let body = String(out[gr])
+                let code = body.hasPrefix("x")
+                    ? UInt32(body.dropFirst(), radix: 16) : UInt32(body)
+                if code == 39 {
+                    result += "′"
+                } else if let code, let scalar = Unicode.Scalar(code) {
+                    result += String(Character(scalar))
+                }
+                last = r.upperBound
+            }
+            if last < out.endIndex { result += out[last...] }
+            out = result
+        }
+        return out
+    }
+
     /// 散文混排：$...$ 段按公式转；其余段含反斜杠或 _ / ^ 记号时整段按公式转，否则原文。
     static func renderMixed(_ s: String) -> String {
         guard !s.isEmpty else { return "" }
-        let parts = s.components(separatedBy: "$")
+        let parts = decodeEntities(s).components(separatedBy: "$")
         var out = ""
         for (idx, seg) in parts.enumerated() {
             if idx % 2 == 1 {
@@ -259,7 +339,10 @@ enum LatexRenderer {
                 out += seg
             }
         }
-        return out
+        // 独立变量 l 显示为 ℓ，与大写 I / 数字 1 彻底区分（侧棱长为 ℓ）
+        return out.replacingOccurrences(
+            of: "(?<![A-Za-z])l(?![A-Za-z])", with: "ℓ",
+            options: .regularExpression)
     }
 
     private static func segContainsSubscript(_ seg: String) -> Bool {

@@ -56,6 +56,15 @@ private val SYMBOLS = mapOf(
     "emptyset" to "∅", "forall" to "∀", "exists" to "∃", "rightarrow" to "→",
     "leftarrow" to "←", "Rightarrow" to "⇒", "Leftarrow" to "⇐", "to" to "→",
     "angle" to "∠", "triangle" to "△", "degree" to "°", "prime" to "′",
+    // 2026-12-13 字母乱码大修：此前缺 le/ge/dfrac 等常用命令，未知命令被静默
+    // 丢弃，$3\\le l\\le3\\sqrt{3}$ 渲染成「3 l3√(3)」。与 iOS symbols 同步，
+    // 新增命令须先过 scripts/garbled_text_audit.py 闸门（未知命令拦截入库）。
+    "le" to "≤", "ge" to "≥", "ne" to "≠", "leqslant" to "≤", "geqslant" to "≥",
+    "mid" to "|", "odot" to "⊙", "complement" to "∁", "propto" to "∝",
+    "langle" to "⟨", "rangle" to "⟩", "neg" to "¬", "dots" to "…", "cong" to "≅",
+    "int" to "∫", "gg" to "≫", "ll" to "≪", "bmod" to " mod ", "quad" to " ",
+    "qquad" to "  ", "varnothing" to "∅", "nmid" to "∤", "nparallel" to "∦",
+    "because" to "∵", "therefore" to "∴",
     // \circ 在本题库中只作角度单位（90^\circ），按度数渲染
     "circ" to "°"
 )
@@ -87,6 +96,7 @@ private val SUP_MAP = mapOf(
 
 private class Parser(private val chars: CharArray) {
     var i = 0
+    var inCases = false
 
     fun parse(stop: Char? = null): List<Node> {
         val out = mutableListOf<Node>()
@@ -113,6 +123,10 @@ private class Parser(private val chars: CharArray) {
                 c == '\'' -> {
                     i++
                     out.add(Node.Txt("′"))
+                }
+                c == '&' && inCases -> {
+                    i++
+                    out.add(Node.Txt("，"))
                 }
                 else -> {
                     i++
@@ -154,21 +168,34 @@ private class Parser(private val chars: CharArray) {
             i++
             if (c == ',' || c == ';' || c == ':' || c == ' ') return listOf(Node.Txt(" "))
             if (c == '{' || c == '}') return listOf(Node.Txt(c.toString()))
-            if (c == BS) return listOf(Node.Txt(" "))
+            if (c == BS) return listOf(Node.Txt(if (inCases) "；" else " "))
             return listOf(Node.Txt(c.toString()))
         }
         val start = i
         while (i < chars.size && chars[i].isLetter()) i++
         val name = chars.concatToString(start, i)
         return when (name) {
-            "frac" -> listOf(Node.Frac(braced(), braced()))
+            "frac", "dfrac", "tfrac", "cfrac" -> listOf(Node.Frac(braced(), braced()))
             "sqrt" -> {
+                var index = ""
                 if (i < chars.size && chars[i] == '[') {
-                    while (i < chars.size && chars[i] != ']') i++
+                    i++
+                    while (i < chars.size && chars[i] != ']') index += chars[i++]
                     if (i < chars.size) i++
                 }
-                listOf(Node.Sqrt(braced()))
+                val root = Node.Sqrt(braced())
+                if (index.isEmpty() || index == "2") listOf(root)
+                else listOf(
+                    Node.Txt(index.map { SUP_MAP[it] ?: it }.joinToString("")), root)
             }
+            "bar", "overline" -> listOf(Node.Group(braced()), Node.Txt("\u0304"))
+            "hat", "widehat" -> listOf(Node.Group(braced()), Node.Txt("\u0302"))
+            "binom" -> {
+                val n = braced(); val k = braced()
+                listOf(Node.Txt("C"), Node.Sub(k), Node.Sup(n))
+            }
+            "begin" -> { braced(); inCases = true; listOf(Node.Txt("{")) }
+            "end" -> { braced(); inCases = false; listOf(Node.Txt("}")) }
             "sum" -> {
                 var sub: List<Node>? = null
                 var sup: List<Node>? = null
@@ -183,10 +210,11 @@ private class Parser(private val chars: CharArray) {
                 listOf(Node.Sum(sub, sup))
             }
             "vec", "overrightarrow" -> listOf(Node.Vec(braced()))
-            "text", "mathrm", "mathbf", "mathit" -> listOf(Node.Group(braced()))
+            "text", "mathrm", "mathbf", "mathit", "boldsymbol", "mathcal",
+            "operatorname", "textbf", "textit" -> listOf(Node.Group(braced()))
             "mathbb" -> listOf(Node.Blackboard(braced()))
             "left", "right" -> emptyList() // 定界符本身随后作为普通字符出现
-            "displaystyle" -> emptyList()
+            "displaystyle", "textstyle", "limits", "nolimits" -> emptyList()
             else -> when {
                 GREEK.containsKey(name) -> GREEK[name]?.let { listOf(Node.Txt(it)) } ?: emptyList()
                 SYMBOLS.containsKey(name) -> SYMBOLS[name]?.let { listOf(Node.Txt(it)) } ?: emptyList()
@@ -228,7 +256,14 @@ object Latex {
                 }
                 is Node.Frac -> sb.append("(").append(plainNodes(node.num)).append(")/(")
                     .append(plainNodes(node.den)).append(")")
-                is Node.Sqrt -> sb.append("√(").append(plainNodes(node.children)).append(")")
+                is Node.Sqrt -> {
+                    val inner = plainNodes(node.children)
+                    // 简单被开方数不带括号：√3 而非 √(3)；复合式保留 √(2gh)
+                    val simple = inner.matches(
+                        Regex("^[0-9]+(\\.[0-9]+)?$|^[A-Za-zα-ωΑ-Ω]$"))
+                    if (simple) sb.append("√").append(inner)
+                    else sb.append("√(").append(inner).append(")")
+                }
                 is Node.Sum -> {
                     sb.append("∑")
                     if (node.sub != null) sb.append(scriptText(node.sub, SUB_MAP, "₍", "₎"))
@@ -263,10 +298,35 @@ object Latex {
         return sb.toString()
     }
 
+    /** HTML 实体解码（防御层）：数据层已由闸门脚本拦截，残留实体也不乱码。 */
+    fun decodeEntities(s: String): String {
+        if (!s.contains('&')) return s
+        var out = s
+        val named = listOf(
+            "&lt;" to "<", "&gt;" to ">", "&quot;" to "\"", "&apos;" to "′",
+            "&nbsp;" to " ", "&le;" to "≤", "&ge;" to "≥", "&ne;" to "≠",
+            "&times;" to "×", "&divide;" to "÷", "&plusmn;" to "±",
+            "&deg;" to "°", "&prime;" to "′", "&middot;" to "·",
+            "&hellip;" to "…", "&amp;" to "&"
+        )
+        for ((k, v) in named) out = out.replace(k, v)
+        out = Regex("&#(x[0-9a-fA-F]+|[0-9]+);").replace(out) { m ->
+            val body = m.groupValues[1]
+            val code = if (body.startsWith("x")) body.drop(1).toIntOrNull(16)
+                       else body.toIntOrNull()
+            when {
+                code == 39 -> "′"
+                code != null && code in 0..0x10FFFF -> String(Character.toChars(code))
+                else -> ""
+            }
+        }
+        return out
+    }
+
     // 散文混排：$...$ 段按公式转；其余段含反斜杠或 _ / ^ 记号时整段按公式转，否则原文。
     fun renderMixed(s: String): String {
         if (s.isEmpty()) return ""
-        val parts = s.split('$')
+        val parts = decodeEntities(s).split('$')
         val sb = StringBuilder()
         for ((idx, seg) in parts.withIndex()) {
             if (idx % 2 == 1) {
@@ -277,7 +337,8 @@ object Latex {
                 sb.append(seg)
             }
         }
-        return sb.toString()
+        // 独立变量 l 显示为 ℓ，与大写 I / 数字 1 彻底区分（侧棱长为 ℓ）
+        return sb.toString().replace(Regex("(?<![A-Za-z])l(?![A-Za-z])"), "ℓ")
     }
 
     private fun segContainsSubscript(seg: String): Boolean {

@@ -187,7 +187,7 @@
     "已知受力情况求运动",
     "已知运动情况求受力"
    ],
-   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><line x1=\"20\" y1=\"100\" x2=\"300\" y2=\"100\" stroke=\"black\"/><circle cx=\"40\" cy=\"100\" r=\"3\"/><circle cx=\"80\" cy=\"100\" r=\"3\"/><circle cx=\"150\" cy=\"100\" r=\"3\"/><circle cx=\"230\" cy=\"100\" r=\"3\"/><circle cx=\"295\" cy=\"100\" r=\"3\"/><text x=\"35\" y=\"85\" font-size=\"12\">0</text><text x=\"75\" y=\"85\" font-size=\"12\">1</text><text x=\"145\" y=\"85\" font-size=\"12\">2</text><text x=\"225\" y=\"85\" font-size=\"12\">3</text><text x=\"288\" y=\"85\" font-size=\"12\">4</text><text x=\"45\" y=\"125\" font-size=\"11\">S1</text><text x=\"105\" y=\"125\" font-size=\"11\">S2</text><text x=\"180\" y=\"125\" font-size=\"11\">S3</text><text x=\"255\" y=\"125\" font-size=\"11\">S4</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><line x1=\"20\" y1=\"100\" x2=\"300\" y2=\"100\" stroke=\"black\"/><circle cx=\"40\" cy=\"100\" r=\"3\"/><circle cx=\"80\" cy=\"100\" r=\"3\"/><circle cx=\"150\" cy=\"100\" r=\"3\"/><circle cx=\"230\" cy=\"100\" r=\"3\"/><circle cx=\"295\" cy=\"100\" r=\"3\"/><text x=\"35\" y=\"85\" font-size=\"12\">0</text><text x=\"75\" y=\"85\" font-size=\"12\">1</text><text x=\"145\" y=\"85\" font-size=\"12\">2</text><text x=\"225\" y=\"85\" font-size=\"12\">3</text><text x=\"288\" y=\"85\" font-size=\"12\">4</text><text x=\"45\" y=\"125\" font-size=\"11\">S₁</text><text x=\"105\" y=\"125\" font-size=\"11\">S₂</text><text x=\"180\" y=\"125\" font-size=\"11\">S₃</text><text x=\"255\" y=\"125\" font-size=\"11\">S₄</text></svg>",
    "id": "MOCK-V980-PHYS-NEWTON-06",
    "no": "6",
    "options": [],
@@ -211,8 +211,8 @@
    "year": 2025
   },
   {
-   "analysis": "整体：(M+m)gsinθ-μ1(M+m)gcosθ=(M+m)a，得 a=g(sinθ-μ1cosθ)。对 B：mgsinθ-FB=ma，得 FB=μ1mgcosθ，方向沿斜面向上。",
-   "answer": "大小 μ1mgcosθ，方向沿斜面向上",
+   "analysis": "整体：(M+m)gsinθ-μ₁(M+m)gcosθ=(M+m)a，得 a=g(sinθ-μ₁cosθ)。对 B：mgsinθ-FB=ma，得 FB=μ₁mgcosθ，方向沿斜面向上。",
+   "answer": "大小 μ₁mgcosθ，方向沿斜面向上",
    "checkpointTags": [
     "整体法与隔离法的选择",
     "作用力与反作用力",
@@ -230,7 +230,7 @@
     "name": "CSDN 公开博客转载同步练习",
     "url": "https://blog.csdn.net/weixin_28747937/article/details/112121714"
    },
-   "stem": "两个叠在一起的滑块，置于固定的、倾角为 θ 的斜面上，滑块 A、B 质量分别为 M、m，A 与斜面间的动摩擦因数为 μ1，B 与 A 之间的动摩擦因数为 μ2，已知两滑块都从静止开始以相同的加速度从斜面滑下，求滑块 B 受到的摩擦力。",
+   "stem": "两个叠在一起的滑块，置于固定的、倾角为 θ 的斜面上，滑块 A、B 质量分别为 M、m，A 与斜面间的动摩擦因数为 μ₁，B 与 A 之间的动摩擦因数为 μ₂，已知两滑块都从静止开始以相同的加速度从斜面滑下，求滑块 B 受到的摩擦力。",
    "subject": "物理",
    "tags": [
     "牛顿第二定律",

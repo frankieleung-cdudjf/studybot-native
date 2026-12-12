@@ -464,7 +464,7 @@
    "stem": "（18分）（2022·江苏盐城一模）如图甲所示，在xOy平面的第一象限内存在周期性变化的磁场，规定磁场垂直纸面向内的方向为正，磁感应强度B随时间t的变化规律如图乙所示（0~2T0/5内B=3B0，2T0/5~T0内B=−2B0，周期为T0）。质量为m、电荷量为+q的粒子，在t=0时刻沿x轴正方向从坐标原点O射入磁场。图乙中T0为未知量，不计粒子的重力。已知B0=kπm/q，sin37°=0.6，cos37°=0.8。求：（1）0~2T0/5时间内粒子做匀速圆周运动的角速度ω；（2）若粒子不能从Oy轴射出磁场，磁感应强度变化周期的最大值Tm；（3）若使粒子能从坐标为（3d，4d）的D点平行于Ox轴射出（首次沿Ox方向），射入磁场时速度的大小v。",
    "options": [],
    "answer": "（1）ω=3πk；（2）Tm=143/(216k)；（3）v=15πkd/4。",
-   "analysis": "公式先行：ω=qB/m。第一阶段B=3B0，ω=3qB0/m=3πk；转角Θ=ω·2T0/5=6πkT0/5，第二阶段反向转回相同角度。（2）x最小值出现在第二阶段速度沿+y时，x_min=0给出sinΘ=3/5、Θ=143°，由Θ=6πkTm/5得Tm=143/(216k)。（3）一个周期位移Δx=v·sinΘ·(1/ω1+1/ω2)、Δy=v(1−cosΘ)(1/ω1+1/ω2)，Δy/Δx=4/3得sinΘ=24/25，Δx=3d解得v=15πkd/4。自制参考答案。",
+   "analysis": "公式先行：ω=qB/m。第一阶段B=3B0，ω=3qB0/m=3πk；转角Θ=ω·2T0/5=6πkT0/5，第二阶段反向转回相同角度。（2）x最小值出现在第二阶段速度沿+y时，x_min=0给出sinΘ=3/5、Θ=143°，由Θ=6πkTm/5得Tm=143/(216k)。（3）一个周期位移Δx=v·sinΘ·(1/ω₁+1/ω₂)、Δy=v(1−cosΘ)(1/ω₁+1/ω₂)，Δy/Δx=4/3得sinΘ=24/25，Δx=3d解得v=15πkd/4。自制参考答案。",
    "tags": [
     "选择性必修第二册·第一章 安培力与洛伦兹力",
     "周期性磁场",
@@ -478,7 +478,7 @@
     "临界问题与多解问题"
    ],
    "source": "2025年人教版高中物理选必二单元卷·第一章 安培力与洛伦兹力B卷第15题（小红书公开帖；无答案，自制参考答案）",
-   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\"/><path d=\"M54 42 L60 28 L66 42\"/><line x1=\"40\" y1=\"130\" x2=\"335\" y2=\"130\"/><path d=\"M323 124 L337 130 L323 136\"/><text x=\"66\" y=\"38\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"322\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t</text><path d=\"M60 65 H150 V175 H240 V65 H330\" stroke=\"#b03030\"/><text x=\"25\" y=\"70\" font-size=\"13\" fill=\"#222\" stroke=\"none\">3B0</text><text x=\"18\" y=\"180\" font-size=\"13\" fill=\"#222\" stroke=\"none\">−2B0</text><text x=\"140\" y=\"150\" font-size=\"11\" fill=\"#222\" stroke=\"none\">2T0/5</text><text x=\"225\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">T0</text><text x=\"285\" y=\"150\" font-size=\"11\" fill=\"#222\" stroke=\"none\">7T0/5</text><text x=\"320\" y=\"150\" font-size=\"11\" fill=\"#222\" stroke=\"none\">2T0</text><text x=\"12\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">B-t图像：0~2T0/5为3B0，其后至T0为−2B0，周期T0</text></svg>"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\"/><path d=\"M54 42 L60 28 L66 42\"/><line x1=\"40\" y1=\"130\" x2=\"335\" y2=\"130\"/><path d=\"M323 124 L337 130 L323 136\"/><text x=\"66\" y=\"38\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"322\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t</text><path d=\"M60 65 H150 V175 H240 V65 H330\" stroke=\"#b03030\"/><text x=\"25\" y=\"70\" font-size=\"13\" fill=\"#222\" stroke=\"none\">3B0</text><text x=\"18\" y=\"180\" font-size=\"13\" fill=\"#222\" stroke=\"none\">−2B0</text><text x=\"140\" y=\"150\" font-size=\"11\" fill=\"#222\" stroke=\"none\">2T0/5</text><text x=\"225\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">T₀</text><text x=\"285\" y=\"150\" font-size=\"11\" fill=\"#222\" stroke=\"none\">7T0/5</text><text x=\"320\" y=\"150\" font-size=\"11\" fill=\"#222\" stroke=\"none\">2T0</text><text x=\"12\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">B-t图像：0~2T0/5为3B0，其后至T0为−2B0，周期T0</text></svg>"
   }
  ]
 }

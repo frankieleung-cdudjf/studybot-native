@@ -216,7 +216,8 @@ func svgTextContent(_ svg: String) -> [String] {
     while let start = rest.range(of: "<text"),
           let gt = rest[start.upperBound...].firstIndex(of: ">"),
           let end = rest[gt...].range(of: "</text>") {
-        let text = String(rest[rest.index(after: gt)..<end.lowerBound])
+        let text = LatexRenderer.decodeEntities(
+            String(rest[rest.index(after: gt)..<end.lowerBound]))
             .trimmingCharacters(in: .whitespacesAndNewlines)
         if !text.isEmpty { out.append(text) }
         rest = String(rest[end.upperBound...])

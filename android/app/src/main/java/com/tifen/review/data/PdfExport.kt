@@ -379,7 +379,10 @@ object SvgFigureDrawer {
                     drawPath(path)
                 }
                 "text" -> {
-                    val content = m.groupValues[4]
+                    // SVG 文本实体必须解码再绘制（B&#x27; → B′、pH&lt;4.6 → pH<4.6），
+                    // 此前原样 drawText 是合成套题 PDF 顶点乱码的根源。
+                    val content = Latex.decodeEntities(m.groupValues[4])
+                        .replace(Regex("([A-Za-z])'"), "$1′")
                     if (content.isNotBlank()) {
                         val p = Paint().apply {
                             color = parseColor(a["fill"]) ?: android.graphics.Color.BLACK

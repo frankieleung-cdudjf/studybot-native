@@ -185,7 +185,7 @@
    ]
   },
   {
-   "analysis": "A错误：由题意 x>0 且 1-x²≠0，解得 x>0 且 x≠1，函数 f(x) 的定义域为 (0,1)∪(1,+∞)。B正确：f(1/x)+f(x)=ln(1/x)+(1+(1/x)²)/(1-(1/x)²)+ln x+(1+x²)/(1-x²)=0。C错误：f'(x)=1/x+4x/(1-x²)²>0，函数 f(x) 在 (0,1) 和 (1,+∞) 上单调递增。D正确：f(e)=2/(1-e²)<0，f(e²)=(3-e⁴)/(1-e⁴)>0，所以存在唯一的 x₀∈(e,e²)，使得 f(x₀)=0；由 B 可知 f(1/x₀)=-f(x₀)=0，1/x₀∈(1/e²,1/e)，因此函数 f(x) 有两个不同的零点 x₁，x₂，不妨设 x₁=1/x₀，x₂=x₀，则 x₁x₂=1。故选BD。",
+   "analysis": "A错误：由题意 x>0 且 1-x²≠0，解得 x>0 且 x≠1，函数 f(x) 的定义域为 (0,1)∪(1,+∞)。B正确：f(1/x)+f(x)=ln(1/x)+(1+(1/x)²)/(1-(1/x)²)+ln x+(1+x²)/(1-x²)=0。C错误：f′(x)=1/x+4x/(1-x²)²>0，函数 f(x) 在 (0,1) 和 (1,+∞) 上单调递增。D正确：f(e)=2/(1-e²)<0，f(e²)=(3-e⁴)/(1-e⁴)>0，所以存在唯一的 x₀∈(e,e²)，使得 f(x₀)=0；由 B 可知 f(1/x₀)=-f(x₀)=0，1/x₀∈(1/e²,1/e)，因此函数 f(x) 有两个不同的零点 x₁，x₂，不妨设 x₁=1/x₀，x₂=x₀，则 x₁x₂=1。故选BD。",
    "answer": "BD",
    "id": "2026-YL-MOCK-MATH-10",
    "no": 10,
@@ -308,7 +308,7 @@
    ]
   },
   {
-   "analysis": "参考答案8。g'(x)=3x²-12x，g''(x)=6x-12，令g''(x)=0得x=2，g(2)=1，对称中心为(2,1)，g(x)+g(4-x)=2。a_1+…+a_8两两配对和为4，共4对，每对g值之和为2，总和为8。",
+   "analysis": "参考答案8。g′(x)=3x²-12x，g′'(x)=6x-12，令g′'(x)=0得x=2，g(2)=1，对称中心为(2,1)，g(x)+g(4-x)=2。a_1+…+a_8两两配对和为4，共4对，每对g值之和为2，总和为8。",
    "answer": "8",
    "id": "mock-2026-yulin-math-14",
    "no": 14,
@@ -317,7 +317,7 @@
    "province": "陕西省榆林市",
    "score": 5,
    "source": "2026年陕西省榆林市高三数学模拟卷（四模）第14题",
-   "stem": "14. 对于三次函数f(x)=ax³+bx²+cx+d（a≠0），给出定义：设f'(x)是函数f(x)的导函数，f''(x)是函数f'(x)的导函数，若方程f''(x)=0有实数解x0，则称点(x0,f(x0))为函数f(x)的拐点。研究发现，任何三次函数f(x)都有拐点，又有对称中心，且拐点就是对称中心。设g(x)=x³-6x²+17，数列{a_n}的通项公式为a_n=-2n+11，则Σ(i=1到8)g(a_i)=________。",
+   "stem": "14. 对于三次函数f(x)=ax³+bx²+cx+d（a≠0），给出定义：设f′(x)是函数f(x)的导函数，f′'(x)是函数f′(x)的导函数，若方程f′'(x)=0有实数解x₀，则称点(x₀,f(x₀))为函数f(x)的拐点。研究发现，任何三次函数f(x)都有拐点，又有对称中心，且拐点就是对称中心。设g(x)=x³-6x²+17，数列{a_n}的通项公式为a_n=-2n+11，则Σ(i=1到8)g(a_i)=________。",
    "subject": "数学",
    "tags": [
     "函数对称性",
@@ -408,7 +408,7 @@
    "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"103.3\" y1=\"152.5\" x2=\"245.3\" y2=\"152.5\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"283.7\" y1=\"71.2\" x2=\"245.3\" y2=\"152.5\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"38.0\" y1=\"190.8\" x2=\"245.3\" y2=\"152.5\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"322.0\" y1=\"190.8\" x2=\"38.0\" y2=\"190.8\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"38.0\" y1=\"190.8\" x2=\"103.3\" y2=\"152.5\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"245.3\" y1=\"152.5\" x2=\"322.0\" y2=\"190.8\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"283.7\" y1=\"71.2\" x2=\"322.0\" y2=\"190.8\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"283.7\" y1=\"71.2\" x2=\"38.0\" y2=\"190.8\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"283.7\" y1=\"71.2\" x2=\"103.3\" y2=\"152.5\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"334.4\" y=\"198.7\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">A</text><text x=\"25.4\" y=\"197.9\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">B</text><text x=\"90.3\" y=\"156.6\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">C</text><text x=\"258.3\" y=\"156.7\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">D</text><text x=\"293.1\" y=\"66.3\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">P</text></svg>"
   },
   {
-   "analysis": "(1) 当 a=1/e 时，f(x)=(1/e)eˣ-x，定义域为 R，f'(x)=(eˣ-e)/e。当 x<1 时 f'(x)<0，f(x) 单调递减；当 x>1 时 f'(x)>0，f(x) 单调递增，因此 f(x)的最小值 f(x)min=f(1)=0。(2) f'(x)=aeˣ-1。当 a≤0 时 f'(x)<0，f(x) 在 R 上单调递减，无极小值，不符合题意；当 a>0 时，令 f'(x)=0，解得 x=ln(1/a)，当 x<ln(1/a) 时 f'(x)<0，当 x>ln(1/a) 时 f'(x)>0，因此 f(x) 有极小值，极小值为 f(ln(1/a))=1+ln a，故 g(a)=1+ln a。令 h(a)=e^a-1-(1+ln a)=e^a-ln a-2，则 h'(a)=e^a-1/a 在 (0,+∞) 上单调递增；h'(1/2)=√e-2<0，h'(1)=e-1>0，所以存在唯一的 x₀∈(1/2,1)，使得 h'(x₀)=0，e^x₀=1/x₀ 即 x₀=-ln x₀。当 a∈(0,x₀) 时 h'(a)<0，h(a) 单调递减；当 a∈(x₀,+∞) 时 h'(a)>0，h(a) 单调递增，因此 h(a)≥h(x₀)=e^x₀-ln x₀-2=1/x₀+x₀-2=(x₀-1)²/x₀>0，故 g(a)<e^a-1。",
+   "analysis": "(1) 当 a=1/e 时，f(x)=(1/e)eˣ-x，定义域为 R，f′(x)=(eˣ-e)/e。当 x<1 时 f′(x)<0，f(x) 单调递减；当 x>1 时 f′(x)>0，f(x) 单调递增，因此 f(x)的最小值 f(x)min=f(1)=0。(2) f′(x)=aeˣ-1。当 a≤0 时 f′(x)<0，f(x) 在 R 上单调递减，无极小值，不符合题意；当 a>0 时，令 f′(x)=0，解得 x=ln(1/a)，当 x<ln(1/a) 时 f′(x)<0，当 x>ln(1/a) 时 f′(x)>0，因此 f(x) 有极小值，极小值为 f(ln(1/a))=1+ln a，故 g(a)=1+ln a。令 h(a)=e^a-1-(1+ln a)=e^a-ln a-2，则 h′(a)=e^a-1/a 在 (0,+∞) 上单调递增；h′(1/2)=√e-2<0，h′(1)=e-1>0，所以存在唯一的 x₀∈(1/2,1)，使得 h′(x₀)=0，e^x₀=1/x₀ 即 x₀=-ln x₀。当 a∈(0,x₀) 时 h′(a)<0，h(a) 单调递减；当 a∈(x₀,+∞) 时 h′(a)>0，h(a) 单调递增，因此 h(a)≥h(x₀)=e^x₀-ln x₀-2=1/x₀+x₀-2=(x₀-1)²/x₀>0，故 g(a)<e^a-1。",
    "answer": "(1) 0；(2) 证明见解析",
    "id": "2026-YL-MOCK-MATH-17",
    "no": 17,

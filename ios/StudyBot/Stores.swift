@@ -1012,8 +1012,14 @@ enum SVGFigureDrawer {
                 }
                 paint(a)
             case "text":
-                let content = m.range(at: 4).location != NSNotFound
+                // SVG 文本实体必须解码再绘制（B&#x27; → B′、pH&lt;4.6 → pH<4.6），
+                // 此前原样 drawText 是合成套题 PDF 顶点乱码的根源。
+                let rawContent = m.range(at: 4).location != NSNotFound
                     ? ns.substring(with: m.range(at: 4)) : ""
+                let content = LatexRenderer.decodeEntities(rawContent)
+                    .replacingOccurrences(
+                        of: "([A-Za-z])'", with: "$1′",
+                        options: .regularExpression)
                 guard !content.isEmpty else { continue }
                 let size = CGFloat(Double(a["font-size"] ?? "") ?? 13)
                 let font = UIFont.systemFont(ofSize: size)
