@@ -1,0 +1,484 @@
+{
+ "answerNote": "2025年人教版高中物理选必二单元卷第一章B卷，无答案，全部答案逐题独立复算自制（解析注明）。原卷选择43分（单选7×4分、多选3×5分），非选择57分（11题6分、12题9分、13题12分、14题12分、15题18分），满分100分，时长推定75分钟。无跳过题。与A卷逐题比对无完全同题（第2题同为洛伦兹力演示仪但选项不同、第4题同为四仪器但组合不同，均保留并注明），故无重复删减。第15题第（3）问按首次沿Ox方向到达D点（一个变化周期）求解。",
+ "paper": {
+  "id": "mock-xhs10-phys-xuanbi2-ch1b",
+  "province": "全国",
+  "subject": "物理",
+  "year": 2025,
+  "duration": 75,
+  "totalScore": 100,
+  "title": "第一章 安培力与洛伦兹力（B卷）"
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS10-PHYS-XUANBI2-CH1B-01",
+   "paperId": "mock-xhs10-phys-xuanbi2-ch1b",
+   "no": 1,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2022·四川西昌·高二期末）如图所示为一圆形区域的匀强磁场，在O点处有一放射源，沿半径方向射出速率为v的不同带电粒子，其中带电粒子1从A点飞出磁场，带电粒子2从B点飞出磁场，不考虑带电粒子的重力，则（　）（图示：O为圆周最左点，圆心到A、B的连线与水平直径分别成60°）",
+   "options": [
+    "A. 带电粒子1的比荷与带电粒子2的比荷的比为1∶√3",
+    "B. 带电粒子1的比荷与带电粒子2的比荷的比为√3∶1",
+    "C. 带电粒子1与带电粒子2在磁场中运动时间的比为2∶3",
+    "D. 带电粒子1与带电粒子2在磁场中运动时间的比为1∶3"
+   ],
+   "answer": "B",
+   "analysis": "公式先行：r=mv/(qB)，q/m=v/(Br)。设磁场圆半径为R，弦OA=R、OB=√3R，两粒子轨迹圆心角均为60°，由弦长=2r·sin30°得r1=R、r2=√3R，比荷之比=r2∶r1=√3∶1，B对、A错。时间t=(60°/360°)·2πm/(qB)∝r，时间比1∶√3，C、D错。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "圆形有界磁场",
+    "比荷之比",
+    "弦长与半径",
+    "运动时间之比"
+   ],
+   "checkpointTags": [
+    "带电粒子在有界磁场中的运动",
+    "半径的确定与几何关系",
+    "轨迹的描绘与运动时间"
+   ],
+   "source": "2025年人教版高中物理选必二单元卷·第一章 安培力与洛伦兹力B卷第1题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><circle cx=\"180\" cy=\"115\" r=\"82\" stroke-dasharray=\"5 4\"/><path d=\"M135 65 L145 75 M145 65 L135 75\"/><path d=\"M135 100 L145 110 M145 100 L135 110\"/><path d=\"M135 135 L145 145 M145 135 L135 145\"/><path d=\"M175 65 L185 75 M185 65 L175 75\"/><path d=\"M175 100 L185 110 M185 100 L175 110\"/><path d=\"M175 135 L185 145 M185 135 L175 145\"/><path d=\"M215 65 L225 75 M225 65 L215 75\"/><path d=\"M215 100 L225 110 M225 100 L215 110\"/><path d=\"M215 135 L225 145 M225 135 L215 145\"/><line x1=\"98\" y1=\"115\" x2=\"262\" y2=\"115\" stroke-dasharray=\"4 3\"/><line x1=\"180\" y1=\"115\" x2=\"139\" y2=\"186\" stroke-dasharray=\"4 3\"/><line x1=\"180\" y1=\"115\" x2=\"221\" y2=\"186\" stroke-dasharray=\"4 3\"/><path d=\"M98 115 Q130 125 139 186\"/><path d=\"M98 115 Q170 135 221 186\"/><text x=\"78\" y=\"120\" font-size=\"13\" fill=\"#222\" stroke=\"none\">O</text><text x=\"128\" y=\"205\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"225\" y=\"205\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"120\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">1</text><text x=\"180\" y=\"165\" font-size=\"13\" fill=\"#222\" stroke=\"none\">2</text><text x=\"140\" y=\"108\" font-size=\"13\" fill=\"#222\" stroke=\"none\">60°</text><text x=\"195\" y=\"108\" font-size=\"13\" fill=\"#222\" stroke=\"none\">60°</text><text x=\"12\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">圆形匀强磁场B向里，O处沿半径射入，1从A、2从B飞出</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS10-PHYS-XUANBI2-CH1B-02",
+   "paperId": "mock-xhs10-phys-xuanbi2-ch1b",
+   "no": 2,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2022·安徽黄山·高二期末）如图为洛伦兹力演示仪的结构图，励磁线圈产生的匀强磁场方向垂直纸面向外，电子束由电子枪产生，其速度方向与磁场方向垂直。电子速度大小可通过电子枪的加速电压来控制，磁感应强度可通过励磁线圈的电流来调节。下列说法正确的是（　）",
+   "options": [
+    "A. 仅减小电子枪的加速电压，电子束径迹的半径变小",
+    "B. 仅增大电子枪的加速电压，电子做圆周运动的周期变大",
+    "C. 仅减小励磁线圈的电流，电子束径迹的半径变小",
+    "D. 仅增大励磁线圈的电流，电子做圆周运动的周期变大"
+   ],
+   "answer": "A",
+   "analysis": "公式先行：eU=½mv²，r=mv/(eB)，T=2πm/(eB)。加速电压减小、v减小、r减小，A对；周期与电压无关，B错；励磁电流减小、B减小、r增大，C错；励磁电流增大、B增大、T减小，D错。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "洛伦兹力演示仪",
+    "加速电压",
+    "轨迹半径",
+    "周期与磁场"
+   ],
+   "checkpointTags": [
+    "匀速圆周运动的半径与周期",
+    "加速电场与动能定理 qU=½mv²−½mv₀²",
+    "显像管与电子束的磁偏转"
+   ],
+   "source": "2025年人教版高中物理选必二单元卷·第一章 安培力与洛伦兹力B卷第2题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><circle cx=\"180\" cy=\"115\" r=\"78\"/><circle cx=\"180\" cy=\"115\" r=\"60\"/><text x=\"140\" y=\"75\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"140\" y=\"105\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"140\" y=\"135\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"170\" y=\"75\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"170\" y=\"105\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"170\" y=\"135\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"200\" y=\"75\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"200\" y=\"105\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"200\" y=\"135\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"230\" y=\"75\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"230\" y=\"105\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"230\" y=\"135\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><rect x=\"160\" y=\"168\" width=\"40\" height=\"18\"/><text x=\"172\" y=\"110\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B·</text><text x=\"70\" y=\"70\" font-size=\"13\" fill=\"#222\" stroke=\"none\">励磁线圈</text><text x=\"70\" y=\"115\" font-size=\"13\" fill=\"#222\" stroke=\"none\">玻璃泡</text><text x=\"70\" y=\"165\" font-size=\"13\" fill=\"#222\" stroke=\"none\">电子枪</text><text x=\"12\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">洛伦兹力演示仪，B垂直纸面向外</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS10-PHYS-XUANBI2-CH1B-03",
+   "paperId": "mock-xhs10-phys-xuanbi2-ch1b",
+   "no": 3,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2022·四川内江·高二期末）如图所示，两平行金属板P、Q水平放置，上极板带正电，下极板带负电，两极板间存在匀强电场和匀强磁场（图中未画出）。现有一个带电粒子在两平行板间，沿水平方向做匀速直线运动后，从O点垂直进入另一个垂直纸面向外的匀强磁场中，最后打在挡板MN上的A点（O点下方），不计粒子重力。下列说法正确的是（　）",
+   "options": [
+    "A. 金属板P、Q间的磁场垂直纸面向外",
+    "B. 只要具有相同动能的粒子都一定能在两平行板间做匀速直线运动",
+    "C. 另一个与该粒子具有相同比荷的带电粒子，在两平行板间也一定能做匀速直线运动",
+    "D. 若另一个带电粒子也能沿相同的轨迹运动，则它一定与该粒子具有相同的比荷"
+   ],
+   "answer": "D",
+   "analysis": "公式先行：速度选择器qE=qvB即v=E/B；磁场中r=mv/(qB)。粒子在右侧B向外磁场中向下偏转，故带正电；板间电场力向下，洛伦兹力须向上，板间磁场垂直纸面向里，A错。能否直行取决于速度大小与电性，与动能、比荷无必然关系，B、C错。轨迹相同则v相同且r相同，比荷相同，D对。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "速度选择器",
+    "电性判断",
+    "比荷相同",
+    "轨迹相同"
+   ],
+   "checkpointTags": [
+    "速度选择器",
+    "带电粒子在复合场中的直线与圆周运动",
+    "质谱仪的原理"
+   ],
+   "source": "2025年人教版高中物理选必二单元卷·第一章 安培力与洛伦兹力B卷第3题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"55\" y1=\"85\" x2=\"150\" y2=\"85\"/><line x1=\"55\" y1=\"125\" x2=\"150\" y2=\"125\"/><line x1=\"170\" y1=\"40\" x2=\"170\" y2=\"195\"/><text x=\"195\" y=\"65\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"195\" y=\"100\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"195\" y=\"135\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"195\" y=\"170\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"230\" y=\"65\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"230\" y=\"100\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"230\" y=\"135\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"230\" y=\"170\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"265\" y=\"65\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"265\" y=\"100\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"265\" y=\"135\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"265\" y=\"170\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"300\" y=\"65\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"300\" y=\"100\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"300\" y=\"135\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><text x=\"300\" y=\"170\" font-size=\"18\" fill=\"#222\" stroke=\"none\">·</text><line x1=\"70\" y1=\"105\" x2=\"145\" y2=\"105\"/><path d=\"M132 99 L147 105 L132 111\"/><text x=\"45\" y=\"80\" font-size=\"13\" fill=\"#222\" stroke=\"none\">P +</text><text x=\"45\" y=\"145\" font-size=\"13\" fill=\"#222\" stroke=\"none\">Q −</text><text x=\"160\" y=\"35\" font-size=\"13\" fill=\"#222\" stroke=\"none\">M</text><text x=\"160\" y=\"212\" font-size=\"13\" fill=\"#222\" stroke=\"none\">N</text><text x=\"155\" y=\"105\" font-size=\"13\" fill=\"#222\" stroke=\"none\">O</text><text x=\"155\" y=\"175\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"12\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">平行板P、Q间速度选择器，右侧B向外，打在MN上A点</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS10-PHYS-XUANBI2-CH1B-04",
+   "paperId": "mock-xhs10-phys-xuanbi2-ch1b",
+   "no": 4,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2022·广东茂名·高二期末）如图所示，甲、乙、丙、丁四图是四种仪器的结构示意图，下列说法正确的是（　）（甲回旋加速器、乙静电除尘装置、丙磁电式电表、丁磁流体发电机）",
+   "options": [
+    "A. 图甲是回旋加速器，当在两缝隙处所加电压越大，粒子从出口处出来的速度也越大",
+    "B. 图乙是静电除尘装置，A应接高压电的正极，B接高压电的负极",
+    "C. 图丙是磁电式电表，指针偏转是通电线圈受安培力作用的结果",
+    "D. 图丁是磁流体发电机，当闭合开关S时，电流由b经电阻R流向a"
+   ],
+   "answer": "C",
+   "analysis": "公式先行：回旋加速器最大速度由qB R=mv决定、与加速电压无关，A错；静电除尘中央电极A接负高压、外壳B接正极（接地），B错；磁电式电表靠安培力矩偏转，C对；丁图正离子偏向A板、a电势高，电流由a经R流向b，D错。选C。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "回旋加速器",
+    "静电除尘",
+    "磁电式电表",
+    "磁流体发电机"
+   ],
+   "checkpointTags": [
+    "回旋加速器的局限与改进",
+    "磁电式电流表的工作原理",
+    "磁流体发电机"
+   ],
+   "source": "2025年人教版高中物理选必二单元卷·第一章 安培力与洛伦兹力B卷第4题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><circle cx=\"70\" cy=\"105\" r=\"45\"/><text x=\"25\" y=\"175\" font-size=\"11\" fill=\"#222\" stroke=\"none\">甲 回旋加速器</text><rect x=\"130\" y=\"55\" width=\"55\" height=\"100\"/><text x=\"125\" y=\"175\" font-size=\"11\" fill=\"#222\" stroke=\"none\">乙 静电除尘</text><rect x=\"205\" y=\"60\" width=\"45\" height=\"95\"/><text x=\"200\" y=\"175\" font-size=\"11\" fill=\"#222\" stroke=\"none\">丙 磁电式电表</text><rect x=\"270\" y=\"80\" width=\"70\" height=\"45\"/><text x=\"275\" y=\"175\" font-size=\"11\" fill=\"#222\" stroke=\"none\">丁 磁流体发电机</text><text x=\"12\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">四种仪器结构示意图</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS10-PHYS-XUANBI2-CH1B-05",
+   "paperId": "mock-xhs10-phys-xuanbi2-ch1b",
+   "no": 5,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2022·广东·模拟预测）如图所示，正方形abcd的四个顶角各有一根垂直于正方形平面的细长直导线，通有大小相同的电流，相邻导线电流方向相反，O为正方形的中心，下列说法正确的是（　）",
+   "options": [
+    "A. 四根导线受到的安培力均垂直于导线指向O",
+    "B. 过a、b点的两根导线受到的安培力等大反向",
+    "C. 过a、c点的两根导线受到的安培力等大反向",
+    "D. 过a、d点的两根导线受到的安培力等大反向"
+   ],
+   "answer": "C",
+   "analysis": "公式先行：同向电流相吸、反向相斥，力大小与距离成反比。以a为例：受b、d斥力与c引力合力沿对角线背离O，A错。由对称性对角导线a、c（及b、d）受力等大反向，相邻导线受力方向互相垂直、不反向，C对，B、D错。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "四根平行导线",
+    "安培力合成",
+    "对称性",
+    "同吸反斥"
+   ],
+   "checkpointTags": [
+    "两平行通电导线之间的相互作用",
+    "安培力的大小",
+    "磁感应强度是矢量及其叠加"
+   ],
+   "source": "2025年人教版高中物理选必二单元卷·第一章 安培力与洛伦兹力B卷第5题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"120\" y=\"55\" width=\"120\" height=\"120\" stroke-dasharray=\"5 4\"/><circle cx=\"180\" cy=\"115\" r=\"3\" fill=\"#222\"/><text x=\"105\" y=\"55\" font-size=\"13\" fill=\"#222\" stroke=\"none\">a</text><text x=\"245\" y=\"55\" font-size=\"13\" fill=\"#222\" stroke=\"none\">b</text><text x=\"245\" y=\"190\" font-size=\"13\" fill=\"#222\" stroke=\"none\">c</text><text x=\"105\" y=\"190\" font-size=\"13\" fill=\"#222\" stroke=\"none\">d</text><text x=\"188\" y=\"120\" font-size=\"13\" fill=\"#222\" stroke=\"none\">O</text><text x=\"95\" y=\"40\" font-size=\"13\" fill=\"#222\" stroke=\"none\">I↗</text><text x=\"235\" y=\"40\" font-size=\"13\" fill=\"#222\" stroke=\"none\">I↙</text><text x=\"235\" y=\"210\" font-size=\"13\" fill=\"#222\" stroke=\"none\">I↗</text><text x=\"95\" y=\"210\" font-size=\"13\" fill=\"#222\" stroke=\"none\">I↙</text><text x=\"12\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">正方形abcd四顶角长直导线，相邻电流反向、对角同向</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS10-PHYS-XUANBI2-CH1B-06",
+   "paperId": "mock-xhs10-phys-xuanbi2-ch1b",
+   "no": 6,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2021·吉林·长春十一高高二阶段练习）如图是水平放置的电子射线管和马蹄形磁铁的示意图。P、Q接电源两极后，电子射线由P极向Q极射出，在荧光屏上会看到一条亮线，下列说法正确的是（　）（磁铁N极在管一侧、S极在另一侧，磁场垂直于电子束）",
+   "options": [
+    "A. P接电源的正极，射线向上偏转",
+    "B. P接电源的正极，射线向下偏转",
+    "C. P接电源的负极，射线向上偏转",
+    "D. P接电源的负极，射线向下偏转"
+   ],
+   "answer": "D",
+   "analysis": "公式先行：F=−e·v×B。电子由P射出，P为阴极、接电源负极；磁场由N极指向S极垂直于电子束，由左手定则（负电荷反向）电子向下偏转，选D。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "电子射线管",
+    "阴极接负极",
+    "马蹄形磁铁",
+    "电子偏转方向"
+   ],
+   "checkpointTags": [
+    "洛伦兹力的方向",
+    "显像管与电子束的磁偏转",
+    "磁感线的定义与特点"
+   ],
+   "source": "2025年人教版高中物理选必二单元卷·第一章 安培力与洛伦兹力B卷第6题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M70 95 H285 L315 115 L285 135 H70 Z\"/><path d=\"M130 150 V195 A45 45 0 0 0 220 195 V150\"/><text x=\"45\" y=\"100\" font-size=\"13\" fill=\"#222\" stroke=\"none\">P</text><text x=\"320\" y=\"120\" font-size=\"13\" fill=\"#222\" stroke=\"none\">Q</text><text x=\"105\" y=\"155\" font-size=\"13\" fill=\"#222\" stroke=\"none\">N</text><text x=\"228\" y=\"155\" font-size=\"13\" fill=\"#222\" stroke=\"none\">S</text><text x=\"150\" y=\"90\" font-size=\"13\" fill=\"#222\" stroke=\"none\">电子束</text><text x=\"12\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">电子射线管P→Q，马蹄形磁铁N、S极在管两侧</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS10-PHYS-XUANBI2-CH1B-07",
+   "paperId": "mock-xhs10-phys-xuanbi2-ch1b",
+   "no": 7,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2022·贵州·三穗县民族高级中学高二期末）如图所示，两平行光滑无限长导轨所在的平面与水平面夹角为θ，导轨的一端接有电动势为E、内阻不计的直流电源，两导轨间的距离为L，在导轨所在空间内分布着方向垂直于导轨所在平面向上的匀强磁场，一个质量为m的导体棒ab恰好静止在金属导轨上，导体棒与金属导轨垂直且接触良好，导体棒的电阻为R，金属导轨电阻不计，现把磁场的方向改为竖直向上，磁感应强度大小保持不变，则（　）",
+   "options": [
+    "A. 磁场的磁感应强度大小为mgRsinθ/(EL)",
+    "B. 导体棒仍保持静止",
+    "C. 导体棒沿导轨下滑，最终静止",
+    "D. 运动过程导体棒的最大加速度为gsinθ"
+   ],
+   "answer": "A",
+   "analysis": "公式先行：I=E/R，BIL=mgsinθ，得B=mgRsinθ/(EL)，A对。磁场改竖直向上后安培力水平，沿导轨分量BILcosθ=mgsinθcosθ<mgsinθ，棒下滑，B错；下滑时感应电动势使电流增大、安培力增大，最终匀速而非静止，C错；初始加速度gsinθ(1−cosθ)<gsinθ且为最大，D错。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "倾斜导轨导体棒",
+    "安培力平衡",
+    "磁场方向改变",
+    "感应电动势"
+   ],
+   "checkpointTags": [
+    "安培力作用下导体的平衡问题",
+    "安培力的大小",
+    "感应电路的等效与分析"
+   ],
+   "source": "2025年人教版高中物理选必二单元卷·第一章 安培力与洛伦兹力B卷第7题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M55 185 L275 75\"/><path d=\"M95 205 L315 95\"/><line x1=\"150\" y1=\"140\" x2=\"190\" y2=\"160\"/><path d=\"M275 75 H315 V95\"/><line x1=\"175\" y1=\"150\" x2=\"145\" y2=\"90\"/><path d=\"M138 102 L143 88 L153 99\"/><text x=\"135\" y=\"135\" font-size=\"13\" fill=\"#222\" stroke=\"none\">a</text><text x=\"195\" y=\"175\" font-size=\"13\" fill=\"#222\" stroke=\"none\">b</text><text x=\"120\" y=\"95\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"300\" y=\"70\" font-size=\"13\" fill=\"#222\" stroke=\"none\">E</text><text x=\"60\" y=\"205\" font-size=\"13\" fill=\"#222\" stroke=\"none\">θ</text><text x=\"12\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">倾斜导轨θ，导体棒ab，B垂直导轨平面向上</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS10-PHYS-XUANBI2-CH1B-08",
+   "paperId": "mock-xhs10-phys-xuanbi2-ch1b",
+   "no": 8,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2021·云南·昆明八中高二期中）如图所示，长度均为L的直导线a和b平行放置。当a导线通有电流强度为I，b导线通有电流强度为2I，且方向相反的电流时，a导线受到磁场力大小为F1，b导线受到的磁场力大小为F2，a通电导线的电流在b导线处产生的磁感应强度大小B1，b通电导线的电流在a导线处产生的磁感应强度大小B2。则下列关系成立的是（　）",
+   "options": [
+    "A. F1>F2",
+    "B. F1=F2",
+    "C. B1<B2",
+    "D. B1=B2"
+   ],
+   "answer": "BC",
+   "analysis": "公式先行：F=BIL，B∝I。a、b间作用力是作用力与反作用力，F1=F2，B对、A错；b电流大，在a处产生的B2大于a在b处产生的B1，C对、D错。选BC。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "平行导线作用力",
+    "牛顿第三定律",
+    "磁感应强度与电流",
+    "反向电流"
+   ],
+   "checkpointTags": [
+    "两平行通电导线之间的相互作用",
+    "安培力的大小",
+    "电流的磁效应与奥斯特实验"
+   ],
+   "source": "2025年人教版高中物理选必二单元卷·第一章 安培力与洛伦兹力B卷第8题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"70\" y1=\"85\" x2=\"300\" y2=\"85\"/><path d=\"M270 79 L288 85 L270 91\"/><line x1=\"70\" y1=\"150\" x2=\"300\" y2=\"150\"/><path d=\"M100 144 L82 150 L100 156\"/><text x=\"45\" y=\"90\" font-size=\"13\" fill=\"#222\" stroke=\"none\">a</text><text x=\"45\" y=\"155\" font-size=\"13\" fill=\"#222\" stroke=\"none\">b</text><text x=\"240\" y=\"72\" font-size=\"13\" fill=\"#222\" stroke=\"none\">I</text><text x=\"105\" y=\"175\" font-size=\"13\" fill=\"#222\" stroke=\"none\">2I</text><text x=\"12\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">a电流I向右，b电流2I向左</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS10-PHYS-XUANBI2-CH1B-09",
+   "paperId": "mock-xhs10-phys-xuanbi2-ch1b",
+   "no": 9,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2022·内蒙古·呼和浩特市第一中学高二期末）2020年爆发了新冠肺炎疫情，新冠病毒传播能力非常强，在医院中需要用到呼吸机和血流计检测患者身体情况。血流计原理可以简化为如图所示模型，血液内含有少量正、负离子，从直径为d的血管右侧流入，左侧流出。流量值Q等于单位时间通过横截面的液体的体积。空间有垂直纸面向里、磁感应强度大小为B的匀强磁场，M、N两点之间可以用电极测出电压U。下列说法正确的是（　）",
+   "options": [
+    "A. 离子所受洛伦兹力方向由M指向N",
+    "B. 血液中正离子多时，M点的电势低于N点的电势",
+    "C. 血液中负离子多时，M点的电势低于N点的电势",
+    "D. 血液流量Q=πUd/(4B)"
+   ],
+   "answer": "BCD",
+   "analysis": "公式先行：qU/d=qvB得v=U/(Bd)，Q=v·πd²/4=πUd/(4B)，D对。血液向左流、B向里，正离子受洛伦兹力向下偏向N、负离子向上偏向M，M电势低于N，B、C对；正、负离子洛伦兹力方向相反，A错。选BCD。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "血流计",
+    "洛伦兹力偏转",
+    "电势高低",
+    "流量计算"
+   ],
+   "checkpointTags": [
+    "电磁流量计",
+    "洛伦兹力的方向",
+    "霍尔效应"
+   ],
+   "source": "2025年人教版高中物理选必二单元卷·第一章 安培力与洛伦兹力B卷第9题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M85 50 L95 60 M95 50 L85 60\"/><path d=\"M85 100 L95 110 M95 100 L85 110\"/><path d=\"M85 150 L95 160 M95 150 L85 160\"/><path d=\"M135 50 L145 60 M145 50 L135 60\"/><path d=\"M135 100 L145 110 M145 100 L135 110\"/><path d=\"M135 150 L145 160 M145 150 L135 160\"/><path d=\"M185 50 L195 60 M195 50 L185 60\"/><path d=\"M185 100 L195 110 M195 100 L185 110\"/><path d=\"M185 150 L195 160 M195 150 L185 160\"/><path d=\"M235 50 L245 60 M245 50 L235 60\"/><path d=\"M235 100 L245 110 M245 100 L235 110\"/><path d=\"M235 150 L245 160 M245 150 L235 160\"/><path d=\"M285 50 L295 60 M295 50 L285 60\"/><path d=\"M285 100 L295 110 M295 100 L285 110\"/><path d=\"M285 150 L295 160 M295 150 L285 160\"/><rect x=\"75\" y=\"80\" width=\"230\" height=\"65\" rx=\"16\"/><line x1=\"255\" y1=\"112\" x2=\"145\" y2=\"112\"/><path d=\"M160 106 L144 112 L160 118\"/><text x=\"185\" y=\"78\" font-size=\"13\" fill=\"#222\" stroke=\"none\">M</text><text x=\"185\" y=\"162\" font-size=\"13\" fill=\"#222\" stroke=\"none\">N</text><text x=\"150\" y=\"102\" font-size=\"13\" fill=\"#222\" stroke=\"none\">v</text><text x=\"310\" y=\"118\" font-size=\"13\" fill=\"#222\" stroke=\"none\">d</text><text x=\"12\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">血管直径d，血液向左流动，B垂直纸面向里，M上N下</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS10-PHYS-XUANBI2-CH1B-10",
+   "paperId": "mock-xhs10-phys-xuanbi2-ch1b",
+   "no": 10,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2022·广西钦州·高二期末）如图所示，在MNOP中有一垂直纸面向里匀强磁场，质量和电荷量都相等的带电粒子a、b、c以不同的速率从O点沿垂直于PQ的方向射入磁场，图中实线是它们的轨迹。已知O是PQ的中点，不计粒子重力，下列说法中正确的是（　）",
+   "options": [
+    "A. 粒子a带正电，粒子b、c带负电",
+    "B. 粒子c在磁场中运动的时间最长",
+    "C. 粒子a在磁场中运动的周期最小",
+    "D. 射入磁场时粒子a的速率最小"
+   ],
+   "answer": "B",
+   "analysis": "公式先行：r=mv/(|q|B)，T=2πm/(|q|B)。向上入射、B向里，向右偏转的b、c带正电，向左偏转的a带负电，A错；三者周期相同，C错；c轨迹半径最小、速率最小，D错；c转过半圆、时间T/2最长，B对。选B。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "矩形有界磁场",
+    "电性判断",
+    "周期相同",
+    "半圆时间最长"
+   ],
+   "checkpointTags": [
+    "带电粒子在有界磁场中的运动",
+    "洛伦兹力的方向",
+    "轨迹的描绘与运动时间"
+   ],
+   "source": "2025年人教版高中物理选必二单元卷·第一章 安培力与洛伦兹力B卷第10题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"95\" y=\"45\" width=\"190\" height=\"145\" stroke-dasharray=\"5 4\"/><path d=\"M125 70 L135 80 M135 70 L125 80\"/><path d=\"M125 110 L135 120 M135 110 L125 120\"/><path d=\"M125 150 L135 160 M135 150 L125 160\"/><path d=\"M170 70 L180 80 M180 70 L170 80\"/><path d=\"M170 110 L180 120 M180 110 L170 120\"/><path d=\"M170 150 L180 160 M180 150 L170 160\"/><path d=\"M215 70 L225 80 M225 70 L215 80\"/><path d=\"M215 110 L225 120 M225 110 L215 120\"/><path d=\"M215 150 L225 160 M225 150 L215 160\"/><path d=\"M255 70 L265 80 M265 70 L255 80\"/><path d=\"M255 110 L265 120 M265 110 L255 120\"/><path d=\"M255 150 L265 160 M265 150 L255 160\"/><path d=\"M190 190 Q140 120 95 85\"/><path d=\"M190 190 Q215 105 275 48\"/><path d=\"M190 190 A47 47 0 0 1 285 190\"/><text x=\"80\" y=\"42\" font-size=\"13\" fill=\"#222\" stroke=\"none\">M</text><text x=\"288\" y=\"42\" font-size=\"13\" fill=\"#222\" stroke=\"none\">N</text><text x=\"80\" y=\"208\" font-size=\"13\" fill=\"#222\" stroke=\"none\">P</text><text x=\"288\" y=\"208\" font-size=\"13\" fill=\"#222\" stroke=\"none\">Q</text><text x=\"182\" y=\"208\" font-size=\"13\" fill=\"#222\" stroke=\"none\">O</text><text x=\"130\" y=\"95\" font-size=\"13\" fill=\"#222\" stroke=\"none\">a</text><text x=\"215\" y=\"95\" font-size=\"13\" fill=\"#222\" stroke=\"none\">b</text><text x=\"235\" y=\"160\" font-size=\"13\" fill=\"#222\" stroke=\"none\">c</text><text x=\"12\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">MNOP中B向里，O为PQ中点，a、b、c轨迹如图所示</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS10-PHYS-XUANBI2-CH1B-11",
+   "paperId": "mock-xhs10-phys-xuanbi2-ch1b",
+   "no": 11,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "实验",
+   "score": 6,
+   "stem": "（6分）（2020·福建·泉州第十六中学高二期中）如图所示是“探究影响通电导线受力的因素”的实验装置图，三块相同的蹄形磁铁并列放置，可以认为磁极间的磁场是均匀的。实验时，先保持导体棒通电部分的长度不变，改变电流的大小；然后保持电流的大小不变，改变导体棒通电部分的长度。每次实验导体棒在场内同一位置平衡时，悬线与竖直方向的夹角记为θ。（1）下列说法正确的是：____。A. 该实验探究了电流大小以及磁感应强度大小对安培力的影响 B. 该实验探究了磁感应强度大小以及通电导体棒长度对安培力的影响 C. 如果想增大θ，可以把磁铁的N极和S极对调 D. 如果想减小θ，可以把接入电路的导体棒从①、④两端换成②、③两端（2）若把电流为I且接通②、③时，导体棒受到的安培力记为F；则当电流减半且接通①、④时，导体棒的安培力为：____。（3）本实验采用的研究方法是：____。",
+   "options": [],
+   "answer": "（1）D；（2）1.5F（3F/2）；（3）控制变量法。",
+   "analysis": "公式先行：F=BIL，tanθ=F/(mg)。实验改变I与L、未改变B，A、B错；对调磁极只改变偏转方向、θ大小不变，C错；接②③通电长度变短、F减小、θ减小，D对。接②③长度为一块磁铁宽、接①④为三块，电流减半且长度变为3倍，F′=(I/2)·B·3L=1.5F。研究方法为控制变量法。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "探究安培力因素",
+    "控制变量法",
+    "通电长度",
+    "悬线偏角"
+   ],
+   "checkpointTags": [
+    "安培力的大小",
+    "安培力作用下导体的平衡问题",
+    "安培力的方向——左手定则"
+   ],
+   "source": "2025年人教版高中物理选必二单元卷·第一章 安培力与洛伦兹力B卷第11题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M70 150 H300 L270 95 H100 Z\"/><line x1=\"105\" y1=\"55\" x2=\"105\" y2=\"150\"/><line x1=\"205\" y1=\"55\" x2=\"205\" y2=\"150\"/><line x1=\"240\" y1=\"55\" x2=\"240\" y2=\"150\"/><line x1=\"285\" y1=\"55\" x2=\"285\" y2=\"150\"/><text x=\"95\" y=\"48\" font-size=\"13\" fill=\"#222\" stroke=\"none\">①</text><text x=\"195\" y=\"48\" font-size=\"13\" fill=\"#222\" stroke=\"none\">②</text><text x=\"230\" y=\"48\" font-size=\"13\" fill=\"#222\" stroke=\"none\">③</text><text x=\"275\" y=\"48\" font-size=\"13\" fill=\"#222\" stroke=\"none\">④</text><text x=\"60\" y=\"175\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"292\" y=\"145\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"150\" y=\"175\" font-size=\"13\" fill=\"#222\" stroke=\"none\">S S S</text><text x=\"12\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">三块蹄形磁铁并列，导体棒AB，接①④或②③</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS10-PHYS-XUANBI2-CH1B-12",
+   "paperId": "mock-xhs10-phys-xuanbi2-ch1b",
+   "no": 12,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "实验",
+   "score": 9,
+   "stem": "（9分）（2021·全国·高二课时练习）如图所示，虚线框内存在一沿水平方向、且与纸面垂直的匀强磁场。现通过测量通电导线在磁场中所受的安培力，来测量磁场的磁感应强度大小，并判定其方向。所用部分器材已在图中给出，其中D为位于纸面内的U形金属框，其底边水平，两侧边竖直且等长；E为直流电源；R为电阻箱；A为电流表；S为开关，此外还有细沙、天平、米尺和若干轻质导线，实验电路图如图所示。（1）完成下列主要实验步骤中的填空。①按图接线。②保持开关S断开，在托盘内加入适量细沙，使D处于平衡状态，然后用天平称出细沙质量m1。③闭合开关S，调节R的值使电流大小适当，在托盘内重新加入适量细沙，使D重新处于平衡状态；然后读出____，并用天平称出____。④用米尺测量____。（2）用测量的物理量和重力加速度g表示磁感应强度的大小，可以得出B=____。（3）判定磁感应强度方向的方法是：若____，磁感应强度方向垂直纸面向外；反之，磁感应强度方向垂直纸面向里。",
+   "options": [],
+   "answer": "（1）③电流表示数I；此时托盘内细沙的质量m2。④U形金属框D底边的长度L。（2）B=|m2−m1|g/(IL)。（3）m2>m1（通电后需增加细沙才能平衡）。",
+   "analysis": "公式先行：|m2−m1|g=BIL。两侧边安培力等大反向抵消，只有底边安培力竖直；底边电流向左，B向外时安培力向上、需加沙，m2>m1。由此B=|m2−m1|g/(IL)。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "测磁感应强度实验",
+    "U形金属框",
+    "安培力平衡重力",
+    "方向判定"
+   ],
+   "checkpointTags": [
+    "安培力的大小",
+    "安培力的方向——左手定则",
+    "安培力作用下导体的平衡问题"
+   ],
+   "source": "2025年人教版高中物理选必二单元卷·第一章 安培力与洛伦兹力B卷第12题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M150 70 V175 H225 V70\" stroke-width=\"4\"/><rect x=\"125\" y=\"55\" width=\"125\" height=\"145\" stroke-dasharray=\"5 4\"/><circle cx=\"80\" cy=\"70\" r=\"17\"/><rect x=\"45\" y=\"105\" width=\"55\" height=\"18\"/><path d=\"M80 87 V105 M100 114 H130 V70 M150 70 H97\"/><path d=\"M225 70 L285 45 V130\"/><path d=\"M265 130 H305 L285 160 Z\"/><text x=\"72\" y=\"77\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"58\" y=\"100\" font-size=\"13\" fill=\"#222\" stroke=\"none\">R</text><text x=\"180\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">D</text><text x=\"292\" y=\"180\" font-size=\"13\" fill=\"#222\" stroke=\"none\">托盘</text><text x=\"12\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">U形金属框D在虚线磁场中，电路含电源E、开关S、电阻箱R、电流表A</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS10-PHYS-XUANBI2-CH1B-13",
+   "paperId": "mock-xhs10-phys-xuanbi2-ch1b",
+   "no": 13,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "（12分）（2021·河北·沧州市一中高二阶段练习）如图所示，光滑的平行导轨与水平面的夹角为θ=37°，两平行导轨间距为L=1m，整个装置处在竖直向上的匀强磁场中。导轨中接入电动势为E=4.5V、内阻为r=0.5Ω的直流电源，电路中有一阻值为R=1Ω的电阻，其余电阻不计。将质量为m=0.4kg，长度也为L的导体棒放在平行导轨上恰好处于静止状态，（取g=10m/s²，sin37°=0.60，cos37°=0.80），求：（1）匀强磁场的磁感应强度为多大？（2）若突然将匀强磁场的方向变为垂直导轨平面向上，求此时导体棒的加速度大小及方向。",
+   "options": [],
+   "answer": "（1）1T；（2）1.5m/s²，方向沿导轨向上。",
+   "analysis": "公式先行：I=E/(R+r)=4.5/1.5A=3A。安培力水平，沿导轨分量平衡重力分量：BILcos37°=mgsin37°，B=0.4×10×0.60/(3×1×0.80)T=1T。磁场改垂直导轨平面向上后安培力沿导轨向上，F=BIL=3N，mgsin37°=2.4N，a=(3−2.4)/0.4m/s²=1.5m/s²，沿导轨向上。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "倾斜导轨平衡",
+    "竖直磁场",
+    "安培力分量",
+    "加速度计算"
+   ],
+   "checkpointTags": [
+    "安培力作用下导体的平衡问题",
+    "安培力的大小",
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导"
+   ],
+   "source": "2025年人教版高中物理选必二单元卷·第一章 安培力与洛伦兹力B卷第13题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M55 190 L285 80\"/><path d=\"M95 210 L325 100\"/><line x1=\"165\" y1=\"145\" x2=\"205\" y2=\"165\"/><line x1=\"185\" y1=\"155\" x2=\"185\" y2=\"80\"/><path d=\"M179 92 L185 78 L191 92\"/><text x=\"150\" y=\"140\" font-size=\"13\" fill=\"#222\" stroke=\"none\">a</text><text x=\"210\" y=\"180\" font-size=\"13\" fill=\"#222\" stroke=\"none\">b</text><text x=\"192\" y=\"95\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"60\" y=\"210\" font-size=\"13\" fill=\"#222\" stroke=\"none\">θ=37°</text><text x=\"285\" y=\"70\" font-size=\"13\" fill=\"#222\" stroke=\"none\">E r R</text><text x=\"12\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">倾斜导轨37°，导体棒长L=1m，B竖直向上</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS10-PHYS-XUANBI2-CH1B-14",
+   "paperId": "mock-xhs10-phys-xuanbi2-ch1b",
+   "no": 14,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "（12分）（2022·江西赣州·高二期末）如图所示，在直角坐标系xOy平面内的0≤x≤3a区域内存在与坐标平面垂直的匀强磁场，磁感应强度大小为B，在t=0时刻，从原点O发射一束等速率的同种带电粒子，粒子的速度方向与y轴正方向的夹角分布在0°~90°范围内，其中沿y轴正方向发射的粒子在t=t0时刻刚好从磁场右边界上点P(3a,√3a)离开磁场，不计粒子重力，不考虑粒子间的碰撞，求：（1）带电粒子的比荷；（2）带电粒子的发射速率；（3）带电粒子在磁场中运动的最长时间。",
+   "options": [],
+   "answer": "（1）q/m=2π/(3Bt0)；（2）v=4πa/(3t0)；（3）2t0。",
+   "analysis": "公式先行：r=mv/(qB)，T=2πm/(qB)。沿+y粒子圆心在x轴上，由P点坐标得r=2a、圆心角120°，t0=T/3，得q/m=2π/(3Bt0)，v=qBr/m=4πa/(3t0)。入射角与+y成60°的粒子轨迹与右边界相切后返回从左边界射出，圆心角240°，时间最长为2T/3=2t0。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "条形磁场",
+    "比荷计算",
+    "发射速率",
+    "最长运动时间"
+   ],
+   "checkpointTags": [
+    "带电粒子在有界磁场中的运动",
+    "圆心的确定",
+    "临界问题与多解问题"
+   ],
+   "source": "2025年人教版高中物理选必二单元卷·第一章 安培力与洛伦兹力B卷第14题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"70\" y1=\"205\" x2=\"70\" y2=\"35\"/><path d=\"M64 47 L70 33 L76 47\"/><line x1=\"45\" y1=\"175\" x2=\"335\" y2=\"175\"/><path d=\"M323 169 L337 175 L323 181\"/><line x1=\"250\" y1=\"45\" x2=\"250\" y2=\"190\" stroke-dasharray=\"5 4\"/><circle cx=\"250\" cy=\"95\" r=\"4\" fill=\"#222\"/><text x=\"76\" y=\"42\" font-size=\"13\" fill=\"#222\" stroke=\"none\">y</text><text x=\"322\" y=\"195\" font-size=\"13\" fill=\"#222\" stroke=\"none\">x</text><text x=\"48\" y=\"195\" font-size=\"13\" fill=\"#222\" stroke=\"none\">O</text><text x=\"258\" y=\"92\" font-size=\"11\" fill=\"#222\" stroke=\"none\">P(3a,√3a)</text><text x=\"238\" y=\"195\" font-size=\"13\" fill=\"#222\" stroke=\"none\">3a</text><text x=\"12\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">0≤x≤3a条形磁场，O点发射，沿+y粒子从P离开</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS10-PHYS-XUANBI2-CH1B-15",
+   "paperId": "mock-xhs10-phys-xuanbi2-ch1b",
+   "no": 15,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 18,
+   "stem": "（18分）（2022·江苏盐城一模）如图甲所示，在xOy平面的第一象限内存在周期性变化的磁场，规定磁场垂直纸面向内的方向为正，磁感应强度B随时间t的变化规律如图乙所示（0~2T0/5内B=3B0，2T0/5~T0内B=−2B0，周期为T0）。质量为m、电荷量为+q的粒子，在t=0时刻沿x轴正方向从坐标原点O射入磁场。图乙中T0为未知量，不计粒子的重力。已知B0=kπm/q，sin37°=0.6，cos37°=0.8。求：（1）0~2T0/5时间内粒子做匀速圆周运动的角速度ω；（2）若粒子不能从Oy轴射出磁场，磁感应强度变化周期的最大值Tm；（3）若使粒子能从坐标为（3d，4d）的D点平行于Ox轴射出（首次沿Ox方向），射入磁场时速度的大小v。",
+   "options": [],
+   "answer": "（1）ω=3πk；（2）Tm=143/(216k)；（3）v=15πkd/4。",
+   "analysis": "公式先行：ω=qB/m。第一阶段B=3B0，ω=3qB0/m=3πk；转角Θ=ω·2T0/5=6πkT0/5，第二阶段反向转回相同角度。（2）x最小值出现在第二阶段速度沿+y时，x_min=0给出sinΘ=3/5、Θ=143°，由Θ=6πkTm/5得Tm=143/(216k)。（3）一个周期位移Δx=v·sinΘ·(1/ω1+1/ω2)、Δy=v(1−cosΘ)(1/ω1+1/ω2)，Δy/Δx=4/3得sinΘ=24/25，Δx=3d解得v=15πkd/4。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第一章 安培力与洛伦兹力",
+    "周期性磁场",
+    "角速度",
+    "不能从Oy射出",
+    "位移与速度"
+   ],
+   "checkpointTags": [
+    "带电粒子在有界磁场中的运动",
+    "匀速圆周运动的半径与周期",
+    "临界问题与多解问题"
+   ],
+   "source": "2025年人教版高中物理选必二单元卷·第一章 安培力与洛伦兹力B卷第15题（小红书公开帖；无答案，自制参考答案）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\"/><path d=\"M54 42 L60 28 L66 42\"/><line x1=\"40\" y1=\"130\" x2=\"335\" y2=\"130\"/><path d=\"M323 124 L337 130 L323 136\"/><text x=\"66\" y=\"38\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"322\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t</text><path d=\"M60 65 H150 V175 H240 V65 H330\" stroke=\"#b03030\"/><text x=\"25\" y=\"70\" font-size=\"13\" fill=\"#222\" stroke=\"none\">3B0</text><text x=\"18\" y=\"180\" font-size=\"13\" fill=\"#222\" stroke=\"none\">−2B0</text><text x=\"140\" y=\"150\" font-size=\"11\" fill=\"#222\" stroke=\"none\">2T0/5</text><text x=\"225\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">T0</text><text x=\"285\" y=\"150\" font-size=\"11\" fill=\"#222\" stroke=\"none\">7T0/5</text><text x=\"320\" y=\"150\" font-size=\"11\" fill=\"#222\" stroke=\"none\">2T0</text><text x=\"12\" y=\"232\" font-size=\"12\" fill=\"#222\" stroke=\"none\">B-t图像：0~2T0/5为3B0，其后至T0为−2B0，周期T0</text></svg>"
+  }
+ ]
+}

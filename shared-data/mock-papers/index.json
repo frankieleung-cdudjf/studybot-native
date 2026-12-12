@@ -1,5 +1,5 @@
 {
-  "batch": "v9.80工作包合入（2026-12-12，Victoria明确同意）新增18套/237题（英语109、化学36、生物11、数学41、物理40；全库查重剔除8题，checkpointTags映射2503考点原文，英语细标签父标签补齐，图示闸门missing=0）；累计690套、结构化683套/10578题，距25000差14422道。三镜像已同步。语文/地理零新增。",
+  "batch": "小红书第10批OCR入库（2026-12-12）新增15套/233题（生物43、化学60、物理48、数学63、英语19；双验闸门：独立复算+原答案对照，不一致/印刷错误/双解跳过明示，无答案自制参考答案，图依赖题figure_audit --gate通过）；逐张OCR+逐题多标签。累计705套、结构化698套/10811题，距25000差14189道。三镜像已同步。语文/地理零新增。",
   "excluded": [
     {
       "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -21207,38 +21207,503 @@
       "title": "第2章 抛体运动单元检测卷(二)（鲁科版2019必修第二册，原卷+解析）",
       "totalScore": 71,
       "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "英语应用文单篇专项（小红书图片套卷1张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 20,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-xhs10-eng-writing1",
+      "note": "小红书公开帖OCR入库第10批（1图含原创参考范文）；入库1篇；1题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "英语应用文单篇专项（小红书图片套卷1张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "北京（2026年北京高考英语应用文）",
+      "questionCount": 1,
+      "structure": {
+        "objective": 0,
+        "subjective": 1
+      },
+      "structuredFile": "mock-xhs10-eng-writing1.json",
+      "subject": "英语",
+      "title": "英语应用文单篇专项",
+      "totalScore": 15,
+      "year": 2026
+    },
+    {
+      "answerFile": {
+        "filename": "英语阅读理解多重宇宙专项（小红书图片套卷3张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 10,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-xhs10-eng-reading-multiverse",
+      "note": "小红书公开帖OCR入库第10批（3图答案ACAD双验4/4）；入库4题；4题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "英语阅读理解多重宇宙专项（小红书图片套卷3张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国（阅读理解D篇）",
+      "questionCount": 4,
+      "structure": {
+        "objective": 4,
+        "subjective": 0
+      },
+      "structuredFile": "mock-xhs10-eng-reading-multiverse.json",
+      "subject": "英语",
+      "title": "英语阅读理解多重宇宙专项",
+      "totalScore": 10,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "英语应用文范文汇编（小红书图片套卷8张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 280,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-xhs10-eng-writing-collection",
+      "note": "小红书公开帖OCR入库第10批（8图范文汇编）；入库14篇，告知信范文缺页跳过1篇；14题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "英语应用文范文汇编（小红书图片套卷8张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国（2025年新高考英语应用文高分范文汇编）",
+      "questionCount": 14,
+      "structure": {
+        "objective": 0,
+        "subjective": 14
+      },
+      "structuredFile": "mock-xhs10-eng-writing-collection.json",
+      "subject": "英语",
+      "title": "英语应用文范文汇编",
+      "totalScore": 210,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "化学选必三第三章A卷（小红书图片套卷7张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-xhs10-chem-xuanbi3-ch3a",
+      "note": "小红书公开帖OCR入库第10批（7图无答案）；入库20题自制参考答案；20题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "化学选必三第三章A卷（小红书图片套卷7张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国（人教版选必三第三章单元卷A）",
+      "questionCount": 20,
+      "structure": {
+        "objective": 16,
+        "subjective": 4
+      },
+      "structuredFile": "mock-xhs10-chem-xuanbi3-ch3a.json",
+      "subject": "化学",
+      "title": "化学选必三第三章A卷",
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "化学选必三第四章A卷（小红书图片套卷8张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-xhs10-chem-xuanbi3-ch4a",
+      "note": "小红书公开帖OCR入库第10批（8图无答案）；入库20题自制参考答案；20题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "化学选必三第四章A卷（小红书图片套卷8张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国（人教版选必三第四章单元卷A）",
+      "questionCount": 20,
+      "structure": {
+        "objective": 16,
+        "subjective": 4
+      },
+      "structuredFile": "mock-xhs10-chem-xuanbi3-ch4a.json",
+      "subject": "化学",
+      "title": "化学选必三第四章A卷",
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "化学选必三第五章A卷（小红书图片套卷6张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-xhs10-chem-xuanbi3-ch5a",
+      "note": "小红书公开帖OCR入库第10批（6图无答案）；入库20题自制参考答案；20题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "化学选必三第五章A卷（小红书图片套卷6张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国（人教版选必三第五章单元卷A）",
+      "questionCount": 20,
+      "structure": {
+        "objective": 16,
+        "subjective": 4
+      },
+      "structuredFile": "mock-xhs10-chem-xuanbi3-ch5a.json",
+      "subject": "化学",
+      "title": "化学选必三第五章A卷",
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "生物必修一第六章卷（小红书图片套卷10张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高一",
+      "id": "mock-xhs10-bio-bixiu1-ch6",
+      "note": "小红书公开帖OCR入库第10批（10图无答案）；入库24题自制参考答案，多解1题跳过；24题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "生物必修一第六章卷（小红书图片套卷10张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 24,
+      "structure": {
+        "objective": 19,
+        "subjective": 5
+      },
+      "structuredFile": "mock-xhs10-bio-bixiu1-ch6.json",
+      "subject": "生物",
+      "title": "生物必修一第六章卷",
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "生物选必二种群专项（小红书图片套卷3张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-xhs10-bio-xuanbi2-population",
+      "note": "小红书公开帖OCR入库第10批（DOCX+2图无答案）；入库9题自制参考答案，存量重复1题跳过；9题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "生物选必二种群专项（小红书图片套卷3张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 9,
+      "structure": {
+        "objective": 9,
+        "subjective": 0
+      },
+      "structuredFile": "mock-xhs10-bio-xuanbi2-population.json",
+      "subject": "生物",
+      "title": "生物选必二种群专项",
+      "totalScore": 20,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "生物选必二群落专项（小红书图片套卷3张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-xhs10-bio-xuanbi2-community",
+      "note": "小红书公开帖OCR入库第10批（DOCX+2图无答案）；入库10题自制参考答案；10题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "生物选必二群落专项（小红书图片套卷3张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 10,
+      "structure": {
+        "objective": 10,
+        "subjective": 0
+      },
+      "structuredFile": "mock-xhs10-bio-xuanbi2-community.json",
+      "subject": "生物",
+      "title": "生物选必二群落专项",
+      "totalScore": 20,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "数学必修一第五章三角函数卷（小红书图片套卷4张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 120,
+      "examType": "mock",
+      "grade": "高一",
+      "id": "mock-xhs10-math-trig",
+      "note": "小红书公开帖OCR入库第10批（4图无答案）；入库19题自制参考答案；19题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "数学必修一第五章三角函数卷（小红书图片套卷4张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 19,
+      "structure": {
+        "objective": 11,
+        "subjective": 8
+      },
+      "structuredFile": "mock-xhs10-math-trig.json",
+      "subject": "数学",
+      "title": "数学必修一第五章三角函数卷",
+      "totalScore": 150,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "数学选必二综合卷（小红书图片套卷4张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 120,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-xhs10-math-xuanbi2",
+      "note": "小红书公开帖OCR入库第10批（4图无答案）；入库22题自制参考答案；22题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "数学选必二综合卷（小红书图片套卷4张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 22,
+      "structure": {
+        "objective": 12,
+        "subjective": 10
+      },
+      "structuredFile": "mock-xhs10-math-xuanbi2.json",
+      "subject": "数学",
+      "title": "数学选必二综合卷",
+      "totalScore": 150,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "数学选必二第五章导数卷（小红书图片套卷4张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 120,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-xhs10-math-derivative",
+      "note": "小红书公开帖OCR入库第10批（4图无答案）；入库22题自制参考答案；22题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "数学选必二第五章导数卷（小红书图片套卷4张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 22,
+      "structure": {
+        "objective": 12,
+        "subjective": 10
+      },
+      "structuredFile": "mock-xhs10-math-derivative.json",
+      "subject": "数学",
+      "title": "数学选必二第五章导数卷",
+      "totalScore": 150,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "物理选必二第一章A卷（小红书图片套卷8张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-xhs10-phys-xuanbi2-ch1a",
+      "note": "小红书公开帖OCR入库第10批（8图无答案）；入库15题自制参考答案；15题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "物理选必二第一章A卷（小红书图片套卷8张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 15,
+      "structure": {
+        "objective": 10,
+        "subjective": 5
+      },
+      "structuredFile": "mock-xhs10-phys-xuanbi2-ch1a.json",
+      "subject": "物理",
+      "title": "物理选必二第一章A卷",
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "物理选必二第四章卷（小红书图片套卷6张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-xhs10-phys-xuanbi2-ch4",
+      "note": "小红书公开帖OCR入库第10批（6图无答案）；入库18题自制参考答案，命题错误1题跳过；18题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "物理选必二第四章卷（小红书图片套卷6张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 18,
+      "structure": {
+        "objective": 15,
+        "subjective": 3
+      },
+      "structuredFile": "mock-xhs10-phys-xuanbi2-ch4.json",
+      "subject": "物理",
+      "title": "物理选必二第四章卷",
+      "totalScore": 96,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "物理选必二第一章B卷（小红书图片套卷8张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-xhs10-phys-xuanbi2-ch1b",
+      "note": "小红书公开帖OCR入库第10批（8图无答案）；入库15题自制参考答案；15题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "物理选必二第一章B卷（小红书图片套卷8张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 15,
+      "structure": {
+        "objective": 10,
+        "subjective": 5
+      },
+      "structuredFile": "mock-xhs10-phys-xuanbi2-ch1b.json",
+      "subject": "物理",
+      "title": "物理选必二第一章B卷",
+      "totalScore": 100,
+      "year": 2025
     }
   ],
   "perSubject": {
     "化学": {
-      "papers": 138,
-      "structured": 1740
+      "papers": 141,
+      "structured": 1800
     },
     "数学": {
-      "papers": 150,
-      "structured": 1942
+      "papers": 153,
+      "structured": 2005
     },
     "物理": {
-      "papers": 98,
-      "structured": 1204
+      "papers": 101,
+      "structured": 1252
     },
     "生物": {
-      "papers": 129,
-      "structured": 1803
+      "papers": 132,
+      "structured": 1846
     },
     "英语": {
-      "papers": 175,
-      "structured": 3889
+      "papers": 178,
+      "structured": 3908
     }
   },
   "scope": "2022-2026年全国各地高中模拟试卷，5科（数英物化生），高一至高三",
   "targetPerSubject": 5000,
   "totals": {
     "directPdfUrls": 124,
-    "papers": 690,
-    "searchIndexEntries": 620,
-    "structuredPapers": 683,
-    "structuredQuestions": 10578
+    "papers": 705,
+    "searchIndexEntries": 635,
+    "structuredPapers": 698,
+    "structuredQuestions": 10811
   },
   "updatedAt": "2026-12-12",
   "version": 86
