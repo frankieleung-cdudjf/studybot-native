@@ -1,1 +1,207 @@
-{"answerNote": "答案据2025年北京二中高一（下）期末数学代理页（gaokaotiku proxy-pdf id=53403，8页，试题与参考答案合刊）逐题核对；选择题官方答案为1-10：C、B、D、C、C、D、B、B、A、C；填空题官方答案为（11）28、（12）0.3（其余填空小题未入库，见下）；解答题（17）据官方参考答案核对，其中（17）乙社区≥60min频率0.5、估计10000人、甲社区中位数65、甲均值64、乙均值56、总均值60.8均据题重算验证。未入库：第3题（平面与直线符号在文本层中缺失，命题无法还原）、第4题（正四棱锥图缺失，H点位置条件不完整）、第7题（三角形条件缺损）、第8题（向量条件符号缺损，与官方答案无法对应）、第9题（四个概率判断的题设数值缺损）、第10题（折叠餐桌图缺失）、第13题（复数方程缺损）、第14题（正方体容器边长在文本层中缺失）、第15题（圆上动点图缺失）、第16题（正方形与矩形位置关系图缺失）、第18题（三角形条件与最值表达式在文本层中缺损）、第19题（函数定义与条件缺损）、第20题（四棱锥尺寸在文本层中缺损，二面角余弦值无法核对）、第21题（集合定义与正交条件在文本层中严重缺损）。第1题D选项在文本层中仅余数字2，按常见干扰项形式补为1/2（不影响正确答案C=2的判定）。", "paper": {"duration": 120, "id": "mock-2025-erzhong-math-g1", "province": "北京市东城区", "subject": "数学", "totalScore": 150, "year": 2025}, "questions": [{"analysis": "由平均数为1得(a+0+1+2+3)/5=1，解得a=−1。方差为[(−1−1)²+(0−1)²+(1−1)²+(2−1)²+(3−1)²]/5=(4+1+0+1+4)/5=2。", "answer": "C", "id": "2025-EZ-G1-MATH-01", "no": 1, "options": ["A. 6/5", "B. 5/6", "C. 2", "D. 1/2"], "paperId": "mock-2025-erzhong-math-g1", "province": "北京市东城区", "score": 5, "source": "2025年北京市东城区北京二中高一数学模拟卷（期末）第1题", "stem": "样本中共有5个个体，其值分别为a，0，1，2，3，若该样本的平均数为1，则样本的方差为（ ）", "subject": "数学", "tags": ["平均数", "方差", "样本方差"], "type": "单选", "year": 2025, "checkpointTags": ["众数、中位数、平均数", "极差、方差与标准差"]}, {"analysis": "z₁对应的点是(1,1)，即z₁=1+i；z₂对应的点是(1,−1)，即z₂=1−i。z₁·z₂=(1+i)(1−i)=2。", "answer": "B", "id": "2025-EZ-G1-MATH-02", "no": 2, "options": ["A. 1", "B. 2", "C. −i", "D. i"], "paperId": "mock-2025-erzhong-math-g1", "province": "北京市东城区", "score": 5, "source": "2025年北京市东城区北京二中高一数学模拟卷（期末）第2题", "stem": "在复平面内，复数z₁的对应点是(1,1)，z₂的对应点是(1,−1)，则z₁·z₂=（ ）", "subject": "数学", "tags": ["复数", "复平面", "复数运算"], "type": "单选", "year": 2025, "checkpointTags": ["复数的代数形式与分类", "复平面与复数的点表示", "复数的乘、除法运算"]}, {"analysis": "设直线l与平面α所成的角为θ₁=π/4，l在α内的射影与α内直线m所成的角为θ₂=π/4。由最小张角定理cosθ=cosθ₁·cosθ₂=(√2/2)×(√2/2)=1/2，故直线l与直线m所成的角θ=π/3。", "answer": "C", "id": "2025-EZ-G1-MATH-05", "no": 5, "options": ["A. π/6", "B. π/4", "C. π/3", "D. π/2"], "paperId": "mock-2025-erzhong-math-g1", "province": "北京市东城区", "score": 5, "source": "2025年北京市东城区北京二中高一数学模拟卷（期末）第5题", "stem": "如图，设点A为平面α内一点，过点A的直线AO在平面α内的射影为AB，AC为平面α内的一条直线，令∠OAC=θ，∠OAB=θ₁，∠BAC=θ₂，则这三个角存在一个余弦关系：cosθ=cosθ₁·cosθ₂（其中θ₁和θ₂只能是锐角），称为最小张角定理。直线l与平面α所成的角是π/4，若直线l的射影与α内的直线m所成角为π/4，则直线l与直线m所成的角是（ ）", "subject": "数学", "tags": ["同角三角函数", "线面角", "最小张角定理"], "type": "单选", "year": 2025, "checkpointTags": ["同角三角函数的基本关系", "直线与平面所成的角"]}, {"analysis": "每次试跳成功的概率为0.2，三次试跳相互独立。挑战成功即三次中至少成功一次，概率为1−(1−0.2)³=1−0.512=0.488。", "answer": "D", "id": "2025-EZ-G1-MATH-06", "no": 6, "options": ["A. 0.2", "B. 0.6", "C. 0.384", "D. 0.488"], "paperId": "mock-2025-erzhong-math-g1", "province": "北京市东城区", "score": 5, "source": "2025年北京市东城区北京二中高一数学模拟卷（期末）第6题", "stem": "在某校运会的跳高比赛中，小明准备挑战1米90的校运会记录。已知试跳共有三次机会，根据小明日常训练的数据，他每次试跳成功的概率为0.2，每次试跳的结果相互独立，则在本次比赛中，小明挑战成功的概率为（ ）", "subject": "数学", "tags": ["概率计算", "独立事件"], "type": "单选", "year": 2025, "checkpointTags": ["概率的基本性质", "独立事件概率的计算"]}, {"analysis": "将数据从小到大排列：12，14，18，20，22，24，26，26，28，30，33，35。12×70%=8.4，70%分位数为第9个数28。", "answer": "28", "id": "2025-EZ-G1-MATH-11", "no": 11, "options": null, "paperId": "mock-2025-erzhong-math-g1", "province": "北京市东城区", "score": 5, "source": "2025年北京市东城区北京二中高一数学模拟卷（期末）第11题", "stem": "11. 下列数据的70%分位数为____。20，14，26，18，28，30，24，26，33，12，35，22", "subject": "数学", "tags": ["百分位数", "概率统计"], "type": "填空", "year": 2025, "checkpointTags": ["百分位数的概念与求法", "统计与概率结合的综合问题"]}, {"analysis": "从1，2，3，4，5这5个数字中不放回地任取两个数，共有C(5,2)=10种取法；两个数都是奇数（1，3，5中取2个）有C(3,2)=3种取法，概率为3/10=0.3。", "answer": "0.3", "id": "2025-EZ-G1-MATH-12", "no": 12, "options": null, "paperId": "mock-2025-erzhong-math-g1", "province": "北京市东城区", "score": 5, "source": "2025年北京市东城区北京二中高一数学模拟卷（期末）第12题", "stem": "12. 从1，2，3，4，5这5个数字中不放回地任取两个数，则两个数都是奇数的概率是____。", "subject": "数学", "tags": ["概率计算", "古典概型"], "type": "填空", "year": 2025, "checkpointTags": ["概率的基本性质", "古典概型的特征与计算公式"]}, {"analysis": "频率分布直方图的组距为20。甲社区各组频率依次为：[20,40) 0.005×20=0.1，[40,60) 0.015×20=0.3，[60,80) 0.020×20=0.4，[80,100] 0.010×20=0.2；乙社区各组频率依次为0.3，0.2，0.4，0.1。（Ⅰ）乙社区每天运动时长不少于60min的频率为0.4+0.1=0.5，估计人数为20000×0.5=10000人。（Ⅱ）甲社区[20,60)的频率为0.1+0.3=0.4，中位数落在[60,80)内，设为x，则(x−60)×0.020=0.5−0.4，解得x=65。（Ⅲ）μ₁=(30×0.1+50×0.3+70×0.4+90×0.2)=64，μ₂=(30×0.3+50×0.2+70×0.4+90×0.1)=56，μ₀=(300×64+200×56)/500=60.8，(μ₁+μ₂)/2=60，故μ₀>(μ₁+μ₂)/2，理由是甲社区样本量300大于乙社区200且μ₁>μ₂，加权平均更靠近μ₁。", "answer": "（Ⅰ）估计乙社区居民每天运动时长不少于60min的人数为10000人；（Ⅱ）甲社区居民每天运动时长的中位数估计为65min；（Ⅲ）μ₁=64，μ₂=56，μ₀=60.8，μ₀>(μ₁+μ₂)/2", "id": "2025-EZ-G1-MATH-17", "no": 17, "options": null, "paperId": "mock-2025-erzhong-math-g1", "province": "北京市东城区", "score": 12, "source": "2025年北京市东城区北京二中高一数学模拟卷（期末）第17题", "stem": "17.（12分）某地区在政府和有关部门的号召下，通过多样的科普宣传，充分调动了当地居民的运动热情。为了解当地居民每天的运动情况，从甲社区随机抽取了300人，从乙社区随机抽取了200人，对他们每天的运动时长（单位：min）按照[20,40)，[40,60)，[60,80)，[80,100]进行分组，得到样本数据的频率分布直方图如下（见原卷图）。甲社区各组频率/组距依次为0.005，0.015，0.020，0.010；乙社区各组频率/组距依次为0.015，0.010，0.020，0.005。（Ⅰ）若乙社区共有居民2万人，估计乙社区居民每天运动时长不少于60min的人数；（Ⅱ）估计甲社区居民每天运动时长的中位数；（Ⅲ）假设同组中的数据用该组区间的中点值代替，估计甲社区抽取的300人每天运动时长的平均值为μ₁，乙社区抽取的200人每天运动时长的平均值为μ₂，以及甲、乙两个社区抽取的500人每天运动时长的总平均值为μ₀，试比较μ₀和(μ₁+μ₂)/2的大小关系，并说明理由。", "subject": "数学", "tags": ["充分必要条件", "比较大小", "频率分布直方图", "平均数", "中位数", "常用逻辑用语"], "type": "解答", "year": 2025, "checkpointTags": ["充分条件、必要条件与充要条件的概念", "充要关系的判断方法（定义法、集合法、等价转化）", "比较两数（式）大小（作差法、作商法）", "频率分布表与频率分布直方图", "众数、中位数、平均数"]}]}
+{
+ "answerNote": "答案据2025年北京二中高一（下）期末数学代理页（gaokaotiku proxy-pdf id=53403，8页，试题与参考答案合刊）逐题核对；选择题官方答案为1-10：C、B、D、C、C、D、B、B、A、C；填空题官方答案为（11）28、（12）0.3（其余填空小题未入库，见下）；解答题（17）据官方参考答案核对，其中（17）乙社区≥60min频率0.5、估计10000人、甲社区中位数65、甲均值64、乙均值56、总均值60.8均据题重算验证。未入库：第3题（平面与直线符号在文本层中缺失，命题无法还原）、第4题（正四棱锥图缺失，H点位置条件不完整）、第7题（三角形条件缺损）、第8题（向量条件符号缺损，与官方答案无法对应）、第9题（四个概率判断的题设数值缺损）、第10题（折叠餐桌图缺失）、第13题（复数方程缺损）、第14题（正方体容器边长在文本层中缺失）、第15题（圆上动点图缺失）、第16题（正方形与矩形位置关系图缺失）、第18题（三角形条件与最值表达式在文本层中缺损）、第19题（函数定义与条件缺损）、第20题（四棱锥尺寸在文本层中缺损，二面角余弦值无法核对）、第21题（集合定义与正交条件在文本层中严重缺损）。第1题D选项在文本层中仅余数字2，按常见干扰项形式补为1/2（不影响正确答案C=2的判定）。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-2025-erzhong-math-g1",
+  "province": "北京市东城区",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "由平均数为1得(a+0+1+2+3)/5=1，解得a=−1。方差为[(−1−1)²+(0−1)²+(1−1)²+(2−1)²+(3−1)²]/5=(4+1+0+1+4)/5=2。",
+   "answer": "C",
+   "id": "2025-EZ-G1-MATH-01",
+   "no": 1,
+   "options": [
+    "A. 6/5",
+    "B. 5/6",
+    "C. 2",
+    "D. 1/2"
+   ],
+   "paperId": "mock-2025-erzhong-math-g1",
+   "province": "北京市东城区",
+   "score": 5,
+   "source": "2025年北京市东城区北京二中高一数学模拟卷（期末）第1题",
+   "stem": "样本中共有5个个体，其值分别为a，0，1，2，3，若该样本的平均数为1，则样本的方差为（ ）",
+   "subject": "数学",
+   "tags": [
+    "平均数",
+    "方差",
+    "样本方差"
+   ],
+   "type": "单选",
+   "year": 2025,
+   "checkpointTags": [
+    "众数、中位数、平均数",
+    "极差、方差与标准差"
+   ]
+  },
+  {
+   "analysis": "z₁对应的点是(1,1)，即z₁=1+i；z₂对应的点是(1,−1)，即z₂=1−i。z₁·z₂=(1+i)(1−i)=2。",
+   "answer": "B",
+   "id": "2025-EZ-G1-MATH-02",
+   "no": 2,
+   "options": [
+    "A. 1",
+    "B. 2",
+    "C. −i",
+    "D. i"
+   ],
+   "paperId": "mock-2025-erzhong-math-g1",
+   "province": "北京市东城区",
+   "score": 5,
+   "source": "2025年北京市东城区北京二中高一数学模拟卷（期末）第2题",
+   "stem": "在复平面内，复数z₁的对应点是(1,1)，z₂的对应点是(1,−1)，则z₁·z₂=（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "复平面",
+    "复数运算"
+   ],
+   "type": "单选",
+   "year": 2025,
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "复平面与复数的点表示",
+    "复数的乘、除法运算"
+   ]
+  },
+  {
+   "analysis": "设直线l与平面α所成的角为θ₁=π/4，l在α内的射影与α内直线m所成的角为θ₂=π/4。由最小张角定理cosθ=cosθ₁·cosθ₂=(√2/2)×(√2/2)=1/2，故直线l与直线m所成的角θ=π/3。",
+   "answer": "C",
+   "id": "2025-EZ-G1-MATH-05",
+   "no": 5,
+   "options": [
+    "A. π/6",
+    "B. π/4",
+    "C. π/3",
+    "D. π/2"
+   ],
+   "paperId": "mock-2025-erzhong-math-g1",
+   "province": "北京市东城区",
+   "score": 5,
+   "source": "2025年北京市东城区北京二中高一数学模拟卷（期末）第5题",
+   "stem": "如图，设点A为平面α内一点，过点A的直线AO在平面α内的射影为AB，AC为平面α内的一条直线，令∠OAC=θ，∠OAB=θ₁，∠BAC=θ₂，则这三个角存在一个余弦关系：cosθ=cosθ₁·cosθ₂（其中θ₁和θ₂只能是锐角），称为最小张角定理。直线l与平面α所成的角是π/4，若直线l的射影与α内的直线m所成角为π/4，则直线l与直线m所成的角是（ ）",
+   "subject": "数学",
+   "tags": [
+    "同角三角函数",
+    "线面角",
+    "最小张角定理"
+   ],
+   "type": "单选",
+   "year": 2025,
+   "checkpointTags": [
+    "同角三角函数的基本关系",
+    "直线与平面所成的角"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><polygon points=\"50.0,205.0 255.0,205.0 310.0,120.0 105.0,120.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"185.0\" x2=\"215.0\" y2=\"55.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"120.0\" y1=\"185.0\" x2=\"215.0\" y2=\"150.0\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"120.0\" y1=\"185.0\" x2=\"285.0\" y2=\"185.0\" stroke=\"#000\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><line x1=\"215.0\" y1=\"55.0\" x2=\"215.0\" y2=\"150.0\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"215.0\" y1=\"55.0\" x2=\"285.0\" y2=\"185.0\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><circle cx=\"120.0\" cy=\"185.0\" r=\"2.6\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"107.0\" y=\"193.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">A</text><circle cx=\"215.0\" cy=\"150.0\" r=\"2.6\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"219.0\" y=\"168.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">B</text><circle cx=\"285.0\" cy=\"185.0\" r=\"2.6\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"298.0\" y=\"193.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">C</text><circle cx=\"215.0\" cy=\"55.0\" r=\"2.6\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"215.0\" y=\"43.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">O</text><text x=\"72.0\" y=\"128.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">α</text></svg>"
+  },
+  {
+   "analysis": "每次试跳成功的概率为0.2，三次试跳相互独立。挑战成功即三次中至少成功一次，概率为1−(1−0.2)³=1−0.512=0.488。",
+   "answer": "D",
+   "id": "2025-EZ-G1-MATH-06",
+   "no": 6,
+   "options": [
+    "A. 0.2",
+    "B. 0.6",
+    "C. 0.384",
+    "D. 0.488"
+   ],
+   "paperId": "mock-2025-erzhong-math-g1",
+   "province": "北京市东城区",
+   "score": 5,
+   "source": "2025年北京市东城区北京二中高一数学模拟卷（期末）第6题",
+   "stem": "在某校运会的跳高比赛中，小明准备挑战1米90的校运会记录。已知试跳共有三次机会，根据小明日常训练的数据，他每次试跳成功的概率为0.2，每次试跳的结果相互独立，则在本次比赛中，小明挑战成功的概率为（ ）",
+   "subject": "数学",
+   "tags": [
+    "概率计算",
+    "独立事件"
+   ],
+   "type": "单选",
+   "year": 2025,
+   "checkpointTags": [
+    "概率的基本性质",
+    "独立事件概率的计算"
+   ]
+  },
+  {
+   "analysis": "将数据从小到大排列：12，14，18，20，22，24，26，26，28，30，33，35。12×70%=8.4，70%分位数为第9个数28。",
+   "answer": "28",
+   "id": "2025-EZ-G1-MATH-11",
+   "no": 11,
+   "options": null,
+   "paperId": "mock-2025-erzhong-math-g1",
+   "province": "北京市东城区",
+   "score": 5,
+   "source": "2025年北京市东城区北京二中高一数学模拟卷（期末）第11题",
+   "stem": "11. 下列数据的70%分位数为____。20，14，26，18，28，30，24，26，33，12，35，22",
+   "subject": "数学",
+   "tags": [
+    "百分位数",
+    "概率统计"
+   ],
+   "type": "填空",
+   "year": 2025,
+   "checkpointTags": [
+    "百分位数的概念与求法",
+    "统计与概率结合的综合问题"
+   ]
+  },
+  {
+   "analysis": "从1，2，3，4，5这5个数字中不放回地任取两个数，共有C(5,2)=10种取法；两个数都是奇数（1，3，5中取2个）有C(3,2)=3种取法，概率为3/10=0.3。",
+   "answer": "0.3",
+   "id": "2025-EZ-G1-MATH-12",
+   "no": 12,
+   "options": null,
+   "paperId": "mock-2025-erzhong-math-g1",
+   "province": "北京市东城区",
+   "score": 5,
+   "source": "2025年北京市东城区北京二中高一数学模拟卷（期末）第12题",
+   "stem": "12. 从1，2，3，4，5这5个数字中不放回地任取两个数，则两个数都是奇数的概率是____。",
+   "subject": "数学",
+   "tags": [
+    "概率计算",
+    "古典概型"
+   ],
+   "type": "填空",
+   "year": 2025,
+   "checkpointTags": [
+    "概率的基本性质",
+    "古典概型的特征与计算公式"
+   ]
+  },
+  {
+   "analysis": "频率分布直方图的组距为20。甲社区各组频率依次为：[20,40) 0.005×20=0.1，[40,60) 0.015×20=0.3，[60,80) 0.020×20=0.4，[80,100] 0.010×20=0.2；乙社区各组频率依次为0.3，0.2，0.4，0.1。（Ⅰ）乙社区每天运动时长不少于60min的频率为0.4+0.1=0.5，估计人数为20000×0.5=10000人。（Ⅱ）甲社区[20,60)的频率为0.1+0.3=0.4，中位数落在[60,80)内，设为x，则(x−60)×0.020=0.5−0.4，解得x=65。（Ⅲ）μ₁=(30×0.1+50×0.3+70×0.4+90×0.2)=64，μ₂=(30×0.3+50×0.2+70×0.4+90×0.1)=56，μ₀=(300×64+200×56)/500=60.8，(μ₁+μ₂)/2=60，故μ₀>(μ₁+μ₂)/2，理由是甲社区样本量300大于乙社区200且μ₁>μ₂，加权平均更靠近μ₁。",
+   "answer": "（Ⅰ）估计乙社区居民每天运动时长不少于60min的人数为10000人；（Ⅱ）甲社区居民每天运动时长的中位数估计为65min；（Ⅲ）μ₁=64，μ₂=56，μ₀=60.8，μ₀>(μ₁+μ₂)/2",
+   "id": "2025-EZ-G1-MATH-17",
+   "no": 17,
+   "options": null,
+   "paperId": "mock-2025-erzhong-math-g1",
+   "province": "北京市东城区",
+   "score": 12,
+   "source": "2025年北京市东城区北京二中高一数学模拟卷（期末）第17题",
+   "stem": "17.（12分）某地区在政府和有关部门的号召下，通过多样的科普宣传，充分调动了当地居民的运动热情。为了解当地居民每天的运动情况，从甲社区随机抽取了300人，从乙社区随机抽取了200人，对他们每天的运动时长（单位：min）按照[20,40)，[40,60)，[60,80)，[80,100]进行分组，得到样本数据的频率分布直方图如下（见原卷图）。甲社区各组频率/组距依次为0.005，0.015，0.020，0.010；乙社区各组频率/组距依次为0.015，0.010，0.020，0.005。（Ⅰ）若乙社区共有居民2万人，估计乙社区居民每天运动时长不少于60min的人数；（Ⅱ）估计甲社区居民每天运动时长的中位数；（Ⅲ）假设同组中的数据用该组区间的中点值代替，估计甲社区抽取的300人每天运动时长的平均值为μ₁，乙社区抽取的200人每天运动时长的平均值为μ₂，以及甲、乙两个社区抽取的500人每天运动时长的总平均值为μ₀，试比较μ₀和(μ₁+μ₂)/2的大小关系，并说明理由。",
+   "subject": "数学",
+   "tags": [
+    "充分必要条件",
+    "比较大小",
+    "频率分布直方图",
+    "平均数",
+    "中位数",
+    "常用逻辑用语"
+   ],
+   "type": "解答",
+   "year": 2025,
+   "checkpointTags": [
+    "充分条件、必要条件与充要条件的概念",
+    "充要关系的判断方法（定义法、集合法、等价转化）",
+    "比较两数（式）大小（作差法、作商法）",
+    "频率分布表与频率分布直方图",
+    "众数、中位数、平均数"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"58.0\" y1=\"214.0\" x2=\"340.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"214.0\" x2=\"331.7\" y2=\"217.4\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"340.0\" y1=\"214.0\" x2=\"331.7\" y2=\"210.6\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"214.0\" x2=\"58.0\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"32.0\" x2=\"61.4\" y2=\"40.3\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><line x1=\"58.0\" y1=\"32.0\" x2=\"54.6\" y2=\"40.3\" stroke=\"#000\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><text x=\"112.0\" y=\"24.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">频率/组距</text><line x1=\"58.0\" y1=\"171.5\" x2=\"63.0\" y2=\"171.5\" stroke=\"#000\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"175.5\" font-size=\"11\" text-anchor=\"end\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">0.006</text><line x1=\"58.0\" y1=\"129.0\" x2=\"63.0\" y2=\"129.0\" stroke=\"#000\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"133.0\" font-size=\"11\" text-anchor=\"end\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">0.012</text><line x1=\"58.0\" y1=\"86.5\" x2=\"63.0\" y2=\"86.5\" stroke=\"#000\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"90.5\" font-size=\"11\" text-anchor=\"end\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">0.018</text><line x1=\"58.0\" y1=\"44.0\" x2=\"63.0\" y2=\"44.0\" stroke=\"#000\" stroke-width=\"1.1\" stroke-linecap=\"round\"/><text x=\"52.0\" y=\"48.0\" font-size=\"11\" text-anchor=\"end\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">0.024</text><rect x=\"58.0\" y=\"178.0\" width=\"34.8\" height=\"36.0\" fill=\"#d9d9d9\" stroke=\"#000\" stroke-width=\"1.2\"/><rect x=\"92.8\" y=\"105.9\" width=\"34.8\" height=\"108.1\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"1.2\"/><text x=\"58.0\" y=\"230.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">20</text><rect x=\"127.5\" y=\"105.9\" width=\"34.8\" height=\"108.1\" fill=\"#d9d9d9\" stroke=\"#000\" stroke-width=\"1.2\"/><rect x=\"162.2\" y=\"142.0\" width=\"34.8\" height=\"72.0\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"1.2\"/><text x=\"127.5\" y=\"230.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">40</text><rect x=\"197.0\" y=\"69.9\" width=\"34.8\" height=\"144.1\" fill=\"#d9d9d9\" stroke=\"#000\" stroke-width=\"1.2\"/><rect x=\"231.8\" y=\"69.9\" width=\"34.8\" height=\"144.1\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"1.2\"/><text x=\"197.0\" y=\"230.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">60</text><rect x=\"266.5\" y=\"142.0\" width=\"34.8\" height=\"72.0\" fill=\"#d9d9d9\" stroke=\"#000\" stroke-width=\"1.2\"/><rect x=\"301.2\" y=\"178.0\" width=\"34.8\" height=\"36.0\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"1.2\"/><text x=\"266.5\" y=\"230.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">80</text><text x=\"336.0\" y=\"230.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">100</text><rect x=\"190.0\" y=\"10.0\" width=\"16.0\" height=\"11.0\" fill=\"#d9d9d9\" stroke=\"#000\" stroke-width=\"1.2\"/><text x=\"212.0\" y=\"20.0\" font-size=\"12\" text-anchor=\"start\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">甲社区</text><rect x=\"272.0\" y=\"10.0\" width=\"16.0\" height=\"11.0\" fill=\"#ffffff\" stroke=\"#000\" stroke-width=\"1.2\"/><text x=\"294.0\" y=\"20.0\" font-size=\"12\" text-anchor=\"start\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">乙社区</text></svg>"
+  }
+ ]
+}

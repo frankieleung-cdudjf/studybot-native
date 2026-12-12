@@ -230,6 +230,8 @@ struct BankQuestion: Decodable, Identifiable, Hashable {
     var paperId: String?
     var subject: String?
     var chapter: String?
+    /// 题图 SVG（图依赖题必备，2026-12-12 致命缺陷修复；旧数据缺字段为 nil）
+    var figure: String?
 }
 
 // MARK: - 向量题库 questions/vector-bank.json（道数以文件实测为准、界面动态计数，顶层数组）
@@ -287,7 +289,7 @@ struct PracticeQuestion: Identifiable, Hashable {
     var source: String?
     /// 选考题（二选一）：只计其中一道（取较高分），见 ExamView 计分。
     var elective: Bool = false
-    /// 原题 SVG 题图（向量库部分题目有）；iOS 不直接渲染 SVG，作答页提取文字要点呈现。
+    /// 题图 SVG（图依赖题必备）；作答/演练/匹配页以 FigureSVGView 真渲染，PDF 矢量绘制。
     var figure: String? = nil
 
     var isChoice: Bool { type.contains("单选") || type.contains("多选") }
@@ -350,7 +352,7 @@ extension PracticeQuestion {
                   answer: q.answer ?? "", analysis: q.analysis ?? "",
                   score: q.score, tags: q.tags ?? [], checkpointTags: q.checkpointTags ?? [],
                   source: nil, elective: q.elective ?? false,
-                  figure: nil)
+                  figure: q.figure)
     }
 }
 

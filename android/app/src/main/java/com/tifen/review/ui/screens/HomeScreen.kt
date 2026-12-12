@@ -679,7 +679,7 @@ private fun LessonSection(label: String, content: @Composable () -> Unit) {
 //（公式仍走原生 LaTeX 解析器，不用 WebView）。图卡白底（与网页版 .figbox 一致），
 // 高度按 SVG viewBox 宽高比算出，不裁切、不拉伸；禁 JavaScript、禁交互。
 @Composable
-private fun FigureSvgView(svg: String) {
+fun FigureSvgView(svg: String) {
     val height = remember(svg) { parseSvgHeight(svg) }
     val html = remember(svg) {
         "<html><head><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\">" +
@@ -705,6 +705,9 @@ private fun FigureSvgView(svg: String) {
 
 /** SVG viewBox 高（SVG 一律 320 宽）；解析失败默认 180。 */
 private fun parseSvgHeight(svg: String): Float {
-    val m = Regex("viewBox=\"0 0 320 ([0-9.]+)\"").find(svg) ?: return 180f
-    return m.groupValues[1].toFloatOrNull()?.takeIf { it > 0 } ?: 180f
+    // viewBox 任意宽（题图 360 / 考点图 320），归一到 320 宽的等效高
+    val m = Regex("viewBox=\"[0-9.]+ [0-9.]+ ([0-9.]+) ([0-9.]+)\"").find(svg) ?: return 180f
+    val w = m.groupValues[1].toFloatOrNull()?.takeIf { it > 0 } ?: return 180f
+    val h = m.groupValues[2].toFloatOrNull()?.takeIf { it > 0 } ?: return 180f
+    return h * 320f / w
 }

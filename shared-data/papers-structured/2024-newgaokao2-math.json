@@ -1,586 +1,588 @@
 {
-  "answerNote": "答案与解析据 2024 年新高考II卷数学官方答案解析文件逐题核对；题干据试卷 PDF 渲染成图片后 RapidOCR 识别 + 逐页看图复核公式（分数、上下标、分式、方格表数字均与原图一致）；Q15(2) 含根号系数 $\\sqrt{2}b\\sin C=c\\sin2B$ 已按原图核对。来源：图片 OCR + 复核，非 PDF 文本层直接提取。",
-  "paper": {
-    "duration": 120,
-    "id": "2024-newgaokao2-math",
-    "province": "新高考II卷",
-    "subject": "数学",
-    "totalScore": 150,
-    "year": 2024
+ "answerNote": "答案与解析据 2024 年新高考II卷数学官方答案解析文件逐题核对；题干据试卷 PDF 渲染成图片后 RapidOCR 识别 + 逐页看图复核公式（分数、上下标、分式、方格表数字均与原图一致）；Q15(2) 含根号系数 $\\sqrt{2}b\\sin C=c\\sin2B$ 已按原图核对。来源：图片 OCR + 复核，非 PDF 文本层直接提取。",
+ "paper": {
+  "duration": 120,
+  "id": "2024-newgaokao2-math",
+  "province": "新高考II卷",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "$|z|=\\sqrt{(-1)^2+(-1)^2}=\\sqrt{2}$，选 C。",
+   "answer": "C",
+   "id": "2024-II-MATH-01",
+   "no": 1,
+   "options": [
+    "A. $0$",
+    "B. $1$",
+    "C. $\\sqrt{2}$",
+    "D. $2$"
+   ],
+   "paperId": "2024-newgaokao2-math",
+   "province": "新高考II卷",
+   "score": 5,
+   "source": "2024年新高考II卷数学 第1题",
+   "stem": "已知 $z=-1-i$，则 $|z|=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "复数模"
+   ],
+   "type": "单选",
+   "year": 2024,
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "复数的模"
+   ]
   },
-  "questions": [
-    {
-      "analysis": "$|z|=\\sqrt{(-1)^2+(-1)^2}=\\sqrt{2}$，选 C。",
-      "answer": "C",
-      "id": "2024-II-MATH-01",
-      "no": 1,
-      "options": [
-        "A. $0$",
-        "B. $1$",
-        "C. $\\sqrt{2}$",
-        "D. $2$"
-      ],
-      "paperId": "2024-newgaokao2-math",
-      "province": "新高考II卷",
-      "score": 5,
-      "source": "2024年新高考II卷数学 第1题",
-      "stem": "已知 $z=-1-i$，则 $|z|=$（ ）",
-      "subject": "数学",
-      "tags": [
-        "复数",
-        "复数模"
-      ],
-      "type": "单选",
-      "year": 2024,
-      "checkpointTags": [
-        "复数的代数形式与分类",
-        "复数的模"
-      ]
-    },
-    {
-      "analysis": "取 $x=-1$ 得 $|x+1|=0$，$p$ 为假命题，$\\neg p$ 为真命题；取 $x=1$ 得 $x^3=x$，$q$ 为真命题。故选 B。",
-      "answer": "B",
-      "id": "2024-II-MATH-02",
-      "no": 2,
-      "options": [
-        "A. $p$ 和 $q$ 都是真命题",
-        "B. $\\neg p$ 和 $q$ 都是真命题",
-        "C. $p$ 和 $\\neg q$ 都是真命题",
-        "D. $\\neg p$ 和 $\\neg q$ 都是真命题"
-      ],
-      "paperId": "2024-newgaokao2-math",
-      "province": "新高考II卷",
-      "score": 5,
-      "source": "2024年新高考II卷数学 第2题",
-      "stem": "已知命题 $p$：$\\forall x\\in\\mathbf{R}$，$|x+1|>1$；命题 $q$：$\\exists x>0$，$x^3=x$。则（ ）",
-      "subject": "数学",
-      "tags": [
-        "全称量词",
-        "命题"
-      ],
-      "type": "单选",
-      "year": 2024,
-      "checkpointTags": [
-        "全称量词命题与存在量词命题"
-      ]
-    },
-    {
-      "analysis": "由 $(\\vec{b}-2\\vec{a})\\cdot\\vec{b}=0$ 得 $|\\vec{b}|^2=2\\vec{a}\\cdot\\vec{b}$；由 $|\\vec{a}+2\\vec{b}|^2=1+4\\vec{a}\\cdot\\vec{b}+4|\\vec{b}|^2=4$，代入得 $6|\\vec{b}|^2=3$，$|\\vec{b}|=\\dfrac{\\sqrt{2}}{2}$，选 B。",
-      "answer": "B",
-      "id": "2024-II-MATH-03",
-      "no": 3,
-      "options": [
-        "A. $\\dfrac{1}{2}$",
-        "B. $\\dfrac{\\sqrt{2}}{2}$",
-        "C. $\\dfrac{\\sqrt{3}}{2}$",
-        "D. $1$"
-      ],
-      "paperId": "2024-newgaokao2-math",
-      "province": "新高考II卷",
-      "score": 5,
-      "source": "2024年新高考II卷数学 第3题",
-      "stem": "已知向量 $\\vec{a}$，$\\vec{b}$ 满足 $|\\vec{a}|=1$，$|\\vec{a}+2\\vec{b}|=2$，且 $(\\vec{b}-2\\vec{a})\\perp\\vec{b}$，则 $|\\vec{b}|=$（ ）",
-      "subject": "数学",
-      "tags": [
-        "平面向量",
-        "数量积",
-        "向量模"
-      ],
-      "type": "单选",
-      "year": 2024,
-      "checkpointTags": [
-        "向量的数量积的概念与几何意义",
-        "数量积的运算律与夹角、模的计算"
-      ]
-    },
-    {
-      "analysis": "前三组累计频数 36，第 50、51 个数据落在 [1050,1100)，中位数不小于 1050，A 错；低于 1100 的占比 66%，B 错；极差为最大值与最小值之差，介于 200 与 300 之间，C 对；组中值估算平均值约为 1067 kg，D 错。选 C。",
-      "answer": "C",
-      "id": "2024-II-MATH-04",
-      "no": 4,
-      "options": [
-        "A. 100 块稻田亩产量的中位数小于 1050 kg",
-        "B. 100 块稻田中亩产量低于 1100 kg 的稻田所占比例超过 80%",
-        "C. 100 块稻田亩产量的极差介于 200 kg 至 300 kg 之间",
-        "D. 100 块稻田亩产量的平均值介于 900 kg 至 1000 kg 之间"
-      ],
-      "paperId": "2024-newgaokao2-math",
-      "province": "新高考II卷",
-      "score": 5,
-      "source": "2024年新高考II卷数学 第4题",
-      "stem": "某农业研究部门在面积相等的 100 块稻田上种植一种新型水稻，得到各块稻田的亩产量（单位：kg）并整理得下表：亩产量 [900,950) 频数 6；[950,1000) 频数 12；[1000,1050) 频数 18；[1050,1100) 频数 30；[1100,1150) 频数 24；[1150,1200) 频数 10。根据表中数据，下列结论中正确的是（ ）",
-      "subject": "数学",
-      "tags": [
-        "平均数",
-        "中位数"
-      ],
-      "type": "单选",
-      "year": 2024,
-      "checkpointTags": [
-        "众数、中位数、平均数"
-      ]
-    },
-    {
-      "analysis": "设 $M(x,y)$，则 $P(x,2y)$，代入 $x^2+(2y)^2=16$ 得 $\\dfrac{x^2}{16}+\\dfrac{y^2}{4}=1(y>0)$，选 A。",
-      "answer": "A",
-      "id": "2024-II-MATH-05",
-      "no": 5,
-      "options": [
-        "A. $\\dfrac{x^2}{16}+\\dfrac{y^2}{4}=1(y>0)$",
-        "B. $\\dfrac{x^2}{16}+\\dfrac{y^2}{8}=1(y>0)$",
-        "C. $\\dfrac{y^2}{16}+\\dfrac{x^2}{4}=1(y>0)$",
-        "D. $\\dfrac{y^2}{16}+\\dfrac{x^2}{8}=1(y>0)$"
-      ],
-      "paperId": "2024-newgaokao2-math",
-      "province": "新高考II卷",
-      "score": 5,
-      "source": "2024年新高考II卷数学 第5题",
-      "stem": "已知曲线 $C$：$x^2+y^2=16(y>0)$，从 $C$ 上任意一点 $P$ 向 $x$ 轴作垂线段 $PP'$，$P'$ 为垂足，则线段 $PP'$ 的中点 $M$ 的轨迹方程为（ ）",
-      "subject": "数学",
-      "tags": [
-        "轨迹方程",
-        "椭圆",
-        "圆锥曲线"
-      ],
-      "type": "单选",
-      "year": 2024,
-      "checkpointTags": [
-        "求轨迹方程（定义法、直接法、相关点法）",
-        "椭圆的定义与标准方程",
-        "圆锥曲线的统一性质与对照表"
-      ]
-    },
-    {
-      "analysis": "令 $h(x)=f(x)-g(x)=ax^2-\\cos x+a-1$（偶函数），$h(0)=a-2$。当 $a=2$ 时 $h(x)=2x^2-\\cos x+1$，$h(0)=0$ 且 $h$ 在 $(0,1)$ 上单调递增、在 $(-1,0)$ 上单调递减，故在 $(-1,1)$ 内仅有零点 $x=0$；$a\\ne2$ 时零点个数为 0 或 2。故 $a=2$，选 D。",
-      "answer": "D",
-      "id": "2024-II-MATH-06",
-      "no": 6,
-      "options": [
-        "A. $-1$",
-        "B. $\\dfrac{1}{2}$",
-        "C. $1$",
-        "D. $2$"
-      ],
-      "paperId": "2024-newgaokao2-math",
-      "province": "新高考II卷",
-      "score": 5,
-      "source": "2024年新高考II卷数学 第6题",
-      "stem": "设函数 $f(x)=a(x+1)^2-1$，$g(x)=\\cos x+2ax$。当 $x\\in(-1,1)$ 时，曲线 $y=f(x)$ 与 $y=g(x)$ 恰有一个交点，则 $a=$（ ）",
-      "subject": "数学",
-      "tags": [
-        "三角函数图象",
-        "三角函数性质"
-      ],
-      "type": "单选",
-      "year": 2024,
-      "checkpointTags": [
-        "正弦函数的图像与五点法",
-        "由图像求解析式",
-        "三角函数性质的综合应用（含参）",
-        "正弦、余弦函数的单调性与最值"
-      ]
-    },
-    {
-      "analysis": "上下底面积分别为 $9\\sqrt{3}$ 与 $\\sqrt{3}$，由台体体积公式 $V=\\dfrac{1}{3}h(S_1+S_2+\\sqrt{S_1S_2})=\\dfrac{13\\sqrt{3}}{3}h=\\dfrac{52}{3}$ 得高 $h=\\dfrac{4}{\\sqrt{3}}$；上下底面中心连线在底面的投影长为 $\\dfrac{4\\sqrt{3}}{3}$，故所求正切值为 $\\dfrac{4/\\sqrt{3}}{4\\sqrt{3}/3}=1$，选 B。",
-      "answer": "B",
-      "id": "2024-II-MATH-07",
-      "no": 7,
-      "options": [
-        "A. $\\dfrac{1}{2}$",
-        "B. $1$",
-        "C. $2$",
-        "D. $3$"
-      ],
-      "paperId": "2024-newgaokao2-math",
-      "province": "新高考II卷",
-      "score": 5,
-      "source": "2024年新高考II卷数学 第7题",
-      "stem": "已知正三棱台 $ABC-A_1B_1C_1$ 的体积为 $\\dfrac{52}{3}$，$AB=6$，$A_1B_1=2$，则 $A_1A$ 与平面 $ABC$ 所成角的正切值为（ ）",
-      "subject": "数学",
-      "tags": [
-        "立体几何",
-        "线面角",
-        "体积"
-      ],
-      "type": "单选",
-      "year": 2024,
-      "checkpointTags": [
-        "证明与计算综合大题的结构",
-        "直线与平面所成的角",
-        "柱、锥、台的表面积与体积"
-      ]
-    },
-    {
-      "analysis": "定义域 $x>-b$。$f(x)\\ge0$ 恒成立要求两个零点重合：$x=-a$ 与 $x=1-b$ 须为同一点（否则 $f$ 在两零点之间变号），故 $a+b=1$；$a^2+b^2\\ge\\dfrac{(a+b)^2}{2}=\\dfrac{1}{2}$，等号在 $a=b=\\dfrac{1}{2}$ 时取得。选 C。",
-      "answer": "C",
-      "id": "2024-II-MATH-08",
-      "no": 8,
-      "options": [
-        "A. $\\dfrac{1}{8}$",
-        "B. $\\dfrac{1}{4}$",
-        "C. $\\dfrac{1}{2}$",
-        "D. $1$"
-      ],
-      "paperId": "2024-newgaokao2-math",
-      "province": "新高考II卷",
-      "score": 5,
-      "source": "2024年新高考II卷数学 第8题",
-      "stem": "设函数 $f(x)=(x+a)\\ln(x+b)$。若 $f(x)\\ge0$，则 $a^2+b^2$ 的最小值为（ ）",
-      "subject": "数学",
-      "tags": [
-        "函数最值",
-        "导数"
-      ],
-      "type": "单选",
-      "year": 2024,
-      "checkpointTags": [
-        "函数的最大（小）值",
-        "导数的概念与导函数"
-      ]
-    },
-    {
-      "analysis": "$f$ 的零点为 $\\dfrac{k\\pi}{2}$，$g$ 的零点为 $\\dfrac{\\pi}{8}+\\dfrac{k\\pi}{2}$，A 错；最大值同为 1，B 对；最小正周期同为 $\\pi$，C 对；对称轴分别为 $x=\\dfrac{\\pi}{4}+\\dfrac{k\\pi}{2}$ 与 $x=\\dfrac{3\\pi}{8}+\\dfrac{k\\pi}{2}$，D 错。选 BC。",
-      "answer": "BC",
-      "id": "2024-II-MATH-09",
-      "no": 9,
-      "options": [
-        "A. $f(x)$ 与 $g(x)$ 有相同的零点",
-        "B. $f(x)$ 与 $g(x)$ 有相同的最大值",
-        "C. $f(x)$ 与 $g(x)$ 有相同的最小正周期",
-        "D. $f(x)$ 与 $g(x)$ 的图象有相同的对称轴"
-      ],
-      "paperId": "2024-newgaokao2-math",
-      "province": "新高考II卷",
-      "score": 6,
-      "source": "2024年新高考II卷数学 第9题",
-      "stem": "对于函数 $f(x)=\\sin2x$ 和 $g(x)=\\sin\\left(2x-\\dfrac{\\pi}{4}\\right)$，下列说法中正确的有（ ）",
-      "subject": "数学",
-      "tags": [
-        "函数零点",
-        "函数图象",
-        "函数最值",
-        "三角恒等变换",
-        "二倍角公式",
-        "三角函数图象",
-        "三角函数性质",
-        "函数周期性"
-      ],
-      "type": "多选",
-      "year": 2024,
-      "checkpointTags": [
-        "函数的零点与方程的根",
-        "判断零点个数与所在区间",
-        "函数图像的识别（排除法）",
-        "函数的最大（小）值",
-        "三角恒等变换的综合应用",
-        "两角和与差的正弦、余弦、正切公式",
-        "二倍角公式及其变形",
-        "正弦函数的图像与五点法",
-        "由图像求解析式",
-        "三角函数性质的综合应用（含参）",
-        "正弦、余弦函数的单调性与最值",
-        "正弦、余弦函数的周期性与奇偶性"
-      ]
-    },
-    {
-      "analysis": "$l$：$x=-1$，$\\odot A$ 圆心 $(0,4)$、半径 1，距离为 1，相切，A 对；$P$，$A$，$B$ 共线时 $P(4,4)$，$|PQ|^2=|PA|^2-1=15$，B 对；$|PB|=2$ 时 $P(1,\\pm2)$，$\\overrightarrow{PA}\\cdot\\overrightarrow{AB}\\ne0$，C 错；$|PA|=|PB|$ 即 $P$ 在以 $A$ 为焦点、$l$ 为准线的抛物线上，与 $C$ 联立得 $y^2-16y+30=0$，有两解，D 对。选 ABD。",
-      "answer": "ABD",
-      "id": "2024-II-MATH-10",
-      "no": 10,
-      "options": [
-        "A. $l$ 与 $\\odot A$ 相切",
-        "B. 当 $P$，$A$，$B$ 三点共线时，$|PQ|=\\sqrt{15}$",
-        "C. 当 $|PB|=2$ 时，$PA\\perp AB$",
-        "D. 满足 $|PA|=|PB|$ 的点 $P$ 有且仅有 2 个"
-      ],
-      "paperId": "2024-newgaokao2-math",
-      "province": "新高考II卷",
-      "score": 6,
-      "source": "2024年新高考II卷数学 第10题",
-      "stem": "抛物线 $C$：$y^2=4x$ 的准线为 $l$，$P$ 为 $C$ 上动点。过 $P$ 作 $\\odot A$：$x^2+(y-4)^2=1$ 的一条切线，$Q$ 为切点。过 $P$ 作 $l$ 的垂线，垂足为 $B$。则（ ）",
-      "subject": "数学",
-      "tags": [
-        "圆锥曲线",
-        "抛物线",
-        "准线",
-        "抛物线动点"
-      ],
-      "type": "多选",
-      "year": 2024,
-      "checkpointTags": [
-        "圆锥曲线的统一性质与对照表",
-        "抛物线的定义与标准方程",
-        "圆锥曲线中的焦点、准线问题",
-        "抛物线的几何性质",
-        "范围与最值问题"
-      ]
-    },
-    {
-      "analysis": "$f'(x)=6x(x-a)$。$a>1$ 时 $f(0)=1>0$，$f(a)=1-a^3<0$，结合单调性与两端趋势得三个零点，A 对；$a<0$ 时 $f'$ 在 $x=0$ 两侧同号（均为正），$x=0$ 不是极值点，B 错；三次函数图象无对称轴，C 错；拐点为 $(a/3,f(a/3))$，取 $a=3$ 则 $(1,f(1))$ 为对称中心，D 对。选 AD。",
-      "answer": "AD",
-      "id": "2024-II-MATH-11",
-      "no": 11,
-      "options": [
-        "A. 当 $a>1$ 时，$f(x)$ 有三个零点",
-        "B. 当 $a<0$ 时，$x=0$ 是 $f(x)$ 的极大值点",
-        "C. 存在 $a$，$b$，使得 $x=b$ 为曲线 $y=f(x)$ 的对称轴",
-        "D. 存在 $a$，使得点 $(1,f(1))$ 为曲线 $y=f(x)$ 的对称中心"
-      ],
-      "paperId": "2024-newgaokao2-math",
-      "province": "新高考II卷",
-      "score": 6,
-      "source": "2024年新高考II卷数学 第11题",
-      "stem": "设函数 $f(x)=2x^3-3ax^2+1$，则（ ）",
-      "subject": "数学",
-      "tags": [
-        "函数对称性",
-        "导数",
-        "导数极值",
-        "导数零点",
-        "函数零点"
-      ],
-      "type": "多选",
-      "year": 2024,
-      "checkpointTags": [
-        "函数的对称性（轴对称与中心对称）",
-        "导数的概念与导函数",
-        "极值的概念与求法",
-        "利用导数研究函数的零点与方程的根",
-        "函数的零点与方程的根",
-        "判断零点个数与所在区间"
-      ]
-    },
-    {
-      "analysis": "设首项 $a_1$、公差 $d$，则 $2a_1+5d=7$，$4a_1+7d=5$，解得 $a_1=-4$，$d=3$，$S_{10}=10a_1+45d=95$。",
-      "answer": "$95$",
-      "id": "2024-II-MATH-12",
-      "no": 12,
-      "options": null,
-      "paperId": "2024-newgaokao2-math",
-      "province": "新高考II卷",
-      "score": 5,
-      "source": "2024年新高考II卷数学 第12题",
-      "stem": "记 $S_n$ 为等差数列 $\\{a_n\\}$ 的前 $n$ 项和。若 $a_3+a_4=7$，$3a_2+a_5=5$，则 $S_{10}=$______.",
-      "subject": "数学",
-      "tags": [
-        "等差数列",
-        "前n项和",
-        "数列求和"
-      ],
-      "type": "填空",
-      "year": 2024,
-      "checkpointTags": [
-        "等差数列的定义与通项公式",
-        "等差数列的前 n 项和公式",
-        "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
-        "公式法与分组求和",
-        "求和方法的选择与综合"
-      ]
-    },
-    {
-      "analysis": "$\\tan(\\alpha+\\beta)=\\dfrac{4}{1-(\\sqrt{2}+1)}=-2\\sqrt{2}$；由象限得 $\\alpha+\\beta$ 的正弦为负，结合 $\\sin^2+\\cos^2=1$ 解得 $\\sin(\\alpha+\\beta)=-\\dfrac{2\\sqrt{2}}{3}$。",
-      "answer": "$-\\dfrac{2\\sqrt{2}}{3}$",
-      "id": "2024-II-MATH-13",
-      "no": 13,
-      "options": null,
-      "paperId": "2024-newgaokao2-math",
-      "province": "新高考II卷",
-      "score": 5,
-      "source": "2024年新高考II卷数学 第13题",
-      "stem": "已知 $\\alpha$ 为第一象限角，$\\beta$ 为第三象限角，$\\tan\\alpha+\\tan\\beta=4$，$\\tan\\alpha\\tan\\beta=\\sqrt{2}+1$，则 $\\sin(\\alpha+\\beta)=$______.",
-      "subject": "数学",
-      "tags": [
-        "三角恒等变换",
-        "同角三角函数"
-      ],
-      "type": "填空",
-      "year": 2024,
-      "checkpointTags": [
-        "三角恒等变换的综合应用",
-        "两角和与差的正弦、余弦、正切公式",
-        "同角三角函数的基本关系"
-      ]
-    },
-    {
-      "analysis": "每行每列恰选一个即列的排列，共有 $4\\times3\\times2\\times1=24$ 种；逐一比较 24 种选法之和，最大为 $15+21+33+43=112$。",
-      "answer": "（1）$24$；（2）$112$",
-      "id": "2024-II-MATH-14",
-      "no": 14,
-      "options": null,
-      "paperId": "2024-newgaokao2-math",
-      "province": "新高考II卷",
-      "score": 5,
-      "source": "2024年新高考II卷数学 第14题",
-      "stem": "在如图的 $4\\times4$ 的方格表中选 4 个方格，要求每行和每列均恰有一个方格被选中，则共有______种选法。在所有符合上述要求的选法中，选中方格中的 4 个数之和的最大值是______。方格表（按行）：11 21 31 40；12 22 33 42；13 22 33 43；15 24 34 44。",
-      "subject": "数学",
-      "tags": [
-        "函数最值",
-        "函数"
-      ],
-      "type": "填空",
-      "year": 2024,
-      "checkpointTags": [
-        "函数的最大（小）值",
-        "函数的定义与三要素"
-      ]
-    },
-    {
-      "analysis": "（1）$\\sin A+\\sqrt{3}\\cos A=2\\sin\\left(A+\\dfrac{\\pi}{3}\\right)=2$，$A\\in(0,\\pi)$，得 $A=\\dfrac{\\pi}{6}$。（2）由正弦定理 $\\sqrt{2}\\sin B\\sin C=2\\sin C\\sin B\\cos B$，得 $\\cos B=\\dfrac{\\sqrt{2}}{2}$，$B=\\dfrac{\\pi}{4}$，$C=\\dfrac{7\\pi}{12}$；$b=2\\sqrt{2}$，$c=\\sqrt{6}+\\sqrt{2}$，周长为 $2+\\sqrt{6}+3\\sqrt{2}$。",
-      "answer": "（1）$A=\\dfrac{\\pi}{6}$；（2）周长为 $2+\\sqrt{6}+3\\sqrt{2}$",
-      "id": "2024-II-MATH-15",
-      "no": 15,
-      "options": null,
-      "paperId": "2024-newgaokao2-math",
-      "province": "新高考II卷",
-      "score": 13,
-      "source": "2024年新高考II卷数学 第15题",
-      "stem": "记 $\\triangle ABC$ 的内角 $A$、$B$、$C$ 的对边分别为 $a$、$b$、$c$，已知 $\\sin A+\\sqrt{3}\\cos A=2$。（1）求 $A$；（2）若 $a=2$，$\\sqrt{2}b\\sin C=c\\sin2B$，求 $\\triangle ABC$ 的周长.",
-      "subject": "数学",
-      "tags": [
-        "正弦定理",
-        "解三角形",
-        "三角恒等变换"
-      ],
-      "type": "解答",
-      "year": 2024,
-      "checkpointTags": [
-        "正弦定理",
-        "用正、余弦定理解三角形（已知类型与解的个数）",
-        "解三角形的综合计算（多小问递进）",
-        "三角恒等变换的综合应用",
-        "两角和与差的正弦、余弦、正切公式"
-      ]
-    },
-    {
-      "analysis": "（1）$a=1$ 时 $f'(x)=e^x-1$，$f(1)=e-2$，$f'(1)=e-1$，切线为 $y-(e-2)=(e-1)(x-1)$，即 $(e-1)x-y-1=0$。（2）$f'(x)=e^x-a$；有极小值需 $a>0$，极小值点 $x=\\ln a$，极小值 $f(\\ln a)=a-a\\ln a-a^3<0$，即 $1-\\ln a-a^2<0$；设 $\\varphi(a)=1-\\ln a-a^2$ 单调递减，$\\varphi(1)=0$，故 $a>1$。",
-      "answer": "（1）$(e-1)x-y-1=0$；（2）$(1,+\\infty)$",
-      "id": "2024-II-MATH-16",
-      "no": 16,
-      "options": null,
-      "paperId": "2024-newgaokao2-math",
-      "province": "新高考II卷",
-      "score": 15,
-      "source": "2024年新高考II卷数学 第16题",
-      "stem": "已知函数 $f(x)=e^x-ax-a^3$。（1）当 $a=1$ 时，求曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线方程；（2）若 $f(x)$ 有极小值，且极小值小于 0，求 $a$ 的取值范围.",
-      "subject": "数学",
-      "tags": [
-        "导数",
-        "导数切线问题",
-        "切线方程",
-        "导数极值"
-      ],
-      "type": "解答",
-      "year": 2024,
-      "checkpointTags": [
-        "导数的概念与导函数",
-        "切线问题（在点处、过点、公切线）",
-        "导数的几何意义与切线方程",
-        "极值的概念与求法"
-      ]
-    },
-    {
-      "analysis": "（1）$AE=2\\sqrt{3}$，$AF=4$，由余弦定理 $EF=2$，$AE^2+EF^2=AF^2$，故 $EF\\perp AD$，翻折后 $EF\\perp PE$ 且 $EF\\perp DE$，所以 $EF\\perp$ 平面 $PDE$，$EF\\perp PD$。（2）由 $ED=3\\sqrt{3}$，$CD=3$ 得 $CE=6$；$PC=4\\sqrt{3}$，$PE=2\\sqrt{3}$，$EC^2+PE^2=PC^2$，故 $PE\\perp$ 平面 $ABCD$；以 $E$ 为原点建系，用空间向量法求得两平面法向量夹角余弦为 $\\dfrac{1}{\\sqrt{65}}$，故所成二面角的正弦值为 $\\dfrac{8\\sqrt{65}}{65}$。",
-      "answer": "（1）证明见解析；（2）$\\dfrac{8\\sqrt{65}}{65}$",
-      "id": "2024-II-MATH-17",
-      "no": 17,
-      "options": null,
-      "paperId": "2024-newgaokao2-math",
-      "province": "新高考II卷",
-      "score": 15,
-      "source": "2024年新高考II卷数学 第17题",
-      "stem": "如图，平面四边形 $ABCD$ 中，$AB=8$，$CD=3$，$AD=5\\sqrt{3}$，$\\angle ADC=90^\\circ$，$\\angle BAD=30^\\circ$，点 $E$，$F$ 满足 $\\overrightarrow{AE}=\\dfrac{2}{5}\\overrightarrow{AD}$，$\\overrightarrow{AF}=\\dfrac{1}{2}\\overrightarrow{AB}$，将 $\\triangle AEF$ 沿 $EF$ 翻折至 $\\triangle PEF$，使得 $PC=4\\sqrt{3}$。（1）证明：$EF\\perp PD$；（2）求面 $PCD$ 与面 $PBF$ 所成的二面角的正弦值.",
-      "subject": "数学",
-      "tags": [
-        "余弦定理",
-        "解三角形",
-        "立体几何",
-        "二面角",
-        "折叠问题",
-        "空间向量",
-        "法向量"
-      ],
-      "type": "解答",
-      "year": 2024,
-      "checkpointTags": [
-        "余弦定理及其推论",
-        "用正、余弦定理解三角形（已知类型与解的个数）",
-        "解三角形的综合计算（多小问递进）",
-        "证明与计算综合大题的结构",
-        "二面角的向量求法",
-        "二面角的概念与作法初步",
-        "折叠问题",
-        "空间向量的坐标运算",
-        "方向向量与法向量",
-        "法向量的求法"
-      ]
-    },
-    {
-      "analysis": "（1）成绩不少于 5 分当且仅当甲第一阶段至少投中 1 次且乙第二阶段至少投中 1 次，概率 $(1-0.6^3)(1-0.5^3)=0.686$。（2）①甲先时得 15 分的概率为 $[1-(1-p)^3]q^3$，乙先时为 $[1-(1-q)^3]p^3$，作差得 $3pq(p-q)[(1-p)(1-q)-1]>0$，故甲先更大。②甲先时期望 $E(X)=15[1-(1-p)^3]q$，乙先时 $E(Y)=15[1-(1-q)^3]p$，作差 $E(X)-E(Y)=15(p-q)pq(p+q-3)>0$（因 $0<p<q<1$），故甲先更大。",
-      "answer": "（1）$0.686$；（2）①由甲参加第一阶段比赛；②由甲参加第一阶段比赛",
-      "id": "2024-II-MATH-18",
-      "no": 18,
-      "options": null,
-      "paperId": "2024-newgaokao2-math",
-      "province": "新高考II卷",
-      "score": 17,
-      "source": "2024年新高考II卷数学 第18题",
-      "stem": "某投篮比赛分为两个阶段，每个参赛队由两名队员组成。比赛具体规则如下：第一阶段由参赛队中一名队员投篮 3 次，若 3 次都未投中，则该队被淘汰，比赛成绩为 0 分；若至少投中 1 次，则该队进入第二阶段。第二阶段由该队的另一名队员投篮 3 次，每次投篮投中得 5 分，未投中得 0 分。该队的比赛成绩为第二阶段的得分总和。某参赛队由甲、乙两名队员组成，设甲每次投中的概率为 $p$，乙每次投中的概率为 $q$，各次投中与否相互独立。（1）若 $p=0.4$，$q=0.5$，甲参加第一阶段比赛，求甲、乙所在队的比赛成绩不少于 5 分的概率；（2）假设 $0<p<q$。①为使得甲、乙所在队的比赛成绩为 15 分的概率最大，应该由谁参加第一阶段比赛？②为使得甲、乙所在队的比赛成绩的数学期望最大，应该由谁参加第一阶段比赛？",
-      "subject": "数学",
-      "tags": [
-        "古典概型",
-        "概率计算",
-        "独立事件",
-        "数学期望"
-      ],
-      "type": "解答",
-      "year": 2024,
-      "checkpointTags": [
-        "古典概型的特征与计算公式",
-        "概率的基本性质",
-        "独立事件概率的计算",
-        "离散型随机变量的均值（期望）"
-      ]
-    },
-    {
-      "analysis": "（1）$m=25-16=9$，$C$：$x^2-y^2=9$；过 $P_1(5,4)$ 斜率为 $\\dfrac{1}{2}$ 的直线 $y=\\dfrac{x+3}{2}$ 与 $C$ 联立得 $x=-3$ 或 $5$，$Q_1(-3,0)$，关于 $y$ 轴对称得 $P_2(3,0)$，故 $x_2=3$，$y_2=0$。（2）设过 $P_n$ 斜率为 $k$ 的直线与 $C$ 联立，由韦达定理得交点横坐标之积与 $x_n,y_n$ 的关系，推得 $x_{n+1}-y_{n+1}=\\dfrac{1+k}{1-k}(x_n-y_n)$。（3）由（2）及坐标递推得 $S_n$ 为与 $n$ 无关的定值，故 $S_n=S_{n+1}$。",
-      "answer": "（1）$x_2=3$，$y_2=0$；（2）证明见解析；（3）证明见解析",
-      "id": "2024-II-MATH-19",
-      "no": 19,
-      "options": null,
-      "paperId": "2024-newgaokao2-math",
-      "province": "新高考II卷",
-      "score": 17,
-      "source": "2024年新高考II卷数学 第19题",
-      "stem": "已知双曲线 $C$：$x^2-y^2=m(m>0)$，点 $P_1(5,4)$ 在 $C$ 上，$k$ 为常数，$0<k<1$。按照如下方式依次构造点 $P_n(n=2,3,\\cdots)$：过点 $P_{n-1}$ 作斜率为 $k$ 的直线与 $C$ 的左支交于点 $Q_{n-1}$，令 $P_n$ 为 $Q_{n-1}$ 关于 $y$ 轴的对称点。记 $P_n$ 的坐标为 $(x_n,y_n)$。（1）若 $k=\\dfrac{1}{2}$，求 $x_2$，$y_2$；（2）证明：数列 $\\{x_n-y_n\\}$ 是公比为 $\\dfrac{1+k}{1-k}$ 的等比数列；（3）设 $S_n$ 为 $\\triangle P_nP_{n+1}P_{n+2}$ 的面积。证明：对于任意正整数 $n$，$S_n=S_{n+1}$.",
-      "subject": "数学",
-      "tags": [
-        "圆锥曲线",
-        "双曲线",
-        "直线与圆锥曲线",
-        "直线与双曲线",
-        "韦达定理",
-        "双曲线动点",
-        "三角形面积",
-        "等比数列",
-        "前n项和",
-        "数列不等式"
-      ],
-      "type": "解答",
-      "year": 2024,
-      "checkpointTags": [
-        "圆锥曲线的统一性质与对照表",
-        "双曲线的定义与标准方程",
-        "直线与圆锥曲线联立与韦达定理",
-        "直线与双曲线的位置关系初步",
-        "一元二次方程根与系数的关系（韦达定理）",
-        "双曲线的几何性质与渐近线",
-        "范围与最值问题",
-        "三角形面积公式体系",
-        "等比数列的定义与通项公式",
-        "等比数列的前 n 项和公式",
-        "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
-        "数列与不等式（放缩证明）"
-      ]
-    }
-  ]
+  {
+   "analysis": "取 $x=-1$ 得 $|x+1|=0$，$p$ 为假命题，$\\neg p$ 为真命题；取 $x=1$ 得 $x^3=x$，$q$ 为真命题。故选 B。",
+   "answer": "B",
+   "id": "2024-II-MATH-02",
+   "no": 2,
+   "options": [
+    "A. $p$ 和 $q$ 都是真命题",
+    "B. $\\neg p$ 和 $q$ 都是真命题",
+    "C. $p$ 和 $\\neg q$ 都是真命题",
+    "D. $\\neg p$ 和 $\\neg q$ 都是真命题"
+   ],
+   "paperId": "2024-newgaokao2-math",
+   "province": "新高考II卷",
+   "score": 5,
+   "source": "2024年新高考II卷数学 第2题",
+   "stem": "已知命题 $p$：$\\forall x\\in\\mathbf{R}$，$|x+1|>1$；命题 $q$：$\\exists x>0$，$x^3=x$。则（ ）",
+   "subject": "数学",
+   "tags": [
+    "全称量词",
+    "命题"
+   ],
+   "type": "单选",
+   "year": 2024,
+   "checkpointTags": [
+    "全称量词命题与存在量词命题"
+   ]
+  },
+  {
+   "analysis": "由 $(\\vec{b}-2\\vec{a})\\cdot\\vec{b}=0$ 得 $|\\vec{b}|^2=2\\vec{a}\\cdot\\vec{b}$；由 $|\\vec{a}+2\\vec{b}|^2=1+4\\vec{a}\\cdot\\vec{b}+4|\\vec{b}|^2=4$，代入得 $6|\\vec{b}|^2=3$，$|\\vec{b}|=\\dfrac{\\sqrt{2}}{2}$，选 B。",
+   "answer": "B",
+   "id": "2024-II-MATH-03",
+   "no": 3,
+   "options": [
+    "A. $\\dfrac{1}{2}$",
+    "B. $\\dfrac{\\sqrt{2}}{2}$",
+    "C. $\\dfrac{\\sqrt{3}}{2}$",
+    "D. $1$"
+   ],
+   "paperId": "2024-newgaokao2-math",
+   "province": "新高考II卷",
+   "score": 5,
+   "source": "2024年新高考II卷数学 第3题",
+   "stem": "已知向量 $\\vec{a}$，$\\vec{b}$ 满足 $|\\vec{a}|=1$，$|\\vec{a}+2\\vec{b}|=2$，且 $(\\vec{b}-2\\vec{a})\\perp\\vec{b}$，则 $|\\vec{b}|=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "平面向量",
+    "数量积",
+    "向量模"
+   ],
+   "type": "单选",
+   "year": 2024,
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "数量积的运算律与夹角、模的计算"
+   ]
+  },
+  {
+   "analysis": "前三组累计频数 36，第 50、51 个数据落在 [1050,1100)，中位数不小于 1050，A 错；低于 1100 的占比 66%，B 错；极差为最大值与最小值之差，介于 200 与 300 之间，C 对；组中值估算平均值约为 1067 kg，D 错。选 C。",
+   "answer": "C",
+   "id": "2024-II-MATH-04",
+   "no": 4,
+   "options": [
+    "A. 100 块稻田亩产量的中位数小于 1050 kg",
+    "B. 100 块稻田中亩产量低于 1100 kg 的稻田所占比例超过 80%",
+    "C. 100 块稻田亩产量的极差介于 200 kg 至 300 kg 之间",
+    "D. 100 块稻田亩产量的平均值介于 900 kg 至 1000 kg 之间"
+   ],
+   "paperId": "2024-newgaokao2-math",
+   "province": "新高考II卷",
+   "score": 5,
+   "source": "2024年新高考II卷数学 第4题",
+   "stem": "某农业研究部门在面积相等的 100 块稻田上种植一种新型水稻，得到各块稻田的亩产量（单位：kg）并整理得下表：亩产量 [900,950) 频数 6；[950,1000) 频数 12；[1000,1050) 频数 18；[1050,1100) 频数 30；[1100,1150) 频数 24；[1150,1200) 频数 10。根据表中数据，下列结论中正确的是（ ）",
+   "subject": "数学",
+   "tags": [
+    "平均数",
+    "中位数"
+   ],
+   "type": "单选",
+   "year": 2024,
+   "checkpointTags": [
+    "众数、中位数、平均数"
+   ]
+  },
+  {
+   "analysis": "设 $M(x,y)$，则 $P(x,2y)$，代入 $x^2+(2y)^2=16$ 得 $\\dfrac{x^2}{16}+\\dfrac{y^2}{4}=1(y>0)$，选 A。",
+   "answer": "A",
+   "id": "2024-II-MATH-05",
+   "no": 5,
+   "options": [
+    "A. $\\dfrac{x^2}{16}+\\dfrac{y^2}{4}=1(y>0)$",
+    "B. $\\dfrac{x^2}{16}+\\dfrac{y^2}{8}=1(y>0)$",
+    "C. $\\dfrac{y^2}{16}+\\dfrac{x^2}{4}=1(y>0)$",
+    "D. $\\dfrac{y^2}{16}+\\dfrac{x^2}{8}=1(y>0)$"
+   ],
+   "paperId": "2024-newgaokao2-math",
+   "province": "新高考II卷",
+   "score": 5,
+   "source": "2024年新高考II卷数学 第5题",
+   "stem": "已知曲线 $C$：$x^2+y^2=16(y>0)$，从 $C$ 上任意一点 $P$ 向 $x$ 轴作垂线段 $PP'$，$P'$ 为垂足，则线段 $PP'$ 的中点 $M$ 的轨迹方程为（ ）",
+   "subject": "数学",
+   "tags": [
+    "轨迹方程",
+    "椭圆",
+    "圆锥曲线"
+   ],
+   "type": "单选",
+   "year": 2024,
+   "checkpointTags": [
+    "求轨迹方程（定义法、直接法、相关点法）",
+    "椭圆的定义与标准方程",
+    "圆锥曲线的统一性质与对照表"
+   ]
+  },
+  {
+   "analysis": "令 $h(x)=f(x)-g(x)=ax^2-\\cos x+a-1$（偶函数），$h(0)=a-2$。当 $a=2$ 时 $h(x)=2x^2-\\cos x+1$，$h(0)=0$ 且 $h$ 在 $(0,1)$ 上单调递增、在 $(-1,0)$ 上单调递减，故在 $(-1,1)$ 内仅有零点 $x=0$；$a\\ne2$ 时零点个数为 0 或 2。故 $a=2$，选 D。",
+   "answer": "D",
+   "id": "2024-II-MATH-06",
+   "no": 6,
+   "options": [
+    "A. $-1$",
+    "B. $\\dfrac{1}{2}$",
+    "C. $1$",
+    "D. $2$"
+   ],
+   "paperId": "2024-newgaokao2-math",
+   "province": "新高考II卷",
+   "score": 5,
+   "source": "2024年新高考II卷数学 第6题",
+   "stem": "设函数 $f(x)=a(x+1)^2-1$，$g(x)=\\cos x+2ax$。当 $x\\in(-1,1)$ 时，曲线 $y=f(x)$ 与 $y=g(x)$ 恰有一个交点，则 $a=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "三角函数图象",
+    "三角函数性质"
+   ],
+   "type": "单选",
+   "year": 2024,
+   "checkpointTags": [
+    "正弦函数的图像与五点法",
+    "由图像求解析式",
+    "三角函数性质的综合应用（含参）",
+    "正弦、余弦函数的单调性与最值"
+   ]
+  },
+  {
+   "analysis": "上下底面积分别为 $9\\sqrt{3}$ 与 $\\sqrt{3}$，由台体体积公式 $V=\\dfrac{1}{3}h(S_1+S_2+\\sqrt{S_1S_2})=\\dfrac{13\\sqrt{3}}{3}h=\\dfrac{52}{3}$ 得高 $h=\\dfrac{4}{\\sqrt{3}}$；上下底面中心连线在底面的投影长为 $\\dfrac{4\\sqrt{3}}{3}$，故所求正切值为 $\\dfrac{4/\\sqrt{3}}{4\\sqrt{3}/3}=1$，选 B。",
+   "answer": "B",
+   "id": "2024-II-MATH-07",
+   "no": 7,
+   "options": [
+    "A. $\\dfrac{1}{2}$",
+    "B. $1$",
+    "C. $2$",
+    "D. $3$"
+   ],
+   "paperId": "2024-newgaokao2-math",
+   "province": "新高考II卷",
+   "score": 5,
+   "source": "2024年新高考II卷数学 第7题",
+   "stem": "已知正三棱台 $ABC-A_1B_1C_1$ 的体积为 $\\dfrac{52}{3}$，$AB=6$，$A_1B_1=2$，则 $A_1A$ 与平面 $ABC$ 所成角的正切值为（ ）",
+   "subject": "数学",
+   "tags": [
+    "立体几何",
+    "线面角",
+    "体积"
+   ],
+   "type": "单选",
+   "year": 2024,
+   "checkpointTags": [
+    "证明与计算综合大题的结构",
+    "直线与平面所成的角",
+    "柱、锥、台的表面积与体积"
+   ]
+  },
+  {
+   "analysis": "定义域 $x>-b$。$f(x)\\ge0$ 恒成立要求两个零点重合：$x=-a$ 与 $x=1-b$ 须为同一点（否则 $f$ 在两零点之间变号），故 $a+b=1$；$a^2+b^2\\ge\\dfrac{(a+b)^2}{2}=\\dfrac{1}{2}$，等号在 $a=b=\\dfrac{1}{2}$ 时取得。选 C。",
+   "answer": "C",
+   "id": "2024-II-MATH-08",
+   "no": 8,
+   "options": [
+    "A. $\\dfrac{1}{8}$",
+    "B. $\\dfrac{1}{4}$",
+    "C. $\\dfrac{1}{2}$",
+    "D. $1$"
+   ],
+   "paperId": "2024-newgaokao2-math",
+   "province": "新高考II卷",
+   "score": 5,
+   "source": "2024年新高考II卷数学 第8题",
+   "stem": "设函数 $f(x)=(x+a)\\ln(x+b)$。若 $f(x)\\ge0$，则 $a^2+b^2$ 的最小值为（ ）",
+   "subject": "数学",
+   "tags": [
+    "函数最值",
+    "导数"
+   ],
+   "type": "单选",
+   "year": 2024,
+   "checkpointTags": [
+    "函数的最大（小）值",
+    "导数的概念与导函数"
+   ]
+  },
+  {
+   "analysis": "$f$ 的零点为 $\\dfrac{k\\pi}{2}$，$g$ 的零点为 $\\dfrac{\\pi}{8}+\\dfrac{k\\pi}{2}$，A 错；最大值同为 1，B 对；最小正周期同为 $\\pi$，C 对；对称轴分别为 $x=\\dfrac{\\pi}{4}+\\dfrac{k\\pi}{2}$ 与 $x=\\dfrac{3\\pi}{8}+\\dfrac{k\\pi}{2}$，D 错。选 BC。",
+   "answer": "BC",
+   "id": "2024-II-MATH-09",
+   "no": 9,
+   "options": [
+    "A. $f(x)$ 与 $g(x)$ 有相同的零点",
+    "B. $f(x)$ 与 $g(x)$ 有相同的最大值",
+    "C. $f(x)$ 与 $g(x)$ 有相同的最小正周期",
+    "D. $f(x)$ 与 $g(x)$ 的图象有相同的对称轴"
+   ],
+   "paperId": "2024-newgaokao2-math",
+   "province": "新高考II卷",
+   "score": 6,
+   "source": "2024年新高考II卷数学 第9题",
+   "stem": "对于函数 $f(x)=\\sin2x$ 和 $g(x)=\\sin\\left(2x-\\dfrac{\\pi}{4}\\right)$，下列说法中正确的有（ ）",
+   "subject": "数学",
+   "tags": [
+    "函数零点",
+    "函数图象",
+    "函数最值",
+    "三角恒等变换",
+    "二倍角公式",
+    "三角函数图象",
+    "三角函数性质",
+    "函数周期性"
+   ],
+   "type": "多选",
+   "year": 2024,
+   "checkpointTags": [
+    "函数的零点与方程的根",
+    "判断零点个数与所在区间",
+    "函数图像的识别（排除法）",
+    "函数的最大（小）值",
+    "三角恒等变换的综合应用",
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形",
+    "正弦函数的图像与五点法",
+    "由图像求解析式",
+    "三角函数性质的综合应用（含参）",
+    "正弦、余弦函数的单调性与最值",
+    "正弦、余弦函数的周期性与奇偶性"
+   ]
+  },
+  {
+   "analysis": "$l$：$x=-1$，$\\odot A$ 圆心 $(0,4)$、半径 1，距离为 1，相切，A 对；$P$，$A$，$B$ 共线时 $P(4,4)$，$|PQ|^2=|PA|^2-1=15$，B 对；$|PB|=2$ 时 $P(1,\\pm2)$，$\\overrightarrow{PA}\\cdot\\overrightarrow{AB}\\ne0$，C 错；$|PA|=|PB|$ 即 $P$ 在以 $A$ 为焦点、$l$ 为准线的抛物线上，与 $C$ 联立得 $y^2-16y+30=0$，有两解，D 对。选 ABD。",
+   "answer": "ABD",
+   "id": "2024-II-MATH-10",
+   "no": 10,
+   "options": [
+    "A. $l$ 与 $\\odot A$ 相切",
+    "B. 当 $P$，$A$，$B$ 三点共线时，$|PQ|=\\sqrt{15}$",
+    "C. 当 $|PB|=2$ 时，$PA\\perp AB$",
+    "D. 满足 $|PA|=|PB|$ 的点 $P$ 有且仅有 2 个"
+   ],
+   "paperId": "2024-newgaokao2-math",
+   "province": "新高考II卷",
+   "score": 6,
+   "source": "2024年新高考II卷数学 第10题",
+   "stem": "抛物线 $C$：$y^2=4x$ 的准线为 $l$，$P$ 为 $C$ 上动点。过 $P$ 作 $\\odot A$：$x^2+(y-4)^2=1$ 的一条切线，$Q$ 为切点。过 $P$ 作 $l$ 的垂线，垂足为 $B$。则（ ）",
+   "subject": "数学",
+   "tags": [
+    "圆锥曲线",
+    "抛物线",
+    "准线",
+    "抛物线动点"
+   ],
+   "type": "多选",
+   "year": 2024,
+   "checkpointTags": [
+    "圆锥曲线的统一性质与对照表",
+    "抛物线的定义与标准方程",
+    "圆锥曲线中的焦点、准线问题",
+    "抛物线的几何性质",
+    "范围与最值问题"
+   ]
+  },
+  {
+   "analysis": "$f'(x)=6x(x-a)$。$a>1$ 时 $f(0)=1>0$，$f(a)=1-a^3<0$，结合单调性与两端趋势得三个零点，A 对；$a<0$ 时 $f'$ 在 $x=0$ 两侧同号（均为正），$x=0$ 不是极值点，B 错；三次函数图象无对称轴，C 错；拐点为 $(a/3,f(a/3))$，取 $a=3$ 则 $(1,f(1))$ 为对称中心，D 对。选 AD。",
+   "answer": "AD",
+   "id": "2024-II-MATH-11",
+   "no": 11,
+   "options": [
+    "A. 当 $a>1$ 时，$f(x)$ 有三个零点",
+    "B. 当 $a<0$ 时，$x=0$ 是 $f(x)$ 的极大值点",
+    "C. 存在 $a$，$b$，使得 $x=b$ 为曲线 $y=f(x)$ 的对称轴",
+    "D. 存在 $a$，使得点 $(1,f(1))$ 为曲线 $y=f(x)$ 的对称中心"
+   ],
+   "paperId": "2024-newgaokao2-math",
+   "province": "新高考II卷",
+   "score": 6,
+   "source": "2024年新高考II卷数学 第11题",
+   "stem": "设函数 $f(x)=2x^3-3ax^2+1$，则（ ）",
+   "subject": "数学",
+   "tags": [
+    "函数对称性",
+    "导数",
+    "导数极值",
+    "导数零点",
+    "函数零点"
+   ],
+   "type": "多选",
+   "year": 2024,
+   "checkpointTags": [
+    "函数的对称性（轴对称与中心对称）",
+    "导数的概念与导函数",
+    "极值的概念与求法",
+    "利用导数研究函数的零点与方程的根",
+    "函数的零点与方程的根",
+    "判断零点个数与所在区间"
+   ]
+  },
+  {
+   "analysis": "设首项 $a_1$、公差 $d$，则 $2a_1+5d=7$，$4a_1+7d=5$，解得 $a_1=-4$，$d=3$，$S_{10}=10a_1+45d=95$。",
+   "answer": "$95$",
+   "id": "2024-II-MATH-12",
+   "no": 12,
+   "options": null,
+   "paperId": "2024-newgaokao2-math",
+   "province": "新高考II卷",
+   "score": 5,
+   "source": "2024年新高考II卷数学 第12题",
+   "stem": "记 $S_n$ 为等差数列 $\\{a_n\\}$ 的前 $n$ 项和。若 $a_3+a_4=7$，$3a_2+a_5=5$，则 $S_{10}=$______.",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "前n项和",
+    "数列求和"
+   ],
+   "type": "填空",
+   "year": 2024,
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式",
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
+    "公式法与分组求和",
+    "求和方法的选择与综合"
+   ]
+  },
+  {
+   "analysis": "$\\tan(\\alpha+\\beta)=\\dfrac{4}{1-(\\sqrt{2}+1)}=-2\\sqrt{2}$；由象限得 $\\alpha+\\beta$ 的正弦为负，结合 $\\sin^2+\\cos^2=1$ 解得 $\\sin(\\alpha+\\beta)=-\\dfrac{2\\sqrt{2}}{3}$。",
+   "answer": "$-\\dfrac{2\\sqrt{2}}{3}$",
+   "id": "2024-II-MATH-13",
+   "no": 13,
+   "options": null,
+   "paperId": "2024-newgaokao2-math",
+   "province": "新高考II卷",
+   "score": 5,
+   "source": "2024年新高考II卷数学 第13题",
+   "stem": "已知 $\\alpha$ 为第一象限角，$\\beta$ 为第三象限角，$\\tan\\alpha+\\tan\\beta=4$，$\\tan\\alpha\\tan\\beta=\\sqrt{2}+1$，则 $\\sin(\\alpha+\\beta)=$______.",
+   "subject": "数学",
+   "tags": [
+    "三角恒等变换",
+    "同角三角函数"
+   ],
+   "type": "填空",
+   "year": 2024,
+   "checkpointTags": [
+    "三角恒等变换的综合应用",
+    "两角和与差的正弦、余弦、正切公式",
+    "同角三角函数的基本关系"
+   ]
+  },
+  {
+   "analysis": "每行每列恰选一个即列的排列，共有 $4\\times3\\times2\\times1=24$ 种；逐一比较 24 种选法之和，最大为 $15+21+33+43=112$。",
+   "answer": "（1）$24$；（2）$112$",
+   "id": "2024-II-MATH-14",
+   "no": 14,
+   "options": null,
+   "paperId": "2024-newgaokao2-math",
+   "province": "新高考II卷",
+   "score": 5,
+   "source": "2024年新高考II卷数学 第14题",
+   "stem": "在如图的 $4\\times4$ 的方格表中选 4 个方格，要求每行和每列均恰有一个方格被选中，则共有______种选法。在所有符合上述要求的选法中，选中方格中的 4 个数之和的最大值是______。方格表（按行）：11 21 31 40；12 22 33 42；13 22 33 43；15 24 34 44。",
+   "subject": "数学",
+   "tags": [
+    "函数最值",
+    "函数"
+   ],
+   "type": "填空",
+   "year": 2024,
+   "checkpointTags": [
+    "函数的最大（小）值",
+    "函数的定义与三要素"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><rect x=\"86.0\" y=\"36.0\" width=\"47.0\" height=\"47.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"109.5\" y=\"64.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">11</text><rect x=\"133.0\" y=\"36.0\" width=\"47.0\" height=\"47.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"156.5\" y=\"64.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">21</text><rect x=\"180.0\" y=\"36.0\" width=\"47.0\" height=\"47.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"203.5\" y=\"64.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">31</text><rect x=\"227.0\" y=\"36.0\" width=\"47.0\" height=\"47.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"250.5\" y=\"64.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">40</text><rect x=\"86.0\" y=\"83.0\" width=\"47.0\" height=\"47.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"109.5\" y=\"111.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">12</text><rect x=\"133.0\" y=\"83.0\" width=\"47.0\" height=\"47.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"156.5\" y=\"111.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">22</text><rect x=\"180.0\" y=\"83.0\" width=\"47.0\" height=\"47.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"203.5\" y=\"111.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">33</text><rect x=\"227.0\" y=\"83.0\" width=\"47.0\" height=\"47.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"250.5\" y=\"111.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">42</text><rect x=\"86.0\" y=\"130.0\" width=\"47.0\" height=\"47.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"109.5\" y=\"158.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">13</text><rect x=\"133.0\" y=\"130.0\" width=\"47.0\" height=\"47.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"156.5\" y=\"158.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">22</text><rect x=\"180.0\" y=\"130.0\" width=\"47.0\" height=\"47.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"203.5\" y=\"158.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">33</text><rect x=\"227.0\" y=\"130.0\" width=\"47.0\" height=\"47.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"250.5\" y=\"158.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">43</text><rect x=\"86.0\" y=\"177.0\" width=\"47.0\" height=\"47.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"109.5\" y=\"205.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">15</text><rect x=\"133.0\" y=\"177.0\" width=\"47.0\" height=\"47.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"156.5\" y=\"205.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">24</text><rect x=\"180.0\" y=\"177.0\" width=\"47.0\" height=\"47.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"203.5\" y=\"205.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">34</text><rect x=\"227.0\" y=\"177.0\" width=\"47.0\" height=\"47.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"250.5\" y=\"205.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-weight=\"normal\" fill=\"#000\">44</text></svg>"
+  },
+  {
+   "analysis": "（1）$\\sin A+\\sqrt{3}\\cos A=2\\sin\\left(A+\\dfrac{\\pi}{3}\\right)=2$，$A\\in(0,\\pi)$，得 $A=\\dfrac{\\pi}{6}$。（2）由正弦定理 $\\sqrt{2}\\sin B\\sin C=2\\sin C\\sin B\\cos B$，得 $\\cos B=\\dfrac{\\sqrt{2}}{2}$，$B=\\dfrac{\\pi}{4}$，$C=\\dfrac{7\\pi}{12}$；$b=2\\sqrt{2}$，$c=\\sqrt{6}+\\sqrt{2}$，周长为 $2+\\sqrt{6}+3\\sqrt{2}$。",
+   "answer": "（1）$A=\\dfrac{\\pi}{6}$；（2）周长为 $2+\\sqrt{6}+3\\sqrt{2}$",
+   "id": "2024-II-MATH-15",
+   "no": 15,
+   "options": null,
+   "paperId": "2024-newgaokao2-math",
+   "province": "新高考II卷",
+   "score": 13,
+   "source": "2024年新高考II卷数学 第15题",
+   "stem": "记 $\\triangle ABC$ 的内角 $A$、$B$、$C$ 的对边分别为 $a$、$b$、$c$，已知 $\\sin A+\\sqrt{3}\\cos A=2$。（1）求 $A$；（2）若 $a=2$，$\\sqrt{2}b\\sin C=c\\sin2B$，求 $\\triangle ABC$ 的周长.",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "解三角形",
+    "三角恒等变换"
+   ],
+   "type": "解答",
+   "year": 2024,
+   "checkpointTags": [
+    "正弦定理",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "解三角形的综合计算（多小问递进）",
+    "三角恒等变换的综合应用",
+    "两角和与差的正弦、余弦、正切公式"
+   ]
+  },
+  {
+   "analysis": "（1）$a=1$ 时 $f'(x)=e^x-1$，$f(1)=e-2$，$f'(1)=e-1$，切线为 $y-(e-2)=(e-1)(x-1)$，即 $(e-1)x-y-1=0$。（2）$f'(x)=e^x-a$；有极小值需 $a>0$，极小值点 $x=\\ln a$，极小值 $f(\\ln a)=a-a\\ln a-a^3<0$，即 $1-\\ln a-a^2<0$；设 $\\varphi(a)=1-\\ln a-a^2$ 单调递减，$\\varphi(1)=0$，故 $a>1$。",
+   "answer": "（1）$(e-1)x-y-1=0$；（2）$(1,+\\infty)$",
+   "id": "2024-II-MATH-16",
+   "no": 16,
+   "options": null,
+   "paperId": "2024-newgaokao2-math",
+   "province": "新高考II卷",
+   "score": 15,
+   "source": "2024年新高考II卷数学 第16题",
+   "stem": "已知函数 $f(x)=e^x-ax-a^3$。（1）当 $a=1$ 时，求曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线方程；（2）若 $f(x)$ 有极小值，且极小值小于 0，求 $a$ 的取值范围.",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "导数切线问题",
+    "切线方程",
+    "导数极值"
+   ],
+   "type": "解答",
+   "year": 2024,
+   "checkpointTags": [
+    "导数的概念与导函数",
+    "切线问题（在点处、过点、公切线）",
+    "导数的几何意义与切线方程",
+    "极值的概念与求法"
+   ]
+  },
+  {
+   "analysis": "（1）$AE=2\\sqrt{3}$，$AF=4$，由余弦定理 $EF=2$，$AE^2+EF^2=AF^2$，故 $EF\\perp AD$，翻折后 $EF\\perp PE$ 且 $EF\\perp DE$，所以 $EF\\perp$ 平面 $PDE$，$EF\\perp PD$。（2）由 $ED=3\\sqrt{3}$，$CD=3$ 得 $CE=6$；$PC=4\\sqrt{3}$，$PE=2\\sqrt{3}$，$EC^2+PE^2=PC^2$，故 $PE\\perp$ 平面 $ABCD$；以 $E$ 为原点建系，用空间向量法求得两平面法向量夹角余弦为 $\\dfrac{1}{\\sqrt{65}}$，故所成二面角的正弦值为 $\\dfrac{8\\sqrt{65}}{65}$。",
+   "answer": "（1）证明见解析；（2）$\\dfrac{8\\sqrt{65}}{65}$",
+   "id": "2024-II-MATH-17",
+   "no": 17,
+   "options": null,
+   "paperId": "2024-newgaokao2-math",
+   "province": "新高考II卷",
+   "score": 15,
+   "source": "2024年新高考II卷数学 第17题",
+   "stem": "如图，平面四边形 $ABCD$ 中，$AB=8$，$CD=3$，$AD=5\\sqrt{3}$，$\\angle ADC=90^\\circ$，$\\angle BAD=30^\\circ$，点 $E$，$F$ 满足 $\\overrightarrow{AE}=\\dfrac{2}{5}\\overrightarrow{AD}$，$\\overrightarrow{AF}=\\dfrac{1}{2}\\overrightarrow{AB}$，将 $\\triangle AEF$ 沿 $EF$ 翻折至 $\\triangle PEF$，使得 $PC=4\\sqrt{3}$。（1）证明：$EF\\perp PD$；（2）求面 $PCD$ 与面 $PBF$ 所成的二面角的正弦值.",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "解三角形",
+    "立体几何",
+    "二面角",
+    "折叠问题",
+    "空间向量",
+    "法向量"
+   ],
+   "type": "解答",
+   "year": 2024,
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "解三角形的综合计算（多小问递进）",
+    "证明与计算综合大题的结构",
+    "二面角的向量求法",
+    "二面角的概念与作法初步",
+    "折叠问题",
+    "空间向量的坐标运算",
+    "方向向量与法向量",
+    "法向量的求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"322.0\" y1=\"118.0\" x2=\"292.2\" y2=\"140.7\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"292.2\" y1=\"140.7\" x2=\"38.0\" y2=\"147.6\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"92.3\" y1=\"89.7\" x2=\"292.2\" y2=\"140.7\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"38.0\" y1=\"147.6\" x2=\"201.6\" y2=\"172.3\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"201.6\" y1=\"172.3\" x2=\"322.0\" y2=\"118.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"139.7\" y1=\"144.8\" x2=\"119.8\" y2=\"160.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"92.3\" y1=\"89.7\" x2=\"139.7\" y2=\"144.8\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"92.3\" y1=\"89.7\" x2=\"119.8\" y2=\"160.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"92.3\" y1=\"89.7\" x2=\"322.0\" y2=\"118.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"25.0\" y=\"152.4\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">A</text><text x=\"210.2\" y=\"186.1\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">B</text><text x=\"305.2\" y=\"144.9\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">D</text><text x=\"334.9\" y=\"120.2\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">C</text><text x=\"126.7\" y=\"136.8\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">E</text><text x=\"123.8\" y=\"178.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">F</text><text x=\"81.2\" y=\"86.8\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">P</text></svg>"
+  },
+  {
+   "analysis": "（1）成绩不少于 5 分当且仅当甲第一阶段至少投中 1 次且乙第二阶段至少投中 1 次，概率 $(1-0.6^3)(1-0.5^3)=0.686$。（2）①甲先时得 15 分的概率为 $[1-(1-p)^3]q^3$，乙先时为 $[1-(1-q)^3]p^3$，作差得 $3pq(p-q)[(1-p)(1-q)-1]>0$，故甲先更大。②甲先时期望 $E(X)=15[1-(1-p)^3]q$，乙先时 $E(Y)=15[1-(1-q)^3]p$，作差 $E(X)-E(Y)=15(p-q)pq(p+q-3)>0$（因 $0<p<q<1$），故甲先更大。",
+   "answer": "（1）$0.686$；（2）①由甲参加第一阶段比赛；②由甲参加第一阶段比赛",
+   "id": "2024-II-MATH-18",
+   "no": 18,
+   "options": null,
+   "paperId": "2024-newgaokao2-math",
+   "province": "新高考II卷",
+   "score": 17,
+   "source": "2024年新高考II卷数学 第18题",
+   "stem": "某投篮比赛分为两个阶段，每个参赛队由两名队员组成。比赛具体规则如下：第一阶段由参赛队中一名队员投篮 3 次，若 3 次都未投中，则该队被淘汰，比赛成绩为 0 分；若至少投中 1 次，则该队进入第二阶段。第二阶段由该队的另一名队员投篮 3 次，每次投篮投中得 5 分，未投中得 0 分。该队的比赛成绩为第二阶段的得分总和。某参赛队由甲、乙两名队员组成，设甲每次投中的概率为 $p$，乙每次投中的概率为 $q$，各次投中与否相互独立。（1）若 $p=0.4$，$q=0.5$，甲参加第一阶段比赛，求甲、乙所在队的比赛成绩不少于 5 分的概率；（2）假设 $0<p<q$。①为使得甲、乙所在队的比赛成绩为 15 分的概率最大，应该由谁参加第一阶段比赛？②为使得甲、乙所在队的比赛成绩的数学期望最大，应该由谁参加第一阶段比赛？",
+   "subject": "数学",
+   "tags": [
+    "古典概型",
+    "概率计算",
+    "独立事件",
+    "数学期望"
+   ],
+   "type": "解答",
+   "year": 2024,
+   "checkpointTags": [
+    "古典概型的特征与计算公式",
+    "概率的基本性质",
+    "独立事件概率的计算",
+    "离散型随机变量的均值（期望）"
+   ]
+  },
+  {
+   "analysis": "（1）$m=25-16=9$，$C$：$x^2-y^2=9$；过 $P_1(5,4)$ 斜率为 $\\dfrac{1}{2}$ 的直线 $y=\\dfrac{x+3}{2}$ 与 $C$ 联立得 $x=-3$ 或 $5$，$Q_1(-3,0)$，关于 $y$ 轴对称得 $P_2(3,0)$，故 $x_2=3$，$y_2=0$。（2）设过 $P_n$ 斜率为 $k$ 的直线与 $C$ 联立，由韦达定理得交点横坐标之积与 $x_n,y_n$ 的关系，推得 $x_{n+1}-y_{n+1}=\\dfrac{1+k}{1-k}(x_n-y_n)$。（3）由（2）及坐标递推得 $S_n$ 为与 $n$ 无关的定值，故 $S_n=S_{n+1}$。",
+   "answer": "（1）$x_2=3$，$y_2=0$；（2）证明见解析；（3）证明见解析",
+   "id": "2024-II-MATH-19",
+   "no": 19,
+   "options": null,
+   "paperId": "2024-newgaokao2-math",
+   "province": "新高考II卷",
+   "score": 17,
+   "source": "2024年新高考II卷数学 第19题",
+   "stem": "已知双曲线 $C$：$x^2-y^2=m(m>0)$，点 $P_1(5,4)$ 在 $C$ 上，$k$ 为常数，$0<k<1$。按照如下方式依次构造点 $P_n(n=2,3,\\cdots)$：过点 $P_{n-1}$ 作斜率为 $k$ 的直线与 $C$ 的左支交于点 $Q_{n-1}$，令 $P_n$ 为 $Q_{n-1}$ 关于 $y$ 轴的对称点。记 $P_n$ 的坐标为 $(x_n,y_n)$。（1）若 $k=\\dfrac{1}{2}$，求 $x_2$，$y_2$；（2）证明：数列 $\\{x_n-y_n\\}$ 是公比为 $\\dfrac{1+k}{1-k}$ 的等比数列；（3）设 $S_n$ 为 $\\triangle P_nP_{n+1}P_{n+2}$ 的面积。证明：对于任意正整数 $n$，$S_n=S_{n+1}$.",
+   "subject": "数学",
+   "tags": [
+    "圆锥曲线",
+    "双曲线",
+    "直线与圆锥曲线",
+    "直线与双曲线",
+    "韦达定理",
+    "双曲线动点",
+    "三角形面积",
+    "等比数列",
+    "前n项和",
+    "数列不等式"
+   ],
+   "type": "解答",
+   "year": 2024,
+   "checkpointTags": [
+    "圆锥曲线的统一性质与对照表",
+    "双曲线的定义与标准方程",
+    "直线与圆锥曲线联立与韦达定理",
+    "直线与双曲线的位置关系初步",
+    "一元二次方程根与系数的关系（韦达定理）",
+    "双曲线的几何性质与渐近线",
+    "范围与最值问题",
+    "三角形面积公式体系",
+    "等比数列的定义与通项公式",
+    "等比数列的前 n 项和公式",
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
+    "数列与不等式（放缩证明）"
+   ]
+  }
+ ]
 }

@@ -1,1 +1,587 @@
-{"answerNote": "2021 上海物理（60 分钟，20 题，满分 100 分）。题干、答案与解析据本地试卷 PDF 与答案解析 PDF 逐题核对（试卷 PDF 文本层内容重复，已去重）；选择题答案 1.B 2.D 3.A 4.C 5.B 6.B 7.C 8.D 9.A 10.D 11.C 12.B，Q18(4) C（与试卷 PDF 封面答案表一致）；分值：单选 12×4=48 分、填空 5×4=20 分、简答 Q18 10 分、Q19 12 分、Q20 10 分，合计 100 分（与库内 2022 上海物理分值结构一致；简答逐题分值未查到官方印制值，按上海卷惯例分配）；图题已用文字描述。", "paper": {"duration": 60, "id": "2021-shanghai-physics", "province": "上海", "subject": "物理", "totalScore": 100, "year": 2021}, "questions": [{"analysis": "β 衰变中原子核内一个中子转化为质子并放出电子，β 粒子来自中子的转化，B 正确。", "answer": "B", "id": "2021-shanghai-physics-q01", "no": 1, "options": ["A. 是原子的外层电子", "B. 来自中子的转化", "C. 是原子核内的核子", "D. 来自质子的转化"], "paperId": "2021-shanghai-physics", "province": "上海", "score": 4, "source": "2021年上海卷物理试卷.pdf", "stem": "β 粒子（ ）", "subject": "物理", "tags": ["原子核与核反应", "放射性衰变"], "type": "单选", "year": 2021, "checkpointTags": ["原子核的组成", "α 衰变与 β 衰变"]}, {"analysis": "α 粒子大角度偏转是受到原子核库仑斥力的结果，反映原子内存在带正电的核且质量集中于核，D 正确。", "answer": "D", "id": "2021-shanghai-physics-q02", "no": 2, "options": ["A. 主要是由于受到电子的碰撞", "B. 是由于受到原子核的库仑引力", "C. 表明原子核由质子和中子组成", "D. 反映了原子内存在带正电的核"], "paperId": "2021-shanghai-physics", "province": "上海", "score": 4, "source": "2021年上海卷物理试卷.pdf", "stem": "在卢瑟福 α 粒子散射实验中，α 粒子发生大角度偏转（ ）", "subject": "物理", "tags": ["碰撞", "核式结构与α散射", "原子核与核反应", "物理实验"], "type": "单选", "year": 2021, "checkpointTags": ["碰撞的特点与分类", "弹性碰撞及其规律", "α 粒子散射实验", "原子核的组成"]}, {"analysis": "波速由弹性绳决定不变，频率逐渐增大则波长逐渐减小；先发出的波离波源远、频率低、波长大，后发出的波离波源近、波长小，故离 O 越远波长越大，A 正确。", "answer": "A", "id": "2021-shanghai-physics-q03", "no": 3, "options": ["A. 离波源越远处波长越大", "B. 离波源越远处波长越小", "C. 两侧波长分布不对称", "D. 整条绳上波长均匀"], "paperId": "2021-shanghai-physics", "province": "上海", "score": 4, "source": "2021年上海卷物理试卷.pdf", "stem": "位于弹性绳中点 O 的波源振动频率随时间逐渐增大，经一段时间后弹性绳的形状可能为（ ）\n[图：四个选项为弹性绳波形，波源 O 在中点；A 中离 O 越远波长越大，B 中离 O 越远波长越小，C、D 中两侧波形不对称或波长均匀]", "subject": "物理", "tags": ["弹力", "机械波"], "type": "单选", "year": 2021, "checkpointTags": ["弹力产生的条件与方向（面面、点面、绳、杆）", "波长、频率与波速"]}, {"analysis": "水平匀速移动且悬停高度不变，合力为零，发动机推力须竖直向上与重力平衡，故喷气方向竖直向下，C 正确。", "answer": "C", "id": "2021-shanghai-physics-q04", "no": 4, "options": ["A. 竖直向上", "B. 斜向上", "C. 竖直向下", "D. 斜向下"], "paperId": "2021-shanghai-physics", "province": "上海", "score": 4, "source": "2021年上海卷物理试卷.pdf", "stem": "我国“天问一号”火星探测器计划依靠发动机推力悬停于火星表面附近，以寻找合适的着陆点。当探测器在空中水平匀速移动时，发动机的喷气方向（不计火星大气阻力）（ ）", "subject": "物理", "tags": ["卫星运动", "反冲与爆炸", "共点力平衡"], "type": "单选", "year": 2021, "checkpointTags": ["人造卫星的轨道与运行参量", "反冲现象与原理", "共点力与平衡状态、平衡条件"]}, {"analysis": "温度越高分子平均速率越大、分布曲线越平坦，T₂ 曲线分布更宽，故 T₁＜T₂，B 正确；两曲线与横轴所围面积均表示分子总数百分比 100%，S₁=S₂，C、D 错误。", "answer": "B", "id": "2021-shanghai-physics-q05", "no": 5, "options": ["A. T₁＞T₂", "B. T₁＜T₂", "C. S₁＞S₂", "D. S₁＜S₂"], "paperId": "2021-shanghai-physics", "province": "上海", "score": 4, "source": "2021年上海卷物理试卷.pdf", "stem": "某理想气体在 T₁、T₂ 两个不同温度下的分子速率分布曲线如图所示。图中 f(v) 表示单位速率区间内的分子数占总分子数的百分比随分子速率 v 的变化关系，两曲线与横轴所围面积分别为 S₁、S₂，则（ ）\n[图：T₁ 曲线峰值较高、峰值速率较小；T₂ 曲线峰值较低、分布更宽]", "subject": "物理", "tags": ["交变电流有效值", "分子速率分布与压强微观解释", "理想气体"], "type": "单选", "year": 2021, "checkpointTags": ["峰值与瞬时值", "速率分布规律：中间多、两头少", "理想气体与状态方程", "状态方程的综合计算"]}, {"analysis": "位移等于 v-t 图线与横轴所围面积，即半个椭圆面积 ½π×2×2=2π m，平均速度 2π/4=π/2 m/s，B 正确。", "answer": "B", "id": "2021-shanghai-physics-q06", "no": 6, "options": ["A. π m/s", "B. π/2 m/s", "C. 1 m/s", "D. π/4 m/s"], "paperId": "2021-shanghai-physics", "province": "上海", "score": 4, "source": "2021年上海卷物理试卷.pdf", "stem": "如图，一作直线运动的质点在 0＜t＜4 s 时间内的 v-t 图线为半圆，质点在该段时间内的平均速度为（ ）\n[图：v-t 图线为半圆，t 从 0 到 4 s，v 最大值 2 m/s]", "subject": "物理", "tags": ["平均速度", "v-t图像"], "type": "单选", "year": 2021, "checkpointTags": ["平均速度", "v–t 图像的斜率与面积"]}, {"analysis": "正电荷沿电场线方向运动，电场力做正功，电势能必定减小，C 正确；电场力、加速度取决于场强变化，速度取决于初速度方向，均不一定减小。", "answer": "C", "id": "2021-shanghai-physics-q07", "no": 7, "options": ["A. 粒子所受的电场力", "B. 粒子的速度", "C. 粒子具有的电势能", "D. 粒子的加速度"], "paperId": "2021-shanghai-physics", "province": "上海", "score": 4, "source": "2021年上海卷物理试卷.pdf", "stem": "带正电的粒子在沿电场线方向运动的过程中，必定减小的物理量是（ ）", "subject": "物理", "tags": ["电场线", "电势能与电势", "电势差"], "type": "单选", "year": 2021, "checkpointTags": ["电场线的定义与基本特点（不相交、不闭合、起于正止于负）", "静电力做功与电势能变化的关系", "电势差的定义 UAB=φA−φB 及其正负"]}, {"analysis": "转动过程中水银柱沿管方向的分量变化，封闭气体压强增大；温度不变，由玻意耳定律体积减小，状态变化为等温压缩，p-V 图为双曲线一支，D 正确。", "answer": "D", "id": "2021-shanghai-physics-q08", "no": 8, "options": ["A. V-T 图中体积随温度变化的曲线", "B. V-T 图中另一曲线", "C. p-T 图中压强随温度变化的曲线", "D. p-V 图中等温压缩曲线"], "paperId": "2021-shanghai-physics", "province": "上海", "score": 4, "source": "2021年上海卷物理试卷.pdf", "stem": "玻璃管开口向下竖直放置，管内用水银封闭一定质量的理想气体。在玻璃管绕顶端缓慢转到虚线所示位置的过程中，管内封闭气体状态变化可能是下图中的（ ）\n[图：A、B 为 V-T 图，C 为 p-T 图，D 为 p-V 图；转动过程中气体压强增大、温度不变、体积减小]", "subject": "物理", "tags": ["理想气体", "气体图像与循环"], "type": "单选", "year": 2021, "checkpointTags": ["理想气体与状态方程", "状态方程的综合计算", "气体图像问题与循环过程"]}, {"analysis": "相邻位置间距逐渐增大，速度大小逐渐增大，加速度方向与速度方向相同；仅由照片不能确定运动方向，但可断定加速度向右（间距增大方向），A 正确。", "answer": "A", "id": "2021-shanghai-physics-q09", "no": 9, "options": ["A. 加速度向右", "B. 速度向右", "C. 加速度向左", "D. 速度向左"], "paperId": "2021-shanghai-physics", "province": "上海", "score": 4, "source": "2021年上海卷物理试卷.pdf", "stem": "小球做直线运动的频闪照片如图所示，由此可以断定小球的（ ）\n[图：频闪照片中小球位置间距自左向右逐渐增大]", "subject": "物理", "tags": ["打点计时器", "加速度"], "type": "单选", "year": 2021, "checkpointTags": ["打点计时器与纸带处理", "加速度的定义与物理意义"]}, {"analysis": "长直导线磁场是非匀强磁场，电流随时间变化，磁场也随时间变化，D 正确。", "answer": "D", "id": "2021-shanghai-physics-q10", "no": 10, "options": ["A. 不随时间变化的匀强磁场", "B. 随时间变化的匀强磁场", "C. 不随时间变化的非匀强磁场", "D. 随时间变化的非匀强磁场"], "paperId": "2021-shanghai-physics", "province": "上海", "score": 4, "source": "2021年上海卷物理试卷.pdf", "stem": "长直导线中通以与时间成正比的电流，该电流会在其周围产生（ ）", "subject": "物理", "tags": ["电流的磁场", "电磁学"], "type": "单选", "year": 2021, "checkpointTags": ["常见磁场的磁感线分布"]}, {"analysis": "由机械能守恒 ½m(2gR)=mgR+½mv²，得 v=0；此时小球受重力作用，加速度 a=g≠0，C 正确。", "answer": "C", "id": "2021-shanghai-physics-q11", "no": 11, "options": ["A. v=0，a=0", "B. v≠0，a=0", "C. v=0，a≠0", "D. v≠0，a≠0"], "paperId": "2021-shanghai-physics", "province": "上海", "score": 4, "source": "2021年上海卷物理试卷.pdf", "stem": "半径为 R，内壁光滑的圆轨道固定在竖直平面内，小球以 √(2gR)（g 为重力加速度）的速度经过圆轨道最低点后到达轨道上与圆心等高处时的速度为 v，加速度为 a，则（ ）", "subject": "物理", "tags": ["加速度", "机械能守恒", "圆周运动"], "type": "单选", "year": 2021, "checkpointTags": ["加速度的定义与物理意义", "机械能守恒的条件判断（只有重力或弹力做功）", "机械能守恒的三种表达式", "线速度与角速度", "v、ω、T 的关系与向心加速度 a=v²/r=ω²r"]}, {"analysis": "F-q 图中点与原点连线斜率表示场强，a 距 Q 近、场强大，斜率大，B 正确。", "answer": "B", "id": "2021-shanghai-physics-q12", "no": 12, "options": ["A. a、b 两点连线斜率 a 小于 b", "B. F-q 图中 a 点斜率大于 b 点斜率", "C. a、b 两点在同一过原点直线上", "D. a 点斜率小于 b 点斜率"], "paperId": "2021-shanghai-physics", "province": "上海", "score": 4, "source": "2021年上海卷物理试卷.pdf", "stem": "如图，在点电荷 Q 附近不同位置放置检验电荷 a、b，描述 a、b 所带电量 q 与所受电场力大小 F 的两组数据可能是下图中的（ ）\n[图：a 距 Q 较近、b 距 Q 较远；四个选项为 F-q 图中 a、b 两点位置关系]", "subject": "物理", "tags": ["电场强度", "力学"], "type": "单选", "year": 2021, "checkpointTags": ["电场强度的定义式 E=F/q 与比值定义法", "点电荷的场强公式 E=kQ/r²"]}, {"analysis": "中子数=3−1=2；减少到 1/4 需两个半衰期，即 24 年。", "answer": "中子数 2；24 年。", "id": "2021-shanghai-physics-q13", "no": 13, "options": null, "paperId": "2021-shanghai-physics", "province": "上海", "score": 4, "source": "2021年上海卷物理试卷.pdf", "stem": "氚核（³₁H）的中子数为______，半衰期为 12 年，一定量的氚核经过______年减少到原来的 1/4。", "subject": "物理", "tags": ["原子核与核反应", "放射性衰变"], "type": "填空", "year": 2021, "checkpointTags": ["原子核的组成", "α 衰变与 β 衰变"]}, {"analysis": "温度是分子平均动能的标志，温度降低平均动能减小；体积不变，由查理定律压强减小，对瓶壁单位面积平均作用力减小。", "answer": "平均动能；减小。", "id": "2021-shanghai-physics-q14", "no": 14, "options": null, "paperId": "2021-shanghai-physics", "province": "上海", "score": 4, "source": "2021年上海卷物理试卷.pdf", "stem": "密闭钢瓶内温度降低，瓶内气体分子的______减小，对瓶壁单位面积的平均作用力______（选填：“增加”、“不变”或“减小”）。", "subject": "物理", "tags": ["查理定律与盖吕萨克定律", "分子速率分布与压强微观解释"], "type": "填空", "year": 2021, "checkpointTags": ["盖-吕萨克定律", "速率分布规律：中间多、两头少"]}, {"analysis": "P=W/t=400/(2×10⁻¹⁴) W=2×10¹⁶ W；f=c/λ=3×10⁸/(8×10⁻⁷) Hz=3.75×10¹⁴ Hz。", "answer": "2×10¹⁶ W；3.75×10¹⁴ Hz。", "id": "2021-shanghai-physics-q15", "no": 15, "options": null, "paperId": "2021-shanghai-physics", "province": "上海", "score": 4, "source": "2021年上海卷物理试卷.pdf", "stem": "上海科学家研发出的激光器能在 2×10⁻¹⁴ s 内输出能量为 400 J 的超强超短激光，这段时间内激光器的平均功率高达______ W；该激光的中心波长为 8×10⁻⁷ m，对应的频率为______ Hz。", "subject": "物理", "tags": ["功与功率", "激光", "光的折射"], "type": "填空", "year": 2021, "checkpointTags": ["功的定义与公式 W=Flcosα", "激光的产生与特点", "折射现象与折射定律"]}, {"analysis": "J=kg·m²/s²，故 C 单位为 kg·m²/(s²·K·mol)；CT/M 的单位为 m²/s²，开方得速率单位，故 λ=1/2。", "answer": "kg·m²/(s²·K·mol)；λ=1/2。", "id": "2021-shanghai-physics-q16", "no": 16, "options": null, "paperId": "2021-shanghai-physics", "province": "上海", "score": 4, "source": "2021年上海卷物理试卷.pdf", "stem": "飞行器在太空航行时，发动机的喷气速率 v 在一定的近似条件下仅由下列四个量决定：高温气体的温度 T（单位：K）、摩尔质量 M（单位：kg/mol）、定压摩尔热容 C（单位：J·K⁻¹·mol⁻¹）、无单位的比例系数 α。若使用国际单位制中的基本单位，C 的单位又可表示为______；用 T、M、C 和 α 表示的 v=α(CT/M)^λ，式中 λ=______。", "subject": "物理", "tags": ["单位制", "反冲与爆炸", "理想气体", "国际单位制"], "type": "填空", "year": 2021, "checkpointTags": ["单位制与基本单位、导出单位", "反冲现象与原理", "理想气体与状态方程", "状态方程的综合计算"]}, {"analysis": "d 远小于线长，摆角很小，可以视为简谐运动。平衡时 GMm/r²=mg tanθ，tanθ≈d/l；单摆周期 T=2π√(l/g)，联立得 G=4π²r²d/(MT²)。", "answer": "可以；G=4π²r²d/(MT²)。", "id": "2021-shanghai-physics-q17", "no": 17, "options": null, "paperId": "2021-shanghai-physics", "province": "上海", "score": 4, "source": "2021年上海卷物理试卷.pdf", "stem": "如图为某测量引力常量 G 的实验原理示意图，质量为 M 的均匀球 A 固定，可视为质点的小球 B 由轻质细线悬挂于 O 点。平衡时两球心等高、间距为 r，BO 间水平距离为 d（远小于细线长度）。迅速移去 A 球后，B 球的摆动______（选填：“可以”或“不可以”）视为简谐运动。测量 M、r、d 和 B 球的摆动周期 T 后可得 G=______。（θ 很小时，sinθ≈tanθ）", "subject": "物理", "tags": ["质点", "共点力平衡", "万有引力", "简谐运动", "物理实验", "单摆"], "type": "填空", "year": 2021, "checkpointTags": ["质点的概念与理想化模型", "共点力与平衡状态、平衡条件", "万有引力定律的内容与公式", "黄金代换 GM=gR²", "简谐运动及其判定条件", "回复力", "单摆模型与条件"]}, {"analysis": "DIS 描绘等势线用电压传感器测电势差；由电势分布判断示数符号；导电纸中是稳恒电流场，曲线为稳恒电流场中的等势线，C 正确。", "answer": "(1) 电压。(2) 大于。(3) 过 f 点作与 A、B 连线近似对称的等势线（与 f、d 连线相切于 f 点附近）。(4) C。", "id": "2021-shanghai-physics-q18", "no": 18, "options": null, "paperId": "2021-shanghai-physics", "province": "上海", "score": 10, "source": "2021年上海卷物理试卷.pdf", "stem": "“用 DIS 描绘电场的等势线”的实验示意图如图所示。图中 A、B 是连接电源的两个电极，基准点 c 位于 A、B 连线的中点，f、d 连线和 A、B 连线垂直。\n(1) 实验时使用的是______传感器。\n(2) 若传感器的红、黑色探针分别接触图中的 d、f 两点时，传感器示数小于零；保持红色探针位置不变，将黑色探针从 f 点换到 e 点，传感器示数______（选填：“大于”或“小于”）零。\n(3) 在图上画出过 f 点的等势线。\n(4)（单选题）实验中得到的曲线实际上是（ ）\nA. 一对等量同种电荷的静电场的等势线\nB. 一对等量异种电荷的静电场的等势线\nC. 稳恒电流场中的等势线\nD. 变化电流场中的等势线", "subject": "物理", "tags": ["电场强度叠加", "等势面", "传感器", "物理实验", "电势能与电势"], "type": "简答", "year": 2021, "checkpointTags": ["场强叠加原理", "等势面的定义与基本特点", "传感器的概念与组成", "静电力做功与电势能变化的关系"]}, {"analysis": "(1) l=½at₀²，F−mg sinθ=ma，得 F=mg sinθ+2ml/t₀²。(2) vB=2l/t₀，PB=FvB。(3) BC 段功率恒定，速度减小则拉力增大，合力减小，加速度减小的减速运动，v-t 图线斜率逐渐减小趋于匀速。", "answer": "(1) F=mg sinθ+2ml/t₀²。(2) PB=2mgl sinθ/t₀+4ml²/t₀³。(3) AB 段为过原点倾斜直线，BC 段为斜率逐渐减小的减速曲线并趋于水平渐近线。", "id": "2021-shanghai-physics-q19", "no": 19, "options": null, "paperId": "2021-shanghai-physics", "province": "上海", "score": 12, "source": "2021年上海卷物理试卷.pdf", "stem": "如图，倾角为 θ 的足够长斜面 ABC 上，AB 段光滑，长为 l，BC 段粗糙。一质量为 m 的物体（视为质点）在平行于斜面的拉力作用下自 A 由静止开始做匀加速直线运动，经时间 t₀ 到达 B。（重力加速度为 g，BC 段与物体间的动摩擦因数为定值）\n(1) 求拉力的大小 F；\n(2) 物体到 B 点时拉力的功率 PB 为多大？\n(3) 从到达 B 点开始，拉力的功率保持为 PB，物体做减速运动。定性画出物体由 A 运动到 C 过程的 v-t 图像。（仅要求作出图像）", "subject": "物理", "tags": ["质点", "匀变速直线运动", "v-t图像", "摩擦力", "功与功率", "牛顿第二定律"], "type": "简答", "year": 2021, "checkpointTags": ["质点的概念与理想化模型", "匀变速直线运动的定义与特点", "三个公式的选用策略", "v–t 图像的斜率与面积", "滑动摩擦力与公式 f=μN", "静摩擦力的特点与取值范围", "功的定义与公式 W=Flcosα", "牛顿第二定律的内容与表达式 F=ma", "由受力求加速度的规范流程"]}, {"analysis": "(1) 匀速时 U=6 V，E=U=BLv，得 v=10 m/s。(2) 匀速时 I=0.5 A，mg=BIL，得 m=0.03 kg。(3) 合上 S 后最终匀速，电流仍 0.5 A，由 UR=5−10IR 与 R 伏安曲线交点得 UR=2 V，v′=UR/(BL)=10/3 m/s，Ek=½mv′²=1/6 J。", "answer": "(1) 10 m/s。(2) 0.03 kg。(3) 1/6 J。", "id": "2021-shanghai-physics-q20", "no": 20, "options": null, "paperId": "2021-shanghai-physics", "province": "上海", "score": 10, "source": "2021年上海卷物理试卷.pdf", "stem": "两竖直固定的光滑金属导轨间距 L=0.75 m，磁感应强度 B=0.8 T 的匀强磁场与两导轨所在平面垂直，一金属棒与导轨垂直放置。导轨上方接有如图（a）所示电路，其中 R 为一电阻性元件，定值电阻阻值 R₀=10 Ω。断开电键 S，金属棒从静止开始下滑直到匀速运动，此期间由电压、电流传感器得到 R 的 U-I 图线如图（b）所示。（导轨足够长，导轨和金属棒的电阻均忽略不计，金属棒下滑过程中始终与导轨接触良好，重力加速度 g 取 10 m/s²）\n(1) 求金属棒达到匀速运动时的速度 v；\n(2) 求金属棒的质量 m；\n(3) 在金属棒匀速运动时合上 S，求经过足够长时间后金属棒的动能 Ek。\n[图（b）：R 的 U-I 图线，匀速时 U=6 V、I=0.5 A]", "subject": "物理", "tags": ["磁感应强度", "电磁感应", "力学"], "type": "简答", "year": 2021, "checkpointTags": ["定义式 B=F/(IL) 的适用条件", "感应电流产生的条件", "导体切割磁感线与感应电流"]}]}
+{
+ "answerNote": "2021 上海物理（60 分钟，20 题，满分 100 分）。题干、答案与解析据本地试卷 PDF 与答案解析 PDF 逐题核对（试卷 PDF 文本层内容重复，已去重）；选择题答案 1.B 2.D 3.A 4.C 5.B 6.B 7.C 8.D 9.A 10.D 11.C 12.B，Q18(4) C（与试卷 PDF 封面答案表一致）；分值：单选 12×4=48 分、填空 5×4=20 分、简答 Q18 10 分、Q19 12 分、Q20 10 分，合计 100 分（与库内 2022 上海物理分值结构一致；简答逐题分值未查到官方印制值，按上海卷惯例分配）；图题已用文字描述。",
+ "paper": {
+  "duration": 60,
+  "id": "2021-shanghai-physics",
+  "province": "上海",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2021
+ },
+ "questions": [
+  {
+   "analysis": "β 衰变中原子核内一个中子转化为质子并放出电子，β 粒子来自中子的转化，B 正确。",
+   "answer": "B",
+   "id": "2021-shanghai-physics-q01",
+   "no": 1,
+   "options": [
+    "A. 是原子的外层电子",
+    "B. 来自中子的转化",
+    "C. 是原子核内的核子",
+    "D. 来自质子的转化"
+   ],
+   "paperId": "2021-shanghai-physics",
+   "province": "上海",
+   "score": 4,
+   "source": "2021年上海卷物理试卷.pdf",
+   "stem": "β 粒子（ ）",
+   "subject": "物理",
+   "tags": [
+    "原子核与核反应",
+    "放射性衰变"
+   ],
+   "type": "单选",
+   "year": 2021,
+   "checkpointTags": [
+    "原子核的组成",
+    "α 衰变与 β 衰变"
+   ]
+  },
+  {
+   "analysis": "α 粒子大角度偏转是受到原子核库仑斥力的结果，反映原子内存在带正电的核且质量集中于核，D 正确。",
+   "answer": "D",
+   "id": "2021-shanghai-physics-q02",
+   "no": 2,
+   "options": [
+    "A. 主要是由于受到电子的碰撞",
+    "B. 是由于受到原子核的库仑引力",
+    "C. 表明原子核由质子和中子组成",
+    "D. 反映了原子内存在带正电的核"
+   ],
+   "paperId": "2021-shanghai-physics",
+   "province": "上海",
+   "score": 4,
+   "source": "2021年上海卷物理试卷.pdf",
+   "stem": "在卢瑟福 α 粒子散射实验中，α 粒子发生大角度偏转（ ）",
+   "subject": "物理",
+   "tags": [
+    "碰撞",
+    "核式结构与α散射",
+    "原子核与核反应",
+    "物理实验"
+   ],
+   "type": "单选",
+   "year": 2021,
+   "checkpointTags": [
+    "碰撞的特点与分类",
+    "弹性碰撞及其规律",
+    "α 粒子散射实验",
+    "原子核的组成"
+   ]
+  },
+  {
+   "analysis": "波速由弹性绳决定不变，频率逐渐增大则波长逐渐减小；先发出的波离波源远、频率低、波长大，后发出的波离波源近、波长小，故离 O 越远波长越大，A 正确。",
+   "answer": "A",
+   "id": "2021-shanghai-physics-q03",
+   "no": 3,
+   "options": [
+    "A. 离波源越远处波长越大",
+    "B. 离波源越远处波长越小",
+    "C. 两侧波长分布不对称",
+    "D. 整条绳上波长均匀"
+   ],
+   "paperId": "2021-shanghai-physics",
+   "province": "上海",
+   "score": 4,
+   "source": "2021年上海卷物理试卷.pdf",
+   "stem": "位于弹性绳中点 O 的波源振动频率随时间逐渐增大，经一段时间后弹性绳的形状可能为（ ）\n[图：四个选项为弹性绳波形，波源 O 在中点；A 中离 O 越远波长越大，B 中离 O 越远波长越小，C、D 中两侧波形不对称或波长均匀]",
+   "subject": "物理",
+   "tags": [
+    "弹力",
+    "机械波"
+   ],
+   "type": "单选",
+   "year": 2021,
+   "checkpointTags": [
+    "弹力产生的条件与方向（面面、点面、绳、杆）",
+    "波长、频率与波速"
+   ]
+  },
+  {
+   "analysis": "水平匀速移动且悬停高度不变，合力为零，发动机推力须竖直向上与重力平衡，故喷气方向竖直向下，C 正确。",
+   "answer": "C",
+   "id": "2021-shanghai-physics-q04",
+   "no": 4,
+   "options": [
+    "A. 竖直向上",
+    "B. 斜向上",
+    "C. 竖直向下",
+    "D. 斜向下"
+   ],
+   "paperId": "2021-shanghai-physics",
+   "province": "上海",
+   "score": 4,
+   "source": "2021年上海卷物理试卷.pdf",
+   "stem": "我国“天问一号”火星探测器计划依靠发动机推力悬停于火星表面附近，以寻找合适的着陆点。当探测器在空中水平匀速移动时，发动机的喷气方向（不计火星大气阻力）（ ）",
+   "subject": "物理",
+   "tags": [
+    "卫星运动",
+    "反冲与爆炸",
+    "共点力平衡"
+   ],
+   "type": "单选",
+   "year": 2021,
+   "checkpointTags": [
+    "人造卫星的轨道与运行参量",
+    "反冲现象与原理",
+    "共点力与平衡状态、平衡条件"
+   ]
+  },
+  {
+   "analysis": "温度越高分子平均速率越大、分布曲线越平坦，T₂ 曲线分布更宽，故 T₁＜T₂，B 正确；两曲线与横轴所围面积均表示分子总数百分比 100%，S₁=S₂，C、D 错误。",
+   "answer": "B",
+   "id": "2021-shanghai-physics-q05",
+   "no": 5,
+   "options": [
+    "A. T₁＞T₂",
+    "B. T₁＜T₂",
+    "C. S₁＞S₂",
+    "D. S₁＜S₂"
+   ],
+   "paperId": "2021-shanghai-physics",
+   "province": "上海",
+   "score": 4,
+   "source": "2021年上海卷物理试卷.pdf",
+   "stem": "某理想气体在 T₁、T₂ 两个不同温度下的分子速率分布曲线如图所示。图中 f(v) 表示单位速率区间内的分子数占总分子数的百分比随分子速率 v 的变化关系，两曲线与横轴所围面积分别为 S₁、S₂，则（ ）\n[图：T₁ 曲线峰值较高、峰值速率较小；T₂ 曲线峰值较低、分布更宽]",
+   "subject": "物理",
+   "tags": [
+    "交变电流有效值",
+    "分子速率分布与压强微观解释",
+    "理想气体"
+   ],
+   "type": "单选",
+   "year": 2021,
+   "checkpointTags": [
+    "峰值与瞬时值",
+    "速率分布规律：中间多、两头少",
+    "理想气体与状态方程",
+    "状态方程的综合计算"
+   ]
+  },
+  {
+   "analysis": "位移等于 v-t 图线与横轴所围面积，即半个椭圆面积 ½π×2×2=2π m，平均速度 2π/4=π/2 m/s，B 正确。",
+   "answer": "B",
+   "id": "2021-shanghai-physics-q06",
+   "no": 6,
+   "options": [
+    "A. π m/s",
+    "B. π/2 m/s",
+    "C. 1 m/s",
+    "D. π/4 m/s"
+   ],
+   "paperId": "2021-shanghai-physics",
+   "province": "上海",
+   "score": 4,
+   "source": "2021年上海卷物理试卷.pdf",
+   "stem": "如图，一作直线运动的质点在 0＜t＜4 s 时间内的 v-t 图线为半圆，质点在该段时间内的平均速度为（ ）\n[图：v-t 图线为半圆，t 从 0 到 4 s，v 最大值 2 m/s]",
+   "subject": "物理",
+   "tags": [
+    "平均速度",
+    "v-t图像"
+   ],
+   "type": "单选",
+   "year": 2021,
+   "checkpointTags": [
+    "平均速度",
+    "v–t 图像的斜率与面积"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"75.0\" y1=\"210.0\" x2=\"325.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"325.0\" y1=\"210.0\" x2=\"315.8\" y2=\"213.8\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"325.0\" y1=\"210.0\" x2=\"315.8\" y2=\"206.2\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"75.0\" y1=\"210.0\" x2=\"75.0\" y2=\"35.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"75.0\" y1=\"35.0\" x2=\"78.8\" y2=\"44.2\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"75.0\" y1=\"35.0\" x2=\"71.2\" y2=\"44.2\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"332.0\" y=\"215.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#000\">t</text><text x=\"62.0\" y=\"42.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">v</text><text x=\"62.0\" y=\"228.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">O</text><line x1=\"75.0\" y1=\"180.0\" x2=\"300.0\" y2=\"60.0\" stroke=\"#000\" stroke-width=\"2\"/></svg>"
+  },
+  {
+   "analysis": "正电荷沿电场线方向运动，电场力做正功，电势能必定减小，C 正确；电场力、加速度取决于场强变化，速度取决于初速度方向，均不一定减小。",
+   "answer": "C",
+   "id": "2021-shanghai-physics-q07",
+   "no": 7,
+   "options": [
+    "A. 粒子所受的电场力",
+    "B. 粒子的速度",
+    "C. 粒子具有的电势能",
+    "D. 粒子的加速度"
+   ],
+   "paperId": "2021-shanghai-physics",
+   "province": "上海",
+   "score": 4,
+   "source": "2021年上海卷物理试卷.pdf",
+   "stem": "带正电的粒子在沿电场线方向运动的过程中，必定减小的物理量是（ ）",
+   "subject": "物理",
+   "tags": [
+    "电场线",
+    "电势能与电势",
+    "电势差"
+   ],
+   "type": "单选",
+   "year": 2021,
+   "checkpointTags": [
+    "电场线的定义与基本特点（不相交、不闭合、起于正止于负）",
+    "静电力做功与电势能变化的关系",
+    "电势差的定义 UAB=φA−φB 及其正负"
+   ]
+  },
+  {
+   "analysis": "转动过程中水银柱沿管方向的分量变化，封闭气体压强增大；温度不变，由玻意耳定律体积减小，状态变化为等温压缩，p-V 图为双曲线一支，D 正确。",
+   "answer": "D",
+   "id": "2021-shanghai-physics-q08",
+   "no": 8,
+   "options": [
+    "A. V-T 图中体积随温度变化的曲线",
+    "B. V-T 图中另一曲线",
+    "C. p-T 图中压强随温度变化的曲线",
+    "D. p-V 图中等温压缩曲线"
+   ],
+   "paperId": "2021-shanghai-physics",
+   "province": "上海",
+   "score": 4,
+   "source": "2021年上海卷物理试卷.pdf",
+   "stem": "玻璃管开口向下竖直放置，管内用水银封闭一定质量的理想气体。在玻璃管绕顶端缓慢转到虚线所示位置的过程中，管内封闭气体状态变化可能是下图中的（ ）\n[图：A、B 为 V-T 图，C 为 p-T 图，D 为 p-V 图；转动过程中气体压强增大、温度不变、体积减小]",
+   "subject": "物理",
+   "tags": [
+    "理想气体",
+    "气体图像与循环"
+   ],
+   "type": "单选",
+   "year": 2021,
+   "checkpointTags": [
+    "理想气体与状态方程",
+    "状态方程的综合计算",
+    "气体图像问题与循环过程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"75.0\" y1=\"210.0\" x2=\"325.0\" y2=\"210.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"325.0\" y1=\"210.0\" x2=\"315.8\" y2=\"213.8\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"325.0\" y1=\"210.0\" x2=\"315.8\" y2=\"206.2\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"75.0\" y1=\"210.0\" x2=\"75.0\" y2=\"35.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"75.0\" y1=\"35.0\" x2=\"78.8\" y2=\"44.2\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"75.0\" y1=\"35.0\" x2=\"71.2\" y2=\"44.2\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"332.0\" y=\"215.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#000\">T</text><text x=\"62.0\" y=\"42.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">V</text><text x=\"62.0\" y=\"228.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">O</text><path d=\"M 100.0 60.0 L 110.0 85.0 L 120.0 103.0 L 130.0 116.0 L 140.0 127.0 L 150.0 135.0 L 160.0 142.0 L 170.0 148.0 L 180.0 152.0 L 190.0 156.0 L 200.0 160.0 L 210.0 163.0 L 220.0 166.0 L 230.0 168.0 L 240.0 171.0 L 250.0 172.0 L 260.0 174.0 L 270.0 176.0 L 280.0 177.0 L 290.0 179.0 L 300.0 180.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/></svg>"
+  },
+  {
+   "analysis": "相邻位置间距逐渐增大，速度大小逐渐增大，加速度方向与速度方向相同；仅由照片不能确定运动方向，但可断定加速度向右（间距增大方向），A 正确。",
+   "answer": "A",
+   "id": "2021-shanghai-physics-q09",
+   "no": 9,
+   "options": [
+    "A. 加速度向右",
+    "B. 速度向右",
+    "C. 加速度向左",
+    "D. 速度向左"
+   ],
+   "paperId": "2021-shanghai-physics",
+   "province": "上海",
+   "score": 4,
+   "source": "2021年上海卷物理试卷.pdf",
+   "stem": "小球做直线运动的频闪照片如图所示，由此可以断定小球的（ ）\n[图：频闪照片中小球位置间距自左向右逐渐增大]",
+   "subject": "物理",
+   "tags": [
+    "打点计时器",
+    "加速度"
+   ],
+   "type": "单选",
+   "year": 2021,
+   "checkpointTags": [
+    "打点计时器与纸带处理",
+    "加速度的定义与物理意义"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"40.0\" y1=\"205.0\" x2=\"335.0\" y2=\"205.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"46.0\" y1=\"205.0\" x2=\"39.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"62.0\" y1=\"205.0\" x2=\"55.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"78.0\" y1=\"205.0\" x2=\"71.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"94.0\" y1=\"205.0\" x2=\"87.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"110.0\" y1=\"205.0\" x2=\"103.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"126.0\" y1=\"205.0\" x2=\"119.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"142.0\" y1=\"205.0\" x2=\"135.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"158.0\" y1=\"205.0\" x2=\"151.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"174.0\" y1=\"205.0\" x2=\"167.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"190.0\" y1=\"205.0\" x2=\"183.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"206.0\" y1=\"205.0\" x2=\"199.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"222.0\" y1=\"205.0\" x2=\"215.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"238.0\" y1=\"205.0\" x2=\"231.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"254.0\" y1=\"205.0\" x2=\"247.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"270.0\" y1=\"205.0\" x2=\"263.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"286.0\" y1=\"205.0\" x2=\"279.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"302.0\" y1=\"205.0\" x2=\"295.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"318.0\" y1=\"205.0\" x2=\"311.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.2\"/><text x=\"38.0\" y=\"100.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">A</text><circle cx=\"65.0\" cy=\"95.0\" r=\"11.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"65.0\" y=\"75.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">0</text><circle cx=\"103.0\" cy=\"95.0\" r=\"11.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"103.0\" y=\"75.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">1</text><circle cx=\"141.0\" cy=\"95.0\" r=\"11.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"141.0\" y=\"75.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">2</text><circle cx=\"179.0\" cy=\"95.0\" r=\"11.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"179.0\" y=\"75.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">3</text><circle cx=\"217.0\" cy=\"95.0\" r=\"11.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"217.0\" y=\"75.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">4</text><circle cx=\"255.0\" cy=\"95.0\" r=\"11.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"255.0\" y=\"75.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">5</text><circle cx=\"293.0\" cy=\"95.0\" r=\"11.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"293.0\" y=\"75.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">6</text><text x=\"38.0\" y=\"165.0\" font-size=\"13\" text-anchor=\"end\" fill=\"#000\">B</text><circle cx=\"65.0\" cy=\"160.0\" r=\"11.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"65.0\" y=\"140.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">0</text><circle cx=\"112.0\" cy=\"160.0\" r=\"11.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"112.0\" y=\"140.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">1</text><circle cx=\"154.0\" cy=\"160.0\" r=\"11.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"154.0\" y=\"140.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">2</text><circle cx=\"191.0\" cy=\"160.0\" r=\"11.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"191.0\" y=\"140.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">3</text><circle cx=\"221.0\" cy=\"160.0\" r=\"11.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"221.0\" y=\"140.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">4</text><circle cx=\"251.0\" cy=\"160.0\" r=\"11.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"251.0\" y=\"140.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">5</text><circle cx=\"281.0\" cy=\"160.0\" r=\"11.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"281.0\" y=\"140.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">6</text><text x=\"180.0\" y=\"240.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">球上方数字为时刻 / s</text></svg>"
+  },
+  {
+   "analysis": "长直导线磁场是非匀强磁场，电流随时间变化，磁场也随时间变化，D 正确。",
+   "answer": "D",
+   "id": "2021-shanghai-physics-q10",
+   "no": 10,
+   "options": [
+    "A. 不随时间变化的匀强磁场",
+    "B. 随时间变化的匀强磁场",
+    "C. 不随时间变化的非匀强磁场",
+    "D. 随时间变化的非匀强磁场"
+   ],
+   "paperId": "2021-shanghai-physics",
+   "province": "上海",
+   "score": 4,
+   "source": "2021年上海卷物理试卷.pdf",
+   "stem": "长直导线中通以与时间成正比的电流，该电流会在其周围产生（ ）",
+   "subject": "物理",
+   "tags": [
+    "电流的磁场",
+    "电磁学"
+   ],
+   "type": "单选",
+   "year": 2021,
+   "checkpointTags": [
+    "常见磁场的磁感线分布"
+   ]
+  },
+  {
+   "analysis": "由机械能守恒 ½m(2gR)=mgR+½mv²，得 v=0；此时小球受重力作用，加速度 a=g≠0，C 正确。",
+   "answer": "C",
+   "id": "2021-shanghai-physics-q11",
+   "no": 11,
+   "options": [
+    "A. v=0，a=0",
+    "B. v≠0，a=0",
+    "C. v=0，a≠0",
+    "D. v≠0，a≠0"
+   ],
+   "paperId": "2021-shanghai-physics",
+   "province": "上海",
+   "score": 4,
+   "source": "2021年上海卷物理试卷.pdf",
+   "stem": "半径为 R，内壁光滑的圆轨道固定在竖直平面内，小球以 √(2gR)（g 为重力加速度）的速度经过圆轨道最低点后到达轨道上与圆心等高处时的速度为 v，加速度为 a，则（ ）",
+   "subject": "物理",
+   "tags": [
+    "加速度",
+    "机械能守恒",
+    "圆周运动"
+   ],
+   "type": "单选",
+   "year": 2021,
+   "checkpointTags": [
+    "加速度的定义与物理意义",
+    "机械能守恒的条件判断（只有重力或弹力做功）",
+    "机械能守恒的三种表达式",
+    "线速度与角速度",
+    "v、ω、T 的关系与向心加速度 a=v²/r=ω²r"
+   ]
+  },
+  {
+   "analysis": "F-q 图中点与原点连线斜率表示场强，a 距 Q 近、场强大，斜率大，B 正确。",
+   "answer": "B",
+   "id": "2021-shanghai-physics-q12",
+   "no": 12,
+   "options": [
+    "A. a、b 两点连线斜率 a 小于 b",
+    "B. F-q 图中 a 点斜率大于 b 点斜率",
+    "C. a、b 两点在同一过原点直线上",
+    "D. a 点斜率小于 b 点斜率"
+   ],
+   "paperId": "2021-shanghai-physics",
+   "province": "上海",
+   "score": 4,
+   "source": "2021年上海卷物理试卷.pdf",
+   "stem": "如图，在点电荷 Q 附近不同位置放置检验电荷 a、b，描述 a、b 所带电量 q 与所受电场力大小 F 的两组数据可能是下图中的（ ）\n[图：a 距 Q 较近、b 距 Q 较远；四个选项为 F-q 图中 a、b 两点位置关系]",
+   "subject": "物理",
+   "tags": [
+    "电场强度",
+    "力学"
+   ],
+   "type": "单选",
+   "year": 2021,
+   "checkpointTags": [
+    "电场强度的定义式 E=F/q 与比值定义法",
+    "点电荷的场强公式 E=kQ/r²"
+   ]
+  },
+  {
+   "analysis": "中子数=3−1=2；减少到 1/4 需两个半衰期，即 24 年。",
+   "answer": "中子数 2；24 年。",
+   "id": "2021-shanghai-physics-q13",
+   "no": 13,
+   "options": null,
+   "paperId": "2021-shanghai-physics",
+   "province": "上海",
+   "score": 4,
+   "source": "2021年上海卷物理试卷.pdf",
+   "stem": "氚核（³₁H）的中子数为______，半衰期为 12 年，一定量的氚核经过______年减少到原来的 1/4。",
+   "subject": "物理",
+   "tags": [
+    "原子核与核反应",
+    "放射性衰变"
+   ],
+   "type": "填空",
+   "year": 2021,
+   "checkpointTags": [
+    "原子核的组成",
+    "α 衰变与 β 衰变"
+   ]
+  },
+  {
+   "analysis": "温度是分子平均动能的标志，温度降低平均动能减小；体积不变，由查理定律压强减小，对瓶壁单位面积平均作用力减小。",
+   "answer": "平均动能；减小。",
+   "id": "2021-shanghai-physics-q14",
+   "no": 14,
+   "options": null,
+   "paperId": "2021-shanghai-physics",
+   "province": "上海",
+   "score": 4,
+   "source": "2021年上海卷物理试卷.pdf",
+   "stem": "密闭钢瓶内温度降低，瓶内气体分子的______减小，对瓶壁单位面积的平均作用力______（选填：“增加”、“不变”或“减小”）。",
+   "subject": "物理",
+   "tags": [
+    "查理定律与盖吕萨克定律",
+    "分子速率分布与压强微观解释"
+   ],
+   "type": "填空",
+   "year": 2021,
+   "checkpointTags": [
+    "盖-吕萨克定律",
+    "速率分布规律：中间多、两头少"
+   ]
+  },
+  {
+   "analysis": "P=W/t=400/(2×10⁻¹⁴) W=2×10¹⁶ W；f=c/λ=3×10⁸/(8×10⁻⁷) Hz=3.75×10¹⁴ Hz。",
+   "answer": "2×10¹⁶ W；3.75×10¹⁴ Hz。",
+   "id": "2021-shanghai-physics-q15",
+   "no": 15,
+   "options": null,
+   "paperId": "2021-shanghai-physics",
+   "province": "上海",
+   "score": 4,
+   "source": "2021年上海卷物理试卷.pdf",
+   "stem": "上海科学家研发出的激光器能在 2×10⁻¹⁴ s 内输出能量为 400 J 的超强超短激光，这段时间内激光器的平均功率高达______ W；该激光的中心波长为 8×10⁻⁷ m，对应的频率为______ Hz。",
+   "subject": "物理",
+   "tags": [
+    "功与功率",
+    "激光",
+    "光的折射"
+   ],
+   "type": "填空",
+   "year": 2021,
+   "checkpointTags": [
+    "功的定义与公式 W=Flcosα",
+    "激光的产生与特点",
+    "折射现象与折射定律"
+   ]
+  },
+  {
+   "analysis": "J=kg·m²/s²，故 C 单位为 kg·m²/(s²·K·mol)；CT/M 的单位为 m²/s²，开方得速率单位，故 λ=1/2。",
+   "answer": "kg·m²/(s²·K·mol)；λ=1/2。",
+   "id": "2021-shanghai-physics-q16",
+   "no": 16,
+   "options": null,
+   "paperId": "2021-shanghai-physics",
+   "province": "上海",
+   "score": 4,
+   "source": "2021年上海卷物理试卷.pdf",
+   "stem": "飞行器在太空航行时，发动机的喷气速率 v 在一定的近似条件下仅由下列四个量决定：高温气体的温度 T（单位：K）、摩尔质量 M（单位：kg/mol）、定压摩尔热容 C（单位：J·K⁻¹·mol⁻¹）、无单位的比例系数 α。若使用国际单位制中的基本单位，C 的单位又可表示为______；用 T、M、C 和 α 表示的 v=α(CT/M)^λ，式中 λ=______。",
+   "subject": "物理",
+   "tags": [
+    "单位制",
+    "反冲与爆炸",
+    "理想气体",
+    "国际单位制"
+   ],
+   "type": "填空",
+   "year": 2021,
+   "checkpointTags": [
+    "单位制与基本单位、导出单位",
+    "反冲现象与原理",
+    "理想气体与状态方程",
+    "状态方程的综合计算"
+   ]
+  },
+  {
+   "analysis": "d 远小于线长，摆角很小，可以视为简谐运动。平衡时 GMm/r²=mg tanθ，tanθ≈d/l；单摆周期 T=2π√(l/g)，联立得 G=4π²r²d/(MT²)。",
+   "answer": "可以；G=4π²r²d/(MT²)。",
+   "id": "2021-shanghai-physics-q17",
+   "no": 17,
+   "options": null,
+   "paperId": "2021-shanghai-physics",
+   "province": "上海",
+   "score": 4,
+   "source": "2021年上海卷物理试卷.pdf",
+   "stem": "如图为某测量引力常量 G 的实验原理示意图，质量为 M 的均匀球 A 固定，可视为质点的小球 B 由轻质细线悬挂于 O 点。平衡时两球心等高、间距为 r，BO 间水平距离为 d（远小于细线长度）。迅速移去 A 球后，B 球的摆动______（选填：“可以”或“不可以”）视为简谐运动。测量 M、r、d 和 B 球的摆动周期 T 后可得 G=______。（θ 很小时，sinθ≈tanθ）",
+   "subject": "物理",
+   "tags": [
+    "质点",
+    "共点力平衡",
+    "万有引力",
+    "简谐运动",
+    "物理实验",
+    "单摆"
+   ],
+   "type": "填空",
+   "year": 2021,
+   "checkpointTags": [
+    "质点的概念与理想化模型",
+    "共点力与平衡状态、平衡条件",
+    "万有引力定律的内容与公式",
+    "黄金代换 GM=gR²",
+    "简谐运动及其判定条件",
+    "回复力",
+    "单摆模型与条件"
+   ]
+  },
+  {
+   "analysis": "DIS 描绘等势线用电压传感器测电势差；由电势分布判断示数符号；导电纸中是稳恒电流场，曲线为稳恒电流场中的等势线，C 正确。",
+   "answer": "(1) 电压。(2) 大于。(3) 过 f 点作与 A、B 连线近似对称的等势线（与 f、d 连线相切于 f 点附近）。(4) C。",
+   "id": "2021-shanghai-physics-q18",
+   "no": 18,
+   "options": null,
+   "paperId": "2021-shanghai-physics",
+   "province": "上海",
+   "score": 10,
+   "source": "2021年上海卷物理试卷.pdf",
+   "stem": "“用 DIS 描绘电场的等势线”的实验示意图如图所示。图中 A、B 是连接电源的两个电极，基准点 c 位于 A、B 连线的中点，f、d 连线和 A、B 连线垂直。\n(1) 实验时使用的是______传感器。\n(2) 若传感器的红、黑色探针分别接触图中的 d、f 两点时，传感器示数小于零；保持红色探针位置不变，将黑色探针从 f 点换到 e 点，传感器示数______（选填：“大于”或“小于”）零。\n(3) 在图上画出过 f 点的等势线。\n(4)（单选题）实验中得到的曲线实际上是（ ）\nA. 一对等量同种电荷的静电场的等势线\nB. 一对等量异种电荷的静电场的等势线\nC. 稳恒电流场中的等势线\nD. 变化电流场中的等势线",
+   "subject": "物理",
+   "tags": [
+    "电场强度叠加",
+    "等势面",
+    "传感器",
+    "物理实验",
+    "电势能与电势"
+   ],
+   "type": "简答",
+   "year": 2021,
+   "checkpointTags": [
+    "场强叠加原理",
+    "等势面的定义与基本特点",
+    "传感器的概念与组成",
+    "静电力做功与电势能变化的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><circle cx=\"115.0\" cy=\"130.0\" r=\"17.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"115.0\" y=\"135.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">+Q</text><circle cx=\"245.0\" cy=\"130.0\" r=\"17.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"245.0\" y=\"135.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">−Q</text><line x1=\"132.0\" y1=\"130.0\" x2=\"228.0\" y2=\"130.0\" stroke=\"#000\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><circle cx=\"180.0\" cy=\"130.0\" r=\"2.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180.0\" y=\"152.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">O</text><text x=\"115.0\" y=\"175.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">A</text><text x=\"245.0\" y=\"175.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">B</text></svg>"
+  },
+  {
+   "analysis": "(1) l=½at₀²，F−mg sinθ=ma，得 F=mg sinθ+2ml/t₀²。(2) vB=2l/t₀，PB=FvB。(3) BC 段功率恒定，速度减小则拉力增大，合力减小，加速度减小的减速运动，v-t 图线斜率逐渐减小趋于匀速。",
+   "answer": "(1) F=mg sinθ+2ml/t₀²。(2) PB=2mgl sinθ/t₀+4ml²/t₀³。(3) AB 段为过原点倾斜直线，BC 段为斜率逐渐减小的减速曲线并趋于水平渐近线。",
+   "id": "2021-shanghai-physics-q19",
+   "no": 19,
+   "options": null,
+   "paperId": "2021-shanghai-physics",
+   "province": "上海",
+   "score": 12,
+   "source": "2021年上海卷物理试卷.pdf",
+   "stem": "如图，倾角为 θ 的足够长斜面 ABC 上，AB 段光滑，长为 l，BC 段粗糙。一质量为 m 的物体（视为质点）在平行于斜面的拉力作用下自 A 由静止开始做匀加速直线运动，经时间 t₀ 到达 B。（重力加速度为 g，BC 段与物体间的动摩擦因数为定值）\n(1) 求拉力的大小 F；\n(2) 物体到 B 点时拉力的功率 PB 为多大？\n(3) 从到达 B 点开始，拉力的功率保持为 PB，物体做减速运动。定性画出物体由 A 运动到 C 过程的 v-t 图像。（仅要求作出图像）",
+   "subject": "物理",
+   "tags": [
+    "质点",
+    "匀变速直线运动",
+    "v-t图像",
+    "摩擦力",
+    "功与功率",
+    "牛顿第二定律"
+   ],
+   "type": "简答",
+   "year": 2021,
+   "checkpointTags": [
+    "质点的概念与理想化模型",
+    "匀变速直线运动的定义与特点",
+    "三个公式的选用策略",
+    "v–t 图像的斜率与面积",
+    "滑动摩擦力与公式 f=μN",
+    "静摩擦力的特点与取值范围",
+    "功的定义与公式 W=Flcosα",
+    "牛顿第二定律的内容与表达式 F=ma",
+    "由受力求加速度的规范流程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><polygon points=\"55.0,215.0 305.0,70.7 305.0,215.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"35.0\" y1=\"215.0\" x2=\"330.0\" y2=\"215.0\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"41.0\" y1=\"215.0\" x2=\"34.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"57.0\" y1=\"215.0\" x2=\"50.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"73.0\" y1=\"215.0\" x2=\"66.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"89.0\" y1=\"215.0\" x2=\"82.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"105.0\" y1=\"215.0\" x2=\"98.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"121.0\" y1=\"215.0\" x2=\"114.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"137.0\" y1=\"215.0\" x2=\"130.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"153.0\" y1=\"215.0\" x2=\"146.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"169.0\" y1=\"215.0\" x2=\"162.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"185.0\" y1=\"215.0\" x2=\"178.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"201.0\" y1=\"215.0\" x2=\"194.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"217.0\" y1=\"215.0\" x2=\"210.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"233.0\" y1=\"215.0\" x2=\"226.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"249.0\" y1=\"215.0\" x2=\"242.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"265.0\" y1=\"215.0\" x2=\"258.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"281.0\" y1=\"215.0\" x2=\"274.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"297.0\" y1=\"215.0\" x2=\"290.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"313.0\" y1=\"215.0\" x2=\"306.0\" y2=\"224.0\" stroke=\"#000\" stroke-width=\"1.2\"/><polygon points=\"156.4,129.9 194.6,107.9 209.6,133.9 171.4,155.9\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"183.0\" y=\"136.9\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">m</text><text x=\"103.0\" y=\"207.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">θ</text><path d=\"M 93.0 215.0 L 93.0 214.2 L 93.0 213.3 L 92.9 212.5 L 92.9 211.7 L 92.8 210.9 L 92.7 210.0 L 92.6 209.2 L 92.5 208.4 L 92.3 207.6 L 92.1 206.8 L 92.0 206.0 L 91.7 205.2 L 91.5 204.4 L 91.3 203.6 L 91.0 202.8 L 90.8 202.0 L 90.5 201.2 L 90.2 200.5 L 89.9 199.7 L 89.5 198.9 L 89.2 198.2 L 88.8 197.5 L 88.4 196.7 L 88.0 196.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.3\"/><text x=\"180.0\" y=\"242.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">光滑斜面</text><rect x=\"6\" y=\"4\" width=\"131\" height=\"20\" fill=\"#fff\" fill-opacity=\"0.85\"/><text x=\"10\" y=\"19\" font-size=\"13\" fill=\"#000\">倾角为θ，质量为m</text></svg>"
+  },
+  {
+   "analysis": "(1) 匀速时 U=6 V，E=U=BLv，得 v=10 m/s。(2) 匀速时 I=0.5 A，mg=BIL，得 m=0.03 kg。(3) 合上 S 后最终匀速，电流仍 0.5 A，由 UR=5−10IR 与 R 伏安曲线交点得 UR=2 V，v′=UR/(BL)=10/3 m/s，Ek=½mv′²=1/6 J。",
+   "answer": "(1) 10 m/s。(2) 0.03 kg。(3) 1/6 J。",
+   "id": "2021-shanghai-physics-q20",
+   "no": 20,
+   "options": null,
+   "paperId": "2021-shanghai-physics",
+   "province": "上海",
+   "score": 10,
+   "source": "2021年上海卷物理试卷.pdf",
+   "stem": "两竖直固定的光滑金属导轨间距 L=0.75 m，磁感应强度 B=0.8 T 的匀强磁场与两导轨所在平面垂直，一金属棒与导轨垂直放置。导轨上方接有如图（a）所示电路，其中 R 为一电阻性元件，定值电阻阻值 R₀=10 Ω。断开电键 S，金属棒从静止开始下滑直到匀速运动，此期间由电压、电流传感器得到 R 的 U-I 图线如图（b）所示。（导轨足够长，导轨和金属棒的电阻均忽略不计，金属棒下滑过程中始终与导轨接触良好，重力加速度 g 取 10 m/s²）\n(1) 求金属棒达到匀速运动时的速度 v；\n(2) 求金属棒的质量 m；\n(3) 在金属棒匀速运动时合上 S，求经过足够长时间后金属棒的动能 Ek。\n[图（b）：R 的 U-I 图线，匀速时 U=6 V、I=0.5 A]",
+   "subject": "物理",
+   "tags": [
+    "磁感应强度",
+    "电磁感应",
+    "力学"
+   ],
+   "type": "简答",
+   "year": 2021,
+   "checkpointTags": [
+    "定义式 B=F/(IL) 的适用条件",
+    "感应电流产生的条件",
+    "导体切割磁感线与感应电流"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"130.0\" y1=\"40.0\" x2=\"130.0\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2.2\"/><line x1=\"235.0\" y1=\"40.0\" x2=\"235.0\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"2.2\"/><line x1=\"130.0\" y1=\"40.0\" x2=\"235.0\" y2=\"40.0\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M 160.0 40.0 L 166.3 32.0 L 172.6 48.0 L 178.9 32.0 L 185.1 48.0 L 191.4 32.0 L 197.7 48.0 L 204.0 40.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.6\"/><text x=\"182.0\" y=\"30.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\">R</text><line x1=\"130.0\" y1=\"140.0\" x2=\"235.0\" y2=\"140.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"248.0\" y=\"145.0\" font-size=\"13\" text-anchor=\"start\" fill=\"#000\">ab</text><rect x=\"6\" y=\"4\" width=\"348\" height=\"20\" fill=\"#fff\" fill-opacity=\"0.85\"/><text x=\"10\" y=\"19\" font-size=\"13\" fill=\"#000\">L=0.75m，B=0.8T，R₀=10Ω，U=6V</text></svg>"
+  }
+ ]
+}

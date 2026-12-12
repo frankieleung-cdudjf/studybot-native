@@ -263,10 +263,10 @@ struct QuestionPracticeView: View {
                 if !question.chapter.isEmpty {
                     Text(question.chapter).font(.footnote).foregroundStyle(.secondary)
                 }
-                // 题图：SVG 无法原生渲染，提取文字要点呈现并如实标注
+                // 题图真渲染（2026-12-12 修复：此前只提取文字要点，图依赖题无图可看）
                 if let figure = question.figure, !figure.isEmpty {
-                    let texts = svgTextContent(figure)
-                    if !texts.isEmpty { FigureNoteView(texts: texts) }
+                    FigureSVGView(svg: figure)
+                        .clipShape(RoundedRectangle(cornerRadius: 10))
                 }
                 answerInput
                 if submitted {

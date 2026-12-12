@@ -1,592 +1,593 @@
 {
-  "answerNote": "答案据 2026 年新高考I卷数学官方参考答案及评分建议逐题核对（答案 PDF 为图片型，渲染成图片后 RapidOCR 识别 + 看图复核；Q11 的 C3 圆心为 (0,√3) 已按原图核对，pdftotext 漏掉了根号；Q13 的 a 不唯一但 θ 与 f(2π/3) 唯一）。来源：图片 OCR + 复核，非 PDF 文本层直接提取。",
-  "paper": {
-    "duration": 120,
-    "id": "2026-newgaokao1-math",
-    "province": "新高考I卷",
-    "subject": "数学",
-    "totalScore": 150,
-    "year": 2026
+ "answerNote": "答案据 2026 年新高考I卷数学官方参考答案及评分建议逐题核对（答案 PDF 为图片型，渲染成图片后 RapidOCR 识别 + 看图复核；Q11 的 C3 圆心为 (0,√3) 已按原图核对，pdftotext 漏掉了根号；Q13 的 a 不唯一但 θ 与 f(2π/3) 唯一）。来源：图片 OCR + 复核，非 PDF 文本层直接提取。",
+ "paper": {
+  "duration": 120,
+  "id": "2026-newgaokao1-math",
+  "province": "新高考I卷",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "排序后为 4，5，6，8，12，中位数为 6，选 B。",
+   "answer": "B",
+   "id": "2026-I-MATH-01",
+   "no": 1,
+   "options": [
+    "A. $5$",
+    "B. $6$",
+    "C. $8$",
+    "D. $9$"
+   ],
+   "paperId": "2026-newgaokao1-math",
+   "province": "新高考I卷",
+   "score": 5,
+   "source": "2026年新高考I卷数学 第1题",
+   "stem": "样本数据 6，8，4，5，12 的中位数为（ ）",
+   "subject": "数学",
+   "tags": [
+    "中位数",
+    "概率统计"
+   ],
+   "type": "单选",
+   "year": 2026,
+   "checkpointTags": [
+    "众数、中位数、平均数",
+    "统计与概率结合的综合问题"
+   ]
   },
-  "questions": [
-    {
-      "analysis": "排序后为 4，5，6，8，12，中位数为 6，选 B。",
-      "answer": "B",
-      "id": "2026-I-MATH-01",
-      "no": 1,
-      "options": [
-        "A. $5$",
-        "B. $6$",
-        "C. $8$",
-        "D. $9$"
-      ],
-      "paperId": "2026-newgaokao1-math",
-      "province": "新高考I卷",
-      "score": 5,
-      "source": "2026年新高考I卷数学 第1题",
-      "stem": "样本数据 6，8，4，5，12 的中位数为（ ）",
-      "subject": "数学",
-      "tags": [
-        "中位数",
-        "概率统计"
-      ],
-      "type": "单选",
-      "year": 2026,
-      "checkpointTags": [
-        "众数、中位数、平均数",
-        "统计与概率结合的综合问题"
-      ]
-    },
-    {
-      "analysis": "由平面向量基本定理，系数对应相等：$x=2$，$y=-3$，选 A。",
-      "answer": "A",
-      "id": "2026-I-MATH-02",
-      "no": 2,
-      "options": [
-        "A. $x=2,y=-3$",
-        "B. $x=-2,y=3$",
-        "C. $x=2,y=3$",
-        "D. $x=-2,y=-3$"
-      ],
-      "paperId": "2026-newgaokao1-math",
-      "province": "新高考I卷",
-      "score": 5,
-      "source": "2026年新高考I卷数学 第2题",
-      "stem": "已知平面向量 $\\vec{a}$，$\\vec{b}$ 不共线，且 $2\\vec{a}+y\\vec{b}=x\\vec{a}-3\\vec{b}$，则（ ）",
-      "subject": "数学",
-      "tags": [
-        "平面向量",
-        "向量共线"
-      ],
-      "type": "单选",
-      "year": 2026,
-      "checkpointTags": [
-        "向量的数量积的概念与几何意义",
-        "向量共线定理",
-        "向量共线的坐标表示"
-      ]
-    },
-    {
-      "analysis": "$\\sin\\dfrac{7\\pi}{6}=-\\dfrac{1}{2}$，$\\cos\\dfrac{5\\pi}{3}=\\dfrac{1}{2}$，$\\tan\\dfrac{5\\pi}{4}=1$，故 $A=\\left\\{-\\dfrac{1}{2},\\dfrac{1}{2},1\\right\\}$，$A\\cap B=\\left\\{-\\dfrac{1}{2},1\\right\\}$，选 C。",
-      "answer": "C",
-      "id": "2026-I-MATH-03",
-      "no": 3,
-      "options": [
-        "A. $\\left\\{-\\dfrac{\\sqrt{3}}{2},-\\dfrac{1}{2}\\right\\}$",
-        "B. $\\left\\{-\\dfrac{\\sqrt{3}}{2},1\\right\\}$",
-        "C. $\\left\\{-\\dfrac{1}{2},1\\right\\}$",
-        "D. $\\left\\{-\\dfrac{\\sqrt{3}}{2},-\\dfrac{1}{2},1\\right\\}$"
-      ],
-      "paperId": "2026-newgaokao1-math",
-      "province": "新高考I卷",
-      "score": 5,
-      "source": "2026年新高考I卷数学 第3题",
-      "stem": "已知集合 $A=\\left\\{\\sin\\dfrac{7\\pi}{6},\\cos\\dfrac{5\\pi}{3},\\tan\\dfrac{5\\pi}{4}\\right\\}$，$B=\\left\\{-\\dfrac{\\sqrt{3}}{2},-\\dfrac{1}{2},1\\right\\}$，则 $A\\cap B=$（ ）",
-      "subject": "数学",
-      "tags": [
-        "集合",
-        "交集",
-        "集合运算",
-        "三角恒等变换"
-      ],
-      "type": "单选",
-      "year": 2026,
-      "checkpointTags": [
-        "并集与交集",
-        "用数轴求交、并、补",
-        "三角恒等变换的综合应用",
-        "两角和与差的正弦、余弦、正切公式"
-      ]
-    },
-    {
-      "analysis": "$y'=5+\\dfrac{8}{x}$，$y'(1)=13$，切线为 $y-5=13(x-1)$，即 $y=13x-8$，选 D。",
-      "answer": "D",
-      "id": "2026-I-MATH-04",
-      "no": 4,
-      "options": [
-        "A. $y=3x+2$",
-        "B. $y=5x$",
-        "C. $y=8x-3$",
-        "D. $y=13x-8$"
-      ],
-      "paperId": "2026-newgaokao1-math",
-      "province": "新高考I卷",
-      "score": 5,
-      "source": "2026年新高考I卷数学 第4题",
-      "stem": "曲线 $y=5x+8\\ln x$ 在点 $(1,5)$ 处的切线方程为（ ）",
-      "subject": "数学",
-      "tags": [
-        "导数",
-        "导数切线问题",
-        "切线方程"
-      ],
-      "type": "单选",
-      "year": 2026,
-      "checkpointTags": [
-        "导数的概念与导函数",
-        "切线问题（在点处、过点、公切线）",
-        "导数的几何意义与切线方程"
-      ]
-    },
-    {
-      "analysis": "代入得 $64=8p_1$，$p_1=8$，$C_1$ 焦点为 $(4,0)$；$16=16p_2$，$p_2=1$，$C_2$ 焦点为 $\\left(0,\\dfrac{1}{2}\\right)$；距离为 $\\sqrt{16+\\dfrac{1}{4}}=\\dfrac{\\sqrt{65}}{2}$，选 D。",
-      "answer": "D",
-      "id": "2026-I-MATH-05",
-      "no": 5,
-      "options": [
-        "A. $12$",
-        "B. $4\\sqrt{5}$",
-        "C. $6$",
-        "D. $\\dfrac{\\sqrt{65}}{2}$"
-      ],
-      "paperId": "2026-newgaokao1-math",
-      "province": "新高考I卷",
-      "score": 5,
-      "source": "2026年新高考I卷数学 第5题",
-      "stem": "已知抛物线 $C_1$：$y^2=2p_1x(p_1>0)$ 和 $C_2$：$x^2=2p_2y(p_2>0)$ 均经过点 $(4,8)$，则 $C_1$ 的焦点与 $C_2$ 的焦点之间的距离为（ ）",
-      "subject": "数学",
-      "tags": [
-        "圆锥曲线",
-        "抛物线",
-        "焦点"
-      ],
-      "type": "单选",
-      "year": 2026,
-      "checkpointTags": [
-        "圆锥曲线的统一性质与对照表",
-        "抛物线的定义与标准方程",
-        "圆锥曲线中的焦点、准线问题"
-      ]
-    },
-    {
-      "analysis": "$f'(x)=\\dfrac{a-(x+1)e^x}{(e^x+a)^2}$，极值点 $x_0$ 满足 $(x_0+1)e^{x_0}=a$，最大值 $f(x_0)=\\dfrac{x_0+2}{e^{x_0}+a}=1$，即 $x_0+2=e^{x_0}+a$；联立得 $x_0+2=(x_0+2)e^{x_0}$，故 $e^{x_0}=1$，$x_0=0$，$a=1$，选 B。",
-      "answer": "B",
-      "id": "2026-I-MATH-06",
-      "no": 6,
-      "options": [
-        "A. $\\dfrac{1}{2}$",
-        "B. $1$",
-        "C. $\\dfrac{3}{2}$",
-        "D. $2$"
-      ],
-      "paperId": "2026-newgaokao1-math",
-      "province": "新高考I卷",
-      "score": 5,
-      "source": "2026年新高考I卷数学 第6题",
-      "stem": "已知函数 $f(x)=\\dfrac{x+2}{e^x+a}$ 的最大值为 1，则 $a=$（ ）",
-      "subject": "数学",
-      "tags": [
-        "导数",
-        "导数极值",
-        "导数最值"
-      ],
-      "type": "单选",
-      "year": 2026,
-      "checkpointTags": [
-        "导数的概念与导函数",
-        "极值的概念与求法",
-        "函数的最大值与最小值"
-      ]
-    },
-    {
-      "analysis": "12 个数为 1，3，3，5，5，7，9，11，13，15，17，19，总和 108。6 组和构成等差数列，首末两项和为 36；$d=4$ 时 6 组和为 8，12，16，20，24，28，可配对为 {1,7}，{3,9}，{3,13}，{5,15}，{5,19}，{11,17}；$d=2,6,8$ 时无解。故 $d=4$，选 B。",
-      "answer": "B",
-      "id": "2026-I-MATH-07",
-      "no": 7,
-      "options": [
-        "A. $2$",
-        "B. $4$",
-        "C. $6$",
-        "D. $8$"
-      ],
-      "paperId": "2026-newgaokao1-math",
-      "province": "新高考I卷",
-      "score": 5,
-      "source": "2026年新高考I卷数学 第7题",
-      "stem": "一百零八塔位于宁夏回族自治区青铜峡市。该塔群共有 108 座塔，依山势自上而下排成 12 行，将第 $i$ 行中塔的座数记为 $a_i(i=1,2,\\cdots,12)$，其中 $a_1=1$，$a_2=a_3=3$，$a_4=a_5=5$，且 $a_6,a_7,\\cdots,a_{12}$ 是一个首项为 7，公差为 2 的等差数列。将 $a_1,a_2,\\cdots,a_{12}$ 分为 6 组，每组 2 个数，使得每组的 2 个数之和可构成一个项数为 6 且公差为 $d(d>0)$ 的等差数列，则 $d=$（ ）",
-      "subject": "数学",
-      "tags": [
-        "等差数列",
-        "数列求和"
-      ],
-      "type": "单选",
-      "year": 2026,
-      "checkpointTags": [
-        "等差数列的定义与通项公式",
-        "等差数列的前 n 项和公式",
-        "公式法与分组求和",
-        "求和方法的选择与综合"
-      ]
-    },
-    {
-      "analysis": "由对称性，$U$ 中 64 个点的坐标和为 0；去掉 $P(1,1,1)$（坐标和为 3）后，$\\Omega$ 中 63 个点的坐标和为 $-3$，故 $E(X)=\\dfrac{-3}{63}=-\\dfrac{1}{21}$，选 A。",
-      "answer": "A",
-      "id": "2026-I-MATH-08",
-      "no": 8,
-      "options": [
-        "A. $-\\dfrac{1}{21}$",
-        "B. $-\\dfrac{1}{63}$",
-        "C. $0$",
-        "D. $\\dfrac{1}{7}$"
-      ],
-      "paperId": "2026-newgaokao1-math",
-      "province": "新高考I卷",
-      "score": 5,
-      "source": "2026年新高考I卷数学 第8题",
-      "stem": "设 $U=\\{(x_1,x_2,x_3)\\mid x_i\\in\\{-2,-1,1,2\\},i=1,2,3\\}$ 为空间中 64 个点构成的集合，点 $P(1,1,1)$，记样本空间 $\\Omega=\\complement_U\\{P\\}$，从 $\\Omega$ 中随机取一个点，定义随机变量 $X$ 如下：对 $\\Omega$ 中的每个点 $A(x_1,x_2,x_3)$，令 $X(A)=x_1+x_2+x_3$，则 $X$ 的数学期望值为（ ）",
-      "subject": "数学",
-      "tags": [
-        "集合",
-        "补集",
-        "数学期望",
-        "分布列",
-        "概率计算"
-      ],
-      "type": "单选",
-      "year": 2026,
-      "checkpointTags": [
-        "并集与交集",
-        "全集与补集",
-        "离散型随机变量的均值（期望）",
-        "分布列及其性质",
-        "求分布列的步骤",
-        "概率的基本性质"
-      ]
-    },
-    {
-      "analysis": "$\\bar{z}=3-2i$，A 对；$|z|=\\sqrt{13}\\ne5$，B 错；$z^2=9+12i-4=5+12i$，C 对；$\\dfrac{z+3}{z-i}=\\dfrac{6+2i}{3+i}=2\\in\\mathbf{R}$，D 对。选 ACD。",
-      "answer": "ACD",
-      "id": "2026-I-MATH-09",
-      "no": 9,
-      "options": [
-        "A. $\\bar{z}=3-2i$",
-        "B. $|z|=5$",
-        "C. $z^2=5+12i$",
-        "D. $\\dfrac{z+3}{z-i}\\in\\mathbf{R}$"
-      ],
-      "paperId": "2026-newgaokao1-math",
-      "province": "新高考I卷",
-      "score": 6,
-      "source": "2026年新高考I卷数学 第9题",
-      "stem": "设 $z=3+2i$，则（ ）",
-      "subject": "数学",
-      "tags": [
-        "复数",
-        "复数模",
-        "复数运算"
-      ],
-      "type": "多选",
-      "year": 2026,
-      "checkpointTags": [
-        "复数的代数形式与分类",
-        "复数的模",
-        "复数的乘、除法运算"
-      ]
-    },
-    {
-      "analysis": "设 $E$、$F$ 分别为 $C$、$D$ 在 $AB$ 上的垂足，则 $CE=2$，$DF=1$，$CE$ 与 $DF$ 的夹角为 $60^\\circ$，$CD^2=5-2\\cos60^\\circ+|EF|^2\\ge3$，B 对；取 $C$、$D$ 沿 $AB$ 方向相距足够远时 $\\angle CAD$ 可小于 $60^\\circ$，A 错；$AB\\perp CD$ 时垂足重合（$E=F$），$\\overrightarrow{CD}\\cdot\\overrightarrow{BD}=\\overrightarrow{CE}\\cdot\\overrightarrow{FD}+|FD|^2=-1+1=0$，故 $CD\\perp$ 平面 $ABD$，C 对；$AB\\perp$ 平面 $ACD$ 只得 $AB\\perp AC$、$AB\\perp AD$，不推出 $AC\\perp AD$，D 错。选 BC。",
-      "answer": "BC",
-      "id": "2026-I-MATH-10",
-      "no": 10,
-      "options": [
-        "A. $\\angle CAD\\ge60^\\circ$",
-        "B. $CD\\ge\\sqrt{3}$",
-        "C. 当 $AB\\perp CD$ 时，$CD\\perp$ 平面 $ABD$",
-        "D. 当 $AB\\perp$ 平面 $ACD$ 时，$AC\\perp AD$"
-      ],
-      "paperId": "2026-newgaokao1-math",
-      "province": "新高考I卷",
-      "score": 6,
-      "source": "2026年新高考I卷数学 第10题",
-      "stem": "在空间中，$A$、$B$ 为两个定点，动点 $C$ 到直线 $AB$ 的距离为 2，动点 $D$ 到直线 $AB$ 的距离为 1。若二面角 $C-AB-D$ 为 $60^\\circ$，则（ ）",
-      "subject": "数学",
-      "tags": [
-        "立体几何",
-        "面面垂直",
-        "二面角"
-      ],
-      "type": "多选",
-      "year": 2026,
-      "checkpointTags": [
-        "证明与计算综合大题的结构",
-        "平面与平面垂直的判定与性质",
-        "二面角的向量求法",
-        "二面角的概念与作法初步"
-      ]
-    },
-    {
-      "analysis": "$k$ 充分大时三圆心到 $l$ 的距离不能同时小于 1，A 错；$s_1=s_2=s_3$ 当且仅当三圆心到 $l$ 的距离相等，满足的直线共 3 条，B 对；由连续性与对称性，$s_1+s_2+s_3=3$ 的直线多于 3 条，C 对；$b=0$ 时 $s_1=s_2=\\dfrac{2}{\\sqrt{k^2+1}}$，$s_3=\\dfrac{2\\sqrt{k^2-2}}{\\sqrt{k^2+1}}$，令 $t=\\sqrt{k^2+1}$ 求最值，在 $k^2=\\dfrac{17}{4}$ 处取最大值 $\\dfrac{2\\sqrt{21}}{3}$，D 对。选 BCD。",
-      "answer": "BCD",
-      "id": "2026-I-MATH-11",
-      "no": 11,
-      "options": [
-        "A. $k$ 可以取任意实数",
-        "B. 满足 $s_1=s_2=s_3$ 的直线 $l$ 共有 3 条",
-        "C. 满足 $s_1+s_2+s_3=3$ 的直线 $l$ 多于 3 条",
-        "D. 当 $b=0$ 时，$s_1+s_2+s_3$ 的最大值为 $\\dfrac{2\\sqrt{21}}{3}$"
-      ],
-      "paperId": "2026-newgaokao1-math",
-      "province": "新高考I卷",
-      "score": 6,
-      "source": "2026年新高考I卷数学 第11题",
-      "stem": "已知圆 $C_1$：$(x+1)^2+y^2=1$，圆 $C_2$：$(x-1)^2+y^2=1$，圆 $C_3$：$x^2+(y-\\sqrt{3})^2=1$，直线 $l$：$y=kx+b$ 与 $C_1$，$C_2$，$C_3$ 均有两个交点。记 $l$ 被 $C_1$，$C_2$，$C_3$ 截得的弦长分别为 $s_1$，$s_2$，$s_3$，则（ ）",
-      "subject": "数学",
-      "tags": [
-        "弦长",
-        "二项式定理"
-      ],
-      "type": "多选",
-      "year": 2026,
-      "checkpointTags": [
-        "圆的弦长问题（几何法与弦长公式）",
-        "弦长与三角形面积问题",
-        "二项式定理与通项公式",
-        "求特定项与特定项的系数"
-      ]
-    },
-    {
-      "analysis": "化为 $\\dfrac{x^2}{1/5}-\\dfrac{y^2}{1/6}=1$，$a^2=\\dfrac{1}{5}$，$b^2=\\dfrac{1}{6}$，$c^2=\\dfrac{11}{30}$，$e=\\dfrac{c}{a}=\\sqrt{\\dfrac{11}{6}}=\\dfrac{\\sqrt{66}}{6}$。",
-      "answer": "$\\dfrac{\\sqrt{66}}{6}$",
-      "id": "2026-I-MATH-12",
-      "no": 12,
-      "options": null,
-      "paperId": "2026-newgaokao1-math",
-      "province": "新高考I卷",
-      "score": 5,
-      "source": "2026年新高考I卷数学 第12题",
-      "stem": "双曲线 $5x^2-6y^2=1$ 的离心率为______.",
-      "subject": "数学",
-      "tags": [
-        "圆锥曲线",
-        "双曲线",
-        "离心率",
-        "圆锥曲线离心率"
-      ],
-      "type": "填空",
-      "year": 2026,
-      "checkpointTags": [
-        "圆锥曲线的统一性质与对照表",
-        "双曲线的定义与标准方程",
-        "离心率的求值与范围问题"
-      ]
-    },
-    {
-      "analysis": "偶函数得 $\\theta=\\dfrac{\\pi}{2}$ 或 $\\dfrac{3\\pi}{2}$；$\\theta=\\dfrac{\\pi}{2}$ 时 $f(x)=2\\cos(ax)$ 在 $\\left(0,\\dfrac{\\pi}{2}\\right)$ 上单调递减，舍去；$\\theta=\\dfrac{3\\pi}{2}$ 时 $f(x)=-2\\cos(ax)$，$a=1$ 或 $2$ 时在 $\\left(0,\\dfrac{\\pi}{2}\\right)$ 上单调递增，两种情形下 $f\\left(\\dfrac{2\\pi}{3}\\right)=1$。",
-      "answer": "（1）$\\dfrac{3\\pi}{2}$；（2）$1$",
-      "id": "2026-I-MATH-13",
-      "no": 13,
-      "options": null,
-      "paperId": "2026-newgaokao1-math",
-      "province": "新高考I卷",
-      "score": 5,
-      "source": "2026年新高考I卷数学 第13题",
-      "stem": "已知 $f(x)=2\\sin(ax+\\theta)(a\\in\\mathbf{Z},0\\le\\theta<2\\pi)$ 是偶函数，$f(x)$ 在区间 $\\left(0,\\dfrac{\\pi}{2}\\right)$ 单调递增。则 $\\theta=$______，$f\\left(\\dfrac{2\\pi}{3}\\right)=$______.",
-      "subject": "数学",
-      "tags": [
-        "函数奇偶性",
-        "三角恒等变换",
-        "三角函数图象",
-        "三角函数性质"
-      ],
-      "type": "填空",
-      "year": 2026,
-      "checkpointTags": [
-        "奇偶性的概念与图像特征",
-        "奇偶性的判断与证明",
-        "三角恒等变换的综合应用",
-        "两角和与差的正弦、余弦、正切公式",
-        "正弦函数的图像与五点法",
-        "由图像求解析式",
-        "三角函数性质的综合应用（含参）",
-        "正弦、余弦函数的单调性与最值"
-      ]
-    },
-    {
-      "analysis": "由 $a_{3n-2}+a_{3n-1}+a_{3n}=2n$，连续三项和随 $n$ 线性增长；连续 9 项成等比数列时，由三项和的增长约束可得 $q\\le2$，且 $q=2$ 时存在满足条件的数列（见官方解析），故最大值为 2。",
-      "answer": "$2$",
-      "id": "2026-I-MATH-14",
-      "no": 14,
-      "options": null,
-      "paperId": "2026-newgaokao1-math",
-      "province": "新高考I卷",
-      "score": 5,
-      "source": "2026年新高考I卷数学 第14题",
-      "stem": "设实数 $q$ 满足：存在数列 $\\{a_n\\}$，使得对于任意 $n\\in\\mathbf{N}^*$，均有 $a_1+a_2+\\cdots+a_{3n}=n^2+n$，且 $\\{a_n\\}$ 中有某连续 9 项 $a_k,a_{k+1},\\cdots,a_{k+8}$ 是公比为 $q$ 的等比数列。则 $q$ 的最大值为______.",
-      "subject": "数学",
-      "tags": [
-        "等比数列",
-        "函数最值"
-      ],
-      "type": "填空",
-      "year": 2026,
-      "checkpointTags": [
-        "等比数列的定义与通项公式",
-        "等比数列的前 n 项和公式",
-        "函数的最大（小）值"
-      ]
-    },
-    {
-      "analysis": "（1）取 $CC_1$ 中点 $F$、$BC$ 中点 $G$，$EF\\parallel DG\\parallel AC$ 且 $EF=DG$，四边形 $EDGF$ 为平行四边形，$DE\\parallel FG$，故 $DE\\parallel$ 平面 $BCC_1B_1$。（2）取 $AC$ 中点 $H$，$DH\\parallel BC$，$BC\\perp$ 平面 $ACC_1A_1$，故 $DH\\perp$ 平面 $ACC_1A_1$，$D$ 在平面 $ACC_1A_1$ 上的垂足为 $H$，线面角为 $45^\\circ$；$EH=1$，$DH=EH\\tan45^\\circ=1$，$BC=2DH=2$，$AC=BC=2$；$DG\\perp$ 平面 $BCC_1B_1$，$DG=\\dfrac{1}{2}AC=1$，故所求距离为 1。",
-      "answer": "（1）证明见解析；（2）$1$",
-      "id": "2026-I-MATH-15",
-      "no": 15,
-      "options": null,
-      "paperId": "2026-newgaokao1-math",
-      "province": "新高考I卷",
-      "score": 13,
-      "source": "2026年新高考I卷数学 第15题",
-      "stem": "如图，在直三棱柱 $ABC-A_1B_1C_1$ 中，$\\angle ACB=90^\\circ$，$AC=BC$，$D$，$E$ 分别为 $AB$，$AC_1$ 的中点。（1）证明：$DE\\parallel$ 平面 $BCC_1B_1$；（2）设 $CC_1=2$，直线 $DE$ 与平面 $ACC_1A_1$ 所成的角为 $45^\\circ$，求直线 $DE$ 到平面 $BCC_1B_1$ 的距离.",
-      "subject": "数学",
-      "tags": [
-        "立体几何",
-        "线面平行",
-        "线面角",
-        "点到平面距离",
-        "空间距离"
-      ],
-      "type": "解答",
-      "year": 2026,
-      "checkpointTags": [
-        "证明与计算综合大题的结构",
-        "直线与平面平行的判定定理",
-        "平行关系的证明综合（线线、线面、面面转化）",
-        "直线与平面所成的角",
-        "点到平面的距离",
-        "空间距离的综合计算"
-      ]
-    },
-    {
-      "analysis": "（1）由余弦定理 $AC^2=9+12-2\\times3\\times2\\sqrt{3}\\times\\dfrac{\\sqrt{3}}{3}=9$，$AC=3$；$\\cos A=\\dfrac{AB^2+AC^2-BC^2}{2\\cdot AB\\cdot AC}=\\dfrac{9+9-12}{18}=\\dfrac{1}{3}$。（2）设 $\\overrightarrow{AD}=-\\lambda\\overrightarrow{AB}(\\lambda>0)$，$\\overrightarrow{DE}=\\mu\\overrightarrow{BC}$，由 $\\overrightarrow{AE}\\cdot\\overrightarrow{AC}=0$ 得 $\\mu=2\\lambda$；$|DE|=\\mu\\cdot2\\sqrt{3}=\\sqrt{6}$ 得 $\\mu=\\dfrac{\\sqrt{2}}{2}$，$\\lambda=\\dfrac{\\sqrt{2}}{4}$；$\\overrightarrow{CE}=\\overrightarrow{AE}-\\overrightarrow{AC}$，平方求模得 $|CE|=3\\sqrt{5}$。",
-      "answer": "（1）$\\cos A=\\dfrac{1}{3}$；（2）$CE=3\\sqrt{5}$",
-      "id": "2026-I-MATH-16",
-      "no": 16,
-      "options": null,
-      "paperId": "2026-newgaokao1-math",
-      "province": "新高考I卷",
-      "score": 15,
-      "source": "2026年新高考I卷数学 第16题",
-      "stem": "已知在 $\\triangle ABC$ 中，$AB=3$，$BC=2\\sqrt{3}$，$\\cos B=\\dfrac{\\sqrt{3}}{3}$。（1）求 $\\cos A$；（2）设 $D$，$E$ 两点满足：$D$ 在 $BA$ 的延长线上，$DE\\parallel BC$，$AE\\perp AC$。若 $DE=\\sqrt{6}$，求 $CE$.",
-      "subject": "数学",
-      "tags": [
-        "余弦定理",
-        "解三角形",
-        "平面向量"
-      ],
-      "type": "解答",
-      "year": 2026,
-      "checkpointTags": [
-        "余弦定理及其推论",
-        "用正、余弦定理解三角形（已知类型与解的个数）",
-        "解三角形的综合计算（多小问递进）",
-        "向量的数量积的概念与几何意义"
-      ]
-    },
-    {
-      "analysis": "（1）$P(X=1)=p=\\dfrac{1}{3}$；$P(X=2)=(1-p)p=\\dfrac{2}{9}$；$P(X=3)=(1-p)^2p=\\dfrac{4}{27}$；$P(X=4)=(1-p)^3p+(1-p)^4=(1-p)^3=\\dfrac{8}{27}$。（2）(i) $X>k$ 等价于前 $k$ 次均未投中，故 $P(X>k)=(1-p)^k$。(ii) $\\{X>k+m\\}\\subseteq\\{X>k\\}$，$P(X>k+m\\mid X>k)=\\dfrac{(1-p)^{k+m}}{(1-p)^k}=(1-p)^m=P(X>m)$。",
-      "answer": "（1）$P(X=1)=\\dfrac{1}{3}$，$P(X=2)=\\dfrac{2}{9}$，$P(X=3)=\\dfrac{4}{27}$，$P(X=4)=\\dfrac{8}{27}$；（2）(i) $P(X>k)=(1-p)^k$；(ii) 证明见解析",
-      "id": "2026-I-MATH-17",
-      "no": 17,
-      "options": null,
-      "paperId": "2026-newgaokao1-math",
-      "province": "新高考I卷",
-      "score": 15,
-      "source": "2026年新高考I卷数学 第17题",
-      "stem": "设整数 $N\\ge2$。某同学用一个球进行投篮练习，至多投篮 $N$ 次，当且仅当投中 1 次时或 $N$ 次均未投中时，停止练习。设该同学每次投中的概率为 $p(0<p<1)$，各次投中与否相互独立。记 $X$ 为停止练习时该同学的投篮次数。（1）当 $N=4$，$p=\\dfrac{1}{3}$ 时，求 $X$ 的分布列；（2）设 $k$，$m$ 均为自然数。(i) 当 $k\\le N-1$ 时，求 $P(X>k)$；(ii) 当 $k+m\\le N-1$ 时，证明：$P(X>k+m\\mid X>k)=P(X>m)$.",
-      "subject": "数学",
-      "tags": [
-        "不等式证明",
-        "古典概型",
-        "概率计算",
-        "独立事件",
-        "分布列"
-      ],
-      "type": "解答",
-      "year": 2026,
-      "checkpointTags": [
-        "基本不等式求最值的综合应用",
-        "古典概型的特征与计算公式",
-        "概率的基本性质",
-        "独立事件概率的计算",
-        "分布列及其性质",
-        "求分布列的步骤"
-      ]
-    },
-    {
-      "analysis": "（1）$c=1$，$e=\\dfrac{1}{2}$ 得 $a=2$，$b^2=3$，$C$：$\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$。（2）设 $l$：$y=k(x+1)(k>0)$，联立得 $(3+4k^2)x^2+8k^2x+4k^2-12=0$。(i) $S_{\\triangle PQR}=2S_{\\triangle PQO}$，$S_{\\triangle PQR}=3S_{\\triangle PFO}$ 得 $y_P=-2y_Q$，即 $x_P=-2x_Q-3$，结合韦达定理解得 $k=\\dfrac{\\sqrt{5}}{2}$，$l$：$\\sqrt{5}x-2y+\\sqrt{5}=0$。(ii) $\\tan\\angle PQR=4\\left(k+\\dfrac{3}{4k}\\right)\\ge4\\sqrt{3}$，当 $k=\\dfrac{\\sqrt{3}}{2}$ 时取等，最小值为 $4\\sqrt{3}$。",
-      "answer": "（1）$\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$；（2）(i) $\\sqrt{5}x-2y+\\sqrt{5}=0$；(ii) $4\\sqrt{3}$",
-      "id": "2026-I-MATH-18",
-      "no": 18,
-      "options": null,
-      "paperId": "2026-newgaokao1-math",
-      "province": "新高考I卷",
-      "score": 17,
-      "source": "2026年新高考I卷数学 第18题",
-      "stem": "已知椭圆 $C$：$\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 的左焦点为 $F(-1,0)$，离心率为 $\\dfrac{1}{2}$。（1）求 $C$ 的方程；（2）设 $O$ 为坐标原点，过 $F$ 且斜率大于 0 的动直线 $l$ 与 $C$ 交于 $P$，$Q$ 两点，其中 $Q$ 在第三象限，直线 $PO$ 与 $C$ 的另一个交点为 $R$。(i) 若 $\\triangle PQR$ 的面积是 $\\triangle PFO$ 的面积的 3 倍，求 $l$ 的方程；(ii) 求 $\\tan\\angle PQR$ 的最小值.",
-      "subject": "数学",
-      "tags": [
-        "圆锥曲线",
-        "椭圆",
-        "离心率",
-        "圆锥曲线离心率",
-        "焦点",
-        "直线与圆锥曲线",
-        "直线与椭圆",
-        "韦达定理",
-        "范围与最值",
-        "三角形面积"
-      ],
-      "type": "解答",
-      "year": 2026,
-      "checkpointTags": [
-        "圆锥曲线的统一性质与对照表",
-        "椭圆的定义与标准方程",
-        "离心率的求值与范围问题",
-        "圆锥曲线中的焦点、准线问题",
-        "直线与圆锥曲线联立与韦达定理",
-        "直线与椭圆的位置关系初步",
-        "一元二次方程根与系数的关系（韦达定理）",
-        "范围与最值问题",
-        "三角形面积公式体系"
-      ]
-    },
-    {
-      "analysis": "（1）$f(-1)=\\dfrac{1}{2}$；令 $t=-1+d$，$t<0$ 时 $2^t>\\dfrac{1}{2}$ 得 $-1<t<0$；$t\\ge0$ 时 $1-t>\\dfrac{1}{2}$ 得 $0\\le t<\\dfrac{1}{2}$；故 $0<d<\\dfrac{3}{2}$，$D(-1)=\\left(0,\\dfrac{3}{2}\\right)$。（2）奇函数得 $x>0$ 时 $f(x)=-2^{-x}$，$f(0)=0$；分 $x_1,x_2$ 同号、异号四种情形比较 $D(x)=(0,-x)$（$x<0$）与 $D(x)=(-\\infty,-x]\\cup(0,+\\infty)$（$x>0$）的包含关系即得。（3）(i) 反证：若 $f(0)<1$，分 $f(0)\\le0$ 与 $0<f(0)<1$ 两种情形取点导出矛盾。(ii) 先证 $x>0$ 时 $f(x)\\le0$，再取 $0<x<y$，由 $f(x)<f[-(y-x)-1]$ 及条件①得 $y-x\\in D(x)$，即 $f(y)>f(x)$。",
-      "answer": "（1）$D(-1)=(0,\\dfrac{3}{2})$；（2）证明见解析；（3）(i)(ii) 证明见解析",
-      "id": "2026-I-MATH-19",
-      "no": 19,
-      "options": null,
-      "paperId": "2026-newgaokao1-math",
-      "province": "新高考I卷",
-      "score": 17,
-      "source": "2026年新高考I卷数学 第19题",
-      "stem": "已知函数 $f(x)$ 的定义域为 $\\mathbf{R}$，且当 $x<0$ 时，$f(x)=2^x$。对任意 $x_0\\in\\mathbf{R}$，定义集合 $D(x_0)=\\{d\\in\\mathbf{R}\\mid f(x_0+d)>f(x_0)\\}$。（1）若当 $x\\ge0$ 时，$f(x)=1-x$，求 $D(-1)$；（2）若 $f(x)$ 是奇函数，$f(x_1)\\le f(x_2)$，且 $x_1x_2\\ne0$，证明：$D(x_2)\\subseteq D(x_1)$；（3）设 $f(x)$ 满足：①若 $f(x_1)\\le f(x_2)$，则 $D(x_2)\\subseteq D(x_1)$；②当 $0<x<1$ 时，$f(x)<f(0)$。(i) 证明：$f(0)\\ge1$；(ii) 证明：$f(x)$ 在区间 $(0,+\\infty)$ 单调递增.",
-      "subject": "数学",
-      "tags": [
-        "集合",
-        "并集",
-        "子集",
-        "集合运算",
-        "不等式证明",
-        "函数定义域",
-        "函数奇偶性",
-        "函数单调性",
-        "新定义"
-      ],
-      "type": "解答",
-      "year": 2026,
-      "checkpointTags": [
-        "并集与交集",
-        "子集与真子集的概念",
-        "子集个数与真子集个数公式",
-        "用数轴求交、并、补",
-        "基本不等式求最值的综合应用",
-        "函数的定义域（具体型）",
-        "奇偶性的概念与图像特征",
-        "奇偶性的判断与证明",
-        "单调性与单调区间的概念",
-        "利用单调性比较大小与解不等式",
-        "集合的新定义问题"
-      ]
-    }
-  ]
+  {
+   "analysis": "由平面向量基本定理，系数对应相等：$x=2$，$y=-3$，选 A。",
+   "answer": "A",
+   "id": "2026-I-MATH-02",
+   "no": 2,
+   "options": [
+    "A. $x=2,y=-3$",
+    "B. $x=-2,y=3$",
+    "C. $x=2,y=3$",
+    "D. $x=-2,y=-3$"
+   ],
+   "paperId": "2026-newgaokao1-math",
+   "province": "新高考I卷",
+   "score": 5,
+   "source": "2026年新高考I卷数学 第2题",
+   "stem": "已知平面向量 $\\vec{a}$，$\\vec{b}$ 不共线，且 $2\\vec{a}+y\\vec{b}=x\\vec{a}-3\\vec{b}$，则（ ）",
+   "subject": "数学",
+   "tags": [
+    "平面向量",
+    "向量共线"
+   ],
+   "type": "单选",
+   "year": 2026,
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "向量共线定理",
+    "向量共线的坐标表示"
+   ]
+  },
+  {
+   "analysis": "$\\sin\\dfrac{7\\pi}{6}=-\\dfrac{1}{2}$，$\\cos\\dfrac{5\\pi}{3}=\\dfrac{1}{2}$，$\\tan\\dfrac{5\\pi}{4}=1$，故 $A=\\left\\{-\\dfrac{1}{2},\\dfrac{1}{2},1\\right\\}$，$A\\cap B=\\left\\{-\\dfrac{1}{2},1\\right\\}$，选 C。",
+   "answer": "C",
+   "id": "2026-I-MATH-03",
+   "no": 3,
+   "options": [
+    "A. $\\left\\{-\\dfrac{\\sqrt{3}}{2},-\\dfrac{1}{2}\\right\\}$",
+    "B. $\\left\\{-\\dfrac{\\sqrt{3}}{2},1\\right\\}$",
+    "C. $\\left\\{-\\dfrac{1}{2},1\\right\\}$",
+    "D. $\\left\\{-\\dfrac{\\sqrt{3}}{2},-\\dfrac{1}{2},1\\right\\}$"
+   ],
+   "paperId": "2026-newgaokao1-math",
+   "province": "新高考I卷",
+   "score": 5,
+   "source": "2026年新高考I卷数学 第3题",
+   "stem": "已知集合 $A=\\left\\{\\sin\\dfrac{7\\pi}{6},\\cos\\dfrac{5\\pi}{3},\\tan\\dfrac{5\\pi}{4}\\right\\}$，$B=\\left\\{-\\dfrac{\\sqrt{3}}{2},-\\dfrac{1}{2},1\\right\\}$，则 $A\\cap B=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "集合",
+    "交集",
+    "集合运算",
+    "三角恒等变换"
+   ],
+   "type": "单选",
+   "year": 2026,
+   "checkpointTags": [
+    "并集与交集",
+    "用数轴求交、并、补",
+    "三角恒等变换的综合应用",
+    "两角和与差的正弦、余弦、正切公式"
+   ]
+  },
+  {
+   "analysis": "$y'=5+\\dfrac{8}{x}$，$y'(1)=13$，切线为 $y-5=13(x-1)$，即 $y=13x-8$，选 D。",
+   "answer": "D",
+   "id": "2026-I-MATH-04",
+   "no": 4,
+   "options": [
+    "A. $y=3x+2$",
+    "B. $y=5x$",
+    "C. $y=8x-3$",
+    "D. $y=13x-8$"
+   ],
+   "paperId": "2026-newgaokao1-math",
+   "province": "新高考I卷",
+   "score": 5,
+   "source": "2026年新高考I卷数学 第4题",
+   "stem": "曲线 $y=5x+8\\ln x$ 在点 $(1,5)$ 处的切线方程为（ ）",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "导数切线问题",
+    "切线方程"
+   ],
+   "type": "单选",
+   "year": 2026,
+   "checkpointTags": [
+    "导数的概念与导函数",
+    "切线问题（在点处、过点、公切线）",
+    "导数的几何意义与切线方程"
+   ]
+  },
+  {
+   "analysis": "代入得 $64=8p_1$，$p_1=8$，$C_1$ 焦点为 $(4,0)$；$16=16p_2$，$p_2=1$，$C_2$ 焦点为 $\\left(0,\\dfrac{1}{2}\\right)$；距离为 $\\sqrt{16+\\dfrac{1}{4}}=\\dfrac{\\sqrt{65}}{2}$，选 D。",
+   "answer": "D",
+   "id": "2026-I-MATH-05",
+   "no": 5,
+   "options": [
+    "A. $12$",
+    "B. $4\\sqrt{5}$",
+    "C. $6$",
+    "D. $\\dfrac{\\sqrt{65}}{2}$"
+   ],
+   "paperId": "2026-newgaokao1-math",
+   "province": "新高考I卷",
+   "score": 5,
+   "source": "2026年新高考I卷数学 第5题",
+   "stem": "已知抛物线 $C_1$：$y^2=2p_1x(p_1>0)$ 和 $C_2$：$x^2=2p_2y(p_2>0)$ 均经过点 $(4,8)$，则 $C_1$ 的焦点与 $C_2$ 的焦点之间的距离为（ ）",
+   "subject": "数学",
+   "tags": [
+    "圆锥曲线",
+    "抛物线",
+    "焦点"
+   ],
+   "type": "单选",
+   "year": 2026,
+   "checkpointTags": [
+    "圆锥曲线的统一性质与对照表",
+    "抛物线的定义与标准方程",
+    "圆锥曲线中的焦点、准线问题"
+   ]
+  },
+  {
+   "analysis": "$f'(x)=\\dfrac{a-(x+1)e^x}{(e^x+a)^2}$，极值点 $x_0$ 满足 $(x_0+1)e^{x_0}=a$，最大值 $f(x_0)=\\dfrac{x_0+2}{e^{x_0}+a}=1$，即 $x_0+2=e^{x_0}+a$；联立得 $x_0+2=(x_0+2)e^{x_0}$，故 $e^{x_0}=1$，$x_0=0$，$a=1$，选 B。",
+   "answer": "B",
+   "id": "2026-I-MATH-06",
+   "no": 6,
+   "options": [
+    "A. $\\dfrac{1}{2}$",
+    "B. $1$",
+    "C. $\\dfrac{3}{2}$",
+    "D. $2$"
+   ],
+   "paperId": "2026-newgaokao1-math",
+   "province": "新高考I卷",
+   "score": 5,
+   "source": "2026年新高考I卷数学 第6题",
+   "stem": "已知函数 $f(x)=\\dfrac{x+2}{e^x+a}$ 的最大值为 1，则 $a=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "导数极值",
+    "导数最值"
+   ],
+   "type": "单选",
+   "year": 2026,
+   "checkpointTags": [
+    "导数的概念与导函数",
+    "极值的概念与求法",
+    "函数的最大值与最小值"
+   ]
+  },
+  {
+   "analysis": "12 个数为 1，3，3，5，5，7，9，11，13，15，17，19，总和 108。6 组和构成等差数列，首末两项和为 36；$d=4$ 时 6 组和为 8，12，16，20，24，28，可配对为 {1,7}，{3,9}，{3,13}，{5,15}，{5,19}，{11,17}；$d=2,6,8$ 时无解。故 $d=4$，选 B。",
+   "answer": "B",
+   "id": "2026-I-MATH-07",
+   "no": 7,
+   "options": [
+    "A. $2$",
+    "B. $4$",
+    "C. $6$",
+    "D. $8$"
+   ],
+   "paperId": "2026-newgaokao1-math",
+   "province": "新高考I卷",
+   "score": 5,
+   "source": "2026年新高考I卷数学 第7题",
+   "stem": "一百零八塔位于宁夏回族自治区青铜峡市。该塔群共有 108 座塔，依山势自上而下排成 12 行，将第 $i$ 行中塔的座数记为 $a_i(i=1,2,\\cdots,12)$，其中 $a_1=1$，$a_2=a_3=3$，$a_4=a_5=5$，且 $a_6,a_7,\\cdots,a_{12}$ 是一个首项为 7，公差为 2 的等差数列。将 $a_1,a_2,\\cdots,a_{12}$ 分为 6 组，每组 2 个数，使得每组的 2 个数之和可构成一个项数为 6 且公差为 $d(d>0)$ 的等差数列，则 $d=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "数列求和"
+   ],
+   "type": "单选",
+   "year": 2026,
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式",
+    "公式法与分组求和",
+    "求和方法的选择与综合"
+   ]
+  },
+  {
+   "analysis": "由对称性，$U$ 中 64 个点的坐标和为 0；去掉 $P(1,1,1)$（坐标和为 3）后，$\\Omega$ 中 63 个点的坐标和为 $-3$，故 $E(X)=\\dfrac{-3}{63}=-\\dfrac{1}{21}$，选 A。",
+   "answer": "A",
+   "id": "2026-I-MATH-08",
+   "no": 8,
+   "options": [
+    "A. $-\\dfrac{1}{21}$",
+    "B. $-\\dfrac{1}{63}$",
+    "C. $0$",
+    "D. $\\dfrac{1}{7}$"
+   ],
+   "paperId": "2026-newgaokao1-math",
+   "province": "新高考I卷",
+   "score": 5,
+   "source": "2026年新高考I卷数学 第8题",
+   "stem": "设 $U=\\{(x_1,x_2,x_3)\\mid x_i\\in\\{-2,-1,1,2\\},i=1,2,3\\}$ 为空间中 64 个点构成的集合，点 $P(1,1,1)$，记样本空间 $\\Omega=\\complement_U\\{P\\}$，从 $\\Omega$ 中随机取一个点，定义随机变量 $X$ 如下：对 $\\Omega$ 中的每个点 $A(x_1,x_2,x_3)$，令 $X(A)=x_1+x_2+x_3$，则 $X$ 的数学期望值为（ ）",
+   "subject": "数学",
+   "tags": [
+    "集合",
+    "补集",
+    "数学期望",
+    "分布列",
+    "概率计算"
+   ],
+   "type": "单选",
+   "year": 2026,
+   "checkpointTags": [
+    "并集与交集",
+    "全集与补集",
+    "离散型随机变量的均值（期望）",
+    "分布列及其性质",
+    "求分布列的步骤",
+    "概率的基本性质"
+   ]
+  },
+  {
+   "analysis": "$\\bar{z}=3-2i$，A 对；$|z|=\\sqrt{13}\\ne5$，B 错；$z^2=9+12i-4=5+12i$，C 对；$\\dfrac{z+3}{z-i}=\\dfrac{6+2i}{3+i}=2\\in\\mathbf{R}$，D 对。选 ACD。",
+   "answer": "ACD",
+   "id": "2026-I-MATH-09",
+   "no": 9,
+   "options": [
+    "A. $\\bar{z}=3-2i$",
+    "B. $|z|=5$",
+    "C. $z^2=5+12i$",
+    "D. $\\dfrac{z+3}{z-i}\\in\\mathbf{R}$"
+   ],
+   "paperId": "2026-newgaokao1-math",
+   "province": "新高考I卷",
+   "score": 6,
+   "source": "2026年新高考I卷数学 第9题",
+   "stem": "设 $z=3+2i$，则（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "复数模",
+    "复数运算"
+   ],
+   "type": "多选",
+   "year": 2026,
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "复数的模",
+    "复数的乘、除法运算"
+   ]
+  },
+  {
+   "analysis": "设 $E$、$F$ 分别为 $C$、$D$ 在 $AB$ 上的垂足，则 $CE=2$，$DF=1$，$CE$ 与 $DF$ 的夹角为 $60^\\circ$，$CD^2=5-2\\cos60^\\circ+|EF|^2\\ge3$，B 对；取 $C$、$D$ 沿 $AB$ 方向相距足够远时 $\\angle CAD$ 可小于 $60^\\circ$，A 错；$AB\\perp CD$ 时垂足重合（$E=F$），$\\overrightarrow{CD}\\cdot\\overrightarrow{BD}=\\overrightarrow{CE}\\cdot\\overrightarrow{FD}+|FD|^2=-1+1=0$，故 $CD\\perp$ 平面 $ABD$，C 对；$AB\\perp$ 平面 $ACD$ 只得 $AB\\perp AC$、$AB\\perp AD$，不推出 $AC\\perp AD$，D 错。选 BC。",
+   "answer": "BC",
+   "id": "2026-I-MATH-10",
+   "no": 10,
+   "options": [
+    "A. $\\angle CAD\\ge60^\\circ$",
+    "B. $CD\\ge\\sqrt{3}$",
+    "C. 当 $AB\\perp CD$ 时，$CD\\perp$ 平面 $ABD$",
+    "D. 当 $AB\\perp$ 平面 $ACD$ 时，$AC\\perp AD$"
+   ],
+   "paperId": "2026-newgaokao1-math",
+   "province": "新高考I卷",
+   "score": 6,
+   "source": "2026年新高考I卷数学 第10题",
+   "stem": "在空间中，$A$、$B$ 为两个定点，动点 $C$ 到直线 $AB$ 的距离为 2，动点 $D$ 到直线 $AB$ 的距离为 1。若二面角 $C-AB-D$ 为 $60^\\circ$，则（ ）",
+   "subject": "数学",
+   "tags": [
+    "立体几何",
+    "面面垂直",
+    "二面角"
+   ],
+   "type": "多选",
+   "year": 2026,
+   "checkpointTags": [
+    "证明与计算综合大题的结构",
+    "平面与平面垂直的判定与性质",
+    "二面角的向量求法",
+    "二面角的概念与作法初步"
+   ]
+  },
+  {
+   "analysis": "$k$ 充分大时三圆心到 $l$ 的距离不能同时小于 1，A 错；$s_1=s_2=s_3$ 当且仅当三圆心到 $l$ 的距离相等，满足的直线共 3 条，B 对；由连续性与对称性，$s_1+s_2+s_3=3$ 的直线多于 3 条，C 对；$b=0$ 时 $s_1=s_2=\\dfrac{2}{\\sqrt{k^2+1}}$，$s_3=\\dfrac{2\\sqrt{k^2-2}}{\\sqrt{k^2+1}}$，令 $t=\\sqrt{k^2+1}$ 求最值，在 $k^2=\\dfrac{17}{4}$ 处取最大值 $\\dfrac{2\\sqrt{21}}{3}$，D 对。选 BCD。",
+   "answer": "BCD",
+   "id": "2026-I-MATH-11",
+   "no": 11,
+   "options": [
+    "A. $k$ 可以取任意实数",
+    "B. 满足 $s_1=s_2=s_3$ 的直线 $l$ 共有 3 条",
+    "C. 满足 $s_1+s_2+s_3=3$ 的直线 $l$ 多于 3 条",
+    "D. 当 $b=0$ 时，$s_1+s_2+s_3$ 的最大值为 $\\dfrac{2\\sqrt{21}}{3}$"
+   ],
+   "paperId": "2026-newgaokao1-math",
+   "province": "新高考I卷",
+   "score": 6,
+   "source": "2026年新高考I卷数学 第11题",
+   "stem": "已知圆 $C_1$：$(x+1)^2+y^2=1$，圆 $C_2$：$(x-1)^2+y^2=1$，圆 $C_3$：$x^2+(y-\\sqrt{3})^2=1$，直线 $l$：$y=kx+b$ 与 $C_1$，$C_2$，$C_3$ 均有两个交点。记 $l$ 被 $C_1$，$C_2$，$C_3$ 截得的弦长分别为 $s_1$，$s_2$，$s_3$，则（ ）",
+   "subject": "数学",
+   "tags": [
+    "弦长",
+    "二项式定理"
+   ],
+   "type": "多选",
+   "year": 2026,
+   "checkpointTags": [
+    "圆的弦长问题（几何法与弦长公式）",
+    "弦长与三角形面积问题",
+    "二项式定理与通项公式",
+    "求特定项与特定项的系数"
+   ]
+  },
+  {
+   "analysis": "化为 $\\dfrac{x^2}{1/5}-\\dfrac{y^2}{1/6}=1$，$a^2=\\dfrac{1}{5}$，$b^2=\\dfrac{1}{6}$，$c^2=\\dfrac{11}{30}$，$e=\\dfrac{c}{a}=\\sqrt{\\dfrac{11}{6}}=\\dfrac{\\sqrt{66}}{6}$。",
+   "answer": "$\\dfrac{\\sqrt{66}}{6}$",
+   "id": "2026-I-MATH-12",
+   "no": 12,
+   "options": null,
+   "paperId": "2026-newgaokao1-math",
+   "province": "新高考I卷",
+   "score": 5,
+   "source": "2026年新高考I卷数学 第12题",
+   "stem": "双曲线 $5x^2-6y^2=1$ 的离心率为______.",
+   "subject": "数学",
+   "tags": [
+    "圆锥曲线",
+    "双曲线",
+    "离心率",
+    "圆锥曲线离心率"
+   ],
+   "type": "填空",
+   "year": 2026,
+   "checkpointTags": [
+    "圆锥曲线的统一性质与对照表",
+    "双曲线的定义与标准方程",
+    "离心率的求值与范围问题"
+   ]
+  },
+  {
+   "analysis": "偶函数得 $\\theta=\\dfrac{\\pi}{2}$ 或 $\\dfrac{3\\pi}{2}$；$\\theta=\\dfrac{\\pi}{2}$ 时 $f(x)=2\\cos(ax)$ 在 $\\left(0,\\dfrac{\\pi}{2}\\right)$ 上单调递减，舍去；$\\theta=\\dfrac{3\\pi}{2}$ 时 $f(x)=-2\\cos(ax)$，$a=1$ 或 $2$ 时在 $\\left(0,\\dfrac{\\pi}{2}\\right)$ 上单调递增，两种情形下 $f\\left(\\dfrac{2\\pi}{3}\\right)=1$。",
+   "answer": "（1）$\\dfrac{3\\pi}{2}$；（2）$1$",
+   "id": "2026-I-MATH-13",
+   "no": 13,
+   "options": null,
+   "paperId": "2026-newgaokao1-math",
+   "province": "新高考I卷",
+   "score": 5,
+   "source": "2026年新高考I卷数学 第13题",
+   "stem": "已知 $f(x)=2\\sin(ax+\\theta)(a\\in\\mathbf{Z},0\\le\\theta<2\\pi)$ 是偶函数，$f(x)$ 在区间 $\\left(0,\\dfrac{\\pi}{2}\\right)$ 单调递增。则 $\\theta=$______，$f\\left(\\dfrac{2\\pi}{3}\\right)=$______.",
+   "subject": "数学",
+   "tags": [
+    "函数奇偶性",
+    "三角恒等变换",
+    "三角函数图象",
+    "三角函数性质"
+   ],
+   "type": "填空",
+   "year": 2026,
+   "checkpointTags": [
+    "奇偶性的概念与图像特征",
+    "奇偶性的判断与证明",
+    "三角恒等变换的综合应用",
+    "两角和与差的正弦、余弦、正切公式",
+    "正弦函数的图像与五点法",
+    "由图像求解析式",
+    "三角函数性质的综合应用（含参）",
+    "正弦、余弦函数的单调性与最值"
+   ]
+  },
+  {
+   "analysis": "由 $a_{3n-2}+a_{3n-1}+a_{3n}=2n$，连续三项和随 $n$ 线性增长；连续 9 项成等比数列时，由三项和的增长约束可得 $q\\le2$，且 $q=2$ 时存在满足条件的数列（见官方解析），故最大值为 2。",
+   "answer": "$2$",
+   "id": "2026-I-MATH-14",
+   "no": 14,
+   "options": null,
+   "paperId": "2026-newgaokao1-math",
+   "province": "新高考I卷",
+   "score": 5,
+   "source": "2026年新高考I卷数学 第14题",
+   "stem": "设实数 $q$ 满足：存在数列 $\\{a_n\\}$，使得对于任意 $n\\in\\mathbf{N}^*$，均有 $a_1+a_2+\\cdots+a_{3n}=n^2+n$，且 $\\{a_n\\}$ 中有某连续 9 项 $a_k,a_{k+1},\\cdots,a_{k+8}$ 是公比为 $q$ 的等比数列。则 $q$ 的最大值为______.",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "函数最值"
+   ],
+   "type": "填空",
+   "year": 2026,
+   "checkpointTags": [
+    "等比数列的定义与通项公式",
+    "等比数列的前 n 项和公式",
+    "函数的最大（小）值"
+   ]
+  },
+  {
+   "analysis": "（1）取 $CC_1$ 中点 $F$、$BC$ 中点 $G$，$EF\\parallel DG\\parallel AC$ 且 $EF=DG$，四边形 $EDGF$ 为平行四边形，$DE\\parallel FG$，故 $DE\\parallel$ 平面 $BCC_1B_1$。（2）取 $AC$ 中点 $H$，$DH\\parallel BC$，$BC\\perp$ 平面 $ACC_1A_1$，故 $DH\\perp$ 平面 $ACC_1A_1$，$D$ 在平面 $ACC_1A_1$ 上的垂足为 $H$，线面角为 $45^\\circ$；$EH=1$，$DH=EH\\tan45^\\circ=1$，$BC=2DH=2$，$AC=BC=2$；$DG\\perp$ 平面 $BCC_1B_1$，$DG=\\dfrac{1}{2}AC=1$，故所求距离为 1。",
+   "answer": "（1）证明见解析；（2）$1$",
+   "id": "2026-I-MATH-15",
+   "no": 15,
+   "options": null,
+   "paperId": "2026-newgaokao1-math",
+   "province": "新高考I卷",
+   "score": 13,
+   "source": "2026年新高考I卷数学 第15题",
+   "stem": "如图，在直三棱柱 $ABC-A_1B_1C_1$ 中，$\\angle ACB=90^\\circ$，$AC=BC$，$D$，$E$ 分别为 $AB$，$AC_1$ 的中点。（1）证明：$DE\\parallel$ 平面 $BCC_1B_1$；（2）设 $CC_1=2$，直线 $DE$ 与平面 $ACC_1A_1$ 所成的角为 $45^\\circ$，求直线 $DE$ 到平面 $BCC_1B_1$ 的距离.",
+   "subject": "数学",
+   "tags": [
+    "立体几何",
+    "线面平行",
+    "线面角",
+    "点到平面距离",
+    "空间距离"
+   ],
+   "type": "解答",
+   "year": 2026,
+   "checkpointTags": [
+    "证明与计算综合大题的结构",
+    "直线与平面平行的判定定理",
+    "平行关系的证明综合（线线、线面、面面转化）",
+    "直线与平面所成的角",
+    "点到平面的距离",
+    "空间距离的综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"258.0\" y1=\"230.0\" x2=\"173.8\" y2=\"187.9\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"173.8\" y1=\"187.9\" x2=\"102.0\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"102.0\" y1=\"230.0\" x2=\"258.0\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"258.0\" y1=\"74.1\" x2=\"173.8\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"173.8\" y1=\"32.0\" x2=\"102.0\" y2=\"74.1\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"102.0\" y1=\"74.1\" x2=\"258.0\" y2=\"74.1\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"258.0\" y1=\"230.0\" x2=\"258.0\" y2=\"74.1\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"173.8\" y1=\"187.9\" x2=\"173.8\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"102.0\" y1=\"230.0\" x2=\"102.0\" y2=\"74.1\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"215.9\" y1=\"209.0\" x2=\"180.0\" y2=\"152.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"92.9\" y=\"243.2\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">C</text><text x=\"266.8\" y=\"243.6\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">A</text><text x=\"170.8\" y=\"204.6\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">B</text><text x=\"92.5\" y=\"69.3\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">C₁</text><text x=\"267.2\" y=\"68.9\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">A₁</text><text x=\"172.7\" y=\"23.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">B₁</text><text x=\"222.1\" y=\"224.4\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">D</text><text x=\"169.0\" y=\"144.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">E</text></svg>"
+  },
+  {
+   "analysis": "（1）由余弦定理 $AC^2=9+12-2\\times3\\times2\\sqrt{3}\\times\\dfrac{\\sqrt{3}}{3}=9$，$AC=3$；$\\cos A=\\dfrac{AB^2+AC^2-BC^2}{2\\cdot AB\\cdot AC}=\\dfrac{9+9-12}{18}=\\dfrac{1}{3}$。（2）设 $\\overrightarrow{AD}=-\\lambda\\overrightarrow{AB}(\\lambda>0)$，$\\overrightarrow{DE}=\\mu\\overrightarrow{BC}$，由 $\\overrightarrow{AE}\\cdot\\overrightarrow{AC}=0$ 得 $\\mu=2\\lambda$；$|DE|=\\mu\\cdot2\\sqrt{3}=\\sqrt{6}$ 得 $\\mu=\\dfrac{\\sqrt{2}}{2}$，$\\lambda=\\dfrac{\\sqrt{2}}{4}$；$\\overrightarrow{CE}=\\overrightarrow{AE}-\\overrightarrow{AC}$，平方求模得 $|CE|=3\\sqrt{5}$。",
+   "answer": "（1）$\\cos A=\\dfrac{1}{3}$；（2）$CE=3\\sqrt{5}$",
+   "id": "2026-I-MATH-16",
+   "no": 16,
+   "options": null,
+   "paperId": "2026-newgaokao1-math",
+   "province": "新高考I卷",
+   "score": 15,
+   "source": "2026年新高考I卷数学 第16题",
+   "stem": "已知在 $\\triangle ABC$ 中，$AB=3$，$BC=2\\sqrt{3}$，$\\cos B=\\dfrac{\\sqrt{3}}{3}$。（1）求 $\\cos A$；（2）设 $D$，$E$ 两点满足：$D$ 在 $BA$ 的延长线上，$DE\\parallel BC$，$AE\\perp AC$。若 $DE=\\sqrt{6}$，求 $CE$.",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "解三角形",
+    "平面向量"
+   ],
+   "type": "解答",
+   "year": 2026,
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）",
+    "解三角形的综合计算（多小问递进）",
+    "向量的数量积的概念与几何意义"
+   ]
+  },
+  {
+   "analysis": "（1）$P(X=1)=p=\\dfrac{1}{3}$；$P(X=2)=(1-p)p=\\dfrac{2}{9}$；$P(X=3)=(1-p)^2p=\\dfrac{4}{27}$；$P(X=4)=(1-p)^3p+(1-p)^4=(1-p)^3=\\dfrac{8}{27}$。（2）(i) $X>k$ 等价于前 $k$ 次均未投中，故 $P(X>k)=(1-p)^k$。(ii) $\\{X>k+m\\}\\subseteq\\{X>k\\}$，$P(X>k+m\\mid X>k)=\\dfrac{(1-p)^{k+m}}{(1-p)^k}=(1-p)^m=P(X>m)$。",
+   "answer": "（1）$P(X=1)=\\dfrac{1}{3}$，$P(X=2)=\\dfrac{2}{9}$，$P(X=3)=\\dfrac{4}{27}$，$P(X=4)=\\dfrac{8}{27}$；（2）(i) $P(X>k)=(1-p)^k$；(ii) 证明见解析",
+   "id": "2026-I-MATH-17",
+   "no": 17,
+   "options": null,
+   "paperId": "2026-newgaokao1-math",
+   "province": "新高考I卷",
+   "score": 15,
+   "source": "2026年新高考I卷数学 第17题",
+   "stem": "设整数 $N\\ge2$。某同学用一个球进行投篮练习，至多投篮 $N$ 次，当且仅当投中 1 次时或 $N$ 次均未投中时，停止练习。设该同学每次投中的概率为 $p(0<p<1)$，各次投中与否相互独立。记 $X$ 为停止练习时该同学的投篮次数。（1）当 $N=4$，$p=\\dfrac{1}{3}$ 时，求 $X$ 的分布列；（2）设 $k$，$m$ 均为自然数。(i) 当 $k\\le N-1$ 时，求 $P(X>k)$；(ii) 当 $k+m\\le N-1$ 时，证明：$P(X>k+m\\mid X>k)=P(X>m)$.",
+   "subject": "数学",
+   "tags": [
+    "不等式证明",
+    "古典概型",
+    "概率计算",
+    "独立事件",
+    "分布列"
+   ],
+   "type": "解答",
+   "year": 2026,
+   "checkpointTags": [
+    "基本不等式求最值的综合应用",
+    "古典概型的特征与计算公式",
+    "概率的基本性质",
+    "独立事件概率的计算",
+    "分布列及其性质",
+    "求分布列的步骤"
+   ]
+  },
+  {
+   "analysis": "（1）$c=1$，$e=\\dfrac{1}{2}$ 得 $a=2$，$b^2=3$，$C$：$\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$。（2）设 $l$：$y=k(x+1)(k>0)$，联立得 $(3+4k^2)x^2+8k^2x+4k^2-12=0$。(i) $S_{\\triangle PQR}=2S_{\\triangle PQO}$，$S_{\\triangle PQR}=3S_{\\triangle PFO}$ 得 $y_P=-2y_Q$，即 $x_P=-2x_Q-3$，结合韦达定理解得 $k=\\dfrac{\\sqrt{5}}{2}$，$l$：$\\sqrt{5}x-2y+\\sqrt{5}=0$。(ii) $\\tan\\angle PQR=4\\left(k+\\dfrac{3}{4k}\\right)\\ge4\\sqrt{3}$，当 $k=\\dfrac{\\sqrt{3}}{2}$ 时取等，最小值为 $4\\sqrt{3}$。",
+   "answer": "（1）$\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$；（2）(i) $\\sqrt{5}x-2y+\\sqrt{5}=0$；(ii) $4\\sqrt{3}$",
+   "id": "2026-I-MATH-18",
+   "no": 18,
+   "options": null,
+   "paperId": "2026-newgaokao1-math",
+   "province": "新高考I卷",
+   "score": 17,
+   "source": "2026年新高考I卷数学 第18题",
+   "stem": "已知椭圆 $C$：$\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$ 的左焦点为 $F(-1,0)$，离心率为 $\\dfrac{1}{2}$。（1）求 $C$ 的方程；（2）设 $O$ 为坐标原点，过 $F$ 且斜率大于 0 的动直线 $l$ 与 $C$ 交于 $P$，$Q$ 两点，其中 $Q$ 在第三象限，直线 $PO$ 与 $C$ 的另一个交点为 $R$。(i) 若 $\\triangle PQR$ 的面积是 $\\triangle PFO$ 的面积的 3 倍，求 $l$ 的方程；(ii) 求 $\\tan\\angle PQR$ 的最小值.",
+   "subject": "数学",
+   "tags": [
+    "圆锥曲线",
+    "椭圆",
+    "离心率",
+    "圆锥曲线离心率",
+    "焦点",
+    "直线与圆锥曲线",
+    "直线与椭圆",
+    "韦达定理",
+    "范围与最值",
+    "三角形面积"
+   ],
+   "type": "解答",
+   "year": 2026,
+   "checkpointTags": [
+    "圆锥曲线的统一性质与对照表",
+    "椭圆的定义与标准方程",
+    "离心率的求值与范围问题",
+    "圆锥曲线中的焦点、准线问题",
+    "直线与圆锥曲线联立与韦达定理",
+    "直线与椭圆的位置关系初步",
+    "一元二次方程根与系数的关系（韦达定理）",
+    "范围与最值问题",
+    "三角形面积公式体系"
+   ]
+  },
+  {
+   "analysis": "（1）$f(-1)=\\dfrac{1}{2}$；令 $t=-1+d$，$t<0$ 时 $2^t>\\dfrac{1}{2}$ 得 $-1<t<0$；$t\\ge0$ 时 $1-t>\\dfrac{1}{2}$ 得 $0\\le t<\\dfrac{1}{2}$；故 $0<d<\\dfrac{3}{2}$，$D(-1)=\\left(0,\\dfrac{3}{2}\\right)$。（2）奇函数得 $x>0$ 时 $f(x)=-2^{-x}$，$f(0)=0$；分 $x_1,x_2$ 同号、异号四种情形比较 $D(x)=(0,-x)$（$x<0$）与 $D(x)=(-\\infty,-x]\\cup(0,+\\infty)$（$x>0$）的包含关系即得。（3）(i) 反证：若 $f(0)<1$，分 $f(0)\\le0$ 与 $0<f(0)<1$ 两种情形取点导出矛盾。(ii) 先证 $x>0$ 时 $f(x)\\le0$，再取 $0<x<y$，由 $f(x)<f[-(y-x)-1]$ 及条件①得 $y-x\\in D(x)$，即 $f(y)>f(x)$。",
+   "answer": "（1）$D(-1)=(0,\\dfrac{3}{2})$；（2）证明见解析；（3）(i)(ii) 证明见解析",
+   "id": "2026-I-MATH-19",
+   "no": 19,
+   "options": null,
+   "paperId": "2026-newgaokao1-math",
+   "province": "新高考I卷",
+   "score": 17,
+   "source": "2026年新高考I卷数学 第19题",
+   "stem": "已知函数 $f(x)$ 的定义域为 $\\mathbf{R}$，且当 $x<0$ 时，$f(x)=2^x$。对任意 $x_0\\in\\mathbf{R}$，定义集合 $D(x_0)=\\{d\\in\\mathbf{R}\\mid f(x_0+d)>f(x_0)\\}$。（1）若当 $x\\ge0$ 时，$f(x)=1-x$，求 $D(-1)$；（2）若 $f(x)$ 是奇函数，$f(x_1)\\le f(x_2)$，且 $x_1x_2\\ne0$，证明：$D(x_2)\\subseteq D(x_1)$；（3）设 $f(x)$ 满足：①若 $f(x_1)\\le f(x_2)$，则 $D(x_2)\\subseteq D(x_1)$；②当 $0<x<1$ 时，$f(x)<f(0)$。(i) 证明：$f(0)\\ge1$；(ii) 证明：$f(x)$ 在区间 $(0,+\\infty)$ 单调递增.",
+   "subject": "数学",
+   "tags": [
+    "集合",
+    "并集",
+    "子集",
+    "集合运算",
+    "不等式证明",
+    "函数定义域",
+    "函数奇偶性",
+    "函数单调性",
+    "新定义"
+   ],
+   "type": "解答",
+   "year": 2026,
+   "checkpointTags": [
+    "并集与交集",
+    "子集与真子集的概念",
+    "子集个数与真子集个数公式",
+    "用数轴求交、并、补",
+    "基本不等式求最值的综合应用",
+    "函数的定义域（具体型）",
+    "奇偶性的概念与图像特征",
+    "奇偶性的判断与证明",
+    "单调性与单调区间的概念",
+    "利用单调性比较大小与解不等式",
+    "集合的新定义问题"
+   ]
+  }
+ ]
 }

@@ -1,236 +1,239 @@
 {
-  "paper": {
-    "id": "mock-2022-space-vector-chapter-math",
-    "province": "全国",
-    "subject": "数学",
-    "year": 2022,
-    "duration": 120,
-    "totalScore": 150
+ "paper": {
+  "id": "mock-2022-space-vector-chapter-math",
+  "province": "全国",
+  "subject": "数学",
+  "year": 2022,
+  "duration": 120,
+  "totalScore": 150
+ },
+ "questions": [
+  {
+   "id": "MOCK-2022-SPACE-VECTOR-CHAPTER-MATH-01",
+   "no": 1,
+   "paperId": "mock-2022-space-vector-chapter-math",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2022,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2022·广西桂林高三模拟）已知正方体 ABCD－A₁B₁C₁D₁ 的中心为 O，则下列结论中：①OA＋OD 与 OA₁＋OD₁ 是一对相反向量；②OB－OC₁ 与 OC－OB₁ 是一对相反向量；③OA₁＋OB₁＋OC₁＋OD₁ 与 OD＋OC＋OB＋OA 是一对相反向量；④OC－OA 与 OC₁－OA₁ 是一对相反向量．正确结论的个数为（　）",
+   "options": [
+    "A. 1",
+    "B. 2",
+    "C. 3",
+    "D. 4"
+   ],
+   "answer": "A",
+   "analysis": "①OA＋OD＝2OE（E为AD中点），OA₁＋OD₁＝2OF（F为A₁D₁中点），方向相同，不是相反向量；②OB－OC₁＝C₁B，OC－OB₁＝B₁C，不是相反向量；③由中心对称，OA₁＝－OC，OB₁＝－OD，OC₁＝－OA，OD₁＝－OB，两式互为相反向量，正确；④OC－OA＝AC，OC₁－OA₁＝A₁C₁，两者相等，不是相反向量。故正确个数为1。选A。",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "空间向量线性运算",
+    "相反向量",
+    "正方体"
+   ],
+   "checkpointTags": [
+    "空间向量的概念与线性运算"
+   ],
+   "source": "空间向量与立体几何章末检测（原卷网book118公开试下载，含参考答案）第1题"
   },
-  "questions": [
-    {
-      "id": "MOCK-2022-SPACE-VECTOR-CHAPTER-MATH-01",
-      "no": 1,
-      "paperId": "mock-2022-space-vector-chapter-math",
-      "province": "全国",
-      "subject": "数学",
-      "year": 2022,
-      "type": "单选",
-      "score": 5,
-      "stem": "（2022·广西桂林高三模拟）已知正方体 ABCD－A₁B₁C₁D₁ 的中心为 O，则下列结论中：①OA＋OD 与 OA₁＋OD₁ 是一对相反向量；②OB－OC₁ 与 OC－OB₁ 是一对相反向量；③OA₁＋OB₁＋OC₁＋OD₁ 与 OD＋OC＋OB＋OA 是一对相反向量；④OC－OA 与 OC₁－OA₁ 是一对相反向量．正确结论的个数为（　）",
-      "options": [
-        "A. 1",
-        "B. 2",
-        "C. 3",
-        "D. 4"
-      ],
-      "answer": "A",
-      "analysis": "①OA＋OD＝2OE（E为AD中点），OA₁＋OD₁＝2OF（F为A₁D₁中点），方向相同，不是相反向量；②OB－OC₁＝C₁B，OC－OB₁＝B₁C，不是相反向量；③由中心对称，OA₁＝－OC，OB₁＝－OD，OC₁＝－OA，OD₁＝－OB，两式互为相反向量，正确；④OC－OA＝AC，OC₁－OA₁＝A₁C₁，两者相等，不是相反向量。故正确个数为1。选A。",
-      "tags": [
-        "选择性必修第一册·第一章 空间向量与立体几何",
-        "空间向量线性运算",
-        "相反向量",
-        "正方体"
-      ],
-      "checkpointTags": [
-        "空间向量的概念与线性运算"
-      ],
-      "source": "空间向量与立体几何章末检测（原卷网book118公开试下载，含参考答案）第1题"
-    },
-    {
-      "id": "MOCK-2022-SPACE-VECTOR-CHAPTER-MATH-03",
-      "no": 3,
-      "paperId": "mock-2022-space-vector-chapter-math",
-      "province": "全国",
-      "subject": "数学",
-      "year": 2022,
-      "type": "单选",
-      "score": 5,
-      "stem": "（2022·重庆南开中学高二期末）在斜三棱柱 ABC－A₁B₁C₁ 中，M 为 BC 的中点，N 为 A₁C₁ 靠近 A₁ 的三等分点，设 AB＝a，AC＝b，AA₁＝c，则用 a，b，c 表示 NM 为（　）",
-      "options": [
-        "A. (1/2)a＋(1/6)b－c",
-        "B. －(1/2)a＋(1/6)b－c",
-        "C. (1/2)a－(1/6)b－c",
-        "D. (1/2)a＋(1/6)b＋c"
-      ],
-      "answer": "A",
-      "analysis": "以A为原点，M＝(a＋b)/2，N＝c＋b/3（因 A₁N＝(1/3)A₁C₁＝b/3），故 NM＝M－N＝(1/2)a＋(1/6)b－c。选A。",
-      "tags": [
-        "选择性必修第一册·第一章 空间向量与立体几何",
-        "基底表示向量",
-        "斜三棱柱",
-        "中点与三等分点"
-      ],
-      "checkpointTags": [
-        "空间向量基本定理与基底",
-        "空间向量的概念与线性运算"
-      ],
-      "source": "空间向量与立体几何章末检测（原卷网book118公开试下载，含参考答案）第3题"
-    },
-    {
-      "id": "MOCK-2022-SPACE-VECTOR-CHAPTER-MATH-04",
-      "no": 4,
-      "paperId": "mock-2022-space-vector-chapter-math",
-      "province": "全国",
-      "subject": "数学",
-      "year": 2022,
-      "type": "单选",
-      "score": 5,
-      "stem": "（2022·河南新蔡县第一高级中学高二期末）四面体 ABCD 中，AB＝AC＝AD＝2，∠BAD＝90°，AB·CD＝－2，则 ∠BAC＝（　）",
-      "options": [
-        "A. 30°",
-        "B. 45°",
-        "C. 60°",
-        "D. 90°"
-      ],
-      "answer": "C",
-      "analysis": "CD＝AD－AC，AB·CD＝AB·AD－AB·AC＝0－AB·AC＝－2，得 AB·AC＝2。cos∠BAC＝(AB·AC)/(|AB||AC|)＝2/4＝1/2，∠BAC∈(0，π)，故 ∠BAC＝60°。选C。",
-      "tags": [
-        "选择性必修第一册·第一章 空间向量与立体几何",
-        "空间向量数量积",
-        "向量夹角",
-        "四面体"
-      ],
-      "checkpointTags": [
-        "空间向量的数量积",
-        "数量积求夹角与模"
-      ],
-      "source": "空间向量与立体几何章末检测（原卷网book118公开试下载，含参考答案）第4题"
-    },
-    {
-      "id": "MOCK-2022-SPACE-VECTOR-CHAPTER-MATH-07",
-      "no": 7,
-      "paperId": "mock-2022-space-vector-chapter-math",
-      "province": "全国",
-      "subject": "数学",
-      "year": 2022,
-      "type": "单选",
-      "score": 5,
-      "stem": "已知正方体 ABCD－A₁B₁C₁D₁ 的棱长为1，则线段 AD₁ 上的动点 P 到直线 A₁C₁ 的距离的最小值为（　）",
-      "options": [
-        "A. 1",
-        "B. √2/2",
-        "C. √6/4",
-        "D. √3/3"
-      ],
-      "answer": "D",
-      "analysis": "建系：A(0，0，0)，D(0，1，0)，A₁(0，0，1)，C₁(1，1，1)，D₁(0，1，1)。设 P(0，t，t)（0≤t≤1，在 AD₁ 上），A₁P＝(0，t，t－1)，A₁C₁＝(1，1，0)。用投影法：d²＝|A₁P|²－(A₁P·A₁C₁)²/|A₁C₁|²＝[t²＋(t－1)²]－t²/2＝(3/2)t²－2t＋1＝(3/2)(t－2/3)²＋1/3，故 t＝2/3 时 d 最小，最小值为 √3/3。选D。",
-      "tags": [
-        "选择性必修第一册·第一章 空间向量与立体几何",
-        "点到直线距离",
-        "投影法",
-        "动点最值"
-      ],
-      "checkpointTags": [
-        "空间距离的综合计算",
-        "数量积的坐标表示与夹角、距离"
-      ],
-      "source": "空间向量与立体几何章末检测（原卷网book118公开试下载，含参考答案）第7题"
-    },
-    {
-      "id": "MOCK-2022-SPACE-VECTOR-CHAPTER-MATH-14",
-      "no": 14,
-      "paperId": "mock-2022-space-vector-chapter-math",
-      "province": "全国",
-      "subject": "数学",
-      "year": 2022,
-      "type": "填空",
-      "score": 5,
-      "stem": "在四棱锥 P－ABCD 中，AB＝(4，2，3)，AD＝(4，1，0)，AP＝(6，2，8)，则这个四棱锥的高等于________．",
-      "answer": "2",
-      "analysis": "设平面 ABD 的法向量 n＝(x，y，z)，由 n·AB＝0，n·AD＝0 得 4x＋2y＋3z＝0，4x＋y＝0，取 n＝(3，－12，4)，|n|＝13。高为 AP 在 n 方向上投影的绝对值：|AP·n|/|n|＝|18－24＋32|/13＝26/13＝2。（官方解析在试下载截断部分，答案为自制参考答案并已复算）",
-      "tags": [
-        "选择性必修第一册·第一章 空间向量与立体几何",
-        "法向量",
-        "点到平面距离",
-        "投影法",
-        "四棱锥的高"
-      ],
-      "checkpointTags": [
-        "法向量的求法",
-        "点到平面的距离",
-        "方向向量与法向量"
-      ],
-      "source": "空间向量与立体几何章末检测（原卷网book118公开试下载，含参考答案）第14题"
-    },
-    {
-      "id": "MOCK-2022-SPACE-VECTOR-CHAPTER-MATH-16",
-      "no": 16,
-      "paperId": "mock-2022-space-vector-chapter-math",
-      "province": "全国",
-      "subject": "数学",
-      "year": 2022,
-      "type": "填空",
-      "score": 5,
-      "stem": "（2022·内蒙古赤峰二中高二期末）已知几何体 EFG－ABCD 如图所示，其中四边形 ABCD，CDGF，ADGE 均为正方形，且边长为1，点 M 在 DG 上，若直线 MB 与平面 BEF 所成的角为45°，则 DM＝________．",
-      "answer": "3√2－4",
-      "analysis": "建系：A(0，0，0)，B(1，0，0)，C(1，1，0)，D(0，1，0)，E(0，0，1)，F(1，1，1)，G(0，1，1)。设 M(0，1，t)，DM＝t。平面 BEF 的法向量 n＝(x，y，z) 由 n·BE＝0，n·BF＝0（BE＝(－1，0，1)，BF＝(0，1，1)）得 －x＋z＝0，y＋z＝0，取 n＝(1，－1，1)。MB＝(1，－1，－t)，sin45°＝|MB·n|/(|MB||n|)＝(2－t)/(√(2＋t²)·√3)＝√2/2，平方整理得 t²＋8t－2＝0，t∈[0，1]，解得 t＝3√2－4，即 DM＝3√2－4。（官方解析在试下载截断部分，答案为自制参考答案并已复算）",
-      "tags": [
-        "选择性必修第一册·第一章 空间向量与立体几何",
-        "直线与平面所成的角",
-        "法向量",
-        "含参动点",
-        "建系法"
-      ],
-      "checkpointTags": [
-        "直线与平面所成的角",
-        "法向量的求法",
-        "角度问题的含参与动态情形"
-      ],
-      "source": "空间向量与立体几何章末检测（原卷网book118公开试下载，含参考答案）第16题"
-    },
-    {
-      "id": "MOCK-2022-SPACE-VECTOR-CHAPTER-MATH-18",
-      "no": 18,
-      "paperId": "mock-2022-space-vector-chapter-math",
-      "province": "全国",
-      "subject": "数学",
-      "year": 2022,
-      "type": "解答",
-      "score": 12,
-      "stem": "如图，在直三棱柱 ABC－A₁B₁C₁ 中，AB⊥AC，AB＝AC＝AA₁，D 为 BC 的中点．(1)证明：A₁B₁∥平面 ADC；(2)证明：平面 ADC⊥平面 BB₁C₁C．",
-      "answer": "见解析",
-      "analysis": "设 AB＝AC＝AA₁＝1，建系：A(0，0，0)，B(1，0，0)，C(0，1，0)，A₁(0，0，1)，B₁(1，0，1)，C₁(0，1，1)，D(1/2，1/2，0)。平面 ADC 的法向量 n＝(x，y，z) 由 n·AD＝0，n·AC＝0 得 (x＋y)/2＝0，y＝0，取 n＝(0，0，1)。(1)A₁B₁＝(1，0，0)，A₁B₁·n＝0，且 A₁B₁ 不在平面 ADC 内，故 A₁B₁∥平面 ADC。(2)平面 BB₁C₁C 的法向量 m 由 m·BB₁＝0，m·BC＝0（BB₁＝(0，0，1)，BC＝(－1，1，0)）取 m＝(1，1，0)。n·m＝0，故平面 ADC⊥平面 BB₁C₁C。（官方解析在试下载截断部分，答案为自制参考答案并已复算）",
-      "tags": [
-        "选择性必修第一册·第一章 空间向量与立体几何",
-        "直三棱柱",
-        "线面平行",
-        "面面垂直",
-        "法向量"
-      ],
-      "checkpointTags": [
-        "用向量证明线线、线面、面面平行",
-        "用向量证明线线、线面、面面垂直",
-        "法向量的求法"
-      ],
-      "source": "空间向量与立体几何章末检测（原卷网book118公开试下载，含参考答案）第18题"
-    },
-    {
-      "id": "MOCK-2022-SPACE-VECTOR-CHAPTER-MATH-20",
-      "no": 20,
-      "paperId": "mock-2022-space-vector-chapter-math",
-      "province": "全国",
-      "subject": "数学",
-      "year": 2022,
-      "type": "解答",
-      "score": 12,
-      "stem": "如图，四棱锥 S－ABCD 中，ABCD 为矩形，SD⊥AD，SD⊥AB，AD＝1，AB＝2，SD＝√3，E 为 CD 上一点，且 CE＝3DE．(1)求证：AE⊥平面 SBD；(2)M、N 分别在线段 SB、CD 上，是否存在 M、N，使 MN⊥CD 且 MN⊥SB？若存在，确定 M、N 的位置；若不存在，说明理由．",
-      "answer": "(1)见解析；(2)存在，M 为 SB 上满足 SM∶MB＝3∶1 的点，N 为 CD 上满足 CN＝1/2（即 DN＝3/2）的点",
-      "analysis": "建系：D(0，0，0)，A(1，0，0)，B(1，2，0)，C(0，2，0)，S(0，0，√3)，由 CE＝3DE 得 E(0，1/2，0)。(1)AE＝(－1，1/2，0)，DB＝(1，2，0)，DS＝(0，0，√3)，AE·DB＝－1＋1＝0，AE·DS＝0，故 AE⊥DB 且 AE⊥DS，DB 与 DS 相交于 D，所以 AE⊥平面 SBD。(2)设 M(t，2t，√3(1－t)) 在 SB 上，N(0，s，0) 在 CD 上，MN＝(－t，s－2t，－√3(1－t))。MN⊥CD 得 s－2t＝0；MN⊥SB，SB＝(1，2，－√3)，MN·SB＝－t＋3(1－t)＝3－4t＝0，得 t＝3/4，s＝3/2。故存在，SM∶MB＝3∶1，N 满足 DN＝3/2，CN＝1/2。（官方解析在试下载截断部分，答案为自制参考答案并已复算；SD＝√3 按提取文本核定）",
-      "tags": [
-        "选择性必修第一册·第一章 空间向量与立体几何",
-        "四棱锥",
-        "线面垂直",
-        "探索性问题",
-        "公垂线"
-      ],
-      "checkpointTags": [
-        "用向量证明线线、线面、面面垂直",
-        "探索性问题（存在性、定值、定点）",
-        "空间向量运算的综合"
-      ],
-      "source": "空间向量与立体几何章末检测（原卷网book118公开试下载，含参考答案）第20题"
-    }
-  ],
-  "answerNote": "book118公开试下载（含参考答案，第1-8题解析可读，其后截断）；逐题独立复算与官方答案对照一致后入库8题（第1、3、4、7题官方答案对照，第14、16、18、20题官方解析截断、答案自制复算明示）；跳过明示：第2题复算结果与官方答案不一致疑系数符号提取有误、第5题点坐标与解析不一致、第6题图依赖选项、第8题条件提取歧义、第9-13题官方答案截断且题面提取乱序、第15题图依赖、第17/19/21/22题题面提取乱序条件不全，均无法核实不编造；时长120分钟、总分150、解答题分值12为推定明示"
+  {
+   "id": "MOCK-2022-SPACE-VECTOR-CHAPTER-MATH-03",
+   "no": 3,
+   "paperId": "mock-2022-space-vector-chapter-math",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2022,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2022·重庆南开中学高二期末）在斜三棱柱 ABC－A₁B₁C₁ 中，M 为 BC 的中点，N 为 A₁C₁ 靠近 A₁ 的三等分点，设 AB＝a，AC＝b，AA₁＝c，则用 a，b，c 表示 NM 为（　）",
+   "options": [
+    "A. (1/2)a＋(1/6)b－c",
+    "B. －(1/2)a＋(1/6)b－c",
+    "C. (1/2)a－(1/6)b－c",
+    "D. (1/2)a＋(1/6)b＋c"
+   ],
+   "answer": "A",
+   "analysis": "以A为原点，M＝(a＋b)/2，N＝c＋b/3（因 A₁N＝(1/3)A₁C₁＝b/3），故 NM＝M－N＝(1/2)a＋(1/6)b－c。选A。",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "基底表示向量",
+    "斜三棱柱",
+    "中点与三等分点"
+   ],
+   "checkpointTags": [
+    "空间向量基本定理与基底",
+    "空间向量的概念与线性运算"
+   ],
+   "source": "空间向量与立体几何章末检测（原卷网book118公开试下载，含参考答案）第3题"
+  },
+  {
+   "id": "MOCK-2022-SPACE-VECTOR-CHAPTER-MATH-04",
+   "no": 4,
+   "paperId": "mock-2022-space-vector-chapter-math",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2022,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2022·河南新蔡县第一高级中学高二期末）四面体 ABCD 中，AB＝AC＝AD＝2，∠BAD＝90°，AB·CD＝－2，则 ∠BAC＝（　）",
+   "options": [
+    "A. 30°",
+    "B. 45°",
+    "C. 60°",
+    "D. 90°"
+   ],
+   "answer": "C",
+   "analysis": "CD＝AD－AC，AB·CD＝AB·AD－AB·AC＝0－AB·AC＝－2，得 AB·AC＝2。cos∠BAC＝(AB·AC)/(|AB||AC|)＝2/4＝1/2，∠BAC∈(0，π)，故 ∠BAC＝60°。选C。",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "空间向量数量积",
+    "向量夹角",
+    "四面体"
+   ],
+   "checkpointTags": [
+    "空间向量的数量积",
+    "数量积求夹角与模"
+   ],
+   "source": "空间向量与立体几何章末检测（原卷网book118公开试下载，含参考答案）第4题"
+  },
+  {
+   "id": "MOCK-2022-SPACE-VECTOR-CHAPTER-MATH-07",
+   "no": 7,
+   "paperId": "mock-2022-space-vector-chapter-math",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2022,
+   "type": "单选",
+   "score": 5,
+   "stem": "已知正方体 ABCD－A₁B₁C₁D₁ 的棱长为1，则线段 AD₁ 上的动点 P 到直线 A₁C₁ 的距离的最小值为（　）",
+   "options": [
+    "A. 1",
+    "B. √2/2",
+    "C. √6/4",
+    "D. √3/3"
+   ],
+   "answer": "D",
+   "analysis": "建系：A(0，0，0)，D(0，1，0)，A₁(0，0，1)，C₁(1，1，1)，D₁(0，1，1)。设 P(0，t，t)（0≤t≤1，在 AD₁ 上），A₁P＝(0，t，t－1)，A₁C₁＝(1，1，0)。用投影法：d²＝|A₁P|²－(A₁P·A₁C₁)²/|A₁C₁|²＝[t²＋(t－1)²]－t²/2＝(3/2)t²－2t＋1＝(3/2)(t－2/3)²＋1/3，故 t＝2/3 时 d 最小，最小值为 √3/3。选D。",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "点到直线距离",
+    "投影法",
+    "动点最值"
+   ],
+   "checkpointTags": [
+    "空间距离的综合计算",
+    "数量积的坐标表示与夹角、距离"
+   ],
+   "source": "空间向量与立体几何章末检测（原卷网book118公开试下载，含参考答案）第7题"
+  },
+  {
+   "id": "MOCK-2022-SPACE-VECTOR-CHAPTER-MATH-14",
+   "no": 14,
+   "paperId": "mock-2022-space-vector-chapter-math",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2022,
+   "type": "填空",
+   "score": 5,
+   "stem": "在四棱锥 P－ABCD 中，AB＝(4，2，3)，AD＝(4，1，0)，AP＝(6，2，8)，则这个四棱锥的高等于________．",
+   "answer": "2",
+   "analysis": "设平面 ABD 的法向量 n＝(x，y，z)，由 n·AB＝0，n·AD＝0 得 4x＋2y＋3z＝0，4x＋y＝0，取 n＝(3，－12，4)，|n|＝13。高为 AP 在 n 方向上投影的绝对值：|AP·n|/|n|＝|18－24＋32|/13＝26/13＝2。（官方解析在试下载截断部分，答案为自制参考答案并已复算）",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "法向量",
+    "点到平面距离",
+    "投影法",
+    "四棱锥的高"
+   ],
+   "checkpointTags": [
+    "法向量的求法",
+    "点到平面的距离",
+    "方向向量与法向量"
+   ],
+   "source": "空间向量与立体几何章末检测（原卷网book118公开试下载，含参考答案）第14题"
+  },
+  {
+   "id": "MOCK-2022-SPACE-VECTOR-CHAPTER-MATH-16",
+   "no": 16,
+   "paperId": "mock-2022-space-vector-chapter-math",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2022,
+   "type": "填空",
+   "score": 5,
+   "stem": "（2022·内蒙古赤峰二中高二期末）已知几何体 EFG－ABCD 如图所示，其中四边形 ABCD，CDGF，ADGE 均为正方形，且边长为1，点 M 在 DG 上，若直线 MB 与平面 BEF 所成的角为45°，则 DM＝________．",
+   "answer": "3√2－4",
+   "analysis": "建系：A(0，0，0)，B(1，0，0)，C(1，1，0)，D(0，1，0)，E(0，0，1)，F(1，1，1)，G(0，1，1)。设 M(0，1，t)，DM＝t。平面 BEF 的法向量 n＝(x，y，z) 由 n·BE＝0，n·BF＝0（BE＝(－1，0，1)，BF＝(0，1，1)）得 －x＋z＝0，y＋z＝0，取 n＝(1，－1，1)。MB＝(1，－1，－t)，sin45°＝|MB·n|/(|MB||n|)＝(2－t)/(√(2＋t²)·√3)＝√2/2，平方整理得 t²＋8t－2＝0，t∈[0，1]，解得 t＝3√2－4，即 DM＝3√2－4。（官方解析在试下载截断部分，答案为自制参考答案并已复算）",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "直线与平面所成的角",
+    "法向量",
+    "含参动点",
+    "建系法"
+   ],
+   "checkpointTags": [
+    "直线与平面所成的角",
+    "法向量的求法",
+    "角度问题的含参与动态情形"
+   ],
+   "source": "空间向量与立体几何章末检测（原卷网book118公开试下载，含参考答案）第16题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"293.8\" y1=\"187.9\" x2=\"137.9\" y2=\"187.9\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"137.9\" y1=\"187.9\" x2=\"66.2\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"137.9\" y1=\"187.9\" x2=\"137.9\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"66.2\" y1=\"230.0\" x2=\"222.1\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"222.1\" y1=\"230.0\" x2=\"293.8\" y2=\"187.9\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"66.2\" y1=\"230.0\" x2=\"66.2\" y2=\"74.1\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"66.2\" y1=\"74.1\" x2=\"293.8\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"293.8\" y1=\"32.0\" x2=\"137.9\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"137.9\" y1=\"32.0\" x2=\"66.2\" y2=\"74.1\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"293.8\" y1=\"187.9\" x2=\"293.8\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"222.1\" y1=\"230.0\" x2=\"66.2\" y2=\"74.1\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"222.1\" y1=\"230.0\" x2=\"293.8\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"137.9\" y1=\"150.1\" x2=\"222.1\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"56.4\" y=\"242.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">A</text><text x=\"228.7\" y=\"245.2\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">B</text><text x=\"306.0\" y=\"196.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">C</text><text x=\"130.7\" y=\"202.7\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">D</text><text x=\"55.3\" y=\"71.1\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">E</text><text x=\"303.6\" y=\"27.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">F</text><text x=\"134.3\" y=\"23.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">G</text><text x=\"125.5\" y=\"157.9\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">M</text></svg>"
+  },
+  {
+   "id": "MOCK-2022-SPACE-VECTOR-CHAPTER-MATH-18",
+   "no": 18,
+   "paperId": "mock-2022-space-vector-chapter-math",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2022,
+   "type": "解答",
+   "score": 12,
+   "stem": "如图，在直三棱柱 ABC－A₁B₁C₁ 中，AB⊥AC，AB＝AC＝AA₁，D 为 BC 的中点．(1)证明：A₁B₁∥平面 ADC；(2)证明：平面 ADC⊥平面 BB₁C₁C．",
+   "answer": "见解析",
+   "analysis": "设 AB＝AC＝AA₁＝1，建系：A(0，0，0)，B(1，0，0)，C(0，1，0)，A₁(0，0，1)，B₁(1，0，1)，C₁(0，1，1)，D(1/2，1/2，0)。平面 ADC 的法向量 n＝(x，y，z) 由 n·AD＝0，n·AC＝0 得 (x＋y)/2＝0，y＝0，取 n＝(0，0，1)。(1)A₁B₁＝(1，0，0)，A₁B₁·n＝0，且 A₁B₁ 不在平面 ADC 内，故 A₁B₁∥平面 ADC。(2)平面 BB₁C₁C 的法向量 m 由 m·BB₁＝0，m·BC＝0（BB₁＝(0，0，1)，BC＝(－1，1，0)）取 m＝(1，1，0)。n·m＝0，故平面 ADC⊥平面 BB₁C₁C。（官方解析在试下载截断部分，答案为自制参考答案并已复算）",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "直三棱柱",
+    "线面平行",
+    "面面垂直",
+    "法向量"
+   ],
+   "checkpointTags": [
+    "用向量证明线线、线面、面面平行",
+    "用向量证明线线、线面、面面垂直",
+    "法向量的求法"
+   ],
+   "source": "空间向量与立体几何章末检测（原卷网book118公开试下载，含参考答案）第18题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"102.0\" y1=\"230.0\" x2=\"215.9\" y2=\"209.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"102.0\" y1=\"74.1\" x2=\"215.9\" y2=\"209.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"102.0\" y1=\"230.0\" x2=\"258.0\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"258.0\" y1=\"230.0\" x2=\"173.8\" y2=\"187.9\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"173.8\" y1=\"187.9\" x2=\"102.0\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"102.0\" y1=\"74.1\" x2=\"258.0\" y2=\"74.1\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"258.0\" y1=\"74.1\" x2=\"173.8\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"173.8\" y1=\"32.0\" x2=\"102.0\" y2=\"74.1\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"102.0\" y1=\"230.0\" x2=\"102.0\" y2=\"74.1\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"258.0\" y1=\"230.0\" x2=\"258.0\" y2=\"74.1\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"173.8\" y1=\"187.9\" x2=\"173.8\" y2=\"32.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"173.8\" y1=\"187.9\" x2=\"215.9\" y2=\"209.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"92.9\" y=\"243.2\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">A</text><text x=\"266.7\" y=\"243.6\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">B</text><text x=\"170.7\" y=\"204.5\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">C</text><text x=\"92.4\" y=\"69.3\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">A₁</text><text x=\"267.2\" y=\"68.9\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">B₁</text><text x=\"172.7\" y=\"23.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">C₁</text><text x=\"222.0\" y=\"224.4\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">D</text></svg>"
+  },
+  {
+   "id": "MOCK-2022-SPACE-VECTOR-CHAPTER-MATH-20",
+   "no": 20,
+   "paperId": "mock-2022-space-vector-chapter-math",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2022,
+   "type": "解答",
+   "score": 12,
+   "stem": "如图，四棱锥 S－ABCD 中，ABCD 为矩形，SD⊥AD，SD⊥AB，AD＝1，AB＝2，SD＝√3，E 为 CD 上一点，且 CE＝3DE．(1)求证：AE⊥平面 SBD；(2)M、N 分别在线段 SB、CD 上，是否存在 M、N，使 MN⊥CD 且 MN⊥SB？若存在，确定 M、N 的位置；若不存在，说明理由．",
+   "answer": "(1)见解析；(2)存在，M 为 SB 上满足 SM∶MB＝3∶1 的点，N 为 CD 上满足 CN＝1/2（即 DN＝3/2）的点",
+   "analysis": "建系：D(0，0，0)，A(1，0，0)，B(1，2，0)，C(0，2，0)，S(0，0，√3)，由 CE＝3DE 得 E(0，1/2，0)。(1)AE＝(－1，1/2，0)，DB＝(1，2，0)，DS＝(0，0，√3)，AE·DB＝－1＋1＝0，AE·DS＝0，故 AE⊥DB 且 AE⊥DS，DB 与 DS 相交于 D，所以 AE⊥平面 SBD。(2)设 M(t，2t，√3(1－t)) 在 SB 上，N(0，s，0) 在 CD 上，MN＝(－t，s－2t，－√3(1－t))。MN⊥CD 得 s－2t＝0；MN⊥SB，SB＝(1，2，－√3)，MN·SB＝－t＋3(1－t)＝3－4t＝0，得 t＝3/4，s＝3/2。故存在，SM∶MB＝3∶1，N 满足 DN＝3/2，CN＝1/2。（官方解析在试下载截断部分，答案为自制参考答案并已复算；SD＝√3 按提取文本核定）",
+   "tags": [
+    "选择性必修第一册·第一章 空间向量与立体几何",
+    "四棱锥",
+    "线面垂直",
+    "探索性问题",
+    "公垂线"
+   ],
+   "checkpointTags": [
+    "用向量证明线线、线面、面面垂直",
+    "探索性问题（存在性、定值、定点）",
+    "空间向量运算的综合"
+   ],
+   "source": "空间向量与立体几何章末检测（原卷网book118公开试下载，含参考答案）第20题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"175.4\" y1=\"168.3\" x2=\"70.3\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"70.3\" y1=\"230.0\" x2=\"184.6\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"70.3\" y1=\"32.0\" x2=\"184.6\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"184.6\" y1=\"230.0\" x2=\"96.5\" y2=\"214.6\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"289.7\" y1=\"168.3\" x2=\"70.3\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"184.6\" y1=\"230.0\" x2=\"289.7\" y2=\"168.3\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"289.7\" y1=\"168.3\" x2=\"175.4\" y2=\"168.3\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"70.3\" y1=\"32.0\" x2=\"289.7\" y2=\"168.3\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"70.3\" y1=\"32.0\" x2=\"175.4\" y2=\"168.3\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><line x1=\"70.3\" y1=\"32.0\" x2=\"70.3\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><text x=\"191.7\" y=\"244.9\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">A</text><text x=\"302.7\" y=\"171.8\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">B</text><text x=\"188.2\" y=\"169.7\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">C</text><text x=\"59.7\" y=\"241.6\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">D</text><text x=\"64.0\" y=\"24.6\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">S</text><text x=\"86.4\" y=\"226.7\" font-size=\"13\" text-anchor=\"middle\" font-family=\"Times New Roman, SimSun, serif\" font-style=\"italic\" font-weight=\"normal\" fill=\"#000\">E</text></svg>"
+  }
+ ],
+ "answerNote": "book118公开试下载（含参考答案，第1-8题解析可读，其后截断）；逐题独立复算与官方答案对照一致后入库8题（第1、3、4、7题官方答案对照，第14、16、18、20题官方解析截断、答案自制复算明示）；跳过明示：第2题复算结果与官方答案不一致疑系数符号提取有误、第5题点坐标与解析不一致、第6题图依赖选项、第8题条件提取歧义、第9-13题官方答案截断且题面提取乱序、第15题图依赖、第17/19/21/22题题面提取乱序条件不全，均无法核实不编造；时长120分钟、总分150、解答题分值12为推定明示"
 }
