@@ -3594,9 +3594,63 @@
       "subjective": 8,
       "totalScore": 100,
       "year": 2020
+    },
+    {
+      "answerNote": "2025 上海物理（60 分钟，6 道情境综合大题，满分 100 分）。题干、选项、答案、解析与逐题分值据 titleROC 公开仓库 LaTeX 源码（LaTeX源码/2025/上海/上海.tex，github.com/titleROC/-）逐题转录，与本地 titleROC 教师版 PDF 公式、数值交叉核对一致（本地 PDF 中文缺字系字体未嵌入，源码中文完整）；分值 Q1 12、Q2 13、Q3 15、Q4 13、Q5 28、Q6 19，合计 100 分，为源码标注分值；小问在题干中按出现顺序编号，答案按原卷分组编号；图题与图示选项标注原卷图文件名（见原卷图 figs/…）；Q6(2) 制动力 5230 N 为按 sinθ≈0.082 近似复算值（精确三角函数约 5255 N），按教师版收录。",
+      "bundled": true,
+      "count": 6,
+      "duration": 60,
+      "file": "2025-shanghai-physics.json",
+      "id": "2025-shanghai-physics",
+      "objective": 0,
+      "paperIndexIds": [
+        "2025-SH-physics-paper",
+        "2025-SH-physics-answer"
+      ],
+      "province": "上海",
+      "subject": "物理",
+      "subjective": 6,
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerNote": "2020 山东物理（90 分钟，18 题，满分 100 分）。题干、选项、答案、解析与逐题分值据 titleROC 公开仓库 LaTeX 源码（LaTeX源码/2020/山东/山东.tex，github.com/titleROC/-）逐题转录，与本地 titleROC 教师版 PDF 公式、数值及选择题答案交叉核对一致（本地 PDF 中文缺字系字体未嵌入，源码中文完整）；选择题答案 1.D 2.B 3.A 4.D 5.A 6.C 7.B 8.C 9.AC 10.BD 11.ACD 12.BC；分值单选 8×3、多选 4×4、Q13 实验 6、Q14 实验 8、Q15 7、Q16 9、Q17 14、Q18 16，合计 100 分，为源码标注分值；图题与图示选项标注原卷图文件名（见原卷图 figs/…）；Q2、Q5、Q13、Q15、Q16 答案经独立复算一致。",
+      "bundled": true,
+      "count": 18,
+      "duration": 90,
+      "file": "2020-shandong-physics.json",
+      "id": "2020-shandong-physics",
+      "objective": 12,
+      "paperIndexIds": [
+        "2020-SD-physics-paper",
+        "2020-SD-physics-answer"
+      ],
+      "province": "山东",
+      "subject": "物理",
+      "subjective": 6,
+      "totalScore": 100,
+      "year": 2020
+    },
+    {
+      "answerNote": "2020 海南物理（90 分钟，18 题，满分 100 分）。题干、选项、答案、解析与逐题分值据 titleROC 公开仓库 LaTeX 源码（LaTeX源码/2020/海南/海南.tex，github.com/titleROC/-）逐题转录，与本地 titleROC 教师版 PDF 公式、数值及选择题答案交叉核对一致（本地 PDF 中文缺字系字体未嵌入，源码中文完整）；选择题答案 1.A 2.B 3.D 4.D 5.A 6.B 7.B 8.C 9.AC 10.AD 11.BD 12.BC 13.BD；分值单选 8×3、多选 5×4、Q14 实验 10、Q15 实验 10、Q16 8、Q17 12、Q18 16，合计 100 分，为源码标注分值（与海南官方卷头单选 3 分、多选 4 分口径一致）；图题标注原卷图文件名（见原卷图 figs/…）；Q16、Q17 答案经独立复算一致。",
+      "bundled": true,
+      "count": 18,
+      "duration": 90,
+      "file": "2020-hainan-physics.json",
+      "id": "2020-hainan-physics",
+      "objective": 13,
+      "paperIndexIds": [
+        "2020-HAIN-physics-paper",
+        "2020-HAIN-physics-answer"
+      ],
+      "province": "海南",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2020
     }
   ],
-  "totalQuestions": 4192,
+  "totalQuestions": 4234,
   "updatedAt": "2026-12-12",
   "version": 4
 }
