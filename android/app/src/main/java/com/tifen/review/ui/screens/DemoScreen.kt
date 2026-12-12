@@ -53,6 +53,7 @@ import com.tifen.review.data.Repo
 import com.tifen.review.ui.EmptyHint
 import com.tifen.review.ui.Latex
 import com.tifen.review.ui.LatexText
+import com.tifen.review.ui.ScreenTitle
 import com.tifen.review.ui.SectionTitle
 import com.tifen.review.ui.glassCardBorder
 import com.tifen.review.ui.glassCardColors
@@ -226,7 +227,7 @@ fun DemoScreen() {
         }
     }
     Column(Modifier.fillMaxSize()) {
-        Text("图形演示", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(16.dp, 12.dp, 16.dp, 4.dp))
+        ScreenTitle("图形演示")
         Text(
             "数据包模型 ${Repo.demos.size} 个 + 内置仿真 3 个（平抛 / 弹性碰撞 / 原电池，数据包无此三项故代码内建）。点一行，在该行下方展开。",
             style = MaterialTheme.typography.bodySmall,
@@ -239,7 +240,7 @@ fun DemoScreen() {
             singleLine = true,
             modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp)
         )
-        Row(Modifier.padding(horizontal = 12.dp)) {
+        Row(Modifier.padding(horizontal = 20.dp)) {
             listOf("全部" to "全部", "physics" to "物理", "math" to "数学", "chem" to "化学", "bio" to "生物", "geo" to "地理").forEach { (code, label) ->
                 Button(
                     onClick = { subjectFilter = code },
@@ -252,7 +253,7 @@ fun DemoScreen() {
             if (filtered.isEmpty()) item { EmptyHint("没有匹配的模型，换个关键词试试。") }
             items(filtered, key = { it.id }) { model ->
                 Card(
-                    Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 5.dp)
+                    Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 6.dp)
                         .clickable { expandedId = if (expandedId == model.id) null else model.id },
                     colors = glassCardColors(),
                     border = glassCardBorder()

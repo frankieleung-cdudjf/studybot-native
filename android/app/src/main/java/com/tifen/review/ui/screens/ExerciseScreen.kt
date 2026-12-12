@@ -31,6 +31,7 @@ import com.tifen.review.data.Store
 import com.tifen.review.data.toDoable
 import com.tifen.review.ui.EmptyHint
 import com.tifen.review.ui.QuestionCard
+import com.tifen.review.ui.ScreenTitle
 import com.tifen.review.ui.SectionTitle
 import java.io.File
 import kotlinx.coroutines.Dispatchers
@@ -78,7 +79,7 @@ fun ExerciseScreen() {
     }
 
     Column(Modifier.fillMaxSize()) {
-        Text("习题 · 向量题库", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(16.dp, 12.dp, 16.dp, 4.dp))
+        ScreenTitle("习题 · 向量题库")
         Text(
             "内置 ${Repo.vectorBank.size} 道（物理·电流与恒定电流 / 电阻）。其余 ${manifest.downloadable.sumOf { it.count }} 道走 GitHub raw 按需下载，见下方下载区。",
             style = MaterialTheme.typography.bodySmall,

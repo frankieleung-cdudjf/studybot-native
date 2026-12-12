@@ -1,5 +1,8 @@
-// StudyBot v9 — 首页：五科卡片 → 册 → 章节 → 模块 → 考点五段式详情，
-// 以及公式搜索、图形演示、浏览器入口、+ 菜单（拍照 / 相册）。
+// StudyBot — 首页（苹果风 UI 线 A 重构）：
+// 顶栏玻璃圆钮 + 渐变头像（无传统导航栏）→ 问候大字 + 统计胶囊 → 玻璃搜索栏
+// → 双大数字 → 堆叠卡轮播（今日任务 / 推荐考点 / 试卷入口）→ 学科分组列表
+// → 工具分组列表 + 拍照主按钮。数据全部走既有 DataStore / FavoritesStore，
+// 导航入口与旧版一一对应；册 → 章节 → 五段式 / 公式 / 拍照逻辑在文件尾部不变。
 
 import SwiftUI
 import UIKit
@@ -13,6 +16,42 @@ struct HomeView: View {
     @State private var query = ""
     @State private var showPhotoSolve = false
     @State private var photoSource: PhotoSource = .library
+    @State private var showExamList = false
+    @State private var showStats = false
+    @FocusState private var searchFocused: Bool
+
+    // MARK: 派生数据（既有 store，不新增数据源）
+
+    private var allModules: [ReviewModule] { store.catalog?.modules ?? [] }
+    private var totalPoints: Int { allModules.reduce(0) { $0 + $1.points.count } }
+    private var studiedCount: Int {
+        allModules.filter { favorites.studiedModuleIds.contains($0.id) }.count
+    }
+
+    /// 今日任务：按学科顺序的第一个未学模块；全部学完则回退到第一个模块复习
+    private var todayModule: ReviewModule? {
+        for key in store.subjectOrder {
+            if let m = store.modules(for: key)
+                .first(where: { !favorites.studiedModuleIds.contains($0.id) }) {
+                return m
+            }
+        }
+        return allModules.first
+    }
+
+    /// 推荐考点：按一年中的天数轮换一个未学模块（无未学则全库轮换），取其首个考点
+    private var recommendedModule: ReviewModule? {
+        let pool = allModules.filter { !favorites.studiedModuleIds.contains($0.id) }
+        let source = pool.isEmpty ? allModules : pool
+        guard !source.isEmpty else { return nil }
+        let day = Calendar.current.ordinality(of: .day, in: .year, for: Date()) ?? 1
+        // 与今日任务错开，避免两张卡推同一模块
+        var index = day % source.count
+        if source.count > 1, source[index].id == todayModule?.id {
+            index = (index + 1) % source.count
+        }
+        return source[index]
+    }
 
     var filteredModules: [ReviewModule] {
         let q = query.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -22,96 +61,584 @@ struct HomeView: View {
         }
     }
 
+    private var isSearching: Bool {
+        !query.trimmingCharacters(in: .whitespaces).isEmpty
+    }
+
+    private var greeting: String {
+        switch Calendar.current.component(.hour, from: Date()) {
+        case 5..<9: return "早上好"
+        case 9..<12: return "上午好"
+        case 12..<14: return "中午好"
+        case 14..<18: return "下午好"
+        case 18..<23: return "晚上好"
+        default: return "夜深了"
+        }
+    }
+
+    private var dateText: String {
+        let formatter = DateFormatter()
+        formatter.locale = Locale(identifier: "zh_CN")
+        formatter.dateFormat = "M月d日 EEEE"
+        return formatter.string(from: Date())
+    }
+
+    // MARK: 页面
+
     var body: some View {
         NavigationStack {
             ScrollView {
-                VStack(alignment: .leading, spacing: 20) {
-                    // 搜索栏：关键词即时筛选模块（液态玻璃输入框）
-                    TextField("搜索考点 / 模块，例如：电场、椭圆", text: $query)
-                        .glassField()
-                        .padding(.horizontal)
+                VStack(alignment: .leading, spacing: SBLayout.sectionSpacing) {
+                    topBar
+                        .fadeUp(delay: 0)
+                    greetingRow
+                        .fadeUp(delay: 0.05)
+                    searchBar
+                        .fadeUp(delay: 0.10)
 
-                    if !query.trimmingCharacters(in: .whitespaces).isEmpty {
-                        if filteredModules.isEmpty {
-                            EmptyStateView(text: "没有找到与“\(query)”相关的模块", systemImage: "magnifyingglass")
-                        } else {
-                            VStack(alignment: .leading, spacing: 8) {
-                                SectionHeader(title: "搜索结果（\(filteredModules.count) 个模块）")
-                                ForEach(filteredModules) { m in
-                                    NavigationLink(destination: ModuleDetailView(module: m)) {
-                                        ModuleRowView(module: m)
-                                    }
-                                    .buttonStyle(.plain)
-                                }
-                            }
-                            .padding(.horizontal)
-                        }
+                    if isSearching {
+                        searchResults
                     } else {
-                        VStack(alignment: .leading, spacing: 12) {
-                            SectionHeader(title: "五科复习")
-                                .padding(.horizontal)
-                            LazyVGrid(columns: DeviceAdapt.columnsForCurrentWidth(), spacing: 12) {
-                                ForEach(store.subjectOrder, id: \.self) { key in
-                                    NavigationLink(destination: SubjectBooksView(subjectKey: key)) {
-                                        SubjectCardView(subjectKey: key)
-                                    }
-                                    .buttonStyle(.plain)
-                                }
-                            }
-                            .padding(.horizontal)
-                        }
-
-                        VStack(alignment: .leading, spacing: 12) {
-                            SectionHeader(title: "工具")
-                                .padding(.horizontal)
-                            VStack(spacing: 0) {
-                                NavigationLink(destination: FormulaSearchView()) {
-                                    ToolRowView(icon: "function", title: "公式搜索", subtitle: "\(store.formulas.count) 条基础公式，关键词速查")
-                                }
-                                Divider().padding(.leading, 52)
-                                NavigationLink(destination: DemosView().hideFloatingTabBarOnDetail()) {
-                                    ToolRowView(icon: "waveform.path.ecg", title: "图形演示", subtitle: "函数 / 物理 / 化学 / 生物 / 地理动态模型")
-                                }
-                                Divider().padding(.leading, 52)
-                                NavigationLink(destination: BrowserHomeView()) {
-                                    ToolRowView(icon: "globe", title: "内置浏览器", subtitle: "Bing / 百度可切换，App 内打开")
-                                }
-                            }
-                            .glassCard()
-                            .padding(.horizontal)
-
-                            Menu {
-                                Button { photoSource = .camera; showPhotoSolve = true } label: {
-                                    Label("拍照", systemImage: "camera.fill")
-                                }
-                                Button { photoSource = .library; showPhotoSolve = true } label: {
-                                    Label("相册", systemImage: "photo.fill")
-                                }
-                            } label: {
-                                Label("拍照解题", systemImage: "plus.circle.fill")
-                                    .font(.headline)
-                                    .frame(maxWidth: .infinity, minHeight: 44)
-                            }
-                            .buttonStyle(GlassProminentButtonStyle())
-                            .padding(.horizontal)
-                            Text("拍照解题需在“我的 → 设置”中填写 API Key（DeepSeek / 豆包），填好后点“开始解题”即可在线解出完整解析。")
-                                .font(.footnote)
-                                .foregroundStyle(.secondary)
-                                .padding(.horizontal)
-                        }
+                        bigNumbers
+                            .fadeUp(delay: 0.15)
+                        stackedCards
+                            .fadeUp(delay: 0.20)
+                        subjectSection
+                            .fadeUp(delay: 0.25)
+                        toolSection
+                            .fadeUp(delay: 0.30)
                     }
                 }
-                .padding(.vertical, 12)
+                .padding(.horizontal, SBLayout.pageMargin)
+                .padding(.top, 8)
+                .padding(.bottom, 24)
             }
+            .scrollDismissesKeyboard(.interactively)
             .tabBarAutoHide()
             .floatingTabClearance()
             .background(GlassBackground())
-            .navigationTitle("StudyBot")
-            .glassNavBar()
+            .toolbar(.hidden, for: .navigationBar)
             .sheet(isPresented: $showPhotoSolve) {
                 PhotoSolveView(source: photoSource)
             }
+            .sheet(isPresented: $showExamList) {
+                ExamListView()
+            }
+            .sheet(isPresented: $showStats) {
+                HomeStatsSheetView()
+                    .presentationDetents([.large])
+                    .presentationDragIndicator(.hidden)
+                    .presentationCornerRadius(28)
+            }
         }
+    }
+
+    // MARK: 顶栏：左搜索圆钮 + 中央渐变头像 + 右拍照/相册菜单
+
+    private var topBar: some View {
+        HStack {
+            GlassCircleButton(systemImage: "magnifyingglass", accessibilityLabel: "搜索考点") {
+                withAnimation(SBAnim.spring) { searchFocused = true }
+            }
+            Spacer()
+            ZStack {
+                Circle()
+                    .fill(SBColor.brandGradient)
+                    .frame(width: 54, height: 54)
+                Circle()
+                    .fill(LinearGradient(colors: [Color.white.opacity(0.35), Color.white.opacity(0)],
+                                         startPoint: .top, endPoint: .center))
+                    .frame(width: 54, height: 54)
+                Image(systemName: "graduationcap.fill")
+                    .font(.system(size: 24, weight: .semibold))
+                    .foregroundStyle(.white)
+            }
+            .overlay(Circle().strokeBorder(Color.white.opacity(0.7), lineWidth: 1.5))
+            .shadow(color: SBColor.brand.opacity(0.4), radius: 14, x: 0, y: 7)
+            .accessibilityLabel("StudyBot")
+            Spacer()
+            Menu {
+                Button { photoSource = .camera; showPhotoSolve = true } label: {
+                    Label("拍照", systemImage: "camera.fill")
+                }
+                Button { photoSource = .library; showPhotoSolve = true } label: {
+                    Label("相册", systemImage: "photo.fill")
+                }
+            } label: {
+                Image(systemName: "camera.fill")
+                    .font(.system(size: 17, weight: .semibold))
+                    .foregroundStyle(.primary)
+                    .frame(width: 44, height: 44)
+                    .background {
+                        ZStack {
+                            Circle().fill(Material.ultraThinMaterial)
+                            Circle().fill(Color.white.opacity(0.55))
+                        }
+                    }
+                    .overlay(
+                        Circle().strokeBorder(
+                            LinearGradient(colors: [Color.white.opacity(0.85),
+                                                    Color.white.opacity(0.08)],
+                                           startPoint: .top, endPoint: .bottom),
+                            lineWidth: 1)
+                    )
+                    .shadow(color: Color.black.opacity(0.10), radius: 10, x: 0, y: 4)
+            }
+            .buttonStyle(PressableButtonStyle(scale: 0.92))
+            .accessibilityLabel("拍照解题")
+        }
+    }
+
+    // MARK: 问候 + 统计胶囊
+
+    private var greetingRow: some View {
+        HStack(alignment: .center, spacing: 12) {
+            VStack(alignment: .leading, spacing: 4) {
+                Text(greeting)
+                    .font(.system(size: 34, weight: .bold, design: .rounded))
+                Text(dateText)
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+            }
+            Spacer()
+            GlassCapsuleButton(title: "学习统计", systemImage: "chart.bar.fill") {
+                showStats = true
+            }
+        }
+    }
+
+    // MARK: 搜索栏（放大镜 + 清空）
+
+    private var searchBar: some View {
+        HStack(spacing: 10) {
+            Image(systemName: "magnifyingglass")
+                .font(.system(size: 16, weight: .semibold))
+                .foregroundStyle(.secondary)
+            TextField("搜索考点 / 模块，例如：电场、椭圆", text: $query)
+                .focused($searchFocused)
+                .submitLabel(.search)
+            if !query.isEmpty {
+                Button {
+                    withAnimation(SBAnim.spring) { query = "" }
+                } label: {
+                    Image(systemName: "xmark.circle.fill")
+                        .font(.system(size: 17))
+                        .foregroundStyle(.tertiary)
+                        .frame(width: 32, height: 32)
+                        .contentShape(Circle())
+                }
+                .buttonStyle(PressableButtonStyle(scale: 0.88))
+                .accessibilityLabel("清空搜索")
+            }
+        }
+        .glassField()
+    }
+
+    // MARK: 搜索结果（按学科分组列表）
+
+    private var searchResults: some View {
+        VStack(alignment: .leading, spacing: 20) {
+            SectionHeader(title: "搜索结果",
+                          subtitle: "共 \(filteredModules.count) 个模块")
+            if filteredModules.isEmpty {
+                EmptyStateView(text: "没有找到与“\(query)”相关的模块",
+                               systemImage: "magnifyingglass")
+                    .frame(maxWidth: .infinity)
+                    .glassCard()
+            } else {
+                ForEach(store.subjectOrder, id: \.self) { key in
+                    let modules = Array(filteredModules.filter { $0.subject == key }.prefix(20))
+                    if !modules.isEmpty {
+                        VStack(alignment: .leading, spacing: 10) {
+                            Text(store.subjectName(key))
+                                .font(.subheadline.weight(.bold))
+                                .foregroundStyle(SBColor.subjectTint(key))
+                                .padding(.leading, 4)
+                            GroupedListCard {
+                                ForEach(Array(modules.enumerated()), id: \.element.id) { index, m in
+                                    if index > 0 { GroupedDivider() }
+                                    NavigationLink(destination: ModuleDetailView(module: m)) {
+                                        GroupedListRow(
+                                            icon: SBColor.subjectIcon(key),
+                                            iconColors: SBColor.subjectGradient(key),
+                                            title: m.name,
+                                            subtitle: "\(m.chapter) · \(m.points.count) 个考点",
+                                            value: m.frequency ?? "")
+                                    }
+                                    .buttonStyle(PressableButtonStyle(scale: 0.985))
+                                }
+                            }
+                        }
+                    }
+                }
+                if filteredModules.count > 20 {
+                    Text("结果较多，每科先显示前 20 个，输入更具体的关键词可缩小范围。")
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                }
+            }
+        }
+    }
+
+    // MARK: 双大数字：考点总数 | 已学模块
+
+    private var bigNumbers: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            HStack(alignment: .top, spacing: 20) {
+                StatBigNumber(value: totalPoints, label: "考点总数")
+                Rectangle()
+                    .fill(Color.primary.opacity(0.10))
+                    .frame(width: 1, height: 64)
+                StatBigNumber(value: studiedCount, label: "已学模块", tint: SBColor.brand)
+                Spacer()
+            }
+            LabeledProgressRow(
+                label: "模块完成率",
+                valueText: allModules.isEmpty
+                    ? "—"
+                    : "\(studiedCount)/\(allModules.count) · \(Int((Double(studiedCount) / Double(allModules.count) * 100).rounded()))%",
+                progress: allModules.isEmpty ? 0 : Double(studiedCount) / Double(allModules.count))
+        }
+        .padding(SBLayout.cardPadding)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .glassCard()
+    }
+
+    // MARK: 堆叠卡：今日任务 / 推荐考点 / 试卷入口
+
+    private var stackedCards: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            SectionHeader(title: "今日学习", subtitle: "横滑切换卡片")
+            StackedCardCarousel(count: 3) { index in
+                switch index {
+                case 0: AnyView(todayCard)
+                case 1: AnyView(recommendCard)
+                default: AnyView(examCard)
+                }
+            }
+        }
+    }
+
+    private var todayCard: some View {
+        Group {
+            if let m = todayModule {
+                NavigationLink(destination: ModuleDetailView(module: m)) {
+                    HomeStackCard(
+                        colors: [SBColor.brand, SBColor.brandDeep],
+                        icon: "checkmark.circle.fill",
+                        eyebrow: "今日任务",
+                        title: m.name,
+                        subtitle: "\(store.subjectName(m.subject)) · \(m.chapter) · \(m.points.count) 个考点",
+                        actionText: favorites.studiedModuleIds.contains(m.id) ? "复习一下" : "开始学习")
+                }
+                .buttonStyle(PressableButtonStyle(scale: 0.985))
+            } else {
+                HomeStackCard(colors: [SBColor.brand, SBColor.brandDeep],
+                              icon: "checkmark.circle.fill",
+                              eyebrow: "今日任务",
+                              title: "题库加载中…",
+                              subtitle: "稍等片刻，马上为你安排",
+                              actionText: "请稍候")
+            }
+        }
+    }
+
+    private var recommendCard: some View {
+        Group {
+            if let m = recommendedModule {
+                NavigationLink(destination: ModuleDetailView(module: m)) {
+                    HomeStackCard(
+                        colors: [Color(red: 0.62, green: 0.35, blue: 0.95),
+                                 Color(red: 0.94, green: 0.40, blue: 0.62)],
+                        icon: "sparkles",
+                        eyebrow: "推荐考点",
+                        title: m.points.first?.name ?? m.name,
+                        subtitle: "\(store.subjectName(m.subject)) · \(m.name)",
+                        actionText: "去看看")
+                }
+                .buttonStyle(PressableButtonStyle(scale: 0.985))
+            } else {
+                HomeStackCard(colors: [Color(red: 0.62, green: 0.35, blue: 0.95),
+                                       Color(red: 0.94, green: 0.40, blue: 0.62)],
+                              icon: "sparkles",
+                              eyebrow: "推荐考点",
+                              title: "题库加载中…",
+                              subtitle: "稍等片刻，马上为你推荐",
+                              actionText: "请稍候")
+            }
+        }
+    }
+
+    private var examCard: some View {
+        Button { showExamList = true } label: {
+            HomeStackCard(
+                colors: [Color(red: 0.08, green: 0.66, blue: 0.62),
+                         Color(red: 0.20, green: 0.78, blue: 0.45)],
+                icon: "doc.text.fill",
+                eyebrow: "试卷入口",
+                title: "真题演练",
+                subtitle: store.structuredPapers.isEmpty
+                    ? "历年真题整卷演练，客观题自动判分"
+                    : "\(store.structuredPapers.count) 套结构化真题 · \(store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 题可演练",
+                actionText: "开始演练")
+        }
+        .buttonStyle(PressableButtonStyle(scale: 0.985))
+    }
+
+    // MARK: 学科分组列表（五科 → SubjectBooksView）
+
+    private var subjectSection: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            SectionHeader(title: "五科复习", subtitle: "册 → 章节 → 考点五段式")
+            GroupedListCard {
+                ForEach(Array(store.subjectOrder.enumerated()), id: \.element) { index, key in
+                    if index > 0 { GroupedDivider() }
+                    let modules = store.modules(for: key)
+                    let studied = modules.filter { favorites.studiedModuleIds.contains($0.id) }.count
+                    NavigationLink(destination: SubjectBooksView(subjectKey: key)) {
+                        GroupedListRow(
+                            icon: SBColor.subjectIcon(key),
+                            iconColors: SBColor.subjectGradient(key),
+                            title: store.subjectName(key),
+                            subtitle: "\(modules.count) 个模块 · 已学 \(studied)/\(modules.count)",
+                            value: "\(store.pointsCount(for: key)) 考点")
+                    }
+                    .buttonStyle(PressableButtonStyle(scale: 0.985))
+                }
+            }
+        }
+    }
+
+    // MARK: 工具分组列表 + 拍照主按钮
+
+    private var toolSection: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            SectionHeader(title: "工具", subtitle: "公式速查 · 动态演示 · 内置浏览器")
+            GroupedListCard {
+                NavigationLink(destination: FormulaSearchView()) {
+                    GroupedListRow(icon: "function",
+                                   iconColors: SBColor.subjectGradient("math"),
+                                   title: "公式搜索",
+                                   subtitle: "\(store.formulas.count) 条基础公式，关键词速查")
+                }
+                .buttonStyle(PressableButtonStyle(scale: 0.985))
+                GroupedDivider()
+                NavigationLink(destination: DemosView().hideFloatingTabBarOnDetail()) {
+                    GroupedListRow(icon: "waveform.path.ecg",
+                                   iconColors: SBColor.subjectGradient("physics"),
+                                   title: "图形演示",
+                                   subtitle: "函数 / 物理 / 化学 / 生物 / 地理动态模型")
+                }
+                .buttonStyle(PressableButtonStyle(scale: 0.985))
+                GroupedDivider()
+                NavigationLink(destination: BrowserHomeView()) {
+                    GroupedListRow(icon: "globe",
+                                   iconColors: SBColor.subjectGradient("chem"),
+                                   title: "内置浏览器",
+                                   subtitle: "Bing / 百度可切换，App 内打开")
+                }
+                .buttonStyle(PressableButtonStyle(scale: 0.985))
+            }
+
+            Menu {
+                Button { photoSource = .camera; showPhotoSolve = true } label: {
+                    Label("拍照", systemImage: "camera.fill")
+                }
+                Button { photoSource = .library; showPhotoSolve = true } label: {
+                    Label("相册", systemImage: "photo.fill")
+                }
+            } label: {
+                Label("拍照解题", systemImage: "plus.circle.fill")
+                    .font(.headline)
+                    .frame(maxWidth: .infinity, minHeight: 50)
+            }
+            .buttonStyle(GlassProminentButtonStyle())
+            Text("拍照解题需在“我的 → 设置”中填写 API Key（DeepSeek / 豆包），填好后点“开始解题”即可在线解出完整解析。")
+                .font(.footnote)
+                .foregroundStyle(.secondary)
+        }
+    }
+}
+
+/// 堆叠卡卡面：渐变底 + 光晕 + 眉标 + 大标题 + 副标题 + 白色胶囊行动标。
+/// 纯展示组件，点击由外层 NavigationLink / Button 承担。
+struct HomeStackCard: View {
+    var colors: [Color]
+    var icon: String
+    var eyebrow: String
+    var title: String
+    var subtitle: String
+    var actionText: String
+
+    var body: some View {
+        ZStack(alignment: .bottomLeading) {
+            LinearGradient(colors: colors, startPoint: .topLeading, endPoint: .bottomTrailing)
+            Circle()
+                .fill(Color.white.opacity(0.22))
+                .frame(width: 200, height: 200)
+                .blur(radius: 45)
+                .offset(x: 150, y: -90)
+            Image(systemName: icon)
+                .font(.system(size: 92, weight: .semibold))
+                .foregroundStyle(Color.white.opacity(0.16))
+                .offset(x: 210, y: 46)
+            VStack(alignment: .leading, spacing: 8) {
+                HStack(spacing: 6) {
+                    Image(systemName: icon)
+                        .font(.system(size: 13, weight: .bold))
+                    Text(eyebrow)
+                        .font(.subheadline.weight(.bold))
+                }
+                .foregroundStyle(Color.white.opacity(0.9))
+                Text(title)
+                    .font(.system(size: 27, weight: .bold, design: .rounded))
+                    .foregroundStyle(.white)
+                    .lineLimit(2)
+                    .multilineTextAlignment(.leading)
+                Text(subtitle)
+                    .font(.subheadline)
+                    .foregroundStyle(Color.white.opacity(0.85))
+                    .lineLimit(2)
+                    .multilineTextAlignment(.leading)
+                HStack(spacing: 6) {
+                    Text(actionText)
+                        .font(.subheadline.weight(.bold))
+                    Image(systemName: "arrow.right")
+                        .font(.caption.weight(.bold))
+                }
+                .foregroundStyle(colors.first ?? SBColor.brand)
+                .padding(.horizontal, 16)
+                .frame(minHeight: 38)
+                .background(Color.white, in: Capsule())
+                .shadow(color: Color.black.opacity(0.15), radius: 8, x: 0, y: 4)
+                .padding(.top, 6)
+            }
+            .padding(22)
+            .frame(maxWidth: .infinity, alignment: .leading)
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomLeading)
+        .contentShape(Rectangle())
+    }
+}
+
+// MARK: - 学习统计 Sheet
+
+/// 学习统计：深色头图 + 双列小卡（已学 / 错题 / 收藏题 / 收藏试卷）
+/// + 各科柱状图 + 考点占比条 + 各科进度条 + 图标信息行。数据走既有 store。
+struct HomeStatsSheetView: View {
+    @EnvironmentObject private var store: DataStore
+    @EnvironmentObject private var favorites: FavoritesStore
+    @Environment(\.dismiss) private var dismiss
+
+    private var allModules: [ReviewModule] { store.catalog?.modules ?? [] }
+    private var studiedCount: Int {
+        allModules.filter { favorites.studiedModuleIds.contains($0.id) }.count
+    }
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 20) {
+                SheetHeaderView(
+                    title: "学习统计",
+                    subtitle: "已学 \(studiedCount)/\(allModules.count) 个模块 · \(allModules.reduce(0) { $0 + $1.points.count }) 个考点",
+                    systemImage: "chart.bar.fill") { dismiss() }
+                    .fadeUp(delay: 0)
+
+                LazyVGrid(columns: [GridItem(.flexible(), spacing: 14),
+                                    GridItem(.flexible(), spacing: 14)],
+                          spacing: 14) {
+                    InfoTileView(icon: "checkmark.circle.fill",
+                                 iconColors: SBColor.subjectGradient("bio"),
+                                 value: "\(studiedCount)",
+                                 label: "已学模块",
+                                 subtitle: "共 \(allModules.count) 个模块")
+                    InfoTileView(icon: "exclamationmark.circle.fill",
+                                 iconColors: [Color(red: 0.96, green: 0.42, blue: 0.36),
+                                              Color(red: 0.98, green: 0.62, blue: 0.30)],
+                                 value: "\(favorites.wrongQuestionIds.count)",
+                                 label: "错题",
+                                 subtitle: "错题集待复习")
+                    InfoTileView(icon: "star.fill",
+                                 iconColors: [Color(red: 0.98, green: 0.72, blue: 0.22),
+                                              Color(red: 0.99, green: 0.85, blue: 0.35)],
+                                 value: "\(favorites.favoriteQuestionIds.count)",
+                                 label: "收藏题",
+                                 subtitle: "收藏集题目")
+                    InfoTileView(icon: "doc.text.fill",
+                                 iconColors: SBColor.subjectGradient("math"),
+                                 value: "\(favorites.favoritePaperIds.count)",
+                                 label: "收藏试卷",
+                                 subtitle: "试卷收藏套数")
+                }
+                .fadeUp(delay: 0.05)
+
+                VStack(alignment: .leading, spacing: 16) {
+                    SectionHeader(title: "各科已学模块", subtitle: "按学科统计已标记为已学的模块数")
+                    MiniBarChart(items: store.subjectOrder.map { key in
+                        MiniBarItem(
+                            label: store.subjectName(key),
+                            value: store.modules(for: key)
+                                .filter { favorites.studiedModuleIds.contains($0.id) }.count,
+                            color: SBColor.subjectTint(key))
+                    })
+                }
+                .padding(SBLayout.cardPadding)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .glassCard()
+                .fadeUp(delay: 0.10)
+
+                VStack(alignment: .leading, spacing: 16) {
+                    SectionHeader(title: "各科考点占比", subtitle: "五科考点数在总考点中的份额")
+                    RatioBar(segments: store.subjectOrder.map { key in
+                        RatioSegment(label: store.subjectName(key),
+                                     value: Double(store.pointsCount(for: key)),
+                                     color: SBColor.subjectTint(key))
+                    })
+                }
+                .padding(SBLayout.cardPadding)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .glassCard()
+                .fadeUp(delay: 0.15)
+
+                VStack(alignment: .leading, spacing: 16) {
+                    SectionHeader(title: "各科学习进度", subtitle: "已学模块 / 该科模块总数")
+                    ForEach(store.subjectOrder, id: \.self) { key in
+                        let modules = store.modules(for: key)
+                        let studied = modules
+                            .filter { favorites.studiedModuleIds.contains($0.id) }.count
+                        LabeledProgressRow(
+                            label: store.subjectName(key),
+                            valueText: "\(studied)/\(modules.count)",
+                            progress: modules.isEmpty ? 0 : Double(studied) / Double(modules.count),
+                            tint: SBColor.subjectTint(key))
+                    }
+                }
+                .padding(SBLayout.cardPadding)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .glassCard()
+                .fadeUp(delay: 0.20)
+
+                VStack(spacing: 0) {
+                    IconInfoRow(icon: "function", tint: SBColor.subjectTint("math"),
+                                title: "公式库", value: "\(store.formulas.count) 条")
+                    GroupedDivider(leadingInset: 44)
+                    IconInfoRow(icon: "doc.text.fill", tint: SBColor.subjectTint("chem"),
+                                title: "结构化真题",
+                                value: "\(store.structuredPapers.count) 套")
+                    GroupedDivider(leadingInset: 44)
+                    IconInfoRow(icon: "waveform.path.ecg", tint: SBColor.subjectTint("physics"),
+                                title: "演示模型", value: "\(store.demos.count) 个")
+                }
+                .padding(.horizontal, SBLayout.cardPadding)
+                .padding(.vertical, 8)
+                .glassCard()
+                .fadeUp(delay: 0.25)
+            }
+            .padding(.horizontal, SBLayout.pageMargin)
+            .padding(.top, 16)
+            .padding(.bottom, 32)
+        }
+        .background(GlassBackground())
     }
 }
 
@@ -125,31 +652,33 @@ struct SubjectCardView: View {
         let studied = modules.filter { favorites.studiedModuleIds.contains($0.id) }.count
         let total = modules.count
         let progress = total > 0 ? Double(studied) / Double(total) : 0
-        VStack(alignment: .leading, spacing: 8) {
+        VStack(alignment: .leading, spacing: 10) {
             HStack {
                 Text(store.subjectName(subjectKey))
                     .font(.title3.bold())
                 Spacer()
-                Image(systemName: subjectIcon(subjectKey))
-                    .foregroundStyle(.blue)
+                Image(systemName: SBColor.subjectIcon(subjectKey))
+                    .font(.system(size: 16, weight: .semibold))
+                    .foregroundStyle(.white)
+                    .frame(width: SBLayout.iconSize, height: SBLayout.iconSize)
+                    .background(
+                        LinearGradient(colors: SBColor.subjectGradient(subjectKey),
+                                       startPoint: .topLeading, endPoint: .bottomTrailing),
+                        in: RoundedRectangle(cornerRadius: SBLayout.iconRadius,
+                                             style: .continuous))
             }
             Text("\(total) 个模块 · \(store.pointsCount(for: subjectKey)) 个考点")
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
             ProgressView(value: progress)
-                .tint(.blue)
+                .tint(SBColor.subjectTint(subjectKey))
             Text("已学 \(studied)/\(total)")
                 .font(.caption)
                 .foregroundStyle(.secondary)
         }
-        .padding()
+        .padding(SBLayout.cardPadding)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .glassCard(cornerRadius: 14)
-    }
-
-    private func subjectIcon(_ key: String) -> String {
-        ["physics": "bolt.fill", "math": "function", "chem": "flask.fill",
-         "bio": "leaf.fill", "geo": "globe.asia.australia.fill"][key] ?? "book.fill"
+        .glassCard()
     }
 }
 
@@ -172,20 +701,7 @@ struct ToolRowView: View {
     var title: String
     var subtitle: String
     var body: some View {
-        HStack(spacing: 12) {
-            Image(systemName: icon)
-                .font(.title3)
-                .foregroundStyle(.blue)
-                .frame(minWidth: 28)
-            VStack(alignment: .leading, spacing: 2) {
-                Text(title).font(.headline)
-                Text(subtitle).font(.subheadline).foregroundStyle(.secondary)
-            }
-            Spacer()
-            Image(systemName: "chevron.right").foregroundStyle(.tertiary)
-        }
-        .padding()
-        .frame(minHeight: 44)
+        GroupedListRow(icon: icon, title: title, subtitle: subtitle)
     }
 }
 

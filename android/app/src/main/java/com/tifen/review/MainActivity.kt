@@ -8,7 +8,14 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.compose.setContent
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.Spring
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.animation.slideOutVertically
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
 import androidx.compose.foundation.background
@@ -48,7 +55,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.navigation.NavGraph.Companion.findStartDestination
@@ -60,6 +66,7 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.tifen.review.data.Repo
 import com.tifen.review.ui.GlassBackgroundBox
+import com.tifen.review.ui.uiSpring
 import com.tifen.review.ui.LoadingView
 import com.tifen.review.ui.glassNavBarContainerColor
 import com.tifen.review.ui.glassNavIndicatorColor
@@ -145,23 +152,23 @@ private fun SplashContent() {
         label = "splash-scale"
     )
     val alpha by animateFloatAsState(targetValue = 1f, animationSpec = spring(stiffness = Spring.StiffnessLow), label = "splash-alpha")
-    Box(
-        modifier = Modifier.fillMaxSize().background(Color(0xFF2F6FED)),
-        contentAlignment = Alignment.Center
-    ) {
-        Column(horizontalAlignment = Alignment.CenterHorizontally) {
-            Text(
-                "StudyBot",
-                color = Color.White,
-                fontSize = 44.sp,
-                modifier = Modifier.scale(scale).alpha(alpha)
-            )
-            Text(
-                "新高考 · 五科复习",
-                color = Color.White.copy(alpha = 0.85f),
-                fontSize = 16.sp,
-                modifier = Modifier.alpha(alpha).padding(top = 8.dp)
-            )
+    // 开屏与全 App 同语言：渐变网格底 + 大字 Logo（弹簧缩放淡入，时长逻辑未动）
+    GlassBackgroundBox(isDark = isSystemInDarkTheme()) {
+        Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                Text(
+                    "StudyBot",
+                    style = MaterialTheme.typography.displayLarge,
+                    color = MaterialTheme.colorScheme.onBackground,
+                    modifier = Modifier.scale(scale).alpha(alpha)
+                )
+                Text(
+                    "新高考 · 五科复习",
+                    style = MaterialTheme.typography.bodyLarge,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.alpha(alpha).padding(top = 8.dp)
+                )
+            }
         }
     }
 }
@@ -184,7 +191,11 @@ private fun MainNav() {
         // v9.1：容器透明，露出底层玻璃渐变背景；内容区仍由 innerPadding 顶在导航栏上方，不被遮挡。
         containerColor = Color.Transparent,
         bottomBar = {
-            if (showBottomBar) {
+            AnimatedVisibility(
+                visible = showBottomBar,
+                enter = slideInVertically(uiSpring()) { it } + fadeIn(uiSpring()),
+                exit = slideOutVertically(uiSpring()) { it } + fadeOut(uiSpring())
+            ) {
                 // v9.2：悬浮液态玻璃胶囊 Tab——半透明 + 圆角 28dp + 阴影 + 选中 pill，
                 // 不再是扁平实底条。底部间距 = 系统导航栏之上 10dp（8~12dp 规范内，取 10dp，
                 // 只加这一次）：本工程未开 edge-to-edge（targetSdk 34，无 enableEdgeToEdge），
@@ -212,7 +223,7 @@ private fun MainNav() {
                                     }
                                 },
                                 icon = { Icon(tab.icon, contentDescription = tab.label) },
-                                label = { Text(tab.label) },
+                                label = { Text(tab.label, style = MaterialTheme.typography.labelMedium) },
                                 colors = NavigationBarItemDefaults.colors(
                                     indicatorColor = glassNavIndicatorColor()
                                 )
@@ -226,7 +237,12 @@ private fun MainNav() {
         NavHost(
             navController = navController,
             startDestination = "home",
-            modifier = Modifier.padding(innerPadding)
+            modifier = Modifier.padding(innerPadding),
+            // 统一弹簧转场：前进左滑、返回右滑（详情 sheet 感的横向层级）
+            enterTransition = { slideInHorizontally(uiSpring()) { it / 5 } + fadeIn(uiSpring()) },
+            exitTransition = { slideOutHorizontally(uiSpring()) { -it / 5 } + fadeOut(uiSpring()) },
+            popEnterTransition = { slideInHorizontally(uiSpring()) { -it / 5 } + fadeIn(uiSpring()) },
+            popExitTransition = { slideOutHorizontally(uiSpring()) { it / 5 } + fadeOut(uiSpring()) }
         ) {
             composable("home") { HomeScreen(onNavigate = { navController.navigate(it) }, onDetailChanged = { homeDetailOpen = it }) }
             composable("exercises") { ExerciseScreen() }

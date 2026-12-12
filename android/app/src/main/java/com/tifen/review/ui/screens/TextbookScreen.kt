@@ -31,6 +31,7 @@ import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import com.tifen.review.ui.EmptyHint
+import com.tifen.review.ui.ScreenTitle
 import com.tifen.review.ui.SectionTitle
 import java.io.File
 import kotlinx.coroutines.Dispatchers
@@ -58,7 +59,7 @@ fun TextbookScreen(onNavigate: (String) -> Unit) {
     }
 
     Column(Modifier.fillMaxSize()) {
-        Text("教材 · 书架", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(16.dp, 12.dp, 16.dp, 4.dp))
+        ScreenTitle("教材 · 书架")
         Row(Modifier.padding(horizontal = 16.dp)) {
             Button(
                 onClick = { importLauncher.launch(arrayOf("application/pdf", "application/msword", "application/vnd.openxmlformats-officedocument.wordprocessingml.document")) },

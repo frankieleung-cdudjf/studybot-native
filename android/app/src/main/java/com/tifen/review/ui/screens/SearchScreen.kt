@@ -45,6 +45,7 @@ import com.tifen.review.ui.LatexText
 import com.tifen.review.ui.QuestionCard
 import com.tifen.review.ui.glassCardBorder
 import com.tifen.review.ui.glassCardColors
+import com.tifen.review.ui.ScreenTitle
 import com.tifen.review.ui.SectionTitle
 import java.io.File
 import kotlinx.coroutines.delay
@@ -67,8 +68,8 @@ private val synthJson = Json { ignoreUnknownKeys = true }
 fun SearchScreen(onNavigate: (String) -> Unit) {
     var tab by remember { mutableStateOf(0) } // 0 真题搜索 1 真题演练 2 考点匹配
     Column(Modifier.fillMaxSize()) {
-        Text("搜索", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(16.dp, 12.dp, 16.dp, 4.dp))
-        Row(Modifier.padding(horizontal = 12.dp)) {
+        ScreenTitle("搜索")
+        Row(Modifier.padding(horizontal = 20.dp)) {
             listOf("真题搜索", "真题演练", "考点匹配").forEachIndexed { i, label ->
                 Button(
                     onClick = { tab = i },
@@ -121,7 +122,7 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                 val file = DownloadDirs.downloadedPaper(context, paper)
                 val state = dlState[paper.id]
                 Card(
-                    Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 5.dp),
+                    Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 6.dp),
                     colors = glassCardColors(),
                     border = glassCardBorder()
                 ) {
@@ -254,7 +255,7 @@ private fun PaperPreviewTab(entry: PaperIndex, onBack: () -> Unit) {
 
     Column(Modifier.fillMaxSize()) {
         Row(
-            Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 6.dp),
+            Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 6.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
             TextButton(onClick = onBack, modifier = Modifier.height(44.dp)) { Text("← 返回列表") }
@@ -280,7 +281,7 @@ private fun PaperPreviewTab(entry: PaperIndex, onBack: () -> Unit) {
                     modifier = Modifier.padding(horizontal = 16.dp, vertical = 2.dp)
                 )
             }
-            Row(Modifier.padding(horizontal = 12.dp, vertical = 6.dp)) {
+            Row(Modifier.padding(horizontal = 20.dp, vertical = 6.dp)) {
                 listOf("题目", "答案解析").forEachIndexed { i, label ->
                     Button(
                         onClick = { mode = i },
@@ -301,7 +302,7 @@ private fun PaperPreviewTab(entry: PaperIndex, onBack: () -> Unit) {
             LazyColumn(Modifier.weight(1f)) {
                 items(structured.questions, key = { it.id }) { q ->
                     Card(
-                        Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 5.dp),
+                        Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 6.dp),
                         colors = glassCardColors(),
                         border = glassCardBorder()
                     ) {
@@ -419,7 +420,7 @@ private fun ExamListTab(onNavigate: (String) -> Unit) {
         if (papers.isEmpty()) item { EmptyHint("结构化真题未加载，请检查 assets/papers-structured/。") }
         items(papers) { p ->
             Card(
-                Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 5.dp),
+                Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 6.dp),
                 colors = glassCardColors(),
                 border = glassCardBorder()
             ) {
@@ -512,7 +513,7 @@ fun ExamScreen(paperId: String) {
             } else {
                 items(paper.questions, key = { it.id }) { q ->
                     Card(
-                        Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 6.dp),
+                        Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 6.dp),
                         colors = glassCardColors(),
                     border = glassCardBorder()
                     ) {

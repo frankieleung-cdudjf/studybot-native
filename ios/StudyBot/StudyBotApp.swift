@@ -161,13 +161,21 @@ struct ContentView: View {
 
 // MARK: - 通用小组件
 
+/// 区块标题：粗标题 + 可选灰副标题（旧调用 SectionHeader(title:) 兼容）。
 struct SectionHeader: View {
     var title: String
+    var subtitle: String = ""
     var body: some View {
-        Text(title)
-            .font(.headline)
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .padding(.top, 8)
+        VStack(alignment: .leading, spacing: 3) {
+            Text(title)
+                .font(.title3.weight(.bold))
+            if !subtitle.isEmpty {
+                Text(subtitle)
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 }
 

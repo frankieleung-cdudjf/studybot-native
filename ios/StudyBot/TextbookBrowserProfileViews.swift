@@ -20,17 +20,43 @@ struct TextbookView: View {
     var body: some View {
         NavigationStack {
             List {
+                Section {
+                    SBStatGrid {
+                        SBStatCard(title: "教材总数", value: favorites.textbooks.count, unit: "本",
+                                   icon: "books.vertical.fill", tint: .blue)
+                        SBStatCard(title: "PDF 教材",
+                                   value: favorites.textbooks.filter { $0.filename.lowercased().hasSuffix(".pdf") }.count,
+                                   unit: "本", icon: "doc.fill", tint: .red,
+                                   subtitle: "可在 App 内阅读")
+                    }
+                    .sbAppear()
+                    if !favorites.textbooks.isEmpty {
+                        SBProportionBar(
+                            label: "PDF 占比",
+                            value: favorites.textbooks.filter { $0.filename.lowercased().hasSuffix(".pdf") }.count,
+                            total: favorites.textbooks.count, tint: .red)
+                            .padding(14)
+                            .glassCard(cornerRadius: 24)
+                    }
+                }
+                .listRowBackground(Color.clear)
+                .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
+                Section(header: SBSectionHeader(title: "书架")) {
                 if favorites.textbooks.isEmpty {
                     EmptyStateView(text: "书架还是空的，点右上角导入 PDF / Word 教材", systemImage: "books.vertical")
                 }
                 ForEach(favorites.textbooks) { tb in
-                    HStack {
-                        Image(systemName: tb.filename.lowercased().hasSuffix(".pdf") ? "doc.fill" : "doc.text.fill")
-                            .foregroundStyle(.blue)
-                        VStack(alignment: .leading, spacing: 2) {
+                    HStack(spacing: 12) {
+                        SBIconTile(systemImage: tb.filename.lowercased().hasSuffix(".pdf") ? "doc.fill" : "doc.text.fill",
+                                   tint: tb.filename.lowercased().hasSuffix(".pdf") ? .red : .blue)
+                        VStack(alignment: .leading, spacing: 4) {
                             Text(tb.name).font(.headline).lineLimit(1)
-                            Text("\(ByteCountFormatter.string(fromByteCount: Int64(tb.size), countStyle: .file)) · \(DateFormatter.localizedString(from: tb.importedAt, dateStyle: .short, timeStyle: .none))")
-                                .font(.caption).foregroundStyle(.secondary)
+                            HStack(spacing: 6) {
+                                SBChip(text: ByteCountFormatter.string(fromByteCount: Int64(tb.size), countStyle: .file),
+                                       systemImage: "internaldrive", tint: .gray)
+                                SBChip(text: DateFormatter.localizedString(from: tb.importedAt, dateStyle: .short, timeStyle: .none),
+                                       systemImage: "calendar", tint: .teal)
+                            }
                         }
                         Spacer()
                         if tb.filename.lowercased().hasSuffix(".pdf") {
@@ -39,12 +65,12 @@ struct TextbookView: View {
                                 title: tb.name)) {
                                 Text("阅读").font(.subheadline)
                             }
-                            .buttonStyle(.bordered)
+                            .buttonStyle(SBGlassCapsuleButtonStyle())
                         } else {
                             ShareLink(item: favorites.documentsURL().appendingPathComponent("Textbooks/\(tb.filename)")) {
                                 Text("用其他应用打开").font(.subheadline)
                             }
-                            .buttonStyle(.bordered)
+                            .buttonStyle(SBGlassCapsuleButtonStyle())
                         }
                     }
                     .swipeActions {
@@ -54,11 +80,13 @@ struct TextbookView: View {
                     }
                     .frame(minHeight: 44)
                 }
-                Section(header: Text("说明")) {
+                }
+                Section(header: SBSectionHeader(title: "说明")) {
                     Text("支持导入 PDF 与 Word（.doc/.docx）；PDF 在 App 内阅读（目录/搜索/缩放仅在阅读器内允许），Word 文件请用其他应用打开。导入异常会友好提示，不会闪退。")
                         .font(.footnote).foregroundStyle(.secondary)
                 }
             }
+            .listStyle(.insetGrouped)
             .scrollContentBackground(.hidden)
             .tabBarAutoHide()
             .floatingTabClearance()
@@ -209,7 +237,19 @@ struct BrowserHomeView: View {
 
     var body: some View {
         List {
-            Section(header: Text("地址栏")) {
+            Section {
+                SBStatGrid {
+                    SBStatCard(title: "历史记录", value: historyStore.history.count, unit: "条",
+                               icon: "clock.fill", tint: .blue)
+                    SBStatCard(title: "浏览器收藏", value: historyStore.favorites.count, unit: "个",
+                               icon: "star.fill", tint: .orange,
+                               subtitle: "多标签 \(historyStore.tabs.count) 个")
+                }
+                .sbAppear()
+            }
+            .listRowBackground(Color.clear)
+            .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
+            Section(header: SBSectionHeader(title: "地址栏")) {
                 TextField("输入网址或搜索关键词", text: $address)
                     .glassField()
                     .autocapitalization(.none)
@@ -229,7 +269,7 @@ struct BrowserHomeView: View {
                 Text("在 App 内用系统浏览器打开（SFSafariViewController）：视频全屏 / 横屏 / 倍速由系统提供；Bing / 百度结果页不再被 X-Frame-Options 拦截。")
                     .font(.footnote).foregroundStyle(.secondary)
             }
-            Section(header: Text("文件下载")) {
+            Section(header: SBSectionHeader(title: "文件下载")) {
                 TextField("粘贴文件直链（如 PDF / 安装包）", text: $fileURL)
                     .glassField()
                     .autocapitalization(.none)
@@ -238,15 +278,16 @@ struct BrowserHomeView: View {
                     downloadFile()
                 }
                 .frame(maxWidth: .infinity, minHeight: 44)
-                .buttonStyle(.bordered)
+                .buttonStyle(SBGlassCapsuleButtonStyle())
                 .disabled(fileURL.trimmingCharacters(in: .whitespaces).isEmpty)
                 Text("浏览器下载走下载管理单独列“浏览器下载”，支持暂停、续传、分享、导出。DRM 加密 / 付费平台视频不支持下载离线。")
                     .font(.footnote).foregroundStyle(.secondary)
             }
             if !historyStore.tabs.isEmpty {
-                Section(header: Text("多标签")) {
+                Section(header: SBSectionHeader(title: "多标签")) {
                     ForEach(historyStore.tabs, id: \.self) { urlString in
-                        HStack {
+                        HStack(spacing: 12) {
+                            SBIconTile(systemImage: "rectangle.on.rectangle.fill", tint: .indigo, size: 32)
                             Button(urlString) { openURLString(urlString) }
                                 .lineLimit(1)
                                 .frame(minHeight: 44)
@@ -255,24 +296,29 @@ struct BrowserHomeView: View {
                                 Image(systemName: "xmark")
                             }
                             .frame(minWidth: 44, minHeight: 44)
-                            .buttonStyle(.plain)
+                            .buttonStyle(PressableButtonStyle())
                         }
                     }
                 }
             }
             if !historyStore.favorites.isEmpty {
-                Section(header: Text("收藏")) {
+                Section(header: SBSectionHeader(title: "收藏")) {
                     ForEach(historyStore.favorites, id: \.self) { urlString in
-                        Button(urlString) { openURLString(urlString) }
-                            .lineLimit(1)
-                            .frame(minHeight: 44)
+                        HStack(spacing: 12) {
+                            SBIconTile(systemImage: "star.fill", tint: .orange, size: 32)
+                            Button(urlString) { openURLString(urlString) }
+                                .lineLimit(1)
+                                .frame(minHeight: 44)
+                            Spacer(minLength: 0)
+                        }
                     }
                 }
             }
             if !historyStore.history.isEmpty {
-                Section(header: Text("历史")) {
+                Section(header: SBSectionHeader(title: "历史")) {
                     ForEach(historyStore.history.prefix(20)) { entry in
-                        HStack {
+                        HStack(spacing: 12) {
+                            SBIconTile(systemImage: "globe", tint: .blue, size: 32)
                             Button(entry.url) { openURLString(entry.url) }
                                 .lineLimit(1)
                                 .frame(minHeight: 44)
@@ -281,7 +327,7 @@ struct BrowserHomeView: View {
                                 Image(systemName: historyStore.favorites.contains(entry.url) ? "star.fill" : "star")
                             }
                             .frame(minWidth: 44, minHeight: 44)
-                            .buttonStyle(.plain)
+                            .buttonStyle(PressableButtonStyle())
                         }
                     }
                     Button("清除历史", role: .destructive) { historyStore.clearHistory() }
@@ -289,6 +335,7 @@ struct BrowserHomeView: View {
                 }
             }
         }
+        .listStyle(.insetGrouped)
         .scrollContentBackground(.hidden)
         .background(GlassBackground())
         .navigationTitle("内置浏览器")
@@ -296,6 +343,7 @@ struct BrowserHomeView: View {
         .sheet(item: $safariURL) { url in
             SafariView(url: url)
                 .ignoresSafeArea()
+                .sbSheetStyle()
         }
         .alert("下载", isPresented: $showDownloadAlert) {
             Button("好的", role: .cancel) {}
@@ -370,40 +418,91 @@ struct ProfileView: View {
     private var geoDemoCount: Int { store.demos.filter { $0.subject == "geo" }.count }
     private var builtinDemoCount: Int { store.demos.filter { $0.id.hasPrefix("builtin-") }.count }
 
+    /// 学习概览占比排行：四类本机记录按数量降序（真实计数，零也如实显示）。
+    private var profileRanking: [SBBarItem] {
+        [
+            SBBarItem(label: "收藏题目", value: favorites.favoriteQuestionIds.count, tint: .orange),
+            SBBarItem(label: "错题", value: favorites.wrongQuestionIds.count, tint: .red),
+            SBBarItem(label: "试卷收藏", value: favorites.favoritePaperIds.count, tint: .blue),
+            SBBarItem(label: "合成套题", value: favorites.generatedSets.count, tint: .indigo),
+        ].sorted { $0.value > $1.value }
+    }
+    private var profileRankingTotal: Int { profileRanking.reduce(0) { $0 + $1.value } }
+
     var body: some View {
         NavigationStack {
             List {
-                Section(header: Text("学习")) {
+                Section(header: SBSectionHeader(title: "学习概览",
+                                                subtitle: "本机真实学习记录 · 已学模块 \(favorites.studiedModuleIds.count) 个")) {
+                    SBStatGrid {
+                        SBStatCard(title: "收藏题目", value: favorites.favoriteQuestionIds.count, unit: "题",
+                                   icon: "star.fill", tint: .orange)
+                        SBStatCard(title: "错题", value: favorites.wrongQuestionIds.count, unit: "题",
+                                   icon: "exclamationmark.circle.fill", tint: .red)
+                        SBStatCard(title: "试卷收藏", value: favorites.favoritePaperIds.count, unit: "套",
+                                   icon: "doc.text.fill", tint: .blue)
+                        SBStatCard(title: "合成套题", value: favorites.generatedSets.count, unit: "套",
+                                   icon: "doc.on.doc.fill", tint: .indigo,
+                                   subtitle: "共 \(favorites.generatedSets.reduce(0) { $0 + $1.questionIds.count }) 题")
+                    }
+                    .sbAppear()
+                }
+                .listRowBackground(Color.clear)
+                .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
+                Section(header: SBSectionHeader(title: "学习分布")) {
+                    VStack(alignment: .leading, spacing: 12) {
+                        SBBarChart(items: [
+                            SBBarItem(label: "收藏", value: favorites.favoriteQuestionIds.count, tint: .orange),
+                            SBBarItem(label: "错题", value: favorites.wrongQuestionIds.count, tint: .red),
+                            SBBarItem(label: "试卷收藏", value: favorites.favoritePaperIds.count, tint: .blue),
+                            SBBarItem(label: "合成套题", value: favorites.generatedSets.count, tint: .indigo),
+                            SBBarItem(label: "已学模块", value: favorites.studiedModuleIds.count, tint: .teal),
+                        ])
+                        Divider()
+                        Text("占比排行").font(.subheadline.weight(.semibold))
+                        ForEach(profileRanking, id: \.label) { item in
+                            SBProportionBar(label: item.label, value: item.value,
+                                            total: max(1, profileRankingTotal), tint: item.tint)
+                        }
+                    }
+                    .padding(14)
+                    .glassCard(cornerRadius: 24)
+                    .sbAppear(0.05)
+                }
+                .listRowBackground(Color.clear)
+                .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
+                Section(header: SBSectionHeader(title: "学习")) {
                     NavigationLink(destination: SavedQuestionsView(title: "收藏集", ids: Array(favorites.favoriteQuestionIds))) {
-                        ProfileRowView(icon: "star.fill", title: "收藏集", detail: "\(favorites.favoriteQuestionIds.count) 题")
+                        ProfileRowView(icon: "star.fill", title: "收藏集", detail: "\(favorites.favoriteQuestionIds.count) 题", tint: .orange)
                     }
                     NavigationLink(destination: SavedQuestionsView(title: "错题集", ids: Array(favorites.wrongQuestionIds))) {
-                        ProfileRowView(icon: "exclamationmark.circle.fill", title: "错题集", detail: "\(favorites.wrongQuestionIds.count) 题")
+                        ProfileRowView(icon: "exclamationmark.circle.fill", title: "错题集", detail: "\(favorites.wrongQuestionIds.count) 题", tint: .red)
                     }
                     NavigationLink(destination: SavedPapersView()) {
-                        ProfileRowView(icon: "doc.text.fill", title: "试卷收藏", detail: "\(favorites.favoritePaperIds.count) 套")
+                        ProfileRowView(icon: "doc.text.fill", title: "试卷收藏", detail: "\(favorites.favoritePaperIds.count) 套", tint: .blue)
                     }
                     NavigationLink(destination: GeneratedSetsView()) {
-                        ProfileRowView(icon: "doc.on.doc.fill", title: "合成套题", detail: "\(favorites.generatedSets.count) 套")
+                        ProfileRowView(icon: "doc.on.doc.fill", title: "合成套题", detail: "\(favorites.generatedSets.count) 套", tint: .indigo)
                     }
                 }
-                Section(header: Text("下载管理")) {
+                Section(header: SBSectionHeader(title: "下载管理")) {
                     NavigationLink(destination: DownloadsView()) {
                         ProfileRowView(icon: "arrow.down.circle.fill", title: "下载管理",
-                                       detail: "题库 \(downloads.records.filter { $0.group == "题库" }.count) · 真题 \(downloads.records.filter { $0.group == "真题" }.count) · 浏览器 \(downloads.records.filter { $0.group == "浏览器" }.count)")
+                                       detail: "题库 \(downloads.records.filter { $0.group == "题库" }.count) · 真题 \(downloads.records.filter { $0.group == "真题" }.count) · 浏览器 \(downloads.records.filter { $0.group == "浏览器" }.count)", tint: .teal)
                     }
                 }
-                Section(header: Text("设置")) {
+                Section(header: SBSectionHeader(title: "设置")) {
                     NavigationLink(destination: SettingsView()) {
-                        ProfileRowView(icon: "gearshape.fill", title: "设置", detail: "API Key / 关于")
+                        ProfileRowView(icon: "gearshape.fill", title: "设置", detail: "API Key / 关于", tint: .gray)
                     }
                 }
-                Section(header: Text("关于")) {
+                Section(header: SBSectionHeader(title: "关于")) {
                     Text("StudyBot v9 原生版（iOS SwiftUI）。复习目录 \(moduleCount) 模块 / \(pointCount) 考点，公式 \(store.formulas.count) 条，演示模型 \(dataDemoCount) 个数据模型（真 3D \(true3DDemoCount) + 地理 2D \(geoDemoCount)）+ \(builtinDemoCount) 个内置模型，结构化真题 \(store.structuredPapers.count) 套 / \(store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 题，真题索引 \(store.papers.count) 条。数据全部来自随包 Bundle，学习记录只存本机。")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                 }
             }
+            .listStyle(.insetGrouped)
             .scrollContentBackground(.hidden)
             .tabBarAutoHide()
             .floatingTabClearance()
@@ -418,14 +517,9 @@ struct ProfileRowView: View {
     var icon: String
     var title: String
     var detail: String
+    var tint: Color = .blue
     var body: some View {
-        HStack(spacing: 12) {
-            Image(systemName: icon).foregroundStyle(.blue).frame(width: 24)
-            Text(title)
-            Spacer()
-            Text(detail).font(.subheadline).foregroundStyle(.secondary)
-        }
-        .frame(minHeight: 44)
+        SBGroupedRow(icon: icon, title: title, detail: detail, tint: tint)
     }
 }
 
@@ -447,6 +541,7 @@ struct SavedQuestionsView: View {
                 QuestionListView(title: title, questions: questions)
             }
         }
+        .background(GlassBackground())
         .navigationTitle(title)
         .hideFloatingTabBarOnDetail()
     }
@@ -469,8 +564,12 @@ struct SavedPapersView: View {
             }
 ForEach(papers) { entry in
 PaperRowView(entry: entry, onPreview: { previewEntry = entry })
+.listRowBackground(Color.clear)
+.listRowSeparator(.hidden)
+.listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
 }
 }
+        .listStyle(.plain)
         .scrollContentBackground(.hidden)
         .background(GlassBackground())
         .navigationTitle("试卷收藏")
@@ -480,6 +579,7 @@ OnlinePDFView(entry: entry)
 .navigationTitle(entry.filename)
 .navigationBarTitleDisplayMode(.inline)
 }
+.sbSheetStyle()
 }
 .hideFloatingTabBarOnDetail()
 }
@@ -490,29 +590,46 @@ struct GeneratedSetsView: View {
 
     var body: some View {
         List {
+            Section {
+                SBStatGrid {
+                    SBStatCard(title: "合成套题", value: favorites.generatedSets.count, unit: "套",
+                               icon: "doc.on.doc.fill", tint: .indigo)
+                    SBStatCard(title: "套题总题数",
+                               value: favorites.generatedSets.reduce(0) { $0 + $1.questionIds.count },
+                               unit: "题", icon: "list.number", tint: .blue)
+                }
+                .sbAppear()
+            }
+            .listRowBackground(Color.clear)
+            .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
+            Section(header: SBSectionHeader(title: "全部套题")) {
             if favorites.generatedSets.isEmpty {
                 EmptyStateView(text: "还没有合成套题，去搜索页用考点匹配生成", systemImage: "doc.on.doc")
             }
             ForEach(favorites.generatedSets) { set in
-                HStack {
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(set.name).font(.headline)
-                        Text("\(set.questionIds.count) 题 · \(DateFormatter.localizedString(from: set.createdAt, dateStyle: .short, timeStyle: .short))")
-                            .font(.caption).foregroundStyle(.secondary)
+                HStack(spacing: 12) {
+                    SBIconTile(systemImage: "doc.on.doc.fill", tint: .indigo)
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text(set.name).font(.headline).lineLimit(1)
+                        HStack(spacing: 6) {
+                            SBChip(text: "\(set.questionIds.count) 题", systemImage: "list.number", tint: .blue)
+                            SBChip(text: DateFormatter.localizedString(from: set.createdAt, dateStyle: .short, timeStyle: .short),
+                                   systemImage: "calendar", tint: .teal)
+                        }
                     }
                     Spacer()
                     if let url = favorites.generatedSetsURL(filename: set.filename) {
                         NavigationLink(destination: LocalPDFView(url: url, title: set.name)) {
                             Text("打开").font(.subheadline)
                         }
-                        .buttonStyle(.bordered)
+                        .buttonStyle(SBGlassCapsuleButtonStyle())
                         // 系统分享面板含「存储到文件」：本地保存与分享到其他应用都在这里。
                         ShareLink(item: url) {
                             Label("分享/保存", systemImage: "square.and.arrow.up")
                                 .font(.subheadline)
                         }
                         .frame(minHeight: 44)
-                        .buttonStyle(.bordered)
+                        .buttonStyle(SBGlassCapsuleButtonStyle())
                     }
                 }
                 .swipeActions {
@@ -522,7 +639,9 @@ struct GeneratedSetsView: View {
                 }
                 .frame(minHeight: 44)
             }
+            }
         }
+        .listStyle(.insetGrouped)
         .scrollContentBackground(.hidden)
         .background(GlassBackground())
         .navigationTitle("合成套题")
@@ -535,8 +654,29 @@ struct DownloadsView: View {
 
     var body: some View {
         List {
+            Section {
+                SBStatGrid {
+                    SBStatCard(title: "下载记录", value: downloads.records.count, unit: "条",
+                               icon: "arrow.down.circle.fill", tint: .teal)
+                    SBStatCard(title: "已完成",
+                               value: downloads.records.filter { downloads.states[$0.id] == .done }.count,
+                               unit: "条", icon: "checkmark.circle.fill", tint: .green)
+                }
+                .sbAppear()
+                if !downloads.records.isEmpty {
+                    SBProportionBar(label: "完成占比",
+                                    value: downloads.records.filter { downloads.states[$0.id] == .done }.count,
+                                    total: downloads.records.count, tint: .green)
+                        .padding(14)
+                        .glassCard(cornerRadius: 24)
+                }
+            }
+            .listRowBackground(Color.clear)
+            .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
             ForEach(["题库", "真题", "浏览器"], id: \.self) { group in
-                Section(header: Text(group)) {
+                Section(header: SBSectionHeader(
+                    title: group,
+                    subtitle: "\(downloads.records.filter { $0.group == group }.count) 条")) {
                     let items = downloads.records.filter { $0.group == group }
                     if items.isEmpty {
                         Text("暂无下载").foregroundStyle(.secondary).font(.subheadline)
@@ -547,6 +687,7 @@ struct DownloadsView: View {
                 }
             }
         }
+        .listStyle(.insetGrouped)
         .scrollContentBackground(.hidden)
         .background(GlassBackground())
         .navigationTitle("下载管理")
@@ -561,12 +702,21 @@ struct DownloadRecordRow: View {
     var body: some View {
         let state = downloads.states[record.id]
         let progress = downloads.progress[record.id] ?? 0
-        VStack(alignment: .leading, spacing: 6) {
-            HStack {
-                VStack(alignment: .leading, spacing: 2) {
+        VStack(alignment: .leading, spacing: 8) {
+            HStack(spacing: 12) {
+                SBIconTile(systemImage: record.group == "浏览器" ? "globe"
+                           : (record.group == "真题" ? "doc.text.fill" : "books.vertical.fill"),
+                           tint: record.group == "浏览器" ? .indigo
+                           : (record.group == "真题" ? .blue : .orange))
+                VStack(alignment: .leading, spacing: 4) {
                     Text(record.title).font(.headline).lineLimit(1)
-                    Text("\(record.group)\(record.size.map { " · " + ByteCountFormatter.string(fromByteCount: Int64($0), countStyle: .file) } ?? "")")
-                        .font(.caption).foregroundStyle(.secondary)
+                    HStack(spacing: 6) {
+                        SBChip(text: record.group, tint: .teal)
+                        if let size = record.size {
+                            SBChip(text: ByteCountFormatter.string(fromByteCount: Int64(size), countStyle: .file),
+                                   systemImage: "internaldrive", tint: .gray)
+                        }
+                    }
                 }
                 Spacer()
                 if state == .done {
@@ -574,13 +724,13 @@ struct DownloadRecordRow: View {
                         NavigationLink(destination: LocalPDFView(url: downloads.localURL(for: record), title: record.title)) {
                             Text("打开").font(.subheadline)
                         }
-                        .buttonStyle(.bordered)
+                        .buttonStyle(SBGlassCapsuleButtonStyle())
                     }
                     ShareLink(item: downloads.localURL(for: record)) {
                         Image(systemName: "square.and.arrow.up")
                     }
                     .frame(minWidth: 44, minHeight: 44)
-                    .buttonStyle(.bordered)
+                    .buttonStyle(SBGlassCapsuleButtonStyle())
                 }
                 Button(role: .destructive) { downloads.deleteDownload(id: record.id) } label: {
                     Image(systemName: "trash")
@@ -588,8 +738,8 @@ struct DownloadRecordRow: View {
                 .frame(minWidth: 44, minHeight: 44)
             }
             if state == .downloading {
-                ProgressView(value: progress)
-                Text("下载中 \(Int(progress * 100))%").font(.caption).foregroundStyle(.secondary)
+                SBProportionBar(label: "下载进度", value: Int(progress * 100), total: 100,
+                                tint: .blue, valueText: "\(Int(progress * 100))%")
             } else if state == .paused {
                 Text("已暂停，可在原位置继续下载。").font(.caption).foregroundStyle(.secondary)
             } else if state == .failed {
@@ -626,7 +776,7 @@ struct SettingsView: View {
 
     var body: some View {
         List {
-            Section(header: Text("拍照解题")) {
+            Section(header: SBSectionHeader(title: "拍照解题")) {
                 Picker("服务商", selection: $favorites.apiProvider) {
                     Text("DeepSeek").tag("DeepSeek")
                     Text("豆包").tag("豆包")
@@ -646,7 +796,7 @@ SecureField("API Key（仅保存在本机）", text: $favorites.apiKey)
                 Text("Key 与模型只保存在本机 UserDefaults，不会上传到任何服务器。DeepSeek 用 deepseek-chat（纯文字，靠本机 OCR 识别题干）；豆包默认用视觉模型直接看图，若在火山引擎方舟建了推理接入点，请把接入点 ID（ep-…）填在上面。未填 Key 时拍照解题会明确提示去设置填写，不会假装已解出。")
                     .font(.footnote).foregroundStyle(.secondary)
             }
-            Section(header: Text("备份与恢复")) {
+            Section(header: SBSectionHeader(title: "备份与恢复")) {
                 Text("导出 JSON 备份本机数据：学习进度（已学模块）、错题、收藏、试卷收藏、引用次数、合成套题、演练记录、浏览器收藏/历史与设置项。备份不含 API Key、密码、验证码等任何密钥；教材、下载文件与合成套题 PDF 本身不在备份内，仅含记录。")
                     .font(.footnote).foregroundStyle(.secondary)
                 Button("导出备份（JSON）") {
@@ -658,6 +808,7 @@ SecureField("API Key（仅保存在本机）", text: $favorites.apiKey)
                     }
                     showBackupMessage = true
                 }
+                .buttonStyle(SBGlassCapsuleButtonStyle())
                 .frame(minHeight: 44)
                 if let url = exportedBackupURL {
                     ShareLink(item: url) {
@@ -666,21 +817,23 @@ SecureField("API Key（仅保存在本机）", text: $favorites.apiKey)
                     .frame(minHeight: 44)
                 }
                 Button("导入备份（JSON）") { showBackupImporter = true }
+                    .buttonStyle(SBGlassCapsuleButtonStyle())
                     .frame(minHeight: 44)
                 Text("导入先校验格式、版本与 checksum 并展示摘要，确认后才恢复。默认合并：集合并集去重、数值取最大值（如引用次数）、时间取较新；覆盖为备选，覆盖前会自动备份当前数据。导入不会改动本机 API Key。")
                     .font(.footnote).foregroundStyle(.secondary)
             }
-            Section(header: Text("数据")) {
+            Section(header: SBSectionHeader(title: "数据")) {
                 Button("清除收藏与错题记录", role: .destructive) { showClearConfirm = true }
                     .frame(minHeight: 44)
                 Text("清除后收藏集、错题集与已学进度将清空，已下载的文件不受影响。")
                     .font(.footnote).foregroundStyle(.secondary)
             }
-            Section(header: Text("关于")) {
+            Section(header: SBSectionHeader(title: "关于")) {
                 Text("StudyBot v\(appVersion)（构建 \(appBuild)）· iOS 18+ · SwiftUI 原生。Bundle ID：com.tifen.review。")
                     .font(.footnote).foregroundStyle(.secondary)
             }
         }
+        .listStyle(.insetGrouped)
         .scrollContentBackground(.hidden)
         .background(GlassBackground())
         .navigationTitle("设置")
