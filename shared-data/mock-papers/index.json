@@ -1,5 +1,5 @@
 {
-  "batch": "小红书第9批OCR入库（2026-12-12）新增15套/299题（生物87、化学70、物理41、数学66、英语35；双验闸门：独立复算+原答案对照，不一致/印刷错误/双解跳过明示，无答案自制参考答案，图依赖题figure_audit --gate通过）；逐张OCR+逐题多标签。累计667套、结构化660套/10216题，距25000差14784道。三镜像已同步。语文/地理零新增。",
+  "batch": "抖音第三批OCR入库（2026-12-12）新增6套/125题（数学19、化学11、生物25、物理15、英语55；截图PDF内嵌原图提取逐题转录，双验闸门：独立复算+原答案对照，缺页/不一致/题面矛盾跳过明示，无答案自制参考答案，图依赖题带SVG图示）；逐题多标签。累计672套、结构化665套/10341题，距25000差14659道。三镜像已同步。语文/地理零新增。",
   "excluded": [
     {
       "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -20494,38 +20494,193 @@
       "title": "物理选必一第三章机械波卷",
       "totalScore": 85,
       "year": 2024
+    },
+    {
+      "answerFile": {
+        "filename": "2025年普通高中学校选择性必修一练习卷1数学（抖音图片套卷5张）",
+        "sourceName": "抖音公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 120,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-dy3-math-xuanbi1",
+      "note": "抖音公开帖OCR入库第三批（截图PDF内嵌原图提取；试题4页+答案1页双验19题全入库）；19题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "2025年普通高中学校选择性必修一练习卷1数学（抖音图片套卷5张）",
+        "sourceName": "抖音公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 19,
+      "structure": {
+        "objective": 11,
+        "subjective": 8
+      },
+      "structuredFile": "mock-dy3-math-xuanbi1.json",
+      "subject": "数学",
+      "title": "2025年普通高中学校选择性必修一练习卷1数学",
+      "totalScore": 150,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "2024年人教版高一下化学期末考试试卷（必修二）（抖音图片套卷13张）",
+        "sourceName": "抖音公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高一",
+      "id": "mock-dy3-chem-bixiu2",
+      "note": "抖音公开帖OCR入库第三批（原帖13图未发全：封面+试题11页，缺第4页及答案页，缺页题8/9/10/14/15/16跳过明示，无答案自制参考答案复算）；11题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "2024年人教版高一下化学期末考试试卷（必修二）（抖音图片套卷13张）",
+        "sourceName": "抖音公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 11,
+      "structure": {
+        "objective": 8,
+        "subjective": 3
+      },
+      "structuredFile": "mock-dy3-chem-bixiu2.json",
+      "subject": "化学",
+      "title": "2024年人教版高一下化学期末考试试卷（必修二）",
+      "totalScore": 100,
+      "year": 2024
+    },
+    {
+      "answerFile": {
+        "filename": "2025—2026学年度上学期期末考试辽南协作体高二生物（抖音图片套卷8张）",
+        "sourceName": "抖音公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-dy3-bio-liaonan",
+      "note": "抖音公开帖OCR入库第三批（8页完整，无印刷答案自制参考答案，手写批注冲突1处按复算纠正注明）；25题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "2025—2026学年度上学期期末考试辽南协作体高二生物（抖音图片套卷8张）",
+        "sourceName": "抖音公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "辽宁",
+      "questionCount": 25,
+      "structure": {
+        "objective": 20,
+        "subjective": 5
+      },
+      "structuredFile": "mock-dy3-bio-liaonan.json",
+      "subject": "生物",
+      "title": "2025—2026学年度上学期期末考试辽南协作体高二生物",
+      "totalScore": 100,
+      "year": 2026
+    },
+    {
+      "answerFile": {
+        "filename": "选择性必修第二册综合测试物理（抖音图片套卷25张）",
+        "sourceName": "抖音公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-dy3-phys-xuanbi2",
+      "note": "抖音公开帖OCR入库第三批（试题版8页+红字解析版去重，独立复算与红字解析双验15题全入库）；15题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "选择性必修第二册综合测试物理（抖音图片套卷25张）",
+        "sourceName": "抖音公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 15,
+      "structure": {
+        "objective": 10,
+        "subjective": 5
+      },
+      "structuredFile": "mock-dy3-phys-xuanbi2.json",
+      "subject": "物理",
+      "title": "选择性必修第二册综合测试物理",
+      "totalScore": 100,
+      "year": 2026
+    },
+    {
+      "answerFile": {
+        "filename": "2023年英语预测卷（五）新高考卷（抖音图片套卷16张）",
+        "sourceName": "抖音公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 120,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-dy3-eng-yuce5",
+      "note": "抖音公开帖OCR入库第三批（试题缺第2页听力9-20跳过明示，答案解析+听力材料双验，听力注明无音频）；55题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "2023年英语预测卷（五）新高考卷（抖音图片套卷16张）",
+        "sourceName": "抖音公开帖",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "2023年普通高等学校招生全国统一考试英语预测卷（五）新高考卷（金考卷·百校联盟）",
+      "questionCount": 55,
+      "structure": {
+        "objective": 43,
+        "subjective": 12
+      },
+      "structuredFile": "mock-dy3-eng-yuce5.json",
+      "subject": "英语",
+      "title": "2023年英语预测卷（五）新高考卷",
+      "totalScore": 150,
+      "year": 2023
     }
   ],
   "perSubject": {
     "化学": {
-      "papers": 133,
-      "structured": 1693
+      "papers": 134,
+      "structured": 1704
     },
     "数学": {
-      "papers": 146,
-      "structured": 1882
+      "papers": 147,
+      "structured": 1901
     },
     "物理": {
-      "papers": 94,
-      "structured": 1149
+      "papers": 95,
+      "structured": 1164
     },
     "生物": {
-      "papers": 126,
-      "structured": 1767
+      "papers": 127,
+      "structured": 1792
     },
     "英语": {
-      "papers": 168,
-      "structured": 3725
+      "papers": 169,
+      "structured": 3780
     }
   },
   "scope": "2022-2026年全国各地高中模拟试卷，5科（数英物化生），高一至高三",
   "targetPerSubject": 5000,
   "totals": {
     "directPdfUrls": 124,
-    "papers": 667,
-    "searchIndexEntries": 615,
-    "structuredPapers": 660,
-    "structuredQuestions": 10216
+    "papers": 672,
+    "searchIndexEntries": 620,
+    "structuredPapers": 665,
+    "structuredQuestions": 10341
   },
   "updatedAt": "2026-12-12",
   "version": 85
