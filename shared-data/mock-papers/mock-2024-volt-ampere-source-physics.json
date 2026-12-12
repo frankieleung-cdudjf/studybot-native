@@ -1,0 +1,228 @@
+{
+ "answerNote": "原解析版公开预览答案与独立复算双验一致；公式图未转出而重构/跳过的小问已在题干、解析或REPORT.md明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-2024-volt-ampere-source-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 48,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "U0=I(R+RA)，1/I=R/U0+RA/U0，由斜率、截距得U0=5V、RA=500Ω。扩程并联分流：R并=IgRA/(3−Ig)=0.01×500/2.99≈1.67Ω。",
+   "answer": "左；5；500；并联；1.67",
+   "checkpointTags": [
+    "实验电路",
+    "改装为大量程电流表",
+    "数据处理与有效数字、图像法求电阻"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"395\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R/Ω</text><text x=\"38\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">1/I/(A⁻¹)</text><path d=\"M80 210 L340 60\"/><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">1/I = R/U0 + RA/U0</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"395\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R/Ω</text><text x=\"38\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">1/I/(A⁻¹)</text><path d=\"M80 210 L340 60\"/><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">1/I = R/U0 + RA/U0</text></g></svg>",
+   "id": "MOCK-2024-VOLT-AMPERE-SOURCE-PHYSICS-01",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-2024-volt-ampere-source-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2025年高考物理必考实验重难点突破·实验17描绘伏安特性曲线（教师版，夜雨聆风公开预览）变式3（2024河南模拟预测）",
+   "stem": "（2024·河南模拟预测）测未知元件伏安特性前先测毫安表（量程10mA）内阻：电路为分压滑动变阻器R1供电，电压表测毫安表与电阻箱R串联支路两端电压U0。反复调节R1与R使电压表示数始终为U0，记录毫安表示数I与R，作1/I−R图像（图转述：直线斜率与截距可得U0、RA）。（1）闭合开关前滑片应置于输出电压为零的____端（左/右）；（2）由图像得U0=____V，毫安表内阻RA=____Ω；（3）将该表改装成3A电流表，需____（串联/并联）____Ω定值电阻（保留三位有效数字）。",
+   "subject": "物理",
+   "tags": [
+    "毫安表内阻",
+    "电表改装",
+    "图像法"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "分压调节选小阻值10Ω变阻器。调不到零说明分压支路a、b间断路。接P时电流含电压表分流，同一U下I较大，为曲线2；接P并修正电压表电流可消除系统误差。作电源U=E−Ir图线与LED伏安曲线交点为工作点，P=UI≈0.10W。（原题扩程定值电阻数值在预览中未转出，跳过该小问）",
+   "answer": "10；a、b；2；P；0.10",
+   "checkpointTags": [
+    "实验电路",
+    "小灯泡与定值电阻或电源组合时的工作点求法",
+    "额定功率的计算与正常发光判断"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"395\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U/V</text><text x=\"38\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I/A</text><path d=\"M60 240 C180 235 260 180 340 60\"/><path d=\"M60 80 L340 240\"/><text x=\"300\" y=\"90\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">LED曲线</text><text x=\"300\" y=\"220\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电源线</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"395\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U/V</text><text x=\"38\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I/A</text><path d=\"M60 240 C180 235 260 180 340 60\"/><path d=\"M60 80 L340 240\"/><text x=\"300\" y=\"90\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">LED曲线</text><text x=\"300\" y=\"220\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电源线</text></g></svg>",
+   "id": "MOCK-2024-VOLT-AMPERE-SOURCE-PHYSICS-02",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-2024-volt-ampere-source-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2025年高考物理必考实验重难点突破·实验17描绘伏安特性曲线（教师版，夜雨聆风公开预览）变式4（2024福建三明模拟预测）",
+   "stem": "（2024·福建三明模拟预测）探究LED灯（额定电压3.0V、额定功率0.6W）伏安特性：电池组电动势约4.5V，电压表量程3V，电流表量程50mA需扩程，滑动变阻器有10Ω与1kΩ两种。（1）为便于调节且能在0~3V范围测LED电压，滑动变阻器选最大阻值____Ω者；（2）各元件无故障但闭合开关后无论如何调节，两电流表示数总调不到零，可能原因是分压电路____（a、b/c、d）之间断路；（3）改装电流表接在位置P（测LED与电压表总电流）与Q（只测LED电流）描绘4I−U图像，曲线____对应接P；为消除系统误差应接在____；（4）按曲线1将LED接在电动势、内阻与原题图丙相同的电源上，由工作点得LED实际功率约____W（保留2位有效数字）。",
+   "subject": "物理",
+   "tags": [
+    "LED伏安特性",
+    "工作点",
+    "系统误差"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "限流调节选20Ω的E足够。并联支路电流为0.45−0.27=0.18A，0.27RA=0.18×1.38，得RA=0.92Ω。安阻法E=I(R+RA+r)，1/I=(R+RA+r)/E，由斜率、截距得E=2.9V、r=0.53Ω（已扣除RA）。",
+   "answer": "E；D；0.92；C；2.9；0.53",
+   "checkpointTags": [
+    "安阻法",
+    "伏安法原理 U=E−Ir 与实验电路",
+    "U-I 图像处理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"395\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R/Ω</text><text x=\"38\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">1/I/(A⁻¹)</text><path d=\"M80 210 L340 60\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"395\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R/Ω</text><text x=\"38\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">1/I/(A⁻¹)</text><path d=\"M80 210 L340 60\"/></g></svg>",
+   "id": "MOCK-2024-VOLT-AMPERE-SOURCE-PHYSICS-03",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-2024-volt-ampere-source-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点42实验：测量电源的电动势和内阻（解析版，夜雨聆风公开预览）考向2（2023河南开封统考期末）",
+   "stem": "（2023春·河南开封统考期末）测电流表A内阻及电源电动势、内阻：电源约3V、内阻约0.5Ω，待测电流表A量程0.6A、内阻约1Ω，另一电流表A0量程0.6A，电阻箱0~99.99Ω，滑动变阻器E为0~20Ω、F为0~500Ω。（1）滑动变阻器选____（E/F）；闭合K、S接____（C/D）使A与电阻箱并联测内阻，某次A示数0.27A、A0示数0.45A、电阻箱示数1.38Ω，则A内阻____Ω；（2）断开K、S接____（C/D）用安阻法测电源，作1/I−R图像得E=____V、r=____Ω（两位有效数字）。",
+   "subject": "物理",
+   "tags": [
+    "安阻法",
+    "电流表内阻",
+    "图像法"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "扩程2倍需串联分压电阻，阻值等于RV。考虑分流时测得内阻等效为电源内阻与改装电压表内阻的并联值，小于真实内阻；电动势测量亦偏小（伏阻法系统误差）。",
+   "answer": "串；小于",
+   "checkpointTags": [
+    "伏阻法",
+    "改装为电压表",
+    "误差分析之伏安法（电流表外接，相对电源）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电阻箱 R</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">改装电压表测路端电压</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电阻箱 R</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">改装电压表测路端电压</text></g></svg>",
+   "id": "MOCK-2024-VOLT-AMPERE-SOURCE-PHYSICS-04",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-2024-volt-ampere-source-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点42实验：测量电源的电动势和内阻（解析版，夜雨聆风公开预览）考向3（2023福建福州一中一模）",
+   "stem": "（2023·福建福州一中一模）精确测干电池电动势和内阻：电压表量程1.0V，需改装成量程2V电压表，串联电阻箱R测路端电压，作1/U−R图像（U为电压表读数）。（1）改装需____联定值电阻，阻值应等于电压表内阻RV；（2）忽略电压表分流时由图像斜率k、截距b可求E、r；若不能忽略电压表分流，内阻测量值____真实值（大于/等于/小于）。",
+   "subject": "物理",
+   "tags": [
+    "伏阻法",
+    "电表改装",
+    "误差分析"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "等效电流表满量程0.6A。U=E−I(r+等效表内阻修正已计入作图)，截距E=3.0V，斜率绝对值得r=3.4Ω。因已考虑等效电流表内阻，无系统误差，测量值等于真实值。",
+   "answer": "0.6；3.0；3.4；等于",
+   "checkpointTags": [
+    "伏安法原理 U=E−Ir 与实验电路",
+    "U-I 图像处理",
+    "误差分析之内接法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"395\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I/A</text><text x=\"38\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U/V</text><path d=\"M70 70 L330 220\"/><text x=\"80\" y=\"60\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E=3.0V</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"395\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I/A</text><text x=\"38\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U/V</text><path d=\"M70 70 L330 220\"/><text x=\"80\" y=\"60\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E=3.0V</text></g></svg>",
+   "id": "MOCK-2024-VOLT-AMPERE-SOURCE-PHYSICS-05",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-2024-volt-ampere-source-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点42实验：测量电源的电动势和内阻（解析版，夜雨聆风公开预览）基础过关1（2023江西抚州校联考）",
+   "stem": "（2023秋·江西抚州金溪一中校联考）测两节干电池串联电源的电动势和内阻：电流表量程3mA并联定值电阻改装为等效电流表，电压表量程3V，滑动变阻器0~20Ω。（1）该电路允许通过滑动变阻器的最大电流为____A；（2）闭合开关前滑片移到阻值最大端，作U−I图像（I为等效电流表示数）得电动势____V、内阻____Ω（两位有效数字）；（3）内阻测量值____真实值。",
+   "subject": "物理",
+   "tags": [
+    "伏安法测电源",
+    "等效电流表",
+    "U-I图像"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "同一电流I=1.00/10.00=0.10A，电流表分压0.50V，RA=0.50/0.10=5.00Ω。由E=U+(U/R)(r+RA)得1/U=1/E+(r+RA)/(E·R)，由截距、斜率并扣除RA得E≈2.8V、r≈1.1Ω。",
+   "answer": "5.00；2.8；1.1",
+   "checkpointTags": [
+    "替代法测电阻",
+    "伏阻法",
+    "U-I 图像处理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"395\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">1/R/(Ω⁻¹)</text><text x=\"38\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">1/U/(V⁻¹)</text><path d=\"M80 210 L340 60\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"395\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">1/R/(Ω⁻¹)</text><text x=\"38\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">1/U/(V⁻¹)</text><path d=\"M80 210 L340 60\"/></g></svg>",
+   "id": "MOCK-2024-VOLT-AMPERE-SOURCE-PHYSICS-06",
+   "no": "6",
+   "options": [],
+   "paperId": "mock-2024-volt-ampere-source-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点42实验：测量电源的电动势和内阻（解析版，夜雨聆风公开预览）基础过关2（2023全国校联考模拟预测）",
+   "stem": "（2023·全国校联考模拟预测）一方案测电流表内阻与电源电动势、内阻：电压表量程3.0V、内阻很大，电阻箱0~99.99Ω。S2接a时电阻箱与电流表串联、电压表测电阻箱电压；操作Ⅰ电阻箱读数10.00Ω时电压表示数1.00V；操作Ⅱ保持电阻箱不变、S2切换到b使电压表测电阻箱与电流表总电压，读数1.50V。（1）电流表内阻RA=____Ω；（2）S2接a多次调节电阻箱R、记录电压表示数U，作1/U−1/R图像得E=____V、r=____Ω（两位有效数字）。",
+   "subject": "物理",
+   "tags": [
+    "替代法",
+    "伏阻法",
+    "图像法"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "E=I(R+R0+r+RA)，1/I=(R+R0+r+RA)/E，斜率得E≈6.0V，截距扣除R0得r测≈2.6Ω；RA使内阻测量偏大、电动势准确。报警时R1分压4.0V，由串联分压与50℃时Rt值解得R1≈1.6kΩ（原答案范围1.5~1.7kΩ）。",
+   "answer": "6.0；2.6；准确；偏大；1.6",
+   "checkpointTags": [
+    "安阻法",
+    "误差分析之内接法",
+    "金属温度计与热敏电阻、光敏电阻的应用原理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R+R0</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">安阻法串联</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R+R0</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">安阻法串联</text></g></svg>",
+   "id": "MOCK-2024-VOLT-AMPERE-SOURCE-PHYSICS-07",
+   "no": "7",
+   "options": [],
+   "paperId": "mock-2024-volt-ampere-source-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点42实验：测量电源的电动势和内阻（解析版，夜雨聆风公开预览）基础过关3（2023河南统考期末）",
+   "stem": "（2023春·河南统考期末）测电源电动势和内阻：电阻箱R最大999.9Ω，定值电阻R0=10.0Ω，电流表量程0.6A，三者与电源串联（安阻法）。多次调节R记录I，作1/I−R图像得E≈____V、r测≈____Ω（两位有效数字，合理范围即可）；考虑电流表内阻，电动势测量值____（偏大/偏小/准确），内阻测量值____。报警器电路用同一电源，热敏电阻Rt随温度变化，定值电阻R1与Rt串联、输出电压取R1两端，达到4.0V触发报警；50℃时Rt已知（图丁），要求50℃开始报警，R1≈____kΩ（两位有效数字）。",
+   "subject": "物理",
+   "tags": [
+    "安阻法",
+    "热敏电阻",
+    "报警器"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "U=E−Ir，纵截距E=1.5V，斜率绝对值r=0.83Ω。补偿法G为零时无分流影响，关系式严格成立，电动势测量值等于真实值。",
+   "answer": "1.5；0.83；相等",
+   "checkpointTags": [
+    "伏安法原理 U=E−Ir 与实验电路",
+    "U-I 图像处理",
+    "创新方案设计"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"395\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I/A</text><text x=\"38\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U/V</text><path d=\"M70 80 L330 220\"/><text x=\"80\" y=\"70\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">1.5V</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"395\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I/A</text><text x=\"38\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U/V</text><path d=\"M70 80 L330 220\"/><text x=\"80\" y=\"70\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">1.5V</text></g></svg>",
+   "id": "MOCK-2024-VOLT-AMPERE-SOURCE-PHYSICS-08",
+   "no": "8",
+   "options": [],
+   "paperId": "mock-2024-volt-ampere-source-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点42实验：测量电源的电动势和内阻（解析版，夜雨聆风公开预览）基础过关4（2023华中师大一附中三模）",
+   "stem": "（2023·湖北武汉华中师大一附中三模）方案一用电流表、电压表测干电池电动势和内阻，U−I图像截距与斜率给出E=____V、r=____Ω（2位有效数字）。方案二用灵敏电流计G示数为零的补偿法：调节两滑动变阻器使G为零，读两电流表、两电压表示数，多次测量作图得直线，由截距、斜率求E、r。该方案电动势测量值与真实值相比____（偏小/偏大/相等）。",
+   "subject": "物理",
+   "tags": [
+    "补偿法",
+    "伏安法测电源"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  }
+ ]
+}

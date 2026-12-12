@@ -1,0 +1,219 @@
+{
+ "answerNote": "逐题独立复算与原答案对照，入库7题均一致。查重剔除明示：多练网17.2例1/2/4、17.3例1/2/3与库内讲义例题精确碰撞或近重复，剔除后以天一网校同步测评选择题补足。图示据题干坐标转述重绘figureSvg。分值与时长为摘录推定。来源：多练网《第17章·复数》公开页 https://www.iduolian.com/hs-math/20-complex/；天一网校《附录 复数》公开PDF",
+ "paper": {
+  "duration": 45,
+  "id": "mock-v988-math-complex-concept-geometry",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 35,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "共轭复数为-1-2i，对应点(-1，-2)在第三象限。原答案一致，复算通过。",
+   "answer": "三",
+   "checkpointTags": [
+    "共轭复数及其性质",
+    "复平面与复数的点表示"
+   ],
+   "id": "MOCK-V988-MATH-COMPLEX-CONCEPT-GEOMETRY-1",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-v988-math-complex-concept-geometry",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "多练网《第17章·复数》公开页 https://www.iduolian.com/hs-math/20-complex/ 17.7自测第3题",
+   "stem": "复数z=-1+2i的共轭复数在复平面内对应的点在第________象限．",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第二章 复数",
+    "共轭复数及其性质",
+    "复平面与复数的点表示",
+    "象限",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "点Z在以(2，0)为圆心、半径1的圆上，到原点最远距离为2+1=3。原答案一致，复算通过。图据题干重绘。",
+   "answer": "3",
+   "checkpointTags": [
+    "模的几何意义与轨迹问题",
+    "复数模的最值问题",
+    "复数的模"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\"><line x1=\"15\" y1=\"115\" x2=\"305\" y2=\"115\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"140\" y1=\"210\" x2=\"140\" y2=\"12\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"296\" y=\"109\">x</text><text x=\"147\" y=\"20\">y</text><text x=\"127\" y=\"131\">O</text><circle cx=\"216\" cy=\"115\" r=\"38\" fill=\"none\" stroke=\"#2471a3\" stroke-width=\"2\"/><line x1=\"140\" y1=\"115\" x2=\"216\" y2=\"115\" stroke=\"#888\" stroke-dasharray=\"5,4\"/><line x1=\"140\" y1=\"115\" x2=\"216\" y2=\"115\" stroke=\"#c0392b\" stroke-width=\"2\"/><circle cx=\"216\" cy=\"115\" r=\"3.5\" fill=\"#c0392b\"/><text x=\"222\" y=\"109\">C(2,0)</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\"><line x1=\"15\" y1=\"115\" x2=\"305\" y2=\"115\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"140\" y1=\"210\" x2=\"140\" y2=\"12\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"296\" y=\"109\">x</text><text x=\"147\" y=\"20\">y</text><text x=\"127\" y=\"131\">O</text><circle cx=\"216\" cy=\"115\" r=\"38\" fill=\"none\" stroke=\"#2471a3\" stroke-width=\"2\"/><line x1=\"140\" y1=\"115\" x2=\"216\" y2=\"115\" stroke=\"#888\" stroke-dasharray=\"5,4\"/><line x1=\"140\" y1=\"115\" x2=\"216\" y2=\"115\" stroke=\"#c0392b\" stroke-width=\"2\"/><circle cx=\"216\" cy=\"115\" r=\"3.5\" fill=\"#c0392b\"/><text x=\"222\" y=\"109\">C(2,0)</text></svg>",
+   "id": "MOCK-V988-MATH-COMPLEX-CONCEPT-GEOMETRY-2",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-v988-math-complex-concept-geometry",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "多练网《第17章·复数》公开页 https://www.iduolian.com/hs-math/20-complex/ 17.7自测第4题",
+   "stem": "复数z满足|z-2|=1，求|z|的最大值．（图示转述：z对应点在以(2，0)为圆心、半径1的圆上）",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第二章 复数",
+    "模的几何意义与轨迹问题",
+    "复数模的最值问题",
+    "复数的模",
+    "圆上点到原点距离",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "由复数相等得x-1=3，y+2=-1，即x=4，y=-3，x+y=1。原答案一致，复算通过。",
+   "answer": "1",
+   "checkpointTags": [
+    "复数相等的充要条件",
+    "复数的代数形式与分类"
+   ],
+   "id": "MOCK-V988-MATH-COMPLEX-CONCEPT-GEOMETRY-3",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-v988-math-complex-concept-geometry",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "多练网《第17章·复数》公开页 https://www.iduolian.com/hs-math/20-complex/ 17.7自测第2题",
+   "stem": "已知x，y∈R，(x-1)+(y+2)i=3-i，求x+y．",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第二章 复数",
+    "复数相等的充要条件",
+    "复数的代数形式与分类",
+    "实部虚部对应",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "纯虚数须实部a²+a=0且虚部a≠0，得a=-1，选C。原答案一致，复算通过。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "由复数分类求参数"
+   ],
+   "id": "MOCK-V988-MATH-COMPLEX-CONCEPT-GEOMETRY-4",
+   "no": "4",
+   "options": [
+    "A. 0",
+    "B. 1",
+    "C. -1",
+    "D. 2"
+   ],
+   "paperId": "mock-v988-math-complex-concept-geometry",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "天一网校《附录 复数》公开PDF同步测评 https://files.tianyiwangxiao.com/2025/2/c3f7afcdef7144859a88eeea3024cbef.pdf 同步测评选择第1题",
+   "stem": "已知复数z=(a²+a)+ai（a∈R，i为虚数单位）．若z为纯虚数，则a=（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第二章 复数",
+    "复数的代数形式与分类",
+    "由复数分类求参数",
+    "纯虚数",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由复数相等得a=3、b=1，a+b=4，选B。原答案一致，复算通过。",
+   "answer": "B",
+   "checkpointTags": [
+    "复数相等的充要条件",
+    "复数的代数形式与分类"
+   ],
+   "id": "MOCK-V988-MATH-COMPLEX-CONCEPT-GEOMETRY-5",
+   "no": "5",
+   "options": [
+    "A. 3",
+    "B. 4",
+    "C. 6",
+    "D. 8"
+   ],
+   "paperId": "mock-v988-math-complex-concept-geometry",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "天一网校《附录 复数》公开PDF同步测评 https://files.tianyiwangxiao.com/2025/2/c3f7afcdef7144859a88eeea3024cbef.pdf 同步测评选择第2题",
+   "stem": "已知a+i=3+bi（a，b∈R，i为虚数单位），则a+b=（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第二章 复数",
+    "复数相等的充要条件",
+    "复数的代数形式与分类",
+    "实部虚部对应",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "|z|=√(1+1)=√2，选B。原答案一致，复算通过。",
+   "answer": "B",
+   "checkpointTags": [
+    "复数的模",
+    "复数的代数形式与分类"
+   ],
+   "id": "MOCK-V988-MATH-COMPLEX-CONCEPT-GEOMETRY-6",
+   "no": "6",
+   "options": [
+    "A. 0",
+    "B. √2",
+    "C. 1",
+    "D. 2"
+   ],
+   "paperId": "mock-v988-math-complex-concept-geometry",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "天一网校《附录 复数》公开PDF同步测评 https://files.tianyiwangxiao.com/2025/2/c3f7afcdef7144859a88eeea3024cbef.pdf 同步测评选择第3题",
+   "stem": "设i为虚数单位，z=1-i，则|z|=（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第二章 复数",
+    "复数的模",
+    "复数的代数形式与分类",
+    "模的计算",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "z=-i-i²=1-i，共轭复数为1+i，选D。原答案一致，复算通过。",
+   "answer": "D",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "共轭复数及其性质"
+   ],
+   "id": "MOCK-V988-MATH-COMPLEX-CONCEPT-GEOMETRY-7",
+   "no": "7",
+   "options": [
+    "A. -1-i",
+    "B. 1-i",
+    "C. -1+i",
+    "D. 1+i"
+   ],
+   "paperId": "mock-v988-math-complex-concept-geometry",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "天一网校《附录 复数》公开PDF同步测评 https://files.tianyiwangxiao.com/2025/2/c3f7afcdef7144859a88eeea3024cbef.pdf 同步测评选择第4题",
+   "stem": "设i为虚数单位，则复数z=-i(1+i)的共轭复数是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第二章 复数",
+    "复数的乘、除法运算",
+    "共轭复数及其性质",
+    "先化简再取共轭",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}

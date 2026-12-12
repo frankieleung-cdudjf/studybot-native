@@ -1,0 +1,190 @@
+{
+ "answerNote": "原解析版公开预览答案与独立复算双验一致；公式图未转出而重构/跳过的小问已在题干、解析或REPORT.md明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-2025-em-induction-double-rod-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 36,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "棒1质量2m、电阻为棒2一半。系统动量守恒mv0=3mv共，v共=v0/3，棒1最大、棒2最小速度均为v0/3，A对B错。总焦耳热=½mv0²−½·3m(v0/3)²=mv0²/3，按电阻比1:2分配，棒1为mv0²/9、棒2为2mv0²/9，C、D对。选ACD。（选项公式据解析重构）",
+   "answer": "ACD",
+   "checkpointTags": [
+    "双杆模型",
+    "电磁感应中的能量转化",
+    "安培力的冲量与动量观点"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 80 H380 M50 200 H380 M120 65 V215 M290 65 V215\" stroke-width=\"2.4\"/><text x=\"150\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"150\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"195\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"195\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"240\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"240\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"285\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"285\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"330\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"330\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"120\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">棒1</text><text x=\"290\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">棒2</text><text x=\"330\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B ⊙/⊗</text><text x=\"215\" y=\"140\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">→ v</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 80 H380 M50 200 H380 M120 65 V215 M290 65 V215\" stroke-width=\"2.4\"/><text x=\"150\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"150\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"195\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"195\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"240\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"240\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"285\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"285\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"330\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"330\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"120\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">棒1</text><text x=\"290\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">棒2</text><text x=\"330\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B ⊙/⊗</text><text x=\"215\" y=\"140\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">→ v</text></g></svg>",
+   "id": "MOCK-2025-EM-INDUCTION-DOUBLE-ROD-PHYSICS-01",
+   "no": "1",
+   "options": [
+    "A. 棒1最大速度为v0/3",
+    "B. 棒2最小速度为v0/2",
+    "C. 棒1焦耳热为mv0²/9",
+    "D. 棒2焦耳热为2mv0²/9"
+   ],
+   "paperId": "mock-2025-em-induction-double-rod-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2025年高中高考物理模型与方法·专题20电磁感应中的双导体棒和线框模型（教师版，夜雨聆风公开预览）一、无外力等距双棒第1题",
+   "stem": "两条足够长平行光滑金属导轨固定在绝缘水平桌面，间距d，磁感应强度B的匀强磁场垂直导轨平面向上，金属棒1、2垂直导轨放置。两棒材料相同、长度均为d，棒1横截面积为棒2两倍，除两棒外电阻不计。使质量m的棒2获得水平向右瞬时速度v0，从开始到稳定，正确的是（多选）",
+   "subject": "物理",
+   "tags": [
+    "双导体棒",
+    "动量守恒",
+    "焦耳热分配"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "mg sinθ=μmg cosθ（tan37°=0.75），重力沿轨分量与摩擦力抵消，系统沿轨动量守恒mv0=2mv，v=0.5v0。焦耳热=½mv0²−½·2m(0.5v0)²=mv0²/4。对ab用动量定理，安培冲量BLq=m(v0−0.5v0)，q=BLΔx/(2R)，相对位移Δx=mRv0/(B²L²)，L0最小等于Δx。",
+   "answer": "(1)0.5v0；(2)mv0²/4；(3)mRv0/(B²L²)",
+   "checkpointTags": [
+    "双杆模型",
+    "感应电流与电荷量计算",
+    "安培力的冲量与动量观点"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 80 H380 M50 200 H380 M120 65 V215 M290 65 V215\" stroke-width=\"2.4\"/><text x=\"150\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"150\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"195\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"195\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"240\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"240\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"285\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"285\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"330\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"330\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"120\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">棒1</text><text x=\"290\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">棒2</text><text x=\"330\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B 垂直轨面向上，θ=37°</text><text x=\"215\" y=\"140\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">→ v</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 80 H380 M50 200 H380 M120 65 V215 M290 65 V215\" stroke-width=\"2.4\"/><text x=\"150\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"150\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"195\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"195\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"240\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"240\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"285\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"285\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"330\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"330\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"120\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">棒1</text><text x=\"290\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">棒2</text><text x=\"330\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B 垂直轨面向上，θ=37°</text><text x=\"215\" y=\"140\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">→ v</text></g></svg>",
+   "id": "MOCK-2025-EM-INDUCTION-DOUBLE-ROD-PHYSICS-02",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-2025-em-induction-double-rod-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2025年高中高考物理模型与方法·专题20电磁感应中的双导体棒和线框模型（教师版，夜雨聆风公开预览）一、无外力等距双棒第4题",
+   "stem": "倾角θ=37°足够长平行金属导轨间距L，两导体棒ab、cd垂直导轨，磁场垂直导轨平面向上、磁感应强度B。给ab沿导轨向下初速度v0，两棒质量均为m、电阻均为R，与导轨动摩擦因数μ=0.75，导轨电阻不计，接触良好。（1）两棒最终速度；（2）回路焦耳热Q；（3）ab运动前两棒相距L0，保证不相撞的L0最小值。（sin37°=0.6，cos37°=0.8）",
+   "subject": "物理",
+   "tags": [
+    "双导体棒",
+    "倾斜导轨",
+    "电荷量"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "a下滑速度√(2gh)=6m/s，等质量弹性碰撞交换速度，a停、b以6m/s进入磁场。b、c系统动量守恒3×6=3vb+1.5vc；加速度正比于相对速度vb−vc，减半时vb−vc=3，解得vb=5m/s。最终共速v=18/4.5=4m/s，焦耳热=½·3·36−½·4.5·16=18J。",
+   "answer": "(1)a为0、b为6m/s；(2)5m/s；(3)18J",
+   "checkpointTags": [
+    "双杆模型",
+    "弹性碰撞及其规律",
+    "电磁感应中的能量转化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 80 H380 M50 200 H380 M120 65 V215 M290 65 V215\" stroke-width=\"2.4\"/><text x=\"150\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"150\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"195\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"195\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"240\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"240\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"285\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"285\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"330\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"330\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"120\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">棒1</text><text x=\"290\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">棒2</text><text x=\"330\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B 竖直向上</text><text x=\"215\" y=\"140\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">→ v</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 80 H380 M50 200 H380 M120 65 V215 M290 65 V215\" stroke-width=\"2.4\"/><text x=\"150\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"150\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"195\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"195\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"240\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"240\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"285\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"285\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"330\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"330\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"120\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">棒1</text><text x=\"290\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">棒2</text><text x=\"330\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B 竖直向上</text><text x=\"215\" y=\"140\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">→ v</text></g></svg>",
+   "id": "MOCK-2025-EM-INDUCTION-DOUBLE-ROD-PHYSICS-03",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-2025-em-induction-double-rod-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2025年高中高考物理模型与方法·专题20电磁感应中的双导体棒和线框模型（教师版，夜雨聆风公开预览）一、无外力等距双棒第7题",
+   "stem": "左侧圆弧光滑导轨与右侧足够长平行水平光滑导轨平滑连接，导轨电阻不计。金属棒b、c静止在水平导轨上并与导轨垂直，虚线de右侧有竖直向上足够大匀强磁场。绝缘棒a垂直圆弧导轨由静止释放，释放位置与水平导轨高度差h=1.8m，与静止在de处的金属棒b弹性碰撞，b进入磁场后未与c碰撞。a、b质量均为m=3kg，c质量为b一半，g=10m/s²。（1）a与b碰后瞬间速度；（2）b加速度为最大加速度一半时b速度；（3）b、c总焦耳热。",
+   "subject": "物理",
+   "tags": [
+    "弹性碰撞",
+    "双导体棒",
+    "焦耳热"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "动量守恒mv0=2mv共，v共=v0/2，电能=½mv0²−½·2m(v0/2)²=mv0²/4。初始电动势Blv0、电流Blv0/(2R)，a=BIl/m=B²l²v0/(2mR)；cd为0.8v0时ab为0.2v0，相对速度0.6v0，a=0.6倍初始值。相对位移由动量定理与q=BlΔx/(2R)得Δx=mRv0/(B²l²)，最大距离d+Δx。",
+   "answer": "(1)mv0²/4；(2)B²l²v0/(2mR)，0.3B²l²v0/(mR)；(3)d+mRv0/(B²l²)",
+   "checkpointTags": [
+    "双杆模型",
+    "感应电流与电荷量计算",
+    "安培力的冲量与动量观点"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 80 H380 M50 200 H380 M120 65 V215 M290 65 V215\" stroke-width=\"2.4\"/><text x=\"150\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"150\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"195\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"195\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"240\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"240\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"285\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"285\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"330\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"330\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"120\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">棒1</text><text x=\"290\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">棒2</text><text x=\"330\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B ⊙/⊗</text><text x=\"215\" y=\"140\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">→ v</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 80 H380 M50 200 H380 M120 65 V215 M290 65 V215\" stroke-width=\"2.4\"/><text x=\"150\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"150\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"195\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"195\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"240\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"240\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"285\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"285\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"330\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"330\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"120\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">棒1</text><text x=\"290\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">棒2</text><text x=\"330\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B ⊙/⊗</text><text x=\"215\" y=\"140\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">→ v</text></g></svg>",
+   "id": "MOCK-2025-EM-INDUCTION-DOUBLE-ROD-PHYSICS-04",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-2025-em-induction-double-rod-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2025年高中高考物理模型与方法·专题20电磁感应中的双导体棒和线框模型（教师版，夜雨聆风公开预览）一、无外力等距双棒第9题",
+   "stem": "磁感应强度B的匀强磁场区域内，水平面内两根固定足够长平行金属导轨，导体棒ab、cd平放其上、彼此平行相距d，构成矩形回路。导轨间距l，两棒质量均为m、电阻均为R，导轨电阻可忽略，无摩擦滑动。初始ab静止，给cd向右初速度v0。（1）开始到最终稳定电路产生的电能；（2）cd开始运动的加速度与cd速度减为0.8v0时的加速度；（3）两棒最大距离。",
+   "subject": "物理",
+   "tags": [
+    "双导体棒",
+    "电荷量",
+    "最大距离"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "撤力时F=BIL、I=BLv/(2R)，cd最大速度v=2FR/(B²L²)。之后两棒受向左安培力，总动量先减小；速度大小相等时电动势为零，之后反向匀速、距离一直增大，A对B错。ab加速度为cd两倍，速度变化量为cd两倍，得ab最大速度4FR/(3B²L²)，C对；D的焦耳热数值与能量守恒不符。选AC。（C、D选项公式据解析重构）",
+   "answer": "AC",
+   "checkpointTags": [
+    "双杆模型",
+    "单杆切割模型（恒力作用）",
+    "安培力的冲量与动量观点"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 80 H380 M50 200 H380 M120 65 V215 M290 65 V215\" stroke-width=\"2.4\"/><text x=\"150\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"150\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"195\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"195\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"240\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"240\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"285\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"285\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"330\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"330\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"120\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">棒1</text><text x=\"290\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">棒2</text><text x=\"330\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">左 B 向下 / 右 B 向上</text><text x=\"215\" y=\"140\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">→ v</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 80 H380 M50 200 H380 M120 65 V215 M290 65 V215\" stroke-width=\"2.4\"/><text x=\"150\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"150\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"195\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"195\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"240\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"240\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"285\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"285\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"330\" y=\"105\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"330\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">×</text><text x=\"120\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">棒1</text><text x=\"290\" y=\"50\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">棒2</text><text x=\"330\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">左 B 向下 / 右 B 向上</text><text x=\"215\" y=\"140\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">→ v</text></g></svg>",
+   "id": "MOCK-2025-EM-INDUCTION-DOUBLE-ROD-PHYSICS-05",
+   "no": "5",
+   "options": [
+    "A. 撤掉恒力后两棒总动量先减小后不变",
+    "B. 两棒距离先增大最后保持不变",
+    "C. ab最大速度为4FR/(3B²L²)",
+    "D. cd从开始到速度最大回路焦耳热为2F²R/(B⁴L⁴)"
+   ],
+   "paperId": "mock-2025-em-induction-double-rod-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2025年高中高考物理模型与方法·专题20电磁感应中的双导体棒和线框模型（教师版，夜雨聆风公开预览）二、有外力等距双棒第1题",
+   "stem": "两足够长光滑平行金属导轨固定在同一水平面，虚线左侧磁场竖直向下、右侧竖直向上，磁感应强度大小均为B，导体棒ab、cd垂直导轨静止放置。保持ab静止，对cd施加水平向右恒力F，cd加速度变为0时立即撤去恒力并释放ab。导轨间距L，ab质量m、电阻R，cd质量2m、电阻R，其余电阻不计。正确的是（多选）",
+   "subject": "物理",
+   "tags": [
+    "有外力双棒",
+    "反向磁场",
+    "动量"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "匀速进入Ⅰ与匀速离开Ⅱ均满足mg=B²L²v/R，速度相同，A错。刚进入Ⅱ时上下两边都切割，电动势2BLv、安培力4mg，合力向上3mg，加速度3g向上，B错。由能量守恒与动能定理联立，进入Ⅱ过程焦耳热为mgH，C对；D数值不符。选C。（选项据原题解析重构，原题另有一正确项为时间表达式，预览公式未转出故本题改单选并明示）",
+   "answer": "C",
+   "checkpointTags": [
+    "线框进出磁场问题",
+    "电磁感应中的能量转化",
+    "导体棒切割磁感线"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"150\" y=\"40\" width=\"120\" height=\"90\"/><rect x=\"90\" y=\"150\" width=\"240\" height=\"45\" stroke-dasharray=\"6 4\"/><rect x=\"90\" y=\"215\" width=\"240\" height=\"45\" stroke-dasharray=\"6 4\"/><text x=\"360\" y=\"175\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Ⅰ 宽L</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Ⅱ 宽H</text><text x=\"210\" y=\"30\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">线框 L</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"150\" y=\"40\" width=\"120\" height=\"90\"/><rect x=\"90\" y=\"150\" width=\"240\" height=\"45\" stroke-dasharray=\"6 4\"/><rect x=\"90\" y=\"215\" width=\"240\" height=\"45\" stroke-dasharray=\"6 4\"/><text x=\"360\" y=\"175\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Ⅰ 宽L</text><text x=\"360\" y=\"240\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Ⅱ 宽H</text><text x=\"210\" y=\"30\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">线框 L</text></g></svg>",
+   "id": "MOCK-2025-EM-INDUCTION-DOUBLE-ROD-PHYSICS-06",
+   "no": "6",
+   "options": [
+    "A. 线框离开区域Ⅱ速度大于匀速进入区域Ⅰ速度",
+    "B. 线框刚进入区域Ⅱ时加速度大小为g、方向竖直向上",
+    "C. 线框进入区域Ⅱ过程产生的焦耳热为mgH",
+    "D. 线框进入区域Ⅱ过程产生的焦耳热为2mgH"
+   ],
+   "paperId": "mock-2025-em-induction-double-rod-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2025年高中高考物理模型与方法·专题20电磁感应中的双导体棒和线框模型（教师版，夜雨聆风公开预览）四、线框模型第7题（选项重构）",
+   "stem": "边长L、质量m、总电阻R的正方形导线框自磁场上方自由下落。区域Ⅰ、Ⅱ匀强磁场磁感应强度均为B，宽度分别为L、H且H>L（图转述：两区域上下排列）。线框恰好匀速进入区域Ⅰ，一段时间后又恰好匀速离开区域Ⅱ，g为重力加速度。正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "线框进出磁场",
+    "能量守恒",
+    "安培力"
+   ],
+   "type": "单选",
+   "year": 2024
+  }
+ ]
+}

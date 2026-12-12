@@ -1,0 +1,224 @@
+{
+ "answerNote": "原解析版公开预览答案与独立复算双验一致；公式图未转出而重构/跳过的小问已在题干、解析或REPORT.md明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-2024-resistance-methods-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 48,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "Rx约15Ω、电流可达约100mA量级选A1；满偏时Rx两端电压约1.5V量级选3V表D。电流表内阻已知，内接时U=I(Rx+rA1)，可修正无系统误差；需从零多测数据且变阻器阻值小，用分压。Rx=U/I−rA1=U/I−12Ω。",
+   "answer": "A；D；内接；分压；U/I−12Ω",
+   "checkpointTags": [
+    "伏安法内接法与外接法的选择判据",
+    "内接法与外接法的误差及修正方法",
+    "滑动变阻器限流接法与分压接法的选择判据",
+    "器材选择"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Rx</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V 并联于 Rx+A 两端</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Rx</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V 并联于 Rx+A 两端</text></g></svg>",
+   "id": "MOCK-2024-RESISTANCE-METHODS-PHYSICS-01",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-2024-resistance-methods-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮大单元综合复习导学练·专题55测量电阻常用的六种方法（解析版，夜雨聆风公开预览）例1",
+   "stem": "设计测量电阻电路，待测电阻Rx阻值约为15Ω，要求用U-I图像处理数据，滑动变阻器可在较大范围调节。器材：A.电流表A1量程100mA、内阻12Ω；B.电流表A2量程2mA、内阻200Ω；C.电压表V1量程10V、内阻约15kΩ；D.电压表V2量程3V、内阻约10kΩ；E.保护电阻R0约20Ω；F.滑动变阻器总阻值10Ω；G.电池组电动势12V、内阻很小；H.开关导线。（1）电流表、电压表应选____、____（填字母）；（2）电流表采用____（内接/外接）法，滑动变阻器采用____（分压/限流）接法；（3）选一组数据U、I计算Rx，表达式Rx=____。",
+   "subject": "物理",
+   "tags": [
+    "伏安法测电阻",
+    "内接法修正",
+    "分压接法"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "半偏时G与电阻箱并联且电流近似相等，故Rg≈98.5Ω。电动势与限流电阻越大，闭合S2后总电流变化相对越小。实际上总电阻减小、总电流增大，电阻箱支路电流大于G支路，电阻箱阻值小于Rg，测量值偏小。",
+   "answer": "滑动变阻器滑片位置；98.5；B；R2；小于",
+   "checkpointTags": [
+    "半偏法测电流表内阻",
+    "电阻测量方法的选择与比较类问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R 限流</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">G</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S1</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S2 与电阻箱并联 G</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R 限流</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">G</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S1</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S2 与电阻箱并联 G</text></g></svg>",
+   "id": "MOCK-2024-RESISTANCE-METHODS-PHYSICS-02",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-2024-resistance-methods-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮大单元综合复习导学练·专题55测量电阻常用的六种方法（解析版，夜雨聆风公开预览）例4",
+   "stem": "用半偏法测电流表G内阻：断开S2、闭合S1调节滑动变阻器使G满偏；保持S1闭合及____不变，闭合S2调节电阻箱使G半偏，读出电阻箱阻值98.5Ω，则G内阻约为____Ω。为减小误差，电源应选电动势较大的____（A/B），滑动变阻器应选阻值较大的____（R1/R2）。测量值____真实值（大于/小于/等于）。",
+   "subject": "物理",
+   "tags": [
+    "半偏法",
+    "电流表内阻",
+    "误差分析"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "等效替代法中两次电流相同、其余电路不变，故Rx=R0。方法二为电流表内接，U/I=Rx+RA，测量值偏大，真实值U/I−RA。",
+   "answer": "b；R0；U/I；偏大；U/I−RA",
+   "checkpointTags": [
+    "替代法测电阻",
+    "内接法与外接法的误差及修正方法",
+    "金属温度计与热敏电阻、光敏电阻的应用原理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">滑片 b 端阻值最大</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S1</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S2: 1 光敏电阻 / 2 电阻箱</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">滑片 b 端阻值最大</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S1</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S2: 1 光敏电阻 / 2 电阻箱</text></g></svg>",
+   "id": "MOCK-2024-RESISTANCE-METHODS-PHYSICS-03",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-2024-resistance-methods-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮大单元综合复习导学练·专题55测量电阻常用的六种方法（解析版，夜雨聆风公开预览）例6",
+   "stem": "用两种方法测光敏电阻（图转述：电源、滑动变阻器、电流表串联，单刀双掷开关S2接1时接入光敏电阻并有电压表测其电压，接2时接入电阻箱R0）。方法一：S2扳到1、电阻箱调到最大，闭合S1前滑片滑到阻值最大端____（a/b）；调节滑片使电流表示数I0，S2扳到2、保持滑片不变调节电阻箱使电流仍为I0，记录R0，则光敏电阻阻值为____。方法二：S2扳到1，记录电压表、电流表示数U、I，测量值为____，与真实值相比____（偏大/偏小）；已知电流表内阻RA，真实值为____。",
+   "subject": "物理",
+   "tags": [
+    "等效替代法",
+    "光敏电阻",
+    "内接法误差"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "欧姆挡换挡/测量前欧姆调零。桥路只需判零且电流可反向，选中央零刻度灵敏电流表。平衡时Rx/R=BD/AD=75/25=3，Rx=150Ω。两次平衡Rx/R1=R2/Rx（比例互换），得Rx=√(R1R2)，可消除电阻丝不均匀误差。",
+   "answer": "欧姆调零；C；150；√(R1R2)",
+   "checkpointTags": [
+    "利用多用电表欧姆挡粗测与伏安法精测的组合流程",
+    "机械调零与欧姆调零的区别、欧姆调零的时机",
+    "电阻测量方法的选择与比较类问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R=50Ω</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">M</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">AB 电阻丝 D 点桥路</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R=50Ω</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">M</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">AB 电阻丝 D 点桥路</text></g></svg>",
+   "id": "MOCK-2024-RESISTANCE-METHODS-PHYSICS-04",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-2024-resistance-methods-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮大单元综合复习导学练·专题55测量电阻常用的六种方法（解析版，夜雨聆风公开预览）例8",
+   "stem": "电桥测电阻：（1）用多用电表欧姆挡粗测，选用某倍率测量前应进行____，示数读得140Ω。（2）精确测量电路中定值电阻R=50Ω，AB为长1m均匀电阻丝，鳄鱼夹D可移动，电表M接在桥路中。①M应选：A.零刻度在左侧的电压表 B.零刻度在中央的电压表 C.灵敏度高的电流表、零刻度在中央、无需准确读数 D.灵敏度高的电流表、零刻度在左侧。②移动鳄鱼夹至M示数为零，AD长25.00cm，则待测电阻为____Ω。③将R换成电阻箱，平衡时阻值R1；交换电阻箱与待测电阻位置、保持滑片与鳄鱼夹不变，再平衡时阻值R2，则待测电阻为____。",
+   "subject": "物理",
+   "tags": [
+    "电桥法",
+    "多用电表",
+    "误差消除"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "并联半偏电阻与Rg同量级选小电阻箱乙，限流R选大电阻箱甲使总电流近似不变。普通半偏法总电流增大，R′<Rg偏小。改进法保持总电流不变，半偏时两支路电流严格相等，故R′=Rg，无系统误差。",
+   "answer": "乙；甲；偏小；相等",
+   "checkpointTags": [
+    "半偏法测电流表内阻",
+    "电阻测量方法的选择与比较类问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R（甲）</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R′（乙）并联</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R（甲）</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R′（乙）并联</text></g></svg>",
+   "id": "MOCK-2024-RESISTANCE-METHODS-PHYSICS-05",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-2024-resistance-methods-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮大单元综合复习导学练·专题55测量电阻常用的六种方法（解析版，夜雨聆风公开预览）综合提升4",
+   "stem": "测电流表内阻电路（图转述：电源、开关、可变电阻R与电流表串联，另一可变电阻R′经开关与电流表并联）：电阻箱甲最大阻值大、乙最大阻值小。步骤：断开两开关将R调最大；合上主开关调R使电流表满偏；合上并联支路开关调R′使电流表半偏，则Rg≈R′。（1）R′应选____（甲/乙），R应选____（甲/乙）；（2）测量值与真实值相比____；（3）改进电路：先满偏，再切换使R′接入并同时调节R与R′、保持干路总电流不变且电流表半偏，此时测量值与真实值相比____。",
+   "subject": "物理",
+   "tags": [
+    "半偏法改进",
+    "电流表内阻"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "满偏3V、现2V，近似总电压不变则R2分压1V，电流相同得RV=2R0。实际上接入R2后总电压升高，R2实际分压大于1V，故2R0>RV。分压选小变阻器甲、电源电动势大误差小选E2。改进法保持总电压严格不变，半偏时RV=R2，无系统误差。",
+   "answer": "R1；R2；2R0；＞；甲；E2；＝",
+   "checkpointTags": [
+    "半偏法测电流表内阻",
+    "电阻测量方法的选择与比较类问题",
+    "改装为电压表"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R1 分压</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R2 串联</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R1 分压</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R2 串联</text></g></svg>",
+   "id": "MOCK-2024-RESISTANCE-METHODS-PHYSICS-06",
+   "no": "6",
+   "options": [],
+   "paperId": "mock-2024-resistance-methods-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮大单元综合复习导学练·专题55测量电阻常用的六种方法（解析版，夜雨聆风公开预览）综合提升5",
+   "stem": "测电压表V（量程3V、内阻约几千欧）内阻：滑动变阻器甲最大阻值小、乙最大阻值大，电阻箱R2最大9999.9Ω，电源E1约4V、E2约10V。图甲为分压电路串联电阻箱R2。步骤：R2为零时调R1使V满偏；断开短路R2的开关S2，保持____不变、调节____使V示数2.00V，记录R2=R0。则测得RV=____，与真实值相比____RV（＞/＝/＜）；R1选____，电源选____。图乙改进法另用标准电压表V0监测总电压，断开S2后调R1、R2使V半偏且V0读数不变，记录R2，则测量值____RV。",
+   "subject": "物理",
+   "tags": [
+    "半偏法",
+    "电压表内阻",
+    "电表改装"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "电压等效替代：两次电压相同、其余条件不变，被测电阻与电阻箱等效，Rx=R0=620.0Ω。电阻箱量程须覆盖Rx才能等效替代。",
+   "answer": "a；仍为U；620.0Ω；否则无法调到与Rx等效的阻值",
+   "checkpointTags": [
+    "替代法测电阻",
+    "电阻测量方法的选择与比较类问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R 分压</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S1/S2</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Rx / R0</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R 分压</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S1/S2</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Rx / R0</text></g></svg>",
+   "id": "MOCK-2024-RESISTANCE-METHODS-PHYSICS-07",
+   "no": "7",
+   "options": [],
+   "paperId": "mock-2024-resistance-methods-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮大单元综合复习导学练·专题55测量电阻常用的六种方法（解析版，夜雨聆风公开预览）综合提升7",
+   "stem": "等效替代法测未知电阻Rx（图转述：滑动变阻器R分压，电压表测被测支路电压，S1接Rx、S2接电阻箱R0）：（1）连好电路，R0调至最大，滑片P置于阻值最大端____（a/b）；（2）闭合S1调节滑片使电压表示数U；（3）断开S1、闭合S2，保持滑片不变，调节电阻箱使电压表示数____；（4）此时电阻箱示数620.0Ω，则Rx=____；（5）要求电阻箱最大电阻大于Rx，原因是____。",
+   "subject": "物理",
+   "tags": [
+    "等效替代法",
+    "电压等效"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "电流1→2说明结点1电势高于结点2；减小电阻箱阻值可降低其分压并抬高结点2电势至平衡。比值数量级越小，平衡时电阻箱读数越大，电阻箱最小分度造成的相对误差越小，选A。（原题第（3）小问公式符号在公开预览中未转出，本题跳过该小问，见REPORT）",
+   "answer": "减小；A",
+   "checkpointTags": [
+    "电阻测量方法的选择与比较类问题",
+    "利用多用电表欧姆挡粗测与伏安法精测的组合流程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电桥</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">μA</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">结点1—微安表—结点2</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电桥</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">μA</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">结点1—微安表—结点2</text></g></svg>",
+   "id": "MOCK-2024-RESISTANCE-METHODS-PHYSICS-08",
+   "no": "8",
+   "options": [],
+   "paperId": "mock-2024-resistance-methods-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮大单元综合复习导学练·专题55测量电阻常用的六种方法（解析版，夜雨聆风公开预览）综合提升8",
+   "stem": "Cu50铜电阻阻值在−50℃~150℃与温度t线性相关。用电桥电路测其阻值随温度变化：多用电表粗测得25Ω；连接电桥（保护电阻、定值电阻、电阻箱、微安表），将铜电阻置于加热炉，调节电阻箱使微安表示数为零，记录电阻箱阻值；改变温度重复。（1）某温度下微安表中有电流从结点1流向结点2，应将电阻箱阻值____（减小/增大）使电桥平衡；（2）为使温度测量尽可能准确，定值电阻比值应选数量级____：A.最小一档 B.10 C.最大一档（原题三档数量级，选使电阻箱读数最大、相对误差最小者）。",
+   "subject": "物理",
+   "tags": [
+    "电桥法",
+    "铜电阻",
+    "温度传感器"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  }
+ ]
+}

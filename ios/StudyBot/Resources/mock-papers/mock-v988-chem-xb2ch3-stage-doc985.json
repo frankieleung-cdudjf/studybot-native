@@ -1,0 +1,183 @@
+{
+ "answerNote": "公开预览解析版含答案，逐题独立复算与原答案双验一致收录第1-5题；第1题CsCl晶胞按题干转述figureSvg重绘（非原图）；第6题填空且预览截断跳过。推定每题3分、25分钟明示。",
+ "paper": {
+  "duration": 25,
+  "id": "mock-v988-chem-xb2ch3-stage-doc985",
+  "province": "全国",
+  "subject": "化学",
+  "totalScore": 15,
+  "year": 2021
+ },
+ "questions": [
+  {
+   "analysis": "双验：原答案A；独立复算：NaCl为离子晶体不存在NaCl分子，A不正确；NaCl配位数6、CsCl配位数8、NaCl晶胞均摊各4个均正确。",
+   "answer": "A",
+   "checkpointTags": [
+    "离子晶体的代表结构（NaCl、CsCl、CaF₂ 的配位数）*",
+    "晶胞中粒子数的计算（均摊法：顶点 1/8、棱 1/4、面 1/2、体内 1）",
+    "四类晶体的组成、作用力与性质比较表"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"330\" viewBox=\"0 0 560 330\"><rect width=\"560\" height=\"330\" fill=\"white\"/><g stroke=\"#333\" stroke-width=\"2\" fill=\"none\"><path d=\"M140,90 L340,90 L340,270 L140,270 Z\"/><path d=\"M210,40 L410,40 L410,220 L210,220 Z\"/><path d=\"M140,90 L210,40 M340,90 L410,40 M340,270 L410,220 M140,270 L210,220\"/></g><g fill=\"#2563eb\"><circle cx=\"140\" cy=\"90\" r=\"10\"/><circle cx=\"340\" cy=\"90\" r=\"10\"/><circle cx=\"140\" cy=\"270\" r=\"10\"/><circle cx=\"340\" cy=\"270\" r=\"10\"/><circle cx=\"210\" cy=\"40\" r=\"10\"/><circle cx=\"410\" cy=\"40\" r=\"10\"/><circle cx=\"210\" cy=\"220\" r=\"10\"/><circle cx=\"410\" cy=\"220\" r=\"10\"/></g><circle cx=\"275\" cy=\"155\" r=\"16\" fill=\"#dc2626\"/><text x=\"120\" y=\"305\" font-size=\"15\">CsCl型晶胞示意：Cl⁻位于8个顶点，Cs⁺位于体心（按题干转述重绘，非原图）</text><text x=\"292\" y=\"160\" font-size=\"15\">Cs⁺</text><text x=\"418\" y=\"45\" font-size=\"15\">Cl⁻</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"330\" viewBox=\"0 0 560 330\"><rect width=\"560\" height=\"330\" fill=\"white\"/><g stroke=\"#333\" stroke-width=\"2\" fill=\"none\"><path d=\"M140,90 L340,90 L340,270 L140,270 Z\"/><path d=\"M210,40 L410,40 L410,220 L210,220 Z\"/><path d=\"M140,90 L210,40 M340,90 L410,40 M340,270 L410,220 M140,270 L210,220\"/></g><g fill=\"#2563eb\"><circle cx=\"140\" cy=\"90\" r=\"10\"/><circle cx=\"340\" cy=\"90\" r=\"10\"/><circle cx=\"140\" cy=\"270\" r=\"10\"/><circle cx=\"340\" cy=\"270\" r=\"10\"/><circle cx=\"210\" cy=\"40\" r=\"10\"/><circle cx=\"410\" cy=\"40\" r=\"10\"/><circle cx=\"210\" cy=\"220\" r=\"10\"/><circle cx=\"410\" cy=\"220\" r=\"10\"/></g><circle cx=\"275\" cy=\"155\" r=\"16\" fill=\"#dc2626\"/><text x=\"120\" y=\"305\" font-size=\"15\">CsCl型晶胞示意：Cl⁻位于8个顶点，Cs⁺位于体心（按题干转述重绘，非原图）</text><text x=\"292\" y=\"160\" font-size=\"15\">Cs⁺</text><text x=\"418\" y=\"45\" font-size=\"15\">Cl⁻</text></svg>",
+   "id": "mock-v988-chem-xb2ch3-stage-doc985-1",
+   "no": "1",
+   "options": [
+    "A. 1mol氯化钠中有Nₐ个NaCl分子",
+    "B. 氯化钠晶体中，每个Na⁺周围紧邻6个Cl⁻",
+    "C. 氯化铯晶体中，每个Cs⁺周围紧邻8个Cl⁻",
+    "D. 平均每个NaCl晶胞中有4个Na⁺、4个Cl⁻"
+   ],
+   "paperId": "mock-v988-chem-xb2ch3-stage-doc985",
+   "province": "全国（阶段突破练）",
+   "score": 3,
+   "source": "DOC985公开预览 https://www.doc985.com/doc/117249.html 选必二第3章阶段重点突破练(四)第1题",
+   "stem": "下面有关离子晶体的叙述中，不正确的是（　　）（CsCl型晶胞见figureSvg重绘图）",
+   "subject": "化学",
+   "tags": [
+    "选择性必修第二册 · 第三章 晶体结构与性质",
+    "离子晶体无分子",
+    "NaCl配位数",
+    "CsCl配位数",
+    "均摊法",
+    "化学",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2021
+  },
+  {
+   "analysis": "双验：原答案D；独立复算：离子间既有吸引也有排斥；F⁻半径小晶格能大熔点更高；构型还与半径比有关；熔融离子自由移动导电D正确。",
+   "answer": "D",
+   "checkpointTags": [
+    "晶格能的概念及其对离子晶体性质的影响",
+    "离子晶体的代表结构（NaCl、CsCl、CaF₂ 的配位数）*"
+   ],
+   "id": "mock-v988-chem-xb2ch3-stage-doc985-2",
+   "no": "2",
+   "options": [
+    "A. Ca²⁺与F⁻间仅存在静电吸引作用",
+    "B. F⁻的离子半径小于Cl⁻，则CaF₂的熔点低于CaCl₂",
+    "C. 阴、阳离子比为2∶1的物质，均与CaF₂晶体构型相同",
+    "D. CaF₂中的化学键为离子键，因此CaF₂在熔融状态下能导电"
+   ],
+   "paperId": "mock-v988-chem-xb2ch3-stage-doc985",
+   "province": "全国（阶段突破练）",
+   "score": 3,
+   "source": "DOC985公开预览 https://www.doc985.com/doc/117249.html 选必二第3章阶段重点突破练(四)第2题",
+   "stem": "下列关于CaF₂的表述正确的是（　　）",
+   "subject": "化学",
+   "tags": [
+    "选择性必修第二册 · 第三章 晶体结构与性质",
+    "氟化钙",
+    "晶格能与熔点",
+    "熔融导电",
+    "化学",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2021
+  },
+  {
+   "analysis": "双验：原答案C；独立复算：正四面体为AB₄型、正八面体为AB₆型，结合PCl₅组成得[PCl₄]⁺与[PCl₆]⁻且1∶1，为离子晶体固态不导电。",
+   "answer": "C",
+   "checkpointTags": [
+    "配合物的组成（中心离子、配体、配位数、内外界）",
+    "四类晶体的组成、作用力与性质比较表",
+    "晶体与非晶体的区别（自范性、熔点、各向异性、X 射线衍射）"
+   ],
+   "id": "mock-v988-chem-xb2ch3-stage-doc985-3",
+   "no": "3",
+   "options": [
+    "A. PCl₅固体是分子晶体",
+    "B. PCl₅晶体具有良好的导电性",
+    "C. PCl₅晶体由[PCl₄]⁺和[PCl₆]⁻构成，其离子数目之比为1∶1",
+    "D. PCl₅晶体由[PCl₃]²⁺和[PCl₇]²⁻构成，其离子数目之比为1∶1"
+   ],
+   "paperId": "mock-v988-chem-xb2ch3-stage-doc985",
+   "province": "全国（阶段突破练）",
+   "score": 3,
+   "source": "DOC985公开预览 https://www.doc985.com/doc/117249.html 选必二第3章阶段重点突破练(四)第3题",
+   "stem": "经X射线研究证明：PCl₅在固体状态时，由空间结构分别是正四面体和正八面体的两种离子构成，下列关于PCl₅的推断正确的是（　　）",
+   "subject": "化学",
+   "tags": [
+    "选择性必修第二册 · 第三章 晶体结构与性质",
+    "五氯化磷离子晶体",
+    "正四面体正八面体离子",
+    "配合离子",
+    "化学",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2021
+  },
+  {
+   "analysis": "双验：原答案C；独立复算：A、B低熔点为分子晶体特征，D固态导电为金属晶体特征，C高熔点易溶于水符合离子晶体。",
+   "answer": "C",
+   "checkpointTags": [
+    "四类晶体的组成、作用力与性质比较表",
+    "分子晶体的结构特点与性质（熔点低、硬度小）",
+    "金属键与金属晶体的通性（导电、导热、延展性）"
+   ],
+   "id": "mock-v988-chem-xb2ch3-stage-doc985-4",
+   "no": "4",
+   "options": [
+    "A. 熔点113℃，能溶于CS₂",
+    "B. 熔点44℃，液态不导电",
+    "C. 熔点1124℃，易溶于水",
+    "D. 熔点180℃，固态能导电"
+   ],
+   "paperId": "mock-v988-chem-xb2ch3-stage-doc985",
+   "province": "全国（阶段突破练）",
+   "score": 3,
+   "source": "DOC985公开预览 https://www.doc985.com/doc/117249.html 选必二第3章阶段重点突破练(四)第4题",
+   "stem": "具有下列性质的物质可能属于离子晶体的是（　　）",
+   "subject": "化学",
+   "tags": [
+    "选择性必修第二册 · 第三章 晶体结构与性质",
+    "由性质判晶体类型",
+    "离子晶体熔点",
+    "化学",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2021
+  },
+  {
+   "analysis": "双验：原答案B；独立复算：MgO电荷数大、离子间距小晶格能最大熔点最高，NaF间距小于NaI熔点更高，故③>①>②。注：原表MgO电荷数印作3疑为印刷错误，按Mg²⁺/O²⁻电荷数2复算结论不变，明示保留。",
+   "answer": "B",
+   "checkpointTags": [
+    "晶格能的概念及其对离子晶体性质的影响",
+    "四类晶体的组成、作用力与性质比较表"
+   ],
+   "id": "mock-v988-chem-xb2ch3-stage-doc985-5",
+   "no": "5",
+   "options": [
+    "A. ①>②>③",
+    "B. ③>①>②",
+    "C. ③>②>①",
+    "D. ②>①>③"
+   ],
+   "paperId": "mock-v988-chem-xb2ch3-stage-doc985",
+   "province": "全国（阶段突破练）",
+   "score": 3,
+   "source": "DOC985公开预览 https://www.doc985.com/doc/117249.html 选必二第3章阶段重点突破练(四)第5题",
+   "stem": "NaF、NaI、MgO均为离子化合物，根据下列数据，这三种化合物的熔点高低顺序是（　　）物质：①NaF、②NaI、③MgO；离子电荷数依次为1、1、3（原文表格如此，MgO阳离子电荷数应为2，见解析明示）；(r阳＋r阴)×10⁻¹⁰m依次为2.31、3.18、2.10。",
+   "subject": "化学",
+   "tags": [
+    "选择性必修第二册 · 第三章 晶体结构与性质",
+    "熔点比较",
+    "晶格能",
+    "离子间距",
+    "化学",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2021
+  }
+ ]
+}

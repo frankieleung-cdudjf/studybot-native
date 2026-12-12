@@ -1,0 +1,303 @@
+{
+ "answerNote": "原解析版公开预览答案与独立复算双验一致；公式图未转出而重构/跳过的小问已在题干、解析或REPORT.md明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-2024-momentum-energy-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 60,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "工人自由下落5m速度v=√(2gL)=10m/s，质量60kg。缓冲过程动量定理(mg−F)t=0−mv，F=mg+mv/t=600+600=1200N，由牛顿第三定律安全带受力1200N。",
+   "answer": "1200N",
+   "checkpointTags": [
+    "动量定理的内容与应用流程",
+    "缓冲与增力：动量定理的生活应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M210 40 V150\"/><circle cx=\"210\" cy=\"175\" r=\"18\"/><path d=\"M210 193 V240 M185 215 H235\"/><text x=\"250\" y=\"100\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">L=5m</text><text x=\"210\" y=\"265\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">缓冲 t=1s</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M210 40 V150\"/><circle cx=\"210\" cy=\"175\" r=\"18\"/><path d=\"M210 193 V240 M185 215 H235\"/><text x=\"250\" y=\"100\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">L=5m</text><text x=\"210\" y=\"265\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">缓冲 t=1s</text></g></svg>",
+   "id": "MOCK-2024-MOMENTUM-ENERGY-PHYSICS-01",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-2024-momentum-energy-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理压轴题·压轴题04用动量和能量的观点解题（解析版，夜雨聆风公开预览）01动量定理第1题",
+   "stem": "高空作业工人重600N，系长L=5m安全带，不慎跌落时安全带缓冲时间t=1s，g取10m/s²。安全带受的平均冲力是多少？",
+   "subject": "物理",
+   "tags": [
+    "动量定理",
+    "缓冲"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "Δt内喷出质量Δm=ρSv0Δt，单位时间ρv0S。设水到达玩具速度v，动量定理FΔt=Δm·v，悬停F=Mg，得v=Mg/(ρSv0)；由v²=v0²−2gh得h=(v0²−v²)/(2g)。",
+   "answer": "(1)ρv0S；(2)(v0²−[Mg/(ρSv0)]²)/(2g)",
+   "checkpointTags": [
+    "流体问题：连续介质的冲击力",
+    "动量定理的内容与应用流程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M190 250 V120 M230 250 V120 M150 110 H270\"/><rect x=\"170\" y=\"75\" width=\"80\" height=\"30\" fill=\"#fff\"/><text x=\"210\" y=\"65\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">玩具 M</text><text x=\"290\" y=\"190\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">v0 ↑</text><text x=\"210\" y=\"270\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">喷口 S</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M190 250 V120 M230 250 V120 M150 110 H270\"/><rect x=\"170\" y=\"75\" width=\"80\" height=\"30\" fill=\"#fff\"/><text x=\"210\" y=\"65\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">玩具 M</text><text x=\"290\" y=\"190\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">v0 ↑</text><text x=\"210\" y=\"270\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">喷口 S</text></g></svg>",
+   "id": "MOCK-2024-MOMENTUM-ENERGY-PHYSICS-02",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-2024-momentum-energy-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理压轴题·压轴题04用动量和能量的观点解题（解析版，夜雨聆风公开预览）02流体问题第2题",
+   "stem": "喷泉水柱将质量M卡通玩具稳定悬停空中。水从横截面积S喷口持续以速度v0竖直向上喷出，玩具底部为平板，水冲击后竖直速度变为零、水平散开，忽略空气阻力，水密度ρ、重力加速度g。求（1）单位时间喷出水的质量；（2）玩具底面相对喷口高度。",
+   "subject": "物理",
+   "tags": [
+    "流体动量定理",
+    "喷泉"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "设A碰前速度v，弹性碰撞vA=(mA−mB)/(mA+mB)v=−2v/3，vB=2mA/(mA+mB)v=v/3。A向左、B向右，A偏角大于B偏角且都小于30°。选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "弹性碰撞及其规律",
+    "一动一静的弹性碰撞结论",
+    "单摆的能量与运动分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M150 40 L190 180 M270 40 V180\"/><circle cx=\"195\" cy=\"195\" r=\"16\"/><circle cx=\"270\" cy=\"195\" r=\"16\"/><text x=\"195\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"270\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M150 40 L190 180 M270 40 V180\"/><circle cx=\"195\" cy=\"195\" r=\"16\"/><circle cx=\"270\" cy=\"195\" r=\"16\"/><text x=\"195\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"270\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text></g></svg>",
+   "id": "MOCK-2024-MOMENTUM-ENERGY-PHYSICS-03",
+   "no": "3",
+   "options": [
+    "A. A静止，B向右，最大偏角小于30°",
+    "B. A向左，B向右，最大偏角等于30°",
+    "C. A向左，B向右，A最大偏角大于B且都小于30°",
+    "D. A向左，B向右，两球最大偏角相等且都小于30°"
+   ],
+   "paperId": "mock-2024-momentum-energy-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理压轴题·压轴题04用动量和能量的观点解题（解析版，夜雨聆风公开预览）03弹性碰撞第3题",
+   "stem": "A、B两个等长细线悬挂的大小可忽略小球，mB=5mA，B静止，拉起A使细线与竖直方向偏角30°，由静止释放，最低点A与B弹性碰撞，不计空气阻力。碰后运动正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "弹性碰撞",
+    "单摆"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "C、D动量守恒2×3=3v，v=2m/s；能量μm3gL=½·2·9−½·3·4=3J，L=0.75m。C与轨道粘后速度(1×2)/4=0.5m/s；D与轨道+C系统水平动量守恒，最高点共速1m/s，能量差1.5J=m3gh，h=0.075m。",
+   "answer": "(1)0.75m；(2)0.075m",
+   "checkpointTags": [
+    "滑块—木板模型",
+    "完全非弹性碰撞与动能损失",
+    "动量—能量综合问题的分析方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 220 H380 M60 220 C60 140 120 110 170 220\"/><rect x=\"220\" y=\"195\" width=\"130\" height=\"18\" fill=\"#fff\"/><rect x=\"320\" y=\"170\" width=\"28\" height=\"25\" fill=\"#fff\"/><text x=\"285\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">木板 C</text><text x=\"335\" y=\"160\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">D →</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 220 H380 M60 220 C60 140 120 110 170 220\"/><rect x=\"220\" y=\"195\" width=\"130\" height=\"18\" fill=\"#fff\"/><rect x=\"320\" y=\"170\" width=\"28\" height=\"25\" fill=\"#fff\"/><text x=\"285\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">木板 C</text><text x=\"335\" y=\"160\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">D →</text></g></svg>",
+   "id": "MOCK-2024-MOMENTUM-ENERGY-PHYSICS-04",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-2024-momentum-energy-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理压轴题·压轴题04用动量和能量的观点解题（解析版，夜雨聆风公开预览）04完全非弹性碰撞第4题",
+   "stem": "光滑水平地面静置质量m1=3kg、R=0.5m竖直光滑圆弧轨道AB，B为最低点；右侧地面静置质量m2=1kg木板C，上表面粗糙且与B等高。质量m3=2kg小滑块D以v0=3m/s从右端滑上C，滑到C左端时C、D恰达共同速度，此后C与B碰撞并粘在一起。D与C动摩擦因数μ=0.2，g=10m/s²。求（1）木板C长度；（2）D沿圆弧轨道上升最大高度。",
+   "subject": "物理",
+   "tags": [
+    "滑块木板",
+    "完全非弹性碰撞",
+    "圆弧轨道"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "爆炸动量守恒1×6=4vB，vB=1.5m/s，总动能½·36+½·4·2.25=22.5J。A走1m时B走0.25m，A与C粘后共同速度1m/s向左，B继续向右与右挡板相距0.75m，相遇粘合前B再走0.45m，总位移0.7m。",
+   "answer": "(1)22.5J；(2)0.7m",
+   "checkpointTags": [
+    "爆炸问题",
+    "反冲现象与原理",
+    "完全非弹性碰撞与动能损失"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 210 H350 M70 160 V210 M350 160 V210\"/><rect x=\"175\" y=\"180\" width=\"30\" height=\"30\" fill=\"#fff\"/><rect x=\"215\" y=\"180\" width=\"40\" height=\"30\" fill=\"#fff\"/><text x=\"190\" y=\"170\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"235\" y=\"170\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><text x=\"210\" y=\"240\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">木板 C L=2m</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 210 H350 M70 160 V210 M350 160 V210\"/><rect x=\"175\" y=\"180\" width=\"30\" height=\"30\" fill=\"#fff\"/><rect x=\"215\" y=\"180\" width=\"40\" height=\"30\" fill=\"#fff\"/><text x=\"190\" y=\"170\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"235\" y=\"170\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><text x=\"210\" y=\"240\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">木板 C L=2m</text></g></svg>",
+   "id": "MOCK-2024-MOMENTUM-ENERGY-PHYSICS-05",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-2024-momentum-energy-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理压轴题·压轴题04用动量和能量的观点解题（解析版，夜雨聆风公开预览）05反冲爆炸第5题",
+   "stem": "光滑水平桌面长L=2m木板C质量5kg，正中央并排放小滑块A、B，mA=1kg、mB=4kg，开始静止，A、B间少量炸药爆炸后A以6m/s向左运动，任一块与挡板碰撞后粘在一起，不计摩擦与碰撞、爆炸时间。（1）爆炸后A、B总动能；（2）到A、B都与挡板碰撞为止，B相对地面位移大小。",
+   "subject": "物理",
+   "tags": [
+    "爆炸",
+    "反冲",
+    "粘合碰撞"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "子弹打车动量守恒0.02×500=2v，v=5m/s。物块到最高点时三者共速2.5m/s，能量得上升高度0.625m<R，不能到达A。回到B时由动量与能量守恒得物块速度5m/s、车速度0。弹簧势能最大时三者共速2.5m/s，μmg(L+x)+Ep=½·2·25−½·4·6.25，Ep=2.5J。",
+   "answer": "(1)不能，5m/s；(2)2.5J",
+   "checkpointTags": [
+    "子弹打木块模型",
+    "滑块—弹簧模型",
+    "滑块—斜面与圆弧轨道模型"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 220 H380 M50 220 C50 130 110 100 160 220\"/><rect x=\"160\" y=\"200\" width=\"200\" height=\"20\" fill=\"#fff\"/><text x=\"90\" y=\"110\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"165\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><text x=\"300\" y=\"190\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C 弹簧 D</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 220 H380 M50 220 C50 130 110 100 160 220\"/><rect x=\"160\" y=\"200\" width=\"200\" height=\"20\" fill=\"#fff\"/><text x=\"90\" y=\"110\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"165\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><text x=\"300\" y=\"190\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C 弹簧 D</text></g></svg>",
+   "id": "MOCK-2024-MOMENTUM-ENERGY-PHYSICS-06",
+   "no": "6",
+   "options": [],
+   "paperId": "mock-2024-momentum-energy-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理压轴题·压轴题04用动量和能量的观点解题（解析版，夜雨聆风公开预览）06综合应用第6题",
+   "stem": "光滑水平面质量M=1.98kg小车，B点右侧上表面粗糙水平轨道，左侧固定半径R=0.7m光滑圆弧轨道与水平轨道在B相切，最右端D固定轻弹簧、自然长度左端对应C点，BC距离L=0.9m。质量m=2kg小物块置于B点，车与物块静止，质量m0=20g子弹以500m/s击中小车并停留其中，物块与水平轨道动摩擦因数μ=0.5，g=10m/s²。（1）判断物块能否达到圆弧最高点A，求物块再次回到B时最大速度；（2）弹簧最大压缩量x=10cm，求弹簧最大弹性势能。",
+   "subject": "物理",
+   "tags": [
+    "子弹打木块",
+    "弹簧",
+    "圆弧轨道"
+   ],
+   "type": "实验/解答",
+   "year": 2024
+  },
+  {
+   "analysis": "第一次木板被墙挡住不动，v²=2aL，a=v²/(2L)，μ=v²/(2gL)，A、B错。设碰墙前速度v1，返回左端时与木板共速，由动量与能量得v1=√5v/2，D对；再由(kv)²−v1²=v²得k=3/2，C错。选D。（选项公式据解析重构）",
+   "answer": "D",
+   "checkpointTags": [
+    "滑块—木板模型",
+    "非弹性碰撞的能量损失计算",
+    "碰撞的可能性判断（三大原则）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 220 H360 M360 100 V220\"/><rect x=\"120\" y=\"195\" width=\"240\" height=\"20\" fill=\"#fff\"/><rect x=\"140\" y=\"170\" width=\"30\" height=\"25\" fill=\"#fff\"/><text x=\"155\" y=\"160\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">m →</text><text x=\"240\" y=\"240\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">木板 4m，L</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 220 H360 M360 100 V220\"/><rect x=\"120\" y=\"195\" width=\"240\" height=\"20\" fill=\"#fff\"/><rect x=\"140\" y=\"170\" width=\"30\" height=\"25\" fill=\"#fff\"/><text x=\"155\" y=\"160\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">m →</text><text x=\"240\" y=\"240\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">木板 4m，L</text></g></svg>",
+   "id": "MOCK-2024-MOMENTUM-ENERGY-PHYSICS-07",
+   "no": "7",
+   "options": [
+    "A. 滑块向右运动加速度大小为v²/L",
+    "B. 动摩擦因数为v²/(gL)",
+    "C. k=2",
+    "D. 滑块弹回瞬间速度大小为√5v/2"
+   ],
+   "paperId": "mock-2024-momentum-energy-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理压轴题·压轴题04用动量和能量的观点解题（解析版，夜雨聆风公开预览）单选题第1题（2024广东揭阳二模）",
+   "stem": "（2024·广东揭阳二模）光滑水平面质量4m、长L木板右端紧靠竖直墙壁不粘连，质量m滑块以水平向右速度v滑上木板左端，滑到右端时速度恰为零。现滑块以kv滑上左端，滑到右端与墙弹性碰撞以原速率弹回，刚好滑到木板左端不落下。正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "滑块木板",
+    "弹性碰撞",
+    "能量"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "系统水平动量守恒、竖直动量不守恒，B错；等质量水平分速度始终等大反向，P到达左侧最高点时Q位移R=0.4m，A对，高度与释放点相同，C错；最低点由动量与机械能守恒得vP=2m/s，D错。选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "人船模型",
+    "矢量性与分方向守恒",
+    "动量—能量综合问题的分析方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M110 80 C110 220 310 220 310 80 M50 230 H380\"/><circle cx=\"310\" cy=\"70\" r=\"14\"/><text x=\"330\" y=\"65\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">P</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">凹槽 Q R=0.4m</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M110 80 C110 220 310 220 310 80 M50 230 H380\"/><circle cx=\"310\" cy=\"70\" r=\"14\"/><text x=\"330\" y=\"65\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">P</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">凹槽 Q R=0.4m</text></g></svg>",
+   "id": "MOCK-2024-MOMENTUM-ENERGY-PHYSICS-08",
+   "no": "8",
+   "options": [
+    "A. P第一次到达凹槽左端时Q向右位移0.4m",
+    "B. P、Q系统动量守恒",
+    "C. P向左运动到最高点时高度低于释放点",
+    "D. P运动到凹槽最低点时速度为2√2m/s"
+   ],
+   "paperId": "mock-2024-momentum-energy-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理压轴题·压轴题04用动量和能量的观点解题（解析版，夜雨聆风公开预览）单选题第2题（河北沧州阶段练习）",
+   "stem": "（23-24高二下·河北沧州阶段练习）半径R=0.4m凹槽Q置于光滑水平面，小球P与凹槽Q质量均为m=1kg，将P从凹槽右侧最顶端由静止释放，一切摩擦不计，g=10m/s²。正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "凹槽",
+    "水平动量守恒",
+    "人船模型"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "弹性碰撞时A反弹速度为碰前3/5，比值5/3；一般碰撞能量损失使比值大于5/3。A能返回再碰B需碰后A速度大于B速度，得比值小于3。比值在[5/3,3)内，2与8/3可能。选BC。（C、D选项据解析范围重构）",
+   "answer": "BC",
+   "checkpointTags": [
+    "碰撞的可能性判断（三大原则）",
+    "多次碰撞与临界问题",
+    "弹性碰撞及其规律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 220 H380 M50 220 C50 130 110 100 160 220\"/><rect x=\"240\" y=\"195\" width=\"35\" height=\"25\" fill=\"#fff\"/><text x=\"180\" y=\"190\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A →</text><text x=\"257\" y=\"185\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 220 H380 M50 220 C50 130 110 100 160 220\"/><rect x=\"240\" y=\"195\" width=\"35\" height=\"25\" fill=\"#fff\"/><text x=\"180\" y=\"190\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A →</text><text x=\"257\" y=\"185\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text></g></svg>",
+   "id": "MOCK-2024-MOMENTUM-ENERGY-PHYSICS-09",
+   "no": "9",
+   "options": [
+    "A. 4",
+    "B. 2",
+    "C. 8/3",
+    "D. 4/3"
+   ],
+   "paperId": "mock-2024-momentum-energy-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理压轴题·压轴题04用动量和能量的观点解题（解析版，夜雨聆风公开预览）多选题第4题（2024河北邯郸一模）",
+   "stem": "（2024·河北邯郸一模，多选）光滑水平轨道与光滑圆弧轨道相切，小物块B在水平轨道上，A从圆弧轨道释放与B碰撞，第一次碰撞后A滑上圆弧轨道再返回与B第二次碰撞，B质量是A的4倍。A第一次碰撞前后速度大小之比可能为（ ）",
+   "subject": "物理",
+   "tags": [
+    "碰撞可能性",
+    "弹性碰撞",
+    "多次碰撞"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "A向左最大距离由Fx=½kx²得x=0.03m，A错；与甲分离时动能等于弹簧甲最大势能½kx²=0.09J，B对；A速度0.3m/s，共速0.25m/s，乙最大势能0.09−½·2.4·0.25²=0.015J，C错；由质心运动与B位移得A位移0.056m，乙最大压缩量0.036m，D对。选BD。",
+   "answer": "BD",
+   "checkpointTags": [
+    "滑块—弹簧模型",
+    "动量—能量综合问题的分析方法",
+    "动量守恒定律的内容与表达式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 100 V230 M50 180 l20 -12 l20 24 l20 -24 l20 12 M300 180 l15 -12 l15 24 l15 -24 l15 12\"/><rect x=\"135\" y=\"160\" width=\"40\" height=\"40\" fill=\"#fff\"/><rect x=\"365\" y=\"160\" width=\"40\" height=\"40\" fill=\"#fff\"/><text x=\"155\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"385\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M50 100 V230 M50 180 l20 -12 l20 24 l20 -24 l20 12 M300 180 l15 -12 l15 24 l15 -24 l15 12\"/><rect x=\"135\" y=\"160\" width=\"40\" height=\"40\" fill=\"#fff\"/><rect x=\"365\" y=\"160\" width=\"40\" height=\"40\" fill=\"#fff\"/><text x=\"155\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"385\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text></g></svg>",
+   "id": "MOCK-2024-MOMENTUM-ENERGY-PHYSICS-10",
+   "no": "10",
+   "options": [
+    "A. A向左最大距离0.015m",
+    "B. A与弹簧甲分离时动能0.09J",
+    "C. 弹簧乙最大弹性势能0.018J",
+    "D. 弹簧乙最大压缩量0.036m"
+   ],
+   "paperId": "mock-2024-momentum-energy-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理压轴题·压轴题04用动量和能量的观点解题（解析版，夜雨聆风公开预览）多选题第7题（2024福建莆田二模）",
+   "stem": "（2024·福建莆田二模，多选）劲度系数200N/m轻弹簧甲左端固定墙壁、右端刚好与静止在光滑水平面的物块A接触；劲度系数未知轻弹簧乙右端固定在静止物块B上。对A施加水平向左3N恒力F使A向左运动，速度为零时撤去F，A离开弹簧甲向右运动，从接触弹簧乙开始经0.2s将乙压缩到最短，此过程B运动距离0.02m。A、B质量2kg、0.4kg，弹簧在弹性限度内。正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "弹簧碰撞",
+    "动量守恒",
+    "质心"
+   ],
+   "type": "多选",
+   "year": 2024
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "answerNote": "原解析版公开预览答案与独立复算双验一致；公式图未转出而重构/跳过的小问已在题干、解析或REPORT.md明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-v988-closed-circuit-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 54,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "光照减弱R2增大，总电流减小，R1电压减小（电压表减小），路端及R2电压增大，R2功率增大；R2支路电流减小。电容器电压等于R2电压而增大，电荷量增加，板间场强增大，液滴向上加速。选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "程序法标准推理链",
+    "电容器两端电压等于与之并联部分的电压",
+    "电荷量 Q=CU 与电荷量变化 ΔQ=CΔU 的计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R1</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R2 与 C 并联</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R1</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R2 与 C 并联</text></g></svg>",
+   "id": "MOCK-V988-CLOSED-CIRCUIT-PHYSICS-01",
+   "no": "1",
+   "options": [
+    "A. R2的功率不变",
+    "B. 电压表、电流表示数都增大",
+    "C. 电压表示数增大，电流表示数减小",
+    "D. 电容器C所带电荷量增加，液滴向上加速运动"
+   ],
+   "paperId": "mock-v988-closed-circuit-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点39闭合电路欧姆定律及其应用（解析版，夜雨聆风公开预览）考向1（2023辽宁盘锦校考期末）",
+   "stem": "（2023秋·辽宁盘锦辽河油田第二高级中学校考期末）电路转述：电源E、内阻r，定值电阻R1串联在干路，光敏电阻R2（阻值随光照增强而减小）与平行板电容器C并联后串联，电压表测R1电压，电流表测R2支路电流，电表理想。开关S闭合后板间带电液滴静止。光照强度减小时，正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "动态分析",
+    "含容电路",
+    "光敏电阻"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "总电阻减小、干路电流增大，电容器电压（等于R3电压）减小，油滴向下，A错；R3支路电流减小而干路电流增大，故R2支路电流增大、电流表增大，滑动变阻器电压减小、电压表减小，B对；外电阻大于r且减小靠近r，输出功率增大，效率减小，C对；R1、R2功率都增大，D错。选BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "程序法标准推理链",
+    "输出功率 P出=UI 随外电阻 R 的变化规律与图像",
+    "电源效率 η=P出/P总=R/(R+r) 及其随 R 的变化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R1</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C 与 R3 并联</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R1</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C 与 R3 并联</text></g></svg>",
+   "id": "MOCK-V988-CLOSED-CIRCUIT-PHYSICS-02",
+   "no": "2",
+   "options": [
+    "A. 油滴将向上运动",
+    "B. 电压表示数变小、电流表示数变大",
+    "C. 电源输出功率逐渐增大、效率逐渐减小",
+    "D. R1消耗功率变大，R2消耗功率变小"
+   ],
+   "paperId": "mock-v988-closed-circuit-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点39闭合电路欧姆定律及其应用（解析版，夜雨聆风公开预览）基础过关8（2023湖南常德校考开学考试）",
+   "stem": "（2023秋·湖南常德津市市第一中学校考开学考试，多选）电路转述：电源E、内阻r，定值电阻R1串联干路，R2与滑动变阻器R并联支路、R3与平行板电容器并联支路再串联，电压表测滑动变阻器电压，电流表测R2支路电流，电表理想，定值电阻阻值均大于r。开关S闭合时带电油滴P在板间静止，滑片向b端移动使R接入电阻减小。正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "动态分析",
+    "含容电路",
+    "输出功率"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "AB、BC电压相等均为3.5V，两段电流相等，由R的U-I曲线得电流1.5mA时R电压2V，R=2/0.0015≈1333Ω。选BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "非线性元件的 U-I 图像",
+    "串联分压公式及应用",
+    "电源与定值电阻两图线交点的含义"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"395\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I/mA</text><text x=\"38\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U/V</text><path d=\"M60 240 C160 200 280 110 360 50\"/><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U=2V 时 I=1.5mA</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"395\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I/mA</text><text x=\"38\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U/V</text><path d=\"M60 240 C160 200 280 110 360 50\"/><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U=2V 时 I=1.5mA</text></g></svg>",
+   "id": "MOCK-V988-CLOSED-CIRCUIT-PHYSICS-03",
+   "no": "3",
+   "options": [
+    "A. R阻值约为2000Ω",
+    "B. R阻值约为1333Ω",
+    "C. 通过R电流为1.5mA",
+    "D. R两端电压为4V"
+   ],
+   "paperId": "mock-v988-closed-circuit-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点39闭合电路欧姆定律及其应用（解析版，夜雨聆风公开预览）基础过关9（2023全国模拟预测）",
+   "stem": "（2023·全国模拟预测，多选）非线性电阻R两端电压U随电流I变化关系如图乙（图转述：曲线过点U=2V、I=1.5mA），电路中R与定值电阻串联分段AB、BC，电源电动势7.0V、内阻不计。改变另一电阻使AB与BC间电压相等时，正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "非线性电阻",
+    "U-I图像",
+    "串联分压"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "U=E·Rx/(R+Rx)，Rx减小则U减小。P=E²Rx/(R+Rx)²，等效电源内阻为R，Rx=R时P最大；Rx由大于R减小到小于R，P先增大后减小。选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "最大输出功率的例外",
+    "用电器获得最大功率问题",
+    "极限法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电阻丝 ab</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">与 R 串联</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电阻丝 ab</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">与 R 串联</text></g></svg>",
+   "id": "MOCK-V988-CLOSED-CIRCUIT-PHYSICS-04",
+   "no": "4",
+   "options": [
+    "A. U不变",
+    "B. U增大",
+    "C. P减小",
+    "D. P先增大后减小"
+   ],
+   "paperId": "mock-v988-closed-circuit-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点39闭合电路欧姆定律及其应用（解析版，夜雨聆风公开预览）基础过关3（2023海南统考模拟预测）",
+   "stem": "（2023·海南统考模拟预测）电阻丝ab总电阻大于定值电阻R，滑片P可改变接入电路的电阻丝长度；电阻丝接入部分与R串联接在内阻不计的电源两端，电压表测电阻丝接入部分电压。闭合开关S，滑片P由a向b移动使接入电阻逐渐减小（初始接入电阻大于R），则电阻丝两端电压U和功率P（ ）",
+   "subject": "物理",
+   "tags": [
+    "等效电源",
+    "最大功率",
+    "动态分析"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "电路电流I=E/(R0+R总)恒定（滑片移动不改变总电阻），U=I·R下，|ΔU/Δm|∝I·(dR/dx)·(dx/dm)。减小E或增大R0使I减小；增大滑动变阻器总阻值使灵敏度减小；减小劲度系数使dx/dm增大，灵敏度提高。选ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "串联分压公式及应用",
+    "传感器的综合应用分析",
+    "程序法标准推理链"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R0+R</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V 测滑片下半部分</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R0+R</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V 测滑片下半部分</text></g></svg>",
+   "id": "MOCK-V988-CLOSED-CIRCUIT-PHYSICS-05",
+   "no": "5",
+   "options": [
+    "A. 仅减小电源电动势",
+    "B. 仅增大R0阻值",
+    "C. 仅减小弹簧劲度系数",
+    "D. 仅增大滑动变阻器接入电路的阻值"
+   ],
+   "paperId": "mock-v988-closed-circuit-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点39闭合电路欧姆定律及其应用（解析版，夜雨聆风公开预览）基础过关7（2023北京统考期末）",
+   "stem": "（2023春·北京统考期末，多选）电子秤原理：轻质托盘与竖直轻弹簧相连，定值电阻R0与滑动变阻器R串联，滑片与弹簧上端连接，无物体时滑片在R最上端，理想电压表测滑片下半部分电阻电压，示数U反映质量m；灵敏度为单位质量变化下|ΔU|。不计摩擦，弹簧在弹性限度内。会降低灵敏度的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "电子秤",
+    "灵敏度",
+    "串联分压"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "选电压表时R总接入不变、电流不变，滑片下移使上半部分电阻增大、分压增大，示数变大，A对；选电流表时接入电阻减小、电流变大，B错；电流表方案总电阻小、电流大、总功率大，不节能，C错；增大R0使电流减小、电压变化减小，灵敏度降低，D错。选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "传感器的综合应用分析",
+    "程序法标准推理链",
+    "串联分压公式及应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R+R0</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V/A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">水量↑滑片下移</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R+R0</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">V/A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">水量↑滑片下移</text></g></svg>",
+   "id": "MOCK-V988-CLOSED-CIRCUIT-PHYSICS-06",
+   "no": "6",
+   "options": [
+    "A. 选电压表，水量增多时示数变大",
+    "B. 选电流表，水量增多时示数变小",
+    "C. 选电流表比电压表更节能",
+    "D. 选电压表，增大R0可提高灵敏度"
+   ],
+   "paperId": "mock-v988-closed-circuit-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点39闭合电路欧姆定律及其应用（解析版，夜雨聆风公开预览）能力提升13（2023江苏南京统考三模）",
+   "stem": "（2023·江苏南京统考三模）补水提示器：滑动变阻器R与定值电阻R0串联，水量增加时滑片下移，电表理想，电表可接为电压表（测R滑片至最上端电压）或电流表（测干路电流，此时只有滑片以下部分接入）。正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "传感器",
+    "灵敏度",
+    "动态分析"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "温度升高热敏电阻增大，并联总电阻增大、总电流减小，灯泡电压增大而变亮，B错；热敏支路电压增大，电容器电压增大，电荷量与板间场强增大，A对、C错；加热电阻丝电流减小、功率减小，D错。选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "金属温度计与热敏电阻、光敏电阻的应用原理",
+    "电荷量 Q=CU 与电荷量变化 ΔQ=CΔU 的计算",
+    "程序法标准推理链"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">热敏电阻</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">L</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C 并联支路</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">热敏电阻</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">L</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C 并联支路</text></g></svg>",
+   "id": "MOCK-V988-CLOSED-CIRCUIT-PHYSICS-07",
+   "no": "7",
+   "options": [
+    "A. 电容器C带电荷量增大",
+    "B. 灯泡L变暗",
+    "C. 电容器C两板间场强减小",
+    "D. 加热电阻丝消耗功率增大"
+   ],
+   "paperId": "mock-v988-closed-circuit-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点39闭合电路欧姆定律及其应用（解析版，夜雨聆风公开预览）能力提升14（2023广东模拟预测）",
+   "stem": "（2023·广东模拟预测）热水器热敏电阻温度控制模拟电路转述：加热电阻丝与正温度系数热敏电阻（温度越高电阻越大）等并联，灯泡L在干路，电容器C与热敏电阻支路相关联、其电压随热敏电阻支路电压增大而增大。S闭合后温度升高时，正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "热敏电阻",
+    "含容电路",
+    "动态分析"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "R1最大时R1=U/I=2/0.1=20Ω，A对。由U=E−I(r+R2)，截距E=2.5V，斜率绝对值r+R2=5Ω，故r、R2都小于5Ω，B、C、D错。选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "电源的 U-I 图像",
+    "路端电压 U=E−Ir 与外电阻的函数关系",
+    "数据处理与有效数字、图像法求电阻"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"395\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I/A</text><text x=\"38\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U/V</text><path d=\"M90 90 L320 210\"/><text x=\"80\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">2.5V</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">斜率绝对值 5Ω</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"395\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I/A</text><text x=\"38\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">U/V</text><path d=\"M90 90 L320 210\"/><text x=\"80\" y=\"80\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">2.5V</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">斜率绝对值 5Ω</text></g></svg>",
+   "id": "MOCK-V988-CLOSED-CIRCUIT-PHYSICS-08",
+   "no": "8",
+   "options": [
+    "A. R1最大阻值20Ω",
+    "B. R2阻值5Ω",
+    "C. 电源电动势2V",
+    "D. 电源内阻5Ω"
+   ],
+   "paperId": "mock-v988-closed-circuit-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点39闭合电路欧姆定律及其应用（解析版，夜雨聆风公开预览）能力提升18（2023河北保定统考二模）",
+   "stem": "（2023·河北保定统考二模）分组实验电路：滑动变阻器R1与定值电阻R2、电源串联，电压表测R1电压、电流表测干路电流。滑片滑动记录多组数据，U-I图像为线段AB（图转述：R1最大时U=2V、I=0.1A；图线纵截距2.5V、斜率绝对值5Ω）。正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "U-I图像",
+    "闭合电路",
+    "实验数据处理"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "总电阻减小、总电流增大、路端电压减小，效率η=U/E减小，A错；R1电压增大、R2电压减小，电容器电压与电压表示数减小、电量减小，C错；总电流增大而R1支路电流减小，故电流表（R3支路）示数增大，D错。选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "电容器两端电压等于与之并联部分的电压",
+    "电源效率 η=P出/P总=R/(R+r) 及其随 R 的变化",
+    "程序法标准推理链"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R1</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C 与 R2 并联</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 220 H350 V60 H70 Z\"/><path d=\"M55 205 h30 M62 220 h16\" stroke-width=\"3\"/><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><path d=\"M150 60 l12 -14 l12 28 l12 -28 l12 14\" /><text x=\"175\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R1</text><circle cx=\"350\" cy=\"140\" r=\"20\" fill=\"#fff\"/><text x=\"350\" y=\"146\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><path d=\"M180 220 l35 -22\"/><circle cx=\"180\" cy=\"220\" r=\"3\" fill=\"#111\"/><text x=\"230\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"210\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C 与 R2 并联</text></g></svg>",
+   "id": "MOCK-V988-CLOSED-CIRCUIT-PHYSICS-09",
+   "no": "9",
+   "options": [
+    "A. 电源效率增加",
+    "B. 电压表示数减小",
+    "C. 电容器电量增加",
+    "D. 电流表示数减小"
+   ],
+   "paperId": "mock-v988-closed-circuit-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点39闭合电路欧姆定律及其应用（解析版，夜雨聆风公开预览）基础过关2（2023海南海口统考模拟预测）",
+   "stem": "（2023·海南海口统考模拟预测）电路转述：定值电阻R1、R2与滑动变阻器R3串并联，电容器与R2并联，电压表测电容器电压，电流表测R3支路电流，电源内阻不可忽略。开关S闭合，R3滑片向上滑动使接入电阻减小，稳定后与滑动前相比，正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "含容电路",
+    "动态分析",
+    "效率"
+   ],
+   "type": "单选",
+   "year": 2024
+  }
+ ]
+}

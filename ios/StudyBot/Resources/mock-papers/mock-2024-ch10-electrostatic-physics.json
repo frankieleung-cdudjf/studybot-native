@@ -1,0 +1,358 @@
+{
+ "answerNote": "原解析版公开预览答案与独立复算双验一致；公式图未转出而重构/跳过的小问已在题干、解析或REPORT.md明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-2024-ch10-electrostatic-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 66,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "E由场源决定与试探电荷无关；C由电容器本身决定与Q、U无关；点电荷场强E=kQ/r²与场源电荷量Q成正比；UAB=WAB/q，+1C电荷A→B克服静电力做功1J即WAB=−1J，UAB=−1V。选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "电场强度的定义式 E=F/q 与比值定义法",
+    "电容的定义式 C=Q/U 与比值定义法辨析",
+    "电势差与静电力做功 UAB=WAB/q"
+   ],
+   "id": "MOCK-2024-CH10-ELECTROSTATIC-PHYSICS-01",
+   "no": "1",
+   "options": [
+    "A. 由E=F/q知E与试探电荷量成反比",
+    "B. 由C=Q/U知C与Q成正比、与U成反比",
+    "C. 由E=kQ/r²知E与场源电荷量无关",
+    "D. 由UAB=WAB/q知+1C电荷A→B克服静电力做功1J时UAB=−1V"
+   ],
+   "paperId": "mock-2024-ch10-electrostatic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "高中物理《必修第三册》第十章测评（DOC985公开预览，2024-09-05发布）第1题",
+   "stem": "对电场概念及公式理解正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "电场强度",
+    "电容",
+    "电势差"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "物块远离Q，静电力减小；静电力做正功，电势能减小且减少量等于克服摩擦力做功（动能定理）。Q电性未知，不能判断M、N电势高低。选C（选错误项）。",
+   "answer": "C",
+   "checkpointTags": [
+    "静电力做功与电势能变化的关系",
+    "电场中的功能关系总结",
+    "电势的标量性、正负与高低判断"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><text x=\"90\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Q</text><text x=\"200\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">M</text><text x=\"320\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N</text><path d=\"M50 180 H380\"/><circle cx=\"90\" cy=\"150\" r=\"8\" fill=\"#111\"/><rect x=\"185\" y=\"140\" width=\"30\" height=\"20\" fill=\"#fff\"/><path d=\"M230 150 H300\"/><path d=\"M300 150 l-12 -6 v12 Z\" fill=\"#111\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><text x=\"90\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Q</text><text x=\"200\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">M</text><text x=\"320\" y=\"150\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N</text><path d=\"M50 180 H380\"/><circle cx=\"90\" cy=\"150\" r=\"8\" fill=\"#111\"/><rect x=\"185\" y=\"140\" width=\"30\" height=\"20\" fill=\"#fff\"/><path d=\"M230 150 H300\"/><path d=\"M300 150 l-12 -6 v12 Z\" fill=\"#111\"/></g></svg>",
+   "id": "MOCK-2024-CH10-ELECTROSTATIC-PHYSICS-02",
+   "no": "2",
+   "options": [
+    "A. 小物块所受静电力逐渐减小",
+    "B. 小物块电势能逐渐减小",
+    "C. M点电势一定高于N点电势",
+    "D. 电势能减少量一定等于克服摩擦力做的功"
+   ],
+   "paperId": "mock-2024-ch10-electrostatic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "高中物理《必修第三册》第十章测评（DOC985公开预览，2024-09-05发布）第2题",
+   "stem": "粗糙水平面上固定点电荷Q（图转述：Q在左，M、N在其右侧，N更远），在M点无初速释放带恒定电荷量的小物块，小物块运动到N点停止。从M到N说法错误的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "电势能",
+    "功能关系",
+    "点电荷"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "0~t0减速，静电力做负功、电势能增大；t0~3t0反向加速，静电力做正功、电势能减小，C对D错。粒子电性未知，不能判断电势高低，A错；斜率表示加速度，B点斜率绝对值最大，EB最大，B错。选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "静电力做功与电势能变化的关系",
+    "电场力做功的多种求法（W=qU、动能定理等）",
+    "电场强度与电势的辨析（场强大处电势未必高）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"395\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t</text><text x=\"38\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">v</text><path d=\"M70 210 C150 160 190 150 230 150 C300 150 350 90 380 60\"/><path d=\"M60 150 H390\" stroke-dasharray=\"4 4\"/><text x=\"230\" y=\"175\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t0 B</text><text x=\"360\" y=\"175\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">3t0 C</text><text x=\"85\" y=\"230\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">−v0</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 240 H390 M60 240 V30\"/><path d=\"M390 240 l-10 -5 v10 Z M60 30 l-5 10 h10 Z\" fill=\"#111\"/><text x=\"395\" y=\"262\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t</text><text x=\"38\" y=\"35\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">v</text><path d=\"M70 210 C150 160 190 150 230 150 C300 150 350 90 380 60\"/><path d=\"M60 150 H390\" stroke-dasharray=\"4 4\"/><text x=\"230\" y=\"175\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t0 B</text><text x=\"360\" y=\"175\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">3t0 C</text><text x=\"85\" y=\"230\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">−v0</text></g></svg>",
+   "id": "MOCK-2024-CH10-ELECTROSTATIC-PHYSICS-03",
+   "no": "3",
+   "options": [
+    "A. A、B、C三点电势φB>φA>φC",
+    "B. 三点场强EC>EB>EA",
+    "C. 粒子A经B到C电势能先增加后减少",
+    "D. 静电力先做正功后做负功"
+   ],
+   "paperId": "mock-2024-ch10-electrostatic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "高中物理《必修第三册》第十章测评（DOC985公开预览，2024-09-05发布）第4题",
+   "stem": "带电粒子仅在静电力作用下从A点开始以初速度−v0做直线运动，v-t图像转述：0~t0速度由−v0减小到0（t0时刻到B点，图线斜率绝对值最大），t0~3t0反向加速到C点。下列判断正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "v-t图像",
+    "电势能",
+    "场强"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "类平抛：l=v0t，a=qU/(md)，d/2=½at²，解得U=mv0²d/(2ql²)。选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "类平抛运动的分解方法",
+    "偏转位移公式 y=qUL²/(2mdv₀²) 的推导",
+    "示波管的原理与扫描"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M110 70 H310 M110 170 H310\"/><path d=\"M130 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M130 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M158 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M158 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M186 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M186 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M214 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M214 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M242 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M242 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M270 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M270 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M298 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M298 155 l-5 -10 h10 Z\" fill=\"#111\"/><text x=\"210\" y=\"55\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">+ + + + +</text><text x=\"210\" y=\"195\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">− − − − −</text><text x=\"350\" y=\"125\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A/B 偏转板</text><text x=\"210\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M110 70 H310 M110 170 H310\"/><path d=\"M130 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M130 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M158 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M158 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M186 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M186 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M214 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M214 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M242 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M242 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M270 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M270 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M298 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M298 155 l-5 -10 h10 Z\" fill=\"#111\"/><text x=\"210\" y=\"55\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">+ + + + +</text><text x=\"210\" y=\"195\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">− − − − −</text><text x=\"350\" y=\"125\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A/B 偏转板</text><text x=\"210\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text></g></svg>",
+   "id": "MOCK-2024-CH10-ELECTROSTATIC-PHYSICS-04",
+   "no": "4",
+   "options": [
+    "A. mv0²d/(2ql²)",
+    "B. mv0²l²/(qd²)",
+    "C. lmv0/(qd)",
+    "D. qv0d/l"
+   ],
+   "paperId": "mock-2024-ch10-electrostatic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "高中物理《必修第三册》第十章测评（DOC985公开预览，2024-09-05发布）第5题",
+   "stem": "示波管偏转电极间距d、长度l，平行板A、B间为匀强电场。在与A、B等距离的O点，电荷量+q、质量m的粒子以初速度v0沿水平方向射入，不计重力，要使粒子从极板边缘C处射出（偏转位移d/2），A、B间电压应为（ ）",
+   "subject": "物理",
+   "tags": [
+    "带电粒子偏转",
+    "示波管",
+    "类平抛"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "转过5°正对面积变为原来的175/180=35/36，C∝S，电容之比36:35；U、d不变则E不变，微粒仍静止，A错。电容减小放电，电流方向与C选项相反；断开S后Q不变，再转动S减小使E增大，微粒向上，D错。选B。（注：原题转角在预览公式图中未转出，由原答案面积比36:35反推为5°）",
+   "answer": "B",
+   "checkpointTags": [
+    "改变正对面积 S 或插入电介质时各量变化",
+    "两类基本情形（始终接电源 U 不变 / 充电后断开 Q 不变）",
+    "带电液滴/小球在板间的平衡（密立根实验思想）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M110 70 H310 M110 170 H310\"/><path d=\"M130 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M130 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M158 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M158 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M186 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M186 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M214 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M214 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M242 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M242 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M270 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M270 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M298 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M298 155 l-5 -10 h10 Z\" fill=\"#111\"/><text x=\"210\" y=\"55\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">+ + + + +</text><text x=\"210\" y=\"195\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">− − − − −</text><text x=\"350\" y=\"125\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">半圆形极板</text><text x=\"210\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M110 70 H310 M110 170 H310\"/><path d=\"M130 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M130 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M158 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M158 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M186 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M186 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M214 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M214 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M242 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M242 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M270 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M270 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M298 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M298 155 l-5 -10 h10 Z\" fill=\"#111\"/><text x=\"210\" y=\"55\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">+ + + + +</text><text x=\"210\" y=\"195\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">− − − − −</text><text x=\"350\" y=\"125\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">半圆形极板</text><text x=\"210\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text></g></svg>",
+   "id": "MOCK-2024-CH10-ELECTROSTATIC-PHYSICS-05",
+   "no": "5",
+   "options": [
+    "A. 断开开关S后微粒将竖直下落",
+    "B. 转动前后电容之比为36:35",
+    "C. 转动过程中有从a→b的电流流过电阻R",
+    "D. 断开S后上极板再转动相同角度，微粒仍然静止"
+   ],
+   "paperId": "mock-2024-ch10-electrostatic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点36电容器和带电粒子在电场中的运动（解析版，夜雨聆风公开预览）考法1第1题（2023华南师大附中校考三模）",
+   "stem": "（2023·广东广州华南师大附中校考三模）两个相同半圆形金属板相互靠近、水平放置，板间真空，分别与电源两极相连，上极板可绕过圆心且垂直于半圆面的轴转动。开始时两极板边缘完全对齐，闭合开关S后板间带电微粒恰好静止；然后让上极板转过5°（微粒仍在板间），忽略边缘效应，则（ ）",
+   "subject": "物理",
+   "tags": [
+    "平行板电容器",
+    "动态分析",
+    "带电微粒平衡"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "静止时电容不变、无电流，M接正极带正电，A错；突然向前加速时N相对向后、板距增大，C减小、电量减小而放电，电流由b向a流过电流表，B、C对；匀减速时N位置固定、无电流，R发热功率为零，D错。选BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "改变板间距离 d 时各量变化",
+    "电容充放电过程中的电流与电荷量计算",
+    "传感器的综合应用分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M110 70 H310 M110 170 H310\"/><path d=\"M130 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M130 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M158 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M158 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M186 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M186 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M214 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M214 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M242 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M242 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M270 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M270 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M298 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M298 155 l-5 -10 h10 Z\" fill=\"#111\"/><text x=\"210\" y=\"55\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">+ + + + +</text><text x=\"210\" y=\"195\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">− − − − −</text><text x=\"350\" y=\"125\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">M/N 极板</text><text x=\"210\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M110 70 H310 M110 170 H310\"/><path d=\"M130 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M130 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M158 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M158 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M186 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M186 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M214 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M214 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M242 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M242 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M270 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M270 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M298 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M298 155 l-5 -10 h10 Z\" fill=\"#111\"/><text x=\"210\" y=\"55\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">+ + + + +</text><text x=\"210\" y=\"195\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">− − − − −</text><text x=\"350\" y=\"125\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">M/N 极板</text><text x=\"210\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text></g></svg>",
+   "id": "MOCK-2024-CH10-ELECTROSTATIC-PHYSICS-06",
+   "no": "6",
+   "options": [
+    "A. 静止时电流表示数为零，M极板带负电",
+    "B. 由静止突然向前加速时电容减小",
+    "C. 由静止突然向前加速时电流由b向a流过电流表",
+    "D. 保持向前匀减速时R以恒定功率发热"
+   ],
+   "paperId": "mock-2024-ch10-electrostatic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点36电容器和带电粒子在电场中的运动（解析版，夜雨聆风公开预览）考法1第2题（2023安徽芜湖统考二模）",
+   "stem": "（2023·安徽芜湖统考二模，多选）手机电容式加速度传感器：电容器M极板固定、接电源正极，与弹簧相连的N极板只能沿前后方向运动，电路中串联定值电阻R与电流表。正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "电容传感器",
+    "充放电",
+    "动态分析"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "二极管使电容器不能放电，Q不变。极板移动使d增大时C减小、E=Q/(εS)不变，油滴静止；下极板下移时P与上极板距离不变，φP不变，A对；上极板上移时P与上极板距离增大，φP降低，B错；减小正对面积S使E增大，油滴向上，C对；d减小时U不变、E增大，油滴向上，故油滴不可能向下，D对。选ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "含二极管/开关的电容器问题",
+    "某点电势与带电粒子电势能的变化判断",
+    "带电液滴/小球在板间的平衡（密立根实验思想）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M110 70 H310 M110 170 H310\"/><path d=\"M130 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M130 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M158 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M158 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M186 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M186 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M214 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M214 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M242 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M242 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M270 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M270 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M298 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M298 155 l-5 -10 h10 Z\" fill=\"#111\"/><text x=\"210\" y=\"55\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">+ + + + +</text><text x=\"210\" y=\"195\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">− − − − −</text><text x=\"350\" y=\"125\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">P 点油滴</text><text x=\"210\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M110 70 H310 M110 170 H310\"/><path d=\"M130 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M130 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M158 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M158 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M186 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M186 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M214 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M214 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M242 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M242 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M270 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M270 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M298 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M298 155 l-5 -10 h10 Z\" fill=\"#111\"/><text x=\"210\" y=\"55\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">+ + + + +</text><text x=\"210\" y=\"195\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">− − − − −</text><text x=\"350\" y=\"125\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">P 点油滴</text><text x=\"210\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text></g></svg>",
+   "id": "MOCK-2024-CH10-ELECTROSTATIC-PHYSICS-07",
+   "no": "7",
+   "options": [
+    "A. 下极板向下移动，P点电势不变",
+    "B. 上极板向上移动，P点电势不变",
+    "C. 减小正对面积，油滴会向上移动",
+    "D. 无论哪个极板移动，油滴都不可能向下运动"
+   ],
+   "paperId": "mock-2024-ch10-electrostatic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点36电容器和带电粒子在电场中的运动（解析版，夜雨聆风公开预览）考法1第3题（2023湖北模拟预测）",
+   "stem": "（2023·湖北模拟预测，多选）直流电源与平行板电容器、理想二极管（正向电阻零、反向无穷大）连接，二极管一端接地，上极板电势不变。闭合开关稳定后，带电油滴位于板间P点静止。正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "含二极管电容器",
+    "电势",
+    "油滴平衡"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "等时圆表明A为等效最低点，重力与电场力合力沿CA方向，但电场方向与小球电性不能唯一确定，A、B、C错；当电场力水平向左且大小等于重力时合力沿CA（45°），D可能。选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "带电粒子在组合场（重力+电场）中的曲线运动定性分析",
+    "轨迹、电场线、等势面综合判断题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"95\"/><path d=\"M115 235 L305 45 M210 235 L305 45\"/><text x=\"105\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"315\" y=\"40\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C</text><text x=\"200\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><text x=\"210\" y=\"135\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"140\" r=\"95\"/><path d=\"M115 235 L305 45 M210 235 L305 45\"/><text x=\"105\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"315\" y=\"40\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C</text><text x=\"200\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><text x=\"210\" y=\"135\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text></g></svg>",
+   "id": "MOCK-2024-CH10-ELECTROSTATIC-PHYSICS-08",
+   "no": "8",
+   "options": [
+    "A. 小球一定都带负电",
+    "B. 圆周上C点电势一定最高",
+    "C. 电场强度方向一定由C指向A",
+    "D. 小球受到的电场力大小可能等于重力大小"
+   ],
+   "paperId": "mock-2024-ch10-electrostatic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点36电容器和带电粒子在电场中的运动（解析版，夜雨聆风公开预览）考法2第1题（2023广东清远校考模拟预测）",
+   "stem": "（2023·广东清远校考模拟预测）竖直平面内固定光滑绝缘圆环，圆心O，光滑绝缘轻杆AC是直径、AB是弦，AC、AB与水平方向夹角分别为45°和60°，空间有匀强电场（未画出）。质量均为m的带电小球穿在杆AB、AC上，分别从B、C点沿BA、CA由静止下滑到A点所用时间相等，不考虑两小球间影响，则（ ）",
+   "subject": "物理",
+   "tags": [
+    "等效重力",
+    "等时圆",
+    "匀强电场"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "轨迹向上弯，电场力向上，粒子带正电，B错；P→Q电场力做功qU，电势能减少qU，Q点电势能为零，故P点电势能Uq，A对；由类平抛与速度角得竖直位移y=√3d/2，U=Ey，E=2U/(√3d)，D对、C错。选AD。（C、D选项公式据解析重构）",
+   "answer": "AD",
+   "checkpointTags": [
+    "类平抛运动的分解方法",
+    "电势差与静电力做功 UAB=WAB/q",
+    "电势与电势能的综合判断（正、负电荷分别讨论）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 200 C180 200 300 120 360 60\"/><path d=\"M70 230 H360\" stroke-dasharray=\"5 5\"/><text x=\"70\" y=\"225\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">P</text><text x=\"360\" y=\"45\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Q</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">宽度 d，E 竖直向上</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 200 C180 200 300 120 360 60\"/><path d=\"M70 230 H360\" stroke-dasharray=\"5 5\"/><text x=\"70\" y=\"225\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">P</text><text x=\"360\" y=\"45\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Q</text><text x=\"210\" y=\"255\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">宽度 d，E 竖直向上</text></g></svg>",
+   "id": "MOCK-2024-CH10-ELECTROSTATIC-PHYSICS-09",
+   "no": "9",
+   "options": [
+    "A. 粒子在P点电势能为Uq",
+    "B. 粒子带负电",
+    "C. 场强大小为U/d",
+    "D. 场强大小为2U/(√3d)"
+   ],
+   "paperId": "mock-2024-ch10-electrostatic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点36电容器和带电粒子在电场中的运动（解析版，夜雨聆风公开预览）考法3第1题（2023河北唐山校考模拟预测）",
+   "stem": "（2023·河北唐山开滦第一中学校考模拟预测，多选）空间存在竖直向上匀强电场，带电粒子电荷量q，以水平初速度由P点射入电场，从Q点射出时速度方向与竖直方向成30°角。电场宽度（水平距离）为d，P、Q两点电势差为U，不计重力，Q点电势为零。正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "带电粒子偏转",
+    "电势能",
+    "电势差"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "C=εS/(4πkd)，凸点距离近电容大、凹点距离远电容小，A、B错；挤压使d减小、C增大，U不变则Q=CU增大，C对。选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "平行板电容器的决定式 C=εrS/(4πkd)",
+    "传感器的综合应用分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M110 70 H310 M110 170 H310\"/><path d=\"M130 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M130 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M158 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M158 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M186 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M186 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M214 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M214 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M242 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M242 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M270 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M270 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M298 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M298 155 l-5 -10 h10 Z\" fill=\"#111\"/><text x=\"210\" y=\"55\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">+ + + + +</text><text x=\"210\" y=\"195\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">− − − − −</text><text x=\"350\" y=\"125\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">指纹电容器</text><text x=\"210\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M110 70 H310 M110 170 H310\"/><path d=\"M130 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M130 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M158 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M158 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M186 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M186 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M214 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M214 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M242 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M242 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M270 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M270 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M298 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M298 155 l-5 -10 h10 Z\" fill=\"#111\"/><text x=\"210\" y=\"55\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">+ + + + +</text><text x=\"210\" y=\"195\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">− − − − −</text><text x=\"350\" y=\"125\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">指纹电容器</text><text x=\"210\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text></g></svg>",
+   "id": "MOCK-2024-CH10-ELECTROSTATIC-PHYSICS-10",
+   "no": "10",
+   "options": [
+    "A. 凹点处距离远，电容大",
+    "B. 凸点处距离近，电容小",
+    "C. 挤压使距离减小，电容器带电量增大",
+    "D. 挤压使距离减小，电容器带电量减小"
+   ],
+   "paperId": "mock-2024-ch10-electrostatic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点36电容器和带电粒子在电场中的运动（解析版，夜雨聆风公开预览）基础过关1（2023浙江模拟预测）",
+   "stem": "（2023·浙江模拟预测）半导体指纹传感器：基板上每一点是小极板，外表面绝缘，手指指纹凸点、凹点与小极板形成正对面积相同、电容器电压保持不变的电容器，测放电电流采集指纹。正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "电容决定式",
+    "传感器"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "电容由正对面积、介电常数与极板间距（玻璃厚度）决定，与金属箔厚度无关，A、B错；玻璃越薄d越小、C越大，D对。选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "平行板电容器的决定式 C=εrS/(4πkd)",
+    "电容器的结构与充电、放电过程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M110 70 H310 M110 170 H310\"/><path d=\"M130 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M130 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M158 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M158 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M186 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M186 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M214 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M214 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M242 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M242 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M270 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M270 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M298 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M298 155 l-5 -10 h10 Z\" fill=\"#111\"/><text x=\"210\" y=\"55\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">+ + + + +</text><text x=\"210\" y=\"195\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">− − − − −</text><text x=\"350\" y=\"125\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">莱顿瓶</text><text x=\"210\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M110 70 H310 M110 170 H310\"/><path d=\"M130 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M130 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M158 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M158 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M186 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M186 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M214 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M214 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M242 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M242 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M270 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M270 155 l-5 -10 h10 Z\" fill=\"#111\"/><path d=\"M298 85 v70\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\"/><path d=\"M298 155 l-5 -10 h10 Z\" fill=\"#111\"/><text x=\"210\" y=\"55\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">+ + + + +</text><text x=\"210\" y=\"195\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">− − − − −</text><text x=\"350\" y=\"125\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">莱顿瓶</text><text x=\"210\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text></g></svg>",
+   "id": "MOCK-2024-CH10-ELECTROSTATIC-PHYSICS-11",
+   "no": "11",
+   "options": [
+    "A. 金属箔越厚电容越大",
+    "B. 金属箔越厚电容越小",
+    "C. 瓶壁玻璃越薄电容越小",
+    "D. 瓶壁玻璃越薄电容越大"
+   ],
+   "paperId": "mock-2024-ch10-electrostatic-physics",
+   "province": "全国（专题）",
+   "score": 6,
+   "source": "2024年高考物理一轮复习考点帮·考点36电容器和带电粒子在电场中的运动（解析版，夜雨聆风公开预览）基础过关2（2023福建漳州统考二模）",
+   "stem": "（2023·福建漳州统考二模）莱顿瓶玻璃容器内、外壁各贴金属箔为里、外极板，玻璃为电介质，外壁接地。其他因素不变，正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "电容决定式",
+    "莱顿瓶"
+   ],
+   "type": "单选",
+   "year": 2024
+  }
+ ]
+}

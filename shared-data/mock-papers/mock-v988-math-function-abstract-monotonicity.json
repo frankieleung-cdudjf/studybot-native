@@ -1,0 +1,175 @@
+{
+ "answerNote": "逐题独立复算与原答案对照，入库5题均一致。跳过明示：DOC985能力卷预览截断的第10题起未收。分值与时长为摘录推定。来源：宜倍美《函数的概念与性质》公开页 https://www.2656.fun/ybm_ssl/hmod/sxsw/type/think/topic/110003；DOC985《高一数学专题14 函数的概念与性质（能力测评卷）》公开预览 https://www.doc985.com/doc/98441.html",
+ "paper": {
+  "duration": 55,
+  "id": "mock-v988-math-function-abstract-monotonicity",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 55,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "令y=0得f(0)=0，令y=-x得f(-x)=-f(x)。任取x₁<x₂，f(x₂)-f(x₁)=f(x₂-x₁)<0，故递减；f(3)=3f(1)=-6，f(-3)=6，区间最大值6、最小值-6。递减使不等式等价于kt²-t-2<0，按k符号与判别式1+8k分类得所列解集。原答案一致，复算通过。",
+   "answer": "f(0)=0，f(x)为奇函数；最大值6、最小值-6；k=0时t>-2，k>0时(1-√(1+8k))/(2k)<t<(1+√(1+8k))/(2k)，k=-1/8时t≠-4，k<-1/8时t∈R，-1/8<k<0时t<(1+√(1+8k))/(2k)或t>(1-√(1+8k))/(2k)",
+   "checkpointTags": [
+    "奇偶性的判断与证明",
+    "单调性的证明（定义法五步）",
+    "利用单调性比较大小与解不等式",
+    "函数的最大（小）值",
+    "单调性含参问题"
+   ],
+   "id": "MOCK-V988-MATH-FUNCTION-ABSTRACT-MONOTONICITY-1",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-v988-math-function-abstract-monotonicity",
+   "province": "全国（专题练习）",
+   "score": 15,
+   "source": "宜倍美《函数的概念与性质》公开页 https://www.2656.fun/ybm_ssl/hmod/sxsw/type/think/topic/110003 TYPE02",
+   "stem": "已知函数f(x)对任意x，y∈R，都有f(x+y)=f(x)+f(y)，且当x>0时f(x)<0，f(1)=-2．求f(0)的值，并证明f(x)是奇函数；证明f(x)在R上单调递减，并求f(x)在[-3，3]上的最大值与最小值；设k∈R，解关于t的不等式f(kt²-t)>f(2)．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第三章 函数的概念与性质",
+    "奇偶性的判断与证明",
+    "单调性的证明（定义法五步）",
+    "利用单调性比较大小与解不等式",
+    "函数的最大（小）值",
+    "单调性含参问题",
+    "抽象函数",
+    "赋值法",
+    "含参分类",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "任取0<x₁<x₂，f(x₂)-f(x₁)=f(x₂/x₁)>0（比值大于1），故递增。f(2)=1得f(4)=2、f(8)=3；（2）先须x>2，再由f(x(x-2))≤f(8)得x(x-2)≤8，合并得2<x≤4；（3）先须x²-3x>0，再由f(x²-3x)<f(4)得x²-3x<4，合并得-1<x<0或3<x<4。原答案一致，复算通过。",
+   "answer": "（1）f在(0，+∞)上递增；（2）2<x≤4；（3）-1<x<0或3<x<4",
+   "checkpointTags": [
+    "单调性的证明（定义法五步）",
+    "利用单调性比较大小与解不等式",
+    "抽象函数的定义域",
+    "函数的定义域（具体型）"
+   ],
+   "id": "MOCK-V988-MATH-FUNCTION-ABSTRACT-MONOTONICITY-2",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-v988-math-function-abstract-monotonicity",
+   "province": "全国（专题练习）",
+   "score": 15,
+   "source": "宜倍美《函数的概念与性质》公开页 https://www.2656.fun/ybm_ssl/hmod/sxsw/type/think/topic/110003 TYPE04",
+   "stem": "函数f定义在(0，+∞)上，满足f(xy)=f(x)+f(y)，且当x>1时f(x)>0．（1）判断并证明f的单调性；（2）若f(2)=1，解不等式f(x)+f(x-2)≤3；（3）在（2）的条件下，解不等式f(x²-3x)<2．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第三章 函数的概念与性质",
+    "单调性的证明（定义法五步）",
+    "利用单调性比较大小与解不等式",
+    "抽象函数的定义域",
+    "函数的定义域（具体型）",
+    "抽象函数",
+    "先列定义域",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "f(x)=|x+a|在x=-a两侧左减右增，要在(-∞，-1)上单调须-a≥-1，即a≤1，选A。原答案一致，复算通过。",
+   "answer": "A",
+   "checkpointTags": [
+    "单调性含参问题",
+    "单调性与单调区间的概念",
+    "函数图像的识别与作图初步"
+   ],
+   "id": "MOCK-V988-MATH-FUNCTION-ABSTRACT-MONOTONICITY-3",
+   "no": "3",
+   "options": [
+    "A. (-∞，1]",
+    "B. (-∞，-1)",
+    "C. [1，+∞)",
+    "D. (-∞，1)"
+   ],
+   "paperId": "mock-v988-math-function-abstract-monotonicity",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "DOC985《高一数学专题14 函数的概念与性质（能力测评卷）》公开预览 https://www.doc985.com/doc/98441.html 单选第5题",
+   "stem": "已知函数f(x)=|x+a|在(-∞，-1)上是单调函数，则a的取值范围是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第三章 函数的概念与性质",
+    "单调性含参问题",
+    "单调性与单调区间的概念",
+    "函数图像的识别与作图初步",
+    "绝对值函数",
+    "折点位置",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "y=f(x+4)为偶函数得f(4+t)=f(4-t)，故f(5)=f(3)、f(7)=f(1)；在(0，4)上递减得f(3)<f(2)<f(1)，即f(5)<f(2)<f(7)，选B。原答案一致，复算通过。",
+   "answer": "B",
+   "checkpointTags": [
+    "函数的对称性（轴对称与中心对称）",
+    "奇偶性与单调性的综合应用",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "MOCK-V988-MATH-FUNCTION-ABSTRACT-MONOTONICITY-4",
+   "no": "4",
+   "options": [
+    "A. f(2)<f(5)<f(7)",
+    "B. f(5)<f(2)<f(7)",
+    "C. f(7)<f(2)<f(5)",
+    "D. f(7)<f(5)<f(2)"
+   ],
+   "paperId": "mock-v988-math-function-abstract-monotonicity",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "DOC985《高一数学专题14 函数的概念与性质（能力测评卷）》公开预览 https://www.doc985.com/doc/98441.html 单选第8题",
+   "stem": "已知定义域为R的函数y=f(x)在(0，4)上是减函数，又y=f(x+4)是偶函数，则（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第三章 函数的概念与性质",
+    "函数的对称性（轴对称与中心对称）",
+    "奇偶性与单调性的综合应用",
+    "利用单调性比较大小与解不等式",
+    "平移后偶函数",
+    "对称轴x=4",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "左段递减须2a-1<0，右段递减须a>0，衔接处须左段边界值5a-1≥右段端点值a即a≥1/4，取交得1/4≤a<1/2（a=1/4时左段严格递减保证跨段仍递减）。（2）差商恒负等价于严格递减，范围同（1）。（3）f(0)=3a、f(2)=a/2，和为1得a=2/7，落在（1）范围内。原答案一致，复算通过。",
+   "answer": "（1）1/4≤a<1/2；（2）1/4≤a<1/2；（3）a=2/7",
+   "checkpointTags": [
+    "分段函数的单调性与值域",
+    "单调性含参问题",
+    "分段函数的求值与图像"
+   ],
+   "id": "MOCK-V988-MATH-FUNCTION-ABSTRACT-MONOTONICITY-5",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-v988-math-function-abstract-monotonicity",
+   "province": "全国（专题练习）",
+   "score": 15,
+   "source": "宜倍美《函数的概念与性质》公开页 https://www.2656.fun/ybm_ssl/hmod/sxsw/type/think/topic/110003 TYPE10",
+   "stem": "已知f(x)为分段函数：x<1时f(x)=(2a-1)x+3a，x≥1时f(x)=a/x．（1）若f在R上为减函数，求a的取值范围；（2）若对任意x₁≠x₂都有(f(x₁)-f(x₂))/(x₁-x₂)<0，求a的取值范围；（3）在（1）的条件下，若f(0)+f(2)=1，求a的值．",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第三章 函数的概念与性质",
+    "分段函数的单调性与值域",
+    "单调性含参问题",
+    "分段函数的求值与图像",
+    "衔接点条件",
+    "差商",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

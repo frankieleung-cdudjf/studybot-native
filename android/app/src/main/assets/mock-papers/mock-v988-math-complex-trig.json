@@ -1,0 +1,179 @@
+{
+ "answerNote": "公开页例题与自测逐题独立复算与原答案对照，入库6题均一致。三角形式为课标选学、目录含此模块，题干已注明选学。跳过明示：17.5证明与推论为结论性文字未收。分值与时长为摘录推定。来源：多练网《第17章·复数》公开页 https://www.iduolian.com/hs-math/20-complex/",
+ "paper": {
+  "duration": 40,
+  "id": "mock-v988-math-complex-trig",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 58,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "模r=√2，cosθ=-√2/2、sinθ=√2/2且点在第二象限，θ=3π/4。原答案一致，复算通过。",
+   "answer": "√2(cos(3π/4)+i·sin(3π/4))",
+   "checkpointTags": [
+    "复数的三角形式与辐角",
+    "复数的模",
+    "复平面与复数的点表示"
+   ],
+   "id": "MOCK-V988-MATH-COMPLEX-TRIG-1",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-v988-math-complex-trig",
+   "province": "全国（专题练习）",
+   "score": 12,
+   "source": "多练网《第17章·复数》公开页 https://www.iduolian.com/hs-math/20-complex/ 17.5例1",
+   "stem": "（选学）把z=-1+i写成三角形式（辐角取主值）．",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第二章 复数",
+    "复数的三角形式与辐角",
+    "复数的模",
+    "复平面与复数的点表示",
+    "辐角主值",
+    "象限定角",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "相乘模相乘、辐角相加得6(cos(π/2)+i·sin(π/2))=6i；相除模相除、辐角相减得(2/3)(cos(-π/6)+i·sin(-π/6))=√3/3-(1/3)i。原答案一致，复算通过。",
+   "answer": "z₁z₂=6i，z₁/z₂=√3/3-(1/3)i",
+   "checkpointTags": [
+    "用三角形式进行乘除运算",
+    "复数乘、除的几何意义（旋转与伸缩）",
+    "复数的三角形式与辐角"
+   ],
+   "id": "MOCK-V988-MATH-COMPLEX-TRIG-2",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-v988-math-complex-trig",
+   "province": "全国（专题练习）",
+   "score": 12,
+   "source": "多练网《第17章·复数》公开页 https://www.iduolian.com/hs-math/20-complex/ 17.5例2",
+   "stem": "（选学）设z₁=2(cos(π/6)+i·sin(π/6))，z₂=3(cos(π/3)+i·sin(π/3))，求z₁z₂和z₁/z₂，结果写成代数形式．",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第二章 复数",
+    "用三角形式进行乘除运算",
+    "复数乘、除的几何意义（旋转与伸缩）",
+    "复数的三角形式与辐角",
+    "模与辐角",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "√3+i=2(cos(π/6)+i·sin(π/6))，逆时针转π/3后辐角为π/2、模不变，得2i；代数形式乘(1/2+(√3/2)i)复算同得2i。原答案一致。",
+   "answer": "2i",
+   "checkpointTags": [
+    "复数乘、除的几何意义（旋转与伸缩）",
+    "复数的三角形式与辐角",
+    "复数的向量表示"
+   ],
+   "id": "MOCK-V988-MATH-COMPLEX-TRIG-3",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-v988-math-complex-trig",
+   "province": "全国（专题练习）",
+   "score": 12,
+   "source": "多练网《第17章·复数》公开页 https://www.iduolian.com/hs-math/20-complex/ 17.5例3",
+   "stem": "（选学）把复数√3+i对应的向量绕原点逆时针旋转π/3，求所得向量对应的复数．",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第二章 复数",
+    "复数乘、除的几何意义（旋转与伸缩）",
+    "复数的三角形式与辐角",
+    "复数的向量表示",
+    "旋转",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "模为2，cosθ=-√3/2、sinθ=1/2且点在第二象限，θ=5π/6。原答案一致，复算通过。",
+   "answer": "2(cos(5π/6)+i·sin(5π/6))",
+   "checkpointTags": [
+    "复数的三角形式与辐角",
+    "复数的模"
+   ],
+   "id": "MOCK-V988-MATH-COMPLEX-TRIG-4",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-v988-math-complex-trig",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "多练网《第17章·复数》公开页 https://www.iduolian.com/hs-math/20-complex/ 17.7自测第7题",
+   "stem": "（选学）把-√3+i写成三角形式（辐角取主值）．",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第二章 复数",
+    "复数的三角形式与辐角",
+    "复数的模",
+    "辐角主值",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "模的4次幂为4，辐角4·(π/8)=π/2，得4(cos(π/2)+i·sin(π/2))=4i。原答案一致，复算通过。",
+   "answer": "4i",
+   "checkpointTags": [
+    "棣莫弗公式初步 *",
+    "用三角形式进行乘除运算",
+    "复数的三角形式与辐角"
+   ],
+   "id": "MOCK-V988-MATH-COMPLEX-TRIG-5",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-v988-math-complex-trig",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "多练网《第17章·复数》公开页 https://www.iduolian.com/hs-math/20-complex/ 17.7自测第8题",
+   "stem": "（选学）计算[√2(cos(π/8)+i·sin(π/8))]⁴，结果写成代数形式．",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第二章 复数",
+    "棣莫弗公式初步 *",
+    "用三角形式进行乘除运算",
+    "复数的三角形式与辐角",
+    "乘方",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "先化为a+bi形式再读实部虚部，虚部不带i；z₄改写为-1+√2·i。原答案一致，复算通过。",
+   "answer": "z₁：实部-3、虚部4、共轭-3-4i、虚数；z₂：实部0、虚部-2、共轭2i、纯虚数；z₃：实部5、虚部0、共轭5、实数；z₄：实部-1、虚部√2、共轭-1-√2·i、虚数",
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "共轭复数及其性质"
+   ],
+   "id": "MOCK-V988-MATH-COMPLEX-TRIG-6",
+   "no": "6",
+   "options": [],
+   "paperId": "mock-v988-math-complex-trig",
+   "province": "全国（专题练习）",
+   "score": 12,
+   "source": "多练网《第17章·复数》公开页 https://www.iduolian.com/hs-math/20-complex/ 17.2例3",
+   "stem": "写出下列复数的实部、虚部和共轭复数，并指出它是实数、纯虚数还是非纯虚数的虚数：z₁=-3+4i，z₂=-2i，z₃=5，z₄=√2·i-1．",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第二章 复数",
+    "复数的代数形式与分类",
+    "共轭复数及其性质",
+    "实部虚部",
+    "纯虚数",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}
