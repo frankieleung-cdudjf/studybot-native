@@ -1,0 +1,482 @@
+{
+ "answerNote": "试卷6页、答案3页齐全，共16题。原答案选择题1～11：D C B D A C B B C A D。逐题独立复算：第7题电场线箭头指向q₁（q₁带负电、|q₁|＞|q₂|），轨迹凹侧朝向q₁，粒子应带正电且电势能先变小后变大，与原答案B（带负电、电势能先变大后变小）矛盾，且其余选项均错误，无正确选项，跳过不入库。其余15题复算与原答案一致。分值：单选每题4分，12题15分、13题6分、14题8分、15题12分、16题15分，总分100分。",
+ "paper": {
+  "id": "mock-xhs15-phys-diaoyan-dec",
+  "subject": "物理",
+  "year": 2026,
+  "province": "全国（12月调研）",
+  "duration": 75,
+  "totalScore": 100
+ },
+ "questions": [
+  {
+   "id": "mock-xhs15-phys-diaoyan-dec-1",
+   "no": 1,
+   "type": "single_choice",
+   "stem": "某学习小组开展课外探究实验，将一枚水火箭从地面竖直向上发射。选取火箭升空后的某一时刻作为计时起点，其运动图像如图（v-t图像：t=0时v=5 m/s，曲线上升到t=2 s时v=10 m/s，之后直线下降，t=3 s时v=0，t=4 s时v=−10 m/s），设竖直向上为正方向。由图像可以判断",
+   "options": [
+    "A. 0～2 s内火箭的平均速度大小是7.5 m/s",
+    "B. 2 s末火箭离地面最远",
+    "C. 3 s末火箭落回到地面",
+    "D. 2～4 s内加速度大小为10 m/s²"
+   ],
+   "answer": "D",
+   "analysis": "0～2 s内v-t曲线在连接(0，5)与(2，10)的直线之上，位移大于15 m，平均速度大于7.5 m/s，A错；3 s末速度为零、离地面最远，B、C错；2～4 s内加速度a=(−10−10)/2 m/s²=−10 m/s²，大小10 m/s²，D对。原答案D，复算一致。",
+   "tags": [
+    "v-t图像",
+    "平均速度",
+    "加速度斜率",
+    "联合：面积表示位移"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（12月调研）",
+   "paperId": "mock-xhs15-phys-diaoyan-dec",
+   "source": "小红书第15批物理卷（2026～2027学年第一学期12月调研考试高三物理）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"black\"/><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"15\" stroke=\"black\"/><text x=\"310\" y=\"165\" font-size=\"13\">t/s</text><text x=\"45\" y=\"25\" font-size=\"13\">v/(m·s⁻¹)</text><path d=\"M60 105 Q110 55 150 55 L240 165\" fill=\"none\" stroke=\"black\"/><text x=\"145\" y=\"45\" font-size=\"12\">10</text><text x=\"195\" y=\"100\" font-size=\"12\">3</text><text x=\"240\" y=\"180\" font-size=\"12\">4</text><text x=\"10\" y=\"192\" font-size=\"12\">v-t图像：(0,5)曲线升至(2,10)，直线降至(4,−10)</text></svg>",
+   "checkpointTags": [
+    "v–t 图像的斜率与面积",
+    "平均速度",
+    "加速度的定义与物理意义"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"black\"/><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"15\" stroke=\"black\"/><text x=\"310\" y=\"165\" font-size=\"13\">t/s</text><text x=\"45\" y=\"25\" font-size=\"13\">v/(m·s⁻¹)</text><path d=\"M60 105 Q110 55 150 55 L240 165\" fill=\"none\" stroke=\"black\"/><text x=\"145\" y=\"45\" font-size=\"12\">10</text><text x=\"195\" y=\"100\" font-size=\"12\">3</text><text x=\"240\" y=\"180\" font-size=\"12\">4</text><text x=\"10\" y=\"192\" font-size=\"12\">v-t图像：(0,5)曲线升至(2,10)，直线降至(4,−10)</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-diaoyan-dec-2",
+   "no": 2,
+   "type": "single_choice",
+   "stem": "如图，某同学用弹簧测力计和一小段细线竖直吊起一个半径为r的刚性金属圆线圈，线圈中通有逆时针方向、大小为I的恒定电流，下半部分（MN以下，MN为水平直径）处在垂直纸面向外的匀强磁场中。则",
+   "options": [
+    "A. 线圈所受安培力方向竖直向上",
+    "B. 弹簧测力计示数比未通电流时的小",
+    "C. 线圈所受安培力大小为2BIr",
+    "D. 线圈所受安培力大小为πBIr"
+   ],
+   "answer": "C",
+   "analysis": "下半圆弧的等效长度为直径MN=2r，安培力大小F=BI·2r=2BIr，C对、D错；下半部电流在最低点方向向右，磁场向外，由左手定则安培力竖直向下，A错，弹簧测力计示数变大，B错。原答案C，复算一致。",
+   "tags": [
+    "安培力等效长度",
+    "左手定则",
+    "弹簧测力计示数",
+    "联合：半圆线圈"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（12月调研）",
+   "paperId": "mock-xhs15-phys-diaoyan-dec",
+   "source": "小红书第15批物理卷（2026～2027学年第一学期12月调研考试高三物理）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><circle cx=\"170\" cy=\"105\" r=\"62\" fill=\"none\" stroke=\"black\"/><line x1=\"95\" y1=\"105\" x2=\"245\" y2=\"105\" stroke=\"black\" stroke-dasharray=\"4\"/><text x=\"78\" y=\"110\" font-size=\"13\">M</text><text x=\"250\" y=\"110\" font-size=\"13\">N</text><line x1=\"170\" y1=\"15\" x2=\"170\" y2=\"43\" stroke=\"black\"/><rect x=\"152\" y=\"15\" width=\"36\" height=\"28\" fill=\"none\" stroke=\"black\"/><text x=\"120\" y=\"160\" font-size=\"14\">· · · B⊙</text><text x=\"10\" y=\"192\" font-size=\"12\">圆线圈半径r，下半部在向外磁场中，电流逆时针</text></svg>",
+   "checkpointTags": [
+    "安培力的大小",
+    "安培力的方向——左手定则",
+    "安培力作用下导体的平衡问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><circle cx=\"170\" cy=\"105\" r=\"62\" fill=\"none\" stroke=\"black\"/><line x1=\"95\" y1=\"105\" x2=\"245\" y2=\"105\" stroke=\"black\" stroke-dasharray=\"4\"/><text x=\"78\" y=\"110\" font-size=\"13\">M</text><text x=\"250\" y=\"110\" font-size=\"13\">N</text><line x1=\"170\" y1=\"15\" x2=\"170\" y2=\"43\" stroke=\"black\"/><rect x=\"152\" y=\"15\" width=\"36\" height=\"28\" fill=\"none\" stroke=\"black\"/><text x=\"120\" y=\"160\" font-size=\"14\">· · · B⊙</text><text x=\"10\" y=\"192\" font-size=\"12\">圆线圈半径r，下半部在向外磁场中，电流逆时针</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-diaoyan-dec-3",
+   "no": 3,
+   "type": "single_choice",
+   "stem": "如图是密立根于1916年发表的钠金属光电效应的遏止电压Uc与入射光频率ν的实验曲线（Uc-ν图线为直线，与ν轴交点为νc），该实验直接证明了爱因斯坦光电效应方程，并且第一次利用光电效应实验测定了普朗克常量h。由图像可知",
+   "options": [
+    "A. 图线斜率等于普朗克常量h",
+    "B. 钠的逸出功为hνc",
+    "C. 仅增大入射光强度，图线会向上平移",
+    "D. 遏止电压Uc与入射光频率ν成正比"
+   ],
+   "answer": "B",
+   "analysis": "由eUc=hν−W₀得Uc=(h/e)ν−W₀/e，斜率为h/e，A错；ν=νc时Uc=0，逸出功W₀=hνc，B对；遏止电压与光强无关，C错；Uc与ν是一次函数关系而非正比，D错。原答案B，复算一致。",
+   "tags": [
+    "光电效应方程",
+    "遏止电压",
+    "逸出功",
+    "联合：Uc-ν图像斜率截距"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（12月调研）",
+   "paperId": "mock-xhs15-phys-diaoyan-dec",
+   "source": "小红书第15批物理卷（2026～2027学年第一学期12月调研考试高三物理）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"black\"/><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"15\" stroke=\"black\"/><text x=\"310\" y=\"165\" font-size=\"13\">ν</text><text x=\"45\" y=\"25\" font-size=\"13\">Uc</text><line x1=\"105\" y1=\"170\" x2=\"300\" y2=\"45\" stroke=\"black\"/><text x=\"98\" y=\"188\" font-size=\"13\">νc</text><text x=\"10\" y=\"192\" font-size=\"12\">Uc-ν直线，与ν轴交于νc</text></svg>",
+   "checkpointTags": [
+    "爱因斯坦光电效应方程",
+    "极限频率与逸出功",
+    "光电效应图像问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"black\"/><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"15\" stroke=\"black\"/><text x=\"310\" y=\"165\" font-size=\"13\">ν</text><text x=\"45\" y=\"25\" font-size=\"13\">Uc</text><line x1=\"105\" y1=\"170\" x2=\"300\" y2=\"45\" stroke=\"black\"/><text x=\"98\" y=\"188\" font-size=\"13\">νc</text><text x=\"10\" y=\"192\" font-size=\"12\">Uc-ν直线，与ν轴交于νc</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-diaoyan-dec-4",
+   "no": 4,
+   "type": "single_choice",
+   "stem": "如图所示是某小区自动监测环境气压的装置，粗细均匀、导热良好的U形管右端开口、竖直放置，左侧管内用水银封闭了一定质量的空气，监测系统通过监测右侧液面的变化，结合温度即可得到环境气压变化。若开始时右侧液面比左侧液面高，在某段时间内外界温度不变，U形管右侧液面升高，将左侧管内封闭的空气视为理想气体，忽略水银的体积变化，则在这段时间内",
+   "options": [
+    "A. 封闭空气的体积减小",
+    "B. 环境气压增大",
+    "C. 单位时间内气体分子撞击单位面积器壁的次数增多",
+    "D. 封闭空气从外界吸收热量"
+   ],
+   "answer": "D",
+   "analysis": "右侧液面升高则左侧液面降低，封闭空气体积增大，A错；温度不变、体积增大，封闭气体压强减小，而两侧液面高度差增大，故环境气压减小得更多，B错；温度不变、密度减小，单位时间内撞击单位面积器壁的分子数减少，C错；等温膨胀内能不变、气体对外做功，由热力学第一定律须从外界吸热，D对。原答案D，复算一致。",
+   "tags": [
+    "U形管压强",
+    "等温变化",
+    "热力学第一定律",
+    "联合：液面高度差与气压"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（12月调研）",
+   "paperId": "mock-xhs15-phys-diaoyan-dec",
+   "source": "小红书第15批物理卷（2026～2027学年第一学期12月调研考试高三物理）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><path d=\"M120 35 L120 145 Q120 175 160 175 Q200 175 200 145 L200 35\" fill=\"none\" stroke=\"black\"/><rect x=\"120\" y=\"95\" width=\"16\" height=\"55\" fill=\"gray\"/><rect x=\"184\" y=\"75\" width=\"16\" height=\"75\" fill=\"gray\"/><text x=\"215\" y=\"90\" font-size=\"12\">自动监测系统</text><text x=\"215\" y=\"160\" font-size=\"12\">水银</text><text x=\"10\" y=\"192\" font-size=\"12\">U形管左端封闭空气，右端开口，右侧液面较高</text></svg>",
+   "checkpointTags": [
+    "封闭气体压强的计算：液柱与活塞",
+    "玻意耳定律",
+    "ΔU、W、Q 的综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><path d=\"M120 35 L120 145 Q120 175 160 175 Q200 175 200 145 L200 35\" fill=\"none\" stroke=\"black\"/><rect x=\"120\" y=\"95\" width=\"16\" height=\"55\" fill=\"gray\"/><rect x=\"184\" y=\"75\" width=\"16\" height=\"75\" fill=\"gray\"/><text x=\"215\" y=\"90\" font-size=\"12\">自动监测系统</text><text x=\"215\" y=\"160\" font-size=\"12\">水银</text><text x=\"10\" y=\"192\" font-size=\"12\">U形管左端封闭空气，右端开口，右侧液面较高</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-diaoyan-dec-5",
+   "no": 5,
+   "type": "single_choice",
+   "stem": "航天器上有一种核电池可用⁹⁰₃₈Sr来制造，其衰变方程为⁹⁰₃₈Sr→⁹⁰₃₉Y+M；2022年中国科学院近代物理研究所合成了一种新核²¹⁰₉₁Pa，其衰变方程为²¹⁰₉₁Pa→²⁰⁶₈₉Ac+N，下列说法正确的是",
+   "options": [
+    "A. ²¹⁰₉₁Pa核的比结合能小于²⁰⁶₈₉Ac核的比结合能",
+    "B. ⁹⁰₃₈Sr→⁹⁰₃₉Y+M是β衰变，β粒子来自于原子核最外层电子",
+    "C. ²¹⁰₉₁Pa→²⁰⁶₈₉Ac+N是α衰变，所放出的α射线穿透能力很强",
+    "D. 若环境温度升高，⁹⁰₃₈Sr与²¹⁰₉₁Pa的半衰期均会变短"
+   ],
+   "answer": "A",
+   "analysis": "衰变放出能量，生成核更稳定，²¹⁰₉₁Pa比结合能小于²⁰⁶₈₉Ac，A对；β粒子来自核内中子转化，B错；α射线穿透能力弱，C错；半衰期与环境温度无关，D错。原答案A，复算一致。",
+   "tags": [
+    "α衰变与β衰变",
+    "比结合能",
+    "半衰期",
+    "联合：核反应方程"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（12月调研）",
+   "paperId": "mock-xhs15-phys-diaoyan-dec",
+   "source": "小红书第15批物理卷（2026～2027学年第一学期12月调研考试高三物理）",
+   "checkpointTags": [
+    "α 衰变与 β 衰变",
+    "比结合能与比结合能曲线",
+    "半衰期"
+   ]
+  },
+  {
+   "id": "mock-xhs15-phys-diaoyan-dec-6",
+   "no": 6,
+   "type": "single_choice",
+   "stem": "与地球公转轨道相切于A点的小行星的公转轨道如图所示，A为小行星的近日点。假设小行星与地球的公转轨道都在同一平面内，地球公转半径为R，小行星的远日点到太阳中心的距离为R₁，万有引力常量为G，则",
+   "options": [
+    "A. 在A点时小行星的加速度小于地球的加速度",
+    "B. 小行星在远日点线速度大小比近日点大",
+    "C. 若已知地球的公转周期为T，则小行星的公转周期为T√((R+R₁)³/(8R³))",
+    "D. 若已知地球的公转周期为T，则由题中已知条件可求出太阳密度"
+   ],
+   "answer": "C",
+   "analysis": "A点处小行星与地球距太阳均为R，加速度相等，A错；远日点速度小于近日点，B错；小行星轨道半长轴为(R+R₁)/2，由开普勒第三定律周期为T((R+R₁)/(2R))^(3/2)=T√((R+R₁)³/(8R³))，C对；不知太阳半径，不能求太阳密度，D错。原答案C，复算一致。",
+   "tags": [
+    "椭圆轨道",
+    "开普勒第三定律",
+    "近日点远日点",
+    "联合：加速度比较"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（12月调研）",
+   "paperId": "mock-xhs15-phys-diaoyan-dec",
+   "source": "小红书第15批物理卷（2026～2027学年第一学期12月调研考试高三物理）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><circle cx=\"215\" cy=\"105\" r=\"58\" fill=\"none\" stroke=\"black\"/><ellipse cx=\"175\" cy=\"95\" rx=\"135\" ry=\"82\" fill=\"none\" stroke=\"black\"/><circle cx=\"215\" cy=\"105\" r=\"5\" fill=\"black\"/><text x=\"200\" y=\"128\" font-size=\"12\">太阳</text><text x=\"282\" y=\"150\" font-size=\"13\">A</text><text x=\"45\" y=\"35\" font-size=\"12\">小行星</text><text x=\"10\" y=\"192\" font-size=\"12\">地球圆轨道半径R，小行星椭圆轨道与之相切于A，远日点距太阳R1</text></svg>",
+   "checkpointTags": [
+    "开普勒三定律及其应用",
+    "行星运行参量的比较（a、v、ω、T 随 r 变化）",
+    "计算天体的密度（含近地卫星式）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><circle cx=\"215\" cy=\"105\" r=\"58\" fill=\"none\" stroke=\"black\"/><ellipse cx=\"175\" cy=\"95\" rx=\"135\" ry=\"82\" fill=\"none\" stroke=\"black\"/><circle cx=\"215\" cy=\"105\" r=\"5\" fill=\"black\"/><text x=\"200\" y=\"128\" font-size=\"12\">太阳</text><text x=\"282\" y=\"150\" font-size=\"13\">A</text><text x=\"45\" y=\"35\" font-size=\"12\">小行星</text><text x=\"10\" y=\"192\" font-size=\"12\">地球圆轨道半径R，小行星椭圆轨道与之相切于A，远日点距太阳R1</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-diaoyan-dec-8",
+   "no": 8,
+   "type": "single_choice",
+   "stem": "如图所示，一简谐横波沿x轴传播，P、Q、N分别是介质中平衡位置位于1 m、4 m、−1 m的三个质点。在t=1 s时刻，波形图如图甲所示（波长4 m，N在波峰，P在波谷，Q在平衡位置且波形斜率为负）。图乙表示质点Q的振动图像（周期4 s，t=0时位移为正最大值附近，t=1 s时过平衡位置向下运动）。下列说法正确的是",
+   "options": [
+    "A. 波沿x轴正方向传播",
+    "B. 在t=1.5 s时刻，质点P的位移与质点Q的位移相同",
+    "C. 在t=0时刻，质点P的加速度比质点Q的加速度大",
+    "D. 质点P与质点N可能在某时刻振动方向相同"
+   ],
+   "answer": "B",
+   "analysis": "由图乙t=1 s时Q向下运动，结合图甲Q处波形斜率为负，波沿x轴负方向传播，A错。t=1.5 s时Q位移为−(√2/2)A，P由波谷向上运动位移也为−(√2/2)A，B对。t=0时Q在最大位移处加速度最大，P在平衡位置附近，C错。P、N相距2 m=λ/2，振动方向始终相反，D错。原答案B，复算一致。",
+   "tags": [
+    "波形图与振动图像",
+    "传播方向判断",
+    "质点位移比较",
+    "联合：半波长反相"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（12月调研）",
+   "paperId": "mock-xhs15-phys-diaoyan-dec",
+   "source": "小红书第15批物理卷（2026～2027学年第一学期12月调研考试高三物理）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"black\"/><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"15\" stroke=\"black\"/><text x=\"310\" y=\"165\" font-size=\"13\">x/m</text><text x=\"45\" y=\"25\" font-size=\"13\">y</text><path d=\"M45 110 Q95 35 145 110 Q195 185 245 110 Q295 35 330 80\" fill=\"none\" stroke=\"black\"/><text x=\"90\" y=\"40\" font-size=\"13\">N</text><text x=\"190\" y=\"190\" font-size=\"13\">P</text><text x=\"262\" y=\"105\" font-size=\"13\">Q</text><text x=\"10\" y=\"192\" font-size=\"12\">甲：t=1s波形，N波峰、P波谷、Q平衡位置；乙：Q振动图像周期4s</text></svg>",
+   "checkpointTags": [
+    "由波形图与振动图像互求信息",
+    "传播方向与振动方向的判断：上下坡法",
+    "波形图与振动图像的区别与联系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"black\"/><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"15\" stroke=\"black\"/><text x=\"310\" y=\"165\" font-size=\"13\">x/m</text><text x=\"45\" y=\"25\" font-size=\"13\">y</text><path d=\"M45 110 Q95 35 145 110 Q195 185 245 110 Q295 35 330 80\" fill=\"none\" stroke=\"black\"/><text x=\"90\" y=\"40\" font-size=\"13\">N</text><text x=\"190\" y=\"190\" font-size=\"13\">P</text><text x=\"262\" y=\"105\" font-size=\"13\">Q</text><text x=\"10\" y=\"192\" font-size=\"12\">甲：t=1s波形，N波峰、P波谷、Q平衡位置；乙：Q振动图像周期4s</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-diaoyan-dec-9",
+   "no": 9,
+   "type": "single_choice",
+   "stem": "一闭合弹性导体圆环半径为r₁、电阻为R，置于光滑绝缘水平桌面上。在桌面内半径为r₂（r₂＞r₁）的圆形区域内存在一方向竖直向下的匀强磁场，如图所示。磁场的磁感应强度大小按B=B₀+kt的规律变化（B₀与k均已知且k＞0），则",
+   "options": [
+    "A. 圆环内电流沿顺时针方向",
+    "B. 圆环内感应电流大小随时间均匀变化",
+    "C. 圆环内感应电流大小恒为kπr₁²/R",
+    "D. 圆环面积有增大的趋势"
+   ],
+   "answer": "C",
+   "analysis": "磁场向下且增强，感应电流的磁场向上，电流沿逆时针方向（俯视），A错；感应电动势E=ΔΦ/Δt=kπr₁²恒定，电流I=kπr₁²/R恒定，B错、C对；圆环有收缩趋势，D错。原答案C，复算一致。",
+   "tags": [
+    "法拉第电磁感应定律",
+    "楞次定律",
+    "感应电流大小",
+    "联合：增缩减扩"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（12月调研）",
+   "paperId": "mock-xhs15-phys-diaoyan-dec",
+   "source": "小红书第15批物理卷（2026～2027学年第一学期12月调研考试高三物理）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><circle cx=\"170\" cy=\"98\" r=\"82\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"5\"/><circle cx=\"170\" cy=\"98\" r=\"58\" fill=\"none\" stroke=\"black\"/><text x=\"130\" y=\"80\" font-size=\"14\">× × ×</text><text x=\"130\" y=\"120\" font-size=\"14\">× × ×</text><text x=\"215\" y=\"150\" font-size=\"13\">r₂</text><text x=\"110\" y=\"150\" font-size=\"13\">r₁</text><text x=\"10\" y=\"192\" font-size=\"12\">导体圆环半径r1在半径r2的向下磁场区域内</text></svg>",
+   "checkpointTags": [
+    "法拉第电磁感应定律",
+    "楞次定律的理解——增反减同",
+    "楞次定律的理解——来拒去留与增缩减扩"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><circle cx=\"170\" cy=\"98\" r=\"82\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"5\"/><circle cx=\"170\" cy=\"98\" r=\"58\" fill=\"none\" stroke=\"black\"/><text x=\"130\" y=\"80\" font-size=\"14\">× × ×</text><text x=\"130\" y=\"120\" font-size=\"14\">× × ×</text><text x=\"215\" y=\"150\" font-size=\"13\">r₂</text><text x=\"110\" y=\"150\" font-size=\"13\">r₁</text><text x=\"10\" y=\"192\" font-size=\"12\">导体圆环半径r1在半径r2的向下磁场区域内</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-diaoyan-dec-10",
+   "no": 10,
+   "type": "single_choice",
+   "stem": "如图，光滑的水平地面上有三个木块A、B、C，B、C之间用轻细绳连接，A叠放在B上。现用一水平恒力F作用在C上，三者开始一起做匀加速运动，运动过程中把一块橡皮泥粘在某一木块上，A、B始终没有相对滑动。则在粘上橡皮泥并达到稳定后，下列说法正确的是",
+   "options": [
+    "A. 若粘在A木块上，绳的拉力增大，A、B间摩擦力增大",
+    "B. 若粘在B木块上，绳的拉力增大，A、B间摩擦力增大",
+    "C. 若粘在C木块上，绳的拉力减小，A、B间摩擦力不变",
+    "D. 无论粘在哪个木块上，绳的拉力均增大"
+   ],
+   "answer": "A",
+   "analysis": "粘上橡皮泥后总质量增大，加速度a=F/M总减小。绳拉力T=(mA+mB+粘在A或B上的橡皮泥质量)a：粘在A或B上时分子分母同增m₀且分子小于分母，T增大；粘在C上时T减小，D错。A、B间摩擦力f=mA′a：粘在A上时(mA+m₀)F/(M总+m₀)增大，A对；粘在B或C上时f=mAF/(M总+m₀)减小，B、C错。原答案A，复算一致。",
+   "tags": [
+    "连接体问题",
+    "绳拉力变化",
+    "静摩擦力",
+    "联合：整体法与隔离法"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（12月调研）",
+   "paperId": "mock-xhs15-phys-diaoyan-dec",
+   "source": "小红书第15批物理卷（2026～2027学年第一学期12月调研考试高三物理）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><rect x=\"70\" y=\"62\" width=\"52\" height=\"38\" fill=\"none\" stroke=\"black\"/><text x=\"90\" y=\"86\" font-size=\"14\">A</text><rect x=\"70\" y=\"100\" width=\"52\" height=\"42\" fill=\"none\" stroke=\"black\"/><text x=\"90\" y=\"127\" font-size=\"14\">B</text><line x1=\"122\" y1=\"125\" x2=\"215\" y2=\"125\" stroke=\"black\"/><rect x=\"215\" y=\"100\" width=\"52\" height=\"42\" fill=\"none\" stroke=\"black\"/><text x=\"235\" y=\"127\" font-size=\"14\">C</text><line x1=\"267\" y1=\"121\" x2=\"320\" y2=\"121\" stroke=\"black\"/><text x=\"300\" y=\"110\" font-size=\"14\">F</text><line x1=\"35\" y1=\"142\" x2=\"330\" y2=\"142\" stroke=\"black\"/><text x=\"10\" y=\"192\" font-size=\"12\">A叠放在B上，B与C用绳连接，恒力F拉C向右</text></svg>",
+   "checkpointTags": [
+    "连接体问题（整体法求 a、隔离法求内力）",
+    "整体法与隔离法的选择",
+    "牛顿第二定律的内容与表达式 F=ma"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><rect x=\"70\" y=\"62\" width=\"52\" height=\"38\" fill=\"none\" stroke=\"black\"/><text x=\"90\" y=\"86\" font-size=\"14\">A</text><rect x=\"70\" y=\"100\" width=\"52\" height=\"42\" fill=\"none\" stroke=\"black\"/><text x=\"90\" y=\"127\" font-size=\"14\">B</text><line x1=\"122\" y1=\"125\" x2=\"215\" y2=\"125\" stroke=\"black\"/><rect x=\"215\" y=\"100\" width=\"52\" height=\"42\" fill=\"none\" stroke=\"black\"/><text x=\"235\" y=\"127\" font-size=\"14\">C</text><line x1=\"267\" y1=\"121\" x2=\"320\" y2=\"121\" stroke=\"black\"/><text x=\"300\" y=\"110\" font-size=\"14\">F</text><line x1=\"35\" y1=\"142\" x2=\"330\" y2=\"142\" stroke=\"black\"/><text x=\"10\" y=\"192\" font-size=\"12\">A叠放在B上，B与C用绳连接，恒力F拉C向右</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-diaoyan-dec-11",
+   "no": 11,
+   "type": "single_choice",
+   "stem": "如图甲所示，竖直平面内的匀强电场中，有一质量为m=0.8 kg、带电量为q=+0.5 C的小球（可视为质点），小球在半径R=2 m的竖直光滑圆轨道内，从与圆心等高的A点以初速度v₀沿轨道切线向下运动，恰好能做完整的圆周运动。角度θ为小球从A点起沿运动方向转过的圆心角，C点为轨道最低点。已知小球在运动过程中电势能Ep随角度θ的变化如图乙所示（θ=0时Ep=−Ep0，θ=π时Ep=+Ep0，θ=2π时Ep=−Ep0），电势能的最大值Ep0=12 J，g=10 m/s²，下列说法正确的是",
+   "options": [
+    "A. 电场强度的方向水平向右",
+    "B. 电场强度的大小为6 N/C",
+    "C. 小球从A点运动到C点的过程中机械能先增大后减小",
+    "D. 小球在运动过程中对轨道压力的最大值为60 N"
+   ],
+   "answer": "D",
+   "analysis": "A点（最左端）电势能最小、对侧电势能最大，正电荷电势能沿电场方向减小，故电场方向水平向左，A错；qE·2R=2Ep0，E=12 N/C，B错。A到C过程中电势能增大、电场力做负功，机械能减小，C错。等效重力为重力8 N与电场力6 N的合力10 N；恰好完整圆周运动时等效最高点支持力为零，由能量关系得等效最低点支持力60 N，即对轨道压力最大值60 N，D对。原答案D，复算一致。",
+   "tags": [
+    "等效重力",
+    "电势能图像",
+    "圆周运动临界",
+    "联合：轨道压力最大值"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（12月调研）",
+   "paperId": "mock-xhs15-phys-diaoyan-dec",
+   "source": "小红书第15批物理卷（2026～2027学年第一学期12月调研考试高三物理）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><circle cx=\"115\" cy=\"95\" r=\"68\" fill=\"none\" stroke=\"black\"/><circle cx=\"47\" cy=\"95\" r=\"8\" fill=\"none\" stroke=\"black\"/><text x=\"25\" y=\"90\" font-size=\"13\">A</text><text x=\"108\" y=\"182\" font-size=\"13\">C</text><text x=\"118\" y=\"90\" font-size=\"13\">O</text><path d=\"M225 140 Q255 45 285 140\" fill=\"none\" stroke=\"black\"/><text x=\"215\" y=\"45\" font-size=\"12\">Ep0=12J</text><text x=\"255\" y=\"165\" font-size=\"12\">θ</text><text x=\"10\" y=\"192\" font-size=\"12\">甲：圆轨道半径2m，A在最左端、C为最低点；乙：Ep-θ图像最大值12J</text></svg>",
+   "checkpointTags": [
+    "带电粒子在组合场（重力+电场）中的曲线运动定性分析",
+    "竖直面圆周的动力学与能量综合",
+    "电场中的功能关系总结"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><circle cx=\"115\" cy=\"95\" r=\"68\" fill=\"none\" stroke=\"black\"/><circle cx=\"47\" cy=\"95\" r=\"8\" fill=\"none\" stroke=\"black\"/><text x=\"25\" y=\"90\" font-size=\"13\">A</text><text x=\"108\" y=\"182\" font-size=\"13\">C</text><text x=\"118\" y=\"90\" font-size=\"13\">O</text><path d=\"M225 140 Q255 45 285 140\" fill=\"none\" stroke=\"black\"/><text x=\"215\" y=\"45\" font-size=\"12\">Ep0=12J</text><text x=\"255\" y=\"165\" font-size=\"12\">θ</text><text x=\"10\" y=\"192\" font-size=\"12\">甲：圆轨道半径2m，A在最左端、C为最低点；乙：Ep-θ图像最大值12J</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-diaoyan-dec-12",
+   "no": 12,
+   "type": "experiment",
+   "stem": "（15分）为了探究质量一定时，物体的加速度与力的关系，某同学设计了如图所示的实验装置（小车在长木板上，纸带连打点计时器；轻绳一端连小车，绕过桌边定滑轮后向下绕过挂钩码的动滑轮，另一端固定在竖直悬挂的弹簧测力计下端）。其中小车质量为M，钩码质量为m，弹簧测力计可测出轻绳中的拉力大小，重力加速度为g，实验时先平衡好摩擦力。（1）如图乙为某次实验得到的纸带（相邻计数点间还有一个计时点，即计数点时间间隔0.04 s），已知打点计时器采用的是频率为50 Hz的交流电，根据纸带可求出小车的加速度大小为____m/s²（结果保留两位有效数字）；纸带数据：AB=7.21 cm，BC=7.74 cm，CD=8.27 cm，DE=8.80 cm。（2）本实验中钩码的质量____（填“需要”或“不需要”）远小于小车的质量；（3）在探究加速度与力的关系时，弹簧测力计的示数记为F，改变钩码的质量m，依次记录弹簧测力计的示数F并求出所对应的小车加速度大小a，以下图像中能正确反映小车加速度a与弹簧测力计的示数F之间规律的是____（A.过原点的直线 B.纵轴截距大于零的直线 C.向上弯曲的曲线 D.向下弯曲的曲线）；（4）已知第（3）问中正确图像中的直线（或直线部分）的斜率大小为k，则该小车的质量M=____；（5）若不断增大钩码质量，小车的加速度随之增大，但最大值不会超过____。",
+   "options": [],
+   "answer": "（1）3.3（2）不需要（3）A（4）1/k（5）2g",
+   "analysis": "（1）相邻计数点位移差Δx=0.53 cm，a=Δx/T²=0.0053/0.04² m/s²≈3.3 m/s²。（2）弹簧测力计直接测绳拉力，不需要钩码质量远小于小车质量。（3）小车受拉力F，a=F/M，a-F图像为过原点直线，选A。（4）斜率k=1/M，M=1/k。（5）钩码加速度为小车加速度的一半，mg−2F=ma/2且F=Ma，m→∞时a→2g。原答案与复算一致。",
+   "tags": [
+    "探究加速度与力关系",
+    "纸带逐差法",
+    "动滑轮约束",
+    "联合：a-F图像斜率"
+   ],
+   "score": 15,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（12月调研）",
+   "paperId": "mock-xhs15-phys-diaoyan-dec",
+   "source": "小红书第15批物理卷（2026～2027学年第一学期12月调研考试高三物理）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"35\" y1=\"100\" x2=\"325\" y2=\"100\" stroke=\"black\"/><circle cx=\"55\" cy=\"100\" r=\"4\" fill=\"black\"/><text x=\"48\" y=\"82\" font-size=\"13\">A</text><circle cx=\"115\" cy=\"100\" r=\"4\" fill=\"black\"/><text x=\"108\" y=\"82\" font-size=\"13\">B</text><circle cx=\"180\" cy=\"100\" r=\"4\" fill=\"black\"/><text x=\"173\" y=\"82\" font-size=\"13\">C</text><circle cx=\"250\" cy=\"100\" r=\"4\" fill=\"black\"/><text x=\"243\" y=\"82\" font-size=\"13\">D</text><circle cx=\"315\" cy=\"100\" r=\"4\" fill=\"black\"/><text x=\"308\" y=\"82\" font-size=\"13\">E</text><text x=\"60\" y=\"135\" font-size=\"12\">7.21 7.74 8.27 8.80 cm</text><text x=\"10\" y=\"192\" font-size=\"12\">纸带计数点A-E，间距7.21、7.74、8.27、8.80cm，间隔0.04s</text></svg>",
+   "checkpointTags": [
+    "控制变量法与实验方案设计",
+    "由纸带求瞬时速度与加速度（逐差法）",
+    "a–F 与 a–1/m 图像处理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"35\" y1=\"100\" x2=\"325\" y2=\"100\" stroke=\"black\"/><circle cx=\"55\" cy=\"100\" r=\"4\" fill=\"black\"/><text x=\"48\" y=\"82\" font-size=\"13\">A</text><circle cx=\"115\" cy=\"100\" r=\"4\" fill=\"black\"/><text x=\"108\" y=\"82\" font-size=\"13\">B</text><circle cx=\"180\" cy=\"100\" r=\"4\" fill=\"black\"/><text x=\"173\" y=\"82\" font-size=\"13\">C</text><circle cx=\"250\" cy=\"100\" r=\"4\" fill=\"black\"/><text x=\"243\" y=\"82\" font-size=\"13\">D</text><circle cx=\"315\" cy=\"100\" r=\"4\" fill=\"black\"/><text x=\"308\" y=\"82\" font-size=\"13\">E</text><text x=\"60\" y=\"135\" font-size=\"12\">7.21 7.74 8.27 8.80 cm</text><text x=\"10\" y=\"192\" font-size=\"12\">纸带计数点A-E，间距7.21、7.74、8.27、8.80cm，间隔0.04s</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-diaoyan-dec-13",
+   "no": 13,
+   "type": "calculation",
+   "stem": "（6分）如图所示，直角梯形ABMD为由某种透明材料制成的柱体的横截面（AB竖直、BM水平、∠BMD=60°），一细束光由MD边的中点O垂直入射，在BM边恰好发生全反射，最后从AB边射出。已知∠BMD=60°，BM=3a，MD=2a，光在真空中的传播速度为c。求：（1）该透明材料对该光的折射率n；（2）光从O点入射到从AB边射出所用的时间t。",
+   "options": [],
+   "answer": "（1）2√3/3（2）10a/(3c)",
+   "analysis": "（1）光在BM边恰好全反射，入射角等于临界角，由几何关系临界角C=60°，sinC=1/n，解得n=2√3/3。（2）光在柱体中传播距离s=a·tan60°+(3a−2a)/cos30°=5√3a/3，传播速度v=c/n，时间t=s/v=10a/(3c)。原答案与复算一致。",
+   "tags": [
+    "全反射临界角",
+    "折射率",
+    "光路几何",
+    "联合：传播时间"
+   ],
+   "score": 6,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（12月调研）",
+   "paperId": "mock-xhs15-phys-diaoyan-dec",
+   "source": "小红书第15批物理卷（2026～2027学年第一学期12月调研考试高三物理）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><path d=\"M80 40 L235 40 L300 155 L80 155 Z\" fill=\"none\" stroke=\"black\"/><text x=\"68\" y=\"38\" font-size=\"13\">A</text><text x=\"240\" y=\"35\" font-size=\"13\">D</text><text x=\"68\" y=\"172\" font-size=\"13\">B</text><text x=\"303\" y=\"162\" font-size=\"13\">M 60°</text><circle cx=\"268\" cy=\"98\" r=\"3\" fill=\"black\"/><text x=\"275\" y=\"92\" font-size=\"13\">O</text><line x1=\"320\" y1=\"70\" x2=\"268\" y2=\"98\" stroke=\"black\"/><text x=\"10\" y=\"192\" font-size=\"12\">直角梯形ABMD，∠M=60°，光从MD中点O垂直入射</text></svg>",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><path d=\"M80 40 L235 40 L300 155 L80 155 Z\" fill=\"none\" stroke=\"black\"/><text x=\"68\" y=\"38\" font-size=\"13\">A</text><text x=\"240\" y=\"35\" font-size=\"13\">D</text><text x=\"68\" y=\"172\" font-size=\"13\">B</text><text x=\"303\" y=\"162\" font-size=\"13\">M 60°</text><circle cx=\"268\" cy=\"98\" r=\"3\" fill=\"black\"/><text x=\"275\" y=\"92\" font-size=\"13\">O</text><line x1=\"320\" y1=\"70\" x2=\"268\" y2=\"98\" stroke=\"black\"/><text x=\"10\" y=\"192\" font-size=\"12\">直角梯形ABMD，∠M=60°，光从MD中点O垂直入射</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-diaoyan-dec-14",
+   "no": 14,
+   "type": "calculation",
+   "stem": "（8分）如图所示，平行板AB竖直放置；平行板CD水平放置，其长度为2L、间距为L，在CD板右侧L处有一高度为L竖直放置的接收板，B板中央小孔、CD板中央及接收板中点在同一水平直线上。在靠近A板中间位置由静止释放一质量为m、电荷量为+q的粒子，粒子穿过B板中央小孔，最后恰好打在接收板下端点。已知AB板间电压为U₀，CD板间加恒定电压，不计粒子重力，求：（1）粒子刚出B板小孔时的速度大小v；（2）CD板间电压U。",
+   "options": [],
+   "answer": "（1）√(2qU₀/m)（2）U₀/4",
+   "analysis": "（1）由动能定理qU₀=½mv²，v=√(2qU₀/m)。（2）粒子在CD间偏转侧移y，由几何关系y/(2L)=(L/2)/(L+L)，得y=L/4；又y=½(qU/(mL))(2L/v)²=2qUL/(mv²)，联立解得U=U₀/4。原答案与复算一致。",
+   "tags": [
+    "加速电场",
+    "偏转电场",
+    "类平抛侧移",
+    "联合：几何关系"
+   ],
+   "score": 8,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（12月调研）",
+   "paperId": "mock-xhs15-phys-diaoyan-dec",
+   "source": "小红书第15批物理卷（2026～2027学年第一学期12月调研考试高三物理）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"70\" y1=\"45\" x2=\"70\" y2=\"155\" stroke=\"black\" stroke-width=\"3\"/><text x=\"62\" y=\"175\" font-size=\"13\">A</text><line x1=\"130\" y1=\"45\" x2=\"130\" y2=\"92\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"130\" y1=\"108\" x2=\"130\" y2=\"155\" stroke=\"black\" stroke-width=\"3\"/><text x=\"122\" y=\"175\" font-size=\"13\">B</text><line x1=\"130\" y1=\"62\" x2=\"255\" y2=\"62\" stroke=\"black\" stroke-width=\"3\"/><text x=\"185\" y=\"52\" font-size=\"13\">C</text><line x1=\"130\" y1=\"138\" x2=\"255\" y2=\"138\" stroke=\"black\" stroke-width=\"3\"/><text x=\"185\" y=\"160\" font-size=\"13\">D</text><line x1=\"305\" y1=\"62\" x2=\"305\" y2=\"138\" stroke=\"black\" stroke-width=\"3\"/><text x=\"278\" y=\"52\" font-size=\"11\">接收板</text><text x=\"10\" y=\"192\" font-size=\"12\">AB竖直加速板，CD水平偏转板长2L间距L，右侧L处接收板高L</text></svg>",
+   "checkpointTags": [
+    "加速电场与动能定理 qU=½mv²−½mv₀²",
+    "先加速后偏转的综合计算（y 与加速电压、偏转电压的关系）",
+    "偏转位移公式 y=qUL²/(2mdv₀²) 的推导"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"70\" y1=\"45\" x2=\"70\" y2=\"155\" stroke=\"black\" stroke-width=\"3\"/><text x=\"62\" y=\"175\" font-size=\"13\">A</text><line x1=\"130\" y1=\"45\" x2=\"130\" y2=\"92\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"130\" y1=\"108\" x2=\"130\" y2=\"155\" stroke=\"black\" stroke-width=\"3\"/><text x=\"122\" y=\"175\" font-size=\"13\">B</text><line x1=\"130\" y1=\"62\" x2=\"255\" y2=\"62\" stroke=\"black\" stroke-width=\"3\"/><text x=\"185\" y=\"52\" font-size=\"13\">C</text><line x1=\"130\" y1=\"138\" x2=\"255\" y2=\"138\" stroke=\"black\" stroke-width=\"3\"/><text x=\"185\" y=\"160\" font-size=\"13\">D</text><line x1=\"305\" y1=\"62\" x2=\"305\" y2=\"138\" stroke=\"black\" stroke-width=\"3\"/><text x=\"278\" y=\"52\" font-size=\"11\">接收板</text><text x=\"10\" y=\"192\" font-size=\"12\">AB竖直加速板，CD水平偏转板长2L间距L，右侧L处接收板高L</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-diaoyan-dec-15",
+   "no": 15,
+   "type": "calculation",
+   "stem": "（12分）如图所示，半径为R的圆形区域内存在磁感应强度大小为B的匀强磁场，方向垂直纸面向里。MN为圆形区域内的直径（水平），半径OK垂直于直径MN（K在正下方），圆周上点P到MN的距离为R/2（P在左上方）。一束质量为m、电荷量为−q的带电粒子沿平行于MN的方向以不同速率从P点进入匀强磁场，不计粒子重力。（1）若粒子恰好能经过O点，求入射速度大小v；（2）若粒子恰好能从K点射出，求粒子在磁场中运动的时间t；（3）若该束粒子由M点向磁场内任意方向发射，发射速度大小均为v=2qBR/m，求粒子在磁场中运行的最长时间tmax。",
+   "options": [],
+   "answer": "（1）qBR/m（2）2πm/(3qB)（3）πm/(3qB)",
+   "analysis": "（1）粒子经O点时由几何关系得轨迹半径r=R，qvB=mv²/r，v=qBR/m。（2）从K点射出时轨迹圆心角为120°，周期T=2πm/(qB)，t=(120°/360°)T=2πm/(3qB)。（3）轨迹半径r=2R，从N点射出时弦MN最长、圆心角60°，时间最长tmax=(60°/360°)T=πm/(3qB)。原答案与复算一致。",
+   "tags": [
+    "有界磁场",
+    "轨迹半径与圆心角",
+    "最长时间",
+    "联合：弦长与时间"
+   ],
+   "score": 12,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（12月调研）",
+   "paperId": "mock-xhs15-phys-diaoyan-dec",
+   "source": "小红书第15批物理卷（2026～2027学年第一学期12月调研考试高三物理）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><circle cx=\"175\" cy=\"95\" r=\"78\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"5\"/><line x1=\"97\" y1=\"95\" x2=\"253\" y2=\"95\" stroke=\"black\" stroke-dasharray=\"4\"/><text x=\"78\" y=\"100\" font-size=\"13\">M</text><text x=\"258\" y=\"100\" font-size=\"13\">N</text><circle cx=\"175\" cy=\"95\" r=\"3\" fill=\"black\"/><text x=\"182\" y=\"90\" font-size=\"13\">O</text><text x=\"168\" y=\"190\" font-size=\"13\">K</text><circle cx=\"107\" cy=\"56\" r=\"3\" fill=\"black\"/><text x=\"88\" y=\"52\" font-size=\"13\">P</text><text x=\"150\" y=\"75\" font-size=\"14\">× ×</text><text x=\"10\" y=\"192\" font-size=\"12\">圆形磁场半径R，MN水平直径，K在正下方，P距MN为R/2</text></svg>",
+   "checkpointTags": [
+    "带电粒子在有界磁场中的运动",
+    "轨迹的描绘与运动时间",
+    "半径的确定与几何关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><circle cx=\"175\" cy=\"95\" r=\"78\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"5\"/><line x1=\"97\" y1=\"95\" x2=\"253\" y2=\"95\" stroke=\"black\" stroke-dasharray=\"4\"/><text x=\"78\" y=\"100\" font-size=\"13\">M</text><text x=\"258\" y=\"100\" font-size=\"13\">N</text><circle cx=\"175\" cy=\"95\" r=\"3\" fill=\"black\"/><text x=\"182\" y=\"90\" font-size=\"13\">O</text><text x=\"168\" y=\"190\" font-size=\"13\">K</text><circle cx=\"107\" cy=\"56\" r=\"3\" fill=\"black\"/><text x=\"88\" y=\"52\" font-size=\"13\">P</text><text x=\"150\" y=\"75\" font-size=\"14\">× ×</text><text x=\"10\" y=\"192\" font-size=\"12\">圆形磁场半径R，MN水平直径，K在正下方，P距MN为R/2</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-diaoyan-dec-16",
+   "no": 16,
+   "type": "calculation",
+   "stem": "（15分）某轨道模型如图所示，弧形轨道AB在B处与水平轨道平滑连接，CDE是圆形轨道，C、E略微错开，FG为长度L₁=2 m的传送带，GP为长度L₂=10 m的水平面，PQ为足够长的水平面。一质量m=2 kg的可视为质点的小滑块a从距离水平轨道高h=1.8 m处由静止滑下，恰好能通过圆形轨道最高点D，之后滑上以恒定速率v₀=8 m/s顺时针转动的传送带，a离开传送带时与静置于水平面GP上、质量M=2 kg、长度L₃=10 m的长木板b发生弹性碰撞。已知滑块a与传送带间、木板b与水平面PQ间的动摩擦因数均为μ=0.8，其他摩擦和阻力均不计，g=10 m/s²。求：（1）CDE圆形轨道的半径R；（2）滑块a与传送带间因摩擦产生的热量Q；（3）滑块a与长木板b碰撞后，b经时间t₁停下；若a从高3h处由静止滑下，碰撞后b经时间t₂停下，求t₁∶t₂。",
+   "options": [],
+   "answer": "（1）0.72 m（2）4 J（3）1∶1",
+   "analysis": "（1）恰过最高点mg=mv²/R，mgh−2mgR=½mv²，解得R=0.72 m。（2）a到传送带时速度vC=√(2gh)=6 m/s，加速度a=μg=8 m/s²，加速位移x₁=(v₀²−vC²)/(2a)=1.75 m，传送带位移x₂=v₀(v₀−vC)/a=2 m，热量Q=μmg(x₂−x₁)=4 J。（3）第一次碰前a速度8 m/s，弹性碰撞后b速度v₁=8 m/s；第二次a到传送带速度6√3 m/s，在带上减速后碰前速度√76 m/s，碰后b速度√76 m/s。b恰好完全进入PQ所需速度√80 m/s，两次均未完全进入即停下；进入PQ过程中摩擦力Ff=(μMg/L₃)x与位移成正比，做简谐运动，时间均为四分之一周期，t₁∶t₂=1∶1。原答案与复算一致。",
+   "tags": [
+    "圆轨道临界",
+    "传送带摩擦生热",
+    "弹性碰撞",
+    "联合：变摩擦力与简谐运动"
+   ],
+   "score": 15,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（12月调研）",
+   "paperId": "mock-xhs15-phys-diaoyan-dec",
+   "source": "小红书第15批物理卷（2026～2027学年第一学期12月调研考试高三物理）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><path d=\"M35 45 Q75 130 125 140\" fill=\"none\" stroke=\"black\"/><text x=\"28\" y=\"40\" font-size=\"13\">A</text><circle cx=\"160\" cy=\"108\" r=\"32\" fill=\"none\" stroke=\"black\"/><text x=\"153\" y=\"70\" font-size=\"13\">D</text><line x1=\"35\" y1=\"140\" x2=\"330\" y2=\"140\" stroke=\"black\"/><rect x=\"205\" y=\"128\" width=\"95\" height=\"12\" fill=\"none\" stroke=\"black\"/><text x=\"245\" y=\"122\" font-size=\"13\">b</text><text x=\"300\" y=\"132\" font-size=\"13\">P Q</text><text x=\"10\" y=\"192\" font-size=\"12\">弧形轨道AB、圆轨道CDE、传送带FG、水平面GP上长木板b、粗糙面PQ</text></svg>",
+   "checkpointTags": [
+    "轻绳模型（最高点临界速度 √gr）",
+    "摩擦生热与相对路程 Q=f·s相对",
+    "弹性碰撞及其规律",
+    "简谐运动及其判定条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><path d=\"M35 45 Q75 130 125 140\" fill=\"none\" stroke=\"black\"/><text x=\"28\" y=\"40\" font-size=\"13\">A</text><circle cx=\"160\" cy=\"108\" r=\"32\" fill=\"none\" stroke=\"black\"/><text x=\"153\" y=\"70\" font-size=\"13\">D</text><line x1=\"35\" y1=\"140\" x2=\"330\" y2=\"140\" stroke=\"black\"/><rect x=\"205\" y=\"128\" width=\"95\" height=\"12\" fill=\"none\" stroke=\"black\"/><text x=\"245\" y=\"122\" font-size=\"13\">b</text><text x=\"300\" y=\"132\" font-size=\"13\">P Q</text><text x=\"10\" y=\"192\" font-size=\"12\">弧形轨道AB、圆轨道CDE、传送带FG、水平面GP上长木板b、粗糙面PQ</text></svg>"
+  }
+ ]
+}

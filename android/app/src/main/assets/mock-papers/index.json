@@ -1,5 +1,5 @@
 {
- "batch": "抖音第九批合入（2026-12-13，Victoria明确同意）新增5套/82题（生物25、化学15、数学25、物理17；终查重剔除0题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计972套、结构化965套/13356题，距25000差11644道。三镜像已同步。语文/地理零新增。",
+ "batch": "小红书第15批剩余OCR入库（2026-12-13，英语收网）新增9套/154题（物理54、化学56、生物44；终查重剔除4题，独立复算+原答案对照，3题复算矛盾跳过明示，图依赖题重绘figureSvg）；逐张OCR+逐题多标签。累计981套、结构化974套/13510题，距25000差11490道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -29951,24 +29951,303 @@
    "title": "高一物理必修二期末模拟卷（抖音第九批）",
    "totalScore": 100,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2027届高三年级七校12月联合学业质量评价物理（小红书图片套卷12张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs15-phys-qixiao-dec",
+   "note": "小红书第15批剩余（12图有答案）；入库13题，第7/10题复算与原答案矛盾无正确选项跳过明示；13题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "2027届高三年级七校12月联合学业质量评价物理（小红书图片套卷12张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（七校联考）",
+   "questionCount": 13,
+   "structure": {
+    "objective": 8,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs15-phys-qixiao-dec.json",
+   "subject": "物理",
+   "title": "2027届高三年级七校12月联合学业质量评价物理",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2026年12月高三年级过程性作业评价物理C卷（小红书图片套卷10张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs15-phys-c-dec",
+   "note": "小红书第15批剩余（10图有答案）；入库15题复算一致；15题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "2026年12月高三年级过程性作业评价物理C卷（小红书图片套卷10张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（过程性作业评价）",
+   "questionCount": 15,
+   "structure": {
+    "objective": 10,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs15-phys-c-dec.json",
+   "subject": "物理",
+   "title": "2026年12月高三年级过程性作业评价物理C卷",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2026~2027学年第一学期12月调研考试高三物理（小红书图片套卷9张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs15-phys-diaoyan-dec",
+   "note": "小红书第15批剩余（9图有答案）；入库15题，第7题复算与原答案矛盾跳过明示；15题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "2026~2027学年第一学期12月调研考试高三物理（小红书图片套卷9张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（12月调研）",
+   "questionCount": 15,
+   "structure": {
+    "objective": 10,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs15-phys-diaoyan-dec.json",
+   "subject": "物理",
+   "title": "2026~2027学年第一学期12月调研考试高三物理",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高三年级过程性作业评价物理A卷（小红书图片套卷10张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs15b-phys-g3-a-202612",
+   "note": "小红书第15批剩余（10图有答案）；入库15题复算一致；11题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "高三年级过程性作业评价物理A卷（小红书图片套卷10张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（模拟）",
+   "questionCount": 11,
+   "structure": {
+    "objective": 6,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs15b-phys-g3-a-202612.json",
+   "subject": "物理",
+   "title": "高三年级过程性作业评价物理A卷",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高三12月化学试卷（小红书图片套卷12张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs15b-chem-g3-dec",
+   "note": "小红书第15批剩余（12图有答案）；入库19题复算一致；19题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "高三12月化学试卷（小红书图片套卷12张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（模拟）",
+   "questionCount": 19,
+   "structure": {
+    "objective": 15,
+    "subjective": 4
+   },
+   "structuredFile": "mock-xhs15b-chem-g3-dec.json",
+   "subject": "化学",
+   "title": "高三12月化学试卷",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高三化学2027届12月（广东素材）（小红书图片套卷16张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs15b-chem-guangdong-g3-dec",
+   "note": "小红书第15批剩余（16图有答案）；入库20题复算一致；20题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "高三化学2027届12月（广东素材）（小红书图片套卷16张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "广东",
+   "questionCount": 20,
+   "structure": {
+    "objective": 16,
+    "subjective": 4
+   },
+   "structuredFile": "mock-xhs15b-chem-guangdong-g3-dec.json",
+   "subject": "化学",
+   "title": "高三化学2027届12月（广东素材）",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2027届高三第二次调研测试化学（小红书图片套卷8张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs15-chem-2027-g3-diaoyan2",
+   "note": "小红书第15批剩余（8图有答案）；入库17题复算一致；17题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "2027届高三第二次调研测试化学（小红书图片套卷8张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（高三调研）",
+   "questionCount": 17,
+   "structure": {
+    "objective": 13,
+    "subjective": 4
+   },
+   "structuredFile": "mock-xhs15-chem-2027-g3-diaoyan2.json",
+   "subject": "化学",
+   "title": "2027届高三第二次调研测试化学",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高三生物学四（27H）（小红书图片套卷13张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs15-bio-2027-g3-bio4",
+   "note": "小红书第15批剩余（13图有答案）；入库21题复算一致；21题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "高三生物学四（27H）（小红书图片套卷13张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（高三模拟）",
+   "questionCount": 21,
+   "structure": {
+    "objective": 16,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs15-bio-2027-g3-bio4.json",
+   "subject": "生物",
+   "title": "高三生物学四（27H）",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2027届高三年级七校12月联合学业质量评价生物学（小红书图片套卷12张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs15-bio-2027-g3-qixiao12",
+   "note": "小红书第15批剩余（12图有答案）；入库23题复算一致，评分参考印刷误记已注明修正；23题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "2027届高三年级七校12月联合学业质量评价生物学（小红书图片套卷12张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（七校联考）",
+   "questionCount": 23,
+   "structure": {
+    "objective": 18,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs15-bio-2027-g3-qixiao12.json",
+   "subject": "生物",
+   "title": "2027届高三年级七校12月联合学业质量评价生物学",
+   "totalScore": 100,
+   "year": 2026
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 187,
-   "structured": 2329
+   "papers": 190,
+   "structured": 2385
   },
   "数学": {
    "papers": 223,
    "structured": 2793
   },
   "物理": {
-   "papers": 169,
-   "structured": 1943
+   "papers": 173,
+   "structured": 1997
   },
   "生物": {
-   "papers": 175,
-   "structured": 2206
+   "papers": 177,
+   "structured": 2250
   },
   "英语": {
    "papers": 218,
@@ -29979,10 +30258,10 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 972,
+  "papers": 981,
   "searchIndexEntries": 728,
-  "structuredPapers": 965,
-  "structuredQuestions": 13356
+  "structuredPapers": 974,
+  "structuredQuestions": 13510
  },
  "updatedAt": "2026-12-13",
  "version": 97

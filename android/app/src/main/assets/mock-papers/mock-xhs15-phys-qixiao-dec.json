@@ -1,0 +1,417 @@
+{
+ "answerNote": "试卷8页、答案4页齐全，共15题。原答案选择题1～10：A B B C C B C BD BC ABD。逐题独立复算：第7题C选项按题面数据应为P点到偏转电场右边界距离√3H−L₀/2，与原卷选项(√3H−L₀)/2不一致，且其余选项均错误，无正确选项，跳过不入库；第10题D选项按螺旋运动分解复算（对角面ab′c′d、从顶点c飞出）所需磁感应强度不等于√2B₀/3，与原答案ABD不一致，跳过不入库。其余13题复算与原答案一致。分值：单选每题4分、多选每题6分，11题7分、12题8分、13题9分、14题14分、15题16分。",
+ "paper": {
+  "id": "mock-xhs15-phys-qixiao-dec",
+  "subject": "物理",
+  "year": 2026,
+  "province": "全国（七校联考）",
+  "duration": 75,
+  "totalScore": 100
+ },
+ "questions": [
+  {
+   "id": "mock-xhs15-phys-qixiao-dec-1",
+   "no": 1,
+   "type": "single_choice",
+   "stem": "某电场的电场线分布如图中实线所示（电场线整体向上弯曲，N点附近电场线较密、M点附近较疏），一带电粒子只在静电力作用下沿图中虚线所示的路径运动，先后通过M点和N点（轨迹由N向M弯曲、凹侧向下）。下列说法正确的是",
+   "options": [
+    "A. 粒子在M、N点的速度大小关系为vM＜vN",
+    "B. 粒子在M、N点的加速度大小关系为aM＞aN",
+    "C. 粒子在M处电势能低于N处",
+    "D. 粒子带正电"
+   ],
+   "answer": "A",
+   "analysis": "轨迹凹侧向下，静电力指向凹侧、与电场线方向相反，粒子带负电，D错；N处电场线较密，aN＞aM，B错；沿电场线电势降低，φM＜φN，负电荷电势能Ep=qφ，故M处电势能较高，C错；由N到M静电力做负功，vM＜vN，A对。原答案A，复算一致。",
+   "tags": [
+    "电场线与轨迹",
+    "电势能",
+    "加速度大小比较",
+    "联合：电场线疏密与电势"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（七校联考）",
+   "paperId": "mock-xhs15-phys-qixiao-dec",
+   "source": "小红书第15批物理卷（2027届高三年级七校12月联合学业质量评价，2026年12月4日考试，衡水中学命题）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><path d=\"M90 170 Q80 80 130 25\" fill=\"none\" stroke=\"black\"/><path d=\"M160 170 Q165 80 215 25\" fill=\"none\" stroke=\"black\"/><path d=\"M230 170 Q250 90 300 35\" fill=\"none\" stroke=\"black\"/><path d=\"M70 135 Q170 95 270 70\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"5\"/><circle cx=\"105\" cy=\"122\" r=\"4\" fill=\"black\"/><text x=\"85\" y=\"145\" font-size=\"14\">N</text><circle cx=\"205\" cy=\"88\" r=\"4\" fill=\"black\"/><text x=\"212\" y=\"82\" font-size=\"14\">M</text><text x=\"10\" y=\"192\" font-size=\"12\">电场线（实线向上）与轨迹N→M（虚线）</text></svg>",
+   "checkpointTags": [
+    "电场线与带电粒子运动轨迹的区别",
+    "电场线疏密与切线方向的读图",
+    "电势与电势能的综合判断（正、负电荷分别讨论）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><path d=\"M90 170 Q80 80 130 25\" fill=\"none\" stroke=\"black\"/><path d=\"M160 170 Q165 80 215 25\" fill=\"none\" stroke=\"black\"/><path d=\"M230 170 Q250 90 300 35\" fill=\"none\" stroke=\"black\"/><path d=\"M70 135 Q170 95 270 70\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"5\"/><circle cx=\"105\" cy=\"122\" r=\"4\" fill=\"black\"/><text x=\"85\" y=\"145\" font-size=\"14\">N</text><circle cx=\"205\" cy=\"88\" r=\"4\" fill=\"black\"/><text x=\"212\" y=\"82\" font-size=\"14\">M</text><text x=\"10\" y=\"192\" font-size=\"12\">电场线（实线向上）与轨迹N→M（虚线）</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-qixiao-dec-2",
+   "no": 2,
+   "type": "single_choice",
+   "stem": "如图所示，有一废弃的矿山矿洞，山体内存在大量磁性矿石。从洞口向洞内看，各个方向如下图所示（面朝洞内时左、右、上、下如图标注）。研究人员在矿洞内水平放置一阴极射线管，使其发射的电子束由洞外指向洞内，发现电子束径迹向上偏转，则矿洞内的磁场方向为",
+   "options": [
+    "A. 从下向上",
+    "B. 从左向右",
+    "C. 从右向左",
+    "D. 从外向里"
+   ],
+   "answer": "B",
+   "analysis": "电子速度指向洞内（垂直纸面向里），洛伦兹力向上。由左手定则（负电荷受力与正电荷相反），磁场方向应从左向右，B对。原答案B，复算一致。",
+   "tags": [
+    "洛伦兹力方向",
+    "左手定则",
+    "电子束偏转",
+    "联合：磁场方向判断"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（七校联考）",
+   "paperId": "mock-xhs15-phys-qixiao-dec",
+   "source": "小红书第15批物理卷（2027届高三年级七校12月联合学业质量评价，2026年12月4日考试，衡水中学命题）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><path d=\"M110 165 L130 70 L165 45 L205 70 L225 165 Z\" fill=\"none\" stroke=\"black\"/><path d=\"M145 165 L145 120 Q168 100 190 120 L190 165\" fill=\"none\" stroke=\"black\"/><text x=\"255\" y=\"70\" font-size=\"13\">上</text><text x=\"255\" y=\"145\" font-size=\"13\">下</text><text x=\"225\" y=\"108\" font-size=\"13\">左</text><text x=\"285\" y=\"108\" font-size=\"13\">右</text><text x=\"10\" y=\"192\" font-size=\"12\">矿洞口与方向标注：电子束指向洞内并向上偏转</text></svg>",
+   "checkpointTags": [
+    "洛伦兹力的方向",
+    "磁感应强度是矢量及其叠加"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><path d=\"M110 165 L130 70 L165 45 L205 70 L225 165 Z\" fill=\"none\" stroke=\"black\"/><path d=\"M145 165 L145 120 Q168 100 190 120 L190 165\" fill=\"none\" stroke=\"black\"/><text x=\"255\" y=\"70\" font-size=\"13\">上</text><text x=\"255\" y=\"145\" font-size=\"13\">下</text><text x=\"225\" y=\"108\" font-size=\"13\">左</text><text x=\"285\" y=\"108\" font-size=\"13\">右</text><text x=\"10\" y=\"192\" font-size=\"12\">矿洞口与方向标注：电子束指向洞内并向上偏转</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-qixiao-dec-3",
+   "no": 3,
+   "type": "single_choice",
+   "stem": "用两个相同的小量程电流表G，分别改装成了两个量程不同的大量程电流表A₁、A₂，若A₁量程大于A₂，将A₁、A₂接入如图甲（A₁、A₂并联后与滑动变阻器串联）、乙（A₁、A₂串联后与滑动变阻器串联）所示的电路中，闭合电键后，下列有关说法正确的是",
+   "options": [
+    "A. G改装成A₁、A₂时要串联电阻，A₁串联的电阻大",
+    "B. 图甲中A₁、A₂的指针偏角相同",
+    "C. G改装成A₁、A₂时要并联电阻，A₁并联的电阻大",
+    "D. 图乙中A₁、A₂的指针偏角相同"
+   ],
+   "answer": "B",
+   "analysis": "改装大量程电流表需并联分流电阻，量程越大分流电阻越小，A、C错。图甲两表并联，表头两端电压相同，流过表头的电流相同，指针偏角相同，B对；图乙两表串联总电流相同，量程大的A₁偏角小，D错。原答案B，复算一致。",
+   "tags": [
+    "电表改装",
+    "分流电阻",
+    "指针偏角",
+    "联合：串并联与表头电流"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（七校联考）",
+   "paperId": "mock-xhs15-phys-qixiao-dec",
+   "source": "小红书第15批物理卷（2027届高三年级七校12月联合学业质量评价，2026年12月4日考试，衡水中学命题）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><circle cx=\"90\" cy=\"55\" r=\"20\" fill=\"none\" stroke=\"black\"/><text x=\"78\" y=\"60\" font-size=\"13\">A₁</text><circle cx=\"90\" cy=\"115\" r=\"20\" fill=\"none\" stroke=\"black\"/><text x=\"78\" y=\"120\" font-size=\"13\">A₂</text><text x=\"85\" y=\"165\" font-size=\"14\">甲</text><circle cx=\"220\" cy=\"70\" r=\"20\" fill=\"none\" stroke=\"black\"/><text x=\"208\" y=\"75\" font-size=\"13\">A₁</text><circle cx=\"275\" cy=\"70\" r=\"20\" fill=\"none\" stroke=\"black\"/><text x=\"263\" y=\"75\" font-size=\"13\">A₂</text><text x=\"240\" y=\"165\" font-size=\"14\">乙</text><text x=\"10\" y=\"192\" font-size=\"12\">甲：A1与A2并联；乙：A1与A2串联，均与滑动变阻器、电源串联</text></svg>",
+   "checkpointTags": [
+    "改装为大量程电流表",
+    "表头的三个参数 Ig、Rg、Ug=IgRg",
+    "并联电路的电流、电压、总电阻规律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><circle cx=\"90\" cy=\"55\" r=\"20\" fill=\"none\" stroke=\"black\"/><text x=\"78\" y=\"60\" font-size=\"13\">A₁</text><circle cx=\"90\" cy=\"115\" r=\"20\" fill=\"none\" stroke=\"black\"/><text x=\"78\" y=\"120\" font-size=\"13\">A₂</text><text x=\"85\" y=\"165\" font-size=\"14\">甲</text><circle cx=\"220\" cy=\"70\" r=\"20\" fill=\"none\" stroke=\"black\"/><text x=\"208\" y=\"75\" font-size=\"13\">A₁</text><circle cx=\"275\" cy=\"70\" r=\"20\" fill=\"none\" stroke=\"black\"/><text x=\"263\" y=\"75\" font-size=\"13\">A₂</text><text x=\"240\" y=\"165\" font-size=\"14\">乙</text><text x=\"10\" y=\"192\" font-size=\"12\">甲：A1与A2并联；乙：A1与A2串联，均与滑动变阻器、电源串联</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-qixiao-dec-4",
+   "no": 4,
+   "type": "single_choice",
+   "stem": "如图所示，横截面为半圆的光滑柱体固定在水平面上，空间存在与纸面平行的匀强磁场。长度为L、质量为m、电流强度为I的通电直导线a（电流方向垂直纸面向外，图中以⊙表示）在安培力的作用下恰好静止在圆弧面上，此时a与圆心连线和竖直方向夹角为30°，重力加速度为g。则下列判断正确的是",
+   "options": [
+    "A. 磁感应强度方向可能水平向左",
+    "B. 磁感应强度方向一定水平向右",
+    "C. 磁感应强度大小可能是mg/(IL)",
+    "D. 磁感应强度的最小值为mg/(IL)"
+   ],
+   "answer": "C",
+   "analysis": "导线受重力、沿半径向外的支持力和安培力平衡。安培力最小值等于重力沿切线方向的分量mgsin30°，故B最小值为mg/(2IL)，D错；磁场水平向左时安培力竖直向下，切线方向无法平衡，A错；磁场方向不一定水平，B错；当磁场水平向右、B=mg/(IL)时安培力竖直向上恰与重力平衡（支持力为零），C可能。原答案C，复算一致。",
+   "tags": [
+    "安培力平衡",
+    "圆弧面静止",
+    "最小磁感应强度",
+    "联合：受力分析与临界"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（七校联考）",
+   "paperId": "mock-xhs15-phys-qixiao-dec",
+   "source": "小红书第15批物理卷（2027届高三年级七校12月联合学业质量评价，2026年12月4日考试，衡水中学命题）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><path d=\"M60 165 A110 110 0 0 1 280 165\" fill=\"none\" stroke=\"black\"/><line x1=\"35\" y1=\"165\" x2=\"305\" y2=\"165\" stroke=\"black\"/><line x1=\"170\" y1=\"165\" x2=\"170\" y2=\"55\" stroke=\"black\" stroke-dasharray=\"4\"/><line x1=\"170\" y1=\"165\" x2=\"115\" y2=\"70\" stroke=\"black\" stroke-dasharray=\"4\"/><circle cx=\"115\" cy=\"70\" r=\"9\" fill=\"none\" stroke=\"black\"/><circle cx=\"115\" cy=\"70\" r=\"2\" fill=\"black\"/><text x=\"95\" y=\"62\" font-size=\"14\">a</text><text x=\"175\" y=\"90\" font-size=\"13\">30°</text><text x=\"10\" y=\"192\" font-size=\"12\">半圆柱体，导线a在左上方，与圆心连线和竖直方向夹角30°</text></svg>",
+   "checkpointTags": [
+    "安培力作用下导体的平衡问题",
+    "安培力的方向——左手定则",
+    "共点力与平衡状态、平衡条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><path d=\"M60 165 A110 110 0 0 1 280 165\" fill=\"none\" stroke=\"black\"/><line x1=\"35\" y1=\"165\" x2=\"305\" y2=\"165\" stroke=\"black\"/><line x1=\"170\" y1=\"165\" x2=\"170\" y2=\"55\" stroke=\"black\" stroke-dasharray=\"4\"/><line x1=\"170\" y1=\"165\" x2=\"115\" y2=\"70\" stroke=\"black\" stroke-dasharray=\"4\"/><circle cx=\"115\" cy=\"70\" r=\"9\" fill=\"none\" stroke=\"black\"/><circle cx=\"115\" cy=\"70\" r=\"2\" fill=\"black\"/><text x=\"95\" y=\"62\" font-size=\"14\">a</text><text x=\"175\" y=\"90\" font-size=\"13\">30°</text><text x=\"10\" y=\"192\" font-size=\"12\">半圆柱体，导线a在左上方，与圆心连线和竖直方向夹角30°</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-qixiao-dec-5",
+   "no": 5,
+   "type": "single_choice",
+   "stem": "卫星发射可简化为如图所示过程，卫星首先进入圆形停泊轨道Ⅰ进行数据确认，在轨道Ⅰ的P点点火进入转移轨道Ⅱ，再在轨道Ⅱ的Q点点火进入运行轨道Ⅲ。已知停泊轨道Ⅰ和运行轨道Ⅲ都是圆形轨道，停泊轨道Ⅰ的半径近似为地球半径R，轨道Ⅲ距地面的高度为3R，P、Q分别为轨道Ⅱ的近地点和远地点，则下列说法正确的是",
+   "options": [
+    "A. 卫星从轨道Ⅱ进入轨道Ⅲ需要减速",
+    "B. 卫星在轨道Ⅲ上的速度大于第一宇宙速度",
+    "C. 卫星在轨道Ⅰ与轨道Ⅱ上的周期之比为√8∶√125",
+    "D. 卫星在轨道Ⅰ与轨道Ⅲ上的线速度大小之比为1∶2"
+   ],
+   "answer": "C",
+   "analysis": "轨道Ⅲ半径为4R，轨道Ⅱ半长轴为(R+4R)/2=2.5R。由开普勒第三定律，TⅠ/TⅡ=(R/2.5R)^(3/2)=√8/√125，C对；由Ⅱ进入Ⅲ需加速，A错；轨道Ⅲ速度小于第一宇宙速度，B错；vⅠ/vⅢ=√(4R/R)=2，D错。原答案C，复算一致。",
+   "tags": [
+    "卫星变轨",
+    "开普勒第三定律",
+    "线速度比较",
+    "联合：椭圆轨道半长轴"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（七校联考）",
+   "paperId": "mock-xhs15-phys-qixiao-dec",
+   "source": "小红书第15批物理卷（2027届高三年级七校12月联合学业质量评价，2026年12月4日考试，衡水中学命题）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><circle cx=\"170\" cy=\"95\" r=\"34\" fill=\"none\" stroke=\"black\"/><text x=\"150\" y=\"100\" font-size=\"13\">地球</text><circle cx=\"170\" cy=\"95\" r=\"48\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"4\"/><ellipse cx=\"205\" cy=\"95\" rx=\"82\" ry=\"62\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"4\"/><circle cx=\"170\" cy=\"95\" r=\"80\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"2\"/><text x=\"112\" y=\"100\" font-size=\"13\">P</text><text x=\"292\" y=\"100\" font-size=\"13\">Q</text><text x=\"10\" y=\"192\" font-size=\"12\">地球与轨道Ⅰ（半径R）、转移轨道Ⅱ、轨道Ⅲ（半径4R），P为近地点、Q为远地点</text></svg>",
+   "checkpointTags": [
+    "卫星的变轨问题（点火加速离心、减速向心）",
+    "开普勒三定律及其应用",
+    "行星运行参量的比较（a、v、ω、T 随 r 变化）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><circle cx=\"170\" cy=\"95\" r=\"34\" fill=\"none\" stroke=\"black\"/><text x=\"150\" y=\"100\" font-size=\"13\">地球</text><circle cx=\"170\" cy=\"95\" r=\"48\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"4\"/><ellipse cx=\"205\" cy=\"95\" rx=\"82\" ry=\"62\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"4\"/><circle cx=\"170\" cy=\"95\" r=\"80\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"2\"/><text x=\"112\" y=\"100\" font-size=\"13\">P</text><text x=\"292\" y=\"100\" font-size=\"13\">Q</text><text x=\"10\" y=\"192\" font-size=\"12\">地球与轨道Ⅰ（半径R）、转移轨道Ⅱ、轨道Ⅲ（半径4R），P为近地点、Q为远地点</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-qixiao-dec-6",
+   "no": 6,
+   "type": "single_choice",
+   "stem": "2026年，全国快递业务量持续增长，智能分拣设备大规模普及。倾斜传送带作为分拣中心的核心设备，可将包裹从低处运送到高处，再从顶端水平抛出落入收集箱。已知传送带与水平面夹角θ=37°，传送带以v=2 m/s的速率顺时针匀速转动，A、B两端距离L=6 m。现将一质量m=1 kg的包裹（可视为质点）无初速度地放在传送带底端A处，包裹与传送带间的动摩擦因数μ=0.8。包裹到达顶端B后水平飞出，落地点与B点的水平距离为x，A点可看作位于地面。已知包裹经过B点前、后速度大小不变，sin37°=0.6，cos37°=0.8，g=10 m/s²。下列说法正确的是",
+   "options": [
+    "A. 在整个过程中，系统由于摩擦产生的热量为38.4 J",
+    "B. 包裹从A运动到B的时间为5.5 s",
+    "C. 包裹在传送带上留下的划痕长度为6 m",
+    "D. 包裹平抛的水平位移为1.5 m"
+   ],
+   "answer": "B",
+   "analysis": "包裹加速阶段a=g(μcosθ−sinθ)=0.4 m/s²，加速到2 m/s需5 s、位移5 m；此后μmgcosθ＞mgsinθ，包裹与带相对静止，剩余1 m用时0.5 s，总时间5.5 s，B对。相对滑动距离为带位移10 m减包裹位移5 m等于5 m，划痕5 m，C错；热量Q=μmgcosθ×5 m=32 J，A错；B点高度Lsinθ=3.6 m，平抛时间√(2×3.6/10) s，水平位移约1.70 m，D错。原答案B，复算一致。",
+   "tags": [
+    "传送带模型",
+    "摩擦生热",
+    "平抛运动",
+    "联合：相对滑动与划痕"
+   ],
+   "score": 4,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（七校联考）",
+   "paperId": "mock-xhs15-phys-qixiao-dec",
+   "source": "小红书第15批物理卷（2027届高三年级七校12月联合学业质量评价，2026年12月4日考试，衡水中学命题）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"50\" y1=\"160\" x2=\"230\" y2=\"45\" stroke=\"black\"/><line x1=\"50\" y1=\"175\" x2=\"230\" y2=\"60\" stroke=\"black\"/><circle cx=\"50\" cy=\"168\" r=\"12\" fill=\"none\" stroke=\"black\"/><circle cx=\"230\" cy=\"52\" r=\"12\" fill=\"none\" stroke=\"black\"/><text x=\"35\" y=\"190\" font-size=\"14\">A</text><text x=\"238\" y=\"45\" font-size=\"14\">B</text><rect x=\"265\" y=\"120\" width=\"55\" height=\"45\" fill=\"none\" stroke=\"black\"/><text x=\"272\" y=\"115\" font-size=\"12\">收集箱</text><text x=\"75\" y=\"160\" font-size=\"13\">37°</text><text x=\"10\" y=\"192\" font-size=\"12\">倾斜传送带AB，倾角37°，长6m，B端水平抛出落入收集箱</text></svg>",
+   "checkpointTags": [
+    "传送带模型初步",
+    "摩擦生热与相对路程 Q=f·s相对",
+    "平抛的位移规律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"50\" y1=\"160\" x2=\"230\" y2=\"45\" stroke=\"black\"/><line x1=\"50\" y1=\"175\" x2=\"230\" y2=\"60\" stroke=\"black\"/><circle cx=\"50\" cy=\"168\" r=\"12\" fill=\"none\" stroke=\"black\"/><circle cx=\"230\" cy=\"52\" r=\"12\" fill=\"none\" stroke=\"black\"/><text x=\"35\" y=\"190\" font-size=\"14\">A</text><text x=\"238\" y=\"45\" font-size=\"14\">B</text><rect x=\"265\" y=\"120\" width=\"55\" height=\"45\" fill=\"none\" stroke=\"black\"/><text x=\"272\" y=\"115\" font-size=\"12\">收集箱</text><text x=\"75\" y=\"160\" font-size=\"13\">37°</text><text x=\"10\" y=\"192\" font-size=\"12\">倾斜传送带AB，倾角37°，长6m，B端水平抛出落入收集箱</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-qixiao-dec-8",
+   "no": 8,
+   "type": "multiple_choice",
+   "stem": "某同学对医院的一种输液报警器展开研究，观察发现当管内药液流完时，电铃发声。报警器内部有一可变电阻，当输液管内有液体时，电阻大，无液体时，电阻小，报警器的电路如图乙所示（可变电阻、电铃、电流表、电源E和内阻r、开关S串联成回路），电源电动势E不变，电源内阻为r，电表为理想电表。在输液过程中，路端电压的变化量大小为ΔU路，电路中电流的变化量大小为ΔI，则当闭合开关S时，下列分析正确的是",
+   "options": [
+    "A. 输完药液后，电铃两端电压变小",
+    "B. 输完药液后，可变电阻两端电压变小",
+    "C. 输完药液，电铃响时，电铃的功率变小",
+    "D. |ΔU路|/|ΔI|=r"
+   ],
+   "answer": "BD",
+   "analysis": "输完药液后可变电阻变小，电流变大，电铃两端电压和功率均变大，A、C错；可变电阻两端电压U=E−I(r+R铃)随I增大而减小，B对；路端电压U路=E−Ir，故|ΔU路|/|ΔI|=r，D对。原答案BD，复算一致。",
+   "tags": [
+    "闭合电路动态分析",
+    "路端电压",
+    "电功率",
+    "联合：电阻变化与电压分配"
+   ],
+   "score": 6,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（七校联考）",
+   "paperId": "mock-xhs15-phys-qixiao-dec",
+   "source": "小红书第15批物理卷（2027届高三年级七校12月联合学业质量评价，2026年12月4日考试，衡水中学命题）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><rect x=\"70\" y=\"45\" width=\"200\" height=\"105\" fill=\"none\" stroke=\"black\"/><text x=\"80\" y=\"40\" font-size=\"12\">可变电阻</text><text x=\"225\" y=\"40\" font-size=\"12\">电铃</text><circle cx=\"70\" cy=\"100\" r=\"13\" fill=\"white\" stroke=\"black\"/><text x=\"64\" y=\"105\" font-size=\"13\">A</text><text x=\"140\" y=\"168\" font-size=\"13\">E，r</text><text x=\"245\" y=\"168\" font-size=\"13\">S</text><text x=\"10\" y=\"192\" font-size=\"12\">串联回路：可变电阻、电铃、电流表、电源E,r、开关S</text></svg>",
+   "checkpointTags": [
+    "路端电压 U=E−Ir 与外电阻的函数关系",
+    "电表示数变化量分析",
+    "结论法“串反并同”及其适用条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><rect x=\"70\" y=\"45\" width=\"200\" height=\"105\" fill=\"none\" stroke=\"black\"/><text x=\"80\" y=\"40\" font-size=\"12\">可变电阻</text><text x=\"225\" y=\"40\" font-size=\"12\">电铃</text><circle cx=\"70\" cy=\"100\" r=\"13\" fill=\"white\" stroke=\"black\"/><text x=\"64\" y=\"105\" font-size=\"13\">A</text><text x=\"140\" y=\"168\" font-size=\"13\">E，r</text><text x=\"245\" y=\"168\" font-size=\"13\">S</text><text x=\"10\" y=\"192\" font-size=\"12\">串联回路：可变电阻、电铃、电流表、电源E,r、开关S</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-qixiao-dec-9",
+   "no": 9,
+   "type": "multiple_choice",
+   "stem": "如图甲所示，物块A、B的质量分别是mA=3 kg和mB=2 kg，用轻弹簧拴接，放在光滑的水平地面上，物块B右侧与竖直墙相接触。另有一物块C在t=0时刻以一定速度向右运动，在t=4 s时与物块A相碰，并立即与A粘在一起不再分开，物块C的v-t图像如图乙所示（碰前速度12 m/s，碰后瞬间速度3 m/s，此后速度减小、反向，12 s时速度为−3 m/s），下列说法正确的是",
+   "options": [
+    "A. 0～12 s的过程中，A、B、C组成的系统机械能守恒",
+    "B. 由题意可得C的质量为1 kg",
+    "C. 物块B离开墙壁后，弹簧的最大弹性势能为6 J",
+    "D. 物块B离开墙壁后，物块B的最大速度的大小为2 m/s"
+   ],
+   "answer": "BC",
+   "analysis": "C与A粘合为完全非弹性碰撞，机械能不守恒，A错；由12mC=3(mC+3)得mC=1 kg，B对。B离墙后AC（4 kg）以3 m/s与B（2 kg）相互作用，共速时弹性势能最大：由动量守恒得共速大小2 m/s，Ep=½×4×3²−½×6×2²=6 J，C对；弹簧恢复原长时B速度最大，由动量与能量守恒得其大小为4 m/s，D错。原答案BC，复算一致。",
+   "tags": [
+    "完全非弹性碰撞",
+    "弹簧弹性势能",
+    "v-t图像",
+    "联合：动量与能量守恒"
+   ],
+   "score": 6,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（七校联考）",
+   "paperId": "mock-xhs15-phys-qixiao-dec",
+   "source": "小红书第15批物理卷（2027届高三年级七校12月联合学业质量评价，2026年12月4日考试，衡水中学命题）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><rect x=\"35\" y=\"120\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"black\"/><text x=\"44\" y=\"137\" font-size=\"13\">C</text><rect x=\"120\" y=\"120\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"black\"/><text x=\"129\" y=\"137\" font-size=\"13\">A</text><path d=\"M150 132 l8-7 l8 14 l8-14 l8 14 l8-7\" fill=\"none\" stroke=\"black\"/><rect x=\"200\" y=\"120\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"black\"/><text x=\"209\" y=\"137\" font-size=\"13\">B</text><line x1=\"235\" y1=\"95\" x2=\"235\" y2=\"150\" stroke=\"black\"/><line x1=\"25\" y1=\"144\" x2=\"250\" y2=\"144\" stroke=\"black\"/><line x1=\"40\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"black\"/><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"15\" stroke=\"black\"/><text x=\"310\" y=\"165\" font-size=\"13\">t/s</text><text x=\"45\" y=\"25\" font-size=\"13\">v</text><text x=\"10\" y=\"192\" font-size=\"12\">甲：C向右撞A，A与B用弹簧连接、B靠墙；乙：C的v-t图像（12→3→−3 m/s）</text></svg>",
+   "checkpointTags": [
+    "完全非弹性碰撞与动能损失",
+    "滑块—弹簧模型",
+    "v–t 图像的斜率与面积"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><rect x=\"35\" y=\"120\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"black\"/><text x=\"44\" y=\"137\" font-size=\"13\">C</text><rect x=\"120\" y=\"120\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"black\"/><text x=\"129\" y=\"137\" font-size=\"13\">A</text><path d=\"M150 132 l8-7 l8 14 l8-14 l8 14 l8-7\" fill=\"none\" stroke=\"black\"/><rect x=\"200\" y=\"120\" width=\"30\" height=\"24\" fill=\"none\" stroke=\"black\"/><text x=\"209\" y=\"137\" font-size=\"13\">B</text><line x1=\"235\" y1=\"95\" x2=\"235\" y2=\"150\" stroke=\"black\"/><line x1=\"25\" y1=\"144\" x2=\"250\" y2=\"144\" stroke=\"black\"/><line x1=\"40\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"black\"/><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"15\" stroke=\"black\"/><text x=\"310\" y=\"165\" font-size=\"13\">t/s</text><text x=\"45\" y=\"25\" font-size=\"13\">v</text><text x=\"10\" y=\"192\" font-size=\"12\">甲：C向右撞A，A与B用弹簧连接、B靠墙；乙：C的v-t图像（12→3→−3 m/s）</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-qixiao-dec-11",
+   "no": 11,
+   "type": "experiment",
+   "stem": "（7分）某实验小组为了测量某金属丝的电阻率，设计了如下实验：图一为多用电表表盘（欧姆挡刻度指针指在15.0处）；图二为螺旋测微器（固定刻度露出3 mm，可动刻度20.5格与基准线对齐）；图三电路中电压表一端接在Rx左端、另一端为待接的c点，Rx右端为a点，电流表右端为b点，滑动变阻器采用分压接法。（1）甲同学想利用多用电表粗略测量某金属丝样品的电阻，选用“×10”挡测量时，发现指针偏角过大，则应将挡位换成____挡（选填“×1”、“×100”）。欧姆调零后进行测量，指针的位置如图一所示，则该金属丝样品的电阻为____Ω。（2）乙同学用螺旋测微器测得该金属丝样品的外径如图二所示，其示数D=____mm。（3）丙同学用如图三所示的电路测量该金属丝样品的电阻。实验中提供的器材有开关、若干导线及下列器材：A.电源（电动势为3 V） B.电压表（量程0～3 V，内阻约3 kΩ） C.电流表（量程0～0.6 A，内阻约0.125 Ω） D.滑动变阻器（0～10 Ω，额定电流2 A）。为使测量结果尽量准确，应将c点与____点（选填“a”或“b”）连接。不考虑偶然误差，由于电表的实际内阻不可忽略，则电阻的测量值比真实值____（选填“偏大”、“偏小”或“不变”）。",
+   "options": [],
+   "answer": "（1）×1；15.0（或15.0×1）（2）3.205（3.204～3.208均可）（3）a；偏小",
+   "analysis": "指针偏角过大说明电阻小，应换×1挡，读数15.0×1 Ω=15.0 Ω。螺旋测微器示数3 mm+20.5×0.01 mm=3.205 mm。Rx≈15 Ω，√(RA·RV)=√(0.125×3000) Ω≈19 Ω，Rx较小应采用电流表外接法，c接a；电压表分流使电流测量值偏大，电阻测量值偏小。原答案与复算一致。",
+   "tags": [
+    "多用电表选挡",
+    "螺旋测微器读数",
+    "伏安法内外接",
+    "联合：误差分析"
+   ],
+   "score": 7,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（七校联考）",
+   "paperId": "mock-xhs15-phys-qixiao-dec",
+   "source": "小红书第15批物理卷（2027届高三年级七校12月联合学业质量评价，2026年12月4日考试，衡水中学命题）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><rect x=\"25\" y=\"35\" width=\"110\" height=\"80\" fill=\"none\" stroke=\"black\"/><text x=\"45\" y=\"30\" font-size=\"12\">图一 15.0</text><rect x=\"155\" y=\"55\" width=\"70\" height=\"45\" fill=\"none\" stroke=\"black\"/><text x=\"160\" y=\"50\" font-size=\"12\">图二 3.205mm</text><rect x=\"245\" y=\"70\" width=\"45\" height=\"18\" fill=\"none\" stroke=\"black\"/><text x=\"250\" y=\"65\" font-size=\"12\">Rx a</text><circle cx=\"308\" cy=\"79\" r=\"12\" fill=\"none\" stroke=\"black\"/><text x=\"303\" y=\"84\" font-size=\"12\">A</text><text x=\"298\" y=\"55\" font-size=\"12\">c b</text><text x=\"10\" y=\"192\" font-size=\"12\">图一多用电表指针指15.0；图二螺旋测微器3.205mm；图三c待接a或b</text></svg>",
+   "checkpointTags": [
+    "测电阻的规范操作步骤与选挡原则",
+    "螺旋测微器的读数",
+    "伏安法内接法与外接法的选择判据",
+    "内接法与外接法的误差及修正方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><rect x=\"25\" y=\"35\" width=\"110\" height=\"80\" fill=\"none\" stroke=\"black\"/><text x=\"45\" y=\"30\" font-size=\"12\">图一 15.0</text><rect x=\"155\" y=\"55\" width=\"70\" height=\"45\" fill=\"none\" stroke=\"black\"/><text x=\"160\" y=\"50\" font-size=\"12\">图二 3.205mm</text><rect x=\"245\" y=\"70\" width=\"45\" height=\"18\" fill=\"none\" stroke=\"black\"/><text x=\"250\" y=\"65\" font-size=\"12\">Rx a</text><circle cx=\"308\" cy=\"79\" r=\"12\" fill=\"none\" stroke=\"black\"/><text x=\"303\" y=\"84\" font-size=\"12\">A</text><text x=\"298\" y=\"55\" font-size=\"12\">c b</text><text x=\"10\" y=\"192\" font-size=\"12\">图一多用电表指针指15.0；图二螺旋测微器3.205mm；图三c待接a或b</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-qixiao-dec-12",
+   "no": 12,
+   "type": "experiment",
+   "stem": "（8分）某学校物理兴趣小组要测量一节干电池的电动势和内阻，现有如下实验器材：A.电压表V（0～3 V，内阻约为3 kΩ）；B.电流表A（0～0.6 A，内阻约为0.5 Ω）；C.滑动变阻器（0～999.9 Ω）；D.待测干电池；E.开关S、导线若干。按照如图甲所示的电路图（电压表测路端电压，电流表与滑动变阻器串联）连接好实验电路：（1）改变滑动变阻器滑片的位置，记录多组电压表的示数U和对应的电流表的示数I，利用描点法作出如图乙所示的U-I图像（图线为直线，U轴截距约1.46 V，I=0.60 A时U=0.50 V）。由图像可求出该干电池的电动势为____V，内阻为____Ω（结果均保留三位有效数字）；（2）为更准确测量干电池电动势和内阻，某同学对实验进行了改进，设计了如图丙所示的电路（开关S₂可接a端使电压表测滑动变阻器两端电压，或接b端使电压表测滑动变阻器与电流表两端电压）。闭合开关S₁，将开关S₂接在a端，调节滑动变阻器R的阻值，记录多组电压表和电流表的示数，作出U-I图线（如图丁中图线1所示），图线在U轴和I轴的截距分别为U₁=1.49 V和I₁=0.88 A。保持开关S₁闭合，再将开关S₂接在b端，调节滑动变阻器R的阻值，记录多组电压表和电流表的示数，作出U-I图线（如图丁中图线2所示），图线在U轴和I轴的截距分别为U₂=1.46 V和I₂=0.92 A。从尽可能减小电表引起的系统误差的角度可得，电动势E=____V，内阻r=____Ω（结果保留三位有效数字）。",
+   "options": [],
+   "answer": "（1）1.46；1.60（2）1.49；1.62",
+   "analysis": "（1）U-I图线纵截距为电动势1.46 V，斜率绝对值(1.46−0.50)/0.60 Ω=1.60 Ω为内阻。（2）S₂接a时图线1纵截距为真实电动势E=1.49 V；S₂接b时图线2斜率绝对值U₂/I₂为内阻的测量值，且测量值与真实值之比等于U₂/E，故r=(U₂/I₂)·(E/U₂)=E/I₂=1.49/0.92 Ω≈1.62 Ω。原答案与复算一致。",
+   "tags": [
+    "测电动势和内阻",
+    "U-I图像",
+    "系统误差修正",
+    "联合：截距与斜率"
+   ],
+   "score": 8,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（七校联考）",
+   "paperId": "mock-xhs15-phys-qixiao-dec",
+   "source": "小红书第15批物理卷（2027届高三年级七校12月联合学业质量评价，2026年12月4日考试，衡水中学命题）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"black\"/><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"15\" stroke=\"black\"/><text x=\"310\" y=\"165\" font-size=\"13\">I/A</text><text x=\"45\" y=\"25\" font-size=\"13\">U/V</text><line x1=\"60\" y1=\"45\" x2=\"270\" y2=\"150\" stroke=\"black\"/><text x=\"65\" y=\"40\" font-size=\"12\">1.46</text><text x=\"250\" y=\"165\" font-size=\"12\">0.60</text><text x=\"10\" y=\"192\" font-size=\"12\">乙：U-I图线截距1.46V；丁：图线1截距U1、I1，图线2截距U2、I2</text></svg>",
+   "checkpointTags": [
+    "伏安法原理 U=E−Ir 与实验电路",
+    "U-I 图像处理",
+    "误差分析之伏安法（电流表外接，相对电源）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"black\"/><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"15\" stroke=\"black\"/><text x=\"310\" y=\"165\" font-size=\"13\">I/A</text><text x=\"45\" y=\"25\" font-size=\"13\">U/V</text><line x1=\"60\" y1=\"45\" x2=\"270\" y2=\"150\" stroke=\"black\"/><text x=\"65\" y=\"40\" font-size=\"12\">1.46</text><text x=\"250\" y=\"165\" font-size=\"12\">0.60</text><text x=\"10\" y=\"192\" font-size=\"12\">乙：U-I图线截距1.46V；丁：图线1截距U1、I1，图线2截距U2、I2</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-qixiao-dec-13",
+   "no": 13,
+   "type": "calculation",
+   "stem": "（9分）在某科技馆“力学与能量转换”互动体验项目中，有一个如图所示的模拟装置。装置左侧是一段竖直固定的光滑四分之一圆弧轨道，圆弧半径R=3.6 m，底端与粗糙水平地面AB在A点相切。水平地面上放置着一质量M=2 kg的滑块1，滑块1的左端连接一根水平轻弹簧。当弹簧处于自然长度时，其左端点恰好位于B点，A、B两点间的距离L=3.6 m。体验者将一质量m=1 kg的滑块2从圆弧轨道的最高点由静止释放，两滑块均可视为质点，两滑块与地面AB间的动摩擦因数均为μ=0.5，B点右侧的水平地面光滑，弹簧始终在弹性限度内，取重力加速度大小g=10 m/s²。求：（1）滑块2经过A点时，圆弧轨道对滑块2的支持力大小FN；（2）弹簧被压缩的过程中，弹簧的最大弹性势能Ep。",
+   "options": [],
+   "answer": "（1）30 N（2）12 J",
+   "analysis": "（1）由mgR=½mvA²得vA=6√2 m/s；FN−mg=mvA²/R，解得FN=30 N。（2）滑块2到B点前由mgR−μmgL=½mvB²得vB=6 m/s；两滑块共速时弹性势能最大，mvB=(m+M)v共，½mvB²=½(m+M)v共²+Ep，解得Ep=12 J。原答案与复算一致。",
+   "tags": [
+    "圆弧轨道",
+    "动量守恒",
+    "弹性势能",
+    "联合：摩擦与弹簧"
+   ],
+   "score": 9,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（七校联考）",
+   "paperId": "mock-xhs15-phys-qixiao-dec",
+   "source": "小红书第15批物理卷（2027届高三年级七校12月联合学业质量评价，2026年12月4日考试，衡水中学命题）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><path d=\"M55 35 A95 95 0 0 0 150 145\" fill=\"none\" stroke=\"black\"/><line x1=\"40\" y1=\"145\" x2=\"320\" y2=\"145\" stroke=\"black\"/><circle cx=\"150\" cy=\"145\" r=\"3\" fill=\"black\"/><text x=\"143\" y=\"165\" font-size=\"13\">A</text><circle cx=\"225\" cy=\"145\" r=\"3\" fill=\"black\"/><text x=\"218\" y=\"165\" font-size=\"13\">B</text><path d=\"M225 132 l8-6 l8 12 l8-12 l8 6\" fill=\"none\" stroke=\"black\"/><rect x=\"262\" y=\"118\" width=\"34\" height=\"27\" fill=\"none\" stroke=\"black\"/><text x=\"274\" y=\"137\" font-size=\"13\">1</text><rect x=\"38\" y=\"18\" width=\"34\" height=\"24\" fill=\"none\" stroke=\"black\"/><text x=\"50\" y=\"35\" font-size=\"13\">2</text><text x=\"10\" y=\"192\" font-size=\"12\">四分之一圆弧轨道半径3.6m，A、B相距3.6m，B右侧弹簧连滑块1</text></svg>",
+   "checkpointTags": [
+    "滑块—斜面与圆弧轨道模型",
+    "滑块—弹簧模型",
+    "动量守恒定律的内容与表达式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><path d=\"M55 35 A95 95 0 0 0 150 145\" fill=\"none\" stroke=\"black\"/><line x1=\"40\" y1=\"145\" x2=\"320\" y2=\"145\" stroke=\"black\"/><circle cx=\"150\" cy=\"145\" r=\"3\" fill=\"black\"/><text x=\"143\" y=\"165\" font-size=\"13\">A</text><circle cx=\"225\" cy=\"145\" r=\"3\" fill=\"black\"/><text x=\"218\" y=\"165\" font-size=\"13\">B</text><path d=\"M225 132 l8-6 l8 12 l8-12 l8 6\" fill=\"none\" stroke=\"black\"/><rect x=\"262\" y=\"118\" width=\"34\" height=\"27\" fill=\"none\" stroke=\"black\"/><text x=\"274\" y=\"137\" font-size=\"13\">1</text><rect x=\"38\" y=\"18\" width=\"34\" height=\"24\" fill=\"none\" stroke=\"black\"/><text x=\"50\" y=\"35\" font-size=\"13\">2</text><text x=\"10\" y=\"192\" font-size=\"12\">四分之一圆弧轨道半径3.6m，A、B相距3.6m，B右侧弹簧连滑块1</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-qixiao-dec-14",
+   "no": 14,
+   "type": "calculation",
+   "stem": "（14分）如图所示，BC是光滑绝缘的四分之一圆弧轨道，位于竖直平面内，轨道半径为R=3.2 m，下端与水平绝缘轨道在B点平滑连接，整个轨道处在水平向左的匀强电场中。现有一质量为m=4 kg带正电的小滑块（可视为质点）置于水平轨道上，已知滑块受到的电场力大小为3mg/4，滑块与水平轨道间的动摩擦因数为0.5，将滑块从水平轨道上与B点距离为4R的A点由静止释放，滑动过程中滑块电荷量不变，重力加速度g=10 m/s²，求：（1）滑块到达B点时速度vB的大小；（2）滑块由初始位置运动到其轨迹的最高点过程中机械能的变化量。",
+   "options": [],
+   "answer": "（1）8 m/s（2）增加278 J",
+   "analysis": "（1）A到B由动能定理(3mg/4−μmg)·4R=½mvB²，解得vB=8 m/s。（2）滑块经C点（圆弧左端）飞出，vC²=3gR/2，速度竖直向上；飞出后竖直上抛高度h=vC²/(2g)=3R/4，水平向左位移9R/16。向左总位移4R+R+9R/16=89R/16，电场力做功(3mg/4)(89R/16)=267mgR/64，摩擦力做功−μmg·4R=−2mgR，机械能变化量ΔE=139mgR/64=278 J，即机械能增加278 J。原答案与复算一致。",
+   "tags": [
+    "电场力做功",
+    "机械能变化",
+    "圆弧轨道",
+    "联合：类抛体运动"
+   ],
+   "score": 14,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（七校联考）",
+   "paperId": "mock-xhs15-phys-qixiao-dec",
+   "source": "小红书第15批物理卷（2027届高三年级七校12月联合学业质量评价，2026年12月4日考试，衡水中学命题）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"300\" y1=\"40\" x2=\"45\" y2=\"40\" stroke=\"black\"/><path d=\"M45 40 l14-6 l0 12 Z\" fill=\"black\"/><line x1=\"300\" y1=\"95\" x2=\"45\" y2=\"95\" stroke=\"black\"/><path d=\"M45 95 l14-6 l0 12 Z\" fill=\"black\"/><path d=\"M80 70 A55 55 0 0 0 135 145\" fill=\"none\" stroke=\"black\"/><text x=\"62\" y=\"66\" font-size=\"14\">C</text><line x1=\"120\" y1=\"145\" x2=\"320\" y2=\"145\" stroke=\"black\"/><text x=\"122\" y=\"165\" font-size=\"13\">B</text><rect x=\"262\" y=\"122\" width=\"24\" height=\"23\" fill=\"none\" stroke=\"black\"/><text x=\"268\" y=\"165\" font-size=\"13\">A</text><text x=\"180\" y=\"165\" font-size=\"13\">4R</text><text x=\"10\" y=\"192\" font-size=\"12\">水平向左匀强电场，B左侧四分之一圆弧BC半径R，A距B为4R</text></svg>",
+   "checkpointTags": [
+    "电场中的功能关系总结",
+    "功能关系的综合应用",
+    "类平抛运动（恒力下的类平抛）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"300\" y1=\"40\" x2=\"45\" y2=\"40\" stroke=\"black\"/><path d=\"M45 40 l14-6 l0 12 Z\" fill=\"black\"/><line x1=\"300\" y1=\"95\" x2=\"45\" y2=\"95\" stroke=\"black\"/><path d=\"M45 95 l14-6 l0 12 Z\" fill=\"black\"/><path d=\"M80 70 A55 55 0 0 0 135 145\" fill=\"none\" stroke=\"black\"/><text x=\"62\" y=\"66\" font-size=\"14\">C</text><line x1=\"120\" y1=\"145\" x2=\"320\" y2=\"145\" stroke=\"black\"/><text x=\"122\" y=\"165\" font-size=\"13\">B</text><rect x=\"262\" y=\"122\" width=\"24\" height=\"23\" fill=\"none\" stroke=\"black\"/><text x=\"268\" y=\"165\" font-size=\"13\">A</text><text x=\"180\" y=\"165\" font-size=\"13\">4R</text><text x=\"10\" y=\"192\" font-size=\"12\">水平向左匀强电场，B左侧四分之一圆弧BC半径R，A距B为4R</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-phys-qixiao-dec-15",
+   "no": 15,
+   "type": "calculation",
+   "stem": "（16分）如图，在平面直角坐标系xOy的第一、二象限内存在沿y轴负方向的匀强电场，电场强度大小为E；在第三、四象限内存在垂直于坐标平面向外的匀强磁场，磁感应强度大小为B。从y轴上坐标为(0，h)的P点沿x轴正方向以一定的初速度射出一个质量为m、电荷量为q的带正电的粒子，不计粒子的重力。（1）若粒子初速度大小为v₀，粒子经电场偏转后从x轴上的Q点第一次进入磁场，求Q点到O点的距离；（2）若粒子从P点沿x轴正方向以一定的初速度射出，经电场偏转从x轴上的Q点第一次进入磁场后又能回到P点，求Q点到O点的距离；（3）若带电粒子在运动过程中能通过x正半轴上与O相距为L的D点，求粒子在P点的初速度大小的可能值。",
+   "options": [],
+   "answer": "（1）v₀√(2hm/(qE))（2）√(2qEmh)/(qB)（3）vP=(1/(2n+1))(L√(qE/(2hm))+2nE/B)（n=0，1，2，…）或vP=(1/(2n−1))(L√(qE/(2hm))+2nE/B)（n=1，2，3，…）",
+   "analysis": "（1）电场中类平抛：h=½(qE/m)t²，x=v₀t，得x=v₀√(2hm/(qE))。（2）设Q点速度与x轴夹角α，磁场中圆弧半径R=mv/(qB)，几何关系d=Rsinα，vy=vsinα，vy²=2(qE/m)h，联立得d=√(2qEmh)/(qB)。（3）分最终从电场区、磁场区通过D点两种情形，按经历磁场n次列几何关系(2nvPt−2nRsinθ)+vPt=L及vPt+2(n−1)vPt−2nRsinθ=L，其中t=vy/a、Rsinθ=mvy/(qB)、vy²=2ah，解得两组可能值。原答案与复算一致。",
+   "tags": [
+    "电场偏转",
+    "磁场圆周运动",
+    "组合场多解",
+    "联合：类平抛与洛伦兹力"
+   ],
+   "score": 16,
+   "subject": "物理",
+   "year": 2026,
+   "province": "全国（七校联考）",
+   "paperId": "mock-xhs15-phys-qixiao-dec",
+   "source": "小红书第15批物理卷（2027届高三年级七校12月联合学业质量评价，2026年12月4日考试，衡水中学命题）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"black\"/><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"15\" stroke=\"black\"/><text x=\"310\" y=\"165\" font-size=\"13\">x</text><text x=\"45\" y=\"25\" font-size=\"13\">y</text><line x1=\"40\" y1=\"95\" x2=\"320\" y2=\"95\" stroke=\"black\"/><text x=\"150\" y=\"85\" font-size=\"13\">Q</text><circle cx=\"60\" cy=\"60\" r=\"3\" fill=\"black\"/><text x=\"42\" y=\"58\" font-size=\"13\">P</text><text x=\"285\" y=\"55\" font-size=\"14\">E↓</text><text x=\"285\" y=\"140\" font-size=\"14\">B⊙</text><text x=\"10\" y=\"192\" font-size=\"12\">上半平面电场E向下，下半平面磁场B向外，P(0,h)沿+x射出经Q进入磁场</text></svg>",
+   "checkpointTags": [
+    "类平抛运动的分解方法",
+    "带电粒子在有界磁场中的运动",
+    "临界问题与多解问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 200\" width=\"340\" height=\"200\"><rect width=\"340\" height=\"200\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"black\"/><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"15\" stroke=\"black\"/><text x=\"310\" y=\"165\" font-size=\"13\">x</text><text x=\"45\" y=\"25\" font-size=\"13\">y</text><line x1=\"40\" y1=\"95\" x2=\"320\" y2=\"95\" stroke=\"black\"/><text x=\"150\" y=\"85\" font-size=\"13\">Q</text><circle cx=\"60\" cy=\"60\" r=\"3\" fill=\"black\"/><text x=\"42\" y=\"58\" font-size=\"13\">P</text><text x=\"285\" y=\"55\" font-size=\"14\">E↓</text><text x=\"285\" y=\"140\" font-size=\"14\">B⊙</text><text x=\"10\" y=\"192\" font-size=\"12\">上半平面电场E向下，下半平面磁场B向外，P(0,h)沿+x射出经Q进入磁场</text></svg>"
+  }
+ ]
+}

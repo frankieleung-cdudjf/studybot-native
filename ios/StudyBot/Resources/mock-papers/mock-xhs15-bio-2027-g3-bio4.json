@@ -1,0 +1,695 @@
+{
+ "answerNote": "图片77-89共13图：试卷10页（12道单选每题2分共24分，4道多选每题4分共16分，5道非选择共60分，满分100分75分钟）+参考答案3页。单选原答案1~12：A C D A D C C D B D A B；多选13~16：BC ACD AC ABC。逐题独立复算全部一致，无跳过题，21题全入库。非选择题原答案逐项核对一致（17叶绿素/正常光照，18自主/促进/升高/抑制，19互利共生/海草床→红树林→珊瑚礁，20 ppBB和ppBb/F1和R1/2号和4号，21 RNA聚合酶/高于/温度诱导型与持续表达型）。",
+ "paper": {
+  "id": "mock-xhs15-bio-2027-g3-bio4",
+  "subject": "生物",
+  "year": 2026,
+  "province": "全国（高三模拟）",
+  "duration": 75,
+  "totalScore": 100,
+  "title": "高三生物学四（27H）"
+ },
+ "questions": [
+  {
+   "id": "mock-xhs15-bio-2027-g3-bio4-1",
+   "no": 1,
+   "type": "single_choice",
+   "stem": "海藻酸钠是从马尾藻或褐藻类中提取的天然多糖，常被用作食品添加剂，在人体肠道起类似膳食纤维的作用。其分子由两种单体M和G组成，两种单体会以M-M、G-G、M-G三种组合方式结合成无支链嵌段共聚物，部分结构为M与G两个含NaOOC-、-OH的六元环单体以糖苷键相连。下列有关海藻酸钠的叙述正确的是",
+   "options": [
+    "A. 单体M和G均是以碳链为基本骨架的有机小分子",
+    "B. 海藻酸钠分子结构的多样性只与M、G的种类和数量有关",
+    "C. 钠参与海藻酸钠的组成体现了无机盐能维持正常生命活动",
+    "D. 海藻酸钠在人的肠道中被彻底水解成单体M和G"
+   ],
+   "answer": "A",
+   "analysis": "单体为有机小分子、以碳链为骨架，A对；多样性还与排列顺序有关，B错；钠是复杂化合物组成成分，C错；人体肠道无分解海藻酸钠的酶，D错。原答案A，复算一致。",
+   "tags": [
+    "多糖单体",
+    "生物大分子多样性",
+    "无机盐功能"
+   ],
+   "score": 2,
+   "subject": "生物",
+   "year": 2026,
+   "paperId": "mock-xhs15-bio-2027-g3-bio4",
+   "province": "全国（高三模拟）",
+   "source": "小红书第15批生物卷（高三生物学四，27H，12道单选+4道多选+5道非选择，满分100分75分钟）",
+   "checkpointTags": [
+    "生物大分子的碳链骨架（单体与多聚体）",
+    "糖类的种类与分布",
+    "无机盐的功能实例（Fe、Mg、I、Ca 等）"
+   ],
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">—[M单体：六元环，含NaOOC-、-OH]—O—</text><text x=\"12\" y=\"52\" font-size=\"14\">[G单体：六元环，含NaOOC-、-OH]—</text><text x=\"12\" y=\"76\" font-size=\"14\">组合方式：M-M、G-G、M-G嵌段共聚</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">—[M单体：六元环，含NaOOC-、-OH]—O—</text><text x=\"12\" y=\"52\" font-size=\"14\">[G单体：六元环，含NaOOC-、-OH]—</text><text x=\"12\" y=\"76\" font-size=\"14\">组合方式：M-M、G-G、M-G嵌段共聚</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-bio-2027-g3-bio4-2",
+   "no": 2,
+   "type": "single_choice",
+   "stem": "临床上常用脂溶性小分子化疗药物进行癌症治疗，化疗耐药是癌症治疗失败的核心原因。溶酶体介导癌症干细胞化疗耐药的作用机理如图：化疗药物进入癌症干细胞后，溶酶体膜上转运蛋白消耗ATP将药物主动转运入溶酶体储存，溶酶体与自噬体融合形成自噬溶酶体，再形成囊泡将药物排出细胞。据图分析，下列叙述正确的是",
+   "options": [
+    "A. 化疗药物进入细胞和溶酶体的方式均属于主动运输",
+    "B. 囊泡排出化疗药物的过程不需要能量供应",
+    "C. 囊泡排出化疗药物的过程，需要细胞骨架和细胞膜上蛋白质的协助",
+    "D. 若要提高化疗药物的疗效，应促进溶酶体膜上药物转运蛋白基因的表达"
+   ],
+   "answer": "C",
+   "analysis": "脂溶性小分子进细胞为自由扩散，A错；囊泡排出属胞吐需耗能，B错；囊泡定向运输需细胞骨架与膜蛋白协助，C对；应抑制转运蛋白基因表达以减少药物外排，D错。原答案C，复算一致。",
+   "tags": [
+    "自由扩散",
+    "主动运输",
+    "胞吐",
+    "溶酶体耐药"
+   ],
+   "score": 2,
+   "subject": "生物",
+   "year": 2026,
+   "paperId": "mock-xhs15-bio-2027-g3-bio4",
+   "province": "全国（高三模拟）",
+   "source": "小红书第15批生物卷（高三生物学四，27H，12道单选+4道多选+5道非选择，满分100分75分钟）",
+   "checkpointTags": [
+    "自由扩散与协助扩散",
+    "主动运输的过程与特点",
+    "胞吞与胞吐",
+    "溶酶体、液泡与中心体",
+    "细胞质基质与细胞骨架"
+   ],
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">化疗药物 → 癌症干细胞</text><text x=\"12\" y=\"52\" font-size=\"14\">ATP供能：药物 → 溶酶体储存</text><text x=\"12\" y=\"76\" font-size=\"14\">自噬体＋溶酶体 → 自噬溶酶体</text><text x=\"12\" y=\"100\" font-size=\"14\">囊泡 → 胞吐排出药物</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">化疗药物 → 癌症干细胞</text><text x=\"12\" y=\"52\" font-size=\"14\">ATP供能：药物 → 溶酶体储存</text><text x=\"12\" y=\"76\" font-size=\"14\">自噬体＋溶酶体 → 自噬溶酶体</text><text x=\"12\" y=\"100\" font-size=\"14\">囊泡 → 胞吐排出药物</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-bio-2027-g3-bio4-3",
+   "no": 3,
+   "type": "single_choice",
+   "stem": "β-淀粉酶使淀粉从末端以两个单糖为单位进行水解，研究人员测定了β-淀粉酶在50℃条件下经不同处理后的活性变化，结果如图：①对照相对活性由约110%迅速降至0（约50min）；②2%淀粉曲线先升至约250%（20min）后降至约120%；③30mmol·L⁻¹ Ca²⁺曲线约130%缓慢降至约110%；④30mmol·L⁻¹ Ca²⁺+2%淀粉曲线约170%降至约155%。下列说法错误的是",
+   "options": [
+    "A. 在50℃条件下，β-淀粉酶的热稳定性较差",
+    "B. 添加2%的淀粉在短时间内能显著提高β-淀粉酶的活性",
+    "C. 单独添加30mmol/L Ca²⁺或2%淀粉均能在一定程度上减缓β-淀粉酶在50℃下活性的丧失",
+    "D. 对比曲线②③④，说明30mmol/L Ca²⁺和2%淀粉在提高β-淀粉酶活性方面两者共同作用的效果大于单独作用的效果"
+   ],
+   "answer": "D",
+   "analysis": "对照活性迅速降至0，A正确；曲线②短时升至近250%，B正确；②③后期活性均高于对照，C正确；0~20min曲线②峰值明显高于④，共同作用效果并非大于单独作用，D错误。原答案D，复算一致。",
+   "tags": [
+    "酶活性曲线",
+    "热稳定性",
+    "淀粉保护",
+    "钙离子"
+   ],
+   "score": 2,
+   "subject": "生物",
+   "year": 2026,
+   "paperId": "mock-xhs15-bio-2027-g3-bio4",
+   "province": "全国（高三模拟）",
+   "source": "小红书第15批生物卷（高三生物学四，27H，12道单选+4道多选+5道非选择，满分100分75分钟）",
+   "checkpointTags": [
+    "温度与 pH 对酶活性的影响（曲线）",
+    "酶的特性（高效性、专一性、作用条件温和）",
+    "探究影响酶活性的条件（实验设计与变量控制）"
+   ],
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><line x1=\"45\" y1=\"185\" x2=\"335\" y2=\"185\" stroke=\"black\"/><line x1=\"45\" y1=\"185\" x2=\"45\" y2=\"20\" stroke=\"black\"/><path d=\"M45 80 Q90 150 130 185\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M45 55 Q85 20 120 70 Q220 105 335 110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M45 95 Q200 105 335 115\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M45 65 Q200 80 335 85\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"250\" y=\"45\" font-size=\"13\">②2%淀粉</text><text x=\"250\" y=\"75\" font-size=\"13\">④Ca²⁺+淀粉</text><text x=\"250\" y=\"105\" font-size=\"13\">③Ca²⁺</text><text x=\"140\" y=\"175\" font-size=\"13\">①对照</text><text x=\"110\" y=\"15\" font-size=\"14\">β-淀粉酶相对活性</text><text x=\"250\" y=\"210\" font-size=\"13\">时间/min</text><text x=\"5\" y=\"100\" font-size=\"13\">相对活性/%</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><line x1=\"45\" y1=\"185\" x2=\"335\" y2=\"185\" stroke=\"black\"/><line x1=\"45\" y1=\"185\" x2=\"45\" y2=\"20\" stroke=\"black\"/><path d=\"M45 80 Q90 150 130 185\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M45 55 Q85 20 120 70 Q220 105 335 110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M45 95 Q200 105 335 115\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M45 65 Q200 80 335 85\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"250\" y=\"45\" font-size=\"13\">②2%淀粉</text><text x=\"250\" y=\"75\" font-size=\"13\">④Ca²⁺+淀粉</text><text x=\"250\" y=\"105\" font-size=\"13\">③Ca²⁺</text><text x=\"140\" y=\"175\" font-size=\"13\">①对照</text><text x=\"110\" y=\"15\" font-size=\"14\">β-淀粉酶相对活性</text><text x=\"250\" y=\"210\" font-size=\"13\">时间/min</text><text x=\"5\" y=\"100\" font-size=\"13\">相对活性/%</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-bio-2027-g3-bio4-4",
+   "no": 4,
+   "type": "single_choice",
+   "stem": "褐色脂肪组织(BAT)是人体在寒冷条件下产热的重要组织。BAT细胞中线粒体内膜上的部分代谢如图：膜间隙与基质之间有①②③电子传递链复合体泵出H⁺、④ATP合酶、⑤H⁺转运蛋白，H⁺通过转运蛋白⑤进入线粒体基质，将H⁺势能转化为热能。寒冷刺激下BAT细胞产热量增加，下列分析合理的是",
+   "options": [
+    "A. 电子的传递加快，耗氧量增加，ATP合成减少",
+    "B. 电子的传递加快，耗氧量减少，ATP合成增多",
+    "C. 电子的传递受阻，耗氧量增加，ATP合成增多",
+    "D. 电子的传递受阻，耗氧量减少，ATP合成减少"
+   ],
+   "answer": "A",
+   "analysis": "更多H⁺经⑤回流产热，经④合成ATP的H⁺减少，ATP合成减少；H⁺梯度消耗促进电子传递链运转、耗氧增加，A对。原答案A，复算一致。",
+   "tags": [
+    "线粒体内膜",
+    "电子传递链",
+    "ATP合成",
+    "产热"
+   ],
+   "score": 2,
+   "subject": "生物",
+   "year": 2026,
+   "paperId": "mock-xhs15-bio-2027-g3-bio4",
+   "province": "全国（高三模拟）",
+   "source": "小红书第15批生物卷（高三生物学四，27H，12道单选+4道多选+5道非选择，满分100分75分钟）",
+   "checkpointTags": [
+    "有氧呼吸的过程",
+    "线粒体的结构与功能",
+    "ATP 的合成来源",
+    "细胞呼吸与线粒体结构的联系"
+   ],
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">膜间隙 H⁺ H⁺ H⁺ H⁺ H⁺</text><text x=\"12\" y=\"52\" font-size=\"14\">线粒体内膜 ①②③电子链 ④ATP合酶 ⑤H⁺转运</text><text x=\"12\" y=\"76\" font-size=\"14\">基质 NADH→NAD⁺，½O₂+2H⁺→H₂O</text><text x=\"12\" y=\"100\" font-size=\"14\">ADP+Pi→ATP（④）；H⁺经⑤回流产热</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">膜间隙 H⁺ H⁺ H⁺ H⁺ H⁺</text><text x=\"12\" y=\"52\" font-size=\"14\">线粒体内膜 ①②③电子链 ④ATP合酶 ⑤H⁺转运</text><text x=\"12\" y=\"76\" font-size=\"14\">基质 NADH→NAD⁺，½O₂+2H⁺→H₂O</text><text x=\"12\" y=\"100\" font-size=\"14\">ADP+Pi→ATP（④）；H⁺经⑤回流产热</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-bio-2027-g3-bio4-5",
+   "no": 5,
+   "type": "single_choice",
+   "stem": "研究人员利用荧光标记技术显示细胞内的中心体与DNA，得到某二倍体动物细胞有丝分裂过程中某时期的荧光图像：DNA形成两组独立荧光区域分别位于细胞两极，中心体位于两极。下列有关该细胞的叙述，错误的是",
+   "options": [
+    "A. 图示时期的细胞中，着丝粒已完成分裂",
+    "B. 秋水仙素处理会阻止细胞进入图示分裂时期",
+    "C. 图示细胞中含有4个染色体组",
+    "D. 中心体复制和染色体数目加倍的过程均发生在图示时期"
+   ],
+   "answer": "D",
+   "analysis": "图示为有丝分裂后期，着丝粒已分裂、姐妹染色单体分离移向两极，A正确；秋水仙素抑制纺锤体形成使细胞停滞中期，B正确；二倍体后期染色体加倍含4个染色体组，C正确；中心体复制在间期，D错误。原答案D，复算一致。",
+   "tags": [
+    "有丝分裂后期",
+    "中心体",
+    "染色体组",
+    "秋水仙素"
+   ],
+   "score": 2,
+   "subject": "生物",
+   "year": 2026,
+   "paperId": "mock-xhs15-bio-2027-g3-bio4",
+   "province": "全国（高三模拟）",
+   "source": "小红书第15批生物卷（高三生物学四，27H，12道单选+4道多选+5道非选择，满分100分75分钟）",
+   "checkpointTags": [
+    "有丝分裂的过程（各时期特点）",
+    "有丝分裂中染色体、DNA 数量的变化规律",
+    "染色体组的概念与判断",
+    "溶酶体、液泡与中心体"
+   ],
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">中心体•  [DNA荧光团]   [DNA荧光团]  •中心体</text><text x=\"12\" y=\"52\" font-size=\"14\">DNA已分两组位于细胞两极</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">中心体•  [DNA荧光团]   [DNA荧光团]  •中心体</text><text x=\"12\" y=\"52\" font-size=\"14\">DNA已分两组位于细胞两极</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-bio-2027-g3-bio4-6",
+   "no": 6,
+   "type": "single_choice",
+   "stem": "稻瘟病是水稻最严重的病害之一，研究人员以抗病纯合品系R和感病纯合品系S为材料进行杂交实验，F₁全为抗病，F₁自交所得F₂中抗病∶感病≈15∶1。已知品系R与S中相关基因的序列存在差异，设计一对引物对R、S相关基因进行PCR扩增，产物电泳结果如图：M为标记带，R有一条较小的条带，S有一条较大的条带（电泳方向向上，条带位置R低于S）。下列叙述错误的是",
+   "options": [
+    "A. 该稻瘟病抗性至少受2对等位基因控制，其遗传遵循自由组合定律",
+    "B. 感病基因与抗病基因相比可能发生了碱基对的缺失",
+    "C. F₂抗病植株中，有1/5的植株自交所得后代全为抗病",
+    "D. F₂抗病植株中任取两株杂交，可能与品系R和品系S的杂交实验结果相同"
+   ],
+   "answer": "C",
+   "analysis": "15∶1为两对基因自由组合，A正确；感病条带更小可能缺失碱基对，B正确；F₂抗病中只要一对基因显性纯合自交后代全抗病，占7/15而非1/5，C错误；如AAbb×aaBB结果与R×S相同，D正确。原答案C，复算一致。",
+   "tags": [
+    "自由组合",
+    "15比1",
+    "PCR电泳",
+    "碱基缺失"
+   ],
+   "score": 2,
+   "subject": "生物",
+   "year": 2026,
+   "paperId": "mock-xhs15-bio-2027-g3-bio4",
+   "province": "全国（高三模拟）",
+   "source": "小红书第15批生物卷（高三生物学四，27H，12道单选+4道多选+5道非选择，满分100分75分钟）",
+   "checkpointTags": [
+    "自由组合定律的应用（分支法与概率）",
+    "对自由组合现象的解释",
+    "PCR 技术",
+    "基因突变的概念与发生时期"
+   ],
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">泳道 M（标记） R（小条带） S（大条带）</text><text x=\"12\" y=\"52\" font-size=\"14\">电泳方向向上</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">泳道 M（标记） R（小条带） S（大条带）</text><text x=\"12\" y=\"52\" font-size=\"14\">电泳方向向上</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-bio-2027-g3-bio4-7",
+   "no": 7,
+   "type": "single_choice",
+   "stem": "科学家向试管内加入细胞提取液和少量¹⁴C标记的亮氨酸，检测发现放射性强度主要分布于核糖体和某种游离核酸上，如图：游离核酸放射性相对值由约4迅速下降至约0.5，核糖体放射性由0上升至约4并趋稳。推测该游离核酸最可能是",
+   "options": [
+    "A. 核DNA",
+    "B. mRNA",
+    "C. tRNA",
+    "D. rRNA"
+   ],
+   "answer": "C",
+   "analysis": "¹⁴C-亮氨酸先被tRNA结合形成氨酰-tRNA，放射性出现在tRNA上，随后运至核糖体参与翻译；标记量有限，tRNA上放射性下降、核糖体上上升，故为tRNA。原答案C，复算一致。",
+   "tags": [
+    "tRNA",
+    "翻译",
+    "同位素标记",
+    "核糖体"
+   ],
+   "score": 2,
+   "subject": "生物",
+   "year": 2026,
+   "paperId": "mock-xhs15-bio-2027-g3-bio4",
+   "province": "全国（高三模拟）",
+   "source": "小红书第15批生物卷（高三生物学四，27H，12道单选+4道多选+5道非选择，满分100分75分钟）",
+   "checkpointTags": [
+    "翻译的过程",
+    "密码子与反密码子",
+    "内质网、高尔基体与核糖体"
+   ],
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><line x1=\"45\" y1=\"185\" x2=\"335\" y2=\"185\" stroke=\"black\"/><line x1=\"45\" y1=\"185\" x2=\"45\" y2=\"20\" stroke=\"black\"/><path d=\"M45 35 Q80 150 335 165\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M45 180 Q120 60 335 45\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"230\" y=\"45\" font-size=\"13\">核糖体</text><text x=\"200\" y=\"150\" font-size=\"13\">某种游离核酸</text><text x=\"110\" y=\"15\" font-size=\"14\">放射性强度</text><text x=\"250\" y=\"210\" font-size=\"13\">时间/min</text><text x=\"5\" y=\"100\" font-size=\"13\">相对值</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><line x1=\"45\" y1=\"185\" x2=\"335\" y2=\"185\" stroke=\"black\"/><line x1=\"45\" y1=\"185\" x2=\"45\" y2=\"20\" stroke=\"black\"/><path d=\"M45 35 Q80 150 335 165\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M45 180 Q120 60 335 45\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"230\" y=\"45\" font-size=\"13\">核糖体</text><text x=\"200\" y=\"150\" font-size=\"13\">某种游离核酸</text><text x=\"110\" y=\"15\" font-size=\"14\">放射性强度</text><text x=\"250\" y=\"210\" font-size=\"13\">时间/min</text><text x=\"5\" y=\"100\" font-size=\"13\">相对值</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-bio-2027-g3-bio4-8",
+   "no": 8,
+   "type": "single_choice",
+   "stem": "下列关于DNA复制或基因表达过程的叙述，正确的是",
+   "options": [
+    "A. 细胞内DNA复制过程中，模板链的5′指向解旋的方向",
+    "B. 转录的过程中，模板链的5′指向基因的上游",
+    "C. PCR过程中，引物与模板链的5′端通过碱基互补配对结合",
+    "D. 耐高温的DNA聚合酶只能从子链的5′端向3′端延伸"
+   ],
+   "answer": "D",
+   "analysis": "前导链模板5′指向解旋方向、后随链模板3′指向解旋方向，A错；转录模板链3′指向基因上游，B错；引物与模板链3′端配对结合，C错；DNA聚合酶只能5′→3′延伸子链，D对。原答案D，复算一致。",
+   "tags": [
+    "DNA复制方向",
+    "转录方向",
+    "PCR引物",
+    "DNA聚合酶"
+   ],
+   "score": 2,
+   "subject": "生物",
+   "year": 2026,
+   "paperId": "mock-xhs15-bio-2027-g3-bio4",
+   "province": "全国（高三模拟）",
+   "source": "小红书第15批生物卷（高三生物学四，27H，12道单选+4道多选+5道非选择，满分100分75分钟）",
+   "checkpointTags": [
+    "转录、翻译与 DNA 复制的比较",
+    "转录的过程",
+    "PCR 技术",
+    "碱基互补配对原则"
+   ]
+  },
+  {
+   "id": "mock-xhs15-bio-2027-g3-bio4-9",
+   "no": 9,
+   "type": "single_choice",
+   "stem": "人对苯基硫脲（简称PTC）的苦味感知由7号染色体上T基因决定，t基因与T基因有3个核苷酸位点不同：145位G→C（M→m）、785位G→A（N→n）、886位C→T（Q→q），其编码的受体蛋白无法介导苦味信号传导。t基因相比T基因对应的氨基酸序列既存在两个氨基酸差异，又明显变短。下列说法正确的是",
+   "options": [
+    "A. T基因突变为t基因体现了基因突变的不定向性",
+    "B. T基因突变为t基因后，嘌呤所占的比例不变",
+    "C. 145位的碱基替换导致mRNA中终止密码子提前出现",
+    "D. 基因突变可能对个体有害，故基因突变不利于生物进化"
+   ],
+   "answer": "B",
+   "analysis": "只呈现一种突变结果未体现不定向性，A错；T、t基因中嘌呤与嘧啶比例均为1/2，B对；肽链变短与终止密码子出现在145位不符，C错；基因突变为进化提供原材料，D错。原答案B，复算一致。",
+   "tags": [
+    "基因突变",
+    "碱基替换",
+    "终止密码子",
+    "进化原材料"
+   ],
+   "score": 2,
+   "subject": "生物",
+   "year": 2026,
+   "paperId": "mock-xhs15-bio-2027-g3-bio4",
+   "province": "全国（高三模拟）",
+   "source": "小红书第15批生物卷（高三生物学四，27H，12道单选+4道多选+5道非选择，满分100分75分钟）",
+   "checkpointTags": [
+    "基因突变的特点",
+    "基因突变的意义",
+    "碱基比例的相关计算",
+    "密码子与反密码子"
+   ],
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">T基因：145 G(M) 785 G(N) 886 C(Q)</text><text x=\"12\" y=\"52\" font-size=\"14\">↓</text><text x=\"12\" y=\"76\" font-size=\"14\">t基因：145 C(m) 785 A(n) 886 T(q)</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">T基因：145 G(M) 785 G(N) 886 C(Q)</text><text x=\"12\" y=\"52\" font-size=\"14\">↓</text><text x=\"12\" y=\"76\" font-size=\"14\">t基因：145 C(m) 785 A(n) 886 T(q)</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-bio-2027-g3-bio4-10",
+   "no": 10,
+   "type": "single_choice",
+   "stem": "科研人员培育出基因型为AA和Aa的按蚊，其中A基因为抗疟疾基因（使按蚊不携带疟疾），a基因无此效应，然后将两个相同的按蚊种群分别释放到疟疾流行区和非疟疾环境下，并连续跟踪调查不同基因型个体的适应度，结果如图：初始种群基因型频率AA 10%、Aa 20%、aa 70%；疟疾流行区适应度AA=1、Aa=1、aa≈0.6；非疟疾环境适应度AA=0.8、Aa=0.8、aa=1。下列相关叙述错误的是",
+   "options": [
+    "A. 初始种群中，a基因频率是80%",
+    "B. 疟疾流行区中，A基因频率会升高",
+    "C. 自然选择对AA和Aa的作用相同",
+    "D. A基因决定了按蚊种群进化的方向"
+   ],
+   "answer": "D",
+   "analysis": "a频率=(20%+70%×2)/2=80%，A正确；流行区抗疟基因型适应度高，A频率升高，B正确；AA与Aa适应度相同，C正确；进化方向由自然选择决定，D错误。原答案D，复算一致。",
+   "tags": [
+    "基因频率",
+    "适应度",
+    "自然选择",
+    "进化方向"
+   ],
+   "score": 2,
+   "subject": "生物",
+   "year": 2026,
+   "paperId": "mock-xhs15-bio-2027-g3-bio4",
+   "province": "全国（高三模拟）",
+   "source": "小红书第15批生物卷（高三生物学四，27H，12道单选+4道多选+5道非选择，满分100分75分钟）",
+   "checkpointTags": [
+    "基因频率与基因型频率的计算",
+    "自然选择对种群基因频率的影响",
+    "适应与自然选择"
+   ],
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">初始频率 AA10% Aa20% aa70%</text><text x=\"12\" y=\"52\" font-size=\"14\">疟疾区适应度 AA1 Aa1 aa0.6</text><text x=\"12\" y=\"76\" font-size=\"14\">非疟疾区适应度 AA0.8 Aa0.8 aa1</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">初始频率 AA10% Aa20% aa70%</text><text x=\"12\" y=\"52\" font-size=\"14\">疟疾区适应度 AA1 Aa1 aa0.6</text><text x=\"12\" y=\"76\" font-size=\"14\">非疟疾区适应度 AA0.8 Aa0.8 aa1</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-bio-2027-g3-bio4-11",
+   "no": 11,
+   "type": "single_choice",
+   "stem": "无籽柑橘是一种通过现代园艺技术选育而成的柑橘新品种。形成技术环节如图：柑橘A（二倍体）花药离体培养得单倍体→①得柑橘A单倍体原生质体；柑橘B（二倍体）→①得柑橘B二倍体原生质体；两者②融合得杂种细胞→③得三倍体植株。下列相关叙述正确的是",
+   "options": [
+    "A. 过程①所在溶液应维持一定的渗透压，以避免原生质体吸水破裂",
+    "B. 过程②需使用PEG诱导融合，原理是细胞膜具有选择透过性",
+    "C. 三倍体柑橘无籽是因其无同源染色体，也无法联会，不产生正常配子",
+    "D. 过程③需先诱导生根再诱导生芽，诱导生芽时生长素浓度应大于细胞分裂素浓度"
+   ],
+   "answer": "A",
+   "analysis": "原生质体无细胞壁需等渗溶液防破裂，A对；融合原理是膜的流动性，B错；三倍体含同源染色体但联会紊乱，C错；再分化先诱导生芽后生根，生芽时细胞分裂素浓度较高，D错。原答案A，复算一致。",
+   "tags": [
+    "植物体细胞杂交",
+    "原生质体",
+    "三倍体",
+    "组织培养激素"
+   ],
+   "score": 2,
+   "subject": "生物",
+   "year": 2026,
+   "paperId": "mock-xhs15-bio-2027-g3-bio4",
+   "province": "全国（高三模拟）",
+   "source": "小红书第15批生物卷（高三生物学四，27H，12道单选+4道多选+5道非选择，满分100分75分钟）",
+   "checkpointTags": [
+    "植物体细胞杂交技术",
+    "植物组织培养技术",
+    "植物组织培养中激素的作用",
+    "染色体组的概念与判断"
+   ],
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">柑橘A单倍体原生质体 ┐</text><text x=\"12\" y=\"52\" font-size=\"14\">                    ②融合→杂种细胞③→三倍体植株</text><text x=\"12\" y=\"76\" font-size=\"14\">柑橘B二倍体原生质体 ┘</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">柑橘A单倍体原生质体 ┐</text><text x=\"12\" y=\"52\" font-size=\"14\">                    ②融合→杂种细胞③→三倍体植株</text><text x=\"12\" y=\"76\" font-size=\"14\">柑橘B二倍体原生质体 ┘</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-bio-2027-g3-bio4-12",
+   "no": 12,
+   "type": "single_choice",
+   "stem": "下表关于单克隆抗体制备过程中“步骤—原理或目的”的对应，正确的是",
+   "options": [
+    "A. 给小鼠注射特定的抗原—使小鼠产生特异性抗体",
+    "B. 用聚乙二醇(PEG)诱导细胞融合—使细胞膜融合形成杂种细胞",
+    "C. 用HAT选择培养基筛选—获得能分泌所需抗体的杂交瘤细胞",
+    "D. 进行克隆化培养和抗体检测—获取大量的单克隆抗体"
+   ],
+   "answer": "B",
+   "analysis": "注射抗原为获得能产生特异性抗体的B淋巴细胞，A错；PEG诱导融合形成杂种细胞，B对；HAT筛选只能获得杂交瘤细胞，需再克隆化培养和抗体检测筛选，C、D错。原答案B，复算一致。",
+   "tags": [
+    "单克隆抗体",
+    "PEG融合",
+    "HAT筛选",
+    "克隆化培养"
+   ],
+   "score": 2,
+   "subject": "生物",
+   "year": 2026,
+   "paperId": "mock-xhs15-bio-2027-g3-bio4",
+   "province": "全国（高三模拟）",
+   "source": "小红书第15批生物卷（高三生物学四，27H，12道单选+4道多选+5道非选择，满分100分75分钟）",
+   "checkpointTags": [
+    "单克隆抗体的制备与应用",
+    "植物体细胞杂交技术",
+    "免疫系统的功能（免疫防御、自稳、监视）"
+   ]
+  },
+  {
+   "id": "mock-xhs15-bio-2027-g3-bio4-13",
+   "no": 13,
+   "type": "multiple_choice",
+   "stem": "下图为7时至17时内黄瓜叶片光合作用相关指标的测定结果，其中净光合速率和Rubisco（固定CO₂的酶）活性日变化均呈“双峰”曲线：净光合速率9时约23、13时约12、15时约19、17时约13μmol·m⁻²·s⁻¹；胞间CO₂浓度7时约580、11时约240、13时约400、15时约250、17时约330μmol·mol⁻¹；Rubisco活性呈双峰。下列说法错误的是",
+   "options": [
+    "A. 7时至17时净光合速率两次降低的限制因素不同",
+    "B. 7时至17时黄瓜叶片的干重变化也会呈“双峰”曲线",
+    "C. 13时胞间CO₂浓度较高的原因是气孔部分关闭",
+    "D. 胞间CO₂浓度既受光合速率的影响，又会影响光合速率"
+   ],
+   "answer": "BC",
+   "analysis": "第一次下降限制因素是温度、第二次是光照强度，A正确；净光合速率始终大于0，干重一直上升不呈双峰，B错误；13时Rubisco活性降低、CO₂固定消耗减少使胞间CO₂较高，C错误；胞间CO₂与光合速率相互影响，D正确。故错误的是BC。原答案BC，复算一致。",
+   "tags": [
+    "净光合速率双峰",
+    "胞间二氧化碳",
+    "Rubisco",
+    "干重积累"
+   ],
+   "score": 4,
+   "subject": "生物",
+   "year": 2026,
+   "paperId": "mock-xhs15-bio-2027-g3-bio4",
+   "province": "全国（高三模拟）",
+   "source": "小红书第15批生物卷（高三生物学四，27H，12道单选+4道多选+5道非选择，满分100分75分钟）",
+   "checkpointTags": [
+    "总光合速率与净光合速率",
+    "光合作用与细胞呼吸的综合曲线分析",
+    "暗反应阶段（卡尔文循环）",
+    "光合作用原理在农业生产中的应用"
+   ],
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><line x1=\"45\" y1=\"185\" x2=\"335\" y2=\"185\" stroke=\"black\"/><line x1=\"45\" y1=\"185\" x2=\"45\" y2=\"20\" stroke=\"black\"/><path d=\"M45 110 Q110 45 170 130 Q230 70 335 115\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M45 45 Q130 150 190 95 Q260 145 335 120\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M45 115 Q120 75 190 120 Q260 85 335 135\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"120\" y=\"40\" font-size=\"13\">净光合速率</text><text x=\"200\" y=\"90\" font-size=\"13\">胞间CO₂</text><text x=\"230\" y=\"130\" font-size=\"13\">Rubisco活性</text><text x=\"60\" y=\"200\" font-size=\"13\">7:00</text><text x=\"300\" y=\"200\" font-size=\"13\">17:00</text><text x=\"110\" y=\"15\" font-size=\"14\">黄瓜叶片光合指标</text><text x=\"250\" y=\"210\" font-size=\"13\">时刻</text><text x=\"5\" y=\"100\" font-size=\"13\">净光合速率</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><line x1=\"45\" y1=\"185\" x2=\"335\" y2=\"185\" stroke=\"black\"/><line x1=\"45\" y1=\"185\" x2=\"45\" y2=\"20\" stroke=\"black\"/><path d=\"M45 110 Q110 45 170 130 Q230 70 335 115\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M45 45 Q130 150 190 95 Q260 145 335 120\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M45 115 Q120 75 190 120 Q260 85 335 135\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"120\" y=\"40\" font-size=\"13\">净光合速率</text><text x=\"200\" y=\"90\" font-size=\"13\">胞间CO₂</text><text x=\"230\" y=\"130\" font-size=\"13\">Rubisco活性</text><text x=\"60\" y=\"200\" font-size=\"13\">7:00</text><text x=\"300\" y=\"200\" font-size=\"13\">17:00</text><text x=\"110\" y=\"15\" font-size=\"14\">黄瓜叶片光合指标</text><text x=\"250\" y=\"210\" font-size=\"13\">时刻</text><text x=\"5\" y=\"100\" font-size=\"13\">净光合速率</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-bio-2027-g3-bio4-14",
+   "no": 14,
+   "type": "multiple_choice",
+   "stem": "下图表示同源染色体发生“对等交换”或“不对等交换”的示意图：图甲对等交换为同源染色体非姐妹染色单体互换；图乙不对等交换中一条染色单体片段abcde与另一条abcde错位交换，结果一条为abbcde（b重复）、另一条为acde（b缺失）。关于图中发生的交换过程及结果的叙述正确的是",
+   "options": [
+    "A. 对等交换过程发生在减数第一次分裂过程中，图甲可能是发生了两次交换的结果",
+    "B. 若未交换时只产生AB、ab两种配子，对等交换后一定会产生aB、Ab的配子",
+    "C. 甲、乙中，只有图乙所示不对等交换的结果可以在光学显微镜下观察到",
+    "D. 不对等交换过程导致一条染色体上有重复片段，属于染色体结构变异"
+   ],
+   "answer": "ACD",
+   "analysis": "对等交换发生在减数第一次分裂前期四分体时期，双交换可得图甲结果，A正确；两基因间两次交换不改变基因组合，B错误；不对等交换造成重复与缺失，属染色体结构变异且可显微观察，C、D正确。原答案ACD，复算一致。",
+   "tags": [
+    "交叉互换",
+    "不对等交换",
+    "染色体结构变异",
+    "基因重组"
+   ],
+   "score": 4,
+   "subject": "生物",
+   "year": 2026,
+   "paperId": "mock-xhs15-bio-2027-g3-bio4",
+   "province": "全国（高三模拟）",
+   "source": "小红书第15批生物卷（高三生物学四，27H，12道单选+4道多选+5道非选择，满分100分75分钟）",
+   "checkpointTags": [
+    "基因重组的概念与类型",
+    "基因重组发生的时期与条件",
+    "染色体结构变异的类型",
+    "减数分裂中染色体、DNA 数量的变化规律"
+   ],
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">图甲 对等交换：同源染色体非姐妹单体互换</text><text x=\"12\" y=\"52\" font-size=\"14\">图乙 不对等交换：abcde/abcde →</text><text x=\"12\" y=\"76\" font-size=\"14\">abbcde（重复） / acde（缺失）</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">图甲 对等交换：同源染色体非姐妹单体互换</text><text x=\"12\" y=\"52\" font-size=\"14\">图乙 不对等交换：abcde/abcde →</text><text x=\"12\" y=\"76\" font-size=\"14\">abbcde（重复） / acde（缺失）</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-bio-2027-g3-bio4-15",
+   "no": 15,
+   "type": "multiple_choice",
+   "stem": "果蝇翅型有长翅和短翅两种，由等位基因A/a控制；体色有灰体和黑体两种，由等位基因B/b控制。以纯合长翅灰体(♀)与纯合短翅黑体(♂)为亲本杂交得F₁，F₁雌雄个体随机交配得F₂，F₂表型及数量如下表：长翅灰体雌300、雄150；长翅黑体雌0、雄150；短翅灰体雌100、雄50；短翅黑体雌0、雄50。下列叙述正确的是",
+   "options": [
+    "A. 长翅和灰体均为显性性状",
+    "B. 控制体色的基因位于常染色体上",
+    "C. F₂长翅雌果蝇中杂合子所占比例为5/6",
+    "D. F₂中长翅果蝇随机杂交，后代中出现黑体的概率为1/4"
+   ],
+   "answer": "AC",
+   "analysis": "长翅∶短翅雌雄均为3∶1为常染色体显性；黑体仅雄性出现为伴X隐性，A正确、B错误；F₂长翅雌AA∶Aa=1∶2、XᴮXᴮ∶XᴮXᵇ=1∶1，纯合子1/6、杂合子5/6，C正确；长翅果蝇随机交配后代黑体概率3/16，D错误。原答案AC，复算一致。",
+   "tags": [
+    "伴X隐性",
+    "显隐性判断",
+    "杂合子比例",
+    "随机交配概率"
+   ],
+   "score": 4,
+   "subject": "生物",
+   "year": 2026,
+   "paperId": "mock-xhs15-bio-2027-g3-bio4",
+   "province": "全国（高三模拟）",
+   "source": "小红书第15批生物卷（高三生物学四，27H，12道单选+4道多选+5道非选择，满分100分75分钟）",
+   "checkpointTags": [
+    "伴 X 染色体隐性遗传（红绿色盲）",
+    "显隐性性状的判断方法",
+    "自由组合定律的应用（分支法与概率）",
+    "伴性遗传与常染色体遗传的判断"
+   ],
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">长翅灰体 雌300 雄150</text><text x=\"12\" y=\"52\" font-size=\"14\">长翅黑体 雌0 雄150</text><text x=\"12\" y=\"76\" font-size=\"14\">短翅灰体 雌100 雄50</text><text x=\"12\" y=\"100\" font-size=\"14\">短翅黑体 雌0 雄50</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">长翅灰体 雌300 雄150</text><text x=\"12\" y=\"52\" font-size=\"14\">长翅黑体 雌0 雄150</text><text x=\"12\" y=\"76\" font-size=\"14\">短翅灰体 雌100 雄50</text><text x=\"12\" y=\"100\" font-size=\"14\">短翅黑体 雌0 雄50</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-bio-2027-g3-bio4-16",
+   "no": 16,
+   "type": "multiple_choice",
+   "stem": "科研人员拟从土壤中筛选出降解尿素的菌株并进行计数。取10克土样加入盛有90mL无菌水的锥形瓶中充分摇匀，取1mL上清液加入盛有9mL无菌水的试管中依次等比稀释。取0.1mL稀释倍数为10⁴的菌液分别涂布到3个平板上，培养后菌落数分别为45、48、42。下列叙述正确的是",
+   "options": [
+    "A. 制备培养基时应加入葡萄糖、琼脂等物质，并以尿素为唯一氮源",
+    "B. 尿素受热易分解，应在高温灭菌冷却到50℃左右，再加入过滤除菌后的尿素",
+    "C. 每克土样中尿素分解菌的数目约为4.5×10⁶个",
+    "D. 用上述方法统计出的活菌数往往比实际值偏高"
+   ],
+   "answer": "ABC",
+   "analysis": "选择培养基以尿素为唯一氮源、葡萄糖为碳源、琼脂为凝固剂，A正确；尿素需过滤除菌后加入，B正确；平均菌落45，数目=45÷0.1×10⁴÷(10g/100mL换算)≈4.5×10⁶个/g，C正确；多个细胞形成同一菌落使计数偏低，D错误。原答案ABC，复算一致。",
+   "tags": [
+    "尿素分解菌",
+    "选择培养基",
+    "稀释涂布计数",
+    "灭菌方法"
+   ],
+   "score": 4,
+   "subject": "生物",
+   "year": 2026,
+   "paperId": "mock-xhs15-bio-2027-g3-bio4",
+   "province": "全国（高三模拟）",
+   "source": "小红书第15批生物卷（高三生物学四，27H，12道单选+4道多选+5道非选择，满分100分75分钟）",
+   "checkpointTags": [
+    "微生物的纯培养（平板划线法与稀释涂布平板法）",
+    "微生物的数量测定",
+    "培养基的配制与种类",
+    "微生物培养实验的综合分析"
+   ]
+  },
+  {
+   "id": "mock-xhs15-bio-2027-g3-bio4-17",
+   "no": 17,
+   "type": "non_choice",
+   "stem": "（12分）研究者诱变得到一种小麦黄绿叶突变体，其呼吸特性与野生型无差异，但光合特性明显不同。（1）光合色素分布于叶绿体中的类囊体薄膜上，具有___的功能，因此色素种类和含量的变化会影响光合特性。（2）不同光照处理下两种小麦叶片光合色素含量如图1（mg·g⁻¹）：叶绿素a野生型正常光照约1.05、突变体正常约0.65、野生型遮阴约1.12、突变体遮阴约1.03；叶绿素b分别约0.30、0.13、0.42、0.32；类胡萝卜素均约0.20。由图1可知，突变体叶色变浅主要是由于叶片中___含量较低，且黄绿表型的出现依赖于___（生活条件）。（3）两种小麦光合指标：野生型光饱和点1619、光补偿点37.65、CO₂饱和点610.93、CO₂补偿点56.51、最大净光合速率29.47；突变体分别为1873、56.84、890.14、51.66、45.96（光饱和点、光补偿点、最大净光合速率单位μmol·m⁻²·s⁻¹，大气CO₂浓度和适宜温度下测定；CO₂饱和点与补偿点单位μmol·mol⁻¹，光强1200μmol·m⁻²·s⁻¹下测定）。①据表可知突变体对强光环境的适应性更强，依据是___。②突变体对光能吸收率低，但吸收的光能转化为稳定化学能的效率较高。据表推测，光能转化率高的原因是突变体具有更高的___能力。（4）突变体叶肉细胞中PEPC酶与叶绿体中ATP合成酶活性显著高于野生型，PEPC酶功能如图2：低浓度CO₂经PEPC酶与磷酸烯醇式丙酮酸生成草酰乙酸(C₄)，进入叶绿体释放高浓度CO₂供C₃循环。综合信息解释突变体光能转化率更高的原因：___。",
+   "options": [],
+   "answer": "（1）吸收、传递和转化光能 （2）叶绿素；正常光照强度 （3）①与野生型相比，突变体的光饱和点及最大净光合速率都更高 ②CO₂固定（和还原）[或暗反应] （4）突变体PEPC酶活性更高，细胞固定CO₂能力更强；ATP合成酶活性更高，光反应合成ATP速率更高，两者共同促进暗反应进行、合成更多有机物，因而光能转化率更高",
+   "analysis": "按原参考答案（每空2分共12分）逐项核对：色素功能、叶绿素含量与光照依赖、光饱和点与最大净光合速率比较、PEPC与ATP合成酶双促进暗反应，均与图1、表及图2数据一致。",
+   "tags": [
+    "光合色素",
+    "光饱和点",
+    "PEPC酶",
+    "暗反应",
+    "突变体"
+   ],
+   "score": 12,
+   "subject": "生物",
+   "year": 2026,
+   "paperId": "mock-xhs15-bio-2027-g3-bio4",
+   "province": "全国（高三模拟）",
+   "source": "小红书第15批生物卷（高三生物学四，27H，12道单选+4道多选+5道非选择，满分100分75分钟）",
+   "checkpointTags": [
+    "叶绿体中的色素与吸收光谱",
+    "光照强度对光合速率的影响（补偿点与饱和点）",
+    "暗反应阶段（卡尔文循环）",
+    "光反应与暗反应的联系"
+   ],
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">图1色素含量：叶绿素a/b突变体正常光照低</text><text x=\"12\" y=\"52\" font-size=\"14\">类胡萝卜素各组约0.20mg·g⁻¹</text><text x=\"12\" y=\"76\" font-size=\"14\">图2：低CO₂—PEPC→C₄→叶绿体高CO₂→C₃循环</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">图1色素含量：叶绿素a/b突变体正常光照低</text><text x=\"12\" y=\"52\" font-size=\"14\">类胡萝卜素各组约0.20mg·g⁻¹</text><text x=\"12\" y=\"76\" font-size=\"14\">图2：低CO₂—PEPC→C₄→叶绿体高CO₂→C₃循环</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-bio-2027-g3-bio4-18",
+   "no": 18,
+   "type": "non_choice",
+   "stem": "（12分）研究发现小鼠肿瘤可分泌神经营养因子促进周边迷走神经末梢生长，增强神经通路：感受器→迷走神经→脑干→交感神经→效应器，影响肿瘤生长。图1：对照组肿瘤相对面积约45%(a)，迷走神经失活组约19%(b)。图2：①对照处理迷走神经正常约51%(a)、②失活约17%(c)；清除T细胞③正常约56%(a)、④失活约54%(a)；清除巨噬细胞⑤正常约43%(b)、⑥失活约40%(b)。注：不同字母表示差异显著。（1）该通路中的交感神经活动通常不受意识支配，属于___神经系统。由图1可推知该神经通路___（填“促进”或“抑制”）肿瘤生长。（2）推测通路最终需通过免疫细胞影响肿瘤生长，分别清除T细胞和巨噬细胞得图2。①神经失活时巨噬细胞抑制肿瘤生长，依据是___。结合所学，巨噬细胞可能发挥___作用使辅助性T细胞活化，再活化细胞毒性T细胞杀伤肿瘤。②神经正常时巨噬细胞促进肿瘤生长。交感神经末梢释放去甲肾上腺素作用于巨噬细胞可调节精氨酸酶1基因表达，精氨酸酶1分解精氨酸，而精氨酸是T细胞活化的必需营养物质。机制：交感神经—去甲肾上腺素→巨噬细胞精氨酸酶1表达量(A)—(B)→T细胞活化—抑制→肿瘤生长。A___（填“升高”或“降低”）；B___（填“促进”或“抑制”）。",
+   "options": [],
+   "answer": "（1）自主；促进 （2）①⑥组肿瘤相对面积显著大于②组；摄取、处理并呈递抗原信息 ②A升高；B抑制",
+   "analysis": "按原参考答案（每空2分共12分）核对图1、图2数据：迷走失活肿瘤减小故通路促进生长；清除巨噬后失活组肿瘤回升，说明巨噬抑制肿瘤并呈递抗原；去甲肾上腺素使精氨酸酶1表达升高、分解精氨酸而抑制T细胞活化。",
+   "tags": [
+    "自主神经",
+    "肿瘤免疫",
+    "巨噬细胞",
+    "抗原呈递",
+    "神经免疫调节"
+   ],
+   "score": 12,
+   "subject": "生物",
+   "year": 2026,
+   "paperId": "mock-xhs15-bio-2027-g3-bio4",
+   "province": "全国（高三模拟）",
+   "source": "小红书第15批生物卷（高三生物学四，27H，12道单选+4道多选+5道非选择，满分100分75分钟）",
+   "checkpointTags": [
+    "神经系统的组成",
+    "免疫系统的功能（免疫防御、自稳、监视）",
+    "细胞免疫的过程",
+    "稳态的调节机制（神经—体液—免疫调节网络）"
+   ],
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">图1 对照45%(a) 迷走失活19%(b)</text><text x=\"12\" y=\"52\" font-size=\"14\">图2 ①51%a ②17%c ③56%a ④54%a</text><text x=\"12\" y=\"76\" font-size=\"14\">⑤43%b ⑥40%b（清除巨噬）</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">图1 对照45%(a) 迷走失活19%(b)</text><text x=\"12\" y=\"52\" font-size=\"14\">图2 ①51%a ②17%c ③56%a ④54%a</text><text x=\"12\" y=\"76\" font-size=\"14\">⑤43%b ⑥40%b（清除巨噬）</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-bio-2027-g3-bio4-19",
+   "no": 19,
+   "type": "non_choice",
+   "stem": "（12分）红树林、海草床和珊瑚礁三大典型海洋生态系统分布区域既接近又相互独立：红树林位于海岸潮间带，海草床位于浅海，珊瑚礁位于较深海水（图1位置关系）。图2为A、B地区珊瑚礁中蓝仿石鲈体长分布：A地区红树林丰富，体长以15~18cm占比最高（约44%）；B地区红树林缺失，体长以9~12cm占比最高（约47%），大个体比例低。（1）对海湾的海草床、红树林及珊瑚礁群落比较分析，首要调查比较物种丰富度，物种丰富度是指___。（2）珊瑚礁由珊瑚虫骨骼组成。造礁珊瑚虫需要的有机物一部分来自海水中浮游植物和鱼类排泄物，另一部分依靠虫黄藻提供，珊瑚虫为虫黄藻提供光合作用必需的CO₂和N、P等无机盐。虫黄藻与珊瑚虫之间形成了___关系。（3）A地区红树林丰富、B地区红树林缺失，调查两地区珊瑚礁中不同体长蓝仿石鲈比例（图2），由结果可知___。（4）海草床是蓝仿石鲈重要育苗场所，A、B两地区海草床中蓝仿石鲈体长无显著差异，均以2~6cm占比最高；A地区红树林中以6~8cm占比最高。推测随个体生长，蓝仿石鲈在红树林、海草床、珊瑚礁之间的迁移路径是___（用文字和箭头表示）。（5）推测A与B两地区中___区珊瑚礁体积更大。从蓝仿石鲈角度分析，原因是___（答出一个原因即可）。",
+   "options": [],
+   "answer": "（1）一个群落中的物种数目 （2）互利共生 （3）红树林的存在提高了珊瑚礁中体长较大的蓝仿石鲈的比例 （4）海草床→红树林→珊瑚礁 （5）A；红树林丰富的地区蓝仿石鲈更多，珊瑚虫能更多获得来自蓝仿石鲈排泄物的有机物、生长更迅速，同时排泄物经分解者分解产生无机盐、CO₂有利于虫黄藻生长，为珊瑚虫生长提供更多有机物（答出一点即可）",
+   "analysis": "按原参考答案（每空2分共12分）核对图1位置、图2体长分布与各小问逻辑一致。",
+   "tags": [
+    "物种丰富度",
+    "互利共生",
+    "海洋生态系统",
+    "迁移路径"
+   ],
+   "score": 12,
+   "subject": "生物",
+   "year": 2026,
+   "paperId": "mock-xhs15-bio-2027-g3-bio4",
+   "province": "全国（高三模拟）",
+   "source": "小红书第15批生物卷（高三生物学四，27H，12道单选+4道多选+5道非选择，满分100分75分钟）",
+   "checkpointTags": [
+    "群落的概念与物种组成",
+    "种间关系（原始合作、互利共生）",
+    "生态系统的组成成分",
+    "食物链与食物网"
+   ],
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">海岸 红树林 — 海草床 — 珊瑚礁（海平面）</text><text x=\"12\" y=\"52\" font-size=\"14\">A区珊瑚礁蓝仿石鲈以15~18cm最多</text><text x=\"12\" y=\"76\" font-size=\"14\">B区以9~12cm最多，大个体少</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">海岸 红树林 — 海草床 — 珊瑚礁（海平面）</text><text x=\"12\" y=\"52\" font-size=\"14\">A区珊瑚礁蓝仿石鲈以15~18cm最多</text><text x=\"12\" y=\"76\" font-size=\"14\">B区以9~12cm最多，大个体少</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-bio-2027-g3-bio4-20",
+   "no": 20,
+   "type": "non_choice",
+   "stem": "（12分）引发疟疾的疟原虫对药物氯喹的抗性受两对等位基因P/p、B/b控制；P基因编码的P蛋白第76位氨基酸为赖氨酸，p基因编码的p蛋白第76位突变为苏氨酸从而获得抗性。当b基因纯合时，即使携带p基因也无法表现出氯喹抗性。将生活在按蚊体内的某种疟原虫进行杂交实验，子代中氯喹抗性型∶氯喹敏感型=3∶13。（1）由子代比例可推知，疟原虫表现为氯喹抗性的基因型为___，控制抗性的两对基因遵循___定律。（2）根据P/p基因目的区段序列设计F1、F2和R1、R2四种引物，引物结合位置及突变位点如图甲：P基因序列5′-ATGAATAAAATTT-3′（76位赖氨酸），p基因5′-ATGAATACAATTT-3′（苏氨酸）；F2、F1位于上游链右侧向左延伸，R2、R1位于左侧向右延伸。以疟原虫基因组DNA为模板，分别用F1-R1、F1-R2、F2-R1三种引物组合PCR，电泳结果如图乙：泳道1(F1-R1)一条小条带④；泳道2(F1-R2)三条带①②③；泳道3(F2-R1)无条带。①P基因突变为p基因属于碱基对的___。②最佳引物组合为___。（3）筛查疟原虫感染者并区分抗性与敏感性，6份血样处理后PCR，产物用限制酶ApoⅠ酶切，电泳如图丙：1号约300bp+100bp两条带，2号约400bp一条带，3号无带，4号约400bp一条带，5号无带，6号约300bp+100bp两条带。ApoⅠ识别位点5′-AA↓ATTT-3′/3′-TTTAA↑A-5′。①ApoⅠ酶切相关序列产生的黏性末端是___。②1~6号血样中初步筛选出具有氯喹抗性的是___。",
+   "options": [],
+   "answer": "（1）ppBB和ppBb；自由组合 （2）①替换 ②F1和R1 （3）①3′-TTAA ②2号和4号",
+   "analysis": "3∶13为9∶3∶3∶1变式，两对基因自由组合，抗性需pp且B存在。F1-R1只扩增一条带可特异性扩增目的片段。抗性基因组无ApoⅠ酶切位点，PCR产物酶切后只有一条带，2、4号符合。按原参考答案核对一致。",
+   "tags": [
+    "自由组合变式",
+    "基因突变替换",
+    "PCR引物",
+    "限制酶酶切",
+    "分子筛查"
+   ],
+   "score": 12,
+   "subject": "生物",
+   "year": 2026,
+   "paperId": "mock-xhs15-bio-2027-g3-bio4",
+   "province": "全国（高三模拟）",
+   "source": "小红书第15批生物卷（高三生物学四，27H，12道单选+4道多选+5道非选择，满分100分75分钟）",
+   "checkpointTags": [
+    "自由组合定律的应用（分支法与概率）",
+    "基因突变的概念与发生时期",
+    "PCR 技术",
+    "限制酶切割与黏性末端的连接"
+   ],
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">甲 P:ATGAATAAAATTT(赖) p:ATGAATACAATTT(苏)</text><text x=\"12\" y=\"52\" font-size=\"14\">乙 F1-R1一条带 F1-R2三条带 F2-R1无带</text><text x=\"12\" y=\"76\" font-size=\"14\">丙 1:300+100 2:400 3:无 4:400 5:无 6:300+100</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">甲 P:ATGAATAAAATTT(赖) p:ATGAATACAATTT(苏)</text><text x=\"12\" y=\"52\" font-size=\"14\">乙 F1-R1一条带 F1-R2三条带 F2-R1无带</text><text x=\"12\" y=\"76\" font-size=\"14\">丙 1:300+100 2:400 3:无 4:400 5:无 6:300+100</text></svg>"
+  },
+  {
+   "id": "mock-xhs15-bio-2027-g3-bio4-21",
+   "no": 21,
+   "type": "non_choice",
+   "stem": "（12分）2′-岩藻糖基乳糖(2′-FL)是具有改善肠道健康等功能的婴儿配方食品成分。我国科学家通过基因工程动态调节枯草芽孢杆菌代谢，提高2′-FL产量。futC和pfkA分别是2′-FL合成和菌体生长的关键基因，碳源→中间体后分两路：经futC基因合成2′-FL，经pfkA基因供菌体生长。注：枯草芽孢杆菌本身不含futC基因，需外源导入。（1）构建持续高表达futC基因的枯草芽孢杆菌进行发酵，2′-FL产量较低，可能原因是___。（2）构建质粒1和质粒2以温度为“开关”动态调控代谢基因表达，并用荧光蛋白基因测试：质粒1含持续表达型启动子驱动C基因、温度诱导型启动子驱动绿色荧光蛋白基因；质粒2含持续表达型启动子驱动C基因，CRISPRi系统含P1启动子驱动dCpf1基因与crRNA基因；质粒3含P2启动子驱动红色荧光蛋白基因。①构建质粒1目的是实现基因温控激活。30℃时C蛋白结合温度诱导型启动子，使___无法结合到该区域；37℃时C蛋白失活下游基因启动表达。导入质粒1后若37℃绿色荧光强度___（填“高于”或“低于”）30℃，说明构建成功。②质粒2的CRISPRi系统中crRNA表达产物能识别红色荧光蛋白基因，引导dCpf1蛋白结合并抑制其转录。导入质粒2和3，用P2驱动的红色荧光蛋白基因测试质粒2功能。P1和P2应分别为___和___启动子。③将测试完成的质粒1和2中基因替换，质粒1中绿色荧光蛋白基因替换为futC基因，质粒2中的替换方案为___。（3）实际生产中发酵罐温度设置应为___，从而调控两种基因表达状态实现2′-FL高产。",
+   "options": [],
+   "answer": "（1）持续的2′-FL合成影响菌体正常生长，菌体数量少导致产量低 （2）①RNA聚合酶；高于 ②温度诱导型；持续表达型 ③将靶向红色荧光蛋白基因的crRNA基因替换成靶向pfkA基因的crRNA基因 （3）发酵前期30℃，待菌体数量达到一定值后（发酵中后期）调整为37℃",
+   "analysis": "按原参考答案核对：30℃抑制futC、解除对pfkA抑制促进生长，37℃解除futC抑制并抑制pfkA大量合成2′-FL；启动子类型与荧光预期一致。",
+   "tags": [
+    "基因工程",
+    "温度诱导启动子",
+    "CRISPRi",
+    "发酵调控"
+   ],
+   "score": 12,
+   "subject": "生物",
+   "year": 2026,
+   "paperId": "mock-xhs15-bio-2027-g3-bio4",
+   "province": "全国（高三模拟）",
+   "source": "小红书第15批生物卷（高三生物学四，27H，12道单选+4道多选+5道非选择，满分100分75分钟）",
+   "checkpointTags": [
+    "基因工程操作程序的综合分析",
+    "转录的过程",
+    "发酵工程的基本环节",
+    "发酵罐与发酵条件的控制"
+   ],
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">质粒1 持续型→C基因；温度诱导型→绿色荧光</text><text x=\"12\" y=\"52\" font-size=\"14\">质粒2 持续型→C基因；P1→dCpf1+crRNA(CRISPRi)</text><text x=\"12\" y=\"76\" font-size=\"14\">质粒3 P2→红色荧光蛋白基因</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\"><rect width=\"380\" height=\"210\" fill=\"white\"/><rect x=\"4\" y=\"4\" width=\"372\" height=\"202\" fill=\"none\" stroke=\"black\"/><text x=\"12\" y=\"28\" font-size=\"14\">质粒1 持续型→C基因；温度诱导型→绿色荧光</text><text x=\"12\" y=\"52\" font-size=\"14\">质粒2 持续型→C基因；P1→dCpf1+crRNA(CRISPRi)</text><text x=\"12\" y=\"76\" font-size=\"14\">质粒3 P2→红色荧光蛋白基因</text></svg>"
+  }
+ ]
+}
