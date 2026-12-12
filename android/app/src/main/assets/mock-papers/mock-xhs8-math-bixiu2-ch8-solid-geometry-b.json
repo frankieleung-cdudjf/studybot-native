@@ -1,0 +1,685 @@
+{
+ "answerNote": "图片8张（f094-f101）为试卷8页，无答案，全部自制参考答案并逐题独立复算。22题：单选8（每题5分）、多选4（每题5分）、填空4（每题5分，第16题两空）、解答6（第17题10分、其余每题12分），总分150分（卷面标注）；时长卷面未标注，推定120分钟。本卷与同批A卷（f065-f072）逐题查重无重题（见A卷说明）。答案：单选ADBCBDCD，多选AB/C/AD/AB，填空18√2、8√5/5、[2/9,1/4]、√337/5与25π。第10题四图点位、第11题展开图顶点重合关系已据原图写入题干并配SVG；第22题三选一条件答案已全部给出（选②③结果相同），原卷未印该题图，SVG为按题意绘制的三棱柱示意图。图依赖题带SVG立体图示（隐藏棱虚线、字母齐全）。解析只用课本工具，法向量均设n=(x,y,z)列方程组求解。",
+ "paper": {
+  "id": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+  "province": "全国",
+  "subject": "数学",
+  "year": 2025,
+  "duration": 120,
+  "totalScore": 150
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-01",
+   "no": 1,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2022·全国·高一假期作业）如图是一个正方体的平面展开图，则在正方体中，AB 与 CD 的位置关系为（　）展开图为一排四个正方形，第三个上方、第四个下方各有一个正方形；A 为第一个正方形的左上顶点，B 为其右下顶点，C 为第三个正方形的左下顶点，D 为其右上顶点，AB、CD 为所在正方形的对角线。",
+   "options": [
+    "A. 平行",
+    "B. 相交",
+    "C. 异面而且垂直",
+    "D. 异面但不垂直"
+   ],
+   "answer": "A",
+   "analysis": "自制参考答案（原卷无答案，下同）。将展开图折成正方体后，AB 与 CD 分别是相对两个面的对应对角线，方向相同且不重合，故 AB∥CD。故选 A。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "正方体展开图",
+    "折叠还原",
+    "线线平行",
+    "对角线"
+   ],
+   "checkpointTags": [
+    "立体图形的展开图与折叠还原",
+    "空间中直线与直线的位置关系（异面直线）",
+    "空间关系的概念辨析"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第1题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"35\" y=\"95\" width=\"60\" height=\"60\"/><rect x=\"95\" y=\"95\" width=\"60\" height=\"60\"/><rect x=\"155\" y=\"95\" width=\"60\" height=\"60\"/><rect x=\"215\" y=\"95\" width=\"60\" height=\"60\"/><rect x=\"155\" y=\"35\" width=\"60\" height=\"60\"/><rect x=\"215\" y=\"155\" width=\"60\" height=\"60\"/><line x1=\"35\" y1=\"95\" x2=\"95\" y2=\"155\"/><line x1=\"155\" y1=\"155\" x2=\"215\" y2=\"95\"/><circle cx=\"35\" cy=\"95\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"19\" y=\"97\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"95\" cy=\"155\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"91\" y=\"173\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"155\" cy=\"155\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"151\" y=\"173\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"215\" cy=\"95\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"221\" y=\"91\" fill=\"#222\" stroke=\"none\">D</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-02",
+   "no": 2,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2023·全国·高三专题练习）已知在正方体 ABCD-A₁B₁C₁D₁ 中，E、F、G 分别是 AB、BB₁、B₁C₁ 的中点，则过这三点的截面图的形状是（　）",
+   "options": [
+    "A. 三角形",
+    "B. 四边形",
+    "C. 五边形",
+    "D. 六边形"
+   ],
+   "answer": "D",
+   "analysis": "建系取棱长 1，E（1/2，0，0），F（1，0，1/2），G（1，1/2，1），截面平面方程为 x+y-z=1/2。它与正方体棱的交点除 E、F、G 外，还有 C₁D₁、DD₁、AD 的中点，共六个交点，截面为六边形。故选 D。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "正方体截面",
+    "中点截面",
+    "六边形",
+    "平面方程"
+   ],
+   "checkpointTags": [
+    "截面问题（作截面与截面计算）",
+    "截面问题初步",
+    "空间直角坐标系与点的坐标"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第2题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-03",
+   "no": 3,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2022·全国·高一假期作业）下图为青岛五四广场主题钢雕塑，由艺术家黄震设计，名为“五月的风”。该雕塑以单纯简练的造型元素排列组合成旋转腾空的“风”，通体火红，寓意五四运动是点燃新民主主义革命的“火种”及青岛与五四运动的渊源。雕塑形状可视为有公共底面的两个相同圆锥的组合体 Ω，且圆锥的底面半径和圆锥的高均为 15 米，据此可知 Ω 的表面积为（　）",
+   "options": [
+    "A. 223√2π 平方米",
+    "B. 450√2π 平方米",
+    "C. 675√2π 平方米",
+    "D. 900√2π 平方米"
+   ],
+   "answer": "B",
+   "analysis": "圆锥母线长为 √（15²+15²）=15√2。组合体表面积为两个圆锥的侧面积之和（公共底面在内部不计）：2·π·15·15√2=450√2π 平方米。故选 B。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "圆锥组合体",
+    "表面积",
+    "母线长",
+    "五月的风"
+   ],
+   "checkpointTags": [
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "组合体的表面积与体积",
+    "简单组合体"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第3题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><ellipse cx=\"170\" cy=\"135\" rx=\"95\" ry=\"20\"/><line x1=\"75\" y1=\"135\" x2=\"170\" y2=\"35\"/><line x1=\"265\" y1=\"135\" x2=\"170\" y2=\"35\"/><line x1=\"75\" y1=\"135\" x2=\"170\" y2=\"235\"/><line x1=\"265\" y1=\"135\" x2=\"170\" y2=\"235\"/><text x=\"150\" y=\"28\" fill=\"#222\" stroke=\"none\">上圆锥</text><text x=\"150\" y=\"255\" fill=\"#222\" stroke=\"none\">下圆锥</text><text x=\"238\" y=\"132\" fill=\"#222\" stroke=\"none\">公共底面</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-04",
+   "no": 4,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2022 秋·上海黄浦·高二校考期末）已知 l 是直线，α、β 是两个不同平面，下列命题中的真命题是（　）",
+   "options": [
+    "A. 若 l∥α，l∥β，则 α∥β",
+    "B. 若 α⊥β，l∥α，则 l⊥β",
+    "C. 若 l⊥α，l∥β，则 α⊥β",
+    "D. 若 l∥α，α∥β，则 l∥β"
+   ],
+   "answer": "C",
+   "analysis": "A 中 α、β 可以相交；B 中 l∥α 不能保证 l⊥β；D 中 l 可能在 β 内。C 中 l∥β 说明 β 内有直线与 l 平行，该直线垂直于 α，故 β⊥α，C 为真命题。故选 C。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "空间命题判断",
+    "线面平行",
+    "面面垂直",
+    "反例"
+   ],
+   "checkpointTags": [
+    "空间关系的概念辨析",
+    "平面与平面垂直的判定与性质",
+    "直线与平面、平面与平面的位置关系"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第4题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-05",
+   "no": 5,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2022 秋·四川·高二校考阶段练习）如图，已知正方体 ABCD-A₁B₁C₁D₁ 的棱长为 2，则下列四个结论中错误的是（　）",
+   "options": [
+    "A. 直线 A₁C₁ 与 AD₁ 为异面直线",
+    "B. A₁C₁∥平面 ACD₁",
+    "C. 平面 A₁C₁B∥平面 ACD₁",
+    "D. 三棱锥 D₁-ADC 的体积为 8/3"
+   ],
+   "answer": "D",
+   "analysis": "A：A₁C₁ 与 AD₁ 不平行也不相交，是异面直线。B：A₁C₁∥AC，AC 在平面 ACD₁ 内，故 A₁C₁∥平面 ACD₁。C：A₁C₁∥AC 且 BC₁∥AD₁，两组相交直线分别平行，故两平面平行。D：△ADC 面积为 2，D₁ 到底面距离为 2，体积为（1/3）·2·2=4/3，不是 8/3，D 错误。故选 D。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "正方体",
+    "面面平行",
+    "三棱锥体积",
+    "异面直线"
+   ],
+   "checkpointTags": [
+    "平面与平面平行的判定定理",
+    "柱、锥、台的表面积与体积",
+    "空间中直线与直线的位置关系（异面直线）"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第5题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"70\" y1=\"215\" x2=\"215\" y2=\"215\"/><line x1=\"215\" y1=\"215\" x2=\"265\" y2=\"165\"/><line x1=\"265\" y1=\"165\" x2=\"120\" y2=\"165\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"165\" x2=\"70\" y2=\"215\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"70\" x2=\"215\" y2=\"70\"/><line x1=\"215\" y1=\"70\" x2=\"265\" y2=\"20\"/><line x1=\"265\" y1=\"20\" x2=\"120\" y2=\"20\"/><line x1=\"120\" y1=\"20\" x2=\"70\" y2=\"70\"/><line x1=\"70\" y1=\"215\" x2=\"70\" y2=\"70\"/><line x1=\"215\" y1=\"215\" x2=\"215\" y2=\"70\"/><line x1=\"265\" y1=\"165\" x2=\"265\" y2=\"20\"/><line x1=\"120\" y1=\"165\" x2=\"120\" y2=\"20\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"70\" x2=\"265\" y2=\"20\"/><line x1=\"70\" y1=\"215\" x2=\"120\" y2=\"20\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"215\" x2=\"265\" y2=\"165\" stroke-dasharray=\"5 4\"/><line x1=\"265\" y1=\"165\" x2=\"120\" y2=\"20\" stroke-dasharray=\"5 4\"/><line x1=\"215\" y1=\"215\" x2=\"265\" y2=\"20\"/><circle cx=\"70\" cy=\"215\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"54\" y=\"221\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"215\" cy=\"215\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"219\" y=\"231\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"265\" cy=\"165\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"271\" y=\"171\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"120\" cy=\"165\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"104\" y=\"163\" fill=\"#222\" stroke=\"none\">D</text><circle cx=\"70\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"50\" y=\"72\" fill=\"#222\" stroke=\"none\">A₁</text><circle cx=\"215\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"219\" y=\"66\" fill=\"#222\" stroke=\"none\">B₁</text><circle cx=\"265\" cy=\"20\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"271\" y=\"22\" fill=\"#222\" stroke=\"none\">C₁</text><circle cx=\"120\" cy=\"20\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"116\" y=\"14\" fill=\"#222\" stroke=\"none\">D₁</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-06",
+   "no": 6,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2022 秋·浙江宁波·高三校联考期末）已知 △ABC 中，∠BAC=60°，AB=2，Q 是边 BC 上的动点。若 PA⊥平面 ABC，PA=√2，且 PQ 与面 ABC 所成角的正弦值的最大值为 √6/3，则三棱锥 P-ABC 的外接球的表面积为（　）",
+   "options": [
+    "A. 4π",
+    "B. 6π",
+    "C. 8π",
+    "D. 9π"
+   ],
+   "answer": "B",
+   "analysis": "PQ 与底面所成角的正弦为 PA/PQ，PQ 最短时最大，此时 Q 为 A 在 BC 上的射影。设 A 到 BC 的距离为 d，由 √2/√（2+d²）=√6/3 得 d=1。设 AC=b，由面积关系（1/2）·2b·sin60°=（1/2）·BC·1 得 BC=√3b；再由余弦定理 BC²=4+b²-2b，解得 b=1。于是 AC²+BC²=1+3=4=AB²，∠ACB=90°。PB 长 √6，且 ∠PAB 与 ∠PCB 均为直角，PB 为外接球直径，半径 √6/2，表面积为 6π。故选 B。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "线面角最值",
+    "外接球",
+    "余弦定理",
+    "动点"
+   ],
+   "checkpointTags": [
+    "外接球与内切球问题",
+    "直线与平面所成的角",
+    "余弦定理及其推论"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第6题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-07",
+   "no": 7,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2022 秋·上海闵行·高二校考阶段练习）如图，三棱锥 A-BCD 中，△BCD 是等边三角形，且 AB=AC=AD，点 E 在棱 AB 上，点 F 在棱 CD 上，并使 AE/EB=CF/FD=λ，其中 0<λ，设 α 为异面直线 EF 与 AC 所成的角，β 为异面直线 EF 与 BD 所成的角，则 α+β 的值为（　）",
+   "options": [
+    "A. π/6",
+    "B. π/4",
+    "C. π/2",
+    "D. 与 λ 有关的变量"
+   ],
+   "answer": "C",
+   "analysis": "以 A 为原点，记向量 AB、AC、AD 为 b、c、d。由 |b|=|c|=|d| 且 △BCD 等边，得 b·c=c·d=d·b。E=λb/（1+λ），F=（c+λd）/（1+λ），向量 EF=（c+λ（d-b））/（1+λ）。计算得 cos²α=|c|²/（|c|²+2λ²（|c|²-b·c）），cos²β=2λ²（|c|²-b·c）/（|c|²+2λ²（|c|²-b·c）），两者之和为 1。α、β 均为锐角或直角，故 α+β=π/2。故选 C。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "异面直线角",
+    "向量法",
+    "等边三角形",
+    "角度和"
+   ],
+   "checkpointTags": [
+    "异面直线所成的角",
+    "空间向量的数量积",
+    "数量积求夹角与模"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第7题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"170\" y1=\"35\" x2=\"60\" y2=\"185\"/><line x1=\"170\" y1=\"35\" x2=\"170\" y2=\"240\"/><line x1=\"170\" y1=\"35\" x2=\"285\" y2=\"185\"/><line x1=\"60\" y1=\"185\" x2=\"170\" y2=\"240\"/><line x1=\"170\" y1=\"240\" x2=\"285\" y2=\"185\"/><line x1=\"60\" y1=\"185\" x2=\"285\" y2=\"185\" stroke-dasharray=\"5 4\"/><line x1=\"115\" y1=\"110\" x2=\"228\" y2=\"213\" stroke-dasharray=\"5 4\"/><circle cx=\"170\" cy=\"35\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"166\" y=\"27\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"60\" cy=\"185\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"42\" y=\"189\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"170\" cy=\"240\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"166\" y=\"260\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"285\" cy=\"185\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"292\" y=\"189\" fill=\"#222\" stroke=\"none\">D</text><circle cx=\"115\" cy=\"110\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"97\" y=\"110\" fill=\"#222\" stroke=\"none\">E</text><circle cx=\"228\" cy=\"213\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"235\" y=\"223\" fill=\"#222\" stroke=\"none\">F</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-08",
+   "no": 8,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2022 秋·河南南阳·高二南阳市第五中学校考阶段练习）如图，正方体 ABCD-A₁B₁C₁D₁ 的棱长为 1，E、F、G 分别为线段 BC、CC₁、BB₁ 上的动点（不含端点），则错误的是（　）",
+   "options": [
+    "A. 存在点 G，使点 C 与点 G 到平面 AEF 的距离相等",
+    "B. 当 G 为中点时，存在点 E、F 使直线 A₁G 与平面 AEF 平行",
+    "C. 当 E、F 为中点时，平面 AEF 截正方体所得的截面面积为 9/8",
+    "D. 异面直线 D₁D 与 AF 成角可以为 π/4"
+   ],
+   "answer": "D",
+   "analysis": "建系 A（0，0，0），B（1，0，0），C（1，1，0），E（1，e，0），F（1，1，f），G（1，0，g），平面 AEF 的法向量可取（-ef，f，e-1）。A：C、G 到平面距离分子分别为（1-e）（1-f）与 ef+（1-e）g，取 e=f=1/10、g=8/9 左右即可相等，A 正确。B：G 为中点时 A₁G 方向（1，0，-1/2），与法向量数量积为 -ef+（1-e）/2，取 e=f=1/2 时为 0，B 正确。C：与棱长 2 时截面面积 9/2 按比例（1/2）² 缩小，得 9/8，C 正确。D：AF 方向（1，1，f），与竖直方向夹角余弦为 f/√（2+f²），f<1 时小于 1/√3，夹角大于 π/4，不能等于 π/4，D 错误。故选 D。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "正方体动点",
+    "点面距离",
+    "线面平行",
+    "异面直线角"
+   ],
+   "checkpointTags": [
+    "立体几何中的动态与最值问题",
+    "截面问题（作截面与截面计算）",
+    "异面直线所成的角"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第8题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"70\" y1=\"215\" x2=\"215\" y2=\"215\"/><line x1=\"215\" y1=\"215\" x2=\"265\" y2=\"165\"/><line x1=\"265\" y1=\"165\" x2=\"120\" y2=\"165\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"165\" x2=\"70\" y2=\"215\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"70\" x2=\"215\" y2=\"70\"/><line x1=\"215\" y1=\"70\" x2=\"265\" y2=\"20\"/><line x1=\"265\" y1=\"20\" x2=\"120\" y2=\"20\"/><line x1=\"120\" y1=\"20\" x2=\"70\" y2=\"70\"/><line x1=\"70\" y1=\"215\" x2=\"70\" y2=\"70\"/><line x1=\"215\" y1=\"215\" x2=\"215\" y2=\"70\"/><line x1=\"265\" y1=\"165\" x2=\"265\" y2=\"20\"/><line x1=\"120\" y1=\"165\" x2=\"120\" y2=\"20\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"215\" x2=\"240\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"215\" x2=\"265\" y2=\"110\" stroke-dasharray=\"5 4\"/><line x1=\"240\" y1=\"190\" x2=\"265\" y2=\"110\"/><line x1=\"70\" y1=\"70\" x2=\"215\" y2=\"140\"/><circle cx=\"70\" cy=\"215\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"54\" y=\"221\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"215\" cy=\"215\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"219\" y=\"231\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"265\" cy=\"165\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"271\" y=\"171\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"120\" cy=\"165\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"104\" y=\"163\" fill=\"#222\" stroke=\"none\">D</text><circle cx=\"70\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"50\" y=\"72\" fill=\"#222\" stroke=\"none\">A₁</text><circle cx=\"215\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"219\" y=\"66\" fill=\"#222\" stroke=\"none\">B₁</text><circle cx=\"265\" cy=\"20\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"271\" y=\"22\" fill=\"#222\" stroke=\"none\">C₁</text><circle cx=\"120\" cy=\"20\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"116\" y=\"14\" fill=\"#222\" stroke=\"none\">D₁</text><circle cx=\"240\" cy=\"190\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"246\" y=\"202\" fill=\"#222\" stroke=\"none\">E</text><circle cx=\"265\" cy=\"110\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"272\" y=\"112\" fill=\"#222\" stroke=\"none\">F</text><circle cx=\"215\" cy=\"140\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"222\" y=\"144\" fill=\"#222\" stroke=\"none\">G</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-09",
+   "no": 9,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2022 春·江西赣州·高一统考期末）下列说法正确的是（　）",
+   "options": [
+    "A. 用一个平面截一个球，得到的截面是一个圆面",
+    "B. 圆台的任意两条母线延长后一定交于一点",
+    "C. 空间中没有公共点的两条直线一定平行",
+    "D. 若直线 a 和平面 α 满足 a∥α，那么直线 a 与平面 α 内的任何直线平行"
+   ],
+   "answer": "AB",
+   "analysis": "A：平面截球得圆面，正确。B：圆台母线延长后交于圆锥顶点，正确。C：没有公共点的两直线还可能异面，错误。D：a 与 α 内直线还可能异面，错误。故选 AB。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "空间概念辨析",
+    "球的截面",
+    "圆台母线",
+    "异面直线"
+   ],
+   "checkpointTags": [
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "空间中直线与直线的位置关系（异面直线）",
+    "空间关系的概念辨析"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第9题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-10",
+   "no": 10,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2022 秋·上海·高二期中）如图，在正方体中，A、B、C、D 分别是顶点或所在棱中点，则 A、B、C、D 四点共面的图形是（　）四个图形中点的位置见图：A 图 A 为前面左上顶点、B 为右上棱中点、C 为后面左下顶点、D 为后面右下顶点；B 图 A 为后面左下顶点、B 为前面右上顶点、C 为前面右下顶点、D 为后面右上顶点；C 图 A 为前面左棱中点、B 为后面左上顶点、C 为前面下棱中点、D 为后面右下顶点；D 图 A 为前面下棱中点、B 为左上棱中点、C 为前面右下顶点、D 为后面上棱中点。",
+   "options": [
+    "A. 图 A",
+    "B. 图 B",
+    "C. 图 C",
+    "D. 图 D"
+   ],
+   "answer": "C",
+   "analysis": "取棱长 1 建系逐图验算。A 图四点（0，0，1）、（1，1/2，1）、（0，1，0）、（1，1，0）：前三点所在平面为 y+z=1，第四点不满足，不共面。B 图四点（0，1，0）、（1，0，1）、（1，0，0）、（1，1，1）：前三点平面为 x+y=1，第四点不满足。C 图四点（0，0，1/2）、（0，1，1）、（1/2，0，0）、（1，1，0）满足同一平面方程，共面。D 图四点（1/2，0，0）、（0，1/2，1）、（1，0，0）、（1/2，1，1）不共面。故选 C。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "四点共面",
+    "正方体",
+    "中点",
+    "坐标验算"
+   ],
+   "checkpointTags": [
+    "平面的基本性质与三个基本事实",
+    "空间直角坐标系与点的坐标",
+    "空间关系的概念辨析"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第10题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><g transform=\"translate(45,45)\"><text x=\"-28\" y=\"38\" fill=\"#222\" stroke=\"none\">A.</text><line x1=\"0\" y1=\"0\" x2=\"70\" y2=\"0\"/><line x1=\"70\" y1=\"0\" x2=\"70\" y2=\"70\"/><line x1=\"70\" y1=\"70\" x2=\"0\" y2=\"70\"/><line x1=\"0\" y1=\"70\" x2=\"0\" y2=\"0\"/><line x1=\"22\" y1=\"-22\" x2=\"92\" y2=\"-22\"/><line x1=\"92\" y1=\"-22\" x2=\"92\" y2=\"48\"/><line x1=\"92\" y1=\"48\" x2=\"22\" y2=\"48\" stroke-dasharray=\"4 3\"/><line x1=\"22\" y1=\"48\" x2=\"22\" y2=\"-22\" stroke-dasharray=\"4 3\"/><line x1=\"0\" y1=\"0\" x2=\"22\" y2=\"-22\"/><line x1=\"70\" y1=\"0\" x2=\"92\" y2=\"-22\"/><line x1=\"70\" y1=\"70\" x2=\"92\" y2=\"48\"/><line x1=\"0\" y1=\"70\" x2=\"22\" y2=\"48\" stroke-dasharray=\"4 3\"/><line x1=\"0\" y1=\"0\" x2=\"81\" y2=\"-11\"/><line x1=\"0\" y1=\"70\" x2=\"92\" y2=\"48\" stroke-dasharray=\"4 3\"/><line x1=\"22\" y1=\"48\" x2=\"92\" y2=\"48\" stroke-dasharray=\"4 3\"/><circle cx=\"0\" cy=\"0\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"4\" y=\"-4\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"81\" cy=\"-11\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"85\" y=\"-15\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"22\" cy=\"48\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"26\" y=\"44\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"92\" cy=\"48\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"96\" y=\"44\" fill=\"#222\" stroke=\"none\">D</text></g><g transform=\"translate(205,45)\"><text x=\"-28\" y=\"38\" fill=\"#222\" stroke=\"none\">B.</text><line x1=\"0\" y1=\"0\" x2=\"70\" y2=\"0\"/><line x1=\"70\" y1=\"0\" x2=\"70\" y2=\"70\"/><line x1=\"70\" y1=\"70\" x2=\"0\" y2=\"70\"/><line x1=\"0\" y1=\"70\" x2=\"0\" y2=\"0\"/><line x1=\"22\" y1=\"-22\" x2=\"92\" y2=\"-22\"/><line x1=\"92\" y1=\"-22\" x2=\"92\" y2=\"48\"/><line x1=\"92\" y1=\"48\" x2=\"22\" y2=\"48\" stroke-dasharray=\"4 3\"/><line x1=\"22\" y1=\"48\" x2=\"22\" y2=\"-22\" stroke-dasharray=\"4 3\"/><line x1=\"0\" y1=\"0\" x2=\"22\" y2=\"-22\"/><line x1=\"70\" y1=\"0\" x2=\"92\" y2=\"-22\"/><line x1=\"70\" y1=\"70\" x2=\"92\" y2=\"48\"/><line x1=\"0\" y1=\"70\" x2=\"22\" y2=\"48\" stroke-dasharray=\"4 3\"/><line x1=\"22\" y1=\"48\" x2=\"70\" y2=\"0\" stroke-dasharray=\"4 3\"/><line x1=\"0\" y1=\"70\" x2=\"22\" y2=\"48\" stroke-dasharray=\"4 3\"/><circle cx=\"22\" cy=\"48\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"26\" y=\"44\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"70\" cy=\"0\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"74\" y=\"-4\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"70\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"74\" y=\"66\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"92\" cy=\"-22\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"96\" y=\"-26\" fill=\"#222\" stroke=\"none\">D</text></g><g transform=\"translate(45,185)\"><text x=\"-28\" y=\"38\" fill=\"#222\" stroke=\"none\">C.</text><line x1=\"0\" y1=\"0\" x2=\"70\" y2=\"0\"/><line x1=\"70\" y1=\"0\" x2=\"70\" y2=\"70\"/><line x1=\"70\" y1=\"70\" x2=\"0\" y2=\"70\"/><line x1=\"0\" y1=\"70\" x2=\"0\" y2=\"0\"/><line x1=\"22\" y1=\"-22\" x2=\"92\" y2=\"-22\"/><line x1=\"92\" y1=\"-22\" x2=\"92\" y2=\"48\"/><line x1=\"92\" y1=\"48\" x2=\"22\" y2=\"48\" stroke-dasharray=\"4 3\"/><line x1=\"22\" y1=\"48\" x2=\"22\" y2=\"-22\" stroke-dasharray=\"4 3\"/><line x1=\"0\" y1=\"0\" x2=\"22\" y2=\"-22\"/><line x1=\"70\" y1=\"0\" x2=\"92\" y2=\"-22\"/><line x1=\"70\" y1=\"70\" x2=\"92\" y2=\"48\"/><line x1=\"0\" y1=\"70\" x2=\"22\" y2=\"48\" stroke-dasharray=\"4 3\"/><line x1=\"0\" y1=\"35\" x2=\"22\" y2=\"-22\" stroke-dasharray=\"4 3\"/><line x1=\"35\" y1=\"70\" x2=\"92\" y2=\"48\" stroke-dasharray=\"4 3\"/><circle cx=\"0\" cy=\"35\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"4\" y=\"31\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"22\" cy=\"-22\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"26\" y=\"-26\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"35\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"39\" y=\"66\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"92\" cy=\"48\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"96\" y=\"44\" fill=\"#222\" stroke=\"none\">D</text></g><g transform=\"translate(205,185)\"><text x=\"-28\" y=\"38\" fill=\"#222\" stroke=\"none\">D.</text><line x1=\"0\" y1=\"0\" x2=\"70\" y2=\"0\"/><line x1=\"70\" y1=\"0\" x2=\"70\" y2=\"70\"/><line x1=\"70\" y1=\"70\" x2=\"0\" y2=\"70\"/><line x1=\"0\" y1=\"70\" x2=\"0\" y2=\"0\"/><line x1=\"22\" y1=\"-22\" x2=\"92\" y2=\"-22\"/><line x1=\"92\" y1=\"-22\" x2=\"92\" y2=\"48\"/><line x1=\"92\" y1=\"48\" x2=\"22\" y2=\"48\" stroke-dasharray=\"4 3\"/><line x1=\"22\" y1=\"48\" x2=\"22\" y2=\"-22\" stroke-dasharray=\"4 3\"/><line x1=\"0\" y1=\"0\" x2=\"22\" y2=\"-22\"/><line x1=\"70\" y1=\"0\" x2=\"92\" y2=\"-22\"/><line x1=\"70\" y1=\"70\" x2=\"92\" y2=\"48\"/><line x1=\"0\" y1=\"70\" x2=\"22\" y2=\"48\" stroke-dasharray=\"4 3\"/><line x1=\"11\" y1=\"-11\" x2=\"35\" y2=\"70\" stroke-dasharray=\"4 3\"/><line x1=\"57\" y1=\"-22\" x2=\"70\" y2=\"70\" stroke-dasharray=\"4 3\"/><circle cx=\"35\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"39\" y=\"66\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"11\" cy=\"-11\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"15\" y=\"-15\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"70\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"74\" y=\"66\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"57\" cy=\"-22\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"61\" y=\"-26\" fill=\"#222\" stroke=\"none\">D</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-11",
+   "no": 11,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2022 秋·辽宁葫芦岛·高三校联考期中）香囊，又名香袋、花囊，是我国古代常见的一种民间刺绣工艺品，香囊形状多样，如图 1 所示的六面体就是其中一种，已知该六面体的所有棱长均为 2，其平面展开图如图 2 所示，则下列说法正确的是（　）展开图中六个等边三角形面拼合，顶点标为 A、B、C、D、E、F、G、H，折叠后 A、C、F、H 重合为同一顶点，B、G 为上下两顶点，E、D 与重合点构成中间等边三角形。",
+   "options": [
+    "A. AB⊥DE",
+    "B. 直线 CD 与直线 EF 所成的角为 45°",
+    "C. 该六面体的体积为 2√2/3",
+    "D. 该六面体内切球的表面积是 32π/27"
+   ],
+   "answer": "AD",
+   "analysis": "该六面体是上下两个正四面体式棱锥共底的双棱锥：中间等边三角形边长 2，上下顶点到中间三角形三顶点距离均为 2。A：AB 的射影是中间三角形中心与顶点的连线，垂直于对边 DE，故 AB⊥DE。B：CD 与 EF 折叠后是中间等边三角形的两边，夹角 60°，B 错误。C：棱锥高为 √（4-4/3）=2√6/3，体积为 2·（1/3）·√3·2√6/3=4√2/3，C 错误。D：内切球球心为中间三角形中心，到每个面的距离为 2√6/9，表面积 4π·（2√6/9）²=32π/27，D 正确。故选 AD。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "六面体",
+    "展开图折叠",
+    "内切球",
+    "体积"
+   ],
+   "checkpointTags": [
+    "立体图形的展开图与折叠还原",
+    "外接球与内切球问题",
+    "柱、锥、台的表面积与体积"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第11题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><polygon points=\"170,25 105,120 235,120\"/><polygon points=\"105,120 235,120 170,215\"/><line x1=\"105\" y1=\"120\" x2=\"235\" y2=\"120\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"25\" x2=\"170\" y2=\"215\"/><text x=\"30\" y=\"248\" fill=\"#222\" stroke=\"none\" font-size=\"13\">展开图顶点 A、C、F、H 折叠后重合</text><circle cx=\"170\" cy=\"25\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"166\" y=\"17\" fill=\"#222\" stroke=\"none\">G</text><circle cx=\"170\" cy=\"215\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"166\" y=\"235\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"105\" cy=\"120\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"87\" y=\"124\" fill=\"#222\" stroke=\"none\">E</text><circle cx=\"235\" cy=\"120\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"242\" y=\"124\" fill=\"#222\" stroke=\"none\">D</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-12",
+   "no": 12,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2022 秋·广东广州·高二校考期末）如图，在边长为 √2 的正方体 ABCD-A₁B₁C₁D₁ 中，点 M 在底面正方形 ABCD 内运动，则下列结论正确的是（　）",
+   "options": [
+    "A. 若 A₁M⊂平面 A₁DB，则三棱锥 B₁-MD₁C 的体积为定值",
+    "B. 若 A₁M∥平面 D₁B₁C，则动点 M 的轨迹长度为 2",
+    "C. 若 A₁M=√3，则动点 M 的轨迹长度为 √2π/2",
+    "D. 存在点 M，使得 A₁M⊥平面 D₁B₁C"
+   ],
+   "answer": "AB",
+   "analysis": "平面 A₁DB 与平面 D₁B₁C 平行。A：A₁M 在平面 A₁DB 内即 M 在该平面内，M 到平面 B₁D₁C 的距离恒定，底面 B₁D₁C 固定，体积为定值。B：A₁M∥平面 D₁B₁C 给出 M 在底面内满足到 A 的两坐标之和为 √2，轨迹为对角线 BD，长 2。C：A₁M=√3 给出 AM=1，轨迹为底面内以 A 为圆心、半径 1 的四分之一圆弧，长 π/2，C 错误。D：平面 D₁B₁C 的法向为（1，1，1）方向，过 A₁ 沿此方向交底面的点在正方形外，不存在，D 错误。故选 AB。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "正方体动点",
+    "轨迹长度",
+    "体积定值",
+    "面面平行"
+   ],
+   "checkpointTags": [
+    "立体几何中的动态与最值问题",
+    "平面与平面平行的判定定理",
+    "点到平面的距离"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第12题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"70\" y1=\"215\" x2=\"215\" y2=\"215\"/><line x1=\"215\" y1=\"215\" x2=\"265\" y2=\"165\"/><line x1=\"265\" y1=\"165\" x2=\"120\" y2=\"165\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"165\" x2=\"70\" y2=\"215\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"70\" x2=\"215\" y2=\"70\"/><line x1=\"215\" y1=\"70\" x2=\"265\" y2=\"20\"/><line x1=\"265\" y1=\"20\" x2=\"120\" y2=\"20\"/><line x1=\"120\" y1=\"20\" x2=\"70\" y2=\"70\"/><line x1=\"70\" y1=\"215\" x2=\"70\" y2=\"70\"/><line x1=\"215\" y1=\"215\" x2=\"215\" y2=\"70\"/><line x1=\"265\" y1=\"165\" x2=\"265\" y2=\"20\"/><line x1=\"120\" y1=\"165\" x2=\"120\" y2=\"20\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"70\" x2=\"150\" y2=\"195\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"20\" x2=\"215\" y2=\"70\"/><line x1=\"215\" y1=\"70\" x2=\"265\" y2=\"165\"/><line x1=\"265\" y1=\"165\" x2=\"120\" y2=\"20\" stroke-dasharray=\"5 4\"/><circle cx=\"70\" cy=\"215\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"54\" y=\"221\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"215\" cy=\"215\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"219\" y=\"231\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"265\" cy=\"165\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"271\" y=\"171\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"120\" cy=\"165\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"104\" y=\"163\" fill=\"#222\" stroke=\"none\">D</text><circle cx=\"70\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"50\" y=\"72\" fill=\"#222\" stroke=\"none\">A₁</text><circle cx=\"215\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"219\" y=\"66\" fill=\"#222\" stroke=\"none\">B₁</text><circle cx=\"265\" cy=\"20\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"271\" y=\"22\" fill=\"#222\" stroke=\"none\">C₁</text><circle cx=\"120\" cy=\"20\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"116\" y=\"14\" fill=\"#222\" stroke=\"none\">D₁</text><circle cx=\"150\" cy=\"195\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"154\" y=\"211\" fill=\"#222\" stroke=\"none\">M</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-13",
+   "no": 13,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "（2022 春·山东临沂·高一统考期末）如图，正方形 A₁B₁C₁D₁ 是一水平放置的平面图形 ABCD 在斜二测画法下的直观图。若 A₁B₁=3，则平面图形 ABCD 的面积是________。",
+   "options": [],
+   "answer": "18√2",
+   "analysis": "直观图面积为 9。斜二测画法中直观图面积与原图面积之比为 √2/4，故原图面积为 9÷（√2/4）=18√2。故填 18√2。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "斜二测画法",
+    "直观图面积",
+    "原图面积",
+    "正方形"
+   ],
+   "checkpointTags": [
+    "斜二测画法",
+    "直观图与原图面积的关系",
+    "柱、锥、台的表面积与体积"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第13题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"90\" y=\"70\" width=\"130\" height=\"130\"/><line x1=\"55\" y1=\"200\" x2=\"290\" y2=\"200\"/><line x1=\"60\" y1=\"230\" x2=\"255\" y2=\"35\"/><line x1=\"90\" y1=\"200\" x2=\"220\" y2=\"70\"/><text x=\"292\" y=\"196\" fill=\"#222\" stroke=\"none\">x₁</text><text x=\"258\" y=\"32\" fill=\"#222\" stroke=\"none\">y₁</text><circle cx=\"90\" cy=\"200\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"82\" y=\"220\" fill=\"#222\" stroke=\"none\">O₁(A₁)</text><circle cx=\"220\" cy=\"200\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"222\" y=\"218\" fill=\"#222\" stroke=\"none\">B₁</text><circle cx=\"220\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"226\" y=\"72\" fill=\"#222\" stroke=\"none\">C₁</text><circle cx=\"90\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"66\" y=\"72\" fill=\"#222\" stroke=\"none\">D₁</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-14",
+   "no": 14,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "（2022 秋·重庆南岸·高二重庆市第十一中学校校考期末）如图，在直三棱柱 ABC-A₁B₁C₁ 中，△ABC 是等边三角形，AB=AA₁=4，D 是棱 AB 的中点。求点 B₁ 到平面 A₁CD 的距离等于________。",
+   "options": [],
+   "answer": "8√5/5",
+   "analysis": "以 D 为原点、AB 为 x 轴、AA₁ 为 z 轴建系：A（-2，0，0），B（2，0，0），C（0，2√3，0），A₁（-2，0，4），B₁（2，0，4）。平面 A₁CD 的法向量设为 n=（x，y，z），由 n·DC=0、n·DA₁=0 解得 n 可取（2，0，1），平面方程为 2x+z=0。B₁ 到该平面的距离为 |4+4|/√5=8√5/5。故填 8√5/5。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "直三棱柱",
+    "点面距离",
+    "法向量",
+    "等边三角形"
+   ],
+   "checkpointTags": [
+    "点到平面的距离",
+    "法向量的求法",
+    "空间直角坐标系与点的坐标"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第14题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"65\" y1=\"220\" x2=\"205\" y2=\"220\"/><line x1=\"205\" y1=\"220\" x2=\"270\" y2=\"165\"/><line x1=\"270\" y1=\"165\" x2=\"65\" y2=\"220\" stroke-dasharray=\"5 4\"/><line x1=\"65\" y1=\"70\" x2=\"205\" y2=\"70\"/><line x1=\"205\" y1=\"70\" x2=\"270\" y2=\"15\"/><line x1=\"270\" y1=\"15\" x2=\"65\" y2=\"70\"/><line x1=\"65\" y1=\"220\" x2=\"65\" y2=\"70\"/><line x1=\"205\" y1=\"220\" x2=\"205\" y2=\"70\"/><line x1=\"270\" y1=\"165\" x2=\"270\" y2=\"15\"/><line x1=\"65\" y1=\"70\" x2=\"270\" y2=\"165\" stroke-dasharray=\"5 4\"/><line x1=\"65\" y1=\"70\" x2=\"135\" y2=\"220\"/><line x1=\"270\" y1=\"165\" x2=\"135\" y2=\"220\" stroke-dasharray=\"5 4\"/><line x1=\"205\" y1=\"70\" x2=\"135\" y2=\"220\" stroke-dasharray=\"5 4\"/><circle cx=\"65\" cy=\"220\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"49\" y=\"228\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"205\" cy=\"220\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"207\" y=\"238\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"270\" cy=\"165\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"276\" y=\"171\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"65\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"43\" y=\"72\" fill=\"#222\" stroke=\"none\">A₁</text><circle cx=\"205\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"209\" y=\"66\" fill=\"#222\" stroke=\"none\">B₁</text><circle cx=\"270\" cy=\"15\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"276\" y=\"17\" fill=\"#222\" stroke=\"none\">C₁</text><circle cx=\"135\" cy=\"220\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"131\" y=\"240\" fill=\"#222\" stroke=\"none\">D</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-15",
+   "no": 15,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "（2022 秋·安徽芜湖·高三统考期末）如图，在三棱柱 ABC-A₁B₁C₁ 中，点 E 是棱 B₁C₁ 上一点，且 B₁E=2EC₁，过直线 AE 的一个平面与棱 CC₁ 交于 F，与棱 A₁B₁ 交于 D，记截面 ADEF 的面积为 S，△AEF 的面积为 S₁，△AED 的面积为 S₂，则 S₁S₂/S² 的取值范围是________。",
+   "options": [],
+   "answer": "[2/9，1/4]",
+   "analysis": "面积比在仿射变换下不变，取坐标 A（0，0，0），B（1，0，0），C（0，1，0），A₁（0，0，1），B₁（1，0，1），C₁（0，1，1），则 E（1/3，2/3，1）。设 D（d，0，1），F（0，1，f）。F 在平面 AED 内给出 f=3/2-1/（2d）；由 d、f 均在 [0，1] 得 d∈[1/3，1]。直线 DF 与 AE 交点分 DF 的比例给出 S₁/S₂=1/（2d）∈[1/2，3/2]。记 r=S₁/S₂，S=S₁+S₂，所求为 r/（1+r）²，在 r=1 时最大 1/4，在端点 r=1/2 时最小 2/9。故取值范围为 [2/9，1/4]。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "三棱柱截面",
+    "面积比",
+    "取值范围",
+    "仿射坐标"
+   ],
+   "checkpointTags": [
+    "截面问题（作截面与截面计算）",
+    "立体几何中的动态与最值问题",
+    "空间向量的坐标运算"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第15题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"65\" y1=\"220\" x2=\"205\" y2=\"220\"/><line x1=\"205\" y1=\"220\" x2=\"270\" y2=\"165\"/><line x1=\"270\" y1=\"165\" x2=\"65\" y2=\"220\" stroke-dasharray=\"5 4\"/><line x1=\"65\" y1=\"70\" x2=\"205\" y2=\"70\"/><line x1=\"205\" y1=\"70\" x2=\"270\" y2=\"15\"/><line x1=\"270\" y1=\"15\" x2=\"65\" y2=\"70\"/><line x1=\"65\" y1=\"220\" x2=\"65\" y2=\"70\"/><line x1=\"205\" y1=\"220\" x2=\"205\" y2=\"70\"/><line x1=\"270\" y1=\"165\" x2=\"270\" y2=\"15\"/><line x1=\"65\" y1=\"220\" x2=\"135\" y2=\"70\"/><line x1=\"135\" y1=\"70\" x2=\"248\" y2=\"33\"/><line x1=\"248\" y1=\"33\" x2=\"270\" y2=\"110\"/><line x1=\"270\" y1=\"110\" x2=\"65\" y2=\"220\" stroke-dasharray=\"5 4\"/><line x1=\"65\" y1=\"220\" x2=\"248\" y2=\"33\" stroke-dasharray=\"5 4\"/><circle cx=\"65\" cy=\"220\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"49\" y=\"228\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"205\" cy=\"220\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"207\" y=\"238\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"270\" cy=\"165\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"276\" y=\"171\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"65\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"43\" y=\"72\" fill=\"#222\" stroke=\"none\">A₁</text><circle cx=\"205\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"209\" y=\"66\" fill=\"#222\" stroke=\"none\">B₁</text><circle cx=\"270\" cy=\"15\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"276\" y=\"17\" fill=\"#222\" stroke=\"none\">C₁</text><circle cx=\"135\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"131\" y=\"62\" fill=\"#222\" stroke=\"none\">D</text><circle cx=\"248\" cy=\"33\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"254\" y=\"29\" fill=\"#222\" stroke=\"none\">E</text><circle cx=\"270\" cy=\"110\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"277\" y=\"114\" fill=\"#222\" stroke=\"none\">F</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-16",
+   "no": 16,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "（2022 春·江苏泰州·高二泰州中学校考期中）在矩形 ABCD 中，AB=4，AD=3。沿 AC 把 △ACD 折起，点 D 移动至 D₁，使得二面角 D₁-AC-B 为直二面角，则 BD₁=________。若三棱锥 D₁-ABC 的顶点均在球 O 上，则球 O 的表面积是________。",
+   "options": [],
+   "answer": "√337/5；25π",
+   "analysis": "D 在 AC 上的射影 H 满足 DH=12/5、AH=9/5。折起后平面 D₁AC⊥底面，D₁ 在底面上的射影仍为 H 且 D₁H=12/5。建系 A（0，0），B（4，0），C（4，3），H（36/25，27/25），BH²=193/25，BD₁²=BH²+D₁H²=193/25+144/25=337/25，BD₁=√337/5。外接球球心在底面上的射影为 AC 中点（2，3/2），设球心高为 h，由到 A 与到 D₁ 距离相等解得 h=0，半径为 AC/2=5/2，表面积为 25π。故填 √337/5；25π。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "折叠问题",
+    "直二面角",
+    "外接球",
+    "矩形"
+   ],
+   "checkpointTags": [
+    "折叠问题",
+    "外接球与内切球问题",
+    "二面角的概念与作法初步"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第16题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"60\" y=\"70\" width=\"215\" height=\"135\"/><line x1=\"60\" y1=\"205\" x2=\"275\" y2=\"70\"/><line x1=\"150\" y1=\"35\" x2=\"60\" y2=\"205\"/><line x1=\"150\" y1=\"35\" x2=\"275\" y2=\"70\"/><circle cx=\"60\" cy=\"205\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"44\" y=\"215\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"275\" cy=\"205\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"281\" y=\"215\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"275\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"281\" y=\"72\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"60\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"42\" y=\"72\" fill=\"#222\" stroke=\"none\">D</text><circle cx=\"150\" cy=\"35\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"146\" y=\"27\" fill=\"#222\" stroke=\"none\">D₁</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-17",
+   "no": 17,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "解答",
+   "score": 10,
+   "stem": "（2022·黑龙江·高二哈尔滨工业大学附属中学校校考学业考试）正三棱柱 ABC-A₁B₁C₁ 的底面正三角形的边长为 2，D 为 BC 的中点，AA₁=3。（1）证明：A₁B∥平面 ADC₁；（2）求该三棱柱的体积。",
+   "options": [],
+   "answer": "（1）见解析；（2）3√3",
+   "analysis": "（1）连 A₁C 交 AC₁ 于 O，O 为 A₁C 中点；D 为 BC 中点，故 OD 为 △A₁BC 的中位线，OD∥A₁B。OD 在平面 ADC₁ 内，A₁B 不在该平面内，所以 A₁B∥平面 ADC₁。（2）底面积为 √3，高为 3，体积为 3√3。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "正三棱柱",
+    "线面平行证明",
+    "中位线",
+    "体积"
+   ],
+   "checkpointTags": [
+    "直线与平面平行的判定定理",
+    "柱、锥、台的表面积与体积",
+    "多面体（棱柱、棱锥、棱台）"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第17题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"65\" y1=\"220\" x2=\"205\" y2=\"220\"/><line x1=\"205\" y1=\"220\" x2=\"270\" y2=\"165\"/><line x1=\"270\" y1=\"165\" x2=\"65\" y2=\"220\" stroke-dasharray=\"5 4\"/><line x1=\"65\" y1=\"70\" x2=\"205\" y2=\"70\"/><line x1=\"205\" y1=\"70\" x2=\"270\" y2=\"15\"/><line x1=\"270\" y1=\"15\" x2=\"65\" y2=\"70\"/><line x1=\"65\" y1=\"220\" x2=\"65\" y2=\"70\"/><line x1=\"205\" y1=\"220\" x2=\"205\" y2=\"70\"/><line x1=\"270\" y1=\"165\" x2=\"270\" y2=\"15\"/><line x1=\"65\" y1=\"70\" x2=\"205\" y2=\"220\" stroke-dasharray=\"5 4\"/><line x1=\"65\" y1=\"220\" x2=\"238\" y2=\"193\" stroke-dasharray=\"5 4\"/><line x1=\"238\" y1=\"193\" x2=\"270\" y2=\"15\"/><line x1=\"65\" y1=\"220\" x2=\"270\" y2=\"15\" stroke-dasharray=\"5 4\"/><circle cx=\"65\" cy=\"220\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"49\" y=\"228\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"205\" cy=\"220\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"207\" y=\"238\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"270\" cy=\"165\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"276\" y=\"171\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"65\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"43\" y=\"72\" fill=\"#222\" stroke=\"none\">A₁</text><circle cx=\"205\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"209\" y=\"66\" fill=\"#222\" stroke=\"none\">B₁</text><circle cx=\"270\" cy=\"15\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"276\" y=\"17\" fill=\"#222\" stroke=\"none\">C₁</text><circle cx=\"238\" cy=\"193\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"244\" y=\"207\" fill=\"#222\" stroke=\"none\">D</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-18",
+   "no": 18,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "（2022 秋·山东潍坊·高二校考开学考试）在如图所示的一块木料中，棱 BC 平行于面 A′C′。（1）要经过面 A′C′ 内的一点 P 和棱 BC 将木料锯开，应怎样画线？（2）所画的线与平面 AC 是什么位置关系？并说明理由。",
+   "options": [],
+   "answer": "（1）见解析；（2）EF∥平面 AC，EB、FC 与平面 AC 分别交于 B、C",
+   "analysis": "（1）在面 A′C′ 内过 P 作 EF∥B′C′，分别交 A′B′、D′C′ 于 E、F，再连 EB、FC，沿平面 EBCF 锯开。因 BC∥面 A′C′，过 BC 的平面与面 A′C′ 的交线 EF 必平行于 BC，而 B′C′∥BC，故这样画线。（2）EF∥BC，BC 在平面 AC 内，EF 不在平面 AC 内，所以 EF∥平面 AC；EB 与平面 AC 交于 B，FC 与平面 AC 交于 C。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "木料锯开",
+    "线面平行性质",
+    "作图",
+    "平行线"
+   ],
+   "checkpointTags": [
+    "平行问题中的作图（作平行线、平行截面）",
+    "直线与平面平行的性质定理",
+    "平行关系的证明综合（线线、线面、面面转化）"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第18题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"220\" x2=\"205\" y2=\"220\"/><line x1=\"205\" y1=\"220\" x2=\"265\" y2=\"170\"/><line x1=\"265\" y1=\"170\" x2=\"120\" y2=\"170\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"170\" x2=\"60\" y2=\"220\" stroke-dasharray=\"5 4\"/><line x1=\"60\" y1=\"95\" x2=\"205\" y2=\"95\"/><line x1=\"205\" y1=\"95\" x2=\"265\" y2=\"45\"/><line x1=\"265\" y1=\"45\" x2=\"120\" y2=\"45\"/><line x1=\"120\" y1=\"45\" x2=\"60\" y2=\"95\"/><line x1=\"60\" y1=\"220\" x2=\"60\" y2=\"95\"/><line x1=\"205\" y1=\"220\" x2=\"205\" y2=\"95\"/><line x1=\"265\" y1=\"170\" x2=\"265\" y2=\"45\"/><line x1=\"120\" y1=\"170\" x2=\"120\" y2=\"45\" stroke-dasharray=\"5 4\"/><circle cx=\"60\" cy=\"220\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"44\" y=\"230\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"205\" cy=\"220\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"207\" y=\"238\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"265\" cy=\"170\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"271\" y=\"176\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"120\" cy=\"170\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"104\" y=\"170\" fill=\"#222\" stroke=\"none\">D</text><circle cx=\"60\" cy=\"95\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"40\" y=\"97\" fill=\"#222\" stroke=\"none\">A′</text><circle cx=\"205\" cy=\"95\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"209\" y=\"109\" fill=\"#222\" stroke=\"none\">B′</text><circle cx=\"265\" cy=\"45\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"271\" y=\"47\" fill=\"#222\" stroke=\"none\">C′</text><circle cx=\"120\" cy=\"45\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"116\" y=\"37\" fill=\"#222\" stroke=\"none\">D′</text><circle cx=\"175\" cy=\"82\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"181\" y=\"78\" fill=\"#222\" stroke=\"none\">P</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-19",
+   "no": 19,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "（2022 秋·上海浦东新·高二上海市川沙中学校考期中）如图，AB 是圆柱 OO₁ 的一条母线，BC 是底面的一条直径，D 是圆 O 上一点，且 AB=BC=5，CD=3。（1）求直线 AC 与平面 ABD 所成角的正弦值；（2）求点 B 到平面 ACD 的距离。",
+   "options": [],
+   "answer": "（1）3√2/10；（2）20√41/41",
+   "analysis": "BC 为直径，故 ∠BDC=90°，BD=4。（1）平面 ABD 是过 BD 的竖直平面，C 到该平面的距离等于 C 到直线 BD 的距离，由 △BCD 面积得该距离为 3。AC 长 5√2，故所成角正弦值为 3/（5√2）=3√2/10。（2）△ACD 三边 AC=5√2、CD=3、AD=√41，满足 AC²=CD²+AD²，面积为 3√41/2。三棱锥 B-ACD 的体积以 △BCD 为底、AB 为高，得（1/3）·6·5=10。故 B 到平面 ACD 的距离为 3·10÷（3√41/2）=20√41/41。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "圆柱",
+    "线面角正弦",
+    "点面距离",
+    "等体积法"
+   ],
+   "checkpointTags": [
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "直线与平面所成的角",
+    "等体积法与割补法"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第19题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><ellipse cx=\"170\" cy=\"55\" rx=\"75\" ry=\"18\"/><path d=\"M 95 205 A 75 18 0 0 0 245 205\"/><path d=\"M 95 205 A 75 18 0 0 1 245 205\" stroke-dasharray=\"5 4\"/><line x1=\"95\" y1=\"55\" x2=\"95\" y2=\"205\"/><line x1=\"245\" y1=\"55\" x2=\"245\" y2=\"205\"/><line x1=\"170\" y1=\"55\" x2=\"170\" y2=\"205\" stroke-dasharray=\"5 4\"/><line x1=\"95\" y1=\"55\" x2=\"245\" y2=\"205\" stroke-dasharray=\"5 4\"/><line x1=\"95\" y1=\"55\" x2=\"205\" y2=\"238\" stroke-dasharray=\"5 4\"/><line x1=\"95\" y1=\"205\" x2=\"245\" y2=\"205\" stroke-dasharray=\"5 4\"/><line x1=\"95\" y1=\"205\" x2=\"205\" y2=\"238\"/><line x1=\"205\" y1=\"238\" x2=\"245\" y2=\"205\"/><circle cx=\"95\" cy=\"55\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"77\" y=\"57\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"95\" cy=\"205\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"77\" y=\"213\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"245\" cy=\"205\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"252\" y=\"211\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"205\" cy=\"238\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"201\" y=\"256\" fill=\"#222\" stroke=\"none\">D</text><circle cx=\"170\" cy=\"205\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"164\" y=\"197\" fill=\"#222\" stroke=\"none\">O</text><circle cx=\"170\" cy=\"55\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"176\" y=\"51\" fill=\"#222\" stroke=\"none\">O₁</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-20",
+   "no": 20,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "（2022 秋·四川成都·高二四川省成都市新都一中校联考开学考试）如图，在正四棱柱 ABCD-A₁B₁C₁D₁ 中，B₁B=2AB=2，点 E 为棱 B₁B 上的点，且满足 B₁E=2EB。（1）求异面直线 A₁C₁ 与 EC 所成角的余弦值；（2）棱 D₁D 上是否存在一点 F，使得 B₁F∥平面 ACE，若存在，求出 D₁F/FD 的值，若不存在，请说明理由。",
+   "options": [],
+   "answer": "（1）3√26/26；（2）存在，D₁F/FD=2",
+   "analysis": "AB=1，B₁B=2，EB=2/3。建系 A（0，0，0），B（1，0，0），C（1，1，0），E（1，0，2/3）。（1）A₁C₁∥AC，AC 方向（1，1，0），EC 方向（0，1，-2/3），夹角余弦为 1/（√2·√13/3）=3√26/26。（2）设 F（0，1，f）。平面 ACE 的法向量设为 n=（x，y，z），由 n·AC=0、n·AE=0 解得 n 可取（2，-2，-3）。B₁F 方向为（-1，1，f-2），与 n 数量积为 2-3f，令其为 0 得 f=2/3，在棱 D₁D 上。D₁F=4/3，FD=2/3，比值为 2。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "正四棱柱",
+    "异面直线角",
+    "线面平行",
+    "存在性问题"
+   ],
+   "checkpointTags": [
+    "异面直线所成的角",
+    "用向量证明线线、线面、面面平行",
+    "法向量的求法"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第20题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"70\" y1=\"215\" x2=\"215\" y2=\"215\"/><line x1=\"215\" y1=\"215\" x2=\"265\" y2=\"165\"/><line x1=\"265\" y1=\"165\" x2=\"120\" y2=\"165\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"165\" x2=\"70\" y2=\"215\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"70\" x2=\"215\" y2=\"70\"/><line x1=\"215\" y1=\"70\" x2=\"265\" y2=\"20\"/><line x1=\"265\" y1=\"20\" x2=\"120\" y2=\"20\"/><line x1=\"120\" y1=\"20\" x2=\"70\" y2=\"70\"/><line x1=\"70\" y1=\"215\" x2=\"70\" y2=\"70\"/><line x1=\"215\" y1=\"215\" x2=\"215\" y2=\"70\"/><line x1=\"265\" y1=\"165\" x2=\"265\" y2=\"20\"/><line x1=\"120\" y1=\"165\" x2=\"120\" y2=\"20\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"70\" x2=\"265\" y2=\"20\"/><line x1=\"215\" y1=\"167\" x2=\"265\" y2=\"165\"/><circle cx=\"70\" cy=\"215\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"54\" y=\"221\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"215\" cy=\"215\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"219\" y=\"231\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"265\" cy=\"165\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"271\" y=\"171\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"120\" cy=\"165\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"104\" y=\"163\" fill=\"#222\" stroke=\"none\">D</text><circle cx=\"70\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"50\" y=\"72\" fill=\"#222\" stroke=\"none\">A₁</text><circle cx=\"215\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"219\" y=\"66\" fill=\"#222\" stroke=\"none\">B₁</text><circle cx=\"265\" cy=\"20\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"271\" y=\"22\" fill=\"#222\" stroke=\"none\">C₁</text><circle cx=\"120\" cy=\"20\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"116\" y=\"14\" fill=\"#222\" stroke=\"none\">D₁</text><circle cx=\"215\" cy=\"167\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"222\" y=\"171\" fill=\"#222\" stroke=\"none\">E</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-21",
+   "no": 21,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "（2022 秋·上海普陀·高二曹杨二中校考期末）如图，在三棱锥 D-ABC 中，平面 ACD⊥平面 ABC，AD⊥AC，AB⊥BC，E、F 分别为棱 BC、CD 的中点。（1）求证：直线 EF∥平面 ABD；（2）若直线 CD 与平面 ABC 所成的角为 45°，直线 CD 与平面 ABD 所成角为 30°，求二面角 B-AD-C 的大小。",
+   "options": [],
+   "answer": "（1）见解析；（2）π/4",
+   "analysis": "（1）E、F 为 BC、CD 中点，EF 为 △BCD 的中位线，EF∥BD；BD 在平面 ABD 内，EF 不在该平面内，故 EF∥平面 ABD。（2）平面 ACD⊥平面 ABC 且 AD⊥AC，故 AD⊥平面 ABC。设 AC=b，AD=h，CD 与底面所成角为 45° 给出 h=b。CD 与平面 ABD 所成角为 30°，即 C 到平面 ABD 的距离为 CD/2=b√2/2；该距离等于 AC 在垂直于 AB 方向上的分量，得 AB 与 AC 夹角为 45°。二面角 B-AD-C 的平面角正是 AB 与 AC 的夹角，为 π/4。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "三棱锥",
+    "线面平行证明",
+    "二面角",
+    "面面垂直"
+   ],
+   "checkpointTags": [
+    "直线与平面平行的判定定理",
+    "二面角的概念与作法初步",
+    "平面与平面垂直的判定与性质"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第21题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"85\" y1=\"35\" x2=\"85\" y2=\"195\"/><line x1=\"85\" y1=\"35\" x2=\"175\" y2=\"240\"/><line x1=\"85\" y1=\"35\" x2=\"285\" y2=\"195\"/><line x1=\"85\" y1=\"195\" x2=\"175\" y2=\"240\"/><line x1=\"175\" y1=\"240\" x2=\"285\" y2=\"195\"/><line x1=\"85\" y1=\"195\" x2=\"285\" y2=\"195\" stroke-dasharray=\"5 4\"/><line x1=\"230\" y1=\"218\" x2=\"185\" y2=\"115\"/><circle cx=\"85\" cy=\"35\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"69\" y=\"29\" fill=\"#222\" stroke=\"none\">D</text><circle cx=\"85\" cy=\"195\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"67\" y=\"199\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"175\" cy=\"240\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"171\" y=\"260\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"285\" cy=\"195\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"292\" y=\"199\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"230\" cy=\"218\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"236\" y=\"230\" fill=\"#222\" stroke=\"none\">E</text><circle cx=\"185\" cy=\"115\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"192\" y=\"113\" fill=\"#222\" stroke=\"none\">F</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS8-MATH-BIXIU2-CH8-SOLID-GEOMETRY-B-22",
+   "no": 22,
+   "paperId": "mock-xhs8-math-bixiu2-ch8-solid-geometry-b",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "（2022 秋·北京海淀·高三海淀实验中学校考期末）如图，在三棱柱 ABC-A₁B₁C₁ 中，平面 A₁C₁CA⊥平面 BCC₁B₁，侧面 A₁C₁CA 是边长为 2 的正方形，C₁B=C₁C=2，E、F 分别为 BC、A₁B₁ 的中点。（1）证明：EF∥面 A₁C₁CA；（2）请再从下列三个条件中选择一个补充在题干中，完成题目所给的问题。①直线 AB 与平面 BCC₁B₁ 所成角的大小为 π/4；②三棱锥 F-BC₁E 的体积为 1/3；③BC₁⊥A₁C。若选择条件________，求（i）二面角 F-BC₁-E 的余弦值；（ii）求直线 EF 与平面 A₁C₁CA 的距离。",
+   "options": [],
+   "answer": "选①：（i）-√21/7，（ii）√3/2；选②或③：（i）-√2/2，（ii）1",
+   "analysis": "建系 C（0，0，0），A（2，0，0），C₁（0，0，2），A₁（2，0，2），平面 A₁C₁CA 为 y=0。由平面 BCC₁B₁ 与之垂直得 B 的 x 坐标为 0，设 B（0，y，z），y>0；由 C₁B=2 得 y²+（z-2）²=4。E（0，y/2，z/2），F（1，y/2，（z+4）/2）。（1）向量 EF=（1，0，2），与平面 y=0 平行且 E 不在平面内，故 EF∥面 A₁C₁CA；EF 到该平面的距离为 y/2。（2）选①：平面 BCC₁B₁ 为 x=0，AB 与之所成角正弦为 2/|AB|=√2/2，得 y²+z²=4，联立解得 z=1、y=√3，距离为 √3/2；二面角 F-BC₁-E 的两半平面内垂直于棱 BC₁ 的方向向量可取（0，-√3/4，-3/4）与（1，√3/4，3/4），余弦值为 -√21/7。选②：三棱锥 F-BC₁E 以 △BC₁E 为底、F 的 x 坐标 1 为高，体积为 y/6=1/3，得 y=2，进而 z=2，距离为 1；二面角两方向向量可取（0，0，-1）与（1，0，1），余弦值为 -√2/2。选③：向量 BC₁=（0，-y，2-z）与 A₁C 方向（1，0，1）数量积为 2-z=0，得 z=2、y=2，与选②相同。",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "三棱柱",
+    "线面平行证明",
+    "二面角",
+    "条件选择"
+   ],
+   "checkpointTags": [
+    "用向量证明线线、线面、面面平行",
+    "二面角的向量求法",
+    "直线到平面、平面到平面的距离 *"
+   ],
+   "source": "2025人教A版高中数学必修二单元卷·第八章立体几何初步（本批B卷）第22题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"65\" y1=\"220\" x2=\"205\" y2=\"220\"/><line x1=\"205\" y1=\"220\" x2=\"270\" y2=\"165\"/><line x1=\"270\" y1=\"165\" x2=\"65\" y2=\"220\" stroke-dasharray=\"5 4\"/><line x1=\"65\" y1=\"70\" x2=\"205\" y2=\"70\"/><line x1=\"205\" y1=\"70\" x2=\"270\" y2=\"15\"/><line x1=\"270\" y1=\"15\" x2=\"65\" y2=\"70\"/><line x1=\"65\" y1=\"220\" x2=\"65\" y2=\"70\"/><line x1=\"205\" y1=\"220\" x2=\"205\" y2=\"70\"/><line x1=\"270\" y1=\"165\" x2=\"270\" y2=\"15\"/><line x1=\"238\" y1=\"193\" x2=\"135\" y2=\"70\"/><line x1=\"65\" y1=\"220\" x2=\"270\" y2=\"165\" stroke-dasharray=\"5 4\"/><circle cx=\"65\" cy=\"220\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"49\" y=\"228\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"205\" cy=\"220\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"207\" y=\"238\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"270\" cy=\"165\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"276\" y=\"171\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"65\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"43\" y=\"72\" fill=\"#222\" stroke=\"none\">A₁</text><circle cx=\"205\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"209\" y=\"66\" fill=\"#222\" stroke=\"none\">B₁</text><circle cx=\"270\" cy=\"15\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"276\" y=\"17\" fill=\"#222\" stroke=\"none\">C₁</text><circle cx=\"238\" cy=\"193\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"244\" y=\"207\" fill=\"#222\" stroke=\"none\">E</text><circle cx=\"135\" cy=\"70\" r=\"2.2\" fill=\"#222\" stroke=\"none\"/><text x=\"131\" y=\"62\" fill=\"#222\" stroke=\"none\">F</text></svg>"
+  }
+ ]
+}
