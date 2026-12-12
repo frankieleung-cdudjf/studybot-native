@@ -1,0 +1,136 @@
+{
+ "answerNote": "公开免费源专项(补第十二章46/272):DOC985公开预览4题,逐题独立复算与原答案/原填空对照一致入库,电路图按解析所述拓扑重绘SVG;高温报警器例题触发器接法在预览文本中无法忠实复原、圆环与含容例题拓扑不明,跳过不编造。总分35、时长30分钟为专项推定明示。来源:DOC985公开预览《第20讲电路闭合电路欧姆定律(解析版)》https://www.doc985.com/doc/286378.html 与《闭合电路欧姆定律及应用》https://www.doc985.com/doc/226452.html",
+ "paper": {
+  "duration": 30,
+  "id": "mock-2026-closed-circuit-dynamic-physics",
+  "province": "全国（专项练习）",
+  "subject": "物理",
+  "totalScore": 35,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "外电路断开时路端电压等于电动势,E=3.0V;接负载时电流I=2.4/8.0=0.30A,由E=U+Ir得r=(3.0-2.4)/0.30=2.0Ω。选C,独立复算核定。",
+   "answer": "C",
+   "checkpointTags": [
+    "电动势的物理意义与定义式 E=W非/q",
+    "路端电压 U=E−Ir 与外电阻的函数关系",
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导"
+   ],
+   "id": "MOCK-2026-CLOSED-CIRCUIT-DYNAMIC-PHYSICS-01",
+   "no": 1,
+   "options": [
+    "A. E=2.4V,r=1.0Ω",
+    "B. E=2.4V,r=2.0Ω",
+    "C. E=3.0V,r=2.0Ω",
+    "D. E=3.0V,r=1.0Ω"
+   ],
+   "paperId": "mock-2026-closed-circuit-dynamic-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "DOC985公开预览《第20讲电路闭合电路欧姆定律(解析版)》https://www.doc985.com/doc/286378.html 与《闭合电路欧姆定律及应用》https://www.doc985.com/doc/226452.html 例1",
+   "stem": "有一电池,外电路断开时的路端电压为3.0V,外电路接上阻值为8.0Ω的负载电阻后路端电压降为2.4V,则可以确定电池的电动势E和内电阻r为（　）",
+   "subject": "物理",
+   "tags": [
+    "第十二章 电路及其应用",
+    "闭合电路欧姆定律",
+    "电动势与路端电压",
+    "内阻计算",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "光强减弱使R3增大,外电路总电阻增大,干路电流减小,R1电压减小,电压表示数减小,A错误;路端电压增大,并联部分电压增大,通过R2的电流增大,C错误;干路电流减小而R2电流增大,故L所在支路电流减小,小灯泡变暗,B正确;内阻功率Pr=I²r随干路电流减小而减小,D错误。选B,与原答案一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "程序法标准推理链",
+    "结论法“串反并同”及其适用条件",
+    "灯泡亮度变化判断"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M40 180 H40 40 H120\"/><rect x=\"120\" y=\"28\" width=\"55\" height=\"24\"/><path d=\"M175 40 H300 V90\"/><rect x=\"272\" y=\"90\" width=\"55\" height=\"24\" transform=\"rotate(90 300 102)\"/><path d=\"M300 130 V180 H40\"/><path d=\"M230 40 V70\"/><circle cx=\"230\" cy=\"88\" r=\"16\"/><path d=\"M230 104 V130\"/><rect x=\"202\" y=\"130\" width=\"55\" height=\"24\"/><path d=\"M230 154 V180\"/><circle cx=\"148\" cy=\"95\" r=\"15\"/><path d=\"M120 40 V80 M175 40 V80 M120 80 H133 M163 80 H175\"/><g fill=\"#222\" stroke=\"none\"><text x=\"132\" y=\"45\">R1</text><text x=\"310\" y=\"105\">R2</text><text x=\"212\" y=\"92\">L</text><text x=\"210\" y=\"146\">R3</text><text x=\"142\" y=\"100\">V</text><text x=\"22\" y=\"190\">E,r</text></g></svg>",
+   "id": "MOCK-2026-CLOSED-CIRCUIT-DYNAMIC-PHYSICS-02",
+   "no": 2,
+   "options": [
+    "A. 电压表的示数变大",
+    "B. 小灯泡变暗",
+    "C. 通过R2的电流变小",
+    "D. 电源内阻消耗的功率变大"
+   ],
+   "paperId": "mock-2026-closed-circuit-dynamic-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "DOC985公开预览《第20讲电路闭合电路欧姆定律(解析版)》https://www.doc985.com/doc/286378.html 与《闭合电路欧姆定律及应用》https://www.doc985.com/doc/226452.html 例题2",
+   "stem": "如图所示的电路中,E为电源,其内阻为r,L为小灯泡(其灯丝电阻可视为不变),R1、R2为定值电阻,R3为光敏电阻,其阻值大小随所受照射光强度的增大而减小,V为理想电压表测R1两端电压;R1在干路上,R2与L、R3串联支路并联。若将照射R3的光的强度减弱,则（　）",
+   "subject": "物理",
+   "tags": [
+    "第十二章 电路及其应用",
+    "闭合电路欧姆定律",
+    "电路动态分析",
+    "光敏电阻",
+    "串反并同",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由能量守恒EI=UI+I²r及U=IR得I=E/(R+r),电流与电动势成正比、与总电阻成反比;E=U外+Ir。与原填空一致。",
+   "answer": "正比;反比;E/(R+r);Ir;I²r",
+   "checkpointTags": [
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导",
+    "电源总功率 P总=EI",
+    "内阻消耗功率 Pr=I²r"
+   ],
+   "id": "MOCK-2026-CLOSED-CIRCUIT-DYNAMIC-PHYSICS-03",
+   "no": 3,
+   "options": [],
+   "paperId": "mock-2026-closed-circuit-dynamic-physics",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "DOC985公开预览《第20讲电路闭合电路欧姆定律(解析版)》https://www.doc985.com/doc/286378.html 与《闭合电路欧姆定律及应用》https://www.doc985.com/doc/226452.html 考点一填空",
+   "stem": "闭合电路欧姆定律:闭合电路的电流跟电源的电动势成________,跟内、外电路的电阻之和成________;公式I=________(只适用于纯电阻电路);电势降落表达式E=U外+________;功率表达式EI=UI+________。",
+   "subject": "物理",
+   "tags": [
+    "第十二章 电路及其应用",
+    "闭合电路欧姆定律",
+    "闭合电路欧姆定律",
+    "能量守恒",
+    "功率表达式",
+    "填空题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "U=E-Ir,外电阻增大使电流减小,路端电压增大;断路时U=E;短路时I短=E/r,U=0。与原填空一致。",
+   "answer": "增大;E;E/r",
+   "checkpointTags": [
+    "路端电压 U=E−Ir 与外电阻的函数关系",
+    "电源的 U-I 图像",
+    "电动势与电压的区别"
+   ],
+   "id": "MOCK-2026-CLOSED-CIRCUIT-DYNAMIC-PHYSICS-04",
+   "no": 4,
+   "options": [],
+   "paperId": "mock-2026-closed-circuit-dynamic-physics",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "DOC985公开预览《第20讲电路闭合电路欧姆定律(解析版)》https://www.doc985.com/doc/286378.html 与《闭合电路欧姆定律及应用》https://www.doc985.com/doc/226452.html 考点一填空",
+   "stem": "路端电压与外电阻的关系:当外电阻R增大时,路端电压U________;当外电路断路时,I=0,U=________;当外电路短路时,短路电流I短=________,U=0。",
+   "subject": "物理",
+   "tags": [
+    "第十二章 电路及其应用",
+    "闭合电路欧姆定律",
+    "路端电压",
+    "断路与短路",
+    "外电阻变化",
+    "填空题"
+   ],
+   "type": "填空",
+   "year": 2026
+  }
+ ]
+}

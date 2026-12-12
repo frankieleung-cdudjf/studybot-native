@@ -1,0 +1,186 @@
+{
+ "answerNote": "公开免费源专项(补选必二第二章55/221):公开页例题5题,逐题独立复算与原答案一致入库,图按题干拓扑重绘SVG;双线圈铁芯例题绕向图无法复原跳过;查重剔除重复2题(玻璃棒圆环题与2020全国III卷真题同源、磁体抽出题与2024房山模拟同源),绝不编造。总分30、时长35分钟为专项推定明示。来源:科数网公开页《楞次定律的总结与例题》https://kb.kmath.cn/kbase/detail.aspx?id=1783 与DOC985公开预览《第23讲电磁感应现象楞次定律(解析版)》https://www.doc985.com/doc/286372.html",
+ "paper": {
+  "duration": 35,
+  "id": "mock-2026-lenz-law-physics",
+  "province": "全国（专项练习）",
+  "subject": "物理",
+  "totalScore": 30,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "线框下落时穿过线框的磁通量减小,感应电流的磁场阻碍减小,线框受向上的安培力,不是自由落体,A、C错误;垂直纸面向外的磁通量减小,由楞次定律感应电流方向为abcda,B正确;线框有扩张趋势以阻碍磁通量减小,D正确。选BD,与原答案一致。",
+   "answer": "BD",
+   "checkpointTags": [
+    "楞次定律的内容",
+    "楞次定律的理解——增反减同",
+    "感应电流的方向与判断流程",
+    "楞次定律的理解——来拒去留与增缩减扩"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"30\" y1=\"35\" x2=\"330\" y2=\"35\" stroke-width=\"2.4\"/><path d=\"M300 35 l-14 -6 v12 z\" fill=\"#222\"/><rect x=\"130\" y=\"80\" width=\"110\" height=\"80\"/><path d=\"M185 175 v28 M175 192 l10 14 10-14\" stroke=\"#c0392b\"/><path d=\"M130 160 h-35 M240 160 h35\" stroke-dasharray=\"5 4\"/><g fill=\"#222\" stroke=\"none\"><text x=\"35\" y=\"28\">P</text><text x=\"318\" y=\"28\">Q</text><text x=\"118\" y=\"78\">a</text><text x=\"244\" y=\"78\">b</text><text x=\"244\" y=\"168\">c</text><text x=\"118\" y=\"168\">d</text><text x=\"196\" y=\"198\">下落</text></g></svg>",
+   "id": "MOCK-2026-LENZ-LAW-PHYSICS-01",
+   "no": 1,
+   "options": [
+    "A. 线框做自由落体运动",
+    "B. 线框中感应电流的方向为abcda",
+    "C. 线框所受安培力的合力方向竖直向下",
+    "D. 线框有扩张趋势"
+   ],
+   "paperId": "mock-2026-lenz-law-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "科数网公开页《楞次定律的总结与例题》https://kb.kmath.cn/kbase/detail.aspx?id=1783 与DOC985公开预览《第23讲电磁感应现象楞次定律(解析版)》https://www.doc985.com/doc/286372.html 例1",
+   "stem": "(多选)如图所示,水平长直导线PQ固定在离地足够高处,并通有向左的恒定电流,矩形导线框abcd在PQ的下方且与PQ处于同一竖直面内。现将线框abcd从图示实线位置由静止释放,运动过程中cd始终水平。不计空气阻力。在线框从实线位置运动到虚线位置的过程中,下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "楞次定律",
+    "来拒去留",
+    "增缩减扩",
+    "安培力方向",
+    "多选题"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "A带正电顺时针转动等效顺时针电流,环内磁场垂直纸面向里,转速增大时穿过B的磁通量增加,B中感应电流逆时针,B正确、A错误;A带负电时等效逆时针电流,环内磁场向外,转速减小时磁通量减少,B中感应电流逆时针,C正确、D错误。选BC,与原答案一致(转动与电流方向据原解析明示)。",
+   "answer": "BC",
+   "checkpointTags": [
+    "楞次定律的内容",
+    "楞次定律的理解——增反减同",
+    "感应电流的方向与判断流程",
+    "磁通量变化的三种方式"
+   ],
+   "id": "MOCK-2026-LENZ-LAW-PHYSICS-02",
+   "no": 2,
+   "options": [
+    "A. A可能带正电且转速减小",
+    "B. A可能带正电且转速增大",
+    "C. A可能带负电且转速减小",
+    "D. A可能带负电且转速增大"
+   ],
+   "paperId": "mock-2026-lenz-law-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "科数网公开页《楞次定律的总结与例题》https://kb.kmath.cn/kbase/detail.aspx?id=1783 与DOC985公开预览《第23讲电磁感应现象楞次定律(解析版)》https://www.doc985.com/doc/286372.html 例3",
+   "stem": "(多选)两圆环A、B置于同一水平面上,其中A为均匀带电绝缘环,B为导体环。当A顺时针绕中心转动的角速度发生变化时,B中产生逆时针方向的感应电流,则（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "楞次定律",
+    "带电圆环等效电流",
+    "增反减同",
+    "转速变化",
+    "多选题"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "A中回路面积增大、向外磁通量增加,感应电流为顺时针即a→c→d→b→a,A错误;B中面积不变无感应电流,B错误;C中面积增大,感应电流为顺时针,C错误;D中面积增大,感应电流方向为a→c→d→b→a,D正确。选D,与原答案一致(C选项据原解析复原并明示)。",
+   "answer": "D",
+   "checkpointTags": [
+    "楞次定律的内容",
+    "楞次定律的理解——增反减同",
+    "感应电流的方向与判断流程",
+    "右手定则"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"40\" y1=\"60\" x2=\"330\" y2=\"60\" stroke-width=\"2.2\"/><line x1=\"40\" y1=\"170\" x2=\"330\" y2=\"170\" stroke-width=\"2.2\"/><line x1=\"120\" y1=\"45\" x2=\"120\" y2=\"185\" stroke-width=\"3\"/><line x1=\"250\" y1=\"45\" x2=\"250\" y2=\"185\" stroke-width=\"3\"/><g fill=\"#2471a3\" stroke=\"none\"><circle cx=\"80\" cy=\"105\" r=\"3\"/><circle cx=\"185\" cy=\"105\" r=\"3\"/><circle cx=\"295\" cy=\"105\" r=\"3\"/><circle cx=\"80\" cy=\"140\" r=\"3\"/><circle cx=\"185\" cy=\"140\" r=\"3\"/><circle cx=\"295\" cy=\"140\" r=\"3\"/></g><g fill=\"#222\" stroke=\"none\"><text x=\"28\" y=\"55\">M</text><text x=\"332\" y=\"55\">N</text><text x=\"28\" y=\"178\">G</text><text x=\"332\" y=\"178\">H</text><text x=\"112\" y=\"40\">a</text><text x=\"112\" y=\"202\">b</text><text x=\"242\" y=\"40\">c</text><text x=\"242\" y=\"202\">d</text><text x=\"150\" y=\"95\">B垂直纸面向外</text></g></svg>",
+   "id": "MOCK-2026-LENZ-LAW-PHYSICS-03",
+   "no": 3,
+   "options": [
+    "A. 若固定ab,使cd向右滑动,则abdc回路有电流,电流方向为a→b→d→c→a",
+    "B. 若ab、cd以相同的速度一起向右滑动,则abdc回路有电流,电流方向为a→c→d→b→a",
+    "C. 若ab向左、cd向右滑动,则abdc回路中有逆时针方向的电流",
+    "D. 若ab、cd都向右运动,且两杆速度vcd>vab,则abdc回路有电流,电流方向为a→c→d→b→a"
+   ],
+   "paperId": "mock-2026-lenz-law-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "科数网公开页《楞次定律的总结与例题》https://kb.kmath.cn/kbase/detail.aspx?id=1783 与DOC985公开预览《第23讲电磁感应现象楞次定律(解析版)》https://www.doc985.com/doc/286372.html 例4",
+   "stem": "如图所示,MN、GH为光滑的水平平行金属导轨,ab、cd为跨在导轨上的两根金属杆,垂直纸面向外的匀强磁场垂直穿过MN、GH所在的平面,则（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "楞次定律",
+    "双杆导轨",
+    "面积变化",
+    "感应电流方向",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "滑片P向下滑动使电阻减小,通过b的电流增大,穿过a的向下磁通量增加,B错误;由楞次定律a中感应电流俯视为逆时针,A错误;a有收缩或远离b的趋势,C错误;a受向下的安培力分量,对桌面压力增大,D正确。选D,与原答案一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "楞次定律的内容",
+    "楞次定律的理解——增反减同",
+    "感应电流的方向与判断流程",
+    "楞次定律的理解——来拒去留与增缩减扩"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"140\" y=\"25\" width=\"80\" height=\"85\"/><path d=\"M140 40 h80 M140 58 h80 M140 76 h80 M140 94 h80\"/><ellipse cx=\"180\" cy=\"165\" rx=\"95\" ry=\"26\" stroke-width=\"2.6\"/><line x1=\"180\" y1=\"15\" x2=\"180\" y2=\"180\" stroke-dasharray=\"5 4\"/><path d=\"M220 45 H300 V120\"/><rect x=\"288\" y=\"120\" width=\"24\" height=\"55\"/><path d=\"M300 120 l-18 -22\"/><g fill=\"#222\" stroke=\"none\"><text x=\"168\" y=\"20\">b</text><text x=\"282\" y=\"162\">a</text><text x=\"262\" y=\"95\">P</text></g></svg>",
+   "id": "MOCK-2026-LENZ-LAW-PHYSICS-04",
+   "no": 4,
+   "options": [
+    "A. 线圈a中将产生俯视顺时针方向的感应电流",
+    "B. 穿过线圈a的磁通量减少",
+    "C. 线圈a有扩张的趋势",
+    "D. 线圈a对水平桌面的压力FN将增大"
+   ],
+   "paperId": "mock-2026-lenz-law-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "科数网公开页《楞次定律的总结与例题》https://kb.kmath.cn/kbase/detail.aspx?id=1783 与DOC985公开预览《第23讲电磁感应现象楞次定律(解析版)》https://www.doc985.com/doc/286372.html 例5",
+   "stem": "如图所示,圆环形导体线圈a平放在水平桌面上,在a的正上方固定一竖直螺线管b,二者轴线重合,螺线管与电源和滑动变阻器连接成如图所示的电路。若将滑动变阻器的滑片P向下滑动使连入电路的电阻减小,下列表述正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "楞次定律",
+    "增反减同",
+    "收缩趋势",
+    "压力变化",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "实验无需保持磁铁速率不变,A错误;需记录线圈绕向、磁铁运动方向,并确认电流计偏转与电流方向关系,才能得出感应电流磁场与原磁场变化的关系,B、C、D正确。选BCD,与原答案一致。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "楞次定律的内容",
+    "楞次定律的理解——增反减同",
+    "感应电流的方向与判断流程",
+    "感应电流产生的条件"
+   ],
+   "id": "MOCK-2026-LENZ-LAW-PHYSICS-05",
+   "no": 5,
+   "options": [
+    "A. 实验时必须保持磁铁运动的速率不变",
+    "B. 该实验需要知道线圈的绕向",
+    "C. 该实验需要记录磁铁的运动方向",
+    "D. 该实验需要判断电流计指针偏转方向与通入电流方向的关系"
+   ],
+   "paperId": "mock-2026-lenz-law-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "科数网公开页《楞次定律的总结与例题》https://kb.kmath.cn/kbase/detail.aspx?id=1783 与DOC985公开预览《第23讲电磁感应现象楞次定律(解析版)》https://www.doc985.com/doc/286372.html DOC985例题2",
+   "stem": "(多选)(2024·丰台区二模)探究影响感应电流方向的因素实验中,灵敏电流计和线圈组成闭合回路,通过插入、拔出条形磁铁使线圈中产生感应电流。记录实验过程中的相关信息,分析得出楞次定律。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "楞次定律",
+    "探究感应电流方向",
+    "实验记录",
+    "线圈绕向",
+    "多选题"
+   ],
+   "type": "多选",
+   "year": 2026
+  }
+ ]
+}

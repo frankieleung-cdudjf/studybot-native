@@ -1,0 +1,171 @@
+{
+ "answerNote": "公开免费源专项(补选必一第三章81/246):公开预览5题,逐题独立复算与原答案一致入库,波形图按题干与解析数据重绘SVG;长绳波源例题波形数据在预览文本中无法忠实复原,跳过不编造。总分30、时长35分钟为专项推定明示。来源:DOC985公开预览《第28讲机械波(解析版)》https://www.doc985.com/doc/286362.html 与21世纪教育网公开预览《描述机械波的物理量导学案》https://mip.21cnjy.com/P/26985888.html",
+ "paper": {
+  "duration": 35,
+  "id": "mock-2026-mechanical-wave-physics",
+  "province": "全国（专项练习）",
+  "subject": "物理",
+  "totalScore": 30,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "波向左传播,由同侧法质点M此时向上振动,Q开始振动方向向上,故P起振方向也向上,A、C错误;由波形图波长为2L/3,周期T=2L/(3v),B错误;P、N相距一个波长,振动步调总是一致,D正确。选D,与原答案一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "传播方向与振动方向的判断：上下坡法",
+    "各质点起振方向的判断",
+    "波长、频率与波速"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"25\" y1=\"115\" x2=\"340\" y2=\"115\" stroke-dasharray=\"4 4\"/><path d=\"M40 115 Q70 45 100 115 T160 115 T220 115 T280 115 T340 115\" stroke=\"#2471a3\" stroke-width=\"2.2\"/><g fill=\"#c0392b\" stroke=\"none\"><circle cx=\"40\" cy=\"115\" r=\"4\"/><circle cx=\"100\" cy=\"115\" r=\"4\"/><circle cx=\"160\" cy=\"115\" r=\"4\"/><circle cx=\"280\" cy=\"115\" r=\"4\"/></g><g fill=\"#222\" stroke=\"none\"><text x=\"32\" y=\"140\">P</text><text x=\"92\" y=\"140\">M</text><text x=\"152\" y=\"140\">N</text><text x=\"272\" y=\"140\">Q</text><text x=\"120\" y=\"195\">P、Q平衡位置间距离为L，波向左传播</text></g></svg>",
+   "id": "MOCK-2026-MECHANICAL-WAVE-PHYSICS-01",
+   "no": 1,
+   "options": [
+    "A. 质点M此时向下振动",
+    "B. 质点P的振动周期为3L/(2v)",
+    "C. 质点P开始振动的方向是向下的",
+    "D. 开始振动后,P、N两质点的振动步调总是一致"
+   ],
+   "paperId": "mock-2026-mechanical-wave-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "DOC985公开预览《第28讲机械波(解析版)》https://www.doc985.com/doc/286362.html 与21世纪教育网公开预览《描述机械波的物理量导学案》https://mip.21cnjy.com/P/26985888.html 例题1",
+   "stem": "(2024·丰台区二模)绳上质点P在外力作用下从平衡位置开始沿竖直方向做简谐运动,带动绳上各点依次上下振动。振动传到质点Q时绳子上的波形如图所示。已知波的传播速度为v,P、Q平衡位置间的距离为L,下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第三章 机械波",
+    "波的形成与传播",
+    "波形图",
+    "起振方向",
+    "振动步调",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由图甲、乙距离为2.5个波长,即2.5λ=60m,λ=24m,波速v=λ/T=6m/s,A、B错误;传播时间t=60/6=10s,C错误;振幅A=0.25m,8s为两个周期,路程为8A=2m,D正确。选D,与原答案一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "波长、频率与波速",
+    "由波形图读取波长、振幅与位移",
+    "质点振动的路程与位移计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M20 110 Q55 45 90 110 T160 110 T230 110 T300 110 T370 110\" stroke=\"#2471a3\" stroke-width=\"2.2\"/><path d=\"M45 72 h50 l-10 16 h-30 z M265 128 h50 l-10 16 h-30 z\" fill=\"#d6dbdf\"/><line x1=\"70\" y1=\"185\" x2=\"290\" y2=\"185\"/><path d=\"M70 178 v14 M290 178 v14\"/><g fill=\"#222\" stroke=\"none\"><text x=\"52\" y=\"62\">甲(波峰)</text><text x=\"272\" y=\"122\">乙(波谷)</text><text x=\"150\" y=\"205\">60 m</text></g></svg>",
+   "id": "MOCK-2026-MECHANICAL-WAVE-PHYSICS-02",
+   "no": 2,
+   "options": [
+    "A. 该简谐水波的波长为20m",
+    "B. 该简谐水波的波速为5m/s",
+    "C. 该简谐水波从甲传到乙的时间为12s",
+    "D. 8s内甲运动的路程为2m"
+   ],
+   "paperId": "mock-2026-mechanical-wave-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "DOC985公开预览《第28讲机械波(解析版)》https://www.doc985.com/doc/286362.html 与21世纪教育网公开预览《描述机械波的物理量导学案》https://mip.21cnjy.com/P/26985888.html 例题2",
+   "stem": "(2024·重庆模拟)在长江某流域载有航标灯相距为60m的甲、乙两船静止在平静的江面上,当一艘大货船驶过时产生一列周期为4s的水波在江面上经过甲传向乙。如图,某时刻甲位于波峰时,乙恰位于波谷,且峰、谷间的高度差为0.5m,则（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第三章 机械波",
+    "波的形成与传播",
+    "波长计算",
+    "波速公式",
+    "质点路程",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "各质点振动周期都等于波源周期,f=1/T;一个周期内振动形式传播一个波长;波速由介质本身的性质决定。与原填空一致。",
+   "answer": "振动周期;相同;1/T;波长;介质本身的性质",
+   "checkpointTags": [
+    "波长、频率与波速",
+    "波速公式的决定关系",
+    "波的形成与传播机理"
+   ],
+   "id": "MOCK-2026-MECHANICAL-WAVE-PHYSICS-03",
+   "no": 3,
+   "options": [],
+   "paperId": "mock-2026-mechanical-wave-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "DOC985公开预览《第28讲机械波(解析版)》https://www.doc985.com/doc/286362.html 与21世纪教育网公开预览《描述机械波的物理量导学案》https://mip.21cnjy.com/P/26985888.html 任务2填空",
+   "stem": "波的周期(或频率)即质点的________(或频率);在波动中各个质点的振动周期(或频率)是________的,都等于波源的振动周期(或频率);周期T和频率f互为倒数,即f=________;在一个周期的时间内,振动形式在介质中传播的距离等于一个________;机械波在介质中的传播速度由________决定。",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第三章 机械波",
+    "波的形成与传播",
+    "周期与频率",
+    "波源决定频率",
+    "介质决定波速",
+    "填空题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "A、E、I速度向下而C、G速度向上,位移并不总是相同,A错误;B、F为相邻波峰,振动步调相同、位移总相同,B正确;D、H为相邻波谷,间距为一个波长,C正确;A、I间距为两个波长,D错误。选BC,与原答案一致(选项据原解析复原并明示)。",
+   "answer": "BC",
+   "checkpointTags": [
+    "由波形图读取波长、振幅与位移",
+    "波形图的物理意义",
+    "传播方向与振动方向的判断：上下坡法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"20\" y1=\"110\" x2=\"350\" y2=\"110\" stroke-dasharray=\"4 4\"/><path d=\"M35 110 Q55 45 75 110 T115 110 T155 110 T195 110 T235 110 T275 110 T315 110\" stroke=\"#2471a3\" stroke-width=\"2.2\"/><g fill=\"#222\" stroke=\"none\"><text x=\"28\" y=\"135\">A</text><text x=\"48\" y=\"40\">B</text><text x=\"68\" y=\"135\">C</text><text x=\"88\" y=\"175\">D</text><text x=\"108\" y=\"135\">E</text><text x=\"128\" y=\"40\">F</text><text x=\"148\" y=\"135\">G</text><text x=\"168\" y=\"175\">H</text><text x=\"188\" y=\"135\">I</text><text x=\"240\" y=\"80\">波向右传播</text></g></svg>",
+   "id": "MOCK-2026-MECHANICAL-WAVE-PHYSICS-04",
+   "no": 4,
+   "options": [
+    "A. A、C、E、G、I五点在振动过程中位移总是相同",
+    "B. B、F两点在振动过程中位移总相同",
+    "C. D、H两点平衡位置之间的距离等于一个波长",
+    "D. A、I两点平衡位置之间的距离等于一个波长"
+   ],
+   "paperId": "mock-2026-mechanical-wave-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "DOC985公开预览《第28讲机械波(解析版)》https://www.doc985.com/doc/286362.html 与21世纪教育网公开预览《描述机械波的物理量导学案》https://mip.21cnjy.com/P/26985888.html 应用",
+   "stem": "(多选)一列向右传播的机械波的图像如图所示,质点A、C、E、G、I在该时刻的位移都是零,B、F是相邻波峰的两个点,D、H是相邻波谷的两个点,A、I相距两个波长。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第三章 机械波",
+    "波的形成与传播",
+    "波长定义",
+    "振动步调",
+    "波形图",
+    "多选题"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "波长是相位总是相同的两个相邻质点间的距离;横波中相邻波峰或相邻波谷间距为波长;v=λf。与原填空一致。",
+   "answer": "相同;波峰;波谷;λf",
+   "checkpointTags": [
+    "波长、频率与波速",
+    "波的形成与传播机理",
+    "横波与纵波"
+   ],
+   "id": "MOCK-2026-MECHANICAL-WAVE-PHYSICS-05",
+   "no": 5,
+   "options": [],
+   "paperId": "mock-2026-mechanical-wave-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "DOC985公开预览《第28讲机械波(解析版)》https://www.doc985.com/doc/286362.html 与21世纪教育网公开预览《描述机械波的物理量导学案》https://mip.21cnjy.com/P/26985888.html 任务1填空",
+   "stem": "波长的定义:在波的传播方向上,振动相位总是________的两个相邻质点间的距离。在横波中,两个相邻________或两个相邻________之间的距离等于波长;波速与波长、频率的关系为v=________。",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第三章 机械波",
+    "波的形成与传播",
+    "波长定义",
+    "波速公式",
+    "相位",
+    "填空题"
+   ],
+   "type": "填空",
+   "year": 2026
+  }
+ ]
+}
