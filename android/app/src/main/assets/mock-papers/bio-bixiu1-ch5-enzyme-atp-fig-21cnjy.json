@@ -1,0 +1,170 @@
+{
+ "answerNote": "21世纪教育网公开预览含参考答案（补生物必修第一册第五章，配额392现有111最缺）；本套为既有入库10题之外此前跳过的图依赖题救援，入库5题（选择题第1、12、13、16题，非选择题第18题），官方答案逐题核对加独立复算双验一致，5题均据原解析转述重绘SVG。跳过明示：第11题过程图细节无法忠实转述、第17、19、20题已入库不重复，均不编造；总分100、时长40分钟为专题练习推定明示，选择题每题3分、非选择题12分为原卷标注。 来源：https://zy.21cnjy.com/26965581",
+ "paper": {
+  "duration": 40,
+  "id": "mock-bio-bixiu1-ch5-enzyme-atp-fig-21cnjy",
+  "province": "全国（专题卷）",
+  "subject": "生物",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "双验（官方答案A，独立复算一致）：图中加入X前和加入X后淀粉酶的最适温度相同，说明化合物X不影响淀粉酶的最适温度，A错误；X可能破坏酶结构、影响最适pH或与底物结构类似竞争结合。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "温度与 pH 对酶活性的影响（曲线）",
+    "酶的特性（高效性、专一性、作用条件温和）",
+    "探究影响酶活性的条件（实验设计与变量控制）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.5\"><path d=\"M70 200 L70 30 M70 200 L520 200\" stroke=\"#222\"/><path d=\"M90 195 Q200 60 290 55 Q390 60 500 195\" stroke=\"#2471a3\" stroke-width=\"2.2\"/><path d=\"M90 198 Q200 120 290 115 Q390 120 500 198\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><path d=\"M290 55 L290 200\" stroke=\"#888\" stroke-dasharray=\"5 4\"/><text x=\"20\" y=\"45\" fill=\"#222\" stroke=\"none\">淀粉酶活性</text><text x=\"430\" y=\"225\" fill=\"#222\" stroke=\"none\">温度</text><text x=\"330\" y=\"70\" fill=\"#2471a3\" stroke=\"none\">加入X前</text><text x=\"330\" y=\"130\" fill=\"#c0392b\" stroke=\"none\">加入X后</text><text x=\"240\" y=\"225\" fill=\"#222\" stroke=\"none\">最适温度相同</text><text x=\"90\" y=\"25\" fill=\"#222\" stroke=\"none\">据原解析转述重绘：加X前后最适温度相同、活性降低</text></svg>",
+   "id": "mock-bio-bixiu1-ch5-enzyme-atp-fig-21cnjy-1",
+   "no": 1,
+   "options": [
+    "A. 化合物X可能影响淀粉酶的最适温度",
+    "B. 化合物X可能破坏了淀粉酶的结构",
+    "C. 化合物X可能影响了淀粉酶的最适pH",
+    "D. 化合物X可能与底物结构类似"
+   ],
+   "paperId": "mock-bio-bixiu1-ch5-enzyme-atp-fig-21cnjy",
+   "province": "全国（专题卷）",
+   "score": 3,
+   "source": "第5章细胞的能量供应和利用单元测试含答案2026-2027学年人教版生物必修1（21世纪教育网公开预览）选择题第1题",
+   "stem": "某实验小组研究化合物X对淀粉酶活性的影响，结果如下图所示。下列叙述错误的是（　　）",
+   "subject": "生物",
+   "tags": [
+    "必修第一册 · 第五章 细胞的能量供应和利用",
+    "化合物X对淀粉酶影响",
+    "最适温度不变",
+    "酶活性曲线分析"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "双验（官方答案D，独立复算一致）：c是ATP水解，ATP末端磷酸基团与其他分子结合使后者发生变化，D正确；许多吸能反应与c相联系，b是ATP合成与放能反应相联系，a可以是无氧呼吸不一定生成水和二氧化碳。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "ATP 的利用与放能、吸能反应",
+    "ATP 与 ADP 的相互转化",
+    "ATP 的合成来源"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 210\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.5\"><rect x=\"40\" y=\"80\" width=\"110\" height=\"55\" fill=\"#fdedec\"/><text x=\"55\" y=\"112\" fill=\"#222\" stroke=\"none\">有机物</text><rect x=\"225\" y=\"80\" width=\"110\" height=\"55\" fill=\"#eaf2f8\"/><text x=\"255\" y=\"112\" fill=\"#222\" stroke=\"none\">ATP</text><rect x=\"410\" y=\"80\" width=\"110\" height=\"55\" fill=\"#fef9e7\"/><text x=\"425\" y=\"112\" fill=\"#222\" stroke=\"none\">生命活动</text><path d=\"M150 95 L225 95\" stroke=\"#2471a3\" marker-end=\"url(#a)\"/><text x=\"165\" y=\"85\" fill=\"#222\" stroke=\"none\">a 呼吸</text><path d=\"M225 125 L150 125\" stroke=\"#888\"/><text x=\"160\" y=\"150\" fill=\"#222\" stroke=\"none\">b 合成ATP</text><path d=\"M335 107 L410 107\" stroke=\"#c0392b\"/><text x=\"345\" y=\"95\" fill=\"#222\" stroke=\"none\">c 水解</text><text x=\"40\" y=\"40\" fill=\"#222\" stroke=\"none\">据原解析转述重绘：a为细胞呼吸，b为ATP合成，c为ATP水解</text><text x=\"40\" y=\"190\" fill=\"#222\" stroke=\"none\">吸能反应与c（ATP水解）相联系，放能反应与b相联系</text></svg>",
+   "id": "mock-bio-bixiu1-ch5-enzyme-atp-fig-21cnjy-12",
+   "no": 12,
+   "options": [
+    "A. 细胞中完成c过程的场所主要是线粒体",
+    "B. 细胞中的许多吸能反应与b过程相联系",
+    "C. a过程的完成一定伴随H₂O和CO₂的生成",
+    "D. 在c过程中，ATP末端的磷酸基团与其他分子结合而使后者发生变化"
+   ],
+   "paperId": "mock-bio-bixiu1-ch5-enzyme-atp-fig-21cnjy",
+   "province": "全国（专题卷）",
+   "score": 3,
+   "source": "第5章细胞的能量供应和利用单元测试含答案2026-2027学年人教版生物必修1（21世纪教育网公开预览）选择题第12题",
+   "stem": "下图表示人体内进行的能量释放、转移和利用过程，下列有关叙述正确的是（　　）",
+   "subject": "生物",
+   "tags": [
+    "必修第一册 · 第五章 细胞的能量供应和利用",
+    "ATP水解与吸能反应",
+    "能量释放转移利用图",
+    "磷酸基团转移"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "双验（官方答案D，独立复算一致）：不同酶最适pH不一定相同，且酸性条件不会促进过氧化氢分解，换成过氧化氢酶结果与上图不同，D错误；pH约7时淀粉剩余量最少、最适pH约7，pH13酶已变性失活调回7活性不恢复。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "温度与 pH 对酶活性的影响（曲线）",
+    "酶的特性（高效性、专一性、作用条件温和）",
+    "探究影响酶活性的条件（实验设计与变量控制）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.5\"><path d=\"M70 200 L70 30 M70 200 L520 200\" stroke=\"#222\"/><path d=\"M90 60 Q180 55 250 110 Q320 170 400 185 L500 185\" stroke=\"#2471a3\" stroke-width=\"2.2\"/><text x=\"15\" y=\"45\" fill=\"#222\" stroke=\"none\">淀粉剩余量</text><text x=\"480\" y=\"225\" fill=\"#222\" stroke=\"none\">pH</text><text x=\"120\" y=\"225\" fill=\"#222\" stroke=\"none\">3</text><text x=\"285\" y=\"225\" fill=\"#222\" stroke=\"none\">7</text><text x=\"360\" y=\"225\" fill=\"#222\" stroke=\"none\">9</text><text x=\"470\" y=\"225\" fill=\"#222\" stroke=\"none\">13</text><text x=\"90\" y=\"25\" fill=\"#222\" stroke=\"none\">据原解析转述重绘：pH约7时淀粉剩余量最少，pH13酶已变性失活</text></svg>",
+   "id": "mock-bio-bixiu1-ch5-enzyme-atp-fig-21cnjy-13",
+   "no": 13,
+   "options": [
+    "A. 该淀粉酶的最适pH为7左右",
+    "B. pH为9时淀粉酶的活性与pH为3时不同",
+    "C. 将pH由13调为7，该淀粉酶的活性不会改变",
+    "D. 将底物和酶换成过氧化氢和过氧化氢酶，得到的实验结果与上图相同"
+   ],
+   "paperId": "mock-bio-bixiu1-ch5-enzyme-atp-fig-21cnjy",
+   "province": "全国（专题卷）",
+   "score": 3,
+   "source": "第5章细胞的能量供应和利用单元测试含答案2026-2027学年人教版生物必修1（21世纪教育网公开预览）选择题第13题",
+   "stem": "某生物兴趣小组在不同pH条件下测定的某淀粉酶分解作用的实验结果如下图所示，下列有关叙述错误的是（　　）",
+   "subject": "生物",
+   "tags": [
+    "必修第一册 · 第五章 细胞的能量供应和利用",
+    "淀粉酶最适pH曲线",
+    "pH13变性失活",
+    "不同酶最适pH不同"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "双验（官方答案A，独立复算一致）：GAPDH分布在叶绿体基质中，不在内膜上，A错误；体外体系需酶、ATP、C₃、NADPH、缓冲物质与适宜温度，光照后光反应生成NADPH增加，光照下GAPDH活性较高。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "暗反应阶段（卡尔文循环）",
+    "光反应阶段",
+    "探究影响酶活性的条件（实验设计与变量控制）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.5\"><path d=\"M70 200 L70 30 M70 200 L520 200\" stroke=\"#222\"/><path d=\"M90 180 L200 175 Q300 90 500 80\" stroke=\"#2471a3\" stroke-width=\"2.2\"/><path d=\"M90 180 L500 185\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><text x=\"15\" y=\"45\" fill=\"#222\" stroke=\"none\">GAPDH活性</text><text x=\"460\" y=\"225\" fill=\"#222\" stroke=\"none\">时间</text><text x=\"380\" y=\"70\" fill=\"#2471a3\" stroke=\"none\">光照处理</text><text x=\"380\" y=\"210\" fill=\"#c0392b\" stroke=\"none\">黑暗处理</text><text x=\"90\" y=\"25\" fill=\"#222\" stroke=\"none\">据原解析转述重绘：暗处24h后光照组GAPDH活性较高</text></svg>",
+   "id": "mock-bio-bixiu1-ch5-enzyme-atp-fig-21cnjy-16",
+   "no": 16,
+   "options": [
+    "A. 从叶肉细胞中分离出叶绿体可采用差速离心法，GAPDH分布在叶绿体的内膜上和基质中",
+    "B. 构建体外测定GAPDH活性的反应体系，需要GAPDH、ATP、C₃、NADPH、缓冲物质和适宜的温度等",
+    "C. 暗处放置24 h后再给予光照处理，叶绿体中NADPH的生成量会增加",
+    "D. 实验说明光照条件下叶绿体中GAPDH的活性较高"
+   ],
+   "paperId": "mock-bio-bixiu1-ch5-enzyme-atp-fig-21cnjy",
+   "province": "全国（专题卷）",
+   "score": 3,
+   "source": "第5章细胞的能量供应和利用单元测试含答案2026-2027学年人教版生物必修1（21世纪教育网公开预览）选择题第16题",
+   "stem": "叶绿体中的甘油醛-3-磷酸脱氢酶（GAPDH）是光合作用暗反应中唯一能利用NADPH还原C₃的酶，因此可用NADPH的氧化速率表示GAPDH的活性。某学习小组为探究光照对叶绿体中GAPDH活性的影响，将正常生长的盆栽花生在暗处放置24 h后，再给予光照和黑暗处理，并定时剪取叶片测定叶绿体中GAPDH的活性，结果如下图所示。下列说法错误的是（　　）",
+   "subject": "生物",
+   "tags": [
+    "必修第一册 · 第五章 细胞的能量供应和利用",
+    "GAPDH活性与光照",
+    "暗反应酶分布基质",
+    "NADPH氧化速率测酶活"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "双验（官方答案核对，独立复算一致）：蓝细菌为原核生物，消耗ADP合成ATP在细胞质基质；玉米叶肉细胞①为光反应，产生ATP在类囊体薄膜。太阳光能经光反应、暗反应、细胞呼吸、ATP水解依次转化。d分钟后平台因底物耗尽；酶浓度加倍只加快速率不改变生成物总量。酶降低活化能且效率高于Fe³⁺，故Fe³⁺达到最大值时间大于d分钟。",
+   "answer": "（1）细胞质（基质）；叶绿体的类囊体薄膜。（2）①②③④。（3）底物已被完全消耗尽；酶浓度加倍后曲线上升更快、更早到达同一平台（生成物总量不变）。（4）降低化学反应的活化能；大于。",
+   "checkpointTags": [
+    "ATP 的合成来源",
+    "ATP 的利用与放能、吸能反应",
+    "酶的作用机理",
+    "光反应阶段"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.5\"><text x=\"30\" y=\"30\" fill=\"#222\" stroke=\"none\">图甲 据原解析转述：①光反应 ②暗反应 ③细胞呼吸 ④ATP水解供能</text><rect x=\"40\" y=\"55\" width=\"100\" height=\"45\" fill=\"#fef9e7\"/><text x=\"55\" y=\"82\" fill=\"#222\" stroke=\"none\">①光反应</text><rect x=\"180\" y=\"55\" width=\"100\" height=\"45\" fill=\"#eaf2f8\"/><text x=\"195\" y=\"82\" fill=\"#222\" stroke=\"none\">②暗反应</text><rect x=\"320\" y=\"55\" width=\"110\" height=\"45\" fill=\"#fdedec\"/><text x=\"330\" y=\"82\" fill=\"#222\" stroke=\"none\">③细胞呼吸</text><rect x=\"40\" y=\"130\" width=\"150\" height=\"45\" fill=\"#eaFAf1\"/><text x=\"50\" y=\"157\" fill=\"#222\" stroke=\"none\">④ATP水解→骨骼肌收缩</text><path d=\"M140 77 L180 77 M280 77 L320 77 M375 100 L160 140\" stroke=\"#2471a3\"/><text x=\"300\" y=\"140\" fill=\"#222\" stroke=\"none\">图乙 生成物量—时间</text><path d=\"M300 210 L300 150 M300 210 L520 210\" stroke=\"#222\"/><path d=\"M310 205 Q380 160 430 158 L515 158\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><text x=\"420\" y=\"228\" fill=\"#222\" stroke=\"none\">d分钟后平台</text></svg>",
+   "id": "mock-bio-bixiu1-ch5-enzyme-atp-fig-21cnjy-18",
+   "no": 18,
+   "options": [],
+   "paperId": "mock-bio-bixiu1-ch5-enzyme-atp-fig-21cnjy",
+   "province": "全国（专题卷）",
+   "score": 12,
+   "source": "第5章细胞的能量供应和利用单元测试含答案2026-2027学年人教版生物必修1（21世纪教育网公开预览）非选择题第18题",
+   "stem": "（12分）生物体内的新陈代谢与ATP、酶有密切关系。图甲表示细胞某些代谢过程与ATP的关系；图乙表示酶在化学变化中的作用。请分析并回答下列问题。（1）图甲中，若生物体为蓝细菌，细胞消耗ADP的主要场所是____。而在玉米体内，叶肉细胞通过生理过程①产生ATP的具体部位是____。（2）从太阳光能转变为骨骼肌收缩所需的能量，需要依次经过图甲中____（填序号）过程。（3）图乙中，若表示过氧化氢酶作用于一定量的H₂O₂（温度和pH等条件都保持最适宜）时生成物量与反应时间的关系，在d分钟后曲线变成水平的主要原因是____。若其他条件不变，将该酶的浓度增加一倍，生成物量变化曲线将如何变化？（4）过氧化氢酶之所以能够加快化学反应的速率是因为它能____。Fe³⁺也能催化H₂O₂的分解，但与过氧化氢酶相比，要达到生成物量的最大值，反应时间一般____（填“大于”“小于”或“等于”）d分钟。",
+   "subject": "生物",
+   "tags": [
+    "必修第一册 · 第五章 细胞的能量供应和利用",
+    "ATP与酶综合图题",
+    "蓝细菌消耗ADP场所",
+    "生成物量时间曲线",
+    "酶降低活化能"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}
