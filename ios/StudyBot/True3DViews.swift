@@ -4129,7 +4129,7 @@ struct True3DSceneView: UIViewRepresentable {
             let typeText: String
             if abs(theta - Double.pi / 2) < 1e-6 || theta > Double.pi / 2 - 0.01 { typeText = "圆" }
             else if theta > alpha + 0.01 { typeText = "椭圆" }
-            else if abs(theta - alpha) < 0.09 { typeText = "抛物线" }
+            else if abs(theta - alpha) < 0.01 { typeText = "抛物线" }  // v9.60 复核返工：原 0.09 rad≈5.2° 使 θ=α−5°（步进网格）误判抛物线，与读数/步骤的 θ<α 双曲线矛盾；抛物线只在 θ=α
             else { typeText = "双曲线" }
             lbl("截面：\(typeText)", SCNVector3(0, 3.2, 0), kind: .number, size: 0.16)
             lbl(String(format: "θ=%.0f° α=%.0f°", p("theta", 60), p("alpha", 30)), SCNVector3(0, -0.6, 0), kind: .number)
@@ -5202,7 +5202,7 @@ struct True3DReadoutView: View {
                         "直线 y=kx+d 与椭圆联立，消元后看 Δ"]
             case "conic-section":
                 let alpha = p("alpha", 30), theta = p("theta", 60)
-                let typeText = theta > 89 ? "圆" : (theta > alpha + 0.01 ? "椭圆" : (abs(theta - alpha) < 5 ? "抛物线" : "双曲线"))
+                let typeText = theta > 89 ? "圆" : (theta > alpha + 0.01 ? "椭圆" : (abs(theta - alpha) < 0.01 ? "抛物线" : "双曲线"))
                 return ["切割角 θ = \(String(format: "%.0f", theta))°　圆锥半顶角 α = \(String(format: "%.0f", alpha))°　截面：\(typeText)",
                         "θ>α 得椭圆（θ=90° 得圆），θ=α 得抛物线，θ<α 得双曲线"]
             case "energy-curve":

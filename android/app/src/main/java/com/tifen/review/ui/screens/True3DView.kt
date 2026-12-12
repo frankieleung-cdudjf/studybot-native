@@ -4636,7 +4636,7 @@ fun true3DReadouts(model: DemoModel, params: Map<String, Double>, progress: Doub
             }
             "conic-section" -> {
                 val alpha = p("alpha", 30.0); val theta = p("theta", 60.0)
-                val typeText = if (theta > 89) "圆" else if (theta > alpha + 0.01) "椭圆" else if (kotlin.math.abs(theta - alpha) < 5) "抛物线" else "双曲线"
+                val typeText = if (theta > 89) "圆" else if (theta > alpha + 0.01) "椭圆" else if (kotlin.math.abs(theta - alpha) < 0.01) "抛物线" else "双曲线"
                 listOf(
                     "切割角 θ = ${f0(theta)}°　圆锥半顶角 α = ${f0(alpha)}°　截面：$typeText",
                     "θ>α 得椭圆（θ=90° 得圆），θ=α 得抛物线，θ<α 得双曲线"
@@ -5190,10 +5190,10 @@ private fun true3DLetterLines(model: DemoModel, params: Map<String, Double> = em
         "electro3d" -> listOf("点位字母：H₂↑（阴极）、O₂↑（阳极）、H⁺、OH⁻，e⁻：负极 → 正极，盐桥 K⁺ / NO₃⁻")
         "plant3d" -> listOf("点位字母：无（流程文字为结构标注）")
         "curve3d" -> if (shape == "conic-section") {
-            // v9.27：截面类型文案（与 iOS builder 钉字、两端读数同口径：θ>89° 圆、θ>α 椭圆、|θ−α|<5° 抛物线、其余双曲线；
+            // v9.27：截面类型文案（与 iOS builder 钉字、两端读数同口径：θ>89° 圆、θ>α 椭圆、θ=α 抛物线（v9.60 复核：容差收至 0.01°，θ=α−5° 为双曲线）、其余双曲线；
             // 默认 θ=60°、α=30° 时为椭圆）。Android GL 无 3D 钉住文字，文案落在此字母行，由「点位字母」开关控制。
             val theta = pv("theta", 60.0); val alpha = pv("alpha", 30.0)
-            val typeText = if (theta > 89) "圆" else if (theta > alpha + 0.01) "椭圆" else if (kotlin.math.abs(theta - alpha) < 5) "抛物线" else "双曲线"
+            val typeText = if (theta > 89) "圆" else if (theta > alpha + 0.01) "椭圆" else if (kotlin.math.abs(theta - alpha) < 0.01) "抛物线" else "双曲线"
             listOf("点位字母：截面：$typeText　θ=${"%.0f".format(theta)}° α=${"%.0f".format(alpha)}°")
         } else listOf("点位字母：x、y、z（坐标轴），渐近线等文字标注")
         "bio3d" -> listOf("点位字母：碱基配对 A—T、G—C；基因型字母（DD、Dd、dd，IA、IB、i）；结构名钉在对应位置")
