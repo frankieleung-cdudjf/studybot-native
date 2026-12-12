@@ -2875,9 +2875,45 @@
       "subjective": 8,
       "totalScore": 116,
       "year": 2021
+    },
+    {
+      "answerNote": "2021 江苏物理15题，教师版PDF逐题核对，选择题1.A 2.D 3.B 4.B 5.A 6.C 7.A 8.C 9.D 10.A",
+      "bundled": true,
+      "count": 15,
+      "duration": 75,
+      "file": "2021-jiangsu-physics.json",
+      "id": "2021-jiangsu-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2021-JS-physics-paper",
+        "2021-JS-physics-answer"
+      ],
+      "province": "江苏",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2021
+    },
+    {
+      "answerNote": "2021 河北物理18题，titleroc教师版PDF逐题核对，选择题1.C 2.C 3.B 4.D 5.B 6.A 7.B 8.BC 9.BD 10.ACD；选考3-3/3-4合并计数totalScore116",
+      "bundled": true,
+      "count": 18,
+      "duration": 75,
+      "file": "2021-hebei-physics.json",
+      "id": "2021-hebei-physics",
+      "objective": 10,
+      "paperIndexIds": [
+        "2021-HEB-physics-paper",
+        "2021-HEB-physics-answer"
+      ],
+      "province": "河北",
+      "subject": "物理",
+      "subjective": 8,
+      "totalScore": 116,
+      "year": 2021
     }
   ],
-  "totalQuestions": 3544,
+  "totalQuestions": 3577,
   "updatedAt": "2026-12-12",
   "version": 4
 }
