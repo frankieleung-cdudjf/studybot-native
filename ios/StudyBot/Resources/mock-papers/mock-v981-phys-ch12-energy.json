@@ -1,0 +1,292 @@
+{
+ "answerNote": "book118公开试下载PDF含试题与答案解析，逐题独立复算与原答案对照一致入库9题（补第十二章62/272）；跳过明示：第1题故障检测点方位依赖原图、第4题电路拓扑依赖原图、第10/12题图依赖、第13题选项脱落，均不编造；第5题U-I图线、第8题串并联拓扑按解析转述并重绘SVG。每题5分、满分45分、时长60分钟为专题推定明示，年份为入库年份推定。 来源：https://max.book118.com/try_down/528061137040006134.pdf",
+ "paper": {
+  "duration": 60,
+  "id": "mock-v981-phys-ch12-energy",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 45,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "输入功率P入=UI=3×2×10⁻³=6×10⁻³W；发热功率P热=I²R=(2×10⁻³)²×5=2×10⁻⁵W；输出机械功率P出=P入-P热=5.98×10⁻³W。选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "电动机模型",
+    "非纯电阻电路的能量关系",
+    "电功 W=UIt 与电功率 P=UI"
+   ],
+   "id": "MOCK-V981-PHYS-CH12-02",
+   "no": "2",
+   "options": [
+    "A. 电动机的输出功率为6×10⁻³W",
+    "B. 电动机的发热功率为6×10⁻³W",
+    "C. 电动机的输入功率为5.98×10⁻³W",
+    "D. 电动机输出的机械功率为5.98×10⁻³W"
+   ],
+   "paperId": "mock-v981-phys-ch12-energy",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "高中物理必修三第十二章电能能量守恒定律带答案题集（book118公开试下载PDF）第2题",
+   "stem": "一个竞速四驱车模型的电动机，额定电压为3V，电流为2mA，线圈阻值R=5Ω，当它正常工作时（　）",
+   "subject": "物理",
+   "tags": [
+    "第十二章 电能 能量守恒定律",
+    "电动机模型",
+    "输入功率",
+    "发热功率"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "恒定电流大小、方向均不变，A正确；由R=U²/P，15W灯泡电阻更大，B错误；电阻与材料电阻率有关，C错误；电动机电功率等于发热功率与机械功率之和，D错误。选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "额定功率与实际功率、用电器正常发光/烧坏的判断",
+    "非纯电阻电路的能量关系",
+    "纯电阻电路的能量关系"
+   ],
+   "id": "MOCK-V981-PHYS-CH12-03",
+   "no": "3",
+   "options": [
+    "A. 恒定电流是指大小、方向都不随时间变化的电流",
+    "B. 白炽灯在正常发光时，220V 15W的灯泡电阻比220V 60W的灯泡电阻小",
+    "C. 导体的电阻与构成它的材料无关",
+    "D. 电动机正常工作时的电功率等于其发热的功率"
+   ],
+   "paperId": "mock-v981-phys-ch12-energy",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "高中物理必修三第十二章电能能量守恒定律带答案题集（book118公开试下载PDF）第3题",
+   "stem": "下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "第十二章 电能 能量守恒定律",
+    "恒定电流",
+    "额定功率",
+    "电动机模型"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "定值电阻U=IR，图线a过原点表示定值电阻；电源U=E-Ir，图线b表示电源，B错误。α=β且同一坐标系，故a的斜率与b斜率绝对值相等，即定值电阻等于电源内阻，A错误。外电阻等于内阻时输出功率最大，D正确；效率η=R/(R+r)，外电阻越大效率越高，此时未达最大，C错误。选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "电源的 U-I 图像",
+    "最大输出功率条件 R=r、Pmax=E²/(4r)",
+    "电源效率 η=P出/P总=R/(R+r) 及其随 R 的变化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"50\" y1=\"220\" x2=\"330\" y2=\"220\"/><line x1=\"50\" y1=\"220\" x2=\"50\" y2=\"30\"/><text x=\"322\" y=\"242\" fill=\"#222\" stroke=\"none\">I</text><text x=\"34\" y=\"28\" fill=\"#222\" stroke=\"none\">U</text><line x1=\"50\" y1=\"220\" x2=\"260\" y2=\"50\"/><text x=\"264\" y=\"52\" fill=\"#222\" stroke=\"none\">a</text><line x1=\"50\" y1=\"60\" x2=\"260\" y2=\"220\"/><text x=\"264\" y=\"222\" fill=\"#222\" stroke=\"none\">b</text><text x=\"70\" y=\"205\" fill=\"#222\" stroke=\"none\">α</text><text x=\"225\" y=\"205\" fill=\"#222\" stroke=\"none\">β</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"50\" y1=\"220\" x2=\"330\" y2=\"220\"/><line x1=\"50\" y1=\"220\" x2=\"50\" y2=\"30\"/><text x=\"322\" y=\"242\" fill=\"#222\" stroke=\"none\">I</text><text x=\"34\" y=\"28\" fill=\"#222\" stroke=\"none\">U</text><line x1=\"50\" y1=\"220\" x2=\"260\" y2=\"50\"/><text x=\"264\" y=\"52\" fill=\"#222\" stroke=\"none\">a</text><line x1=\"50\" y1=\"60\" x2=\"260\" y2=\"220\"/><text x=\"264\" y=\"222\" fill=\"#222\" stroke=\"none\">b</text><text x=\"70\" y=\"205\" fill=\"#222\" stroke=\"none\">α</text><text x=\"225\" y=\"205\" fill=\"#222\" stroke=\"none\">β</text></svg>",
+   "id": "MOCK-V981-PHYS-CH12-05",
+   "no": "5",
+   "options": [
+    "A. 该定值电阻与该电源内阻大小无法比较",
+    "B. a表示电源，b表示定值电阻",
+    "C. 此时电源效率达到最大",
+    "D. 此时电源输出功率达到最大"
+   ],
+   "paperId": "mock-v981-phys-ch12-energy",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "高中物理必修三第十二章电能能量守恒定律带答案题集（book118公开试下载PDF）第5题",
+   "stem": "如图所示，在同一坐标系中分别画出某定值电阻和某电源的U-I图像，两图线与横轴夹角分别为α、β，且α=β（图中a为过原点的倾斜直线，b为与纵轴相交的倾斜直线）。若将该定值电阻与该电源串联形成闭合回路，则（　）",
+   "subject": "物理",
+   "tags": [
+    "第十二章 电能 能量守恒定律",
+    "电源U-I图像",
+    "最大输出功率",
+    "电源效率"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由焦耳定律Q=I²Rt=2²×5×10=200J。选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "焦耳定律 Q=I²Rt 与热功率 P热=I²R",
+    "纯电阻电路的能量关系"
+   ],
+   "id": "MOCK-V981-PHYS-CH12-06",
+   "no": "6",
+   "options": [
+    "A. 100J",
+    "B. 200J",
+    "C. 10J",
+    "D. 20J"
+   ],
+   "paperId": "mock-v981-phys-ch12-energy",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "高中物理必修三第十二章电能能量守恒定律带答案题集（book118公开试下载PDF）第6题",
+   "stem": "某电阻的阻值为5Ω，通过的电流为2A，则它在10s内产生的热量为（　）",
+   "subject": "物理",
+   "tags": [
+    "第十二章 电能 能量守恒定律",
+    "焦耳定律",
+    "电热计算"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "将保护电阻等效为内阻，电阻丝阻值等于R0+r=5Ω时其功率最大，A错误；电流最大（电阻丝阻值为0）时保护电阻功率最大，B错误；外电阻最小时效率最低，ηmin=R0/(R0+r)=4/5=80%，C正确；由R=ρl/S得ρ=RS/l=10×0.2×10⁻⁴/1=2×10⁻⁴Ω·m，D错误。选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "用电器获得最大功率问题",
+    "电源效率 η=P出/P总=R/(R+r) 及其随 R 的变化",
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导"
+   ],
+   "id": "MOCK-V981-PHYS-CH12-07",
+   "no": "7",
+   "options": [
+    "A. 当电阻丝接入电路的阻值为1Ω时，电阻丝的功率最大",
+    "B. 当电阻丝接入电路的阻值为4Ω时，保护电阻的功率最大",
+    "C. 电源效率的最小值为80%",
+    "D. 电阻丝的电阻率为1×10⁻⁴Ω·m"
+   ],
+   "paperId": "mock-v981-phys-ch12-energy",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "高中物理必修三第十二章电能能量守恒定律带答案题集（book118公开试下载PDF）第7题",
+   "stem": "电源的电动势为E=6V，内阻r=1Ω，保护电阻R0=4Ω，ab是一段粗细均匀且电阻率较大的电阻丝，总阻值为10Ω，长度l=1m，横截面积为0.2cm²。电阻丝与保护电阻、电源串联，接入电路的阻值可调。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "第十二章 电能 能量守恒定律",
+    "等效内阻",
+    "最大功率",
+    "电源效率",
+    "电阻率"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "R2、R3并联电压相等、阻值相等，消耗功率相等，受R3限制各至多2W，并联部分共4W。并联等效电阻为R/2，与R1串联电流相等，R1功率为并联部分的2倍即8W（未超10W）。电路允许最大功率为8+4=12W。选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "串并联电路的总功率与各部分功率关系",
+    "串联、并联的电功率分配规律",
+    "混联电路的等效电阻计算与电路简化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><rect x=\"60\" y=\"50\" width=\"240\" height=\"120\"/><rect x=\"150\" y=\"38\" width=\"60\" height=\"24\" fill=\"#fff\"/><text x=\"168\" y=\"55\" fill=\"#222\" stroke=\"none\">R1</text><rect x=\"250\" y=\"70\" width=\"60\" height=\"24\" fill=\"#fff\" transform=\"rotate(90 280 82)\"/><text x=\"292\" y=\"88\" fill=\"#222\" stroke=\"none\">R2</text><rect x=\"250\" y=\"120\" width=\"60\" height=\"24\" fill=\"#fff\" transform=\"rotate(90 280 132)\"/><text x=\"292\" y=\"138\" fill=\"#222\" stroke=\"none\">R3</text><text x=\"120\" y=\"195\" fill=\"#222\" stroke=\"none\">R2、R3并联后与R1串联</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><rect x=\"60\" y=\"50\" width=\"240\" height=\"120\"/><rect x=\"150\" y=\"38\" width=\"60\" height=\"24\" fill=\"#fff\"/><text x=\"168\" y=\"55\" fill=\"#222\" stroke=\"none\">R1</text><rect x=\"250\" y=\"70\" width=\"60\" height=\"24\" fill=\"#fff\" transform=\"rotate(90 280 82)\"/><text x=\"292\" y=\"88\" fill=\"#222\" stroke=\"none\">R2</text><rect x=\"250\" y=\"120\" width=\"60\" height=\"24\" fill=\"#fff\" transform=\"rotate(90 280 132)\"/><text x=\"292\" y=\"138\" fill=\"#222\" stroke=\"none\">R3</text><text x=\"120\" y=\"195\" fill=\"#222\" stroke=\"none\">R2、R3并联后与R1串联</text></svg>",
+   "id": "MOCK-V981-PHYS-CH12-08",
+   "no": "8",
+   "options": [
+    "A. 22W",
+    "B. 12W",
+    "C. 15W",
+    "D. 16W"
+   ],
+   "paperId": "mock-v981-phys-ch12-energy",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "高中物理必修三第十二章电能能量守恒定律带答案题集（book118公开试下载PDF）第8题",
+   "stem": "如图所示，三个电阻R1、R2、R3的阻值相同，允许消耗的最大功率分别为10W、10W、2W，其中R2与R3并联后再与R1串联，则此电路中允许消耗的最大功率为（　）",
+   "subject": "物理",
+   "tags": [
+    "第十二章 电能 能量守恒定律",
+    "串并联功率分配",
+    "允许最大功率",
+    "混联电路"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由闭合电路欧姆定律I=E/(R+r)=6/(5+1)=1A。选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导",
+    "内阻的概念与电源的串联模型"
+   ],
+   "id": "MOCK-V981-PHYS-CH12-09",
+   "no": "9",
+   "options": [
+    "A. 0.5A",
+    "B. 1A",
+    "C. 1.2A",
+    "D. 6A"
+   ],
+   "paperId": "mock-v981-phys-ch12-energy",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "高中物理必修三第十二章电能能量守恒定律带答案题集（book118公开试下载PDF）第9题",
+   "stem": "电源电动势E=6V，内电阻r=1Ω，电阻R=5Ω，当开关S闭合后，电路中的电流为（　）",
+   "subject": "物理",
+   "tags": [
+    "第十二章 电能 能量守恒定律",
+    "闭合电路欧姆定律",
+    "电流计算"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "运行时间t=1300/350h≈3.71h，耗电W=Pt=9000×3.71≈3.3×10⁴kW·h。选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "电功 W=UIt 与电功率 P=UI",
+    "家庭电路电能计算作为情境题背景",
+    "能量守恒定律在电路问题中的表述与应用"
+   ],
+   "id": "MOCK-V981-PHYS-CH12-11",
+   "no": "11",
+   "options": [
+    "A. 3.3×10⁴kW·h",
+    "B. 3.1×10⁶kW·h",
+    "C. 1.8×10⁴kW·h",
+    "D. 3.3×10⁵kW·h"
+   ],
+   "paperId": "mock-v981-phys-ch12-energy",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "高中物理必修三第十二章电能能量守恒定律带答案题集（book118公开试下载PDF）第11题",
+   "stem": "我国新一代高速列车牵引功率达9000kW，持续运行速度为350km/h，则新一代高速列车沿全长约1300km的京沪线从北京到上海，在动力上耗电约为（　）",
+   "subject": "物理",
+   "tags": [
+    "第十二章 电能 能量守恒定律",
+    "电能计算",
+    "功率与时间",
+    "高速列车"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "流过电源的电流I=U/R1=1/4=0.25A；由E=I(R1+R2+r)得3=0.25×(4+6+r)，解得r=2Ω。选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导",
+    "路端电压 U=E−Ir 与外电阻的函数关系"
+   ],
+   "id": "MOCK-V981-PHYS-CH12-14",
+   "no": "14",
+   "options": [
+    "A. 0.25A，2Ω",
+    "B. 0.5A，2Ω",
+    "C. 0.25A，4Ω",
+    "D. 0.5A，4Ω"
+   ],
+   "paperId": "mock-v981-phys-ch12-energy",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "高中物理必修三第十二章电能能量守恒定律带答案题集（book118公开试下载PDF）第14题",
+   "stem": "电路中R1=4Ω，R2=6Ω，电源电动势E=3V，R1、R2与电源串联。当S闭合时，理想电压表测R1两端电压，示数为U=1V。则流过电源的电流和电源的内阻分别为（　）",
+   "subject": "物理",
+   "tags": [
+    "第十二章 电能 能量守恒定律",
+    "闭合电路欧姆定律",
+    "内阻求解",
+    "串联电路"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}
