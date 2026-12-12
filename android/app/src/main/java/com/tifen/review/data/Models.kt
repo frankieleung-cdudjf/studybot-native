@@ -183,6 +183,8 @@ data class StructuredQuestion(
     val answer: String = "",
     val analysis: String = "",
     val tags: List<String> = emptyList(),
+    // v9.50 多考点标签: review-catalog 二级考点原文名 (旧数据缺字段走默认值, 向后兼容)
+    val checkpointTags: List<String> = emptyList(),
     val source: String = ""
 )
 
@@ -269,7 +271,10 @@ data class DoableQuestion(
     val answer: String,
     val analysis: String,
     val score: Double,
-    val source: String
+    val source: String,
+    // v9.50: 考点匹配标签 (tags + checkpointTags), 旧构造默认空
+    val tags: List<String> = emptyList(),
+    val checkpointTags: List<String> = emptyList()
 ) {
     val isChoice: Boolean get() = options.isNotEmpty()
     /** 客观题才可自动判分：有选项且答案为单个字母/简短标识。 */
@@ -283,5 +288,6 @@ fun BankQuestion.toDoable(index: Int): DoableQuestion = DoableQuestion(
 
 fun StructuredQuestion.toDoable(): DoableQuestion = DoableQuestion(
     id = id, no = no, type = type, stem = stem, options = options,
-    answer = answer, analysis = analysis, score = score, source = source
+    answer = answer, analysis = analysis, score = score, source = source,
+    tags = tags, checkpointTags = checkpointTags
 )
