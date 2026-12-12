@@ -1,0 +1,485 @@
+{
+ "paper": {
+  "id": "mock-xhs6-phys-xuanbi2-ch2-unitb",
+  "province": "全国",
+  "subject": "物理",
+  "year": 2025,
+  "duration": 75,
+  "totalScore": 100
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH2-UNITB-01",
+   "no": 1,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch2-unitb",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2021·河南高二月考）工业上探测物件表面层内部是否存在缺陷的涡流探伤技术原理如图甲所示：将线圈中通入电流，使被测物件内产生涡流，借助探测线圈内电流变化测定涡流的改变，从而获得被测物件内部是否断裂及位置的信息。一个带铁芯的线圈L、开关S和电源用导线连接起来的跳环实验装置如图乙所示，将一个套环置于线圈L上且使铁芯穿过其中，闭合开关S的瞬间，套环将立即跳起。关于对以上两个应用实例理解正确的是（　）",
+   "options": [
+    "A. 能被探测的物件和实验所用的套环必须是导电材料",
+    "B. 涡流探伤技术运用了互感原理，跳环实验演示了自感现象",
+    "C. 以上两个应用实例中的线圈所连接电源都必须是变化的交流电源",
+    "D. 以上两个应用实例中的线圈所连接电源也都可以是恒压直流电源"
+   ],
+   "answer": "A",
+   "analysis": "涡流与套环中的感应电流都要求导体材料，A正确。跳环是套环与线圈间的互感作用；涡流探伤需交变电流持续产生变化磁场，跳环用直流电源在闭合瞬间磁通量变化即可。自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "涡流探伤",
+    "跳环实验",
+    "互感",
+    "感应电流产生条件"
+   ],
+   "checkpointTags": [
+    "涡流的产生",
+    "涡流的应用与防止",
+    "互感现象",
+    "感应电流产生的条件"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第二章电磁感应（B卷；无答案，自制参考答案）第1题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"20\" y=\"85\" width=\"92\" height=\"62\" rx=\"6\"/><text x=\"28\" y=\"112\" font-size=\"12\" fill=\"#222\" stroke=\"none\">线圈</text><text x=\"28\" y=\"130\" font-size=\"12\" fill=\"#222\" stroke=\"none\">主磁场</text><line x1=\"112\" y1=\"116\" x2=\"135\" y2=\"116\"/><path d=\"M127 110 L135 116 L127 122\"/><rect x=\"135\" y=\"85\" width=\"92\" height=\"62\" rx=\"6\"/><text x=\"143\" y=\"112\" font-size=\"12\" fill=\"#222\" stroke=\"none\">被测物件</text><text x=\"143\" y=\"130\" font-size=\"12\" fill=\"#222\" stroke=\"none\">涡流</text><line x1=\"227\" y1=\"116\" x2=\"250\" y2=\"116\"/><path d=\"M242 110 L250 116 L242 122\"/><rect x=\"250\" y=\"85\" width=\"92\" height=\"62\" rx=\"6\"/><text x=\"258\" y=\"112\" font-size=\"12\" fill=\"#222\" stroke=\"none\">铁芯套环</text><text x=\"258\" y=\"130\" font-size=\"12\" fill=\"#222\" stroke=\"none\">跳环</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH2-UNITB-02",
+   "no": 2,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch2-unitb",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2021·梅州高二检测）如图所示，将电阻R、电容器C和一线圈连成闭合回路，条形磁铁静止于线圈的正上方，S极朝下。现使磁铁开始自由下落，在S极接近线圈上端的过程中，下列说法正确的是（　）",
+   "options": [
+    "A. 线圈与条形磁铁之间产生了相互吸引的作用力",
+    "B. 电阻R中没有感应电流流过",
+    "C. 电阻R中的感应电流方向为从a到b",
+    "D. 电容器C的下极板将带正电"
+   ],
+   "answer": "C",
+   "analysis": "S极接近时穿过线圈向下磁通量增大，由楞次定律线圈上端呈S极而排斥磁铁；结合图中绕向，感应电流在电阻R中由a到b，电容器上极板带正电。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "楞次定律",
+    "来拒去留",
+    "含电容电路",
+    "极板带电判断"
+   ],
+   "checkpointTags": [
+    "楞次定律的理解——来拒去留与增缩减扩",
+    "感应电流的方向与判断流程",
+    "极板带电性质由两极电势高低判断"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第二章电磁感应（B卷；无答案，自制参考答案）第2题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"55\" y=\"55\" width=\"250\" height=\"130\"/><rect x=\"140\" y=\"42\" width=\"80\" height=\"26\" fill=\"white\"/><text x=\"148\" y=\"60\" font-size=\"12\" fill=\"#222\" stroke=\"none\">线圈</text><rect x=\"140\" y=\"172\" width=\"80\" height=\"26\" fill=\"white\"/><text x=\"148\" y=\"190\" font-size=\"12\" fill=\"#222\" stroke=\"none\">C</text><text x=\"8\" y=\"125\" font-size=\"12\" fill=\"#222\" stroke=\"none\">R(a上b下)</text><text x=\"308\" y=\"125\" font-size=\"12\" fill=\"#222\" stroke=\"none\">N上S下↓</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH2-UNITB-03",
+   "no": 3,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch2-unitb",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2020·广东佛山市·佛山一中高二期末）纸面内有U形金属导轨，AB部分是直导线（如图所示）。虚线范围内有垂直于纸面向里的匀强磁场。AB右侧有圆线圈C，为了使C中产生顺时针方向的感应电流，紧贴导轨的金属棒MN在磁场里的运动情况是（　）",
+   "options": [
+    "A. 向右匀速运动",
+    "B. 向左匀速运动",
+    "C. 向右加速运动",
+    "D. 向右减速运动"
+   ],
+   "answer": "D",
+   "analysis": "MN向右时回路磁通量（向里）增大，AB中电流向上，其在C处产生向里磁场；要使C中顺时针电流（产生向里磁场），需C处向里磁通量减小，即AB中电流减小，故MN向右减速。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "楞次定律",
+    "直导线磁场",
+    "感应电流方向",
+    "导体棒运动"
+   ],
+   "checkpointTags": [
+    "楞次定律的内容",
+    "感应电流的方向与判断流程",
+    "导体棒切割磁感线"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第二章电磁感应（B卷；无答案，自制参考答案）第3题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><text x=\"90\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"90\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"90\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"135\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"135\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"135\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"270\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"270\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"270\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"315\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"315\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"315\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><line x1=\"55\" y1=\"55\" x2=\"330\" y2=\"55\"/><line x1=\"55\" y1=\"185\" x2=\"330\" y2=\"185\"/><line x1=\"190\" y1=\"45\" x2=\"190\" y2=\"195\" stroke-width=\"3\"/><text x=\"178\" y=\"38\" font-size=\"13\" fill=\"#222\" stroke=\"none\">MN</text><text x=\"300\" y=\"40\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B向里</text><text x=\"70\" y=\"215\" font-size=\"12\" fill=\"#222\" stroke=\"none\">AB在右，圆线圈C在AB右侧</text><line x1=\"205\" y1=\"120\" x2=\"255\" y2=\"120\"/><path d=\"M247 114 L255 120 L247 126\"/></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH2-UNITB-04",
+   "no": 4,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch2-unitb",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2021·四川绵阳市·三台中学实验学校高二期末）如图所示，在足够长的绝缘斜面上固定着导轨GECABDFH，电阻不计，导轨的GEFH区域存在着垂直于导轨平面向上的匀强磁场B₀，在导轨的CABD区域另固定着一较小的矩形闭合金属线圈S，现将光滑的金属杆L从导轨的EF位置由静止释放，金属杆沿导轨开始下滑后的一小段时间内（　）",
+   "options": [
+    "A. 金属杆L中的电流减小，线圈S中的电流增大",
+    "B. 金属杆L中的电流减小，线圈S中的电流减小",
+    "C. 金属杆L中的电流增大，线圈S中的电流增大",
+    "D. 金属杆L中的电流增大，线圈S中的电流减小"
+   ],
+   "answer": "D",
+   "analysis": "杆下滑速度增大，E=BLv增大，杆中电流增大；但加速度减小，电流变化率减小，穿过S的磁通量变化率减小，故S中电流减小。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "导体棒切割",
+    "互感",
+    "电流变化率",
+    "斜面导轨"
+   ],
+   "checkpointTags": [
+    "导体棒切割磁感线",
+    "互感现象",
+    "感应电动势与磁通量变化率",
+    "单杆切割模型（恒力作用）"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第二章电磁感应（B卷；无答案，自制参考答案）第4题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><text x=\"90\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"90\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"90\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"135\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"135\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"135\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"270\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"270\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"270\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"315\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"315\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"315\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><line x1=\"55\" y1=\"55\" x2=\"330\" y2=\"55\"/><line x1=\"55\" y1=\"185\" x2=\"330\" y2=\"185\"/><line x1=\"190\" y1=\"45\" x2=\"190\" y2=\"195\" stroke-width=\"3\"/><text x=\"178\" y=\"38\" font-size=\"13\" fill=\"#222\" stroke=\"none\">L(EF)</text><text x=\"300\" y=\"40\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B₀向上</text><text x=\"70\" y=\"215\" font-size=\"12\" fill=\"#222\" stroke=\"none\">上方CABD内有小线圈S，杆沿斜面下滑</text><line x1=\"205\" y1=\"120\" x2=\"255\" y2=\"120\"/><path d=\"M247 114 L255 120 L247 126\"/></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH2-UNITB-05",
+   "no": 5,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch2-unitb",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2021·绵阳市·四川省绵阳江油中学高二月考）如图所示，水平虚线MN的上方有一匀强磁场，矩形导线框abcd从某处以v₀的速度竖直上抛，向上运动高度H后进入与线圈平面垂直的匀强磁场，此过程中导线框的ab边始终与边界MN平行。在导线框从抛出到速度减为零的过程中，以下四个选项中能正确反映导线框的速度与时间关系的是（　）（图：MN上方磁场方向垂直纸面向里，线框在MN下方ab边距MN为H）",
+   "options": [
+    "A. v-t图为水平线，速度恒为v₀",
+    "B. v-t图先水平后曲线减小到零",
+    "C. v-t图先以斜率大小为g的直线减小，进入磁场后斜率大小先增大再逐渐减小，曲线减小到零",
+    "D. v-t图斜率大小不断增大，曲线减小到零"
+   ],
+   "answer": "C",
+   "analysis": "进入磁场前只受重力，v-t斜率为-g；进入时安培力向下，减速加速度大小大于g且随速度减小而减小，图线先变陡后变缓。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "线框进磁场",
+    "v-t图像",
+    "安培力",
+    "竖直上抛"
+   ],
+   "checkpointTags": [
+    "线框进出磁场问题",
+    "电磁感应中的图像问题初步",
+    "安培力的大小"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第二章电磁感应（B卷；无答案，自制参考答案）第5题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"55\" y1=\"200\" x2=\"330\" y2=\"200\"/><line x1=\"55\" y1=\"200\" x2=\"55\" y2=\"25\"/><path d=\"M322 194 L330 200 L322 206\"/><path d=\"M49 33 L55 25 L61 33\"/><text x=\"300\" y=\"222\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t</text><text x=\"12\" y=\"35\" font-size=\"13\" fill=\"#222\" stroke=\"none\">v</text><polyline points=\"55,60 150,105 230,150 320,198\" stroke-width=\"2.2\"/><text x=\"70\" y=\"45\" font-size=\"12\" fill=\"#222\" stroke=\"none\">先直线后曲线</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH2-UNITB-06",
+   "no": 6,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch2-unitb",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2021·杭州市西湖高级中学高二月考）如图所示，电阻不计的平行金属导轨与水平面成θ角，导轨与定值电阻R₁和R₂相连，匀强磁场垂直穿过导轨平面。有一导体棒ab，质量为m，其电阻R₀与定值电阻R₁和R₂的阻值均相等，与导轨之间的动摩擦因数为μ。若使导体棒ab沿导轨向上滑动，当上滑的速度为v时，受到的安培力大小为F，此时（　）",
+   "options": [
+    "A. 电阻R₁消耗的热功率为Fv/3",
+    "B. 电阻R₀消耗的热功率为Fv/6",
+    "C. 整个装置因摩擦而消耗的热功率为μmgvcosθ",
+    "D. 整个装置消耗的机械功率为Fv"
+   ],
+   "answer": "C",
+   "analysis": "公式先行：E=BLv，F=BIL，故总焦耳功率P=EI=Fv。R₁、R₂并联后与R₀串联，三者阻值相等，R₁功率为总功率的1/6即Fv/6，R₀功率为2Fv/3。摩擦力f=μmgcosθ，摩擦热功率P_f=fv=μmgvcosθ，C正确。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "安培力功率",
+    "焦耳热功率",
+    "并联电路",
+    "摩擦功率"
+   ],
+   "checkpointTags": [
+    "感应电路的等效与分析",
+    "安培力作用下导体的运动与做功",
+    "单杆切割模型（恒力作用）"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第二章电磁感应（B卷；无答案，自制参考答案）第6题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><text x=\"90\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"90\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"90\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"135\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"135\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"135\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"270\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"270\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"270\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"315\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"315\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"315\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><line x1=\"55\" y1=\"55\" x2=\"330\" y2=\"55\"/><line x1=\"55\" y1=\"185\" x2=\"330\" y2=\"185\"/><line x1=\"190\" y1=\"45\" x2=\"190\" y2=\"195\" stroke-width=\"3\"/><text x=\"178\" y=\"38\" font-size=\"13\" fill=\"#222\" stroke=\"none\">ab</text><text x=\"300\" y=\"40\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B⊥导轨</text><text x=\"70\" y=\"215\" font-size=\"12\" fill=\"#222\" stroke=\"none\">斜面倾角θ，R₁、R₂并联</text><line x1=\"205\" y1=\"120\" x2=\"255\" y2=\"120\"/><path d=\"M247 114 L255 120 L247 126\"/></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH2-UNITB-07",
+   "no": 7,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch2-unitb",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2021·毕节市实验高级中学高二期中）如图所示，平行金属导轨与水平面间的倾角为θ，导轨电阻不计，与阻值为R的定值电阻相连，匀强磁场垂直穿过导轨平面，磁感应强度为B。有一质量为m、长为l的导体棒在ab位置以初速度v沿斜面向上运动，最远到达a′b′处，导体棒向上滑行的最远距离为x。导体棒的电阻也为R，与导轨之间的动摩擦因数为μ，重力加速度为g。在导体棒向上滑动过程中，下列说法错误的是（　）",
+   "options": [
+    "A. 导体棒受到的最大安培力为B²l²v/R",
+    "B. 导体棒损失的机械能为mv²/2-mgxsinθ",
+    "C. 导体棒运动的时间为(2mRv-B²l²x)/[2mgR(sinθ+μcosθ)]",
+    "D. 整个电路产生的焦耳热为mv²/2-mgx(sinθ+μcosθ)"
+   ],
+   "answer": "A",
+   "analysis": "公式先行：E=Blv，I=E/(2R)，F=BIl=B²l²v/(2R)，A错误（即为所选）。其余由能量守恒与动量定理（安培力冲量Blq，q=Blx/(2R)）可得。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "最大安培力",
+    "能量守恒",
+    "动量定理",
+    "感应电荷量"
+   ],
+   "checkpointTags": [
+    "安培力的冲量与动量观点",
+    "感应电荷量",
+    "单杆切割模型（恒力作用）"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第二章电磁感应（B卷；无答案，自制参考答案）第7题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><text x=\"90\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"90\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"90\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"135\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"135\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"135\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"270\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"270\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"270\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"315\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"315\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"315\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><line x1=\"55\" y1=\"55\" x2=\"330\" y2=\"55\"/><line x1=\"55\" y1=\"185\" x2=\"330\" y2=\"185\"/><line x1=\"190\" y1=\"45\" x2=\"190\" y2=\"195\" stroke-width=\"3\"/><text x=\"178\" y=\"38\" font-size=\"13\" fill=\"#222\" stroke=\"none\">ab</text><text x=\"300\" y=\"40\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><text x=\"70\" y=\"215\" font-size=\"12\" fill=\"#222\" stroke=\"none\">斜面倾角θ，上滑最远距离x</text><line x1=\"205\" y1=\"120\" x2=\"255\" y2=\"120\"/><path d=\"M247 114 L255 120 L247 126\"/></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH2-UNITB-08",
+   "no": 8,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch2-unitb",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2021·吉林长春市·高三月考）空间存在一方向与纸面垂直、大小随时间变化的磁场，其边界如图甲中虚线MN所示，一硬质细导线的电阻率为ρ、横截面积为S，将该导线做成边长为a的正方形线框固定在纸面内，虚线MN过正方形线框上下两边的中点。t=0时磁感应强度的方向如图甲所示（向里），磁感应强度B随时间t的变化关系如图乙所示（B由B₀线性减小，t₀时为零，其后反向增大），则在t=0到t=t₁的时间间隔内，下列说法中正确的是（　）",
+   "options": [
+    "A. 线框中的感应电流始终沿顺时针方向",
+    "B. 线框所受安培力的方向始终不变",
+    "C. 线框中的感应电动势大小为B₀a²/(4t₀)",
+    "D. 线框中的感应电流大小为B₀aS/(8t₀ρ)"
+   ],
+   "answer": "AD",
+   "analysis": "公式先行：有效面积a²/2，|ΔB/Δt|=B₀/t₀，E=(a²/2)(B₀/t₀)=B₀a²/(2t₀)，C错误；R=ρ·4a/S，I=E/R=B₀aS/(8t₀ρ)，D正确。磁通量变化方向始终使感应电流顺时针，A正确；B反向后安培力方向改变，B错误。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "B-t图像",
+    "感生电动势",
+    "电阻定律",
+    "安培力方向"
+   ],
+   "checkpointTags": [
+    "Φ-t 与 B-t 图像",
+    "感生电动势与动生电动势",
+    "法拉第电磁感应定律",
+    "安培力的方向——左手定则"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第二章电磁感应（B卷；无答案，自制参考答案）第8题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"55\" y1=\"200\" x2=\"330\" y2=\"200\"/><line x1=\"55\" y1=\"200\" x2=\"55\" y2=\"25\"/><path d=\"M322 194 L330 200 L322 206\"/><path d=\"M49 33 L55 25 L61 33\"/><text x=\"300\" y=\"222\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t</text><text x=\"12\" y=\"35\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><polyline points=\"55,60 200,200 300,235\" stroke-width=\"2.2\"/><text x=\"70\" y=\"45\" font-size=\"12\" fill=\"#222\" stroke=\"none\">B₀→0(t₀)→反向</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH2-UNITB-09",
+   "no": 9,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch2-unitb",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2021·江苏苏州市·高二期中）如图所示，在竖直平面内有一半径为L、圆心为O的半圆形光滑金属导轨CPD，处于磁感应强度为B的匀强磁场中，磁场方向与导轨平面垂直（图中未画出）。CD水平，OP竖直，O、D间用导线连接。一长为L、质量为m、电阻为R的均匀金属棒，能绕水平轴O在竖直平面内自由转动，棒与导轨始终接触良好，不计摩擦及其它电阻，重力加速度为g。若棒以CO处静止释放，第一次到达OP处时的角速度为ω，则下列说法正确的是（　）",
+   "options": [
+    "A. 棒能摆到OD处",
+    "B. 棒第一次到达OP处时，棒中通过的电流为ωBL²/R",
+    "C. 棒第一次到达OP处时，棒受到的安培力的功率为ω²B²L⁴/(4R)",
+    "D. 棒最终会停下，产生的总焦耳热为mgL/2"
+   ],
+   "answer": "CD",
+   "analysis": "公式先行：转动棒E=BL²ω/2，I=E/R=BL²ω/(2R)，B错误；安培力功率P=EI=ω²B²L⁴/(4R)，C正确。有焦耳热损失，不能摆回等高OD处；最终停在OP，重心下降L/2，总焦耳热mgL/2，D正确。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "转动导体棒",
+    "动生电动势",
+    "能量守恒",
+    "焦耳热"
+   ],
+   "checkpointTags": [
+    "导体棒切割磁感线",
+    "感生电动势与动生电动势",
+    "电磁感应中的能量转化"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第二章电磁感应（B卷；无答案，自制参考答案）第9题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"20\" y=\"85\" width=\"92\" height=\"62\" rx=\"6\"/><text x=\"28\" y=\"112\" font-size=\"12\" fill=\"#222\" stroke=\"none\">C—O—D</text><text x=\"28\" y=\"130\" font-size=\"12\" fill=\"#222\" stroke=\"none\">水平直径</text><line x1=\"112\" y1=\"116\" x2=\"135\" y2=\"116\"/><path d=\"M127 110 L135 116 L127 122\"/><rect x=\"135\" y=\"85\" width=\"92\" height=\"62\" rx=\"6\"/><text x=\"143\" y=\"112\" font-size=\"12\" fill=\"#222\" stroke=\"none\">半圆导轨</text><text x=\"143\" y=\"130\" font-size=\"12\" fill=\"#222\" stroke=\"none\">CPD</text><line x1=\"227\" y1=\"116\" x2=\"250\" y2=\"116\"/><path d=\"M242 110 L250 116 L242 122\"/><rect x=\"250\" y=\"85\" width=\"92\" height=\"62\" rx=\"6\"/><text x=\"258\" y=\"112\" font-size=\"12\" fill=\"#222\" stroke=\"none\">金属棒</text><text x=\"258\" y=\"130\" font-size=\"12\" fill=\"#222\" stroke=\"none\">绕O转动</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH2-UNITB-10",
+   "no": 10,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch2-unitb",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2019·湖北省直辖县级行政单位·高二期末）如图所示，用一根粗细均匀的电阻丝制成形状相同、大小不同的甲、乙两个单匝闭合矩形线框。甲对应边的长度是乙的两倍，二者底边距离匀强磁场上边界高度h相同，磁场方向垂直纸面向里，匀强磁场的宽度d足够大。不计空气阻力，适当调整高度h，将二者由静止同时释放，甲进入匀强磁场的整个过程经过了t₁时间，速度恒定，线框中产生的焦耳热为Q₁；乙进入磁场的整个过程经过了t₂时间，线框中产生的焦耳热为Q₂；甲、乙两线框在进入磁场过程中的某时刻所受到的安培力分别是F₁和F₂，线框中感应电动势分别是E₁和E₂，线框在向下运动过程中始终在同一竖直平面内，上下两边始终水平，则以下结论中正确的是（　）",
+   "options": [
+    "A. t₁=t₂",
+    "B. E₁=4E₂",
+    "C. F₁=2F₂",
+    "D. Q₁=4Q₂"
+   ],
+   "answer": "CD",
+   "analysis": "公式先行：匀速进入时mg=B²L²v/R_frame；m∝L、R_frame∝L，故v与尺寸无关，E=BLv∝L，E₁=2E₂；F=mg∝L，F₁=2F₂；进入时间∝框高，t₁=2t₂；Q=mg·框高∝L²，Q₁=4Q₂。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "线框进磁场",
+    "相似线框",
+    "匀速进入",
+    "焦耳热"
+   ],
+   "checkpointTags": [
+    "线框进出磁场问题",
+    "导体棒切割磁感线",
+    "电磁感应中的能量转化"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第二章电磁感应（B卷；无答案，自制参考答案）第10题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><text x=\"90\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"90\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"90\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"135\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"135\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"135\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"270\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"270\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"270\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"315\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"315\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"315\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><line x1=\"55\" y1=\"55\" x2=\"330\" y2=\"55\"/><line x1=\"55\" y1=\"185\" x2=\"330\" y2=\"185\"/><line x1=\"190\" y1=\"45\" x2=\"190\" y2=\"195\" stroke-width=\"3\"/><text x=\"178\" y=\"38\" font-size=\"13\" fill=\"#222\" stroke=\"none\">甲/乙线框</text><text x=\"300\" y=\"40\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B向里</text><text x=\"70\" y=\"215\" font-size=\"12\" fill=\"#222\" stroke=\"none\">甲边长为乙2倍，磁场宽d</text><line x1=\"205\" y1=\"120\" x2=\"255\" y2=\"120\"/><path d=\"M247 114 L255 120 L247 126\"/></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH2-UNITB-11",
+   "no": 11,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch2-unitb",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "实验",
+   "score": 6,
+   "stem": "（2021·湖北荆州市·沙市中学高二期中）图为“研究电磁感应现象”的实验装置，部分导线已连接。（1）用笔画线代替导线将图中未完成的电路连接好________。（2）如果在闭合开关时发现灵敏电流计的指针向右偏了一下，那么闭合开关后，将小线圈迅速插入大线圈的过程中，电流计的指针将向________偏；小线圈插入大线圈后，将滑动变阻器的滑片迅速向右移动时，电流计的指针将向________偏。（均选填“左”或“右”）",
+   "options": [],
+   "answer": "（1）小线圈（原线圈）与电源、开关、滑动变阻器串联成一个回路；大线圈（副线圈）两端接灵敏电流计成另一回路（连线略，文字说明）。（2）右；左",
+   "analysis": "插入小线圈时穿过大线圈磁通量增大方向与闭合开关时相同，指针右偏；滑片右移接入电阻增大，原线圈电流减小，磁通量减小，指针左偏。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "电磁感应实验",
+    "原副线圈",
+    "灵敏电流计",
+    "滑动变阻器"
+   ],
+   "checkpointTags": [
+    "感应电流产生的条件",
+    "互感现象",
+    "楞次定律的应用综合"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第二章电磁感应（B卷；无答案，自制参考答案）第11题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"20\" y=\"85\" width=\"92\" height=\"62\" rx=\"6\"/><text x=\"28\" y=\"112\" font-size=\"12\" fill=\"#222\" stroke=\"none\">电源</text><text x=\"28\" y=\"130\" font-size=\"12\" fill=\"#222\" stroke=\"none\">开关</text><text x=\"28\" y=\"148\" font-size=\"12\" fill=\"#222\" stroke=\"none\">变阻器</text><line x1=\"112\" y1=\"116\" x2=\"135\" y2=\"116\"/><path d=\"M127 110 L135 116 L127 122\"/><rect x=\"135\" y=\"85\" width=\"92\" height=\"62\" rx=\"6\"/><text x=\"143\" y=\"112\" font-size=\"12\" fill=\"#222\" stroke=\"none\">小线圈插入</text><text x=\"143\" y=\"130\" font-size=\"12\" fill=\"#222\" stroke=\"none\">大线圈</text><line x1=\"227\" y1=\"116\" x2=\"250\" y2=\"116\"/><path d=\"M242 110 L250 116 L242 122\"/><rect x=\"250\" y=\"85\" width=\"92\" height=\"62\" rx=\"6\"/><text x=\"258\" y=\"112\" font-size=\"12\" fill=\"#222\" stroke=\"none\">灵敏电流计G</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH2-UNITB-12",
+   "no": 12,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch2-unitb",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "实验",
+   "score": 9,
+   "stem": "（2021·河南省杞县高中高二阶段练习）图1和图2是教材中演示自感现象的两个电路图，L₁和L₂为电感线圈。实验时，断开开关S₁瞬间，灯A₁突然闪亮，随后逐渐变暗；闭合开关S₂，灯A₂逐渐变亮，而另一个相同的灯A₃立即变亮，最终A₂与A₃的亮度相同。（图1：L₁与A₁并联后与电源、S₁串联；图2：L₂与A₂串联的支路和变阻器R与A₃串联的支路并联，再与电源、S₂串联）（1）图1中，闭合S₁，电路稳定后，A₁中电流________（填“大于”“小于”或“等于”）L₁中电流。（2）图2中，变阻器R接入电路的阻值________（填“大于”“小于”或“等于”）L₂的电阻值。（3）图2中，闭合S₂瞬间，L₂中电流________（填“大于”“小于”或“等于”）变阻器R中电流。断开S₂瞬间，灯A₂________（填“会”或“不会”）闪亮。",
+   "options": [],
+   "answer": "（1）小于；（2）等于；（3）小于；不会",
+   "analysis": "断开闪亮说明L₁稳定电流大于A₁电流；A₂、A₃最终等亮说明两支路电阻相等，R等于L₂电阻；闭合瞬间L₂电流为零；断开时L₂电流与A₂原电流相等，不会闪亮。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "自感现象",
+    "通电自感",
+    "断电自感",
+    "电感线圈电阻"
+   ],
+   "checkpointTags": [
+    "自感现象",
+    "通电自感与断电自感",
+    "自感系数与磁场能量"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第二章电磁感应（B卷；无答案，自制参考答案）第12题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"55\" y=\"55\" width=\"250\" height=\"130\"/><rect x=\"140\" y=\"42\" width=\"80\" height=\"26\" fill=\"white\"/><text x=\"148\" y=\"60\" font-size=\"12\" fill=\"#222\" stroke=\"none\">L₁∥A₁</text><rect x=\"140\" y=\"172\" width=\"80\" height=\"26\" fill=\"white\"/><text x=\"148\" y=\"190\" font-size=\"12\" fill=\"#222\" stroke=\"none\">电源E、S₁</text><text x=\"8\" y=\"125\" font-size=\"12\" fill=\"#222\" stroke=\"none\">图1</text><text x=\"308\" y=\"125\" font-size=\"12\" fill=\"#222\" stroke=\"none\">图2:L₂+A₂∥R+A₃</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH2-UNITB-13",
+   "no": 13,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch2-unitb",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "如图甲所示，不计电阻的平行金属导轨竖直放置，导轨间距为L=1m，上端接有电阻R=3Ω，虚线OO′下方是垂直于导轨平面的匀强磁场。现将质量m=0.1kg、电阻r=1Ω的金属杆ab，从OO′上方某处垂直导轨由静止释放，杆下落过程中始终与导轨保持良好接触，杆下落过程中的v-t图像如图乙所示（v先线性增大到1.0m/s，0.1s时进入磁场，其后速度保持1.0m/s）。（取g=10m/s²）求：（1）磁感应强度B的大小；（2）杆在磁场中下落0.1s的过程中，电阻R产生的热量。",
+   "options": [],
+   "answer": "（1）2T；（2）0.075J",
+   "analysis": "公式先行：（1）进入磁场后匀速，mg=B²L²v/(R+r)，代入0.1×10=B²×1²×1.0/(3+1)，解得B=2T。（2）下落距离x=vt=1.0×0.1m=0.1m，总焦耳热Q总=mgx=0.1J，R占3/(3+1)，Q_R=0.075J。自制参考答案，单位齐全。",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "竖直导轨",
+    "v-t图像",
+    "匀速下落",
+    "焦耳热分配"
+   ],
+   "checkpointTags": [
+    "单杆切割模型（恒力作用）",
+    "电磁感应中的图像问题初步",
+    "感应电路的等效与分析"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第二章电磁感应（B卷；无答案，自制参考答案）第13题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"55\" y1=\"200\" x2=\"330\" y2=\"200\"/><line x1=\"55\" y1=\"200\" x2=\"55\" y2=\"25\"/><path d=\"M322 194 L330 200 L322 206\"/><path d=\"M49 33 L55 25 L61 33\"/><text x=\"300\" y=\"222\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t/s</text><text x=\"12\" y=\"35\" font-size=\"13\" fill=\"#222\" stroke=\"none\">v/(m·s⁻¹)</text><polyline points=\"55,200 140,80 320,80\" stroke-width=\"2.2\"/><text x=\"70\" y=\"45\" font-size=\"12\" fill=\"#222\" stroke=\"none\">1.0m/s,0.1s进入</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH2-UNITB-14",
+   "no": 14,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch2-unitb",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "（12分）（2021·绵阳市·四川省绵阳江油中学高二月考）如图所示，电阻不计且足够长的U型金属导轨框架放置在倾角θ=37°的绝缘斜面上，质量m=0.1kg、电阻R=0.4Ω的导体棒ab垂直于导轨放在框架上，整个空间有垂直斜面向下的匀强磁场。导体棒ab光滑，与导轨间无摩擦；框架质量M=0.2kg，宽度l=0.4m，与斜面间的动摩擦因数μ=0.6，与斜面间最大静摩擦力等于滑动摩擦力。g取10m/s²，sin37°=0.6，cos37°=0.8。将框架固定，导体棒从静止开始沿导轨无摩擦下滑，到速度v₁=5m/s的过程中，流过棒的电荷量q=2.875C；到速度v₂=6m/s后，棒一直做匀速直线运动。整个过程中导体棒始终与导轨垂直且接触良好。（1）求匀强磁场的磁感应强度B；（2）求从静止开始下滑到速度v₁=5m/s的过程中，导体棒中产生的热量Q；（3）若框架不固定，求当框架刚开始运动时导体棒的速度v₃。",
+   "options": [],
+   "answer": "（1）0.5T；（2）2.2J；（3）2.4m/s",
+   "analysis": "公式先行：（1）匀速时mg sinθ=B²l²v₂/R，0.1×10×0.6=B²×0.4²×6/0.4，B=0.5T。（2）q=Blx/R得x=qR/(Bl)=5.75m；mgx sinθ=mv₁²/2+Q，Q=0.6×5.75J-1.25J=2.2J。（3）框架刚滑动时Mg sinθ+B²l²v₃/R=μ(M+m)g cosθ，1.2+0.1v₃=1.44，v₃=2.4m/s。自制参考答案，单位齐全。",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "斜面框架",
+    "感应电荷量",
+    "能量守恒",
+    "静摩擦临界"
+   ],
+   "checkpointTags": [
+    "感应电荷量",
+    "单杆切割模型（恒力作用）",
+    "安培力的冲量与动量观点"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第二章电磁感应（B卷；无答案，自制参考答案）第14题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><text x=\"90\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"90\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"90\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"135\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"135\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"135\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"270\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"270\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"270\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"315\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"315\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"315\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><line x1=\"55\" y1=\"55\" x2=\"330\" y2=\"55\"/><line x1=\"55\" y1=\"185\" x2=\"330\" y2=\"185\"/><line x1=\"190\" y1=\"45\" x2=\"190\" y2=\"195\" stroke-width=\"3\"/><text x=\"178\" y=\"38\" font-size=\"13\" fill=\"#222\" stroke=\"none\">ab</text><text x=\"300\" y=\"40\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B⊥斜面向下</text><text x=\"70\" y=\"215\" font-size=\"12\" fill=\"#222\" stroke=\"none\">θ=37°，l=0.4m，框架M</text><line x1=\"205\" y1=\"120\" x2=\"255\" y2=\"120\"/><path d=\"M247 114 L255 120 L247 126\"/></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH2-UNITB-15",
+   "no": 15,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch2-unitb",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "解答",
+   "score": 18,
+   "stem": "（18分）（2019·重庆巴蜀中学高三一模）如图所示，水平面内ab和cd是两条平行放置的足够长直粗糙金属导轨，MN和M′N′是两根用细线连接的金属杆，其质量分别为m和2m，两杆与导轨的动摩擦因数均为μ。开始时水平外力F作用在杆MN上，使两杆以速度v₀水平向右匀速运动。两杆的总电阻为R，导轨间距为d，整个装置处在磁感应强度为B的匀强磁场中，磁场方向与导轨所在平面垂直，导轨电阻可忽略，重力加速度为g。在t=0时刻将细线烧断，保持外力F不变，金属杆和导轨始终接触良好，已知在t=t₀时刻后杆MN速度保持不变，且在0~t₀时间内两杆速度方向始终向右，求：（1）0~t₀时间内任意时刻两杆的加速度大小之比；（2）t₀时刻两杆各自的速度；（3）0~t₀时间内两杆各自的位移。",
+   "options": [],
+   "answer": "（1）a_MN∶a_M′N′=2∶1；（2）v_MN=v₀+4μmgR/(3B²d²)，v_M′N′=v₀-2μmgR/(3B²d²)；（3）见解析",
+   "analysis": "公式先行：初始匀速F=3μmg。设安培力F_A=B²d²(v₁-v₂)/R，则ma₁=F-μmg-F_A，2ma₂=F_A-2μmg，得a₁=-2a₂，大小比2∶1。t₀后两杆加速度为零，F_A=2μmg，v₁-v₂=2μmgR/(B²d²)；又mv₁+2mv₂=3mv₀，解得（2）式。（3）设位移x₁、x₂，由动量关系mx₁+2mx₂=3mv₀t₀，且B²d²(x₁-x₂)/R=2μmg t₀-(2m/3)(v₁-v₂)，故x₁=v₀t₀+(2/3)(x₁-x₂)，x₂=v₀t₀-(1/3)(x₁-x₂)，其中x₁-x₂=[2μmg t₀-4μ m²gR/(3B²d²)]R/(B²d²)。自制参考答案，单位齐全。",
+   "tags": [
+    "选择性必修第二册·第二章 电磁感应",
+    "双杆模型",
+    "安培力",
+    "动量关系",
+    "感应电荷量"
+   ],
+   "checkpointTags": [
+    "双杆模型",
+    "安培力的冲量与动量观点",
+    "感应电荷量"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第二章电磁感应（B卷；无答案，自制参考答案）第15题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><text x=\"90\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"90\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"90\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"135\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"135\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"135\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"270\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"270\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"270\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"315\" y=\"70\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"315\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><text x=\"315\" y=\"160\" font-size=\"16\" fill=\"#222\" stroke=\"none\">×</text><line x1=\"55\" y1=\"55\" x2=\"330\" y2=\"55\"/><line x1=\"55\" y1=\"185\" x2=\"330\" y2=\"185\"/><line x1=\"190\" y1=\"45\" x2=\"190\" y2=\"195\" stroke-width=\"3\"/><text x=\"178\" y=\"38\" font-size=\"13\" fill=\"#222\" stroke=\"none\">MN/M′N′</text><text x=\"300\" y=\"40\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B⊥平面</text><text x=\"70\" y=\"215\" font-size=\"12\" fill=\"#222\" stroke=\"none\">外力F向右，间距d</text><line x1=\"205\" y1=\"120\" x2=\"255\" y2=\"120\"/><path d=\"M247 114 L255 120 L247 126\"/></svg>"
+  }
+ ]
+}

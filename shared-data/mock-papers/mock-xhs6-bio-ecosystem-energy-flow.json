@@ -1,0 +1,302 @@
+{
+ "paper": {
+  "id": "mock-xhs6-bio-ecosystem-energy-flow",
+  "province": "全国",
+  "subject": "生物",
+  "year": 2025,
+  "duration": 30,
+  "totalScore": 20
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS6-BIO-ECOSYSTEM-ENERGY-FLOW-01",
+   "no": 1,
+   "paperId": "mock-xhs6-bio-ecosystem-energy-flow",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "生态系统的能量流动指的是生态系统中能量的输入、传递、转化和散失的过程，下列有关说法正确的是（　）",
+   "options": [
+    "A. 输入生态系统的能量就是生产者积累的有机物的总量",
+    "B. 能量以有机物中化学能的形式在食物链和食物网中传递",
+    "C. 能量沿着食物链逐级递减，营养级越高的生物个体中储存的能量越少",
+    "D. 生态系统中的能量最终都是通过分解者的分解作用，以热能的形式散失"
+   ],
+   "answer": "B",
+   "analysis": "输入能量是生产者固定的太阳能总量而非积累量；逐级递减指营养级整体，个体储存能量不一定少；各营养级呼吸均以热能散失。B正确。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "选择性必修第二册·第三章 生态系统及其稳定性",
+    "能量流动概念",
+    "化学能传递",
+    "逐级递减",
+    "热能散失"
+   ],
+   "checkpointTags": [
+    "能量流动的过程",
+    "能量流动的特点（单向流动、逐级递减）"
+   ],
+   "source": "小题狂练第19期·生态系统的能量流动（无答案，自制参考答案；小红书公开帖）第1题"
+  },
+  {
+   "id": "MOCK-XHS6-BIO-ECOSYSTEM-ENERGY-FLOW-02",
+   "no": 2,
+   "paperId": "mock-xhs6-bio-ecosystem-energy-flow",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "某生态系统的食物链是“草→兔→鹰”，能量流经兔所处营养级的过程如图所示［数字和字母均表示能量值，单位：J/(cm²·a)］：兔摄入量A=100，粪便20，B同化后呼吸散失量D=50，C=30，下一营养级摄入量F=15，分解者利用量E。已知草所处营养级的同化量为500J/(cm²·a)。下列叙述错误的是（　）",
+   "options": [
+    "A. 与圈养兔相比，该生态系统中兔的D值较高",
+    "B. C为兔用于生长、发育和繁殖的能量",
+    "C. 草与兔所处营养级之间的能量传递效率为16%",
+    "D. 呼吸散失量D可通过草的光合作用重新回到该食物链中"
+   ],
+   "answer": "D",
+   "analysis": "兔同化量B=100-20=80，传递效率=80/500=16%；C=80-50=30为生长发育繁殖能量；呼吸散失的热能不能被光合作用重新利用，D错误。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "选择性必修第二册·第三章 生态系统及其稳定性",
+    "能量传递效率计算",
+    "同化量",
+    "呼吸散失",
+    "生长发育繁殖能量"
+   ],
+   "checkpointTags": [
+    "能量传递效率的计算",
+    "能量流动的过程"
+   ],
+   "source": "小题狂练第19期·生态系统的能量流动（无答案，自制参考答案；小红书公开帖）第2题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 290\" width=\"640\" height=\"290\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L8,3 L0,6 Z\" fill=\"#000\"/></marker></defs><text x=\"320\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">兔营养级能量流经</text><line x1=\"140\" y1=\"142\" x2=\"210\" y2=\"142\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><line x1=\"280\" y1=\"142\" x2=\"340\" y2=\"142\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"310\" y=\"138\" font-size=\"13\" text-anchor=\"middle\">30</text><line x1=\"410\" y1=\"142\" x2=\"480\" y2=\"142\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"445\" y=\"138\" font-size=\"13\" text-anchor=\"middle\">15</text><line x1=\"300\" y1=\"120\" x2=\"360\" y2=\"80\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"330\" y=\"96\" font-size=\"13\" text-anchor=\"middle\">50</text><line x1=\"375\" y1=\"165\" x2=\"400\" y2=\"220\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><line x1=\"100\" y1=\"165\" x2=\"340\" y2=\"235\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"220\" y=\"196\" font-size=\"13\" text-anchor=\"middle\">粪便20</text><rect x=\"30\" y=\"120\" width=\"110\" height=\"45\" fill=\"#fff\" stroke=\"#000\"/><text x=\"85\" y=\"147.0\" font-size=\"13\" text-anchor=\"middle\">摄入量A=100</text><rect x=\"210\" y=\"120\" width=\"70\" height=\"45\" fill=\"#fff\" stroke=\"#000\"/><text x=\"245\" y=\"147.0\" font-size=\"13\" text-anchor=\"middle\">B</text><rect x=\"340\" y=\"120\" width=\"70\" height=\"45\" fill=\"#fff\" stroke=\"#000\"/><text x=\"375\" y=\"147.0\" font-size=\"13\" text-anchor=\"middle\">C=30</text><rect x=\"480\" y=\"120\" width=\"130\" height=\"45\" fill=\"#fff\" stroke=\"#000\"/><text x=\"545\" y=\"147.0\" font-size=\"13\" text-anchor=\"middle\">下一营养级摄入F=15</text><rect x=\"340\" y=\"40\" width=\"150\" height=\"40\" fill=\"#fff\" stroke=\"#000\"/><text x=\"415\" y=\"65.0\" font-size=\"13\" text-anchor=\"middle\">呼吸散失量D=50</text><rect x=\"340\" y=\"220\" width=\"150\" height=\"40\" fill=\"#fff\" stroke=\"#000\"/><text x=\"415\" y=\"245.0\" font-size=\"13\" text-anchor=\"middle\">分解者利用量E</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-BIO-ECOSYSTEM-ENERGY-FLOW-03",
+   "no": 3,
+   "paperId": "mock-xhs6-bio-ecosystem-energy-flow",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "如图是某生态系统中两个营养级（甲、乙）的能量流动示意图，其中a~e表示能量值：甲经a流向乙，甲经e、乙经b进行呼吸作用，甲经c、乙经d流向分解者。下列说法正确的是（　）",
+   "options": [
+    "A. 乙用于生长、发育及繁殖等生命活动的能量值可表示为a-b-d",
+    "B. 甲含有的能量是流经该生态系统的总能量",
+    "C. 乙的粪便中的能量包含在c中",
+    "D. 甲的摄入量为e+a+c"
+   ],
+   "answer": "C",
+   "analysis": "a为乙的摄入量，乙同化量还须减去粪便量，故生长发育繁殖能量不等于a-b-d；乙粪便能量属于甲营养级，包含在甲流向分解者的c中，C正确。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "选择性必修第二册·第三章 生态系统及其稳定性",
+    "摄入量与同化量",
+    "粪便能量归属",
+    "营养级能量去向",
+    "分解者"
+   ],
+   "checkpointTags": [
+    "能量流动的过程",
+    "能量传递效率的计算"
+   ],
+   "source": "小题狂练第19期·生态系统的能量流动（无答案，自制参考答案；小红书公开帖）第3题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 290\" width=\"640\" height=\"290\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L8,3 L0,6 Z\" fill=\"#000\"/></marker></defs><text x=\"320\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">甲乙营养级能量流动</text><line x1=\"230\" y1=\"142\" x2=\"400\" y2=\"142\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"315\" y=\"138\" font-size=\"13\" text-anchor=\"middle\">a</text><line x1=\"180\" y1=\"120\" x2=\"280\" y2=\"80\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"230\" y=\"96\" font-size=\"13\" text-anchor=\"middle\">e</text><line x1=\"430\" y1=\"120\" x2=\"340\" y2=\"80\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"385\" y=\"96\" font-size=\"13\" text-anchor=\"middle\">b</text><line x1=\"180\" y1=\"165\" x2=\"280\" y2=\"220\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"230\" y=\"188\" font-size=\"13\" text-anchor=\"middle\">c</text><line x1=\"430\" y1=\"165\" x2=\"340\" y2=\"220\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"385\" y=\"188\" font-size=\"13\" text-anchor=\"middle\">d</text><line x1=\"60\" y1=\"142\" x2=\"150\" y2=\"142\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><line x1=\"480\" y1=\"142\" x2=\"580\" y2=\"142\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><rect x=\"150\" y=\"120\" width=\"80\" height=\"45\" fill=\"#fff\" stroke=\"#000\"/><text x=\"190\" y=\"147.0\" font-size=\"13\" text-anchor=\"middle\">甲</text><rect x=\"400\" y=\"120\" width=\"80\" height=\"45\" fill=\"#fff\" stroke=\"#000\"/><text x=\"440\" y=\"147.0\" font-size=\"13\" text-anchor=\"middle\">乙</text><rect x=\"260\" y=\"40\" width=\"110\" height=\"40\" fill=\"#fff\" stroke=\"#000\"/><text x=\"315\" y=\"65.0\" font-size=\"13\" text-anchor=\"middle\">呼吸作用</text><rect x=\"260\" y=\"220\" width=\"110\" height=\"40\" fill=\"#fff\" stroke=\"#000\"/><text x=\"315\" y=\"245.0\" font-size=\"13\" text-anchor=\"middle\">分解者</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-BIO-ECOSYSTEM-ENERGY-FLOW-04",
+   "no": 4,
+   "paperId": "mock-xhs6-bio-ecosystem-energy-flow",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "某同学绘制了如图所示的能量流动图解（其中W₁为生产者固定的太阳能；生产者能量分为A₁呼吸散失、B₁用于生长发育繁殖、C₁流向分解者，D₁流向初级消费者；初级消费者摄入D₁，能量分为A₂呼吸散失、B₂用于生长发育繁殖、C₂流向分解者，D₂流向下一营养级），下列叙述中正确的是（　）",
+   "options": [
+    "A. 生产者固定的总能量为(A₁+B₁+C₁+A₂+B₂+C₂+D₂)",
+    "B. 由生产者到初级消费者的能量传递效率为D₂/W₁",
+    "C. 初级消费者摄入的能量为(A₂+B₂+C₂)",
+    "D. 图解表明能量流动的特点是单向流动、逐级递减，W₁=D₁+D₂"
+   ],
+   "answer": "C",
+   "analysis": "初级消费者摄入量D₁=A₂+B₂+C₂，C正确；生产者固定总量W₁=A₁+B₁+C₁，A项重复计算了初级消费者部分；传递效率应为初级消费者同化量/W₁。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "选择性必修第二册·第三章 生态系统及其稳定性",
+    "能量图解分析",
+    "摄入量组成",
+    "传递效率",
+    "单向流动"
+   ],
+   "checkpointTags": [
+    "能量流动的过程",
+    "能量传递效率的计算",
+    "能量流动的特点（单向流动、逐级递减）"
+   ],
+   "source": "小题狂练第19期·生态系统的能量流动（无答案，自制参考答案；小红书公开帖）第4题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 250\" width=\"640\" height=\"250\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L8,3 L0,6 Z\" fill=\"#000\"/></marker></defs><text x=\"320\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">生产者与初级消费者能量图解</text><line x1=\"240\" y1=\"145\" x2=\"380\" y2=\"145\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"310\" y=\"141\" font-size=\"13\" text-anchor=\"middle\">D1</text><rect x=\"60\" y=\"90\" width=\"180\" height=\"110\" fill=\"#fff\" stroke=\"#000\"/><text x=\"150\" y=\"126.0\" font-size=\"13\" text-anchor=\"middle\">生产者</text><text x=\"150\" y=\"142.0\" font-size=\"13\" text-anchor=\"middle\">W1固定 A1呼吸</text><text x=\"150\" y=\"158.0\" font-size=\"13\" text-anchor=\"middle\">B1生长 C1分解者</text><text x=\"150\" y=\"174.0\" font-size=\"13\" text-anchor=\"middle\">D1流向初级消费者</text><rect x=\"380\" y=\"90\" width=\"180\" height=\"110\" fill=\"#fff\" stroke=\"#000\"/><text x=\"470\" y=\"126.0\" font-size=\"13\" text-anchor=\"middle\">初级消费者</text><text x=\"470\" y=\"142.0\" font-size=\"13\" text-anchor=\"middle\">摄入D1 A2呼吸</text><text x=\"470\" y=\"158.0\" font-size=\"13\" text-anchor=\"middle\">B2生长 C2分解者</text><text x=\"470\" y=\"174.0\" font-size=\"13\" text-anchor=\"middle\">D2流向下一营养级</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-BIO-ECOSYSTEM-ENERGY-FLOW-06",
+   "no": 6,
+   "paperId": "mock-xhs6-bio-ecosystem-energy-flow",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "如图是某人工湖生态系统中能量流动的部分图解，其中字母表示同化量：浮游植物经a流向浮游动物，浮游动物经c、水草经b、有机物输入经e流向甲种鱼，甲种鱼经d、有机物输入经f流向乙种鱼。下列叙述正确的是（　）",
+   "options": [
+    "A. 浮游动物和鱼类作为消费者，在生态系统中可加快物质和能量的循环",
+    "B. 甲种鱼和乙种鱼之间的能量传递效率为d/(b+c+e)×100%",
+    "C. 向该人工湖中投放的饲料越多，甲种鱼和乙种鱼的数量就越多",
+    "D. 该生态系统中每种生物的能量去向都有呼吸作用散失和流入下一营养级"
+   ],
+   "answer": "B",
+   "analysis": "甲种鱼同化量=b+c+e，乙种鱼从甲种鱼同化的能量为d，传递效率=d/(b+c+e)×100%。能量不能循环；饲料过多会污染水体；最高营养级能量不流入下一营养级。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "选择性必修第二册·第三章 生态系统及其稳定性",
+    "能量传递效率",
+    "同化量",
+    "人工湖生态系统",
+    "能量不循环"
+   ],
+   "checkpointTags": [
+    "能量传递效率的计算",
+    "能量流动与物质循环的关系",
+    "生态系统的组成成分"
+   ],
+   "source": "小题狂练第19期·生态系统的能量流动（无答案，自制参考答案；小红书公开帖）第6题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 250\" width=\"640\" height=\"250\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L8,3 L0,6 Z\" fill=\"#000\"/></marker></defs><text x=\"320\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">人工湖能量流动</text><line x1=\"120\" y1=\"80\" x2=\"390\" y2=\"125\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"255\" y=\"98\" font-size=\"13\" text-anchor=\"middle\">b</text><line x1=\"140\" y1=\"190\" x2=\"210\" y2=\"190\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"175\" y=\"186\" font-size=\"13\" text-anchor=\"middle\">a</text><line x1=\"320\" y1=\"185\" x2=\"390\" y2=\"150\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"355\" y=\"163\" font-size=\"13\" text-anchor=\"middle\">c</text><line x1=\"480\" y1=\"137\" x2=\"540\" y2=\"137\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"510\" y=\"133\" font-size=\"13\" text-anchor=\"middle\">d</text><line x1=\"430\" y1=\"80\" x2=\"425\" y2=\"115\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"427\" y=\"93\" font-size=\"13\" text-anchor=\"middle\">e</text><line x1=\"490\" y1=\"80\" x2=\"560\" y2=\"115\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"525\" y=\"93\" font-size=\"13\" text-anchor=\"middle\">f</text><rect x=\"30\" y=\"60\" width=\"90\" height=\"40\" fill=\"#fff\" stroke=\"#000\"/><text x=\"75\" y=\"85.0\" font-size=\"13\" text-anchor=\"middle\">水草</text><rect x=\"30\" y=\"170\" width=\"110\" height=\"40\" fill=\"#fff\" stroke=\"#000\"/><text x=\"85\" y=\"195.0\" font-size=\"13\" text-anchor=\"middle\">浮游植物</text><rect x=\"210\" y=\"170\" width=\"110\" height=\"40\" fill=\"#fff\" stroke=\"#000\"/><text x=\"265\" y=\"195.0\" font-size=\"13\" text-anchor=\"middle\">浮游动物</text><rect x=\"390\" y=\"115\" width=\"90\" height=\"45\" fill=\"#fff\" stroke=\"#000\"/><text x=\"435\" y=\"142.0\" font-size=\"13\" text-anchor=\"middle\">甲种鱼</text><rect x=\"540\" y=\"115\" width=\"90\" height=\"45\" fill=\"#fff\" stroke=\"#000\"/><text x=\"585\" y=\"142.0\" font-size=\"13\" text-anchor=\"middle\">乙种鱼</text><rect x=\"390\" y=\"40\" width=\"110\" height=\"40\" fill=\"#fff\" stroke=\"#000\"/><text x=\"445\" y=\"65.0\" font-size=\"13\" text-anchor=\"middle\">有机物输入</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-BIO-ECOSYSTEM-ENERGY-FLOW-07",
+   "no": 7,
+   "paperId": "mock-xhs6-bio-ecosystem-energy-flow",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "海水立体养殖中，表层养殖海带等大型藻类，海带下面挂笼养殖滤食小型浮游植物的牡蛎，底层养殖以底栖微藻、生物遗体残骸等为食的海参。某海水立体养殖生态系统的能量流动示意图如图（不考虑未利用），其中A、B表示营养级［图中数值单位为J/(m²·a)］：生产者呼吸7000、流向A3500、流向遗体残骸6000；遗体残骸流向A2500、流向分解者5250；A呼吸4000、流向遗体残骸1500、流向B500；B呼吸250、流向遗体残骸250。下列叙述错误的是（　）",
+   "options": [
+    "A. A和B粪便中的能量被分解者利用时，大部分以热能形式散失",
+    "B. 图中A用于生长、发育和繁殖的能量为500J/(m²·a)",
+    "C. 图中由A到B的能量传递效率约为8.3%",
+    "D. 该海水立体养殖模式增加了流入该生态系统的总能量，提高了能量的利用率"
+   ],
+   "answer": "B",
+   "analysis": "A同化量=3500+2500=6000，用于生长发育繁殖的能量=6000-4000=2000，B错误；A到B传递效率=500/6000≈8.3%。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "选择性必修第二册·第三章 生态系统及其稳定性",
+    "立体养殖",
+    "同化量计算",
+    "传递效率计算",
+    "能量利用率"
+   ],
+   "checkpointTags": [
+    "能量传递效率的计算",
+    "研究能量流动的实践意义",
+    "能量流动的综合计算（至多、至少问题）"
+   ],
+   "source": "小题狂练第19期·生态系统的能量流动（无答案，自制参考答案；小红书公开帖）第7题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 310\" width=\"640\" height=\"310\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L8,3 L0,6 Z\" fill=\"#000\"/></marker></defs><text x=\"320\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">海水立体养殖能量流动</text><line x1=\"140\" y1=\"145\" x2=\"300\" y2=\"145\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"220\" y=\"141\" font-size=\"13\" text-anchor=\"middle\">3500</text><line x1=\"80\" y1=\"130\" x2=\"220\" y2=\"80\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"150\" y=\"101\" font-size=\"13\" text-anchor=\"middle\">7000</text><line x1=\"340\" y1=\"130\" x2=\"320\" y2=\"80\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"330\" y=\"101\" font-size=\"13\" text-anchor=\"middle\">4000</text><line x1=\"90\" y1=\"175\" x2=\"210\" y2=\"230\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"150\" y=\"198\" font-size=\"13\" text-anchor=\"middle\">6000</text><line x1=\"230\" y1=\"230\" x2=\"300\" y2=\"165\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"265\" y=\"193\" font-size=\"13\" text-anchor=\"middle\">2500</text><line x1=\"300\" y1=\"175\" x2=\"240\" y2=\"235\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"270\" y=\"201\" font-size=\"13\" text-anchor=\"middle\">1500</text><line x1=\"340\" y1=\"175\" x2=\"340\" y2=\"230\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"340\" y=\"198\" font-size=\"13\" text-anchor=\"middle\">500</text><line x1=\"380\" y1=\"245\" x2=\"430\" y2=\"245\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"405\" y=\"241\" font-size=\"13\" text-anchor=\"middle\">250</text><line x1=\"430\" y1=\"245\" x2=\"430\" y2=\"70\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"430\" y=\"153\" font-size=\"13\" text-anchor=\"middle\">250</text><line x1=\"180\" y1=\"252\" x2=\"150\" y2=\"252\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"165\" y=\"248\" font-size=\"13\" text-anchor=\"middle\">5250</text><rect x=\"40\" y=\"130\" width=\"100\" height=\"45\" fill=\"#fff\" stroke=\"#000\"/><text x=\"90\" y=\"157.0\" font-size=\"13\" text-anchor=\"middle\">生产者</text><rect x=\"300\" y=\"130\" width=\"80\" height=\"45\" fill=\"#fff\" stroke=\"#000\"/><text x=\"340\" y=\"157.0\" font-size=\"13\" text-anchor=\"middle\">A</text><rect x=\"300\" y=\"230\" width=\"80\" height=\"45\" fill=\"#fff\" stroke=\"#000\"/><text x=\"340\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">B</text><rect x=\"180\" y=\"40\" width=\"160\" height=\"40\" fill=\"#fff\" stroke=\"#000\"/><text x=\"260\" y=\"65.0\" font-size=\"13\" text-anchor=\"middle\">呼吸作用</text><rect x=\"40\" y=\"230\" width=\"110\" height=\"45\" fill=\"#fff\" stroke=\"#000\"/><text x=\"95\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">分解者</text><rect x=\"180\" y=\"230\" width=\"100\" height=\"45\" fill=\"#fff\" stroke=\"#000\"/><text x=\"230\" y=\"257.0\" font-size=\"13\" text-anchor=\"middle\">遗体残骸</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-BIO-ECOSYSTEM-ENERGY-FLOW-08",
+   "no": 8,
+   "paperId": "mock-xhs6-bio-ecosystem-energy-flow",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "研究生态系统的能量流动，生态金字塔是一种直观的表示方式，其可以表示生态系统各营养级之间的某种数值关系。下列相关叙述错误的是（　）",
+   "options": [
+    "A. 数量金字塔呈现倒置的现象可能与生物个体体型的大小有关",
+    "B. 生态金字塔中最底层代表的是生产者，最顶层代表的是分解者",
+    "C. 生物量金字塔出现倒置的原因可能是生产者的生命周期很短",
+    "D. 一般来说，自然生态系统中能量金字塔总是呈上窄下宽的金字塔形"
+   ],
+   "answer": "B",
+   "analysis": "生态金字塔每层代表一个营养级，分解者不包含在内，最顶层为最高营养级消费者，B错误。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "选择性必修第二册·第三章 生态系统及其稳定性",
+    "生态金字塔",
+    "数量金字塔倒置",
+    "生物量金字塔",
+    "能量金字塔"
+   ],
+   "checkpointTags": [
+    "能量金字塔与数量金字塔",
+    "能量流动的特点（单向流动、逐级递减）"
+   ],
+   "source": "小题狂练第19期·生态系统的能量流动（无答案，自制参考答案；小红书公开帖）第8题"
+  },
+  {
+   "id": "MOCK-XHS6-BIO-ECOSYSTEM-ENERGY-FLOW-09",
+   "no": 9,
+   "paperId": "mock-xhs6-bio-ecosystem-energy-flow",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "稻—鱼立体种养方式是以水稻为主体、适量养鱼的生态种养模式，即能通过种养结合，实现一水双用、一田双收。水稻种植与水产养殖协调发展，是一种可复制、可推广的现代农业模式。鱼能摄食害虫虫卵和杂草，其粪便能作为水稻肥料。下列叙述错误的是（　）",
+   "options": [
+    "A. 该种养方式能提高能量利用率",
+    "B. 鱼的粪便主要为水稻的生长提供物质和能量",
+    "C. 鱼的养殖有利于能量更多地流向对人类最有益的部分",
+    "D. 该种养方式能够减少农药和化肥的使用"
+   ],
+   "answer": "B",
+   "analysis": "鱼粪便经分解为水稻提供无机盐等物质，但不能为水稻提供能量，B错误。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "选择性必修第二册·第三章 生态系统及其稳定性",
+    "稻鱼种养",
+    "能量利用率",
+    "粪便肥料",
+    "物质与能量"
+   ],
+   "checkpointTags": [
+    "研究能量流动的实践意义",
+    "生态工程的实例分析",
+    "能量流动与物质循环的关系"
+   ],
+   "source": "小题狂练第19期·生态系统的能量流动（无答案，自制参考答案；小红书公开帖）第9题"
+  },
+  {
+   "id": "MOCK-XHS6-BIO-ECOSYSTEM-ENERGY-FLOW-10",
+   "no": 10,
+   "paperId": "mock-xhs6-bio-ecosystem-energy-flow",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "某地通过新建沼气池和植树造林，构建了新型农业生态系统（如图所示：农作物供人、家禽家畜取食，家禽家畜和林产品供人利用，秸秆、粪便进入沼气池，沼渣沼液作肥料还田，林地为家禽家畜提供饲料）。下列有关叙述正确的是（　）",
+   "options": [
+    "A. 该生态系统中，处于第二营养级的生物有人和家禽、家畜",
+    "B. 该生态系统中，人的作用非常关键，该模式实现了能量的循环利用",
+    "C. 该生态系统的建立，提高了相邻两个营养级之间的能量传递效率",
+    "D. 若沼渣、沼液中含有有机物，这部分有机物可以直接被农作物吸收"
+   ],
+   "answer": "A",
+   "analysis": "人和家禽家畜均可直接以农作物为食，处于第二营养级（人也可处于更高营养级），A正确；能量不能循环利用；该模式提高能量利用率而非传递效率；农作物不能直接吸收有机物。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "选择性必修第二册·第三章 生态系统及其稳定性",
+    "农业生态系统",
+    "营养级",
+    "能量利用率",
+    "沼气池"
+   ],
+   "checkpointTags": [
+    "营养级与食物网分析",
+    "研究能量流动的实践意义",
+    "生态工程的实例分析"
+   ],
+   "source": "小题狂练第19期·生态系统的能量流动（无答案，自制参考答案；小红书公开帖）第10题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 320\" width=\"640\" height=\"320\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L8,3 L0,6 Z\" fill=\"#000\"/></marker></defs><text x=\"320\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">新型农业生态系统</text><line x1=\"470\" y1=\"155\" x2=\"330\" y2=\"155\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><line x1=\"305\" y1=\"140\" x2=\"305\" y2=\"80\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><line x1=\"360\" y1=\"60\" x2=\"520\" y2=\"140\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><line x1=\"510\" y1=\"185\" x2=\"510\" y2=\"240\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"510\" y=\"208\" font-size=\"13\" text-anchor=\"middle\">饲料</text><line x1=\"470\" y1=\"260\" x2=\"350\" y2=\"265\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"410\" y=\"258\" font-size=\"13\" text-anchor=\"middle\">粪便</text><line x1=\"290\" y1=\"250\" x2=\"285\" y2=\"185\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"287\" y=\"213\" font-size=\"13\" text-anchor=\"middle\">燃料</text><line x1=\"320\" y1=\"185\" x2=\"315\" y2=\"250\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"317\" y=\"213\" font-size=\"13\" text-anchor=\"middle\">粪便</text><line x1=\"420\" y1=\"240\" x2=\"330\" y2=\"170\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"375\" y=\"201\" font-size=\"13\" text-anchor=\"middle\">林产品</text><line x1=\"250\" y1=\"255\" x2=\"120\" y2=\"255\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"185\" y=\"251\" font-size=\"13\" text-anchor=\"middle\">沼渣沼液作肥料</text><line x1=\"120\" y1=\"255\" x2=\"120\" y2=\"70\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><line x1=\"120\" y1=\"70\" x2=\"250\" y2=\"60\" stroke=\"#000\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><text x=\"185\" y=\"61\" font-size=\"13\" text-anchor=\"middle\">秸秆</text><rect x=\"250\" y=\"40\" width=\"110\" height=\"40\" fill=\"#fff\" stroke=\"#000\"/><text x=\"305\" y=\"65.0\" font-size=\"13\" text-anchor=\"middle\">农作物</text><rect x=\"250\" y=\"140\" width=\"80\" height=\"45\" fill=\"#fff\" stroke=\"#000\"/><text x=\"290\" y=\"167.0\" font-size=\"13\" text-anchor=\"middle\">人</text><rect x=\"470\" y=\"140\" width=\"120\" height=\"45\" fill=\"#fff\" stroke=\"#000\"/><text x=\"530\" y=\"167.0\" font-size=\"13\" text-anchor=\"middle\">家禽家畜</text><rect x=\"470\" y=\"240\" width=\"80\" height=\"40\" fill=\"#fff\" stroke=\"#000\"/><text x=\"510\" y=\"265.0\" font-size=\"13\" text-anchor=\"middle\">林地</text><rect x=\"250\" y=\"250\" width=\"100\" height=\"40\" fill=\"#fff\" stroke=\"#000\"/><text x=\"300\" y=\"275.0\" font-size=\"13\" text-anchor=\"middle\">沼气池</text></svg>"
+  }
+ ]
+}

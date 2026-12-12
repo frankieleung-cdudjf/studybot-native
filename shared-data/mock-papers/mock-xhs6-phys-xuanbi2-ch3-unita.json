@@ -1,0 +1,452 @@
+{
+ "paper": {
+  "id": "mock-xhs6-phys-xuanbi2-ch3-unita",
+  "province": "全国",
+  "subject": "物理",
+  "year": 2025,
+  "duration": 75,
+  "totalScore": 100
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH3-UNITA-01",
+   "no": 1,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch3-unita",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2021·黄冈中学期末）在小型交流发电机中，矩形金属线圈在匀强磁场中匀速转动，产生的感应电动势与时间呈正弦函数关系，如图所示（e-t图：最大值20V，0.125s时为零，0.250s时完成一个周期）。此线圈与一个R=10Ω的电阻构成闭合电路，电路中的其他电阻不计。下列说法正确的是（　）",
+   "options": [
+    "A. 交变电流的周期为0.125s",
+    "B. 交变电流的频率为8Hz",
+    "C. 交变电流的有效值为√2A",
+    "D. 交变电流的最大值为4A"
+   ],
+   "answer": "C",
+   "analysis": "公式先行：T=0.250s，f=1/T=4Hz；I_m=E_m/R=20V/10Ω=2A，有效值I=I_m/√2=√2A。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "e-t图像",
+    "周期频率",
+    "有效值",
+    "最大值"
+   ],
+   "checkpointTags": [
+    "交变电流的图像",
+    "周期与频率",
+    "有效值的计算",
+    "峰值与瞬时值"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第三章交变电流（A卷；无答案，自制参考答案）第1题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"55\" y1=\"200\" x2=\"330\" y2=\"200\"/><line x1=\"55\" y1=\"200\" x2=\"55\" y2=\"25\"/><path d=\"M322 194 L330 200 L322 206\"/><path d=\"M49 33 L55 25 L61 33\"/><text x=\"300\" y=\"222\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t/s</text><text x=\"12\" y=\"35\" font-size=\"13\" fill=\"#222\" stroke=\"none\">e/V</text><polyline points=\"55,120 110,45 165,120 220,195 275,120 330,45\" stroke-width=\"2.2\"/><text x=\"70\" y=\"45\" font-size=\"12\" fill=\"#222\" stroke=\"none\">Em=20V,T=0.250s</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH3-UNITA-02",
+   "no": 2,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch3-unita",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2020·北京高考）如图所示，理想变压器原线圈接在u=U_m sin(ωt+φ)的交流电源上，副线圈接三个阻值相同的电阻R，不计电表内电阻影响（电路：副线圈两端并联电压表V₁，一只R串联在干路中，其后A₂与一只R串联的支路、开关S与一只R串联的支路、电压表V₂三者并联；原线圈串联电流表A₁）。闭合开关S后（　）",
+   "options": [
+    "A. 电流表A₂的示数减小",
+    "B. 电压表V₁的示数减小",
+    "C. 电压表V₂的示数不变",
+    "D. 电流表A₁的示数不变"
+   ],
+   "answer": "A",
+   "analysis": "副线圈电压由匝数比决定不变，V₁不变；闭合S后并联电阻减小，干路R分压增大，V₂及A₂支路电压减小，A₂示数减小，原线圈电流增大。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "理想变压器",
+    "动态分析",
+    "电表读数",
+    "并联电路"
+   ],
+   "checkpointTags": [
+    "变压器的动态分析",
+    "电压比与电流比",
+    "交变电流的四值辨析与电表读数"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第三章交变电流（A卷；无答案，自制参考答案）第2题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"55\" y=\"55\" width=\"250\" height=\"130\"/><rect x=\"140\" y=\"42\" width=\"80\" height=\"26\" fill=\"white\"/><text x=\"148\" y=\"60\" font-size=\"12\" fill=\"#222\" stroke=\"none\">原线圈A₁</text><rect x=\"140\" y=\"172\" width=\"80\" height=\"26\" fill=\"white\"/><text x=\"148\" y=\"190\" font-size=\"12\" fill=\"#222\" stroke=\"none\">副线圈V₁</text><text x=\"8\" y=\"125\" font-size=\"12\" fill=\"#222\" stroke=\"none\">u</text><text x=\"308\" y=\"125\" font-size=\"12\" fill=\"#222\" stroke=\"none\">R串联+A₂支路∥S支路∥V₂</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH3-UNITA-03",
+   "no": 3,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch3-unita",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "“人工肺ecmo”呼吸机是治疗新冠肺炎重症的重要设备。一呼吸机接在电压随时间变化的规律为U=311sin100πt（V）的交流电源上，正常工作时电流为2.5A，则（　）",
+   "options": [
+    "A. 该交流电的周期为50Hz",
+    "B. 该交流电每秒内电流方向变化50次",
+    "C. 该交流电的最大值为220V",
+    "D. 该呼吸机正常工作时的功率为550W"
+   ],
+   "answer": "D",
+   "analysis": "公式先行：ω=100πrad/s，f=ω/(2π)=50Hz，T=0.02s，方向每秒变化100次；最大值311V，有效值U=311/√2V≈220V，P=UI=220V×2.5A=550W。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "交变电流表达式",
+    "有效值",
+    "电功率",
+    "频率"
+   ],
+   "checkpointTags": [
+    "交变电流的表达式",
+    "周期与频率",
+    "有效值的计算"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第三章交变电流（A卷；无答案，自制参考答案）第3题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"55\" y1=\"200\" x2=\"330\" y2=\"200\"/><line x1=\"55\" y1=\"200\" x2=\"55\" y2=\"25\"/><path d=\"M322 194 L330 200 L322 206\"/><path d=\"M49 33 L55 25 L61 33\"/><text x=\"300\" y=\"222\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t</text><text x=\"12\" y=\"35\" font-size=\"13\" fill=\"#222\" stroke=\"none\">U</text><polyline points=\"55,120 120,40 185,120 250,200 315,120\" stroke-width=\"2.2\"/><text x=\"70\" y=\"45\" font-size=\"12\" fill=\"#222\" stroke=\"none\">311sin100πt V</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH3-UNITA-04",
+   "no": 4,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch3-unita",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2021·广西桂林市、贺州市期末联考）交变电流电压的有效值为6V，它和电阻R₁、R₂及电容器C、电压表一起连接成如图所示的电路（各元件均并联在交流电源两端，电压表测电源电压），图中电压表的读数为U₁，为了保证电容器C不被击穿，电容器的耐压值为U₂，电容器在电路中正常工作，则（　）",
+   "options": [
+    "A. U₁=6√2V，U₂=6V",
+    "B. U₁=6V，U₂=3√2V",
+    "C. U₁=6√2V，U₂≥6V",
+    "D. U₁=6V，U₂≥6√2V"
+   ],
+   "answer": "D",
+   "analysis": "电压表测有效值U₁=6V；电容器耐压须不小于电压最大值6√2V。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "电压表读数",
+    "电容器耐压",
+    "有效值",
+    "最大值"
+   ],
+   "checkpointTags": [
+    "有效值的定义",
+    "峰值与瞬时值",
+    "电容器的击穿电压与额定电压",
+    "交变电流的四值辨析与电表读数"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第三章交变电流（A卷；无答案，自制参考答案）第4题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"55\" y=\"55\" width=\"250\" height=\"130\"/><rect x=\"140\" y=\"42\" width=\"80\" height=\"26\" fill=\"white\"/><text x=\"148\" y=\"60\" font-size=\"12\" fill=\"#222\" stroke=\"none\">交流电源</text><rect x=\"140\" y=\"172\" width=\"80\" height=\"26\" fill=\"white\"/><text x=\"148\" y=\"190\" font-size=\"12\" fill=\"#222\" stroke=\"none\">R₂∥C∥R₁</text><text x=\"8\" y=\"125\" font-size=\"12\" fill=\"#222\" stroke=\"none\">电压表V</text><text x=\"308\" y=\"125\" font-size=\"12\" fill=\"#222\" stroke=\"none\">有效值6V</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH3-UNITA-05",
+   "no": 5,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch3-unita",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2021济南期末考试）小一般发电机组输出的电压在十千伏上下，不符合远距离输电的要求。要在发电站内用升压变压器，升压到几百千伏后再向远距离输电。到达几百公里甚至几千公里之外的用电区之后，再经“一次高压变电站”、“二次变电站”降压。已知经低压变电站降压变压器（可视为理想变压器）后供给某小区居民的交流电u=220√2sin100πtV，该变压器原、副线圈匝数比为50∶1，则（　）",
+   "options": [
+    "A. 原线圈上的电压为11000√2V",
+    "B. 原线圈中电流的频率是100Hz",
+    "C. 原线圈使用的导线应该比副线圈的要粗",
+    "D. 采用高压输电有利于减少输电线路中的损耗"
+   ],
+   "answer": "D",
+   "analysis": "公式先行：副线圈电压有效值220V，原线圈电压有效值U₁=50×220V=11000V；频率50Hz不变；原线圈电流小，导线可较细；高压输电减小线路损耗，D正确。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "远距离输电",
+    "降压变压器",
+    "匝数比",
+    "输电损耗"
+   ],
+   "checkpointTags": [
+    "降低输电损耗的途径",
+    "电压比与电流比",
+    "远距离输电的模型与计算"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第三章交变电流（A卷；无答案，自制参考答案）第5题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"20\" y=\"85\" width=\"92\" height=\"62\" rx=\"6\"/><text x=\"28\" y=\"112\" font-size=\"12\" fill=\"#222\" stroke=\"none\">发电机</text><text x=\"28\" y=\"130\" font-size=\"12\" fill=\"#222\" stroke=\"none\">升压</text><line x1=\"112\" y1=\"116\" x2=\"135\" y2=\"116\"/><path d=\"M127 110 L135 116 L127 122\"/><rect x=\"135\" y=\"85\" width=\"92\" height=\"62\" rx=\"6\"/><text x=\"143\" y=\"112\" font-size=\"12\" fill=\"#222\" stroke=\"none\">输电线</text><text x=\"143\" y=\"130\" font-size=\"12\" fill=\"#222\" stroke=\"none\">高压</text><line x1=\"227\" y1=\"116\" x2=\"250\" y2=\"116\"/><path d=\"M242 110 L250 116 L242 122\"/><rect x=\"250\" y=\"85\" width=\"92\" height=\"62\" rx=\"6\"/><text x=\"258\" y=\"112\" font-size=\"12\" fill=\"#222\" stroke=\"none\">降压变压器</text><text x=\"258\" y=\"130\" font-size=\"12\" fill=\"#222\" stroke=\"none\">50∶1</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH3-UNITA-07",
+   "no": 7,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch3-unita",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2021·资阳模拟）一个单匝矩形线框的面积为S，在磁感应强度为B的匀强磁场中，从线圈平面与磁场垂直的位置开始计时，转速为n转/秒，则（　）",
+   "options": [
+    "A. 线框交变电动势的最大值为nπBS",
+    "B. 线框交变电动势的有效值为√2nπBS",
+    "C. 从开始转动经过1/4周期，线框中的平均感应电动势为2nBS",
+    "D. 感应电动势瞬时值为e=√2nπBSsin2nπt"
+   ],
+   "answer": "B",
+   "analysis": "公式先行：ω=2πn，E_m=BSω=2πnBS，有效值E=E_m/√2=√2πnBS，B正确；平均电动势E平均=ΔΦ/(T/4)=4nBS；瞬时值e=2πnBS·sin2πnt。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "单匝线框",
+    "最大值",
+    "有效值",
+    "平均电动势"
+   ],
+   "checkpointTags": [
+    "交变电流的表达式",
+    "中性面与峰值面",
+    "平均值与电荷量",
+    "有效值的计算"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第三章交变电流（A卷；无答案，自制参考答案）第7题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><ellipse cx=\"180\" cy=\"60\" rx=\"55\" ry=\"16\"/><line x1=\"125\" y1=\"60\" x2=\"125\" y2=\"180\"/><line x1=\"235\" y1=\"60\" x2=\"235\" y2=\"180\"/><ellipse cx=\"180\" cy=\"180\" rx=\"55\" ry=\"16\"/><path d=\"M118 90 Q180 112 242 90\"/><path d=\"M118 120 Q180 142 242 120\"/><path d=\"M118 150 Q180 172 242 150\"/><text x=\"20\" y=\"60\" font-size=\"12\" fill=\"#222\" stroke=\"none\">单匝线框</text><text x=\"20\" y=\"88\" font-size=\"12\" fill=\"#222\" stroke=\"none\">面积S</text><text x=\"20\" y=\"116\" font-size=\"12\" fill=\"#222\" stroke=\"none\">转速n转/秒</text><text x=\"20\" y=\"144\" font-size=\"12\" fill=\"#222\" stroke=\"none\">磁场B</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH3-UNITA-08",
+   "no": 8,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch3-unita",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "一个矩形线圈在匀强磁场中转动，产生的感应电动势e=220√2sin100πtV，则（　）",
+   "options": [
+    "A. 交流电的频率是100πHz",
+    "B. t=0时，线圈位于中性面",
+    "C. 交流电的周期是0.02s",
+    "D. t=0.05s时，e有最大值"
+   ],
+   "answer": "BC",
+   "analysis": "公式先行：ω=100πrad/s，f=50Hz，T=0.02s；t=0时e=0，线圈在中性面；t=0.05s=2.5T，e=0。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "中性面",
+    "周期频率",
+    "瞬时值",
+    "交变电动势"
+   ],
+   "checkpointTags": [
+    "中性面与峰值面",
+    "周期与频率",
+    "交变电流的表达式"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第三章交变电流（A卷；无答案，自制参考答案）第8题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"55\" y1=\"200\" x2=\"330\" y2=\"200\"/><line x1=\"55\" y1=\"200\" x2=\"55\" y2=\"25\"/><path d=\"M322 194 L330 200 L322 206\"/><path d=\"M49 33 L55 25 L61 33\"/><text x=\"300\" y=\"222\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t</text><text x=\"12\" y=\"35\" font-size=\"13\" fill=\"#222\" stroke=\"none\">e</text><polyline points=\"55,120 120,40 185,120 250,200 315,120\" stroke-width=\"2.2\"/><text x=\"70\" y=\"45\" font-size=\"12\" fill=\"#222\" stroke=\"none\">220√2sin100πt V</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH3-UNITA-09",
+   "no": 9,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch3-unita",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2020·济南期末考试）（多选）如图所示，甲是远距离输电线路的示意图，乙是发电机输出电压随时间变化的图像（u-t图最大值500V，周期0.02s），则（　）",
+   "options": [
+    "A. 发电机输出交流电的电压有效值是500V",
+    "B. 用户用电器上交流电的频率是50Hz",
+    "C. 输电线的电流只由降压变压器原、副线圈的匝数比决定",
+    "D. 保持升压变压器原线圈匝数不变，增加副线圈匝数，可减少输电线上损失的功率"
+   ],
+   "answer": "BD",
+   "analysis": "公式先行：T=0.02s，f=50Hz，变压器不改变频率；有效值500/√2V≠500V；输电电流还与负载功率有关；增大升压比提高输电电压、减小电流，线路损耗P损=I²R减小。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "远距离输电",
+    "u-t图像",
+    "频率",
+    "线路损耗"
+   ],
+   "checkpointTags": [
+    "输电线上的功率损失",
+    "降低输电损耗的途径",
+    "交变电流的图像"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第三章交变电流（A卷；无答案，自制参考答案）第9题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"55\" y1=\"200\" x2=\"330\" y2=\"200\"/><line x1=\"55\" y1=\"200\" x2=\"55\" y2=\"25\"/><path d=\"M322 194 L330 200 L322 206\"/><path d=\"M49 33 L55 25 L61 33\"/><text x=\"300\" y=\"222\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t/s</text><text x=\"12\" y=\"35\" font-size=\"13\" fill=\"#222\" stroke=\"none\">u/V</text><polyline points=\"55,120 120,40 185,120 250,200 315,120\" stroke-width=\"2.2\"/><text x=\"70\" y=\"45\" font-size=\"12\" fill=\"#222\" stroke=\"none\">Um=500V,T=0.02s</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH3-UNITA-10",
+   "no": 10,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch3-unita",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2021·佛山高二检测）如图所示是一远距离输电的示意图，图中变压器均为理想变压器，输电导线的总电阻为R。则下列关系式正确的是（　）（发电机接变压器①原线圈n₁，电压U₁、电流I₁、功率P₁；①副线圈n₂，电压U₂、电流I₂、功率P₂；经输电线电阻R后到变压器②原线圈n₃，电压U₃、电流I₃、功率P₃；②副线圈n₄接用户，电压U₄、电流I₄、功率P₄）",
+   "options": [
+    "A. 输电导线中的电流为I₂=P₁/U₂",
+    "B. 输电导线上损失的功率ΔP=(U₂-U₃)I₃",
+    "C. 两变压器线圈匝数比满足n₃/n₄>n₁/n₂",
+    "D. 变压器①的输出电流I₂和变压器②的输入电流I₃的关系满足I₂>I₃"
+   ],
+   "answer": "ABC",
+   "analysis": "公式先行：P₂=P₁，I₂=P₂/U₂，A正确；ΔP=(U₂-U₃)I₂且I₂=I₃（串联），B正确、D错误；①升压n₁/n₂<1，②降压n₃/n₄>1，C正确。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "远距离输电模型",
+    "功率损失",
+    "匝数比",
+    "理想变压器"
+   ],
+   "checkpointTags": [
+    "远距离输电的模型与计算",
+    "输电线上的功率损失",
+    "变压器的功率关系与多副线圈"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第三章交变电流（A卷；无答案，自制参考答案）第10题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"20\" y=\"85\" width=\"92\" height=\"62\" rx=\"6\"/><text x=\"28\" y=\"112\" font-size=\"12\" fill=\"#222\" stroke=\"none\">发电机</text><text x=\"28\" y=\"130\" font-size=\"12\" fill=\"#222\" stroke=\"none\">变压器①</text><line x1=\"112\" y1=\"116\" x2=\"135\" y2=\"116\"/><path d=\"M127 110 L135 116 L127 122\"/><rect x=\"135\" y=\"85\" width=\"92\" height=\"62\" rx=\"6\"/><text x=\"143\" y=\"112\" font-size=\"12\" fill=\"#222\" stroke=\"none\">输电线电阻R</text><line x1=\"227\" y1=\"116\" x2=\"250\" y2=\"116\"/><path d=\"M242 110 L250 116 L242 122\"/><rect x=\"250\" y=\"85\" width=\"92\" height=\"62\" rx=\"6\"/><text x=\"258\" y=\"112\" font-size=\"12\" fill=\"#222\" stroke=\"none\">变压器②</text><text x=\"258\" y=\"130\" font-size=\"12\" fill=\"#222\" stroke=\"none\">用户</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH3-UNITA-11",
+   "no": 11,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch3-unita",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "实验",
+   "score": 6,
+   "stem": "在“探究变压器原、副线圈电压与匝数的关系”的实验中：（1）下列仪器中不需要的是________。（A.干电池；B.条形磁铁；C.学生电源；D.多用电表）（2）实验时，原线圈接在电源上，用多用电表测量副线圈的电压，下列操作正确的是________。A.原线圈接直流电压，电表用直流电压挡；B.原线圈接直流电压，电表用交流电压挡；C.原线圈接交流电压，电表用交流电压挡；D.原线圈接交流电压，电表用直流电压挡（3）若某次实验中用匝数N₁=400、N₂=800的变压器，测得的电压分别为U₁=3.6V、U₂=8.2V，据此可知________（选填“N₁”或“N₂”）是原线圈匝数，电压比与匝数比不相等，可能的原因是________________。",
+   "options": [],
+   "answer": "（1）A、B；（2）C；（3）N₁；变压器不是理想变压器，存在漏磁、铁芯发热和线圈电阻等损耗（及测量误差）",
+   "analysis": "变压器需交流电源与交流电压测量，不需干电池和条形磁铁；副线圈电压高于原线圈，为升压，原线圈匝数较少即N₁。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "变压器实验",
+    "学生电源",
+    "多用电表",
+    "漏磁损耗"
+   ],
+   "checkpointTags": [
+    "变压器的构造与原理",
+    "电压比与电流比",
+    "交变电流的四值辨析与电表读数"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第三章交变电流（A卷；无答案，自制参考答案）第11题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"20\" y=\"85\" width=\"92\" height=\"62\" rx=\"6\"/><text x=\"28\" y=\"112\" font-size=\"12\" fill=\"#222\" stroke=\"none\">A干电池</text><text x=\"28\" y=\"130\" font-size=\"12\" fill=\"#222\" stroke=\"none\">B磁铁</text><line x1=\"112\" y1=\"116\" x2=\"135\" y2=\"116\"/><path d=\"M127 110 L135 116 L127 122\"/><rect x=\"135\" y=\"85\" width=\"92\" height=\"62\" rx=\"6\"/><text x=\"143\" y=\"112\" font-size=\"12\" fill=\"#222\" stroke=\"none\">C学生电源</text><line x1=\"227\" y1=\"116\" x2=\"250\" y2=\"116\"/><path d=\"M242 110 L250 116 L242 122\"/><rect x=\"250\" y=\"85\" width=\"92\" height=\"62\" rx=\"6\"/><text x=\"258\" y=\"112\" font-size=\"12\" fill=\"#222\" stroke=\"none\">D多用电表</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH3-UNITA-12",
+   "no": 12,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch3-unita",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "实验",
+   "score": 9,
+   "stem": "（2022·北京一七一中高三阶段练习）在“探究变压器线圈两端的电压和匝数的关系”实验中，可拆变压器如图所示（两线圈接线柱分别标0、2、8、14和0、1、4，单位为百匝）。（1）观察变压器的铁芯，它的结构和材料是：________；A.整块硅钢铁芯；B.整块不锈钢铁芯；C.绝缘的铜片叠成；D.绝缘的硅钢片叠成（2）观察两个线圈的导线，发现粗细不同，导线粗的线圈匝数________；（填“多”或“少”）（3）以下给出的器材中，本实验需要用到的是________；（填字母）A.干电池；B.学生电源；C.实验室用电压表；D.多用电表（4）为了保证安全，低压交流电源的电压不要超过________；（填字母）A.2V；B.12V；C.50V（5）在实际实验中将电源接在原线圈的“0”和“8”两个接线柱之间，用电表测得副线圈的“0”和“4”两个接线柱之间的电压为3.0V，则原线的输入电压可能为________；（填字母）A.1.5V；B.6.0V；C.7.0V（6）理想变压器是一种理想化模型。如图所示，心电图仪的输出部分可以等效为交流电源和定值电阻R₀串联，与一理想变压器的原线圈连接，一可变电阻R与该变压器的副线圈连接，原副线圈的匝数分别为n₁、n₂。在交流电源的电压有效值U₀不变的情况下，在调节可变电阻R的过程中，当R/R₀=________时，R获得的功率最大。",
+   "options": [],
+   "answer": "（1）D；（2）少；（3）B、D；（4）B；（5）C；（6）(n₂/n₁)²",
+   "analysis": "铁芯由绝缘硅钢片叠成减小涡流；粗导线用于电流较大的低压侧，匝数少；需低压交流电源（不超过12V）和多用电表交流电压挡；副原匝数比1∶2，理想原电压6.0V，实际有损耗故大于6.0V，选7.0V；等效电阻R′=(n₁/n₂)²R=R₀时功率最大，R/R₀=(n₂/n₁)²。自制参考答案。",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "可拆变压器",
+    "硅钢片铁芯",
+    "等效电阻",
+    "最大功率"
+   ],
+   "checkpointTags": [
+    "变压器的构造与原理",
+    "电压比与电流比",
+    "变压器的功率关系与多副线圈"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第三章交变电流（A卷；无答案，自制参考答案）第12题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"55\" y=\"55\" width=\"250\" height=\"130\"/><rect x=\"140\" y=\"42\" width=\"80\" height=\"26\" fill=\"white\"/><text x=\"148\" y=\"60\" font-size=\"12\" fill=\"#222\" stroke=\"none\">原线圈n₁</text><rect x=\"140\" y=\"172\" width=\"80\" height=\"26\" fill=\"white\"/><text x=\"148\" y=\"190\" font-size=\"12\" fill=\"#222\" stroke=\"none\">副线圈n₂接R</text><text x=\"8\" y=\"125\" font-size=\"12\" fill=\"#222\" stroke=\"none\">U₀串R₀</text><text x=\"308\" y=\"125\" font-size=\"12\" fill=\"#222\" stroke=\"none\">可拆变压器</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH3-UNITA-13",
+   "no": 13,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch3-unita",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "（12分）（2021·山东·济南市天桥区黄河双语实验学校高二阶段练习）如图为小型旋转电枢式交流发电机的原理图，其矩形线圈在匀强磁场中绕垂直于磁场方向的固定轴OO′匀速转动，转动的角速度ω=20rad/s，线圈的匝数N=10匝、电阻r=1Ω，线圈所围面积S=0.2m²。线圈的两端经滑环和电刷与阻值R=9Ω的电阻相连，匀强磁场的磁感应强度B=3T。在t=0时刻，线圈平面与磁场方向平行，则：（1）从图示位置开始计时，写出通过R的电流的瞬时表达式；（2）在线圈转动1分钟的过程中，电阻R产生的焦耳热是多少？（结果保留两位有效数字）",
+   "options": [],
+   "answer": "（1）i=12cos20t（A）；（2）3.9×10⁴J",
+   "analysis": "公式先行：（1）E_m=NBSω=10×3×0.2×20V=120V，t=0时电动势最大，e=120cos20t（V），i=e/(R+r)=12cos20t（A）。（2）电流有效值I=12/√2A，Q=I²Rt=(72A²)×9Ω×60s=38880J≈3.9×10⁴J。自制参考答案，单位齐全。",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "交流发电机",
+    "瞬时表达式",
+    "焦耳热",
+    "有效值"
+   ],
+   "checkpointTags": [
+    "交变电流的产生原理",
+    "交变电流的表达式",
+    "有效值的计算"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第三章交变电流（A卷；无答案，自制参考答案）第13题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><ellipse cx=\"180\" cy=\"60\" rx=\"55\" ry=\"16\"/><line x1=\"125\" y1=\"60\" x2=\"125\" y2=\"180\"/><line x1=\"235\" y1=\"60\" x2=\"235\" y2=\"180\"/><ellipse cx=\"180\" cy=\"180\" rx=\"55\" ry=\"16\"/><path d=\"M118 90 Q180 112 242 90\"/><path d=\"M118 120 Q180 142 242 120\"/><path d=\"M118 150 Q180 172 242 150\"/><text x=\"20\" y=\"60\" font-size=\"12\" fill=\"#222\" stroke=\"none\">线圈N=10匝</text><text x=\"20\" y=\"88\" font-size=\"12\" fill=\"#222\" stroke=\"none\">ω=20rad/s</text><text x=\"20\" y=\"116\" font-size=\"12\" fill=\"#222\" stroke=\"none\">B=3T</text><text x=\"20\" y=\"144\" font-size=\"12\" fill=\"#222\" stroke=\"none\">外接R=9Ω</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH3-UNITA-14",
+   "no": 14,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch3-unita",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "（12分）水力发电的基本原理就是将水流的机械能（主要指重力势能）转化为电能。某小型水力发电站水的流量为Q=5m³/s（流量是指流体在单位时间内流过某一横截面的体积），落差为h=10m，发电机（内阻不计）的输出电压为U₁=250V，输电线总电阻为r=4Ω，为了减小损耗采用了高压输电。在发电机处安装升压变压器，而在用户处安装降压变压器，其中n₃∶n₄=190∶11，用户获得的电压U₄=220V，用户获得的功率P₄=1.9×10⁵W，若不计变压器损失的能量，已知水的密度为ρ=1×10³kg/m³、重力加速度g取10m/s²。求：（1）高压输电线中的电流强度I₂；（2）升压变压器原、副线圈的匝数比n₁∶n₂；（3）该发电站将水能转化为电能的效率η。",
+   "options": [],
+   "answer": "（1）50A；（2）1∶16；（3）40%",
+   "analysis": "公式先行：（1）U₃=(n₃/n₄)U₄=(190/11)×220V=3800V，I₂=P₄/U₃=1.9×10⁵W/3800V=50A。（2）U₂=U₃+I₂r=3800V+50A×4Ω=4000V，n₁∶n₂=U₁∶U₂=250∶4000=1∶16。（3）发电机输出功率P₁=P₄+I₂²r=2.0×10⁵W，水流功率P水=ρQgh=1×10³×5×10×10W=5×10⁵W，η=P₁/P水=40%。自制参考答案，单位齐全。",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "水力发电",
+    "高压输电",
+    "匝数比",
+    "发电效率"
+   ],
+   "checkpointTags": [
+    "远距离输电的模型与计算",
+    "输电线上的功率损失",
+    "电压比与电流比"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第三章交变电流（A卷；无答案，自制参考答案）第14题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"20\" y=\"85\" width=\"92\" height=\"62\" rx=\"6\"/><text x=\"28\" y=\"112\" font-size=\"12\" fill=\"#222\" stroke=\"none\">发电机U₁=250V</text><text x=\"28\" y=\"130\" font-size=\"12\" fill=\"#222\" stroke=\"none\">升压</text><line x1=\"112\" y1=\"116\" x2=\"135\" y2=\"116\"/><path d=\"M127 110 L135 116 L127 122\"/><rect x=\"135\" y=\"85\" width=\"92\" height=\"62\" rx=\"6\"/><text x=\"143\" y=\"112\" font-size=\"12\" fill=\"#222\" stroke=\"none\">输电线r=4Ω</text><line x1=\"227\" y1=\"116\" x2=\"250\" y2=\"116\"/><path d=\"M242 110 L250 116 L242 122\"/><rect x=\"250\" y=\"85\" width=\"92\" height=\"62\" rx=\"6\"/><text x=\"258\" y=\"112\" font-size=\"12\" fill=\"#222\" stroke=\"none\">降压190∶11</text><text x=\"258\" y=\"130\" font-size=\"12\" fill=\"#222\" stroke=\"none\">用户220V</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-PHYS-XUANBI2-CH3-UNITA-15",
+   "no": 15,
+   "paperId": "mock-xhs6-phys-xuanbi2-ch3-unita",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2025,
+   "type": "解答",
+   "score": 18,
+   "stem": "（18分）如图为一个小型交流发电机的原理图，其矩形线圈的面积为S，共有n匝，线圈总电阻为r，可绕与磁场方向垂直的固定对称轴OO′转动，线圈处于磁感应强度为B的匀强磁场中，线圈在转动时可以通过滑环和电刷保持与外电路电阻R的连接。在外力作用下线圈以恒定的角速度ω绕轴OO′匀速转动（不计转动轴及滑环与电刷的摩擦）。（1）推导发电机线圈产生的感应电动势最大值的表达式E_m=nBSω；（2）求线圈从图示位置转过90°时电流表的示数；（3）求线圈转动N周过程中发电机线圈电阻r产生的焦耳热。",
+   "options": [],
+   "answer": "（2）nBSω/[√2(R+r)]；（3）πNn²B²S²ωr/(R+r)²",
+   "analysis": "公式先行：（1）磁通量Φ=nBS·sinωt（以图示位置为计时起点），e=-dΦ/dt，最大值E_m=nBSω。（2）电流表示数为有效值I=E_m/[√2(R+r)]=nBSω/[√2(R+r)]。（3）转动N周时间t=2πN/ω，Q=I²rt=πNn²B²S²ωr/(R+r)²。自制参考答案，单位齐全。",
+   "tags": [
+    "选择性必修第二册·第三章 交变电流",
+    "交流发电机推导",
+    "电流表有效值",
+    "焦耳热",
+    "滑环电刷"
+   ],
+   "checkpointTags": [
+    "交变电流的产生原理",
+    "有效值的计算",
+    "交变电流的四值辨析与电表读数"
+   ],
+   "source": "2025人教版高中物理选必二单元卷·第三章交变电流（A卷；无答案，自制参考答案）第15题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><ellipse cx=\"180\" cy=\"60\" rx=\"55\" ry=\"16\"/><line x1=\"125\" y1=\"60\" x2=\"125\" y2=\"180\"/><line x1=\"235\" y1=\"60\" x2=\"235\" y2=\"180\"/><ellipse cx=\"180\" cy=\"180\" rx=\"55\" ry=\"16\"/><path d=\"M118 90 Q180 112 242 90\"/><path d=\"M118 120 Q180 142 242 120\"/><path d=\"M118 150 Q180 172 242 150\"/><text x=\"20\" y=\"60\" font-size=\"12\" fill=\"#222\" stroke=\"none\">线圈n匝面积S</text><text x=\"20\" y=\"88\" font-size=\"12\" fill=\"#222\" stroke=\"none\">轴OO′</text><text x=\"20\" y=\"116\" font-size=\"12\" fill=\"#222\" stroke=\"none\">B匀强磁场</text><text x=\"20\" y=\"144\" font-size=\"12\" fill=\"#222\" stroke=\"none\">外接R、电流表</text></svg>"
+  }
+ ]
+}

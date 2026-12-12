@@ -1,0 +1,1513 @@
+{
+ "paper": {
+  "id": "mock-xhs6-math-bixiu1-ch4-zonghe",
+  "province": "全国",
+  "subject": "数学",
+  "year": 2026,
+  "duration": 120,
+  "totalScore": 150
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-01",
+   "no": 1,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "若 a=√3，b=2^2.1，c=log₂0.3，则（　）",
+   "options": [
+    "A. a<c<b",
+    "B. c<a<b",
+    "C. c<b<a",
+    "D. b<a<c"
+   ],
+   "answer": "B",
+   "analysis": "b=2^2.1>2²=4>√3=a>0，c=log₂0.3<0，故 c<a<b。故选 B。（原参考答案，下同）",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "比较大小",
+    "指数幂",
+    "对数",
+    "中间量"
+   ],
+   "checkpointTags": [
+    "指数型函数比较大小",
+    "对数型函数比较大小",
+    "比较两数（式）大小（作差法、作商法）"
+   ],
+   "source": "数学必修一第四章综合测试第1题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-02",
+   "no": 2,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "下列函数与 y=∛(x³) 是相等函数的是（　）",
+   "options": [
+    "A. y=√(x²)",
+    "B. y=x²/x",
+    "C. y=a^(log_a x)（a>0 且 a≠1）",
+    "D. y=log_a(a^x)（a>0 且 a≠1）"
+   ],
+   "answer": "D",
+   "analysis": "y=∛(x³)=x，定义域为 R。A 为 |x|；B 定义域 x≠0；C 定义域 x>0；D 为 x 且定义域为 R。故选 D。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "相等函数",
+    "定义域",
+    "对应关系",
+    "对数恒等式"
+   ],
+   "checkpointTags": [
+    "同一函数的判断",
+    "函数的定义与三要素",
+    "对数与指数的互化综合"
+   ],
+   "source": "数学必修一第四章综合测试第2题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-03",
+   "no": 3,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "函数 f(x)=2^x+3x-6 的零点所在的区间为（　）",
+   "options": [
+    "A. (0,1)",
+    "B. (1,2)",
+    "C. (2,3)",
+    "D. (3,4)"
+   ],
+   "answer": "B",
+   "analysis": "f(1)=-1<0，f(2)=4>0，且 f 递增，零点在 (1,2)。故选 B。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "零点所在区间",
+    "零点存在定理",
+    "单调性",
+    "函数值符号"
+   ],
+   "checkpointTags": [
+    "判断零点个数与所在区间",
+    "零点存在定理",
+    "函数的零点与方程的根"
+   ],
+   "source": "数学必修一第四章综合测试第3题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-04",
+   "no": 4,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "用二分法求函数的零点，经过若干次运算后函数的零点在区间 (a,b) 内，当 |a-b|<ε（ε 为精确度）时，函数零点的近似值 x₀=(a+b)/2 与真实零点的误差的取值范围为（　）",
+   "options": [
+    "A. [0,ε/4)",
+    "B. [0,ε/2)",
+    "C. [0,ε)",
+    "D. [0,2ε)"
+   ],
+   "answer": "B",
+   "analysis": "真实零点在 (a,b) 内，中点与零点的距离小于区间长度之半，即误差在 [0,ε/2)。故选 B。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "二分法",
+    "精确度",
+    "误差范围",
+    "零点近似值"
+   ],
+   "checkpointTags": [
+    "用二分法求方程的近似解",
+    "零点存在定理"
+   ],
+   "source": "数学必修一第四章综合测试第4题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-05",
+   "no": 5,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "已知函数 y=f(x) 在区间 [0,+∞) 单调递增，且 f(-x)=f(x)，则（　）",
+   "options": [
+    "A. f(ln2)>f(log₂e)>f(log_(1/2)(1/3))",
+    "B. f(ln2)>f(log_(1/2)(1/3))>f(log₂e)",
+    "C. f(log₂e)>f(ln2)>f(log_(1/2)(1/3))",
+    "D. f(log_(1/2)(1/3))>f(log₂e)>f(ln2)"
+   ],
+   "answer": "D",
+   "analysis": "ln2∈(0,1)，log₂e∈(1,2)，log_(1/2)(1/3)=log₂3∈(1,2) 且 log₂3>log₂e。由偶函数性质与 [0,+∞) 上递增得 f(log_(1/2)(1/3))>f(log₂e)>f(ln2)。故选 D。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "偶函数单调性",
+    "对数比较大小",
+    "函数值比较",
+    "中间量"
+   ],
+   "checkpointTags": [
+    "奇偶性与单调性的综合应用",
+    "对数型函数比较大小",
+    "利用单调性比较大小与解不等式"
+   ],
+   "source": "数学必修一第四章综合测试第5题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-06",
+   "no": 6,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "函数 f(x)=x²/(3-3^|x|) 的图象大致为（　）（选项图象见 figure）",
+   "options": [
+    "A. 图象关于 y 轴不对称",
+    "B. 图象关于 y 轴对称，x∈(-1,1) 时图象在 x 轴下方、|x|>1 时在上方",
+    "C. 图象关于原点对称",
+    "D. 图象关于 y 轴对称，x∈(-1,1) 时图象在 x 轴上方、|x|>1 时在下方，渐近线为 x=±1"
+   ],
+   "answer": "D",
+   "analysis": "f 为偶函数，图象关于 y 轴对称；|x|<1 时分母 3-3^|x|>0，f(x)≥0，图象在 x 轴上方（含原点）；|x|>1 时分母为负，f(x)<0，图象在 x 轴下方；x=±1 为渐近线。故选 D。注：选项文字为图象特征转述，准确图象见 figure 中 A、B、C、D 四个小图。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "函数图象识别",
+    "偶函数",
+    "渐近线",
+    "符号判断"
+   ],
+   "checkpointTags": [
+    "函数图像的识别（排除法）",
+    "奇偶性的概念与图像特征",
+    "指数函数的图像与性质"
+   ],
+   "source": "数学必修一第四章综合测试第6题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"35\" y1=\"85\" x2=\"165\" y2=\"85\"/><line x1=\"100\" y1=\"140\" x2=\"100\" y2=\"20\"/><line x1=\"75\" y1=\"140\" x2=\"75\" y2=\"30\" stroke-dasharray=\"5 4\"/><line x1=\"125\" y1=\"140\" x2=\"125\" y2=\"30\" stroke-dasharray=\"5 4\"/><text x=\"61\" y=\"101\" fill=\"#222\" stroke=\"none\">-1</text><text x=\"89\" y=\"101\" fill=\"#222\" stroke=\"none\">O</text><text x=\"123\" y=\"101\" fill=\"#222\" stroke=\"none\">1</text><text x=\"13\" y=\"89\" fill=\"#222\" stroke=\"none\">A</text><path d=\"M37 125 C60 119 71 95 74 31\"/><path d=\"M78 139 C87 105 95 89 100 85\"/><path d=\"M100 85 C107 81 119 71 122 139\"/><path d=\"M126 31 C135 61 147 69 163 71\"/><line x1=\"205\" y1=\"85\" x2=\"335\" y2=\"85\"/><line x1=\"270\" y1=\"140\" x2=\"270\" y2=\"20\"/><line x1=\"245\" y1=\"140\" x2=\"245\" y2=\"30\" stroke-dasharray=\"5 4\"/><line x1=\"295\" y1=\"140\" x2=\"295\" y2=\"30\" stroke-dasharray=\"5 4\"/><text x=\"231\" y=\"101\" fill=\"#222\" stroke=\"none\">-1</text><text x=\"259\" y=\"101\" fill=\"#222\" stroke=\"none\">O</text><text x=\"293\" y=\"101\" fill=\"#222\" stroke=\"none\">1</text><text x=\"183\" y=\"89\" fill=\"#222\" stroke=\"none\">B</text><path d=\"M207 67 C230 69 241 55 244 31\"/><path d=\"M248 139 C255 103 263 87 270 85\"/><path d=\"M270 85 C277 87 285 103 292 139\"/><path d=\"M296 31 C299 55 310 69 333 67\"/><line x1=\"35\" y1=\"225\" x2=\"165\" y2=\"225\"/><line x1=\"100\" y1=\"280\" x2=\"100\" y2=\"160\"/><line x1=\"75\" y1=\"280\" x2=\"75\" y2=\"170\" stroke-dasharray=\"5 4\"/><line x1=\"125\" y1=\"280\" x2=\"125\" y2=\"170\" stroke-dasharray=\"5 4\"/><text x=\"61\" y=\"241\" fill=\"#222\" stroke=\"none\">-1</text><text x=\"89\" y=\"241\" fill=\"#222\" stroke=\"none\">O</text><text x=\"123\" y=\"241\" fill=\"#222\" stroke=\"none\">1</text><text x=\"13\" y=\"229\" fill=\"#222\" stroke=\"none\">C</text><path d=\"M37 243 C60 241 71 255 74 279\"/><path d=\"M78 279 C85 243 93 227 100 225\"/><path d=\"M100 225 C107 217 119 205 122 171\"/><path d=\"M126 171 C135 201 147 209 163 211\"/><line x1=\"205\" y1=\"225\" x2=\"335\" y2=\"225\"/><line x1=\"270\" y1=\"280\" x2=\"270\" y2=\"160\"/><line x1=\"245\" y1=\"280\" x2=\"245\" y2=\"170\" stroke-dasharray=\"5 4\"/><line x1=\"295\" y1=\"280\" x2=\"295\" y2=\"170\" stroke-dasharray=\"5 4\"/><text x=\"231\" y=\"241\" fill=\"#222\" stroke=\"none\">-1</text><text x=\"259\" y=\"241\" fill=\"#222\" stroke=\"none\">O</text><text x=\"293\" y=\"241\" fill=\"#222\" stroke=\"none\">1</text><text x=\"183\" y=\"229\" fill=\"#222\" stroke=\"none\">D</text><path d=\"M207 243 C230 241 241 255 244 279\"/><path d=\"M248 171 C255 207 263 223 270 225\"/><path d=\"M270 225 C277 223 285 207 292 171\"/><path d=\"M296 279 C299 255 310 241 333 243\"/></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-07",
+   "no": 7,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "已知函数 y=f(2x+1) 的定义域为 [-1,2]，则函数 y=f(x)/log₂(x+2) 的定义域为（　）",
+   "options": [
+    "A. [-1,2]",
+    "B. (-1,2]",
+    "C. [-1,5]",
+    "D. (-1,5]"
+   ],
+   "answer": "D",
+   "analysis": "由 -1≤x≤2 得 f 的定义域为 [-1,5]。需 -1≤x≤5 且 x+2>0、log₂(x+2)≠0，即 x>-1，得 (-1,5]。故选 D。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "抽象函数定义域",
+    "对数定义域",
+    "分母不为零",
+    "复合函数"
+   ],
+   "checkpointTags": [
+    "抽象函数的定义域",
+    "对数函数的概念与定义域",
+    "函数定义域、值域的综合问题"
+   ],
+   "source": "数学必修一第四章综合测试第7题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-08",
+   "no": 8,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "设 a=log₃0.2，b=3^0.2，c=log₃2，则（　）",
+   "options": [
+    "A. a<b<c",
+    "B. c<b<a",
+    "C. a<c<b",
+    "D. c<a<b"
+   ],
+   "answer": "C",
+   "analysis": "a<0，0<c=log₃2<1，b=3^0.2>1，故 a<c<b。故选 C。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "比较大小",
+    "对数",
+    "指数幂",
+    "中间量0和1"
+   ],
+   "checkpointTags": [
+    "对数型函数比较大小",
+    "指数型函数比较大小"
+   ],
+   "source": "数学必修一第四章综合测试第8题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-09",
+   "no": 9,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "函数 f(x)=3^x+lnx-4 的零点所在区间为（　）",
+   "options": [
+    "A. (0,1)",
+    "B. (1,2)",
+    "C. (2,3)",
+    "D. (3,4)"
+   ],
+   "answer": "B",
+   "analysis": "f(1)=-1<0，f(2)=5+ln2>0，f 递增，零点在 (1,2)。故选 B。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "零点所在区间",
+    "指数函数",
+    "对数函数",
+    "单调性"
+   ],
+   "checkpointTags": [
+    "判断零点个数与所在区间",
+    "零点存在定理"
+   ],
+   "source": "数学必修一第四章综合测试第9题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-10",
+   "no": 10,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "设 a=0.7^0.7，b=0.7^1.8，c=1.8^0.7，则 a，b，c 的大小关系为（　）",
+   "options": [
+    "A. a<b<c",
+    "B. a<c<b",
+    "C. b<a<c",
+    "D. b<c<a"
+   ],
+   "answer": "C",
+   "analysis": "底数 0.7<1，指数越大值越小，b<a<1；c=1.8^0.7>1。故 b<a<c。故选 C。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "指数幂比较大小",
+    "单调性",
+    "中间量1",
+    "底数小于1"
+   ],
+   "checkpointTags": [
+    "指数型函数比较大小",
+    "指数函数的图像与性质"
+   ],
+   "source": "数学必修一第四章综合测试第10题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-11",
+   "no": 11,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "“函数 f(x) 满足 f(a)f(b)<0”是“函数 f(x) 在区间 (a,b) 上有零点”的（　）",
+   "options": [
+    "A. 充分不必要条件",
+    "B. 必要不充分条件",
+    "C. 充要条件",
+    "D. 既不充分也不必要条件"
+   ],
+   "answer": "D",
+   "analysis": "无连续性条件时 f(a)f(b)<0 不能保证有零点；有零点也不能保证端点函数值异号。故为既不充分也不必要条件，选 D。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "充分必要条件",
+    "零点存在定理",
+    "连续性",
+    "逻辑判断"
+   ],
+   "checkpointTags": [
+    "充分条件、必要条件与充要条件的概念",
+    "零点存在定理",
+    "充要关系的判断方法（定义法、集合法、等价转化）"
+   ],
+   "source": "数学必修一第四章综合测试第11题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-12",
+   "no": 12,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "声强级 Li（单位：dB）与声强 I（单位：W/m²）之间的关系是：Li=10lg(I/I₀)，其中 I₀ 指的是人能听到的最低声强，对应的声强级称为闻阈。人能承受的最大声强为 1W/m²，对应的声强级为 120dB，称为痛阈。某歌唱家唱歌时，声强级范围为 [70,80]（单位：dB），则此歌唱家唱歌时的声强范围（单位：W/m²）为（　）",
+   "options": [
+    "A. [10⁻⁶,10⁻⁴]",
+    "B. [10⁻⁵,10⁻⁴]",
+    "C. [10⁻⁵,10⁻³]",
+    "D. [10⁴,10⁵]"
+   ],
+   "answer": "B",
+   "analysis": "由 120=10lg(1/I₀) 得 I₀=10⁻¹²。Li∈[70,80] 时 I=I₀·10^(Li/10)∈[10⁻⁵,10⁻⁴]。故选 B。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数模型应用",
+    "声强级",
+    "指数对数互化",
+    "实际问题"
+   ],
+   "checkpointTags": [
+    "对数型与幂型函数模型",
+    "对数与指数的互化综合",
+    "对数方程与对数不等式"
+   ],
+   "source": "数学必修一第四章综合测试第12题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-13",
+   "no": 13,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "0<1/a<1/b，则下列结论错误的是（　）",
+   "options": [
+    "A. lga>lgb",
+    "B. b/a+a/b>2",
+    "C. (b+1)/(a+1)>b/a",
+    "D. a^b>b^a"
+   ],
+   "answer": "D",
+   "analysis": "由 0<1/a<1/b 得 a>b>0。A、B 正确；C 等价于 a>b，正确；函数 lnx/x 在 (e,+∞) 递减，a>b>0 时 a^b 与 b^a 大小不确定，D 错误。故选 D。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "不等式性质",
+    "对数单调性",
+    "基本不等式",
+    "幂比较"
+   ],
+   "checkpointTags": [
+    "不等式的性质体系",
+    "不等式性质的辨析与证明",
+    "基本不等式及其几何解释"
+   ],
+   "source": "数学必修一第四章综合测试第13题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-14",
+   "no": 14,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "中国的 5G 技术领先世界，5G 技术的数学原理之一便是著名的香农公式：C=Wlog₂(1+S/N)。它表示：在受噪声干扰的信道中，最大信息传递速度 C 取决于信道宽度 W，信道内信号的平均功率 S，信道内部的高斯噪声功率 N 的大小，其中 S/N 叫做信噪比。当 S/N≥100 时，公式中真数里的 1 可以忽略不计。按照香农公式，若将带宽 W 变为原来的 3 倍，信噪比 S/N 从 1000 提升到 16000，则 C 大约是原来的（　）倍（其中 lg5≈0.7）",
+   "options": [
+    "A. 4.1",
+    "B. 4.2",
+    "C. 4.3",
+    "D. 4.4"
+   ],
+   "answer": "B",
+   "analysis": "C 新/C 原≈3·log₂16000/log₂1000。lg16000=3+4lg2，lg2=1-lg5≈0.3，lg16000≈4.2，lg1000=3，故比值约为 3×4.2/3=4.2。故选 B。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "香农公式",
+    "对数模型",
+    "换底公式",
+    "近似计算"
+   ],
+   "checkpointTags": [
+    "对数型与幂型函数模型",
+    "换底公式及其应用",
+    "对数化简求值"
+   ],
+   "source": "数学必修一第四章综合测试第14题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-15",
+   "no": 15,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "已知函数 f(x)=x³+ax，若 f(e^x)≥f(-e^(-x)) 对 ∀x∈R 恒成立，则实数 a 的取值范围为（　）",
+   "options": [
+    "A. a≤0",
+    "B. a≥0",
+    "C. a≤-1",
+    "D. a≥-1"
+   ],
+   "answer": "D",
+   "analysis": "f 为奇函数，不等式化为 f(e^x)+f(e^(-x))≥0。令 t=e^x>0，s=t+1/t≥2，不等式除以 s 得 s²-3+a≥0 对 s≥2 恒成立，得 a≥-1。故选 D。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "奇函数",
+    "恒成立",
+    "换元法",
+    "指数式"
+   ],
+   "checkpointTags": [
+    "奇偶性与单调性的综合应用",
+    "一元二次不等式恒成立问题",
+    "条件求值与整体代换"
+   ],
+   "source": "数学必修一第四章综合测试第15题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-16",
+   "no": 16,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "草地贪夜蛾是一种起源于美洲的繁殖能力很强的农业害虫，日增长率为 8%，若 100 只草地贪夜蛾经过 t 天后，数量为 2×10⁶，则 t 的值为（参考数据：lg1.08≈0.0334，lg2≈0.301）（　）",
+   "options": [
+    "A. 188",
+    "B. 128",
+    "C. 129",
+    "D. 189"
+   ],
+   "answer": "C",
+   "analysis": "100·1.08^t=2×10⁶，1.08^t=20000，t=lg20000/lg1.08=(4+lg2)/0.0334≈128.8，约为 129。故选 C。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "指数增长模型",
+    "对数求解",
+    "实际应用",
+    "近似计算"
+   ],
+   "checkpointTags": [
+    "指数型函数模型（增长、衰减、复利）",
+    "对数方程与对数不等式",
+    "对数化简求值"
+   ],
+   "source": "数学必修一第四章综合测试第16题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-17",
+   "no": 17,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "设 a，b∈(0,+∞)，则“a<b”是“log_a b>1”的（　）",
+   "options": [
+    "A. 充分不必要条件",
+    "B. 必要不充分条件",
+    "C. 充要条件",
+    "D. 既不充分也不必要条件"
+   ],
+   "answer": "D",
+   "analysis": "a<b 时若 0<a<1 则 log_a b<1，充分性不成立；log_a b>1 时若 0<a<1、b<a<1 也有 a>b，必要性不成立。故选 D。注：log_a b 需 a≠1，题面未明示，按对数定义理解。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "充分必要条件",
+    "对数不等式",
+    "底数讨论",
+    "逻辑判断"
+   ],
+   "checkpointTags": [
+    "充分条件、必要条件与充要条件的概念",
+    "对数方程与对数不等式",
+    "充要关系的判断方法（定义法、集合法、等价转化）"
+   ],
+   "source": "数学必修一第四章综合测试第17题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-18",
+   "no": 18,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "已知正实数 a，b，c 满足 (2a+1)/a=2^a-a，(3b+1)/b=3^b-b，(4c+1)/c=4^c-c，则 a，b，c 的大小关系为（　）",
+   "options": [
+    "A. c<b<a",
+    "B. a<b<c",
+    "C. a<c<b",
+    "D. b<a<c"
+   ],
+   "answer": "A",
+   "analysis": "三式分别化为 2^a=2+a+1/a，3^b=3+b+1/b，4^c=4+c+1/c。构造单调函数比较可得 c<b<a。故选 A。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "指数方程",
+    "构造单调函数",
+    "比较大小",
+    "方程根"
+   ],
+   "checkpointTags": [
+    "指数方程与指数不等式",
+    "判断零点个数与所在区间",
+    "利用单调性比较大小与解不等式"
+   ],
+   "source": "数学必修一第四章综合测试第18题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-19",
+   "no": 19,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "已知 a=2^0.3，b=4^0.1，c=(1/5)^0.3，则 a，b，c 的大小关系是（　）",
+   "options": [
+    "A. c>a>b",
+    "B. b>a>c",
+    "C. b>c>a",
+    "D. a>b>c"
+   ],
+   "answer": "D",
+   "analysis": "a=2^0.3，b=2^0.2，a>b>1；c=(1/5)^0.3<1。故 a>b>c，选 D。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "指数幂比较大小",
+    "同底化",
+    "单调性",
+    "中间量1"
+   ],
+   "checkpointTags": [
+    "指数型函数比较大小",
+    "有理数指数幂的运算性质"
+   ],
+   "source": "数学必修一第四章综合测试第19题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-20",
+   "no": 20,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "已知定义在 R 上的函数 f(x) 满足 f(x+2)=f(x)+2，f(2-x)=2-f(x)，且当 0≤x≤1 时，f(x)=-(x-1)²+1，则下列说法正确的是（　）",
+   "options": [
+    "A. 函数 f(x) 是具有周期性的奇函数",
+    "B. 若关于 x 的方程 f(x)=kx 在 R 上有且仅有一个根，则 k=2",
+    "C. ∀x₁，x₂∈[-1,0]，满足 (f(x₁)+f(x₂))/2≤f((x₁+x₂)/2)",
+    "D. 若 f(x) 的图像与直线 y=x+m 在 x∈[-2,4] 上恰有 3 个交点，则 m=±1/4"
+   ],
+   "answer": "D",
+   "analysis": "由条件可得 f 为奇函数但 f(x+2)=f(x)+2 不是周期函数，A 错误；方程 f(x)=kx 唯一根时 k 不止 2，B 错误；[-1,0] 上图像凹凸性与 C 相反，C 错误；作图可知恰有 3 个交点时 m=±1/4，D 正确。故选 D。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "抽象函数",
+    "奇偶性",
+    "图像交点",
+    "方程根的个数"
+   ],
+   "checkpointTags": [
+    "奇偶性的判断与证明",
+    "图像交点与方程根的个数",
+    "函数的对称性（轴对称与中心对称）"
+   ],
+   "source": "数学必修一第四章综合测试第20题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-21",
+   "no": 21,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "多选",
+   "score": 3,
+   "stem": "已知 a，b，c 均为实数，且 a>b，则下列结论正确的有（　）",
+   "options": [
+    "A. a+b<2a",
+    "B. 1/a<1/b",
+    "C. ac>bc",
+    "D. π^(a-c)>π^(b-c)"
+   ],
+   "answer": "AD",
+   "analysis": "a>b 得 a+b<2a，A 正确；a、b 异号或含 0 时 B 不成立；c≤0 时 C 不成立；a-c>b-c，指数函数递增，D 正确。故选 AD。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "不等式性质",
+    "指数单调性",
+    "倒数不等式",
+    "辨析"
+   ],
+   "checkpointTags": [
+    "不等式的性质体系",
+    "不等式性质的辨析与证明",
+    "指数函数的图像与性质"
+   ],
+   "source": "数学必修一第四章综合测试第21题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-22",
+   "no": 22,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "多选",
+   "score": 3,
+   "stem": "下列根式、分数指数幂的互化中，正确的是（　）",
+   "options": [
+    "A. -√x=(-x)^(-1/2)",
+    "B. x^(1/3)=∛x",
+    "C. (x/y)^(-3/4)=∜((y/x)³)",
+    "D. ∜(y²)=1/y²"
+   ],
+   "answer": "BC",
+   "analysis": "A 中 -√x 需 x≥0，(-x)^(-1/2) 需 x<0，不等；B、C 由分数指数幂定义成立；D 应为 ∜(y²)=√|y|。故选 BC。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "根式与分数指数幂",
+    "互化",
+    "定义域",
+    "绝对值"
+   ],
+   "checkpointTags": [
+    "根式与分数指数幂",
+    "有理数指数幂的运算性质"
+   ],
+   "source": "数学必修一第四章综合测试第22题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-23",
+   "no": 23,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "多选",
+   "score": 3,
+   "stem": "对于函数 f(x)=x² 与 g(x)=2^x 的图象，下列说法错误的是（　）",
+   "options": [
+    "A. f(x) 与 g(x) 有三个交点",
+    "B. f(x) 与 g(x) 有两个交点",
+    "C. ∃x₀>0，当 x>x₀ 时，g(x) 恒在 f(x) 的下方",
+    "D. ∃x₀>0，当 x>x₀ 时，g(x) 恒在 f(x) 的上方"
+   ],
+   "answer": "BC",
+   "analysis": "两图象有三个交点（x<0 一处、x>0 两处），A 正确、B 错误；指数增长最终快于幂函数，D 正确、C 错误。题目问说法错误的，故选 BC。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "函数图象交点",
+    "指数与幂增长差异",
+    "数形结合",
+    "存在性命题"
+   ],
+   "checkpointTags": [
+    "图像交点与方程根的个数",
+    "指数函数的图像与性质",
+    "幂函数的概念"
+   ],
+   "source": "数学必修一第四章综合测试第23题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-24",
+   "no": 24,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "多选",
+   "score": 3,
+   "stem": "下列函数，在定义域内既是奇函数又是单调递增函数的是（　）",
+   "options": [
+    "A. f(x)=x³+x",
+    "B. f(x)=x+1/x",
+    "C. f(x)=e^x-e^(-x)",
+    "D. f(x)=ln((1+x)/(1-x))"
+   ],
+   "answer": "ACD",
+   "analysis": "A、C、D 均为奇函数且在定义域内递增；B 为奇函数但在 (0,1) 上递减。故选 ACD。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "奇函数",
+    "单调递增",
+    "定义域",
+    "复合函数"
+   ],
+   "checkpointTags": [
+    "奇偶性的判断与证明",
+    "单调性的判断（图像法、复合函数同增异减）",
+    "奇偶性与单调性的综合应用"
+   ],
+   "source": "数学必修一第四章综合测试第24题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-25",
+   "no": 25,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "多选",
+   "score": 3,
+   "stem": "下列说法正确的是（　）",
+   "options": [
+    "A. 若 f(x) 的定义域为 [-1,1]，则 f(x-2) 的定义域为 [-3,-1]",
+    "B. 函数 f(x)=x²-4x+4 在 [1,4] 上的值域为 [0,4]",
+    "C. f(x)=(x+1)/(2x-1) 的图象关于原点成中心对称",
+    "D. 函数 y=e^x 与函数 y=lnx 的图象关于直线 y=x 对称"
+   ],
+   "answer": "BD",
+   "analysis": "A 应为 [1,3]；B 中 f=(x-2)² 在 [1,4] 上值域为 [0,4]；C 的对称中心为 (1/2,1/2)；D 为反函数图象关系。故选 BD。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "定义域",
+    "值域",
+    "对称中心",
+    "反函数"
+   ],
+   "checkpointTags": [
+    "抽象函数的定义域",
+    "函数的值域（常见求法）",
+    "指数函数与对数函数互为反函数",
+    "函数的对称性（轴对称与中心对称）"
+   ],
+   "source": "数学必修一第四章综合测试第25题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-26",
+   "no": 26,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "多选",
+   "score": 3,
+   "stem": "下列说法正确的是（　）",
+   "options": [
+    "A. 若 a>1，则 a^(1/2)>a^(1/3)>(1/3)^a",
+    "B. f(x)=x²+6x+9 和 g(m)=(m+3)² 表示的是同一个函数",
+    "C. 函数 f(x)=1/x+2 的单调递减区间是 (-∞,0)∪(0,+∞)",
+    "D. 已知不等式 3x²+bx+c<0 的解集为 {x|-1/2<x<1/4}，则 b=3/4，c=-3/8"
+   ],
+   "answer": "ABD",
+   "analysis": "A 由指数单调性成立；B 定义域与对应关系相同；C 单调区间不能用并集连接，应分别写 (-∞,0)、(0,+∞)；D 由韦达定理 -b/3=-1/4，c/3=-1/8 得 b=3/4，c=-3/8。故选 ABD。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "指数比较",
+    "同一函数",
+    "单调区间写法",
+    "二次不等式解集"
+   ],
+   "checkpointTags": [
+    "同一函数的判断",
+    "单调性与单调区间的概念",
+    "一元二次不等式的标准解法",
+    "指数型函数比较大小"
+   ],
+   "source": "数学必修一第四章综合测试第26题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-27",
+   "no": 27,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "多选",
+   "score": 3,
+   "stem": "下列说法正确的是（　）",
+   "options": [
+    "A. 命题：“∃x∈R，2x²-x<0”的否定是“∀x∈R，2x²-x≥0”",
+    "B. 函数 f(x)=log_a(x-1)+1（a>0 且 a≠1）恒过定点 (2,0)",
+    "C. 已知函数 f(1+2x) 的定义域为 [0,1]，则 f(x-1) 的定义域为 [2,4]",
+    "D. 函数 f(x)=(1/2)^(-x²+2x) 的值域为 (0,1/2]"
+   ],
+   "answer": "AC",
+   "analysis": "A 为量词命题否定，正确；B 定点应为 (2,1)；C 中 f 定义域为 [1,3]，f(x-1) 需 1≤x-1≤3，即 x∈[2,4]；D 中 -x²+2x≤1，f(x)≥1/2，值域为 [1/2,+∞)。故选 AC。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "命题否定",
+    "对数定点",
+    "抽象函数定义域",
+    "复合函数值域"
+   ],
+   "checkpointTags": [
+    "命题的否定",
+    "指数型复合函数的单调性与值域",
+    "抽象函数的定义域",
+    "指数函数图像过定点与图像变换"
+   ],
+   "source": "数学必修一第四章综合测试第27题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-28",
+   "no": 28,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "多选",
+   "score": 3,
+   "stem": "下列计算正确的有（　）",
+   "options": [
+    "A. log₂(log₀.₅0.5)=1",
+    "B. 8^(2/3)×3^(1-log₃2)=6",
+    "C. 若 lg3=m，lg2=n，则 log₅18=(2m+n)/(1-n)",
+    "D. 若 a^(1/2)+a^(-1/2)=2，则 a+a⁻¹=2"
+   ],
+   "answer": "BCD",
+   "analysis": "A 中 log₀.₅0.5=1，log₂1=0，错误；B 中 8^(2/3)=4，3^(1-log₃2)=3/2，乘积为 6；C 由换底公式成立；D 两边平方得 a+a⁻¹+2=4。故选 BCD。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数运算",
+    "指数运算",
+    "换底公式",
+    "完全平方"
+   ],
+   "checkpointTags": [
+    "对数的运算性质",
+    "换底公式及其应用",
+    "指数幂的化简求值"
+   ],
+   "source": "数学必修一第四章综合测试第28题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-29",
+   "no": 29,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "多选",
+   "score": 3,
+   "stem": "已知函数 f(x)={x-1/x，x<0；x+1/x，x>0}，则下列说法中正确的是（　）",
+   "options": [
+    "A. f(x) 为奇函数",
+    "B. 任意 x≠0，存在 a∈R，使得 f(x)>ax 恒成立",
+    "C. 若方程 f(x)=b（x>0，b∈R）恰有两个不等实根 x₁，x₂，则 x₁x₂=1",
+    "D. 若方程 f(x)=c（c∈R）恰有三个不等实根 x₃，x₄，x₅，则 x₃+x₄+x₅>3-√2"
+   ],
+   "answer": "BCD",
+   "analysis": "f(2)=5/2，f(-2)=-3/2，f 不是奇函数，A 错误；取 a=1 时 x>0 有 x+1/x>x，x<0 有 x-1/x>x，B 正确；x+1/x=b 化为 x²-bx+1=0，两根之积为 1，C 正确；三根情形下正根和大于 2、负根大于 1-√2，和大于 3-√2，D 正确。故选 BCD。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "分段函数",
+    "奇偶性辨析",
+    "方程根的关系",
+    "韦达定理"
+   ],
+   "checkpointTags": [
+    "分段函数的单调性与值域",
+    "奇偶性的判断与证明",
+    "一元二次方程根与系数的关系（韦达定理）",
+    "图像交点与方程根的个数"
+   ],
+   "source": "数学必修一第四章综合测试第29题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-30",
+   "no": 30,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "多选",
+   "score": 3,
+   "stem": "下列各项不正确的是（　）",
+   "options": [
+    "A. ⁸√(y²)=y^(1/4)",
+    "B. (log₂3)²=2log₂3",
+    "C. ⁿ√(aⁿ)=a",
+    "D. log₄27·log₂₅8·log₉5=9/8"
+   ],
+   "answer": "ABC",
+   "analysis": "A 中 y<0 时左边为 (-y)^(1/4)；B 不成立；C 中 n 为偶数时左边为 |a|；D 由换底公式计算为 9/8，正确。题目问不正确的，故选 ABC。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "根式化简",
+    "对数运算",
+    "换底公式",
+    "绝对值"
+   ],
+   "checkpointTags": [
+    "根式与分数指数幂",
+    "对数的运算性质",
+    "换底公式及其应用"
+   ],
+   "source": "数学必修一第四章综合测试第30题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-31",
+   "no": 31,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "填空",
+   "score": 3,
+   "stem": "下列函数是指数函数的序号为______。（请填入全部正确的序号）①y=(-4)^x；②y=(1/4)^x；③y=4^x；④y=x^(-4)；⑤y=(√4)^x。",
+   "options": [],
+   "answer": "②③⑤",
+   "analysis": "指数函数形如 y=a^x（a>0 且 a≠1）。①底数为负，④为幂函数，②③⑤符合。故填 ②③⑤。（原参考答案，下同）",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "指数函数概念",
+    "底数条件",
+    "幂函数辨析",
+    "函数判定"
+   ],
+   "checkpointTags": [
+    "指数函数的概念",
+    "幂函数的概念"
+   ],
+   "source": "数学必修一第四章综合测试第31题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-32",
+   "no": 32,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "填空",
+   "score": 3,
+   "stem": "计算 (81/16)^(1/2)+(1/2)log₂3·log₃4-lg100 的值是_______。",
+   "options": [],
+   "answer": "5/4",
+   "analysis": "原式=9/4+(1/2)·2-2=5/4。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "指数对数运算",
+    "换底公式",
+    "根式化简",
+    "求值"
+   ],
+   "checkpointTags": [
+    "指数幂的化简求值",
+    "对数的运算性质",
+    "换底公式及其应用"
+   ],
+   "source": "数学必修一第四章综合测试第32题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-33",
+   "no": 33,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "填空",
+   "score": 3,
+   "stem": "f(x)=log_π[log₂(lnx)] 的零点为________。",
+   "options": [],
+   "answer": "e²",
+   "analysis": "令 f(x)=0 得 log₂(lnx)=1，lnx=2，x=e²。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "函数零点",
+    "复合对数",
+    "方程求解",
+    "自然对数"
+   ],
+   "checkpointTags": [
+    "函数的零点与方程的根",
+    "对数方程与对数不等式"
+   ],
+   "source": "数学必修一第四章综合测试第33题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-34",
+   "no": 34,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "填空",
+   "score": 3,
+   "stem": "函数 y=log₄(x²-2x+5) 的值域是_____。",
+   "options": [],
+   "answer": "[1,+∞)",
+   "analysis": "x²-2x+5=(x-1)²+4≥4，log₄ 为增函数，故 y≥log₄4=1，值域为 [1,+∞)。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数型复合函数值域",
+    "二次函数最值",
+    "单调性",
+    "值域"
+   ],
+   "checkpointTags": [
+    "对数型复合函数的单调性与最值",
+    "函数的值域（常见求法）",
+    "二次函数的图像与性质（一元二次型）"
+   ],
+   "source": "数学必修一第四章综合测试第34题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-35",
+   "no": 35,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "填空",
+   "score": 3,
+   "stem": "已知幂函数 f(x) 经过点 (2,8)，函数 g(x)=3^x-3^(-x)+f(x) 满足 g(2m)+g(m²)<0，则实数 m 的取值范围是__________。",
+   "options": [],
+   "answer": "(-2,0)",
+   "analysis": "f(x)=x³，g(x)=3^x-3^(-x)+x³ 为奇函数且在 R 上递增。g(2m)<g(-m²) 得 2m<-m²，解得 -2<m<0。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "幂函数求解析式",
+    "奇函数单调性",
+    "解不等式",
+    "指数函数"
+   ],
+   "checkpointTags": [
+    "幂函数含参问题",
+    "奇偶性与单调性的综合应用",
+    "利用单调性比较大小与解不等式"
+   ],
+   "source": "数学必修一第四章综合测试第35题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-36",
+   "no": 36,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "填空",
+   "score": 3,
+   "stem": "关于函数 f(x)=x/(1+|x|)（x∈R）下面几个结论，则其中全部正确结论的序号为__________。①函数 f(x) 为奇函数且函数的零点为 0；②若 x₁≠x₂，则一定有 f(x₁)≠f(x₂)；③函数 f(x) 在 (0,+∞) 是减函数；④函数 f(x) 的值域为 (-1,1)。",
+   "options": [],
+   "answer": "①②④",
+   "analysis": "f 为奇函数，零点为 0，①正确；x>0 时 f(x)=1-1/(x+1) 递增，结合奇偶性 f 在 R 上递增，②正确、③错误；x>0 时 0<f(x)<1，结合奇偶性值域为 (-1,1)，④正确。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "含绝对值函数",
+    "奇偶性",
+    "单调性",
+    "值域"
+   ],
+   "checkpointTags": [
+    "奇偶性的判断与证明",
+    "单调性的判断（图像法、复合函数同增异减）",
+    "函数的值域（常见求法）"
+   ],
+   "source": "数学必修一第四章综合测试第36题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-37",
+   "no": 37,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "填空",
+   "score": 3,
+   "stem": "函数 f(x) 是定义在 R 上的奇函数，当 x∈(0,+∞) 时，f(x)=2^x，则 f(log₄(1/9))=_______；函数 f(x) 解析式为________。",
+   "options": [],
+   "answer": "-3；f(x)={2^x，x>0；0，x=0；-2^(-x)，x<0}",
+   "analysis": "log₄(1/9)=-log₂3<0，f(log₄(1/9))=-f(log₂3)=-3。由奇偶性得 x<0 时 f(x)=-2^(-x)，且 f(0)=0。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "奇函数求解析式",
+    "对数求值",
+    "分段函数",
+    "指数式"
+   ],
+   "checkpointTags": [
+    "奇偶性含参问题（由奇偶性求参数与解析式）",
+    "对数化简求值",
+    "分段函数的求值与图像"
+   ],
+   "source": "数学必修一第四章综合测试第37题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-38",
+   "no": 38,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "填空",
+   "score": 3,
+   "stem": "已知函数 y=log_a(x-1)+6（a>0，a≠1）的图像恒过点 A(m,n)，则 m+n=________。",
+   "options": [],
+   "answer": "8",
+   "analysis": "x=2 时 y=6，定点为 (2,6)，m+n=8。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数函数定点",
+    "图像平移",
+    "定点问题",
+    "求值"
+   ],
+   "checkpointTags": [
+    "对数函数的图像与性质",
+    "指数函数图像过定点与图像变换"
+   ],
+   "source": "数学必修一第四章综合测试第38题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-39",
+   "no": 39,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "填空",
+   "score": 3,
+   "stem": "若 0<x≤1/3 时，x²<log_a x，则 a 的取值范围是___________。",
+   "options": [],
+   "answer": "(3⁻⁹,1)",
+   "analysis": "需 0<a<1 且 log_a(1/3)>(1/3)²=1/9，解得 a>3⁻⁹。故 a∈(3⁻⁹,1)。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数函数图像",
+    "不等式恒成立",
+    "底数范围",
+    "数形结合"
+   ],
+   "checkpointTags": [
+    "对数函数的图像与性质",
+    "对数方程与对数不等式",
+    "图像交点与方程根的个数"
+   ],
+   "source": "数学必修一第四章综合测试第39题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-40",
+   "no": 40,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "填空",
+   "score": 3,
+   "stem": "设函数 f(x)=10^x+x-6 的零点为 m，函数 g(x)=lgx+x-6 的零点为 n，则 m+n=______。",
+   "options": [],
+   "answer": "6",
+   "analysis": "m 为 y=10^x 与 y=6-x 交点横坐标，n 为 y=lgx 与 y=6-x 交点横坐标。y=10^x 与 y=lgx 关于 y=x 对称，两交点关于 y=x 对称，中点在 y=x 与 y=6-x 交点 (3,3) 处，故 m+n=6。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "零点问题",
+    "反函数对称性",
+    "指数对数互化",
+    "数形结合"
+   ],
+   "checkpointTags": [
+    "指数函数与对数函数互为反函数",
+    "判断零点个数与所在区间",
+    "函数的对称性（轴对称与中心对称）"
+   ],
+   "source": "数学必修一第四章综合测试第40题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-41",
+   "no": 41,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "解答",
+   "score": 5,
+   "stem": "(1)8^(2/3)-(-7/8)^0+∜((3-π)^4)+[(-2)^6]^(1/2)+(∛2×√3)^6+(√(4√2))^(8/5)；(2)lg(1/100)-log₂3×log₅√2×log₃5+2^(1+log₂3)+lg√2+log₁₀₀5。",
+   "options": [],
+   "answer": "(1)π+120；(2)4",
+   "analysis": "(1)原式=4-1+(π-3)+8+108+4=π+120。(2)原式=-2-1/2+6+1/2=4。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "指数幂运算",
+    "对数运算",
+    "换底公式",
+    "根式化简"
+   ],
+   "checkpointTags": [
+    "指数幂的化简求值",
+    "对数的运算性质",
+    "换底公式及其应用",
+    "根式与分数指数幂"
+   ],
+   "source": "数学必修一第四章综合测试第41题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-42",
+   "no": 42,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "解答",
+   "score": 5,
+   "stem": "若关于 x 的一元二次方程 (m-1)x²+2(m+1)x-m=0 两根都小于 1，求实数 m 的取值范围。",
+   "options": [],
+   "answer": "(-∞,-1/2)∪(1,+∞)",
+   "analysis": "设 f(x)=(m-1)x²+2(m+1)x-m。两根都小于 1 需判别式非负、对称轴小于 1、(m-1)f(1)>0，化简得 m>1 或 m<-1/2。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "根的分布",
+    "二次方程",
+    "判别式",
+    "含参范围"
+   ],
+   "checkpointTags": [
+    "根的分布的等价条件（判别式、对称轴、端点值）",
+    "根的分布与参数范围综合",
+    "一元二次方程根与系数的关系（韦达定理）"
+   ],
+   "source": "数学必修一第四章综合测试第42题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-43",
+   "no": 43,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "解答",
+   "score": 5,
+   "stem": "求下列各式的值：(1)(1/1000)^(-1/3)-√((1-√2)²)+4^(1/4)；(2)2^(log₂3+1)-(√3-√2)^0+log₄9×log₃8。",
+   "options": [],
+   "answer": "(1)11；(2)8",
+   "analysis": "(1)原式=10-(√2-1)+√2=11。(2)原式=6-1+3=8。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "指数幂运算",
+    "对数运算",
+    "根式化简",
+    "求值"
+   ],
+   "checkpointTags": [
+    "指数幂的化简求值",
+    "对数的运算性质",
+    "根式与分数指数幂"
+   ],
+   "source": "数学必修一第四章综合测试第43题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-44",
+   "no": 44,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "解答",
+   "score": 5,
+   "stem": "(1)已知 lg2=a，lg3=b，试用 a、b 表示 log₂15；(2)已知 3^x=6^y=2，求 2/x-1/y 的值。",
+   "options": [],
+   "answer": "(1)(1-a+b)/a；(2)log₂3-1",
+   "analysis": "(1)log₂15=lg15/lg2=(1-lg2+lg3)/a=(1-a+b)/a。(2)x=log₃2，y=log₆2，1/x=log₂3，1/y=log₂6，2/x-1/y=2log₂3-log₂6=log₂3-1。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "换底公式",
+    "对数运算",
+    "指数对数互化",
+    "代数表示"
+   ],
+   "checkpointTags": [
+    "换底公式及其应用",
+    "对数的运算性质",
+    "对数与指数的互化综合"
+   ],
+   "source": "数学必修一第四章综合测试第44题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-45",
+   "no": 45,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "解答",
+   "score": 5,
+   "stem": "函数 f(x)=2^x 和 g(x)=x³ 的图象如图所示。设两函数的图象交于点 A(x₁,y₁)、B(x₂,y₂)，且 x₁<x₂。请指出示意图中曲线 C₁、C₂ 分别对应哪一个函数。",
+   "options": [],
+   "answer": "C₁ 对应 f(x)=2^x，C₂ 对应 g(x)=x³",
+   "analysis": "x=0 时 f(0)=1、g(0)=0，图象中 C₁ 在 x=0 处函数值为正、C₂ 过原点，故 C₁ 对应 f(x)=2^x，C₂ 对应 g(x)=x³。注：原参考答案写作 C₁ 对应 g、C₂ 对应 f，与图示标注（C₂ 过原点且在 B 点后更陡）不一致，按图示独立复算更正如上。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "指数与幂函数图象",
+    "增长差异",
+    "图象识别",
+    "交点"
+   ],
+   "checkpointTags": [
+    "指数函数的图像与性质",
+    "五个常见幂函数的图像与性质",
+    "函数图像的识别（排除法）"
+   ],
+   "source": "数学必修一第四章综合测试第45题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 250\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"45\" y1=\"215\" x2=\"320\" y2=\"215\"/><line x1=\"70\" y1=\"235\" x2=\"70\" y2=\"25\"/><path d=\"M45 185 C110 172 142 159 168 150 C202 138 226 96 238 62 C250 45 262 34 278 28\"/><path d=\"M70 215 C122 212 150 186 168 150 C190 108 220 80 238 62 C247 45 254 28 260 14\"/><line x1=\"168\" y1=\"150\" x2=\"168\" y2=\"215\" stroke-dasharray=\"5 4\"/><line x1=\"238\" y1=\"62\" x2=\"238\" y2=\"215\" stroke-dasharray=\"5 4\"/><circle cx=\"168\" cy=\"150\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><circle cx=\"238\" cy=\"62\" r=\"2.4\" fill=\"#222\" stroke=\"none\"/><text x=\"152\" y=\"146\" fill=\"#222\" stroke=\"none\">A</text><text x=\"220\" y=\"64\" fill=\"#222\" stroke=\"none\">B</text><text x=\"162\" y=\"233\" fill=\"#222\" stroke=\"none\">x₁</text><text x=\"232\" y=\"233\" fill=\"#222\" stroke=\"none\">x₂</text><text x=\"284\" y=\"32\" fill=\"#222\" stroke=\"none\">C₁</text><text x=\"232\" y=\"12\" fill=\"#222\" stroke=\"none\">C₂</text><text x=\"54\" y=\"231\" fill=\"#222\" stroke=\"none\">O</text><text x=\"326\" y=\"219\" fill=\"#222\" stroke=\"none\">x</text><text x=\"56\" y=\"21\" fill=\"#222\" stroke=\"none\">y</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-46",
+   "no": 46,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "解答",
+   "score": 5,
+   "stem": "已知函数 f(x) 是定义在 R 上的奇函数，当 x>0 时，f(x)=log₂x。(1)计算 f(-2)，f(f(4))；(2)求函数 f(x) 的解析式；(3)若 g(x)=f(x)·f(x/4)，x∈[1,8]，求函数 g(x) 的值域。",
+   "options": [],
+   "answer": "(1)f(-2)=-1，f(f(4))=1；(2)f(x)={log₂x，x>0；0，x=0；-log₂(-x)，x<0}；(3)[-1,3]",
+   "analysis": "(1)f(-2)=-f(2)=-1，f(4)=2，f(f(4))=f(2)=1。(2)由奇偶性得 x<0 时 f(x)=-log₂(-x)，f(0)=0。(3)x∈[1,8] 时 g(x)=log₂x·(log₂x-2)，令 t=log₂x∈[0,3]，y=t(t-2)∈[-1,3]。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "奇函数求解析式",
+    "对数求值",
+    "换元法",
+    "值域"
+   ],
+   "checkpointTags": [
+    "奇偶性含参问题（由奇偶性求参数与解析式）",
+    "对数型复合函数的单调性与最值",
+    "函数的值域（常见求法）"
+   ],
+   "source": "数学必修一第四章综合测试第46题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-47",
+   "no": 47,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "解答",
+   "score": 5,
+   "stem": "已知函数 f(x)=log_a x（a>0 且 a≠1）在 [4,8] 上的最大值与最小值之和为 5。(1)求 f(x)；(2)求不等式 [f(|x|)]²-3f(|x|)≤-2 的解集。",
+   "options": [],
+   "answer": "(1)f(x)=log₂x；(2){x|2≤x≤4 或 -4≤x≤-2}",
+   "analysis": "(1)f(4)+f(8)=log_a32=5，得 a=2，f(x)=log₂x。(2)令 t=f(|x|)，t²-3t≤-2 得 1≤t≤2，即 2≤|x|≤4，解集为 {x|2≤x≤4 或 -4≤x≤-2}。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数函数求解析式",
+    "最值",
+    "解不等式",
+    "绝对值"
+   ],
+   "checkpointTags": [
+    "对数型复合函数的单调性与最值",
+    "对数方程与对数不等式",
+    "函数的最大（小）值"
+   ],
+   "source": "数学必修一第四章综合测试第47题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-48",
+   "no": 48,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "解答",
+   "score": 5,
+   "stem": "如图，某农场紧急围建一个面积为 250m² 的矩形场地，要求矩形场地的一面利用现有旧墙（利用旧墙需要先进行维修），其余三面修建新墙，与旧墙平行的那面新墙上，需预留 3m 宽的入口（入口不需建墙）。现已知工人 1h 可以维修 2m 旧墙，2h 可以新建 1m 新墙，假设利用旧墙的长度为 x（单位：m），总共耗费时间为 y（单位：h）。(1)将 y 表示为 x 的函数；(2)当 x 为何值时，修建此围墙所需时间最少，并求出最少用时。",
+   "options": [],
+   "answer": "(1)y=(5/2)x+1000/x-6（x>3）；(2)x=20m 时最少，用时 94h",
+   "analysis": "(1)矩形另一边为 250/x，新墙长为 500/x+x-3，修建用时 2(500/x+x-3)h，维修旧墙用时 x/2 h，故 y=(5/2)x+1000/x-6（x>3）。(2)由基本不等式 y=(5/2)(x+400/x)-6≥(5/2)·40-6=94，x=20 时取等号。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "函数模型应用",
+    "基本不等式求最值",
+    "实际问题",
+    "矩形面积"
+   ],
+   "checkpointTags": [
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "分段函数模型与实际最优化",
+    "基本不等式的实际应用（面积、成本最值）"
+   ],
+   "source": "数学必修一第四章综合测试第48题（小红书公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 185\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"30\" y1=\"60\" x2=\"310\" y2=\"60\"/><line x1=\"70\" y1=\"60\" x2=\"70\" y2=\"140\"/><line x1=\"270\" y1=\"60\" x2=\"270\" y2=\"140\"/><line x1=\"70\" y1=\"140\" x2=\"150\" y2=\"140\"/><line x1=\"190\" y1=\"140\" x2=\"270\" y2=\"140\"/><line x1=\"70\" y1=\"42\" x2=\"270\" y2=\"42\"/><text x=\"155\" y=\"36\" fill=\"#222\" stroke=\"none\">x m</text><line x1=\"150\" y1=\"155\" x2=\"190\" y2=\"155\"/><text x=\"158\" y=\"173\" fill=\"#222\" stroke=\"none\">3 m</text><text x=\"28\" y=\"50\" fill=\"#222\" stroke=\"none\">旧墙</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-49",
+   "no": 49,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "解答",
+   "score": 5,
+   "stem": "设函数 f(x)=a^x+k·a^(-x)（a>0 且 a≠1）是定义域为 R 的奇函数，f(-1)<0。(1)求实数 k 的值并直接写出函数的单调性；(2)在 (1) 的条件下，∃x∈[-2,0] 使得不等式 f(2-t·9^|x+1|)+f(4·3^|x+1|)>0 有解，求实数 t 的取值范围。",
+   "options": [],
+   "answer": "(1)k=-1，f 在 R 上递增；(2)t<6",
+   "analysis": "(1)f(0)=0 得 k=-1；f(-1)=1/a-a<0 得 a>1，f(x)=a^x-a^(-x) 在 R 上递增。(2)不等式化为 f(4·3^|x+1|)>f(t·9^|x+1|-2)，由递增得 t<4/3^|x+1|+2/9^|x+1| 有解。令 m=1/3^|x+1|∈[1/3,1]，4m+2m² 最大值为 6，故 t<6。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "奇函数求参",
+    "单调性",
+    "有解问题",
+    "换元法"
+   ],
+   "checkpointTags": [
+    "奇偶性含参问题（由奇偶性求参数与解析式）",
+    "利用单调性比较大小与解不等式",
+    "一元二次不等式有解（存在性）问题"
+   ],
+   "source": "数学必修一第四章综合测试第49题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS6-MATH-BIXIU1-CH4-ZONGHE-50",
+   "no": 50,
+   "paperId": "mock-xhs6-math-bixiu1-ch4-zonghe",
+   "province": "全国",
+   "subject": "数学",
+   "year": 2026,
+   "type": "解答",
+   "score": 5,
+   "stem": "已知函数 f(x)=log_(1/2)((x+2)/(x-2))。(1)求函数 f(x) 的定义域；(2)判断函数 f(x) 的奇偶性，并给出证明；(3)判断函数 f(x) 在 (2,+∞) 上的单调性，并解不等式：f(x²+x+5)+f(-2x²+4x-9)>0。",
+   "options": [],
+   "answer": "(1)(-∞,-2)∪(2,+∞)；(2)奇函数；(3)在 (2,+∞) 上递增，不等式解集为 (1,4)",
+   "analysis": "(1)(x+2)/(x-2)>0 得 x<-2 或 x>2。(2)定义域关于原点对称，f(-x)=-f(x)，为奇函数。(3)内层 (x+2)/(x-2)=1+4/(x-2) 在 (2,+∞) 递减，外层 log_(1/2) 递减，故 f 递增。不等式化为 f(x²+x+5)>f(2x²-4x+9)，两真数式均大于 2，得 x²+x+5>2x²-4x+9，即 x²-5x+4<0，解集为 (1,4)。",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数型函数定义域",
+    "奇偶性证明",
+    "复合函数单调性",
+    "解不等式"
+   ],
+   "checkpointTags": [
+    "对数函数的概念与定义域",
+    "奇偶性的判断与证明",
+    "对数型复合函数的单调性与最值",
+    "对数方程与对数不等式"
+   ],
+   "source": "数学必修一第四章综合测试第50题（小红书公开帖）"
+  }
+ ],
+ "answerNote": "图片8张为试卷8页；PDF共39页=试卷8页+参考答案31页，含完整解析。50题：单选20、多选10、填空10、解答10。卷面未标注分值与时长，分值按单选2分、多选3分、填空3分、解答5分推定（总分150），时长推定120分钟，年份按2026记。第6题选项为图象，已转述为文字特征并带四小图SVG；第45题原参考答案C1/C2对应关系与图示标注不一致，已按图示更正并在解析明示；第17题log_a b需a≠1，题面未明示，已注明。"
+}
