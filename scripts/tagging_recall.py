@@ -48,11 +48,29 @@ AND_SYN = {
 
 def load_pool(ref):
     pool = []  # dict kind, stem, chapter, tags, checkpointTags, subject, source, type
+    _cache = {}
     def read(path):
         if ref:
-            out = subprocess.run(["git", "-C", ROOT, "show", f"{ref}:{path}"],
-                                 capture_output=True, text=True)
-            return out.stdout if out.returncode == 0 else None
+            if not _cache:  # cat-file --batch 一次读全部 (逐文件 git show 太慢)
+                paths = []
+                for d in ("shared-data/papers-structured", "shared-data/mock-papers"):
+                    paths += [x for x in listdir(d) if not x.endswith("index.json")]
+                paths.append("shared-data/questions/vector-bank.json")
+                proc = subprocess.run(
+                    ["git", "-C", ROOT, "cat-file", "--batch"],
+                    input=("\n".join(f"{ref}:{x}" for x in paths) + "\n").encode(),
+                    capture_output=True)
+                out, pos = proc.stdout, 0
+                for x in paths:
+                    nl = out.index(b"\n", pos)
+                    header = out[pos:nl].decode(); pos = nl + 1
+                    parts = header.split(" ")
+                    if len(parts) < 3 or parts[1] == "missing":
+                        _cache[x] = None; continue
+                    size = int(parts[2])
+                    _cache[x] = out[pos:pos + size].decode("utf-8", "replace")
+                    pos += size + 1
+            return _cache.get(path)
         p = os.path.join(ROOT, path)
         return open(p, encoding="utf-8").read() if os.path.exists(p) else None
     def listdir(path):
