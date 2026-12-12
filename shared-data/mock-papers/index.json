@@ -1,5 +1,5 @@
 {
-  "batch": "v9.57 Lane A（2026-12-12，分支v957-mock，基线origin/main=0b7c706）按QUOTA-5000配额缺口新增6套/176题：2025仁寿县高二上1月期末联考生物29题（21cnjy全文页，选必一内环境稳态+神经调节；第20题与2023甲卷生物真题重复跳过）、2026莆田一中高二下期中生物14题（21cnjy全文页，选必二第四章生态+选必三；第10、11、12、13、18、19题原图数值无法转述核实跳过）、2024牛栏山一中高一（下）期末化学24题（gaokzx合刊PDF 23页含详解，必修二有机基础+反应与能量/速率限度；第13题官方答案A与独立复算D不一致按加严闸门跳过，第6、27题图/表缺失无法核实跳过）、2024通州区高二（下）期末数学12题（gaokzx合刊答案卷+公开试题PDF，选必三条件概率/全概率/二项/正态/独立性；第2、3、4、6、9、10、11、14、15题双栏扫描公式乱序无法确证跳过）、2023海淀区高二上期末英语25题（book118公开试下载解析版前半卷部分入库：完形10+语法填空10+阅读5，补词汇与语法；第25题选项截断跳过）、2021西城高二上期末英语72题（我爱学习全文页，完形15+阅读15+选词7+语法填空10+完成句子5+阅读表达4+书面表达1+听力15依录音稿核定注明无音频）。逐题独立复算+原答案对照双验，不一致/无法核实跳过明示，绝不编造；新题逐题多标签+checkpointTags挂2503二级考点原文（英语题型/语法细标签）；查重零重复（重复1题跳过）；物理本轮零新增，语文/地理零新增。累计190套、结构化183套/4172题（英语1228、生物848、数学807、化学704、物理585），距每科5000道目标合计差20828道；搜索库条目186，直链文件107个（去重后）。三镜像已同步。",
+  "batch": "v9.57 Lane A（2026-12-12，分支v957-mock，基线origin/main=0b7c706）按QUOTA-5000配额缺口新增6套/176题：2025仁寿县高二上1月期末联考生物29题（21cnjy全文页，选必一内环境稳态+神经调节；第20题与2023甲卷生物真题重复跳过）、2026莆田一中高二下期中生物14题（21cnjy全文页，选必二第四章生态+选必三；第10、11、12、13、18、19题原图数值无法转述核实跳过）、2024牛栏山一中高一（下）期末化学24题（gaokzx合刊PDF 23页含详解，必修二有机基础+反应与能量/速率限度；第13题官方答案A与独立复算D不一致按加严闸门跳过，第6、27题图/表缺失无法核实跳过）、2024通州区高二（下）期末数学12题（gaokzx合刊答案卷+公开试题PDF，选必三条件概率/全概率/二项/正态/独立性；第2、3、4、6、9、10、11、14、15题双栏扫描公式乱序无法确证跳过）、2023海淀区高二上期末英语25题（book118公开试下载解析版前半卷部分入库：完形10+语法填空10+阅读5，补词汇与语法；第25题选项截断跳过）、2021西城高二上期末英语72题（我爱学习全文页，完形15+阅读15+选词7+语法填空10+完成句子5+阅读表达4+书面表达1+听力15依录音稿核定注明无音频）。逐题独立复算+原答案对照双验，不一致/无法核实跳过明示，绝不编造；新题逐题多标签+checkpointTags挂2503二级考点原文（英语题型/语法细标签）；查重零重复（重复1题跳过）；物理本轮零新增，语文/地理零新增。累计190套、结构化183套/4172题（英语1228、生物848、数学807、化学704、物理585），距每科5000道目标合计差20828道；搜索库条目186，直链文件107个（去重后）。三镜像已同步。；v9.57 Lane A2（2026-12-12，分支v957-mock2，基线origin/main=0b7c706）生物/化学专线按QUOTA-5000配额缺口新增4套/71题：2024西城高二（上）期末生物15题（gaokzx合刊，选必一第一章内环境稳态为主；图依赖6题跳过）、2026江西上饶高二（下）阶段训练生物15题（21cnjy全文页，选必二第四章生态/生物多样性为主；官方答案无法复算1题+图依赖5题跳过）、2022海淀高二（上）期末化学15题（gaokzx合刊，选必一原理+滴定实验；图依赖4题跳过）、2023西城高一（下）期末化学26题（gaokzx合刊，必修二有机/能量+实验工具；图依赖/文本缺失6题+题表不一致1题跳过）。逐题官方答案核对+独立复算双验，不一致/无法核实一律跳过明示；新题逐题多标签+checkpointTags挂2503二级考点原文；与现有8349题题干查重无高相似重复；数学/英语/物理零新增，语文/地理零新增。累计188套、结构化181套/4067题（英语1131、生物835、数学795、化学721、物理585），距每科5000道目标合计差20933道；搜索库条目184，直链文件106个（去重后实测）。三镜像已同步。",
   "excluded": [
     {
       "paper": "广东高考英语模拟卷05（黄金卷）",
@@ -5808,6 +5808,130 @@
         "sourceUrl": "https://www.woilearn.com/english/2021/13969/",
         "url": null
       }
+    },
+    {
+      "id": "mock-2024-xicheng-bio-g2up",
+      "title": "北京市西城区2023—2024学年度第一学期期末试卷高二生物",
+      "year": 2024,
+      "province": "北京市西城区",
+      "subject": "生物",
+      "grade": "高二",
+      "duration": 90,
+      "totalScore": 100,
+      "questionCount": 15,
+      "structure": {
+        "objective": 11,
+        "subjective": 4
+      },
+      "structuredFile": "2024-xicheng-bio-g2up.json",
+      "note": "北京高考在线（gaokzx）合刊PDF（试题+答案及评分参考，满分100分、时长90分钟），官方答案逐题核对+独立复算双验，入库15题，选必一第一章内环境稳态与神经/体液/免疫调节为主，兼选必二种群群落；第3、6、10、11题图依赖（膜电位/NGF/疫苗流程/生长素曲线图数据无法从文本核实）、第20、21题图依赖（IFNγ柱状图/糖耐量曲线图）跳过明示；图信息文字转述",
+      "credibility": "公开转载",
+      "examType": "mock",
+      "paperFile": {
+        "filename": "北京市西城区2023—2024学年度第一学期期末试卷高二生物（试题+答案合刊PDF）",
+        "sourceName": "北京高考在线",
+        "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/f43a622d-5c9d-4e91-bab3-4a59f66aef4c.pdf",
+        "url": "https://cdn.gaokzx.com/zixunzhan/202403/f43a622d-5c9d-4e91-bab3-4a59f66aef4c.pdf"
+      },
+      "answerFile": {
+        "filename": "北京市西城区2023—2024学年度第一学期期末试卷高二生物（试题+答案合刊PDF）",
+        "sourceName": "北京高考在线",
+        "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/f43a622d-5c9d-4e91-bab3-4a59f66aef4c.pdf",
+        "url": "https://cdn.gaokzx.com/zixunzhan/202403/f43a622d-5c9d-4e91-bab3-4a59f66aef4c.pdf"
+      }
+    },
+    {
+      "id": "mock-2026-shangrao-bio-g2down",
+      "title": "江西上饶市婺源县紫阳中学、铅山县致远高中等校2025-2026学年高二下学期阶段性训练（一）生物试卷",
+      "year": 2026,
+      "province": "江西省上饶市",
+      "subject": "生物",
+      "grade": "高二",
+      "duration": 75,
+      "totalScore": 100,
+      "questionCount": 15,
+      "structure": {
+        "objective": 12,
+        "subjective": 3
+      },
+      "structuredFile": "2026-shangrao-bio-g2down.json",
+      "note": "21世纪教育网公开全文页（含参考答案，满分100分），官方答案逐题核对+独立复算双验，入库15题，选必二生态系统/生物多样性/生态工程为主（第四章人与环境重点）；第1题官方答案B表述无法复算成立（标记重捕估算种群数量而非K值）、第7、8、9、20、21题图依赖跳过明示；第3题原卷酵母菌/小球藻表述不一致已明示；时长原卷未刊按75分钟推定；图信息文字转述",
+      "credibility": "公开转载",
+      "examType": "mock",
+      "paperFile": {
+        "filename": "江西上饶市婺源县紫阳中学、铅山县致远高中等校2025-2026学年高二下学期阶段性训练（一）生物试卷（21世纪教育网全文页）",
+        "sourceName": "21世纪教育网",
+        "sourceUrl": "https://zy.21cnjy.com/25817014",
+        "url": null
+      },
+      "answerFile": {
+        "filename": "江西上饶市婺源县紫阳中学、铅山县致远高中等校2025-2026学年高二下学期阶段性训练（一）生物试卷（21世纪教育网全文页）",
+        "sourceName": "21世纪教育网",
+        "sourceUrl": "https://zy.21cnjy.com/25817014",
+        "url": null
+      }
+    },
+    {
+      "id": "mock-2022-haidian-chem-g2up",
+      "title": "2022北京海淀高二（上）期末化学试卷",
+      "year": 2022,
+      "province": "北京市海淀区",
+      "subject": "化学",
+      "grade": "高二",
+      "duration": 90,
+      "totalScore": 100,
+      "questionCount": 15,
+      "structure": {
+        "objective": 12,
+        "subjective": 3
+      },
+      "structuredFile": "2022-haidian-chem-g2up.json",
+      "note": "北京高考在线（gaokzx）合刊PDF（试题+参考答案，满分100分），官方答案逐题核对+独立复算双验，入库15题，选必一化学反应原理（平衡/电离水解/电化学/盖斯定律）与实验滴定为主；第11题燃料电池图电极标注、第14题沉淀转化实验图、第17题三套装置图、第18题pH分布图图依赖跳过明示；第16题ΔH2末位数字文本缺失由盖斯计算反推41.2并明示；时长原卷未刊按90分钟推定",
+      "credibility": "公开转载",
+      "examType": "mock",
+      "paperFile": {
+        "filename": "2022北京海淀高二（上）期末化学试卷（试题+答案合刊PDF）",
+        "sourceName": "北京高考在线",
+        "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/99349dbc-e623-46c7-b49d-d4dce13f5661.pdf",
+        "url": "https://cdn.gaokzx.com/zixunzhan/202403/99349dbc-e623-46c7-b49d-d4dce13f5661.pdf"
+      },
+      "answerFile": {
+        "filename": "2022北京海淀高二（上）期末化学试卷（试题+答案合刊PDF）",
+        "sourceName": "北京高考在线",
+        "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/99349dbc-e623-46c7-b49d-d4dce13f5661.pdf",
+        "url": "https://cdn.gaokzx.com/zixunzhan/202403/99349dbc-e623-46c7-b49d-d4dce13f5661.pdf"
+      }
+    },
+    {
+      "id": "mock-2023-xicheng-chem-g1down",
+      "title": "2023北京西城高一（下）期末化学试卷",
+      "year": 2023,
+      "province": "北京市西城区",
+      "subject": "化学",
+      "grade": "高一",
+      "duration": 90,
+      "totalScore": 100,
+      "questionCount": 26,
+      "structure": {
+        "objective": 20,
+        "subjective": 6
+      },
+      "structuredFile": "2023-xicheng-chem-g1down.json",
+      "note": "北京高考在线（gaokzx）合刊PDF（试题+参考答案，满分100分、时长90分钟），官方答案逐题核对+独立复算双验，入库26题，必修二有机基础/化学反应与能量/资源开发与化学实验工具类为主；第9题分子模型图、第15题结构式缺失、第16题NO分解过程图、第21题速率图、第25题氧气浓度图、第27题题表温度数据与设问不一致、第31题转化图方程式缺失跳过明示；图信息文字转述，作图小问从略明示",
+      "credibility": "公开转载",
+      "examType": "mock",
+      "paperFile": {
+        "filename": "2023北京西城高一（下）期末化学试卷（试题+答案合刊PDF）",
+        "sourceName": "北京高考在线",
+        "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/8ba8a7b8-a03b-4aa4-a191-d8fa85ffb410.pdf",
+        "url": "https://cdn.gaokzx.com/zixunzhan/202403/8ba8a7b8-a03b-4aa4-a191-d8fa85ffb410.pdf"
+      },
+      "answerFile": {
+        "filename": "2023北京西城高一（下）期末化学试卷（试题+答案合刊PDF）",
+        "sourceName": "北京高考在线",
+        "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/8ba8a7b8-a03b-4aa4-a191-d8fa85ffb410.pdf",
+        "url": "https://cdn.gaokzx.com/zixunzhan/202403/8ba8a7b8-a03b-4aa4-a191-d8fa85ffb410.pdf"
+      }
     }
   ],
   "perSubject": {
@@ -5820,27 +5944,27 @@
       "structured": 585
     },
     "生物": {
-      "papers": 45,
-      "structured": 848
+      "papers": 47,
+      "structured": 878
     },
     "英语": {
       "papers": 26,
       "structured": 1228
     },
     "化学": {
-      "papers": 40,
-      "structured": 704
+      "papers": 42,
+      "structured": 745
     }
   },
   "scope": "2022-2026年全国各地高中模拟试卷，5科（数英物化生），高一至高三",
   "targetPerSubject": 5000,
   "totals": {
-    "papers": 190,
-    "structuredPapers": 183,
-    "structuredQuestions": 4172,
-    "searchIndexEntries": 186,
-    "directPdfUrls": 107
+    "papers": 194,
+    "structuredPapers": 187,
+    "structuredQuestions": 4243,
+    "searchIndexEntries": 190,
+    "directPdfUrls": 110
   },
   "updatedAt": "2026-12-12",
-  "version": 42
+  "version": 43
 }
