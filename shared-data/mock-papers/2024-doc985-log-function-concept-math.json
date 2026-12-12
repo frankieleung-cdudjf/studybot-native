@@ -1,0 +1,77 @@
+{
+ "answerNote": "DOC985公开预览解析版，逐题独立复算与官方答案对照双验一致后入库2题（第1、6题，补必修第一册第四章对数函数概念；同章275581课时精练已于前轮入库，查重拦截未重复收）；跳过明示：第2、3、5、7、8、10、11、12题公式脱落、第4题集合不等式负号错位、第9题游速数值与单位脱落，均不编造；总分100、时长45分钟、每题5分均为同步练习推定明示。 来源：https://www.doc985.com/doc/98260.html",
+ "paper": {
+  "duration": 45,
+  "id": "mock-2024-doc985-log-function-concept-math",
+  "province": "全国（同步练习）",
+  "subject": "数学",
+  "totalScore": 100,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "对数函数形如y＝log_a x（a＞0，且a≠1），真数须恰为x、系数为1。A真数为x＋1，B真数为2x，C真数为x²，均不符合；D中y＝ln x以e为底，符合定义。选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "对数函数的概念与定义域",
+    "对数的概念与常用对数、自然对数"
+   ],
+   "id": "MOCK-2024-DOC985-LOG-FUNCTION-CONCEPT-MATH-01",
+   "no": 1,
+   "options": [
+    "A. y＝log₃(x＋1)",
+    "B. y＝log_a(2x)（a＞0，且a≠1）",
+    "C. y＝log_a x²（a＞0，且a≠1）",
+    "D. y＝ln x"
+   ],
+   "paperId": "mock-2024-doc985-log-function-concept-math",
+   "province": "全国（同步练习）",
+   "score": 5,
+   "source": "高一数学4.4.1对数函数的概念练习（1）（解析版）（DOC985公开预览）第1题",
+   "stem": "下列函数是对数函数的是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数函数定义",
+    "真数形式",
+    "自然对数",
+    "概念辨析",
+    "基础题"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "对数式有意义需底数m－3＞0且m－3≠1、真数6－m＞0，解得3＜m＜6且m≠4，即3＜m＜4或4＜m＜6。选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "对数函数的概念与定义域",
+    "对数的概念与常用对数、自然对数"
+   ],
+   "id": "MOCK-2024-DOC985-LOG-FUNCTION-CONCEPT-MATH-06",
+   "no": 6,
+   "options": [
+    "A. m＞6或m＜3",
+    "B. 3＜m＜6",
+    "C. 3＜m＜4或4＜m＜6",
+    "D. 4＜m＜5"
+   ],
+   "paperId": "mock-2024-doc985-log-function-concept-math",
+   "province": "全国（同步练习）",
+   "score": 5,
+   "source": "高一数学4.4.1对数函数的概念练习（1）（解析版）（DOC985公开预览）第6题",
+   "stem": "在n＝log₍ₘ₋₃₎(6－m)中，实数m的取值范围是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数式有意义",
+    "底数条件",
+    "真数条件",
+    "取值范围",
+    "参数范围"
+   ],
+   "type": "单选",
+   "year": 2024
+  }
+ ]
+}
