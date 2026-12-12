@@ -1,0 +1,781 @@
+{
+ "paper": {
+  "id": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+  "province": "全国",
+  "subject": "生物",
+  "year": 2025,
+  "duration": 60,
+  "totalScore": 100
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-01",
+   "no": 1,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "某研究性学习小组做了两组实验：甲组用无放射性的T2噬菌体去侵染用³H、³⁵S标记的大肠杆菌；乙组用³H、³⁵S标记的T2噬菌体去侵染无放射性的大肠杆菌。经短时间保温、搅拌、离心后，分析放射性情况。若该过程中大肠杆菌未裂解，下列有关说法正确的是（　）",
+   "options": [
+    "A. 甲组上清液与沉淀物放射性都很强",
+    "B. 乙组子代噬菌体的DNA分子中可检测到³H、³⁵S",
+    "C. 乙组上清液放射性很强而沉淀物几乎无放射性",
+    "D. 甲组子代噬菌体的蛋白质与DNA分子中都可检测到³H"
+   ],
+   "answer": "D",
+   "analysis": "甲组标记在细菌，上清液主要为未标记噬菌体外壳，放射性弱，A错误；乙组子代DNA含亲代DNA链可检测³H，但DNA不含S元素，无³⁵S，B错误；乙组沉淀物含进入细菌的³H标记DNA，放射性较强，C错误；甲组子代噬菌体以标记细菌原料合成蛋白质和DNA，均可检测³H，D正确。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "³H标记",
+    "³⁵S标记",
+    "上清液沉淀物",
+    "子代噬菌体"
+   ],
+   "checkpointTags": [
+    "噬菌体侵染细菌的实验",
+    "经典遗传物质探索实验的综合比较"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第1题"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-02",
+   "no": 2,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "某兴趣小组对格里菲思的实验进行了改良，将R型细菌、S型细菌、加热致死的S型细菌、R型细菌和加热致死的S型细菌的混合物分别接种到甲、乙、丙、丁四个相同的培养基上，在适宜的无菌条件下进行培养，一段时间后，菌落的生长情况如图所示（甲只有R型菌落，乙只有S型菌落，丙无菌落，丁有R型和S型菌落）。下列叙述正确的是（　）",
+   "options": [
+    "A. 格里菲思从死亡小鼠中分离出的S型细菌可能是由R型细菌转化并繁殖而来",
+    "B. 该实验的自变量是培养基上生长的菌落种类",
+    "C. 以上实验结果能证明加热致死的S型细菌的DNA已进入R型细菌中",
+    "D. 丁中出现的所有S型菌落都是由R型细菌直接大量转化而来的"
+   ],
+   "answer": "A",
+   "analysis": "丁中出现S型菌落说明R型细菌可被转化，格里菲思分离的S型细菌可能由R型转化并繁殖而来，A正确；自变量是接种细菌种类，B错误；该实验不能证明转化因子是DNA，C错误；转化是少数R型细菌，S型菌落多由转化后繁殖形成，D错误。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "格里菲思改良实验",
+    "R型S型菌落",
+    "转化",
+    "自变量"
+   ],
+   "checkpointTags": [
+    "肺炎链球菌的体内转化实验",
+    "肺炎链球菌的体外转化实验"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第2题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 174\" width=\"680\" height=\"174\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"340\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">四组培养基菌落生长情况</text><rect x=\"70\" y=\"44\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"68\" font-size=\"14\" text-anchor=\"middle\">甲：只有R型菌落　乙：只有S型菌落</text><line x1=\"340\" y1=\"82\" x2=\"340\" y2=\"96\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 96 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"96\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"120\" font-size=\"14\" text-anchor=\"middle\">丙：无菌落　丁：R型和S型菌落</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-03",
+   "no": 3,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "如图是T2噬菌体侵染细菌实验部分过程示意图（蛋白质外壳以³⁵S标记，DNA注入细菌，培养一段时间后搅拌、离心，得上清液和沉淀物）。下列叙述错误的是（　）",
+   "options": [
+    "A. 搅拌的目的是使吸附在细菌上的噬菌体与其分离",
+    "B. 该实验若搅拌不充分，可能会影响实验结果",
+    "C. 该实验结果是上清液中放射性较高，沉淀物中放射性较低",
+    "D. 为获得含³⁵S标记的T2噬菌体，可用含³⁵S标记的培养基培养"
+   ],
+   "answer": "D",
+   "analysis": "噬菌体不能在培养基上直接培养，须先用含³⁵S培养基培养细菌，再用细菌培养噬菌体，D错误；³⁵S标记蛋白质外壳留在细菌外，搅拌分离后上清液放射性高，A、B、C正确。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "³⁵S标记",
+    "搅拌目的",
+    "上清液放射性",
+    "噬菌体培养"
+   ],
+   "checkpointTags": [
+    "噬菌体侵染细菌的实验",
+    "经典遗传物质探索实验的综合比较"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第3题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 226\" width=\"680\" height=\"226\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"340\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">T2噬菌体侵染细菌实验示意图</text><rect x=\"70\" y=\"44\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"68\" font-size=\"14\" text-anchor=\"middle\">噬菌体蛋白质（³⁵S）外壳吸附细菌，DNA注入</text><line x1=\"340\" y1=\"82\" x2=\"340\" y2=\"96\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 96 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"96\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"120\" font-size=\"14\" text-anchor=\"middle\">培养一段时间后搅拌、离心</text><line x1=\"340\" y1=\"134\" x2=\"340\" y2=\"148\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 148 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"148\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"172\" font-size=\"14\" text-anchor=\"middle\">上清液与沉淀物分离</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-04",
+   "no": 4,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "在烟草花叶病毒感染烟草的实验中，将烟草花叶病毒（TMV）放入水和苯酚中振荡，实现TMV的蛋白质和RNA分离，再分别去感染烟草。如图为TMV感染烟草实验的示意图（RNA接种正常烟草→感染病毒，蛋白质接种→未感染病毒）。下列叙述正确的是（　）",
+   "options": [
+    "A. 本实验和格里菲思的肺炎链球菌体内转化实验的思路一致",
+    "B. TMV的遗传信息储存在核糖核苷酸的排列顺序中",
+    "C. TMV以自身的RNA为模板，在TMV的核糖体中合成蛋白质",
+    "D. 本实验说明TMV的遗传物质主要是RNA，不是蛋白质"
+   ],
+   "answer": "B",
+   "analysis": "本实验将RNA与蛋白质分开单独研究，与艾弗里实验思路一致，A错误；TMV遗传物质是RNA，遗传信息储存在核糖核苷酸排列顺序中，B正确；TMV无核糖体，利用宿主核糖体，C错误；TMV遗传物质是RNA而非“主要是RNA”，D错误。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "烟草花叶病毒",
+    "RNA遗传物质",
+    "核糖核苷酸排列",
+    "实验思路"
+   ],
+   "checkpointTags": [
+    "RNA 是遗传物质的证据（烟草花叶病毒）",
+    "核酸中蕴藏的遗传信息",
+    "经典遗传物质探索实验的综合比较"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第4题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 226\" width=\"680\" height=\"226\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"340\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">TMV感染烟草实验</text><rect x=\"70\" y=\"44\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"68\" font-size=\"14\" text-anchor=\"middle\">TMV在水和苯酚中振荡分离RNA与蛋白质</text><line x1=\"340\" y1=\"82\" x2=\"340\" y2=\"96\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 96 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"96\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"120\" font-size=\"14\" text-anchor=\"middle\">RNA接种正常烟草→感染病毒</text><line x1=\"340\" y1=\"134\" x2=\"340\" y2=\"148\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 148 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"148\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"172\" font-size=\"14\" text-anchor=\"middle\">蛋白质接种正常烟草→未感染病毒</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-05",
+   "no": 5,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "下列有关生物体遗传物质的叙述，错误的是（　）",
+   "options": [
+    "A. 发菜的遗传物质主要是DNA",
+    "B. 烟草花叶病毒的核酸只有RNA",
+    "C. 小鼠的遗传物质主要分布于细胞核",
+    "D. 流感病毒的遗传物质彻底水解可产生6种物质"
+   ],
+   "answer": "A",
+   "analysis": "发菜为细胞生物，遗传物质是DNA而非“主要是DNA”，A错误；TMV核酸只有RNA，小鼠DNA主要分布于细胞核，流感病毒RNA彻底水解得磷酸、核糖和4种碱基共6种，B、C、D正确。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "发菜",
+    "遗传物质",
+    "核酸种类",
+    "彻底水解"
+   ],
+   "checkpointTags": [
+    "DNA 是主要的遗传物质的结论",
+    "RNA 是遗传物质的证据（烟草花叶病毒）",
+    "核苷酸的结构与组成"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第5题"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-06",
+   "no": 6,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "如图为某DNA分子的部分平面结构图（碱基对自上而下为A-T、C-G、G-C、T-A；①为脱氧核糖，②为磷酸，③指向脱氧核糖，④指向磷酸二酯键，⑤为T-A间氢键），下列叙述正确的是（　）",
+   "options": [
+    "A. 图中①②分别表示核糖、磷酸，与碱基T一起构成一个核苷酸",
+    "B. 图中⑤是氢键，③是磷酸二酯键",
+    "C. 解旋后的DNA分子不具有规则的双螺旋结构，并失去复制功能",
+    "D. 双链DNA分子中，若一条脱氧核苷酸链中G＋C＝28%，则DNA分子中A占36%"
+   ],
+   "answer": "D",
+   "analysis": "①为脱氧核糖而非核糖，A错误；③为脱氧核糖，④为磷酸二酯键，B错误；解旋是复制的必要步骤，不失去复制功能，C错误；一条链G+C=28%则整个DNA中G+C=28%，A=(100%-28%)/2=36%，D正确。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "DNA平面结构",
+    "磷酸二酯键",
+    "氢键",
+    "碱基比例"
+   ],
+   "checkpointTags": [
+    "DNA 的结构特点",
+    "碱基互补配对原则",
+    "碱基比例的相关计算"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第6题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 226\" width=\"680\" height=\"226\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"340\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">DNA分子部分平面结构</text><rect x=\"70\" y=\"44\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"68\" font-size=\"14\" text-anchor=\"middle\">碱基对A-T、C-G、G-C、T-A</text><line x1=\"340\" y1=\"82\" x2=\"340\" y2=\"96\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 96 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"96\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"120\" font-size=\"14\" text-anchor=\"middle\">①脱氧核糖，②磷酸，③脱氧核糖</text><line x1=\"340\" y1=\"134\" x2=\"340\" y2=\"148\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 148 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"148\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"172\" font-size=\"14\" text-anchor=\"middle\">④磷酸二酯键，⑤氢键</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-07",
+   "no": 7,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "如表为几种生物体内的DNA中各种碱基的比例统计结果。猪肝、脾、胰的(A＋T)/(C＋G)分别为1.43、1.43、1.42，牛肺、肾、胃的分别为1.29、1.29、1.30。下列叙述错误的是（　）",
+   "options": [
+    "A. 猪、牛DNA的多样性就是由(A＋T)/(C＋G)不同引起的",
+    "B. 同种生物不同器官细胞的DNA中嘌呤、嘧啶比例约为1",
+    "C. 同种生物不同器官细胞的DNA中(A＋T)/(C＋G)基本相同，说明DNA的碱基组成具有一致性",
+    "D. 牛的肾脏细胞的核酸中(A＋G)/(C＋T)的值可能大于1"
+   ],
+   "answer": "A",
+   "analysis": "DNA多样性由碱基排列顺序千变万化决定，不是由(A+T)/(C+G)比值不同引起的，A错误；双链DNA嘌呤与嘧啶比例约为1，同种生物不同器官比值基本相同，细胞核酸含RNA单链，(A+G)/(C+T)可能大于1，B、C、D正确。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "碱基比例表",
+    "DNA多样性",
+    "嘌呤嘧啶比",
+    "核酸"
+   ],
+   "checkpointTags": [
+    "碱基比例的相关计算",
+    "DNA 分子的多样性与特异性",
+    "碱基互补配对原则"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第7题"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-08",
+   "no": 8,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "原核生物环状DNA的复制有多种方式，如图所示为其中的一种——θ型复制（环状DNA局部解旋形成复制泡，新链合成方向以箭头表示）。下列叙述错误的是（　）",
+   "options": [
+    "A. 环状DNA中每个磷酸基团都连接两个五碳糖",
+    "B. 环状DNA进行θ型复制时遵循碱基互补配对原则",
+    "C. 新合成的两条子链均由各自的3′端向5′端延伸",
+    "D. 复制完成后每个子代DNA中仅一条链是新合成的"
+   ],
+   "answer": "C",
+   "analysis": "新链均由5′端向3′端延伸，C错误；环状DNA无游离端，每个磷酸连接两个五碳糖，复制遵循碱基互补配对且为半保留复制，A、B、D正确。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "θ型复制",
+    "环状DNA",
+    "子链延伸方向",
+    "半保留复制"
+   ],
+   "checkpointTags": [
+    "DNA 复制的过程",
+    "DNA 的结构特点",
+    "DNA 半保留复制的实验证据"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第8题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 226\" width=\"680\" height=\"226\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"340\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">原核生物环状DNA的θ型复制</text><rect x=\"70\" y=\"44\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"68\" font-size=\"14\" text-anchor=\"middle\">环状DNA局部解旋形成复制泡</text><line x1=\"340\" y1=\"82\" x2=\"340\" y2=\"96\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 96 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"96\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"120\" font-size=\"14\" text-anchor=\"middle\">新链合成箭头表示延伸方向</text><line x1=\"340\" y1=\"134\" x2=\"340\" y2=\"148\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 148 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"148\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"172\" font-size=\"14\" text-anchor=\"middle\">复制完成后子代DNA各含一条新链</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-09",
+   "no": 9,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "生长在太平洋西北部的一种水母能发出绿色荧光，这是因为该种水母DNA上有一段长度为5170个碱基对的片段——绿色荧光蛋白基因。转基因实验表明，转入了水母的绿色荧光蛋白基因的转基因鼠，在紫外线的照射下，也能像水母一样发光。这个资料不能表明（　）",
+   "options": [
+    "A. 基因通常含有A、T、C、G四种碱基",
+    "B. 基因是有遗传效应的DNA片段",
+    "C. 基因是DNA上的有一定功能的特异性的碱基排列顺序",
+    "D. DNA的任意片段都能在另一种生物体内控制性状"
+   ],
+   "answer": "D",
+   "analysis": "只有有遗传效应的DNA片段（基因）才能控制性状，任意DNA片段不能，D不能表明；A、B、C均可由资料表明。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "绿色荧光蛋白基因",
+    "转基因鼠",
+    "遗传效应",
+    "特异性碱基排列"
+   ],
+   "checkpointTags": [
+    "基因的概念",
+    "基因与遗传信息",
+    "DNA 分子的多样性与特异性"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第9题"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-10",
+   "no": 10,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "DNA复制和转录的共同点是（　）",
+   "options": [
+    "A. 都需要酶催化",
+    "B. 都只发生在细胞核内",
+    "C. 都以脱氧核苷酸为原料",
+    "D. 不需要ATP提供能量"
+   ],
+   "answer": "A",
+   "analysis": "复制和转录均需要酶催化并消耗能量，A正确、D错误；二者也可在细胞质（线粒体、叶绿体、原核细胞）中发生，B错误；转录以核糖核苷酸为原料，C错误。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "DNA复制",
+    "转录",
+    "酶催化",
+    "原料"
+   ],
+   "checkpointTags": [
+    "转录、翻译与 DNA 复制的比较",
+    "DNA 复制的条件、场所与特点",
+    "转录的过程"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第10题"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-11",
+   "no": 11,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "如图是自然界生物的中心法则图解中某个遗传信息的流动过程（M基因经①形成物质A，物质A经②RNA剪切、③RNA拼接形成物质B）。下列相关叙述错误的是（　）",
+   "options": [
+    "A. 图中①过程表示遗传信息的转录过程",
+    "B. 图中①过程以脱氧核糖核苷酸为原料，需要RNA聚合酶的参与",
+    "C. 该过程发生的场所主要为细胞核，物质B上可能存在密码子",
+    "D. 该过程存在T—A、A—U、C—G和G—C 4种碱基配对方式"
+   ],
+   "answer": "B",
+   "analysis": "①为转录，以核糖核苷酸为原料，B错误；物质B为成熟mRNA，可能存在密码子，转录场所主要为细胞核，碱基配对有T-A、A-U、C-G、G-C，A、C、D正确。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "中心法则",
+    "转录",
+    "RNA剪切拼接",
+    "密码子"
+   ],
+   "checkpointTags": [
+    "中心法则",
+    "转录的过程",
+    "密码子与反密码子"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第11题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 174\" width=\"680\" height=\"174\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"340\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">遗传信息流动过程</text><rect x=\"70\" y=\"44\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"68\" font-size=\"14\" text-anchor=\"middle\">M基因—①→物质A（前体RNA）</text><line x1=\"340\" y1=\"82\" x2=\"340\" y2=\"96\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 96 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"96\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"120\" font-size=\"14\" text-anchor=\"middle\">物质A—②RNA剪切、③RNA拼接→物质B（成熟mRNA）</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-12",
+   "no": 12,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "某种冠状病毒具有包膜和单条正链RNA，该病毒的相关增殖过程如图所示，a～e表示相应的生理过程（(+)RNA经a形成(-)RNA，(+)RNA经b形成RNA聚合酶，(-)RNA经c形成(+)RNA，(-)RNA经d形成mRNA，mRNA经e形成病毒蛋白质）。下列有关叙述正确的是（　）",
+   "options": [
+    "A. b是转录过程，e是翻译过程",
+    "B. a、c过程都需要RNA聚合酶",
+    "C. a过程通常发生在b过程之前",
+    "D. 参与过程e的mRNA上每3个相邻碱基都能决定1个氨基酸"
+   ],
+   "answer": "B",
+   "analysis": "b、e均为翻译，A错误；a、c为RNA复制，需要RNA聚合酶（RNA复制酶），B正确；须先经b翻译出RNA聚合酶才能进行a，C错误；终止密码子不决定氨基酸，D错误。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "冠状病毒",
+    "正链RNA",
+    "RNA复制",
+    "RNA聚合酶"
+   ],
+   "checkpointTags": [
+    "中心法则",
+    "翻译的过程",
+    "密码子与反密码子"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第12题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 226\" width=\"680\" height=\"226\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"340\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">冠状病毒增殖过程</text><rect x=\"70\" y=\"44\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"68\" font-size=\"14\" text-anchor=\"middle\">(+)RNA—a→(-)RNA—c→(+)RNA</text><line x1=\"340\" y1=\"82\" x2=\"340\" y2=\"96\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 96 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"96\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"120\" font-size=\"14\" text-anchor=\"middle\">(+)RNA—b→RNA聚合酶</text><line x1=\"340\" y1=\"134\" x2=\"340\" y2=\"148\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 148 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"148\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"172\" font-size=\"14\" text-anchor=\"middle\">(-)RNA—d→mRNA—e→病毒蛋白质</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-13",
+   "no": 13,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "基因结构中的启动子区域是RNA聚合酶识别与结合的位点，不编码氨基酸。如图表示某基因的部分结构中的碱基序列（启动子区域M链5′-(P)-AGCTAGCA、N链HO-TCGATCGT；编码区M链ATGCTC……ATG AACTGGGGCA-OH，N链TACGAG……TACTTGACCCGT-(P)）。下列叙述正确的是（　）",
+   "options": [
+    "A. M链的—OH端为5′端",
+    "B. 该基因转录的模板链为M链",
+    "C. 该基因转录出的第一个密码子是5′-AUG-3′",
+    "D. 翻译时，mRNA上只结合1个核糖体形成1条肽链"
+   ],
+   "answer": "C",
+   "analysis": "M链—OH端为3′端，A错误；编码区M链含ATG起始密码子对应序列，M链为编码链、N链为模板链，B错误；转录出mRNA第一个密码子为5′-AUG-3′，C正确；一条mRNA可结合多个核糖体，D错误。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "启动子",
+    "模板链",
+    "起始密码子",
+    "多聚核糖体"
+   ],
+   "checkpointTags": [
+    "转录的过程",
+    "密码子与反密码子",
+    "多聚核糖体与翻译效率"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第13题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 226\" width=\"680\" height=\"226\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"340\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">基因部分结构碱基序列</text><rect x=\"70\" y=\"44\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"68\" font-size=\"14\" text-anchor=\"middle\">启动子区域：M链(P)-AGCTAGCA，N链HO-TCGATCGT</text><line x1=\"340\" y1=\"82\" x2=\"340\" y2=\"96\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 96 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"96\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"120\" font-size=\"14\" text-anchor=\"middle\">编码区：M链ATGCTC……ATG AACTGGGGCA-OH</text><line x1=\"340\" y1=\"134\" x2=\"340\" y2=\"148\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 148 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"148\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"172\" font-size=\"14\" text-anchor=\"middle\">编码区：N链TACGAG……TACTTGACCCGT-(P)</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-14",
+   "no": 14,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "如图表示某生物细胞中基因表达的过程（Ⅰ为DNA转录出mRNA，Ⅱ为多个核糖体结合mRNA合成多肽链），下列有关叙述错误的是（　）",
+   "options": [
+    "A. 图中Ⅰ为转录过程，Ⅱ为翻译过程，在细菌细胞中可进行图示过程",
+    "B. 转录只是转录一部分DNA，所需的RNA聚合酶也有解旋的功能",
+    "C. Ⅰ、Ⅱ过程都有水的形成，但形成的化学键不同",
+    "D. 细胞分化导致基因的选择性表达"
+   ],
+   "answer": "D",
+   "analysis": "基因的选择性表达导致细胞分化，D因果颠倒、错误；细菌转录翻译可同时进行，RNA聚合酶兼有解旋功能，转录形成磷酸二酯键、翻译形成肽键均产生水，A、B、C正确。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "基因表达",
+    "转录翻译",
+    "RNA聚合酶解旋",
+    "细胞分化"
+   ],
+   "checkpointTags": [
+    "转录的过程",
+    "翻译的过程",
+    "基因的选择性表达",
+    "多聚核糖体与翻译效率"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第14题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 226\" width=\"680\" height=\"226\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"340\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">基因表达过程</text><rect x=\"70\" y=\"44\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"68\" font-size=\"14\" text-anchor=\"middle\">Ⅰ转录：DNA→mRNA</text><line x1=\"340\" y1=\"82\" x2=\"340\" y2=\"96\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 96 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"96\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"120\" font-size=\"14\" text-anchor=\"middle\">Ⅱ翻译：多个核糖体结合mRNA</text><line x1=\"340\" y1=\"134\" x2=\"340\" y2=\"148\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 148 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"148\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"172\" font-size=\"14\" text-anchor=\"middle\">合成多条多肽链</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-15",
+   "no": 15,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "单选",
+   "score": 2,
+   "stem": "DNA的甲基化是表观遗传的常见形式，甲基化的AVY基因不能与RNA聚合酶结合，故无法进行转录产生mRNA，也就无法进行翻译最终合成相关的蛋白质，从而抑制了基因的表达。下列有关叙述错误的是（　）",
+   "options": [
+    "A. 表观遗传现象普遍存在于生物体生长、发育和衰老的整个生命活动中",
+    "B. AVY基因甲基化的程度越高，基因表达受到的抑制可能越明显",
+    "C. 这种DNA甲基化修饰可以遗传给后代，使后代出现同样的表型",
+    "D. 甲基化的AVY基因通过改变遗传物质来调控基因的表达"
+   ],
+   "answer": "D",
+   "analysis": "DNA甲基化不改变碱基序列（遗传物质），属于表观遗传，D错误；A、B、C正确。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "DNA甲基化",
+    "表观遗传",
+    "AVY基因",
+    "抑制转录"
+   ],
+   "checkpointTags": [
+    "表观遗传",
+    "转录的过程",
+    "基因的选择性表达"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第15题"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-16",
+   "no": 16,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "多选",
+   "score": 3,
+   "stem": "许多抗肿瘤药物可以通过干扰DNA复制及其功能抑制肿瘤细胞的增殖。如表为三种抗肿瘤药物的主要作用机理：①阿糖胞苷抑制DNA聚合酶活性，②放线菌素D抑制DNA的模板功能，③羟基脲阻止脱氧核苷酸的合成。下列叙述正确的是（　）",
+   "options": [
+    "A. ①处理后，肿瘤细胞增殖受阻，停滞在有丝分裂前期",
+    "B. ②处理后，肿瘤细胞中DNA的复制和转录过程都受到抑制",
+    "C. ③处理后，肿瘤细胞中减少了DNA复制的原料，但转录过程不受影响",
+    "D. 将三种药物精准导入肿瘤细胞的技术能抑制肿瘤细胞的增殖，可减弱它们对正常细胞的不利影响"
+   ],
+   "answer": "BCD",
+   "analysis": "抑制DNA聚合酶使细胞停滞在间期（S期），A错误；抑制DNA模板功能同时抑制复制和转录，B正确；阻止脱氧核苷酸合成只减少复制原料，转录以核糖核苷酸为原料不受影响，C正确；精准导入可减弱对正常细胞的不利影响，D正确。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "抗肿瘤药物",
+    "DNA聚合酶抑制",
+    "模板功能",
+    "脱氧核苷酸合成"
+   ],
+   "checkpointTags": [
+    "DNA 复制的过程",
+    "转录的过程",
+    "转录、翻译与 DNA 复制的比较"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第16题"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-17",
+   "no": 17,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "多选",
+   "score": 3,
+   "stem": "兔的毛色由毛囊细胞产生的黑色素决定，黑色素分为黑色的真黑素和褐色的褐黑素两类，细胞中色素合成过程如图所示（T基因→酪氨酸酶，酪氨酸→多巴醌，多巴醌经A酶形成真黑素、经B酶并加半胱氨酸形成褐黑素，A基因→A酶，B基因→B酶）。下列相关叙述错误的是（　）",
+   "options": [
+    "A. 图中信息表明基因能通过控制酶的合成来控制生物性状",
+    "B. 基因型为TtAabb与TTAAbb个体的毛色不同",
+    "C. 图中A、B基因的表达产物分别是A酶和B酶",
+    "D. 图中信息表明基因与性状是一一对应的关系"
+   ],
+   "answer": "BD",
+   "analysis": "TtAabb与TTAAbb均能合成真黑素、不能合成褐黑素，毛色相同，B错误；毛色由多个基因共同控制，基因与性状不是一一对应，D错误；A、C正确。故错误的是BD。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "兔毛色",
+    "真黑素褐黑素",
+    "酶的合成",
+    "基因与性状"
+   ],
+   "checkpointTags": [
+    "基因通过控制酶的合成间接控制性状",
+    "基因与性状的对应关系",
+    "基因型与表型的推断"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第17题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 226\" width=\"680\" height=\"226\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"340\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">兔毛色色素合成过程</text><rect x=\"70\" y=\"44\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"68\" font-size=\"14\" text-anchor=\"middle\">T基因→酪氨酸酶：酪氨酸→多巴醌</text><line x1=\"340\" y1=\"82\" x2=\"340\" y2=\"96\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 96 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"96\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"120\" font-size=\"14\" text-anchor=\"middle\">多巴醌—A酶→真黑素（A基因→A酶）</text><line x1=\"340\" y1=\"134\" x2=\"340\" y2=\"148\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 148 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"148\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"172\" font-size=\"14\" text-anchor=\"middle\">多巴醌+半胱氨酸—B酶→褐黑素（B基因→B酶）</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-18",
+   "no": 18,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "多选",
+   "score": 3,
+   "stem": "如图表示丙型肝炎病毒（HCV）的增殖过程（HCV经受体介导胞吞进入细胞，脱掉衣壳释放(+)RNA，翻译出病毒蛋白含酶和结构蛋白，①(+)RNA→(-)RNA，②(-)RNA→(+)RNA，装配成子代病毒），下列相关叙述正确的是（　）",
+   "options": [
+    "A. 丙型肝炎病毒的遗传信息蕴藏在4种核糖核苷酸的排列顺序中",
+    "B. 若用丙型肝炎病毒重复赫尔希和蔡斯的实验，可以得出RNA是遗传物质的结论",
+    "C. 参与图中丙型肝炎病毒增殖过程的RNA类型有三种",
+    "D. 图中①②过程需要的RNA聚合酶是以宿主细胞的遗传物质为模板合成的"
+   ],
+   "answer": "AC",
+   "analysis": "HCV为RNA病毒，遗传信息蕴藏在4种核糖核苷酸排列顺序中，A正确；HCV无DNA与蛋白质外壳的分离侵染方式，不能重复赫尔希和蔡斯实验，B错误；增殖涉及mRNA（(+)RNA）、tRNA、rRNA三种RNA，C正确；①②所需RNA聚合酶以病毒RNA为模板翻译合成，D错误。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "丙型肝炎病毒",
+    "RNA病毒增殖",
+    "RNA类型",
+    "RNA聚合酶"
+   ],
+   "checkpointTags": [
+    "中心法则",
+    "翻译的过程",
+    "核酸中蕴藏的遗传信息"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第18题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 226\" width=\"680\" height=\"226\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"340\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">丙型肝炎病毒增殖过程</text><rect x=\"70\" y=\"44\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"68\" font-size=\"14\" text-anchor=\"middle\">HCV胞吞进入细胞，脱掉衣壳释放(+)RNA</text><line x1=\"340\" y1=\"82\" x2=\"340\" y2=\"96\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 96 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"96\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"120\" font-size=\"14\" text-anchor=\"middle\">(+)RNA翻译病毒蛋白（酶、结构蛋白）</text><line x1=\"340\" y1=\"134\" x2=\"340\" y2=\"148\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 148 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"148\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"172\" font-size=\"14\" text-anchor=\"middle\">①(+)RNA→(-)RNA，②(-)RNA→(+)RNA，装配</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-19",
+   "no": 19,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "多选",
+   "score": 3,
+   "stem": "当细胞中缺乏氨基酸时，负载tRNA（携带氨基酸的tRNA）会转化为空载tRNA（没有携带氨基酸的tRNA）参与基因表达的调控。如图是缺乏氨基酸时，tRNA调控基因表达的相关过程（①为转录并受抑制，②为翻译，核糖体a、b、c、d结合于mRNA，a上肽链最长、d上最短；空载tRNA激活蛋白激酶Gcn2p抑制翻译，并经④抑制转录）。下列叙述正确的是（　）",
+   "options": [
+    "A. 当细胞缺乏氨基酸时，空载tRNA只通过激活蛋白激酶抑制基因表达",
+    "B. 过程①所需的嘧啶数与嘌呤数一定相等",
+    "C. 过程②中核糖体a结合过的tRNA最多",
+    "D. 终止密码子与核糖体d距离最远"
+   ],
+   "answer": "CD",
+   "analysis": "空载tRNA还可经④抑制转录，A错误；①为转录，RNA中嘧啶数与嘌呤数不一定相等，B错误；核糖体a肽链最长，结合过的tRNA最多，C正确；d肽链最短、距终止密码子最远，D正确。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "空载tRNA",
+    "蛋白激酶Gcn2p",
+    "多聚核糖体",
+    "终止密码子"
+   ],
+   "checkpointTags": [
+    "转录的过程",
+    "翻译的过程",
+    "多聚核糖体与翻译效率",
+    "密码子与反密码子"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第19题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 226\" width=\"680\" height=\"226\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"340\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">缺乏氨基酸时tRNA调控基因表达</text><rect x=\"70\" y=\"44\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"68\" font-size=\"14\" text-anchor=\"middle\">①转录受抑制，②翻译</text><line x1=\"340\" y1=\"82\" x2=\"340\" y2=\"96\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 96 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"96\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"120\" font-size=\"14\" text-anchor=\"middle\">核糖体a、b、c、d，a肽链最长、d最短</text><line x1=\"340\" y1=\"134\" x2=\"340\" y2=\"148\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 148 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"148\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"172\" font-size=\"14\" text-anchor=\"middle\">空载tRNA激活Gcn2p抑制翻译，并抑制转录</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-20",
+   "no": 20,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "多选",
+   "score": 3,
+   "stem": "生物的表观遗传现象的出现主要是因为基因中部分碱基发生了甲基化修饰。许多基因的前端富含CG重复序列，若其中的部分胞嘧啶（C）被甲基化成5-甲基胞嘧啶，如图所示（5′-CG-3′/3′-GC-5′中C甲基化为带CH₃的C），会导致某些基因表达受抑制。下列叙述正确的是（　）",
+   "options": [
+    "A. DNA的甲基化修饰可改变表型但不改变基因的碱基序列，属于可遗传变异",
+    "B. 若图中胞嘧啶变成胸腺嘧啶，则DNA的稳定性增强",
+    "C. 胞嘧啶甲基化可能会阻碍RNA聚合酶与DNA结合，影响基因的转录",
+    "D. 基因型相同的同一个蜂群中的蜂王、工蜂性状的差异可能与表观遗传有关"
+   ],
+   "answer": "ACD",
+   "analysis": "甲基化不改变碱基序列但可遗传，A正确；C变成T使G-C对变为A-T对，氢键减少、稳定性减弱，B错误；甲基化阻碍RNA聚合酶结合影响转录，C正确；蜂王与工蜂差异与表观遗传有关，D正确。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "胞嘧啶甲基化",
+    "表观遗传",
+    "RNA聚合酶结合",
+    "蜂王工蜂"
+   ],
+   "checkpointTags": [
+    "表观遗传",
+    "转录的过程",
+    "生物体的性状由基因与环境共同决定"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第20题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 226\" width=\"680\" height=\"226\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"340\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">CG序列胞嘧啶甲基化</text><rect x=\"70\" y=\"44\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"68\" font-size=\"14\" text-anchor=\"middle\">5′-C G-3′ / 3′-G C-5′</text><line x1=\"340\" y1=\"82\" x2=\"340\" y2=\"96\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 96 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"96\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"120\" font-size=\"14\" text-anchor=\"middle\">甲基化后C带CH₃基团</text><line x1=\"340\" y1=\"134\" x2=\"340\" y2=\"148\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 148 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"148\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"172\" font-size=\"14\" text-anchor=\"middle\">基因表达受抑制</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-21",
+   "no": 21,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "解答",
+   "score": 15,
+   "stem": "图甲是噬菌体DNA片段的平面结构示意图（碱基对自上而下为C-G、G-C、G-C、3-T，虚线框4圈出①磷酸、②脱氧核糖和3），图乙是赫尔希和蔡斯实验的部分过程（被标记噬菌体与细菌混合，搅拌器搅拌，离心后上清液放射性很低、沉淀物放射性很高，在新形成的噬菌体中检测到放射性）。请据图回答下列问题：\n(1)图甲中4的名称是______，从图中可以看出组成DNA分子的两条链的方向是______的。\n(2)若已知DNA一条单链的碱基组成是5′-ATGCGAT-3′，则与它互补的另一条链的碱基组成为______；若DNA分子一条链上的(A＋G)/(T＋C)＝0.4，则在整个DNA分子中(A＋G)/(T＋C)＝______。\n(3)（5分）图乙实验中，搅拌的目的是______。根据图乙结果分析，该组实验中标记的元素是______（填“³²P”或“³⁵S”），标记的是图甲中______（填序号）位置。\n(4)（2分）若测定发现在离心后的上清液中还含有0.8%的放射性，可能的原因是保温培养时间过短，______，也可能是因为保温培养时间过长，______（从A、B中选填）。\nA. 增殖后的噬菌体从大肠杆菌体内释放出来\nB. 有部分噬菌体没有侵入大肠杆菌，仍存在于培养液中",
+   "options": [],
+   "answer": "(1)腺嘌呤脱氧核苷酸；反向平行。(2)5′-ATCGCAT-3′；1。(3)使吸附在细菌上的噬菌体外壳与细菌分离；³²P；①。(4)B；A。",
+   "analysis": "3与T配对为腺嘌呤，4为腺嘌呤脱氧核苷酸，两链反向平行。互补链按碱基互补配对并反向书写为5′-ATCGCAT-3′；整个DNA中A=T、G=C，故(A+G)/(T+C)=1。图乙沉淀物放射性高说明标记DNA进入细菌，为³²P标记磷酸①。保温过短部分噬菌体未侵入（B），过长子代噬菌体释放（A），均使上清液含少量放射性。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "噬菌体DNA片段",
+    "互补链序列",
+    "³²P标记位置",
+    "上清液放射性"
+   ],
+   "checkpointTags": [
+    "DNA 的结构特点",
+    "碱基互补配对原则",
+    "碱基比例的相关计算",
+    "噬菌体侵染细菌的实验"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第21题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 226\" width=\"680\" height=\"226\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"340\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">噬菌体DNA片段图甲与侵染实验图乙</text><rect x=\"70\" y=\"44\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"68\" font-size=\"14\" text-anchor=\"middle\">图甲碱基对C-G、G-C、G-C、3-T，框4圈出①②3</text><line x1=\"340\" y1=\"82\" x2=\"340\" y2=\"96\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 96 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"96\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"120\" font-size=\"14\" text-anchor=\"middle\">图乙搅拌离心后上清液放射性很低、沉淀物很高</text><line x1=\"340\" y1=\"134\" x2=\"340\" y2=\"148\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 148 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"148\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"172\" font-size=\"14\" text-anchor=\"middle\">新形成的噬菌体中检测到放射性</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-22",
+   "no": 22,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "解答",
+   "score": 14,
+   "stem": "如图1为原核细胞DNA复制指示图（环状DNA，α链、β链），图2为真核细胞DNA复制标记图（两个复制起点，复制方向双向，物质A位于复制叉处）。结合所学知识，回答下列问题：\n(1)（2分）图中的DNA都是由两条单链按______方式盘旋而形成的双螺旋结构，原核细胞和真核细胞中均有控制合成细胞呼吸相关的基因，这两类基因的主要区别在于______。\n(2)（5分）图2中物质A作用于两条链之间的______键，该过程还需要______酶催化，分析图1和图2可知，真核细胞DNA复制的特有特征是______。\n(3)图1中的DNA中含有______个游离的磷酸基团，在该DNA片段中，碱基C有2000个，占所有碱基的20%，其中α链中碱基A占18%，则β链中腺嘌呤占______，该DNA分子连续复制两次，需要______个游离的鸟嘌呤脱氧核苷酸。\n(4)（1分）若图2过程进行时，其中一条链的一个碱基G被T所替代，其他复制过程均正常，则复制两次后，碱基序列正确的DNA分子占______。",
+   "options": [],
+   "answer": "(1)反向平行；碱基（脱氧核苷酸）排列顺序不同。(2)氢；DNA聚合；多起点复制。(3)0；42%；6000。(4)3/4。",
+   "analysis": "DNA两链反向平行，基因区别在于碱基排列顺序不同。物质A为解旋酶，作用于氢键，复制还需DNA聚合酶；真核细胞多起点复制。图1为环状DNA，无游离磷酸基团；C占20%则总碱基10000个，G=2000、A=T=3000，A占30%，β链腺嘌呤占2×30%-18%=42%；复制两次需鸟嘌呤脱氧核苷酸2000×(2²-1)=6000个。复制时一条子链碱基错配形成杂合DNA，再复制一次一半正常，另一子代DNA两次复制均正常，正常DNA占3/4。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "原核真核DNA复制",
+    "多起点复制",
+    "游离磷酸基团",
+    "碱基错配"
+   ],
+   "checkpointTags": [
+    "DNA 的结构特点",
+    "DNA 复制的过程",
+    "DNA 复制的条件、场所与特点",
+    "碱基比例的相关计算",
+    "DNA 复制的相关计算（子代 DNA 与链的标记）"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第22题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 226\" width=\"680\" height=\"226\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"340\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">原核DNA复制图1与真核DNA复制图2</text><rect x=\"70\" y=\"44\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"68\" font-size=\"14\" text-anchor=\"middle\">图1环状DNA，α链、β链，局部解旋复制</text><line x1=\"340\" y1=\"82\" x2=\"340\" y2=\"96\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 96 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"96\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"120\" font-size=\"14\" text-anchor=\"middle\">图2两个复制起点，双向复制</text><line x1=\"340\" y1=\"134\" x2=\"340\" y2=\"148\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 148 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"148\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"172\" font-size=\"14\" text-anchor=\"middle\">物质A位于复制叉处</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-23",
+   "no": 23,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "解答",
+   "score": 14,
+   "stem": "心肌细胞过量凋亡易引起心力衰竭。如图为心肌细胞中凋亡基因ARC表达的相关调节过程（基因ARC经①形成ARC mRNA，经②在核糖体上合成肽链形成凋亡抑制因子，抑制细胞凋亡；基因miR-223经①形成前体RNA，加工成miR-223，miR-223与ARC mRNA结合），miR-223是一种非编码RNA，非编码RNA指不作为蛋白质合成模板的RNA。回答下列问题：\n(1)图中过程①为______，此过程中起催化作用的酶是______。\n(2)图中过程②为______，参与此过程的RNA除了mRNA外，还有______；核糖体读取mRNA密码子的方向为______（填“从左向右”或“从右向左”）。\n(3)若心肌细胞中过量表达基因miR-223，则会导致心肌细胞过量凋亡，原因是______。\n(4)请提出一种减缓心力衰竭的措施：______。",
+   "options": [],
+   "answer": "(1)转录；RNA聚合酶。(2)翻译；tRNA、rRNA；从左向右。(3)miR-223过量表达产生大量miR-223，与ARC mRNA结合抑制其翻译，凋亡抑制因子合成减少，细胞凋亡增加。(4)抑制miR-223基因表达（或阻断miR-223与ARC mRNA结合、提高ARC基因表达）等合理措施均可。",
+   "analysis": "①为转录需RNA聚合酶，②为翻译需mRNA、tRNA、rRNA；图中肽链自左向右逐渐变长，核糖体从左向右读取密码子。miR-223结合ARC mRNA抑制翻译，凋亡抑制因子减少导致过量凋亡；抑制miR-223表达可减缓心力衰竭。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "ARC基因",
+    "miR-223",
+    "转录翻译",
+    "细胞凋亡"
+   ],
+   "checkpointTags": [
+    "转录的过程",
+    "翻译的过程",
+    "密码子与反密码子",
+    "多聚核糖体与翻译效率"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第23题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 226\" width=\"680\" height=\"226\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"340\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">凋亡基因ARC表达调节过程</text><rect x=\"70\" y=\"44\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"68\" font-size=\"14\" text-anchor=\"middle\">基因ARC—①→ARC mRNA—②→肽链→凋亡抑制因子</text><line x1=\"340\" y1=\"82\" x2=\"340\" y2=\"96\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 96 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"96\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"120\" font-size=\"14\" text-anchor=\"middle\">基因miR-223—①→前体RNA→加工→miR-223</text><line x1=\"340\" y1=\"134\" x2=\"340\" y2=\"148\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 148 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"148\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"172\" font-size=\"14\" text-anchor=\"middle\">miR-223与ARC mRNA结合</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7-BIO-BIXIU2-CH3-4-GUNDONG-24",
+   "no": 24,
+   "paperId": "mock-xhs7-bio-bixiu2-ch3-4-gundong",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2025,
+   "type": "解答",
+   "score": 12,
+   "stem": "基因印记是指在配子或合子的发生期间，来自亲本的等位基因在发育过程中产生专一性的加工修饰（如甲基化，会导致相应基因无法表达），导致后代体细胞中两个亲本来源的等位基因有不同的表达活性的现象。印记是在配子发生过程中获得或在个体发育过程中获得的，在下一代配子形成时基因印记会重建。鼠的视觉正常（A）对视觉缺陷（a）是一对相对性状，如图是基因型为Aa的一对小鼠进行杂交时基因的传递示意图（雄鼠未甲基化的a、甲基化的A；雌鼠甲基化的a、未甲基化的A；配子发生过程去除亲代印记，雄配子中印记重建为未甲基化，雌配子中印记重建为甲基化）。已知被甲基化的基因不能表达，回答下列问题：\n(1)亲代雌雄鼠的基因型相同，其表型______（填“相同”或“不相同”）。\n(2)由图中配子形成过程中印记发生机制可判断亲代雌鼠的基因A来自其______（填“父方”或“母方”），理由是______。\n(3)将图中雌鼠和雄鼠杂交，子代的表型及其比例为______。\n(4)（4分）请设计一次杂交实验，确定子代中某一视觉缺陷雄鼠的基因型，写出实验设计思路并预期实验结果：______。",
+   "options": [],
+   "answer": "(1)不相同。(2)父方；雌鼠的A未甲基化，而雌配子中印记重建为甲基化、雄配子中印记重建为未甲基化，未甲基化的A只能来自父方。(3)视觉正常∶视觉缺陷=1∶1。(4)让该视觉缺陷雄鼠与多只视觉缺陷雌鼠杂交，统计子代表型及比例：子代由父方基因决定表型（母方基因甲基化不表达），若子代全部视觉缺陷，则该雄鼠基因型为aa；若子代视觉正常∶视觉缺陷=1∶1，则该雄鼠基因型为Aa。",
+   "analysis": "雄鼠A甲基化不表达、a表达，为视觉缺陷；雌鼠A未甲基化表达，为视觉正常，表型不相同。雌鼠未甲基化A来自父方。子代母方基因甲基化不表达，表型由父方A/a决定，正常与缺陷各1/2。视觉缺陷雄鼠基因型为Aa或aa，与雌鼠杂交后子代表型由父方基因决定，可据子代比例判断。 自制参考答案（原卷无答案，独立复算）。",
+   "tags": [
+    "必修第二册·第三～四章 基因的本质与基因的表达",
+    "基因印记",
+    "甲基化不表达",
+    "亲本来源",
+    "杂交实验设计"
+   ],
+   "checkpointTags": [
+    "表观遗传",
+    "基因型与表型的推断",
+    "遗传概率的计算（加法定律与乘法定律）",
+    "遗传实验的设计与结果预测"
+   ],
+   "source": "必修二第3～4章滚动练习（DOCX转文本转录，无答案，自制参考答案；小红书公开帖；年份推定2025）第24题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 226\" width=\"680\" height=\"226\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"#fff\"/><text x=\"340\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">Aa小鼠基因传递与印记重建</text><rect x=\"70\" y=\"44\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"68\" font-size=\"14\" text-anchor=\"middle\">雄鼠：未甲基化的a、甲基化的A</text><line x1=\"340\" y1=\"82\" x2=\"340\" y2=\"96\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 96 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"96\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"120\" font-size=\"14\" text-anchor=\"middle\">雌鼠：甲基化的a、未甲基化的A</text><line x1=\"340\" y1=\"134\" x2=\"340\" y2=\"148\" stroke=\"#000\" stroke-width=\"1.4\"/><path d=\"M340 148 l-5 -8 h10 Z\" fill=\"#000\"/><rect x=\"70\" y=\"148\" width=\"540\" height=\"38\" rx=\"6\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"340\" y=\"172\" font-size=\"14\" text-anchor=\"middle\">雄配子印记重建为未甲基化，雌配子为甲基化</text></svg>"
+  }
+ ]
+}
