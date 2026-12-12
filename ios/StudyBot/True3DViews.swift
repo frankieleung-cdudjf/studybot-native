@@ -4454,11 +4454,14 @@ struct True3DSceneView: UIViewRepresentable {
                     needleDeg = (a.from ?? 0) + ((a.to ?? 0) - (a.from ?? 0)) * u
                 case "colorTo":
                     if let c2 = a.color2 {
-                        color = (0..<3).map { i in
-                            (color.indices.contains(i) ? color[i] : 1)
-                                + ((c2.indices.contains(i) ? c2[i] : 1)
-                                   - (color.indices.contains(i) ? color[i] : 1)) * u
+                        // 拆步并标注类型：原单表达式触发编译器 type-check 超时（CI 红）
+                        var mixed: [Double] = []
+                        for i in 0..<3 {
+                            let from: Double = color.indices.contains(i) ? color[i] : 1
+                            let to: Double = c2.indices.contains(i) ? c2[i] : 1
+                            mixed.append(from + (to - from) * u)
                         }
+                        color = mixed
                     }
                 default: break
                 }
