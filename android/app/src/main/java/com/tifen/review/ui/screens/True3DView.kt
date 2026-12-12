@@ -47,6 +47,8 @@ import kotlin.math.min
 import kotlin.math.pow
 import kotlin.math.sin
 import kotlin.math.sqrt
+import kotlin.math.cosh
+import kotlin.math.sinh
 import kotlinx.serialization.json.double
 import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonPrimitive
@@ -812,11 +814,11 @@ private class True3DRenderer : GLSurfaceView.Renderer {
         val now = System.nanoTime()
         val dt = ((now - lastTime) / 1e9).toFloat().coerceIn(0f, 0.1f)
         lastTime = now
-        if (playing) { playT = (playT + dt * 0.12f) % 1f }
         val m0 = model ?: return
-        // v94-groove：圆槽的播放由详情页按真实时长推进 progress（见 DemoScreen），
-        // 渲染器内置的循环 playT 不适用（会循环、无真实时长），故圆槽始终用 progress。
-        val effProgress = if (playing && m0.data.scene != "groove3d") playT else progress
+        // v9.87：渲染器不再自带 playT 循环（与进程滑杆/读数脱节，点播放滑杆不动）；
+        // 播放由详情页统一推进 progress 单数据源，场景/滑杆/读数全部同步。
+        val effProgress = progress
+        @Suppress("UNUSED_EXPRESSION") dt
         android.opengl.GLES20.glClear(
             android.opengl.GLES20.GL_COLOR_BUFFER_BIT or android.opengl.GLES20.GL_DEPTH_BUFFER_BIT
         )
@@ -899,7 +901,7 @@ private class True3DRenderer : GLSurfaceView.Renderer {
     }
 
     private fun buildScene(m: DemoModel, effProgress: Float): List<Draw> {
-        return when (m.data.scene) {
+        val base = when (m.data.scene) {
             "field3d" -> buildField(effProgress)
             "sphere3d" -> buildSphere(m)
             "reaction3d" -> buildReaction(m, effProgress)
@@ -932,6 +934,157 @@ private class True3DRenderer : GLSurfaceView.Renderer {
             "bio3d" -> buildBio(m)
             else -> emptyList()
         }
+        return base + buildProgressOverlay(m, effProgress)
+    }
+
+    /**
+     * v9.87 进程动态层（与 iOS buildProgressOverlay 同口径）：审计发现
+     * 110/185 个模型场景不引用 progress（curve51/bio19/mol17/lattice8/
+     * piston5/sphere4/efield2/vessel2/decay1/doubleslit1，solid 本端亦静态）。
+     * 按场景类别叠加随 progress 连续变化的现象，kind=fx 纯模型时隐藏，
+     * 360° 旋转缩放/标注开关照常：化学气泡上升+沉淀增厚+气体逸出+离子流；
+     * 数学动点描迹+截面扫掠；生物粒子螺旋流动；物理分子/电荷/光子/衰变等。
+     * （安卓 GL 层无 3D 文字，身份标注在读数面板与 iOS 端呈现。）
+     */
+    private fun buildProgressOverlay(m: DemoModel, effProgress: Float): List<Draw> {
+        val out = ArrayList<Draw>()
+        val t = effProgress.toDouble()
+        fun frac(x: Double) = x - kotlin.math.floor(x)
+        val gold = floatArrayOf(1f, 0.79f, 0.24f)
+        val cyan = floatArrayOf(0.3f, 0.85f, 1f)
+        val red = floatArrayOf(1f, 0.36f, 0.36f)
+        val white = floatArrayOf(1f, 1f, 1f)
+        fun dot(x: Double, y: Double, z: Double, r: Float, c: FloatArray, alpha: Float = 1f) {
+            out += beadDraw(floatArrayOf(x.toFloat(), y.toFloat(), z.toFloat()), r, c, alpha, "fx")
+        }
+        when (m.data.scene) {
+            "beaker3d", "reaction3d", "electro3d", "plant3d" -> {
+                for (i in 0 until 10) {
+                    val a = i * 2.4
+                    dot(0.62 * cos(a), 0.25 + frac(t * 1.6 + i / 10.0) * 1.9, 0.62 * sin(a), 0.065f, white, 0.8f)
+                }
+                val sedH = (0.04 + t * 0.34).toFloat()
+                val mb = MeshBuilder(); mb.cylinder(0f, sedH / 2 + 0.02f, 0f, 1.02f, 1.02f, sedH)
+                out += triDraw(mb.tris.toFloatArray(), floatArrayOf(0.95f, 0.62f, 0.2f), 0.9f, "fx")
+                for (i in 0 until 6) {
+                    val a = i * 1.7
+                    dot(0.45 * cos(a), 2.55 + frac(t * 1.2 + i / 6.0) * 0.95, 0.45 * sin(a), 0.07f, cyan, 0.75f)
+                }
+                for (i in 0 until 5) {
+                    dot(-1.0 + frac(t * 1.4 + i / 5.0) * 2.0, 1.15, 0.78, 0.055f, cyan)
+                }
+            }
+            "mol3d", "lattice3d" -> {
+                for (i in 0 until 6) {
+                    val a = (t * 2 + i / 6.0) * 2 * PI
+                    dot(1.65 * cos(a), 0.55 * sin(a), 1.65 * sin(a), 0.07f, cyan)
+                }
+                for (i in 0 until 4) dot(-1.5 + frac(t + i / 4.0) * 3.0, -1.35, 0.6, 0.08f, gold)
+            }
+            "curve3d" -> {
+                val shape = m.data.shape ?: "func"
+                val sc = 0.42
+                var px = -5 + 10 * t; var py = 0.0
+                when {
+                    shape == "func" -> {
+                        py = (m.data.expr?.let { ExprEval.eval(it, px, params) } ?: 0.0)
+                            .coerceIn(-6.0, 6.0)
+                    }
+                    shape.contains("ellipse") -> {
+                        val a = p("a", 3.0); val b = p("b", 2.0); val th = t * 2 * PI
+                        px = a * cos(th); py = b * sin(th)
+                        val c = sqrt(max(a * a - b * b, 0.0))
+                        out += lineDraw(listOf(
+                            floatArrayOf((-c * sc).toFloat(), 0f, 0f),
+                            floatArrayOf((px * sc).toFloat(), (py * sc).toFloat(), 0f)), gold, "fx")
+                        out += lineDraw(listOf(
+                            floatArrayOf((c * sc).toFloat(), 0f, 0f),
+                            floatArrayOf((px * sc).toFloat(), (py * sc).toFloat(), 0f)), gold, "fx")
+                    }
+                    shape.contains("circle") || shape.contains("chord") || shape.contains("tangent") -> {
+                        val r = p("r", 2.0); val th = t * 2 * PI
+                        px = p("a", 0.0) + r * cos(th); py = p("b", 0.0) + r * sin(th)
+                    }
+                    shape.contains("parabola") -> {
+                        val pp = max(p("p", 2.0), 0.2); val u = -4 + 8 * t
+                        when {
+                            shape.contains("left") -> { px = -u * u / (2 * pp); py = u }
+                            shape.contains("right") -> { px = u * u / (2 * pp); py = u }
+                            shape.contains("down") -> { px = u; py = -u * u / (2 * pp) }
+                            else -> { px = u; py = u * u / (2 * pp) }
+                        }
+                    }
+                    shape.contains("hyperbola") -> {
+                        val a = p("a", 2.0); val b = p("b", 2.0); val u = -1.6 + 3.2 * t
+                        px = a * cosh(u); py = b * sinh(u)
+                    }
+                    else -> {
+                        out += lineDraw(listOf(
+                            floatArrayOf((px * sc).toFloat(), -2.6f, 0f),
+                            floatArrayOf((px * sc).toFloat(), 2.6f, 0f)), gold, "fx")
+                        py = 2.2 * sin(t * 2 * PI)
+                    }
+                }
+                dot(px * sc, py * sc, 0.12, 0.13f, red)
+            }
+            "solid3d", "sphere3d" -> {
+                val y = 0.25 + t * 2.1
+                val mb = MeshBuilder(); mb.box(0f, y.toFloat(), 0f, 3.4f, 0.04f, 3.4f)
+                out += triDraw(mb.tris.toFloatArray(), gold, 0.35f, "fx")
+                val th = t * 2 * PI
+                dot(1.45 * cos(th), y, 1.45 * sin(th), 0.11f, red)
+            }
+            "bio3d", "mitosis3d" -> {
+                for (i in 0 until 12) {
+                    val f = frac(t * 1.3 + i / 12.0)
+                    val a = f * 4 * PI
+                    dot(1.15 * cos(a), -1.2 + f * 3.0, 1.15 * sin(a), 0.075f,
+                        if (i % 2 == 0) gold else cyan)
+                }
+            }
+            "piston3d" -> {
+                for (i in 0 until 12) {
+                    val a = i * 2.4
+                    val y = 0.3 + frac(t * (1.1 + (i % 3) * 0.35) + i / 12.0) * 1.7
+                    dot(-1.2 + 0.62 * cos(a + t * 3), y, 0.62 * sin(a + t * 3), 0.07f,
+                        floatArrayOf(1f, 0.6f, 0.3f))
+                }
+            }
+            "efield3d", "field3d", "magnet3d", "circuit3d" -> {
+                for (i in 0 until 6) {
+                    val f = frac(t * 1.5 + i / 6.0)
+                    dot(-2.2 + f * 4.4, 0.9 * sin(f * 2 * PI), 0.85, 0.07f, cyan)
+                }
+            }
+            "vessel3d" -> {
+                for (i in 0 until 8) {
+                    val a = i * 2.4
+                    dot(0.55 * cos(a), 0.35 + frac(t * 1.4 + i / 8.0) * 1.15, 0.55 * sin(a),
+                        0.06f, cyan, 0.8f)
+                }
+            }
+            "decay3d" -> {
+                val alive = max(1, ((1 - t) * 16).toInt())
+                for (i in 0 until alive) {
+                    dot(-1.9 + (i % 4) * 0.42, 2.15 + (i / 4) * 0.42, 0.7, 0.11f,
+                        floatArrayOf(1f, 0.5f, 0.25f))
+                }
+            }
+            "doubleslit3d", "lens3d", "wave3d" -> {
+                for (i in 0 until 7) {
+                    val f = frac(t * 1.6 + i / 7.0)
+                    dot(-2.4 + f * 4.8, 0.55 * sin(f * 6 * PI), 0.8, 0.065f, gold)
+                }
+            }
+            "track3d", "orbit3d", "drop3d", "pendulum3d", "collision3d", "groove3d" -> {
+                dot(-2.3 + t * 4.6, 2.55, 0.9, 0.09f, gold)
+                out += lineDraw(listOf(
+                    floatArrayOf(-2.3f, 2.55f, 0.9f),
+                    floatArrayOf((-2.3 + t * 4.6).toFloat(), 2.55f, 0.9f)), gold, "fx")
+            }
+            else -> {}
+        }
+        return out
     }
 
     private fun buildField(effProgress: Float): List<Draw> {

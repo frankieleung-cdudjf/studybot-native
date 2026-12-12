@@ -859,6 +859,7 @@ struct True3DSceneView: UIViewRepresentable {
         context.coordinator.content?.removeFromParentNode()
         context.coordinator.edgeNodes = []
         let (content, center) = buildContent()
+        content.addChildNode(buildProgressOverlay())
         applyDisplayFlags(content, flags: flags)
         context.coordinator.content = content
         context.coordinator.solidCenter = center
@@ -943,6 +944,175 @@ struct True3DSceneView: UIViewRepresentable {
         case "bio3d": return (buildBio(), SCNVector3(0, 0.5, 0))
         default: return (SCNNode(), SCNVector3(0, 0.7, 0))
         }
+    }
+
+
+    /// v9.87 进程动态层：审计发现 110/185 个模型的场景构建不引用 progress
+    /// （curve51/bio19/mol17/lattice8/piston5/sphere4/efield2/vessel2/decay1/
+    /// doubleslit1 全静态，solid 安卓端静态），加上播放驱动此前只对圆槽生效，
+    /// Victoria 真机看到"播放无动静、化学静止仪器"。本层按场景类别叠加随
+    /// progress 连续变化的现象（播放/拖滑杆都动），标注走 lbl-letter/fx，
+    /// 坐标/字母/数值/纯模型开关与 360° 旋转缩放照常生效：
+    /// 化学=气泡上升+沉淀层增厚+气体逸出+电子/离子流；数学=动点描迹+截面扫掠；
+    /// 生物=粒子沿螺旋/路径流动；物理=分子热运动/试探电荷/光子/衰变核减少等。
+    private func buildProgressOverlay() -> SCNNode {
+        let g = SCNNode()
+        let t = progress
+        func frac(_ x: Double) -> Double { x - floor(x) }
+        func dot(_ x: Double, _ y: Double, _ z: Double, _ r: CGFloat,
+                 _ c: UIColor, alpha: CGFloat = 1) {
+            let d = sphereNode(r: r, color: c, alpha: alpha)
+            d.position = SCNVector3(Float(x), Float(y), Float(z)); g.addChildNode(d)
+        }
+        func lbl(_ text: String, _ x: Double, _ y: Double, _ z: Double = 0) {
+            let l = labelNode(text, size: 0.13, kind: .letter)
+            l.position = SCNVector3(Float(x), Float(y), Float(z)); g.addChildNode(l)
+        }
+        let gold = UIColor(red: 1, green: 0.79, blue: 0.24, alpha: 1)
+        let cyan = UIColor(red: 0.3, green: 0.85, blue: 1, alpha: 1)
+        switch model.data.scene ?? "" {
+        case "beaker3d", "reaction3d", "electro3d", "plant3d":
+            // 气泡连续上升（位置随进程循环，不再只是数量增减的跳变）
+            for i in 0..<10 {
+                let a = Double(i) * 2.4
+                let y = 0.25 + frac(t * 1.6 + Double(i) / 10) * 1.9
+                dot(0.62 * cos(a), y, 0.62 * sin(a), 0.065, .white, alpha: 0.8)
+            }
+            // 沉淀/产物层随进程增厚 + 液面上方气体逸出
+            let sedH = CGFloat(0.04 + t * 0.34)
+            let sed = cylinderNode(r: 1.02, h: sedH,
+                                   color: UIColor(red: 0.95, green: 0.62, blue: 0.2, alpha: 1), alpha: 0.9)
+            sed.position = SCNVector3(0, sedH / 2 + 0.02, 0); g.addChildNode(sed)
+            for i in 0..<6 {
+                let a = Double(i) * 1.7
+                dot(0.45 * cos(a), 2.55 + frac(t * 1.2 + Double(i) / 6) * 0.95,
+                    0.45 * sin(a), 0.07, cyan, alpha: 0.75)
+            }
+            // 电子/离子流：带电粒子沿水平方向定向移动（身份标注）
+            for i in 0..<5 {
+                let x = -1.0 + frac(t * 1.4 + Double(i) / 5) * 2.0
+                dot(x, 1.15, 0.78, 0.055, cyan)
+            }
+            lbl(model.data.scene == "electro3d" ? "e⁻/离子定向移动 · 气体↑"
+                : "气泡↑ · 沉淀生成 · 气体逸出", -1.55, 3.35)
+        case "mol3d", "lattice3d":
+            // 电子绕核运动 + 离子迁移（微观粒子有身份、有轨迹）
+            for i in 0..<6 {
+                let a = (t * 2 + Double(i) / 6) * 2 * Double.pi
+                dot(1.65 * cos(a), 0.55 * sin(a), 1.65 * sin(a), 0.07, cyan)
+            }
+            for i in 0..<4 {
+                let x = -1.5 + frac(t + Double(i) / 4) * 3.0
+                dot(x, -1.35, 0.6, 0.08, gold)
+            }
+            lbl(model.data.scene == "mol3d" ? "e⁻ 绕核运动" : "离子迁移 →", -1.5, 2.1)
+        case "curve3d":
+            // 动点 P 沿曲线描迹（函数按表达式求值，圆锥曲线按参数方程，其余扫描线）
+            let shape = model.data.shape ?? "func"
+            let sc = 0.42
+            var px = -5 + 10 * t, py = 0.0
+            if shape == "func", let expr = model.data.expr {
+                py = evalExpr(expr, x: px, params: params) ?? 0
+                py = max(-6, min(6, py))
+            } else if shape.contains("ellipse") {
+                let a = p("a", 3), b = p("b", 2), th = t * 2 * Double.pi
+                px = a * cos(th); py = b * sin(th)
+                let c = sqrt(max(a * a - b * b, 0))
+                g.addChildNode(lineNode(points: [SCNVector3(Float(-c * sc), 0, 0),
+                                                 SCNVector3(Float(px * sc), Float(py * sc), 0)],
+                                        color: gold, name: "fx"))
+                g.addChildNode(lineNode(points: [SCNVector3(Float(c * sc), 0, 0),
+                                                 SCNVector3(Float(px * sc), Float(py * sc), 0)],
+                                        color: gold, name: "fx"))
+            } else if shape.contains("circle") || shape.contains("chord") || shape.contains("tangent") {
+                let r = p("r", 2), th = t * 2 * Double.pi
+                px = p("a", 0) + r * cos(th); py = p("b", 0) + r * sin(th)
+            } else if shape.contains("parabola") {
+                let pp = max(p("p", 2), 0.2); let u = -4 + 8 * t
+                if shape.contains("left") { px = -u * u / (2 * pp); py = u }
+                else if shape.contains("right") { px = u * u / (2 * pp); py = u }
+                else if shape.contains("down") { px = u; py = -u * u / (2 * pp) }
+                else { px = u; py = u * u / (2 * pp) }
+            } else if shape.contains("hyperbola") {
+                let a = p("a", 2), b = p("b", 2), u = -1.6 + 3.2 * t
+                px = a * cosh(u); py = b * sinh(u)
+            } else {
+                // 向量/统计等：扫描线 + 动点沿 x 轴推进，读数随进程变
+                g.addChildNode(lineNode(points: [SCNVector3(Float(px * sc), -2.6, 0),
+                                                 SCNVector3(Float(px * sc), 2.6, 0)],
+                                        color: gold, name: "fx"))
+                py = 2.2 * sin(t * 2 * Double.pi)
+            }
+            dot(px * sc, py * sc, 0.12, 0.13, UIColor(red: 1, green: 0.36, blue: 0.36, alpha: 1))
+            lbl(String(format: "动点 P(%.1f, %.1f)", px, py), px * sc - 0.4, py * sc + 0.42, 0.12)
+        case "solid3d", "sphere3d":
+            // 截面平面沿高度扫掠 + 球面动点（截面圆半径随进程变化）
+            let y = 0.25 + t * 2.1
+            let plane = boxNode(3.4, 0.04, 3.4, color: gold, alpha: 0.35)
+            plane.position = SCNVector3(0, Float(y), 0); plane.name = "fx"; g.addChildNode(plane)
+            let th = t * 2 * Double.pi
+            dot(1.45 * cos(th), y, 1.45 * sin(th), 0.11,
+                UIColor(red: 1, green: 0.36, blue: 0.36, alpha: 1))
+            lbl("截面扫掠", -1.7, y + 0.3)
+        case "bio3d", "mitosis3d":
+            // 物质/能量粒子沿螺旋路径流动（DNA/转录/运输/能量流动通用动态）
+            for i in 0..<12 {
+                let f = frac(t * 1.3 + Double(i) / 12)
+                let a = f * 4 * Double.pi
+                dot(1.15 * cos(a), -1.2 + f * 3.0, 1.15 * sin(a), 0.075,
+                    i % 2 == 0 ? gold : cyan)
+            }
+            lbl("物质/能量流动 →", -1.55, 2.35)
+        case "piston3d":
+            // 气体分子热运动（缸内位置随进程循环，撞击活塞示意）
+            for i in 0..<12 {
+                let a = Double(i) * 2.4
+                let y = 0.3 + frac(t * (1.1 + Double(i % 3) * 0.35) + Double(i) / 12) * 1.7
+                dot(-1.2 + 0.62 * cos(a + t * 3), y, 0.62 * sin(a + t * 3), 0.07,
+                    UIColor(red: 1, green: 0.6, blue: 0.3, alpha: 1))
+            }
+            lbl("气体分子热运动", -2.5, 3.15)
+        case "efield3d", "field3d", "magnet3d", "circuit3d":
+            // 试探电荷/电子沿场线定向移动
+            for i in 0..<6 {
+                let f = frac(t * 1.5 + Double(i) / 6)
+                dot(-2.2 + f * 4.4, 0.9 * sin(f * 2 * Double.pi), 0.85, 0.07, cyan)
+            }
+            lbl(model.data.scene == "circuit3d" ? "e⁻ 定向移动" : "试探电荷 q 运动", -1.55, 2.2, 0.85)
+        case "vessel3d":
+            for i in 0..<8 {
+                let a = Double(i) * 2.4
+                dot(0.55 * cos(a), 0.35 + frac(t * 1.4 + Double(i) / 8) * 1.15,
+                    0.55 * sin(a), 0.06, cyan, alpha: 0.8)
+            }
+            lbl("液体/气体粒子运动", -1.55, 2.35)
+        case "decay3d":
+            // 未衰变核数量随进程减少（半衰期直观化）
+            let alive = max(1, Int((1 - t) * 16))
+            for i in 0..<alive {
+                dot(-1.9 + Double(i % 4) * 0.42, 2.15 + Double(i / 4) * 0.42, 0.7,
+                    0.11, UIColor(red: 1, green: 0.5, blue: 0.25, alpha: 1))
+            }
+            lbl("未衰变核减少", -2.0, 3.15, 0.7)
+        case "doubleslit3d", "lens3d", "wave3d":
+            // 光子/波前沿传播方向推进
+            for i in 0..<7 {
+                let f = frac(t * 1.6 + Double(i) / 7)
+                dot(-2.4 + f * 4.8, 0.55 * sin(f * 6 * Double.pi), 0.8, 0.065, gold)
+            }
+            lbl(model.data.scene == "wave3d" ? "波前传播 →" : "光子传播 →", -1.55, 2.15, 0.8)
+        case "track3d", "orbit3d", "drop3d", "pendulum3d", "collision3d", "groove3d":
+            // 轨迹辉光点沿进程推进（与本体运动同步的进度标记）
+            let f = t
+            dot(-2.3 + f * 4.6, 2.55, 0.9, 0.09, gold)
+            g.addChildNode(lineNode(points: [SCNVector3(-2.3, 2.55, 0.9),
+                                             SCNVector3(Float(-2.3 + f * 4.6), 2.55, 0.9)],
+                                    color: gold, name: "fx"))
+            lbl("进程 \(Int(t * 100))%", -2.3, 2.85, 0.9)
+        default:
+            break
+        }
+        return g
     }
 
     // ---- 复合场：坐标系 + B/E 矢量 + 数值积分轨迹 + 运动粒子 ----
@@ -4724,6 +4894,8 @@ struct True3DReadoutView: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {
+            Text("进程 \(Int(progress * 100))%（播放/拖动进程滑杆实时变化）")
+                .font(.subheadline.monospacedDigit())
             ForEach(readouts, id: \.self) { line in
                 Text(line).font(.subheadline.monospacedDigit())
             }

@@ -304,7 +304,11 @@ private fun DemoDetail(model: DemoModel) {
             Text("${p.label}：${formatNum(v)}", style = MaterialTheme.typography.bodyMedium)
             Slider(
                 value = v.toFloat(),
-                onValueChange = { params[p.k] = it.toDouble() },
+                onValueChange = {
+                    params[p.k] = it.toDouble()
+                    // 滑杆联动：prog 参数滑杆与进程滑杆单数据源
+                    if (p.k == "prog") progress = (it / 100f).coerceIn(0f, 1f)
+                },
                 valueRange = p.min.toFloat()..p.max.toFloat(),
                 steps = if (p.step > 0) ((p.max - p.min) / p.step - 1).toInt().coerceAtLeast(0) else 0,
                 modifier = Modifier.fillMaxWidth().height(44.dp)
@@ -312,14 +316,22 @@ private fun DemoDetail(model: DemoModel) {
         }
         // v9.2 播放控制
         Row {
-            Button(onClick = { playing = !playing }, modifier = Modifier.height(44.dp)) {
+            Button(onClick = {
+                    if (!playing && progress >= 0.999f) progress = 0f
+                    playing = !playing
+                }, modifier = Modifier.height(44.dp)) {
                 Text(if (playing) "⏸ 暂停" else "▶ 播放")
             }
             Column(Modifier.weight(1f).padding(start = 12.dp)) {
                 Text("进程：${(progress * 100f).toInt()}%", style = MaterialTheme.typography.bodyMedium)
                 Slider(
                     value = progress,
-                    onValueChange = { progress = it },
+                    onValueChange = {
+                        progress = it
+                        if (model.params.any { pp -> pp.k == "prog" }) {
+                            params["prog"] = (progress * 100f).toDouble()
+                        }
+                    },
                     modifier = Modifier.fillMaxWidth().height(44.dp)
                 )
             }
@@ -357,27 +369,38 @@ private fun DemoDetail(model: DemoModel) {
                 }
             }
         }
-        // v94-groove：播放时按真实时长推进进程（圆槽渲染器不用内置循环 playT，
-        // 此前 playing 对真 3D 不起作用，进程只能手拖滑杆）。只对圆槽生效。
+        // v9.87 播放驱动全量修复：此前只对 groove3d 推进 progress，其余模型
+        // 渲染器内部 playT 自行循环、与进程滑杆/读数脱节（点播放滑杆不动）。
+        // 现全部模型播放都推进 progress 单数据源：圆槽按真实物理时长播完停住；
+        // 其余 8 秒一轮自动循环，滑杆/场景/读数/步骤高亮全部同步。
         LaunchedEffect(playing, model.id) {
-            if (model.data.scene != "groove3d" || !playing) return@LaunchedEffect
-            val tl = True3DMath.grooveSimulate(
-                params["v0"] ?: 8.0, params["m"] ?: 1.0,
-                params["M"] ?: 3.0, params["Rg"] ?: 1.0
-            )
+            if (!playing) return@LaunchedEffect
             while (playing) {
                 delay(50)
-                val next = progress + 0.05f / tl.duration.toFloat()
-                if (next >= 1f) {
-                    progress = 1f
-                    playing = false
+                if (model.data.scene == "groove3d") {
+                    val tl = True3DMath.grooveSimulate(
+                        params["v0"] ?: 8.0, params["m"] ?: 1.0,
+                        params["M"] ?: 3.0, params["Rg"] ?: 1.0
+                    )
+                    val next = progress + 0.05f / tl.duration.toFloat()
+                    if (next >= 1f) {
+                        progress = 1f
+                        playing = false
+                    } else {
+                        progress = next
+                    }
                 } else {
-                    progress = next
+                    val next = progress + 0.05f / 8f
+                    progress = if (next >= 1f) next - 1f else next
+                }
+                if (model.params.any { it.k == "prog" }) {
+                    params["prog"] = (progress * 100f).toDouble()
                 }
             }
         }
         // v9.2 实时读数 + 现象（v9.5 Lane 2：真 3D 模型显示计算读数，与 iOS 读数面板同口径）
         if (model.engine == "scenekit") {
+            Text("实时读数：进程 ${(progress * 100f).toInt()}%（播放/拖动进程滑杆实时变化）", style = MaterialTheme.typography.bodyMedium)
             true3DReadouts(model, params, progress.toDouble()).forEach { line ->
                 Text("实时读数：$line", style = MaterialTheme.typography.bodyMedium)
             }
@@ -480,7 +503,7 @@ private fun LabSceneCanvas(
     progress: Float, playing: Boolean, intensity: Float
 ) {
     val animT = animPhase()
-    val t = if (playing) animT * 10f else progress * 10f
+    val t = progress * 10f // v9.87：与进程滑杆单数据源，播放推进 progress 即动画
     val textMeasurer = rememberTextMeasurer()
     val scene = model.data.scene?.takeIf { it.isNotBlank() } ?: when (model.kind) {
         "func", "conic", "vector", "chart" -> "coordinate"
