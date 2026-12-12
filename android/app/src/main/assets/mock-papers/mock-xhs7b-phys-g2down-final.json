@@ -1,0 +1,576 @@
+{
+ "paper": {
+  "id": "mock-xhs7b-phys-g2down-final",
+  "province": "全国",
+  "subject": "物理",
+  "year": 2026,
+  "duration": 75,
+  "totalScore": 100
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS7B-PHYS-G2DOWN-FINAL-01",
+   "no": 1,
+   "paperId": "mock-xhs7b-phys-g2down-final",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2026,
+   "type": "单选",
+   "score": 4,
+   "stem": "下列说法正确的是（　）",
+   "options": [
+    "A. 物体的内能改变时温度一定改变",
+    "B. 物体运动速度越大，其分子的运动越剧烈",
+    "C. 向一锅水中撒点胡椒粉，加热时发现水中胡椒粉在翻滚，说明温度越高布朗运动越剧烈",
+    "D. 分子势能可能随分子间的距离增大而减小"
+   ],
+   "answer": "D",
+   "analysis": "内能改变温度不一定改变（如熔化、汽化过程），A 错；分子热运动剧烈程度由温度决定，与物体宏观速度无关，B 错；胡椒粉的翻滚是液体对流，不是布朗运动，C 错；当分子间距小于平衡距离时，间距增大分子力做正功，分子势能减小，D 对。故选 D。（与原卷参考答案 D 一致）",
+   "tags": [
+    "选必三·第一章 分子动理论",
+    "内能",
+    "布朗运动",
+    "分子势能"
+   ],
+   "checkpointTags": [
+    "内能的概念",
+    "布朗运动及其特点",
+    "分子势能及其变化",
+    "温度的微观意义：分子平均动能"
+   ],
+   "source": "2025/2026学年度第二学期期末抽测高二物理试题（小红书公开帖第7批续）第1题"
+  },
+  {
+   "id": "MOCK-XHS7B-PHYS-G2DOWN-FINAL-02",
+   "no": 2,
+   "paperId": "mock-xhs7b-phys-g2down-final",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2026,
+   "type": "单选",
+   "score": 4,
+   "stem": "如图所示的简谐运动图像中，在 t₁ 和 t₂ 时刻，运动质点具有相同的物理量为（　）",
+   "options": [
+    "A. 位移",
+    "B. 速度",
+    "C. 加速度",
+    "D. 回复力"
+   ],
+   "answer": "B",
+   "analysis": "由图 t₁ 时刻位移为 A/2、t₂ 时刻位移为 -A/2，位移大小相等、方向相反，A 错；回复力 F=-kx、加速度 a=-kx/m 均与位移成正比反向，两时刻方向相反，C、D 错；两时刻质点都向负方向运动且位移大小相等，速度大小相等、方向相同，B 对。故选 B。（与原卷参考答案 B 一致）",
+   "tags": [
+    "选必一·第二章 机械振动",
+    "简谐运动图像",
+    "速度",
+    "回复力"
+   ],
+   "checkpointTags": [
+    "简谐运动的位移-时间图像",
+    "振动图像的分析与应用",
+    "回复力",
+    "加速度与位移的关系"
+   ],
+   "source": "2025/2026学年度第二学期期末抽测高二物理试题（小红书公开帖第7批续）第2题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"200\"/><line x1=\"40\" y1=\"110\" x2=\"400\" y2=\"110\"/><polyline points=\"60,110 63,105 65,100 68,95 71,91 73,86 76,82 79,77 81,73 84,69 87,65 89,61 92,58 95,55 97,52 100,49 103,47 105,45 108,43 111,42 113,41 116,40 119,40 121,40 124,40 127,41 129,42 132,43 135,45 137,47 140,49 143,52 145,55 148,58 151,61 153,65 156,69 159,73 161,77 164,82 167,86 169,91 172,95 175,100 177,105 180,110 183,115 185,120 188,125 191,129 193,134 196,138 199,143 201,147 204,151 207,155 209,159 212,162 215,165 217,168 220,171 223,173 225,175 228,177 231,178 233,179 236,180 239,180 241,180 244,180 247,179 249,178 252,177 255,175 257,173 260,171 263,168 265,165 268,162 271,159 273,155 276,151 279,147 281,143 284,138 287,134 289,129 292,125 295,120 297,115 300,110 303,105 305,100 308,95 311,91 313,86 316,82 319,77 321,73 324,69 327,65 329,61 332,58 335,55 337,52 340,49 343,47 345,45 348,43 351,42 353,41 356,40 359,40 361,40 364,40 367,41 369,42 372,43 375,45 377,47 380,49\"/><line x1=\"52\" y1=\"40\" x2=\"68\" y2=\"40\"/><line x1=\"52\" y1=\"75\" x2=\"68\" y2=\"75\"/><line x1=\"52\" y1=\"145\" x2=\"68\" y2=\"145\"/><line x1=\"52\" y1=\"180\" x2=\"68\" y2=\"180\"/><text x=\"38\" y=\"45\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">A</text><text x=\"34\" y=\"80\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">A/2</text><text x=\"30\" y=\"115\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">O</text><text x=\"30\" y=\"150\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">-A/2</text><text x=\"34\" y=\"185\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">-A</text><text x=\"72\" y=\"32\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">x/cm</text><text x=\"398\" y=\"130\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">t/s</text><line x1=\"210\" y1=\"75\" x2=\"210\" y2=\"110\" stroke-dasharray=\"4 3\"/><line x1=\"260\" y1=\"145\" x2=\"260\" y2=\"110\" stroke-dasharray=\"4 3\"/><text x=\"210\" y=\"128\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">t₁</text><text x=\"260\" y=\"128\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">t₂</text><circle cx=\"210\" cy=\"75\" r=\"3.5\" fill=\"#222\"/><circle cx=\"260\" cy=\"145\" r=\"3.5\" fill=\"#222\"/></svg>"
+  },
+  {
+   "id": "MOCK-XHS7B-PHYS-G2DOWN-FINAL-03",
+   "no": 3,
+   "paperId": "mock-xhs7b-phys-g2down-final",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2026,
+   "type": "单选",
+   "score": 4,
+   "stem": "某一交变电流的 i-t 图像如图所示，曲线部分为正弦函数的一部分，当该交变电流通过 R=2Ω 电阻时，则一分钟内该电阻产生的热量为（　）",
+   "options": [
+    "A. 1440J",
+    "B. 480J",
+    "C. 1220J",
+    "D. 600J"
+   ],
+   "answer": "A",
+   "analysis": "电流周期 T=3×10⁻²s：一个周期内前 2×10⁻²s 为峰值 4√2A 的正弦半波，后 1×10⁻²s 为 2A 恒定电流。设有效值 I，则 I²T=(4√2/√2)²×2×10⁻²+2²×1×10⁻²，解得 I²=12A²。一分钟热量 Q=I²Rt=12×2×60J=1440J。故选 A。（与原卷参考答案 A 一致）",
+   "tags": [
+    "选必二·第三章 交变电流",
+    "有效值",
+    "焦耳热",
+    "i-t图像"
+   ],
+   "checkpointTags": [
+    "有效值的定义",
+    "有效值的计算",
+    "交变电流的图像",
+    "平均值与电荷量"
+   ],
+   "source": "2025/2026学年度第二学期期末抽测高二物理试题（小红书公开帖第7批续）第3题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"25\" x2=\"60\" y2=\"175\"/><line x1=\"45\" y1=\"90\" x2=\"395\" y2=\"90\"/><polyline points=\"60,90 62,95 65,100 68,104 70,109 72,114 75,118 78,122 80,126 82,130 85,134 88,137 90,140 92,143 95,145 98,147 100,149 102,150 105,151 108,152 110,152 112,152 115,151 118,150 120,149 122,147 125,145 128,143 130,140 132,137 135,134 138,130 140,126 142,122 145,118 148,114 150,109 152,104 155,100 158,95 160,90 210,90 212,95 215,100 218,104 220,109 222,114 225,118 228,122 230,126 232,130 235,134 238,137 240,140 242,143 245,145 248,147 250,149 252,150 255,151 258,152 260,152 262,152 265,151 268,150 270,149 272,147 275,145 278,143 280,140 282,137 285,134 288,130 290,126 292,122 295,118 298,114 300,109 302,104 305,100 308,95 310,90\"/><polyline points=\"160,90 160,58 210,58 210,90\"/><polyline points=\"310,90 310,58 360,58 360,90\"/><text x=\"42\" y=\"62\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">2</text><text x=\"40\" y=\"95\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">0</text><text x=\"30\" y=\"157\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">-4√2</text><text x=\"76\" y=\"34\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">i/A</text><text x=\"392\" y=\"112\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">t/(10⁻²s)</text><text x=\"60\" y=\"110\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">0</text><text x=\"110\" y=\"110\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">1</text><text x=\"160\" y=\"110\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">2</text><text x=\"210\" y=\"110\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">3</text><text x=\"260\" y=\"110\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">4</text><text x=\"310\" y=\"110\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">5</text><text x=\"360\" y=\"110\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">6</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7B-PHYS-G2DOWN-FINAL-04",
+   "no": 4,
+   "paperId": "mock-xhs7b-phys-g2down-final",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2026,
+   "type": "单选",
+   "score": 4,
+   "stem": "手机通信系统主要由手机、基站和交换网络组成，信号通过电磁波传播。关于电磁波下列说法正确的是（　）",
+   "options": [
+    "A. 电磁波跟机械波一样，只能在介质中传播",
+    "B. 不同波长的电磁波，在真空中的传播速度不同",
+    "C. 麦克斯韦预言了光是电磁波，赫兹首次用实验证实了电磁波的存在",
+    "D. 额温枪测温利用的是接收人体辐射出的紫外线，紫外线的辐射强度与温度有关"
+   ],
+   "answer": "C",
+   "analysis": "电磁波可在真空中传播，A 错；各种电磁波在真空中速度均为 c，B 错；麦克斯韦预言光是电磁波、赫兹实验证实电磁波存在，C 对；额温枪接收的是红外线，D 错。故选 C。（与原卷参考答案 C 一致）",
+   "tags": [
+    "选必二·第四章 电磁振荡与电磁波",
+    "电磁波",
+    "麦克斯韦",
+    "赫兹",
+    "红外线"
+   ],
+   "checkpointTags": [
+    "麦克斯韦电磁场理论",
+    "赫兹实验与电磁波的实证",
+    "电磁波的特点与计算",
+    "无线电波与红外线"
+   ],
+   "source": "2025/2026学年度第二学期期末抽测高二物理试题（小红书公开帖第7批续）第4题"
+  },
+  {
+   "id": "MOCK-XHS7B-PHYS-G2DOWN-FINAL-05",
+   "no": 5,
+   "paperId": "mock-xhs7b-phys-g2down-final",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2026,
+   "type": "单选",
+   "score": 4,
+   "stem": "图示为 xOy 坐标系中 P₀ 处波源振动 t=(3/4)T 后形成的简谐横波，其振幅为 A、周期为 T，P₀～P₉ 为横波上间距相等的质点。下列说法正确的是（　）",
+   "options": [
+    "A. 波源起振方向沿 y 轴负方向",
+    "B. t=(1/2)T 时，质点 P₂ 的速度为 0",
+    "C. 质点 P₁ 和 P₃ 起振后，任意时刻位移大小相等，方向相反",
+    "D. 在 0～T 这段时间内，质点 P₂ 运动的路程为 4A"
+   ],
+   "answer": "B",
+   "analysis": "t=(3/4)T 时波源 P₀ 位于负最大位移处，故起振方向沿 y 轴正方向，A 错。波前到达 P₆，相邻质点间距为 λ/8，波传到 P₂ 需 T/4；t=(1/2)T 时 P₂ 已振动 T/4，位于最大位移处，速度为 0，B 对。P₁、P₃ 相距 λ/4，相位差不为 π，C 错。P₂ 在 0～T 内只振动 3T/4，路程为 3A，D 错。故选 B。（与原卷参考答案 B 一致）",
+   "tags": [
+    "选必一·第三章 机械波",
+    "波的形成",
+    "起振方向",
+    "质点振动路程"
+   ],
+   "checkpointTags": [
+    "各质点起振方向的判断",
+    "波形图的物理意义",
+    "质点振动的路程与位移计算",
+    "波长、频率与波速"
+   ],
+   "source": "2025/2026学年度第二学期期末抽测高二物理试题（小红书公开帖第7批续）第5题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 510 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"70\" y1=\"25\" x2=\"70\" y2=\"200\"/><line x1=\"45\" y1=\"110\" x2=\"490\" y2=\"110\"/><polyline points=\"70,172 73,172 76,172 78,171 81,171 84,170 87,169 90,168 92,167 95,166 98,165 101,163 104,162 107,160 109,158 112,156 115,154 118,152 121,149 123,147 126,144 129,142 132,139 135,137 138,134 140,131 143,128 146,125 149,122 152,119 154,116 157,113 160,110 163,107 166,104 168,101 171,98 174,95 177,92 180,89 182,86 185,83 188,81 191,78 194,76 197,73 199,71 202,68 205,66 208,64 211,62 213,60 216,58 219,57 222,55 225,54 228,53 230,52 233,51 236,50 239,49 242,49 244,48 247,48 250,48 253,48 256,48 258,49 261,49 264,50 267,51 270,52 272,53 275,54 278,55 281,57 284,58 287,60 289,62 292,64 295,66 298,68 301,71 303,73 306,76 309,78 312,81 315,83 318,86 320,89 323,92 326,95 329,98 332,101 334,104 337,107 340,110\"/><line x1=\"340\" y1=\"110\" x2=\"475\" y2=\"110\"/><line x1=\"70\" y1=\"35\" x2=\"70\" y2=\"195\" stroke=\"#bbb\" stroke-width=\"1\"/><circle cx=\"70\" cy=\"110\" r=\"3\" fill=\"#fff\"/><line x1=\"115\" y1=\"35\" x2=\"115\" y2=\"195\" stroke=\"#bbb\" stroke-width=\"1\"/><circle cx=\"115\" cy=\"110\" r=\"3\" fill=\"#fff\"/><line x1=\"160\" y1=\"35\" x2=\"160\" y2=\"195\" stroke=\"#bbb\" stroke-width=\"1\"/><circle cx=\"160\" cy=\"110\" r=\"3\" fill=\"#fff\"/><line x1=\"205\" y1=\"35\" x2=\"205\" y2=\"195\" stroke=\"#bbb\" stroke-width=\"1\"/><circle cx=\"205\" cy=\"110\" r=\"3\" fill=\"#fff\"/><line x1=\"250\" y1=\"35\" x2=\"250\" y2=\"195\" stroke=\"#bbb\" stroke-width=\"1\"/><circle cx=\"250\" cy=\"110\" r=\"3\" fill=\"#fff\"/><line x1=\"295\" y1=\"35\" x2=\"295\" y2=\"195\" stroke=\"#bbb\" stroke-width=\"1\"/><circle cx=\"295\" cy=\"110\" r=\"3\" fill=\"#fff\"/><line x1=\"340\" y1=\"35\" x2=\"340\" y2=\"195\" stroke=\"#bbb\" stroke-width=\"1\"/><circle cx=\"340\" cy=\"110\" r=\"3\" fill=\"#fff\"/><line x1=\"385\" y1=\"35\" x2=\"385\" y2=\"195\" stroke=\"#bbb\" stroke-width=\"1\"/><circle cx=\"385\" cy=\"110\" r=\"3\" fill=\"#fff\"/><line x1=\"430\" y1=\"35\" x2=\"430\" y2=\"195\" stroke=\"#bbb\" stroke-width=\"1\"/><circle cx=\"430\" cy=\"110\" r=\"3\" fill=\"#fff\"/><line x1=\"475\" y1=\"35\" x2=\"475\" y2=\"195\" stroke=\"#bbb\" stroke-width=\"1\"/><circle cx=\"475\" cy=\"110\" r=\"3\" fill=\"#fff\"/><text x=\"70\" y=\"28\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">P0</text><text x=\"115\" y=\"28\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">P1</text><text x=\"160\" y=\"28\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">P2</text><text x=\"205\" y=\"28\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">P3</text><text x=\"250\" y=\"28\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">P4</text><text x=\"295\" y=\"28\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">P5</text><text x=\"340\" y=\"28\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">P6</text><text x=\"385\" y=\"28\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">P7</text><text x=\"430\" y=\"28\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">P8</text><text x=\"475\" y=\"28\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">P9</text><text x=\"48\" y=\"52\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">A</text><text x=\"44\" y=\"178\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">-A</text><text x=\"56\" y=\"105\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">O</text><text x=\"84\" y=\"40\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">y</text><text x=\"488\" y=\"128\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">x</text><text x=\"30\" y=\"115\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">t=3T/4</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7B-PHYS-G2DOWN-FINAL-06",
+   "no": 6,
+   "paperId": "mock-xhs7b-phys-g2down-final",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2026,
+   "type": "单选",
+   "score": 4,
+   "stem": "如图所示，蜂鸟可以通过快速拍打翅膀，使自己悬停在一朵花的前面。假设蜂鸟单个翅膀扇动空气的面积为 S，翅膀扇动对空气的作用力效果与翅膀用速度 v 平推空气的效果相同。已知空气密度为 ρ，重力加速度大小为 g，则（　）",
+   "options": [
+    "A. 单位时间内翅膀拍动空气的质量为 2Sρv",
+    "B. 单位时间内翅膀拍动空气的质量为 Sρv²",
+    "C. 蜂鸟的质量为 Sρv²/g",
+    "D. 蜂鸟的质量为 2Sρv³/g"
+   ],
+   "answer": "A",
+   "analysis": "蜂鸟有两个翅膀，单位时间内拍动空气的体积为 2Sv，质量为 2Sρv，A 对、B 错（B 量纲亦不对）。由动量定理，空气获得向下的动量率 2Sρv·v 等于蜂鸟重力 mg，得 m=2Sρv²/g，C、D 均错。故选 A。（与原卷参考答案 A 一致）",
+   "tags": [
+    "选必一·第一章 动量守恒定律",
+    "动量定理",
+    "流体模型",
+    "悬停"
+   ],
+   "checkpointTags": [
+    "流体问题：连续介质的冲击力",
+    "动量定理的内容与应用流程",
+    "冲量的定义与单位"
+   ],
+   "source": "2025/2026学年度第二学期期末抽测高二物理试题（小红书公开帖第7批续）第6题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><ellipse cx=\"180\" cy=\"120\" rx=\"85\" ry=\"42\" transform=\"rotate(-18 180 120)\"/><circle cx=\"262\" cy=\"88\" r=\"24\"/><polyline points=\"284,92 345,104 284,102\"/><path d=\"M150 92 Q110 25 55 18 Q105 70 128 105\"/><path d=\"M175 88 Q160 18 110 2 Q150 60 158 100\"/><circle cx=\"268\" cy=\"84\" r=\"3.5\" fill=\"#222\"/><path d=\"M105 140 L45 185 M118 148 L70 195\"/><circle cx=\"372\" cy=\"150\" r=\"17\"/><circle cx=\"352\" cy=\"132\" r=\"13\"/><circle cx=\"392\" cy=\"132\" r=\"13\"/><circle cx=\"372\" cy=\"118\" r=\"13\"/><path d=\"M372 168 Q368 205 360 228\"/><text x=\"180\" y=\"225\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">蜂鸟悬停</text><text x=\"372\" y=\"225\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">花</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7B-PHYS-G2DOWN-FINAL-07",
+   "no": 7,
+   "paperId": "mock-xhs7b-phys-g2down-final",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2026,
+   "type": "单选",
+   "score": 4,
+   "stem": "如图所示，一光束包含两种不同频率的单色光，从空气射向平行玻璃砖的上表面，玻璃砖下表面有反射层，光束经两次折射和一次反射后，从玻璃砖上表面分为 a、b 两束单色光射出。下列说法正确的是（　）",
+   "options": [
+    "A. a 光的频率大于 b 光的频率",
+    "B. 出射光束 a、b 不一定相互平行",
+    "C. a、b 两色光从同种玻璃射向空气时，a 光发生全反射的临界角大",
+    "D. 用同一装置进行双缝干涉实验，a 光的条纹间距大于 b 光的条纹间距"
+   ],
+   "answer": "A",
+   "analysis": "a 光出射点离入射点较近，说明 a 光在玻璃中折射角较小、折射率较大，故 a 光频率大于 b 光，A 对。平行玻璃砖出射光与入射光平行，a、b 互相平行，B 错。a 光折射率大，临界角 sinC=1/n 较小，C 错。a 光波长较短，双缝干涉条纹间距 Δx=lλ/d 较小，D 错。故选 A。（与原卷参考答案 A 一致）",
+   "tags": [
+    "选必一·第四章 光",
+    "折射率",
+    "色散",
+    "全反射临界角",
+    "双缝干涉"
+   ],
+   "checkpointTags": [
+    "平行玻璃砖的侧移与三棱镜色散",
+    "折射率与光速、波长的关系",
+    "临界角",
+    "条纹间距公式"
+   ],
+   "source": "2025/2026学年度第二学期期末抽测高二物理试题（小红书公开帖第7批续）第7题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"40\" y1=\"105\" x2=\"390\" y2=\"105\"/><line x1=\"40\" y1=\"195\" x2=\"390\" y2=\"195\" stroke-width=\"3\"/><line x1=\"50\" y1=\"195\" x2=\"40\" y2=\"207\" stroke-width=\"1\"/><line x1=\"72\" y1=\"195\" x2=\"62\" y2=\"207\" stroke-width=\"1\"/><line x1=\"94\" y1=\"195\" x2=\"84\" y2=\"207\" stroke-width=\"1\"/><line x1=\"116\" y1=\"195\" x2=\"106\" y2=\"207\" stroke-width=\"1\"/><line x1=\"138\" y1=\"195\" x2=\"128\" y2=\"207\" stroke-width=\"1\"/><line x1=\"160\" y1=\"195\" x2=\"150\" y2=\"207\" stroke-width=\"1\"/><line x1=\"182\" y1=\"195\" x2=\"172\" y2=\"207\" stroke-width=\"1\"/><line x1=\"204\" y1=\"195\" x2=\"194\" y2=\"207\" stroke-width=\"1\"/><line x1=\"226\" y1=\"195\" x2=\"216\" y2=\"207\" stroke-width=\"1\"/><line x1=\"248\" y1=\"195\" x2=\"238\" y2=\"207\" stroke-width=\"1\"/><line x1=\"270\" y1=\"195\" x2=\"260\" y2=\"207\" stroke-width=\"1\"/><line x1=\"292\" y1=\"195\" x2=\"282\" y2=\"207\" stroke-width=\"1\"/><line x1=\"314\" y1=\"195\" x2=\"304\" y2=\"207\" stroke-width=\"1\"/><line x1=\"336\" y1=\"195\" x2=\"326\" y2=\"207\" stroke-width=\"1\"/><line x1=\"358\" y1=\"195\" x2=\"348\" y2=\"207\" stroke-width=\"1\"/><line x1=\"380\" y1=\"195\" x2=\"370\" y2=\"207\" stroke-width=\"1\"/><line x1=\"150\" y1=\"30\" x2=\"150\" y2=\"150\" stroke-dasharray=\"5 4\"/><polyline points=\"80,35 150,105\"/><polyline points=\"255,105 300,38\"/><polyline points=\"295,105 340,38\"/><text x=\"62\" y=\"82\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">空气</text><text x=\"362\" y=\"128\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">玻璃</text><text x=\"215\" y=\"222\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">反射层</text><text x=\"292\" y=\"62\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">a</text><text x=\"332\" y=\"62\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">b</text><text x=\"166\" y=\"82\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">θ</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7B-PHYS-G2DOWN-FINAL-8A",
+   "no": 8,
+   "paperId": "mock-xhs7b-phys-g2down-final",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2026,
+   "type": "单选",
+   "score": 4,
+   "stem": "（A）如图甲所示，在虚线所示的区域有垂直纸面向里的匀强磁场，磁场的变化规律如图乙所示，面积为 S 的单匝金属线框固定在磁场中，线框与电阻 R 相连，若金属线框的电阻为 R/2，不考虑金属线框的形状变化，下列说法正确的是（　）",
+   "options": [
+    "A. 流过电阻 R 的感应电流方向由 b 到 a",
+    "B. 线框 cd 边受到的安培力方向向上",
+    "C. 感应电动势大小为 2B₀S/t₀",
+    "D. a、b 间的电压大小为 2B₀S/(3t₀)"
+   ],
+   "answer": "D",
+   "analysis": "磁场向里且增强，由楞次定律感应电流为逆时针方向，流过电阻 R 的方向由 a 到 b，A 错；cd 边电流由 c 到 d，磁场向里，安培力向下，B 错。感应电动势 E=ΔΦ/Δt=(2B₀-B₀)S/t₀=B₀S/t₀，C 错。a、b 间电压为电阻 R 两端电压 U=E·R/(R+R/2)=2B₀S/(3t₀)，D 对。故选 D。（与原卷参考答案 D 一致）",
+   "tags": [
+    "选必二·第二章 电磁感应",
+    "楞次定律",
+    "法拉第电磁感应定律",
+    "感应电路"
+   ],
+   "checkpointTags": [
+    "楞次定律的内容",
+    "法拉第电磁感应定律",
+    "感应电路的等效与分析",
+    "Φ-t 与 B-t 图像"
+   ],
+   "source": "2025/2026学年度第二学期期末抽测高二物理试题（小红书公开帖第7批续）第8A题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"70\" y=\"45\" width=\"120\" height=\"105\" stroke-dasharray=\"6 4\"/><text x=\"95\" y=\"78\" fill=\"#222\" stroke=\"none\" font-size=\"16\" text-anchor=\"middle\">×</text><text x=\"95\" y=\"110\" fill=\"#222\" stroke=\"none\" font-size=\"16\" text-anchor=\"middle\">×</text><text x=\"95\" y=\"142\" fill=\"#222\" stroke=\"none\" font-size=\"16\" text-anchor=\"middle\">×</text><text x=\"127\" y=\"78\" fill=\"#222\" stroke=\"none\" font-size=\"16\" text-anchor=\"middle\">×</text><text x=\"127\" y=\"110\" fill=\"#222\" stroke=\"none\" font-size=\"16\" text-anchor=\"middle\">×</text><text x=\"127\" y=\"142\" fill=\"#222\" stroke=\"none\" font-size=\"16\" text-anchor=\"middle\">×</text><text x=\"159\" y=\"78\" fill=\"#222\" stroke=\"none\" font-size=\"16\" text-anchor=\"middle\">×</text><text x=\"159\" y=\"110\" fill=\"#222\" stroke=\"none\" font-size=\"16\" text-anchor=\"middle\">×</text><text x=\"159\" y=\"142\" fill=\"#222\" stroke=\"none\" font-size=\"16\" text-anchor=\"middle\">×</text><polyline points=\"95,150 95,185 165,185 165,150\"/><rect x=\"112\" y=\"176\" width=\"36\" height=\"18\" fill=\"#fff\"/><text x=\"62\" y=\"42\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">d</text><text x=\"198\" y=\"42\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">c</text><text x=\"88\" y=\"208\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">a</text><text x=\"172\" y=\"208\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">b</text><text x=\"130\" y=\"190\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">R</text><text x=\"130\" y=\"228\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">甲</text><line x1=\"270\" y1=\"45\" x2=\"270\" y2=\"185\"/><line x1=\"255\" y1=\"185\" x2=\"400\" y2=\"185\"/><polyline points=\"270,150 360,82 400,82\"/><line x1=\"262\" y1=\"150\" x2=\"278\" y2=\"150\"/><line x1=\"262\" y1=\"82\" x2=\"278\" y2=\"82\"/><line x1=\"360\" y1=\"82\" x2=\"360\" y2=\"185\" stroke-dasharray=\"4 3\"/><text x=\"248\" y=\"155\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">B₀</text><text x=\"244\" y=\"87\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">2B₀</text><text x=\"282\" y=\"58\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">B</text><text x=\"398\" y=\"205\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">t</text><text x=\"360\" y=\"205\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">t₀</text><text x=\"335\" y=\"228\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">乙</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7B-PHYS-G2DOWN-FINAL-8B",
+   "no": 8,
+   "paperId": "mock-xhs7b-phys-g2down-final",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2026,
+   "type": "单选",
+   "score": 4,
+   "stem": "（B）如图甲是研究光电效应的电路图，图乙是汞原子的能级图，若用处于 n=2 能级的汞原子跃迁发出的光子照射某种金属，恰好可以使它发生光电效应，则（　）",
+   "options": [
+    "A. 该金属的逸出功 W₀=5.5eV",
+    "B. 用一群处于 n=3 能级的汞原子跃迁发出的光子照射该金属，一定能发生光电效应",
+    "C. 一群处于 n=3 能级的汞原子跃迁发出的光子种类只有两种",
+    "D. 用一群处于 n=3 能级的汞原子跃迁发出的光子照射该金属时，将滑动变阻器的滑动端移动到合适位置，可使甲图中电流表示数为零"
+   ],
+   "answer": "B",
+   "analysis": "n=2 跃迁到 n=1 发出光子能量为 -5.5eV-(-10.4eV)=4.9eV，恰好发生光电效应，故逸出功 W₀=4.9eV，A 错。一群 n=3 的汞原子可发出 2.8eV、4.9eV、7.7eV 三种光子，其中能量不小于 4.9eV 的光子能使金属发生光电效应，B 对、C 错。甲图所加电压为正向加速电压，移动滑片不能使光电流为零，D 错。故选 B。（与原卷参考答案 B 一致）",
+   "tags": [
+    "选必三·第四章 原子结构和波粒二象性",
+    "光电效应",
+    "逸出功",
+    "能级跃迁"
+   ],
+   "checkpointTags": [
+    "极限频率与逸出功",
+    "能级跃迁与光子能量",
+    "跃迁种数与谱线条数",
+    "光电管与光电流：饱和电流与遏止电压"
+   ],
+   "source": "2025/2026学年度第二学期期末抽测高二物理试题（小红书公开帖第7批续）第8B题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 455 255\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"70\" y=\"45\" width=\"105\" height=\"62\"/><polyline points=\"150,10 118,52\"/><polyline points=\"168,16 132,54\"/><text x=\"185\" y=\"32\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">光束</text><text x=\"88\" y=\"82\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">K</text><text x=\"152\" y=\"82\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">A</text><polyline points=\"88,107 88,150 215,150\"/><polyline points=\"152,107 215,107 215,150\"/><circle cx=\"215\" cy=\"128\" r=\"15\" fill=\"#fff\"/><circle cx=\"140\" cy=\"150\" r=\"15\" fill=\"#fff\"/><text x=\"215\" y=\"134\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">G</text><text x=\"140\" y=\"156\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">V</text><polyline points=\"70,185 205,185\"/><rect x=\"118\" y=\"176\" width=\"44\" height=\"18\" fill=\"#fff\"/><polyline points=\"70,185 70,150\"/><polyline points=\"205,185 205,150\"/><line x1=\"105\" y1=\"205\" x2=\"105\" y2=\"228\" stroke-width=\"3\"/><line x1=\"92\" y1=\"216\" x2=\"118\" y2=\"216\"/><polyline points=\"70,185 70,216 92,216\"/><polyline points=\"118,216 205,216 205,185\"/><text x=\"140\" y=\"172\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">P</text><text x=\"122\" y=\"240\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">甲</text><line x1=\"280\" y1=\"55\" x2=\"400\" y2=\"55\" stroke-dasharray=\"5 4\"/><line x1=\"280\" y1=\"80\" x2=\"400\" y2=\"80\"/><line x1=\"280\" y1=\"105\" x2=\"400\" y2=\"105\"/><line x1=\"280\" y1=\"145\" x2=\"400\" y2=\"145\"/><line x1=\"280\" y1=\"215\" x2=\"400\" y2=\"215\"/><text x=\"262\" y=\"60\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">∞</text><text x=\"266\" y=\"85\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">4</text><text x=\"266\" y=\"110\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">3</text><text x=\"266\" y=\"150\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">2</text><text x=\"266\" y=\"220\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">1</text><text x=\"262\" y=\"38\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">n</text><text x=\"425\" y=\"60\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">0</text><text x=\"425\" y=\"85\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">-1.6</text><text x=\"425\" y=\"110\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">-2.7</text><text x=\"425\" y=\"150\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">-5.5</text><text x=\"425\" y=\"220\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">-10.4</text><text x=\"425\" y=\"38\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">E/eV</text><text x=\"340\" y=\"240\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">乙</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7B-PHYS-G2DOWN-FINAL-09",
+   "no": 9,
+   "paperId": "mock-xhs7b-phys-g2down-final",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2026,
+   "type": "多选",
+   "score": 5,
+   "stem": "如图所示，为一台发电机通过升压和降压变压器给用户供电的示意图。已知发电机的输出电压为 250V，升压变压器原、副线圈的匝数比是 1:20，两变压器之间输电导线的总电阻为 8Ω，向用户供 220V 交流电，若变压器是理想变压器，当发电机的输出电功率为 100kW 时。下列说法正确的是（　）",
+   "options": [
+    "A. 输电导线上损失的电压 80V",
+    "B. 输电导线上损失的功率为 3200W",
+    "C. 降压变压器原、副线圈的匝数比 20:1",
+    "D. 若用户增多，则降压变压器输出电压减小"
+   ],
+   "answer": "BD",
+   "analysis": "升压后电压 U₂=250×20V=5000V，输电电流 I=P/U₂=100000/5000A=20A。导线损失电压 ΔU=IR=160V，A 错；损失功率 ΔP=I²R=3200W，B 对。降压变压器原线圈电压为 5000V-160V=4840V，匝数比为 4840:220=22:1，C 错。用户增多，输电电流增大，导线电压损失增大，降压变压器输出电压减小，D 对。故选 BD。（与原卷参考答案 BD 一致）",
+   "tags": [
+    "选必二·第三章 交变电流",
+    "远距离输电",
+    "变压器",
+    "电压损失"
+   ],
+   "checkpointTags": [
+    "远距离输电的模型与计算",
+    "输电线上的功率损失",
+    "电压比与电流比",
+    "输电线路的动态分析"
+   ],
+   "source": "2025/2026学年度第二学期期末抽测高二物理试题（小红书公开帖第7批续）第9题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"25\" y=\"65\" width=\"42\" height=\"90\"/><text x=\"46\" y=\"102\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">发</text><text x=\"46\" y=\"124\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">电</text><text x=\"46\" y=\"146\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">机</text><line x1=\"92\" y1=\"70\" x2=\"92\" y2=\"150\"/><path d=\"M92 78 q14 9 0 19\"/><path d=\"M92 97 q14 9 0 19\"/><path d=\"M92 116 q14 9 0 19\"/><path d=\"M92 135 q14 9 0 19\"/><line x1=\"128\" y1=\"70\" x2=\"128\" y2=\"150\"/><path d=\"M128 78 q14 9 0 19\"/><path d=\"M128 97 q14 9 0 19\"/><path d=\"M128 116 q14 9 0 19\"/><path d=\"M128 135 q14 9 0 19\"/><text x=\"108\" y=\"175\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">n₁</text><text x=\"146\" y=\"175\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">n₂</text><polyline points=\"142,78 300,78\"/><polyline points=\"142,142 300,142\"/><rect x=\"205\" y=\"69\" width=\"42\" height=\"18\" fill=\"#fff\"/><line x1=\"300\" y1=\"70\" x2=\"300\" y2=\"150\"/><path d=\"M300 78 q14 9 0 19\"/><path d=\"M300 97 q14 9 0 19\"/><path d=\"M300 116 q14 9 0 19\"/><path d=\"M300 135 q14 9 0 19\"/><line x1=\"336\" y1=\"70\" x2=\"336\" y2=\"150\"/><path d=\"M336 78 q14 9 0 19\"/><path d=\"M336 97 q14 9 0 19\"/><path d=\"M336 116 q14 9 0 19\"/><path d=\"M336 135 q14 9 0 19\"/><text x=\"316\" y=\"175\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">n₃</text><text x=\"354\" y=\"175\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">n₄</text><rect x=\"372\" y=\"65\" width=\"42\" height=\"90\"/><text x=\"393\" y=\"104\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">用</text><text x=\"393\" y=\"130\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">户</text><polyline points=\"67,85 92,85\"/><polyline points=\"67,135 92,135\"/><polyline points=\"350,85 372,85\"/><polyline points=\"350,135 372,135\"/></svg>"
+  },
+  {
+   "id": "MOCK-XHS7B-PHYS-G2DOWN-FINAL-10A",
+   "no": 10,
+   "paperId": "mock-xhs7b-phys-g2down-final",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2026,
+   "type": "多选",
+   "score": 5,
+   "stem": "（A）一列沿着 x 轴传播的横波，在 t=4s 时刻的波形如图 1 所示，图 1 中 Q 点的振动图像如图 2 所示。下列说法正确的是（　）",
+   "options": [
+    "A. 该波的波速为 4m/s",
+    "B. 波沿 x 轴正方向传播",
+    "C. 质点 Q 振幅为 13cm",
+    "D. 质点 P 经过 1s 沿 x 轴正方向移动 2m"
+   ],
+   "answer": "BC",
+   "analysis": "由图 1 波长 λ=8m，由图 2 周期 T=4s，波速 v=λ/T=2m/s，A 错。t=4s 时 Q 点由图 2 知正向上运动，结合图 1 中 Q 点位置可判断波沿 x 轴正方向传播，B 对。振幅为 13cm，C 对。质点只在平衡位置附近振动，不随波迁移，D 错。故选 BC。（与原卷参考答案 BC 一致）",
+   "tags": [
+    "选必一·第三章 机械波",
+    "波形图",
+    "振动图像",
+    "波速"
+   ],
+   "checkpointTags": [
+    "由波形图与振动图像互求信息",
+    "传播方向与振动方向的判断：上下坡法",
+    "波长、频率与波速",
+    "波形图与振动图像的区别与联系"
+   ],
+   "source": "2025/2026学年度第二学期期末抽测高二物理试题（小红书公开帖第7批续）第10A题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 225\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"55\" y1=\"25\" x2=\"55\" y2=\"185\"/><line x1=\"35\" y1=\"105\" x2=\"260\" y2=\"105\"/><polyline points=\"55,105 57,100 60,96 62,91 65,87 67,83 69,79 72,75 74,71 77,67 79,64 81,61 84,58 86,56 89,53 91,51 93,50 96,49 98,48 101,47 103,47 105,47 108,48 110,49 113,50 115,51 117,53 120,56 122,58 125,61 127,64 129,67 132,71 134,75 137,79 139,83 141,87 144,91 146,96 149,100 151,105 153,110 156,114 158,119 161,123 163,127 165,131 168,135 170,139 173,143 175,146 177,149 180,152 182,154 185,157 187,159 189,160 192,161 194,162 197,163 199,163 201,163 204,162 206,161 209,160 211,159 213,157 216,154 218,152 221,149 223,146 225,143 228,139 230,135 233,131 235,127 237,123 240,119 242,114 245,110 247,105\"/><text x=\"103\" y=\"38\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">P</text><text x=\"151\" y=\"96\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">Q</text><text x=\"199\" y=\"182\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">R</text><text x=\"247\" y=\"96\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">S</text><text x=\"38\" y=\"52\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">13</text><text x=\"34\" y=\"168\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">-13</text><text x=\"66\" y=\"36\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">y/cm</text><text x=\"252\" y=\"124\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">x/m</text><text x=\"55\" y=\"124\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">0</text><text x=\"103\" y=\"124\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">2</text><text x=\"151\" y=\"124\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">4</text><text x=\"199\" y=\"124\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">6</text><text x=\"247\" y=\"124\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">8</text><text x=\"150\" y=\"212\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">图1</text><line x1=\"285\" y1=\"25\" x2=\"285\" y2=\"185\"/><line x1=\"268\" y1=\"105\" x2=\"425\" y2=\"105\"/><polyline points=\"285,105 286,100 288,96 290,91 291,87 292,83 294,79 296,75 297,71 298,67 300,64 302,61 303,58 304,56 306,53 308,51 309,50 310,49 312,48 314,47 315,47 316,47 318,48 320,49 321,50 322,51 324,53 326,56 327,58 328,61 330,64 332,67 333,71 334,75 336,79 338,83 339,87 340,91 342,96 344,100 345,105 346,110 348,114 350,119 351,123 352,127 354,131 356,135 357,139 358,143 360,146 362,149 363,152 364,154 366,157 368,159 369,160 370,161 372,162 374,163 375,163 376,163 378,162 380,161 381,160 382,159 384,157 386,154 387,152 388,149 390,146 392,143 393,139 394,135 396,131 398,127 399,123 400,119 402,114 404,110 405,105\"/><text x=\"268\" y=\"52\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">13</text><text x=\"264\" y=\"168\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">-13</text><text x=\"296\" y=\"36\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">y/cm</text><text x=\"418\" y=\"124\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">t/s</text><text x=\"285\" y=\"124\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">0</text><text x=\"315\" y=\"124\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">1</text><text x=\"345\" y=\"124\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">2</text><text x=\"375\" y=\"124\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">3</text><text x=\"405\" y=\"124\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">4</text><text x=\"355\" y=\"212\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">图2</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7B-PHYS-G2DOWN-FINAL-10B",
+   "no": 10,
+   "paperId": "mock-xhs7b-phys-g2down-final",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2026,
+   "type": "多选",
+   "score": 5,
+   "stem": "（B）用铝制易拉罐制作温度计，一透明薄吸管里有一段油柱（长度不计、粗细均匀），吸管与罐密封性良好，罐内气体可视为理想气体，已知罐体积为 295cm³，薄吸管底面积为 0.5cm²，罐外吸管总长度为 20cm，当温度为 27℃ 时，油柱离罐口 10cm，不考虑大气压强变化，T=t+273K，下列说法正确的是（　）",
+   "options": [
+    "A. 若在吸管上标注等差温度值，则刻度左密右疏",
+    "B. 该装置所测温度不高于 31℃",
+    "C. 该装置所测温度不低于 22℃",
+    "D. 其他条件不变，缓慢把吸管拉出来一点（不漏气），则油柱离罐口距离不变"
+   ],
+   "answer": "CD",
+   "analysis": "27℃ 时气体体积 V=295cm³+0.5cm²×10cm=300cm³，T=300K。气体做等压变化，V/T 为常量。油柱在罐口时 V最小=295cm³，对应 T最小=295K=22℃；油柱在吸管末端时 V最大=295cm³+0.5×20cm³=305cm³，对应 T最大=305K=32℃。故测温范围为 22℃～32℃，B 错、C 对。等压变化中 ΔV 与 ΔT 成正比，吸管粗细均匀，等差温度对应等长刻度，A 错。温度、压强不变时气体体积不变，油柱离罐口距离不变，D 对。故选 CD。（与原卷参考答案 CD 一致）",
+   "tags": [
+    "选必三·第二章 气体、固体和液体",
+    "等压变化",
+    "盖-吕萨克定律",
+    "温度计"
+   ],
+   "checkpointTags": [
+    "盖-吕萨克定律",
+    "理想气体与状态方程",
+    "等压与等容过程的综合计算"
+   ],
+   "source": "2025/2026学年度第二学期期末抽测高二物理试题（小红书公开帖第7批续）第10B题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"60\" y=\"70\" width=\"190\" height=\"110\" rx=\"18\"/><ellipse cx=\"250\" cy=\"125\" rx=\"22\" ry=\"55\"/><line x1=\"250\" y1=\"118\" x2=\"405\" y2=\"118\"/><line x1=\"250\" y1=\"132\" x2=\"405\" y2=\"132\"/><rect x=\"330\" y=\"118\" width=\"16\" height=\"14\" fill=\"#222\"/><text x=\"150\" y=\"130\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">易拉罐</text><text x=\"368\" y=\"105\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">油柱</text><text x=\"300\" y=\"160\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">罐外吸管 20 cm</text><text x=\"338\" y=\"185\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">油柱离罐口 10 cm</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7B-PHYS-G2DOWN-FINAL-11",
+   "no": 11,
+   "paperId": "mock-xhs7b-phys-g2down-final",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2026,
+   "type": "实验",
+   "score": 8,
+   "stem": "小丽用双缝干涉实验装置测量某单色光的波长。（1）将实验仪器按图 1 方式安装在光具座上，图中______（选填“A”“B”或“C”）位置是双缝的位置。（2）通过调整，小丽从目镜中看到图 2 所示的图像，当她将中心刻线对准某一条亮条纹中心时，此时记为第 0 条，测量头游标卡尺读数为零，当移至第 n 条亮条纹中央时，测量头游标卡尺读数如图 3 所示，则此读数 x 为______cm。已知单缝与双缝的距离为 l₁，双缝与屏的距离为 l₂，单缝宽为 d₁，双缝间距为 d₂，由以上物理量求得所测单色光的波长为______（用已知物理量符号表示）。",
+   "options": [],
+   "answer": "（1）C；（2）0.900；λ=xd₂/(nl₂)",
+   "analysis": "（1）光源后依次为滤光片（A）、单缝（B）、双缝（C），故双缝在 C 处。（2）游标卡尺读数 x=0.900cm。相邻亮条纹间距 Δx=x/n，由 Δx=l₂λ/d₂ 得 λ=d₂Δx/l₂=xd₂/(nl₂)。（与原卷参考答案一致）",
+   "tags": [
+    "选必一·第四章 光",
+    "双缝干涉实验",
+    "游标卡尺读数",
+    "波长测量"
+   ],
+   "checkpointTags": [
+    "实验原理与装置",
+    "条纹间距的测量：测量头",
+    "数据处理与波长计算",
+    "条纹间距公式"
+   ],
+   "source": "2025/2026学年度第二学期期末抽测高二物理试题（小红书公开帖第7批续）第11题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 300\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"35\" y1=\"185\" x2=\"405\" y2=\"185\" stroke-width=\"3\"/><circle cx=\"70\" cy=\"130\" r=\"13\"/><line x1=\"70\" y1=\"143\" x2=\"70\" y2=\"185\"/><text x=\"70\" y=\"108\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">光源</text><ellipse cx=\"118\" cy=\"130\" rx=\"9\" ry=\"26\"/><line x1=\"118\" y1=\"156\" x2=\"118\" y2=\"185\"/><text x=\"118\" y=\"95\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">A</text><line x1=\"150\" y1=\"102\" x2=\"150\" y2=\"158\"/><line x1=\"150\" y1=\"158\" x2=\"150\" y2=\"185\"/><text x=\"150\" y=\"95\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">B</text><line x1=\"182\" y1=\"102\" x2=\"182\" y2=\"158\"/><line x1=\"182\" y1=\"158\" x2=\"182\" y2=\"185\"/><text x=\"182\" y=\"95\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">C</text><rect x=\"205\" y=\"112\" width=\"130\" height=\"36\"/><line x1=\"230\" y1=\"130\" x2=\"315\" y2=\"130\"/><text x=\"245\" y=\"95\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">拨杆</text><text x=\"300\" y=\"95\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">遮光筒</text><text x=\"362\" y=\"95\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">毛玻璃</text><rect x=\"340\" y=\"112\" width=\"16\" height=\"36\"/><circle cx=\"382\" cy=\"130\" r=\"15\"/><text x=\"382\" y=\"168\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">目镜</text><text x=\"220\" y=\"212\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">图1（双缝在 C 处）</text><line x1=\"60\" y1=\"245\" x2=\"390\" y2=\"245\"/><line x1=\"80\" y1=\"245\" x2=\"80\" y2=\"228\"/><line x1=\"110\" y1=\"245\" x2=\"110\" y2=\"236\"/><line x1=\"140\" y1=\"245\" x2=\"140\" y2=\"236\"/><line x1=\"170\" y1=\"245\" x2=\"170\" y2=\"236\"/><line x1=\"200\" y1=\"245\" x2=\"200\" y2=\"236\"/><line x1=\"230\" y1=\"245\" x2=\"230\" y2=\"228\"/><line x1=\"260\" y1=\"245\" x2=\"260\" y2=\"236\"/><line x1=\"290\" y1=\"245\" x2=\"290\" y2=\"236\"/><line x1=\"320\" y1=\"245\" x2=\"320\" y2=\"236\"/><line x1=\"350\" y1=\"245\" x2=\"350\" y2=\"236\"/><line x1=\"380\" y1=\"245\" x2=\"380\" y2=\"228\"/><text x=\"80\" y=\"222\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">0</text><text x=\"230\" y=\"222\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">1</text><text x=\"380\" y=\"222\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">2 cm</text><rect x=\"290\" y=\"245\" width=\"100\" height=\"26\"/><line x1=\"290\" y1=\"245\" x2=\"290\" y2=\"258\"/><line x1=\"300\" y1=\"245\" x2=\"300\" y2=\"258\"/><line x1=\"310\" y1=\"245\" x2=\"310\" y2=\"258\"/><line x1=\"320\" y1=\"245\" x2=\"320\" y2=\"258\"/><line x1=\"330\" y1=\"245\" x2=\"330\" y2=\"258\"/><line x1=\"340\" y1=\"245\" x2=\"340\" y2=\"258\"/><line x1=\"350\" y1=\"245\" x2=\"350\" y2=\"258\"/><line x1=\"360\" y1=\"245\" x2=\"360\" y2=\"258\"/><line x1=\"370\" y1=\"245\" x2=\"370\" y2=\"258\"/><line x1=\"380\" y1=\"245\" x2=\"380\" y2=\"258\"/><line x1=\"390\" y1=\"245\" x2=\"390\" y2=\"258\"/><text x=\"290\" y=\"288\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">0</text><text x=\"340\" y=\"288\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">5</text><text x=\"390\" y=\"288\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">10</text><text x=\"150\" y=\"288\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">图3 游标卡尺（示意）</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7B-PHYS-G2DOWN-FINAL-12",
+   "no": 12,
+   "paperId": "mock-xhs7b-phys-g2down-final",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2026,
+   "type": "实验",
+   "score": 8,
+   "stem": "图示为“验证碰撞中动量守恒”的实验装置，a 是入射小球，b 是被碰撞小球，a 小球和 b 小球直径相等，质量分别为 m₁ 和 m₂，斜槽轨道末端在水平地面上的投影为 O 点。先将小球 a 从斜槽上某一固定位置由静止释放，a 从斜槽末端飞出后落到水平地面的记录纸上留下落点痕迹，重复以上实验步骤多次，描出 a 的平均落点位置 P，再把小球 b 放在斜槽末端，让小球 a 仍从斜槽上同一位置由静止释放，与小球 b 碰撞后，两球分别在记录纸上留下落点痕迹，再重复以上实验步骤多次，最后描出碰后小球 a、b 的平均落点位置 M、N 如图乙。（1）实验中需要注意的事项，下列说法不正确的是（单选）：______ A. 斜槽轨道末端应该保持水平 B. 天平和刻度尺是必需的测量工具 C. 小球抛出点距地面的高度需要测出（2）实验中重复多次让入射小球从斜槽上的同一位置静止释放，其中“同一位置静止释放”的目的是：______（3）实验中对两小球质量要求 m₁______m₂（选填“>”“=”或“<”）；（4）在图乙中，用毫米刻度尺测得 O 点与 M、P、N 三点的水平距离分别为 x₁、x₂、x₃，若两小球碰撞前后动量守恒，需要验证的关系式满足______（用 m₁、m₂、x₁、x₂、x₃ 表示）；若测量物理量又满足关系式______，则两小球碰撞为弹性碰撞（此空须用 x₁、x₂、x₃ 表示）。",
+   "options": [],
+   "answer": "（1）C；（2）为保证小球每次平抛初速度相同；（3）>；（4）m₁x₂=m₁x₁+m₂x₃；x₁+x₂=x₃",
+   "analysis": "（1）平抛时间相同，用水平射程代替速度，无需测高度，C 说法不正确。（2）同一位置静止释放保证入射小球每次平抛初速度相同。（3）为防止入射球反弹，须 m₁>m₂。（4）动量守恒 m₁v₀=m₁v₁+m₂v₂，用射程代替速度得 m₁x₂=m₁x₁+m₂x₃；弹性碰撞还满足动能守恒，结合动量守恒可得 x₁+x₂=x₃。（与原卷参考答案一致）",
+   "tags": [
+    "选必一·第一章 动量守恒定律",
+    "验证动量守恒实验",
+    "斜槽平抛法",
+    "弹性碰撞"
+   ],
+   "checkpointTags": [
+    "实验原理：斜槽平抛法",
+    "数据处理与相对误差",
+    "弹性碰撞及其规律",
+    "误差分析与注意事项"
+   ],
+   "source": "2025/2026学年度第二学期期末抽测高二物理试题（小红书公开帖第7批续）第12题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 255\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><polyline points=\"45,150 150,150 185,105\"/><line x1=\"45\" y1=\"150\" x2=\"45\" y2=\"200\"/><line x1=\"150\" y1=\"150\" x2=\"150\" y2=\"200\"/><line x1=\"30\" y1=\"200\" x2=\"275\" y2=\"200\"/><line x1=\"45\" y1=\"200\" x2=\"35\" y2=\"210\" stroke-width=\"1\"/><line x1=\"67\" y1=\"200\" x2=\"57\" y2=\"210\" stroke-width=\"1\"/><line x1=\"89\" y1=\"200\" x2=\"79\" y2=\"210\" stroke-width=\"1\"/><line x1=\"111\" y1=\"200\" x2=\"101\" y2=\"210\" stroke-width=\"1\"/><line x1=\"133\" y1=\"200\" x2=\"123\" y2=\"210\" stroke-width=\"1\"/><line x1=\"155\" y1=\"200\" x2=\"145\" y2=\"210\" stroke-width=\"1\"/><line x1=\"177\" y1=\"200\" x2=\"167\" y2=\"210\" stroke-width=\"1\"/><line x1=\"199\" y1=\"200\" x2=\"189\" y2=\"210\" stroke-width=\"1\"/><line x1=\"221\" y1=\"200\" x2=\"211\" y2=\"210\" stroke-width=\"1\"/><line x1=\"243\" y1=\"200\" x2=\"233\" y2=\"210\" stroke-width=\"1\"/><line x1=\"265\" y1=\"200\" x2=\"255\" y2=\"210\" stroke-width=\"1\"/><circle cx=\"92\" cy=\"118\" r=\"11\"/><circle cx=\"196\" cy=\"105\" r=\"11\"/><text x=\"92\" y=\"98\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">小球a</text><text x=\"205\" y=\"88\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">小球b</text><path d=\"M196 116 Q215 165 232 198\" stroke-dasharray=\"4 3\"/><path d=\"M196 116 Q235 160 258 198\" stroke-dasharray=\"4 3\"/><line x1=\"196\" y1=\"116\" x2=\"196\" y2=\"200\" stroke-dasharray=\"4 3\"/><text x=\"196\" y=\"220\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">O</text><text x=\"232\" y=\"220\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">M</text><text x=\"258\" y=\"220\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">N</text><text x=\"150\" y=\"242\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">甲</text><rect x=\"295\" y=\"95\" width=\"115\" height=\"62\"/><text x=\"312\" y=\"132\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">•O</text><text x=\"345\" y=\"132\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">M</text><text x=\"375\" y=\"132\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">P</text><text x=\"398\" y=\"132\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">N</text><circle cx=\"345\" cy=\"125\" r=\"12\" stroke-dasharray=\"3 3\"/><circle cx=\"375\" cy=\"125\" r=\"12\" stroke-dasharray=\"3 3\"/><circle cx=\"398\" cy=\"125\" r=\"12\" stroke-dasharray=\"3 3\"/><text x=\"352\" y=\"242\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">乙</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7B-PHYS-G2DOWN-FINAL-13A",
+   "no": 13,
+   "paperId": "mock-xhs7b-phys-g2down-final",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2026,
+   "type": "计算",
+   "score": 10,
+   "stem": "（A）（10分）如图，光源 S 到水面的距离为 h=3m，其发出的光照射到 P 点恰好发生全反射，S 到 P 的距离为 L=5m，真空中光速 c=3×10⁸m/s。求：（1）光在水中的折射率 n；（2）光在水中的传播速度 v。",
+   "options": [],
+   "answer": "（1）n=5/4；（2）v=2.4×10⁸m/s",
+   "analysis": "（1）在 P 点光线恰好发生全反射，设临界角为 C，则 n=1/sinC。由几何关系 sinC=√(L²-h²)/L=4/5，可得 n=5/4。（2）光在水中传播速度 v=c/n=3×10⁸/(5/4)m/s=2.4×10⁸m/s。（与原卷参考答案一致）",
+   "tags": [
+    "选必一·第四章 光",
+    "全反射",
+    "临界角",
+    "折射率"
+   ],
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "折射率与光速、波长的关系",
+    "全反射的判断与综合计算"
+   ],
+   "source": "2025/2026学年度第二学期期末抽测高二物理试题（小红书公开帖第7批续）第13A题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"40\" y1=\"70\" x2=\"400\" y2=\"70\" stroke-width=\"2\"/><line x1=\"40\" y1=\"95\" x2=\"400\" y2=\"95\" stroke-dasharray=\"8 6\" stroke-width=\"1\"/><line x1=\"40\" y1=\"117\" x2=\"400\" y2=\"117\" stroke-dasharray=\"8 6\" stroke-width=\"1\"/><line x1=\"40\" y1=\"139\" x2=\"400\" y2=\"139\" stroke-dasharray=\"8 6\" stroke-width=\"1\"/><line x1=\"40\" y1=\"161\" x2=\"400\" y2=\"161\" stroke-dasharray=\"8 6\" stroke-width=\"1\"/><line x1=\"40\" y1=\"183\" x2=\"400\" y2=\"183\" stroke-dasharray=\"8 6\" stroke-width=\"1\"/><circle cx=\"170\" cy=\"180\" r=\"5\" fill=\"#222\"/><line x1=\"170\" y1=\"180\" x2=\"170\" y2=\"70\"/><polyline points=\"170,180 345,70\"/><text x=\"152\" y=\"198\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">S</text><text x=\"352\" y=\"58\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">P</text><text x=\"188\" y=\"130\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">h</text><text x=\"268\" y=\"138\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">L</text><text x=\"330\" y=\"92\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">水面</text><text x=\"90\" y=\"150\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">水</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7B-PHYS-G2DOWN-FINAL-13B",
+   "no": 13,
+   "paperId": "mock-xhs7b-phys-g2down-final",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2026,
+   "type": "计算",
+   "score": 10,
+   "stem": "（B）（10分）如图所示，轻质绝热活塞和透明绝热汽缸内封闭了一定质量的理想气体和硝化棉，硝化棉的体积和质量均忽略不计，汽缸内壁光滑，且活塞和汽缸间密封良好。已知活塞的横截面积 S，初始温度为 T₀，气体压强等于外界大气压强 p₀，活塞到汽缸底部的距离为 L₀，硝化棉的燃点为 T₁。现在用手缓慢下压活塞，当活塞下降了 0.2L₀ 时观察到硝化棉开始燃烧起来，此时停止下压并保持活塞位置不变。求：（1）求硝化棉开始燃烧时气体压强 p₁；（2）若一定质量的理想气体内能 U=kT（k 为已知常量），求下压过程手对活塞做的功。",
+   "options": [],
+   "answer": "（1）p₁=5T₁p₀/(4T₀)；（2）W=k(T₁-T₀)-0.2p₀SL₀",
+   "analysis": "（1）由理想气体状态方程 p₀SL₀/T₀=p₁·0.8SL₀/T₁，解得 p₁=5T₁p₀/(4T₀)。（2）汽缸绝热，由热力学第一定律 ΔU=W总=k(T₁-T₀)。大气压对活塞做功 W₁=0.2p₀SL₀。设手对活塞做功为 W₂，对活塞由动能定理 W₂+W₁=ΔU（活塞动能不变，功全部转化为气体内能增量），解得 W₂=k(T₁-T₀)-0.2p₀SL₀。（与原卷参考答案一致；原卷答案页将本题误标为13(A)，内容为13(B)）",
+   "tags": [
+    "选必三·第二章 气体、固体和液体",
+    "理想气体状态方程",
+    "热力学第一定律",
+    "绝热压缩"
+   ],
+   "checkpointTags": [
+    "理想气体与状态方程",
+    "热力学第一定律与符号规则",
+    "气体实验定律与热力学第一定律综合",
+    "ΔU、W、Q 的综合计算"
+   ],
+   "source": "2025/2026学年度第二学期期末抽测高二物理试题（小红书公开帖第7批续）第13B题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><polyline points=\"140,60 140,215 300,215 300,60\"/><rect x=\"140\" y=\"82\" width=\"160\" height=\"14\" fill=\"#ddd\"/><line x1=\"220\" y1=\"82\" x2=\"220\" y2=\"42\"/><line x1=\"195\" y1=\"42\" x2=\"245\" y2=\"42\" stroke-width=\"4\"/><text x=\"220\" y=\"112\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">S</text><text x=\"118\" y=\"150\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">L₀</text><line x1=\"128\" y1=\"96\" x2=\"128\" y2=\"215\"/><line x1=\"120\" y1=\"96\" x2=\"136\" y2=\"96\"/><line x1=\"120\" y1=\"215\" x2=\"136\" y2=\"215\"/><circle cx=\"175\" cy=\"207\" r=\"4\"/><circle cx=\"193\" cy=\"207\" r=\"4\"/><circle cx=\"211\" cy=\"207\" r=\"4\"/><circle cx=\"229\" cy=\"207\" r=\"4\"/><circle cx=\"247\" cy=\"207\" r=\"4\"/><circle cx=\"265\" cy=\"207\" r=\"4\"/><text x=\"220\" y=\"238\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">硝化棉</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7B-PHYS-G2DOWN-FINAL-14",
+   "no": 14,
+   "paperId": "mock-xhs7b-phys-g2down-final",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2026,
+   "type": "计算",
+   "score": 14,
+   "stem": "（14分）如图甲所示，均匀介质中两波源 O、M 分别位于 x 轴上 x₀=0、x_M=20m 处，t=0 时刻两波源都沿 y 轴方向开始振动，振动图像分别如图乙、丙所示。已知两列波的传播速度均为 5m/s。求：（1）两列波的波长 λ；（2）判断 x=10m 处质点是振动加强点还是减弱点（需要说明理由），并求出其振幅；（3）x=10m 处质点在 10s 内通过的总路程。",
+   "options": [],
+   "answer": "（1）λ=10m；（2）振动减弱点，振幅 1cm；（3）16cm",
+   "analysis": "（1）由题图乙、丙知两列波周期相等 T=2s，λ=vT=5×2m=10m。（2）两波源振动频率相同、振动方向相反（乙图起振向上、丙图起振向下），x=10m 处质点到两波源路程差 Δx=0，满足振动减弱条件 Δx=nλ（n=0，1，2，…），为振动减弱点，振幅 A=A₁-A₂=4cm-3cm=1cm。（3）两列波到达 x=10m 处的时间均为 t₁=x/v=2s，质点振动时间 t₂=10s-2s=8s，即四个周期，每周期路程 4(A₁-A₂)=4cm，总路程 S=4×4cm=16cm。（与原卷参考答案一致）",
+   "tags": [
+    "选必一·第三章 机械波",
+    "波的干涉",
+    "加强减弱",
+    "波长",
+    "质点路程"
+   ],
+   "checkpointTags": [
+    "路程差与振动加强减弱的判断",
+    "干涉图样：加强点与减弱点",
+    "波长、频率与波速",
+    "质点振动的路程与位移计算"
+   ],
+   "source": "2025/2026学年度第二学期期末抽测高二物理试题（小红书公开帖第7批续）第14题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 270\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"90\" y1=\"25\" x2=\"90\" y2=\"95\"/><line x1=\"45\" y1=\"70\" x2=\"390\" y2=\"70\"/><circle cx=\"90\" cy=\"70\" r=\"4\" fill=\"#222\"/><circle cx=\"330\" cy=\"70\" r=\"4\" fill=\"#222\"/><text x=\"90\" y=\"112\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">O</text><text x=\"330\" y=\"112\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">M</text><text x=\"100\" y=\"36\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">y/cm</text><text x=\"388\" y=\"90\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">x/m</text><text x=\"220\" y=\"132\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">甲</text><line x1=\"55\" y1=\"140\" x2=\"55\" y2=\"235\"/><line x1=\"40\" y1=\"185\" x2=\"210\" y2=\"185\"/><polyline points=\"55,185 57,181 60,176 62,172 64,168 67,164 69,160 71,157 74,154 76,151 78,149 81,147 83,145 85,144 88,143 90,143 92,143 95,144 97,145 99,147 102,149 104,151 106,154 109,157 111,160 113,164 116,168 118,172 120,176 123,181 125,185 127,189 130,194 132,198 134,202 137,206 139,210 141,213 144,216 146,219 148,221 151,223 153,225 155,226 158,227 160,227 162,227 165,226 167,225 169,223 172,221 174,219 176,216 179,213 181,210 183,206 186,202 188,198 190,194 193,189 195,185\"/><text x=\"38\" y=\"148\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">4</text><text x=\"34\" y=\"232\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">-4</text><text x=\"66\" y=\"150\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">y/cm</text><text x=\"205\" y=\"205\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">t/s</text><text x=\"125\" y=\"205\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">1</text><text x=\"195\" y=\"205\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">2</text><text x=\"125\" y=\"258\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">乙</text><line x1=\"240\" y1=\"140\" x2=\"240\" y2=\"235\"/><line x1=\"228\" y1=\"185\" x2=\"398\" y2=\"185\"/><polyline points=\"240,185 242,188 245,192 247,195 249,198 252,201 254,204 256,206 259,209 261,211 263,213 266,214 268,215 270,216 273,217 275,217 277,217 280,216 282,215 284,214 287,213 289,211 291,209 294,206 296,204 298,201 301,198 303,195 305,192 308,188 310,185 312,182 315,178 317,175 319,172 322,169 324,166 326,164 329,161 331,159 333,157 336,156 338,155 340,154 343,153 345,153 347,153 350,154 352,155 354,156 357,157 359,159 361,161 364,164 366,166 368,169 371,172 373,175 375,178 378,182 380,185\"/><text x=\"224\" y=\"158\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">3</text><text x=\"220\" y=\"222\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">-3</text><text x=\"252\" y=\"150\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">y/cm</text><text x=\"392\" y=\"205\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">t/s</text><text x=\"310\" y=\"205\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">1</text><text x=\"380\" y=\"205\" fill=\"#222\" stroke=\"none\" font-size=\"12\" text-anchor=\"middle\">2</text><text x=\"315\" y=\"258\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">丙</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS7B-PHYS-G2DOWN-FINAL-15",
+   "no": 15,
+   "paperId": "mock-xhs7b-phys-g2down-final",
+   "province": "全国",
+   "subject": "物理",
+   "year": 2026,
+   "type": "计算",
+   "score": 18,
+   "stem": "（18分）如图甲，两根足够长的平行光滑直导轨 MN、PQ 水平固定，其间距为 L=1.0m，阻值 R=0.50Ω 的电阻接在导轨 N、Q 端，质量 m=1.0kg 的导体棒 ab 静止在导轨上，ab 棒接入电路的电阻为 r=1.5Ω，初始时 ab 棒离 NQ 距离为 x₀=1.0m。从 0 时刻开始，ab 棒被锁定保持静止，给空间加入方向竖直向下的磁场，磁感应强度随时间变化的规律如图乙所示；t₁=2.0s 时解除锁定并给 ab 棒一个向左的初速度 v₀=2.0m/s，ab 棒向左运动，最终停在导轨上。ab 棒始终保持与导轨垂直且接触良好，导轨电阻不计。求：（1）0～2.0s 内整个回路内产生的热量 Q；（2）当 ab 棒的速度 v=1.0m/s 时，a、b 两点的电势差 U_ab；（3）整个过程流过 ab 棒的电荷量 q。",
+   "options": [],
+   "answer": "（1）Q=0.25J；（2）U_ab=-0.25V；（3）q=2.5C",
+   "analysis": "（1）0～2.0s 内回路面积不变、磁感应强度均匀变大，ΔB/Δt=0.50T/s，由法拉第电磁感应定律 E=(ΔB/Δt)Lx₀=0.5V，感应电流 I=E/(R+r)=0.25A，热量 Q=I²(R+r)t₁=0.25J。（2）棒速度 v=1.0m/s 时 B=1.0T，切割电动势 E'=BLv=1.0V。由右手定则 b 点电势高，U_ab=-E'·R/(R+r)=-0.25V。（3）0～2.0s 流过电荷量 q₁=It₁=0.5C；2.0s 后由动量定理 -Bq₂L=0-mv₀，得 q₂=mv₀/(BL)=2.0C。整个过程 q=q₁+q₂=2.5C。（与原卷参考答案一致）",
+   "tags": [
+    "选必二·第二章 电磁感应",
+    "导体棒模型",
+    "法拉第电磁感应定律",
+    "电荷量",
+    "动量定理"
+   ],
+   "checkpointTags": [
+    "导体棒切割磁感线",
+    "感应电荷量",
+    "安培力的冲量与动量观点",
+    "电磁感应中的能量转化"
+   ],
+   "source": "2025/2026学年度第二学期期末抽测高二物理试题（小红书公开帖第7批续）第15题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"55\" y1=\"70\" x2=\"255\" y2=\"70\"/><line x1=\"35\" y1=\"155\" x2=\"235\" y2=\"155\"/><polyline points=\"255,70 235,155\"/><rect x=\"232\" y=\"100\" width=\"18\" height=\"30\" transform=\"rotate(12 241 115)\" fill=\"#fff\"/><line x1=\"165\" y1=\"70\" x2=\"130\" y2=\"155\" stroke-width=\"2.4\"/><line x1=\"75\" y1=\"38\" x2=\"75\" y2=\"66\"/><polyline points=\"69,56 75,68 81,56\"/><line x1=\"117\" y1=\"38\" x2=\"117\" y2=\"66\"/><polyline points=\"111,56 117,68 123,56\"/><line x1=\"159\" y1=\"38\" x2=\"159\" y2=\"66\"/><polyline points=\"153,56 159,68 165,56\"/><line x1=\"201\" y1=\"38\" x2=\"201\" y2=\"66\"/><polyline points=\"195,56 201,68 207,56\"/><line x1=\"243\" y1=\"38\" x2=\"243\" y2=\"66\"/><polyline points=\"237,56 243,68 249,56\"/><text x=\"70\" y=\"60\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">M</text><text x=\"262\" y=\"64\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">N</text><text x=\"28\" y=\"172\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">P</text><text x=\"228\" y=\"172\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">Q</text><text x=\"172\" y=\"62\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">a</text><text x=\"122\" y=\"172\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">b</text><text x=\"262\" y=\"122\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">R</text><text x=\"145\" y=\"195\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">甲</text><line x1=\"305\" y1=\"35\" x2=\"305\" y2=\"165\"/><line x1=\"290\" y1=\"165\" x2=\"410\" y2=\"165\"/><polyline points=\"305,165 355,62 410,62\"/><line x1=\"297\" y1=\"62\" x2=\"313\" y2=\"62\"/><line x1=\"355\" y1=\"62\" x2=\"355\" y2=\"165\" stroke-dasharray=\"4 3\"/><text x=\"282\" y=\"67\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">1.0</text><text x=\"318\" y=\"46\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">B/T</text><text x=\"355\" y=\"185\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">2.0</text><text x=\"405\" y=\"185\" fill=\"#222\" stroke=\"none\" font-size=\"13\" text-anchor=\"middle\">t/s</text><text x=\"355\" y=\"212\" fill=\"#222\" stroke=\"none\" font-size=\"14\" text-anchor=\"middle\">乙</text></svg>"
+  }
+ ]
+}
