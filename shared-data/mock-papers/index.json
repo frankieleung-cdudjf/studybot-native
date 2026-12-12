@@ -1,5 +1,5 @@
 {
-  "batch": "v9.53 Lane A（2026-12-12，分支v953-mock，基线origin/main=3e759c6）按QUOTA-5000配额缺口新增5套/147题：2023丰台高二（下）化学11（gaokzx合刊，选必三有机+选必二结构，部分入库）、2024牛栏山一中高二10月月考英语56（gaokzx合刊，语音+词汇运用补词汇与语法板块，全卷入库）、2026房山高二英语44（sjds全文页，阅读表达+写作，全卷入库）、2024昆山高二（下）数学15（yogor.cn公开PDF，选必三计数/概率/统计，部分入库）、2025广东领航联盟高二（下）生物21（21cnjy全文页，选必三微生物/发酵/细胞工程，全卷入库）；逐题核对官方答案+独立复算，逐题多考点标签（tags平均3.36个/题）+checkpointTags挂2503二级考点原文（英语无catalog考点，仅tags板块标签）。累计150套、结构化143套/3109题（英语773、数学655、生物602、物理529、化学550），距每科5000道目标合计差21891道；搜索库条目146，直链文件96个（去重后）。三镜像已同步。语文/地理零新增。",
+  "batch": "小红书第2批OCR入库（2026-12-12）新增10套/275题（数学38、化学38、生物45、物理40、英语114；辽宁英语听力20题无音频跳过、辽宁英语与化学模拟2套无答案自制参考答案）；逐张OCR+逐题核对复算、逐题多标签。累计160套、结构化153套/3384题，距25000差21616道。三镜像已同步。语文/地理零新增。",
   "excluded": [
     {
       "paper": "广东高考英语模拟卷05（黄金卷）",
@@ -4565,37 +4565,347 @@
       "title": "广东省领航联盟2024-2025学年高二下学期5月联考生物试题（B卷）",
       "totalScore": 100,
       "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "2026年苏州中学高二下数学导数检测卷（小红书图片套卷4张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6a7851170000000029033cdb",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 120,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-xhs2-derivative-math-g2",
+      "note": "小红书公开帖图片套卷OCR入库第2批（试卷4页+答案PDF9页）；19题与原答案核对+独立复算一致；19题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "2026年苏州中学高二下数学导数检测卷（小红书图片套卷4张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6a7851170000000029033cdb",
+        "url": null
+      },
+      "province": "江苏苏州中学",
+      "questionCount": 19,
+      "structure": {
+        "objective": 14,
+        "subjective": 5
+      },
+      "structuredFile": "mock-xhs2-derivative-math-g2.json",
+      "subject": "数学",
+      "title": "2026年苏州中学高二下数学导数检测卷",
+      "totalScore": 150,
+      "year": 2026
+    },
+    {
+      "answerFile": {
+        "filename": "2026年青桐鸣高一数学必修一期末卷（小红书图片套卷7张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6b095dfe000000002501e5c4",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 120,
+      "examType": "mock",
+      "grade": "高一",
+      "id": "mock-xhs2-qingtongming-math-g1",
+      "note": "小红书公开帖图片套卷OCR入库第2批（试卷4页+答案3页）；19题核对+复算一致；时长按结构推定120分钟；19题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "2026年青桐鸣高一数学必修一期末卷（小红书图片套卷7张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6b095dfe000000002501e5c4",
+        "url": null
+      },
+      "province": "青桐鸣",
+      "questionCount": 19,
+      "structure": {
+        "objective": 14,
+        "subjective": 5
+      },
+      "structuredFile": "mock-xhs2-qingtongming-math-g1.json",
+      "subject": "数学",
+      "title": "2026年青桐鸣高一数学必修一期末卷",
+      "totalScore": 150,
+      "year": 2026
+    },
+    {
+      "answerFile": {
+        "filename": "2026年高三化学有机化学复习卷（一）（小红书图片套卷8张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6a4b1b73000000000f006bbd",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-xhs2-organic-chem",
+      "note": "小红书公开帖图片套卷OCR入库第2批（试卷4页+答案4页）；19题核对+复算一致，第13题原解析H₂消耗量更正为4mol；年份/分值推定；19题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "2026年高三化学有机化学复习卷（一）（小红书图片套卷8张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6a4b1b73000000000f006bbd",
+        "url": null
+      },
+      "province": "有机化学复习卷",
+      "questionCount": 19,
+      "structure": {
+        "objective": 15,
+        "subjective": 4
+      },
+      "structuredFile": "mock-xhs2-organic-chem.json",
+      "subject": "化学",
+      "title": "2026年高三化学有机化学复习卷（一）",
+      "totalScore": 100,
+      "year": 2026
+    },
+    {
+      "answerFile": {
+        "filename": "2027年高考化学模拟试卷（二）（小红书图片套卷14张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6af9414d000000001f017b2e",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-2027-gaokao-chem-mock2",
+      "note": "小红书公开帖图片套卷OCR入库第2批（试卷14页，原帖无答案）；19题参考答案自制并逐题复算；卷面分值合计99与满分100差1分疑印刷有误；19题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "2027年高考化学模拟试卷（二）（小红书图片套卷14张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6af9414d000000001f017b2e",
+        "url": null
+      },
+      "province": "2027高考模拟（二）",
+      "questionCount": 19,
+      "structure": {
+        "objective": 15,
+        "subjective": 4
+      },
+      "structuredFile": "mock-2027-gaokao-chem-mock2.json",
+      "subject": "化学",
+      "title": "2027年高考化学模拟试卷（二）",
+      "totalScore": 100,
+      "year": 2027
+    },
+    {
+      "answerFile": {
+        "filename": "2026年高2027届高二下生物选必三期末复习卷（小红书图片套卷10张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6a339675000000001702871f",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-xhs2-bio-g2-xuanbisan",
+      "note": "小红书公开帖图片套卷OCR入库第2批（试卷10页+解析PDF13页）；25题核对+复算一致；分值/时长推定；25题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "2026年高2027届高二下生物选必三期末复习卷（小红书图片套卷10张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6a339675000000001702871f",
+        "url": null
+      },
+      "province": "高2027届期末复习",
+      "questionCount": 25,
+      "structure": {
+        "objective": 20,
+        "subjective": 5
+      },
+      "structuredFile": "mock-xhs2-bio-g2-xuanbisan.json",
+      "subject": "生物",
+      "title": "2026年高2027届高二下生物选必三期末复习卷",
+      "totalScore": 100,
+      "year": 2026
+    },
+    {
+      "answerFile": {
+        "filename": "2025年重庆七校联盟高二下生物期末卷（小红书图片套卷13张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6a3fe60b0000000021008c7c",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-xhs2-chongqing-bio-g2",
+      "note": "小红书公开帖图片套卷OCR入库第2批（试卷11页+答案2页）；20题核对+复算一致；20题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "2025年重庆七校联盟高二下生物期末卷（小红书图片套卷13张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6a3fe60b0000000021008c7c",
+        "url": null
+      },
+      "province": "重庆七校联盟",
+      "questionCount": 20,
+      "structure": {
+        "objective": 15,
+        "subjective": 5
+      },
+      "structuredFile": "mock-xhs2-chongqing-bio-g2.json",
+      "subject": "生物",
+      "title": "2025年重庆七校联盟高二下生物期末卷",
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "2026年清华附高二物理电磁感应单元检测卷（小红书图片套卷14张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6b1a8065000000000902f8d4",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-2026-qinghuafu-physics-g2",
+      "note": "小红书公开帖图片套卷OCR入库第2批（图片14张+完整PDF19页以PDF为准）；25题核对+复算一致；时长推定75分钟；25题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "2026年清华附高二物理电磁感应单元检测卷（小红书图片套卷14张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6b1a8065000000000902f8d4",
+        "url": null
+      },
+      "province": "清华附",
+      "questionCount": 25,
+      "structure": {
+        "objective": 25,
+        "subjective": 0
+      },
+      "structuredFile": "2026-qinghuafu-physics-g2.json",
+      "subject": "物理",
+      "title": "2026年清华附高二物理电磁感应单元检测卷",
+      "totalScore": 100,
+      "year": 2026
+    },
+    {
+      "answerFile": {
+        "filename": "2025年重庆七校联盟高二下物理期末卷（小红书图片套卷11张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6a3fe6a20000000007013c95",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-xhs2-chongqing-physics-g2",
+      "note": "小红书公开帖图片套卷OCR入库第2批（试卷6页+答案5页）；15题核对+复算一致；第13题(2)按原答案口径质量比1∶5（另口径1∶2待核）；15题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "2025年重庆七校联盟高二下物理期末卷（小红书图片套卷11张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6a3fe6a20000000007013c95",
+        "url": null
+      },
+      "province": "重庆七校联盟",
+      "questionCount": 15,
+      "structure": {
+        "objective": 10,
+        "subjective": 5
+      },
+      "structuredFile": "2025-chongqing-physics-g2.json",
+      "subject": "物理",
+      "title": "2025年重庆七校联盟高二下物理期末卷",
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "2026年辽宁名校联盟高三英语模拟卷（小红书图片套卷12张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6b1a3bb2000000002a013d9d",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 120,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-2026-liaoning-english-g3",
+      "note": "小红书公开帖图片套卷OCR入库第2批（试卷12页，原帖无答案）；听力20题无音频无录音稿跳过，47题参考答案自制复核；47题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "2026年辽宁名校联盟高三英语模拟卷（小红书图片套卷12张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6b1a3bb2000000002a013d9d",
+        "url": null
+      },
+      "province": "辽宁",
+      "questionCount": 47,
+      "structure": {
+        "objective": 45,
+        "subjective": 2
+      },
+      "structuredFile": "2026-liaoning-english-g3.json",
+      "subject": "英语",
+      "title": "2026年辽宁名校联盟高三英语模拟卷",
+      "totalScore": 150,
+      "year": 2026
+    },
+    {
+      "answerFile": {
+        "filename": "2026年大连8中高三12月英语试卷（小红书图片套卷14张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6b1a3130000000000602635c",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 120,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-2026-dalian8-english-g3",
+      "note": "小红书公开帖图片套卷OCR入库第2批（试卷10页+答案4页）；67题与原答案核对一致；听力无音频依录音稿核定；67题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "2026年大连8中高三12月英语试卷（小红书图片套卷14张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6b1a3130000000000602635c",
+        "url": null
+      },
+      "province": "大连8中",
+      "questionCount": 67,
+      "structure": {
+        "objective": 65,
+        "subjective": 2
+      },
+      "structuredFile": "2026-dalian8-english-g3.json",
+      "subject": "英语",
+      "title": "2026年大连8中高三12月英语试卷",
+      "totalScore": 150,
+      "year": 2026
     }
   ],
   "perSubject": {
     "数学": {
-      "papers": 37,
-      "structured": 655
+      "papers": 39,
+      "structured": 693
     },
     "物理": {
-      "papers": 30,
-      "structured": 529
+      "papers": 32,
+      "structured": 569
     },
     "生物": {
-      "papers": 34,
-      "structured": 602
+      "papers": 36,
+      "structured": 647
     },
     "英语": {
-      "papers": 17,
-      "structured": 773
+      "papers": 19,
+      "structured": 887
     },
     "化学": {
-      "papers": 32,
-      "structured": 550
+      "papers": 34,
+      "structured": 588
     }
   },
   "scope": "2022-2026年全国各地高中模拟试卷，5科（数英物化生），高一至高三",
   "targetPerSubject": 5000,
   "totals": {
-    "papers": 150,
-    "structuredPapers": 143,
-    "structuredQuestions": 3109,
-    "searchIndexEntries": 146,
+    "papers": 160,
+    "structuredPapers": 153,
+    "structuredQuestions": 3384,
+    "searchIndexEntries": 156,
     "directPdfUrls": 96
   },
   "updatedAt": "2026-12-12",
