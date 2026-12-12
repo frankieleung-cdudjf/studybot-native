@@ -228,6 +228,8 @@ final class FavoritesStore: ObservableObject {
 @Published var favoritePaperIds: Set<String> = []
 @Published var studiedModuleIds: Set<Int> = []
 @Published var generatedSets: [GeneratedSet] = []
+/// 考点匹配引用计数（v9.52）：key=题目稳定 id，单题 PDF / 生成套卷成功各 +1。
+@Published var questionRefCounts: [String: Int] = []
 @Published var textbooks: [TextbookFile] = []
 /// 拍照解题 API Key（仅本地保存，不会上传；未填时拍照解题提示去设置填写）
 @Published var apiKey: String = ""
@@ -259,6 +261,8 @@ apiProvider = defaults.string(forKey: "photoSolveProvider") ?? "DeepSeek"
 apiModel = defaults.string(forKey: "photoSolveApiModel") ?? ""
 if let d = defaults.data(forKey: "generatedSets"),
 let v = try? JSONDecoder().decode([GeneratedSet].self, from: d) { generatedSets = v}
+if let d = defaults.data(forKey: "questionRefCounts"),
+let v = try? JSONDecoder().decode([String: Int].self, from: d) { questionRefCounts = v }
 if let d = defaults.data(forKey: "textbooks"),
 let v = try? JSONDecoder().decode([TextbookFile].self, from: d) { textbooks = v}
 }
@@ -272,6 +276,7 @@ defaults.set(apiKey, forKey: "photoSolveApiKey")
 defaults.set(apiProvider, forKey: "photoSolveProvider")
 defaults.set(apiModel, forKey: "photoSolveApiModel")
 defaults.set(try? JSONEncoder().encode(generatedSets), forKey: "generatedSets")
+defaults.set(try? JSONEncoder().encode(questionRefCounts), forKey: "questionRefCounts")
 defaults.set(try? JSONEncoder().encode(textbooks), forKey: "textbooks")
 }
 
@@ -282,6 +287,23 @@ func markStudied(moduleId: Int) { studiedModuleIds.insert(moduleId); save()}
 func addWrongQuestion(_ id: String) { wrongQuestionIds.insert(id); save()}
 func removeWrongQuestion(_ id: String) { wrongQuestionIds.remove(id); save()}
 func addGeneratedSet(_ set: GeneratedSet) { generatedSets.insert(set, at: 0); save()}
+
+func refCount(for id: String) -> Int { questionRefCounts[id] ?? 0 }
+
+func refCountLabel(for id: String) -> String {
+    let n = refCount(for: id)
+    return n > 0 ? "已引用 \(n) 次" : "未引用"
+}
+
+/// PDF 生成成功后调用：被引用每题 +1（同批重复 id 只计一次，空 id 跳过）。
+/// @Published 变更会驱动匹配列表即时刷新数字；计数不随清除学习记录清零。
+func recordQuestionReferences(ids: [String]) {
+    var seen = Set<String>()
+    for id in ids where !id.isEmpty && seen.insert(id).inserted {
+        questionRefCounts[id, default: 0] += 1
+    }
+    save()
+}
 func removeGeneratedSet(_ id: String) {
 let filename = generatedSets.first(where: { $0.id == id})?.filename ?? ""
 generatedSets.removeAll { $0.id == id}

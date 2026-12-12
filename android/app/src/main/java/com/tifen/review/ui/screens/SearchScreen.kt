@@ -374,6 +374,7 @@ private fun MatchingTab() {
     var exportMsg by remember { mutableStateOf<String?>(null) }
     var lastPdf by remember { mutableStateOf<File?>(null) }
     val favs by Store.favFlow(context).collectAsState(initial = emptySet())
+    val refCounts by Store.refCountsFlow(context).collectAsState(initial = emptyMap())
     val selectedCount = results.count { selected[it.id] == true }
 
     // 生成 PDF 并登记到「我的 → 合成套题」，成功后保留文件供打开/分享/保存。
@@ -395,6 +396,8 @@ private fun MatchingTab() {
                     name, file?.absolutePath ?: "", questions.size, System.currentTimeMillis()
                 )
                 Store.saveSynthetic(context, synthJson.encodeToString(updated))
+                // 引用计数（v9.52）：单题与套卷共用此成功分支，被引用每题 +1；失败分支不计。
+                Store.recordQuestionReferences(context, questions.map { it.id })
                 lastPdf = file
                 exportMsg = "已生成 PDF：${file?.name}（${questions.size} 题），归入“我的 → 合成套题”。"
             } else {
@@ -548,10 +551,24 @@ private fun MatchingTab() {
                             onToggleFav = { scope.launch { Store.toggleFav(context, q.id) } },
                             onWrong = { wrong -> scope.launch { Store.addWrong(context, wrong.id) } }
                         )
-                        TextButton(
-                            onClick = { registerPdf("单题-${q.type}-${q.id}", listOf(q), single = true) },
-                            modifier = Modifier.height(44.dp).padding(start = 12.dp)
-                        ) { Text("单题 PDF 下载") }
+                        // 单题 PDF 按钮 + 右侧引用次数小字（v9.52）：生成成功 +1，预览不计。
+                        Row(
+                            Modifier.fillMaxWidth().padding(end = 16.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            TextButton(
+                                onClick = { registerPdf("单题-${q.type}-${q.id}", listOf(q), single = true) },
+                                modifier = Modifier.height(44.dp).padding(start = 12.dp)
+                            ) { Text("单题 PDF 下载") }
+                            Spacer(Modifier.weight(1f))
+                            val refN = refCounts[q.id] ?: 0
+                            Text(
+                                if (refN > 0) "已引用 $refN 次" else "未引用",
+                                style = MaterialTheme.typography.labelSmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                maxLines = 1
+                            )
+                        }
                     }
                 }
             }
