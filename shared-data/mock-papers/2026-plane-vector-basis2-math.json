@@ -1,0 +1,203 @@
+{
+ "answerNote": "公开免费源专项(补必修二第一章109/338,全科最缺):公开全文典题/巩固/A组/B组共6题,逐题独立复算与原答案一致入库;网格图题(巩固2)图拓扑无法从文本忠实复原跳过;题型2典题1原页误印故选D,按填空复原并明示。总分32、时长40分钟为专项推定明示。来源:博客园公开全文讲义《6.3.1 平面向量的基本定理》https://www.cnblogs.com/zhgmaths/p/17370605.html",
+ "paper": {
+  "duration": 40,
+  "id": "mock-2026-plane-vector-basis2-math",
+  "province": "全国（专项练习）",
+  "subject": "数学",
+  "totalScore": 32,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "基底两向量须不共线。A、B、C中两向量均不共线;D中-e1+2e2=-(e1-2e2),两向量共线,不能作基底。选D,与原答案一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "平面向量基本定理与基底",
+    "向量共线定理"
+   ],
+   "id": "MOCK-2026-PLANE-VECTOR-BASIS2-MATH-01",
+   "no": 1,
+   "options": [
+    "A. e1与e1+e2",
+    "B. e1-2e2与e1+2e2",
+    "C. e1+e2与e1-e2",
+    "D. e1-2e2与-e1+2e2"
+   ],
+   "paperId": "mock-2026-plane-vector-basis2-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "博客园公开全文讲义《6.3.1 平面向量的基本定理》https://www.cnblogs.com/zhgmaths/p/17370605.html 题型1典题1",
+   "stem": "如果e1、e2是平面内一组不共线的向量,那么下列四组向量中,不能作为平面内所有向量的一组基底的是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第一章 平面向量及其应用",
+    "平面向量",
+    "基底判定",
+    "共线向量",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "A、B、D中两向量均为倍数关系而共线;C中若e1+e2与e1-e2共线则系数须同时满足λ=1与λ=-1,不可能,故不共线,能作基底。选C,与原答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "平面向量基本定理与基底",
+    "向量共线定理"
+   ],
+   "id": "MOCK-2026-PLANE-VECTOR-BASIS2-MATH-02",
+   "no": 2,
+   "options": [
+    "A. e1-e2,e2-e1",
+    "B. 2e1-e2,e1-(1/2)e2",
+    "C. e1+e2,e1-e2",
+    "D. 2e2-3e1,6e1-4e2"
+   ],
+   "paperId": "mock-2026-plane-vector-basis2-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "博客园公开全文讲义《6.3.1 平面向量的基本定理》https://www.cnblogs.com/zhgmaths/p/17370605.html 题型1巩固1",
+   "stem": "若e1、e2是平面内的一组基底,则下列四组向量能作为平面向量的基底的是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第一章 平面向量及其应用",
+    "平面向量",
+    "基底判定",
+    "系数唯一性",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由平面向量基本定理,e1、e2可作基底表示任一向量且表示唯一,A、B错误;C中四系数全为0时λ不唯一,错误;D由唯一性成立。选D,与原答案一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "平面向量基本定理与基底",
+    "向量共线定理"
+   ],
+   "id": "MOCK-2026-PLANE-VECTOR-BASIS2-MATH-03",
+   "no": 3,
+   "options": [
+    "A. λe1+μe2(λ,μ∈R)不可以表示平面α内的所有向量",
+    "B. 对于平面α中的任一向量a,使a=λe1+μe2的实数λ,μ有无数多对",
+    "C. 若λ1,μ1,λ2,μ2均为实数,且λ1e1+μ1e2与λ2e1+μ2e2共线,则有且只有一个实数λ,使λ1e1+μ1e2=λ(λ2e1+μ2e2)",
+    "D. 若存在实数λ,μ使λe1+μe2=0,则λ=μ=0"
+   ],
+   "paperId": "mock-2026-plane-vector-basis2-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "博客园公开全文讲义《6.3.1 平面向量的基本定理》https://www.cnblogs.com/zhgmaths/p/17370605.html 题型1巩固3",
+   "stem": "若e1、e2是平面α内两个不共线的向量,则下列说法中正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第一章 平面向量及其应用",
+    "平面向量",
+    "基本定理理解",
+    "表示唯一性",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "6e1-8e2=2(3e1-4e2),C中两向量共线,不能作基底;其余各组均不共线。选C,与原答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "平面向量基本定理与基底",
+    "向量共线定理"
+   ],
+   "id": "MOCK-2026-PLANE-VECTOR-BASIS2-MATH-04",
+   "no": 4,
+   "options": [
+    "A. e1+e2和e1-3e2",
+    "B. e1+6e2和e1+e2",
+    "C. 3e1-4e2和6e1-8e2",
+    "D. e1+2e2和2e1-e2"
+   ],
+   "paperId": "mock-2026-plane-vector-basis2-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "博客园公开全文讲义《6.3.1 平面向量的基本定理》https://www.cnblogs.com/zhgmaths/p/17370605.html A组第1题",
+   "stem": "设e1、e2是平面内所有向量的一组基底,则下面四组向量中,不能作为基底的是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第一章 平面向量及其应用",
+    "平面向量",
+    "基底判定",
+    "共线向量",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "AM=(2/3)AB,AN=(3/4)AC。设BP=λBN得AP=(1-λ)a+(3λ/4)b;设CP=μCM得AP=(2μ/3)a+(1-μ)b。由基底表示唯一性列方程组1-λ=2μ/3、3λ/4=1-μ,解得λ=2/3、μ=1/2,故AP=(1/3)a+(1/2)b。(原页误印故选D,按填空复原)",
+   "answer": "AP=(1/3)a+(1/2)b",
+   "checkpointTags": [
+    "平面向量基本定理与基底",
+    "向量共线定理",
+    "平面向量综合问题（几何图形中的向量表示与最值）"
+   ],
+   "id": "MOCK-2026-PLANE-VECTOR-BASIS2-MATH-05",
+   "no": 5,
+   "options": [],
+   "paperId": "mock-2026-plane-vector-basis2-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "博客园公开全文讲义《6.3.1 平面向量的基本定理》https://www.cnblogs.com/zhgmaths/p/17370605.html 题型2典题1",
+   "stem": "在△ABC中,M、N分别是边AB、AC上的点,且向量AM=2MB,向量AN=3NC,BN与CM相交于点P,记a=向量AB,b=向量AC,用a、b表示向量AP的结果是________。",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第一章 平面向量及其应用",
+    "平面向量",
+    "基底表示",
+    "交点问题",
+    "填空题",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "A取c=a-b即可;B由基本定理,b、c可作基底;C反例a=(4,4),μ=2,b=(1,0),μc的纵坐标至多为2,无法凑出纵坐标4,错误;D由|a|²=λ²+μ²+2λμcos<b,c>=4且b、c不共线得(λ+μ)²>4,即λ+μ>2。选ABD,与原答案一致。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "平面向量基本定理与基底",
+    "向量共线定理",
+    "向量的数量积的概念与几何意义",
+    "数量积的运算律与夹角、模的计算"
+   ],
+   "id": "MOCK-2026-PLANE-VECTOR-BASIS2-MATH-06",
+   "no": 6,
+   "options": [
+    "A. 给定向量b,总存在向量c,使a=b+c",
+    "B. 给定向量b和c,总存在实数λ和μ,使a=λb+μc",
+    "C. 给定单位向量b和正数μ,总存在单位向量c和实数λ,使a=λb+μc",
+    "D. 若|a|=2,存在单位向量b、c和正实数λ、μ,使a=λb+μc,则λ+μ>2"
+   ],
+   "paperId": "mock-2026-plane-vector-basis2-math",
+   "province": "全国（专项练习）",
+   "score": 7,
+   "source": "博客园公开全文讲义《6.3.1 平面向量的基本定理》https://www.cnblogs.com/zhgmaths/p/17370605.html B组第1题",
+   "stem": "(多选)设a是已知的平面向量,向量a、b、c在同一平面内且两两不共线,下列说法正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第一章 平面向量及其应用",
+    "平面向量",
+    "基本定理理解",
+    "数量积",
+    "多选题",
+    "考点匹配"
+   ],
+   "type": "多选",
+   "year": 2026
+  }
+ ]
+}
