@@ -20,30 +20,38 @@ import java.util.Locale
 /**
  * 合成套题 / 单题 PDF 导出（v9.50 Lane F）：系统 PdfDocument 生成 A4 PDF，
  * 存入应用私有「合成套题」目录。排版分区：标题/元信息 → 试题（题号+题型+
- * 题干+选项）→ 另起一页「参考答案与解析」（答案+解析逐题）。公式经
+ * 题干+选项）→ 另起一页「参考答案与解析」（答案+解析逐题）。mode 可只出
+ * 题目卷（QUESTIONS_ONLY，不含任何答案）或只出答案卷（ANSWERS_ONLY，
+ * 答案+解析逐题、不含题干），默认 COMBINED 与旧行为一致。公式经
  * Latex.renderMixed 转 Unicode 可读文本；逐行折行分页，长题干/长解析跨页
  * 不截断；文件名用重命名后的标题（清洗非法字符）+ 时间戳防重名。
  */
 object PdfExport {
 
+    /** 导出内容模式：题目卷 / 答案卷 / 题目+答案合订（默认，兼容旧调用）。 */
+    enum class Mode { QUESTIONS_ONLY, ANSWERS_ONLY, COMBINED }
+
     /** 批量套卷导出（考点匹配勾选多题后「生成套卷」）。 */
     fun exportSyntheticSet(
         context: Context,
         title: String,
-        questions: List<DoableQuestion>
-    ): Result<File> = exportQuestions(context, title, questions)
+        questions: List<DoableQuestion>,
+        mode: Mode = Mode.COMBINED
+    ): Result<File> = exportQuestions(context, title, questions, mode)
 
     /** 单题导出：与套卷同一生成器，标题带题型与题目 id 由调用方给出。 */
     fun exportSingleQuestion(
         context: Context,
         title: String,
-        question: DoableQuestion
-    ): Result<File> = exportQuestions(context, title, listOf(question))
+        question: DoableQuestion,
+        mode: Mode = Mode.COMBINED
+    ): Result<File> = exportQuestions(context, title, listOf(question), mode)
 
     fun exportQuestions(
         context: Context,
         title: String,
-        questions: List<DoableQuestion>
+        questions: List<DoableQuestion>,
+        mode: Mode = Mode.COMBINED
     ): Result<File> {
         if (questions.isEmpty()) return Result.failure(IllegalArgumentException("没有可导出的题目"))
         return try {
@@ -119,11 +127,17 @@ object PdfExport {
             newPage()
             drawWrapped(title, 0f, titlePaint, 28f)
             y += 2f
-            drawWrapped("StudyBot 合成套题 · 共 ${questions.size} 题 · $stamp", 0f, smallPaint, 16f)
+            val modeLabel = when (mode) {
+                Mode.QUESTIONS_ONLY -> "题目卷（不含答案）"
+                Mode.ANSWERS_ONLY -> "答案卷（答案与解析）"
+                Mode.COMBINED -> "合成套题"
+            }
+            drawWrapped("StudyBot $modeLabel · 共 ${questions.size} 题 · $stamp", 0f, smallPaint, 16f)
             y += 14f
 
             // 试题部分：只含题干与选项，答案解析在后面分区，避免做题时瞥见答案。
-            questions.forEachIndexed { idx, q ->
+            // ANSWERS_ONLY 跳过整段（答案卷不带题干）。
+            if (mode != Mode.ANSWERS_ONLY) questions.forEachIndexed { idx, q ->
                 drawWrapped("${idx + 1}. （${q.type}）${Latex.renderMixed(q.stem)}", 0f, paint, 20f)
                 // 题图矢量绘制（2026-12-12 修复：PDF 此前无图）
                 if (q.figure.isNotBlank()) {
@@ -147,22 +161,25 @@ object PdfExport {
                 y += 10f
             }
 
-            // 参考答案与解析：另起一页逐题分区。
-            newPage()
-            drawWrapped("参考答案与解析", 0f, sectionPaint, 24f)
-            y += 8f
-            questions.forEachIndexed { idx, q ->
-                val answer = q.answer.trim()
-                drawWrapped(
-                    "${idx + 1}. 答案：${if (answer.isEmpty()) "见解析" else Latex.renderMixed(answer)}",
-                    0f, paint, 20f
-                )
-                val analysis = q.analysis.trim()
-                drawWrapped(
-                    "解析：${if (analysis.isEmpty()) "本题暂无解析。" else Latex.renderMixed(analysis)}",
-                    16f, paint, 20f
-                )
-                y += 10f
+            // 参考答案与解析：合订时另起一页逐题分区；QUESTIONS_ONLY 整段不出
+            // （题目卷绝不夹带答案）；ANSWERS_ONLY 紧随标题之后出。
+            if (mode != Mode.QUESTIONS_ONLY) {
+                if (mode == Mode.COMBINED) newPage()
+                drawWrapped("参考答案与解析", 0f, sectionPaint, 24f)
+                y += 8f
+                questions.forEachIndexed { idx, q ->
+                    val answer = q.answer.trim()
+                    drawWrapped(
+                        "${idx + 1}. 答案：${if (answer.isEmpty()) "见解析" else Latex.renderMixed(answer)}",
+                        0f, paint, 20f
+                    )
+                    val analysis = q.analysis.trim()
+                    drawWrapped(
+                        "解析：${if (analysis.isEmpty()) "本题暂无解析。" else Latex.renderMixed(analysis)}",
+                        16f, paint, 20f
+                    )
+                    y += 10f
+                }
             }
             doc.finishPage(page)
             file.outputStream().use { doc.writeTo(it) }

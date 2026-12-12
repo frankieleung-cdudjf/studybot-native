@@ -657,8 +657,17 @@ return scored // 全量真实匹配，不设上限；列表分页加载
 // 长解析跨页不截断；文件名用重命名后的标题（清洗非法字符）+ 时间戳防重名。
 
 enum PDFBuilder {
+    /// 生成内容模式：题目卷只含题干/选项（不含答案，防做题时瞥见）、
+    /// 答案卷只含参考答案与解析、combined 为题目+答案另页分区（旧行为，默认兼容旧调用）。
+    enum Mode {
+        case questionsOnly
+        case answersOnly
+        case combined
+    }
+
     /// 生成 PDF 并存入 Documents/GeneratedSets，返回文件 URL（失败 nil）。
-    static func makeQuestionsPDF(title: String, questions: [PracticeQuestion]) -> URL? {
+    static func makeQuestionsPDF(title: String, questions: [PracticeQuestion],
+                                 mode: Mode = .combined) -> URL? {
         guard !questions.isEmpty else { return nil }
         let dir = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first?
             .appendingPathComponent("GeneratedSets")
@@ -740,11 +749,19 @@ enum PDFBuilder {
 
                 beginPage()
                 drawBlock(title, attrs: titleAttrs, lineHeight: 26, spacingAfter: 4)
-                let meta = "StudyBot 合成套题 · 共 \(questions.count) 题 · "
+                let modeLabel: String
+                switch mode {
+                case .questionsOnly: modeLabel = "题目卷"
+                case .answersOnly: modeLabel = "答案卷"
+                case .combined: modeLabel = "合成套题"
+                }
+                let meta = "StudyBot \(modeLabel) · 共 \(questions.count) 题 · "
                     + DateFormatter.localizedString(from: Date(), dateStyle: .medium, timeStyle: .short)
                 drawBlock(meta, attrs: metaAttrs, lineHeight: 16, spacingAfter: 14)
 
                 // 试题部分：只含题干与选项，答案解析在后面分区，避免做题时瞥见答案。
+                // answersOnly（答案卷）整段跳过，不留空白页。
+                if mode != .answersOnly {
                 for (idx, q) in questions.enumerated() {
                     let head = "\(idx + 1). （\(q.type)）" + LatexRenderer.renderMixed(q.stem)
                     drawBlock(head, attrs: bodyAttrs, lineHeight: 19, spacingAfter: 4)
@@ -775,9 +792,12 @@ enum PDFBuilder {
                     }
                     y += 10
                 }
+                }
 
-                // 参考答案与解析：另起一页逐题分区。
-                beginPage()
+                // 参考答案与解析：combined 另起一页逐题分区；answersOnly 紧跟标题；
+                // questionsOnly（题目卷）整段跳过，答案不进文件。
+                if mode != .questionsOnly {
+                if mode == .combined { beginPage() }
                 drawBlock("参考答案与解析", attrs: sectionAttrs, lineHeight: 22, spacingAfter: 12)
                 for (idx, q) in questions.enumerated() {
                     let answer = q.answer.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -786,6 +806,7 @@ enum PDFBuilder {
                     let analysis = q.analysis.trimmingCharacters(in: .whitespacesAndNewlines)
                     drawBlock("解析：\(analysis.isEmpty ? "本题暂无解析。" : LatexRenderer.renderMixed(analysis))",
                               attrs: bodyAttrs, indent: 18, lineHeight: 19, spacingAfter: 12)
+                }
                 }
             }
             return url

@@ -36,6 +36,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import com.tifen.review.data.DoableQuestion
+import com.tifen.review.data.StructuredPaper
 import com.tifen.review.data.StructuredQuestion
 import com.tifen.review.data.DownloadDirs
 import com.tifen.review.data.PaperIndex
@@ -51,8 +52,10 @@ import com.tifen.review.ui.glassCardColors
 import com.tifen.review.ui.ScreenTitle
 import com.tifen.review.ui.SectionTitle
 import java.io.File
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.decodeFromString
 import kotlinx.serialization.encodeToString
@@ -96,8 +99,102 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
     var query by remember { mutableStateOf("") }
     val favPapers by Store.favPapersFlow(context).collectAsState(initial = emptySet())
     var dlState by remember { mutableStateOf<Map<String, String>>(emptyMap()) }
+    // 本地生成的题目卷/答案卷 PDF（条目 id -> 文件），生成后供「分享PDF」。
+    var generatedPdf by remember { mutableStateOf<Map<String, File>>(emptyMap()) }
     var previewEntry by remember { mutableStateOf<PaperIndex?>(null) }
     val results = remember(query) { Repo.searchPapers(query) }
+
+    // 无直链但有结构化数据：本地生成题目卷/答案卷 PDF，保存到系统下载，
+    // 并保留文件供分享；状态文案写回该条目行（试卷行/答案行各自反馈）。
+    fun generateLocalPdf(
+        entry: PaperIndex,
+        structured: StructuredPaper,
+        mode: PdfExport.Mode,
+        label: String
+    ) {
+        val base = if (entry.year > 0) "${entry.year}年${entry.province}${entry.subject}"
+            else entry.filename.substringBeforeLast(".")
+        dlState = dlState + (entry.id to "正在生成$label…")
+        scope.launch {
+            val questions = structured.questions.map { q ->
+                q.toDoable(
+                    structured.paper.subject,
+                    structured.paper.year,
+                    if (entry.examType == "mock") "模拟" else "真题"
+                )
+            }
+            val res = withContext(Dispatchers.IO) {
+                PdfExport.exportQuestions(context, "$base$label", questions, mode)
+            }
+            val pdf = res.getOrNull()
+            if (pdf == null) {
+                dlState = dlState + (entry.id to
+                    "生成${label}失败：${res.exceptionOrNull()?.message ?: "未知错误"}")
+                return@launch
+            }
+            val saved = withContext(Dispatchers.IO) {
+                PdfExport.saveToDownloads(context, pdf)
+            }
+            generatedPdf = generatedPdf + (entry.id to pdf)
+            dlState = dlState + (entry.id to if (saved != null) {
+                "$label 已生成，$saved，可点「分享PDF」分享"
+            } else {
+                "$label 已生成：${pdf.name}，保存到系统下载失败，可点「分享PDF」另存"
+            })
+        }
+    }
+
+    fun shareGeneratedPdf(entry: PaperIndex, pdf: File) {
+        val intent = PdfExport.sharePdfIntent(context, pdf)
+        if (intent == null) {
+            dlState = dlState + (entry.id to "分享失败：无法生成分享链接")
+            return
+        }
+        try {
+            context.startActivity(
+                android.content.Intent.createChooser(intent, "分享 / 用其他应用打开")
+            )
+        } catch (e: Exception) {
+            dlState = dlState + (entry.id to "分享失败：${e.message ?: "未知错误"}")
+        }
+    }
+
+    // 无结构化、无直链的条目：打开来源页免费下载原卷。
+    fun openSourcePage(entry: PaperIndex) {
+        if (entry.sourceUrl.startsWith("http")) {
+            try {
+                context.startActivity(
+                    android.content.Intent(
+                        android.content.Intent.ACTION_VIEW, Uri.parse(entry.sourceUrl)
+                    )
+                )
+            } catch (e: Exception) {
+                dlState = dlState + (entry.id to
+                    "没有可打开来源页的应用，可复制链接到浏览器打开：${entry.sourceUrl}")
+            }
+        } else {
+            dlState = dlState + (entry.id to
+                "暂无来源页链接" + (if (entry.source.isNotBlank()) "（来源：${entry.source}）" else ""))
+        }
+    }
+
+    val localPdfButton: @Composable (PaperIndex, StructuredPaper, PdfExport.Mode, String) -> Unit =
+        { entry, structured, mode, label ->
+            Button(
+                onClick = { generateLocalPdf(entry, structured, mode, label) },
+                enabled = dlState[entry.id]?.startsWith("正在生成") != true,
+                modifier = Modifier.height(44.dp).padding(end = 6.dp)
+            ) { Text("下载$label") }
+        }
+
+    val shareGeneratedButton: @Composable (PaperIndex) -> Unit = { entry ->
+        generatedPdf[entry.id]?.takeIf { it.exists() }?.let { pdf ->
+            TextButton(
+                onClick = { shareGeneratedPdf(entry, pdf) },
+                modifier = Modifier.height(44.dp)
+            ) { Text("分享PDF") }
+        }
+    }
 
     // 预览页（本地整卷 / 在线原卷 / 来源页引导）占满搜索区，返回回到列表（保留搜索词）
     val preview = previewEntry
@@ -124,6 +221,9 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
             items(results, key = { it.id }) { paper ->
                 val file = DownloadDirs.downloadedPaper(context, paper)
                 val state = dlState[paper.id]
+                val answer = Repo.answerFor(paper)
+                val structuredPaper = Repo.previewPaperByEntryId[paper.id]
+                val structuredAnswer = answer?.let { Repo.previewPaperByEntryId[it.id] }
                 Card(
                     Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 6.dp),
                     colors = glassCardColors(),
@@ -135,9 +235,9 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                             "${paper.filename} · ${(paper.size / 1024)} KB · 考试时长 ${paper.duration} 分钟",
                             style = MaterialTheme.typography.bodySmall
                         )
-                        if (paper.url.isBlank()) {
+                        if (paper.url.isBlank() && structuredPaper == null && paper.source.isNotBlank()) {
                             Text(
-                                if (Repo.previewPaperByEntryId.containsKey(paper.id)) "原卷无直链：点「预览整卷」本地看题（来源：${paper.source}，${paper.credibility}）" else "暂无直链：点「预览说明」看来源页免费下载（${paper.source}，${paper.credibility}）",
+                                "来源：${paper.source}（${paper.credibility}）",
                                 style = MaterialTheme.typography.bodySmall
                             )
                         }
@@ -146,8 +246,8 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                         }
                         Text(
                             when {
-                                file != null -> "已下载"
                                 state != null -> state
+                                file != null -> "已下载"
                                 else -> "未下载"
                             },
                             style = MaterialTheme.typography.bodySmall
@@ -159,26 +259,33 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                             ) {
                                 Text(
                                     when {
-                                        Repo.previewPaperByEntryId.containsKey(paper.id) -> "预览整卷"
+                                        structuredPaper != null -> "预览整卷"
                                         paper.url.isNotBlank() -> "在线预览"
                                         else -> "预览说明"
                                     }
                                 )
                             }
-                            Button(
-                                onClick = {
-                                    val target = File(DownloadDirs.papersDir(context), paper.filename)
-                                    scope.launch {
-                                        dlState = dlState + (paper.id to "downloading: 0%")
-                                        val ok = downloadFile(paper.url, target) { pct ->
-                                            dlState = dlState + (paper.id to "downloading: $pct%")
+                            if (paper.url.isNotBlank()) {
+                                Button(
+                                    onClick = {
+                                        val target = File(DownloadDirs.papersDir(context), paper.filename)
+                                        scope.launch {
+                                            dlState = dlState + (paper.id to "downloading: 0%")
+                                            val ok = downloadFile(paper.url, target) { pct ->
+                                                dlState = dlState + (paper.id to "downloading: $pct%")
+                                            }
+                                            dlState = dlState + (paper.id to if (ok) "下载完成" else "下载失败：请检查网络后重试")
                                         }
-                                        dlState = dlState + (paper.id to if (ok) "下载完成" else "下载失败：请检查网络后重试")
-                                    }
-                                },
-                                enabled = file == null && paper.url.isNotBlank(),
-                                modifier = Modifier.height(44.dp).padding(end = 6.dp)
-                            ) { Text(if (file != null) "已下载" else "下载") }
+                                    },
+                                    enabled = file == null,
+                                    modifier = Modifier.height(44.dp).padding(end = 6.dp)
+                                ) { Text(if (file != null) "已下载" else "下载") }
+                            } else if (structuredPaper == null) {
+                                Button(
+                                    onClick = { openSourcePage(paper) },
+                                    modifier = Modifier.height(44.dp).padding(end = 6.dp)
+                                ) { Text("打开来源页") }
+                            }
                             if (file != null) {
                                 Button(
                                     onClick = { onNavigate("pdf?path=${Uri.encode(file.absolutePath)}") },
@@ -197,9 +304,25 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                                 modifier = Modifier.height(44.dp)
                             ) { Text(if (favPapers.contains(paper.id)) "已收藏试卷 ★" else "收藏试卷") }
                         }
-                        val answer = Repo.answerFor(paper)
+                        if (structuredPaper != null) {
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                localPdfButton(
+                                    paper, structuredPaper,
+                                    PdfExport.Mode.QUESTIONS_ONLY, "题目卷"
+                                )
+                                // 答案条目无结构化映射时，答案卷也在试卷行本地生成。
+                                if (structuredAnswer == null) {
+                                    localPdfButton(
+                                        paper, structuredPaper,
+                                        PdfExport.Mode.ANSWERS_ONLY, "答案卷"
+                                    )
+                                }
+                                shareGeneratedButton(paper)
+                            }
+                        }
                         if (answer != null) {
                             val ansFile = DownloadDirs.downloadedPaper(context, answer)
+                            val ansState = dlState[answer.id]
                             Row(verticalAlignment = Alignment.CenterVertically) {
                                 Text("答案：${answer.filename}", style = MaterialTheme.typography.bodySmall, modifier = Modifier.weight(1f))
                                 TextButton(
@@ -208,23 +331,50 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                                 ) {
                                     Text(
                                         when {
-                                            Repo.previewPaperByEntryId.containsKey(answer.id) -> "预览答案解析"
+                                            structuredAnswer != null -> "预览答案解析"
                                             answer.url.isNotBlank() -> "在线预览答案"
                                             else -> "预览说明"
                                         }
                                     )
                                 }
-                                Button(
-                                    onClick = {
-                                        val target = File(DownloadDirs.papersDir(context), answer.filename)
-                                        scope.launch {
-                                            val ok = downloadFile(answer.url, target) { }
-                                            dlState = dlState + (answer.id to if (ok) "答案下载完成" else "答案下载失败")
-                                        }
-                                    },
-                                    enabled = ansFile == null,
-                                    modifier = Modifier.height(40.dp)
-                                ) { Text(if (ansFile != null) "答案已下载" else "下载答案") }
+                                if (answer.url.isNotBlank()) {
+                                    Button(
+                                        onClick = {
+                                            val target = File(DownloadDirs.papersDir(context), answer.filename)
+                                            scope.launch {
+                                                dlState = dlState + (answer.id to "答案下载中…")
+                                                val ok = downloadFile(answer.url, target) { }
+                                                dlState = dlState + (answer.id to if (ok) "答案下载完成" else "答案下载失败：请检查网络后重试")
+                                            }
+                                        },
+                                        enabled = ansFile == null,
+                                        modifier = Modifier.height(44.dp)
+                                    ) { Text(if (ansFile != null) "答案已下载" else "下载答案") }
+                                } else if (structuredAnswer == null) {
+                                    Button(
+                                        onClick = { openSourcePage(answer) },
+                                        modifier = Modifier.height(44.dp)
+                                    ) { Text("打开来源页") }
+                                }
+                            }
+                            if (structuredAnswer != null) {
+                                Row(verticalAlignment = Alignment.CenterVertically) {
+                                    // 试卷条目无结构化映射时，题目卷也在答案行本地生成。
+                                    if (structuredPaper == null) {
+                                        localPdfButton(
+                                            answer, structuredAnswer,
+                                            PdfExport.Mode.QUESTIONS_ONLY, "题目卷"
+                                        )
+                                    }
+                                    localPdfButton(
+                                        answer, structuredAnswer,
+                                        PdfExport.Mode.ANSWERS_ONLY, "答案卷"
+                                    )
+                                    shareGeneratedButton(answer)
+                                }
+                            }
+                            if (ansState != null) {
+                                Text(ansState, style = MaterialTheme.typography.bodySmall)
                             }
                         }
                     }

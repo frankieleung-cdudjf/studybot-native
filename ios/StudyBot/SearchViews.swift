@@ -567,10 +567,23 @@ struct PaperRowView: View {
     @EnvironmentObject private var store: DataStore
     @EnvironmentObject private var downloads: DownloadManager
     @EnvironmentObject private var favorites: FavoritesStore
+    @State private var generatedItem: GeneratedPDFItem?
+    @State private var showGenerateFailed = false
+
+    /// 本地结构化套卷（有则可本地生成题目卷/答案卷 PDF，不依赖原卷直链）。
+    private var structuredPaper: StructuredPaperFile? {
+        store.previewStructuredPaper(for: entry)
+    }
+
+    /// 来源页地址（无结构化且无直链时给「打开来源页」，只认真实 http 地址，不编造）。
+    private var sourceURL: URL? {
+        guard let s = entry.sourceUrl, s.hasPrefix("http") else { return nil }
+        return URL(string: s)
+    }
 
     /// 预览按钮文案按数据如实区分：本地整卷 / 在线原卷 / 暂无预览（点开看引导）。
     private var previewLabel: String {
-        if store.previewStructuredPaper(for: entry) != nil { return "预览整卷" }
+        if structuredPaper != nil { return "预览整卷" }
         if entry.url != nil { return "在线预览" }
         return "预览说明"
     }
@@ -639,21 +652,42 @@ struct PaperRowView: View {
                         .buttonStyle(SBGlassCapsuleButtonStyle())
                         .frame(minHeight: 44)
                 } else if entry.url != nil {
-                    Button(state == .paused ? "继续下载" : "下载") {
+                    // 有原卷直链保留原下载（与下方本地生成卷并存，互不替代）。
+                    Button(state == .paused ? "继续下载" : "下载原卷") {
                         guard let url = entry.url else { return }
                         downloads.startDownload(id: entry.id, title: entry.filename, group: "真题",
                                                 filename: entry.filename, urlString: url, size: entry.size)
                     }
                     .buttonStyle(GlassProminentButtonStyle())
                     .frame(minHeight: 44)
-                } else {
-                    // 无原卷直链时不放一个点了没反应的下载按钮，如实说明去向。
-                    Text(store.previewStructuredPaper(for: entry) != nil
-                         ? "原卷无直链，点「预览整卷」本地看题"
-                         : "原卷无直链，点「预览说明」看来源页")
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
                 }
+            }
+            if structuredPaper != nil {
+                // 有结构化数据：本地生成题目卷 / 答案卷（题目答案彻底分开两个文件，
+                // 答案条目同样两卷都给，做题用题目卷、对答案用答案卷）。
+                HStack(spacing: 8) {
+                    Button {
+                        generatePaperPDF(mode: .questionsOnly)
+                    } label: {
+                        Label("下载题目卷", systemImage: "arrow.down.doc")
+                    }
+                    .buttonStyle(SBGlassCapsuleButtonStyle())
+                    .frame(minHeight: 44)
+                    Button {
+                        generatePaperPDF(mode: .answersOnly)
+                    } label: {
+                        Label("下载答案卷", systemImage: "checkmark.seal")
+                    }
+                    .buttonStyle(SBGlassCapsuleButtonStyle())
+                    .frame(minHeight: 44)
+                }
+            } else if entry.url == nil, let sourceURL {
+                // 无结构化且无直链：不编造下载地址，给真实来源页入口。
+                Link(destination: sourceURL) {
+                    Label("打开来源页", systemImage: "safari")
+                }
+                .buttonStyle(SBGlassCapsuleButtonStyle())
+                .frame(minHeight: 44)
             }
             if state == .failed {
                 Text("下载失败，可重试。").font(.caption).foregroundStyle(.red)
@@ -661,6 +695,40 @@ struct PaperRowView: View {
         }
         .sbCardRow()
         .sbAppear()
+        .sheet(item: $generatedItem) { item in
+            GeneratedPDFSheet(item: item).sbSheetStyle()
+        }
+        .alert("生成失败", isPresented: $showGenerateFailed) {
+            Button("好的", role: .cancel) {}
+        } message: {
+            Text("PDF 生成失败，请重试。")
+        }
+    }
+
+    /// 本地生成题目卷/答案卷 PDF：结构化题转 PracticeQuestion 后走 PDFBuilder 对应 mode，
+    /// 成功后登记到「我的 → 合成套题」（与 GeneratedPDFSheet 文案一致）并弹出分享/保存面板。
+    private func generatePaperPDF(mode: PDFBuilder.Mode) {
+        guard let sp = structuredPaper else { return }
+        let isMock = entry.examType == "mock"
+        let questions = sp.questions.map {
+            PracticeQuestion(bank: $0,
+                             chapter: sp.paper.province + sp.paper.subject + (isMock ? "模拟" : ""),
+                             paperSubject: sp.paper.subject,
+                             year: sp.paper.year,
+                             sourceKind: isMock ? "模拟" : "真题")
+        }
+        let name = "\(entry.year)年\(entry.province)\(entry.subject)"
+            + (isMock ? "模拟卷" : "")
+            + (mode == .questionsOnly ? "题目卷" : "答案卷")
+        guard let url = PDFBuilder.makeQuestionsPDF(title: name, questions: questions, mode: mode) else {
+            showGenerateFailed = true
+            return
+        }
+        favorites.addGeneratedSet(GeneratedSet(
+            id: UUID().uuidString, name: name,
+            questionIds: questions.map { $0.id },
+            createdAt: Date(), filename: url.lastPathComponent))
+        generatedItem = GeneratedPDFItem(url: url, name: name, count: questions.count)
     }
 }
 
