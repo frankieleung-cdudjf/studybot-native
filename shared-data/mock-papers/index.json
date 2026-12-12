@@ -1,5 +1,5 @@
 {
-  "batch": "小红书第3批OCR入库（2026-12-12）新增8套/181题（生物48、数学38、化学32、物理16、英语47；5套无答案自制参考答案，英语听力20题无音频跳过、生物第11题印刷错误跳过、生物第29/30题缺页未入库）；逐张OCR+逐题核对复算、逐题多标签。累计178套、结构化171套/3829题，距25000差21171道。三镜像已同步。语文/地理零新增。",
+  "batch": "v9.56 Lane A（2026-12-12，分支v956-mock，基线origin/main=dba9b62含小红书第3批8套/181题）按QUOTA-5000配额缺口新增6套/167题：2022丰台高二（下）期末英语44题（gaokzx合刊详解，全卷入库）、2022丰台高二（上）期末英语42题（gaokzx合刊详解；第17、19题语法填空与库内2024牛栏山一中高二英语重复跳过）、2024福州三中高一（下）期末化学20题（21cnjy全文页，必修二第二章化学反应与能量为主，全卷入库）、2023丰台高一（下）期末化学18题（gaokzx合刊扫描版逐页渲染转录，必修二第二章为主；第1题与2022年广东高考化学第2题重复跳过）、2026武汉江岸区高一（下）期末生物21题（21cnjy全文页，必修二遗传为主；第13题官方答案CD双错按印刷错误标准跳过）、2023武汉中学高二五月月考数学22题（公开镜像仅试题，参考答案逐题自制复算，选必三概率统计与成对数据统计分析为主，全卷入库）。逐题核对官方答案+独立复算，无答案套卷自做参考答案随题入库；新题逐题多考点标签+checkpointTags挂2503二级考点原文（英语无catalog考点，仅tags板块标签）；与现有8182题（含真题结构化与向量库）查重，重复3题跳过明示；物理本轮零新增，语文/地理零新增；生物选必三第四章本轮未找到合适公开全文卷未补。累计184套、结构化177套/3996题（英语1131、生物805、数学795、化学680、物理585），距每科5000道目标合计差21004道；搜索库条目180，直链文件104个（去重后）。三镜像已同步。",
   "excluded": [
     {
       "paper": "广东高考英语模拟卷05（黄金卷）",
@@ -131,6 +131,7 @@
     }
   ],
   "gaps": [
+    "v9.56 Lane A（2026-12-12，分支v956-mock，基线origin/main=dba9b62含小红书第3批8套/181题）按QUOTA-5000配额缺口新增6套/167题：2022丰台高二（下）期末英语44题（gaokzx合刊详解，全卷入库）、2022丰台高二（上）期末英语42题（gaokzx合刊详解；第17、19题语法填空与库内2024牛栏山一中高二英语重复跳过）、2024福州三中高一（下）期末化学20题（21cnjy全文页，必修二第二章化学反应与能量为主，全卷入库）、2023丰台高一（下）期末化学18题（gaokzx合刊扫描版逐页渲染转录，必修二第二章为主；第1题与2022年广东高考化学第2题重复跳过）、2026武汉江岸区高一（下）期末生物21题（21cnjy全文页，必修二遗传为主；第13题官方答案CD双错按印刷错误标准跳过）、2023武汉中学高二五月月考数学22题（公开镜像仅试题，参考答案逐题自制复算，选必三概率统计与成对数据统计分析为主，全卷入库）。逐题核对官方答案+独立复算，无答案套卷自做参考答案随题入库；新题逐题多考点标签+checkpointTags挂2503二级考点原文（英语无catalog考点，仅tags板块标签）；与现有8182题（含真题结构化与向量库）查重，重复3题跳过明示；物理本轮零新增，语文/地理零新增；生物选必三第四章本轮未找到合适公开全文卷未补。累计184套、结构化177套/3996题（英语1131、生物805、数学795、化学680、物理585），距每科5000道目标合计差21004道；搜索库条目180，直链文件104个（去重后）。三镜像已同步。",
     "v9.55 Lane A（2026-12-12，分支v955-mock，基线origin/main=236885b）按QUOTA-5000配额缺口新增5套/140题：2024石景山高二（上）期末数学19题（公开镜像合刊，空间向量选必一第一章为主；第4题与库内2023石景山一模第3题重复跳过）、2023石景山高二（下）期末数学19题（gaokzx合刊详解，选必三第二章随机变量及其分布为主；第15题与库内2022北京高考第15题重复跳过）、2021西城高二（下）期末化学22题（gaokzx合刊，选必三第五章合成高分子+第四章生物大分子；第12题与库内2025东城高二化学第5题重复跳过）、2021朝阳高一（下）期末生物26题（book118公开试下载试题完整、答案详解仅第1-7题，第8题起参考答案逐题自制复算，必修二第三章基因的本质与遗传定律为主；第10题显微照片图依赖跳过）、2022朝阳高二（下）期末英语54题（gaokzx合刊详解，选词填空10题补词汇与语法、阅读表达与应用文写作补写作，全卷入库；第42、44题官方答案与复算倾向不一致按官方口径明示）。逐题核对官方答案+独立复算，无答案部分逐题自做生成参考答案随题入库；新题逐题多考点标签（tags平均3.03个/题）+checkpointTags挂2503二级考点原文（英语无catalog考点，仅tags板块标签）；物理本轮零新增，语文/地理零新增；生物选必三第四章本轮未找到合适公开全文卷未补。累计170套、结构化163套/3648题（英语998、生物736、数学735、化学610、物理569），距每科5000道目标合计差21352道；搜索库条目166，直链文件100个（去重后）。三镜像已同步。",
     "v9.50 Lane A（2026-12-12）新增结构化65题、新增套数3套（均为高一）：2024西城高一（下）期末物理20题、2024北京二中高一（下）期末化学23题、2024北京八十中高一（下）期末物理（学考）22题，均gaokzx合刊PDF扫描版逐页渲染转录、官方参考答案逐题核对+独立复算，图信息文字转述入题干；二中化学第15题四选项均成立无唯一不正确项按印刷错误标准跳过、第18题题干扫描截断图依赖无法核实跳过、第21(4)题官方0.56更正为5.6 L，八十中物理第2题官方答案字母误印更正为D。每题多考点标签（主考点+细化子标签+跨考点联合）+checkpointTags挂2503二级考点原文。累计124套、结构化117套/2440题（物理489、化学482、数学482、生物474、英语513），距每科5000道目标合计差22560道；高一高二结构化由894题增至959题；搜索库条目120，直链文件78个（去重后）。三镜像已同步。语文/地理零新增。未入库：2024牛栏山一中高一（下）期末化学教师版zgkao直链多次下载超时未能核实全文、2024大兴高一物理与2022朝阳高二化学等为库内已有重复、付费墙/网盘/小程序取卷渠道一律不采用。",
     "v9.48 Lane A（2026-12-12）：本批新增结构化41题、新增套数3套：2026金陵中学高三3月适应性训练数学19题（夜雨聆风解析版来源页全文＋逐题详解核对并独立复算，全卷入库；解答题分值未刊按13、15、15、17、17估算）、2026乐山高一（下）期末生物8题（21cnjy来源页全文＋参考答案核对；单选4＋解答4，第3题双解争议、第10题表述存疑、图依赖题未入库）、2026临洮中学高二（下）期末生物14题（21cnjy来源页全文＋试卷答案核对；单选10＋解答4，第3、6、12、14、15题表述/符号存疑、第16、21题图依赖未入库，第18题（3）②官方答案误印已明示更正）。累计114套、结构化107套/2165题（数学444、生物440、化学429、物理427、英语425），距每科5000道目标合计差22835道；高一高二结构化由750题增至772题；搜索库条目110，直链文件70个（去重后）。三镜像已同步。语文/地理零新增（已彻底删除，本线只做5科）。本轮另核未入库：2024北京四中高一（上）期中生物、2024怀柔高二（下）期末数学仅见合刊PDF直链、本机直连下载无响应且来源页无全文，未入库；2026柳州高一（下）期末生物21cnjy预览仅刊第1—8题题干与第1—12题答案、非选择题题量未刊，未入库；2024朝阳高一（上）期末生物仅见参考答案PDF、试题无公开免费全文，未入库；2026武汉四区高一（下）期末生物已在库（12题），未重复入库；付费墙、网盘、小程序取卷渠道未采用。",
@@ -5435,39 +5436,225 @@
       "title": "高二下化学期末选必三有机试卷",
       "totalScore": 100,
       "year": 2026
+    },
+    {
+      "id": "mock-2022-fengtai-english-g2down",
+      "title": "2022北京丰台高二（下）期末英语试卷",
+      "year": 2022,
+      "province": "北京市丰台区",
+      "subject": "英语",
+      "grade": "高二",
+      "duration": 90,
+      "totalScore": 100,
+      "questionCount": 44,
+      "structure": {
+        "objective": 39,
+        "subjective": 5
+      },
+      "structuredFile": "2022-fengtai-english-g2down.json",
+      "note": "北京高考在线（gaokzx）合刊PDF（试题+参考答案详解，满分100分），官方答案逐题核对+独立复算，全卷44题全部入库；完形/语法填空/阅读/七选五/阅读表达/应用文写作，每题题干含完整原文；原卷未刊考试时长，按90分钟推定",
+      "credibility": "公开转载",
+      "examType": "mock",
+      "paperFile": {
+        "filename": "2022北京丰台高二（下）期末英语试卷（试题+答案合刊PDF）",
+        "sourceName": "北京高考在线",
+        "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/db50cc1f-78b0-4f67-9c00-0d93f9cb67bb.pdf",
+        "url": "https://cdn.gaokzx.com/zixunzhan/202403/db50cc1f-78b0-4f67-9c00-0d93f9cb67bb.pdf"
+      },
+      "answerFile": {
+        "filename": "2022北京丰台高二（下）期末英语试卷（试题+答案合刊PDF）",
+        "sourceName": "北京高考在线",
+        "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/db50cc1f-78b0-4f67-9c00-0d93f9cb67bb.pdf",
+        "url": "https://cdn.gaokzx.com/zixunzhan/202403/db50cc1f-78b0-4f67-9c00-0d93f9cb67bb.pdf"
+      }
+    },
+    {
+      "id": "mock-2022-fengtai-english-g2up",
+      "title": "2022北京丰台高二（上）期末英语试卷",
+      "year": 2022,
+      "province": "北京市丰台区",
+      "subject": "英语",
+      "grade": "高二",
+      "duration": 90,
+      "totalScore": 100,
+      "questionCount": 42,
+      "structure": {
+        "objective": 37,
+        "subjective": 5
+      },
+      "structuredFile": "2022-fengtai-english-g2up.json",
+      "note": "北京高考在线（gaokzx）合刊PDF（试题+参考答案详解，满分100分、时长90分钟），官方答案逐题核对+独立复算，入库42题；第17、19题语法填空与库内2024牛栏山一中高二英语重复跳过；每题题干含完整原文",
+      "credibility": "公开转载",
+      "examType": "mock",
+      "paperFile": {
+        "filename": "2022北京丰台高二（上）期末英语试卷（试题+答案合刊PDF）",
+        "sourceName": "北京高考在线",
+        "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/aecf0b40-018b-4de7-8208-0013f73296d9.pdf",
+        "url": "https://cdn.gaokzx.com/zixunzhan/202403/aecf0b40-018b-4de7-8208-0013f73296d9.pdf"
+      },
+      "answerFile": {
+        "filename": "2022北京丰台高二（上）期末英语试卷（试题+答案合刊PDF）",
+        "sourceName": "北京高考在线",
+        "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/aecf0b40-018b-4de7-8208-0013f73296d9.pdf",
+        "url": "https://cdn.gaokzx.com/zixunzhan/202403/aecf0b40-018b-4de7-8208-0013f73296d9.pdf"
+      }
+    },
+    {
+      "id": "mock-2024-fuzhou3-chem-g1down",
+      "title": "福州三中2023-2024学年第二学期期末考试高一化学试卷",
+      "year": 2024,
+      "province": "福建省福州市",
+      "subject": "化学",
+      "grade": "高一",
+      "duration": 75,
+      "totalScore": 100,
+      "questionCount": 20,
+      "structure": {
+        "objective": 16,
+        "subjective": 4
+      },
+      "structuredFile": "2024-fuzhou3-chem-g1down.json",
+      "note": "21世纪教育网公开全文页（含解析，满分100分、时长75分钟），官方答案逐题核对+独立复算，全卷20题全部入库，必修二第二章化学反应与能量为主；来源解析3处误印已明示更正；结构式/流程图文字转述",
+      "credibility": "公开转载",
+      "examType": "mock",
+      "paperFile": {
+        "filename": "福州三中2023-2024学年第二学期期末考试高一化学试卷（21世纪教育网全文页）",
+        "sourceName": "21世纪教育网",
+        "sourceUrl": "https://zy.21cnjy.com/20823795",
+        "url": null
+      },
+      "answerFile": {
+        "filename": "福州三中2023-2024学年第二学期期末考试高一化学试卷（21世纪教育网全文页）",
+        "sourceName": "21世纪教育网",
+        "sourceUrl": "https://zy.21cnjy.com/20823795",
+        "url": null
+      }
+    },
+    {
+      "id": "mock-2023-fengtai-chem-g1down",
+      "title": "丰台区2022～2023学年度第二学期期末练习高一化学试卷",
+      "year": 2023,
+      "province": "北京市丰台区",
+      "subject": "化学",
+      "grade": "高一",
+      "duration": 90,
+      "totalScore": 100,
+      "questionCount": 18,
+      "structure": {
+        "objective": 13,
+        "subjective": 5
+      },
+      "structuredFile": "2023-fengtai-chem-g1down.json",
+      "note": "北京高考在线（gaokzx）合刊PDF扫描版逐页渲染转录（满分100分、时长90分钟），官方参考答案逐题核对+独立复算，入库18题，必修二第二章化学反应与能量为主；第1题与2022年广东高考化学第2题重复跳过；图信息文字转述",
+      "credibility": "公开转载",
+      "examType": "mock",
+      "paperFile": {
+        "filename": "丰台区2022～2023学年度第二学期期末练习高一化学试卷（试题+答案合刊PDF）",
+        "sourceName": "北京高考在线",
+        "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/e6d9c4d2-abf0-49ad-88aa-ff87f4d0973f.pdf",
+        "url": "https://cdn.gaokzx.com/zixunzhan/202403/e6d9c4d2-abf0-49ad-88aa-ff87f4d0973f.pdf"
+      },
+      "answerFile": {
+        "filename": "丰台区2022～2023学年度第二学期期末练习高一化学试卷（试题+答案合刊PDF）",
+        "sourceName": "北京高考在线",
+        "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/e6d9c4d2-abf0-49ad-88aa-ff87f4d0973f.pdf",
+        "url": "https://cdn.gaokzx.com/zixunzhan/202403/e6d9c4d2-abf0-49ad-88aa-ff87f4d0973f.pdf"
+      }
+    },
+    {
+      "id": "mock-2026-wuhan-jiangan-bio-g1down",
+      "title": "武汉市江岸区2025-2026学年高一下学期期末考试生物学试卷",
+      "year": 2026,
+      "province": "湖北省武汉市江岸区",
+      "subject": "生物",
+      "grade": "高一",
+      "duration": 90,
+      "totalScore": 100,
+      "questionCount": 21,
+      "structure": {
+        "objective": 17,
+        "subjective": 4
+      },
+      "structuredFile": "2026-wuhan-jiangan-bio-g1down.json",
+      "note": "21世纪教育网公开全文页（含解析，满分100分），官方答案逐题核对+独立复算，入库21题，必修二遗传与基因的本质为主；第13题官方答案CD双错按印刷错误标准跳过；非选择题分值按均分推定，时长按90分钟推定；图信息文字转述",
+      "credibility": "公开转载",
+      "examType": "mock",
+      "paperFile": {
+        "filename": "武汉市江岸区2025-2026学年高一下学期期末考试生物学试卷（21世纪教育网全文页）",
+        "sourceName": "21世纪教育网",
+        "sourceUrl": "https://zy.21cnjy.com/26153441",
+        "url": null
+      },
+      "answerFile": {
+        "filename": "武汉市江岸区2025-2026学年高一下学期期末考试生物学试卷（21世纪教育网全文页）",
+        "sourceName": "21世纪教育网",
+        "sourceUrl": "https://zy.21cnjy.com/26153441",
+        "url": null
+      }
+    },
+    {
+      "id": "mock-2023-wuhan-math-g2",
+      "title": "武汉中学2023—2024学年度五月月考高二数学试卷",
+      "year": 2023,
+      "province": "湖北省武汉市",
+      "subject": "数学",
+      "grade": "高二",
+      "duration": 120,
+      "totalScore": 150,
+      "questionCount": 22,
+      "structure": {
+        "objective": 16,
+        "subjective": 6
+      },
+      "structuredFile": "2023-wuhan-math-g2.json",
+      "note": "公开镜像PDF仅试题无官方答案（满分150分、时长120分钟），参考答案逐题自制并独立复算，全卷22题全部入库，选必三概率统计与成对数据统计分析为主；卷头学年度与考试时间不一致按考试时间记2023年；图表数据文字转述",
+      "credibility": "公开转载",
+      "examType": "mock",
+      "paperFile": {
+        "filename": "武汉中学2023—2024学年度五月月考高二数学试卷（试题PDF）",
+        "sourceName": "公开镜像",
+        "sourceUrl": "https://zjh-space.oss-cn-hangzhou.aliyuncs.com/space/content/330683/2023/06/06/647ea0f9e1c27/1686020345_9246_27808.pdf",
+        "url": "https://zjh-space.oss-cn-hangzhou.aliyuncs.com/space/content/330683/2023/06/06/647ea0f9e1c27/1686020345_9246_27808.pdf"
+      },
+      "answerFile": {
+        "filename": "武汉中学2023—2024学年度五月月考高二数学试卷（试题PDF）",
+        "sourceName": "公开镜像",
+        "sourceUrl": "https://zjh-space.oss-cn-hangzhou.aliyuncs.com/space/content/330683/2023/06/06/647ea0f9e1c27/1686020345_9246_27808.pdf",
+        "url": "https://zjh-space.oss-cn-hangzhou.aliyuncs.com/space/content/330683/2023/06/06/647ea0f9e1c27/1686020345_9246_27808.pdf"
+      }
     }
   ],
   "perSubject": {
     "数学": {
-      "papers": 44,
-      "structured": 773
+      "papers": 45,
+      "structured": 795
     },
     "物理": {
       "papers": 33,
       "structured": 585
     },
     "生物": {
-      "papers": 42,
-      "structured": 784
+      "papers": 43,
+      "structured": 805
     },
     "英语": {
-      "papers": 22,
-      "structured": 1045
+      "papers": 24,
+      "structured": 1131
     },
     "化学": {
-      "papers": 37,
-      "structured": 642
+      "papers": 39,
+      "structured": 680
     }
   },
   "scope": "2022-2026年全国各地高中模拟试卷，5科（数英物化生），高一至高三",
   "targetPerSubject": 5000,
   "totals": {
-    "papers": 178,
-    "structuredPapers": 171,
-    "structuredQuestions": 3829,
-    "searchIndexEntries": 174,
-    "directPdfUrls": 100
+    "papers": 184,
+    "structuredPapers": 177,
+    "structuredQuestions": 3996,
+    "searchIndexEntries": 180,
+    "directPdfUrls": 104
   },
   "updatedAt": "2026-12-12",
-  "version": 40
+  "version": 41
 }
