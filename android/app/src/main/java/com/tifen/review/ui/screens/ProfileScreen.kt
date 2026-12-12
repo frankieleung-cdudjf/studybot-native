@@ -9,6 +9,9 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -26,6 +29,10 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
+import com.tifen.review.data.BackupEngine
+import com.tifen.review.data.BackupFile
+import com.tifen.review.data.BackupRestoreMode
+import com.tifen.review.data.BackupStore
 import com.tifen.review.data.DownloadDirs
 import com.tifen.review.data.PdfExport
 import com.tifen.review.data.Repo
@@ -36,7 +43,9 @@ import com.tifen.review.ui.glassCardBorder
 import com.tifen.review.ui.glassCardColors
 import com.tifen.review.ui.SectionTitle
 import java.io.File
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import kotlinx.serialization.decodeFromString
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
@@ -251,6 +260,79 @@ fun SettingsScreen() {
         apiModelLoaded = true
     }
     var saved by remember { mutableStateOf(false) }
+    // v9.52 备份与恢复
+    var backupMsg by remember { mutableStateOf<String?>(null) }
+    var lastBackupFile by remember { mutableStateOf<File?>(null) }
+    var pendingBackup by remember { mutableStateOf<BackupFile?>(null) }
+    fun restorePending(mode: BackupRestoreMode) {
+        val pending = pendingBackup ?: return
+        pendingBackup = null
+        scope.launch {
+            try {
+                var autoName = ""
+                if (mode == BackupRestoreMode.OVERWRITE) {
+                    val auto = withContext(Dispatchers.IO) {
+                        BackupStore.exportToFile(context, "StudyBot覆盖前自动备份")
+                    }
+                    autoName = auto.name
+                    lastBackupFile = auto
+                }
+                val snapshot = BackupStore.currentData(context)
+                val target = if (mode == BackupRestoreMode.MERGE) {
+                    BackupEngine.merge(snapshot, pending.data)
+                } else pending.data
+                BackupStore.apply(context, target)
+                backupMsg = if (mode == BackupRestoreMode.MERGE) {
+                    "合并恢复完成：已去重合并，数值取最大值、时间取较新。本机 API Key 未改动。"
+                } else {
+                    "覆盖恢复完成。覆盖前当前数据已自动备份为 $autoName（可点「分享备份文件」保存）。本机 API Key 未改动。"
+                }
+            } catch (e: Exception) {
+                backupMsg = "恢复失败：${e.message ?: "未知错误"}。写入为原子事务，现有数据未部分改动。"
+            }
+        }
+    }
+    val exportLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.CreateDocument("application/json")
+    ) { uri ->
+        if (uri == null) return@rememberLauncherForActivityResult
+        scope.launch {
+            try {
+                val text = withContext(Dispatchers.IO) {
+                    BackupEngine.encode(
+                        BackupEngine.makeFile(
+                            BackupStore.currentData(context), BackupStore.appVersion(context),
+                            "android", java.util.Date()
+                        )
+                    )
+                }
+                withContext(Dispatchers.IO) {
+                    context.contentResolver.openOutputStream(uri)?.use {
+                        it.write(text.toByteArray(Charsets.UTF_8))
+                    } ?: throw IllegalStateException("无法打开所选位置")
+                }
+                backupMsg = "备份已保存到所选位置（JSON，不含 API Key）。"
+            } catch (e: Exception) {
+                backupMsg = "导出失败：${e.message ?: "未知错误"}"
+            }
+        }
+    }
+    val importLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.OpenDocument()
+    ) { uri ->
+        if (uri == null) return@rememberLauncherForActivityResult
+        scope.launch {
+            try {
+                val raw = withContext(Dispatchers.IO) {
+                    context.contentResolver.openInputStream(uri)?.use { it.readBytes() }
+                        ?: throw IllegalStateException("无法读取该文件")
+                }
+                pendingBackup = BackupEngine.parseAndValidate(raw)
+            } catch (e: Exception) {
+                backupMsg = e.message ?: "导入失败，现有数据未改动。"
+            }
+        }
+    }
     // 版本号运行时读已安装包信息（versionName），不写死，避免发版后关于页过期。
     val appVersion = remember {
         try {
@@ -324,6 +406,51 @@ fun SettingsScreen() {
                 ) { Text("保存") }
                 if (saved) Text("已保存到本机 DataStore。拍照解题的联网调用已接通（v9.6）。", style = MaterialTheme.typography.bodyMedium)
                 Spacer(Modifier.height(16.dp))
+                Text("备份与恢复", style = MaterialTheme.typography.titleMedium)
+                Text("导出 JSON 备份本机数据：学习进度（已学模块）、错题、收藏、试卷收藏、引用次数、合成套题、演练记录、浏览器收藏/历史与设置项。备份不含 API Key、密码、验证码等任何密钥；教材、下载文件与合成套题 PDF 本身不在备份内，仅含记录。", style = MaterialTheme.typography.bodySmall)
+                Spacer(Modifier.height(8.dp))
+                Row {
+                    Button(
+                        onClick = {
+                            val stamp = java.text.SimpleDateFormat(
+                                "yyyyMMdd-HHmmss", java.util.Locale.getDefault()
+                            ).format(java.util.Date())
+                            exportLauncher.launch("StudyBot备份-$stamp.json")
+                        },
+                        modifier = Modifier.height(48.dp).padding(end = 8.dp)
+                    ) { Text("导出备份") }
+                    Button(
+                        onClick = {
+                            scope.launch {
+                                try {
+                                    val f = withContext(Dispatchers.IO) { BackupStore.exportToFile(context) }
+                                    lastBackupFile = f
+                                    BackupStore.shareBackupIntent(context, f)?.let { intent ->
+                                        context.startActivity(
+                                            android.content.Intent.createChooser(intent, "保存 / 分享备份文件")
+                                        )
+                                    } ?: run { backupMsg = "分享失败，备份已生成：${f.name}" }
+                                } catch (e: Exception) {
+                                    backupMsg = "导出失败：${e.message ?: "未知错误"}"
+                                }
+                            }
+                        },
+                        modifier = Modifier.height(48.dp)
+                    ) { Text("分享备份") }
+                }
+                Button(
+                    onClick = { importLauncher.launch(arrayOf("application/json", "text/plain", "*/*")) },
+                    modifier = Modifier.height(48.dp).padding(top = 8.dp)
+                ) { Text("导入备份（JSON）") }
+                if (lastBackupFile != null) {
+                    Text("最近备份文件：${lastBackupFile?.name}", style = MaterialTheme.typography.bodySmall)
+                }
+                Text("导入先校验格式、版本与 checksum 并展示摘要，确认后才恢复。默认合并：集合并集去重、数值取最大值（如引用次数）、时间取较新；覆盖为备选，覆盖前会自动备份当前数据。导入不会改动本机 API Key。", style = MaterialTheme.typography.bodySmall)
+                if (backupMsg != null) {
+                    Spacer(Modifier.height(8.dp))
+                    Text(backupMsg ?: "", style = MaterialTheme.typography.bodyMedium)
+                }
+                Spacer(Modifier.height(16.dp))
                 Text("关于", style = MaterialTheme.typography.titleMedium)
                 Text("StudyBot v$appVersion（安卓原生）· 包名 com.tifen.review\n数据：复习目录 ${Repo.catalog.modules.size} 模块 / ${Repo.catalog.modules.sumOf { it.points.size }} 考点、真题索引 ${Repo.papers.size} 条、公式 ${Repo.formulas.size} 条、模型见图形演示、结构化真题 ${Repo.structuredIndex.papers.size} 套 / ${Repo.structuredIndex.totalQuestions} 题、向量库 ${Repo.vectorBank.size} 道。", style = MaterialTheme.typography.bodySmall)
                 if (Repo.loadErrors.isNotEmpty()) {
@@ -334,4 +461,31 @@ fun SettingsScreen() {
             }
         }
     }
+    val pending = pendingBackup
+    if (pending != null) {
+        val s = pending.summary
+        AlertDialog(
+            onDismissRequest = { pendingBackup = null },
+            title = { Text("导入备份？") },
+            text = {
+                Text(
+                    "导出于 ${pending.exportedAt}（${pending.platform} · App ${pending.appVersion}）\n" +
+                        "收藏 ${s.favoriteQuestions} 题 · 错题 ${s.wrongQuestions} 题 · 试卷收藏 ${s.favoritePapers} 套 · " +
+                        "已学模块 ${s.studiedModules} 个 · 引用计数 ${s.questionRefCounts} 题 · 合成套题 ${s.generatedSets} 套 · " +
+                        "教材记录 ${s.textbooks} 本 · 下载记录 ${s.downloadRecords} 条 · 演练记录 ${s.drillRecords} 条 · " +
+                        "浏览器历史 ${s.browserHistory} 条。\n备份不含 API Key。合并为默认（去重取最大值）；覆盖前会自动备份当前数据。"
+                )
+            },
+            confirmButton = {
+                Button(onClick = { restorePending(BackupRestoreMode.MERGE) }) { Text("合并恢复（推荐）") }
+            },
+            dismissButton = {
+                Row {
+                    TextButton(onClick = { restorePending(BackupRestoreMode.OVERWRITE) }) { Text("覆盖恢复") }
+                    TextButton(onClick = { pendingBackup = null }) { Text("取消") }
+                }
+            }
+        )
+    }
+
 }

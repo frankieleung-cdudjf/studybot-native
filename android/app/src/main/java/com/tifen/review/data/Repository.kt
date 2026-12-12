@@ -235,17 +235,32 @@ object Repo {
 
 // ---------- DataStore：只存 id，不存题面 ----------
 object Store {
-    private val FAV = stringSetPreferencesKey("fav_questions")
-    private val WRONG = stringSetPreferencesKey("wrong_questions")
-    private val FAV_PAPERS = stringSetPreferencesKey("fav_papers")
-    private val SYNTHETIC = stringPreferencesKey("synthetic_sets_json") // [{name, ids:[...], createdAt}]
-    private val REF_COUNTS = stringPreferencesKey("question_ref_counts_json") // {题id: 引用次数}（v9.52）
-    private val ENGINE = stringPreferencesKey("search_engine") // bing | baidu
-    private val HISTORY = stringSetPreferencesKey("browser_history")
-    private val BOOKMARKS = stringSetPreferencesKey("browser_bookmarks")
-    private val API_KEY = stringPreferencesKey("photo_solve_api_key")
-    private val API_PROVIDER = stringPreferencesKey("photo_solve_provider") // DeepSeek | 豆包
-    private val API_MODEL = stringPreferencesKey("photo_solve_model") // 可空，空时按服务商取默认值
+    val FAV = stringSetPreferencesKey("fav_questions")
+    val WRONG = stringSetPreferencesKey("wrong_questions")
+    val FAV_PAPERS = stringSetPreferencesKey("fav_papers")
+    val SYNTHETIC = stringPreferencesKey("synthetic_sets_json") // [{name, ids:[...], createdAt}]
+    val REF_COUNTS = stringPreferencesKey("question_ref_counts_json") // {题id: 引用次数}（v9.52）
+    val ENGINE = stringPreferencesKey("search_engine") // bing | baidu
+    val HISTORY = stringSetPreferencesKey("browser_history")
+    val BOOKMARKS = stringSetPreferencesKey("browser_bookmarks")
+    val API_KEY = stringPreferencesKey("photo_solve_api_key")
+    val API_PROVIDER = stringPreferencesKey("photo_solve_provider") // DeepSeek | 豆包
+    val API_MODEL = stringPreferencesKey("photo_solve_model") // 可空，空时按服务商取默认值
+    // v9.52 备份恢复专用保留键：本端无原生 UI 的跨端字段在此保存，导出时并入、导入时写入，不丢失。
+    val STUDIED = stringPreferencesKey("studied_modules_json") // [moduleId,...]（iOS 已学模块）
+    val TEXTBOOKS_JSON = stringPreferencesKey("textbooks_json")
+    val DOWNLOADS_JSON = stringPreferencesKey("download_records_json")
+    val DRILL_JSON = stringPreferencesKey("drill_records_json")
+    val HISTORY_JSON = stringPreferencesKey("browser_history_json") // [{url,visitedAtEpochMs}]
+    val TABS_JSON = stringPreferencesKey("browser_tabs_json")
+
+    /** v9.52 备份：一次性快照全部偏好（只读）。 */
+    suspend fun snapshotPrefs(ctx: Context): Preferences = ctx.dataStore.data.first()
+
+    /** v9.52 备份恢复：单次 DataStore edit 原子写入全部白名单键（失败整体不落盘）。 */
+    suspend fun editPrefs(ctx: Context, block: (androidx.datastore.preferences.core.MutablePreferences) -> Unit) {
+        ctx.dataStore.edit { prefs -> block(prefs) }
+    }
 
     fun favFlow(ctx: Context): Flow<Set<String>> = ctx.dataStore.data.map { it[FAV] ?: emptySet() }
     fun wrongFlow(ctx: Context): Flow<Set<String>> = ctx.dataStore.data.map { it[WRONG] ?: emptySet() }
