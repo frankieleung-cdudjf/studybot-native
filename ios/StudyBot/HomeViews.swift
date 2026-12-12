@@ -828,9 +828,9 @@ struct ModuleDetailView: View {
                     if module.formulas.isEmpty {
                         Text("本模块无公式。").foregroundStyle(.secondary)
                     } else {
-                        // 模块公式多为散文式长句（含 _ ^ 记号时转 Unicode 上下标），用可换行文本
+                        // 模块公式多为散文式长句，RichMathText 混排流式换行
                         ForEach(module.formulas, id: \.self) { f in
-                            Text(LatexRenderer.renderMixed(f))
+                            RichMathText(f, fontSize: 17)
                                 .padding(8)
                                 .frame(maxWidth: .infinity, alignment: .leading)
                                 .glassCard(cornerRadius: 8)
@@ -870,7 +870,7 @@ struct ModuleDetailView: View {
 // MARK: - 考点五段式全文（版式与网页版 pointBodyHTML 一致）
 // 核心结论 → 推导过程/原理阐释（+理解技巧蓝框）→ 形象图示（SVG 图卡+图注）
 // → 对应例题（可折叠解答+点评）→ 本节方程式（仅 210 条有）→ 易错提醒。
-// 正文一律走 v9.1 原生 LaTeX 解析器 LatexRenderer.renderMixed，不露 LaTeX 源码。
+// 正文一律走 RichMathText 富排版（散文+$...$混排、分数上下结构），不露 LaTeX 源码。
 struct LessonFivePartView: View {
     var lesson: ReviewLesson
     @State private var showSolution = false
@@ -878,16 +878,16 @@ struct LessonFivePartView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
             LessonSection(label: "核心结论") {
-                Text(LatexRenderer.renderMixed(lesson.conclusion))
+                RichMathText(lesson.conclusion)
             }
             LessonSection(label: lesson.stepsTitle) {
                 VStack(alignment: .leading, spacing: 10) {
                     ForEach(Array(lesson.steps.enumerated()), id: \.offset) { _, s in
-                        Text(LatexRenderer.renderMixed(s))
+                        RichMathText(s)
                     }
                     HStack(alignment: .top, spacing: 0) {
                         Text("理解技巧：").bold().foregroundStyle(.blue)
-                        Text(LatexRenderer.renderMixed(lesson.tip))
+                        RichMathText(lesson.tip)
                     }
                     .padding(10)
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -908,7 +908,7 @@ struct LessonFivePartView: View {
             }
             LessonSection(label: "对应例题") {
                 VStack(alignment: .leading, spacing: 10) {
-                    Text(LatexRenderer.renderMixed(lesson.example.q))
+                    RichMathText(lesson.example.q)
                     Button {
                         showSolution.toggle()
                     } label: {
@@ -925,11 +925,11 @@ struct LessonFivePartView: View {
                     if showSolution {
                         VStack(alignment: .leading, spacing: 10) {
                             ForEach(Array(lesson.example.sol.enumerated()), id: \.offset) { _, s in
-                                Text(LatexRenderer.renderMixed(s))
+                                RichMathText(s)
                             }
                             HStack(alignment: .top, spacing: 0) {
                                 Text("点评：").bold().foregroundStyle(.blue)
-                                Text(LatexRenderer.renderMixed(lesson.example.comment))
+                                RichMathText(lesson.example.comment)
                             }
                         }
                     }
@@ -939,14 +939,14 @@ struct LessonFivePartView: View {
                 LessonSection(label: "本节方程式") {
                     VStack(alignment: .leading, spacing: 8) {
                         ForEach(Array(eqs.enumerated()), id: \.offset) { _, e in
-                            Text(LatexRenderer.renderMixed(e.eq) + (e.note.map { "（\($0)）" } ?? ""))
+                            RichMathText(e.eq + (e.note.map { "（\($0)）" } ?? ""))
                         }
                     }
                 }
             }
             HStack(alignment: .top, spacing: 0) {
                 Text("易错提醒：").bold()
-                Text(LatexRenderer.renderMixed(lesson.pitfall.removingPitfallPrefix()))
+                RichMathText(lesson.pitfall.removingPitfallPrefix())
             }
             .padding(10)
             .frame(maxWidth: .infinity, alignment: .leading)
@@ -1075,9 +1075,8 @@ struct FormulaSearchView: View {
                             .padding(6)
                             .frame(maxWidth: .infinity, alignment: .leading)
                             .glassCard(cornerRadius: 8)
-                        Text(LatexRenderer.renderMixed("\(f.topic)\(f.cond.map { " · \($0)" } ?? "")\(f.note.map { " · \($0)" } ?? "")"))
-                            .font(.subheadline)
-                            .foregroundStyle(.secondary)
+                        RichMathText("\(f.topic)\(f.cond.map { " · \($0)" } ?? "")\(f.note.map { " · \($0)" } ?? "")",
+                                     fontSize: 15, color: .secondary)
                     }
                     .padding(.vertical, 4)
                     .listRowBackground(Color.clear)
@@ -1108,11 +1107,24 @@ struct FormulaSearchView: View {
 
 enum PhotoSource { case camera, library }
 
+/// 一条追问及其解答（结果页下方展示，原解答不被覆盖）
+struct PhotoFollowUpItem: Identifiable {
+    var id = UUID()
+    var question: String
+    var result: PhotoSolveResult
+}
+
 struct PhotoSolveView: View {
     var source: PhotoSource
     @EnvironmentObject private var favorites: FavoritesStore
     @Environment(\.dismiss) private var dismiss
+    /// 已确认裁剪、用于解题的图（只解框内）
     @State private var image: UIImage?
+    /// 刚选/拍到、等待框选的原图
+    @State private var pendingImage: UIImage?
+    /// 框选页展示的正向图（已纠方向+压长边，裁剪坐标与解题图一致）
+    @State private var cropSourceImage: UIImage?
+    @State private var pickerSource: PhotoSource
     @State private var showPicker = false
     @State private var didPresentPicker = false
     @State private var cameraDenied = false
@@ -1121,6 +1133,16 @@ struct PhotoSolveView: View {
     @State private var isSolving = false
     @State private var solveError: String?
     @State private var result: PhotoSolveResult?
+    @State private var followUps: [PhotoFollowUpItem] = []
+    @State private var showAsk = false
+    @State private var askText = ""
+    @State private var isAsking = false
+    @State private var askError: String?
+
+    init(source: PhotoSource) {
+        self.source = source
+        _pickerSource = State(initialValue: source)
+    }
 
     private var hasKey: Bool {
         !favorites.apiKey.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
@@ -1128,77 +1150,28 @@ struct PhotoSolveView: View {
 
     var body: some View {
         NavigationStack {
-            ScrollView {
-                VStack(alignment: .leading, spacing: 16) {
-                    if let image {
-                        Image(uiImage: image)
-                            .resizable()
-                            .scaledToFit()
-                            .frame(maxHeight: 320)
-                            .frame(maxWidth: .infinity)
-                            .clipShape(RoundedRectangle(cornerRadius: 12))
-                    } else {
-                        EmptyStateView(text: "请选择或拍摄一道题目照片", systemImage: "photo")
-                    }
-
-                    if !hasKey {
-                        VStack(alignment: .leading, spacing: 8) {
-                            Label("尚未配置 API Key", systemImage: "key.fill")
-                                .font(.headline)
-                            Text("拍照解题需要你自己的 DeepSeek / 豆包 API Key。请先到“我的 → 设置”中填写 Key（只保存在本机），填写后回到本页点“开始解题”。")
-                                .font(.subheadline)
-                                .foregroundStyle(.secondary)
+            Group {
+                if let cropSourceImage {
+                    // 选图/拍照后先框选：确认裁剪后才进入解题，只解框内
+                    PhotoCropView(image: cropSourceImage, onConfirm: { cropped in
+                        image = cropped
+                        self.cropSourceImage = nil
+                        pendingImage = nil
+                        statusMessage = "已框选题目区域，只解框内内容。"
+                        // 确认裁剪后直接解题（有 Key 时）；无 Key 先提示配 Key
+                        if hasKey {
+                            Task { await solve(with: cropped) }
                         }
-                        .padding()
-                        .glassCard(cornerRadius: 12)
-                    } else if let result {
-                        PhotoSolveResultView(result: result)
-                    } else if isSolving {
-                        VStack(alignment: .leading, spacing: 8) {
-                            HStack(spacing: 10) {
-                                ProgressView()
-                                Text("正在识别并解题…").font(.headline)
-                            }
-                            Text("先本机识别题干文字，再用\(favorites.apiProvider)在线解题，约需 10–60 秒，请勿退出本页。")
-                                .font(.subheadline)
-                                .foregroundStyle(.secondary)
-                        }
-                        .padding()
-                        .glassCard(cornerRadius: 12)
-                    } else if let solveError {
-                        VStack(alignment: .leading, spacing: 8) {
-                            Label("解题失败", systemImage: "exclamationmark.triangle.fill")
-                                .font(.headline)
-                                .foregroundStyle(.red)
-                            Text(solveError)
-                                .font(.subheadline)
-                                .foregroundStyle(.secondary)
-                            Button("重试") { Task { await solve() } }
-                                .frame(minHeight: 44)
-                                .disabled(image == nil)
-                        }
-                        .padding()
-                        .glassCard(cornerRadius: 12)
-                    } else if image != nil {
-                        VStack(alignment: .leading, spacing: 8) {
-                            Label("已配置 \(favorites.apiProvider) Key", systemImage: "checkmark.circle.fill")
-                                .font(.headline)
-                            Text("点“开始解题”后，本机先识别题干，再用你的 Key 调\(favorites.apiProvider)在线解题，按高考答题卡标准给出完整解析。")
-                                .font(.subheadline)
-                                .foregroundStyle(.secondary)
-                        }
-                        .padding()
-                        .glassCard(cornerRadius: 12)
-                    }
-
-                    if !statusMessage.isEmpty {
-                        Text(statusMessage).font(.footnote).foregroundStyle(.secondary)
-                    }
+                    }, onCancel: {
+                        self.cropSourceImage = nil
+                        pendingImage = nil
+                        statusMessage = "已取消框选，可重新选择照片。"
+                    })
+                } else {
+                    mainContent
                 }
-                .padding()
             }
-            .background(GlassBackground())
-            .navigationTitle("拍照解题")
+            .navigationTitle(cropSourceImage == nil ? "拍照解题" : "框选题目")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) {
@@ -1207,51 +1180,22 @@ struct PhotoSolveView: View {
                 }
             }
             .safeAreaInset(edge: .bottom) {
-                VStack(spacing: 10) {
-                    Button {
-                        Task { await solve() }
-                    } label: {
-                        if isSolving {
-                            ProgressView()
-                        } else {
-                            Text("开始解题")
-                        }
-                    }
-                    .frame(maxWidth: .infinity, minHeight: 48)
-                    .buttonStyle(GlassProminentButtonStyle())
-                    .disabled(image == nil || isSolving || !hasKey)
-                    Button("重新选择照片") { showPicker = true }
-                        .frame(maxWidth: .infinity, minHeight: 44)
-                        .buttonStyle(.bordered)
-                        .disabled(isSolving)
+                if cropSourceImage == nil {
+                    bottomBar
                 }
-                .padding()
-                .background(.ultraThinMaterial)
             }
             .onAppear {
                 // 只弹一次选择器：取消后视图再次出现不再重弹（修 R2）。
                 guard !didPresentPicker else { return }
                 didPresentPicker = true
-                if source == .camera {
-                    guard UIImagePickerController.isSourceTypeAvailable(.camera) else {
-                        cameraUnavailable = true
-                        return
-                    }
-                    // 权限提前申请：无权限不弹相机，直接提示去设置
-                    CameraPickerView.requestAccess { granted in
-                        Task { @MainActor in
-                            if granted { showPicker = true } else { cameraDenied = true }
-                        }
-                    }
-                } else {
-                    showPicker = true
-                }
+                presentPicker()
             }
             .sheet(isPresented: $showPicker) {
-                if source == .library {
-                    PhotoPickerView(image: $image, message: $statusMessage)
+                if pickerSource == .library {
+                    PhotoPickerView(image: $pendingImage, message: $statusMessage)
                 } else {
-                    CameraPickerView(image: $image, denied: $cameraDenied, message: $statusMessage)
+                    CameraPickerView(image: $pendingImage, denied: $cameraDenied,
+                                     message: $statusMessage)
                 }
             }
             .alert("无法使用相机", isPresented: $cameraDenied) {
@@ -1266,29 +1210,236 @@ struct PhotoSolveView: View {
             }
             .alert("此设备没有相机", isPresented: $cameraUnavailable) {
                 Button("改用相册") {
+                    pickerSource = .library
                     showPicker = true
                 }
                 Button("取消", role: .cancel) {}
             } message: {
                 Text("当前设备没有可用相机，请改用相册选择照片解题。")
             }
+            .onChange(of: pendingImage) { _, newImage in
+                // 新图先进入框选页，不直接解题
+                if let newImage {
+                    cropSourceImage = PhotoSolveService.normalizedImage(newImage)
+                }
+            }
             .onChange(of: image) { _, _ in
-                // 换图后清空旧结果与报错，避免旧解析配新图
+                // 换图（确认新裁剪）后清空旧结果与追问，避免旧解析配新图
                 result = nil
                 solveError = nil
+                followUps = []
             }
         }
     }
 
+    private var mainContent: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 16) {
+                if let image {
+                    // 结果页顶部原图缩略；未解题时大图预览框选结果
+                    Image(uiImage: image)
+                        .resizable()
+                        .scaledToFit()
+                        .frame(maxHeight: result == nil ? 320 : 180)
+                        .frame(maxWidth: .infinity)
+                        .clipShape(RoundedRectangle(cornerRadius: 12))
+                        .accessibilityLabel(result == nil ? "框选后的题目图" : "原图缩略")
+                } else {
+                    EmptyStateView(text: "请选择或拍摄一道题目照片", systemImage: "photo")
+                }
+
+                if !hasKey {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Label("尚未配置 API Key", systemImage: "key.fill")
+                            .font(.headline)
+                        Text("拍照解题需要你自己的 DeepSeek / 豆包 API Key。请先到“我的 → 设置”中填写 Key（只保存在本机），填写后回到本页点“开始解题”。")
+                            .font(.subheadline)
+                            .foregroundStyle(.secondary)
+                    }
+                    .padding()
+                    .glassCard(cornerRadius: 12)
+                } else if let result {
+                    PhotoSolveResultView(result: result, followUps: followUps)
+                } else if isSolving {
+                    VStack(alignment: .leading, spacing: 8) {
+                        HStack(spacing: 10) {
+                            ProgressView()
+                            Text("正在识别并解题…").font(.headline)
+                        }
+                        Text("先本机识别框内题干文字，再用\(favorites.apiProvider)在线解题，约需 10–60 秒，请勿退出本页。")
+                            .font(.subheadline)
+                            .foregroundStyle(.secondary)
+                    }
+                    .padding()
+                    .glassCard(cornerRadius: 12)
+                } else if let solveError {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Label("解题失败", systemImage: "exclamationmark.triangle.fill")
+                            .font(.headline)
+                            .foregroundStyle(.red)
+                        Text(solveError)
+                            .font(.subheadline)
+                            .foregroundStyle(.secondary)
+                        Button("重试") { Task { await solve() } }
+                            .frame(minHeight: 44)
+                            .disabled(image == nil)
+                    }
+                    .padding()
+                    .glassCard(cornerRadius: 12)
+                } else if image != nil {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Label("已配置 \(favorites.apiProvider) Key",
+                              systemImage: "checkmark.circle.fill")
+                            .font(.headline)
+                        Text("点“开始解题”后，本机先识别框内题干，再用你的 Key 调\(favorites.apiProvider)在线解题，按高考答题卡标准给出完整解析。")
+                            .font(.subheadline)
+                            .foregroundStyle(.secondary)
+                    }
+                    .padding()
+                    .glassCard(cornerRadius: 12)
+                }
+
+                if !statusMessage.isEmpty {
+                    Text(statusMessage).font(.footnote).foregroundStyle(.secondary)
+                }
+            }
+            .padding()
+        }
+        .background(GlassBackground())
+    }
+
+    @ViewBuilder
+    private var bottomBar: some View {
+        Group {
+            if result != nil, hasKey {
+                // 结果页底部：再拍一页（主）+ 问问题
+                HStack(spacing: 12) {
+                    Button {
+                        presentPicker()
+                    } label: {
+                        Label("再拍一页", systemImage: "camera.fill")
+                            .frame(maxWidth: .infinity, minHeight: 48)
+                    }
+                    .buttonStyle(GlassProminentButtonStyle())
+                    .disabled(isSolving || isAsking)
+                    Button {
+                        askText = ""
+                        askError = nil
+                        showAsk = true
+                    } label: {
+                        Label("问问题", systemImage: "questionmark.bubble.fill")
+                            .frame(maxWidth: .infinity, minHeight: 48)
+                    }
+                    .buttonStyle(.bordered)
+                    .disabled(isSolving || isAsking)
+                }
+            } else {
+                VStack(spacing: 10) {
+                    Button {
+                        Task { await solve() }
+                    } label: {
+                        if isSolving {
+                            ProgressView()
+                        } else {
+                            Text("开始解题")
+                        }
+                    }
+                    .frame(maxWidth: .infinity, minHeight: 48)
+                    .buttonStyle(GlassProminentButtonStyle())
+                    .disabled(image == nil || isSolving || !hasKey)
+                    Button("重新选择照片") { presentPicker() }
+                        .frame(maxWidth: .infinity, minHeight: 44)
+                        .buttonStyle(.bordered)
+                        .disabled(isSolving)
+                }
+            }
+        }
+        .padding()
+        .background(.ultraThinMaterial)
+        // 追问 sheet 挂在底栏上，避免与选图 sheet 同挂一处互相顶掉
+        .sheet(isPresented: $showAsk) {
+            askSheet
+        }
+    }
+
+    private var askSheet: some View {
+        NavigationStack {
+            VStack(alignment: .leading, spacing: 14) {
+                Text("针对这道题追问").font(.headline)
+                ZStack(alignment: .topLeading) {
+                    TextEditor(text: $askText)
+                        .frame(minHeight: 120)
+                        .padding(6)
+                        .background(Material.regularMaterial,
+                                    in: RoundedRectangle(cornerRadius: 16,
+                                                         style: .continuous))
+                    if askText.isEmpty {
+                        Text("例如：第2步为什么能这样变形？")
+                            .foregroundStyle(.secondary)
+                            .padding(.horizontal, 12)
+                            .padding(.vertical, 14)
+                            .allowsHitTesting(false)
+                    }
+                }
+                if let askError {
+                    Text(askError).font(.footnote).foregroundStyle(.red)
+                }
+                Spacer()
+                Button {
+                    Task { await ask() }
+                } label: {
+                    if isAsking {
+                        ProgressView()
+                    } else {
+                        Text("发送追问")
+                    }
+                }
+                .frame(maxWidth: .infinity, minHeight: 48)
+                .buttonStyle(GlassProminentButtonStyle())
+                .disabled(isAsking
+                          || askText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+            }
+            .padding()
+            .background(GlassBackground())
+            .navigationTitle("问问题")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .topBarLeading) {
+                    Button("取消") { showAsk = false }
+                        .frame(minHeight: 44)
+                        .disabled(isAsking)
+                }
+            }
+        }
+        .presentationDetents([.medium, .large])
+    }
+
+    private func presentPicker() {
+        if pickerSource == .camera {
+            guard UIImagePickerController.isSourceTypeAvailable(.camera) else {
+                cameraUnavailable = true
+                return
+            }
+            // 权限提前申请：无权限不弹相机，直接提示去设置
+            CameraPickerView.requestAccess { granted in
+                Task { @MainActor in
+                    if granted { showPicker = true } else { cameraDenied = true }
+                }
+            }
+        } else {
+            showPicker = true
+        }
+    }
+
     @MainActor
-    private func solve() async {
-        guard let image, !isSolving, hasKey else { return }
+    private func solve(with target: UIImage? = nil) async {
+        guard let targetImage = target ?? image, !isSolving, hasKey else { return }
         isSolving = true
         solveError = nil
         result = nil
         do {
             let solved = try await PhotoSolveService.solve(
-                image: image,
+                image: targetImage,
                 provider: favorites.apiProvider,
                 apiKey: favorites.apiKey,
                 model: favorites.apiModel)
@@ -1298,12 +1449,249 @@ struct PhotoSolveView: View {
         }
         isSolving = false
     }
+
+    /// 追问走 PhotoSolveService.followUp：原题干+此前结论+追问拼一轮新请求，
+    /// 解答追加在结果页下方，不覆盖原解答；失败在输入框内报错可重试。
+    @MainActor
+    private func ask() async {
+        guard let result, !isAsking, hasKey else { return }
+        let question = askText.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !question.isEmpty else { return }
+        isAsking = true
+        askError = nil
+        do {
+            let answered = try await PhotoSolveService.followUp(
+                originalQuestion: result.question.isEmpty ? "（题干识别为空）" : result.question,
+                previousConclusion: result.conclusion,
+                followUp: question,
+                provider: favorites.apiProvider,
+                apiKey: favorites.apiKey,
+                model: favorites.apiModel)
+            followUps.append(PhotoFollowUpItem(question: question, result: answered))
+            askText = ""
+            showAsk = false
+            statusMessage = "追问已解答，见结果页下方。"
+        } catch {
+            askError = error.localizedDescription
+        }
+        isAsking = false
+    }
 }
 
-// MARK: - 拍照解题结果（高考答题卡标准分段呈现）
+// MARK: - 框选裁剪（拖四角 + 拖整框 + 整图 + 确认/取消，只解框内）
+
+struct PhotoCropView: View {
+    var image: UIImage
+    var onConfirm: (UIImage) -> Void
+    var onCancel: () -> Void
+
+    /// 归一化框选矩形（0...1，相对图片显示区域）
+    @State private var cropRect = CGRect(x: 0.06, y: 0.22, width: 0.88, height: 0.52)
+    @State private var dragStartRect: CGRect?
+
+    private enum Corner: CaseIterable {
+        case topLeading, topTrailing, bottomLeading, bottomTrailing
+
+        var label: String {
+            switch self {
+            case .topLeading: return "框选左上角"
+            case .topTrailing: return "框选右上角"
+            case .bottomLeading: return "框选左下角"
+            case .bottomTrailing: return "框选右下角"
+            }
+        }
+    }
+
+    var body: some View {
+        VStack(spacing: 12) {
+            Text("拖动四角框住一道题，拖动框内移动；确认后只解框内内容。")
+                .font(.subheadline)
+                .foregroundStyle(.secondary)
+                .frame(maxWidth: .infinity, alignment: .leading)
+            GeometryReader { geo in
+                let displayed = displayedRect(in: geo.size)
+                let frame = cropDisplayRect(in: displayed)
+                ZStack {
+                    Image(uiImage: image)
+                        .resizable()
+                        .frame(width: displayed.width, height: displayed.height)
+                        .position(x: displayed.midX, y: displayed.midY)
+                    // 框外压暗（奇偶填充挖空框内）
+                    Path { path in
+                        path.addRect(CGRect(origin: .zero, size: geo.size))
+                        path.addRect(frame)
+                    }
+                    .fill(Color.black.opacity(0.45), style: FillStyle(eoFill: true))
+                    .allowsHitTesting(false)
+                    // 框内拖动整框
+                    Color.clear
+                        .frame(width: frame.width, height: frame.height)
+                        .contentShape(Rectangle())
+                        .position(x: frame.midX, y: frame.midY)
+                        .gesture(moveGesture(displayed: displayed))
+                        .accessibilityLabel("拖动移动框选区域")
+                    Rectangle()
+                        .stroke(Color.white, lineWidth: 2)
+                        .frame(width: frame.width, height: frame.height)
+                        .position(x: frame.midX, y: frame.midY)
+                        .allowsHitTesting(false)
+                    ForEach(Corner.allCases, id: \.self) { corner in
+                        ZStack {
+                            Circle().fill(Color.white)
+                            Circle().stroke(Color.blue, lineWidth: 3)
+                        }
+                        .frame(width: 20, height: 20)
+                        .frame(width: 44, height: 44)
+                        .contentShape(Rectangle())
+                        .position(cornerPoint(corner, in: frame))
+                        .gesture(cornerGesture(corner, displayed: displayed))
+                        .accessibilityLabel(corner.label)
+                    }
+                }
+            }
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            HStack(spacing: 12) {
+                Button(role: .cancel) { onCancel() } label: {
+                    Text("取消").frame(maxWidth: .infinity, minHeight: 48)
+                }
+                .buttonStyle(.bordered)
+                Button {
+                    cropRect = CGRect(x: 0, y: 0, width: 1, height: 1)
+                } label: {
+                    Text("整图").frame(maxWidth: .infinity, minHeight: 48)
+                }
+                .buttonStyle(.bordered)
+                Button { onConfirm(croppedImage()) } label: {
+                    Text("确认裁剪").frame(maxWidth: .infinity, minHeight: 48)
+                }
+                .buttonStyle(GlassProminentButtonStyle())
+            }
+        }
+        .padding()
+        .background(GlassBackground())
+    }
+
+    /// 图片在容器内 aspect-fit 的显示矩形
+    private func displayedRect(in size: CGSize) -> CGRect {
+        guard image.size.width > 0, image.size.height > 0,
+              size.width > 0, size.height > 0 else {
+            return CGRect(origin: .zero, size: size)
+        }
+        let scale = min(size.width / image.size.width,
+                        size.height / image.size.height)
+        let width = image.size.width * scale
+        let height = image.size.height * scale
+        return CGRect(x: (size.width - width) / 2, y: (size.height - height) / 2,
+                      width: width, height: height)
+    }
+
+    private func cropDisplayRect(in displayed: CGRect) -> CGRect {
+        CGRect(x: displayed.minX + cropRect.minX * displayed.width,
+               y: displayed.minY + cropRect.minY * displayed.height,
+               width: cropRect.width * displayed.width,
+               height: cropRect.height * displayed.height)
+    }
+
+    private func cornerPoint(_ corner: Corner, in frame: CGRect) -> CGPoint {
+        switch corner {
+        case .topLeading: return CGPoint(x: frame.minX, y: frame.minY)
+        case .topTrailing: return CGPoint(x: frame.maxX, y: frame.minY)
+        case .bottomLeading: return CGPoint(x: frame.minX, y: frame.maxY)
+        case .bottomTrailing: return CGPoint(x: frame.maxX, y: frame.maxY)
+        }
+    }
+
+    private func moveGesture(displayed: CGRect) -> some Gesture {
+        DragGesture(minimumDistance: 0)
+            .onChanged { value in
+                if dragStartRect == nil { dragStartRect = cropRect }
+                guard let start = dragStartRect,
+                      displayed.width > 0, displayed.height > 0 else { return }
+                let dx = value.translation.width / displayed.width
+                let dy = value.translation.height / displayed.height
+                var rect = start
+                rect.origin.x = min(max(0, start.origin.x + dx), 1 - start.width)
+                rect.origin.y = min(max(0, start.origin.y + dy), 1 - start.height)
+                cropRect = rect
+            }
+            .onEnded { _ in dragStartRect = nil }
+    }
+
+    private func cornerGesture(_ corner: Corner, displayed: CGRect) -> some Gesture {
+        DragGesture(minimumDistance: 0)
+            .onChanged { value in
+                if dragStartRect == nil { dragStartRect = cropRect }
+                guard let start = dragStartRect,
+                      displayed.width > 0, displayed.height > 0 else { return }
+                let dx = value.translation.width / displayed.width
+                let dy = value.translation.height / displayed.height
+                var minX = start.minX
+                var maxX = start.maxX
+                var minY = start.minY
+                var maxY = start.maxY
+                switch corner {
+                case .topLeading: minX += dx; minY += dy
+                case .topTrailing: maxX += dx; minY += dy
+                case .bottomLeading: minX += dx; maxY += dy
+                case .bottomTrailing: maxX += dx; maxY += dy
+                }
+                minX = min(max(0, minX), 1)
+                maxX = min(max(0, maxX), 1)
+                minY = min(max(0, minY), 1)
+                maxY = min(max(0, maxY), 1)
+                // 最小框：宽 12% / 高 8%，防止框被拖没
+                if maxX - minX < 0.12 {
+                    if corner == .topLeading || corner == .bottomLeading {
+                        minX = max(0, maxX - 0.12)
+                    } else {
+                        maxX = min(1, minX + 0.12)
+                    }
+                }
+                if maxY - minY < 0.08 {
+                    if corner == .topLeading || corner == .topTrailing {
+                        minY = max(0, maxY - 0.08)
+                    } else {
+                        maxY = min(1, minY + 0.08)
+                    }
+                }
+                cropRect = CGRect(x: minX, y: minY,
+                                  width: maxX - minX, height: maxY - minY)
+            }
+            .onEnded { _ in dragStartRect = nil }
+    }
+
+    /// 按归一化框裁剪像素图；裁剪失败兜底整图（不丢题）
+    private func croppedImage() -> UIImage {
+        guard let cgImage = image.cgImage else { return image }
+        let pixelRect = CGRect(
+            x: cropRect.minX * CGFloat(cgImage.width),
+            y: cropRect.minY * CGFloat(cgImage.height),
+            width: cropRect.width * CGFloat(cgImage.width),
+            height: cropRect.height * CGFloat(cgImage.height)
+        ).integral.intersection(
+            CGRect(x: 0, y: 0, width: cgImage.width, height: cgImage.height))
+        guard pixelRect.width >= 8, pixelRect.height >= 8,
+              let cropped = cgImage.cropping(to: pixelRect) else {
+            return image
+        }
+        return UIImage(cgImage: cropped, scale: 1, orientation: .up)
+    }
+}
+
+// MARK: - 拍照解题结果（分段胶囊：识别题干 / AI解题 / 得分点 / 易错点）
 
 struct PhotoSolveResultView: View {
     var result: PhotoSolveResult
+    var followUps: [PhotoFollowUpItem] = []
+
+    private enum Tab: String, CaseIterable {
+        case question = "识别题干"
+        case solution = "AI解题"
+        case score = "得分点"
+        case pitfalls = "易错点"
+    }
+
+    @State private var selectedTab: Tab = .solution
 
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
@@ -1312,72 +1700,136 @@ struct PhotoSolveResultView: View {
                 VStack(alignment: .leading, spacing: 8) {
                     Label("本次解析不完整", systemImage: "exclamationmark.triangle.fill")
                         .font(.headline)
-                    Text("缺失：\(result.missingSegments.joined(separator: "、"))。可点“重试”重新解题，或换一张更清晰的照片。")
+                    Text("缺失：\(result.missingSegments.joined(separator: "、"))。可点“再拍一页”重新解题，或换一张更清晰的照片。")
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
                 }
                 .padding()
+                .frame(maxWidth: .infinity, alignment: .leading)
                 .glassCard(cornerRadius: 12)
             }
             if !result.subject.isEmpty {
                 Label(result.subject, systemImage: "book.fill")
                     .font(.headline)
             }
-            if !result.question.isEmpty {
-                resultSection(title: "识别题干", systemImage: "doc.text.fill") {
-                    Text(result.question).font(.subheadline)
-                }
-            }
-            if !result.analysis.isEmpty {
-                resultSection(title: "思路分析", systemImage: "lightbulb.fill") {
-                    Text(result.analysis).font(.subheadline)
-                }
-            }
-            if !result.solutionSteps.isEmpty {
-                resultSection(title: "完整解答", systemImage: "pencil.and.list.clipboard") {
-                    VStack(alignment: .leading, spacing: 8) {
-                        ForEach(Array(result.solutionSteps.enumerated()), id: \.offset) { _, step in
-                            Text(step).font(.subheadline)
-                        }
-                    }
-                }
-            }
+            tabBar
+            tabContent
+                .padding()
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .glassCard(cornerRadius: 12)
             if !result.conclusion.isEmpty {
-                resultSection(title: "结论", systemImage: "checkmark.seal.fill") {
-                    Text(result.conclusion).font(.subheadline).bold()
+                // 答案粗体标题区
+                VStack(alignment: .leading, spacing: 6) {
+                    Text("答案").font(.title3.bold())
+                    RichMathText(result.conclusion, fontSize: 17, bold: true)
                 }
+                .padding()
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .glassCard(cornerRadius: 12)
             }
-            if !result.scorePoints.isEmpty {
-                resultSection(title: "得分点", systemImage: "star.fill") {
-                    VStack(alignment: .leading, spacing: 6) {
-                        ForEach(result.scorePoints, id: \.self) { point in
-                            Text("• \(point)").font(.subheadline)
-                        }
+            ForEach(followUps) { item in
+                VStack(alignment: .leading, spacing: 10) {
+                    Label("追问：\(item.question)", systemImage: "questionmark.bubble.fill")
+                        .font(.headline)
+                    if !item.result.analysis.isEmpty {
+                        RichMathText(item.result.analysis, fontSize: 15, color: .secondary)
+                    }
+                    if !item.result.solutionSteps.isEmpty {
+                        dotList(item.result.solutionSteps)
+                    }
+                    if !item.result.conclusion.isEmpty {
+                        RichMathText(item.result.conclusion, fontSize: 16, bold: true)
                     }
                 }
+                .padding()
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .glassCard(cornerRadius: 12)
             }
-            if !result.pitfalls.isEmpty {
-                resultSection(title: "易错点", systemImage: "exclamationmark.circle.fill") {
+        }
+    }
+
+    private var tabBar: some View {
+        HStack(spacing: 8) {
+            ForEach(Tab.allCases, id: \.self) { tab in
+                let selected = selectedTab == tab
+                Button {
+                    selectedTab = tab
+                } label: {
+                    Text(tab.rawValue)
+                        .font(.subheadline.weight(selected ? .bold : .regular))
+                        .padding(.horizontal, 12)
+                        .frame(minHeight: 36)
+                        .background(selected ? Color.blue
+                                             : Color.secondary.opacity(0.12),
+                                    in: Capsule())
+                        .foregroundStyle(selected ? Color.white : Color.primary)
+                }
+                .buttonStyle(.plain)
+                .accessibilityAddTraits(selected ? .isSelected : [])
+            }
+            Spacer(minLength: 0)
+        }
+    }
+
+    @ViewBuilder
+    private var tabContent: some View {
+        switch selectedTab {
+        case .question:
+            if result.question.isEmpty {
+                Text("本题暂无识别题干。").font(.subheadline).foregroundStyle(.secondary)
+            } else {
+                RichMathText(result.question, fontSize: 15)
+            }
+        case .solution:
+            VStack(alignment: .leading, spacing: 12) {
+                if !result.analysis.isEmpty {
                     VStack(alignment: .leading, spacing: 6) {
-                        ForEach(result.pitfalls, id: \.self) { pitfall in
-                            Text("• \(pitfall)").font(.subheadline)
-                        }
+                        Text("思路分析").font(.headline)
+                        RichMathText(result.analysis, fontSize: 15, color: .secondary)
                     }
+                }
+                if result.solutionSteps.isEmpty {
+                    Text("本题暂无解答步骤。").font(.subheadline).foregroundStyle(.secondary)
+                } else {
+                    dotList(result.solutionSteps)
+                }
+            }
+        case .score:
+            if result.scorePoints.isEmpty {
+                Text("本题暂无得分点。").font(.subheadline).foregroundStyle(.secondary)
+            } else {
+                dotList(result.scorePoints)
+            }
+        case .pitfalls:
+            if result.pitfalls.isEmpty {
+                Text("本题暂无易错点。").font(.subheadline).foregroundStyle(.secondary)
+            } else {
+                dotList(result.pitfalls)
+            }
+        }
+    }
+
+    /// 圆点列表 + RichMathText（步骤/得分点/易错点共用）
+    private func dotList(_ items: [String]) -> some View {
+        VStack(alignment: .leading, spacing: 10) {
+            ForEach(Array(items.enumerated()), id: \.offset) { _, item in
+                HStack(alignment: .top, spacing: 10) {
+                    Circle()
+                        .fill(Color.blue)
+                        .frame(width: 7, height: 7)
+                        .padding(.top, 7)
+                    RichMathText(Self.strippingListPrefix(item), fontSize: 15)
+                        .frame(maxWidth: .infinity, alignment: .leading)
                 }
             }
         }
     }
 
-    @ViewBuilder
-    private func resultSection<Content: View>(title: String, systemImage: String,
-                                              @ViewBuilder content: () -> Content) -> some View {
-        VStack(alignment: .leading, spacing: 8) {
-            Label(title, systemImage: systemImage).font(.headline)
-            content()
-        }
-        .padding()
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .glassCard(cornerRadius: 12)
+    /// 去掉「第1步：/得分点1：/易错点1：」前缀，圆点列表已承担序号
+    private static func strippingListPrefix(_ s: String) -> String {
+        s.replacingOccurrences(
+            of: "^(第\\s*\\d+\\s*步|得分点\\s*\\d+|易错点\\s*\\d+)\\s*[:：]\\s*",
+            with: "", options: .regularExpression)
     }
 }
 

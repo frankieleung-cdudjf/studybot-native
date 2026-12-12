@@ -253,6 +253,8 @@ struct QuestionListView: View {
                                 SBChip(text: q.type, tint: .indigo)
                                 Text(q.id).font(.caption).foregroundStyle(.secondary).lineLimit(1)
                             }
+                            // 列表截断行保留 Text：RichMathText 流式布局无 lineLimit 语义；
+                            // renderMixed 分数已是上标⁄下标式，无斜杠分数，点开详情富排版
                             Text(LatexRenderer.renderMixed(q.stem)).font(.subheadline).lineLimit(2)
                             if !q.chapter.isEmpty {
                                 Text(q.chapter).font(.caption).foregroundStyle(.secondary).lineLimit(1)
@@ -311,7 +313,7 @@ struct QuestionPracticeView: View {
                         }
                         Spacer(minLength: 0)
                     }
-                    Text(LatexRenderer.renderMixed(question.stem)).font(.body)
+                    RichMathText(question.stem, fontSize: 17)
                 }
                 .sbCardRow()
                 .sbAppear(0.05)
@@ -327,8 +329,8 @@ struct QuestionPracticeView: View {
                 }
                 actionRow
                 DisclosureGroup("查看解析", isExpanded: $showAnalysis) {
-                    Text(question.analysis.isEmpty ? "本题暂无解析。" : LatexRenderer.renderMixed(question.analysis))
-                        .font(.subheadline)
+                    RichMathText(question.analysis.isEmpty ? "本题暂无解析。" : question.analysis,
+                                 fontSize: 15)
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .padding(.top, 4)
                 }
@@ -393,7 +395,7 @@ struct QuestionPracticeView: View {
                         HStack(alignment: .top, spacing: 10) {
                             Image(systemName: selected ? "checkmark.circle.fill" : "circle")
                                 .foregroundStyle(selected ? .blue : .secondary)
-                            Text(LatexRenderer.renderMixed(opt)).frame(maxWidth: .infinity, alignment: .leading)
+                            RichMathText(opt, fontSize: 17).frame(maxWidth: .infinity, alignment: .leading)
                         }
                         .padding(10)
                         .background(selected ? Color.blue.opacity(0.1) : Color(.secondarySystemGroupedBackground))
@@ -467,8 +469,8 @@ struct QuestionPracticeView: View {
             HStack(spacing: 8) {
                 Image(systemName: isCorrect == true ? "checkmark.circle.fill" : "xmark.circle.fill")
                     .foregroundStyle(isCorrect == true ? .green : .red)
-                Text(isCorrect == true ? "回答正确" : "回答错误，正确答案：\(question.answer)")
-                    .font(.headline)
+                RichMathText(isCorrect == true ? "回答正确" : "回答错误，正确答案：\(question.answer)",
+                             fontSize: 17, bold: true)
             }
             .padding()
             .frame(maxWidth: .infinity, alignment: .leading)
@@ -477,7 +479,8 @@ struct QuestionPracticeView: View {
         } else {
             VStack(alignment: .leading, spacing: 6) {
                 Text("参考答案").font(.headline)
-                Text(question.answer.isEmpty ? "本题暂无参考答案。" : LatexRenderer.renderMixed(question.answer))
+                RichMathText(question.answer.isEmpty ? "本题暂无参考答案。" : question.answer,
+                             fontSize: 17)
                 if let mark = selfMarked {
                     Text(mark ? "你已自评：答对了" : "你已自评：答错了，已加入错题集")
                         .font(.footnote).foregroundStyle(.secondary)

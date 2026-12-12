@@ -62,6 +62,22 @@ object PhotoSolveService {
         // 损坏/不存在的 Uri 也会显示解题成功。
         val bitmap = withContext(Dispatchers.IO) { loadAndCompressBitmap(context, imageUri) }
             ?: throw PhotoSolveProtocol.badResponseError("读取照片失败")
+        return solveBitmap(bitmap, provider, key, modelId)
+    }
+
+    /**
+     * Bitmap 入口：框选裁剪后只解框内区域走这里（OCR 与豆包看图都只用裁剪图）。
+     * 与 Uri 入口同一链路：OCR → 调接口 → 解析；TEST-MOCK 不联网返回模拟结果。
+     */
+    suspend fun solveBitmap(
+        bitmap: Bitmap,
+        provider: String,
+        apiKey: String,
+        model: String
+    ): PhotoSolveResult {
+        val key = apiKey.trim()
+        if (key.isEmpty()) throw PhotoSolveProtocol.noApiKeyError()
+        val modelId = model.trim().ifEmpty { PhotoSolveProtocol.defaultModel(provider) }
         if (key == PhotoSolveProtocol.MOCK_SENTINEL_KEY) {
             delay(800)
             return PhotoSolveProtocol.mockResult()
@@ -152,6 +168,31 @@ object PhotoSolveService {
         }
     }
 
+    /**
+     * 追问（结果页「问问题」）：带题干与已有解答上下文纯文本调用，
+     * 返回模型答疑原文（公式为 $...$ LaTeX，UI 走 LatexText 排版）。
+     * TEST-MOCK 不联网返回模拟回答。
+     */
+    suspend fun askFollowUp(
+        provider: String,
+        apiKey: String,
+        model: String,
+        result: PhotoSolveResult,
+        history: List<Pair<String, String>>,
+        question: String
+    ): String {
+        val key = apiKey.trim()
+        if (key.isEmpty()) throw PhotoSolveProtocol.noApiKeyError()
+        val modelId = model.trim().ifEmpty { PhotoSolveProtocol.defaultModel(provider) }
+        if (key == PhotoSolveProtocol.MOCK_SENTINEL_KEY) {
+            delay(600)
+            return PhotoSolveProtocol.mockFollowUpAnswer(question)
+        }
+        val json = PhotoSolveProtocol.buildFollowUpRequestJson(
+            provider, modelId, result, history, question)
+        return postChatJson(provider, key, json)
+    }
+
     /** 在线调用：DeepSeek 只发文字；豆包发图文混合。 */
     suspend fun callChatApi(
         provider: String,
@@ -159,8 +200,17 @@ object PhotoSolveService {
         apiKey: String,
         ocrText: String,
         imageBase64: String?
-    ): String = withContext(Dispatchers.IO) {
+    ): String {
         val json = PhotoSolveProtocol.buildRequestJson(provider, model, ocrText, imageBase64)
+        return postChatJson(provider, apiKey, json)
+    }
+
+    /** 发送 chat/completions 请求并取出模型文本（解题与追问共用错误映射）。 */
+    private suspend fun postChatJson(
+        provider: String,
+        apiKey: String,
+        json: String
+    ): String = withContext(Dispatchers.IO) {
         val request = Request.Builder()
             .url(PhotoSolveProtocol.endpointUrl(provider))
             .addHeader("Content-Type", "application/json")

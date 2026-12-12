@@ -861,11 +861,10 @@ struct StructuredPreviewQuestionRow: View {
                 Spacer(minLength: 0)
             }
             if showAnswer {
-                Text("答案：\((question.answer ?? "").isEmpty ? "见解析" : LatexRenderer.renderMixed(question.answer ?? ""))")
-                    .font(.body)
+                RichMathText("答案：\((question.answer ?? "").isEmpty ? "见解析" : (question.answer ?? ""))",
+                             fontSize: 17)
                 if let analysis = question.analysis, !analysis.isEmpty {
-                    Text(LatexRenderer.renderMixed(analysis))
-                        .font(.subheadline).foregroundStyle(.secondary)
+                    RichMathText(analysis, fontSize: 15, color: .secondary)
                 } else if (question.answer ?? "").isEmpty {
                     Text("本题暂无参考答案与解析。")
                         .font(.subheadline).foregroundStyle(.secondary)
@@ -876,14 +875,14 @@ struct StructuredPreviewQuestionRow: View {
                 }
                 if let note = question.figureNote, !note.isEmpty { Text(note).font(.footnote).foregroundStyle(.secondary) }
             } else {
-                Text(LatexRenderer.renderMixed(question.stem)).font(.body)
+                RichMathText(question.stem, fontSize: 17)
                 if let figure = question.figure, !figure.isEmpty {
                     FigureSVGView(svg: figure)
                         .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                 }
                 if let note = question.figureNote, !note.isEmpty { Text(note).font(.footnote).foregroundStyle(.secondary) }
                 ForEach(question.options ?? [], id: \.self) { opt in
-                    Text(LatexRenderer.renderMixed(opt)).font(.body)
+                    RichMathText(opt, fontSize: 17)
                         .frame(maxWidth: .infinity, alignment: .leading)
                 }
             }
@@ -1210,8 +1209,8 @@ struct ExamQuestionRow: View {
                         .foregroundStyle(ok ? .green : .red)
                 }
             }
-            // v9.1：题干可能含 $...$ 行内公式，转 Unicode 后再显示，不露 LaTeX 源码
-            Text(LatexRenderer.renderMixed(question.stem)).font(.body)
+            // 题干散文与 $...$ 公式混排富排版（分数上下结构，不露 LaTeX 源码）
+            RichMathText(question.stem, fontSize: 17)
             if let figure = question.figure, !figure.isEmpty {
                 FigureSVGView(svg: figure)
                     .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
@@ -1267,9 +1266,10 @@ struct ExamQuestionRow: View {
             if submitted {
             DisclosureGroup("查看答案", isExpanded: $showAnswer) {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text("答案：\(question.answer.isEmpty ? "见解析" : LatexRenderer.renderMixed(question.answer))")
+                    RichMathText("答案：\(question.answer.isEmpty ? "见解析" : question.answer)",
+                                 fontSize: 17)
                     if !question.analysis.isEmpty {
-                        Text(LatexRenderer.renderMixed(question.analysis)).font(.subheadline).foregroundStyle(.secondary)
+                        RichMathText(question.analysis, fontSize: 15, color: .secondary)
                     }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
@@ -1290,7 +1290,7 @@ struct ExamQuestionRow: View {
         HStack(alignment: .top, spacing: 10) {
             Image(systemName: selected ? "checkmark.circle.fill" : "circle")
                 .foregroundStyle(selected ? .blue : .secondary)
-            Text(LatexRenderer.renderMixed(opt)).frame(maxWidth: .infinity, alignment: .leading)
+            RichMathText(opt, fontSize: 17).frame(maxWidth: .infinity, alignment: .leading)
         }
         .padding(10)
         .background(selected ? Color.blue.opacity(0.1) : Color(.secondarySystemGroupedBackground))
@@ -1411,6 +1411,8 @@ let q = item.question
                                         SBChip(text: q.year > 0 ? "\(q.year) \(q.sourceKind)" : q.sourceKind, tint: .orange)
                                         Text(q.id).font(.caption).foregroundStyle(.secondary).lineLimit(1)
                                     }
+                                    // 列表截断行保留 Text（同 ExerciseViews 取舍）：
+                                    // plain 分数已上标⁄下标式，无斜杠分数
                                     Text(LatexRenderer.renderMixed(q.stem)).font(.subheadline).lineLimit(3)
                                     Text("点开预览：题干 / 选项 / 立即看解析")
                                         .font(.caption2).foregroundStyle(.secondary)

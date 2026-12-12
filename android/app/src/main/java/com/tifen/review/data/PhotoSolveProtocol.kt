@@ -80,7 +80,12 @@ object PhotoSolveProtocol {
 
     val systemPrompt: String = """
     你是高中新高考阅卷标准的解题老师。用户会给你一道高中题目的照片识别文字（豆包还会同时看到原图）。
-    请按高考答题卡标准作答：步骤完整、推理严密、结论明确，数学符号用中文与常用记号书写。
+    请按高考答题卡标准作答：步骤完整、推理严密、结论明确。
+    公式排版（所有字段都遵守，包括 question 的题干转述）：一切数学公式与符号用 ${'$'}...${'$'} 包裹 LaTeX 书写，中文散文写在 ${'$'}...${'$'} 之外，如：由 ${'$'}x^2-2x+1=0${'$'} 得 ${'$'}x=1${'$'}。
+    分数必须用 \frac{分子}{分母} 上下书写，禁止斜杠分数：不要写 1/2、√3/2、(a+b)/(c+d)，要写 ${'$'}\frac{1}{2}${'$'}、${'$'}\frac{\sqrt{3}}{2}${'$'}、${'$'}\frac{a+b}{c+d}${'$'}；单位如 m/s、km/h、mol/L 保留斜杠即可。
+    根号用 \sqrt{...}；向量用 \overrightarrow{AB}（单字母向量也用 \overrightarrow{a}）；上标写 x^2、下标写 x_1，复合上下标用花括号 x^{n+1}、a_{n+1}。
+    方程组与分段函数用 \begin{cases}...\end{cases}，每行一个方程，行间用 \\ 分隔。
+    JSON 转义：JSON 字符串里的 LaTeX 反斜杠一律双写，如 "${'$'}\\frac{1}{2}${'$'}"、"${'$'}\\overrightarrow{AB}${'$'}"；方程组写 "${'$'}\\begin{cases}x+y=1\\\\x-y=2\\end{cases}${'$'}"（换行在 JSON 里是四个反斜杠）。
     只输出一个 JSON 对象，不要输出任何 JSON 之外的文字，不要用 ``` 包裹。字段如下：
     {"question":"识别出的完整题干","subject":"学科，如数学/物理/化学/生物/英语",
     "analysis":"思路分析：先判断题型与考点，再给出解题方向",
@@ -131,6 +136,61 @@ object PhotoSolveProtocol {
         }
         return Json.encodeToString(JsonObject.serializer(), body)
     }
+
+    /** 追问（结果页「问问题」）系统提示：直接答疑，不输出 JSON，公式规则同解题。 */
+    val followUpSystemPrompt: String = """
+    你是高中新高考阅卷标准的解题老师。学生刚看完一道题的完整解答，现在追问其中一步或一个概念。
+    直接回答追问：先一句话点明关键，再展开讲清依据；不要重复整道题的解答，不要输出 JSON，不要用 ``` 包裹。
+    公式排版与解题时一致：一切公式用 ${'$'}...${'$'} 包裹 LaTeX 书写，中文散文写在 ${'$'}...${'$'} 之外；分数用 \frac{分子}{分母} 上下书写，禁止斜杠分数（单位如 m/s、km/h、mol/L 保留斜杠即可）；根号用 \sqrt{...}；向量用 \overrightarrow{AB}；方程组与分段函数用 \begin{cases}...\end{cases}，行间用 \\ 分隔；上标 x^2、下标 x_1。
+    """.trimIndent()
+
+    /**
+     * 构造追问请求 JSON：纯文本（两家服务商一致），带题干与已有解答作上下文，
+     * history 为此前追问的 (学生问, 老师答) 列表，保证多轮追问不断线。
+     */
+    fun buildFollowUpRequestJson(
+        provider: String,
+        model: String,
+        result: PhotoSolveResult,
+        history: List<Pair<String, String>>,
+        question: String
+    ): String {
+        val userText = buildString {
+            append("原题题干：\n").append(result.question.ifBlank { "（题干未识别）" })
+            if (result.analysis.isNotBlank()) append("\n\n思路分析：\n").append(result.analysis)
+            if (result.solutionSteps.isNotEmpty()) {
+                append("\n\n完整解答：\n").append(result.solutionSteps.joinToString("\n"))
+            }
+            if (result.conclusion.isNotBlank()) append("\n\n结论：\n").append(result.conclusion)
+            history.forEach { (q, a) ->
+                append("\n\n学生此前追问：").append(q).append("\n老师回答：").append(a)
+            }
+            append("\n\n学生追问：").append(question)
+        }
+        val body = buildJsonObject {
+            put("model", model)
+            put("temperature", 0.3)
+            put("max_tokens", 2048)
+            put("stream", false)
+            putJsonArray("messages") {
+                add(buildJsonObject {
+                    put("role", "system")
+                    put("content", followUpSystemPrompt)
+                })
+                add(buildJsonObject {
+                    put("role", "user")
+                    put("content", userText)
+                })
+            }
+        }
+        return Json.encodeToString(JsonObject.serializer(), body)
+    }
+
+    /** 模拟追问回答（TEST-MOCK 专用，不联网）。 */
+    fun mockFollowUpAnswer(question: String): String =
+        "针对你的问题「$question」：关键看这一步的依据——先把条件代入，再化简，" +
+            "分数写成 \$\\frac{1}{2}\$ 这样的上下形式就不会看错分子分母。" +
+            "（模拟回答，填真实 Key 后由模型作答。）"
 
     /** 从接口 choices[0].message.content 取出模型文本。 */
     fun extractModelContent(responseJson: String): String? {

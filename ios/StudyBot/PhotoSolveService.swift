@@ -174,7 +174,13 @@ enum PhotoSolveService {
 
     static let systemPrompt = """
     你是高中新高考阅卷标准的解题老师。用户会给你一道高中题目的照片识别文字（豆包还会同时看到原图）。
-    请按高考答题卡标准作答：步骤完整、推理严密、结论明确，数学符号用中文与常用记号书写。
+    请按高考答题卡标准作答：步骤完整、推理严密、结论明确。
+    公式排版硬性要求（question/analysis/solution_steps/conclusion/score_points/pitfalls 所有字段一致）：
+    - 所有数学/物理公式一律用 $...$ 包裹 LaTeX 书写，如 $f(x)=\\frac{1}{2}x^2$、$x_1$、$x^{2}$；散文与公式混排，不要把整段文字放进 $...$。
+    - 分数必须用 \\frac{分子}{分母} 上下结构，禁止 1/2、x/y、(a+b)/(c+d) 等斜杠分数写法；仅单位可保留斜杠，如 m/s、km/h、mol/L。
+    - 向量用 \\overrightarrow{AB}（单字母可用 \\vec{a}），根号用 \\sqrt{...}，不要写 √3/2 这类纯文本式。
+    - 方程组与分段函数用 cases 环境，如 $\\begin{cases} x+y=1 \\\\ x-y=2 \\end{cases}$，不要用分号把方程组挤成一行。
+    - JSON 字符串内的反斜杠按 JSON 规则转义，确保整体是合法 JSON。
     只输出一个 JSON 对象，不要输出任何 JSON 之外的文字，不要用 ``` 包裹。字段如下：
     {"question":"识别出的完整题干","subject":"学科，如数学/物理/化学/生物/英语",
     "analysis":"思路分析：先判断题型与考点，再给出解题方向",
@@ -223,6 +229,57 @@ enum PhotoSolveService {
             throw PhotoSolveError.badResponse("返回内容不完整（JSON 被截断）")
         }
         // v9.7 Lane 3：空结果按接口异常处理，不许渲染空白页。
+        guard !result.isEmpty else {
+            throw PhotoSolveError.badResponse("返回内容为空或格式异常")
+        }
+        return result
+    }
+
+    /// 追问：复用同一接口与系统提示，把原题题干+此前结论+追问拼成一轮
+    /// 新请求，只针对追问讲解。TEST-MOCK 时返回带追问原文的模拟解答，
+    /// 保证无 Key 自测时「问问题」也不是死按钮。
+    static func followUp(originalQuestion: String, previousConclusion: String,
+                         followUp question: String, provider: String,
+                         apiKey: String, model: String) async throws -> PhotoSolveResult {
+        let key = apiKey.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !key.isEmpty else { throw PhotoSolveError.noApiKey }
+        let asked = question.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !asked.isEmpty else {
+            throw PhotoSolveError.badResponse("追问内容为空")
+        }
+        let modelId = model.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+            ? defaultModel(for: provider)
+            : model.trimmingCharacters(in: .whitespacesAndNewlines)
+        if key == mockSentinelKey {
+            try await Task.sleep(nanoseconds: 600_000_000)
+            return PhotoSolveResult(
+                question: originalQuestion,
+                subject: "追问",
+                analysis: "针对你的追问「\(asked)」：回到原题条件，逐步核对每一步的依据。",
+                solutionSteps: [
+                    "第1步：先定位追问涉及的原题条件与此前结论「\(previousConclusion)」，确认没有漏用条件。",
+                    "第2步：按高考答题卡标准重走关键一步，公式写成 $\\frac{1}{2}$ 这类上下结构，写清定理或公式依据。",
+                    "第3步：把追问的结论与原题答案对照，确认一致后再下结论。"
+                ],
+                conclusion: "追问「\(asked)」已解答：关键在核对条件与依据，结论与此前答案一致。",
+                scorePoints: ["得分点1：定位追问对应的条件与依据"],
+                pitfalls: ["易错点1：只记结论不核对条件适用范围"])
+        }
+        let composed = """
+        原题题干：\(originalQuestion)
+        此前的结论：\(previousConclusion)
+        学生追问：\(asked)
+        请只针对追问讲解：question 字段填原题题干，analysis 说明追问卡点，
+        solution_steps 给追问的完整解答步骤，conclusion 给追问的直接回答，
+        score_points 与 pitfalls 围绕追问填写。公式仍一律 $...$ LaTeX、分数用 \\frac 禁斜杠。
+        """
+        let content = try await callChatAPI(provider: provider, model: modelId,
+                                            apiKey: key, ocrText: composed,
+                                            imageBase64: nil)
+        let result = PhotoSolveResult.fromModelText(content)
+        guard !isTruncatedJSON(content) else {
+            throw PhotoSolveError.badResponse("返回内容不完整（JSON 被截断）")
+        }
         guard !result.isEmpty else {
             throw PhotoSolveError.badResponse("返回内容为空或格式异常")
         }
