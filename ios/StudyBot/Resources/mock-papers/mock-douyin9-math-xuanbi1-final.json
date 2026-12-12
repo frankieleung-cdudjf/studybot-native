@@ -1,0 +1,406 @@
+{
+ "answerNote": "原卷无参考答案，全部为独立求解自制答案。页码确认：f3为第1页（1-6题），f5为第3页（12-17题），f2为第4页（18-19题）；第2页缺失（去重后f12与f5重复），故第7-11题（单选7-8、多选9-11）跳过未入库、不编造。已入库1-6、12-19共14题。解答题分值按19题卷通行分配：15题13分、16-17题各15分、18-19题各17分（合计77分，与卷面一致）。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin9-math-xuanbi1-final",
+  "province": "全国（期末供题训练）",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "斜率 $k=-3\\tan\\dfrac{\\pi}{6}=-3\\cdot\\dfrac{\\sqrt3}{3}=-\\sqrt3$。设倾斜角为 $\\alpha\\in[0,\\pi)$，则 $\\tan\\alpha=-\\sqrt3$，故 $\\alpha=\\dfrac{2\\pi}{3}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "倾斜角与斜率的概念",
+    "直线方程的选择与求法"
+   ],
+   "id": "mock-douyin9-math-xuanbi1-final-1",
+   "no": "1",
+   "options": [
+    "A. $\\dfrac{2\\pi}{3}$",
+    "B. $\\dfrac{\\pi}{3}$",
+    "C. $\\dfrac{5\\pi}{6}$",
+    "D. $\\dfrac{\\pi}{6}$"
+   ],
+   "paperId": "mock-douyin9-math-xuanbi1-final",
+   "province": "全国（期末供题训练）",
+   "score": 5,
+   "source": "抖音第九批数学卷1（2025-2026学年度第一学期高二数学期末供题训练，人教版选择性必修一、数列）第1页",
+   "stem": "直线 $y=-3x\\tan\\dfrac{\\pi}{6}+13$ 的倾斜角为",
+   "subject": "数学",
+   "tags": [
+    "直线倾斜角",
+    "直线斜率",
+    "特殊角三角函数值"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由等比数列性质 $a_7^2=a_6a_8=64$，且各项为正，得 $a_7=8$。由等差中项 $2\\cdot\\dfrac{a_{10}}{3}=a_7+10=18$，得 $a_{10}=27$。设公比为 $q$，则 $q^3=\\dfrac{a_{10}}{a_7}=\\dfrac{27}{8}$，$q=\\dfrac32$，故 $a_9=a_7q^2=8\\cdot\\dfrac94=18$。",
+   "answer": "C",
+   "checkpointTags": [
+    "等差中项与等差数列的性质",
+    "等比中项与等比数列的性质",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-douyin9-math-xuanbi1-final-2",
+   "no": "2",
+   "options": [
+    "A. $\\dfrac{81}{2}$",
+    "B. $\\dfrac{32}{9}$",
+    "C. $18$",
+    "D. $24$"
+   ],
+   "paperId": "mock-douyin9-math-xuanbi1-final",
+   "province": "全国（期末供题训练）",
+   "score": 5,
+   "source": "抖音第九批数学卷1（2025-2026学年度第一学期高二数学期末供题训练，人教版选择性必修一、数列）第1页",
+   "stem": "在正项等比数列 $\\{a_n\\}$ 中，$a_6a_8=64$，且 $a_7,\\dfrac{a_{10}}{3},10$ 成等差数列，则 $a_9$ 的值为",
+   "subject": "数学",
+   "tags": [
+    "等比数列性质",
+    "等差中项",
+    "公比求解",
+    "正项数列"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$C_1:(x-1)^2+(y+2)^2=9$，圆心 $(1,-2)$、半径 $r_1=3$；$C_2:(x+3)^2+(y-4)^2=25$，圆心 $(-3,4)$、半径 $r_2=5$。圆心距 $d=\\sqrt{(1+3)^2+(-2-4)^2}=\\sqrt{52}=2\\sqrt{13}$。因 $|r_2-r_1|=2<d<8=r_1+r_2$，两圆相交，故公切线有 $2$ 条。",
+   "answer": "B",
+   "checkpointTags": [
+    "圆的标准方程",
+    "直线与椭圆的位置关系初步",
+    "直线与圆的位置关系判断"
+   ],
+   "id": "mock-douyin9-math-xuanbi1-final-3",
+   "no": "3",
+   "options": [
+    "A. $1$ 条",
+    "B. $2$ 条",
+    "C. $3$ 条",
+    "D. $4$ 条"
+   ],
+   "paperId": "mock-douyin9-math-xuanbi1-final",
+   "province": "全国（期末供题训练）",
+   "score": 5,
+   "source": "抖音第九批数学卷1（2025-2026学年度第一学期高二数学期末供题训练，人教版选择性必修一、数列）第1页",
+   "stem": "设圆 $C_1:x^2+y^2-2x+4y=4$，圆 $C_2:x^2+y^2+6x-8y=0$，则圆 $C_1,C_2$ 的公切线有",
+   "subject": "数学",
+   "tags": [
+    "圆的标准方程",
+    "两圆位置关系",
+    "公切线条数",
+    "圆心距"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\overrightarrow{OM}=\\dfrac12(\\overrightarrow{OB}+\\overrightarrow{OC})$，故 $\\overrightarrow{ON}=\\dfrac12\\overrightarrow{OM}=\\dfrac14\\overrightarrow{OB}+\\dfrac14\\overrightarrow{OC}$。于是 $\\overrightarrow{AN}=\\overrightarrow{ON}-\\overrightarrow{OA}=-\\overrightarrow{OA}+\\dfrac14\\overrightarrow{OB}+\\dfrac14\\overrightarrow{OC}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "空间向量的概念与线性运算",
+    "空间向量运算的综合",
+    "空间向量的坐标运算"
+   ],
+   "id": "mock-douyin9-math-xuanbi1-final-4",
+   "no": "4",
+   "options": [
+    "A. $\\overrightarrow{OA}+\\dfrac14\\overrightarrow{OB}-\\dfrac14\\overrightarrow{OC}$",
+    "B. $\\overrightarrow{OA}-\\dfrac34\\overrightarrow{OB}+\\dfrac34\\overrightarrow{OC}$",
+    "C. $-\\overrightarrow{OA}-\\dfrac34\\overrightarrow{OB}+\\dfrac34\\overrightarrow{OC}$",
+    "D. $-\\overrightarrow{OA}+\\dfrac14\\overrightarrow{OB}+\\dfrac14\\overrightarrow{OC}$"
+   ],
+   "paperId": "mock-douyin9-math-xuanbi1-final",
+   "province": "全国（期末供题训练）",
+   "score": 5,
+   "source": "抖音第九批数学卷1（2025-2026学年度第一学期高二数学期末供题训练，人教版选择性必修一、数列）第1页",
+   "stem": "$M$ 是四面体 $OABC$ 的棱 $BC$ 的中点，点 $N$ 在线段 $OM$ 上，且 $ON=\\dfrac12OM$，用向量 $\\overrightarrow{OA},\\overrightarrow{OB},\\overrightarrow{OC}$ 表示 $\\overrightarrow{AN}$，则 $\\overrightarrow{AN}=$",
+   "subject": "数学",
+   "tags": [
+    "空间向量线性运算",
+    "中点向量公式",
+    "四面体向量表示"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "方程表示焦点在 $x$ 轴上的椭圆，当且仅当 $m>4-m>0$，即 $2<m<4$。区间 $(2,3)$ 是 $(2,4)$ 的真子集，故“$2<m<3$”是其充分不必要条件。",
+   "answer": "A",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "充分条件、必要条件与充要条件的概念",
+    "充分、必要条件与集合包含的对应"
+   ],
+   "id": "mock-douyin9-math-xuanbi1-final-5",
+   "no": "5",
+   "options": [
+    "A. 充分不必要条件",
+    "B. 必要不充分条件",
+    "C. 充要条件",
+    "D. 既不充分也不必要条件"
+   ],
+   "paperId": "mock-douyin9-math-xuanbi1-final",
+   "province": "全国（期末供题训练）",
+   "score": 5,
+   "source": "抖音第九批数学卷1（2025-2026学年度第一学期高二数学期末供题训练，人教版选择性必修一、数列）第1页",
+   "stem": "“$2<m<3$”是“方程 $\\dfrac{x^2}{m}+\\dfrac{y^2}{4-m}=1$ 表示焦点在 $x$ 轴上的椭圆”的",
+   "subject": "数学",
+   "tags": [
+    "椭圆标准方程",
+    "焦点位置判断",
+    "充分必要条件"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设公比为 $q>0$，由 $1+q+q^2=7$ 得 $q=2$（$q=-3$ 舍去），故 $a_n=2^{n-1}$。$\\sqrt{a_ma_n}=2^{\\frac{m+n-2}{2}}=4$，得 $m+n=6$。$m,n$ 为正整数，逐一取 $(m,n)=(1,5),(2,4),(3,3),(4,2),(5,1)$，$\\dfrac1m+\\dfrac9n$ 依次为 $\\dfrac{14}{5},\\dfrac{11}{4},\\dfrac{10}{3},\\dfrac{19}{4},\\dfrac{46}{5}$，最小值为 $\\dfrac{11}{4}$（注意基本不等式等号在 $n=3m$ 即 $m=\\dfrac32$ 时取得，不满足整数条件）。",
+   "answer": "D",
+   "checkpointTags": [
+    "指数方程与指数不等式",
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "基本不等式求最值的综合应用"
+   ],
+   "id": "mock-douyin9-math-xuanbi1-final-6",
+   "no": "6",
+   "options": [
+    "A. $\\dfrac23$",
+    "B. $\\dfrac43$",
+    "C. $\\dfrac83$",
+    "D. $\\dfrac{11}{4}$"
+   ],
+   "paperId": "mock-douyin9-math-xuanbi1-final",
+   "province": "全国（期末供题训练）",
+   "score": 5,
+   "source": "抖音第九批数学卷1（2025-2026学年度第一学期高二数学期末供题训练，人教版选择性必修一、数列）第1页",
+   "stem": "在正项等比数列 $\\{a_n\\}$ 中，$a_1=1$，前三项的和为 $7$，若存在 $m,n\\in\\mathbf N^*$ 使得 $\\sqrt{a_ma_n}=4a_1$，则 $\\dfrac1m+\\dfrac9n$ 的最小值为",
+   "subject": "数学",
+   "tags": [
+    "等比数列通项",
+    "指数方程",
+    "整数条件最值",
+    "基本不等式等号条件"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\dfrac{a_{n+1}}{a_n}=\\dfrac{2(n+1)}{n}$。累乘得 $\\dfrac{a_n}{a_1}=∏(k=1→n−1)\\dfrac{2(k+1)}{k}=2^{\\,n-1}\\cdot n$，又 $a_1=1$，故 $a_n=n\\cdot2^{\\,n-1}$。",
+   "answer": "$n\\cdot2^{\\,n-1}$",
+   "checkpointTags": [
+    "等比数列的定义与通项公式",
+    "等差数列的定义与通项公式",
+    "数列的概念与通项公式"
+   ],
+   "id": "mock-douyin9-math-xuanbi1-final-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-douyin9-math-xuanbi1-final",
+   "province": "全国（期末供题训练）",
+   "score": 5,
+   "source": "抖音第九批数学卷1（2025-2026学年度第一学期高二数学期末供题训练，人教版选择性必修一、数列）第3页",
+   "stem": "已知数列 $\\{a_n\\}$ 满足 $a_1=1$，$na_{n+1}=2(n+1)a_n$，则 $\\{a_n\\}$ 的通项公式 $a_n=$ ________。",
+   "subject": "数学",
+   "tags": [
+    "递推数列",
+    "累乘法",
+    "通项公式"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\overrightarrow{AP}=(-1,-2,4)$。点到平面的距离 $d=\\dfrac{|\\overrightarrow{AP}\\cdot\\vec n|}{|\\vec n|}=\\dfrac{|2+4+4|}{\\sqrt{4+4+1}}=\\dfrac{10}{3}$。",
+   "answer": "$\\dfrac{10}{3}$",
+   "checkpointTags": [
+    "空间向量的数量积",
+    "点到平面的距离",
+    "二面角的平面角与法向量夹角的辨析"
+   ],
+   "id": "mock-douyin9-math-xuanbi1-final-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin9-math-xuanbi1-final",
+   "province": "全国（期末供题训练）",
+   "score": 5,
+   "source": "抖音第九批数学卷1（2025-2026学年度第一学期高二数学期末供题训练，人教版选择性必修一、数列）第3页",
+   "stem": "已知平面 $\\alpha$ 的一个法向量 $\\vec n=(-2,-2,1)$，点 $A(-1,3,0)$ 在 $\\alpha$ 内，则平面外一点 $P(-2,1,4)$ 到 $\\alpha$ 的距离为 ________。",
+   "subject": "数学",
+   "tags": [
+    "空间向量数量积",
+    "平面法向量",
+    "点到平面距离"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$F(1,0)$，圆 $E:(x-5)^2+y^2=4$。取 $D(4,0)$。设 $Q(x,y)$ 在圆上，则 $x^2+y^2=10x-21$，于是 $|QF|^2=(x-1)^2+y^2=8x-20$，$|QD|^2=(x-4)^2+y^2=2x-5$，故 $|QF|^2=4|QD|^2$，即 $|QF|=2|QD|$。于是 $2|PQ|+|QF|=2(|PQ|+|QD|)\\ge2|PD|$。设 $P(x,y)$，$y^2=4x$，则 $|PD|^2=(x-4)^2+4x=x^2-4x+16=(x-2)^2+12\\ge12$，故原式 $\\ge4\\sqrt3$。当 $P(2,2\\sqrt2)$（或 $(2,-2\\sqrt2)$）且 $Q$ 为线段 $PD$ 与圆 $E$ 的交点时等号成立（$D$ 在圆内，线段 $PD$ 必与圆相交），最小值为 $4\\sqrt3$。",
+   "answer": "$4\\sqrt3$",
+   "checkpointTags": [
+    "解三角形中的范围与最值问题",
+    "直线与圆的最值问题（距离、斜率、截面积）",
+    "圆的方程含参问题"
+   ],
+   "id": "mock-douyin9-math-xuanbi1-final-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-douyin9-math-xuanbi1-final",
+   "province": "全国（期末供题训练）",
+   "score": 5,
+   "source": "抖音第九批数学卷1（2025-2026学年度第一学期高二数学期末供题训练，人教版选择性必修一、数列）第3页",
+   "stem": "已知点 $P,Q$ 分别是抛物线 $C:y^2=4x$ 和圆 $E:x^2+y^2-10x+21=0$ 上的动点，若抛物线 $C$ 的焦点为 $F$，则 $2|PQ|+|QF|$ 的最小值为 ________。",
+   "subject": "数学",
+   "tags": [
+    "抛物线焦点",
+    "圆的方程",
+    "距离转化",
+    "三角形不等式",
+    "最值问题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）点 $(a_{n+1},a_n)$ 在直线上，故 $a_{n+1}-a_n-2=0$，即 $a_{n+1}-a_n=2$，$\\{a_n\\}$ 是公差为 $2$ 的等差数列。由 $a_2=5$ 得 $a_1=3$，故 $a_n=3+2(n-1)=2n+1$。（2）$S_n=\\dfrac{n(3+2n+1)}{2}=n(n+2)$，故 $b_n=\\dfrac{1}{n(n+2)-n}=\\dfrac{1}{n(n+1)}=\\dfrac1n-\\dfrac1{n+1}$。裂项相消得 $T_n=\\left(1-\\dfrac12\\right)+\\left(\\dfrac12-\\dfrac13\\right)+\\cdots+\\left(\\dfrac1n-\\dfrac1{n+1}\\right)=1-\\dfrac1{n+1}=\\dfrac{n}{n+1}$。",
+   "answer": "（1）$a_n=2n+1$；（2）$T_n=\\dfrac{n}{n+1}$",
+   "checkpointTags": [
+    "裂项相消法",
+    "等差数列前 n 项和的最值",
+    "等差数列的定义与通项公式"
+   ],
+   "id": "mock-douyin9-math-xuanbi1-final-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin9-math-xuanbi1-final",
+   "province": "全国（期末供题训练）",
+   "score": 13,
+   "source": "抖音第九批数学卷1（2025-2026学年度第一学期高二数学期末供题训练，人教版选择性必修一、数列）第3页",
+   "stem": "在数列 $\\{a_n\\}$ 中，$a_2=5$，点 $(a_{n+1},a_n)\\ (n\\in\\mathbf N^*)$ 在直线 $x-y-2=0$ 上。（1）求 $\\{a_n\\}$ 的通项公式；（2）记 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，且 $b_n=\\dfrac{1}{S_n-n}$，求数列 $\\{b_n\\}$ 的前 $n$ 项和 $T_n$。",
+   "subject": "数学",
+   "tags": [
+    "等差数列通项",
+    "等差数列前n项和",
+    "裂项相消法"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "圆 $M:(x-1)^2+(y-2)^2=4$。（1）过 $P(0,4)$ 的竖直线 $x=0$ 与圆心距离为 $1\\ne2$，不是切线，故切线斜率存在，设为 $y=kx+4$，即 $kx-y+4=0$。由圆心到切线距离等于半径，$\\dfrac{|k-2+4|}{\\sqrt{k^2+1}}=2$，整理得 $3k^2-4k=0$，两切线斜率为 $k_1=0,k_2=\\dfrac43$，斜率之和为 $\\dfrac43$。（2）设圆心到直线 $l$ 的距离为 $d$，由弦长公式 $\\left(\\dfrac{|AB|}{2}\\right)^2+d^2=2^2$，得 $3+d^2=4$，$d=1$。若 $l$ 为竖直线 $x=0$，圆心到其距离为 $1$，符合题意。若 $l$ 斜率存在，设 $y=kx-1$，即 $kx-y-1=0$，由 $\\dfrac{|k-2-1|}{\\sqrt{k^2+1}}=1$ 得 $(k-3)^2=k^2+1$，解得 $k=\\dfrac43$，直线为 $y=\\dfrac43x-1$。故 $l$ 的方程为 $x=0$ 或 $4x-3y-3=0$。",
+   "answer": "（1）$\\dfrac43$；（2）$x=0$ 或 $4x-3y-3=0$",
+   "checkpointTags": [
+    "圆的切线问题",
+    "圆的弦长问题（几何法与弦长公式）",
+    "两点间距离与点到直线的距离"
+   ],
+   "id": "mock-douyin9-math-xuanbi1-final-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-douyin9-math-xuanbi1-final",
+   "province": "全国（期末供题训练）",
+   "score": 15,
+   "source": "抖音第九批数学卷1（2025-2026学年度第一学期高二数学期末供题训练，人教版选择性必修一、数列）第3页",
+   "stem": "在平面直角坐标系中，圆 $M$ 的圆心为 $(1,2)$，半径为 $2$。（1）过点 $P(0,4)$ 作圆 $M$ 的两条切线，求这两条切线的斜率之和；（2）若过点 $(0,-1)$ 的直线 $l$ 与圆 $M$ 相交于 $A,B$ 两点，且 $|AB|=2\\sqrt3$，求直线 $l$ 的方程。",
+   "subject": "数学",
+   "tags": [
+    "圆的切线",
+    "点到直线距离",
+    "弦长公式",
+    "直线方程分类讨论"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$n=1$ 时 $2a_1=3a_1-4$，得 $a_1=4$。$n\\ge2$ 时 $2S_{n-1}=3a_{n-1}+2(n-1)-6$，与原式相减得 $2a_n=3a_n-3a_{n-1}+2$，即 $a_n=3a_{n-1}-2$，故 $a_n-1=3(a_{n-1}-1)$。又 $a_1-1=3\\ne0$，所以 $\\{a_n-1\\}$ 是首项为 $3$、公比为 $3$ 的等比数列，$a_n-1=3^n$，$a_n=3^n+1$。（2）注意 $4a_n-2=4\\cdot3^n+2=a_n+a_{n+1}$，故 $b_n=(-1)^n\\left(\\dfrac1{a_n}+\\dfrac1{a_{n+1}}\\right)$。①$T_{2n}=-\\left(\\dfrac1{a_1}+\\dfrac1{a_2}\\right)+\\left(\\dfrac1{a_2}+\\dfrac1{a_3}\\right)-\\cdots+\\left(\\dfrac1{a_{2n}}+\\dfrac1{a_{2n+1}}\\right)=-\\dfrac1{a_1}+\\dfrac1{a_{2n+1}}=-\\dfrac14+\\dfrac{1}{3^{2n+1}+1}$。②当 $n$ 为偶数时，由①$T_n=-\\dfrac14+\\dfrac{1}{3^{n+1}+1}>-\\dfrac14$；当 $n$ 为奇数时，同理裂项得 $T_n=-\\dfrac1{a_1}-\\dfrac1{a_{n+1}}=-\\dfrac14-\\dfrac{1}{3^{n+1}+1}$，随 $n$ 增大而增大，最小值在 $n=1$ 时取得，$T_1=-\\dfrac14-\\dfrac1{10}=-\\dfrac7{20}$。故 $\\{T_n\\}$ 的最小值为 $-\\dfrac7{20}$，$\\lambda\\le T_n$ 对一切 $n$ 成立当且仅当 $\\lambda\\le-\\dfrac7{20}$。",
+   "answer": "（1）$a_n=3^n+1$；（2）①$T_{2n}=-\\dfrac14+\\dfrac{1}{3^{2n+1}+1}$；②$\\lambda\\le-\\dfrac{7}{20}$",
+   "checkpointTags": [
+    "裂项相消法",
+    "等比数列的判定与证明",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-douyin9-math-xuanbi1-final-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-douyin9-math-xuanbi1-final",
+   "province": "全国（期末供题训练）",
+   "score": 15,
+   "source": "抖音第九批数学卷1（2025-2026学年度第一学期高二数学期末供题训练，人教版选择性必修一、数列）第3页",
+   "stem": "已知数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，且 $2S_n=3a_n+2n-6$。（1）证明：$\\{a_n-1\\}$ 是等比数列，并求 $\\{a_n\\}$ 的通项公式；（2）记 $b_n=\\dfrac{(-1)^n(4a_n-2)}{a_na_{n+1}}$，记数列 $\\{b_n\\}$ 的前 $n$ 项和为 $T_n$。①求 $T_{2n}$；②对 $\\forall n\\in\\mathbf N^*$，都有 $\\lambda\\le T_n$ 成立，求 $\\lambda$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "由Sn求an",
+    "等比数列证明",
+    "裂项相消法",
+    "数列恒成立与最值",
+    "奇偶分类讨论"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "由题意 $\\angle BAC=90^\\circ$，$AB=AC=2$；$\\triangle ACK$ 中 $CK=CA=2$，$\\angle KAC=30^\\circ$，$\\angle ACK=120^\\circ$，$AK=2\\sqrt3$。（1）（i）过 $K$ 作 $KH\\perp$ 直线 $AC$ 于 $H$，则 $AH=AK\\cos30^\\circ=3$，$KH=AK\\sin30^\\circ=\\sqrt3$。因平面 $KAC\\perp$ 平面 $ABC$，交线为 $AC$，且 $KH$ 在平面 $KAC$ 内、$KH\\perp AC$，故 $KH\\perp$ 平面 $ABC$，从而 $KH\\perp AB$。又 $AB\\perp AC$，$AC$ 与 $KH$ 相交于 $H$，故 $AB\\perp$ 平面 $KHC$，于是 $KC\\perp AB$。（ii）以 $A$ 为原点、$AC,AB$ 及过 $A$ 且垂直于平面 $ABC$ 的直线为坐标轴建系，则 $A(0,0,0),C(2,0,0),B(0,2,0),H(3,0,0),K(3,0,\\sqrt3)$。重心 $G\\left(\\dfrac{0+2+3}{3},0,\\dfrac{\\sqrt3}{3}\\right)=\\left(\\dfrac53,0,\\dfrac{\\sqrt3}{3}\\right)$，$\\overrightarrow{BG}=\\left(\\dfrac53,-2,\\dfrac{\\sqrt3}{3}\\right)$，$|\\overrightarrow{BG}|=\\sqrt{\\dfrac{25}{9}+4+\\dfrac13}=\\dfrac83$。平面 $ABC$ 的一个法向量为 $(0,0,1)$，设 $BG$ 与平面 $ABC$ 所成角为 $\\theta$，则 $\\sin\\theta=\\dfrac{|\\overrightarrow{BG}\\cdot(0,0,1)|}{|\\overrightarrow{BG}|}=\\dfrac{\\sqrt3/3}{8/3}=\\dfrac{\\sqrt3}{8}$。（2）翻折过程中 $H(3,0,0)$ 在直线 $AC$ 上位置不变，$KH=\\sqrt3$ 且 $KH\\perp AC$。仍用上述坐标系，设 $K(3,t,s)$，其中 $t^2+s^2=3$，$t\\in[-\\sqrt3,\\sqrt3]$。则 $\\overrightarrow{CK}=(1,t,s)$，$|\\overrightarrow{CK}|=2$。记 $\\vec u=\\dfrac12\\overrightarrow{CK}$ 为棱 $CK$ 方向的单位向量，$\\overrightarrow{CA}=(-2,0,0)$，$\\overrightarrow{CB}=(-2,2,0)$。二面角 $A-CK-B$ 的平面角的余弦值等于 $\\overrightarrow{CA},\\overrightarrow{CB}$ 在垂直于 $\\vec u$ 方向上的分量夹角的余弦值：分子为 $\\overrightarrow{CA}\\cdot\\overrightarrow{CB}-(\\overrightarrow{CA}\\cdot\\vec u)(\\overrightarrow{CB}\\cdot\\vec u)=4-(-1)(t-1)=3+t$；两分量的模分别为 $\\sqrt{|\\overrightarrow{CA}|^2-(\\overrightarrow{CA}\\cdot\\vec u)^2}=\\sqrt3$ 与 $\\sqrt{|\\overrightarrow{CB}|^2-(\\overrightarrow{CB}\\cdot\\vec u)^2}=\\sqrt{8-(t-1)^2}=\\sqrt{7+2t-t^2}$。故 $\\cos\\varphi=\\dfrac{3+t}{\\sqrt3\\sqrt{7+2t-t^2}}$。其平方为 $\\dfrac{(3+t)^2}{3(7+2t-t^2)}$；求导可知它在 $t=-1$ 处取得最小值（导数符号由 $t+1$ 决定：$t<-1$ 时递减，$t>-1$ 时递增），此时 $\\cos\\varphi=\\dfrac{2}{\\sqrt3\\cdot\\sqrt{7-2-1}}=\\dfrac{2}{3\\sqrt2}=\\dfrac{\\sqrt2}{3}$。故二面角 $A-CK-B$ 余弦值的最小值为 $\\dfrac{\\sqrt2}{3}$。",
+   "answer": "（1）（ii）$\\dfrac{\\sqrt3}{8}$；（2）最小值 $\\dfrac{\\sqrt2}{3}$",
+   "checkpointTags": [
+    "二面角的概念与作法初步",
+    "二面角的平面角与法向量夹角的辨析",
+    "二面角的向量求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><g fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M60 60 L150 60 L60 150 Z\"/><path d=\"M60 60 L205 20 L150 60\"/><path d=\"M250 75 L320 75 L250 155 Z\"/><path d=\"M250 75 L320 25 L320 75 M250 155 L320 25\"/><path d=\"M250 75 L320 75\" stroke-dasharray=\"5 4\"/></g><g font-size=\"15\" fill=\"#222\"><text x=\"42\" y=\"62\">A</text><text x=\"52\" y=\"170\">B</text><text x=\"153\" y=\"64\">C</text><text x=\"207\" y=\"22\">D</text><text x=\"232\" y=\"77\">A</text><text x=\"242\" y=\"173\">B</text><text x=\"323\" y=\"79\">C</text><text x=\"323\" y=\"27\">K</text><text x=\"105\" y=\"192\">图1</text><text x=\"278\" y=\"192\">图2</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><g fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M60 60 L150 60 L60 150 Z\"/><path d=\"M60 60 L205 20 L150 60\"/><path d=\"M250 75 L320 75 L250 155 Z\"/><path d=\"M250 75 L320 25 L320 75 M250 155 L320 25\"/><path d=\"M250 75 L320 75\" stroke-dasharray=\"5 4\"/></g><g font-size=\"15\" fill=\"#222\"><text x=\"42\" y=\"62\">A</text><text x=\"52\" y=\"170\">B</text><text x=\"153\" y=\"64\">C</text><text x=\"207\" y=\"22\">D</text><text x=\"232\" y=\"77\">A</text><text x=\"242\" y=\"173\">B</text><text x=\"323\" y=\"79\">C</text><text x=\"323\" y=\"27\">K</text><text x=\"105\" y=\"192\">图1</text><text x=\"278\" y=\"192\">图2</text></g></svg>",
+   "id": "mock-douyin9-math-xuanbi1-final-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-douyin9-math-xuanbi1-final",
+   "province": "全国（期末供题训练）",
+   "score": 17,
+   "source": "抖音第九批数学卷1（2025-2026学年度第一学期高二数学期末供题训练，人教版选择性必修一、数列）第4页",
+   "stem": "平面内沿着等腰直角 $\\triangle ABC$ 的腰 $AC$ 作底角 $\\angle CAD=30^\\circ$ 的等腰 $\\triangle ACD$，$AC=2$，如图1（图1中 $\\angle A=90^\\circ$，$AB=AC$，$D$ 与 $B$ 分居直线 $AC$ 两侧，$CD=AC$，$\\angle ACD=120^\\circ$）。将 $\\triangle ACD$ 沿 $AC$ 翻折至 $\\triangle ACK$，如图2。（1）当平面 $KAC\\perp$ 平面 $ABC$ 时，（i）证明：$KC\\perp AB$；（ii）若 $G$ 是 $\\triangle ACK$ 的重心，求 $BG$ 与平面 $ABC$ 所成角的正弦值。（2）求二面角 $A-CK-B$ 的余弦值的最小值。",
+   "subject": "数学",
+   "tags": [
+    "翻折问题",
+    "面面垂直性质",
+    "线面角",
+    "重心坐标",
+    "二面角"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）椭圆过 $A(-2,0)$ 得 $a=2$；离心率 $\\dfrac ca=\\dfrac{\\sqrt3}{2}$ 得 $c=\\sqrt3$，故 $b^2=a^2-c^2=1$，椭圆方程为 $\\dfrac{x^2}{4}+y^2=1$。（2）先设 $l$ 斜率存在，$l:y=kx+m\\ (m\\ne0)$，$P(x_1,y_1),Q(x_2,y_2)$。代入椭圆得 $(1+4k^2)x^2+8kmx+4m^2-4=0$，故 $x_1+x_2=-\\dfrac{8km}{1+4k^2}$，$x_1x_2=\\dfrac{4(m^2-1)}{1+4k^2}$，且 $y_1y_2=k^2x_1x_2+km(x_1+x_2)+m^2$。由 $AP\\perp AQ$ 得 $\\overrightarrow{AP}\\cdot\\overrightarrow{AQ}=(x_1+2)(x_2+2)+y_1y_2=0$，代入整理得 $\\dfrac{(2k-m)(6k-5m)}{1+4k^2}=0$。若 $m=2k$，则 $l$ 过 $A$，$P,Q$ 之一为 $A$，$AP\\perp AQ$ 无意义，舍去；故 $m=\\dfrac65k$，$l:y=k\\left(x+\\dfrac65\\right)$，过定点 $\\left(-\\dfrac65,0\\right)$。若 $l$ 斜率不存在，设 $l:x=m$，则 $P,Q$ 关于 $x$ 轴对称，$y_1^2=1-\\dfrac{m^2}{4}$，由 $\\overrightarrow{AP}\\cdot\\overrightarrow{AQ}=(m+2)^2-y_1^2=0$ 得 $5m^2+16m+12=0$，解得 $m=-2$（$l$ 过 $A$，舍去）或 $m=-\\dfrac65$，仍过定点 $\\left(-\\dfrac65,0\\right)$。综上 $l$ 经过定点 $\\left(-\\dfrac65,0\\right)$。（3）$k_2$ 存在说明 $l$ 斜率存在，设 $l:y=kx+m\\ (m\\ne0)$，$k_2=k$；$k_1,k_3$ 存在说明 $x_1x_2\\ne0$。由（2）的韦达定理结果可算得 $y_1y_2=\\dfrac{m^2-4k^2}{1+4k^2}$（代入化简），故 $k_1k_3=\\dfrac{y_1y_2}{x_1x_2}=\\dfrac{m^2-4k^2}{4(m^2-1)}$。由 $k^2=k_1k_3$ 得 $4k^2(m^2-1)=m^2-4k^2$，即 $m^2=4k^2m^2$，因 $m\\ne0$ 得 $k^2=\\dfrac14$。此时 $(x_1-x_2)^2=(x_1+x_2)^2-4x_1x_2=8-4m^2$，$l$ 与椭圆交于两点要求 $m^2<2$，且 $x_1x_2\\ne0$ 要求 $m^2\\ne1$。$\\triangle OPQ$ 的面积 $S=\\dfrac12\\cdot\\dfrac{|m|}{\\sqrt{k^2+1}}\\cdot\\sqrt{1+k^2}\\,|x_1-x_2|=\\dfrac12|m|\\sqrt{8-4m^2}=|m|\\sqrt{2-m^2}$。记 $u=m^2\\in(0,2)$ 且 $u\\ne1$，则 $S^2=u(2-u)=1-(u-1)^2\\in(0,1)$，故 $S\\in(0,1)$，即 $\\triangle OPQ$ 面积的取值范围为 $(0,1)$。",
+   "answer": "（1）$\\dfrac{x^2}{4}+y^2=1$；（2）定点 $\\left(-\\dfrac65,0\\right)$；（3）$(0,1)$",
+   "checkpointTags": [
+    "定点问题",
+    "圆的标准方程",
+    "直线与圆锥曲线联立与韦达定理"
+   ],
+   "id": "mock-douyin9-math-xuanbi1-final-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-douyin9-math-xuanbi1-final",
+   "province": "全国（期末供题训练）",
+   "score": 17,
+   "source": "抖音第九批数学卷1（2025-2026学年度第一学期高二数学期末供题训练，人教版选择性必修一、数列）第4页",
+   "stem": "已知椭圆的标准方程为 $\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\ (a>b>0)$，离心率为 $\\dfrac{\\sqrt3}{2}$ 且过点 $A(-2,0)$，直线 $l$ 与椭圆交于 $P,Q$ 两点且不过原点。（1）求椭圆的标准方程；（2）若 $AP\\perp AQ$，求证：直线 $l$ 经过定点，并求出定点的坐标；（3）若直线 $OP,PQ,OQ$ 的斜率分别为 $k_1,k_2,k_3$，且 $k_2^2=k_1k_3$，求 $\\triangle OPQ$ 面积的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "椭圆标准方程",
+    "离心率",
+    "直线与椭圆位置关系",
+    "韦达定理",
+    "定点问题"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

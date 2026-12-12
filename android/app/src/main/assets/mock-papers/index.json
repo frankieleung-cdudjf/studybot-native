@@ -1,5 +1,5 @@
 {
- "batch": "小红书第15批先行OCR入库（2026-12-13，英语收网数理优先）新增7套/118题（数学100、物理18、化学0、生物0；终查重剔除0题，双验闸门：独立复算+原答案对照，印刷缺失/遮挡/缺页跳过明示（统计基础第19题、计数原理19题），无答案自制参考答案，图依赖题figure_audit --gate通过）；逐张OCR+逐题多标签。累计967套、结构化960套/13274题，距25000差11726道。三镜像已同步。语文/地理零新增。",
+ "batch": "抖音第九批合入（2026-12-13，Victoria明确同意）新增5套/82题（生物25、化学15、数学25、物理17；终查重剔除0题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计972套、结构化965套/13356题，距25000差11644道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -29796,24 +29796,179 @@
    "title": "物理必修一第一章运动的描述单元测试卷",
    "totalScore": 100,
    "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "沈阳高二生物期末卷（抖音第九批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-douyin9-bio-shenyang-g2-final",
+   "note": "抖音第九批合入（双验闸门，终查重后入库25题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "沈阳高二生物期末卷（抖音第九批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "辽宁沈阳",
+   "questionCount": 25,
+   "structure": {
+    "objective": 20,
+    "subjective": 5
+   },
+   "structuredFile": "mock-douyin9-bio-shenyang-g2-final.json",
+   "subject": "生物",
+   "title": "沈阳高二生物期末卷（抖音第九批）",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高二化学期末复习卷7（抖音第九批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-douyin9-chem-g2-review7",
+   "note": "抖音第九批合入（双验闸门，终查重后入库15题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高二化学期末复习卷7（抖音第九批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（期末复习）",
+   "questionCount": 15,
+   "structure": {
+    "objective": 14,
+    "subjective": 1
+   },
+   "structuredFile": "mock-douyin9-chem-g2-review7.json",
+   "subject": "化学",
+   "title": "高二化学期末复习卷7（抖音第九批）",
+   "totalScore": 57,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2025-2026学年度唐山市高二年级第一学期期末考试数学（抖音第九批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-douyin9-math-tangshan-g2-final",
+   "note": "抖音第九批合入（双验闸门，终查重后入库11题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2025-2026学年度唐山市高二年级第一学期期末考试数学（抖音第九批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "河北唐山",
+   "questionCount": 11,
+   "structure": {
+    "objective": 6,
+    "subjective": 5
+   },
+   "structuredFile": "mock-douyin9-math-tangshan-g2-final.json",
+   "subject": "数学",
+   "title": "2025-2026学年度唐山市高二年级第一学期期末考试数学（抖音第九批）",
+   "totalScore": 107,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高二数学选必一期末供题训练卷（抖音第九批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-douyin9-math-xuanbi1-final",
+   "note": "抖音第九批合入（双验闸门，终查重后入库14题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高二数学选必一期末供题训练卷（抖音第九批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（期末供题训练）",
+   "questionCount": 14,
+   "structure": {
+    "objective": 6,
+    "subjective": 8
+   },
+   "structuredFile": "mock-douyin9-math-xuanbi1-final.json",
+   "subject": "数学",
+   "title": "高二数学选必一期末供题训练卷（抖音第九批）",
+   "totalScore": 122,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高一物理必修二期末模拟卷（抖音第九批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-douyin9-phys-bixiu2-final",
+   "note": "抖音第九批合入（双验闸门，终查重后入库17题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高一物理必修二期末模拟卷（抖音第九批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（期末模拟）",
+   "questionCount": 17,
+   "structure": {
+    "objective": 12,
+    "subjective": 5
+   },
+   "structuredFile": "mock-douyin9-phys-bixiu2-final.json",
+   "subject": "物理",
+   "title": "高一物理必修二期末模拟卷（抖音第九批）",
+   "totalScore": 100,
+   "year": 2026
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 186,
-   "structured": 2314
+   "papers": 187,
+   "structured": 2329
   },
   "数学": {
-   "papers": 221,
-   "structured": 2768
+   "papers": 223,
+   "structured": 2793
   },
   "物理": {
-   "papers": 168,
-   "structured": 1926
+   "papers": 169,
+   "structured": 1943
   },
   "生物": {
-   "papers": 174,
-   "structured": 2181
+   "papers": 175,
+   "structured": 2206
   },
   "英语": {
    "papers": 218,
@@ -29824,11 +29979,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 967,
+  "papers": 972,
   "searchIndexEntries": 728,
-  "structuredPapers": 960,
-  "structuredQuestions": 13274
+  "structuredPapers": 965,
+  "structuredQuestions": 13356
  },
  "updatedAt": "2026-12-13",
- "version": 96
+ "version": 97
 }

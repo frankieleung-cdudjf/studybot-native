@@ -1,0 +1,139 @@
+#!/usr/bin/env python3
+"""抖音第九批合入: 5套/82题终查重、checkpointTags校验、三镜像、index并集重算。
+Victoria 2026-12-13 02:37 本人明确回复「同意，后续都同意」，同意本轮继续处理克隆仓库，
+合入抖音第九批并运行合入脚本、测试、构建、push main。
+基线 origin/main=a2e2ffc（967套/13274题）。
+"""
+import json, glob, os, re, collections
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+MIRRORS=['shared-data','android/app/src/main/assets','ios/StudyBot/Resources']
+TITLES={
+ 'mock-douyin9-math-xuanbi1-final':('高二数学选必一期末供题训练卷（抖音第九批）','高二'),
+ 'mock-douyin9-math-tangshan-g2-final':('2025-2026学年度唐山市高二年级第一学期期末考试数学（抖音第九批）','高二'),
+ 'mock-douyin9-phys-bixiu2-final':('高一物理必修二期末模拟卷（抖音第九批）','高一'),
+ 'mock-douyin9-chem-g2-review7':('高二化学期末复习卷7（抖音第九批）','高二'),
+ 'mock-douyin9-bio-shenyang-g2-final':('沈阳高二生物期末卷（抖音第九批）','高二'),
+}
+def load(p):
+ with open(p,encoding='utf-8') as f: return json.load(f)
+def dump(p,d):
+ os.makedirs(os.path.dirname(p),exist_ok=True)
+ with open(p,'w',encoding='utf-8') as f: json.dump(d,f,ensure_ascii=False,indent=1,sort_keys=True);f.write('\n')
+def norm(s): return re.sub(r'[^0-9a-zA-Z\u4e00-\u9fff]+','',str(s or '')).lower()
+def fp_of(q): return norm(q.get('stem'))+'|'+norm(' '.join(q.get('options') or []))
+def shingles(s): return {s[i:i+8] for i in range(max(0,len(s)-7))}
+def existing():
+ fps,ids,inv,sh_list={},set(),collections.defaultdict(list),[]
+ for pat in ['shared-data/papers-structured/*.json','shared-data/mock-papers/*.json','shared-data/questions/*.json']:
+  for f in sorted(glob.glob(os.path.join(ROOT,pat))):
+   if f.endswith('index.json'): continue
+   d=load(f)
+   for q in d.get('questions',[]) if isinstance(d,dict) else []:
+    ids.add(q.get('id'));fp=fp_of(q)
+    if len(norm(q.get('stem')))>=20: fps.setdefault(fp,q.get('id'))
+    s=shingles(norm(q.get('stem')));os_=shingles(norm(' '.join(q.get('options') or [])))
+    idx=len(sh_list);sh_list.append((s,os_,q.get('id')))
+    for x in s: inv[x].append(idx)
+ return fps,ids,inv,sh_list
+def near_dup(q,inv,sh_list):
+ s=shingles(norm(q.get('stem')));os_=shingles(norm(' '.join(q.get('options') or [])))
+ cand=collections.Counter()
+ for x in s:
+  for i in inv.get(x,[]): cand[i]+=1
+ best=(0.0,None)
+ for i,c in cand.items():
+  es,eos,eid=sh_list[i];j=c/len(s|es) if s|es else 0
+  oj=len(os_&eos)/len(os_|eos) if (os_ or eos) else 1.0
+  if oj<0.4: continue
+  if j>best[0]: best=(j,eid)
+ return best
+def main():
+ catalog=load(os.path.join(ROOT,'shared-data/review-catalog.json'))
+ ck_names={p['name'] for m in catalog['modules'] for p in m['points']}
+ fps,ids,inv,sh_list=existing();print('existing fps',len(fps),'ids',len(ids),'catalog',len(ck_names))
+ paths=sorted(glob.glob(os.path.expanduser('~/workspace/douyin9-staging/final/*.json')))
+ assert len(paths)==5,paths
+ new_sets,dropped=[],[]
+ for path in paths:
+  d=load(path);out_id=d['paper']['id'];title,grade=TITLES[out_id]
+  subject=d['paper']['subject'];province=d['paper'].get('province','全国')
+  year=d['paper'].get('year',2026);duration=d['paper'].get('duration',75)
+  qs=[]
+  for q in d['questions']:
+   fp=fp_of(q)
+   if fp in fps: dropped.append((out_id,q.get('id'),'exact',fps[fp]));continue
+   j,eid=near_dup(q,inv,sh_list)
+   if j>=0.5: dropped.append((out_id,q.get('id'),f'near {j:.3f}',eid));continue
+   CK_MAP={'直线的倾斜角与斜率':'倾斜角与斜率的概念'}
+   raw=[CK_MAP.get(t,t) for t in (q.get('checkpointTags') or [])]
+   ck=list(dict.fromkeys(t for t in raw if t in ck_names));bad=[t for t in raw if t not in ck_names]
+   assert not bad,(out_id,q.get('id'),bad);assert ck,(out_id,q.get('id'),'no ck')
+   nq={'id':q['id'],'no':str(q.get('no') or len(qs)+1),'paperId':out_id,
+       'province':q.get('province') or province,'subject':subject,'year':q.get('year') or year,
+       'type':q.get('type') or '解答','score':q.get('score') or 3,'stem':q.get('stem') or '',
+       'options':q.get('options') or [],'answer':q.get('answer') or '',
+       'analysis':q.get('analysis') or '','tags':list(dict.fromkeys(q.get('tags') or [])),
+       'checkpointTags':ck,'source':q.get('source') or title}
+   fig=q.get('figureSvg') or q.get('figure')
+   if fig:
+    sub=str.maketrans('0123456789','₀₁₂₃₄₅₆₇₈₉')
+    fig=re.sub(r'(<text[^>]*>)([A-Za-z])([0-9])(</text>)',lambda m:m.group(1)+m.group(2)+m.group(3).translate(sub)+m.group(4),fig)
+    nq['figure']=fig
+    if q.get('figureSvg'): nq['figureSvg']=fig
+   if q.get('figureNote'): nq['figureNote']=q['figureNote']
+   assert nq['id'] not in ids,nq['id'];ids.add(nq['id']);fps[fp]=nq['id']
+   s=shingles(norm(q.get('stem')));os_=shingles(norm(' '.join(q.get('options') or [])))
+   idx=len(sh_list);sh_list.append((s,os_,nq['id']))
+   for x in s: inv[x].append(idx)
+   qs.append(nq)
+  assert qs,out_id
+  paper={'id':out_id,'province':province,'subject':subject,'year':year,'duration':duration,
+         'totalScore':d['paper'].get('totalScore') or round(sum(q['score'] for q in qs))}
+  out={'paper':paper,'questions':qs}
+  if d.get('answerNote'): out['answerNote']=d['answerNote']
+  for mir in MIRRORS: dump(os.path.join(ROOT,mir,'mock-papers',out_id+'.json'),out)
+  new_sets.append((out_id,title,subject,province,year,grade,duration,qs))
+  print(out_id,subject,len(qs),'ckavg',round(sum(len(q['checkpointTags']) for q in qs)/len(qs),2))
+ print('dropped',len(dropped),dropped)
+ idx=load(os.path.join(ROOT,'shared-data/mock-papers/index.json'));have={p['id'] for p in idx['papers']}
+ for out_id,title,subject,province,year,grade,duration,qs in new_sets:
+  if out_id in have: continue
+  obj=sum(1 for q in qs if q['options'])
+  idx['papers'].append({'id':out_id,'title':title,'year':year,'province':province,'subject':subject,
+   'grade':grade,'examType':'mock','duration':duration,'totalScore':round(sum(q['score'] for q in qs)),
+   'questionCount':len(qs),'structure':{'objective':obj,'subjective':len(qs)-obj},
+   'structuredFile':out_id+'.json','credibility':'公开转载',
+   'note':f'抖音第九批合入（双验闸门，终查重后入库{len(qs)}题，缺页跳过明示，逐题多标签，图示闸门通过）',
+   'paperFile':{'filename':title,'sourceName':'抖音公开帖','sourceUrl':None,'url':None},
+   'answerFile':{'filename':title,'sourceName':'抖音公开帖','sourceUrl':None,'url':None}})
+ files=[f for f in glob.glob(os.path.join(ROOT,'shared-data/mock-papers/*.json')) if not f.endswith('index.json')]
+ per=collections.defaultdict(lambda:{'papers':0,'structured':0});total_q=0
+ for f in files:
+  d=load(f);qs=d.get('questions',[])
+  if not qs: continue
+  per[d['paper']['subject']]['structured']+=len(qs);total_q+=len(qs)
+ cnt=collections.Counter(p['subject'] for p in idx['papers'])
+ for s in per: per[s]['papers']=cnt[s]
+ idx['perSubject']=dict(per)
+ idx['totals']={'papers':len(idx['papers']),'structuredPapers':len(files),'structuredQuestions':total_q,
+  'directPdfUrls':idx['totals'].get('directPdfUrls',0),'searchIndexEntries':idx['totals'].get('searchIndexEntries',0)}
+ added=sum(len(s[-1]) for s in new_sets);by=collections.Counter()
+ for s in new_sets: by[s[2]]+=len(s[-1])
+ idx['batch']=(f'抖音第九批合入（2026-12-13，Victoria明确同意）新增{len(new_sets)}套/{added}题'
+  f'（{"、".join(f"{k}{v}" for k,v in by.items())}；终查重剔除{len(dropped)}题，缺页跳过明示，'
+  f'checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；'
+  f'累计{len(idx["papers"])}套、结构化{len(files)}套/{total_q}题，距25000差{25000-total_q}道。三镜像已同步。语文/地理零新增。')
+ idx['version']=idx.get('version',0)+1;idx['updatedAt']='2026-12-13'
+ for mir in MIRRORS: dump(os.path.join(ROOT,mir,'mock-papers/index.json'),idx)
+ papers=load(os.path.join(ROOT,'shared-data/papers-index.json'));have={p['id'] for p in papers}
+ for out_id,title,subject,province,year,grade,duration,qs in new_sets:
+  pid=out_id+'-paper'
+  if pid in have: continue
+  obj=sum(1 for q in qs if q['options'])
+  papers.append({'id':pid,'year':year,'province':province,'subject':subject,'kind':'paper','filename':title,
+   'duration':duration,'structure':{'objective':obj,'subjective':len(qs)-obj},
+   'note':f'抖音第九批合入；入库{len(qs)}题已结构化进考点匹配池（双验+终查重+图示闸门）',
+   'grade':grade,'examType':'mock','source':'抖音公开帖','credibility':'公开转载','sourceUrl':None})
+ for mir in MIRRORS: dump(os.path.join(ROOT,mir,'papers-index.json'),papers)
+ print('totals',idx['totals'],'per',dict(per),'papers-index',len(papers),'added',len(new_sets),added,dict(by))
+if __name__=='__main__': main()

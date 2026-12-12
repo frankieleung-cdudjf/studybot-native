@@ -1,0 +1,326 @@
+{
+ "answerNote": "原卷参考答案：单选1-8 CDADCCBB，多选9 ACD、10 AD、11 ACD，填空12:2、13:(2,6)、14:6。试题第2页（7-14题）缺失，7-14题跳过未入库、不编造；答案第4页（19题）缺失，19题为独立求解。已入库1-6、15-19共11题，均逐题独立复算与原答案一致。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin9-math-tangshan-g2-final",
+  "province": "河北唐山",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$a_2=1+\\dfrac1{a_1}=2$，$a_3=1+\\dfrac1{a_2}=\\dfrac32$。",
+   "answer": "C",
+   "checkpointTags": [
+    "等比数列的定义与通项公式",
+    "等比数列的前 n 项和公式",
+    "等比数列的判定与证明"
+   ],
+   "id": "mock-douyin9-math-tangshan-g2-final-1",
+   "no": "1",
+   "options": [
+    "A. $2$",
+    "B. $3$",
+    "C. $\\dfrac32$",
+    "D. $\\dfrac53$"
+   ],
+   "paperId": "mock-douyin9-math-tangshan-g2-final",
+   "province": "河北唐山",
+   "score": 5,
+   "source": "抖音第九批数学卷第1题",
+   "stem": "在数列$\\{a_n\\}$中，$a_1=1$，$a_n=1+\\dfrac1{a_{n-1}}\\ (n\\ge2,n\\in\\mathbf N^*)$，则$a_3=$",
+   "subject": "数学",
+   "tags": [
+    "数列递推",
+    "递推求项",
+    "数列基础"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "斜率$k=-\\dfrac1{\\sqrt3}=\\tan150^\\circ$，倾斜角为$150^\\circ$。",
+   "answer": "D",
+   "checkpointTags": [
+    "直线方程的选择与求法",
+    "直线方程的综合应用",
+    "直线方程的五种形式"
+   ],
+   "id": "mock-douyin9-math-tangshan-g2-final-2",
+   "no": "2",
+   "options": [
+    "A. $30^\\circ$",
+    "B. $60^\\circ$",
+    "C. $120^\\circ$",
+    "D. $150^\\circ$"
+   ],
+   "paperId": "mock-douyin9-math-tangshan-g2-final",
+   "province": "河北唐山",
+   "score": 5,
+   "source": "抖音第九批数学卷第2题",
+   "stem": "已知直线$l$的方程为$x+\\sqrt3y-5=0$，则$l$的倾斜角为",
+   "subject": "数学",
+   "tags": [
+    "直线倾斜角",
+    "直线斜率",
+    "直线方程"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\overrightarrow{EF}=\\dfrac12\\overrightarrow{BD}$。$\\triangle BCD$为边长$2$的等边三角形，$\\overrightarrow{BD}\\cdot\\overrightarrow{CB}=-|\\overrightarrow{BD}||\\overrightarrow{BC}|\\cos60^\\circ=-2$，故所求$=\\dfrac12\\times(-2)=-1$。",
+   "answer": "A",
+   "checkpointTags": [
+    "空间向量的数量积",
+    "空间向量运算的综合",
+    "空间向量的概念与线性运算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><polygon points=\"70,180 250,170 150,40\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"180\" x2=\"150\" y2=\"130\" stroke=\"#333\" stroke-dasharray=\"4 3\"/><line x1=\"150\" y1=\"130\" x2=\"250\" y2=\"170\" stroke=\"#333\" stroke-dasharray=\"4 3\"/><line x1=\"150\" y1=\"130\" x2=\"150\" y2=\"40\" stroke=\"#333\" stroke-dasharray=\"4 3\"/><text x=\"55\" y=\"195\" font-size=\"16\">A</text><text x=\"255\" y=\"175\" font-size=\"16\">B</text><text x=\"155\" y=\"145\" font-size=\"16\">C</text><text x=\"145\" y=\"32\" font-size=\"16\">D</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><polygon points=\"70,180 250,170 150,40\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"180\" x2=\"150\" y2=\"130\" stroke=\"#333\" stroke-dasharray=\"4 3\"/><line x1=\"150\" y1=\"130\" x2=\"250\" y2=\"170\" stroke=\"#333\" stroke-dasharray=\"4 3\"/><line x1=\"150\" y1=\"130\" x2=\"150\" y2=\"40\" stroke=\"#333\" stroke-dasharray=\"4 3\"/><text x=\"55\" y=\"195\" font-size=\"16\">A</text><text x=\"255\" y=\"175\" font-size=\"16\">B</text><text x=\"155\" y=\"145\" font-size=\"16\">C</text><text x=\"145\" y=\"32\" font-size=\"16\">D</text></svg>",
+   "id": "mock-douyin9-math-tangshan-g2-final-3",
+   "no": "3",
+   "options": [
+    "A. $-1$",
+    "B. $1$",
+    "C. $-2$",
+    "D. $2$"
+   ],
+   "paperId": "mock-douyin9-math-tangshan-g2-final",
+   "province": "河北唐山",
+   "score": 5,
+   "source": "抖音第九批数学卷第3题",
+   "stem": "三棱锥$A-BCD$的所有棱长都为$2$，$E,F$分别是$AB,AD$的中点，则$\\overrightarrow{EF}\\cdot\\overrightarrow{CB}=$（图：正四面体$A-BCD$，$E,F$为$AB,AD$中点）",
+   "subject": "数学",
+   "tags": [
+    "空间向量数量积",
+    "中点向量",
+    "正四面体"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "焦点弦三角形周长$=4a=4\\sqrt3$，得$a=\\sqrt3$；$b=1$，$c=\\sqrt{a^2-b^2}=\\sqrt2$，$e=\\dfrac ca=\\dfrac{\\sqrt6}{3}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "焦点弦与焦半径公式",
+    "椭圆的焦点三角形",
+    "椭圆的定义与标准方程"
+   ],
+   "id": "mock-douyin9-math-tangshan-g2-final-4",
+   "no": "4",
+   "options": [
+    "A. $\\dfrac12$",
+    "B. $\\dfrac{\\sqrt3}{3}$",
+    "C. $\\dfrac{\\sqrt3}{2}$",
+    "D. $\\dfrac{\\sqrt6}{3}$"
+   ],
+   "paperId": "mock-douyin9-math-tangshan-g2-final",
+   "province": "河北唐山",
+   "score": 5,
+   "source": "抖音第九批数学卷第4题",
+   "stem": "椭圆$\\dfrac{x^2}{a^2}+y^2=1\\ (a>1)$的左、右焦点分别为$F_1,F_2$，经过$F_2$的直线交椭圆于$A,B$两点，若$\\triangle ABF_1$的周长为$4\\sqrt3$，则该椭圆的离心率为",
+   "subject": "数学",
+   "tags": [
+    "椭圆离心率",
+    "椭圆定义",
+    "焦点弦"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设棱长为$1$建系：$A_1(0,0,1),O(1,0,\\dfrac12)$，$\\overrightarrow{A_1O}=(1,0,-\\dfrac12)$；$\\overrightarrow{A_1B}=(1,0,-1),\\overrightarrow{A_1D}=(0,1,-1),\\overrightarrow{A_1D_1}=(0,1,0)$。由$x=1,\\ y+z=0,\\ -x-y=-\\dfrac12$得$x=1,y=-\\dfrac12,z=\\dfrac12$，和为$1$。",
+   "answer": "C",
+   "checkpointTags": [
+    "空间向量基本定理与基底",
+    "平面向量基本定理与基底",
+    "空间向量运算的综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\"><g fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"><rect x=\"60\" y=\"90\" width=\"130\" height=\"110\"/><rect x=\"120\" y=\"40\" width=\"130\" height=\"110\"/><line x1=\"60\" y1=\"90\" x2=\"120\" y2=\"40\"/><line x1=\"190\" y1=\"90\" x2=\"250\" y2=\"40\"/><line x1=\"190\" y1=\"200\" x2=\"250\" y2=\"150\"/><line x1=\"60\" y1=\"200\" x2=\"120\" y2=\"150\"/></g><circle cx=\"220\" cy=\"120\" r=\"3\" fill=\"#333\"/><text x=\"45\" y=\"215\" font-size=\"15\">A</text><text x=\"190\" y=\"215\" font-size=\"15\">B</text><text x=\"255\" y=\"165\" font-size=\"15\">C</text><text x=\"45\" y=\"85\" font-size=\"15\">D</text><text x=\"105\" y=\"35\" font-size=\"15\">A₁</text><text x=\"250\" y=\"35\" font-size=\"15\">B₁</text><text x=\"255\" y=\"155\" font-size=\"15\">C₁</text><text x=\"100\" y=\"145\" font-size=\"15\">D₁</text><text x=\"228\" y=\"125\" font-size=\"15\">O</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" width=\"320\" height=\"240\"><g fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"><rect x=\"60\" y=\"90\" width=\"130\" height=\"110\"/><rect x=\"120\" y=\"40\" width=\"130\" height=\"110\"/><line x1=\"60\" y1=\"90\" x2=\"120\" y2=\"40\"/><line x1=\"190\" y1=\"90\" x2=\"250\" y2=\"40\"/><line x1=\"190\" y1=\"200\" x2=\"250\" y2=\"150\"/><line x1=\"60\" y1=\"200\" x2=\"120\" y2=\"150\"/></g><circle cx=\"220\" cy=\"120\" r=\"3\" fill=\"#333\"/><text x=\"45\" y=\"215\" font-size=\"15\">A</text><text x=\"190\" y=\"215\" font-size=\"15\">B</text><text x=\"255\" y=\"165\" font-size=\"15\">C</text><text x=\"45\" y=\"85\" font-size=\"15\">D</text><text x=\"105\" y=\"35\" font-size=\"15\">A₁</text><text x=\"250\" y=\"35\" font-size=\"15\">B₁</text><text x=\"255\" y=\"155\" font-size=\"15\">C₁</text><text x=\"100\" y=\"145\" font-size=\"15\">D₁</text><text x=\"228\" y=\"125\" font-size=\"15\">O</text></svg>",
+   "id": "mock-douyin9-math-tangshan-g2-final-5",
+   "no": "5",
+   "options": [
+    "A. $-1$",
+    "B. $-3$",
+    "C. $1$",
+    "D. $3$"
+   ],
+   "paperId": "mock-douyin9-math-tangshan-g2-final",
+   "province": "河北唐山",
+   "score": 5,
+   "source": "抖音第九批数学卷第5题",
+   "stem": "在正方体$ABCD-A_1B_1C_1D_1$中，$O$为棱$B_1B$的中点，$\\overrightarrow{A_1O}=x\\overrightarrow{A_1B}+y\\overrightarrow{A_1D}+z\\overrightarrow{A_1D_1}$，则$x+y+z=$（图：正方体$ABCD-A_1B_1C_1D_1$，$O$为$BB_1$中点）",
+   "subject": "数学",
+   "tags": [
+    "空间向量基本定理",
+    "正方体",
+    "向量分解"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$AB$中点$(2,3)$，$AB$斜率$1$，垂直平分线$x+y=5$；与$x-y+1=0$联立得圆心$(2,3)$，半径$r=|CA|=\\sqrt2$，方程$(x-2)^2+(y-3)^2=2$。",
+   "answer": "C",
+   "checkpointTags": [
+    "求圆的方程（待定系数与几何法）",
+    "圆的方程含参问题",
+    "直线方程的选择与求法"
+   ],
+   "id": "mock-douyin9-math-tangshan-g2-final-6",
+   "no": "6",
+   "options": [
+    "A. $(x-1)^2+(y-2)^2=4$",
+    "B. $(x-3)^2+(y-4)^2=8$",
+    "C. $(x-2)^2+(y-3)^2=2$",
+    "D. $(x-1)^2+(y-4)^2=4$"
+   ],
+   "paperId": "mock-douyin9-math-tangshan-g2-final",
+   "province": "河北唐山",
+   "score": 5,
+   "source": "抖音第九批数学卷第6题",
+   "stem": "已知圆$C$经过$A(1,2),B(3,4)$两点，圆心在直线$x-y+1=0$上，则圆$C$的方程为",
+   "subject": "数学",
+   "tags": [
+    "圆的方程",
+    "圆心求法",
+    "垂直平分线"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$a_1+a_2+a_3=3a_2=9$得$a_2=3$，公差$d=2$，$a_n=1+2(n-1)=2n-1$。（2）$b_n=\\dfrac1{(2n-1)(2n+1)}=\\dfrac12\\left(\\dfrac1{2n-1}-\\dfrac1{2n+1}\\right)$，裂项相消得$S_n=\\dfrac12\\left(1-\\dfrac1{2n+1}\\right)=\\dfrac{n}{2n+1}$。",
+   "answer": "（1）$a_n=2n-1$；（2）$S_n=\\dfrac{n}{2n+1}$",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的实际应用",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-douyin9-math-tangshan-g2-final-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin9-math-tangshan-g2-final",
+   "province": "河北唐山",
+   "score": 13,
+   "source": "抖音第九批数学卷第15题",
+   "stem": "已知等差数列$\\{a_n\\}$的首项$a_1=1$，且$a_1+a_2+a_3=9$。（1）求数列$\\{a_n\\}$的通项公式；（2）令$b_n=\\dfrac1{a_na_{n+1}}$，求数列$\\{b_n\\}$的前$n$项和$S_n$。",
+   "subject": "数学",
+   "tags": [
+    "等差数列通项",
+    "裂项相消求和",
+    "数列求和"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）配方$(x+2)^2+(y-1)^2=16$，圆心$(-2,1)$，$r=4$。（2）圆心到$l$距离$d=\\dfrac{|-4+1-5|}{\\sqrt5}=\\dfrac{8\\sqrt5}{5}$，$|AB|=2\\sqrt{r^2-d^2}=2\\sqrt{16-\\dfrac{64}{5}}=\\dfrac{8\\sqrt5}{5}$。（3）$P$在圆外，切线斜率存在，设$y=kx+5$即$kx-y+5=0$，圆心到切线距离$\\dfrac{|-2k+4|}{\\sqrt{1+k^2}}=4$，整理$3k^2+4k=0$，$k=0$或$k=-\\dfrac43$，切线为$y=5$或$4x+3y-15=0$。",
+   "answer": "（1）圆心$(-2,1)$，半径$4$；（2）$|AB|=\\dfrac{8\\sqrt5}{5}$；（3）$y=5$或$4x+3y-15=0$",
+   "checkpointTags": [
+    "圆的标准方程",
+    "圆的切线问题",
+    "圆的弦长问题（几何法与弦长公式）"
+   ],
+   "id": "mock-douyin9-math-tangshan-g2-final-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-douyin9-math-tangshan-g2-final",
+   "province": "河北唐山",
+   "score": 15,
+   "source": "抖音第九批数学卷第16题",
+   "stem": "已知圆$C:x^2+y^2+4x-2y-11=0$，直线$l:2x+y-5=0$。（1）求$C$的圆心坐标与半径；（2）求直线$l$被圆$C$截得的弦$AB$的长度；（3）过点$P(0,5)$作圆的切线，求切线所在直线的方程。",
+   "subject": "数学",
+   "tags": [
+    "圆的标准方程",
+    "弦长公式",
+    "圆的切线"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$n=1$时$a_1=S_1=2$；$n\\ge2$时$a_n=S_n-S_{n-1}=(3^n-1)-(3^{n-1}-1)=2\\times3^{n-1}$，$n=1$也成立，故$a_n=2\\times3^{n-1}$。（2）$b_{n+1}-3b_n=4a_n=8\\times3^{n-1}$，两边除以$3^{n+1}$得$\\dfrac{b_{n+1}}{3^{n+1}}-\\dfrac{b_n}{3^n}=\\dfrac89$，故$\\left\\{\\dfrac{b_n}{3^n}\\right\\}$是以$\\dfrac{b_1}{3}=1$为首项、$\\dfrac89$为公差的等差数列，$\\dfrac{b_n}{3^n}=1+\\dfrac89(n-1)=\\dfrac{8n+1}{9}$，$b_n=\\dfrac{8n+1}{9}\\times3^n=(8n+1)3^{n-2}$。",
+   "answer": "（1）$a_n=2\\times3^{n-1}$；（2）$\\left\\{\\dfrac{b_n}{3^n}\\right\\}$首项$1$、公差$\\dfrac89$，$b_n=(8n+1)3^{n-2}$",
+   "checkpointTags": [
+    "等差数列的实际应用",
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-douyin9-math-tangshan-g2-final-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-douyin9-math-tangshan-g2-final",
+   "province": "河北唐山",
+   "score": 15,
+   "source": "抖音第九批数学卷第17题",
+   "stem": "记数列$\\{a_n\\}$的前$n$项和为$S_n$，已知$S_n=3^n-1$，数列$\\{b_n\\}$满足：$b_1=3$，$b_{n+1}-3b_n=4a_n$。（1）求$\\{a_n\\}$的通项公式；（2）求证：数列$\\left\\{\\dfrac{b_n}{3^n}\\right\\}$为等差数列，并求$\\{b_n\\}$的通项公式。",
+   "subject": "数学",
+   "tags": [
+    "由Sn求an",
+    "构造等差数列",
+    "数列递推"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "在平面$BCD$内过$C$作$CE\\perp BC$交$BD$于$E$，平面$ABC$内过$C$作$CF\\perp BC$交$AB$于$F$。因平面$ABC\\perp$平面$BCD$、交线$BC$、$CE\\perp BC$，故$CE\\perp$平面$ABC$。以$C$为原点，$CF,CB,CE$为$x,y,z$轴建系，则$C(0,0,0),A(\\sqrt3,-1,0),B(0,a,0),D\\left(0,-\\dfrac a2,\\dfrac{\\sqrt3}{2}a\\right)$。（1）$\\overrightarrow{AD}=\\left(-\\sqrt3,-\\dfrac a2+1,\\dfrac{\\sqrt3}{2}a\\right),\\overrightarrow{BC}=(0,-a,0)$，$AD\\perp BC$即$\\overrightarrow{AD}\\cdot\\overrightarrow{BC}=0$，得$\\left(-\\dfrac a2+1\\right)(-a)=0$，$a=2$。（2）$a=2$时$\\overrightarrow{CA}=(\\sqrt3,-1,0),\\overrightarrow{CD}=(0,-1,\\sqrt3),\\overrightarrow{BC}=(0,-2,0)$。设平面$ACD$法向量$\\boldsymbol m=(x_1,y_1,z_1)$，由$\\boldsymbol m\\cdot\\overrightarrow{CA}=0,\\ \\boldsymbol m\\cdot\\overrightarrow{CD}=0$即$\\sqrt3x_1-y_1=0,\\ -y_1+\\sqrt3z_1=0$，取$\\boldsymbol m=(1,\\sqrt3,1)$。点$B$到平面$ACD$距离$d=\\dfrac{|\\overrightarrow{BC}\\cdot\\boldsymbol m|}{|\\boldsymbol m|}=\\dfrac{2\\sqrt3}{\\sqrt5}=\\dfrac{2\\sqrt{15}}5$。（3）平面$ACD$法向量$\\boldsymbol m=(1,\\sqrt3,1)$与$a$无关，平面$BCD$法向量$\\boldsymbol n=(1,0,0)$，$|\\cos\\langle\\boldsymbol m,\\boldsymbol n\\rangle|=\\dfrac{|\\boldsymbol m\\cdot\\boldsymbol n|}{|\\boldsymbol m||\\boldsymbol n|}=\\dfrac1{\\sqrt5}=\\dfrac{\\sqrt5}5$，即夹角余弦值为$\\dfrac{\\sqrt5}5$。",
+   "answer": "（1）$a=2$；（2）$\\dfrac{2\\sqrt{15}}{5}$；（3）$\\dfrac{\\sqrt5}{5}$",
+   "checkpointTags": [
+    "空间直角坐标系与点的坐标",
+    "用向量证明线线、线面、面面垂直",
+    "点到平面的距离"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><polygon points=\"70,190 260,120 110,30\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"190\" x2=\"130\" y2=\"130\" stroke=\"#333\" stroke-dasharray=\"4 3\"/><line x1=\"130\" y1=\"130\" x2=\"260\" y2=\"120\" stroke=\"#333\" stroke-dasharray=\"4 3\"/><line x1=\"130\" y1=\"130\" x2=\"110\" y2=\"30\" stroke=\"#333\" stroke-dasharray=\"4 3\"/><text x=\"58\" y=\"205\" font-size=\"16\">A</text><text x=\"265\" y=\"125\" font-size=\"16\">B</text><text x=\"122\" y=\"145\" font-size=\"16\">C</text><text x=\"102\" y=\"22\" font-size=\"16\">D</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><polygon points=\"70,190 260,120 110,30\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"190\" x2=\"130\" y2=\"130\" stroke=\"#333\" stroke-dasharray=\"4 3\"/><line x1=\"130\" y1=\"130\" x2=\"260\" y2=\"120\" stroke=\"#333\" stroke-dasharray=\"4 3\"/><line x1=\"130\" y1=\"130\" x2=\"110\" y2=\"30\" stroke=\"#333\" stroke-dasharray=\"4 3\"/><text x=\"58\" y=\"205\" font-size=\"16\">A</text><text x=\"265\" y=\"125\" font-size=\"16\">B</text><text x=\"122\" y=\"145\" font-size=\"16\">C</text><text x=\"102\" y=\"22\" font-size=\"16\">D</text></svg>",
+   "id": "mock-douyin9-math-tangshan-g2-final-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-douyin9-math-tangshan-g2-final",
+   "province": "河北唐山",
+   "score": 17,
+   "source": "抖音第九批数学卷第18题",
+   "stem": "如图，$\\triangle ABC$和$\\triangle BCD$所在的平面垂直，且$AC=2$，$BC=CD=a$，$\\angle ACB=\\angle BCD=120^\\circ$。（1）当$AD\\perp BC$时，求$a$的值；（2）当$a=2$时，求点$B$到平面$ACD$的距离；（3）求平面$ACD$和平面$BCD$夹角的余弦值。（图：两三角形共边$BC$，平面$ABC\\perp$平面$BCD$，$C$为公共顶点，$AC,CD$为虚线）",
+   "subject": "数学",
+   "tags": [
+    "面面垂直",
+    "空间直角坐标系",
+    "点到平面距离",
+    "平面夹角"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$e=\\dfrac ca=\\dfrac12$，$b^2=a^2-c^2=\\dfrac34a^2$；代入点$\\left(1,\\dfrac32\\right)$：$\\dfrac1{a^2}+\\dfrac{9}{4b^2}=1$即$\\dfrac1{a^2}+\\dfrac3{a^2}=1$，得$a^2=4,b^2=3$，$\\Gamma:\\dfrac{x^2}4+\\dfrac{y^2}3=1$，左焦点$F(-1,0)$。（2）（i）直线垂直于$x$轴时$x=-1$，$A,B$纵坐标$\\pm\\dfrac32$，面积$=\\dfrac12\\times1\\times3=\\dfrac32$。斜率存在时设$y=k(x+1)$，代入椭圆得$(3+4k^2)x^2+8k^2x+4k^2-12=0$，$|y_1-y_2|=\\dfrac{12|k|\\sqrt{k^2+1}}{3+4k^2}$，面积$S=\\dfrac12|OF||y_1-y_2|=\\dfrac{6|k|\\sqrt{k^2+1}}{4k^2+3}$。$S^2=\\dfrac{36k^2(k^2+1)}{(4k^2+3)^2}$，令$u=k^2$，$\\dfrac{u(u+1)}{(4u+3)^2}$导数分子$2u+3>0$单调递增且极限为$\\dfrac1{16}$，故$S<\\dfrac32$。综上最大值$\\dfrac32$（直线垂直$x$轴时取得）。（ii）斜率存在时$x_1+x_2=-\\dfrac{8k^2}{3+4k^2},x_1x_2=\\dfrac{4k^2-12}{3+4k^2}$，$y_j=k(x_j+1)$。$k_i=\\dfrac{y_1-i}{x_1+4}+\\dfrac{y_2-i}{x_2+4}$，$\\dfrac{k(x+1)-i}{x+4}=k+\\dfrac{-3k-i}{x+4}$，且$\\dfrac1{x_1+4}+\\dfrac1{x_2+4}=\\dfrac{x_1+x_2+8}{x_1x_2+4(x_1+x_2)+16}=\\dfrac23$，故$k_i=2k+(-3k-i)\\times\\dfrac23=-\\dfrac{2i}3$。直线垂直$x$轴时$A\\left(-1,\\dfrac32\\right),B\\left(-1,-\\dfrac32\\right)$，$k_i=\\dfrac{\\frac32-i}3+\\dfrac{-\\frac32-i}3=-\\dfrac{2i}3$亦成立。于是$\\sum_{i=1}^{100}k_i=-\\dfrac23\\sum_{i=1}^{100}i=-\\dfrac23\\times5050=-\\dfrac{10100}3$。",
+   "answer": "（1）$\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$；（2）（i）最大值$\\dfrac32$；（ii）$-\\dfrac{10100}{3}$",
+   "checkpointTags": [
+    "直线与圆锥曲线联立与韦达定理",
+    "由性质求椭圆方程",
+    "一元二次方程根与系数的关系（韦达定理）"
+   ],
+   "id": "mock-douyin9-math-tangshan-g2-final-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-douyin9-math-tangshan-g2-final",
+   "province": "河北唐山",
+   "score": 17,
+   "source": "抖音第九批数学卷第19题",
+   "stem": "已知椭圆$\\Gamma:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\ (a>b>0)$经过点$\\left(1,\\dfrac32\\right)$，离心率为$\\dfrac12$，直线$l$的方程为$x=-4$。（1）求$\\Gamma$的方程；（2）过$\\Gamma$的左焦点$F$的直线与$\\Gamma$交于$A,B$两点。（i）求$\\triangle OAB$（$O$为坐标原点）面积的最大值；（ii）$M_i(-4,i)$为$l$上的动点，记直线$AM_i,BM_i$的斜率之和为$k_i$，$i\\in\\mathbf N^*$，求$\\sum_{i=1}^{100}k_i$。",
+   "subject": "数学",
+   "tags": [
+    "椭圆方程",
+    "焦点弦面积最值",
+    "韦达定理",
+    "斜率之和"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}
