@@ -1,5 +1,5 @@
 {
- "batch": "小红书第11批OCR入库（2026-12-12）新增17套（15篇帖，英语阅读拆3套）/228题（生物28、化学78、物理52、数学56、英语14；双验闸门：独立复算+原答案对照，不一致/印刷错误/双解跳过明示，无答案自制参考答案，图依赖题figure_audit --gate通过）；逐张OCR+逐题多标签。累计759套、结构化752套/11226题，距25000差13774道。三镜像已同步。语文/地理零新增。",
+ "batch": "v9.83工作包合入（2026-12-12，Victoria明确同意）新增21套/80题（英语13、生物18、化学24、数学15、物理10；终查重剔除3题，checkpointTags命中2503考点原文，英语细标签补齐，图示闸门missing=0）；累计780套、结构化773套/11306题，距25000差13694道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -23347,39 +23347,690 @@
    "title": "物理选必三第二章B卷",
    "totalScore": 100,
    "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "英语写作专题套：读后感与书评分享",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-v983-eng-book-sharing",
+   "note": "v9.83工作包合入（双验闸门，终查重后入库2题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "英语写作专题套：读后感与书评分享",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 2,
+   "structure": {
+    "objective": 0,
+    "subjective": 2
+   },
+   "structuredFile": "mock-v983-eng-book-sharing.json",
+   "subject": "英语",
+   "title": "英语写作专题套：读后感与书评分享",
+   "totalScore": 30,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "英语写作专题套：广播稿与校报报道",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-v983-eng-broadcast-report",
+   "note": "v9.83工作包合入（双验闸门，终查重后入库2题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "英语写作专题套：广播稿与校报报道",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 2,
+   "structure": {
+    "objective": 0,
+    "subjective": 2
+   },
+   "structuredFile": "mock-v983-eng-broadcast-report.json",
+   "subject": "英语",
+   "title": "英语写作专题套：广播稿与校报报道",
+   "totalScore": 30,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "英语写作专题套：祝贺信",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-v983-eng-congrats2",
+   "note": "v9.83工作包合入（双验闸门，终查重后入库2题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "英语写作专题套：祝贺信",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 2,
+   "structure": {
+    "objective": 0,
+    "subjective": 2
+   },
+   "structuredFile": "mock-v983-eng-congrats2.json",
+   "subject": "英语",
+   "title": "英语写作专题套：祝贺信",
+   "totalScore": 30,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "英语写作专题套：慰问信",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-v983-eng-consolation2",
+   "note": "v9.83工作包合入（双验闸门，终查重后入库2题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "英语写作专题套：慰问信",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 2,
+   "structure": {
+    "objective": 0,
+    "subjective": 2
+   },
+   "structuredFile": "mock-v983-eng-consolation2.json",
+   "subject": "英语",
+   "title": "英语写作专题套：慰问信",
+   "totalScore": 30,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "英语写作专题套：影评与读后感",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-v983-eng-film-book-review",
+   "note": "v9.83工作包合入（双验闸门，终查重后入库2题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "英语写作专题套：影评与读后感",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 2,
+   "structure": {
+    "objective": 0,
+    "subjective": 2
+   },
+   "structuredFile": "mock-v983-eng-film-book-review.json",
+   "subject": "英语",
+   "title": "英语写作专题套：影评与读后感",
+   "totalScore": 30,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "广东2026一调英语阅读A篇",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 10,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-v983-eng-guangdong2026-reading-a",
+   "note": "v9.83工作包合入（双验闸门，终查重后入库3题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "广东2026一调英语阅读A篇",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "广东",
+   "questionCount": 3,
+   "structure": {
+    "objective": 3,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v983-eng-guangdong2026-reading-a.json",
+   "subject": "英语",
+   "title": "广东2026一调英语阅读A篇",
+   "totalScore": 8,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "生物必修二第一章 遗传因子的发现章节测试摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 60,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v983-bio-bx2-ch1-ttzyw",
+   "note": "v9.83工作包合入（双验闸门，终查重后入库5题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "生物必修二第一章 遗传因子的发现章节测试摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 5,
+   "structure": {
+    "objective": 5,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v983-bio-bx2-ch1-ttzyw.json",
+   "subject": "生物",
+   "title": "生物必修二第一章 遗传因子的发现章节测试摘录",
+   "totalScore": 10,
+   "year": 2019
+  },
+  {
+   "answerFile": {
+    "filename": "生物选必二 生态工程课后提升训练摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 45,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v983-bio-xb2-ch4-ecoeng-doc985",
+   "note": "v9.83工作包合入（双验闸门，终查重后入库6题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "生物选必二 生态工程课后提升训练摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 6,
+   "structure": {
+    "objective": 6,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v983-bio-xb2-ch4-ecoeng-doc985.json",
+   "subject": "生物",
+   "title": "生物选必二 生态工程课后提升训练摘录",
+   "totalScore": 18,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "生物选必二第四章 人与环境练习摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 45,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v983-bio-xb2-ch4-faveira",
+   "note": "v9.83工作包合入（双验闸门，终查重后入库7题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "生物选必二第四章 人与环境练习摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 7,
+   "structure": {
+    "objective": 7,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v983-bio-xb2-ch4-faveira.json",
+   "subject": "生物",
+   "title": "生物选必二第四章 人与环境练习摘录",
+   "totalScore": 21,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "化学必修一 氯及其化合物同步练摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 45,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v983-chem-bx1-cl-doc985",
+   "note": "v9.83工作包合入（双验闸门，终查重后入库3题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "化学必修一 氯及其化合物同步练摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 3,
+   "structure": {
+    "objective": 3,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v983-chem-bx1-cl-doc985.json",
+   "subject": "化学",
+   "title": "化学必修一 氯及其化合物同步练摘录",
+   "totalScore": 9,
+   "year": 2021
+  },
+  {
+   "answerFile": {
+    "filename": "化学必修一 物质的量同步练摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 45,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v983-chem-bx1-mole-doc985",
+   "note": "v9.83工作包合入（双验闸门，终查重后入库6题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "化学必修一 物质的量同步练摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 6,
+   "structure": {
+    "objective": 4,
+    "subjective": 2
+   },
+   "structuredFile": "mock-v983-chem-bx1-mole-doc985.json",
+   "subject": "化学",
+   "title": "化学必修一 物质的量同步练摘录",
+   "totalScore": 24,
+   "year": 2021
+  },
+  {
+   "answerFile": {
+    "filename": "化学必修一 钠及其化合物同步练摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 45,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v983-chem-bx1-na-doc985",
+   "note": "v9.83工作包合入（双验闸门，终查重后入库3题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "化学必修一 钠及其化合物同步练摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 3,
+   "structure": {
+    "objective": 3,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v983-chem-bx1-na-doc985.json",
+   "subject": "化学",
+   "title": "化学必修一 钠及其化合物同步练摘录",
+   "totalScore": 9,
+   "year": 2021
+  },
+  {
+   "answerFile": {
+    "filename": "高一化学基础训练 必修二有机化合物摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 60,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v983-chem-bx2-ch1-basic8-book118",
+   "note": "v9.83工作包合入（双验闸门，终查重后入库5题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高一化学基础训练 必修二有机化合物摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 5,
+   "structure": {
+    "objective": 5,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v983-chem-bx2-ch1-basic8-book118.json",
+   "subject": "化学",
+   "title": "高一化学基础训练 必修二有机化合物摘录",
+   "totalScore": 15,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "化学必修二 蛋白质和氨基酸课时作业摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 45,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v983-chem-bx2-protein-doc985",
+   "note": "v9.83工作包合入（双验闸门，终查重后入库7题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "化学必修二 蛋白质和氨基酸课时作业摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 7,
+   "structure": {
+    "objective": 7,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v983-chem-bx2-protein-doc985.json",
+   "subject": "化学",
+   "title": "化学必修二 蛋白质和氨基酸课时作业摘录",
+   "totalScore": 21,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修一 全称量词与存在量词练习摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v983-math-quantifier",
+   "note": "v9.83工作包合入（双验闸门，终查重后入库7题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修一 全称量词与存在量词练习摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 7,
+   "structure": {
+    "objective": 4,
+    "subjective": 3
+   },
+   "structuredFile": "mock-v983-math-quantifier.json",
+   "subject": "数学",
+   "title": "数学必修一 全称量词与存在量词练习摘录",
+   "totalScore": 35,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修一第一章 集合分层集训摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v983-math-sets53",
+   "note": "v9.83工作包合入（双验闸门，终查重后入库4题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修一第一章 集合分层集训摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 4,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v983-math-sets53.json",
+   "subject": "数学",
+   "title": "数学必修一第一章 集合分层集训摘录",
+   "totalScore": 20,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修一 充分条件与必要条件专题摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 35,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v983-math-sufficient",
+   "note": "v9.83工作包合入（双验闸门，终查重后入库4题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修一 充分条件与必要条件专题摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 4,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v983-math-sufficient.json",
+   "subject": "数学",
+   "title": "数学必修一 充分条件与必要条件专题摘录",
+   "totalScore": 20,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理必修三第十章测评摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 35,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v983-phys-ch10test",
+   "note": "v9.83工作包合入（双验闸门，终查重后入库1题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理必修三第十章测评摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 1,
+   "structure": {
+    "objective": 1,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v983-phys-ch10test.json",
+   "subject": "物理",
+   "title": "物理必修三第十章测评摘录",
+   "totalScore": 4,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理必修三第十二章章末素养评价摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 35,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v983-phys-ch12final",
+   "note": "v9.83工作包合入（双验闸门，终查重后入库3题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理必修三第十二章章末素养评价摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 3,
+   "structure": {
+    "objective": 3,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v983-phys-ch12final.json",
+   "subject": "物理",
+   "title": "物理必修三第十二章章末素养评价摘录",
+   "totalScore": 14,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理第十二章 电路中的能量转化导学案摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 25,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v983-phys-energy21",
+   "note": "v9.83工作包合入（双验闸门，终查重后入库2题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理第十二章 电路中的能量转化导学案摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 2,
+   "structure": {
+    "objective": 2,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v983-phys-energy21.json",
+   "subject": "物理",
+   "title": "物理第十二章 电路中的能量转化导学案摘录",
+   "totalScore": 12,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理第十章 电势能和电势分层作业摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v983-phys-potential101",
+   "note": "v9.83工作包合入（双验闸门，终查重后入库4题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理第十章 电势能和电势分层作业摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 3,
+    "subjective": 1
+   },
+   "structuredFile": "mock-v983-phys-potential101.json",
+   "subject": "物理",
+   "title": "物理第十章 电势能和电势分层作业摘录",
+   "totalScore": 25,
+   "year": 2026
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 150,
-   "structured": 1913
+   "papers": 155,
+   "structured": 1937
   },
   "数学": {
-   "papers": 161,
-   "structured": 2089
+   "papers": 164,
+   "structured": 2104
   },
   "物理": {
-   "papers": 111,
-   "structured": 1345
+   "papers": 115,
+   "structured": 1355
   },
   "生物": {
-   "papers": 142,
-   "structured": 1900
+   "papers": 145,
+   "structured": 1918
   },
   "英语": {
-   "papers": 195,
-   "structured": 3979
+   "papers": 201,
+   "structured": 3992
   }
  },
  "scope": "2022-2026年全国各地高中模拟试卷，5科（数英物化生），高一至高三",
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 759,
+  "papers": 780,
   "searchIndexEntries": 652,
-  "structuredPapers": 752,
-  "structuredQuestions": 11226
+  "structuredPapers": 773,
+  "structuredQuestions": 11306
  },
  "updatedAt": "2026-12-12",
- "version": 88
+ "version": 89
 }

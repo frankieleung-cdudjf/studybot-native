@@ -1,0 +1,105 @@
+{
+ "answerNote": "公开预览无答案，按用户标准逐题自做生成参考答案随题入库并注明（补第十二章75/272）；跳过明示：第3-9题图拓扑/图像选项预览未刊完整无法忠实重绘、第11题起截断，均不编造；第10题电路拓扑据题干转述重绘SVG。分值据原卷（单选4分多选6分），时长35分钟专题推定明示。checkpointTags为2503目录模块名原文（已grep核命中）。来源：高中物理必修第三册课时作业章末素养评价(四)第十二章电能能量守恒定律公开预览（DOC985，无答案，自制参考答案）https://www.doc985.com/doc/73622.html",
+ "paper": {
+  "duration": 35,
+  "id": "mock-v983-phys-ch12final",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 14,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "化石燃料能量源于古代植物光合作用固定的太阳能；能量守恒不等于可利用能源不减少，水能可再生。选B（自制参考答案，独立复算）。",
+   "answer": "B",
+   "checkpointTags": [
+    "非纯电阻电路的能量关系",
+    "电源效率 η=P出/P总=R/(R+r) 及其随 R 的变化"
+   ],
+   "id": "MOCK-V983-PHYS-CH12FINAL-01",
+   "no": "1",
+   "options": [
+    "A. 由于能量不会凭空消失，也不会凭空产生，总是守恒的，所以节约能源意义不大",
+    "B. 煤、石油、天然气等燃料的最初来源可追溯到太阳能",
+    "C. 节约能源只要提高节能意识就行，与科技进步无关",
+    "D. 水能是不可再生能源"
+   ],
+   "paperId": "mock-v983-phys-ch12final",
+   "province": "全国（专题练习）",
+   "score": 4,
+   "source": "高中物理必修第三册课时作业章末素养评价(四)第十二章电能能量守恒定律公开预览（DOC985，无答案，自制参考答案）https://www.doc985.com/doc/73622.html 第1题",
+   "stem": "下列关于能源的说法中，正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "第十二章 电能 能量守恒定律",
+    "能源",
+    "能量守恒",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "下落重力势能转动能，压床动能转弹性势能，弹起弹性势能转动能再转重力势能。选A（自制参考答案，独立复算）。",
+   "answer": "A",
+   "checkpointTags": [
+    "非纯电阻电路的能量关系",
+    "电源效率 η=P出/P总=R/(R+r) 及其随 R 的变化"
+   ],
+   "id": "MOCK-V983-PHYS-CH12FINAL-02",
+   "no": "2",
+   "options": [
+    "A. 重力势能——动能——弹性势能——动能——重力势能",
+    "B. 动能——弹性势能——重力势能",
+    "C. 势能——动能——势能——动能",
+    "D. 动能——弹性势能——动能——重力势能"
+   ],
+   "paperId": "mock-v983-phys-ch12final",
+   "province": "全国（专题练习）",
+   "score": 4,
+   "source": "高中物理必修第三册课时作业章末素养评价(四)第十二章电能能量守恒定律公开预览（DOC985，无答案，自制参考答案）https://www.doc985.com/doc/73622.html 第2题",
+   "stem": "杂技蹦床表演中，演员从高处跳下，落在蹦床上又被弹起，在这个过程中，发生的能量转化顺序是（　）",
+   "subject": "物理",
+   "tags": [
+    "第十二章 电能 能量守恒定律",
+    "能量转化",
+    "机械能",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "S₁、S₂闭合电热丝工作吹热风，A错；电热功率880W，R=220²/880=55Ω，B对；电动机电功率120W、机械功率小于120W，C错D对。选BD（自制参考答案，独立复算）。",
+   "answer": "BD",
+   "checkpointTags": [
+    "非纯电阻电路的能量关系",
+    "电源效率 η=P出/P总=R/(R+r) 及其随 R 的变化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"60\" y=\"50\" width=\"240\" height=\"120\"/><circle cx=\"120\" cy=\"110\" r=\"22\" fill=\"#fff\"/><text x=\"114\" y=\"116\" fill=\"#222\" stroke=\"none\">M</text><rect x=\"210\" y=\"96\" width=\"56\" height=\"28\" fill=\"#fff\"/><text x=\"230\" y=\"115\" fill=\"#222\" stroke=\"none\">R</text><text x=\"70\" y=\"200\" fill=\"#222\" stroke=\"none\">电动机M与电热丝R并联，开关控制电热丝（拓扑转述）</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"60\" y=\"50\" width=\"240\" height=\"120\"/><circle cx=\"120\" cy=\"110\" r=\"22\" fill=\"#fff\"/><text x=\"114\" y=\"116\" fill=\"#222\" stroke=\"none\">M</text><rect x=\"210\" y=\"96\" width=\"56\" height=\"28\" fill=\"#fff\"/><text x=\"230\" y=\"115\" fill=\"#222\" stroke=\"none\">R</text><text x=\"70\" y=\"200\" fill=\"#222\" stroke=\"none\">电动机M与电热丝R并联，开关控制电热丝（拓扑转述）</text></svg>",
+   "id": "MOCK-V983-PHYS-CH12FINAL-10",
+   "no": "10",
+   "options": [
+    "A. 若S₁、S₂闭合，则电吹风吹冷风",
+    "B. 电热丝的电阻为55Ω",
+    "C. 电动机工作时输出的机械功率为880W",
+    "D. 当电吹风吹热风时，电动机每秒钟消耗的电能为120J"
+   ],
+   "paperId": "mock-v983-phys-ch12final",
+   "province": "全国（专题练习）",
+   "score": 6,
+   "source": "高中物理必修第三册课时作业章末素养评价(四)第十二章电能能量守恒定律公开预览（DOC985，无答案，自制参考答案）https://www.doc985.com/doc/73622.html 第10题",
+   "stem": "某型号电吹风主要由电动机M和电热丝R并联构成（开关S₁控制总电路，S₂控制电热丝支路）。已知电吹风的额定电压为220V，吹冷风时的功率为120W，吹热风时的功率为1000W。关于该电吹风，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "第十二章 电能 能量守恒定律",
+    "电功率",
+    "非纯电阻",
+    "考点匹配"
+   ],
+   "type": "多选",
+   "year": 2026
+  }
+ ]
+}

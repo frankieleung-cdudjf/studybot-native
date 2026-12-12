@@ -1,0 +1,133 @@
+{
+ "answerNote": "公开预览含答案逐题独立复算对照一致入库4题（补必修第一册第一章125/295）；跳过明示：2017/2020课标真题题（真题库已有口径不重复）、题干或选项在预览文本中残缺的题，均不编造。每题5分、时长40分钟为专题推定明示。checkpointTags为2503目录模块名原文（已grep核命中）。来源：2024版新高考数学5·3A版专题一1.1集合（分层集训）公开预览含答案（夜雨聆风）https://www.yeyulingfeng.com/wendang/91346036.html",
+ "paper": {
+  "duration": 40,
+  "id": "mock-v983-math-sets53",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 20,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "U={4,5,6,7,8}，A∩B={6,7}，∁U(A∩B)={4,5,8}，共3个。选C，与原答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "并集与交集",
+    "集合与元素的概念"
+   ],
+   "id": "MOCK-V983-MATH-SETS53-01",
+   "no": "1",
+   "options": [
+    "A. 1",
+    "B. 2",
+    "C. 3",
+    "D. 4"
+   ],
+   "paperId": "mock-v983-math-sets53",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "2024版新高考数学5·3A版专题一1.1集合（分层集训）公开预览含答案（夜雨聆风）https://www.yeyulingfeng.com/wendang/91346036.html 第1题",
+   "stem": "（2023届福建漳州质检）已知集合A={4,5,6,7}，B={6,7,8}，全集U=A∪B，则集合∁U(A∩B)中的元素个数为（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第一章 集合与常用逻辑用语",
+    "集合的基本运算",
+    "补集",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "ab可取0、1、2、4，故B={0,1,2,4}，共4个。选C，与原答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "集合与元素的概念",
+    "集合之间关系的判断"
+   ],
+   "id": "MOCK-V983-MATH-SETS53-05",
+   "no": "5",
+   "options": [
+    "A. 2",
+    "B. 3",
+    "C. 4",
+    "D. 5"
+   ],
+   "paperId": "mock-v983-math-sets53",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "2024版新高考数学5·3A版专题一1.1集合（分层集训）公开预览含答案（夜雨聆风）https://www.yeyulingfeng.com/wendang/91346036.html 第5题",
+   "stem": "（2022山东聊城二模）已知集合A={0,1,2}，B={ab|a∈A，b∈A}，则集合B中元素的个数为（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第一章 集合与常用逻辑用语",
+    "集合的概念与表示",
+    "元素个数",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "A中至少含2、3，故log₂k>3，k>8。选D，与原答案一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "集合与元素的概念",
+    "集合之间关系的判断"
+   ],
+   "id": "MOCK-V983-MATH-SETS53-06",
+   "no": "6",
+   "options": [
+    "A. k≥16",
+    "B. k>16",
+    "C. k≥8",
+    "D. k>8"
+   ],
+   "paperId": "mock-v983-math-sets53",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "2024版新高考数学5·3A版专题一1.1集合（分层集训）公开预览含答案（夜雨聆风）https://www.yeyulingfeng.com/wendang/91346036.html 第6题",
+   "stem": "（2022广东深圳光明二模）已知集合A={x∈N|1<x<log₂k}，若集合A中至少有2个元素，则（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第一章 集合与常用逻辑用语",
+    "集合的概念与表示",
+    "对数不等式",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "C必含1、2，3、4各可取可不取，共4个：{1,2}、{1,2,3}、{1,2,4}、{1,2,3,4}。选D，与原解析所列一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "集合之间关系的判断",
+    "并集与交集"
+   ],
+   "id": "MOCK-V983-MATH-SETS53-07",
+   "no": "7",
+   "options": [
+    "A. 1",
+    "B. 2",
+    "C. 3",
+    "D. 4"
+   ],
+   "paperId": "mock-v983-math-sets53",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "2024版新高考数学5·3A版专题一1.1集合（分层集训）公开预览含答案（夜雨聆风）https://www.yeyulingfeng.com/wendang/91346036.html 子集个数题（B据原解析所列C还原）",
+   "stem": "已知集合A={1,2}，B={1,2,3,4}，满足A⊆C⊆B的集合C的个数为（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第一章 集合与常用逻辑用语",
+    "集合间的基本关系",
+    "子集个数",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}
