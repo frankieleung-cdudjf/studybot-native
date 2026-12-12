@@ -1,5 +1,5 @@
 {
- "batch": "小红书第12批OCR入库（2026-12-12）新增15套/204题（数学62、化学57、物理44、生物34、英语7；双验闸门：独立复算+原答案对照，不一致/印刷错误/双解/缺页截断跳过明示，无答案自制参考答案，图依赖题figure_audit --gate通过）；逐张OCR+逐题多标签。累计837套、结构化830套/11748题，距25000差13252道。三镜像已同步。语文/地理零新增。",
+ "batch": "抖音第五批OCR入库（2026-12-13）新增5套/121题（数学16、化学17、生物25、物理13、英语50；截图PDF内嵌原图提取逐题转录，双验闸门：独立复算+原答案对照，缺页/不一致/题面矛盾跳过明示，无答案自制参考答案，图依赖题带SVG图示）；逐题多标签。累计842套、结构化835套/11869题，距25000差13131道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -25765,39 +25765,194 @@
    "title": "英语概要写作与读后续写专项",
    "totalScore": 40,
    "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "高二选择性必修三期中数学试卷（抖音图片套卷6张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dy5-math-xuanbi3",
+   "note": "抖音公开帖OCR入库第五批（试题4页+答案2页，内嵌图缺试题第1页，第1-6题无题干跳过明示，独立复算与原答案双验一致）；16题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "高二选择性必修三期中数学试卷（抖音图片套卷6张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 16,
+   "structure": {
+    "objective": 6,
+    "subjective": 10
+   },
+   "structuredFile": "mock-dy5-math-xuanbi3.json",
+   "subject": "数学",
+   "title": "高二选择性必修三期中数学试卷",
+   "totalScore": 150,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "渭南高二选择性必修二化学月考卷（抖音图片套卷8张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dy5-chem-weinan",
+   "note": "抖音公开帖OCR入库第五批（内嵌图得第1-7页第7页截断、第8页缺失，第18题跳过明示，无印刷答案自制参考答案复算）；17题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "渭南高二选择性必修二化学月考卷（抖音图片套卷8张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "陕西",
+   "questionCount": 17,
+   "structure": {
+    "objective": 14,
+    "subjective": 3
+   },
+   "structuredFile": "mock-dy5-chem-weinan.json",
+   "subject": "化学",
+   "title": "渭南高二选择性必修二化学月考卷",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高二期初必修二选必一生物联考卷（抖音图片套卷6张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dy5-bio-qichu",
+   "note": "抖音公开帖OCR入库第五批（6页齐，无印刷答案自制参考答案复算，手写批注仅参考且一致）；25题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "高二期初必修二选必一生物联考卷（抖音图片套卷6张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 25,
+   "structure": {
+    "objective": 20,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dy5-bio-qichu.json",
+   "subject": "生物",
+   "title": "高二期初必修二选必一生物联考卷",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高二必修三全册物理期中试卷（抖音图片套卷6张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dy5-phys-bixiu3",
+   "note": "抖音公开帖OCR入库第五批（内嵌图得第1-5页、第6页缺失，第14-15题跳过明示，无印刷答案自制参考答案复算）；13题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "高二必修三全册物理期中试卷（抖音图片套卷6张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 13,
+   "structure": {
+    "objective": 10,
+    "subjective": 3
+   },
+   "structuredFile": "mock-dy5-phys-bixiu3.json",
+   "subject": "物理",
+   "title": "高二必修三全册物理期中试卷",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高一英语联考期中试卷（抖音图片套卷10张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dy5-eng-liankao",
+   "note": "抖音公开帖OCR入库第五批（内嵌图得9页缺第9页，第46-57题及58-60、完形34双解跳过明示，无印刷答案自制参考答案核定）；50题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "高一英语联考期中试卷（抖音图片套卷10张）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "广东",
+   "questionCount": 50,
+   "structure": {
+    "objective": 39,
+    "subjective": 11
+   },
+   "structuredFile": "mock-dy5-eng-liankao.json",
+   "subject": "英语",
+   "title": "高一英语联考期中试卷",
+   "totalScore": 120,
+   "year": 2026
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 165,
-   "structured": 2044
+   "papers": 166,
+   "structured": 2061
   },
   "数学": {
-   "papers": 175,
-   "structured": 2226
+   "papers": 176,
+   "structured": 2242
   },
   "物理": {
-   "papers": 125,
-   "structured": 1440
+   "papers": 126,
+   "structured": 1453
   },
   "生物": {
-   "papers": 155,
-   "structured": 2003
+   "papers": 156,
+   "structured": 2028
   },
   "英语": {
-   "papers": 217,
-   "structured": 4035
+   "papers": 218,
+   "structured": 4085
   }
  },
  "scope": "2022-2026年全国各地高中模拟试卷，5科（数英物化生），高一至高三",
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 837,
-  "searchIndexEntries": 672,
-  "structuredPapers": 830,
-  "structuredQuestions": 11748
+  "papers": 842,
+  "searchIndexEntries": 677,
+  "structuredPapers": 835,
+  "structuredQuestions": 11869
  },
- "updatedAt": "2026-12-12",
+ "updatedAt": "2026-12-13",
  "version": 91
 }

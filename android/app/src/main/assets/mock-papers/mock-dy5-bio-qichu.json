@@ -1,0 +1,832 @@
+{
+ "paper": {
+  "id": "mock-dy5-bio-qichu",
+  "province": "全国",
+  "subject": "生物",
+  "year": 2026,
+  "duration": 75,
+  "totalScore": 100
+ },
+ "questions": [
+  {
+   "id": "MOCK-DY5-BIO-QICHU-01",
+   "no": 1,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "家鸡的羽腿和光腿性状的遗传遵循分离定律,下列相关叙述正确的是",
+   "options": [
+    "A. 控制羽腿与光腿的基因位于非同源染色体上",
+    "B. 羽腿×光腿,后代出现羽腿∶光腿=1∶1的现象叫作性状分离",
+    "C. 羽腿与光腿属于相对性状,由一对等位基因控制",
+    "D. 羽腿×羽腿,后代均为羽腿,说明羽腿为显性性状"
+   ],
+   "answer": "C",
+   "analysis": "分离定律适用于一对同源染色体上的等位基因,A错误;性状分离指杂种后代同时出现显性性状和隐性性状,1∶1本身不叫性状分离,B错误;题干已指明遵循分离定律,故为一对等位基因控制的相对性状,C正确;羽腿亲本若均为隐性纯合子,后代也全为羽腿,不能据此判断显隐性,D错误。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "分离定律",
+    "相对性状",
+    "等位基因",
+    "性状分离",
+    "显隐性判断"
+   ],
+   "checkpointTags": [
+    "分离定律的内容与实质",
+    "显隐性性状的判断方法",
+    "一对相对性状的杂交实验",
+    "基因型与表型的推断"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第1题"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-02",
+   "no": 2,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "DNA熔解温度(Tm)是使DNA双螺旋结构解开一半时所需要的温度,不同种类DNA的Tm值不同。如图表示DNA分子中G+C含量(占全部碱基的比例)与Tm值的关系。图意:G+C含量随Tm升高而升高,呈近似线性正相关;G+C含量为40%时,Tm约为90℃。下列叙述错误的是",
+   "options": [
+    "A. 沃森和克里克主要根据DNA衍射图谱相关数据推算出DNA呈螺旋结构",
+    "B. DNA分子中G+C含量越高,Tm值也越高,这与C—G配对形成3个氢键有关",
+    "C. 若某DNA分子中A+T含量为60%,则该DNA分子的Tm值约为90℃",
+    "D. DNA分子在人体细胞内解开双螺旋结构时的温度与其在体外测得的Tm值相同"
+   ],
+   "answer": "D",
+   "analysis": "A、B正确;C中G+C=1-60%=40%,由图读得Tm约90℃,正确;体内解旋由解旋酶等在常温下催化并需能量,与体外加热熔解的Tm不同,D错误。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "DNA熔解温度",
+    "G+C含量",
+    "氢键",
+    "双螺旋结构",
+    "曲线读图"
+   ],
+   "checkpointTags": [
+    "DNA 双螺旋结构模型的构建",
+    "DNA 的结构特点",
+    "碱基互补配对原则",
+    "碱基比例的相关计算"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第2题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 920 300\" font-family=\"sans-serif\" font-size=\"17\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"140\" y1=\"250\" x2=\"760\" y2=\"250\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"140\" y1=\"250\" x2=\"140\" y2=\"40\" stroke=\"black\" stroke-width=\"2\" /><text x=\"770\" y=\"255\" font-size=\"17\" text-anchor=\"start\" >Tm/℃</text><text x=\"60\" y=\"50\" font-size=\"17\" text-anchor=\"start\" >G+C含量/%</text><line x1=\"140\" y1=\"250\" x2=\"140\" y2=\"258\" stroke=\"black\" stroke-width=\"2\" /><text x=\"140\" y=\"278\" font-size=\"15\" text-anchor=\"middle\" >60</text><line x1=\"250\" y1=\"250\" x2=\"250\" y2=\"258\" stroke=\"black\" stroke-width=\"2\" /><text x=\"250\" y=\"278\" font-size=\"15\" text-anchor=\"middle\" >70</text><line x1=\"360\" y1=\"250\" x2=\"360\" y2=\"258\" stroke=\"black\" stroke-width=\"2\" /><text x=\"360\" y=\"278\" font-size=\"15\" text-anchor=\"middle\" >80</text><line x1=\"470\" y1=\"250\" x2=\"470\" y2=\"258\" stroke=\"black\" stroke-width=\"2\" /><text x=\"470\" y=\"278\" font-size=\"15\" text-anchor=\"middle\" >90</text><line x1=\"580\" y1=\"250\" x2=\"580\" y2=\"258\" stroke=\"black\" stroke-width=\"2\" /><text x=\"580\" y=\"278\" font-size=\"15\" text-anchor=\"middle\" >100</text><line x1=\"690\" y1=\"250\" x2=\"690\" y2=\"258\" stroke=\"black\" stroke-width=\"2\" /><text x=\"690\" y=\"278\" font-size=\"15\" text-anchor=\"middle\" >110</text><line x1=\"132\" y1=\"250\" x2=\"140\" y2=\"250\" stroke=\"black\" stroke-width=\"2\" /><text x=\"125\" y=\"255\" font-size=\"15\" text-anchor=\"end\" >0</text><line x1=\"132\" y1=\"210\" x2=\"140\" y2=\"210\" stroke=\"black\" stroke-width=\"2\" /><text x=\"125\" y=\"215\" font-size=\"15\" text-anchor=\"end\" >20</text><line x1=\"132\" y1=\"170\" x2=\"140\" y2=\"170\" stroke=\"black\" stroke-width=\"2\" /><text x=\"125\" y=\"175\" font-size=\"15\" text-anchor=\"end\" >40</text><line x1=\"132\" y1=\"130\" x2=\"140\" y2=\"130\" stroke=\"black\" stroke-width=\"2\" /><text x=\"125\" y=\"135\" font-size=\"15\" text-anchor=\"end\" >60</text><line x1=\"132\" y1=\"90\" x2=\"140\" y2=\"90\" stroke=\"black\" stroke-width=\"2\" /><text x=\"125\" y=\"95\" font-size=\"15\" text-anchor=\"end\" >80</text><line x1=\"132\" y1=\"50\" x2=\"140\" y2=\"50\" stroke=\"black\" stroke-width=\"2\" /><text x=\"125\" y=\"55\" font-size=\"15\" text-anchor=\"end\" >100</text><line x1=\"250\" y1=\"250\" x2=\"690\" y2=\"55\" stroke=\"black\" stroke-width=\"3\" /><circle cx=\"360\" cy=\"205\" r=\"5\" fill=\"white\" stroke=\"black\"/><circle cx=\"430\" cy=\"175\" r=\"5\" fill=\"white\" stroke=\"black\"/><circle cx=\"480\" cy=\"150\" r=\"5\" fill=\"white\" stroke=\"black\"/><circle cx=\"540\" cy=\"125\" r=\"5\" fill=\"white\" stroke=\"black\"/><circle cx=\"600\" cy=\"95\" r=\"5\" fill=\"white\" stroke=\"black\"/><circle cx=\"650\" cy=\"75\" r=\"5\" fill=\"white\" stroke=\"black\"/><line x1=\"140\" y1=\"170\" x2=\"470\" y2=\"170\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"6 5\"/><line x1=\"470\" y1=\"170\" x2=\"470\" y2=\"250\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"6 5\"/><text x=\"480\" y=\"165\" font-size=\"16\" text-anchor=\"start\" >G+C=40%时Tm≈90℃</text></svg>"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-03",
+   "no": 3,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "科学家以大肠杆菌为实验材料,运用同位素标记技术设计实验,证明了DNA进行半保留复制。下列叙述错误的是",
+   "options": [
+    "A. 将提取的大肠杆菌的DNA置于含¹⁴N的培养液中培养",
+    "B. 该实验证明DNA半保留复制运用了演绎推理的科学方法",
+    "C. 碱基互补配对原则保证了大肠杆菌DNA复制的准确性",
+    "D. 解旋酶将DNA双链解开,断裂氢键需要细胞提供能量"
+   ],
+   "answer": "A",
+   "analysis": "实验应先在含¹⁵N培养液中培养大肠杆菌,再转移到含¹⁴N培养液中培养大肠杆菌后提取DNA离心,而非培养提取出的DNA,A错误;B、C、D正确。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "半保留复制",
+    "同位素标记",
+    "大肠杆菌",
+    "演绎推理",
+    "解旋酶"
+   ],
+   "checkpointTags": [
+    "DNA 半保留复制的实验证据",
+    "DNA 复制的过程",
+    "DNA 复制的条件、场所与特点",
+    "DNA 的准确复制与意义"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第3题"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-04",
+   "no": 4,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "细胞中的RNA有mRNA、rRNA、tRNA和miRNA(长度约为22个核苷酸的微小RNA)等。下列叙述错误的是",
+   "options": [
+    "A. mRNA能够传递遗传信息",
+    "B. rRNA参与核糖体的组成",
+    "C. tRNA的5′端结合氨基酸",
+    "D. miRNA元素组成为C、H、O、N、P"
+   ],
+   "answer": "C",
+   "analysis": "mRNA传递遗传信息、rRNA参与组成核糖体、RNA元素组成为C、H、O、N、P,A、B、D正确;tRNA结合氨基酸的是3′端,C错误。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "mRNA",
+    "rRNA",
+    "tRNA",
+    "miRNA",
+    "RNA元素组成"
+   ],
+   "checkpointTags": [
+    "核酸的种类与分布",
+    "核苷酸的结构与组成",
+    "转录的过程",
+    "翻译的过程"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第4题"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-05",
+   "no": 5,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "DNA甲基化能够影响生物体的代谢过程。研究发现,瘦素基因(Lep)的表达也受到DNA甲基化影响,瘦素能抑制食欲、增加能量消耗。下列叙述错误的是",
+   "options": [
+    "A. 瘦素基因的表达具有细胞特异性",
+    "B. 瘦素基因表达受到表观遗传调控",
+    "C. 瘦素基因的甲基化会影响其转录",
+    "D. 抑制瘦素基因表达一定会导致肥胖"
+   ],
+   "answer": "D",
+   "analysis": "基因选择性表达具细胞特异性,DNA甲基化属表观遗传并影响转录,A、B、C正确;肥胖还受饮食、运动等其他因素影响,抑制瘦素基因表达不一定导致肥胖,D错误。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "DNA甲基化",
+    "瘦素基因",
+    "表观遗传",
+    "选择性表达",
+    "肥胖"
+   ],
+   "checkpointTags": [
+    "表观遗传",
+    "基因的选择性表达",
+    "基因与性状的对应关系",
+    "生物体的性状由基因与环境共同决定"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第5题"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-06",
+   "no": 6,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "如图所示,人类7号和9号染色体之间可发生易位,其中7⁺、9⁺表示易位的染色体,7和7⁺、9和9⁺可以正常联会。若细胞中有3个R片段的个体表现为痴呆,只有1个R片段的个体将会发生早期胚胎流产,下列叙述正确的是。图意:R片段原位于9号染色体上,易位后位于7⁺上,9⁺缺失R片段;易位后表型正常个体为77⁺/99⁺,含2个R片段。",
+   "options": [
+    "A. 图中的易位属于基因突变",
+    "B. 痴呆个体一定含有致病基因",
+    "C. 与77/99男性婚配的77⁺/99⁺女性流产的概率为1/4",
+    "D. 77⁺/99⁺个体的细胞中只含有2个R片段"
+   ],
+   "answer": "C",
+   "analysis": "易位属染色体结构变异,A错误;痴呆源于R片段剂量异常,属染色体异常,不一定含致病基因,B错误;R片段数7=0、7⁺=1、9=1、9⁺=0,女性配子为79、79⁺、7⁺9、7⁺9⁺各1/4,与男性配子79结合后子代R片段数依次为2、1、3、2,1个R片段流产概率1/4,C正确;DNA复制后R片段数为4,配子中为1,D表述绝对化错误。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "染色体易位",
+    "R片段剂量",
+    "染色体结构变异",
+    "流产概率",
+    "配子类型"
+   ],
+   "checkpointTags": [
+    "染色体结构变异的类型",
+    "染色体数目变异",
+    "人类遗传病的类型",
+    "遗传概率的计算（加法定律与乘法定律）"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第6题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 920 320\" font-family=\"sans-serif\" font-size=\"17\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"460\" y=\"35\" font-size=\"18\" text-anchor=\"middle\" >R片段位于9号染色体上,易位后位于7+上;9+缺失R片段</text><text x=\"230\" y=\"60\" font-size=\"18\" text-anchor=\"middle\" >易位前</text><rect x=\"120\" y=\"70\" width=\"44\" height=\"150\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"142\" y=\"250\" font-size=\"18\" text-anchor=\"middle\" >7</text><rect x=\"180\" y=\"70\" width=\"44\" height=\"150\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"202\" y=\"250\" font-size=\"18\" text-anchor=\"middle\" >7</text><rect x=\"250\" y=\"70\" width=\"44\" height=\"150\" fill=\"#666\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"250\" y=\"70\" width=\"44\" height=\"42\" fill=\"#444\" stroke=\"black\" stroke-width=\"2\"/><text x=\"272\" y=\"250\" font-size=\"18\" text-anchor=\"middle\" >9</text><rect x=\"310\" y=\"70\" width=\"44\" height=\"150\" fill=\"#666\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"310\" y=\"70\" width=\"44\" height=\"42\" fill=\"#444\" stroke=\"black\" stroke-width=\"2\"/><text x=\"332\" y=\"250\" font-size=\"18\" text-anchor=\"middle\" >9</text><text x=\"650\" y=\"60\" font-size=\"18\" text-anchor=\"middle\" >易位后(表型正常)</text><rect x=\"520\" y=\"70\" width=\"44\" height=\"150\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"542\" y=\"250\" font-size=\"18\" text-anchor=\"middle\" >7</text><rect x=\"580\" y=\"70\" width=\"44\" height=\"150\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"580\" y=\"70\" width=\"44\" height=\"42\" fill=\"#444\" stroke=\"black\" stroke-width=\"2\"/><text x=\"602\" y=\"250\" font-size=\"18\" text-anchor=\"middle\" >7+</text><rect x=\"650\" y=\"70\" width=\"44\" height=\"150\" fill=\"#666\" stroke=\"black\" stroke-width=\"2\"/><text x=\"672\" y=\"250\" font-size=\"18\" text-anchor=\"middle\" >9+</text><rect x=\"710\" y=\"70\" width=\"44\" height=\"150\" fill=\"#666\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"710\" y=\"70\" width=\"44\" height=\"42\" fill=\"#444\" stroke=\"black\" stroke-width=\"2\"/><text x=\"732\" y=\"250\" font-size=\"18\" text-anchor=\"middle\" >9</text><text x=\"460\" y=\"290\" font-size=\"17\" text-anchor=\"middle\" >R片段数:7=0,7+=1,9=1,9+=0;正常个体77+/99+含2个R片段</text></svg>"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-07",
+   "no": 7,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "下列关于人类遗传病和调查人群中红绿色盲发病率的叙述,错误的是",
+   "options": [
+    "A. 人类遗传病主要有单基因遗传病、多基因遗传病和染色体异常遗传病",
+    "B. 唐氏综合征(21三体综合征)可以通过基因检测的方法进行诊断",
+    "C. 调查红绿色盲发病率应保证调查的群体足够大,预期女性发病率小于男性",
+    "D. 产前诊断可初步确定胎儿是否患有猫叫综合征或某些先天性疾病"
+   ],
+   "answer": "B",
+   "analysis": "A、C、D正确;唐氏综合征为染色体数目异常,无特定致病基因,应通过染色体检查(核型分析)诊断,B错误。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "人类遗传病",
+    "唐氏综合征",
+    "红绿色盲调查",
+    "产前诊断",
+    "染色体异常"
+   ],
+   "checkpointTags": [
+    "人类遗传病的类型",
+    "常见单基因遗传病及其特点",
+    "染色体异常遗传病（21 三体综合征等）",
+    "遗传病的监测和预防",
+    "调查人群中的遗传病 *"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第7题"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-08",
+   "no": 8,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "2025年7月,古生物学家在辽宁金牛山溶洞中发现了人类骨架和石制工具化石,与人类化石共同出土的还有28种动物化石以及一些植物化石。下列叙述错误的是",
+   "options": [
+    "A. 化石是研究生物进化的非常重要的间接证据",
+    "B. 从人类骨架化石可推测远古金牛山人的体型大小",
+    "C. 溶洞动植物化石可大体反映远古金牛山人的食物结构",
+    "D. 测定化石中¹⁴C和¹²C的比例可推测化石中生物所生存的年代"
+   ],
+   "answer": "A",
+   "analysis": "化石是研究生物进化最直接、最重要的证据,A错误;B、C、D正确。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "化石证据",
+    "共同祖先",
+    "碳14测年",
+    "人类进化",
+    "食物结构"
+   ],
+   "checkpointTags": [
+    "生物有共同祖先的证据",
+    "达尔文的自然选择学说",
+    "进化理论的综合辨析",
+    "生物多样性的层次与形成"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第8题"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-09",
+   "no": 9,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "进化树是表示物种间亲缘关系的树形图。某科研团队结合油脂合成相关基因测序结果构建了如图所示的进化树。图意:芝麻与野生橄榄为姐妹群,花生与棉花为姐妹群,毛果杨最早分出;分支点为由此演化出的所有物种的共同祖先。下列叙述正确的是",
+   "options": [
+    "A. 比对以上生物油脂合成相关基因序列为研究生物进化提供了细胞水平的证据",
+    "B. 葡萄和马铃薯等8种植物的进化关系是共同由来学说的体现和自然选择的结果",
+    "C. 棉花油脂合成相关基因的单链与花生对应基因的单链形成的杂合双链区比棉花与毛果杨的少",
+    "D. 芝麻和野生橄榄由于地理隔离导致其种群基因库差异增加,演化为两个物种"
+   ],
+   "answer": "B",
+   "analysis": "基因序列比对提供分子水平证据,A错误;8种植物有共同祖先,进化关系体现共同由来并经自然选择,B正确;棉花与花生亲缘关系比棉花与毛果杨更近,杂合双链区应更多,C错误;仅凭进化树不能断定芝麻与野生橄榄的分化由地理隔离导致,且形成新物种的标志是生殖隔离,D错误。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "进化树",
+    "共同由来",
+    "自然选择",
+    "分子证据",
+    "杂合双链区"
+   ],
+   "checkpointTags": [
+    "生物有共同祖先的证据",
+    "适应与自然选择",
+    "现代生物进化理论的要点",
+    "物种的概念与生殖隔离的判断"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第9题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 920 390\" font-family=\"sans-serif\" font-size=\"17\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"460\" y=\"30\" font-size=\"18\" text-anchor=\"middle\" >进化树(分支点为由此演化出的所有物种的共同祖先)</text><line x1=\"80\" y1=\"255\" x2=\"140\" y2=\"255\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"140\" y1=\"105\" x2=\"140\" y2=\"325\" stroke=\"black\" stroke-width=\"2\" /><text x=\"560\" y=\"76\" font-size=\"18\" text-anchor=\"start\" >葡萄</text><text x=\"560\" y=\"111\" font-size=\"18\" text-anchor=\"start\" >马铃薯</text><text x=\"560\" y=\"146\" font-size=\"18\" text-anchor=\"start\" >咖啡</text><text x=\"560\" y=\"181\" font-size=\"18\" text-anchor=\"start\" >芝麻</text><text x=\"560\" y=\"216\" font-size=\"18\" text-anchor=\"start\" >野生橄榄</text><text x=\"560\" y=\"261\" font-size=\"18\" text-anchor=\"start\" >花生</text><text x=\"560\" y=\"296\" font-size=\"18\" text-anchor=\"start\" >棉花</text><text x=\"560\" y=\"331\" font-size=\"18\" text-anchor=\"start\" >毛果杨</text><line x1=\"140\" y1=\"325\" x2=\"550\" y2=\"325\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"140\" y1=\"272\" x2=\"220\" y2=\"272\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"220\" y1=\"255\" x2=\"220\" y2=\"290\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"220\" y1=\"255\" x2=\"550\" y2=\"255\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"220\" y1=\"290\" x2=\"550\" y2=\"290\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"140\" y1=\"140\" x2=\"200\" y2=\"140\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"200\" y1=\"70\" x2=\"200\" y2=\"192\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"200\" y1=\"70\" x2=\"550\" y2=\"70\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"200\" y1=\"105\" x2=\"550\" y2=\"105\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"200\" y1=\"157\" x2=\"280\" y2=\"157\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"280\" y1=\"140\" x2=\"280\" y2=\"192\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"280\" y1=\"140\" x2=\"550\" y2=\"140\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"280\" y1=\"192\" x2=\"360\" y2=\"192\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"360\" y1=\"175\" x2=\"360\" y2=\"210\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"360\" y1=\"175\" x2=\"550\" y2=\"175\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"360\" y1=\"210\" x2=\"550\" y2=\"210\" stroke=\"black\" stroke-width=\"2\" /><text x=\"460\" y=\"365\" font-size=\"16\" text-anchor=\"middle\" >芝麻与野生橄榄为姐妹群;花生与棉花为姐妹群;毛果杨最早分出</text></svg>"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-10",
+   "no": 10,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "下列关于人体体液的叙述,正确的是",
+   "options": [
+    "A. 体液是由细胞内液、组织液、血液和淋巴液等组成",
+    "B. 大脑细胞间隙的液体属于人体内环境的组成部分",
+    "C. 人体内细胞生活的直接环境都是组织液",
+    "D. 细胞内液含有无机盐,是一种类似于海水的盐溶液"
+   ],
+   "answer": "B",
+   "analysis": "体液由细胞内液和细胞外液组成,细胞外液包括组织液、血浆和淋巴液,血液不等于血浆,A错误;大脑细胞间隙液体为组织液,属内环境,B正确;血细胞直接生活在血浆中、淋巴细胞生活在淋巴液或血浆中,C错误;与海水成分相近的是血浆等细胞外液,D错误。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "体液",
+    "内环境",
+    "组织液",
+    "血浆",
+    "细胞外液"
+   ],
+   "checkpointTags": [
+    "体液与内环境的组成",
+    "血浆、组织液与淋巴液之间的关系",
+    "内环境与细胞的物质交换",
+    "血液、血浆与血清的辨析"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第10题"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-11",
+   "no": 11,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "下列关于人体内环境与稳态的叙述,错误的是",
+   "options": [
+    "A. 无氧呼吸产生的乳酸排出细胞后可与内环境中的H₂CO₃发生中和反应",
+    "B. 血浆渗透压的大小主要与无机盐、蛋白质的含量有关",
+    "C. 维持内环境稳态需要人体各器官、系统协调一致的运行",
+    "D. 人体内的水和无机盐等代谢紊乱可能会导致组织水肿"
+   ],
+   "answer": "A",
+   "analysis": "乳酸进入内环境后与HCO₃⁻发生中和反应,而非H₂CO₃,A错误;B、C、D正确。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "内环境稳态",
+    "乳酸缓冲",
+    "血浆渗透压",
+    "组织水肿",
+    "碳酸氢盐"
+   ],
+   "checkpointTags": [
+    "内环境的理化性质（渗透压、酸碱度、温度）",
+    "稳态的概念",
+    "模拟生物体维持 pH 的稳定实验",
+    "稳态失调的实例分析（组织水肿等）"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第11题"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-12",
+   "no": 12,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "某科技公司研发了一款可穿戴智能手环,能实时监测血糖、血氧饱和度、心率等指标,并利用AI算法为糖尿病患者的健康管理提供个性化建议。下列叙述正确的是",
+   "options": [
+    "A. 心脏活动的稳态(如心率、血压)需要机体内环境维持相对稳定状态",
+    "B. 糖尿病患者血糖浓度过高不会导致细胞外液的理化性质发生变化",
+    "C. 多食富含铁的食物能增加内环境中血红蛋白的含量,提高血氧饱和度",
+    "D. 智能手环监测的血糖、血氧饱和度与心率均属于内环境的理化性质"
+   ],
+   "answer": "A",
+   "analysis": "A正确;血糖过高会改变细胞外液渗透压等理化性质,B错误;血红蛋白位于红细胞内,不属于内环境成分,C错误;血糖属内环境化学成分、心率不属理化性质,D错误。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "智能手环",
+    "血糖",
+    "血氧饱和度",
+    "内环境理化性质",
+    "血红蛋白"
+   ],
+   "checkpointTags": [
+    "内环境的化学成分",
+    "内环境成分的综合判断",
+    "稳态的意义",
+    "糖尿病及其防治"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第12题"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-13",
+   "no": 13,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "某同学进行“模拟生物体维持pH的稳定”实验时,向适量的自来水、缓冲液、马铃薯匀浆、蛋清稀释液中逐滴加入某种物质,检测溶液pH变化,探究结果如图所示。图意:随滴数增加各组pH均下降;0→30滴约读:自来水7.8→3.0、缓冲液7.1→6.4、马铃薯匀浆6.7→5.3、蛋清稀释液8.9→7.3。根据实验结果分析,下列叙述正确的是",
+   "options": [
+    "A. 该实验的自变量为溶液种类和滴加NaOH溶液的滴数,因变量为pH的变化",
+    "B. 通过比较各组在加入某种物质后pH的变化,可推测生物体如何维持pH稳定",
+    "C. 缓冲液组的缓冲能力最强,推测马铃薯匀浆、蛋清稀释液中含有缓冲物质",
+    "D. 蛋清稀释液组的初始pH最高,对酸或碱的缓冲能力小于马铃薯匀浆组"
+   ],
+   "answer": "C",
+   "analysis": "pH下降说明滴加的是酸性物质(如盐酸)而非NaOH,A错误;本实验仅模拟加酸情形且材料为匀浆、蛋清稀释液,B表述过宽,不能据此推测生物体维持pH稳定的完整机制;缓冲液组pH变化最小(约0.7),缓冲能力最强,马铃薯匀浆与蛋清稀释液pH变化远小于自来水,推测含缓冲物质,C正确;实验无加碱数据,不能判断对碱的缓冲能力,D错误。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "模拟pH稳定",
+    "缓冲物质",
+    "马铃薯匀浆",
+    "蛋清稀释液",
+    "实验变量"
+   ],
+   "checkpointTags": [
+    "模拟生物体维持 pH 的稳定实验",
+    "内环境的理化性质（渗透压、酸碱度、温度）",
+    "稳态的调节机制（神经—体液—免疫调节网络）",
+    "内环境成分的综合判断"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第13题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 920 340\" font-family=\"sans-serif\" font-size=\"17\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"130\" y1=\"260\" x2=\"700\" y2=\"260\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"130\" y1=\"260\" x2=\"130\" y2=\"40\" stroke=\"black\" stroke-width=\"2\" /><text x=\"710\" y=\"265\" font-size=\"17\" text-anchor=\"start\" >(滴)</text><text x=\"70\" y=\"50\" font-size=\"17\" text-anchor=\"start\" >pH</text><line x1=\"130\" y1=\"260\" x2=\"130\" y2=\"268\" stroke=\"black\" stroke-width=\"2\" /><text x=\"130\" y=\"288\" font-size=\"15\" text-anchor=\"middle\" >0</text><line x1=\"220\" y1=\"260\" x2=\"220\" y2=\"268\" stroke=\"black\" stroke-width=\"2\" /><text x=\"220\" y=\"288\" font-size=\"15\" text-anchor=\"middle\" >5</text><line x1=\"310\" y1=\"260\" x2=\"310\" y2=\"268\" stroke=\"black\" stroke-width=\"2\" /><text x=\"310\" y=\"288\" font-size=\"15\" text-anchor=\"middle\" >10</text><line x1=\"400\" y1=\"260\" x2=\"400\" y2=\"268\" stroke=\"black\" stroke-width=\"2\" /><text x=\"400\" y=\"288\" font-size=\"15\" text-anchor=\"middle\" >15</text><line x1=\"490\" y1=\"260\" x2=\"490\" y2=\"268\" stroke=\"black\" stroke-width=\"2\" /><text x=\"490\" y=\"288\" font-size=\"15\" text-anchor=\"middle\" >20</text><line x1=\"580\" y1=\"260\" x2=\"580\" y2=\"268\" stroke=\"black\" stroke-width=\"2\" /><text x=\"580\" y=\"288\" font-size=\"15\" text-anchor=\"middle\" >25</text><line x1=\"670\" y1=\"260\" x2=\"670\" y2=\"268\" stroke=\"black\" stroke-width=\"2\" /><text x=\"670\" y=\"288\" font-size=\"15\" text-anchor=\"middle\" >30</text><line x1=\"122\" y1=\"260\" x2=\"130\" y2=\"260\" stroke=\"black\" stroke-width=\"2\" /><text x=\"115\" y=\"265\" font-size=\"15\" text-anchor=\"end\" >2</text><line x1=\"122\" y1=\"230\" x2=\"130\" y2=\"230\" stroke=\"black\" stroke-width=\"2\" /><text x=\"115\" y=\"235\" font-size=\"15\" text-anchor=\"end\" >3</text><line x1=\"122\" y1=\"200\" x2=\"130\" y2=\"200\" stroke=\"black\" stroke-width=\"2\" /><text x=\"115\" y=\"205\" font-size=\"15\" text-anchor=\"end\" >4</text><line x1=\"122\" y1=\"170\" x2=\"130\" y2=\"170\" stroke=\"black\" stroke-width=\"2\" /><text x=\"115\" y=\"175\" font-size=\"15\" text-anchor=\"end\" >5</text><line x1=\"122\" y1=\"140\" x2=\"130\" y2=\"140\" stroke=\"black\" stroke-width=\"2\" /><text x=\"115\" y=\"145\" font-size=\"15\" text-anchor=\"end\" >6</text><line x1=\"122\" y1=\"110\" x2=\"130\" y2=\"110\" stroke=\"black\" stroke-width=\"2\" /><text x=\"115\" y=\"115\" font-size=\"15\" text-anchor=\"end\" >7</text><line x1=\"122\" y1=\"80\" x2=\"130\" y2=\"80\" stroke=\"black\" stroke-width=\"2\" /><text x=\"115\" y=\"85\" font-size=\"15\" text-anchor=\"end\" >8</text><line x1=\"122\" y1=\"50\" x2=\"130\" y2=\"50\" stroke=\"black\" stroke-width=\"2\" /><text x=\"115\" y=\"55\" font-size=\"15\" text-anchor=\"end\" >9</text><polyline points=\"130,86.0 220,101.0 310,119.0 400,143.0 490,170.0 580,224.0 670,230.0\" fill=\"none\" stroke=\"black\" stroke-width=\"2.5\"/><circle cx=\"130\" cy=\"86.0\" r=\"4\" fill=\"white\" stroke=\"black\"/><circle cx=\"220\" cy=\"101.0\" r=\"4\" fill=\"white\" stroke=\"black\"/><circle cx=\"310\" cy=\"119.0\" r=\"4\" fill=\"white\" stroke=\"black\"/><circle cx=\"400\" cy=\"143.0\" r=\"4\" fill=\"white\" stroke=\"black\"/><circle cx=\"490\" cy=\"170.0\" r=\"4\" fill=\"white\" stroke=\"black\"/><circle cx=\"580\" cy=\"224.0\" r=\"4\" fill=\"white\" stroke=\"black\"/><circle cx=\"670\" cy=\"230.0\" r=\"4\" fill=\"white\" stroke=\"black\"/><polyline points=\"130,107.0 220,113.0 310,119.0 400,122.0 490,125.0 580,125.0 670,128.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"2.5\"/><circle cx=\"130\" cy=\"107.0\" r=\"4\" fill=\"white\" stroke=\"#555\"/><circle cx=\"220\" cy=\"113.0\" r=\"4\" fill=\"white\" stroke=\"#555\"/><circle cx=\"310\" cy=\"119.0\" r=\"4\" fill=\"white\" stroke=\"#555\"/><circle cx=\"400\" cy=\"122.0\" r=\"4\" fill=\"white\" stroke=\"#555\"/><circle cx=\"490\" cy=\"125.0\" r=\"4\" fill=\"white\" stroke=\"#555\"/><circle cx=\"580\" cy=\"125.0\" r=\"4\" fill=\"white\" stroke=\"#555\"/><circle cx=\"670\" cy=\"128.0\" r=\"4\" fill=\"white\" stroke=\"#555\"/><polyline points=\"130,119.0 220,128.0 310,137.0 400,143.0 490,152.0 580,158.0 670,161.0\" fill=\"none\" stroke=\"#888\" stroke-width=\"2.5\"/><circle cx=\"130\" cy=\"119.0\" r=\"4\" fill=\"white\" stroke=\"#888\"/><circle cx=\"220\" cy=\"128.0\" r=\"4\" fill=\"white\" stroke=\"#888\"/><circle cx=\"310\" cy=\"137.0\" r=\"4\" fill=\"white\" stroke=\"#888\"/><circle cx=\"400\" cy=\"143.0\" r=\"4\" fill=\"white\" stroke=\"#888\"/><circle cx=\"490\" cy=\"152.0\" r=\"4\" fill=\"white\" stroke=\"#888\"/><circle cx=\"580\" cy=\"158.0\" r=\"4\" fill=\"white\" stroke=\"#888\"/><circle cx=\"670\" cy=\"161.0\" r=\"4\" fill=\"white\" stroke=\"#888\"/><polyline points=\"130,53.0 220,55.99999999999997 310,65.0 400,74.00000000000003 490,83.0 580,92.0 670,101.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"130\" cy=\"53.0\" r=\"4\" fill=\"white\" stroke=\"#222\"/><circle cx=\"220\" cy=\"55.99999999999997\" r=\"4\" fill=\"white\" stroke=\"#222\"/><circle cx=\"310\" cy=\"65.0\" r=\"4\" fill=\"white\" stroke=\"#222\"/><circle cx=\"400\" cy=\"74.00000000000003\" r=\"4\" fill=\"white\" stroke=\"#222\"/><circle cx=\"490\" cy=\"83.0\" r=\"4\" fill=\"white\" stroke=\"#222\"/><circle cx=\"580\" cy=\"92.0\" r=\"4\" fill=\"white\" stroke=\"#222\"/><circle cx=\"670\" cy=\"101.0\" r=\"4\" fill=\"white\" stroke=\"#222\"/><text x=\"730\" y=\"80\" font-size=\"17\" text-anchor=\"start\" >— 自来水</text><text x=\"730\" y=\"120\" font-size=\"17\" text-anchor=\"start\" >— 缓冲液</text><text x=\"730\" y=\"160\" font-size=\"17\" text-anchor=\"start\" >— 马铃薯匀浆</text><text x=\"730\" y=\"200\" font-size=\"17\" text-anchor=\"start\" >— 蛋清稀释液</text><text x=\"415\" y=\"320\" font-size=\"16\" text-anchor=\"middle\" >逐滴加入酸性物质,pH下降;数值约读</text></svg>"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-14",
+   "no": 14,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "人体内有一个巨大的神经网络,其中大脑皮层包含的神经元就有140多亿个。下列叙述正确的是",
+   "options": [
+    "A. 左右大脑半球表面是大脑皮层,它是调节人体生命活动的最基本中枢",
+    "B. 在大脑皮层内,大量的神经细胞聚集在一起,形成许多不同的神经中枢",
+    "C. 神经元的轴突较长,有利于接收其他神经元由胞体传来的信息",
+    "D. 神经元是神经系统结构与功能的基本单位,依赖神经元就能完成神经系统的调节功能"
+   ],
+   "answer": "B",
+   "analysis": "大脑皮层是调节人体生命活动的最高级中枢,A错误;B正确;接收信息主要靠树突,轴突负责传出信息,C错误;神经系统还包括神经胶质细胞,D错误。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "大脑皮层",
+    "神经元",
+    "神经中枢",
+    "树突与轴突",
+    "神经胶质细胞"
+   ],
+   "checkpointTags": [
+    "神经系统的组成",
+    "神经元的结构与功能",
+    "中枢神经系统的组成与功能分工",
+    "神经纤维、神经与神经末梢"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第14题"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-15",
+   "no": 15,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "单选",
+   "score": 2,
+   "stem": "给家兔注射一定剂量的“交感神经阻断剂”,抑制交感神经活动,随后可观察到家兔出现呼吸频率降低、胃肠蠕动增强等现象。下列叙述正确的是",
+   "options": [
+    "A. 调节家兔呼吸的基本活动中枢位于下丘脑",
+    "B. 实验兔可能还会表现出瞳孔扩张等现象",
+    "C. 实验兔的副交感神经活动会相对占优势",
+    "D. 交感神经兴奋会促进胃肠蠕动、支气管扩张"
+   ],
+   "answer": "C",
+   "analysis": "呼吸基本中枢位于脑干,A错误;交感神经兴奋使瞳孔扩张,阻断后瞳孔应收缩,B错误;交感被抑制后副交感相对占优势,C正确;交感兴奋抑制胃肠蠕动、使支气管扩张,D错误。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "交感神经",
+    "副交感神经",
+    "自主神经",
+    "瞳孔",
+    "脑干呼吸中枢"
+   ],
+   "checkpointTags": [
+    "神经系统的组成",
+    "下丘脑与脑干的调节功能",
+    "神经调节与体液调节的比较",
+    "中枢神经系统的组成与功能分工"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第15题"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-16",
+   "no": 16,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "多选",
+   "score": 3,
+   "stem": "某植物叶形的宽叶和窄叶为一对相对性状,相关基因用A/a、B/b、C/c……表示。纯合的宽叶植株与纯合的窄叶植株进行杂交获得F₁,F₁自交,F₂表型及比例如表所示。表意:甲组F₂宽叶∶窄叶=3∶1,乙组=15∶1,丙组=63∶1(三组母本均为宽叶、父本均为窄叶,F₁均为宽叶)。下列叙述正确的是",
+   "options": [
+    "A. 该植物叶形至少受三对等位基因控制",
+    "B. 三个杂交组合中,窄叶植株的基因型均相同",
+    "C. 乙杂交组合中,F₂宽叶植株与F₁基因型相同的概率是1/4",
+    "D. 丙杂交组合中,F₂宽叶植株中纯合子占比为1/21"
+   ],
+   "answer": "AB",
+   "analysis": "3∶1、15∶1、63∶1分别对应1、2、3对等位基因杂合自交且仅全隐性为窄叶,故至少三对,A正确;窄叶均为全隐性纯合子(aabbdd),B正确;乙组F₁为AaBb,F₂中AaBb占4/16、宽叶占15/16,宽叶中与F₁基因型相同概率为4/15,C错误;丙组F₂宽叶纯合子有2³-1=7种基因型各占1/64,宽叶占63/64,占比7/63=1/9,D错误。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "叶形遗传",
+    "63比1",
+    "多对等位基因",
+    "全隐性窄叶",
+    "概率计算"
+   ],
+   "checkpointTags": [
+    "自由组合定律的应用（分支法与概率）",
+    "9∶3∶3∶1 的常见变式",
+    "基因互作与表型比变形分析",
+    "遗传概率的计算（加法定律与乘法定律）",
+    "基因型与表型的推断"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第16题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 920 180\" font-family=\"sans-serif\" font-size=\"17\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"60\" y=\"55\" font-size=\"19\" text-anchor=\"start\" >杂交组合: 甲 母本宽叶×父本窄叶 F1宽叶 F2宽叶∶窄叶=3∶1</text><text x=\"60\" y=\"100\" font-size=\"19\" text-anchor=\"start\" >乙 母本宽叶×父本窄叶 F1宽叶 F2宽叶∶窄叶=15∶1</text><text x=\"60\" y=\"145\" font-size=\"19\" text-anchor=\"start\" >丙 母本宽叶×父本窄叶 F1宽叶 F2宽叶∶窄叶=63∶1</text></svg>"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-17",
+   "no": 17,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "多选",
+   "score": 3,
+   "stem": "抗菌药物甲、乙、丙能够抑制细菌的生长,它们的抗菌机制如图所示。图意:DNA→DNA箭头处为药物甲,DNA→RNA箭头处为药物乙,RNA→蛋白质箭头处为药物丙。下列叙述正确的是",
+   "options": [
+    "A. 药物甲可能抑制细菌的RNA聚合酶活性",
+    "B. 药物乙可能干扰细菌DNA转录时A—T、T—A配对",
+    "C. 药物丙可能阻止mRNA在核糖体上的移动",
+    "D. 以上三种药物的抑菌机制都包含在中心法则中"
+   ],
+   "answer": "D",
+   "analysis": "药物甲作用于DNA复制,可能抑制解旋酶、DNA聚合酶等而非RNA聚合酶,A错误;转录配对为A—U、T—A等,不存在A—T配对,B错误;翻译时核糖体沿mRNA移动而非mRNA移动,C错误;DNA复制、转录、翻译均属中心法则,D正确。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "抗菌药物",
+    "中心法则",
+    "DNA复制",
+    "转录配对",
+    "翻译移动"
+   ],
+   "checkpointTags": [
+    "中心法则",
+    "DNA 复制的过程",
+    "转录的过程",
+    "翻译的过程"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第17题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 920 220\" font-family=\"sans-serif\" font-size=\"17\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><rect x=\"90\" y=\"70\" width=\"130\" height=\"55\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"155\" y=\"105\" font-size=\"20\" text-anchor=\"middle\" >DNA</text><line x1=\"220\" y1=\"97\" x2=\"290\" y2=\"97\" stroke=\"black\" stroke-width=\"3\" /><text x=\"255\" y=\"90\" font-size=\"22\" text-anchor=\"middle\" >→</text><rect x=\"290\" y=\"70\" width=\"130\" height=\"55\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"355\" y=\"105\" font-size=\"20\" text-anchor=\"middle\" >DNA</text><line x1=\"420\" y1=\"97\" x2=\"490\" y2=\"97\" stroke=\"black\" stroke-width=\"3\" /><text x=\"455\" y=\"90\" font-size=\"22\" text-anchor=\"middle\" >→</text><rect x=\"490\" y=\"70\" width=\"130\" height=\"55\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"555\" y=\"105\" font-size=\"20\" text-anchor=\"middle\" >RNA</text><line x1=\"620\" y1=\"97\" x2=\"690\" y2=\"97\" stroke=\"black\" stroke-width=\"3\" /><text x=\"655\" y=\"90\" font-size=\"22\" text-anchor=\"middle\" >→</text><rect x=\"690\" y=\"70\" width=\"130\" height=\"55\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"755\" y=\"105\" font-size=\"20\" text-anchor=\"middle\" >蛋白质</text><text x=\"255\" y=\"175\" font-size=\"18\" text-anchor=\"middle\" >↑ 药物甲</text><text x=\"455\" y=\"175\" font-size=\"18\" text-anchor=\"middle\" >↑ 药物乙</text><text x=\"655\" y=\"175\" font-size=\"18\" text-anchor=\"middle\" >↑ 药物丙</text></svg>"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-18",
+   "no": 18,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "多选",
+   "score": 3,
+   "stem": "电子烟的烟液中仍含有尼古丁。研究人员用人的肺细胞进行相关实验,实验结果如图所示。图意:细胞突变频率/(×10⁻⁵)约读,自发突变组生理盐水约7、尼古丁约9;紫外线诱导组生理盐水约43、尼古丁约146。下列叙述正确的是",
+   "options": [
+    "A. 基因突变具有普遍性,肺细胞中的基因突变也会自发产生",
+    "B. 某些物理因素和化学因素能诱发基因突变并提高突变率",
+    "C. 烟民借助电子烟来戒除烟瘾,诱发细胞癌变的风险为零",
+    "D. 实验结果表明尼古丁会使肺细胞对诱发因素的敏感性增强"
+   ],
+   "answer": "ABD",
+   "analysis": "自发突变组存在突变,A正确;紫外线(物理因素)与尼古丁(化学因素)均提高突变频率,B正确;尼古丁提高突变频率,癌变风险不为零,C错误;紫外线诱导下加尼古丁突变频率远高于生理盐水,说明尼古丁增强细胞对诱发因素的敏感性,D正确。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "尼古丁",
+    "基因突变",
+    "紫外线诱导",
+    "突变频率",
+    "细胞癌变"
+   ],
+   "checkpointTags": [
+    "基因突变的原因",
+    "基因突变的特点",
+    "细胞癌变与原癌基因、抑癌基因",
+    "基因突变的意义"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第18题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 920 330\" font-family=\"sans-serif\" font-size=\"17\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"150\" y1=\"270\" x2=\"760\" y2=\"270\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"150\" y1=\"270\" x2=\"150\" y2=\"40\" stroke=\"black\" stroke-width=\"2\" /><text x=\"40\" y=\"60\" font-size=\"16\" text-anchor=\"start\" >细胞突变频率/(×10⁻⁵)</text><line x1=\"142\" y1=\"270.0\" x2=\"150\" y2=\"270.0\" stroke=\"black\" stroke-width=\"2\" /><text x=\"135\" y=\"275.0\" font-size=\"15\" text-anchor=\"end\" >0</text><line x1=\"142\" y1=\"200.0\" x2=\"150\" y2=\"200.0\" stroke=\"black\" stroke-width=\"2\" /><text x=\"135\" y=\"205.0\" font-size=\"15\" text-anchor=\"end\" >50</text><line x1=\"142\" y1=\"130.0\" x2=\"150\" y2=\"130.0\" stroke=\"black\" stroke-width=\"2\" /><text x=\"135\" y=\"135.0\" font-size=\"15\" text-anchor=\"end\" >100</text><line x1=\"142\" y1=\"60.0\" x2=\"150\" y2=\"60.0\" stroke=\"black\" stroke-width=\"2\" /><text x=\"135\" y=\"65.0\" font-size=\"15\" text-anchor=\"end\" >150</text><rect x=\"230\" y=\"260.2\" width=\"70\" height=\"9.799999999999999\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"265\" y=\"250.2\" font-size=\"15\" text-anchor=\"middle\" >≈7</text><rect x=\"310\" y=\"257.4\" width=\"70\" height=\"12.6\" fill=\"#555\" stroke=\"black\" stroke-width=\"2\"/><text x=\"345\" y=\"247.4\" font-size=\"15\" text-anchor=\"middle\" >≈9</text><rect x=\"520\" y=\"209.8\" width=\"70\" height=\"60.199999999999996\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"555\" y=\"199.8\" font-size=\"15\" text-anchor=\"middle\" >≈43</text><rect x=\"620\" y=\"65.60000000000002\" width=\"70\" height=\"204.39999999999998\" fill=\"#555\" stroke=\"black\" stroke-width=\"2\"/><text x=\"655\" y=\"55.60000000000002\" font-size=\"15\" text-anchor=\"middle\" >≈146</text><text x=\"305\" y=\"300\" font-size=\"17\" text-anchor=\"middle\" >自发突变组</text><text x=\"605\" y=\"300\" font-size=\"17\" text-anchor=\"middle\" >紫外线诱导组</text><rect x=\"430\" y=\"35\" width=\"28\" height=\"18\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"465\" y=\"50\" font-size=\"16\" text-anchor=\"start\" >生理盐水</text><rect x=\"580\" y=\"35\" width=\"28\" height=\"18\" fill=\"#555\" stroke=\"black\" stroke-width=\"2\"/><text x=\"615\" y=\"50\" font-size=\"16\" text-anchor=\"start\" >尼古丁</text></svg>"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-19",
+   "no": 19,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "多选",
+   "score": 3,
+   "stem": "脑外伤时毛细血管通透性增高,脑脊液增多会引起脑水肿。科研人员测定不同脑水肿程度大鼠的脑组织含水量,并同步检测脑组织中AQP-4(一种水通道蛋白)的相对含量与NO的浓度,结果如图所示。图意:图1脑组织含水量升高时AQP-4相对含量升高(正相关);图2脑组织含水量升高时NO浓度降低(负相关)。下列叙述正确的是",
+   "options": [
+    "A. 脑组织中AQP-4含量升高,可能通过加快水分子跨膜运输速率加重脑水肿",
+    "B. 脑外伤导致毛细血管通透性增高,血浆蛋白进入组织液使渗透压升高,会加剧脑水肿",
+    "C. 依据实验结果推测,适当提高脑组织内的NO浓度,可能有助于缓解脑水肿症状",
+    "D. 实验结果可证明AQP-4与NO作用效果相同,共同调控脑组织含水量的变化"
+   ],
+   "answer": "ABC",
+   "analysis": "AQP-4为水通道蛋白,含量升高加快水跨膜运输,A正确;血浆蛋白进入组织液使组织液渗透压升高、吸水加剧水肿,B正确;NO与含水量负相关,推测提高NO可能缓解水肿,C正确;两者与含水量相关方向相反,且相关性不能证明共同调控,D错误。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "脑水肿",
+    "AQP-4水通道",
+    "一氧化氮",
+    "组织液渗透压",
+    "相关性分析"
+   ],
+   "checkpointTags": [
+    "水通道蛋白与转运蛋白",
+    "稳态失调的实例分析（组织水肿等）",
+    "内环境的理化性质（渗透压、酸碱度、温度）",
+    "血浆、组织液与淋巴液之间的关系"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第19题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 920 320\" font-family=\"sans-serif\" font-size=\"17\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"240\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" >图1 AQP-4相对含量随脑组织含水量升高而升高</text><text x=\"690\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" >图2 NO浓度随脑组织含水量升高而降低</text><line x1=\"90\" y1=\"260\" x2=\"430\" y2=\"260\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"90\" y1=\"260\" x2=\"90\" y2=\"60\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"110\" y1=\"235\" x2=\"410\" y2=\"85\" stroke=\"black\" stroke-width=\"3\" /><text x=\"260\" y=\"290\" font-size=\"15\" text-anchor=\"middle\" >脑组织含水量/%</text><text x=\"95\" y=\"55\" font-size=\"15\" text-anchor=\"start\" >AQP-4相对含量</text><line x1=\"540\" y1=\"260\" x2=\"880\" y2=\"260\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"540\" y1=\"260\" x2=\"540\" y2=\"60\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"560\" y1=\"85\" x2=\"860\" y2=\"235\" stroke=\"black\" stroke-width=\"3\" /><text x=\"710\" y=\"290\" font-size=\"15\" text-anchor=\"middle\" >脑组织含水量/%</text><text x=\"545\" y=\"55\" font-size=\"15\" text-anchor=\"start\" >NO/(μmol/L)</text><circle cx=\"120\" cy=\"237\" r=\"3.5\" fill=\"black\"/><circle cx=\"570\" cy=\"81\" r=\"3.5\" fill=\"black\"/><circle cx=\"133\" cy=\"236\" r=\"3.5\" fill=\"black\"/><circle cx=\"583\" cy=\"82\" r=\"3.5\" fill=\"black\"/><circle cx=\"146\" cy=\"208\" r=\"3.5\" fill=\"black\"/><circle cx=\"596\" cy=\"119\" r=\"3.5\" fill=\"black\"/><circle cx=\"159\" cy=\"204\" r=\"3.5\" fill=\"black\"/><circle cx=\"609\" cy=\"114\" r=\"3.5\" fill=\"black\"/><circle cx=\"172\" cy=\"194\" r=\"3.5\" fill=\"black\"/><circle cx=\"622\" cy=\"130\" r=\"3.5\" fill=\"black\"/><circle cx=\"185\" cy=\"198\" r=\"3.5\" fill=\"black\"/><circle cx=\"635\" cy=\"106\" r=\"3.5\" fill=\"black\"/><circle cx=\"198\" cy=\"183\" r=\"3.5\" fill=\"black\"/><circle cx=\"648\" cy=\"138\" r=\"3.5\" fill=\"black\"/><circle cx=\"211\" cy=\"198\" r=\"3.5\" fill=\"black\"/><circle cx=\"661\" cy=\"122\" r=\"3.5\" fill=\"black\"/><circle cx=\"224\" cy=\"180\" r=\"3.5\" fill=\"black\"/><circle cx=\"674\" cy=\"129\" r=\"3.5\" fill=\"black\"/><circle cx=\"237\" cy=\"194\" r=\"3.5\" fill=\"black\"/><circle cx=\"687\" cy=\"158\" r=\"3.5\" fill=\"black\"/><circle cx=\"250\" cy=\"155\" r=\"3.5\" fill=\"black\"/><circle cx=\"700\" cy=\"173\" r=\"3.5\" fill=\"black\"/><circle cx=\"263\" cy=\"152\" r=\"3.5\" fill=\"black\"/><circle cx=\"713\" cy=\"158\" r=\"3.5\" fill=\"black\"/><circle cx=\"276\" cy=\"142\" r=\"3.5\" fill=\"black\"/><circle cx=\"726\" cy=\"186\" r=\"3.5\" fill=\"black\"/><circle cx=\"289\" cy=\"158\" r=\"3.5\" fill=\"black\"/><circle cx=\"739\" cy=\"160\" r=\"3.5\" fill=\"black\"/><circle cx=\"302\" cy=\"140\" r=\"3.5\" fill=\"black\"/><circle cx=\"752\" cy=\"165\" r=\"3.5\" fill=\"black\"/><circle cx=\"315\" cy=\"154\" r=\"3.5\" fill=\"black\"/><circle cx=\"765\" cy=\"178\" r=\"3.5\" fill=\"black\"/><circle cx=\"328\" cy=\"131\" r=\"3.5\" fill=\"black\"/><circle cx=\"778\" cy=\"202\" r=\"3.5\" fill=\"black\"/><circle cx=\"341\" cy=\"116\" r=\"3.5\" fill=\"black\"/><circle cx=\"791\" cy=\"216\" r=\"3.5\" fill=\"black\"/><circle cx=\"354\" cy=\"107\" r=\"3.5\" fill=\"black\"/><circle cx=\"804\" cy=\"225\" r=\"3.5\" fill=\"black\"/><circle cx=\"367\" cy=\"112\" r=\"3.5\" fill=\"black\"/><circle cx=\"817\" cy=\"230\" r=\"3.5\" fill=\"black\"/><circle cx=\"380\" cy=\"98\" r=\"3.5\" fill=\"black\"/><circle cx=\"830\" cy=\"208\" r=\"3.5\" fill=\"black\"/><circle cx=\"393\" cy=\"116\" r=\"3.5\" fill=\"black\"/><circle cx=\"843\" cy=\"220\" r=\"3.5\" fill=\"black\"/></svg>"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-20",
+   "no": 20,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "多选",
+   "score": 3,
+   "stem": "人饮酒后服用头孢类药物可出现“双硫仑样反应”,出现脸部红肿、心跳加速等症状,导致乙醛中毒。酒精在人体肝细胞中的代谢过程如图所示:乙醇—乙醇脱氢酶→乙醛—乙醛脱氢酶→二氧化碳和水。下列叙述正确的是",
+   "options": [
+    "A. 头孢类药物抑制了内环境中乙醛脱氢酶活性导致乙醛中毒",
+    "B. 乙醛代谢产生的二氧化碳在内环境中可转变为HCO₃⁻",
+    "C. 乙醛可能促进交感神经活动,从而使心跳加速",
+    "D. 服用促进副交感神经兴奋的药物可解除乙醛中毒"
+   ],
+   "answer": "BC",
+   "analysis": "乙醛脱氢酶位于肝细胞内,不属于内环境,A错误;CO₂在内环境中可转化为HCO₃⁻参与缓冲,B正确;乙醛中毒出现心跳加速,可能促进交感神经活动,C正确;促进副交感兴奋只能减轻心跳加速等外在症状,不能清除乙醛、解除中毒,D错误。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "双硫仑样反应",
+    "乙醛中毒",
+    "乙醛脱氢酶",
+    "交感神经",
+    "碳酸氢盐缓冲"
+   ],
+   "checkpointTags": [
+    "内环境的化学成分",
+    "神经系统的组成",
+    "稳态失调的实例分析（组织水肿等）",
+    "内环境与细胞的物质交换"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第20题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 920 160\" font-family=\"sans-serif\" font-size=\"17\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"460\" y=\"70\" font-size=\"21\" text-anchor=\"middle\" >乙醇 —乙醇脱氢酶→ 乙醛 —乙醛脱氢酶→ 二氧化碳和水</text><text x=\"460\" y=\"120\" font-size=\"16\" text-anchor=\"middle\" >(均在肝细胞内代谢)</text></svg>"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-21",
+   "no": 21,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "解答",
+   "score": 11,
+   "stem": "(11分)图1为水稻(2n=24)某花粉母细胞不同分裂时期的显微照片,A~D为减数分裂Ⅰ,E、F为减数分裂Ⅱ,图2表示花粉母细胞分裂过程中染色体数与核DNA数的比值。图意:图1中B为减数分裂Ⅰ前期(同源染色体联会)、C为减数分裂Ⅰ中期(同源染色体排列在赤道板)、D为减数分裂Ⅰ后期(同源染色体分离)、F为减数分裂Ⅱ后期(姐妹染色单体分离);图2比值先为1(AB段),降至1/2(CD段),再升至1(EF段)。回答下列问题:\n(1)观察水稻根尖分生区组织细胞的有丝分裂的实验中,在高倍镜下观察各个时期细胞内____,可以判断这些细胞分别处于有丝分裂的具体时期;装片制作过程中,将根尖置于盛有质量浓度为0.01g/mL的____溶液的玻璃皿中染色。\n(2)图1的A~F中,____可能发生基因重组,B中含有____个四分体。\n(3)图1中C对应图2中____时期,图2中DE发生变化的原因是____。\n(4)水稻花粉母细胞经过减数分裂形成花粉的过程中,图2中CD时期含有____对同源染色体。",
+   "options": [],
+   "answer": "(1)染色体存在状态(染色体的形态);甲紫(或龙胆紫) (2)B、D;12 (3)CD;着丝粒分裂,姐妹染色单体分离 (4)12或0",
+   "analysis": "(1)据染色体形态判断分裂时期,染色用0.01g/mL甲紫溶液。(2)基因重组发生在减Ⅰ前期交叉互换(B)与减Ⅰ后期非同源染色体自由组合(D);2n=24,B中四分体数=12。(3)C为减Ⅰ中期,染色体数∶核DNA数=1∶2,对应图2的CD段;DE段比值由1/2升至1,原因是着丝粒分裂、姐妹染色单体分离。(4)CD段包括减Ⅰ(12对同源染色体)与减Ⅱ前期、中期(无同源染色体,0对)。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "减数分裂",
+    "四分体",
+    "基因重组",
+    "染色体与DNA比值",
+    "根尖有丝分裂实验"
+   ],
+   "checkpointTags": [
+    "观察根尖分生区组织细胞的有丝分裂实验",
+    "同源染色体、联会与四分体",
+    "减数分裂中染色体、DNA 数量的变化规律",
+    "基因重组发生的时期与条件",
+    "减数分裂与有丝分裂的比较及图像识别"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第21题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 920 300\" font-family=\"sans-serif\" font-size=\"17\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"280\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" >图1 花粉母细胞不同分裂时期(A~D减数分裂Ⅰ,E、F减数分裂Ⅱ)</text><rect x=\"40\" y=\"60\" width=\"76\" height=\"90\" fill=\"#333\" stroke=\"black\" stroke-width=\"2\"/><text x=\"78\" y=\"185\" font-size=\"18\" text-anchor=\"middle\" >A</text><text x=\"78\" y=\"210\" font-size=\"13\" text-anchor=\"middle\" ></text><circle cx=\"60\" cy=\"90\" r=\"5\" fill=\"white\"/><circle cx=\"85\" cy=\"115\" r=\"5\" fill=\"white\"/><circle cx=\"70\" cy=\"130\" r=\"5\" fill=\"white\"/><rect x=\"128\" y=\"60\" width=\"76\" height=\"90\" fill=\"#333\" stroke=\"black\" stroke-width=\"2\"/><text x=\"166\" y=\"185\" font-size=\"18\" text-anchor=\"middle\" >B</text><text x=\"166\" y=\"210\" font-size=\"13\" text-anchor=\"middle\" >减Ⅰ前期</text><circle cx=\"148\" cy=\"90\" r=\"5\" fill=\"white\"/><circle cx=\"173\" cy=\"115\" r=\"5\" fill=\"white\"/><circle cx=\"158\" cy=\"130\" r=\"5\" fill=\"white\"/><rect x=\"216\" y=\"60\" width=\"76\" height=\"90\" fill=\"#333\" stroke=\"black\" stroke-width=\"2\"/><text x=\"254\" y=\"185\" font-size=\"18\" text-anchor=\"middle\" >C</text><text x=\"254\" y=\"210\" font-size=\"13\" text-anchor=\"middle\" >减Ⅰ中期</text><circle cx=\"236\" cy=\"90\" r=\"5\" fill=\"white\"/><circle cx=\"261\" cy=\"115\" r=\"5\" fill=\"white\"/><circle cx=\"246\" cy=\"130\" r=\"5\" fill=\"white\"/><rect x=\"304\" y=\"60\" width=\"76\" height=\"90\" fill=\"#333\" stroke=\"black\" stroke-width=\"2\"/><text x=\"342\" y=\"185\" font-size=\"18\" text-anchor=\"middle\" >D</text><text x=\"342\" y=\"210\" font-size=\"13\" text-anchor=\"middle\" >减Ⅰ后期</text><circle cx=\"324\" cy=\"90\" r=\"5\" fill=\"white\"/><circle cx=\"349\" cy=\"115\" r=\"5\" fill=\"white\"/><circle cx=\"334\" cy=\"130\" r=\"5\" fill=\"white\"/><rect x=\"392\" y=\"60\" width=\"76\" height=\"90\" fill=\"#333\" stroke=\"black\" stroke-width=\"2\"/><text x=\"430\" y=\"185\" font-size=\"18\" text-anchor=\"middle\" >E</text><text x=\"430\" y=\"210\" font-size=\"13\" text-anchor=\"middle\" ></text><circle cx=\"412\" cy=\"90\" r=\"5\" fill=\"white\"/><circle cx=\"437\" cy=\"115\" r=\"5\" fill=\"white\"/><circle cx=\"422\" cy=\"130\" r=\"5\" fill=\"white\"/><rect x=\"480\" y=\"60\" width=\"76\" height=\"90\" fill=\"#333\" stroke=\"black\" stroke-width=\"2\"/><text x=\"518\" y=\"185\" font-size=\"18\" text-anchor=\"middle\" >F</text><text x=\"518\" y=\"210\" font-size=\"13\" text-anchor=\"middle\" >减Ⅱ后期</text><circle cx=\"500\" cy=\"90\" r=\"5\" fill=\"white\"/><circle cx=\"525\" cy=\"115\" r=\"5\" fill=\"white\"/><circle cx=\"510\" cy=\"130\" r=\"5\" fill=\"white\"/><text x=\"760\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" >图2 染色体数与核DNA数的比值</text><line x1=\"620\" y1=\"240\" x2=\"900\" y2=\"240\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"620\" y1=\"240\" x2=\"620\" y2=\"60\" stroke=\"black\" stroke-width=\"2\" /><polyline points=\"630,100 680,100 710,170 820,170 820,100 895,100\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"640\" y=\"92\" font-size=\"15\" text-anchor=\"start\" >A B</text><text x=\"700\" y=\"195\" font-size=\"15\" text-anchor=\"start\" >C</text><text x=\"805\" y=\"195\" font-size=\"15\" text-anchor=\"start\" >D</text><text x=\"825\" y=\"92\" font-size=\"15\" text-anchor=\"start\" >E F</text><text x=\"600\" y=\"105\" font-size=\"15\" text-anchor=\"end\" >1</text><text x=\"600\" y=\"175\" font-size=\"15\" text-anchor=\"end\" >1/2</text><text x=\"870\" y=\"268\" font-size=\"15\" text-anchor=\"start\" >时期</text></svg>"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-22",
+   "no": 22,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "解答",
+   "score": 11,
+   "stem": "(11分)家蚕(2n=56,ZW型生物)的幼蚕不抗病(D)与抗病(d)为一对相对性状,体色黑色(E)与褐色(e)为一对相对性状,与体色有关的基因只位于Z染色体上。现有一群不抗病黑色雌蚕和一群抗病黑色雄蚕杂交,F₁的表型和比例如下表所示。表意(组内比例):雌蚕不抗病黑色35/64、不抗病褐色5/64、抗病黑色21/64、抗病褐色3/64;雄蚕不抗病黑色5/8、不抗病褐色0、抗病黑色3/8、抗病褐色0。回答下列问题:\n(1)不抗病雌雄蚕蛾杂交,后代幼蚕不抗病∶抗病=3∶1,符合____定律。若进行家蚕的基因组测序,应选择____(填“雌”或“雄”)蚕。\n(2)根据上述杂交实验结果判断,父本的基因型有____,母本中一只雌蚕能够产生____种生殖细胞。\n(3)对亲本所有不抗病个体进行测交,后代表型比未出现1∶1的原因是____。在任意一种杂交组合中,E、e基因所控制的性状____(填“一定”或“不一定”)在后代中出现性别差异。",
+   "options": [],
+   "answer": "(1)基因分离;雌 (2)ddZᴱZᴱ、ddZᴱZᵉ;2或4 (3)亲本不抗病个体基因型有DD和Dd,不全为Dd(测交后代不全为1∶1);不一定",
+   "analysis": "F₁雌雄中不抗病∶抗病均为5∶3,与性别无关,D/d位于常染色体;父本抗病为dd,子代抗病(dd)占3/8,故母本群体含DD与Dd。雌蚕褐色(ZᵉW)占1/8,褐色基因来自父本,父本黑色雄蚕基因型为ddZᴱZᴱ与ddZᴱZᵉ;母本黑色雌蚕为DDZᴱW或DdZᴱW,产生生殖细胞2种或4种。(1)3∶1符合基因分离定律;雌蚕为ZW型,测序可获得Z、W染色体信息,应选雌蚕。(3)不抗病亲本含DD,测交后代不出现1∶1;如ZᴱW×ZᴱZᴱ后代全黑色无性别差异,故不一定。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "家蚕ZW型",
+    "伴Z遗传",
+    "基因分离定律",
+    "基因组测序选材",
+    "测交比例"
+   ],
+   "checkpointTags": [
+    "分离定律的内容与实质",
+    "伴性遗传的概念",
+    "基因型与表型的推断",
+    "遗传概率的计算（加法定律与乘法定律）",
+    "人类基因组计划及其影响 *"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第22题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 920 200\" font-family=\"sans-serif\" font-size=\"17\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"50\" y=\"55\" font-size=\"19\" text-anchor=\"start\" >F1表型(组内比例): 不抗病黑色 / 不抗病褐色 / 抗病黑色 / 抗病褐色</text><text x=\"50\" y=\"103\" font-size=\"19\" text-anchor=\"start\" >雌蚕: 35/64 / 5/64 / 21/64 / 3/64</text><text x=\"50\" y=\"151\" font-size=\"19\" text-anchor=\"start\" >雄蚕: 5/8 / 0 / 3/8 / 0</text></svg>"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-23",
+   "no": 23,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "解答",
+   "score": 10,
+   "stem": "(10分)如图所示某植物果皮细胞中相关基因控制花青素和叶绿素合成的部分分子机制:紫色花青素和叶绿素共同决定果皮颜色,紫色花青素会掩盖叶绿素使果皮呈现紫色,无两种色素时果皮呈白色。图意:前体物质在酶1作用下生成无色花青素,无色花青素在酶2作用下生成紫色花青素;基因A转录(①)生成RNA1,翻译(②)生成酶1;基因B转录生成RNA2,翻译生成酶2,但基因B转录需要转录必需因子;基因D转录生成RNA3,翻译生成转录必需因子并入核作用于基因B;基因E转录生成RNA4,翻译生成核基因转录沉默因子,阻断叶绿素合成。回答下列问题:\n(1)紫色花青素的合成体现了基因表达产物与性状的关系是____。\n(2)图中①过程表示____,进行该过程需要的原料是____。\n(3)若RNA1的碱基序列为5′—CCUGAAGAGAAG……—3′,则基因A的模板链碱基序列为____(从5′→3′书写),基因A在不同类型的细胞中进行____表达。\n(4)图中每对等位基因均为完全显性,则图中基因型AaBbDdEe植株所结果实的果皮颜色是____,该植株自交,后代果皮为紫色的比例为____(不考虑互换)。",
+   "options": [],
+   "answer": "(1)基因通过控制酶的合成来控制代谢过程,进而控制生物性状 (2)转录;4种核糖核苷酸 (3)5′—CTTCTCTTCAGG……—3′;选择性 (4)紫色;27/64",
+   "analysis": "(1)基因控制酶1、酶2合成进而控制花青素合成代谢。(2)①为基因A转录生成RNA1,原料为4种核糖核苷酸。(3)模板链与RNA1互补且反向平行,5′→3′书写为5′—CTTCTCTTCAGG……—3′;基因A选择性表达。(4)紫色需A_ B_ D_(酶1、酶2及转录必需因子齐备,E基因只影响叶绿素且被紫色掩盖),AaBbDdEe果皮紫色;自交后代A_ B_ D_概率=(3/4)³=27/64。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "花青素合成",
+    "基因控制酶合成",
+    "转录原料",
+    "模板链序列",
+    "选择性表达"
+   ],
+   "checkpointTags": [
+    "基因通过控制酶的合成间接控制性状",
+    "转录的过程",
+    "基因的选择性表达",
+    "自由组合定律的应用（分支法与概率）",
+    "基因与性状的对应关系"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第23题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 920 300\" font-family=\"sans-serif\" font-size=\"17\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"45\" y=\"55\" font-size=\"18\" text-anchor=\"start\" >前体物质 —酶1(基因A→RNA1→翻译)→ 无色花青素 —酶2→ 紫色花青素</text><text x=\"45\" y=\"103\" font-size=\"18\" text-anchor=\"start\" >酶2合成:基因B→RNA2→翻译;基因B转录需转录必需因子</text><text x=\"45\" y=\"151\" font-size=\"18\" text-anchor=\"start\" >转录必需因子:基因D→RNA3→翻译后入核作用于基因B</text><text x=\"45\" y=\"199\" font-size=\"18\" text-anchor=\"start\" >基因E→RNA4→核基因转录沉默因子→阻断叶绿素合成</text><text x=\"45\" y=\"247\" font-size=\"18\" text-anchor=\"start\" >紫色花青素掩盖叶绿素呈紫色;无两种色素呈白色</text></svg>"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-24",
+   "no": 24,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "解答",
+   "score": 12,
+   "stem": "(12分)图1为人体部分结构与外界环境进行物质交换的关系图,①~③表示三种液体,A~D表示系统;图2表示血液透析四种类型(高G+低E、低G+低E、高G+高E、低G+高E)的尿毒症患者7年内的生存率。图意:图1中①为组织液、②为血浆、③为淋巴液,A为消化系统、B为循环系统、C为呼吸系统、D为泌尿系统;图2中低E两组生存率明显高于高E两组。注:营养指数(G)反映血浆蛋白水平;细胞外液/细胞内液的值(E)反映细胞外液超负荷情况。回答下列问题:\n(1)尿毒症患者体内的____等代谢紊乱,导致出现全身水肿、尿素氮升高、呕吐等一系列症状,尿毒症与内环境稳态失调的关系是____。\n(2)图1中虚线方框内的③代表____。一般情况下,①和②在成分上的最主要差别是____。\n(3)图1中D表示____,肺泡内O₂进入血浆至少穿过____层生物膜。\n(4)据图2分析,上述两个指标中影响患者生存率最主要的指标是____。",
+   "options": [],
+   "answer": "(1)水和无机盐;尿毒症是内环境稳态失调引起的疾病(内环境稳态失调导致尿毒症) (2)淋巴液;②(血浆)中含有较多的蛋白质,①(组织液)中蛋白质含量很少 (3)泌尿系统;4 (4)细胞外液/细胞内液的值(E)",
+   "analysis": "(1)尿毒症患者水和无机盐等代谢紊乱,是内环境稳态失调引起的疾病。(2)③为淋巴液;血浆与组织液最主要差别是血浆含较多蛋白质。(3)D排出废物为泌尿系统;肺泡内O₂穿过肺泡壁细胞2层膜、毛细血管壁细胞2层膜进入血浆,至少4层。(4)图2中E低的两组生存率明显高于E高的两组,G高低影响较小,最主要指标是E。自制参考答案独立复算,与手写批注一致。注:图2曲线标注字母形似B,与题干E不一致,按题干E转录。",
+   "tags": [
+    "尿毒症",
+    "内环境稳态失调",
+    "组织液与血浆",
+    "泌尿系统",
+    "生存率曲线"
+   ],
+   "checkpointTags": [
+    "血浆、组织液与淋巴液之间的关系",
+    "内环境与细胞的物质交换",
+    "稳态失调的实例分析（组织水肿等）",
+    "内环境的化学成分",
+    "稳态的意义"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第24题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 320\" font-family=\"sans-serif\" font-size=\"17\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"250\" y=\"30\" font-size=\"17\" text-anchor=\"middle\" >图1 组织细胞⇌内环境⇌外界环境</text><text x=\"50\" y=\"85\" font-size=\"17\" text-anchor=\"start\" >①组织液 ②血浆 ③淋巴液</text><text x=\"50\" y=\"130\" font-size=\"17\" text-anchor=\"start\" >A消化系统(食物→养料)</text><text x=\"50\" y=\"175\" font-size=\"17\" text-anchor=\"start\" >B循环系统(养料、O₂、CO₂、废物)</text><text x=\"50\" y=\"220\" font-size=\"17\" text-anchor=\"start\" >C呼吸系统(O₂⇌CO₂+H₂O)</text><text x=\"50\" y=\"265\" font-size=\"17\" text-anchor=\"start\" >D泌尿系统、皮肤排出废物</text><text x=\"700\" y=\"30\" font-size=\"17\" text-anchor=\"middle\" >图2 血液透析患者7年生存率</text><line x1=\"560\" y1=\"270\" x2=\"850\" y2=\"270\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"560\" y1=\"270\" x2=\"560\" y2=\"60\" stroke=\"black\" stroke-width=\"2\" /><text x=\"850\" y=\"295\" font-size=\"15\" text-anchor=\"middle\" >时间/年</text><text x=\"545\" y=\"70\" font-size=\"15\" text-anchor=\"end\" >生存率</text><polyline points=\"565,75 650,84 750,87 845,95\" fill=\"none\" stroke=\"black\" stroke-width=\"2.5\"/><text x=\"855\" y=\"100\" font-size=\"15\" text-anchor=\"start\" >高G+低E</text><polyline points=\"565,75 650,102 750,127 845,135\" fill=\"none\" stroke=\"black\" stroke-width=\"2.5\"/><text x=\"855\" y=\"140\" font-size=\"15\" text-anchor=\"start\" >低G+低E</text><polyline points=\"565,75 650,124 750,177 845,185\" fill=\"none\" stroke=\"black\" stroke-width=\"2.5\"/><text x=\"855\" y=\"190\" font-size=\"15\" text-anchor=\"start\" >高G+高E</text><polyline points=\"565,75 650,147 750,227 845,235\" fill=\"none\" stroke=\"black\" stroke-width=\"2.5\"/><text x=\"855\" y=\"240\" font-size=\"15\" text-anchor=\"start\" >低G+高E</text></svg>"
+  },
+  {
+   "id": "MOCK-DY5-BIO-QICHU-25",
+   "no": 25,
+   "paperId": "mock-dy5-bio-qichu",
+   "province": "全国",
+   "subject": "生物",
+   "year": 2026,
+   "type": "解答",
+   "score": 11,
+   "stem": "(11分)心肌细胞具有自主节律性,能够维持心脏的自主搏动,同时心脏的活动还受另一神经系统的双重支配,如图为支配心肌细胞的两类神经元作用示意图。科研人员选取生理状态相同的家兔均分为三组,分别注射不同作用的阻断剂,测得注射后的心率如表所示(第三组注射的是交感神经与副交感神经的联合阻断剂)。表意:注射后第一组心率150次/分钟、第二组230次/分钟、第三组200次/分钟。回答下列问题:\n(1)支配心肌细胞的A、B神经元属于外周神经系统中的____(填“传入”或“传出”)神经,其活动不受意识的直接支配,因此该类神经又被称为____系统;神经元中能够接受信息并将信息传导到细胞体的结构是____。\n(2)组成神经系统的细胞除神经元外,还包括____细胞,其具有支持、营养、保护和修复神经元等功能;调节人体心跳基本节律的中枢位于____,属于中枢神经系统。\n(3)第三组家兔测得的心率为心肌固有心率,该心率仅由____的自身节律决定;据表中数据推测,第二组家兔注射的药物可阻断____神经。\n(4)根据表中实验数据分析,家兔在安静状态下,____神经对心率调节活动占优势,判断的理由是____。",
+   "options": [],
+   "answer": "(1)传出;自主神经;树突 (2)神经胶质;脑干 (3)心肌细胞;副交感 (4)副交感;副交感神经对心率的下调幅度(200-150=50次/分钟)大于交感神经的上调幅度(230-200=30次/分钟),说明安静状态下副交感神经的抑制作用占主导",
+   "analysis": "(1)A、B为传出神经,属自主神经系统;树突接受信息并传导到胞体。(2)神经系统还含神经胶质细胞;心跳基本节律中枢位于脑干。(3)联合阻断后心率200次/分钟为心肌固有心率,由心肌细胞自身节律决定;第二组心率230>200,去除了抑制作用,阻断的是副交感神经(第一组150<200,阻断交感神经)。(4)副交感下调幅度50次/分钟大于交感上调幅度30次/分钟,安静时副交感占优势。自制参考答案独立复算,与手写批注一致。",
+   "tags": [
+    "自主神经",
+    "心肌固有心率",
+    "交感与副交感",
+    "神经胶质细胞",
+    "脑干中枢"
+   ],
+   "checkpointTags": [
+    "神经系统的组成",
+    "神经元的结构与功能",
+    "下丘脑与脑干的调节功能",
+    "中枢神经系统的组成与功能分工"
+   ],
+   "source": "2026年9月高二秋季入学学情检测生物学(必修二+选必一,抖音公开帖图片转录;无印刷答案,红字手写批注仅参考,自制参考答案逐题独立复算)第25题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 920 310\" font-family=\"sans-serif\" font-size=\"17\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"460\" y=\"40\" font-size=\"18\" text-anchor=\"middle\" >A、B神经元支配心肌细胞(自主神经双重支配)</text><text x=\"180\" y=\"110\" font-size=\"18\" text-anchor=\"start\" >A神经元 ↘</text><text x=\"620\" y=\"110\" font-size=\"18\" text-anchor=\"start\" >↙ B神经元</text><rect x=\"300\" y=\"150\" width=\"320\" height=\"70\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"460\" y=\"192\" font-size=\"19\" text-anchor=\"middle\" >心肌细胞</text><text x=\"460\" y=\"270\" font-size=\"18\" text-anchor=\"middle\" >注射后心率:第一组150次/分钟;第二组230次/分钟;第三组(联合阻断)200次/分钟</text></svg>"
+  }
+ ]
+}

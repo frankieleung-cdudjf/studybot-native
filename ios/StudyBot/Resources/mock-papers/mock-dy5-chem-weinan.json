@@ -1,0 +1,588 @@
+{
+ "answerNote": "目标卷为渭南高二化学月考（选必二为主，卷面标识HN202603、B卷，共8页；选择题14小题每题3分共42分，非选择题4小题共58分，满分100分；卷面未印考试时长，paper.duration按化学单科标准75分钟计，year按卷面标识HN202603取2026）。收到第1~7页（p1=chem-90842d6d3868、p2=chem-2323a739495e、p3=chem-7f7494893326、p4=chem-d0c88a0d85f9、p5=chem-264ca6ea1197、p6=chem-5c12fb0027c2、p7=chem-86d4f910ceb0），p7底部截断、第8页缺失：第18题（15分）仅见题干前部与反应Ⅱ能量图上部，小问缺失，整题跳过明示、未编造补全。无印刷答案，全部答案为自制参考答案并逐题独立复算。入库17题（选择题第1~14题、解答题第15~17题），入库分值85分；跳过1题（第18题，15分）。第9题图1为复杂配合物机理结构图，入库以文字转述M(s)+CO₂(g)→P(s)→N(s)转化关系并重绘图2相对能量图，解题所需数据完整保留。",
+ "paper": {
+  "id": "mock-dy5-chem-weinan",
+  "province": "陕西",
+  "subject": "化学",
+  "year": 2026,
+  "duration": 75,
+  "totalScore": 100
+ },
+ "questions": [
+  {
+   "id": "MOCK-DY5-CHEM-WEINAN-01",
+   "no": 1,
+   "paperId": "mock-dy5-chem-weinan",
+   "province": "陕西",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "下列表示原子结构的化学用语中，对电子运动状态描述最详尽的是（图示转述：A为氟原子的电子式，F周围共7个电子；B为镁原子的结构示意图，核电荷数+12，电子层排布2、8、2；D为基态碳原子核外电子的轨道表示式，1s、2s轨道各有1对自旋相反的电子，2p的三个轨道中有两个各有1个自旋相同的电子、一个为空轨道）",
+   "options": [
+    "A. 氟原子的电子式",
+    "B. 镁原子的结构示意图：+12 )2 )8 )2",
+    "C. 基态钠原子的电子排布式：[Ne]3s¹",
+    "D. 基态碳原子核外电子的轨道表示式：1s[↑↓] 2s[↑↓] 2p[↑][↑][ ]"
+   ],
+   "answer": "D",
+   "analysis": "电子式只表示最外层电子，结构示意图只表示各电子层电子数，电子排布式表示电子所在的能层、能级及数目；轨道表示式进一步表示电子所在的轨道及自旋方向，描述最详尽，D正确。自制参考答案，独立复算。",
+   "tags": [
+    "选择性必修第二册·原子结构",
+    "电子式",
+    "结构示意图",
+    "电子排布式",
+    "轨道表示式"
+   ],
+   "checkpointTags": [
+    "轨道表示式的书写",
+    "基态原子电子排布式的书写",
+    "电子排布式与轨道表示式的正误判断",
+    "原子与离子的结构示意图",
+    "电子式的书写（原子、离子、分子、离子化合物）"
+   ],
+   "source": "渭南高二化学月考（选必二为主，卷面标识HN202603、B卷；选择题14小题每题3分共42分，非选择题4小题共58分，满分100分；无印刷答案，答案为自制参考答案并逐题独立复算）第1题（抖音公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"680\" height=\"245\" viewBox=\"0 0 680 245\"><rect x=\"1\" y=\"1\" width=\"678\" height=\"243\" fill=\"#fff\" stroke=\"#333\"/><text x=\"340\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">基态碳原子核外电子的轨道表示式（选项D）</text><text x=\"145\" y=\"75\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\">1s</text><text x=\"275\" y=\"75\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\">2s</text><text x=\"455\" y=\"75\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\">2p</text><rect x=\"120\" y=\"90\" width=\"50\" height=\"60\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"145\" y=\"130\" font-size=\"22\" text-anchor=\"middle\" fill=\"#111\">↑↓</text><rect x=\"250\" y=\"90\" width=\"50\" height=\"60\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"275\" y=\"130\" font-size=\"22\" text-anchor=\"middle\" fill=\"#111\">↑↓</text><rect x=\"380\" y=\"90\" width=\"50\" height=\"60\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"405\" y=\"130\" font-size=\"22\" text-anchor=\"middle\" fill=\"#111\">↑</text><rect x=\"430\" y=\"90\" width=\"50\" height=\"60\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"455\" y=\"130\" font-size=\"22\" text-anchor=\"middle\" fill=\"#111\">↑</text><rect x=\"480\" y=\"90\" width=\"50\" height=\"60\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"505\" y=\"130\" font-size=\"22\" text-anchor=\"middle\" fill=\"#111\"></text><text x=\"340\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">A：氟原子电子式（F周围7个电子）　B：镁原子结构示意图 +12 )2 )8 )2</text><text x=\"340\" y=\"222\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">C：基态钠原子电子排布式 [Ne]3s¹</text></svg>"
+  },
+  {
+   "id": "MOCK-DY5-CHEM-WEINAN-02",
+   "no": 2,
+   "paperId": "mock-dy5-chem-weinan",
+   "province": "陕西",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "下列叙述正确的是",
+   "options": [
+    "A. 熔点：SiO₂＞NaCl＞干冰＞冰",
+    "B. 含有共价键的晶体叫做共价晶体",
+    "C. 晶体具有自范性、各向异性和固定熔点",
+    "D. 常温下，金属单质都是金属晶体"
+   ],
+   "answer": "C",
+   "analysis": "A：干冰升华温度约−78.5 ℃，低于冰的熔点0 ℃，顺序应为SiO₂＞NaCl＞冰＞干冰，A错误。B：分子晶体、离子晶体中也可含共价键，B错误。C：自范性、各向异性、固定熔点是晶体的特征，C正确。D：常温下汞为液体，不是晶体，D错误。自制参考答案，独立复算。",
+   "tags": [
+    "选择性必修第二册·晶体",
+    "熔点比较",
+    "共价晶体",
+    "晶体特征",
+    "金属晶体"
+   ],
+   "checkpointTags": [
+    "四类晶体的组成、作用力与性质比较表",
+    "分子晶体与共价晶体的辨析",
+    "晶体与非晶体的区别（自范性、熔点、各向异性、X 射线衍射）",
+    "金属键与金属晶体的通性（导电、导热、延展性）",
+    "共价晶体的结构与性质（金刚石、二氧化硅的空间网状结构）"
+   ],
+   "source": "渭南高二化学月考（选必二为主，卷面标识HN202603、B卷；选择题14小题每题3分共42分，非选择题4小题共58分，满分100分；无印刷答案，答案为自制参考答案并逐题独立复算）第2题（抖音公开帖）"
+  },
+  {
+   "id": "MOCK-DY5-CHEM-WEINAN-03",
+   "no": 3,
+   "paperId": "mock-dy5-chem-weinan",
+   "province": "陕西",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "下列反应过程中的能量变化与图示相符的是（图示转述：横轴为反应过程，纵轴为能量；曲线由反应物能量出发先升高越过峰值，再降至低于反应物的生成物能量，即生成物总能量低于反应物，为放热反应）",
+   "options": [
+    "A. 甲烷在氧气中燃烧",
+    "B. Ba(OH)₂·8H₂O与NH₄Cl反应",
+    "C. 水蒸气分解生成氢气和氧气",
+    "D. 碳与水蒸气反应生成水煤气"
+   ],
+   "answer": "A",
+   "analysis": "图示生成物总能量低于反应物，为放热反应。甲烷燃烧放热，A符合；Ba(OH)₂·8H₂O与NH₄Cl反应、水分解、碳与水蒸气反应均为吸热反应，B、C、D不符合。自制参考答案，独立复算。",
+   "tags": [
+    "选择性必修第一册·反应热",
+    "能量图像",
+    "放热反应",
+    "吸热反应",
+    "燃烧"
+   ],
+   "checkpointTags": [
+    "焓变与图像（能量—反应过程图）",
+    "化学反应中的能量变化（放热反应与吸热反应的判断）",
+    "常见的放热、吸热反应实例",
+    "反应热与焓变 ΔH（符号、单位、与键能的关系）"
+   ],
+   "source": "渭南高二化学月考（选必二为主，卷面标识HN202603、B卷；选择题14小题每题3分共42分，非选择题4小题共58分，满分100分；无印刷答案，答案为自制参考答案并逐题独立复算）第3题（抖音公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"680\" height=\"250\" viewBox=\"0 0 680 250\"><rect x=\"1\" y=\"1\" width=\"678\" height=\"248\" fill=\"#fff\" stroke=\"#333\"/><text x=\"340\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">反应能量—反应过程图</text><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"55\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"110\" y1=\"210\" x2=\"600\" y2=\"210\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"85\" y=\"60\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">能量</text><text x=\"575\" y=\"235\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">反应过程</text><path d=\"M140,150 C220,150 250,80 320,85 C420,92 480,185 560,192\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.4\"/><text x=\"175\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">反应物</text><text x=\"545\" y=\"182\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">生成物</text><text x=\"340\" y=\"232\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">生成物总能量低于反应物，为放热反应</text></svg>"
+  },
+  {
+   "id": "MOCK-DY5-CHEM-WEINAN-04",
+   "no": 4,
+   "paperId": "mock-dy5-chem-weinan",
+   "province": "陕西",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "下列原子的电子排布式中，不处于激发态的是",
+   "options": [
+    "A. 1s¹2s²",
+    "B. 1s²2s²2p⁶3s²3p⁶3d⁵4s¹",
+    "C. 1s²2s²2p⁵3s¹",
+    "D. 1s²2s²2p⁶3s¹3p²"
+   ],
+   "answer": "B",
+   "analysis": "A共3个电子，基态锂为1s²2s¹，A为激发态；B共24个电子，为基态铬（3d⁵4s¹半满稳定），不处于激发态，B正确；C共10个电子，基态氖为1s²2s²2p⁶，C为激发态；D共13个电子，基态铝为1s²2s²2p⁶3s²3p¹，D为激发态。自制参考答案，独立复算。",
+   "tags": [
+    "选择性必修第二册·原子结构",
+    "激发态",
+    "铬电子排布",
+    "半满稳定",
+    "构造原理"
+   ],
+   "checkpointTags": [
+    "基态与激发态、原子光谱的成因 *",
+    "基态原子电子排布式的书写",
+    "核外电子排布的特例（Cr、Cu 的半满全满）",
+    "构造原理与能量顺序（1s2s2p…、能级交错）",
+    "电子排布式与轨道表示式的正误判断"
+   ],
+   "source": "渭南高二化学月考（选必二为主，卷面标识HN202603、B卷；选择题14小题每题3分共42分，非选择题4小题共58分，满分100分；无印刷答案，答案为自制参考答案并逐题独立复算）第4题（抖音公开帖）"
+  },
+  {
+   "id": "MOCK-DY5-CHEM-WEINAN-05",
+   "no": 5,
+   "paperId": "mock-dy5-chem-weinan",
+   "province": "陕西",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "下列关于范德华力、氢键及物质性质的说法正确的是",
+   "options": [
+    "A. 范德华力的强度一定大于氢键",
+    "B. 所有含O、F、N的分子间都能形成氢键",
+    "C. 双氧水分子间因存在氢键，其沸点显著高于H₂S",
+    "D. 物质的溶解性只与分子极性有关，极性分子一定易溶于极性溶剂"
+   ],
+   "answer": "C",
+   "analysis": "A：氢键通常比范德华力强，A错误。B：形成氢键还需有与O、F、N相连的氢原子，如CH₃OCH₃分子间不能形成氢键，B错误。C：H₂O₂分子间有氢键，沸点约150 ℃，显著高于H₂S，C正确。D：溶解性还与氢键、化学反应等因素有关，D错误。自制参考答案，独立复算。",
+   "tags": [
+    "选择性必修第二册·分子间作用力",
+    "范德华力",
+    "氢键",
+    "沸点",
+    "相似相溶"
+   ],
+   "checkpointTags": [
+    "范德华力及其对熔沸点的影响",
+    "氢键的形成条件与表示（X—H…Y）",
+    "氢键对物质性质的影响（沸点反常、溶解度、密度）",
+    "相似相溶原理与溶解性比较"
+   ],
+   "source": "渭南高二化学月考（选必二为主，卷面标识HN202603、B卷；选择题14小题每题3分共42分，非选择题4小题共58分，满分100分；无印刷答案，答案为自制参考答案并逐题独立复算）第5题（抖音公开帖）"
+  },
+  {
+   "id": "MOCK-DY5-CHEM-WEINAN-06",
+   "no": 6,
+   "paperId": "mock-dy5-chem-weinan",
+   "province": "陕西",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "下列有关配合物的叙述错误的是",
+   "options": [
+    "A. 1 mol [Co(NH₃)₄Cl₂]Cl与足量的AgNO₃溶液反应生成3 mol AgCl",
+    "B. 用浓氨水浸泡试管内壁附着的AgCl并除去",
+    "C. 1 mol [Fe(CN)₆]³⁻含有12 mol σ键",
+    "D. 向饱和[Cu(NH₃)₄]SO₄溶液中加入乙醇，会析出深蓝色晶体"
+   ],
+   "answer": "A",
+   "analysis": "[Co(NH₃)₄Cl₂]Cl中只有外界的1个Cl⁻可与Ag⁺反应，内界Cl⁻为配体不电离，1 mol只生成1 mol AgCl，A错误。B：AgCl可与浓氨水形成[Ag(NH₃)₂]⁺而溶解，B正确。C：6个Fe—C配位键与6个C≡N中的σ键共12 mol σ键，C正确。D：乙醇降低[Cu(NH₃)₄]SO₄溶解度，析出深蓝色晶体，D正确。自制参考答案，独立复算。",
+   "tags": [
+    "选择性必修第二册·配合物",
+    "内外界",
+    "银氨配合物",
+    "σ键数目",
+    "铜氨配合物"
+   ],
+   "checkpointTags": [
+    "配合物的组成（中心离子、配体、配位数、内外界）",
+    "配合物的形成与颜色变化（Fe³⁺ 与 SCN⁻、铜氨配合物）",
+    "配合物的应用（检验、提纯、电镀）*",
+    "σ 键与 π 键的判断（成键方式、数目）"
+   ],
+   "source": "渭南高二化学月考（选必二为主，卷面标识HN202603、B卷；选择题14小题每题3分共42分，非选择题4小题共58分，满分100分；无印刷答案，答案为自制参考答案并逐题独立复算）第6题（抖音公开帖）"
+  },
+  {
+   "id": "MOCK-DY5-CHEM-WEINAN-07",
+   "no": 7,
+   "paperId": "mock-dy5-chem-weinan",
+   "province": "陕西",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "用标准稀盐酸滴定碳酸氢钠溶液测定碳酸氢钠浓度的实验中，下列说法正确的是",
+   "options": [
+    "A. 锥形瓶用蒸馏水洗涤后，需用待测液润洗",
+    "B. 滴定时的指示剂可选用酚酞溶液",
+    "C. 临近滴定终点时半滴操作的主要目的是节约药品",
+    "D. 若滴定后仰视读数，则测得结果偏高"
+   ],
+   "answer": "D",
+   "analysis": "A：锥形瓶不能用待测液润洗，否则待测物质量偏多，A错误。B：终点溶液含碳酸，呈酸性，应选甲基橙，酚酞变色范围偏碱，B错误。C：半滴操作是为准确判断终点、减小误差，C错误。D：仰视读数使滴定管读数偏大，所用盐酸体积偏大，测得浓度偏高，D正确。自制参考答案，独立复算。",
+   "tags": [
+    "选择性必修第一册·酸碱中和滴定",
+    "指示剂选择",
+    "半滴操作",
+    "仰视读数",
+    "误差分析"
+   ],
+   "checkpointTags": [
+    "中和滴定的原理与主要仪器（酸式、碱式滴定管的选用与读数）",
+    "指示剂的选择与滴定终点的判断",
+    "滴定实验的误差分析（润洗、气泡、俯视仰视、锥形瓶有水）",
+    "pH 的测定（pH 试纸、pH 计、酸碱指示剂变色范围）"
+   ],
+   "source": "渭南高二化学月考（选必二为主，卷面标识HN202603、B卷；选择题14小题每题3分共42分，非选择题4小题共58分，满分100分；无印刷答案，答案为自制参考答案并逐题独立复算）第7题（抖音公开帖）"
+  },
+  {
+   "id": "MOCK-DY5-CHEM-WEINAN-08",
+   "no": 8,
+   "paperId": "mock-dy5-chem-weinan",
+   "province": "陕西",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "X、Y、Z、M、Q五种元素的原子序数依次增大，Q的原子序数为25，其余均为短周期主族元素；基态X、Z原子的p轨道上未成对电子数均为2；基态M原子的价层电子排布式为msⁿmpⁿ（m≠n）。下列说法正确的是",
+   "options": [
+    "A. 基态原子的未成对电子数：Z＞Y",
+    "B. M元素与硼元素的化学性质相似",
+    "C. 常温下，X的单质较活泼，在空气中易被氧化",
+    "D. 基态Q原子核外电子有25种空间运动状态"
+   ],
+   "answer": "B",
+   "analysis": "M价层为msⁿmpⁿ且m≠n，短周期主族元素中只有Si为3s²3p²，故M为Si；X、Z的p轨道未成对电子数均为2且原子序数小于Si、X＜Y＜Z，得X为C、Y为N、Z为O；Q为Mn。A：O未成对电子2个、N为3个，A错误。B：B与Si处于对角线位置，化学性质相似，B正确。C：常温下碳单质不活泼，C错误。D：Mn核外电子占据的轨道数为1s、2s、2p×3、3s、3p×3、3d×5、4s共15个，即15种空间运动状态，25种为含自旋的运动状态，D错误。自制参考答案，独立复算。",
+   "tags": [
+    "选择性必修第二册·原子结构与周期律",
+    "元素推断",
+    "对角线规则",
+    "未成对电子",
+    "空间运动状态"
+   ],
+   "checkpointTags": [
+    "基态原子电子排布式的书写",
+    "洪特规则（简并轨道分占、特例）",
+    "对角线规则 *",
+    "原子轨道的形状（s 球形、p 哑铃形）与伸展方向",
+    "元素性质的综合比较与推断"
+   ],
+   "source": "渭南高二化学月考（选必二为主，卷面标识HN202603、B卷；选择题14小题每题3分共42分，非选择题4小题共58分，满分100分；无印刷答案，答案为自制参考答案并逐题独立复算）第8题（抖音公开帖）"
+  },
+  {
+   "id": "MOCK-DY5-CHEM-WEINAN-09",
+   "no": 9,
+   "paperId": "mock-dy5-chem-weinan",
+   "province": "陕西",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "催化CO₂氢化生成甲酸的部分机理如图1所示，对应一个CO₂分子参与反应的相对能量变化如图2所示。已知：1 eV＝1.6×10⁻¹⁹ J，TS1、TS2均为过渡态。下列说法正确的是（图示转述：图1为M(s)与CO₂(g)作用生成P(s)，P(s)再转化为N(s)；图2横轴为反应过程、纵轴为相对能量/eV，M(s)+CO₂(g)为0.00，TS1为0.26，P(s)为0.09，TS2为0.49，N(s)为−0.50）",
+   "options": [
+    "A. 由M(s)生成N(s)的两步反应均为放热反应",
+    "B. N(s)的稳定性比P(s)强",
+    "C. 使用催化剂可以提高CO₂氢化的平衡转化率",
+    "D. M(s)+CO₂(g)＝N(s)　ΔH＝−0.50 kJ·mol⁻¹"
+   ],
+   "answer": "B",
+   "analysis": "第一步M(s)+CO₂(g)（0.00）→P(s)（0.09）为吸热反应，第二步P(s)→N(s)（−0.50）为放热反应，A错误。N(s)能量低于P(s)，更稳定，B正确。催化剂不改变平衡转化率，C错误。ΔH对应每摩尔反应：−0.50 eV×1.6×10⁻¹⁹ J/eV×6.02×10²³ mol⁻¹≈−48 kJ·mol⁻¹，不是−0.50 kJ·mol⁻¹，D错误。自制参考答案，独立复算。",
+   "tags": [
+    "选择性必修第一册·反应热与平衡",
+    "过渡态",
+    "相对能量",
+    "催化剂",
+    "焓变计算"
+   ],
+   "checkpointTags": [
+    "焓变与图像（能量—反应过程图）",
+    "温度、催化剂与活化能（能量图像）",
+    "催化剂对平衡的影响（速率变、平衡不动）",
+    "反应热与焓变 ΔH（符号、单位、与键能的关系）"
+   ],
+   "source": "渭南高二化学月考（选必二为主，卷面标识HN202603、B卷；选择题14小题每题3分共42分，非选择题4小题共58分，满分100分；无印刷答案，答案为自制参考答案并逐题独立复算）第9题（抖音公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"680\" height=\"280\" viewBox=\"0 0 680 280\"><rect x=\"1\" y=\"1\" width=\"678\" height=\"278\" fill=\"#fff\" stroke=\"#333\"/><text x=\"340\" y=\"28\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">图2　相对能量—反应过程（一个CO₂分子）</text><line x1=\"90\" y1=\"215\" x2=\"90\" y2=\"50\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"90\" y1=\"215\" x2=\"630\" y2=\"215\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"150\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">相对能量/eV</text><text x=\"600\" y=\"238\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">反应过程</text><text x=\"78\" y=\"232\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">O</text><polyline points=\"130,150 230,105 320,132 430,72 560,198\" fill=\"none\" stroke=\"#111\" stroke-width=\"2.2\" stroke-dasharray=\"6,4\"/><line x1=\"102\" y1=\"150\" x2=\"158\" y2=\"150\" stroke=\"#111\" stroke-width=\"2.4\"/><line x1=\"202\" y1=\"105\" x2=\"258\" y2=\"105\" stroke=\"#111\" stroke-width=\"2.4\"/><line x1=\"292\" y1=\"132\" x2=\"348\" y2=\"132\" stroke=\"#111\" stroke-width=\"2.4\"/><line x1=\"402\" y1=\"72\" x2=\"458\" y2=\"72\" stroke=\"#111\" stroke-width=\"2.4\"/><line x1=\"532\" y1=\"198\" x2=\"588\" y2=\"198\" stroke=\"#111\" stroke-width=\"2.4\"/><text x=\"150\" y=\"178\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">M(s)+CO₂(g)</text><text x=\"150\" y=\"196\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">(0.00)</text><text x=\"230\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">TS1(0.26)</text><text x=\"320\" y=\"120\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">P(s)(0.09)</text><text x=\"430\" y=\"58\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">TS2(0.49)</text><text x=\"560\" y=\"222\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">N(s)(−0.50)</text><text x=\"340\" y=\"262\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">图1机理：M(s)＋CO₂(g) → P(s) → N(s)（TS1、TS2为过渡态）</text></svg>"
+  },
+  {
+   "id": "MOCK-DY5-CHEM-WEINAN-10",
+   "no": 10,
+   "paperId": "mock-dy5-chem-weinan",
+   "province": "陕西",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "由下列实验事实得出的结论正确的是（表格转述：A，工业上制取氨气一般选择400~500 ℃进行，结论为该反应的ΔH＞0；B，久置的澄清石灰水出现白色沉淀，结论为Ksp[Ca(OH)₂]＜Ksp(CaCO₃)；C，相同温度下测量等物质的量浓度的NH₄F和CH₃COONH₄溶液的pH，NH₄F溶液的pH更小，结论为酸性HF＞CH₃COOH；D，向K₂CrO₄溶液中滴加硫酸，溶液由黄色变为橙色，结论为增大了生成物的浓度，平衡2CrO₄²⁻+2H⁺⇌Cr₂O₇²⁻+H₂O逆向进行）",
+   "options": [
+    "A. 工业制氨选400~500 ℃，说明ΔH＞0",
+    "B. 久置澄清石灰水出现白色沉淀，说明Ksp[Ca(OH)₂]＜Ksp(CaCO₃)",
+    "C. 等浓度NH₄F溶液pH小于CH₃COONH₄溶液，说明酸性HF＞CH₃COOH",
+    "D. K₂CrO₄溶液加硫酸变橙色，说明平衡2CrO₄²⁻+2H⁺⇌Cr₂O₇²⁻+H₂O逆向进行"
+   ],
+   "answer": "C",
+   "analysis": "A：合成氨为放热反应，ΔH＜0，400~500 ℃是兼顾速率与平衡，A错误。B：Ksp[Ca(OH)₂]远大于Ksp(CaCO₃)，沉淀转化向Ksp更小方向进行，B错误。C：NH₄F溶液pH更小，说明F⁻水解程度小于CH₃COO⁻，故HF酸性强于CH₃COOH，C正确。D：加硫酸增大c(H⁺)，平衡正向移动，溶液变橙色，D错误。自制参考答案，独立复算。",
+   "tags": [
+    "选择性必修第一册·化学平衡",
+    "合成氨条件",
+    "沉淀转化",
+    "盐类水解",
+    "平衡移动"
+   ],
+   "checkpointTags": [
+    "合成氨工业条件的选择（压强、温度、催化剂、投料比）*",
+    "沉淀的转化（向 Ksp 更小的方向）与应用（水垢、除杂）*",
+    "盐类水解的本质与规律（有弱才水解、越弱越水解、显性规律）",
+    "浓度变化对平衡移动的影响",
+    "勒夏特列原理的内容与适用范围"
+   ],
+   "source": "渭南高二化学月考（选必二为主，卷面标识HN202603、B卷；选择题14小题每题3分共42分，非选择题4小题共58分，满分100分；无印刷答案，答案为自制参考答案并逐题独立复算）第10题（抖音公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"680\" height=\"290\" viewBox=\"0 0 680 290\"><rect x=\"1\" y=\"1\" width=\"678\" height=\"288\" fill=\"#fff\" stroke=\"#333\"/><text x=\"340\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">第10题实验事实与结论表</text><rect x=\"30\" y=\"50\" width=\"620\" height=\"44\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"50\" x2=\"30\" y2=\"94\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"65.0\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">选项</text><line x1=\"100\" y1=\"50\" x2=\"100\" y2=\"94\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"250.0\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">实验事实</text><line x1=\"400\" y1=\"50\" x2=\"400\" y2=\"94\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"525.0\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">结论</text><rect x=\"30\" y=\"94\" width=\"620\" height=\"44\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"94\" x2=\"30\" y2=\"138\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"65.0\" y=\"122\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">A</text><line x1=\"100\" y1=\"94\" x2=\"100\" y2=\"138\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"250.0\" y=\"122\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">工业制氨一般选400~500 ℃</text><line x1=\"400\" y1=\"94\" x2=\"400\" y2=\"138\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"525.0\" y=\"122\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">ΔH＞0</text><rect x=\"30\" y=\"138\" width=\"620\" height=\"44\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"138\" x2=\"30\" y2=\"182\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"65.0\" y=\"166\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">B</text><line x1=\"100\" y1=\"138\" x2=\"100\" y2=\"182\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"250.0\" y=\"166\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">久置澄清石灰水出现白色沉淀</text><line x1=\"400\" y1=\"138\" x2=\"400\" y2=\"182\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"525.0\" y=\"166\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">Ksp[Ca(OH)₂]＜Ksp(CaCO₃)</text><rect x=\"30\" y=\"182\" width=\"620\" height=\"44\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"182\" x2=\"30\" y2=\"226\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"65.0\" y=\"210\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">C</text><line x1=\"100\" y1=\"182\" x2=\"100\" y2=\"226\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"250.0\" y=\"210\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">等浓度NH₄F与CH₃COONH₄，NH₄F的pH更小</text><line x1=\"400\" y1=\"182\" x2=\"400\" y2=\"226\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"525.0\" y=\"210\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">酸性：HF＞CH₃COOH</text><rect x=\"30\" y=\"226\" width=\"620\" height=\"44\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"226\" x2=\"30\" y2=\"270\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"65.0\" y=\"254\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">D</text><line x1=\"100\" y1=\"226\" x2=\"100\" y2=\"270\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"250.0\" y=\"254\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">K₂CrO₄溶液滴加硫酸，黄色变橙色</text><line x1=\"400\" y1=\"226\" x2=\"400\" y2=\"270\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"525.0\" y=\"254\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">平衡逆向进行</text></svg>"
+  },
+  {
+   "id": "MOCK-DY5-CHEM-WEINAN-11",
+   "no": 11,
+   "paperId": "mock-dy5-chem-weinan",
+   "province": "陕西",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "近日，中国科学院大连化学物理研究所董文锐团队发现全氟异丁腈[CF₃CF(CF₃)CN]作为温室气体六氟化硫（SF₆）的替代气体。六氟化硫分子的结构如图所示。下列说法正确的是（图示转述：SF₆中S原子居中心，6个F原子位于正八面体顶点，S—F键指向八面体六个顶点方向）",
+   "options": [
+    "A. SF₆是极性分子，在电场中会发生定向移动",
+    "B. SF₆分子中共价键键角∠FSF均为90°",
+    "C. 全氟异丁腈中所有C原子均采取sp³杂化",
+    "D. 全氟异丁腈中C—F键的共用电子对偏向F原子"
+   ],
+   "answer": "D",
+   "analysis": "SF₆为正八面体结构，正负电荷中心重合，是非极性分子，A错误。相邻F的∠FSF为90°，相对F的∠FSF为180°，B错误。全氟异丁腈中—CN的碳原子为sp杂化，其余碳为sp³杂化，C错误。F电负性大于C，C—F键共用电子对偏向F，D正确。自制参考答案，独立复算。",
+   "tags": [
+    "选择性必修第二册·分子结构",
+    "SF₆结构",
+    "分子极性",
+    "杂化方式",
+    "电负性"
+   ],
+   "checkpointTags": [
+    "分子的极性判断（键的极性与空间构型的综合）",
+    "价层电子对互斥（VSEPR）模型的计算（中心原子价层电子对数）",
+    "杂化轨道理论（sp、sp²、sp³ 与等性杂化）",
+    "共价键的极性（极性键与非极性键）",
+    "键参数（键能、键长、键角）与分子性质"
+   ],
+   "source": "渭南高二化学月考（选必二为主，卷面标识HN202603、B卷；选择题14小题每题3分共42分，非选择题4小题共58分，满分100分；无印刷答案，答案为自制参考答案并逐题独立复算）第11题（抖音公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"680\" height=\"295\" viewBox=\"0 0 680 295\"><rect x=\"1\" y=\"1\" width=\"678\" height=\"293\" fill=\"#fff\" stroke=\"#333\"/><text x=\"340\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">SF₆分子结构（正八面体）</text><line x1=\"340\" y1=\"150\" x2=\"340\" y2=\"60\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"340\" y1=\"150\" x2=\"340\" y2=\"240\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"340\" y1=\"150\" x2=\"210\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"340\" y1=\"150\" x2=\"470\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"340\" y1=\"150\" x2=\"275\" y2=\"105\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"340\" y1=\"150\" x2=\"405\" y2=\"195\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"210\" y1=\"150\" x2=\"275\" y2=\"105\" stroke=\"#111\" stroke-width=\"1.2\" stroke-dasharray=\"5,4\"/><line x1=\"275\" y1=\"105\" x2=\"470\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.2\" stroke-dasharray=\"5,4\"/><line x1=\"470\" y1=\"150\" x2=\"405\" y2=\"195\" stroke=\"#111\" stroke-width=\"1.2\" stroke-dasharray=\"5,4\"/><line x1=\"405\" y1=\"195\" x2=\"210\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.2\" stroke-dasharray=\"5,4\"/><line x1=\"340\" y1=\"60\" x2=\"210\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"340\" y1=\"60\" x2=\"470\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"340\" y1=\"240\" x2=\"210\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"340\" y1=\"240\" x2=\"470\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.2\"/><circle cx=\"340\" cy=\"60\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"340\" cy=\"240\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"210\" cy=\"150\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"470\" cy=\"150\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"275\" cy=\"105\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"405\" cy=\"195\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"340\" y=\"65\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">F</text><text x=\"340\" y=\"245\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">F</text><text x=\"210\" y=\"155\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">F</text><text x=\"470\" y=\"155\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">F</text><text x=\"275\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">F</text><text x=\"405\" y=\"200\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">F</text><circle cx=\"340\" cy=\"150\" r=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"372\" y=\"155\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">S</text><text x=\"340\" y=\"278\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">S居中心，6个F位于正八面体顶点；相邻∠FSF=90°，相对∠FSF=180°</text></svg>"
+  },
+  {
+   "id": "MOCK-DY5-CHEM-WEINAN-12",
+   "no": 12,
+   "paperId": "mock-dy5-chem-weinan",
+   "province": "陕西",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "香港科技大学成功研制出新型弹性合金（Ti₇₈Nb₂₂），温度变化达普通金属的20倍。该新型弹性合金的组成元素在周期表中的相对位置如图所示。下列叙述错误的是（图示转述：周期表局部2×2格中，Ti位于左上格，Nb位于右下格，Ti在Nb的左上方）",
+   "options": [
+    "A. 基态Ti原子最外层有2个能量相同的电子",
+    "B. 基态Nb原子的电子占据的最高能层的能级形状是哑铃形",
+    "C. Ti和Nb都位于周期表d区",
+    "D. Ti₇₈Nb₂₂的熔点低于金属钛或铌"
+   ],
+   "answer": "B",
+   "analysis": "Ti为[Ar]3d²4s²，最外层4s有2个能量相同的电子，A正确。Nb为[Kr]4d⁴5s¹，电子占据的最高能层为第5层，5s能级为球形而非哑铃形，B错误。Ti、Nb均为第ⅣB、ⅤB族过渡元素，位于d区，C正确。合金熔点一般低于组分金属，D正确。自制参考答案，独立复算。",
+   "tags": [
+    "选择性必修第二册·周期表分区",
+    "钛铌合金",
+    "d区元素",
+    "能级形状",
+    "合金熔点"
+   ],
+   "checkpointTags": [
+    "五区划分（s、p、d、ds、f 区）与各区元素特点",
+    "基态原子电子排布式的书写",
+    "原子轨道的形状（s 球形、p 哑铃形）与伸展方向",
+    "合金的概念与金属材料（铁合金、铝合金、新型合金）*",
+    "由电子排布式推断区、周期、族"
+   ],
+   "source": "渭南高二化学月考（选必二为主，卷面标识HN202603、B卷；选择题14小题每题3分共42分，非选择题4小题共58分，满分100分；无印刷答案，答案为自制参考答案并逐题独立复算）第12题（抖音公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"680\" height=\"280\" viewBox=\"0 0 680 280\"><rect x=\"1\" y=\"1\" width=\"678\" height=\"278\" fill=\"#fff\" stroke=\"#333\"/><text x=\"340\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">Ti、Nb在周期表中的相对位置</text><rect x=\"260\" y=\"60\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"340\" y=\"60\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"260\" y=\"140\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"340\" y=\"140\" width=\"80\" height=\"80\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"300\" y=\"108\" font-size=\"20\" text-anchor=\"middle\" fill=\"#111\">Ti</text><text x=\"380\" y=\"188\" font-size=\"20\" text-anchor=\"middle\" fill=\"#111\">Nb</text><text x=\"340\" y=\"262\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">Ti位于Nb的左上方相邻周期（Ti在左上格，Nb在右下格）</text></svg>"
+  },
+  {
+   "id": "MOCK-DY5-CHEM-WEINAN-13",
+   "no": 13,
+   "paperId": "mock-dy5-chem-weinan",
+   "province": "陕西",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "物质结构决定性质。下列性质差异与结构因素匹配错误的是（表格转述：A，沸点1-丁酸高于乙酸乙酯，结构因素为分子间作用力；B，极性H₂O大于CO₂，结构因素为正负电荷中心是否重合；C，酸性CCl₃COOH强于CHCl₂COOH，结构因素为羟基极性；D，溶解度（20 ℃）K₂CO₃大于KHCO₃，结构因素为阴离子所带电荷数）",
+   "options": [
+    "A. 沸点：1-丁酸高于乙酸乙酯——分子间作用力",
+    "B. 极性：H₂O大于CO₂——正负电荷中心是否重合",
+    "C. 酸性：CCl₃COOH强于CHCl₂COOH——羟基极性",
+    "D. 溶解度（20 ℃）：K₂CO₃大于KHCO₃——阴离子所带电荷数"
+   ],
+   "answer": "D",
+   "analysis": "A：1-丁酸分子间有氢键，分子间作用力更强，沸点更高，匹配正确。B：H₂O正负电荷中心不重合为极性分子，CO₂重合为非极性分子，匹配正确。C：Cl原子越多吸电子作用越强，羟基极性越大，酸性越强，匹配正确。D：KHCO₃溶解度较小主要与HCO₃⁻间形成氢键缔合等有关，不能简单归因于阴离子所带电荷数，匹配错误，D为答案。自制参考答案，独立复算。",
+   "tags": [
+    "选择性必修第二册·分子结构与性质",
+    "氢键与沸点",
+    "分子极性",
+    "羧酸酸性",
+    "溶解度"
+   ],
+   "checkpointTags": [
+    "氢键对物质性质的影响（沸点反常、溶解度、密度）",
+    "分子的极性判断（键的极性与空间构型的综合）",
+    "无机含氧酸酸性强弱的比较（非羟基氧原子数）*",
+    "相似相溶原理与溶解性比较",
+    "范德华力及其对熔沸点的影响"
+   ],
+   "source": "渭南高二化学月考（选必二为主，卷面标识HN202603、B卷；选择题14小题每题3分共42分，非选择题4小题共58分，满分100分；无印刷答案，答案为自制参考答案并逐题独立复算）第13题（抖音公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"680\" height=\"290\" viewBox=\"0 0 680 290\"><rect x=\"1\" y=\"1\" width=\"678\" height=\"288\" fill=\"#fff\" stroke=\"#333\"/><text x=\"340\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">第13题性质差异与结构因素表</text><rect x=\"30\" y=\"50\" width=\"620\" height=\"44\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"50\" x2=\"30\" y2=\"94\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"65.0\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">选项</text><line x1=\"100\" y1=\"50\" x2=\"100\" y2=\"94\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"250.0\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">性质差异</text><line x1=\"400\" y1=\"50\" x2=\"400\" y2=\"94\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"525.0\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">结构因素</text><rect x=\"30\" y=\"94\" width=\"620\" height=\"44\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"94\" x2=\"30\" y2=\"138\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"65.0\" y=\"122\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">A</text><line x1=\"100\" y1=\"94\" x2=\"100\" y2=\"138\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"250.0\" y=\"122\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">沸点：1-丁酸高于乙酸乙酯</text><line x1=\"400\" y1=\"94\" x2=\"400\" y2=\"138\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"525.0\" y=\"122\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">分子间作用力</text><rect x=\"30\" y=\"138\" width=\"620\" height=\"44\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"138\" x2=\"30\" y2=\"182\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"65.0\" y=\"166\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">B</text><line x1=\"100\" y1=\"138\" x2=\"100\" y2=\"182\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"250.0\" y=\"166\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">极性：H₂O大于CO₂</text><line x1=\"400\" y1=\"138\" x2=\"400\" y2=\"182\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"525.0\" y=\"166\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">正负电荷中心是否重合</text><rect x=\"30\" y=\"182\" width=\"620\" height=\"44\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"182\" x2=\"30\" y2=\"226\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"65.0\" y=\"210\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">C</text><line x1=\"100\" y1=\"182\" x2=\"100\" y2=\"226\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"250.0\" y=\"210\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">酸性：CCl₃COOH强于CHCl₂COOH</text><line x1=\"400\" y1=\"182\" x2=\"400\" y2=\"226\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"525.0\" y=\"210\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">羟基极性</text><rect x=\"30\" y=\"226\" width=\"620\" height=\"44\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"30\" y1=\"226\" x2=\"30\" y2=\"270\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"65.0\" y=\"254\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">D</text><line x1=\"100\" y1=\"226\" x2=\"100\" y2=\"270\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"250.0\" y=\"254\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">溶解度(20 ℃)：K₂CO₃大于KHCO₃</text><line x1=\"400\" y1=\"226\" x2=\"400\" y2=\"270\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"525.0\" y=\"254\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">阴离子所带电荷数</text></svg>"
+  },
+  {
+   "id": "MOCK-DY5-CHEM-WEINAN-14",
+   "no": 14,
+   "paperId": "mock-dy5-chem-weinan",
+   "province": "陕西",
+   "subject": "化学",
+   "year": 2026,
+   "type": "单选",
+   "score": 3,
+   "stem": "常温下，向含NaBrO₃、Na₂SO₄的混合溶液中滴加AgNO₃溶液，混合溶液中pAg[pAg＝−lg c(Ag⁺)]与pX[pX＝−lg c(BrO₃⁻)或−lg c(SO₄²⁻)]的关系如图所示。常温下，下列说法错误的是（图示转述：横轴pX、纵轴pAg；斜率绝对值较大的直线L₁与横轴交于4.28，斜率绝对值较小的直线L₂与横轴交于4.92；pAg＝2时L₂上点的横坐标为a、L₁上点的横坐标为b；M点位于L₂上方左侧，N点为L₁与L₂的交点）",
+   "options": [
+    "A. M点对应溶液中，Q(Ag₂SO₄)＜Ksp(Ag₂SO₄)",
+    "B. 向N点对应的混合溶液中加入AgNO₃固体，c(BrO₃⁻)/c(SO₄²⁻)增大",
+    "C. a+b＝3.20",
+    "D. 反应Ag₂SO₄(s)+2BrO₃⁻(aq)⇌2AgBrO₃(s)+SO₄²⁻(aq)的平衡常数K＝10⁻³·⁶⁴"
+   ],
+   "answer": "D",
+   "analysis": "L₁斜率为−1，对应AgBrO₃，pKsp＝4.28；L₂斜率为−1/2，对应Ag₂SO₄，pKsp＝4.92。M点在L₂上方，c(Ag⁺)偏小，Q(Ag₂SO₄)＜Ksp，A正确。N点两沉淀共存，c(BrO₃⁻)/c(SO₄²⁻)＝Ksp(AgBrO₃)·c(Ag⁺)/Ksp(Ag₂SO₄)，加AgNO₃使c(Ag⁺)增大，比值增大，B正确。pAg＝2时a＝4.92−4＝0.92、b＝4.28−2＝2.28，a+b＝3.20，C正确。D中K＝Ksp(Ag₂SO₄)/Ksp²(AgBrO₃)＝10⁻⁴·⁹²/10⁻⁸·⁵⁶＝10³·⁶⁴，不是10⁻³·⁶⁴，D错误。自制参考答案，独立复算。",
+   "tags": [
+    "选择性必修第一册·沉淀溶解平衡",
+    "pAg-pX图像",
+    "Ksp计算",
+    "沉淀转化",
+    "平衡常数"
+   ],
+   "checkpointTags": [
+    "沉淀溶解平衡的建立与 Ksp 的表达式",
+    "Q 与 Ksp 比较判断沉淀的生成与溶解",
+    "Ksp 的计算（由溶解度、由离子浓度）",
+    "沉淀溶解平衡的图像与综合题 *",
+    "沉淀的转化（向 Ksp 更小的方向）与应用（水垢、除杂）*"
+   ],
+   "source": "渭南高二化学月考（选必二为主，卷面标识HN202603、B卷；选择题14小题每题3分共42分，非选择题4小题共58分，满分100分；无印刷答案，答案为自制参考答案并逐题独立复算）第14题（抖音公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"680\" height=\"285\" viewBox=\"0 0 680 285\"><rect x=\"1\" y=\"1\" width=\"678\" height=\"283\" fill=\"#fff\" stroke=\"#333\"/><text x=\"340\" y=\"28\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">pAg—pX关系图（L₁为AgBrO₃，L₂为Ag₂SO₄）</text><line x1=\"110\" y1=\"240\" x2=\"620\" y2=\"240\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"110\" y1=\"240\" x2=\"110\" y2=\"45\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"92\" y=\"245\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">0</text><line x1=\"110\" y1=\"240\" x2=\"118\" y2=\"240\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"92\" y=\"203\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">1</text><line x1=\"110\" y1=\"198\" x2=\"118\" y2=\"198\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"92\" y=\"161\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">2</text><line x1=\"110\" y1=\"156\" x2=\"118\" y2=\"156\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"92\" y=\"119\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">3</text><line x1=\"110\" y1=\"114\" x2=\"118\" y2=\"114\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"92\" y=\"77\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">4</text><line x1=\"110\" y1=\"72\" x2=\"118\" y2=\"72\" stroke=\"#111\" stroke-width=\"1.4\"/><text x=\"70\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">pAg</text><text x=\"600\" y=\"268\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">pX</text><line x1=\"127.6\" y1=\"68.63999999999999\" x2=\"486.64000000000004\" y2=\"240\" stroke=\"#111\" stroke-width=\"2.2\"/><line x1=\"127.6\" y1=\"140.88\" x2=\"542.96\" y2=\"240\" stroke=\"#111\" stroke-width=\"2.2\"/><text x=\"259.6\" y=\"116.1\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\">L₁</text><text x=\"338.8\" y=\"204.3\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\">L₂</text><circle cx=\"190.96\" cy=\"156\" r=\"5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"310.64\" cy=\"156\" r=\"5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"140.8\" cy=\"118.2\" r=\"5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"122.80000000000001\" y=\"118.2\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\">M</text><circle cx=\"430.32\" cy=\"213.12\" r=\"5\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"446.32\" y=\"207.12\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\">N</text><line x1=\"190.96\" y1=\"156\" x2=\"190.96\" y2=\"240\" stroke=\"#111\" stroke-width=\"1.2\" stroke-dasharray=\"5,4\"/><line x1=\"310.64\" y1=\"156\" x2=\"310.64\" y2=\"240\" stroke=\"#111\" stroke-width=\"1.2\" stroke-dasharray=\"5,4\"/><line x1=\"190.96\" y1=\"156\" x2=\"310.64\" y2=\"156\" stroke=\"#111\" stroke-width=\"1.2\" stroke-dasharray=\"5,4\"/><text x=\"190.96\" y=\"262\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">a</text><text x=\"310.64\" y=\"262\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">b</text><text x=\"486.64000000000004\" y=\"262\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">4.28</text><text x=\"542.96\" y=\"262\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">4.92</text></svg>"
+  },
+  {
+   "id": "MOCK-DY5-CHEM-WEINAN-15",
+   "no": 15,
+   "paperId": "mock-dy5-chem-weinan",
+   "province": "陕西",
+   "subject": "化学",
+   "year": 2026,
+   "type": "解答",
+   "score": 14,
+   "stem": "导电材料二硫代铁酸钾（KFeS₂）晶体呈紫色，不溶于水，可被盐酸酸解，制备KFeS₂的化学方程式为6Fe+13S+4K₂CO₃（900 ℃）＝6KFeS₂+K₂SO₄+4CO₂↑。回答下列问题：（1）基态Fe原子的价层电子排布式为______。（2）KFeS₂属于______（填“离子化合物”或“共价化合物”）。（3）基态S原子的价层电子轨道表示式为______。（4）K、Fe、S的电负性由大到小的顺序为______。上述化学方程式所涉及的元素中，第一电离能最大的是______（填元素符号）。（5）SO₄²⁻的中心原子的价层电子对数为______，空间结构是______形。（6）K₂CO₃在灼烧时会使火焰呈现出紫色。请从原子结构的角度解释该现象：______。",
+   "options": [],
+   "answer": "（1）3d⁶4s²。\n（2）离子化合物。\n（3）3s[↑↓]　3p[↑↓][↑][↑]。\n（4）S＞Fe＞K；O。\n（5）4；正四面体。\n（6）灼烧时K原子核外电子吸收能量跃迁到较高能级，跃迁回较低能级时以光的形式释放能量，发出紫色光（钾的焰色为紫色）。",
+   "analysis": "（1）Fe原子序数26，基态价层为3d⁶4s²。（2）KFeS₂由K⁺与FeS₂⁻构成，为离子化合物。（3）S价层3s²3p⁴，3p轨道有2个未成对电子。（4）电负性S＞Fe＞K；涉及元素K、Fe、S、C、O中第一电离能最大的是O。（5）SO₄²⁻中心S价层电子对数＝(6+2)/2＝4，无孤电子对，为正四面体形。（6）焰色源于电子跃迁发光。自制参考答案，独立复算。",
+   "tags": [
+    "选择性必修第二册·原子结构与分子结构",
+    "铁价层电子",
+    "电负性",
+    "第一电离能",
+    "VSEPR",
+    "焰色试验"
+   ],
+   "checkpointTags": [
+    "基态原子电子排布式的书写",
+    "轨道表示式的书写",
+    "电负性的递变规律与应用（键型判断、化合价）",
+    "第一电离能的递变与反常（ⅡA、ⅤA 高于相邻主族）",
+    "价层电子对互斥（VSEPR）模型的计算（中心原子价层电子对数）",
+    "焰色试验 *"
+   ],
+   "source": "渭南高二化学月考（选必二为主，卷面标识HN202603、B卷；选择题14小题每题3分共42分，非选择题4小题共58分，满分100分；无印刷答案，答案为自制参考答案并逐题独立复算）第15题（抖音公开帖）"
+  },
+  {
+   "id": "MOCK-DY5-CHEM-WEINAN-16",
+   "no": 16,
+   "paperId": "mock-dy5-chem-weinan",
+   "province": "陕西",
+   "subject": "化学",
+   "year": 2026,
+   "type": "解答",
+   "score": 16,
+   "stem": "前五周期元素X、Y、Z、R、W、M、T的原子序数依次增大。X的阴离子结构与锂离子相同；基态Y原子的价层电子排布式为nsⁿnpⁿ；基态R原子的最外层电子数等于其电子层数的3倍，R与M位于同族，M与W位于同周期；W属于过渡元素，且基态W²⁺的3d轨道中电子达到全充满结构；T与铜元素位于同族。回答下列问题：（1）W为______（填元素符号），T在周期表中的位置为______。（2）上述元素分占周期表______（填数字）个区。基态M原子的简化电子排布式为______。（3）ZX₃极易溶于水，其原因是______（答两点）。（4）下列粒子中，空间结构与VSEPR模型不一致的是______（填标号）。A. YR₃²⁻　B. X₂M　C. ZX₄⁺　D. YX₄（5）已知：杂化轨道中s轨道成分越大，杂化轨道“头碰头”重叠程度越大，形成的键越牢固。在Y₂X₆、Y₂X₄、Y₂X₂中，Y、Y之间的化学键键能由大到小的顺序为______（用分子式表示，下同），∠XYY由大到小的顺序为______。（6）下列属于含极性键和非极性键的极性分子的是______（填标号）。A. YX₂R　B. R₂　C. Z₂X₄　D. XYZ",
+   "options": [],
+   "answer": "（1）Zn；第五周期第ⅠB族。\n（2）3；[Ar]3d¹⁰4s²4p⁴。\n（3）NH₃是极性分子，易溶于极性溶剂水（相似相溶）；NH₃与H₂O分子间可形成氢键。\n（4）B。\n（5）C₂H₂＞C₂H₄＞C₂H₆；C₂H₂＞C₂H₄＞C₂H₆。\n（6）C。",
+   "analysis": "推断：X的阴离子与Li⁺同为1s²，X为H；Y价层nsⁿnpⁿ为C（2s²2p²）；R最外层电子数为层数3倍为O（2层、6个），其后Z为N；W²⁺的3d全充满且W为过渡元素，W为Zn；M与O同族、与Zn同周期，M为Se；T与Cu同族且序数大于Se、在前五周期，T为Ag。（2）H在s区，C、N、O、Se在p区，Zn、Ag在ds区，共3个区；Se简化排布[Ar]3d¹⁰4s²4p⁴。（3）ZX₃为NH₃。（4）CO₃²⁻平面三角形、NH₄⁺与CH₄正四面体均与VSEPR模型一致，H₂Se因孤电子对为V形，与四面体电子对构型不一致，选B。（5）C₂H₂、C₂H₄、C₂H₆中碳碳键分别为三键、双键、单键，键能依次减小；∠HCC分别为180°、约120°、约109.5°。（6）N₂H₄含N—N非极性键与N—H极性键且为极性分子，选C；CH₂O、HCN无非极性键，O₂为非极性分子。自制参考答案，独立复算。",
+   "tags": [
+    "选择性必修第二册·元素推断与分子结构",
+    "元素推断",
+    "周期表分区",
+    "氨的溶解性",
+    "VSEPR",
+    "杂化与键能",
+    "极性分子"
+   ],
+   "checkpointTags": [
+    "元素性质的综合比较与推断",
+    "五区划分（s、p、d、ds、f 区）与各区元素特点",
+    "氢键对物质性质的影响（沸点反常、溶解度、密度）",
+    "VSEPR 与杂化的综合题",
+    "共价键的极性（极性键与非极性键）",
+    "分子的极性判断（键的极性与空间构型的综合）"
+   ],
+   "source": "渭南高二化学月考（选必二为主，卷面标识HN202603、B卷；选择题14小题每题3分共42分，非选择题4小题共58分，满分100分；无印刷答案，答案为自制参考答案并逐题独立复算）第16题（抖音公开帖）"
+  },
+  {
+   "id": "MOCK-DY5-CHEM-WEINAN-17",
+   "no": 17,
+   "paperId": "mock-dy5-chem-weinan",
+   "province": "陕西",
+   "subject": "化学",
+   "year": 2026,
+   "type": "解答",
+   "score": 13,
+   "stem": "碳元素构成有机界，而硅元素构成矿物界。回答下列问题：（1）已知：自旋量子数（ms）表示电子自旋方向，若顺时针自旋，则ms＝+1/2；若逆时针自旋，则ms＝−1/2。基态硅原子的自旋量子数之和为______。（2）科学家开发了一种超硬度新材料W（仅由C、N元素组成），熔点接近4000 ℃，其晶体的成键情况如图所示。W的化学式为______，它的晶体类型是______。（图示转述：大球为C、小球为N，C与N以共价键相连形成空间网状结构，虚线框标出重复单元，每个C与4个N相连、每个N与3个C相连）（3）硅的一种氧化物M的X射线衍射图谱如图所示。M是______（填“晶体”或“非晶体”）。（图示转述：横轴为2θ/°，范围10~60，图谱在约21°、26°、37°、40°、50°等处出现尖锐衍射峰）（4）碳化硅的晶胞结构如图所示，已知晶胞参数为a pm。①与硅原子等距离且最近的硅原子有______个。碳原子填充在硅原子构成的______（填“正四面体”“正八面体”或“立方体”）空隙中。②已知1、2号原子的分数坐标分别为(0,0,0)、(1/2,0,1/2)，则3号原子的分数坐标为______。设NA表示阿伏加德罗常数的值，则该晶体的密度为______g·cm⁻³（用含a、NA的代数式表示）。③已知：a.碳化硅、b.晶体硅、c.金刚石，它们都是由共价键构成的空间网状结构，它们的熔点由高到低的顺序为______（用字母表示），依据是______。（图示转述：Si原子位于晶胞顶点与面心，C原子位于晶胞内部；1号为顶点Si，2号为前面面心Si，3号为底面面心Si；坐标轴x向右、y向右上、z向上）",
+   "options": [],
+   "answer": "（1）+1。\n（2）C₃N₄；共价晶体。\n（3）晶体。\n（4）①12；正四面体。②(1/2,1/2,0)；1.6×10³²/(NA·a³)（即160×10³⁰/(NA·a³)）。③c＞a＞b；原子半径C＜Si，键长C—C＜C—Si＜Si—Si，键能C—C＞C—Si＞Si—Si，共价键越强熔点越高。",
+   "analysis": "（1）基态Si为1s²2s²2p⁶3s²3p²，成对电子自旋量子数之和为0，3p²两个未成对电子自旋平行，各为+1/2，和为+1。（2）每个C连4个N、每个N连3个C，C、N个数比为3∶4，化学式C₃N₄；熔点近4000 ℃、空间网状共价键，为共价晶体。（3）X射线衍射图谱有尖锐峰，为晶体。（4）①Si为面心立方排布，最近等距Si有12个；C填在正四面体空隙。②3号为底面面心，分数坐标(1/2,1/2,0)；晶胞含4个SiC，质量为4×40/NA g，体积为(a×10⁻¹⁰ cm)³，密度＝160/(NA·a³×10⁻³⁰)＝1.6×10³²/(NA·a³) g·cm⁻³。③见答案。自制参考答案，独立复算。",
+   "tags": [
+    "选择性必修第二册·晶体结构",
+    "自旋量子数",
+    "C₃N₄",
+    "X射线衍射",
+    "碳化硅晶胞",
+    "晶胞密度",
+    "共价晶体熔点"
+   ],
+   "checkpointTags": [
+    "泡利原理（自旋相反）",
+    "共价晶体的结构与性质（金刚石、二氧化硅的空间网状结构）",
+    "晶体与非晶体的区别（自范性、熔点、各向异性、X 射线衍射）",
+    "晶胞中粒子数的计算（均摊法：顶点 1/8、棱 1/4、面 1/2、体内 1）",
+    "由晶胞计算晶体密度（ρ=m/V 的规范流程）",
+    "晶胞计算的综合题"
+   ],
+   "source": "渭南高二化学月考（选必二为主，卷面标识HN202603、B卷；选择题14小题每题3分共42分，非选择题4小题共58分，满分100分；无印刷答案，答案为自制参考答案并逐题独立复算）第17题（抖音公开帖）",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"680\" height=\"780\" viewBox=\"0 0 680 780\"><rect x=\"1\" y=\"1\" width=\"678\" height=\"778\" fill=\"#fff\" stroke=\"#333\"/><text x=\"340\" y=\"28\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">(2) W的晶体成键情况（大球C，小球N，虚线框为重复单元）</text><circle cx=\"110\" cy=\"70\" r=\"15\" fill=\"#444\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"202\" cy=\"70\" r=\"15\" fill=\"#444\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"294\" cy=\"70\" r=\"15\" fill=\"#444\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"386\" cy=\"70\" r=\"15\" fill=\"#444\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"478\" cy=\"70\" r=\"15\" fill=\"#444\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"570\" cy=\"70\" r=\"15\" fill=\"#444\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"110\" cy=\"128\" r=\"15\" fill=\"#444\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"202\" cy=\"128\" r=\"15\" fill=\"#444\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"294\" cy=\"128\" r=\"15\" fill=\"#444\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"386\" cy=\"128\" r=\"15\" fill=\"#444\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"478\" cy=\"128\" r=\"15\" fill=\"#444\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"570\" cy=\"128\" r=\"15\" fill=\"#444\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"110\" cy=\"186\" r=\"15\" fill=\"#444\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"202\" cy=\"186\" r=\"15\" fill=\"#444\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"294\" cy=\"186\" r=\"15\" fill=\"#444\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"386\" cy=\"186\" r=\"15\" fill=\"#444\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"478\" cy=\"186\" r=\"15\" fill=\"#444\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"570\" cy=\"186\" r=\"15\" fill=\"#444\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"156\" cy=\"99\" r=\"6\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"156\" y1=\"99\" x2=\"110\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.3\"/><line x1=\"156\" y1=\"99\" x2=\"202\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.3\"/><line x1=\"156\" y1=\"99\" x2=\"202\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.3\"/><circle cx=\"248\" cy=\"99\" r=\"6\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"248\" y1=\"99\" x2=\"202\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.3\"/><line x1=\"248\" y1=\"99\" x2=\"294\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.3\"/><line x1=\"248\" y1=\"99\" x2=\"294\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.3\"/><circle cx=\"340\" cy=\"99\" r=\"6\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"340\" y1=\"99\" x2=\"294\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.3\"/><line x1=\"340\" y1=\"99\" x2=\"386\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.3\"/><line x1=\"340\" y1=\"99\" x2=\"386\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.3\"/><circle cx=\"432\" cy=\"99\" r=\"6\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"432\" y1=\"99\" x2=\"386\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.3\"/><line x1=\"432\" y1=\"99\" x2=\"478\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.3\"/><line x1=\"432\" y1=\"99\" x2=\"478\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.3\"/><circle cx=\"524\" cy=\"99\" r=\"6\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"524\" y1=\"99\" x2=\"478\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.3\"/><line x1=\"524\" y1=\"99\" x2=\"570\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.3\"/><line x1=\"524\" y1=\"99\" x2=\"570\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.3\"/><circle cx=\"156\" cy=\"157\" r=\"6\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"156\" y1=\"157\" x2=\"110\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.3\"/><line x1=\"156\" y1=\"157\" x2=\"202\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.3\"/><line x1=\"156\" y1=\"157\" x2=\"202\" y2=\"186\" stroke=\"#111\" stroke-width=\"1.3\"/><circle cx=\"248\" cy=\"157\" r=\"6\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"248\" y1=\"157\" x2=\"202\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.3\"/><line x1=\"248\" y1=\"157\" x2=\"294\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.3\"/><line x1=\"248\" y1=\"157\" x2=\"294\" y2=\"186\" stroke=\"#111\" stroke-width=\"1.3\"/><circle cx=\"340\" cy=\"157\" r=\"6\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"340\" y1=\"157\" x2=\"294\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.3\"/><line x1=\"340\" y1=\"157\" x2=\"386\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.3\"/><line x1=\"340\" y1=\"157\" x2=\"386\" y2=\"186\" stroke=\"#111\" stroke-width=\"1.3\"/><circle cx=\"432\" cy=\"157\" r=\"6\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"432\" y1=\"157\" x2=\"386\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.3\"/><line x1=\"432\" y1=\"157\" x2=\"478\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.3\"/><line x1=\"432\" y1=\"157\" x2=\"478\" y2=\"186\" stroke=\"#111\" stroke-width=\"1.3\"/><circle cx=\"524\" cy=\"157\" r=\"6\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"524\" y1=\"157\" x2=\"478\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.3\"/><line x1=\"524\" y1=\"157\" x2=\"570\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.3\"/><line x1=\"524\" y1=\"157\" x2=\"570\" y2=\"186\" stroke=\"#111\" stroke-width=\"1.3\"/><rect x=\"202\" y=\"52\" width=\"184\" height=\"150\" fill=\"none\" stroke=\"#111\" stroke-dasharray=\"6,4\" stroke-width=\"1.6\"/><text x=\"620\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">● C</text><text x=\"620\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">○ N</text><text x=\"340\" y=\"245\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">(3) 硅的氧化物M的X射线衍射图谱（横轴2θ/°）</text><rect x=\"110\" y=\"265\" width=\"460\" height=\"150\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"/><polyline points=\"120,405 190,405 205,365 220,405 255,405 265,285 275,405 340,405 355,380 370,405 390,385 405,405 430,392 445,405 475,405 490,368 505,405 560,405\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"120\" y=\"435\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">10</text><text x=\"210\" y=\"435\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">20</text><text x=\"300\" y=\"435\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">30</text><text x=\"390\" y=\"435\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">40</text><text x=\"480\" y=\"435\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">50</text><text x=\"560\" y=\"435\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">60</text><text x=\"340\" y=\"458\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">图谱有尖锐衍射峰</text><text x=\"340\" y=\"492\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\">(4) 碳化硅晶胞（○Si，●C；1、2、3为标号原子）</text><line x1=\"170\" y1=\"720\" x2=\"470\" y2=\"720\" stroke=\"#111\" stroke-width=\"1.4\"/><line x1=\"470\" y1=\"720\" x2=\"565\" y2=\"665\" stroke=\"#111\" stroke-width=\"1.4\"/><line x1=\"565\" y1=\"665\" x2=\"265\" y2=\"665\" stroke=\"#111\" stroke-width=\"1.4\" stroke-dasharray=\"5,4\"/><line x1=\"265\" y1=\"665\" x2=\"170\" y2=\"720\" stroke=\"#111\" stroke-width=\"1.4\" stroke-dasharray=\"5,4\"/><line x1=\"170\" y1=\"510\" x2=\"470\" y2=\"510\" stroke=\"#111\" stroke-width=\"1.4\"/><line x1=\"470\" y1=\"510\" x2=\"565\" y2=\"455\" stroke=\"#111\" stroke-width=\"1.4\"/><line x1=\"565\" y1=\"455\" x2=\"265\" y2=\"455\" stroke=\"#111\" stroke-width=\"1.4\"/><line x1=\"265\" y1=\"455\" x2=\"170\" y2=\"510\" stroke=\"#111\" stroke-width=\"1.4\"/><line x1=\"170\" y1=\"720\" x2=\"170\" y2=\"510\" stroke=\"#111\" stroke-width=\"1.4\"/><line x1=\"470\" y1=\"720\" x2=\"470\" y2=\"510\" stroke=\"#111\" stroke-width=\"1.4\"/><line x1=\"565\" y1=\"665\" x2=\"565\" y2=\"455\" stroke=\"#111\" stroke-width=\"1.4\"/><line x1=\"265\" y1=\"665\" x2=\"265\" y2=\"455\" stroke=\"#111\" stroke-width=\"1.4\"/><line x1=\"268.75\" y1=\"653.75\" x2=\"170\" y2=\"720\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"268.75\" y1=\"653.75\" x2=\"367.5\" y2=\"692.5\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"268.75\" y1=\"653.75\" x2=\"320.0\" y2=\"615.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"268.75\" y1=\"653.75\" x2=\"217.5\" y2=\"587.5\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"316.25\" y1=\"521.25\" x2=\"265\" y2=\"455\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"316.25\" y1=\"521.25\" x2=\"367.5\" y2=\"482.5\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"316.25\" y1=\"521.25\" x2=\"415.0\" y2=\"560.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"316.25\" y1=\"521.25\" x2=\"217.5\" y2=\"587.5\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"418.75\" y1=\"548.75\" x2=\"470\" y2=\"510\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"418.75\" y1=\"548.75\" x2=\"367.5\" y2=\"482.5\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"418.75\" y1=\"548.75\" x2=\"320.0\" y2=\"615.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"418.75\" y1=\"548.75\" x2=\"517.5\" y2=\"587.5\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"466.25\" y1=\"626.25\" x2=\"565\" y2=\"665\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"466.25\" y1=\"626.25\" x2=\"367.5\" y2=\"692.5\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"466.25\" y1=\"626.25\" x2=\"415.0\" y2=\"560.0\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"466.25\" y1=\"626.25\" x2=\"517.5\" y2=\"587.5\" stroke=\"#111\" stroke-width=\"1.2\"/><circle cx=\"170\" cy=\"720\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"470\" cy=\"720\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"565\" cy=\"665\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"265\" cy=\"665\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"170\" cy=\"510\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"470\" cy=\"510\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"565\" cy=\"455\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"265\" cy=\"455\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"367.5\" cy=\"692.5\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"367.5\" cy=\"482.5\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"320.0\" cy=\"615.0\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"415.0\" cy=\"560.0\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"217.5\" cy=\"587.5\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"517.5\" cy=\"587.5\" r=\"13\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"268.75\" cy=\"653.75\" r=\"9\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"316.25\" cy=\"521.25\" r=\"9\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"418.75\" cy=\"548.75\" r=\"9\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"466.25\" cy=\"626.25\" r=\"9\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"738\" r=\"11\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"150\" y=\"743\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">1</text><circle cx=\"300.0\" cy=\"633.0\" r=\"11\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"300.0\" y=\"638.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">2</text><circle cx=\"347.5\" cy=\"710.5\" r=\"11\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"347.5\" y=\"715.5\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\">3</text><text x=\"610\" y=\"560\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">○ Si</text><text x=\"610\" y=\"590\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\">● C</text><text x=\"120\" y=\"640\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">z↑  y↗  x→</text><text x=\"340\" y=\"762\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\">Si位于顶点与面心，C位于晶胞内部正四面体空隙</text></svg>"
+  }
+ ]
+}
