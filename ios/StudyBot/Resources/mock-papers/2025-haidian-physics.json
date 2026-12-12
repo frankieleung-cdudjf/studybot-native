@@ -190,7 +190,7 @@
     "匀速圆周运动的半径与周期",
     "圆心的确定"
    ],
-   "figureNote": "缺图说明：场区形状/边界/方向或粒子入射位置未在题干与解析中完整给出。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"45\" y1=\"140\" x2=\"325\" y2=\"140\" stroke=\"#000\" stroke-width=\"1.2\" stroke-dasharray=\"6 4\"/><circle cx=\"95\" cy=\"140\" r=\"20\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"95\" y=\"145\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >e</text><circle cx=\"265\" cy=\"140\" r=\"20\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"265\" y=\"145\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >+Q</text><circle cx=\"180\" cy=\"140\" r=\"4\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"180\" y=\"124\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >O</text><circle cx=\"180\" cy=\"70\" r=\"4\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"192\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >P</text><text x=\"180\" y=\"252\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >匀强磁场 · 粒子</text></svg>"
   },
   {
    "analysis": "改变 $\\theta$ 会同时改变加速度与位移，拉力做功变化，A 错。改变 $\\mu$ 会改变加速度与末速度，合力做功变化，B 错。重力的冲量 $I_G=mgt$，只与时间有关，与 $F$ 无关，C 对。摩擦力 $f=\\mu(mg-F\\sin\\theta)$ 随 $F$ 变化，D 错。",
@@ -259,7 +259,7 @@
     "万有引力定律的内容与公式",
     "黄金代换 GM=gR²"
    ],
-   "figureNote": "缺图说明：题图几何构型/相对位置未在题干与解析中完整描述，数据不足以确定拓扑重绘。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><circle cx=\"150.0\" cy=\"130.0\" r=\"55.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><ellipse cx=\"180\" cy=\"130\" rx=\"95\" ry=\"68\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><ellipse cx=\"215\" cy=\"130\" rx=\"132\" ry=\"88\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><circle cx=\"150.0\" cy=\"130.0\" r=\"28.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"150.0\" y=\"135.0\" font-size=\"10\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >月球</text><circle cx=\"95.0\" cy=\"130.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"81.0\" y=\"134.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >P</text><circle cx=\"310.0\" cy=\"130.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"324.0\" y=\"134.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >Q</text><text x=\"180.0\" y=\"245.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >轨道1→2→3 相切于P Q为轨道2最远点</text></svg>"
   },
   {
    "analysis": "D 是普遍结论：两电荷同比例变化时，各分场强同比例变化，合场强方向不变，故 D 一定正确；单选题只有一个正确选项，A、B、C 不成立（其正误由图示电场方向判定）。",
@@ -354,7 +354,7 @@
     "动能定理的内容与推导",
     "动能定理的适用范围（变力、曲线、多过程）"
    ],
-   "figureNote": "缺图说明：题图几何构型/相对位置未在题干与解析中完整描述，数据不足以确定拓扑重绘。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><circle cx=\"170.0\" cy=\"130.0\" r=\"88.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.6\"/><circle cx=\"170.0\" cy=\"130.0\" r=\"58.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.4\" stroke-dasharray=\"7 5\"/><circle cx=\"170.0\" cy=\"130.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"186.0\" y=\"124.0\" font-size=\"14\" text-anchor=\"start\" font-family=\"serif\" >O</text><line x1=\"258.0\" y1=\"130.0\" x2=\"258.0\" y2=\"75.0\" stroke=\"#000\" stroke-width=\"1.9\"/><line x1=\"258.0\" y1=\"75.0\" x2=\"262.2\" y2=\"85.2\" stroke=\"#000\" stroke-width=\"1.9\"/><line x1=\"258.0\" y1=\"75.0\" x2=\"253.8\" y2=\"85.2\" stroke=\"#000\" stroke-width=\"1.9\"/><text x=\"170.0\" y=\"245.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\" >飞轮简化为圆盘，绕圆心轴转动</text></svg>"
   },
   {
    "analysis": "$\\lambda_1$ 在 $0.6\\text{d}$ 与 $3.6\\text{d}$ 均取极小值，周期约为 $3.0\\text{d}$，A 错。$t=1.5\\text{d}$ 时 $\\lambda_1=5897.3\\text{Å}>5895.9\\text{Å}$，为红移，说明 1 号恒星正在远离，B 错。$2.7\\text{d}\\sim3.0\\text{d}$ 间 $\\lambda_1$ 由 $5896.4\\text{Å}$ 减小穿过 $5895.9\\text{Å}$，视向速度由远离变为靠近，对应的是距离观测者最远位置附近，C 错。$\\lambda_1$ 的变化幅度（约 $6.2\\text{Å}$）大于 $\\lambda_2$（约 $3.6\\text{Å}$），故 1 号恒星速率更大；由动量守恒 $m_1v_1=m_2v_2$，1 号恒星质量较小，D 对。",
@@ -391,7 +391,7 @@
     "多普勒效应现象",
     "麦克斯韦电磁场理论"
    ],
-   "figureNote": "缺图说明：双恒星吸收波长数据表的完整数值未在题干中转述（仅给出极值），无法忠实重绘数据表。本题暂无配图，请结合题干文字作答。"
+   "matchExcluded": true
   },
   {
    "analysis": "（1）待测电阻约 $2\\text{k}\\Omega$，选“×100”挡时指针指在表盘中值附近，读数最准确；表盘读数需题图，未收录。（2）实验只需记录结点 $O$ 的位置及三个力的大小和方向，不必记录 $GE$、$EO$ 的长度，A 错；描点间距大可减小方向误差，B 对；同一组数据既验证了力的合成，也验证了力的分解（互逆过程），C 对。（3）$\\lambda_{H_\\gamma}<\\lambda_{H_\\beta}$，条纹间距 $\\Delta x=\\frac{\\lambda L}{d}$，波长越小间距越小，故为 $H_\\gamma$。",
@@ -449,7 +449,7 @@
     "电动势的物理意义与定义式 E=W非/q",
     "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导"
    ],
-   "figureNote": "缺图说明：图象关键点/曲线形状未在题干与解析中给出足够数据，无法确定坐标与走势。本题暂无配图，请结合题干文字作答。"
+   "matchExcluded": true
   },
   {
    "analysis": "（1）刚进入时切割速度最大，感应电动势最大：$E=BLv$，$I=\\frac{BLv}{R}$。（2）安培力 $F=BIL=\\frac{B^2L^2v}{R}$，$a=\\frac{F}{m}=\\frac{B^2L^2v}{mR}$，进入瞬间最大。（3）$q=\\bar{I}t=\\frac{\\Delta\\Phi}{R}=\\frac{BL^2}{R}$。",
@@ -520,7 +520,7 @@
     "动能定理的内容与推导",
     "动能定理的适用范围（变力、曲线、多过程）"
    ],
-   "figureNote": "缺图说明：题图几何构型/相对位置未在题干与解析中完整描述，数据不足以确定拓扑重绘。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"35.0\" y1=\"95.0\" x2=\"140.0\" y2=\"95.0\" stroke=\"#000\" stroke-width=\"2.2\"/><line x1=\"39.0\" y1=\"95.0\" x2=\"31.0\" y2=\"105.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"55.0\" y1=\"95.0\" x2=\"47.0\" y2=\"105.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"71.0\" y1=\"95.0\" x2=\"63.0\" y2=\"105.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"87.0\" y1=\"95.0\" x2=\"79.0\" y2=\"105.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"103.0\" y1=\"95.0\" x2=\"95.0\" y2=\"105.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"119.0\" y1=\"95.0\" x2=\"111.0\" y2=\"105.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"135.0\" y1=\"95.0\" x2=\"127.0\" y2=\"105.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"35.0\" y1=\"85.0\" x2=\"140.0\" y2=\"85.0\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"140.0\" cy=\"85.0\" r=\"4.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"140.0\" y=\"68.0\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\" >P</text><polyline points=\"140.0,85.0 143.2,85.1 146.3,85.3 149.5,85.6 152.7,86.1 155.8,86.7 159.0,87.5 162.2,88.4 165.3,89.4 168.5,90.6 171.7,91.9 174.8,93.3 178.0,94.9 181.2,96.6 184.3,98.5 187.5,100.5 190.7,102.6 193.8,104.9 197.0,107.3 200.2,109.9 203.3,112.6 206.5,115.4 209.7,118.3 212.8,121.4 216.0,124.7 219.2,128.1 222.3,131.6 225.5,135.2 228.7,139.0 231.8,142.9 235.0,147.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\" stroke-dasharray=\"6 5\"/><polyline points=\"233.8,187.9 236.1,189.5 238.3,191.0 240.7,192.5 243.0,193.9 245.4,195.2 247.9,196.5 250.4,197.6 252.9,198.7 255.4,199.7 258.0,200.6 260.6,201.4 263.3,202.2 266.0,202.8 268.6,203.4 271.3,203.9 274.1,204.3 276.8,204.6 279.5,204.8 282.3,205.0 285.0,205.0 287.7,205.0 290.5,204.8 293.2,204.6 295.9,204.3 298.7,203.9 301.4,203.4 304.0,202.8 306.7,202.2 309.4,201.4 312.0,200.6 314.6,199.7 317.1,198.7 319.6,197.6 322.1,196.5 324.6,195.2 327.0,193.9 329.3,192.5 331.7,191.0 333.9,189.5 336.2,187.9\" fill=\"none\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"233.8\" cy=\"187.9\" r=\"4.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"217.8\" y=\"187.9\" font-size=\"15\" text-anchor=\"end\" font-family=\"serif\" >A</text><circle cx=\"285.0\" cy=\"205.0\" r=\"4.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"285.0\" y=\"228.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\" >B（最低点）</text><circle cx=\"336.2\" cy=\"187.9\" r=\"4.5\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"344.2\" y=\"187.9\" font-size=\"15\" text-anchor=\"start\" font-family=\"serif\" >C</text><circle cx=\"285.0\" cy=\"120.0\" r=\"3.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"300.0\" y=\"116.0\" font-size=\"14\" text-anchor=\"start\" font-family=\"serif\" >O</text><text x=\"180.0\" y=\"248.0\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\" >圆弧半径 R=4 m，∠AOB=37°</text></svg>"
   },
   {
    "analysis": "（1）a. $F=-kx$，$F$-$x$ 图线为过原点的直线，图线与 $x$ 轴围成的面积即做功：$W=\\frac{1}{2}kL^2$。b. 到 $O$ 点时速度最大 $v_{\\max}=\\omega L=L\\sqrt{\\frac{k}{m}}$，由动量定理 $I=mv_{\\max}=L\\sqrt{mk}$。（2）a. 由机械能守恒 $\\frac{p^2}{2m}+\\frac{1}{2}kx^2=E$，得椭圆方程 $\\frac{x^2}{2E/k}+\\frac{p^2}{2mE}=1$，动量方向半轴 $a=\\sqrt{2mE}$，位移方向半轴 $b=\\sqrt{\\frac{2E}{k}}$（题目约定 $a$ 为 $p$ 方向半轴）。b. 椭圆面积 $S=\\pi ab=2\\pi E\\sqrt{\\frac{m}{k}}\\propto E$，面积变为 90% 时机械能变为 $0.9E$，克服阻力做功 $0.1E$，平均功率 $P=\\frac{0.1E}{T}$。",

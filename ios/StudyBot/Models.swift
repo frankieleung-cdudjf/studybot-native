@@ -339,12 +339,14 @@ struct BankQuestion: Decodable, Identifiable, Hashable {
     /// 缺图/缺材料说明（2026-12-13「见原卷」清零：无法重绘的题随题标注原因，
     /// 不让学生翻套卷找图；旧数据缺字段为 nil）
     var figureNote: String?
+    /// 缺图无法恢复: 剔除考点匹配池(2026-12-13攻坚)
+    var matchExcluded: Bool?
 }
 
 extension BankQuestion {
     private enum CodingKeys: String, CodingKey {
         case id, no, type, stem, options, answer, analysis, score, tags
-        case checkpointTags, elective, electiveNote, paperId, subject, chapter, figure, figureNote
+        case checkpointTags, elective, electiveNote, paperId, subject, chapter, figure, figureNote, matchExcluded
     }
 
     /// 容错解码：部分模拟卷批次把题号写成字符串（"1"），严格 Int 解码会让整套卷
@@ -375,6 +377,7 @@ extension BankQuestion {
         chapter = try c.decodeIfPresent(String.self, forKey: .chapter)
         figure = try c.decodeIfPresent(String.self, forKey: .figure)
         figureNote = try c.decodeIfPresent(String.self, forKey: .figureNote)
+        matchExcluded = try c.decodeIfPresent(Bool.self, forKey: .matchExcluded)
     }
 }
 
@@ -437,6 +440,7 @@ struct PracticeQuestion: Identifiable, Hashable {
     var figure: String? = nil
     /// 缺图/缺材料说明，随题显示于匹配/预览/演练/PDF。
     var figureNote: String? = nil
+    var matchExcluded: Bool = false
     var year: Int = 0
     var sourceKind: String = "题库"
 
@@ -500,7 +504,7 @@ extension PracticeQuestion {
                   answer: q.answer ?? "", analysis: q.analysis ?? "",
                   score: q.score, tags: q.tags ?? [], checkpointTags: q.checkpointTags ?? [],
                   source: nil, elective: q.elective ?? false,
-                  figure: q.figure, figureNote: q.figureNote, year: year, sourceKind: sourceKind)
+                  figure: q.figure, figureNote: q.figureNote, matchExcluded: q.matchExcluded ?? false, year: year, sourceKind: sourceKind)
     }
 }
 

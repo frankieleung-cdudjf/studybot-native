@@ -370,7 +370,7 @@
     "v、ω、T 的关系与向心加速度 a=v²/r=ω²r",
     "向心力的来源分析（受力分析找指向圆心合力）"
    ],
-   "figureNote": "缺图说明：图象关键点/曲线形状未在题干与解析中给出足够数据，无法确定坐标与走势。本题暂无配图，请结合题干文字作答。"
+   "matchExcluded": true
   },
   {
    "analysis": "完全失重阶段为竖直上抛阶段，持续 4s（上升 2s、下落 2s），A 错；到达 A 位置时速度 vA = g × 2s = 20m/s，即最大速度为 20m/s，B 错；弹射阶段做功 W = ΔEk + ΔEp > ½mvA² = ½ × 500 × 400 = 1×10⁵J，C 对；弹射阶段重力也有冲量，电磁弹射系统的冲量 I = mvA + mg·t弹 > mvA = 1×10⁴N·s，D 错。",
@@ -406,7 +406,7 @@
     "动能定理的内容与推导",
     "动能定理的适用范围（变力、曲线、多过程）"
    ],
-   "figureNote": "缺图说明：实验装置/实物连线细节未在题干与解析中完整给出，无法确定装置图。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"35\" y1=\"218\" x2=\"325\" y2=\"218\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"43\" y1=\"218\" x2=\"35\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"65\" y1=\"218\" x2=\"57\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"87\" y1=\"218\" x2=\"79\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"109\" y1=\"218\" x2=\"101\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"131\" y1=\"218\" x2=\"123\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"153\" y1=\"218\" x2=\"145\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"175\" y1=\"218\" x2=\"167\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"197\" y1=\"218\" x2=\"189\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"219\" y1=\"218\" x2=\"211\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"241\" y1=\"218\" x2=\"233\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"263\" y1=\"218\" x2=\"255\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"285\" y1=\"218\" x2=\"277\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><line x1=\"307\" y1=\"218\" x2=\"299\" y2=\"227\" stroke=\"#000\" stroke-width=\"1.2\"/><rect x=\"140\" y=\"140\" width=\"80\" height=\"62\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180\" y=\"176\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >物体</text><line x1=\"180\" y1=\"132\" x2=\"180\" y2=\"72\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M 180 72 L 184.19827091257565 82.1673261649571 L 175.80172908742435 82.1673261649571\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"198\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >F/v</text><text x=\"14\" y=\"22\" font-size=\"11\" fill=\"#000\" font-family=\"sans-serif\">g = 10m/s²</text></svg>"
   },
   {
    "analysis": "速度分解为平行磁场分量 v1 与垂直磁场分量 v2：v1 在电场力作用下增大，v2 大小不变（洛伦兹力不做功，只改变 v2 方向）；洛伦兹力 F洛 = qv2B 大小不变，A 错；加速度由电场力 qE 与洛伦兹力合成，两者互相垂直，|a| = (1/m)√((qE)² + (qv2B)²) 为定值，B 对；电场力功率 P = qE·v1 随 v1 增大而增大，C 错；tanθ = v2/v1 减小，θ 变小，D 错。",
@@ -561,7 +561,7 @@
     "动能定理的内容与推导",
     "动能定理的适用范围（变力、曲线、多过程）"
    ],
-   "figureNote": "缺图说明：题图几何构型/相对位置未在题干与解析中完整描述，数据不足以确定拓扑重绘。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><path d=\"M55.0 55.0 L185.0 175.0 L320.0 175.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"3.2\"/><text x=\"48.0\" y=\"45.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >A</text><text x=\"185.0\" y=\"198.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >B</text><text x=\"322.0\" y=\"198.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >C</text><text x=\"105.0\" y=\"100.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >AB L=4m α=37°</text><text x=\"252.0\" y=\"160.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >BC x=1.6m</text><circle cx=\"95.0\" cy=\"92.0\" r=\"13.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/></svg>"
   },
   {
    "analysis": "（1）刚进入磁场：E = BLv，I = BLv/R，F = BIL = B²L²v/R；由楞次定律，安培力阻碍相对运动，方向与速度方向相反。（2）由能量守恒 Q = ½mv² − ½m(v/2)² = 3mv²/8。（3）刚进入时 a1 = B²L²v/(mR)，即将离开时速度为 0.5v，a2 = B²L²v/(2mR)；加速度大小的变化范围为 B²L²v/(2mR)~B²L²v/(mR)；为使加速度不超过 a0，须 B²L²v/(mR) ≤ a0 → B ≤ √(mRa0/(L²v))。",

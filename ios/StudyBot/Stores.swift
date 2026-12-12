@@ -611,7 +611,8 @@ let topicSynonyms: [String: [String]] = [
 /// 考点匹配：分词（按 2 字滑窗 + 同义词扩展）+ 子串命中 + 兜底推荐。
 func matchQuestions(keyword: String, pool poolAll: [PracticeQuestion], subject: String = "全部") -> [(question: PracticeQuestion, score: Int)] {
 let kw = keyword.trimmingCharacters(in:.whitespacesAndNewlines)
-let pool = subject == "全部" ? poolAll : poolAll.filter { $0.subject.contains(subject) }
+let poolAll2 = poolAll.filter { !$0.matchExcluded }
+let pool = subject == "全部" ? poolAll2 : poolAll2.filter { $0.subject.contains(subject) }
 guard !kw.isEmpty else { return [] }
 var terms: Set<String> = [kw]
 for (key, syns) in topicSynonyms {

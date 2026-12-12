@@ -36,7 +36,7 @@
     "黄金代换 GM=gR²",
     "计算天体的质量（环绕法）"
    ],
-   "figureNote": "缺图说明：题图几何构型/相对位置未在题干与解析中完整描述，数据不足以确定拓扑重绘。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><circle cx=\"130.0\" cy=\"130.0\" r=\"72.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"130.0\" y=\"135.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >地球</text><circle cx=\"305.0\" cy=\"130.0\" r=\"24.0\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"305.0\" y=\"135.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >月球</text><circle cx=\"202.0\" cy=\"130.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"202.0\" y=\"116.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >a</text><circle cx=\"130.0\" cy=\"58.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"130.0\" y=\"46.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >b</text><circle cx=\"58.0\" cy=\"130.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"58.0\" y=\"116.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >c</text></svg>"
   },
   {
    "analysis": "滑动摩擦力f=μFN，与接触面积无关，只与粗糙程度和压力有关；三货箱完全相同、压力相同，故Ff1=Ff2=Ff3，选D。",
@@ -178,7 +178,7 @@
     "电阻定律 R=ρL/S 的定量计算",
     "滑动变阻器限流接法与分压接法的选择判据"
    ],
-   "figureNote": "缺图说明：电路元件连接拓扑（串并联/支路/表计接法）未在题干与解析中明确，无法确定电路图。本题暂无配图，请结合题干文字作答。"
+   "matchExcluded": true
   },
   {
    "analysis": "设P点处PM与MN的夹角为α，37°≤α≤53°；小圆环电势能Ep=64kQq/(2R sinα)+27kQq/(2R cosα)，在该区间内随α增大一直减小，静电力做正功，选A。",
@@ -207,7 +207,7 @@
     "库仑定律的内容与表达式",
     "静电力做功与电势能变化的关系"
    ],
-   "figureNote": "缺图说明：题图几何构型/相对位置未在题干与解析中完整描述，数据不足以确定拓扑重绘。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"45\" y1=\"140\" x2=\"325\" y2=\"140\" stroke=\"#000\" stroke-width=\"1.2\" stroke-dasharray=\"6 4\"/><circle cx=\"95\" cy=\"140\" r=\"20\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"95\" y=\"145\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >27Q</text><circle cx=\"265\" cy=\"140\" r=\"20\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"265\" y=\"145\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >64Q</text><circle cx=\"180\" cy=\"140\" r=\"4\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"180\" y=\"124\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >O</text><circle cx=\"180\" cy=\"70\" r=\"4\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"192\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >P</text><text x=\"180\" y=\"252\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\" font-family=\"sans-serif\" >圆弧 · 圆环</text><text x=\"14\" y=\"22\" font-size=\"11\" fill=\"#000\" font-family=\"sans-serif\">θ=0.6</text></svg>"
   },
   {
    "analysis": "两小球质量相等、弹性碰撞，交换速度：vM=0，vN=v；碰后N做平抛运动，水平方向匀速，水平地面上的垂直投影速度大小等于v；竖直方向自由落体，竖直墙面上的垂直投影为匀加速运动，选B、C。",
@@ -270,7 +270,7 @@
     "折射现象与折射定律",
     "波的反射与反射定律"
    ],
-   "figureNote": "缺图说明：光路元件位置与入射细节未在题干与解析中完整给出。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"70.0\" y1=\"45.0\" x2=\"70.0\" y2=\"220.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"52.0\" y=\"130.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >平面镜</text><line x1=\"305.0\" y1=\"35.0\" x2=\"305.0\" y2=\"230.0\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"318.0\" y=\"130.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >光屏</text><circle cx=\"105.0\" cy=\"90.0\" r=\"5.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"105.0\" y=\"76.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >S</text><circle cx=\"35.0\" cy=\"90.0\" r=\"4.0\" fill=\"#000\" stroke=\"#000\" stroke-width=\"1\"/><text x=\"35.0\" y=\"76.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >S′</text><line x1=\"105.0\" y1=\"90.0\" x2=\"305.0\" y2=\"150.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"305.0\" y1=\"150.0\" x2=\"295.2\" y2=\"152.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"305.0\" y1=\"150.0\" x2=\"297.9\" y2=\"142.9\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M105.0 90.0 L70.0 120.0 L305.0 185.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"180.0\" y=\"245.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >S到镜面a 到光屏l 镜面⊥光屏</text></svg>"
   },
   {
    "analysis": "锤子撞击后木栓动能Ek=I²/(2m)；由动能定理(mg−f)Δx=−Ek，得平均阻力f=I²/(2mΔx)+mg，B正确；合外力冲量为0，锤子冲量为I、重力亦有冲量，木料合力冲量不为−I，A错误；损失的动能与重力势能一部分转化为内能、另一部分转化为木栓弹性势能，机械能损失小于I²/(2m)+mgΔx，C错误；由侧面受力与f=μFN联立，一个侧面的最大静摩擦力约为μ(I²+2m²gΔx)/(4mΔx(cosθ+μsinθ))，D正确。选B、D。",
@@ -312,7 +312,7 @@
     "碰撞的特点与分类",
     "弹性碰撞及其规律"
    ],
-   "figureNote": "缺图说明：题图几何构型/相对位置未在题干与解析中完整描述，数据不足以确定拓扑重绘。本题暂无配图，请结合题干文字作答。"
+   "matchExcluded": true
   },
   {
    "analysis": "图甲悬挂方式可保持摆动中摆长不变；游标卡尺读数d=1.0 cm+6×0.1 mm=1.06 cm；由T=2π√(L/g)得L=gT²/(4π²)，振幅A=L sin5°，以释放时刻为计时起点，x=A cosωt=(gT²/(4π²))sin5°·cos(2πt/T)。",
@@ -370,7 +370,7 @@
     "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导",
     "电路稳定时电容器所在支路视为断路"
    ],
-   "figureNote": "缺图说明：图象关键点/曲线形状未在题干与解析中给出足够数据，无法确定坐标与走势。本题暂无配图，请结合题干文字作答。"
+   "matchExcluded": true
   },
   {
    "analysis": "1、2号间中间时刻速度v1=d/t1=2.25 m/s，2、3号间中间时刻速度v2=d/t2=1.8 m/s，a=(v1−v2)/((t1+t2)/2)=1 m/s²。设到达1号锥筒时速度为v0，v0t1−½at1²=d，解得v0=2.45 m/s；从1号开始到停止的位移x=v0²/(2a)=3.00125 m≈3.33d，最远能经过4号锥筒。",
@@ -396,7 +396,7 @@
     "匀变速直线运动的定义与特点",
     "三个公式的选用策略"
    ],
-   "figureNote": "缺图说明：题图几何构型/相对位置未在题干与解析中完整描述，数据不足以确定拓扑重绘。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><line x1=\"35.0\" y1=\"205.0\" x2=\"335.0\" y2=\"205.0\" stroke=\"#000\" stroke-width=\"2.2\"/><line x1=\"41.0\" y1=\"205.0\" x2=\"34.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"57.0\" y1=\"205.0\" x2=\"50.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"73.0\" y1=\"205.0\" x2=\"66.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"89.0\" y1=\"205.0\" x2=\"82.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"105.0\" y1=\"205.0\" x2=\"98.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"121.0\" y1=\"205.0\" x2=\"114.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"137.0\" y1=\"205.0\" x2=\"130.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"153.0\" y1=\"205.0\" x2=\"146.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"169.0\" y1=\"205.0\" x2=\"162.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"185.0\" y1=\"205.0\" x2=\"178.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"201.0\" y1=\"205.0\" x2=\"194.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"217.0\" y1=\"205.0\" x2=\"210.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"233.0\" y1=\"205.0\" x2=\"226.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"249.0\" y1=\"205.0\" x2=\"242.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"265.0\" y1=\"205.0\" x2=\"258.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"281.0\" y1=\"205.0\" x2=\"274.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"297.0\" y1=\"205.0\" x2=\"290.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"313.0\" y1=\"205.0\" x2=\"306.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.1\"/><line x1=\"329.0\" y1=\"205.0\" x2=\"322.0\" y2=\"214.0\" stroke=\"#000\" stroke-width=\"1.1\"/><polygon points=\"54.0,205.0 70.0,150.0 86.0,205.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"70.0\" y=\"232.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >1号</text><polygon points=\"124.0,205.0 140.0,150.0 156.0,205.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"140.0\" y=\"232.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >2号</text><polygon points=\"194.0,205.0 210.0,150.0 226.0,205.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"210.0\" y=\"232.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >3号</text><polygon points=\"264.0,205.0 280.0,150.0 296.0,205.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"280.0\" y=\"232.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >4号</text><line x1=\"310.0\" y1=\"120.0\" x2=\"255.0\" y2=\"120.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"255.0\" y1=\"120.0\" x2=\"263.8\" y2=\"115.3\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"255.0\" y1=\"120.0\" x2=\"263.8\" y2=\"124.7\" stroke=\"#000\" stroke-width=\"1.8\"/><text x=\"285.0\" y=\"105.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >匀减速向右</text><text x=\"180.0\" y=\"60.0\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >锥筒间距d=0.9m</text></svg>"
   },
   {
    "analysis": "b处气体压强等于大气压强p0，F=p0S=1×10⁵×500×10⁻⁶ N=50 N。F−1/(5+x)图线为过原点的直线，设斜率为k，F=k/(5+x)，p=F/S=k/((5+x)S)，pV=k·10⁻³恒定，故为等温变化。Vb=Sl0=10×10⁻⁵ m³，Va=Sla=0.25×10⁻⁵ m³；由玻意耳定律paVa=pbVb=p0Sl0，pa=40×10⁵ Pa=4.0×10⁶ Pa，pb=1.0×10⁵ Pa。",

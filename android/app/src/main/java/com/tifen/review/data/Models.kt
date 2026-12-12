@@ -295,7 +295,8 @@ data class StructuredQuestion(
     // 题图 SVG（图依赖题必备，2026-12-12 致命缺陷修复；旧数据缺字段走默认值）
     val figure: String = "",
     // 缺图/缺材料说明（2026-12-13「见原卷」清零：无法重绘随题标注原因）
-    val figureNote: String = ""
+    val figureNote: String = "",
+    val matchExcluded: Boolean = false
 )
 
 @Serializable
@@ -394,7 +395,8 @@ data class DoableQuestion(
     val figureNote: String = "",
     val subject: String = "",
     val year: Int = 0,
-    val sourceKind: String = "题库"
+    val sourceKind: String = "题库",
+    val matchExcluded: Boolean = false
 ) {
     val isChoice: Boolean get() = options.isNotEmpty()
     /** 客观题才可自动判分：有选项且答案为单个字母/简短标识。 */
@@ -410,5 +412,5 @@ fun StructuredQuestion.toDoable(paperSubject: String = "", year: Int = 0, source
     id = id, no = no, type = type, stem = stem, options = options,
     answer = answer, analysis = analysis, score = score, source = source,
     tags = tags, checkpointTags = checkpointTags, figure = figure,
-    figureNote = figureNote, subject = subject.ifBlank { paperSubject }, year = year, sourceKind = sourceKind
+    figureNote = figureNote, subject = subject.ifBlank { paperSubject }, year = year, sourceKind = sourceKind, matchExcluded = matchExcluded
 )

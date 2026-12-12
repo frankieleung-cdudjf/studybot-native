@@ -123,7 +123,7 @@
     "全反射现象与条件",
     "折射现象与折射定律"
    ],
-   "figureNote": "缺图说明：题图几何构型/相对位置未在题干与解析中完整描述，数据不足以确定拓扑重绘。本题暂无配图，请结合题干文字作答。"
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"260\" fill=\"#fff\"/><rect x=\"45.0\" y=\"85.0\" width=\"270.0\" height=\"90.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"45.0\" y1=\"110.0\" x2=\"315.0\" y2=\"110.0\" stroke=\"#000\" stroke-width=\"1.4\"/><line x1=\"45.0\" y1=\"150.0\" x2=\"315.0\" y2=\"150.0\" stroke=\"#000\" stroke-width=\"1.4\"/><text x=\"180.0\" y=\"100.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >包层</text><text x=\"180.0\" y=\"140.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >内芯</text><line x1=\"55.0\" y1=\"130.0\" x2=\"150.0\" y2=\"130.0\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"150.0\" y1=\"130.0\" x2=\"141.2\" y2=\"134.7\" stroke=\"#000\" stroke-width=\"1.8\"/><line x1=\"150.0\" y1=\"130.0\" x2=\"141.2\" y2=\"125.3\" stroke=\"#000\" stroke-width=\"1.8\"/><path d=\"M150.0 130.0 C159.2 127.0 186.7 112.0 205.0 112.0 C223.3 112.0 242.5 129.0 260.0 130.0 C277.5 131.0 301.7 120.0 310.0 118.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><text x=\"265.0\" y=\"105.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >a 偏折小</text><path d=\"M150.0 130.0 C157.5 133.7 180.0 152.0 195.0 152.0 C210.0 152.0 224.2 130.0 240.0 130.0 C255.8 130.0 281.7 148.3 290.0 152.0\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"265.0\" y=\"172.0\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#000\" >b 偏折大</text></svg>"
   },
   {
    "analysis": "最大值E_m=NBSω=NBL²ω，与转轴位置无关；有效值E_m/√2=(√2/2)NBL²ω。故选B。",
@@ -365,7 +365,7 @@
     "滑动变阻器限流接法与分压接法的选择判据",
     "断路的特征"
    ],
-   "figureNote": "缺图说明：电路元件连接拓扑（串并联/支路/表计接法）未在题干与解析中明确，无法确定电路图。本题暂无配图，请结合题干文字作答。"
+   "matchExcluded": true
   },
   {
    "analysis": "(1)包裹速度大于带速，摩擦力沿带向上，μmgcosα−mgsinα=ma得a=0.4 m/s²。(2)减速至共速t₁=(1.6−0.6)/0.4=2.5 s，位移2.75 m；后匀速t₂=(3.95−2.75)/0.6=2 s；共4.5 s。",
