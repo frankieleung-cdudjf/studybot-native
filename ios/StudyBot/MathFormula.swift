@@ -425,28 +425,8 @@ enum LatexRenderer {
                 out += scriptSide(num, map: supMap, isSup: true) + "⁄"
                     + scriptSide(den, map: subMap, isSup: false)
             case .sqrt(let children):
-            // 根号带横线且横线覆盖全部被开方数：被开方数含分数/上下标时
-            // √ 字形按内容高度放大并垂直居中，不再小√配高分数上下错位；
-            // 横线（vinculum）压在被开方数正上方、宽度=被开方数宽度。
-            HStack(alignment: .center, spacing: 0) {
-                Text("√")
-                    .font(.system(size: fontSize * Self.sqrtGlyphScale(children),
-                                  weight: weight))
-                    .foregroundStyle(color)
-                    .fixedSize()
-                HStack(spacing: 0) {
-                    ForEach(Array(children.enumerated()), id: \.offset) { _, child in
-                        MathNodeView(node: child, fontSize: fontSize,
-                                     weight: weight, color: color)
-                    }
-                }
-                .padding(.top, 3)
-                .overlay(alignment: .top) {
-                    Rectangle().fill(color).frame(height: 1)
-                        .padding(.leading, -2)
-                }
-                .fixedSize(horizontal: true, vertical: false)
-            }
+                let inner = plain(nodes: children)
+                out += inner.count <= 1 ? "√" + inner : "√(" + inner + ")"
         case .sum(let sub, let sup):
                 out += "∑"
                 if let sub { out += scriptText(sub, map: subMap, open: "₍", close: "₎") }
@@ -1237,10 +1217,10 @@ struct MathNodeView: View {
             }
             .fixedSize(horizontal: true, vertical: false)
         case .sqrt(let children):
-            // 根号带横线：√ + 被开方数顶部横线（vinculum）
-            HStack(alignment: .top, spacing: 0) {
-                Text("√").font(.system(size: fontSize, weight: weight))
-                    .foregroundStyle(color)
+            // 根号带横线且横线覆盖全部被开方数：√ 字形按内容高度放大
+            HStack(alignment: .center, spacing: 0) {
+                Text("√").font(.system(size: fontSize * Self.sqrtGlyphScale(children), weight: weight))
+                    .foregroundStyle(color).fixedSize()
                 HStack(spacing: 0) {
                     ForEach(Array(children.enumerated()), id: \.offset) { _, child in
                         MathNodeView(node: child, fontSize: fontSize,
