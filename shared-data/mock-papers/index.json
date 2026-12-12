@@ -1,5 +1,5 @@
 {
- "batch": "v9.67 Lane A英语模拟补缺（2026-12-12，分支v967-mock-eng，基线origin/main=f329647含小红书第5批）新增6套/91题：2025一模应用文通知演讲7题（通知1+演讲稿5+投稿1）、记叙文日记报道7题（日记1+报道1+投稿4+发言1）、体裁范文投诉启事4题（投诉信1+演讲稿1+启事1+倡议书1）、名词性从句20题、谓语非谓语单句50题、海报启事挖空重构3题（海报征集1+栏目征稿1+投稿1）。双验闸门：独立作答/要点复核与原答案对照一致才入库，挖空篇自制参考答案明示；跳过明示：调查报告篇人数不一致、真题示例防重复、预览截断部分、非优先子类。逐题多标签、英语checkpointTags保持空；与库内11277题查重无重复。累计365套、结构化358套/7134题，距25000差17866道。三镜像已同步。语文/地理零新增。 | v9.67 Lane B（2026-12-12，分支v967-mock-chembio，基线origin/main=f329647含小红书第5批）化学/生物专线按QUOTA-5000配额缺口新增5套/27题（化学4套/20题、生物2套/12题）：化学工具实验仪器与基本操作课时精练6题（教材之家公开全文，补化学工具10/81）、化学选必三第五章合成高分子章末检测4题+5.1合成高分子的基本方法3题+5.2高分子材料7题（DOC985公开预览，章末/5.2预览未刊答案自制参考答案，补选必三第五章23/136）、生物选必二第一章种群及其动态单元测试7题（21cnjy全文含解析，补选必二第一章39/184，真题题防重复跳过；原拟同章章末检测卷查重整套已在库mock-2025-xuanbi2-ch1-bio-population撤下）；逐题官方答案核对+独立复算双验（无答案自制注明），不一致/印刷错误/图依赖/公式脱落/截断/真题重复跳过明示，绝不编造；tags平均>=5/题，checkpointTags挂2503二级考点原文校验0无效；查重零重复。三镜像已同步。语文/地理零新增。 | 小红书第5批OCR入库（2026-12-12）新增17套/467题（生物74、化学61、物理47、数学62、英语223；双验闸门：独立复算+原答案对照，不一致/印刷错误/无法核实跳过明示，无答案自制参考答案，英语听力信阳卷20题无音频无录音稿跳过、百师联盟听力20题依录音稿补录注明无音频）；逐张OCR+逐题多标签。累计359套、结构化352套/7043题，距25000差17957道。三镜像已同步。语文/地理零新增。",
+ "batch": "v9.67 Lane A英语模拟补缺（2026-12-12，分支v967-mock-eng，基线origin/main=f329647含小红书第5批）新增6套/91题：2025一模应用文通知演讲7题（通知1+演讲稿5+投稿1）、记叙文日记报道7题（日记1+报道1+投稿4+发言1）、体裁范文投诉启事4题（投诉信1+演讲稿1+启事1+倡议书1）、名词性从句20题、谓语非谓语单句50题、海报启事挖空重构3题（海报征集1+栏目征稿1+投稿1）。双验闸门：独立作答/要点复核与原答案对照一致才入库，挖空篇自制参考答案明示；跳过明示：调查报告篇人数不一致、真题示例防重复、预览截断部分、非优先子类。逐题多标签、英语checkpointTags保持空；与库内11277题查重无重复。累计365套、结构化358套/7134题，距25000差17866道。三镜像已同步。语文/地理零新增。 | v9.67 Lane B（2026-12-12，分支v967-mock-chembio，基线origin/main=f329647含小红书第5批）化学/生物专线按QUOTA-5000配额缺口新增5套/27题（化学4套/20题、生物2套/12题）：化学工具实验仪器与基本操作课时精练6题（教材之家公开全文，补化学工具10/81）、化学选必三第五章合成高分子章末检测4题+5.1合成高分子的基本方法3题+5.2高分子材料7题（DOC985公开预览，章末/5.2预览未刊答案自制参考答案，补选必三第五章23/136）、生物选必二第一章种群及其动态单元测试7题（21cnjy全文含解析，补选必二第一章39/184，真题题防重复跳过；原拟同章章末检测卷查重整套已在库mock-2025-xuanbi2-ch1-bio-population撤下）；逐题官方答案核对+独立复算双验（无答案自制注明），不一致/印刷错误/图依赖/公式脱落/截断/真题重复跳过明示，绝不编造；tags平均>=5/题，checkpointTags挂2503二级考点原文校验0无效；查重零重复。三镜像已同步。语文/地理零新增。 | 小红书第5批OCR入库（2026-12-12）新增17套/467题（生物74、化学61、物理47、数学62、英语223；双验闸门：独立复算+原答案对照，不一致/印刷错误/无法核实跳过明示，无答案自制参考答案，英语听力信阳卷20题无音频无录音稿跳过、百师联盟听力20题依录音稿补录注明无音频）；逐张OCR+逐题多标签。累计359套、结构化352套/7043题，距25000差17957道。三镜像已同步。语文/地理零新增。 | v9.67 Lane C（2026-12-12，分支v967-mock-mathphys，基线origin/main=f329647）数学补缺3套/23题+物理补缺3套/13题：成对数据的统计分析11题（补选必三第三章48/211，公开网页全文双验）、平面向量数量积6题（补必修二第一章98/338，博客园讲义双验，只用数量积课本内工具）、复数6题（补必修二第二章47/211，教案例题双验）、热力学第一定律6题（补选必三第三章10/117，DOC985预览无答案自制参考答案双路复算）、闭合电路4题（补第十二章24/272，公开网页双验，超导题数据不一致跳过）、电磁感应3题（补选必二第二章25/221，公开网页双验）；公式脱落/图依赖/数据不一致跳过明示，绝不编造；新题多标签，checkpointTags挂2503二级考点原文并校验；查重无重复。三镜像已同步。 | 小红书第5批OCR入库（2026-12-12）新增17套/467题（生物74、化学61、物理47、数学62、英语223；双验闸门：独立复算+原答案对照，不一致/印刷错误/无法核实跳过明示，无答案自制参考答案，英语听力信阳卷20题无音频无录音稿跳过、百师联盟听力20题依录音稿补录注明无音频）；逐张OCR+逐题多标签。累计359套、结构化352套/7043题，距25000差17957道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -11269,6 +11269,192 @@
    "title": "高中生物学选择性必修2第1章种群及其动态单元测试卷（含解析）（2026-2027学年）",
    "totalScore": 100,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高考数学专项练习·成对数据的统计分析（公开网页）",
+    "sourceName": "公开网页",
+    "sourceUrl": "https://www.gerenjianli.cn/kaoshi/gaokao/10480586.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 60,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-2023-gerenjianli-paired-data-math",
+   "note": "公开网页全文参考答案逐题独立复算双验一致入库11题（补选必三第三章成对数据48/211最缺章）；跳过明示：第3题求和符号公式脱落、第12题四张列联表缺失、第14题频率分布直方图图依赖，均不编造；总分100、时长60分钟为专项练习推定明示。",
+   "paperFile": {
+    "filename": "高考数学专项练习·成对数据的统计分析（公开网页）",
+    "sourceName": "公开网页",
+    "sourceUrl": "https://www.gerenjianli.cn/kaoshi/gaokao/10480586.html",
+    "url": null
+   },
+   "province": "全国（专项练习）",
+   "questionCount": 11,
+   "structure": {
+    "objective": 9,
+    "subjective": 2
+   },
+   "structuredFile": "2023-gerenjianli-paired-data-math.json",
+   "subject": "数学",
+   "title": "高考数学专项练习·成对数据的统计分析",
+   "totalScore": 100,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "平面向量的数量积同步讲义练习（博客园）",
+    "sourceName": "博客园",
+    "sourceUrl": "https://www.cnblogs.com/zhgmaths/p/15969516.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 45,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-2022-cnblogs-vector-dot-math",
+   "note": "博客园公开全文讲义典题与巩固练习参考答案逐题独立复算双验一致入库6题（补必修二第一章平面向量98/338）；向量只用数量积与分解等课本内工具；跳过明示：巩固练习第1、3题与典题重复未收，第6题起难度压轴且解析截断未收；总分100、时长45分钟为练习推定明示。",
+   "paperFile": {
+    "filename": "平面向量的数量积同步讲义练习（博客园）",
+    "sourceName": "博客园",
+    "sourceUrl": "https://www.cnblogs.com/zhgmaths/p/15969516.html",
+    "url": null
+   },
+   "province": "全国（同步讲义）",
+   "questionCount": 6,
+   "structure": {
+    "objective": 6,
+    "subjective": 0
+   },
+   "structuredFile": "2022-cnblogs-vector-dot-math.json",
+   "subject": "数学",
+   "title": "平面向量的数量积同步讲义练习",
+   "totalScore": 100,
+   "year": 2022
+  },
+  {
+   "answerFile": {
+    "filename": "复数的概念及其运算例题变式（公开网页）",
+    "sourceName": "公开网页",
+    "sourceUrl": "https://www.tui555.com/jiaoan/685686.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 45,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-2023-tui555-complex-math",
+   "note": "公开网页教案例题变式解析逐题独立复算双验一致入库6题（补必修二第二章复数47/211最缺章）；原页分式排版扁平化，按解析还原为分式明示；跳过明示：变式训练3第(1)题题面与解析无法对应（公式脱落）不收；总分100、时长45分钟为练习推定明示。",
+   "paperFile": {
+    "filename": "复数的概念及其运算例题变式（公开网页）",
+    "sourceName": "公开网页",
+    "sourceUrl": "https://www.tui555.com/jiaoan/685686.html",
+    "url": null
+   },
+   "province": "全国（教案例题）",
+   "questionCount": 6,
+   "structure": {
+    "objective": 6,
+    "subjective": 0
+   },
+   "structuredFile": "2023-tui555-complex-math.json",
+   "subject": "数学",
+   "title": "复数的概念及其运算例题变式",
+   "totalScore": 100,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "选择性必修第三册课后习题·热力学第一定律（DOC985）",
+    "sourceName": "DOC985",
+    "sourceUrl": "https://www.doc985.com/doc/89544.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 45,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-2024-doc985-thermodynamics-physics",
+   "note": "DOC985公开预览原卷无答案呈现，自制参考答案双路复算注明后入库6题（补选必三第三章热力学10/117最缺章）；跳过明示：第2题消防车图依赖且胎压变化方向无法核实、第7-9题p-V/V-T图像图依赖，均不编造；总分100、时长45分钟为练习推定明示。",
+   "paperFile": {
+    "filename": "选择性必修第三册课后习题·热力学第一定律（DOC985）",
+    "sourceName": "DOC985",
+    "sourceUrl": "https://www.doc985.com/doc/89544.html",
+    "url": null
+   },
+   "province": "全国（课后习题）",
+   "questionCount": 6,
+   "structure": {
+    "objective": 4,
+    "subjective": 2
+   },
+   "structuredFile": "2024-doc985-thermodynamics-physics.json",
+   "subject": "物理",
+   "title": "选择性必修第三册课后习题·热力学第一定律",
+   "totalScore": 100,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "高二物理单元测试·闭合电路（公开网页）",
+    "sourceName": "公开网页",
+    "sourceUrl": "https://www.gerenjianli.cn/jiaoxue/shiti/10559911.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 45,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-2023-gerenjianli-closed-circuit-physics",
+   "note": "公开网页全文答案逐题独立复算双验一致入库4题（补第十二章闭合电路24/272最缺章）；跳过明示：第3题U-I图像图依赖、第4题超导限流器灯泡正常工作前提与E=6V内阻1Ω数据不一致（印刷错误标准）、第5、8题电路图图依赖，均不编造；总分100、时长45分钟为练习推定明示。",
+   "paperFile": {
+    "filename": "高二物理单元测试·闭合电路（公开网页）",
+    "sourceName": "公开网页",
+    "sourceUrl": "https://www.gerenjianli.cn/jiaoxue/shiti/10559911.html",
+    "url": null
+   },
+   "province": "全国（单元测试）",
+   "questionCount": 4,
+   "structure": {
+    "objective": 3,
+    "subjective": 1
+   },
+   "structuredFile": "2023-gerenjianli-closed-circuit-physics.json",
+   "subject": "物理",
+   "title": "高二物理单元测试·闭合电路",
+   "totalScore": 100,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "高二物理单元试题·电磁感应现象与楞次定律（公开网页）",
+    "sourceName": "公开网页",
+    "sourceUrl": "https://www.gerenjianli.cn/jiaoxue/shiti/10559911.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-2023-gerenjianli-em-induction-physics",
+   "note": "公开网页全文答案逐题独立复算双验一致入库3题（补选必二第二章电磁感应25/221）；跳过明示：第1-3、5-7、9-11题电路/位置图图依赖（电流方向标注无法由文本核实）均不编造；原卷90分钟100分。",
+   "paperFile": {
+    "filename": "高二物理单元试题·电磁感应现象与楞次定律（公开网页）",
+    "sourceName": "公开网页",
+    "sourceUrl": "https://www.gerenjianli.cn/jiaoxue/shiti/10559911.html",
+    "url": null
+   },
+   "province": "全国（单元测试）",
+   "questionCount": 3,
+   "structure": {
+    "objective": 2,
+    "subjective": 1
+   },
+   "structuredFile": "2023-gerenjianli-em-induction-physics.json",
+   "subject": "物理",
+   "title": "高二物理单元试题·电磁感应现象与楞次定律",
+   "totalScore": 100,
+   "year": 2023
   }
  ],
  "perSubject": {
@@ -11277,12 +11463,12 @@
    "structured": 1073
   },
   "数学": {
-   "papers": 87,
-   "structured": 1259
+   "papers": 90,
+   "structured": 1282
   },
   "物理": {
-   "papers": 46,
-   "structured": 744
+   "papers": 49,
+   "structured": 757
   },
   "生物": {
    "papers": 79,
@@ -11297,10 +11483,10 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 120,
-  "papers": 370,
+  "papers": 376,
   "searchIndexEntries": 355,
-  "structuredPapers": 363,
-  "structuredQuestions": 7161
+  "structuredPapers": 369,
+  "structuredQuestions": 7197
  },
  "updatedAt": "2026-12-12",
  "version": 64
