@@ -1,0 +1,211 @@
+{
+ "answerNote": "公开免费源专项(补必修一第五章109/359):公开预览题型1、题型2共6题,逐题独立复算与原答案一致入库;变式2-1原解析在预览中截断,答案由独立复算核定并明示;预览外题型未收不编造。总分30、时长30分钟为专项推定明示。来源:夜雨聆风学习网公开预览《专题4.1同角三角函数关系式、诱导公式与三角恒等变换(解析版)》https://www.yeyulingfeng.com/wendang/91446364.html",
+ "paper": {
+  "duration": 30,
+  "id": "mock-2026-trig-same-angle-math",
+  "province": "全国（专项练习）",
+  "subject": "数学",
+  "totalScore": 30,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "分子为(cosα-sinα)²,分母为(cosα+sinα)(cosα-sinα),约分并弦化切得(1-tanα)/(1+tanα)=1/3,解得tanα=1/2。选B,与原答案一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "弦的齐次式求值（弦化切）",
+    "同角三角函数的基本关系",
+    "三角函数式的化简与证明初步"
+   ],
+   "id": "MOCK-2026-TRIG-SAME-ANGLE-MATH-01",
+   "no": 1,
+   "options": [
+    "A. 1/3",
+    "B. 1/2",
+    "C. 1/3或1",
+    "D. 1/2或1"
+   ],
+   "paperId": "mock-2026-trig-same-angle-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "夜雨聆风学习网公开预览《专题4.1同角三角函数关系式、诱导公式与三角恒等变换(解析版)》https://www.yeyulingfeng.com/wendang/91446364.html 例1",
+   "stem": "已知(1-2sinαcosα)/(cos²α-sin²α)=1/3,则tanα=（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第五章 三角函数",
+    "同角三角函数的基本关系",
+    "弦化切",
+    "齐次式求值",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "两边平方并用1=sin²α+cos²α化为齐次式,弦化切得(tan²α-2√3tanα+3)/(tan²α+1)=4,即(√3tanα+1)²=0,故tanα=-√3/3。选B,与原答案一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "弦的齐次式求值（弦化切）",
+    "同角三角函数的基本关系",
+    "已知一个三角函数值求其他值"
+   ],
+   "id": "MOCK-2026-TRIG-SAME-ANGLE-MATH-02",
+   "no": 2,
+   "options": [
+    "A. -√3",
+    "B. -√3/3",
+    "C. √3/3",
+    "D. √3"
+   ],
+   "paperId": "mock-2026-trig-same-angle-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "夜雨聆风学习网公开预览《专题4.1同角三角函数关系式、诱导公式与三角恒等变换(解析版)》https://www.yeyulingfeng.com/wendang/91446364.html 变式1-1",
+   "stem": "已知α∈(0,π),且sinα-√3cosα=2,则tanα=（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第五章 三角函数",
+    "同角三角函数的基本关系",
+    "平方化齐次",
+    "弦化切",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "分子分母同除以cosθ,得(1-2tanθ)/(1+tanθ)=(1-4)/(1+2)=-1。选C,与原答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "弦的齐次式求值（弦化切）",
+    "同角三角函数的基本关系",
+    "三角函数式的化简与证明初步"
+   ],
+   "id": "MOCK-2026-TRIG-SAME-ANGLE-MATH-03",
+   "no": 3,
+   "options": [
+    "A. 0",
+    "B. -5/3",
+    "C. -1",
+    "D. 1/3"
+   ],
+   "paperId": "mock-2026-trig-same-angle-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "夜雨聆风学习网公开预览《专题4.1同角三角函数关系式、诱导公式与三角恒等变换(解析版)》https://www.yeyulingfeng.com/wendang/91446364.html 变式1-2",
+   "stem": "已知tanθ=2,则(cosθ-2sinθ)/(cosθ+sinθ)=（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第五章 三角函数",
+    "同角三角函数的基本关系",
+    "弦切互化",
+    "齐次式求值",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "tanα=-√5/2。原式用二倍角公式与1=sin²α+cos²α化为2sinαcosα/(2cos²α+sin²α),弦化切得2tanα/(2+tan²α)=(-√5)/(2+5/4)=-4√5/13。选B,与原答案一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "三角函数的定义（单位圆与终边上点）",
+    "二倍角公式及其变形",
+    "弦的齐次式求值（弦化切）"
+   ],
+   "id": "MOCK-2026-TRIG-SAME-ANGLE-MATH-04",
+   "no": 4,
+   "options": [
+    "A. -7√5/2",
+    "B. -4√5/13",
+    "C. -13√5/4",
+    "D. -2√5/7"
+   ],
+   "paperId": "mock-2026-trig-same-angle-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "夜雨聆风学习网公开预览《专题4.1同角三角函数关系式、诱导公式与三角恒等变换(解析版)》https://www.yeyulingfeng.com/wendang/91446364.html 变式1-3",
+   "stem": "已知角α的顶点为原点,始边为x轴的非负半轴,若其终边经过点P(-2,√5),则sin2α/(cos²α+1)=（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第五章 三角函数",
+    "同角三角函数的基本关系",
+    "终边上点求正切",
+    "二倍角公式",
+    "弦化切",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "两边平方得1-2sinαcosα=1/9,故sinαcosα=4/9。选C,与原答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "同角三角函数的基本关系",
+    "已知一个三角函数值求其他值",
+    "三角函数式的化简与证明初步"
+   ],
+   "id": "MOCK-2026-TRIG-SAME-ANGLE-MATH-05",
+   "no": 5,
+   "options": [
+    "A. -8/9",
+    "B. 2/3",
+    "C. 4/9",
+    "D. √17/9"
+   ],
+   "paperId": "mock-2026-trig-same-angle-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "夜雨聆风学习网公开预览《专题4.1同角三角函数关系式、诱导公式与三角恒等变换(解析版)》https://www.yeyulingfeng.com/wendang/91446364.html 例2",
+   "stem": "已知sinα-cosα=1/3,则sinαcosα=（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第五章 三角函数",
+    "同角三角函数的基本关系",
+    "和积转换",
+    "平方关系",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "(sinα-cosα)²=1-2sinαcosα=1+1/3=4/3;由π/4<α<3π/4知sinα>cosα,故sinα-cosα=2√3/3。选A(原解析预览截断,独立复算核定)。",
+   "answer": "A",
+   "checkpointTags": [
+    "同角三角函数的基本关系",
+    "三角函数值的符号规律",
+    "已知一个三角函数值求其他值"
+   ],
+   "id": "MOCK-2026-TRIG-SAME-ANGLE-MATH-06",
+   "no": 6,
+   "options": [
+    "A. 2√3/3",
+    "B. -2√3/3",
+    "C. -√6/3",
+    "D. 4/3"
+   ],
+   "paperId": "mock-2026-trig-same-angle-math",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "夜雨聆风学习网公开预览《专题4.1同角三角函数关系式、诱导公式与三角恒等变换(解析版)》https://www.yeyulingfeng.com/wendang/91446364.html 变式2-1",
+   "stem": "已知sinαcosα=-1/6,π/4<α<3π/4,则sinα-cosα的值等于（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第五章 三角函数",
+    "同角三角函数的基本关系",
+    "和积转换",
+    "符号判断",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}
