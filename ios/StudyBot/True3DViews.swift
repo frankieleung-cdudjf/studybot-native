@@ -8,7 +8,7 @@ import SceneKit
 // 本文件把同一标准搬进原生 SceneKit：SCNView 自带轨道相机（allowsCameraControl），
 // 材质用 MeshStandard 系（SCNMaterial：漫反射 + 粗糙度 + 金属度 + 透明玻璃），
 // 标注用 SCNText 钉在节点上，轨迹/半径/球心全部由参数实时算出。
-// engine == "scenekit" 的模型走这里；旧 172 条（engine 为空）继续走 2D Canvas，不受影响。
+// engine == "scenekit" 的模型走这里；engine 为空的地理 2D 模型继续走 2D Canvas，不受影响（个数以 demo-packs 实测为准）。
 // 地理 16 个模型不在真 3D 范围内（用户 2026-12-11 修正：地理保留 2D）。
 
 // MARK: - 纯函数（读数与场景共用；公式与 Android True3DMath / 校验脚本一致）

@@ -170,7 +170,7 @@ object Repo {
         return papers.firstOrNull { it.kind == "answer" && it.filename.startsWith(base) && it.subject == paper.subject && it.year == paper.year }
     }
 
-    // ---------- 考点匹配：分词 + 子串 + 同义词，对 119 道向量题 + 结构化真题 + 结构化模拟卷（见 index.json） ----------
+    // ---------- 考点匹配：分词 + 子串 + 同义词，对向量题（道数以 vector-bank.json 实测为准）+ 结构化真题 + 结构化模拟卷（见各自 index.json） ----------
     val synonyms: Map<String, List<String>> = mapOf(
         "异面直线" to listOf("异面", "直线", "夹角"),
         "椭圆" to listOf("椭圆", "圆锥曲线", "焦点"),

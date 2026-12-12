@@ -63,7 +63,7 @@ data class ReviewLesson(
 @Serializable
 data class ReviewLessonsFile(val lessons: Map<String, ReviewLesson> = emptyMap())
 
-// ---------- 真题索引：papers-index.json（472 条 = 226 套试卷 + 246 份答案） ----------
+// ---------- 真题索引：papers-index.json（条数随入库变化，以文件实测为准、界面动态计数；kind=paper/answer，examType=mock 为模拟卷） ----------
 @Serializable
 data class PaperStructure(val objective: Int = 0, val subjective: Int = 0)
 
@@ -88,7 +88,7 @@ data class PaperIndex(
     val sourceUrl: String = ""
 )
 
-// ---------- 公式库：formulas.json（140 条） ----------
+// ---------- 公式库：formulas.json（条数以文件实测为准、界面动态计数） ----------
 @Serializable
 data class Formula(
     val id: String,
@@ -155,7 +155,7 @@ data class DemoData(
     val bonds: List<List<Int>> = emptyList()
 )
 
-// ---------- 结构化真题：papers-structured/*.json（73 套 / 1794 题，见 index.json） ----------
+// ---------- 结构化真题：papers-structured/*.json（套数/题数随入库变化，以 index.json 实测为准） ----------
 @Serializable
 data class StructuredPaperMeta(
     val id: String,
@@ -245,7 +245,7 @@ data class MockIndex(
     val papers: List<MockIndexEntry> = emptyList()
 )
 
-// ---------- 向量题库：questions/vector-bank.json（119 道） ----------
+// ---------- 向量题库：questions/vector-bank.json（道数以文件实测为准、界面动态计数） ----------
 @Serializable
 data class BankQuestion(
     val id: String,

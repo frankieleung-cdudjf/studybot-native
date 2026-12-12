@@ -1,4 +1,4 @@
-// StudyBot v9 — 搜索：真题库搜索（本地模糊搜 papers-index，480 条索引）、
+// StudyBot v9 — 搜索：真题库搜索（本地模糊搜 papers-index，条数以该文件实测为准、界面动态计数）、
 // 每行下载（进度 / 暂停 / 续传 / 删除）、在线预览（PDFKit，不用下载）、
 // 真题演练入口（index.json 增量加载，倒计时 + 粉笔式作答 + 客观题自动判分 + 答案默认折叠）、
 // 考点匹配（分词 + 子串 + 同义词 + 兜底，批量选、一键生成套题 PDF）。
@@ -287,6 +287,11 @@ struct ExamListView: View {
     @EnvironmentObject private var store: DataStore
     @Environment(\.dismiss) private var dismiss
 
+    /// 真题结构化目标套数（口径见 shared-data/papers-structured/PENDING.md：5 科数英物化生）。
+    /// papers-index 中非模拟卷试卷条目比目标多 1 套（2024 浙江 1 月化学，目标内计 6 月卷），
+    /// 故未结构化数按目标口径动态计算，不直接用索引条目数相减。
+    private var unstructuredCount: Int { max(0, 211 - store.structuredPapers.count) }
+
     var body: some View {
         NavigationStack {
             List {
@@ -304,7 +309,7 @@ struct ExamListView: View {
                     }
                 }
                 Section(header: Text("说明")) {
-                    Text("其余 \(227 - store.structuredPapers.count) 套仅有 PDF 未结构化，暂不支持在线演练，可下载 PDF 或在线预览后自行作答。客观题交卷后自动判分，主观题交卷后自评得分。")
+                    Text("其余 \(unstructuredCount) 套（目标 211 套中尚未结构化）仅有 PDF，暂不支持在线演练，可下载 PDF 或在线预览后自行作答。客观题交卷后自动判分，主观题交卷后自评得分。")
                         .font(.footnote).foregroundStyle(.secondary)
                 }
             }
