@@ -1,5 +1,5 @@
 {
-  "batch": "v9.51 Lane A（2026-12-12，分支v951-mock，基线origin/main=ca5a9ec含小红书试点6套）按QUOTA-5000配额缺口新增6套/146题：2024西城高二（上）数学21（空间向量）、2024怀柔高二（下）数学20（选必三概率统计，无答案自制、第13题误印答案跳过）、2021丰台高二（下）化学20（有机化学选必三第二/三/五章）、2024石景山高二（上）生物21（群落选必二第二章）、2024西城高二（下）物理20（电磁波选必二第四章+交变电流第三章，book118试下载仅含前5题详解、其余自制参考答案）、2023石景山高二（下）英语44（完形/语法填空/阅读/七选五/写作）；逐题核对官方答案+独立复算、逐题多考点标签+checkpointTags挂2503二级考点原文。累计139套、结构化132套/2814题（英语624、数学600、生物541、物理529、化学520），距每科5000道目标合计差22186道；搜索库条目135，直链文件87个（去重后）。三镜像已同步。语文/地理零新增。",
+  "batch": "v9.52 Lane A（2026-12-12，分支v952-mock，基线origin/main=c1df6ad）按QUOTA-5000配额缺口新增6套/148题：2023十一学校高二（下）化学19（有机化学选必三第二/三/五章，gaokzx合刊）、2024理工大附中高二10月月考英语49（单词填空8补词汇与语法板块+完形/语法填空/阅读/七选五/阅读表达/写作，gaokzx合刊）、2024丰台高二（下）数学21（选必三计数/概率/统计，公开镜像仅试题、参考答案自制复算）、2024巴蜀高二（下）生物25（选必三微生物/基因工程+必修二基因突变，zizzs解析版）、2023顺义高二（下）生物15（book118试下载仅选择题完整解析、非选择题缺失未入库，部分入库）、2025大湾区高二（上）数学19（空间向量选必一第一章，book118试下载试题完整、答案解析仅到第9题、其余自制复算）；逐题核对官方答案+独立复算、无答案部分逐题自做生成参考答案随题入库，逐题多考点标签+checkpointTags挂2503二级考点原文。累计145套、结构化138套/2962题（英语673、数学640、生物581、物理529、化学539），距每科5000道目标合计差22038道；搜索库条目141，直链文件93个（去重后）。三镜像已同步。语文/地理零新增。",
   "excluded": [
     {
       "paper": "广东高考英语模拟卷05（黄金卷）",
@@ -4211,39 +4211,225 @@
       "title": "2023年北京石景山高二（下）期末英语试卷",
       "totalScore": 100,
       "year": 2023
+    },
+    {
+      "answerFile": {
+        "filename": "2023北京十一学校高二（下）期末化学试题及答案.pdf",
+        "sourceName": "北京高考在线",
+        "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/eca65f89-40ec-4f1f-89a3-7475752656f9.pdf",
+        "url": "https://cdn.gaokzx.com/zixunzhan/202403/eca65f89-40ec-4f1f-89a3-7475752656f9.pdf"
+      },
+      "credibility": "公开转载",
+      "duration": 90,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-2023-shiyi-chem-g2down",
+      "note": "gaokzx合刊PDF（试题+参考答案）逐页渲染转录，结构式/流程图/装置图/曲线图信息文字转述入题干，官方答案逐题核对+独立复算；19题已结构化进考点匹配池，有机化学选必三第二/三/五章（烯烃顺反异构、高分子M、呋喃甲醛缩聚）为重点",
+      "paperFile": {
+        "filename": "2023北京十一学校高二（下）期末化学试题及答案.pdf",
+        "sourceName": "北京高考在线",
+        "sourceUrl": "https://cdn.gaokzx.com/zixunzhan/202403/eca65f89-40ec-4f1f-89a3-7475752656f9.pdf",
+        "url": "https://cdn.gaokzx.com/zixunzhan/202403/eca65f89-40ec-4f1f-89a3-7475752656f9.pdf"
+      },
+      "province": "北京市",
+      "questionCount": 19,
+      "structure": {
+        "objective": 14,
+        "subjective": 5
+      },
+      "structuredFile": "2023-shiyi-chem-g2down.json",
+      "subject": "化学",
+      "title": "2023年北京十一学校高二（下）期末化学试卷",
+      "totalScore": 100,
+      "year": 2023
+    },
+    {
+      "answerFile": {
+        "filename": "2024北京理工大附中高二10月月考英语试题及答案.pdf",
+        "sourceName": "北京高考在线",
+        "sourceUrl": "https://cdn.gaokzx.com/17287048742002024%E5%8C%97%E4%BA%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E9%99%84%E4%B8%AD%E9%AB%98%E4%BA%8C10%E6%9C%88%E6%9C%88%E8%80%83%E8%8B%B1%E8%AF%AD%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
+        "url": "https://cdn.gaokzx.com/17287048742002024%E5%8C%97%E4%BA%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E9%99%84%E4%B8%AD%E9%AB%98%E4%BA%8C10%E6%9C%88%E6%9C%88%E8%80%83%E8%8B%B1%E8%AF%AD%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf"
+      },
+      "credibility": "公开转载",
+      "duration": 90,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-2024-ligongfu-english-g2",
+      "note": "gaokzx合刊PDF（试题及答案详解）转录，官方答案逐题核对；49题已结构化进考点匹配池（单词填空8+完形10+语法填空11+阅读10+七选五5+阅读表达4+写作1），每小题题干含完整原文；原卷语法填空题头误印“共10小题”实为11空、阅读表达题头题号误印，按实际题号转录",
+      "paperFile": {
+        "filename": "2024北京理工大附中高二10月月考英语试题及答案.pdf",
+        "sourceName": "北京高考在线",
+        "sourceUrl": "https://cdn.gaokzx.com/17287048742002024%E5%8C%97%E4%BA%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E9%99%84%E4%B8%AD%E9%AB%98%E4%BA%8C10%E6%9C%88%E6%9C%88%E8%80%83%E8%8B%B1%E8%AF%AD%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf",
+        "url": "https://cdn.gaokzx.com/17287048742002024%E5%8C%97%E4%BA%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E9%99%84%E4%B8%AD%E9%AB%98%E4%BA%8C10%E6%9C%88%E6%9C%88%E8%80%83%E8%8B%B1%E8%AF%AD%E8%AF%95%E9%A2%98%E5%8F%8A%E7%AD%94%E6%A1%88.pdf"
+      },
+      "province": "北京市",
+      "questionCount": 49,
+      "structure": {
+        "objective": 44,
+        "subjective": 5
+      },
+      "structuredFile": "2024-ligongfu-english-g2.json",
+      "subject": "英语",
+      "title": "2024年北京理工大附中高二10月月考英语试卷",
+      "totalScore": 100,
+      "year": 2024
+    },
+    {
+      "answerFile": {
+        "filename": "2024北京丰台高二（下）期末数学试题.pdf",
+        "sourceName": "公开镜像PDF",
+        "sourceUrl": "http://28274090.s21i.faiusr.com/61/1/ABUIABA9GAAg-5GytgYozJCPyAM.pdf",
+        "url": "http://28274090.s21i.faiusr.com/61/1/ABUIABA9GAAg-5GytgYozJCPyAM.pdf"
+      },
+      "credibility": "公开转载",
+      "duration": 120,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-2024-fengtai-math-g2down",
+      "note": "公开镜像PDF仅含试题、无参考答案，按用户2026-12-12无答案标准逐题自做生成参考答案随题入库并独立复算；21题已结构化进考点匹配池，选必三计数/概率/统计（第二、三章）为重点，第9题导函数图像与第19题打分条形图数据文字转述入题干",
+      "paperFile": {
+        "filename": "2024北京丰台高二（下）期末数学试题.pdf",
+        "sourceName": "公开镜像PDF",
+        "sourceUrl": "http://28274090.s21i.faiusr.com/61/1/ABUIABA9GAAg-5GytgYozJCPyAM.pdf",
+        "url": "http://28274090.s21i.faiusr.com/61/1/ABUIABA9GAAg-5GytgYozJCPyAM.pdf"
+      },
+      "province": "北京市丰台区",
+      "questionCount": 21,
+      "structure": {
+        "objective": 10,
+        "subjective": 11
+      },
+      "structuredFile": "2024-fengtai-math-g2down.json",
+      "subject": "数学",
+      "title": "2024年北京丰台高二（下）期末数学试卷",
+      "totalScore": 150,
+      "year": 2024
+    },
+    {
+      "answerFile": {
+        "filename": "广东省大湾区2024-2025学年高二上学期期末统一测试数学试题及答案.pdf",
+        "sourceName": "book118试下载",
+        "sourceUrl": "https://max.book118.com/try_down/917024154103010051.pdf",
+        "url": "https://max.book118.com/try_down/917024154103010051.pdf"
+      },
+      "credibility": "公开转载",
+      "duration": 120,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-2025-dawanqu-math-g2up",
+      "note": "book118公开试下载PDF含完整19题试题与第1-9题答案解析，第10-19题按用户2026-12-12无答案标准逐题自做生成参考答案随题入库并复算，选择题答案表逐题独立复算一致；19题已结构化进考点匹配池，空间向量（选必一第一章）为重点；原卷未标注分值，按19题结构推定单选5分、多选6分、填空5分、解答题13/15/15/17/17分",
+      "paperFile": {
+        "filename": "广东省大湾区2024-2025学年高二上学期期末统一测试数学试题及答案.pdf",
+        "sourceName": "book118试下载",
+        "sourceUrl": "https://max.book118.com/try_down/917024154103010051.pdf",
+        "url": "https://max.book118.com/try_down/917024154103010051.pdf"
+      },
+      "province": "广东省",
+      "questionCount": 19,
+      "structure": {
+        "objective": 11,
+        "subjective": 8
+      },
+      "structuredFile": "2025-dawanqu-math-g2up.json",
+      "subject": "数学",
+      "title": "广东省大湾区2024-2025学年高二上学期期末统一测试数学试卷",
+      "totalScore": 150,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "重庆市巴蜀中学校2023-2024学年高二下学期7月期末考试生物答案.pdf",
+        "sourceName": "zizzs学科网解析版",
+        "sourceUrl": "https://cdn.zizzs.com/1721379259727%E9%87%8D%E5%BA%86%E5%B8%82%E5%B7%B4%E8%9C%80%E4%B8%AD%E5%AD%A6%E6%A0%A12023-2024%E5%AD%A6%E5%B9%B4%E9%AB%98%E4%BA%8C%E4%B8%8B%E5%AD%A6%E6%9C%9F7%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E7%94%9F%E7%89%A9%E7%AD%94%E6%A1%88.pdf",
+        "url": "https://cdn.zizzs.com/1721379259727%E9%87%8D%E5%BA%86%E5%B8%82%E5%B7%B4%E8%9C%80%E4%B8%AD%E5%AD%A6%E6%A0%A12023-2024%E5%AD%A6%E5%B9%B4%E9%AB%98%E4%BA%8C%E4%B8%8B%E5%AD%A6%E6%9C%9F7%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E7%94%9F%E7%89%A9%E7%AD%94%E6%A1%88.pdf"
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-2024-bashu-bio-g2down",
+      "note": "zizzs CDN学科网解析版PDF（试题+答案+解析）逐页渲染转录，图表数据文字转述入题干，官方答案逐题核对+独立复算；25题已结构化进考点匹配池，含选必三微生物纯培养、基因工程与必修二基因突变等；非选择题原卷未标注单题分值，按共60分均分推定每题12分",
+      "paperFile": {
+        "filename": "重庆市巴蜀中学校2023-2024学年高二下学期7月期末考试生物答案.pdf",
+        "sourceName": "zizzs学科网解析版",
+        "sourceUrl": "https://cdn.zizzs.com/1721379259727%E9%87%8D%E5%BA%86%E5%B8%82%E5%B7%B4%E8%9C%80%E4%B8%AD%E5%AD%A6%E6%A0%A12023-2024%E5%AD%A6%E5%B9%B4%E9%AB%98%E4%BA%8C%E4%B8%8B%E5%AD%A6%E6%9C%9F7%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E7%94%9F%E7%89%A9%E7%AD%94%E6%A1%88.pdf",
+        "url": "https://cdn.zizzs.com/1721379259727%E9%87%8D%E5%BA%86%E5%B8%82%E5%B7%B4%E8%9C%80%E4%B8%AD%E5%AD%A6%E6%A0%A12023-2024%E5%AD%A6%E5%B9%B4%E9%AB%98%E4%BA%8C%E4%B8%8B%E5%AD%A6%E6%9C%9F7%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95%E7%94%9F%E7%89%A9%E7%AD%94%E6%A1%88.pdf"
+      },
+      "province": "重庆市",
+      "questionCount": 25,
+      "structure": {
+        "objective": 20,
+        "subjective": 5
+      },
+      "structuredFile": "2024-bashu-bio-g2down.json",
+      "subject": "生物",
+      "title": "重庆市巴蜀中学校2023-2024学年高二下学期7月期末生物试卷",
+      "totalScore": 100,
+      "year": 2024
+    },
+    {
+      "answerFile": {
+        "filename": "2022-2023学年北京市顺义区高二下学期期末生物试题(解析版).pdf",
+        "sourceName": "book118试下载",
+        "sourceUrl": "https://max.book118.com/try_down/118037107070006132.pdf",
+        "url": "https://max.book118.com/try_down/118037107070006132.pdf"
+      },
+      "credibility": "公开转载",
+      "duration": 90,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-2023-shunyi-bio-g2down",
+      "note": "book118公开试下载解析版仅含前半部分：选择题15题完整解析，非选择题第16题起缺失未入库；15题已结构化进考点匹配池，含选必二生态系统、选必三植物组织培养与蛋白质工程；不得视为全卷入库",
+      "paperFile": {
+        "filename": "2022-2023学年北京市顺义区高二下学期期末生物试题(解析版).pdf",
+        "sourceName": "book118试下载",
+        "sourceUrl": "https://max.book118.com/try_down/118037107070006132.pdf",
+        "url": "https://max.book118.com/try_down/118037107070006132.pdf"
+      },
+      "province": "北京市顺义区",
+      "questionCount": 15,
+      "structure": {
+        "objective": 15,
+        "subjective": 0
+      },
+      "structuredFile": "2023-shunyi-bio-g2down.json",
+      "subject": "生物",
+      "title": "北京市顺义区2022-2023学年高二下学期期末生物试卷",
+      "totalScore": 100,
+      "year": 2023
     }
   ],
   "perSubject": {
     "数学": {
-      "papers": 34,
-      "structured": 600
+      "papers": 36,
+      "structured": 640
     },
     "物理": {
       "papers": 30,
       "structured": 529
     },
     "生物": {
-      "papers": 31,
-      "structured": 541
+      "papers": 33,
+      "structured": 581
     },
     "英语": {
-      "papers": 14,
-      "structured": 624
+      "papers": 15,
+      "structured": 673
     },
     "化学": {
-      "papers": 30,
-      "structured": 520
+      "papers": 31,
+      "structured": 539
     }
   },
   "scope": "2022-2026年全国各地高中模拟试卷，5科（数英物化生），高一至高三",
   "targetPerSubject": 5000,
   "totals": {
-    "papers": 139,
-    "structuredPapers": 132,
-    "structuredQuestions": 2814,
-    "searchIndexEntries": 135,
-    "directPdfUrls": 87
+    "papers": 145,
+    "structuredPapers": 138,
+    "structuredQuestions": 2962,
+    "searchIndexEntries": 141,
+    "directPdfUrls": 93
   },
   "updatedAt": "2026-12-12",
-  "version": 36
+  "version": 37
 }
