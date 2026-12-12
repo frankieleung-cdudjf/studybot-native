@@ -1,0 +1,555 @@
+{
+ "answerNote": "原卷无参考答案，22题均为独立求解；第7题图象选项已转述图示数据并重绘示意。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs16-math-xuanbi2-module1",
+  "province": "人教A版选择性必修第二册",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "$a_2=4$，$a_3=3\\times4+1=13$。",
+   "answer": "A",
+   "checkpointTags": [
+    "数列的概念与通项公式",
+    "由递推公式求通项（累加、累乘、构造）初步",
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module1-1",
+   "no": "1",
+   "options": [
+    "A. $13$",
+    "B. $10$",
+    "C. $7$",
+    "D. $4$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module1",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合一第1题",
+   "stem": "数列$\\{a_n\\}$满足$a_{n+1}=3a_n+1$，$a_1=1$，则此数列的第$3$项是",
+   "subject": "数学",
+   "tags": [
+    "递推数列",
+    "求项"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$a_7-2a_4=-a_1=-1$得$a_1=1$，由$a_3=a_1+2d=0$得$d=-\\dfrac12$。",
+   "answer": "B",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差中项与等差数列的性质",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module1-2",
+   "no": "2",
+   "options": [
+    "A. $-2$",
+    "B. $-\\dfrac12$",
+    "C. $\\dfrac12$",
+    "D. $2$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module1",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合一第2题",
+   "stem": "$\\{a_n\\}$为等差数列，且$a_7-2a_4=-1$，$a_3=0$，则公差$d=$",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "公差"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$f'(x)=6x$，故$f'(5)=30$。",
+   "answer": "B",
+   "checkpointTags": [
+    "基本初等函数的导数公式",
+    "导数的概念与导函数"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module1-3",
+   "no": "3",
+   "options": [
+    "A. $15$",
+    "B. $30$",
+    "C. $32$",
+    "D. $77$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module1",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合一第3题",
+   "stem": "已知函数$f(x)=3x^2+2$，则$f'(5)=$",
+   "subject": "数学",
+   "tags": [
+    "导数运算",
+    "幂函数"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "两式相除得$1-q=3$，$q=-2$，再得$a_1=1$，故$S_6=\\dfrac{1-(-2)^6}{1-(-2)}=-21$。",
+   "answer": "B",
+   "checkpointTags": [
+    "等比数列的定义与通项公式",
+    "等比中项与等比数列的性质",
+    "等比数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module1-4",
+   "no": "4",
+   "options": [
+    "A. $-63$",
+    "B. $-21$",
+    "C. $21$",
+    "D. $63$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module1",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合一第4题",
+   "stem": "设等比数列$\\{a_n\\}$满足$a_1+a_2=-1$，$a_1-a_3=-3$，则$S_6=$",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "前n项和"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$f'(x)=\\dfrac{1-x^2}{(x^2+1)^2}$，$f'(x)>0$得$-1<x<1$。",
+   "answer": "B",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "求函数的单调区间",
+    "由单调性求参数范围"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module1-5",
+   "no": "5",
+   "options": [
+    "A. $(-\\infty,-1)$",
+    "B. $(-1,1)$",
+    "C. $(1,+\\infty)$",
+    "D. $(-\\infty,-1)$和$(1,+\\infty)$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module1",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合一第5题",
+   "stem": "函数$f(x)=\\dfrac{x}{x^2+1}$的单调递增区间是",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "单调区间"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$\\dfrac{a_{n+1}}{a_n}=2$，$a_n=2^{n-1}$，$S_n=2^n-1>1025$得$n\\ge11$。",
+   "answer": "C",
+   "checkpointTags": [
+    "等比数列的定义与通项公式",
+    "等比中项与等比数列的性质",
+    "等比数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module1-6",
+   "no": "6",
+   "options": [
+    "A. $9$",
+    "B. $10$",
+    "C. $11$",
+    "D. $12$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module1",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合一第6题",
+   "stem": "数列$\\{a_n\\}$满足$a_1=1$，$\\log_2a_{n+1}=\\log_2a_n+1$（$n\\in\\mathbf N^*$），它的前$n$项和为$S_n$，则满足$S_n>1025$的最小$n$值是",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "对数递推"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "定义域为$(0,+\\infty)$，$f(1)=0$，$x\\to0^+$时$f(x)\\to-\\infty$，$x\\to+\\infty$时$f(x)\\to0^+$，且先增后减，只有C符合。",
+   "answer": "C",
+   "checkpointTags": [
+    "导数图像与原函数图像的对应",
+    "求函数的单调区间"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"black\"/><line x1=\"70\" y1=\"180\" x2=\"70\" y2=\"20\" stroke=\"black\"/><text x=\"335\" y=\"175\" font-size=\"14\">x</text><text x=\"75\" y=\"25\" font-size=\"14\">y</text><text x=\"55\" y=\"185\" font-size=\"14\">O</text><path d=\"M90,175 C95,120 105,90 130,80 C180,60 240,95 320,105\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"120\" y=\"30\" font-size=\"13\">C: x>0, f(1)=0, peak then decay to 0</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"black\"/><line x1=\"70\" y1=\"180\" x2=\"70\" y2=\"20\" stroke=\"black\"/><text x=\"335\" y=\"175\" font-size=\"14\">x</text><text x=\"75\" y=\"25\" font-size=\"14\">y</text><text x=\"55\" y=\"185\" font-size=\"14\">O</text><path d=\"M90,175 C95,120 105,90 130,80 C180,60 240,95 320,105\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"120\" y=\"30\" font-size=\"13\">C: x>0, f(1)=0, peak then decay to 0</text></svg>",
+   "id": "mock-xhs16-math-xuanbi2-module1-7",
+   "no": "7",
+   "options": [
+    "A. 见图示数据",
+    "B. 见图示数据",
+    "C. 见图示数据",
+    "D. 见图示数据"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module1",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合一第7题",
+   "stem": "函数$f(x)=\\dfrac{\\ln x}{x+1}$的图象大致是（图示数据：定义域$x>0$，$f(1)=0$；A图象在$x<0$有定义且递增，B图象左端趋于正无穷，C图象当$x\\to0^+$时$f(x)\\to-\\infty$、先增后减并趋于$0$，D图象单调递增且过原点下方）",
+   "subject": "数学",
+   "tags": [
+    "函数图象",
+    "导数",
+    "极限趋势"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$f'(x)=\\dfrac1x+a$，极值点$x=-\\dfrac1a$须为正且小于$1$，得$a<-1$。",
+   "answer": "B",
+   "checkpointTags": [
+    "极值的概念与求法",
+    "函数的最大值与最小值",
+    "含参极值、最值问题"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module1-8",
+   "no": "8",
+   "options": [
+    "A. $(0,1)$",
+    "B. $(-\\infty,-1)$",
+    "C. $(-1,0)$",
+    "D. $(-\\infty,-1)\\cup(0,+\\infty)$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module1",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合一第8题",
+   "stem": "函数$f(x)=\\ln x+ax$有小于$1$的极值点，则实数$a$的取值范围是",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "极值点",
+    "参数范围"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "设切点横坐标为$t$，由$-6=f(t)+f'(t)(2-t)$得$t=0$或$t=3$，切线分别为$y=-3x$与$y+6=24(x-2)$。",
+   "answer": "AB",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "切线问题（在点处、过点、公切线）",
+    "基本初等函数的导数公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module1-9",
+   "no": "9",
+   "options": [
+    "A. $3x+y=0$",
+    "B. $24x-y-54=0$",
+    "C. $9x-y-24=0$",
+    "D. $12x-y-24=0$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module1",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合一第9题",
+   "stem": "过点$P(2,-6)$作曲线$f(x)=x^3-3x$的切线，则切线方程可能是",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "过点切线"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "$S_7=7a_4$，$a_1+3a_5=4a_4$，故$a_4=0$；$S_1=a_1=-3d$，$S_6=3(a_1+a_6)=-3d$。$d>0$时B不成立，$|a_3|=|a_5|$使D不成立。",
+   "answer": "AC",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差中项与等差数列的性质",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module1-10",
+   "no": "10",
+   "options": [
+    "A. $a_4=0$",
+    "B. $S_n$的最大值为$S_3$",
+    "C. $S_1=S_6$",
+    "D. $|a_3|<|a_5|$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module1",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合一第10题",
+   "stem": "记$S_n$为等差数列$\\{a_n\\}$的前$n$项和。若$a_1+3a_5=S_7$，则以下结论一定正确的是",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "前n项和"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "A由定义直接得；C中平方恒为$1$，差为$0$；D中平方子列为等差数列的子列。B要求$a_n^4$之差恒定，一般不成立。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "等差数列的判定与证明",
+    "数列的概念与通项公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module1-11",
+   "no": "11",
+   "options": [
+    "A. 若$\\{a_n\\}$是等方差数列，则$\\{a_n^2\\}$是等差数列",
+    "B. 若$\\{a_n\\}$是等方差数列，则$\\{a_n^2\\}$是等方差数列",
+    "C. $\\{(-1)^n\\}$是等方差数列",
+    "D. 若$\\{a_n\\}$是等方差数列，则$\\{a_{kn}\\}$（$k\\in\\mathbf N^*$，$k$为常数）也是等方差数列"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module1",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合一第11题",
+   "stem": "在数列$\\{a_n\\}$中，若$a_n^2-a_{n-1}^2=p$（$n\\ge2$，$n\\in\\mathbf N^*$，$p$为常数），则$\\{a_n\\}$称为“等方差数列”。下列对“等方差数列”的判断，其中正确的为",
+   "subject": "数学",
+   "tags": [
+    "数列新定义",
+    "等差数列判定"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "A中$f$递减，$M=f\\left(\\dfrac\\pi6\\right)=\\dfrac{3\\sqrt3}{\\pi}<\\sqrt3$；B中$f'>0$，$M=f\\left(\\dfrac\\pi3\\right)=\\dfrac{\\pi^2}{18}<\\dfrac{\\sqrt3}{3}$；C中$M$约为$0.56<\\dfrac{\\sqrt3}{2}$；D中$f$递增，$M=f\\left(\\dfrac\\pi3\\right)=\\dfrac{\\pi^3}{54}>\\dfrac12$。",
+   "answer": "AB",
+   "checkpointTags": [
+    "极值的概念与求法",
+    "函数的最大值与最小值",
+    "含参极值、最值问题"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module1-12",
+   "no": "12",
+   "options": [
+    "A. 当$a=-1$时，$M<\\sqrt3$",
+    "B. 当$a=2$时，$M<\\dfrac{\\sqrt3}{3}$",
+    "C. 当$a=1$时，$M>\\dfrac{\\sqrt3}{2}$",
+    "D. 当$a=3$时，$M<\\dfrac12$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module1",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合一第12题",
+   "stem": "设$f(x)=x^a\\cdot\\cos x$，$x\\in\\left[\\dfrac\\pi6,\\dfrac\\pi3\\right]$的最大值为$M$，则",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "闭区间最值",
+    "三角函数"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "$\\dfrac{S_n}{n}=a_1+\\dfrac{(n-1)d}{2}$，两式相减得$2d=-4$，$d=-2$，故$a_n=11-2n$。",
+   "answer": "$11-2n$",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差中项与等差数列的性质",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module1-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs16-math-xuanbi2-module1",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合一第13题",
+   "stem": "已知等差数列$\\{a_n\\}$的前$n$项和为$S_n$，$a_1=9$，$\\dfrac{S_9}{9}-\\dfrac{S_5}{5}=-4$，则$a_n=$______。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "前n项和"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "等差数列前$n$项和无常数项，$q=0$；$a_1=p-2$，$a_5=9p-2$，中项$5p-2=8$得$p=2$，故$p+q=2$。",
+   "answer": "$0$；$2$",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差中项与等差数列的性质",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module1-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs16-math-xuanbi2-module1",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合一第15题",
+   "stem": "已知等差数列$\\{a_n\\}$的前$n$项和为$S_n=pn^2-2n+q$（$p,q\\in\\mathbf R$，$n\\in\\mathbf N^*$），则$q=$______；若$a_1$与$a_5$的等差中项为$8$，则$p+q=$______。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "前n项和形式",
+    "等差中项"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "$x=1$时得$a+b=0$。记$g(x)=x^4-x^3+ax+b$，$x=1$为$g$与$(x^2-1)^2-g(x)$的最小值点，由$g'(1)=1+a=0$得$a=-1$，$b=1$，检验$g(x)=(x-1)^2(x^2+x+1)\\ge0$且差为$x(x-1)^2\\ge0$，故$ab=-1$。",
+   "answer": "$-1$",
+   "checkpointTags": [
+    "恒成立与能成立问题的导数处理初步",
+    "构造函数证明不等式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module1-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs16-math-xuanbi2-module1",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合一第16题",
+   "stem": "设$a,b\\in\\mathbf R$，若$x\\ge0$时恒有$0\\le x^4-x^3+ax+b\\le(x^2-1)^2$，则$ab$等于______。",
+   "subject": "数学",
+   "tags": [
+    "恒成立",
+    "因式分解",
+    "导数"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）$3a_2=21$，$a_2=7$。（2）设公差为$d$，则$7(49-d^2)=231$，得$d=\\pm4$，故$a_n=4n-1$或$a_n=11-4n$。",
+   "answer": "（1）$a_2=7$；（2）$a_n=4n-1$或$a_n=11-4n$",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差中项与等差数列的性质",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module1-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs16-math-xuanbi2-module1",
+   "province": "人教A版选择性必修第二册",
+   "score": 10,
+   "source": "小红书16批数学模块综合一第17题",
+   "stem": "在等差数列$\\{a_n\\}$中，已知$a_1+a_2+a_3=21$，$a_1a_2a_3=231$。（1）求该数列中$a_2$的值；（2）求该数列的通项公式$a_n$。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "通项"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）$y'=-\\dfrac1{x^2}$，在$x=-1$处斜率为$-1$，切线为$y+1=-(x+1)$。（2）设切点为$\\left(t,\\dfrac1t\\right)$，切线过$(4,0)$得$-\\dfrac1t=-\\dfrac{4-t}{t^2}$，解得$t=2$，切线为$x+4y-4=0$。",
+   "answer": "（1）$x+y+2=0$；（2）$x+4y-4=0$",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "切线问题（在点处、过点、公切线）",
+    "基本初等函数的导数公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module1-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs16-math-xuanbi2-module1",
+   "province": "人教A版选择性必修第二册",
+   "score": 12,
+   "source": "小红书16批数学模块综合一第18题",
+   "stem": "（1）求曲线$y=\\dfrac1x$在点$(-1,-1)$处的切线方程；（2）求经过点$(4,0)$且与曲线$y=\\dfrac1x$相切的直线方程。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "切线"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）由递推知$\\{a_n\\}$为等差数列，$a_3+a_4=2+5d=12$得$d=2$，故$a_n=2n-1$。（2）$\\dfrac1{a_na_{n+2}}=\\dfrac14\\left(\\dfrac1{2n-1}-\\dfrac1{2n+3}\\right)$，裂项求和得$\\dfrac14\\left(1+\\dfrac13-\\dfrac1{2n+1}-\\dfrac1{2n+3}\\right)$。",
+   "answer": "（1）$a_n=2n-1$；（2）$\\dfrac14\\left(\\dfrac43-\\dfrac1{2n+1}-\\dfrac1{2n+3}\\right)$",
+   "checkpointTags": [
+    "裂项相消法",
+    "等差数列的判定与证明"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module1-20",
+   "no": "20",
+   "options": [],
+   "paperId": "mock-xhs16-math-xuanbi2-module1",
+   "province": "人教A版选择性必修第二册",
+   "score": 12,
+   "source": "小红书16批数学模块综合一第20题",
+   "stem": "设数列$\\{a_n\\}$满足：$a_1=1$，且$2a_n=a_{n+1}+a_{n-1}$（$n\\ge2$），$a_3+a_4=12$。（1）求$\\{a_n\\}$的通项公式；（2）求数列$\\left\\{\\dfrac1{a_na_{n+2}}\\right\\}$的前$n$项和。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "裂项相消"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）$n\\ge2$时由已知得$\\dfrac1{a_{n+1}}-\\dfrac1{a_n}=2$，又$\\dfrac1{a_2}-\\dfrac1{a_1}=2$，故$\\left\\{\\dfrac1{a_n}\\right\\}$为等差数列，$\\dfrac1{a_n}=2n-1$。（2）$\\dfrac{3^n}{a_n}=(2n-1)3^n$，错位相减得$T_n=(n-1)3^{n+1}+3$。",
+   "answer": "（1）见解析；（2）$T_n=(n-1)3^{n+1}+3$",
+   "checkpointTags": [
+    "错位相减法",
+    "等差数列的判定与证明"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module1-21",
+   "no": "21",
+   "options": [],
+   "paperId": "mock-xhs16-math-xuanbi2-module1",
+   "province": "人教A版选择性必修第二册",
+   "score": 12,
+   "source": "小红书16批数学模块综合一第21题",
+   "stem": "已知数列$\\{a_n\\}$的前$n$项和为$S_n$，$a_1=1$，$a_2=\\dfrac13$，$\\dfrac{a_n}{a_{n+1}}=2a_n+1$（$n\\in\\mathbf N^*$且$n\\ge2$）。（1）证明：$\\left\\{\\dfrac1{a_n}\\right\\}$为等差数列；（2）求数列$\\left\\{\\dfrac{3^n}{a_n}\\right\\}$的前$n$项和$T_n$。",
+   "subject": "数学",
+   "tags": [
+    "倒数等差",
+    "错位相减"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "$f'(x)=e^x[-x^2+(a-2)x+a]$。（1）$a=2$时$f'(x)=e^x(2-x^2)$，符号分析得结论。（2）需$g(x)=-x^2+(a-2)x+a\\ge0$在$[-1,1]$恒成立；$g$为凹函数，$g(-1)=1>0$，故需$g(1)=2a-3\\ge0$，得$a\\ge\\dfrac32$。",
+   "answer": "（1）递增区间$(-\\sqrt2,\\sqrt2)$，递减区间$(-\\infty,-\\sqrt2)$与$(\\sqrt2,+\\infty)$；（2）$a\\ge\\dfrac32$",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "求函数的单调区间",
+    "由单调性求参数范围"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module1-22",
+   "no": "22",
+   "options": [],
+   "paperId": "mock-xhs16-math-xuanbi2-module1",
+   "province": "人教A版选择性必修第二册",
+   "score": 12,
+   "source": "小红书16批数学模块综合一第22题",
+   "stem": "已知$a\\in\\mathbf R$，函数$f(x)=(-x^2+ax)e^x$（$x\\in\\mathbf R$）。（1）当$a=2$时，求函数$f(x)$的单调区间；（2）若函数$f(x)$在$(-1,1)$上单调递增，求$a$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "单调性",
+    "参数范围"
+   ],
+   "type": "解答",
+   "year": 2025
+  }
+ ]
+}

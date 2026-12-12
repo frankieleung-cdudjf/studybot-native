@@ -1,0 +1,549 @@
+{
+ "answerNote": "有解析版第1页（1~8题答案），逐题复算一致；9~19题无印刷答案，独立求解。第6题原解析角记号笔误已在解析中明示。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs16-math-huazhong-g1-final",
+  "province": "湖北武汉华中师大一附中",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "$i^{2024}=1$，$z=\\dfrac{1}{1+i}=\\dfrac12(1-i)$，虚部为$-\\dfrac12$。原解析答案B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "共轭复数及其性质"
+   ],
+   "id": "mock-xhs16-math-huazhong-g1-final-1",
+   "no": "1",
+   "options": [
+    "A. $\\dfrac12$",
+    "B. $-\\dfrac12$",
+    "C. $\\dfrac{i}{2}$",
+    "D. $-\\dfrac{i}{2}$"
+   ],
+   "paperId": "mock-xhs16-math-huazhong-g1-final",
+   "province": "湖北武汉华中师大一附中",
+   "score": 5,
+   "source": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题第1题",
+   "stem": "已知复数$z$满足$(1+i)\\cdot z=i^{2024}$（$i$为虚数单位），则$z$的虚部为",
+   "subject": "数学",
+   "tags": [
+    "复数除法",
+    "虚部",
+    "i的幂"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "$C\\cap D=\\varnothing$但$C\\cup D\\ne\\Omega$（编号6不在其中），$C$与$D$不对立，C错误。原解析答案C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "互斥事件与对立事件",
+    "独立事件概率的计算"
+   ],
+   "id": "mock-xhs16-math-huazhong-g1-final-2",
+   "no": "2",
+   "options": [
+    "A. $A$与$B$互斥",
+    "B. $A$与$B$互为对立事件",
+    "C. $C$与$D$互为对立事件",
+    "D. $B$与$D$相互独立"
+   ],
+   "paperId": "mock-xhs16-math-huazhong-g1-final",
+   "province": "湖北武汉华中师大一附中",
+   "score": 5,
+   "source": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题第2题",
+   "stem": "某商场组织了一次幸运抽奖活动，袋中装有标号分别为1~8的8个大小形状相同的小球，现抽奖者从中抽取1个小球。事件$A=$“取出的小球编号为奇数”，事件$B=$“取出的小球编号为偶数”，事件$C=$“取出的小球编号小于6”，事件$D=$“取出的小球编号大于6”，则下列结论错误的是",
+   "subject": "数学",
+   "tags": [
+    "互斥事件",
+    "对立事件",
+    "独立事件"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "A中$m,n$可平行、相交或异面；B中$\\alpha,\\beta$可相交或平行；C中可能$m\\subset\\beta$；D由面面垂直性质得$l\\perp\\gamma$。原解析答案D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "直线与平面平行的判定定理",
+    "平面与平面垂直的判定与性质",
+    "空间中直线与直线的位置关系（异面直线）"
+   ],
+   "id": "mock-xhs16-math-huazhong-g1-final-3",
+   "no": "3",
+   "options": [
+    "A. 若$m\\parallel\\alpha,n\\parallel\\alpha$，则$m\\parallel n$",
+    "B. 若$m\\parallel\\alpha,m\\parallel\\beta$，则$\\alpha\\parallel\\beta$",
+    "C. 若$m\\parallel\\alpha,\\alpha\\parallel\\beta$，则$m\\parallel\\beta$",
+    "D. 若$\\alpha\\perp\\gamma,\\beta\\perp\\gamma,\\alpha\\cap\\beta=l$，则$l\\perp\\gamma$"
+   ],
+   "paperId": "mock-xhs16-math-huazhong-g1-final",
+   "province": "湖北武汉华中师大一附中",
+   "score": 5,
+   "source": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题第3题",
+   "stem": "已知$m,n$是不同的直线，$\\alpha,\\beta,\\gamma$是不同的平面，则下列结论正确的是",
+   "subject": "数学",
+   "tags": [
+    "线面平行",
+    "面面垂直",
+    "空间位置关系"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "对立事件为两人都未命中，概率$0.5\\times0.6=0.3$，所求$1-0.3=0.7$。原解析答案B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "独立事件概率的计算",
+    "互斥事件与对立事件"
+   ],
+   "id": "mock-xhs16-math-huazhong-g1-final-4",
+   "no": "4",
+   "options": [
+    "A. 0.6",
+    "B. 0.7",
+    "C. 0.8",
+    "D. 0.9"
+   ],
+   "paperId": "mock-xhs16-math-huazhong-g1-final",
+   "province": "湖北武汉华中师大一附中",
+   "score": 5,
+   "source": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题第4题",
+   "stem": "甲乙两人进行三分远投比赛，甲、乙每次投篮命中的概率分别为0.5和0.4，且两人之间互不影响。若两人分别投篮一次，则两人中至少一人命中的概率为",
+   "subject": "数学",
+   "tags": [
+    "独立事件",
+    "对立事件",
+    "投篮概率"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "由正弦定理化简得$\\sin A+\\cos A=1$，结合$A\\in(0,\\pi)$得$A=\\dfrac\\pi2$，充分性成立；若直角在$C$处，条件不一定成立，必要性不成立。故充分不必要。原解析答案A，复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "正弦定理",
+    "充分条件、必要条件与充要条件的概念",
+    "解三角形的综合计算（多小问递进）"
+   ],
+   "id": "mock-xhs16-math-huazhong-g1-final-5",
+   "no": "5",
+   "options": [
+    "A. 充分不必要条件",
+    "B. 必要不充分条件",
+    "C. 充要条件",
+    "D. 既不充分也不必要条件"
+   ],
+   "paperId": "mock-xhs16-math-huazhong-g1-final",
+   "province": "湖北武汉华中师大一附中",
+   "score": 5,
+   "source": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题第5题",
+   "stem": "在$\\triangle ABC$中，$a,b,c$为角$A,B,C$对应的边，则“$a\\cos C-a\\sin C=b-c$”是“$\\triangle ABC$为直角三角形”的",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "充分必要条件",
+    "直角三角形"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "下底半径2、上底半径1，圆台高$\\sqrt{BC^2-1}=\\sqrt{15}$。过$E$作$EH\\perp AB$，则$EH\\perp$平面$ABCD$，线面角为$\\angle ECH$。由$AE=\\sqrt3BE$及$AB=4$得$EH=\\sqrt3$，$CH=\\sqrt{15}$，正切$\\dfrac{\\sqrt3}{\\sqrt{15}}=\\dfrac{\\sqrt5}{5}$。原解析答案D，复算一致（原解析中$\\angle EDH$系笔误，应为$\\angle ECH$）。",
+   "answer": "D",
+   "checkpointTags": [
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "直线与平面垂直的判定与性质",
+    "柱、锥、台的表面积与体积"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">圆台OO1轴截面等腰梯形ABCD, E在下底圆周, AE=sqrt3 BE</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"120\" y=\"80\" width=\"400\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"128\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">D-C上底 A-B下底 E下底圆周</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">圆台OO1轴截面等腰梯形ABCD, E在下底圆周, AE=sqrt3 BE</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"120\" y=\"80\" width=\"400\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"128\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">D-C上底 A-B下底 E下底圆周</text></svg>",
+   "id": "mock-xhs16-math-huazhong-g1-final-6",
+   "no": "6",
+   "options": [
+    "A. 2",
+    "B. $\\dfrac12$",
+    "C. $\\sqrt5$",
+    "D. $\\dfrac{\\sqrt5}{5}$"
+   ],
+   "paperId": "mock-xhs16-math-huazhong-g1-final",
+   "province": "湖北武汉华中师大一附中",
+   "score": 5,
+   "source": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题第6题",
+   "stem": "如图，圆台$OO_1$的轴截面是等腰梯形$ABCD$，$AB=BC=2CD=4$，$E$为下底面$\\odot O$上的一点，且$AE=\\sqrt3BE$，则直线$CE$与平面$ABCD$所成角的正切值为（图：$D,C$为上底直径端点，$A,B$为下底直径端点，$E$在下底圆周上）",
+   "subject": "数学",
+   "tags": [
+    "圆台",
+    "线面角",
+    "轴截面"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "和为15,16,17,18的情况数分别为10,6,3,1，共20种，总情况216种，概率$\\dfrac{20}{216}=\\dfrac5{54}$。原解析答案B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "古典概型的特征与计算公式",
+    "古典概型的常见模型（摸球、骰子、抽取）"
+   ],
+   "id": "mock-xhs16-math-huazhong-g1-final-7",
+   "no": "7",
+   "options": [
+    "A. $\\dfrac{17}{216}$",
+    "B. $\\dfrac5{54}$",
+    "C. $\\dfrac4{27}$",
+    "D. $\\dfrac{35}{216}$"
+   ],
+   "paperId": "mock-xhs16-math-huazhong-g1-final",
+   "province": "湖北武汉华中师大一附中",
+   "score": 5,
+   "source": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题第7题",
+   "stem": "掷一枚质地均匀的骰子3次，则三个点数之和大于14的概率为",
+   "subject": "数学",
+   "tags": [
+    "古典概型",
+    "骰子点数和",
+    "枚举"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "以$C$为原点建系得$\\lambda=1+\\sqrt3\\cos\\theta-\\sin\\theta$，$\\mu=1-\\sin\\theta$，$\\lambda+\\mu=2+\\sqrt3\\cos\\theta-2\\sin\\theta=2+\\sqrt7\\cos(\\theta+\\varphi)\\le2+\\sqrt7$。原解析答案C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "平面向量基本定理与基底",
+    "向量的坐标表示与坐标运算",
+    "平面向量综合问题（几何图形中的向量表示与最值）"
+   ],
+   "id": "mock-xhs16-math-huazhong-g1-final-8",
+   "no": "8",
+   "options": [
+    "A. $2+\\sqrt3$",
+    "B. $\\sqrt7+\\sqrt3$",
+    "C. $2+\\sqrt7$",
+    "D. $2+\\dfrac{\\sqrt{21}}7$"
+   ],
+   "paperId": "mock-xhs16-math-huazhong-g1-final",
+   "province": "湖北武汉华中师大一附中",
+   "score": 5,
+   "source": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题第8题",
+   "stem": "在平行四边形$ABCD$中，$\\angle BAD=\\dfrac{2\\pi}{3}$，$AB=1$，$AD=2$。$P$是以$C$为圆心，$\\sqrt3$为半径的圆上一动点，且$\\overrightarrow{AP}=\\lambda\\overrightarrow{AB}+\\mu\\overrightarrow{AD}$，则$\\lambda+\\mu$的最大值为",
+   "subject": "数学",
+   "tags": [
+    "平面向量基本定理",
+    "动点最值",
+    "辅助角公式"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "A：如3,3,3,3,4,5,6中位数3极差3，可能；B：平均数2总和14，第80百分位数为第6个数4，则后两数至少4、4且其余至少1，总和至少13，若出现6总和至少15，不可能；C：平均数3总和21，中位数4，若出现6则排序后四数至少4,5,6,6，前三数至少1,2,3，总和至少27，不可能；D：方差1则离差平方和7，出现6时$(6-3)^2=9>7$，不可能。故选A。无印刷答案，自行求解。",
+   "answer": "A",
+   "checkpointTags": [
+    "众数、中位数、平均数",
+    "百分位数的概念与求法",
+    "极差、方差与标准差"
+   ],
+   "id": "mock-xhs16-math-huazhong-g1-final-9",
+   "no": "9",
+   "options": [
+    "A. 中位数为3，极差为3",
+    "B. 平均数为2，第80百分位数为4",
+    "C. 平均数为3，中位数为4",
+    "D. 平均数为3，方差为1"
+   ],
+   "paperId": "mock-xhs16-math-huazhong-g1-final",
+   "province": "湖北武汉华中师大一附中",
+   "score": 6,
+   "source": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题第9题",
+   "stem": "四名同学各掷骰子7次，分别记录每次骰子出现的点数，根据四名同学的统计结果，判断可能出现了点数6的是",
+   "subject": "数学",
+   "tags": [
+    "中位数",
+    "百分位数",
+    "方差"
+   ],
+   "type": "多选题",
+   "year": 2024
+  },
+  {
+   "analysis": "A：$i\\cdot2+(1+i)(2+i)=1+5i$；B：$|\\vec a|^2=|z_1|^2+|z_2|^2=0$得$z_1=z_2=0$；C：$\\vec a\\cdot\\vec b=\\overline{\\vec b\\cdot\\vec a}$，一般不相等；D：由定义可验证分配律成立。无印刷答案，自行求解。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "共轭复数及其性质",
+    "向量的数量积的概念与几何意义",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-xhs16-math-huazhong-g1-final-10",
+   "no": "10",
+   "options": [
+    "A. 若$\\vec a=(i,1+i)$，$\\vec b=(2,2-i)$，则$\\vec a\\cdot\\vec b=1+5i$",
+    "B. 若$|\\vec a|=0$，则$\\vec a=(0,0)$",
+    "C. $\\vec a\\cdot\\vec b=\\vec b\\cdot\\vec a$",
+    "D. $\\vec a\\cdot(\\vec b+\\vec c)=\\vec a\\cdot\\vec b+\\vec a\\cdot\\vec c$"
+   ],
+   "paperId": "mock-xhs16-math-huazhong-g1-final",
+   "province": "湖北武汉华中师大一附中",
+   "score": 6,
+   "source": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题第10题",
+   "stem": "在平面直角坐标系中，可以用有序实数对表示向量。类似的，可以把有序复数对$(z_1,z_2)(z_1,z_2\\in\\mathbb{C})$看作一个向量，记$\\vec a=(z_1,z_2)$，则称$\\vec a$为复向量。类比平面向量的相关运算法则，对于$\\vec a=(z_1,z_2)$，$\\vec b=(z_3,z_4)$，$z_1,z_2,z_3,z_4\\in\\mathbb{C}$，规定如下运算法则：①$\\vec a+\\vec b=(z_1+z_3,z_2+z_4)$；②$\\vec a-\\vec b=(z_1-z_3,z_2-z_4)$；③$\\vec a\\cdot\\vec b=z_1\\overline{z_3}+z_2\\overline{z_4}$；④$|\\vec a|=\\sqrt{\\vec a\\cdot\\vec a}$。则下列结论正确的是",
+   "subject": "数学",
+   "tags": [
+    "复向量",
+    "共轭复数",
+    "数量积类比"
+   ],
+   "type": "多选题",
+   "year": 2024
+  },
+  {
+   "analysis": "建系$A(0,0,0),B(2,0,0),C(2,1,0),D(0,1,0)$，折起后$F(-\\cos\\varphi,0,\\sin\\varphi),E(-2\\cos\\varphi,1,2\\sin\\varphi)$。$\\overrightarrow{AC}$与平面$BEF$法向量数量积为0，A对；$|BE|^2=9+8\\cos\\varphi$单调减小，$BE$与$AD$所成角单调减小，B错；体积在$\\varphi=90^\\circ$时最大为$\\dfrac53$，C对；平面$BCE$与$BEF$法向量数量积恒正（非退化时），不可能垂直，D对。无印刷答案，自行求解。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "直线与平面平行的判定定理",
+    "平面与平面垂直的判定与性质",
+    "柱、锥、台的表面积与体积"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">直角梯形BCEF沿AD折起四边形ADEF</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"60\" y=\"90\" width=\"220\" height=\"90\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"68\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">展开: E D C / F A B</text><rect x=\"360\" y=\"90\" width=\"220\" height=\"90\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"368\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">折起: E在上方</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">直角梯形BCEF沿AD折起四边形ADEF</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"60\" y=\"90\" width=\"220\" height=\"90\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"68\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">展开: E D C / F A B</text><rect x=\"360\" y=\"90\" width=\"220\" height=\"90\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"368\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">折起: E在上方</text></svg>",
+   "id": "mock-xhs16-math-huazhong-g1-final-11",
+   "no": "11",
+   "options": [
+    "A. $AC\\parallel$平面$BEF$",
+    "B. $BE$与$AD$所成的角先变大后变小",
+    "C. 几何体$EFABCD$体积有最大值$\\dfrac53$",
+    "D. 平面$BCE$与平面$BEF$不可能垂直"
+   ],
+   "paperId": "mock-xhs16-math-huazhong-g1-final",
+   "province": "湖北武汉华中师大一附中",
+   "score": 6,
+   "source": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题第11题",
+   "stem": "如图所示，在直角梯形$BCEF$中，$\\angle CBF=\\angle BCE=90^\\circ$，$A,D$分别是$BF,CE$上的点，且$AD\\parallel BC$，$AB=ED=2BC=2AF=2$，将四边形$ADEF$沿$AD$向上折起，连接$BE,BF,CE$。在折起的过程中，下列结论正确的是（左图为展开直角梯形，右图为折起后的几何体）",
+   "subject": "数学",
+   "tags": [
+    "折叠问题",
+    "线面平行",
+    "体积最值",
+    "面面垂直"
+   ],
+   "type": "多选题",
+   "year": 2024
+  },
+  {
+   "analysis": "设底半径$r$、母线$l$，表面积$\\pi r^2+\\pi rl=3\\pi r^2$得$l=2r$，高$\\sqrt3r$，体积$\\dfrac13\\pi r^2\\cdot\\sqrt3r=3\\pi$得$r=\\sqrt3$，母线$2\\sqrt3$。无印刷答案，自行求解。",
+   "answer": "$2\\sqrt3$",
+   "checkpointTags": [
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "柱、锥、台的表面积与体积"
+   ],
+   "id": "mock-xhs16-math-huazhong-g1-final-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs16-math-huazhong-g1-final",
+   "province": "湖北武汉华中师大一附中",
+   "score": 5,
+   "source": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题第12题",
+   "stem": "已知圆锥体积为$3\\pi$，表面积是底面积的3倍，则该圆锥的母线长为____。",
+   "subject": "数学",
+   "tags": [
+    "圆锥体积",
+    "圆锥表面积",
+    "母线长"
+   ],
+   "type": "填空题",
+   "year": 2024
+  },
+  {
+   "analysis": "投影向量为$\\dfrac{\\vec a\\cdot\\vec b}{|\\vec b|^2}\\vec b=-\\dfrac16\\vec b$，故$\\vec a\\cdot\\vec b=-\\dfrac16\\times9=-\\dfrac32$。无印刷答案，自行求解。",
+   "answer": "$-\\dfrac32$",
+   "checkpointTags": [
+    "数量积判定垂直与求投影",
+    "向量的数量积的概念与几何意义"
+   ],
+   "id": "mock-xhs16-math-huazhong-g1-final-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs16-math-huazhong-g1-final",
+   "province": "湖北武汉华中师大一附中",
+   "score": 5,
+   "source": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题第13题",
+   "stem": "已知平面向量$\\vec a,\\vec b$，$|\\vec b|=3$，向量$\\vec a$在向量$\\vec b$上的投影向量为$-\\dfrac16\\vec b$，则$\\vec a\\cdot\\vec b=$____。",
+   "subject": "数学",
+   "tags": [
+    "投影向量",
+    "数量积",
+    "向量模"
+   ],
+   "type": "填空题",
+   "year": 2024
+  },
+  {
+   "analysis": "建系$B(-2,0,0),C(2,0,0),D(0,0,0),A(0,2\\sqrt3,0),E(2,0,t)$。外接球球心$(-1,\\sqrt3,z_0)$，由$E$在球面上得$z_0=\\dfrac{8+t^2}{2t}\\ge2\\sqrt2$，半径平方$4+z_0^2\\ge12$，表面积最小$4\\pi\\times12=48\\pi$。无印刷答案，自行求解。",
+   "answer": "$48\\pi$",
+   "checkpointTags": [
+    "外接球与内切球问题",
+    "柱、锥、台的表面积与体积"
+   ],
+   "id": "mock-xhs16-math-huazhong-g1-final-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs16-math-huazhong-g1-final",
+   "province": "湖北武汉华中师大一附中",
+   "score": 5,
+   "source": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题第14题",
+   "stem": "在正三棱柱$ABC-A_1B_1C_1$中，$AB=AA_1=4$，$E$为线段$CC_1$上动点，$D$为$BC$边中点，则三棱锥$A-BDE$外接球表面积的最小值为____。",
+   "subject": "数学",
+   "tags": [
+    "正三棱柱",
+    "外接球",
+    "最值"
+   ],
+   "type": "填空题",
+   "year": 2024
+  },
+  {
+   "analysis": "（1）由频率和为1得$x=0.030$。各组频率0.05,0.10,0.15,0.30,0.40，累计至80分为0.30，第40百分位数在80~90组：$80+\\dfrac{0.40-0.30}{0.30}\\times10\\approx83.3$。平均数$55\\times0.05+65\\times0.10+75\\times0.15+85\\times0.30+95\\times0.40=84$。（2）三层频率比1:2:3，抽取1,2,3人，及格者5人，两人都在及格概率$\\dfrac{\\binom52}{\\binom62}=\\dfrac23$。无印刷答案，自行求解。",
+   "answer": "（1）第40百分位数约83.3分，平均数84分；（2）$\\dfrac23$。",
+   "checkpointTags": [
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "百分位数的概念与求法",
+    "分层抽样的样本量分配与总体估计"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">频率分布直方图: 50-60:0.005 60-70:0.010 70-80:0.015 80-90:x 90-100:0.040</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"60\" y=\"90\" width=\"520\" height=\"90\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"68\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">横轴成绩 纵轴频率/组距</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">频率分布直方图: 50-60:0.005 60-70:0.010 70-80:0.015 80-90:x 90-100:0.040</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"60\" y=\"90\" width=\"520\" height=\"90\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"68\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">横轴成绩 纵轴频率/组距</text></svg>",
+   "id": "mock-xhs16-math-huazhong-g1-final-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs16-math-huazhong-g1-final",
+   "province": "湖北武汉华中师大一附中",
+   "score": 13,
+   "source": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题第15题",
+   "stem": "某市举办了党史知识竞赛，从中随机抽取部分参赛选手，统计成绩后对统计数据整理得到如图所示的频率分布直方图（成绩50~60频率/组距0.005，60~70为0.010，70~80为0.015，80~90为$x$，90~100为0.040）。（1）试估计全市参赛者成绩的第40百分位数（保留小数点后一位）和平均数（单位：分）；（2）若用按比例分配的分层随机抽样的方法从$[50,60),[60,70),[70,80)$三层中抽取一个容量为6的样本，再从这6人中随机抽取两人。求抽取的两人都在及格（大于等于60分为及格）的概率。",
+   "subject": "数学",
+   "tags": [
+    "频率分布直方图",
+    "百分位数",
+    "分层抽样",
+    "古典概型"
+   ],
+   "type": "解答题",
+   "year": 2024
+  },
+  {
+   "analysis": "建系$D(0,0,0),C(2,0,0),A(0,1,0),B(1,1,0),P(0,0,\\sqrt2),E(2,0,\\sqrt2),F(0,\\dfrac12,\\dfrac{\\sqrt2}2)$。（1）$\\overrightarrow{AC}=(2,-1,0)=\\overrightarrow{DE}-2\\overrightarrow{DF}$，故$AC\\parallel$平面$DEF$。（2）平面$BCP$方程$\\sqrt2x+\\sqrt2y+2z-2\\sqrt2=0$，代入$F$得距离$\\dfrac{\\dfrac{\\sqrt2}{2}}{2\\sqrt2}=\\dfrac14$。无印刷答案，自行求解。",
+   "answer": "（1）证明见解析；（2）$\\dfrac14$。",
+   "checkpointTags": [
+    "直线与平面平行的判定定理",
+    "点到平面的距离",
+    "向量的坐标表示与坐标运算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">PD垂直梯形ABCD, PDCE矩形, F为PA中点</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"120\" y=\"80\" width=\"400\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"128\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">P-E上, A-B-C-D下, F在PA上</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">PD垂直梯形ABCD, PDCE矩形, F为PA中点</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"120\" y=\"80\" width=\"400\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"128\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">P-E上, A-B-C-D下, F在PA上</text></svg>",
+   "id": "mock-xhs16-math-huazhong-g1-final-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs16-math-huazhong-g1-final",
+   "province": "湖北武汉华中师大一附中",
+   "score": 15,
+   "source": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题第16题",
+   "stem": "如图，四边形$PDCE$为矩形，直线$PD$垂直于梯形$ABCD$所在的平面。$\\angle ADC=\\angle BAD=90^\\circ$，$F$是线段$PA$的中点，$PD=\\sqrt2$，$AB=AD=\\dfrac12CD=1$。（1）求证：$AC\\parallel$平面$DEF$；（2）求点$F$到平面$BCP$的距离。",
+   "subject": "数学",
+   "tags": [
+    "线面平行",
+    "点到平面距离",
+    "坐标法"
+   ],
+   "type": "解答题",
+   "year": 2024
+  },
+  {
+   "analysis": "（1）用正弦定理与$S=\\dfrac12ab\\sin C$化简得$\\sin^2B+\\sin^2C-\\sin^2A=\\sin B\\sin C$，即$b^2+c^2-a^2=bc$，$\\cos A=\\dfrac12$，$A=\\dfrac\\pi3$。（2）$a=2$时由余弦定理$b+c\\le4$（$b=c=2$时取等），面积最大$\\sqrt3$，内切圆半径$r=\\dfrac{2S}{a+b+c}\\le\\dfrac{2\\sqrt3}{6}=\\dfrac{\\sqrt3}{3}$。无印刷答案，自行求解。",
+   "answer": "（1）$A=\\dfrac\\pi3$；（2）最大值$\\dfrac{\\sqrt3}{3}$。",
+   "checkpointTags": [
+    "正弦定理",
+    "余弦定理及其推论",
+    "解三角形中的范围与最值问题"
+   ],
+   "id": "mock-xhs16-math-huazhong-g1-final-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs16-math-huazhong-g1-final",
+   "province": "湖北武汉华中师大一附中",
+   "score": 15,
+   "source": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题第17题",
+   "stem": "在$\\triangle ABC$中，$a,b,c$为角$A,B,C$对应的边，$S$为$\\triangle ABC$的面积。且$ab\\sin B-a^2\\sin A=2S\\left(1-\\dfrac{\\sin C}{\\sin B}\\right)$。（1）求$A$；（2）若$a=2$，求$\\triangle ABC$内切圆半径的最大值。",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "余弦定理",
+    "内切圆半径最值"
+   ],
+   "type": "解答题",
+   "year": 2024
+  },
+  {
+   "analysis": "建系$D(0,0,0),A(2,0,0),C(-2,0,0),B(0,2\\sqrt3,0),C_1(0,0,2\\sqrt3),A_1(4,0,2\\sqrt3),B_1(2,2\\sqrt3,2\\sqrt3),E(-1,0,\\sqrt3)$。（1）$\\overrightarrow{A_1C}=(-6,0,-2\\sqrt3)$与$\\overrightarrow{BD},\\overrightarrow{DE}$数量积均为0，故$A_1C\\perp$平面$BDE$。（2）①$G(1,\\sqrt3,2\\sqrt3)$，平面$GBD$方程$z=2\\sqrt3x$，与$A_1C_1$交于$H(1,0,2\\sqrt3)$，截面$BDHG$为梯形，两底$2\\sqrt3,\\sqrt3$，高$\\sqrt{13}$，面积$\\dfrac{3\\sqrt{39}}2$。②二面角沿$BD$，投影方向$DE$与$DG$在$xz$平面内夹角随$\\lambda\\in(0,1)$在$\\left(\\dfrac\\pi6,\\dfrac\\pi3\\right)$内变化。无印刷答案，自行求解。",
+   "answer": "（1）证明见解析；（2）①截面为四边形$BDHG$（$H$为$A_1C_1$上一点），面积$\\dfrac{3\\sqrt{39}}2$；②$\\left(\\dfrac\\pi6,\\dfrac\\pi3\\right)$。",
+   "checkpointTags": [
+    "直线与平面垂直的判定与性质",
+    "截面问题（作截面与截面计算）",
+    "二面角的向量求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">三棱柱ABC-A1B1C1, D AC中点, E CC1中点, C1射影为D</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"120\" y=\"80\" width=\"400\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"128\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">底面等边三角形边长4 CC1=4</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">三棱柱ABC-A1B1C1, D AC中点, E CC1中点, C1射影为D</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"120\" y=\"80\" width=\"400\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"128\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">底面等边三角形边长4 CC1=4</text></svg>",
+   "id": "mock-xhs16-math-huazhong-g1-final-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs16-math-huazhong-g1-final",
+   "province": "湖北武汉华中师大一附中",
+   "score": 17,
+   "source": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题第18题",
+   "stem": "如图，在三棱柱$ABC-A_1B_1C_1$中，底面是边长为4的等边三角形，$CC_1=4$，$D,E$分别是线段$AC,CC_1$的中点，点$C_1$在平面$ABC$内的射影为点$D$。（1）求证：$A_1C\\perp$平面$BDE$；（2）设$G$为棱$B_1C_1$上一点，$C_1G=\\lambda C_1B_1$，$\\lambda\\in(0,1)$。①若$\\lambda=\\dfrac12$，请在图中作出三棱柱$ABC-A_1B_1C_1$过$G,B,D$三点的截面，并求该截面的面积；②求二面角$G-BD-E$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "线面垂直",
+    "截面面积",
+    "二面角范围"
+   ],
+   "type": "解答题",
+   "year": 2024
+  },
+  {
+   "analysis": "（1）$\\vec m\\cdot\\vec n-\\vec m\\cdot\\vec m=1+x-2x^2>0$，解得$-\\dfrac12<x<1$。（2）设$P_i=(x_i,y_i)$，条件化为$(n-1)x_i-(n-1)^2>0$，即$x_i=n$。路径首次到达$x=n$时纵坐标为$k$，则满足条件的$P_i$有$n-k+1$个，至少$n$个当且仅当$k\\le1$。①$n=3$总路径$\\binom63=20$，$k=0$有1条，$k=1$有3条，$P(T)=\\dfrac4{20}=\\dfrac15$。②一般地有利路径$n+1$条，$P(T)=\\dfrac{n+1}{\\binom{2n}{n}}$。下证$\\binom{2n}{n}\\ge(n+1)2^{n-1}$：$n=2$时等号成立，归纳递推时左端倍率$\\dfrac{2(2n+1)}{n+1}$大于右端倍率$\\dfrac{2(n+2)}{n+1}$，故成立。无印刷答案，自行求解。",
+   "answer": "（1）$x\\in\\left(-\\dfrac12,1\\right)$；（2）①$\\dfrac15$；②证明见解析。",
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "向量的坐标表示与坐标运算",
+    "古典概型的特征与计算公式"
+   ],
+   "id": "mock-xhs16-math-huazhong-g1-final-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs16-math-huazhong-g1-final",
+   "province": "湖北武汉华中师大一附中",
+   "score": 17,
+   "source": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题第19题",
+   "stem": "对于两个平面向量$\\vec a,\\vec b$，如果有$\\vec a\\cdot\\vec b-\\vec a\\cdot\\vec a>0$，则称向量$\\vec a$是向量$\\vec b$的“迷你向量”。（1）若$\\vec m=(1,x),\\vec n=(2,1-x)$，$\\vec m$是$\\vec n$的“迷你向量”，求实数$x$的取值范围；（2）一只蚂蚁从坐标原点$O(0,0)$沿最短路径爬行到点$N(n,n)$处（$n\\in\\mathbb{N}$且$n\\ge2$）。蚂蚁每次只能沿平行或垂直于坐标轴的方向爬行一个单位长度，爬完第$i$次后停留的位置记为$P_i(1\\le i\\le2n)$，设$M(n-1,0)$。记事件$T=$“蚂蚁经过的路径中至少有$n$个$P_i$使得$\\overrightarrow{OM}$是$\\overrightarrow{OP_i}$的迷你向量”。（假设蚂蚁选择每条路径都是等可能的）①当$n=3$时，求$P(T)$；②证明：$P(T)\\le\\dfrac1{2^{n-1}}$。",
+   "subject": "数学",
+   "tags": [
+    "迷你向量",
+    "数量积不等式",
+    "路径计数",
+    "概率证明"
+   ],
+   "type": "解答题",
+   "year": 2024
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "answerNote": "原图3页仅含第1至20题，第21、22题不在本批前35张范围内，跳过未入库、不编造；全卷无参考答案，20题均为独立求解。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs16-math-xuanbi2-ch4-shulie",
+  "province": "人教A版选择性必修第二册",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "$\\dfrac{S_6}{S_3}=1+q^3=9$，得$q=2$，故$a_1=\\dfrac{a_2}{q}=\\dfrac12$。",
+   "answer": "A",
+   "checkpointTags": [
+    "等比数列的定义与通项公式",
+    "等比中项与等比数列的性质",
+    "等比数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-ch4-shulie-4",
+   "no": "4",
+   "options": [
+    "A. $\\dfrac12$",
+    "B. $\\dfrac{\\sqrt2}{2}$",
+    "C. $\\sqrt2$",
+    "D. $2$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-ch4-shulie",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学数列章第4题",
+   "stem": "已知等比数列$\\{a_n\\}$的前$n$项和为$S_n$，且$9S_3=S_6$，$a_2=1$，则$a_1=$",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "前n项和",
+    "公比"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "通项为$2n+\\dfrac1{2^n}$，分组求和得$n(n+1)+1-\\dfrac1{2^n}=n^2+n+1-\\dfrac1{2^n}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "公式法与分组求和",
+    "裂项相消法",
+    "错位相减法"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-ch4-shulie-6",
+   "no": "6",
+   "options": [
+    "A. $n^2+n+1-\\dfrac1{2^n}$",
+    "B. $n^2+n-\\dfrac1{2^n}$",
+    "C. $n^2+1-\\dfrac1{2^{n-1}}$",
+    "D. $n^2+n+2-\\dfrac1{2^{n-1}}$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-ch4-shulie",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学数列章第6题",
+   "stem": "已知数列$2\\dfrac12$，$4\\dfrac14$，$6\\dfrac18$，$8\\dfrac1{16}$，$\\cdots$，则其前$n$项和$S_n$为",
+   "subject": "数学",
+   "tags": [
+    "分组求和",
+    "等差等比混合"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$n$只取正偶数，相邻的下一个偶数是$k+2$。",
+   "answer": "B",
+   "checkpointTags": [
+    "数学归纳法 *",
+    "数列综合大题的结构"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-ch4-shulie-8",
+   "no": "8",
+   "options": [
+    "A. $n=k+1$时等式成立",
+    "B. $n=k+2$时等式成立",
+    "C. $n=2k+2$时等式成立",
+    "D. $n=2(k+2)$时等式成立"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-ch4-shulie",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学数列章第8题",
+   "stem": "已知$n$为正偶数，用数学归纳法证明$1-\\dfrac12+\\dfrac13-\\dfrac14+\\cdots+\\dfrac1{n-1}-\\dfrac1n=2\\left(\\dfrac1{n+2}+\\dfrac1{n+4}+\\cdots+\\dfrac1{2n}\\right)$时，若已假设$n=k$（$k\\ge2$且$k$为偶数）时等式成立，则还需要再证",
+   "subject": "数学",
+   "tags": [
+    "数学归纳法",
+    "正偶数"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$\\dfrac{a_n}{b_n}=\\dfrac{S_{2n-1}}{T_{2n-1}}=\\dfrac{3(n+6)}{n+1}=3\\left(1+\\dfrac5{n+1}\\right)$，故$n+1$为$15$的正约数且大于$1$，得$n=2,4,14$。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差中项与等差数列的性质",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-ch4-shulie-11",
+   "no": "11",
+   "options": [
+    "A. $2$",
+    "B. $3$",
+    "C. $4$",
+    "D. $14$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-ch4-shulie",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学数列章第11题",
+   "stem": "已知两个等差数列$\\{a_n\\}$和$\\{b_n\\}$的前$n$项和分别为$S_n$和$T_n$，且$\\dfrac{S_n}{T_n}=\\dfrac{3n+39}{n+3}$，则使得$\\dfrac{a_n}{b_n}$为整数的正整数$n$的值为",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "前n项和比",
+    "整数条件"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "依次计算$a_1=2$，$a_2=\\dfrac32$，$a_3=2$，$a_4=\\dfrac74$，$a_5=\\dfrac65$，$a_6=\\dfrac12$，$a_7=\\dfrac27$，$a_8=\\dfrac98$。谷值点有$2$与$7$，故$3$与$5$不能。",
+   "answer": "AD",
+   "checkpointTags": [
+    "数列的单调性",
+    "数列的周期性与最值"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-ch4-shulie-12",
+   "no": "12",
+   "options": [
+    "A. $3$",
+    "B. $2$",
+    "C. $7$",
+    "D. $5$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-ch4-shulie",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学数列章第12题",
+   "stem": "对于数列$\\{a_n\\}$，若存在正整数$k$（$k\\ge2$），使得$a_k<a_{k-1}$，$a_k<a_{k+1}$，则称$a_k$是数列$\\{a_n\\}$的“谷值”，$k$是数列$\\{a_n\\}$的“谷值点”。在数列$\\{a_n\\}$中，若$a_n=\\left|n+\\dfrac9n-8\\right|$，下面不能作为数列$\\{a_n\\}$的“谷值点”的是",
+   "subject": "数学",
+   "tags": [
+    "数列新定义",
+    "谷值点",
+    "逐项计算"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "两边同除$a_na_{n+1}$得$b_{n+1}-b_n=3$，$\\{b_n\\}$为等差数列；$9b_5=90$得$b_5=10$，$b_4=7$，$b_6=13$，乘积为$91$。",
+   "answer": "$10$；$91$",
+   "checkpointTags": [
+    "由递推关系求通项（构造等差、等比）",
+    "等差数列的定义与通项公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-ch4-shulie-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs16-math-xuanbi2-ch4-shulie",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学数列章第15题",
+   "stem": "已知数列$\\{a_n\\}$满足$a_n-a_{n+1}=3a_na_{n+1}$（$n\\in\\mathbf N^*$），数列$\\{b_n\\}$满足$b_n=\\dfrac1{a_n}$，且$b_1+b_2+\\cdots+b_9=90$，则$b_5=$______，$b_4b_6=$______。",
+   "subject": "数学",
+   "tags": [
+    "递推变形",
+    "倒数数列",
+    "等差数列"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "$n=1$时$a_1=5a_1-3$，得$a_1=\\dfrac34$。$n\\ge1$时$a_{n+1}-a_n=5a_{n+1}$，即$a_{n+1}=-\\dfrac14a_n$，故$\\{a_n\\}$是首项$\\dfrac34$、公比$-\\dfrac14$的等比数列，$a_n=\\dfrac34\\left(-\\dfrac14\\right)^{n-1}$。",
+   "answer": "$a_n=\\dfrac34\\left(-\\dfrac14\\right)^{n-1}$",
+   "checkpointTags": [
+    "数列的概念与通项公式",
+    "由递推公式求通项（累加、累乘、构造）初步",
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
+    "等比数列的定义与通项公式",
+    "等比中项与等比数列的性质",
+    "等比数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-ch4-shulie-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs16-math-xuanbi2-ch4-shulie",
+   "province": "人教A版选择性必修第二册",
+   "score": 10,
+   "source": "小红书16批数学数列章第17题",
+   "stem": "数列$\\{a_n\\}$的前$n$项和为$S_n$，已知$a_n=5S_n-3$（$n\\in\\mathbf N^*$），求数列$\\{a_n\\}$的通项公式。",
+   "subject": "数学",
+   "tags": [
+    "Sn与an关系",
+    "等比数列"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）令$c_n=\\dfrac1{a_n}$，则$\\{c_n\\}$为等差数列，$c_3=5$且$c_5=3c_2$。设公差为$d$，$5+2d=3(5-d)$得$d=2$，$c_1=1$，故$a_n=\\dfrac1{2n-1}$。（2）$b_n=\\dfrac3{(2n-1)(2n+1)}=\\dfrac32\\left(\\dfrac1{2n-1}-\\dfrac1{2n+1}\\right)$，裂项求和得$S_n=\\dfrac32\\left(1-\\dfrac1{2n+1}\\right)=\\dfrac{3n}{2n+1}$。",
+   "answer": "（1）$a_n=\\dfrac1{2n-1}$；（2）$S_n=\\dfrac{3n}{2n+1}$",
+   "checkpointTags": [
+    "裂项相消法",
+    "等差数列的判定与证明"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-ch4-shulie-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs16-math-xuanbi2-ch4-shulie",
+   "province": "人教A版选择性必修第二册",
+   "score": 12,
+   "source": "小红书16批数学数列章第19题",
+   "stem": "已知数列$\\{a_n\\}$满足$\\dfrac2{a_{n+1}}=\\dfrac1{a_n}+\\dfrac1{a_{n+2}}$（$n\\in\\mathbf N^*$），且$a_3=\\dfrac15$，$a_2=3a_5$。（1）求$\\{a_n\\}$的通项公式；（2）若$b_n=3a_na_{n+1}$（$n\\in\\mathbf N^*$），求数列$\\{b_n\\}$的前$n$项和$S_n$。",
+   "subject": "数学",
+   "tags": [
+    "倒数等差",
+    "裂项相消"
+   ],
+   "type": "解答",
+   "year": 2025
+  }
+ ]
+}

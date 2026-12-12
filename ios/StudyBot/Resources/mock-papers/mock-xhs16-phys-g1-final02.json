@@ -1,0 +1,393 @@
+{
+ "answerNote": "试卷6页在本线内完整，但第1页底部第2题选项不全、第3题题干缺失（仅图与选项），两题跳过明示不编造；其余13题独立求解。标题称全解全析但本线图片无答案页。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs16-phys-g1-final02",
+  "province": "全国（高一期末模拟）",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "出手后只受重力，加速度恒为g，是匀变速曲线运动；最高点水平速度不为零；相同时间速度变化量等于g与时间之积，相同。",
+   "answer": "C",
+   "checkpointTags": [
+    "斜抛运动的分解与规律 *",
+    "曲线运动的速度方向与产生条件",
+    "加速度的方向与速度变化量"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">标枪轨迹为抛物线，A点速度斜向上，B点速度斜向下</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">标枪轨迹为抛物线，A点速度斜向上，B点速度斜向下</text></g></svg>",
+   "id": "mock-xhs16-phys-g1-final02-1",
+   "no": "1",
+   "options": [
+    "A. 出手后标枪加速度是变化的",
+    "B. 标枪升到最高点时速度为零",
+    "C. 标枪在相同时间内速度变化量相同",
+    "D. 曲线运动不可能是匀变速运动"
+   ],
+   "paperId": "mock-xhs16-phys-g1-final02",
+   "province": "全国（高一期末模拟）",
+   "score": 4,
+   "source": "小红书16批高一物理模拟02第1题",
+   "stem": "刘诗颖标枪投出后做曲线运动，忽略空气阻力。下列说法正确的是（）【图示转述：标枪轨迹为抛物线，A点速度斜向上，B点速度斜向下】",
+   "subject": "物理",
+   "tags": [
+    "抛体运动",
+    "匀变速曲线运动"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "流量守恒$S_1v_1=S_2v_2$，速度由$v^2=v_0^2+2gh$得，面积比等于速度反比，即B。",
+   "answer": "B",
+   "checkpointTags": [
+    "自由落体公式与比例规律",
+    "速度—位移公式 v²−v₀²=2ax"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">水龙头下水柱上粗下细，h1为上处、h2为下处高度</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">水龙头下水柱上粗下细，h1为上处、h2为下处高度</text></g></svg>",
+   "id": "mock-xhs16-phys-g1-final02-4",
+   "no": "4",
+   "options": [
+    "A. $\\dfrac{h_2}{h_1}$",
+    "B. $\\dfrac{\\sqrt{v_0^2+2gh_2}}{\\sqrt{v_0^2+2gh_1}}$",
+    "C. $\\dfrac{v_0^2+2gh_2}{v_0^2+2gh_1}$",
+    "D. $\\dfrac{\\sqrt{v_0^2+2gh_1}}{\\sqrt{v_0^2+2gh_2}}$"
+   ],
+   "paperId": "mock-xhs16-phys-g1-final02",
+   "province": "全国（高一期末模拟）",
+   "score": 4,
+   "source": "小红书16批高一物理模拟02第4题",
+   "stem": "水龙头竖直向下流水，离开水龙头初速度v0。距出水口高度h1、h2两处水流横截面积之比为（）【图示转述：水龙头下水柱上粗下细，h1为上处、h2为下处高度】",
+   "subject": "物理",
+   "tags": [
+    "流量守恒",
+    "自由落体"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "a静止时b对a作用力与a重力平衡，故a对b作用力竖直向下。f1、f2均不为零；整体无水平外力，f3=0；b受5个力。",
+   "answer": "B",
+   "checkpointTags": [
+    "静摩擦力的特点与取值范围",
+    "整体法与隔离法的选择",
+    "受力分析的步骤（一重、二弹、三摩擦、四其他）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">斜面体P在桌面上，b在斜面上、a叠在b上</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">斜面体P在桌面上，b在斜面上、a叠在b上</text></g></svg>",
+   "id": "mock-xhs16-phys-g1-final02-5",
+   "no": "5",
+   "options": [
+    "A. b受4个力",
+    "B. a对b的作用力方向竖直向下",
+    "C. f1=0，f2≠0，f3≠0",
+    "D. f1≠0，f2≠0，f3≠0"
+   ],
+   "paperId": "mock-xhs16-phys-g1-final02",
+   "province": "全国（高一期末模拟）",
+   "score": 4,
+   "source": "小红书16批高一物理模拟02第5题",
+   "stem": "水平桌面上斜面体P，两长方体物块a和b叠放在P斜面上，a在b上，系统静止。a与b、b与P、P与桌面间摩擦力大小分别为f1、f2、f3。则（）【图示转述：斜面体P在桌面上，b在斜面上、a叠在b上】",
+   "subject": "物理",
+   "tags": [
+    "静摩擦",
+    "整体法",
+    "隔离法"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "下落0.2s，A点前进0.08m；落带后加速度2m·s⁻²，经0.2s共速，包裹前进0.04m而A点前进0.08m，总距离0.12m。",
+   "answer": "D",
+   "checkpointTags": [
+    "传送带模型初步",
+    "滑动摩擦力与公式 f=μN",
+    "多过程匀变速问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">包裹在传送带左端上方，A点在正下方，带向右运动</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">包裹在传送带左端上方，A点在正下方，带向右运动</text></g></svg>",
+   "id": "mock-xhs16-phys-g1-final02-6",
+   "no": "6",
+   "options": [
+    "A. 0.08m",
+    "B. 0.09m",
+    "C. 0.10m",
+    "D. 0.12m"
+   ],
+   "paperId": "mock-xhs16-phys-g1-final02",
+   "province": "全国（高一期末模拟）",
+   "score": 4,
+   "source": "小红书16批高一物理模拟02第6题",
+   "stem": "快递包裹从距传送带0.2m高处无初速释放，释放时传送带A点恰在包裹正下方。传送带足够长，包裹落上不反弹，带速0.4m·s⁻¹，动摩擦因数0.2，g取10m·s⁻²。包裹与传送带共速时，包裹与A点距离为（）【图示转述：包裹在传送带左端上方，A点在正下方，带向右运动】",
+   "subject": "物理",
+   "tags": [
+    "传送带",
+    "摩擦力",
+    "匀变速运动"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "飞行时间$\\dfrac{L}{v_0}$，下落距离等于直径，得半径$\\dfrac{gL^2}{4v_0^2}$；P转过半圈的奇数倍时到达最低点，角速度最小为$\\dfrac{\\pi v_0}{L}$，对应线速度最小$\\dfrac{\\pi gL}{4v_0}$且只能取其奇数倍，D不合。",
+   "answer": "C",
+   "checkpointTags": [
+    "平抛运动的特点与分解方法",
+    "线速度与角速度",
+    "v、ω、T 的关系与向心加速度 a=v²/r=ω²r"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">飞镖在左，圆盘在右竖直放置，P在盘顶，O为盘心</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">飞镖在左，圆盘在右竖直放置，P在盘顶，O为盘心</text></g></svg>",
+   "id": "mock-xhs16-phys-g1-final02-7",
+   "no": "7",
+   "options": [
+    "A. 飞镖击中P所需时间为$\\dfrac{L}{2v_0}$",
+    "B. 圆盘半径为$\\dfrac{gL^2}{2v_0^2}$",
+    "C. 圆盘转动角速度最小值为$\\dfrac{\\pi v_0}{L}$",
+    "D. P点随圆盘转动线速度可能为$\\dfrac{\\pi gL}{2v_0}$"
+   ],
+   "paperId": "mock-xhs16-phys-g1-final02",
+   "province": "全国（高一期末模拟）",
+   "score": 4,
+   "source": "小红书16批高一物理模拟02第7题",
+   "stem": "圆盘最上端有P点，飞镖抛出时与P等高且距P为L，以初速度v0垂直盘面瞄准P点抛出，同时圆盘绕过盘心O的水平轴在竖直面内匀速转动。忽略空气阻力，若飞镖恰击中P点，则（）【图示转述：飞镖在左，圆盘在右竖直放置，P在盘顶，O为盘心】",
+   "subject": "物理",
+   "tags": [
+    "平抛",
+    "圆周运动",
+    "周期性"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "绳长不变给出沿绳速度分量相等，即B式。A左移使α减小、B左移使β增大，$v_B=v_A\\dfrac{\\cos\\alpha}{\\cos\\beta}$增大。",
+   "answer": "BD",
+   "checkpointTags": [
+    "关联速度问题（绳、杆端点的速度分解）",
+    "运动的合成与分解（等时性、独立性）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">A在左B在右，绳经上方定滑轮相连，A向左运动</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">A在左B在右，绳经上方定滑轮相连，A向左运动</text></g></svg>",
+   "id": "mock-xhs16-phys-g1-final02-8",
+   "no": "8",
+   "options": [
+    "A. $v_A=v_B$",
+    "B. $v_A\\cos\\alpha=v_B\\cos\\beta$",
+    "C. B保持vB不变做匀速运动",
+    "D. B速度越来越大做加速运动"
+   ],
+   "paperId": "mock-xhs16-phys-g1-final02",
+   "province": "全国（高一期末模拟）",
+   "score": 5,
+   "source": "小红书16批高一物理模拟02第8题",
+   "stem": "细绳通过定滑轮两端系A、B，A在外力作用下向左以vA匀速运动，连A绳与水平方向成α角，连B绳与水平方向成β角，B速度为vB。则（）【图示转述：A在左B在右，绳经上方定滑轮相连，A向左运动】",
+   "subject": "物理",
+   "tags": [
+    "关联速度",
+    "绳端速度分解"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "皮带线速度相等，半径小者角速度大，比值2比1。铁球在最低点向心加速度向上，系统超重，地面压力大于总重力。",
+   "answer": "BD",
+   "checkpointTags": [
+    "传动装置问题（共轴、皮带、齿轮）",
+    "向心力的来源分析（受力分析找指向圆心合力）",
+    "超重与失重"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">转轮2在左、转轮1在右，铁球绕转轮1做圆周运动</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">转轮2在左、转轮1在右，铁球绕转轮1做圆周运动</text></g></svg>",
+   "id": "mock-xhs16-phys-g1-final02-9",
+   "no": "9",
+   "options": [
+    "A. 转轮1与转轮2角速度之比1比2",
+    "B. 转轮1与转轮2角速度之比2比1",
+    "C. 铁球在最低点时打夯机对地面压力小于(M+m)g",
+    "D. 铁球在最低点时打夯机对地面压力大于(M+m)g"
+   ],
+   "paperId": "mock-xhs16-phys-g1-final02",
+   "province": "全国（高一期末模拟）",
+   "score": 5,
+   "source": "小红书16批高一物理模拟02第9题",
+   "stem": "蛙式打夯机：质量m铁球通过轻杆与转轮1相连，转轮1与底座总质量M，转轮1与转轮2用轻质皮带连接，两转轮半径之比1比2，转轮2带动转轮1使铁球做圆周运动。下列说法正确的是（）【图示转述：转轮2在左、转轮1在右，铁球绕转轮1做圆周运动】",
+   "subject": "物理",
+   "tags": [
+    "皮带传动",
+    "向心力",
+    "超重"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "加速上升阶段均超重；减速上升阶段失重。最大斜率约2m·s⁻²，支持力约1.2倍重力。图像面积约28m，约上升9层多，不止8楼。",
+   "answer": "BC",
+   "checkpointTags": [
+    "v–t 图像的斜率与面积",
+    "超重与失重",
+    "动力学中的图像问题（F–t、a–t）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">v-t图先升至4保持后降至零，总时间10s</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">v-t图先升至4保持后降至零，总时间10s</text></g></svg>",
+   "id": "mock-xhs16-phys-g1-final02-10",
+   "no": "10",
+   "options": [
+    "A. 1至2s内超重，3至4s内失重",
+    "B. 7至10s内一直失重",
+    "C. 电梯对人的最大支持力约为重力的1.2倍",
+    "D. 所住楼层为8楼"
+   ],
+   "paperId": "mock-xhs16-phys-g1-final02",
+   "province": "全国（高一期末模拟）",
+   "score": 5,
+   "source": "小红书16批高一物理模拟02第10题",
+   "stem": "电梯从地面一层到自家楼层，v-t图像为：0至4s加速到4m·s⁻¹，4至7s匀速，7至10s减速到零，曲线平滑。楼层高度约3m。下列说法正确的是（）【图示转述：v-t图先升至4保持后降至零，总时间10s】",
+   "subject": "物理",
+   "tags": [
+    "v-t图像",
+    "超重失重"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "控制变量法。I、II质量相同、A与C半径相同而两塔轮角速度不同，探究角速度影响。探究半径需同质量、同角速度、不同半径，故用II置于B，皮带连等半径的①④。",
+   "answer": "(1)B；(2)D；(3)II，B，④",
+   "checkpointTags": [
+    "向心力的来源分析（受力分析找指向圆心合力）",
+    "传动装置问题（共轴、皮带、齿轮）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">甲图向心力演示仪左右塔轮，乙图变速塔轮①至⑥</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">甲图向心力演示仪左右塔轮，乙图变速塔轮①至⑥</text></g></svg>",
+   "id": "mock-xhs16-phys-g1-final02-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs16-phys-g1-final02",
+   "province": "全国（高一期末模拟）",
+   "score": 10,
+   "source": "小红书16批高一物理模拟02第11题",
+   "stem": "探究向心力大小与哪些因素有关：A、B、C为转臂上短臂，A和C半径相同。变速塔轮①至⑥中①④半径相同，②半径是①的1.5倍，③是①的2倍，④半径是⑤的1.5倍、是⑥的2倍。实验球I、II质量均为2m，球III质量m。(1)主要方法____：A等效替代法 B控制变量法 C理想实验法 D放大法。(2)球I、II分别置于短臂C和A，是为探究向心力与____关系：A质量 B半径 C标尺 D角速度。(3)为探究向心力与轨道半径关系，应将球I和____（II或III）分别置于短臂A和短臂____（B或C），皮带与轮①和轮____相连使角速度相等。【图示转述：甲图向心力演示仪左右塔轮，乙图变速塔轮①至⑥】",
+   "subject": "物理",
+   "tags": [
+    "向心力实验",
+    "控制变量"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "传感器直接测拉力且动滑轮使物块受力2F，无需砂桶质量远小于物块。逐差法得加速度约0.87。由$2F-\\mu mg=ma$得a-F斜率$\\dfrac{h}{i}=\\dfrac{2}{m}$，纵截距绝对值$\\mu g=h$。",
+   "answer": "(1)不需要；(2)0.87；(3)$\\dfrac{2i}{h}$，$\\dfrac{h}{g}$",
+   "checkpointTags": [
+    "滑动摩擦力与公式 f=μN",
+    "由纸带求瞬时速度与加速度（逐差法）",
+    "a–F 与 a–1/m 图像处理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">甲图力传感器动滑轮牵引物块，乙图纸带四段长度，丙</text><text x=\"20\" y=\"227\" font-size=\"15\">图a-F直线截距负h和i</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">甲图力传感器动滑轮牵引物块，乙图纸带四段长度，丙</text><text x=\"20\" y=\"227\" font-size=\"15\">图a-F直线截距负h和i</text></g></svg>",
+   "id": "mock-xhs16-phys-g1-final02-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs16-phys-g1-final02",
+   "province": "全国（高一期末模拟）",
+   "score": 10,
+   "source": "小红书16批高一物理模拟02第12题",
+   "stem": "测量物块与长木板动摩擦因数：力传感器经细线和动滑轮牵引物块，砂桶经定滑轮拉动，记录传感器示数F和纸带加速度a，作a-F图像。(1)砂桶和细砂总质量____（需要或不需要）远小于物块质量。(2)电源频率50Hz，纸带相邻计数点间有4个点未画出，四段长度依次6.01、6.89、7.75、8.62cm，加速度为____m·s⁻²（2位有效数字）。(3)a-F图像纵截距为-h、横截距为i，物块质量为____，动摩擦因数为____（用h、i、g表示）。【图示转述：甲图力传感器动滑轮牵引物块，乙图纸带四段长度，丙图a-F直线截距负h和i】",
+   "subject": "物理",
+   "tags": [
+    "摩擦因数实验",
+    "纸带",
+    "逐差法"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "对系统绕O力矩平衡：$mg\\sin60°=Mg\\sin30°$，得质量比$\\dfrac{1}{\\sqrt{3}}$。沿垂直杆方向分解可得两支持力均与各自重力成同一比例，故压力比等于质量比。",
+   "answer": "(1)$\\dfrac{\\sqrt{3}}{3}$；(2)$\\dfrac{\\sqrt{3}}{3}$",
+   "checkpointTags": [
+    "共点力与平衡状态、平衡条件",
+    "三力平衡的解法（合成法、分解法、封闭三角形法）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">碗内A在左上、B在右下，OA与竖直成60度，OB</text><text x=\"20\" y=\"227\" font-size=\"15\">成30度，AB为轻杆</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">碗内A在左上、B在右下，OA与竖直成60度，OB</text><text x=\"20\" y=\"227\" font-size=\"15\">成30度，AB为轻杆</text></g></svg>",
+   "id": "mock-xhs16-phys-g1-final02-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs16-phys-g1-final02",
+   "province": "全国（高一期末模拟）",
+   "score": 12,
+   "source": "小红书16批高一物理模拟02第13题",
+   "stem": "轻质杆两端固定质量m、M的A、B小球，置于光滑球面碗内静止，A与圆心O连线与竖直方向成60°，B与O连线与竖直方向成30°。求：(1)A、B对碗面压力大小之比；(2)m与M之比。【图示转述：碗内A在左上、B在右下，OA与竖直成60度，OB成30度，AB为轻杆】",
+   "subject": "物理",
+   "tags": [
+    "共点力平衡",
+    "力矩",
+    "球面支持力"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "B点$3mg-mg=\\dfrac{mv_B^2}{L}$得$v_B^2=2gL$，由$v_B^2=2a\\cdot2L$得$a=\\dfrac{g}{2}$。C点高出B点0.2L，机械能守恒得$v_C^2=1.6gL$，速度与水平成37°斜抛落回B高度，水平位移加C点水平偏移0.6L得结果。",
+   "answer": "(1)$\\dfrac{g}{2}$；(2)$\\dfrac{171+16\\sqrt{61}}{125}L$",
+   "checkpointTags": [
+    "向心力的来源分析（受力分析找指向圆心合力）",
+    "机械能守恒的条件判断（只有重力或弹力做功）",
+    "斜抛运动的分解与规律 *"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">O在B正上方，C在B右上方绳成37度，虚线轨迹落</text><text x=\"20\" y=\"227\" font-size=\"15\">到D</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">O在B正上方，C在B右上方绳成37度，虚线轨迹落</text><text x=\"20\" y=\"227\" font-size=\"15\">到D</text></g></svg>",
+   "id": "mock-xhs16-phys-g1-final02-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs16-phys-g1-final02",
+   "province": "全国（高一期末模拟）",
+   "score": 14,
+   "source": "小红书16批高一物理模拟02第14题",
+   "stem": "选手从平台A静止匀加速到B时紧握绳子（恰离地），绕O做竖直面圆周运动，到C点松开绳子落在对面平台D。AB水平距离2L，绳OB长L，B、D同高，选手质量m，抓住绳瞬间绳拉力3mg，C点绳与竖直方向成37°，sin37°=0.6、cos37°=0.8。求：(1)A到B加速度；(2)B、D水平距离（保留根号）。【图示转述：O在B正上方，C在B右上方绳成37度，虚线轨迹落到D】",
+   "subject": "物理",
+   "tags": [
+    "圆周运动",
+    "机械能守恒",
+    "斜抛"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "由$F-mg=ma$得a=0.9，加速时间20s。加速减速各行180m，匀速10s行180m，总高540m。自由落体t后速度10t，制动加速度20，由高度关系$540=5t^2+\\dfrac{(10t)^2}{40}$得$t=6\\sqrt{2}$s。",
+   "answer": "(1)0.9m·s⁻²，20s；(2)540m；(3)$6\\sqrt{2}$s",
+   "checkpointTags": [
+    "牛顿第二定律的内容与表达式 F=ma",
+    "多过程匀变速问题",
+    "自由落体公式与比例规律"
+   ],
+   "id": "mock-xhs16-phys-g1-final02-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs16-phys-g1-final02",
+   "province": "全国（高一期末模拟）",
+   "score": 14,
+   "source": "小红书16批高一物理模拟02第15题",
+   "stem": "游客乘观光电梯从地面出发，电梯加速阶段质量0.5kg物体受竖直向上拉力保持5.45N，最大速度18m·s⁻¹，从地面到118层观光厅用50s，加速减速均为匀变速且加速度大小相等，g取10m·s⁻²。求：(1)加速阶段加速度及加速时间；(2)观光台高度；(3)电梯从观光台自由落体，辅助牵引力为重力3倍使到达地面速度为零，自由下落最长多久必须启动辅助装置（可用根号）。",
+   "subject": "物理",
+   "tags": [
+    "牛顿第二定律",
+    "匀变速运动",
+    "自由落体"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

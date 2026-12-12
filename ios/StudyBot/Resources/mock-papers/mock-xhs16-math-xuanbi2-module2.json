@@ -1,0 +1,614 @@
+{
+ "answerNote": "原卷无参考答案，22题均为独立求解。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs16-math-xuanbi2-module2",
+  "province": "人教A版选择性必修第二册",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "$f'(x)=2e^{2x+1}$，故$f'(0)=2e$。",
+   "answer": "C",
+   "checkpointTags": [
+    "复合函数的导数",
+    "基本初等函数的导数公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module2-1",
+   "no": "1",
+   "options": [
+    "A. $0$",
+    "B. $e$",
+    "C. $2e$",
+    "D. $\\dfrac e2$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合二第1题",
+   "stem": "已知函数$f(x)=e^{2x+1}$，则$f'(0)=$",
+   "subject": "数学",
+   "tags": [
+    "复合函数导数",
+    "指数函数求导"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "三组和依次成等差数列，公差为$-3$，故第三组为$30$。",
+   "answer": "B",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差中项与等差数列的性质",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module2-2",
+   "no": "2",
+   "options": [
+    "A. $27$",
+    "B. $30$",
+    "C. $33$",
+    "D. $36$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合二第2题",
+   "stem": "在等差数列$\\{a_n\\}$中，$a_1+a_4+a_7=36$，$a_2+a_5+a_8=33$，则$a_3+a_6+a_9$的值为",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "分组性质"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$ab=4$，原式$=a+b+\\dfrac{a+b}{ab}=\\dfrac54(a+b)\\ge\\dfrac54\\cdot2\\sqrt{ab}=5$。",
+   "answer": "C",
+   "checkpointTags": [
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "等比中项与等比数列的性质"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module2-3",
+   "no": "3",
+   "options": [
+    "A. $3$",
+    "B. $4$",
+    "C. $5$",
+    "D. $4\\sqrt2$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合二第3题",
+   "stem": "已知$a>0$，$b>0$，$a$，$b$的等比中项为$2$，则$a+\\dfrac1b+b+\\dfrac1a$的最小值为",
+   "subject": "数学",
+   "tags": [
+    "基本不等式",
+    "等比中项"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$y'=\\dfrac3{(2x+1)^2}$，在$x=1$处斜率为$\\dfrac13$，垂直直线斜率$a=-3$。",
+   "answer": "A",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "切线问题（在点处、过点、公切线）",
+    "基本初等函数的导数公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module2-4",
+   "no": "4",
+   "options": [
+    "A. $-3$",
+    "B. $3$",
+    "C. $\\dfrac13$",
+    "D. $-\\dfrac13$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合二第4题",
+   "stem": "函数$y=\\dfrac{x-1}{2x+1}$在$(1,0)$处的切线与直线$l:y=ax$垂直，则$a=$",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "切线",
+    "垂直"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$S_{37}-S_{23}=a_{24}+\\cdots+a_{37}=7(a_1+a_{60})=a$，故$S_{60}=30(a_1+a_{60})=\\dfrac{30}{7}a$。",
+   "answer": "B",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差中项与等差数列的性质",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module2-5",
+   "no": "5",
+   "options": [
+    "A. $4a$",
+    "B. $\\dfrac{30}{7}a$",
+    "C. $5a$",
+    "D. $\\dfrac{40}{7}a$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合二第5题",
+   "stem": "已知等差数列$\\{a_n\\}$的前$n$项和$S_n$满足：$S_{37}-S_{23}=a$，则$S_{60}=$",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "前n项和"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "零点为$-2$与$0$，$x\\to-\\infty$时$f(x)\\to0^+$，在$(-2,0)$上$f(x)<0$，且$f'(x)=2e^{2x}(x^2+3x+1)$给出先增后减再增，只有A符合。",
+   "answer": "A",
+   "checkpointTags": [
+    "导数图像与原函数图像的对应",
+    "求函数的单调区间"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"black\"/><line x1=\"70\" y1=\"180\" x2=\"70\" y2=\"20\" stroke=\"black\"/><text x=\"335\" y=\"175\" font-size=\"14\">x</text><text x=\"75\" y=\"25\" font-size=\"14\">y</text><text x=\"55\" y=\"185\" font-size=\"14\">O</text><path d=\"M45,150 C80,145 95,105 130,110 C165,115 175,160 205,165 C235,168 250,120 270,60\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"120\" y=\"30\" font-size=\"13\">A</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"black\"/><line x1=\"70\" y1=\"180\" x2=\"70\" y2=\"20\" stroke=\"black\"/><text x=\"335\" y=\"175\" font-size=\"14\">x</text><text x=\"75\" y=\"25\" font-size=\"14\">y</text><text x=\"55\" y=\"185\" font-size=\"14\">O</text><path d=\"M45,150 C80,145 95,105 130,110 C165,115 175,160 205,165 C235,168 250,120 270,60\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"120\" y=\"30\" font-size=\"13\">A</text></svg>",
+   "id": "mock-xhs16-math-xuanbi2-module2-6",
+   "no": "6",
+   "options": [
+    "A. 见图示数据",
+    "B. 见图示数据",
+    "C. 见图示数据",
+    "D. 见图示数据"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合二第6题",
+   "stem": "函数$f(x)=(x^2+2x)e^{2x}$的图象大致是（图示数据：A图象左端从上方趋于$x$轴、先升后降再升且零点为$-2$与$0$，B图象左端从下方穿过$x$轴，C图象左端从高处下降，D图象无负值段）",
+   "subject": "数学",
+   "tags": [
+    "函数图象",
+    "导数"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "设冬至起日影成等差数列$\\{a_n\\}$（单位：尺），$a_1+a_4+a_7=3a_4=31.5$得$a_4=10.5$；前九个节气为$a_1$至$a_9$，和$=9a_5=85.5$得$a_5=9.5$，公差$d=-1$。芒种为$a_{13}=a_5+8d=1.5$尺，即一尺五寸。",
+   "answer": "A",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差中项与等差数列的性质",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module2-7",
+   "no": "7",
+   "options": [
+    "A. 一尺五寸",
+    "B. 二尺五寸",
+    "C. 三尺五寸",
+    "D. 四尺五寸"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合二第7题",
+   "stem": "《周髀算经》有这样一个问题：从冬至日起，依次小寒、大寒、立春、雨水、惊蛰、春分、清明、谷雨、立夏、小满、芒种十二个节气日影长减等寸，冬至、立春、春分日影之和为三丈一尺五寸，前九个节气日影之和为八丈五尺五寸，则芒种日影长为",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "数学文化"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "设切点横坐标为$t$，由$-1=f(t)+f'(t)(1-t)$得$2t^3-3t^2=0$，$t=0$或$t=\\dfrac32$，共$2$条。",
+   "answer": "B",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "切线问题（在点处、过点、公切线）",
+    "基本初等函数的导数公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module2-8",
+   "no": "8",
+   "options": [
+    "A. $1$",
+    "B. $2$",
+    "C. $3$",
+    "D. $4$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合二第8题",
+   "stem": "已知函数$f(x)=x^3-x$和点$P(1,-1)$，则过点$P$与该函数图象相切的直线条数为",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "过点切线"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "由$S_n$与$a_n$关系得$a_n=2^{n-1}$，为等比数列；平方和为$\\dfrac{4^n-1}{3}$；$a_ma_n=2^{m+n-2}=64$得$m+n=8$为定值。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "数列的概念与通项公式",
+    "由递推公式求通项（累加、累乘、构造）初步",
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
+    "等比数列的定义与通项公式",
+    "等比中项与等比数列的性质",
+    "等比数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module2-9",
+   "no": "9",
+   "options": [
+    "A. 数列$\\{a_n\\}$为等差数列",
+    "B. 数列$\\{a_n\\}$为等比数列",
+    "C. $a_1^2+a_2^2+\\cdots+a_n^2=\\dfrac{4^n-1}{3}$",
+    "D. $m+n$为定值"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合二第9题",
+   "stem": "已知数列$\\{a_n\\}$的前$n$项和为$S_n$，$S_n=2a_n-2$，若存在两项$a_m$，$a_n$，使得$a_ma_n=64$，则",
+   "subject": "数学",
+   "tags": [
+    "Sn与an关系",
+    "等比数列"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "A中$e^xf(x)=\\left(\\dfrac e2\\right)^x$递增；B中底数$\\dfrac e3<1$递减；C中导数$e^xx^2(x+3)$在$x<-3$时为负；D中导数$e^x(x^2+2x+2)>0$。",
+   "answer": "AD",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "求函数的单调区间",
+    "由单调性求参数范围"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module2-10",
+   "no": "10",
+   "options": [
+    "A. $f(x)=2^{-x}$",
+    "B. $f(x)=3^{-x}$",
+    "C. $f(x)=x^3$",
+    "D. $f(x)=x^2+2$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合二第10题",
+   "stem": "若函数$e^xf(x)$（$e=2.71828\\cdots$是自然对数的底数）在$f(x)$的定义域上单调递增，则称函数$f(x)$具有$M$性质。下列函数中所有具有$M$性质的函数为",
+   "subject": "数学",
+   "tags": [
+    "函数新定义",
+    "单调性",
+    "导数"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "由条件得$a_6>1>a_7>0$且数列递减，故$0<q<1$；$a_6a_8=a_7^2<1$；各项为正，$S_n$无最大值；前$6$项大于$1$、其后小于$1$，$T_n$最大为$T_6$。",
+   "answer": "AD",
+   "checkpointTags": [
+    "等比数列的定义与通项公式",
+    "等比中项与等比数列的性质",
+    "等比数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module2-11",
+   "no": "11",
+   "options": [
+    "A. $0<q<1$",
+    "B. $a_6a_8>1$",
+    "C. $S_n$的最大值为$S_7$",
+    "D. $T_n$的最大值为$T_6$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合二第11题",
+   "stem": "设等比数列$\\{a_n\\}$的公比为$q$，其前$n$项和为$S_n$，前$n$项积为$T_n$，并且满足条件$a_1>1$，$a_6a_7>1$，$\\dfrac{a_6-1}{a_7-1}<0$，则下列结论正确的是",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "前n项积",
+    "最值"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "令$g(x)=xf(x)$，则$g'(x)=\\dfrac{\\ln x}{x}$，故$g$在$(0,1)$递减、$(1,+\\infty)$递增，极小值$g(1)=\\dfrac12$。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "构造函数证明不等式",
+    "极值的概念与求法"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module2-12",
+   "no": "12",
+   "options": [
+    "A. $xf(x)$在$(1,+\\infty)$单调递增",
+    "B. $xf(x)$在$(0,1)$单调递减",
+    "C. $xf(x)$在$(0,+\\infty)$上有极大值$\\dfrac12$",
+    "D. $xf(x)$在$(0,+\\infty)$上有极小值$\\dfrac12$"
+   ],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合二第12题",
+   "stem": "设$f'(x)$为函数$f(x)$的导函数，已知$x^2f'(x)+xf(x)=\\ln x$，$f(1)=\\dfrac12$，则下列结论正确的是",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "构造函数",
+    "极值"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "公差$d=-1$，$a_1=11$，故$a_n=12-n$。",
+   "answer": "$12-n$",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差中项与等差数列的性质",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module2-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合二第13题",
+   "stem": "已知等差数列$\\{a_n\\}$中，$a_4=8$，$a_8=4$，则其通项公式$a_n=$______。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "通项"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "由指数关系$q^{12}=\\dfrac1{16}q^8$得$q=\\dfrac12$，$a_n=\\left(\\dfrac12\\right)^{n-1}$；$\\log_2a_n=1-n$，求和得$\\dfrac{n(1-n)}2$。",
+   "answer": "$\\left(\\dfrac12\\right)^{n-1}$；$\\dfrac{n(1-n)}2$",
+   "checkpointTags": [
+    "等比数列的定义与通项公式",
+    "等比中项与等比数列的性质",
+    "等比数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module2-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合二第14题",
+   "stem": "已知正项等比数列$\\{a_n\\}$满足$a_1=1$，$a_2a_6a_7=\\dfrac1{16}a_1a_9$，则$a_n=$______，数列$\\{\\log_2a_n\\}$的前$n$项和为______。",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "对数数列求和"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "$f'(x)=x-\\dfrac1x<0$且$x>0$得$0<x<1$。",
+   "answer": "$(0,1)$",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "求函数的单调区间",
+    "由单调性求参数范围"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module2-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合二第15题",
+   "stem": "函数$f(x)=\\dfrac12x^2-\\ln x$的单调递减区间是______。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "单调区间"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "$f'(x)=\\dfrac{x-m}{x^2}$，极小值点须$m>0$，极小值$f(m)=\\ln m+1\\ge0$得$m\\ge\\dfrac1e$。",
+   "answer": "$\\left[\\dfrac1e,+\\infty\\right)$",
+   "checkpointTags": [
+    "极值的概念与求法",
+    "函数的最大值与最小值",
+    "含参极值、最值问题"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module2-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 5,
+   "source": "小红书16批数学模块综合二第16题",
+   "stem": "已知函数$f(x)=\\ln x+\\dfrac mx$，若函数$f(x)$的极小值不小于$0$，则实数$m$的取值范围为______。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "极小值",
+    "参数范围"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）$q^3=8$得$q=2$，$a_n=2^n$。（2）$b_4=a_3=8$，$b_{16}=a_5=32$，公差为$2$，$b_1=2$，故$b_n=2n$，$S_n=n(n+1)$。",
+   "answer": "（1）$a_n=2^n$；（2）$b_n=2n$，$S_n=n(n+1)$",
+   "checkpointTags": [
+    "等比数列的定义与通项公式",
+    "等比中项与等比数列的性质",
+    "等比数列的前 n 项和公式",
+    "等差数列的定义与通项公式",
+    "等差中项与等差数列的性质",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module2-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 10,
+   "source": "小红书16批数学模块综合二第17题",
+   "stem": "等比数列$\\{a_n\\}$中，已知$a_1=2$，$a_4=16$。（1）求数列$\\{a_n\\}$的通项公式$a_n$；（2）若$a_3$，$a_5$分别是等差数列$\\{b_n\\}$的第$4$项和第$16$项，求数列$\\{b_n\\}$的通项公式及前$n$项和$S_n$。",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "等差数列"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）$f(1)=\\dfrac12$，$f'(x)=x-\\dfrac3x$，$f'(1)=-2$，切线为$y-\\dfrac12=-2(x-1)$。（2）$f$在$(1,\\sqrt3)$递减、$(\\sqrt3,e)$递增，$f(1)>0$，$f(\\sqrt3)=\\dfrac32-\\dfrac32\\ln3<0$，$f(e)=\\dfrac{e^2}{2}-3>0$，故有$2$个零点。",
+   "answer": "（1）$4x+2y-5=0$；（2）有$2$个零点",
+   "checkpointTags": [
+    "利用导数研究函数的零点与方程的根",
+    "切线问题（在点处、过点、公切线）"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module2-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 12,
+   "source": "小红书16批数学模块综合二第18题",
+   "stem": "已知函数$f(x)=\\dfrac12x^2-3\\ln x$。（1）求$f(x)$在$(1,f(1))$处的切线方程；（2）试判断$f(x)$在区间$(1,e)$上有没有零点，若有，判断零点的个数。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "切线",
+    "零点"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）$S_9=9a_5=54$得$a_5=6$，公差$d=2$，故$a_n=2n-4$。（2）$a_n+3=2n-1$，且$\\dfrac1{\\sqrt{2n-1}}>\\sqrt{2n+1}-\\sqrt{2n-1}$，求和得左端$>\\sqrt{201}-1>13$。",
+   "answer": "（1）$a_n=2n-4$；（2）见解析",
+   "checkpointTags": [
+    "数列与不等式（放缩证明）",
+    "等差数列的定义与通项公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module2-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 12,
+   "source": "小红书16批数学模块综合二第19题",
+   "stem": "设数列$\\{a_n\\}$是等差数列，其前$n$项和为$S_n$，且$a_3=2$，$S_9=54$。（1）求数列$\\{a_n\\}$的通项公式；（2）证明：$\\sqrt{\\dfrac1{a_1+3}}+\\sqrt{\\dfrac1{a_2+3}}+\\sqrt{\\dfrac1{a_3+3}}+\\cdots+\\sqrt{\\dfrac1{a_{100}+3}}>13$。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "放缩证明"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）$f'(x)=e^x-2$，$f$在$[0,\\ln2]$递减、$[\\ln2,2]$递增，最小值$f(\\ln2)=1-2\\ln2$，最大值$\\max\\{f(0),f(2)\\}=e^2-5$。（2）$a\\le1$时$e^x\\ge1+x\\ge1+ax$；$a>1$时最小值$f(\\ln a)=a-a\\ln a-1<0$。故$a\\le1$。",
+   "answer": "（1）最大值$e^2-5$，最小值$1-2\\ln2$；（2）$a\\le1$",
+   "checkpointTags": [
+    "极值的概念与求法",
+    "函数的最大值与最小值",
+    "含参极值、最值问题"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module2-20",
+   "no": "20",
+   "options": [],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 12,
+   "source": "小红书16批数学模块综合二第20题",
+   "stem": "设函数$f(x)=e^x-ax-1$（$a\\in\\mathbf R$）。（1）若$a=2$，求函数$f(x)$在区间$[0,2]$上的最大值和最小值；（2）当$x\\ge0$时，$f(x)\\ge0$，求$a$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "最值",
+    "恒成立"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）$a_2=7$，$a_5=1$，公差$d=-2$，$a_1=9$，故$S_n=10n-n^2$。（2）$a_5=1$，$a_6=-1$，$n\\le5$时$T_n=S_n$；$n>5$时$T_n=2S_5-S_n=n^2-10n+50$。",
+   "answer": "（1）$S_n=10n-n^2$；（2）$n\\le5$时$T_n=10n-n^2$，$n>5$时$T_n=n^2-10n+50$",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差中项与等差数列的性质",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module2-21",
+   "no": "21",
+   "options": [],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 12,
+   "source": "小红书16批数学模块综合二第21题",
+   "stem": "等差数列$\\{a_n\\}$中，$S_3=21$，$S_6=24$，（1）求数列$\\{a_n\\}$的前$n$项和公式$S_n$；（2）求数列$\\{|a_n|\\}$的前$n$项和$T_n$。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "绝对值求和"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）$f'(x)=e^x-a$，按$a$符号讨论得结论。（2）最小值为$0$故$f(x)\\ge0$，特别地$f\\left(\\dfrac12\\right)=\\sqrt e-\\dfrac a2-\\dfrac{\\sqrt5}{2}b\\ge0$，得$a+\\sqrt5b\\le2\\sqrt e$。取$a=\\dfrac{3\\sqrt e}{4}$，$b=\\dfrac{\\sqrt{5e}}{4}$时$f\\left(\\dfrac12\\right)=0$，$f'\\left(\\dfrac12\\right)=0$且$f''(x)=e^x-\\dfrac{b}{(x^2+1)^{\\dfrac32}}>0$（$x\\ge0$），故最小值为$0$，最大值$2\\sqrt e$可达到。",
+   "answer": "（1）$a\\le0$时在$\\mathbf R$上递增；$a>0$时递减区间$(-\\infty,\\ln a)$、递增区间$(\\ln a,+\\infty)$；（2）$2\\sqrt e$",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "求函数的单调区间",
+    "由单调性求参数范围",
+    "极值的概念与求法",
+    "函数的最大值与最小值",
+    "含参极值、最值问题"
+   ],
+   "id": "mock-xhs16-math-xuanbi2-module2-22",
+   "no": "22",
+   "options": [],
+   "paperId": "mock-xhs16-math-xuanbi2-module2",
+   "province": "人教A版选择性必修第二册",
+   "score": 12,
+   "source": "小红书16批数学模块综合二第22题",
+   "stem": "已知$a,b\\in\\mathbf R$，设函数$f(x)=e^x-ax-b\\sqrt{x^2+1}$。（1）若$b=0$，求$f(x)$的单调区间；（2）当$x\\in[0,+\\infty)$时，$f(x)$的最小值为$0$，求$a+\\sqrt5b$的最大值。注：$e=2.71828\\cdots$为自然对数的底数。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "单调性",
+    "最值构造"
+   ],
+   "type": "解答",
+   "year": 2025
+  }
+ ]
+}

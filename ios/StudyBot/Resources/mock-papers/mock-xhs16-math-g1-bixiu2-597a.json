@@ -1,0 +1,538 @@
+{
+ "answerNote": "无印刷答案，19题全部独立求解。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs16-math-g1-bixiu2-597a",
+  "province": "全国（人教A版必修第二册）",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "$z-\\overline{z}=2\\sqrt3i$，$i\\cdot2\\sqrt3i=-2\\sqrt3$。无印刷答案，自行求解。",
+   "answer": "A",
+   "checkpointTags": [
+    "共轭复数及其性质",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-xhs16-math-g1-bixiu2-597a-1",
+   "no": "1",
+   "options": [
+    "A. $-2\\sqrt3$",
+    "B. $-2\\sqrt3i$",
+    "C. $-2$",
+    "D. $-2i$"
+   ],
+   "paperId": "mock-xhs16-math-g1-bixiu2-597a",
+   "province": "全国（人教A版必修第二册）",
+   "score": 5,
+   "source": "高一数学试题（24-597A）第1题",
+   "stem": "设复数$z=-1+\\sqrt3i$，则$i(z-\\overline{z})=$",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "共轭复数",
+    "虚部"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "由正弦定理$\\dfrac{\\sin B}{\\sin C}=\\dfrac{b}{c}=4$，$\\sin C=\\dfrac{\\sin60^\\circ}{4}=\\dfrac{\\sqrt3}{8}$。无印刷答案，自行求解。",
+   "answer": "A",
+   "checkpointTags": [
+    "正弦定理",
+    "解三角形的综合计算（多小问递进）"
+   ],
+   "id": "mock-xhs16-math-g1-bixiu2-597a-2",
+   "no": "2",
+   "options": [
+    "A. $\\dfrac{\\sqrt3}{8}$",
+    "B. $\\dfrac{\\sqrt3}{4}$",
+    "C. $\\dfrac18$",
+    "D. $\\dfrac14$"
+   ],
+   "paperId": "mock-xhs16-math-g1-bixiu2-597a",
+   "province": "全国（人教A版必修第二册）",
+   "score": 5,
+   "source": "高一数学试题（24-597A）第2题",
+   "stem": "已知$\\triangle ABC$的内角$A,B,C$的对边分别为$a,b,c$，且$b=4c,B=\\dfrac\\pi3$，则$\\sin C=$",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "解三角形"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "男员工540人，样本量$47\\times\\dfrac{540}{940}=27$。无印刷答案，自行求解。",
+   "answer": "C",
+   "checkpointTags": [
+    "分层抽样的样本量分配与总体估计",
+    "众数、中位数、平均数"
+   ],
+   "id": "mock-xhs16-math-g1-bixiu2-597a-3",
+   "no": "3",
+   "options": [
+    "A. 21",
+    "B. 24",
+    "C. 27",
+    "D. 30"
+   ],
+   "paperId": "mock-xhs16-math-g1-bixiu2-597a",
+   "province": "全国（人教A版必修第二册）",
+   "score": 5,
+   "source": "高一数学试题（24-597A）第3题",
+   "stem": "某公司共有940名员工，其中女员工有400人。为了解他们的视力状况，用分层随机抽样（按男员工、女员工进行分层）的方法从中抽取一个容量为47的样本，则男员工的样本量为",
+   "subject": "数学",
+   "tags": [
+    "分层抽样",
+    "样本量分配"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "圆台体积与$R^2+Rr+r^2$成正比，原$4+2+1=7$，新$16+4+1=21$，新体积为原3倍，增加了2倍。无印刷答案，自行求解。",
+   "answer": "B",
+   "checkpointTags": [
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "柱、锥、台的表面积与体积"
+   ],
+   "id": "mock-xhs16-math-g1-bixiu2-597a-4",
+   "no": "4",
+   "options": [
+    "A. 1倍",
+    "B. 2倍",
+    "C. 3倍",
+    "D. 4倍"
+   ],
+   "paperId": "mock-xhs16-math-g1-bixiu2-597a",
+   "province": "全国（人教A版必修第二册）",
+   "score": 5,
+   "source": "高一数学试题（24-597A）第4题",
+   "stem": "若某圆台的上底面半径、下底面半径分别为1,2，高为5，将该圆台的下底面半径扩大为原来的2倍，上底面半径与高保持不变，则新圆台的体积比原圆台的体积增加了",
+   "subject": "数学",
+   "tags": [
+    "圆台体积",
+    "体积倍数"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "两边平方得$6\\boldsymbol{a}\\cdot\\boldsymbol{b}=3|\\boldsymbol{b}|^2=\\dfrac34$，$\\boldsymbol{a}\\cdot\\boldsymbol{b}=\\dfrac18$。由$|\\boldsymbol{a}||\\boldsymbol{b}|\\ge\\boldsymbol{a}\\cdot\\boldsymbol{b}$得$|\\boldsymbol{a}|\\ge\\dfrac14$，最小值$\\dfrac14$，无最大值。无印刷答案，自行求解。",
+   "answer": "C",
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "平面向量综合问题（几何图形中的向量表示与最值）"
+   ],
+   "id": "mock-xhs16-math-g1-bixiu2-597a-5",
+   "no": "5",
+   "options": [
+    "A. $|\\boldsymbol{a}|$的最大值为$\\dfrac14$",
+    "B. $|\\boldsymbol{a}|$的最大值为1",
+    "C. $|\\boldsymbol{a}|$的最小值为$\\dfrac14$",
+    "D. $|\\boldsymbol{a}|$的最小值为1"
+   ],
+   "paperId": "mock-xhs16-math-g1-bixiu2-597a",
+   "province": "全国（人教A版必修第二册）",
+   "score": 5,
+   "source": "高一数学试题（24-597A）第5题",
+   "stem": "若非零向量$\\boldsymbol{a},\\boldsymbol{b}$满足$|\\boldsymbol{a}+\\boldsymbol{b}|=|\\boldsymbol{a}-2\\boldsymbol{b}|$，$|\\boldsymbol{b}|=\\dfrac12$，则",
+   "subject": "数学",
+   "tags": [
+    "向量模",
+    "数量积",
+    "最值"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "将侧面$OAB,OBC,OCD$展开，$\\cos\\angle AOB=\\dfrac{2+2-(\\sqrt3-1)^2}{4}=\\dfrac{\\sqrt3}{2}$，$\\angle AOB=30^\\circ$，展开后$\\angle AOD=90^\\circ$，$AE+EF+FD\\ge AD=\\sqrt{OA^2+OD^2}=2$。无印刷答案，自行求解。",
+   "answer": "A",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "平面向量综合问题（几何图形中的向量表示与最值）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">四棱锥O-ABCD侧棱sqrt2, 底面正方形边长sqrt3-1, E在OB F在OC</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"150\" y=\"80\" width=\"340\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"158\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">O顶点 A B C D底面</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">四棱锥O-ABCD侧棱sqrt2, 底面正方形边长sqrt3-1, E在OB F在OC</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"150\" y=\"80\" width=\"340\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"158\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">O顶点 A B C D底面</text></svg>",
+   "id": "mock-xhs16-math-g1-bixiu2-597a-6",
+   "no": "6",
+   "options": [
+    "A. 2",
+    "B. 4",
+    "C. $2\\sqrt2$",
+    "D. $4\\sqrt2$"
+   ],
+   "paperId": "mock-xhs16-math-g1-bixiu2-597a",
+   "province": "全国（人教A版必修第二册）",
+   "score": 5,
+   "source": "高一数学试题（24-597A）第6题",
+   "stem": "如图，在四棱锥$O-ABCD$中，侧棱长均为$\\sqrt2$，正方形$ABCD$的边长为$\\sqrt3-1$，$E,F$分别是线段$OB,OC$上的一点，则$AE+EF+FD$的最小值为（图：$O$为顶点，$ABCD$为正方形底面）",
+   "subject": "数学",
+   "tags": [
+    "四棱锥",
+    "展开图",
+    "折线最短"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "任选2条共$\\binom62=15$种，互相垂直的是3对对棱，概率$\\dfrac3{15}=\\dfrac15$。无印刷答案，自行求解。",
+   "answer": "D",
+   "checkpointTags": [
+    "古典概型的特征与计算公式",
+    "空间中直线与直线的位置关系（异面直线）"
+   ],
+   "id": "mock-xhs16-math-g1-bixiu2-597a-7",
+   "no": "7",
+   "options": [
+    "A. $\\dfrac16$",
+    "B. $\\dfrac13$",
+    "C. $\\dfrac2{15}$",
+    "D. $\\dfrac15$"
+   ],
+   "paperId": "mock-xhs16-math-g1-bixiu2-597a",
+   "province": "全国（人教A版必修第二册）",
+   "score": 5,
+   "source": "高一数学试题（24-597A）第7题",
+   "stem": "从正四面体$ABCD$的6条棱中任选2条，这2条棱所在直线互相垂直的概率为",
+   "subject": "数学",
+   "tags": [
+    "正四面体",
+    "对棱垂直",
+    "古典概型"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "设塔高$h$，则$CA=h$，$CB=\\dfrac{h}{1.5}=\\dfrac{2h}{3}$。余弦定理$22^2=h^2+\\dfrac{4h^2}{9}-2\\cdot h\\cdot\\dfrac{2h}{3}\\times0.75=\\dfrac{4h^2}{9}$，$h=33$米。无印刷答案，自行求解。",
+   "answer": "B",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "解三角形的综合计算（多小问递进）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">双塔塔底A B相距22米, 基点C测仰角45度与alpha(tan=1.5), cosACB=0.75</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"80\" y=\"90\" width=\"480\" height=\"90\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"88\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">东塔/西塔示意</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">双塔塔底A B相距22米, 基点C测仰角45度与alpha(tan=1.5), cosACB=0.75</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"80\" y=\"90\" width=\"480\" height=\"90\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"88\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">东塔/西塔示意</text></svg>",
+   "id": "mock-xhs16-math-g1-bixiu2-597a-8",
+   "no": "8",
+   "options": [
+    "A. 30米",
+    "B. 33米",
+    "C. 36米",
+    "D. 44米"
+   ],
+   "paperId": "mock-xhs16-math-g1-bixiu2-597a",
+   "province": "全国（人教A版必修第二册）",
+   "score": 5,
+   "source": "高一数学试题（24-597A）第8题",
+   "stem": "苏州双塔又称罗汉院双塔，位于江苏省苏州市凤凰街定慧寺巷的双塔院内，二塔“外貌”几乎完全一样（高度相等，二塔根据位置称为东塔和西塔）。某测绘小组为了测量苏州双塔的实际高度，选取了与塔底$A,B$（$A$为东塔塔底，$B$为西塔塔底）在同一水平面内的测量基点$C$，并测得$AB=22$米。在点$C$测得东塔顶的仰角为$45^\\circ$，在点$C$测得西塔顶的仰角为$\\alpha(\\tan\\alpha=1.5)$，且$\\cos\\angle ACB=0.75$，则苏州双塔的高度为",
+   "subject": "数学",
+   "tags": [
+    "仰角测量",
+    "余弦定理",
+    "实际应用"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "$\\langle\\overrightarrow{BA},\\overrightarrow{AD}\\rangle=150^\\circ=\\dfrac{5\\pi}6$，A错；$\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=\\dfrac12|AB|^2=\\dfrac23AD^2$，B对；$\\overrightarrow{DA}-\\overrightarrow{CA}=\\overrightarrow{DC}=\\overrightarrow{BD}$，C对；$\\overrightarrow{BD}$在$\\overrightarrow{BA}$上投影向量为$\\dfrac14\\overrightarrow{BA}$，D对。无印刷答案，自行求解。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "数量积判定垂直与求投影"
+   ],
+   "id": "mock-xhs16-math-g1-bixiu2-597a-9",
+   "no": "9",
+   "options": [
+    "A. $\\langle\\overrightarrow{BA},\\overrightarrow{AD}\\rangle=\\dfrac\\pi6$",
+    "B. $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=\\dfrac23\\overrightarrow{AD}^2$",
+    "C. $\\overrightarrow{BD}=\\overrightarrow{DA}-\\overrightarrow{CA}$",
+    "D. $\\overrightarrow{BD}$在$\\overrightarrow{BA}$上的投影向量为$\\dfrac14\\overrightarrow{BA}$"
+   ],
+   "paperId": "mock-xhs16-math-g1-bixiu2-597a",
+   "province": "全国（人教A版必修第二册）",
+   "score": 6,
+   "source": "高一数学试题（24-597A）第9题",
+   "stem": "在正$\\triangle ABC$中，$D$为$BC$的中点，则",
+   "subject": "数学",
+   "tags": [
+    "正三角形",
+    "向量数量积",
+    "投影向量"
+   ],
+   "type": "多选题",
+   "year": 2024
+  },
+  {
+   "analysis": "$z=1-i$，$|z|=\\sqrt2$，A错；$z^2=-2i$，$z^6=8i$虚部8，B对；$\\dfrac1{1+z^6}=\\dfrac1{1+8i}=\\dfrac{1-8i}{65}$，C对；$1-z^5=5-4i$在第四象限，D错。无印刷答案，自行求解。",
+   "answer": "BC",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "复数的模",
+    "共轭复数及其性质"
+   ],
+   "id": "mock-xhs16-math-g1-bixiu2-597a-10",
+   "no": "10",
+   "options": [
+    "A. $|z|=2$",
+    "B. $z^6$的虚部为8",
+    "C. $\\dfrac1{1+z^6}=\\dfrac{1-8i}{65}$",
+    "D. $1-z^5$在复平面内对应的点位于第二象限"
+   ],
+   "paperId": "mock-xhs16-math-g1-bixiu2-597a",
+   "province": "全国（人教A版必修第二册）",
+   "score": 6,
+   "source": "高一数学试题（24-597A）第10题",
+   "stem": "若$z=i^3+i^{16}$，则",
+   "subject": "数学",
+   "tags": [
+    "复数幂",
+    "复数模",
+    "复平面"
+   ],
+   "type": "多选题",
+   "year": 2024
+  },
+  {
+   "analysis": "侧面积$8\\times3=24$，A对；$A_1$到平面$BDD_1B_1$距离$\\sqrt2$，$A_1B=\\sqrt{13}$，线面角正切$\\dfrac{\\sqrt2}{\\sqrt{11}}=\\dfrac{\\sqrt{22}}{11}$，B对；异面直线$A_1B$与$B_1C$方向向量数量积得余弦$\\dfrac9{13}$，C错；三棱锥$A_1-ABD$体积2、表面积$8+\\sqrt{22}$，内切球半径$\\dfrac{6}{8+\\sqrt{22}}=\\dfrac{8-\\sqrt{22}}7$，D对。无印刷答案，自行求解。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "外接球与内切球问题",
+    "空间中直线与直线的位置关系（异面直线）"
+   ],
+   "id": "mock-xhs16-math-g1-bixiu2-597a-11",
+   "no": "11",
+   "options": [
+    "A. 正四棱柱$ABCD-A_1B_1C_1D_1$的侧面积为24",
+    "B. $A_1B$与平面$BDD_1B_1$所成角的正切值为$\\dfrac{\\sqrt{22}}{11}$",
+    "C. 异面直线$A_1B$与$B_1C$所成角的余弦值为$\\dfrac8{13}$",
+    "D. 三棱锥$A_1-ABD$内切球的半径为$\\dfrac{8-\\sqrt{22}}7$"
+   ],
+   "paperId": "mock-xhs16-math-g1-bixiu2-597a",
+   "province": "全国（人教A版必修第二册）",
+   "score": 6,
+   "source": "高一数学试题（24-597A）第11题",
+   "stem": "在正四棱柱$ABCD-A_1B_1C_1D_1$中，$AB=2,AA_1=3$，则",
+   "subject": "数学",
+   "tags": [
+    "正四棱柱",
+    "线面角",
+    "异面直线角",
+    "内切球"
+   ],
+   "type": "多选题",
+   "year": 2024
+  },
+  {
+   "analysis": "8个数据第40百分位数为排序后第4个数。已知数排序3,3,4,6,7,8,9，需第4个数为6，故$m\\ge6$，最小6。无印刷答案，自行求解。",
+   "answer": "6",
+   "checkpointTags": [
+    "百分位数的概念与求法",
+    "众数、中位数、平均数"
+   ],
+   "id": "mock-xhs16-math-g1-bixiu2-597a-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs16-math-g1-bixiu2-597a",
+   "province": "全国（人教A版必修第二册）",
+   "score": 5,
+   "source": "高一数学试题（24-597A）第12题",
+   "stem": "若一组数据$3,4,6,m,8,3,7,9$的第40百分位数为6，则正整数$m$的最小值为____。",
+   "subject": "数学",
+   "tags": [
+    "百分位数",
+    "数据排序"
+   ],
+   "type": "填空题",
+   "year": 2024
+  },
+  {
+   "analysis": "$\\boldsymbol{a}\\cdot\\boldsymbol{b}=t^2-16t>0$得$t<0$或$t>16$；排除同向共线$t=-\\dfrac1{16}$（此时$\\boldsymbol{a}=\\boldsymbol{b}$）。无印刷答案，自行求解。",
+   "answer": "$\\left(-\\infty,-\\dfrac1{16}\\right)\\cup\\left(-\\dfrac1{16},0\\right)\\cup(16,+\\infty)$",
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "向量的坐标表示与坐标运算"
+   ],
+   "id": "mock-xhs16-math-g1-bixiu2-597a-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs16-math-g1-bixiu2-597a",
+   "province": "全国（人教A版必修第二册）",
+   "score": 5,
+   "source": "高一数学试题（24-597A）第13题",
+   "stem": "已知向量$\\boldsymbol{a}=(t,-1),\\boldsymbol{b}=(t,16t),t\\ne0$，且$\\boldsymbol{a}$与$\\boldsymbol{b}$的夹角为锐角，则$t$的取值范围是____（用区间表示）。",
+   "subject": "数学",
+   "tags": [
+    "向量夹角",
+    "数量积",
+    "共线排除"
+   ],
+   "type": "填空题",
+   "year": 2024
+  },
+  {
+   "analysis": "连接$BD$交$AC$于$O$，由$PB\\parallel$平面$EAC$得$EO\\parallel PB$，$O$为$BD$中点，故$E$为$PD$中点，$\\lambda=\\dfrac12$。建系$D(0,0,0),A(5,0,0),C(0,5,0),E(0,0,2)$，外接球球心$\\left(\\dfrac52,\\dfrac52,1\\right)$，半径平方$\\dfrac{27}2$，表面积$54\\pi$。无印刷答案，自行求解。",
+   "answer": "$\\dfrac12$；$54\\pi$",
+   "checkpointTags": [
+    "直线与平面平行的判定定理",
+    "外接球与内切球问题",
+    "向量的坐标表示与坐标运算"
+   ],
+   "id": "mock-xhs16-math-g1-bixiu2-597a-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs16-math-g1-bixiu2-597a",
+   "province": "全国（人教A版必修第二册）",
+   "score": 5,
+   "source": "高一数学试题（24-597A）第14题",
+   "stem": "在底面为正方形的四棱锥$P-ABCD$中，$PD\\perp$平面$ABCD,AB=5,PD=4,\\overrightarrow{PE}=\\lambda\\overrightarrow{PD}$，$PB\\parallel$平面$EAC$，则$\\lambda=$____，四面体$ACDE$的外接球的表面积为____。",
+   "subject": "数学",
+   "tags": [
+    "线面平行",
+    "中位线",
+    "外接球"
+   ],
+   "type": "填空题",
+   "year": 2024
+  },
+  {
+   "analysis": "（1）$(0.010+a+0.025+0.035+a)\\times10=1$，$a=0.015$。（2）频率依次0.10,0.15,0.25,0.35,0.15，平均分$50\\times0.10+60\\times0.15+70\\times0.25+80\\times0.35+90\\times0.15=73$。（3）优秀频率0.15，估计$1200\\times0.15=180$人。无印刷答案，自行求解。",
+   "answer": "（1）$a=0.015$；（2）73分；（3）180人。",
+   "checkpointTags": [
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "众数、中位数、平均数"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">直方图: 45-55:0.010 55-65:a 65-75:0.025 75-85:0.035 85-95:a</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"60\" y=\"90\" width=\"520\" height=\"90\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"68\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">横轴成绩 纵轴频率/组距</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">直方图: 45-55:0.010 55-65:a 65-75:0.025 75-85:0.035 85-95:a</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"60\" y=\"90\" width=\"520\" height=\"90\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"68\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">横轴成绩 纵轴频率/组距</text></svg>",
+   "id": "mock-xhs16-math-g1-bixiu2-597a-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs16-math-g1-bixiu2-597a",
+   "province": "全国（人教A版必修第二册）",
+   "score": 13,
+   "source": "高一数学试题（24-597A）第15题",
+   "stem": "已知某校初二年级有1200名学生，在一次数学测试中，该年级所有学生的数学成绩全部在$[45,95]$内。现从该校初二年级的学生中随机抽取100名学生的数学成绩，按$[45,55),[55,65),[65,75),[75,85),[85,95]$分成5组，得到如图所示的频率分布直方图（各组频率/组距依次为0.010，$a$，0.025，0.035，$a$）。（1）求$a$的值；（2）估计该校初二年级学生这次数学测试的平均分（各组数据以该组数据的中点值作代表）；（3）记这次测试数学成绩不低于85分为“优秀”，估计该校初二年级这次测试数学成绩为“优秀”的学生人数。",
+   "subject": "数学",
+   "tags": [
+    "频率分布直方图",
+    "平均数估计",
+    "总体估计"
+   ],
+   "type": "解答题",
+   "year": 2024
+  },
+  {
+   "analysis": "建系$A(0,0,0),B(2,0,0),C(1,\\sqrt3,0),A_1(0,0,2),B_1(2,0,2),C_1(1,\\sqrt3,2)$，则$D(1,0,2),E\\left(\\dfrac32,\\dfrac{\\sqrt3}2,2\\right),G(2,0,1),F\\left(0,0,\\dfrac32\\right)$。（1）平面$ACG$方程$\\sqrt3x-y-2\\sqrt3z=0$，$B$到平面距离$\\dfrac{2\\sqrt3}{4}=\\dfrac{\\sqrt3}{2}$。（2）$\\overrightarrow{DE}=\\overrightarrow{AC}$方向、$\\overrightarrow{DF}=-\\dfrac12\\overrightarrow{AG}$，故平面$DEF\\parallel$平面$ACG$。无印刷答案，自行求解。",
+   "answer": "（1）$\\dfrac{\\sqrt3}{2}$；（2）证明见解析。",
+   "checkpointTags": [
+    "点到平面的距离",
+    "平面与平面平行的判定定理",
+    "向量的坐标表示与坐标运算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">正三棱柱各棱长2, D E G为A1B1 B1C1 BB1中点, AF=3FA1</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"120\" y=\"80\" width=\"400\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"128\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">A B C下底 A1 B1 C1上底</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">正三棱柱各棱长2, D E G为A1B1 B1C1 BB1中点, AF=3FA1</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"120\" y=\"80\" width=\"400\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"128\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">A B C下底 A1 B1 C1上底</text></svg>",
+   "id": "mock-xhs16-math-g1-bixiu2-597a-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs16-math-g1-bixiu2-597a",
+   "province": "全国（人教A版必修第二册）",
+   "score": 15,
+   "source": "高一数学试题（24-597A）第16题",
+   "stem": "如图，在各棱长均为2的正三棱柱$ABC-A_1B_1C_1$中，$D,E,G$分别为$A_1B_1,B_1C_1,BB_1$的中点，$\\overrightarrow{AF}=3\\overrightarrow{FA_1}$。（1）求点$B$到平面$ACG$的距离；（2）证明：平面$ACG\\parallel$平面$DEF$。",
+   "subject": "数学",
+   "tags": [
+    "正三棱柱",
+    "点到平面距离",
+    "面面平行"
+   ],
+   "type": "解答题",
+   "year": 2024
+  },
+  {
+   "analysis": "（1）第3次为甲有甲甲甲（$0.7\\times0.7$）与甲乙甲（$0.3\\times0.5$）两种，概率$0.49+0.15=0.64$。（2）投篮人序列以乙开头、乙出现至少4次，逐一枚举序列概率求和得$\\dfrac7{32}$。无印刷答案，自行求解。",
+   "answer": "（1）0.64；（2）$\\dfrac7{32}$。",
+   "checkpointTags": [
+    "独立事件概率的计算",
+    "古典概型的特征与计算公式"
+   ],
+   "id": "mock-xhs16-math-g1-bixiu2-597a-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs16-math-g1-bixiu2-597a",
+   "province": "全国（人教A版必修第二册）",
+   "score": 15,
+   "source": "高一数学试题（24-597A）第17题",
+   "stem": "甲、乙两人投篮，每次由其中一人投篮，规则如下：若命中，则此人继续投篮，若未命中，则换对方投篮。已知甲每次投篮的命中率均为0.7，乙每次投篮的命中率均为0.5，甲、乙每次投篮的结果相互独立。（1）若第1次投篮的人是甲，求第3次投篮的人是甲的概率；（2）若第1次投篮的人是乙，求前5次投篮中乙投篮次数不少于4的概率。",
+   "subject": "数学",
+   "tags": [
+    "独立事件",
+    "投篮规则",
+    "枚举概率"
+   ],
+   "type": "解答题",
+   "year": 2024
+  },
+  {
+   "analysis": "（1）$4=a^2+b^2-ab=(a+b)^2-3ab\\ge\\dfrac{(a+b)^2}{4}$，$a+b\\le4$，周长最大6。（2）（i）由正弦定理$a\\cos B-b\\cos A=2R\\sin(A-B)=\\dfrac{\\sqrt6}{3}$，代入$\\sin(A-B)$得$R=\\dfrac{\\sqrt{15}}3$。（ii）$\\sin C=\\dfrac{c}{2R}=\\dfrac{\\sqrt{15}}5$，$\\sin A\\sin B=\\dfrac{\\sqrt{10}}4$，$ab=4R^2\\sin A\\sin B=\\dfrac{5\\sqrt{10}}3$，面积$\\dfrac12ab\\sin C=\\dfrac{5\\sqrt6}{6}$。无印刷答案，自行求解。",
+   "answer": "（1）6；（2）（i）$\\dfrac{\\sqrt{15}}3$；（ii）$\\dfrac{5\\sqrt6}{6}$。",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "正弦定理",
+    "解三角形中的范围与最值问题"
+   ],
+   "id": "mock-xhs16-math-g1-bixiu2-597a-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs16-math-g1-bixiu2-597a",
+   "province": "全国（人教A版必修第二册）",
+   "score": 17,
+   "source": "高一数学试题（24-597A）第18题",
+   "stem": "在锐角$\\triangle ABC$中，$a,b,c$分别是内角$A,B,C$的对边，且$c=2$。（1）若$C=\\dfrac\\pi3$，求$\\triangle ABC$周长的最大值。（2）设$a\\cos B=b\\cos A+\\dfrac{\\sqrt6}{3},\\sin(A-B)=\\dfrac{\\sqrt{10}}{10}$。（i）求$\\triangle ABC$外接圆的半径$R$；（ii）求$\\triangle ABC$的面积。",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "外接圆半径",
+    "三角形面积"
+   ],
+   "type": "解答题",
+   "year": 2024
+  },
+  {
+   "analysis": "（1）$BD\\perp AC$且$BD\\perp PO$（$O$为底面中心），故$BD\\perp$平面$PAC$，平面$PAC\\perp$平面$PBD$。（2）设底边$s$、高$h$，$h^2+\\dfrac{s^2}{2}=18$，$P$到$BC$距离平方$h^2+\\dfrac{s^2}{4}=17$，解得$s=2,h=4$，二面角正切$\\dfrac{h}{s/2}=4$。（3）体积$V=\\dfrac13s^2h$，约束$h^2+\\dfrac{s^2}{2}=18$。令$t=\\dfrac{s^2}{2}$，最大化$t^2(18-t)$，由均值不等式$t=12$时最大，此时$h=\\sqrt6$，$V_{\\max}=8\\sqrt6$。无印刷答案，自行求解。",
+   "answer": "（1）证明见解析；（2）4；（3）$8\\sqrt6$。",
+   "checkpointTags": [
+    "平面与平面垂直的判定与性质",
+    "二面角的向量求法",
+    "柱、锥、台的表面积与体积"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">正四棱锥P-ABCD, PA=3sqrt2</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"150\" y=\"80\" width=\"340\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"158\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">P顶点 ABCD正方形底面</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">正四棱锥P-ABCD, PA=3sqrt2</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"150\" y=\"80\" width=\"340\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"158\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">P顶点 ABCD正方形底面</text></svg>",
+   "id": "mock-xhs16-math-g1-bixiu2-597a-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs16-math-g1-bixiu2-597a",
+   "province": "全国（人教A版必修第二册）",
+   "score": 17,
+   "source": "高一数学试题（24-597A）第19题",
+   "stem": "如图，在正四棱锥$P-ABCD$中，$PA=3\\sqrt2$。（1）证明：平面$PAC\\perp$平面$PBD$。（2）若以$P$为球心，半径为$\\sqrt{17}$的球与直线$BC$只有1个公共点，求二面角$P-BC-A$的正切值。（3）已知当$x=\\sqrt6$时，$f(x)=x^3-18x(x>0)$取得最小值。请根据这条信息求正四棱锥$P-ABCD$体积的最大值。",
+   "subject": "数学",
+   "tags": [
+    "正四棱锥",
+    "面面垂直",
+    "二面角",
+    "体积最值"
+   ],
+   "type": "解答题",
+   "year": 2024
+  }
+ ]
+}

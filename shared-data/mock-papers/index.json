@@ -1,5 +1,5 @@
 {
- "batch": "抖音第十批合入（2026-12-13，Victoria明确同意）新增5套/59题（生物6、化学2、数学36、物理15；终查重剔除26题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计986套、结构化979套/13569题，距25000差11431道。三镜像已同步。语文/地理零新增。",
+ "batch": "小红书16批合入（2026-12-13，Victoria明确同意）新增18套/306题（化学38、数学148、物理71、生物49；终查重剔除21题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1004套、结构化997套/13875题，距25000差11125道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -30385,24 +30385,582 @@
    "title": "2025—2026学年高二（上）期末教学质量检测物理必修3（抖音第十批）",
    "totalScore": 100,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2025人教版高中化学选必二单元卷第二章分子结构与性质",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs16-chem-xuanbi2-ch2-fenzi",
+   "note": "小红书16批合入（双验闸门，终查重后入库22题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2025人教版高中化学选必二单元卷第二章分子结构与性质",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "人教版选择性必修二",
+   "questionCount": 22,
+   "structure": {
+    "objective": 18,
+    "subjective": 4
+   },
+   "structuredFile": "mock-xhs16-chem-xuanbi2-ch2-fenzi.json",
+   "subject": "化学",
+   "title": "2025人教版高中化学选必二单元卷第二章分子结构与性质",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "高二化学选择性必修二综合测试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs16-chem-xuanbi2-comprehensive-g2",
+   "note": "小红书16批合入（双验闸门，终查重后入库16题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高二化学选择性必修二综合测试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "高二选择性必修二",
+   "questionCount": 16,
+   "structure": {
+    "objective": 13,
+    "subjective": 3
+   },
+   "structuredFile": "mock-xhs16-chem-xuanbi2-comprehensive-g2.json",
+   "subject": "化学",
+   "title": "高二化学选择性必修二综合测试卷",
+   "totalScore": 81,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "数学选择性必修第二册第四章质量评估·数列",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs16-math-xuanbi2-ch4-shulie",
+   "note": "小红书16批合入（双验闸门，终查重后入库8题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学选择性必修第二册第四章质量评估·数列",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "人教A版选择性必修第二册",
+   "questionCount": 8,
+   "structure": {
+    "objective": 5,
+    "subjective": 3
+   },
+   "structuredFile": "mock-xhs16-math-xuanbi2-ch4-shulie.json",
+   "subject": "数学",
+   "title": "数学选择性必修第二册第四章质量评估·数列",
+   "totalScore": 52,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "数学选择性必修第二册模块综合检测（一）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs16-math-xuanbi2-module1",
+   "note": "小红书16批合入（双验闸门，终查重后入库20题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学选择性必修第二册模块综合检测（一）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "人教A版选择性必修第二册",
+   "questionCount": 20,
+   "structure": {
+    "objective": 12,
+    "subjective": 8
+   },
+   "structuredFile": "mock-xhs16-math-xuanbi2-module1.json",
+   "subject": "数学",
+   "title": "数学选择性必修第二册模块综合检测（一）",
+   "totalScore": 133,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "数学选择性必修第二册模块综合检测（二）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs16-math-xuanbi2-module2",
+   "note": "小红书16批合入（双验闸门，终查重后入库22题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学选择性必修第二册模块综合检测（二）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "人教A版选择性必修第二册",
+   "questionCount": 22,
+   "structure": {
+    "objective": 12,
+    "subjective": 10
+   },
+   "structuredFile": "mock-xhs16-math-xuanbi2-module2.json",
+   "subject": "数学",
+   "title": "数学选择性必修第二册模块综合检测（二）",
+   "totalScore": 150,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "运城市2024-2025学年第一学期期末调研测试高一物理",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs16-phys-yuncheng-g1-2025",
+   "note": "小红书16批合入（双验闸门，终查重后入库12题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "运城市2024-2025学年第一学期期末调研测试高一物理",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "山西运城",
+   "questionCount": 12,
+   "structure": {
+    "objective": 7,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs16-phys-yuncheng-g1-2025.json",
+   "subject": "物理",
+   "title": "运城市2024-2025学年第一学期期末调研测试高一物理",
+   "totalScore": 86,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "漳州市2023-2024学年（上）期末高中教学质量检测高一物理（必修1）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs16-phys-zhangzhou-g1-2024",
+   "note": "小红书16批合入（双验闸门，终查重后入库15题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "漳州市2023-2024学年（上）期末高中教学质量检测高一物理（必修1）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "福建漳州",
+   "questionCount": 15,
+   "structure": {
+    "objective": 8,
+    "subjective": 7
+   },
+   "structuredFile": "mock-xhs16-phys-zhangzhou-g1-2024.json",
+   "subject": "物理",
+   "title": "漳州市2023-2024学年（上）期末高中教学质量检测高一物理（必修1）",
+   "totalScore": 100,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "人体的内环境与稳态（练习）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs16-bio-neihuanjing-practice",
+   "note": "小红书16批合入（双验闸门，终查重后入库12题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "人体的内环境与稳态（练习）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（章节练习）",
+   "questionCount": 12,
+   "structure": {
+    "objective": 10,
+    "subjective": 2
+   },
+   "structuredFile": "mock-xhs16-bio-neihuanjing-practice.json",
+   "subject": "生物",
+   "title": "人体的内环境与稳态（练习）",
+   "totalScore": 70,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "第1章 人体的内环境与稳态",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs16-bio-xuanbi1-ch1",
+   "note": "小红书16批合入（双验闸门，终查重后入库21题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "第1章 人体的内环境与稳态",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（5·3高中同步增分测评卷）",
+   "questionCount": 21,
+   "structure": {
+    "objective": 16,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs16-bio-xuanbi1-ch1.json",
+   "subject": "生物",
+   "title": "第1章 人体的内环境与稳态",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "第2章 神经调节",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs16-bio-xuanbi1-ch2",
+   "note": "小红书16批合入（双验闸门，终查重后入库16题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "第2章 神经调节",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（5·3高中同步增分测评卷）",
+   "questionCount": 16,
+   "structure": {
+    "objective": 16,
+    "subjective": 0
+   },
+   "structuredFile": "mock-xhs16-bio-xuanbi1-ch2.json",
+   "subject": "生物",
+   "title": "第2章 神经调节",
+   "totalScore": 40,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高一数学试题（24-597A）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs16-math-g1-bixiu2-597a",
+   "note": "小红书16批合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高一数学试题（24-597A）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（人教A版必修第二册）",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-xhs16-math-g1-bixiu2-597a.json",
+   "subject": "数学",
+   "title": "高一数学试题（24-597A）",
+   "totalScore": 150,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "高一数学教学质量检测",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs16-math-g1-quality",
+   "note": "小红书16批合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高一数学教学质量检测",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（高一教学质量检测）",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-xhs16-math-g1-quality.json",
+   "subject": "数学",
+   "title": "高一数学教学质量检测",
+   "totalScore": 150,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs16-math-huazhong-g1-final",
+   "note": "小红书16批合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "湖北武汉华中师大一附中",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-xhs16-math-huazhong-g1-final.json",
+   "subject": "数学",
+   "title": "华中师大一附中2023—2024学年度下学期期末检测高一年级数学试题",
+   "totalScore": 150,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "2026年选择性必修三综合提升卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs16-phys-xuanbi3-head",
+   "note": "小红书16批合入（双验闸门，终查重后入库13题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026年选择性必修三综合提升卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（子羽物理）",
+   "questionCount": 13,
+   "structure": {
+    "objective": 10,
+    "subjective": 3
+   },
+   "structuredFile": "mock-xhs16-phys-xuanbi3-head.json",
+   "subject": "物理",
+   "title": "2026年选择性必修三综合提升卷",
+   "totalScore": 75,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2024至2025学年度高一下学期期末联考试卷数学",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs16-math-g1-final-2025",
+   "note": "小红书16批合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2024至2025学年度高一下学期期末联考试卷数学",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（高一期末联考）",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-xhs16-math-g1-final-2025.json",
+   "subject": "数学",
+   "title": "2024至2025学年度高一下学期期末联考试卷数学",
+   "totalScore": 150,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "高中数学选择性必修二第四章数列单元测试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs16-math-xuanbi2-seq",
+   "note": "小红书16批合入（双验闸门，终查重后入库22题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高中数学选择性必修二第四章数列单元测试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（单元测试）",
+   "questionCount": 22,
+   "structure": {
+    "objective": 12,
+    "subjective": 10
+   },
+   "structuredFile": "mock-xhs16-math-xuanbi2-seq.json",
+   "subject": "数学",
+   "title": "高中数学选择性必修二第四章数列单元测试卷",
+   "totalScore": 150,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2025-2026学年高一上学期期末模拟卷02物理",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs16-phys-g1-final02",
+   "note": "小红书16批合入（双验闸门，终查重后入库13题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2025-2026学年高一上学期期末模拟卷02物理",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（高一期末模拟）",
+   "questionCount": 13,
+   "structure": {
+    "objective": 8,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs16-phys-g1-final02.json",
+   "subject": "物理",
+   "title": "2025-2026学年高一上学期期末模拟卷02物理",
+   "totalScore": 95,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2025/2026学年度第二学期期末抽测高二物理试题",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs16-phys-g2-final-2026",
+   "note": "小红书16批合入（双验闸门，终查重后入库18题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2025/2026学年度第二学期期末抽测高二物理试题",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（高二期末）",
+   "questionCount": 18,
+   "structure": {
+    "objective": 12,
+    "subjective": 6
+   },
+   "structuredFile": "mock-xhs16-phys-g2-final-2026.json",
+   "subject": "物理",
+   "title": "2025/2026学年度第二学期期末抽测高二物理试题",
+   "totalScore": 119,
+   "year": 2026
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 191,
-   "structured": 2387
+   "papers": 193,
+   "structured": 2425
   },
   "数学": {
-   "papers": 225,
-   "structured": 2829
+   "papers": 233,
+   "structured": 2977
   },
   "物理": {
-   "papers": 174,
-   "structured": 2012
+   "papers": 179,
+   "structured": 2083
   },
   "生物": {
-   "papers": 178,
-   "structured": 2256
+   "papers": 181,
+   "structured": 2305
   },
   "英语": {
    "papers": 218,
@@ -30413,11 +30971,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 986,
+  "papers": 1004,
   "searchIndexEntries": 728,
-  "structuredPapers": 979,
-  "structuredQuestions": 13569
+  "structuredPapers": 997,
+  "structuredQuestions": 13875
  },
  "updatedAt": "2026-12-13",
- "version": 98
+ "version": 99
 }

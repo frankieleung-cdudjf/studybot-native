@@ -1,0 +1,419 @@
+{
+ "answerNote": "本线仅含该卷第1~2页：1~5题完整，无印刷答案，独立求解；6题题干完整但选项在下一页（不在本线范围），不完整跳过并明示。单选题分值原卷未标注，按每题4分暂存。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs16-phys-xuanbi3-head",
+  "province": "全国（子羽物理）",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$X$为质子${}^{1}_{1}\\mathrm{H}$，$Y$为中子；卢瑟福反应是人工转变不是聚变；裂变前后质量数守恒，C对；${}^{144}\\mathrm{Ba}$比结合能比${}^{235}\\mathrm{U}$大，D错。无印刷答案，自行求解。",
+   "answer": "C",
+   "checkpointTags": [
+    "核反应方程与守恒定律",
+    "重核裂变",
+    "比结合能与比结合能曲线"
+   ],
+   "id": "mock-xhs16-phys-xuanbi3-head-1",
+   "no": "1",
+   "options": [
+    "A. 卢瑟福发现新核素的核反应属于核聚变",
+    "B. 核反应方程中的$X$是中子",
+    "C. ${}^{235}_{92}\\mathrm{U}$裂变反应前后质量数守恒",
+    "D. ${}^{144}_{56}\\mathrm{Ba}$的比结合能比${}^{235}_{92}\\mathrm{U}$的比结合能小"
+   ],
+   "paperId": "mock-xhs16-phys-xuanbi3-head",
+   "province": "全国（子羽物理）",
+   "score": 4,
+   "source": "2026年选择性必修三综合提升卷第1题",
+   "stem": "卢瑟福用$\\alpha$粒子轰击氮原子核发现新核素，核反应方程为${}^{14}_{7}\\mathrm{N}+{}^{4}_{2}\\mathrm{He}\\rightarrow{}^{17}_{8}\\mathrm{O}+X$；核电站反应堆中，一种典型的裂变反应为${}^{235}_{92}\\mathrm{U}+Y\\rightarrow{}^{144}_{56}\\mathrm{Ba}+{}^{89}_{36}\\mathrm{Kr}+3Y$。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "核反应方程",
+    "裂变",
+    "比结合能"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "水柱上升使气体体积减小。由理想气体状态方程，体积减小时温度与压强不能同时使体积增大：B、C、D均导致体积增大，只有温度降低且压强增大可能使体积减小（外界压强增大时水柱亦可上升）。",
+   "answer": "A",
+   "checkpointTags": [
+    "理想气体与状态方程",
+    "封闭气体压强的计算：液柱与活塞",
+    "状态方程的综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">玻璃泡在上、细玻璃管下端插入水槽，水柱位于管内</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">玻璃泡在上、细玻璃管下端插入水槽，水柱位于管内</text></g></svg>",
+   "id": "mock-xhs16-phys-ziyu-partial-7",
+   "no": "7",
+   "options": [
+    "A. 温度降低，压强增大",
+    "B. 温度升高，压强不变",
+    "C. 温度升高，压强减小",
+    "D. 温度不变，压强减小"
+   ],
+   "paperId": "mock-xhs16-phys-xuanbi3-head",
+   "province": "全国（子羽物理）",
+   "score": 4,
+   "source": "小红书16批子羽物理第7题",
+   "stem": "伽利略测温装置：玻璃管上端与导热良好的玻璃泡连通，下端插入水中，泡内封闭一定质量空气（理想气体）。若玻璃管中水柱上升，则玻璃泡内气体的变化可能是（）【图示转述：玻璃泡在上、细玻璃管下端插入水槽，水柱位于管内】",
+   "subject": "物理",
+   "tags": [
+    "理想气体",
+    "测温装置",
+    "体积变化",
+    "状态方程"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A→B的V-T图线延长线过原点，为等压过程；B→C体积不变、温度降低，压强变小；C→D温度不变、体积变小，压强变大。",
+   "answer": "C",
+   "checkpointTags": [
+    "V-T 图像与 p-T 图像",
+    "三种等值过程图像辨析",
+    "气体图像问题与循环过程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">V-T图：A到B为过原点方向斜线，B到C水平向左</text><text x=\"20\" y=\"227\" font-size=\"15\">，C到D竖直向下</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">V-T图：A到B为过原点方向斜线，B到C水平向左</text><text x=\"20\" y=\"227\" font-size=\"15\">，C到D竖直向下</text></g></svg>",
+   "id": "mock-xhs16-phys-ziyu-partial-8",
+   "no": "8",
+   "options": [
+    "A. A→B过程温度升高，压强变大",
+    "B. B→C过程体积不变，压强变大",
+    "C. B→C过程体积不变，压强变小",
+    "D. C→D过程体积变小，压强变小"
+   ],
+   "paperId": "mock-xhs16-phys-xuanbi3-head",
+   "province": "全国（子羽物理）",
+   "score": 4,
+   "source": "小红书16批子羽物理第8题",
+   "stem": "一定质量理想气体由状态A经B、C到D，V-T图像如图所示，下列判断正确的是（）【图示转述：V-T图：A到B为过原点方向斜线，B到C水平向左，C到D竖直向下】",
+   "subject": "物理",
+   "tags": [
+    "V-T图像",
+    "等压过程",
+    "等容过程",
+    "等温过程"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "a→b等温膨胀，内能不变且对外做功，故吸热。b→c绝热膨胀温度降低。c→d→a内能增加，放热量小于外界做功。高温等温膨胀吸热大于低温等温压缩放热。",
+   "answer": "A",
+   "checkpointTags": [
+    "循环过程的能量分析",
+    "气体图像问题与循环过程",
+    "热力学第一定律与符号规则"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">p-V图顺时针循环：a最高压小体积，b、c依次膨</text><text x=\"20\" y=\"227\" font-size=\"15\">胀降压，d压缩回a</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">p-V图顺时针循环：a最高压小体积，b、c依次膨</text><text x=\"20\" y=\"227\" font-size=\"15\">胀降压，d压缩回a</text></g></svg>",
+   "id": "mock-xhs16-phys-ziyu-partial-9",
+   "no": "9",
+   "options": [
+    "A. a→b过程气体吸收热量，内能不变",
+    "B. b→c过程气体对外做功，温度不变",
+    "C. c→d→a过程气体放出的热量大于外界对气体做的功",
+    "D. a→b吸收的热量小于c→d放出的热量"
+   ],
+   "paperId": "mock-xhs16-phys-xuanbi3-head",
+   "province": "全国（子羽物理）",
+   "score": 4,
+   "source": "小红书16批子羽物理第9题",
+   "stem": "一定质量理想气体经历循环a→b→c→d→a，a→b与c→d为等温过程，b→c与d→a无热量交换，p-V图像如图所示。下列说法正确的是（）【图示转述：p-V图顺时针循环：a最高压小体积，b、c依次膨胀降压，d压缩回a】",
+   "subject": "物理",
+   "tags": [
+    "循环过程",
+    "等温过程",
+    "绝热过程",
+    "热力学第一定律"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "r=r0时合力为零、Ep最小；引力与斥力始终同时存在；r>r0时分子力先增大后减小；r<r0且r减小时斥力与Ep均增大。",
+   "answer": "B",
+   "checkpointTags": [
+    "分子力随距离的变化 F-r 图像",
+    "平衡位置 r₀ 与分子力的表现",
+    "分子势能曲线 Ep-r 图像"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">F曲线在r0处过零，Ep曲线在r0处取最小值</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">F曲线在r0处过零，Ep曲线在r0处取最小值</text></g></svg>",
+   "id": "mock-xhs16-phys-ziyu-partial-10",
+   "no": "10",
+   "options": [
+    "A. r=r0时F=0，Ep最大",
+    "B. r<r0时分子间仍存在引力作用",
+    "C. r>r0时随r增大F和Ep均增大",
+    "D. r<r0时随r减小F和Ep均减小"
+   ],
+   "paperId": "mock-xhs16-phys-xuanbi3-head",
+   "province": "全国（子羽物理）",
+   "score": 4,
+   "source": "小红书16批子羽物理第10题",
+   "stem": "分子力F与分子势能Ep随分子间距离r变化的示意图如图所示，下列描述正确的是（）【图示转述：F曲线在r0处过零，Ep曲线在r0处取最小值】",
+   "subject": "物理",
+   "tags": [
+    "分子力",
+    "分子势能",
+    "平衡位置"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由质量数与电荷数守恒得X为电子；这是人工转变加β衰变而非聚变；半衰期与温度无关；两个半衰期后剩余四分之一，衰变四分之三。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "核反应方程与守恒定律",
+    "半衰期",
+    "半衰期的计算",
+    "α 衰变与 β 衰变"
+   ],
+   "id": "mock-xhs16-phys-ziyu-partial-11",
+   "no": "11",
+   "options": [
+    "A. X是${}^{0}_{-1}\\mathrm{e}$",
+    "B. 该反应为核聚变反应",
+    "C. 温度升高时钚-239半衰期仍为2.41万年",
+    "D. 1g钚-239经过4.82万年有$\\dfrac{3}{4}$g发生了衰变"
+   ],
+   "paperId": "mock-xhs16-phys-xuanbi3-head",
+   "province": "全国（子羽物理）",
+   "score": 5,
+   "source": "小红书16批子羽物理第11题",
+   "stem": "利用中子轰击铀-238，生成物衰变后成为钚-239，核反应方程为${}^{238}_{92}\\mathrm{U}+{}^{1}_{0}\\mathrm{n}\\rightarrow{}^{239}_{94}\\mathrm{Pu}+2\\mathrm{X}$。钚-239半衰期为2.41万年，下列说法正确的是（）",
+   "subject": "物理",
+   "tags": [
+    "核反应方程",
+    "半衰期",
+    "β衰变"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "a的遏止电压绝对值大，频率高；α散射支持核式结构；裂变释放结合能并有质量亏损；温度升高时峰值向短波即高频方向移动，D错。",
+   "answer": "ABC",
+   "checkpointTags": [
+    "光电管与光电流：饱和电流与遏止电压",
+    "α 粒子散射实验",
+    "比结合能与比结合能曲线",
+    "黑体辐射的实验规律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">四幅小图并列：I-U曲线、α散射装置、比结合能曲</text><text x=\"20\" y=\"227\" font-size=\"15\">线、不同温度黑体辐射曲线</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">四幅小图并列：I-U曲线、α散射装置、比结合能曲</text><text x=\"20\" y=\"227\" font-size=\"15\">线、不同温度黑体辐射曲线</text></g></svg>",
+   "id": "mock-xhs16-phys-ziyu-partial-12",
+   "no": "12",
+   "options": [
+    "A. 甲图中a光频率大于b光频率",
+    "B. 乙图α粒子散射实验使卢瑟福提出原子核式结构模型",
+    "C. 丙图中铀-235裂变成A、B原子核，A、B总质量小于铀-235质量",
+    "D. 丁图中黑体温度升高时辐射强度极大值向频率较低方向移动"
+   ],
+   "paperId": "mock-xhs16-phys-xuanbi3-head",
+   "province": "全国（子羽物理）",
+   "score": 5,
+   "source": "小红书16批子羽物理第12题",
+   "stem": "甲为光电效应光电流与电压关系图（a、b、c三光，a的遏止电压绝对值最大），乙为α粒子散射实验，丙为比结合能随质量数变化曲线，丁为黑体辐射强度随波长变化曲线。下列说法正确的是（）【图示转述：四幅小图并列：I-U曲线、α散射装置、比结合能曲线、不同温度黑体辐射曲线】",
+   "subject": "物理",
+   "tags": [
+    "光电效应",
+    "α散射",
+    "比结合能",
+    "黑体辐射"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "a光子能量4.9eV，最大初动能1.7eV，A错；反向电压3.2V大于遏止电压1.7V，B对；b光子能量2.8eV小于逸出功不能逸出，C错。最不利的沿板面逸出电子横向位移为$2d\\sqrt{\\dfrac{1.7}{U_{PQ}}}$，不超过0.25d需U_{PQ}约不小于109V，D对。",
+   "answer": "BD",
+   "checkpointTags": [
+    "能级跃迁与光子能量",
+    "爱因斯坦光电效应方程",
+    "光电管与光电流：饱和电流与遏止电压",
+    "类平抛运动的分解方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">左侧汞能级图，右侧P、Q两圆板正对，Q中心小圆为</text><text x=\"20\" y=\"227\" font-size=\"15\">钙膜，板距d</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">左侧汞能级图，右侧P、Q两圆板正对，Q中心小圆为</text><text x=\"20\" y=\"227\" font-size=\"15\">钙膜，板距d</text></g></svg>",
+   "id": "mock-xhs16-phys-ziyu-partial-13",
+   "no": "13",
+   "options": [
+    "A. 用a光照射时逸出光电子初动能均为4.9eV",
+    "B. 用a光照射且U_{PQ}=-3.2V时灵敏电流计示数为0",
+    "C. 用b光照射时单位时间产生的光电子数量比a光多",
+    "D. 用a光照射且U_{PQ}>109V时灵敏电流计示数为饱和电流值"
+   ],
+   "paperId": "mock-xhs16-phys-xuanbi3-head",
+   "province": "全国（子羽物理）",
+   "score": 5,
+   "source": "小红书16批子羽物理第13题",
+   "stem": "汞原子能级：n=1为-10.4eV，n=2为-5.50eV，n=3为-2.70eV。n=2跃迁到n=1产生a光，n=3跃迁到n=2产生b光，a、b光功率相同。真空中半径均为0.5d的圆形金属板P、Q正对平行放置，板距d，Q中心镀半径0.25d的圆形钙膜，钙逸出功3.2eV。P、Q与灵敏电流计及可调电源连接，电压记为U_{PQ}，光电子逸出方向各不相同，忽略重力与相互作用及边缘效应。则（）【图示转述：左侧汞能级图，右侧P、Q两圆板正对，Q中心小圆为钙膜，板距d】",
+   "subject": "物理",
+   "tags": [
+    "能级跃迁",
+    "光电效应",
+    "遏止电压",
+    "饱和电流",
+    "类平抛"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A到B的pV增大、温度升高且膨胀吸热；B到C等容升压升温，内能增大；C到A的p与V成正比而非等温；A体积与温度均小于C。",
+   "answer": "AD",
+   "checkpointTags": [
+    "气体图像问题与循环过程",
+    "p-V 图像中功的计算",
+    "温度的微观意义：分子平均动能"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">p-V图：A(V0,p0)、B(3V0,介于p0</text><text x=\"20\" y=\"227\" font-size=\"15\">与3p0)、C(3V0,3p0)，C回A为斜线</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">p-V图：A(V0,p0)、B(3V0,介于p0</text><text x=\"20\" y=\"227\" font-size=\"15\">与3p0)、C(3V0,3p0)，C回A为斜线</text></g></svg>",
+   "id": "mock-xhs16-phys-ziyu-partial-14",
+   "no": "14",
+   "options": [
+    "A. A到B气体吸收热量，内能增大",
+    "B. B到C气体吸收热量，内能不变",
+    "C. C到A气体做等温变化",
+    "D. 状态A与C相比，分子平均距离较小，分子平均动能较小"
+   ],
+   "paperId": "mock-xhs16-phys-xuanbi3-head",
+   "province": "全国（子羽物理）",
+   "score": 5,
+   "source": "小红书16批子羽物理第14题",
+   "stem": "一定量理想气体状态变化A→B→C→A的p-V图像如图所示，A为(V0,p0)，C为(3V0,3p0)，B的体积为3V0且位于A、C之间。下列说法正确的是（）【图示转述：p-V图：A(V0,p0)、B(3V0,介于p0与3p0)、C(3V0,3p0)，C回A为斜线】",
+   "subject": "物理",
+   "tags": [
+    "p-V图像",
+    "内能",
+    "分子平均动能"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "活塞平衡得气体压强$p_0+\\dfrac{mg}{S}$且恒定；体积由V0增至3V0，温度由300K升至900K；A到B做功为压强乘V0；全程做功为压强乘2V0，吸热等于ΔU加该功，D符号错。",
+   "answer": "AC",
+   "checkpointTags": [
+    "盖-吕萨克定律",
+    "封闭气体压强的计算：液柱与活塞",
+    "ΔU、W、Q 的综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">甲为汽缸活塞与上方报警器，乙为V-T图A(V0,</text><text x=\"20\" y=\"227\" font-size=\"15\">300K)到B(2V0,600K)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">甲为汽缸活塞与上方报警器，乙为V-T图A(V0,</text><text x=\"20\" y=\"227\" font-size=\"15\">300K)到B(2V0,600K)</text></g></svg>",
+   "id": "mock-xhs16-phys-ziyu-partial-15",
+   "no": "15",
+   "options": [
+    "A. 报警温度为900K",
+    "B. 封闭气体压强为$p_0-\\dfrac{mg}{S}$",
+    "C. A到B气体对外做功为$\\left(p_0+\\dfrac{mg}{S}\\right)V_0$",
+    "D. 初始到报警气体吸收热量为$\\Delta U-2\\left(p_0+\\dfrac{mg}{S}\\right)V_0$"
+   ],
+   "paperId": "mock-xhs16-phys-xuanbi3-head",
+   "province": "全国（子羽物理）",
+   "score": 5,
+   "source": "小红书16批子羽物理第15题",
+   "stem": "恒压高温报警器：导热圆柱汽缸开口向上，质量m、横截面积S的活塞封闭理想气体，初始体积V0、温度300K。环境温度缓慢升高，活塞接触报警器下端时报警，报警前气体由初始状态A变化到状态B的V-T图像如图所示（B为2V0、600K）。缸外大气压p0，开始报警时体积为3V0，初始到报警内能增加ΔU，忽略摩擦。则（）【图示转述：甲为汽缸活塞与上方报警器，乙为V-T图A(V0,300K)到B(2V0,600K)】",
+   "subject": "物理",
+   "tags": [
+    "等压过程",
+    "活塞平衡",
+    "热力学第一定律"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)活塞平衡：$p_1S=p_0S+kx_0=2p_0S$，得$p_1=2p_0$。(2)压缩量2x0时活塞右移x0，气柱长$L_0+x_0$，$p_2S=p_0S+2kx_0$得$p_2=3p_0$；由$\\dfrac{p_1L_0}{T_0}=\\dfrac{p_2(L_0+x_0)}{T}$得温度。对气缸水平方向平衡，摩擦力大小等于$(p_2-p_0)S=2p_0S$。",
+   "answer": "(1)$2p_0$；(2)$T=\\dfrac{3(L_0+x_0)}{2L_0}T_0$，摩擦力$2p_0S$",
+   "checkpointTags": [
+    "封闭气体压强的计算：液柱与活塞",
+    "理想气体与状态方程",
+    "静摩擦力的特点与取值范围"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">气缸开口向右，活塞右侧弹簧连墙，气柱长L0</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">气缸开口向右，活塞右侧弹簧连墙，气柱长L0</text></g></svg>",
+   "id": "mock-xhs16-phys-ziyu-partial-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs16-phys-xuanbi3-head",
+   "province": "全国（子羽物理）",
+   "score": 10,
+   "source": "小红书16批子羽物理第16题",
+   "stem": "内壁光滑、导热良好的气缸水平放在粗糙水平面上，横截面积S，活塞密封理想气体，轻弹簧左侧连活塞、右侧固定在墙上。初始环境温度T0，弹簧压缩量x0，活塞到气缸左侧底部距离L0。升高温度使弹簧压缩量变为2x0，气缸始终静止，外界大气压p0，弹簧劲度系数$k=\\dfrac{p_0S}{x_0}$。求：(1)初始气体压强；(2)压缩量为2x0时环境温度与气缸所受摩擦力大小。【图示转述：气缸开口向右，活塞右侧弹簧连墙，气柱长L0】",
+   "subject": "物理",
+   "tags": [
+    "活塞平衡",
+    "弹簧",
+    "理想气体",
+    "摩擦力"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)由连通水面压强关系$p_2=p_0+\\rho gh_1$。(2)管顶受力平衡得$(p_2-p_0)S=mg$，故$m=\\rho Sh_1$。气体等温：$p_0lS=p_2(l-h_2)S$，解得h2。",
+   "answer": "(1)$p_2=p_0+\\rho gh_1$；(2)$m=\\rho Sh_1$，$h_2=l-\\dfrac{p_0l}{p_0+\\rho gh_1}$",
+   "checkpointTags": [
+    "玻意耳定律",
+    "封闭气体压强的计算：液柱与活塞",
+    "状态方程的综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">玻璃管竖直插入水中，A在上B在下，管内液面低于外</text><text x=\"20\" y=\"227\" font-size=\"15\">界液面h1</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">玻璃管竖直插入水中，A在上B在下，管内液面低于外</text><text x=\"20\" y=\"227\" font-size=\"15\">界液面h1</text></g></svg>",
+   "id": "mock-xhs16-phys-ziyu-partial-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs16-phys-xuanbi3-head",
+   "province": "全国（子羽物理）",
+   "score": 10,
+   "source": "小红书16批子羽物理第17题",
+   "stem": "上端A封闭、下端B开口的导热均匀玻璃管长l、横截面积S，在外力作用下从空中竖直缓慢插入水中，撤去外力后稳定停留在图示位置。管内液面与外界液面高度差h1（管内较低），管内液面与B端高度差h2（未知）。大气压p0，水密度ρ，温度不变，不计管厚与管内空气质量，气体不漏出。求：(1)管内气体压强p2；(2)玻璃管质量m和h2。【图示转述：玻璃管竖直插入水中，A在上B在下，管内液面低于外界液面h1】",
+   "subject": "物理",
+   "tags": [
+    "液柱压强",
+    "等温变化",
+    "浮力平衡"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)等温且质量不变：$p_0V_0=p\\cdot0.5V_0$，得$p=2p_0$。(2)温度不变时质量与pV成正比，比值为$\\dfrac{1.2p_0\\cdot1.5V_0}{p_0V_0}=\\dfrac{9}{5}$。",
+   "answer": "(1)$2p_0$；(2)$\\dfrac{9}{5}$",
+   "checkpointTags": [
+    "玻意耳定律",
+    "变质量问题：打气与抽气",
+    "理想气体与状态方程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">水下圆形气囊经竖直管与水面外连通，管下端有控制阀</text><text x=\"20\" y=\"227\" font-size=\"15\">门</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g fill=\"none\" stroke=\"#222\" stroke-width=\"2\"><path d=\"M70 170 L70 30 M70 170 L300 170\"/><path d=\"M85 150 Q150 40 230 70 T295 120\"/><rect x=\"360\" y=\"55\" width=\"170\" height=\"105\"/><circle cx=\"445\" cy=\"108\" r=\"34\"/><path d=\"M360 160 L530 55\" stroke-dasharray=\"6 4\"/></g><g fill=\"#222\" font-family=\"sans-serif\"><text x=\"20\" y=\"205\" font-size=\"15\">水下圆形气囊经竖直管与水面外连通，管下端有控制阀</text><text x=\"20\" y=\"227\" font-size=\"15\">门</text></g></svg>",
+   "id": "mock-xhs16-phys-ziyu-partial-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs16-phys-xuanbi3-head",
+   "province": "全国（子羽物理）",
+   "score": 10,
+   "source": "小红书16批子羽物理第18题",
+   "stem": "水下机器人通过弹性气囊收缩扩张下沉或上浮。初始气囊气体压强p0、体积V0，气体为理想气体且温度不变。(1)关闭阀门缓慢收缩气囊，体积变为0.5V0时求压强；(2)打开阀门使外界气体缓慢充入，最终压强1.2p0、体积1.5V0，求此时气囊内气体质量与初始质量之比。【图示转述：水下圆形气囊经竖直管与水面外连通，管下端有控制阀门】",
+   "subject": "物理",
+   "tags": [
+    "玻意耳定律",
+    "变质量气体"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

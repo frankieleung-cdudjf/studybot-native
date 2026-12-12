@@ -1,0 +1,373 @@
+{
+ "answerNote": "原卷无参考答案，15题均为独立求解。第8题D项、第12题第（4）问各有一处明显错别字，已在题干中明示并按正确表述转录，不影响求解。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs16-phys-yuncheng-g1-2025",
+  "province": "山西运城",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "加速度还与时间有关，A错；桌面受压发生微小形变使镜面偏转，C错；伽利略用斜面实验间接验证并合理外推，D错；B为微元法，正确。",
+   "answer": "B",
+   "checkpointTags": [
+    "加速度的定义与物理意义",
+    "三个公式的选用策略",
+    "弹力产生的条件与方向（面面、点面、绳、杆）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 152\" width=\"420\" height=\"152\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"20\" y=\"35\" font-size=\"15\">甲: v1, Δv, v2, a</text><text x=\"20\" y=\"63\" font-size=\"15\">乙: v-t 图矩形面积</text><text x=\"20\" y=\"91\" font-size=\"15\">丙: 光杠杆放大桌面形变</text><text x=\"20\" y=\"119\" font-size=\"15\">丁: 斜面频闪照片</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 152\" width=\"420\" height=\"152\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"20\" y=\"35\" font-size=\"15\">甲: v1, Δv, v2, a</text><text x=\"20\" y=\"63\" font-size=\"15\">乙: v-t 图矩形面积</text><text x=\"20\" y=\"91\" font-size=\"15\">丙: 光杠杆放大桌面形变</text><text x=\"20\" y=\"119\" font-size=\"15\">丁: 斜面频闪照片</text></svg>",
+   "id": "mock-xhs16-phys-yuncheng-g1-2025-1",
+   "no": "1",
+   "options": [
+    "A. 图甲中，速度的变化量越大，表示加速度也越大",
+    "B. 在推导匀变速直线运动位移公式时，把整个运动过程划分成很多小段，每一小段近似看作匀速直线运动，然后把各小段的位移相加，这里采用了微元法",
+    "C. 图丙中，光路发生变化的原因是两个镜子表面发生了微小形变",
+    "D. 图丁中，伽利略对自由落体运动的研究中，猜想运动速度与下落时间成正比，并直接用实验进行了验证"
+   ],
+   "paperId": "mock-xhs16-phys-yuncheng-g1-2025",
+   "province": "山西运城",
+   "score": 4,
+   "source": "小红书16批运城高一物理第1题",
+   "stem": "关于教材中的四幅插图，下列说法正确的是（图示数据：甲为汽车速度变化量与加速度示意，乙为速度—时间图象下矩形面积求位移，丙为桌面微小形变光杠杆放大装置，丁为伽利略斜面实验频闪照片）",
+   "subject": "物理",
+   "tags": [
+    "物理学史",
+    "微元法",
+    "微小形变"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "加速阶段$v=2t$，第$2,4,6\\mathrm{s}$末速度为$4,8,12\\mathrm{\\ m\\cdot s^{-1}}$；各秒位移比为$1:3:5$；加速时间$6\\mathrm{s}$、加速距离$36\\mathrm{m}$，前$8\\mathrm{s}$位移$60\\mathrm{m}$，平均速度$7.5\\mathrm{\\ m\\cdot s^{-1}}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "匀变速直线运动的定义与特点",
+    "速度公式 v=v₀+at",
+    "三个公式的选用策略",
+    "速度—位移公式 v²−v₀²=2ax",
+    "多过程匀变速问题",
+    "平均速度公式与中间时刻速度"
+   ],
+   "id": "mock-xhs16-phys-yuncheng-g1-2025-3",
+   "no": "3",
+   "options": [
+    "A. 快艇在第$2\\mathrm{s}$末、第$4\\mathrm{s}$末、第$6\\mathrm{s}$末的瞬时速度比为$1:2:3$",
+    "B. 快艇在第$1\\mathrm{s}$内、第$2\\mathrm{s}$内、第$3\\mathrm{s}$内的位移比为$1:4:9$",
+    "C. 快艇在前$8\\mathrm{s}$内的平均速度为$8\\mathrm{\\ m\\cdot s^{-1}}$",
+    "D. 快艇的加速距离为$24\\mathrm{m}$"
+   ],
+   "paperId": "mock-xhs16-phys-yuncheng-g1-2025",
+   "province": "山西运城",
+   "score": 4,
+   "source": "小红书16批运城高一物理第3题",
+   "stem": "假设某次出游时一艘快艇以$2\\mathrm{\\ m\\cdot s^{-2}}$的加速度在水面上由静止开始做匀加速直线运动，当速度达到$12\\mathrm{\\ m\\cdot s^{-1}}$时开始做匀速直线运动，将快艇开始运动的时刻记为$0$时刻，则下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "匀变速运动",
+    "平均速度"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "甲速度为$\\dfrac{20}{5}=4\\mathrm{\\ m\\cdot s^{-1}}$。乙$x=k(t-10)^2$，由$x(5)=20$得$k=0.8$，加速度$a=2k=1.6\\mathrm{\\ m\\cdot s^{-2}}$，$0\\sim15\\mathrm{s}$速度变化量大小为$1.6\\times15=24\\mathrm{\\ m\\cdot s^{-1}}$；$5\\mathrm{s}$末乙速度大小为$8\\mathrm{\\ m\\cdot s^{-1}}$，大于甲。",
+   "answer": "C",
+   "checkpointTags": [
+    "动力学中的图像问题（F–t、a–t）",
+    "速度公式 v=v₀+at",
+    "三个公式的选用策略"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"black\"/><line x1=\"70\" y1=\"180\" x2=\"70\" y2=\"20\" stroke=\"black\"/><text x=\"335\" y=\"175\" font-size=\"14\">x</text><text x=\"75\" y=\"25\" font-size=\"14\">y</text><text x=\"55\" y=\"185\" font-size=\"14\">O</text><path d=\"M70,40 C110,130 150,165 190,165 C230,165 270,120 320,40\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"120\" y=\"30\" font-size=\"13\">yi parabola; jia line to (5,20)</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"black\"/><line x1=\"70\" y1=\"180\" x2=\"70\" y2=\"20\" stroke=\"black\"/><text x=\"335\" y=\"175\" font-size=\"14\">x</text><text x=\"75\" y=\"25\" font-size=\"14\">y</text><text x=\"55\" y=\"185\" font-size=\"14\">O</text><path d=\"M70,40 C110,130 150,165 190,165 C230,165 270,120 320,40\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"120\" y=\"30\" font-size=\"13\">yi parabola; jia line to (5,20)</text></svg>",
+   "id": "mock-xhs16-phys-yuncheng-g1-2025-4",
+   "no": "4",
+   "options": [
+    "A. 甲车的初速度为零",
+    "B. 乙车的加速度大小为$4\\mathrm{\\ m\\cdot s^{-2}}$",
+    "C. $0\\sim15\\mathrm{s}$内乙车速度变化量的大小为$24\\mathrm{\\ m\\cdot s^{-1}}$",
+    "D. $5\\mathrm{s}$末两车相遇时甲车的速度较大"
+   ],
+   "paperId": "mock-xhs16-phys-yuncheng-g1-2025",
+   "province": "山西运城",
+   "score": 4,
+   "source": "小红书16批运城高一物理第4题",
+   "stem": "甲、乙两车在同一条直线上行驶，它们运动的位置$x$随时间$t$变化的关系如图所示，已知乙车做匀变速直线运动，其图象与$t$轴相切于$10\\mathrm{s}$处，则下列说法正确的是（图示数据：甲为过原点与$(5,20)$的直线，乙为顶点$(10,0)$且过$(5,20)$、$(15,20)$的抛物线，单位$x$为$\\mathrm{m}$、$t$为$\\mathrm{s}$）",
+   "subject": "物理",
+   "tags": [
+    "x-t图象",
+    "匀变速运动"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "空中速度由$+\\dfrac15v$变为$-v$，时间$t=\\dfrac{6v}{5g}$，C不正确。最高点到水面距离由$v^2=2gH$得$H=\\dfrac{v^2}{2g}$；水中平均速度$\\dfrac v2$，深度$\\dfrac v2\\cdot\\dfrac{6v}{5g}=\\dfrac{3v^2}{5g}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "竖直上抛运动的全程法与分段法",
+    "速度—位移公式 v²−v₀²=2ax",
+    "多过程匀变速问题"
+   ],
+   "id": "mock-xhs16-phys-yuncheng-g1-2025-5",
+   "no": "5",
+   "options": [
+    "A. 运动员离开跳台至入水前一直在做匀变速直线运动",
+    "B. 运动员离水面最远距离为$\\dfrac{v^2}{2g}$",
+    "C. 运动员在空中运动的时间为$\\dfrac{4v}{5g}$",
+    "D. 运动员入水的深度为$\\dfrac{3v^2}{5g}$"
+   ],
+   "paperId": "mock-xhs16-phys-yuncheng-g1-2025",
+   "province": "山西运城",
+   "score": 4,
+   "source": "小红书16批运城高一物理第5题",
+   "stem": "假设跳台运动员（视为质点）起跳离开跳台后在一条直线上运动，其离开跳台至入水后竖直向下速度减为零的过程中，最大速度大小为$v$，离开跳台时竖直向上的速度大小为$\\dfrac15v$。不计空气阻力，入水后所受阻力恒定，且在水中竖直向下运动的时间与空中运动的时间相等，重力加速度大小为$g$，则下列说法不正确的是",
+   "subject": "物理",
+   "tags": [
+    "竖直上抛",
+    "多过程运动"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "对小球$1$竖直方向：$T_a\\cos30^\\circ=2mg$，得$T_a=\\dfrac{4\\sqrt3}{3}mg$。设$b$与水平方向夹角为$\\varphi$，对小球$2$有$T_b\\sin\\varphi=mg$，对小球$1$水平方向有$T_b\\cos\\varphi=T_a\\sin30^\\circ=\\dfrac{2mg}{\\sqrt3}$，得$T_b=\\dfrac{\\sqrt{21}}{3}mg$，弹簧弹力为$\\dfrac{2mg}{\\sqrt3}$。剪断$b$瞬间小球$2$受重力与水平弹力，合力大小为$\\dfrac{\\sqrt{21}}{3}mg$，加速度大小为$\\dfrac{\\sqrt{21}}{3}g$且方向不竖直。",
+   "answer": "D",
+   "checkpointTags": [
+    "共点力与平衡状态、平衡条件",
+    "三力平衡的解法（合成法、分解法、封闭三角形法）",
+    "正交分解法",
+    "牛顿第二定律的内容与表达式 F=ma",
+    "由受力求加速度的规范流程",
+    "牛顿第二定律的矢量性与瞬时性"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 68\" width=\"420\" height=\"68\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"20\" y=\"35\" font-size=\"15\">天花板—a(30°)—球1—b—球2—弹簧—墙</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 68\" width=\"420\" height=\"68\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"20\" y=\"35\" font-size=\"15\">天花板—a(30°)—球1—b—球2—弹簧—墙</text></svg>",
+   "id": "mock-xhs16-phys-yuncheng-g1-2025-7",
+   "no": "7",
+   "options": [
+    "A. 细线$a$对小球$1$的拉力大小为$\\dfrac{2\\sqrt3mg}{3}$",
+    "B. 细线$b$对小球$1$的拉力大小为$\\dfrac{4\\sqrt3mg}{3}$",
+    "C. 剪断细线$b$的瞬间，小球$2$加速度的方向竖直向下",
+    "D. 剪断细线$b$的瞬间，小球$2$加速度大小为$\\dfrac{\\sqrt{21}}{3}g$"
+   ],
+   "paperId": "mock-xhs16-phys-yuncheng-g1-2025",
+   "province": "山西运城",
+   "score": 4,
+   "source": "小红书16批运城高一物理第7题",
+   "stem": "用两根细线$a$、$b$和一个轻弹簧将两个质量均为$m$的小球$1$和$2$连接并悬挂，如图所示。两小球处于静止状态，细线$a$与竖直方向的夹角$\\theta$为$30^\\circ$，轻弹簧水平，重力加速度为$g$。则下列说法正确的是（图示数据：$a$上端固定于天花板，下端连小球$1$；$b$连接小球$1$与右下方的小球$2$；弹簧水平连接小球$2$与右侧墙）",
+   "subject": "物理",
+   "tags": [
+    "共点力平衡",
+    "瞬时加速度",
+    "弹簧"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "绳拉力恒等于重物重力。设杆长为$l$，由滑轮处三力平衡的力三角形与几何关系得杆的压力与$AB$长度成反比；$B$下移使$AB$变短，杆受压力变大。",
+   "answer": "AD",
+   "checkpointTags": [
+    "动态平衡的解析法 *",
+    "三力平衡的解法（合成法、分解法、封闭三角形法）",
+    "轻绳、轻杆、轻弹簧的弹力特点"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 180\" width=\"420\" height=\"180\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"20\" y=\"35\" font-size=\"15\">墙 B</text><text x=\"20\" y=\"63\" font-size=\"15\">  \\ 绳</text><text x=\"20\" y=\"91\" font-size=\"15\">   A 滑轮—重物C</text><text x=\"20\" y=\"119\" font-size=\"15\">  / 杆</text><text x=\"20\" y=\"147\" font-size=\"15\">墙 O</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 180\" width=\"420\" height=\"180\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"20\" y=\"35\" font-size=\"15\">墙 B</text><text x=\"20\" y=\"63\" font-size=\"15\">  \\ 绳</text><text x=\"20\" y=\"91\" font-size=\"15\">   A 滑轮—重物C</text><text x=\"20\" y=\"119\" font-size=\"15\">  / 杆</text><text x=\"20\" y=\"147\" font-size=\"15\">墙 O</text></svg>",
+   "id": "mock-xhs16-phys-yuncheng-g1-2025-9",
+   "no": "9",
+   "options": [
+    "A. 绳的拉力大小不变",
+    "B. 绳的拉力变大",
+    "C. 轻杆受到的压力大小不变",
+    "D. 轻杆受到的压力变大"
+   ],
+   "paperId": "mock-xhs16-phys-yuncheng-g1-2025",
+   "province": "山西运城",
+   "score": 6,
+   "source": "小红书16批运城高一物理第9题",
+   "stem": "如图所示，轻杆一端用铰链固定于墙上$O$点，另一端有光滑轻质滑轮$A$，重物系一轻绳经$A$固定在墙上的$B$点，不计一切摩擦。若将绳一端从$B$点沿墙向下移动少许，系统再次平衡后，下列说法正确的是（图示数据：墙在左侧，$B$在墙上部，$O$在墙下部，杆$OA$斜向上，绳由$B$经滑轮$A$竖直下垂挂重物$C$）",
+   "subject": "物理",
+   "tags": [
+    "动态平衡",
+    "滑轮",
+    "轻杆"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "接触阶段$A$加速度向下$\\dfrac g2$，由$mg-N=m\\cdot\\dfrac g2$得$N=\\dfrac{mg}{2}$。下移$x$后$N=\\dfrac{mg}{2}-kx$，分离时$x=\\dfrac{mg}{2k}$，由$x=\\dfrac12\\cdot\\dfrac g2t^2$得$t=\\sqrt{\\dfrac{2m}{k}}$；分离时$A$仍加速向下，速度未达最大；对$B$由$2mg-F=2m\\cdot\\dfrac g2$得$F=mg$。",
+   "answer": "AC",
+   "checkpointTags": [
+    "胡克定律与弹簧问题",
+    "弹力产生的条件与方向（面面、点面、绳、杆）",
+    "轻绳、轻杆、轻弹簧的弹力特点",
+    "牛顿第二定律的内容与表达式 F=ma",
+    "由受力求加速度的规范流程",
+    "牛顿第二定律的矢量性与瞬时性"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 180\" width=\"420\" height=\"180\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"20\" y=\"35\" font-size=\"15\">天花板</text><text x=\"20\" y=\"63\" font-size=\"15\"> 弹簧</text><text x=\"20\" y=\"91\" font-size=\"15\"> A</text><text x=\"20\" y=\"119\" font-size=\"15\"> B 木板</text><text x=\"20\" y=\"147\" font-size=\"15\"> F 向上</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 180\" width=\"420\" height=\"180\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"20\" y=\"35\" font-size=\"15\">天花板</text><text x=\"20\" y=\"63\" font-size=\"15\"> 弹簧</text><text x=\"20\" y=\"91\" font-size=\"15\"> A</text><text x=\"20\" y=\"119\" font-size=\"15\"> B 木板</text><text x=\"20\" y=\"147\" font-size=\"15\"> F 向上</text></svg>",
+   "id": "mock-xhs16-phys-yuncheng-g1-2025-10",
+   "no": "10",
+   "options": [
+    "A. 开始运动的瞬间，$A$、$B$间的弹力大小为$\\dfrac{mg}{2}$",
+    "B. $A$、$B$分离时，$A$的速度达到最大值",
+    "C. $A$、$B$分离所用时间$t=\\sqrt{\\dfrac{2m}{k}}$",
+    "D. $A$、$B$分离时，$F=\\dfrac54mg$"
+   ],
+   "paperId": "mock-xhs16-phys-yuncheng-g1-2025",
+   "province": "山西运城",
+   "score": 6,
+   "source": "小红书16批运城高一物理第10题",
+   "stem": "如图所示，一劲度系数为$k$的轻质弹簧，上端固定，下端连一质量为$m$的物块$A$，$A$放在质量为$2m$的木板$B$上。初始时，在竖直向上的力$F$作用下系统静止，且弹簧恰好处于原长，$t=0$时刻起，通过改变力$F$的大小使$B$开始向下做匀加速直线运动，加速度大小为$\\dfrac g2$，不计空气阻力。下列说法正确的是（图示数据：弹簧上端固定，下端连$A$，$A$置于木板$B$上，$F$竖直向上作用于$B$）",
+   "subject": "物理",
+   "tags": [
+    "弹簧",
+    "分离条件",
+    "牛顿第二定律"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）伸长量为长度变化量，C错；不同弹簧劲度系数一般不同，D错。（2）同一拉力下伸长量为$3$倍，劲度系数为$\\dfrac k3$。（3）串联劲度系数满足倒数相加，得$\\dfrac k4$。",
+   "answer": "（1）AB；（2）$\\dfrac k3$；（3）$\\dfrac k4$",
+   "checkpointTags": [
+    "探究弹簧弹力与形变量的关系（图像法处理）",
+    "胡克定律与弹簧问题",
+    "两个实验的误差分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"black\"/><line x1=\"70\" y1=\"180\" x2=\"70\" y2=\"20\" stroke=\"black\"/><text x=\"335\" y=\"175\" font-size=\"14\">x</text><text x=\"75\" y=\"25\" font-size=\"14\">y</text><text x=\"55\" y=\"185\" font-size=\"14\">O</text><path d=\"M70,170 L150,60 M70,170 L280,110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"120\" y=\"30\" font-size=\"13\">x-F: line2 steeper</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"black\"/><line x1=\"70\" y1=\"180\" x2=\"70\" y2=\"20\" stroke=\"black\"/><text x=\"335\" y=\"175\" font-size=\"14\">x</text><text x=\"75\" y=\"25\" font-size=\"14\">y</text><text x=\"55\" y=\"185\" font-size=\"14\">O</text><path d=\"M70,170 L150,60 M70,170 L280,110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"120\" y=\"30\" font-size=\"13\">x-F: line2 steeper</text></svg>",
+   "id": "mock-xhs16-phys-yuncheng-g1-2025-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs16-phys-yuncheng-g1-2025",
+   "province": "山西运城",
+   "score": 6,
+   "source": "小红书16批运城高一物理第11题",
+   "stem": "某小组的同学在做“探究弹簧弹力与形变量的关系”实验中，设计了如图甲所示的实验装置。（图示数据：图乙为伸长量$x$随拉力$F$变化图象，同一拉力下弹簧$2$伸长量为$3x_1$、弹簧$1$为$x_1$；图丙为两弹簧串联悬挂）（1）在实验中，以下说法正确的是______（填正确答案标号）A. 弹簧被拉伸时，不能超出它的弹性限度 B. 用悬挂钩码的方法给弹簧施加拉力，应保证弹簧位于竖直位置且处于平衡状态 C. 用直尺测得弹簧的长度即为弹簧的伸长量 D. 用几个不同的弹簧，分别测出几组拉力与伸长量，得出拉力与伸长量之比相等（2）他们分别测量弹簧$1$和弹簧$2$，得到两根弹簧的伸长量$x$与所受拉力$F$之间的关系如图乙所示，已知弹簧$1$的劲度系数为$k$，则弹簧$2$的劲度系数为______（3）如图丙所示，把图乙中的两根弹簧串联连接起来，当成一根新弹簧，若不考虑弹簧自身重力的影响，则新弹簧的劲度系数测量值约为______",
+   "subject": "物理",
+   "tags": [
+    "弹簧实验",
+    "串联劲度系数"
+   ],
+   "type": "实验",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）平衡阻力后合外力等于绳拉力，改变槽码质量无需重新平衡。（2）计数点时间间隔$0.1\\mathrm{s}$，$v_4=\\dfrac{45.05-22.23}{0.2}\\mathrm{cm\\cdot s^{-1}}=1.14\\mathrm{\\ m\\cdot s^{-1}}$；逐差法得$a=1.60\\mathrm{\\ m\\cdot s^{-2}}$。（3）不过原点说明未平衡阻力（倾角偏小），弯曲说明槽码质量不远小于小车质量。（4）动滑轮使小车受拉力为$2F$，$2F-f=Ma$，图象斜率$\\dfrac{a_0}{F_0}=\\dfrac2M$，得$M=\\dfrac{2F_0}{a_0}$。",
+   "answer": "（1）AC；（2）$1.14$；$1.60$；（3）AD；（4）$\\dfrac{2F_0}{a_0}$",
+   "checkpointTags": [
+    "控制变量法与实验方案设计",
+    "平衡摩擦力与槽码质量远小于小车质量的条件",
+    "a–F 与 a–1/m 图像处理",
+    "由纸带求瞬时速度与加速度（逐差法）",
+    "实验误差与图像弯曲的原因分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 152\" width=\"420\" height=\"152\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"20\" y=\"35\" font-size=\"15\">纸带计数点 0 1 2 3 4 5 6</text><text x=\"20\" y=\"63\" font-size=\"15\">距0点: 0 5.80 13.21 22.23</text><text x=\"20\" y=\"91\" font-size=\"15\">32.83 45.05 58.86 cm</text><text x=\"20\" y=\"119\" font-size=\"15\">a-F 图线不过原点且弯曲</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 152\" width=\"420\" height=\"152\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"20\" y=\"35\" font-size=\"15\">纸带计数点 0 1 2 3 4 5 6</text><text x=\"20\" y=\"63\" font-size=\"15\">距0点: 0 5.80 13.21 22.23</text><text x=\"20\" y=\"91\" font-size=\"15\">32.83 45.05 58.86 cm</text><text x=\"20\" y=\"119\" font-size=\"15\">a-F 图线不过原点且弯曲</text></svg>",
+   "id": "mock-xhs16-phys-yuncheng-g1-2025-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs16-phys-yuncheng-g1-2025",
+   "province": "山西运城",
+   "score": 10,
+   "source": "小红书16批运城高一物理第12题",
+   "stem": "某班第$1$学习小组用图甲所示的实验装置探究“质量一定时，加速度与力的关系”。（图示数据：图乙纸带计数点$0$至$6$距$0$点距离依次为$0$、$5.80$、$13.21$、$22.23$、$32.83$、$45.05$、$58.86$，单位$\\mathrm{cm}$；图丙$a$—$F$图线不过原点且弯曲）（1）关于平衡小车受到的阻力的观点，下列说法正确的是______；A. 小车放在倾斜长木板上，在不挂槽码的情况下，轻推小车使它能在纸带上打出均匀点迹，说明平衡了小车的阻力 B. 每次改变槽码质量之后，都需要重新平衡阻力 C. 平衡阻力的目的是使小车所受合外力的大小等于细绳拉力的大小 D. 平衡阻力的目的是使细绳拉力的大小等于槽码重力的大小（2）图乙给出了一条纸带，$0$、$1$、$2$、$3$、$4$、$5$、$6$是计数点，每相邻两计数点间还有$4$个点未标出，打点计时器连接的电源周期为$0.02\\mathrm{s}$。则打下计数点$4$时小车对应的速度大小$v=$______$\\mathrm{\\ m\\cdot s^{-1}}$；本次实验小车对应的加速度大小$a=$______$\\mathrm{\\ m\\cdot s^{-2}}$（结果均保留三位有效数字）（3）该小组同学根据测得的数据作出如图丙所示的$a$—$F$图线，所得的图线既不过原点，又不是直线，原因可能是______；A. 木板右端所垫物体较低，使得木板的倾角偏小 B. 木板右端所垫物体较高，使得木板的倾角偏大 C. 小车质量远大于槽码的总质量 D. 槽码的质量不满足远小于小车质量（4）该班第$2$学习小组的同学设计了一个“测量小车的重力”的实验方案。图中带滑轮的长木板放置于水平桌面上，拉力传感器与滑轮之间的轻绳始终与长木板板面平行，传感器可直接显示绳上拉力的大小。实验中将长木板水平放置，经过实验得到小车加速度$a$与拉力传感器示数$F$的图象如图所示，横轴、纵轴截距分别为$F_0$与$-a_0$，依据$a$—$F$图象可求得小车质量$M=$______。注：第（4）问原文“测量小车的重力”应为“测量小车的质量”，按此转录。",
+   "subject": "物理",
+   "tags": [
+    "牛顿第二定律实验",
+    "纸带处理",
+    "图象法"
+   ],
+   "type": "实验",
+   "year": 2025
+  },
+  {
+   "analysis": "球受重力$G$竖直向下、球拍支持力$N$垂直拍面向上、空气阻力$f$水平向后，三力平衡。竖直方向$N\\cos\\theta=G$，得$N=\\dfrac{G}{\\cos\\theta}$，球拍所受压力大小与之相等；水平方向$f=N\\sin\\theta=G\\tan\\theta$。",
+   "answer": "（1）见图示与解析；（2）压力$\\dfrac{G}{\\cos\\theta}$，空气阻力$G\\tan\\theta$",
+   "checkpointTags": [
+    "共点力与平衡状态、平衡条件",
+    "三力平衡的解法（合成法、分解法、封闭三角形法）",
+    "正交分解法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 152\" width=\"420\" height=\"152\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"20\" y=\"35\" font-size=\"15\">乒乓球: G 向下</text><text x=\"20\" y=\"63\" font-size=\"15\">N 垂直拍面向上</text><text x=\"20\" y=\"91\" font-size=\"15\">f 水平向后</text><text x=\"20\" y=\"119\" font-size=\"15\">拍面与水平面夹角 θ</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 152\" width=\"420\" height=\"152\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"20\" y=\"35\" font-size=\"15\">乒乓球: G 向下</text><text x=\"20\" y=\"63\" font-size=\"15\">N 垂直拍面向上</text><text x=\"20\" y=\"91\" font-size=\"15\">f 水平向后</text><text x=\"20\" y=\"119\" font-size=\"15\">拍面与水平面夹角 θ</text></svg>",
+   "id": "mock-xhs16-phys-yuncheng-g1-2025-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs16-phys-yuncheng-g1-2025",
+   "province": "山西运城",
+   "score": 8,
+   "source": "小红书16批运城高一物理第13题",
+   "stem": "学校举行托乒乓球跑步比赛，小明同学手持球拍以某一固定速度匀速跑完全程，获得第一名。设整个运动过程中球拍与水平面的夹角始终为$\\theta$，乒乓球重力为$G$，运动过程中乒乓球受到与速度方向相反的大小恒定的空气阻力，球与球拍间恰好无摩擦。（1）画出乒乓球的受力示意图；（2）求球拍所受压力的大小及乒乓球所受空气阻力的大小。（图示数据：球拍斜面与水平面夹角$\\theta$，球在拍面上方，速度$v$水平向前）",
+   "subject": "物理",
+   "tags": [
+    "共点力平衡",
+    "正交分解"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "小轿车位移在$t\\le6\\mathrm{s}$时为$4t-0.25t^2$，摩托车位移为$3t-0.125t^2$，相遇条件为两者之差等于$1.5\\mathrm{m}$，即$t-0.125t^2=1.5$，解得$t=2\\mathrm{s}$或$6\\mathrm{s}$，第一次相遇为$2\\mathrm{s}$。其后小轿车以$1\\mathrm{\\ m\\cdot s^{-1}}$匀速，摩托车继续减速，再次相遇条件给出$t=10\\mathrm{s}$，为最后一次相遇。摩托车在$2\\mathrm{s}$至$10\\mathrm{s}$内位移为$(30-12.5)-(6-0.5)=12\\mathrm{m}$。",
+   "answer": "（1）$2\\mathrm{s}$；（2）$12\\mathrm{m}$",
+   "checkpointTags": [
+    "追及问题的图像法",
+    "追及问题的解析法",
+    "刹车避撞问题（先判停车时间）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"black\"/><line x1=\"70\" y1=\"180\" x2=\"70\" y2=\"20\" stroke=\"black\"/><text x=\"335\" y=\"175\" font-size=\"14\">x</text><text x=\"75\" y=\"25\" font-size=\"14\">y</text><text x=\"55\" y=\"185\" font-size=\"14\">O</text><path d=\"M70,60 L190,140 L320,140\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"120\" y=\"30\" font-size=\"13\">car v-t: (0,4)-(6,1)-const</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"40\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"black\"/><line x1=\"70\" y1=\"180\" x2=\"70\" y2=\"20\" stroke=\"black\"/><text x=\"335\" y=\"175\" font-size=\"14\">x</text><text x=\"75\" y=\"25\" font-size=\"14\">y</text><text x=\"55\" y=\"185\" font-size=\"14\">O</text><path d=\"M70,60 L190,140 L320,140\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"120\" y=\"30\" font-size=\"13\">car v-t: (0,4)-(6,1)-const</text></svg>",
+   "id": "mock-xhs16-phys-yuncheng-g1-2025-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs16-phys-yuncheng-g1-2025",
+   "province": "山西运城",
+   "score": 12,
+   "source": "小红书16批运城高一物理第14题",
+   "stem": "某学校对学生进行安全教育，讲演者利用“摩托车”与“小轿车”模型演示追及场景。让两车沿着两条平行的直线同向匀速行驶，“摩托车”在前，“小轿车”在后，当两车相距$L=1.5\\mathrm{m}$时，两车同时开始刹车，刹车后“小轿车”的速度—时间图象如图所示，“摩托车”的速度与时间的关系为$v=3-0.25t$（$v$的单位为$\\mathrm{\\ m\\cdot s^{-1}}$，$t$的单位为$\\mathrm{s}$），求：（1）从两车刹车到第一次相遇的时间；（2）从两车第一次相遇到最后一次相遇“摩托车”发生的位移。（图示数据：小轿车$v$—$t$图象由$(0,4)$线性降至$(6,1)$后保持$1\\mathrm{\\ m\\cdot s^{-1}}$）",
+   "subject": "物理",
+   "tags": [
+    "追及相遇",
+    "v-t图象"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）开始时带速大于物块速度，摩擦力沿斜面向下：$mg\\sin30^\\circ+\\mu_1mg\\cos30^\\circ=ma_1$，得$\\mu_1=\\dfrac{\\sqrt3}{5}$。物块加速到带速$4\\mathrm{\\ m\\cdot s^{-1}}$的位移为$1\\mathrm{m}$，其后摩擦力沿斜面向上，加速度$a_2=g\\sin30^\\circ-\\mu_1g\\cos30^\\circ=2\\mathrm{\\ m\\cdot s^{-2}}$，剩余$5\\mathrm{m}$，由$v_B^2=4^2+2\\times2\\times5$得$v_B=6\\mathrm{\\ m\\cdot s^{-1}}$。（2）带上时间$0.5\\mathrm{s}+1\\mathrm{s}=1.5\\mathrm{s}$；板上物块减速度$\\mu_2g=4\\mathrm{\\ m\\cdot s^{-2}}$，木板加速度$\\dfrac{\\mu_2mg-\\mu_3(m+M)g}{M}=4\\mathrm{\\ m\\cdot s^{-2}}$，经$0.75\\mathrm{s}$共速，故$t=2.25\\mathrm{s}$。（3）共速速度$3\\mathrm{\\ m\\cdot s^{-1}}$，木板在相对滑动阶段位移$1.125\\mathrm{m}$，其后整体减速$\\mu_3g=2\\mathrm{\\ m\\cdot s^{-2}}$滑行$2.25\\mathrm{m}$，总距离$x=3.375\\mathrm{m}$。",
+   "answer": "（1）$\\mu_1=\\dfrac{\\sqrt3}{5}$，$v_B=6\\mathrm{\\ m\\cdot s^{-1}}$；（2）$2.25\\mathrm{s}$；（3）$3.375\\mathrm{m}$",
+   "checkpointTags": [
+    "传送带模型初步",
+    "板块模型初步 *",
+    "滑动摩擦力与公式 f=μN"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 124\" width=\"420\" height=\"124\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"20\" y=\"35\" font-size=\"15\">A 传送带顶端</text><text x=\"20\" y=\"63\" font-size=\"15\"> \\ 倾角30° 顺时针</text><text x=\"20\" y=\"91\" font-size=\"15\">  B—木板—地面</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 124\" width=\"420\" height=\"124\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"20\" y=\"35\" font-size=\"15\">A 传送带顶端</text><text x=\"20\" y=\"63\" font-size=\"15\"> \\ 倾角30° 顺时针</text><text x=\"20\" y=\"91\" font-size=\"15\">  B—木板—地面</text></svg>",
+   "id": "mock-xhs16-phys-yuncheng-g1-2025-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs16-phys-yuncheng-g1-2025",
+   "province": "山西运城",
+   "score": 18,
+   "source": "小红书16批运城高一物理第15题",
+   "stem": "如图所示，倾斜$\\theta=30^\\circ$的传送带，以$v_0=4\\mathrm{\\ m\\cdot s^{-1}}$的速度顺时针匀速转动，传送带的长度$L=6\\mathrm{m}$，水平面上有$M=1\\mathrm{kg}$的木板紧靠在传送带底端$B$侧，木板上表面与传送带底端$B$等高。质量$m=3\\mathrm{kg}$的物块（可视为质点）从传送带的顶端$A$由静止释放，刚开始以$a_1=8\\mathrm{\\ m\\cdot s^{-2}}$的加速度做匀加速直线运动，在底端$B$滑上静止的木板，最终物块恰好不滑离木板。已知物块与木板间的动摩擦因数$\\mu_2=0.4$，木板与地面间的动摩擦因数$\\mu_3=0.2$，重力加速度取$g=10\\mathrm{\\ m\\cdot s^{-2}}$。假设小物块冲上木板前后瞬间速度大小不变，求：（1）求物块与斜面的动摩擦因数$\\mu_1$和到底端$B$的速度$v_B$；（2）小物块从$A$端开始运动到与木板达到共同速度所用的时间$t$；（3）木板左端最终距离传送带$B$端的最远距离$x$。（图示数据：传送带由左上$A$斜向右下$B$，倾角$30^\\circ$，$B$右侧为水平木板）",
+   "subject": "物理",
+   "tags": [
+    "传送带",
+    "板块模型",
+    "摩擦力"
+   ],
+   "type": "解答",
+   "year": 2025
+  }
+ ]
+}

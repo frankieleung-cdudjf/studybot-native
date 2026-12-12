@@ -1,0 +1,534 @@
+{
+ "answerNote": "无印刷答案，19题全部独立求解。第16题题干“分别别棱”系原卷笔误，按“分别是棱”转录并明示。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs16-math-g1-quality",
+  "province": "全国（高一教学质量检测）",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "$k\\boldsymbol{a}+\\boldsymbol{b}=(-2k+1,3k-1)$，与$\\boldsymbol{b}$数量积$-2k+1-(3k-1)=0$，$k=\\dfrac25$。无印刷答案，自行求解。",
+   "answer": "D",
+   "checkpointTags": [
+    "向量的坐标表示与坐标运算",
+    "向量的数量积的概念与几何意义"
+   ],
+   "id": "mock-xhs16-math-g1-quality-1",
+   "no": "1",
+   "options": [
+    "A. $-\\dfrac52$",
+    "B. $\\dfrac52$",
+    "C. $-\\dfrac25$",
+    "D. $\\dfrac25$"
+   ],
+   "paperId": "mock-xhs16-math-g1-quality",
+   "province": "全国（高一教学质量检测）",
+   "score": 5,
+   "source": "高一数学教学质量检测第1题",
+   "stem": "已知向量$\\boldsymbol{a}=(-2,3),\\boldsymbol{b}=(1,-1)$，若$(k\\boldsymbol{a}+\\boldsymbol{b})\\perp\\boldsymbol{b}$，则$k=$",
+   "subject": "数学",
+   "tags": [
+    "向量垂直",
+    "坐标运算"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "研发抽$120\\times\\dfrac{600}{1200}=60$人，销售抽40人，多20人。无印刷答案，自行求解。",
+   "answer": "A",
+   "checkpointTags": [
+    "分层抽样的样本量分配与总体估计",
+    "众数、中位数、平均数"
+   ],
+   "id": "mock-xhs16-math-g1-quality-2",
+   "no": "2",
+   "options": [
+    "A. 20",
+    "B. 30",
+    "C. 40",
+    "D. 50"
+   ],
+   "paperId": "mock-xhs16-math-g1-quality",
+   "province": "全国（高一教学质量检测）",
+   "score": 5,
+   "source": "高一数学教学质量检测第2题",
+   "stem": "某公司在职员工有1200人，其中销售人员有400人，研发人员有600人，现采用分层随机抽样的方法抽取120人进行调研，则被抽到的研发人员人数比销售人员人数多",
+   "subject": "数学",
+   "tags": [
+    "分层抽样",
+    "样本量"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "点数3,6共2种，概率$\\dfrac26=\\dfrac13$。无印刷答案，自行求解。",
+   "answer": "B",
+   "checkpointTags": [
+    "古典概型的特征与计算公式",
+    "古典概型的常见模型（摸球、骰子、抽取）"
+   ],
+   "id": "mock-xhs16-math-g1-quality-3",
+   "no": "3",
+   "options": [
+    "A. $\\dfrac12$",
+    "B. $\\dfrac13$",
+    "C. $\\dfrac14$",
+    "D. $\\dfrac16$"
+   ],
+   "paperId": "mock-xhs16-math-g1-quality",
+   "province": "全国（高一教学质量检测）",
+   "score": 5,
+   "source": "高一数学教学质量检测第3题",
+   "stem": "投掷一枚质地均匀的骰子，则向上的点数是3的倍数的概率为",
+   "subject": "数学",
+   "tags": [
+    "古典概型",
+    "骰子"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "$l\\perp\\alpha$且$l\\parallel\\beta$可推出$\\alpha\\perp\\beta$；反之$\\alpha\\perp\\beta$时$l$可能在$\\beta$内，不一定$l\\parallel\\beta$。故充分不必要。无印刷答案，自行求解。",
+   "answer": "C",
+   "checkpointTags": [
+    "充分条件、必要条件与充要条件的概念",
+    "平面与平面垂直的判定与性质"
+   ],
+   "id": "mock-xhs16-math-g1-quality-4",
+   "no": "4",
+   "options": [
+    "A. 充要条件",
+    "B. 必要不充分条件",
+    "C. 充分不必要条件",
+    "D. 既不充分也不必要条件"
+   ],
+   "paperId": "mock-xhs16-math-g1-quality",
+   "province": "全国（高一教学质量检测）",
+   "score": 5,
+   "source": "高一数学教学质量检测第4题",
+   "stem": "已知直线$l$，平面$\\alpha,\\beta$，若$l\\perp\\alpha$，则“$l\\parallel\\beta$”是“$\\alpha\\perp\\beta$”的",
+   "subject": "数学",
+   "tags": [
+    "充分必要条件",
+    "线面垂直",
+    "面面垂直"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "设初始距离$d$，灯塔相对船初始坐标$(d\\cos15^\\circ,d\\sin15^\\circ)$，2小时船东行60海里后灯塔在东北方向，故$d\\sin15^\\circ=d\\cos15^\\circ-60$。最短距离为灯塔到航线的垂线距离$d\\sin15^\\circ=30(\\sqrt3-1)$海里。无印刷答案，自行求解。",
+   "answer": "D",
+   "checkpointTags": [
+    "解三角形的综合计算（多小问递进）",
+    "正弦定理"
+   ],
+   "id": "mock-xhs16-math-g1-quality-5",
+   "no": "5",
+   "options": [
+    "A. $15(\\sqrt3+1)$海里",
+    "B. $30(\\sqrt6-\\sqrt2)$海里",
+    "C. $30(2-\\sqrt3)$海里",
+    "D. $30(\\sqrt3-1)$海里"
+   ],
+   "paperId": "mock-xhs16-math-g1-quality",
+   "province": "全国（高一教学质量检测）",
+   "score": 5,
+   "source": "高一数学教学质量检测第5题",
+   "stem": "在一个港口，有一艘船以每小时30海里的速度向正东方向行驶，在某时观测到在该船北偏东$75^\\circ$方向上有一座灯塔$A$，2小时后，灯塔$A$在该船的东北方向上，该船继续向正东方向行驶足够长时间，则该船与灯塔$A$之间的最短距离是",
+   "subject": "数学",
+   "tags": [
+    "方位角",
+    "解三角形",
+    "最短距离"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "$z=1+2i-1=2i$，$|z|=2$。无印刷答案，自行求解。",
+   "answer": "D",
+   "checkpointTags": [
+    "复数的模",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-xhs16-math-g1-quality-6",
+   "no": "6",
+   "options": [
+    "A. 0",
+    "B. 1",
+    "C. $\\sqrt2$",
+    "D. 2"
+   ],
+   "paperId": "mock-xhs16-math-g1-quality",
+   "province": "全国（高一教学质量检测）",
+   "score": 5,
+   "source": "高一数学教学质量检测第6题",
+   "stem": "若$z=1+2i+i^2$，则$|z|=$",
+   "subject": "数学",
+   "tags": [
+    "复数模",
+    "i的幂"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "设圆柱底半径$r$，高$2r$，球半径$R=\\sqrt{r^2+r^2}=\\sqrt2r$。体积比$\\dfrac{2\\pi r^3}{\\dfrac43\\pi(\\sqrt2r)^3}=\\dfrac{3\\sqrt2}{8}$。无印刷答案，自行求解。",
+   "answer": "D",
+   "checkpointTags": [
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "柱、锥、台的表面积与体积",
+    "外接球与内切球问题"
+   ],
+   "id": "mock-xhs16-math-g1-quality-7",
+   "no": "7",
+   "options": [
+    "A. $\\dfrac{2\\sqrt2}{3}$",
+    "B. $\\dfrac{4\\sqrt2}{3}$",
+    "C. $\\dfrac{3\\sqrt2}{4}$",
+    "D. $\\dfrac{3\\sqrt2}{8}$"
+   ],
+   "paperId": "mock-xhs16-math-g1-quality",
+   "province": "全国（高一教学质量检测）",
+   "score": 5,
+   "source": "高一数学教学质量检测第7题",
+   "stem": "已知某圆柱的轴截面是正方形，且上、下底面圆周上的所有点都在球$O$的表面上，则该圆柱的体积与球$O$的体积的比值是",
+   "subject": "数学",
+   "tags": [
+    "圆柱",
+    "球体积",
+    "轴截面"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "设$\\overrightarrow{AB}=\\boldsymbol{u},\\overrightarrow{AD}=\\boldsymbol{v}$，由中点关系解得$\\overrightarrow{AG}=\\dfrac45\\boldsymbol{u}+\\dfrac25\\boldsymbol{v}$，$\\overrightarrow{AH}=\\dfrac35\\boldsymbol{u}+\\dfrac45\\boldsymbol{v}$。由$\\overrightarrow{AG}=4\\boldsymbol{e}_1+2\\boldsymbol{e}_2$得$\\boldsymbol{u}=5\\boldsymbol{e}_1,\\boldsymbol{v}=5\\boldsymbol{e}_2$，故$\\overrightarrow{AH}=3\\boldsymbol{e}_1+4\\boldsymbol{e}_2$，坐标$(3,4)$。无印刷答案，自行求解。",
+   "answer": "B",
+   "checkpointTags": [
+    "平面向量基本定理与基底",
+    "向量的坐标表示与坐标运算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">大平行四边形ABCD内小平行四边形EFGH, E F G H为DF AG BH CE中点</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"120\" y=\"80\" width=\"400\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"128\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">A左下 B右下 C右上 D左上</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">大平行四边形ABCD内小平行四边形EFGH, E F G H为DF AG BH CE中点</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"120\" y=\"80\" width=\"400\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"128\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">A左下 B右下 C右上 D左上</text></svg>",
+   "id": "mock-xhs16-math-g1-quality-8",
+   "no": "8",
+   "options": [
+    "A. $(4,3)$",
+    "B. $(3,4)$",
+    "C. $(4,1)$",
+    "D. $(2,4)$"
+   ],
+   "paperId": "mock-xhs16-math-g1-quality",
+   "province": "全国（高一教学质量检测）",
+   "score": 5,
+   "source": "高一数学教学质量检测第8题",
+   "stem": "若向量$\\boldsymbol{a},\\boldsymbol{b}$是一组基底，向量$\\boldsymbol{m}=x\\boldsymbol{a}+y\\boldsymbol{b}(x,y\\in\\mathbb{R})$，则称$(x,y)$为向量$\\boldsymbol{m}$在基底$\\boldsymbol{a},\\boldsymbol{b}$下的坐标。如图，某人仿照赵爽弦图，用四个三角形和一个小的平行四边形拼成一个大平行四边形，其中$E,F,G,H$分别是$DF,AG,BH,CE$的中点。已知向量$\\boldsymbol{e}_1,\\boldsymbol{e}_2$分别是与向量$\\overrightarrow{AB},\\overrightarrow{AD}$同向的单位向量，且向量$\\overrightarrow{AG}$在基底$\\boldsymbol{e}_1,\\boldsymbol{e}_2$下的坐标为$(4,2)$，则$\\overrightarrow{AH}$在基底$\\boldsymbol{e}_1,\\boldsymbol{e}_2$下的坐标是（图：大平行四边形$ABCD$，内部小平行四边形$EFGH$）",
+   "subject": "数学",
+   "tags": [
+    "基底坐标",
+    "中点向量",
+    "赵爽弦图"
+   ],
+   "type": "单选题",
+   "year": 2024
+  },
+  {
+   "analysis": "总人数$1+2+4+7+3+2+1=20$，A对；平均数$\\dfrac{139}{20}=6.95$万元，B错；超过7万元6人占30%，C对；第85百分位数为第17、18个数的平均数$\\dfrac{8+9}{2}=8.5$万元，D对。无印刷答案，自行求解。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "众数、中位数、平均数",
+    "百分位数的概念与求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">销售额统计: 4万1人 5万2人 6万4人 7万7人 8万3人 9万2人 10万1人</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"60\" y=\"90\" width=\"520\" height=\"90\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"68\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">横轴销售额/万元 纵轴人数</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">销售额统计: 4万1人 5万2人 6万4人 7万7人 8万3人 9万2人 10万1人</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"60\" y=\"90\" width=\"520\" height=\"90\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"68\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">横轴销售额/万元 纵轴人数</text></svg>",
+   "id": "mock-xhs16-math-g1-quality-9",
+   "no": "9",
+   "options": [
+    "A. 该商场有20名销售员",
+    "B. 该商场这个月所有销售员销售额的平均数为7万元",
+    "C. 该商场这个月有30%的销售员的销售额超过7万元",
+    "D. 该商场这个月所有销售员销售额的第85百分位数是8.5万元"
+   ],
+   "paperId": "mock-xhs16-math-g1-quality",
+   "province": "全国（高一教学质量检测）",
+   "score": 6,
+   "source": "高一数学教学质量检测第9题",
+   "stem": "某商场评选金牌销售员，现将该商场所有销售员某月的销售额进行整理，得到如图所示的统计图（销售额4万元1人、5万元2人、6万元4人、7万元7人、8万元3人、9万元2人、10万元1人），则",
+   "subject": "数学",
+   "tags": [
+    "条形统计图",
+    "平均数",
+    "百分位数"
+   ],
+   "type": "多选题",
+   "year": 2024
+  },
+  {
+   "analysis": "$P(C)=\\dfrac5{12}-\\dfrac16=\\dfrac14$，A对；$P(A\\cup B)=\\dfrac12$，B对；$P(A\\cup B\\cup C)=\\dfrac34$，C错；$P(B\\cup C)=\\dfrac7{12}$，D对。无印刷答案，自行求解。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "互斥事件与对立事件",
+    "古典概型的特征与计算公式"
+   ],
+   "id": "mock-xhs16-math-g1-quality-10",
+   "no": "10",
+   "options": [
+    "A. $P(C)=\\dfrac14$",
+    "B. $P(A\\cup B)=\\dfrac12$",
+    "C. $P(A\\cup B\\cup C)=1$",
+    "D. $P(B\\cup C)=\\dfrac7{12}$"
+   ],
+   "paperId": "mock-xhs16-math-g1-quality",
+   "province": "全国（高一教学质量检测）",
+   "score": 6,
+   "source": "高一数学教学质量检测第10题",
+   "stem": "已知事件$A,B,C$两两互斥，若$P(A)=\\dfrac16,P(B)=\\dfrac13,P(A\\cup C)=\\dfrac5{12}$，则",
+   "subject": "数学",
+   "tags": [
+    "互斥事件",
+    "概率加法"
+   ],
+   "type": "多选题",
+   "year": 2024
+  },
+  {
+   "analysis": "$BC_1\\parallel AD_1$，$P$到平面$ACD_1$距离不变，三棱锥$A-CD_1P$体积不变，A对；建系验证$\\overrightarrow{A_1P}$与平面$ACD_1$法向量数量积恒为0，B对；$\\overrightarrow{DP}\\cdot\\overrightarrow{BC_1}$不恒为0，C错；$DB_1$是平面$ACD_1$的法向量方向且在平面$B_1DP$内，两平面垂直，D对。无印刷答案，自行求解。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "直线与平面平行的判定定理",
+    "平面与平面垂直的判定与性质",
+    "向量的坐标表示与坐标运算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">正方体ABCD-A1B1C1D1, P在面对角线BC1上</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"150\" y=\"80\" width=\"340\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"158\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">A B C D上层 A1 B1 C1 D1下层(图示方位)</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">正方体ABCD-A1B1C1D1, P在面对角线BC1上</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"150\" y=\"80\" width=\"340\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"158\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">A B C D上层 A1 B1 C1 D1下层(图示方位)</text></svg>",
+   "id": "mock-xhs16-math-g1-quality-11",
+   "no": "11",
+   "options": [
+    "A. 三棱锥$A-CD_1P$的体积不变",
+    "B. $A_1P\\parallel$平面$ACD_1$",
+    "C. $DP\\perp BC_1$",
+    "D. 平面$B_1DP\\perp$平面$ACD_1$"
+   ],
+   "paperId": "mock-xhs16-math-g1-quality",
+   "province": "全国（高一教学质量检测）",
+   "score": 6,
+   "source": "高一数学教学质量检测第11题",
+   "stem": "如图，点$P$在正方体$ABCD-A_1B_1C_1D_1$的面对角线$BC_1$上运动，则下列结论正确的是",
+   "subject": "数学",
+   "tags": [
+    "正方体动点",
+    "线面平行",
+    "面面垂直",
+    "体积不变"
+   ],
+   "type": "多选题",
+   "year": 2024
+  },
+  {
+   "analysis": "$z=\\dfrac{(1-3i)(1-i)}{2}=-1-2i$，共轭复数$-1+2i$。无印刷答案，自行求解。",
+   "answer": "$-1+2i$",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "共轭复数及其性质"
+   ],
+   "id": "mock-xhs16-math-g1-quality-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs16-math-g1-quality",
+   "province": "全国（高一教学质量检测）",
+   "score": 5,
+   "source": "高一数学教学质量检测第12题",
+   "stem": "已知复数$z=\\dfrac{1-3i}{1+i}$，则$\\overline{z}=$____。",
+   "subject": "数学",
+   "tags": [
+    "复数除法",
+    "共轭复数"
+   ],
+   "type": "填空题",
+   "year": 2024
+  },
+  {
+   "analysis": "母线$l=\\sqrt{(4-2)^2+3^2}=\\sqrt{13}$，侧面积$\\pi(2+4)\\sqrt{13}=6\\sqrt{13}\\pi$。无印刷答案，自行求解。",
+   "answer": "$6\\sqrt{13}\\pi$",
+   "checkpointTags": [
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "柱、锥、台的表面积与体积"
+   ],
+   "id": "mock-xhs16-math-g1-quality-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs16-math-g1-quality",
+   "province": "全国（高一教学质量检测）",
+   "score": 5,
+   "source": "高一数学教学质量检测第13题",
+   "stem": "某圆台形花坛的上底面圆的半径是2米，下底面圆的半径是4米，高是3米，则该花坛的侧面积是____平方米。",
+   "subject": "数学",
+   "tags": [
+    "圆台侧面积",
+    "母线长"
+   ],
+   "type": "填空题",
+   "year": 2024
+  },
+  {
+   "analysis": "展开得$a^2+b^2-ab=3$，$\\cos C=\\dfrac12$。$(a+b)^2=3+3ab\\le3+\\dfrac34(a+b)^2$，$a+b\\le2\\sqrt3$，周长最大$3\\sqrt3$。无印刷答案，自行求解。",
+   "answer": "$3\\sqrt3$",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "解三角形中的范围与最值问题"
+   ],
+   "id": "mock-xhs16-math-g1-quality-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs16-math-g1-quality",
+   "province": "全国（高一教学质量检测）",
+   "score": 5,
+   "source": "高一数学教学质量检测第14题",
+   "stem": "已知$\\triangle ABC$的内角$A,B,C$的对边分别为$a,b,c$，若$c=\\sqrt3$，且$(a+b)^2=c^2+3ab$，则$\\triangle ABC$周长的最大值为____。",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "周长最值",
+    "基本不等式"
+   ],
+   "type": "填空题",
+   "year": 2024
+  },
+  {
+   "analysis": "（1）$(0.015+a+0.035+0.020+0.005)\\times10=1$，$a=0.025$。（2）频率0.15,0.25,0.35,0.20,0.05，平均值$85\\times0.15+95\\times0.25+105\\times0.35+115\\times0.20+125\\times0.05=102.5$cm。（3）$[90,110)$频率0.60，估计6000棵。无印刷答案，自行求解。",
+   "answer": "（1）$a=0.025$；（2）102.5cm；（3）6000棵。",
+   "checkpointTags": [
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "众数、中位数、平均数"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">直方图: 80-90:0.015 90-100:a 100-110:0.035 110-120:0.020 120-130:0.005</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"60\" y=\"90\" width=\"520\" height=\"90\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"68\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">横轴底部周长/cm 纵轴频率/组距</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">直方图: 80-90:0.015 90-100:a 100-110:0.035 110-120:0.020 120-130:0.005</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"60\" y=\"90\" width=\"520\" height=\"90\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"68\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">横轴底部周长/cm 纵轴频率/组距</text></svg>",
+   "id": "mock-xhs16-math-g1-quality-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs16-math-g1-quality",
+   "province": "全国（高一教学质量检测）",
+   "score": 13,
+   "source": "高一数学教学质量检测第15题",
+   "stem": "为了解一片林木的生长情况，某科研机构成员随机检测了其中100棵树木的底部周长（单位：cm），所得数据都在$[80,130]$内，按$[80,90),[90,100),[100,110),[110,120),[120,130]$分成五组，得到如图所示的频率分布直方图（各组频率/组距依次为0.015，$a$，0.035，0.020，0.005）。（1）求图中$a$的值；（2）估计这片林木中树木底部周长的平均值（同一组中的数据用该组区间的中点值作代表）；（3）若这片林木有10000棵树木，估计这片林木中底部周长在$[90,110)$内的树木的数量。",
+   "subject": "数学",
+   "tags": [
+    "频率分布直方图",
+    "平均值估计",
+    "总体估计"
+   ],
+   "type": "解答题",
+   "year": 2024
+  },
+  {
+   "analysis": "（1）$E,F$为$BB_1,B_1C_1$中点得$\\overrightarrow{EF}=\\dfrac12\\overrightarrow{BC_1}$，故$EF\\parallel$平面$BC_1D$；$\\overrightarrow{A_1E}=-\\overrightarrow{BD}$，故$A_1E\\parallel$平面$BC_1D$；$EF\\cap A_1E=E$，平面$A_1EF\\parallel$平面$BC_1D$。（2）设棱长1，$A_1$在平面$ABC$射影落在$AC$上，高度$\\dfrac{\\sqrt3}{2}$，$|BC_1|=\\sqrt{\\dfrac52}$，线面角正弦$\\dfrac{\\dfrac{\\sqrt3}{2}}{\\sqrt{\\dfrac52}}=\\dfrac{\\sqrt{30}}{10}$。无印刷答案，自行求解。",
+   "answer": "（1）证明见解析；（2）$\\dfrac{\\sqrt{30}}{10}$。",
+   "checkpointTags": [
+    "平面与平面平行的判定定理",
+    "直线与平面垂直的判定与性质",
+    "向量的坐标表示与坐标运算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">三棱柱ABC-A1B1C1, ACC1A1菱形, ABC等边, 两平面垂直</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"120\" y=\"80\" width=\"400\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"128\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">D E F为AA1 BB1 B1C1中点</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">三棱柱ABC-A1B1C1, ACC1A1菱形, ABC等边, 两平面垂直</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"120\" y=\"80\" width=\"400\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"128\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">D E F为AA1 BB1 B1C1中点</text></svg>",
+   "id": "mock-xhs16-math-g1-quality-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs16-math-g1-quality",
+   "province": "全国（高一教学质量检测）",
+   "score": 15,
+   "source": "高一数学教学质量检测第16题",
+   "stem": "如图，在三棱柱$ABC-A_1B_1C_1$中，四边形$ACC_1A_1$是菱形，$\\triangle ABC$是等边三角形，平面$ACC_1A_1\\perp$平面$ABC$，$D,E,F$分别别棱$AA_1,BB_1,B_1C_1$的中点。（1）证明：平面$A_1EF\\parallel$平面$BC_1D$；（2）若$\\angle A_1AC=60^\\circ$，求直线$BC_1$与平面$ABC$所成角的正弦值。",
+   "subject": "数学",
+   "tags": [
+    "面面平行",
+    "线面角",
+    "菱形三棱柱"
+   ],
+   "type": "解答题",
+   "year": 2024
+  },
+  {
+   "analysis": "（1）$\\sin A=\\dfrac{\\sqrt5}{3}$，正弦定理$\\sin B=\\dfrac{b}{a}\\sin A=\\dfrac43\\times\\dfrac{\\sqrt5}{3}=\\dfrac{4\\sqrt5}{9}$。（2）$a=\\dfrac34b$，余弦定理$\\dfrac{9b^2}{16}=b^2+9-4b$，解得$b=4$或$b=\\dfrac{36}{7}$，对应$a=3$或$a=\\dfrac{27}{7}$，周长10或12。无印刷答案，自行求解。",
+   "answer": "（1）$\\dfrac{4\\sqrt5}{9}$；（2）10或12。",
+   "checkpointTags": [
+    "正弦定理",
+    "余弦定理及其推论",
+    "解三角形的综合计算（多小问递进）"
+   ],
+   "id": "mock-xhs16-math-g1-quality-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs16-math-g1-quality",
+   "province": "全国（高一教学质量检测）",
+   "score": 15,
+   "source": "高一数学教学质量检测第17题",
+   "stem": "在$\\triangle ABC$中，角$A,B,C$的对边分别是$a,b,c$，已知$4a=3b$，且$\\cos A=\\dfrac23$。（1）求$\\sin B$的值；（2）若$c=3$，求$\\triangle ABC$的周长。",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "余弦定理",
+    "周长"
+   ],
+   "type": "解答题",
+   "year": 2024
+  },
+  {
+   "analysis": "（1）球表面积$4\\pi R^2$，棱柱侧面积$4\\times2R\\times7R=56R^2$，棱台侧面积$4\\times\\dfrac12(4R+6R)\\times3R=60R^2$，水平面面积合计$52R^2$，总表面积$(168+4\\pi)R^2$。（2）不镀底面$36R^2$，每个镀金面积$(132+4\\pi)\\times9\\mathrm{cm^2}$，100个共约$13.0104\\mathrm{m^2}$，需材料$13.0104\\times1.6\\approx20.82$g。无印刷答案，自行求解。",
+   "answer": "（1）$(168+4\\pi)R^2$；（2）约20.82g。",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "旋转体（圆柱、圆锥、圆台、球）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">奖杯: 上球半径R, 中正四棱柱底边2R高7R, 下正四棱台上底4R下底6R斜高3R</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"180\" y=\"70\" width=\"280\" height=\"130\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"188\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">球+棱柱+棱台焊接</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect width=\"640\" height=\"240\" fill=\"white\"/><text x=\"20\" y=\"40\" font-size=\"17\" font-family=\"sans-serif\">奖杯: 上球半径R, 中正四棱柱底边2R高7R, 下正四棱台上底4R下底6R斜高3R</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs><rect x=\"180\" y=\"70\" width=\"280\" height=\"130\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"188\" y=\"141\" font-size=\"16\" font-family=\"sans-serif\">球+棱柱+棱台焊接</text></svg>",
+   "id": "mock-xhs16-math-g1-quality-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs16-math-g1-quality",
+   "province": "全国（高一教学质量检测）",
+   "score": 17,
+   "source": "高一数学教学质量检测第18题",
+   "stem": "如图，这是某种型号的奖杯，它是用一个正四棱台、一个正四棱柱和一个球焊接而成的。球的半径为$R$，正四棱柱的底面边长为$2R$，高为$7R$。正四棱台的上、下底面边长分别为$4R$和$6R$，斜高（即侧面梯形的高）为$3R$。（1）求这种型号的奖杯的表面积（用$R$表示，焊接处对面积的影响忽略不计）；（2）已知$R=3\\mathrm{cm}$，若为奖杯表面镀金所用的材料每$1.6\\mathrm{g}$可以涂$1\\mathrm{m^2}$，且该种型号的奖杯底面（图中正四棱台的下底面作为该种型号的奖杯的底面，一般底面采用其他材质）不需要镀金，则为100个这种型号的奖杯镀金约需要多少材料？（$\\pi$取3.14，精确到0.01g）",
+   "subject": "数学",
+   "tags": [
+    "组合体表面积",
+    "正四棱台",
+    "球表面积"
+   ],
+   "type": "解答题",
+   "year": 2024
+  },
+  {
+   "analysis": "（1）旁观顺序为丙、甲、乙时概率$\\dfrac12\\times\\dfrac23=\\dfrac13$；旁观顺序为丙、乙、甲时概率$\\dfrac12\\times\\dfrac13=\\dfrac16$；合计$\\dfrac12$。（2）枚举5局结束的胜者序列，5局结束总概率$\\dfrac{13}{54}$，其中甲最终获胜概率$\\dfrac{13}{108}$，条件概率$\\dfrac{\\dfrac{13}{108}}{\\dfrac{13}{54}}=\\dfrac12$。无印刷答案，自行求解。",
+   "answer": "（1）$\\dfrac12$；（2）$\\dfrac12$。",
+   "checkpointTags": [
+    "独立事件概率的计算",
+    "古典概型的特征与计算公式"
+   ],
+   "id": "mock-xhs16-math-g1-quality-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs16-math-g1-quality",
+   "province": "全国（高一教学质量检测）",
+   "score": 17,
+   "source": "高一数学教学质量检测第19题",
+   "stem": "甲、乙、丙三人进行台球比赛，比赛规则如下：先由两人上场比赛，第三人旁观，一局结束后，败者下场作为旁观者，原旁观者上场与胜者比赛，按此规则循环下去，若比赛中有人累计获胜3局，则此人获得最终胜利，比赛结束。三人经过抽签决定由甲、乙先上场比赛，丙作为旁观者。根据以往经验，每局比赛中，甲、乙比赛甲胜的概率为$\\dfrac12$，乙、丙比赛乙胜的概率为$\\dfrac13$，丙、甲比赛丙胜的概率为$\\dfrac23$，每局比赛相互独立，且每局比赛没有平局。（1）当比赛完3局时，求甲、乙、丙各旁观1局的概率；（2）已知比赛进行5局后结束，求甲获得最终胜利的概率。",
+   "subject": "数学",
+   "tags": [
+    "独立事件",
+    "条件概率",
+    "枚举"
+   ],
+   "type": "解答题",
+   "year": 2024
+  }
+ ]
+}
