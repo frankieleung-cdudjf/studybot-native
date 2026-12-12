@@ -75,6 +75,7 @@ import com.tifen.review.data.ReviewLesson
 import com.tifen.review.data.CatalogModule
 import com.tifen.review.ui.EmptyHint
 import com.tifen.review.ui.LatexText
+import com.tifen.review.ui.MathFormula
 import com.tifen.review.ui.SectionTitle
 import com.tifen.review.ui.columnsForWidth
 import com.tifen.review.ui.glassCardBorder
@@ -326,8 +327,8 @@ fun HomeScreen(onNavigate: (String) -> Unit, onDetailChanged: (Boolean) -> Unit 
                                     ) {
                                         Column(Modifier.padding(12.dp)) {
                                             Text(f.name, style = MaterialTheme.typography.titleSmall)
-                                            // v9.1：LaTeX 源码不再原文显示，统一走 LatexText 真排版
-                                            LatexText(f.latex, style = MaterialTheme.typography.bodyLarge)
+                                            // 独立公式真排版：分数横线只覆盖分子分母宽度、居中紧凑
+                                            MathFormula(f.latex, fontSize = 18f)
                                             if (f.cond.isNotBlank()) LatexText("条件：${f.cond}", style = MaterialTheme.typography.bodySmall)
                                             if (f.note.isNotBlank()) LatexText(f.note, style = MaterialTheme.typography.bodySmall)
                                             Text("${f.topic} · ${subjectName(f.subject)}", style = MaterialTheme.typography.bodySmall)

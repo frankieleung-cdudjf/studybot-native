@@ -3,15 +3,29 @@
 // LatexText（Compose 文本组件）。兜底规则：渲染结果绝不含裸露 _ \ { }。
 package com.tifen.review.ui
 
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 
 private const val BS = '\u005C' // 反斜杠（用 Unicode 写法，避免源码里数反斜杠出错）
 
-private sealed interface Node {
+internal sealed interface Node {
     data class Txt(val s: String) : Node
     data class Group(val children: List<Node>) : Node
     data class Sub(val children: List<Node>) : Node
@@ -196,6 +210,10 @@ object Latex {
 
     fun plain(latex: String): String = plainNodes(parse(latex))
 
+    internal fun nodes(latex: String): List<Node> = parse(latex)
+
+    internal fun plainNodesPub(nodes: List<Node>): String = plainNodes(nodes)
+
     private fun plainNodes(nodes: List<Node>): String {
         val sb = StringBuilder()
         for (node in nodes) {
@@ -285,4 +303,77 @@ fun LatexText(
     style: TextStyle = MaterialTheme.typography.bodyMedium
 ) {
     Text(Latex.renderMixed(raw), modifier = modifier, style = style)
+}
+
+/**
+ * 独立公式真排版（与 iOS MathFormulaView 对齐）：分数上下结构、横线只覆盖
+ * 分子/分母较宽者并居中紧凑（IntrinsicSize.Max 定宽，绝不拉满整行）、
+ * 根号顶线只覆盖被开方数、上/下标缩小并偏移。
+ */
+@Composable
+fun MathFormula(raw: String, modifier: Modifier = Modifier, fontSize: Float = 17f) {
+    Row(modifier, verticalAlignment = Alignment.CenterVertically) {
+        Latex.nodes(raw).forEach { MathNodeView(it, fontSize) }
+    }
+}
+
+@Composable
+private fun MathNodeRow(nodes: List<Node>, fontSize: Float) {
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        nodes.forEach { MathNodeView(it, fontSize) }
+    }
+}
+
+@Composable
+private fun MathNodeView(node: Node, fontSize: Float) {
+    when (node) {
+        is Node.Txt -> Text(node.s, fontSize = fontSize.sp)
+        is Node.Group -> MathNodeRow(node.children, fontSize)
+        is Node.Sub -> Box(Modifier.offset(y = (fontSize * 0.22f).dp)) {
+            MathNodeRow(node.children, fontSize * 0.7f)
+        }
+        is Node.Sup -> {
+            if (Latex.plainNodesPub(node.children) == "°") {
+                Text("°", fontSize = fontSize.sp)
+            } else {
+                Box(Modifier.offset(y = (-fontSize * 0.32f).dp)) {
+                    MathNodeRow(node.children, fontSize * 0.7f)
+                }
+            }
+        }
+        is Node.Frac -> Column(
+            Modifier.width(IntrinsicSize.Max).padding(horizontal = 3.dp),
+            horizontalAlignment = Alignment.CenterHorizontally
+        ) {
+            MathNodeRow(node.num, fontSize * 0.85f)
+            Box(
+                Modifier.fillMaxWidth().height(1.dp)
+                    .background(LocalContentColor.current)
+            )
+            MathNodeRow(node.den, fontSize * 0.85f)
+        }
+        is Node.Sqrt -> Row(verticalAlignment = Alignment.Top) {
+            Text("√", fontSize = fontSize.sp)
+            Column(Modifier.width(IntrinsicSize.Max)) {
+                Box(
+                    Modifier.fillMaxWidth().height(1.dp)
+                        .background(LocalContentColor.current)
+                )
+                MathNodeRow(node.children, fontSize)
+            }
+        }
+        is Node.Sum -> Column(horizontalAlignment = Alignment.CenterHorizontally) {
+            node.sup?.let { MathNodeRow(it, fontSize * 0.62f) }
+            Text("∑", fontSize = fontSize.sp)
+            node.sub?.let { MathNodeRow(it, fontSize * 0.62f) }
+        }
+        is Node.Vec -> Text(
+            Latex.plainNodesPub(node.children) + "⃗",
+            fontSize = fontSize.sp
+        )
+        is Node.Blackboard -> {
+            val txt = Latex.plainNodesPub(node.children)
+            Text(BLACKBOARD[txt] ?: txt, fontSize = fontSize.sp)
+        }
+    }
 }

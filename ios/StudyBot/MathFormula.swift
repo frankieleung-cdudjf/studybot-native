@@ -337,30 +337,38 @@ struct MathNodeView: View {
                 .baselineOffset(fontSize * 0.35)
             }
         case .fraction(let num, let den):
-            VStack(spacing: 1) {
+            // 横线只覆盖分子/分母较宽者：不用贪婪 Rectangle 撑满整行，
+            // 以 VStack 自身宽度（=较宽一行）为横线长度，居中紧凑。
+            VStack(spacing: 3) {
                 HStack(spacing: 0) {
                     ForEach(Array(num.enumerated()), id: \.offset) { _, child in
                         MathNodeView(node: child, fontSize: fontSize * 0.85)
                     }
                 }
-                Rectangle().fill(Color.primary).frame(height: 1)
                 HStack(spacing: 0) {
                     ForEach(Array(den.enumerated()), id: \.offset) { _, child in
                         MathNodeView(node: child, fontSize: fontSize * 0.85)
                     }
                 }
             }
+            .padding(.horizontal, 3)
+            .overlay(alignment: .center) {
+                Rectangle().fill(Color.primary).frame(height: 1)
+            }
+            .fixedSize(horizontal: true, vertical: false)
         case .sqrt(let children):
             HStack(alignment: .top, spacing: 0) {
                 Text("√").font(.system(size: fontSize))
-                VStack(alignment: .leading, spacing: 0) {
-                    Rectangle().fill(Color.primary).frame(height: 1)
-                    HStack(spacing: 0) {
-                        ForEach(Array(children.enumerated()), id: \.offset) { _, child in
-                            MathNodeView(node: child, fontSize: fontSize)
-                        }
+                HStack(spacing: 0) {
+                    ForEach(Array(children.enumerated()), id: \.offset) { _, child in
+                        MathNodeView(node: child, fontSize: fontSize)
                     }
                 }
+                .padding(.top, 2)
+                .overlay(alignment: .top) {
+                    Rectangle().fill(Color.primary).frame(height: 1)
+                }
+                .fixedSize(horizontal: true, vertical: false)
             }
         case .sum(let sub, let sup):
             HStack(alignment: .center, spacing: 1) {
