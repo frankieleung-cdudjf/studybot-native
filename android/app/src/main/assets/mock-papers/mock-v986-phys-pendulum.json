@@ -1,0 +1,300 @@
+{
+ "answerNote": "来源：通通好课公开《双基限时练(四) 单摆》（含解析），补选必一第二章缺口（41%）。第4题选项A文本层截断跳过；第7题选项分数文本层错乱跳过；第11题题干AB距离与解析数据不一致（印刷/文本层错误）跳过；第12题依赖游标卡尺与秒表读数图跳过；第13题原解析将√6误算为6h、与独立复算不一致跳过明示。第3、8、9、10题配图按题干与解析关系重绘。逐题双验一致。分值与时长为专题推定。",
+ "paper": {
+  "duration": 40,
+  "id": "mock-v986-phys-pendulum",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 52,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "回复力是重力沿切线方向的分力，A错；同一位置受力相同、加速度相同，B对；摆球还有指向圆心的向心加速度，合加速度不始终指向平衡位置，平衡位置处向心加速度不为零，C、D错。原答案B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "单摆模型与条件",
+    "单摆的能量与运动分析",
+    "回复力的特点与来源"
+   ],
+   "id": "MOCK-V986-PHYS-PENDULUM-1",
+   "no": "1",
+   "options": [
+    "A. 摆球运动的回复力是摆线张力和重力的合力",
+    "B. 摆球在运动中经过轨迹上的同一点，加速度是不变的",
+    "C. 摆球在运动过程中加速度的方向始终指向平衡位置",
+    "D. 摆球经过平衡位置时，加速度为零"
+   ],
+   "paperId": "mock-v986-phys-pendulum",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《双基限时练(四) 单摆》 https://cdn.att.tthaoke.com/testpaper/release/3/397a34f8398f602cae566652a4962800/双基限时练4.pdf 第1题",
+   "stem": "关于单摆，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第二章 机械振动",
+    "单摆",
+    "回复力",
+    "向心加速度",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "单摆理想化：摆线不计质量、不可伸缩，摆球可视为质点，A、B、C对；只有摆角很小（θ<5°）时单摆运动才可视为简谐运动，D错。原答案ABC，复算一致。",
+   "answer": "ABC",
+   "checkpointTags": [
+    "单摆模型与条件",
+    "简谐运动及其判定条件"
+   ],
+   "id": "MOCK-V986-PHYS-PENDULUM-2",
+   "no": "2",
+   "options": [
+    "A. 摆线质量不计",
+    "B. 摆线长度不伸缩",
+    "C. 摆球的直径比摆线长度短得多",
+    "D. 只要是单摆的运动就是一种简谐运动"
+   ],
+   "paperId": "mock-v986-phys-pendulum",
+   "province": "全国（专题练习）",
+   "score": 6,
+   "source": "通通好课《双基限时练(四) 单摆》 https://cdn.att.tthaoke.com/testpaper/release/3/397a34f8398f602cae566652a4962800/双基限时练4.pdf 第2题",
+   "stem": "单摆是为研究振动而抽象出的理想化模型，其理想化条件是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第二章 机械振动",
+    "单摆",
+    "理想化模型",
+    "简谐运动条件",
+    "考点匹配"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "周期T=2π√(l/g)，与质量、振幅（小角度）无关，A、B错；O→B→O为半个全振动，时间为T/2，C错、D对。原答案D，复算一致。配图按题干重绘。",
+   "answer": "D",
+   "checkpointTags": [
+    "单摆的周期公式",
+    "周期公式的理解与影响因素"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><line x1=\"90\" y1=\"30\" x2=\"270\" y2=\"30\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"170\" stroke=\"#222\" stroke-dasharray=\"5 4\"/><line x1=\"180\" y1=\"30\" x2=\"110\" y2=\"150\" stroke=\"#222\"/><line x1=\"180\" y1=\"30\" x2=\"250\" y2=\"150\" stroke=\"#222\"/><circle cx=\"110\" cy=\"158\" r=\"10\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"178\" r=\"10\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"158\" r=\"10\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"88\" y=\"182\" font-size=\"15\">C</text><text x=\"172\" y=\"208\" font-size=\"15\">O</text><text x=\"262\" y=\"182\" font-size=\"15\">B</text><text x=\"196\" y=\"70\" font-size=\"14\">θ</text><text x=\"150\" y=\"20\" font-size=\"13\">悬点</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><line x1=\"90\" y1=\"30\" x2=\"270\" y2=\"30\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"170\" stroke=\"#222\" stroke-dasharray=\"5 4\"/><line x1=\"180\" y1=\"30\" x2=\"110\" y2=\"150\" stroke=\"#222\"/><line x1=\"180\" y1=\"30\" x2=\"250\" y2=\"150\" stroke=\"#222\"/><circle cx=\"110\" cy=\"158\" r=\"10\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"178\" r=\"10\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"158\" r=\"10\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"88\" y=\"182\" font-size=\"15\">C</text><text x=\"172\" y=\"208\" font-size=\"15\">O</text><text x=\"262\" y=\"182\" font-size=\"15\">B</text><text x=\"196\" y=\"70\" font-size=\"14\">θ</text><text x=\"150\" y=\"20\" font-size=\"13\">悬点</text></svg>",
+   "id": "MOCK-V986-PHYS-PENDULUM-3",
+   "no": "3",
+   "options": [
+    "A. 把摆球质量增加一倍，则周期变小",
+    "B. 把偏角θ变小时，周期也变小",
+    "C. 摆球由O→B→O，运动的时间为T",
+    "D. 摆球由O→B→O，运动的时间为T/2"
+   ],
+   "paperId": "mock-v986-phys-pendulum",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《双基限时练(四) 单摆》 https://cdn.att.tthaoke.com/testpaper/release/3/397a34f8398f602cae566652a4962800/双基限时练4.pdf 第3题",
+   "stem": "如图所示是一个单摆（θ<10°），O为平衡位置，B、C为两侧最大位移处，其周期为T，则下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第二章 机械振动",
+    "单摆",
+    "周期公式",
+    "全振动",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由T=2π√(L/g)得L∝T²，周期4倍则摆长16倍，B对；频率为1/4，A错；振幅、质量不确定，能量关系不能确定，C、D错。原答案B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "单摆的周期公式",
+    "周期与频率"
+   ],
+   "id": "MOCK-V986-PHYS-PENDULUM-4",
+   "no": "4",
+   "options": [
+    "A. 甲的频率是乙的4倍",
+    "B. 甲的摆长是乙的16倍",
+    "C. 甲的振幅是乙的4倍",
+    "D. 甲的振动能量是乙的4倍"
+   ],
+   "paperId": "mock-v986-phys-pendulum",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《双基限时练(四) 单摆》 https://cdn.att.tthaoke.com/testpaper/release/3/397a34f8398f602cae566652a4962800/双基限时练4.pdf 第5题",
+   "stem": "在同一地点，单摆甲的周期是单摆乙的周期的4倍，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第二章 机械振动",
+    "单摆",
+    "周期公式",
+    "摆长",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "周期T=2π√(0.4/10)=1.256 s，3T/4<1 s<T，此时摆球正由左端最大位移处向平衡位置运动，即向右加速、回复加速度减小，D对。原答案D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "单摆的周期公式",
+    "单摆的能量与运动分析",
+    "加速度与位移的关系"
+   ],
+   "id": "MOCK-V986-PHYS-PENDULUM-5",
+   "no": "5",
+   "options": [
+    "A. 正向左做减速运动，加速度正在增大",
+    "B. 正向左做加速运动，加速度正在减小",
+    "C. 正向右做减速运动，加速度正在增大",
+    "D. 正向右做加速运动，加速度正在减小"
+   ],
+   "paperId": "mock-v986-phys-pendulum",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《双基限时练(四) 单摆》 https://cdn.att.tthaoke.com/testpaper/release/3/397a34f8398f602cae566652a4962800/双基限时练4.pdf 第6题",
+   "stem": "一单摆摆长为40 cm，摆球在t=0时刻正在从平衡位置向右运动，若g=10 m/s²，则在1 s时摆球的运动情况是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第二章 机械振动",
+    "单摆",
+    "周期公式",
+    "运动分析",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "t₁、t₃位移最大，速度为零、拉力最小；t₂、t₄过平衡位置，速度最大、拉力最大，D对。原答案D，复算一致。配图按解析关系重绘。",
+   "answer": "D",
+   "checkpointTags": [
+    "简谐运动的位移-时间图像",
+    "振动图像的分析与应用",
+    "单摆的能量与运动分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><line x1=\"45\" y1=\"110\" x2=\"335\" y2=\"110\" stroke=\"#222\"/><line x1=\"45\" y1=\"195\" x2=\"45\" y2=\"20\" stroke=\"#222\"/><polygon points=\"335,110 325,105 325,115\" fill=\"#222\"/><polygon points=\"45,20 40,30 50,30\" fill=\"#222\"/><text x=\"338\" y=\"125\" font-size=\"14\">t</text><text x=\"24\" y=\"28\" font-size=\"14\">x</text><path d=\"M 45 110 Q 80 25 115 110 Q 150 195 185 110 Q 220 25 255 110 Q 290 195 325 110\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"52\" r=\"3\" fill=\"#222\"/><circle cx=\"115\" cy=\"110\" r=\"3\" fill=\"#222\"/><circle cx=\"150\" cy=\"168\" r=\"3\" fill=\"#222\"/><circle cx=\"185\" cy=\"110\" r=\"3\" fill=\"#222\"/><text x=\"72\" y=\"42\" font-size=\"13\">t₁</text><text x=\"108\" y=\"98\" font-size=\"13\">t₂</text><text x=\"142\" y=\"190\" font-size=\"13\">t₃</text><text x=\"178\" y=\"98\" font-size=\"13\">t₄</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><line x1=\"45\" y1=\"110\" x2=\"335\" y2=\"110\" stroke=\"#222\"/><line x1=\"45\" y1=\"195\" x2=\"45\" y2=\"20\" stroke=\"#222\"/><polygon points=\"335,110 325,105 325,115\" fill=\"#222\"/><polygon points=\"45,20 40,30 50,30\" fill=\"#222\"/><text x=\"338\" y=\"125\" font-size=\"14\">t</text><text x=\"24\" y=\"28\" font-size=\"14\">x</text><path d=\"M 45 110 Q 80 25 115 110 Q 150 195 185 110 Q 220 25 255 110 Q 290 195 325 110\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"52\" r=\"3\" fill=\"#222\"/><circle cx=\"115\" cy=\"110\" r=\"3\" fill=\"#222\"/><circle cx=\"150\" cy=\"168\" r=\"3\" fill=\"#222\"/><circle cx=\"185\" cy=\"110\" r=\"3\" fill=\"#222\"/><text x=\"72\" y=\"42\" font-size=\"13\">t₁</text><text x=\"108\" y=\"98\" font-size=\"13\">t₂</text><text x=\"142\" y=\"190\" font-size=\"13\">t₃</text><text x=\"178\" y=\"98\" font-size=\"13\">t₄</text></svg>",
+   "id": "MOCK-V986-PHYS-PENDULUM-6",
+   "no": "6",
+   "options": [
+    "A. t₁时刻摆球速度最大，悬线对它的拉力最小",
+    "B. t₂时刻摆球速度为零，悬线对它的拉力最小",
+    "C. t₃时刻摆球速度为零，悬线对它的拉力最大",
+    "D. t₄时刻摆球速度最大，悬线对它的拉力最大"
+   ],
+   "paperId": "mock-v986-phys-pendulum",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《双基限时练(四) 单摆》 https://cdn.att.tthaoke.com/testpaper/release/3/397a34f8398f602cae566652a4962800/双基限时练4.pdf 第8题",
+   "stem": "一单摆做小角度摆动，其振动图象如图所示（t₁、t₃时刻位移最大，t₂、t₄时刻位移为零），以下说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第二章 机械振动",
+    "单摆",
+    "振动图象",
+    "拉力",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "弧长远小于半径，等效为摆长2 m的单摆小角度摆动，周期与振幅无关，t₁=t₂；由mgh=½mv²，A处高度大，v₁>v₂，B对。原答案B，复算一致。配图按题干重绘。",
+   "answer": "B",
+   "checkpointTags": [
+    "等效摆长与等效重力加速度",
+    "单摆的周期公式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><path d=\"M 70 50 A 190 190 0 0 0 260 190\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"260\" y1=\"190\" x2=\"340\" y2=\"190\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"78\" cy=\"62\" r=\"8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"140\" cy=\"138\" r=\"8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"52\" y=\"52\" font-size=\"15\">A</text><text x=\"118\" y=\"132\" font-size=\"15\">B</text><text x=\"252\" y=\"212\" font-size=\"15\">O</text><text x=\"150\" y=\"60\" font-size=\"13\">光滑圆弧面，半径 R=2 m</text><text x=\"150\" y=\"82\" font-size=\"13\">AO 弧长 10 cm</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><path d=\"M 70 50 A 190 190 0 0 0 260 190\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"260\" y1=\"190\" x2=\"340\" y2=\"190\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"78\" cy=\"62\" r=\"8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"140\" cy=\"138\" r=\"8\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"52\" y=\"52\" font-size=\"15\">A</text><text x=\"118\" y=\"132\" font-size=\"15\">B</text><text x=\"252\" y=\"212\" font-size=\"15\">O</text><text x=\"150\" y=\"60\" font-size=\"13\">光滑圆弧面，半径 R=2 m</text><text x=\"150\" y=\"82\" font-size=\"13\">AO 弧长 10 cm</text></svg>",
+   "id": "MOCK-V986-PHYS-PENDULUM-7",
+   "no": "7",
+   "options": [
+    "A. v₁<v₂，t₁<t₂",
+    "B. v₁>v₂，t₁=t₂",
+    "C. v₁=v₂，t₁=t₂",
+    "D. 以上三项都有可能"
+   ],
+   "paperId": "mock-v986-phys-pendulum",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《双基限时练(四) 单摆》 https://cdn.att.tthaoke.com/testpaper/release/3/397a34f8398f602cae566652a4962800/双基限时练4.pdf 第9题",
+   "stem": "如图所示，曲面AO是一段半径为2 m的光滑圆弧面，圆弧与水平面相切于O点，AO弧长为10 cm，现将一小球先后从曲面的顶端A和AO弧的中点B由静止释放，到达低端的速度分别为v₁和v₂，经历的时间分别为t₁和t₂，那么（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第二章 机械振动",
+    "单摆",
+    "等效摆长",
+    "机械能守恒",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "T甲∶T乙=2∶1。同一地点g相同，l∝T²，摆长比4∶1，B对、A错；摆长相同，g∝1/T²，重力加速度比1∶4，D对、C错。原答案BD，复算一致。配图按周期关系重绘。",
+   "answer": "BD",
+   "checkpointTags": [
+    "振动图像的分析与应用",
+    "单摆的周期公式",
+    "周期公式的理解与影响因素"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><line x1=\"45\" y1=\"110\" x2=\"335\" y2=\"110\" stroke=\"#222\"/><line x1=\"45\" y1=\"195\" x2=\"45\" y2=\"20\" stroke=\"#222\"/><polygon points=\"335,110 325,105 325,115\" fill=\"#222\"/><polygon points=\"45,20 40,30 50,30\" fill=\"#222\"/><text x=\"338\" y=\"125\" font-size=\"14\">t</text><text x=\"24\" y=\"28\" font-size=\"14\">x</text><path d=\"M 45 110 Q 115 20 185 110 Q 255 200 325 110\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M 45 110 Q 80 35 115 110 Q 150 185 185 110 Q 220 35 255 110 Q 290 185 325 110\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\" stroke-dasharray=\"6 3\"/><text x=\"240\" y=\"45\" font-size=\"13\">甲</text><text x=\"268\" y=\"80\" font-size=\"13\">乙</text><text x=\"120\" y=\"208\" font-size=\"12\">甲的周期是乙的 2 倍（示意）</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><line x1=\"45\" y1=\"110\" x2=\"335\" y2=\"110\" stroke=\"#222\"/><line x1=\"45\" y1=\"195\" x2=\"45\" y2=\"20\" stroke=\"#222\"/><polygon points=\"335,110 325,105 325,115\" fill=\"#222\"/><polygon points=\"45,20 40,30 50,30\" fill=\"#222\"/><text x=\"338\" y=\"125\" font-size=\"14\">t</text><text x=\"24\" y=\"28\" font-size=\"14\">x</text><path d=\"M 45 110 Q 115 20 185 110 Q 255 200 325 110\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M 45 110 Q 80 35 115 110 Q 150 185 185 110 Q 220 35 255 110 Q 290 185 325 110\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\" stroke-dasharray=\"6 3\"/><text x=\"240\" y=\"45\" font-size=\"13\">甲</text><text x=\"268\" y=\"80\" font-size=\"13\">乙</text><text x=\"120\" y=\"208\" font-size=\"12\">甲的周期是乙的 2 倍（示意）</text></svg>",
+   "id": "MOCK-V986-PHYS-PENDULUM-8",
+   "no": "8",
+   "options": [
+    "A. 若甲、乙两单摆在同一地点摆动，则甲、乙两单摆的摆长之比l甲∶l乙=2∶1",
+    "B. 若甲、乙两单摆在同一地点摆动，则甲、乙两单摆的摆长之比l甲∶l乙=4∶1",
+    "C. 若甲、乙两摆摆长相同，且在不同的星球上摆动，则甲、乙两摆所在的星球的重力加速度之比g甲∶g乙=4∶1",
+    "D. 若甲、乙两摆摆长相同，且在不同的星球上摆动，则甲、乙两摆所在的星球的重力加速度之比g甲∶g乙=1∶4"
+   ],
+   "paperId": "mock-v986-phys-pendulum",
+   "province": "全国（专题练习）",
+   "score": 6,
+   "source": "通通好课《双基限时练(四) 单摆》 https://cdn.att.tthaoke.com/testpaper/release/3/397a34f8398f602cae566652a4962800/双基限时练4.pdf 第10题",
+   "stem": "如图所示为甲、乙两单摆的振动图象，甲的周期是乙的2倍，则（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第二章 机械振动",
+    "单摆",
+    "振动图象",
+    "周期公式",
+    "考点匹配"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "A处小球等效为摆长R的单摆，周期T=2π√(R/g)，到O点时间t=(2n-1)T/4；自由落体h=½gt²=(2n-1)²π²R/8。原答案相同，复算一致。原题配图信息已文字转述入题干。",
+   "answer": "h=(2n-1)²π²R/8（n=1,2,3…）",
+   "checkpointTags": [
+    "等效摆长与等效重力加速度",
+    "简谐运动的对称性与多解"
+   ],
+   "id": "MOCK-V986-PHYS-PENDULUM-9",
+   "no": "9",
+   "options": [],
+   "paperId": "mock-v986-phys-pendulum",
+   "province": "全国（专题练习）",
+   "score": 10,
+   "source": "通通好课《双基限时练(四) 单摆》 https://cdn.att.tthaoke.com/testpaper/release/3/397a34f8398f602cae566652a4962800/双基限时练4.pdf 第14题",
+   "stem": "光滑的半球壳半径为R，O点在球心的正下方，一小球在距O点很近的A点由静止放开，同时在O点正上方有一小球自由落下，若运动中阻力不计，为使两球在O点相碰，求小球应从多高处自由落下（OA弧长≪R）？",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第二章 机械振动",
+    "单摆",
+    "等效摆长",
+    "自由落体",
+    "多解",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "answerNote": "公开页逐题双验入库7题，原答案与复算全部一致。跳过明示：命题真假题（1）需用导数研究x·lnx、超出本章工具未收；两道大解答题篇幅与难度超出摘录范围未收。分值与时长为摘录推定。来源：高途公开页《2.2.2 对数函数及其性质题目答案及解析》https://www.gaotu.cn/exercise-tools/101/203270549159546898",
+ "paper": {
+  "duration": 28,
+  "id": "mock-v986-math-log-function-gaotu",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 35,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "a=2^0.7>1，0<b=(1/3)^0.7<1，c=log₂(1/3)<0，故a>b>c。原答案C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "指数型函数比较大小",
+    "对数型函数比较大小",
+    "指数函数的图像与性质",
+    "对数函数的图像与性质"
+   ],
+   "id": "MOCK-V986-LOG-FUNCTION-GAOTU-1",
+   "no": "1",
+   "options": [
+    "A. a>c>b",
+    "B. b>c>a",
+    "C. a>b>c",
+    "D. c>a>b"
+   ],
+   "paperId": "mock-v986-math-log-function-gaotu",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "高途公开页《2.2.2 对数函数及其性质题目答案及解析》https://www.gaotu.cn/exercise-tools/101/203270549159546898 第1题",
+   "stem": "已知a=2^0.7，b=(1/3)^0.7，c=log₂(1/3)，则（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "指数比较大小",
+    "对数比较大小",
+    "中间值法",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "定义域x>0，方程化为3log₂x=1，log₂x=1/3，x=2^(1/3)=∛2。原答案一致。",
+   "answer": "∛2",
+   "checkpointTags": [
+    "对数方程与对数不等式",
+    "对数的运算性质"
+   ],
+   "id": "MOCK-V986-LOG-FUNCTION-GAOTU-2",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-v986-math-log-function-gaotu",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "高途公开页《2.2.2 对数函数及其性质题目答案及解析》https://www.gaotu.cn/exercise-tools/101/203270549159546898 第2题",
+   "stem": "方程log₂x+log₂x²=1的解为x=________。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数方程",
+    "对数运算",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "需(1+x)²=1-x且1-x>0、1-x≠1；由x²+3x=0得x=0或x=-3，x=0使底数为1舍去，x=-3。原答案一致。",
+   "answer": "-3",
+   "checkpointTags": [
+    "对数的概念与常用对数、自然对数",
+    "对数方程与对数不等式"
+   ],
+   "id": "MOCK-V986-LOG-FUNCTION-GAOTU-3",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-v986-math-log-function-gaotu",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "高途公开页《2.2.2 对数函数及其性质题目答案及解析》https://www.gaotu.cn/exercise-tools/101/203270549159546898 第3题",
+   "stem": "若log₍₁₋ₓ₎(1+x)²=1，则x=________。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数方程",
+    "底数条件",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "需√(x²-x+1)+ax>0恒成立。x>0时a>-√(1/x²-1/x+1)，右端最大值为-√3/2（不取到），得a>-√3/2；x<0时a<√(1/x²-1/x+1)，右端下确界为1（不取到），得a≤1。故a∈(-√3/2，1]。原答案一致，复算通过。",
+   "answer": "(-√3/2，1]",
+   "checkpointTags": [
+    "对数函数的概念与定义域",
+    "对数型复合函数的单调性与最值"
+   ],
+   "id": "MOCK-V986-LOG-FUNCTION-GAOTU-4",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-v986-math-log-function-gaotu",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "高途公开页《2.2.2 对数函数及其性质题目答案及解析》https://www.gaotu.cn/exercise-tools/101/203270549159546898 第4题",
+   "stem": "已知函数y=lg(√(x²-x+1)+ax)的定义域是R，则实数a的取值范围是________。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数函数定义域",
+    "恒成立",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "逐层去对数：log₃(log₄x)=1→log₄x=3→x=64；同理y=9，z=16，和为89。原答案一致。",
+   "answer": "89",
+   "checkpointTags": [
+    "对数的概念与常用对数、自然对数",
+    "对数与指数的互化综合"
+   ],
+   "id": "MOCK-V986-LOG-FUNCTION-GAOTU-5",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-v986-math-log-function-gaotu",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "高途公开页《2.2.2 对数函数及其性质题目答案及解析》https://www.gaotu.cn/exercise-tools/101/203270549159546898 第5题",
+   "stem": "已知log₂(log₃(log₄x))=0，log₄(log₂(log₃y))=0，log₃(log₄(log₂z))=0，则x+y+z的值为________。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "嵌套对数",
+    "对数概念",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "P要求x>0、y>0；S要求x≥0、y≥0；Q为全体实数对。故P⊂S⊂Q，选D。原答案D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "对数函数的概念与定义域",
+    "子集与真子集的概念",
+    "指数幂的化简求值"
+   ],
+   "id": "MOCK-V986-LOG-FUNCTION-GAOTU-6",
+   "no": "6",
+   "options": [
+    "A. P=Q",
+    "B. Q=S",
+    "C. Q⊂P",
+    "D. P⊂S"
+   ],
+   "paperId": "mock-v986-math-log-function-gaotu",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "高途公开页《2.2.2 对数函数及其性质题目答案及解析》https://www.gaotu.cn/exercise-tools/101/203270549159546898 第6题",
+   "stem": "已知P={(x，y)|lg(xy)=lgx+lgy，x∈R，y∈R}，Q={(x，y)|2^x·2^y=2^(x+y)，x∈R，y∈R}，S={(x，y)|√x·√y=√(xy)，x∈R，y∈R}，则下列关于集合P，Q，S关系的表述正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数定义域",
+    "集合包含",
+    "根式定义域",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "6=lg1000-lgA₀得lgA₀=-3；9级振幅x满足lgx=6，5级振幅y满足lgy=2，x/y=10^6/10^2=10000。原答案一致。",
+   "answer": "10000",
+   "checkpointTags": [
+    "对数型与幂型函数模型",
+    "对数的运算性质"
+   ],
+   "id": "MOCK-V986-LOG-FUNCTION-GAOTU-7",
+   "no": "7",
+   "options": [],
+   "paperId": "mock-v986-math-log-function-gaotu",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "高途公开页《2.2.2 对数函数及其性质题目答案及解析》https://www.gaotu.cn/exercise-tools/101/203270549159546898 第7题",
+   "stem": "测量地震级别的里氏震级M的计算公式为：M=lgA-lgA₀，其中A是测震仪记录的地震曲线的最大振幅，常数A₀是相应的标准地震的振幅。假设在一次地震中，测震仪记录的最大振幅是1000，而此次地震的里氏震级恰好为6级，那么里氏9级地震的最大振幅是里氏5级地震最大振幅的________倍。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数模型",
+    "里氏震级",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "batch": "抖音第五批OCR入库（2026-12-13）新增5套/121题（数学16、化学17、生物25、物理13、英语50；截图PDF内嵌原图提取逐题转录，双验闸门：独立复算+原答案对照，缺页/不一致/题面矛盾跳过明示，无答案自制参考答案，图依赖题带SVG图示）；逐题多标签。累计842套、结构化835套/11869题，距25000差13131道。三镜像已同步。语文/地理零新增。",
+ "batch": "v9.86工作包合入（2026-12-13，Victoria明确同意）新增18套/110题（数学35、物理48、生物11、化学16；终查重剔除0题，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计860套、结构化853套/11979题，距25000差13021道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -25920,24 +25920,582 @@
    "title": "高一英语联考期中试卷",
    "totalScore": 120,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修一第四章 零点与二分法摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/72973.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 37,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v986-math-bisection",
+   "note": "v9.86工作包合入（双验闸门，终查重后入库8题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修一第四章 零点与二分法摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/72973.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 8,
+   "structure": {
+    "objective": 6,
+    "subjective": 2
+   },
+   "structuredFile": "mock-v986-math-bisection.json",
+   "subject": "数学",
+   "title": "数学必修一第四章 零点与二分法摘录",
+   "totalScore": 46,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修二第五章 古典概型合格考专题摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/74561.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 24,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v986-math-classical-doc985",
+   "note": "v9.86工作包合入（双验闸门，终查重后入库6题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修二第五章 古典概型合格考专题摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/74561.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 6,
+   "structure": {
+    "objective": 6,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v986-math-classical-doc985.json",
+   "subject": "数学",
+   "title": "数学必修二第五章 古典概型合格考专题摘录",
+   "totalScore": 30,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修一第四章 函数模型摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "http://downloads.whzhjy.cn/edu-whzhjy-pro-V1-6/2024/10/06/19/30/8cf66efe-dcf7-4ffa-aaac-16de54b17dd0_docx.pdf",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 15,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v986-math-function-model",
+   "note": "v9.86工作包合入（双验闸门，终查重后入库3题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修一第四章 函数模型摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "http://downloads.whzhjy.cn/edu-whzhjy-pro-V1-6/2024/10/06/19/30/8cf66efe-dcf7-4ffa-aaac-16de54b17dd0_docx.pdf",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 3,
+   "structure": {
+    "objective": 3,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v986-math-function-model.json",
+   "subject": "数学",
+   "title": "数学必修一第四章 函数模型摘录",
+   "totalScore": 15,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修一第四章 指对函数摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.gaotu.cn/exercise-tools/101/203270549159546898",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 28,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v986-math-log-function-gaotu",
+   "note": "v9.86工作包合入（双验闸门，终查重后入库7题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修一第四章 指对函数摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.gaotu.cn/exercise-tools/101/203270549159546898",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 7,
+   "structure": {
+    "objective": 2,
+    "subjective": 5
+   },
+   "structuredFile": "mock-v986-math-log-function-gaotu.json",
+   "subject": "数学",
+   "title": "数学必修一第四章 指对函数摘录",
+   "totalScore": 35,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修二第五章 互斥对立与频率概率摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91509247.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 24,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v986-math-mutex-freq",
+   "note": "v9.86工作包合入（双验闸门，终查重后入库5题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修二第五章 互斥对立与频率概率摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.yeyulingfeng.com/wendang/91509247.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 5,
+   "structure": {
+    "objective": 2,
+    "subjective": 3
+   },
+   "structuredFile": "mock-v986-math-mutex-freq.json",
+   "subject": "数学",
+   "title": "数学必修二第五章 互斥对立与频率概率摘录",
+   "totalScore": 30,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修二第五章 随机事件与概率核心考点摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://mip.21cnjy.com/P/23172698.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 25,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v986-math-prob-core",
+   "note": "v9.86工作包合入（双验闸门，终查重后入库6题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修二第五章 随机事件与概率核心考点摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://mip.21cnjy.com/P/23172698.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 6,
+   "structure": {
+    "objective": 3,
+    "subjective": 3
+   },
+   "structuredFile": "mock-v986-math-prob-core.json",
+   "subject": "数学",
+   "title": "数学必修二第五章 随机事件与概率核心考点摘录",
+   "totalScore": 31,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理选必二第四章 电磁波的发现双基限时练摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://cdn.att.tthaoke.com/testpaper/release/9/91c9462b712cce24b172b98fca67e6ef/双基限时练20.pdf",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 35,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v986-phys-emwave",
+   "note": "v9.86工作包合入（双验闸门，终查重后入库10题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理选必二第四章 电磁波的发现双基限时练摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://cdn.att.tthaoke.com/testpaper/release/9/91c9462b712cce24b172b98fca67e6ef/双基限时练20.pdf",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 10,
+   "structure": {
+    "objective": 8,
+    "subjective": 2
+   },
+   "structuredFile": "mock-v986-phys-emwave.json",
+   "subject": "物理",
+   "title": "物理选必二第四章 电磁波的发现双基限时练摘录",
+   "totalScore": 64,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理选必三第五章 核聚变粒子和宇宙双基限时练摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://cdn.att.tthaoke.com/testpaper/release/3/3a55b8916bc104c41fdf4b34f062bc92/双基限时练20.pdf",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v986-phys-fusion",
+   "note": "v9.86工作包合入（双验闸门，终查重后入库10题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理选必三第五章 核聚变粒子和宇宙双基限时练摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://cdn.att.tthaoke.com/testpaper/release/3/3a55b8916bc104c41fdf4b34f062bc92/双基限时练20.pdf",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 10,
+   "structure": {
+    "objective": 8,
+    "subjective": 2
+   },
+   "structuredFile": "mock-v986-phys-fusion.json",
+   "subject": "物理",
+   "title": "物理选必三第五章 核聚变粒子和宇宙双基限时练摘录",
+   "totalScore": 65,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理选必一第三章 惠更斯原理双基限时练摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://cdn.att.tthaoke.com/testpaper/release/c/cd342852bee1125ff8e1d24eece3329e/双基限时练12.pdf",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 15,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v986-phys-huygens",
+   "note": "v9.86工作包合入（双验闸门，终查重后入库3题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理选必一第三章 惠更斯原理双基限时练摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://cdn.att.tthaoke.com/testpaper/release/c/cd342852bee1125ff8e1d24eece3329e/双基限时练12.pdf",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 3,
+   "structure": {
+    "objective": 3,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v986-phys-huygens.json",
+   "subject": "物理",
+   "title": "物理选必一第三章 惠更斯原理双基限时练摘录",
+   "totalScore": 16,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理选必一第一章 动量和动量定理双基限时练摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://cdn.att.tthaoke.com/testpaper/release/9/92fac1668031be452b69ce36d449abde/双基限时练2.pdf",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v986-phys-momentum",
+   "note": "v9.86工作包合入（双验闸门，终查重后入库12题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理选必一第一章 动量和动量定理双基限时练摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://cdn.att.tthaoke.com/testpaper/release/9/92fac1668031be452b69ce36d449abde/双基限时练2.pdf",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 12,
+   "structure": {
+    "objective": 9,
+    "subjective": 3
+   },
+   "structuredFile": "mock-v986-phys-momentum.json",
+   "subject": "物理",
+   "title": "物理选必一第一章 动量和动量定理双基限时练摘录",
+   "totalScore": 78,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理必修一第四章 牛顿运动定律测试卷摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/224839.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 20,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v986-phys-newton",
+   "note": "v9.86工作包合入（双验闸门，终查重后入库4题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理必修一第四章 牛顿运动定律测试卷摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/224839.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 4,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v986-phys-newton.json",
+   "subject": "物理",
+   "title": "物理必修一第四章 牛顿运动定律测试卷摘录",
+   "totalScore": 16,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理选必一第二章 单摆双基限时练摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://cdn.att.tthaoke.com/testpaper/release/3/397a34f8398f602cae566652a4962800/双基限时练4.pdf",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v986-phys-pendulum",
+   "note": "v9.86工作包合入（双验闸门，终查重后入库9题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理选必一第二章 单摆双基限时练摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://cdn.att.tthaoke.com/testpaper/release/3/397a34f8398f602cae566652a4962800/双基限时练4.pdf",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 9,
+   "structure": {
+    "objective": 8,
+    "subjective": 1
+   },
+   "structuredFile": "mock-v986-phys-pendulum.json",
+   "subject": "物理",
+   "title": "物理选必一第二章 单摆双基限时练摘录",
+   "totalScore": 52,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "生物选必一第三章 激素与血糖调节章末卷摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://zy.21cnjy.com/25784834",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 20,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v986-bio-xb1ch3-hormone-glucose-21cnjy",
+   "note": "v9.86工作包合入（双验闸门，终查重后入库4题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "生物选必一第三章 激素与血糖调节章末卷摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://zy.21cnjy.com/25784834",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 4,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v986-bio-xb1ch3-hormone-glucose-21cnjy.json",
+   "subject": "生物",
+   "title": "生物选必一第三章 激素与血糖调节章末卷摘录",
+   "totalScore": 12,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "生物选必一第三章 甲状腺负反馈图题摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://zy.21cnjy.com/25784834",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 25,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v986-bio-xb1ch3-thyroid-fig-21cnjy",
+   "note": "v9.86工作包合入（双验闸门，终查重后入库3题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "生物选必一第三章 甲状腺负反馈图题摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://zy.21cnjy.com/25784834",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 3,
+   "structure": {
+    "objective": 2,
+    "subjective": 1
+   },
+   "structuredFile": "mock-v986-bio-xb1ch3-thyroid-fig-21cnjy.json",
+   "subject": "生物",
+   "title": "生物选必一第三章 甲状腺负反馈图题摘录",
+   "totalScore": 16,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "生物选必一第三章 水盐与体温调节章末卷摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://zy.21cnjy.com/25784834",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 20,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v986-bio-xb1ch3-water-temp-21cnjy",
+   "note": "v9.86工作包合入（双验闸门，终查重后入库4题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "生物选必一第三章 水盐与体温调节章末卷摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://zy.21cnjy.com/25784834",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 4,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v986-bio-xb1ch3-water-temp-21cnjy.json",
+   "subject": "生物",
+   "title": "生物选必一第三章 水盐与体温调节章末卷摘录",
+   "totalScore": 12,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "化学选必一第二章 化学反应调控与合成氨摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://max.book118.com/try_down/486032011052010155.pdf",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 35,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v986-chem-xb1ch2-ammonia-book118",
+   "note": "v9.86工作包合入（双验闸门，终查重后入库7题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "化学选必一第二章 化学反应调控与合成氨摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://max.book118.com/try_down/486032011052010155.pdf",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 7,
+   "structure": {
+    "objective": 7,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v986-chem-xb1ch2-ammonia-book118.json",
+   "subject": "化学",
+   "title": "化学选必一第二章 化学反应调控与合成氨摘录",
+   "totalScore": 21,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "化学选必一第二章 化学平衡测试摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/260492.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 20,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v986-chem-xb1ch2-equilibrium-doc985",
+   "note": "v9.86工作包合入（双验闸门，终查重后入库4题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "化学选必一第二章 化学平衡测试摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/260492.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 4,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v986-chem-xb1ch2-equilibrium-doc985.json",
+   "subject": "化学",
+   "title": "化学选必一第二章 化学平衡测试摘录",
+   "totalScore": 16,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "化学选必一第二章 单元检测卷摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/96524.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 30,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v986-chem-xb1ch2-unit-doc985",
+   "note": "v9.86工作包合入（双验闸门，终查重后入库5题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "化学选必一第二章 单元检测卷摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/96524.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 5,
+   "structure": {
+    "objective": 5,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v986-chem-xb1ch2-unit-doc985.json",
+   "subject": "化学",
+   "title": "化学选必一第二章 单元检测卷摘录",
+   "totalScore": 15,
+   "year": 2024
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 166,
-   "structured": 2061
+   "papers": 169,
+   "structured": 2077
   },
   "数学": {
-   "papers": 176,
-   "structured": 2242
+   "papers": 182,
+   "structured": 2277
   },
   "物理": {
-   "papers": 126,
-   "structured": 1453
+   "papers": 132,
+   "structured": 1501
   },
   "生物": {
-   "papers": 156,
-   "structured": 2028
+   "papers": 159,
+   "structured": 2039
   },
   "英语": {
    "papers": 218,
@@ -25948,11 +26506,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 842,
+  "papers": 860,
   "searchIndexEntries": 677,
-  "structuredPapers": 835,
-  "structuredQuestions": 11869
+  "structuredPapers": 853,
+  "structuredQuestions": 11979
  },
  "updatedAt": "2026-12-13",
- "version": 91
+ "version": 92
 }

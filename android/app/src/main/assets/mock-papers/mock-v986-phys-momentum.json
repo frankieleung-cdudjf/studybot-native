@@ -1,0 +1,370 @@
+{
+ "answerNote": "来源：通通好课公开《双基限时练(二) 动量和动量定理》（含解析），补选必一第一章缺口（54%）。第3题题干文本层截断跳过；第11题依赖v-t图①②斜率关系不明跳过；第2题原解析文本层截断，答案为自制参考答案并注明；第4、8题配图按题干拓扑重绘。逐题双验一致。分值与时长为专题推定。",
+ "paper": {
+  "duration": 40,
+  "id": "mock-v986-phys-momentum",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 78,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "动量是矢量，大小或方向任一改变动量即改变，故A、B、C错；运动状态改变即速度大小或方向改变，动量一定改变，D对。原答案D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "动量的定义与单位",
+    "动量的矢量性与瞬时性",
+    "动量的变化量 Δp"
+   ],
+   "id": "MOCK-V986-PHYS-MOMENTUM-1",
+   "no": "1",
+   "options": [
+    "A. 物体的动量改变，其速度大小一定改变",
+    "B. 物体的动量改变，其速度方向一定改变",
+    "C. 物体运动速度的大小不变，其动量一定不变",
+    "D. 物体的运动状态改变，其动量一定改变"
+   ],
+   "paperId": "mock-v986-phys-momentum",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《双基限时练(二) 动量和动量定理》 https://cdn.att.tthaoke.com/testpaper/release/9/92fac1668031be452b69ce36d449abde/双基限时练2.pdf 第1题",
+   "stem": "下列关于动量的说法中，正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第一章 动量守恒定律",
+    "动量",
+    "矢量性",
+    "运动状态",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "冲量I=Ft，大小由力与时间共同决定，力不同而乘积可相同，A对；力大但时间可极短，B错；时间短但力可极大，C错；冲量是矢量，乘积相同方向可不同，D错。原解析文本层截断，本答案为自制参考答案，独立复算如上。",
+   "answer": "A",
+   "checkpointTags": [
+    "冲量的定义与单位",
+    "恒力冲量的计算与合力冲量"
+   ],
+   "id": "MOCK-V986-PHYS-MOMENTUM-2",
+   "no": "2",
+   "options": [
+    "A. 作用在两个物体上的力大小不同，但两个物体所受的冲量大小可能相同",
+    "B. 作用在物体上的力很大，物体所受的冲量一定也很大",
+    "C. 作用在物体上的力的作用时间很短，物体所受的冲量一定很小",
+    "D. 只要力的作用时间和力的大小的乘积相同，物体所受的冲量一定相同"
+   ],
+   "paperId": "mock-v986-phys-momentum",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《双基限时练(二) 动量和动量定理》 https://cdn.att.tthaoke.com/testpaper/release/9/92fac1668031be452b69ce36d449abde/双基限时练2.pdf 第2题",
+   "stem": "关于冲量的概念，以下说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第一章 动量守恒定律",
+    "冲量",
+    "矢量性",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "恒力冲量大小等于力与时间的乘积Ft，与物体是否运动、与夹角无关，B对、A、C错；物体静止动量变化为零，由动量定理合力冲量为零，D对。原答案BD，复算一致。配图按题干重绘。",
+   "answer": "BD",
+   "checkpointTags": [
+    "恒力冲量的计算与合力冲量",
+    "动量定理的内容与应用流程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><line x1=\"40\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"140\" y=\"130\" width=\"70\" height=\"50\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"165\" y=\"160\" font-size=\"16\">m</text><line x1=\"210\" y1=\"140\" x2=\"300\" y2=\"70\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"300,70 284,72 294,84\" fill=\"#222\"/><text x=\"296\" y=\"62\" font-size=\"16\">F</text><line x1=\"210\" y1=\"140\" x2=\"280\" y2=\"140\" stroke=\"#222\" stroke-dasharray=\"5 4\"/><path d=\"M 248 140 A 38 38 0 0 0 240 117\" fill=\"none\" stroke=\"#222\"/><text x=\"252\" y=\"132\" font-size=\"14\">θ</text><text x=\"120\" y=\"205\" font-size=\"13\">物体静止在水平地面上</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><line x1=\"40\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"140\" y=\"130\" width=\"70\" height=\"50\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"165\" y=\"160\" font-size=\"16\">m</text><line x1=\"210\" y1=\"140\" x2=\"300\" y2=\"70\" stroke=\"#222\" stroke-width=\"2\"/><polygon points=\"300,70 284,72 294,84\" fill=\"#222\"/><text x=\"296\" y=\"62\" font-size=\"16\">F</text><line x1=\"210\" y1=\"140\" x2=\"280\" y2=\"140\" stroke=\"#222\" stroke-dasharray=\"5 4\"/><path d=\"M 248 140 A 38 38 0 0 0 240 117\" fill=\"none\" stroke=\"#222\"/><text x=\"252\" y=\"132\" font-size=\"14\">θ</text><text x=\"120\" y=\"205\" font-size=\"13\">物体静止在水平地面上</text></svg>",
+   "id": "MOCK-V986-PHYS-MOMENTUM-3",
+   "no": "3",
+   "options": [
+    "A. 拉力F对物体的冲量大小为零",
+    "B. 拉力F对物体的冲量大小为Ft",
+    "C. 拉力F对物体的冲量大小是Ftcosθ",
+    "D. 合力对物体的冲量大小为零"
+   ],
+   "paperId": "mock-v986-phys-momentum",
+   "province": "全国（专题练习）",
+   "score": 6,
+   "source": "通通好课《双基限时练(二) 动量和动量定理》 https://cdn.att.tthaoke.com/testpaper/release/9/92fac1668031be452b69ce36d449abde/双基限时练2.pdf 第4题",
+   "stem": "恒力F斜向上作用在质量为m的物体上（F与水平方向夹角为θ，如图所示），由于地面对物体的摩擦力较大，物体没有被拉动，则经时间t，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第一章 动量守恒定律",
+    "冲量",
+    "合力冲量",
+    "动量定理",
+    "考点匹配"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "落地前速度一定、落地后静止，动量变化量Δp一定；沙坑作用时间长，由Δp=Ft知平均冲力小，D对。原答案D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "动量定理的内容与应用流程",
+    "缓冲与增力：动量定理的生活应用"
+   ],
+   "id": "MOCK-V986-PHYS-MOMENTUM-4",
+   "no": "4",
+   "options": [
+    "A. 人跳在沙坑上的动量比跳在水泥地上小",
+    "B. 人跳在沙坑上的动量变化比跳在水泥地上小",
+    "C. 人跳在沙坑上受到的冲量比跳在水泥地上小",
+    "D. 人跳在沙坑上受到的冲力比跳在水泥地上小"
+   ],
+   "paperId": "mock-v986-phys-momentum",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《双基限时练(二) 动量和动量定理》 https://cdn.att.tthaoke.com/testpaper/release/9/92fac1668031be452b69ce36d449abde/双基限时练2.pdf 第5题",
+   "stem": "跳远时，跳在沙坑里比跳在水泥地上安全，这是由于（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第一章 动量守恒定律",
+    "动量定理",
+    "缓冲",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "抽出速度越大，纸条与铁块作用时间越短，摩擦力冲量越小，铁块获得的速度越小，平抛水平位移越小，落点在P点左边，A、C对。原答案AC，复算一致。",
+   "answer": "AC",
+   "checkpointTags": [
+    "动量定理的内容与应用流程",
+    "恒力冲量的计算与合力冲量"
+   ],
+   "id": "MOCK-V986-PHYS-MOMENTUM-5",
+   "no": "5",
+   "options": [
+    "A. 铁块落地点在P点左边",
+    "B. 铁块落地点在P点右边",
+    "C. 第二次纸条与铁块的作用时间比第一次短",
+    "D. 第二次纸条与铁块的作用时间比第一次长"
+   ],
+   "paperId": "mock-v986-phys-momentum",
+   "province": "全国（专题练习）",
+   "score": 6,
+   "source": "通通好课《双基限时练(二) 动量和动量定理》 https://cdn.att.tthaoke.com/testpaper/release/9/92fac1668031be452b69ce36d449abde/双基限时练2.pdf 第6题",
+   "stem": "小铁块压着一张纸条放在水平桌面上，第一次以速度v抽出纸条后，铁块落在水平地面上的P点。第二次以速度2v抽出纸条，则（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第一章 动量守恒定律",
+    "动量定理",
+    "摩擦力冲量",
+    "平抛运动",
+    "考点匹配"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "物体做初速度为零的匀加速直线运动，v₁²=2ah，v₂²=2a·2h，p=mv，故p₁∶p₂=1∶√2，B对。原答案B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "动量的定义与单位",
+    "动量与动能的关系"
+   ],
+   "id": "MOCK-V986-PHYS-MOMENTUM-6",
+   "no": "6",
+   "options": [
+    "A. 1∶1",
+    "B. 1∶√2",
+    "C. 1∶2",
+    "D. 1∶4"
+   ],
+   "paperId": "mock-v986-phys-momentum",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《双基限时练(二) 动量和动量定理》 https://cdn.att.tthaoke.com/testpaper/release/9/92fac1668031be452b69ce36d449abde/双基限时练2.pdf 第7题",
+   "stem": "一物体从某高处由静止释放，设所受空气阻力恒定，当它下落h时的动量大小为p₁，当它下落2h时动量大小为p₂，那么p₁∶p₂等于（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第一章 动量守恒定律",
+    "动量",
+    "匀变速直线运动",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "撤去推力后图线平行即加速度相同，质量相等故摩擦力相等，C对；由动量定理F₁t₁-ft₁=mv、F₂t₂-ft₂=mv，最大速度相等且t₁<t₂，得F₁t₁<F₂t₂，B对。原答案BC，复算一致。配图按题干关系重绘。",
+   "answer": "BC",
+   "checkpointTags": [
+    "动量定理的内容与应用流程",
+    "恒力冲量的计算与合力冲量"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><line x1=\"50\" y1=\"185\" x2=\"335\" y2=\"185\" stroke=\"#222\"/><line x1=\"50\" y1=\"185\" x2=\"50\" y2=\"25\" stroke=\"#222\"/><polygon points=\"335,185 325,180 325,190\" fill=\"#222\"/><polygon points=\"50,25 45,35 55,35\" fill=\"#222\"/><text x=\"338\" y=\"200\" font-size=\"14\">t</text><text x=\"30\" y=\"32\" font-size=\"14\">v</text><polyline points=\"50,185 110,60 170,185\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><polyline points=\"50,185 200,60 260,185\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\" stroke-dasharray=\"6 3\"/><text x=\"112\" y=\"52\" font-size=\"14\">A</text><text x=\"202\" y=\"52\" font-size=\"14\">B</text><text x=\"168\" y=\"202\" font-size=\"13\">A′</text><text x=\"258\" y=\"202\" font-size=\"13\">B′</text><text x=\"70\" y=\"120\" font-size=\"13\">a（F₁）</text><text x=\"215\" y=\"120\" font-size=\"13\">b（F₂）</text><text x=\"150\" y=\"30\" font-size=\"12\">AA′∥BB′，两物体最大速度相等</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><line x1=\"50\" y1=\"185\" x2=\"335\" y2=\"185\" stroke=\"#222\"/><line x1=\"50\" y1=\"185\" x2=\"50\" y2=\"25\" stroke=\"#222\"/><polygon points=\"335,185 325,180 325,190\" fill=\"#222\"/><polygon points=\"50,25 45,35 55,35\" fill=\"#222\"/><text x=\"338\" y=\"200\" font-size=\"14\">t</text><text x=\"30\" y=\"32\" font-size=\"14\">v</text><polyline points=\"50,185 110,60 170,185\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><polyline points=\"50,185 200,60 260,185\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\" stroke-dasharray=\"6 3\"/><text x=\"112\" y=\"52\" font-size=\"14\">A</text><text x=\"202\" y=\"52\" font-size=\"14\">B</text><text x=\"168\" y=\"202\" font-size=\"13\">A′</text><text x=\"258\" y=\"202\" font-size=\"13\">B′</text><text x=\"70\" y=\"120\" font-size=\"13\">a（F₁）</text><text x=\"215\" y=\"120\" font-size=\"13\">b（F₂）</text><text x=\"150\" y=\"30\" font-size=\"12\">AA′∥BB′，两物体最大速度相等</text></svg>",
+   "id": "MOCK-V986-PHYS-MOMENTUM-7",
+   "no": "7",
+   "options": [
+    "A. F₁的冲量大于F₂的冲量",
+    "B. F₁的冲量小于F₂的冲量",
+    "C. 两物体受到的摩擦力大小相等",
+    "D. 两物体受到的摩擦力不等"
+   ],
+   "paperId": "mock-v986-phys-momentum",
+   "province": "全国（专题练习）",
+   "score": 6,
+   "source": "通通好课《双基限时练(二) 动量和动量定理》 https://cdn.att.tthaoke.com/testpaper/release/9/92fac1668031be452b69ce36d449abde/双基限时练2.pdf 第8题",
+   "stem": "水平推力F₁和F₂分别作用于水平面上等质量的a、b两物体上，作用一段时间后撤去推力，物体将继续运动一段时间后停下来，两物体的v-t图象如图所示，图中AA′∥BB′，则（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第一章 动量守恒定律",
+    "动量定理",
+    "v-t图象",
+    "摩擦力",
+    "考点匹配"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "对全程用动量定理：Ft₁-f(t₁+t₂)=0，得F∶f=(t₁+t₂)∶t₁，B对。原答案B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "动量定理的内容与应用流程"
+   ],
+   "id": "MOCK-V986-PHYS-MOMENTUM-8",
+   "no": "8",
+   "options": [
+    "A. t₂∶t₁",
+    "B. (t₂+t₁)∶t₁",
+    "C. (t₁+t₂)∶t₂",
+    "D. t₂∶(t₂+t₁)"
+   ],
+   "paperId": "mock-v986-phys-momentum",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《双基限时练(二) 动量和动量定理》 https://cdn.att.tthaoke.com/testpaper/release/9/92fac1668031be452b69ce36d449abde/双基限时练2.pdf 第9题",
+   "stem": "某物体由静止开始做匀加速直线运动，经过时间t₁后，在阻力作用下做匀减速直线运动，又经过时间t₂停下来，若物体一直在同样的水平面上运动，则前一段的牵引力和后一段的阻力大小之比为（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第一章 动量守恒定律",
+    "动量定理",
+    "全过程",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设杯横截面积为S，1小时雨水质量m=ρ·45×10⁻³S=45S（kg），由动量定理Ft=mv，压强p=F/S=mv/(St)=45S×12/(S×3600)=0.15 Pa，A对。原答案A，复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "流体问题：连续介质的冲击力",
+    "动量定理的内容与应用流程"
+   ],
+   "id": "MOCK-V986-PHYS-MOMENTUM-9",
+   "no": "9",
+   "options": [
+    "A. 0.15 Pa",
+    "B. 0.54 Pa",
+    "C. 1.5 Pa",
+    "D. 5.4 Pa"
+   ],
+   "paperId": "mock-v986-phys-momentum",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《双基限时练(二) 动量和动量定理》 https://cdn.att.tthaoke.com/testpaper/release/9/92fac1668031be452b69ce36d449abde/双基限时练2.pdf 第10题",
+   "stem": "为估算池中睡莲叶面承受雨滴撞击产生的平均压强，小明在雨天将一圆柱形水杯置于露台，测得1小时内杯中水面上升了45 mm。查询得知，当时雨滴竖直下落速度约为12 m/s。据此估算该压强约为（设雨滴撞击睡莲后无反弹，不计雨滴重力，雨水的密度为1×10³ kg/m³）（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第一章 动量守恒定律",
+    "动量定理",
+    "流体冲击",
+    "估算",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由动量定理Ft=Δmv，p=F/s=Δmv/(t·s)=40×35/(0.2×400×10⁻⁴)=1.75×10⁵ Pa，约1.75个大气压。原答案相同，复算一致。原题配图信息已文字转述入题干。",
+   "answer": "1.75×10⁵ Pa，相当于1.75个大气压",
+   "checkpointTags": [
+    "动量定理的内容与应用流程",
+    "缓冲与增力：动量定理的生活应用"
+   ],
+   "id": "MOCK-V986-PHYS-MOMENTUM-10",
+   "no": "10",
+   "options": [],
+   "paperId": "mock-v986-phys-momentum",
+   "province": "全国（专题练习）",
+   "score": 10,
+   "source": "通通好课《双基限时练(二) 动量和动量定理》 https://cdn.att.tthaoke.com/testpaper/release/9/92fac1668031be452b69ce36d449abde/双基限时练2.pdf 第12题",
+   "stem": "汽车安全气袋内部存有化学物质，当汽车高速前进受到撞击时，化学物质会在瞬间爆发产生大量气体，充满气袋，填补在乘员与车前挡风玻璃、仪表板、方向盘之间，防止乘员受伤。若某次事故中汽车的速度是35 m/s，乘员冲向气袋后经0.2 s停止运动，人体冲向气袋的质量约40 kg，头部和胸部作用在气袋上的面积约为400 cm²，算一下，在这种情况下，人的头部和胸部受到的平均压强为多大？相当于多少个大气压？",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第一章 动量守恒定律",
+    "动量定理",
+    "压强",
+    "缓冲",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "落地速度v₀=√(2gh₁)=10 m/s，反弹速度vt=√(2gh₂)=8 m/s。碰撞过程由动量定理(F-mg)t=mvt-(-mv₀)，代入得F=190 N。原答案190 N，复算一致。",
+   "answer": "190 N",
+   "checkpointTags": [
+    "动量定理的内容与应用流程",
+    "动量的变化量 Δp"
+   ],
+   "id": "MOCK-V986-PHYS-MOMENTUM-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-v986-phys-momentum",
+   "province": "全国（专题练习）",
+   "score": 10,
+   "source": "通通好课《双基限时练(二) 动量和动量定理》 https://cdn.att.tthaoke.com/testpaper/release/9/92fac1668031be452b69ce36d449abde/双基限时练2.pdf 第13题",
+   "stem": "质量为1 kg的铜球从5 m高处自由下落，又反弹到离地面3.2 m高处，若铜球和地面之间的作用时间为0.1 s，求铜球和地面之间的平均作用力。（g=10 m/s²）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第一章 动量守恒定律",
+    "动量定理",
+    "平均作用力",
+    "机械能守恒",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "Δt内附着微粒质量Δm=ρSvΔt，微粒由静止加速到v，由动量定理FΔt=Δmv，得F=ρSv²=2.0×10⁻⁶×5×(2.0×10³)²=40 N。原答案40 N，复算一致。",
+   "answer": "40 N",
+   "checkpointTags": [
+    "流体问题：连续介质的冲击力",
+    "动量定理的内容与应用流程"
+   ],
+   "id": "MOCK-V986-PHYS-MOMENTUM-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-v986-phys-momentum",
+   "province": "全国（专题练习）",
+   "score": 10,
+   "source": "通通好课《双基限时练(二) 动量和动量定理》 https://cdn.att.tthaoke.com/testpaper/release/9/92fac1668031be452b69ce36d449abde/双基限时练2.pdf 第14题",
+   "stem": "宇宙飞船在飞行过程中有很多技术问题需要解决，其中之一就是当飞船进入宇宙微粒尘区时如何保持速度不变的问题。假设一宇宙飞船以v=2.0×10³ m/s的速度进入密度ρ=2.0×10⁻⁶ kg/m³的微粒尘区，飞船垂直于运动方向上的最大截面积S=5 m²，且认为微粒与飞船相碰后都附着在飞船上，则飞船要保持速度v，所需推力多大？",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第一册·第一章 动量守恒定律",
+    "动量定理",
+    "流体冲击",
+    "微粒尘",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

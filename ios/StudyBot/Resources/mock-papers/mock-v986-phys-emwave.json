@@ -1,0 +1,305 @@
+{
+ "answerNote": "来源：通通好课公开《双基限时练(二十) 电磁波的发现》（含解析），补选必二第四章缺口（54%）。第4题与库内2024-doc985-em-field-wave第4题完全重复查重跳过；第10、11题依赖场变化图象选项跳过；第9题配图按解析（磁通量均匀增大）重绘。逐题双验一致。分值与时长为专题推定。注：原拟分子动理论套与库内2026-molecular-theory同源重合（查重相似度0.81-0.98）已整套撤下改收本套。",
+ "paper": {
+  "duration": 35,
+  "id": "mock-v986-phys-emwave",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 64,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "任何频率的电磁波在真空中传播速度都等于光速，C对。原答案C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "电磁波的特点与计算",
+    "电磁波的产生与传播"
+   ],
+   "id": "MOCK-V986-PHYS-EMWAVE-1",
+   "no": "1",
+   "options": [
+    "A. 频率",
+    "B. 波长",
+    "C. 波速",
+    "D. 能量"
+   ],
+   "paperId": "mock-v986-phys-emwave",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《双基限时练(二十) 电磁波的发现》 https://cdn.att.tthaoke.com/testpaper/release/9/91c9462b712cce24b172b98fca67e6ef/双基限时练20.pdf 第1题",
+   "stem": "真空中所有的电磁波都具有相同的（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第四章 电磁振荡与电磁波",
+    "电磁波",
+    "波速",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "电磁波具有干涉、衍射、反射等波的共性，D不正确。原答案D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "电磁波的特点与计算",
+    "电磁波与机械波的比较"
+   ],
+   "id": "MOCK-V986-PHYS-EMWAVE-2",
+   "no": "2",
+   "options": [
+    "A. 电磁波中电场和磁场互相垂直，电磁波沿二者垂直的方向传播",
+    "B. 电磁波是横波",
+    "C. 电磁波传播不需要介质，而是电场和磁场之间的相互感应",
+    "D. 电磁波不具有干涉和衍射现象"
+   ],
+   "paperId": "mock-v986-phys-emwave",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《双基限时练(二十) 电磁波的发现》 https://cdn.att.tthaoke.com/testpaper/release/9/91c9462b712cce24b172b98fca67e6ef/双基限时练20.pdf 第2题",
+   "stem": "关于电磁波的特点，下列说法中不正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第四章 电磁振荡与电磁波",
+    "电磁波",
+    "横波",
+    "干涉衍射",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "静止电荷周围只有电场，A错；均匀变化的电场产生恒定磁场，B对、C错；周期性变化的电场产生同频率变化的磁场，D对。原答案BD，复算一致。",
+   "answer": "BD",
+   "checkpointTags": [
+    "麦克斯韦电磁场理论",
+    "电磁波的产生与传播"
+   ],
+   "id": "MOCK-V986-PHYS-EMWAVE-3",
+   "no": "3",
+   "options": [
+    "A. 电荷周围一定有电场，也一定有磁场",
+    "B. 均匀变化的电场在其周围空间一定产生磁场",
+    "C. 任何变化的电场周围一定产生变化的磁场",
+    "D. 正弦交变的电场在其周围空间一定产生同频率变化的磁场"
+   ],
+   "paperId": "mock-v986-phys-emwave",
+   "province": "全国（专题练习）",
+   "score": 6,
+   "source": "通通好课《双基限时练(二十) 电磁波的发现》 https://cdn.att.tthaoke.com/testpaper/release/9/91c9462b712cce24b172b98fca67e6ef/双基限时练20.pdf 第3题",
+   "stem": "下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第四章 电磁振荡与电磁波",
+    "麦克斯韦电磁场理论",
+    "变化的电场",
+    "考点匹配"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "电磁波在介质中速度小于光速，A错；恒定电场周围无磁场，B错；通电导线周围既有磁场也有电场，C错；D对。原答案D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "麦克斯韦电磁场理论",
+    "电磁波的特点与计算"
+   ],
+   "id": "MOCK-V986-PHYS-EMWAVE-4",
+   "no": "4",
+   "options": [
+    "A. 电磁波在任何介质中传播速度均为3.00×10⁸ m/s",
+    "B. 在任何电场的周围空间一定存在磁场",
+    "C. 导线中通入电流后，导线周围存在磁场，但不存在电场",
+    "D. 电磁波是一种物质，它具有能量，可以在真空中传播"
+   ],
+   "paperId": "mock-v986-phys-emwave",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《双基限时练(二十) 电磁波的发现》 https://cdn.att.tthaoke.com/testpaper/release/9/91c9462b712cce24b172b98fca67e6ef/双基限时练20.pdf 第5题",
+   "stem": "关于电磁场理论，下列说法中正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第四章 电磁振荡与电磁波",
+    "电磁场理论",
+    "电磁波能量",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "真空中电磁波速度恒为光速，与频率、能量无关，A、B错；进入介质速度变小、频率由波源决定不变，C对；已发射的电磁波继续传播，D错。原答案C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "电磁波的特点与计算",
+    "电磁波的产生与传播"
+   ],
+   "id": "MOCK-V986-PHYS-EMWAVE-5",
+   "no": "5",
+   "options": [
+    "A. 在真空中，频率越高的电磁波传播速度越大",
+    "B. 在真空中，电磁波的能量越大，传播速度越大",
+    "C. 电磁波由真空进入介质，速度变小，频率不变",
+    "D. 只要波源停止发射电磁波，产生的电磁波立即消失"
+   ],
+   "paperId": "mock-v986-phys-emwave",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《双基限时练(二十) 电磁波的发现》 https://cdn.att.tthaoke.com/testpaper/release/9/91c9462b712cce24b172b98fca67e6ef/双基限时练20.pdf 第6题",
+   "stem": "关于电磁波，下列说法中正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第四章 电磁振荡与电磁波",
+    "电磁波",
+    "频率",
+    "介质中波速",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "只有周期性变化的电场才能产生周期性变化的磁场、形成电磁波，B为正弦交变电场，B对；A恒定、C均匀变化、D非周期变化均不能。原答案B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "电磁波的产生与传播",
+    "麦克斯韦电磁场理论"
+   ],
+   "id": "MOCK-V986-PHYS-EMWAVE-6",
+   "no": "6",
+   "options": [
+    "A. E=10 N/C",
+    "B. E=5sin(4t+1) N/C",
+    "C. E=(3t+2) N/C",
+    "D. E=(4t²-2t) N/C"
+   ],
+   "paperId": "mock-v986-phys-emwave",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《双基限时练(二十) 电磁波的发现》 https://cdn.att.tthaoke.com/testpaper/release/9/91c9462b712cce24b172b98fca67e6ef/双基限时练20.pdf 第7题",
+   "stem": "以下电场能产生电磁波的为（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第四章 电磁振荡与电磁波",
+    "电磁波产生条件",
+    "周期性变化",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "不同频率电磁波在同种介质中速度不同（如色散），B错；A、C、D对。原答案ACD，复算一致。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "电磁波与机械波的比较",
+    "电磁波的特点与计算"
+   ],
+   "id": "MOCK-V986-PHYS-EMWAVE-7",
+   "no": "7",
+   "options": [
+    "A. 电磁波的传播不需要介质，机械波的传播需要介质",
+    "B. 电磁波在任何介质中的传播速度都相同，机械波的传播速度大小取决于介质",
+    "C. 机械波有横波、纵波，而电磁波只有横波",
+    "D. 机械波和电磁波都具有波的一切特性"
+   ],
+   "paperId": "mock-v986-phys-emwave",
+   "province": "全国（专题练习）",
+   "score": 6,
+   "source": "通通好课《双基限时练(二十) 电磁波的发现》 https://cdn.att.tthaoke.com/testpaper/release/9/91c9462b712cce24b172b98fca67e6ef/双基限时练20.pdf 第8题",
+   "stem": "电磁波与机械波相比较，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第四章 电磁振荡与电磁波",
+    "电磁波与机械波比较",
+    "横波纵波",
+    "考点匹配"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "磁通量均匀增大即磁场均匀变化，由麦克斯韦电磁理论产生恒定的电场，E不变，C对。原答案C，复算一致。配图按解析关系重绘。",
+   "answer": "C",
+   "checkpointTags": [
+    "麦克斯韦电磁场理论"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><line x1=\"50\" y1=\"185\" x2=\"330\" y2=\"185\" stroke=\"#222\"/><line x1=\"50\" y1=\"185\" x2=\"50\" y2=\"25\" stroke=\"#222\"/><polygon points=\"330,185 320,180 320,190\" fill=\"#222\"/><polygon points=\"50,25 45,35 55,35\" fill=\"#222\"/><text x=\"333\" y=\"200\" font-size=\"14\">t</text><text x=\"28\" y=\"32\" font-size=\"14\">Φ</text><line x1=\"50\" y1=\"160\" x2=\"290\" y2=\"55\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"150\" y=\"80\" font-size=\"13\">磁通量均匀增大</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><line x1=\"50\" y1=\"185\" x2=\"330\" y2=\"185\" stroke=\"#222\"/><line x1=\"50\" y1=\"185\" x2=\"50\" y2=\"25\" stroke=\"#222\"/><polygon points=\"330,185 320,180 320,190\" fill=\"#222\"/><polygon points=\"50,25 45,35 55,35\" fill=\"#222\"/><text x=\"333\" y=\"200\" font-size=\"14\">t</text><text x=\"28\" y=\"32\" font-size=\"14\">Φ</text><line x1=\"50\" y1=\"160\" x2=\"290\" y2=\"55\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"150\" y=\"80\" font-size=\"13\">磁通量均匀增大</text></svg>",
+   "id": "MOCK-V986-PHYS-EMWAVE-8",
+   "no": "8",
+   "options": [
+    "A. 逐渐增强",
+    "B. 逐渐减弱",
+    "C. 不变",
+    "D. 无法判断"
+   ],
+   "paperId": "mock-v986-phys-emwave",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "通通好课《双基限时练(二十) 电磁波的发现》 https://cdn.att.tthaoke.com/testpaper/release/9/91c9462b712cce24b172b98fca67e6ef/双基限时练20.pdf 第9题",
+   "stem": "如图所示是某一固定面的磁通量的变化图象（磁通量随时间均匀增大），在它周围空间产生的电场中的某一点电场强度E应是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第四章 电磁振荡与电磁波",
+    "麦克斯韦电磁场理论",
+    "磁通量变化",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "地月距离s=ct=1.3×3×10⁸ m，波的个数n=s/λ=3.9×10⁸/(3×10⁴)=1.3×10⁴。原答案相同，复算一致。",
+   "answer": "1.3×10⁴个",
+   "checkpointTags": [
+    "电磁波的特点与计算"
+   ],
+   "id": "MOCK-V986-PHYS-EMWAVE-9",
+   "no": "9",
+   "options": [],
+   "paperId": "mock-v986-phys-emwave",
+   "province": "全国（专题练习）",
+   "score": 10,
+   "source": "通通好课《双基限时练(二十) 电磁波的发现》 https://cdn.att.tthaoke.com/testpaper/release/9/91c9462b712cce24b172b98fca67e6ef/双基限时练20.pdf 第12题",
+   "stem": "一列电磁波的波长为30 km，该波从地球传到月球需1.3 s，则在这一距离可排满多少个波？",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第四章 电磁振荡与电磁波",
+    "电磁波",
+    "波长计算",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "静止电荷只有稳定电场，不产生磁场；恒定电流产生恒定磁场；开关电路与手机发射电磁波干扰电视接收。原答案相同，复算一致。",
+   "answer": "(1)不存在，静电场稳定不变不产生磁场；(2)有恒定的磁场；(3)电视图像晃动、声音有杂音，因电路通断和接打手机时发射电磁波被电视接收",
+   "checkpointTags": [
+    "麦克斯韦电磁场理论",
+    "电磁波的产生与传播"
+   ],
+   "id": "MOCK-V986-PHYS-EMWAVE-10",
+   "no": "10",
+   "options": [],
+   "paperId": "mock-v986-phys-emwave",
+   "province": "全国（专题练习）",
+   "score": 12,
+   "source": "通通好课《双基限时练(二十) 电磁波的发现》 https://cdn.att.tthaoke.com/testpaper/release/9/91c9462b712cce24b172b98fca67e6ef/双基限时练20.pdf 第13题",
+   "stem": "(1)空间某处有一静止的带正电的点电荷，其周围存在磁场吗？为什么？(2)如果空间某处有一恒定电流，它周围有磁场吗？如果有，是什么样的磁场？(3)在你看电视时若关灯或打手机，会出现什么情况？为什么？",
+   "subject": "物理",
+   "tags": [
+    "选择性必修第二册·第四章 电磁振荡与电磁波",
+    "电磁场理论",
+    "电磁波应用",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

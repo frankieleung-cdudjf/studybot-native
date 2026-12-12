@@ -1,0 +1,105 @@
+{
+ "answerNote": "公开讲义预览逐题双验：基础题第2、3、4题原答案与复算全部一致入库3题；第1题题干为通用表述“下列说法正确的是”，全库题干指纹与存量多题碰撞，按查重闸门剔除明示；其余题目预览未展示未收。分值与时长为摘录推定。来源：武汉教育云公开讲义《2025届高考数学一轮复习讲义 函数模型的应用》http://downloads.whzhjy.cn/edu-whzhjy-pro-V1-6/2024/10/06/19/30/8cf66efe-dcf7-4ffa-aaac-16de54b17dd0_docx.pdf",
+ "paper": {
+  "duration": 15,
+  "id": "mock-v986-math-function-model",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 15,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "x>4时指数函数增长最快、对数函数最慢，g(x)>f(x)>h(x)（如x=5：32>25>log₂5）。原答案B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "指数型函数模型（增长、衰减、复利）",
+    "对数型与幂型函数模型",
+    "函数模型的拟合与选择"
+   ],
+   "id": "MOCK-V986-FUNCTION-MODEL-2",
+   "no": "2",
+   "options": [
+    "A. f(x)>g(x)>h(x)",
+    "B. g(x)>f(x)>h(x)",
+    "C. g(x)>h(x)>f(x)",
+    "D. f(x)>h(x)>g(x)"
+   ],
+   "paperId": "mock-v986-math-function-model",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "武汉教育云公开讲义《2025届高考数学一轮复习讲义 函数模型的应用》http://downloads.whzhjy.cn/edu-whzhjy-pro-V1-6/2024/10/06/19/30/8cf66efe-dcf7-4ffa-aaac-16de54b17dd0_docx.pdf 基础题第2题",
+   "stem": "已知f(x)=x²，g(x)=2^x，h(x)=log₂x，当x∈(4，+∞)时，对三个函数的增长速度进行比较，下列选项中正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "增长速度比较",
+    "指对幂",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "4.9=5+lgV，lgV=-0.1，V=10^(-0.1)=1/10^(0.1)≈1/1.259≈0.8。原答案C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "对数型与幂型函数模型",
+    "对数与指数的互化综合"
+   ],
+   "id": "MOCK-V986-FUNCTION-MODEL-3",
+   "no": "3",
+   "options": [
+    "A. 1.5",
+    "B. 1.2",
+    "C. 0.8",
+    "D. 0.6"
+   ],
+   "paperId": "mock-v986-math-function-model",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "武汉教育云公开讲义《2025届高考数学一轮复习讲义 函数模型的应用》http://downloads.whzhjy.cn/edu-whzhjy-pro-V1-6/2024/10/06/19/30/8cf66efe-dcf7-4ffa-aaac-16de54b17dd0_docx.pdf 基础题第3题",
+   "stem": "青少年视力是社会普遍关注的问题，视力情况可借助视力表测量。通常用五分记录法和小数记录法记录视力数据，五分记录法的数据L和小数记录法的数据V满足L=5+lgV。已知某同学视力的五分记录法的数据为4.9，则其视力的小数记录法的数据约为（10^(1/10)≈1.259）（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "对数模型",
+    "视力记录",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "经过y天水平x=(1+5/1000)^y=1.005^y，取对数得y=log₁.₀₀₅x。原答案C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "指数型函数模型（增长、衰减、复利）",
+    "对数与指数的互化综合"
+   ],
+   "id": "MOCK-V986-FUNCTION-MODEL-4",
+   "no": "4",
+   "options": [
+    "A. y=log₀.₉₅x",
+    "B. y=log₀.₉₉₅x",
+    "C. y=log₁.₀₀₅x",
+    "D. y=log₁.₀₅x"
+   ],
+   "paperId": "mock-v986-math-function-model",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "武汉教育云公开讲义《2025届高考数学一轮复习讲义 函数模型的应用》http://downloads.whzhjy.cn/edu-whzhjy-pro-V1-6/2024/10/06/19/30/8cf66efe-dcf7-4ffa-aaac-16de54b17dd0_docx.pdf 基础题第4题",
+   "stem": "“每天进步一点点”可以用数学来诠释，假如你今天的数学水平是1，以后每天比前一天增加千分之五，则经过y天之后，你的数学水平x与y之间的函数关系式是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第四章 指数函数与对数函数",
+    "指数模型",
+    "增长率",
+    "对数互化",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}
