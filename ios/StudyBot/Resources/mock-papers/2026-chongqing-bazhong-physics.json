@@ -1,0 +1,201 @@
+{
+ "answerNote": "公开网页全文（高考直通车2027重庆市第八中学高二上11月期中考试物理试题及参考答案）取6题（原卷第2/4/5/7/9/13题），参考答案逐题独立复算双验一致入库（补第十二章37/272等缺口）；跳过明示：第1/3/6/8题选项图无法由文本唯一还原、第10题选项D顶点记号题干与解析不一致、第11/12题实验图读数依赖原图、第14题电路图拓扑不明、第15题复合场图依赖，均不编造；图依赖题按题干与解析补绘SVG；总分31、时长35分钟为专项推定明示。 来源：https://app.gaokaozhitongche.com/newsexam/pc/Ew5LkW7M",
+ "paper": {
+  "duration": 35,
+  "id": "mock-2026-chongqing-bazhong-physics",
+  "province": "重庆",
+  "subject": "物理",
+  "totalScore": 31,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "磁通量 Φ=BS 中 S 为磁场实际覆盖的有效面积 πR^2，与线框面积及匝数无关（匝数影响磁通匝链数而非单匝磁通量），故 Φ=πBR^2。选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "磁通量的定义 Φ=BS",
+    "有效面积与投影 Φ=BScosθ"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><circle cx=\"180\" cy=\"120\" r=\"85\" fill=\"none\"/><circle cx=\"180\" cy=\"120\" r=\"42\" fill=\"none\"/><text x=\"252\" y=\"60\" font-size=\"13\" fill=\"#222\" stroke=\"none\">线框半径2R</text><text x=\"190\" y=\"110\" font-size=\"13\" fill=\"#222\" stroke=\"none\">磁场半径R</text><text x=\"60\" y=\"40\" font-size=\"13\" fill=\"#222\" stroke=\"none\">匀强磁场垂直线框平面，磁感应强度B，线框n匝</text><text x=\"150\" y=\"95\" font-size=\"13\" fill=\"#222\" stroke=\"none\">×</text><text x=\"150\" y=\"125\" font-size=\"13\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"95\" font-size=\"13\" fill=\"#222\" stroke=\"none\">×</text><text x=\"180\" y=\"125\" font-size=\"13\" fill=\"#222\" stroke=\"none\">×</text><text x=\"210\" y=\"95\" font-size=\"13\" fill=\"#222\" stroke=\"none\">×</text><text x=\"210\" y=\"125\" font-size=\"13\" fill=\"#222\" stroke=\"none\">×</text></svg>",
+   "id": "MOCK-2026-CHONGQING-BAZHONG-PHYSICS-01",
+   "no": 1,
+   "options": [
+    "A. πBR^2",
+    "B. 4πBR^2",
+    "C. nπBR^2",
+    "D. 4nπBR^2"
+   ],
+   "paperId": "mock-2026-chongqing-bazhong-physics",
+   "province": "重庆",
+   "score": 4,
+   "source": "2027重庆市第八中学高二上11月期中考试物理试题（公开网页全文）第2题",
+   "stem": "如图，半径为2R的n匝圆形线框内部有一半径为R的圆形匀强磁场，磁场方向垂直于线框平面，磁感应强度大小为B，则穿过线框的磁通量是（　）（图示按题干补绘）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十三章 电磁感应与电磁波初步",
+    "磁通量",
+    "有效面积",
+    "单选题",
+    "匀强磁场"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "两段长度相等、AC 段横截面积小，由 R=ρL/S 知 AC 段电阻大，A 错；两段串联电流相等，B 错；U=IR，AC 段电压大，C 错；I=nqSv，n、q、I 相同，S 小则 v 大，D 对。选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "电阻定律 R=ρL/S 的定量计算",
+    "电流微观表达式 I=nqSv 及应用"
+   ],
+   "id": "MOCK-2026-CHONGQING-BAZHONG-PHYSICS-02",
+   "no": 2,
+   "options": [
+    "A. AC间电阻小于CB间的电阻",
+    "B. AC间电流小于CB间的电流",
+    "C. AC间电压小于CB间电压",
+    "D. AC间的自由电荷定向移动速率比CB间的大"
+   ],
+   "paperId": "mock-2026-chongqing-bazhong-physics",
+   "province": "重庆",
+   "score": 4,
+   "source": "2027重庆市第八中学高二上11月期中考试物理试题（公开网页全文）第4题",
+   "stem": "一根相同材料制成的金属导体棒，其中AC段的横截面积比CB段的横截面积小，截面C到A、B两端的距离相等。现在导体棒两端加上电压，则（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十一章 电路及其应用",
+    "电阻定律",
+    "电流微观表达式",
+    "串联电路",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "热功率 ΔP=I^2R=U^2/R，与电流、电压的平方成正比。功率变为 16 倍，电流与电压均变为 4 倍。选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "焦耳定律 Q=I²Rt 与热功率 P热=I²R",
+    "纯电阻电路的能量关系"
+   ],
+   "id": "MOCK-2026-CHONGQING-BAZHONG-PHYSICS-03",
+   "no": 3,
+   "options": [
+    "A. 电流为I/4",
+    "B. 电流为8I",
+    "C. 两端电压为4U",
+    "D. 两端电压为U/4"
+   ],
+   "paperId": "mock-2026-chongqing-bazhong-physics",
+   "province": "重庆",
+   "score": 4,
+   "source": "2027重庆市第八中学高二上11月期中考试物理试题（公开网页全文）第5题",
+   "stem": "某定值纯电阻接入电路后，两端电压为U，流过的电流为I，热损耗功率为ΔP；若要使该电阻的热损耗功率变为16ΔP，则（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "焦耳定律",
+    "热功率",
+    "纯电阻电路",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "V2 测路端电压，U2=E-Ir，内阻 r=(5.5-4.5)/(1.5-0.5)=1.0Ω，A 错。电动机未转动时为纯电阻，线圈电阻=(2.0-1.0)/(1.0-0.5)=2.0Ω，B 错。电流 1.5A 时变阻器接入阻值为零，电流 0.5A 时全部接入，最大阻值=(5.5-1.0)/0.5=9.0Ω，C 对。电流最大时输出功率=4.5·1.5-1.5^2·2=2.25W，D 错。选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "电源的 U-I 图像",
+    "电动机模型",
+    "路端电压 U=E−Ir 与外电阻的函数关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"30\" y=\"40\" width=\"150\" height=\"90\" fill=\"none\"/><text x=\"55\" y=\"30\" font-size=\"13\" fill=\"#222\" stroke=\"none\">图甲 电路</text><circle cx=\"70\" cy=\"40\" r=\"13\" fill=\"none\"/><text x=\"64\" y=\"46\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"140\" cy=\"40\" r=\"15\" fill=\"none\"/><text x=\"132\" y=\"46\" font-size=\"13\" fill=\"#222\" stroke=\"none\">M</text><circle cx=\"105\" cy=\"95\" r=\"13\" fill=\"none\"/><text x=\"99\" y=\"101\" font-size=\"13\" fill=\"#222\" stroke=\"none\">V1</text><circle cx=\"55\" cy=\"95\" r=\"13\" fill=\"none\"/><text x=\"49\" y=\"101\" font-size=\"13\" fill=\"#222\" stroke=\"none\">V2</text><text x=\"60\" y=\"155\" font-size=\"13\" fill=\"#222\" stroke=\"none\">滑动变阻器与电动机串联</text><line x1=\"220\" y1=\"190\" x2=\"220\" y2=\"40\"/><line x1=\"220\" y1=\"190\" x2=\"345\" y2=\"190\"/><text x=\"205\" y=\"35\" font-size=\"13\" fill=\"#222\" stroke=\"none\">U/V</text><text x=\"330\" y=\"210\" font-size=\"13\" fill=\"#222\" stroke=\"none\">I/A</text><line x1=\"245\" y1=\"155\" x2=\"320\" y2=\"80\"/><text x=\"300\" y=\"70\" font-size=\"13\" fill=\"#222\" stroke=\"none\">V2</text><text x=\"228\" y=\"160\" font-size=\"13\" fill=\"#222\" stroke=\"none\">0.5</text><text x=\"300\" y=\"205\" font-size=\"13\" fill=\"#222\" stroke=\"none\">1.5</text><text x=\"228\" y=\"82\" font-size=\"13\" fill=\"#222\" stroke=\"none\">5.5</text><text x=\"228\" y=\"112\" font-size=\"13\" fill=\"#222\" stroke=\"none\">4.5</text><text x=\"228\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">1.0</text><polyline points=\"245,150 270,125 320,112\" fill=\"none\"/><text x=\"275\" y=\"140\" font-size=\"13\" fill=\"#222\" stroke=\"none\">V1</text><text x=\"220\" y=\"225\" font-size=\"13\" fill=\"#222\" stroke=\"none\">图乙 U-I图象（ab、cd段为直线）</text></svg>",
+   "id": "MOCK-2026-CHONGQING-BAZHONG-PHYSICS-04",
+   "no": 4,
+   "options": [
+    "A. 电源的内阻为2.0Ω",
+    "B. 电动机内部线圈的电阻值为1.0Ω",
+    "C. 滑动变阻器的可调范围是0~9.0Ω",
+    "D. 电流表示数最大时，电动机的输出功率为6.75W"
+   ],
+   "paperId": "mock-2026-chongqing-bazhong-physics",
+   "province": "重庆",
+   "score": 4,
+   "source": "2027重庆市第八中学高二上11月期中考试物理试题（公开网页全文）第7题",
+   "stem": "如图甲所示电路中，闭合开关，将滑动变阻器的滑片从左端逐渐滑至右端时，电压表V1和V2的示数随电流表示数变化的图象如图乙所示，图线中ab、cd段均为直线。已知电动机两端电压达到某一值时才能开始转动，各电表均为理想电表，下列说法正确的是（　）（图示按题干与解析数据补绘：V2图线过(0.5A,5.5V)、(1.5A,4.5V)，V1在电动机未转动段过(0.5A,1.0V)、(1.0A,2.0V)，电流最大1.5A时电动机电压4.5V）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "U-I图象",
+    "电动机模型",
+    "内阻测量",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "灯 A 与 R2 并联、灯 B 与 R3 并联，两部分串联后与 R1 并联。R3 短路则灯 B 熄灭、R2 短路则灯 A 熄灭，A、B 错。R3 断路时下方等效电阻增大、右侧支路电流减小，灯 A 变暗，C 错。R2 断路时上方等效电阻增大，路端电压增大而灯 B 电压减小，灯 A 电压增大变亮，D 对。选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "断路的特征",
+    "短路的特征",
+    "灯泡亮度变化判断"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"40\" y=\"50\" width=\"280\" height=\"140\" fill=\"none\"/><text x=\"140\" y=\"40\" font-size=\"13\" fill=\"#222\" stroke=\"none\">电源（内阻不计外电路分析）</text><circle cx=\"120\" cy=\"90\" r=\"16\" fill=\"none\"/><text x=\"105\" y=\"96\" font-size=\"13\" fill=\"#222\" stroke=\"none\">灯A</text><rect x=\"190\" y=\"78\" width=\"46\" height=\"24\" fill=\"none\"/><text x=\"202\" y=\"94\" font-size=\"13\" fill=\"#222\" stroke=\"none\">R2</text><circle cx=\"120\" cy=\"150\" r=\"16\" fill=\"none\"/><text x=\"105\" y=\"156\" font-size=\"13\" fill=\"#222\" stroke=\"none\">灯B</text><rect x=\"190\" y=\"138\" width=\"46\" height=\"24\" fill=\"none\"/><text x=\"202\" y=\"154\" font-size=\"13\" fill=\"#222\" stroke=\"none\">R3</text><rect x=\"275\" y=\"105\" width=\"40\" height=\"24\" fill=\"none\"/><text x=\"285\" y=\"121\" font-size=\"13\" fill=\"#222\" stroke=\"none\">R1</text><line x1=\"120\" y1=\"74\" x2=\"120\" y2=\"60\"/><line x1=\"213\" y1=\"78\" x2=\"213\" y2=\"60\"/><line x1=\"60\" y1=\"60\" x2=\"260\" y2=\"60\"/><line x1=\"120\" y1=\"106\" x2=\"120\" y2=\"134\"/><line x1=\"213\" y1=\"102\" x2=\"213\" y2=\"138\"/><line x1=\"60\" y1=\"180\" x2=\"260\" y2=\"180\"/><text x=\"45\" y=\"215\" font-size=\"13\" fill=\"#222\" stroke=\"none\">灯A与R2并联、灯B与R3并联，两部分串联后与R1并联</text></svg>",
+   "id": "MOCK-2026-CHONGQING-BAZHONG-PHYSICS-05",
+   "no": 5,
+   "options": [
+    "A. R3发生短路",
+    "B. R2发生短路",
+    "C. R3发生断路",
+    "D. R2发生断路"
+   ],
+   "paperId": "mock-2026-chongqing-bazhong-physics",
+   "province": "重庆",
+   "score": 5,
+   "source": "2027重庆市第八中学高二上11月期中考试物理试题（公开网页全文）第9题",
+   "stem": "如图所示，闭合开关后，电路中灯泡A、B均正常发光。灯泡A比原来变亮了些。电路中出现的故障可能是（　）（图示按解析所述拓扑补绘）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "电路故障分析",
+    "动态分析",
+    "灯泡亮度",
+    "多选题"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) AB 沿电场方向，负电荷受力与位移反向，W=qEd=-4×10^(-8)·60·0.05=-1.2×10^(-7)J。(2) B、C 沿电场方向距离为 0.12cos30°=0.06√3 m，UBC=φB-φC=E·0.06√3=18√3/5 V，φB=0 得 φC=-18√3/5 V。",
+   "answer": "(1) -1.2×10^(-7)J；(2) -18√3/5 V",
+   "checkpointTags": [
+    "静电力做功与电势能变化的关系",
+    "公式 U=Ed 的推导",
+    "U=Ed 的适用条件与 d 的含义（沿场强方向的距离）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"50\" y1=\"60\" x2=\"320\" y2=\"60\"/><text x=\"322\" y=\"64\" font-size=\"13\" fill=\"#222\" stroke=\"none\">E</text><line x1=\"80\" y1=\"60\" x2=\"95\" y2=\"52\"/><line x1=\"140\" y1=\"60\" x2=\"155\" y2=\"52\"/><line x1=\"200\" y1=\"60\" x2=\"215\" y2=\"52\"/><line x1=\"260\" y1=\"60\" x2=\"275\" y2=\"52\"/><circle cx=\"90\" cy=\"120\" r=\"4\" fill=\"#222\"/><text x=\"82\" y=\"112\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"170\" cy=\"120\" r=\"4\" fill=\"#222\"/><text x=\"162\" y=\"112\" font-size=\"13\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"270\" cy=\"62\" r=\"4\" fill=\"#222\"/><text x=\"262\" y=\"54\" font-size=\"13\" fill=\"#222\" stroke=\"none\">C</text><line x1=\"90\" y1=\"120\" x2=\"170\" y2=\"120\"/><line x1=\"170\" y1=\"120\" x2=\"270\" y2=\"62\"/><text x=\"115\" y=\"142\" font-size=\"13\" fill=\"#222\" stroke=\"none\">AB=5cm</text><text x=\"205\" y=\"105\" font-size=\"13\" fill=\"#222\" stroke=\"none\">BC=12cm</text><text x=\"178\" y=\"132\" font-size=\"13\" fill=\"#222\" stroke=\"none\">30°</text><line x1=\"170\" y1=\"120\" x2=\"240\" y2=\"120\" stroke-dasharray=\"4 3\"/></svg>",
+   "id": "MOCK-2026-CHONGQING-BAZHONG-PHYSICS-06",
+   "no": 6,
+   "options": [],
+   "paperId": "mock-2026-chongqing-bazhong-physics",
+   "province": "重庆",
+   "score": 10,
+   "source": "2027重庆市第八中学高二上11月期中考试物理试题（公开网页全文）第13题",
+   "stem": "如图所示，在电场强度为60N/C的匀强电场中有A、B、C三个点，AB的长度为5cm，BC的长度为12cm，其中AB沿着电场线方向，BC和电场线方向的夹角为30°。求：(1) 将电荷量为4×10^(-8)C的负电荷从A点移动到B点，静电力做了多少功；(2) 若选取B点为电势零点，C点的电势为多少。（图示按题干补绘）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十章 静电场中的能量",
+    "静电力做功",
+    "电势差与场强关系",
+    "匀强电场",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

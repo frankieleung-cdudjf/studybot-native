@@ -1,0 +1,224 @@
+{
+ "answerNote": "公开网页全文（高考直通车2027广东实验中学高二上期中考试物理试题及参考答案）取7题（原卷第2/3/4/5/12/13/14题），参考答案逐题独立复算双验一致入库（补选必一第二章58/195、第三章79/246等缺口）；跳过明示：第1/6/7/8/9/11题图象或选项图无法由文本唯一还原、第10题模型图依赖、第15题轨道图依赖，均不编造；图依赖题按题干与解析补绘SVG；总分46、时长40分钟为专项推定明示。 来源：https://app.gaokaozhitongche.com/newsexam/h/7DR8lnjw",
+ "paper": {
+  "duration": 40,
+  "id": "mock-2026-guangdong-shiyan-momentum-wave-physics",
+  "province": "广东",
+  "subject": "物理",
+  "totalScore": 46,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "系统水平方向合外力为零，水平动量守恒，A 对；B 推 A 时体内化学能转化为动能，机械能增加，B 错；相互作用力大小相等，加速度大小之比为 mB:mA，C 错；A、B 初速度均不为零，位移大小之比不等于 mB:mA，D 错。选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "动量守恒的条件",
+    "系统、内力与外力",
+    "矢量性与分方向守恒"
+   ],
+   "id": "MOCK-2026-GUANGDONG-SHIYAN-MOMENTUM-WAVE-PHYSICS-01",
+   "no": 1,
+   "options": [
+    "A. A、B系统水平方向动量守恒",
+    "B. A、B系统机械能守恒",
+    "C. 任意时刻A、B加速度大小之比为mA:mB",
+    "D. A、B的位移大小之比为mB:mA"
+   ],
+   "paperId": "mock-2026-guangdong-shiyan-momentum-wave-physics",
+   "province": "广东",
+   "score": 4,
+   "source": "2027广东实验中学高二上期中考试物理试题（公开网页全文）第2题",
+   "stem": "短道速滑接力比赛中选手B追上选手A交接，B从后方（双手弯曲到伸直）用力将前方A向前推出，A、B的质量分别为mA、mB，冰面水平，忽略运动员与冰面间的摩擦。关于交接过程，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修一·第一章 动量守恒定律",
+    "动量守恒条件",
+    "系统内力",
+    "加速度之比",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "两束波在同一介质中波速相同、频率与振幅相等，A、B 错；相遇削弱需路程差为半波长的奇数倍，可能为 λ/2，不可能为 λ，C 错、D 对。选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "波的干涉现象与相干条件",
+    "路程差与振动加强减弱的判断"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"50\" y=\"80\" width=\"260\" height=\"80\" fill=\"none\"/><line x1=\"50\" y1=\"120\" x2=\"310\" y2=\"120\" stroke-dasharray=\"4 3\"/><text x=\"55\" y=\"70\" font-size=\"13\" fill=\"#222\" stroke=\"none\">声波沿水平管道自左向右传播</text><text x=\"85\" y=\"145\" font-size=\"13\" fill=\"#222\" stroke=\"none\">a</text><text x=\"270\" y=\"145\" font-size=\"13\" fill=\"#222\" stroke=\"none\">b</text><path d=\"M100,120 L180,85 L260,120\" fill=\"none\"/><path d=\"M100,120 L180,155 L260,120\" fill=\"none\"/><text x=\"150\" y=\"105\" font-size=\"13\" fill=\"#222\" stroke=\"none\">上束</text><text x=\"150\" y=\"150\" font-size=\"13\" fill=\"#222\" stroke=\"none\">下束</text></svg>",
+   "id": "MOCK-2026-GUANGDONG-SHIYAN-MOMENTUM-WAVE-PHYSICS-02",
+   "no": 2,
+   "options": [
+    "A. 该消声器在b处可削弱噪声，是因为上下两束波到达b处的波速不同",
+    "B. 该消声器在b处可削弱噪声，是因为上下两束波在b处振幅不同",
+    "C. 该消声器在b处削弱噪声时，上下两束波从a到b的路程差可能为λ",
+    "D. 该消声器在b处削弱噪声时，上下两束波从a到b的路程差可能为λ/2"
+   ],
+   "paperId": "mock-2026-guangdong-shiyan-momentum-wave-physics",
+   "province": "广东",
+   "score": 4,
+   "source": "2027广东实验中学高二上期中考试物理试题（公开网页全文）第3题",
+   "stem": "气流流动的过程中都会发出噪声，如图所示的消声器可以用来削弱高速气流产生的噪声。波长为λ的声波沿水平管道自左向右传播，在声波到达a处时，分成上下两束波，这两束声波在b处相遇时可削弱噪声，则（　）（图示按题干补绘）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修一·第三章 机械波",
+    "波的干涉",
+    "路程差",
+    "消声器",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "两路传播周期相同、波速不同，波长不同，A 错；简谐运动任意半个周期路程均为 2A，B 对；空气中波长 λ=vT=340·0.002=0.68m，C 错；声源与人耳无相对运动，音调不变，D 错。选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "波长、频率与波速",
+    "位移、路程的计算",
+    "接收频率变化的判断"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"40\"/><line x1=\"60\" y1=\"110\" x2=\"330\" y2=\"110\"/><text x=\"45\" y=\"35\" font-size=\"13\" fill=\"#222\" stroke=\"none\">x</text><text x=\"335\" y=\"115\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t</text><path d=\"M60,110 Q100,40 140,110 Q180,180 220,110 Q260,40 300,110\" fill=\"none\"/><text x=\"95\" y=\"55\" font-size=\"13\" fill=\"#222\" stroke=\"none\">A</text><text x=\"120\" y=\"205\" font-size=\"13\" fill=\"#222\" stroke=\"none\">周期T=2ms（图示按解析数据补绘）</text><line x1=\"60\" y1=\"75\" x2=\"300\" y2=\"75\" stroke-dasharray=\"4 3\"/></svg>",
+   "id": "MOCK-2026-GUANGDONG-SHIYAN-MOMENTUM-WAVE-PHYSICS-03",
+   "no": 3,
+   "options": [
+    "A. 声波通过颅骨传播和空气传播的波长相同",
+    "B. 耳蜗膜上该质点任意半个周期的路程均为2A",
+    "C. 若该段音乐在空气中传播，其声波波长为6.8m",
+    "D. 该同学跑动时能感受到因多普勒效应引起的声音音调变化"
+   ],
+   "paperId": "mock-2026-guangdong-shiyan-momentum-wave-physics",
+   "province": "广东",
+   "score": 4,
+   "source": "2027广东实验中学高二上期中考试物理试题（公开网页全文）第4题",
+   "stem": "骨传导耳机能将接收到的声音信号转化为机械振动，通过颅骨传播。某同学使用骨传导耳机听音乐，接收到的声膜上某质点振动图象如图所示，振幅为A，声音在空气中传播的速度为340m/s。则正确的是（　）（图示按解析数据补绘，周期2ms）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修一·第三章 机械波",
+    "振动图象",
+    "波长计算",
+    "多普勒效应",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "接触前速度 v=√(2gh)=5m/s，动量大小 2.5kg·m/s，A 错；离开手时速度大小仍为 5m/s 向上，动量变化量大小 5kg·m/s，B 错；空中下落、上升各 0.5s，重力冲量=0.5·10·(1+0.1)=5.5N·s，C 错；以向上为正，F·0.1-mg·0.1=5，解得 F=55N，D 对。选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "动量定理的内容与应用流程",
+    "动量的变化量 Δp",
+    "恒力冲量的计算与合力冲量"
+   ],
+   "id": "MOCK-2026-GUANGDONG-SHIYAN-MOMENTUM-WAVE-PHYSICS-04",
+   "no": 4,
+   "options": [
+    "A. 排球下落到与手接触前瞬间动量大小为6.25kg·m/s",
+    "B. 排球与手作用过程中动量变化量大小为0",
+    "C. 排球从最高点下落至重新回到最高点的过程中重力的冲量大小为5N·s",
+    "D. 手对排球的平均作用力为55N"
+   ],
+   "paperId": "mock-2026-guangdong-shiyan-momentum-wave-physics",
+   "province": "广东",
+   "score": 4,
+   "source": "2027广东实验中学高二上期中考试物理试题（公开网页全文）第5题",
+   "stem": "某学生练习用双手垫排球。某一次排球静止自由下落125cm，被重新垫起，离开手后竖直上升的最大高度仍为125cm。已知排球与手的作用时间为0.1s，排球的质量为0.5kg，重力加速度g取10m/s^2，不计空气阻力，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修一·第一章 动量守恒定律",
+    "动量定理",
+    "冲量",
+    "平均作用力",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) 需 mA>mB 保证碰撞后两球均向上弹起测高。(2) A 碰地后以 √(2gh0) 反弹，即碰前速度。(3) 取向上为正，碰前 A 速度 √(2gh0)、B 速度 -√(2gh0)，碰后速度 √(2ghA)、√(2ghB)，动量守恒化简得 mA√h0-mB√h0=mA√hA+mB√hB。(4) 机械能损失结合动量守恒得 √(2ghB)-√(2ghA)<2√(2gh0)，即 2√h0>√hB-√hA。",
+   "answer": "(1) >；(2) √(2gh0)；(3) mA√h0-mB√h0=mA√hA+mB√hB；(4) 2√h0>√hB-√hA",
+   "checkpointTags": [
+    "实验方案的改进与创新",
+    "动量守恒定律的内容与表达式",
+    "对心碰撞与非对心碰撞"
+   ],
+   "id": "MOCK-2026-GUANGDONG-SHIYAN-MOMENTUM-WAVE-PHYSICS-05",
+   "no": 5,
+   "options": [],
+   "paperId": "mock-2026-guangdong-shiyan-momentum-wave-physics",
+   "province": "广东",
+   "score": 8,
+   "source": "2027广东实验中学高二上期中考试物理试题（公开网页全文）第12题",
+   "stem": "一实验小组想借助“子母球”来验证一维对心碰撞过程遵循动量守恒定律：在竖直墙面上贴刻度尺；测量母球A和子球B的质量mA、mB；在刻度尺前方将A、B两球轻靠在一起，A球最低点到地面高度为h0，两球球心在同一竖直线上；将两球同时由静止释放，记录全过程；得到A、B两球第一次弹起后向上运动的最大高度hA、hB。(1) 为顺利完成实验，两球的质量关系应满足mA________mB（填“>”“<”或“=”）；(2) 不考虑A与地面碰撞时的能量损失，则A与B球碰撞前瞬间A的速度大小为________（用g、h0表示）；(3) 在实验误差允许的范围内，若满足关系式________（用mA、mB、h0、hA、hB表示），则能验证子母球碰撞过程遵循动量守恒定律；(4) 若考虑实际碰撞过程中有机械能的损失，则应满足的不等式为________（用h0、hA、hB表示）。",
+   "subject": "物理",
+   "tags": [
+    "选择性必修一·第一章 动量守恒定律",
+    "验证动量守恒",
+    "子母球",
+    "对心碰撞",
+    "实验题"
+   ],
+   "type": "实验",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) T=4s，f=1/T=0.25Hz。(2) ω=2π/T=π/2，t=0 时 xb=30cm 得初相 π/2，xb=30sin(πt/2+π/2)cm。(3) 波由 a 向 b 传播时 10=(n+1/4)λ，v=λ/T=10/(4n+1)m/s；波由 b 向 a 传播时 10=(n+3/4)λ，v=10/(4n+3)m/s（n=0,1,2,…）。",
+   "answer": "(1) 0.25Hz；(2) xb=30sin(πt/2+π/2)cm；(3) 波由a向b传播时 v=10/(4n+1)m/s，波由b向a传播时 v=10/(4n+3)m/s（n=0,1,2,…）",
+   "checkpointTags": [
+    "简谐运动的表达式",
+    "波传播的空间周期性",
+    "双向传播的多解"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"13\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"50\" y1=\"170\" x2=\"50\" y2=\"40\"/><line x1=\"50\" y1=\"110\" x2=\"170\" y2=\"110\"/><text x=\"35\" y=\"35\" font-size=\"13\" fill=\"#222\" stroke=\"none\">x/cm</text><text x=\"175\" y=\"115\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t/s</text><path d=\"M50,110 Q80,50 110,110 Q140,170 170,110\" fill=\"none\"/><text x=\"60\" y=\"60\" font-size=\"13\" fill=\"#222\" stroke=\"none\">a图 T=4s</text><line x1=\"210\" y1=\"170\" x2=\"210\" y2=\"40\"/><line x1=\"210\" y1=\"110\" x2=\"330\" y2=\"110\"/><text x=\"195\" y=\"35\" font-size=\"13\" fill=\"#222\" stroke=\"none\">x/cm</text><text x=\"335\" y=\"115\" font-size=\"13\" fill=\"#222\" stroke=\"none\">t/s</text><path d=\"M210,50 Q240,110 270,170 Q300,110 330,50\" fill=\"none\"/><text x=\"220\" y=\"60\" font-size=\"13\" fill=\"#222\" stroke=\"none\">b图 振幅30cm</text><text x=\"90\" y=\"205\" font-size=\"13\" fill=\"#222\" stroke=\"none\">浮标a、b水平相距10m，振幅均为30cm（图示按解析补绘）</text></svg>",
+   "id": "MOCK-2026-GUANGDONG-SHIYAN-MOMENTUM-WAVE-PHYSICS-06",
+   "no": 6,
+   "options": [],
+   "paperId": "mock-2026-guangdong-shiyan-momentum-wave-physics",
+   "province": "广东",
+   "score": 10,
+   "source": "2027广东实验中学高二上期中考试物理试题（公开网页全文）第13题",
+   "stem": "已知浮标a、b水平相距10m，如图所示分别为a、b两浮标做简谐运动的振动图象，振幅均为30cm，周期均为4s；t=0时刻浮标a位于平衡位置且沿负方向振动，浮标b位于正向最大位移处。求：(1) 该列波的频率f；(2) 写出浮标b做简谐运动的位移随时间变化的关系式；(3) 该列波的波速的可能表达式。（图示按解析补绘）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修一·第三章 机械波",
+    "振动图象",
+    "波速多解",
+    "简谐运动表达式",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) 悬停时气体对装置作用力 F=(M+m)g；取 Δt 内喷出气体，由动量定理 FΔt=(ρSvΔt)v，解得 v=√((M+m)g/(ρS))。(2) 弹射过程水平动量守恒 mv1-Mv2=0；减速距离由动能定理 -μmgL1=-mv1^2/2、-μMgL2=-Mv2^2/2，且 L=L1+L2；总动能 Ek=mv1^2/2+Mv2^2/2，联立得 Ek=μMm gL(M+m)/(M^2+m^2)。",
+   "answer": "(1) √((M+m)g/(ρS))；(2) μMm gL(M+m)/(M^2+m^2)",
+   "checkpointTags": [
+    "流体问题：连续介质的冲击力",
+    "动量守恒定律的内容与表达式",
+    "动量—能量综合问题的分析方法"
+   ],
+   "id": "MOCK-2026-GUANGDONG-SHIYAN-MOMENTUM-WAVE-PHYSICS-07",
+   "no": 7,
+   "options": [],
+   "paperId": "mock-2026-guangdong-shiyan-momentum-wave-physics",
+   "province": "广东",
+   "score": 12,
+   "source": "2027广东实验中学高二上期中考试物理试题（公开网页全文）第14题",
+   "stem": "嫦娥四号模拟装置由着陆器和巡视器两部分组成，着陆器内部有喷气发动机，底部有喷气孔，在连接巡视器的一侧有弹射器。演示过程：先让发动机竖直向下喷气，使整个装置竖直上升至某个位置处于悬停状态，然后让装置慢慢下落到水平面上，再启动弹射器使着陆器和巡视器瞬间分离，然后向相反方向做减速直线运动。若两者均停止运动时相距为L，着陆器（含弹射器）和巡视器的质量分别为M和m，与地面间的动摩擦因数均为μ，重力加速度为g，发动机喷气体口截面积为S，喷出气体的密度为ρ；不计喷出气体对整体质量的影响，不考虑空气阻力。求：(1) 装置悬停时喷出气体的速度大小v；(2) 弹射器给着陆器和巡视器提供的动能之和。",
+   "subject": "物理",
+   "tags": [
+    "选择性必修一·第一章 动量守恒定律",
+    "流体冲击力",
+    "动量守恒",
+    "动能定理",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}
