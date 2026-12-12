@@ -1,0 +1,201 @@
+{
+ "answerNote": "公开免费源专项(补第十章120/337):公开预览例题/达标练共6题,逐题独立复算与原答案一致入库,图依赖题按题干拓扑重绘SVG;跳过明示:轨迹例题与电子束焊接机例题与存量同源查重剔除、金属块多选例题仅一正确项且解析截断、等势面真题与存量真题重复、高压线等势线图拓扑不明。总分31、时长40分钟为专项推定明示。来源:DOC985公开预览《第17讲电场能的性质(解析版)》https://www.doc985.com/doc/225889.html 与 DOC985公开预览《高中物理必修第三册课后习题2.电势差》https://www.doc985.com/doc/90037.html",
+ "paper": {
+  "duration": 40,
+  "id": "mock-2026-electric-potential-physics",
+  "province": "全国（专项练习）",
+  "subject": "物理",
+  "totalScore": 31,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "(1)UAB=WAB/q=2.4×10⁻⁵/(6×10⁻⁶)V=4V,UBC=WBC/q=-1.2×10⁻⁵/(6×10⁻⁶)V=-2V。(2)φB=0,由UAB=φA-φB得φA=4V,由UBC=φB-φC得φC=2V。与原答案一致;原题第(3)问作电场线因坐标单位未刊跳过明示。",
+   "answer": "(1)UAB=4V,UBC=-2V;(2)φA=4V,φC=2V",
+   "checkpointTags": [
+    "电势差的定义 UAB=φA−φB 及其正负",
+    "电势差与静电力做功 UAB=WAB/q",
+    "电势差的计算综合题"
+   ],
+   "id": "MOCK-2026-ELECTRIC-POTENTIAL-PHYSICS-01",
+   "no": 1,
+   "options": [],
+   "paperId": "mock-2026-electric-potential-physics",
+   "province": "全国（专项练习）",
+   "score": 6,
+   "source": "夜雨聆风学习网公开预览《10.2电势差教学设计》https://www.yeyulingfeng.com/wendang/91839543.html 练习4",
+   "stem": "在匀强电场中,将带电荷量q=6×10⁻⁶C的电荷从电场中的A点移到B点,电场力做了2.4×10⁻⁵J的功,再从B点移到C点,电场力做了-1.2×10⁻⁵J的功。(1)求A、B两点间的电势差UAB和B、C两点间的电势差UBC;(2)如果规定B点的电势为零,则A点和C点的电势分别为多少?",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十章 静电场中的能量",
+    "电势差",
+    "电势差计算",
+    "零电势点",
+    "解答题",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "A处电场线比B处密集,EA>EB;A离正电荷较近,φA>φB;负电荷电势能Ep=qφ,故EpA<EpB。选A,与原答案一致。(图按解析所述疏密关系重绘)",
+   "answer": "A",
+   "checkpointTags": [
+    "电势差的定义 UAB=φA−φB 及其正负",
+    "电势差与静电力做功 UAB=WAB/q",
+    "等量电荷连线与中垂线上电势的特点",
+    "等势面的疏密与场强大小"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><circle cx=\"110\" cy=\"110\" r=\"7\" fill=\"#c0392b\"/><circle cx=\"250\" cy=\"110\" r=\"7\" fill=\"#c0392b\"/><path d=\"M110 110 Q180 30 250 110 M110 110 Q180 190 250 110 M110 110 L40 45 M250 110 L320 45\" stroke=\"#2471a3\"/><ellipse cx=\"180\" cy=\"110\" rx=\"105\" ry=\"72\" stroke-dasharray=\"5 4\"/><ellipse cx=\"110\" cy=\"110\" rx=\"42\" ry=\"58\" stroke-dasharray=\"5 4\"/><circle cx=\"140\" cy=\"78\" r=\"3\" fill=\"#222\"/><circle cx=\"180\" cy=\"38\" r=\"3\" fill=\"#222\"/><g fill=\"#222\" stroke=\"none\"><text x=\"102\" y=\"102\">+Q</text><text x=\"242\" y=\"102\">+Q</text><text x=\"144\" y=\"74\">A</text><text x=\"184\" y=\"34\">B</text><text x=\"70\" y=\"212\">等量正点电荷电场线(实)与等势线(虚)，A处较密</text></g></svg>",
+   "id": "MOCK-2026-ELECTRIC-POTENTIAL-PHYSICS-02",
+   "no": 2,
+   "options": [
+    "A. EA>EB,φA>φB,EpA<EpB",
+    "B. EA>EB,φA<φB,EpA<EpB",
+    "C. EA<EB,φA>φB,EpA>EpB",
+    "D. EA<EB,φA<φB,EpA>EpB"
+   ],
+   "paperId": "mock-2026-electric-potential-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "DOC985公开预览《高中物理必修第三册课后习题2.电势差》https://www.doc985.com/doc/90037.html 达标练1",
+   "stem": "一对等量正点电荷的电场的电场线(实线)和等势线(虚线)如图所示,图中A、B两点电场强度分别是EA、EB,电势分别是φA、φB,负电荷q在A、B处时的电势能分别是EpA、EpB,下列判断正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十章 静电场中的能量",
+    "电势差",
+    "等量电荷",
+    "电场线",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "Wab=qUab=0且q≠0,故Uab=0,C正确;场强、路径与力方向均不能由此推出。选C,与原答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "电势差的定义 UAB=φA−φB 及其正负",
+    "电势差与静电力做功 UAB=WAB/q",
+    "静电力做功的特点（与路径无关）"
+   ],
+   "id": "MOCK-2026-ELECTRIC-POTENTIAL-PHYSICS-03",
+   "no": 3,
+   "options": [
+    "A. a、b两点的电场强度一定相等",
+    "B. 作用于该点电荷的静电力与其移动方向总是垂直的",
+    "C. a、b两点的电势差为零",
+    "D. 点电荷一定沿直线从a点移到b点"
+   ],
+   "paperId": "mock-2026-electric-potential-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "DOC985公开预览《高中物理必修第三册课后习题2.电势差》https://www.doc985.com/doc/90037.html 达标练4",
+   "stem": "一个点电荷,从静电场中的a点移到b点的过程中,静电力做功为零,则（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十章 静电场中的能量",
+    "电势差",
+    "静电力做功",
+    "概念辨析",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "UAB=φA-φB=60V>0得φA>φB;UBC=φB-φC=-50V<0得φC>φB;UAC=UAB+UBC=10V>0得φA>φC。故φA>φC>φB。选C,与原答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "电势差的定义 UAB=φA−φB 及其正负",
+    "电势差与静电力做功 UAB=WAB/q"
+   ],
+   "id": "MOCK-2026-ELECTRIC-POTENTIAL-PHYSICS-04",
+   "no": 4,
+   "options": [
+    "A. φA>φB>φC",
+    "B. φA<φC<φB",
+    "C. φA>φC>φB",
+    "D. φC>φB>φA"
+   ],
+   "paperId": "mock-2026-electric-potential-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "DOC985公开预览《高中物理必修第三册课后习题2.电势差》https://www.doc985.com/doc/90037.html 达标练5",
+   "stem": "在某电场中,A、B两点间的电势差UAB=60V,B、C两点间的电势差UBC=-50V,则A、B、C三点电势高低关系是（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十章 静电场中的能量",
+    "电势差",
+    "电势高低",
+    "电势差正负",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "U=W/q=6.4×10⁻²⁰/(3.2×10⁻¹⁹)V=0.2V。选B,与原答案一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "电势差的定义 UAB=φA−φB 及其正负",
+    "电势差与静电力做功 UAB=WAB/q"
+   ],
+   "id": "MOCK-2026-ELECTRIC-POTENTIAL-PHYSICS-05",
+   "no": 5,
+   "options": [
+    "A. 0.5V",
+    "B. 0.2V",
+    "C. 5V",
+    "D. 2V"
+   ],
+   "paperId": "mock-2026-electric-potential-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "DOC985公开预览《高中物理必修第三册课后习题2.电势差》https://www.doc985.com/doc/90037.html 达标练6",
+   "stem": "正点电荷电场中有A、B两点,将一电荷量q=+3.2×10⁻¹⁹C的检验电荷从电场中的A点移至B点,静电力做功W=+6.4×10⁻²⁰J,则A、B两点间的电势差U等于（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十章 静电场中的能量",
+    "电势差",
+    "电势差计算",
+    "单选题",
+    "考点匹配",
+    "基础题"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "电势为电势能与电荷量之比,φ=Ep/q;类比得重力势为重力势能与质量之比,φG=Epm/m。与原答案一致。",
+   "answer": "φ=Ep/q;φG=Epm/m",
+   "checkpointTags": [
+    "电势差的定义 UAB=φA−φB 及其正负",
+    "电势差与静电力做功 UAB=WAB/q",
+    "电势的定义式 φ=Ep/q"
+   ],
+   "id": "MOCK-2026-ELECTRIC-POTENTIAL-PHYSICS-06",
+   "no": 6,
+   "options": [],
+   "paperId": "mock-2026-electric-potential-physics",
+   "province": "全国（专项练习）",
+   "score": 5,
+   "source": "DOC985公开预览《高中物理必修第三册课后习题2.电势差》https://www.doc985.com/doc/90037.html 达标练7",
+   "stem": "电势反映了静电场各点的能的性质,请写出电势φ的定义式________。类比电势的定义方法,在重力场中建立重力势φG的概念,其定义式为________。(Ep为电势能,Epm为重力势能,m为质量)",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十章 静电场中的能量",
+    "电势差",
+    "电势定义",
+    "类比",
+    "填空题",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  }
+ ]
+}
