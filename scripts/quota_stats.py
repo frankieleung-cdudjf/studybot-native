@@ -62,7 +62,10 @@ def main():
              '原则：不为凑 5000 凑数；重点章权重高但单章上限 500 道（10%）、单册不堆积，'
              '冷门章保底 60 道，尽量均衡。权重 = 章内模块考频（高频3/中频2/低频1）求和后归一化。'
              '后续入库优先补缺口大的章节，接近/超过配额的章节降优先级（高质量新卷除外）。',
-             '分布归类：checkpointTags 原文名→章；否则 tags/题干匹配模块名与 keywords；归不了计未归类。'
+             '分布归类：化学题 tags 含「化学工具」者优先归「化学工具」章（v9.73 修正：历轮按化学工具'
+             '入库的实验仪器/基本操作与周期表工具题 checkpointTags 挂的是关联考点、首命中落在其他章，'
+             '致化学工具长期只计 10 题；按入库主标签归类后总数不变、仅章间迁移）；'
+             '其余 checkpointTags 原文名→章；否则 tags/题干匹配模块名与 keywords；归不了计未归类。'
              '英语无 catalog 模块，按题型板块配额。重跑：`python3 scripts/quota_stats.py`。', '']
     summary = {}
     for code, name in SUBJ.items():
@@ -81,6 +84,11 @@ def main():
         dist, unclass = collections.Counter(), 0
         sub_qs = [q for q in qs if q['subject'] == name]
         for q in sub_qs:
+            # v9.73 化学工具归类修正：入库主标签含「化学工具」优先归化学工具章，
+            # 不再被 checkpointTags 首命中的关联考点章截走（总数不变）。
+            if code == 'chem' and any('化学工具' in t for t in (q.get('tags') or [])):
+                dist['化学工具'] += 1
+                continue
             ch = next((point2ch[t] for t in (q.get('checkpointTags') or []) if t in point2ch), None)
             if not ch:
                 hay = ' '.join(q.get('tags') or []) + ' ' + (q.get('stem') or '')
