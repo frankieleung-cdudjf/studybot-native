@@ -65,14 +65,11 @@ struct SplashView: View {
         ZStack {
             GlassBackground()
             VStack(spacing: 16) {
-                ZStack {
-                    RoundedRectangle(cornerRadius: 28)
-                        .fill(Color.blue)
-                        .frame(width: 96, height: 96)
-                    Text("S")
-                        .font(.system(size: 52, weight: .bold))
-                        .foregroundStyle(.white)
-                }
+                // 与 LaunchScreen 共用同一 LaunchLogo 资产（透明圆角），
+                // 启动图→开屏形状零变化，不再先方形后圆角。
+                Image("LaunchLogo")
+                    .resizable()
+                    .frame(width: 96, height: 96)
                 Text("StudyBot")
                     .font(.system(size: 34, weight: .bold))
                 Text("新高考复习助手")

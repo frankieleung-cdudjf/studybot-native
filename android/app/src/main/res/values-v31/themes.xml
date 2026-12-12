@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ 系统开屏：显式指定启动图标（四角透明的圆角资产，
+         系统再按设备形状遮罩），首帧即圆角，不出现方形阶段。 -->
+    <style name="Theme.StudyBot" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowSplashScreenBackground">@color/splash_bg</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
