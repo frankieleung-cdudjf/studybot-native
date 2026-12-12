@@ -19,6 +19,10 @@ private var lessonsLoading = false
 @Published var demos: [DemoModel] = []
 @Published var structuredPapers: [StructuredPaperFile] = []
 @Published var mockPapers: [StructuredPaperFile] = [] // v9.2 Lane D：结构化模拟卷（mock-papers/）
+/// 试卷预览映射：papers-index 条目 id -> 随包内置的结构化套卷。
+/// 修复真机「该试卷没有在线地址」：无直链的模拟卷只要有结构化数据就本地整卷预览，
+/// 不再只认在线 url。映射规则见 buildPreviewMap（与 Android / scripts/preview_audit.py 一致）。
+@Published var previewPaperByEntryId: [String: StructuredPaperFile] = [:]
 @Published var vectorQuestions: [VectorQuestion] = []
 @Published var manifest: QuestionManifest?
 @Published var loadError: String?
@@ -42,6 +46,55 @@ modules(for: subject).reduce(0) { $0 + $1.points.count}
 
 func structuredPaper(id: String) -> StructuredPaperFile? {
 structuredPapers.first { $0.paper.id == id}
+}
+
+/// 该搜索条目可否本地整卷预览（有结构化题级数据）。
+func previewStructuredPaper(for entry: PaperIndexEntry) -> StructuredPaperFile? {
+previewPaperByEntryId[entry.id]
+}
+
+/// 条目 -> 结构化套卷映射（纯函数，规则顺序即优先级，先到先得不覆盖）：
+/// 1. 真题：papers-structured/index.json 的 paperIndexIds；
+/// 2. 模拟卷：条目 id 去 -paper/-answer 后缀 == mock 索引 id；
+/// 3. 模拟卷：filename 与 mock 索引 paperFile/answerFile.filename 唯一精确匹配；
+/// 4. 模拟卷：sourceUrl 与 mock 索引 paperFile/answerFile.sourceUrl 唯一精确匹配。
+/// 仅结构化套卷 questions 非空才入表；重名 filename（如英语写作专题套）靠规则 2 消歧，
+/// 规则 3/4 只认唯一命中，绝不猜。
+static func buildPreviewMap(papers: [PaperIndexEntry],
+                            structuredIndexEntries: [StructuredPaperIndexEntry],
+                            structuredPapers: [StructuredPaperFile],
+                            mockIndexEntries: [MockPaperIndexEntry],
+                            mockPapers: [StructuredPaperFile]) -> [String: StructuredPaperFile] {
+let realById = Dictionary(structuredPapers.filter { !$0.questions.isEmpty }.map { ($0.paper.id, $0) }, uniquingKeysWith: { first, _ in first })
+let mockById = Dictionary(mockPapers.filter { !$0.questions.isEmpty }.map { ($0.paper.id, $0) }, uniquingKeysWith: { first, _ in first })
+var map: [String: StructuredPaperFile] = [:]
+for entry in structuredIndexEntries {
+guard let sp = realById[entry.id] else { continue }
+for pid in entry.paperIndexIds ?? [] where map[pid] == nil { map[pid] = sp }
+}
+var byFilename: [String: Set<String>] = [:]
+var bySource: [String: Set<String>] = [:]
+for entry in mockIndexEntries where mockById[entry.id] != nil {
+for file in [entry.paperFile, entry.answerFile] {
+if let name = file?.filename, !name.isEmpty { byFilename[name, default: []].insert(entry.id) }
+if let src = file?.sourceUrl, !src.isEmpty { bySource[src, default: []].insert(entry.id) }
+}
+}
+for entry in papers where entry.examType == "mock" && map[entry.id] == nil {
+var candidate = entry.id
+for suffix in ["-paper", "-answer"] where candidate.hasSuffix(suffix) {
+candidate = String(candidate.dropLast(suffix.count))
+}
+if let sp = mockById[candidate] { map[entry.id] = sp; continue }
+if let ids = byFilename[entry.filename], ids.count == 1, let sp = mockById[ids.first!] {
+map[entry.id] = sp; continue
+}
+if let src = entry.sourceUrl, !src.isEmpty,
+   let ids = bySource[src], ids.count == 1, let sp = mockById[ids.first!] {
+map[entry.id] = sp
+}
+}
+return map
 }
 
 /// 考点五段式 lookup（键 "<moduleId>-<pointIndex>"，pointIndex 从 1 计；纯查询，不触发加载）。
@@ -137,7 +190,9 @@ demos = all
 // 结构化真题：以 papers-structured/index.json 为准增量加载（后续批次追加只需加文件 + 改 index，
 // 不用改代码）；index 缺失或损坏时回退到写死的 7 套，保证旧包不崩溃。
 var sps: [StructuredPaperFile] = []
+var structuredIndexEntries: [StructuredPaperIndexEntry] = []
 if let idx = decodeFromSubpath(StructuredPaperIndex.self, subpath: "papers-structured", resource: "index") {
+structuredIndexEntries = idx.papers
 for entry in idx.papers {
 if let sp = decodeFromSubpath(StructuredPaperFile.self, subpath: "papers-structured", resource: entry.file.replacingOccurrences(of: ".json", with: "")) {
 sps.append(sp)
@@ -157,6 +212,14 @@ structuredPapers = sps.sorted { $0.paper.year > $1.paper.year}
 
 // 结构化模拟卷：按 mock-papers/index.json 索引加载（v9.2 Lane D）
 mockPapers = MockMatching.loadMockPapers()
+
+// 试卷预览映射（本地整卷预览优先于在线直链，见 buildPreviewMap）
+previewPaperByEntryId = DataStore.buildPreviewMap(
+papers: papers,
+structuredIndexEntries: structuredIndexEntries,
+structuredPapers: structuredPapers,
+mockIndexEntries: MockMatching.loadMockIndexEntries(),
+mockPapers: mockPapers)
 }
 
 /// 代码内置模型：演示数据里没有平抛 / 弹性碰撞 / 原电池 / 独立正弦函数，
@@ -751,6 +814,8 @@ struct StructuredPaperIndex: Decodable {
 struct StructuredPaperIndexEntry: Decodable {
     var id: String
     var file: String
+    /// 该套真题在 papers-index.json 中的条目 id（试卷/答案条目），预览映射用；旧数据缺字段为 nil。
+    var paperIndexIds: [String]?
 }
 
 // MARK: - 题图 SVG 矢量绘制（PDF 用，2026-12-12 图示缺陷修复）

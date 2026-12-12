@@ -24,6 +24,67 @@ val Context.dataStore: DataStore<Preferences> by preferencesDataStore(name = "st
 
 private val json = Json { ignoreUnknownKeys = true; isLenient = true; coerceInputValues = true }
 
+/**
+ * 条目 -> 结构化套卷映射（纯函数，规则顺序即优先级，先到先得不覆盖）：
+ * 1. 真题：papers-structured/index.json 的 paperIndexIds；
+ * 2. 模拟卷：条目 id 去 -paper/-answer 后缀 == mock 索引 id；
+ * 3. 模拟卷：filename 与 mock 索引 paperFile/answerFile.filename 唯一精确匹配；
+ * 4. 模拟卷：sourceUrl 与 mock 索引 paperFile/answerFile.sourceUrl 唯一精确匹配。
+ * 仅结构化套卷 questions 非空才入表；重名 filename（如英语写作专题套）靠规则 2 消歧，
+ * 规则 3/4 只认唯一命中，绝不猜。
+ */
+fun buildPreviewMap(
+    papers: List<PaperIndex>,
+    structuredIndex: StructuredIndex,
+    structuredPapers: Map<String, StructuredPaper>,
+    mockIndex: MockIndex,
+    mockPapers: Map<String, StructuredPaper>
+): Map<String, StructuredPaper> {
+    val map = mutableMapOf<String, StructuredPaper>()
+    for (entry in structuredIndex.papers) {
+        val sp = structuredPapers[entry.id]?.takeIf { it.questions.isNotEmpty() } ?: continue
+        for (pid in entry.paperIndexIds) {
+            if (pid !in map) map[pid] = sp
+        }
+    }
+    val byFilename = mutableMapOf<String, MutableSet<String>>()
+    val bySource = mutableMapOf<String, MutableSet<String>>()
+    for (entry in mockIndex.papers) {
+        if (mockPapers[entry.id]?.questions.isNullOrEmpty()) continue
+        for (file in listOfNotNull(entry.paperFile, entry.answerFile)) {
+            if (file.filename.isNotBlank()) {
+                byFilename.getOrPut(file.filename) { mutableSetOf() } += entry.id
+            }
+            val src = file.sourceUrl
+            if (!src.isNullOrBlank()) {
+                bySource.getOrPut(src) { mutableSetOf() } += entry.id
+            }
+        }
+    }
+    for (entry in papers) {
+        if (entry.examType != "mock" || entry.id in map) continue
+        val candidate = entry.id.removeSuffix("-paper").removeSuffix("-answer")
+        val byId = mockPapers[candidate]?.takeIf { it.questions.isNotEmpty() }
+        if (byId != null) {
+            map[entry.id] = byId
+            continue
+        }
+        val fnIds = byFilename[entry.filename]
+        val byName = if (fnIds != null && fnIds.size == 1) mockPapers[fnIds.first()] else null
+        if (byName != null) {
+            map[entry.id] = byName
+            continue
+        }
+        if (entry.sourceUrl.isNotBlank()) {
+            val srcIds = bySource[entry.sourceUrl]
+            if (srcIds != null && srcIds.size == 1) {
+                mockPapers[srcIds.first()]?.let { map[entry.id] = it }
+            }
+        }
+    }
+    return map
+}
+
 /** assets 只读加载：任何解析失败都返回空集合并把错误记在 loadErrors，绝不崩溃。 */
 object Repo {
     var loadErrors: List<String> = emptyList()
@@ -44,6 +105,11 @@ object Repo {
     var mockIndex: MockIndex = MockIndex()
         private set
     var mockPapers: Map<String, StructuredPaper> = emptyMap()
+        private set
+    /** 试卷预览映射：papers-index 条目 id -> 随包内置的结构化套卷。
+     *  修复「该试卷没有在线地址」：无直链的模拟卷只要有结构化数据就本地整卷预览。
+     *  映射规则见 buildPreviewMap（与 iOS Stores.swift / scripts/preview_audit.py 一致）。 */
+    var previewPaperByEntryId: Map<String, StructuredPaper> = emptyMap()
         private set
     var vectorBank: List<BankQuestion> = emptyList()
         private set
@@ -112,6 +178,13 @@ object Repo {
                 if (p != null) mockMap[entry.id] = p
             }
             mockPapers = mockMap
+            previewPaperByEntryId = buildPreviewMap(
+                papers = papers,
+                structuredIndex = structuredIndex,
+                structuredPapers = structuredPapers,
+                mockIndex = mockIndex,
+                mockPapers = mockPapers
+            )
             vectorBank = readAsset(
                 "questions/vector-bank.json",
                 { json.decodeFromString<List<BankQuestion>>(it) },

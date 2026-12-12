@@ -1,5 +1,6 @@
 // StudyBot v9 — 搜索：真题库搜索（本地模糊搜 papers-index，条数以该文件实测为准、界面动态计数）、
-// 每行下载（进度 / 暂停 / 续传 / 删除）、在线预览（PDFKit，不用下载）、
+// 每行下载（进度 / 暂停 / 续传 / 删除）、试卷预览（有结构化数据本地整卷预览、
+// 题目/答案分离切换；无结构化有直链走在线 PDFKit；两者皆无给来源页引导）、
 // 真题演练入口（index.json 增量加载，倒计时 + 粉笔式作答 + 客观题自动判分 + 答案默认折叠）、
 // 考点匹配（分词 + 子串 + 同义词 + 兜底，批量选、一键生成套题 PDF）。
 
@@ -77,7 +78,7 @@ struct SearchView: View {
                         }
                         .buttonStyle(.bordered)
                     }
-                    Text("真题库：\(store.papers.filter { $0.kind == "paper" && $0.examType != "mock" }.count) 套试卷（\(store.papers.filter { $0.examType != "mock" }.count) 条索引，试卷与答案分离），模拟卷库：\(store.papers.filter { $0.kind == "paper" && $0.examType == "mock" }.count) 套（\(store.papers.filter { $0.examType == "mock" }.count) 条索引）；在线预览无需下载；结构化可演练 \(store.structuredPapers.count) 套 / \(store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 题。")
+                    Text("真题库：\(store.papers.filter { $0.kind == "paper" && $0.examType != "mock" }.count) 套试卷（\(store.papers.filter { $0.examType != "mock" }.count) 条索引，试卷与答案分离），模拟卷库：\(store.papers.filter { $0.kind == "paper" && $0.examType == "mock" }.count) 套（\(store.papers.filter { $0.examType == "mock" }.count) 条索引）；预览无需下载：有结构化数据的本地整卷预览（题目/答案可切换），其余有直链的在线预览，可预览 \(store.papers.filter { store.previewPaperByEntryId[$0.id] != nil || $0.url != nil }.count)/\(store.papers.count) 条；结构化可演练 \(store.structuredPapers.count) 套 / \(store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 题。")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                         .frame(maxWidth: .infinity, alignment: .leading)
@@ -102,7 +103,7 @@ struct SearchView: View {
             .glassNavBar()
             .sheet(item: $previewEntry) { entry in
                 NavigationStack {
-                    OnlinePDFView(entry: entry)
+                    PaperPreviewView(entry: entry)
                         .navigationTitle(entry.filename)
                         .navigationBarTitleDisplayMode(.inline)
                 }
@@ -116,8 +117,16 @@ struct SearchView: View {
 struct PaperRowView: View {
     var entry: PaperIndexEntry
     var onPreview: () -> Void
+    @EnvironmentObject private var store: DataStore
     @EnvironmentObject private var downloads: DownloadManager
     @EnvironmentObject private var favorites: FavoritesStore
+
+    /// 预览按钮文案按数据如实区分：本地整卷 / 在线原卷 / 暂无预览（点开看引导）。
+    private var previewLabel: String {
+        if store.previewStructuredPaper(for: entry) != nil { return "预览整卷" }
+        if entry.url != nil { return "在线预览" }
+        return "预览说明"
+    }
 
     var body: some View {
         let downloaded = downloads.isDownloaded(id: entry.id)
@@ -154,7 +163,7 @@ struct PaperRowView: View {
                 .buttonStyle(.plain)
             }
             HStack(spacing: 8) {
-                Button("在线预览") { onPreview() }
+                Button(previewLabel) { onPreview() }
                     .buttonStyle(.bordered)
                     .frame(minHeight: 44)
                 if downloaded {
@@ -175,7 +184,7 @@ struct PaperRowView: View {
                     Button("暂停") { downloads.pauseDownload(id: entry.id) }
                         .buttonStyle(.bordered)
                         .frame(minHeight: 44)
-                } else {
+                } else if entry.url != nil {
                     Button(state == .paused ? "继续下载" : "下载") {
                         guard let url = entry.url else { return }
                         downloads.startDownload(id: entry.id, title: entry.filename, group: "真题",
@@ -183,7 +192,13 @@ struct PaperRowView: View {
                     }
                     .buttonStyle(GlassProminentButtonStyle())
                     .frame(minHeight: 44)
-                    .disabled(entry.url == nil)
+                } else {
+                    // 无原卷直链时不放一个点了没反应的下载按钮，如实说明去向。
+                    Text(store.previewStructuredPaper(for: entry) != nil
+                         ? "原卷无直链，点「预览整卷」本地看题"
+                         : "原卷无直链，点「预览说明」看来源页")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
                 }
             }
             if state == .failed {
@@ -261,7 +276,8 @@ struct OnlinePDFView: View {
 
     private func load() async {
         guard let urlString = entry.url, let url = URL(string: urlString) else {
-            errorText = "该试卷没有在线地址。"
+            // 正常路径已由 PaperPreviewView 分流（本地整卷/来源页引导），此处仅防御。
+            errorText = "这套试卷没有可直达的在线地址，也暂无本地结构化数据，暂时无法在 App 内预览。可返回列表查看来源说明，或换一套试卷。"
             isLoading = false
             return
         }
@@ -278,6 +294,159 @@ struct OnlinePDFView: View {
                 isLoading = false
             }
         }
+    }
+}
+
+// MARK: - 试卷预览分流（本地整卷 / 在线原卷 / 来源页引导）
+
+/// 预览入口分流：有结构化数据 -> 本地整卷（离线、题目答案分离）；
+/// 无结构化有直链 -> 在线原卷 PDF；两者皆无 -> 明确说明 + 来源页引导，
+/// 不再只弹一句「该试卷没有在线地址」。
+struct PaperPreviewView: View {
+    var entry: PaperIndexEntry
+    @EnvironmentObject private var store: DataStore
+
+    var body: some View {
+        if let sp = store.previewStructuredPaper(for: entry) {
+            StructuredPaperPreviewView(entry: entry, paperFile: sp)
+        } else if entry.url != nil {
+            OnlinePDFView(entry: entry)
+        } else {
+            NoPreviewGuideView(entry: entry)
+        }
+    }
+}
+
+/// 本地整卷预览：题目与答案解析分离、顶部切换（答案条目默认打开答案页，
+/// 避免做题时误看答案）；有原卷直链时另有「原卷」页在线看 PDF。
+/// 题图 figure 以 FigureSVGView 真渲染，与演练/匹配页一致。
+struct StructuredPaperPreviewView: View {
+    var entry: PaperIndexEntry
+    var paperFile: StructuredPaperFile
+    @State private var mode: Int
+
+    init(entry: PaperIndexEntry, paperFile: StructuredPaperFile) {
+        self.entry = entry
+        self.paperFile = paperFile
+        _mode = State(initialValue: entry.kind == "answer" ? 1 : 0)
+    }
+
+    private var hasOnline: Bool { entry.url != nil }
+
+    var body: some View {
+        VStack(spacing: 0) {
+            VStack(alignment: .leading, spacing: 8) {
+                Text("\(paperFile.paper.year)年\(paperFile.paper.province)\(paperFile.paper.subject) · 本地整卷预览（共 \(paperFile.questions.count) 题\(paperFile.paper.duration > 0 ? " · 时长 \(paperFile.paper.duration) 分钟" : "")\(paperFile.paper.totalScore > 0 ? " · 满分 \(formatNumber(paperFile.paper.totalScore)) 分" : "")）")
+                    .font(.subheadline).foregroundStyle(.secondary)
+                if let note = paperFile.answerNote, !note.isEmpty {
+                    Text(note).font(.footnote).foregroundStyle(.secondary)
+                }
+                Picker("预览内容", selection: $mode) {
+                    Text("题目").tag(0)
+                    Text("答案解析").tag(1)
+                    if hasOnline { Text("原卷").tag(2) }
+                }
+                .pickerStyle(.segmented)
+            }
+            .padding()
+            if mode == 2 && hasOnline {
+                OnlinePDFView(entry: entry)
+            } else {
+                List {
+                    ForEach(paperFile.questions) { q in
+                        StructuredPreviewQuestionRow(question: q, showAnswer: mode == 1)
+                            .listRowBackground(Color.clear)
+                    }
+                }
+                .listStyle(.plain)
+                .scrollContentBackground(.hidden)
+            }
+        }
+        .background(GlassBackground())
+    }
+}
+
+struct StructuredPreviewQuestionRow: View {
+    var question: BankQuestion
+    var showAnswer: Bool
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Text("第 \(question.no) 题 · \(question.type) · \(formatNumber(question.score)) 分\(question.elective == true ? " · 选考（二选一，只计一道）" : "")")
+                .font(.subheadline).foregroundStyle(.secondary)
+            if showAnswer {
+                Text("答案：\((question.answer ?? "").isEmpty ? "见解析" : LatexRenderer.renderMixed(question.answer ?? ""))")
+                    .font(.body)
+                if let analysis = question.analysis, !analysis.isEmpty {
+                    Text(LatexRenderer.renderMixed(analysis))
+                        .font(.subheadline).foregroundStyle(.secondary)
+                } else if (question.answer ?? "").isEmpty {
+                    Text("本题暂无参考答案与解析。")
+                        .font(.subheadline).foregroundStyle(.secondary)
+                }
+                if let figure = question.figure, !figure.isEmpty {
+                    FigureSVGView(svg: figure)
+                        .clipShape(RoundedRectangle(cornerRadius: 10))
+                }
+            } else {
+                Text(LatexRenderer.renderMixed(question.stem)).font(.body)
+                if let figure = question.figure, !figure.isEmpty {
+                    FigureSVGView(svg: figure)
+                        .clipShape(RoundedRectangle(cornerRadius: 10))
+                }
+                ForEach(question.options ?? [], id: \.self) { opt in
+                    Text(LatexRenderer.renderMixed(opt)).font(.body)
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                }
+            }
+        }
+        .padding(.vertical, 6)
+    }
+}
+
+/// 两者皆无（未结构化 + 无直链）：说清原因并给可走的路——来源页免费下载、
+/// 或先用考点匹配/其他试卷，不假装能在 App 内预览。
+struct NoPreviewGuideView: View {
+    var entry: PaperIndexEntry
+
+    private var sourceURL: URL? {
+        guard let s = entry.sourceUrl, s.hasPrefix("http") else { return nil }
+        return URL(string: s)
+    }
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 14) {
+                Label("这套试卷暂时无法在 App 内预览", systemImage: "doc.text.magnifyingglass")
+                    .font(.headline)
+                Text("原因：它还没有拆成题级结构化数据（无法本地整卷预览），也没有可直达的在线 PDF 地址（无法在线打开原卷）。这不是网络问题，换网络或重试都不会出现预览。")
+                    .font(.subheadline).foregroundStyle(.secondary)
+                if let source = entry.source, !source.isEmpty {
+                    Text("来源：\(source)\(entry.credibility.map { "（\($0)）" } ?? "")")
+                        .font(.subheadline).foregroundStyle(.secondary)
+                }
+                if let note = entry.note, !note.isEmpty {
+                    Text(note).font(.footnote).foregroundStyle(.secondary)
+                }
+                if let url = sourceURL {
+                    Link(destination: url) {
+                        Label("打开来源页（免费下载原卷）", systemImage: "safari")
+                            .frame(maxWidth: .infinity, minHeight: 44)
+                    }
+                    .buttonStyle(GlassProminentButtonStyle())
+                    Text("来源页在浏览器打开；下载到的文件可在「教材」或系统「文件」中查看。")
+                        .font(.footnote).foregroundStyle(.secondary)
+                } else if let s = entry.sourceUrl, !s.isEmpty {
+                    Text("来源说明：\(s)").font(.footnote).foregroundStyle(.secondary)
+                }
+                Text("也可以先用同科目其他可预览的试卷，或在「考点匹配出题」里按考点练同类题；这套卷结构化入库后会自动变成可本地预览。")
+                    .font(.footnote).foregroundStyle(.secondary)
+                Spacer()
+            }
+            .padding()
+            .frame(maxWidth: .infinity, alignment: .leading)
+        }
+        .background(GlassBackground())
     }
 }
 

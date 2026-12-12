@@ -92,7 +92,15 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
     var query by remember { mutableStateOf("") }
     val favPapers by Store.favPapersFlow(context).collectAsState(initial = emptySet())
     var dlState by remember { mutableStateOf<Map<String, String>>(emptyMap()) }
+    var previewEntry by remember { mutableStateOf<PaperIndex?>(null) }
     val results = remember(query) { Repo.searchPapers(query) }
+
+    // 预览页（本地整卷 / 在线原卷 / 来源页引导）占满搜索区，返回回到列表（保留搜索词）
+    val preview = previewEntry
+    if (preview != null) {
+        PaperPreviewTab(preview, onBack = { previewEntry = null })
+        return
+    }
 
     Column(Modifier.fillMaxSize()) {
         OutlinedTextField(
@@ -103,7 +111,7 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
             modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp)
         )
         Text(
-            "试卷索引 ${Repo.papers.count { it.kind == "paper" }} 套（含模拟卷 ${Repo.papers.count { it.examType == "mock" && it.kind == "paper" }} 套；试卷+答案共 ${Repo.papers.size} 条），命中 ${results.size} 套，按年份倒序",
+            "试卷索引 ${Repo.papers.count { it.kind == "paper" }} 套（含模拟卷 ${Repo.papers.count { it.examType == "mock" && it.kind == "paper" }} 套；试卷+答案共 ${Repo.papers.size} 条），命中 ${results.size} 套，按年份倒序；预览无需下载：有结构化数据的本地整卷预览（题目/答案可切换），其余有直链的在线预览，可预览 ${Repo.papers.count { Repo.previewPaperByEntryId.containsKey(it.id) || it.url.isNotBlank() }}/${Repo.papers.size} 条",
             style = MaterialTheme.typography.bodySmall,
             modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
         )
@@ -125,7 +133,7 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                         )
                         if (paper.url.isBlank()) {
                             Text(
-                                "暂无直链：见模拟卷索引来源页免费下载（${paper.source}，${paper.credibility}）",
+                                if (Repo.previewPaperByEntryId.containsKey(paper.id)) "原卷无直链：点「预览整卷」本地看题（来源：${paper.source}，${paper.credibility}）" else "暂无直链：点「预览说明」看来源页免费下载（${paper.source}，${paper.credibility}）",
                                 style = MaterialTheme.typography.bodySmall
                             )
                         }
@@ -141,6 +149,18 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                             style = MaterialTheme.typography.bodySmall
                         )
                         Row(verticalAlignment = Alignment.CenterVertically) {
+                            Button(
+                                onClick = { previewEntry = paper },
+                                modifier = Modifier.height(44.dp).padding(end = 6.dp)
+                            ) {
+                                Text(
+                                    when {
+                                        Repo.previewPaperByEntryId.containsKey(paper.id) -> "预览整卷"
+                                        paper.url.isNotBlank() -> "在线预览"
+                                        else -> "预览说明"
+                                    }
+                                )
+                            }
                             Button(
                                 onClick = {
                                     val target = File(DownloadDirs.papersDir(context), paper.filename)
@@ -178,6 +198,18 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                             val ansFile = DownloadDirs.downloadedPaper(context, answer)
                             Row(verticalAlignment = Alignment.CenterVertically) {
                                 Text("答案：${answer.filename}", style = MaterialTheme.typography.bodySmall, modifier = Modifier.weight(1f))
+                                TextButton(
+                                    onClick = { previewEntry = answer },
+                                    modifier = Modifier.height(44.dp)
+                                ) {
+                                    Text(
+                                        when {
+                                            Repo.previewPaperByEntryId.containsKey(answer.id) -> "预览答案解析"
+                                            answer.url.isNotBlank() -> "在线预览答案"
+                                            else -> "预览说明"
+                                        }
+                                    )
+                                }
                                 Button(
                                     onClick = {
                                         val target = File(DownloadDirs.papersDir(context), answer.filename)
@@ -195,6 +227,174 @@ private fun PaperSearchTab(onNavigate: (String) -> Unit) {
                 }
             }
             item { Spacer(Modifier.height(24.dp)) }
+        }
+    }
+}
+
+// ---------------- 试卷预览（本地整卷 / 在线原卷 / 来源页引导） ----------------
+// 分流：有结构化数据 -> 本地整卷（离线、题目答案分离切换、题图真渲染）；
+// 无结构化有直链 -> 在线打开原卷；两者皆无 -> 明确说明 + 来源页引导，
+// 不再只显示「该试卷没有在线地址」。
+@Composable
+private fun PaperPreviewTab(entry: PaperIndex, onBack: () -> Unit) {
+    val context = LocalContext.current
+    val structured = Repo.previewPaperByEntryId[entry.id]
+    var mode by remember(entry.id) { mutableStateOf(if (entry.kind == "answer") 1 else 0) }
+    var openMsg by remember(entry.id) { mutableStateOf<String?>(null) }
+
+    fun openOnline(url: String) {
+        try {
+            context.startActivity(
+                android.content.Intent(android.content.Intent.ACTION_VIEW, Uri.parse(url))
+            )
+        } catch (e: Exception) {
+            openMsg = "没有可打开该链接的应用，可复制链接到浏览器打开：$url"
+        }
+    }
+
+    Column(Modifier.fillMaxSize()) {
+        Row(
+            Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 6.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            TextButton(onClick = onBack, modifier = Modifier.height(44.dp)) { Text("← 返回列表") }
+            Text(
+                entry.filename,
+                style = MaterialTheme.typography.titleMedium,
+                modifier = Modifier.weight(1f)
+            )
+        }
+        if (structured != null) {
+            val meta = structured.paper
+            Text(
+                "${meta.year}年${meta.province}${meta.subject} · 本地整卷预览（共 ${structured.questions.size} 题" +
+                    (if (meta.duration > 0) " · 时长 ${meta.duration} 分钟" else "") +
+                    (if (meta.totalScore > 0) " · 满分 ${"%g".format(meta.totalScore)} 分" else "") + "）",
+                style = MaterialTheme.typography.bodySmall,
+                modifier = Modifier.padding(horizontal = 16.dp, vertical = 2.dp)
+            )
+            structured.answerNote?.takeIf { it.isNotBlank() }?.let { note ->
+                Text(
+                    note,
+                    style = MaterialTheme.typography.bodySmall,
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 2.dp)
+                )
+            }
+            Row(Modifier.padding(horizontal = 12.dp, vertical = 6.dp)) {
+                listOf("题目", "答案解析").forEachIndexed { i, label ->
+                    Button(
+                        onClick = { mode = i },
+                        modifier = Modifier.padding(end = 6.dp).height(44.dp)
+                    ) { Text(if (mode == i) "● $label" else label) }
+                }
+                if (entry.url.isNotBlank()) {
+                    TextButton(
+                        onClick = { openOnline(entry.url) },
+                        modifier = Modifier.height(44.dp)
+                    ) { Text("在线打开原卷") }
+                }
+            }
+            if (openMsg != null) {
+                Text(openMsg ?: "", style = MaterialTheme.typography.bodySmall,
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp))
+            }
+            LazyColumn(Modifier.weight(1f)) {
+                items(structured.questions, key = { it.id }) { q ->
+                    Card(
+                        Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 5.dp),
+                        colors = glassCardColors(),
+                        border = glassCardBorder()
+                    ) {
+                        Column(Modifier.padding(12.dp)) {
+                            Text(
+                                "第 ${q.no} 题 · ${q.type} · ${"%g".format(q.score)} 分" +
+                                    if (q.elective) " · 选考（二选一，只计一道）" else "",
+                                style = MaterialTheme.typography.labelLarge,
+                                color = MaterialTheme.colorScheme.primary
+                            )
+                            if (mode == 1) {
+                                LatexText(
+                                    "答案：${q.answer.ifBlank { "见解析" }}",
+                                    style = MaterialTheme.typography.bodyLarge
+                                )
+                                if (q.analysis.isNotBlank()) {
+                                    LatexText(q.analysis, style = MaterialTheme.typography.bodyMedium)
+                                } else if (q.answer.isBlank()) {
+                                    Text("本题暂无参考答案与解析。",
+                                        style = MaterialTheme.typography.bodyMedium)
+                                }
+                                if (q.figure.isNotBlank()) FigureSvgView(q.figure)
+                            } else {
+                                LatexText(q.stem, style = MaterialTheme.typography.bodyLarge)
+                                if (q.figure.isNotBlank()) FigureSvgView(q.figure)
+                                q.options.forEach { opt ->
+                                    LatexText(opt, style = MaterialTheme.typography.bodyMedium)
+                                }
+                            }
+                        }
+                    }
+                }
+                item { Spacer(Modifier.height(24.dp)) }
+            }
+        } else if (entry.url.isNotBlank()) {
+            Column(Modifier.padding(16.dp)) {
+                Text("这套试卷暂无本地结构化数据，可在线打开原卷 PDF 预览，无需先下载到 App。",
+                    style = MaterialTheme.typography.bodyMedium)
+                Spacer(Modifier.height(10.dp))
+                Button(
+                    onClick = { openOnline(entry.url) },
+                    modifier = Modifier.height(48.dp)
+                ) { Text("在线预览原卷") }
+                Text("将在浏览器或 PDF 应用中打开；也可以返回列表点「下载」存到本地后预览。",
+                    style = MaterialTheme.typography.bodySmall,
+                    modifier = Modifier.padding(top = 8.dp))
+                if (openMsg != null) {
+                    Text(openMsg ?: "", style = MaterialTheme.typography.bodySmall,
+                        modifier = Modifier.padding(top = 8.dp))
+                }
+            }
+        } else {
+            Column(Modifier.padding(16.dp)) {
+                Text("这套试卷暂时无法在 App 内预览",
+                    style = MaterialTheme.typography.titleMedium)
+                Spacer(Modifier.height(8.dp))
+                Text(
+                    "原因：它还没有拆成题级结构化数据（无法本地整卷预览），也没有可直达的在线 PDF 地址（无法在线打开原卷）。这不是网络问题，换网络或重试都不会出现预览。",
+                    style = MaterialTheme.typography.bodyMedium
+                )
+                if (entry.source.isNotBlank()) {
+                    Text("来源：${entry.source}（${entry.credibility}）",
+                        style = MaterialTheme.typography.bodySmall,
+                        modifier = Modifier.padding(top = 8.dp))
+                }
+                if (entry.note.isNotBlank()) {
+                    Text(entry.note, style = MaterialTheme.typography.bodySmall,
+                        modifier = Modifier.padding(top = 8.dp))
+                }
+                if (entry.sourceUrl.startsWith("http")) {
+                    Spacer(Modifier.height(10.dp))
+                    Button(
+                        onClick = { openOnline(entry.sourceUrl) },
+                        modifier = Modifier.height(48.dp)
+                    ) { Text("打开来源页（免费下载原卷）") }
+                    Text("来源页在浏览器打开；下载到的文件可在系统文件管理中查看。",
+                        style = MaterialTheme.typography.bodySmall,
+                        modifier = Modifier.padding(top = 8.dp))
+                } else if (entry.sourceUrl.isNotBlank()) {
+                    Text("来源说明：${entry.sourceUrl}",
+                        style = MaterialTheme.typography.bodySmall,
+                        modifier = Modifier.padding(top = 8.dp))
+                }
+                Text(
+                    "也可以先用同科目其他可预览的试卷，或在「考点匹配」里按考点练同类题；这套卷结构化入库后会自动变成可本地预览。",
+                    style = MaterialTheme.typography.bodySmall,
+                    modifier = Modifier.padding(top = 8.dp)
+                )
+                if (openMsg != null) {
+                    Text(openMsg ?: "", style = MaterialTheme.typography.bodySmall,
+                        modifier = Modifier.padding(top = 8.dp))
+                }
+            }
         }
     }
 }
@@ -225,7 +425,7 @@ private fun ExamListTab(onNavigate: (String) -> Unit) {
             ) {
                 Column(Modifier.padding(12.dp)) {
                     Text("${p.year}年 ${p.province} ${p.subject}", style = MaterialTheme.typography.titleMedium)
-                    Text("${p.count} 题 · ${p.duration} 分钟 · 满分 ${p.totalScore} · 客观 ${p.objective} / 主观 ${p.subjective}", style = MaterialTheme.typography.bodySmall)
+                    Text("${p.count} 题 · ${p.duration} 分钟 · 满分 ${"%g".format(p.totalScore)} · 客观 ${p.objective} / 主观 ${p.subjective}", style = MaterialTheme.typography.bodySmall)
                     if (p.answerNote.isNotBlank()) Text(p.answerNote, style = MaterialTheme.typography.bodySmall)
                     Spacer(Modifier.height(6.dp))
                     Button(onClick = { onNavigate("exam/${p.id}") }, modifier = Modifier.height(44.dp)) { Text("开始演练") }
@@ -283,14 +483,14 @@ fun ExamScreen(paperId: String) {
         val ss = remaining % 60
         Text(
             if (!started) "考试时长 ${paper.paper.duration} 分钟，点开始后倒计时"
-            else if (submitted) "已交卷：客观题 $correctCount / ${objective.size} 正确，客观得分 ${"%g".format(objectiveScore)} / ${paper.paper.totalScore} 分（主观题请对照答案自评）"
+            else if (submitted) "已交卷：客观题 $correctCount / ${objective.size} 正确，客观得分 ${"%g".format(objectiveScore)} / ${"%g".format(paper.paper.totalScore)} 分（主观题请对照答案自评）"
             else "剩余时间 %02d:%02d".format(mm, ss),
             style = MaterialTheme.typography.bodyMedium,
             modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
         )
         if (hasElective) {
             Text(
-                "选考题（二选一）：只计其中一道（取较高分），满分按 ${paper.paper.totalScore} 分计。",
+                "选考题（二选一）：只计其中一道（取较高分），满分按 ${"%g".format(paper.paper.totalScore)} 分计。",
                 style = MaterialTheme.typography.bodySmall,
                 modifier = Modifier.padding(horizontal = 16.dp, vertical = 2.dp)
             )

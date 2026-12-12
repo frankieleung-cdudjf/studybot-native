@@ -52,13 +52,19 @@ struct MockSubjectCount: Decodable {
 }
 
 enum MockMatching {
-    /// 按 mock-papers/index.json 的索引加载已结构化的模拟卷（仅随包内置的文件能读到）。
-    static func loadMockPapers() -> [StructuredPaperFile] {
+    /// mock-papers/index.json 的全部索引条目（预览映射要用 paperFile/answerFile
+    /// 的 filename 与 sourceUrl 把 papers-index 条目对到结构化套卷）。
+    static func loadMockIndexEntries() -> [MockPaperIndexEntry] {
         guard let url = Bundle.main.url(forResource: "index", withExtension: "json", subdirectory: "mock-papers"),
               let data = try? Data(contentsOf: url),
               let index = try? JSONDecoder().decode(MockPaperIndex.self, from: data) else { return [] }
+        return index.papers
+    }
+
+    /// 按 mock-papers/index.json 的索引加载已结构化的模拟卷（仅随包内置的文件能读到）。
+    static func loadMockPapers() -> [StructuredPaperFile] {
         var out: [StructuredPaperFile] = []
-        for entry in index.papers {
+        for entry in loadMockIndexEntries() {
             guard let file = entry.structuredFile else { continue }
             let name = (file as NSString).deletingPathExtension
             guard let paperURL = Bundle.main.url(forResource: name, withExtension: "json", subdirectory: "mock-papers"),

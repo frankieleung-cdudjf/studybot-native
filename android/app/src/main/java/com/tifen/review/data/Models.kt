@@ -1,7 +1,15 @@
 package com.tifen.review.data
 
+import kotlinx.serialization.KSerializer
 import kotlinx.serialization.Serializable
+import kotlinx.serialization.descriptors.PrimitiveKind
+import kotlinx.serialization.descriptors.PrimitiveSerialDescriptor
+import kotlinx.serialization.descriptors.SerialDescriptor
+import kotlinx.serialization.encoding.Decoder
+import kotlinx.serialization.encoding.Encoder
+import kotlinx.serialization.json.JsonDecoder
 import kotlinx.serialization.json.JsonElement
+import kotlinx.serialization.json.JsonPrimitive
 
 // ---------- 复习目录：review-catalog.json ----------
 @Serializable
@@ -163,12 +171,27 @@ data class StructuredPaperMeta(
     val province: String = "",
     val subject: String = "",
     val duration: Int = 0,
-    val totalScore: Int = 0
+    // 满分可能是 47.5 这类小数（英语专题套）：用 Int 会让整套/整个 mock 索引解码失败被静默丢弃
+    val totalScore: Double = 0.0
 )
+
+/** 题号容错：部分模拟卷批次把 no 写成字符串（"1"），严格 Int 解码会毁掉整套卷。 */
+object FlexibleIntSerializer : KSerializer<Int> {
+    override val descriptor: SerialDescriptor =
+        PrimitiveSerialDescriptor("FlexibleInt", PrimitiveKind.INT)
+    override fun serialize(encoder: Encoder, value: Int) = encoder.encodeInt(value)
+    override fun deserialize(decoder: Decoder): Int {
+        val input = decoder as? JsonDecoder ?: return decoder.decodeInt()
+        val el = input.decodeJsonElement()
+        val prim = el as? JsonPrimitive ?: return 0
+        return prim.content.toIntOrNull() ?: prim.content.toDoubleOrNull()?.toInt() ?: 0
+    }
+}
 
 @Serializable
 data class StructuredQuestion(
     val id: String,
+    @Serializable(with = FlexibleIntSerializer::class)
     val no: Int = 0,
     val paperId: String = "",
     val province: String = "",
@@ -193,7 +216,8 @@ data class StructuredQuestion(
 @Serializable
 data class StructuredPaper(
     val paper: StructuredPaperMeta,
-    val questions: List<StructuredQuestion> = emptyList()
+    val questions: List<StructuredQuestion> = emptyList(),
+    val answerNote: String? = null
 )
 
 @Serializable
@@ -203,12 +227,14 @@ data class StructuredIndexEntry(
     val province: String = "",
     val subject: String = "",
     val duration: Int = 0,
-    val totalScore: Int = 0,
+    val totalScore: Double = 0.0,
     val count: Int = 0,
     val objective: Int = 0,
     val subjective: Int = 0,
     val file: String = "",
-    val answerNote: String = ""
+    val answerNote: String = "",
+    // 该套真题在 papers-index.json 中的条目 id（试卷/答案），预览映射用
+    val paperIndexIds: List<String> = emptyList()
 )
 
 @Serializable
@@ -235,7 +261,7 @@ data class MockIndexEntry(
     val subject: String = "",
     val examType: String = "",
     val duration: Int? = null,
-    val totalScore: Int? = null,
+    val totalScore: Double? = null,
     val questionCount: Int = 0,
     val structuredFile: String? = null,
     val note: String = "",

@@ -234,6 +234,42 @@ struct BankQuestion: Decodable, Identifiable, Hashable {
     var figure: String?
 }
 
+extension BankQuestion {
+    private enum CodingKeys: String, CodingKey {
+        case id, no, type, stem, options, answer, analysis, score, tags
+        case checkpointTags, elective, electiveNote, paperId, subject, chapter, figure
+    }
+
+    /// 容错解码：部分模拟卷批次把题号写成字符串（"1"），严格 Int 解码会让整套卷
+    /// 被 try? 静默丢弃（预览/匹配都找不到）。题号接受 Int 或数字字符串，
+    /// 解析不出时按 0 处理，不因单题字段类型毁掉整套。
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        id = try c.decode(String.self, forKey: .id)
+        if let n = try? c.decode(Int.self, forKey: .no) {
+            no = n
+        } else if let s = try? c.decode(String.self, forKey: .no) {
+            no = Int(s) ?? 0
+        } else {
+            no = 0
+        }
+        type = try c.decode(String.self, forKey: .type)
+        stem = try c.decode(String.self, forKey: .stem)
+        options = try c.decodeIfPresent([String].self, forKey: .options)
+        answer = try c.decodeIfPresent(String.self, forKey: .answer)
+        analysis = try c.decodeIfPresent(String.self, forKey: .analysis)
+        score = try c.decodeIfPresent(Double.self, forKey: .score) ?? 0
+        tags = try c.decodeIfPresent([String].self, forKey: .tags)
+        checkpointTags = try c.decodeIfPresent([String].self, forKey: .checkpointTags)
+        elective = try c.decodeIfPresent(Bool.self, forKey: .elective)
+        electiveNote = try c.decodeIfPresent(String.self, forKey: .electiveNote)
+        paperId = try c.decodeIfPresent(String.self, forKey: .paperId)
+        subject = try c.decodeIfPresent(String.self, forKey: .subject)
+        chapter = try c.decodeIfPresent(String.self, forKey: .chapter)
+        figure = try c.decodeIfPresent(String.self, forKey: .figure)
+    }
+}
+
 // MARK: - 向量题库 questions/vector-bank.json（道数以文件实测为准、界面动态计数，顶层数组）
 
 struct VectorQuestion: Decodable, Identifiable, Hashable {
