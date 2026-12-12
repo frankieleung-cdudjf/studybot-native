@@ -393,7 +393,7 @@ object True3DMath {
     /** 洛伦兹力圆周运动：质子 r = mv/qB（cm），与复合场同口径。 */
     fun lorentzRadiusCm(v5: Double, B: Double): Double = protonRadiusCm(v5, B)
 
-    /** 凹透镜成像（f 取负值）：v = uf/(u−f)，m = |v|/u，恒为正立缩小虚像。 */
+    /** 凹透镜成像（f 取负值；带符号约定：m = +|v|/u，正立为正）：v = uf/(u−f)，恒为正立缩小虚像。 */
     data class ConcaveResult(val v: Double, val m: Double)
     fun concaveImage(fAbs: Double, u: Double): ConcaveResult {
         val v = u * (-fAbs) / (u + fAbs)
@@ -460,11 +460,12 @@ object True3DMath {
     fun acEff(Em: Double): Double = Em / sqrt(2.0)
     data class PowerResult(val P: Double, val I: Double)
     fun power(U: Double, R: Double): PowerResult = if (R > 0) PowerResult(U * U / R, U / R) else PowerResult(0.0, 0.0)
+    /** 凸透镜成像（带符号约定：u、v 取正值距离；m = −v/u，倒立为负、正立为正）：v = uf/(u−f)（u>f 时为实像）。 */
     data class ConvexResult(val v: Double, val m: Double)
     fun convexImage(f: Double, u: Double): ConvexResult {
         if (u == f) return ConvexResult(Double.POSITIVE_INFINITY, 0.0)
         val v = u * f / (u - f)
-        return ConvexResult(v, v / u)
+        return ConvexResult(v, -v / u)
     }
     fun photoEk(nu14: Double, wEv: Double): Double = nu14 * 1e14 * 4.136e-15 - wEv
     fun decayN(N0: Double, t: Double, tHalf: Double): Double =

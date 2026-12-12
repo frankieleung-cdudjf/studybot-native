@@ -131,7 +131,7 @@ enum True3D {
     /// 洛伦兹力圆周运动：质子 r = mv/qB（cm），T = 2πm/qB（ns），与复合场同口径
     static func lorentzRadiusCm(v5: Double, B: Double) -> Double { protonRadiusCm(v5: v5, B: B) }
 
-    /// 凹透镜成像（f 取负值）：v = uf/(u−f)，|v| = u|f|/(u+|f|)，恒为正立缩小虚像
+    /// 凹透镜成像（f 取负值；带符号约定：m = +|v|/u，正立为正）：v = uf/(u−f)，|v| = u|f|/(u+|f|)，恒为正立缩小虚像
     static func concaveImage(fAbs: Double, u: Double) -> (v: Double, m: Double) {
         let v = u * (-fAbs) / (u + fAbs)
         return (v, abs(v) / u)
@@ -226,11 +226,11 @@ enum True3D {
     static func power(U: Double, R: Double) -> (P: Double, I: Double) {
         R > 0 ? (U * U / R, U / R) : (0, 0)
     }
-    /// 凸透镜成像：v = uf/(u−f)（u>f 时为实像），m = v/u
+    /// 凸透镜成像（带符号约定：u、v 取正值距离；m = −v/u，倒立为负、正立为正）：v = uf/(u−f)（u>f 时为实像）
     static func convexImage(f: Double, u: Double) -> (v: Double, m: Double) {
         guard u != f else { return (Double.infinity, 0) }
         let v = u * f / (u - f)
-        return (v, v / u)
+        return (v, -v / u)
     }
     /// 光电效应：E_k = hν − W₀（ν 以 ×10¹⁴ Hz 计，h = 4.136×10⁻¹⁵ eV·s）
     static func photoEk(nu14: Double, W_eV: Double) -> Double { nu14 * 1e14 * 4.136e-15 - W_eV }
