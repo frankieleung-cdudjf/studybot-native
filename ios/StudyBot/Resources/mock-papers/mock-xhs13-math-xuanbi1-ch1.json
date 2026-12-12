@@ -1,0 +1,586 @@
+{
+ "paper": {
+  "id": "mock-xhs13-math-xuanbi1-ch1",
+  "province": "全国",
+  "subject": "数学",
+  "year": 2025,
+  "duration": 120,
+  "totalScore": 150,
+  "title": "第一章 空间向量与立体几何（基础巩固卷）",
+  "answerNote": "图片f035-f040为试卷6页（f034为遮挡首页、f035为干净首页），无答案；全部自制参考答案并逐题独立复算，解析以「（自制参考答案）」开头。卷面单选8题、多选3题、填空3题、解答5题（13/15/15/17/17分），合计150分。卷首标考试时间120分钟，考卷信息又写限时150分钟，两处不一致，duration按卷首120分钟入库并在此明示。year按2025入库，province按全国。入库19题全，跳过0题。第3题B选项原卷印作“m=4，m=28”，按原样转录并在解析中注明笔误。第13、14、15、16、18、19题图已转述入题干并带重绘figureSvg。向量法只用坐标、数量积与投影，法向量均设坐标列方程组求解。"
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS13-MATH-XUANBI1-CH1-01",
+   "paperId": "mock-xhs13-math-xuanbi1-ch1",
+   "no": 1,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2025高一上·全国·专题练习）在空间直角坐标系中，点P(3，4，5)关于yOz平面的对称点的坐标为（　）",
+   "options": [
+    "A. (-3，4，5)",
+    "B. (-3，-4，5)",
+    "C. (3，-4，-5)",
+    "D. (-3，4，-5)"
+   ],
+   "answer": "A",
+   "analysis": "（自制参考答案）关于yOz平面对称时横坐标变号，纵、竖坐标不变，得(-3，4，5)。故选A。",
+   "tags": [
+    "选必一第一章·空间向量基础",
+    "空间直角坐标系与点的坐标",
+    "空间向量的坐标运算",
+    "点关于坐标平面对称"
+   ],
+   "checkpointTags": [
+    "空间直角坐标系与点的坐标",
+    "空间向量的坐标运算"
+   ],
+   "source": "第一章空间向量与立体几何（基础巩固卷）第1题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-XUANBI1-CH1-02",
+   "paperId": "mock-xhs13-math-xuanbi1-ch1",
+   "no": 2,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（24-25高二·全国·课后作业）空间直角坐标中A(1，2，3)，B(-1，0，5)，C(3，0，4)，D(4，1，3)，则直线AB与CD的位置关系是（　）",
+   "options": [
+    "A. 平行",
+    "B. 垂直",
+    "C. 相交但不垂直",
+    "D. 无法确定"
+   ],
+   "answer": "A",
+   "analysis": "（自制参考答案）向量AB=(-2，-2，2)，向量CD=(1，1，-1)=(-1/2)向量AB，方向向量共线且两直线不重合，故AB//CD。故选A。",
+   "tags": [
+    "选必一第一章·空间向量基础",
+    "用向量证明线线、线面、面面平行",
+    "空间向量的坐标运算",
+    "方向向量与法向量",
+    "方向向量平行"
+   ],
+   "checkpointTags": [
+    "用向量证明线线、线面、面面平行",
+    "空间向量的坐标运算",
+    "方向向量与法向量"
+   ],
+   "source": "第一章空间向量与立体几何（基础巩固卷）第2题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-XUANBI1-CH1-03",
+   "paperId": "mock-xhs13-math-xuanbi1-ch1",
+   "no": 3,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（24-25高二上·山东济南·阶段练习）已知向量a=(3，6，7)，向量b=(4，m，n)分别是直线l1，l2的方向向量，若l1//l2，则（　）",
+   "options": [
+    "A. m=8，n=28",
+    "B. m=4，m=28",
+    "C. m=8，n=28/3",
+    "D. m=4，n=28/3"
+   ],
+   "answer": "C",
+   "analysis": "（自制参考答案）l1//l2得向量b=(4/3)向量a，故m=6·(4/3)=8，n=7·(4/3)=28/3。故选C。（B选项按原卷印刷转录，第二个m应为n的笔误，不影响判选。）",
+   "tags": [
+    "选必一第一章·空间向量基础",
+    "共线向量定理与共面向量定理",
+    "空间向量的坐标运算",
+    "方向向量共线求参数"
+   ],
+   "checkpointTags": [
+    "共线向量定理与共面向量定理",
+    "空间向量的坐标运算"
+   ],
+   "source": "第一章空间向量与立体几何（基础巩固卷）第3题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-XUANBI1-CH1-04",
+   "paperId": "mock-xhs13-math-xuanbi1-ch1",
+   "no": 4,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（24-25高二·全国·课后作业）若正方体ABCD-A1B1C1D1中，化简下列各式的结果为向量AC1的是（　）",
+   "options": [
+    "A. 向量AA1+向量A1B1+向量B1D",
+    "B. 向量AB+向量B1C1+向量DD1",
+    "C. 向量AB+向量BB1+向量B1D1",
+    "D. 向量AB1+向量CC1"
+   ],
+   "answer": "B",
+   "analysis": "（自制参考答案）记向量AB、向量AD、向量AA1为三条棱方向向量，向量AC1=向量AB+向量AD+向量AA1。B中向量B1C1=向量AD，向量DD1=向量AA1，和为向量AC1。其余：A和为向量AD，C和为向量AD+向量AA1，D和为向量AB+2向量AA1。故选B。",
+   "tags": [
+    "选必一第一章·空间向量基础",
+    "空间向量的概念与线性运算",
+    "空间向量基本定理与基底",
+    "向量加法化简",
+    "正方体"
+   ],
+   "checkpointTags": [
+    "空间向量的概念与线性运算",
+    "空间向量基本定理与基底"
+   ],
+   "source": "第一章空间向量与立体几何（基础巩固卷）第4题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-XUANBI1-CH1-05",
+   "paperId": "mock-xhs13-math-xuanbi1-ch1",
+   "no": 5,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（24-25高二下·福建莆田·期末）已知向量AB=(1，m，-3)，向量AC=(-3，6，9)，若A，B，C三点共线，则m=（　）",
+   "options": [
+    "A. -3",
+    "B. -2",
+    "C. 2",
+    "D. 3"
+   ],
+   "answer": "B",
+   "analysis": "（自制参考答案）三点共线得向量AC=-3向量AB，即(-3，6，9)=(-3，-3m，9)，m=-2。故选B。",
+   "tags": [
+    "选必一第一章·空间向量基础",
+    "共线向量定理与共面向量定理",
+    "空间向量的坐标运算",
+    "三点共线求参数"
+   ],
+   "checkpointTags": [
+    "共线向量定理与共面向量定理",
+    "空间向量的坐标运算"
+   ],
+   "source": "第一章空间向量与立体几何（基础巩固卷）第5题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-XUANBI1-CH1-06",
+   "paperId": "mock-xhs13-math-xuanbi1-ch1",
+   "no": 6,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（24-25高二下·福建莆田·期末）若点P∈平面ABC，且对空间内任意一点O满足向量OP=(1/4)向量OA+λ向量OB+(1/8)向量OC，则λ的值是（　）",
+   "options": [
+    "A. -5/8",
+    "B. -3/8",
+    "C. 3/8",
+    "D. 5/8"
+   ],
+   "answer": "D",
+   "analysis": "（自制参考答案）P在平面ABC内当且仅当系数和为1：1/4+λ+1/8=1，λ=5/8。故选D。",
+   "tags": [
+    "选必一第一章·空间向量基础",
+    "共线向量定理与共面向量定理",
+    "空间向量基本定理与基底",
+    "四点共面系数和"
+   ],
+   "checkpointTags": [
+    "共线向量定理与共面向量定理",
+    "空间向量基本定理与基底"
+   ],
+   "source": "第一章空间向量与立体几何（基础巩固卷）第6题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-XUANBI1-CH1-07",
+   "paperId": "mock-xhs13-math-xuanbi1-ch1",
+   "no": 7,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（24-25高二·全国·课后作业）已知O为坐标原点，向量OA=(1，2，3)，向量OB=(2，1，2)，向量OP=(1，1，2)，点Q在直线OP上运动，则当向量QA·向量QB取得最小值时，点Q的坐标为（　）",
+   "options": [
+    "A. (1/2，3/4，1/3)",
+    "B. (1/2，2/3，3/4)",
+    "C. (4/3，4/3，8/3)",
+    "D. (4/3，4/3，7/3)"
+   ],
+   "answer": "C",
+   "analysis": "（自制参考答案）设Q=t(1，1，2)。向量QA·向量QB=向量OA·向量OB-t(1，1，2)·(向量OA+向量OB)+t^2|(1，1，2)|^2=10-16t+6t^2=6(t-4/3)^2-2/3，t=4/3时最小，Q=(4/3，4/3，8/3)。故选C。",
+   "tags": [
+    "选必一第一章·空间向量基础",
+    "空间向量的数量积",
+    "数量积的坐标表示与夹角、距离",
+    "动点数量积最小值",
+    "二次函数配方"
+   ],
+   "checkpointTags": [
+    "空间向量的数量积",
+    "数量积的坐标表示与夹角、距离"
+   ],
+   "source": "第一章空间向量与立体几何（基础巩固卷）第7题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-XUANBI1-CH1-08",
+   "paperId": "mock-xhs13-math-xuanbi1-ch1",
+   "no": 8,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "（2025·全国·模拟预测）已知正方体ABCD-A′B′C′D′的棱长为2，点E在线段BC′上，若直线A′E与C′D所成角的余弦值为√3/6，则A′E=（　）",
+   "options": [
+    "A. √6",
+    "B. 3√2/2",
+    "C. 3",
+    "D. 2√2"
+   ],
+   "answer": "A",
+   "analysis": "（自制参考答案）建系A(0，0，0)，B(2，0，0)，C(2，2，0)，D(0，2，0)，A′(0，0，2)，C′(2，2，2)。设E=B+t(C′-B)=(2，2t，2t)，0≤t≤1。向量A′E=(2，2t，2t-2)，直线C′D方向向量可取(1，0，1)。夹角余弦=|2t|/(√2·|向量A′E|)=√3/6，平方整理得2t^2+t-1=0，t=1/2（t=-1舍去）。|向量A′E|^2=4+1+1=6，A′E=√6。故选A。",
+   "tags": [
+    "选必一第一章·空间向量求角",
+    "异面直线所成的角",
+    "数量积的坐标表示与夹角、距离",
+    "方向向量与法向量",
+    "异面直线夹角",
+    "正方体动点"
+   ],
+   "checkpointTags": [
+    "异面直线所成的角",
+    "数量积的坐标表示与夹角、距离",
+    "方向向量与法向量"
+   ],
+   "source": "第一章空间向量与立体几何（基础巩固卷）第8题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-XUANBI1-CH1-09",
+   "paperId": "mock-xhs13-math-xuanbi1-ch1",
+   "no": 9,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 6,
+   "stem": "（24-25高二上·全国·单元测试）若A，B，C，D为空间不同的四点，则下列各式为零向量的是（　）①向量AB+2向量BC+2向量CD+向量DC；②2向量AB+2向量BC+3向量CD+3向量DA+向量AC；③向量AB+向量CA+向量BD；④向量AB-向量CB+向量CD-向量AD。",
+   "options": [
+    "A. ①",
+    "B. ②",
+    "C. ③",
+    "D. ④"
+   ],
+   "answer": "BD",
+   "analysis": "（自制参考答案）用位置向量展开：①=向量D+向量C-向量A-向量B（以任意原点计），不恒为零；②各项系数抵消，为零向量；③=向量D-向量C，不为零；④展开后各项抵消，为零向量。故选BD。",
+   "tags": [
+    "选必一第一章·空间向量基础",
+    "空间向量的概念与线性运算",
+    "空间向量运算的综合",
+    "向量线性运算化简"
+   ],
+   "checkpointTags": [
+    "空间向量的概念与线性运算",
+    "空间向量运算的综合"
+   ],
+   "source": "第一章空间向量与立体几何（基础巩固卷）第9题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-XUANBI1-CH1-10",
+   "paperId": "mock-xhs13-math-xuanbi1-ch1",
+   "no": 10,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 6,
+   "stem": "（24-25高二·全国·课后作业）下列命题中是假命题的为（　）",
+   "options": [
+    "A. 若向量p=x向量a+y向量b，则向量p与向量a，向量b共面",
+    "B. 若向量p与向量a，向量b共面，则向量p=x向量a+y向量b",
+    "C. 若向量MP=x向量MA+y向量MB，则P，M，A，B四点共面",
+    "D. 若P，M，A，B四点共面，则向量MP=x向量MA+y向量MB"
+   ],
+   "answer": "BD",
+   "analysis": "（自制参考答案）A、C为共面向量定理的直接结论，真。B：向量a，向量b共线而向量p与之不共线时，向量p不能由向量a，向量b线性表示，假。D：M，A，B共线而P不在该直线上时，向量MP不能由向量MA，向量MB表示，假。故选BD。",
+   "tags": [
+    "选必一第一章·空间向量基础",
+    "共线向量定理与共面向量定理",
+    "空间向量基本定理与基底",
+    "共面向量定理条件",
+    "命题真假"
+   ],
+   "checkpointTags": [
+    "共线向量定理与共面向量定理",
+    "空间向量基本定理与基底"
+   ],
+   "source": "第一章空间向量与立体几何（基础巩固卷）第10题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-XUANBI1-CH1-11",
+   "paperId": "mock-xhs13-math-xuanbi1-ch1",
+   "no": 11,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 6,
+   "stem": "（24-25高二·全国·单元测试）将正方形ABCD沿对角线BD折成直二面角A-BD-C，则下列结论正确的是（　）",
+   "options": [
+    "A. AC⊥BD",
+    "B. △ACD是等边三角形",
+    "C. AB与平面BCD所成的角为90°",
+    "D. AB与CD所成的角为30°"
+   ],
+   "answer": "AB",
+   "analysis": "（自制参考答案）设正方形边长为√2，BD中点为O，建系B(-1，0，0)，D(1，0，0)，A(0，1，0)，C(0，0，1)（OA⊥BD，OC⊥BD且OA⊥OC对应直二面角）。向量AC=(0，-1，1)与向量BD=(2，0，0)数量积为0，A正确。AC=CD=AD=√2，B正确。AB方向向量(-1，-1，0)不与平面BCD垂直，C错误。向量AB与向量CD=(1，0,-1)夹角余弦绝对值为1/2，所成角60°，D错误。故选AB。",
+   "tags": [
+    "选必一第一章·空间向量基础",
+    "二面角的向量求法",
+    "用向量证明线线、线面、面面垂直",
+    "异面直线所成的角",
+    "折叠问题",
+    "直二面角",
+    "坐标法"
+   ],
+   "checkpointTags": [
+    "二面角的向量求法",
+    "用向量证明线线、线面、面面垂直",
+    "异面直线所成的角"
+   ],
+   "source": "第一章空间向量与立体几何（基础巩固卷）第11题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-XUANBI1-CH1-12",
+   "paperId": "mock-xhs13-math-xuanbi1-ch1",
+   "no": 12,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "（24-25高一·全国·课后作业）设异面直线l1，l2的方向向量分别为向量a=(-1，1，0)，向量b=(1，0，-1)，则异面直线l1，l2所成角的大小为______。",
+   "options": [],
+   "answer": "π/3",
+   "analysis": "（自制参考答案）cosθ=|向量a·向量b|/(|向量a||向量b|)=|-1|/(√2·√2)=1/2，θ∈[0，π/2]，故θ=π/3。",
+   "tags": [
+    "选必一第一章·空间向量求角",
+    "异面直线所成的角",
+    "数量积求夹角与模",
+    "方向向量夹角"
+   ],
+   "checkpointTags": [
+    "异面直线所成的角",
+    "数量积求夹角与模"
+   ],
+   "source": "第一章空间向量与立体几何（基础巩固卷）第12题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-XUANBI1-CH1-13",
+   "paperId": "mock-xhs13-math-xuanbi1-ch1",
+   "no": 13,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "（24-25高二·全国·课后作业）如图，底面ABCD是矩形，PA⊥底面ABCD，E是PC的中点。已知AB=2，AD=2√2，PA=2。则异面直线BC与AE所成的角的大小为______。（图示：P在A正上方，底面矩形ABCD，E为PC中点，虚线为PA、AB、AD、AE）",
+   "options": [],
+   "answer": "π/4",
+   "analysis": "（自制参考答案）建系A(0，0，0)，B(2，0，0)，D(0，2√2，0)，C(2，2√2，0)，P(0，0，2)，E(1，√2，1)。向量BC=(0，2√2，0)，向量AE=(1，√2，1)，数量积=4，模分别为2√2与2，夹角余弦=4/(4√2)=√2/2，所成角为π/4。",
+   "tags": [
+    "选必一第一章·空间向量求角",
+    "异面直线所成的角",
+    "空间向量的坐标运算",
+    "数量积的坐标表示与夹角、距离",
+    "建系求异面直线角"
+   ],
+   "checkpointTags": [
+    "异面直线所成的角",
+    "空间向量的坐标运算",
+    "数量积的坐标表示与夹角、距离"
+   ],
+   "source": "第一章空间向量与立体几何（基础巩固卷）第13题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><line class=\"ln\" x1=\"120\" y1=\"40\" x2=\"45\" y2=\"200\"/><line class=\"ln\" x1=\"120\" y1=\"40\" x2=\"215\" y2=\"200\"/><line class=\"ln\" x1=\"120\" y1=\"40\" x2=\"290\" y2=\"150\"/><line class=\"ln\" x1=\"45\" y1=\"200\" x2=\"215\" y2=\"200\"/><line class=\"ln\" x1=\"215\" y1=\"200\" x2=\"290\" y2=\"150\"/><line class=\"ds\" x1=\"120\" y1=\"40\" x2=\"120\" y2=\"150\"/><line class=\"ds\" x1=\"120\" y1=\"150\" x2=\"45\" y2=\"200\"/><line class=\"ds\" x1=\"120\" y1=\"150\" x2=\"290\" y2=\"150\"/><line class=\"ds\" x1=\"120\" y1=\"150\" x2=\"168\" y2=\"120\"/><circle class=\"pt\" cx=\"120\" cy=\"40\" r=\"2.4\"/><text x=\"116\" y=\"32\">P</text><circle class=\"pt\" cx=\"120\" cy=\"150\" r=\"2.4\"/><text x=\"102\" y=\"155\">A</text><circle class=\"pt\" cx=\"45\" cy=\"200\" r=\"2.4\"/><text x=\"29\" y=\"205\">B</text><circle class=\"pt\" cx=\"215\" cy=\"200\" r=\"2.4\"/><text x=\"211\" y=\"218\">C</text><circle class=\"pt\" cx=\"290\" cy=\"150\" r=\"2.4\"/><text x=\"297\" y=\"155\">D</text><circle class=\"pt\" cx=\"168\" cy=\"120\" r=\"2.4\"/><text x=\"175\" y=\"125\">E</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><line class=\"ln\" x1=\"120\" y1=\"40\" x2=\"45\" y2=\"200\"/><line class=\"ln\" x1=\"120\" y1=\"40\" x2=\"215\" y2=\"200\"/><line class=\"ln\" x1=\"120\" y1=\"40\" x2=\"290\" y2=\"150\"/><line class=\"ln\" x1=\"45\" y1=\"200\" x2=\"215\" y2=\"200\"/><line class=\"ln\" x1=\"215\" y1=\"200\" x2=\"290\" y2=\"150\"/><line class=\"ds\" x1=\"120\" y1=\"40\" x2=\"120\" y2=\"150\"/><line class=\"ds\" x1=\"120\" y1=\"150\" x2=\"45\" y2=\"200\"/><line class=\"ds\" x1=\"120\" y1=\"150\" x2=\"290\" y2=\"150\"/><line class=\"ds\" x1=\"120\" y1=\"150\" x2=\"168\" y2=\"120\"/><circle class=\"pt\" cx=\"120\" cy=\"40\" r=\"2.4\"/><text x=\"116\" y=\"32\">P</text><circle class=\"pt\" cx=\"120\" cy=\"150\" r=\"2.4\"/><text x=\"102\" y=\"155\">A</text><circle class=\"pt\" cx=\"45\" cy=\"200\" r=\"2.4\"/><text x=\"29\" y=\"205\">B</text><circle class=\"pt\" cx=\"215\" cy=\"200\" r=\"2.4\"/><text x=\"211\" y=\"218\">C</text><circle class=\"pt\" cx=\"290\" cy=\"150\" r=\"2.4\"/><text x=\"297\" y=\"155\">D</text><circle class=\"pt\" cx=\"168\" cy=\"120\" r=\"2.4\"/><text x=\"175\" y=\"125\">E</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-XUANBI1-CH1-14",
+   "paperId": "mock-xhs13-math-xuanbi1-ch1",
+   "no": 14,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "（24-25高二·全国·课后作业）如图，在长方体ABCD-A1B1C1D1中，AD=AA1=1，AB=2，点E在棱AB上。若二面角D1-EC-D的大小为π/4，则E的坐标为______，点A到平面D1EC的距离d=______。（图示坐标系：D为原点，x轴沿DA方向，y轴沿DC方向，z轴沿DD1方向）",
+   "options": [],
+   "answer": "E(1，2-√3，0)；d=(2-√3)/(2√2)",
+   "analysis": "（自制参考答案）按图示坐标系D(0，0，0)，A(1，0，0)，C(0，2，0)，D1(0，0，1)，设E(1，t，0)，0≤t≤2。平面D1EC内向量EC=(-1，2-t，0)，向量ED1=(-1，-t，1)。设法向量n=(x，y，z)，由n·向量EC=0，n·向量ED1=0列方程组，取y=1得n=(2-t，1，2)。底面法向量为(0，0，1)，二面角为π/4得2/√[(2-t)^2+5]=√2/2，(2-t)^2=3，t=2-√3。E(1，2-√3，0)。点A到平面的距离为向量EA在法向量方向上投影的绝对值：|(0，-(2-√3)，0)·n|/|n|=(2-√3)/(2√2)。",
+   "tags": [
+    "选必一第一章·空间向量求角与距离",
+    "二面角的向量求法",
+    "法向量的求法",
+    "点到平面的距离",
+    "法向量列方程组",
+    "点面距离投影"
+   ],
+   "checkpointTags": [
+    "二面角的向量求法",
+    "法向量的求法",
+    "点到平面的距离"
+   ],
+   "source": "第一章空间向量与立体几何（基础巩固卷）第14题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><line class=\"ln\" x1=\"55\" y1=\"185\" x2=\"235\" y2=\"185\"/><line class=\"ln\" x1=\"235\" y1=\"185\" x2=\"275\" y2=\"150\"/><line class=\"ln\" x1=\"275\" y1=\"150\" x2=\"275\" y2=\"55\"/><line class=\"ln\" x1=\"275\" y1=\"55\" x2=\"95\" y2=\"55\"/><line class=\"ln\" x1=\"95\" y1=\"55\" x2=\"55\" y2=\"90\"/><line class=\"ln\" x1=\"55\" y1=\"90\" x2=\"55\" y2=\"185\"/><line class=\"ln\" x1=\"235\" y1=\"185\" x2=\"235\" y2=\"90\"/><line class=\"ln\" x1=\"55\" y1=\"90\" x2=\"235\" y2=\"90\"/><line class=\"ln\" x1=\"95\" y1=\"55\" x2=\"275\" y2=\"150\"/><line class=\"ln\" x1=\"130\" y1=\"185\" x2=\"275\" y2=\"150\"/><line class=\"ds\" x1=\"95\" y1=\"150\" x2=\"55\" y2=\"185\"/><line class=\"ds\" x1=\"95\" y1=\"150\" x2=\"275\" y2=\"150\"/><line class=\"ds\" x1=\"95\" y1=\"150\" x2=\"95\" y2=\"55\"/><line class=\"ds\" x1=\"95\" y1=\"55\" x2=\"130\" y2=\"185\"/><text x=\"38\" y=\"205\">x</text><text x=\"288\" y=\"150\">y</text><text x=\"100\" y=\"42\">z</text><circle class=\"pt\" cx=\"95\" cy=\"150\" r=\"2.4\"/><text x=\"77\" y=\"155\">D</text><circle class=\"pt\" cx=\"55\" cy=\"185\" r=\"2.4\"/><text x=\"39\" y=\"190\">A</text><circle class=\"pt\" cx=\"235\" cy=\"185\" r=\"2.4\"/><text x=\"231\" y=\"203\">B</text><circle class=\"pt\" cx=\"275\" cy=\"150\" r=\"2.4\"/><text x=\"282\" y=\"155\">C</text><circle class=\"pt\" cx=\"95\" cy=\"55\" r=\"2.4\"/><text x=\"73\" y=\"60\">D₁</text><circle class=\"pt\" cx=\"55\" cy=\"90\" r=\"2.4\"/><text x=\"31\" y=\"95\">A₁</text><circle class=\"pt\" cx=\"235\" cy=\"90\" r=\"2.4\"/><text x=\"239\" y=\"84\">B₁</text><circle class=\"pt\" cx=\"275\" cy=\"55\" r=\"2.4\"/><text x=\"282\" y=\"60\">C₁</text><circle class=\"pt\" cx=\"130\" cy=\"185\" r=\"2.4\"/><text x=\"126\" y=\"203\">E</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><line class=\"ln\" x1=\"55\" y1=\"185\" x2=\"235\" y2=\"185\"/><line class=\"ln\" x1=\"235\" y1=\"185\" x2=\"275\" y2=\"150\"/><line class=\"ln\" x1=\"275\" y1=\"150\" x2=\"275\" y2=\"55\"/><line class=\"ln\" x1=\"275\" y1=\"55\" x2=\"95\" y2=\"55\"/><line class=\"ln\" x1=\"95\" y1=\"55\" x2=\"55\" y2=\"90\"/><line class=\"ln\" x1=\"55\" y1=\"90\" x2=\"55\" y2=\"185\"/><line class=\"ln\" x1=\"235\" y1=\"185\" x2=\"235\" y2=\"90\"/><line class=\"ln\" x1=\"55\" y1=\"90\" x2=\"235\" y2=\"90\"/><line class=\"ln\" x1=\"95\" y1=\"55\" x2=\"275\" y2=\"150\"/><line class=\"ln\" x1=\"130\" y1=\"185\" x2=\"275\" y2=\"150\"/><line class=\"ds\" x1=\"95\" y1=\"150\" x2=\"55\" y2=\"185\"/><line class=\"ds\" x1=\"95\" y1=\"150\" x2=\"275\" y2=\"150\"/><line class=\"ds\" x1=\"95\" y1=\"150\" x2=\"95\" y2=\"55\"/><line class=\"ds\" x1=\"95\" y1=\"55\" x2=\"130\" y2=\"185\"/><text x=\"38\" y=\"205\">x</text><text x=\"288\" y=\"150\">y</text><text x=\"100\" y=\"42\">z</text><circle class=\"pt\" cx=\"95\" cy=\"150\" r=\"2.4\"/><text x=\"77\" y=\"155\">D</text><circle class=\"pt\" cx=\"55\" cy=\"185\" r=\"2.4\"/><text x=\"39\" y=\"190\">A</text><circle class=\"pt\" cx=\"235\" cy=\"185\" r=\"2.4\"/><text x=\"231\" y=\"203\">B</text><circle class=\"pt\" cx=\"275\" cy=\"150\" r=\"2.4\"/><text x=\"282\" y=\"155\">C</text><circle class=\"pt\" cx=\"95\" cy=\"55\" r=\"2.4\"/><text x=\"73\" y=\"60\">D₁</text><circle class=\"pt\" cx=\"55\" cy=\"90\" r=\"2.4\"/><text x=\"31\" y=\"95\">A₁</text><circle class=\"pt\" cx=\"235\" cy=\"90\" r=\"2.4\"/><text x=\"239\" y=\"84\">B₁</text><circle class=\"pt\" cx=\"275\" cy=\"55\" r=\"2.4\"/><text x=\"282\" y=\"60\">C₁</text><circle class=\"pt\" cx=\"130\" cy=\"185\" r=\"2.4\"/><text x=\"126\" y=\"203\">E</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-XUANBI1-CH1-15",
+   "paperId": "mock-xhs13-math-xuanbi1-ch1",
+   "no": 15,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 13,
+   "stem": "（24-25高二上·山西临汾·期中）如图，已知平行六面体ABCD-A1B1C1D1，设M是底面ABCD的中心，N是侧面BCC1B1的对角线BC1上的点，且BN=3NC1。若向量MN=a向量AB+b向量AD+c向量AA1，求a，b，c的值。（图示：平行六面体，M在底面中心，N在BC1上靠近C1）",
+   "options": [],
+   "answer": "a=1/2，b=1/4，c=3/4",
+   "analysis": "（自制参考答案）向量AM=(向量AB+向量AD)/2。N在BC1上且BN=3NC1，向量AN=向量AB+(3/4)(向量AD+向量AA1)。故向量MN=向量AN-向量AM=(1/2)向量AB+(1/4)向量AD+(3/4)向量AA1。由基底分解唯一性，a=1/2，b=1/4，c=3/4。",
+   "tags": [
+    "选必一第一章·空间向量基础",
+    "空间向量基本定理与基底",
+    "空间向量的概念与线性运算",
+    "基底分解",
+    "平行六面体"
+   ],
+   "checkpointTags": [
+    "空间向量基本定理与基底",
+    "空间向量的概念与线性运算"
+   ],
+   "source": "第一章空间向量与立体几何（基础巩固卷）第15题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><line class=\"ln\" x1=\"60\" y1=\"200\" x2=\"215\" y2=\"200\"/><line class=\"ln\" x1=\"215\" y1=\"200\" x2=\"285\" y2=\"160\"/><line class=\"ln\" x1=\"285\" y1=\"160\" x2=\"285\" y2=\"40\"/><line class=\"ln\" x1=\"285\" y1=\"40\" x2=\"130\" y2=\"40\"/><line class=\"ln\" x1=\"130\" y1=\"40\" x2=\"60\" y2=\"80\"/><line class=\"ln\" x1=\"60\" y1=\"80\" x2=\"60\" y2=\"200\"/><line class=\"ln\" x1=\"215\" y1=\"200\" x2=\"215\" y2=\"80\"/><line class=\"ln\" x1=\"60\" y1=\"80\" x2=\"215\" y2=\"80\"/><line class=\"ln\" x1=\"215\" y1=\"80\" x2=\"285\" y2=\"40\"/><line class=\"ln\" x1=\"215\" y1=\"200\" x2=\"268\" y2=\"70\"/><line class=\"ln\" x1=\"172\" y1=\"180\" x2=\"268\" y2=\"70\"/><line class=\"ds\" x1=\"130\" y1=\"160\" x2=\"60\" y2=\"200\"/><line class=\"ds\" x1=\"130\" y1=\"160\" x2=\"285\" y2=\"160\"/><line class=\"ds\" x1=\"130\" y1=\"160\" x2=\"130\" y2=\"40\"/><line class=\"ds\" x1=\"60\" y1=\"200\" x2=\"172\" y2=\"180\"/><line class=\"ds\" x1=\"172\" y1=\"180\" x2=\"215\" y2=\"200\"/><circle class=\"pt\" cx=\"60\" cy=\"200\" r=\"2.4\"/><text x=\"44\" y=\"205\">A</text><circle class=\"pt\" cx=\"215\" cy=\"200\" r=\"2.4\"/><text x=\"219\" y=\"216\">B</text><circle class=\"pt\" cx=\"285\" cy=\"160\" r=\"2.4\"/><text x=\"292\" y=\"165\">C</text><circle class=\"pt\" cx=\"130\" cy=\"160\" r=\"2.4\"/><text x=\"112\" y=\"165\">D</text><circle class=\"pt\" cx=\"60\" cy=\"80\" r=\"2.4\"/><text x=\"36\" y=\"85\">A₁</text><circle class=\"pt\" cx=\"215\" cy=\"80\" r=\"2.4\"/><text x=\"209\" y=\"72\">B₁</text><circle class=\"pt\" cx=\"285\" cy=\"40\" r=\"2.4\"/><text x=\"292\" y=\"45\">C₁</text><circle class=\"pt\" cx=\"130\" cy=\"40\" r=\"2.4\"/><text x=\"106\" y=\"45\">D₁</text><circle class=\"pt\" cx=\"172\" cy=\"180\" r=\"2.4\"/><text x=\"166\" y=\"198\">M</text><circle class=\"pt\" cx=\"268\" cy=\"70\" r=\"2.4\"/><text x=\"275\" y=\"75\">N</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><line class=\"ln\" x1=\"60\" y1=\"200\" x2=\"215\" y2=\"200\"/><line class=\"ln\" x1=\"215\" y1=\"200\" x2=\"285\" y2=\"160\"/><line class=\"ln\" x1=\"285\" y1=\"160\" x2=\"285\" y2=\"40\"/><line class=\"ln\" x1=\"285\" y1=\"40\" x2=\"130\" y2=\"40\"/><line class=\"ln\" x1=\"130\" y1=\"40\" x2=\"60\" y2=\"80\"/><line class=\"ln\" x1=\"60\" y1=\"80\" x2=\"60\" y2=\"200\"/><line class=\"ln\" x1=\"215\" y1=\"200\" x2=\"215\" y2=\"80\"/><line class=\"ln\" x1=\"60\" y1=\"80\" x2=\"215\" y2=\"80\"/><line class=\"ln\" x1=\"215\" y1=\"80\" x2=\"285\" y2=\"40\"/><line class=\"ln\" x1=\"215\" y1=\"200\" x2=\"268\" y2=\"70\"/><line class=\"ln\" x1=\"172\" y1=\"180\" x2=\"268\" y2=\"70\"/><line class=\"ds\" x1=\"130\" y1=\"160\" x2=\"60\" y2=\"200\"/><line class=\"ds\" x1=\"130\" y1=\"160\" x2=\"285\" y2=\"160\"/><line class=\"ds\" x1=\"130\" y1=\"160\" x2=\"130\" y2=\"40\"/><line class=\"ds\" x1=\"60\" y1=\"200\" x2=\"172\" y2=\"180\"/><line class=\"ds\" x1=\"172\" y1=\"180\" x2=\"215\" y2=\"200\"/><circle class=\"pt\" cx=\"60\" cy=\"200\" r=\"2.4\"/><text x=\"44\" y=\"205\">A</text><circle class=\"pt\" cx=\"215\" cy=\"200\" r=\"2.4\"/><text x=\"219\" y=\"216\">B</text><circle class=\"pt\" cx=\"285\" cy=\"160\" r=\"2.4\"/><text x=\"292\" y=\"165\">C</text><circle class=\"pt\" cx=\"130\" cy=\"160\" r=\"2.4\"/><text x=\"112\" y=\"165\">D</text><circle class=\"pt\" cx=\"60\" cy=\"80\" r=\"2.4\"/><text x=\"36\" y=\"85\">A₁</text><circle class=\"pt\" cx=\"215\" cy=\"80\" r=\"2.4\"/><text x=\"209\" y=\"72\">B₁</text><circle class=\"pt\" cx=\"285\" cy=\"40\" r=\"2.4\"/><text x=\"292\" y=\"45\">C₁</text><circle class=\"pt\" cx=\"130\" cy=\"40\" r=\"2.4\"/><text x=\"106\" y=\"45\">D₁</text><circle class=\"pt\" cx=\"172\" cy=\"180\" r=\"2.4\"/><text x=\"166\" y=\"198\">M</text><circle class=\"pt\" cx=\"268\" cy=\"70\" r=\"2.4\"/><text x=\"275\" y=\"75\">N</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-XUANBI1-CH1-16",
+   "paperId": "mock-xhs13-math-xuanbi1-ch1",
+   "no": 16,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 15,
+   "stem": "（2025高三·全国·专题练习）如图，在正方体ABCD-A1B1C1D1中，O为AC的中点，点P在棱BB1上。若向量BP=(1/2)向量PB1，证明：D1O与平面PAC不垂直。（图示：正方体，O在底面对角线AC上，P在BB1上，连接D1O、PC）",
+   "options": [],
+   "answer": "见解析",
+   "analysis": "（自制参考答案）设棱长为1，建系A(0，0，0)，B(1，0，0)，C(1，1，0)，D(0，1，0)，D1(0，1，1)，则O(1/2，1/2，0)。由向量BP=(1/2)向量PB1得BP=(1/3)BB1，P(1，0，1/3)。向量D1O=(1/2，-1/2，-1)，平面PAC内向量AP=(1，0，1/3)，数量积=1/2-1/3=1/6≠0，即D1O不垂直于平面PAC内的直线AP，故D1O与平面PAC不垂直。",
+   "tags": [
+    "选必一第一章·空间向量垂直",
+    "用向量证明线线、线面、面面垂直",
+    "空间向量的坐标运算",
+    "平行、垂直证明的向量法规范书写",
+    "线面不垂直证明",
+    "正方体建系"
+   ],
+   "checkpointTags": [
+    "用向量证明线线、线面、面面垂直",
+    "空间向量的坐标运算",
+    "平行、垂直证明的向量法规范书写"
+   ],
+   "source": "第一章空间向量与立体几何（基础巩固卷）第16题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><line class=\"ln\" x1=\"55\" y1=\"195\" x2=\"215\" y2=\"195\"/><line class=\"ln\" x1=\"215\" y1=\"195\" x2=\"280\" y2=\"160\"/><line class=\"ln\" x1=\"280\" y1=\"160\" x2=\"280\" y2=\"55\"/><line class=\"ln\" x1=\"280\" y1=\"55\" x2=\"120\" y2=\"55\"/><line class=\"ln\" x1=\"120\" y1=\"55\" x2=\"55\" y2=\"90\"/><line class=\"ln\" x1=\"55\" y1=\"90\" x2=\"55\" y2=\"195\"/><line class=\"ln\" x1=\"215\" y1=\"195\" x2=\"215\" y2=\"90\"/><line class=\"ln\" x1=\"55\" y1=\"90\" x2=\"215\" y2=\"90\"/><line class=\"ln\" x1=\"215\" y1=\"90\" x2=\"280\" y2=\"55\"/><line class=\"ln\" x1=\"55\" y1=\"160\" x2=\"215\" y2=\"195\"/><line class=\"ln\" x1=\"280\" y1=\"55\" x2=\"215\" y2=\"195\"/><line class=\"ln\" x1=\"280\" y1=\"55\" x2=\"168\" y2=\"178\"/><line class=\"ds\" x1=\"120\" y1=\"160\" x2=\"55\" y2=\"195\"/><line class=\"ds\" x1=\"120\" y1=\"160\" x2=\"280\" y2=\"160\"/><line class=\"ds\" x1=\"120\" y1=\"160\" x2=\"120\" y2=\"55\"/><line class=\"ds\" x1=\"120\" y1=\"160\" x2=\"215\" y2=\"195\"/><line class=\"ds\" x1=\"55\" y1=\"160\" x2=\"168\" y2=\"178\"/><circle class=\"pt\" cx=\"120\" cy=\"160\" r=\"2.4\"/><text x=\"102\" y=\"165\">A</text><circle class=\"pt\" cx=\"55\" cy=\"195\" r=\"2.4\"/><text x=\"39\" y=\"200\">B</text><circle class=\"pt\" cx=\"215\" cy=\"195\" r=\"2.4\"/><text x=\"211\" y=\"213\">C</text><circle class=\"pt\" cx=\"280\" cy=\"160\" r=\"2.4\"/><text x=\"287\" y=\"165\">D</text><circle class=\"pt\" cx=\"120\" cy=\"55\" r=\"2.4\"/><text x=\"96\" y=\"60\">A₁</text><circle class=\"pt\" cx=\"55\" cy=\"90\" r=\"2.4\"/><text x=\"31\" y=\"95\">B₁</text><circle class=\"pt\" cx=\"215\" cy=\"90\" r=\"2.4\"/><text x=\"219\" y=\"84\">C₁</text><circle class=\"pt\" cx=\"280\" cy=\"55\" r=\"2.4\"/><text x=\"287\" y=\"60\">D₁</text><circle class=\"pt\" cx=\"168\" cy=\"178\" r=\"2.4\"/><text x=\"172\" y=\"194\">O</text><circle class=\"pt\" cx=\"55\" cy=\"160\" r=\"2.4\"/><text x=\"39\" y=\"165\">P</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><line class=\"ln\" x1=\"55\" y1=\"195\" x2=\"215\" y2=\"195\"/><line class=\"ln\" x1=\"215\" y1=\"195\" x2=\"280\" y2=\"160\"/><line class=\"ln\" x1=\"280\" y1=\"160\" x2=\"280\" y2=\"55\"/><line class=\"ln\" x1=\"280\" y1=\"55\" x2=\"120\" y2=\"55\"/><line class=\"ln\" x1=\"120\" y1=\"55\" x2=\"55\" y2=\"90\"/><line class=\"ln\" x1=\"55\" y1=\"90\" x2=\"55\" y2=\"195\"/><line class=\"ln\" x1=\"215\" y1=\"195\" x2=\"215\" y2=\"90\"/><line class=\"ln\" x1=\"55\" y1=\"90\" x2=\"215\" y2=\"90\"/><line class=\"ln\" x1=\"215\" y1=\"90\" x2=\"280\" y2=\"55\"/><line class=\"ln\" x1=\"55\" y1=\"160\" x2=\"215\" y2=\"195\"/><line class=\"ln\" x1=\"280\" y1=\"55\" x2=\"215\" y2=\"195\"/><line class=\"ln\" x1=\"280\" y1=\"55\" x2=\"168\" y2=\"178\"/><line class=\"ds\" x1=\"120\" y1=\"160\" x2=\"55\" y2=\"195\"/><line class=\"ds\" x1=\"120\" y1=\"160\" x2=\"280\" y2=\"160\"/><line class=\"ds\" x1=\"120\" y1=\"160\" x2=\"120\" y2=\"55\"/><line class=\"ds\" x1=\"120\" y1=\"160\" x2=\"215\" y2=\"195\"/><line class=\"ds\" x1=\"55\" y1=\"160\" x2=\"168\" y2=\"178\"/><circle class=\"pt\" cx=\"120\" cy=\"160\" r=\"2.4\"/><text x=\"102\" y=\"165\">A</text><circle class=\"pt\" cx=\"55\" cy=\"195\" r=\"2.4\"/><text x=\"39\" y=\"200\">B</text><circle class=\"pt\" cx=\"215\" cy=\"195\" r=\"2.4\"/><text x=\"211\" y=\"213\">C</text><circle class=\"pt\" cx=\"280\" cy=\"160\" r=\"2.4\"/><text x=\"287\" y=\"165\">D</text><circle class=\"pt\" cx=\"120\" cy=\"55\" r=\"2.4\"/><text x=\"96\" y=\"60\">A₁</text><circle class=\"pt\" cx=\"55\" cy=\"90\" r=\"2.4\"/><text x=\"31\" y=\"95\">B₁</text><circle class=\"pt\" cx=\"215\" cy=\"90\" r=\"2.4\"/><text x=\"219\" y=\"84\">C₁</text><circle class=\"pt\" cx=\"280\" cy=\"55\" r=\"2.4\"/><text x=\"287\" y=\"60\">D₁</text><circle class=\"pt\" cx=\"168\" cy=\"178\" r=\"2.4\"/><text x=\"172\" y=\"194\">O</text><circle class=\"pt\" cx=\"55\" cy=\"160\" r=\"2.4\"/><text x=\"39\" y=\"165\">P</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-XUANBI1-CH1-17",
+   "paperId": "mock-xhs13-math-xuanbi1-ch1",
+   "no": 17,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 15,
+   "stem": "（24-25高二上·山西阳泉·期末）向量a=(2，4，-2)，向量b=(-1，0，2)，向量c=(x，2，-1)。（1）若向量a//向量c，求|向量c|；（2）若向量b⊥向量c，求(向量a-向量c)·(2向量b+向量c)的值。",
+   "options": [],
+   "answer": "（1）√6；（2）-15",
+   "analysis": "（自制参考答案）（1）向量a//向量c得向量c=(1/2)向量a=(1，2，-1)，x=1，|向量c|=√(1+4+1)=√6。（2）向量b⊥向量c得-x-2=0，x=-2，向量c=(-2，2，-1)。向量a-向量c=(4，2，-1)，2向量b+向量c=(-4，2，3)，数量积=-16+4-3=-15。",
+   "tags": [
+    "选必一第一章·空间向量基础",
+    "共线向量定理与共面向量定理",
+    "空间向量的数量积",
+    "数量积求夹角与模",
+    "平行与垂直坐标运算"
+   ],
+   "checkpointTags": [
+    "共线向量定理与共面向量定理",
+    "空间向量的数量积",
+    "数量积求夹角与模"
+   ],
+   "source": "第一章空间向量与立体几何（基础巩固卷）第17题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-XUANBI1-CH1-18",
+   "paperId": "mock-xhs13-math-xuanbi1-ch1",
+   "no": 18,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 17,
+   "stem": "（24-25高二上·北京东城·期中）如图，在矩形ABCD中，AB=2BC，P，Q分别为线段AB，CD的中点，EP⊥平面ABCD。（1）求证：AQ//平面CEP；（2）求证：平面AEQ⊥平面DEP。（图示：矩形ABCD，P、Q为AB、CD中点，E在P正上方，虚线为EP、PC、AQ、PQ）",
+   "options": [],
+   "answer": "见解析",
+   "analysis": "（自制参考答案）（1）AP与CQ平行且相等（均为AB的一半），四边形APCQ为平行四边形，AQ//PC。PC在平面CEP内，AQ不在平面CEP内，故AQ//平面CEP。（2）建系：设BC=1，AB=2，A(0，0，0)，B(2，0，0)，C(2，1，0)，D(0，1，0)，P(1，0，0)，Q(1，1，0)，E(1，0，h)（h≠0）。向量AQ=(1，1，0)，向量DE=(1，-1，h)，数量积=0，AQ⊥DE。又EP⊥平面ABCD，AQ在平面ABCD内，AQ⊥EP。DE与EP交于E，故AQ⊥平面DEP。AQ在平面AEQ内，所以平面AEQ⊥平面DEP。",
+   "tags": [
+    "选必一第一章·空间向量与立体几何",
+    "直线与平面平行的判定定理",
+    "平面与平面垂直的判定与性质",
+    "用向量证明线线、线面、面面垂直",
+    "线面平行证明",
+    "面面垂直证明"
+   ],
+   "checkpointTags": [
+    "直线与平面平行的判定定理",
+    "平面与平面垂直的判定与性质",
+    "用向量证明线线、线面、面面垂直"
+   ],
+   "source": "第一章空间向量与立体几何（基础巩固卷）第18题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><line class=\"ln\" x1=\"55\" y1=\"195\" x2=\"205\" y2=\"195\"/><line class=\"ln\" x1=\"205\" y1=\"195\" x2=\"300\" y2=\"120\"/><line class=\"ln\" x1=\"102\" y1=\"45\" x2=\"55\" y2=\"195\"/><line class=\"ln\" x1=\"102\" y1=\"45\" x2=\"300\" y2=\"120\"/><line class=\"ln\" x1=\"102\" y1=\"45\" x2=\"205\" y2=\"195\"/><line class=\"ln\" x1=\"102\" y1=\"45\" x2=\"252\" y2=\"158\"/><line class=\"ds\" x1=\"55\" y1=\"195\" x2=\"150\" y2=\"120\"/><line class=\"ds\" x1=\"150\" y1=\"120\" x2=\"300\" y2=\"120\"/><line class=\"ds\" x1=\"102\" y1=\"45\" x2=\"102\" y2=\"158\"/><line class=\"ds\" x1=\"102\" y1=\"158\" x2=\"300\" y2=\"120\"/><line class=\"ds\" x1=\"55\" y1=\"195\" x2=\"252\" y2=\"158\"/><line class=\"ds\" x1=\"102\" y1=\"158\" x2=\"252\" y2=\"158\"/><circle class=\"pt\" cx=\"55\" cy=\"195\" r=\"2.4\"/><text x=\"39\" y=\"200\">A</text><circle class=\"pt\" cx=\"150\" cy=\"120\" r=\"2.4\"/><text x=\"144\" y=\"112\">B</text><circle class=\"pt\" cx=\"300\" cy=\"120\" r=\"2.4\"/><text x=\"307\" y=\"125\">C</text><circle class=\"pt\" cx=\"205\" cy=\"195\" r=\"2.4\"/><text x=\"201\" y=\"213\">D</text><circle class=\"pt\" cx=\"102\" cy=\"158\" r=\"2.4\"/><text x=\"84\" y=\"163\">P</text><circle class=\"pt\" cx=\"252\" cy=\"158\" r=\"2.4\"/><text x=\"259\" y=\"163\">Q</text><circle class=\"pt\" cx=\"102\" cy=\"45\" r=\"2.4\"/><text x=\"98\" y=\"37\">E</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><line class=\"ln\" x1=\"55\" y1=\"195\" x2=\"205\" y2=\"195\"/><line class=\"ln\" x1=\"205\" y1=\"195\" x2=\"300\" y2=\"120\"/><line class=\"ln\" x1=\"102\" y1=\"45\" x2=\"55\" y2=\"195\"/><line class=\"ln\" x1=\"102\" y1=\"45\" x2=\"300\" y2=\"120\"/><line class=\"ln\" x1=\"102\" y1=\"45\" x2=\"205\" y2=\"195\"/><line class=\"ln\" x1=\"102\" y1=\"45\" x2=\"252\" y2=\"158\"/><line class=\"ds\" x1=\"55\" y1=\"195\" x2=\"150\" y2=\"120\"/><line class=\"ds\" x1=\"150\" y1=\"120\" x2=\"300\" y2=\"120\"/><line class=\"ds\" x1=\"102\" y1=\"45\" x2=\"102\" y2=\"158\"/><line class=\"ds\" x1=\"102\" y1=\"158\" x2=\"300\" y2=\"120\"/><line class=\"ds\" x1=\"55\" y1=\"195\" x2=\"252\" y2=\"158\"/><line class=\"ds\" x1=\"102\" y1=\"158\" x2=\"252\" y2=\"158\"/><circle class=\"pt\" cx=\"55\" cy=\"195\" r=\"2.4\"/><text x=\"39\" y=\"200\">A</text><circle class=\"pt\" cx=\"150\" cy=\"120\" r=\"2.4\"/><text x=\"144\" y=\"112\">B</text><circle class=\"pt\" cx=\"300\" cy=\"120\" r=\"2.4\"/><text x=\"307\" y=\"125\">C</text><circle class=\"pt\" cx=\"205\" cy=\"195\" r=\"2.4\"/><text x=\"201\" y=\"213\">D</text><circle class=\"pt\" cx=\"102\" cy=\"158\" r=\"2.4\"/><text x=\"84\" y=\"163\">P</text><circle class=\"pt\" cx=\"252\" cy=\"158\" r=\"2.4\"/><text x=\"259\" y=\"163\">Q</text><circle class=\"pt\" cx=\"102\" cy=\"45\" r=\"2.4\"/><text x=\"98\" y=\"37\">E</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-XUANBI1-CH1-19",
+   "paperId": "mock-xhs13-math-xuanbi1-ch1",
+   "no": 19,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 17,
+   "stem": "（24-25高二上·陕西安康·期中）如图正方体ABCD-A1B1C1D1中，M是DC的中点，E是CC1上一点，AM//平面A1BE。（1）证明：E是CC1的中点；（2）求二面角A1-BE-C的余弦值。（图示：正方体，M在DC上，E在CC1上，连接A1B、BE、A1E，虚线为AM）",
+   "options": [],
+   "answer": "（1）见解析；（2）-2/3",
+   "analysis": "（自制参考答案）设棱长为1，建系A(0，0，0)，B(1，0，0)，C(1，1，0)，D(0，1，0)，A1(0，0，1)，M(1/2，1，0)，设E(1，1，t)。（1）平面A1BE内向量BA1=(-1，0，1)，向量BE=(0，1，t)。设法向量n=(x，y，z)，由n·向量BA1=0，n·向量BE=0列方程组，取z=1得n=(1，-t，1)。AM//平面A1BE得向量AM·n=1/2-t=0，t=1/2，E是CC1的中点。（2）平面A1BE的法向量可取(2，-1，2)，平面BEC为x=1，法向量可取(1，0，0)，两平面夹角余弦绝对值为2/3。再判二面角A1-BE-C为钝角：沿BE方向取向量BA1、向量BC在垂直于BE方向上的分量，数量积为负，故二面角余弦值为-2/3。",
+   "tags": [
+    "选必一第一章·空间向量求角",
+    "用向量证明线线、线面、面面平行",
+    "法向量的求法",
+    "二面角的向量求法",
+    "二面角的平面角与法向量夹角的辨析",
+    "线面平行求点",
+    "二面角余弦符号判定"
+   ],
+   "checkpointTags": [
+    "用向量证明线线、线面、面面平行",
+    "法向量的求法",
+    "二面角的向量求法"
+   ],
+   "source": "第一章空间向量与立体几何（基础巩固卷）第19题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><line class=\"ln\" x1=\"60\" y1=\"200\" x2=\"200\" y2=\"200\"/><line class=\"ln\" x1=\"200\" y1=\"200\" x2=\"275\" y2=\"160\"/><line class=\"ln\" x1=\"275\" y1=\"160\" x2=\"275\" y2=\"25\"/><line class=\"ln\" x1=\"275\" y1=\"25\" x2=\"135\" y2=\"25\"/><line class=\"ln\" x1=\"135\" y1=\"25\" x2=\"60\" y2=\"65\"/><line class=\"ln\" x1=\"60\" y1=\"65\" x2=\"60\" y2=\"200\"/><line class=\"ln\" x1=\"200\" y1=\"200\" x2=\"200\" y2=\"65\"/><line class=\"ln\" x1=\"60\" y1=\"65\" x2=\"200\" y2=\"65\"/><line class=\"ln\" x1=\"200\" y1=\"65\" x2=\"275\" y2=\"25\"/><line class=\"ln\" x1=\"60\" y1=\"65\" x2=\"200\" y2=\"200\"/><line class=\"ln\" x1=\"200\" y1=\"200\" x2=\"275\" y2=\"92\"/><line class=\"ln\" x1=\"60\" y1=\"65\" x2=\"275\" y2=\"92\"/><line class=\"ds\" x1=\"135\" y1=\"160\" x2=\"60\" y2=\"200\"/><line class=\"ds\" x1=\"135\" y1=\"160\" x2=\"275\" y2=\"160\"/><line class=\"ds\" x1=\"135\" y1=\"160\" x2=\"135\" y2=\"25\"/><line class=\"ds\" x1=\"60\" y1=\"200\" x2=\"205\" y2=\"160\"/><circle class=\"pt\" cx=\"60\" cy=\"200\" r=\"2.4\"/><text x=\"44\" y=\"205\">A</text><circle class=\"pt\" cx=\"200\" cy=\"200\" r=\"2.4\"/><text x=\"196\" y=\"218\">B</text><circle class=\"pt\" cx=\"275\" cy=\"160\" r=\"2.4\"/><text x=\"282\" y=\"165\">C</text><circle class=\"pt\" cx=\"135\" cy=\"160\" r=\"2.4\"/><text x=\"117\" y=\"165\">D</text><circle class=\"pt\" cx=\"60\" cy=\"65\" r=\"2.4\"/><text x=\"36\" y=\"70\">A₁</text><circle class=\"pt\" cx=\"200\" cy=\"65\" r=\"2.4\"/><text x=\"204\" y=\"59\">B₁</text><circle class=\"pt\" cx=\"275\" cy=\"25\" r=\"2.4\"/><text x=\"282\" y=\"30\">C₁</text><circle class=\"pt\" cx=\"135\" cy=\"25\" r=\"2.4\"/><text x=\"111\" y=\"30\">D₁</text><circle class=\"pt\" cx=\"205\" cy=\"160\" r=\"2.4\"/><text x=\"201\" y=\"152\">M</text><circle class=\"pt\" cx=\"275\" cy=\"92\" r=\"2.4\"/><text x=\"282\" y=\"97\">E</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><line class=\"ln\" x1=\"60\" y1=\"200\" x2=\"200\" y2=\"200\"/><line class=\"ln\" x1=\"200\" y1=\"200\" x2=\"275\" y2=\"160\"/><line class=\"ln\" x1=\"275\" y1=\"160\" x2=\"275\" y2=\"25\"/><line class=\"ln\" x1=\"275\" y1=\"25\" x2=\"135\" y2=\"25\"/><line class=\"ln\" x1=\"135\" y1=\"25\" x2=\"60\" y2=\"65\"/><line class=\"ln\" x1=\"60\" y1=\"65\" x2=\"60\" y2=\"200\"/><line class=\"ln\" x1=\"200\" y1=\"200\" x2=\"200\" y2=\"65\"/><line class=\"ln\" x1=\"60\" y1=\"65\" x2=\"200\" y2=\"65\"/><line class=\"ln\" x1=\"200\" y1=\"65\" x2=\"275\" y2=\"25\"/><line class=\"ln\" x1=\"60\" y1=\"65\" x2=\"200\" y2=\"200\"/><line class=\"ln\" x1=\"200\" y1=\"200\" x2=\"275\" y2=\"92\"/><line class=\"ln\" x1=\"60\" y1=\"65\" x2=\"275\" y2=\"92\"/><line class=\"ds\" x1=\"135\" y1=\"160\" x2=\"60\" y2=\"200\"/><line class=\"ds\" x1=\"135\" y1=\"160\" x2=\"275\" y2=\"160\"/><line class=\"ds\" x1=\"135\" y1=\"160\" x2=\"135\" y2=\"25\"/><line class=\"ds\" x1=\"60\" y1=\"200\" x2=\"205\" y2=\"160\"/><circle class=\"pt\" cx=\"60\" cy=\"200\" r=\"2.4\"/><text x=\"44\" y=\"205\">A</text><circle class=\"pt\" cx=\"200\" cy=\"200\" r=\"2.4\"/><text x=\"196\" y=\"218\">B</text><circle class=\"pt\" cx=\"275\" cy=\"160\" r=\"2.4\"/><text x=\"282\" y=\"165\">C</text><circle class=\"pt\" cx=\"135\" cy=\"160\" r=\"2.4\"/><text x=\"117\" y=\"165\">D</text><circle class=\"pt\" cx=\"60\" cy=\"65\" r=\"2.4\"/><text x=\"36\" y=\"70\">A₁</text><circle class=\"pt\" cx=\"200\" cy=\"65\" r=\"2.4\"/><text x=\"204\" y=\"59\">B₁</text><circle class=\"pt\" cx=\"275\" cy=\"25\" r=\"2.4\"/><text x=\"282\" y=\"30\">C₁</text><circle class=\"pt\" cx=\"135\" cy=\"25\" r=\"2.4\"/><text x=\"111\" y=\"30\">D₁</text><circle class=\"pt\" cx=\"205\" cy=\"160\" r=\"2.4\"/><text x=\"201\" y=\"152\">M</text><circle class=\"pt\" cx=\"275\" cy=\"92\" r=\"2.4\"/><text x=\"282\" y=\"97\">E</text></svg>"
+  }
+ ]
+}

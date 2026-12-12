@@ -1,5 +1,5 @@
 {
- "batch": "抖音第六批OCR入库（2026-12-13）新增4套/70题（数学19、化学14、生物22、物理15；截图PDF内嵌原图提取逐题转录，双验闸门：独立复算+原答案对照，缺页/不一致/题面矛盾跳过明示，无答案自制参考答案，图依赖题带SVG图示）；逐题多标签。累计864套、结构化857套/12049题，距25000差12951道。三镜像已同步。语文/地理零新增。",
+ "batch": "小红书第13批OCR入库（2026-12-13，英语收网数理优先）新增15套/269题（数学95、化学72、物理79、生物23；双验闸门：独立复算+原答案对照，不一致/印刷错误/双解/缺页截断跳过明示，无答案自制参考答案，图依赖题figure_audit --gate通过）；逐张OCR+逐题多标签。累计879套、结构化872套/12318题，距25000差12682道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -26602,24 +26602,489 @@
    "title": "高二下物理期中模拟卷（选必二）",
    "totalScore": 100,
    "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "化学必修一第二章海水中的重要元素钠和氯检测（小红书图片套卷9张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs13-chem-bixiu1-ch2",
+   "note": "小红书公开帖OCR入库第13批（9图倒序无答案）；入库27题自制参考答案；27题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "化学必修一第二章海水中的重要元素钠和氯检测（小红书图片套卷9张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（化学必修一第二章单元测试卷）",
+   "questionCount": 27,
+   "structure": {
+    "objective": 22,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs13-chem-bixiu1-ch2.json",
+   "subject": "化学",
+   "title": "化学必修一第二章海水中的重要元素钠和氯检测",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "化学必修一第三章铁金属材料检测（小红书图片套卷4张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs13-chem-bixiu1-ch3",
+   "note": "小红书公开帖OCR入库第13批（4图无答案）；入库18题自制参考答案；18题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "化学必修一第三章铁金属材料检测（小红书图片套卷4张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（化学必修一第三章单元检测试卷）",
+   "questionCount": 18,
+   "structure": {
+    "objective": 14,
+    "subjective": 4
+   },
+   "structuredFile": "mock-xhs13-chem-bixiu1-ch3.json",
+   "subject": "化学",
+   "title": "化学必修一第三章铁金属材料检测",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "化学必修一第一章物质及其变化单元测试（小红书图片套卷7张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs13-chem-bixiu1-ch1",
+   "note": "小红书公开帖OCR入库第13批（PDF+6图同卷无答案）；入库27题自制参考答案；27题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "化学必修一第一章物质及其变化单元测试（小红书图片套卷7张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（化学必修一第一章单元测试卷）",
+   "questionCount": 27,
+   "structure": {
+    "objective": 22,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs13-chem-bixiu1-ch1.json",
+   "subject": "化学",
+   "title": "化学必修一第一章物质及其变化单元测试",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修一第二章一元二次函数方程和不等式测试（小红书图片套卷4张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs13-math-bixiu1-ch2",
+   "note": "小红书公开帖OCR入库第13批（4图无答案）；入库19题自制参考答案；19题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "数学必修一第二章一元二次函数方程和不等式测试（小红书图片套卷4张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-xhs13-math-bixiu1-ch2.json",
+   "subject": "数学",
+   "title": "数学必修一第二章一元二次函数方程和不等式测试",
+   "totalScore": 150,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修一第一章集合与常用逻辑用语测试（小红书图片套卷4张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs13-math-bixiu1-ch1",
+   "note": "小红书公开帖OCR入库第13批（4图无答案）；入库19题自制参考答案；19题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "数学必修一第一章集合与常用逻辑用语测试（小红书图片套卷4张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-xhs13-math-bixiu1-ch1.json",
+   "subject": "数学",
+   "title": "数学必修一第一章集合与常用逻辑用语测试",
+   "totalScore": 150,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修二第六章平面向量及其应用培优检测（小红书图片套卷5张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs13-math-bixiu2-ch6",
+   "note": "小红书公开帖OCR入库第13批（5图无答案，遮挡首页已用干净版）；入库19题自制参考答案；19题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "数学必修二第六章平面向量及其应用培优检测（小红书图片套卷5张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-xhs13-math-bixiu2-ch6.json",
+   "subject": "数学",
+   "title": "数学必修二第六章平面向量及其应用培优检测",
+   "totalScore": 150,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "数学选必一第一章空间向量与立体几何基础检测（小红书图片套卷7张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs13-math-xuanbi1-ch1",
+   "note": "小红书公开帖OCR入库第13批（7图无答案，遮挡首页已用干净版）；入库19题自制参考答案；19题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "数学选必一第一章空间向量与立体几何基础检测（小红书图片套卷7张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-xhs13-math-xuanbi1-ch1.json",
+   "subject": "数学",
+   "title": "数学选必一第一章空间向量与立体几何基础检测",
+   "totalScore": 150,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "数学选必一第三章圆锥曲线的方程基础检测（小红书图片套卷6张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs13-math-xuanbi1-ch3",
+   "note": "小红书公开帖OCR入库第13批（6图无答案，遮挡首页已用干净版）；入库19题自制参考答案；19题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "数学选必一第三章圆锥曲线的方程基础检测（小红书图片套卷6张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-xhs13-math-xuanbi1-ch3.json",
+   "subject": "数学",
+   "title": "数学选必一第三章圆锥曲线的方程基础检测",
+   "totalScore": 150,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "物理必修三第一章静电场及其应用单元测试（小红书图片套卷6张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "MOCK-XHS13-PHYS-JINGDIAN",
+   "note": "小红书公开帖OCR入库第13批（6图无答案）；入库15题自制参考答案；15题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "物理必修三第一章静电场及其应用单元测试（小红书图片套卷6张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 15,
+   "structure": {
+    "objective": 12,
+    "subjective": 3
+   },
+   "structuredFile": "mock-xhs13-phys-jingdian.json",
+   "subject": "物理",
+   "title": "物理必修三第一章静电场及其应用单元测试",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "物理选必三第四章原子结构和波粒二象性单元测试（小红书图片套卷5张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "MOCK-XHS13-PHYS-ATOM",
+   "note": "小红书公开帖OCR入库第13批（5图含答案，双验15题全一致）；入库15题；15题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "物理选必三第四章原子结构和波粒二象性单元测试（小红书图片套卷5张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 15,
+   "structure": {
+    "objective": 10,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs13-phys-atom.json",
+   "subject": "物理",
+   "title": "物理选必三第四章原子结构和波粒二象性单元测试",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "物理选必二第三章交变电流单元测试（小红书图片套卷8张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "MOCK-XHS13-PHYS-AC",
+   "note": "小红书公开帖OCR入库第13批（8图无答案含电路图碎片页）；入库15题自制参考答案；15题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "物理选必二第三章交变电流单元测试（小红书图片套卷8张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 15,
+   "structure": {
+    "objective": 10,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs13-phys-ac.json",
+   "subject": "物理",
+   "title": "物理选必二第三章交变电流单元测试",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "物理必修三第十一章电路及其应用单元测试（小红书图片套卷7张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "MOCK-XHS13-PHYS-CIRCUIT",
+   "note": "小红书公开帖OCR入库第13批（7图无答案含电路图碎片页）；入库18题自制参考答案；18题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "物理必修三第十一章电路及其应用单元测试（小红书图片套卷7张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 18,
+   "structure": {
+    "objective": 12,
+    "subjective": 6
+   },
+   "structuredFile": "mock-xhs13-phys-circuit.json",
+   "subject": "物理",
+   "title": "物理必修三第十一章电路及其应用单元测试",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "物理必修三第十二章电能能量守恒定律单元测试（小红书图片套卷6张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "MOCK-XHS13-PHYS-ENERGY",
+   "note": "小红书公开帖OCR入库第13批（6图无答案）；入库16题自制参考答案；16题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "物理必修三第十二章电能能量守恒定律单元测试（小红书图片套卷6张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 16,
+   "structure": {
+    "objective": 12,
+    "subjective": 4
+   },
+   "structuredFile": "mock-xhs13-phys-energy.json",
+   "subject": "物理",
+   "title": "物理必修三第十二章电能能量守恒定律单元测试",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "生物必修一第二章组成细胞的分子章末达标卷（小红书图片套卷5张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs13-bio-bixiu1-ch2",
+   "note": "小红书公开帖OCR入库第13批（DOC+4图同卷，部分原答案双验一致其余自制）；入库12题；12题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "生物必修一第二章组成细胞的分子章末达标卷（小红书图片套卷5张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（必修1第二章组成细胞的分子章末达标卷）",
+   "questionCount": 12,
+   "structure": {
+    "objective": 10,
+    "subjective": 2
+   },
+   "structuredFile": "mock-xhs13-bio-bixiu1-ch2.json",
+   "subject": "生物",
+   "title": "生物必修一第二章组成细胞的分子章末达标卷",
+   "totalScore": 74,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "生物必修一第四章细胞的物质输入和输出章末达标卷（小红书图片套卷5张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs13-bio-bixiu1-ch4",
+   "note": "小红书公开帖OCR入库第13批（DOC+4图同卷，部分原答案双验一致其余自制）；入库11题，双解1题跳过；11题已结构化进考点匹配池",
+   "paperFile": {
+    "filename": "生物必修一第四章细胞的物质输入和输出章末达标卷（小红书图片套卷5张）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（必修1第四章细胞的物质输入和输出章末达标卷）",
+   "questionCount": 11,
+   "structure": {
+    "objective": 9,
+    "subjective": 2
+   },
+   "structuredFile": "mock-xhs13-bio-bixiu1-ch4.json",
+   "subject": "生物",
+   "title": "生物必修一第四章细胞的物质输入和输出章末达标卷",
+   "totalScore": 74,
+   "year": 2025
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 170,
-   "structured": 2091
+   "papers": 173,
+   "structured": 2163
   },
   "数学": {
-   "papers": 183,
-   "structured": 2296
+   "papers": 188,
+   "structured": 2391
   },
   "物理": {
-   "papers": 133,
-   "structured": 1516
+   "papers": 138,
+   "structured": 1595
   },
   "生物": {
-   "papers": 160,
-   "structured": 2061
+   "papers": 162,
+   "structured": 2084
   },
   "英语": {
    "papers": 218,
@@ -26630,10 +27095,10 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 864,
-  "searchIndexEntries": 681,
-  "structuredPapers": 857,
-  "structuredQuestions": 12049
+  "papers": 879,
+  "searchIndexEntries": 696,
+  "structuredPapers": 872,
+  "structuredQuestions": 12318
  },
  "updatedAt": "2026-12-13",
  "version": 92

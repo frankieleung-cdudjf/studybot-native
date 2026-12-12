@@ -1,0 +1,611 @@
+{
+ "paper": {
+  "id": "mock-xhs13-math-bixiu2-ch6",
+  "province": "全国",
+  "subject": "数学",
+  "year": 2025,
+  "duration": 120,
+  "totalScore": 150,
+  "title": "第六章《平面向量及其应用》同步单元必刷卷（培优卷）",
+  "answerNote": "图片f029-f032为试卷4页（f033为遮挡首页、f029为干净首页，顺序f029、f030、f031、f032），无答案；全部自制参考答案并逐题独立复算，解析以「（自制参考答案）」开头。卷面单选8题、多选3题、填空3题、解答5题（13/15/15/17/17分），合计150分；卷面未标注考试时长与年份，按120分钟、2025年入库，province按全国。入库19题全，跳过0题。第2、3、4、5、6、15题图已转述入题干并带重绘figureSvg。"
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS13-MATH-BIXIU2-CH6-01",
+   "paperId": "mock-xhs13-math-bixiu2-ch6",
+   "no": 1,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "下列命题错误的是（　）",
+   "options": [
+    "A. 若向量a与向量b都是单位向量，则向量a=向量b",
+    "B. “|向量a|=|向量b|”是“向量a=向量b”的必要不充分条件",
+    "C. 若向量a，向量b都为非零向量，则使向量a/|向量a|+向量b/|向量b|=向量0成立的条件是向量a与向量b反向共线",
+    "D. 若向量a=向量b，向量b=向量c，则向量a=向量c"
+   ],
+   "answer": "A",
+   "analysis": "（自制参考答案）单位向量模相等但方向可以不同，A错误。B、C、D均正确。故选A。",
+   "tags": [
+    "必修二第六章·平面向量概念",
+    "零向量、单位向量、相等向量与共线向量",
+    "向量概念的辨析题",
+    "单位向量",
+    "相等向量"
+   ],
+   "checkpointTags": [
+    "零向量、单位向量、相等向量与共线向量",
+    "向量概念的辨析题"
+   ],
+   "source": "第六章《平面向量及其应用》同步单元必刷卷（培优卷）第1题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-BIXIU2-CH6-02",
+   "paperId": "mock-xhs13-math-bixiu2-ch6",
+   "no": 2,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "如图，在△ABC中，AB=6，AC=3，∠BAC=π/2，向量BD=2向量DC，则向量AB·向量AD=（　）（图示：A为直角顶点，C在A正上方，B在A正右方，D在斜边BC上）",
+   "options": [
+    "A. 9",
+    "B. 18",
+    "C. 6",
+    "D. 12"
+   ],
+   "answer": "D",
+   "analysis": "（自制参考答案）D分BC的比为2∶1，向量AD=(1/3)向量AB+(2/3)向量AC。由AB⊥AC得向量AB·向量AD=(1/3)|向量AB|^2=(1/3)·36=12。故选D。",
+   "tags": [
+    "必修二第六章·平面向量数量积",
+    "向量的数量积的概念与几何意义",
+    "平面向量基本定理与基底",
+    "定比分点与中点坐标 *",
+    "基底分解",
+    "定比分点"
+   ],
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "平面向量基本定理与基底",
+    "定比分点与中点坐标 *"
+   ],
+   "source": "第六章《平面向量及其应用》同步单元必刷卷（培优卷）第2题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><polygon class=\"ln\" points=\"70,185 290,185 70,55\"/><line class=\"ln\" x1=\"70\" y1=\"185\" x2=\"150\" y2=\"102\"/><circle class=\"pt\" cx=\"70\" cy=\"185\" r=\"2.4\"/><text x=\"54\" y=\"190\">A</text><circle class=\"pt\" cx=\"290\" cy=\"185\" r=\"2.4\"/><text x=\"296\" y=\"190\">B</text><circle class=\"pt\" cx=\"70\" cy=\"55\" r=\"2.4\"/><text x=\"54\" y=\"60\">C</text><circle class=\"pt\" cx=\"150\" cy=\"102\" r=\"2.4\"/><text x=\"154\" y=\"96\">D</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><polygon class=\"ln\" points=\"70,185 290,185 70,55\"/><line class=\"ln\" x1=\"70\" y1=\"185\" x2=\"150\" y2=\"102\"/><circle class=\"pt\" cx=\"70\" cy=\"185\" r=\"2.4\"/><text x=\"54\" y=\"190\">A</text><circle class=\"pt\" cx=\"290\" cy=\"185\" r=\"2.4\"/><text x=\"296\" y=\"190\">B</text><circle class=\"pt\" cx=\"70\" cy=\"55\" r=\"2.4\"/><text x=\"54\" y=\"60\">C</text><circle class=\"pt\" cx=\"150\" cy=\"102\" r=\"2.4\"/><text x=\"154\" y=\"96\">D</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-BIXIU2-CH6-03",
+   "paperId": "mock-xhs13-math-bixiu2-ch6",
+   "no": 3,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "如图，圆M为△ABC的外接圆，AB=4，AC=6，N为边BC的中点，则向量AN·向量AM=（　）（图示：A在圆上部，B在右侧，C在左侧，N在BC上，M为圆心位于N下方）",
+   "options": [
+    "A. 10",
+    "B. 13",
+    "C. 18",
+    "D. 26"
+   ],
+   "answer": "B",
+   "analysis": "（自制参考答案）M为外接圆圆心，向量AM在向量AB、向量AC方向上的投影分别为|AB|/2、|AC|/2，故向量AM·向量AB=|AB|^2/2=8，向量AM·向量AC=|AC|^2/2=18。N为BC中点，向量AN=(向量AB+向量AC)/2，故向量AN·向量AM=(8+18)/2=13。故选B。",
+   "tags": [
+    "必修二第六章·平面向量数量积",
+    "数量积判定垂直与求投影",
+    "向量的数量积的概念与几何意义",
+    "定比分点与中点坐标 *",
+    "外接圆圆心投影",
+    "中点向量"
+   ],
+   "checkpointTags": [
+    "数量积判定垂直与求投影",
+    "向量的数量积的概念与几何意义",
+    "定比分点与中点坐标 *"
+   ],
+   "source": "第六章《平面向量及其应用》同步单元必刷卷（培优卷）第3题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><circle class=\"ln\" cx=\"168\" cy=\"128\" r=\"88\"/><polygon class=\"ln\" points=\"175,42 285,95 52,140\"/><line class=\"ln\" x1=\"175\" y1=\"42\" x2=\"168\" y2=\"118\"/><line class=\"ln\" x1=\"175\" y1=\"42\" x2=\"168\" y2=\"168\"/><circle class=\"pt\" cx=\"175\" cy=\"42\" r=\"2.4\"/><text x=\"171\" y=\"34\">A</text><circle class=\"pt\" cx=\"285\" cy=\"95\" r=\"2.4\"/><text x=\"292\" y=\"100\">B</text><circle class=\"pt\" cx=\"52\" cy=\"140\" r=\"2.4\"/><text x=\"36\" y=\"145\">C</text><circle class=\"pt\" cx=\"168\" cy=\"118\" r=\"2.4\"/><text x=\"150\" y=\"123\">N</text><circle class=\"pt\" cx=\"168\" cy=\"168\" r=\"2.4\"/><text x=\"164\" y=\"188\">M</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><circle class=\"ln\" cx=\"168\" cy=\"128\" r=\"88\"/><polygon class=\"ln\" points=\"175,42 285,95 52,140\"/><line class=\"ln\" x1=\"175\" y1=\"42\" x2=\"168\" y2=\"118\"/><line class=\"ln\" x1=\"175\" y1=\"42\" x2=\"168\" y2=\"168\"/><circle class=\"pt\" cx=\"175\" cy=\"42\" r=\"2.4\"/><text x=\"171\" y=\"34\">A</text><circle class=\"pt\" cx=\"285\" cy=\"95\" r=\"2.4\"/><text x=\"292\" y=\"100\">B</text><circle class=\"pt\" cx=\"52\" cy=\"140\" r=\"2.4\"/><text x=\"36\" y=\"145\">C</text><circle class=\"pt\" cx=\"168\" cy=\"118\" r=\"2.4\"/><text x=\"150\" y=\"123\">N</text><circle class=\"pt\" cx=\"168\" cy=\"168\" r=\"2.4\"/><text x=\"164\" y=\"188\">M</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-BIXIU2-CH6-04",
+   "paperId": "mock-xhs13-math-bixiu2-ch6",
+   "no": 4,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "如图，在△ABC中，M为线段BC的中点，G为线段AM上一点，向量AG=2向量GM，过点G的直线分别交直线AB，AC于P，Q两点，向量AB=x向量AP（x>0），向量AC=y向量AQ（y>0），则4/x+1/(y+1)的最小值为（　）（图示：A在顶部，M在BC上，G在AM上，直线PGQ交AB于P、AC于Q）",
+   "options": [
+    "A. 3/4",
+    "B. 9/4",
+    "C. 3",
+    "D. 9"
+   ],
+   "answer": "B",
+   "analysis": "（自制参考答案）向量AG=(1/3)(向量AB+向量AC)=(x/3)向量AP+(y/3)向量AQ。P，G，Q共线得x/3+y/3=1，即x+y=3。于是4/x+1/(y+1)=4/x+1/(4-x)（0<x<3）。由基本不等式或求导式配方：4/x+1/(4-x)-9/4=(3x-8)^2/[4x(4-x)]≥0，当x=8/3，y=1/3时取等号。最小值9/4，选B。",
+   "tags": [
+    "必修二第六章·平面向量培优",
+    "平面向量综合问题（几何图形中的向量表示与最值）",
+    "向量共线定理",
+    "基本不等式求最值的综合应用",
+    "三点共线系数和",
+    "条件最值"
+   ],
+   "checkpointTags": [
+    "平面向量综合问题（几何图形中的向量表示与最值）",
+    "向量共线定理",
+    "基本不等式求最值的综合应用"
+   ],
+   "source": "第六章《平面向量及其应用》同步单元必刷卷（培优卷）第4题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><polygon class=\"ln\" points=\"180,35 55,200 300,200\"/><line class=\"ln\" x1=\"180\" y1=\"35\" x2=\"178\" y2=\"200\"/><line class=\"ln\" x1=\"105\" y1=\"128\" x2=\"262\" y2=\"168\"/><circle class=\"pt\" cx=\"180\" cy=\"35\" r=\"2.4\"/><text x=\"176\" y=\"27\">A</text><circle class=\"pt\" cx=\"55\" cy=\"200\" r=\"2.4\"/><text x=\"39\" y=\"205\">B</text><circle class=\"pt\" cx=\"300\" cy=\"200\" r=\"2.4\"/><text x=\"306\" y=\"205\">C</text><circle class=\"pt\" cx=\"178\" cy=\"200\" r=\"2.4\"/><text x=\"174\" y=\"218\">M</text><circle class=\"pt\" cx=\"179\" cy=\"145\" r=\"2.4\"/><text x=\"161\" y=\"150\">G</text><circle class=\"pt\" cx=\"105\" cy=\"128\" r=\"2.4\"/><text x=\"89\" y=\"133\">P</text><circle class=\"pt\" cx=\"262\" cy=\"168\" r=\"2.4\"/><text x=\"269\" y=\"173\">Q</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><polygon class=\"ln\" points=\"180,35 55,200 300,200\"/><line class=\"ln\" x1=\"180\" y1=\"35\" x2=\"178\" y2=\"200\"/><line class=\"ln\" x1=\"105\" y1=\"128\" x2=\"262\" y2=\"168\"/><circle class=\"pt\" cx=\"180\" cy=\"35\" r=\"2.4\"/><text x=\"176\" y=\"27\">A</text><circle class=\"pt\" cx=\"55\" cy=\"200\" r=\"2.4\"/><text x=\"39\" y=\"205\">B</text><circle class=\"pt\" cx=\"300\" cy=\"200\" r=\"2.4\"/><text x=\"306\" y=\"205\">C</text><circle class=\"pt\" cx=\"178\" cy=\"200\" r=\"2.4\"/><text x=\"174\" y=\"218\">M</text><circle class=\"pt\" cx=\"179\" cy=\"145\" r=\"2.4\"/><text x=\"161\" y=\"150\">G</text><circle class=\"pt\" cx=\"105\" cy=\"128\" r=\"2.4\"/><text x=\"89\" y=\"133\">P</text><circle class=\"pt\" cx=\"262\" cy=\"168\" r=\"2.4\"/><text x=\"269\" y=\"173\">Q</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-BIXIU2-CH6-05",
+   "paperId": "mock-xhs13-math-bixiu2-ch6",
+   "no": 5,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "如图，在△ABC中，∠BAC=π/3，向量AD=2向量DB，P为CD上一点，且向量AP=m向量AC+(1/2)向量AB，若|向量AC|=3，|向量AB|=4，则向量AP·向量CD的值为（　）（图示：C在顶部，D在AB上，P在CD上，连接AP）",
+   "options": [
+    "A. -7/6",
+    "B. 7/6",
+    "C. -13/12",
+    "D. 13/12"
+   ],
+   "answer": "D",
+   "analysis": "（自制参考答案）向量AD=(2/3)向量AB。P在CD上，设向量AP=s向量AC+(1-s)向量AD=s向量AC+(2(1-s)/3)向量AB，与已知比较得2(1-s)/3=1/2，s=1/4，m=1/4。向量CD=(2/3)向量AB-向量AC，向量AB·向量AC=4·3·cos(π/3)=6。故向量AP·向量CD=[(1/2)向量AB+(1/4)向量AC]·[(2/3)向量AB-向量AC]=(1/3)·16-(1/2)·6+(1/6)·6-(1/4)·9=13/12。故选D。",
+   "tags": [
+    "必修二第六章·平面向量数量积",
+    "平面向量基本定理与基底",
+    "数量积的运算律与夹角、模的计算",
+    "向量共线定理",
+    "基底分解",
+    "三点共线"
+   ],
+   "checkpointTags": [
+    "平面向量基本定理与基底",
+    "数量积的运算律与夹角、模的计算",
+    "向量共线定理"
+   ],
+   "source": "第六章《平面向量及其应用》同步单元必刷卷（培优卷）第5题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><polygon class=\"ln\" points=\"55,195 300,195 150,40\"/><line class=\"ln\" x1=\"150\" y1=\"40\" x2=\"218\" y2=\"195\"/><line class=\"ln\" x1=\"55\" y1=\"195\" x2=\"188\" y2=\"128\"/><circle class=\"pt\" cx=\"55\" cy=\"195\" r=\"2.4\"/><text x=\"39\" y=\"200\">A</text><circle class=\"pt\" cx=\"300\" cy=\"195\" r=\"2.4\"/><text x=\"306\" y=\"200\">B</text><circle class=\"pt\" cx=\"150\" cy=\"40\" r=\"2.4\"/><text x=\"146\" y=\"32\">C</text><circle class=\"pt\" cx=\"218\" cy=\"195\" r=\"2.4\"/><text x=\"214\" y=\"213\">D</text><circle class=\"pt\" cx=\"188\" cy=\"128\" r=\"2.4\"/><text x=\"195\" y=\"133\">P</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><polygon class=\"ln\" points=\"55,195 300,195 150,40\"/><line class=\"ln\" x1=\"150\" y1=\"40\" x2=\"218\" y2=\"195\"/><line class=\"ln\" x1=\"55\" y1=\"195\" x2=\"188\" y2=\"128\"/><circle class=\"pt\" cx=\"55\" cy=\"195\" r=\"2.4\"/><text x=\"39\" y=\"200\">A</text><circle class=\"pt\" cx=\"300\" cy=\"195\" r=\"2.4\"/><text x=\"306\" y=\"200\">B</text><circle class=\"pt\" cx=\"150\" cy=\"40\" r=\"2.4\"/><text x=\"146\" y=\"32\">C</text><circle class=\"pt\" cx=\"218\" cy=\"195\" r=\"2.4\"/><text x=\"214\" y=\"213\">D</text><circle class=\"pt\" cx=\"188\" cy=\"128\" r=\"2.4\"/><text x=\"195\" y=\"133\">P</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-BIXIU2-CH6-06",
+   "paperId": "mock-xhs13-math-bixiu2-ch6",
+   "no": 6,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "某学生体重为m kg，处于如图所示的平衡状态，假设他每只胳膊的最大拉力大小均为(√3/3)mg N（重力加速度大小为g），如果要使胳膊得到充分的锻炼，那么他两只胳膊的夹角最大为（　）（图示：学生双手握单杠悬垂，两臂对称）",
+   "options": [
+    "A. π/6",
+    "B. π/3",
+    "C. π/2",
+    "D. 2π/3"
+   ],
+   "answer": "B",
+   "analysis": "（自制参考答案）两臂拉力合力须与重力平衡，大小为mg。设两臂夹角为θ，每臂拉力为F，则2F·cos(θ/2)=mg。F最大为(√3/3)mg时θ最大：2·(√3/3)mg·cos(θ/2)=mg，cos(θ/2)=√3/2，θ/2=π/6，θ=π/3。故选B。",
+   "tags": [
+    "必修二第六章·平面向量应用",
+    "向量在物理中的应用（力、速度的合成与分解）",
+    "向量的加法与减法（三角形法则、平行四边形法则）",
+    "力的合成",
+    "平衡状态"
+   ],
+   "checkpointTags": [
+    "向量在物理中的应用（力、速度的合成与分解）",
+    "向量的加法与减法（三角形法则、平行四边形法则）"
+   ],
+   "source": "第六章《平面向量及其应用》同步单元必刷卷（培优卷）第6题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><line class=\"ln\" x1=\"60\" y1=\"40\" x2=\"280\" y2=\"40\"/><line class=\"ln\" x1=\"60\" y1=\"40\" x2=\"60\" y2=\"210\"/><line class=\"ln\" x1=\"280\" y1=\"40\" x2=\"280\" y2=\"210\"/><line class=\"ln\" x1=\"130\" y1=\"40\" x2=\"160\" y2=\"95\"/><line class=\"ln\" x1=\"210\" y1=\"40\" x2=\"180\" y2=\"95\"/><line class=\"ln\" x1=\"170\" y1=\"80\" x2=\"170\" y2=\"150\"/><line class=\"ln\" x1=\"170\" y1=\"150\" x2=\"140\" y2=\"205\"/><line class=\"ln\" x1=\"170\" y1=\"150\" x2=\"200\" y2=\"205\"/><circle class=\"ln\" cx=\"170\" cy=\"68\" r=\"13\"/><text x=\"118\" y=\"30\">单杠</text><text x=\"105\" y=\"228\">两臂悬垂平衡示意</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><line class=\"ln\" x1=\"60\" y1=\"40\" x2=\"280\" y2=\"40\"/><line class=\"ln\" x1=\"60\" y1=\"40\" x2=\"60\" y2=\"210\"/><line class=\"ln\" x1=\"280\" y1=\"40\" x2=\"280\" y2=\"210\"/><line class=\"ln\" x1=\"130\" y1=\"40\" x2=\"160\" y2=\"95\"/><line class=\"ln\" x1=\"210\" y1=\"40\" x2=\"180\" y2=\"95\"/><line class=\"ln\" x1=\"170\" y1=\"80\" x2=\"170\" y2=\"150\"/><line class=\"ln\" x1=\"170\" y1=\"150\" x2=\"140\" y2=\"205\"/><line class=\"ln\" x1=\"170\" y1=\"150\" x2=\"200\" y2=\"205\"/><circle class=\"ln\" cx=\"170\" cy=\"68\" r=\"13\"/><text x=\"118\" y=\"30\">单杠</text><text x=\"105\" y=\"228\">两臂悬垂平衡示意</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-BIXIU2-CH6-07",
+   "paperId": "mock-xhs13-math-bixiu2-ch6",
+   "no": 7,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "平面四边形ABCD中，AB=2，AC=2√3，AC⊥AB，∠ADC=2π/3，则向量AD·向量AB的最小值为（　）",
+   "options": [
+    "A. -√3",
+    "B. -2√3",
+    "C. -1",
+    "D. -2"
+   ],
+   "answer": "D",
+   "analysis": "（自制参考答案）建系：A(0，0)，B(2，0)，C(0，2√3)，D(x，y)位于AC左侧。∠ADC=2π/3的点D轨迹是圆心(1，√3)、半径2的圆在AC左侧的弧（该圆上左端点(-1，√3)处两向量DA=(1，-√3)，DC=(1，√3)夹角余弦为-1/2，符合）。故x的最小值为-1，向量AD·向量AB=2x的最小值为-2。故选D。",
+   "tags": [
+    "必修二第六章·平面向量培优",
+    "用坐标法解决平面几何问题",
+    "数量积的坐标表示（模、夹角、垂直）",
+    "平面向量综合问题（几何图形中的向量表示与最值）",
+    "坐标法",
+    "圆的轨迹",
+    "数量积最值"
+   ],
+   "checkpointTags": [
+    "用坐标法解决平面几何问题",
+    "数量积的坐标表示（模、夹角、垂直）",
+    "平面向量综合问题（几何图形中的向量表示与最值）"
+   ],
+   "source": "第六章《平面向量及其应用》同步单元必刷卷（培优卷）第7题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-BIXIU2-CH6-08",
+   "paperId": "mock-xhs13-math-bixiu2-ch6",
+   "no": 8,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "单选",
+   "score": 5,
+   "stem": "在△ABC中，角A，B，C所对的边分别为a，b，c，2a·sinA-b·sinB=3c·sinC，若S表示△ABC的面积，则S/b^2的最大值为（　）",
+   "options": [
+    "A. √7/4",
+    "B. √10/6",
+    "C. 2√3/3",
+    "D. √5/2"
+   ],
+   "answer": "D",
+   "analysis": "（自制参考答案）由正弦定理a·sinA=a^2/(2R)等，条件化为2a^2-b^2=3c^2。记t=a/c，则b^2/c^2=2t^2-3，cosB=(a^2+c^2-b^2)/(2ac)=(4-t^2)/(2t)。S/b^2=(1/2·ac·sinB)/b^2，平方后得(S/b^2)^2=[4t^2-(t^2-4)^2]/[16(2t^2-3)^2]。记u=t^2，5/4-(S/b^2)^2=(9u-14)^2/[16(2u-3)^2]≥0，故S/b^2≤√5/2，当t^2=14/9时取等号（此时三边成三角形）。故选D。",
+   "tags": [
+    "必修二第六章·解三角形",
+    "边角互化与齐次式处理",
+    "三角形面积公式体系",
+    "解三角形中的范围与最值问题",
+    "正弦定理边角互化",
+    "面积比最值",
+    "配方证明"
+   ],
+   "checkpointTags": [
+    "边角互化与齐次式处理",
+    "三角形面积公式体系",
+    "解三角形中的范围与最值问题"
+   ],
+   "source": "第六章《平面向量及其应用》同步单元必刷卷（培优卷）第8题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-BIXIU2-CH6-09",
+   "paperId": "mock-xhs13-math-bixiu2-ch6",
+   "no": 9,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 6,
+   "stem": "在梯形ABCD中，AB//CD，AB=1，CD=3，cos∠DAC=√2/4，cos∠ACD=3/4，则（　）",
+   "options": [
+    "A. AD=3√2/2",
+    "B. cos∠BAD=-√2/4",
+    "C. 向量BA·向量AD=-3/4",
+    "D. AC⊥BD"
+   ],
+   "answer": "ABD",
+   "analysis": "（自制参考答案）AB//CD得∠BAC=∠ACD，cos∠BAC=3/4，sin∠BAC=√7/4；sin∠DAC=√14/4。A：△ADC中由正弦定理CD/sin∠DAC=AD/sin∠ACD，3/(√14/4)=AD/(√7/4)，AD=3√2/2，正确。B：∠BAD=∠BAC+∠DAC，cos∠BAD=(3/4)(√2/4)-(√7/4)(√14/4)=-√2/4，正确。C：向量BA与向量AD夹角为π-∠BAD，数量积=1·(3√2/2)·(√2/4)=3/4≠-3/4，错误。D：△ADC中cos∠ADC=-cos(∠DAC+∠ACD)=√2/4，sin∠ADC=√14/4，由正弦定理AC=3。建系A(0，0)，B(1，0)，则C=(9/4，3√7/4)，D=C-(3，0)=(-3/4，3√7/4)，向量AC·向量BD=(9/4)(-7/4)+(3√7/4)(3√7/4)=0，AC⊥BD，正确。故选ABD。",
+   "tags": [
+    "必修二第六章·解三角形与向量",
+    "正弦定理",
+    "两角和与差的正弦、余弦、正切公式",
+    "数量积判定垂直与求投影",
+    "用坐标法解决平面几何问题",
+    "梯形",
+    "向量垂直"
+   ],
+   "checkpointTags": [
+    "正弦定理",
+    "两角和与差的正弦、余弦、正切公式",
+    "数量积判定垂直与求投影"
+   ],
+   "source": "第六章《平面向量及其应用》同步单元必刷卷（培优卷）第9题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-BIXIU2-CH6-10",
+   "paperId": "mock-xhs13-math-bixiu2-ch6",
+   "no": 10,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 6,
+   "stem": "点O，H分别是△ABC的外心、垂心，则下列选项正确的是（　）",
+   "options": [
+    "A. 若向量BD=λ(向量BA/|向量BA|+向量BC/|向量BC|)，且向量BD=μ向量BA+(1-μ)向量BC，则向量AD=向量DC",
+    "B. 若2向量BO=向量BA+向量BC，且AB=2，则向量AC·向量AB=4",
+    "C. 若∠B=π/3，向量OB=m向量OA+n向量OC，则m+n的取值范围为[-2，1)",
+    "D. 若2向量HA+3向量HB+4向量HC=向量0，则cos∠BHC=-√10/5"
+   ],
+   "answer": "BCD",
+   "analysis": "（自制参考答案）A：前式说明BD平分∠B，后式说明D在AC上，角平分线不一定过AC中点，错误。B：2向量BO=向量BA+向量BC说明O为AC中点，结合O为外心知AC为直径、∠B=π/2，向量AC·向量AB=向量AB·(向量AB+向量BC)=|AB|^2=4，正确。C：∠B=π/3得∠AOC=2π/3。以OA，OC的角平分线方向为轴分解向量OB可得m+n=2cosφ，其中φ为向量OB与该平分线方向的夹角，B在优弧AC上时cosφ∈[-1，1/2)，故m+n∈[-2，1)，正确。D：以H为原点记向量HA，向量HB，向量HC为a，b，c，垂心性质给出a·b=b·c=c·a（记为k<0）。由2a+3b+4c=0分别与b，c作数量积得|b|^2=-2k，|c|^2=-5k/4，故cos∠BHC=k/(|b||c|)=-√10/5，正确。故选BCD。",
+   "tags": [
+    "必修二第六章·平面向量培优",
+    "平面向量综合问题（几何图形中的向量表示与最值）",
+    "平面向量基本定理与基底",
+    "数量积的运算律与夹角、模的计算",
+    "外心与垂心",
+    "角平分线向量",
+    "基底分解"
+   ],
+   "checkpointTags": [
+    "平面向量综合问题（几何图形中的向量表示与最值）",
+    "平面向量基本定理与基底",
+    "数量积的运算律与夹角、模的计算"
+   ],
+   "source": "第六章《平面向量及其应用》同步单元必刷卷（培优卷）第10题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-BIXIU2-CH6-11",
+   "paperId": "mock-xhs13-math-bixiu2-ch6",
+   "no": 11,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "多选",
+   "score": 6,
+   "stem": "已知△ABC的三个内角A，B，C的对边分别是a，b，c，面积为(√3/4)(a^2+c^2-b^2)，则下列说法正确的是（　）",
+   "options": [
+    "A. cosA·cosC的取值范围是(-1/2，1/4]",
+    "B. 若D为边AC的中点，且BD=1，则△ABC的面积的最大值为√3/3",
+    "C. 若△ABC是锐角三角形，则a/c的取值范围是(1/2，2)",
+    "D. 若角B的平分线BE与边AC相交于点E，且BE=√3，则a+4c的最小值为10"
+   ],
+   "answer": "ABC",
+   "analysis": "（自制参考答案）面积=(1/2)ac·sinB=(√3/4)(a^2+c^2-b^2)=(√3/2)ac·cosB，得tanB=√3，B=π/3。A：A+C=2π/3，cosA·cosC=(1/2)[cos(A+C)+cos(A-C)]=(1/2)[-1/2+cos(A-C)]，A-C∈(-2π/3，2π/3)，得范围(-1/2，1/4]，正确。B：中线公式a^2+c^2=2BD^2+b^2/2，结合b^2=a^2+c^2-ac得a^2+c^2=4-ac≥2ac，ac≤4/3，面积=(√3/4)ac≤√3/3，正确。C：锐角时A∈(π/6，π/2)，a/c=sinA/sinC随A增大而增大，范围(1/2，2)，正确。D：由面积分解(√3/4)ac=(1/2)·√3·(a+c)·sin(π/6)，得ac=a+c，即1/a+1/c=1，a+4c=(a+4c)(1/a+1/c)=5+a/c+4c/a≥9，最小值9≠10，错误。故选ABC。",
+   "tags": [
+    "必修二第六章·解三角形",
+    "三角形面积公式体系",
+    "余弦定理及其推论",
+    "解三角形中的范围与最值问题",
+    "两角和与差的正弦、余弦、正切公式",
+    "面积公式求角",
+    "中线与角平分线",
+    "范围最值"
+   ],
+   "checkpointTags": [
+    "三角形面积公式体系",
+    "余弦定理及其推论",
+    "解三角形中的范围与最值问题"
+   ],
+   "source": "第六章《平面向量及其应用》同步单元必刷卷（培优卷）第11题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-BIXIU2-CH6-12",
+   "paperId": "mock-xhs13-math-bixiu2-ch6",
+   "no": 12,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "在△ABC中，AB=3，AC=2，∠BAC=120°，向量BM=λ向量BC，N为AC中点，若向量AM·向量BN=-1/6，则实数λ的值为______。",
+   "options": [],
+   "answer": "2/3",
+   "analysis": "（自制参考答案）向量AM=(1-λ)向量AB+λ向量AC，向量BN=(1/2)向量AC-向量AB。|AB|^2=9，|AC|^2=4，向量AB·向量AC=3·2·cos120°=-3。展开数量积得-21/2+(31/2)λ=-1/6，解得λ=2/3。",
+   "tags": [
+    "必修二第六章·平面向量数量积",
+    "平面向量基本定理与基底",
+    "数量积的运算律与夹角、模的计算",
+    "基底分解求参数"
+   ],
+   "checkpointTags": [
+    "平面向量基本定理与基底",
+    "数量积的运算律与夹角、模的计算"
+   ],
+   "source": "第六章《平面向量及其应用》同步单元必刷卷（培优卷）第12题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-BIXIU2-CH6-13",
+   "paperId": "mock-xhs13-math-bixiu2-ch6",
+   "no": 13,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "△ABC的内角A，B，C的对边分别为a，b，c，已知b·sinC+c·sinB=4a·sinB·sinC，b^2+c^2-a^2=8，则△ABC的面积为______。",
+   "options": [],
+   "answer": "2√3/3",
+   "analysis": "（自制参考答案）由正弦定理，左边=bc/R（R为外接圆半径），右边=abc/R^2，故R=a，sinA=a/(2R)=1/2。b^2+c^2-a^2=2bc·cosA=8>0得cosA>0，A=π/6，bc=8/√3。面积=(1/2)bc·sinA=(1/4)bc=2/√3=2√3/3。",
+   "tags": [
+    "必修二第六章·解三角形",
+    "正弦定理",
+    "余弦定理及其推论",
+    "三角形面积公式体系",
+    "边角互化",
+    "面积计算"
+   ],
+   "checkpointTags": [
+    "正弦定理",
+    "余弦定理及其推论",
+    "三角形面积公式体系"
+   ],
+   "source": "第六章《平面向量及其应用》同步单元必刷卷（培优卷）第13题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-BIXIU2-CH6-14",
+   "paperId": "mock-xhs13-math-bixiu2-ch6",
+   "no": 14,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空",
+   "score": 5,
+   "stem": "△ABC中，∠ABC的角平分线BD交AC于D点，若BD=1且∠ABC=2π/3，则S△ABC面积的最小值为______。",
+   "options": [],
+   "answer": "√3",
+   "analysis": "（自制参考答案）记AB=c，BC=a。面积分解：(1/2)ac·sin(2π/3)=(1/2)(a+c)·1·sin(π/3)，得ac=a+c。由(a+c)^2≥4ac得(ac)^2≥4ac，ac≥4。面积=(√3/4)ac≥√3，当a=c=2时取等号。最小值√3。",
+   "tags": [
+    "必修二第六章·解三角形",
+    "三角形面积公式体系",
+    "基本不等式求最值的综合应用",
+    "角平分线面积分解",
+    "面积最小值"
+   ],
+   "checkpointTags": [
+    "三角形面积公式体系",
+    "基本不等式求最值的综合应用"
+   ],
+   "source": "第六章《平面向量及其应用》同步单元必刷卷（培优卷）第14题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-BIXIU2-CH6-15",
+   "paperId": "mock-xhs13-math-bixiu2-ch6",
+   "no": 15,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 13,
+   "stem": "在直角梯形ABCD中，已知向量AB=2向量DC，AD⊥AB，|向量AD|=|向量CD|=1，动点E、F分别在线段DC和BC上，且向量BF=λ向量BC，向量DE=(1-λ)向量DC。（1）当λ=2/3时，求向量AC·向量EF的值；（2）求向量AE，向量EF的夹角；（3）求|向量AE+(1/2)向量AF|的取值范围。（图示：A左下，B右下，D左上，C在上边，E在DC上，F在BC上）",
+   "options": [],
+   "answer": "（1）2/3；（2）π/2；（3）[√10/2，√5]",
+   "analysis": "（自制参考答案）建系A(0，0)，B(2，0)，D(0，1)，C(1，1)，则E(1-λ，1)，F(2-λ，λ)，0≤λ≤1。向量EF=(1，λ-1)。（1）λ=2/3时向量AC=(1，1)，向量EF=(1，-1/3)，数量积=2/3。（2）向量AE=(1-λ，1)，向量AE·向量EF=(1-λ)+(λ-1)=0，夹角为π/2。（3）向量AE+(1/2)向量AF=(2-3λ/2，1+λ/2)，模的平方=5-5λ+(5/2)λ^2=(5/2)(λ-1)^2+5/2，在λ∈[0，1]上递减，值域为[5/2，5]，故模的取值范围为[√10/2，√5]。",
+   "tags": [
+    "必修二第六章·平面向量坐标法",
+    "用坐标法解决平面几何问题",
+    "数量积的坐标表示（模、夹角、垂直）",
+    "平面向量综合问题（几何图形中的向量表示与最值）",
+    "直角梯形",
+    "动点向量模的范围"
+   ],
+   "checkpointTags": [
+    "用坐标法解决平面几何问题",
+    "数量积的坐标表示（模、夹角、垂直）",
+    "平面向量综合问题（几何图形中的向量表示与最值）"
+   ],
+   "source": "第六章《平面向量及其应用》同步单元必刷卷（培优卷）第15题（小红书公开帖）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><polygon class=\"ln\" points=\"60,195 300,195 180,70 60,70\"/><line class=\"ln\" x1=\"60\" y1=\"195\" x2=\"145\" y2=\"70\"/><line class=\"ln\" x1=\"145\" y1=\"70\" x2=\"238\" y2=\"132\"/><line class=\"ln\" x1=\"60\" y1=\"195\" x2=\"238\" y2=\"132\"/><circle class=\"pt\" cx=\"60\" cy=\"195\" r=\"2.4\"/><text x=\"44\" y=\"200\">A</text><circle class=\"pt\" cx=\"300\" cy=\"195\" r=\"2.4\"/><text x=\"306\" y=\"200\">B</text><circle class=\"pt\" cx=\"180\" cy=\"70\" r=\"2.4\"/><text x=\"186\" y=\"66\">C</text><circle class=\"pt\" cx=\"60\" cy=\"70\" r=\"2.4\"/><text x=\"44\" y=\"75\">D</text><circle class=\"pt\" cx=\"145\" cy=\"70\" r=\"2.4\"/><text x=\"141\" y=\"62\">E</text><circle class=\"pt\" cx=\"238\" cy=\"132\" r=\"2.4\"/><text x=\"245\" y=\"137\">F</text></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 230\" width=\"340\" height=\"230\" font-family=\"Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif\"><style>text{font-size:15px;fill:#222}.ln{stroke:#222;stroke-width:1.6;fill:none}.ds{stroke:#222;stroke-width:1.3;fill:none;stroke-dasharray:5 4}.pt{fill:#222}</style><polygon class=\"ln\" points=\"60,195 300,195 180,70 60,70\"/><line class=\"ln\" x1=\"60\" y1=\"195\" x2=\"145\" y2=\"70\"/><line class=\"ln\" x1=\"145\" y1=\"70\" x2=\"238\" y2=\"132\"/><line class=\"ln\" x1=\"60\" y1=\"195\" x2=\"238\" y2=\"132\"/><circle class=\"pt\" cx=\"60\" cy=\"195\" r=\"2.4\"/><text x=\"44\" y=\"200\">A</text><circle class=\"pt\" cx=\"300\" cy=\"195\" r=\"2.4\"/><text x=\"306\" y=\"200\">B</text><circle class=\"pt\" cx=\"180\" cy=\"70\" r=\"2.4\"/><text x=\"186\" y=\"66\">C</text><circle class=\"pt\" cx=\"60\" cy=\"70\" r=\"2.4\"/><text x=\"44\" y=\"75\">D</text><circle class=\"pt\" cx=\"145\" cy=\"70\" r=\"2.4\"/><text x=\"141\" y=\"62\">E</text><circle class=\"pt\" cx=\"238\" cy=\"132\" r=\"2.4\"/><text x=\"245\" y=\"137\">F</text></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-BIXIU2-CH6-16",
+   "paperId": "mock-xhs13-math-bixiu2-ch6",
+   "no": 16,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 15,
+   "stem": "已知向量m=(cosx+sinx，√3·sinx)，向量n=(cosx-sinx，2cosx)，函数g(x)=向量m·向量n。（1）求g(x)的最小正周期；（2）若函数f(x)=g(x)-a在区间[0，π/2]上恰有两个零点，求实数a的取值范围。",
+   "options": [],
+   "answer": "（1）π；（2）1≤a<2",
+   "analysis": "（自制参考答案）g(x)=(cosx+sinx)(cosx-sinx)+2√3·sinx·cosx=cos2x+√3·sin2x=2sin(2x+π/6)。（1）最小正周期为2π/2=π。（2）x∈[0，π/2]时2x+π/6∈[π/6，7π/6]，g(x)先由1增至2再减至-1。方程g(x)=a恰有两解当且仅当1≤a<2（a=1时两解为x=0与x=π/3）。",
+   "tags": [
+    "必修二第六章·向量与三角函数",
+    "数量积的坐标表示（模、夹角、垂直）",
+    "半角与辅助角公式（a sin x + b cos x 的化简）",
+    "二倍角公式及其变形",
+    "辅助角公式",
+    "零点个数求参数"
+   ],
+   "checkpointTags": [
+    "数量积的坐标表示（模、夹角、垂直）",
+    "半角与辅助角公式（a sin x + b cos x 的化简）",
+    "二倍角公式及其变形"
+   ],
+   "source": "第六章《平面向量及其应用》同步单元必刷卷（培优卷）第16题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-BIXIU2-CH6-17",
+   "paperId": "mock-xhs13-math-bixiu2-ch6",
+   "no": 17,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 15,
+   "stem": "记△ABC的内角A、B、C的对边分别为a，b，c，已知sinC=√2·cosB，a^2+b^2-c^2=√2·ab。（1）求B；（2）若△ABC的面积为3+√3，求c。",
+   "options": [],
+   "answer": "（1）B=π/3；（2）c=2√2",
+   "analysis": "（自制参考答案）（1）cosC=(a^2+b^2-c^2)/(2ab)=√2/2，C=π/4。sinC=√2/2=√2·cosB，cosB=1/2，B=π/3。（2）A=π-B-C=5π/12。由正弦定理a=c·sinA/sinC，b=c·sinB/sinC，面积=(1/2)ab·sinC=c^2(3+√3)/8。令其等于3+√3得c^2=8，c=2√2。",
+   "tags": [
+    "必修二第六章·解三角形",
+    "余弦定理及其推论",
+    "正弦定理",
+    "三角形面积公式体系",
+    "余弦定理求角",
+    "面积求边"
+   ],
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "正弦定理",
+    "三角形面积公式体系"
+   ],
+   "source": "第六章《平面向量及其应用》同步单元必刷卷（培优卷）第17题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-BIXIU2-CH6-18",
+   "paperId": "mock-xhs13-math-bixiu2-ch6",
+   "no": 18,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 17,
+   "stem": "在△ABC中，角A，B，C的对边分别为a，b，c，已知a·sinA+a·sinC·cosB+b·sinC·cosA=b·sinB+c·sinA。（1）求角B的大小；（2）若a=2，且△ABC为锐角三角形，求△ABC的周长的取值范围；（3）若b^2=ac，且外接圆半径为2，圆心为O，P为圆O上的一动点，试求向量PA·向量PB的取值范围。",
+   "options": [],
+   "answer": "（1）B=π/3；（2）(3+√3，6+2√3)；（3）[-2，6]",
+   "analysis": "（自制参考答案）（1）由正弦定理a·sinA=a^2/(2R)等，条件两边同乘2R并用射影关系a·cosB+b·cosA=c整理得a^2+c^2-b^2=ac，cosB=(a^2+c^2-b^2)/(2ac)=1/2，B=π/3。（2）a=2，锐角得A∈(π/6，π/2)。由正弦定理b=√3/sinA，c=2sin(2π/3-A)/sinA，周长=2+[√3+2sin(2π/3-A)]/sinA=3+√3·cot(A/2)。A/2∈(π/12，π/4)，cot(A/2)∈(1，2+√3)，周长范围为(3+√3，6+2√3)。（3）b=2R·sinB=2√3，b^2=12=ac；又a^2+c^2=b^2+ac=24，(a+c)^2=48，a，c是方程t^2-4√3·t+12=0的根，得a=c=2√3，三角形为等边三角形。取AB中点M，则OM=1，|PM|∈[1，3]，向量PA·向量PB=|PM|^2-(c/2)^2=|PM|^2-3∈[-2，6]。",
+   "tags": [
+    "必修二第六章·解三角形与向量",
+    "边角互化与齐次式处理",
+    "解三角形中的范围与最值问题",
+    "平面向量综合问题（几何图形中的向量表示与最值）",
+    "周长范围",
+    "外接圆上动点数量积"
+   ],
+   "checkpointTags": [
+    "边角互化与齐次式处理",
+    "解三角形中的范围与最值问题",
+    "平面向量综合问题（几何图形中的向量表示与最值）"
+   ],
+   "source": "第六章《平面向量及其应用》同步单元必刷卷（培优卷）第18题（小红书公开帖）"
+  },
+  {
+   "id": "MOCK-XHS13-MATH-BIXIU2-CH6-19",
+   "paperId": "mock-xhs13-math-bixiu2-ch6",
+   "no": 19,
+   "subject": "数学",
+   "province": "全国",
+   "year": 2025,
+   "type": "解答",
+   "score": 17,
+   "stem": "记△ABC的内角A，B，C的对边分别为a，b，c，已知cos2B-cos2A=4(cosC-cos^3C)。（1）若C=π/3，求A；（2）若△ABC为锐角三角形，求a/b+b^2/c^2的取值范围。",
+   "options": [],
+   "answer": "（1）A=π/2；（2）(3/2，7/3)",
+   "analysis": "（自制参考答案）左边cos2B-cos2A=2sinC·sin(A-B)，右边=4cosC·sin^2C，两边除以2sinC得sin(A-B)=2cosC·sinC=sin2C。（1）C=π/3时sin(A-B)=√3/2，A+B=2π/3，A-B∈(-2π/3，2π/3)，故A-B=π/3，A=π/2。（2）锐角时由sin(A-B)=sin2C得A-B=2C或A-B=π-2C。前者给出A=π/2+C/2>π/2，与锐角矛盾；后者结合A+B=π-C得B=C/2，A=π-3B，锐角条件给出B∈(π/6，π/4)。a/b=sinA/sinB=sin3B/sinB=4cos^2B-1，b^2/c^2=(sinB/sin2B)^2=1/(4cos^2B)。记t=cos^2B∈(1/2，3/4)，所求式=4t-1+1/(4t)，在t>1/4时递增，范围为(3/2，7/3)。",
+   "tags": [
+    "必修二第六章·解三角形",
+    "二倍角公式及其变形",
+    "三角恒等变换的综合应用",
+    "解三角形中的范围与最值问题",
+    "二倍角化简",
+    "锐角条件",
+    "边比范围"
+   ],
+   "checkpointTags": [
+    "二倍角公式及其变形",
+    "三角恒等变换的综合应用",
+    "解三角形中的范围与最值问题"
+   ],
+   "source": "第六章《平面向量及其应用》同步单元必刷卷（培优卷）第19题（小红书公开帖）"
+  }
+ ]
+}

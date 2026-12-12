@@ -1,0 +1,480 @@
+{
+ "paper": {
+  "id": "MOCK-XHS13-PHYS-ATOM",
+  "province": "全国",
+  "subject": "物理",
+  "year": 2025,
+  "duration": 75,
+  "totalScore": 100,
+  "title": "《第四章 原子结构和波粒二象性 综合复习》",
+  "answerNote": "原卷含答案，解析仅至第2题；已逐题独立复算并与原答案对照，全部一致。省份、年份原卷未标注，记为全国、2025年。"
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS13-PHYS-ATOM-01",
+   "paperId": "MOCK-XHS13-PHYS-ATOM",
+   "no": 1,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "用如图所示的装置研究光电效应现象，用光子能量为11eV的光照射光电管的阴极K，电流表检测到有电流。调节滑动变阻器滑片，当电流表的示数恰好为零时，电压表的示数为6V，下列说法正确的是（ ）（图中电源为反向电压，电压表测AK间电压）",
+   "options": [
+    "A. 金属板的逸出功为6eV",
+    "B. 若用能量为6eV的光子照射阴极K，不能发生光电效应",
+    "C. 将滑片调至滑动变阻器的最左端，此时电流表示数为饱和光电流",
+    "D. 电子的最大初动能为6eV"
+   ],
+   "answer": "D",
+   "analysis": "原卷含答案（解析仅至第2题）；已逐题独立复算并与原答案对照，一致。电流恰为零时反向电压等于遏止电压6V，故光电子最大初动能Ek=eUc=6eV，D对；由Ek=hν-W₀得逸出功W₀=11eV-6eV=5eV，A错；6eV>5eV，能发生光电效应，B错；饱和光电流需正向电压足够大时才出现，C错。与原答案D一致。",
+   "tags": [
+    "光电效应",
+    "遏止电压",
+    "逸出功",
+    "最大初动能"
+   ],
+   "checkpointTags": [
+    "爱因斯坦光电效应方程",
+    "极限频率与逸出功",
+    "光电管与光电流：饱和电流与遏止电压"
+   ],
+   "source": "小红书第13批物理线（综合复习，含答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"90.0\" y=\"57.0\" width=\"60\" height=\"26\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"120\" y=\"57\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">K</text><rect x=\"205.0\" y=\"57.0\" width=\"60\" height=\"26\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"235\" y=\"57\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><line x1=\"90\" y1=\"57\" x2=\"265\" y2=\"57\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"83\" x2=\"90\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"265\" y1=\"83\" x2=\"265\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"150\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"150\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">V</text><circle cx=\"245\" cy=\"150\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"245\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><line x1=\"90\" y1=\"150\" x2=\"135\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"150\" x2=\"230\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"260\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"300\" y1=\"150\" x2=\"300\" y2=\"195\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"135.0\" y=\"187.5\" width=\"90\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"180\" y=\"182\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">滑动变阻器</text><line x1=\"300\" y1=\"195\" x2=\"225\" y2=\"195\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"135\" y1=\"195\" x2=\"60\" y2=\"195\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"195\" x2=\"60\" y2=\"83\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"120\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">光束→阴极K</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"90.0\" y=\"57.0\" width=\"60\" height=\"26\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"120\" y=\"57\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">K</text><rect x=\"205.0\" y=\"57.0\" width=\"60\" height=\"26\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"235\" y=\"57\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><line x1=\"90\" y1=\"57\" x2=\"265\" y2=\"57\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"83\" x2=\"90\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"265\" y1=\"83\" x2=\"265\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"150\" cy=\"150\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"150\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">V</text><circle cx=\"245\" cy=\"150\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"245\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><line x1=\"90\" y1=\"150\" x2=\"135\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"150\" x2=\"230\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"260\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"300\" y1=\"150\" x2=\"300\" y2=\"195\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"135.0\" y=\"187.5\" width=\"90\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"180\" y=\"182\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">滑动变阻器</text><line x1=\"300\" y1=\"195\" x2=\"225\" y2=\"195\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"135\" y1=\"195\" x2=\"60\" y2=\"195\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"195\" x2=\"60\" y2=\"83\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"120\" y=\"38\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">光束→阴极K</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-ATOM-02",
+   "paperId": "MOCK-XHS13-PHYS-ATOM",
+   "no": 2,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "图甲是利用光电管进行光电效应的实验装置。分别用a、b、c三束单色光照射阴极K，调节A、K间电压U，得到光电流I与电压U的关系图象如图乙所示，由图可知（ ）（图乙中a、c两曲线横轴截距相同、a的饱和电流最大，b的遏止电压最大）",
+   "options": [
+    "A. b光子的能量小于a光子的能量",
+    "B. 对于b光，A、K间的电压低于Uc1时，将不能发生光电效应",
+    "C. a光和c光的频率相同，但是a光的强度更强",
+    "D. b光照射时，阴极的逸出功较小"
+   ],
+   "answer": "C",
+   "analysis": "原卷含答案（解析仅至第2题）；已逐题独立复算并与原答案对照，一致。b的遏止电压最大，最大初动能最大，b光子能量大于a，A错；能否发生光电效应取决于入射光频率，与电压无关，B错；a、c遏止电压相同故频率相同，a饱和电流大故强度更强，C对；逸出功由阴极材料决定，D错。与原答案C一致。",
+   "tags": [
+    "光电流曲线",
+    "遏止电压",
+    "饱和电流",
+    "光强"
+   ],
+   "checkpointTags": [
+    "光电效应图像问题",
+    "光电管与光电流：饱和电流与遏止电压",
+    "光电效应现象与实验规律"
+   ],
+   "source": "小红书第13批物理线（综合复习，含答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"90\" y1=\"190\" x2=\"330\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"90\" y1=\"190\" x2=\"90\" y2=\"35\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"328\" y=\"208\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">U</text><text x=\"98\" y=\"39\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">I</text><polyline points=\"70,190 120,110 180,72 320,62\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><polyline points=\"55,190 110,125 180,95 320,88\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><polyline points=\"70,190 115,140 180,122 320,116\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"325\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">a</text><text x=\"325\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">b</text><text x=\"325\" y=\"120\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">c</text><text x=\"58\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">Uc1</text><text x=\"76\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">Uc2</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"90\" y1=\"190\" x2=\"330\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"90\" y1=\"190\" x2=\"90\" y2=\"35\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"328\" y=\"208\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">U</text><text x=\"98\" y=\"39\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">I</text><polyline points=\"70,190 120,110 180,72 320,62\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><polyline points=\"55,190 110,125 180,95 320,88\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><polyline points=\"70,190 115,140 180,122 320,116\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"325\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">a</text><text x=\"325\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">b</text><text x=\"325\" y=\"120\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">c</text><text x=\"58\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">Uc1</text><text x=\"76\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">Uc2</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-ATOM-03",
+   "paperId": "MOCK-XHS13-PHYS-ATOM",
+   "no": 3,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "美国物理学家密立根用精湛的技术测量了光电效应中几个重要的物理量，其中之一是通过测量金属的遏止电压Uc与入射光频率ν，计算出普朗克常量h，并与普朗克根据黑体辐射得出的h相比较，以检验爱因斯坦光电效应方程的正确性。如图所示为根据某次实验作出的Uc-ν图象，下列说法正确的是（ ）（图线与ν轴交点约为4.3×10¹⁴Hz）",
+   "options": [
+    "A. 该图线的斜率表示普朗克常量",
+    "B. 该金属的截止频率约为4.3×10¹⁴Hz",
+    "C. 该金属的截止频率约为5.5×10¹⁴Hz",
+    "D. 该金属的逸出功与入射光的频率成正比"
+   ],
+   "answer": "B",
+   "analysis": "原卷含答案（解析仅至第2题）；已逐题独立复算并与原答案对照，一致。由eUc=hν-W₀得Uc=(h/e)ν-W₀/e，斜率表示h/e，A错；图线横轴截距即截止频率，约4.3×10¹⁴Hz，B对、C错；逸出功由金属决定，D错。与原答案B一致。",
+   "tags": [
+    "密立根实验",
+    "Uc-ν图象",
+    "截止频率",
+    "普朗克常量"
+   ],
+   "checkpointTags": [
+    "光电效应图像问题",
+    "极限频率与逸出功",
+    "爱因斯坦光电效应方程"
+   ],
+   "source": "小红书第13批物理线（综合复习，含答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"70\" y1=\"195\" x2=\"340\" y2=\"195\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"70\" y1=\"195\" x2=\"70\" y2=\"35\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"338\" y=\"213\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">ν/(10¹⁴Hz)</text><text x=\"78\" y=\"39\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">Uc/V</text><line x1=\"105\" y1=\"195\" x2=\"320\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"70\" y=\"213\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">4.0</text><text x=\"130\" y=\"213\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">4.5</text><text x=\"190\" y=\"213\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">5.5</text><text x=\"310\" y=\"213\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">7.0</text><text x=\"48\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">0.2</text><text x=\"48\" y=\"105\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">0.6</text><text x=\"48\" y=\"62\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">1.0</text><line x1=\"70\" y1=\"150\" x2=\"78\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"105\" x2=\"78\" y2=\"105\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"62\" x2=\"78\" y2=\"62\" stroke=\"#111\" stroke-width=\"1.6\"/></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"70\" y1=\"195\" x2=\"340\" y2=\"195\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"70\" y1=\"195\" x2=\"70\" y2=\"35\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"338\" y=\"213\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">ν/(10¹⁴Hz)</text><text x=\"78\" y=\"39\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">Uc/V</text><line x1=\"105\" y1=\"195\" x2=\"320\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"70\" y=\"213\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">4.0</text><text x=\"130\" y=\"213\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">4.5</text><text x=\"190\" y=\"213\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">5.5</text><text x=\"310\" y=\"213\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">7.0</text><text x=\"48\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">0.2</text><text x=\"48\" y=\"105\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">0.6</text><text x=\"48\" y=\"62\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">1.0</text><line x1=\"70\" y1=\"150\" x2=\"78\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"105\" x2=\"78\" y2=\"105\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"62\" x2=\"78\" y2=\"62\" stroke=\"#111\" stroke-width=\"1.6\"/></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-ATOM-04",
+   "paperId": "MOCK-XHS13-PHYS-ATOM",
+   "no": 4,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "氢原子的能级示意图如图所示（n=∞、4、3、2、1能级能量分别为0、-0.85eV、-1.51eV、-3.4eV、-13.6eV），现有大量的氢原子处于n=4的激发态，当向低能级跃迁时，会辐射出若干种不同频率的光，若用这些光照射逸出功为4.54eV的钨时，下列说法中正确的是（ ）",
+   "options": [
+    "A. 氢原子能辐射4种不同频率的光子",
+    "B. 氢原子辐射的光子都能使钨发生光电效应",
+    "C. 氢原子辐射一个光子后，氢原子的核外电子的速率增大",
+    "D. 钨能吸收两个从n=4向n=2能级跃迁的光子而发生光电效应"
+   ],
+   "answer": "C",
+   "analysis": "原卷含答案（解析仅至第2题）；已逐题独立复算并与原答案对照，一致。大量n=4氢原子可辐射6种频率光子，A错；光子能量有0.66eV、1.89eV、2.55eV等小于4.54eV者，不能都使钨发生光电效应，B错；跃迁到低能级后轨道半径减小、电子速率增大，C对；光电效应中一个电子一次吸收一个光子，D错。与原答案C一致。",
+   "tags": [
+    "氢原子能级",
+    "跃迁种数",
+    "光电效应",
+    "电子速率"
+   ],
+   "checkpointTags": [
+    "氢原子的能级",
+    "跃迁种数与谱线条数",
+    "能级跃迁与光子能量"
+   ],
+   "source": "小红书第13批物理线（综合复习，含答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><text x=\"82\" y=\"28\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">n</text><text x=\"288\" y=\"28\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">E/eV</text><text x=\"82\" y=\"46\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">∞</text><line x1=\"90\" y1=\"42\" x2=\"280\" y2=\"42\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"46\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">0</text><text x=\"82\" y=\"70\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">4</text><line x1=\"90\" y1=\"66\" x2=\"280\" y2=\"66\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"70\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-0.85</text><text x=\"82\" y=\"94\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">3</text><line x1=\"90\" y1=\"90\" x2=\"280\" y2=\"90\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"94\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-1.51</text><text x=\"82\" y=\"132\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">2</text><line x1=\"90\" y1=\"128\" x2=\"280\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"132\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-3.4</text><text x=\"82\" y=\"200\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">1</text><line x1=\"90\" y1=\"196\" x2=\"280\" y2=\"196\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"200\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-13.6</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><text x=\"82\" y=\"28\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">n</text><text x=\"288\" y=\"28\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">E/eV</text><text x=\"82\" y=\"46\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">∞</text><line x1=\"90\" y1=\"42\" x2=\"280\" y2=\"42\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"46\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">0</text><text x=\"82\" y=\"70\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">4</text><line x1=\"90\" y1=\"66\" x2=\"280\" y2=\"66\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"70\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-0.85</text><text x=\"82\" y=\"94\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">3</text><line x1=\"90\" y1=\"90\" x2=\"280\" y2=\"90\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"94\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-1.51</text><text x=\"82\" y=\"132\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">2</text><line x1=\"90\" y1=\"128\" x2=\"280\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"132\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-3.4</text><text x=\"82\" y=\"200\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">1</text><line x1=\"90\" y1=\"196\" x2=\"280\" y2=\"196\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"200\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-13.6</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-ATOM-05",
+   "paperId": "MOCK-XHS13-PHYS-ATOM",
+   "no": 5,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "北斗二期导航系统的“心脏”是上海天文台自主研发的星载氢原子钟，它是利用氢原子能级跃迁时辐射出来的电磁波去控制校准石英钟。如图为氢原子能级图（n=∞、4、3、2、1能级能量分别为0、-0.85eV、-1.51eV、-3.4eV、-13.6eV），则（ ）",
+   "options": [
+    "A. 氢原子从n=1能级向n=2高能级跃迁时辐射光子",
+    "B. 13eV的光子可以使基态氢原子发生跃迁",
+    "C. 大量处于n=4能级的氢原子辐射出来光子中波长最长的光子能量为0.66eV",
+    "D. 用大量处于n=4能级的氢原子辐射出来光子照射逸出功为3.61eV的金属表面，反向遏止电压为12.75V"
+   ],
+   "answer": "C",
+   "analysis": "原卷含答案（解析仅至第2题）；已逐题独立复算并与原答案对照，一致。向高能级跃迁需吸收光子，A错；基态跃迁需吸收恰好等于能级差的光子，13eV不等于任一能级差，B错；波长最长对应能量最小的4→3跃迁，0.66eV，C对；最大光子能量12.75eV，遏止电压应为(12.75-3.61)V=9.14V，D错。与原答案C一致。",
+   "tags": [
+    "氢原子钟",
+    "能级跃迁",
+    "最长波长",
+    "遏止电压"
+   ],
+   "checkpointTags": [
+    "能级跃迁与光子能量",
+    "氢原子的能级",
+    "爱因斯坦光电效应方程"
+   ],
+   "source": "小红书第13批物理线（综合复习，含答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><text x=\"82\" y=\"28\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">n</text><text x=\"288\" y=\"28\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">E/eV</text><text x=\"82\" y=\"46\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">∞</text><line x1=\"90\" y1=\"42\" x2=\"280\" y2=\"42\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"46\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">0</text><text x=\"82\" y=\"70\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">4</text><line x1=\"90\" y1=\"66\" x2=\"280\" y2=\"66\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"70\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-0.85</text><text x=\"82\" y=\"94\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">3</text><line x1=\"90\" y1=\"90\" x2=\"280\" y2=\"90\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"94\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-1.51</text><text x=\"82\" y=\"132\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">2</text><line x1=\"90\" y1=\"128\" x2=\"280\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"132\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-3.4</text><text x=\"82\" y=\"200\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">1</text><line x1=\"90\" y1=\"196\" x2=\"280\" y2=\"196\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"200\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-13.6</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><text x=\"82\" y=\"28\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">n</text><text x=\"288\" y=\"28\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">E/eV</text><text x=\"82\" y=\"46\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">∞</text><line x1=\"90\" y1=\"42\" x2=\"280\" y2=\"42\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"46\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">0</text><text x=\"82\" y=\"70\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">4</text><line x1=\"90\" y1=\"66\" x2=\"280\" y2=\"66\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"70\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-0.85</text><text x=\"82\" y=\"94\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">3</text><line x1=\"90\" y1=\"90\" x2=\"280\" y2=\"90\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"94\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-1.51</text><text x=\"82\" y=\"132\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">2</text><line x1=\"90\" y1=\"128\" x2=\"280\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"132\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-3.4</text><text x=\"82\" y=\"200\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">1</text><line x1=\"90\" y1=\"196\" x2=\"280\" y2=\"196\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"200\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-13.6</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-ATOM-06",
+   "paperId": "MOCK-XHS13-PHYS-ATOM",
+   "no": 6,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "氢原子能级示意图如图（n=∞、4、3、2、1能级能量分别为0、-0.85eV、-1.51eV、-3.4eV、-13.6eV）。现有大量氢原子处于n=3能级上，下列说法正确的是（ ）",
+   "options": [
+    "A. 这些原子跃迁过程中最多可辐射出2种频率的光子",
+    "B. 从n=3能级跃迁到n=1能级比跃迁到n=2能级辐射的光子频率低",
+    "C. 从n=3能级跃迁到n=4能级需吸收0.66eV的能量",
+    "D. n=3能级的氢原子电离至少需要吸收13.6eV的能量"
+   ],
+   "answer": "C",
+   "analysis": "原卷含答案（解析仅至第2题）；已逐题独立复算并与原答案对照，一致。大量n=3氢原子最多辐射3种频率光子，A错；3→1能级差大于3→2，频率更高，B错；3→4需吸收(-0.85)-(-1.51)=0.66eV，C对；n=3电离需1.51eV，D错。与原答案C一致。",
+   "tags": [
+    "能级跃迁",
+    "电离能",
+    "光子频率",
+    "吸收能量"
+   ],
+   "checkpointTags": [
+    "能级跃迁与光子能量",
+    "电离与跃迁综合计算",
+    "跃迁种数与谱线条数"
+   ],
+   "source": "小红书第13批物理线（综合复习，含答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><text x=\"82\" y=\"28\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">n</text><text x=\"288\" y=\"28\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">E/eV</text><text x=\"82\" y=\"46\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">∞</text><line x1=\"90\" y1=\"42\" x2=\"280\" y2=\"42\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"46\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">0</text><text x=\"82\" y=\"70\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">4</text><line x1=\"90\" y1=\"66\" x2=\"280\" y2=\"66\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"70\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-0.85</text><text x=\"82\" y=\"94\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">3</text><line x1=\"90\" y1=\"90\" x2=\"280\" y2=\"90\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"94\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-1.51</text><text x=\"82\" y=\"132\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">2</text><line x1=\"90\" y1=\"128\" x2=\"280\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"132\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-3.4</text><text x=\"82\" y=\"200\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">1</text><line x1=\"90\" y1=\"196\" x2=\"280\" y2=\"196\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"200\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-13.6</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><text x=\"82\" y=\"28\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">n</text><text x=\"288\" y=\"28\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">E/eV</text><text x=\"82\" y=\"46\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">∞</text><line x1=\"90\" y1=\"42\" x2=\"280\" y2=\"42\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"46\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">0</text><text x=\"82\" y=\"70\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">4</text><line x1=\"90\" y1=\"66\" x2=\"280\" y2=\"66\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"70\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-0.85</text><text x=\"82\" y=\"94\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">3</text><line x1=\"90\" y1=\"90\" x2=\"280\" y2=\"90\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"94\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-1.51</text><text x=\"82\" y=\"132\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">2</text><line x1=\"90\" y1=\"128\" x2=\"280\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"132\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-3.4</text><text x=\"82\" y=\"200\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">1</text><line x1=\"90\" y1=\"196\" x2=\"280\" y2=\"196\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"200\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-13.6</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-ATOM-07",
+   "paperId": "MOCK-XHS13-PHYS-ATOM",
+   "no": 7,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "如图为氢原子的能级示意图（n=∞、4、3、2、1能级能量分别为0、-0.85eV、-1.51eV、-3.4eV、-13.6eV），已知可见光光子能量范围为1.63～3.10eV，若一群氢原子处于n=4能级，则下列说法正确的是（ ）",
+   "options": [
+    "A. 这群氢原子自发向低能级跃迁时能辐射出4种不同频率的光子",
+    "B. 氢原子从n=4能级向n=3能级跃迁过程中发出的光为可见光",
+    "C. 用能量为0.40eV的光子轰击该群氢原子，可以使氢原子受激发而跃迁到n=5能级上",
+    "D. 氢原子从n=4能级向n=2能级跃迁过程中发出的光照射逸出功为2.3eV的金属钠，能使金属钠发生光电效应"
+   ],
+   "answer": "D",
+   "analysis": "原卷含答案（解析仅至第2题）；已逐题独立复算并与原答案对照，一致。一群n=4氢原子可辐射6种频率光子，A错；4→3光子能量0.66eV，不在可见光范围，B错；4→5需吸收0.31eV，0.40eV光子不能被吸收跃迁，C错；4→2光子能量2.55eV>2.3eV，能使钠发生光电效应，D对。与原答案D一致。",
+   "tags": [
+    "可见光",
+    "能级跃迁",
+    "金属钠",
+    "光电效应"
+   ],
+   "checkpointTags": [
+    "能级跃迁与光子能量",
+    "跃迁种数与谱线条数",
+    "极限频率与逸出功"
+   ],
+   "source": "小红书第13批物理线（综合复习，含答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><text x=\"82\" y=\"28\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">n</text><text x=\"288\" y=\"28\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">E/eV</text><text x=\"82\" y=\"46\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">∞</text><line x1=\"90\" y1=\"42\" x2=\"280\" y2=\"42\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"46\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">0</text><text x=\"82\" y=\"70\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">4</text><line x1=\"90\" y1=\"66\" x2=\"280\" y2=\"66\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"70\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-0.85</text><text x=\"82\" y=\"94\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">3</text><line x1=\"90\" y1=\"90\" x2=\"280\" y2=\"90\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"94\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-1.51</text><text x=\"82\" y=\"132\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">2</text><line x1=\"90\" y1=\"128\" x2=\"280\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"132\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-3.4</text><text x=\"82\" y=\"200\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">1</text><line x1=\"90\" y1=\"196\" x2=\"280\" y2=\"196\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"200\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-13.6</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><text x=\"82\" y=\"28\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">n</text><text x=\"288\" y=\"28\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">E/eV</text><text x=\"82\" y=\"46\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">∞</text><line x1=\"90\" y1=\"42\" x2=\"280\" y2=\"42\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"46\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">0</text><text x=\"82\" y=\"70\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">4</text><line x1=\"90\" y1=\"66\" x2=\"280\" y2=\"66\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"70\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-0.85</text><text x=\"82\" y=\"94\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">3</text><line x1=\"90\" y1=\"90\" x2=\"280\" y2=\"90\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"94\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-1.51</text><text x=\"82\" y=\"132\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">2</text><line x1=\"90\" y1=\"128\" x2=\"280\" y2=\"128\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"132\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-3.4</text><text x=\"82\" y=\"200\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">1</text><line x1=\"90\" y1=\"196\" x2=\"280\" y2=\"196\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"288\" y=\"200\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-13.6</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-ATOM-08",
+   "paperId": "MOCK-XHS13-PHYS-ATOM",
+   "no": 8,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多项选择题",
+   "score": 6,
+   "stem": "如图所示，甲、乙、丙、丁是关于光电效应的四个图象，以下说法正确的是（ ）（图甲Uc-ν图线与ν轴交于a、过点(3a,b)；图乙Ek-ν图线中实线横轴截距大于虚线；图丙为同种黄光强、弱两条I-U曲线；图丁黄光饱和电流大于蓝光、蓝光遏止电压大于黄光）",
+   "options": [
+    "A. 图甲是遏止电压Uc与入射光频率ν的关系图象，由图象可求得普朗克常量h=be/(2a)",
+    "B. 图乙是光电子最大初动能与入射光频率关系图象，由图象可知实线对应金属的逸出功比虚线的小",
+    "C. 图丙是光电流与电压的关系图象，由图象可知在光的颜色不变的情况下，入射光越强，饱和光电流越大",
+    "D. 图丁是光电流与电压的关系图象，由图象可知电压越高则光电流越大"
+   ],
+   "answer": "AC",
+   "analysis": "原卷含答案（解析仅至第2题）；已逐题独立复算并与原答案对照，一致。图甲斜率=b/(3a-a)=b/(2a)=h/e，得h=be/(2a)，A对；图乙实线截止频率大、逸出功大，B错；同色光越强饱和光电流越大，C对；光电流达到饱和后不随电压增大，D错。与原答案AC一致。",
+   "tags": [
+    "光电效应图象",
+    "普朗克常量",
+    "饱和电流",
+    "逸出功"
+   ],
+   "checkpointTags": [
+    "光电效应图像问题",
+    "爱因斯坦光电效应方程",
+    "光电管与光电流：饱和电流与遏止电压"
+   ],
+   "source": "小红书第13批物理线（综合复习，含答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><text x=\"45\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">甲</text><line x1=\"35\" y1=\"170\" x2=\"82\" y2=\"170\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"35\" y1=\"170\" x2=\"35\" y2=\"48\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"80\" y=\"188\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">ν</text><text x=\"43\" y=\"52\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">Uc</text><line x1=\"42\" y1=\"170\" x2=\"78\" y2=\"72\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"42\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">a</text><text x=\"62\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">3a</text><text x=\"26\" y=\"112\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">b</text><text x=\"122\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">乙</text><line x1=\"100\" y1=\"170\" x2=\"160\" y2=\"170\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"100\" y1=\"170\" x2=\"100\" y2=\"48\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"158\" y=\"188\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">ν</text><text x=\"108\" y=\"52\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">Ek</text><line x1=\"112\" y1=\"170\" x2=\"150\" y2=\"66\" stroke=\"#111\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"128\" y1=\"170\" x2=\"160\" y2=\"86\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"205\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">丙</text><line x1=\"182\" y1=\"170\" x2=\"240\" y2=\"170\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"182\" y1=\"170\" x2=\"182\" y2=\"48\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"238\" y=\"188\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">U</text><text x=\"190\" y=\"52\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">I</text><polyline points=\"188,170 205,105 225,82 242,80\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><polyline points=\"188,170 208,128 228,110 242,108\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"228\" y=\"70\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">强光</text><text x=\"228\" y=\"100\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">弱光</text><text x=\"305\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">丁</text><line x1=\"272\" y1=\"170\" x2=\"345\" y2=\"170\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"272\" y1=\"170\" x2=\"272\" y2=\"48\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"343\" y=\"188\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">U</text><text x=\"280\" y=\"52\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">I</text><polyline points=\"262,170 292,105 320,82 348,80\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><polyline points=\"278,170 305,118 330,104 348,102\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"330\" y=\"70\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">黄光</text><text x=\"330\" y=\"94\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">蓝光</text><text x=\"258\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">Uc1</text><text x=\"278\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">Uc2</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><text x=\"45\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">甲</text><line x1=\"35\" y1=\"170\" x2=\"82\" y2=\"170\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"35\" y1=\"170\" x2=\"35\" y2=\"48\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"80\" y=\"188\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">ν</text><text x=\"43\" y=\"52\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">Uc</text><line x1=\"42\" y1=\"170\" x2=\"78\" y2=\"72\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"42\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">a</text><text x=\"62\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">3a</text><text x=\"26\" y=\"112\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">b</text><text x=\"122\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">乙</text><line x1=\"100\" y1=\"170\" x2=\"160\" y2=\"170\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"100\" y1=\"170\" x2=\"100\" y2=\"48\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"158\" y=\"188\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">ν</text><text x=\"108\" y=\"52\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">Ek</text><line x1=\"112\" y1=\"170\" x2=\"150\" y2=\"66\" stroke=\"#111\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"128\" y1=\"170\" x2=\"160\" y2=\"86\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"205\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">丙</text><line x1=\"182\" y1=\"170\" x2=\"240\" y2=\"170\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"182\" y1=\"170\" x2=\"182\" y2=\"48\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"238\" y=\"188\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">U</text><text x=\"190\" y=\"52\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">I</text><polyline points=\"188,170 205,105 225,82 242,80\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><polyline points=\"188,170 208,128 228,110 242,108\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"228\" y=\"70\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">强光</text><text x=\"228\" y=\"100\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">弱光</text><text x=\"305\" y=\"24\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">丁</text><line x1=\"272\" y1=\"170\" x2=\"345\" y2=\"170\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"272\" y1=\"170\" x2=\"272\" y2=\"48\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"343\" y=\"188\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">U</text><text x=\"280\" y=\"52\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">I</text><polyline points=\"262,170 292,105 320,82 348,80\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><polyline points=\"278,170 305,118 330,104 348,102\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"330\" y=\"70\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">黄光</text><text x=\"330\" y=\"94\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">蓝光</text><text x=\"258\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">Uc1</text><text x=\"278\" y=\"188\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">Uc2</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-ATOM-09",
+   "paperId": "MOCK-XHS13-PHYS-ATOM",
+   "no": 9,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多项选择题",
+   "score": 6,
+   "stem": "用甲、乙两种单色光照射同一金属做光电效应实验，发现光电流与电压的关系如图所示。已知普朗克常量为h，被照射金属的逸出功为W₀，遏止电压为Uc，电子的电荷量为e，则下列说法正确的是（ ）（图中甲、乙两曲线横轴截距相同，甲的饱和电流大于乙）",
+   "options": [
+    "A. 甲光的强度大于乙光的强度",
+    "B. 甲光的频率大于乙光的频率",
+    "C. 甲光照射时产生的光电子初动能均为eUc",
+    "D. 乙光的频率为(W₀+Uce)/h"
+   ],
+   "answer": "AD",
+   "analysis": "原卷含答案（解析仅至第2题）；已逐题独立复算并与原答案对照，一致。两光遏止电压相同故频率相同，B错；甲饱和电流大故强度大，A对；eUc是光电子最大初动能而非全部光电子初动能，C错；由hν=W₀+eUc得ν=(W₀+eUc)/h，D对。与原答案AD一致。",
+   "tags": [
+    "光电流曲线",
+    "光强",
+    "频率",
+    "最大初动能"
+   ],
+   "checkpointTags": [
+    "光电效应图像问题",
+    "爱因斯坦光电效应方程",
+    "光电管与光电流：饱和电流与遏止电压"
+   ],
+   "source": "小红书第13批物理线（综合复习，含答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"90\" y1=\"190\" x2=\"330\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"90\" y1=\"190\" x2=\"90\" y2=\"35\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"328\" y=\"208\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">U</text><text x=\"98\" y=\"39\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">I</text><polyline points=\"70,190 130,105 200,70 320,62\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><polyline points=\"70,190 130,130 200,105 320,98\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"325\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">甲</text><text x=\"325\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">乙</text><text x=\"62\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-Uc</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"90\" y1=\"190\" x2=\"330\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"90\" y1=\"190\" x2=\"90\" y2=\"35\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"328\" y=\"208\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">U</text><text x=\"98\" y=\"39\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">I</text><polyline points=\"70,190 130,105 200,70 320,62\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><polyline points=\"70,190 130,130 200,105 320,98\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"325\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">甲</text><text x=\"325\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">乙</text><text x=\"62\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-Uc</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-ATOM-10",
+   "paperId": "MOCK-XHS13-PHYS-ATOM",
+   "no": 10,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多项选择题",
+   "score": 6,
+   "stem": "某金属在光的照射下产生光电效应，其遏止电压Uc与入射光频率ν的关系图象如图所示。则由图象可知（ ）（图线横轴截距为ν₀、纵轴截距为-U₀）",
+   "options": [
+    "A. 该金属的逸出功等于hν₀",
+    "B. 遏止电压是确定的，与入射光的频率无关",
+    "C. 入射光的频率为2ν₀时，产生的光电子的最大初动能为hν₀",
+    "D. 入射光的频率为3ν₀时，产生的光电子的最大初动能为hν₀"
+   ],
+   "answer": "AC",
+   "analysis": "原卷含答案（解析仅至第2题）；已逐题独立复算并与原答案对照，一致。ν₀为截止频率，逸出功W₀=hν₀，A对；Uc随ν增大而增大，B错；Ek=hν-hν₀，ν=2ν₀时Ek=hν₀，C对；ν=3ν₀时Ek=2hν₀，D错。与原答案AC一致。",
+   "tags": [
+    "Uc-ν图象",
+    "截止频率",
+    "逸出功",
+    "最大初动能"
+   ],
+   "checkpointTags": [
+    "光电效应图像问题",
+    "极限频率与逸出功",
+    "爱因斯坦光电效应方程"
+   ],
+   "source": "小红书第13批物理线（综合复习，含答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"110\" y1=\"185\" x2=\"335\" y2=\"185\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"110\" y1=\"185\" x2=\"110\" y2=\"35\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"333\" y=\"203\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">ν</text><text x=\"118\" y=\"39\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">Uc</text><line x1=\"95\" y1=\"215\" x2=\"320\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"185\" cy=\"185\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><text x=\"185\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">ν₀</text><text x=\"82\" y=\"222\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-U₀</text><line x1=\"110\" y1=\"185\" x2=\"110\" y2=\"215\" stroke=\"#111\" stroke-width=\"1.6\"/></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"110\" y1=\"185\" x2=\"335\" y2=\"185\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"110\" y1=\"185\" x2=\"110\" y2=\"35\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"333\" y=\"203\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">ν</text><text x=\"118\" y=\"39\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">Uc</text><line x1=\"95\" y1=\"215\" x2=\"320\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"185\" cy=\"185\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><text x=\"185\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">ν₀</text><text x=\"82\" y=\"222\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-U₀</text><line x1=\"110\" y1=\"185\" x2=\"110\" y2=\"215\" stroke=\"#111\" stroke-width=\"1.6\"/></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-ATOM-11",
+   "paperId": "MOCK-XHS13-PHYS-ATOM",
+   "no": 11,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空题",
+   "score": 6,
+   "stem": "某同学用如图1所示装置研究光电效应现象。保持滑片P的位置不变，调节滑片P'，使电压表的示数为零。（1）用频率为ν（大于阴极K金属的极限频率）的可见光照射到光电管阴极K上，此时电流表中有____（填“有”或“没有”）电流通过。（2）多次调节滑片P'，测得多组电压表和对应的电流表的示数U、I，作出I-U图象如图2所示，由图象2可知光电子的最大初动能为____eV。（图2横轴截距为-1.5V）（3）改变照射光的频率，使照射光的频率增加了2.4×10¹⁴Hz，再次实验，作出的I-U图象如图3所示（横轴截距为-2.5V），已知电子的电荷量为1.6×10⁻¹⁹C，由此求得普朗克常量h=____J·s（结果保留2位有效数字）。",
+   "options": null,
+   "answer": "（1）有；（2）1.5；（3）6.7×10⁻³⁴",
+   "analysis": "原卷含答案（解析仅至第2题）；已逐题独立复算并与原答案对照，一致。（1）频率大于极限频率，发生光电效应，电压为零时仍有光电子到达阳极，电流表中有电流。（2）遏止电压为1.5V，最大初动能为1.5eV。（3）ΔUc=1.0V，h=eΔUc/Δν=1.6×10⁻¹⁹×1.0/(2.4×10¹⁴)=6.7×10⁻³⁴J·s。与原答案一致。",
+   "tags": [
+    "光电效应实验",
+    "遏止电压",
+    "普朗克常量",
+    "I-U图象"
+   ],
+   "checkpointTags": [
+    "光电效应图像问题",
+    "爱因斯坦光电效应方程",
+    "光电管与光电流：饱和电流与遏止电压"
+   ],
+   "source": "小红书第13批物理线（综合复习，含答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><text x=\"90\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">图2</text><line x1=\"55\" y1=\"185\" x2=\"165\" y2=\"185\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"55\" y1=\"185\" x2=\"55\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"163\" y=\"203\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">U/V</text><text x=\"63\" y=\"59\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">I/mA</text><polyline points=\"75,185 95,120 130,82 165,72\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"75\" y=\"203\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-1.5</text><text x=\"105\" y=\"203\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">0</text><text x=\"245\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">图3</text><line x1=\"210\" y1=\"185\" x2=\"330\" y2=\"185\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"210\" y1=\"185\" x2=\"210\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"328\" y=\"203\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">U/V</text><text x=\"218\" y=\"59\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">I/mA</text><polyline points=\"225,185 250,115 295,78 330,68\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"225\" y=\"203\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-2.5</text><text x=\"255\" y=\"203\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">0</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><text x=\"90\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">图2</text><line x1=\"55\" y1=\"185\" x2=\"165\" y2=\"185\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"55\" y1=\"185\" x2=\"55\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"163\" y=\"203\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">U/V</text><text x=\"63\" y=\"59\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">I/mA</text><polyline points=\"75,185 95,120 130,82 165,72\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"75\" y=\"203\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-1.5</text><text x=\"105\" y=\"203\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">0</text><text x=\"245\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">图3</text><line x1=\"210\" y1=\"185\" x2=\"330\" y2=\"185\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"210\" y1=\"185\" x2=\"210\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"328\" y=\"203\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">U/V</text><text x=\"218\" y=\"59\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">I/mA</text><polyline points=\"225,185 250,115 295,78 330,68\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"225\" y=\"203\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-2.5</text><text x=\"255\" y=\"203\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">0</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-ATOM-12",
+   "paperId": "MOCK-XHS13-PHYS-ATOM",
+   "no": 12,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空题",
+   "score": 4,
+   "stem": "康普顿效应证实了光子不仅具有能量，也有动量，下图给出了光子与静止电子碰撞后，电子的运动方向（斜向右下），则碰后光子可能沿方向____运动，并且波长____（填“不变”“变小”或“变长”）。（图中碰后光子候选方向1斜向右上、2水平向右、3斜向右下）",
+   "options": null,
+   "answer": "1；变长",
+   "analysis": "原卷含答案（解析仅至第2题）；已逐题独立复算并与原答案对照，一致。由动量守恒，碰后电子有向下的动量分量，光子须有向上的动量分量，故沿方向1运动；光子能量减小、频率减小，波长变长。与原答案一致。",
+   "tags": [
+    "康普顿效应",
+    "光子动量",
+    "动量守恒",
+    "波长变长"
+   ],
+   "checkpointTags": [
+    "光子的能量与动量",
+    "德布罗意波",
+    "概率波"
+   ],
+   "source": "小红书第13批物理线（综合复习，含答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"45\" y1=\"115\" x2=\"130\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"85\" y=\"100\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">hν 光子</text><circle cx=\"165\" cy=\"115\" r=\"7\" fill=\"#111\" stroke=\"#111\"/><text x=\"165\" y=\"99\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">电子</text><text x=\"165\" y=\"145\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">碰前</text><circle cx=\"245\" cy=\"130\" r=\"7\" fill=\"#111\" stroke=\"#111\"/><text x=\"245\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">电子</text><line x1=\"245\" y1=\"130\" x2=\"330\" y2=\"82\" stroke=\"#111\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\" marker-end=\"url(#ar)\"/><text x=\"338\" y=\"82\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">1</text><line x1=\"245\" y1=\"130\" x2=\"330\" y2=\"118\" stroke=\"#111\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\" marker-end=\"url(#ar)\"/><text x=\"338\" y=\"118\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">2</text><line x1=\"245\" y1=\"130\" x2=\"330\" y2=\"152\" stroke=\"#111\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\" marker-end=\"url(#ar)\"/><text x=\"338\" y=\"152\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">3</text><line x1=\"245\" y1=\"130\" x2=\"305\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"245\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">碰后</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"45\" y1=\"115\" x2=\"130\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"85\" y=\"100\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">hν 光子</text><circle cx=\"165\" cy=\"115\" r=\"7\" fill=\"#111\" stroke=\"#111\"/><text x=\"165\" y=\"99\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">电子</text><text x=\"165\" y=\"145\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">碰前</text><circle cx=\"245\" cy=\"130\" r=\"7\" fill=\"#111\" stroke=\"#111\"/><text x=\"245\" y=\"154\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">电子</text><line x1=\"245\" y1=\"130\" x2=\"330\" y2=\"82\" stroke=\"#111\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\" marker-end=\"url(#ar)\"/><text x=\"338\" y=\"82\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">1</text><line x1=\"245\" y1=\"130\" x2=\"330\" y2=\"118\" stroke=\"#111\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\" marker-end=\"url(#ar)\"/><text x=\"338\" y=\"118\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">2</text><line x1=\"245\" y1=\"130\" x2=\"330\" y2=\"152\" stroke=\"#111\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\" marker-end=\"url(#ar)\"/><text x=\"338\" y=\"152\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">3</text><line x1=\"245\" y1=\"130\" x2=\"305\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"245\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">碰后</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-ATOM-13",
+   "paperId": "MOCK-XHS13-PHYS-ATOM",
+   "no": 13,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "计算题",
+   "score": 14,
+   "stem": "氢原子处于基态的能级值为-E₀，普朗克常量为h。原子从能级n=2向n=1跃迁所放出的光子，正好使某种金属材料产生光电效应。有一群处于n=4能级的氢原子向较低能级跃迁时所发出的光照射该金属，求该金属的截止频率ν₀和产生光电子的最大初动能Ek。",
+   "options": null,
+   "answer": "ν₀=3E₀/(4h)；Ek=3E₀/16",
+   "analysis": "原卷含答案（解析仅至第2题）；已逐题独立复算并与原答案对照，一致。E₁=-E₀，E₂=-E₀/4，2→1光子能量E₂-E₁=3E₀/4，恰等于逸出功W₀，故截止频率ν₀=W₀/h=3E₀/(4h)。n=4跃迁发出最大光子能量为E₄-E₁=15E₀/16，光电子最大初动能Ek=15E₀/16-3E₀/4=3E₀/16。与原答案一致。",
+   "tags": [
+    "氢原子能级",
+    "截止频率",
+    "最大初动能",
+    "跃迁"
+   ],
+   "checkpointTags": [
+    "氢原子的能级",
+    "能级跃迁与光子能量",
+    "极限频率与逸出功"
+   ],
+   "source": "小红书第13批物理线（综合复习，含答案）"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-ATOM-14",
+   "paperId": "MOCK-XHS13-PHYS-ATOM",
+   "no": 14,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "计算题",
+   "score": 14,
+   "stem": "如图甲所示是研究光电效应规律的光电管。用波长λ=0.50μm的绿光照射阴极K，实验测得流过G表的电流I与AK之间的电势差UAK满足如图乙所示规律（饱和电流为0.64μA，遏止电压为0.6V），取h=6.63×10⁻³⁴J·s。结合图象，求：（以下所求结果均保留两位有效数字）（1）每秒钟阴极发射的光电子数；（2）光电子飞出阴极K时的最大动能；（3）该阴极材料的极限频率。",
+   "options": null,
+   "answer": "（1）4.0×10¹²个；（2）0.60eV（9.6×10⁻²⁰J）；（3）4.6×10¹⁴Hz",
+   "analysis": "原卷含答案（解析仅至第2题）；已逐题独立复算并与原答案对照，一致。（1）饱和电流Im=0.64μA，每秒发射电子数n=Im/e=0.64×10⁻⁶/(1.6×10⁻¹⁹)=4.0×10¹²个。（2）Ek=eUc=0.60eV=9.6×10⁻²⁰J。（3）由Ek=hc/λ-hν₀得ν₀=c/λ-Ek/h≈4.6×10¹⁴Hz。与原答案一致。",
+   "tags": [
+    "饱和电流",
+    "光电子数",
+    "极限频率",
+    "绿光"
+   ],
+   "checkpointTags": [
+    "光电管与光电流：饱和电流与遏止电压",
+    "爱因斯坦光电效应方程",
+    "极限频率与逸出功"
+   ],
+   "source": "小红书第13批物理线（综合复习，含答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"120\" y1=\"190\" x2=\"335\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"120\" y1=\"190\" x2=\"120\" y2=\"40\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"333\" y=\"208\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">UAK/V</text><text x=\"128\" y=\"44\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">I/μA</text><polyline points=\"95,190 140,150 185,105 240,78 330,72\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"95\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-0.6</text><text x=\"150\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">0</text><line x1=\"120\" y1=\"78\" x2=\"240\" y2=\"78\" stroke=\"#111\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"105\" y=\"82\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">0.64</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"120\" y1=\"190\" x2=\"335\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><line x1=\"120\" y1=\"190\" x2=\"120\" y2=\"40\" stroke=\"#111\" stroke-width=\"1.6\" marker-end=\"url(#ar)\"/><text x=\"333\" y=\"208\" text-anchor=\"end\" font-size=\"12\" fill=\"#111\" stroke=\"none\">UAK/V</text><text x=\"128\" y=\"44\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">I/μA</text><polyline points=\"95,190 140,150 185,105 240,78 330,72\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><text x=\"95\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-0.6</text><text x=\"150\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">0</text><line x1=\"120\" y1=\"78\" x2=\"240\" y2=\"78\" stroke=\"#111\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"105\" y=\"82\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">0.64</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-ATOM-15",
+   "paperId": "MOCK-XHS13-PHYS-ATOM",
+   "no": 15,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "计算题",
+   "score": 16,
+   "stem": "用波长为λ的伦琴射线使金箔发射光电子，电子在磁感应强度为B的匀强磁场区域内做最大半径为r的匀速圆周运动，已知电子的质量为m，电子的电荷量为e。试表示：（1）光电子的最大初动能；（2）金属的逸出功；（3）该电子的物质波的波长是多少？",
+   "options": null,
+   "answer": "（1）e²r²B²/(2m)；（2）hc/λ-e²r²B²/(2m)；（3）h/(erB)",
+   "analysis": "原卷含答案（解析仅至第2题）；已逐题独立复算并与原答案对照，一致。（1）洛伦兹力提供向心力mv²/r=evB，得v=erB/m，最大初动能Ek=½mv²=e²r²B²/(2m)。（2）由Ek=hc/λ-W₀得W₀=hc/λ-e²r²B²/(2m)。（3）物质波波长λ'=h/(mv)=h/(erB)。与原答案一致。",
+   "tags": [
+    "伦琴射线",
+    "洛伦兹力",
+    "逸出功",
+    "物质波"
+   ],
+   "checkpointTags": [
+    "爱因斯坦光电效应方程",
+    "德布罗意波",
+    "匀速圆周运动的半径与周期"
+   ],
+   "source": "小红书第13批物理线（综合复习，含答案）"
+  }
+ ]
+}

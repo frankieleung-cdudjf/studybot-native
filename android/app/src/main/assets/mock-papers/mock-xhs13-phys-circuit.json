@@ -1,0 +1,572 @@
+{
+ "paper": {
+  "id": "MOCK-XHS13-PHYS-CIRCUIT",
+  "province": "全国",
+  "subject": "物理",
+  "year": 2025,
+  "duration": 90,
+  "totalScore": 100,
+  "title": "《2025人教版高中物理必修三单元卷 第十一章 电路及其应用》",
+  "answerNote": "原卷无答案，参考答案为自制并逐题独立复算；省份原卷未标注，记为全国。"
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS13-PHYS-CIRCUIT-01",
+   "paperId": "MOCK-XHS13-PHYS-CIRCUIT",
+   "no": 1,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 5,
+   "stem": "每分钟有1.5×10¹⁵个自由电子通过导线的横截面，电子电荷量为-1.6×10⁻¹⁹C，则该导线中的电流大小是（ ）",
+   "options": [
+    "A. 0.4μA",
+    "B. 4μA",
+    "C. 8mA",
+    "D. 80mA"
+   ],
+   "answer": "B",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。电荷量q=1.5×10¹⁵×1.6×10⁻¹⁹=2.4×10⁻⁴C，I=q/t=2.4×10⁻⁴/60=4×10⁻⁶A=4μA，选B。",
+   "tags": [
+    "电流定义",
+    "自由电子",
+    "电荷量",
+    "微安"
+   ],
+   "checkpointTags": [
+    "电流定义式 I=q/t 的计算",
+    "电流的形成条件与方向规定",
+    "电流的单位与换算、安培的定义性理解"
+   ],
+   "source": "小红书第13批物理线（单元卷，无答案）"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-CIRCUIT-02",
+   "paperId": "MOCK-XHS13-PHYS-CIRCUIT",
+   "no": 2,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 5,
+   "stem": "下列说法正确的是（ ）",
+   "options": [
+    "A. 由R=U/I可知，电阻与电压成正比，与电流成反比",
+    "B. 由R=ρl/S可知，同种材料的导体，电阻与导体的长度成正比、与横截面积成反比",
+    "C. 由I=q/t可知，电流与电量成正比，与时间成反比",
+    "D. 各种材料的电阻率都与温度有关，金属的电阻率随温度的升高而减小"
+   ],
+   "answer": "B",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。R=U/I为定义式，电阻与U、I无关，A错；电阻定律表明同种材料导体电阻与长度成正比、与横截面积成反比，B对；I=q/t为定义式，不能说电流与电量成正比，C错；金属电阻率随温度升高而增大，D错。",
+   "tags": [
+    "电阻定律",
+    "定义式",
+    "电阻率",
+    "温度"
+   ],
+   "checkpointTags": [
+    "电阻定律 R=ρL/S 的定量计算",
+    "电阻的定义式 R=U/I",
+    "电阻率随温度的变化"
+   ],
+   "source": "小红书第13批物理线（单元卷，无答案）"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-CIRCUIT-03",
+   "paperId": "MOCK-XHS13-PHYS-CIRCUIT",
+   "no": 3,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 5,
+   "stem": "三个定值电阻R₁=10Ω、R₂=10Ω、R₃=15Ω，连成如图所示的电路，电压U为8V，则电流表示数为（ ）（图中R₁与并联的R₂、R₃串联，电流表测R₃支路电流）",
+   "options": [
+    "A. 0.2A",
+    "B. 0.3A",
+    "C. 0.5A",
+    "D. 0.6A"
+   ],
+   "answer": "A",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。R₂与R₃并联电阻为6Ω，总电阻16Ω，干路电流0.5A，并联部分电压3V，R₃支路电流3/15=0.2A，选A。",
+   "tags": [
+    "串并联",
+    "电流表",
+    "等效电阻",
+    "分流"
+   ],
+   "checkpointTags": [
+    "混联电路的等效电阻计算与电路简化",
+    "并联分流公式及应用",
+    "串联电路的电流、电压、总电阻规律"
+   ],
+   "source": "小红书第13批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"170\" x2=\"60\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"92.0\" y=\"102.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"115\" y=\"97\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₁</text><line x1=\"138\" y1=\"110\" x2=\"175\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"175\" cy=\"110\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><circle cx=\"215\" cy=\"80\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"215\" y=\"84\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><rect x=\"252.0\" y=\"72.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"275\" y=\"67\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₃</text><line x1=\"175\" y1=\"110\" x2=\"175\" y2=\"80\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"80\" x2=\"200\" y2=\"80\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"230\" y1=\"80\" x2=\"252\" y2=\"80\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"298\" y1=\"80\" x2=\"320\" y2=\"80\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"320\" y1=\"80\" x2=\"320\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"252.0\" y=\"132.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"275\" y=\"127\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₂</text><line x1=\"252\" y1=\"140\" x2=\"175\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"110\" x2=\"175\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"320\" y1=\"140\" x2=\"320\" y2=\"170\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"190\" y=\"195\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">U=8V</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"170\" x2=\"60\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"92.0\" y=\"102.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"115\" y=\"97\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₁</text><line x1=\"138\" y1=\"110\" x2=\"175\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"175\" cy=\"110\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><circle cx=\"215\" cy=\"80\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"215\" y=\"84\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><rect x=\"252.0\" y=\"72.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"275\" y=\"67\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₃</text><line x1=\"175\" y1=\"110\" x2=\"175\" y2=\"80\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"80\" x2=\"200\" y2=\"80\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"230\" y1=\"80\" x2=\"252\" y2=\"80\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"298\" y1=\"80\" x2=\"320\" y2=\"80\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"320\" y1=\"80\" x2=\"320\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"252.0\" y=\"132.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"275\" y=\"127\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₂</text><line x1=\"252\" y1=\"140\" x2=\"175\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"110\" x2=\"175\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"320\" y1=\"140\" x2=\"320\" y2=\"170\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"190\" y=\"195\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">U=8V</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-CIRCUIT-04",
+   "paperId": "MOCK-XHS13-PHYS-CIRCUIT",
+   "no": 4,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 5,
+   "stem": "如图所示，甲、乙两个电路都是由一个灵敏电流表G和一个变阻器组成的，已知灵敏电流表的满偏电流Ig=2mA，内电阻Rg=300Ω，则下列说法正确的是（ ）（图甲G与R并联，图乙G与R串联）",
+   "options": [
+    "A. 甲表是电流表，R增大时量程增大",
+    "B. 乙表是电流表，R增大时量程增大",
+    "C. 在甲图中，若改装成的电流表的量程为0.6A，则R=0.5Ω",
+    "D. 在乙图中，若改装成的电压表的量程为3V，则R=1200Ω"
+   ],
+   "answer": "D",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。甲并联分流改装为电流表，R越大分流越少、量程越小，A错；乙串联分压改装为电压表，B错；甲量程0.6A时IgRg=(0.6-Ig)R，得R≈1.0Ω，C错；乙量程3V时3=Ig(Rg+R)，得R=1200Ω，D对。",
+   "tags": [
+    "电表改装",
+    "分流电阻",
+    "分压电阻",
+    "满偏电流"
+   ],
+   "checkpointTags": [
+    "改装为电压表",
+    "改装为大量程电流表",
+    "表头的三个参数 Ig、Rg、Ug=IgRg"
+   ],
+   "source": "小红书第13批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"110\" cy=\"65\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"69\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">G</text><rect x=\"87.0\" y=\"112.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"107\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R</text><line x1=\"60\" y1=\"65\" x2=\"95\" y2=\"65\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"125\" y1=\"65\" x2=\"160\" y2=\"65\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"65\" x2=\"60\" y2=\"165\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"65\" x2=\"160\" y2=\"165\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"120\" x2=\"87\" y2=\"120\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"133\" y1=\"120\" x2=\"160\" y2=\"120\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"195\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">甲</text><circle cx=\"245\" cy=\"65\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"245\" y=\"69\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">G</text><rect x=\"282.0\" y=\"57.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"305\" y=\"52\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R</text><line x1=\"245\" y1=\"80\" x2=\"245\" y2=\"165\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"328\" y1=\"65\" x2=\"328\" y2=\"165\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"285\" y=\"195\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">乙</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"110\" cy=\"65\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"69\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">G</text><rect x=\"87.0\" y=\"112.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"107\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R</text><line x1=\"60\" y1=\"65\" x2=\"95\" y2=\"65\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"125\" y1=\"65\" x2=\"160\" y2=\"65\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"65\" x2=\"60\" y2=\"165\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"65\" x2=\"160\" y2=\"165\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"120\" x2=\"87\" y2=\"120\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"133\" y1=\"120\" x2=\"160\" y2=\"120\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"195\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">甲</text><circle cx=\"245\" cy=\"65\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"245\" y=\"69\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">G</text><rect x=\"282.0\" y=\"57.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"305\" y=\"52\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R</text><line x1=\"245\" y1=\"80\" x2=\"245\" y2=\"165\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"328\" y1=\"65\" x2=\"328\" y2=\"165\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"285\" y=\"195\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">乙</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-CIRCUIT-05",
+   "paperId": "MOCK-XHS13-PHYS-CIRCUIT",
+   "no": 5,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 5,
+   "stem": "两个定值电阻R₁、R₂串联接在U=24V的直流电源上，有人把一个内阻不是远大于R₁、R₂的电压表接在R₁的两端，如图所示，电压表的示数为16V。如果把它改接在R₂的两端，则电压表的示数将（ ）",
+   "options": [
+    "A. 等于8V",
+    "B. 小于8V",
+    "C. 大于8V而小于16V",
+    "D. 等于或大于16V"
+   ],
+   "answer": "B",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。电压表并联R₁时等效电阻为R₂的2倍，故R₁>2R₂；改接R₂后并联等效电阻小于R₂，其分得电压小于总电压的1/3，即小于8V，选B。",
+   "tags": [
+    "电压表内阻",
+    "串联分压",
+    "测量误差",
+    "等效电阻"
+   ],
+   "checkpointTags": [
+    "电压表、电流表接入电路的影响",
+    "串联分压公式及应用",
+    "并联电路的电流、电压、总电阻规律"
+   ],
+   "source": "小红书第13批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"107.0\" y=\"102.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"130\" y=\"97\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₁</text><rect x=\"222.0\" y=\"102.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"245\" y=\"97\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₂</text><line x1=\"70\" y1=\"110\" x2=\"107\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"153\" y1=\"110\" x2=\"222\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"268\" y1=\"110\" x2=\"315\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"70\" cy=\"110\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><text x=\"70\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">a</text><circle cx=\"188\" cy=\"110\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><text x=\"188\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">b</text><circle cx=\"315\" cy=\"110\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><text x=\"315\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">c</text><circle cx=\"130\" cy=\"55\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"130\" y=\"59\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">V</text><line x1=\"70\" y1=\"110\" x2=\"70\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"55\" x2=\"115\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"55\" x2=\"188\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"188\" y1=\"55\" x2=\"188\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"175\" x2=\"315\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"110\" x2=\"70\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"315\" y1=\"110\" x2=\"315\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"190\" y=\"198\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">24V</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"107.0\" y=\"102.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"130\" y=\"97\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₁</text><rect x=\"222.0\" y=\"102.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"245\" y=\"97\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₂</text><line x1=\"70\" y1=\"110\" x2=\"107\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"153\" y1=\"110\" x2=\"222\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"268\" y1=\"110\" x2=\"315\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"70\" cy=\"110\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><text x=\"70\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">a</text><circle cx=\"188\" cy=\"110\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><text x=\"188\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">b</text><circle cx=\"315\" cy=\"110\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><text x=\"315\" y=\"98\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">c</text><circle cx=\"130\" cy=\"55\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"130\" y=\"59\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">V</text><line x1=\"70\" y1=\"110\" x2=\"70\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"55\" x2=\"115\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"55\" x2=\"188\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"188\" y1=\"55\" x2=\"188\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"175\" x2=\"315\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"110\" x2=\"70\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"315\" y1=\"110\" x2=\"315\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"190\" y=\"198\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">24V</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-CIRCUIT-06",
+   "paperId": "MOCK-XHS13-PHYS-CIRCUIT",
+   "no": 6,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 5,
+   "stem": "如图所示，两点间电阻最小的是（ ）（图中正方形B-A-D-C：BA边1Ω、BC边5Ω、CD边1Ω、AD边2Ω，对角线CA间3Ω）",
+   "options": [
+    "A. A、D间",
+    "B. A、B间",
+    "C. B、C间",
+    "D. C、D间"
+   ],
+   "answer": "D",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。等效电阻分别为：AD间1.2Ω、AB间约0.87Ω、BC间约1.67Ω、CD间0.8Ω，CD间最小，选D。",
+   "tags": [
+    "等效电阻",
+    "电阻网络",
+    "并联",
+    "对角线电阻"
+   ],
+   "checkpointTags": [
+    "混联电路的等效电阻计算与电路简化",
+    "并联电路的电流、电压、总电阻规律",
+    "串联、并联的电功率分配规律"
+   ],
+   "source": "小红书第13批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><polyline points=\"110,60 260,60 260,180 110,180 110,60\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><rect x=\"162.0\" y=\"52.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"185\" y=\"47\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">1Ω</text><rect x=\"102.5\" y=\"97.0\" width=\"15\" height=\"46\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"128\" y=\"124\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">5Ω</text><rect x=\"162.0\" y=\"172.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"185\" y=\"167\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">1Ω</text><rect x=\"252.5\" y=\"97.0\" width=\"15\" height=\"46\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"278\" y=\"124\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">2Ω</text><line x1=\"110\" y1=\"180\" x2=\"260\" y2=\"60\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"162.0\" y=\"112.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"185\" y=\"107\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">3Ω</text><text x=\"98\" y=\"52\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">B</text><text x=\"272\" y=\"52\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><text x=\"98\" y=\"198\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">C</text><text x=\"272\" y=\"198\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">D</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><polyline points=\"110,60 260,60 260,180 110,180 110,60\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.8\"/><rect x=\"162.0\" y=\"52.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"185\" y=\"47\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">1Ω</text><rect x=\"102.5\" y=\"97.0\" width=\"15\" height=\"46\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"128\" y=\"124\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">5Ω</text><rect x=\"162.0\" y=\"172.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"185\" y=\"167\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">1Ω</text><rect x=\"252.5\" y=\"97.0\" width=\"15\" height=\"46\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"278\" y=\"124\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">2Ω</text><line x1=\"110\" y1=\"180\" x2=\"260\" y2=\"60\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"162.0\" y=\"112.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"185\" y=\"107\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">3Ω</text><text x=\"98\" y=\"52\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">B</text><text x=\"272\" y=\"52\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><text x=\"98\" y=\"198\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">C</text><text x=\"272\" y=\"198\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">D</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-CIRCUIT-07",
+   "paperId": "MOCK-XHS13-PHYS-CIRCUIT",
+   "no": 7,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 5,
+   "stem": "如图所示，R₁=5Ω，R₂=10Ω，R₃=10Ω，AB两端接在电压恒定的电源上，则（ ）（图中R₁与R₂串联，R₃与开关S串联后与R₂并联）",
+   "options": [
+    "A. S断开时，通过R₁与R₂的电流之比为1:2",
+    "B. S闭合时，通过R₁与R₂的电流之比为2:1",
+    "C. S断开与闭合两情况下，电阻R₁两端的电压之比为2:1",
+    "D. S断开与闭合两情况下，电路中的总电阻之比为1:3"
+   ],
+   "answer": "B",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。S断开时R₁、R₂串联电流相等，A错；S闭合时R₂、R₃并联，R₁电流为R₂电流的2倍，B对；R₁电压断开时为U/3、闭合时为U/2，比为2:3，C错；总电阻断开15Ω、闭合10Ω，比为3:2，D错。",
+   "tags": [
+    "串并联",
+    "开关",
+    "电流比",
+    "总电阻"
+   ],
+   "checkpointTags": [
+    "并联分流公式及应用",
+    "混联电路的等效电阻计算与电路简化",
+    "串联分压公式及应用"
+   ],
+   "source": "小红书第13批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"45\" cy=\"120\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><text x=\"33\" y=\"124\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><line x1=\"45\" y1=\"120\" x2=\"75\" y2=\"120\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"82.0\" y=\"112.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"105\" y=\"107\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₁</text><line x1=\"128\" y1=\"120\" x2=\"160\" y2=\"120\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"120\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><rect x=\"197.0\" y=\"67.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"220\" y=\"62\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₂</text><line x1=\"160\" y1=\"120\" x2=\"160\" y2=\"75\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"75\" x2=\"197\" y2=\"75\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"243\" y1=\"75\" x2=\"300\" y2=\"75\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"300\" y1=\"75\" x2=\"300\" y2=\"165\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"192.0\" y=\"157.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"215\" y=\"152\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₃</text><line x1=\"160\" y1=\"120\" x2=\"160\" y2=\"165\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"165\" x2=\"192\" y2=\"165\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"238\" y1=\"165\" x2=\"268\" y2=\"165\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"268\" y1=\"165\" x2=\"292\" y2=\"145\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"282\" y=\"185\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">S</text><circle cx=\"315\" cy=\"120\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><text x=\"329\" y=\"124\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">B</text><line x1=\"300\" y1=\"120\" x2=\"315\" y2=\"120\" stroke=\"#111\" stroke-width=\"1.6\"/></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"45\" cy=\"120\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><text x=\"33\" y=\"124\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><line x1=\"45\" y1=\"120\" x2=\"75\" y2=\"120\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"82.0\" y=\"112.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"105\" y=\"107\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₁</text><line x1=\"128\" y1=\"120\" x2=\"160\" y2=\"120\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"120\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><rect x=\"197.0\" y=\"67.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"220\" y=\"62\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₂</text><line x1=\"160\" y1=\"120\" x2=\"160\" y2=\"75\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"75\" x2=\"197\" y2=\"75\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"243\" y1=\"75\" x2=\"300\" y2=\"75\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"300\" y1=\"75\" x2=\"300\" y2=\"165\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"192.0\" y=\"157.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"215\" y=\"152\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₃</text><line x1=\"160\" y1=\"120\" x2=\"160\" y2=\"165\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"165\" x2=\"192\" y2=\"165\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"238\" y1=\"165\" x2=\"268\" y2=\"165\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"268\" y1=\"165\" x2=\"292\" y2=\"145\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"282\" y=\"185\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">S</text><circle cx=\"315\" cy=\"120\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><text x=\"329\" y=\"124\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">B</text><line x1=\"300\" y1=\"120\" x2=\"315\" y2=\"120\" stroke=\"#111\" stroke-width=\"1.6\"/></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-CIRCUIT-08",
+   "paperId": "MOCK-XHS13-PHYS-CIRCUIT",
+   "no": 8,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 5,
+   "stem": "如图所示电路中，电压表V是内阻无穷大的理想电压表，电流表A是内阻为0的理想电流表，电源电压恒定为U=4.20V，定值电阻R₁=R₂=R₃=3Ω，R₄=6Ω。关于电表示数，下列说法中正确的是（ ）（左、右两图结构相同：R₁、R₂串联支路与R₃、R₄串联支路并联接在电源上，电表接在两支路中点之间，左图为电压表、右图为电流表）",
+   "options": [
+    "A. 电压表V的示数为0.70V，电流表A的示数为0.20A",
+    "B. 电压表V的示数为1.40V，电流表A的示数为0.20A",
+    "C. 电压表V的示数为0.70V，电流表A的示数为0",
+    "D. 电压表V的示数为1.40V，电流表A的示数为0"
+   ],
+   "answer": "A",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。接电压表时上支路中点电势为U/2=2.10V，下支路中点电势为U·R₄/(R₃+R₄)=2.80V，示数0.70V。接电流表时两中点等势，左、右等效电阻分别为1.5Ω、2Ω，干路电流1.2A，R₁、R₂电流分别为0.6A、0.8A，电流表示数0.20A，选A。",
+   "tags": [
+    "电桥电路",
+    "理想电表",
+    "中点电势",
+    "等效电阻"
+   ],
+   "checkpointTags": [
+    "混联电路的等效电阻计算与电路简化",
+    "电压表、电流表接入电路的影响",
+    "并联分流公式及应用"
+   ],
+   "source": "小红书第13批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"87.0\" y=\"62.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"57\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₁</text><rect x=\"207.0\" y=\"62.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"230\" y=\"57\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₂</text><rect x=\"87.0\" y=\"152.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"147\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₃</text><rect x=\"207.0\" y=\"152.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"230\" y=\"147\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₄</text><line x1=\"60\" y1=\"70\" x2=\"87\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"133\" y1=\"70\" x2=\"160\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"70\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"160\" y1=\"70\" x2=\"207\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"253\" y1=\"70\" x2=\"290\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"160\" x2=\"87\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"133\" y1=\"160\" x2=\"160\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"160\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"160\" y1=\"160\" x2=\"207\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"253\" y1=\"160\" x2=\"290\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"70\" x2=\"60\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"290\" y1=\"70\" x2=\"290\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"115\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"160\" y=\"119\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">V</text><line x1=\"160\" y1=\"70\" x2=\"160\" y2=\"100\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"130\" x2=\"160\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"175\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">恒定电压 U=4.20V（右图V换为A）</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"87.0\" y=\"62.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"57\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₁</text><rect x=\"207.0\" y=\"62.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"230\" y=\"57\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₂</text><rect x=\"87.0\" y=\"152.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"147\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₃</text><rect x=\"207.0\" y=\"152.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"230\" y=\"147\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₄</text><line x1=\"60\" y1=\"70\" x2=\"87\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"133\" y1=\"70\" x2=\"160\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"70\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"160\" y1=\"70\" x2=\"207\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"253\" y1=\"70\" x2=\"290\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"160\" x2=\"87\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"133\" y1=\"160\" x2=\"160\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"160\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"160\" y1=\"160\" x2=\"207\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"253\" y1=\"160\" x2=\"290\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"70\" x2=\"60\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"290\" y1=\"70\" x2=\"290\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"115\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"160\" y=\"119\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">V</text><line x1=\"160\" y1=\"70\" x2=\"160\" y2=\"100\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"130\" x2=\"160\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"175\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">恒定电压 U=4.20V（右图V换为A）</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-CIRCUIT-09",
+   "paperId": "MOCK-XHS13-PHYS-CIRCUIT",
+   "no": 9,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多项选择题",
+   "score": 5,
+   "stem": "如图所示，某同学将量程为100mA、内阻为10Ω的表头G改装成电压量程为3V、电流量程为0.6A的“双用电表”，则（ ）（图中R₁与表头G并联，R₂与并联组合串联后接开关触点2，触点1接并联组合另一端，表笔A接表头正极一侧）",
+   "options": [
+    "A. 图中表笔A应为红色",
+    "B. 图中表笔A应为黑色",
+    "C. 电阻R₂为10Ω",
+    "D. 电阻R₁为2Ω"
+   ],
+   "answer": "AD",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。表笔A接表头正极一侧，应为红色，A对、B错。电流挡（接1）满偏时表头电压1V，R₁分流0.5A，R₁=2Ω，D对；电压挡（接2）满偏总电流0.6A，R₂分压2V，R₂=2/0.6≈3.3Ω，C错。",
+   "tags": [
+    "双用电表",
+    "表笔颜色",
+    "分流电阻",
+    "分压电阻"
+   ],
+   "checkpointTags": [
+    "双量程电压表、双量程电流表的内部电路分析与接法判断",
+    "改装为电压表",
+    "改装为大量程电流表"
+   ],
+   "source": "小红书第13批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"150\" cy=\"60\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"150\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">G</text><text x=\"118\" y=\"48\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">+</text><text x=\"182\" y=\"48\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-</text><rect x=\"127.0\" y=\"107.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"150\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₁</text><rect x=\"237.5\" y=\"92.0\" width=\"15\" height=\"46\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"263\" y=\"119\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₂</text><line x1=\"90\" y1=\"60\" x2=\"135\" y2=\"60\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"60\" x2=\"245\" y2=\"60\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"60\" x2=\"90\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"115\" x2=\"127\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"173\" y1=\"115\" x2=\"245\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"245\" cy=\"115\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"245\" y1=\"138\" x2=\"245\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"245\" y=\"195\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">2</text><line x1=\"205\" y1=\"115\" x2=\"205\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"205\" y=\"195\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">1</text><line x1=\"90\" y1=\"115\" x2=\"90\" y2=\"205\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"90\" y=\"225\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">表笔A</text><text x=\"225\" y=\"225\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">表笔B（开关S）</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"150\" cy=\"60\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"150\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">G</text><text x=\"118\" y=\"48\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">+</text><text x=\"182\" y=\"48\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">-</text><rect x=\"127.0\" y=\"107.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"150\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₁</text><rect x=\"237.5\" y=\"92.0\" width=\"15\" height=\"46\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"263\" y=\"119\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₂</text><line x1=\"90\" y1=\"60\" x2=\"135\" y2=\"60\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"60\" x2=\"245\" y2=\"60\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"60\" x2=\"90\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"115\" x2=\"127\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"173\" y1=\"115\" x2=\"245\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"245\" cy=\"115\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"245\" y1=\"138\" x2=\"245\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"245\" y=\"195\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">2</text><line x1=\"205\" y1=\"115\" x2=\"205\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"205\" y=\"195\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">1</text><line x1=\"90\" y1=\"115\" x2=\"90\" y2=\"205\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"90\" y=\"225\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">表笔A</text><text x=\"225\" y=\"225\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">表笔B（开关S）</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-CIRCUIT-10",
+   "paperId": "MOCK-XHS13-PHYS-CIRCUIT",
+   "no": 10,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多项选择题",
+   "score": 5,
+   "stem": "在图中，A、B两图分别为测灯泡电阻R的电路图，下述说法错误的是（ ）（A图电压表只并联在灯泡两端，B图电压表并联在电流表与灯泡两端）",
+   "options": [
+    "A. A图的接法叫电流表外接法，B图的接法叫电流表的内接法",
+    "B. A中R测>R真，B中R测<R真",
+    "C. A中误差由电压表分流引起，为了减小误差，就使R≪Rv，故此法测较小电阻好",
+    "D. B中误差由电流表分压引起，为了减小误差，应使R≫Rv，故此法测较大电阻好"
+   ],
+   "answer": "BD",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。A为外接法、B为内接法，A对；外接法R测<R真、内接法R测>R真，B错；外接法误差由电压表分流引起，适于测小电阻，C对；内接法应使R≫RA（电流表内阻）而非Rv，D错。故错误的是BD。",
+   "tags": [
+    "伏安法",
+    "内接法外接法",
+    "测量误差",
+    "测电阻"
+   ],
+   "checkpointTags": [
+    "伏安法内接法与外接法的选择判据",
+    "内接法与外接法的误差及修正方法",
+    "试触法判断接法"
+   ],
+   "source": "小红书第13批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"90\" cy=\"110\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"90\" y=\"114\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><circle cx=\"180\" cy=\"110\" r=\"13\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"171\" y1=\"101\" x2=\"189\" y2=\"119\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"171\" y1=\"119\" x2=\"189\" y2=\"101\" stroke=\"#111\" stroke-width=\"1.2\"/><circle cx=\"180\" cy=\"55\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"180\" y=\"59\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">V</text><line x1=\"60\" y1=\"110\" x2=\"75\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"105\" y1=\"110\" x2=\"167\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"193\" y1=\"110\" x2=\"240\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"135\" y1=\"110\" x2=\"135\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"135\" y1=\"55\" x2=\"165\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"195\" y1=\"55\" x2=\"240\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"240\" y1=\"55\" x2=\"240\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"110\" x2=\"60\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"175\" x2=\"135\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"175\" x2=\"240\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"150\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A图 外接法</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"90\" cy=\"110\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"90\" y=\"114\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><circle cx=\"180\" cy=\"110\" r=\"13\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"171\" y1=\"101\" x2=\"189\" y2=\"119\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"171\" y1=\"119\" x2=\"189\" y2=\"101\" stroke=\"#111\" stroke-width=\"1.2\"/><circle cx=\"180\" cy=\"55\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"180\" y=\"59\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">V</text><line x1=\"60\" y1=\"110\" x2=\"75\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"105\" y1=\"110\" x2=\"167\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"193\" y1=\"110\" x2=\"240\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"135\" y1=\"110\" x2=\"135\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"135\" y1=\"55\" x2=\"165\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"195\" y1=\"55\" x2=\"240\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"240\" y1=\"55\" x2=\"240\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"110\" x2=\"60\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"175\" x2=\"135\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"175\" x2=\"240\" y2=\"175\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"150\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A图 外接法</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-CIRCUIT-11",
+   "paperId": "MOCK-XHS13-PHYS-CIRCUIT",
+   "no": 11,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多项选择题",
+   "score": 5,
+   "stem": "四个相同的小量程电流表（表头）分别改装成两个电流表A₁、A₂和两个电压表V₁、V₂。已知电流表A₁的量程大于A₂的量程，电压表V₁的量程大于V₂的量程，改装好后把它们按如图所示接法连入电路。下列说法正确的是（ ）（图中A₁、A₂并联，V₁、V₂串联后与一电阻并联）",
+   "options": [
+    "A. 电流表A₁的示数大于电流表A₂的示数",
+    "B. 电流表A₁指针的偏转角大于电流表A₂指针的偏转角",
+    "C. 电压表V₁的示数小于电压表V₂的示数",
+    "D. 电压表V₁指针的偏转角等于电压表V₂指针的偏转角"
+   ],
+   "answer": "AD",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。A₁、A₂并联电压相等，A₁量程大、内阻小，示数大于A₂，A对；两表头两端电压相等，表头电流相等，偏转角相等，B错。V₁、V₂串联电流相等，V₁量程大、内阻大，示数大于V₂，C错；流过两表头的电流相等，偏转角相等，D对。",
+   "tags": [
+    "改装电表",
+    "并联电流表",
+    "串联电压表",
+    "指针偏转"
+   ],
+   "checkpointTags": [
+    "改装后量程与倍率 n 的关系计算",
+    "双量程电压表、双量程电流表的内部电路分析与接法判断",
+    "改装与校对类实验题"
+   ],
+   "source": "小红书第13批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"110\" cy=\"65\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"69\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A₁</text><circle cx=\"110\" cy=\"125\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"129\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A₂</text><line x1=\"60\" y1=\"65\" x2=\"95\" y2=\"65\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"125\" y1=\"65\" x2=\"170\" y2=\"65\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"125\" x2=\"95\" y2=\"125\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"125\" y1=\"125\" x2=\"170\" y2=\"125\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"65\" x2=\"60\" y2=\"125\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"170\" y1=\"65\" x2=\"170\" y2=\"125\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"217.0\" y=\"57.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"215\" cy=\"125\" r=\"14\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"215\" y=\"129\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">V₁</text><circle cx=\"265\" cy=\"125\" r=\"14\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"265\" y=\"129\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">V₂</text><line x1=\"170\" y1=\"95\" x2=\"195\" y2=\"95\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"195\" y1=\"65\" x2=\"217\" y2=\"65\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"263\" y1=\"65\" x2=\"300\" y2=\"65\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"300\" y1=\"65\" x2=\"300\" y2=\"125\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"279\" y1=\"125\" x2=\"300\" y2=\"125\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"195\" y1=\"65\" x2=\"195\" y2=\"125\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"195\" y1=\"125\" x2=\"201\" y2=\"125\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"229\" y1=\"125\" x2=\"251\" y2=\"125\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"95\" x2=\"60\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"190\" x2=\"160\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"190\" x2=\"300\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"300\" y1=\"125\" x2=\"300\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"175\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">电源</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"110\" cy=\"65\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"69\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A₁</text><circle cx=\"110\" cy=\"125\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"129\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A₂</text><line x1=\"60\" y1=\"65\" x2=\"95\" y2=\"65\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"125\" y1=\"65\" x2=\"170\" y2=\"65\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"125\" x2=\"95\" y2=\"125\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"125\" y1=\"125\" x2=\"170\" y2=\"125\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"65\" x2=\"60\" y2=\"125\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"170\" y1=\"65\" x2=\"170\" y2=\"125\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"217.0\" y=\"57.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"215\" cy=\"125\" r=\"14\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"215\" y=\"129\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">V₁</text><circle cx=\"265\" cy=\"125\" r=\"14\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"265\" y=\"129\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">V₂</text><line x1=\"170\" y1=\"95\" x2=\"195\" y2=\"95\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"195\" y1=\"65\" x2=\"217\" y2=\"65\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"263\" y1=\"65\" x2=\"300\" y2=\"65\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"300\" y1=\"65\" x2=\"300\" y2=\"125\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"279\" y1=\"125\" x2=\"300\" y2=\"125\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"195\" y1=\"65\" x2=\"195\" y2=\"125\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"195\" y1=\"125\" x2=\"201\" y2=\"125\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"229\" y1=\"125\" x2=\"251\" y2=\"125\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"95\" x2=\"60\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"190\" x2=\"160\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"190\" x2=\"300\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"300\" y1=\"125\" x2=\"300\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"175\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">电源</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-CIRCUIT-12",
+   "paperId": "MOCK-XHS13-PHYS-CIRCUIT",
+   "no": 12,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多项选择题",
+   "score": 5,
+   "stem": "在如图所示的电路中，电源电动势为E，内阻为r，R₁、R₂、R₃为定值电阻，C为电容器，开关S₁、S₂闭合，断开开关S₂后（ ）（图中电压表测R₂两端电压，电流表测干路电流，电容器接在R₁与R₂的连接点和R₃右端之间）",
+   "options": [
+    "A. 电流表示数减小",
+    "B. 电压表示数减小",
+    "C. 有短暂电流通过电阻R₃",
+    "D. 电容器下极板带负电"
+   ],
+   "answer": "AC",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。S₂闭合时R₃与R₁+R₂并联，断开后R₃支路断开（电容器隔直），总电阻增大，干路电流减小，A对；路端电压增大，R₂电压增大，B错；电容器电压由R₂电压变为反向的R₁电压量级，充放电有短暂电流通过R₃，C对；稳定后下极板电势高于上极板，下极板带正电，D错。",
+   "tags": [
+    "含电容电路",
+    "开关断开",
+    "动态分析",
+    "极板电性"
+   ],
+   "checkpointTags": [
+    "电路稳定时电容器所在支路视为断路",
+    "电容器两端电压等于与之并联部分的电压",
+    "极板带电性质由两极电势高低判断"
+   ],
+   "source": "小红书第13批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"87.0\" y=\"67.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"62\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₁</text><rect x=\"222.0\" y=\"67.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"245\" y=\"62\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₂</text><rect x=\"87.0\" y=\"132.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"127\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₃</text><line x1=\"55\" y1=\"75\" x2=\"87\" y2=\"75\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"133\" y1=\"75\" x2=\"185\" y2=\"75\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"185\" cy=\"75\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"185\" y1=\"75\" x2=\"222\" y2=\"75\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"268\" y1=\"75\" x2=\"305\" y2=\"75\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"305\" cy=\"75\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"55\" y1=\"140\" x2=\"87\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"133\" y1=\"140\" x2=\"185\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"185\" cy=\"140\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"185\" y1=\"140\" x2=\"230\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"255\" y1=\"125\" x2=\"305\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"262\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">S₂</text><line x1=\"305\" y1=\"75\" x2=\"305\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"185\" y1=\"75\" x2=\"185\" y2=\"105\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"108\" x2=\"205\" y2=\"108\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"118\" x2=\"205\" y2=\"118\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"185\" y1=\"118\" x2=\"185\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"215\" y=\"115\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">C</text><circle cx=\"245\" cy=\"40\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"245\" y=\"44\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">V</text><line x1=\"185\" y1=\"75\" x2=\"185\" y2=\"40\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"185\" y1=\"40\" x2=\"230\" y2=\"40\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"260\" y1=\"40\" x2=\"305\" y2=\"40\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"305\" y1=\"40\" x2=\"305\" y2=\"75\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"55\" y1=\"75\" x2=\"55\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"55\" y1=\"140\" x2=\"55\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"95\" y=\"210\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">E r</text><line x1=\"55\" y1=\"200\" x2=\"150\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"200\" x2=\"200\" y2=\"185\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"185\" y=\"215\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">S₁</text><circle cx=\"245\" cy=\"200\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"245\" y=\"204\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><line x1=\"200\" y1=\"200\" x2=\"230\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"260\" y1=\"200\" x2=\"305\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"305\" y1=\"140\" x2=\"305\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"87.0\" y=\"67.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"62\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₁</text><rect x=\"222.0\" y=\"67.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"245\" y=\"62\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₂</text><rect x=\"87.0\" y=\"132.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"127\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₃</text><line x1=\"55\" y1=\"75\" x2=\"87\" y2=\"75\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"133\" y1=\"75\" x2=\"185\" y2=\"75\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"185\" cy=\"75\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"185\" y1=\"75\" x2=\"222\" y2=\"75\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"268\" y1=\"75\" x2=\"305\" y2=\"75\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"305\" cy=\"75\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"55\" y1=\"140\" x2=\"87\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"133\" y1=\"140\" x2=\"185\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"185\" cy=\"140\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"185\" y1=\"140\" x2=\"230\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"255\" y1=\"125\" x2=\"305\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"262\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">S₂</text><line x1=\"305\" y1=\"75\" x2=\"305\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"185\" y1=\"75\" x2=\"185\" y2=\"105\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"108\" x2=\"205\" y2=\"108\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"118\" x2=\"205\" y2=\"118\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"185\" y1=\"118\" x2=\"185\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"215\" y=\"115\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">C</text><circle cx=\"245\" cy=\"40\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"245\" y=\"44\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">V</text><line x1=\"185\" y1=\"75\" x2=\"185\" y2=\"40\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"185\" y1=\"40\" x2=\"230\" y2=\"40\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"260\" y1=\"40\" x2=\"305\" y2=\"40\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"305\" y1=\"40\" x2=\"305\" y2=\"75\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"55\" y1=\"75\" x2=\"55\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"55\" y1=\"140\" x2=\"55\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"95\" y=\"210\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">E r</text><line x1=\"55\" y1=\"200\" x2=\"150\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"200\" x2=\"200\" y2=\"185\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"185\" y=\"215\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">S₁</text><circle cx=\"245\" cy=\"200\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"245\" y=\"204\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><line x1=\"200\" y1=\"200\" x2=\"230\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"260\" y1=\"200\" x2=\"305\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"305\" y1=\"140\" x2=\"305\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-CIRCUIT-13",
+   "paperId": "MOCK-XHS13-PHYS-CIRCUIT",
+   "no": 13,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "实验题",
+   "score": 6,
+   "stem": "现有一段合金制成的金属丝。为测量该合金的电阻率，某同学先用伏安法测定金属丝的阻值Rx（约为10Ω），除了Rx、开关S、导线外，还有下列器材供选用：A. 电压表V₁（量程0~3V，内阻约10kΩ） B. 电压表V₂（量程0~15V，内阻约100kΩ） C. 电流表A₁（量程0~1mA，内阻约10Ω） D. 电流表A₂（量程0~0.6A，内阻约0.5Ω） E. 电源（电压3.0V，额定电流0.5A，内阻不计） F. 滑动变阻器R₀（阻值范围0~5Ω，额定电流2A）（1）为使测量尽量准确，电压表选用____，电流表选用____；（均填器材的字母序号A~F）（2）测量Rx阻值的实验电路图应该选择____（填ABCD）；（四图区别：A. 电压表测Rx与电流表总电压、滑动变阻器分压接法；B. 电压表只测Rx电压、滑动变阻器分压接法；C. 电压表测Rx与电流表总电压、滑动变阻器限流接法；D. 电压表只测Rx电压、滑动变阻器限流接法）（3）该同学选择器材、连接电路和操作均正确，从实验原理上看，待测电阻测量值____（选填“大于”“小于”或“等于”）真实值；（4）若流经金属丝的电流为I，金属丝两端的电压为U，金属丝的直径和长度分别用D、L表示，则用D、L、I、U表示该合金电阻率的关系式为ρ=____。",
+   "options": null,
+   "answer": "（1）A；D；（2）B；（3）小于；（4）πD²U/(4LI)",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。（1）电源3.0V，电压表选V₁（A）；Rx约10Ω，最大电流约0.3A，电流表选A₂（D）。（2）Rx较小用电流表外接法，滑动变阻器最大阻值5Ω小于Rx，用分压接法，选B。（3）外接法电压表分流使电流测量值偏大，电阻测量值小于真实值。（4）Rx=U/I=ρL/S，S=πD²/4，得ρ=πD²U/(4LI)。",
+   "tags": [
+    "测电阻率",
+    "器材选择",
+    "外接法",
+    "分压接法"
+   ],
+   "checkpointTags": [
+    "器材选择",
+    "伏安法内接法与外接法的选择判据",
+    "滑动变阻器限流接法与分压接法的选择判据"
+   ],
+   "source": "小红书第13批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"87.0\" y=\"52.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"47\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₀</text><circle cx=\"210\" cy=\"60\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"210\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><circle cx=\"110\" cy=\"115\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"119\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">V</text><line x1=\"55\" y1=\"60\" x2=\"87\" y2=\"60\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"133\" y1=\"60\" x2=\"160\" y2=\"60\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"60\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"160\" y1=\"60\" x2=\"195\" y2=\"60\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"225\" y1=\"60\" x2=\"275\" y2=\"60\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"55\" y1=\"60\" x2=\"55\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"55\" y1=\"115\" x2=\"95\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"125\" y1=\"115\" x2=\"160\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"115\" x2=\"160\" y2=\"60\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"275\" y1=\"60\" x2=\"275\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"150.0\" y=\"142.5\" width=\"80\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"190\" y=\"137\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R</text><line x1=\"275\" y1=\"150\" x2=\"230\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"132\" x2=\"190\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"132\" x2=\"275\" y2=\"132\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"150\" y1=\"150\" x2=\"80\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"80\" y1=\"150\" x2=\"80\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"115\" y=\"212\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">E,r</text><line x1=\"80\" y1=\"200\" x2=\"210\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"225\" y1=\"200\" x2=\"255\" y2=\"182\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"245\" y=\"212\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">S</text><line x1=\"255\" y1=\"200\" x2=\"275\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"275\" y1=\"150\" x2=\"275\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"180\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">图B（外接法+分压）</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"87.0\" y=\"52.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"47\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₀</text><circle cx=\"210\" cy=\"60\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"210\" y=\"64\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><circle cx=\"110\" cy=\"115\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"119\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">V</text><line x1=\"55\" y1=\"60\" x2=\"87\" y2=\"60\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"133\" y1=\"60\" x2=\"160\" y2=\"60\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"60\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"160\" y1=\"60\" x2=\"195\" y2=\"60\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"225\" y1=\"60\" x2=\"275\" y2=\"60\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"55\" y1=\"60\" x2=\"55\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"55\" y1=\"115\" x2=\"95\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"125\" y1=\"115\" x2=\"160\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"115\" x2=\"160\" y2=\"60\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"275\" y1=\"60\" x2=\"275\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><rect x=\"150.0\" y=\"142.5\" width=\"80\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"190\" y=\"137\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R</text><line x1=\"275\" y1=\"150\" x2=\"230\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"132\" x2=\"190\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"132\" x2=\"275\" y2=\"132\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"150\" y1=\"150\" x2=\"80\" y2=\"150\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"80\" y1=\"150\" x2=\"80\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"115\" y=\"212\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">E,r</text><line x1=\"80\" y1=\"200\" x2=\"210\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"225\" y1=\"200\" x2=\"255\" y2=\"182\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"245\" y=\"212\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">S</text><line x1=\"255\" y1=\"200\" x2=\"275\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"275\" y1=\"150\" x2=\"275\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"180\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">图B（外接法+分压）</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-CIRCUIT-14",
+   "paperId": "MOCK-XHS13-PHYS-CIRCUIT",
+   "no": 14,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "实验题",
+   "score": 8,
+   "stem": "电流表G₁的量程为0~5mA，内阻为290Ω，把它改装成如图所示的一个多量程多用电表，电流、电压和电阻的测量都各有两个量程。当开关S接到1或2位置时为电流挡，其中小量程为0~10mA，大量程为0~100mA。（图中表笔A接左端节点，表头G₁接在左右节点之间，R₁、R₂串联后与表头并联，R₁与R₂的连接点接触点1，右端节点接触点2，表笔B经开关S选择触点）（1）开关S接位置____（填“1”或“2”）时是电流挡的小量程，图中电阻R₂=____Ω；（2）已知图中的电源E'的电动势为9V，当把开关S接到位置4，短接A、B进行欧姆调零后，此欧姆挡的内阻为____Ω，现用该挡测一未知电阻阻值，指针偏转到电流表G₁满刻度的3/5处，则该未知电阻的阻值为____Ω。",
+   "options": null,
+   "answer": "（1）2；261；（2）900；600",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。（1）接2时R₁+R₂为分流电阻、量程小，接1时量程大，故小量程接2。接2满偏：R₁+R₂=IgRg/(10mA-Ig)=290Ω；接1满偏：(100mA-Ig)R₁=Ig(Rg+R₂)，联立得R₁=29Ω、R₂=261Ω。（2）欧姆挡满偏总电流为10mA，内阻=E'/0.01=900Ω；指针3/5满偏时总电流6mA，总电阻9/0.006=1500Ω，未知电阻为600Ω。",
+   "tags": [
+    "多用电表改装",
+    "电流挡量程",
+    "欧姆挡内阻",
+    "中值电阻"
+   ],
+   "checkpointTags": [
+    "欧姆表的内部结构与原理",
+    "中值电阻的概念与相关计算",
+    "双量程电压表、双量程电流表的内部电路分析与接法判断"
+   ],
+   "source": "小红书第13批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"160\" cy=\"55\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"160\" y=\"59\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">G₁</text><rect x=\"72.0\" y=\"102.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"95\" y=\"97\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₁</text><rect x=\"167.0\" y=\"102.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"190\" y=\"97\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₂</text><line x1=\"60\" y1=\"55\" x2=\"145\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"55\" x2=\"250\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"55\" x2=\"60\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"110\" x2=\"72\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"118\" y1=\"110\" x2=\"145\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"145\" cy=\"110\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"145\" y1=\"110\" x2=\"167\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"213\" y1=\"110\" x2=\"250\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"55\" x2=\"250\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"110\" x2=\"60\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"60\" y=\"222\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><line x1=\"145\" y1=\"110\" x2=\"145\" y2=\"180\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"145\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">1</text><line x1=\"250\" y1=\"110\" x2=\"250\" y2=\"180\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"250\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">2</text><text x=\"300\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">3~6为其他挡</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"160\" cy=\"55\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"160\" y=\"59\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">G₁</text><rect x=\"72.0\" y=\"102.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"95\" y=\"97\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₁</text><rect x=\"167.0\" y=\"102.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"190\" y=\"97\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₂</text><line x1=\"60\" y1=\"55\" x2=\"145\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"55\" x2=\"250\" y2=\"55\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"55\" x2=\"60\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"110\" x2=\"72\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"118\" y1=\"110\" x2=\"145\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"145\" cy=\"110\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"145\" y1=\"110\" x2=\"167\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"213\" y1=\"110\" x2=\"250\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"55\" x2=\"250\" y2=\"110\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"60\" y1=\"110\" x2=\"60\" y2=\"200\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"60\" y=\"222\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><line x1=\"145\" y1=\"110\" x2=\"145\" y2=\"180\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"145\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">1</text><line x1=\"250\" y1=\"110\" x2=\"250\" y2=\"180\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"250\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">2</text><text x=\"300\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">3~6为其他挡</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-CIRCUIT-15",
+   "paperId": "MOCK-XHS13-PHYS-CIRCUIT",
+   "no": 15,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "计算题",
+   "score": 6,
+   "stem": "有一电流表G，内阻Rg=10Ω，满偏电流Ig=3mA。（1）要把它改装成量程为0~3V的电压表，应串联一个多大的电阻？改装后电压表的内阻是多大？（2）要把它改装成量程为0~0.6A的电流表，需要并联一个多大的电阻？改装后电流表的内阻是多大？",
+   "options": null,
+   "answer": "（1）串联990Ω，内阻1000Ω；（2）并联约0.050Ω，内阻0.050Ω",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。（1）串联电阻R=U/Ig-Rg=3/0.003-10=990Ω，电压表内阻1000Ω。（2）并联电阻R=IgRg/(I-Ig)=0.003×10/0.597≈0.050Ω，电流表内阻为满偏电压与量程之比0.03/0.6=0.050Ω。",
+   "tags": [
+    "电表改装",
+    "串联分压",
+    "并联分流",
+    "改装后内阻"
+   ],
+   "checkpointTags": [
+    "改装为电压表",
+    "改装为大量程电流表",
+    "改装后量程与倍率 n 的关系计算"
+   ],
+   "source": "小红书第13批物理线（单元卷，无答案）"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-CIRCUIT-16",
+   "paperId": "MOCK-XHS13-PHYS-CIRCUIT",
+   "no": 16,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "计算题",
+   "score": 6,
+   "stem": "如图所示电路，已知UAB=12V，R₁=10Ω，R₂=R₃=20Ω，电表均为理想电表，求：（1）A、B间的总电阻；（2）经过每个电阻上的电流大小；（3）电流表和电压表的示数。（图中R₂接在A与电流表上端之间，R₃接在电流表上端与电压表上端之间，R₁接在A与电压表上端之间，电流表、电压表下端均接B）",
+   "options": null,
+   "answer": "（1）12Ω；（2）R₁、R₃电流0.4A，R₂电流0.6A；（3）电流表1.0A，电压表8V",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。电流表内阻为零，R₂直接接在A、B间，R₁与R₃串联后接在A、B间，等效电阻为20Ω与30Ω并联，即12Ω。R₂电流12/20=0.6A，R₁、R₃电流12/30=0.4A。电流表示数为0.6+0.4=1.0A，电压表示数为R₃两端电压0.4×20=8V。",
+   "tags": [
+    "混联电路",
+    "理想电表",
+    "等效电阻",
+    "节点电流"
+   ],
+   "checkpointTags": [
+    "混联电路的等效电阻计算与电路简化",
+    "电压表、电流表接入电路的影响",
+    "并联分流公式及应用"
+   ],
+   "source": "小红书第13批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"70\" cy=\"70\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><text x=\"56\" y=\"74\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><circle cx=\"70\" cy=\"190\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><text x=\"56\" y=\"194\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">B</text><line x1=\"70\" y1=\"70\" x2=\"70\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"52\" y=\"135\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">U</text><rect x=\"127.0\" y=\"107.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"150\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₂</text><rect x=\"192.0\" y=\"62.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"215\" y=\"57\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₁</text><rect x=\"242.0\" y=\"107.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"265\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₃</text><line x1=\"70\" y1=\"70\" x2=\"130\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"70\" x2=\"192\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"238\" y1=\"70\" x2=\"310\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"115\" x2=\"127\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"173\" y1=\"115\" x2=\"195\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"195\" cy=\"115\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"195\" y1=\"115\" x2=\"242\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"288\" y1=\"115\" x2=\"310\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"310\" y1=\"70\" x2=\"310\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"195\" cy=\"160\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"195\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><line x1=\"195\" y1=\"115\" x2=\"195\" y2=\"145\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"195\" y1=\"175\" x2=\"195\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"190\" x2=\"310\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"310\" cy=\"160\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"310\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">V</text><line x1=\"310\" y1=\"115\" x2=\"310\" y2=\"145\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"310\" y1=\"175\" x2=\"310\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"70\" cy=\"70\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><text x=\"56\" y=\"74\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><circle cx=\"70\" cy=\"190\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><text x=\"56\" y=\"194\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">B</text><line x1=\"70\" y1=\"70\" x2=\"70\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"52\" y=\"135\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">U</text><rect x=\"127.0\" y=\"107.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"150\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₂</text><rect x=\"192.0\" y=\"62.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"215\" y=\"57\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₁</text><rect x=\"242.0\" y=\"107.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"265\" y=\"102\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₃</text><line x1=\"70\" y1=\"70\" x2=\"130\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"70\" x2=\"192\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"238\" y1=\"70\" x2=\"310\" y2=\"70\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"115\" x2=\"127\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"173\" y1=\"115\" x2=\"195\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"195\" cy=\"115\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"195\" y1=\"115\" x2=\"242\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"288\" y1=\"115\" x2=\"310\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"310\" y1=\"70\" x2=\"310\" y2=\"115\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"195\" cy=\"160\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"195\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><line x1=\"195\" y1=\"115\" x2=\"195\" y2=\"145\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"195\" y1=\"175\" x2=\"195\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"190\" x2=\"310\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"310\" cy=\"160\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"310\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">V</text><line x1=\"310\" y1=\"115\" x2=\"310\" y2=\"145\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"310\" y1=\"175\" x2=\"310\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-CIRCUIT-17",
+   "paperId": "MOCK-XHS13-PHYS-CIRCUIT",
+   "no": 17,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "计算题",
+   "score": 6,
+   "stem": "如图所示，A、B两端接直流稳压电源，UAB=100V，R₀=40Ω，滑动变阻器总电阻R=20Ω。求：（1）移动滑片时，C、D两端电压最大值和最小值分别为多少？（2）当滑片处于滑动变阻器中点时，C、D两端的电压？（图中A接滑片、B接滑动变阻器下端，滑动变阻器上端接C，R₀接在C、D之间，D接B）",
+   "options": null,
+   "answer": "（1）最大值100V，最小值0；（2）80V",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。滑片在最上端时R₀直接接在A、B间，UCD最大为100V；滑片在最下端时C、D间无电压，UCD最小为0。滑片在中点时上半部分10Ω与R₀串联后接在100V电源上，电流为100/(10+40)=2A，UCD=2×40=80V。",
+   "tags": [
+    "滑动变阻器",
+    "分压",
+    "最大值最小值",
+    "串联电路"
+   ],
+   "checkpointTags": [
+    "串联分压公式及应用",
+    "串联电路的电流、电压、总电阻规律",
+    "混联电路的等效电阻计算与电路简化"
+   ],
+   "source": "小红书第13批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"140.0\" y=\"65.0\" width=\"20\" height=\"110\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"168\" y=\"124\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R</text><rect x=\"240.0\" y=\"65.0\" width=\"20\" height=\"110\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"268\" y=\"124\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₀</text><circle cx=\"70\" cy=\"120\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><text x=\"56\" y=\"124\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><line x1=\"70\" y1=\"120\" x2=\"140\" y2=\"120\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"70\" cy=\"190\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><text x=\"56\" y=\"194\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">B</text><line x1=\"70\" y1=\"190\" x2=\"250\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"150\" y1=\"65\" x2=\"250\" y2=\"65\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"262\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">C</text><line x1=\"150\" y1=\"65\" x2=\"150\" y2=\"65\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"65\" x2=\"250\" y2=\"65\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"262\" y=\"198\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">D</text><line x1=\"150\" y1=\"175\" x2=\"150\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"175\" x2=\"250\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"140.0\" y=\"65.0\" width=\"20\" height=\"110\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"168\" y=\"124\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R</text><rect x=\"240.0\" y=\"65.0\" width=\"20\" height=\"110\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"268\" y=\"124\" text-anchor=\"start\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₀</text><circle cx=\"70\" cy=\"120\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><text x=\"56\" y=\"124\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">A</text><line x1=\"70\" y1=\"120\" x2=\"140\" y2=\"120\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"70\" cy=\"190\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><text x=\"56\" y=\"194\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">B</text><line x1=\"70\" y1=\"190\" x2=\"250\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"150\" y1=\"65\" x2=\"250\" y2=\"65\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"262\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">C</text><line x1=\"150\" y1=\"65\" x2=\"150\" y2=\"65\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"65\" x2=\"250\" y2=\"65\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"262\" y=\"198\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">D</text><line x1=\"150\" y1=\"175\" x2=\"150\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"175\" x2=\"250\" y2=\"190\" stroke=\"#111\" stroke-width=\"1.6\"/></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS13-PHYS-CIRCUIT-18",
+   "paperId": "MOCK-XHS13-PHYS-CIRCUIT",
+   "no": 18,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "计算题",
+   "score": 8,
+   "stem": "如图所示，电源电压恒定不变，小灯泡L上标有“6V 3W”字样，滑动变阻器R最大阻值为36Ω，灯泡电阻不随温度变化。闭合S、S₁、S₂，当滑动变阻器滑片位于最右端时，电压表示数为3V；闭合S、S₁，断开S₂，当滑动变阻器滑片位于最左端时，灯泡正常发光。求：（1）电源电压；（2）R₀的阻值。（图中R₀与L串联，S₁闭合时电压表测L两端电压，S₂闭合时电压表改测R₀与L的总电压，滑动变阻器与之串联）",
+   "options": null,
+   "answer": "（1）9V；（2）6Ω",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。灯泡电阻RL=6²/3=12Ω，正常发光电流0.5A。设电源电压为U、R₀为x：滑片最左端、S₂断开时U=6+0.5x；滑片最右端、S₂闭合时电压表测R₀与L总电压3V，电流I=3/(x+12)，U=3+36I。联立解得x=6Ω、U=9V。",
+   "tags": [
+    "小灯泡",
+    "滑动变阻器",
+    "开关电路",
+    "额定功率"
+   ],
+   "checkpointTags": [
+    "串联分压公式及应用",
+    "额定功率与实际功率、用电器正常发光/烧坏的判断",
+    "混联电路的等效电阻计算与电路简化"
+   ],
+   "source": "小红书第13批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"87.0\" y=\"72.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"67\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₀</text><circle cx=\"215\" cy=\"80\" r=\"13\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"206\" y1=\"71\" x2=\"224\" y2=\"89\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"206\" y1=\"89\" x2=\"224\" y2=\"71\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"215\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">L</text><circle cx=\"215\" cy=\"40\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"215\" y=\"44\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">V</text><line x1=\"55\" y1=\"80\" x2=\"87\" y2=\"80\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"133\" y1=\"80\" x2=\"202\" y2=\"80\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"80\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"202\" y1=\"80\" x2=\"202\" y2=\"80\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"228\" y1=\"80\" x2=\"275\" y2=\"80\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"275\" cy=\"80\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"160\" y1=\"80\" x2=\"160\" y2=\"40\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"40\" x2=\"200\" y2=\"40\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"230\" y1=\"40\" x2=\"275\" y2=\"40\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"275\" y1=\"40\" x2=\"275\" y2=\"80\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"55\" y1=\"40\" x2=\"160\" y2=\"40\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"105\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">S₂</text><text x=\"160\" y=\"65\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">S₁</text><line x1=\"55\" y1=\"40\" x2=\"55\" y2=\"80\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"55\" y1=\"80\" x2=\"55\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"55\" y1=\"160\" x2=\"120\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"95\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">电源</text><line x1=\"135\" y1=\"160\" x2=\"160\" y2=\"145\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"150\" y=\"180\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">S</text><rect x=\"185.0\" y=\"152.5\" width=\"80\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"225\" y=\"147\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R</text><line x1=\"185\" y1=\"160\" x2=\"185\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"265\" y1=\"160\" x2=\"275\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"275\" y1=\"80\" x2=\"275\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"255\" y1=\"140\" x2=\"255\" y2=\"152\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"255\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">P</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"87.0\" y=\"72.5\" width=\"46\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"110\" y=\"67\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R₀</text><circle cx=\"215\" cy=\"80\" r=\"13\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"206\" y1=\"71\" x2=\"224\" y2=\"89\" stroke=\"#111\" stroke-width=\"1.2\"/><line x1=\"206\" y1=\"89\" x2=\"224\" y2=\"71\" stroke=\"#111\" stroke-width=\"1.2\"/><text x=\"215\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">L</text><circle cx=\"215\" cy=\"40\" r=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"215\" y=\"44\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">V</text><line x1=\"55\" y1=\"80\" x2=\"87\" y2=\"80\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"133\" y1=\"80\" x2=\"202\" y2=\"80\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"160\" cy=\"80\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"202\" y1=\"80\" x2=\"202\" y2=\"80\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"228\" y1=\"80\" x2=\"275\" y2=\"80\" stroke=\"#111\" stroke-width=\"1.6\"/><circle cx=\"275\" cy=\"80\" r=\"4\" fill=\"#111\" stroke=\"#111\"/><line x1=\"160\" y1=\"80\" x2=\"160\" y2=\"40\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"40\" x2=\"200\" y2=\"40\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"230\" y1=\"40\" x2=\"275\" y2=\"40\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"275\" y1=\"40\" x2=\"275\" y2=\"80\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"55\" y1=\"40\" x2=\"160\" y2=\"40\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"105\" y=\"30\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">S₂</text><text x=\"160\" y=\"65\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">S₁</text><line x1=\"55\" y1=\"40\" x2=\"55\" y2=\"80\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"55\" y1=\"80\" x2=\"55\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"55\" y1=\"160\" x2=\"120\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"95\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">电源</text><line x1=\"135\" y1=\"160\" x2=\"160\" y2=\"145\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"150\" y=\"180\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">S</text><rect x=\"185.0\" y=\"152.5\" width=\"80\" height=\"15\" fill=\"white\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"225\" y=\"147\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">R</text><line x1=\"185\" y1=\"160\" x2=\"185\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"265\" y1=\"160\" x2=\"275\" y2=\"160\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"275\" y1=\"80\" x2=\"275\" y2=\"140\" stroke=\"#111\" stroke-width=\"1.6\"/><line x1=\"255\" y1=\"140\" x2=\"255\" y2=\"152\" stroke=\"#111\" stroke-width=\"1.6\"/><text x=\"255\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" fill=\"#111\" stroke=\"none\">P</text></g></svg>"
+  }
+ ]
+}
