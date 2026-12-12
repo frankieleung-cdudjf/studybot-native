@@ -1,0 +1,219 @@
+{
+ "answerNote": "公开免费源专项(补第十二章50/272,物理最缺章):公开预览前10页6题,逐题独立复算与原答案一致入库;电路拓扑与图线数据按题干、选项与原解析唯一复原并重绘SVG明示;公式残缺无法唯一复原的题(开关功率题、电容器题等)跳过不编造。总分50、时长40分钟为专项推定明示。来源:夜雨聆风学习网公开预览《考点39闭合电路欧姆定律及其应用（解析版）》https://www.yeyulingfeng.com/wendang/91350234.html",
+ "paper": {
+  "duration": 40,
+  "id": "mock-2026-closed-circuit-power-physics",
+  "province": "全国（专项练习）",
+  "subject": "物理",
+  "totalScore": 50,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "滑片向下滑动,R0接入电阻减小,并联电阻减小,外电路总电阻减小,干路电流增大、路端电压减小,电压表示数减小;并联部分电压减小,R2支路电流减小,电流表示数减小,A错误、B正确。内外电阻关系未知,输出功率变化不能确定,C错误;效率等于路端电压与电动势之比,减小,D错误。选B,与原答案一致(拓扑据原解析复原)。",
+   "answer": "B",
+   "checkpointTags": [
+    "电源总功率 P总=EI",
+    "输出功率 P出=UI 随外电阻 R 的变化规律与图像",
+    "程序法标准推理链",
+    "电源效率 η=P出/P总=R/(R+r) 及其随 R 的变化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M40 185 H40 45 H110\"/><rect x=\"110\" y=\"33\" width=\"55\" height=\"24\"/><path d=\"M165 45 H300 V85\"/><rect x=\"272\" y=\"85\" width=\"55\" height=\"24\" transform=\"rotate(90 300 97)\"/><path d=\"M300 125 V185 H40\"/><path d=\"M225 45 V70\"/><rect x=\"197\" y=\"70\" width=\"55\" height=\"24\" transform=\"rotate(90 225 82)\"/><path d=\"M225 110 V135\"/><circle cx=\"225\" cy=\"152\" r=\"14\"/><path d=\"M225 166 V185\"/><circle cx=\"140\" cy=\"105\" r=\"15\"/><path d=\"M110 45 V90 M165 45 V90 M110 90 H125 M155 90 H165\"/><g fill=\"#222\" stroke=\"none\"><text x=\"122\" y=\"50\">R1</text><text x=\"308\" y=\"102\">R0</text><text x=\"232\" y=\"88\">R2</text><text x=\"219\" y=\"158\">A</text><text x=\"134\" y=\"111\">V</text><text x=\"18\" y=\"198\">E,r</text><text x=\"255\" y=\"205\">R0滑片向下滑动</text></g></svg>",
+   "id": "MOCK-2026-CLOSED-CIRCUIT-POWER-PHYSICS-01",
+   "no": 1,
+   "options": [
+    "A. 电压表与电流表的示数都增大",
+    "B. 电压表与电流表的示数都减小",
+    "C. 电源的输出功率一定增大",
+    "D. 电源的效率(输出功率与总功率的比值)一定增大"
+   ],
+   "paperId": "mock-2026-closed-circuit-power-physics",
+   "province": "全国（专项练习）",
+   "score": 8,
+   "source": "夜雨聆风学习网公开预览《考点39闭合电路欧姆定律及其应用（解析版）》https://www.yeyulingfeng.com/wendang/91350234.html 考向1第2题",
+   "stem": "(2023秋·北京海淀·高三人大附中校考开学考试)如图所示电路,电源内阻不可忽略,R1为干路定值电阻,变阻器R0与定值电阻R2并联,电压表测路端电压,电流表测R2支路电流。开关S闭合后,在变阻器R0的滑动端向下滑动的过程中（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "闭合电路的功率与效率",
+    "动态分析",
+    "串反并同",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由图输出功率最大值为4 W,短路电流为4 A;最大输出功率在R=r时取得,此时电流为短路电流的一半2 A,由Pm=E²/(4r)及E=Ir短解得E=4 V、r=1 Ω,A、B、C正确。内电路功率P内=I²r随I单调增大为C1,外电路功率先增后减为C2,D错误。本题选错误项,选D,与原答案一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "电源总功率 P总=EI",
+    "输出功率 P出=UI 随外电阻 R 的变化规律与图像",
+    "最大输出功率条件 R=r、Pmax=E²/(4r)",
+    "功率分配图像题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"55\" y1=\"190\" x2=\"340\" y2=\"190\"/><path d=\"M332 184 l10 6 l-10 6\"/><line x1=\"55\" y1=\"205\" x2=\"55\" y2=\"25\"/><path d=\"M49 35 l6 -10 l6 10\"/><path d=\"M55 190 Q150 175 235 60\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><path d=\"M55 190 Q140 95 195 105 T300 190\" stroke=\"#2471a3\" stroke-width=\"2.2\"/><line x1=\"195\" y1=\"105\" x2=\"195\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"55\" y1=\"105\" x2=\"195\" y2=\"105\" stroke-dasharray=\"5 4\"/><g fill=\"#222\" stroke=\"none\"><text x=\"238\" y=\"55\">C1</text><text x=\"150\" y=\"88\">C2</text><text x=\"188\" y=\"208\">2</text><text x=\"295\" y=\"208\">4</text><text x=\"30\" y=\"110\">4</text><text x=\"318\" y=\"208\">I/A</text><text x=\"58\" y=\"40\">P/W</text><text x=\"200\" y=\"98\">输出功率最大值4 W</text></g></svg>",
+   "id": "MOCK-2026-CLOSED-CIRCUIT-POWER-PHYSICS-02",
+   "no": 2,
+   "options": [
+    "A. 电源的电动势为E=4 V,内电阻为r=1 Ω",
+    "B. 短路电流为4 A",
+    "C. 电源输出功率最大值为4 W",
+    "D. 曲线C1是外电路消耗的电功率随电流变化的图线,C2是内电路消耗的电功率随电流变化的图线"
+   ],
+   "paperId": "mock-2026-closed-circuit-power-physics",
+   "province": "全国（专项练习）",
+   "score": 8,
+   "source": "夜雨聆风学习网公开预览《考点39闭合电路欧姆定律及其应用（解析版）》https://www.yeyulingfeng.com/wendang/91350234.html 考向2第2题",
+   "stem": "(2023·湖北·模拟预测)如图所示,曲线C1、C2是闭合回路中内、外电路消耗的电功率随电流变化的图线。由该图可知下列说法中错误的是（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "闭合电路的功率与效率",
+    "功率图像",
+    "最大输出功率",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "直线A纵截距为电动势E=3 V,交点为(2 A,2 V),内阻r=(3-2)/2 Ω=0.5 Ω,A错误;输出功率P=UI=4 W,B错误;电阻R=U/I=1 Ω,C正确;效率为U/E=66.7%,D错误。选C,与原答案一致(图线数据据选项与原解析复原)。",
+   "answer": "C",
+   "checkpointTags": [
+    "电源的 U-I 图像",
+    "电源与定值电阻两图线交点的含义",
+    "电源效率 η=P出/P总=R/(R+r) 及其随 R 的变化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"55\" y1=\"190\" x2=\"340\" y2=\"190\"/><path d=\"M332 184 l10 6 l-10 6\"/><line x1=\"55\" y1=\"205\" x2=\"55\" y2=\"25\"/><path d=\"M49 35 l6 -10 l6 10\"/><line x1=\"55\" y1=\"55\" x2=\"300\" y2=\"190\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><line x1=\"55\" y1=\"190\" x2=\"235\" y2=\"40\" stroke=\"#2471a3\" stroke-width=\"2.2\"/><circle cx=\"155\" cy=\"112\" r=\"4\" fill=\"#222\"/><line x1=\"155\" y1=\"112\" x2=\"155\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"55\" y1=\"112\" x2=\"155\" y2=\"112\" stroke-dasharray=\"5 4\"/><g fill=\"#222\" stroke=\"none\"><text x=\"285\" y=\"182\">A(电源)</text><text x=\"238\" y=\"45\">B(电阻R)</text><text x=\"28\" y=\"60\">3</text><text x=\"28\" y=\"116\">2</text><text x=\"148\" y=\"208\">2</text><text x=\"318\" y=\"208\">I/A</text><text x=\"58\" y=\"40\">U/V</text><text x=\"162\" y=\"105\">交点(2,2)</text></g></svg>",
+   "id": "MOCK-2026-CLOSED-CIRCUIT-POWER-PHYSICS-03",
+   "no": 3,
+   "options": [
+    "A. 电源的电动势为3 V,内阻为2 Ω",
+    "B. 电源的输出功率为2 W",
+    "C. 电阻R的阻值为1 Ω",
+    "D. 电源的效率为33.3%"
+   ],
+   "paperId": "mock-2026-closed-circuit-power-physics",
+   "province": "全国（专项练习）",
+   "score": 8,
+   "source": "夜雨聆风学习网公开预览《考点39闭合电路欧姆定律及其应用（解析版）》https://www.yeyulingfeng.com/wendang/91350234.html 考向3第1题",
+   "stem": "(2023·全国·模拟预测)在如图所示的图像中,直线A为某一电源的路端电压与电流的关系图像,直线B为某一电阻R的伏安特性曲线,用该电源直接与电阻R相连组成闭合电路,由图像可知（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "闭合电路的功率与效率",
+    "U-I图像",
+    "交点含义",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "电源总功率为EI,输出功率为UI,A错误;电动机总功率为UI,热功率为I²RM,B、C错误;机械功率为UI-I²RM,D正确。选D,与原答案一致(D选项公式据能量关系复原)。",
+   "answer": "D",
+   "checkpointTags": [
+    "电动机模型",
+    "非纯电阻电路的能量关系",
+    "焦耳定律 Q=I²Rt 与热功率 P热=I²R"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M50 180 H50 50 H150\"/><circle cx=\"185\" cy=\"50\" r=\"24\"/><path d=\"M209 50 H310 V180 H50\"/><g fill=\"#222\" stroke=\"none\"><text x=\"178\" y=\"57\">M</text><text x=\"120\" y=\"42\">电动机</text><text x=\"18\" y=\"195\">E,r</text><text x=\"215\" y=\"95\">额定电压U，额定电流I</text><text x=\"215\" y=\"118\">线圈电阻RM</text></g></svg>",
+   "id": "MOCK-2026-CLOSED-CIRCUIT-POWER-PHYSICS-04",
+   "no": 4,
+   "options": [
+    "A. 电源的输出功率为EI",
+    "B. 电动机的总功率为I²RM",
+    "C. 电动机消耗的热功率为I²r",
+    "D. 电动机输出的机械功率为UI-I²RM"
+   ],
+   "paperId": "mock-2026-closed-circuit-power-physics",
+   "province": "全国（专项练习）",
+   "score": 8,
+   "source": "夜雨聆风学习网公开预览《考点39闭合电路欧姆定律及其应用（解析版）》https://www.yeyulingfeng.com/wendang/91350234.html 基础过关第1题",
+   "stem": "(2023·海南海口·海南中学校考三模)如图所示,一手持迷你小风扇内安装有小直流电动机,其线圈电阻为RM,额定电压为U,额定电流为I。将它与电动势为E、内电阻为r的直流电源连接,电动机恰好正常工作,则（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "闭合电路的功率与效率",
+    "电动机模型",
+    "非纯电阻电路",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "悬挂重物后弹性导体长度变大、截面积减小,电阻变大,A正确;总电流减小,R的功率I²R变小,B正确;R与内阻上电压减小,弹性导体电压变大,C正确;将R等效为内阻,弹性导体电阻等于R+r时其功率最大,阻值变大时功率不一定变大,D不正确。本题选不正确项,选D,与原答案一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "电源总功率 P总=EI",
+    "输出功率 P出=UI 随外电阻 R 的变化规律与图像",
+    "最大输出功率的例外",
+    "程序法标准推理链"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M40 180 H40 45 H105\"/><rect x=\"105\" y=\"33\" width=\"55\" height=\"24\"/><path d=\"M160 45 H215\"/><rect x=\"215\" y=\"33\" width=\"60\" height=\"24\"/><path d=\"M275 45 H320 V180 H40\"/><circle cx=\"245\" cy=\"105\" r=\"15\"/><path d=\"M215 45 V90 M275 45 V90 M215 90 H230 M260 90 H275\"/><path d=\"M245 57 V78 M232 78 H258 L245 95 Z\" fill=\"#d6dbdf\"/><g fill=\"#222\" stroke=\"none\"><text x=\"122\" y=\"50\">R</text><text x=\"205\" y=\"28\">弹性导体a-b</text><text x=\"239\" y=\"111\">V</text><text x=\"18\" y=\"195\">E,r</text><text x=\"252\" y=\"88\">重物</text></g></svg>",
+   "id": "MOCK-2026-CLOSED-CIRCUIT-POWER-PHYSICS-05",
+   "no": 5,
+   "options": [
+    "A. 弹性导体电阻变大",
+    "B. 定值电阻R的功率变小",
+    "C. 电压表示数变大",
+    "D. 弹性导体消耗的功率一定变大"
+   ],
+   "paperId": "mock-2026-closed-circuit-power-physics",
+   "province": "全国（专项练习）",
+   "score": 8,
+   "source": "夜雨聆风学习网公开预览《考点39闭合电路欧姆定律及其应用（解析版）》https://www.yeyulingfeng.com/wendang/91350234.html 基础过关第5题",
+   "stem": "(2023秋·江苏扬州·高三校联考期末)合肥工业大学科研团队成功研制出兼具自修复性和高导电性的弹性导体,其阻值会随着机械形变而发生变化。如图所示,电压表和电流表是理想电表,a、b两点之间连接一弹性导体并与定值电阻R串联,电压表测弹性导体两端电压。在中间悬挂重物后,下列说法不正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "闭合电路的功率与效率",
+    "等效电源",
+    "变化电阻功率",
+    "单选题",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "小车向右加速或向左减速时,磁铁相对小车向左靠近磁敏电阻,R阻值变大,电流变小、R两端电压变大,A、D错误;小车向右减速或向左加速时,磁铁向右远离磁敏电阻,R阻值变小,电流变大、电压表示数变小,B、C正确。选BC,与原答案一致。",
+   "answer": "BC",
+   "checkpointTags": [
+    "程序法标准推理链",
+    "结论法“串反并同”及其适用条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"45\" y=\"120\" width=\"250\" height=\"55\"/><circle cx=\"95\" cy=\"190\" r=\"14\"/><circle cx=\"245\" cy=\"190\" r=\"14\"/><rect x=\"150\" y=\"132\" width=\"42\" height=\"32\" fill=\"#f5cba7\"/><path d=\"M70 148 l12 -10 l12 20 l12 -20 l12 20 l12 -10 M192 148 l12 -10 l12 20 l12 -20 l12 20 l12 -10\" stroke=\"#2471a3\"/><rect x=\"52\" y=\"132\" width=\"16\" height=\"32\"/><path d=\"M60 120 V70 H150\"/><circle cx=\"175\" cy=\"70\" r=\"14\"/><path d=\"M189 70 H270 V120\"/><g fill=\"#222\" stroke=\"none\"><text x=\"158\" y=\"153\">磁铁</text><text x=\"48\" y=\"128\">R</text><text x=\"169\" y=\"76\">A</text><text x=\"230\" y=\"62\">V测R两端电压</text><text x=\"120\" y=\"212\">小车（两弹簧固定磁铁）</text></g></svg>",
+   "id": "MOCK-2026-CLOSED-CIRCUIT-POWER-PHYSICS-06",
+   "no": 6,
+   "options": [
+    "A. 当小车向右做加速直线运动时,电流表示数变大",
+    "B. 当小车向右做减速直线运动时,电压表示数变小",
+    "C. 当小车向左做加速直线运动时,电流表示数变大",
+    "D. 当小车向左做减速直线运动时,电压表示数变小"
+   ],
+   "paperId": "mock-2026-closed-circuit-power-physics",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "夜雨聆风学习网公开预览《考点39闭合电路欧姆定律及其应用（解析版）》https://www.yeyulingfeng.com/wendang/91350234.html 基础过关第6题",
+   "stem": "(多选)(2023·河北邢台·河北巨鹿中学校联考三模)某磁敏电阻R的阻值随外加磁场的磁感应强度B的增大而增大。有一位同学利用该磁敏电阻设计了一款可以测量小车加速度的实验装置,如图所示,条形磁铁的左、右两端分别连接两根相同的轻质弹簧,两弹簧的另一端固定在小车两侧的竖直挡板上,磁铁可以相对小车无摩擦左右移动,磁敏电阻R固定在小车左侧,电压表测R两端电压。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "闭合电路的功率与效率",
+    "传感器电路",
+    "动态分析",
+    "多选题",
+    "考点匹配"
+   ],
+   "type": "多选",
+   "year": 2026
+  }
+ ]
+}
