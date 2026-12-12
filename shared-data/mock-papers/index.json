@@ -1,5 +1,5 @@
 {
- "batch": "v9.34 Lane C（2026-12-12）：本批新增结构化19题、新增套数1套：2026湖北云学联盟高二11月联考化学19题全入库（高考直通车全文＋参考答案逐题核对；非选择分值14/14/13/14为按55分倒推，已明示）。累计70套、结构化63套/1125题（数学235、英语176、物理202、化学204、生物308），距每科5000道目标合计差23875道；高一高二结构化由221题增至240题。语文/地理零新增。本轮另核不合格候选：sjdaquan沪教版/苏教版高二化学期末（仅预览图、下载取卷）、夜雨聆风2025深圳高级中学/长沙雅礼高二下期末物理（仅前7–8页预览），均未用；清单已核不合格候选未重复核验。",
+ "batch": "v9.35 Lane C（2026-12-12）：本批新增结构化15题、新增套数1套：2026-2027学年河南省实验中学高二上期中物理15题全入库（高考直通车全文＋参考答案逐题核对；Q6图形选项以文字描述B项特征，已明示）。累计71套、结构化64套/1140题（数学235、英语176、物理217、化学204、生物308），距每科5000道目标合计差23860道；高一高二结构化由240题增至255题。语文/地理零新增。本轮另核不合格候选：2026河南天一高二2月大联考化学（高考直通车页Q7选项错位、Q8–Q10题干缺失，仅答案完整），未用；清单已核不合格候选未重复核验。",
  "excluded": [
   {
    "paper": "广东高考英语模拟卷05（黄金卷）",
@@ -2089,6 +2089,32 @@
    "title": "2026年湖北省云学联盟高二11月联考化学试题",
    "totalScore": 100,
    "year": 2026
+  },
+  {
+   "answerFile": null,
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-2026-henan-shiyan-physics-g2",
+   "note": "2026-2027学年河南省实验中学高二上期中物理；高考直通车来源页全文＋参考答案逐题核对；15题全入库（单选7＋多选3＋实验2＋解答3）；Q6图形选项以文字描述B项特征，其余选项为原图，已明示",
+   "paperFile": {
+    "filename": "2026-2027学年河南省实验中学高二上期中物理试题.pdf",
+    "sourceName": "高考直通车",
+    "sourceUrl": "https://app.gaokaozhitongche.com/newsexam/pc/3gqVQ1XD",
+    "url": null
+   },
+   "province": "河南",
+   "questionCount": 15,
+   "structure": {
+    "objective": 10,
+    "subjective": 5
+   },
+   "structuredFile": "2026-henan-shiyan-physics-g2.json",
+   "subject": "物理",
+   "title": "2026-2027学年河南省实验中学高二上期中物理试题",
+   "totalScore": 100,
+   "year": 2026
   }
  ],
  "perSubject": {
@@ -2101,8 +2127,8 @@
    "structured": 235
   },
   "物理": {
-   "papers": 14,
-   "structured": 202
+   "papers": 15,
+   "structured": 217
   },
   "生物": {
    "papers": 21,
@@ -2117,10 +2143,10 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 35,
-  "papers": 70,
+  "papers": 71,
   "searchIndexEntries": 72,
-  "structuredPapers": 63,
-  "structuredQuestions": 1125
+  "structuredPapers": 64,
+  "structuredQuestions": 1140
  },
  "updatedAt": "2026-12-12",
  "version": 20

@@ -2947,9 +2947,45 @@
       "subjective": 5,
       "totalScore": 100,
       "year": 2021
+    },
+    {
+      "answerNote": "2021 海南物理（90 分钟，18 题，满分 100 分）。题干、答案与解析据本地学生卷/教师版 PDF 逐题核对，选择题答案 1.B 2.A 3.D 4.C 5.B 6.C 7.A 8.D 9.BD 10.BC 11.AD 12.AC 13.ACD；单选 8×3＋多选 5×4＋实验 8/10＋解答 11/12/15，非选分值按海南卷惯例常规分配。Q8 选项据渲染页核定。图题已用文字描述。",
+      "bundled": true,
+      "count": 18,
+      "duration": 90,
+      "file": "2021-hainan-physics.json",
+      "id": "2021-hainan-physics",
+      "objective": 13,
+      "paperIndexIds": [
+        "2021-HAIN-physics-paper",
+        "2021-HAIN-physics-answer"
+      ],
+      "province": "海南",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2021
+    },
+    {
+      "answerNote": "2021 湖北物理（75 分钟，16 题，满分 100 分）。题干、答案与解析据本地学生卷/教师版 PDF 逐题核对，选择题答案 1.C 2.B 3.C 4.A 5.D 6.A 7.D 8.AD 9.BC 10.AC 11.BC；选择 11×4＋实验 8/10＋解答 9/13/16，非选分值按湖北卷惯例常规分配。Q4 Ek–s 图数据据渲染页核定（m=0.7 kg、f=0.5 N 双斜率复算一致）；Q9 a、b 均带正电、Q10 λ=12 m/v=13 m/s 据教师版核定。图题已用文字描述。",
+      "bundled": true,
+      "count": 16,
+      "duration": 75,
+      "file": "2021-hubei-physics.json",
+      "id": "2021-hubei-physics",
+      "objective": 11,
+      "paperIndexIds": [
+        "2021-HUB-physics-paper",
+        "2021-HUB-physics-answer"
+      ],
+      "province": "湖北",
+      "subject": "物理",
+      "subjective": 5,
+      "totalScore": 100,
+      "year": 2021
     }
   ],
-  "totalQuestions": 3630,
+  "totalQuestions": 3664,
   "updatedAt": "2026-12-12",
   "version": 4
 }
