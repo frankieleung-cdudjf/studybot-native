@@ -1,0 +1,570 @@
+{
+ "paper": {
+  "id": "MOCK-XHS14-PHYS-YUNBIAN",
+  "province": "全国",
+  "subject": "物理",
+  "year": 2025,
+  "duration": 90,
+  "totalScore": 100,
+  "title": "《第二章 匀变速直线运动的研究单元测试卷》",
+  "answerNote": "原卷无答案，参考答案为自制并逐题独立复算；省份原卷未标注，记为全国。"
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS14-PHYS-YUNBIAN-01",
+   "paperId": "MOCK-XHS14-PHYS-YUNBIAN",
+   "no": 1,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "关于匀变速直线运动，下列说法正确的是（ ）",
+   "options": [
+    "A. 匀减速直线运动是加速度不断减小的运动",
+    "B. 加速度大，运动时间长的物体，通过的位移一定大",
+    "C. 匀变速直线运动是位移随时间均匀变化的运动",
+    "D. 做匀变速直线运动的物体，在任意时间内速度的变化率相同"
+   ],
+   "answer": "D",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。匀变速的加速度恒定，速度变化率即加速度，D对；位移还与初速度有关，速度均匀变化而非位移。",
+   "tags": [
+    "匀变速",
+    "加速度",
+    "速度变化率",
+    "位移"
+   ],
+   "checkpointTags": [
+    "匀变速直线运动的定义与特点",
+    "加速度的定义与物理意义",
+    "速度公式 v=v₀+at"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-YUNBIAN-02",
+   "paperId": "MOCK-XHS14-PHYS-YUNBIAN",
+   "no": 2,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "一质点做匀变速直线运动的速度随时间变化的关系为v=(40−10t)m/s。下列说法正确的是（ ）",
+   "options": [
+    "A. 质点在前4s内做匀加速运动",
+    "B. 质点的初速度是20m/s",
+    "C. 质点的加速度大小是5m/s²",
+    "D. t=4s时，质点的加速度不为0"
+   ],
+   "answer": "D",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。v₀=40m/s，a=−10m/s²；t=4s速度为零但加速度仍为−10m/s²，选D。",
+   "tags": [
+    "速度公式",
+    "初速度",
+    "加速度",
+    "匀减速"
+   ],
+   "checkpointTags": [
+    "速度公式 v=v₀+at",
+    "匀变速直线运动的定义与特点",
+    "加速度的定义与物理意义"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-YUNBIAN-03",
+   "paperId": "MOCK-XHS14-PHYS-YUNBIAN",
+   "no": 3,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "神舟十六号载人飞船返回地面，速度为v₀时开启缓冲发动机，获得大小为a的加速度，经过时间t后速度恰好为零，则该过程中飞船的位移可以表达为（ ）",
+   "options": [
+    "A. v₀t+½at²",
+    "B. v₀t/2",
+    "C. a²/(2v₀)",
+    "D. t/(2v₀)"
+   ],
+   "answer": "B",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。平均速度为v₀/2，位移x=(v₀/2)t，选B。",
+   "tags": [
+    "平均速度",
+    "匀减速",
+    "位移",
+    "缓冲"
+   ],
+   "checkpointTags": [
+    "平均速度公式与中间时刻速度",
+    "位移公式 x=v₀t+½at²",
+    "三个公式的选用策略"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-YUNBIAN-04",
+   "paperId": "MOCK-XHS14-PHYS-YUNBIAN",
+   "no": 4,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "如图所示，某汽车具有“全力自动刹车”功能，当汽车与前方静止的障碍物之间的距离接近安全距离时，如果司机未采取制动措施，系统就会立即启动“全力自动刹车”，避免汽车与障碍物相撞。在上述条件下，若以速度大小为36km/h行驶的该车在某路段启动“全力自动刹车”时的加速度大小为4m/s²，则下列说法正确的是（ ）（图为汽车前方探测区域示意）",
+   "options": [
+    "A. 该条件下系统判定的安全距离至少为12.5m",
+    "B. 该车在启动“全力自动刹车”后3s内行驶的位移大小为12m",
+    "C. 该车从启动“全力自动刹车”到静止的时间为9s",
+    "D. 该车在启动“全力自动刹车”后3s内的速度变化量大小为12m/s"
+   ],
+   "answer": "A",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。v=10m/s，停车距离v²/(2a)=12.5m，A对；停车时间2.5s，3s内位移12.5m、速度变化量10m/s。",
+   "tags": [
+    "刹车",
+    "安全距离",
+    "停车时间",
+    "速度位移公式"
+   ],
+   "checkpointTags": [
+    "刹车避撞问题（先判停车时间）",
+    "速度—位移公式 v²−v₀²=2ax",
+    "速度公式 v=v₀+at"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">汽车自动刹车</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">汽车自动刹车</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-YUNBIAN-05",
+   "paperId": "MOCK-XHS14-PHYS-YUNBIAN",
+   "no": 5,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "为了杜绝高层住户向窗外随意丢弃杂物，有人提出如下设想：在1楼住户窗户上、下窗沿安装光电传感装置，利用自由落体运动规律推测丢弃杂物的用户所在楼层。小明测量发现层高3m，1楼住户窗户上、下窗沿AB的高度差h为1.2m，若某次光电传感装置检测到某杂物经过该窗户的时间为0.04s，重力加速度g取10m/s²，试估算丢弃杂物的住户所在楼层约为（ ）（图中A为上窗沿、B为下窗沿，AB高度差h=1.2m）",
+   "options": [
+    "A. 4楼",
+    "B. 8楼",
+    "C. 12楼",
+    "D. 16楼"
+   ],
+   "answer": "D",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。经过窗户的平均速度约1.2/0.04=30m/s，下落高度约v²/(2g)=45m，约15个层高，计入1楼约为16楼，选D。",
+   "tags": [
+    "自由落体",
+    "平均速度",
+    "估算",
+    "楼层"
+   ],
+   "checkpointTags": [
+    "自由落体运动的条件与性质",
+    "自由落体公式与比例规律",
+    "平均速度公式与中间时刻速度"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">窗户 AB h=1.2m</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">窗户 AB h=1.2m</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-YUNBIAN-06",
+   "paperId": "MOCK-XHS14-PHYS-YUNBIAN",
+   "no": 6,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "一个做匀加速直线运动的物体，先后经过A、B两点时的速度分别是v和7v，经过AB的时间是t，则下列判断中不正确的是",
+   "options": [
+    "A. 经过A、B中点的速度是5v",
+    "B. 经过A、B中间时刻的速度是4v",
+    "C. 前t/2时间通过的位移比后t/2时间通过的位移少1.5vt",
+    "D. 前s/2位移所需时间是后s/2位移所需时间的1.5倍"
+   ],
+   "answer": "D",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。中点速度√[(v²+49v²)/2]=5v，中间时刻速度4v，前后半时位移1.25vt与2.75vt；前后半程时间比为2∶1，D不正确。",
+   "tags": [
+    "中间位置速度",
+    "中间时刻速度",
+    "位移",
+    "时间比"
+   ],
+   "checkpointTags": [
+    "中间位置速度",
+    "平均速度公式与中间时刻速度",
+    "位移公式 x=v₀t+½at²"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-YUNBIAN-07",
+   "paperId": "MOCK-XHS14-PHYS-YUNBIAN",
+   "no": 7,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "甲、乙两车在同一直线车道上，t=0时刻均由静止开始加速运动，其加速度随时间变化的规律如图所示。则下列说法正确的是（ ）（图中甲的a-t图线由原点升至(t₀,a₀)，乙的a-t图线由(0,a₀)降至(t₀,0)）",
+   "options": [
+    "A. t₀/2时刻，甲、乙的速度相同",
+    "B. t₀时刻，甲、乙的速度相同",
+    "C. 0∼t₀时间内，甲的平均速度等于a₀t₀/4",
+    "D. 0∼t₀时间内，乙的平均速度小于a₀t₀/4"
+   ],
+   "answer": "B",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。a-t图面积为速度变化量，t₀时两车面积均为a₀t₀/2，速度相同，B对；甲平均速度小于a₀t₀/4，乙大于a₀t₀/4。",
+   "tags": [
+    "a-t图像",
+    "面积",
+    "平均速度",
+    "甲乙两车"
+   ],
+   "checkpointTags": [
+    "v–t 图像的斜率与面积",
+    "平均速度公式与中间时刻速度",
+    "匀变速直线运动的定义与特点"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"200\" x2=\"330\" y2=\"200\" marker-end=\"url(#ar)\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\" marker-end=\"url(#ar)\"/><text x=\"325\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">t</text><text x=\"78\" y=\"40\" text-anchor=\"middle\" stroke=\"none\">a</text><line x1=\"60\" y1=\"200\" x2=\"270\" y2=\"50\"/><line x1=\"60\" y1=\"50\" x2=\"270\" y2=\"200\"/><text x=\"270\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">t₀</text><text x=\"45\" y=\"55\" text-anchor=\"middle\" stroke=\"none\">a₀</text><text x=\"215\" y=\"110\" text-anchor=\"middle\" stroke=\"none\">甲</text><text x=\"115\" y=\"110\" text-anchor=\"middle\" stroke=\"none\">乙</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"200\" x2=\"330\" y2=\"200\" marker-end=\"url(#ar)\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\" marker-end=\"url(#ar)\"/><text x=\"325\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">t</text><text x=\"78\" y=\"40\" text-anchor=\"middle\" stroke=\"none\">a</text><line x1=\"60\" y1=\"200\" x2=\"270\" y2=\"50\"/><line x1=\"60\" y1=\"50\" x2=\"270\" y2=\"200\"/><text x=\"270\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">t₀</text><text x=\"45\" y=\"55\" text-anchor=\"middle\" stroke=\"none\">a₀</text><text x=\"215\" y=\"110\" text-anchor=\"middle\" stroke=\"none\">甲</text><text x=\"115\" y=\"110\" text-anchor=\"middle\" stroke=\"none\">乙</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-YUNBIAN-08",
+   "paperId": "MOCK-XHS14-PHYS-YUNBIAN",
+   "no": 8,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "在高速公路上，为了行车安全，每隔50m设置一组车距确认标志牌A、B、C、D。设有一辆汽车沿着平直路面行驶，当车经过标志牌A时前方出现突发情况，司机立即开始匀减速刹车，车通过AC的时间与通过CD的时间相等，已知汽车运动轨迹为直线，汽车可视作质点，则车停下来的位置与标志牌D的距离为（ ）（图中A、B、C、D等间距50m依次排列）",
+   "options": [
+    "A. 50m",
+    "B. 25m",
+    "C. 12.5m",
+    "D. 6.25m"
+   ],
+   "answer": "D",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。设通过AC、CD时间均为T，由位移差得aT²=50m；由CD段得v_C T=75m，C点后停车距离v_C²/(2a)=56.25m，故距D为6.25m。",
+   "tags": [
+    "匀减速刹车",
+    "标志牌",
+    "位移差",
+    "停车距离"
+   ],
+   "checkpointTags": [
+    "刹车避撞问题（先判停车时间）",
+    "速度—位移公式 v²−v₀²=2ax",
+    "位移公式 x=v₀t+½at²"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">A—B—C—D 间距50m</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">A—B—C—D 间距50m</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-YUNBIAN-09",
+   "paperId": "MOCK-XHS14-PHYS-YUNBIAN",
+   "no": 9,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多项选择题",
+   "score": 4,
+   "stem": "a、b两质点t=0时刻开始沿x轴运动，从开始运动到停止运动，它们的位置x随时间t变化的图像分别如图中图线a、b所示，下列说法正确的是（ ）（图中a为由原点上升至x₀附近再下降至零的曲线，b为由(0,x₀)下降至(t₃,0)的直线，两线在t₁、t₂时刻相交）",
+   "options": [
+    "A. t₁时刻a、b运动方向相同",
+    "B. t₂时刻a的速率大于b的速率",
+    "C. t₁∼t₂时间内a的平均速度等于b的平均速度",
+    "D. 0∼t₃时间内a通过的路程小于b通过的路程"
+   ],
+   "answer": "BC",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。x-t斜率表示速度：t₁时a、b方向相反，t₂时a斜率绝对值较大；t₁、t₂时位置相同故平均速度相同；a路程约2x₀大于b的x₀。选BC。",
+   "tags": [
+    "x-t图像",
+    "斜率",
+    "平均速度",
+    "路程"
+   ],
+   "checkpointTags": [
+    "x–t 图像的物理意义与斜率",
+    "平均速度公式与中间时刻速度",
+    "加速度的定义与物理意义"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"200\" x2=\"330\" y2=\"200\" marker-end=\"url(#ar)\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\" marker-end=\"url(#ar)\"/><text x=\"325\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">t</text><text x=\"78\" y=\"40\" text-anchor=\"middle\" stroke=\"none\">x</text><line x1=\"60\" y1=\"60\" x2=\"300\" y2=\"200\"/><path d=\"M60,200 Q130,20 190,70 Q225,110 235,200\" fill=\"none\"/><text x=\"45\" y=\"65\" text-anchor=\"middle\" stroke=\"none\">x₀</text><text x=\"205\" y=\"95\" text-anchor=\"middle\" stroke=\"none\">a</text><text x=\"150\" y=\"130\" text-anchor=\"middle\" stroke=\"none\">b</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"200\" x2=\"330\" y2=\"200\" marker-end=\"url(#ar)\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\" marker-end=\"url(#ar)\"/><text x=\"325\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">t</text><text x=\"78\" y=\"40\" text-anchor=\"middle\" stroke=\"none\">x</text><line x1=\"60\" y1=\"60\" x2=\"300\" y2=\"200\"/><path d=\"M60,200 Q130,20 190,70 Q225,110 235,200\" fill=\"none\"/><text x=\"45\" y=\"65\" text-anchor=\"middle\" stroke=\"none\">x₀</text><text x=\"205\" y=\"95\" text-anchor=\"middle\" stroke=\"none\">a</text><text x=\"150\" y=\"130\" text-anchor=\"middle\" stroke=\"none\">b</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-YUNBIAN-10",
+   "paperId": "MOCK-XHS14-PHYS-YUNBIAN",
+   "no": 10,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多项选择题",
+   "score": 4,
+   "stem": "a、b两质点沿直线Ox轴正向运动，t=0时刻，两质点同时到达坐标原点O，测得两质点在之后的运动过程中，其位置坐标x与时间t的比值随时间t变化的关系如图所示，以下说法正确的是（ ）（图中a的x/t-t图线由(0,0.5)上升并在t=1s时与b相交于1.0，b为x/t=1.0的水平线，单位m/s与s）",
+   "options": [
+    "A. 质点a做匀加速运动的加速度为0.5m/s²",
+    "B. 质点b做匀速运动的速度为1.0m/s",
+    "C. t=1s时，a、b再次到达同一位置",
+    "D. t=2s时，a、b再次到达同一位置"
+   ],
+   "answer": "BC",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。a：x/t=0.5+0.5t，即x=0.5t+0.5t²，加速度1m/s²；b：x=t，速度1m/s。t=1s时x均为1m，t=2s时分别为3m、2m。选BC。",
+   "tags": [
+    "x/t图像",
+    "匀加速",
+    "匀速",
+    "相遇"
+   ],
+   "checkpointTags": [
+    "位移公式 x=v₀t+½at²",
+    "速度公式 v=v₀+at",
+    "x–t 图像的物理意义与斜率"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"200\" x2=\"330\" y2=\"200\" marker-end=\"url(#ar)\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\" marker-end=\"url(#ar)\"/><text x=\"325\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">t/s</text><text x=\"78\" y=\"40\" text-anchor=\"middle\" stroke=\"none\">x/t</text><line x1=\"60\" y1=\"170\" x2=\"300\" y2=\"80\"/><line x1=\"60\" y1=\"110\" x2=\"300\" y2=\"110\"/><text x=\"45\" y=\"115\" text-anchor=\"middle\" stroke=\"none\">1.0</text><text x=\"45\" y=\"175\" text-anchor=\"middle\" stroke=\"none\">0.5</text><text x=\"160\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">1</text><text x=\"300\" y=\"75\" text-anchor=\"middle\" stroke=\"none\">a</text><text x=\"300\" y=\"125\" text-anchor=\"middle\" stroke=\"none\">b</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"200\" x2=\"330\" y2=\"200\" marker-end=\"url(#ar)\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\" marker-end=\"url(#ar)\"/><text x=\"325\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">t/s</text><text x=\"78\" y=\"40\" text-anchor=\"middle\" stroke=\"none\">x/t</text><line x1=\"60\" y1=\"170\" x2=\"300\" y2=\"80\"/><line x1=\"60\" y1=\"110\" x2=\"300\" y2=\"110\"/><text x=\"45\" y=\"115\" text-anchor=\"middle\" stroke=\"none\">1.0</text><text x=\"45\" y=\"175\" text-anchor=\"middle\" stroke=\"none\">0.5</text><text x=\"160\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">1</text><text x=\"300\" y=\"75\" text-anchor=\"middle\" stroke=\"none\">a</text><text x=\"300\" y=\"125\" text-anchor=\"middle\" stroke=\"none\">b</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-YUNBIAN-11",
+   "paperId": "MOCK-XHS14-PHYS-YUNBIAN",
+   "no": 11,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多项选择题",
+   "score": 4,
+   "stem": "图甲为高速公路上长陡下坡路段行车道外侧增设的避险车道。速度失控的车辆可驶入避险车道安全减速。图乙为一辆重型卡车刹车失灵、关闭发动机后冲上该车道做匀减速直线运动的示意图，卡车从O点上斜坡，经过M、N最终停在P点，且OM=MN=NP，卡车经过O、M、N三点的速度大小分别为v_O、v_M、v_N，从O到M所用时间为t₁，M到N所用时间为t₂，则以下关系正确的是（ ）（图乙斜坡上O、M、N、P等间距依次排列）",
+   "options": [
+    "A. t₁∶t₂=(√2−1)∶(√3−√2)",
+    "B. v_M∶v_N=√2∶1",
+    "C. v_O²−v_M²=v_M²−v_N²",
+    "D. v_O−v_M=v_M−v_N"
+   ],
+   "answer": "BC",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。逆向看作初速为零的匀加速，等位移速度比v_N∶v_M∶v_O=1∶√2∶√3，B对；等位移速度平方差相等，C对；时间比应为(√3−√2)∶(√2−1)。选BC。",
+   "tags": [
+    "逆向思维",
+    "等位移",
+    "速度比",
+    "避险车道"
+   ],
+   "checkpointTags": [
+    "速度—位移公式 v²−v₀²=2ax",
+    "自由落体公式与比例规律",
+    "三个公式的选用策略"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"40\" y1=\"200\" x2=\"320\" y2=\"200\"/><line x1=\"70\" y1=\"200\" x2=\"270\" y2=\"80\"/><line x1=\"270\" y1=\"80\" x2=\"270\" y2=\"200\"/><rect x=\"165\" y=\"105\" width=\"42\" height=\"30\" fill=\"#f2c48d\"/><text x=\"180\" y=\"225\" text-anchor=\"middle\" stroke=\"none\">O—M—N—P 等间距</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"40\" y1=\"200\" x2=\"320\" y2=\"200\"/><line x1=\"70\" y1=\"200\" x2=\"270\" y2=\"80\"/><line x1=\"270\" y1=\"80\" x2=\"270\" y2=\"200\"/><rect x=\"165\" y=\"105\" width=\"42\" height=\"30\" fill=\"#f2c48d\"/><text x=\"180\" y=\"225\" text-anchor=\"middle\" stroke=\"none\">O—M—N—P 等间距</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-YUNBIAN-12",
+   "paperId": "MOCK-XHS14-PHYS-YUNBIAN",
+   "no": 12,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多项选择题",
+   "score": 4,
+   "stem": "疫情期间小红被隔离在高楼层家中，爸爸出差回来用氢气球给她送生日礼物。氢气球悬挂礼盒从地面开始以5m/s的速度竖直向上匀速运动，某时刻礼盒脱落一块巧克力（礼盒上升速度不变），再经过4s，巧克力落回地面，此时礼盒刚好上升至家中窗户下沿，不计空气阻力，重力加速度大小g=10m/s²，下列说法正确的是（ ）",
+   "options": [
+    "A. 巧克力松脱后做竖直上抛运动",
+    "B. 巧克力落到地面时的速度大小为45m/s",
+    "C. 小红家窗户下沿离地高度为80m",
+    "D. 巧克力随氢气球从地面出发到落回地面共用时14s"
+   ],
+   "answer": "AC",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。脱落高度H满足−H=5×4−½×10×16，得H=60m，上升用时12s；落地速度大小35m/s；礼盒总上升16s，高度80m。选AC。",
+   "tags": [
+    "竖直上抛",
+    "氢气球",
+    "落地速度",
+    "高度"
+   ],
+   "checkpointTags": [
+    "竖直上抛运动的全程法与分段法",
+    "速度公式 v=v₀+at",
+    "位移公式 x=v₀t+½at²"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">气球礼盒 5m/s</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">气球礼盒 5m/s</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-YUNBIAN-13",
+   "paperId": "MOCK-XHS14-PHYS-YUNBIAN",
+   "no": 13,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "实验题",
+   "score": 7,
+   "stem": "(1)如图，是学校实验室中常用的打点计时器，影响该打点计时器计时周期的因素有_（单选）。A.振针的质量 B.振片的长短 C.交流电源电压的大小 D.交流电源的频率 (2)下图中打点计时器的使用方式正确的是________（填“甲”或“乙”）（甲图纸带压在复写纸上方，乙图复写纸压在纸带上方） (3)手拉着纸带作加速运动时，得到一条点迹清晰的纸带如图所示，在纸带上依次选出7个计数点，分别标上O、A、B、C、D、E和F，每相邻的两个计数点间还有四个点未画出，打点计时器所用电源的频率是50Hz。每相邻两计数点的时间间隔为________s，如果测得C、D两点间距x₄=2.70cm，D、E两点间距x₅=2.90cm，则打D点时小车的速度v_D=________m/s（此题的结果均保留2位有效数字）。",
+   "options": null,
+   "answer": "(1)D；(2)乙；(3)0.10；0.28",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。打点周期由交流电频率决定；复写纸应压在纸带上方，故乙正确；计数点间隔5×0.02=0.10s，v_D=(2.70+2.90)cm/(0.20s)=0.28m/s。",
+   "tags": [
+    "打点计时器",
+    "纸带",
+    "计数点",
+    "瞬时速度"
+   ],
+   "checkpointTags": [
+    "打点计时器与纸带处理",
+    "由纸带求瞬时速度与加速度（逐差法）",
+    "实验误差与注意事项"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"40\" y=\"95\" width=\"280\" height=\"45\" fill=\"white\"/><circle cx=\"70\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"70\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">A</text><circle cx=\"110\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"110\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">B</text><circle cx=\"155\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"155\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">C</text><circle cx=\"205\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"205\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">D</text><circle cx=\"260\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"260\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">E</text><circle cx=\"310\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"310\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">F</text><text x=\"180\" y=\"175\" text-anchor=\"middle\" stroke=\"none\">O A B C D E F</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"40\" y=\"95\" width=\"280\" height=\"45\" fill=\"white\"/><circle cx=\"70\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"70\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">A</text><circle cx=\"110\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"110\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">B</text><circle cx=\"155\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"155\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">C</text><circle cx=\"205\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"205\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">D</text><circle cx=\"260\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"260\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">E</text><circle cx=\"310\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"310\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">F</text><text x=\"180\" y=\"175\" text-anchor=\"middle\" stroke=\"none\">O A B C D E F</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-YUNBIAN-14",
+   "paperId": "MOCK-XHS14-PHYS-YUNBIAN",
+   "no": 14,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "实验题",
+   "score": 7,
+   "stem": "在做“利用打点计时器测量匀变速直线运动的加速度”实验时，某同学得到如图所示的一条用打点计时器打下的纸带，并在其上取了A、B、C、D、E、F等六个计数点，每相邻两个计数点间的时间间隔为0.1s。（图中自A起的累计距离依次为AB=1.00cm、AC=2.44cm、AD=4.28cm、AE=6.52cm、AF=9.16cm） (1)下列关于打点计时器的说法中，正确的是________。A.实验时应先接通电源，后让小车运动 B.打点计时器的打点周期与电源电压高低有关 C.在释放小车前，小车要靠近打点计时器 D.打点计时器只能连续工作较短时间，打点之后要立即关闭电源 (2)通过纸带计算打点计时器在打B、C、D、E各点时物体的瞬时速度v_B、v_C、v_D、v_E依次为________m/s、________m/s、________m/s、________m/s。（结果均保留两位小数） (3)根据(2)中得到的数据，在如图所示的坐标系中作出v-t图象________。（以打A点为计时起点，坐标v/(m·s⁻¹)0∼0.25、t/s0∼0.5） (4)根据图像可得，物体的加速度大小a=________m/s²。（结果保留两位小数）",
+   "options": null,
+   "answer": "(1)ACD；(2)0.12、0.16、0.20、0.24；(3)描点(0.1,0.12)、(0.2,0.16)、(0.3,0.20)、(0.4,0.24)并作一条倾斜直线；(4)0.40",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。各段位移1.00、1.44、1.84、2.24、2.64cm，中间时刻速度法得四点速度；v-t斜率即加速度0.40m/s²。",
+   "tags": [
+    "纸带",
+    "v-t图像",
+    "加速度",
+    "打点计时器"
+   ],
+   "checkpointTags": [
+    "由纸带求瞬时速度与加速度（逐差法）",
+    "v–t 图像法测加速度",
+    "打点计时器与纸带处理"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"40\" y=\"95\" width=\"280\" height=\"45\" fill=\"white\"/><circle cx=\"70\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"70\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">A</text><circle cx=\"110\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"110\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">B</text><circle cx=\"155\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"155\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">C</text><circle cx=\"205\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"205\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">D</text><circle cx=\"260\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"260\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">E</text><circle cx=\"310\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"310\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">F</text><text x=\"180\" y=\"175\" text-anchor=\"middle\" stroke=\"none\">累计距离/cm 1.00 2.44 4.28 6.52 9.16</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"40\" y=\"95\" width=\"280\" height=\"45\" fill=\"white\"/><circle cx=\"70\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"70\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">A</text><circle cx=\"110\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"110\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">B</text><circle cx=\"155\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"155\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">C</text><circle cx=\"205\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"205\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">D</text><circle cx=\"260\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"260\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">E</text><circle cx=\"310\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"310\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">F</text><text x=\"180\" y=\"175\" text-anchor=\"middle\" stroke=\"none\">累计距离/cm 1.00 2.44 4.28 6.52 9.16</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-YUNBIAN-15",
+   "paperId": "MOCK-XHS14-PHYS-YUNBIAN",
+   "no": 15,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "计算题",
+   "score": 8,
+   "stem": "一辆值勤的警车停在平直公路边，当警员发现从他旁边以v₁=10m/s的速度匀速行驶的货车超高超宽装货时，决定前去追赶，经过t₀=5.5s后警车发动起来，做匀加速直线运动，警车的行驶速度必须控制在v_t=90km/h以内。警车的运动图像如图所示。问：(1)警车在追赶货车的过程中，两车间的最大距离是多少？(2)警车发动后要多长时间才能追上货车？（图中警车v-t图线由原点升至(10s,90km/h)后水平）",
+   "options": null,
+   "answer": "(1)75m；(2)12s",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。警车加速度a=25/10=2.5m/s²。速度相等时警车已行驶4s，货车位移95m、警车20m，最大距离75m。警车加速10s位移125m，货车位移155m，之后以25m/s追赶还需2s，共12s。",
+   "tags": [
+    "追及",
+    "最大距离",
+    "v-t图像",
+    "警车"
+   ],
+   "checkpointTags": [
+    "追及相遇的临界条件（速度相等时距离极值）",
+    "v–t 图像的斜率与面积",
+    "多过程匀变速问题"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"200\" x2=\"330\" y2=\"200\" marker-end=\"url(#ar)\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\" marker-end=\"url(#ar)\"/><text x=\"325\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">t/s</text><text x=\"78\" y=\"40\" text-anchor=\"middle\" stroke=\"none\">v/(km/h)</text><line x1=\"60\" y1=\"200\" x2=\"220\" y2=\"60\"/><line x1=\"220\" y1=\"60\" x2=\"320\" y2=\"60\"/><text x=\"220\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">10</text><text x=\"45\" y=\"65\" text-anchor=\"middle\" stroke=\"none\">90</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"200\" x2=\"330\" y2=\"200\" marker-end=\"url(#ar)\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\" marker-end=\"url(#ar)\"/><text x=\"325\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">t/s</text><text x=\"78\" y=\"40\" text-anchor=\"middle\" stroke=\"none\">v/(km/h)</text><line x1=\"60\" y1=\"200\" x2=\"220\" y2=\"60\"/><line x1=\"220\" y1=\"60\" x2=\"320\" y2=\"60\"/><text x=\"220\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">10</text><text x=\"45\" y=\"65\" text-anchor=\"middle\" stroke=\"none\">90</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-YUNBIAN-16",
+   "paperId": "MOCK-XHS14-PHYS-YUNBIAN",
+   "no": 16,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "计算题",
+   "score": 9,
+   "stem": "2023年10月11日，贵广高铁正式提速至300km/h，途经该线路的列车可节约1小时左右，由成都东站开往香港西九龙的G2963次列车亦因此受益。绵阳中学高一物理组乘坐该列车去姊妹学校香港圣保禄学校考察学习，在即将经停桂林西站时，物理老师们突然想测一下该列车减速时的加速度大小。某时刻通过显示屏得知当列车开始制动时的速度为288km/h，经过160s后停在桂林西站。减速过程视为匀减速直线运动。请优秀的绵中学子计算以下问题：(1)列车减速运行过程中加速度的大小；(2)需要提前多远开始制动；(3)从开始减速至位移为3900m时动车的速度大小。",
+   "options": null,
+   "answer": "(1)0.5m/s²；(2)6400m；(3)50m/s",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。288km/h=80m/s，a=80/160=0.5m/s²；制动距离平均速度40m/s×160s=6400m；v²=80²−2×0.5×3900=2500，v=50m/s。",
+   "tags": [
+    "高铁制动",
+    "匀减速",
+    "制动距离",
+    "速度位移"
+   ],
+   "checkpointTags": [
+    "速度公式 v=v₀+at",
+    "速度—位移公式 v²−v₀²=2ax",
+    "三个公式的选用策略"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">列车制动 288km/h</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">列车制动 288km/h</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-YUNBIAN-17",
+   "paperId": "MOCK-XHS14-PHYS-YUNBIAN",
+   "no": 17,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "计算题",
+   "score": 10,
+   "stem": "假设某高楼距地面高H=47m的阳台上的花盆因受扰动而掉落，掉落过程可看作自由落体运动，有一辆长L₁=8m、高h₁=2m的货车。在楼下以v₀=9m/s的速度匀速直行，要经过阳台的正下方，花盆刚开始下落时货车车头距花盆的水平距离为L₂=24m（示意图如图所示，花盆可视为质点，重力加速度g=10m/s²）(1)若司机没有发现花盆掉落而且花盆也不会砸中货车，货车保持v₀=9m/s的速度匀速直行，求货车完全通过花盆掉落点所需要的时间是多少；（计算结果保留三位有效数字）(2)若司机没有发现花盆掉落，货车保持v₀=9m/s的速度匀速直行，通过计算说明货车是否会被花盆砸到；(3)若司机发现花盆掉落，采取制动（可视为匀变速，司机反应时间Δt=1s）的方式来避险，使货车在花盆砸落点前停下，求货车的最小加速度；(4)若司机发现花盆掉落，采取加速（可视为匀变速，司机反应时间Δt=1s）的方式来避险，则货车至少以多大的加速度加速才能避免被花盆砸到。（图中花盆高H，货车长L₁高h₁，车头距掉落点L₂）",
+   "options": null,
+   "answer": "(1)3.56s；(2)会被砸到；(3)2.7m/s²；(4)2.5m/s²",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。(1)(24+8)/9=3.56s。(2)花盆落到车顶高度需时√[2(47−2)/10]=3s，此时货车车头已过掉落点、车尾未过，会被砸到。(3)反应时间内行驶9m，剩余15m停车，a=9²/(2×15)=2.7m/s²。(4)3s内车尾须通过掉落点：9×1+9×2+½a×2²=32，得a=2.5m/s²。",
+   "tags": [
+    "自由落体",
+    "花盆",
+    "反应时间",
+    "避险"
+   ],
+   "checkpointTags": [
+    "自由落体运动的条件与性质",
+    "刹车避撞问题（先判停车时间）",
+    "多过程匀变速问题"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">H=47m L₂=24m L₁=8m h₁=2m</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">H=47m L₂=24m L₁=8m h₁=2m</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-YUNBIAN-18",
+   "paperId": "MOCK-XHS14-PHYS-YUNBIAN",
+   "no": 18,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "计算题",
+   "score": 11,
+   "stem": "图甲是某大型娱乐场的高速玻璃滑梯，使运动者在感受风一般速度的同时体验人与大自然的和谐。现将滑道简化成倾斜滑道AB和水平滑道BC两部分，如图乙所示，一游客坐在滑车上从离水平面高度h=10m的顶端A处由静止开始下滑，经B处后沿水平滑道滑至C处停止。滑车上的速度传感器可以记录不同时刻的速度，其中从B到C的速度—时间图线如图丙所示，倾斜滑道AB和水平滑道BC过程均可视为匀变速直线运动。已知游客与滑车的总质量m=60kg，β=30°，不计空气阻力和B连接处的能量损失，游客与滑车可视为质点，重力加速度g=10m/s²。(1)求游客与滑车在水平滑道上运动时的加速度大小；(2)求游客与滑车在倾斜轨道上的加速度大小以及从A处运动至B处的时间t_AB；(3)若游客从A处滑下的同时有一个小孩恰在B处向C处以v=3m/s的速度匀速前进，通过计算说明游客是否会撞到小孩。（图乙AB倾角β、A高h、BC长x；图丙v-t图线由(0,10m/s)降至(6s,0)）",
+   "options": null,
+   "answer": "(1)5/3m/s²（约1.67m/s²）；(2)2.5m/s²，4s；(3)会撞到",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。(1)a_BC=10/6=5/3m/s²。(2)AB长h/sin30°=20m，v_B=10m/s，a_AB=10²/(2×20)=2.5m/s²，t_AB=10/2.5=4s。(3)游客到B时小孩已前进12m；此后游客位移10τ−(5/6)τ²、小孩位移12+3τ，相等时τ=2.4s（另一根6s），故会撞到。",
+   "tags": [
+    "滑梯",
+    "v-t图像",
+    "多过程",
+    "相撞"
+   ],
+   "checkpointTags": [
+    "多过程匀变速问题",
+    "v–t 图像的斜率与面积",
+    "追及相遇的临界条件（速度相等时距离极值）"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"200\" x2=\"330\" y2=\"200\" marker-end=\"url(#ar)\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\" marker-end=\"url(#ar)\"/><text x=\"325\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">t/s</text><text x=\"78\" y=\"40\" text-anchor=\"middle\" stroke=\"none\">v/(m/s)</text><line x1=\"60\" y1=\"60\" x2=\"220\" y2=\"200\"/><text x=\"45\" y=\"65\" text-anchor=\"middle\" stroke=\"none\">10</text><text x=\"220\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">6</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"200\" x2=\"330\" y2=\"200\" marker-end=\"url(#ar)\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\" marker-end=\"url(#ar)\"/><text x=\"325\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">t/s</text><text x=\"78\" y=\"40\" text-anchor=\"middle\" stroke=\"none\">v/(m/s)</text><line x1=\"60\" y1=\"60\" x2=\"220\" y2=\"200\"/><text x=\"45\" y=\"65\" text-anchor=\"middle\" stroke=\"none\">10</text><text x=\"220\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">6</text></g></svg>"
+  }
+ ]
+}

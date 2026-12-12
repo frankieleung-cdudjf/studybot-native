@@ -1,0 +1,576 @@
+{
+ "paper": {
+  "id": "MOCK-XHS14-PHYS-JIXIE",
+  "province": "全国",
+  "subject": "物理",
+  "year": 2025,
+  "duration": 75,
+  "totalScore": 100,
+  "title": "《2025人教版高中物理必修二单元卷 第八章 机械能守恒定律》",
+  "answerNote": "原卷无答案，参考答案为自制并逐题独立复算；省份原卷未标注，记为全国。"
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS14-PHYS-JIXIE-01",
+   "paperId": "MOCK-XHS14-PHYS-JIXIE",
+   "no": 1,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "如图所示，木板上A、B两点相距5米。一物块相对木板向右从板上A点滑至B点，同时木板在地面上向左滑行2米，图甲为滑行前，图乙为滑行后，已知物块与木板间的滑动摩擦力大小为20N，则下列说法正确的是（ ）",
+   "options": [
+    "A. 物块所受的摩擦力做功为−60J",
+    "B. 木板克服摩擦力做功为−40J",
+    "C. 物块与木板间因摩擦产生的热量为60J",
+    "D. 物块与木板间因摩擦产生的热量为40J"
+   ],
+   "answer": "A",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。物块对地位移向右3m，摩擦力向左，做功−60J，A对；木板克服摩擦力做功40J；摩擦生热20×5=100J。",
+   "tags": [
+    "摩擦力做功",
+    "相对位移",
+    "摩擦生热",
+    "木板物块"
+   ],
+   "checkpointTags": [
+    "功的定义与公式 W=Flcosα",
+    "摩擦生热与相对路程 Q=f·s相对",
+    "功与能的对应关系汇总（一一对应）"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"30\" y1=\"190\" x2=\"330\" y2=\"190\"/><rect x=\"80\" y=\"140\" width=\"70\" height=\"50\" fill=\"#f2c48d\"/><rect x=\"150\" y=\"140\" width=\"70\" height=\"50\" fill=\"#f2c48d\"/><rect x=\"220\" y=\"140\" width=\"70\" height=\"50\" fill=\"#f2c48d\"/><text x=\"180\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">A—B 5m 板左滑2m</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"30\" y1=\"190\" x2=\"330\" y2=\"190\"/><rect x=\"80\" y=\"140\" width=\"70\" height=\"50\" fill=\"#f2c48d\"/><rect x=\"150\" y=\"140\" width=\"70\" height=\"50\" fill=\"#f2c48d\"/><rect x=\"220\" y=\"140\" width=\"70\" height=\"50\" fill=\"#f2c48d\"/><text x=\"180\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">A—B 5m 板左滑2m</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-JIXIE-02",
+   "paperId": "MOCK-XHS14-PHYS-JIXIE",
+   "no": 2,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "一端固定的轻质弹簧处于原长，第一次用互成角度的两个力F₁、F₂拉弹簧的另一端至O点，如图所示，在此过程F₁、F₂分别做了4J、8J的功；第二次换用另一个力F仍使弹簧重复上述过程，该过程F所做的功是（ ）（图中弹簧上端固定、下端O受F₁向左下、F₂向右下）",
+   "options": [
+    "A. 4J",
+    "B. 8J",
+    "C. 10J",
+    "D. 12J"
+   ],
+   "answer": "D",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。两次弹簧末状态相同，弹性势能增量相同，外力做功均为4+8=12J，选D。",
+   "tags": [
+    "弹性势能",
+    "外力做功",
+    "弹簧",
+    "等效"
+   ],
+   "checkpointTags": [
+    "弹性势能与弹力做功",
+    "变力做功的求法（图像法、平均力法、动能定理法）",
+    "功与能的对应关系汇总（一一对应）"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"50\" y1=\"70\" x2=\"50\" y2=\"180\"/><polyline points=\"90,102 102,138 114,102 126,138 138,102 150,138 162,102 174,138 186,102 198,138 210,102 222,138 234,102\" fill=\"none\"/><circle cx=\"270\" cy=\"120\" r=\"18\" fill=\"white\"/><text x=\"180\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">O点 F₁ F₂</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"50\" y1=\"70\" x2=\"50\" y2=\"180\"/><polyline points=\"90,102 102,138 114,102 126,138 138,102 150,138 162,102 174,138 186,102 198,138 210,102 222,138 234,102\" fill=\"none\"/><circle cx=\"270\" cy=\"120\" r=\"18\" fill=\"white\"/><text x=\"180\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">O点 F₁ F₂</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-JIXIE-03",
+   "paperId": "MOCK-XHS14-PHYS-JIXIE",
+   "no": 3,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "在多年前的农村，人们往往会选择让驴来拉磨把食物磨成面，假设驴对磨杆的平均拉力为600N，半径r为0.5m，转动一周为5s，则（ ）",
+   "options": [
+    "A. 驴转动一周拉力所做的功为0",
+    "B. 驴转动一周拉力所做的功为600J",
+    "C. 驴转动一周拉力的平均功率为120πW",
+    "D. 磨盘边缘的线速度为0.1πm/s"
+   ],
+   "answer": "C",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。一周路程2πr=πm，做功600πJ，平均功率600π/5=120πW，C对；边缘线速度2πr/5=0.2πm/s。",
+   "tags": [
+    "拉磨",
+    "功",
+    "平均功率",
+    "线速度"
+   ],
+   "checkpointTags": [
+    "功的定义与公式 W=Flcosα",
+    "功率与平均功率",
+    "瞬时功率 P=Fvcosα"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"180\" cy=\"115\" r=\"80\" fill=\"white\"/><circle cx=\"180\" cy=\"115\" r=\"4\" fill=\"#111\"/><text x=\"180\" y=\"225\" text-anchor=\"middle\" stroke=\"none\">磨盘 r=0.5m 周期5s</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"180\" cy=\"115\" r=\"80\" fill=\"white\"/><circle cx=\"180\" cy=\"115\" r=\"4\" fill=\"#111\"/><text x=\"180\" y=\"225\" text-anchor=\"middle\" stroke=\"none\">磨盘 r=0.5m 周期5s</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-JIXIE-04",
+   "paperId": "MOCK-XHS14-PHYS-JIXIE",
+   "no": 4,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "如图所示，水平面OA段粗糙，AB段光滑，OA=AB=l/2。一原长为2l/5、劲度系数为k（k>10μmg/l）的轻弹簧右端固定，左端连接一质量为m的物块。物块从O点由静止释放。已知物块与OA段间的动摩擦因数为μ，最大静摩擦力等于滑动摩擦力。则物块在向右运动过程中，其加速度大小a、动能E_k、弹簧的弹性势能E_p、系统的机械能E随位移x变化的图像可能正确的是（ ）（选项A为a-x曲线下降后在0.5l处跌落至零于0.6l再上升，B为E_k-x曲线升至0.6l处峰值再降至零，C为E_p-x曲线降至0.6l处零再直线上升，D为E-x曲线下降后在0.5l∼0.6l间回升）",
+   "options": [
+    "A. a-x图像",
+    "B. E_k-x图像",
+    "C. E_p-x图像",
+    "D. E-x图像"
+   ],
+   "answer": "B",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。弹簧原长位置在x=0.6l，物块在该处动能最大，B对；a随x线性变化且过A点后突增，E_p为抛物线，机械能过A点后不变。",
+   "tags": [
+    "弹簧物块",
+    "能量图像",
+    "机械能",
+    "弹性势能"
+   ],
+   "checkpointTags": [
+    "机械能的概念",
+    "弹性势能与弹力做功",
+    "摩擦生热与相对路程 Q=f·s相对"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"50\" y1=\"70\" x2=\"50\" y2=\"180\"/><polyline points=\"90,102 102,138 114,102 126,138 138,102 150,138 162,102 174,138 186,102 198,138 210,102 222,138 234,102\" fill=\"none\"/><circle cx=\"270\" cy=\"120\" r=\"18\" fill=\"white\"/><text x=\"180\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">O—A粗糙 A—B光滑</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"50\" y1=\"70\" x2=\"50\" y2=\"180\"/><polyline points=\"90,102 102,138 114,102 126,138 138,102 150,138 162,102 174,138 186,102 198,138 210,102 222,138 234,102\" fill=\"none\"/><circle cx=\"270\" cy=\"120\" r=\"18\" fill=\"white\"/><text x=\"180\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">O—A粗糙 A—B光滑</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-JIXIE-05",
+   "paperId": "MOCK-XHS14-PHYS-JIXIE",
+   "no": 5,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "2023年12月26日，华为问界M9新车发布，问界M9采用前后双电机布局，综合最大功率405kW，纯电（100度电池容量）续航630km，被称为“遥遥领先”。如图为问界M9汽车某次测试行驶时的加速度a和车速倒数1/v的关系图像。若汽车质量为2.5×10³kg，汽车静止开始沿平直公路行驶，假设行驶中阻力恒定，则（ ）（图中a/(m·s⁻²)-1/v/(m⁻¹·s)图线在1/v≥1/15时a=5水平，1/v由1/40至1/15时a由0升至5）",
+   "options": [
+    "A. 汽车匀加速的时间为5s",
+    "B. 测试中汽车从30m/s加速到40m/s用时为4s，该段过程中汽车行驶的距离约为43.3m",
+    "C. 汽车所受阻力为2.5×10³N",
+    "D. 汽车发动机的额定功率为2.5×10⁵W"
+   ],
+   "answer": "B",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。匀加速末速度15m/s、时间3s；由额定功率与最大速度40m/s及匀加速牵引力得阻力7.5×10³N、额定功率3.0×10⁵W。30∼40m/s段由动能定理Pt−fs=ΔE_k，t=4s得s≈43.3m，B对。",
+   "tags": [
+    "机车启动",
+    "a-1/v图像",
+    "额定功率",
+    "动能定理"
+   ],
+   "checkpointTags": [
+    "机车启动问题（恒定功率与恒定加速度两种方式）",
+    "动能定理的内容与推导",
+    "功率与平均功率"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"200\" x2=\"330\" y2=\"200\" marker-end=\"url(#ar)\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\" marker-end=\"url(#ar)\"/><text x=\"325\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">1/v</text><text x=\"78\" y=\"40\" text-anchor=\"middle\" stroke=\"none\">a</text><line x1=\"110\" y1=\"200\" x2=\"230\" y2=\"80\"/><line x1=\"230\" y1=\"80\" x2=\"320\" y2=\"80\"/><text x=\"110\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">1/40</text><text x=\"230\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">1/15</text><text x=\"45\" y=\"85\" text-anchor=\"middle\" stroke=\"none\">5</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"200\" x2=\"330\" y2=\"200\" marker-end=\"url(#ar)\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\" marker-end=\"url(#ar)\"/><text x=\"325\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">1/v</text><text x=\"78\" y=\"40\" text-anchor=\"middle\" stroke=\"none\">a</text><line x1=\"110\" y1=\"200\" x2=\"230\" y2=\"80\"/><line x1=\"230\" y1=\"80\" x2=\"320\" y2=\"80\"/><text x=\"110\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">1/40</text><text x=\"230\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">1/15</text><text x=\"45\" y=\"85\" text-anchor=\"middle\" stroke=\"none\">5</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-JIXIE-06",
+   "paperId": "MOCK-XHS14-PHYS-JIXIE",
+   "no": 6,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "室内足球运动的某次传球过程，足球在地面位置1被踢出后落到位置3，2为空中达到的最高点，速度大小为v_c，则（ ）（图中足球轨迹由1升至最高点2再落至3，下降段较陡）",
+   "options": [
+    "A. 足球在空中的最大水平速度为v_c",
+    "B. 足球在位置1和位置3的动能相等",
+    "C. 与下落过程相比，足球在上升过程中重力势能变化快",
+    "D. 若在位置2以大小为v_c的速度水平向左抛出，足球将沿原轨迹返回位置1"
+   ],
+   "answer": "C",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。有空气阻力，水平速度逐渐减小、落地动能较小；上升时竖直速度较大，重力势能变化较快，C对；逆向抛出因阻力不能沿原轨迹返回。",
+   "tags": [
+    "足球",
+    "空气阻力",
+    "重力势能",
+    "动能"
+   ],
+   "checkpointTags": [
+    "重力做功与重力势能变化的关系",
+    "动能的表达式",
+    "功与能的对应关系汇总（一一对应）"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">位置1—最高点2—位置3</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">位置1—最高点2—位置3</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-JIXIE-07",
+   "paperId": "MOCK-XHS14-PHYS-JIXIE",
+   "no": 7,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "如图所示，这是一种古老的舂米机。舂米时，稻谷放在石臼A中，横梁可以绕O点转动，在横梁前端B点固定一舂米锤，脚踏在横梁另一端C点往下压时，舂米锤便向上抬起，提起脚，舂米锤就向下运动，击打A中的稻谷，使稻谷的壳脱落，稻谷变为大米。已知OC>OB，则在横梁绕O点转动的过程中（ ）（图中B、O、C依次排列，A在B下方）",
+   "options": [
+    "A. 在横梁绕O点转动过程中，B、C两点的加速度大小相等",
+    "B. 舂米锤击打稻谷时对稻谷的作用力大于稻谷对舂米锤的作用力",
+    "C. 在横梁绕O点转动过程中，B点的速度大于C点的速度",
+    "D. 脚踏在横梁另一端C点往下压的过程中，舂米锤的重力势能增大"
+   ],
+   "answer": "D",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。同轴转动角速度相同，OC>OB故C点速度、加速度较大；作用力与反作用力等大；C下压时B抬起，舂米锤重力势能增大，选D。",
+   "tags": [
+    "舂米机",
+    "同轴转动",
+    "重力势能",
+    "作用力反作用力"
+   ],
+   "checkpointTags": [
+    "重力势能与参考平面的选择",
+    "重力做功与重力势能变化的关系",
+    "功与能的对应关系汇总（一一对应）"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">B—O—C OC&gt;OB</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">B—O—C OC&gt;OB</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-JIXIE-08",
+   "paperId": "MOCK-XHS14-PHYS-JIXIE",
+   "no": 8,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "一辆汽车质量为10³kg，发动机的额定功率为3×10⁴W。若汽车以1.5m/s²的恒定加速度启动，所受阻力为车重的0.15倍，重力加速度g取10m/s²，下列说法正确的是（ ）",
+   "options": [
+    "A. 匀加速阶段结束时刻汽车的速度最大",
+    "B. 匀加速运动阶段的平均速度大小为4m/s",
+    "C. 启动后经过6s发动机的功率为3×10⁴W",
+    "D. 汽车的最大动能为2×10⁵J"
+   ],
+   "answer": "D",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。阻力1500N，牵引力3000N，匀加速末速度10m/s、平均速度5m/s、历时约6.7s，6s时功率2.7×10⁴W；最大速度20m/s，最大动能2×10⁵J，选D。",
+   "tags": [
+    "机车启动",
+    "恒定加速度",
+    "最大动能",
+    "额定功率"
+   ],
+   "checkpointTags": [
+    "机车启动问题（恒定功率与恒定加速度两种方式）",
+    "动能的表达式",
+    "瞬时功率 P=Fvcosα"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-JIXIE-09",
+   "paperId": "MOCK-XHS14-PHYS-JIXIE",
+   "no": 9,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多项选择题",
+   "score": 4,
+   "stem": "（多选）如图所示，在一次“蹦极”运动中，人由高空下落到最低点的整个过程中，下列说法正确的是（ ）",
+   "options": [
+    "A. 重力对人做正功",
+    "B. 人的重力势能减小",
+    "C. 橡皮绳对人做正功",
+    "D. 橡皮绳的弹性势能增加"
+   ],
+   "answer": "ABD",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。人下降重力做正功、重力势能减小；橡皮绳拉力向上做负功、弹性势能增加。选ABD。",
+   "tags": [
+    "蹦极",
+    "重力做功",
+    "弹性势能",
+    "功能关系"
+   ],
+   "checkpointTags": [
+    "重力做功与路径无关",
+    "重力做功与重力势能变化的关系",
+    "弹性势能与弹力做功"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">蹦极下落</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">蹦极下落</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-JIXIE-10",
+   "paperId": "MOCK-XHS14-PHYS-JIXIE",
+   "no": 10,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多项选择题",
+   "score": 4,
+   "stem": "（多选）一辆汽车在水平路面上由静止启动，在前6s内做匀加速直线运动，6s末达到额定功率，之后保持额定功率运动至t₁时刻达到最大速度，其v-t图像如图所示。已知汽车的质量m=1.5×10³kg，汽车受到路面的阻力大小与其受到的重力大小的比值k=0.1，取重力加速度大小g=10m/s²，不计空气阻力。下列说法正确的是（ ）（图中v-t图线前6s升至12m/s，其后曲线升至v_max并在t₁后水平）",
+   "options": [
+    "A. 在前6s内汽车的牵引力大小为4.5×10³N",
+    "B. 汽车的额定功率为60kW",
+    "C. 汽车的最大速度为36m/s",
+    "D. 汽车加速过程的位移大小x与时间t₁的关系式为x=612−36t₁(m)"
+   ],
+   "answer": "AC",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。阻力1500N，前6s加速度2m/s²，牵引力4500N，A对；额定功率4500×12=54kW，最大速度54kW/1500N=36m/s，C对；由动能定理得x=36t₁−756，D错。选AC。",
+   "tags": [
+    "机车启动",
+    "v-t图像",
+    "额定功率",
+    "最大速度"
+   ],
+   "checkpointTags": [
+    "机车启动问题（恒定功率与恒定加速度两种方式）",
+    "动能定理的内容与推导",
+    "瞬时功率 P=Fvcosα"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"200\" x2=\"330\" y2=\"200\" marker-end=\"url(#ar)\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\" marker-end=\"url(#ar)\"/><text x=\"325\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">t/s</text><text x=\"78\" y=\"40\" text-anchor=\"middle\" stroke=\"none\">v/(m/s)</text><line x1=\"60\" y1=\"200\" x2=\"140\" y2=\"140\"/><path d=\"M140,140 Q230,70 270,65 L320,65\" fill=\"none\"/><text x=\"140\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">6</text><text x=\"45\" y=\"145\" text-anchor=\"middle\" stroke=\"none\">12</text><text x=\"270\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">t₁</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"200\" x2=\"330\" y2=\"200\" marker-end=\"url(#ar)\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\" marker-end=\"url(#ar)\"/><text x=\"325\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">t/s</text><text x=\"78\" y=\"40\" text-anchor=\"middle\" stroke=\"none\">v/(m/s)</text><line x1=\"60\" y1=\"200\" x2=\"140\" y2=\"140\"/><path d=\"M140,140 Q230,70 270,65 L320,65\" fill=\"none\"/><text x=\"140\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">6</text><text x=\"45\" y=\"145\" text-anchor=\"middle\" stroke=\"none\">12</text><text x=\"270\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">t₁</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-JIXIE-11",
+   "paperId": "MOCK-XHS14-PHYS-JIXIE",
+   "no": 11,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多项选择题",
+   "score": 4,
+   "stem": "（多选）如图，电动平衡车是时下深受年轻人喜欢的休闲代步工具，某种品牌的平衡车额定功率为500W，假设某人骑该款平衡车以额定功率沿水平路面由静止开始运动，人和车的总质量为60kg，行驶时受到的阻力始终为重力的1/6，重力加速度g取10m/s²，下列说法正确的是（ ）",
+   "options": [
+    "A. 人和平衡车所受阻力大小为10N",
+    "B. 平衡车可以达到的最大速度为5m/s",
+    "C. 加速阶段，平衡车的加速度逐渐减小",
+    "D. 加速阶段，平衡车的加速度保持不变"
+   ],
+   "answer": "BC",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。阻力为60×10/6=100N，最大速度500/100=5m/s；恒定功率加速时牵引力减小、加速度减小。选BC。",
+   "tags": [
+    "平衡车",
+    "恒定功率",
+    "最大速度",
+    "加速度"
+   ],
+   "checkpointTags": [
+    "机车启动问题（恒定功率与恒定加速度两种方式）",
+    "瞬时功率 P=Fvcosα",
+    "功率与平均功率"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">电动平衡车 500W</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">电动平衡车 500W</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-JIXIE-12",
+   "paperId": "MOCK-XHS14-PHYS-JIXIE",
+   "no": 12,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多项选择题",
+   "score": 4,
+   "stem": "（多选）如图所示，竖直平面内光滑圆轨道半径R=2m，从最低点A有一质量为m=1kg的小球开始运动，初速度v₀方向水平向右，重力加速度g取10m/s²，下列说法正确的是（ ）（图中B为圆轨道最高点、A为最低点）",
+   "options": [
+    "A. 若初速度v₀=5m/s，则运动过程中，小球一定不会脱离圆轨道",
+    "B. 若初速度v₀=8m/s，则小球将在离A点2.8m高的位置离开圆轨道",
+    "C. 若初速度v₀=8m/s，则小球离开圆轨道时的速度大小为2√3m/s",
+    "D. 若初速度v₀=9m/s，小球刚好能到达最高点B"
+   ],
+   "answer": "A",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。v₀=5m/s时最高上升1.25m<R，不脱离，A对。v₀=8m/s脱离时由能量与向心条件得高度约3.13m、速度√34m/s；v₀=9m/s到最高点速度1m/s小于√(gR)，不能到达B。",
+   "tags": [
+    "竖直圆轨道",
+    "脱离条件",
+    "机械能守恒",
+    "临界速度"
+   ],
+   "checkpointTags": [
+    "单个物体的机械能守恒计算",
+    "机械能守恒的条件判断（只有重力或弹力做功）",
+    "机械能守恒的三种表达式"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"180\" cy=\"115\" r=\"80\" fill=\"white\"/><circle cx=\"180\" cy=\"115\" r=\"4\" fill=\"#111\"/><text x=\"180\" y=\"225\" text-anchor=\"middle\" stroke=\"none\">B最高点 A最低点 R=2m</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"180\" cy=\"115\" r=\"80\" fill=\"white\"/><circle cx=\"180\" cy=\"115\" r=\"4\" fill=\"#111\"/><text x=\"180\" y=\"225\" text-anchor=\"middle\" stroke=\"none\">B最高点 A最低点 R=2m</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-JIXIE-13",
+   "paperId": "MOCK-XHS14-PHYS-JIXIE",
+   "no": 13,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空题",
+   "score": 6,
+   "stem": "如图所示，小球的质量为m，悬线的长为L，初始时小球（可视为质点）静止于A点，小球运动中悬线始终绷紧，θ=60°。若把小球缓慢拉至B处，拉力做功为________；若用恒力F将小球拉到B处，拉力做功为________。（图中O为悬点，OA竖直长L，OB与竖直方向夹角θ=60°；原卷未注明恒力F的方向）",
+   "options": null,
+   "answer": "mgL/2；√3FL/2（按恒力F水平向右计）",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。缓慢拉动动能不变，拉力做功等于重力势能增量mgL(1−cos60°)=mgL/2。恒力方向原卷未注明；若按常见水平恒力计，水平位移Lsin60°，做功√3FL/2。此方向假设已在报告中明示。",
+   "tags": [
+    "单摆拉力做功",
+    "重力势能",
+    "恒力做功",
+    "动能定理"
+   ],
+   "checkpointTags": [
+    "重力做功与重力势能变化的关系",
+    "功的定义与公式 W=Flcosα",
+    "动能定理的内容与推导"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">悬点O A B θ=60° L</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">悬点O A B θ=60° L</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-JIXIE-14",
+   "paperId": "MOCK-XHS14-PHYS-JIXIE",
+   "no": 14,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "填空题",
+   "score": 6,
+   "stem": "长度均为20厘米的相同均质木块A、B平放在水平桌面上，从图示位置开始推木块，当F为3牛时，木块静止；当F为6牛时，木块A、B开始沿桌面做匀速直线运动，2秒后木块A掉落；继续推木块B使其仍做匀速直线运动直到掉落。（图中A在左、B在右，F向左推B，A左端与桌边齐平）(1)木块A在桌面上匀速运动的速度大小为________米/秒。(2)从开始推动到木块B掉落的过程中，推力共做功________焦。",
+   "options": null,
+   "answer": "(1)0.1；(2)1.8",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。A掉落前移动0.2m，用时2s，速度0.1m/s。两木块匀速时F=6N、每块摩擦力3N；推力做功6×0.2+3×0.2=1.8J。",
+   "tags": [
+    "木块推力",
+    "匀速运动",
+    "摩擦力",
+    "推力做功"
+   ],
+   "checkpointTags": [
+    "功的定义与公式 W=Flcosα",
+    "正功、负功与总功的计算",
+    "功与能的对应关系汇总（一一对应）"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"30\" y1=\"190\" x2=\"330\" y2=\"190\"/><rect x=\"80\" y=\"140\" width=\"70\" height=\"50\" fill=\"#f2c48d\"/><rect x=\"150\" y=\"140\" width=\"70\" height=\"50\" fill=\"#f2c48d\"/><rect x=\"220\" y=\"140\" width=\"70\" height=\"50\" fill=\"#f2c48d\"/><text x=\"180\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">A B F← 桌边</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"30\" y1=\"190\" x2=\"330\" y2=\"190\"/><rect x=\"80\" y=\"140\" width=\"70\" height=\"50\" fill=\"#f2c48d\"/><rect x=\"150\" y=\"140\" width=\"70\" height=\"50\" fill=\"#f2c48d\"/><rect x=\"220\" y=\"140\" width=\"70\" height=\"50\" fill=\"#f2c48d\"/><text x=\"180\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">A B F← 桌边</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-JIXIE-15",
+   "paperId": "MOCK-XHS14-PHYS-JIXIE",
+   "no": 15,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "实验题",
+   "score": 10,
+   "stem": "某小组进行验证机械能守恒定律的实验。(1)图中操作合理的是________。（图A打点计时器在桌面低处，图B打点计时器固定于铁架台上部、纸带竖直、重物在计时器下方，图C手在下方拉纸带）(2)某实验小组利用上述装置将打点计时器接到50Hz的交流电源上，按正确操作得到了一条完整的纸带，由于纸带较长，图中有部分未画出，如图所示。纸带上各点是打点计时器打出的计时点，其中O点为纸带上打出的第一个点。重物下落高度应从纸带上计时点间的距离直接测出，利用下列测量值能完成验证机械能守恒定律的选项有________。（纸带点依次为O、A、B、C、D、E、F、G）A.OA、AD和EG的长度 B.OC、BC和CD的长度 C.BD、CF和EG的长度 D.AC、BD和EG的长度 (3)某同学想用下述方法研究机械能是否守恒，在纸带上选取多个计数点，测量它们到起始点O的距离h，计算对应计数点的重物速度v，描绘v²-h图像，并做如下判断：若图像是一条过原点的直线，则重物下落过程中机械能守恒，请分析该同学的判断________（填“合理”或“不合理”），理由：________。",
+   "options": null,
+   "answer": "(1)B；(2)BC；(3)不合理；有阻力时v²=2ah（a<g）仍为过原点直线，还须斜率等于2g才能判定机械能守恒",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。计时器应固定、纸带竖直、重物靠近计时器，B合理。B项可求C点高度与速度，C项可比较C、F两点机械能。v²-h过原点直线只说明加速度恒定，斜率为2g才是守恒。",
+   "tags": [
+    "验证机械能守恒",
+    "纸带",
+    "v²-h图像",
+    "实验操作"
+   ],
+   "checkpointTags": [
+    "实验原理与器材选择（纸带、重物）",
+    "速度测量与机械能的计算（不用公式 v=√2gh 的原因）",
+    "误差分析（空气阻力与摩擦）"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"40\" y=\"95\" width=\"280\" height=\"45\" fill=\"white\"/><circle cx=\"70\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"70\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">A</text><circle cx=\"110\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"110\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">B</text><circle cx=\"155\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"155\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">C</text><circle cx=\"205\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"205\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">D</text><circle cx=\"260\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"260\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">E</text><circle cx=\"310\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"310\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">F</text><text x=\"180\" y=\"175\" text-anchor=\"middle\" stroke=\"none\">O A B C D E F G</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"40\" y=\"95\" width=\"280\" height=\"45\" fill=\"white\"/><circle cx=\"70\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"70\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">A</text><circle cx=\"110\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"110\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">B</text><circle cx=\"155\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"155\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">C</text><circle cx=\"205\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"205\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">D</text><circle cx=\"260\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"260\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">E</text><circle cx=\"310\" cy=\"118\" r=\"4\" fill=\"#111\"/><text x=\"310\" y=\"90\" text-anchor=\"middle\" stroke=\"none\">F</text><text x=\"180\" y=\"175\" text-anchor=\"middle\" stroke=\"none\">O A B C D E F G</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-JIXIE-16",
+   "paperId": "MOCK-XHS14-PHYS-JIXIE",
+   "no": 16,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "计算题",
+   "score": 10,
+   "stem": "如图甲所示，质量为1kg的物体置于倾角为30°的固定斜面上，现对物体施以平行于斜面向上的拉力F，1s后将拉力撤去，物体运动的v-t图像如图乙所示。求：(1)拉力F的大小；(2)重力在3s内的做功情况；(3)拉力F在第1s内的平均功率。（图乙v-t图线由原点升至(1s,12m/s)再降至(3s,0)）",
+   "options": null,
+   "answer": "(1)18N；(2)重力做负功90J；(3)108W",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。撤力后减速度6m/s²：mg sin30°+f=6，得f=1N；拉力作用时加速度12m/s²：F−mg sin30°−f=12，得F=18N。3s位移18m、上升9m，重力做功−90J。第1s位移6m，拉力做功108J，平均功率108W。",
+   "tags": [
+    "斜面拉力",
+    "v-t图像",
+    "重力做功",
+    "平均功率"
+   ],
+   "checkpointTags": [
+    "重力做功与路径无关",
+    "功率与平均功率",
+    "动能定理的内容与推导"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"200\" x2=\"330\" y2=\"200\" marker-end=\"url(#ar)\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\" marker-end=\"url(#ar)\"/><text x=\"325\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">t/s</text><text x=\"78\" y=\"40\" text-anchor=\"middle\" stroke=\"none\">v/(m/s)</text><line x1=\"60\" y1=\"200\" x2=\"140\" y2=\"60\"/><line x1=\"140\" y1=\"60\" x2=\"300\" y2=\"200\"/><text x=\"45\" y=\"65\" text-anchor=\"middle\" stroke=\"none\">12</text><text x=\"140\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">1</text><text x=\"300\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">3</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"200\" x2=\"330\" y2=\"200\" marker-end=\"url(#ar)\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\" marker-end=\"url(#ar)\"/><text x=\"325\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">t/s</text><text x=\"78\" y=\"40\" text-anchor=\"middle\" stroke=\"none\">v/(m/s)</text><line x1=\"60\" y1=\"200\" x2=\"140\" y2=\"60\"/><line x1=\"140\" y1=\"60\" x2=\"300\" y2=\"200\"/><text x=\"45\" y=\"65\" text-anchor=\"middle\" stroke=\"none\">12</text><text x=\"140\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">1</text><text x=\"300\" y=\"220\" text-anchor=\"middle\" stroke=\"none\">3</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-JIXIE-17",
+   "paperId": "MOCK-XHS14-PHYS-JIXIE",
+   "no": 17,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "计算题",
+   "score": 10,
+   "stem": "足够长的传送带与水平面间的夹角α=30°，传送带以v=5m/s的速度沿逆时针方向匀速转动。用胶水把质量m=1kg的两个完全相同的物块上下粘在一起形成一个组合体，t=0时，把组合体无初速度放在传送带的顶端，如图所示。已知物块与传送带之间的动摩擦因数μ=√3/2，重力加速度g=10m/s²，最大静摩擦力等于滑动摩擦力。求：(1)整个过程物块和传送带由于摩擦产生的内能；(2)下面物块在粘接处给上面物块的作用力的大小。（图中传送带左低右高、倾角α，组合体在顶端，上表面沿斜面向下运动）",
+   "options": null,
+   "answer": "(1)15J；(2)加速阶段约11.5N（5√21/2N），与传送带共速匀速阶段10N",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。组合体质量2kg，摩擦力μ·2g cos30°=15N，重力沿斜面分量10N。初始加速度(10+15)/2=12.5m/s²，0.4s共速，相对位移1m，内能15J；共速后静摩擦力10N向上、匀速下滑。上面物块加速阶段所受作用力沿斜面分量7.5N、垂直斜面分量5√3N，合力5√21/2N；匀速阶段作用力与重力平衡为10N。",
+   "tags": [
+    "倾斜传送带",
+    "摩擦生热",
+    "粘接物块",
+    "作用力"
+   ],
+   "checkpointTags": [
+    "摩擦生热与相对路程 Q=f·s相对",
+    "功与能的对应关系汇总（一一对应）",
+    "动能定理的内容与推导"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"80\" cy=\"175\" r=\"24\" fill=\"white\"/><circle cx=\"285\" cy=\"85\" r=\"24\" fill=\"white\"/><line x1=\"80\" y1=\"151\" x2=\"285\" y2=\"61\"/><line x1=\"80\" y1=\"199\" x2=\"285\" y2=\"109\"/><rect x=\"235\" y=\"45\" width=\"36\" height=\"24\" fill=\"#f2c48d\"/><text x=\"180\" y=\"228\" text-anchor=\"middle\" stroke=\"none\">α=30° 组合体在顶端</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"80\" cy=\"175\" r=\"24\" fill=\"white\"/><circle cx=\"285\" cy=\"85\" r=\"24\" fill=\"white\"/><line x1=\"80\" y1=\"151\" x2=\"285\" y2=\"61\"/><line x1=\"80\" y1=\"199\" x2=\"285\" y2=\"109\"/><rect x=\"235\" y=\"45\" width=\"36\" height=\"24\" fill=\"#f2c48d\"/><text x=\"180\" y=\"228\" text-anchor=\"middle\" stroke=\"none\">α=30° 组合体在顶端</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-JIXIE-18",
+   "paperId": "MOCK-XHS14-PHYS-JIXIE",
+   "no": 18,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "计算题",
+   "score": 10,
+   "stem": "如图所示装置由AB、BC、CD三段轨道组成，轨道交接处均由很小的圆弧平滑连接，其中轨道AB、CD段是光滑的，水平轨道BC的长度s=5m，轨道CD足够长且倾角θ=37°，A、D两点离轨道BC的高度分别为h₁=4.30m，h₂=1.35m。现让质量为m的小滑块自A点由静止释放。已知小滑块与轨道间的动摩擦因数μ=0.5，重力加速度g取10m/s²，sin37°=0.6，cos37°=0.8，求：(1)小滑块第一次到达D点时的速度大小；(2)小滑块第一次与第二次通过C点的时间间隔；(3)小滑块最终停止的位置距B点的距离。（图中A高h₁、B—C长s、D高h₂、CD倾角θ）",
+   "options": null,
+   "answer": "(1)3m/s；(2)2s；(3)1.4m",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。(1)mg(h₁−h₂)−μmgs=½mv_D²，得v_D=3m/s。(2)第一次到C速度由mgh₁−μmgs=½mv_C²得6m/s，CD上加速度g sin37°=6m/s²，往返C点间隔2×6/6=2s。(3)摩擦总路程h₁/μ=8.6m，第一次过BC用5m，返回再走3.6m，距B点5−3.6=1.4m。",
+   "tags": [
+    "轨道滑块",
+    "动能定理",
+    "摩擦路程",
+    "往返时间"
+   ],
+   "checkpointTags": [
+    "动能定理的适用范围（变力、曲线、多过程）",
+    "摩擦生热与相对路程 Q=f·s相对",
+    "单个物体的机械能守恒计算"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">A h₁ B—C s C—D θ D h₂</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">A h₁ B—C s C—D θ D h₂</text></g></svg>"
+  }
+ ]
+}

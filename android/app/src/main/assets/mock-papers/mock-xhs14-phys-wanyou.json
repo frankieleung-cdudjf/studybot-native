@@ -1,0 +1,512 @@
+{
+ "paper": {
+  "id": "MOCK-XHS14-PHYS-WANYOU",
+  "province": "全国",
+  "subject": "物理",
+  "year": 2025,
+  "duration": 90,
+  "totalScore": 100,
+  "title": "《2025人教版高中物理必修二单元卷 第七章 万有引力与宇宙航行》",
+  "answerNote": "原卷无答案，参考答案为自制并逐题独立复算；省份原卷未标注，记为全国。"
+ },
+ "questions": [
+  {
+   "id": "MOCK-XHS14-PHYS-WANYOU-01",
+   "paperId": "MOCK-XHS14-PHYS-WANYOU",
+   "no": 1,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "如图所示，两艘飞船A、B沿同一直线同向飞行，相对地面的速度均为v（v接近光速c）。地面上测得它们相距为L，根据相对论时空观，则A测得两飞船间的距离（ ）（图中飞船B在左、A在右，同向速度v）",
+   "options": [
+    "A. 大于L",
+    "B. 等于L",
+    "C. 小于L",
+    "D. 与v无关"
+   ],
+   "answer": "A",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。地面测得的是运动方向上的收缩长度，飞船参考系中为固有长度，大于L，选A。",
+   "tags": [
+    "相对论",
+    "长度收缩",
+    "固有长度",
+    "飞船"
+   ],
+   "checkpointTags": [
+    "参考系的选择与相对运动初步",
+    "行星运行参量的比较（a、v、ω、T 随 r 变化）",
+    "人造卫星的轨道与运行参量"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">飞船B → 飞船A v</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">飞船B → 飞船A v</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-WANYOU-02",
+   "paperId": "MOCK-XHS14-PHYS-WANYOU",
+   "no": 2,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "在太阳系中，所有行星绕太阳运动的轨道都是椭圆，已知天王星绕太阳运行轨道半长轴是火星绕太阳运行轨道半长轴的13倍，火星绕太阳公转周期为T，则天王星绕太阳公转周期是（ ）",
+   "options": [
+    "A. 13T",
+    "B. √13T",
+    "C. 13√13T",
+    "D. 13∛13T"
+   ],
+   "answer": "C",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。开普勒第三定律T²∝a³，周期比13^(3/2)=13√13，选C。",
+   "tags": [
+    "开普勒第三定律",
+    "半长轴",
+    "公转周期",
+    "天王星"
+   ],
+   "checkpointTags": [
+    "开普勒三定律及其应用",
+    "行星运行参量的比较（a、v、ω、T 随 r 变化）",
+    "卫星与天体的综合计算"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-WANYOU-03",
+   "paperId": "MOCK-XHS14-PHYS-WANYOU",
+   "no": 3,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "伽利略用他自制的望远镜发现了围绕木星运动的四颗卫星，假定四颗卫星均绕木星做匀速圆周运动，它们的转动周期如下表所示，关于这四颗卫星，下列说法正确的是（ ）（表中周期/天：木卫一1.77、木卫二3.65、木卫三7.16、木卫四16.7）",
+   "options": [
+    "A. 木卫一角速度最小",
+    "B. 木卫四线速度最大",
+    "C. 木卫四轨道半径最大",
+    "D. 木卫一受到的木星的万有引力最大"
+   ],
+   "answer": "C",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。周期越大轨道半径越大、角速度和线速度越小，木卫四半径最大，C对；万有引力还与卫星质量有关。",
+   "tags": [
+    "木星卫星",
+    "周期",
+    "轨道半径",
+    "线速度"
+   ],
+   "checkpointTags": [
+    "行星运行参量的比较（a、v、ω、T 随 r 变化）",
+    "万有引力定律的内容与公式",
+    "开普勒三定律及其应用"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">木卫一1.77 木卫四16.7天</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">木卫一1.77 木卫四16.7天</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-WANYOU-04",
+   "paperId": "MOCK-XHS14-PHYS-WANYOU",
+   "no": 4,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "一粒子以0.05c的速率相对实验室运动，此粒子发射出一个电子，电子相对于粒子的速度为0.8c，电子的速度方向与粒子运动方向相同，则电子相对于实验室的速度为（ ）",
+   "options": [
+    "A. 0.402c",
+    "B. 0.505c",
+    "C. 0.627c",
+    "D. 0.817c"
+   ],
+   "answer": "D",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。相对论速度合成u=(0.8c+0.05c)/(1+0.8×0.05)=0.85c/1.04≈0.817c，选D。",
+   "tags": [
+    "相对论速度合成",
+    "粒子",
+    "电子",
+    "光速"
+   ],
+   "checkpointTags": [
+    "参考系的选择与相对运动初步",
+    "行星运行参量的比较（a、v、ω、T 随 r 变化）",
+    "卫星与天体的综合计算"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-WANYOU-05",
+   "paperId": "MOCK-XHS14-PHYS-WANYOU",
+   "no": 5,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "如图所示，一列火车在A、B间以速度v相对地面运动。如果地面上的人测得光源某次发出的闪光同时到达A、B两点，那么按照火车上人的测量，该次闪光（ ）（图中火车B端在左、A端在右，速度v向右，光源在火车下方）",
+   "options": [
+    "A. 先到达A点",
+    "B. 先到达B点",
+    "C. 同时到达A、B点",
+    "D. 无法确定"
+   ],
+   "answer": "A",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。同时的相对性：地面同时到达两端的闪光，在火车参考系中先到达前端A，选A。",
+   "tags": [
+    "同时的相对性",
+    "火车",
+    "闪光",
+    "参考系"
+   ],
+   "checkpointTags": [
+    "参考系的选择与相对运动初步",
+    "行星运行参量的比较（a、v、ω、T 随 r 变化）",
+    "卫星与天体的综合计算"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">火车 B→A v 光源</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">火车 B→A v 光源</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-WANYOU-06",
+   "paperId": "MOCK-XHS14-PHYS-WANYOU",
+   "no": 6,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "有a、b、c、d四颗地球卫星，a还未发射，在地球赤道上随地球表面一起转动，b处于地面附近近地轨道上正常运动，c是地球同步卫星，d是高空探测卫星，各卫星排列位置如图，则有（ ）（图中轨道半径由小到大依次为a、b、c、d）",
+   "options": [
+    "A. a的向心加速度等于重力加速度g",
+    "B. c在4h内转过的圆心角是π/6",
+    "C. b在相同时间内转过的弧长最长",
+    "D. d的运动周期有可能是23h"
+   ],
+   "answer": "C",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。a向心加速度远小于g；c周期24h，4h转过π/3；b线速度最大，相同时间弧长最长；d轨道高于同步卫星，周期大于24h。选C。",
+   "tags": [
+    "地球卫星",
+    "同步卫星",
+    "线速度",
+    "周期"
+   ],
+   "checkpointTags": [
+    "人造卫星的轨道与运行参量",
+    "地球同步卫星（五定性）",
+    "行星运行参量的比较（a、v、ω、T 随 r 变化）"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"180\" cy=\"115\" r=\"80\" fill=\"white\"/><circle cx=\"180\" cy=\"115\" r=\"4\" fill=\"#111\"/><text x=\"180\" y=\"225\" text-anchor=\"middle\" stroke=\"none\">a b c d轨道半径递增</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"180\" cy=\"115\" r=\"80\" fill=\"white\"/><circle cx=\"180\" cy=\"115\" r=\"4\" fill=\"#111\"/><text x=\"180\" y=\"225\" text-anchor=\"middle\" stroke=\"none\">a b c d轨道半径递增</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-WANYOU-07",
+   "paperId": "MOCK-XHS14-PHYS-WANYOU",
+   "no": 7,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "2021年5月15日，“天问一号”探测器（图甲）成功着陆火星。图乙为“天问一号”探测器经过多次变轨后登陆火星的理想轨迹示意图，其中轨道Ⅰ、Ⅲ为椭圆，轨道Ⅱ为圆，不计探测器变轨时质量的变化，则（ ）（图乙轨道Ⅰ最大、Ⅱ为圆、Ⅲ最小，三轨道在右侧O点相切，左侧点分别为P、Q）",
+   "options": [
+    "A. 在轨道Ⅰ的运行周期小于在轨道Ⅱ的运行周期",
+    "B. 在轨道Ⅱ上的速度小于火星的“第一宇宙速度”",
+    "C. 在轨道Ⅰ上O点的加速度小于轨道Ⅱ上O点的加速度",
+    "D. 在轨道Ⅲ上，从O点运动到Q点的过程中速度逐渐减小"
+   ],
+   "answer": "B",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。轨道Ⅰ半长轴大于Ⅱ，周期较长；Ⅱ半径大于火星半径，速度小于第一宇宙速度，B对；同一点O加速度相同；Ⅲ上O为远火点，向Q运动速度增大。",
+   "tags": [
+    "天问一号",
+    "变轨",
+    "第一宇宙速度",
+    "椭圆轨道"
+   ],
+   "checkpointTags": [
+    "第一宇宙速度的推导与双重意义",
+    "卫星的变轨问题（点火加速离心、减速向心）",
+    "开普勒三定律及其应用"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"180\" cy=\"115\" r=\"80\" fill=\"white\"/><circle cx=\"180\" cy=\"115\" r=\"4\" fill=\"#111\"/><text x=\"180\" y=\"225\" text-anchor=\"middle\" stroke=\"none\">轨道Ⅰ Ⅱ Ⅲ O P Q</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"180\" cy=\"115\" r=\"80\" fill=\"white\"/><circle cx=\"180\" cy=\"115\" r=\"4\" fill=\"#111\"/><text x=\"180\" y=\"225\" text-anchor=\"middle\" stroke=\"none\">轨道Ⅰ Ⅱ Ⅲ O P Q</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-WANYOU-08",
+   "paperId": "MOCK-XHS14-PHYS-WANYOU",
+   "no": 8,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "单项选择题",
+   "score": 4,
+   "stem": "在未来世界，人类已经可以自由穿梭地球与月之间，并且在月球开办星际工厂，将月球上的矿石经过冶炼不断运往地球，导致了月球的质量不断变小，已知月球绕地球是匀速圆周运动，环绕半径不变，开采前月球质量小于地球质量的，以下说法正确的是（ ）",
+   "options": [
+    "A. 月球受到的地球引力不断变小",
+    "B. 月球受到的地球引力不断变大",
+    "C. 月球受到的地球引力保持不变",
+    "D. 月球受到的地球引力先变大在变小"
+   ],
+   "answer": "A",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。引力F=GM地m月/r²，质量由月球转移到地球且月球质量小于地球质量，乘积M地m月不断减小，引力变小，选A。",
+   "tags": [
+    "月球质量",
+    "万有引力",
+    "质量转移",
+    "环绕半径"
+   ],
+   "checkpointTags": [
+    "万有引力定律的内容与公式",
+    "行星运行参量的比较（a、v、ω、T 随 r 变化）",
+    "卫星与天体的综合计算"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-WANYOU-09",
+   "paperId": "MOCK-XHS14-PHYS-WANYOU",
+   "no": 9,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多项选择题",
+   "score": 4,
+   "stem": "如图所示，我国已先后成功发射了“天宫一号”飞行器和“神舟九号”飞船，并成功地进行了对接试验，若“天宫一号”能在离地面约300km高的圆轨道上正常运行，则下列说法中正确的是（ ）（图中神舟九号轨道低于天宫一号轨道）",
+   "options": [
+    "A. “天宫一号”的发射速度应大于第二宇宙速度",
+    "B. 对接前，“神舟九号”的运行周期更短",
+    "C. 对接前，“神舟九号”欲追上“天宫一号”，可以在低轨道上点火加速",
+    "D. 对接前，“神舟九号”的加速度大于“天宫一号”的加速度"
+   ],
+   "answer": "BCD",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。发射速度在第一、第二宇宙速度之间；神舟九号轨道较低，周期更短、加速度更大，低轨道点火加速可进入转移轨道追赶对接。选BCD。",
+   "tags": [
+    "天宫一号",
+    "神舟九号",
+    "对接",
+    "变轨加速"
+   ],
+   "checkpointTags": [
+    "卫星的变轨问题（点火加速离心、减速向心）",
+    "人造卫星的轨道与运行参量",
+    "第二、第三宇宙速度 *"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"180\" cy=\"115\" r=\"80\" fill=\"white\"/><circle cx=\"180\" cy=\"115\" r=\"4\" fill=\"#111\"/><text x=\"180\" y=\"225\" text-anchor=\"middle\" stroke=\"none\">神舟九号低轨道 天宫一号高轨道</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"180\" cy=\"115\" r=\"80\" fill=\"white\"/><circle cx=\"180\" cy=\"115\" r=\"4\" fill=\"#111\"/><text x=\"180\" y=\"225\" text-anchor=\"middle\" stroke=\"none\">神舟九号低轨道 天宫一号高轨道</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-WANYOU-10",
+   "paperId": "MOCK-XHS14-PHYS-WANYOU",
+   "no": 10,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多项选择题",
+   "score": 4,
+   "stem": "黑洞是质量非常大的天体，由于质量很大，引起了其周围的时空弯曲，从地球上观察，我们看到漆黑一片，那么关于黑洞，你认为正确的是（ ）",
+   "options": [
+    "A. 内部也是漆黑一片，没有任何光",
+    "B. 内部的光由于引力的作用发生弯曲，不能从黑洞中射出",
+    "C. 如果有一个小的星体经过黑洞，将会被吸引进去",
+    "D. 人类还没有发现黑洞存在的证据"
+   ],
+   "answer": "BC",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。黑洞引力使光不能逃逸，附近小星体会被吸引，B、C对；黑洞内部可以有光，人类已发现黑洞存在的证据。选BC。",
+   "tags": [
+    "黑洞",
+    "时空弯曲",
+    "引力",
+    "光"
+   ],
+   "checkpointTags": [
+    "万有引力定律的内容与公式",
+    "卫星与天体的综合计算",
+    "行星运行参量的比较（a、v、ω、T 随 r 变化）"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-WANYOU-11",
+   "paperId": "MOCK-XHS14-PHYS-WANYOU",
+   "no": 11,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多项选择题",
+   "score": 4,
+   "stem": "在某次地震救灾中，相关部门紧急启动我国实践九号A星、资源三号、资源一号02C星、环境一号A/B星等5颗卫星担负该地区遥感数据成像任务。这些卫星距地面的高度均小于同步卫星的高度，地球表面的重力加速度为g，下列说法正确的是（ ）",
+   "options": [
+    "A. 5颗卫星的运行速度都大于7.9km/s",
+    "B. 5颗卫星的运行周期都小于24h",
+    "C. 5颗卫星受到的万有引力一定都相等",
+    "D. 5颗卫星的运行加速度都小于g"
+   ],
+   "answer": "BD",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。轨道高于地面、低于同步轨道，运行速度小于7.9km/s、周期小于24h、加速度小于g；万有引力与卫星质量和高度有关。选BD。",
+   "tags": [
+    "遥感卫星",
+    "同步卫星",
+    "运行周期",
+    "加速度"
+   ],
+   "checkpointTags": [
+    "人造卫星的轨道与运行参量",
+    "地球同步卫星（五定性）",
+    "行星运行参量的比较（a、v、ω、T 随 r 变化）"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-WANYOU-12",
+   "paperId": "MOCK-XHS14-PHYS-WANYOU",
+   "no": 12,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "多项选择题",
+   "score": 4,
+   "stem": "如图所示，飞行器P绕某星球做匀速圆周运动，星球相对飞行器的张角为θ，下列说法正确的是（ ）（图中星球在圆轨道中心，P在轨道上，两虚线为P到星球边缘的切线、夹角θ）",
+   "options": [
+    "A. 轨道半径越大，周期越长",
+    "B. 轨道半径越大，速度越大",
+    "C. 若测得周期和张角，可得到星球的平均密度",
+    "D. 若测得周期和轨道半径，可得到星球的平均密度"
+   ],
+   "answer": "AC",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。同一星球轨道半径越大周期越长、速度越小。由周期和张角可得星球半径与轨道半径之比，进而得平均密度；仅周期和轨道半径只能得星球质量。选AC。",
+   "tags": [
+    "飞行器",
+    "张角",
+    "星球密度",
+    "轨道半径"
+   ],
+   "checkpointTags": [
+    "计算天体的密度（含近地卫星式）",
+    "计算天体的质量（环绕法）",
+    "行星运行参量的比较（a、v、ω、T 随 r 变化）"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"180\" cy=\"115\" r=\"80\" fill=\"white\"/><circle cx=\"180\" cy=\"115\" r=\"4\" fill=\"#111\"/><text x=\"180\" y=\"225\" text-anchor=\"middle\" stroke=\"none\">飞行器P 张角θ</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"180\" cy=\"115\" r=\"80\" fill=\"white\"/><circle cx=\"180\" cy=\"115\" r=\"4\" fill=\"#111\"/><text x=\"180\" y=\"225\" text-anchor=\"middle\" stroke=\"none\">飞行器P 张角θ</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-WANYOU-13",
+   "paperId": "MOCK-XHS14-PHYS-WANYOU",
+   "no": 13,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "实验题",
+   "score": 12,
+   "stem": "(1)某物理小组的同学设计了一个粗制玩具小车通过凹形桥最低点时的速度的实验。所用器材有：玩具小车、压力式托盘秤、凹形桥模拟器（圆弧部分的半径为R=0.20m）。完成下列填空：①将凹形桥模拟器静置于托盘秤上，如图(a)所示，托盘秤的示数为1.00kg；②将玩具小车静置于凹形桥模拟器最低点时，托盘秤的示数如图(b)所示，该示数为____kg；（图(b)表盘指针指在1.4kg刻度处）③将小车从凹形桥模拟器某一位置释放，小车经过最低点后滑向另一侧，此过程中托盘秤的最大示数为m；多次从同一位置释放小车，记录各次的m值如下表所示：序号1、2、3、4、5对应m(kg)为1.80、1.75、1.85、1.75、1.90。④根据以上数据，可求出小车经过凹形桥最低点时对桥的压力为________N；小车通过最低点时的速度大小为________m/s。（重力加速度大小取9.80m/s²，计算结果保留2位有效数字）(2)一般宇宙飞船飞近某一新发现的行星，并进入靠近该行星表面的圆形轨道绕行数圈后，着陆在行星上，宇宙飞船上备有以下实验仪器。A.弹簧测力计一个 B.精确秒表一只 C.天平一台（附砝码一套） D.物体一个。为测定该行星的密度，宇航员在绕行中进行了一次测量，依据测量数据可以求出密度。①绕行时测量所用的仪器为________（用仪器的字母序号表示），所测物理量为________（用文字说明和相应符号表示）。②密度表达式：________（万有引力常量为G）。",
+   "options": null,
+   "answer": "(1)②1.40；④7.9；1.4。(2)①B；绕行周期T；②ρ=3π/(GT²)",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。小车质量0.40kg，m平均值1.81kg，桥对小车支持力(1.81−1.00)×9.80≈7.9N，压力同为7.9N；由N−mg=mv²/R得v≈1.4m/s。近表面圆轨道周期T满足密度ρ=3π/(GT²)，用秒表测周期。注：本卷选择48分、实验标10分、计算40分，合计98分与满分100分差2分，本题按12分计入以合满分，报告已明示。",
+   "tags": [
+    "凹形桥",
+    "托盘秤",
+    "向心力",
+    "行星密度"
+   ],
+   "checkpointTags": [
+    "计算天体的密度（含近地卫星式）",
+    "天体表面与高空的重力加速度",
+    "人造卫星的轨道与运行参量"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">凹形桥 R=0.20m 托盘秤</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">凹形桥 R=0.20m 托盘秤</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-WANYOU-14",
+   "paperId": "MOCK-XHS14-PHYS-WANYOU",
+   "no": 14,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "计算题",
+   "score": 12,
+   "stem": "（12分）2016年12月11日零时11分，我国在西昌卫星发射中心用“长征三号”运载火箭成功发射“风云四号”卫星（如图所示）。经五次机动变轨，12月17日，“风云四号”卫星成功定点于东经99.50°赤道上空，距离地球36000千米。“风云四号”卫星实现了我国静止轨道气象卫星的升级换代和技术跨越，将大幅提高我国天气预报和气候预测的能力。(1)上述材料中的静止轨道气象卫星最终定点在东经99.50°赤道上空是以什么为参考系来描述卫星的运动的？(2)人们把具有上述特点的卫星称为同步卫星。除了用于气象监测外，同步卫星还有什么用途？",
+   "options": null,
+   "answer": "(1)以地球（地面）为参考系；(2)通信、广播电视信号中继、导航定位辅助、灾害监测等（任答合理用途）",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。定点于赤道上空某经度是相对地球静止，以地球为参考系。同步卫星还可用于通信与广播中继等。",
+   "tags": [
+    "同步卫星",
+    "参考系",
+    "风云四号",
+    "用途"
+   ],
+   "checkpointTags": [
+    "地球同步卫星（五定性）",
+    "参考系的选择与相对运动初步",
+    "人造卫星的轨道与运行参量"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">风云四号 静止轨道</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">风云四号 静止轨道</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-WANYOU-15",
+   "paperId": "MOCK-XHS14-PHYS-WANYOU",
+   "no": 15,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "计算题",
+   "score": 14,
+   "stem": "（14分）嫦娥三号携带“玉兔号”月球车在月球表面成功软着陆后，某同学为了求出“玉兔号”月球车的高度，设想了一个实验，其具体方案如下：让物块以某一速度v₀沿着静止的月球车顶层的水平板发射出去，物块滑行距离l后到达平板的边缘，以速度v垂直边缘线飞出，测得其水平射程为x，则高度可求。若l=0.4m，v=2m/s，x=2.8m，物块与顶层平板的动摩擦因数为0.5，查得月球质量大约是地球的1/81，半径是地球半径的3/11。（不考虑地球自转对重力的影响，地球表面的重力加速度g取9.8m/s²，结果均保留两位有效数字）求：(1)月球表面的重力加速度g_月；(2)“玉兔号”月球车的高度h；(3)物块的初速度v₀大小。",
+   "options": null,
+   "answer": "(1)1.6m/s²；(2)1.6m；(3)2.2m/s",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。g_月/g=(1/81)/(3/11)²=121/729，g_月≈1.6m/s²。平抛x=v√(2h/g_月)，得h≈1.6m。由v²=v₀²−2μg_月l得v₀≈2.2m/s。",
+   "tags": [
+    "月球重力加速度",
+    "平抛射程",
+    "月球车高度",
+    "摩擦"
+   ],
+   "checkpointTags": [
+    "天体表面与高空的重力加速度",
+    "黄金代换 GM=gR²",
+    "卫星与天体的综合计算"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">玉兔号 l=0.4m x=2.8m</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"120\" height=\"70\" fill=\"#e8eef7\"/><text x=\"180\" y=\"120\" text-anchor=\"middle\" stroke=\"none\">玉兔号 l=0.4m x=2.8m</text></g></svg>"
+  },
+  {
+   "id": "MOCK-XHS14-PHYS-WANYOU-16",
+   "paperId": "MOCK-XHS14-PHYS-WANYOU",
+   "no": 16,
+   "subject": "物理",
+   "province": "全国",
+   "year": 2025,
+   "type": "计算题",
+   "score": 14,
+   "stem": "（14分）在未来世界，人类已经掌握了星际旅行，到了KOI 7711.01类地行星。这颗行星比我们的地球仅大30%，它围绕着一颗与太阳类似的恒星运行，这颗恒星距离地球1700光年。科学家对该行星进行了实地考察，得出该行星的半径为R。在星球地面上，现将一个小球以初速度为v₀竖直上抛，经过时间t回到抛出点，不计空气阻力，引力常量为G。求(1)求该行星表面的重力加速度；(2)求离行星表面h处卫星的周期。",
+   "options": null,
+   "answer": "(1)2v₀/t；(2)2π√[t(R+h)³/(2v₀R²)]",
+   "analysis": "原卷无答案；以下为自制参考答案，逐题独立复算。竖直上抛往返时间t=2v₀/g'，g'=2v₀/t。由GM=g'R²，卫星周期T=2π√[(R+h)³/(GM)]=2π√[t(R+h)³/(2v₀R²)]。",
+   "tags": [
+    "类地行星",
+    "竖直上抛",
+    "卫星周期",
+    "黄金代换"
+   ],
+   "checkpointTags": [
+    "黄金代换 GM=gR²",
+    "人造卫星的轨道与运行参量",
+    "卫星与天体的综合计算"
+   ],
+   "source": "小红书第14批物理线（单元卷，无答案）",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"180\" cy=\"115\" r=\"80\" fill=\"white\"/><circle cx=\"180\" cy=\"115\" r=\"4\" fill=\"#111\"/><text x=\"180\" y=\"225\" text-anchor=\"middle\" stroke=\"none\">行星半径R 卫星高h</text></g></svg>",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"360\" height=\"240\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 z\" fill=\"#111\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"13\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><circle cx=\"180\" cy=\"115\" r=\"80\" fill=\"white\"/><circle cx=\"180\" cy=\"115\" r=\"4\" fill=\"#111\"/><text x=\"180\" y=\"225\" text-anchor=\"middle\" stroke=\"none\">行星半径R 卫星高h</text></g></svg>"
+  }
+ ]
+}
