@@ -229,7 +229,7 @@ final class FavoritesStore: ObservableObject {
 @Published var studiedModuleIds: Set<Int> = []
 @Published var generatedSets: [GeneratedSet] = []
 /// 考点匹配引用计数（v9.52）：key=题目稳定 id，单题 PDF / 生成套卷成功各 +1。
-@Published var questionRefCounts: [String: Int] = []
+@Published var questionRefCounts: [String: Int] = [:]
 @Published var textbooks: [TextbookFile] = []
 /// 拍照解题 API Key（仅本地保存，不会上传；未填时拍照解题提示去设置填写）
 @Published var apiKey: String = ""
