@@ -1,0 +1,542 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-v980-phys-projectile-a",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 83,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "脱离瞬间速度沿轨迹切线方向，此后无向心力约束，沿该方向做直线运动。",
+   "answer": "C",
+   "checkpointTags": [
+    "曲线运动的速度方向与产生条件",
+    "运动的合成与分解（等时性、独立性）",
+    "合运动轨迹的判断"
+   ],
+   "id": "MOCK-V980-PHYS-PROJECTILE-A-01",
+   "no": "1",
+   "options": [
+    "A. 仍然沿着赛车行驶的弯道运动",
+    "B. 沿着与弯道垂直的方向飞出",
+    "C. 沿着脱离时轮子前进的方向做直线运动，离开弯道",
+    "D. 上述情况都有可能"
+   ],
+   "paperId": "mock-v980-phys-projectile-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费",
+    "name": "21世纪教育网公开资源简介页",
+    "url": "https://zy.21cnjy.com/27185608"
+   },
+   "stem": "假如在弯道上高速行驶的赛车，突然后轮脱离赛车，关于脱离赛车后的车轮的运动情况，以下说法中正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "曲线运动",
+    "速度方向",
+    "切线方向"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "恒力与速度反向时做直线运动，速度先减小为零再反向增大；做曲线运动时垂直恒力方向分速度不变，速度不可能为零，且相同时间速度变化量相同。",
+   "answer": "C",
+   "checkpointTags": [
+    "曲线运动的速度方向与产生条件",
+    "运动的合成与分解（等时性、独立性）",
+    "合运动轨迹的判断"
+   ],
+   "id": "MOCK-V980-PHYS-PROJECTILE-A-02",
+   "no": "2",
+   "options": [
+    "A. 可能做曲线运动，速度先减小为零再逐渐增大",
+    "B. 可能做曲线运动，但经相同的时间速度的变化不同",
+    "C. 可能做直线运动，速度先减小为零再逐渐增大",
+    "D. 可能做直线运动，速度先增大后减小"
+   ],
+   "paperId": "mock-v980-phys-projectile-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费",
+    "name": "21世纪教育网公开资源简介页",
+    "url": "https://zy.21cnjy.com/27185608"
+   },
+   "stem": "一质点做匀速直线运动，从某时刻起受到一恒力作用，该质点（ ）",
+   "subject": "物理",
+   "tags": [
+    "曲线运动条件",
+    "恒力作用",
+    "运动的合成与分解"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "垂直河岸方向分运动与水流无关，速度恒定，相等距离用时不变。",
+   "answer": "A",
+   "checkpointTags": [
+    "曲线运动的速度方向与产生条件",
+    "运动的合成与分解（等时性、独立性）",
+    "合运动轨迹的判断"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><line x1=\"20\" y1=\"45\" x2=\"300\" y2=\"45\" stroke=\"black\"/><line x1=\"20\" y1=\"160\" x2=\"300\" y2=\"160\" stroke=\"black\"/><text x=\"25\" y=\"38\" font-size=\"12\">对岸</text><text x=\"25\" y=\"178\" font-size=\"12\">出发岸</text><line x1=\"90\" y1=\"160\" x2=\"90\" y2=\"70\" stroke=\"black\" marker-end=\"url(#a)\"/><line x1=\"90\" y1=\"160\" x2=\"170\" y2=\"160\" stroke=\"black\"/><line x1=\"90\" y1=\"160\" x2=\"170\" y2=\"70\" stroke=\"black\" stroke-dasharray=\"4\"/><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs></svg>",
+   "id": "MOCK-V980-PHYS-PROJECTILE-A-03",
+   "no": "3",
+   "options": [
+    "A. 不变",
+    "B. 减小",
+    "C. 增大",
+    "D. 先增大后减小"
+   ],
+   "paperId": "mock-v980-phys-projectile-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费",
+    "name": "21世纪教育网公开资源简介页",
+    "url": "https://zy.21cnjy.com/27185608"
+   },
+   "stem": "一游泳健儿以恒定的速度渡河，河水的流速离岸边越远速度越大，则游泳者垂直河岸方向移动相等距离所需的时间将（ ）",
+   "subject": "物理",
+   "tags": [
+    "运动的合成与分解",
+    "渡河问题",
+    "分运动独立性"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "沿棒方向分速度相等：vA sinθ=vB cosθ，vA/vB=cotθ=√3，故 θ=30°。原题比值公式在网页文本中缺失，由原解析唯一反推并明示。",
+   "answer": "A",
+   "checkpointTags": [
+    "曲线运动的速度方向与产生条件",
+    "运动的合成与分解（等时性、独立性）",
+    "关联速度问题（绳、杆端点的速度分解）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"175\" stroke=\"black\"/><line x1=\"40\" y1=\"175\" x2=\"300\" y2=\"175\" stroke=\"black\"/><line x1=\"60\" y1=\"80\" x2=\"240\" y2=\"175\" stroke=\"black\"/><text x=\"45\" y=\"75\" font-size=\"13\">A</text><text x=\"245\" y=\"190\" font-size=\"13\">B</text><text x=\"205\" y=\"165\" font-size=\"13\">θ</text></svg>",
+   "id": "MOCK-V980-PHYS-PROJECTILE-A-04",
+   "no": "4",
+   "options": [
+    "A. 30°",
+    "B. 45°",
+    "C. 60°",
+    "D. 90°"
+   ],
+   "paperId": "mock-v980-phys-projectile-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费",
+    "name": "21世纪教育网公开资源简介页",
+    "url": "https://zy.21cnjy.com/27185608"
+   },
+   "stem": "细棒 AB 原来水平放置在地面，A 端紧挨着墙面。现让棒的 A 端沿着墙面匀速上移，当 A 端与 B 端的速度大小之比等于 √3 时，AB 棒与地面的夹角为（ ）",
+   "subject": "物理",
+   "tags": [
+    "运动的合成与分解",
+    "关联速度",
+    "沿杆分速度相等"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "O 点速度最大且方向斜向上，阻力斜向下最大，其竖直分量最大，故竖直方向加速度大小在 O 点最大。",
+   "answer": "A",
+   "checkpointTags": [
+    "斜抛运动的分解与规律 *",
+    "平抛运动的特点与分解方法",
+    "平抛运动的综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><path d=\"M30,160 Q160,10 290,160\" fill=\"none\" stroke=\"black\"/><line x1=\"20\" y1=\"160\" x2=\"300\" y2=\"160\" stroke=\"black\"/><circle cx=\"30\" cy=\"160\" r=\"4\"/><circle cx=\"160\" cy=\"85\" r=\"4\"/><text x=\"22\" y=\"180\" font-size=\"13\">O</text><text x=\"155\" y=\"75\" font-size=\"13\">P</text><text x=\"285\" y=\"180\" font-size=\"13\">Q</text></svg>",
+   "id": "MOCK-V980-PHYS-PROJECTILE-A-05",
+   "no": "5",
+   "options": [
+    "A. O点最大",
+    "B. P点最大",
+    "C. Q点最大",
+    "D. 整个运动过程保持不变"
+   ],
+   "paperId": "mock-v980-phys-projectile-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费",
+    "name": "21世纪教育网公开资源简介页",
+    "url": "https://zy.21cnjy.com/27185608"
+   },
+   "stem": "在考虑空气阻力的情况下，一小石子从 O 点抛出沿轨迹 OPQ 运动，其中 P 是最高点。若空气阻力大小与瞬时速度大小成正比，则小石子竖直方向分运动的加速度大小（ ）",
+   "subject": "物理",
+   "tags": [
+    "斜抛运动",
+    "空气阻力",
+    "运动的合成与分解"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "合速度大小5m/s，轨迹斜向下游；过河时间=100/4=25s；下游偏移=3·25=75m。",
+   "answer": "C",
+   "checkpointTags": [
+    "曲线运动的速度方向与产生条件",
+    "运动的合成与分解（等时性、独立性）",
+    "合运动轨迹的判断"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><line x1=\"20\" y1=\"45\" x2=\"300\" y2=\"45\" stroke=\"black\"/><line x1=\"20\" y1=\"160\" x2=\"300\" y2=\"160\" stroke=\"black\"/><text x=\"25\" y=\"38\" font-size=\"12\">对岸</text><text x=\"25\" y=\"178\" font-size=\"12\">出发岸</text><line x1=\"90\" y1=\"160\" x2=\"90\" y2=\"70\" stroke=\"black\" marker-end=\"url(#a)\"/><line x1=\"90\" y1=\"160\" x2=\"170\" y2=\"160\" stroke=\"black\"/><line x1=\"90\" y1=\"160\" x2=\"170\" y2=\"70\" stroke=\"black\" stroke-dasharray=\"4\"/><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs></svg>",
+   "id": "MOCK-V980-PHYS-PROJECTILE-A-06",
+   "no": "6",
+   "options": [
+    "A. 小船的实际运动轨迹与河岸垂直",
+    "B. 小船相对于河岸的速度大小为7m/s",
+    "C. 小船过河所用时间为25s",
+    "D. 小船过河后航行到了河对岸下游60m处"
+   ],
+   "paperId": "mock-v980-phys-projectile-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费",
+    "name": "21世纪教育网公开资源简介页",
+    "url": "https://zy.21cnjy.com/27185608"
+   },
+   "stem": "一条小船渡河，河宽为100m，河水流速 v1=3m/s，船在静水中行驶速度 v2=4m/s，船头方向与河岸垂直，关于小船的运动，下列说法正确的是（ ）",
+   "subject": "物理",
+   "tags": [
+    "运动的合成与分解",
+    "渡河问题",
+    "合速度"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "竖直速度5m/s，L=0 时 t=10s；合速度大小=√(10²+5²)=5√5 m/s，C、D 均错。",
+   "answer": "B",
+   "checkpointTags": [
+    "曲线运动的速度方向与产生条件",
+    "运动的合成与分解（等时性、独立性）",
+    "合运动轨迹的判断"
+   ],
+   "id": "MOCK-V980-PHYS-PROJECTILE-A-07",
+   "no": "7",
+   "options": [
+    "A. 伤员经过5s被拉到直升机内",
+    "B. 伤员经过10s被拉到直升机内",
+    "C. 伤员运动的速度大小为5m/s",
+    "D. 伤员运动的速度大小为10m/s"
+   ],
+   "paperId": "mock-v980-phys-projectile-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费",
+    "name": "21世纪教育网公开资源简介页",
+    "url": "https://zy.21cnjy.com/27185608"
+   },
+   "stem": "在一次抗洪救灾工作中，一架直升机 A 用长 H=50m 的悬索（重力可忽略不计）系住伤员 B，直升机 A 和伤员 B 一起在水平方向上以 v0=10m/s 的速度匀速运动的同时，悬索在竖直方向上匀速上拉。在将伤员拉到直升机内的过程中，A、B 之间的竖直距离以 L=50-5t（单位：m）的规律变化，则（ ）",
+   "subject": "物理",
+   "tags": [
+    "运动的合成与分解",
+    "合速度",
+    "分运动独立性"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "最高点高度相同，竖直分量相等、飞行时间相等；甲水平位移最大故水平分量最大，落地速率最大。原图甲乙丙落点远近由原解析明示并写入题干。",
+   "answer": "AC",
+   "checkpointTags": [
+    "斜抛运动的分解与规律 *",
+    "平抛运动的特点与分解方法",
+    "平抛运动的综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><path d=\"M30,160 Q160,10 290,160\" fill=\"none\" stroke=\"black\"/><line x1=\"20\" y1=\"160\" x2=\"300\" y2=\"160\" stroke=\"black\"/><circle cx=\"30\" cy=\"160\" r=\"4\"/><circle cx=\"160\" cy=\"85\" r=\"4\"/><text x=\"22\" y=\"180\" font-size=\"13\">O</text><text x=\"155\" y=\"75\" font-size=\"13\">P</text><text x=\"285\" y=\"180\" font-size=\"13\">Q</text></svg>",
+   "id": "MOCK-V980-PHYS-PROJECTILE-A-08",
+   "no": "8",
+   "options": [
+    "A. 甲击出的高尔夫球落地的速率最大",
+    "B. 丙击出的高尔夫球在空中运动时间最长",
+    "C. 三个高尔夫球击出的初速度竖直分量相等",
+    "D. 三个高尔夫球击出的初速度水平分量相等"
+   ],
+   "paperId": "mock-v980-phys-projectile-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费",
+    "name": "21世纪教育网公开资源简介页",
+    "url": "https://zy.21cnjy.com/27185608"
+   },
+   "stem": "高尔夫球从同一点 O 沿不同方向斜向上击出，甲、乙、丙三球分别落在水平地面上不同位置，甲的水平位移最大，丙的最小，三条路径的最高点在同一水平面内，不计空气阻力，则下列说法正确的是（多选）（ ）",
+   "subject": "物理",
+   "tags": [
+    "斜抛运动",
+    "运动的合成与分解",
+    "飞行时间"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "竖直自由落体 h=(1/2)gt²；水平位移 v0t，PQ 距离为两者平方和的平方根；落地速度为水平与竖直分速度的合成。选项A、D公式由原解析唯一补全。",
+   "answer": "AD",
+   "checkpointTags": [
+    "平抛运动的特点与分解方法",
+    "平抛运动的综合计算",
+    "平抛的位移规律"
+   ],
+   "id": "MOCK-V980-PHYS-PROJECTILE-A-09",
+   "no": "9",
+   "options": [
+    "A. P、Q两点的高度差为 (1/2)gt²",
+    "B. P、Q两点的距离为 v0t+(1/2)gt²",
+    "C. 运动员着陆前瞬间的速度大小为 v0+gt",
+    "D. 运动员着陆前瞬间的速度大小为 √(v0²+(gt)²)"
+   ],
+   "paperId": "mock-v980-phys-projectile-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费",
+    "name": "21世纪教育网公开资源简介页",
+    "url": "https://zy.21cnjy.com/27185608"
+   },
+   "stem": "跳台滑雪运动员（包括滑雪板）视为质点，从起跳点 P 以水平初速度 v0 飞出，经时间 t 在着陆坡上 Q 点着陆，不计空气阻力，重力加速度大小为 g。则（多选）（ ）",
+   "subject": "物理",
+   "tags": [
+    "平抛运动",
+    "运动的合成与分解",
+    "落地速度"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "C 点速度方向与 OC 垂直，与水平方向夹角37°；水平位移 x=R+Rcos53°=1.6R=1.2m。由 tan37°=gt/v0 与 x=v0t 联立得 t=0.3s、v0=4m/s。独立复算一致。",
+   "answer": "AC",
+   "checkpointTags": [
+    "平抛运动的特点与分解方法",
+    "平抛运动的综合计算",
+    "平抛的位移规律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><path d=\"M60,160 A90,90 0 0 1 240,160\" fill=\"none\" stroke=\"black\"/><line x1=\"20\" y1=\"160\" x2=\"300\" y2=\"160\" stroke=\"black\"/><circle cx=\"150\" cy=\"160\" r=\"3\"/><text x=\"145\" y=\"180\" font-size=\"13\">O</text><text x=\"45\" y=\"180\" font-size=\"13\">A</text><circle cx=\"60\" cy=\"45\" r=\"4\"/><text x=\"45\" y=\"40\" font-size=\"13\">B</text><circle cx=\"204\" cy=\"88\" r=\"4\"/><text x=\"212\" y=\"85\" font-size=\"13\">C</text><line x1=\"150\" y1=\"160\" x2=\"204\" y2=\"88\" stroke=\"black\" stroke-dasharray=\"4\"/><path d=\"M60,45 Q150,50 204,88\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"3\"/></svg>",
+   "id": "MOCK-V980-PHYS-PROJECTILE-A-10",
+   "no": "10",
+   "options": [
+    "A. 小球从B点运动到C点所用时间为0.3s",
+    "B. 小球从B点运动到C点所用时间为0.5s",
+    "C. 小球做平抛运动的初速度为4m/s",
+    "D. 小球做平抛运动的初速度为6m/s"
+   ],
+   "paperId": "mock-v980-phys-projectile-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费",
+    "name": "21世纪教育网公开资源简介页",
+    "url": "https://zy.21cnjy.com/27185608"
+   },
+   "stem": "一个半径 R=0.75m 的半圆柱体放在水平地面上，一小球从圆柱体左端 A 点正上方的 B 点水平抛出（小球可视为质点），恰好从半圆柱体的 C 点掠过。已知 O 为半圆柱体圆心，OC 与水平方向夹角为53°，重力加速度为 g=10m/s²，则（多选）（ ）",
+   "subject": "物理",
+   "tags": [
+    "平抛运动",
+    "速度方向",
+    "临界掠过",
+    "几何关系"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "A、B 竖直方向运动相同，同时落地，与水平初速度无关。(2)相邻闪光间隔 T=1/f，由 Δy=aT² 得 a=(y2-y1)f²。",
+   "answer": "(1)同时；自由落体运动；同时 (2)(y2-y1)f²",
+   "checkpointTags": [
+    "平抛运动的特点与分解方法",
+    "平抛运动的综合计算",
+    "平抛的位移规律"
+   ],
+   "id": "MOCK-V980-PHYS-PROJECTILE-A-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-v980-phys-projectile-a",
+   "province": "全国",
+   "score": 10,
+   "source": {
+    "access": "公开预览，未登录未付费",
+    "name": "21世纪教育网公开资源简介页",
+    "url": "https://zy.21cnjy.com/27185608"
+   },
+   "stem": "某学习小组研究平抛运动在竖直方向的运动规律：使完全相同的小球 A、B 处于同一高度，用小锤轻击弹性金属片，使 A 球水平飞出，同时 B 球被松开。(1)观察到的现象是小球 A、B____（选填“同时”或“不同时”）落地；猜想平抛运动在竖直方向的分运动为____；若增大小锤敲击力度则小球 A、B____（选填“同时”或“不同时”）落地。(2)利用频闪相机得到平抛运动频闪照片，闪光频率为 f，测得小球在 L、M、N 三个位置时球心在竖直方向的间距分别为 y1、y2，则竖直方向的加速度 a=____。",
+   "subject": "物理",
+   "tags": [
+    "平抛运动实验",
+    "分运动独立性",
+    "频闪照片"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "轨道不必光滑；抛射端须水平保证初速度水平；每次须从同一位置由静止释放保证初速度相同。原题第(2)问依赖方格纸图数据，图缺失，跳过该小问。",
+   "answer": "BC",
+   "checkpointTags": [
+    "平抛运动的特点与分解方法",
+    "平抛运动的综合计算",
+    "平抛的位移规律"
+   ],
+   "id": "MOCK-V980-PHYS-PROJECTILE-A-12",
+   "no": "12",
+   "options": [
+    "A. 使用的平抛轨道一定要是光滑的",
+    "B. 调节轨道的抛射端处于水平位置",
+    "C. 每次必须由静止释放小球",
+    "D. 每次释放小球的位置可以不同"
+   ],
+   "paperId": "mock-v980-phys-projectile-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费",
+    "name": "21世纪教育网公开资源简介页",
+    "url": "https://zy.21cnjy.com/27185608"
+   },
+   "stem": "某小组利用装置完成“探究平抛运动的特点”的实验。为了能较准确地描绘运动轨迹，下面操作正确的有____（多选）；",
+   "subject": "物理",
+   "tags": [
+    "平抛运动实验",
+    "实验操作",
+    "控制变量"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "平抛时间 t2=√(2H/g)=0.6s，v0=x/t2=2m/s；平台上匀加速 x0=(v0/2)t1 得 t1=10s；总时间10.6s。",
+   "answer": "(1)2m/s (2)10.6s",
+   "checkpointTags": [
+    "平抛运动的特点与分解方法",
+    "平抛运动的综合计算",
+    "平抛的位移规律"
+   ],
+   "id": "MOCK-V980-PHYS-PROJECTILE-A-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-v980-phys-projectile-a",
+   "province": "全国",
+   "score": 10,
+   "source": {
+    "access": "公开预览，未登录未付费",
+    "name": "21世纪教育网公开资源简介页",
+    "url": "https://zy.21cnjy.com/27185608"
+   },
+   "stem": "某人从距离平台右端 x0=10m 处起跑，以恒定的加速度向平台的右端冲去，离开平台后恰好落在地面上的小车车厢底板中心。设平台右端与车厢底板间的竖直高度 H=1.8m，与车厢底板中心的水平距离 x=1.2m，g取10m/s²。求：(1)人离开平台时的速度 v0 的大小；(2)人运动的总时间 t。",
+   "subject": "物理",
+   "tags": [
+    "平抛运动",
+    "匀加速直线运动",
+    "多过程运动"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)垂直打在圆弧中点，速度方向沿半径 OC 向内，与水平方向夹角45°，故 vy=v0，t=v0/g。(2)设 P 离 A 高 h，击中 B 时间 t0、击中 A 时间2t0：h=(1/2)g(2t0)²，h-R=(1/2)gt0²，解得 h=4R/3。扇形方位由原解析几何关系明示。",
+   "answer": "(1)v0/g (2)(4/3)R",
+   "checkpointTags": [
+    "平抛运动的特点与分解方法",
+    "平抛运动的综合计算",
+    "平抛的位移规律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><path d=\"M80,160 L80,40 A120,120 0 0 1 200,160 Z\" fill=\"none\" stroke=\"black\"/><text x=\"65\" y=\"180\" font-size=\"13\">O</text><text x=\"65\" y=\"35\" font-size=\"13\">A</text><text x=\"205\" y=\"180\" font-size=\"13\">B</text><circle cx=\"165\" cy=\"75\" r=\"3\"/><text x=\"172\" y=\"72\" font-size=\"13\">C</text></svg>",
+   "id": "MOCK-V980-PHYS-PROJECTILE-A-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-v980-phys-projectile-a",
+   "province": "全国",
+   "score": 10,
+   "source": {
+    "access": "公开预览，未登录未付费",
+    "name": "21世纪教育网公开资源简介页",
+    "url": "https://zy.21cnjy.com/27185608"
+   },
+   "stem": "某新式可调火炮，水平射出的炮弹可视为平抛运动。目标是一个剖面为90°的扇形山崖 OAB，半径为 R（已知），OA 为竖直半径、OB 为水平半径，圆弧 AB 的中点为 C，重力加速度为 g。(1)若炮弹以初速度 v0（已知）射出，恰好垂直打在圆弧的中点 C，求炮弹到达 C 点所用时间；(2)若在同一高地 P 先后以不同速度射出两发炮弹，击中 A 点的炮弹运行的时间是击中 B 点的两倍，O、A、B、P 在同一竖直平面内，求高地 P 离 A 点的高度。",
+   "subject": "物理",
+   "tags": [
+    "平抛运动",
+    "速度方向",
+    "扇形模型"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)第二次船头垂直河岸，v1=d/t=120/480=0.25m/s。(2)第一次垂直河岸分速度 d/600=0.2m/s，sinα=0.2/0.25=0.8，v2=v1cosα=0.15m/s。(3)xCD=v2·480=72m。",
+   "answer": "(1)0.25m/s (2)0.15m/s (3)72m",
+   "checkpointTags": [
+    "曲线运动的速度方向与产生条件",
+    "运动的合成与分解（等时性、独立性）",
+    "合运动轨迹的判断"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><line x1=\"20\" y1=\"45\" x2=\"300\" y2=\"45\" stroke=\"black\"/><line x1=\"20\" y1=\"160\" x2=\"300\" y2=\"160\" stroke=\"black\"/><text x=\"25\" y=\"38\" font-size=\"12\">对岸</text><text x=\"25\" y=\"178\" font-size=\"12\">出发岸</text><line x1=\"90\" y1=\"160\" x2=\"90\" y2=\"70\" stroke=\"black\" marker-end=\"url(#a)\"/><line x1=\"90\" y1=\"160\" x2=\"170\" y2=\"160\" stroke=\"black\"/><line x1=\"90\" y1=\"160\" x2=\"170\" y2=\"70\" stroke=\"black\" stroke-dasharray=\"4\"/><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6\" fill=\"none\" stroke=\"black\"/></marker></defs></svg>",
+   "id": "MOCK-V980-PHYS-PROJECTILE-A-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-v980-phys-projectile-a",
+   "province": "全国",
+   "score": 10,
+   "source": {
+    "access": "公开预览，未登录未付费",
+    "name": "21世纪教育网公开资源简介页",
+    "url": "https://zy.21cnjy.com/27185608"
+   },
+   "stem": "河宽 d=120m，设小船在静水中的速度为 v1，河水的流速为 v2。小船从 A 点出发，在渡河时船身保持平行移动。第一次出发时船头指向河对岸上游的 B 点，经过10min，小船恰好到达河正对岸的 C 点；第二次出发时船头指向河正对岸的 C 点，经过8min，小船到达 C 点下游的 D 点，求：(1)小船在静水中的速度 v1 的大小；(2)河水的流速 v2 的大小；(3)在第二次渡河时小船被冲向下游的距离 xCD。",
+   "subject": "物理",
+   "tags": [
+    "运动的合成与分解",
+    "渡河问题",
+    "合速度"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)vy=√(10²-6²)=8m/s，t=vy/g=0.8s。(2)x=v0t=4.8m，下落 (1/2)gt²=3.2m，hB=5.0-3.2=1.8m。(3)恰过墙顶下落0.8m用时0.4s，vmin=4.8/0.4=12m/s，故 v0≥12m/s。",
+   "answer": "(1)0.8s (2)4.8m；1.8m (3)v0≥12m/s",
+   "checkpointTags": [
+    "平抛运动的特点与分解方法",
+    "平抛运动的综合计算",
+    "平抛的位移规律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><line x1=\"20\" y1=\"170\" x2=\"300\" y2=\"170\" stroke=\"black\"/><rect x=\"235\" y=\"60\" width=\"14\" height=\"110\" fill=\"none\" stroke=\"black\"/><circle cx=\"50\" cy=\"35\" r=\"4\"/><text x=\"40\" y=\"28\" font-size=\"13\">A</text><path d=\"M50,35 Q160,45 235,120\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"3\"/><text x=\"252\" y=\"125\" font-size=\"13\">B</text></svg>",
+   "id": "MOCK-V980-PHYS-PROJECTILE-A-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-v980-phys-projectile-a",
+   "province": "全国",
+   "score": 10,
+   "source": {
+    "access": "公开预览，未登录未付费",
+    "name": "21世纪教育网公开资源简介页",
+    "url": "https://zy.21cnjy.com/27185608"
+   },
+   "stem": "水平地面上有一高 h=4.2m 的竖直墙，现将一小球以 v0=6.0m/s 的速度，从离地面高 H=5.0m 的 A 点水平抛出，球以大小为10m/s的速度正好撞到墙上的 B 点，不计空气阻力，不计墙的厚度，重力加速度 g 取10m/s²，求：(1)小球从 A 到 B 所用的时间 t；(2)小球抛出点 A 到墙的水平距离 x 和 B 离地面的高度 hB；(3)若仍将小球从原位置沿原方向抛出，为使小球能越过竖直墙，小球抛出时的初速度大小应满足什么条件？",
+   "subject": "物理",
+   "tags": [
+    "平抛运动",
+    "临界问题",
+    "速度合成"
+   ],
+   "type": "解答",
+   "year": 2025
+  }
+ ],
+ "skippedNote": "[{'originalNo': '12(2)', 'reason': '方格纸点迹图缺失，初速度与B点速度数据无法核实，跳过该小问'}]"
+}

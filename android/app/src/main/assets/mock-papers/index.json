@@ -1,5 +1,5 @@
 {
-  "batch": "抖音第三批OCR入库（2026-12-12）新增6套/125题（数学19、化学11、生物25、物理15、英语55；截图PDF内嵌原图提取逐题转录，双验闸门：独立复算+原答案对照，缺页/不一致/题面矛盾跳过明示，无答案自制参考答案，图依赖题带SVG图示）；逐题多标签。累计672套、结构化665套/10341题，距25000差14659道。三镜像已同步。语文/地理零新增。",
+  "batch": "v9.80工作包合入（2026-12-12，Victoria明确同意）新增18套/237题（英语109、化学36、生物11、数学41、物理40；全库查重剔除8题，checkpointTags映射2503考点原文，英语细标签父标签补齐，图示闸门missing=0）；累计690套、结构化683套/10578题，距25000差14422道。三镜像已同步。语文/地理零新增。",
   "excluded": [
     {
       "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -20649,39 +20649,597 @@
       "title": "2023年英语预测卷（五）新高考卷",
       "totalScore": 150,
       "year": 2023
+    },
+    {
+      "answerFile": {
+        "filename": "广西柳州市2025届高三第一次模拟考试英语（阅读+写作抽取）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://zy.21cnjy.com/21804463",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 80,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-v980-eng-liuzhou2025",
+      "note": "v9.80工作包合入（双验闸门，查重剔除后入库17题，逐题多标签，图示闸门通过）",
+      "paperFile": {
+        "filename": "广西柳州市2025届高三第一次模拟考试英语（阅读+写作抽取）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://zy.21cnjy.com/21804463",
+        "url": null
+      },
+      "province": "广西柳州",
+      "questionCount": 17,
+      "structure": {
+        "objective": 16,
+        "subjective": 1
+      },
+      "structuredFile": "mock-v980-eng-liuzhou2025.json",
+      "subject": "英语",
+      "title": "广西柳州市2025届高三第一次模拟考试英语（阅读+写作抽取）",
+      "totalScore": 65,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "吉林延边州2025年高三教学质量检测英语一模（阅读+写作抽取）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://app.gaokaozhitongche.com/newsexam/h/jw2yjBaM",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 80,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-v980-eng-yanbian2025",
+      "note": "v9.80工作包合入（双验闸门，查重剔除后入库22题，逐题多标签，图示闸门通过）",
+      "paperFile": {
+        "filename": "吉林延边州2025年高三教学质量检测英语一模（阅读+写作抽取）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://app.gaokaozhitongche.com/newsexam/h/jw2yjBaM",
+        "url": null
+      },
+      "province": "吉林延边",
+      "questionCount": 22,
+      "structure": {
+        "objective": 20,
+        "subjective": 2
+      },
+      "structuredFile": "mock-v980-eng-yanbian2025.json",
+      "subject": "英语",
+      "title": "吉林延边州2025年高三教学质量检测英语一模（阅读+写作抽取）",
+      "totalScore": 90,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "四川省新高考教研联盟2025届高三一模英语（阅读+写作抽取，Q22存疑跳过）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://www.xuexila.com/kaoshishijuan/c2286126.html",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 80,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-v980-eng-sichuan2025",
+      "note": "v9.80工作包合入（双验闸门，查重剔除后入库21题，逐题多标签，图示闸门通过）",
+      "paperFile": {
+        "filename": "四川省新高考教研联盟2025届高三一模英语（阅读+写作抽取，Q22存疑跳过）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://www.xuexila.com/kaoshishijuan/c2286126.html",
+        "url": null
+      },
+      "province": "四川",
+      "questionCount": 21,
+      "structure": {
+        "objective": 19,
+        "subjective": 2
+      },
+      "structuredFile": "mock-v980-eng-sichuan2025.json",
+      "subject": "英语",
+      "title": "四川省新高考教研联盟2025届高三一模英语（阅读+写作抽取，Q22存疑跳过）",
+      "totalScore": 88,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "广东省广州名校联盟2026届高三2月调研测试一模英语（阅读+写作抽取，Q1/Q7跳过）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://c.sjds.net/a/497601.html",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 80,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-v980-eng-guangzhou2026",
+      "note": "v9.80工作包合入（双验闸门，查重剔除后入库20题，逐题多标签，图示闸门通过）",
+      "paperFile": {
+        "filename": "广东省广州名校联盟2026届高三2月调研测试一模英语（阅读+写作抽取，Q1/Q7跳过）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://c.sjds.net/a/497601.html",
+        "url": null
+      },
+      "province": "广东广州",
+      "questionCount": 20,
+      "structure": {
+        "objective": 18,
+        "subjective": 2
+      },
+      "structuredFile": "mock-v980-eng-guangzhou2026.json",
+      "subject": "英语",
+      "title": "广东省广州名校联盟2026届高三2月调研测试一模英语（阅读+写作抽取，Q1/Q7跳过）",
+      "totalScore": 85,
+      "year": 2026
+    },
+    {
+      "answerFile": {
+        "filename": "湖南五市十校2026届高三5月联考英语（阅读+写作抽取）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://app.gaokaozhitongche.com/newsexam/h/7M8Ylxpw",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 80,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-v980-eng-hunan2026",
+      "note": "v9.80工作包合入（双验闸门，查重剔除后入库22题，逐题多标签，图示闸门通过）",
+      "paperFile": {
+        "filename": "湖南五市十校2026届高三5月联考英语（阅读+写作抽取）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://app.gaokaozhitongche.com/newsexam/h/7M8Ylxpw",
+        "url": null
+      },
+      "province": "湖南",
+      "questionCount": 22,
+      "structure": {
+        "objective": 20,
+        "subjective": 2
+      },
+      "structuredFile": "mock-v980-eng-hunan2026.json",
+      "subject": "英语",
+      "title": "湖南五市十校2026届高三5月联考英语（阅读+写作抽取）",
+      "totalScore": 90,
+      "year": 2026
+    },
+    {
+      "answerFile": {
+        "filename": "英语写作专题套：应用文薄弱子类（投稿/通知/发言/演讲/推荐）+概要写作带原文",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://www.yeyulingfeng.com/wendang/91466579.html; https://www.ttzyw.com/zy/581042.html",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 80,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-v980-eng-writing-special",
+      "note": "v9.80工作包合入（双验闸门，查重剔除后入库7题，逐题多标签，图示闸门通过）",
+      "paperFile": {
+        "filename": "英语写作专题套：应用文薄弱子类（投稿/通知/发言/演讲/推荐）+概要写作带原文",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://www.yeyulingfeng.com/wendang/91466579.html; https://www.ttzyw.com/zy/581042.html",
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 7,
+      "structure": {
+        "objective": 0,
+        "subjective": 7
+      },
+      "structuredFile": "mock-v980-eng-writing-special.json",
+      "subject": "英语",
+      "title": "英语写作专题套：应用文薄弱子类（投稿/通知/发言/演讲/推荐）+概要写作带原文",
+      "totalScore": 125,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "苏教版选择性必修3 专题4《生活中常用的有机物—烃的含氧衍生物》单元检测题（含解析，节选核验）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://mip.21cnjy.com/P/17977931.html",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-v980-chem-xb3-oxy",
+      "note": "v9.80工作包合入（双验闸门，查重剔除后入库13题，逐题多标签，图示闸门通过）",
+      "paperFile": {
+        "filename": "苏教版选择性必修3 专题4《生活中常用的有机物—烃的含氧衍生物》单元检测题（含解析，节选核验）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://mip.21cnjy.com/P/17977931.html",
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 13,
+      "structure": {
+        "objective": 10,
+        "subjective": 3
+      },
+      "structuredFile": "mock-v980-chem-xb3-oxy.json",
+      "subject": "化学",
+      "title": "苏教版选择性必修3 专题4《生活中常用的有机物—烃的含氧衍生物》单元检测题（含解析，节选核验）",
+      "totalScore": 60,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "高中化学新教材同步选择性必修第三册第4章章末检测试卷(四)（公开预览节选核验）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://www.yeyulingfeng.com/wendang/91622167.html",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-v980-chem-xb3-ch4",
+      "note": "v9.80工作包合入（双验闸门，查重剔除后入库9题，逐题多标签，图示闸门通过）",
+      "paperFile": {
+        "filename": "高中化学新教材同步选择性必修第三册第4章章末检测试卷(四)（公开预览节选核验）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://www.yeyulingfeng.com/wendang/91622167.html",
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 9,
+      "structure": {
+        "objective": 7,
+        "subjective": 2
+      },
+      "structuredFile": "mock-v980-chem-xb3-ch4.json",
+      "subject": "化学",
+      "title": "高中化学新教材同步选择性必修第三册第4章章末检测试卷(四)（公开预览节选核验）",
+      "totalScore": 41,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "人教版选择性必修3 第二章章末检测（原卷版，公开预览节选，自制答案）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://www.doc985.com/doc/260526.html",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-v980-chem-xb3-ch2",
+      "note": "v9.80工作包合入（双验闸门，查重剔除后入库6题，逐题多标签，图示闸门通过）",
+      "paperFile": {
+        "filename": "人教版选择性必修3 第二章章末检测（原卷版，公开预览节选，自制答案）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://www.doc985.com/doc/260526.html",
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 6,
+      "structure": {
+        "objective": 6,
+        "subjective": 0
+      },
+      "structuredFile": "mock-v980-chem-xb3-ch2.json",
+      "subject": "化学",
+      "title": "人教版选择性必修3 第二章章末检测（原卷版，公开预览节选，自制答案）",
+      "totalScore": 18,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "高中化学·选择性必修3(LK版)课时作业 章末综合检测(三)（公开预览节选，自制答案）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://www.doc985.com/doc/72241.html",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-v980-chem-xb3-final",
+      "note": "v9.80工作包合入（双验闸门，查重剔除后入库8题，逐题多标签，图示闸门通过）",
+      "paperFile": {
+        "filename": "高中化学·选择性必修3(LK版)课时作业 章末综合检测(三)（公开预览节选，自制答案）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://www.doc985.com/doc/72241.html",
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 8,
+      "structure": {
+        "objective": 8,
+        "subjective": 0
+      },
+      "structuredFile": "mock-v980-chem-xb3-final.json",
+      "subject": "化学",
+      "title": "高中化学·选择性必修3(LK版)课时作业 章末综合检测(三)（公开预览节选，自制答案）",
+      "totalScore": 24,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "高中生物必修1 第6章章末测评卷（公开预览节选，自制答案）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://www.doc985.com/doc/89977.html",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高一",
+      "id": "mock-v980-bio-bx1-ch6-final",
+      "note": "v9.80工作包合入（双验闸门，查重剔除后入库7题，逐题多标签，图示闸门通过）",
+      "paperFile": {
+        "filename": "高中生物必修1 第6章章末测评卷（公开预览节选，自制答案）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://www.doc985.com/doc/89977.html",
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 7,
+      "structure": {
+        "objective": 7,
+        "subjective": 0
+      },
+      "structuredFile": "mock-v980-bio-bx1-ch6-final.json",
+      "subject": "生物",
+      "title": "高中生物必修1 第6章章末测评卷（公开预览节选，自制答案）",
+      "totalScore": 21,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "高中生物必修1 第6章 细胞的生命历程A卷（解析版，公开预览节选核验）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://www.doc985.com/doc/274378.html",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高一",
+      "id": "mock-v980-bio-bx1-ch6-a",
+      "note": "v9.80工作包合入（双验闸门，查重剔除后入库4题，逐题多标签，图示闸门通过）",
+      "paperFile": {
+        "filename": "高中生物必修1 第6章 细胞的生命历程A卷（解析版，公开预览节选核验）",
+        "sourceName": "公开免费源",
+        "sourceUrl": "https://www.doc985.com/doc/274378.html",
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 4,
+      "structure": {
+        "objective": 4,
+        "subjective": 0
+      },
+      "structuredFile": "mock-v980-bio-bx1-ch6-a.json",
+      "subject": "生物",
+      "title": "高中生物必修1 第6章 细胞的生命历程A卷（解析版，公开预览节选核验）",
+      "totalScore": 12,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "高一数学必修第一册第五章三角函数单元测试卷（三角函数题摘录）",
+        "sourceName": "公开免费源",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高一",
+      "id": "mock-v980-math-trig-unit",
+      "note": "v9.80工作包合入（双验闸门，查重剔除后入库9题，逐题多标签，图示闸门通过）",
+      "paperFile": {
+        "filename": "高一数学必修第一册第五章三角函数单元测试卷（三角函数题摘录）",
+        "sourceName": "公开免费源",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 9,
+      "structure": {
+        "objective": 9,
+        "subjective": 0
+      },
+      "structuredFile": "mock-v980-math-trig-unit.json",
+      "subject": "数学",
+      "title": "高一数学必修第一册第五章三角函数单元测试卷（三角函数题摘录）",
+      "totalScore": 27,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "专题4.1 同角三角函数关系式、诱导公式与三角恒等变换 题型1-4（解析版摘录）",
+        "sourceName": "公开免费源",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高一",
+      "id": "mock-v980-math-trig-topic-a",
+      "note": "v9.80工作包合入（双验闸门，查重剔除后入库16题，逐题多标签，图示闸门通过）",
+      "paperFile": {
+        "filename": "专题4.1 同角三角函数关系式、诱导公式与三角恒等变换 题型1-4（解析版摘录）",
+        "sourceName": "公开免费源",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 16,
+      "structure": {
+        "objective": 16,
+        "subjective": 0
+      },
+      "structuredFile": "mock-v980-math-trig-topic-a.json",
+      "subject": "数学",
+      "title": "专题4.1 同角三角函数关系式、诱导公式与三角恒等变换 题型1-4（解析版摘录）",
+      "totalScore": 48,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "专题4.1 同角三角函数关系式、诱导公式与三角恒等变换 题型5-8（解析版摘录）",
+        "sourceName": "公开免费源",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高一",
+      "id": "mock-v980-math-trig-topic-b",
+      "note": "v9.80工作包合入（双验闸门，查重剔除后入库16题，逐题多标签，图示闸门通过）",
+      "paperFile": {
+        "filename": "专题4.1 同角三角函数关系式、诱导公式与三角恒等变换 题型5-8（解析版摘录）",
+        "sourceName": "公开免费源",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 16,
+      "structure": {
+        "objective": 12,
+        "subjective": 4
+      },
+      "structuredFile": "mock-v980-math-trig-topic-b.json",
+      "subject": "数学",
+      "title": "专题4.1 同角三角函数关系式、诱导公式与三角恒等变换 题型5-8（解析版摘录）",
+      "totalScore": 76,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "高一物理必修1第4章 牛顿运动定律同步练习（新人教版）",
+        "sourceName": "公开免费源",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高一",
+      "id": "mock-v980-phys-newton",
+      "note": "v9.80工作包合入（双验闸门，查重剔除后入库12题，逐题多标签，图示闸门通过）",
+      "paperFile": {
+        "filename": "高一物理必修1第4章 牛顿运动定律同步练习（新人教版）",
+        "sourceName": "公开免费源",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 12,
+      "structure": {
+        "objective": 5,
+        "subjective": 7
+      },
+      "structuredFile": "mock-v980-phys-newton.json",
+      "subject": "物理",
+      "title": "高一物理必修1第4章 牛顿运动定律同步练习（新人教版）",
+      "totalScore": 85,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "抛体运动单元检测卷(一)（教科版2019必修第二册第一章，原卷+解析）",
+        "sourceName": "公开免费源",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高一",
+      "id": "mock-v980-phys-projectile-a",
+      "note": "v9.80工作包合入（双验闸门，查重剔除后入库16题，逐题多标签，图示闸门通过）",
+      "paperFile": {
+        "filename": "抛体运动单元检测卷(一)（教科版2019必修第二册第一章，原卷+解析）",
+        "sourceName": "公开免费源",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 16,
+      "structure": {
+        "objective": 11,
+        "subjective": 5
+      },
+      "structuredFile": "mock-v980-phys-projectile-a.json",
+      "subject": "物理",
+      "title": "抛体运动单元检测卷(一)（教科版2019必修第二册第一章，原卷+解析）",
+      "totalScore": 83,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "第2章 抛体运动单元检测卷(二)（鲁科版2019必修第二册，原卷+解析）",
+        "sourceName": "公开免费源",
+        "sourceUrl": null,
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高一",
+      "id": "mock-v980-phys-projectile-b",
+      "note": "v9.80工作包合入（双验闸门，查重剔除后入库12题，逐题多标签，图示闸门通过）",
+      "paperFile": {
+        "filename": "第2章 抛体运动单元检测卷(二)（鲁科版2019必修第二册，原卷+解析）",
+        "sourceName": "公开免费源",
+        "sourceUrl": null,
+        "url": null
+      },
+      "province": "全国",
+      "questionCount": 12,
+      "structure": {
+        "objective": 7,
+        "subjective": 5
+      },
+      "structuredFile": "mock-v980-phys-projectile-b.json",
+      "subject": "物理",
+      "title": "第2章 抛体运动单元检测卷(二)（鲁科版2019必修第二册，原卷+解析）",
+      "totalScore": 71,
+      "year": 2025
     }
   ],
   "perSubject": {
     "化学": {
-      "papers": 134,
-      "structured": 1704
+      "papers": 138,
+      "structured": 1740
     },
     "数学": {
-      "papers": 147,
-      "structured": 1901
+      "papers": 150,
+      "structured": 1942
     },
     "物理": {
-      "papers": 95,
-      "structured": 1164
+      "papers": 98,
+      "structured": 1204
     },
     "生物": {
-      "papers": 127,
-      "structured": 1792
+      "papers": 129,
+      "structured": 1803
     },
     "英语": {
-      "papers": 169,
-      "structured": 3780
+      "papers": 175,
+      "structured": 3889
     }
   },
   "scope": "2022-2026年全国各地高中模拟试卷，5科（数英物化生），高一至高三",
   "targetPerSubject": 5000,
   "totals": {
     "directPdfUrls": 124,
-    "papers": 672,
+    "papers": 690,
     "searchIndexEntries": 620,
-    "structuredPapers": 665,
-    "structuredQuestions": 10341
+    "structuredPapers": 683,
+    "structuredQuestions": 10578
   },
   "updatedAt": "2026-12-12",
-  "version": 85
+  "version": 86
 }

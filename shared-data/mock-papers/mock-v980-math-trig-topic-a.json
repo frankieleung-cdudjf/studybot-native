@@ -1,0 +1,555 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-v980-math-trig-topic-a",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 48,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "分子=(cosα-sinα)²，分母=(cosα+sinα)(cosα-sinα)，约分得 (1-tanα)/(1+tanα)=1/3，解得 tanα=1/2。",
+   "answer": "B",
+   "checkpointTags": [
+    "同角三角函数的基本关系",
+    "弦的齐次式求值（弦化切）",
+    "三角函数的定义（单位圆与终边上点）"
+   ],
+   "id": "MOCK-V980-MATH-TRIG-TOPIC-A-01",
+   "no": "1",
+   "options": [
+    "A. 1/3",
+    "B. 1/2",
+    "C. 1/3或1",
+    "D. 1/2或1"
+   ],
+   "paperId": "mock-v980-math-trig-topic-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费；仅取预览可见题",
+    "name": "夜雨聆风学习网公开预览《专题4.1…（解析版）》前10页",
+    "url": "https://www.yeyulingfeng.com/wendang/91446364.html"
+   },
+   "stem": "（2023上·江苏苏州·高一校考阶段练习）已知 (1-2sinαcosα)/(cos²α-sin²α)=1/3，则 tanα=（ ）",
+   "subject": "数学",
+   "tags": [
+    "弦切互化",
+    "齐次式",
+    "同角三角函数基本关系"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "两边平方并用 sin²α+cos²α=1 齐次化，得 (tan²α-2√3tanα+3)/(tan²α+1)=4，即 (√3tanα+1)²=0，故 tanα=-√3/3。",
+   "answer": "B",
+   "checkpointTags": [
+    "半角与辅助角公式（a sin x + b cos x 的化简）",
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形"
+   ],
+   "id": "MOCK-V980-MATH-TRIG-TOPIC-A-02",
+   "no": "2",
+   "options": [
+    "A. -√3",
+    "B. -√3/3",
+    "C. √3/3",
+    "D. √3"
+   ],
+   "paperId": "mock-v980-math-trig-topic-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费；仅取预览可见题",
+    "name": "夜雨聆风学习网公开预览《专题4.1…（解析版）》前10页",
+    "url": "https://www.yeyulingfeng.com/wendang/91446364.html"
+   },
+   "stem": "（2023·四川成都·统考一模）已知 α∈(0,π)，且 sinα-√3cosα=2，则 tanα=（ ）",
+   "subject": "数学",
+   "tags": [
+    "弦切互化",
+    "齐次式",
+    "辅助角公式"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "分子分母同除 cosθ，得 (1-2tanθ)/(1+tanθ)=(1-4)/3=-1。",
+   "answer": "C",
+   "checkpointTags": [
+    "同角三角函数的基本关系",
+    "弦的齐次式求值（弦化切）",
+    "三角函数的定义（单位圆与终边上点）"
+   ],
+   "id": "MOCK-V980-MATH-TRIG-TOPIC-A-03",
+   "no": "3",
+   "options": [
+    "A. 0",
+    "B. -5/3",
+    "C. -1",
+    "D. 1/3"
+   ],
+   "paperId": "mock-v980-math-trig-topic-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费；仅取预览可见题",
+    "name": "夜雨聆风学习网公开预览《专题4.1…（解析版）》前10页",
+    "url": "https://www.yeyulingfeng.com/wendang/91446364.html"
+   },
+   "stem": "（2023下·江西萍乡·高一统考期中）已知 tanθ=2，则 (cosθ-2sinθ)/(cosθ+sinθ)=（ ）",
+   "subject": "数学",
+   "tags": [
+    "弦切互化",
+    "齐次式",
+    "同角三角函数基本关系"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "tanα=-√5/2。原式=2sinαcosα/(2cos²α+sin²α)=2tanα/(2+tan²α)=-√5/(13/4)=-4√5/13。",
+   "answer": "B",
+   "checkpointTags": [
+    "三角函数的定义（单位圆与终边上点）",
+    "三角函数值的符号规律",
+    "同角三角函数的基本关系"
+   ],
+   "id": "MOCK-V980-MATH-TRIG-TOPIC-A-04",
+   "no": "4",
+   "options": [
+    "A. -7√5/2",
+    "B. -4√5/13",
+    "C. -13√5/4",
+    "D. -2√5/7"
+   ],
+   "paperId": "mock-v980-math-trig-topic-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费；仅取预览可见题",
+    "name": "夜雨聆风学习网公开预览《专题4.1…（解析版）》前10页",
+    "url": "https://www.yeyulingfeng.com/wendang/91446364.html"
+   },
+   "stem": "（2023·四川·校联考模拟预测）已知角 α 的顶点为原点，始边为 x 轴的非负半轴，若其终边经过点 P(-2,√5)，则 sin2α/(cos²α+1)=（ ）",
+   "subject": "数学",
+   "tags": [
+    "三角函数定义",
+    "二倍角公式",
+    "弦切互化",
+    "终边过点"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "平方得 1-2sinαcosα=1/9，故 sinαcosα=4/9。",
+   "answer": "C",
+   "checkpointTags": [
+    "同角三角函数的基本关系",
+    "三角函数的定义（单位圆与终边上点）",
+    "三角函数值的符号规律"
+   ],
+   "id": "MOCK-V980-MATH-TRIG-TOPIC-A-05",
+   "no": "5",
+   "options": [
+    "A. -8/9",
+    "B. 2/3",
+    "C. 4/9",
+    "D. √17/9"
+   ],
+   "paperId": "mock-v980-math-trig-topic-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费；仅取预览可见题",
+    "name": "夜雨聆风学习网公开预览《专题4.1…（解析版）》前10页",
+    "url": "https://www.yeyulingfeng.com/wendang/91446364.html"
+   },
+   "stem": "（2023下·贵州遵义·高二校考阶段练习）已知 sinα-cosα=1/3，则 sinαcosα=（ ）",
+   "subject": "数学",
+   "tags": [
+    "同角三角函数基本关系",
+    "和积转换",
+    "平方关系"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "该区间内 sinα>0、cosα<0，故 sinα-cosα>0；平方=1-2sinαcosα=4/3，取正得 2√3/3。",
+   "answer": "A",
+   "checkpointTags": [
+    "同角三角函数的基本关系",
+    "三角函数的定义（单位圆与终边上点）",
+    "三角函数值的符号规律"
+   ],
+   "id": "MOCK-V980-MATH-TRIG-TOPIC-A-06",
+   "no": "6",
+   "options": [
+    "A. 2√3/3",
+    "B. -2√3/3",
+    "C. -√6/3",
+    "D. 4/3"
+   ],
+   "paperId": "mock-v980-math-trig-topic-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费；仅取预览可见题",
+    "name": "夜雨聆风学习网公开预览《专题4.1…（解析版）》前10页",
+    "url": "https://www.yeyulingfeng.com/wendang/91446364.html"
+   },
+   "stem": "（2023·全国·高一专题练习）已知 sinαcosα=-1/6，π/4<α<3π/4，则 sinα-cosα 的值等于（ ）",
+   "subject": "数学",
+   "tags": [
+    "同角三角函数基本关系",
+    "和积转换",
+    "符号判断"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "平方得 sinαcosα=12/25>0，结合范围得 sinα、cosα 均为正；(sinα+cosα)²=49/25，sinα+cosα=7/5，故原式=(12/25)/(7/5)=12/35。",
+   "answer": "D",
+   "checkpointTags": [
+    "同角三角函数的基本关系",
+    "三角函数的定义（单位圆与终边上点）",
+    "三角函数值的符号规律"
+   ],
+   "id": "MOCK-V980-MATH-TRIG-TOPIC-A-07",
+   "no": "7",
+   "options": [
+    "A. -12/5",
+    "B. 12/5",
+    "C. -12/35",
+    "D. 12/35"
+   ],
+   "paperId": "mock-v980-math-trig-topic-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费；仅取预览可见题",
+    "name": "夜雨聆风学习网公开预览《专题4.1…（解析版）》前10页",
+    "url": "https://www.yeyulingfeng.com/wendang/91446364.html"
+   },
+   "stem": "（2023·山西·校联考模拟预测）已知 sinα-cosα=1/5，α∈(-π/2,π/2)，则 sinαcosα/(sinα+cosα)=（ ）",
+   "subject": "数学",
+   "tags": [
+    "同角三角函数基本关系",
+    "和积转换",
+    "符号判断"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "sinαcosα=(x²-1)/2；sin³α+cos³α=x(1-sinαcosα)=(3x-x³)/2，故系数依次为 a₃=-1/2、a₂=0、a₁=3/2、a₀=0，和为1。",
+   "answer": "C",
+   "checkpointTags": [
+    "同角三角函数的基本关系",
+    "三角函数的定义（单位圆与终边上点）",
+    "三角函数值的符号规律"
+   ],
+   "id": "MOCK-V980-MATH-TRIG-TOPIC-A-08",
+   "no": "8",
+   "options": [
+    "A. -1",
+    "B. 1/2",
+    "C. 1",
+    "D. √2"
+   ],
+   "paperId": "mock-v980-math-trig-topic-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费；仅取预览可见题",
+    "name": "夜雨聆风学习网公开预览《专题4.1…（解析版）》前10页",
+    "url": "https://www.yeyulingfeng.com/wendang/91446364.html"
+   },
+   "stem": "（2023·上海宝山·统考一模）设 sinα+cosα=x，且 sin³α+cos³α=a₃x³+a₂x²+a₁x+a₀，则 a₀+a₁+a₂+a₃=（ ）",
+   "subject": "数学",
+   "tags": [
+    "同角三角函数基本关系",
+    "和积转换",
+    "立方和公式"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "α+5π/6=π-(π/6-α)，故 cos(α+5π/6)=-cos(π/6-α)=√2/4。",
+   "answer": "A",
+   "checkpointTags": [
+    "诱导公式的体系（奇变偶不变，符号看象限）",
+    "用诱导公式化简求值",
+    "诱导公式与同角关系的综合"
+   ],
+   "id": "MOCK-V980-MATH-TRIG-TOPIC-A-09",
+   "no": "9",
+   "options": [
+    "A. √2/4",
+    "B. -√2/4",
+    "C. -√14/4",
+    "D. √14/4"
+   ],
+   "paperId": "mock-v980-math-trig-topic-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费；仅取预览可见题",
+    "name": "夜雨聆风学习网公开预览《专题4.1…（解析版）》前10页",
+    "url": "https://www.yeyulingfeng.com/wendang/91446364.html"
+   },
+   "stem": "（2023上·河北石家庄·高三校考阶段练习）已知 α∈(π/2,π)，若 cos(π/6-α)=-√2/4，则 cos(α+5π/6) 的值为（ ）",
+   "subject": "数学",
+   "tags": [
+    "诱导公式",
+    "整体代换",
+    "给值求值"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "π/3-α=π/2-(π/6+α)，故 cos(π/3-α)=sin(π/6+α)=1/3。",
+   "answer": "D",
+   "checkpointTags": [
+    "诱导公式的体系（奇变偶不变，符号看象限）",
+    "用诱导公式化简求值",
+    "诱导公式与同角关系的综合"
+   ],
+   "id": "MOCK-V980-MATH-TRIG-TOPIC-A-10",
+   "no": "10",
+   "options": [
+    "A. -2√2/3",
+    "B. -1/3",
+    "C. 2√2/3",
+    "D. 1/3"
+   ],
+   "paperId": "mock-v980-math-trig-topic-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费；仅取预览可见题",
+    "name": "夜雨聆风学习网公开预览《专题4.1…（解析版）》前10页",
+    "url": "https://www.yeyulingfeng.com/wendang/91446364.html"
+   },
+   "stem": "（2023上·全国·高一期末）已知 sin(π/6+α)=1/3，且 α∈(π/3,π)，则 cos(π/3-α) 的值为（ ）",
+   "subject": "数学",
+   "tags": [
+    "诱导公式",
+    "整体代换",
+    "互余角"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "sinα=1/3；sin(α-2021π)=sin(α-π)=-sinα=-1/3。",
+   "answer": "D",
+   "checkpointTags": [
+    "诱导公式的体系（奇变偶不变，符号看象限）",
+    "用诱导公式化简求值",
+    "诱导公式与同角关系的综合"
+   ],
+   "id": "MOCK-V980-MATH-TRIG-TOPIC-A-11",
+   "no": "11",
+   "options": [
+    "A. 2√2/3",
+    "B. -2√2/3",
+    "C. 1/3",
+    "D. -1/3"
+   ],
+   "paperId": "mock-v980-math-trig-topic-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费；仅取预览可见题",
+    "name": "夜雨聆风学习网公开预览《专题4.1…（解析版）》前10页",
+    "url": "https://www.yeyulingfeng.com/wendang/91446364.html"
+   },
+   "stem": "（2023上·高一课时练习）已知 sin(π-α)=1/3，则 sin(α-2021π) 的值为（ ）",
+   "subject": "数学",
+   "tags": [
+    "诱导公式",
+    "周期性"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "令 t=π/6+α，则 cos(5π/6-α)=cos(π-t)=-cost，sin(5π/3+α)=sin(3π/2+t)=-cost，两者相减为0。原解析中途误写 sin t=1/3，应为 cos t=1/3，不影响结果。",
+   "answer": "A",
+   "checkpointTags": [
+    "诱导公式的体系（奇变偶不变，符号看象限）",
+    "用诱导公式化简求值",
+    "诱导公式与同角关系的综合"
+   ],
+   "id": "MOCK-V980-MATH-TRIG-TOPIC-A-12",
+   "no": "12",
+   "options": [
+    "A. 0",
+    "B. 2/3",
+    "C. 1+2√2/3",
+    "D. 1-2√2/3"
+   ],
+   "paperId": "mock-v980-math-trig-topic-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费；仅取预览可见题",
+    "name": "夜雨聆风学习网公开预览《专题4.1…（解析版）》前10页",
+    "url": "https://www.yeyulingfeng.com/wendang/91446364.html"
+   },
+   "stem": "（2023上·江苏常州·高一校联考阶段练习）若 cos(π/6+α)=1/3，则 cos(5π/6-α)-sin(5π/3+α)=（ ）",
+   "subject": "数学",
+   "tags": [
+    "诱导公式",
+    "整体代换"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "tanα=a；原式=(-sinα-cosα)/(-sinα+cosα)=(tanα+1)/(tanα-1)=(a+1)/(a-1)。",
+   "answer": "B",
+   "checkpointTags": [
+    "诱导公式的体系（奇变偶不变，符号看象限）",
+    "用诱导公式化简求值",
+    "诱导公式与同角关系的综合"
+   ],
+   "id": "MOCK-V980-MATH-TRIG-TOPIC-A-13",
+   "no": "13",
+   "options": [
+    "A. (a-1)/(a+1)",
+    "B. (a+1)/(a-1)",
+    "C. -1",
+    "D. 1"
+   ],
+   "paperId": "mock-v980-math-trig-topic-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费；仅取预览可见题",
+    "name": "夜雨聆风学习网公开预览《专题4.1…（解析版）》前10页",
+    "url": "https://www.yeyulingfeng.com/wendang/91446364.html"
+   },
+   "stem": "（2023上·天津·高一校考阶段练习）若 tan(7π+α)=a，则 [sin(α-3π)+cos(π-α)]/[sin(-α)-cos(π+α)] 的值为（ ）",
+   "subject": "数学",
+   "tags": [
+    "诱导公式",
+    "弦切互化",
+    "同角三角函数基本关系"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "已知化为 cosx+sinx=3/5，平方得 sinxcosx=-8/25；所求=sinxcosx=-8/25。",
+   "answer": "D",
+   "checkpointTags": [
+    "诱导公式的体系（奇变偶不变，符号看象限）",
+    "用诱导公式化简求值",
+    "诱导公式与同角关系的综合"
+   ],
+   "id": "MOCK-V980-MATH-TRIG-TOPIC-A-14",
+   "no": "14",
+   "options": [
+    "A. 16/25",
+    "B. -16/25",
+    "C. 8/25",
+    "D. -8/25"
+   ],
+   "paperId": "mock-v980-math-trig-topic-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费；仅取预览可见题",
+    "name": "夜雨聆风学习网公开预览《专题4.1…（解析版）》前10页",
+    "url": "https://www.yeyulingfeng.com/wendang/91446364.html"
+   },
+   "stem": "（2023上·江苏无锡·高一校考阶段练习）已知 cos(-x)+sin(π-x)=3/5，则 sinx·sin(π/2+x)=（ ）",
+   "subject": "数学",
+   "tags": [
+    "诱导公式",
+    "同角三角函数基本关系",
+    "和积转换"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "平方得 sinαcosα=-3/8；原式=-sinα/(1+tanα)=-sinαcosα/(sinα+cosα)=(3/8)/(-1/2)=-3/4。",
+   "answer": "A",
+   "checkpointTags": [
+    "诱导公式的体系（奇变偶不变，符号看象限）",
+    "用诱导公式化简求值",
+    "诱导公式与同角关系的综合"
+   ],
+   "id": "MOCK-V980-MATH-TRIG-TOPIC-A-15",
+   "no": "15",
+   "options": [
+    "A. -3/4",
+    "B. 3/4",
+    "C. -3/16",
+    "D. 3/16"
+   ],
+   "paperId": "mock-v980-math-trig-topic-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费；仅取预览可见题",
+    "name": "夜雨聆风学习网公开预览《专题4.1…（解析版）》前10页",
+    "url": "https://www.yeyulingfeng.com/wendang/91446364.html"
+   },
+   "stem": "（2023上·江苏无锡·高一校联考阶段练习）已知 sinα+cosα=-1/2，则 cos(π/2+α)/[1-tan(-α)] 的值为（ ）",
+   "subject": "数学",
+   "tags": [
+    "诱导公式",
+    "弦切互化",
+    "和积转换"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "已知化为 3sin²θ=2，tan²θ=2，第二象限 tanθ=-√2；所求=-cosθ/(cosθ-sinθ)=-1/(1-tanθ)=1-√2。",
+   "answer": "D",
+   "checkpointTags": [
+    "诱导公式的体系（奇变偶不变，符号看象限）",
+    "用诱导公式化简求值",
+    "诱导公式与同角关系的综合"
+   ],
+   "id": "MOCK-V980-MATH-TRIG-TOPIC-A-16",
+   "no": "16",
+   "options": [
+    "A. -1-√2",
+    "B. 1+√2",
+    "C. √2-1",
+    "D. 1-√2"
+   ],
+   "paperId": "mock-v980-math-trig-topic-a",
+   "province": "全国",
+   "score": 3,
+   "source": {
+    "access": "公开预览，未登录未付费；仅取预览可见题",
+    "name": "夜雨聆风学习网公开预览《专题4.1…（解析版）》前10页",
+    "url": "https://www.yeyulingfeng.com/wendang/91446364.html"
+   },
+   "stem": "（2023上·甘肃白银·高一校考期末）已知 3cos(3π/2+θ)sin(π-θ)=2，且 θ 为第二象限角，则 cos(π+θ)/[sin(π/2-θ)+sin(θ-π)]=（ ）",
+   "subject": "数学",
+   "tags": [
+    "诱导公式",
+    "同角三角函数基本关系",
+    "象限符号"
+   ],
+   "type": "单选",
+   "year": 2025
+  }
+ ]
+}
