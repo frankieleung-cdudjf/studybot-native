@@ -1,0 +1,467 @@
+{
+ "answerNote": "原卷为人教版新教材物理选择性必修第三册期末模块综合测试卷（考试时间75分钟，满分100分），候选11图为试题版6页（页脚1~6，第7页缺失）+红字解析版5页（1/5~5/5）。单选1~7每题4分、多选8~10每题5分、非选择题11~15共57分（11题6分、12题9分、13题12分、14题12分、15题18分）。第15题题干所在的试题版第7页不在候选图内，仅有红字解析（答案ΔH=4cm、T₂=280K、T₃=350K），题干条件无法完整转录，按缺页规则跳过、不编造；其余14题（合计82分）全部入库，逐题独立复算与红字解析一致。原卷未标年份与省份，year按收录年2026填、province填“全国”（各题出处年份2024已保留在题干中）。",
+ "paper": {
+  "id": "mock-dy4-phys-xuanbi3",
+  "province": "全国",
+  "subject": "物理",
+  "year": 2026,
+  "duration": 75,
+  "totalScore": 100
+ },
+ "questions": [
+  {
+   "id": "MOCK-DY4-PHYS-XB3-01",
+   "no": 1,
+   "paperId": "mock-dy4-phys-xuanbi3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2026,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2024·辽宁·一模）根据热力学中的有关知识，下列说法中正确的是（　）",
+   "options": [
+    "A. 一切符合能量守恒定律的宏观过程都能发生",
+    "B. 空调的工作过程表明，热量可以自发地由低温物体向高温物体传递",
+    "C. 第二类永动机不违背能量守恒定律，当人类科技水平足够先进时，第二类永动机可以被制造出来",
+    "D. 能量耗散是从能量转化的角度反映出自然界中的宏观过程具有方向性"
+   ],
+   "answer": "D",
+   "analysis": "独立复算与红字解析一致：热运动的宏观过程具有方向性，符合能量守恒定律的宏观过程并不能都发生，A 错；空调使热量由低温物体向高温物体传递时要引起其他变化，不是自发过程，B 错；第二类永动机不违背能量守恒定律但违背热力学第二定律，不可能制造出来，C 错；能量耗散从能量转化角度反映宏观过程的方向性，D 对。",
+   "tags": [
+    "选必三",
+    "热力学第二定律",
+    "能量耗散",
+    "第二类永动机",
+    "宏观过程方向性"
+   ],
+   "checkpointTags": [
+    "热力学第二定律的克劳修斯表述",
+    "开尔文表述与第二类永动机",
+    "能量守恒定律与能源、能量耗散 *",
+    "热力学第二定律的微观意义"
+   ],
+   "source": "人教版新教材物理选择性必修第三册期末模块综合测试卷（抖音公开帖，试题版+红字解析版）第1题"
+  },
+  {
+   "id": "MOCK-DY4-PHYS-XB3-02",
+   "no": 2,
+   "paperId": "mock-dy4-phys-xuanbi3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2026,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2024·河北邢台·高二期中）王同学在显微镜下观察悬浮在水中的花粉颗粒的运动，他每隔 30 s 将花粉的位置记录在坐标纸上，依次得到 A、B、C、D、E…J 等点，把这些点连线形成如图所示的折线图（图中虚线为坐标纸网格，折线依次连接各时刻花粉颗粒的位置）。关于花粉颗粒的运动，下列说法正确的是（　）",
+   "options": [
+    "A. 该折线图是花粉颗粒的运动轨迹",
+    "B. 该折线图反映了花粉颗粒分子的无规则运动",
+    "C. 经过 I 点后 2 s，花粉颗粒可能在 D 点",
+    "D. 花粉颗粒由 B 点到 C 点的路程一定小于由 C 点到 D 点的路程"
+   ],
+   "answer": "C",
+   "analysis": "独立复算与红字解析一致：折线是花粉颗粒在不同时刻的位置连线，既不是花粉颗粒的运动轨迹，也不是分子的运动轨迹，A 错；折线无规则说明花粉颗粒运动无规则，反映的是水分子的无规则运动，B 错；花粉颗粒运动无规则，经过 I 点后 2 s 可能出现在任意位置，可能在 D 点，C 对；由 B 到 C 与由 C 到 D 所用时间相同但平均速率大小无法判断，路程大小不能确定，D 错。",
+   "tags": [
+    "选必三",
+    "布朗运动",
+    "花粉颗粒",
+    "位置连线",
+    "分子无规则运动"
+   ],
+   "checkpointTags": [
+    "布朗运动及其特点",
+    "布朗运动的微观解释",
+    "扩散与布朗运动辨析",
+    "分子动理论的基本内容"
+   ],
+   "source": "人教版新教材物理选择性必修第三册期末模块综合测试卷（抖音公开帖，试题版+红字解析版）第2题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 300\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><line x1=\"40\" y1=\"30\" x2=\"40\" y2=\"270\" stroke=\"#999\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><line x1=\"75\" y1=\"30\" x2=\"75\" y2=\"270\" stroke=\"#999\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><line x1=\"110\" y1=\"30\" x2=\"110\" y2=\"270\" stroke=\"#999\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><line x1=\"145\" y1=\"30\" x2=\"145\" y2=\"270\" stroke=\"#999\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"270\" stroke=\"#999\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><line x1=\"215\" y1=\"30\" x2=\"215\" y2=\"270\" stroke=\"#999\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><line x1=\"250\" y1=\"30\" x2=\"250\" y2=\"270\" stroke=\"#999\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><line x1=\"285\" y1=\"30\" x2=\"285\" y2=\"270\" stroke=\"#999\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><line x1=\"320\" y1=\"30\" x2=\"320\" y2=\"270\" stroke=\"#999\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><line x1=\"40\" y1=\"30\" x2=\"320\" y2=\"30\" stroke=\"#999\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><line x1=\"40\" y1=\"64\" x2=\"320\" y2=\"64\" stroke=\"#999\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><line x1=\"40\" y1=\"98\" x2=\"320\" y2=\"98\" stroke=\"#999\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><line x1=\"40\" y1=\"132\" x2=\"320\" y2=\"132\" stroke=\"#999\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><line x1=\"40\" y1=\"166\" x2=\"320\" y2=\"166\" stroke=\"#999\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><line x1=\"40\" y1=\"200\" x2=\"320\" y2=\"200\" stroke=\"#999\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><line x1=\"40\" y1=\"234\" x2=\"320\" y2=\"234\" stroke=\"#999\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><line x1=\"40\" y1=\"268\" x2=\"320\" y2=\"268\" stroke=\"#999\" stroke-dasharray=\"4 4\" stroke-width=\"1\"/><path d=\"M70 250 L95 150 L120 195 L300 165 L255 250 L165 155 L235 95 L150 250 L140 110 L240 65\" stroke=\"#b03060\"/><circle cx=\"70\" cy=\"250\" r=\"3.5\" fill=\"#2a7\" stroke=\"none\"/><text x=\"82\" y=\"254\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"95\" cy=\"150\" r=\"3.5\" fill=\"#2a7\" stroke=\"none\"/><text x=\"107\" y=\"154\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"120\" cy=\"195\" r=\"3.5\" fill=\"#2a7\" stroke=\"none\"/><text x=\"132\" y=\"199\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><circle cx=\"300\" cy=\"165\" r=\"3.5\" fill=\"#2a7\" stroke=\"none\"/><text x=\"312\" y=\"169\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><circle cx=\"255\" cy=\"250\" r=\"3.5\" fill=\"#2a7\" stroke=\"none\"/><text x=\"267\" y=\"254\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><circle cx=\"165\" cy=\"155\" r=\"3.5\" fill=\"#2a7\" stroke=\"none\"/><text x=\"177\" y=\"159\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">F</text><circle cx=\"235\" cy=\"95\" r=\"3.5\" fill=\"#2a7\" stroke=\"none\"/><text x=\"247\" y=\"99\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">G</text><circle cx=\"150\" cy=\"250\" r=\"3.5\" fill=\"#2a7\" stroke=\"none\"/><text x=\"162\" y=\"254\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">H</text><circle cx=\"140\" cy=\"110\" r=\"3.5\" fill=\"#2a7\" stroke=\"none\"/><text x=\"152\" y=\"114\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">I</text><circle cx=\"240\" cy=\"65\" r=\"3.5\" fill=\"#2a7\" stroke=\"none\"/><text x=\"252\" y=\"69\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">J</text></svg>"
+  },
+  {
+   "id": "MOCK-DY4-PHYS-XB3-03",
+   "no": 3,
+   "paperId": "mock-dy4-phys-xuanbi3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2026,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2024·山东菏泽·二模）以下说法中正确的是（　）\n图甲为 α 粒子散射实验装置，显微镜可置于 a、b、c、d 位置；图乙为氢原子能级图（n=1 时 E=-13.60 eV，n=2 时 -3.40 eV，n=3 时 -1.51 eV，n=4 时 -0.85 eV，n=5 时 -0.54 eV，n=∞ 时 0）；图丙为光照射锌板、锌板与验电器相连的光电效应实验；图丁为 1700 K 与 1300 K 两种温度下黑体辐射强度随波长 λ 的分布曲线。",
+   "options": [
+    "A. 甲图是 α 粒子散射实验示意图，当显微镜在 a、b、c、d 中的 d 位置时荧光屏上接收到的 α 粒子数最多",
+    "B. 乙图是氢原子的能级示意图，氢原子从 n=2 能级跃迁到 n=4 能级时放出了一定能量的光子",
+    "C. 丙图是光电效应实验示意图，当光照射锌板时，验电器的指针发生了偏转，验电器的金属杆带正电荷",
+    "D. 爱因斯坦在研究黑体辐射的基础上，提出了量子理论，丁图是描绘两种温度下黑体辐射强度与波长的关系图"
+   ],
+   "answer": "C",
+   "analysis": "独立复算与红字解析一致：α 粒子绝大多数沿原方向运动，显微镜在 a 位置时接收到的 α 粒子数最多、d 位置最少，A 错；氢原子从 n=2 跃迁到 n=4 是吸收光子，B 错；光照射锌板发生光电效应，锌板失去电子带正电，验电器金属杆带正电荷、指针偏转，C 对；普朗克在研究黑体辐射的基础上提出量子理论（能量子假说），不是爱因斯坦，D 错。",
+   "tags": [
+    "选必三",
+    "α粒子散射",
+    "氢原子能级",
+    "光电效应",
+    "黑体辐射"
+   ],
+   "checkpointTags": [
+    "α 粒子散射实验",
+    "氢原子的能级",
+    "光电效应现象与实验规律",
+    "黑体与黑体辐射"
+   ],
+   "source": "人教版新教材物理选择性必修第三册期末模块综合测试卷（抖音公开帖，试题版+红字解析版）第3题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 780 245\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><circle cx=\"95\" cy=\"105\" r=\"62\"/><rect x=\"48\" y=\"88\" width=\"34\" height=\"34\"/><path d=\"M82 105 L118 105 M110 100 L118 105 L110 110\" /><line x1=\"122\" y1=\"78\" x2=\"122\" y2=\"132\" /><rect x=\"132\" y=\"96\" width=\"34\" height=\"16\"/><text x=\"178\" y=\"110\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">a</text><rect x=\"124\" y=\"160\" width=\"32\" height=\"14\" stroke-dasharray=\"4 3\"/><text x=\"116\" y=\"184\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">b</text><rect x=\"79\" y=\"177\" width=\"32\" height=\"14\" stroke-dasharray=\"4 3\"/><text x=\"71\" y=\"201\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">c</text><rect x=\"22\" y=\"160\" width=\"32\" height=\"14\" stroke-dasharray=\"4 3\"/><text x=\"14\" y=\"184\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">d</text><text x=\"30\" y=\"42\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">放射源</text><text x=\"80\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">金箔</text><text x=\"130\" y=\"36\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">荧光屏</text><text x=\"178\" y=\"60\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">显微镜</text><text x=\"95\" y=\"228\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">甲</text><text x=\"225\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">n</text><text x=\"330\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E/eV</text><line x1=\"245\" y1=\"55\" x2=\"315\" y2=\"55\" stroke-dasharray=\"5 4\"/><text x=\"228\" y=\"60\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">∞</text><text x=\"345\" y=\"60\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">0</text><line x1=\"245\" y1=\"78\" x2=\"315\" y2=\"78\" /><text x=\"228\" y=\"83\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">5</text><text x=\"345\" y=\"83\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">-0.54</text><line x1=\"245\" y1=\"95\" x2=\"315\" y2=\"95\" /><text x=\"228\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">4</text><text x=\"345\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">-0.85</text><line x1=\"245\" y1=\"118\" x2=\"315\" y2=\"118\" /><text x=\"228\" y=\"123\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">3</text><text x=\"345\" y=\"123\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">-1.51</text><line x1=\"245\" y1=\"150\" x2=\"315\" y2=\"150\" /><text x=\"228\" y=\"155\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">2</text><text x=\"345\" y=\"155\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">-3.40</text><line x1=\"245\" y1=\"205\" x2=\"315\" y2=\"205\" /><text x=\"228\" y=\"210\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1</text><text x=\"345\" y=\"210\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">-13.60</text><text x=\"290\" y=\"228\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">乙</text><circle cx=\"430\" cy=\"105\" r=\"34\"/><line x1=\"430\" y1=\"78\" x2=\"418\" y2=\"128\"/><line x1=\"430\" y1=\"78\" x2=\"442\" y2=\"128\"/><line x1=\"430\" y1=\"139\" x2=\"430\" y2=\"175\" /><line x1=\"405\" y1=\"185\" x2=\"455\" y2=\"185\" /><line x1=\"430\" y1=\"175\" x2=\"408\" y2=\"185\" /><line x1=\"430\" y1=\"175\" x2=\"452\" y2=\"185\" /><rect x=\"500\" y=\"60\" width=\"12\" height=\"95\"/><line x1=\"506\" y1=\"155\" x2=\"506\" y2=\"185\" /><line x1=\"488\" y1=\"185\" x2=\"524\" y2=\"185\" /><path d=\"M464 95 Q485 80 500 95\" /><path d=\"M560 75 L520 75 M528 71 L520 75 L528 79\" stroke=\"#b03060\"/><path d=\"M560 95 L520 95 M528 91 L520 95 L528 99\" stroke=\"#b03060\"/><path d=\"M560 115 L520 115 M528 111 L520 115 L528 119\" stroke=\"#b03060\"/><path d=\"M560 135 L520 135 M528 131 L520 135 L528 139\" stroke=\"#b03060\"/><rect x=\"566\" y=\"58\" width=\"14\" height=\"100\" fill=\"#e8c832\"/><text x=\"495\" y=\"228\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">丙</text><line x1=\"620\" y1=\"190\" x2=\"620\" y2=\"60\" /><path d=\"M616 70 L620 60 L624 70\" /><line x1=\"620\" y1=\"190\" x2=\"750\" y2=\"190\" /><path d=\"M740 186 L750 190 L740 194\" /><text x=\"608\" y=\"206\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"634\" y=\"64\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">辐射强度</text><text x=\"744\" y=\"212\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">λ</text><path d=\"M635 190 Q665 90 685 82 Q705 90 735 188\" /><path d=\"M635 190 Q668 140 688 136 Q708 142 738 189\" /><line x1=\"686\" y1=\"82\" x2=\"686\" y2=\"190\" stroke-dasharray=\"4 4\" stroke=\"#28c\"/><text x=\"722\" y=\"92\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1700K</text><text x=\"724\" y=\"140\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1300K</text><text x=\"685\" y=\"228\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">丁</text></svg>"
+  },
+  {
+   "id": "MOCK-DY4-PHYS-XB3-04",
+   "no": 4,
+   "paperId": "mock-dy4-phys-xuanbi3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2026,
+   "type": "单选",
+   "score": 4,
+   "stem": "对四幅图中现象的分析，下列说法正确的是（　）\n图甲为水黾停在水面上；图乙为金属框上系有棉线圈 PQ、肥皂膜布满框内（阴影部分）；图丙为液晶显示器；图丁为酱油滴在左右两种材料表面，左滴铺展、右滴近似呈球形。",
+   "options": [
+    "A. 图甲中水黾停在水面而不沉，是浮力作用的结果",
+    "B. 图乙中将棉线圈中肥皂膜刺破后，由于棉线的张力，棉线圈会变成圆形",
+    "C. 图丙液晶显示器是利用液晶光学性质具有各向同性的特点制成的",
+    "D. 图丁中的酱油与左边材料浸润，与右边材料不浸润"
+   ],
+   "answer": "D",
+   "analysis": "独立复算与红字解析一致：水黾停在水面不沉是液体表面张力作用的结果，A 错；刺破棉线圈中肥皂膜后，剩余肥皂膜的表面张力使棉线圈扩成圆形，不是棉线自身的张力，B 错；液晶显示器利用液晶光学性质具有各向异性的特点，C 错；酱油在左边材料表面铺展为浸润，在右边材料表面呈球形为不浸润，D 对。",
+   "tags": [
+    "选必三",
+    "表面张力",
+    "液晶",
+    "浸润与不浸润",
+    "各向异性"
+   ],
+   "checkpointTags": [
+    "液体的表面张力",
+    "液晶及其应用",
+    "浸润与不浸润",
+    "单晶体、多晶体与各向异性"
+   ],
+   "source": "人教版新教材物理选择性必修第三册期末模块综合测试卷（抖音公开帖，试题版+红字解析版）第4题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 780 220\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><path d=\"M15 130 Q60 118 105 130 Q150 142 195 130\" stroke=\"#28c\"/><ellipse cx=\"105\" cy=\"105\" rx=\"26\" ry=\"10\" transform=\"rotate(-18 105 105)\"/><path d=\"M105 105 L35 80\" /><path d=\"M105 105 L55 140\" /><path d=\"M105 105 L160 75\" /><path d=\"M105 105 L180 135\" /><path d=\"M105 105 L80 60\" /><path d=\"M105 105 L140 145\" /><text x=\"105\" y=\"175\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">甲（水黾停在水面）</text><path d=\"M275 45 Q330 105 275 175 Q240 105 275 45 Z\" fill=\"#ddd\" fill-opacity=\"0.6\"/><path d=\"M275 45 L275 175\" /><path d=\"M252 70 Q275 105 252 145\" /><text x=\"248\" y=\"62\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P</text><text x=\"240\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"248\" y=\"182\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Q</text><text x=\"322\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"285\" y=\"205\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">乙（棉线圈与肥皂膜）</text><rect x=\"390\" y=\"45\" width=\"150\" height=\"95\"/><path d=\"M400 125 Q450 95 500 118 Q520 105 532 112\" stroke=\"#28c\"/><line x1=\"465\" y1=\"140\" x2=\"465\" y2=\"162\" /><line x1=\"430\" y1=\"168\" x2=\"500\" y2=\"168\" /><text x=\"465\" y=\"195\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">丙（液晶显示器）</text><rect x=\"580\" y=\"95\" width=\"80\" height=\"60\"/><rect x=\"675\" y=\"95\" width=\"80\" height=\"60\"/><ellipse cx=\"620\" cy=\"93\" rx=\"22\" ry=\"6\" fill=\"#888\"/><circle cx=\"715\" cy=\"84\" r=\"11\" fill=\"#888\"/><text x=\"620\" y=\"178\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">左：铺展</text><text x=\"715\" y=\"178\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">右：近球形</text><text x=\"668\" y=\"205\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">丁（酱油滴）</text></svg>"
+  },
+  {
+   "id": "MOCK-DY4-PHYS-XB3-05",
+   "no": 5,
+   "paperId": "mock-dy4-phys-xuanbi3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2026,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2024·江苏宿迁·高二月考）关于下列各图，说法正确的是（　）\n图甲：薄板上的蜂蜡融化成圆形区域；图乙：分子间的作用力 F 与距离 r 的关系图，r=r₀ 时分子力为零；图丙：气体分子速率分布图，纵轴为各速率区间的分子数占总分子数的百分比，T₁ 曲线峰值较高且峰值速率较小，T₂ 曲线峰值较低且峰值速率较大；图丁：液体分子撞击布朗微粒的示意图。",
+   "options": [
+    "A. 图甲中实验现象说明薄板材料是非晶体",
+    "B. 图乙当分子间距离为 r₀ 时，分子力为零，分子势能最小",
+    "C. 图丙中，T₁ 对应曲线为同一气体温度较高时的速率分布图",
+    "D. 图丁中，微粒越大单位时间内受到液体分子撞击次数越多，布朗运动越明显"
+   ],
+   "answer": "B",
+   "analysis": "独立复算与红字解析一致：蜂蜡融化成圆形说明薄板材料在导热性上各向同性，材料可能是非晶体也可能是多晶体，A 错；r=r₀ 时分子力为零、分子势能最小，B 对；温度越高峰值速率越大、峰值越低，T₂ 对应曲线为温度较高时的速率分布图，C 错；微粒越小，单位时间内受液体分子撞击次数越少、不平衡性越明显，布朗运动越明显，D 错。",
+   "tags": [
+    "选必三",
+    "晶体与非晶体",
+    "分子力与分子势能",
+    "速率分布",
+    "布朗运动"
+   ],
+   "checkpointTags": [
+    "晶体与非晶体的区别",
+    "平衡位置 r₀ 与分子力的表现",
+    "分子势能及其变化",
+    "速率分布规律：中间多、两头少"
+   ],
+   "source": "人教版新教材物理选择性必修第三册期末模块综合测试卷（抖音公开帖，试题版+红字解析版）第5题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 790 225\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><rect x=\"30\" y=\"40\" width=\"150\" height=\"110\" fill=\"#aab\" stroke=\"none\"/><circle cx=\"105\" cy=\"95\" r=\"38\" fill=\"white\"/><text x=\"105\" y=\"178\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">薄板上的蜂蜡融化成圆形区域</text><text x=\"105\" y=\"202\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">甲</text><line x1=\"250\" y1=\"105\" x2=\"250\" y2=\"25\" /><path d=\"M246 35 L250 25 L254 35\" /><line x1=\"250\" y1=\"105\" x2=\"380\" y2=\"105\" /><path d=\"M370 101 L380 105 L370 109\" /><text x=\"238\" y=\"121\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"264\" y=\"29\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">F</text><text x=\"374\" y=\"127\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">r</text><text x=\"232\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">斥力</text><text x=\"232\" y=\"142\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">引力</text><path d=\"M262 38 Q285 95 305 105 Q345 122 375 108\" /><path d=\"M262 40 Q300 105 375 104\" stroke-dasharray=\"4 4\" stroke=\"#999\"/><path d=\"M262 168 Q300 112 375 106\" stroke-dasharray=\"4 4\" stroke=\"#999\"/><line x1=\"292\" y1=\"105\" x2=\"292\" y2=\"118\" stroke-dasharray=\"3 3\"/><text x=\"292\" y=\"136\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">r₀</text><text x=\"315\" y=\"178\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">分子间的作用力与距离的关系</text><text x=\"315\" y=\"202\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">乙</text><line x1=\"445\" y1=\"165\" x2=\"445\" y2=\"40\" /><path d=\"M441 50 L445 40 L449 50\" /><line x1=\"445\" y1=\"165\" x2=\"585\" y2=\"165\" /><path d=\"M575 161 L585 165 L575 169\" /><text x=\"433\" y=\"181\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"459\" y=\"44\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\"></text><text x=\"579\" y=\"187\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">分子的速率</text><text x=\"515\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">各速率区间的分子数</text><text x=\"515\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">占总分子数的百分比</text><path d=\"M450 165 Q490 60 520 62 Q555 70 580 163\" /><path d=\"M450 165 Q500 78 535 82 Q568 92 585 163\" /><text x=\"522\" y=\"58\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">T₁</text><text x=\"548\" y=\"88\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">T₂</text><text x=\"515\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">气体分子速率分布</text><text x=\"515\" y=\"214\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">丙</text><circle cx=\"685\" cy=\"105\" r=\"36\" fill=\"#e8c890\"/><text x=\"685\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">布朗</text><text x=\"685\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">微粒</text><circle cx=\"743\" cy=\"105\" r=\"5\" fill=\"#bbb\"/><path d=\"M743 105 L724 126\" /><circle cx=\"739\" cy=\"127\" r=\"5\" fill=\"#bbb\"/><path d=\"M739 127 L713 139\" /><circle cx=\"726\" cy=\"146\" r=\"5\" fill=\"#bbb\"/><path d=\"M726 146 L697 147\" /><circle cx=\"707\" cy=\"159\" r=\"5\" fill=\"#bbb\"/><path d=\"M707 159 L680 149\" /><circle cx=\"685\" cy=\"163\" r=\"5\" fill=\"#bbb\"/><path d=\"M685 163 L664 144\" /><circle cx=\"663\" cy=\"159\" r=\"5\" fill=\"#bbb\"/><path d=\"M663 159 L651 133\" /><circle cx=\"644\" cy=\"146\" r=\"5\" fill=\"#bbb\"/><path d=\"M644 146 L643 117\" /><circle cx=\"631\" cy=\"127\" r=\"5\" fill=\"#bbb\"/><path d=\"M631 127 L641 100\" /><circle cx=\"627\" cy=\"105\" r=\"5\" fill=\"#bbb\"/><path d=\"M627 105 L646 84\" /><circle cx=\"631\" cy=\"83\" r=\"5\" fill=\"#bbb\"/><path d=\"M631 83 L657 71\" /><circle cx=\"644\" cy=\"64\" r=\"5\" fill=\"#bbb\"/><path d=\"M644 64 L673 63\" /><circle cx=\"663\" cy=\"51\" r=\"5\" fill=\"#bbb\"/><path d=\"M663 51 L690 61\" /><circle cx=\"685\" cy=\"47\" r=\"5\" fill=\"#bbb\"/><path d=\"M685 47 L706 66\" /><circle cx=\"707\" cy=\"51\" r=\"5\" fill=\"#bbb\"/><path d=\"M707 51 L719 77\" /><circle cx=\"726\" cy=\"64\" r=\"5\" fill=\"#bbb\"/><path d=\"M726 64 L727 93\" /><circle cx=\"739\" cy=\"83\" r=\"5\" fill=\"#bbb\"/><path d=\"M739 83 L729 110\" /><text x=\"758\" y=\"55\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">液体</text><text x=\"758\" y=\"73\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">分子</text><text x=\"685\" y=\"202\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">丁</text></svg>"
+  },
+  {
+   "id": "MOCK-DY4-PHYS-XB3-06",
+   "no": 6,
+   "paperId": "mock-dy4-phys-xuanbi3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2026,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2024·浙江·一模）如图所示，甲图是光电管中光电流与电压关系图像（a 光曲线与横轴交点在 b 光左侧，即 a 光遏止电压较大；b 光饱和光电流较大），乙图是放射性元素氡的质量和初始时质量比值 m/m₀ 与时间 t 的关系图像（t=3.8 d 时比值为 1/2，7.6 d 时 1/4，11.4 d 时 1/8），丙图是原子核的比结合能与质量数 A 之间的关系图像（²₁H 比结合能约 1 MeV，⁴₂He 约 7 MeV），丁图是 c、d 两种金属遏止电压 U_c 与入射光频率 ν 之间的关系图像（同一频率下 c 的遏止电压较大，c 的截止频率较小）。下列判断正确的是（　）",
+   "options": [
+    "A. 甲图，a 光的光子能量小于 b 光的光子能量",
+    "B. 乙图，每过 3.8 天反应堆的质量就减少一半",
+    "C. 丙图，⁴₂He 核子平均质量比 ²₁H 核子平均质量小约 1×10⁻²⁹ kg",
+    "D. 丁图，用 a 光照射 c、d 金属，若 c 能发生光电效应，则 d 也一定可以"
+   ],
+   "answer": "C",
+   "analysis": "独立复算与红字解析一致：甲图中 a 光电子遏止电压大，最大初动能大，由光电效应方程知 a 光光子能量大，A 错；衰变产生的新核仍属于反应堆的一部分，反应堆质量没有减半，B 错；⁴₂He 比结合能比 ²₁H 高约 6 MeV，核子平均质量小约 Δm=ΔE/c²=6×1.6×10⁻¹⁹×10⁶/(3×10⁸)² kg=1×10⁻²⁹ kg，C 对；丁图中同一频率下 c 遏止电压大，由 W₀=hν-eU_c 知 c 的逸出功小，c 能发生光电效应时 d 不一定可以，D 错。",
+   "tags": [
+    "选必三",
+    "光电效应图像",
+    "半衰期",
+    "比结合能",
+    "遏止电压与频率"
+   ],
+   "checkpointTags": [
+    "光电效应图像问题",
+    "半衰期",
+    "比结合能与比结合能曲线",
+    "极限频率与逸出功"
+   ],
+   "source": "人教版新教材物理选择性必修第三册期末模块综合测试卷（抖音公开帖，试题版+红字解析版）第6题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 225\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><line x1=\"55\" y1=\"165\" x2=\"55\" y2=\"45\" /><path d=\"M51 55 L55 45 L59 55\" /><line x1=\"55\" y1=\"165\" x2=\"195\" y2=\"165\" /><path d=\"M185 161 L195 165 L185 169\" /><text x=\"43\" y=\"181\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"69\" y=\"49\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">I</text><text x=\"189\" y=\"187\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">U</text><path d=\"M62 150 Q95 95 125 88 Q160 80 190 78\" /><text x=\"196\" y=\"82\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">b</text><path d=\"M80 162 Q110 108 140 102 Q165 98 190 97\" /><text x=\"196\" y=\"101\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">a</text><text x=\"125\" y=\"200\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">甲</text><line x1=\"255\" y1=\"165\" x2=\"255\" y2=\"40\" /><path d=\"M251 50 L255 40 L259 50\" /><line x1=\"255\" y1=\"165\" x2=\"405\" y2=\"165\" /><path d=\"M395 161 L405 165 L395 169\" /><text x=\"243\" y=\"181\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"269\" y=\"44\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">m/m₀</text><text x=\"399\" y=\"187\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">t/d</text><path d=\"M260 48 Q300 120 340 145 Q375 160 400 163\" /><line x1=\"255\" y1=\"48\" x2=\"255\" y2=\"48\" stroke-dasharray=\"4 4\" stroke=\"#999\"/><text x=\"238\" y=\"53\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1</text><line x1=\"255\" y1=\"105\" x2=\"300\" y2=\"105\" stroke-dasharray=\"4 4\" stroke=\"#999\"/><text x=\"238\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1/2</text><line x1=\"255\" y1=\"135\" x2=\"345\" y2=\"135\" stroke-dasharray=\"4 4\" stroke=\"#999\"/><text x=\"238\" y=\"140\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1/4</text><line x1=\"255\" y1=\"150\" x2=\"390\" y2=\"150\" stroke-dasharray=\"4 4\" stroke=\"#999\"/><text x=\"238\" y=\"155\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1/8</text><line x1=\"300\" y1=\"165\" x2=\"300\" y2=\"172\" /><text x=\"300\" y=\"188\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">3.8</text><line x1=\"345\" y1=\"165\" x2=\"345\" y2=\"172\" /><text x=\"345\" y=\"188\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">7.6</text><line x1=\"390\" y1=\"165\" x2=\"390\" y2=\"172\" /><text x=\"390\" y=\"188\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">11.4</text><text x=\"330\" y=\"212\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">乙</text><line x1=\"465\" y1=\"165\" x2=\"465\" y2=\"35\" /><path d=\"M461 45 L465 35 L469 45\" /><line x1=\"465\" y1=\"165\" x2=\"625\" y2=\"165\" /><path d=\"M615 161 L625 165 L615 169\" /><text x=\"453\" y=\"181\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"479\" y=\"39\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\"></text><text x=\"619\" y=\"187\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">质量数/A</text><text x=\"500\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">比结合能/MeV</text><path d=\"M470 150 L478 88 L488 62 L505 55 Q560 42 620 58\" /><text x=\"465.0\" y=\"183\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">0</text><text x=\"490.0\" y=\"183\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">40</text><text x=\"515.0\" y=\"183\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">80</text><text x=\"540.0\" y=\"183\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">120</text><text x=\"565.0\" y=\"183\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">160</text><text x=\"590.0\" y=\"183\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">200</text><text x=\"615.0\" y=\"183\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">240</text><text x=\"452\" y=\"169.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">0</text><line x1=\"465\" y1=\"165.0\" x2=\"625\" y2=\"165.0\" stroke=\"#ddd\" stroke-width=\"0.7\"/><text x=\"452\" y=\"155.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1</text><line x1=\"465\" y1=\"151.5\" x2=\"625\" y2=\"151.5\" stroke=\"#ddd\" stroke-width=\"0.7\"/><text x=\"452\" y=\"142.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">2</text><line x1=\"465\" y1=\"138.0\" x2=\"625\" y2=\"138.0\" stroke=\"#ddd\" stroke-width=\"0.7\"/><text x=\"452\" y=\"128.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">3</text><line x1=\"465\" y1=\"124.5\" x2=\"625\" y2=\"124.5\" stroke=\"#ddd\" stroke-width=\"0.7\"/><text x=\"452\" y=\"115.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">4</text><line x1=\"465\" y1=\"111.0\" x2=\"625\" y2=\"111.0\" stroke=\"#ddd\" stroke-width=\"0.7\"/><text x=\"452\" y=\"101.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">5</text><line x1=\"465\" y1=\"97.5\" x2=\"625\" y2=\"97.5\" stroke=\"#ddd\" stroke-width=\"0.7\"/><text x=\"452\" y=\"88.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">6</text><line x1=\"465\" y1=\"84.0\" x2=\"625\" y2=\"84.0\" stroke=\"#ddd\" stroke-width=\"0.7\"/><text x=\"452\" y=\"74.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">7</text><line x1=\"465\" y1=\"70.5\" x2=\"625\" y2=\"70.5\" stroke=\"#ddd\" stroke-width=\"0.7\"/><text x=\"452\" y=\"61.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">8</text><line x1=\"465\" y1=\"57.0\" x2=\"625\" y2=\"57.0\" stroke=\"#ddd\" stroke-width=\"0.7\"/><text x=\"452\" y=\"47.5\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">9</text><line x1=\"465\" y1=\"43.5\" x2=\"625\" y2=\"43.5\" stroke=\"#ddd\" stroke-width=\"0.7\"/><text x=\"492\" y=\"80\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">⁴₂He</text><text x=\"480\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">²₁H</text><text x=\"575\" y=\"45\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">¹⁴⁴₅₆Ba</text><text x=\"545\" y=\"212\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">丙</text><line x1=\"675\" y1=\"165\" x2=\"675\" y2=\"45\" /><path d=\"M671 55 L675 45 L679 55\" /><line x1=\"675\" y1=\"165\" x2=\"795\" y2=\"165\" /><path d=\"M785 161 L795 165 L785 169\" /><text x=\"663\" y=\"181\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"689\" y=\"49\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">U_c</text><text x=\"789\" y=\"187\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">ν</text><path d=\"M682 162 L780 62\" /><path d=\"M705 162 L788 78\" /><text x=\"788\" y=\"60\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">c</text><text x=\"792\" y=\"82\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">d</text><line x1=\"745\" y1=\"165\" x2=\"745\" y2=\"172\" /><text x=\"745\" y=\"188\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">ν₁</text><text x=\"735\" y=\"212\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">丁</text></svg>"
+  },
+  {
+   "id": "MOCK-DY4-PHYS-XB3-07",
+   "no": 7,
+   "paperId": "mock-dy4-phys-xuanbi3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2026,
+   "type": "单选",
+   "score": 4,
+   "stem": "（2024·河北张家口·模拟预测）航天服是保障航天员的生命活动和正常工作的个人密闭装备，其内密封有一定质量的气体（可视为理想气体）。某次对航天服进行性能测试过程中，航天服内气体经历了 A→B→C 三种状态，其 V-T 图像如图所示（A→B 为等温压缩，B→C 沿过原点的直线方向体积与温度同时减小），A、B、C 状态的体积比为 V_A∶V_B∶V_C=3∶2∶1。关于航天服内的气体，下列说法正确的是（　）",
+   "options": [
+    "A. A→B 过程中，单位时间内、单位面积上气体分子对航天服碰撞的次数减少",
+    "B. A→B 过程中，每个气体分子对航天服的撞击力都变大",
+    "C. A→B 过程中外界对气体做的功大于 B→C 过程中外界对气体做的功",
+    "D. A→B 过程中气体放出的热量小于 B→C 过程中气体放出的热量"
+   ],
+   "answer": "D",
+   "analysis": "独立复算与红字解析一致：A→B 温度不变、体积减小，由玻意耳定律知压强增大；温度一定时分子平均速率一定、单个分子平均撞击力一定，压强增大说明单位时间内单位面积上碰撞次数增多，A、B 错；两过程 ΔV 相同，A→B 压强由 p_A 逐渐增大到 p_B，B→C 为等压过程且压强为较大的 p_B，故 A→B 外界做功小于 B→C，C 错；A→B 内能不变，放热等于外界做功；B→C 温度降低 ΔU<0，放热大于外界做功，结合 C 项知 A→B 放热小于 B→C 放热，D 对。",
+   "tags": [
+    "选必三",
+    "航天服气体",
+    "V-T图像",
+    "气体压强微观解释",
+    "热力学第一定律"
+   ],
+   "checkpointTags": [
+    "V-T 图像与 p-T 图像",
+    "气体压强的微观解释",
+    "压强微观量的定性分析",
+    "气体实验定律与热力学第一定律综合"
+   ],
+   "source": "人教版新教材物理选择性必修第三册期末模块综合测试卷（抖音公开帖，试题版+红字解析版）第7题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 285\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"40\" /><path d=\"M66 50 L70 40 L74 50\" /><line x1=\"70\" y1=\"250\" x2=\"330\" y2=\"250\" /><path d=\"M320 246 L330 250 L320 254\" /><text x=\"58\" y=\"266\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"84\" y=\"44\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">V</text><text x=\"324\" y=\"272\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">T</text><path d=\"M70 250 L255 118\" stroke-dasharray=\"5 4\" stroke=\"#28c\"/><line x1=\"255\" y1=\"70\" x2=\"255\" y2=\"250\" stroke-dasharray=\"4 4\" stroke=\"#999\"/><path d=\"M255 70 L255 112 M250 100 L255 114 L260 100\" /><path d=\"M255 118 L150 185 M162 172 L148 186 L166 186\" /><circle cx=\"255\" cy=\"70\" r=\"4\" fill=\"#222\"/><text x=\"271\" y=\"75\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"255\" cy=\"118\" r=\"4\" fill=\"#222\"/><text x=\"271\" y=\"123\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"150\" cy=\"185\" r=\"4\" fill=\"#222\"/><text x=\"166\" y=\"190\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text></svg>"
+  },
+  {
+   "id": "MOCK-DY4-PHYS-XB3-08",
+   "no": 8,
+   "paperId": "mock-dy4-phys-xuanbi3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2026,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2024·天津和平·一模）下列对于原子及原子核结构规律的研究，正确的是（　）\n图①为放射源在匀强磁场（×）中发出的三条射线：射线 1 向左偏转、射线 2 不偏转、射线 3 向右偏转；图②为核反应堆示意图，标有镉棒、铀棒与水泥防护层；图③为 α 粒子散射示意图，多数 α 粒子沿原方向、少数大角度偏转；图④为铀 238 放出 α 粒子变为钍 234 的示意图。",
+   "options": [
+    "A. 图①中射线 2 的穿透能力最强",
+    "B. 图②中镉棒的作用是吸收中子以控制反应速度",
+    "C. 图③中的实验现象可得出原子核具有复杂的结构",
+    "D. 图④中的核反应属于原子核的人工转变"
+   ],
+   "answer": "AB",
+   "analysis": "独立复算与红字解析一致：图①中射线 2 不偏转、为电中性的 γ 射线，穿透能力最强，A 对；图②中镉棒吸收中子以控制反应速度，B 对；图③ α 粒子散射实验现象可得出原子的核式结构模型，不能得出原子核具有复杂结构，C 错；图④铀 238 放出 α 粒子变为钍 234 属于 α 衰变，不是人工转变，D 错。",
+   "tags": [
+    "选必三",
+    "三种射线",
+    "核反应堆",
+    "α粒子散射",
+    "α衰变"
+   ],
+   "checkpointTags": [
+    "天然放射性与三种射线",
+    "重核裂变",
+    "α 粒子散射实验",
+    "α 衰变与 β 衰变"
+   ],
+   "source": "人教版新教材物理选择性必修第三册期末模块综合测试卷（抖音公开帖，试题版+红字解析版）第8题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 870 255\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><text x=\"35\" y=\"45\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"35\" y=\"79\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"35\" y=\"113\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"35\" y=\"147\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"35\" y=\"181\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"69\" y=\"45\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"69\" y=\"79\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"69\" y=\"113\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"69\" y=\"147\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"69\" y=\"181\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"103\" y=\"45\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"103\" y=\"79\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"103\" y=\"113\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"103\" y=\"147\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"103\" y=\"181\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"137\" y=\"45\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"137\" y=\"79\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"137\" y=\"113\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"137\" y=\"147\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"137\" y=\"181\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"171\" y=\"45\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"171\" y=\"79\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"171\" y=\"113\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"171\" y=\"147\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"171\" y=\"181\" font-size=\"16\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><rect x=\"70\" y=\"185\" width=\"80\" height=\"22\" fill=\"#999\"/><path d=\"M110 185 Q70 120 55 55 M62 66 L54 52 L72 58\" /><text x=\"48\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1</text><path d=\"M110 185 L110 50 M104 62 L110 48 L116 62\" /><text x=\"122\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">2</text><path d=\"M110 185 Q160 160 185 130 M172 128 L187 128 L180 142\" /><text x=\"196\" y=\"132\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">3</text><text x=\"110\" y=\"238\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">①</text><rect x=\"255\" y=\"80\" width=\"110\" height=\"110\"/><line x1=\"275\" y1=\"80\" x2=\"275\" y2=\"190\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"255\" y1=\"105\" x2=\"365\" y2=\"105\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"299\" y1=\"80\" x2=\"299\" y2=\"190\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"255\" y1=\"129\" x2=\"365\" y2=\"129\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"323\" y1=\"80\" x2=\"323\" y2=\"190\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"255\" y1=\"153\" x2=\"365\" y2=\"153\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"347\" y1=\"80\" x2=\"347\" y2=\"190\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"255\" y1=\"177\" x2=\"365\" y2=\"177\" stroke=\"#999\" stroke-width=\"1\"/><line x1=\"290\" y1=\"40\" x2=\"290\" y2=\"110\" stroke-width=\"3\"/><line x1=\"320\" y1=\"40\" x2=\"320\" y2=\"110\" stroke-width=\"3\"/><line x1=\"350\" y1=\"40\" x2=\"350\" y2=\"110\" stroke-width=\"3\"/><text x=\"375\" y=\"45\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">镉棒</text><path d=\"M360 48 L345 70\" /><line x1=\"225\" y1=\"120\" x2=\"300\" y2=\"120\" stroke-width=\"3\"/><line x1=\"225\" y1=\"155\" x2=\"300\" y2=\"155\" stroke-width=\"3\"/><text x=\"255\" y=\"215\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">铀棒</text><text x=\"400\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">水泥防护层</text><text x=\"310\" y=\"238\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">②</text><circle cx=\"540\" cy=\"120\" r=\"13\" fill=\"#888\"/><path d=\"M455 60 Q520 60 545 32 Q570 20.800000000000004 600 15.199999999999996 M588 10.199999999999996 L602 15.199999999999996 L590 21.199999999999996\" /><path d=\"M455 90 Q520 90 545 78 Q570 73.2 600 70.8 M588 65.8 L602 70.8 L590 76.8\" /><path d=\"M455 115 Q520 115 545 119 Q570 120.6 600 121.4 M588 116.4 L602 121.4 L590 127.4\" /><path d=\"M455 150 Q520 150 545 176 Q570 186.4 600 191.6 M588 186.6 L602 191.6 L590 197.6\" /><path d=\"M455 180 Q520 180 545 220 Q570 236.0 600 244.0 M588 239.0 L602 244.0 L590 250.0\" /><text x=\"612\" y=\"78\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">α粒子</text><text x=\"530\" y=\"238\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">③</text><circle cx=\"685\" cy=\"115\" r=\"34\" fill=\"#e8a0a0\"/><text x=\"685\" y=\"70\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">铀238</text><path d=\"M728 115 L762 115 M752 109 L764 115 L752 121\" /><circle cx=\"800\" cy=\"140\" r=\"28\" fill=\"#e8a0a0\"/><text x=\"845\" y=\"145\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">钍234</text><circle cx=\"792\" cy=\"82\" r=\"10\" fill=\"#a0c8e8\"/><text x=\"828\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">α粒子</text><text x=\"760\" y=\"238\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">④</text></svg>"
+  },
+  {
+   "id": "MOCK-DY4-PHYS-XB3-09",
+   "no": 9,
+   "paperId": "mock-dy4-phys-xuanbi3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2026,
+   "type": "多选",
+   "score": 5,
+   "stem": "（23-24 高三下·山东济宁·阶段练习）一定质量的理想气体从状态 a 开始，第一次经绝热过程到状态 b；第二次先经等压过程到状态 c，再经等容过程到状态 b。p-V 图像如图所示（a、c 压强相同且 c 体积较大，c、b 体积相同且 b 压强较小，a→b 为绝热曲线）。则（　）",
+   "options": [
+    "A. a→b 过程为等温变化过程",
+    "B. a→c→b 过程比 a→b 过程气体对外界所做的功多",
+    "C. a→c 过程，气体从外界所吸收的热量比气体对外所做的功多",
+    "D. 气体在状态 a 时比在状态 c 时单位时间内撞击在单位面积上的分子数少"
+   ],
+   "answer": "BC",
+   "analysis": "独立复算与红字解析一致：a→b 为绝热过程 Q=0，气体膨胀对外做功 W<0，由 ΔU=W+Q 得 ΔU<0，内能减小、温度降低，不是等温过程，A 错；p-V 图像与横轴围成的面积表示气体做功多少，a→c→b 过程面积较大，对外做功多，B 对；a→c 等压膨胀对外做功，温度升高、内能增大，由 ΔU=W+Q 且 ΔU>0 知吸热大于对外做的功，C 对；a、c 压强相等，c 体积大、温度高，分子平均动能大、撞击器壁动量变化量大，由压强微观解释知状态 a 时单位时间内撞击单位面积的分子数比状态 c 时多，D 错。",
+   "tags": [
+    "选必三",
+    "绝热过程",
+    "p-V图像面积",
+    "等压膨胀",
+    "压强微观解释"
+   ],
+   "checkpointTags": [
+    "热力学第一定律与符号规则",
+    "p-V 图像中功的计算",
+    "气体等值过程与第一定律",
+    "压强微观量的定性分析"
+   ],
+   "source": "人教版新教材物理选择性必修第三册期末模块综合测试卷（抖音公开帖，试题版+红字解析版）第9题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 285\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"40\" /><path d=\"M66 50 L70 40 L74 50\" /><line x1=\"70\" y1=\"250\" x2=\"330\" y2=\"250\" /><path d=\"M320 246 L330 250 L320 254\" /><text x=\"58\" y=\"266\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"84\" y=\"44\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">p</text><text x=\"324\" y=\"272\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">V</text><path d=\"M120 70 L235 70 M218 64 L236 70 L218 76\" /><path d=\"M235 70 L235 205 M229 190 L235 206 L241 190\" /><path d=\"M120 70 Q125 180 235 205 M150 168 L138 182 L156 184\" /><text x=\"112\" y=\"62\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">a</text><text x=\"248\" y=\"66\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">c</text><text x=\"248\" y=\"212\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">b</text></svg>"
+  },
+  {
+   "id": "MOCK-DY4-PHYS-XB3-10",
+   "no": 10,
+   "paperId": "mock-dy4-phys-xuanbi3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2026,
+   "type": "多选",
+   "score": 5,
+   "stem": "（2024·浙江·二模）如图所示，一群处于第 4 能级的氢原子，向低能级跃迁时能发出不同频率的光，其中只有 3 种不同频率的光 a、b、c 照射到图甲电路阴极 K 的金属上能够发生光电效应，测得光电流随电压变化的图像如图乙所示（a 光遏止电压 U_a 最大、c 光最小，c 光饱和光电流最大、a 光最小），调节过程中三种光均能达到对应的饱和光电流，已知氢原子的能级图如图丙所示（n=1 时 -13.6 eV，n=2 时 -3.40 eV，n=3 时 -1.51 eV，n=4 时 -0.85 eV），则下列推断正确的是（　）",
+   "options": [
+    "A. 阴极金属的逸出功可能为 W₀=5.5 eV",
+    "B. 图乙中的 b 光光子能量为 12.09 eV",
+    "C. 若图乙中的 U_a=7 V，则 U_c=3.5 V",
+    "D. 若甲图中电源右端为正极，随滑片向右滑动，光电流先增大后保持不变"
+   ],
+   "answer": "AB",
+   "analysis": "独立复算与红字解析一致：氢原子从 n=4 向低能级跃迁共发出 6 种频率的光，能量从大到小依次为 4→1、3→1、2→1、4→2、3→2、4→3，能发生光电效应的为频率最高的三种。2→1 光子能量 10.2 eV，第 4 大的 4→2 光子能量 2.55 eV，故逸出功介于 2.55 eV~10.2 eV 之间，可能为 5.5 eV，A 对；b 光为频率第二高的 3→1 跃迁光，能量 E_b=-1.51-(-13.6)=12.09 eV，B 对；a 光为 4→1 跃迁光，能量 12.75 eV，由 U_a=7 V 得逸出功 5.75 eV，c 光为 2→1 跃迁光、能量 10.2 eV，故 U_c=4.45 V，C 错；电源左端为正极时光电管加正向电压、滑片右移光电流先增大后不变，选项中电源右端为正极，D 错。",
+   "tags": [
+    "选必三",
+    "氢原子跃迁",
+    "光电效应",
+    "逸出功",
+    "遏止电压"
+   ],
+   "checkpointTags": [
+    "跃迁种数与谱线条数",
+    "能级跃迁与光子能量",
+    "爱因斯坦光电效应方程",
+    "光电管与光电流：饱和电流与遏止电压"
+   ],
+   "source": "人教版新教材物理选择性必修第三册期末模块综合测试卷（抖音公开帖，试题版+红字解析版）第10题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 300\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><rect x=\"70\" y=\"55\" width=\"130\" height=\"80\"/><line x1=\"95\" y1=\"75\" x2=\"95\" y2=\"115\" stroke-width=\"3\"/><text x=\"82\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><line x1=\"175\" y1=\"70\" x2=\"175\" y2=\"120\" stroke-width=\"3\"/><text x=\"190\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">K</text><path d=\"M150 85 L115 85 M125 80 L113 85 L125 90\" /><path d=\"M150 108 L118 108 M128 103 L116 108 L128 113\" /><path d=\"M45 30 L95 62 M45 48 L100 75\" stroke=\"#b03060\"/><text x=\"38\" y=\"28\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">光束</text><text x=\"120\" y=\"38\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">窗口</text><circle cx=\"228\" cy=\"95\" r=\"15\"/><text x=\"228\" y=\"100\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">μA</text><path d=\"M70 95 L38 95 L38 210 L95 210\" /><path d=\"M200 110 L228 110 L228 175 L185 175\" /><circle cx=\"110\" cy=\"160\" r=\"15\"/><text x=\"110\" y=\"165\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">V</text><line x1=\"38\" y1=\"160\" x2=\"95\" y2=\"160\" /><line x1=\"125\" y1=\"160\" x2=\"228\" y2=\"160\" /><rect x=\"95\" y=\"200\" width=\"70\" height=\"14\"/><path d=\"M130 200 L150 185\" /><rect x=\"70\" y=\"232\" width=\"70\" height=\"26\"/><text x=\"105\" y=\"250\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">电源</text><path d=\"M38 210 L38 245 L70 245\" /><path d=\"M140 245 L185 245 L198 228\" /><circle cx=\"200\" cy=\"226\" r=\"3\" fill=\"#222\"/><path d=\"M200 226 L200 175\" /><text x=\"135\" y=\"285\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">甲</text><line x1=\"400\" y1=\"205\" x2=\"400\" y2=\"40\" /><path d=\"M396 50 L400 40 L404 50\" /><line x1=\"400\" y1=\"205\" x2=\"590\" y2=\"205\" /><path d=\"M580 201 L590 205 L580 209\" /><text x=\"388\" y=\"221\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"414\" y=\"44\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">I</text><text x=\"584\" y=\"227\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">U/V</text><path d=\"M312 205 Q370 140 430 128 Q500 118 575 116\" /><text x=\"588\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">a光</text><path d=\"M348 205 Q395 125 455 100 Q520 82 575 80\" /><text x=\"588\" y=\"84\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">b光</text><path d=\"M372 205 Q405 110 460 70 Q525 42 575 40\" /><text x=\"588\" y=\"46\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">c光</text><line x1=\"312\" y1=\"205\" x2=\"312\" y2=\"212\" /><text x=\"312\" y=\"230\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">-U_a</text><line x1=\"348\" y1=\"205\" x2=\"348\" y2=\"212\" /><text x=\"348\" y=\"230\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">-U_b</text><line x1=\"372\" y1=\"205\" x2=\"372\" y2=\"212\" /><text x=\"372\" y=\"230\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">-U_c</text><text x=\"460\" y=\"285\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">乙</text><text x=\"660\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">n</text><text x=\"770\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E/eV</text><line x1=\"682\" y1=\"55\" x2=\"752\" y2=\"55\" stroke-dasharray=\"5 4\"/><text x=\"664\" y=\"60\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">∞</text><text x=\"782\" y=\"60\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">0</text><line x1=\"682\" y1=\"92\" x2=\"752\" y2=\"92\" /><text x=\"664\" y=\"97\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">4</text><text x=\"782\" y=\"97\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">-0.85</text><line x1=\"682\" y1=\"112\" x2=\"752\" y2=\"112\" /><text x=\"664\" y=\"117\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">3</text><text x=\"782\" y=\"117\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">-1.51</text><line x1=\"682\" y1=\"148\" x2=\"752\" y2=\"148\" /><text x=\"664\" y=\"153\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">2</text><text x=\"782\" y=\"153\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">-3.40</text><line x1=\"682\" y1=\"228\" x2=\"752\" y2=\"228\" /><text x=\"664\" y=\"233\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1</text><text x=\"782\" y=\"233\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">-13.6</text><text x=\"720\" y=\"285\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">丙</text></svg>"
+  },
+  {
+   "id": "MOCK-DY4-PHYS-XB3-11",
+   "no": 11,
+   "paperId": "mock-dy4-phys-xuanbi3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2026,
+   "type": "实验",
+   "score": 6,
+   "stem": "两个实验小组做“探究等温情况下一定质量气体的压强与体积的关系”的实验。\n图甲为带压力表、柱塞、空气柱与橡胶套的装置；图乙为压强传感器经胶管连接注射器，数据采集器连接计算机；图丙为 V-1/p 图像，图线延长线交纵轴于 -V₀。\n(1) 第一个实验小组的同学利用如图甲所示的装置探究气体等温变化的规律，注射器中密封了一定质量的气体。\n①实验过程中，下列操作正确的是______。（填正确答案标号）\nA. 应该以较快的速度推拉柱塞来改变空气柱的体积\nB. 实验前应先利用天平测量出注射器、柱塞及压力表的总质量\nC. 推拉柱塞时，手不可以握住整个注射器\nD. 实验过程中要保证橡胶套的密闭性良好，以保证空气柱的质量一定\n②实验时，缓慢推动活塞，注射器内气体的体积逐渐减小。若实验过程中环境温度逐渐降低，测得多组空气柱的压强 p 和体积 V 的数据，则实验得到的 p-1/V 图像应为下图中的______。（填正确答案标号；A 图线逐渐偏离过原点的虚线切线向下弯曲，B 图线向上弯曲，C 图线为不过原点、纵轴截距为正的直线，D 图线为横轴截距为正的直线）\n(2) 第二个实验小组的同学用气体压强传感器做实验，实验装置如图乙所示。在操作规范、不漏气的前提下，测得多组压强 p 和体积 V 的数据并作出 V-1/p 图像，发现图线不过坐标原点，如图丙所示。造成这一结果的原因是______；图丙中 V₀ 的物理含义是______。",
+   "options": [],
+   "answer": "(1)①CD；②A；(2)胶管的容积不可忽略；连接压强传感器和注射器的胶管的容积",
+   "analysis": "独立复算与红字解析一致：(1)①应缓慢推拉柱塞以免温度变化，A 错；压强由压力表测得，无需测总质量，B 错；手不能握住注射器前端以免改变空气柱温度，C 对；保证橡胶套密闭性以保证气体质量一定，D 对。②由 pV/T=C 得 p=CT/V，环境温度逐渐降低时 p-1/V 图像斜率逐渐减小，图线向下弯曲，选 A。(2)计入胶管容积 V₀ 后由玻意耳定律 p(V+V₀)/T=C 得 V=CT/p-V₀，图线不过原点的原因是胶管容积不可忽略，V₀ 为连接压强传感器和注射器的胶管的容积。",
+   "tags": [
+    "选必三",
+    "探究气体等温变化",
+    "玻意耳定律",
+    "p-1/V图像",
+    "胶管容积误差"
+   ],
+   "checkpointTags": [
+    "实验：探究气体等温变化的规律",
+    "玻意耳定律",
+    "p 与 1/V 的线性图像",
+    "压力与位移传感器"
+   ],
+   "source": "人教版新教材物理选择性必修第三册期末模块综合测试卷（抖音公开帖，试题版+红字解析版）第11题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 730 455\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><path d=\"M55 95 A42 42 0 0 1 139 95\" /><line x1=\"55\" y1=\"95\" x2=\"139\" y2=\"95\" /><text x=\"65.82308546376021\" y=\"81.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">0</text><text x=\"79.0\" y=\"67.82308546376021\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">05</text><text x=\"97.0\" y=\"63.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">10</text><text x=\"115.0\" y=\"67.82308546376021\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">15</text><text x=\"128.1769145362398\" y=\"81.0\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">20</text><path d=\"M97 95 L118 66\" /><text x=\"168\" y=\"80\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">压力表</text><line x1=\"82\" y1=\"95\" x2=\"82\" y2=\"125\" /><line x1=\"112\" y1=\"95\" x2=\"112\" y2=\"125\" /><rect x=\"72\" y=\"125\" width=\"50\" height=\"18\" fill=\"#ccc\"/><rect x=\"72\" y=\"143\" width=\"50\" height=\"80\"/><text x=\"150\" y=\"140\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">柱塞</text><text x=\"150\" y=\"185\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">空气柱</text><text x=\"150\" y=\"232\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">橡胶套</text><line x1=\"62\" y1=\"150\" x2=\"72\" y2=\"150\" /><text x=\"52\" y=\"154\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">4</text><line x1=\"62\" y1=\"166\" x2=\"72\" y2=\"166\" /><text x=\"52\" y=\"170\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">3</text><line x1=\"62\" y1=\"182\" x2=\"72\" y2=\"182\" /><text x=\"52\" y=\"186\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">2</text><line x1=\"62\" y1=\"198\" x2=\"72\" y2=\"198\" /><text x=\"52\" y=\"202\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1</text><line x1=\"62\" y1=\"214\" x2=\"72\" y2=\"214\" /><text x=\"52\" y=\"218\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">0</text><text x=\"97\" y=\"262\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">甲</text><rect x=\"240\" y=\"105\" width=\"34\" height=\"44\"/><text x=\"257\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">压强</text><text x=\"257\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">传感器</text><line x1=\"274\" y1=\"118\" x2=\"300\" y2=\"118\" stroke-width=\"5\" stroke=\"#e8a030\"/><text x=\"287\" y=\"102\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">胶管</text><rect x=\"300\" y=\"106\" width=\"95\" height=\"24\"/><rect x=\"395\" y=\"112\" width=\"34\" height=\"12\"/><rect x=\"429\" y=\"104\" width=\"10\" height=\"28\"/><text x=\"348\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">注射器</text><rect x=\"240\" y=\"200\" width=\"95\" height=\"42\"/><text x=\"287\" y=\"226\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">数据采集器</text><path d=\"M335 221 L375 221 L375 205\" /><rect x=\"375\" y=\"172\" width=\"85\" height=\"52\"/><text x=\"417\" y=\"202\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">计算机</text><line x1=\"385\" y1=\"235\" x2=\"450\" y2=\"235\" /><text x=\"350\" y=\"262\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">乙</text><line x1=\"545\" y1=\"205\" x2=\"545\" y2=\"65\" /><path d=\"M541 75 L545 65 L549 75\" /><line x1=\"545\" y1=\"205\" x2=\"695\" y2=\"205\" /><path d=\"M685 201 L695 205 L685 209\" /><text x=\"533\" y=\"221\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"559\" y=\"69\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">V</text><text x=\"689\" y=\"227\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1/p</text><path d=\"M545 232 L600 205 L685 118\" stroke=\"#b03060\"/><path d=\"M545 232 L578 205\" stroke-dasharray=\"4 4\" stroke=\"#28c\"/><text x=\"522\" y=\"238\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">-V₀</text><text x=\"620\" y=\"262\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">丙</text><line x1=\"60\" y1=\"400\" x2=\"60\" y2=\"305\" /><path d=\"M56 315 L60 305 L64 315\" /><line x1=\"60\" y1=\"400\" x2=\"180\" y2=\"400\" /><path d=\"M170 396 L180 400 L170 404\" /><text x=\"48\" y=\"416\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"74\" y=\"309\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">p</text><text x=\"174\" y=\"422\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1/V</text><path d=\"M60 400 L155 312\" stroke-dasharray=\"4 4\" stroke=\"#28c\"/><path d=\"M60 400 Q115 348 165 342\" stroke=\"#b03060\"/><text x=\"115\" y=\"442\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><line x1=\"235\" y1=\"400\" x2=\"235\" y2=\"305\" /><path d=\"M231 315 L235 305 L239 315\" /><line x1=\"235\" y1=\"400\" x2=\"355\" y2=\"400\" /><path d=\"M345 396 L355 400 L345 404\" /><text x=\"223\" y=\"416\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"249\" y=\"309\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">p</text><text x=\"349\" y=\"422\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1/V</text><path d=\"M235 400 L330 312\" stroke-dasharray=\"4 4\" stroke=\"#28c\"/><path d=\"M235 400 Q295 345 317 305\" stroke=\"#b03060\"/><text x=\"290\" y=\"442\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><line x1=\"410\" y1=\"400\" x2=\"410\" y2=\"305\" /><path d=\"M406 315 L410 305 L414 315\" /><line x1=\"410\" y1=\"400\" x2=\"530\" y2=\"400\" /><path d=\"M520 396 L530 400 L520 404\" /><text x=\"398\" y=\"416\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"424\" y=\"309\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">p</text><text x=\"524\" y=\"422\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1/V</text><path d=\"M410 362 L505 308\" stroke=\"#b03060\"/><text x=\"465\" y=\"442\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><line x1=\"585\" y1=\"400\" x2=\"585\" y2=\"305\" /><path d=\"M581 315 L585 305 L589 315\" /><line x1=\"585\" y1=\"400\" x2=\"705\" y2=\"400\" /><path d=\"M695 396 L705 400 L695 404\" /><text x=\"573\" y=\"416\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"599\" y=\"309\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">p</text><text x=\"699\" y=\"422\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1/V</text><path d=\"M627 400 L685 310\" stroke=\"#b03060\"/><text x=\"640\" y=\"442\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><text x=\"380\" y=\"292\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">(1)② p-1/V 图像选项</text></svg>"
+  },
+  {
+   "id": "MOCK-DY4-PHYS-XB3-12",
+   "no": 12,
+   "paperId": "mock-dy4-phys-xuanbi3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2026,
+   "type": "实验",
+   "score": 9,
+   "stem": "（2024·湖北孝感·高二期中）“用油膜法估测分子的大小”的实验的方法及步骤如下：\n①向体积 V_油=0.5 mL 的油酸中加酒精，直至总量达到 V_总=1000 mL；\n②用注射器吸取①中配制好的酒精油酸溶液，把它一滴一滴地滴入小量筒中，当滴入 n=50 滴时，测得其体积恰好是 V₀=1 mL；\n③先往边长为 30 cm~40 cm 的浅盘里倒入 2 cm 深的水；\n④用注射器往水面上滴一滴酒精油酸溶液；\n⑤待油酸薄膜形状稳定后，将事先准备好的玻璃板放在浅盘上，并在玻璃板上描下油酸膜的形状；\n⑥将画有油酸膜轮廓的玻璃板放在坐标纸上，数出轮廓范围内小方格的个数 N。\n根据以上信息，回答下列问题：\n(1) 在步骤______前（填写步骤的标号）缺少一个步骤，请补充完整：______；\n(2) 如图所示，坐标纸中正方形方格的边长为 1 cm，试求：\n(i) 油酸膜的面积是______ cm²（结果保留三位有效数字）；\n(ii) 按以上实验数据估测出油酸分子的直径是______ m（结果保留两位有效数字）。\n(3) 用油膜法测出分子直径后，要测出阿伏加德罗常数，只需知道油酸的______。\nA. 摩尔质量　B. 体积　C. 摩尔体积　D. 密度",
+   "options": [],
+   "answer": "(1)④；将痱子粉或石膏粉均匀地撒在水面上；(2)(i)132；(ii)7.6×10⁻¹⁰；(3)C",
+   "analysis": "独立复算与红字解析一致：(1)滴油酸溶液前应先将痱子粉或石膏粉均匀地撒在水面上，即在步骤④前补充该步骤。(2)数格时超过半格取整格、不到半格舍去，油酸膜面积约 132 cm²；一滴溶液中纯油酸体积 V=(V₀/n)·(V_油/V_总)=(1/50)×(0.5/1000) mL=1.0×10⁻⁵ mL=1.0×10⁻¹¹ m³，分子直径 d=V/S=1.0×10⁻¹¹/(132×10⁻⁴) m≈7.6×10⁻¹⁰ m。(3)由 N_A=V_m/[4π(d/2)³/3] 知只需知道油酸的摩尔体积，选 C。",
+   "tags": [
+    "选必三",
+    "油膜法",
+    "分子直径",
+    "数格法",
+    "阿伏加德罗常数"
+   ],
+   "checkpointTags": [
+    "实验原理：单分子油膜与 d=V/S",
+    "数格法测面积与分子直径的计算",
+    "实验步骤与油膜轮廓的描绘",
+    "阿伏加德罗常数：宏观量与微观量的桥梁"
+   ],
+   "source": "人教版新教材物理选择性必修第三册期末模块综合测试卷（抖音公开帖，试题版+红字解析版）第12题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 330\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><line x1=\"40\" y1=\"30\" x2=\"40\" y2=\"286\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"56\" y1=\"30\" x2=\"56\" y2=\"286\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"72\" y1=\"30\" x2=\"72\" y2=\"286\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"88\" y1=\"30\" x2=\"88\" y2=\"286\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"104\" y1=\"30\" x2=\"104\" y2=\"286\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"120\" y1=\"30\" x2=\"120\" y2=\"286\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"136\" y1=\"30\" x2=\"136\" y2=\"286\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"152\" y1=\"30\" x2=\"152\" y2=\"286\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"168\" y1=\"30\" x2=\"168\" y2=\"286\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"184\" y1=\"30\" x2=\"184\" y2=\"286\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"200\" y1=\"30\" x2=\"200\" y2=\"286\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"216\" y1=\"30\" x2=\"216\" y2=\"286\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"232\" y1=\"30\" x2=\"232\" y2=\"286\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"248\" y1=\"30\" x2=\"248\" y2=\"286\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"264\" y1=\"30\" x2=\"264\" y2=\"286\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"280\" y1=\"30\" x2=\"280\" y2=\"286\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"296\" y1=\"30\" x2=\"296\" y2=\"286\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"312\" y1=\"30\" x2=\"312\" y2=\"286\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"328\" y1=\"30\" x2=\"328\" y2=\"286\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"30\" x2=\"328\" y2=\"30\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"46\" x2=\"328\" y2=\"46\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"62\" x2=\"328\" y2=\"62\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"78\" x2=\"328\" y2=\"78\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"94\" x2=\"328\" y2=\"94\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"110\" x2=\"328\" y2=\"110\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"126\" x2=\"328\" y2=\"126\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"142\" x2=\"328\" y2=\"142\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"158\" x2=\"328\" y2=\"158\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"174\" x2=\"328\" y2=\"174\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"190\" x2=\"328\" y2=\"190\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"206\" x2=\"328\" y2=\"206\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"222\" x2=\"328\" y2=\"222\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"238\" x2=\"328\" y2=\"238\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"254\" x2=\"328\" y2=\"254\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"270\" x2=\"328\" y2=\"270\" stroke=\"#bbb\" stroke-width=\"0.8\"/><line x1=\"40\" y1=\"286\" x2=\"328\" y2=\"286\" stroke=\"#bbb\" stroke-width=\"0.8\"/><path d=\"M70 55 Q110 38 150 52 Q200 34 245 58 Q300 45 305 85 Q330 110 300 140 Q322 185 295 225 Q305 262 250 268 Q190 282 140 262 Q95 282 78 245 Q48 220 62 175 Q42 130 66 100 Q45 70 70 55 Z\" stroke-width=\"2.2\"/><text x=\"184\" y=\"312\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">坐标纸小方格边长 1 cm，曲线为油酸膜轮廓</text></svg>"
+  },
+  {
+   "id": "MOCK-DY4-PHYS-XB3-13",
+   "no": 13,
+   "paperId": "mock-dy4-phys-xuanbi3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2026,
+   "type": "解答",
+   "score": 12,
+   "stem": "（2024·吉林·二模）汽车中的安全气囊能有效保障驾乘人员的安全。发生交通事故时，强烈的碰撞使三氮化钠完全分解产生钠和氮气而快速充入气囊。充入氮气后的瞬间安全气囊的容积为 70 L，温度为 300 K，压强为 p₁，囊内氮气的密度 ρ=1.25 kg/m³；随后，驾乘人员因惯性挤压安全气囊，气囊的可变排气孔开始泄气，当内部气体体积变为 50 L、温度降为 280 K、压强变为 0.8p₁ 时，不再排气，将气体视为理想气体。求：\n(1) 充气后瞬间，气囊内含有的氮气分子个数；（已知氮气的摩尔质量 M=28 g/mol，阿伏加德罗常数 N_A=6×10²³ mol⁻¹）\n(2) 驾乘人员挤压安全气囊过程中，排出去的气体质量占原来囊内气体总质量的百分比（此问结果保留 2 位有效数字）。",
+   "options": [],
+   "answer": "(1)1.875×10²⁴ 个；(2)39%",
+   "analysis": "独立复算与红字解析一致：(1)充气后瞬间囊内氮气质量 m=ρV₁=1.25×70×10⁻³ kg=8.75×10⁻² kg，分子个数 n=(m/M)N_A=(87.5/28)×6×10²³=1.875×10²⁴ 个。(2)设囊中气体温度降为 280 K、压强变为 0.8p₁ 时若不排气总体积为 V₂，由理想气体状态方程 p₁V₁/T₁=0.8p₁V₂/T₂ 得 V₂=245/3 L；实际剩余体积 50 L，排出气体质量占比 Δm/m=(V₂-50)/V₂×100%=39%。",
+   "tags": [
+    "选必三",
+    "安全气囊",
+    "理想气体状态方程",
+    "分子个数",
+    "变质量气体"
+   ],
+   "checkpointTags": [
+    "理想气体与状态方程",
+    "分子体积与分子个数的估算",
+    "阿伏加德罗常数：宏观量与微观量的桥梁",
+    "状态方程的综合计算"
+   ],
+   "source": "人教版新教材物理选择性必修第三册期末模块综合测试卷（抖音公开帖，试题版+红字解析版）第13题"
+  },
+  {
+   "id": "MOCK-DY4-PHYS-XB3-14",
+   "no": 14,
+   "paperId": "mock-dy4-phys-xuanbi3",
+   "subject": "物理",
+   "province": "全国",
+   "year": 2026,
+   "type": "解答",
+   "score": 12,
+   "stem": "（2024·内蒙古呼和浩特·二模）如图所示，两内壁光滑、横截面积不同的竖直圆柱形汽缸内，分别用质量和厚度均不计的活塞 A、B 封闭了两部分理想气体，气体由活塞 B 隔为Ⅰ、Ⅱ两个气室，上方汽缸内壁的横截面积为下方汽缸的 2 倍，两汽缸连接处固定一细卡环。初始时汽缸静置于空气中，两活塞离各自缸底的距离均为 l=20 cm，气室Ⅱ中封闭气体的压强为 2p₀。已知 p₀=1.0×10⁵ Pa，水的密度 ρ=1.0×10³ kg/m³，取重力加速度 g=10 m/s²。现用系于汽缸外壁的细线将该装置竖直缓慢放入深水中，忽略缸内两部分气体温度的变化，外界大气压强 p₀ 保持不变，装置气密性良好，求：\n(1) 当活塞 A 离水面 4 m 时，卡环到 A 的距离 L（结果可用分数表示）；\n(2) 当活塞 A 恰好接触卡环时，A 离水面的深度 H。",
+   "options": [],
+   "answer": "(1)100/7 cm；(2)30 m",
+   "analysis": "独立复算与红字解析一致：(1)活塞 A 离水面 4 m 时Ⅰ气室压强 p₁=p₀+ρgh=1.0×10⁵+1.0×10³×10×4 Pa=1.4×10⁵ Pa，小于Ⅱ气室压强 2p₀，活塞 B 不动（仍抵在卡环处）；对Ⅰ气室由玻意耳定律 p₀·l·2S=p₁·L·2S，得 L=100/7 cm。(2)A 恰好接触卡环且无挤压力时 p₁′=p₀+ρgH；设 B 离底部高度为 l′，对Ⅰ气室 p₀·l·2S=p₁′(l-l′)S，对Ⅱ气室 2p₀·l·S=p₂′l′S，且 p₁′=p₂′，联立得 p₁′=4p₀、l′=l/2，故 H=30 m。",
+   "tags": [
+    "选必三",
+    "关联气体",
+    "活塞与卡环",
+    "玻意耳定律",
+    "液体压强"
+   ],
+   "checkpointTags": [
+    "关联气体问题：液柱与活塞分隔",
+    "玻意耳定律",
+    "封闭气体压强的计算：液柱与活塞",
+    "等温变化的 p-V 图像"
+   ],
+   "source": "人教版新教材物理选择性必修第三册期末模块综合测试卷（抖音公开帖，试题版+红字解析版）第14题",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 375\" font-family=\"serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"100%\" height=\"100%\" fill=\"white\" stroke=\"none\"/><path d=\"M90 30 L90 190 L140 190 L140 330 L240 330 L240 190 L290 190 L290 30\" /><rect x=\"90\" y=\"70\" width=\"200\" height=\"14\" fill=\"#ccc\"/><text x=\"190\" y=\"62\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><rect x=\"140\" y=\"190\" width=\"100\" height=\"14\" fill=\"#ccc\"/><text x=\"190\" y=\"226\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"190\" y=\"140\" font-size=\"20\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Ⅰ</text><text x=\"190\" y=\"290\" font-size=\"20\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Ⅱ</text><path d=\"M62 77 L62 197 M56 86 L62 75 L68 86 M56 188 L62 199 L68 188\" /><text x=\"45\" y=\"142\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">l</text><path d=\"M112 204 L112 330 M106 214 L112 203 L118 214 M106 320 L112 331 L118 320\" /><text x=\"95\" y=\"272\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">l</text><text x=\"190\" y=\"360\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">上方汽缸截面积为下方 2 倍，连接处有细卡环</text></svg>"
+  }
+ ]
+}
