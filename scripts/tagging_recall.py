@@ -24,7 +24,7 @@ KEYWORDS = ["导数隐零点", "异面直线夹角", "椭圆动点", "弦长",
 IOS_SYN = {
     "异面直线": ["异面直线夹角", "异面直线", "异面"],
     "椭圆": ["椭圆", "椭圆动点", "椭圆方程", "焦点"],
-    "弦长": ["弦长", "弦", "相交弦"],
+    "弦长": ["弦长", "弦长公式", "弦长问题", "相交弦", "中点弦", "弦心距", "椭圆弦长", "双曲线弦长", "抛物线弦长", "焦点弦", "圆的弦长"],
     "基因": ["基因", "遗传", "DNA", "染色体"],
     "大气环流": ["大气环流", "三圈环流", "气压带", "风带"],
     "动量": ["动量", "动量守恒", "冲量"],
@@ -37,7 +37,7 @@ IOS_SYN = {
 }
 AND_SYN = {
     "异面直线": ["异面", "直线", "夹角"], "椭圆": ["椭圆", "圆锥曲线", "焦点"],
-    "弦长": ["弦长", "弦", "直线与圆"], "电流": ["电流", "恒定电流", "欧姆定律"],
+    "弦长": ["弦长", "弦长公式", "弦长问题", "相交弦", "中点弦", "弦心距", "椭圆弦长", "双曲线弦长", "抛物线弦长", "焦点弦", "圆的弦长"], "电流": ["电流", "恒定电流", "欧姆定律"],
     "电阻": ["电阻", "电阻定律", "串并联"], "函数": ["函数", "单调性", "值域"],
     "导数": ["导数", "切线", "极值"], "向量": ["向量", "空间向量", "数量积"],
     "基因": ["基因", "遗传", "DNA"], "大气环流": ["大气", "环流", "气压带", "风带"],
@@ -90,9 +90,13 @@ def load_pool(ref):
     return pool
 
 
+OLD_IOS_SYN = dict(IOS_SYN, **{"弦长": ["弦长", "弦", "相交弦"]})
+OLD_AND_SYN = dict(AND_SYN, **{"弦长": ["弦长", "弦", "直线与圆"]})
+
+
 def ios_match(kw, pool, baseline_code):
     terms = {kw}
-    for key, syns in IOS_SYN.items():
+    for key, syns in (OLD_IOS_SYN if baseline_code else IOS_SYN).items():
         if key in kw or any(s in kw for s in syns):
             terms.update(syns); terms.add(key)
     for i in range(len(kw) - 1):
@@ -112,7 +116,7 @@ def ios_match(kw, pool, baseline_code):
 
 
 def android_match(kw, pool, baseline_code):
-    toks = [kw] + AND_SYN.get(kw, [])
+    toks = [kw] + (OLD_AND_SYN if baseline_code else AND_SYN).get(kw, [])
     if len(kw) >= 4:
         i = 0
         while i + 2 <= len(kw):
