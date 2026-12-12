@@ -9,6 +9,14 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.expandVertically
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.shrinkVertically
+import androidx.compose.foundation.background
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.ui.draw.clip
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
@@ -69,9 +77,33 @@ fun EmptyHint(text: String) {
 fun SectionTitle(text: String) {
     Text(
         text,
-        modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
-        style = MaterialTheme.typography.titleMedium
+        modifier = Modifier.padding(
+            start = UiTokens.screenPadding, end = UiTokens.screenPadding,
+            top = UiTokens.sectionGap, bottom = 10.dp
+        ),
+        style = MaterialTheme.typography.titleLarge
     )
+}
+
+/** 页级大标题（习题/教材/搜索/我的/浏览器/演示统一大字层级）。 */
+@Composable
+fun ScreenTitle(text: String, subtitle: String? = null) {
+    Column(
+        Modifier.padding(
+            start = UiTokens.screenPadding, end = UiTokens.screenPadding,
+            top = 18.dp, bottom = 6.dp
+        )
+    ) {
+        Text(text, style = MaterialTheme.typography.headlineLarge)
+        if (!subtitle.isNullOrBlank()) {
+            Text(
+                subtitle,
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.padding(top = 2.dp)
+            )
+        }
+    }
 }
 
 /**
@@ -100,11 +132,14 @@ fun QuestionCard(
     }
 
     Card(
-        modifier = modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 6.dp),
+        modifier = modifier.fillMaxWidth()
+            .padding(horizontal = UiTokens.screenPadding, vertical = 6.dp),
+        shape = RoundedCornerShape(UiTokens.groupRadius),
         colors = glassCardColors(),
-        border = glassCardBorder()
+        border = glassCardBorder(),
+        elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
     ) {
-        Column(Modifier.padding(14.dp)) {
+        Column(Modifier.padding(UiTokens.cardPadding)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
                     "${q.no}. （${q.type}）",
@@ -134,7 +169,13 @@ fun QuestionCard(
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .heightIn(min = 44.dp)
+                            .heightIn(min = 48.dp)
+                            .clip(RoundedCornerShape(14.dp))
+                            .background(
+                                if (selected == letter)
+                                    MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.65f)
+                                else androidx.compose.ui.graphics.Color.Transparent
+                            )
                             .selectable(
                                 selected = selected == letter,
                                 onClick = { if (!submitted) selected = letter },
@@ -194,7 +235,11 @@ fun QuestionCard(
                 Text(if (showAnalysis) "收起解析" else "查看解析")
                 Icon(if (showAnalysis) Icons.Filled.ExpandLess else Icons.Filled.ExpandMore, contentDescription = null)
             }
-            if (showAnalysis) {
+            AnimatedVisibility(
+                visible = showAnalysis,
+                enter = expandVertically(uiSpring()) + fadeIn(uiSpring()),
+                exit = shrinkVertically(uiSpring()) + fadeOut(uiSpring())
+            ) {
                 LatexText(
                     q.analysis.ifBlank { "暂无解析，参考答案：${q.answer}" },
                     style = MaterialTheme.typography.bodyMedium

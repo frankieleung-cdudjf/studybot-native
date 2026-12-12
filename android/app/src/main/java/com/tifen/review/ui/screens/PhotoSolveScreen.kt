@@ -101,7 +101,7 @@ fun PhotoSolveScreen(
             IconButton(onClick = onClose, modifier = Modifier.height(44.dp)) {
                 Icon(Icons.Filled.ArrowBack, contentDescription = "返回")
             }
-            Text("拍照解题", style = MaterialTheme.typography.titleLarge)
+            Text("拍照解题", style = MaterialTheme.typography.headlineMedium)
         }
 
         Column(

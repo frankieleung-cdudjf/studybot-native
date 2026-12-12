@@ -41,6 +41,7 @@ import com.tifen.review.ui.EmptyHint
 import com.tifen.review.ui.QuestionCard
 import com.tifen.review.ui.glassCardBorder
 import com.tifen.review.ui.glassCardColors
+import com.tifen.review.ui.ScreenTitle
 import com.tifen.review.ui.SectionTitle
 import java.io.File
 import kotlinx.coroutines.Dispatchers
@@ -74,8 +75,8 @@ fun ProfileScreen(onNavigate: (String) -> Unit) {
     val favPaperItems = Repo.papers.filter { favPapers.contains(it.id) }
 
     Column(Modifier.fillMaxSize()) {
-        Text("我的", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(16.dp, 12.dp, 16.dp, 4.dp))
-        Row(Modifier.padding(horizontal = 12.dp)) {
+        ScreenTitle("我的")
+        Row(Modifier.padding(horizontal = 20.dp)) {
             listOf("收藏", "错题", "试卷收藏", "合成套题", "下载管理").forEach { s ->
                 Button(
                     onClick = { section = s },
@@ -117,7 +118,7 @@ fun ProfileScreen(onNavigate: (String) -> Unit) {
                     if (favPaperItems.isEmpty()) item { EmptyHint("还没有收藏的试卷。在搜索页点“收藏试卷”即可。") }
                     items(favPaperItems, key = { it.id }) { p ->
                         Card(
-                            Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 5.dp),
+                            Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 6.dp),
                             colors = glassCardColors(),
                             border = glassCardBorder()
                         ) {
@@ -346,7 +347,7 @@ fun SettingsScreen() {
     LazyColumn(Modifier.fillMaxSize()) {
         item {
             Column(Modifier.padding(16.dp)) {
-                Text("设置", style = MaterialTheme.typography.titleLarge)
+                Text("设置", style = MaterialTheme.typography.headlineMedium)
                 Spacer(Modifier.height(16.dp))
                 Text("默认搜索引擎", style = MaterialTheme.typography.titleMedium)
                 Row {

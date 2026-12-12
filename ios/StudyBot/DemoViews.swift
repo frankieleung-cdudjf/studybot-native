@@ -33,12 +33,30 @@ struct DemosView: View {
         }
     }
 
+    private func demoTint(_ subject: String) -> Color {
+        SBColor.subjectTint(subject)
+    }
+
     var body: some View {
         NavigationStack {
             VStack(spacing: 0) {
-                VStack(spacing: 8) {
+                VStack(spacing: 12) {
                     TextField("搜索模型，例如：正弦、平抛、原电池", text: $query)
                         .glassField()
+                    SBStatGrid {
+                        SBStatCard(title: "演示模型", value: store.demos.count, unit: "个",
+                                   icon: "cube.transparent.fill", tint: .purple,
+                                   subtitle: "当前筛选 \(filtered.count) 个")
+                        SBStatCard(title: "真 3D 场景",
+                                   value: store.demos.filter { $0.engine == "scenekit" }.count,
+                                   unit: "个", icon: "rotate.3d.fill", tint: .blue)
+                    }
+                    .sbAppear()
+                    SBProportionBar(label: "真 3D 占比",
+                                    value: store.demos.filter { $0.engine == "scenekit" }.count,
+                                    total: max(1, store.demos.count), tint: .blue)
+                        .padding(14)
+                        .glassCard(cornerRadius: 24)
                     HStack(spacing: 8) {
                         Picker("学科", selection: $subjectFilter) {
                             ForEach(subjects, id: \.self) { Text($0).tag($0) }
@@ -49,8 +67,11 @@ struct DemosView: View {
                         }
                         .pickerStyle(.menu)
                         Spacer()
-                        Text("\(filtered.count) 个模型").font(.subheadline).foregroundStyle(.secondary)
+                        SBChip(text: "\(filtered.count) 个模型", systemImage: "cube.fill",
+                               tint: .purple, selected: true)
                     }
+                    .padding(.horizontal, 12).padding(.vertical, 4)
+                    .glassCard(cornerRadius: 16)
                 }
                 .padding()
                 List {
@@ -60,34 +81,51 @@ struct DemosView: View {
                     ForEach(filtered) { model in
                         VStack(alignment: .leading, spacing: 0) {
                             Button {
-                                withAnimation(.spring(response: 0.35, dampingFraction: 0.85)) {
+                                withAnimation(SBAnim.spring) {
                                     expandedId = (expandedId == model.id) ? nil : model.id
                                 }
                             } label: {
-                                HStack(alignment: .top, spacing: 10) {
-                                    VStack(alignment: .leading, spacing: 4) {
+                                HStack(alignment: .top, spacing: 12) {
+                                    SBIconTile(systemImage: model.engine == "scenekit" ? "cube.transparent.fill" : "waveform.path.ecg",
+                                               tint: demoTint(model.subject), size: 40)
+                                    VStack(alignment: .leading, spacing: 5) {
                                         Text(model.name).font(.headline)
-                                        Text("\(store.subjectName(model.subject)) · \(model.grade ?? "") · \(model.kind)")
-                                            .font(.caption).foregroundStyle(.secondary)
+                                        HStack(spacing: 6) {
+                                            SBChip(text: store.subjectName(model.subject), tint: demoTint(model.subject))
+                                            if let grade = model.grade, !grade.isEmpty {
+                                                SBChip(text: grade, tint: .gray)
+                                            }
+                                            SBChip(text: model.kind, tint: .indigo)
+                                            if model.engine == "scenekit" {
+                                                SBChip(text: "真 3D", systemImage: "rotate.3d", tint: .blue, selected: true)
+                                            }
+                                        }
                                         if let desc = model.desc {
                                             Text(desc).font(.subheadline).foregroundStyle(.secondary).lineLimit(2)
                                         }
                                     }
-                                    Spacer()
+                                    Spacer(minLength: 0)
                                     Image(systemName: expandedId == model.id ? "chevron.up" : "chevron.down")
+                                        .font(.caption.weight(.bold))
                                         .foregroundStyle(.secondary)
+                                        .frame(width: 28, height: 28)
+                                        .background(Color.primary.opacity(0.06), in: Circle())
                                 }
-                                .padding(.vertical, 8)
                                 .frame(minHeight: 44)
                                 .contentShape(Rectangle())
                             }
-                            .buttonStyle(.plain)
+                            .buttonStyle(PressableButtonStyle())
                             if expandedId == model.id {
                                 DemoDetailView(model: model)
-                                    .padding(.bottom, 12)
+                                    .padding(.top, 12)
+                                    .sbAppear()
                             }
                         }
-                        .listRowInsets(EdgeInsets(top: 0, leading: 16, bottom: 0, trailing: 16))
+                        .sbCardRow()
+                        .sbAppear()
+                        .listRowBackground(Color.clear)
+                        .listRowSeparator(.hidden)
+                        .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
                     }
                 }
                 .listStyle(.plain)
@@ -121,7 +159,7 @@ struct DemoDetailView: View {
                 MathFormulaView(latex: formula, fontSize: 15)
                     .padding(8)
                     .frame(maxWidth: .infinity, alignment: .leading)
-                    .glassCard(cornerRadius: 8)
+                    .glassCard(cornerRadius: 16)
             }
             if let point = model.point {
                 Text(point).font(.footnote).foregroundStyle(.secondary)
@@ -223,8 +261,8 @@ struct DemoDetailView: View {
                 }
             }
         }
-        .padding(12)
-        .glassCard(cornerRadius: 12)
+        .padding(14)
+        .glassCard(cornerRadius: 16)
         .onAppear {
             var initial: [String: Double] = [:]
             for p in model.params { initial[p.k] = p.def }
@@ -1121,7 +1159,7 @@ struct LabSceneCanvasView: View {
             }
         }
         .frame(height: 190)
-        .glassCard(cornerRadius: 10)
+        .glassCard(cornerRadius: 16)
     }
 
     private var sceneLabel: String {

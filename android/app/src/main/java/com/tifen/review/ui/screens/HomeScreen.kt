@@ -1,7 +1,6 @@
 package com.tifen.review.ui.screens
 
 import android.Manifest
-import android.content.Context
 import android.content.pm.PackageManager
 import android.net.Uri
 import android.webkit.WebView
@@ -9,19 +8,26 @@ import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.runtime.collectAsState
-import androidx.core.content.ContextCompat
-import androidx.core.content.FileProvider
-import com.tifen.review.data.Store
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.animateIntAsState
 import androidx.compose.animation.core.spring
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.expandVertically
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.shrinkVertically
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.aspectRatio
@@ -29,27 +35,42 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.LazyListState
+import androidx.compose.foundation.pager.HorizontalPager
+import androidx.compose.foundation.pager.rememberPagerState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.Add
-import androidx.compose.material.icons.filled.ArrowBack
+import androidx.compose.material.icons.filled.Article
+import androidx.compose.material.icons.filled.Biotech
+import androidx.compose.material.icons.filled.Bolt
+import androidx.compose.material.icons.filled.Calculate
 import androidx.compose.material.icons.filled.CameraAlt
+import androidx.compose.material.icons.filled.Functions
 import androidx.compose.material.icons.filled.Image
 import androidx.compose.material.icons.filled.KeyboardArrowDown
+import androidx.compose.material.icons.filled.Language
+import androidx.compose.material.icons.filled.List
+import androidx.compose.material.icons.filled.MenuBook
+import androidx.compose.material.icons.filled.Public
+import androidx.compose.material.icons.filled.Science
 import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.ShowChart
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
@@ -57,30 +78,54 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.rotate
-import androidx.compose.ui.draw.scale
+import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
+import androidx.core.content.ContextCompat
+import androidx.core.content.FileProvider
+import com.tifen.review.data.CatalogModule
 import com.tifen.review.data.Repo
 import com.tifen.review.data.ReviewLesson
-import com.tifen.review.data.CatalogModule
+import com.tifen.review.data.Store
 import com.tifen.review.ui.EmptyHint
+import com.tifen.review.ui.GlassCircleButton
+import com.tifen.review.ui.GroupedCard
+import com.tifen.review.ui.GroupedRow
 import com.tifen.review.ui.LatexText
 import com.tifen.review.ui.MathFormula
 import com.tifen.review.ui.SectionTitle
-import com.tifen.review.ui.columnsForWidth
+import com.tifen.review.ui.UiTokens
 import com.tifen.review.ui.glassCardBorder
 import com.tifen.review.ui.glassCardColors
+import com.tifen.review.ui.pressable
+import com.tifen.review.ui.uiSpring
 import java.io.File
+import java.text.SimpleDateFormat
+import java.util.Calendar
+import java.util.Locale
+import kotlin.math.absoluteValue
+import kotlinx.coroutines.launch
+
+// 首页精致化（线 C）：只参考参考视频的 UI/动画语言（渐变网格、玻璃圆钮、
+// 问候大字、胶囊统计、双大数字、堆叠卡轮播+白色胶囊分页器、分组列表白卡、
+// 统计柱状/占比条、弹簧动画），内容全部原创映射为学习主题
+// （考点/题目/学科/工具），不照搬任何订阅/金额内容。业务逻辑与入口不变。
 
 private sealed interface HomeLevel {
     data object Subjects : HomeLevel
@@ -90,6 +135,38 @@ private sealed interface HomeLevel {
     data class Detail(val moduleId: Int) : HomeLevel
 }
 
+private fun HomeLevel.depth(): Int = when (this) {
+    HomeLevel.Subjects -> 0
+    is HomeLevel.Books -> 1
+    is HomeLevel.Chapters -> 2
+    is HomeLevel.Modules -> 3
+    is HomeLevel.Detail -> 4
+}
+
+private fun HomeLevel.stateKey(): String = when (this) {
+    HomeLevel.Subjects -> "subjects"
+    is HomeLevel.Books -> "books-$subject"
+    is HomeLevel.Chapters -> "chapters-$subject-$book"
+    is HomeLevel.Modules -> "modules-$subject-$book-$chapter"
+    is HomeLevel.Detail -> "detail-$moduleId"
+}
+
+/** 学科视觉身份：渐变 + 图标 + 主色（深浅色共用，白字压渐变）。 */
+private data class SubjectStyle(
+    val code: String,
+    val icon: ImageVector,
+    val gradient: List<Color>,
+    val accent: Color
+)
+
+private val subjectStyles = listOf(
+    SubjectStyle("physics", Icons.Filled.Bolt, listOf(Color(0xFF2F6FED), Color(0xFF6D5DF6)), Color(0xFF2F6FED)),
+    SubjectStyle("math", Icons.Filled.Calculate, listOf(Color(0xFF0E9F8A), Color(0xFF2F6FED)), Color(0xFF0E9F8A)),
+    SubjectStyle("chem", Icons.Filled.Science, listOf(Color(0xFFE8833A), Color(0xFFE5484D)), Color(0xFFE8833A)),
+    SubjectStyle("bio", Icons.Filled.Biotech, listOf(Color(0xFF30A46C), Color(0xFF0E9F8A)), Color(0xFF30A46C)),
+    SubjectStyle("geo", Icons.Filled.Public, listOf(Color(0xFF8B5CF6), Color(0xFFD6569B)), Color(0xFF8B5CF6))
+)
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun HomeScreen(onNavigate: (String) -> Unit, onDetailChanged: (Boolean) -> Unit = {}) {
@@ -98,17 +175,15 @@ fun HomeScreen(onNavigate: (String) -> Unit, onDetailChanged: (Boolean) -> Unit 
     var formulaQuery by remember { mutableStateOf("") }
     var formulaOpen by remember { mutableStateOf(false) }
     var plusOpen by remember { mutableStateOf(false) }
-    // v9.6 Lane 5：拍照/相册解题已接通在线接口。根因修复：
-    // R1 旧版拍完只弹占位提示，从不调接口；现把图片交给 PhotoSolveScreen 全流程解题。
-    // R2 旧版点“拍照”直接 launch TakePicture：未授权时抛 SecurityException 闪退、
-    //    无相机设备时同样崩溃；现先查设备与权限，拒绝时给明确提示。
-    // R3 旧版 photoUri 在 remember 里只建一次，重复拍照复用同一文件；现每次拍照新建文件。
+    // v9.6 Lane 5：拍照/相册解题已接通在线接口（逻辑未动，仅入口版式精致化）。
     var photoSolveUri by remember { mutableStateOf<Uri?>(null) }
     var cameraNote by remember { mutableStateOf<String?>(null) }
     var pendingPhotoUri by remember { mutableStateOf<Uri?>(null) }
     val savedApiKey by Store.apiKeyFlow(context).collectAsState(initial = "")
     val savedApiProvider by Store.apiProviderFlow(context).collectAsState(initial = "DeepSeek")
     val savedApiModel by Store.apiModelFlow(context).collectAsState(initial = "")
+    // 各层级独立滚动位置：弹簧转场来回时不丢位置
+    val listStates = remember { mutableMapOf<String, LazyListState>() }
 
     fun newPhotoUri(): Uri {
         val file = File(context.cacheDir, "photo-solve-${System.currentTimeMillis()}.jpg")
@@ -149,14 +224,16 @@ fun HomeScreen(onNavigate: (String) -> Unit, onDetailChanged: (Boolean) -> Unit 
             cameraPermissionLauncher.launch(Manifest.permission.CAMERA)
         }
     }
+    fun pickFromAlbum() {
+        pickImage.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
+    }
 
-    // v9.2：屏内二级页（册/章节/模块/考点详情）与公式搜索面板展开时，通知 MainNav
-    // 隐藏底部胶囊；回到五科首页且公式面板收起时恢复。只上报显隐，不改导航与题库逻辑。
+    // v9.2：屏内二级页与公式搜索面板展开时通知 MainNav 隐藏底部胶囊（逻辑未动）。
     LaunchedEffect(level, formulaOpen) {
         onDetailChanged(level != HomeLevel.Subjects || formulaOpen)
     }
 
-    BackHandler(enabled = level != HomeLevel.Subjects) {
+    fun goBack() {
         level = when (val l = level) {
             is HomeLevel.Detail -> HomeLevel.Modules(subjectOf(l.moduleId), bookOf(l.moduleId), chapterOf(l.moduleId))
             is HomeLevel.Modules -> HomeLevel.Chapters(l.subject, l.book)
@@ -165,247 +242,208 @@ fun HomeScreen(onNavigate: (String) -> Unit, onDetailChanged: (Boolean) -> Unit 
             HomeLevel.Subjects -> HomeLevel.Subjects
         }
     }
+    BackHandler(enabled = level != HomeLevel.Subjects) { goBack() }
 
-    // v9.6 Lane 5：根布局包一层 Box，拍照解题页以全屏覆盖层出现（返回即关闭）。
     Box(Modifier.fillMaxSize()) {
-    Column(Modifier.fillMaxSize()) {
-        // 顶部栏：标题 + 返回（有层级时）；详情页标题与网页版一致：“考点 <id>·<模块名>”
-        val detailModule = (level as? HomeLevel.Detail)?.let { d ->
-            Repo.catalog.modules.firstOrNull { it.id == d.moduleId }
-        }
-        Row(
-            Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 4.dp),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            if (level != HomeLevel.Subjects) {
-                IconButton(onClick = {
-                    level = when (val l = level) {
-                        is HomeLevel.Detail -> HomeLevel.Modules(subjectOf(l.moduleId), bookOf(l.moduleId), chapterOf(l.moduleId))
-                        is HomeLevel.Modules -> HomeLevel.Chapters(l.subject, l.book)
-                        is HomeLevel.Chapters -> HomeLevel.Books(l.subject)
-                        is HomeLevel.Books -> HomeLevel.Subjects
-                        HomeLevel.Subjects -> HomeLevel.Subjects
-                    }
-                }, modifier = Modifier.height(44.dp)) {
-                    Icon(Icons.Filled.ArrowBack, contentDescription = "返回")
-                }
+        Column(Modifier.fillMaxSize()) {
+            // ---- 顶栏：首页=头像+玻璃圆钮；二级页=玻璃返回钮+大标题 ----
+            val detailModule = (level as? HomeLevel.Detail)?.let { d ->
+                Repo.catalog.modules.firstOrNull { it.id == d.moduleId }
             }
-            Text(
-                when (val currentLevel = level) {
-                    HomeLevel.Subjects -> "StudyBot · 五科复习"
-                    is HomeLevel.Books -> subjectName(currentLevel.subject)
-                    is HomeLevel.Chapters -> currentLevel.book
-                    is HomeLevel.Modules -> currentLevel.chapter
-                    is HomeLevel.Detail -> detailModule?.let { "考点 ${it.id}·${it.name}" } ?: "考点详情"
-                },
-                style = MaterialTheme.typography.titleLarge,
-                modifier = Modifier.padding(start = 8.dp)
-            )
-        }
-
-        LazyColumn(Modifier.weight(1f)) {
-            when (val l = level) {
-                HomeLevel.Subjects -> {
-                    item {
-                        SectionTitle("五科复习")
-                        if (Repo.catalog.modules.isEmpty()) {
-                            EmptyHint("复习目录数据缺失，请检查 assets/review-catalog.json。")
-                        }
-                    }
-                    // v9.1：五科卡片按宽度自适应列数（窄屏单列，其余双列），不写死固定列/像素
-                    item {
-                        BoxWithConstraints(Modifier.fillMaxWidth()) {
-                            val cols = columnsForWidth(maxWidth)
-                            Column {
-                                subjectOrder().chunked(cols).forEach { rowSubjects ->
-                                    Row(
-                                        Modifier.fillMaxWidth(),
-                                        horizontalArrangement = Arrangement.spacedBy(8.dp)
-                                    ) {
-                                        rowSubjects.forEach { subject ->
-                                            val mods = Repo.catalog.modules.filter { it.subject == subject }
-                                            val points = mods.sumOf { it.points.size }
-                                            androidx.compose.foundation.layout.Box(Modifier.weight(1f)) {
-                                                SubjectCard(
-                                                    name = subjectName(subject),
-                                                    subtitle = "${mods.size} 模块 · $points 考点",
-                                                    onClick = { level = HomeLevel.Books(subject) }
-                                                )
-                                            }
-                                        }
-                                        if (rowSubjects.size < cols) {
-                                            Spacer(Modifier.weight(1f))
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                    }
-                    item {
-                        SectionTitle("工具")
-                        Row(
-                            Modifier.fillMaxWidth().padding(horizontal = 12.dp),
-                            horizontalArrangement = Arrangement.spacedBy(8.dp)
-                        ) {
-                            Button(
-                                onClick = { formulaOpen = !formulaOpen },
-                                modifier = Modifier.weight(1f).height(48.dp)
-                            ) { Text("公式搜索") }
-                            Button(
-                                onClick = { onNavigate("demos") },
-                                modifier = Modifier.weight(1f).height(48.dp)
-                            ) { Text("图形演示") }
-                        }
-                        Spacer(Modifier.height(8.dp))
-                        Row(
-                            Modifier.fillMaxWidth().padding(horizontal = 12.dp),
-                            horizontalArrangement = Arrangement.spacedBy(8.dp)
-                        ) {
-                            Button(
-                                onClick = { onNavigate("browser") },
-                                modifier = Modifier.weight(1f).height(48.dp)
-                            ) { Text("浏览器") }
-                            Button(
-                                onClick = { plusOpen = !plusOpen },
-                                modifier = Modifier.weight(1f).height(48.dp)
-                            ) {
-                                Icon(Icons.Filled.Add, contentDescription = null)
-                                Text("拍照 / 相册")
-                            }
-                        }
-                        if (plusOpen) {
-                            Row(
-                                Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp),
-                                horizontalArrangement = Arrangement.spacedBy(8.dp)
-                            ) {
-                                Button(
-                                    onClick = { plusOpen = false; startTakePhoto() },
-                                    modifier = Modifier.weight(1f).height(48.dp)
-                                ) {
-                                    Icon(Icons.Filled.CameraAlt, contentDescription = null)
-                                    Text("拍照")
-                                }
-                                Button(
-                                    onClick = {
-                                        plusOpen = false
-                                        pickImage.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
-                                    },
-                                    modifier = Modifier.weight(1f).height(48.dp)
-                                ) {
-                                    Icon(Icons.Filled.Image, contentDescription = null)
-                                    Text("相册")
-                                }
-                            }
-                        }
-                        if (formulaOpen) {
-                            Column(Modifier.padding(horizontal = 12.dp, vertical = 8.dp)) {
-                                OutlinedTextField(
-                                    value = formulaQuery,
-                                    onValueChange = { formulaQuery = it },
-                                    label = { Text("搜公式：如 等差数列 / 欧姆定律") },
-                                    leadingIcon = { Icon(Icons.Filled.Search, contentDescription = null) },
-                                    singleLine = true,
-                                    modifier = Modifier.fillMaxWidth()
-                                )
-                                val hits = remember(formulaQuery) {
-                                    val q = formulaQuery.trim()
-                                    if (q.isEmpty()) Repo.formulas.take(20)
-                                    else Repo.formulas.filter {
-                                        it.name.contains(q) || it.topic.contains(q) || it.latex.contains(q) || it.subject.contains(q)
-                                    }
-                                }
-                                Text(
-                                    "共 ${Repo.formulas.size} 条公式，命中 ${hits.size} 条",
-                                    style = MaterialTheme.typography.bodySmall,
-                                    modifier = Modifier.padding(vertical = 6.dp)
-                                )
-                                hits.take(30).forEach { f ->
-                                    Card(
-                                        Modifier.fillMaxWidth().padding(vertical = 4.dp),
-                                        colors = glassCardColors(),
-                                        border = glassCardBorder()
-                                    ) {
-                                        Column(Modifier.padding(12.dp)) {
-                                            Text(f.name, style = MaterialTheme.typography.titleSmall)
-                                            // 独立公式真排版：分数横线只覆盖分子分母宽度、居中紧凑
-                                            MathFormula(f.latex, fontSize = 18f)
-                                            if (f.cond.isNotBlank()) LatexText("条件：${f.cond}", style = MaterialTheme.typography.bodySmall)
-                                            if (f.note.isNotBlank()) LatexText(f.note, style = MaterialTheme.typography.bodySmall)
-                                            Text("${f.topic} · ${subjectName(f.subject)}", style = MaterialTheme.typography.bodySmall)
-                                        }
-                                    }
-                                }
-                            }
-                        }
-                        Spacer(Modifier.height(24.dp))
-                    }
-                }
-                is HomeLevel.Books -> {
-                    val books = Repo.catalog.modules.filter { it.subject == l.subject }
-                        .groupBy { Repo.catalog.bookOf(it) }
-                    items(books.entries.toList()) { (book, mods) ->
-                        LevelRow(
-                            title = book,
-                            subtitle = "${mods.size} 模块 · ${mods.sumOf { it.points.size }} 考点",
-                            onClick = { level = HomeLevel.Chapters(l.subject, book) }
-                        )
-                    }
-                    if (books.isEmpty()) item { EmptyHint("该科目暂无数据。") }
-                }
-                is HomeLevel.Chapters -> {
-                    val chapters = Repo.catalog.modules
-                        .filter { it.subject == l.subject && Repo.catalog.bookOf(it) == l.book }
-                        .groupBy { Repo.catalog.chapterOf(it) }
-                    items(chapters.entries.toList()) { (chapter, mods) ->
-                        LevelRow(
-                            title = chapter,
-                            subtitle = "${mods.size} 模块 · ${mods.sumOf { it.points.size }} 考点",
-                            onClick = { level = HomeLevel.Modules(l.subject, l.book, chapter) }
-                        )
-                    }
-                    if (chapters.isEmpty()) item { EmptyHint("该册暂无章节数据。") }
-                }
-                is HomeLevel.Modules -> {
-                    val mods = Repo.catalog.modules.filter {
-                        it.subject == l.subject && Repo.catalog.bookOf(it) == l.book && Repo.catalog.chapterOf(it) == l.chapter
-                    }
-                    items(mods) { m ->
-                        LevelRow(
-                            title = m.name,
-                            subtitle = "${m.points.size} 个考点 · ${m.frequency.ifBlank { "未标注频度" }}",
-                            onClick = { level = HomeLevel.Detail(m.id) }
-                        )
-                    }
-                    if (mods.isEmpty()) item { EmptyHint("该章节暂无模块数据。") }
-                }
-                is HomeLevel.Detail -> {
-                    val m = Repo.catalog.modules.firstOrNull { it.id == l.moduleId }
-                    item {
-                        if (m == null) {
-                            EmptyHint("未找到该模块（id=${l.moduleId}）。")
-                        } else {
-                            ModuleDetailContent(m)
-                        }
-                    }
-                }
-            }
-        }
-    }
-
-        // 拍照解题全屏页（覆盖首页，返回即关闭）
-        photoSolveUri?.let { uri ->
-            Box(
-                Modifier
-                    .fillMaxSize()
-                    .background(MaterialTheme.colorScheme.background)
+            Row(
+                Modifier.fillMaxWidth()
+                    .padding(horizontal = UiTokens.screenPadding, vertical = 10.dp),
+                verticalAlignment = Alignment.CenterVertically
             ) {
-                PhotoSolveScreen(
-                    imageUri = uri,
-                    provider = savedApiProvider,
-                    apiKey = savedApiKey,
-                    model = savedApiModel,
-                    onClose = { photoSolveUri = null }
-                )
+                if (level == HomeLevel.Subjects) {
+                    Box(
+                        Modifier.size(UiTokens.minTouch)
+                            .shadow(8.dp, CircleShape, spotColor = Color.Black.copy(alpha = 0.15f))
+                            .clip(CircleShape)
+                            .background(
+                                Brush.linearGradient(
+                                    listOf(MaterialTheme.colorScheme.primary, Color(0xFF6D5DF6))
+                                )
+                            ),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        Text("S", color = Color.White, style = MaterialTheme.typography.titleLarge)
+                    }
+                    Spacer(Modifier.width(12.dp))
+                    Column(Modifier.weight(1f)) {
+                        Text("StudyBot", style = MaterialTheme.typography.titleMedium)
+                        Text(
+                            "新高考 · 五科复习",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                    GlassCircleButton(Icons.Filled.Search, "搜索", onClick = { onNavigate("search") })
+                    Spacer(Modifier.width(10.dp))
+                    GlassCircleButton(
+                        Icons.Filled.Add, "拍照 / 相册",
+                        onClick = { plusOpen = !plusOpen }
+                    )
+                } else {
+                    GlassCircleButton(
+                        Icons.AutoMirrored.Filled.ArrowBack, "返回",
+                        onClick = { goBack() }
+                    )
+                    Spacer(Modifier.width(12.dp))
+                    Text(
+                        when (val currentLevel = level) {
+                            HomeLevel.Subjects -> "StudyBot · 五科复习"
+                            is HomeLevel.Books -> subjectName(currentLevel.subject)
+                            is HomeLevel.Chapters -> currentLevel.book
+                            is HomeLevel.Modules -> currentLevel.chapter
+                            is HomeLevel.Detail -> detailModule?.let { "考点 ${it.id}·${it.name}" } ?: "考点详情"
+                        },
+                        style = MaterialTheme.typography.headlineSmall,
+                        modifier = Modifier.weight(1f)
+                    )
+                }
+            }
+
+            // ＋ 菜单：只留拍照/相册两项（v8 首页“+”菜单规范），玻璃胶囊展开
+            AnimatedVisibility(
+                visible = plusOpen && level == HomeLevel.Subjects,
+                enter = expandVertically(uiSpring()) + fadeIn(uiSpring()),
+                exit = shrinkVertically(uiSpring()) + fadeOut(uiSpring())
+            ) {
+                Row(
+                    Modifier.fillMaxWidth()
+                        .padding(horizontal = UiTokens.screenPadding, vertical = 4.dp),
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    GlassCapsuleButton(
+                        icon = Icons.Filled.CameraAlt, label = "拍照",
+                        modifier = Modifier.weight(1f),
+                        onClick = { plusOpen = false; startTakePhoto() }
+                    )
+                    GlassCapsuleButton(
+                        icon = Icons.Filled.Image, label = "相册",
+                        modifier = Modifier.weight(1f),
+                        onClick = { plusOpen = false; pickFromAlbum() }
+                    )
+                }
+            }
+
+            // ---- 层级转场：前进左滑、返回右滑，弹簧 + 淡入淡出 ----
+            AnimatedContent(
+                targetState = level,
+                transitionSpec = {
+                    val forward = targetState.depth() >= initialState.depth()
+                    val dir = if (forward) 1 else -1
+                    (slideInHorizontally(uiSpring()) { it / 4 * dir } + fadeIn(uiSpring())) togetherWith
+                        (slideOutHorizontally(uiSpring()) { -it / 4 * dir } + fadeOut(uiSpring()))
+                },
+                label = "home-level",
+                modifier = Modifier.weight(1f)
+            ) { current ->
+                LazyColumn(
+                    state = listStates.getOrPut(current.stateKey()) { LazyListState() },
+                    modifier = Modifier.fillMaxSize()
+                ) {
+                    when (val l = current) {
+                        HomeLevel.Subjects -> {
+                            item {
+                                HomeHero(
+                                    onSubject = { level = HomeLevel.Books(it) }
+                                )
+                            }
+                            item {
+                                ToolsSection(
+                                    formulaOpen = formulaOpen,
+                                    formulaQuery = formulaQuery,
+                                    onFormulaQuery = { formulaQuery = it },
+                                    onToggleFormula = { formulaOpen = !formulaOpen },
+                                    onNavigate = onNavigate,
+                                    onTakePhoto = { startTakePhoto() },
+                                    onPickAlbum = { pickFromAlbum() }
+                                )
+                                Spacer(Modifier.height(36.dp))
+                            }
+                        }
+                        is HomeLevel.Books -> {
+                            val books = Repo.catalog.modules.filter { it.subject == l.subject }
+                                .groupBy { Repo.catalog.bookOf(it) }
+                            item {
+                                LevelGroupedList(
+                                    rows = books.entries.map { (book, mods) ->
+                                        Triple(book, "${mods.size} 模块 · ${mods.sumOf { it.points.size }} 考点", book)
+                                    },
+                                    icon = Icons.Filled.MenuBook
+                                ) { book -> level = HomeLevel.Chapters(l.subject, book) }
+                            }
+                            if (books.isEmpty()) item { EmptyHint("该科目暂无数据。") }
+                        }
+                        is HomeLevel.Chapters -> {
+                            val chapters = Repo.catalog.modules
+                                .filter { it.subject == l.subject && Repo.catalog.bookOf(it) == l.book }
+                                .groupBy { Repo.catalog.chapterOf(it) }
+                            item {
+                                LevelGroupedList(
+                                    rows = chapters.entries.map { (chapter, mods) ->
+                                        Triple(chapter, "${mods.size} 模块 · ${mods.sumOf { it.points.size }} 考点", chapter)
+                                    },
+                                    icon = Icons.Filled.List
+                                ) { chapter -> level = HomeLevel.Modules(l.subject, l.book, chapter) }
+                            }
+                            if (chapters.isEmpty()) item { EmptyHint("该册暂无章节数据。") }
+                        }
+                        is HomeLevel.Modules -> {
+                            val mods = Repo.catalog.modules.filter {
+                                it.subject == l.subject && Repo.catalog.bookOf(it) == l.book &&
+                                    Repo.catalog.chapterOf(it) == l.chapter
+                            }
+                            item {
+                                LevelGroupedList(
+                                    rows = mods.map { m ->
+                                        Triple(
+                                            m.name,
+                                            "${m.points.size} 个考点 · ${m.frequency.ifBlank { "未标注频度" }}",
+                                            m.id.toString()
+                                        )
+                                    },
+                                    icon = Icons.Filled.Article
+                                ) { id -> level = HomeLevel.Detail(id.toInt()) }
+                            }
+                            if (mods.isEmpty()) item { EmptyHint("该章节暂无模块数据。") }
+                        }
+                        is HomeLevel.Detail -> {
+                            val m = Repo.catalog.modules.firstOrNull { it.id == l.moduleId }
+                            item {
+                                if (m == null) {
+                                    EmptyHint("未找到该模块（id=${l.moduleId}）。")
+                                } else {
+                                    ModuleDetailContent(m)
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        // 拍照解题全屏页（覆盖首页，返回即关闭）— 淡入上滑转场
+        AnimatedVisibility(
+            visible = photoSolveUri != null,
+            enter = fadeIn(uiSpring()),
+            exit = fadeOut(uiSpring())
+        ) {
+            photoSolveUri?.let { uri ->
+                Box(
+                    Modifier.fillMaxSize()
+                        .background(MaterialTheme.colorScheme.background)
+                ) {
+                    PhotoSolveScreen(
+                        imageUri = uri,
+                        provider = savedApiProvider,
+                        apiKey = savedApiKey,
+                        model = savedApiModel,
+                        onClose = { photoSolveUri = null }
+                    )
+                }
             }
         }
 
@@ -416,6 +454,538 @@ fun HomeScreen(onNavigate: (String) -> Unit, onDetailChanged: (Boolean) -> Unit 
                 text = { Text(note) },
                 confirmButton = { TextButton(onClick = { cameraNote = null }) { Text("知道了") } }
             )
+        }
+    }
+}
+
+/** 玻璃胶囊按钮（＋菜单/工具快捷入口）。 */
+@Composable
+private fun GlassCapsuleButton(
+    icon: ImageVector,
+    label: String,
+    modifier: Modifier = Modifier,
+    onClick: () -> Unit
+) {
+    Row(
+        modifier = modifier
+            .heightIn(min = UiTokens.minTouch)
+            .shadow(6.dp, CircleShape, spotColor = Color.Black.copy(alpha = 0.10f))
+            .clip(CircleShape)
+            .background(MaterialTheme.colorScheme.surfaceContainer.copy(alpha = 0.88f))
+            .pressable(onClick)
+            .padding(horizontal = 16.dp, vertical = 12.dp),
+        horizontalArrangement = Arrangement.Center,
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Icon(icon, contentDescription = null, modifier = Modifier.size(20.dp))
+        Spacer(Modifier.width(8.dp))
+        Text(label, style = MaterialTheme.typography.labelLarge)
+    }
+}
+
+/** 统计胶囊（只展示真实学习数据，非按钮语义）。 */
+@Composable
+private fun StatCapsule(text: String, dotColor: Color) {
+    Row(
+        Modifier
+            .clip(CircleShape)
+            .background(MaterialTheme.colorScheme.surfaceContainer.copy(alpha = 0.85f))
+            .padding(horizontal = 12.dp, vertical = 7.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Box(Modifier.size(7.dp).clip(CircleShape).background(dotColor))
+        Spacer(Modifier.width(7.dp))
+        Text(text, style = MaterialTheme.typography.labelMedium)
+    }
+}
+
+/** 计数大数字：入场滚动计数（tween，不回弹过冲）。 */
+@Composable
+private fun BigNumber(value: Int, label: String, modifier: Modifier = Modifier) {
+    val animated by animateIntAsState(
+        targetValue = value,
+        animationSpec = tween(durationMillis = 900),
+        label = "big-number"
+    )
+    Column(modifier) {
+        Text(
+            if (value > 0) "%,d".format(animated) else "—",
+            style = MaterialTheme.typography.displayMedium
+        )
+        Text(
+            label,
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant
+        )
+    }
+}
+
+/**
+ * 首页主体：问候大字 → 胶囊统计 → 双大数字 → 堆叠卡轮播（白色胶囊分页器）
+ * → 学科分组列表 → 考点分布（柱状 + 占比条）。全部为真实学习数据。
+ */
+@Composable
+private fun HomeHero(onSubject: (String) -> Unit) {
+    val modules = Repo.catalog.modules
+    val totalPoints = remember(modules) { modules.sumOf { it.points.size } }
+    val totalQuestions = remember {
+        Repo.structuredPapers.values.sumOf { it.questions.size } +
+            Repo.mockPapers.values.sumOf { it.questions.size }
+    }
+    val paperCount = remember { Repo.papers.count { it.kind == "paper" } }
+    val greeting = remember {
+        val hour = Calendar.getInstance().get(Calendar.HOUR_OF_DAY)
+        when {
+            hour < 6 -> "夜深了"
+            hour < 9 -> "早上好"
+            hour < 12 -> "上午好"
+            hour < 14 -> "中午好"
+            hour < 18 -> "下午好"
+            else -> "晚上好"
+        }
+    }
+    val dateText = remember {
+        SimpleDateFormat("M月d日 EEEE", Locale.CHINA).format(Calendar.getInstance().time)
+    }
+
+    Column {
+        // 问候大字
+        Column(
+            Modifier.padding(
+                start = UiTokens.screenPadding, end = UiTokens.screenPadding, top = 14.dp
+            )
+        ) {
+            Text(
+                dateText,
+                style = MaterialTheme.typography.labelLarge,
+                color = MaterialTheme.colorScheme.primary
+            )
+            Text(
+                "$greeting，今天攻克哪一科？",
+                style = MaterialTheme.typography.displaySmall,
+                modifier = Modifier.padding(top = 4.dp)
+            )
+            Spacer(Modifier.height(14.dp))
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                StatCapsule("$totalPoints 考点 · 五科", MaterialTheme.colorScheme.primary)
+                if (paperCount > 0) {
+                    StatCapsule("$paperCount 套试卷", MaterialTheme.colorScheme.tertiary)
+                }
+            }
+            Spacer(Modifier.height(22.dp))
+            // 双大数字
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Top) {
+                BigNumber(totalPoints, "二级考点", Modifier.weight(1f))
+                BigNumber(totalQuestions, "入库题目（真题+模拟）", Modifier.weight(1f))
+            }
+        }
+
+        if (modules.isEmpty()) {
+            EmptyHint("复习目录数据缺失，请检查 assets/review-catalog.json。")
+            return@Column
+        }
+
+        // 堆叠卡轮播
+        SectionTitle("五科复习")
+        SubjectCarousel(onSubject = onSubject)
+
+        // 学科分组列表
+        SectionTitle("全部学科")
+        Box(Modifier.padding(horizontal = UiTokens.screenPadding)) {
+            GroupedCard {
+                subjectStyles.forEachIndexed { index, style ->
+                    val mods = modules.filter { it.subject == style.code }
+                    GroupedRow(
+                        title = subjectName(style.code),
+                        subtitle = "${mods.size} 模块 · ${mods.sumOf { it.points.size }} 考点",
+                        icon = style.icon,
+                        iconContainer = style.accent.copy(alpha = 0.14f),
+                        iconTint = style.accent,
+                        showDivider = index != subjectStyles.lastIndex,
+                        onClick = { onSubject(style.code) }
+                    )
+                }
+            }
+        }
+
+        // 考点分布：柱状 + 占比条
+        SectionTitle("考点分布")
+        SubjectDistribution()
+    }
+}
+
+/** 堆叠卡轮播：横滑切换，非当前卡缩小/下沉/微旋，白色胶囊分页器。 */
+@Composable
+private fun SubjectCarousel(onSubject: (String) -> Unit) {
+    val pagerState = rememberPagerState(pageCount = { subjectStyles.size })
+    val scope = rememberCoroutineScope()
+    Column {
+        HorizontalPager(
+            state = pagerState,
+            contentPadding = PaddingValues(horizontal = UiTokens.screenPadding),
+            pageSpacing = 12.dp,
+            beyondViewportPageCount = 2,
+            modifier = Modifier.fillMaxWidth()
+        ) { page ->
+            val style = subjectStyles[page]
+            val mods = Repo.catalog.modules.filter { it.subject == style.code }
+            val offset = pagerState.getOffsetDistanceInPages(page).absoluteValue
+            Box(
+                Modifier.fillMaxWidth()
+                    .height(196.dp)
+                    .graphicsLayer {
+                        val scale = 1f - offset.coerceIn(0f, 1f) * 0.07f
+                        scaleX = scale
+                        scaleY = scale
+                        translationY = offset.coerceIn(0f, 1f) * 14f
+                        rotationZ = pagerState.getOffsetDistanceInPages(page) * -1.2f
+                        alpha = 1f - offset.coerceIn(0f, 1f) * 0.25f
+                    }
+                    .shadow(
+                        16.dp, RoundedCornerShape(UiTokens.stackRadius),
+                        spotColor = style.accent.copy(alpha = 0.35f)
+                    )
+                    .clip(RoundedCornerShape(UiTokens.stackRadius))
+                    .background(Brush.linearGradient(style.gradient))
+                    .pressable { onSubject(style.code) }
+            ) {
+                // 装饰色晕（原创几何，不承载信息）
+                Box(
+                    Modifier.size(190.dp)
+                        .offset(x = 190.dp, y = (-70).dp)
+                        .clip(CircleShape)
+                        .background(Color.White.copy(alpha = 0.14f))
+                )
+                Box(
+                    Modifier.size(120.dp)
+                        .offset(x = 250.dp, y = 90.dp)
+                        .clip(CircleShape)
+                        .background(Color.White.copy(alpha = 0.10f))
+                )
+                Column(Modifier.fillMaxSize().padding(22.dp)) {
+                    Box(
+                        Modifier.size(46.dp).clip(CircleShape)
+                            .background(Color.White.copy(alpha = 0.22f)),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        Icon(
+                            style.icon, contentDescription = null,
+                            tint = Color.White, modifier = Modifier.size(24.dp)
+                        )
+                    }
+                    Spacer(Modifier.weight(1f))
+                    Text(
+                        subjectName(style.code),
+                        color = Color.White,
+                        style = MaterialTheme.typography.displaySmall
+                    )
+                    Text(
+                        "${mods.size} 模块 · ${mods.sumOf { it.points.size }} 考点",
+                        color = Color.White.copy(alpha = 0.88f),
+                        style = MaterialTheme.typography.bodyMedium
+                    )
+                    Spacer(Modifier.height(12.dp))
+                    Row(
+                        Modifier.clip(CircleShape).background(Color.White)
+                            .padding(horizontal = 14.dp, vertical = 7.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Text(
+                            "进入复习",
+                            color = style.accent,
+                            style = MaterialTheme.typography.labelLarge
+                        )
+                        Icon(
+                            Icons.AutoMirrored.Filled.KeyboardArrowRight,
+                            contentDescription = null,
+                            tint = style.accent,
+                            modifier = Modifier.size(17.dp)
+                        )
+                    }
+                }
+            }
+        }
+        Spacer(Modifier.height(14.dp))
+        // 白色胶囊分页器（深色下为深灰胶囊），点按可跳页
+        Row(
+            Modifier.align(Alignment.CenterHorizontally)
+                .shadow(6.dp, CircleShape, spotColor = Color.Black.copy(alpha = 0.10f))
+                .clip(CircleShape)
+                .background(MaterialTheme.colorScheme.surfaceContainer.copy(alpha = 0.92f))
+                .padding(horizontal = 10.dp, vertical = 8.dp),
+            horizontalArrangement = Arrangement.spacedBy(6.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            subjectStyles.forEachIndexed { index, style ->
+                val selected = pagerState.currentPage == index
+                val width by animateFloatAsState(
+                    targetValue = if (selected) 22f else 7f,
+                    animationSpec = spring(
+                        dampingRatio = 0.7f, stiffness = Spring.StiffnessMedium
+                    ),
+                    label = "pager-dot"
+                )
+                Box(
+                    Modifier.width(width.dp).height(7.dp)
+                        .clip(CircleShape)
+                        .background(
+                            if (selected) style.accent
+                            else MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.35f)
+                        )
+                        .clickable {
+                            scope.launch {
+                                pagerState.animateScrollToPage(
+                                    index,
+                                    animationSpec = spring(
+                                        dampingRatio = 0.85f,
+                                        stiffness = Spring.StiffnessMediumLow
+                                    )
+                                )
+                            }
+                        }
+                )
+            }
+        }
+    }
+}
+
+/** 考点分布：各科柱状条（弹簧生长）+ 占比条 + 图例。 */
+@Composable
+private fun SubjectDistribution() {
+    val counts = remember {
+        subjectStyles.map { style ->
+            style to Repo.catalog.modules
+                .filter { it.subject == style.code }.sumOf { it.points.size }
+        }
+    }
+    val maxCount = counts.maxOfOrNull { it.second }?.coerceAtLeast(1) ?: 1
+    val total = counts.sumOf { it.second }.coerceAtLeast(1)
+    Box(Modifier.padding(horizontal = UiTokens.screenPadding)) {
+        Card(
+            modifier = Modifier.fillMaxWidth(),
+            shape = RoundedCornerShape(UiTokens.groupRadius),
+            colors = glassCardColors(),
+            border = glassCardBorder(),
+            elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
+        ) {
+            Column(
+                Modifier.padding(20.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                counts.forEach { (style, count) ->
+                    val fraction by animateFloatAsState(
+                        targetValue = count.toFloat() / maxCount,
+                        animationSpec = spring(
+                            dampingRatio = 0.9f, stiffness = Spring.StiffnessLow
+                        ),
+                        label = "dist-bar"
+                    )
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(
+                            subjectName(style.code),
+                            style = MaterialTheme.typography.labelLarge,
+                            modifier = Modifier.width(40.dp)
+                        )
+                        Box(
+                            Modifier.weight(1f).height(10.dp)
+                                .clip(CircleShape)
+                                .background(MaterialTheme.colorScheme.surfaceVariant)
+                        ) {
+                            Box(
+                                Modifier.fillMaxWidth(fraction.coerceIn(0f, 1f))
+                                    .height(10.dp)
+                                    .clip(CircleShape)
+                                    .background(Brush.horizontalGradient(style.gradient))
+                            )
+                        }
+                        Text(
+                            "$count",
+                            style = MaterialTheme.typography.labelMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            modifier = Modifier.width(44.dp).padding(start = 8.dp)
+                        )
+                    }
+                }
+                Spacer(Modifier.height(2.dp))
+                // 占比条
+                Row(
+                    Modifier.fillMaxWidth().height(14.dp).clip(CircleShape),
+                    horizontalArrangement = Arrangement.spacedBy(2.dp)
+                ) {
+                    counts.forEach { (style, count) ->
+                        if (count > 0) {
+                            Box(
+                                Modifier.weight(count.toFloat())
+                                    .height(14.dp)
+                                    .background(style.accent)
+                            )
+                        }
+                    }
+                }
+                Row(Modifier.fillMaxWidth()) {
+                    counts.forEach { (style, count) ->
+                        Row(
+                            Modifier.weight(1f),
+                            horizontalArrangement = Arrangement.Center,
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Box(
+                                Modifier.size(7.dp).clip(CircleShape)
+                                    .background(style.accent)
+                            )
+                            Spacer(Modifier.width(4.dp))
+                            Text(
+                                "${subjectName(style.code)} ${count * 100 / total}%",
+                                style = MaterialTheme.typography.labelSmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+/** 工具分组列表 + 公式搜索展开面板（入口与逻辑与原版一致）。 */
+@Composable
+private fun ToolsSection(
+    formulaOpen: Boolean,
+    formulaQuery: String,
+    onFormulaQuery: (String) -> Unit,
+    onToggleFormula: () -> Unit,
+    onNavigate: (String) -> Unit,
+    onTakePhoto: () -> Unit,
+    onPickAlbum: () -> Unit
+) {
+    SectionTitle("工具")
+    Box(Modifier.padding(horizontal = UiTokens.screenPadding)) {
+        GroupedCard {
+            GroupedRow(
+                title = "公式搜索",
+                subtitle = "按名称/专题查基础公式",
+                icon = Icons.Filled.Functions,
+                trailingText = "${Repo.formulas.size} 条",
+                onClick = onToggleFormula
+            )
+            GroupedRow(
+                title = "图形演示",
+                subtitle = "函数与物理/化学动态模型",
+                icon = Icons.Filled.ShowChart,
+                iconContainer = MaterialTheme.colorScheme.tertiaryContainer,
+                iconTint = MaterialTheme.colorScheme.onTertiaryContainer,
+                trailingText = "${Repo.demos.size} 个",
+                onClick = { onNavigate("demos") }
+            )
+            GroupedRow(
+                title = "浏览器",
+                subtitle = "内置浏览器，收藏与历史",
+                icon = Icons.Filled.Language,
+                iconContainer = MaterialTheme.colorScheme.secondaryContainer,
+                iconTint = MaterialTheme.colorScheme.onSecondaryContainer,
+                onClick = { onNavigate("browser") }
+            )
+            GroupedRow(
+                title = "拍照",
+                subtitle = "拍照识别解题",
+                icon = Icons.Filled.CameraAlt,
+                onClick = onTakePhoto
+            )
+            GroupedRow(
+                title = "相册",
+                subtitle = "从相册选择图片识别解题",
+                icon = Icons.Filled.Image,
+                showDivider = false,
+                onClick = onPickAlbum
+            )
+        }
+    }
+    AnimatedVisibility(
+        visible = formulaOpen,
+        enter = expandVertically(uiSpring()) + fadeIn(uiSpring()),
+        exit = shrinkVertically(uiSpring()) + fadeOut(uiSpring())
+    ) {
+        Column(
+            Modifier.padding(
+                horizontal = UiTokens.screenPadding, vertical = 12.dp
+            )
+        ) {
+            OutlinedTextField(
+                value = formulaQuery,
+                onValueChange = onFormulaQuery,
+                label = { Text("搜公式：如 等差数列 / 欧姆定律") },
+                leadingIcon = { Icon(Icons.Filled.Search, contentDescription = null) },
+                singleLine = true,
+                shape = RoundedCornerShape(16.dp),
+                modifier = Modifier.fillMaxWidth()
+            )
+            val hits = remember(formulaQuery) {
+                val q = formulaQuery.trim()
+                if (q.isEmpty()) Repo.formulas.take(20)
+                else Repo.formulas.filter {
+                    it.name.contains(q) || it.topic.contains(q) ||
+                        it.latex.contains(q) || it.subject.contains(q)
+                }
+            }
+            Text(
+                "共 ${Repo.formulas.size} 条公式，命中 ${hits.size} 条",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.padding(vertical = 8.dp)
+            )
+            hits.take(30).forEach { f ->
+                Card(
+                    Modifier.fillMaxWidth().padding(vertical = 4.dp),
+                    shape = RoundedCornerShape(UiTokens.cardRadius),
+                    colors = glassCardColors(),
+                    border = glassCardBorder()
+                ) {
+                    Column(Modifier.padding(UiTokens.cardPadding)) {
+                        Text(f.name, style = MaterialTheme.typography.titleSmall)
+                        // 独立公式真排版：分数横线只覆盖分子分母宽度、居中紧凑
+                        MathFormula(f.latex, fontSize = 18f)
+                        if (f.cond.isNotBlank()) {
+                            LatexText("条件：${f.cond}", style = MaterialTheme.typography.bodySmall)
+                        }
+                        if (f.note.isNotBlank()) {
+                            LatexText(f.note, style = MaterialTheme.typography.bodySmall)
+                        }
+                        Text(
+                            "${f.topic} · ${subjectName(f.subject)}",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+/** 二级层级（册/章节/模块）分组列表：整组一张白卡。 */
+@Composable
+private fun LevelGroupedList(
+    rows: List<Triple<String, String, String>>,
+    icon: ImageVector,
+    onRow: (String) -> Unit
+) {
+    if (rows.isEmpty()) return
+    Box(
+        Modifier.padding(
+            start = UiTokens.screenPadding, end = UiTokens.screenPadding,
+            top = 6.dp, bottom = 28.dp
+        )
+    ) {
+        GroupedCard {
+            rows.forEachIndexed { index, (title, subtitle, key) ->
+                GroupedRow(
+                    title = title,
+                    subtitle = subtitle,
+                    icon = icon,
+                    showDivider = index != rows.lastIndex,
+                    onClick = { onRow(key) }
+                )
+            }
         }
     }
 }
@@ -449,47 +1019,6 @@ private fun chapterOf(moduleId: Int): String {
     return Repo.catalog.chapterOf(m)
 }
 
-@Composable
-private fun SubjectCard(name: String, subtitle: String, onClick: () -> Unit) {
-    val scale by animateFloatAsState(
-        targetValue = 1f,
-        animationSpec = spring(stiffness = Spring.StiffnessMediumLow),
-        label = "card"
-    )
-    Card(
-        modifier = Modifier
-            .fillMaxWidth()
-            .padding(horizontal = 12.dp, vertical = 6.dp)
-            .heightIn(min = 64.dp)
-            .scale(scale)
-            .clickable(onClick = onClick),
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer)
-    ) {
-        Column(Modifier.padding(16.dp)) {
-            Text(name, style = MaterialTheme.typography.titleLarge)
-            Text(subtitle, style = MaterialTheme.typography.bodyMedium)
-        }
-    }
-}
-
-@Composable
-private fun LevelRow(title: String, subtitle: String, onClick: () -> Unit) {
-    Card(
-        modifier = Modifier
-            .fillMaxWidth()
-            .padding(horizontal = 12.dp, vertical = 5.dp)
-            .heightIn(min = 56.dp)
-            .clickable(onClick = onClick),
-        colors = glassCardColors(),
-        border = glassCardBorder()
-    ) {
-        Column(Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) {
-            Text(title, style = MaterialTheme.typography.titleMedium)
-            Text(subtitle, style = MaterialTheme.typography.bodySmall)
-        }
-    }
-}
-
 // ---------- 模块详情：考点五段式（版式与网页版一致） ----------
 // 每条二级考点点开即是五段式全文（网页版点开展开考点）；公式/关键词/考频保留在模块级。
 @Composable
@@ -503,8 +1032,8 @@ private fun ModuleDetailContent(m: CatalogModule) {
         lessonsReady = true
     }
 
-    Column(Modifier.padding(16.dp)) {
-        Text(m.name, style = MaterialTheme.typography.titleLarge)
+    Column(Modifier.padding(horizontal = UiTokens.screenPadding, vertical = 8.dp)) {
+        Text(m.name, style = MaterialTheme.typography.headlineMedium)
         Spacer(Modifier.height(8.dp))
         Text("考点（${m.points.size}）", style = MaterialTheme.typography.titleMedium)
         Spacer(Modifier.height(8.dp))
@@ -513,12 +1042,19 @@ private fun ModuleDetailContent(m: CatalogModule) {
             val isOpen = expanded.contains(key)
             Card(
                 Modifier.fillMaxWidth().padding(vertical = 5.dp),
+                shape = RoundedCornerShape(UiTokens.groupRadius),
                 colors = glassCardColors(),
-                border = glassCardBorder()
+                border = glassCardBorder(),
+                elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
             ) {
-                Column(Modifier.padding(12.dp)) {
+                Column(Modifier.padding(UiTokens.cardPadding)) {
+                    val chevronRotation by animateFloatAsState(
+                        targetValue = if (isOpen) 180f else 0f,
+                        animationSpec = uiSpring(),
+                        label = "point-chevron"
+                    )
                     Row(
-                        Modifier.fillMaxWidth().clickable {
+                        Modifier.fillMaxWidth().heightIn(min = UiTokens.minTouch).clickable {
                             expanded = if (isOpen) expanded - key else expanded + key
                         },
                         verticalAlignment = Alignment.CenterVertically
@@ -527,13 +1063,18 @@ private fun ModuleDetailContent(m: CatalogModule) {
                         Icon(
                             Icons.Filled.KeyboardArrowDown,
                             contentDescription = if (isOpen) "收起" else "展开",
-                            modifier = Modifier.rotate(if (isOpen) 180f else 0f)
+                            tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                            modifier = Modifier.rotate(chevronRotation)
                         )
                     }
                     if (!p.note.isNullOrBlank()) {
                         Text(p.note, style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 2.dp))
                     }
-                    if (isOpen) {
+                    AnimatedVisibility(
+                        visible = isOpen,
+                        enter = expandVertically(uiSpring()) + fadeIn(uiSpring()),
+                        exit = shrinkVertically(uiSpring()) + fadeOut(uiSpring())
+                    ) {
                         val lesson = Repo.lessonFor(m.id, i + 1)
                         if (lesson != null) {
                             LessonFivePart(lesson)
@@ -541,7 +1082,7 @@ private fun ModuleDetailContent(m: CatalogModule) {
                             Text(
                                 "本考点五段式内容缺失（review-lessons.json 中无 $key）。",
                                 style = MaterialTheme.typography.bodySmall,
-                                color = Color(0xFFB3261E),
+                                color = MaterialTheme.colorScheme.error,
                                 modifier = Modifier.padding(top = 12.dp)
                             )
                         } else {
@@ -567,7 +1108,11 @@ private fun ModuleDetailContent(m: CatalogModule) {
             Text("考频：${m.frequency}", style = MaterialTheme.typography.bodyMedium)
         }
         Spacer(Modifier.height(12.dp))
-        LinearProgressIndicator(progress = { 0f }, modifier = Modifier.fillMaxWidth())
+        LinearProgressIndicator(
+            progress = { 0f },
+            modifier = Modifier.fillMaxWidth().height(6.dp).clip(CircleShape),
+            trackColor = MaterialTheme.colorScheme.surfaceVariant
+        )
         Text("本模块进度：未开始（进度统计随做题记录更新，v9.1 接入）", style = MaterialTheme.typography.bodySmall)
     }
 }
@@ -591,8 +1136,8 @@ private fun LessonFivePart(lesson: ReviewLesson) {
                 lesson.steps.forEach { LatexText(it) }
                 Row(
                     Modifier.fillMaxWidth()
-                        .background(Color(0x14007AFF), RoundedCornerShape(11.dp))
-                        .padding(10.dp)
+                        .background(MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.55f), RoundedCornerShape(14.dp))
+                        .padding(12.dp)
                 ) {
                     Text("理解技巧：", fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
                     LatexText(lesson.tip, modifier = Modifier.weight(1f))
@@ -603,7 +1148,7 @@ private fun LessonFivePart(lesson: ReviewLesson) {
             Card(
                 colors = CardDefaults.cardColors(containerColor = Color.White),
                 border = glassCardBorder(),
-                shape = RoundedCornerShape(12.dp)
+                shape = RoundedCornerShape(16.dp)
             ) {
                 Column {
                     FigureSvgView(lesson.figureSvg)
@@ -630,7 +1175,11 @@ private fun LessonFivePart(lesson: ReviewLesson) {
                         fontWeight = FontWeight.SemiBold
                     )
                 }
-                if (showSolution) {
+                AnimatedVisibility(
+                    visible = showSolution,
+                    enter = expandVertically(uiSpring()) + fadeIn(uiSpring()),
+                    exit = shrinkVertically(uiSpring()) + fadeOut(uiSpring())
+                ) {
                     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                         lesson.example.sol.forEach { LatexText(it) }
                         Row {
@@ -652,8 +1201,8 @@ private fun LessonFivePart(lesson: ReviewLesson) {
         }
         Row(
             Modifier.fillMaxWidth()
-                .background(Color(0x12FF3B30), RoundedCornerShape(11.dp))
-                .padding(10.dp)
+                .background(MaterialTheme.colorScheme.errorContainer.copy(alpha = 0.55f), RoundedCornerShape(14.dp))
+                .padding(12.dp)
         ) {
             Text("易错提醒：", fontWeight = FontWeight.Bold)
             // 网页版渲染时去掉 pitfall 开头的“易错：”（标题已承担）

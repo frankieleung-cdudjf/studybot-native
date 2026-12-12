@@ -29,6 +29,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import com.tifen.review.data.Store
 import com.tifen.review.ui.EmptyHint
+import com.tifen.review.ui.ScreenTitle
 import com.tifen.review.ui.SectionTitle
 import kotlinx.coroutines.launch
 
@@ -64,7 +65,7 @@ fun BrowserScreen() {
     }
 
     Column(Modifier.fillMaxSize()) {
-        Text("浏览器", style = MaterialTheme.typography.titleLarge, modifier = Modifier.padding(16.dp, 12.dp, 16.dp, 4.dp))
+        ScreenTitle("浏览器")
         Text(
             "App 内浏览器（Chrome Custom Tabs）。视频在系统浏览器内原生播放；下载的文件进“我的 → 下载管理 → 浏览器下载”。",
             style = MaterialTheme.typography.bodySmall,

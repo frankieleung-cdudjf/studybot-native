@@ -8,6 +8,442 @@ import SwiftUI
 import PDFKit
 import Combine
 
+// MARK: - 共用视觉层（线 B：搜索 / 习题 / 教材 / 浏览器 / 我的 / 演示）
+//
+// 复用线 A 的 LiquidGlass：GlassBackground（MeshGradient）、SBAnim 弹簧、
+// PressableButtonStyle 按压反馈、SBColor 色板、glassCard 标准材质卡。
+// 本层只补页面级组件：卡片 24 连续曲率、内层元素 16、分组白卡行、
+// 双列玻璃统计卡（大数字滚动）、占比条、圆角柱状图（虚线均值 + 标注）、
+// 深色详情头图、淡入上移入场。纯视觉，不含任何业务逻辑。
+
+/// 玻璃胶囊按钮：替代 .bordered。材质底 + 顶部亮边 + 按压缩放；
+/// filled 时为 tint 实底（次级主操作），destructive 传 tint: .red。
+struct SBGlassCapsuleButtonStyle: ButtonStyle {
+    var tint: Color = SBColor.brand
+    var filled: Bool = false
+    @Environment(\.accessibilityReduceTransparency) private var reduceTransparency
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.colorScheme) private var colorScheme
+
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .font(.subheadline.weight(.semibold))
+            .foregroundStyle(filled ? Color.white : tint)
+            .padding(.horizontal, 14)
+            .frame(minHeight: 40)
+            .background {
+                ZStack {
+                    if filled {
+                        Capsule().fill(LinearGradient(
+                            colors: [tint.opacity(0.92), tint],
+                            startPoint: .topLeading, endPoint: .bottomTrailing))
+                    } else if reduceTransparency {
+                        Capsule().fill(Color(.secondarySystemGroupedBackground))
+                    } else {
+                        Capsule().fill(Material.ultraThinMaterial)
+                        Capsule().fill(tint.opacity(colorScheme == .dark ? 0.18 : 0.10))
+                    }
+                }
+            }
+            .overlay(
+                Capsule().strokeBorder(
+                    LinearGradient(
+                        colors: [Color.white.opacity(colorScheme == .dark ? 0.30 : 0.60),
+                                 Color.white.opacity(0.06)],
+                        startPoint: .top, endPoint: .bottom),
+                    lineWidth: 1)
+            )
+            .shadow(color: tint.opacity(filled ? 0.28 : 0.10), radius: 8, x: 0, y: 3)
+            .scaleEffect(configuration.isPressed && !reduceMotion ? 0.96 : 1)
+            .animation(SBAnim.press, value: configuration.isPressed)
+    }
+}
+
+/// 彩色图标砖：渐变底 + 白图标，内层圆角 12（卡 24 / 内层 16 体系下的小件）。
+struct SBIconTile: View {
+    var systemImage: String
+    var tint: Color = SBColor.brand
+    var size: CGFloat = 36
+
+    var body: some View {
+        Image(systemName: systemImage)
+            .font(.system(size: size * 0.46, weight: .semibold))
+            .foregroundStyle(.white)
+            .frame(width: size, height: size)
+            .background(
+                LinearGradient(colors: [tint.opacity(0.85), tint],
+                               startPoint: .topLeading, endPoint: .bottomTrailing),
+                in: RoundedRectangle(cornerRadius: size * 0.32, style: .continuous)
+            )
+            .overlay(
+                RoundedRectangle(cornerRadius: size * 0.32, style: .continuous)
+                    .strokeBorder(Color.white.opacity(0.35), lineWidth: 0.5)
+            )
+            .shadow(color: tint.opacity(0.30), radius: 6, x: 0, y: 3)
+    }
+}
+
+/// insetGrouped 分组白卡行：图标砖 + 标题/副题 + 右侧详情。
+struct SBGroupedRow: View {
+    var icon: String
+    var title: String
+    var subtitle: String? = nil
+    var detail: String? = nil
+    var tint: Color = SBColor.brand
+
+    var body: some View {
+        HStack(spacing: 12) {
+            SBIconTile(systemImage: icon, tint: tint)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(title).font(.body).foregroundStyle(.primary).lineLimit(1)
+                if let subtitle, !subtitle.isEmpty {
+                    Text(subtitle).font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                }
+            }
+            Spacer(minLength: 8)
+            if let detail, !detail.isEmpty {
+                Text(detail).font(.subheadline).foregroundStyle(.secondary).lineLimit(1)
+            }
+        }
+        .frame(minHeight: 48)
+        .contentShape(Rectangle())
+    }
+}
+
+/// 分组标题：小字大写感 + 可选副题，贴合 iOS 设置 / 健康分组头。
+struct SBSectionHeader: View {
+    var title: String
+    var subtitle: String? = nil
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 2) {
+            Text(title)
+                .font(.footnote.weight(.semibold))
+                .foregroundStyle(.secondary)
+                .textCase(.uppercase)
+            if let subtitle, !subtitle.isEmpty {
+                Text(subtitle).font(.caption2).foregroundStyle(.secondary).textCase(nil)
+            }
+        }
+    }
+}
+
+/// 胶囊标签：类型 / 时长 / 结构等元信息，选中态实底。
+struct SBChip: View {
+    var text: String
+    var systemImage: String? = nil
+    var tint: Color = SBColor.brand
+    var selected: Bool = false
+
+    var body: some View {
+        HStack(spacing: 4) {
+            if let systemImage {
+                Image(systemName: systemImage).font(.caption2.weight(.semibold))
+            }
+            Text(text).font(.caption.weight(.medium)).lineLimit(1)
+        }
+        .foregroundStyle(selected ? Color.white : tint)
+        .padding(.horizontal, 9)
+        .padding(.vertical, 4)
+        .background(selected ? AnyShapeStyle(tint) : AnyShapeStyle(tint.opacity(0.12)),
+                    in: Capsule())
+        .overlay(Capsule().strokeBorder(tint.opacity(selected ? 0 : 0.18), lineWidth: 0.5))
+    }
+}
+
+/// 双列玻璃统计卡：图标砖 + 大数字滚动（numericText）+ 单位/副题。
+/// value 为真实计数；valueText 非空时直接显示文本（如得分、文件大小）。
+struct SBStatCard: View {
+    var title: String
+    var value: Int
+    var unit: String = ""
+    var icon: String
+    var tint: Color = SBColor.brand
+    var subtitle: String? = nil
+    var valueText: String? = nil
+    @State private var shown: Int = 0
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            HStack(spacing: 8) {
+                SBIconTile(systemImage: icon, tint: tint, size: 30)
+                Text(title).font(.subheadline.weight(.medium))
+                    .foregroundStyle(.secondary).lineLimit(1)
+                Spacer(minLength: 0)
+            }
+            HStack(alignment: .firstTextBaseline, spacing: 4) {
+                if let valueText {
+                    Text(valueText)
+                        .font(.system(size: 30, weight: .bold, design: .rounded))
+                        .lineLimit(1).minimumScaleFactor(0.6)
+                } else {
+                    Text(shown, format: .number)
+                        .font(.system(size: 30, weight: .bold, design: .rounded))
+                        .contentTransition(.numericText(value: Double(shown)))
+                        .lineLimit(1).minimumScaleFactor(0.6)
+                }
+                if !unit.isEmpty {
+                    Text(unit).font(.subheadline.weight(.medium)).foregroundStyle(.secondary)
+                }
+            }
+            if let subtitle, !subtitle.isEmpty {
+                Text(subtitle).font(.caption).foregroundStyle(.secondary).lineLimit(2)
+            }
+        }
+        .padding(14)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .glassCard(cornerRadius: 24)
+        .onAppear {
+            if reduceMotion { shown = value }
+            else { withAnimation(SBAnim.count) { shown = value } }
+        }
+        .onChange(of: value) { _, newValue in
+            if reduceMotion { shown = newValue }
+            else { withAnimation(SBAnim.count) { shown = newValue } }
+        }
+    }
+}
+
+/// 双列统计网格容器（两列等宽，间距 12）。
+struct SBStatGrid<Content: View>: View {
+    @ViewBuilder var content: Content
+    var body: some View {
+        LazyVGrid(columns: [GridItem(.flexible(), spacing: 12),
+                            GridItem(.flexible(), spacing: 12)],
+                  spacing: 12) { content }
+    }
+}
+
+/// 占比条：标签 + 数值/百分比 + 胶囊轨道填充（弹簧生长）。
+struct SBProportionBar: View {
+    var label: String
+    var value: Int
+    var total: Int
+    var tint: Color = SBColor.brand
+    var valueText: String? = nil
+    @State private var grown = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    private var fraction: Double {
+        total > 0 ? min(1, max(0, Double(value) / Double(total))) : 0
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 5) {
+            HStack(spacing: 6) {
+                Text(label).font(.subheadline).lineLimit(1)
+                Spacer(minLength: 8)
+                Text(valueText ?? "\(value)/\(total)")
+                    .font(.caption.monospacedDigit()).foregroundStyle(.secondary)
+                Text("\(Int((fraction * 100).rounded()))%")
+                    .font(.caption.weight(.semibold).monospacedDigit())
+                    .foregroundStyle(tint)
+            }
+            GeometryReader { geo in
+                ZStack(alignment: .leading) {
+                    Capsule().fill(Color.primary.opacity(0.08))
+                    Capsule()
+                        .fill(LinearGradient(colors: [tint.opacity(0.75), tint],
+                                             startPoint: .leading, endPoint: .trailing))
+                        .frame(width: max(6, geo.size.width * (grown ? fraction : 0)))
+                }
+            }
+            .frame(height: 8)
+        }
+        .onAppear {
+            if reduceMotion { grown = true }
+            else { withAnimation(SBAnim.spring) { grown = true } }
+        }
+    }
+}
+
+/// 柱状图数据项。
+struct SBBarItem: Identifiable {
+    var id: String { label }
+    var label: String
+    var value: Int
+    var tint: Color = SBColor.brand
+}
+
+/// 圆角柱状图：柱顶数值标注、底部类目、虚线均值线 + 均值标注，入场弹簧生长。
+struct SBBarChart: View {
+    var items: [SBBarItem]
+    var height: CGFloat = 150
+    @State private var grown = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    private var maxValue: Int { max(1, items.map(\.value).max() ?? 1) }
+    private var mean: Double {
+        items.isEmpty ? 0 : Double(items.reduce(0) { $0 + $1.value }) / Double(items.count)
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack {
+                Spacer()
+                HStack(spacing: 5) {
+                    HStack(spacing: 3) {
+                        ForEach(0..<3, id: \.self) { _ in
+                            Capsule().fill(Color.secondary).frame(width: 5, height: 1.5)
+                        }
+                    }
+                    Text("均值 \(Int(mean.rounded()))")
+                        .font(.caption2.monospacedDigit()).foregroundStyle(.secondary)
+                }
+            }
+            GeometryReader { geo in
+                let plotH = geo.size.height - 34
+                let meanY = plotH - plotH * CGFloat(mean / Double(maxValue))
+                ZStack(alignment: .topLeading) {
+                    // 虚线均值线
+                    Path { path in
+                        path.move(to: CGPoint(x: 0, y: meanY + 16))
+                        path.addLine(to: CGPoint(x: geo.size.width, y: meanY + 16))
+                    }
+                    .stroke(Color.secondary.opacity(0.55),
+                            style: StrokeStyle(lineWidth: 1, dash: [5, 4]))
+                    HStack(alignment: .bottom, spacing: 10) {
+                        ForEach(items) { item in
+                            VStack(spacing: 4) {
+                                Text("\(item.value)")
+                                    .font(.caption2.weight(.semibold).monospacedDigit())
+                                    .foregroundStyle(item.tint)
+                                    .lineLimit(1).minimumScaleFactor(0.7)
+                                RoundedRectangle(cornerRadius: 7, style: .continuous)
+                                    .fill(LinearGradient(
+                                        colors: [item.tint.opacity(0.65), item.tint],
+                                        startPoint: .top, endPoint: .bottom))
+                                    .frame(height: max(4, plotH * CGFloat(item.value)
+                                                         / CGFloat(maxValue)
+                                                         * (grown ? 1 : 0.02)))
+                                Text(item.label)
+                                    .font(.caption2).foregroundStyle(.secondary)
+                                    .lineLimit(1).minimumScaleFactor(0.7)
+                            }
+                            .frame(maxWidth: .infinity)
+                        }
+                    }
+                    .frame(height: geo.size.height, alignment: .bottom)
+                }
+            }
+            .frame(height: height)
+        }
+        .onAppear {
+            if reduceMotion { grown = true }
+            else { withAnimation(SBAnim.spring) { grown = true } }
+        }
+    }
+}
+
+/// 深色详情头图：深蓝渐变 + 装饰光晕 + 玻璃图标砖 + 白字标题/副题 + 可选徽标。
+/// 用于整卷预览 / 交卷成绩 / 做题 / 生成成功等详情页头部。
+struct SBDetailHeader: View {
+    var title: String
+    var subtitle: String? = nil
+    var icon: String
+    var tint: Color = SBColor.brand
+    var badge: String? = nil
+
+    var body: some View {
+        HStack(alignment: .top, spacing: 14) {
+            Image(systemName: icon)
+                .font(.system(size: 22, weight: .semibold))
+                .foregroundStyle(.white)
+                .frame(width: 52, height: 52)
+                .background(Color.white.opacity(0.16),
+                            in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+                .overlay(
+                    RoundedRectangle(cornerRadius: 16, style: .continuous)
+                        .strokeBorder(Color.white.opacity(0.35), lineWidth: 0.5)
+                )
+            VStack(alignment: .leading, spacing: 4) {
+                if let badge, !badge.isEmpty {
+                    Text(badge)
+                        .font(.caption2.weight(.bold))
+                        .foregroundStyle(.white.opacity(0.92))
+                        .padding(.horizontal, 8).padding(.vertical, 3)
+                        .background(Color.white.opacity(0.18), in: Capsule())
+                }
+                Text(title)
+                    .font(.title3.weight(.bold)).foregroundStyle(.white)
+                    .lineLimit(3)
+                if let subtitle, !subtitle.isEmpty {
+                    Text(subtitle)
+                        .font(.subheadline).foregroundStyle(.white.opacity(0.78))
+                        .lineLimit(3)
+                }
+            }
+            Spacer(minLength: 0)
+        }
+        .padding(18)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background {
+            ZStack {
+                LinearGradient(
+                    colors: [Color(red: 0.05, green: 0.09, blue: 0.22),
+                             tint.opacity(0.82),
+                             Color(red: 0.10, green: 0.16, blue: 0.38)],
+                    startPoint: .topLeading, endPoint: .bottomTrailing)
+                Circle().fill(Color.white.opacity(0.14))
+                    .frame(width: 150, height: 150)
+                    .offset(x: 130, y: -70)
+                Circle().fill(tint.opacity(0.45))
+                    .frame(width: 110, height: 110)
+                    .offset(x: 170, y: 55)
+            }
+        }
+        .clipShape(RoundedRectangle(cornerRadius: 24, style: .continuous))
+        .overlay(
+            RoundedRectangle(cornerRadius: 24, style: .continuous)
+                .strokeBorder(Color.white.opacity(0.22), lineWidth: 1)
+        )
+        .shadow(color: tint.opacity(0.30), radius: 16, x: 0, y: 8)
+    }
+}
+
+/// 入场动画：淡入 + 上移，SBAnim 弹簧；减弱动效时直接呈现。
+struct SBAppearModifier: ViewModifier {
+    var delay: Double = 0
+    @State private var shown = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    func body(content: Content) -> some View {
+        content
+            .opacity(shown || reduceMotion ? 1 : 0)
+            .offset(y: shown || reduceMotion ? 0 : 14)
+            .onAppear {
+                guard !shown else { return }
+                if reduceMotion { shown = true }
+                else {
+                    withAnimation(SBAnim.fadeUp(delay: delay)) { shown = true }
+                }
+            }
+    }
+}
+
+extension View {
+    /// 淡入上移入场（delay 做分组错峰）。
+    func sbAppear(_ delay: Double = 0) -> some View {
+        modifier(SBAppearModifier(delay: delay))
+    }
+
+    /// 24 圆角玻璃卡行：内边距 14 + glassCard(24)，列表行配 clear 背景/隐藏分隔线。
+    func sbCardRow() -> some View {
+        padding(14)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .glassCard(cornerRadius: 24)
+    }
+
+    /// 详情 sheet：large detent + 拖拽条 + 28 圆角。
+    func sbSheetStyle() -> some View {
+        presentationDetents([.large])
+            .presentationDragIndicator(.visible)
+            .presentationCornerRadius(28)
+    }
+}
+
+
 struct SearchView: View {
     @EnvironmentObject private var store: DataStore
     @EnvironmentObject private var downloads: DownloadManager
@@ -45,10 +481,20 @@ struct SearchView: View {
         .sorted { ($0.year, $0.id) > ($1.year, $1.id) }
     }
 
+    private var realPaperCount: Int {
+        store.papers.filter { $0.kind == "paper" && $0.examType != "mock" }.count
+    }
+    private var mockPaperCount: Int {
+        store.papers.filter { $0.kind == "paper" && $0.examType == "mock" }.count
+    }
+    private var previewableCount: Int {
+        store.papers.filter { store.previewPaperByEntryId[$0.id] != nil || $0.url != nil }.count
+    }
+
     var body: some View {
         NavigationStack {
             VStack(spacing: 0) {
-                VStack(spacing: 8) {
+                VStack(spacing: 12) {
                     TextField("搜索真题：年份 / 省份 / 科目 / 关键词", text: $query)
                         .glassField()
                     HStack(spacing: 8) {
@@ -66,6 +512,8 @@ struct SearchView: View {
                         .pickerStyle(.menu)
                         Spacer()
                     }
+                    .padding(.horizontal, 12).padding(.vertical, 4)
+                    .glassCard(cornerRadius: 16)
                     HStack(spacing: 12) {
                         Button { showExamList = true } label: {
                             Label("真题演练", systemImage: "timer")
@@ -76,12 +524,29 @@ struct SearchView: View {
                             Label("考点匹配出题", systemImage: "list.bullet.rectangle")
                                 .frame(maxWidth: .infinity, minHeight: 44)
                         }
-                        .buttonStyle(.bordered)
+                        .buttonStyle(SBGlassCapsuleButtonStyle())
                     }
-                    Text("真题库：\(store.papers.filter { $0.kind == "paper" && $0.examType != "mock" }.count) 套试卷（\(store.papers.filter { $0.examType != "mock" }.count) 条索引，试卷与答案分离），模拟卷库：\(store.papers.filter { $0.kind == "paper" && $0.examType == "mock" }.count) 套（\(store.papers.filter { $0.examType == "mock" }.count) 条索引）；预览无需下载：有结构化数据的本地整卷预览（题目/答案可切换），其余有直链的在线预览，可预览 \(store.papers.filter { store.previewPaperByEntryId[$0.id] != nil || $0.url != nil }.count)/\(store.papers.count) 条；结构化可演练 \(store.structuredPapers.count) 套 / \(store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 题。")
-                        .font(.footnote)
-                        .foregroundStyle(.secondary)
-                        .frame(maxWidth: .infinity, alignment: .leading)
+                    SBStatGrid {
+                        SBStatCard(title: "真题试卷", value: realPaperCount, unit: "套",
+                                   icon: "doc.text.fill", tint: .blue,
+                                   subtitle: "\(store.papers.filter { $0.examType != "mock" }.count) 条索引 · 试卷与答案分离")
+                        SBStatCard(title: "模拟试卷", value: mockPaperCount, unit: "套",
+                                   icon: "doc.on.doc.fill", tint: .indigo,
+                                   subtitle: "\(store.papers.filter { $0.examType == "mock" }.count) 条索引 · 试卷与答案分离")
+                    }
+                    .sbAppear(0.05)
+                    VStack(alignment: .leading, spacing: 8) {
+                        SBProportionBar(label: "可预览占比（本地整卷 / 在线原卷）",
+                                        value: previewableCount, total: store.papers.count,
+                                        tint: .teal)
+                        Text("预览无需下载：有结构化数据的本地整卷预览（题目/答案可切换），其余有直链的在线预览；结构化可演练 \(store.structuredPapers.count) 套 / \(store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 题。")
+                            .font(.footnote)
+                            .foregroundStyle(.secondary)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                    }
+                    .padding(14)
+                    .glassCard(cornerRadius: 24)
+                    .sbAppear(0.1)
                 }
                 .padding()
                 List {
@@ -91,6 +556,8 @@ struct SearchView: View {
                     ForEach(filtered) { entry in
                         PaperRowView(entry: entry, onPreview: { previewEntry = entry })
                             .listRowBackground(Color.clear)
+                            .listRowSeparator(.hidden)
+                            .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
                     }
                 }
                 .listStyle(.plain)
@@ -107,9 +574,10 @@ struct SearchView: View {
                         .navigationTitle(entry.filename)
                         .navigationBarTitleDisplayMode(.inline)
                 }
+                .sbSheetStyle()
             }
-            .sheet(isPresented: $showExamList) { ExamListView() }
-            .sheet(isPresented: $showTopicMatch) { TopicMatchView() }
+            .sheet(isPresented: $showExamList) { ExamListView().sbSheetStyle() }
+            .sheet(isPresented: $showTopicMatch) { TopicMatchView().sbSheetStyle() }
         }
     }
 }
@@ -132,25 +600,32 @@ struct PaperRowView: View {
         let downloaded = downloads.isDownloaded(id: entry.id)
         let state = downloads.states[entry.id]
         let progress = downloads.progress[entry.id] ?? 0
-        VStack(alignment: .leading, spacing: 6) {
-            HStack(alignment: .top) {
-                VStack(alignment: .leading, spacing: 2) {
+        VStack(alignment: .leading, spacing: 10) {
+            HStack(alignment: .top, spacing: 12) {
+                SBIconTile(systemImage: entry.kind == "paper" ? "doc.text.fill" : "checkmark.seal.fill",
+                           tint: entry.kind == "paper" ? .blue : .teal, size: 40)
+                VStack(alignment: .leading, spacing: 4) {
                     Text("\(entry.year)年\(entry.province)\(entry.subject)\(entry.kind == "paper" ? "试卷" : "答案解析")")
                         .font(.headline)
                     Text(entry.filename)
                         .font(.caption)
                         .foregroundStyle(.secondary)
-                    HStack(spacing: 8) {
+                        .lineLimit(1)
+                    HStack(spacing: 6) {
+                        SBChip(text: entry.examType == "mock" ? "模拟卷" : "真题",
+                               tint: entry.examType == "mock" ? .indigo : .blue)
                         if let size = entry.size {
-                            Text(ByteCountFormatter.string(fromByteCount: Int64(size), countStyle: .file))
+                            SBChip(text: ByteCountFormatter.string(fromByteCount: Int64(size), countStyle: .file),
+                                   systemImage: "internaldrive", tint: .gray)
                         }
-                        if let d = entry.duration { Text("时长 \(d) 分钟") }
+                        if let d = entry.duration {
+                            SBChip(text: "\(d) 分钟", systemImage: "timer", tint: .orange)
+                        }
                         if let s = entry.structure {
-                            Text("客观 \(s.objective ?? 0) · 主观 \(s.subjective ?? 0)")
+                            SBChip(text: "客观 \(s.objective ?? 0) · 主观 \(s.subjective ?? 0)",
+                                   systemImage: "list.number", tint: .purple)
                         }
                     }
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
                 }
                 Spacer()
                 Button {
@@ -160,29 +635,29 @@ struct PaperRowView: View {
                         .foregroundStyle(favorites.favoritePaperIds.contains(entry.id) ? .yellow : .secondary)
                 }
                 .frame(minWidth: 44, minHeight: 44)
-                .buttonStyle(.plain)
+                .buttonStyle(PressableButtonStyle())
             }
             HStack(spacing: 8) {
                 Button(previewLabel) { onPreview() }
-                    .buttonStyle(.bordered)
+                    .buttonStyle(SBGlassCapsuleButtonStyle())
                     .frame(minHeight: 44)
                 if downloaded {
                     if let record = downloads.record(id: entry.id) {
                         NavigationLink(destination: LocalPDFView(url: downloads.localURL(for: record), title: entry.filename)) {
                             Text("打开已下载")
                         }
-                        .buttonStyle(.bordered)
+                        .buttonStyle(SBGlassCapsuleButtonStyle())
                     }
                     Button(role: .destructive) { downloads.deleteDownload(id: entry.id) } label: {
                         Text("删除")
                     }
-                    .buttonStyle(.bordered)
+                    .buttonStyle(SBGlassCapsuleButtonStyle(tint: .red))
                     .frame(minHeight: 44)
                 } else if state == .downloading {
                     ProgressView(value: progress).frame(width: 80)
                     Text("\(Int(progress * 100))%").font(.caption).foregroundStyle(.secondary)
                     Button("暂停") { downloads.pauseDownload(id: entry.id) }
-                        .buttonStyle(.bordered)
+                        .buttonStyle(SBGlassCapsuleButtonStyle())
                         .frame(minHeight: 44)
                 } else if entry.url != nil {
                     Button(state == .paused ? "继续下载" : "下载") {
@@ -205,7 +680,8 @@ struct PaperRowView: View {
                 Text("下载失败，可重试。").font(.caption).foregroundStyle(.red)
             }
         }
-        .padding(.vertical, 6)
+        .sbCardRow()
+        .sbAppear()
     }
 }
 
@@ -245,6 +721,7 @@ struct LocalPDFView: View {
                 LoadingView(text: "正在打开 PDF…")
             }
         }
+        .background(GlassBackground())
         .navigationTitle(title)
         .navigationBarTitleDisplayMode(.inline)
         .onAppear {
@@ -271,6 +748,7 @@ struct OnlinePDFView: View {
                 EmptyStateView(text: errorText ?? "在线预览加载失败，可改用下载后打开。", systemImage: "exclamationmark.triangle")
             }
         }
+        .background(GlassBackground())
         .task { await load() }
     }
 
@@ -335,11 +813,29 @@ struct StructuredPaperPreviewView: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            VStack(alignment: .leading, spacing: 8) {
-                Text("\(paperFile.paper.year)年\(paperFile.paper.province)\(paperFile.paper.subject) · 本地整卷预览（共 \(paperFile.questions.count) 题\(paperFile.paper.duration > 0 ? " · 时长 \(paperFile.paper.duration) 分钟" : "")\(paperFile.paper.totalScore > 0 ? " · 满分 \(formatNumber(paperFile.paper.totalScore)) 分" : "")）")
-                    .font(.subheadline).foregroundStyle(.secondary)
+            VStack(alignment: .leading, spacing: 12) {
+                SBDetailHeader(
+                    title: "\(paperFile.paper.year)年\(paperFile.paper.province)\(paperFile.paper.subject)",
+                    subtitle: "本地整卷预览 · 共 \(paperFile.questions.count) 题\(paperFile.paper.duration > 0 ? " · 时长 \(paperFile.paper.duration) 分钟" : "")\(paperFile.paper.totalScore > 0 ? " · 满分 \(formatNumber(paperFile.paper.totalScore)) 分" : "")",
+                    icon: "doc.text.fill", tint: .blue, badge: "整卷预览")
+                    .sbAppear()
+                SBStatGrid {
+                    SBStatCard(title: "题目总数", value: paperFile.questions.count, unit: "题",
+                               icon: "list.number", tint: .blue)
+                    SBStatCard(title: "满分", value: Int(paperFile.paper.totalScore), unit: "分",
+                               icon: "target", tint: .orange,
+                               subtitle: paperFile.paper.duration > 0 ? "时长 \(paperFile.paper.duration) 分钟" : nil,
+                               valueText: paperFile.paper.totalScore > 0 ? formatNumber(paperFile.paper.totalScore) : nil)
+                }
+                .sbAppear(0.05)
                 if let note = paperFile.answerNote, !note.isEmpty {
-                    Text(note).font(.footnote).foregroundStyle(.secondary)
+                    HStack(alignment: .top, spacing: 8) {
+                        Image(systemName: "info.circle.fill").foregroundStyle(.blue)
+                        Text(note).font(.footnote).foregroundStyle(.secondary)
+                    }
+                    .padding(12)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .glassCard(cornerRadius: 16)
                 }
                 Picker("预览内容", selection: $mode) {
                     Text("题目").tag(0)
@@ -347,6 +843,8 @@ struct StructuredPaperPreviewView: View {
                     if hasOnline { Text("原卷").tag(2) }
                 }
                 .pickerStyle(.segmented)
+                .padding(6)
+                .glassCard(cornerRadius: 16)
             }
             .padding()
             if mode == 2 && hasOnline {
@@ -356,6 +854,8 @@ struct StructuredPaperPreviewView: View {
                     ForEach(paperFile.questions) { q in
                         StructuredPreviewQuestionRow(question: q, showAnswer: mode == 1)
                             .listRowBackground(Color.clear)
+                            .listRowSeparator(.hidden)
+                            .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
                     }
                 }
                 .listStyle(.plain)
@@ -371,9 +871,16 @@ struct StructuredPreviewQuestionRow: View {
     var showAnswer: Bool
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 8) {
-            Text("第 \(question.no) 题 · \(question.type) · \(formatNumber(question.score)) 分\(question.elective == true ? " · 选考（二选一，只计一道）" : "")")
-                .font(.subheadline).foregroundStyle(.secondary)
+        VStack(alignment: .leading, spacing: 10) {
+            HStack(spacing: 6) {
+                SBChip(text: "第 \(question.no) 题", systemImage: "number", tint: .blue, selected: true)
+                SBChip(text: question.type, tint: .indigo)
+                SBChip(text: "\(formatNumber(question.score)) 分", systemImage: "target", tint: .orange)
+                if question.elective == true {
+                    SBChip(text: "选考（二选一，只计一道）", tint: .purple)
+                }
+                Spacer(minLength: 0)
+            }
             if showAnswer {
                 Text("答案：\((question.answer ?? "").isEmpty ? "见解析" : LatexRenderer.renderMixed(question.answer ?? ""))")
                     .font(.body)
@@ -386,13 +893,13 @@ struct StructuredPreviewQuestionRow: View {
                 }
                 if let figure = question.figure, !figure.isEmpty {
                     FigureSVGView(svg: figure)
-                        .clipShape(RoundedRectangle(cornerRadius: 10))
+                        .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                 }
             } else {
                 Text(LatexRenderer.renderMixed(question.stem)).font(.body)
                 if let figure = question.figure, !figure.isEmpty {
                     FigureSVGView(svg: figure)
-                        .clipShape(RoundedRectangle(cornerRadius: 10))
+                        .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                 }
                 ForEach(question.options ?? [], id: \.self) { opt in
                     Text(LatexRenderer.renderMixed(opt)).font(.body)
@@ -400,7 +907,8 @@ struct StructuredPreviewQuestionRow: View {
                 }
             }
         }
-        .padding(.vertical, 6)
+        .sbCardRow()
+        .sbAppear()
     }
 }
 
@@ -417,8 +925,10 @@ struct NoPreviewGuideView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
-                Label("这套试卷暂时无法在 App 内预览", systemImage: "doc.text.magnifyingglass")
-                    .font(.headline)
+                SBDetailHeader(title: "这套试卷暂时无法在 App 内预览",
+                               subtitle: "\(entry.year)年\(entry.province)\(entry.subject) · \(entry.filename)",
+                               icon: "doc.text.magnifyingglass", tint: .orange, badge: "预览说明")
+                    .sbAppear()
                 Text("原因：它还没有拆成题级结构化数据（无法本地整卷预览），也没有可直达的在线 PDF 地址（无法在线打开原卷）。这不是网络问题，换网络或重试都不会出现预览。")
                     .font(.subheadline).foregroundStyle(.secondary)
                 if let source = entry.source, !source.isEmpty {
@@ -464,24 +974,40 @@ struct ExamListView: View {
     var body: some View {
         NavigationStack {
             List {
-                Section(header: Text("已结构化 · 可演练（\(store.structuredPapers.count) 套 / \(store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 题）")) {
+                Section {
+                    SBStatGrid {
+                        SBStatCard(title: "可演练套卷", value: store.structuredPapers.count, unit: "套",
+                                   icon: "timer", tint: .blue,
+                                   subtitle: "目标 211 套真题")
+                        SBStatCard(title: "可演练题目", value: store.structuredPapers.reduce(0) { $0 + $1.questions.count },
+                                   unit: "题", icon: "list.number", tint: .teal)
+                    }
+                    .sbAppear()
+                    SBProportionBar(label: "结构化覆盖（目标口径）",
+                                    value: store.structuredPapers.count, total: 211, tint: .blue)
+                        .padding(14)
+                        .glassCard(cornerRadius: 24)
+                }
+                .listRowBackground(Color.clear)
+                .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
+                Section(header: SBSectionHeader(title: "已结构化 · 可演练",
+                                                subtitle: "\(store.structuredPapers.count) 套 / \(store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 题")) {
                     ForEach(store.structuredPapers, id: \.paper.id) { sp in
                         NavigationLink(destination: ExamView(paperFile: sp)) {
-                            VStack(alignment: .leading, spacing: 4) {
-                                Text("\(sp.paper.year)年\(sp.paper.province)\(sp.paper.subject)")
-                                    .font(.headline)
-                                Text("\(sp.questions.count) 题 · 满分 \(Int(sp.paper.totalScore)) 分 · 时长 \(sp.paper.duration) 分钟")
-                                    .font(.subheadline).foregroundStyle(.secondary)
-                            }
-                            .frame(minHeight: 44)
+                            SBGroupedRow(icon: "timer",
+                                         title: "\(sp.paper.year)年\(sp.paper.province)\(sp.paper.subject)",
+                                         subtitle: "满分 \(Int(sp.paper.totalScore)) 分 · 时长 \(sp.paper.duration) 分钟",
+                                         detail: "\(sp.questions.count) 题", tint: .blue)
                         }
                     }
                 }
-                Section(header: Text("说明")) {
+                Section(header: SBSectionHeader(title: "说明")) {
                     Text("其余 \(unstructuredCount) 套（目标 211 套中尚未结构化）仅有 PDF，暂不支持在线演练，可下载 PDF 或在线预览后自行作答。客观题交卷后自动判分，主观题交卷后自评得分。")
                         .font(.footnote).foregroundStyle(.secondary)
                 }
             }
+            .listStyle(.insetGrouped)
+            .scrollContentBackground(.hidden)
             .background(GlassBackground())
             .navigationTitle("真题演练")
             .toolbar {
@@ -546,34 +1072,57 @@ struct ExamView: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            HStack {
-                Image(systemName: "timer")
-                Text("剩余 \(remaining / 60):\(String(format: "%02d", remaining % 60))")
-                    .font(.headline.monospacedDigit())
-                    .foregroundStyle(remaining <= 300 ? .red : .primary)
-                Spacer()
-                Text("满分 \(Int(paperFile.paper.totalScore)) 分")
-                    .font(.subheadline).foregroundStyle(.secondary)
+            VStack(spacing: 8) {
+                HStack(spacing: 8) {
+                    SBChip(text: "剩余 \(remaining / 60):\(String(format: "%02d", remaining % 60))",
+                           systemImage: "timer",
+                           tint: remaining <= 300 ? .red : .blue, selected: remaining <= 300)
+                    Spacer()
+                    SBChip(text: "已作答 \(questions.filter { !userAnswer(for: $0).isEmpty }.count)/\(questions.count) 题",
+                           systemImage: "pencil.line", tint: .teal)
+                    SBChip(text: "满分 \(Int(paperFile.paper.totalScore)) 分",
+                           systemImage: "target", tint: .orange)
+                }
+                SBProportionBar(label: "作答进度",
+                                value: questions.filter { !userAnswer(for: $0).isEmpty }.count,
+                                total: max(1, questions.count), tint: .blue)
             }
-            .padding()
-            .background(Material.regularMaterial)
+            .padding(.horizontal).padding(.vertical, 10)
+            .glassCard(cornerRadius: 24)
+            .padding(.horizontal).padding(.top, 8)
             List {
                 if submitted {
-                    Section {
-                        VStack(alignment: .leading, spacing: 6) {
-                            Text("得分：\(formatNumber(totalScore)) / \(Int(paperFile.paper.totalScore))")
-                                .font(.title3.bold())
-                            Text("客观题 \(formatNumber(objectiveScore)) 分（自动判分）· 主观题 \(formatNumber(subjectiveScore)) 分（自评）")
-                                .font(.subheadline).foregroundStyle(.secondary)
-                            if hasElective, let note = electiveNote {
-                                Text(note)
-                                    .font(.footnote).foregroundStyle(.secondary)
-                            }
-                            Text("主观题请逐题对照答案自评：点“得分”或“不得分”。")
+                    VStack(alignment: .leading, spacing: 12) {
+                        SBDetailHeader(
+                            title: "得分 \(formatNumber(totalScore)) / \(Int(paperFile.paper.totalScore))",
+                            subtitle: "\(paperFile.paper.year)年\(paperFile.paper.province)\(paperFile.paper.subject) · 已交卷",
+                            icon: "checkmark.seal.fill", tint: .teal, badge: "交卷成绩")
+                        SBStatGrid {
+                            SBStatCard(title: "客观题（自动判分）", value: Int(objectiveScore), unit: "分",
+                                       icon: "checkmark.circle.fill", tint: .green,
+                                       valueText: formatNumber(objectiveScore))
+                            SBStatCard(title: "主观题（自评）", value: Int(subjectiveScore), unit: "分",
+                                       icon: "pencil.and.list.clipboard", tint: .orange,
+                                       valueText: formatNumber(subjectiveScore))
+                        }
+                        SBProportionBar(label: "得分率",
+                                        value: Int(totalScore.rounded()),
+                                        total: max(1, Int(paperFile.paper.totalScore.rounded())),
+                                        tint: .teal,
+                                        valueText: "\(formatNumber(totalScore))/\(Int(paperFile.paper.totalScore)) 分")
+                            .padding(14)
+                            .glassCard(cornerRadius: 24)
+                        if hasElective, let note = electiveNote {
+                            Text(note)
                                 .font(.footnote).foregroundStyle(.secondary)
                         }
-                        .padding(.vertical, 4)
+                        Text("主观题请逐题对照答案自评：点“得分”或“不得分”。")
+                            .font(.footnote).foregroundStyle(.secondary)
                     }
+                    .listRowBackground(Color.clear)
+                    .listRowSeparator(.hidden)
+                    .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
+                    .sbAppear()
                 }
                 ForEach(questions) { q in
                     ExamQuestionRow(question: q, answers: $answers, multiAnswers: $multiAnswers,
@@ -581,6 +1130,9 @@ struct ExamView: View {
                                         get: { selfMarks[q.id] },
                                         set: { selfMarks[q.id] = $0 }
                                     ))
+                        .listRowBackground(Color.clear)
+                        .listRowSeparator(.hidden)
+                        .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
                 }
             }
             .listStyle(.plain)
@@ -657,15 +1209,19 @@ struct ExamQuestionRow: View {
         } else {
             Button(title, action: action)
                 .frame(maxWidth: .infinity, minHeight: 44)
-                .buttonStyle(.bordered)
+                .buttonStyle(SBGlassCapsuleButtonStyle())
         }
     }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
-            HStack {
-                Text("第 \(question.no ?? 0) 题 · \(question.type) · \(formatNumber(question.score)) 分\(question.elective ? " · 选考（二选一，只计一道）" : "")")
-                    .font(.subheadline).foregroundStyle(.secondary)
+            HStack(spacing: 6) {
+                SBChip(text: "第 \(question.no ?? 0) 题", systemImage: "number", tint: .blue, selected: true)
+                SBChip(text: question.type, tint: .indigo)
+                SBChip(text: "\(formatNumber(question.score)) 分", systemImage: "target", tint: .orange)
+                if question.elective {
+                    SBChip(text: "选考（二选一，只计一道）", tint: .purple)
+                }
                 Spacer()
                 if submitted && question.isObjective {
                     let ok = question.grade(userAnswer: userAnswer)
@@ -677,7 +1233,7 @@ struct ExamQuestionRow: View {
             Text(LatexRenderer.renderMixed(question.stem)).font(.body)
             if let figure = question.figure, !figure.isEmpty {
                 FigureSVGView(svg: figure)
-                    .clipShape(RoundedRectangle(cornerRadius: 10))
+                    .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
             }
             if question.isChoice {
                 ForEach(question.options, id: \.self) { opt in
@@ -691,14 +1247,14 @@ struct ExamQuestionRow: View {
                         } label: {
                             optionLabel(opt, selected: selected)
                         }
-                        .buttonStyle(.plain)
+                        .buttonStyle(PressableButtonStyle())
                         .disabled(submitted)
                     } else {
                         let selected = answers[question.id] == letter
                         Button { answers[question.id] = letter } label: {
                             optionLabel(opt, selected: selected)
                         }
-                        .buttonStyle(.plain)
+                        .buttonStyle(PressableButtonStyle())
                         .disabled(submitted)
                     }
                 }
@@ -716,7 +1272,7 @@ struct ExamQuestionRow: View {
                 ))
                 .frame(minHeight: 80)
                 .padding(6)
-                .background(Material.regularMaterial, in: RoundedRectangle(cornerRadius: 8))
+                .background(Material.regularMaterial, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
                 .disabled(submitted)
                 if submitted {
                     HStack(spacing: 12) {
@@ -737,7 +1293,8 @@ struct ExamQuestionRow: View {
                 .padding(.top, 4)
             }
         }
-        .padding(.vertical, 6)
+        .sbCardRow()
+        .sbAppear()
     }
 
     private var userAnswer: String {
@@ -753,7 +1310,7 @@ struct ExamQuestionRow: View {
         }
         .padding(10)
         .background(selected ? Color.blue.opacity(0.1) : Color(.secondarySystemGroupedBackground))
-        .clipShape(RoundedRectangle(cornerRadius: 10))
+        .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
         .frame(minHeight: 44)
     }
 }
@@ -789,10 +1346,26 @@ struct TopicMatchView: View {
                     .frame(maxWidth: .infinity, minHeight: 44)
                     .buttonStyle(GlassProminentButtonStyle())
                     .disabled(keyword.trimmingCharacters(in: .whitespaces).isEmpty)
-                    Text("匹配范围：向量库 \(store.vectorQuestions.count) 道 + 结构化真题 \(store.structuredPapers.reduce(0) { $0 + $1.questions.count }) 题 + 结构化模拟卷 \(store.mockPapers.reduce(0) { $0 + $1.questions.count }) 题（共 \(store.allPracticeQuestions.count) 道可匹配题）；仅结构化拆成题级数据的真题与模拟卷进匹配池，仅有 PDF 的不算。分词 + 子串 + 同义词，0 命中时给出兜底推荐。")
-                        .font(.footnote)
-                        .foregroundStyle(.secondary)
-                        .frame(maxWidth: .infinity, alignment: .leading)
+                    VStack(alignment: .leading, spacing: 8) {
+                        SBSectionHeader(title: "匹配池构成",
+                                        subtitle: "共 \(store.allPracticeQuestions.count) 道可匹配题")
+                        SBBarChart(items: [
+                            SBBarItem(label: "向量库", value: store.vectorQuestions.count, tint: .purple),
+                            SBBarItem(label: "结构化真题",
+                                      value: store.structuredPapers.reduce(0) { $0 + $1.questions.count },
+                                      tint: .blue),
+                            SBBarItem(label: "结构化模拟卷",
+                                      value: store.mockPapers.reduce(0) { $0 + $1.questions.count },
+                                      tint: .indigo),
+                        ])
+                        Text("仅结构化拆成题级数据的真题与模拟卷进匹配池，仅有 PDF 的不算。分词 + 子串 + 同义词，0 命中时给出兜底推荐。")
+                            .font(.footnote)
+                            .foregroundStyle(.secondary)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                    }
+                    .padding(14)
+                    .glassCard(cornerRadius: 24)
+                    .sbAppear(0.05)
                 }
                 .padding()
                 if hasSearched {
@@ -827,20 +1400,20 @@ let q = item.question
                                     .foregroundStyle(selected ? .blue : .secondary)
                                     .font(.title3)
                             }
-                            .buttonStyle(.plain)
+                            .buttonStyle(PressableButtonStyle())
                             .frame(minWidth: 44, minHeight: 44)
                             NavigationLink(destination: QuestionPracticeView(question: q)) {
                                 VStack(alignment: .leading, spacing: 4) {
-                                    HStack {
-                                        Text(q.type).font(.caption).foregroundStyle(.secondary)
-                                        Text(q.id).font(.caption).foregroundStyle(.secondary)
+                                    HStack(spacing: 6) {
+                                        SBChip(text: q.type, tint: .indigo)
+                                        Text(q.id).font(.caption).foregroundStyle(.secondary).lineLimit(1)
                                     }
                                     Text(LatexRenderer.renderMixed(q.stem)).font(.subheadline).lineLimit(3)
                                     Text("点开预览：题干 / 选项 / 立即看解析")
                                         .font(.caption2).foregroundStyle(.secondary)
                                 }
                             }
-                            .buttonStyle(.plain)
+                            .buttonStyle(PressableButtonStyle())
                             // 单题下载成 PDF（生成后可分享 / 保存到文件，并归入合成套题）
                             // 下方小字为引用次数（v9.52）：单题/套卷生成成功 +1，预览不计。
                             VStack(alignment: .trailing, spacing: 2) {
@@ -852,7 +1425,7 @@ let q = item.question
                                         Text("单题PDF").font(.caption2)
                                     }
                                 }
-                                .buttonStyle(.plain)
+                                .buttonStyle(PressableButtonStyle())
                                 .frame(minWidth: 52, minHeight: 44)
                                 .accessibilityLabel("把这道题下载成 PDF")
                                 Text(favorites.refCountLabel(for: q.id))
@@ -864,10 +1437,15 @@ let q = item.question
                             }
                             .frame(width: 72, alignment: .trailing)
                         }
-                        .padding(.vertical, 4)
+                        .sbCardRow()
+                        .sbAppear()
+                        .listRowBackground(Color.clear)
+                        .listRowSeparator(.hidden)
+                        .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
                     }
                 }
                 .listStyle(.plain)
+                .scrollContentBackground(.hidden)
                 if !selectedIds.isEmpty {
                     VStack(spacing: 8) {
                         TextField("套题名称（可重命名）", text: $setName)
@@ -878,7 +1456,10 @@ let q = item.question
                         .frame(maxWidth: .infinity, minHeight: 44)
                         .buttonStyle(GlassProminentButtonStyle())
                     }
-                    .padding()
+                    .padding(14)
+                    .glassCard(cornerRadius: 24)
+                    .padding(.horizontal).padding(.bottom, 10)
+                    .sbAppear()
                 } else if hasSearched && !results.isEmpty {
                     Text("勾选多道题后，这里会出现「生成套卷」按钮；单题可点右侧「单题PDF」直接下载。")
                         .font(.footnote).foregroundStyle(.secondary)
@@ -899,7 +1480,7 @@ let q = item.question
                 Text(saveMessage)
             }
             .sheet(item: $generatedItem) { item in
-                GeneratedPDFSheet(item: item)
+                GeneratedPDFSheet(item: item).sbSheetStyle()
             }
             .onAppear {
                 setName = "考点匹配套题"
@@ -951,16 +1532,25 @@ struct GeneratedPDFSheet: View {
 
     var body: some View {
         NavigationStack {
-            VStack(alignment: .leading, spacing: 16) {
-                Label("PDF 已生成", systemImage: "checkmark.circle.fill")
-                    .font(.headline).foregroundStyle(.green)
-                Text("“\(item.name)”（\(item.count) 题）已存入「我的 → 合成套题」，本地文件：\(item.url.lastPathComponent)")
-                    .font(.subheadline).foregroundStyle(.secondary)
+            VStack(alignment: .leading, spacing: 14) {
+                SBDetailHeader(title: "PDF 已生成",
+                               subtitle: "“\(item.name)”已存入「我的 → 合成套题」",
+                               icon: "checkmark.circle.fill", tint: .green, badge: "生成成功")
+                    .sbAppear()
+                SBStatGrid {
+                    SBStatCard(title: "题目数量", value: item.count, unit: "题",
+                               icon: "list.number", tint: .blue)
+                    SBStatCard(title: "本地文件", value: 0, icon: "doc.fill", tint: .teal,
+                               subtitle: item.url.lastPathComponent, valueText: "已保存")
+                }
+                .sbAppear(0.05)
+                Text("本地文件：\(item.url.lastPathComponent)")
+                    .font(.footnote).foregroundStyle(.secondary)
                 NavigationLink(destination: LocalPDFView(url: item.url, title: item.name)) {
                     Label("打开预览", systemImage: "doc.text.magnifyingglass")
                         .frame(maxWidth: .infinity, minHeight: 44)
                 }
-                .buttonStyle(.bordered)
+                .buttonStyle(SBGlassCapsuleButtonStyle())
                 // ShareLink 系统分享面板含「存储到文件」与各 App 分享，一并覆盖保存与分享。
                 ShareLink(item: item.url) {
                     Label("分享 / 保存到文件", systemImage: "square.and.arrow.up")
@@ -970,6 +1560,8 @@ struct GeneratedPDFSheet: View {
                 Spacer()
             }
             .padding()
+            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+            .background(GlassBackground())
             .navigationTitle("合成套题")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -978,6 +1570,6 @@ struct GeneratedPDFSheet: View {
                 }
             }
         }
-        .presentationDetents([.medium, .large])
+        .sbSheetStyle()
     }
 }

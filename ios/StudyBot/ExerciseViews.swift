@@ -28,33 +28,41 @@ struct ExercisesView: View {
     var body: some View {
         NavigationStack {
             List {
-                Section(header: Text("内置题库")) {
+                Section {
+                    SBStatGrid {
+                        SBStatCard(title: "内置题库", value: store.vectorQuestions.count, unit: "道",
+                                   icon: "books.vertical.fill", tint: .blue,
+                                   subtitle: "已随包离线，可直接做")
+                        SBStatCard(title: "按需下载", value: downloadableCount, unit: "道",
+                                   icon: "arrow.down.circle.fill", tint: .indigo,
+                                   subtitle: "\(store.manifest?.downloadable.count ?? 0) 个题库包")
+                    }
+                    .sbAppear()
+                    SBProportionBar(label: "内置占比（内置 / 全部可做）",
+                                    value: store.vectorQuestions.count,
+                                    total: max(1, store.vectorQuestions.count + downloadableCount),
+                                    tint: .blue)
+                        .padding(14)
+                        .glassCard(cornerRadius: 24)
+                }
+                .listRowBackground(Color.clear)
+                .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
+                Section(header: SBSectionHeader(title: "内置题库")) {
                     NavigationLink(destination: QuestionListView(title: "向量题库 · 全部 \(store.vectorQuestions.count) 道",
                                                                questions: store.vectorQuestions.map { PracticeQuestion(vector: $0) })) {
-                        HStack {
-                            VStack(alignment: .leading, spacing: 4) {
-                                Text("向量题库").font(.headline)
-                                Text("物理 · 电流与恒定电流 / 电阻 · \(store.vectorQuestions.count) 道（已随包离线）")
-                                    .font(.subheadline).foregroundStyle(.secondary)
-                            }
-                            Spacer()
-                            Text("\(store.vectorQuestions.count) 道").font(.subheadline).foregroundStyle(.secondary)
-                        }
-                        .frame(minHeight: 44)
+                        SBGroupedRow(icon: "bolt.fill", title: "向量题库",
+                                     subtitle: "物理 · 电流与恒定电流 / 电阻（已随包离线）",
+                                     detail: "\(store.vectorQuestions.count) 道", tint: .orange)
                     }
 ForEach(vectorChapters.indices, id: \.self) { idx in
 let group = vectorChapters[idx]
                         NavigationLink(destination: QuestionListView(title: group.name, questions: group.questions)) {
-                            HStack {
-                                Text(group.name).font(.subheadline)
-                                Spacer()
-                                Text("\(group.questions.count) 道").font(.subheadline).foregroundStyle(.secondary)
-                            }
-                            .frame(minHeight: 44)
+                            SBGroupedRow(icon: "list.bullet.rectangle.fill", title: group.name,
+                                         detail: "\(group.questions.count) 道", tint: .blue)
                         }
                     }
                 }
-                Section(header: Text("按需下载（共 \(downloadableCount) 道，GitHub raw）")) {
+                Section(header: SBSectionHeader(title: "按需下载", subtitle: "共 \(downloadableCount) 道 · GitHub raw")) {
                     if let manifest = store.manifest {
                         ForEach(manifest.downloadable) { pack in
                             DownloadablePackRow(pack: pack)
@@ -63,12 +71,13 @@ let group = vectorChapters[idx]
                         Text("题库清单加载失败，请检查 Bundle 数据。").foregroundStyle(.secondary)
                     }
                 }
-                Section(header: Text("说明")) {
+                Section(header: SBSectionHeader(title: "说明")) {
                     Text("其余 \(downloadableCount) 道按 manifest 从 GitHub raw 按需下载到本地后可做；下载管理见“我的 → 下载管理”。18 道第九章三电荷题未动，等用户定夺。")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                 }
             }
+            .listStyle(.insetGrouped)
             .scrollContentBackground(.hidden)
             .tabBarAutoHide()
             .floatingTabClearance()
@@ -95,19 +104,27 @@ struct DownloadablePackRow: View {
         let downloaded = downloads.isDownloaded(id: pack.id)
         let state = downloads.states[pack.id]
         let progress = downloads.progress[pack.id] ?? 0
-        VStack(alignment: .leading, spacing: 6) {
-            HStack {
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(pack.title).font(.headline)
-                    Text("\(pack.subject ?? "") · \(pack.chapter ?? "") · \(pack.count ?? 0) 道")
-                        .font(.subheadline).foregroundStyle(.secondary)
+        VStack(alignment: .leading, spacing: 8) {
+            HStack(spacing: 12) {
+                SBIconTile(systemImage: "arrow.down.doc.fill", tint: .indigo)
+                VStack(alignment: .leading, spacing: 4) {
+                    Text(pack.title).font(.headline).lineLimit(1)
+                    HStack(spacing: 6) {
+                        if let subject = pack.subject, !subject.isEmpty {
+                            SBChip(text: subject, tint: .blue)
+                        }
+                        if let chapter = pack.chapter, !chapter.isEmpty {
+                            SBChip(text: chapter, tint: .purple)
+                        }
+                        SBChip(text: "\(pack.count ?? 0) 道", systemImage: "list.number", tint: .teal)
+                    }
                 }
                 Spacer()
                 if downloaded {
                     NavigationLink(destination: DownloadedPackQuestionsView(pack: pack).hideFloatingTabBarOnDetail()) {
                         Text("打开").font(.subheadline)
                     }
-                    .buttonStyle(.bordered)
+                    .buttonStyle(SBGlassCapsuleButtonStyle())
                     Button(role: .destructive) { downloads.deleteDownload(id: pack.id) } label: {
                         Image(systemName: "trash")
                     }
@@ -125,13 +142,14 @@ struct DownloadablePackRow: View {
                         downloads.startDownload(id: pack.id, title: pack.title, group: "题库",
                                                 filename: "\(pack.id).json", urlString: url, size: pack.bytes)
                     }
-                    .buttonStyle(.bordered)
+                    .buttonStyle(SBGlassCapsuleButtonStyle())
                     .frame(minHeight: 44)
                     .disabled(pack.downloadUrl == nil)
                 }
             }
             if state == .downloading {
-                Text("下载中 \(Int(progress * 100))%").font(.caption).foregroundStyle(.secondary)
+                SBProportionBar(label: "下载进度", value: Int(progress * 100), total: 100,
+                                tint: .blue, valueText: "\(Int(progress * 100))%")
             } else if state == .failed {
                 Text("下载失败，可重试。").font(.caption).foregroundStyle(.red)
             } else if pack.downloadUrl == nil {
@@ -159,6 +177,7 @@ struct DownloadedPackQuestionsView: View {
                 QuestionListView(title: pack.title, questions: questions)
             }
         }
+        .background(GlassBackground())
         .navigationTitle(pack.title)
         .onAppear(perform: load)
     }
@@ -211,23 +230,48 @@ struct QuestionListView: View {
 
     var body: some View {
         List {
+            Section {
+                HStack(spacing: 8) {
+                    SBChip(text: "共 \(questions.count) 题", systemImage: "list.number",
+                           tint: .blue, selected: true)
+                    SBChip(text: "客观 \(questions.filter { $0.isObjective }.count) 题", tint: .teal)
+                    SBChip(text: "主观 \(questions.filter { !$0.isObjective }.count) 题", tint: .orange)
+                    Spacer(minLength: 0)
+                }
+                .padding(12)
+                .glassCard(cornerRadius: 16)
+            }
+            .listRowBackground(Color.clear)
+            .listRowSeparator(.hidden)
+            .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 2, trailing: 16))
             ForEach(questions) { q in
                 NavigationLink(destination: QuestionPracticeView(question: q)) {
-                    VStack(alignment: .leading, spacing: 4) {
-                        HStack {
-                            Text(q.type)
-                                .font(.caption)
-                                .padding(.horizontal, 6).padding(.vertical, 2)
-                                .background(Color.blue.opacity(0.12))
-                                .clipShape(RoundedRectangle(cornerRadius: 6))
-                            Text(q.id).font(.caption).foregroundStyle(.secondary)
+                    HStack(alignment: .top, spacing: 12) {
+                        SBIconTile(systemImage: "questionmark.circle.fill", tint: .blue, size: 34)
+                        VStack(alignment: .leading, spacing: 5) {
+                            HStack(spacing: 6) {
+                                SBChip(text: q.type, tint: .indigo)
+                                Text(q.id).font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                            }
+                            Text(LatexRenderer.renderMixed(q.stem)).font(.subheadline).lineLimit(2)
+                            if !q.chapter.isEmpty {
+                                Text(q.chapter).font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                            }
                         }
-                        Text(LatexRenderer.renderMixed(q.stem)).font(.subheadline).lineLimit(2)
+                        Spacer(minLength: 0)
+                        Image(systemName: "chevron.right")
+                            .font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
                     }
-                    .padding(.vertical, 4)
+                    .sbCardRow()
+                    .sbAppear()
                 }
+                .buttonStyle(PressableButtonStyle())
+                .listRowBackground(Color.clear)
+                .listRowSeparator(.hidden)
+                .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
             }
         }
+        .listStyle(.plain)
         .scrollContentBackground(.hidden)
         .background(GlassBackground())
         .navigationTitle(title)
@@ -253,20 +297,28 @@ struct QuestionPracticeView: View {
 
     var body: some View {
         ScrollView {
-            VStack(alignment: .leading, spacing: 16) {
-                HStack {
-                    Text(question.type).font(.subheadline).foregroundStyle(.secondary)
-                    Spacer()
-                    Text(question.id).font(.caption).foregroundStyle(.secondary)
+            VStack(alignment: .leading, spacing: 14) {
+                SBDetailHeader(title: question.chapter.isEmpty ? "做题" : question.chapter,
+                               subtitle: "\(question.type) · \(question.id)",
+                               icon: "pencil.and.list.clipboard", tint: .indigo, badge: "做题")
+                    .sbAppear()
+                VStack(alignment: .leading, spacing: 10) {
+                    HStack(spacing: 6) {
+                        SBChip(text: question.type, tint: .indigo, selected: true)
+                        if question.score > 0 {
+                            SBChip(text: "\(formatNumber(question.score)) 分",
+                                   systemImage: "target", tint: .orange)
+                        }
+                        Spacer(minLength: 0)
+                    }
+                    Text(LatexRenderer.renderMixed(question.stem)).font(.body)
                 }
-                Text(LatexRenderer.renderMixed(question.stem)).font(.body)
-                if !question.chapter.isEmpty {
-                    Text(question.chapter).font(.footnote).foregroundStyle(.secondary)
-                }
+                .sbCardRow()
+                .sbAppear(0.05)
                 // 题图真渲染（2026-12-12 修复：此前只提取文字要点，图依赖题无图可看）
                 if let figure = question.figure, !figure.isEmpty {
                     FigureSVGView(svg: figure)
-                        .clipShape(RoundedRectangle(cornerRadius: 10))
+                        .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                 }
                 answerInput
                 if submitted {
@@ -279,11 +331,13 @@ struct QuestionPracticeView: View {
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .padding(.top, 4)
                 }
+                .padding(14)
                 .frame(maxWidth: .infinity, alignment: .leading)
+                .glassCard(cornerRadius: 24)
             }
             .padding()
-            .background(GlassBackground())
         }
+        .background(GlassBackground())
         .navigationTitle("做题")
         .navigationBarTitleDisplayMode(.inline)
         .hideFloatingTabBarOnDetail()
@@ -298,7 +352,7 @@ struct QuestionPracticeView: View {
             }
         }
         .sheet(item: $generatedItem) { item in
-            GeneratedPDFSheet(item: item)
+            GeneratedPDFSheet(item: item).sbSheetStyle()
         }
         .alert("导出失败", isPresented: $showExportFailed) {
             Button("好的", role: .cancel) {}
@@ -342,9 +396,9 @@ struct QuestionPracticeView: View {
                         }
                         .padding(10)
                         .background(selected ? Color.blue.opacity(0.1) : Color(.secondarySystemGroupedBackground))
-                        .clipShape(RoundedRectangle(cornerRadius: 10))
+                        .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                     }
-                    .buttonStyle(.plain)
+                    .buttonStyle(PressableButtonStyle())
                     .frame(minHeight: 44)
                     .disabled(submitted)
                 }
@@ -359,9 +413,9 @@ struct QuestionPracticeView: View {
                         Text(choice)
                             .frame(maxWidth: .infinity, minHeight: 44)
                             .background(selected ? Color.blue.opacity(0.15) : Color(.secondarySystemGroupedBackground))
-                            .clipShape(RoundedRectangle(cornerRadius: 10))
+                            .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
                     }
-                    .buttonStyle(.plain)
+                    .buttonStyle(PressableButtonStyle())
                     .disabled(submitted)
                 }
             }
@@ -376,7 +430,7 @@ struct QuestionPracticeView: View {
                 TextEditor(text: $freeAnswer)
                     .frame(minHeight: 120)
                     .padding(8)
-                    .background(Material.regularMaterial, in: RoundedRectangle(cornerRadius: 10))
+                    .background(Material.regularMaterial, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
                     .disabled(submitted && selfMarked != nil)
                 if submitted {
                     HStack(spacing: 12) {
@@ -385,7 +439,7 @@ struct QuestionPracticeView: View {
                             .buttonStyle(GlassProminentButtonStyle())
                         Button("我答错了") { selfMarked = false; favorites.addWrongQuestion(question.id) }
                             .frame(maxWidth: .infinity, minHeight: 44)
-                            .buttonStyle(.bordered)
+                            .buttonStyle(SBGlassCapsuleButtonStyle())
                     }
                 }
             }
@@ -418,7 +472,7 @@ struct QuestionPracticeView: View {
             .padding()
             .frame(maxWidth: .infinity, alignment: .leading)
             .background((isCorrect == true ? Color.green : Color.red).opacity(0.1))
-            .clipShape(RoundedRectangle(cornerRadius: 12))
+            .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
         } else {
             VStack(alignment: .leading, spacing: 6) {
                 Text("参考答案").font(.headline)
@@ -430,7 +484,7 @@ struct QuestionPracticeView: View {
             }
             .padding()
             .frame(maxWidth: .infinity, alignment: .leading)
-            .glassCard(cornerRadius: 12)
+            .glassCard(cornerRadius: 24)
         }
     }
 
@@ -443,7 +497,7 @@ struct QuestionPracticeView: View {
                       systemImage: favorites.favoriteQuestionIds.contains(question.id) ? "star.fill" : "star")
                     .frame(maxWidth: .infinity, minHeight: 44)
             }
-            .buttonStyle(.bordered)
+            .buttonStyle(SBGlassCapsuleButtonStyle())
             Button {
                 favorites.toggleWrongQuestion(question.id)
             } label: {
@@ -451,11 +505,11 @@ struct QuestionPracticeView: View {
                       systemImage: favorites.wrongQuestionIds.contains(question.id) ? "exclamationmark.circle.fill" : "exclamationmark.circle")
                     .frame(maxWidth: .infinity, minHeight: 44)
             }
-            .buttonStyle(.bordered)
+            .buttonStyle(SBGlassCapsuleButtonStyle())
             if submitted {
                 Button("再做一次") { reset() }
                     .frame(minHeight: 44)
-                    .buttonStyle(.bordered)
+                    .buttonStyle(SBGlassCapsuleButtonStyle())
             }
         }
     }
@@ -492,6 +546,6 @@ struct FigureNoteView: View {
         }
         .padding()
         .frame(maxWidth: .infinity, alignment: .leading)
-        .glassCard(cornerRadius: 10)
+        .glassCard(cornerRadius: 16)
     }
 }
