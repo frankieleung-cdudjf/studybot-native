@@ -11755,5 +11755,81 @@
     "subject": "数学",
     "url": null,
     "year": 2025
+  },
+  {
+    "id": "mock-2025-qingdao-math-g2up-paper",
+    "year": 2025,
+    "province": "山东省青岛市",
+    "subject": "数学",
+    "kind": "paper",
+    "filename": "山东省青岛市2024-2025学年高二上学期期末数学试题.pdf",
+    "duration": 120,
+    "structure": {
+      "objective": 8,
+      "subjective": 2
+    },
+    "note": "book118公开试下载（含参考答案，答案表1-11题与第1-11题解析可读，试下载为可阅读页数一半）；逐题独立复算与官方答案对照一致后入库10题（第1、2、3、4、5、6、8、9、15、16题，其中15、16题官方解析在截断部分，答案为自制参考答案并已复算，第16题按条件①入库）；跳过明示：第7题选项分式提取歧义、第10题C选项界值提取歧义、第11题D选项无法完整核实、第12题向量符号提取歧义、第13题Sₙ表达式脱落、第14题第二空表达式歧义、第17题距离数值歧义、第18题第(2)问定义提取乱序、第19题切线条件不完整，均无法核实不编造；解答题分值13/15为按19题结构推定明示",
+    "grade": "高二",
+    "examType": "mock",
+    "source": "原卷网book118",
+    "credibility": "公开转载",
+    "sourceUrl": "https://max.book118.com/try_down/528026074074007032.pdf"
+  },
+  {
+    "id": "mock-2022-space-vector-chapter-math-paper",
+    "year": 2022,
+    "province": "全国",
+    "subject": "数学",
+    "kind": "paper",
+    "filename": "空间向量与立体几何章末检测.pdf",
+    "duration": 120,
+    "structure": {
+      "objective": 6,
+      "subjective": 2
+    },
+    "note": "book118公开试下载（含参考答案，第1-8题解析可读，其后截断）；逐题独立复算与官方答案对照一致后入库8题（第1、3、4、7题官方答案对照，第14、16、18、20题官方解析截断、答案自制复算明示）；跳过明示：第2题复算结果与官方答案不一致疑系数符号提取有误、第5题点坐标与解析不一致、第6题图依赖选项、第8题条件提取歧义、第9-13题官方答案截断且题面提取乱序、第15题图依赖、第17/19/21/22题题面提取乱序条件不全，均无法核实不编造；时长120分钟、总分150、解答题分值12为推定明示",
+    "grade": "高二",
+    "examType": "mock",
+    "source": "原卷网book118",
+    "credibility": "公开转载",
+    "sourceUrl": "https://max.book118.com/try_down/718131075021006125.pdf"
+  },
+  {
+    "id": "mock-2025-liaoning-union-math-g2down-paper",
+    "year": 2025,
+    "province": "辽宁省",
+    "subject": "数学",
+    "kind": "paper",
+    "filename": "辽宁省2024-2025学年度（下）重点高中联合体高二年级期末检测数学试卷.pdf",
+    "duration": 120,
+    "structure": {
+      "objective": 2,
+      "subjective": 1
+    },
+    "note": "DOC985公开预览（含答案，第1-8题答案可读，公式在预览文本中脱落）；仅入库可完整核实3题（第6题全概率官方答案C对照一致，第13题自制参考答案复算，第17题成对数据统计大题数据表完整、独立复算χ²≈4.60与r≈0.998，把握百分比与相关系数界值按95%与0.75核定明示）；跳过明示：其余各题公式脱落无法核实不编造；时长120分钟、总分150、第17题分值15为按19题结构推定明示",
+    "grade": "高二",
+    "examType": "mock",
+    "source": "DOC985",
+    "credibility": "公开转载",
+    "sourceUrl": "https://www.doc985.com/doc/353721.html"
+  },
+  {
+    "id": "mock-2025-chuzhou-math-g2down-paper",
+    "year": 2025,
+    "province": "安徽省滁州市",
+    "subject": "数学",
+    "kind": "paper",
+    "filename": "安徽省滁州市2024-2025学年高二下学期期末考试数学试卷.pdf",
+    "duration": 120,
+    "structure": {
+      "objective": 1,
+      "subjective": 0
+    },
+    "note": "DOC985公开预览（含解析，公式在预览文本中脱落）；仅入库可完整核实1题（第9题回归方程多选，官方答案BC，斜率0.75与x＝160时预测值44.29由解析核定、截距复算）；跳过明示：第10题官方答案ABD与解析中C正确自相矛盾、其余各题公式脱落或预览截断，均无法核实不编造；时长120分钟、总分150为推定明示",
+    "grade": "高二",
+    "examType": "mock",
+    "source": "DOC985",
+    "credibility": "公开转载",
+    "sourceUrl": "https://www.doc985.com/doc/350112.html"
   }
 ]
