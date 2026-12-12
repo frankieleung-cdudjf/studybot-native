@@ -1,0 +1,158 @@
+{
+ "answerNote": "来源：21世纪教育网公开练习《练习使用多用电表》（含答案），补第十二章关联实验/测电阻方法群缺口。图依赖题已据原解析转述并重绘表盘示意；公式残缺题（第11、14、16、20、21题等）跳过。逐题双验一致。分值与时长为专题推定。",
+ "paper": {
+  "duration": 25,
+  "id": "mock-v985-phys-ohmmeter",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 30,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "指针在正中间时被测电阻等于欧姆表内阻（中值电阻），R内=500Ω。测未知电阻时 I=E/(R内+Rx)，2×10⁻³=3/(500+Rx)，解得 Rx=1000Ω。选 C。原答案 C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "多用电表的结构",
+    "电阻测量方法的选择与比较类问题"
+   ],
+   "id": "MOCK-V985-PHYS-OHMMETER-1",
+   "no": "1",
+   "options": [
+    "A. 200Ω",
+    "B. 500Ω",
+    "C. 1000Ω",
+    "D. 1600Ω"
+   ],
+   "paperId": "mock-v985-phys-ohmmeter",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "21世纪教育网《4.4练习使用多用电表 练习（word版含答案）》 https://mip.21cnjy.com/P/11650866.html 第1题",
+   "stem": "一个用满偏电流为 6mA 的电流表改装而成的欧姆表，调零后用它测量 500Ω 的标准电阻时，指针恰好在刻度盘的正中间，电源电动势 E=3V，当用它测量一个未知电阻时，指针在 2mA 处，则被测电阻的阻值为（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "欧姆表",
+    "中值电阻",
+    "闭合电路欧姆定律",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "读数=刻度值×倍率=24×10Ω=240Ω。选 B。原答案 B，复算一致。题图据原解析转述重绘（×10 挡、指针 24）。",
+   "answer": "B",
+   "checkpointTags": [
+    "多用电表读数规则",
+    "多用电表的结构"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><path d=\"M60,180 A130,130 0 0 1 300,180\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"180\" y1=\"180\" x2=\"120\" y2=\"80\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"180\" r=\"4\" fill=\"#222\"/><text x=\"52\" y=\"200\" font-size=\"13\">∞</text><text x=\"170\" y=\"45\" font-size=\"13\">24</text><text x=\"296\" y=\"200\" font-size=\"13\">0</text><text x=\"140\" y=\"212\" font-size=\"14\">欧姆挡 ×10，指针指 24</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><path d=\"M60,180 A130,130 0 0 1 300,180\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"180\" y1=\"180\" x2=\"120\" y2=\"80\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"180\" r=\"4\" fill=\"#222\"/><text x=\"52\" y=\"200\" font-size=\"13\">∞</text><text x=\"170\" y=\"45\" font-size=\"13\">24</text><text x=\"296\" y=\"200\" font-size=\"13\">0</text><text x=\"140\" y=\"212\" font-size=\"14\">欧姆挡 ×10，指针指 24</text></svg>",
+   "id": "MOCK-V985-PHYS-OHMMETER-2",
+   "no": "2",
+   "options": [
+    "A. 24Ω",
+    "B. 240Ω",
+    "C. 2400Ω",
+    "D. 3500Ω"
+   ],
+   "paperId": "mock-v985-phys-ohmmeter",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "21世纪教育网《4.4练习使用多用电表 练习（word版含答案）》 https://mip.21cnjy.com/P/11650866.html 第7题",
+   "stem": "某同学在使用多用电表欧姆挡测量一白炽灯的电阻时，多用电表的选择开关旋至欧姆挡“×10”倍率挡，其他操作正确，表盘指针指在刻度 24 处，该白炽灯常温下的电阻为（　）",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "欧姆表",
+    "读数",
+    "倍率挡",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "半偏时被测电阻等于内阻，R内=500Ω，电源电动势 E=Ig·R内=3×10⁻³×500=1.5V。I=1mA 时 1×10⁻³=1.5/(500+Rx)，Rx=1000Ω。原答案一致。",
+   "answer": "500Ω；1000Ω",
+   "checkpointTags": [
+    "多用电表的结构",
+    "电阻测量方法的选择与比较类问题"
+   ],
+   "id": "MOCK-V985-PHYS-OHMMETER-3",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-v985-phys-ohmmeter",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "21世纪教育网《4.4练习使用多用电表 练习（word版含答案）》 https://mip.21cnjy.com/P/11650866.html 第17题",
+   "stem": "一个用满偏电流为 3mA 的电流表改装成的欧姆表，调整零点后用它测量 500Ω 的标准电阻时，指针恰好指在刻度盘的正中间，则此欧姆表的内阻为______；如用它测量一个未知电阻时，指针指在 1mA 处，则被测电阻的阻值为______。",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "欧姆表",
+    "中值电阻",
+    "半偏法",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "指针偏转过大说明被测电阻阻值较小，应换用更小的倍率挡并重新调零，故选 ×1。原答案一致。",
+   "answer": "×1",
+   "checkpointTags": [
+    "多用电表的结构",
+    "多用电表读数规则"
+   ],
+   "id": "MOCK-V985-PHYS-OHMMETER-4",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-v985-phys-ohmmeter",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "21世纪教育网《4.4练习使用多用电表 练习（word版含答案）》 https://mip.21cnjy.com/P/11650866.html 第18题",
+   "stem": "选用“×10”倍率的电阻挡估测元件电阻，发现多用表指针偏转过大，因此需选择倍率的电阻挡______（填“×1”或“×100”）。",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "欧姆表",
+    "换挡",
+    "调零",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "调零后欧姆表内阻 R内=E/Ig=1.5/(3×10⁻³)=500Ω。I=2mA 时 2×10⁻³=1.5/(500+Rx)，Rx=250Ω；指针在中间位置（半偏）时被测电阻等于中值电阻 500Ω。原答案一致。",
+   "answer": "250Ω；500Ω",
+   "checkpointTags": [
+    "多用电表的结构",
+    "电阻测量方法的选择与比较类问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"520\" height=\"300\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><path d=\"M80 240 H440 V70 H330\"/><path d=\"M190 70 H80 V240\"/><rect x=\"230\" y=\"55\" width=\"60\" height=\"30\" fill=\"white\"/><path d=\"M225 95 L295 45\"/><circle cx=\"160\" cy=\"70\" r=\"30\" fill=\"white\"/><path d=\"M80 240 H150 M190 240 H440\"/><path d=\"M150 225 V255 M185 232 V248\"/><rect x=\"330\" y=\"225\" width=\"70\" height=\"30\" fill=\"white\"/></g><g font-family=\"serif\" font-size=\"20\" fill=\"black\"><text x=\"148\" y=\"78\">G</text><text x=\"238\" y=\"40\">R₀</text><text x=\"120\" y=\"285\">E=1.5V</text><text x=\"345\" y=\"248\">Rx</text><text x=\"60\" y=\"55\">3mA</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"520\" height=\"300\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><path d=\"M80 240 H440 V70 H330\"/><path d=\"M190 70 H80 V240\"/><rect x=\"230\" y=\"55\" width=\"60\" height=\"30\" fill=\"white\"/><path d=\"M225 95 L295 45\"/><circle cx=\"160\" cy=\"70\" r=\"30\" fill=\"white\"/><path d=\"M80 240 H150 M190 240 H440\"/><path d=\"M150 225 V255 M185 232 V248\"/><rect x=\"330\" y=\"225\" width=\"70\" height=\"30\" fill=\"white\"/></g><g font-family=\"serif\" font-size=\"20\" fill=\"black\"><text x=\"148\" y=\"78\">G</text><text x=\"238\" y=\"40\">R₀</text><text x=\"120\" y=\"285\">E=1.5V</text><text x=\"345\" y=\"248\">Rx</text><text x=\"60\" y=\"55\">3mA</text></g></svg>",
+   "id": "MOCK-V985-PHYS-OHMMETER-5",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-v985-phys-ohmmeter",
+   "province": "全国（专题练习）",
+   "score": 10,
+   "source": "21世纪教育网《4.4练习使用多用电表 练习（word版含答案）》 https://mip.21cnjy.com/P/11650866.html 第22题",
+   "stem": "如图所示是把量程为 3mA 的电流表改装成欧姆表的结构示意图，其中电池的电动势 E=1.5V，经改装后，若将原电流表 3mA 刻度处的刻度值定为零位置，则 2mA 刻度处应标多少阻值？当用它测量某电阻时，指针恰好指在中间位置，被测电阻为多少？",
+   "subject": "物理",
+   "tags": [
+    "必修第三册·第十二章 电能 能量守恒定律",
+    "欧姆表",
+    "改装",
+    "中值电阻",
+    "刻度标定",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

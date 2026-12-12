@@ -1,0 +1,301 @@
+{
+ "answerNote": "来源：博客园公开讲义 2.1（人教A版必修第一册第二章），与已入库 2023-inequality-math 同源但题目不重叠（已全库查重）。逐题双验：原答案与独立复算一致；第10题原答案变量/开闭笔误已更正并明示。分值与时长为专题推定。",
+ "paper": {
+  "duration": 45,
+  "id": "mock-v985-math-ineq-prop",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 50,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "由 1/a<1/b<0 得 a<0，b<0 且 a>b，于是 a²<ab<b²，a+b<0，A、B、C 正确；a、b 同号，|a|+|b|=|a+b|，D 不正确。故选 D。原答案 D，独立复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "不等式的性质体系",
+    "不等式性质的辨析与证明"
+   ],
+   "id": "MOCK-V985-MATH-INEQ-PROP-1",
+   "no": "1",
+   "options": [
+    "A. a²<b²",
+    "B. ab<b²",
+    "C. a+b<0",
+    "D. |a|+|b|>|a+b|"
+   ],
+   "paperId": "mock-v985-math-ineq-prop",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "博客园「湛江贵哥讲数学」2.1 等式性质与不等式性质 https://www.cnblogs.com/zhgmaths/p/16641964.html 题型1典题2",
+   "stem": "若 1/a<1/b<0，则下列结论不正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第二章 一元二次函数、方程和不等式",
+    "不等式性质",
+    "倒数法则",
+    "绝对值",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "A：c=0 时 ac²=bc²，错；B：a>b>0 时 1/a<1/b，错；C：取 a=-2，b=-1，a/b=2>b/a=1/2，错；D：1/a-1/b=(b-a)/(ab)>0 且 b-a<0，故 ab<0，对。故选 D。原答案 D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "不等式的性质体系",
+    "不等式性质的辨析与证明"
+   ],
+   "id": "MOCK-V985-MATH-INEQ-PROP-2",
+   "no": "2",
+   "options": [
+    "A. 若 a>b，则 ac²>bc²",
+    "B. 若 a>b>0，则 1/a>1/b",
+    "C. 若 a<b<0，则 a/b<b/a",
+    "D. 若 a>b，1/a>1/b，则 ab<0"
+   ],
+   "paperId": "mock-v985-math-ineq-prop",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "博客园「湛江贵哥讲数学」2.1 等式性质与不等式性质 https://www.cnblogs.com/zhgmaths/p/16641964.html 巩固练习1",
+   "stem": "对于实数 a，b，c，下列结论中正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第二章 一元二次函数、方程和不等式",
+    "不等式性质",
+    "命题辨析",
+    "倒数法则",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "A：取 -4>-5>-6，a+b=-9<-6，错；B：a-c>b-c>0，取倒数得 1/(a-c)<1/(b-c)，对；C：c=0 时两边相等，错；D：ab=0 时两边相等，错。故选 B。原答案 B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "不等式的性质体系",
+    "不等式性质的辨析与证明"
+   ],
+   "id": "MOCK-V985-MATH-INEQ-PROP-3",
+   "no": "3",
+   "options": [
+    "A. a+b>c",
+    "B. 1/(a-c)<1/(b-c)",
+    "C. a|c|>b|c|",
+    "D. ab²/(c²+1)<a²b/(c²+1)"
+   ],
+   "paperId": "mock-v985-math-ineq-prop",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "博客园「湛江贵哥讲数学」2.1 等式性质与不等式性质 https://www.cnblogs.com/zhgmaths/p/16641964.html 巩固练习5",
+   "stem": "实数 a、b、c 满足 a>b>c，则下列不等式正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第二章 一元二次函数、方程和不等式",
+    "不等式性质",
+    "倒数法则",
+    "反例法",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由 -2<x<5，-5<-y<2 相加得 -7<x-y<7；又 x<y 得 x-y<0，故 -7<x-y<0。原答案一致。",
+   "answer": "(-7,0)",
+   "checkpointTags": [
+    "不等式的性质体系"
+   ],
+   "id": "MOCK-V985-MATH-INEQ-PROP-4",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-v985-math-ineq-prop",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "博客园「湛江贵哥讲数学」2.1 等式性质与不等式性质 https://www.cnblogs.com/zhgmaths/p/16641964.html 巩固练习6",
+   "stem": "若 -2<x<y<5，则 x-y 的取值范围是______。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第二章 一元二次函数、方程和不等式",
+    "不等式性质",
+    "同向相加",
+    "取值范围",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "a²=7+4√3=7+√48，b²=7+2√10=7+√40，a²>b² 且 a，b>0，故 a>b。原答案一致。",
+   "answer": "a>b",
+   "checkpointTags": [
+    "比较两数（式）大小（作差法、作商法）"
+   ],
+   "id": "MOCK-V985-MATH-INEQ-PROP-5",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-v985-math-ineq-prop",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "博客园「湛江贵哥讲数学」2.1 等式性质与不等式性质 https://www.cnblogs.com/zhgmaths/p/16641964.html 题型2典题1",
+   "stem": "设 a=√3+2，b=√2+√5，则 a，b 的大小关系为______。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第二章 一元二次函数、方程和不等式",
+    "比较大小",
+    "平方比较法",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "分子有理化：a=1/(√(c+1)+√c)，b=1/(√c+√(c-1))。c>1 时 √(c+1)>√(c-1)，故 a 的分母较大，a<b。故选 A。原答案 A，复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "比较两数（式）大小（作差法、作商法）"
+   ],
+   "id": "MOCK-V985-MATH-INEQ-PROP-6",
+   "no": "6",
+   "options": [
+    "A. a<b",
+    "B. a>b",
+    "C. a=b",
+    "D. a 与 b 的大小不确定"
+   ],
+   "paperId": "mock-v985-math-ineq-prop",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "博客园「湛江贵哥讲数学」2.1 等式性质与不等式性质 https://www.cnblogs.com/zhgmaths/p/16641964.html 题型2典题2",
+   "stem": "已知 c>1，a=√(c+1)-√c，b=√c-√(c-1)，则正确的结论是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第二章 一元二次函数、方程和不等式",
+    "比较大小",
+    "分子有理化",
+    "共轭根式",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "两式均为正，平方作差：(√a-√b)²-(√(a-b))²=2b-2√(ab)=2√b(√b-√a)<0，故 √a-√b<√(a-b)。选 B。原答案 B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "比较两数（式）大小（作差法、作商法）"
+   ],
+   "id": "MOCK-V985-MATH-INEQ-PROP-7",
+   "no": "7",
+   "options": [
+    "A. √a-√b>√(a-b)",
+    "B. √a-√b<√(a-b)",
+    "C. √a-√b=√(a-b)",
+    "D. 无法确定"
+   ],
+   "paperId": "mock-v985-math-ineq-prop",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "博客园「湛江贵哥讲数学」2.1 等式性质与不等式性质 https://www.cnblogs.com/zhgmaths/p/16641964.html 题型2巩固练习2",
+   "stem": "已知 a>b>0，则 √a-√b 与 √(a-b) 的大小关系是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第二章 一元二次函数、方程和不等式",
+    "比较大小",
+    "作差法",
+    "平方比较法",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "a-b>0，c²≥0，故 (a-b)c²≥0，D 一定成立；A、B、C 在 c 取特殊值时均可不成立。故选 D。原答案 D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "不等式的性质体系",
+    "不等式性质的辨析与证明"
+   ],
+   "id": "MOCK-V985-MATH-INEQ-PROP-8",
+   "no": "8",
+   "options": [
+    "A. a+b≥b-c",
+    "B. ac≥bc",
+    "C. c²/(a-b)>0",
+    "D. (a-b)c²≥0"
+   ],
+   "paperId": "mock-v985-math-ineq-prop",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "博客园「湛江贵哥讲数学」2.1 等式性质与不等式性质 https://www.cnblogs.com/zhgmaths/p/16641964.html 巩固练习4",
+   "stem": "若 a、b、c∈R，且 a>b，则下列不等式中，一定成立的是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第二章 一元二次函数、方程和不等式",
+    "不等式性质",
+    "命题辨析",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由 a+d=b+c 平方得 (a²+d²)-(b²+c²)=2bc-2ad；由 |a-d|<|b-c| 平方得 (a²+d²)-(b²+c²)<2ad-2bc。两式联立得 2bc-2ad<2ad-2bc，即 ad>bc。选 C。原答案 C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "比较两数（式）大小（作差法、作商法）",
+    "不等式的性质体系"
+   ],
+   "id": "MOCK-V985-MATH-INEQ-PROP-9",
+   "no": "9",
+   "options": [
+    "A. ad=bc",
+    "B. ad<bc",
+    "C. ad>bc",
+    "D. ad 与 bc 大小不定"
+   ],
+   "paperId": "mock-v985-math-ineq-prop",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "博客园「湛江贵哥讲数学」2.1 等式性质与不等式性质 https://www.cnblogs.com/zhgmaths/p/16641964.html B组2",
+   "stem": "已知正数 a，b，c，d 满足 a+d=b+c，|a-d|<|b-c|，则有（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第二章 一元二次函数、方程和不等式",
+    "比较大小",
+    "作差法",
+    "绝对值",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "z=-(1/2)(x+y)+(5/2)(x-y)，由 -2≤-(1/2)(x+y)≤1/2，5≤(5/2)(x-y)≤15/2 相加得 3≤z≤8，等号可取。注：原答案误写为 {x|3<x<8}（变量与开闭均误），已更正为 3≤z≤8。",
+   "answer": "[3,8]",
+   "checkpointTags": [
+    "不等式的性质体系"
+   ],
+   "id": "MOCK-V985-MATH-INEQ-PROP-10",
+   "no": "10",
+   "options": [],
+   "paperId": "mock-v985-math-ineq-prop",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "博客园「湛江贵哥讲数学」2.1 等式性质与不等式性质 https://www.cnblogs.com/zhgmaths/p/16641964.html B组3",
+   "stem": "已知 -1≤x+y≤4，且 2≤x-y≤3，则 z=2x-3y 的取值范围是______。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第二章 一元二次函数、方程和不等式",
+    "不等式性质",
+    "待定系数法",
+    "取值范围",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "batch": "v9.84工作包合入（2026-12-12，Victoria明确同意）新增19套/66题（英语14、生物13、化学15、数学12、物理12；终查重剔除0题，checkpointTags命中2503考点原文，英语细标签补齐，图示闸门missing=0）；累计804套、结构化797套/11451题，距25000差13549道。三镜像已同步。语文/地理零新增。",
+ "batch": "v9.85工作包合入（2026-12-13，Victoria明确同意）新增18套/93题（英语16、生物15、化学21、数学26、物理15；终查重剔除3题，checkpointTags命中2503考点原文（模块名已映射），英语细标签补齐，图示闸门missing=0）；累计822套、结构化815套/11544题，距25000差13456道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -24742,39 +24742,597 @@
    "title": "物理选必二第三章 变压器与电能输送摘录",
    "totalScore": 22,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "英语写作专题套：广播稿",
+    "sourceName": "公开免费源",
+    "sourceUrl": "http://www.cnenedu.com/i-59-72-1606.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-v985-eng-broadcast4",
+   "note": "v9.85工作包合入（双验闸门，终查重后入库2题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "英语写作专题套：广播稿",
+    "sourceName": "公开免费源",
+    "sourceUrl": "http://www.cnenedu.com/i-59-72-1606.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 2,
+   "structure": {
+    "objective": 0,
+    "subjective": 2
+   },
+   "structuredFile": "mock-v985-eng-broadcast4.json",
+   "subject": "英语",
+   "title": "英语写作专题套：广播稿",
+   "totalScore": 30,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "英语写作专题套：贺卡与明信片",
+    "sourceName": "公开免费源",
+    "sourceUrl": "http://sh.xdf.cn/moretoefl/201511/8239765.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-v985-eng-card-postcard4",
+   "note": "v9.85工作包合入（双验闸门，终查重后入库2题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "英语写作专题套：贺卡与明信片",
+    "sourceName": "公开免费源",
+    "sourceUrl": "http://sh.xdf.cn/moretoefl/201511/8239765.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 2,
+   "structure": {
+    "objective": 0,
+    "subjective": 2
+   },
+   "structuredFile": "mock-v985-eng-card-postcard4.json",
+   "subject": "英语",
+   "title": "英语写作专题套：贺卡与明信片",
+   "totalScore": 30,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "英语写作专题套：祝贺信",
+    "sourceName": "公开免费源",
+    "sourceUrl": "http://www.cnenedu.com/i-59-72-1606.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-v985-eng-congrats4",
+   "note": "v9.85工作包合入（双验闸门，终查重后入库1题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "英语写作专题套：祝贺信",
+    "sourceName": "公开免费源",
+    "sourceUrl": "http://www.cnenedu.com/i-59-72-1606.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 1,
+   "structure": {
+    "objective": 0,
+    "subjective": 1
+   },
+   "structuredFile": "mock-v985-eng-congrats4.json",
+   "subject": "英语",
+   "title": "英语写作专题套：祝贺信",
+   "totalScore": 15,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "英语写作专题套：慰问信",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.xiadafz.cn/jxjy/xkwj/yyxk/jxyj1/content_12968",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 60,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-v985-eng-consolation4",
+   "note": "v9.85工作包合入（双验闸门，终查重后入库1题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "英语写作专题套：慰问信",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.xiadafz.cn/jxjy/xkwj/yyxk/jxyj1/content_12968",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 1,
+   "structure": {
+    "objective": 0,
+    "subjective": 1
+   },
+   "structuredFile": "mock-v985-eng-consolation4.json",
+   "subject": "英语",
+   "title": "英语写作专题套：慰问信",
+   "totalScore": 15,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "英语阅读与读后感专题套",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.hztjbk.com/gzsj/101166.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 35,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-v985-eng-reading-market-book",
+   "note": "v9.85工作包合入（双验闸门，终查重后入库4题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "英语阅读与读后感专题套",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.hztjbk.com/gzsj/101166.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 3,
+    "subjective": 1
+   },
+   "structuredFile": "mock-v985-eng-reading-market-book.json",
+   "subject": "英语",
+   "title": "英语阅读与读后感专题套",
+   "totalScore": 22,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "英语阅读专题套：山脉与夏令营",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.hztjbk.com/gzsj/101166.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 30,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-v985-eng-reading-mountains-camp",
+   "note": "v9.85工作包合入（双验闸门，终查重后入库6题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "英语阅读专题套：山脉与夏令营",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.hztjbk.com/gzsj/101166.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 6,
+   "structure": {
+    "objective": 6,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v985-eng-reading-mountains-camp.json",
+   "subject": "英语",
+   "title": "英语阅读专题套：山脉与夏令营",
+   "totalScore": 15,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "生物选必三第三章 基因工程基础突破卷摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/97820.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 60,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v985-bio-xb3-ch3-basic-doc985",
+   "note": "v9.85工作包合入（双验闸门，终查重后入库4题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "生物选必三第三章 基因工程基础突破卷摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/97820.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 4,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v985-bio-xb3-ch3-basic-doc985.json",
+   "subject": "生物",
+   "title": "生物选必三第三章 基因工程基础突破卷摘录",
+   "totalScore": 12,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "生物选必三第三章 基因工程满分培优卷摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/97822.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 60,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v985-bio-xb3-ch3-peiyou-doc985",
+   "note": "v9.85工作包合入（双验闸门，终查重后入库4题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "生物选必三第三章 基因工程满分培优卷摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/97822.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 4,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v985-bio-xb3-ch3-peiyou-doc985.json",
+   "subject": "生物",
+   "title": "生物选必三第三章 基因工程满分培优卷摘录",
+   "totalScore": 12,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "生物选必三第四章 生物技术安全与伦理北京汇编摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.gaokaotiku.com/proxy-pdf.php?id=52509",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 30,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v985-bio-xb3-ch4-beijing",
+   "note": "v9.85工作包合入（双验闸门，终查重后入库7题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "生物选必三第四章 生物技术安全与伦理北京汇编摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.gaokaotiku.com/proxy-pdf.php?id=52509",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 7,
+   "structure": {
+    "objective": 7,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v985-bio-xb3-ch4-beijing.json",
+   "subject": "生物",
+   "title": "生物选必三第四章 生物技术安全与伦理北京汇编摘录",
+   "totalScore": 21,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "化学必修一第二章 碳酸钠与碳酸氢钠微考点摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://zy.21cnjy.com/21332869",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 30,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v985-chem-bx1-carbonate-21cnjy",
+   "note": "v9.85工作包合入（双验闸门，终查重后入库8题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "化学必修一第二章 碳酸钠与碳酸氢钠微考点摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://zy.21cnjy.com/21332869",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 8,
+   "structure": {
+    "objective": 8,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v985-chem-bx1-carbonate-21cnjy.json",
+   "subject": "化学",
+   "title": "化学必修一第二章 碳酸钠与碳酸氢钠微考点摘录",
+   "totalScore": 24,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "化学必修一第二章 氯气的性质课后习题摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/89871.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 30,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v985-chem-bx1-cl-doc985",
+   "note": "v9.85工作包合入（双验闸门，终查重后入库6题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "化学必修一第二章 氯气的性质课后习题摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.doc985.com/doc/89871.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 6,
+   "structure": {
+    "objective": 6,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v985-chem-bx1-cl-doc985.json",
+   "subject": "化学",
+   "title": "化学必修一第二章 氯气的性质课后习题摘录",
+   "totalScore": 18,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "化学必修一第二章 钠的性质学案摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://mip.21cnjy.com/P/26582979.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 30,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v985-chem-bx1-na-21cnjy",
+   "note": "v9.85工作包合入（双验闸门，终查重后入库7题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "化学必修一第二章 钠的性质学案摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://mip.21cnjy.com/P/26582979.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 7,
+   "structure": {
+    "objective": 6,
+    "subjective": 1
+   },
+   "structuredFile": "mock-v985-chem-bx1-na-21cnjy.json",
+   "subject": "化学",
+   "title": "化学必修一第二章 钠的性质学案摘录",
+   "totalScore": 21,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修一第二章 基本不等式专题摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://max.book118.com/try_down/405020124000011320.pdf",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 30,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v985-math-basic-ineq",
+   "note": "v9.85工作包合入（双验闸门，终查重后入库6题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修一第二章 基本不等式专题摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://max.book118.com/try_down/405020124000011320.pdf",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 6,
+   "structure": {
+    "objective": 6,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v985-math-basic-ineq.json",
+   "subject": "数学",
+   "title": "数学必修一第二章 基本不等式专题摘录",
+   "totalScore": 31,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修一第二章 等式性质与不等式性质摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.cnblogs.com/zhgmaths/p/16641964.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 45,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v985-math-ineq-prop",
+   "note": "v9.85工作包合入（双验闸门，终查重后入库10题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修一第二章 等式性质与不等式性质摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.cnblogs.com/zhgmaths/p/16641964.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 10,
+   "structure": {
+    "objective": 7,
+    "subjective": 3
+   },
+   "structuredFile": "mock-v985-math-ineq-prop.json",
+   "subject": "数学",
+   "title": "数学必修一第二章 等式性质与不等式性质摘录",
+   "totalScore": 50,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修一第二章 二次函数与一元二次方程不等式摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.cnblogs.com/zhgmaths/p/16643173.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 45,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-v985-math-quad-ineq",
+   "note": "v9.85工作包合入（双验闸门，终查重后入库10题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修一第二章 二次函数与一元二次方程不等式摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://www.cnblogs.com/zhgmaths/p/16643173.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 10,
+   "structure": {
+    "objective": 5,
+    "subjective": 5
+   },
+   "structuredFile": "mock-v985-math-quad-ineq.json",
+   "subject": "数学",
+   "title": "数学必修一第二章 二次函数与一元二次方程不等式摘录",
+   "totalScore": 50,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理选必三第四章 玻尔的原子模型摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://cdn.att.tthaoke.com/testpaper/release/2/27c009673e1b8903b6b43d3c8bb7c570/双基限时练14.pdf",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 25,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v985-phys-bohr",
+   "note": "v9.85工作包合入（双验闸门，终查重后入库5题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理选必三第四章 玻尔的原子模型摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://cdn.att.tthaoke.com/testpaper/release/2/27c009673e1b8903b6b43d3c8bb7c570/双基限时练14.pdf",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 5,
+   "structure": {
+    "objective": 4,
+    "subjective": 1
+   },
+   "structuredFile": "mock-v985-phys-bohr.json",
+   "subject": "物理",
+   "title": "物理选必三第四章 玻尔的原子模型摘录",
+   "totalScore": 33,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理第十二章 练习使用多用电表摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://mip.21cnjy.com/P/11650866.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 20,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v985-phys-multimeter",
+   "note": "v9.85工作包合入（双验闸门，终查重后入库5题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理第十二章 练习使用多用电表摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://mip.21cnjy.com/P/11650866.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 5,
+   "structure": {
+    "objective": 5,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v985-phys-multimeter.json",
+   "subject": "物理",
+   "title": "物理第十二章 练习使用多用电表摘录",
+   "totalScore": 25,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理第十二章 欧姆表与测电阻摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://mip.21cnjy.com/P/11650866.html",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 25,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v985-phys-ohmmeter",
+   "note": "v9.85工作包合入（双验闸门，终查重后入库5题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理第十二章 欧姆表与测电阻摘录",
+    "sourceName": "公开免费源",
+    "sourceUrl": "https://mip.21cnjy.com/P/11650866.html",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 5,
+   "structure": {
+    "objective": 2,
+    "subjective": 3
+   },
+   "structuredFile": "mock-v985-phys-ohmmeter.json",
+   "subject": "物理",
+   "title": "物理第十二章 欧姆表与测电阻摘录",
+   "totalScore": 30,
+   "year": 2026
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 159,
-   "structured": 1966
+   "papers": 162,
+   "structured": 1987
   },
   "数学": {
-   "papers": 169,
-   "structured": 2138
+   "papers": 172,
+   "structured": 2164
   },
   "物理": {
-   "papers": 119,
-   "structured": 1381
+   "papers": 122,
+   "structured": 1396
   },
   "生物": {
-   "papers": 149,
-   "structured": 1954
+   "papers": 152,
+   "structured": 1969
   },
   "英语": {
-   "papers": 208,
-   "structured": 4012
+   "papers": 214,
+   "structured": 4028
   }
  },
  "scope": "2022-2026年全国各地高中模拟试卷，5科（数英物化生），高一至高三",
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 804,
+  "papers": 822,
   "searchIndexEntries": 657,
-  "structuredPapers": 797,
-  "structuredQuestions": 11451
+  "structuredPapers": 815,
+  "structuredQuestions": 11544
  },
- "updatedAt": "2026-12-12",
- "version": 90
+ "updatedAt": "2026-12-13",
+ "version": 91
 }

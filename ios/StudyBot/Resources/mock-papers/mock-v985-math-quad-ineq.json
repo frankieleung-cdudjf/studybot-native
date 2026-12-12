@@ -1,0 +1,299 @@
+{
+ "answerNote": "来源：博客园公开讲义 2.3 A/B/C 组（人教A版必修第一册第二章），与已入库 2023-inequality-math 同源但题目不重叠（已全库查重）。逐题双验一致；原解析三处笔误（判别式符号、末行界、反例根）已更正明示。第7题配图按题干重绘。第8题原解析按严格不等式讨论、结论不变。分值与时长为专题推定。",
+ "paper": {
+  "duration": 45,
+  "id": "mock-v985-math-quad-ineq",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 50,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "m=1 时 2>0 恒成立；m≠1 时须 m-1>0 且 Δ=(m-1)²-8(m-1)<0，得 1<m<9。综上 m∈[1,9)，选 C。注：原解析判别式符号笔误，答案 C 经复算正确。",
+   "answer": "C",
+   "checkpointTags": [
+    "一元二次不等式恒成立问题",
+    "三个“二次”之间的关系"
+   ],
+   "id": "MOCK-V985-MATH-QUAD-INEQ-1",
+   "no": "1",
+   "options": [
+    "A. (1,9)",
+    "B. (-∞,1]∪(9,+∞)",
+    "C. [1,9)",
+    "D. (-∞,1)∪(9,+∞)"
+   ],
+   "paperId": "mock-v985-math-quad-ineq",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "博客园「湛江贵哥讲数学」2.3 二次函数与一元二次方程、不等式 https://www.cnblogs.com/zhgmaths/p/16643173.html A组3",
+   "stem": "若不等式 (m-1)x²+(m-1)x+2>0 的解集是 R，则 m 的范围是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第二章 一元二次函数、方程和不等式",
+    "一元二次不等式",
+    "恒成立",
+    "判别式",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "-3，2 是 ax²-5x+b=0 的两根，由韦达定理 -3+2=5/a，-6=b/a，得 a=-5，b=30。bx²-5x+a>0 即 30x²-5x-5>0，6x²-x-1>0，解得 x<-1/3 或 x>1/2。选 B。原答案 B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "一元二次方程根与系数的关系（韦达定理）",
+    "一元二次不等式的标准解法"
+   ],
+   "id": "MOCK-V985-MATH-QUAD-INEQ-2",
+   "no": "2",
+   "options": [
+    "A. {x|-1/3<x<1/2}",
+    "B. {x|x<-1/3 或 x>1/2}",
+    "C. {x|-3<x<2}",
+    "D. {x|x<-3 或 x>2}"
+   ],
+   "paperId": "mock-v985-math-quad-ineq",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "博客园「湛江贵哥讲数学」2.3 二次函数与一元二次方程、不等式 https://www.cnblogs.com/zhgmaths/p/16643173.html A组6",
+   "stem": "已知不等式 ax²-5x+b>0 的解集为 {x|-3<x<2}，则不等式 bx²-5x+a>0 的解集为（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第二章 一元二次函数、方程和不等式",
+    "一元二次不等式",
+    "韦达定理",
+    "解集与根",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "移项得 (2x-3)/(3x-4)-2≤0，即 (-4x+5)/(3x-4)≤0，等价于 (4x-5)/(3x-4)≥0 且 3x-4≠0，解得 x>4/3 或 x≤5/4。原答案一致。",
+   "answer": "{x|x>4/3 或 x≤5/4}",
+   "checkpointTags": [
+    "分式不等式与高次不等式（穿针引线）*",
+    "一元二次不等式的标准解法"
+   ],
+   "id": "MOCK-V985-MATH-QUAD-INEQ-3",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-v985-math-quad-ineq",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "博客园「湛江贵哥讲数学」2.3 二次函数与一元二次方程、不等式 https://www.cnblogs.com/zhgmaths/p/16643173.html A组7",
+   "stem": "不等式 (2x-3)/(3x-4)≤2 的解集是______。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第二章 一元二次函数、方程和不等式",
+    "分式不等式",
+    "等价转化",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "A=[-1,3]，B=[-2,4]，C=(-5,4]，故 A⊆C（且 B⊆C）。选 D。原答案 D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "一元二次不等式的标准解法",
+    "分式不等式与高次不等式（穿针引线）*"
+   ],
+   "id": "MOCK-V985-MATH-QUAD-INEQ-4",
+   "no": "4",
+   "options": [
+    "A. B⊆A",
+    "B. A=B",
+    "C. C⊆B",
+    "D. A⊆C"
+   ],
+   "paperId": "mock-v985-math-quad-ineq",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "博客园「湛江贵哥讲数学」2.3 二次函数与一元二次方程、不等式 https://www.cnblogs.com/zhgmaths/p/16643173.html B组1",
+   "stem": "已知集合 A={x|x²-2x-3≤0}，集合 B={x||x-1|≤3}，集合 C={x|(x-4)/(x+5)≤0}，则集合 A，B，C 的关系为（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第二章 一元二次函数、方程和不等式",
+    "一元二次不等式",
+    "集合",
+    "分式不等式",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "解集为开区间故 a<0，x1，x2 是 ax²-2ax+1-3a=0 的两根，x1+x2=2，x1x2=1/a-3<-3，x2-x1=2√(4-1/a)>4，故 x1<-1，x2>3，D 错误。选 D。注：原解析末行误写为 <4，已更正；答案 D 复算正确。",
+   "answer": "D",
+   "checkpointTags": [
+    "一元二次方程根与系数的关系（韦达定理）",
+    "三个“二次”之间的关系"
+   ],
+   "id": "MOCK-V985-MATH-QUAD-INEQ-5",
+   "no": "5",
+   "options": [
+    "A. x1+x2=2",
+    "B. x1x2<-3",
+    "C. x2-x1>4",
+    "D. -1<x1<x2<3"
+   ],
+   "paperId": "mock-v985-math-quad-ineq",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "博客园「湛江贵哥讲数学」2.3 二次函数与一元二次方程、不等式 https://www.cnblogs.com/zhgmaths/p/16643173.html B组3",
+   "stem": "已知关于 x 的不等式 a(x+1)(x-3)+1>0（a≠0）的解集是 (x1,x2)（x1<x2），则下列结论中错误的是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第二章 一元二次函数、方程和不等式",
+    "一元二次不等式",
+    "韦达定理",
+    "根的分布",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "α，β 是 ax²+bx+c=0 的两根且 a<0，α+β=-b/a，αβ=c/a。cx²+bx+a>0 两边除以 a 变号得 αβx²-(α+β)x+1<0，即 (αx-1)(βx-1)<0，由 0<α<β 得 1/β<x<1/α。原答案一致（原解析末行不等号笔误已更正）。",
+   "answer": "{x|1/β<x<1/α}",
+   "checkpointTags": [
+    "一元二次方程根与系数的关系（韦达定理）",
+    "一元二次不等式的标准解法"
+   ],
+   "id": "MOCK-V985-MATH-QUAD-INEQ-6",
+   "no": "6",
+   "options": [],
+   "paperId": "mock-v985-math-quad-ineq",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "博客园「湛江贵哥讲数学」2.3 二次函数与一元二次方程、不等式 https://www.cnblogs.com/zhgmaths/p/16643173.html B组5",
+   "stem": "已知不等式 ax²+bx+c>0 的解集是 {x|α<x<β}，α>0，则不等式 cx²+bx+a>0 的解集是______。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第二章 一元二次函数、方程和不等式",
+    "一元二次不等式",
+    "韦达定理",
+    "倒数根",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "f(x)=x²-6x+a 对称轴 x=3，解集含 3 个整数即整数 2，3，4 在解集内、1，5 不在：f(2)≤0 且 f(1)>0，得 5<a≤8，a∈Z 故 a=6，7，8。原答案一致，配图为重绘示意。",
+   "answer": "6，7，8",
+   "checkpointTags": [
+    "三个“二次”之间的关系",
+    "一元二次不等式的标准解法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><line x1=\"40\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#222\"/><line x1=\"70\" y1=\"200\" x2=\"70\" y2=\"20\" stroke=\"#222\"/><path d=\"M100,40 Q190,300 280,40\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"190\" y1=\"20\" x2=\"190\" y2=\"180\" stroke=\"#222\" stroke-dasharray=\"5 4\"/><text x=\"182\" y=\"15\" font-size=\"13\">x=3</text><text x=\"60\" y=\"15\" font-size=\"13\">y</text><text x=\"332\" y=\"185\" font-size=\"13\">x</text><text x=\"186\" y=\"196\" font-size=\"13\">3</text><text x=\"126\" y=\"196\" font-size=\"13\">1</text><text x=\"156\" y=\"196\" font-size=\"13\">2</text><text x=\"216\" y=\"196\" font-size=\"13\">4</text><text x=\"246\" y=\"196\" font-size=\"13\">5</text><circle cx=\"160\" cy=\"180\" r=\"3\" fill=\"#222\"/><circle cx=\"220\" cy=\"180\" r=\"3\" fill=\"#222\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect width=\"360\" height=\"220\" fill=\"white\"/><line x1=\"40\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#222\"/><line x1=\"70\" y1=\"200\" x2=\"70\" y2=\"20\" stroke=\"#222\"/><path d=\"M100,40 Q190,300 280,40\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><line x1=\"190\" y1=\"20\" x2=\"190\" y2=\"180\" stroke=\"#222\" stroke-dasharray=\"5 4\"/><text x=\"182\" y=\"15\" font-size=\"13\">x=3</text><text x=\"60\" y=\"15\" font-size=\"13\">y</text><text x=\"332\" y=\"185\" font-size=\"13\">x</text><text x=\"186\" y=\"196\" font-size=\"13\">3</text><text x=\"126\" y=\"196\" font-size=\"13\">1</text><text x=\"156\" y=\"196\" font-size=\"13\">2</text><text x=\"216\" y=\"196\" font-size=\"13\">4</text><text x=\"246\" y=\"196\" font-size=\"13\">5</text><circle cx=\"160\" cy=\"180\" r=\"3\" fill=\"#222\"/><circle cx=\"220\" cy=\"180\" r=\"3\" fill=\"#222\"/></svg>",
+   "id": "MOCK-V985-MATH-QUAD-INEQ-7",
+   "no": "7",
+   "options": [],
+   "paperId": "mock-v985-math-quad-ineq",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "博客园「湛江贵哥讲数学」2.3 二次函数与一元二次方程、不等式 https://www.cnblogs.com/zhgmaths/p/16643173.html B组6",
+   "stem": "关于 x 的一元二次不等式 x²-6x+a≤0（a∈Z）的解集中有且仅有 3 个整数，则 a 的取值是______。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第二章 一元二次函数、方程和不等式",
+    "一元二次不等式",
+    "整数解",
+    "二次函数图像",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "不等式化为 (x-1)(x-a)≤0。a=1 时解集 {1}；a>1 时解集 [1,a]，须 a≤4；a<1 时解集 [a,1]，须 a≥-3。综上 -3≤a≤4。原答案一致（原解析按 <0 讨论，结论不变）。",
+   "answer": "[-3,4]",
+   "checkpointTags": [
+    "含参一元二次不等式的分类讨论",
+    "一元二次不等式的标准解法"
+   ],
+   "id": "MOCK-V985-MATH-QUAD-INEQ-8",
+   "no": "8",
+   "options": [],
+   "paperId": "mock-v985-math-quad-ineq",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "博客园「湛江贵哥讲数学」2.3 二次函数与一元二次方程、不等式 https://www.cnblogs.com/zhgmaths/p/16643173.html B组7",
+   "stem": "若不等式 x²-(a+1)x+a≤0 的解集是 [-3,4] 的子集，则实数 a 的取值范围是______。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第二章 一元二次函数、方程和不等式",
+    "含参一元二次不等式",
+    "分类讨论",
+    "子集",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "等价于 (x-1)(x-2)(x+2)>0，穿针引线得 -2<x<1 或 x>2。原答案一致。",
+   "answer": "{x|-2<x<1 或 x>2}",
+   "checkpointTags": [
+    "分式不等式与高次不等式（穿针引线）*"
+   ],
+   "id": "MOCK-V985-MATH-QUAD-INEQ-9",
+   "no": "9",
+   "options": [],
+   "paperId": "mock-v985-math-quad-ineq",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "博客园「湛江贵哥讲数学」2.3 二次函数与一元二次方程、不等式 https://www.cnblogs.com/zhgmaths/p/16643173.html C组1",
+   "stem": "不等式 (x-1)/(x²-4)>0 的解集是______。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第二章 一元二次函数、方程和不等式",
+    "分式不等式",
+    "穿针引线",
+    "高次不等式",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "x1，x2 是 x²+ax+b=0 的两根，b=x1x2。|b|=|x1x2|≤((|x1|+|x2|)/2)²≤1，D 对。A：a=-1，b=0 时 |a+2b|=1<2；B：a=2，b=1 时 |a+2b|=4>2（此时 x1=x2=-1，原解析误写为 1，已更正）；C：a=0，b=-1 时 |a|=0<1。选 D。原答案 D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "一元二次方程根与系数的关系（韦达定理）",
+    "基本不等式求最值的综合应用"
+   ],
+   "id": "MOCK-V985-MATH-QUAD-INEQ-10",
+   "no": "10",
+   "options": [
+    "A. |a+2b|≥2",
+    "B. |a+2b|≤2",
+    "C. |a|≥1",
+    "D. |b|≤1"
+   ],
+   "paperId": "mock-v985-math-quad-ineq",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "博客园「湛江贵哥讲数学」2.3 二次函数与一元二次方程、不等式 https://www.cnblogs.com/zhgmaths/p/16643173.html C组2",
+   "stem": "不等式 x²+ax+b≤0（a，b∈R）的解集为 {x|x1≤x≤x2}，若 |x1|+|x2|≤2，则（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第二章 一元二次函数、方程和不等式",
+    "一元二次不等式",
+    "韦达定理",
+    "基本不等式",
+    "反例法",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}
