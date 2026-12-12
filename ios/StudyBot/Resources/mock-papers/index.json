@@ -1,5 +1,5 @@
 {
-  "batch": "v9.49 Lane B（2026-12-12）新增结构化122题、新增套数5套（均为高一高二）：2024海淀高二上期末数学19题、2024海淀高二下期末数学19题、2022东城高一下期末物理20题、2024北京四中高一上期中生物34题、2023北京四中高一上期中化学30题，均官方参考答案逐题核对+独立复算、全卷入库，图信息文字转述入题干，作图小问记文字答案，原卷小误印明示更正。累计121套、结构化114套/2375题（英语513、数学482、生物474、化学459、物理447），距每科5000道目标合计差22625道；高一高二结构化由772题增至894题；搜索库条目117，直链文件75个（去重后）。三镜像已同步。语文/地理零新增。执行用户2026-12-12最新标准：印刷错误题直接跳过、无参考答案套卷自做参考答案入库（本批5套均有官方答案，无跳题）。未入库：2022朝阳高二（下）期末英语合刊直链此前下载超时本轮仍未取得完整可核实全文、gaokaotiku代理PDF返回403、2024西城高一（下）期末物理合刊为扫描版无文本层、2022朝阳高三二模化学试下载仅一半且无答案、付费墙/网盘/小程序取卷渠道一律不采用。",
+  "batch": "小红书试点OCR入库（2026-12-12，分支xhs-pilot-1）新增6套/163题：百师联盟高二数学19、高二12月联考数学19、理工附高一物理20、西南名校联盟高三化学18、Z20联盟高三英语67、江南十校高二生物20（生物原帖无答案，参考答案自制）；逐张OCR+逐题核对复算、逐题多考点标签（含册/章标签），跳过0题。累计127套、结构化120套/2538题（英语580、数学520、生物494、化学477、物理467），距每科5000道目标合计差22462道；搜索库条目123，直链文件75个（去重后）。三镜像已同步。语文/地理零新增。",
   "excluded": [
     {
       "paper": "广东高考英语模拟卷05（黄金卷）",
@@ -3655,37 +3655,218 @@
       "title": "2023年北京市西城区北京四中高一化学期中卷（上学期）",
       "totalScore": 100,
       "year": 2023
+    },
+    {
+      "answerFile": {
+        "filename": "2025年百师联盟高二数学联考卷（小红书图片套卷12张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6b08dbde000000001f016cda",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 120,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-2025-baishi-math-g2",
+      "note": "小红书公开帖图片套卷OCR入库（试卷4页+答案8页）；19题与原答案逐题核对+独立复算一致；卷面无年份，year暂定2025；19题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "2025年百师联盟高二数学联考卷（小红书图片套卷12张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6b08dbde000000001f016cda",
+        "url": null
+      },
+      "province": "百师联盟",
+      "questionCount": 19,
+      "structure": {
+        "objective": 14,
+        "subjective": 5
+      },
+      "structuredFile": "2025-baishi-math-g2.json",
+      "subject": "数学",
+      "title": "2025年百师联盟高二数学联考卷",
+      "totalScore": 150,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "2025—2026学年高二12月联考数学卷（小红书图片套卷10张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/696f7709000000000a03c6b1",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 120,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-2025-dec-math-g2",
+      "note": "小红书公开帖图片套卷OCR入库（试卷4页+答案6页）；19题复算一致；第7题原卷平面方程末项误印c(x−x₀)按推导更正为c(z−z₀)并明示；19题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "2025—2026学年高二12月联考数学卷（小红书图片套卷10张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/696f7709000000000a03c6b1",
+        "url": null
+      },
+      "province": "高二12月联考",
+      "questionCount": 19,
+      "structure": {
+        "objective": 14,
+        "subjective": 5
+      },
+      "structuredFile": "2025-dec-math-g2.json",
+      "subject": "数学",
+      "title": "2025—2026学年高二12月联考数学卷",
+      "totalScore": 150,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "2026年北京理工大附中高一物理上学期期末卷（小红书图片套卷11张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6b1c0246000000002601133e",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 90,
+      "examType": "mock",
+      "grade": "高一",
+      "id": "mock-2026-ligongfu-physics-g1",
+      "note": "小红书公开帖图片套卷OCR入库（封面1+试卷/答案10页）；20题与原答案核对+复算一致；计算题分值卷面未印，推定8/9/9/12待核；20题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "2026年北京理工大附中高一物理上学期期末卷（小红书图片套卷11张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6b1c0246000000002601133e",
+        "url": null
+      },
+      "province": "理工附",
+      "questionCount": 20,
+      "structure": {
+        "objective": 14,
+        "subjective": 6
+      },
+      "structuredFile": "2026-ligongfu-physics-g1.json",
+      "subject": "物理",
+      "title": "2026年北京理工大附中高一物理上学期期末卷",
+      "totalScore": 100,
+      "year": 2026
+    },
+    {
+      "answerFile": {
+        "filename": "2025年西南名校联盟高三化学联考卷（小红书图片套卷14张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/69e4e866000000001a0238f7",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-2025-xinan-chem",
+      "note": "小红书公开帖图片套卷OCR入库（试卷8页+答案6页）；18题核对+复算一致；卷面未印年份，year暂定2025待核；第6题图示侧链疑印刷问题已注明，答案不受影响；18题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "2025年西南名校联盟高三化学联考卷（小红书图片套卷14张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/69e4e866000000001a0238f7",
+        "url": null
+      },
+      "province": "西南名校联盟",
+      "questionCount": 18,
+      "structure": {
+        "objective": 14,
+        "subjective": 4
+      },
+      "structuredFile": "2025-xinan-chem.json",
+      "subject": "化学",
+      "title": "2025年西南名校联盟高三化学联考卷",
+      "totalScore": 100,
+      "year": 2025
+    },
+    {
+      "answerFile": {
+        "filename": "2026年Z20联盟高三英语开学考卷（2027届第一次学情诊断）（小红书图片套卷14张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6a9416c6000000002102d37a",
+        "url": null
+      },
+      "credibility": "公开转载",
+      "duration": 120,
+      "examType": "mock",
+      "grade": "高三",
+      "id": "mock-2026-z20-english",
+      "note": "小红书公开帖图片套卷OCR入库（试卷8页+答案6页）；67题与原答案核对一致；听力无音频，依答案页录音稿核定并注明；67题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "2026年Z20联盟高三英语开学考卷（2027届第一次学情诊断）（小红书图片套卷14张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6a9416c6000000002102d37a",
+        "url": null
+      },
+      "province": "Z20联盟",
+      "questionCount": 67,
+      "structure": {
+        "objective": 65,
+        "subjective": 2
+      },
+      "structuredFile": "2026-z20-english.json",
+      "subject": "英语",
+      "title": "2026年Z20联盟高三英语开学考卷（2027届第一次学情诊断）",
+      "totalScore": 150,
+      "year": 2026
+    },
+    {
+      "answerFile": null,
+      "credibility": "公开转载",
+      "duration": 75,
+      "examType": "mock",
+      "grade": "高二",
+      "id": "mock-2025-jiangnan-bio-g2",
+      "note": "小红书公开帖图片套卷OCR入库（试卷8页，原帖无答案）；20题参考答案自制并复核，随题入库；20题已结构化进考点匹配池",
+      "paperFile": {
+        "filename": "2025年江南十校高二生物12月联考A卷（小红书图片套卷8张）",
+        "sourceName": "小红书公开帖",
+        "sourceUrl": "https://www.xiaohongshu.com/explore/6b1a583a0000000028023892",
+        "url": null
+      },
+      "province": "江南十校",
+      "questionCount": 20,
+      "structure": {
+        "objective": 15,
+        "subjective": 5
+      },
+      "structuredFile": "2025-jiangnan-bio-g2.json",
+      "subject": "生物",
+      "title": "2025年江南十校高二生物12月联考A卷",
+      "totalScore": 100,
+      "year": 2025
     }
   ],
   "perSubject": {
     "数学": {
-      "papers": 28,
-      "structured": 482
+      "papers": 30,
+      "structured": 520
     },
     "物理": {
-      "papers": 26,
-      "structured": 447
+      "papers": 27,
+      "structured": 467
     },
     "生物": {
-      "papers": 28,
-      "structured": 474
+      "papers": 29,
+      "structured": 494
     },
     "英语": {
-      "papers": 12,
-      "structured": 513
+      "papers": 13,
+      "structured": 580
     },
     "化学": {
-      "papers": 27,
-      "structured": 459
+      "papers": 28,
+      "structured": 477
     }
   },
   "scope": "2022-2026年全国各地高中模拟试卷，5科（数英物化生），高一至高三",
   "targetPerSubject": 5000,
   "totals": {
-    "papers": 121,
-    "structuredPapers": 114,
-    "structuredQuestions": 2375,
-    "searchIndexEntries": 117,
+    "papers": 127,
+    "structuredPapers": 120,
+    "structuredQuestions": 2538,
+    "searchIndexEntries": 123,
     "directPdfUrls": 75
   },
   "updatedAt": "2026-12-12",
