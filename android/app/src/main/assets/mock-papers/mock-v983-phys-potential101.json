@@ -1,0 +1,132 @@
+{
+ "answerNote": "公开预览含答案解析逐题独立复算对照一致入库4题（补第十章133/337）；跳过明示：第2题选项未刊完整、第5、6、8-11题图细节预览未刊完整、第7题电荷量符号文本残缺，均不编造；图按题干转述重绘SVG。分值/时长为专题推定明示。checkpointTags为2503目录原文（已grep核命中）。来源：10.1电势能和电势（分层作业）（解析版）公开预览含答案（夜雨聆风）https://www.yeyulingfeng.com/wendang/91828416.html",
+ "paper": {
+  "duration": 40,
+  "id": "mock-v983-phys-potential101",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 25,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "电场力做功与路径无关，只与初、末位置有关。选D，与原答案一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "静电力做功与电势能变化的关系",
+    "沿电场线电势逐渐降低"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M40 60 H320 M40 110 H320 M40 160 H320\"/><circle cx=\"90\" cy=\"110\" r=\"4\" fill=\"#222\"/><text x=\"80\" y=\"95\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"270\" cy=\"60\" r=\"4\" fill=\"#222\"/><text x=\"275\" y=\"55\" fill=\"#222\" stroke=\"none\">B</text><path d=\"M90 110 Q180 30 270 60\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"110\" x2=\"270\" y2=\"60\"/><path d=\"M90 110 H270 V60\" stroke-dasharray=\"2 3\"/><text x=\"120\" y=\"200\" fill=\"#222\" stroke=\"none\">匀强电场E，AB与电场线夹角θ，三条路径</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M40 60 H320 M40 110 H320 M40 160 H320\"/><circle cx=\"90\" cy=\"110\" r=\"4\" fill=\"#222\"/><text x=\"80\" y=\"95\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"270\" cy=\"60\" r=\"4\" fill=\"#222\"/><text x=\"275\" y=\"55\" fill=\"#222\" stroke=\"none\">B</text><path d=\"M90 110 Q180 30 270 60\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"110\" x2=\"270\" y2=\"60\"/><path d=\"M90 110 H270 V60\" stroke-dasharray=\"2 3\"/><text x=\"120\" y=\"200\" fill=\"#222\" stroke=\"none\">匀强电场E，AB与电场线夹角θ，三条路径</text></svg>",
+   "id": "MOCK-V983-PHYS-POTENTIAL101-01",
+   "no": "1",
+   "options": [
+    "A. 沿曲线ADB时最大",
+    "B. 沿直线AB时最大",
+    "C. 沿折线ACB时最大",
+    "D. 无论哪条路径都相同"
+   ],
+   "paperId": "mock-v983-phys-potential101",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "10.1电势能和电势（分层作业）（解析版）公开预览含答案（夜雨聆风）https://www.yeyulingfeng.com/wendang/91828416.html 第1题",
+   "stem": "在场强为E的匀强电场中有相距为L的A、B两点，连线AB与电场线的夹角为θ，将一电荷量为q的正电荷从A点分别沿不同的路径（曲线ADB、直线AB、折线ACB）移到B点，电场力做的功（　）",
+   "subject": "物理",
+   "tags": [
+    "第十章 静电场中的能量",
+    "静电力做功",
+    "路径无关",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "未选零势能点无法确定某点电势能；ΔEp=-W=5×10⁻⁶J，电势能增加。选C，与原答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "静电力做功与电势能变化的关系",
+    "沿电场线电势逐渐降低"
+   ],
+   "id": "MOCK-V983-PHYS-POTENTIAL101-03",
+   "no": "3",
+   "options": [
+    "A. 电荷在A点具有的电势能是-5×10⁻⁶J",
+    "B. 电荷在B点具有的电势能是-5×10⁻⁶J",
+    "C. 从A移动到B过程中电荷的电势能增加了5×10⁻⁶J",
+    "D. 从A移动到B过程中电荷的电势能减少了5×10⁻⁶J"
+   ],
+   "paperId": "mock-v983-phys-potential101",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "10.1电势能和电势（分层作业）（解析版）公开预览含答案（夜雨聆风）https://www.yeyulingfeng.com/wendang/91828416.html 第3题",
+   "stem": "在电场中，把一点电荷从A点移到B点，静电力做的功为-5×10⁻⁶J，以下说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "第十章 静电场中的能量",
+    "电势能变化",
+    "静电力做功",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "正电荷受力沿电场方向并沿电场线运动，电场力做正功，电势能减少。选D，与原答案一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "静电力做功与电势能变化的关系",
+    "沿电场线电势逐渐降低"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><circle cx=\"70\" cy=\"110\" r=\"10\" fill=\"#c0392b\"/><text x=\"62\" y=\"90\" fill=\"#222\" stroke=\"none\">+Q</text><path d=\"M90 70 Q200 60 320 60 M90 110 H320 M90 150 Q200 160 320 160\"/><circle cx=\"170\" cy=\"110\" r=\"4\" fill=\"#222\"/><text x=\"165\" y=\"95\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"260\" cy=\"110\" r=\"4\" fill=\"#222\"/><text x=\"255\" y=\"95\" fill=\"#222\" stroke=\"none\">B</text><text x=\"110\" y=\"200\" fill=\"#222\" stroke=\"none\">正电荷沿电场线由A到B</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><circle cx=\"70\" cy=\"110\" r=\"10\" fill=\"#c0392b\"/><text x=\"62\" y=\"90\" fill=\"#222\" stroke=\"none\">+Q</text><path d=\"M90 70 Q200 60 320 60 M90 110 H320 M90 150 Q200 160 320 160\"/><circle cx=\"170\" cy=\"110\" r=\"4\" fill=\"#222\"/><text x=\"165\" y=\"95\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"260\" cy=\"110\" r=\"4\" fill=\"#222\"/><text x=\"255\" y=\"95\" fill=\"#222\" stroke=\"none\">B</text><text x=\"110\" y=\"200\" fill=\"#222\" stroke=\"none\">正电荷沿电场线由A到B</text></svg>",
+   "id": "MOCK-V983-PHYS-POTENTIAL101-04",
+   "no": "4",
+   "options": [
+    "A. 电场力做负功",
+    "B. 电场力先做正功后做负功",
+    "C. 电荷电势能增加",
+    "D. 电荷电势能减少"
+   ],
+   "paperId": "mock-v983-phys-potential101",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "10.1电势能和电势（分层作业）（解析版）公开预览含答案（夜雨聆风）https://www.yeyulingfeng.com/wendang/91828416.html 第4题",
+   "stem": "正点电荷电场中，A、B、C是电场线上的三个点。正电荷在静电力作用下，沿电场线由A点运动至B点的过程中，关于电场力对电荷所做的功和电荷电势能的变化，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "第十章 静电场中的能量",
+    "电势能减少",
+    "沿电场线电势降低",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "W=EpP-EpA=0-EpA得EpA=-4×10⁻⁵J；φA=EpA/q=-20V；电势由电场本身决定，与试探电荷无关，移入前仍为-20V。与原答案一致。",
+   "answer": "（1）-4×10⁻⁵J；（2）-20V；（3）-20V",
+   "checkpointTags": [
+    "电势差的定义 UAB=φA−φB 及其正负",
+    "静电力做功与电势能变化的关系"
+   ],
+   "id": "MOCK-V983-PHYS-POTENTIAL101-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-v983-phys-potential101",
+   "province": "全国（专题练习）",
+   "score": 10,
+   "source": "10.1电势能和电势（分层作业）（解析版）公开预览含答案（夜雨聆风）https://www.yeyulingfeng.com/wendang/91828416.html 第12题",
+   "stem": "将一电荷量为q=2×10⁻⁶C的正电荷从无限远处一点P移至电场中某点A，静电力做功-4×10⁻⁵J。求：（1）正电荷在A点的电势能（取无限远处为电势零点）；（2）A点的电势；（3）正电荷移入电场前A点的电势。",
+   "subject": "物理",
+   "tags": [
+    "第十章 静电场中的能量",
+    "电势定义",
+    "电势能",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "answerNote": "公开预览含答案解析逐题独立复算对照一致入库3题（补第十章）；跳过明示：第3题圆环题与库内mock-v981-phys-ch10-potential-lc重复查重跳过、第5题选项文本残缺、第6题起截断，均不编造；图按题干/原解析转述重绘SVG。单选4分据原卷，时长35分钟专题推定明示。checkpointTags为2503目录原文（已grep核命中）。来源：高中物理必修第三册课后习题第十章测评公开预览含答案解析（DOC985）https://www.doc985.com/doc/89368.html",
+ "paper": {
+  "duration": 35,
+  "id": "mock-v983-phys-ch10test",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 4,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "0~t₀减速静电力做负功电势能增大，t₀~3t₀加速静电力做正功电势能减小；电性未知不能判电势，斜率示EB最大。选C，与原答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "静电力做功与电势能变化的关系",
+    "沿电场线电势逐渐降低"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M50 110 H330 M50 190 V30\"/><path d=\"M60 175 Q140 150 170 110 Q210 60 300 45\"/><text x=\"30\" y=\"35\" fill=\"#222\" stroke=\"none\">v</text><text x=\"315\" y=\"130\" fill=\"#222\" stroke=\"none\">t</text><text x=\"55\" y=\"195\" fill=\"#222\" stroke=\"none\">A(-v0)</text><text x=\"160\" y=\"130\" fill=\"#222\" stroke=\"none\">t0(B)</text><text x=\"285\" y=\"130\" fill=\"#222\" stroke=\"none\">3t0(C)</text><text x=\"90\" y=\"210\" fill=\"#222\" stroke=\"none\">v-t图示意（B处斜率绝对值最大）</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M50 110 H330 M50 190 V30\"/><path d=\"M60 175 Q140 150 170 110 Q210 60 300 45\"/><text x=\"30\" y=\"35\" fill=\"#222\" stroke=\"none\">v</text><text x=\"315\" y=\"130\" fill=\"#222\" stroke=\"none\">t</text><text x=\"55\" y=\"195\" fill=\"#222\" stroke=\"none\">A(-v0)</text><text x=\"160\" y=\"130\" fill=\"#222\" stroke=\"none\">t0(B)</text><text x=\"285\" y=\"130\" fill=\"#222\" stroke=\"none\">3t0(C)</text><text x=\"90\" y=\"210\" fill=\"#222\" stroke=\"none\">v-t图示意（B处斜率绝对值最大）</text></svg>",
+   "id": "MOCK-V983-PHYS-CH10TEST-04",
+   "no": "4",
+   "options": [
+    "A. A、B、C三点的电势关系为φB>φA>φC",
+    "B. A、B、C三点的电场强度大小关系为EC>EB>EA",
+    "C. 粒子从A点经B点运动到C点，电势能先增加后减少",
+    "D. 粒子从A点经B点运动到C点，静电力先做正功后做负功"
+   ],
+   "paperId": "mock-v983-phys-ch10test",
+   "province": "全国（专题练习）",
+   "score": 4,
+   "source": "高中物理必修第三册课后习题第十章测评公开预览含答案解析（DOC985）https://www.doc985.com/doc/89368.html 第4题",
+   "stem": "一个带电粒子仅在静电力作用下从A点开始以-v₀做直线运动，其v-t图像如图所示（0~t₀减速至零，t₀~3t₀反向加速，B处图线斜率绝对值最大）。粒子在t₀时刻运动到B点，3t₀时刻运动到C点，下列判断正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "第十章 静电场中的能量",
+    "v-t图像",
+    "电势能",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}
