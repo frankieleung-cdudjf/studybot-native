@@ -1,0 +1,73 @@
+{
+ "answerNote": "公开预览含答案解析逐题独立复算对照一致入库5题（补第十章131/337）；跳过明示：第2、3题等势面/等势线图细节预览未刊完整、第8题起截断，均不编造；第1题图按题干转述重绘SVG。分值/时长为专题推定明示。来源：https://www.doc985.com/doc/90037.html",
+ "paper": {
+  "duration": 40,
+  "id": "mock-v982-phys-potential",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 30,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "A处电场线密集故EA>EB；离正电荷越近电势越高故φA>φB；负电荷电势能Ep=qφ，φ大处Ep小。选A，与原答案一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "沿电场线电势逐渐降低",
+    "电势的标量性、正负与高低判断",
+    "静电力做功与电势能变化的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><circle cx=\"120\" cy=\"110\" r=\"8\" fill=\"#c0392b\"/><circle cx=\"240\" cy=\"110\" r=\"8\" fill=\"#c0392b\"/><text x=\"112\" y=\"95\" fill=\"#222\" stroke=\"none\">+Q</text><text x=\"232\" y=\"95\" fill=\"#222\" stroke=\"none\">+Q</text><circle cx=\"180\" cy=\"60\" r=\"4\" fill=\"#222\"/><text x=\"188\" y=\"60\" fill=\"#222\" stroke=\"none\">A（电场线较密）</text><circle cx=\"180\" cy=\"160\" r=\"4\" fill=\"#222\"/><text x=\"188\" y=\"165\" fill=\"#222\" stroke=\"none\">B（电场线较疏，距电荷较远）</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><circle cx=\"120\" cy=\"110\" r=\"8\" fill=\"#c0392b\"/><circle cx=\"240\" cy=\"110\" r=\"8\" fill=\"#c0392b\"/><text x=\"112\" y=\"95\" fill=\"#222\" stroke=\"none\">+Q</text><text x=\"232\" y=\"95\" fill=\"#222\" stroke=\"none\">+Q</text><circle cx=\"180\" cy=\"60\" r=\"4\" fill=\"#222\"/><text x=\"188\" y=\"60\" fill=\"#222\" stroke=\"none\">A（电场线较密）</text><circle cx=\"180\" cy=\"160\" r=\"4\" fill=\"#222\"/><text x=\"188\" y=\"165\" fill=\"#222\" stroke=\"none\">B（电场线较疏，距电荷较远）</text></svg>",
+   "id": "MOCK-V982-PHYS-POTENTIAL-01",
+   "no": "1",
+   "options": [
+    "A. EA>EB，φA>φB，EpA<EpB",
+    "B. EA>EB，φA<φB，EpA<EpB",
+    "C. EA<EB，φA>φB，EpA>EpB",
+    "D. EA<EB，φA<φB，EpA>EpB"
+   ],
+   "paperId": "mock-v982-phys-potential",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "高中物理必修第三册课后习题2.电势差（DOC985公开预览含答案解析）https://www.doc985.com/doc/90037.html 第1题",
+   "stem": "一对等量正点电荷的电场中，A点电场线比B点密集且A距正电荷较近。图中A、B两点电场强度分别是EA、EB，电势分别是φA、φB，负电荷q在A、B处时的电势能分别是EpA、EpB，下列判断正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "第十章 静电场中的能量",
+    "等量同种电荷",
+    "电势能比较",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "电势为电势能与电荷量的比值φ=Ep/q；类比得重力势为重力势能与质量的比值φG=EpG/m。与原答案一致。",
+   "answer": "φ=Ep/q；φG=EpG/m（重力势能与质量的比值）",
+   "checkpointTags": [
+    "电势的标量性、正负与高低判断",
+    "电势差的定义 UAB=φA−φB 及其正负"
+   ],
+   "figure": null,
+   "figureSvg": null,
+   "id": "MOCK-V982-PHYS-POTENTIAL-07",
+   "no": "7",
+   "options": [],
+   "paperId": "mock-v982-phys-potential",
+   "province": "全国（专题练习）",
+   "score": 10,
+   "source": "高中物理必修第三册课后习题2.电势差（DOC985公开预览含答案解析）https://www.doc985.com/doc/90037.html 第7题",
+   "stem": "电势反映了静电场各点的能的性质，请写出电势φ的定义式。类比电势的定义方法，在重力场中建立“重力势φG”的概念。",
+   "subject": "物理",
+   "tags": [
+    "第十章 静电场中的能量",
+    "电势定义",
+    "类比法",
+    "考点匹配"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

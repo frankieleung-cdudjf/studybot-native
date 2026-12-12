@@ -1,5 +1,5 @@
 {
- "batch": "v9.81工作包合入（2026-12-12，Victoria明确同意）新增19套/98题（英语23、生物13、化学15、数学16、物理31；终查重剔除2题，checkpointTags命中2503考点原文，英语细标签补齐，图示闸门missing=0）；累计724套、结构化717套/10909题，距25000差14091道。三镜像已同步。语文/地理零新增。",
+ "batch": "v9.82工作包合入（2026-12-12，Victoria明确同意）新增18套/89题（英语34、化学20、生物13、数学12、物理10；终查重剔除3题，checkpointTags命中2503考点原文，图示闸门missing=0）；累计742套、结构化735套/10998题，距25000差14002道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -7,6 +7,7 @@
   }
  ],
  "gaps": [
+  "v9.82 Lane A英语：写作+22（祝贺信6/贺卡2/明信片2/广播稿2/慰问信5/影评2/概要3）阅读+12；零覆盖文体破零，完形语法七选五超配额零收，截断篇章跳过明示。Lane B化生：化学选必二第二章+20、生物选必三第三章+13。Lane C数物：数学+12、物理第十二/十章/选必二第二章+13。Lane D复核线被执行风险检查拦截未产出，英语细标签/拍照+40/真3D抽查顺延下批明示。",
   "v9.79 Lane A英语：阅读+44、七选五+15、应用文+2、读后续写+2、阅读表达+4；跳过明示：三整卷听力（潍坊附录音稿本批优先写作阅读不收）与完形语法超配额不收、大湾区3月联考应用文存量已收不重复、濮阳源页无答案自制参考答案范文、潍坊33题选项误标与答案BARA及丰台42题答案表述规范化更正。",
   "v9.77 Lane A英语：听力+60（带录音稿无音频）、阅读+38、七选五+10、应用文+2（慰问建议/邀请）、读后续写+3；跳过明示：三整卷完形语法超配额不收、东北25题原答案B与原文矛盾及30题D选项截断及应用文端午云展同题、四川阅读A篇表粘连21-23与28题D截断及七选五D选项缺失整组、合肥21题图表百分比未展示、福州二模阅读A缺失七选五残缺整卷未收、夜雨聆风全国/湖南应用文汇编存量已收。",
   "v9.75 Lane A英语：听力+20（带录音稿无音频）、阅读+27、应用文+10（邀请2/征文2/演讲1/分享2/推荐1/劝说1/商讨1）、读后续写+1；跳过明示：湖北完形语法超配额与七选五接近配额不收、湖南湘潭一中Safe Trip图表余类无法忠实重绘不收、91465914与91415877预览未展示页不入、合肥一模公开页OCR乱码未收、存量已用专题不重复收。",
@@ -22261,39 +22262,597 @@
    "title": "物理选必二 安培力洛伦兹力与变压器专题",
    "totalScore": 45,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "英语写作专题套：贺卡/明信片/广播稿",
+    "sourceName": "公开免费源",
+    "sourceUrl": "英语广播稿专题：点歌庆生（改编）",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 80,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-v982-eng-card-postcard-broadcast",
+   "note": "v9.82工作包合入（双验闸门，终查重后入库6题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "英语写作专题套：贺卡/明信片/广播稿",
+    "sourceName": "公开免费源",
+    "sourceUrl": "英语广播稿专题：点歌庆生（改编）",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 6,
+   "structure": {
+    "objective": 0,
+    "subjective": 6
+   },
+   "structuredFile": "mock-v982-eng-card-postcard-broadcast.json",
+   "subject": "英语",
+   "title": "英语写作专题套：贺卡/明信片/广播稿",
+   "totalScore": 70,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "英语写作专题套：祝贺信",
+    "sourceName": "公开免费源",
+    "sourceUrl": "英语祝贺信专题：中文演讲比赛",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 80,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-v982-eng-congrats",
+   "note": "v9.82工作包合入（双验闸门，终查重后入库6题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "英语写作专题套：祝贺信",
+    "sourceName": "公开免费源",
+    "sourceUrl": "英语祝贺信专题：中文演讲比赛",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 6,
+   "structure": {
+    "objective": 0,
+    "subjective": 6
+   },
+   "structuredFile": "mock-v982-eng-congrats.json",
+   "subject": "英语",
+   "title": "英语写作专题套：祝贺信",
+   "totalScore": 90,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "英语写作专题套：慰问信/影评",
+    "sourceName": "公开免费源",
+    "sourceUrl": "英语影评专题：巴斯克维尔的猎犬（改编）",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 80,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-v982-eng-consolation-film",
+   "note": "v9.82工作包合入（双验闸门，终查重后入库7题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "英语写作专题套：慰问信/影评",
+    "sourceName": "公开免费源",
+    "sourceUrl": "英语影评专题：巴斯克维尔的猎犬（改编）",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 7,
+   "structure": {
+    "objective": 0,
+    "subjective": 7
+   },
+   "structuredFile": "mock-v982-eng-consolation-film.json",
+   "subject": "英语",
+   "title": "英语写作专题套：慰问信/影评",
+   "totalScore": 105,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "英语阅读理解改编专题套",
+    "sourceName": "公开免费源",
+    "sourceUrl": "阅读理解改编：智能手机（源自上海崇明2018二模概要语篇）",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 80,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-v982-eng-reading-adapted",
+   "note": "v9.82工作包合入（双验闸门，终查重后入库6题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "英语阅读理解改编专题套",
+    "sourceName": "公开免费源",
+    "sourceUrl": "阅读理解改编：智能手机（源自上海崇明2018二模概要语篇）",
+    "url": null
+   },
+   "province": "上海",
+   "questionCount": 6,
+   "structure": {
+    "objective": 6,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v982-eng-reading-adapted.json",
+   "subject": "英语",
+   "title": "英语阅读理解改编专题套",
+   "totalScore": 15.0,
+   "year": 2020
+  },
+  {
+   "answerFile": {
+    "filename": "英语阅读表达专题套",
+    "sourceName": "公开免费源",
+    "sourceUrl": "北京2022年12月高三英语月考阅读表达",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 80,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-v982-eng-reading-expression",
+   "note": "v9.82工作包合入（双验闸门，终查重后入库6题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "英语阅读表达专题套",
+    "sourceName": "公开免费源",
+    "sourceUrl": "北京2022年12月高三英语月考阅读表达",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 6,
+   "structure": {
+    "objective": 0,
+    "subjective": 6
+   },
+   "structuredFile": "mock-v982-eng-reading-expression.json",
+   "subject": "英语",
+   "title": "英语阅读表达专题套",
+   "totalScore": 19,
+   "year": 2022
+  },
+  {
+   "answerFile": {
+    "filename": "英语概要写作专题套",
+    "sourceName": "公开免费源",
+    "sourceUrl": "上海崇明2018届高三二模英语概要写作",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 80,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-v982-eng-summary-shanghai",
+   "note": "v9.82工作包合入（双验闸门，终查重后入库3题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "英语概要写作专题套",
+    "sourceName": "公开免费源",
+    "sourceUrl": "上海崇明2018届高三二模英语概要写作",
+    "url": null
+   },
+   "province": "上海",
+   "questionCount": 3,
+   "structure": {
+    "objective": 0,
+    "subjective": 3
+   },
+   "structuredFile": "mock-v982-eng-summary-shanghai.json",
+   "subject": "英语",
+   "title": "英语概要写作专题套",
+   "totalScore": 30,
+   "year": 2020
+  },
+  {
+   "answerFile": {
+    "filename": "生物选必三第三章 基因工程能力提升",
+    "sourceName": "公开免费源",
+    "sourceUrl": "DOC985文库公开预览（免费，解析版） https://www.doc985.com/doc/261272.html 第2题",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v982-bio-xb3-ch3-ability-doc985",
+   "note": "v9.82工作包合入（双验闸门，终查重后入库3题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "生物选必三第三章 基因工程能力提升",
+    "sourceName": "公开免费源",
+    "sourceUrl": "DOC985文库公开预览（免费，解析版） https://www.doc985.com/doc/261272.html 第2题",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 3,
+   "structure": {
+    "objective": 3,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v982-bio-xb3-ch3-ability-doc985.json",
+   "subject": "生物",
+   "title": "生物选必三第三章 基因工程能力提升",
+   "totalScore": 6,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "生物选必三第三章 基因工程基础过关",
+    "sourceName": "公开免费源",
+    "sourceUrl": "DOC985文库公开预览（免费，原卷版未刊答案，自制参考答案） https://www.doc985.com/doc/261273.html 第2题",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v982-bio-xb3-ch3-basic-doc985",
+   "note": "v9.82工作包合入（双验闸门，终查重后入库4题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "生物选必三第三章 基因工程基础过关",
+    "sourceName": "公开免费源",
+    "sourceUrl": "DOC985文库公开预览（免费，原卷版未刊答案，自制参考答案） https://www.doc985.com/doc/261273.html 第2题",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 4,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v982-bio-xb3-ch3-basic-doc985.json",
+   "subject": "生物",
+   "title": "生物选必三第三章 基因工程基础过关",
+   "totalScore": 8,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "生物选必三第三章 鹿泉一中月考基因工程",
+    "sourceName": "公开免费源",
+    "sourceUrl": "天天资源网公开页面（免费，附答案） https://www.ttzyw.com/news1/2020/202248.html 第1题",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v982-bio-xb3-ch3-luquan-ttzyw",
+   "note": "v9.82工作包合入（双验闸门，终查重后入库6题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "生物选必三第三章 鹿泉一中月考基因工程",
+    "sourceName": "公开免费源",
+    "sourceUrl": "天天资源网公开页面（免费，附答案） https://www.ttzyw.com/news1/2020/202248.html 第1题",
+    "url": null
+   },
+   "province": "河北",
+   "questionCount": 6,
+   "structure": {
+    "objective": 6,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v982-bio-xb3-ch3-luquan-ttzyw.json",
+   "subject": "生物",
+   "title": "生物选必三第三章 鹿泉一中月考基因工程",
+   "totalScore": 12,
+   "year": 2020
+  },
+  {
+   "answerFile": {
+    "filename": "化学选必二第二章 分子间作用力",
+    "sourceName": "公开免费源",
+    "sourceUrl": "DOC985文库公开预览（免费，原卷版未刊答案，自制参考答案） https://www.doc985.com/doc/72434.html 第11题",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v982-chem-xb2-ch2-intermol-doc985",
+   "note": "v9.82工作包合入（双验闸门，终查重后入库10题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "化学选必二第二章 分子间作用力",
+    "sourceName": "公开免费源",
+    "sourceUrl": "DOC985文库公开预览（免费，原卷版未刊答案，自制参考答案） https://www.doc985.com/doc/72434.html 第11题",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 10,
+   "structure": {
+    "objective": 9,
+    "subjective": 1
+   },
+   "structuredFile": "mock-v982-chem-xb2-ch2-intermol-doc985.json",
+   "subject": "化学",
+   "title": "化学选必二第二章 分子间作用力",
+   "totalScore": 33,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "化学选必二第二章 分子结构对物质性质的影响",
+    "sourceName": "公开免费源",
+    "sourceUrl": "21世纪教育网公开预览（免费） https://mip.21cnjy.com/P/11475287.html 第1题",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v982-chem-xb2-ch2-molprop-21cnjy",
+   "note": "v9.82工作包合入（双验闸门，终查重后入库5题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "化学选必二第二章 分子结构对物质性质的影响",
+    "sourceName": "公开免费源",
+    "sourceUrl": "21世纪教育网公开预览（免费） https://mip.21cnjy.com/P/11475287.html 第1题",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 5,
+   "structure": {
+    "objective": 3,
+    "subjective": 2
+   },
+   "structuredFile": "mock-v982-chem-xb2-ch2-molprop-21cnjy.json",
+   "subject": "化学",
+   "title": "化学选必二第二章 分子结构对物质性质的影响",
+   "totalScore": 19,
+   "year": 2022
+  },
+  {
+   "answerFile": {
+    "filename": "化学选必二第二章 分子的空间结构",
+    "sourceName": "公开免费源",
+    "sourceUrl": "夜雨聆风学习网公开预览（免费，解析版） https://www.yeyulingfeng.com/wendang/91616504.html 第10题",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v982-chem-xb2-ch2-vsepr-yeyu",
+   "note": "v9.82工作包合入（双验闸门，终查重后入库5题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "化学选必二第二章 分子的空间结构",
+    "sourceName": "公开免费源",
+    "sourceUrl": "夜雨聆风学习网公开预览（免费，解析版） https://www.yeyulingfeng.com/wendang/91616504.html 第10题",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 5,
+   "structure": {
+    "objective": 4,
+    "subjective": 1
+   },
+   "structuredFile": "mock-v982-chem-xb2-ch2-vsepr-yeyu.json",
+   "subject": "化学",
+   "title": "化学选必二第二章 分子的空间结构",
+   "totalScore": 22,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修二第四章 百分位数",
+    "sourceName": "公开免费源",
+    "sourceUrl": "高中数学必修2 9.2.2总体百分位数的估计解析版（DOC985公开预览）https://www.doc985.com/doc/275898.html 第2题",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 25,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v982-math-percentile",
+   "note": "v9.82工作包合入（双验闸门，终查重后入库3题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修二第四章 百分位数",
+    "sourceName": "公开免费源",
+    "sourceUrl": "高中数学必修2 9.2.2总体百分位数的估计解析版（DOC985公开预览）https://www.doc985.com/doc/275898.html 第2题",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 3,
+   "structure": {
+    "objective": 3,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v982-math-percentile.json",
+   "subject": "数学",
+   "title": "数学必修二第四章 百分位数",
+   "totalScore": 15,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学选必三第二章 随机变量",
+    "sourceName": "公开免费源",
+    "sourceUrl": "第08讲二项分布与超几何分布、正态分布精讲（book118公开试下载PDF）https://max.book118.com/try_down/707162013145006152.pdf 课前自我评估第1题",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 45,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v982-math-randomvar",
+   "note": "v9.82工作包合入（双验闸门，终查重后入库6题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学选必三第二章 随机变量",
+    "sourceName": "公开免费源",
+    "sourceUrl": "第08讲二项分布与超几何分布、正态分布精讲（book118公开试下载PDF）https://max.book118.com/try_down/707162013145006152.pdf 课前自我评估第1题",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 6,
+   "structure": {
+    "objective": 5,
+    "subjective": 1
+   },
+   "structuredFile": "mock-v982-math-randomvar.json",
+   "subject": "数学",
+   "title": "数学选必三第二章 随机变量",
+   "totalScore": 30,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "数学必修一第一章 集合",
+    "sourceName": "公开免费源",
+    "sourceUrl": "宝鸡石油中学高一年级数学第一单元质量检测试题及参考答案（通通好课公开PDF）https://cdn.att.tthaoke.com/testpaper/release/7/78ba9a5738de5d9d3e4302ae40c870d7/北师大版必修一第一章集合测试题及答案.pdf 第2题",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 45,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v982-math-sets",
+   "note": "v9.82工作包合入（双验闸门，终查重后入库3题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "数学必修一第一章 集合",
+    "sourceName": "公开免费源",
+    "sourceUrl": "宝鸡石油中学高一年级数学第一单元质量检测试题及参考答案（通通好课公开PDF）https://cdn.att.tthaoke.com/testpaper/release/7/78ba9a5738de5d9d3e4302ae40c870d7/北师大版必修一第一章集合测试题及答案.pdf 第2题",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 3,
+   "structure": {
+    "objective": 3,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v982-math-sets.json",
+   "subject": "数学",
+   "title": "数学必修一第一章 集合",
+   "totalScore": 15,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理第十二章 闭合电路",
+    "sourceName": "公开免费源",
+    "sourceUrl": "高中物理必修第三册课后习题闭合电路欧姆定律的应用（DOC985公开预览含答案解析）https://www.doc985.com/doc/89298.html 第1题",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 35,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v982-phys-closedcircuit",
+   "note": "v9.82工作包合入（双验闸门，终查重后入库4题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理第十二章 闭合电路",
+    "sourceName": "公开免费源",
+    "sourceUrl": "高中物理必修第三册课后习题闭合电路欧姆定律的应用（DOC985公开预览含答案解析）https://www.doc985.com/doc/89298.html 第1题",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 4,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v982-phys-closedcircuit.json",
+   "subject": "物理",
+   "title": "物理第十二章 闭合电路",
+   "totalScore": 20,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理选必二第二章 电磁感应",
+    "sourceName": "公开免费源",
+    "sourceUrl": "高中物理电磁感应专题分类题型楞次定律典型题（book118公开试下载PDF）https://max.book118.com/try_down/978132044014006134.pdf 第1题",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 35,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v982-phys-induction",
+   "note": "v9.82工作包合入（双验闸门，终查重后入库4题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理选必二第二章 电磁感应",
+    "sourceName": "公开免费源",
+    "sourceUrl": "高中物理电磁感应专题分类题型楞次定律典型题（book118公开试下载PDF）https://max.book118.com/try_down/978132044014006134.pdf 第1题",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 4,
+    "subjective": 0
+   },
+   "structuredFile": "mock-v982-phys-induction.json",
+   "subject": "物理",
+   "title": "物理选必二第二章 电磁感应",
+   "totalScore": 20,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "物理第十章 电势与电势差",
+    "sourceName": "公开免费源",
+    "sourceUrl": "高中物理必修第三册课后习题2.电势差（DOC985公开预览含答案解析）https://www.doc985.com/doc/90037.html 第1题",
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 40,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-v982-phys-potential",
+   "note": "v9.82工作包合入（双验闸门，终查重后入库2题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "物理第十章 电势与电势差",
+    "sourceName": "公开免费源",
+    "sourceUrl": "高中物理必修第三册课后习题2.电势差（DOC985公开预览含答案解析）https://www.doc985.com/doc/90037.html 第1题",
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 2,
+   "structure": {
+    "objective": 1,
+    "subjective": 1
+   },
+   "structuredFile": "mock-v982-phys-potential.json",
+   "subject": "物理",
+   "title": "物理第十章 电势与电势差",
+   "totalScore": 30,
+   "year": 2026
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 144,
-   "structured": 1815
+   "papers": 147,
+   "structured": 1835
   },
   "数学": {
-   "papers": 155,
-   "structured": 2021
+   "papers": 158,
+   "structured": 2033
   },
   "物理": {
-   "papers": 105,
-   "structured": 1283
+   "papers": 108,
+   "structured": 1293
   },
   "生物": {
-   "papers": 136,
-   "structured": 1859
+   "papers": 139,
+   "structured": 1872
   },
   "英语": {
-   "papers": 184,
-   "structured": 3931
+   "papers": 190,
+   "structured": 3965
   }
  },
  "scope": "2022-2026年全国各地高中模拟试卷，5科（数英物化生），高一至高三",
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 724,
+  "papers": 742,
   "searchIndexEntries": 635,
-  "structuredPapers": 717,
-  "structuredQuestions": 10909
+  "structuredPapers": 735,
+  "structuredQuestions": 10998
  },
  "updatedAt": "2026-12-12",
- "version": 87
+ "version": 88
 }

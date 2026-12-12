@@ -1,0 +1,109 @@
+{
+ "answerNote": "公开PDF试题+参考答案逐题独立复算对照一致入库3题（补必修第一册第一章122/295）；跳过明示：第1题选项文本错位、第5题起题干/图未完整刊出、21cnjy模块卷第1题B={x|x<1}与原解析∁RB={x|x>1}矛盾（疑≤误印）按印刷错误标准跳过，均不编造。每题5分、时长30分钟为专题推定明示。checkpointTags为册章模块名，合入时请按2503目录逐字校验。来源：宝鸡石油中学高一年级数学第一单元质量检测试题及参考答案（通通好课公开PDF）https://cdn.att.tthaoke.com/testpaper/release/7/78ba9a5738de5d9d3e4302ae40c870d7/北师大版必修一第一章集合测试题及答案.pdf",
+ "paper": {
+  "duration": 45,
+  "id": "mock-v982-math-sets",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 15,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "M与P均为除以3余1的整数集，故P=M；S为除以6余1的整数集，是其真子集。选C，与原答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "集合间的基本关系",
+    "集合的概念与表示"
+   ],
+   "figure": null,
+   "figureSvg": null,
+   "id": "MOCK-V982-MATH-SETS-02",
+   "no": "2",
+   "options": [
+    "A. S⊊P⊊M",
+    "B. S=P⊊M",
+    "C. S⊊P=M",
+    "D. S=P=M"
+   ],
+   "paperId": "mock-v982-math-sets",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "宝鸡石油中学高一年级数学第一单元质量检测试题及参考答案（通通好课公开PDF）https://cdn.att.tthaoke.com/testpaper/release/7/78ba9a5738de5d9d3e4302ae40c870d7/北师大版必修一第一章集合测试题及答案.pdf 第2题",
+   "stem": "集合M={x|x=3k-2,k∈Z}，P={y|y=3n+1,n∈Z}，S={z|z=6m+1,m∈Z}之间的关系是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第一章 集合与常用逻辑用语",
+    "集合间的基本关系",
+    "真子集",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "a=0时方程为2x+1=0一解；a≠0时判别式4-4a=0得a=1。选B，与原答案一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "集合的概念与表示",
+    "集合间的基本关系"
+   ],
+   "figure": null,
+   "figureSvg": null,
+   "id": "MOCK-V982-MATH-SETS-03",
+   "no": "3",
+   "options": [
+    "A. 0",
+    "B. 0或1",
+    "C. 1",
+    "D. 不能确定"
+   ],
+   "paperId": "mock-v982-math-sets",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "宝鸡石油中学高一年级数学第一单元质量检测试题及参考答案（通通好课公开PDF）https://cdn.att.tthaoke.com/testpaper/release/7/78ba9a5738de5d9d3e4302ae40c870d7/北师大版必修一第一章集合测试题及答案.pdf 第3题",
+   "stem": "如果集合A={x|ax²+2x+1=0}中只有一个元素，则a的值是（　）",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第一章 集合与常用逻辑用语",
+    "集合元素个数",
+    "一元二次方程",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "c,d,e各有取或不取2种，共2³=8个。选D，与原答案一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "集合间的基本关系",
+    "集合的基本运算"
+   ],
+   "figure": null,
+   "figureSvg": null,
+   "id": "MOCK-V982-MATH-SETS-04",
+   "no": "4",
+   "options": [
+    "A. 2",
+    "B. 3",
+    "C. 5",
+    "D. 8"
+   ],
+   "paperId": "mock-v982-math-sets",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "宝鸡石油中学高一年级数学第一单元质量检测试题及参考答案（通通好课公开PDF）https://cdn.att.tthaoke.com/testpaper/release/7/78ba9a5738de5d9d3e4302ae40c870d7/北师大版必修一第一章集合测试题及答案.pdf 第4题",
+   "stem": "设集合S={a,b,c,d,e}，则包含{a,b}的S的子集共有（　）个",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第一章 集合与常用逻辑用语",
+    "子集个数",
+    "计数",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "answerNote": "第3章基因工程能力提升卷解析版，逐题独立复核与原答案对照一致后收录。第1题跨章实验题跳过；第3题限制酶识别序列图预览缺失、无法忠实重绘跳过。图依赖题据原解析拓扑重绘SVG。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-v982-bio-xb3-ch3-ability-doc985",
+  "province": "全国",
+  "subject": "生物",
+  "totalScore": 6,
+  "year": 2023
+ },
+ "questions": [
+  {
+   "analysis": "质粒独立于拟核DNA之外。原答案B，独立复核一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "基因进入受体细胞的载体",
+    "基因工程工具的综合分析",
+    "基因表达载体的构建"
+   ],
+   "figure": null,
+   "figureSvg": null,
+   "id": "MOCK-MOCK-V982-BIO-XB3-CH3-ABILITY-DOC985-01",
+   "no": "2",
+   "options": [
+    "A. 质粒是具有自我复制能力的双链环状的DNA分子",
+    "B. 质粒可存在于细菌拟核之中，与拟核一起控制细菌的生命活动",
+    "C. 作为载体的质粒上有限制酶的切割位点",
+    "D. 作为载体的质粒存在特殊的标记基因"
+   ],
+   "paperId": "mock-v982-bio-xb3-ch3-ability-doc985",
+   "province": "全国",
+   "score": 2,
+   "source": "DOC985文库公开预览（免费，解析版） https://www.doc985.com/doc/261272.html 第2题",
+   "stem": "质粒是基因工程中最常用的载体，下列关于质粒的叙述，错误的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "质粒载体",
+    "标记基因",
+    "限制酶位点",
+    "拟核"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "SmaⅠ位点位于目的基因内不能用，用HindⅢ和BamHⅠ两种酶；切割破坏tetR、保留ampR，先用氨苄青霉素筛选。原答案B，独立复核一致。图据原解析拓扑重绘。",
+   "answer": "B",
+   "checkpointTags": [
+    "基因表达载体构建图的分析",
+    "基因表达载体的构建",
+    "目的基因的检测与鉴定"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"300\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" fill=\"white\"/><text x=\"110\" y=\"32\" font-size=\"16\" fill=\"#555\">重组载体构建示意（据原解析拓扑重绘）</text><circle cx=\"190\" cy=\"165\" r=\"95\" fill=\"none\" stroke=\"#1a5fb4\" stroke-width=\"5\"/><text x=\"95\" y=\"100\" font-size=\"15\">tetR（被HindⅢ/BamHⅠ切断）</text><text x=\"115\" y=\"245\" font-size=\"16\">ampR（完整保留）</text><text x=\"285\" y=\"120\" font-size=\"15\">HindⅢ位点</text><text x=\"285\" y=\"200\" font-size=\"15\">BamHⅠ位点</text><line x1=\"360\" y1=\"150\" x2=\"520\" y2=\"150\" stroke=\"#c01c28\" stroke-width=\"5\"/><text x=\"375\" y=\"135\" font-size=\"15\">人乳铁蛋白基因</text><text x=\"375\" y=\"180\" font-size=\"14\">内含SmaⅠ位点（不用）</text><text x=\"360\" y=\"230\" font-size=\"15\">筛选：氨苄青霉素培养基</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"300\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" fill=\"white\"/><text x=\"110\" y=\"32\" font-size=\"16\" fill=\"#555\">重组载体构建示意（据原解析拓扑重绘）</text><circle cx=\"190\" cy=\"165\" r=\"95\" fill=\"none\" stroke=\"#1a5fb4\" stroke-width=\"5\"/><text x=\"95\" y=\"100\" font-size=\"15\">tetR（被HindⅢ/BamHⅠ切断）</text><text x=\"115\" y=\"245\" font-size=\"16\">ampR（完整保留）</text><text x=\"285\" y=\"120\" font-size=\"15\">HindⅢ位点</text><text x=\"285\" y=\"200\" font-size=\"15\">BamHⅠ位点</text><line x1=\"360\" y1=\"150\" x2=\"520\" y2=\"150\" stroke=\"#c01c28\" stroke-width=\"5\"/><text x=\"375\" y=\"135\" font-size=\"15\">人乳铁蛋白基因</text><text x=\"375\" y=\"180\" font-size=\"14\">内含SmaⅠ位点（不用）</text><text x=\"360\" y=\"230\" font-size=\"15\">筛选：氨苄青霉素培养基</text></svg>",
+   "id": "MOCK-MOCK-V982-BIO-XB3-CH3-ABILITY-DOC985-02",
+   "no": "4",
+   "options": [
+    "A. 1种 四环素",
+    "B. 2种 氨苄青霉素",
+    "C. 1种 氨苄青霉素",
+    "D. 2种 四环素"
+   ],
+   "paperId": "mock-v982-bio-xb3-ch3-ability-doc985",
+   "province": "全国",
+   "score": 2,
+   "source": "DOC985文库公开预览（免费，解析版） https://www.doc985.com/doc/261272.html 第4题",
+   "stem": "下图表示基因工程中构建生产人乳铁蛋白的重组载体。图中tetR表示四环素抗性基因，ampR表示氨苄青霉素抗性基因，BamHⅠ、HindⅢ、SmaⅠ直线所示为三种限制酶的酶切位点。图中将人乳铁蛋白基因插入载体，需用几种限制酶同时酶切载体和人乳铁蛋白基因？筛选含有重组载体的大肠杆菌首先需要在含哪种抗生素的培养基上进行？（ ）",
+   "subject": "生物",
+   "tags": [
+    "人乳铁蛋白",
+    "双酶切",
+    "抗性基因筛选",
+    "重组载体"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "过程Ⅰ为逆转录，需逆转录酶而非耐高温DNA聚合酶。原答案C，独立复核一致。图据题干流程重绘。",
+   "answer": "C",
+   "checkpointTags": [
+    "PCR 技术",
+    "目的基因的筛选与获取",
+    "基因表达载体的构建"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"300\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" fill=\"white\"/><text x=\"150\" y=\"35\" font-size=\"16\" fill=\"#555\">RT-PCR获取目的基因流程（据题干重绘）</text><rect x=\"40\" y=\"110\" width=\"110\" height=\"60\" fill=\"#e8f1fb\" stroke=\"#333\"/><text x=\"70\" y=\"146\" font-size=\"17\">mRNA</text><text x=\"160\" y=\"128\" font-size=\"14\">过程Ⅰ 逆转录</text><text x=\"160\" y=\"150\" font-size=\"14\">引物A·逆转录酶</text><line x1=\"150\" y1=\"140\" x2=\"290\" y2=\"140\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"290,140 278,135 278,145\" fill=\"#333\"/><rect x=\"295\" y=\"110\" width=\"110\" height=\"60\" fill=\"#fff3d6\" stroke=\"#333\"/><text x=\"318\" y=\"146\" font-size=\"17\">单链cDNA</text><text x=\"415\" y=\"128\" font-size=\"14\">过程Ⅱ PCR</text><text x=\"415\" y=\"150\" font-size=\"14\">引物B等·耐高温酶</text><line x1=\"405\" y1=\"140\" x2=\"505\" y2=\"140\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"505,140 493,135 493,145\" fill=\"#333\"/><text x=\"400\" y=\"220\" font-size=\"15\">n次循环需引物B：2^n-1个</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"300\" viewBox=\"0 0 560 300\"><rect width=\"560\" height=\"300\" fill=\"white\"/><text x=\"150\" y=\"35\" font-size=\"16\" fill=\"#555\">RT-PCR获取目的基因流程（据题干重绘）</text><rect x=\"40\" y=\"110\" width=\"110\" height=\"60\" fill=\"#e8f1fb\" stroke=\"#333\"/><text x=\"70\" y=\"146\" font-size=\"17\">mRNA</text><text x=\"160\" y=\"128\" font-size=\"14\">过程Ⅰ 逆转录</text><text x=\"160\" y=\"150\" font-size=\"14\">引物A·逆转录酶</text><line x1=\"150\" y1=\"140\" x2=\"290\" y2=\"140\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"290,140 278,135 278,145\" fill=\"#333\"/><rect x=\"295\" y=\"110\" width=\"110\" height=\"60\" fill=\"#fff3d6\" stroke=\"#333\"/><text x=\"318\" y=\"146\" font-size=\"17\">单链cDNA</text><text x=\"415\" y=\"128\" font-size=\"14\">过程Ⅱ PCR</text><text x=\"415\" y=\"150\" font-size=\"14\">引物B等·耐高温酶</text><line x1=\"405\" y1=\"140\" x2=\"505\" y2=\"140\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"505,140 493,135 493,145\" fill=\"#333\"/><text x=\"400\" y=\"220\" font-size=\"15\">n次循环需引物B：2^n-1个</text></svg>",
+   "id": "MOCK-MOCK-V982-BIO-XB3-CH3-ABILITY-DOC985-03",
+   "no": "5",
+   "options": [
+    "A. 设计扩增目的基因的引物时需考虑表达载体的序列",
+    "B. GC含量高的引物在与模板链结合时，需要更高的温度",
+    "C. 过程Ⅰ需要加入缓冲液、原料、耐高温的DNA聚合酶和引物A等",
+    "D. 过程Ⅱ拟对单链cDNA进行n次循环的扩增，理论上需要2^n-1个引物B"
+   ],
+   "paperId": "mock-v982-bio-xb3-ch3-ability-doc985",
+   "province": "全国",
+   "score": 2,
+   "source": "DOC985文库公开预览（免费，解析版） https://www.doc985.com/doc/261272.html 第5题",
+   "stem": "RT-PCR是将RNA逆转录（RT）和cDNA的聚合酶链式扩增反应相结合的技术，可利用此技术获取目的基因，具体过程如图所示，以下说法错误的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "RT-PCR",
+    "逆转录",
+    "引物设计",
+    "PCR引物计数"
+   ],
+   "type": "单选",
+   "year": 2023
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "answerNote": "2.2分子的空间结构精练解析版，逐题独立复算与原答案对照一致后收录；第7题题干据原解析复原并明示，第10题选项离子式据原解析复原并明示，第19题选项截断跳过，第22题与第8题同型重复跳过。第8题与已入库chem-xuanbi2-ch2-molecular-book118第10题近重复（查重相似度0.40），剔除明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-v982-chem-xb2-ch2-vsepr-yeyu",
+  "province": "全国",
+  "subject": "化学",
+  "totalScore": 22,
+  "year": 2023
+ },
+ "questions": [
+  {
+   "analysis": "CCl4、CH4正四面体键角109°28′；P4键角60°，NH3三角锥，H2S V形，CO2直线形。原答案A，独立复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "典型分子构型汇总（CO₂、BF₃、CH₄、NH₃、H₂O、SO₂ 等）",
+    "分子空间构型的判断流程（电子对构型→分子构型→键角）",
+    "价层电子对互斥（VSEPR）模型的计算（中心原子价层电子对数）"
+   ],
+   "figure": null,
+   "figureSvg": null,
+   "id": "MOCK-MOCK-V982-CHEM-XB2-CH2-VSEPR-YEYU-01",
+   "no": "7",
+   "options": [
+    "A. ③④",
+    "B. ⑤⑥",
+    "C. ①③④",
+    "D. ②③④"
+   ],
+   "paperId": "mock-v982-chem-xb2-ch2-vsepr-yeyu",
+   "province": "全国",
+   "score": 3,
+   "source": "夜雨聆风学习网公开预览（免费，解析版） https://www.yeyulingfeng.com/wendang/91616504.html 第7题",
+   "stem": "下列分子的键角为109°28′的是（ ）①P4 ②NH3 ③CCl4 ④CH4 ⑤H2S ⑥CO2（题干据原解析复原）",
+   "subject": "化学",
+   "tags": [
+    "键角109度28分",
+    "正四面体",
+    "P4键角",
+    "分子构型"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "CCl4价层电子对4且无孤电子对为正四面体；CH2Cl2为四面体但非正四面体，NH3三角锥。原答案A，独立复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "典型分子构型汇总（CO₂、BF₃、CH₄、NH₃、H₂O、SO₂ 等）",
+    "分子空间构型的判断流程（电子对构型→分子构型→键角）",
+    "价层电子对互斥（VSEPR）模型的计算（中心原子价层电子对数）"
+   ],
+   "figure": null,
+   "figureSvg": null,
+   "id": "MOCK-MOCK-V982-CHEM-XB2-CH2-VSEPR-YEYU-02",
+   "no": "9",
+   "options": [
+    "A. 四氯化碳",
+    "B. 1，2-二氯乙烯",
+    "C. 二氯甲烷",
+    "D. 氨气"
+   ],
+   "paperId": "mock-v982-chem-xb2-ch2-vsepr-yeyu",
+   "province": "全国",
+   "score": 3,
+   "source": "夜雨聆风学习网公开预览（免费，解析版） https://www.yeyulingfeng.com/wendang/91616504.html 第9题",
+   "stem": "下列分子结构的空间构型为正四面体的是（ ）",
+   "subject": "化学",
+   "tags": [
+    "正四面体",
+    "四氯化碳",
+    "二氯甲烷",
+    "氨气三角锥"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "ClO4^-无孤电子对，VSEPR模型与空间结构均为正四面体；其余均含孤电子对不一致。原答案B，独立复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "价层电子对互斥（VSEPR）模型的计算（中心原子价层电子对数）",
+    "分子空间构型的判断流程（电子对构型→分子构型→键角）",
+    "VSEPR 与杂化的综合题"
+   ],
+   "figure": null,
+   "figureSvg": null,
+   "id": "MOCK-MOCK-V982-CHEM-XB2-CH2-VSEPR-YEYU-03",
+   "no": "10",
+   "options": [
+    "A. SO3^2-",
+    "B. ClO4^-",
+    "C. NO2^-",
+    "D. ClO3^-"
+   ],
+   "paperId": "mock-v982-chem-xb2-ch2-vsepr-yeyu",
+   "province": "全国",
+   "score": 3,
+   "source": "夜雨聆风学习网公开预览（免费，解析版） https://www.yeyulingfeng.com/wendang/91616504.html 第10题",
+   "stem": "下列离子的VSEPR模型与其空间结构一致的是（ ）（选项离子式据原解析复原）",
+   "subject": "化学",
+   "tags": [
+    "VSEPR模型",
+    "空间结构一致",
+    "高氯酸根",
+    "孤电子对"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "甲苯甲基碳为sp3杂化。原答案D，独立复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "杂化轨道理论（sp、sp²、sp³ 与等性杂化）",
+    "σ 键与 π 键的判断（成键方式、数目）",
+    "VSEPR 与杂化的综合题"
+   ],
+   "figure": null,
+   "figureSvg": null,
+   "id": "MOCK-MOCK-V982-CHEM-XB2-CH2-VSEPR-YEYU-04",
+   "no": "20",
+   "options": [
+    "A. 烷烃分子中碳原子均采取sp3杂化成键",
+    "B. 炔烃分子中的碳碳三键由1个σ键、2个π键组成",
+    "C. 苯分子中所有碳原子均采取sp2杂化成键，苯环中存在6个碳原子共有的大π键",
+    "D. 甲苯分子中所有碳原子均采取sp2杂化成键"
+   ],
+   "paperId": "mock-v982-chem-xb2-ch2-vsepr-yeyu",
+   "province": "全国",
+   "score": 3,
+   "source": "夜雨聆风学习网公开预览（免费，解析版） https://www.yeyulingfeng.com/wendang/91616504.html 第20题",
+   "stem": "下列关于有机物分子成键方式的描述不正确的是（ ）",
+   "subject": "化学",
+   "tags": [
+    "甲苯杂化",
+    "苯大π键",
+    "烷烃sp3",
+    "炔烃成键"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "逐项用价层电子对数独立复算，与原答案一致。",
+   "answer": "(1)V形、直线形、三角锥形、平面三角形 (2)120°、sp2、正四面体形 (3)三角锥形、sp3 (4)sp3；H2O中氧有2对孤电子对，H3O^+中只有1对，排斥力较小 (5)正四面体形、sp3",
+   "checkpointTags": [
+    "价层电子对互斥（VSEPR）模型的计算（中心原子价层电子对数）",
+    "杂化轨道理论（sp、sp²、sp³ 与等性杂化）",
+    "分子空间构型的判断流程（电子对构型→分子构型→键角）"
+   ],
+   "figure": null,
+   "figureSvg": null,
+   "id": "MOCK-MOCK-V982-CHEM-XB2-CH2-VSEPR-YEYU-05",
+   "no": "非选1",
+   "options": [],
+   "paperId": "mock-v982-chem-xb2-ch2-vsepr-yeyu",
+   "province": "全国",
+   "score": 10,
+   "source": "夜雨聆风学习网公开预览（免费，解析版） https://www.yeyulingfeng.com/wendang/91616504.html 第非选1题",
+   "stem": "回答下列问题：(1)指出下列粒子的空间结构：①OF2____；②BeF2____；③PF3____；④SO3____。(2)BF3分子中F-B-F键角是____，硼原子杂化轨道类型为____，BF4^-的空间构型为____。(3)NH3空间构型是____；肼N2H4分子中氮原子杂化类型是____。(4)H3O^+中氧原子采用____杂化，H-O-H键角比H2O大的原因是____。(5)SO4^2-空间构型是____，硫原子杂化轨道类型是____。（第(5)小问离子式据原解析复原）",
+   "subject": "化学",
+   "tags": [
+    "空间结构填空",
+    "BF3键角",
+    "水合氢离子",
+    "硫酸根构型"
+   ],
+   "type": "填空",
+   "year": 2023
+  }
+ ]
+}

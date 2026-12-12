@@ -1,0 +1,141 @@
+{
+ "answerNote": "公开预览含答案解析逐题独立复算对照一致入库4题（补第十二章71/272，物理最缺章之一）；跳过明示：第4题输液提示器装置图拓扑预览未刊完整、第6题起多用电表题截断，均不编造；图按原解析拓扑/数据重绘SVG。每题5分、时长35分钟为专题推定明示。来源：https://www.doc985.com/doc/89298.html",
+ "paper": {
+  "duration": 35,
+  "id": "mock-v982-phys-closedcircuit",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 20,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "电动势不变，中值电阻=E/Ig。甲Ig加倍，中值电阻减半为50Ω；乙Ig不变，中值电阻仍100Ω。选C，与原答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导",
+    "内阻的概念与电源的串联模型"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"60\" y=\"40\" width=\"240\" height=\"130\"/><circle cx=\"90\" cy=\"105\" r=\"16\" fill=\"#fff\"/><text x=\"84\" y=\"110\" fill=\"#222\" stroke=\"none\">A</text><rect x=\"160\" y=\"28\" width=\"50\" height=\"24\" fill=\"#fff\"/><text x=\"172\" y=\"45\" fill=\"#222\" stroke=\"none\">R6</text><text x=\"70\" y=\"200\" fill=\"#222\" stroke=\"none\">欧姆表电路示意（中值电阻100Ω）</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"60\" y=\"40\" width=\"240\" height=\"130\"/><circle cx=\"90\" cy=\"105\" r=\"16\" fill=\"#fff\"/><text x=\"84\" y=\"110\" fill=\"#222\" stroke=\"none\">A</text><rect x=\"160\" y=\"28\" width=\"50\" height=\"24\" fill=\"#fff\"/><text x=\"172\" y=\"45\" fill=\"#222\" stroke=\"none\">R6</text><text x=\"70\" y=\"200\" fill=\"#222\" stroke=\"none\">欧姆表电路示意（中值电阻100Ω）</text></svg>",
+   "id": "MOCK-V982-PHYS-CLOSEDCIRCUIT-01",
+   "no": "1",
+   "options": [
+    "A. 100Ω，100Ω",
+    "B. 200Ω，100Ω",
+    "C. 50Ω，100Ω",
+    "D. 100Ω，200Ω"
+   ],
+   "paperId": "mock-v982-phys-closedcircuit",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "高中物理必修第三册课后习题闭合电路欧姆定律的应用（DOC985公开预览含答案解析）https://www.doc985.com/doc/89298.html 第1题",
+   "stem": "如图所示，欧姆表电路及刻度盘中值电阻为100Ω。现因表头损坏，换用一个新表头。甲表头满偏电流为原来表头的2倍，内阻与原表头相同；乙表头满偏电流与原表头相同，内阻为原表头的2倍，则换用甲表头和换用乙表头后刻度盘的中值电阻分别为（　）",
+   "subject": "物理",
+   "tags": [
+    "第十二章 电能 能量守恒定律",
+    "欧姆表",
+    "中值电阻",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "总阻值增大，干路电流减小、路端电压增大，A示数减小、V示数增大；L1变暗，并联部分电压增大故L3变亮、L2支路电流减小变暗。选B，与原答案一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导",
+    "路端电压 U=E−Ir 与外电阻的函数关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"50\" y=\"40\" width=\"260\" height=\"130\"/><circle cx=\"80\" cy=\"105\" r=\"15\" fill=\"#fff\"/><text x=\"74\" y=\"110\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"280\" cy=\"105\" r=\"15\" fill=\"#fff\"/><text x=\"274\" y=\"110\" fill=\"#222\" stroke=\"none\">V</text><text x=\"90\" y=\"200\" fill=\"#222\" stroke=\"none\">L1串联，L2与滑动变阻器串联后与L3并联（拓扑据原解析转述）</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"50\" y=\"40\" width=\"260\" height=\"130\"/><circle cx=\"80\" cy=\"105\" r=\"15\" fill=\"#fff\"/><text x=\"74\" y=\"110\" fill=\"#222\" stroke=\"none\">A</text><circle cx=\"280\" cy=\"105\" r=\"15\" fill=\"#fff\"/><text x=\"274\" y=\"110\" fill=\"#222\" stroke=\"none\">V</text><text x=\"90\" y=\"200\" fill=\"#222\" stroke=\"none\">L1串联，L2与滑动变阻器串联后与L3并联（拓扑据原解析转述）</text></svg>",
+   "id": "MOCK-V982-PHYS-CLOSEDCIRCUIT-02",
+   "no": "2",
+   "options": [
+    "A. L1变亮，L2变暗，L3变暗",
+    "B. L1变暗，L2变暗，L3变亮",
+    "C. 电流表A的示数变大，电压表V的示数变小",
+    "D. 电流表A的示数变小，电压表V的示数变小"
+   ],
+   "paperId": "mock-v982-phys-closedcircuit",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "高中物理必修第三册课后习题闭合电路欧姆定律的应用（DOC985公开预览含答案解析）https://www.doc985.com/doc/89298.html 第2题",
+   "stem": "如图所示，电源电动势为E、内阻为r，电流表、电压表均为理想电表。电路拓扑：L1在干路，L2与滑动变阻器串联后与L3并联，电压表测路端电压。当开关闭合后，三个小灯泡均能正常发光，当滑动变阻器的触头P向右移动（接入阻值增大）时，关于灯泡的亮度和电表示数变化情况，下列说法正确的是（小灯泡不会烧坏）（　）",
+   "subject": "物理",
+   "tags": [
+    "第十二章 电能 能量守恒定律",
+    "动态分析",
+    "灯泡亮度",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "R=2/2=1Ω，E=3V，r=0.5Ω；交点电流2A、电压2V，功率4W；效率=R/(R+r)=66.7%。选D，与原答案一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "电源的 U-I 图像",
+    "电源效率 η=P出/P总=R/(R+r) 及其随 R 的变化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M50 180 H330 M50 180 V30\"/><line x1=\"50\" y1=\"60\" x2=\"250\" y2=\"180\"/><line x1=\"50\" y1=\"180\" x2=\"150\" y2=\"80\"/><text x=\"30\" y=\"35\" fill=\"#222\" stroke=\"none\">U/V</text><text x=\"320\" y=\"200\" fill=\"#222\" stroke=\"none\">I/A</text><text x=\"55\" y=\"55\" fill=\"#222\" stroke=\"none\">3</text><text x=\"140\" y=\"75\" fill=\"#222\" stroke=\"none\">Ⅱ(2,2)</text><text x=\"255\" y=\"185\" fill=\"#222\" stroke=\"none\">Ⅰ</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M50 180 H330 M50 180 V30\"/><line x1=\"50\" y1=\"60\" x2=\"250\" y2=\"180\"/><line x1=\"50\" y1=\"180\" x2=\"150\" y2=\"80\"/><text x=\"30\" y=\"35\" fill=\"#222\" stroke=\"none\">U/V</text><text x=\"320\" y=\"200\" fill=\"#222\" stroke=\"none\">I/A</text><text x=\"55\" y=\"55\" fill=\"#222\" stroke=\"none\">3</text><text x=\"140\" y=\"75\" fill=\"#222\" stroke=\"none\">Ⅱ(2,2)</text><text x=\"255\" y=\"185\" fill=\"#222\" stroke=\"none\">Ⅰ</text></svg>",
+   "id": "MOCK-V982-PHYS-CLOSEDCIRCUIT-03",
+   "no": "3",
+   "options": [
+    "A. 4W和33.3%",
+    "B. 2W和66.7%",
+    "C. 2W和33.3%",
+    "D. 4W和66.7%"
+   ],
+   "paperId": "mock-v982-phys-closedcircuit",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "高中物理必修第三册课后习题闭合电路欧姆定律的应用（DOC985公开预览含答案解析）https://www.doc985.com/doc/89298.html 第3题",
+   "stem": "如图所示的U-I图像中，Ⅰ是电源的路端电压随电流变化的图线（纵轴截距3V），Ⅱ是某电阻两端的电压随电流变化的图线（过点(2A,2V)），该电源向该电阻供电时，电阻消耗的功率和电源的效率分别为（　）",
+   "subject": "物理",
+   "tags": [
+    "第十二章 电能 能量守恒定律",
+    "U-I图像",
+    "电源效率",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "C点总功率等于内热功率，E=9/3=3V，短路电流3A，r=1Ω；I=1A时输出功率=EI-I²r=3-1=2W。选C，与原答案一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "电源效率 η=P出/P总=R/(R+r) 及其随 R 的变化",
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M50 180 H330 M50 180 V30\"/><line x1=\"50\" y1=\"180\" x2=\"300\" y2=\"40\"/><path d=\"M50 180 Q200 60 300 40\"/><text x=\"30\" y=\"35\" fill=\"#222\" stroke=\"none\">P</text><text x=\"320\" y=\"200\" fill=\"#222\" stroke=\"none\">I</text><text x=\"120\" y=\"80\" fill=\"#222\" stroke=\"none\">AC总功率</text><text x=\"200\" y=\"130\" fill=\"#222\" stroke=\"none\">BC内热功率</text><text x=\"285\" y=\"35\" fill=\"#222\" stroke=\"none\">C(3,9)</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><path d=\"M50 180 H330 M50 180 V30\"/><line x1=\"50\" y1=\"180\" x2=\"300\" y2=\"40\"/><path d=\"M50 180 Q200 60 300 40\"/><text x=\"30\" y=\"35\" fill=\"#222\" stroke=\"none\">P</text><text x=\"320\" y=\"200\" fill=\"#222\" stroke=\"none\">I</text><text x=\"120\" y=\"80\" fill=\"#222\" stroke=\"none\">AC总功率</text><text x=\"200\" y=\"130\" fill=\"#222\" stroke=\"none\">BC内热功率</text><text x=\"285\" y=\"35\" fill=\"#222\" stroke=\"none\">C(3,9)</text></svg>",
+   "id": "MOCK-V982-PHYS-CLOSEDCIRCUIT-05",
+   "no": "5",
+   "options": [
+    "A. 1W",
+    "B. 6W",
+    "C. 2W",
+    "D. 2.5W"
+   ],
+   "paperId": "mock-v982-phys-closedcircuit",
+   "province": "全国（专题练习）",
+   "score": 5,
+   "source": "高中物理必修第三册课后习题闭合电路欧姆定律的应用（DOC985公开预览含答案解析）https://www.doc985.com/doc/89298.html 第5题",
+   "stem": "如图所示，直线AC为某一直流电源的总功率P随电流I变化的图线，曲线BC表示同一直流电源内部的热功率P随电流I变化的图线，C点坐标为(3A,9W)。若A、B点的横坐标均为1A，那么AB线段表示的功率为（　）",
+   "subject": "物理",
+   "tags": [
+    "第十二章 电能 能量守恒定律",
+    "功率图像",
+    "输出功率",
+    "考点匹配"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}
