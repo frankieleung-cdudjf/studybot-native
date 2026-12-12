@@ -1,0 +1,206 @@
+{
+ "answerNote": "公开免费源专项(补必修一第五章115/359):维基教科书例题7题,原页多无答案,参考答案为独立复算自制并明示;原页例18解答误用公式、答案符号错误,双验不一致跳过;根式/分数在原页渲染中脱落处按可解性唯一复原并在解析中明示,无法唯一复原者未收。总分60、时长45分钟为专项推定明示。来源:维基教科书公开页面《高中数学/函数与三角/三角恒等变换》https://zh.wikibooks.org/wiki/高中数学/函数与三角/三角恒等变换",
+ "paper": {
+  "duration": 45,
+  "id": "mock-2026-trig-identity2-math",
+  "province": "全国（专项练习）",
+  "subject": "数学",
+  "totalScore": 60,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "2cos²x+sin2x=1+cos2x+sin2x=1+√2sin(2x+π/4),比较系数得A=√2,b=1。(自制参考答案;原页根号渲染脱落,按辅助角公式复原)",
+   "answer": "A=√2,b=1(φ可取π/4,ω=2)",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形",
+    "半角与辅助角公式（a sin x + b cos x 的化简）"
+   ],
+   "id": "MOCK-2026-TRIG-IDENTITY2-MATH-01",
+   "no": 1,
+   "options": [],
+   "paperId": "mock-2026-trig-identity2-math",
+   "province": "全国（专项练习）",
+   "score": 8,
+   "source": "维基教科书公开页面《高中数学/函数与三角/三角恒等变换》https://zh.wikibooks.org/wiki/高中数学/函数与三角/三角恒等变换 辅助角相关例题2",
+   "stem": "已知A>0,b为实数,且2cos²x+sin2x=Asin(ωx+φ)+b对一切实数x成立(其中ω>0),则A=________,b=________。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第五章 三角函数",
+    "三角恒等变换",
+    "辅助角公式",
+    "降幂公式",
+    "填空题",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "y=(1/2)sin2x+(1-cos2x)/2=sin(2x-π/4)+1/2,由-1≤sin(2x-π/4)≤1得值域为[-1/2,3/2]。(自制参考答案,与原页解答一致)",
+   "answer": "[-1/2,3/2]",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形",
+    "半角与辅助角公式（a sin x + b cos x 的化简）",
+    "三角函数的定义域与值域综合"
+   ],
+   "id": "MOCK-2026-TRIG-IDENTITY2-MATH-02",
+   "no": 2,
+   "options": [],
+   "paperId": "mock-2026-trig-identity2-math",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "维基教科书公开页面《高中数学/函数与三角/三角恒等变换》https://zh.wikibooks.org/wiki/高中数学/函数与三角/三角恒等变换 辅助角相关例题3",
+   "stem": "求函数y=(1/2)sin2x+sin²x(x为实数)的值域。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第五章 三角函数",
+    "三角恒等变换",
+    "辅助角公式",
+    "值域",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "y=(sinx·√3/2-cosx·1/2)cosx=(√3/4)sin2x-(1/4)cos2x-1/4=(1/2)sin(2x-π/6)+1/4≤3/4,最大值3/4。(自制参考答案,与原页解答一致)",
+   "answer": "3/4",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形",
+    "半角与辅助角公式（a sin x + b cos x 的化简）"
+   ],
+   "id": "MOCK-2026-TRIG-IDENTITY2-MATH-03",
+   "no": 3,
+   "options": [],
+   "paperId": "mock-2026-trig-identity2-math",
+   "province": "全国（专项练习）",
+   "score": 10,
+   "source": "维基教科书公开页面《高中数学/函数与三角/三角恒等变换》https://zh.wikibooks.org/wiki/高中数学/函数与三角/三角恒等变换 辅助角相关例题4",
+   "stem": "求函数y=sin(x-π/6)cosx的最大值。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第五章 三角函数",
+    "三角恒等变换",
+    "积化和差意识",
+    "最大值",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "由x∈(-π/2,0)得sinx=-3/5,tanx=-3/4,tan2x=2tanx/(1-tan²x)=(-3/2)/(7/16)=-24/7。(自制参考答案)",
+   "answer": "-24/7",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形",
+    "已知一个三角函数值求其他值"
+   ],
+   "id": "MOCK-2026-TRIG-IDENTITY2-MATH-04",
+   "no": 4,
+   "options": [],
+   "paperId": "mock-2026-trig-identity2-math",
+   "province": "全国（专项练习）",
+   "score": 8,
+   "source": "维基教科书公开页面《高中数学/函数与三角/三角恒等变换》https://zh.wikibooks.org/wiki/高中数学/函数与三角/三角恒等变换 二倍角相关例题13",
+   "stem": "已知x∈(-π/2,0),cosx=4/5,则tan2x的值为________。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第五章 三角函数",
+    "三角恒等变换",
+    "同角关系",
+    "正切二倍角",
+    "填空题",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "tan(x-π/4)=(tanx-1)/(1+tanx)=1/3,tan2x=2tanx/(1-tan²x)=4/(1-4)=-4/3,和为-1。(自制参考答案)",
+   "answer": "-1",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形"
+   ],
+   "id": "MOCK-2026-TRIG-IDENTITY2-MATH-05",
+   "no": 5,
+   "options": [],
+   "paperId": "mock-2026-trig-identity2-math",
+   "province": "全国（专项练习）",
+   "score": 8,
+   "source": "维基教科书公开页面《高中数学/函数与三角/三角恒等变换》https://zh.wikibooks.org/wiki/高中数学/函数与三角/三角恒等变换 二倍角相关例题14",
+   "stem": "已知tanx=2,则tan(x-π/4)+tan2x的值为________。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第五章 三角函数",
+    "三角恒等变换",
+    "两角差正切",
+    "正切二倍角",
+    "填空题",
+    "考点匹配"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "cosx=-3/5,tanx=-4/3。(1)tan2x=2tanx/(1-tan²x)=(-8/3)/(-7/9)=24/7。(2)cos2x=cos²x-sin²x=-7/25,sin2x=2sinxcosx=-24/25,cos(2x-π/4)=cos2x·√2/2+sin2x·√2/2=-31√2/50。(自制参考答案)",
+   "answer": "(1)24/7;(2)-31√2/50",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形",
+    "给值求值（角的配凑）"
+   ],
+   "id": "MOCK-2026-TRIG-IDENTITY2-MATH-06",
+   "no": 6,
+   "options": [],
+   "paperId": "mock-2026-trig-identity2-math",
+   "province": "全国（专项练习）",
+   "score": 12,
+   "source": "维基教科书公开页面《高中数学/函数与三角/三角恒等变换》https://zh.wikibooks.org/wiki/高中数学/函数与三角/三角恒等变换 二倍角相关例题16",
+   "stem": "已知x∈(π/2,π),sinx=4/5。(1)求tan2x的值;(2)求cos(2x-π/4)的值。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第五章 三角函数",
+    "三角恒等变换",
+    "给值求值",
+    "两角差余弦",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)sin(2A-π/2)=-cos2A=-(1-2sin²A)=-(1-2/49)=-47/49。(2)A+B∈(0,π)且cos(A+B)=3/5>0,故sin(A+B)=4/5;cosA=4√3/7。cosB=cos[(A+B)-A]=cos(A+B)cosA+sin(A+B)sinA=(3/5)(4√3/7)+(4/5)(1/7)=(12√3+4)/35。(自制参考答案)",
+   "answer": "(1)-47/49;(2)(12√3+4)/35",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形",
+    "给值求值（角的配凑）",
+    "用诱导公式化简求值"
+   ],
+   "id": "MOCK-2026-TRIG-IDENTITY2-MATH-07",
+   "no": 7,
+   "options": [],
+   "paperId": "mock-2026-trig-identity2-math",
+   "province": "全国（专项练习）",
+   "score": 12,
+   "source": "维基教科书公开页面《高中数学/函数与三角/三角恒等变换》https://zh.wikibooks.org/wiki/高中数学/函数与三角/三角恒等变换 二倍角相关例题12",
+   "stem": "已知A,B∈(0,π/2),sinA=1/7,cos(A+B)=3/5。(1)求sin(2A-π/2)的值;(2)求cosB的值。",
+   "subject": "数学",
+   "tags": [
+    "必修第一册·第五章 三角函数",
+    "三角恒等变换",
+    "角的配凑",
+    "诱导公式",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}
