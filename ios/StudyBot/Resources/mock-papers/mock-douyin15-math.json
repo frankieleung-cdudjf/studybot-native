@@ -1,0 +1,544 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin15-math",
+  "province": "江苏",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "由 $|x|=x$ 得 $x\\ge 0$，故 $B=[0,+\\infty)$。$A$ 中属于 $B$ 的元素为 $0,1$，所以 $A\\cap B=\\{0,1\\}$，选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "并集与交集",
+    "集合的表示方法（列举法与描述法）"
+   ],
+   "id": "mock-douyin15-math-1",
+   "no": "1",
+   "options": [
+    "A. $\\{0,1\\}$",
+    "B. $\\{-1,0\\}$",
+    "C. $\\{-1,1\\}$",
+    "D. $\\{-1,0,1\\}$"
+   ],
+   "paperId": "mock-douyin15-math",
+   "province": "江苏",
+   "score": 5,
+   "source": "抖音15批数学（南京市2027届高三年级学情调研数学（南京零模），12-2080x2152.jpg）",
+   "stem": "已知集合 $A=\\{-1,0,1\\}$，$B=\\{x\\mid |x|=x\\}$，则 $A\\cap B=$",
+   "subject": "数学",
+   "tags": [
+    "集合交集",
+    "绝对值方程"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\boldsymbol{a}\\parallel\\boldsymbol{b}$ 的坐标条件为 $2(x-1)-4\\cdot 1=0$，即 $x=3$。故“$x=3$”与“$\\boldsymbol{a}\\parallel\\boldsymbol{b}$”互为充要条件，选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "向量共线的坐标表示",
+    "充分条件、必要条件与充要条件的概念",
+    "平行（共线）向量的判定"
+   ],
+   "id": "mock-douyin15-math-2",
+   "no": "2",
+   "options": [
+    "A. 充分不必要条件",
+    "B. 必要不充分条件",
+    "C. 充要条件",
+    "D. 既不充分又不必要条件"
+   ],
+   "paperId": "mock-douyin15-math",
+   "province": "江苏",
+   "score": 5,
+   "source": "抖音15批数学（南京市2027届高三年级学情调研数学（南京零模），12-2080x2152.jpg）",
+   "stem": "设向量 $\\boldsymbol{a}=(x-1,4)$，$\\boldsymbol{b}=(1,2)$，则“$x=3$”是“$\\boldsymbol{a}\\parallel\\boldsymbol{b}$”的",
+   "subject": "数学",
+   "tags": [
+    "向量平行坐标条件",
+    "充要条件"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\sin\\left(2x-\\frac{\\pi}{3}\\right)=\\sin 2\\left(x-\\frac{\\pi}{6}\\right)$，故由 $y=\\sin 2x$ 的图象向右平移 $\\frac{\\pi}{6}$ 个单位长度得到，选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "三角函数的图像变换（平移与伸缩的两种路径）",
+    "平移变换与伸缩变换"
+   ],
+   "id": "mock-douyin15-math-3",
+   "no": "3",
+   "options": [
+    "A. 向左平移 $\\frac{\\pi}{3}$ 个单位长度",
+    "B. 向左平移 $\\frac{\\pi}{6}$ 个单位长度",
+    "C. 向右平移 $\\frac{\\pi}{3}$ 个单位长度",
+    "D. 向右平移 $\\frac{\\pi}{6}$ 个单位长度"
+   ],
+   "paperId": "mock-douyin15-math",
+   "province": "江苏",
+   "score": 5,
+   "source": "抖音15批数学（南京市2027届高三年级学情调研数学（南京零模），12-2080x2152.jpg）",
+   "stem": "要得到函数 $y=\\sin\\left(2x-\\frac{\\pi}{3}\\right)$ 的图象，只需将函数 $y=\\sin 2x$ 的图象",
+   "subject": "数学",
+   "tags": [
+    "正弦型函数图象平移"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由三角函数定义，$\\sin\\alpha=\\frac{4}{\\sqrt{3^{2}+4^{2}}}=\\frac{4}{5}$。$\\beta=\\alpha+\\frac{\\pi}{2}$，故 $\\cos\\beta=\\cos\\left(\\alpha+\\frac{\\pi}{2}\\right)=-\\sin\\alpha=-\\frac{4}{5}$，选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "三角函数的定义（单位圆与终边上点）",
+    "诱导公式的体系（奇变偶不变，符号看象限）",
+    "同角三角函数的基本关系"
+   ],
+   "id": "mock-douyin15-math-4",
+   "no": "4",
+   "options": [
+    "A. $-\\frac{4}{5}$",
+    "B. $-\\frac{3}{5}$",
+    "C. $\\frac{3}{5}$",
+    "D. $\\frac{4}{5}$"
+   ],
+   "paperId": "mock-douyin15-math",
+   "province": "江苏",
+   "score": 5,
+   "source": "抖音15批数学（南京市2027届高三年级学情调研数学（南京零模），12-2080x2152.jpg）",
+   "stem": "已知点 $P(3,4)$ 在角 $\\alpha$ 的终边上，将 $\\alpha$ 的终边绕原点 $O$ 逆时针旋转 $\\frac{\\pi}{2}$ 得到角 $\\beta$ 的终边，则 $\\cos\\beta=$",
+   "subject": "数学",
+   "tags": [
+    "终边上点的三角函数定义",
+    "诱导公式"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "从乙袋取出 2 个红球，说明放入乙袋的必须是甲袋中的红球，概率为 $\\frac{1}{2}$；此时乙袋中有 2 个红球、1 个白球，任取 2 个均为红球的概率为 $\\frac{1}{\\mathrm{C}_{3}^{2}}=\\frac{1}{3}$。所求概率为 $\\frac{1}{2}\\cdot\\frac{1}{3}=\\frac{1}{6}$，选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "古典概型的常见模型（摸球、骰子、抽取）",
+    "全概率公式",
+    "概率的乘法公式"
+   ],
+   "id": "mock-douyin15-math-5",
+   "no": "5",
+   "options": [
+    "A. $\\frac{1}{12}$",
+    "B. $\\frac{1}{6}$",
+    "C. $\\frac{1}{3}$",
+    "D. $\\frac{2}{3}$"
+   ],
+   "paperId": "mock-douyin15-math",
+   "province": "江苏",
+   "score": 5,
+   "source": "抖音15批数学（南京市2027届高三年级学情调研数学（南京零模），12-2080x2152.jpg）",
+   "stem": "甲袋中有 1 个白球和 1 个红球，乙袋中也有 1 个白球和 1 个红球。现从甲袋中任取 1 个球放入乙袋，再从乙袋中任取 2 个球。则从乙袋中取出的是 2 个红球的概率为",
+   "subject": "数学",
+   "tags": [
+    "摸球概率",
+    "条件概率"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$f'(x)=\\frac{2}{x}$。设切点横坐标为 $x_{0}$，由切线斜率 $f'(x_{0})=2$ 得 $x_{0}=1$，切点为 $(1,0)$。代入 $y=2x+b$ 得 $0=2+b$，故 $b=-2$，选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "切线问题（在点处、过点、公切线）",
+    "基本初等函数的导数公式"
+   ],
+   "id": "mock-douyin15-math-6",
+   "no": "6",
+   "options": [
+    "A. $-2$",
+    "B. $-1$",
+    "C. $1$",
+    "D. $2$"
+   ],
+   "paperId": "mock-douyin15-math",
+   "province": "江苏",
+   "score": 5,
+   "source": "抖音15批数学（南京市2027届高三年级学情调研数学（南京零模），12-2080x2152.jpg）",
+   "stem": "已知直线 $y=2x+b$ 是函数 $f(x)=2\\ln x$ 图象的一条切线，则 $b=$",
+   "subject": "数学",
+   "tags": [
+    "导数切线",
+    "对数函数求导"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设喜欢该软件的有 $x$ 人，则不喜欢的有 $2x$ 人。列联表为：男生喜欢 $\\frac{1}{3}x$ 人、不喜欢 $\\frac{5}{3}x$ 人，合计 $2x$ 人；女生喜欢 $\\frac{2}{3}x$ 人、不喜欢 $\\frac{1}{3}x$ 人，合计 $x$ 人；总人数 $3x$。代入公式得 $\\chi^{2}=\\frac{3x\\left(\\frac{1}{3}x\\cdot\\frac{1}{3}x-\\frac{2}{3}x\\cdot\\frac{5}{3}x\\right)^{2}}{2x\\cdot x\\cdot x\\cdot 2x}=\\frac{3}{4}x$。有 $99\\%$ 的把握对应 $\\chi^{2}\\ge 6.635$，即 $\\frac{3}{4}x\\ge 6.635$，得 $x\\ge 8.846\\cdots$。又表中各人数须为整数，$x$ 为 3 的倍数，故 $x$ 的最小值为 $9$，男生人数为 $2x=18$ 人，选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "独立性检验的基本思想",
+    "独立性检验的规范答题流程"
+   ],
+   "id": "mock-douyin15-math-7",
+   "no": "7",
+   "options": [
+    "A. 12 人",
+    "B. 18 人",
+    "C. 24 人",
+    "D. 30 人"
+   ],
+   "paperId": "mock-douyin15-math",
+   "province": "江苏",
+   "score": 5,
+   "source": "抖音15批数学（南京市2027届高三年级学情调研数学（南京零模），13-2080x2180.jpg）",
+   "stem": "某校对“学生性别与喜欢某款社交软件是否有关”作了一次调查，结果显示喜欢该软件的学生人数是不喜欢该软件的 $\\frac{1}{2}$，喜欢该软件的学生中男生占比为 $\\frac{1}{3}$，不喜欢该软件的学生中男生占比为 $\\frac{5}{6}$。若有 $99\\%$ 的把握认为是是否喜欢该软件与性别有关，则参与调查的男生至少有。参考公式：$\\chi^{2}=\\frac{n(ad-bc)^{2}}{(a+b)(c+d)(a+c)(b+d)}$。临界值表：$P(\\chi^{2}\\ge x_{0})$ 依次为 $0.10,0.05,0.025,0.010,0.005,0.001$ 时，$x_{0}$ 依次为 $2.706,3.841,5.024,6.635,7.879,10.828$。",
+   "subject": "数学",
+   "tags": [
+    "独立性检验",
+    "列联表",
+    "卡方临界值"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由 $f(x)=f(x-1)-f(x-2)$，以 $x+1$ 代 $x$ 得 $f(x+1)=f(x)-f(x-1)=-f(x-2)$，故 $f(x+3)=-f(x)$，进而 $f(x+6)=f(x)$，周期为 6。记 $a=f(0)$，$b=f(1)$，则 $f(2)=b-a$，$f(3)=-a$，$f(4)=-b$，$f(5)=a-b$。于是 $f(10)=f(4)=-b$，$f(20)=f(2)=b-a$，$f(30)=f(0)=a$。由 $f(10)>f(20)$ 得 $a>2b$；由 $f(20)<f(30)$ 得 $b<2a$。两式相加整理得 $3a>3b$，即 $a>b$。故 $f(101)=f(5)=a-b>0$，C 一定正确。而 $f(100)=f(4)=-b$ 的符号不确定：如 $(a,b)=(3,1)$ 与 $(a,b)=(1,-1)$ 均满足上述不等式（并可按周期 6 延拓构造相应函数），分别使 $f(100)<0$ 与 $f(100)>0$，故 A、B、D 不一定成立。选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "正弦、余弦函数的周期性与奇偶性",
+    "不等式性质的辨析与证明",
+    "数列的周期性与最值"
+   ],
+   "id": "mock-douyin15-math-8",
+   "no": "8",
+   "options": [
+    "A. $f(100)>0$",
+    "B. $f(100)<0$",
+    "C. $f(101)>0$",
+    "D. $f(101)<0$"
+   ],
+   "paperId": "mock-douyin15-math",
+   "province": "江苏",
+   "score": 5,
+   "source": "抖音15批数学（南京市2027届高三年级学情调研数学（南京零模），14-2080x2192.jpg）",
+   "stem": "已知函数 $f(x)$ 的定义域为 $\\mathbf{R}$，$f(x)-f(x-1)+f(x-2)=0$，且 $f(10)>f(20)$，$f(20)<f(30)$，则下列结论中一定正确的是",
+   "subject": "数学",
+   "tags": [
+    "抽象函数周期性",
+    "递推函数值",
+    "不等式推导"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$P(X>90)=1-\\frac{9}{10}=\\frac{1}{10}=P(X\\le 70)$，由正态分布的对称性得 $\\mu=\\frac{70+90}{2}=80$。故 $P(70<X\\le 80)=P(X\\le 80)-P(X\\le 70)=\\frac{1}{2}-\\frac{1}{10}=\\frac{2}{5}$，A 错误、B 正确。$\\xi$ 服从二项分布 $B\\left(100,\\frac{2}{5}\\right)$，故 $E(\\xi)=100\\cdot\\frac{2}{5}=40$，$D(\\xi)=100\\cdot\\frac{2}{5}\\cdot\\frac{3}{5}=24$，C 错误、D 正确。选 BD。",
+   "answer": "BD",
+   "checkpointTags": [
+    "正态分布的概率计算",
+    "伯努利试验与二项分布",
+    "二项分布的均值与方差"
+   ],
+   "id": "mock-douyin15-math-9",
+   "no": "9",
+   "options": [
+    "A. $P(70<X\\le 80)=\\frac{4}{5}$",
+    "B. $P(70<X\\le 80)=\\frac{2}{5}$",
+    "C. $E(\\xi)=60$",
+    "D. $D(\\xi)=24$"
+   ],
+   "paperId": "mock-douyin15-math",
+   "province": "江苏",
+   "score": 6,
+   "source": "抖音15批数学（南京市2027届高三年级学情调研数学（南京零模），14-2080x2192.jpg）",
+   "stem": "某果园收获苹果的果实横径 $X$（单位：mm）服从正态分布 $N(\\mu,\\sigma^{2})$，且 $P(X\\le 70)=\\frac{1}{10}$，$P(X\\le 90)=\\frac{9}{10}$。从收获的苹果中随机抽取 100 个，记其中果实横径在区间 $(70,80]$ 的个数为 $\\xi$，则",
+   "subject": "数学",
+   "tags": [
+    "正态分布对称性",
+    "二项分布期望方差"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "记公共值为 $t$。由 $\\mathrm{e}^{a}>0$ 得 $t>0$，且 $a=\\ln t$，$b=\\mathrm{e}^{t}$，$c=\\frac{1}{t}$。因 $\\ln t<t<\\mathrm{e}^{t}$（$t>0$），恒有 $a<b$，故 D 不可能。取 $t=\\frac{1}{10}$：$a=\\ln\\frac{1}{10}<0<b=\\mathrm{e}^{\\frac{1}{10}}<10=c$，A 可能；取 $t=1$：$a=0<c=1<b=\\mathrm{e}$，B 可能；取 $t=2$：$c=\\frac{1}{2}<\\ln 2=a$（因 $\\mathrm{e}<4$ 得 $\\frac{1}{2}<\\ln 2$），且 $a<b=\\mathrm{e}^{2}$，C 可能。选 ABC。",
+   "answer": "ABC",
+   "checkpointTags": [
+    "指数型函数比较大小",
+    "对数型函数比较大小",
+    "指数函数与对数函数互为反函数"
+   ],
+   "id": "mock-douyin15-math-10",
+   "no": "10",
+   "options": [
+    "A. $a<b<c$",
+    "B. $a<c<b$",
+    "C. $c<a<b$",
+    "D. $c<b<a$"
+   ],
+   "paperId": "mock-douyin15-math",
+   "province": "江苏",
+   "score": 6,
+   "source": "抖音15批数学（南京市2027届高三年级学情调研数学（南京零模），15-2080x2555.jpg）",
+   "stem": "已知 $a,b,c\\in\\mathbf{R}$，满足 $\\mathrm{e}^{a}=\\ln b=\\frac{1}{c}$，则 $a,b,c$ 的大小关系可能是",
+   "subject": "数学",
+   "tags": [
+    "指数对数大小比较",
+    "构造取值"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "以 $B$ 为原点，$\\overrightarrow{BA},\\overrightarrow{BC},\\overrightarrow{BB_{1}}$ 的方向为坐标轴建系，则 $A(1,0,0)$，$C(0,1,0)$，$B_{1}(0,0,1)$，$D(1,1,0)$，$D_{1}(1,1,1)$，$E(0,\\lambda,0)$，$F(0,0,\\mu)$，$P(0,\\lambda,\\mu)$。A：$\\overrightarrow{AP}=(-1,\\lambda,\\mu)$，$\\overrightarrow{B_{1}C}=(0,1,-1)$，数量积为 $\\lambda-\\mu$；当 $\\lambda=\\mu$ 时数量积为 0，故 $AP\\perp B_{1}C$，A 正确。B：平面 $B_{1}BCC_{1}$ 为 $x=0$ 的平面，$A$ 在该平面上的投影为 $B$，故 $AP$ 与该平面所成角为 $\\angle APB$，其正切为 $\\frac{AB}{BP}=\\frac{1}{\\sqrt{\\lambda^{2}+\\mu^{2}}}$；当 $\\lambda+\\mu=1$ 时 $\\lambda^{2}+\\mu^{2}$ 不为定值（如 $\\lambda=\\mu=\\frac{1}{2}$ 与 $\\lambda=\\frac{1}{4},\\mu=\\frac{3}{4}$ 时取值不同），故所成角不为定值，B 错误。C：$\\overrightarrow{AD_{1}}=(0,1,1)$，$\\overrightarrow{AP}=(-1,\\lambda,\\mu)$。设平面 $AD_{1}P$ 的法向量为 $\\boldsymbol{n}=(x,y,z)$，由 $\\boldsymbol{n}\\cdot\\overrightarrow{AD_{1}}=0$，$\\boldsymbol{n}\\cdot\\overrightarrow{AP}=0$ 得 $y+z=0$，$-x+\\lambda y+\\mu z=0$；结合 $\\lambda-\\mu=\\frac{1}{2}$ 可取 $\\boldsymbol{n}=(1,2,-2)$，平面方程为 $x+2y-2z=1$，与 $\\mu$ 无关。它交 $BC$ 于中点 $M\\left(0,\\frac{1}{2},0\\right)$，交 $CC_{1}$ 于中点 $N\\left(0,1,\\frac{1}{2}\\right)$。截得的较小多面体为以三角形 $MNC$ 与 $AD_{1}D$ 为两底的拟柱体：两底面积分别为 $\\frac{1}{8}$ 与 $\\frac{1}{2}$，中截面为边长 $\\frac{3}{4}$ 的等腰直角三角形，面积为 $\\frac{9}{32}$，高为 1。由拟柱体体积公式，其体积为 $\\frac{1}{6}\\left(\\frac{1}{8}+\\frac{1}{2}+4\\cdot\\frac{9}{32}\\right)=\\frac{7}{24}$；另一部分体积为 $1-\\frac{7}{24}=\\frac{17}{24}$，体积比为 $7:17$，C 正确。D：设平面 $DEF$ 的方程为 $ux+vy+wz=1$，代入 $D(1,1,0)$，$E(0,\\lambda,0)$，$F(0,0,\\mu)$ 得 $v=\\frac{1}{\\lambda}$，$w=\\frac{1}{\\mu}$，$u=1-\\frac{1}{\\lambda}=\\frac{1}{\\mu}$。点 $B$ 到该平面的距离为 $\\frac{1}{\\sqrt{\\frac{1}{\\mu^{2}}+\\frac{1}{\\lambda^{2}}+\\frac{1}{\\mu^{2}}}}$。记 $s=\\frac{1}{\\lambda}$，$t=\\frac{1}{\\mu}$，则 $s+t=1$，分母平方为 $s^{2}+2t^{2}=s^{2}+2(1-s)^{2}=3\\left(s-\\frac{2}{3}\\right)^{2}+\\frac{2}{3}\\ge\\frac{2}{3}$，当 $s=\\frac{2}{3}$，$t=\\frac{1}{3}$（即 $\\lambda=\\frac{3}{2}$，$\\mu=3$）时取等号，故距离的最大值为 $\\frac{1}{\\sqrt{\\frac{2}{3}}}=\\frac{\\sqrt{6}}{2}$，D 正确。选 ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "空间向量的坐标运算",
+    "用向量证明线线、线面、面面垂直",
+    "点到平面的距离",
+    "等体积法与割补法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 230\" width=\"300\" height=\"230\"><rect width=\"300\" height=\"230\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><path d=\"M70 190 L190 190 L250 130 L130 130 Z\"/><path d=\"M70 70 L190 70 L250 10 L130 10 Z\"/><path d=\"M70 190 L70 70 M190 190 L190 70 M250 130 L250 10 M130 130 L130 10\"/><path d=\"M190 190 L228 96\" stroke-dasharray=\"5 4\"/></g><circle cx=\"228\" cy=\"96\" r=\"3.5\" fill=\"black\"/><g font-size=\"17\" font-family=\"serif\"><text x=\"52\" y=\"208\">A</text><text x=\"192\" y=\"208\">B</text><text x=\"256\" y=\"140\">C</text><text x=\"112\" y=\"128\">D</text><text x=\"44\" y=\"72\">A₁</text><text x=\"194\" y=\"66\">B₁</text><text x=\"256\" y=\"18\">C₁</text><text x=\"112\" y=\"14\">D₁</text><text x=\"236\" y=\"94\">P</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 230\" width=\"300\" height=\"230\"><rect width=\"300\" height=\"230\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><path d=\"M70 190 L190 190 L250 130 L130 130 Z\"/><path d=\"M70 70 L190 70 L250 10 L130 10 Z\"/><path d=\"M70 190 L70 70 M190 190 L190 70 M250 130 L250 10 M130 130 L130 10\"/><path d=\"M190 190 L228 96\" stroke-dasharray=\"5 4\"/></g><circle cx=\"228\" cy=\"96\" r=\"3.5\" fill=\"black\"/><g font-size=\"17\" font-family=\"serif\"><text x=\"52\" y=\"208\">A</text><text x=\"192\" y=\"208\">B</text><text x=\"256\" y=\"140\">C</text><text x=\"112\" y=\"128\">D</text><text x=\"44\" y=\"72\">A₁</text><text x=\"194\" y=\"66\">B₁</text><text x=\"256\" y=\"18\">C₁</text><text x=\"112\" y=\"14\">D₁</text><text x=\"236\" y=\"94\">P</text></g></svg>",
+   "id": "mock-douyin15-math-11",
+   "no": "11",
+   "options": [
+    "A. 当 $\\lambda=\\mu$ 时，$AP\\perp B_{1}C$",
+    "B. 当 $\\lambda+\\mu=1$ 时，$AP$ 与平面 $B_{1}BCC_{1}$ 所成角为定值",
+    "C. 当 $\\lambda-\\mu=\\frac{1}{2}$ 时，平面 $AD_{1}P$ 将正方体分成体积比为 $7:17$ 的两部分",
+    "D. 当 $\\frac{1}{\\lambda}+\\frac{1}{\\mu}=1$ 时，点 $B$ 到平面 $DEF$ 距离的最大值为 $\\frac{\\sqrt{6}}{2}$"
+   ],
+   "paperId": "mock-douyin15-math",
+   "province": "江苏",
+   "score": 6,
+   "source": "抖音15批数学（南京市2027届高三年级学情调研数学（南京零模），15-2080x2555.jpg）",
+   "stem": "已知正方体 $ABCD-A_{1}B_{1}C_{1}D_{1}$ 的棱长为 1，$\\lambda,\\mu$ 是正实数，点 $E,F,P$ 分别满足 $\\overrightarrow{BE}=\\lambda\\overrightarrow{BC}$，$\\overrightarrow{BF}=\\mu\\overrightarrow{BB_{1}}$，$\\overrightarrow{BP}=\\overrightarrow{BE}+\\overrightarrow{BF}$，则",
+   "subject": "数学",
+   "tags": [
+    "正方体空间向量",
+    "线面角",
+    "截面体积比",
+    "点到平面距离最值"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "展开式通项为 $\\mathrm{C}_{6}^{r}(x^{2})^{6-r}\\left(\\frac{2}{x}\\right)^{r}=\\mathrm{C}_{6}^{r}2^{r}x^{12-3r}$。令 $12-3r=3$ 得 $r=3$，系数为 $\\mathrm{C}_{6}^{3}\\cdot 2^{3}=20\\cdot 8=160$。",
+   "answer": "160",
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "组合与组合数公式"
+   ],
+   "id": "mock-douyin15-math-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-douyin15-math",
+   "province": "江苏",
+   "score": 5,
+   "source": "抖音15批数学（南京市2027届高三年级学情调研数学（南京零模），17-2080x1836.jpg）",
+   "stem": "在 $\\left(x^{2}+\\frac{2}{x}\\right)^{6}$ 的展开式中，含 $x^{3}$ 的项的系数为 ______。",
+   "subject": "数学",
+   "tags": [
+    "二项式通项",
+    "特定项系数"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "由 $f(\\alpha)=0$ 得 $\\sqrt{2}\\frac{\\sin\\alpha}{\\cos\\alpha}=4\\sin\\alpha$；$\\alpha\\in\\left(0,\\frac{\\pi}{2}\\right)$ 时 $\\sin\\alpha\\ne 0$，故 $\\cos\\alpha=\\frac{\\sqrt{2}}{4}$，$\\sin\\alpha=\\sqrt{1-\\frac{2}{16}}=\\frac{\\sqrt{14}}{4}$，$\\tan\\alpha=\\sqrt{7}$。$f'(x)=\\frac{\\sqrt{2}}{\\cos^{2}x}-4\\cos x$，由 $f'(\\beta)=0$ 得 $\\cos^{3}\\beta=\\frac{\\sqrt{2}}{4}=\\left(\\frac{\\sqrt{2}}{2}\\right)^{3}$，故 $\\cos\\beta=\\frac{\\sqrt{2}}{2}$，$\\beta=\\frac{\\pi}{4}$，$\\tan\\beta=1$（且 $f'$ 在 $\\beta$ 两侧变号，确为极值点）。于是 $\\tan(\\alpha-\\beta)=\\frac{\\tan\\alpha-\\tan\\beta}{1+\\tan\\alpha\\tan\\beta}=\\frac{\\sqrt{7}-1}{\\sqrt{7}+1}=\\frac{4-\\sqrt{7}}{3}$。",
+   "answer": "$\\frac{\\sqrt{14}}{4}$；$\\frac{4-\\sqrt{7}}{3}$",
+   "checkpointTags": [
+    "函数的零点与方程的根",
+    "极值的概念与求法",
+    "同角三角函数的基本关系",
+    "三角恒等变换的综合应用"
+   ],
+   "id": "mock-douyin15-math-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin15-math",
+   "province": "江苏",
+   "score": 5,
+   "source": "抖音15批数学（南京市2027届高三年级学情调研数学（南京零模），17-2080x1836.jpg）",
+   "stem": "已知函数 $f(x)=\\sqrt{2}\\tan x-4\\sin x$，$x\\in\\left(0,\\frac{\\pi}{2}\\right)$ 的零点为 $\\alpha$，极值点为 $\\beta$，则 $\\sin\\alpha=$ ______，$\\tan(\\alpha-\\beta)=$ ______。",
+   "subject": "数学",
+   "tags": [
+    "函数零点",
+    "极值点",
+    "正切差角公式"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "条件等价于对任意 $x\\in\\mathbf{R}$ 都有 $f(x)g(x)\\ge 0$，即 $(k\\mathrm{e}^{x}-x)(\\sin x-k+2)\\ge 0$，整理为 $\\left(k-\\frac{x}{\\mathrm{e}^{x}}\\right)((k-(\\sin x+2)))\\le 0$。记 $h(x)=\\frac{x}{\\mathrm{e}^{x}}$，则 $h'(x)=\\frac{1-x}{\\mathrm{e}^{x}}$，$h$ 在 $(-\\infty,1)$ 上递增、在 $(1,+\\infty)$ 上递减，最大值 $h(1)=\\frac{1}{\\mathrm{e}}$。若 $k<\\frac{1}{\\mathrm{e}}$，取 $x=1$，则 $k-h(1)<0$，须有 $k-(\\sin 1+2)\\ge 0$，即 $k\\ge 2+\\sin 1>1$，矛盾；若 $k>1$，取 $x=\\frac{3\\pi}{2}$，则 $\\sin x+2=1$，$k-1>0$，须有 $k\\le h\\left(\\frac{3\\pi}{2}\\right)\\le\\frac{1}{\\mathrm{e}}$，矛盾。故 $\\frac{1}{\\mathrm{e}}\\le k\\le 1$。反之，当 $\\frac{1}{\\mathrm{e}}\\le k\\le 1$ 时，对任意 $x$ 有 $k\\ge h(x)$ 且 $k\\le 1\\le\\sin x+2$，上式成立。故 $k$ 的取值范围为 $\\left[\\frac{1}{\\mathrm{e}},1\\right]$。",
+   "answer": "$\\left[\\frac{1}{\\mathrm{e}},1\\right]$",
+   "checkpointTags": [
+    "分段函数的求值与图像",
+    "恒成立与能成立问题的导数处理初步",
+    "导数与单调性的关系"
+   ],
+   "id": "mock-douyin15-math-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-douyin15-math",
+   "province": "江苏",
+   "score": 5,
+   "source": "抖音15批数学（南京市2027届高三年级学情调研数学（南京零模），17-2080x1836.jpg）",
+   "stem": "已知符号函数 $\\operatorname{sgn}(x)=\\begin{cases}1,&x>0,\\\\0,&x=0,\\\\-1,&x<0,\\end{cases}$ 及函数 $f(x)=k\\mathrm{e}^{x}-x$，$g(x)=\\sin x-k+2$。若对任意的 $x\\in\\mathbf{R}$，$\\operatorname{sgn}(f(x))\\cdot\\operatorname{sgn}(g(x))\\in\\{0,1\\}$，则实数 $k$ 的取值范围是 ______。",
+   "subject": "数学",
+   "tags": [
+    "符号函数",
+    "恒成立",
+    "分离参数",
+    "最值"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$f(x)=\\sqrt{3}\\sin 2x+\\cos 2x=2\\sin\\left(2x+\\frac{\\pi}{6}\\right)$。（1）由 $\\frac{\\pi}{2}+2k\\pi\\le 2x+\\frac{\\pi}{6}\\le\\frac{3\\pi}{2}+2k\\pi$（$k\\in\\mathbf{Z}$）得 $\\frac{\\pi}{6}+k\\pi\\le x\\le\\frac{2\\pi}{3}+k\\pi$。结合 $x\\in[0,\\pi]$，$f(x)$ 在 $[0,\\pi]$ 上的单调递减区间为 $\\left[\\frac{\\pi}{6},\\frac{2\\pi}{3}\\right]$。（2）$f\\left(\\frac{\\alpha}{2}-\\frac{\\pi}{3}\\right)=2\\sin\\left(\\alpha-\\frac{\\pi}{2}\\right)=-2\\cos\\alpha$。由 $-2\\cos\\alpha=-4\\sin\\alpha$ 得 $\\cos\\alpha=2\\sin\\alpha$，故 $\\tan\\alpha=\\frac{1}{2}$，$\\cos^{2}\\alpha=\\frac{1}{1+\\tan^{2}\\alpha}=\\frac{4}{5}$。于是 $\\sin 2\\alpha=2\\sin\\alpha\\cos\\alpha=2\\cos^{2}\\alpha\\tan\\alpha=2\\cdot\\frac{4}{5}\\cdot\\frac{1}{2}=\\frac{4}{5}$。",
+   "answer": "（1）$\\left[\\frac{\\pi}{6},\\frac{2\\pi}{3}\\right]$；（2）$\\frac{4}{5}$",
+   "checkpointTags": [
+    "二倍角公式及其变形",
+    "半角与辅助角公式（a sin x + b cos x 的化简）",
+    "正弦、余弦函数的单调性与最值"
+   ],
+   "id": "mock-douyin15-math-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin15-math",
+   "province": "江苏",
+   "score": 13,
+   "source": "抖音15批数学（南京市2027届高三年级学情调研数学（南京零模），18-2080x2186.jpg）",
+   "stem": "已知函数 $f(x)=2\\sqrt{3}\\sin x\\cos x-2\\sin^{2}x+1$。（1）求 $f(x)$ 在区间 $[0,\\pi]$ 上的单调递减区间；（2）若 $f\\left(\\frac{\\alpha}{2}-\\frac{\\pi}{3}\\right)=-4\\sin\\alpha$，求 $\\sin 2\\alpha$ 的值。",
+   "subject": "数学",
+   "tags": [
+    "辅助角公式",
+    "正弦型单调区间",
+    "二倍角"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$f_{1}(x)=x+\\frac{1}{x+a}$。由 $f_{1}$ 为奇函数，对定义域内 $x$ 有 $f_{1}(-x)=-f_{1}(x)$，即 $-x+\\frac{1}{a-x}=-x-\\frac{1}{x+a}$，整理得 $\\frac{2a}{a^{2}-x^{2}}=0$，故 $a=0$。代回检验：$f_{1}(x)=x+\\frac{1}{x}$ 为奇函数，符合题意。（2）当 $a=0$ 时，$g(x)=x^{2}+\\frac{1}{x^{2}}-2m\\left(x+\\frac{1}{x}\\right)+6=\\left(x+\\frac{1}{x}\\right)^{2}-2m\\left(x+\\frac{1}{x}\\right)+4$。令 $t=x+\\frac{1}{x}$，$x>0$ 时由基本不等式 $t\\ge 2$。记 $h(t)=t^{2}-2mt+4$（$t\\ge 2$），对称轴为 $t=m$。当 $m\\le 2$ 时，$h$ 在 $[2,+\\infty)$ 上递增，最小值 $h(2)=8-4m=2$，解得 $m=\\frac{3}{2}$，满足 $m\\le 2$；当 $m>2$ 时，最小值 $h(m)=4-m^{2}=2$，解得 $m=\\sqrt{2}$ 或 $m=-\\sqrt{2}$，均不满足 $m>2$，舍去。故 $m=\\frac{3}{2}$。",
+   "answer": "（1）$a=0$；（2）$m=\\frac{3}{2}$",
+   "checkpointTags": [
+    "奇偶性的判断与证明",
+    "奇偶性含参问题（由奇偶性求参数与解析式）",
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "二次函数在闭区间上的最值"
+   ],
+   "id": "mock-douyin15-math-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-douyin15-math",
+   "province": "江苏",
+   "score": 15,
+   "source": "抖音15批数学（南京市2027届高三年级学情调研数学（南京零模），18-2080x2186.jpg）",
+   "stem": "已知函数 $f_{n}(x)=x^{n}+\\frac{1}{x^{n}+a}$（$n\\in\\mathbf{N}^{*}$，$a\\in\\mathbf{R}$），且 $f_{1}(x)$ 是奇函数。（1）求 $a$ 的值；（2）记函数 $g(x)=f_{2}(x)-2mf_{1}(x)+6$。若 $g(x)$ 在区间 $(0,+\\infty)$ 的最小值为 2，求实数 $m$ 的值。",
+   "subject": "数学",
+   "tags": [
+    "奇函数求参",
+    "换元法",
+    "二次函数最值",
+    "基本不等式"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "设棱长为 $2s$，则 $CD=s$，$C_{1}D=\\sqrt{3}s$，$CC_{1}=2s$，由 $CD^{2}+C_{1}D^{2}=CC_{1}^{2}$ 得 $C_{1}D\\perp BC$。底面 $ABC$ 为等边三角形，$D$ 为 $BC$ 中点，故 $AD\\perp BC$。（1）取 $C_{1}B_{1}$ 的中点 $E$。在平行四边形 $BB_{1}C_{1}C$ 中，$D,E$ 分别为 $BC,C_{1}B_{1}$ 的中点，故 $\\overrightarrow{BE}=-\\overrightarrow{C_{1}D}$，$BE\\parallel C_{1}D$。由平面 $BB_{1}C_{1}C\\perp$ 平面 $ABC$、交线为 $BC$、$AD\\subset$ 平面 $ABC$ 且 $AD\\perp BC$，得 $AD\\perp$ 平面 $BB_{1}C_{1}C$。同理，顶面 $A_{1}B_{1}C_{1}\\parallel$ 平面 $ABC$，故平面 $BB_{1}C_{1}C\\perp$ 平面 $A_{1}B_{1}C_{1}$；等边三角形 $A_{1}B_{1}C_{1}$ 中 $A_{1}E\\perp C_{1}B_{1}$，得 $A_{1}E\\perp$ 平面 $BB_{1}C_{1}C$。于是 $A_{1}E\\parallel AD$。又 $A_{1}E\\cap BE=E$，$AD\\cap C_{1}D=D$，故平面 $A_{1}EB\\parallel$ 平面 $ADC_{1}$。因 $A_{1}B\\subset$ 平面 $A_{1}EB$，且 $B∉$ 平面 $ADC_{1}$（$BC\\perp$ 平面 $ADC_{1}$ 而 $B\\ne D$），所以 $A_{1}B\\parallel$ 平面 $ADC_{1}$。（2）由 $AD\\perp BC$，$C_{1}D\\perp BC$，$AD\\cap C_{1}D=D$，得 $BC\\perp$ 平面 $ADC_{1}$。$A_{1}B\\parallel$ 平面 $ADC_{1}$，故 $A_{1}B$ 到该平面的距离等于 $B$ 到该平面的距离，即 $BD=1$，棱长为 2，$AD=C_{1}D=\\sqrt{3}$。以 $D$ 为原点，$DB,DA,DC_{1}$ 的方向分别为 $x,y,z$ 轴建系（三者两两垂直：$AD\\perp$ 平面 $BB_{1}C_{1}C$ 蕴含 $AD\\perp DC_{1}$），则 $B(1,0,0)$，$C(-1,0,0)$，$A(0,\\sqrt{3},0)$，$C_{1}(0,0,\\sqrt{3})$，$A_{1}(1,\\sqrt{3},\\sqrt{3})$。设 $C_{1}P=a$（$0\\le a\\le 2$），由 $\\overrightarrow{C_{1}A_{1}}=(1,\\sqrt{3},0)$ 得 $P\\left(\\frac{a}{2},\\frac{\\sqrt{3}}{2}a,\\sqrt{3}\\right)$。二面角 $P-CB-A$ 的平面角可由垂直于棱 $CB$ 的两个方向量得：$A$ 一侧方向为 $(0,1,0)$，$P$ 在棱 $CB$（$x$ 轴）上的投影为 $\\left(\\frac{a}{2},0,0\\right)$，相应方向为 $\\left(0,\\frac{\\sqrt{3}}{2}a,\\sqrt{3}\\right)$。故二面角余弦值为 $\\frac{\\frac{\\sqrt{3}}{2}a}{\\sqrt{\\frac{3}{4}a^{2}+3}}=\\frac{a}{\\sqrt{a^{2}+4}}=\\frac{\\sqrt{5}}{5}$，解得 $a^{2}=1$，$a=1$（$a\\ge 0$）。即 $C_{1}P=1$。",
+   "answer": "（1）证明见解析；（2）$C_{1}P=1$",
+   "checkpointTags": [
+    "平行关系的证明综合（线线、线面、面面转化）",
+    "二面角的向量求法",
+    "空间向量的坐标运算",
+    "直线到平面、平面到平面的距离 *"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\"><rect width=\"340\" height=\"300\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><path d=\"M60 200 L240 200 L160 272 Z\"/><path d=\"M112 66 L292 66 L212 138 Z\"/><path d=\"M60 200 L112 66 M240 200 L292 66 M160 272 L212 138\"/><path d=\"M60 200 L150 200\" stroke-dasharray=\"5 4\"/><path d=\"M150 200 L160 272 M150 200 L112 66 M160 272 L112 66\" stroke-dasharray=\"5 4\" stroke=\"#555\"/></g><circle cx=\"150\" cy=\"200\" r=\"3\" fill=\"black\"/><g font-size=\"18\" font-family=\"serif\"><text x=\"38\" y=\"206\">C</text><text x=\"246\" y=\"206\">B</text><text x=\"154\" y=\"292\">A</text><text x=\"92\" y=\"60\">C₁</text><text x=\"298\" y=\"64\">B₁</text><text x=\"216\" y=\"142\">A₁</text><text x=\"138\" y=\"190\">D</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\"><rect width=\"340\" height=\"300\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><path d=\"M60 200 L240 200 L160 272 Z\"/><path d=\"M112 66 L292 66 L212 138 Z\"/><path d=\"M60 200 L112 66 M240 200 L292 66 M160 272 L212 138\"/><path d=\"M60 200 L150 200\" stroke-dasharray=\"5 4\"/><path d=\"M150 200 L160 272 M150 200 L112 66 M160 272 L112 66\" stroke-dasharray=\"5 4\" stroke=\"#555\"/></g><circle cx=\"150\" cy=\"200\" r=\"3\" fill=\"black\"/><g font-size=\"18\" font-family=\"serif\"><text x=\"38\" y=\"206\">C</text><text x=\"246\" y=\"206\">B</text><text x=\"154\" y=\"292\">A</text><text x=\"92\" y=\"60\">C₁</text><text x=\"298\" y=\"64\">B₁</text><text x=\"216\" y=\"142\">A₁</text><text x=\"138\" y=\"190\">D</text></g></svg>",
+   "id": "mock-douyin15-math-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-douyin15-math",
+   "province": "江苏",
+   "score": 15,
+   "source": "抖音15批数学（南京市2027届高三年级学情调研数学（南京零模），19-2080x2202.jpg）",
+   "stem": "如图，三棱柱 $ABC-A_{1}B_{1}C_{1}$ 的所有棱长均相等，平面 $BB_{1}C_{1}C\\perp$ 平面 $ABC$，$D$ 是 $BC$ 的中点，$C_{1}D=\\sqrt{3}CD$。（1）证明：$A_{1}B\\parallel$ 平面 $ADC_{1}$；（2）已知 $A_{1}B$ 到平面 $ADC_{1}$ 的距离为 1，$P$ 为线段 $C_{1}A_{1}$ 上一点。若二面角 $P-CB-A$ 的余弦值为 $\\frac{\\sqrt{5}}{5}$，求 $C_{1}P$ 的长。",
+   "subject": "数学",
+   "tags": [
+    "三棱柱",
+    "面面平行",
+    "线面平行",
+    "二面角",
+    "线面距离"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "事件 $\\{X=k\\}$（$k\\ge 3$）表示前 $k-1$ 次恰投中 2 次且第 $k$ 次投中，故 $P(X=k)=\\mathrm{C}_{k-1}^{2}p^{3}(1-p)^{k-3}$。（1）$P(X=4)=\\mathrm{C}_{3}^{2}p^{3}(1-p)=3p^{3}(1-p)$。（2）①$p=\\frac{1}{3}$ 时，$\\frac{P(X=k+1)}{P(X=k)}=\\frac{\\mathrm{C}_{k}^{2}}{\\mathrm{C}_{k-1}^{2}}\\cdot\\frac{2}{3}=\\frac{2k}{3(k-2)}$（$k\\ge 3$）。该比值大于 1 当且仅当 $k<6$，等于 1 当且仅当 $k=6$，小于 1 当且仅当 $k>6$。故 $P(X=k)$ 随 $k$ 先递增至 $k=6$，$P(X=7)=P(X=6)$，其后递减；当 $k=6$ 或 $k=7$ 时 $P(X=k)$ 最大。②$f(p)=\\mathrm{C}_{k-1}^{2}p^{3}(1-p)^{k-3}$（$0<p<1$，$k>3$ 为常数）。求导得 $f'(p)=\\mathrm{C}_{k-1}^{2}p^{2}(1-p)^{k-4}(3-kp)$。当 $0<p<\\frac{3}{k}$ 时 $f'(p)>0$，$f$ 单调递增；当 $\\frac{3}{k}<p<1$ 时 $f'(p)<0$，$f$ 单调递减。故 $f(p)$ 的极大值点为 $\\frac{3}{k}$。",
+   "answer": "（1）$3p^{3}(1-p)$；（2）①$k=6$ 或 $k=7$；②极大值点为 $\\frac{3}{k}$",
+   "checkpointTags": [
+    "组合与组合数公式",
+    "独立事件概率的计算",
+    "极值的概念与求法",
+    "导数与单调性的关系"
+   ],
+   "id": "mock-douyin15-math-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-douyin15-math",
+   "province": "江苏",
+   "score": 17,
+   "source": "抖音15批数学（南京市2027届高三年级学情调研数学（南京零模），20-2080x2188.jpg）",
+   "stem": "某同学进行连续投篮练习，累计投中 3 次后结束练习。设该同学每次投中的概率均为 $p$（$0<p<1$），记结束练习时其投篮的总次数为 $X$。（1）求 $P(X=4)$；（2）已知 $k>3$，$k\\in\\mathbf{N}^{*}$。①若 $p=\\frac{1}{3}$，求当 $k$ 为何值时，$P(X=k)$ 最大；②若 $k$ 为常数，记函数 $f(p)=P(X=k)$，求 $f(p)$ 的极大值点。",
+   "subject": "数学",
+   "tags": [
+    "负二项分布",
+    "概率递推比值",
+    "导数极值点"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）此时 $f(x)=\\mathrm{e}^{x}-x-1$，$f'(x)=\\mathrm{e}^{x}-1$。$x<0$ 时 $f'(x)<0$，$f$ 单调递减；$x>0$ 时 $f'(x)>0$，$f$ 单调递增。故 $f(x)\\ge f(0)=0$。（2）此时 $f(x)=\\mathrm{e}^{x}-\\frac{1}{2}x^{2}-bx-1$，$f(0)=0$，$f'(x)=\\mathrm{e}^{x}-x-b$，$f''(x)=\\mathrm{e}^{x}-1\\ge 0$（$x\\ge 0$），故 $f'$ 在 $[0,+\\infty)$ 上单调递增，$f'(x)\\ge f'(0)=1-b$。若 $b\\le 1$，则 $f'(x)\\ge 0$，$f$ 单调递增，$f(x)\\ge f(0)=0$，符合题意；若 $b>1$，则 $f'(0)=1-b<0$，由连续性 $f'$ 在 $0$ 的右侧小区间内为负，$f$ 在该区间单调递减，从而 $f(x)<f(0)=0$，不符合题意。故 $b$ 的取值范围为 $(-\\infty,1]$。（3）$f'(x)=\\mathrm{e}^{x}-2ax-b$，$f$ 在 $\\mathbf{R}$ 上单调递增等价于 $f'(x)\\ge 0$ 对一切 $x$ 成立。$f''(x)=\\mathrm{e}^{x}-2a$。若 $a<0$，当 $x\\to-\\infty$ 时 $f'(x)\\to-\\infty$，不合题意；若 $a=0$，须 $\\mathrm{e}^{x}-b\\ge 0$ 对一切 $x$ 成立，得 $b\\le 0$，$a+b\\le 0$。若 $a>0$，$f'$ 在 $x_{0}=\\ln 2a$ 处取得最小值 $f'(x_{0})=2a-2a\\ln 2a-b$，须 $b\\le 2a-2a\\ln 2a$，于是 $a+b\\le 3a-2a\\ln 2a$。记 $g(a)=3a-2a\\ln 2a$（$a>0$），$g'(a)=1-2\\ln 2a$；$g$ 在 $\\left(0,\\frac{\\sqrt{\\mathrm{e}}}{2}\\right)$ 上递增、在 $\\left(\\frac{\\sqrt{\\mathrm{e}}}{2},+\\infty\\right)$ 上递减，最大值 $g\\left(\\frac{\\sqrt{\\mathrm{e}}}{2}\\right)=\\sqrt{\\mathrm{e}}$。当 $a=\\frac{\\sqrt{\\mathrm{e}}}{2}$，$b=\\frac{\\sqrt{\\mathrm{e}}}{2}$ 时 $f'(x)\\ge 0$ 且 $a+b=\\sqrt{\\mathrm{e}}$，可以取到。结合 $a\\le 0$ 的情形，$a+b$ 的最大值为 $\\sqrt{\\mathrm{e}}$。",
+   "answer": "（1）证明见解析；（2）$(-\\infty,1]$；（3）$\\sqrt{\\mathrm{e}}$",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "恒成立与能成立问题的导数处理初步",
+    "含参极值、最值问题",
+    "含参函数的单调性讨论"
+   ],
+   "id": "mock-douyin15-math-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-douyin15-math",
+   "province": "江苏",
+   "score": 17,
+   "source": "抖音15批数学（南京市2027届高三年级学情调研数学（南京零模），21-2080x2175.jpg）",
+   "stem": "已知函数 $f(x)=\\mathrm{e}^{x}-ax^{2}-bx-1$。（1）若 $a=0$，$b=1$，证明：$f(x)\\ge 0$；（2）若 $a=\\frac{1}{2}$，且对任意 $x\\ge 0$，$f(x)\\ge 0$，求 $b$ 的取值范围；（3）若 $f(x)$ 在 $\\mathbf{R}$ 上单调递增，求 $a+b$ 的最大值。",
+   "subject": "数学",
+   "tags": [
+    "指数函数不等式",
+    "恒成立求参",
+    "单调递增",
+    "最值"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

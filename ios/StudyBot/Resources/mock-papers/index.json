@@ -1,5 +1,5 @@
 {
- "batch": "抖音14批合入（2026-12-13，Victoria明确同意）新增7套/100题（生物25、化学31、数学19、物理25；终查重剔除13题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1089套、结构化1082套/15265题，距25000差9735道。三镜像已同步。语文/地理零新增。",
+ "batch": "抖音15批合入（2026-12-13，Victoria明确同意）新增5套/91题（生物25、化学36、数学19、物理11；终查重剔除2题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1094套、结构化1087套/15356题，距25000差9644道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -33578,24 +33578,179 @@
    "title": "2024-2025学年高二物理上学期期末模拟卷",
    "totalScore": 52,
    "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "2026学年第一学期杭州市高三年级教学质量检测生物试题卷",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin15-bio",
+   "note": "抖音15批合入（双验闸门，终查重后入库25题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026学年第一学期杭州市高三年级教学质量检测生物试题卷",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "浙江",
+   "questionCount": 25,
+   "structure": {
+    "objective": 20,
+    "subjective": 5
+   },
+   "structuredFile": "mock-douyin15-bio.json",
+   "subject": "生物",
+   "title": "2026学年第一学期杭州市高三年级教学质量检测生物试题卷",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "温州市普通高中2027届高三第一次适应性考试化学试题卷（2026.11）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin15-chem",
+   "note": "抖音15批合入（双验闸门，终查重后入库20题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "温州市普通高中2027届高三第一次适应性考试化学试题卷（2026.11）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "浙江",
+   "questionCount": 20,
+   "structure": {
+    "objective": 16,
+    "subjective": 4
+   },
+   "structuredFile": "mock-douyin15-chem.json",
+   "subject": "化学",
+   "title": "温州市普通高中2027届高三第一次适应性考试化学试题卷（2026.11）",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2025—2026学年第一学期高中期末监测 高二年级 化学",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-douyin15-chem2",
+   "note": "抖音15批合入（双验闸门，终查重后入库16题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2025—2026学年第一学期高中期末监测 高二年级 化学",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 16,
+   "structure": {
+    "objective": 13,
+    "subjective": 3
+   },
+   "structuredFile": "mock-douyin15-chem2.json",
+   "subject": "化学",
+   "title": "2025—2026学年第一学期高中期末监测 高二年级 化学",
+   "totalScore": 83,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "南京市2027届高三年级学情调研数学（南京零模）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin15-math",
+   "note": "抖音15批合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "南京市2027届高三年级学情调研数学（南京零模）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "江苏",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-douyin15-math.json",
+   "subject": "数学",
+   "title": "南京市2027届高三年级学情调研数学（南京零模）",
+   "totalScore": 150,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高三名校联盟高三12月物理试卷",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin15-phys",
+   "note": "抖音15批合入（双验闸门，终查重后入库11题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高三名校联盟高三12月物理试卷",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "辽宁",
+   "questionCount": 11,
+   "structure": {
+    "objective": 10,
+    "subjective": 1
+   },
+   "structuredFile": "mock-douyin15-phys.json",
+   "subject": "物理",
+   "title": "高三名校联盟高三12月物理试卷",
+   "totalScore": 54,
+   "year": 2026
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 207,
-   "structured": 2653
+   "papers": 209,
+   "structured": 2689
   },
   "数学": {
-   "papers": 264,
-   "structured": 3497
+   "papers": 265,
+   "structured": 3516
   },
   "物理": {
-   "papers": 208,
-   "structured": 2510
+   "papers": 209,
+   "structured": 2521
   },
   "生物": {
-   "papers": 192,
-   "structured": 2520
+   "papers": 193,
+   "structured": 2545
   },
   "英语": {
    "papers": 218,
@@ -33606,11 +33761,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 1089,
+  "papers": 1094,
   "searchIndexEntries": 728,
-  "structuredPapers": 1082,
-  "structuredQuestions": 15265
+  "structuredPapers": 1087,
+  "structuredQuestions": 15356
  },
  "updatedAt": "2026-12-13",
- "version": 107
+ "version": 108
 }
