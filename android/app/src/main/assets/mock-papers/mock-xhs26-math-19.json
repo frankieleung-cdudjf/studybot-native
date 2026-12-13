@@ -1,0 +1,502 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs26-math-19",
+  "province": "未知",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$x^{2}-4x+3\\le0$ 得 $1\\le x\\le3$，$A\\cap B=\\{1,2,3\\}$，共 3 个元素。（自做，无参考答案）",
+   "answer": "C",
+   "checkpointTags": [
+    "并集与交集",
+    "一元二次不等式的标准解法"
+   ],
+   "id": "mock-xhs26-math-19-q01",
+   "no": "1",
+   "options": [
+    "A. 1",
+    "B. 2",
+    "C. 3",
+    "D. 4"
+   ],
+   "paperId": "mock-xhs26-math-19",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 19",
+   "stem": "已知集合 $A=\\{0,1,2,3\\}$，$B=\\{x\\mid x^{2}-4x+3\\le0\\}$，则 $A\\cap B$ 中元素的个数是（　）",
+   "subject": "数学",
+   "tags": [
+    "集合交集",
+    "一元二次不等式"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=\\dfrac{2+\\mathrm{i}}{\\mathrm{i}}=1-2\\mathrm{i}$，虚部为 $-2$。（自做，无参考答案）",
+   "answer": "B",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "复数的代数形式与分类"
+   ],
+   "id": "mock-xhs26-math-19-q02",
+   "no": "2",
+   "options": [
+    "A. $-1$",
+    "B. $-2$",
+    "C. $1$",
+    "D. $2$"
+   ],
+   "paperId": "mock-xhs26-math-19",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 19",
+   "stem": "已知复数 $z$ 满足 $z\\mathrm{i}=2+\\mathrm{i}$，则 $z$ 的虚部为（　）",
+   "subject": "数学",
+   "tags": [
+    "复数除法",
+    "虚部"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$|\\vec{c}|^{2}=4|\\vec{a}|^{2}+4\\vec{a}\\cdot\\vec{b}+|\\vec{b}|^{2}=4+4\\cos120^{\\circ}+1=3$，$|\\vec{c}|=\\sqrt{3}$。（自做，无参考答案）",
+   "answer": "A",
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "数量积的运算律与夹角、模的计算"
+   ],
+   "id": "mock-xhs26-math-19-q03",
+   "no": "3",
+   "options": [
+    "A. $\\sqrt{3}$",
+    "B. $2$",
+    "C. $\\sqrt{7}$",
+    "D. $3$"
+   ],
+   "paperId": "mock-xhs26-math-19",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 19",
+   "stem": "设 $\\vec{a},\\vec{b}$ 是夹角为 $120^{\\circ}$ 的两个单位向量，若 $\\vec{c}=2\\vec{a}+\\vec{b}$，则 $|\\vec{c}|=$（　）",
+   "subject": "数学",
+   "tags": [
+    "数量积",
+    "向量模"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "平均数大说明进攻能力强，甲队平均数2.1大于乙队1.4；标准差大说明波动大，乙队标准差1.2大于甲队1.1。故选C。（自做，无参考答案）",
+   "answer": "C",
+   "checkpointTags": [
+    "众数、中位数、平均数",
+    "极差、方差与标准差",
+    "两组数据数字特征的比较"
+   ],
+   "id": "mock-xhs26-math-19-q04",
+   "no": "4",
+   "options": [
+    "A. 甲队进攻能力比乙队强，甲队进球数波动大",
+    "B. 乙队进攻能力比甲队强，乙队进球数波动大",
+    "C. 甲队进攻能力比乙队强，乙队进球数波动大",
+    "D. 乙队进攻能力比甲队强，甲队进球数波动大"
+   ],
+   "paperId": "mock-xhs26-math-19",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 19",
+   "stem": "在某足球联赛常规赛中，甲队进球平均数为2.1，标准差1.1；乙队进球平均数1.4，标准差1.2，则（　）",
+   "subject": "数学",
+   "tags": [
+    "平均数",
+    "标准差"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "圆心到直线的距离 $d=\\dfrac{4}{\\sqrt{m^{2}+n^{2}}}$。$P$ 在圆外得 $m^{2}+n^{2}>4$，故 $d<2$，等于半径以下，直线与圆相交。（自做，无参考答案）",
+   "answer": "C",
+   "checkpointTags": [
+    "直线与圆的位置关系判断",
+    "两点间距离与点到直线的距离",
+    "点与圆的位置关系"
+   ],
+   "id": "mock-xhs26-math-19-q05",
+   "no": "5",
+   "options": [
+    "A. 相离",
+    "B. 相切",
+    "C. 相交",
+    "D. 相切或相交"
+   ],
+   "paperId": "mock-xhs26-math-19",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 19",
+   "stem": "已知点 $P(m,n)$ 在圆 $C:x^{2}+y^{2}=4$ 外，则直线 $mx+ny=4$ 与圆 $C$ 的位置关系为（　）",
+   "subject": "数学",
+   "tags": [
+    "直线与圆",
+    "点线距离"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "向右平移 $\\dfrac{\\pi}{6}$ 得 $f\\left(x-\\dfrac{\\pi}{6}\\right)=\\cos x$，故 $f(x)=\\cos\\left(x+\\dfrac{\\pi}{6}\\right)=\\dfrac{\\sqrt{3}}{2}\\cos x-\\dfrac{1}{2}\\sin x=-\\sin\\left(x-\\dfrac{\\pi}{3}\\right)$。（自做，无参考答案）",
+   "answer": "D",
+   "checkpointTags": [
+    "三角函数的图像变换（平移与伸缩的两种路径）",
+    "平移变换与伸缩变换",
+    "诱导公式的体系（奇变偶不变，符号看象限）"
+   ],
+   "id": "mock-xhs26-math-19-q06",
+   "no": "6",
+   "options": [
+    "A. $\\cos\\left(x-\\dfrac{\\pi}{6}\\right)$",
+    "B. $-\\cos\\left(x-\\dfrac{\\pi}{6}\\right)$",
+    "C. $\\sin\\left(x-\\dfrac{\\pi}{3}\\right)$",
+    "D. $-\\sin\\left(x-\\dfrac{\\pi}{3}\\right)$"
+   ],
+   "paperId": "mock-xhs26-math-19",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 19",
+   "stem": "曲线 $y=f(x)$ 向右平移 $\\dfrac{\\pi}{6}$ 个单位得到 $y=\\cos x$，则 $f(x)=$（　）",
+   "subject": "数学",
+   "tags": [
+    "图象平移",
+    "诱导公式"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由 $\\dfrac{f^{\\prime}(x)}{2x-3}>0$ 知 $x<\\dfrac{3}{2}$ 时 $f^{\\prime}<0$、$x>\\dfrac{3}{2}$ 时 $f^{\\prime}>0$，$f$ 在 $\\dfrac{3}{2}$ 处取最小值；$f\\left(x+\\dfrac{3}{2}\\right)$ 为偶函数说明图象关于直线 $x=\\dfrac{3}{2}$ 对称，离对称轴越远函数值越大。$0.2^{3}=0.008$ 距轴约 $1.492$，$\\log_{2}3\\approx1.585$ 距轴约 $0.085$，$2$ 距轴 $0.5$，故 $a>c>b$。（自做，无参考答案）",
+   "answer": "B",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "函数的对称性（轴对称与中心对称）",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "mock-xhs26-math-19-q07",
+   "no": "7",
+   "options": [
+    "A. $a>b>c$",
+    "B. $a>c>b$",
+    "C. $c>b>a$",
+    "D. $b>c>a$"
+   ],
+   "paperId": "mock-xhs26-math-19",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 19",
+   "stem": "$\\mathbf{R}$ 上可导函数 $f(x)$ 满足 $\\dfrac{f^{\\prime}(x)}{2x-3}>0$，且 $f\\left(x+\\dfrac{3}{2}\\right)$ 为偶函数，若 $a=f(0.2^{3})$，$b=f(\\log_{2}3)$，$c=f(2)$，则大小关系为（　）",
+   "subject": "数学",
+   "tags": [
+    "导数与单调性",
+    "对称性",
+    "比较大小"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "用仿射坐标：设 $A(0,0,0)$、$B(1,0,0)$、$C(0,1,0)$、高为 $1$（体积比在仿射变换下不变），则 $P\\left(\\dfrac{1}{3},\\dfrac{1}{3},0\\right)$、$B_{1}(1,0,1)$、$C_{1}(0,1,1)$，平面方程为 $z=3x+3y-2$。平面下方（较小）部分体积为在三角形 $x\\ge0,y\\ge0,x+y\\le1$ 上对 $\\max(3x+3y-2,0)$ 积分，令 $s=x+y$ 得 $\\int_{\\frac{2}{3}}^{1}s(3s-2)\\,\\mathrm{d}s=\\dfrac{4}{27}$。棱柱体积为 $\\dfrac{1}{2}$，另一部分为 $\\dfrac{1}{2}-\\dfrac{4}{27}=\\dfrac{19}{54}$，比值为 $\\dfrac{4}{27}:\\dfrac{19}{54}=8:19$。（自做，无参考答案）",
+   "answer": "D",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "等体积法与割补法",
+    "截面问题（作截面与截面计算）"
+   ],
+   "id": "mock-xhs26-math-19-q08",
+   "no": "8",
+   "options": [
+    "A. $4:5$",
+    "B. $5:7$",
+    "C. $10:17$",
+    "D. $8:19$"
+   ],
+   "paperId": "mock-xhs26-math-19",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 19",
+   "stem": "直三棱柱 $ABC-A_{1}B_{1}C_{1}$ 中，$3\\overrightarrow{AP}=\\overrightarrow{AB}+\\overrightarrow{AC}$，过 $P,B_{1},C_{1}$ 的平面分棱柱为两部分，体积小的一部分与另一部分体积比为（　）",
+   "subject": "数学",
+   "tags": [
+    "棱柱体积",
+    "割补法"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$P(\\overline{A})=0.8$、$P(\\overline{B})=0.5$，A 错误。互斥时 $P(A+B)=0.2+0.5=0.7$，B 正确。独立时 $P(AB)=0.2\\cdot0.5=0.1$，C 正确。独立要求 $P(B\\mid A)=P(B)=0.5$，D 错误。（自做，无参考答案）",
+   "answer": "BC",
+   "checkpointTags": [
+    "互斥事件与对立事件",
+    "相互独立事件的概念与判断",
+    "条件概率的概念与计算"
+   ],
+   "id": "mock-xhs26-math-19-q09",
+   "no": "9",
+   "options": [
+    "A. $P(\\overline{A})<P(\\overline{B})$",
+    "B. 若 $A,B$ 互斥，则 $P(A+B)=0.7$",
+    "C. 若 $A,B$ 独立，则 $P(AB)=0.1$",
+    "D. 若 $P(B\\mid A)=0.2$，则 $A,B$ 独立"
+   ],
+   "paperId": "mock-xhs26-math-19",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书26批 19",
+   "stem": "设事件 $A,B$ 满足 $P(A)=0.2$，$P(B)=0.5$，则下列结论正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "互斥事件",
+    "独立事件",
+    "条件概率"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "到直线 $y=x+a$ 距离为 $\\sqrt{2}$ 的点在两条平行线 $y=x+a+2$ 与 $y=x+a-2$ 上。直线 $y=x+c$ 与抛物线联立得 $x^{2}+(2c-4)x+c^{2}=0$，判别式 $16-16c$：$c<1$ 时 2 个交点，$c=1$ 时 1 个，$c>1$ 时 0 个。两条线交点总数为 2 当且仅当 $a-2<1$ 且 $a+2>1$，即 $-1<a<3$。故 $a=0,1,2$ 可取，$a=3$ 不可。（自做，无参考答案）",
+   "answer": "ABC",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "直线与抛物线的位置关系初步",
+    "两点间距离与点到直线的距离"
+   ],
+   "id": "mock-xhs26-math-19-q10",
+   "no": "10",
+   "options": [
+    "A. $0$",
+    "B. $1$",
+    "C. $2$",
+    "D. $3$"
+   ],
+   "paperId": "mock-xhs26-math-19",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书26批 19",
+   "stem": "抛物线 $y^{2}=4x$ 上仅有两个点到直线 $y=x+a$ 距离为 $\\sqrt{2}$，则实数 $a$ 可取（　）",
+   "subject": "数学",
+   "tags": [
+    "抛物线",
+    "直线与圆锥曲线",
+    "点线距离"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由 $\\mathrm{e}^{x}-1>x\\ (x\\ne0)$ 得 $a_{n+1}>a_{n}$，A 正确；归纳可知 $-1\\le a_{n}<0$（若 $-1\\le a_{n}<0$ 则 $\\mathrm{e}^{-1}-1\\le a_{n+1}<0$），B 正确。$a_{1}+a_{2}+a_{3}=-1+(\\mathrm{e}^{-1}-1)+(\\mathrm{e}^{\\mathrm{e}^{-1}-1}-1)\\approx-2.10<-2$，C 错误。D 等价于 $\\mathrm{e}^{a_{n}}-1-a_{n}<a_{n}(\\mathrm{e}^{a_{n}}-1)$，即 $\\mathrm{e}^{a_{n}}-1<a_{n}\\mathrm{e}^{a_{n}}$，两边除以 $\\mathrm{e}^{a_{n}}$ 得 $1-\\mathrm{e}^{-a_{n}}<a_{n}$，即 $\\mathrm{e}^{-a_{n}}>1-a_{n}$，由 $\\mathrm{e}^{t}>1+t\\ (t\\ne0)$ 成立，D 正确。（自做，无参考答案）",
+   "answer": "ABD",
+   "checkpointTags": [
+    "由递推公式求通项（累加、累乘、构造）初步",
+    "数列的单调性",
+    "数列与不等式（放缩证明）"
+   ],
+   "id": "mock-xhs26-math-19-q11",
+   "no": "11",
+   "options": [
+    "A. $a_{n}<a_{n+1}$",
+    "B. $a_{n}<0$",
+    "C. $\\sum\\limits_{k=1}^{n}a_{k}>-2$",
+    "D. $a_{n+1}-a_{n}<a_{n+1}a_{n}$"
+   ],
+   "paperId": "mock-xhs26-math-19",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书26批 19",
+   "stem": "已知数列 $\\{a_{n}\\}$ 满足 $a_{n+1}=\\mathrm{e}^{a_{n}}-1$，$a_{1}=-1$，则（　）",
+   "subject": "数学",
+   "tags": [
+    "数列递推",
+    "指数不等式"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$a=1$、$c=2$，$F_{2}(2,0)$。$P$ 横坐标为 $2$，代入双曲线得 $4-\\dfrac{y^{2}}{3}=1$，$|PF_{2}|=|y|=3$。由双曲线定义 $|PF_{1}|-|PF_{2}|=2a=2$，$|PF_{1}|=5$。（自做，无参考答案）",
+   "answer": "5",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "双曲线的几何性质与渐近线"
+   ],
+   "id": "mock-xhs26-math-19-q12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs26-math-19",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 19",
+   "stem": "已知双曲线 $C:x^{2}-\\dfrac{y^{2}}{3}=1$ 的左、右焦点分别为 $F_{1},F_{2}$，$P$ 是 $C$ 右支上一点，$PF_{2}\\perp F_{1}F_{2}$，则 $|PF_{1}|=$______。",
+   "subject": "数学",
+   "tags": [
+    "双曲线定义",
+    "通径"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\tan(A+B)=\\dfrac{2+3}{1-2\\cdot3}=-1$，且 $A,B$ 为锐角（正切为正），$A+B=\\dfrac{3\\pi}{4}$，故 $C=\\pi-(A+B)=\\dfrac{\\pi}{4}$。（自做，无参考答案）",
+   "answer": "$\\dfrac{\\pi}{4}$",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "三角恒等变换的综合应用"
+   ],
+   "id": "mock-xhs26-math-19-q13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs26-math-19",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 19",
+   "stem": "在 $\\triangle ABC$ 中，若 $\\tan A=2$，$\\tan B=3$，则 $C=$______。",
+   "subject": "数学",
+   "tags": [
+    "两角和正切",
+    "三角形内角和"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "指数 $E(t)=t+4k-k|t-4|$：$t<4$ 时 $E(t)=(1+k)t$ 递增，$t>4$ 时 $E(t)=(1-k)t+8k$ 递减（$k>1$），故 $t=4$ 时达峰值。峰值后每小时衰减为 $\\dfrac{\\sqrt{2}}{2}=2^{-\\frac{1}{2}}$ 倍，即指数每小时减小 $\\dfrac{1}{2}$，$1-k=-\\dfrac{1}{2}$，$k=\\dfrac{3}{2}$。传染性要求 $Q(t)\\ge\\dfrac{Q_{0}}{16}$，即 $E(t)\\ge-4$。$t\\ge0$ 时上升段 $E(t)=\\dfrac{5}{2}t\\ge0$ 恒满足；下降段 $-\\dfrac{1}{2}t+12\\ge-4$ 得 $t\\le32$。故具有传染性总时长为 $32$ 小时。（自做，无参考答案）",
+   "answer": "4；32",
+   "checkpointTags": [
+    "指数型函数模型（增长、衰减、复利）",
+    "指数函数的图像与性质",
+    "分段函数的求值与图像"
+   ],
+   "id": "mock-xhs26-math-19-q14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs26-math-19",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 19",
+   "stem": "病毒载量 $Q(t)=Q_{0}\\cdot2^{\\,t+4k-k|t-4|}\\ (k>1)$，则病毒载量在 $t=$______ 小时达峰值；峰值后每小时衰减为原来 $\\dfrac{\\sqrt{2}}{2}$ 倍，低于 $\\dfrac{Q_{0}}{16}$ 无传染性，则具有传染性总时长为______ 小时。",
+   "subject": "数学",
+   "tags": [
+    "指数函数模型",
+    "绝对值函数"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）取 $PD$ 的中点 $E$，连接 $EN$、$AM$。$N$ 为 $PC$ 中点，故 $EN\\parallel CD$ 且 $EN=\\dfrac{1}{2}CD$；底面为正方形，$AM\\parallel CD$ 且 $AM=\\dfrac{1}{2}AB=\\dfrac{1}{2}CD$。故 $AM\\parallel EN$ 且 $AM=EN$，四边形 $AMNE$ 为平行四边形，$MN\\parallel AE$。$AE\\subset$ 平面 $PAD$，$MN⊄$ 平面 $PAD$，故 $MN\\parallel$ 平面 $PAD$。（2）以 $D$ 为原点、$DA$、$DC$、$DP$ 方向为坐标轴建系：$D(0,0,0)$、$A(2,0,0)$、$B(2,2,0)$、$C(0,2,0)$、$P(0,0,2)$。平面 $PAD$ 方程为 $y=0$，法向量 $\\vec{n}_{1}=(0,1,0)$。$\\overrightarrow{BC}=(-2,0,0)$、$\\overrightarrow{BP}=(-2,-2,2)$，设平面 $PBC$ 法向量 $\\vec{n}_{2}=(x,y,z)$，由数量积为零得 $x=0$、$y=z$，取 $\\vec{n}_{2}=(0,1,1)$。两平面夹角余弦为 $\\dfrac{|\\vec{n}_{1}\\cdot\\vec{n}_{2}|}{|\\vec{n}_{1}|\\cdot|\\vec{n}_{2}|}=\\dfrac{1}{\\sqrt{2}}=\\dfrac{\\sqrt{2}}{2}$。（自做，无参考答案）",
+   "answer": "（1）证明见解析；（2）$\\dfrac{\\sqrt{2}}{2}$",
+   "checkpointTags": [
+    "直线与平面平行的判定定理",
+    "二面角的向量求法",
+    "法向量的求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"70\" y1=\"205\" x2=\"250\" y2=\"205\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"205\" x2=\"165\" y2=\"40\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"205\" x2=\"165\" y2=\"40\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"205\" x2=\"320\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"40\" x2=\"320\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"40\" x2=\"130\" y2=\"155\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"205\" x2=\"130\" y2=\"155\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"130\" y1=\"155\" x2=\"320\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"205\" x2=\"320\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"160\" y1=\"205\" x2=\"242\" y2=\"95\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"165\" y=\"32\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">P</text><text x=\"60\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">A</text><text x=\"258\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">B</text><text x=\"330\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">C</text><text x=\"122\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">D</text><text x=\"160\" y=\"222\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">M</text><text x=\"250\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">N</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"70\" y1=\"205\" x2=\"250\" y2=\"205\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"205\" x2=\"165\" y2=\"40\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"205\" x2=\"165\" y2=\"40\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"205\" x2=\"320\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"40\" x2=\"320\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"40\" x2=\"130\" y2=\"155\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"205\" x2=\"130\" y2=\"155\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"130\" y1=\"155\" x2=\"320\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"205\" x2=\"320\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"160\" y1=\"205\" x2=\"242\" y2=\"95\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"165\" y=\"32\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">P</text><text x=\"60\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">A</text><text x=\"258\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">B</text><text x=\"330\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">C</text><text x=\"122\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">D</text><text x=\"160\" y=\"222\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">M</text><text x=\"250\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">N</text></svg>",
+   "id": "mock-xhs26-math-19-q15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs26-math-19",
+   "province": "未知",
+   "score": 13,
+   "source": "小红书26批 19",
+   "stem": "如图，在四棱锥 $P-ABCD$ 中，$PD\\perp$ 平面 $ABCD$，底面 $ABCD$ 为正方形，$M,N$ 分别是 $AB,PC$ 的中点。（1）求证：$MN\\parallel$ 平面 $PAD$；（2）若 $PD=AD=2$，求平面 $PAD$ 与平面 $PBC$ 夹角的余弦值。",
+   "subject": "数学",
+   "tags": [
+    "线面平行",
+    "二面角",
+    "空间向量"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）交叉相乘：$\\sin B(2-\\cos C)=\\sin C(1+\\cos B)$，整理得 $2\\sin B=\\sin C+\\sin B\\cos C+\\cos B\\sin C=\\sin C+\\sin(B+C)=\\sin C+\\sin A$。由正弦定理 $2b=a+c$，即 $a,b,c$ 成等差数列。（2）$B=60^{\\circ}$，余弦定理 $b^{2}=a^{2}+c^{2}-ac$。又 $a+c=2b$，$(a+c)^{2}=4b^{2}$ 与 $b^{2}=(a+c)^{2}-3ac$ 联立得 $ac=b^{2}$，于是 $a,c$ 是方程 $t^{2}-2bt+b^{2}=0$ 的两根，$a=c=b$，三角形为等边三角形。$BC=a$、$CD=\\dfrac{a}{2}$、$BD=\\dfrac{3a}{2}$、$AB=a$，在 $\\triangle ABD$ 中由余弦定理 $AD^{2}=a^{2}+\\dfrac{9a^{2}}{4}-2\\cdot a\\cdot\\dfrac{3a}{2}\\cos60^{\\circ}=\\dfrac{7a^{2}}{4}$，故 $\\dfrac{AD}{AB}=\\dfrac{\\sqrt{7}}{2}$。（自做，无参考答案）",
+   "answer": "（1）证明见解析；（2）$\\dfrac{\\sqrt{7}}{2}$",
+   "checkpointTags": [
+    "正弦定理",
+    "余弦定理及其推论",
+    "边角互化与齐次式处理"
+   ],
+   "id": "mock-xhs26-math-19-q16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs26-math-19",
+   "province": "未知",
+   "score": 15,
+   "source": "小红书26批 19",
+   "stem": "记 $\\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$，且 $\\dfrac{\\sin B}{1+\\cos B}=\\dfrac{\\sin C}{2-\\cos C}$。（1）证明：$a,b,c$ 成等差数列；（2）若 $B=60^{\\circ}$，延长 $BC$ 至 $D$，使得 $BC=2CD$，求 $\\dfrac{AD}{AB}$。",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "余弦定理",
+    "等差数列"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "$f^{\\prime}(x)=x^{2}-2ax+1$。（1）$x=2$ 为极值点得 $f^{\\prime}(2)=5-4a=0$，$a=\\dfrac{5}{4}$。此时 $f^{\\prime}(x)=x^{2}-\\dfrac{5}{2}x+1=(x-2)\\left(x-\\dfrac{1}{2}\\right)$，在 $x=2$ 左侧为负、右侧为正，确为极小值点。（2）（a）两个极值点即 $f^{\\prime}$ 有两个不同实根，判别式 $4a^{2}-4>0$，$|a|>1$。（b）$x_{1}+x_{2}=2a$、$x_{1}x_{2}=1$。直线 $AB$ 斜率 $k_{AB}=\\dfrac{f(x_{2})-f(x_{1})}{x_{2}-x_{1}}=\\dfrac{1}{3}(x_{1}^{2}+x_{1}x_{2}+x_{2}^{2})-a(x_{1}+x_{2})+1=\\dfrac{2-2a^{2}}{3}$。令 $f^{\\prime}(x)=k_{AB}$ 得 $x^{2}-2ax+\\dfrac{1+2a^{2}}{3}=0$，判别式 $4a^{2}-\\dfrac{4(1+2a^{2})}{3}=\\dfrac{4a^{2}-4}{3}>0$，有两个不同实根 $x_{3},x_{4}=a\\pm\\sqrt{\\dfrac{a^{2}-1}{3}}$。而 $x_{1},x_{2}=a\\mp\\sqrt{a^{2}-1}$，因 $\\sqrt{\\dfrac{a^{2}-1}{3}}<\\sqrt{a^{2}-1}$，故 $x_{3},x_{4}\\in(x_{1},x_{2})$ 且 $x_{3}\\ne x_{4}$，两处切线斜率均等于 $k_{AB}$，即均平行于直线 $AB$。（自做，无参考答案）",
+   "answer": "（1）$a=\\dfrac{5}{4}$；（2）（a）$|a|>1$；（b）证明见解析",
+   "checkpointTags": [
+    "极值的概念与求法",
+    "导数的几何意义与切线方程",
+    "含参极值、最值问题"
+   ],
+   "id": "mock-xhs26-math-19-q17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs26-math-19",
+   "province": "未知",
+   "score": 17,
+   "source": "小红书26批 19",
+   "stem": "已知 $a\\in\\mathbf{R}$，函数 $f(x)=\\dfrac{1}{3}x^{3}-ax^{2}+x$。（1）若 $x=2$ 是 $f(x)$ 极小值点，求 $a$；（2）若 $f(x)$ 有两个极值点 $x_{1}<x_{2}$：（a）求 $a$ 取值范围；（b）设 $A(x_{1},f(x_{1}))$，$B(x_{2},f(x_{2}))$，证明：存在 $x_{3}\\ne x_{4}\\in(x_{1},x_{2})$，使得曲线在 $x_{3},x_{4}$ 处切线均平行于直线 $AB$。",
+   "subject": "数学",
+   "tags": [
+    "导数与极值",
+    "切线"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "设第 $n$ 次考试后通过 $0,1,2$ 级的概率分别为 $p_{n},q_{n},r_{n}=P(B_{n})$。$p_{n}=\\left(\\dfrac{1}{2}\\right)^{n}$；$q_{n}=n\\left(\\dfrac{1}{2}\\right)^{n}$（恰有一次通过一级、其余未通过一级且未通过二级）。$r_{n}$ 满足 $r_{n}=\\dfrac{2}{3}r_{n-1}+\\dfrac{1}{2}q_{n-1}$，解得 $r_{n}=9\\left(\\dfrac{2}{3}\\right)^{n}-\\dfrac{3n+9}{2^{n}}$（可由递推归纳验证）。（1）$P(A_{3})=\\dfrac{1}{2}\\cdot\\dfrac{1}{2}\\cdot\\dfrac{1}{3}=\\dfrac{1}{12}$；$P(A_{4})=\\dfrac{1}{3}r_{3}=\\dfrac{1}{3}\\left[9\\cdot\\dfrac{8}{27}-\\dfrac{18}{8}\\right]=\\dfrac{1}{3}\\cdot\\dfrac{5}{12}=\\dfrac{5}{36}$。（2）第 $n$ 次拿证即第 $n-1$ 次后恰过两级且第 $n$ 次通过三级，$P(A_{n})=\\dfrac{1}{3}r_{n-1}=\\dfrac{9}{2}\\left(\\dfrac{2}{3}\\right)^{n}-\\dfrac{n+2}{2^{\\,n-1}}$。（3）若第 $n+1$ 次拿证，则第 $n$ 次后必然恰好通过两级，故 $P(B_{n}\\mid A_{n+1})=1$；若第 $n$ 次后恰好通过两级，第 $n+1$ 次拿证只取决于三级单次通过率，$P(A_{n+1}\\mid B_{n})=\\dfrac{1}{3}$。前者是回望已发生结果时的必然推断，后者是面向未来的不确定性，条件方向不同，概率含义完全不同。（自做，无参考答案）",
+   "answer": "（1）$P(A_{3})=\\dfrac{1}{12}$，$P(A_{4})=\\dfrac{5}{36}$；（2）$P(A_{n})=\\dfrac{9}{2}\\left(\\dfrac{2}{3}\\right)^{n}-\\dfrac{n+2}{2^{\\,n-1}}$；（3）$P(B_{n}\\mid A_{n+1})=1>P(A_{n+1}\\mid B_{n})=\\dfrac{1}{3}$，含义见解析",
+   "checkpointTags": [
+    "条件概率的概念与计算",
+    "由递推公式求通项（累加、累乘、构造）初步",
+    "独立事件概率的计算"
+   ],
+   "id": "mock-xhs26-math-19-q19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs26-math-19",
+   "province": "未知",
+   "score": 17,
+   "source": "小红书26批 19",
+   "stem": "资格考试分三级，从一级开始逐级报考，考过进下一级，考过三级结束。甲一、二、三级单次通过率分别为 $\\dfrac{1}{2},\\dfrac{1}{2},\\dfrac{1}{3}$，考试相互独立，记 $A_{n}$ 为第 $n$ 次考试后拿证（即第 $n$ 次考试恰好考过三级），$B_{n}$ 为第 $n$ 次考试后恰好通过两级。（1）求 $P(A_{3}),P(A_{4})$；（2）求 $P(A_{n})$ 通项表达式；（3）比较 $P(B_{n}\\mid A_{n+1})$ 与 $P(A_{n+1}\\mid B_{n})$ 大小，并根据你的理解说明其含义。",
+   "subject": "数学",
+   "tags": [
+    "条件概率",
+    "递推数列",
+    "独立事件"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

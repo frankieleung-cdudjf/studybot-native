@@ -1,0 +1,532 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs26-math-18",
+  "province": "未知",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$B=\\{x\\mid x>-1\\}$，故 $A\\cap B=\\{0,1,2\\}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "并集与交集",
+    "用数轴求交、并、补"
+   ],
+   "id": "mock-xhs26-math-18-q01",
+   "no": "1",
+   "options": [
+    "A. $\\{0,1,2\\}$",
+    "B. $\\{-1,0,1,2\\}$",
+    "C. $\\{-2,-1,0,1,2\\}$",
+    "D. $\\{-3,-2,-1,0,1,2\\}$"
+   ],
+   "paperId": "mock-xhs26-math-18",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 18",
+   "stem": "已知集合 $A=\\{-3,-2,-1,0,1,2\\}$，$B=\\{x\\mid x+1>0\\}$，则 $A\\cap B=$（　）",
+   "subject": "数学",
+   "tags": [
+    "集合交集",
+    "不等式"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\dfrac{1+2\\mathrm{i}}{\\mathrm{i}}=2-\\mathrm{i}$，故 $z=(2-a)-\\mathrm{i}$，实部 $2-a$ 与虚部 $-1$ 互为相反数得 $2-a=1$，$a=1$。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "复数的代数形式与分类"
+   ],
+   "id": "mock-xhs26-math-18-q02",
+   "no": "2",
+   "options": [
+    "A. $-2$",
+    "B. $-1$",
+    "C. $1$",
+    "D. $2$"
+   ],
+   "paperId": "mock-xhs26-math-18",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 18",
+   "stem": "若复数 $z=\\dfrac{1+2\\mathrm{i}}{\\mathrm{i}}-a\\ (a\\in\\mathbf{R})$ 的实部与虚部互为相反数，则 $a$ 的值为（　）",
+   "subject": "数学",
+   "tags": [
+    "复数除法",
+    "实部虚部"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "共线且 $\\vec{a},\\vec{b}$ 不共线，故对应系数成比例：$\\dfrac{x}{3}=\\dfrac{8}{-2}=-4$，$x=-12$。",
+   "answer": "D",
+   "checkpointTags": [
+    "向量共线定理",
+    "平面向量基本定理与基底"
+   ],
+   "id": "mock-xhs26-math-18-q03",
+   "no": "3",
+   "options": [
+    "A. $9$",
+    "B. $6$",
+    "C. $-4$",
+    "D. $-12$"
+   ],
+   "paperId": "mock-xhs26-math-18",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 18",
+   "stem": "已知 $\\vec{a},\\vec{b}$ 是两个不共线的向量，若向量 $3\\vec{a}-2\\vec{b}$ 与 $x\\vec{a}+8\\vec{b}$ 共线，则 $x=$（　）",
+   "subject": "数学",
+   "tags": [
+    "向量共线",
+    "平面向量基本定理"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "下底边长 $4$、上底边长 $2$，两底面边心距之差为 $2-1=1$。侧面与底面夹角 $60^{\\circ}$，故高 $h=1\\cdot\\tan60^{\\circ}=\\sqrt{3}$。体积 $V=\\dfrac{1}{3}h\\left(S_{下}+S_{上}+\\sqrt{S_{下}S_{上}}\\right)=\\dfrac{\\sqrt{3}}{3}(16+4+8)=\\dfrac{28\\sqrt{3}}{3}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "多面体（棱柱、棱锥、棱台）",
+    "二面角的概念与作法初步"
+   ],
+   "id": "mock-xhs26-math-18-q04",
+   "no": "4",
+   "options": [
+    "A. $\\dfrac{56}{3}$",
+    "B. $\\dfrac{20\\sqrt{3}}{3}$",
+    "C. $\\dfrac{28}{3}$",
+    "D. $\\dfrac{28\\sqrt{3}}{3}$"
+   ],
+   "paperId": "mock-xhs26-math-18",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 18",
+   "stem": "在正四棱台 $ABCD-A_{1}B_{1}C_{1}D_{1}$ 中，$AB=2A_{1}B_{1}=4$，若侧面与底面的夹角为 $60^{\\circ}$，则该四棱台的体积为（　）",
+   "subject": "数学",
+   "tags": [
+    "棱台体积",
+    "二面角"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$a=2$，$c=\\sqrt{4+b^{2}}$，$A\\left(c,\\dfrac{b^{2}}{2}\\right)$、$B\\left(c,-\\dfrac{b^{2}}{2}\\right)$。取渐近线 $bx-2y=0$，两点到它的距离之和为 $\\dfrac{|bc-b^{2}|+|bc+b^{2}|}{\\sqrt{b^{2}+4}}=\\dfrac{2bc}{c}=2b$（因 $c>b$）。由 $2b=2$ 得 $b=1$，$c=\\sqrt{5}$，离心率 $e=\\dfrac{c}{a}=\\dfrac{\\sqrt{5}}{2}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "双曲线的几何性质与渐近线",
+    "离心率的求值与范围问题",
+    "两点间距离与点到直线的距离"
+   ],
+   "id": "mock-xhs26-math-18-q05",
+   "no": "5",
+   "options": [
+    "A. $\\dfrac{3}{2}$",
+    "B. $\\dfrac{\\sqrt{5}}{2}$",
+    "C. $\\dfrac{\\sqrt{7}}{2}$",
+    "D. $2$"
+   ],
+   "paperId": "mock-xhs26-math-18",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 18",
+   "stem": "已知双曲线 $\\dfrac{x^{2}}{4}-\\dfrac{y^{2}}{b^{2}}=1\\ (b>0)$，$AB$ 是过右焦点 $F$ 且垂直于 $x$ 轴的弦，若点 $A,B$ 到该双曲线的同一条渐近线的距离之和为 $2$，则其离心率为（　）",
+   "subject": "数学",
+   "tags": [
+    "双曲线渐近线",
+    "离心率",
+    "点线距离"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "通过概率为 $1-\\left(\\dfrac{2}{5}\\right)^{2}=\\dfrac{21}{25}$；只答对一道概率为 $2\\cdot\\dfrac{3}{5}\\cdot\\dfrac{2}{5}=\\dfrac{12}{25}$。条件概率为 $\\dfrac{12}{25}\\div\\dfrac{21}{25}=\\dfrac{4}{7}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "条件概率的概念与计算",
+    "独立事件概率的计算"
+   ],
+   "id": "mock-xhs26-math-18-q06",
+   "no": "6",
+   "options": [
+    "A. $\\dfrac{6}{25}$",
+    "B. $\\dfrac{12}{25}$",
+    "C. $\\dfrac{4}{7}$",
+    "D. $\\dfrac{3}{7}$"
+   ],
+   "paperId": "mock-xhs26-math-18",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 18",
+   "stem": "某次测试共设置两道必答题，考生至少答对其中一道题即可通过测试。已知考生甲答对每一题的概率均为 $\\dfrac{3}{5}$，在甲通过测试的条件下，其只答对一道题的概率为（　）",
+   "subject": "数学",
+   "tags": [
+    "条件概率",
+    "独立事件"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "令 $y=1$ 得 $f(x+1)=f(x)+1$。令 $x=y=0$ 得 $f(0)^{2}=1$；若 $f(0)=1$，再令 $y=0$ 得 $1-f(x)=f(x)-1$，即 $f$ 恒为 $1$，与 $f(1)=0$ 矛盾，故 $f(0)=-1$，A 错误。由 $f(x+1)=f(x)+1$ 及 $f(1)=0$ 得 $f(n)=n-1$，$\\sum\\limits_{n=1}^{19}f(n)=0+1+\\cdots+18=171$，B 错误。令 $y=-1$，由 $f(-1)=-2$、$f(x-1)=f(x)-1$ 得 $f(-x)=-f(x)-2$，于是 $f(1-x)=-f(x)-1$，即 $f(x+1)$ 为奇函数，C 正确；$f(x)+1$ 满足 $(f(-x)+1)=-(f(x)+1)$ 为奇函数而非偶函数，D 错误。",
+   "answer": "C",
+   "checkpointTags": [
+    "求函数解析式（待定系数、换元、配凑、方程组法）",
+    "奇偶性的概念与图像特征",
+    "奇偶性的判断与证明"
+   ],
+   "id": "mock-xhs26-math-18-q07",
+   "no": "7",
+   "options": [
+    "A. $f(0)=1$",
+    "B. $\\sum\\limits_{n=1}^{19}f(n)=190$",
+    "C. 函数 $f(x+1)$ 是奇函数",
+    "D. 函数 $f(x)+1$ 是偶函数"
+   ],
+   "paperId": "mock-xhs26-math-18",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 18",
+   "stem": "已知函数 $f(x)$ 的定义域为 $\\mathbf{R}$，$f(1)=0$，若 $f(xy)-f(x)f(y)=f(x+y)-1$，则（　）",
+   "subject": "数学",
+   "tags": [
+    "抽象函数",
+    "奇偶性"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由恒等式 $\\sin A+\\sin B+\\sin C=4\\cos\\dfrac{A}{2}\\cos\\dfrac{B}{2}\\cos\\dfrac{C}{2}$ 得 $\\cos\\dfrac{C}{2}=\\dfrac{\\sqrt{3}}{2}$，$C=60^{\\circ}$。余弦定理 $c^{2}=a^{2}+b^{2}-ab$。中线长公式 $BM^{2}=\\dfrac{2a^{2}+2c^{2}-b^{2}}{4}=\\dfrac{4a^{2}-2ab+b^{2}}{4}$，代入 $b=4-2a$ 得 $BM^{2}=3(a-1)^{2}+1\\ge1$，最小值为 $1$。",
+   "answer": "B",
+   "checkpointTags": [
+    "三角恒等变换的综合应用",
+    "余弦定理及其推论",
+    "解三角形的综合计算（多小问递进）"
+   ],
+   "id": "mock-xhs26-math-18-q08",
+   "no": "8",
+   "options": [
+    "A. $\\dfrac{\\sqrt{3}}{2}$",
+    "B. $1$",
+    "C. $\\sqrt{3}$",
+    "D. $2$"
+   ],
+   "paperId": "mock-xhs26-math-18",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 18",
+   "stem": "$\\triangle ABC$ 的内角 $A,B,C$ 的对边分别为 $a,b,c$。已知 $\\sin A+\\sin B+\\sin C=2\\sqrt{3}\\cos\\dfrac{A}{2}\\cos\\dfrac{B}{2}$，$2a+b=4$，若 $M$ 是 $AC$ 的中点，则 $BM$ 的最小值为（　）",
+   "subject": "数学",
+   "tags": [
+    "三角恒等变换",
+    "余弦定理",
+    "中线长"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A：通项含 $x^{4}y$ 项为 $\\mathrm{C}_{5}^{1}x^{4}(-2y)=-10x^{4}y$，正确。B：无论 $m$ 大小，排序后第 4 个数均为 $4$，正确。C：$\\bar{x}=2$，回归直线过 $(\\bar{x},\\bar{y})$ 得 $\\bar{y}=1$，$\\sum y_{i}=10$，错误。D：$P(B)=\\dfrac{3}{4}=P(B\\mid A)$，故 $A$ 与 $B$ 独立，正确。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "众数、中位数、平均数",
+    "一元线性回归模型与经验回归方程",
+    "条件概率与独立性的辨析"
+   ],
+   "id": "mock-xhs26-math-18-q09",
+   "no": "9",
+   "options": [
+    "A. $(x-2y)^{5}$ 的展开式中 $x^{4}y$ 的系数为 $-10$",
+    "B. 一组数据 $2,4,6,5,m,4,3$ 的中位数一定是 $4$",
+    "C. 一组数据 $(x_{i},y_{i})\\ (1\\le i\\le10)$ 的线性回归方程为 $\\hat{y}=2x-3$，若 $\\sum\\limits_{i=1}^{10}x_{i}=20$，则 $\\sum\\limits_{i=1}^{10}y_{i}=30$",
+    "D. 对随机事件 $A,B$，若 $P(\\overline{B})=\\dfrac{1}{4}$，$P(B\\mid A)=\\dfrac{3}{4}$，则事件 $A$ 与 $B$ 相互独立"
+   ],
+   "paperId": "mock-xhs26-math-18",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书26批 18",
+   "stem": "下列结论正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "二项式定理",
+    "中位数",
+    "回归方程"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$g(x)=\\sin\\left(2x+\\dfrac{\\pi}{3}+\\varphi\\right)$ 为偶函数得 $\\dfrac{\\pi}{3}+\\varphi=\\dfrac{\\pi}{2}$，$\\varphi=\\dfrac{\\pi}{6}$，A 错误。$f(x)=\\sin\\left(2x+\\dfrac{\\pi}{6}\\right)$，$f\\left(\\dfrac{5\\pi}{12}\\right)=\\sin\\pi=0$，B 正确。$g(x)=\\cos2x$，$f(x)g(x)=\\dfrac{1}{2}\\left[\\sin\\left(4x+\\dfrac{\\pi}{6}\\right)+\\sin\\dfrac{\\pi}{6}\\right]$，当 $x\\in\\left[\\dfrac{\\pi}{3},\\dfrac{\\pi}{2}\\right]$ 时 $4x+\\dfrac{\\pi}{6}\\in\\left[\\dfrac{3\\pi}{2},\\dfrac{13\\pi}{6}\\right]$，正弦递增，C 正确。$g(x)-f(x)=\\cos\\left(2x+\\dfrac{\\pi}{3}\\right)$，当 $m=\\dfrac{1}{2}$ 时在 $[0,\\pi]$ 上零点为 $0,\\dfrac{2\\pi}{3},\\pi$，和不为 $\\dfrac{2\\pi}{3}$，D 中等号不成立，错误。故选 BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "三角函数的图像变换（平移与伸缩的两种路径）",
+    "正弦、余弦函数的周期性与奇偶性",
+    "三角函数与函数性质结合的综合问题"
+   ],
+   "id": "mock-xhs26-math-18-q10",
+   "no": "10",
+   "options": [
+    "A. $\\varphi=\\dfrac{\\pi}{3}$",
+    "B. 函数 $y=f(x)$ 的图象关于点 $\\left(\\dfrac{5\\pi}{12},0\\right)$ 对称",
+    "C. 函数 $y=f(x)g(x)$ 在 $\\left[\\dfrac{\\pi}{3},\\dfrac{\\pi}{2}\\right]$ 上单调递增",
+    "D. 函数 $y=g(x)-f(x)-m$ 在 $[0,\\pi]$ 上的所有零点之和为 $\\dfrac{2\\pi}{3}$，则 $-1<m\\le\\dfrac{1}{2}$"
+   ],
+   "paperId": "mock-xhs26-math-18",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书26批 18",
+   "stem": "将函数 $f(x)=\\sin(2x+\\varphi)\\left(0<\\varphi<\\dfrac{\\pi}{2}\\right)$ 的图象向左平移 $\\dfrac{\\pi}{6}$ 个单位后得到函数 $y=g(x)$ 的图象，若 $g(x)$ 是偶函数，则（　）",
+   "subject": "数学",
+   "tags": [
+    "三角函数平移",
+    "奇偶性",
+    "零点"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "用镜像展开法：反弹路径展开为从 $A$ 到 $E$ 的镜像点的直线。设球台宽（$AB$）为 $2$ 个单位、高为 $h$，$A(0,0)$、$E(1,0)$。一次反弹只能撞 $CD$，展开终点为 $(1,2h)$，连线交 $y=h$ 于 $x=\\dfrac{1}{2}$，为 $CD$ 的四等分点而非三等分点，A 错误。两次反弹展开后首次碰撞点为相应边框的四等分点，B 正确。前两次分别撞 $BC$、$AD$ 时展开终点横坐标为奇数倍宽度的镜像位置，三次反弹的展开直线无法同时满足落点为 $E$ 的镜像与碰撞顺序，C 正确。三次反弹且首次撞 $BC$ 时，展开直线在 $x=2$（$BC$ 所在直线）处的纵坐标为终点纵坐标的五分之一（或五分之四），即 $BC$ 的五等分点，D 正确。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "对称问题（点关于线、线关于点、线关于线）",
+    "直线方程的五种形式",
+    "两条直线的交点与位置关系判定"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><rect x=\"70\" y=\"40\" width=\"220\" height=\"150\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"60\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">D</text><text x=\"300\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">C</text><text x=\"300\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">B</text><text x=\"60\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">A</text><text x=\"180\" y=\"210\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\">E(AB中点)</text><circle cx=\"180\" cy=\"190\" r=\"3\" fill=\"black\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><rect x=\"70\" y=\"40\" width=\"220\" height=\"150\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"60\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">D</text><text x=\"300\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">C</text><text x=\"300\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">B</text><text x=\"60\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">A</text><text x=\"180\" y=\"210\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\">E(AB中点)</text><circle cx=\"180\" cy=\"190\" r=\"3\" fill=\"black\"/></svg>",
+   "id": "mock-xhs26-math-18-q11",
+   "no": "11",
+   "options": [
+    "A. 若经过一次反弹到达点 $E$，则碰撞点是某边框的一个三等分点",
+    "B. 若经过两次反弹到达点 $E$，则首次碰撞点是某边框的一个四等分点",
+    "C. 若前两次碰撞点分别在 $BC$、$AD$ 上，则只经过三次反弹不可能到达点 $E$",
+    "D. 若经过三次反弹到达点 $E$，且首次碰撞点在 $BC$ 上，则该点是 $BC$ 的一个五等分点"
+   ],
+   "paperId": "mock-xhs26-math-18",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书26批 18",
+   "stem": "有一款弹球游戏，在如图所示的矩形球台 $ABCD$ 上进行（$A$ 为左下角，$B$ 为右下角，$C$ 为右上角，$D$ 为左上角，$E$ 为 $AB$ 的中点），游戏开始时，弹球从 $A$ 点发射，玩家可以自由控制发射角度，但不能沿边框发射，弹球发射后沿直线运动，碰撞到球台的边框后被反弹（入射角等于反射角），反弹后继续沿直线运动，经过若干次反弹后，到达 $AB$ 的中点 $E$，一轮游戏结束。若弹球大小忽略不计，则（　）",
+   "subject": "数学",
+   "tags": [
+    "反射展开",
+    "直线方程"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "设公比为 $q>0$，由 $2a_{8}+a_{5}=a_{2}$ 两边除以 $a_{2}$ 得 $2q^{6}+q^{3}=1$，令 $t=q^{3}$ 得 $2t^{2}+t-1=0$，$t=\\dfrac{1}{2}$（舍负）。$\\dfrac{S_{6}}{S_{3}}=1+q^{3}=\\dfrac{3}{2}$。",
+   "answer": "$\\dfrac{3}{2}$",
+   "checkpointTags": [
+    "等比数列的定义与通项公式",
+    "等比数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs26-math-18-q12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs26-math-18",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 18",
+   "stem": "设 $S_{n}$ 为各项均为正数的等比数列 $\\{a_{n}\\}$ 的前 $n$ 项和，若 $2a_{8}+a_{5}=a_{2}$，则 $\\dfrac{S_{6}}{S_{3}}=$______。",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "前n项和"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "$F(2,0)$、$E(-2,0)$，设 $A(x,y)$，$y^{2}=8x$。在 $\\triangle AEF$ 中由正弦定理 $\\dfrac{|AF|}{|AE|}=\\dfrac{\\sin\\angle AEF}{\\sin\\angle AFE}=\\dfrac{3}{\\sqrt{17}}$。$|AF|=x+2$，$|AE|^{2}=(x+2)^{2}+y^{2}=(x+2)^{2}+8x$，代入比例得 $17(x+2)^{2}=9\\left[(x+2)^{2}+8x\\right]$，即 $x^{2}-5x+4=0$，$x=1$ 或 $x=4$。$\\angle AFE$ 为锐角要求 $\\overrightarrow{FA}\\cdot\\overrightarrow{FE}>0$，即 $x<2$，取 $x=1$，$|AE|=\\sqrt{9+8}=\\sqrt{17}$。",
+   "answer": "$\\sqrt{17}$",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "正弦定理",
+    "圆锥曲线中的焦点、准线问题"
+   ],
+   "id": "mock-xhs26-math-18-q13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs26-math-18",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 18",
+   "stem": "抛物线 $y^{2}=8x$ 的焦点为 $F$，准线与 $x$ 轴交于点 $E$，$A$ 为抛物线上一点，若 $\\angle AFE$ 为锐角，$\\sqrt{17}\\sin\\angle AEF=3\\sin\\angle AFE$，则 $|AE|=$______。",
+   "subject": "数学",
+   "tags": [
+    "抛物线定义",
+    "正弦定理"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "$g(x)=x\\ln x-x+C$，$f(x)=\\ln x-1+\\dfrac{C}{x}$，由 $f(1)=0$ 得 $C=1$，$f(x)=\\ln x-1+\\dfrac{1}{x}$，$f^{\\prime}(x)=\\dfrac{x-1}{x^{2}}$，$f$ 在 $(1,+\\infty)$ 上递增。不等式有意义需 $\\dfrac{x}{\\ln x}>0$，即 $x>1$；此时 $x+\\sqrt{\\mathrm{e}}>1$、$\\dfrac{x}{\\ln x}\\ge\\mathrm{e}>1$，不等式等价于 $x+\\sqrt{\\mathrm{e}}<\\dfrac{x}{\\ln x}$，即 $\\ln x<\\dfrac{x}{x+\\sqrt{\\mathrm{e}}}$。令 $x=\\sqrt{\\mathrm{e}}\\,u$，化为 $\\ln u+\\dfrac{1}{2}<\\dfrac{u}{u+1}$；左端减右端在 $u=1$ 时为 $0$ 且导数 $\\dfrac{1}{u}-\\dfrac{1}{(u+1)^{2}}>0$，故不等式成立当且仅当 $u<1$，即 $1<x<\\sqrt{\\mathrm{e}}$。",
+   "answer": "$(1,\\sqrt{\\mathrm{e}})$",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "利用单调性比较大小与解不等式",
+    "对数方程与对数不等式"
+   ],
+   "id": "mock-xhs26-math-18-q14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs26-math-18",
+   "province": "未知",
+   "score": 5,
+   "source": "小红书26批 18",
+   "stem": "已知函数 $f(x)$ 的定义域为 $(0,+\\infty)$，$f(1)=0$，$g(x)=xf(x)$，若 $g^{\\prime}(x)=\\ln x$，则不等式 $f(x+\\sqrt{\\mathrm{e}})<f\\left(\\dfrac{x}{\\ln x}\\right)$ 的解集为______。",
+   "subject": "数学",
+   "tags": [
+    "导数与单调性",
+    "解不等式"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$\\mu=95$，$\\sigma=15$，$80=\\mu-\\sigma$，$P(X\\ge80)=\\dfrac{P(\\mu-\\sigma\\le X\\le\\mu+\\sigma)}{2}+0.5=\\dfrac{0.6827}{2}+0.5=0.84135$，估计人数为 $30000\\cdot0.84135\\approx25241$ 人。（2）$P(X\\ge120)=0.5-P(95\\le X<120)=0.5-0.4=0.1$，故 $Y\\sim B(3,0.1)$。$P(Y=0)=0.9^{3}=0.729$，$P(Y=1)=\\mathrm{C}_{3}^{1}\\cdot0.1\\cdot0.9^{2}=0.243$，$P(Y=2)=\\mathrm{C}_{3}^{2}\\cdot0.1^{2}\\cdot0.9=0.027$，$P(Y=3)=0.1^{3}=0.001$。分布列为 $Y=0,1,2,3$ 对应概率 $0.729,0.243,0.027,0.001$，期望 $E(Y)=3\\cdot0.1=0.3$。",
+   "answer": "（1）约 25241 人；（2）$Y\\sim B(3,0.1)$，分布列见解析，$E(Y)=0.3$",
+   "checkpointTags": [
+    "正态分布的概率计算",
+    "伯努利试验与二项分布",
+    "离散型随机变量的均值（期望）"
+   ],
+   "id": "mock-xhs26-math-18-q15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs26-math-18",
+   "province": "未知",
+   "score": 13,
+   "source": "小红书26批 18",
+   "stem": "某企业对员工进行技能测试，测试成绩 $X$（满分为 150 分）近似服从正态分布 $N(95,225)$，且 $P(95<X<120)=0.4$，测试成绩 120 分以上为优秀。（1）若该企业共有 30000 名员工参加测试，试估计该企业测试成绩 80 分以上的员工人数（结果四舍五入保留到整数）；（2）从该企业所有参加测试的员工中随机抽取 3 人，设 3 人中测试成绩优秀的人数为 $Y$，求 $Y$ 的分布列和期望。附：若随机变量 $X\\sim N(\\mu,\\sigma^{2})$，则 $P(\\mu-\\sigma\\le X\\le\\mu+\\sigma)=0.6827$，$P(\\mu-2\\sigma\\le X\\le\\mu+2\\sigma)=0.9545$，$P(\\mu-3\\sigma\\le X\\le\\mu+3\\sigma)=0.9973$。",
+   "subject": "数学",
+   "tags": [
+    "正态分布",
+    "二项分布",
+    "期望"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）由 $S_{3}=2S_{2}+a_{1}$ 得 $a_{1}+a_{2}+a_{3}=2(a_{1}+a_{2})+a_{1}$，即 $a_{2}=3a_{1}$；由 $a_{2n}=2a_{n}+1$ 取 $n=1$ 得 $a_{2}=2a_{1}+1$。联立得 $a_{1}=1$、$a_{2}=3$，公差 $d=2$，$a_{n}=2n-1$。（2）$a_{n}=2n-1$，$f(x)=x\\left[1+(1+x)+\\cdots+(1+x)^{2n-1}\\right]=(1+x)^{2n}-1$（$x=0$ 或 $x=-1$ 时亦成立）。$f^{\\prime}(x)=2n(1+x)^{2n-1}$，$b_{n}=f^{\\prime}(1)=n\\cdot4^{n}$。错位相减：$T_{n}=1\\cdot4+2\\cdot4^{2}+\\cdots+n\\cdot4^{n}$，$4T_{n}=1\\cdot4^{2}+\\cdots+n\\cdot4^{n+1}$，相减得 $-3T_{n}=\\dfrac{4(4^{n}-1)}{3}-n\\cdot4^{n+1}$，故 $T_{n}=\\dfrac{(3n-1)\\cdot4^{n+1}+4}{9}$。",
+   "answer": "（1）$a_{n}=2n-1$；（2）$T_{n}=\\dfrac{(3n-1)\\cdot4^{n+1}+4}{9}$",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "错位相减法",
+    "基本初等函数的导数公式"
+   ],
+   "id": "mock-xhs26-math-18-q16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs26-math-18",
+   "province": "未知",
+   "score": 15,
+   "source": "小红书26批 18",
+   "stem": "记 $S_{n}$ 为等差数列 $\\{a_{n}\\}$ 的前 $n$ 项和。已知 $S_{3}=2S_{2}+a_{1}$ 且 $a_{2n}=2a_{n}+1$。（1）求 $\\{a_{n}\\}$ 的通项公式；（2）设函数 $f(x)=x+x(1+x)+x(1+x)^{2}+\\cdots+x(1+x)^{a_{n}}$，$b_{n}=f^{\\prime}(1)$，求数列 $\\{b_{n}\\}$ 的前 $n$ 项和 $T_{n}$。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "错位相减法",
+    "导数"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）平面 $PAB\\perp$ 平面 $ABCD$、交线为 $AB$，$BC\\perp AB$，故 $BC\\perp$ 平面 $PAB$，$BC\\perp AE$。等边三角形 $PAB$ 中 $E$ 为 $PB$ 中点，故 $AE\\perp PB$。由 $AE\\perp BC$、$AE\\perp PB$ 且 $BC\\cap PB=B$ 得 $AE\\perp$ 平面 $PBC$；$AE\\subset$ 平面 $AEF$，故平面 $AEF\\perp$ 平面 $PBC$。（2）$EF\\parallel$ 平面 $PCD$，平面 $PBC$ 与平面 $PCD$ 交于 $PC$，故 $EF\\parallel PC$，$F$ 为 $BC$ 中点。取 $AB$ 中点 $O$，$OP\\perp$ 平面 $ABCD$。以 $O$ 为原点、$OB$ 方向为 $x$ 轴、过 $O$ 平行于 $BC$ 的方向为 $y$ 轴、$OP$ 方向为 $z$ 轴建系，得 $P(0,0,\\sqrt{3})$、$A(-1,0,0)$、$D(-1,2,0)$、$F(1,1,0)$。$\\overrightarrow{PA}=(-1,0,-\\sqrt{3})$，$\\overrightarrow{AD}=(0,2,0)$，$\\overrightarrow{PF}=(1,1,-\\sqrt{3})$。设平面 $PAD$ 法向量 $\\vec{n}=(x,y,z)$，由 $\\vec{n}\\cdot\\overrightarrow{PA}=0$、$\\vec{n}\\cdot\\overrightarrow{AD}=0$ 得 $-x-\\sqrt{3}z=0$、$y=0$，取 $\\vec{n}=(-\\sqrt{3},0,1)$。设所成角为 $\\alpha$，$\\sin\\alpha=\\dfrac{|\\overrightarrow{PF}\\cdot\\vec{n}|}{|\\overrightarrow{PF}|\\cdot|\\vec{n}|}=\\dfrac{2\\sqrt{3}}{\\sqrt{5}\\cdot2}=\\dfrac{\\sqrt{15}}{5}$。（3）由（1）$AE\\perp$ 平面 $PBC$，故 $AE\\perp EF$，$\\triangle AEF$ 与 $\\triangle ABF$ 均为直角三角形且共斜边 $AF$，三棱锥 $E-ABF$ 外接球球心 $G$ 为 $AF$ 中点。$O$ 为 $AB$ 中点，故 $OG\\parallel BF$，$G$ 到平面 $PAD$ 的距离为 $B$ 到该平面距离的一半（$F$ 在 $BC$ 上、$BC\\parallel AD$，$F$ 与 $B$ 到平面 $PAD$ 距离相等），故 $V_{G-PAD}=\\dfrac{1}{2}V_{B-PAD}=\\dfrac{1}{2}V_{P-ABD}$。$V_{P-ABD}=\\dfrac{1}{3}\\cdot\\dfrac{1}{2}\\cdot2\\cdot2\\cdot\\sqrt{3}=\\dfrac{2\\sqrt{3}}{3}$（高为 $OP=\\sqrt{3}$），故 $V_{G-PAD}=\\dfrac{\\sqrt{3}}{3}$，为定值。",
+   "answer": "（1）证明见解析；（2）$\\dfrac{\\sqrt{15}}{5}$；（3）为定值 $\\dfrac{\\sqrt{3}}{3}$",
+   "checkpointTags": [
+    "平面与平面垂直的判定与性质",
+    "直线与平面所成的角",
+    "外接球与内切球问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"70\" y1=\"205\" x2=\"250\" y2=\"205\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"205\" x2=\"165\" y2=\"40\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"205\" x2=\"165\" y2=\"40\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"205\" x2=\"320\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"40\" x2=\"320\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"205\" x2=\"320\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"205\" x2=\"130\" y2=\"155\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"130\" y1=\"155\" x2=\"320\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"165\" y1=\"40\" x2=\"130\" y2=\"155\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"205\" x2=\"205\" y2=\"125\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"205\" y1=\"125\" x2=\"285\" y2=\"180\" stroke=\"black\" stroke-width=\"1.6\"/><text x=\"165\" y=\"32\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">P</text><text x=\"60\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">A</text><text x=\"258\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">B</text><text x=\"330\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">C</text><text x=\"122\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">D</text><text x=\"212\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">E</text><text x=\"292\" y=\"188\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">F</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"70\" y1=\"205\" x2=\"250\" y2=\"205\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"205\" x2=\"165\" y2=\"40\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"205\" x2=\"165\" y2=\"40\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"250\" y1=\"205\" x2=\"320\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"165\" y1=\"40\" x2=\"320\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"205\" x2=\"320\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"205\" x2=\"130\" y2=\"155\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"130\" y1=\"155\" x2=\"320\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"165\" y1=\"40\" x2=\"130\" y2=\"155\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"205\" x2=\"205\" y2=\"125\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"205\" y1=\"125\" x2=\"285\" y2=\"180\" stroke=\"black\" stroke-width=\"1.6\"/><text x=\"165\" y=\"32\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">P</text><text x=\"60\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">A</text><text x=\"258\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">B</text><text x=\"330\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">C</text><text x=\"122\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">D</text><text x=\"212\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">E</text><text x=\"292\" y=\"188\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">F</text></svg>",
+   "id": "mock-xhs26-math-18-q17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs26-math-18",
+   "province": "未知",
+   "score": 15,
+   "source": "小红书26批 18",
+   "stem": "如图，在四棱锥 $P-ABCD$ 中，底面 $ABCD$ 是正方形，平面 $PAB\\perp$ 平面 $ABCD$，$\\triangle PAB$ 是边长为 $2$ 的等边三角形，$E$ 为侧棱 $PB$ 的中点，$F$ 为线段 $BC$ 上一点。（1）证明：平面 $AEF\\perp$ 平面 $PBC$；（2）若 $EF\\parallel$ 平面 $PCD$，求直线 $PF$ 与平面 $PAD$ 所成角的正弦值；（3）设点 $G$ 为三棱锥 $E-ABF$ 的外接球的球心，试判断三棱锥 $G-PAD$ 的体积是否为定值？若是，求出该定值；若不是，请说明理由。",
+   "subject": "数学",
+   "tags": [
+    "面面垂直",
+    "线面角",
+    "外接球与体积"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$e=\\dfrac{c}{a}=\\dfrac{1}{2}$，$M(0,\\sqrt{3})$ 在椭圆上得 $b^{2}=3$，又 $a^{2}=b^{2}+c^{2}$、$a=2c$，解得 $a^{2}=4$，$E:\\dfrac{x^{2}}{4}+\\dfrac{y^{2}}{3}=1$。（2）（i）$F_{1}(-1,0)$，$P\\left(-1,\\dfrac{3}{2}\\right)$ 与 $A$ 关于 $F_{1}$ 对称（直线 $PF_{1}$ 为 $x=-1$），$A\\left(-1,-\\dfrac{3}{2}\\right)$。$F_{2}(1,0)$，直线 $PF_{2}$ 方程为 $y=-\\dfrac{3}{4}(x-1)$，与椭圆联立得 $7x^{2}-6x-13=0$，由韦达定理 $x_{B}+x_{P}=\\dfrac{6}{7}$，$x_{B}=\\dfrac{13}{7}$，$B\\left(\\dfrac{13}{7},-\\dfrac{9}{14}\\right)$。直线 $AB$ 斜率为 $\\dfrac{3}{10}$，方程为 $y+\\dfrac{3}{2}=\\dfrac{3}{10}(x+1)$，即 $3x-10y-12=0$。（ii）设 $P(x_{0},y_{0})$、$A(x_{1},y_{1})$、$B(x_{2},y_{2})$，直线 $PF_{1}:x=m_{1}y-1$、$PF_{2}:x=m_{2}y+1$。分别与椭圆联立得 $(3m_{1}^{2}+4)y^{2}-6m_{1}y-9=0$、$(3m_{2}^{2}+4)y^{2}+6m_{2}y-9=0$，故 $y_{1}y_{0}=\\dfrac{-9}{3m_{1}^{2}+4}$、$y_{2}y_{0}=\\dfrac{-9}{3m_{2}^{2}+4}$。由 $\\overrightarrow{PF_{1}}=\\lambda\\overrightarrow{F_{1}A}$ 比较纵坐标得 $\\lambda=-\\dfrac{y_{0}}{y_{1}}$，同理 $\\mu=-\\dfrac{y_{0}}{y_{2}}$。于是 $\\lambda+\\mu=-\\dfrac{y_{0}(y_{1}+y_{2})}{y_{1}y_{2}}=\\dfrac{(3m_{1}^{2}+3m_{2}^{2}+8)y_{0}^{2}}{9}$。由 $m_{1}=\\dfrac{x_{0}+1}{y_{0}}$、$m_{2}=\\dfrac{x_{0}-1}{y_{0}}$ 及 $3x_{0}^{2}+4y_{0}^{2}=12$ 化简得 $\\lambda+\\mu=\\dfrac{6x_{0}^{2}+8y_{0}^{2}+6}{9}=\\dfrac{30}{9}=\\dfrac{10}{3}$。",
+   "answer": "（1）$\\dfrac{x^{2}}{4}+\\dfrac{y^{2}}{3}=1$；（2）（i）$3x-10y-12=0$；（ii）$\\dfrac{10}{3}$",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "直线与圆锥曲线联立与韦达定理",
+    "定值问题"
+   ],
+   "id": "mock-xhs26-math-18-q18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs26-math-18",
+   "province": "未知",
+   "score": 17,
+   "source": "小红书26批 18",
+   "stem": "已知椭圆 $E:\\dfrac{x^{2}}{a^{2}}+\\dfrac{y^{2}}{b^{2}}=1\\ (a>b>0)$ 的离心率为 $\\dfrac{1}{2}$，左、右焦点分别为 $F_{1},F_{2}$，点 $M(0,\\sqrt{3})$ 在椭圆上。（1）求 $E$ 的方程；（2）已知 $E$ 上一点 $P$，且 $P$ 不在 $x$ 轴上，直线 $PF_{1},PF_{2}$ 与 $E$ 的另一个交点分别为 $A,B$。（i）若点 $P$ 的坐标为 $\\left(-1,\\dfrac{3}{2}\\right)$，求直线 $AB$ 的方程；（ii）若 $\\overrightarrow{PF_{1}}=\\lambda\\overrightarrow{F_{1}A}$，$\\overrightarrow{PF_{2}}=\\mu\\overrightarrow{F_{2}B}$，求 $\\lambda+\\mu$ 的值。",
+   "subject": "数学",
+   "tags": [
+    "椭圆方程",
+    "直线与椭圆",
+    "韦达定理"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$g(x)=ax\\ln(x+1)\\ (x>-1)$，$g^{\\prime}(x)=a\\left[\\ln(x+1)+\\dfrac{x}{x+1}\\right]=a\\left[\\ln(x+1)-\\dfrac{1}{x+1}+1\\right]$。括号内函数导数为 $\\dfrac{1}{x+1}+\\dfrac{1}{(x+1)^{2}}>0$，故 $g^{\\prime}$ 递增且 $g^{\\prime}(0)=0$；$a>0$ 时 $x>0$ 有 $g^{\\prime}>0$、$-1<x<0$ 有 $g^{\\prime}<0$。故 $g$ 在 $(-1,0)$ 递减、$(0,+\\infty)$ 递增。（2）（i）不等式为 $\\mathrm{e}^{x}-1\\ge a\\ln(x+1)\\ (x>-1)$。若 $a\\le0$，取 $-1<x<0$ 则左端为负、右端非负，不成立，故 $a>0$。令 $G(x)=\\mathrm{e}^{x}-1-a\\ln(x+1)$，$G^{\\prime}(x)=\\dfrac{(x+1)\\mathrm{e}^{x}-a}{x+1}$。令 $m(x)=(x+1)\\mathrm{e}^{x}-a$，$m^{\\prime}(x)=(x+2)\\mathrm{e}^{x}>0$，$m$ 递增且有唯一零点 $x_{0}$，$G$ 在 $x_{0}$ 处取最小值。由 $G(x)\\ge0$ 且 $G(0)=0$ 得 $x_{0}=0$，$m(0)=0$，$a=1$。（ii）此时 $h(x)=x\\ln(x+1)-\\cos x$。设图象上点 $P(m,n)$ 与 $P^{\\prime}(-m,-n)$ 都在图象上，则 $m\\ln(m+1)-\\cos m=n$、$-m\\ln(1-m)-\\cos m=-n$，相加得 $F(m):=m\\ln\\dfrac{m+1}{1-m}-2\\cos m=0\\ (-1<m<1)$。$F$ 为偶函数；$0\\le m<1$ 时 $F^{\\prime}(m)=\\ln\\dfrac{m+1}{1-m}+\\dfrac{2m}{1-m^{2}}+2\\sin m\\ge0$，$F$ 递增，$F(0)=-2$，$F\\left(\\dfrac{4}{5}\\right)=\\dfrac{8}{5}\\ln3-2\\cos\\dfrac{4}{5}>0$，故 $F$ 在 $[0,1)$ 上有唯一零点。由偶性，$F$ 在 $(-1,1)$ 上恰有两个互为相反数的零点，对应唯一一对关于原点对称的点。",
+   "answer": "（1）递减区间 $(-1,0)$，递增区间 $(0,+\\infty)$；（2）（i）$a=1$；（ii）存在唯一一对关于原点对称的点",
+   "checkpointTags": [
+    "求函数的单调区间",
+    "恒成立与能成立问题的导数处理初步",
+    "函数的对称性（轴对称与中心对称）"
+   ],
+   "id": "mock-xhs26-math-18-q19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs26-math-18",
+   "province": "未知",
+   "score": 17,
+   "source": "小红书26批 18",
+   "stem": "已知函数 $f(x)=a\\ln(x+1)$，$g(x)=xf(x)$。（1）若 $a>0$，求 $g(x)$ 的单调区间；（2）若 $\\mathrm{e}^{x}-1\\ge f(x)$，$h(x)=g(x)-\\cos x$。（i）求 $a$；（ii）函数 $h(x)$ 图象上是否存在关于原点对称的点？若存在，试确定对称点的对数；若不存在，请说明理由。",
+   "subject": "数学",
+   "tags": [
+    "导数与单调性",
+    "恒成立求参数",
+    "中心对称"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

@@ -1,0 +1,530 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs26-bio-09",
+  "province": "全国",
+  "subject": "生物",
+  "totalScore": 100,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "血红蛋白位于红细胞内，不属于内环境成分；其余均可发生在内环境。自做答案（原卷无参考答案）。",
+   "answer": "C",
+   "checkpointTags": [
+    "体液与内环境的组成",
+    "内环境的化学成分",
+    "内环境的理化性质（渗透压、酸碱度、温度）"
+   ],
+   "id": "mock-xhs26-bio-09-q01",
+   "no": "1",
+   "options": [
+    "A. 葡萄糖含量降低",
+    "B. $\\mathrm{NaHCO_3}$和乳酸发生反应",
+    "C. 血红蛋白运输$\\mathrm{O_2}$增强",
+    "D. 神经递质乙酰胆碱被催化降解"
+   ],
+   "paperId": "mock-xhs26-bio-09",
+   "province": "全国",
+   "score": 2,
+   "source": "小红书26批 09 第1页",
+   "stem": "人体在运动时，内环境中不可能发生的变化是",
+   "subject": "生物",
+   "tags": [
+    "内环境",
+    "稳态"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "cAMP增加促进UCP-1生成，UCP-1增加使ATP合成减少，D错误。自做答案。",
+   "answer": "D",
+   "checkpointTags": [
+    "体温的平衡与调节过程",
+    "甲状腺激素分泌的分级调节",
+    "反馈调节"
+   ],
+   "figure": "<svg viewBox=\"0 0 460 180\" width=\"460\" height=\"180\"><rect x=\"15\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">寒冷刺激</text><text x=\"155\" y=\"52\" font-size=\"16\">→</text><rect x=\"165\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">下丘脑垂体甲状腺</text><text x=\"305\" y=\"52\" font-size=\"16\">→</text><rect x=\"315\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"382\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">甲状腺激素增加</text><rect x=\"15\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">去甲肾上腺素 cAMP增加</text><text x=\"155\" y=\"127\" font-size=\"16\">→</text><rect x=\"165\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">UCP-1增加产热</text></svg>",
+   "figureSvg": "<svg viewBox=\"0 0 460 180\" width=\"460\" height=\"180\"><rect x=\"15\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">寒冷刺激</text><text x=\"155\" y=\"52\" font-size=\"16\">→</text><rect x=\"165\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">下丘脑垂体甲状腺</text><text x=\"305\" y=\"52\" font-size=\"16\">→</text><rect x=\"315\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"382\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">甲状腺激素增加</text><rect x=\"15\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">去甲肾上腺素 cAMP增加</text><text x=\"155\" y=\"127\" font-size=\"16\">→</text><rect x=\"165\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">UCP-1增加产热</text></svg>",
+   "id": "mock-xhs26-bio-09-q07",
+   "no": "7",
+   "options": [
+    "A. 甲状腺激素进入靶细胞后，可通过调节基因的表达来调节产热活动",
+    "B. 去甲肾上腺素与膜受体结合后可影响胞内cAMP，以促进脂肪分解",
+    "C. 图中甲状腺激素的分泌过程既有分级调节，也有反馈调节",
+    "D. 持续寒冷使BAT细胞中的cAMP增加，进而导致ATP合成增多"
+   ],
+   "paperId": "mock-xhs26-bio-09",
+   "province": "全国",
+   "score": 2,
+   "source": "小红书26批 09 第3页",
+   "stem": "下图为持续寒冷刺激下，某哺乳动物机体调节褐色脂肪组织细胞（BAT细胞）产热的过程：持续寒冷刺激经下丘脑、垂体、甲状腺分级调节使甲状腺激素增加并反馈抑制下丘脑与垂体；下丘脑经传出神经使去甲肾上腺素释放，去甲肾上腺素与BAT细胞膜受体结合使胞内cAMP增加，促进脂肪分解为甘油、脂肪酸进入线粒体产热，并促进UCP-1基因表达生成UCP-1。已知UCP-1增加会导致ATP合成减少。下列分析错误的是",
+   "subject": "生物",
+   "tags": [
+    "体温调节",
+    "甲状腺激素",
+    "反馈调节"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "ATP也可由细胞质基质提供；GLP-1与高血糖协同促进胰岛素分泌；GLP-1还抑制胃排空、降低食欲；口服刺激L细胞分泌GLP-1，D正确。自做答案。",
+   "answer": "D",
+   "checkpointTags": [
+    "血糖平衡调节的过程",
+    "胰岛素与胰高血糖素的作用",
+    "人体主要激素的种类与功能"
+   ],
+   "figure": "<svg viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><polyline points=\"60,180 140,150 220,95 300,70 380,45\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"50\" y1=\"190\" x2=\"420\" y2=\"190\" stroke=\"#111\"/><line x1=\"50\" y1=\"190\" x2=\"50\" y2=\"30\" stroke=\"#111\"/><text x=\"55\" y=\"215\" font-size=\"12\">时间增大</text><text x=\"140\" y=\"215\" font-size=\"12\">注射峰约22</text><text x=\"225\" y=\"215\" font-size=\"12\">口服峰约70</text><text x=\"310\" y=\"215\" font-size=\"12\">激素N下降</text></svg>",
+   "figureSvg": "<svg viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><polyline points=\"60,180 140,150 220,95 300,70 380,45\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"50\" y1=\"190\" x2=\"420\" y2=\"190\" stroke=\"#111\"/><line x1=\"50\" y1=\"190\" x2=\"50\" y2=\"30\" stroke=\"#111\"/><text x=\"55\" y=\"215\" font-size=\"12\">时间增大</text><text x=\"140\" y=\"215\" font-size=\"12\">注射峰约22</text><text x=\"225\" y=\"215\" font-size=\"12\">口服峰约70</text><text x=\"310\" y=\"215\" font-size=\"12\">激素N下降</text></svg>",
+   "id": "mock-xhs26-bio-09-q08",
+   "no": "8",
+   "options": [
+    "A. 激素N为胰岛素，其合成与分泌过程需要的ATP都由线粒体提供",
+    "B. 由图可知，GLP-1与高浓度葡萄糖对激素N分泌存在相抗衡作用",
+    "C. GLP-1只通过作用于M细胞，促进激素N分泌这一途径进而降低血糖",
+    "D. 口服葡萄糖引起激素N变化量明显高于注射，可能与GLP-1分泌增加有关"
+   ],
+   "paperId": "mock-xhs26-bio-09",
+   "province": "全国",
+   "score": 2,
+   "source": "小红书26批 09 第3页",
+   "stem": "医学研究发现GLP-1是小肠上皮中L细胞分泌的一种多肽类激素，具有调节胰岛细胞分泌、抑制胃排空、降低食欲等功能，部分调节过程如图a：食物经消化道吸收使血糖升高促进M细胞释放激素N，L细胞分泌GLP-1作用于M细胞促进激素N释放，激素N作用于靶细胞增加葡萄糖转运蛋白。研究人员对某一健康人分别静脉注射葡萄糖和口服葡萄糖，在血糖浓度变化基本一致的情况下检测血浆中激素N的浓度，结果见图b：口服组激素N峰值约70 mU·L$^{-1}$（约60 min），注射组峰值约22 mU·L$^{-1}$。下列说法正确的是",
+   "subject": "生物",
+   "tags": [
+    "血糖调节",
+    "胰岛素",
+    "GLP-1"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "炎症应答属第二道防线（非特异性免疫），B错误。自做答案。",
+   "answer": "B",
+   "checkpointTags": [
+    "人体的三道防线",
+    "非特异性免疫与特异性免疫的比较",
+    "免疫系统的组成"
+   ],
+   "figure": "<svg viewBox=\"0 0 460 180\" width=\"460\" height=\"180\"><rect x=\"15\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">皮肤刺伤</text><text x=\"155\" y=\"52\" font-size=\"16\">→</text><rect x=\"165\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">肥大与巨噬细胞释放物质</text><text x=\"305\" y=\"52\" font-size=\"16\">→</text><rect x=\"315\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"382\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">毛细血管通透性改变</text><rect x=\"15\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">吞噬细胞清除病原体</text></svg>",
+   "figureSvg": "<svg viewBox=\"0 0 460 180\" width=\"460\" height=\"180\"><rect x=\"15\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">皮肤刺伤</text><text x=\"155\" y=\"52\" font-size=\"16\">→</text><rect x=\"165\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">肥大与巨噬细胞释放物质</text><text x=\"305\" y=\"52\" font-size=\"16\">→</text><rect x=\"315\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"382\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">毛细血管通透性改变</text><rect x=\"15\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">吞噬细胞清除病原体</text></svg>",
+   "id": "mock-xhs26-bio-09-q09",
+   "no": "9",
+   "options": [
+    "A. 吞噬细胞生活的具体环境有血浆和组织液",
+    "B. 炎症应答属于人体对抗外来病原体的第三道防线",
+    "C. 炎症发生时肥大细胞和巨噬细胞释放化学物质作用于附近毛细血管，导致毛细血管通透性改变",
+    "D. 免疫细胞释放的化学物质能吸引更多吞噬细胞，从而加速对病原体的清除作用，促进伤口愈合"
+   ],
+   "paperId": "mock-xhs26-bio-09",
+   "province": "全国",
+   "score": 2,
+   "source": "小红书26批 09 第3页",
+   "stem": "如图是人体皮肤在受到尖锐物体刺伤后，伤口处会出现红肿热痛等炎症应答：肥大细胞和巨噬细胞释放化学物质作用于毛细血管，液体渗出，吞噬细胞被吸引至伤口清除病原体。据图分析，下列叙述错误的是",
+   "subject": "生物",
+   "tags": [
+    "三道防线",
+    "炎症"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "过敏反应针对外来过敏原，类风湿性关节炎为自身免疫病，机理不同，D错误。自做答案。",
+   "answer": "D",
+   "checkpointTags": [
+    "自身免疫病",
+    "体液免疫的过程",
+    "过敏反应"
+   ],
+   "figure": "<svg viewBox=\"0 0 460 180\" width=\"460\" height=\"180\"><rect x=\"15\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">抗原</text><text x=\"155\" y=\"52\" font-size=\"16\">→</text><rect x=\"165\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">初始T细胞</text><text x=\"305\" y=\"52\" font-size=\"16\">→</text><rect x=\"315\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"382\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">辅助与滤泡性T细胞</text><rect x=\"15\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">B细胞</text><text x=\"155\" y=\"127\" font-size=\"16\">→</text><rect x=\"165\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">浆细胞产抗体</text></svg>",
+   "figureSvg": "<svg viewBox=\"0 0 460 180\" width=\"460\" height=\"180\"><rect x=\"15\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">抗原</text><text x=\"155\" y=\"52\" font-size=\"16\">→</text><rect x=\"165\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">初始T细胞</text><text x=\"305\" y=\"52\" font-size=\"16\">→</text><rect x=\"315\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"382\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">辅助与滤泡性T细胞</text><rect x=\"15\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">B细胞</text><text x=\"155\" y=\"127\" font-size=\"16\">→</text><rect x=\"165\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">浆细胞产抗体</text></svg>",
+   "id": "mock-xhs26-bio-09-q10",
+   "no": "10",
+   "options": [
+    "A. 病毒侵染机体后会引起体液免疫的增强",
+    "B. 抑制滤泡性T细胞表达OX40分子可有效缓解类风湿性关节炎",
+    "C. 辅助性T细胞分泌的细胞因子能促进B细胞增殖分化",
+    "D. 过敏反应与类风湿性关节炎的发病机理相同"
+   ],
+   "paperId": "mock-xhs26-bio-09",
+   "province": "全国",
+   "score": 2,
+   "source": "小红书26批 09 第4页",
+   "stem": "人体内存在针对关节软骨自身抗原的滤泡性T细胞，该细胞高度表达OX40分子，当病毒侵染机体时能促进OX40的表达，进而增加自身抗体的产生，引起组织破坏，形成类风湿性关节炎，机制如图：抗原使初始T细胞分化为辅助性T细胞与滤泡性T细胞，辅助性T细胞分泌细胞因子，滤泡性T细胞经抗原与OX40作用于B细胞，B细胞分化为浆细胞产生抗体。下列说法错误的是",
+   "subject": "生物",
+   "tags": [
+    "自身免疫病",
+    "体液免疫",
+    "过敏反应"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "A为短日植物需长连续黑暗，闪光打断即不开花，短暂暗处理不影响；B为长日植物，闪光打断长黑暗可开花，关键是短夜而非连续黑暗；D正确。自做答案。",
+   "answer": "D",
+   "checkpointTags": [
+    "光对植物生长发育的调节（光敏色素）",
+    "植物生命活动的整体调控",
+    "环境因素调节植物生命活动的实验分析"
+   ],
+   "figure": "<svg viewBox=\"0 0 460 180\" width=\"460\" height=\"180\"><rect x=\"15\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">A短日长夜开花</text><text x=\"155\" y=\"52\" font-size=\"16\">→</text><rect x=\"165\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">A闪光打断不开花</text><text x=\"305\" y=\"52\" font-size=\"16\">→</text><rect x=\"315\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"382\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">B长日短夜开花</text><rect x=\"15\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">B闪光打断开花</text></svg>",
+   "figureSvg": "<svg viewBox=\"0 0 460 180\" width=\"460\" height=\"180\"><rect x=\"15\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">A短日长夜开花</text><text x=\"155\" y=\"52\" font-size=\"16\">→</text><rect x=\"165\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">A闪光打断不开花</text><text x=\"305\" y=\"52\" font-size=\"16\">→</text><rect x=\"315\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"382\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">B长日短夜开花</text><rect x=\"15\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">B闪光打断开花</text></svg>",
+   "id": "mock-xhs26-bio-09-q11",
+   "no": "11",
+   "options": [
+    "A. 据图分析，导致B植物开花的条件更为关键的是短时间的连续黑暗",
+    "B. 满足短日照条件下，闪光打断黑暗时间，不会影响A植物的开花",
+    "C. 满足长日照条件下，短暂暗处理打断光照时间，会抑制B植物开花",
+    "D. 3组与4组对比，可得出导致A植物开花的条件是长时间的连续黑暗"
+   ],
+   "paperId": "mock-xhs26-bio-09",
+   "province": "全国",
+   "score": 2,
+   "source": "小红书26批 09 第4页",
+   "stem": "植物的开花与光照时长（黑暗时长）有关。研究人员对A、B两种植物进行处理（24 h内光暗条带，白色为光、灰色为暗）：A植物1组长光照短黑暗不开花，2组短光照长黑暗开花，3组短光照长黑暗中闪光打断黑暗不开花，4组短光照中短暂暗处理后长黑暗开花；B植物5组长光照短黑暗开花，6组短光照长黑暗不开花，7组短光照长黑暗中闪光打断黑暗开花，8组长光照中短暂暗处理开花。下列相关叙述正确的是",
+   "subject": "生物",
+   "tags": [
+    "光周期",
+    "植物开花"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "生长素还可来自幼叶等；弯钩内侧生长素浓度高抑制生长、外侧浓度低促进生长；萌发在土中无单侧光；弯钩与顶端优势均体现生长素作用两重性，D正确。自做答案。",
+   "answer": "D",
+   "checkpointTags": [
+    "生长素的生理作用与两重性",
+    "顶端优势",
+    "生长素的产生、分布和运输"
+   ],
+   "figure": "<svg viewBox=\"0 0 460 180\" width=\"460\" height=\"180\"><rect x=\"15\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">嫩芽顶端弯钩</text><text x=\"155\" y=\"52\" font-size=\"16\">→</text><rect x=\"165\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">内侧生长素高</text><text x=\"305\" y=\"52\" font-size=\"16\">→</text><rect x=\"315\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"382\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">外侧生长素低</text><rect x=\"15\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">破土出土</text></svg>",
+   "figureSvg": "<svg viewBox=\"0 0 460 180\" width=\"460\" height=\"180\"><rect x=\"15\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">嫩芽顶端弯钩</text><text x=\"155\" y=\"52\" font-size=\"16\">→</text><rect x=\"165\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">内侧生长素高</text><text x=\"305\" y=\"52\" font-size=\"16\">→</text><rect x=\"315\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"382\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">外侧生长素低</text><rect x=\"15\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">破土出土</text></svg>",
+   "id": "mock-xhs26-bio-09-q12",
+   "no": "12",
+   "options": [
+    "A. 该植物在萌发过程中，整个嫩芽中的生长素仅来源于芽的顶端",
+    "B. 可推测弯钩内侧生长素浓度低于外侧且内侧浓度越低角度越小",
+    "C. 该植物萌发过程中弯钩内外侧生长素浓度不均匀与单侧光照射有关",
+    "D. 该植物萌发过程中弯钩的形成与植物产生顶端优势的原理相同"
+   ],
+   "paperId": "mock-xhs26-bio-09",
+   "province": "全国",
+   "score": 2,
+   "source": "小红书26批 09 第4页",
+   "stem": "春天种子发出的嫩芽顶端弯钩是其成功出土的关键。研究揭示嫩芽顶端弯钩形成与生长素浓度有关（如图：初始弯钩内侧朝下、外侧朝上，破土时弯钩保持，图中深色示生长素分布集中于弯钩内侧）。下列相关叙述正确的是",
+   "subject": "生物",
+   "tags": [
+    "生长素",
+    "顶端优势",
+    "两重性"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "横轴为种群数量而非时间；迁入率迁出率也直接决定数量；a为低数量平衡点捕捞不利；b处出生率等于死亡率且数量趋于稳定，为环境容纳量K。自做答案。",
+   "answer": "B",
+   "checkpointTags": [
+    "种群的\"S\"形增长与环境容纳量",
+    "出生率、死亡率与迁入率、迁出率",
+    "K 值与 K/2 的应用"
+   ],
+   "figure": "<svg viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><polyline points=\"60,180 140,150 220,95 300,70 380,45\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"50\" y1=\"190\" x2=\"420\" y2=\"190\" stroke=\"#111\"/><line x1=\"50\" y1=\"190\" x2=\"50\" y2=\"30\" stroke=\"#111\"/><text x=\"55\" y=\"215\" font-size=\"12\">种群数量增大</text><text x=\"140\" y=\"215\" font-size=\"12\">交点a</text><text x=\"225\" y=\"215\" font-size=\"12\">出生率高于死亡率</text><text x=\"310\" y=\"215\" font-size=\"12\">交点b为K</text></svg>",
+   "figureSvg": "<svg viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><polyline points=\"60,180 140,150 220,95 300,70 380,45\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"50\" y1=\"190\" x2=\"420\" y2=\"190\" stroke=\"#111\"/><line x1=\"50\" y1=\"190\" x2=\"50\" y2=\"30\" stroke=\"#111\"/><text x=\"55\" y=\"215\" font-size=\"12\">种群数量增大</text><text x=\"140\" y=\"215\" font-size=\"12\">交点a</text><text x=\"225\" y=\"215\" font-size=\"12\">出生率高于死亡率</text><text x=\"310\" y=\"215\" font-size=\"12\">交点b为K</text></svg>",
+   "id": "mock-xhs26-bio-09-q14",
+   "no": "14",
+   "options": [
+    "A. 若横坐标表示时间，O至b时该种群数量呈“S”形增长",
+    "B. 种群数量b是该罗非鱼种群的环境容纳量",
+    "C. 直接决定该罗非鱼种群数量的是出生率和死亡率",
+    "D. 罗非鱼的种群数量为a时进行捕捞有利于持续获得较大产量"
+   ],
+   "paperId": "mock-xhs26-bio-09",
+   "province": "全国",
+   "score": 2,
+   "source": "小红书26批 09 第5页",
+   "stem": "科学家调查了某河流中罗非鱼的出生率和死亡率与种群数量之间的关系，结果如图所示：横轴为种群数量，纵轴为出生率（死亡率）；死亡率随种群数量线性上升，出生率先升后降，两曲线交于a、b两点，a与b之间出生率大于死亡率。下列说法正确的是",
+   "subject": "生物",
+   "tags": [
+    "环境容纳量",
+    "出生率与死亡率"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "性别比例主要通过影响出生率影响种群密度，对死亡率影响不相同，D错误。自做答案。",
+   "answer": "D",
+   "checkpointTags": [
+    "种群数量特征之间的关系",
+    "年龄结构和性别比例",
+    "K 值与 K/2 的应用"
+   ],
+   "figure": "<svg viewBox=\"0 0 460 180\" width=\"460\" height=\"180\"><rect x=\"15\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">①年龄结构预测方向</text><text x=\"155\" y=\"52\" font-size=\"16\">→</text><rect x=\"165\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">②出生死亡迁入迁出</text><text x=\"305\" y=\"52\" font-size=\"16\">→</text><rect x=\"315\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"382\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">种群密度</text><rect x=\"15\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">③种群数量</text><text x=\"155\" y=\"127\" font-size=\"16\">→</text><rect x=\"165\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">④性别比例</text></svg>",
+   "figureSvg": "<svg viewBox=\"0 0 460 180\" width=\"460\" height=\"180\"><rect x=\"15\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">①年龄结构预测方向</text><text x=\"155\" y=\"52\" font-size=\"16\">→</text><rect x=\"165\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">②出生死亡迁入迁出</text><text x=\"305\" y=\"52\" font-size=\"16\">→</text><rect x=\"315\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"382\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">种群密度</text><rect x=\"15\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">③种群数量</text><text x=\"155\" y=\"127\" font-size=\"16\">→</text><rect x=\"165\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">④性别比例</text></svg>",
+   "id": "mock-xhs26-bio-09-q15",
+   "no": "15",
+   "options": [
+    "A. ①为年龄结构，是指一个种群中各年龄期个体数目的比例",
+    "B. ②为出生率和死亡率、迁入率和迁出率",
+    "C. ③为种群数量，为维持鱼类资源持续发展，可将捕捞后的种群数量控制在$\\dfrac{K}{2}$",
+    "D. ④为性别比例，对出生率和死亡率的影响相同"
+   ],
+   "paperId": "mock-xhs26-bio-09",
+   "province": "全国",
+   "score": 2,
+   "source": "小红书26批 09 第5页",
+   "stem": "种群数量特征是种群最重要的特征，下图表示种群的数量特征间的关系：①预测变化方向指向种群密度，②决定种群密度大小，种群密度直接影响③，④影响数量变动指向种群密度。下列叙述中错误的是",
+   "subject": "生物",
+   "tags": [
+    "种群数量特征",
+    "年龄结构",
+    "性别比例"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "优势种被替代但不一定消失，B错误；同种植物高矮不构成垂直结构。自做答案。",
+   "answer": "B",
+   "checkpointTags": [
+    "演替的过程与实例分析",
+    "群落的垂直结构与水平结构",
+    "群落的概念与物种组成"
+   ],
+   "id": "mock-xhs26-bio-09-q18",
+   "no": "18",
+   "options": [
+    "A. 草地中高矮不同的狗尾草不能体现群落的垂直结构",
+    "B. 在群落演替的过程中，前一阶段的优势种在后一阶段被替代而消失",
+    "C. 演替过程中的植物优势种替代主要受光照影响",
+    "D. 灌丛中鸟类的平均种群密度大于次生杂木林，其丰富度无法确定是否高于次生杂木林"
+   ],
+   "paperId": "mock-xhs26-bio-09",
+   "province": "全国",
+   "score": 2,
+   "source": "小红书26批 09 第6页",
+   "stem": "某地弃耕的农田发生演替：弃耕农田→草地→灌丛→次生杂木林。各阶段鸟类资源调查：次生杂木林丰富度55种、平均种群密度11.5063只·hm$^{-2}$；灌丛丰富度未显示、密度16.3581只·hm$^{-2}$；弃耕农田丰富度4种、密度0.6857只·hm$^{-2}$；草地丰富度21种、密度3.9417只·hm$^{-2}$。下列叙述错误的是",
+   "subject": "生物",
+   "tags": [
+    "群落演替",
+    "丰富度",
+    "垂直结构"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "生态系统还含其他生物与分解者；传递效率为种群水平而非个体捕食；铅参与物质循环；食物链为小球藻至水蚤至鳊鱼至鹬、小球藻至水蚤至河蚌至鹬、小球藻至鳊鱼至鹬、小球藻至河蚌至鹬共4条。自做答案。",
+   "answer": "B",
+   "checkpointTags": [
+    "食物链与食物网",
+    "生物富集",
+    "能量传递效率的计算"
+   ],
+   "id": "mock-xhs26-bio-09-q21",
+   "no": "21",
+   "options": [
+    "A. 选取的四种生物与其所处的无机环境共同构成了湖泊生态系统",
+    "B. 根据表中生物之间的摄食关系，可组成四条食物链",
+    "C. 某鳊鱼捕食一只水蚤后，最多可获得这只水蚤同化量的20%",
+    "D. 铅沿着食物链传递的过程中会出现生物富集现象，不会参与物质循环"
+   ],
+   "paperId": "mock-xhs26-bio-09",
+   "province": "全国",
+   "score": 2,
+   "source": "小红书26批 09 第7页",
+   "stem": "铅（Pb）被生物体吸收以后，由于不被分解，会在体内沉积并沿食物链传递。研究人员从某废弃铅矿区湖泊中选取四种生物，分析其消化道中的食物残留：水蚤食小球藻，鳊鱼食水蚤、小球藻，河蚌食水蚤、小球藻，鹬食鳊鱼、河蚌。下列相关叙述正确的是",
+   "subject": "生物",
+   "tags": [
+    "食物链",
+    "生物富集"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "地下生活时间长不能推出各年龄期比例，年龄结构不能据此判定为增长型，B错误；存量大时被捕食率低，示密度增大有利生存。自做答案。",
+   "answer": "B",
+   "checkpointTags": [
+    "年龄结构和性别比例",
+    "生态系统中信息的种类",
+    "生物因素对种群数量的影响"
+   ],
+   "figure": "<svg viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><polyline points=\"60,180 140,150 220,95 300,70 380,45\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"50\" y1=\"190\" x2=\"420\" y2=\"190\" stroke=\"#111\"/><line x1=\"50\" y1=\"190\" x2=\"50\" y2=\"30\" stroke=\"#111\"/><text x=\"55\" y=\"215\" font-size=\"12\">5月上旬存量低</text><text x=\"140\" y=\"215\" font-size=\"12\">5月中下旬存量高</text><text x=\"225\" y=\"215\" font-size=\"12\">被捕食率低</text><text x=\"310\" y=\"215\" font-size=\"12\">6月存量降至近0</text></svg>",
+   "figureSvg": "<svg viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><polyline points=\"60,180 140,150 220,95 300,70 380,45\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"3\"/><line x1=\"50\" y1=\"190\" x2=\"420\" y2=\"190\" stroke=\"#111\"/><line x1=\"50\" y1=\"190\" x2=\"50\" y2=\"30\" stroke=\"#111\"/><text x=\"55\" y=\"215\" font-size=\"12\">5月上旬存量低</text><text x=\"140\" y=\"215\" font-size=\"12\">5月中下旬存量高</text><text x=\"225\" y=\"215\" font-size=\"12\">被捕食率低</text><text x=\"310\" y=\"215\" font-size=\"12\">6月存量降至近0</text></svg>",
+   "id": "mock-xhs26-bio-09-q22",
+   "no": "22",
+   "options": [
+    "A. 鸟类的捕食不能将蝉的种群密度制约在一定的水平",
+    "B. 蝉在地下生活时间比地上长，推测其年龄结构为增长型",
+    "C. 雄蝉通过鸣声吸引异性与之交配，蝉鸣声属于物理信息",
+    "D. 据图推测，种群密度增大有利于蝉的生存与繁衍"
+   ],
+   "paperId": "mock-xhs26-bio-09",
+   "province": "全国",
+   "score": 2,
+   "source": "小红书26批 09 第7页",
+   "stem": "蝉在地底下生活几年或十多年，钻出泥土后羽化成虫，交配后雄蝉很快死去，雌蝉产完卵后也会很快死去。如图是某地蝉种群存量变化和被鸟类捕食百分率的变化：5月上旬存量低而被捕食率接近100%，5月中下旬存量升至约5700（单位$10^3$ m$^{-2}$）被捕食率降至约10%至45%，6月存量降至近0而被捕食率升至约70%至100%。下列说法错误的是",
+   "subject": "生物",
+   "tags": [
+    "年龄结构",
+    "信息传递",
+    "种群密度"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "林地生态承载力远大于足迹，不能推出林地生物多样性减少，A错误；汇总足迹大于承载力为生态赤字。自做答案。",
+   "answer": "A",
+   "checkpointTags": [
+    "人口增长与生态足迹",
+    "生态环境问题的综合题分析",
+    "生物多样性的综合分析"
+   ],
+   "figure": "<svg viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><line x1=\"50\" y1=\"190\" x2=\"430\" y2=\"190\" stroke=\"#111\"/><line x1=\"50\" y1=\"190\" x2=\"50\" y2=\"25\" stroke=\"#111\"/><rect x=\"70\" y=\"130\" width=\"34\" height=\"60\" fill=\"#93c5fd\" stroke=\"#1e40af\"/><text x=\"66\" y=\"212\" font-size=\"12\">耕地承载大于足迹</text><rect x=\"128\" y=\"70\" width=\"34\" height=\"120\" fill=\"#93c5fd\" stroke=\"#1e40af\"/><text x=\"124\" y=\"212\" font-size=\"12\">林地承载远大于足迹</text><rect x=\"186\" y=\"105\" width=\"34\" height=\"85\" fill=\"#93c5fd\" stroke=\"#1e40af\"/><text x=\"182\" y=\"212\" font-size=\"12\">碳足迹大于承载</text><rect x=\"244\" y=\"40\" width=\"34\" height=\"150\" fill=\"#93c5fd\" stroke=\"#1e40af\"/><text x=\"240\" y=\"212\" font-size=\"12\">汇总足迹大于承载</text></svg>",
+   "figureSvg": "<svg viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><line x1=\"50\" y1=\"190\" x2=\"430\" y2=\"190\" stroke=\"#111\"/><line x1=\"50\" y1=\"190\" x2=\"50\" y2=\"25\" stroke=\"#111\"/><rect x=\"70\" y=\"130\" width=\"34\" height=\"60\" fill=\"#93c5fd\" stroke=\"#1e40af\"/><text x=\"66\" y=\"212\" font-size=\"12\">耕地承载大于足迹</text><rect x=\"128\" y=\"70\" width=\"34\" height=\"120\" fill=\"#93c5fd\" stroke=\"#1e40af\"/><text x=\"124\" y=\"212\" font-size=\"12\">林地承载远大于足迹</text><rect x=\"186\" y=\"105\" width=\"34\" height=\"85\" fill=\"#93c5fd\" stroke=\"#1e40af\"/><text x=\"182\" y=\"212\" font-size=\"12\">碳足迹大于承载</text><rect x=\"244\" y=\"40\" width=\"34\" height=\"150\" fill=\"#93c5fd\" stroke=\"#1e40af\"/><text x=\"240\" y=\"212\" font-size=\"12\">汇总足迹大于承载</text></svg>",
+   "id": "mock-xhs26-bio-09-q24",
+   "no": "24",
+   "options": [
+    "A. 由图可知，该地旅游景区的林地的生物多样性将减少",
+    "B. 生态足迹可以用维持现在生活方式所需的土地及水域面积来表示",
+    "C. 该地旅游景区出现生态赤字，不利于可持续发展",
+    "D. 提倡公共交通、限制燃油汽车的使用等，有利于缩小生态足迹"
+   ],
+   "paperId": "mock-xhs26-bio-09",
+   "province": "全国",
+   "score": 2,
+   "source": "小红书26批 09 第8页",
+   "stem": "研究人员对某地旅游景区进行了生态评估，结果如图所示（面积单位m$^2$，白色为生态足迹、黑色为生态承载力）：耕地足迹约2000、承载力约8000；林地足迹约8000、承载力约55000；草地足迹约2000、承载力约3000；建筑用地足迹约2000、承载力约11000；渔业用地足迹与承载力均很小；碳足迹约107000、承载力约60000；汇总足迹约127000、承载力约119000。下列叙述错误的是",
+   "subject": "生物",
+   "tags": [
+    "生态足迹",
+    "生态赤字"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "原有土壤条件保留属次生演替；斜坡不同部位为水平结构；储水固碳属间接价值；兼顾多效益遵循整体原理。自做答案。",
+   "answer": "C",
+   "checkpointTags": [
+    "生态工程的基本原理",
+    "生物多样性的价值",
+    "初生演替与次生演替"
+   ],
+   "id": "mock-xhs26-bio-09-q25",
+   "no": "25",
+   "options": [
+    "A. 没有一棵树木的南北山披上绿装，发生的是初生演替",
+    "B. 在南北山某斜坡的不同部位种植不同的树种，构成了群落的垂直结构",
+    "C. 该工程建设中兼顾生态、经济、社会等效益，遵循了整体原理",
+    "D. 生态工程增加了储水量和固碳量，体现了生物多样性的直接价值"
+   ],
+   "paperId": "mock-xhs26-bio-09",
+   "province": "全国",
+   "score": 2,
+   "source": "小红书26批 09 第8页",
+   "stem": "党的十八大以来，西藏自治区深入贯彻“绿水青山就是金山银山、冰天雪地也是金山银山”理念，持续推进拉萨南北山绿化生态工程。下列与该生态工程建设有关的叙述正确的是",
+   "subject": "生物",
+   "tags": [
+    "生态工程",
+    "整体原理",
+    "生物多样性价值"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "下丘脑渗透压感受器经神经与激素共同调节；醛固酮为类固醇激素以自由扩散出细胞。自做答案（原卷无参考答案）。",
+   "answer": "（1）神经—体液；大脑皮层。（2）增加；肾小管液渗透压偏高，不利于肾小管、集合管对水的重吸收，尿量增加。（3）抗利尿激素减少，含水通道蛋白的囊泡与肾小管上皮细胞管腔膜融合减少，膜上水通道蛋白数量减少，水的重吸收减少，尿量增多。（4）醛固酮；自由扩散。（5）肾小管和集合管对水、无机盐的重吸收（尿量）。",
+   "checkpointTags": [
+    "水和无机盐平衡的调节（抗利尿激素与醛固酮）",
+    "渗透压变化与渴觉的产生",
+    "水通道蛋白与转运蛋白",
+    "神经调节与体液调节的比较"
+   ],
+   "figure": "<svg viewBox=\"0 0 460 180\" width=\"460\" height=\"180\"><rect x=\"15\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">细胞外液渗透压升高</text><text x=\"155\" y=\"52\" font-size=\"16\">→</text><rect x=\"165\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">下丘脑</text><text x=\"305\" y=\"52\" font-size=\"16\">→</text><rect x=\"315\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"382\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">垂体释放ADH</text><rect x=\"15\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">肾小管集合管重吸收水</text><text x=\"155\" y=\"127\" font-size=\"16\">→</text><rect x=\"165\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">渗透压下降反馈</text></svg>",
+   "figureSvg": "<svg viewBox=\"0 0 460 180\" width=\"460\" height=\"180\"><rect x=\"15\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">细胞外液渗透压升高</text><text x=\"155\" y=\"52\" font-size=\"16\">→</text><rect x=\"165\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">下丘脑</text><text x=\"305\" y=\"52\" font-size=\"16\">→</text><rect x=\"315\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"382\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">垂体释放ADH</text><rect x=\"15\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">肾小管集合管重吸收水</text><text x=\"155\" y=\"127\" font-size=\"16\">→</text><rect x=\"165\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">渗透压下降反馈</text></svg>",
+   "id": "mock-xhs26-bio-09-q26",
+   "no": "26",
+   "options": [],
+   "paperId": "mock-xhs26-bio-09",
+   "province": "全国",
+   "score": 10,
+   "source": "小红书26批 09 第9页",
+   "stem": "肾小管、集合管细胞主要通过水通道蛋白从管腔中吸收水分，抗利尿激素（ADH）可促进该过程。人体水盐平衡调节的部分过程如图1：饮水不足、体内失水过多或吃的食物过咸使细胞外液渗透压升高，刺激下丘脑，经垂体释放抗利尿激素，促进肾小管、集合管重吸收水增加，细胞外液渗透压下降并反馈抑制下丘脑。回答：（1）图1所示过程调节方式为____（填“神经—体液”或“体液”）调节。“细胞外液渗透压升高”的刺激还可传递到____，使人产生渴觉，主动饮水补充水分。（2）若某原因使肾小管液的渗透压偏高，则会导致排尿量____（填“增加”或“减少”），原因是____。（3）图2为抗利尿激素调节肾小管上皮细胞对水的通透性变化示意图：原尿侧膜A含水通道蛋白，含水通道蛋白的囊泡经a过程与管腔膜融合、经b过程内吞回收，抗利尿激素与血液侧受体C结合。从水通道蛋白的角度，结合抗利尿激素的作用，分析当抗利尿激素减少时，尿量增多的原因是____。（4）盐平衡调节过程主要需要肾上腺皮质产生的____（填激素名称）参与，这种激素运出细胞的方式是____。（5）综上所述，水和无机盐的平衡，是在神经调节和激素调节的共同作用下，通过调节____实现的。",
+   "subject": "生物",
+   "tags": [
+    "水盐平衡",
+    "抗利尿激素",
+    "醛固酮"
+   ],
+   "type": "非选择题",
+   "year": 2025
+  },
+  {
+   "analysis": "细胞I为抗原呈递细胞（巨噬细胞等），细胞Ⅳ为B细胞、Ⅴ为浆细胞、Ⅵ为记忆B细胞，抗体抗原复合体由吞噬细胞清除。自做答案。",
+   "answer": "（1）摄取、处理和呈递；靶细胞的接触刺激和辅助性T细胞分泌的细胞因子。（2）④；③。（3）I；Ⅵ（记忆B细胞）。（4）特异性（非特异性和特异性均受影响，以特异性为主）。（5）①给对照组动物注射等量不含疫苗的溶剂（或生理盐水），其他条件相同。②接种浓度为$5\\times10^5$ VP的疫苗2支，间隔4周（第4组抗体水平最高）。",
+   "checkpointTags": [
+    "体液免疫的过程",
+    "细胞免疫的过程",
+    "初次免疫与二次免疫",
+    "疫苗与免疫预防"
+   ],
+   "figure": "<svg viewBox=\"0 0 460 180\" width=\"460\" height=\"180\"><rect x=\"15\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">抗原被细胞I摄取</text><text x=\"155\" y=\"52\" font-size=\"16\">→</text><rect x=\"165\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">呈递给辅助性T细胞</text><text x=\"305\" y=\"52\" font-size=\"16\">→</text><rect x=\"315\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"382\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">细胞毒性T裂解靶细胞</text><rect x=\"15\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">B细胞分化浆细胞</text><text x=\"155\" y=\"127\" font-size=\"16\">→</text><rect x=\"165\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">抗体结合抗原</text></svg>",
+   "figureSvg": "<svg viewBox=\"0 0 460 180\" width=\"460\" height=\"180\"><rect x=\"15\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">抗原被细胞I摄取</text><text x=\"155\" y=\"52\" font-size=\"16\">→</text><rect x=\"165\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">呈递给辅助性T细胞</text><text x=\"305\" y=\"52\" font-size=\"16\">→</text><rect x=\"315\" y=\"20\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"382\" y=\"51\" font-size=\"13\" text-anchor=\"middle\">细胞毒性T裂解靶细胞</text><rect x=\"15\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"82\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">B细胞分化浆细胞</text><text x=\"155\" y=\"127\" font-size=\"16\">→</text><rect x=\"165\" y=\"95\" width=\"135\" height=\"52\" rx=\"8\" fill=\"#eff6ff\" stroke=\"#2563eb\"/><text x=\"232\" y=\"126\" font-size=\"13\" text-anchor=\"middle\">抗体结合抗原</text></svg>",
+   "id": "mock-xhs26-bio-09-q27",
+   "no": "27",
+   "options": [],
+   "paperId": "mock-xhs26-bio-09",
+   "province": "全国",
+   "score": 10,
+   "source": "小红书26批 09 第9页",
+   "stem": "下图表示人体细胞受到新冠病毒攻击后发生的部分免疫应答：抗原经过程①被细胞I摄取，细胞I经过程②将抗原呈递给辅助性T细胞，辅助性T细胞分泌细胞因子；细胞毒性T细胞分化为细胞Ⅱ与细胞Ⅲ并经过程③裂解靶细胞；细胞Ⅳ在辅助性T细胞作用下分化为细胞Ⅴ与细胞Ⅵ，细胞Ⅴ分泌抗体经过程④与抗原结合形成复合体。请回答：（1）细胞I的作用是____抗原；细胞毒性T细胞的活化需要____。（2）过程①至④中，属于体液免疫的是____，属于细胞免疫的是____。（3）过程④形成的复合体需经细胞____（填写图中细胞序号）进行彻底的清除；当相同抗原再次入侵时，主要是细胞____（填写图中细胞序号）发挥强烈的二次免疫。（4）如果某人因感染其他病毒导致体内大量的巨噬细胞被破坏，从而使人的____免疫受到破坏。（5）现用若干只健康实验动物、接种物（含各种不同浓度疫苗制剂的溶液）、抗体定量检测仪器等进行实验，检测疫苗接种后动物机体产生抗体的能力。①对照组具体操作为____，一段时间后用抗体定量检测仪器检测新冠病毒抗体水平。②根据下表信息阐述接种新冠疫苗的最佳方案：组别1浓度$4\\times10^5$ VP、剂量2支、间隔2周、抗体水平84.43；组别2浓度$5\\times10^5$ VP、2支、2周、92.26；组别3浓度$4\\times10^5$ VP、2支、4周、96.56；组别4浓度$5\\times10^5$ VP、2支、4周、98.87。最佳方案为____。",
+   "subject": "生物",
+   "tags": [
+    "体液免疫",
+    "细胞免疫",
+    "疫苗"
+   ],
+   "type": "非选择题",
+   "year": 2025
+  },
+  {
+   "analysis": "ACC在低IAA浓度时几乎为零、高浓度时增多，a成立；一定范围内浓度升高促进增强，b成立；同浓度GA$_3$伸长量大于IAA，e成立；无联合处理数据d不能推出，GA$_3$峰值在50附近c不准确。稀释后伸长增大示原浓度高于最适浓度。自做答案。",
+   "answer": "（1）顶端优势；两重性；极性运输。（2）正反馈。（3）①切段内源激素（自身产生的激素）。②a、b、e。③IAA与GA$_3$混合（联合）溶液（设置不同浓度组合）。④大于；高。",
+   "checkpointTags": [
+    "顶端优势",
+    "生长素的生理作用与两重性",
+    "植物激素之间的相互作用",
+    "脱落酸与乙烯"
+   ],
+   "figure": "<svg viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><line x1=\"50\" y1=\"190\" x2=\"430\" y2=\"190\" stroke=\"#111\"/><line x1=\"50\" y1=\"190\" x2=\"50\" y2=\"25\" stroke=\"#111\"/><rect x=\"70\" y=\"130\" width=\"34\" height=\"60\" fill=\"#93c5fd\" stroke=\"#1e40af\"/><text x=\"66\" y=\"212\" font-size=\"12\">浓度0</text><rect x=\"128\" y=\"70\" width=\"34\" height=\"120\" fill=\"#93c5fd\" stroke=\"#1e40af\"/><text x=\"124\" y=\"212\" font-size=\"12\">浓度2</text><rect x=\"186\" y=\"105\" width=\"34\" height=\"85\" fill=\"#93c5fd\" stroke=\"#1e40af\"/><text x=\"182\" y=\"212\" font-size=\"12\">浓度10</text><rect x=\"244\" y=\"40\" width=\"34\" height=\"150\" fill=\"#93c5fd\" stroke=\"#1e40af\"/><text x=\"240\" y=\"212\" font-size=\"12\">浓度50</text><rect x=\"302\" y=\"120\" width=\"34\" height=\"70\" fill=\"#93c5fd\" stroke=\"#1e40af\"/><text x=\"298\" y=\"212\" font-size=\"12\">浓度250</text></svg>",
+   "figureSvg": "<svg viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><line x1=\"50\" y1=\"190\" x2=\"430\" y2=\"190\" stroke=\"#111\"/><line x1=\"50\" y1=\"190\" x2=\"50\" y2=\"25\" stroke=\"#111\"/><rect x=\"70\" y=\"130\" width=\"34\" height=\"60\" fill=\"#93c5fd\" stroke=\"#1e40af\"/><text x=\"66\" y=\"212\" font-size=\"12\">浓度0</text><rect x=\"128\" y=\"70\" width=\"34\" height=\"120\" fill=\"#93c5fd\" stroke=\"#1e40af\"/><text x=\"124\" y=\"212\" font-size=\"12\">浓度2</text><rect x=\"186\" y=\"105\" width=\"34\" height=\"85\" fill=\"#93c5fd\" stroke=\"#1e40af\"/><text x=\"182\" y=\"212\" font-size=\"12\">浓度10</text><rect x=\"244\" y=\"40\" width=\"34\" height=\"150\" fill=\"#93c5fd\" stroke=\"#1e40af\"/><text x=\"240\" y=\"212\" font-size=\"12\">浓度50</text><rect x=\"302\" y=\"120\" width=\"34\" height=\"70\" fill=\"#93c5fd\" stroke=\"#1e40af\"/><text x=\"298\" y=\"212\" font-size=\"12\">浓度250</text></svg>",
+   "id": "mock-xhs26-bio-09-q28",
+   "no": "28",
+   "options": [],
+   "paperId": "mock-xhs26-bio-09",
+   "province": "全国",
+   "score": 10,
+   "source": "小红书26批 09 第10页",
+   "stem": "棉花在生长发育和适应环境变化的过程中，各种植物激素相互协调共同调节。回答：（1）棉花种植过程中要适时摘去主茎顶端（摘心），该操作是为了解除____，这体现了生长素作用具有____。棉花胚芽鞘、芽、幼叶和幼根中生长素的运输只能从形态学上端运输到形态学下端，称为____。（2）研究发现，乙烯的积累可以刺激更多的乙烯产生，此类调节机制属于____调节。（3）研究生长素（IAA）和赤霉素（GA$_3$）对茎切段伸长的影响及IAA对茎切段中乙烯（ACC）产量的影响：切取棉花茎顶端2.5 cm长的切段若干，置于培养液中培养一周后进行实验，结果如图：IAA或GA$_3$浓度为0、2、10、50、250 $\\mathrm{\\mu mol\\cdot L^{-1}}$时，IAA处理茎切段伸长量约0.29、0.39、0.48、0.53、0.61 cm，GA$_3$处理约0.29、0.45、0.51、0.78、0.67 cm，IAA处理后ACC产量约0、0、0.01、0.10、0.21（相对单位）。①将棉花茎尖切段置于培养液中培养一周的目的是排除____对实验结果的影响。②根据该实验结果可推得____。a.当生长素的浓度增高到一定值后，才会促进乙烯的产生 b.在一定浓度范围内，IAA和GA$_3$浓度越高促进作用越强 c.GA$_3$促进茎切段伸长的最适浓度在50至250 $\\mathrm{\\mu mol\\cdot L^{-1}}$之间 d.IAA与GA$_3$联合处理对茎切段伸长的促进效果更好 e.相同浓度GA$_3$促进效应比IAA大。③若想进一步研究IAA和GA$_3$之间相互作用的关系，则应该用____处理茎切段作为实验组。④若有两组实验用不同浓度的GA$_3$处理后茎切段伸长量均为0.5 cm，欲判断两组GA$_3$浓度大小，可将一组GA$_3$溶液略微稀释并用它处理茎切段，观察伸长量。若伸长量____（填“大于”或“小于”）0.5 cm，则该组浓度较____（填“高”或“低”）。",
+   "subject": "生物",
+   "tags": [
+    "顶端优势",
+    "植物激素相互作用",
+    "正反馈"
+   ],
+   "type": "非选择题",
+   "year": 2025
+  }
+ ]
+}

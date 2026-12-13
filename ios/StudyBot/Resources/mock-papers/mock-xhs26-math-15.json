@@ -1,0 +1,487 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs26-math-15",
+  "province": "福建省福州市",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$z=\\dfrac{2-\\mathrm{i}}{1-\\mathrm{i}}=\\dfrac{(2-\\mathrm{i})(1+\\mathrm{i})}{2}=\\dfrac{3+\\mathrm{i}}{2}$，故 $\\overline{z}=\\dfrac{3-\\mathrm{i}}{2}$，虚部为 $-\\dfrac{1}{2}$。虚部是实数，排除 C、D。",
+   "answer": "A",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "共轭复数及其性质",
+    "复数的代数形式与分类"
+   ],
+   "id": "mock-xhs26-math-15-q01",
+   "no": "1",
+   "options": [
+    "A. $-\\dfrac{1}{2}$",
+    "B. $\\dfrac{1}{2}$",
+    "C. $-\\dfrac{1}{2}\\mathrm{i}$",
+    "D. $\\dfrac{1}{2}\\mathrm{i}$"
+   ],
+   "paperId": "mock-xhs26-math-15",
+   "province": "福建省福州市",
+   "score": 5,
+   "source": "小红书26批 15",
+   "stem": "若复数 $z$ 满足 $z(1-\\mathrm{i})=2-\\mathrm{i}$，则 $\\overline{z}$ 的虚部是（　）",
+   "subject": "数学",
+   "tags": [
+    "复数除法",
+    "共轭复数",
+    "虚部"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "共线即坐标成比例：$(-1)\\cdot(-9)-m\\cdot m=0$，得 $m^{2}=9$，$m=3$ 或 $m=-3$。故由 $m=-3$ 可推出共线，反之不然，为必要不充分条件。",
+   "answer": "B",
+   "checkpointTags": [
+    "向量共线的坐标表示",
+    "充分条件、必要条件与充要条件的概念",
+    "充要关系的判断方法（定义法、集合法、等价转化）"
+   ],
+   "id": "mock-xhs26-math-15-q02",
+   "no": "2",
+   "options": [
+    "A. 充分不必要",
+    "B. 必要不充分",
+    "C. 充要",
+    "D. 既不充分也不必要"
+   ],
+   "paperId": "mock-xhs26-math-15",
+   "province": "福建省福州市",
+   "score": 5,
+   "source": "小红书26批 15",
+   "stem": "“向量 $\\vec{a}=(-1,m)$ 与 $\\vec{b}=(m,-9)$ 共线”是“$m=-3$”的（　）条件",
+   "subject": "数学",
+   "tags": [
+    "向量共线坐标",
+    "充分必要条件"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$x^{2}-3x-4\\le0$ 得 $-1\\le x\\le4$，故 $A\\cap B=\\{-1,2,4\\}$，共 3 个元素，子集个数为 $2^{3}=8$。",
+   "answer": "D",
+   "checkpointTags": [
+    "并集与交集",
+    "子集个数与真子集个数公式",
+    "一元二次不等式的标准解法"
+   ],
+   "id": "mock-xhs26-math-15-q03",
+   "no": "3",
+   "options": [
+    "A. 2",
+    "B. 3",
+    "C. 4",
+    "D. 8"
+   ],
+   "paperId": "mock-xhs26-math-15",
+   "province": "福建省福州市",
+   "score": 5,
+   "source": "小红书26批 15",
+   "stem": "已知集合 $A=\\{-2,-1,2,4\\}$，$B=\\{x\\in\\mathbf{Z}\\mid x^{2}-3x-4\\le 0\\}$，则 $A\\cap B$ 的子集的个数为（　）",
+   "subject": "数学",
+   "tags": [
+    "集合交集",
+    "子集个数"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由单位圆定义 $\\cos\\alpha=\\dfrac{1}{2}$，$\\sin\\alpha=\\dfrac{\\sqrt{3}}{2}$。$\\sin\\left(\\dfrac{\\pi}{3}+\\alpha\\right)=\\sin\\dfrac{\\pi}{3}\\cos\\alpha+\\cos\\dfrac{\\pi}{3}\\sin\\alpha=\\dfrac{\\sqrt{3}}{2}\\cdot\\dfrac{1}{2}+\\dfrac{1}{2}\\cdot\\dfrac{\\sqrt{3}}{2}=\\dfrac{\\sqrt{3}}{2}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "三角函数的定义（单位圆与终边上点）",
+    "两角和与差的正弦、余弦、正切公式"
+   ],
+   "id": "mock-xhs26-math-15-q04",
+   "no": "4",
+   "options": [
+    "A. $1$",
+    "B. $\\dfrac{\\sqrt{3}}{2}$",
+    "C. $\\dfrac{1}{2}$",
+    "D. $0$"
+   ],
+   "paperId": "mock-xhs26-math-15",
+   "province": "福建省福州市",
+   "score": 5,
+   "source": "小红书26批 15",
+   "stem": "在平面直角坐标系 $xOy$ 中，角 $\\alpha$ 的始边与 $x$ 轴的非负半轴重合，终边与单位圆交于点 $\\left(\\dfrac{1}{2},\\dfrac{\\sqrt{3}}{2}\\right)$，则 $\\sin\\left(\\dfrac{\\pi}{3}+\\alpha\\right)=$（　）",
+   "subject": "数学",
+   "tags": [
+    "单位圆定义",
+    "两角和正弦"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$a=\\cos(1502^{\\circ}-1440^{\\circ})=\\cos62^{\\circ}<\\cos60^{\\circ}=\\dfrac{1}{2}$；$c=\\log_{3}2$ 满足 $\\dfrac{1}{2}=\\log_{3}\\sqrt{3}<c<\\log_{3}3=1$；$b=\\left(\\dfrac{2026}{2025}\\right)^{\\frac{1}{3}}>1$。故 $a<c<b$。",
+   "answer": "C",
+   "checkpointTags": [
+    "用诱导公式化简求值",
+    "对数型函数比较大小",
+    "指数型函数比较大小"
+   ],
+   "id": "mock-xhs26-math-15-q05",
+   "no": "5",
+   "options": [
+    "A. $c<b<a$",
+    "B. $c<a<b$",
+    "C. $a<c<b$",
+    "D. $a<b<c$"
+   ],
+   "paperId": "mock-xhs26-math-15",
+   "province": "福建省福州市",
+   "score": 5,
+   "source": "小红书26批 15",
+   "stem": "已知 $a=\\cos1502^{\\circ}$，$b=\\left(\\dfrac{2025}{2026}\\right)^{-\\frac{1}{3}}$，$c=\\log_{3}2$，则（　）",
+   "subject": "数学",
+   "tags": [
+    "诱导公式",
+    "对数比较",
+    "指数比较"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "以 $A$ 为原点、$AB$ 为 $x$ 轴建系，设 $B(a,0)$、$D(b,c)$、$C(a+b,c)$、$E(x,y)$。由向量方程的纵坐标分量得 $-y-2y+3(c-y)+4(c-y)=0$，即 $7c-10y=0$，$y=\\dfrac{7c}{10}$。两三角形同底 $AB$，高之比为 $\\dfrac{|y|}{|c|}=\\dfrac{7}{10}$，故面积比为 $\\dfrac{7}{10}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "向量的坐标表示与坐标运算",
+    "用坐标法解决平面几何问题",
+    "平面向量综合问题（几何图形中的向量表示与最值）"
+   ],
+   "id": "mock-xhs26-math-15-q06",
+   "no": "6",
+   "options": [
+    "A. $\\dfrac{1}{2}$",
+    "B. $\\dfrac{2}{5}$",
+    "C. $\\dfrac{2}{3}$",
+    "D. $\\dfrac{7}{10}$"
+   ],
+   "paperId": "mock-xhs26-math-15",
+   "province": "福建省福州市",
+   "score": 5,
+   "source": "小红书26批 15",
+   "stem": "在平行四边形 $ABCD$ 内存在一点 $E$，满足 $\\overrightarrow{EA}+2\\overrightarrow{EB}+3\\overrightarrow{EC}+4\\overrightarrow{ED}=\\vec{0}$，若 $\\triangle ABE$ 和 $\\triangle ABC$ 的面积分别为 $S_{1}$、$S_{2}$，则 $\\dfrac{S_{1}}{S_{2}}$ 的值为（　）",
+   "subject": "数学",
+   "tags": [
+    "向量坐标运算",
+    "面积比"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$f(x+1)$ 为偶函数得 $f(1-x)=f(1+x)$，结合奇函数得 $f(x+2)=-f(x)$，故周期为 $4$。$10<\\log_{2}2026<11$，$f(\\log_{2}2026)=f(\\log_{2}2026-12)=-f(12-\\log_{2}2026)=-f(\\log_{2}2026-10)$。因 $0<\\log_{2}2026-10<1$，得 $-\\left(2^{\\log_{2}2026-10}-1\\right)=-\\dfrac{2026}{1024}+1=-\\dfrac{501}{512}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "奇偶性的概念与图像特征",
+    "函数的对称性（轴对称与中心对称）",
+    "对数的运算性质"
+   ],
+   "id": "mock-xhs26-math-15-q07",
+   "no": "7",
+   "options": [
+    "A. $-\\dfrac{501}{512}$",
+    "B. $-2025$",
+    "C. $\\dfrac{501}{512}$",
+    "D. $2025$"
+   ],
+   "paperId": "mock-xhs26-math-15",
+   "province": "福建省福州市",
+   "score": 5,
+   "source": "小红书26批 15",
+   "stem": "已知函数 $f(x)$ 为奇函数，且 $f(x+1)$ 为偶函数，当 $0\\le x\\le1$ 时，有 $f(x)=2^{x}-1$，则 $f(\\log_{2}2026)=$（　）",
+   "subject": "数学",
+   "tags": [
+    "奇偶性",
+    "周期性",
+    "对数运算"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "定义域由 $3x-x^{2}\\ge0$ 得 $[0,3]$。零点即 $y=\\dfrac{3}{2}\\sin\\pi x$ 与半圆 $y=\\sqrt{3x-x^{2}}$（圆心 $\\left(\\dfrac{3}{2},0\\right)$、半径 $\\dfrac{3}{2}$ 的上半圆）交点的横坐标。两图象都关于直线 $x=\\dfrac{3}{2}$ 对称，在 $[0,3]$ 上有 6 个交点且两两关于该直线对称，每对横坐标和为 $3$，总和为 $3\\cdot3=9$。",
+   "answer": "C",
+   "checkpointTags": [
+    "函数零点的概念",
+    "图像交点与方程根的个数",
+    "函数的对称性（轴对称与中心对称）"
+   ],
+   "id": "mock-xhs26-math-15-q08",
+   "no": "8",
+   "options": [
+    "A. 3",
+    "B. 5",
+    "C. 9",
+    "D. 12"
+   ],
+   "paperId": "mock-xhs26-math-15",
+   "province": "福建省福州市",
+   "score": 5,
+   "source": "小红书26批 15",
+   "stem": "函数 $f(x)=\\dfrac{3}{2}\\sin\\pi x-\\sqrt{3x-x^{2}}$ 所有零点的和等于（　）",
+   "subject": "数学",
+   "tags": [
+    "函数零点",
+    "图象对称",
+    "半圆"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由图 $A=3$；最低点与相邻上升零点横坐标差 $\\dfrac{\\pi}{6}-\\left(-\\dfrac{\\pi}{12}\\right)=\\dfrac{\\pi}{4}$ 为四分之一周期，故周期 $\\pi$，$\\omega=2$；代入零点得 $\\varphi=-\\dfrac{\\pi}{3}$，A 正确。$f\\left(\\dfrac{11\\pi}{12}\\right)=3\\sin\\dfrac{3\\pi}{2}=-3$ 为最小值，B 正确。左移 $\\dfrac{5\\pi}{12}$ 得 $3\\sin\\left(2x+\\dfrac{\\pi}{2}\\right)=3\\cos2x$，C 错误。正零点依次为 $\\dfrac{\\pi}{6},\\dfrac{2\\pi}{3},\\dfrac{7\\pi}{6},\\dfrac{5\\pi}{3},\\cdots$，恰有 3 个需 $\\dfrac{7\\pi}{6}<m\\le\\dfrac{5\\pi}{3}$，D 正确。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "由图像求解析式",
+    "y=Asin(ωx+φ) 中 A、ω、φ 的物理与图像意义",
+    "三角函数的图像变换（平移与伸缩的两种路径）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"30\" y1=\"130\" x2=\"340\" y2=\"130\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"150\" y1=\"20\" x2=\"150\" y2=\"225\" stroke=\"black\" stroke-width=\"1.6\"/><path d=\"M55 215 Q105 235 125 130 Q145 35 215 35 Q285 35 320 120\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"125\" y1=\"130\" x2=\"125\" y2=\"205\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"42\" x2=\"215\" y2=\"42\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"125\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">-π/12</text><text x=\"185\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">π/6</text><text x=\"140\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">3</text><text x=\"140\" y=\"215\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">-3</text><text x=\"160\" y=\"145\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">O</text><text x=\"335\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">x</text><text x=\"160\" y=\"25\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">y</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"30\" y1=\"130\" x2=\"340\" y2=\"130\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"150\" y1=\"20\" x2=\"150\" y2=\"225\" stroke=\"black\" stroke-width=\"1.6\"/><path d=\"M55 215 Q105 235 125 130 Q145 35 215 35 Q285 35 320 120\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"125\" y1=\"130\" x2=\"125\" y2=\"205\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"42\" x2=\"215\" y2=\"42\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"125\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">-π/12</text><text x=\"185\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">π/6</text><text x=\"140\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">3</text><text x=\"140\" y=\"215\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">-3</text><text x=\"160\" y=\"145\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">O</text><text x=\"335\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">x</text><text x=\"160\" y=\"25\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">y</text></svg>",
+   "id": "mock-xhs26-math-15-q09",
+   "no": "9",
+   "options": [
+    "A. $f(x)=3\\sin\\left(2x-\\dfrac{\\pi}{3}\\right)$",
+    "B. $x=\\dfrac{11\\pi}{12}$ 是 $f(x)$ 的一条对称轴",
+    "C. 将函数 $f(x)$ 的图象向左平移 $\\dfrac{5\\pi}{12}$ 个单位长度后，得到函数 $y=-3\\cos2x$ 的图象",
+    "D. 若函数 $f(x)$ 在 $(0,m)$ 上恰有 3 个零点，则实数 $m$ 的取值范围是 $\\left(\\dfrac{7\\pi}{6},\\dfrac{5\\pi}{3}\\right]$"
+   ],
+   "paperId": "mock-xhs26-math-15",
+   "province": "福建省福州市",
+   "score": 6,
+   "source": "小红书26批 15",
+   "stem": "已知函数 $f(x)=A\\sin(\\omega x+\\varphi)\\left(A>0,\\omega>0,|\\varphi|<\\dfrac{\\pi}{2}\\right)$ 的部分图象如图所示（最高点纵坐标为 $3$，最低点为 $\\left(-\\dfrac{\\pi}{12},-3\\right)$，图象与 $x$ 轴交于 $\\left(\\dfrac{\\pi}{6},0\\right)$ 且在该点附近递增），则下列结论正确的有（　）",
+   "subject": "数学",
+   "tags": [
+    "三角函数图象",
+    "对称轴",
+    "零点个数"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A：$2=a+2b\\ge2\\sqrt{2ab}$ 得 $ab\\le\\dfrac{1}{2}$，$a=1,b=\\dfrac{1}{2}$ 时取等。B：$(a+4b)+(2a+2b)=3(a+2b)=6$，由 $\\dfrac{1}{x}+\\dfrac{1}{y}\\ge\\dfrac{4}{x+y}$ 得原式 $\\ge\\dfrac{4}{6}=\\dfrac{2}{3}$，$a=1,b=\\dfrac{1}{2}$ 时取等。C：$\\left(\\sqrt{a}+\\sqrt{2b}\\right)^{2}=2+2\\sqrt{2ab}\\le4$，$2$ 是最大值而非最小值。D：$a=2-2b$ 代入得 $a^{2}+2b^{2}=6\\left(b-\\dfrac{2}{3}\\right)^{2}+\\dfrac{4}{3}\\ge\\dfrac{4}{3}$，最小值为 $\\dfrac{4}{3}$。故选 AB。",
+   "answer": "AB",
+   "checkpointTags": [
+    "基本不等式及其几何解释",
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "基本不等式求最值的综合应用"
+   ],
+   "id": "mock-xhs26-math-15-q10",
+   "no": "10",
+   "options": [
+    "A. $ab$ 的最大值为 $\\dfrac{1}{2}$",
+    "B. $\\dfrac{1}{a+4b}+\\dfrac{1}{2a+2b}$ 的最小值为 $\\dfrac{2}{3}$",
+    "C. $\\sqrt{a}+\\sqrt{2b}$ 的最小值为 $2$",
+    "D. $a^{2}+2b^{2}$ 的最小值为 $\\dfrac{2}{3}$"
+   ],
+   "paperId": "mock-xhs26-math-15",
+   "province": "福建省福州市",
+   "score": 6,
+   "source": "小红书26批 15",
+   "stem": "若正实数 $a$，$b$ 满足 $a+2b=2$，则（　）",
+   "subject": "数学",
+   "tags": [
+    "基本不等式",
+    "最值"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "左半图象关于原点对称的图象为 $g(x)=mx^{2}-mx\\ (x\\ge0)$，隐对称点对数等于 $g(x)$ 与 $\\ln x\\ (x>0)$ 交点个数，即方程 $m(x-1)=\\dfrac{\\ln x}{x}$ 的正根个数。令 $h(x)=\\dfrac{\\ln x}{x}$，$h^{\\prime}(x)=\\dfrac{1-\\ln x}{x^{2}}$，$h$ 在 $(0,\\mathrm{e})$ 递增、$(\\mathrm{e},+\\infty)$ 递减，且在 $x=1$ 处切线为 $y=x-1$。直线 $y=m(x-1)$ 与 $h$ 图象有 2 个交点当且仅当 $0<m<1$ 或 $m>1$。故 $m=\\dfrac{1}{2},\\dfrac{4}{3},2$ 均可，$m=1$ 不可，选 ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "图像交点与方程根的个数",
+    "利用导数研究函数的零点与方程的根",
+    "函数的对称性（轴对称与中心对称）"
+   ],
+   "id": "mock-xhs26-math-15-q11",
+   "no": "11",
+   "options": [
+    "A. $\\dfrac{1}{2}$",
+    "B. $1$",
+    "C. $\\dfrac{4}{3}$",
+    "D. $2$"
+   ],
+   "paperId": "mock-xhs26-math-15",
+   "province": "福建省福州市",
+   "score": 6,
+   "source": "小红书26批 15",
+   "stem": "对于函数 $y=f(x)$，若存在非零实数 $x_{0}$，使得 $f(x_{0})=-f(-x_{0})$，则称点 $(x_{0},f(x_{0}))$ 与点 $(-x_{0},f(-x_{0}))$ 是函数的一对“隐对称点”。若 $m>0$ 时，函数 $f(x)=\\begin{cases}\\ln x,&x>0\\\\-mx^{2}-mx,&x\\le0\\end{cases}$ 的图象上恰有 2 对“隐对称点”，则实数 $m$ 的取值可能为（　）",
+   "subject": "数学",
+   "tags": [
+    "函数零点",
+    "导数研究图象交点",
+    "中心对称"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "两边平方：$|\\vec{a}|^{2}+4\\vec{a}\\cdot\\vec{b}+4|\\vec{b}|^{2}=|\\vec{a}|^{2}-2\\vec{a}\\cdot\\vec{b}+|\\vec{b}|^{2}$，由 $|\\vec{a}|=|\\vec{b}|=1$ 得 $6\\vec{a}\\cdot\\vec{b}=-3$，$\\vec{a}\\cdot\\vec{b}=-\\dfrac{1}{2}$，故夹角余弦为 $-\\dfrac{1}{2}$，夹角为 $\\dfrac{2\\pi}{3}$。",
+   "answer": "$\\dfrac{2\\pi}{3}$",
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "数量积的运算律与夹角、模的计算"
+   ],
+   "id": "mock-xhs26-math-15-q12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs26-math-15",
+   "province": "福建省福州市",
+   "score": 5,
+   "source": "小红书26批 15",
+   "stem": "已知两单位向量 $\\vec{a}$，$\\vec{b}$ 满足 $|\\vec{a}+2\\vec{b}|=|\\vec{a}-\\vec{b}|$，则 $\\vec{a}$，$\\vec{b}$ 的夹角为______。",
+   "subject": "数学",
+   "tags": [
+    "数量积",
+    "向量夹角"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "设塔高 $OP=h$。由仰角得 $OA=OC=h$，$OB=\\dfrac{h}{\\sqrt{3}}$。在水平面内以 $A$ 为原点、$AC$ 为横轴，$A(0,0)$、$B(40,0)$、$C(100,0)$，设 $O(u,v)$，由 $OA=OC$ 得 $u=50$。于是 $h^{2}=50^{2}+v^{2}$，$OB^{2}=10^{2}+v^{2}=\\dfrac{h^{2}}{3}$，两式相减得 $\\dfrac{2h^{2}}{3}=2400$，$h=60$。",
+   "answer": "60",
+   "checkpointTags": [
+    "测量问题（距离、高度、角度建模）",
+    "用坐标法解决平面几何问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"70\" y1=\"210\" x2=\"70\" y2=\"35\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"210\" x2=\"300\" y2=\"180\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"35\" x2=\"300\" y2=\"180\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"35\" x2=\"120\" y2=\"225\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"35\" x2=\"175\" y2=\"205\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"210\" x2=\"120\" y2=\"225\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"225\" x2=\"175\" y2=\"205\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"205\" x2=\"300\" y2=\"180\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"210\" x2=\"175\" y2=\"205\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"60\" y=\"30\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">P</text><text x=\"55\" y=\"215\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">O</text><text x=\"120\" y=\"242\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">A</text><text x=\"180\" y=\"222\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">B</text><text x=\"310\" y=\"185\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">C</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"70\" y1=\"210\" x2=\"70\" y2=\"35\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"210\" x2=\"300\" y2=\"180\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"35\" x2=\"300\" y2=\"180\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"35\" x2=\"120\" y2=\"225\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"35\" x2=\"175\" y2=\"205\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"210\" x2=\"120\" y2=\"225\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"225\" x2=\"175\" y2=\"205\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"175\" y1=\"205\" x2=\"300\" y2=\"180\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"210\" x2=\"175\" y2=\"205\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><text x=\"60\" y=\"30\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">P</text><text x=\"55\" y=\"215\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">O</text><text x=\"120\" y=\"242\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">A</text><text x=\"180\" y=\"222\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">B</text><text x=\"310\" y=\"185\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">C</text></svg>",
+   "id": "mock-xhs26-math-15-q13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs26-math-15",
+   "province": "福建省福州市",
+   "score": 5,
+   "source": "小红书26批 15",
+   "stem": "某湿地公园正在修建一个云星塔，其主体工程现已完成，由于还没有完全完工，周围由一圈铁皮围栏围着，塔与道路之间的距离无法直接测得，有同学选取了与塔底 $O$ 同一水平面内共线的三个点 $A$，$B$，$C$（$B$ 在 $A$、$C$ 之间），且在点 $A$，$B$，$C$ 处测得塔顶端 $P$ 的仰角分别为 $45^{\\circ}$，$60^{\\circ}$，$45^{\\circ}$，同时测得 $AB=40\\,\\mathrm{m}$，$BC=60\\,\\mathrm{m}$（如图），则塔的高度为______ $\\mathrm{m}$。",
+   "subject": "数学",
+   "tags": [
+    "仰角测量",
+    "坐标法"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "$S_{1}=\\{x\\mid x^{2}+(x^{2}+a)^{2}\\le1\\}$ 关于原点对称。若 $0\\notin S_{1}$，则 $S_{1}$ 或为空集或为关于原点对称的两段，不合题意，故须 $a^{2}\\le1$。当 $-1\\le a<1$ 时，令 $t=x^{2}$，不等式 $t^{2}+(2a+1)t+a^{2}-1\\le0$ 的解为 $0\\le t\\le t_{2}$（$t_{2}>0$），故 $S_{1}=[-\\sqrt{t_{2}},\\sqrt{t_{2}}]$ 为一段闭区间；当 $a=1$ 时 $S_{1}=\\{0\\}$ 只是一个点，不是区间段；当 $|a|>1$ 时 $0\\notin S_{1}$。故 $a\\in[-1,1)$。",
+   "answer": "$[-1,1)$",
+   "checkpointTags": [
+    "集合的新定义问题",
+    "一元二次不等式的标准解法",
+    "三个“二次”之间的关系"
+   ],
+   "id": "mock-xhs26-math-15-q14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs26-math-15",
+   "province": "福建省福州市",
+   "score": 5,
+   "source": "小红书26批 15",
+   "stem": "设定义域为 $\\mathbf{R}$ 的函数 $y=f(x)$，对于 $r>0$，定义 $S_{r}=\\{x\\mid x^{2}+f^{2}(x)\\le r^{2}\\}$。若 $f(x)=x^{2}+a$，$S_{1}$ 是一段闭区间，则 $a$ 的取值范围是______。（自做，无参考答案页）",
+   "subject": "数学",
+   "tags": [
+    "集合新定义",
+    "二次不等式"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$AB$ 为外接圆直径，故 $BC\\perp AC$。$AC=2$、$BC=4$ 得 $AB=\\sqrt{2^{2}+4^{2}}=2\\sqrt{5}$，$PB=2\\sqrt{5}$。又 $PC=2$，$PB^{2}=PC^{2}+BC^{2}$，故 $PC\\perp BC$。由 $BC\\perp AC$、$BC\\perp PC$ 且 $AC\\cap PC=C$ 得 $BC\\perp$ 平面 $PAC$；$BC\\subset$ 平面 $ABC$，故平面 $PAC\\perp$ 平面 $ABC$。（2）以 $C$ 为原点、$CA$、$CB$ 所在直线为 $x$、$y$ 轴、过 $C$ 垂直于平面 $ABC$ 的直线为 $z$ 轴建系。由平面 $PAC\\perp$ 平面 $ABC$ 及等边三角形 $PAC$ 边长 $2$，得 $A(2,0,0)$、$B(0,4,0)$、$P(1,0,\\sqrt{3})$、$E\\left(\\dfrac{1}{2},0,\\dfrac{\\sqrt{3}}{2}\\right)$、$F\\left(\\dfrac{1}{2},2,\\dfrac{\\sqrt{3}}{2}\\right)$。$\\overrightarrow{AE}=\\left(-\\dfrac{3}{2},0,\\dfrac{\\sqrt{3}}{2}\\right)$，$\\overrightarrow{EF}=(0,2,0)$，$\\overrightarrow{AB}=(-2,4,0)$。设平面 $AEF$ 法向量 $\\vec{m}=(x,y,z)$，由 $\\vec{m}\\cdot\\overrightarrow{AE}=0$、$\\vec{m}\\cdot\\overrightarrow{EF}=0$ 得 $-\\dfrac{3x}{2}+\\dfrac{\\sqrt{3}z}{2}=0$、$y=0$，取 $\\vec{m}=(1,0,\\sqrt{3})$。设所成角为 $\\theta$，$\\sin\\theta=\\dfrac{|\\overrightarrow{AB}\\cdot\\vec{m}|}{|\\overrightarrow{AB}|\\cdot|\\vec{m}|}=\\dfrac{2}{2\\sqrt{5}\\cdot2}=\\dfrac{\\sqrt{5}}{10}$。",
+   "answer": "（1）证明见解析；（2）$\\dfrac{\\sqrt{5}}{10}$",
+   "checkpointTags": [
+    "平面与平面垂直的判定与性质",
+    "直线与平面所成的角",
+    "法向量的求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"90\" y1=\"205\" x2=\"300\" y2=\"205\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"205\" x2=\"185\" y2=\"35\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"300\" y1=\"205\" x2=\"185\" y2=\"35\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"205\" x2=\"205\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"300\" y1=\"205\" x2=\"205\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"185\" y1=\"35\" x2=\"205\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"205\" x2=\"245\" y2=\"120\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"150\" y1=\"105\" x2=\"245\" y2=\"120\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"105\" x2=\"205\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><path d=\"M90 205 Q195 245 300 205\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"185\" y=\"28\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">P</text><text x=\"80\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">A</text><text x=\"312\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">B</text><text x=\"215\" y=\"165\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">C</text><text x=\"140\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">E</text><text x=\"255\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">F</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"90\" y1=\"205\" x2=\"300\" y2=\"205\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"205\" x2=\"185\" y2=\"35\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"300\" y1=\"205\" x2=\"185\" y2=\"35\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"205\" x2=\"205\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"300\" y1=\"205\" x2=\"205\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"185\" y1=\"35\" x2=\"205\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"205\" x2=\"245\" y2=\"120\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"150\" y1=\"105\" x2=\"245\" y2=\"120\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"105\" x2=\"205\" y2=\"150\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><path d=\"M90 205 Q195 245 300 205\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"185\" y=\"28\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">P</text><text x=\"80\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">A</text><text x=\"312\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">B</text><text x=\"215\" y=\"165\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">C</text><text x=\"140\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">E</text><text x=\"255\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\">F</text></svg>",
+   "id": "mock-xhs26-math-15-q16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs26-math-15",
+   "province": "福建省福州市",
+   "score": 15,
+   "source": "小红书26批 15",
+   "stem": "如图，在三棱锥 $P-ABC$ 中，$AB$ 是 $\\triangle ABC$ 外接圆的直径，$\\triangle PAC$ 是边长为 $2$ 的等边三角形，$E$，$F$ 分别是 $PC$，$PB$ 的中点，$PB=AB$，$BC=4$。（1）求证：平面 $PAC\\perp$ 平面 $ABC$；（2）求直线 $AB$ 与平面 $AEF$ 所成角的正弦值。",
+   "subject": "数学",
+   "tags": [
+    "面面垂直",
+    "线面角",
+    "空间向量"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$\\cos3\\theta=\\cos(2\\theta+\\theta)=\\cos2\\theta\\cos\\theta-\\sin2\\theta\\sin\\theta=(2\\cos^{2}\\theta-1)\\cos\\theta-2\\sin^{2}\\theta\\cos\\theta=4\\cos^{3}\\theta-3\\cos\\theta$，故 $P_{3}(t)=4t^{3}-3t$，$a=4$，$b=0$，$c=-3$，$d=0$。（2）设 $s=\\sin18^{\\circ}$。$\\sin54^{\\circ}=\\cos36^{\\circ}$，即 $3s-4s^{3}=1-2s^{2}$，整理得 $(s-1)(4s^{2}+2s-1)=0$。$s\\ne1$ 且 $s>0$，解 $4s^{2}+2s-1=0$ 得 $s=\\dfrac{\\sqrt{5}-1}{4}$。（3）令 $x=\\cos\\theta\\ (\\theta\\in(0,\\pi))$，$8x^{3}-6x-1=2\\cos3\\theta-1=0$ 得 $\\cos3\\theta=\\dfrac{1}{2}$，$\\theta=\\dfrac{\\pi}{9},\\dfrac{5\\pi}{9},\\dfrac{7\\pi}{9}$，即三零点为其余弦。$P_{2026}(\\cos\\theta)=\\cos2026\\theta$，而 $2026\\cdot\\dfrac{\\pi}{9}=225\\pi+\\dfrac{\\pi}{9}$、$2026\\cdot\\dfrac{5\\pi}{9}=1125\\pi+\\dfrac{5\\pi}{9}$、$2026\\cdot\\dfrac{7\\pi}{9}=1575\\pi+\\dfrac{7\\pi}{9}$，三者余弦分别为 $-\\cos\\dfrac{\\pi}{9}$、$-\\cos\\dfrac{5\\pi}{9}$、$-\\cos\\dfrac{7\\pi}{9}$，和为 $-(x_{1}+x_{2}+x_{3})$。由 $8x^{3}-6x-1=0$ 三根之和为 $0$（二次项系数为 $0$），故所求值为 $0$。",
+   "answer": "（1）$a=4,b=0,c=-3,d=0$；（2）$\\dfrac{\\sqrt{5}-1}{4}$；（3）$0$",
+   "checkpointTags": [
+    "三角恒等变换的综合应用",
+    "二倍角公式及其变形",
+    "一元二次方程根与系数的关系（韦达定理）"
+   ],
+   "id": "mock-xhs26-math-15-q18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs26-math-15",
+   "province": "福建省福州市",
+   "score": 17,
+   "source": "小红书26批 15",
+   "stem": "设 $n$ 次多项式 $P_{n}(t)=a_{n}t^{n}+a_{n-1}t^{n-1}+\\cdots+a_{2}t^{2}+a_{1}t+a_{0}\\ (a_{n}\\ne0)$，若其满足 $P_{n}(\\cos x)=\\cos nx$，则称这些多项式 $P_{n}(t)$ 为切比雪夫多项式。例如：由 $\\cos\\theta=\\cos\\theta$ 可得 $P_{1}(t)=t$，由 $\\cos2\\theta=2\\cos^{2}\\theta-1$ 可得 $P_{2}(t)=2t^{2}-1$。（1）若切比雪夫多项式 $P_{3}(t)=at^{3}+bt^{2}+ct+d$，求实数 $a$，$b$，$c$，$d$ 的值；（2）计算 $\\sin18^{\\circ}$ 的值；（3）已知函数 $f(x)=8x^{3}-6x-1$ 在区间 $(-1,1)$ 上有 3 个不同的零点，分别记为 $x_{1},x_{2},x_{3}$，求 $P_{2026}(x_{1})+P_{2026}(x_{2})+P_{2026}(x_{3})$ 的值。（自做，无参考答案页）",
+   "subject": "数学",
+   "tags": [
+    "三角恒等变换",
+    "多项式零点",
+    "韦达定理"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$f^{\\prime}(x)=0$ 得 $\\cos x=0$，$x>0$ 时极值点依次为 $\\dfrac{\\pi}{2},\\dfrac{3\\pi}{2},\\dfrac{5\\pi}{2},\\cdots$，故 $x_{n}=\\dfrac{2n-1}{2}\\pi$。在 $\\left(0,\\dfrac{\\pi}{2}\\right)$ 上 $f^{\\prime}>0$、$\\left(\\dfrac{\\pi}{2},\\dfrac{3\\pi}{2}\\right)$ 上 $f^{\\prime}<0$，故 $x_{1}=\\dfrac{\\pi}{2}$ 为极大值点。（2）记 $c=x_{2n}=\\dfrac{4n-1}{2}\\pi$ 为极小值点，$f$ 在 $(x_{2n-1},c)$ 递减、$(c,x_{2n+1})$ 递增，由 $f(s)=f(t)$、$s<t$ 知 $s<c<t$。令 $\\varphi(u)=f(c+u)-f(c-u)\\ (0<u<\\pi)$，则 $\\varphi^{\\prime}(u)=f^{\\prime}(c+u)+f^{\\prime}(c-u)=\\dfrac{\\sin u}{c+u}-\\dfrac{\\sin u}{c-u}<0$，且 $\\varphi(0)=0$，故 $f(c+u)<f(c-u)$。取 $u=t-c$，若 $s+t\\le2c$ 则 $s\\le c-u$，由左侧递减得 $f(s)\\ge f(c-u)>f(c+u)=f(t)$，矛盾。故 $s+t>2x_{2n}$。（3）（i）令 $H(x)=f(x+2\\pi)-f(x)\\ (x>0)$，则 $a_{n+1}-a_{n}=H(x_{2n-1})-H(x_{2n})$。$H^{\\prime}(x)=\\dfrac{\\cos x}{x+2\\pi}-\\dfrac{\\cos x}{x}=\\cos x\\left(\\dfrac{1}{x+2\\pi}-\\dfrac{1}{x}\\right)$。在 $(x_{2n-1},x_{2n})$ 上 $\\cos x<0$ 且括号内为负，故 $H^{\\prime}>0$，$H$ 递增，$H(x_{2n-1})<H(x_{2n})$，即 $a_{n+1}<a_{n}$，$\\{a_{n}\\}$ 递减。（ii）在 $[x_{2n-1},x_{2n}]$ 上 $\\cos x\\le0$。构造 $F(x)=f(x)-\\dfrac{\\sin x}{x_{2n-1}}$，$F^{\\prime}(x)=\\cos x\\left(\\dfrac{1}{x}-\\dfrac{1}{x_{2n-1}}\\right)\\ge0$，故 $F(x_{2n})>F(x_{2n-1})$，得 $a_{n}<\\dfrac{\\sin x_{2n-1}-\\sin x_{2n}}{x_{2n-1}}=\\dfrac{2}{x_{2n-1}}$，即 $a_{n}x_{2n-1}<2$ 恒成立，$k=2$ 可行。再构造 $G(x)=f(x)-\\dfrac{\\sin x}{x_{2n}}$，同理 $G^{\\prime}\\le0$ 得 $a_{n}>\\dfrac{2}{x_{2n}}$，故 $a_{n}x_{2n-1}>\\dfrac{2(4n-3)}{4n-1}$；取 $n=2$ 得 $a_{2}x_{3}>\\dfrac{10}{7}>1$，$k=1$ 不可行。故正整数 $k$ 的最小值为 $2$。",
+   "answer": "（1）$x_{1}$ 为极大值点，$x_{n}=\\dfrac{2n-1}{2}\\pi$；（2）证明见解析；（3）（i）证明见解析；（ii）$k$ 的最小值为 $2$",
+   "checkpointTags": [
+    "极值的概念与求法",
+    "构造函数证明不等式",
+    "数列的单调性"
+   ],
+   "id": "mock-xhs26-math-15-q19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs26-math-15",
+   "province": "福建省福州市",
+   "score": 17,
+   "source": "小红书26批 15",
+   "stem": "已知函数 $f(x)$ 的定义域为 $(0,+\\infty)$，其导函数为 $f^{\\prime}(x)=\\dfrac{\\cos x}{x}$。将 $f(x)$ 的所有极值点按照从小到大的顺序排列构成数列 $\\{x_{n}\\}$，$n\\in\\mathbf{N}^{*}$。（1）判断 $x_{1}$ 是极大值点还是极小值点，并求数列 $\\{x_{n}\\}$ 的通项公式；（2）若 $s,t\\in(x_{2n-1},x_{2n+1})$，$s<t$，且 $f(s)=f(t)$，证明：$s+t>2x_{2n}$；（3）记 $a_{n}=f(x_{2n-1})-f(x_{2n})$。（i）证明：数列 $\\{a_{n}\\}$ 为递减数列；（ii）若对于任意 $n\\in\\mathbf{N}^{*}$，不等式 $a_{n}\\cdot x_{2n-1}<k$ 恒成立，求正整数 $k$ 的最小值。",
+   "subject": "数学",
+   "tags": [
+    "导数与极值",
+    "构造函数证明不等式",
+    "数列单调性"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}
