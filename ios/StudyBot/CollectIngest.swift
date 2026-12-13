@@ -428,14 +428,14 @@ throw CollectIngestError.badModelJSON("转录结果不是合法 JSON，已跳过
 return arr.map { q in
 var d = Draft()
 d.no = (q["no"] as? NSNumber)?.intValue ?? 0
-d.type = q["type"] as? String?? "解答题"
-d.stem = q["stem"] as? String?? ""
+d.type = q["type"] as? String ?? "解答题"
+d.stem = q["stem"] as? String ?? ""
 d.options = (q["options"] as? [Any])?.compactMap { $0 as? String } ?? []
-d.originalAnswer = q["originalAnswer"] as? String?? ""
-d.analysis = q["analysis"] as? String?? ""
+d.originalAnswer = q["originalAnswer"] as? String ?? ""
+d.analysis = q["analysis"] as? String ?? ""
 d.checkpointTags = (q["checkpointTags"] as? [Any])?.compactMap { $0 as? String } ?? []
 d.figureDependent = (q["figureDependent"] as? NSNumber)?.boolValue ?? false
-d.figureNote = q["figureNote"] as? String?? ""
+d.figureNote = q["figureNote"] as? String ?? ""
 d.printingError = (q["printingError"] as? NSNumber)?.boolValue ?? false
 d.unclear = (q["unclear"] as? NSNumber)?.boolValue ?? false
 d.score = (q["score"] as? NSNumber)?.doubleValue ?? 0
@@ -477,8 +477,8 @@ let data = jsonText.data(using:.utf8),
 let obj = try? JSONSerialization.jsonObject(with: data) as? [String: Any] else {
 return.skipped("独立求解结果无法解析，无法核实，已跳过")
 }
-solved = (obj["answer"] as? String?? "",
-obj["analysis"] as? String?? "",
+solved = (obj["answer"] as? String ?? "",
+obj["analysis"] as? String ?? "",
 (obj["solvable"] as? NSNumber)?.boolValue ?? true)
 } catch {
 return.skipped("独立求解调用失败（\(error.localizedDescription)），无法核实，已跳过")
@@ -644,7 +644,7 @@ subtitle: "入库 \(results.filter { $0.ingested}.count) 题 · 跳过 \(results
 ForEach(results) { r in
 HStack(alignment:.top, spacing: 10) {
 Image(systemName: r.ingested ? "checkmark.circle.fill" : "xmark.circle.fill")
-.foregroundStyle(r.ingested?.green:.orange)
+.foregroundStyle(r.ingested? .green :.orange)
 VStack(alignment:.leading, spacing: 2) {
 Text(r.title).font(.subheadline.weight(.medium))
 Text(r.reason).font(.caption).foregroundStyle(.secondary)
@@ -712,7 +712,7 @@ else if done { selectedIds.insert(record.id) }
 } label: {
 Image(systemName: selectedIds.contains(record.id) && done
 ? "checkmark.circle.fill": "circle")
-.foregroundStyle(selectedIds.contains(record.id) && done?.green:.secondary)
+.foregroundStyle(selectedIds.contains(record.id) && done? .green :.secondary)
 .font(.title3)
 }
 .frame(minWidth: 44, minHeight: 44)
@@ -727,7 +727,7 @@ SBChip(text: ByteCountFormatter.string(fromByteCount: Int64(size), countStyle:.f
 systemImage: "internaldrive", tint:.gray)
 }
 SBChip(text: done ? "已下载" : (state == .downloading ? "下载中" : "未完成"),
-tint: done?.green:.orange)
+tint: done? .green :.orange)
 }
 }
 Spacer(minLength: 0)
@@ -761,7 +761,7 @@ message = "尚未填写 API Key。请先去「我的 → 设置」填自己的 K
 return
 }
 let records = selectedRecords
-guard!records.isEmpty else {
+guard !records.isEmpty else {
 message = "请先勾选已下载完成的待入库文件。"
 return
 }
