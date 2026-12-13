@@ -1,0 +1,273 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin28-math3",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "全称量词命题的否定是存在量词命题：量词 $\\forall$ 改为 $\\exists$，取值范围不变，结论 $x^{2}+1\\geqslant 0$ 的否定为 $x^{2}+1<0$。故否定为 $\\exists x\\in\\mathbf{R}$，$x^{2}+1<0$，选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "全称量词命题与存在量词命题",
+    "命题的否定",
+    "含量词命题的真假判断"
+   ],
+   "id": "mock-douyin28-math3-1",
+   "no": "1",
+   "options": [
+    "A. $\\exists x\\in\\mathbf{R}$，$x^{2}+1\\geqslant 0$",
+    "B. $\\exists x∉\\mathbf{R}$，$x^{2}+1<0$",
+    "C. $\\forall x\\in\\mathbf{R}$，$x^{2}+1<0$",
+    "D. $\\exists x\\in\\mathbf{R}$，$x^{2}+1<0$"
+   ],
+   "paperId": "mock-douyin28-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "高一数学周练15（抖音28批）",
+   "stem": "命题“$\\forall x\\in\\mathbf{R}$，$x^{2}+1\\geqslant 0$”的否定是（　　）",
+   "subject": "数学",
+   "tags": [
+    "全称量词命题的否定",
+    "量词互换",
+    "不等式否定"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "设参加足球、排球、游泳的学生集合分别为 $A$、$B$、$C$，全班 46 人均参加训练，即 $|A\\cup B\\cup C|=46$。由容斥原理，$46=25+22+24-(12+9+8)+|A\\cap B\\cap C|$，解得 $|A\\cap B\\cap C|=4$。故三项都参加的有 4 人，选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "Venn 图法解集合运算",
+    "并集与交集",
+    "集合之间关系的判断"
+   ],
+   "id": "mock-douyin28-math3-2",
+   "no": "2",
+   "options": [
+    "A. 2",
+    "B. 3",
+    "C. 4",
+    "D. 5"
+   ],
+   "paperId": "mock-douyin28-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "高一数学周练15（抖音28批）",
+   "stem": "某校高一四班学生 46 人，寒假参加体育训练，其中足球队 25 人，排球队 22 人，游泳队 24 人，足球排球都参加的有 12 人，足球游泳都参加的有 9 人，排球游泳都参加的有 8 人，问：三项都参加的学生数为（　　）",
+   "subject": "数学",
+   "tags": [
+    "容斥原理",
+    "三集合交集",
+    "集合计数"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$a=\\log_{2}\\frac{1}{3}<\\log_{2}1=0$，而 $b>0$、$c>0$，故 $a$ 最小。底数 $\\frac{1}{3}\\in(0,1)$，指数函数递减，所以 $b=\\left(\\frac{1}{3}\\right)^{\\frac{1}{2}}<\\left(\\frac{1}{3}\\right)^{\\frac{1}{3}}$；幂函数 $y=x^{\\frac{1}{3}}$ 在 $(0,+\\infty)$ 上递增，所以 $\\left(\\frac{1}{3}\\right)^{\\frac{1}{3}}<\\left(\\frac{1}{2}\\right)^{\\frac{1}{3}}=c$。于是 $a<b<c$，选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "对数型函数比较大小",
+    "指数型函数比较大小",
+    "幂函数图像与性质的应用（比较大小）",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "mock-douyin28-math3-3",
+   "no": "3",
+   "options": [
+    "A. $a<c<b$",
+    "B. $b<a<c$",
+    "C. $a<b<c$",
+    "D. $b<c<a$"
+   ],
+   "paperId": "mock-douyin28-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "高一数学周练15（抖音28批）",
+   "stem": "设 $a=\\log_{2}\\frac{1}{3}$，$b=\\left(\\frac{1}{3}\\right)^{\\frac{1}{2}}$，$c=\\left(\\frac{1}{2}\\right)^{\\frac{1}{3}}$，则（　　）",
+   "subject": "数学",
+   "tags": [
+    "对数比较大小",
+    "指数函数单调性",
+    "幂函数单调性",
+    "中间量法"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "令 $x-1=0$，即 $x=1$，得 $y=a^{0}+1=2$，故定点 $A(1,2)$。代入直线得 $m-2+n=0$，即 $m+n=2$。由基本不等式，$mn\\leqslant\\left(\\frac{m+n}{2}\\right)^{2}=1$，所以 $\\frac{1}{m}+\\frac{1}{n}=\\frac{m+n}{mn}=\\frac{2}{mn}\\geqslant 2$，当 $m=n=1$ 时取等号。最小值为 $2$，选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "指数函数图像过定点与图像变换",
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "基本不等式求最值的综合应用"
+   ],
+   "id": "mock-douyin28-math3-4",
+   "no": "4",
+   "options": [
+    "A. $\\frac{1}{2}$",
+    "B. $1$",
+    "C. $2$",
+    "D. $4$"
+   ],
+   "paperId": "mock-douyin28-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "高一数学周练15（抖音28批）",
+   "stem": "已知函数 $y=a^{x-1}+1$（$a>0$，$a\\ne 1$）的图象恒过定点 $A$，且 $A$ 点在直线 $mx-y+n=0$（$m>0$，$n>0$）上，则 $\\frac{1}{m}+\\frac{1}{n}$ 的最小值为（　　）",
+   "subject": "数学",
+   "tags": [
+    "指数函数过定点",
+    "基本不等式求最小值",
+    "取等条件"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由 $2x+3y=xy$，两边同除以 $xy$ 得 $\\frac{2}{y}+\\frac{3}{x}=1$。于是 $3x+2y=(3x+2y)\\left(\\frac{2}{y}+\\frac{3}{x}\\right)=\\frac{6x}{y}+9+4+\\frac{6y}{x}\\geqslant 13+2\\sqrt{\\frac{6x}{y}\\cdot\\frac{6y}{x}}=25$，当 $\\frac{6x}{y}=\\frac{6y}{x}$ 且 $\\frac{2}{y}+\\frac{3}{x}=1$，即 $x=y=5$ 时取等号。故 $3x+2y$ 的最小值为 $25$，恒成立要求 $t\\leqslant 25$，选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "基本不等式求最值的综合应用",
+    "不等式的性质体系"
+   ],
+   "id": "mock-douyin28-math3-5",
+   "no": "5",
+   "options": [
+    "A. $t\\leqslant 25$",
+    "B. $t<25$",
+    "C. $t\\leqslant 24$",
+    "D. $t\\geqslant 24$"
+   ],
+   "paperId": "mock-douyin28-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "高一数学周练15（抖音28批）",
+   "stem": "已知正实数 $x$，$y$ 满足 $2x+3y-xy=0$，若 $3x+2y\\geqslant t$ 恒成立，则实数 $t$ 的取值范围是（　　）",
+   "subject": "数学",
+   "tags": [
+    "条件等式变形",
+    "基本不等式求最小值",
+    "恒成立转化",
+    "乘一法"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$f(x+1)$ 为偶函数，故 $f$ 的图象关于直线 $x=1$ 对称，$f(0)=f(2)$、$f(3)=f(-1)$、$f\\left(\\frac{3}{2}\\right)=f\\left(\\frac{1}{2}\\right)$。在 $f(x+1)=f(x)f(x+2)$ 中取 $x=0$，得 $f(1)=f(0)f(2)=[f(2)]^{2}=2$，由 $f(x)>0$ 得 $f(2)=\\sqrt{2}$，A 正确。取 $x=-1$，得 $f(0)=f(-1)f(1)$，即 $\\sqrt{2}=2f(-1)$，$f(-1)=\\frac{\\sqrt{2}}{2}$，故 $f(3)=\\frac{\\sqrt{2}}{2}\\ne 1$，B 错误。再由 $f(x+2)=f(x+1)f(x+3)$ 及 $f(x+1)=f(x)f(x+2)$ 可得 $f(x+3)=\\frac{1}{f(x)}$，进而 $f(x+6)=f(x)$，周期为 $6$。于是 $f(5)=f(-1)$，C 正确；$f\\left(\\frac{15}{2}\\right)=f\\left(\\frac{3}{2}\\right)=f\\left(\\frac{1}{2}\\right)$，D 正确。故选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "奇偶性的概念与图像特征",
+    "函数的对称性（轴对称与中心对称）"
+   ],
+   "id": "mock-douyin28-math3-6",
+   "no": "6",
+   "options": [
+    "A. $f(2)=\\sqrt{2}$",
+    "B. $f(3)=1$",
+    "C. $f(-1)=f(5)$",
+    "D. $f\\left(\\frac{1}{2}\\right)=f\\left(\\frac{15}{2}\\right)$"
+   ],
+   "paperId": "mock-douyin28-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "高一数学周练15（抖音28批）",
+   "stem": "已知函数 $f(x+1)$ 为偶函数，$\\forall x\\in\\mathbf{R}$，$f(x)>0$，且 $f(x+1)=f(x)f(x+2)$，若 $f(1)=2$，则以下结论错误的是（　　）",
+   "subject": "数学",
+   "tags": [
+    "偶函数与对称轴",
+    "抽象函数周期性",
+    "函数值求解"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "需同时满足 $\\ln x$ 有意义与被开方数非负：$x>0$ 且 $1-\\ln x\\geqslant 0$，即 $\\ln x\\leqslant 1=\\ln e$，由对数函数递增得 $x\\leqslant e$。故定义域为 $(0,e]$。",
+   "answer": "$(0,e]$",
+   "checkpointTags": [
+    "函数的定义域（具体型）",
+    "对数函数的概念与定义域",
+    "对数函数的图像与性质"
+   ],
+   "id": "mock-douyin28-math3-8",
+   "no": "8",
+   "options": [],
+   "paperId": "mock-douyin28-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "高一数学周练15（抖音28批）",
+   "stem": "函数 $f(x)=\\sqrt{1-\\ln x}$ 的定义域为________。",
+   "subject": "数学",
+   "tags": [
+    "函数定义域",
+    "对数函数定义域",
+    "根式有意义条件"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) 单株利润等于销售收入减投入成本：$f(x)=10W(x)-30x$。当 $0\\leqslant x\\leqslant 2$ 时，$f(x)=10\\left(3x^{2}+\\frac{34}{3}\\right)-30x=30x^{2}-30x+\\frac{340}{3}$；当 $2<x\\leqslant 5$ 时，$f(x)=10\\left(\\frac{32x}{x+1}+x\\right)-30x=\\frac{320x}{x+1}-20x$。故 $f(x)=\\begin{cases}30x^{2}-30x+\\frac{340}{3},&0\\leqslant x\\leqslant 2,\\\\\\frac{320x}{x+1}-20x,&2<x\\leqslant 5.\\end{cases}$ (2) 当 $0\\leqslant x\\leqslant 2$ 时，$f(x)=30x^{2}-30x+\\frac{340}{3}$ 开口向上，对称轴为 $x=\\frac{1}{2}$，在 $[0,2]$ 上最大值在端点 $x=2$ 处取得，$f(2)=120-60+\\frac{340}{3}=\\frac{520}{3}$。当 $2<x\\leqslant 5$ 时，$f(x)=\\frac{320x}{x+1}-20x=340-20\\left[(x+1)+\\frac{16}{x+1}\\right]\\leqslant 340-20\\cdot 2\\sqrt{(x+1)\\cdot\\frac{16}{x+1}}=180$，当 $x+1=\\frac{16}{x+1}$，即 $x=3$ 时取等号。比较 $\\frac{520}{3}<180$，故 $x=3$ 时利润最大，此时投入成本为 $30x=90$ 元，最大利润为 180 元。",
+   "answer": "(1) $f(x)=\\begin{cases}30x^{2}-30x+\\frac{340}{3},&0\\leqslant x\\leqslant 2,\\\\\\frac{320x}{x+1}-20x,&2<x\\leqslant 5.\\end{cases}$ (2) 投入成本为 90 元时利润最大，最大利润为 180 元。",
+   "checkpointTags": [
+    "分段函数模型与实际最优化",
+    "函数的应用（一）：一次、二次与分段模型",
+    "二次函数在闭区间上的最值",
+    "基本不等式求最值的综合应用"
+   ],
+   "id": "mock-douyin28-math3-9",
+   "no": "9",
+   "options": [],
+   "paperId": "mock-douyin28-math3",
+   "province": "全国",
+   "score": 12,
+   "source": "高一数学周练15（抖音28批）",
+   "stem": "师大附中考入北大的学生李聪毕业后帮助某地打造“生态果园特色基地”，他决定为该地改良某种珍稀水果树，增加产量，提高收入，调研过程中发现：此珍稀水果树的单株产量 $W$（单位：千克）与投入的成本 $30x$（单位：元）满足如下关系：$W(x)=\\begin{cases}3x^{2}+\\frac{34}{3},&0\\leqslant x\\leqslant 2,\\\\\\frac{32x}{x+1}+x,&2<x\\leqslant 5.\\end{cases}$ 已知这种水果的市场售价为 10 元每千克，且供不应求。水果树单株获得的利润为 $f(x)$（单位：元）。(1) 求 $f(x)$ 的函数关系式；(2) 当投入成本为多少时，该水果树单株获得的利润最大？最大利润是多少？",
+   "subject": "数学",
+   "tags": [
+    "分段函数建模",
+    "利润函数",
+    "二次函数闭区间最值",
+    "基本不等式求最大值"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "先化简 $B$：$x^{2}-x-2=(x-2)(x+1)<0$，得 $B=\\{x\\mid -1<x<2\\}$。(1) 当 $a=2$ 时，$A=\\{x\\mid 0<x<4\\}$，故 $A\\cap B=\\{x\\mid 0<x<2\\}$。$\\complement_{\\mathbf{R}}A=\\{x\\mid x\\leqslant 0$ 或 $x\\geqslant 4\\}$，与 $B$ 取并集得 $(\\complement_{\\mathbf{R}}A)\\cup B=\\{x\\mid x<2$ 或 $x\\geqslant 4\\}$。(2) “$x\\in B$”是“$x\\in A$”的充分不必要条件，等价于 $B$ 是 $A$ 的真子集，即 $a-2\\leqslant -1$ 且 $a+2\\geqslant 2$，且两个等号不能同时成立。由 $a-2\\leqslant -1$ 得 $a\\leqslant 1$，由 $a+2\\geqslant 2$ 得 $a\\geqslant 0$；当 $a=0$ 时 $A=(-2,2)$，当 $a=1$ 时 $A=(-1,3)$，均为真包含，端点可取。故 $0\\leqslant a\\leqslant 1$。",
+   "answer": "(1) $A\\cap B=\\{x\\mid 0<x<2\\}$，$(\\complement_{\\mathbf{R}}A)\\cup B=\\{x\\mid x<2$ 或 $x\\geqslant 4\\}$；(2) $0\\leqslant a\\leqslant 1$。",
+   "checkpointTags": [
+    "并集与交集",
+    "全集与补集",
+    "一元二次不等式的标准解法",
+    "充分、必要条件与集合包含的对应"
+   ],
+   "id": "mock-douyin28-math3-10",
+   "no": "10",
+   "options": [],
+   "paperId": "mock-douyin28-math3",
+   "province": "全国",
+   "score": 12,
+   "source": "高一数学周练15（抖音28批）",
+   "stem": "已知集合 $A=\\{x\\mid a-2<x<a+2\\}$，$B=\\{x\\mid x^{2}-x-2<0\\}$。(1) 若 $a=2$，求 $A\\cap B$，$(\\complement_{\\mathbf{R}}A)\\cup B$；(2) “$x\\in B$”是“$x\\in A$”的充分不必要条件，求实数 $a$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "集合交并补运算",
+    "一元二次不等式",
+    "充分不必要条件",
+    "真子集与端点取舍"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

@@ -1,0 +1,485 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin28-phys2",
+  "province": "湖北",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "光从空气进入玻璃时频率由光源决定、不变，A错误；折射率 $n>1$，由 $v=\\frac{c}{n}$ 知光速减小，由 $\\lambda=\\frac{\\lambda_{0}}{n}$ 知波长变短，B错误；空气是光疏介质、玻璃是光密介质，入射角大于折射角，C正确；投影成像利用折射而非全反射，D错误。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "反射、折射中频率波速波长的变化",
+    "折射率与光速、波长的关系",
+    "折射现象与折射定律"
+   ],
+   "id": "mock-douyin28-phys2-1",
+   "no": "1",
+   "options": [
+    "A. 光进入玻璃后频率变大",
+    "B. 光进入玻璃后波长变长",
+    "C. 入射角大于折射角，光的传播速度减小",
+    "D. 投影画面利用光的全反射成像"
+   ],
+   "paperId": "mock-douyin28-phys2",
+   "province": "湖北",
+   "score": 4,
+   "source": "高二仙桃中学12月9日周测物理（抖音28批）",
+   "stem": "球幕采用鱼眼镜头投影成像，光线从空气射入镜头玻璃发生折射。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "光的折射",
+    "频率不变",
+    "折射率与光速",
+    "波长变化"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由波形图得波长 $\\lambda=12\\ \\mathrm{m}$、振幅 $6\\ \\mathrm{cm}$。$P$ 处波形斜率为正而质点向下振动，由上下坡法知波沿 $x$ 轴正方向传播，A错误。$t_{1}=0$ 时 $y_{P}=6\\sin\\frac{\\pi}{6}\\ \\mathrm{cm}=3\\ \\mathrm{cm}$，$P$ 向下运动到波谷历时 $\\frac{T}{3}$，故 $\\frac{T}{3}=0.4\\ \\mathrm{s}$，$T=1.2\\ \\mathrm{s}$，波速 $v=\\frac{\\lambda}{T}=10\\ \\mathrm{m\\cdot s^{-1}}$，B错误。$Q$ 初始在波谷，经 $\\frac{T}{3}$ 后 $y_{Q}=-6\\cos\\frac{2\\pi}{3}\\ \\mathrm{cm}=3\\ \\mathrm{cm}$，C正确。$t_{3}=0.5\\ \\mathrm{s}$ 时 $P$、$Q$ 振动速度方向相同，D错误。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "波形图的物理意义",
+    "波长、频率与波速",
+    "传播方向与振动方向的判断：上下坡法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><line x1=\"40\" y1=\"150\" x2=\"330\" y2=\"150\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"40\" y1=\"150\" x2=\"40\" y2=\"20\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M40 150 Q85 40 130 95 T220 150 T310 95\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"300\" y=\"170\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">x (m)</text><text x=\"45\" y=\"30\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">y (cm)</text><text x=\"55\" y=\"85\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">P(x=1)</text><text x=\"205\" y=\"170\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">Q(x=9)</text><text x=\"125\" y=\"170\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">6</text><text x=\"275\" y=\"170\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">12</text><text x=\"15\" y=\"60\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">6</text><text x=\"8\" y=\"145\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">-6</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><line x1=\"40\" y1=\"150\" x2=\"330\" y2=\"150\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"40\" y1=\"150\" x2=\"40\" y2=\"20\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M40 150 Q85 40 130 95 T220 150 T310 95\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"300\" y=\"170\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">x (m)</text><text x=\"45\" y=\"30\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">y (cm)</text><text x=\"55\" y=\"85\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">P(x=1)</text><text x=\"205\" y=\"170\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">Q(x=9)</text><text x=\"125\" y=\"170\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">6</text><text x=\"275\" y=\"170\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">12</text><text x=\"15\" y=\"60\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">6</text><text x=\"8\" y=\"145\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">-6</text></svg>",
+   "id": "mock-douyin28-phys2-2",
+   "no": "2",
+   "options": [
+    "A. 波沿 $x$ 轴负方向传播",
+    "B. 波速大小为 $12\\ \\mathrm{m\\cdot s^{-1}}$",
+    "C. $t_{2}=0.4\\ \\mathrm{s}$ 时刻质点 $Q$ 的纵坐标为 $y=3\\ \\mathrm{cm}$",
+    "D. $t_{3}=0.5\\ \\mathrm{s}$ 时刻 $P$、$Q$ 两质点的速度方向相反"
+   ],
+   "paperId": "mock-douyin28-phys2",
+   "province": "湖北",
+   "score": 4,
+   "source": "高二仙桃中学12月9日周测物理（抖音28批）",
+   "stem": "一列沿 $x$ 轴传播的简谐横波在 $t_{1}=0$ 时刻的波形如图所示：振幅为 $6\\ \\mathrm{cm}$，$x=6\\ \\mathrm{m}$ 处质点位于平衡位置且波形下降，$x=12\\ \\mathrm{m}$ 处为一个波长位置；平衡位置在 $x_{P}=1\\ \\mathrm{m}$ 处的质点 $P$ 正向 $y$ 轴负方向振动。在 $t_{2}=0.4\\ \\mathrm{s}$ 时刻质点 $P$ 第1次到达波谷，质点 $Q$ 的平衡位置坐标为 $x_{Q}=9\\ \\mathrm{m}$ 且此时位于波谷。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "波形图",
+    "上下坡法",
+    "波长周期波速",
+    "质点位移"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "设水流速度为 $v$。在 $\\Delta t$ 内撞击钢板的水质量 $\\Delta m=\\rho S v\\Delta t$，由动量定理 $F\\Delta t=\\Delta m\\cdot v=\\rho S v^{2}\\Delta t$，得 $v=\\sqrt{\\frac{F}{\\rho S}}$。流量 $Q=Sv=S\\sqrt{\\frac{F}{\\rho S}}=\\sqrt{\\frac{FS}{\\rho}}$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "流体问题：连续介质的冲击力",
+    "动量定理的内容与应用流程",
+    "冲量的定义与单位"
+   ],
+   "id": "mock-douyin28-phys2-3",
+   "no": "3",
+   "options": [
+    "A. $\\sqrt{\\frac{FS}{\\rho}}$",
+    "B. $\\sqrt{\\frac{F}{\\rho S}}$",
+    "C. $\\sqrt{FS\\rho}$",
+    "D. $\\sqrt{\\frac{F\\rho}{S}}$"
+   ],
+   "paperId": "mock-douyin28-phys2",
+   "province": "湖北",
+   "score": 4,
+   "source": "高二仙桃中学12月9日周测物理（抖音28批）",
+   "stem": "高压水射流切割中，水流为柱状，横截面积为 $S$，水流匀速垂直射到被切割的钢板上，之后垂直钢板的速度减为零，水的密度为 $\\rho$，忽略水的重力影响，水流对钢板的作用力大小为 $F$，则水枪出水口出水的流量 $Q$（单位时间流出水的体积）为（　）",
+   "subject": "物理",
+   "tags": [
+    "流体冲击",
+    "动量定理",
+    "流量",
+    "微元法"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "设1球碰前速度为 $v_{0}=\\sqrt{2gh}$，碰后两球速度大小均为 $\\sqrt{2g\\cdot0.25h}=\\frac{v_{0}}{2}$，1球反弹、2球前进。碰后总动能等于碰前动能（由动量关系可得 $m_{2}=3m_{1}$ 后验算），是弹性碰撞，A错误；由 $m_{1}v_{0}=-m_{1}\\frac{v_{0}}{2}+m_{2}\\frac{v_{0}}{2}$ 得 $m_{1}:m_{2}=1:3$，B错误。第二次碰撞前两球速度分别为 $+\\frac{v_{0}}{2}$ 与 $-\\frac{v_{0}}{2}$，弹性碰撞后2球速度为零，C正确；偶数次碰撞后2球速度为零，第四次碰撞后上升高度为零，D错误。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "弹性碰撞及其规律",
+    "动量守恒定律的内容与表达式",
+    "多次碰撞与临界问题",
+    "单个物体的机械能守恒计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><line x1=\"60\" y1=\"30\" x2=\"300\" y2=\"30\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"170\" y1=\"30\" x2=\"170\" y2=\"135\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"205\" y1=\"30\" x2=\"205\" y2=\"135\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"170\" y1=\"30\" x2=\"85\" y2=\"125\" stroke=\"#222\" stroke-dasharray=\"5 4\" fill=\"none\"/><circle cx=\"170\" cy=\"145\" r=\"14\" fill=\"#333\"/><circle cx=\"205\" cy=\"145\" r=\"14\" fill=\"#777\"/><circle cx=\"80\" cy=\"132\" r=\"14\" fill=\"none\" stroke=\"#222\" stroke-dasharray=\"4 3\"/><text x=\"162\" y=\"150\" font-size=\"12\" fill=\"#fff\">1</text><text x=\"197\" y=\"150\" font-size=\"12\" fill=\"#fff\">2</text><text x=\"30\" y=\"150\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">h</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><line x1=\"60\" y1=\"30\" x2=\"300\" y2=\"30\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"170\" y1=\"30\" x2=\"170\" y2=\"135\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"205\" y1=\"30\" x2=\"205\" y2=\"135\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"170\" y1=\"30\" x2=\"85\" y2=\"125\" stroke=\"#222\" stroke-dasharray=\"5 4\" fill=\"none\"/><circle cx=\"170\" cy=\"145\" r=\"14\" fill=\"#333\"/><circle cx=\"205\" cy=\"145\" r=\"14\" fill=\"#777\"/><circle cx=\"80\" cy=\"132\" r=\"14\" fill=\"none\" stroke=\"#222\" stroke-dasharray=\"4 3\"/><text x=\"162\" y=\"150\" font-size=\"12\" fill=\"#fff\">1</text><text x=\"197\" y=\"150\" font-size=\"12\" fill=\"#fff\">2</text><text x=\"30\" y=\"150\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">h</text></svg>",
+   "id": "mock-douyin28-phys2-4",
+   "no": "4",
+   "options": [
+    "A. 两小球发生的是非弹性碰撞",
+    "B. 小球1、2的质量之比为 $1:2$",
+    "C. 小球2第二次碰撞后速度为零",
+    "D. 小球2第四次碰撞后上升最大高度仍为 $0.25h$"
+   ],
+   "paperId": "mock-douyin28-phys2",
+   "province": "湖北",
+   "score": 4,
+   "source": "高二仙桃中学12月9日周测物理（抖音28批）",
+   "stem": "小球1、2用不可伸长的等长轻绳悬挂于同一高度，静止时小球恰能接触且悬线平行。在各次碰撞中，悬线始终保持绷紧状态，碰撞均为对心正碰。将1号小球拉至高度 $h$ 释放，第一次碰撞后1球反弹，两球上升最大高度均为 $0.25h$。不计空气阻力，下列判断正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "弹性碰撞",
+    "多次碰撞",
+    "动量守恒",
+    "单摆高度与速度"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$t_{1}$ 时弹簧压缩量最大，$t_{2}$ 时弹簧恢复原长，$t_{3}$ 时弹簧伸长量最大，$t_{4}$ 时弹簧恢复原长，故A、B错误。共同速度为 $1\\ \\mathrm{m\\cdot s^{-1}}$ 时由动量守恒 $3m_{1}=(m_{1}+m_{2})\\times1$，得 $m_{2}=2m_{1}$，质量之比 $m_{1}:m_{2}=1:2$，C错误。$t_{2}$ 时刻 $p_{1}=m_{1}\\times1$，$p_{2}=m_{2}\\times2=4m_{1}$，动量大小之比 $p_{1}:p_{2}=1:4$，D正确。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "滑块—弹簧模型",
+    "动量守恒定律的内容与表达式",
+    "弹性势能与弹力做功"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><rect x=\"30\" y=\"105\" width=\"55\" height=\"35\" fill=\"#bbb\" stroke=\"#222\"/><rect x=\"175\" y=\"105\" width=\"55\" height=\"35\" fill=\"#bbb\" stroke=\"#222\"/><path d=\"M85 122 l10-12 l10 24 l10-24 l10 24 l10-24 l10 24 l10-24 l10 12\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"20\" y1=\"145\" x2=\"250\" y2=\"145\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"45\" y=\"128\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">m₁</text><text x=\"190\" y=\"128\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">m₂</text><text x=\"255\" y=\"35\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">v-t: m1 3→-1→3</text><text x=\"255\" y=\"60\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">m2 0→2→0</text><text x=\"255\" y=\"85\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">t1,t3: v=1</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><rect x=\"30\" y=\"105\" width=\"55\" height=\"35\" fill=\"#bbb\" stroke=\"#222\"/><rect x=\"175\" y=\"105\" width=\"55\" height=\"35\" fill=\"#bbb\" stroke=\"#222\"/><path d=\"M85 122 l10-12 l10 24 l10-24 l10 24 l10-24 l10 24 l10-24 l10 12\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"20\" y1=\"145\" x2=\"250\" y2=\"145\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"45\" y=\"128\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">m₁</text><text x=\"190\" y=\"128\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">m₂</text><text x=\"255\" y=\"35\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">v-t: m1 3→-1→3</text><text x=\"255\" y=\"60\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">m2 0→2→0</text><text x=\"255\" y=\"85\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">t1,t3: v=1</text></svg>",
+   "id": "mock-douyin28-phys2-5",
+   "no": "5",
+   "options": [
+    "A. 在 $t_{1}$、$t_{3}$ 时刻两物块达到共同速度 $1\\ \\mathrm{m\\cdot s^{-1}}$ 且弹簧都处于压缩状态",
+    "B. 从 $t_{1}$ 到 $t_{4}$ 时刻弹簧由压缩状态逐渐恢复原长",
+    "C. 两物块的质量之比为 $m_{1}:m_{2}=1:3$",
+    "D. 在 $t_{2}$ 时刻两物块的动量大小之比为 $p_{1}:p_{2}=1:4$"
+   ],
+   "paperId": "mock-douyin28-phys2",
+   "province": "湖北",
+   "score": 4,
+   "source": "高二仙桃中学12月9日周测物理（抖音28批）",
+   "stem": "一轻弹簧的两端分别与质量为 $m_{1}$ 和 $m_{2}$ 的两物块相连接，并且静止在光滑的水平面上。现使 $m_{1}$ 瞬间获得水平向右的速度 $3\\ \\mathrm{m\\cdot s^{-1}}$，以此时刻为计时零点，两物块的速度随时间变化的规律如图所示：$m_{1}$ 速度由 $3$ 减小到 $-1$ 再增大到 $3$（单位 $\\mathrm{m\\cdot s^{-1}}$），$m_{2}$ 速度由 $0$ 增大到 $2$ 再减小到 $0$；$t_{1}$、$t_{3}$ 时刻两物块速度均为 $1\\ \\mathrm{m\\cdot s^{-1}}$，$t_{2}$ 时刻 $m_{1}$ 速度为 $-1\\ \\mathrm{m\\cdot s^{-1}}$、$m_{2}$ 速度为 $2\\ \\mathrm{m\\cdot s^{-1}}$，$t_{4}$ 时刻恢复初始速度。从图像信息可得（　）",
+   "subject": "物理",
+   "tags": [
+    "滑块弹簧模型",
+    "速度时间图像",
+    "共同速度",
+    "动量之比"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "系统所受合外力不为零（竖直方向重力与支持力不平衡），总动量不守恒，仅水平方向动量守恒，A错误。初始水平总动量为零，小球在 $B$ 点相对小车速度竖直向上，故小车与小球水平速度均为零，小球离开小车后做竖直上抛运动，B错误。第一次通过轨道摩擦力做功大小等于机械能减少量 $mgR-mg\\cdot\\frac{3}{4}R=\\frac{1}{4}mgR$；小球落回 $B$ 点后再次通过轨道，相对路程相同、摩擦力做功相同，而其机械能为 $\\frac{3}{4}mgR$，大于 $\\frac{1}{4}mgR$，故一定能从 $A$ 点冲出，C正确。由人船模型，质量相等时小车向左移动的最大距离为 $R$，D错误。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "人船模型",
+    "动量守恒的条件",
+    "功能关系的综合应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><path d=\"M70 60 L70 140 L270 140 L270 60 L235 60 A65 65 0 0 1 105 60 Z\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"105\" cy=\"25\" r=\"8\" fill=\"#333\"/><line x1=\"105\" y1=\"35\" x2=\"105\" y2=\"58\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"90\" y=\"80\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">A</text><text x=\"238\" y=\"80\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">B</text><text x=\"112\" y=\"50\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">h0=R</text><circle cx=\"120\" cy=\"152\" r=\"10\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"152\" r=\"10\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"40\" y1=\"165\" x2=\"300\" y2=\"165\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><path d=\"M70 60 L70 140 L270 140 L270 60 L235 60 A65 65 0 0 1 105 60 Z\" fill=\"none\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"105\" cy=\"25\" r=\"8\" fill=\"#333\"/><line x1=\"105\" y1=\"35\" x2=\"105\" y2=\"58\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"90\" y=\"80\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">A</text><text x=\"238\" y=\"80\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">B</text><text x=\"112\" y=\"50\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">h0=R</text><circle cx=\"120\" cy=\"152\" r=\"10\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"152\" r=\"10\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"40\" y1=\"165\" x2=\"300\" y2=\"165\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/></svg>",
+   "id": "mock-douyin28-phys2-6",
+   "no": "6",
+   "options": [
+    "A. 小球和小车组成的系统动量守恒",
+    "B. 小球从 $B$ 端离开小车后做斜上抛运动",
+    "C. 小球从 $B$ 点落回后一定能从 $A$ 点冲出",
+    "D. 小车向左运动的最大距离为 $2R$"
+   ],
+   "paperId": "mock-douyin28-phys2",
+   "province": "湖北",
+   "score": 4,
+   "source": "高二仙桃中学12月9日周测物理（抖音28批）",
+   "stem": "质量为 $m$ 的半圆轨道小车静止在光滑的水平地面上，其水平直径 $AB$ 长度为 $2R$，$A$、$B$ 为半圆轨道两端且轨道在 $A$、$B$ 处切线竖直。现将质量也为 $m$ 的小球从距 $A$ 点正上方 $h_{0}=R$ 高处由静止释放，小球由 $A$ 点进入半圆轨道后从 $B$ 点冲出，在空中能上升的最大高度为 $\\frac{3}{4}R$（相对 $AB$ 所在水平面，假设小球与小车间的摩擦力大小恒定，不计空气阻力），则（　）",
+   "subject": "物理",
+   "tags": [
+    "人船模型",
+    "水平动量守恒",
+    "摩擦力做功",
+    "竖直上抛"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$C$ 第一次摆到最低点时 $A$、$B$ 刚分离。设此时 $C$ 速度为 $v_{C}$、$A$ 与 $B$ 速度为 $v_{A}$，水平动量守恒 $m_{C}v_{C}=(m_{A}+m_{B})v_{A}$，机械能守恒 $m_{C}gL=\\frac{1}{2}m_{C}v_{C}^{2}+\\frac{1}{2}(m_{A}+m_{B})v_{A}^{2}$，解得 $v_{C}=4\\ \\mathrm{m\\cdot s^{-1}}$、$v_{A}=1\\ \\mathrm{m\\cdot s^{-1}}$。故 $B$ 的最大速度为 $1\\ \\mathrm{m\\cdot s^{-1}}$，A错误、B正确。最低点 $C$ 相对 $O$ 点的速度大小为 $v_{C}+v_{A}=5\\ \\mathrm{m\\cdot s^{-1}}$，由 $T-m_{C}g=m_{C}\\frac{(v_{C}+v_{A})^{2}}{L}$ 得 $T=17.5\\ \\mathrm{N}$，C错误。由人船模型，$A$、$B$ 向右移动距离为 $\\frac{m_{C}L}{m_{C}+m_{A}+m_{B}}=\\frac{1}{5}\\ \\mathrm{m}$，D错误。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "人船模型",
+    "动量守恒定律的内容与表达式",
+    "向心力的来源分析（受力分析找指向圆心合力）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><line x1=\"40\" y1=\"155\" x2=\"320\" y2=\"155\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><rect x=\"110\" y=\"125\" width=\"55\" height=\"30\" fill=\"#bbb\" stroke=\"#222\"/><rect x=\"165\" y=\"125\" width=\"55\" height=\"30\" fill=\"#888\" stroke=\"#222\"/><line x1=\"137\" y1=\"125\" x2=\"137\" y2=\"35\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"137\" y1=\"40\" x2=\"255\" y2=\"40\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"137\" cy=\"40\" r=\"5\" fill=\"#222\"/><circle cx=\"265\" cy=\"40\" r=\"10\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"118\" y=\"45\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">O</text><text x=\"262\" y=\"68\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">C</text><text x=\"128\" y=\"145\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">A</text><text x=\"185\" y=\"145\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">B</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><line x1=\"40\" y1=\"155\" x2=\"320\" y2=\"155\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><rect x=\"110\" y=\"125\" width=\"55\" height=\"30\" fill=\"#bbb\" stroke=\"#222\"/><rect x=\"165\" y=\"125\" width=\"55\" height=\"30\" fill=\"#888\" stroke=\"#222\"/><line x1=\"137\" y1=\"125\" x2=\"137\" y2=\"35\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"137\" y1=\"40\" x2=\"255\" y2=\"40\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"137\" cy=\"40\" r=\"5\" fill=\"#222\"/><circle cx=\"265\" cy=\"40\" r=\"10\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"118\" y=\"45\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">O</text><text x=\"262\" y=\"68\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">C</text><text x=\"128\" y=\"145\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">A</text><text x=\"185\" y=\"145\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">B</text></svg>",
+   "id": "mock-douyin28-phys2-7",
+   "no": "7",
+   "options": [
+    "A. 运动过程中，$B$ 的最大速度为 $\\sqrt{3}\\ \\mathrm{m\\cdot s^{-1}}$",
+    "B. $A$、$B$ 刚分离时，$C$ 球的速度为 $4\\ \\mathrm{m\\cdot s^{-1}}$",
+    "C. $C$ 球第一次到达轻杆最低点处细线的拉力为 $13\\ \\mathrm{N}$",
+    "D. $C$ 球第一次摆到最低点过程中，木块 $A$、$B$ 向右移动的距离为 $\\frac{4}{5}\\ \\mathrm{m}$"
+   ],
+   "paperId": "mock-douyin28-phys2",
+   "province": "湖北",
+   "score": 4,
+   "source": "高二仙桃中学12月9日周测物理（抖音28批）",
+   "stem": "质量均为 $1\\ \\mathrm{kg}$ 的木块 $A$ 和 $B$ 并排放在光滑水平面上，$A$ 上固定一竖直轻杆，轻杆上端的 $O$ 点系一长为 $1\\ \\mathrm{m}$ 的细线，细线另一端系一质量为 $0.5\\ \\mathrm{kg}$ 的球 $C$，现将球 $C$ 拉起使细线水平伸直，并由静止释放球 $C$（$g=10\\ \\mathrm{m\\cdot s^{-2}}$）。则下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "人船模型",
+    "相对速度",
+    "圆周运动拉力",
+    "分离条件"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "入射角为 $60^{\\circ}$、固体中折射角为 $45^{\\circ}$，固体折射率 $n_{A}=\\frac{\\sin60^{\\circ}}{\\sin45^{\\circ}}=\\frac{\\sqrt{6}}{2}$，A错误。进入液体时入射角为 $45^{\\circ}$、折射角为 $30^{\\circ}$，液体折射率 $n_{B}=\\frac{\\sin45^{\\circ}}{\\sin30^{\\circ}}=\\sqrt{2}$。因 $n_{A}<n_{B}$，由 $v=\\frac{c}{n}$ 知光在固体中速度较大，B正确；频率不变，C错误；固体相对液体为光疏介质，D正确。故选BD。",
+   "answer": "BD",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "光密介质与光疏介质",
+    "折射率与光速、波长的关系",
+    "折射的综合计算：多层介质"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><path d=\"M110 55 L250 55 A70 70 0 0 1 110 55\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><rect x=\"80\" y=\"125\" width=\"200\" height=\"45\" fill=\"#cfe8f5\" stroke=\"#222\"/><line x1=\"70\" y1=\"15\" x2=\"180\" y2=\"55\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"180\" y1=\"55\" x2=\"225\" y2=\"125\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"225\" y1=\"125\" x2=\"250\" y2=\"168\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"120\" y=\"50\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">30°</text><text x=\"185\" y=\"118\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">45°</text><text x=\"232\" y=\"140\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">60°</text><text x=\"150\" y=\"85\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">固体A</text><text x=\"95\" y=\"150\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">液体B</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><path d=\"M110 55 L250 55 A70 70 0 0 1 110 55\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><rect x=\"80\" y=\"125\" width=\"200\" height=\"45\" fill=\"#cfe8f5\" stroke=\"#222\"/><line x1=\"70\" y1=\"15\" x2=\"180\" y2=\"55\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"180\" y1=\"55\" x2=\"225\" y2=\"125\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"225\" y1=\"125\" x2=\"250\" y2=\"168\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"120\" y=\"50\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">30°</text><text x=\"185\" y=\"118\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">45°</text><text x=\"232\" y=\"140\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">60°</text><text x=\"150\" y=\"85\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">固体A</text><text x=\"95\" y=\"150\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">液体B</text></svg>",
+   "id": "mock-douyin28-phys2-8",
+   "no": "8",
+   "options": [
+    "A. 固体 $A$ 的折射率为 $\\sqrt{2}$",
+    "B. 光在固体 $A$ 中的传播速度大于其在液体 $B$ 中的传播速度",
+    "C. 光在固体 $A$ 中的传播频率高于其在液体 $B$ 中的传播频率",
+    "D. 固体 $A$ 相对于液体 $B$ 为光疏介质"
+   ],
+   "paperId": "mock-douyin28-phys2",
+   "province": "湖北",
+   "score": 6,
+   "source": "高二仙桃中学12月9日周测物理（抖音28批）",
+   "stem": "一束光从半球形固体 $A$ 的圆心处射入，之后又进入液体 $B$ 中，光路如图所示：光在空气中与固体 $A$ 平面成 $30^{\\circ}$ 角射入圆心，在固体中折射光线与竖直法线成 $45^{\\circ}$ 角，沿半径方向射出球面时不偏折，与液体 $B$ 液面成 $45^{\\circ}$ 角射向液体，在液体中折射光线与液面成 $60^{\\circ}$ 角。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "多层介质折射",
+    "折射率计算",
+    "光疏光密",
+    "光速比较"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "弹簧弹性势能最大时两球速度相等，由动量守恒 $m_{A}v_{1}+m_{B}v_{2}=(m_{A}+m_{B})v_{共}$ 得 $v_{共}=3\\ \\mathrm{m\\cdot s^{-1}}$，A错误。最大弹性势能等于初动能与共同速度时动能之差：$E_{p\\max}=\\frac{1}{2}m_{A}v_{1}^{2}+\\frac{1}{2}m_{B}v_{2}^{2}-\\frac{1}{2}(m_{A}+m_{B})v_{共}^{2}=12\\ \\mathrm{J}$，B正确。由速度增量规律，$A$ 球速度在 $0$ 到 $6\\ \\mathrm{m\\cdot s^{-1}}$ 之间变化、不会向左，C错误；$B$ 球速度在 $2\\ \\mathrm{m\\cdot s^{-1}}$ 到 $4\\ \\mathrm{m\\cdot s^{-1}}$ 之间变化、不会向左，D正确。故选BD。",
+   "answer": "BD",
+   "checkpointTags": [
+    "滑块—弹簧模型",
+    "动量守恒定律的内容与表达式",
+    "弹性势能与弹力做功"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><line x1=\"80\" y1=\"55\" x2=\"320\" y2=\"55\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"80\" y1=\"135\" x2=\"320\" y2=\"135\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"95\" cy=\"55\" r=\"9\" fill=\"#333\"/><circle cx=\"95\" cy=\"135\" r=\"9\" fill=\"#333\"/><path d=\"M95 64 l-8 8 l16 8 l-16 8 l16 8 l-16 8 l16 8 l-8 8\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"55\" y=\"60\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">P A</text><text x=\"325\" y=\"60\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">Q</text><text x=\"55\" y=\"140\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">M B</text><text x=\"325\" y=\"140\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">N</text><text x=\"105\" y=\"40\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">v1=6</text><text x=\"105\" y=\"165\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">v2=2</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><line x1=\"80\" y1=\"55\" x2=\"320\" y2=\"55\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"80\" y1=\"135\" x2=\"320\" y2=\"135\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"95\" cy=\"55\" r=\"9\" fill=\"#333\"/><circle cx=\"95\" cy=\"135\" r=\"9\" fill=\"#333\"/><path d=\"M95 64 l-8 8 l16 8 l-16 8 l16 8 l-16 8 l16 8 l-8 8\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"55\" y=\"60\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">P A</text><text x=\"325\" y=\"60\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">Q</text><text x=\"55\" y=\"140\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">M B</text><text x=\"325\" y=\"140\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">N</text><text x=\"105\" y=\"40\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">v1=6</text><text x=\"105\" y=\"165\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">v2=2</text></svg>",
+   "id": "mock-douyin28-phys2-9",
+   "no": "9",
+   "options": [
+    "A. 弹簧的弹性势能最大时，$A$ 球的速度为 $4\\ \\mathrm{m\\cdot s^{-1}}$",
+    "B. 弹簧的弹性势能的最大值是 $12\\ \\mathrm{J}$",
+    "C. $A$ 球有时向右运动，有时向左运动",
+    "D. $B$ 球不可能向左运动，且 $B$ 球速度大小范围为 $2\\ \\mathrm{m\\cdot s^{-1}}\\leq v_{B}\\leq4\\ \\mathrm{m\\cdot s^{-1}}$"
+   ],
+   "paperId": "mock-douyin28-phys2",
+   "province": "湖北",
+   "score": 6,
+   "source": "高二仙桃中学12月9日周测物理（抖音28批）",
+   "stem": "$PQ$、$MN$ 是两根足够长且水平放置的固定光滑杆，杆上穿有质量分别为 $m_{A}=2\\ \\mathrm{kg}$、$m_{B}=6\\ \\mathrm{kg}$ 的 $A$、$B$ 两球（球可在杆上自由滑动），开始时用一轻质弹簧将 $A$、$B$ 连接，弹簧刚好处于原长。现突然分别给 $A$、$B$ 施加一瞬时冲量，使二球同时获得 $v_{1}=6\\ \\mathrm{m\\cdot s^{-1}}$、$v_{2}=2\\ \\mathrm{m\\cdot s^{-1}}$ 的初速度（方向均向右）。则在以后的运动过程中（球未滑离杆），下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "双杆弹簧模型",
+    "共同速度",
+    "最大弹性势能",
+    "速度范围"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "乙滑到甲底端时，由水平动量守恒 $m_{甲}v_{甲}=m_{乙}v_{乙}$ 与机械能守恒 $m_{乙}gR=\\frac{1}{2}m_{甲}v_{甲}^{2}+\\frac{1}{2}m_{乙}v_{乙}^{2}$，解得 $v_{甲}=1\\ \\mathrm{m\\cdot s^{-1}}$、$v_{乙}=4\\ \\mathrm{m\\cdot s^{-1}}$。由人船模型甲向左移动 $0.2\\ \\mathrm{m}$，A错误。乙对轨道压力满足 $F_{N}-m_{乙}g=m_{乙}\\frac{(v_{甲}+v_{乙})^{2}}{R}$，得 $F_{N}=7\\ \\mathrm{N}$，B正确。乙与丙共同速度为 $1\\ \\mathrm{m\\cdot s^{-1}}$，弹簧最大弹性势能 $E_{p\\max}=\\frac{1}{2}m_{乙}v_{乙}^{2}-\\frac{1}{2}(m_{乙}+m_{丙})\\times1^{2}=1.2\\ \\mathrm{J}$，C正确。乙被弹簧弹回后速度大小为 $2\\ \\mathrm{m\\cdot s^{-1}}$ 向左，再与甲相互作用后最终速度大小为 $0.4\\ \\mathrm{m\\cdot s^{-1}}$，D错误。故选BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "人船模型",
+    "滑块—弹簧模型",
+    "滑块—斜面与圆弧轨道模型",
+    "动量守恒定律的内容与表达式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><path d=\"M50 35 L95 35 Q95 125 170 140 L330 140\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><rect x=\"62\" y=\"22\" width=\"24\" height=\"18\" fill=\"#bbb\" stroke=\"#222\"/><text x=\"55\" y=\"90\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">甲 R=1m</text><text x=\"62\" y=\"18\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">乙</text><path d=\"M245 132 l8-10 l8 20 l8-20 l8 20 l8-10\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><rect x=\"290\" y=\"118\" width=\"30\" height=\"22\" fill=\"#bbb\" stroke=\"#222\"/><text x=\"298\" y=\"112\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">丙</text><line x1=\"35\" y1=\"145\" x2=\"340\" y2=\"145\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><path d=\"M50 35 L95 35 Q95 125 170 140 L330 140\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><rect x=\"62\" y=\"22\" width=\"24\" height=\"18\" fill=\"#bbb\" stroke=\"#222\"/><text x=\"55\" y=\"90\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">甲 R=1m</text><text x=\"62\" y=\"18\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">乙</text><path d=\"M245 132 l8-10 l8 20 l8-20 l8 20 l8-10\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><rect x=\"290\" y=\"118\" width=\"30\" height=\"22\" fill=\"#bbb\" stroke=\"#222\"/><text x=\"298\" y=\"112\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">丙</text><line x1=\"35\" y1=\"145\" x2=\"340\" y2=\"145\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/></svg>",
+   "id": "mock-douyin28-phys2-10",
+   "no": "10",
+   "options": [
+    "A. 滑块乙滑到甲底端时，甲向左移动的距离为 $0.4\\ \\mathrm{m}$",
+    "B. 滑块乙滑到甲底端时，乙对轨道的压力大小为 $7\\ \\mathrm{N}$",
+    "C. 弹簧的最大弹性势能为 $1.2\\ \\mathrm{J}$",
+    "D. 滑块乙的最终速度大小为 $0.5\\ \\mathrm{m\\cdot s^{-1}}$"
+   ],
+   "paperId": "mock-douyin28-phys2",
+   "province": "湖北",
+   "score": 6,
+   "source": "高二仙桃中学12月9日周测物理（抖音28批）",
+   "stem": "光滑的水平面上放着一半径为 $R=1\\ \\mathrm{m}$、质量为 $m_{甲}=0.8\\ \\mathrm{kg}$ 的带 $\\frac{1}{4}$ 光滑圆弧轨道的滑块甲，圆弧轨道与水平面相切，质量为 $m_{丙}=0.6\\ \\mathrm{kg}$ 的滑块丙静止在甲的右侧，其左端固定有一轻弹簧。质量为 $m_{乙}=0.2\\ \\mathrm{kg}$ 的滑块乙从甲轨道的最高点由静止释放，经过一段时间滑到轨道的最低点，然后滑块乙通过轻弹簧与滑块丙发生相互作用，滑块乙、丙均可视为质点，重力加速度 $g$ 取 $10\\ \\mathrm{m\\cdot s^{-2}}$，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "人船模型",
+    "圆弧轨道压力",
+    "弹簧最大势能",
+    "多过程动量守恒"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)分压式接法要求滑动变阻器总阻值较小，选 $R_{1}$ 即F；电源电动势 $3.0\\ \\mathrm{V}$，电压表选 $0\\sim3\\ \\mathrm{V}$ 的 $V_{1}$ 即B；待测电阻约 $5\\ \\Omega$，电流最大值约 $0.6\\ \\mathrm{A}$，电流表选 $A_{1}$ 即D。待测电阻较小，满足小电阻外接法，且要求电压从零调节，故选分压式、外接法的电路A。\n(2)由 $R=\\rho\\frac{l}{S}$、$S=\\pi\\left(\\frac{d}{2}\\right)^{2}$ 得 $\\rho=\\frac{\\pi R d^{2}}{4l}$。\n(3)螺旋测微器读数为 $0\\ \\mathrm{mm}+35.0\\times0.01\\ \\mathrm{mm}=0.350\\ \\mathrm{mm}$。\n(4)读数误差属于偶然误差，A错误；$U$-$I$ 图像法可减小偶然误差，B正确；电表内阻引起的误差属于系统误差，C正确；外接法中电压表分流使电流测量值偏大，电阻及电阻率测量值偏小，D错误。故(4)选BC。",
+   "answer": "(1)F；B；D；A　(2)$\\rho=\\frac{\\pi R d^{2}}{4l}$　(3)0.350　(4)BC",
+   "checkpointTags": [
+    "伏安法内接法与外接法的选择判据",
+    "滑动变阻器限流接法与分压接法的选择判据",
+    "螺旋测微器的读数",
+    "内接法与外接法的误差及修正方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><text x=\"20\" y=\"35\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">图1 A:分压+外接 B:分压+内接</text><text x=\"20\" y=\"65\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">图1 C:限流+外接 D:限流+内接</text><rect x=\"60\" y=\"90\" width=\"180\" height=\"60\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"75\" y=\"115\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">图2 螺旋测微器</text><text x=\"75\" y=\"140\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">固定刻度0mm 可动35.0格</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><text x=\"20\" y=\"35\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">图1 A:分压+外接 B:分压+内接</text><text x=\"20\" y=\"65\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">图1 C:限流+外接 D:限流+内接</text><rect x=\"60\" y=\"90\" width=\"180\" height=\"60\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"75\" y=\"115\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">图2 螺旋测微器</text><text x=\"75\" y=\"140\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">固定刻度0mm 可动35.0格</text></svg>",
+   "id": "mock-douyin28-phys2-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-douyin28-phys2",
+   "province": "湖北",
+   "score": 6,
+   "source": "高二仙桃中学12月9日周测物理（抖音28批）",
+   "stem": "某实验小组在利用实验室提供的器材测量一种金属电阻丝的电阻率时，先用多用电表欧姆挡粗测了金属电阻丝的阻值约为 $5\\ \\Omega$，为了更精确地测量这根金属电阻丝的阻值，进而测得其电阻率，实验小组采用伏安法继续进行测量。现有实验器材如下：A. 电源 $E$（电动势 $3.0\\ \\mathrm{V}$，内阻约 $0.5\\ \\Omega$）；B. 电压表 $V_{1}$（$0\\sim3\\ \\mathrm{V}$，内阻约 $3\\ \\mathrm{k\\Omega}$）；C. 电压表 $V_{2}$（$0\\sim15\\ \\mathrm{V}$，内阻约 $15\\ \\mathrm{k\\Omega}$）；D. 电流表 $A_{1}$（$0\\sim0.6\\ \\mathrm{A}$，内阻约 $0.125\\ \\Omega$）；E. 电流表 $A_{2}$（$0\\sim3\\ \\mathrm{A}$，内阻约 $0.025\\ \\Omega$）；F. 滑动变阻器 $R_{1}$（$0\\sim5\\ \\Omega$，$3\\ \\mathrm{A}$）；G. 滑动变阻器 $R_{2}$（$0\\sim1750\\ \\Omega$，$1.5\\ \\mathrm{A}$）；H. 开关 $S$ 和导线若干。图1中四种电路为：A为滑动变阻器分压式接法、电流表外接法；B为分压式、电流表内接法；C为限流式、电流表外接法；D为限流式、电流表内接法。图2螺旋测微器固定刻度读数为 $0\\ \\mathrm{mm}$，可动刻度第 $35.0$ 格与固定刻度水平线对齐。\n(1)为了调节方便，测量准确，并能在实验中获得尽可能大的电压调节范围，滑动变阻器应选用____，连接电路时，电压表应选____、电流表应选____（均选填选项前的字母）；实验电路应选图1中的____。\n(2)若测出其电阻为 $R$，再测出其长度 $l$ 和直径 $d$，就可以计算出所用材料的电阻率，即 $\\rho=$____。（$\\rho$ 的表达式可以用 $R$、$l$、$d$ 表示）\n(3)如图2所示，实验小组使用螺旋测微器测得金属电阻丝的直径为____$\\mathrm{mm}$。\n(4)关于本次实验中产生的误差，下列说法中正确的是____（本实验所用测量仪器均已校准）（选填选项前的字母）。A. 用螺旋测微器测量金属电阻丝直径时，由于读数引起的误差属于系统误差；B. 用 $U$-$I$ 图像处理实验数据求金属电阻丝电阻可减小偶然误差；C. 由于电流表或电压表内阻的影响引起的误差属于系统误差；D. 本实验电阻率测量值大于真实值。",
+   "subject": "物理",
+   "tags": [
+    "测电阻率",
+    "分压外接法",
+    "螺旋测微器读数",
+    "系统误差与偶然误差"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)$V_{1}$ 内阻 $1\\ \\mathrm{k\\Omega}$，量程扩大为原来的5倍需串联 $4\\ \\mathrm{k\\Omega}$ 电阻，即 $R_{2}$，改装后表盘示数 $U$ 对应实际电压 $5U$。\n(2)①闭合开关前滑片应滑到输出电压为零的 $a$ 端，保护电路。\n(3)设 $V_{2}$ 满偏电压为 $U_{g}$。忽略 $V_{2}$ 分流时，$5U=(R+R_{x})\\frac{U_{g}}{R_{x}}$，即 $U=\\frac{U_{g}}{5R_{x}}R+\\frac{U_{g}}{5}$。由纵截距 $b=\\frac{U_{g}}{5}=0.3\\ \\mathrm{V}$ 得 $U_{g}=1.5\\ \\mathrm{V}$；由斜率 $k=\\frac{U_{g}}{5R_{x}}=6.0\\times10^{-3}\\ \\mathrm{A}$ 得 $R_{x}=50\\ \\Omega$。考虑 $V_{2}$ 分流，实际测得的是 $R_{x}$ 与 $V_{2}$ 内阻的并联值，故测量值小于真实值。\n(4)将 $R_{1}$ 与 $V_{2}$ 串联后，新图像纵截距满足 $b'=\\frac{U_{g}+I_{V}R_{1}}{5}=1.2\\ \\mathrm{V}$，其中 $I_{V}$ 为 $V_{2}$ 满偏时流过 $V_{2}$ 的电流。代入 $U_{g}=1.5\\ \\mathrm{V}$、$R_{1}=3\\ \\mathrm{k\\Omega}$ 得 $I_{V}=1.5\\times10^{-3}\\ \\mathrm{A}$，$V_{2}$ 内阻 $R_{V2}=\\frac{U_{g}}{I_{V}}=1000\\ \\Omega$。由 $\\frac{R_{x}R_{V2}}{R_{x}+R_{V2}}=50\\ \\Omega$ 解得 $R_{x}\\approx52.6\\ \\Omega$。",
+   "answer": "(1)与 $R_{2}$ 串联（题给）　(2)①$a$　(3)50；小于　(4)52.6",
+   "checkpointTags": [
+    "改装为电压表",
+    "改装后量程与倍率 n 的关系计算",
+    "图像纵轴不从零开始时的截距与斜率处理",
+    "内接法与外接法的误差及修正方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><rect x=\"35\" y=\"35\" width=\"190\" height=\"105\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"45\" y=\"60\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">甲: R与Rx串联, V2测Rx</text><text x=\"45\" y=\"85\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">改装V1(R2串联)测R+Rx</text><text x=\"45\" y=\"110\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">滑动变阻器分压 a-b, 滑片P</text><line x1=\"255\" y1=\"140\" x2=\"255\" y2=\"40\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"255\" y1=\"140\" x2=\"345\" y2=\"140\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"255\" y1=\"105\" x2=\"335\" y2=\"55\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"260\" y=\"35\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">U</text><text x=\"320\" y=\"160\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">R</text><text x=\"258\" y=\"102\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">b</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><rect x=\"35\" y=\"35\" width=\"190\" height=\"105\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"45\" y=\"60\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">甲: R与Rx串联, V2测Rx</text><text x=\"45\" y=\"85\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">改装V1(R2串联)测R+Rx</text><text x=\"45\" y=\"110\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">滑动变阻器分压 a-b, 滑片P</text><line x1=\"255\" y1=\"140\" x2=\"255\" y2=\"40\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"255\" y1=\"140\" x2=\"345\" y2=\"140\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"255\" y1=\"105\" x2=\"335\" y2=\"55\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"260\" y=\"35\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">U</text><text x=\"320\" y=\"160\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">R</text><text x=\"258\" y=\"102\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">b</text></svg>",
+   "id": "mock-douyin28-phys2-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-douyin28-phys2",
+   "province": "湖北",
+   "score": 10,
+   "source": "高二仙桃中学12月9日周测物理（抖音28批）",
+   "stem": "某实验小组用两个电压表 $V_{1}$ 和 $V_{2}$ 测量阻值约几十欧的电阻 $R_{x}$，$V_{2}$ 的表盘仅零刻度线和满偏刻度线清晰可见，可选用的实验器材有：电压表 $V_{1}$（量程 $0\\sim3\\ \\mathrm{V}$，内阻 $1\\ \\mathrm{k\\Omega}$）；电压表 $V_{2}$（量程未知、内阻较大）；定值电阻 $R_{1}=3\\ \\mathrm{k\\Omega}$；定值电阻 $R_{2}=4\\ \\mathrm{k\\Omega}$；电阻箱 $R$（阻值范围 $0\\sim999.9\\ \\Omega$）；滑动变阻器（最大阻值 $20\\ \\Omega$）；学生电源 $E$（电动势 $15\\ \\mathrm{V}$，内阻很小）；开关 $S$；导线若干。图甲电路中，滑动变阻器采用分压式接法（$a$、$b$ 为两端，滑片为 $P$，$P$ 在 $a$ 端时输出电压为零），其输出端接电阻箱 $R$ 与待测电阻 $R_{x}$ 的串联支路，电压表 $V_{2}$ 并联在 $R_{x}$ 两端，改装后的电压表（$V_{1}$ 与 $R_{2}$ 串联）并联在 $R$ 与 $R_{x}$ 串联支路两端。图乙为 $U$-$R$ 图像（$U$ 为 $V_{1}$ 表盘示数，$R$ 为电阻箱阻值），图像为一条不过原点的倾斜直线。\n(1)为了满足测量需要，将电压表 $V_{1}$ 改装为量程是原来5倍的电压表，将 $V_{1}$ 与 $R_{2}$ 串联进行改装。\n(2)实验测量电路如图甲所示，实验步骤为：①连接好电路后，闭合开关前应将滑动变阻器滑片 $P$ 滑到____（选填“$a$”或“$b$”）端；②闭合开关，多次改变电阻箱接入电路阻值 $R$，同时移动滑动变阻器滑片，每次都让电压表 $V_{2}$ 满偏，记录多组电阻箱阻值 $R$ 和对应电压表 $V_{1}$（量程 $0\\sim3\\ \\mathrm{V}$）表盘的示数 $U$。\n(3)根据记录的 $U$ 和 $R$ 作出的图像如图乙，纵截距为 $b=0.3\\ \\mathrm{V}$、斜率为 $k=6.0\\times10^{-3}\\ \\mathrm{A}$，若忽略电压表 $V_{2}$ 的分流作用，则 $R_{x}=$____$\\Omega$（保留两位有效数字）；考虑到电压表 $V_{2}$ 内阻的影响，此测量值____（选填“大于”或“小于”）真实值。\n(4)为进一步修正 $V_{2}$ 内阻造成的系统误差，在图甲电路中，将定值电阻 $R_{1}$ 与电压表 $V_{2}$ 串联后并联在 $R_{x}$ 两端，其他元件和电路连接方式不变。重复上述实验，每次都让电压表 $V_{2}$ 满偏，重新绘制 $U$-$R$ 图像，新绘制图像的纵截距 $b'=1.2\\ \\mathrm{V}$，结合两个图像计算出修正后 $R_{x}$ 的阻值为____$\\Omega$（保留三位有效数字）。",
+   "subject": "物理",
+   "tags": [
+    "电压表改装",
+    "图像斜率截距",
+    "分流误差修正",
+    "满偏电压"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)重力为恒力，冲量大小 $I=mgt$，方向与重力方向相同，竖直向下。\n(2)取竖直向上为正方向，设弹簧弹力平均大小为 $F$。由动量定理 $(F-mg)t=m\\cdot\\frac{1}{2}v-(-mv)=\\frac{3}{2}mv$，解得 $F=\\frac{3mv}{2t}+mg$。",
+   "answer": "(1)$I=mgt$，方向竖直向下　(2)$F=\\frac{3mv}{2t}+mg$",
+   "checkpointTags": [
+    "冲量的定义与单位",
+    "动量定理的内容与应用流程",
+    "变力的冲量与 F-t 图像"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><line x1=\"120\" y1=\"25\" x2=\"240\" y2=\"25\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M180 25 l-14 14 l28 14 l-28 14 l28 14 l-28 14 l14 14\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"125\" r=\"16\" fill=\"#333\"/><line x1=\"215\" y1=\"110\" x2=\"215\" y2=\"145\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"222\" y=\"135\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">v向下</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><line x1=\"120\" y1=\"25\" x2=\"240\" y2=\"25\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M180 25 l-14 14 l28 14 l-28 14 l28 14 l-28 14 l14 14\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"125\" r=\"16\" fill=\"#333\"/><line x1=\"215\" y1=\"110\" x2=\"215\" y2=\"145\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"222\" y=\"135\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">v向下</text></svg>",
+   "id": "mock-douyin28-phys2-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin28-phys2",
+   "province": "湖北",
+   "score": 8,
+   "source": "高二仙桃中学12月9日周测物理（抖音28批）",
+   "stem": "悬挂于竖直弹簧下端的小球质量为 $m$，运动速度的大小为 $v$，方向向下；经过时间 $t$，小球的速度大小为 $\\frac{1}{2}v$，方向变为向上。忽略空气阻力，重力加速度为 $g$，求该运动过程中\n(1)小球所受重力冲量 $I$ 的大小和方向；\n(2)小球所受弹簧弹力的平均大小 $F$。",
+   "subject": "物理",
+   "tags": [
+    "重力冲量",
+    "动量定理",
+    "平均弹力",
+    "变力冲量"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "由波形图得振幅 $A=5\\ \\mathrm{cm}$、波长 $\\lambda=4\\ \\mathrm{m}$。$3\\ \\mathrm{s}$ 内每列波传播 $6\\ \\mathrm{m}$，波速 $v=\\frac{6}{3}\\ \\mathrm{m\\cdot s^{-1}}=2\\ \\mathrm{m\\cdot s^{-1}}$，周期 $T=\\frac{\\lambda}{v}=2\\ \\mathrm{s}$。\n(1)左侧波到达 $P$ 点需时 $\\frac{4}{2}\\ \\mathrm{s}=2\\ \\mathrm{s}$，右侧波到达 $P$ 点需时 $\\frac{10}{2}\\ \\mathrm{s}=5\\ \\mathrm{s}$。$0\\sim2\\ \\mathrm{s}$ 内 $P$ 不振动；$2\\sim5\\ \\mathrm{s}$ 内 $P$ 只受左侧波作用，振动时间为 $3\\ \\mathrm{s}=\\frac{3}{2}T$，路程为 $6A=30\\ \\mathrm{cm}$。$5\\ \\mathrm{s}$ 后两列波都到达 $P$ 点，$P$ 到两波源的路程差为 $10\\ \\mathrm{m}-4\\ \\mathrm{m}=6\\ \\mathrm{m}=\\frac{3}{2}\\lambda$，两波源同相起振，故 $P$ 为振动减弱点，合振幅为零，不再振动。总路程为 $30\\ \\mathrm{cm}$。\n(2)设加强点坐标为 $x$，路程差 $\\Delta r=(8-x)-(x+6)=2-2x$（单位为 $\\mathrm{m}$）。加强条件 $\\Delta r=n\\lambda=4n$（$n$ 为整数），得 $x=1-2n$。在 $-6\\ \\mathrm{m}\\leq x\\leq8\\ \\mathrm{m}$ 内，$x$ 依次为 $-5\\ \\mathrm{m}$、$-3\\ \\mathrm{m}$、$-1\\ \\mathrm{m}$、$1\\ \\mathrm{m}$、$3\\ \\mathrm{m}$、$5\\ \\mathrm{m}$、$7\\ \\mathrm{m}$。",
+   "answer": "(1)$30\\ \\mathrm{cm}$　(2)$x=-5\\ \\mathrm{m}$、$-3\\ \\mathrm{m}$、$-1\\ \\mathrm{m}$、$1\\ \\mathrm{m}$、$3\\ \\mathrm{m}$、$5\\ \\mathrm{m}$、$7\\ \\mathrm{m}$",
+   "checkpointTags": [
+    "波的叠加原理",
+    "路程差与振动加强减弱的判断",
+    "质点振动的路程与位移计算",
+    "波长、频率与波速"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><line x1=\"30\" y1=\"95\" x2=\"340\" y2=\"95\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"175\" y1=\"95\" x2=\"175\" y2=\"25\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M45 95 Q65 145 85 95 T125 45 T165 95 T205 145\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M215 95 Q235 145 255 95 T295 45 T335 95\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"35\" y=\"115\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">-6</text><text x=\"125\" y=\"115\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">P-2</text><text x=\"185\" y=\"115\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">Q₁</text><text x=\"320\" y=\"115\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">8</text><text x=\"180\" y=\"35\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">y (cm) 振幅5</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><line x1=\"30\" y1=\"95\" x2=\"340\" y2=\"95\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><line x1=\"175\" y1=\"95\" x2=\"175\" y2=\"25\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M45 95 Q65 145 85 95 T125 45 T165 95 T205 145\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M215 95 Q235 145 255 95 T295 45 T335 95\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"35\" y=\"115\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">-6</text><text x=\"125\" y=\"115\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">P-2</text><text x=\"185\" y=\"115\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">Q₁</text><text x=\"320\" y=\"115\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">8</text><text x=\"180\" y=\"35\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">y (cm) 振幅5</text></svg>",
+   "id": "mock-douyin28-phys2-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-douyin28-phys2",
+   "province": "湖北",
+   "score": 12,
+   "source": "高二仙桃中学12月9日周测物理（抖音28批）",
+   "stem": "$x$ 轴上两波源的平衡位置坐标分别为 $x=-6\\ \\mathrm{m}$ 和 $x=8\\ \\mathrm{m}$，$t=0$ 时两波源同时开始沿 $y$ 轴方向振动，产生的两列简谐横波沿 $x$ 轴相向传播，$t=3\\ \\mathrm{s}$ 时的波形如图所示：振幅为 $5\\ \\mathrm{cm}$，波长为 $4\\ \\mathrm{m}$，左侧波的波前到达 $x=0$ 处、右侧波的波前到达 $x=2\\ \\mathrm{m}$ 处，两波源起振方向相同。质点 $P$ 的平衡位置坐标为 $x_{P}=-2\\ \\mathrm{m}$，质点 $Q$ 的平衡位置坐标为 $x_{Q}=1\\ \\mathrm{m}$。求：\n(1)$0\\sim10\\ \\mathrm{s}$ 内质点 $P$ 通过的路程；\n(2)$-6\\ \\mathrm{m}\\leq x\\leq8\\ \\mathrm{m}$ 间振动加强点有哪些。",
+   "subject": "物理",
+   "tags": [
+    "波的叠加",
+    "振动加强减弱",
+    "质点路程",
+    "波前到达时间"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)滑块 $A$ 刚好减速滑过传送带，离开传送带时速度等于传送带速度 $4\\ \\mathrm{m\\cdot s^{-1}}$。$A$、$B$ 质量相等且发生弹性碰撞，速度交换，故 $B$ 第1次被碰撞后的速度大小为 $4\\ \\mathrm{m\\cdot s^{-1}}$。$B$ 第1次刚滑上圆弧体时 $C$ 静止，由牛顿第二定律 $F_{N}-m_{B}g=m_{B}\\frac{v_{B}^{2}}{R}$，代入数据得支持力 $F_{N}=30\\ \\mathrm{N}$。\n(2)设 $A$ 滑上传送带时速度为 $v_{A}$，在传送带上由动能定理 $-\\mu m_{A}gL=\\frac{1}{2}m_{A}\\times4^{2}-\\frac{1}{2}m_{A}v_{A}^{2}$，解得 $v_{A}=5\\ \\mathrm{m\\cdot s^{-1}}$。弹簧弹性势能全部转化为 $A$ 的动能，$E_{p}=\\frac{1}{2}m_{A}v_{A}^{2}=12.5\\ \\mathrm{J}$。\n(3)$B$ 在 $C$ 上上升到最大高度时两者速度相等，设为 $v_{共}$。水平动量守恒 $m_{B}v_{B}=(m_{B}+m_{C})v_{共}$，得 $v_{共}=1\\ \\mathrm{m\\cdot s^{-1}}$；机械能守恒 $\\frac{1}{2}m_{B}v_{B}^{2}=\\frac{1}{2}(m_{B}+m_{C})v_{共}^{2}+m_{B}gh$，解得最大高度 $h=0.6\\ \\mathrm{m}$。",
+   "answer": "(1)$4\\ \\mathrm{m\\cdot s^{-1}}$；$30\\ \\mathrm{N}$　(2)$12.5\\ \\mathrm{J}$　(3)$0.6\\ \\mathrm{m}$",
+   "checkpointTags": [
+    "传送带模型初步",
+    "弹性碰撞及其规律",
+    "滑块—斜面与圆弧轨道模型",
+    "动量守恒定律的内容与表达式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><line x1=\"25\" y1=\"135\" x2=\"345\" y2=\"135\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M35 125 l8-10 l8 20 l8-20 l8 20 l8-10\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><rect x=\"85\" y=\"112\" width=\"28\" height=\"23\" fill=\"#bbb\" stroke=\"#222\"/><rect x=\"130\" y=\"128\" width=\"110\" height=\"14\" rx=\"7\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><rect x=\"255\" y=\"112\" width=\"28\" height=\"23\" fill=\"#bbb\" stroke=\"#222\"/><path d=\"M300 135 Q330 130 338 90 L338 135 Z\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"92\" y=\"108\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">A</text><text x=\"262\" y=\"108\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">B</text><text x=\"322\" y=\"150\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">C</text><text x=\"150\" y=\"160\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">传送带0.9m →4</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 180\" width=\"360\" height=\"180\"><line x1=\"25\" y1=\"135\" x2=\"345\" y2=\"135\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M35 125 l8-10 l8 20 l8-20 l8 20 l8-10\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><rect x=\"85\" y=\"112\" width=\"28\" height=\"23\" fill=\"#bbb\" stroke=\"#222\"/><rect x=\"130\" y=\"128\" width=\"110\" height=\"14\" rx=\"7\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><rect x=\"255\" y=\"112\" width=\"28\" height=\"23\" fill=\"#bbb\" stroke=\"#222\"/><path d=\"M300 135 Q330 130 338 90 L338 135 Z\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"92\" y=\"108\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">A</text><text x=\"262\" y=\"108\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">B</text><text x=\"322\" y=\"150\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">C</text><text x=\"150\" y=\"160\" font-size=\"13\" fill=\"#222\" font-family=\"sans-serif\">传送带0.9m →4</text></svg>",
+   "id": "mock-douyin28-phys2-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin28-phys2",
+   "province": "湖北",
+   "score": 18,
+   "source": "高二仙桃中学12月9日周测物理（抖音28批）",
+   "stem": "长为 $0.9\\ \\mathrm{m}$ 的水平传送带以 $4\\ \\mathrm{m\\cdot s^{-1}}$ 的速度沿顺时针方向匀速转动，传送带的上表面与水平面相平且平滑连接，轻弹簧左端连接在固定挡板上。滑块 $A$、$B$ 的质量均为 $1\\ \\mathrm{kg}$，带圆弧面的滑块 $C$ 的质量为 $3\\ \\mathrm{kg}$，圆弧所对的圆心角为 $90^{\\circ}$，半径为 $0.8\\ \\mathrm{m}$，底端与水平面相切。开始时 $A$、$B$、$C$ 均处于静止，现用力将滑块 $A$ 向左压缩轻弹簧至某一位置，由静止释放滑块 $A$（$A$ 到达传送带前已与弹簧分离），滑块 $A$ 刚好能减速滑过传送带，并与滑块 $B$ 发生弹性碰撞。滑块 $A$ 与传送带间的动摩擦因数 $0.5$，其余所有接触面均光滑，不计滑块 $A$、$B$ 的大小，$g$ 取 $10\\ \\mathrm{m\\cdot s^{-2}}$，求：\n(1)滑块 $B$ 第1次被碰撞后的速度大小及第1次刚滑上圆弧体时受到的支持力大小；\n(2)轻弹簧被压缩后具有的弹性势能；\n(3)滑块 $B$ 在滑块 $C$ 上能上升的最大高度。",
+   "subject": "物理",
+   "tags": [
+    "传送带减速",
+    "等质量弹性碰撞",
+    "圆弧支持力",
+    "弹簧弹性势能"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

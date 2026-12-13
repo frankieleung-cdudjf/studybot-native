@@ -1,0 +1,99 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin28-math2",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "一组随机数中只要含有 $1,2,3,4$ 中的任一数字，即表示三次发射至少有一次击中目标。逐组检查，三个数字均不在 $1,2,3,4$ 中的只有 $956$、$556$、$989$ 共 $3$ 组，故至少有一次击中的有 $20-3=17$ 组。用频率估计概率，所求概率约为 $\\frac{17}{20}=0.85$。",
+   "answer": "$\\frac{17}{20}$（即 $0.85$）",
+   "checkpointTags": [
+    "用随机数模拟估计概率",
+    "频率的稳定性与频率估计概率",
+    "概率模型的建立与辨析"
+   ],
+   "id": "mock-douyin28-math2-9",
+   "no": "9",
+   "options": [],
+   "paperId": "mock-douyin28-math2",
+   "province": "全国",
+   "score": 5,
+   "source": "高二数学周练16（抖音28批）",
+   "stem": "采取随机模拟的方法估计某型号防空导弹击中目标的概率，先由计算器算出 $0$ 到 $9$ 之间取整数值的随机数，指定 $1,2,3,4$ 表示击中目标，$5,6,7,8,9,0$ 表示未击中目标，以三个随机数为一组，代表三次发射的结果，经随机数模拟产生了 $20$ 组随机数：$107$，$956$，$181$，$935$，$271$，$832$，$612$，$458$，$329$，$683$，$331$，$257$，$393$，$027$，$556$，$498$，$730$，$113$，$537$，$989$。根据以上数据，估计该型号防空导弹三次发射至少有一次击中目标的概率为____。",
+   "subject": "数学",
+   "tags": [
+    "随机模拟",
+    "随机数",
+    "频率估计概率",
+    "至少一次击中",
+    "逐组计数"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）各组频率依次为 $0.10$、$0.15$、$0.20$、$0.30$、$0.15$、$0.10$。前三组频率之和为 $0.45<0.5$，前四组频率之和为 $0.75>0.5$，故中位数在 $[70,80)$ 内。设中位数为 $m$，则 $0.45+0.03(m-70)=0.5$，解得 $m=70+\\frac{5}{3}=71\\frac{2}{3}$。平均数为 $45\\cdot0.10+55\\cdot0.15+65\\cdot0.20+75\\cdot0.30+85\\cdot0.15+95\\cdot0.10=70.5$。（2）第 $5$ 组有 $200\\cdot0.015\\cdot10=30$ 人，第 $6$ 组有 $200\\cdot0.010\\cdot10=20$ 人。按分层抽样从第 $5$ 组抽 $30\\cdot\\frac{5}{30+20}=3$ 人，从第 $6$ 组抽 $20\\cdot\\frac{5}{30+20}=2$ 人。记第 $5$ 组的 $3$ 人为 $a_{1},a_{2},a_{3}$，第 $6$ 组的 $2$ 人为 $b_{1},b_{2}$，从 $5$ 人中随机抽取 $2$ 人共有 $10$ 种等可能结果，其中 $90$ 分以上恰有 $1$ 人的结果为 $(a_{1},b_{1})$、$(a_{1},b_{2})$、$(a_{2},b_{1})$、$(a_{2},b_{2})$、$(a_{3},b_{1})$、$(a_{3},b_{2})$，共 $6$ 种。故所求概率为 $\\frac{6}{10}=\\frac{3}{5}$。",
+   "answer": "（1）中位数为 $71\\frac{2}{3}$，平均数为 $70.5$；（2）$\\frac{3}{5}$",
+   "checkpointTags": [
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "分层抽样的样本量分配与总体估计",
+    "古典概型的特征与计算公式",
+    "样本点与样本空间"
+   ],
+   "figure": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 300' width='420' height='300'>\n<rect width='420' height='300' fill='white'/>\n<line x1='70' y1='250' x2='390' y2='250' stroke='black' stroke-width='1.5'/>\n<line x1='70' y1='250' x2='70' y2='30' stroke='black' stroke-width='1.5'/>\n<polygon points='390,250 380,245 380,255' fill='black'/>\n<polygon points='70,30 65,40 75,40' fill='black'/>\n<text x='78' y='42' font-size='14'>频率与组距之比</text>\n<text x='382' y='272' font-size='14'>成绩</text>\n<text x='52' y='268' font-size='14'>O</text>\n<g fill='none' stroke='black' stroke-width='1.5'>\n<rect x='90' y='183' width='45' height='67'/>\n<rect x='135' y='150' width='45' height='100'/>\n<rect x='180' y='117' width='45' height='133'/>\n<rect x='225' y='50' width='45' height='200'/>\n<rect x='270' y='150' width='45' height='100'/>\n<rect x='315' y='183' width='45' height='67'/>\n</g>\n<g stroke='black' stroke-dasharray='4 3'>\n<line x1='70' y1='183' x2='90' y2='183'/><line x1='70' y1='150' x2='135' y2='150'/>\n<line x1='70' y1='117' x2='180' y2='117'/><line x1='70' y1='50' x2='225' y2='50'/>\n</g>\n<g font-size='13' text-anchor='end'>\n<text x='66' y='187'>0.010</text><text x='66' y='154'>0.015</text>\n<text x='66' y='121'>0.020</text><text x='66' y='54'>0.030</text>\n</g>\n<g font-size='13' text-anchor='middle'>\n<text x='90' y='268'>40</text><text x='135' y='268'>50</text><text x='180' y='268'>60</text>\n<text x='225' y='268'>70</text><text x='270' y='268'>80</text><text x='315' y='268'>90</text><text x='360' y='268'>100</text>\n</g></svg>",
+   "figureSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 300' width='420' height='300'>\n<rect width='420' height='300' fill='white'/>\n<line x1='70' y1='250' x2='390' y2='250' stroke='black' stroke-width='1.5'/>\n<line x1='70' y1='250' x2='70' y2='30' stroke='black' stroke-width='1.5'/>\n<polygon points='390,250 380,245 380,255' fill='black'/>\n<polygon points='70,30 65,40 75,40' fill='black'/>\n<text x='78' y='42' font-size='14'>频率与组距之比</text>\n<text x='382' y='272' font-size='14'>成绩</text>\n<text x='52' y='268' font-size='14'>O</text>\n<g fill='none' stroke='black' stroke-width='1.5'>\n<rect x='90' y='183' width='45' height='67'/>\n<rect x='135' y='150' width='45' height='100'/>\n<rect x='180' y='117' width='45' height='133'/>\n<rect x='225' y='50' width='45' height='200'/>\n<rect x='270' y='150' width='45' height='100'/>\n<rect x='315' y='183' width='45' height='67'/>\n</g>\n<g stroke='black' stroke-dasharray='4 3'>\n<line x1='70' y1='183' x2='90' y2='183'/><line x1='70' y1='150' x2='135' y2='150'/>\n<line x1='70' y1='117' x2='180' y2='117'/><line x1='70' y1='50' x2='225' y2='50'/>\n</g>\n<g font-size='13' text-anchor='end'>\n<text x='66' y='187'>0.010</text><text x='66' y='154'>0.015</text>\n<text x='66' y='121'>0.020</text><text x='66' y='54'>0.030</text>\n</g>\n<g font-size='13' text-anchor='middle'>\n<text x='90' y='268'>40</text><text x='135' y='268'>50</text><text x='180' y='268'>60</text>\n<text x='225' y='268'>70</text><text x='270' y='268'>80</text><text x='315' y='268'>90</text><text x='360' y='268'>100</text>\n</g></svg>",
+   "id": "mock-douyin28-math2-10",
+   "no": "10",
+   "options": [],
+   "paperId": "mock-douyin28-math2",
+   "province": "全国",
+   "score": 12,
+   "source": "高二数学周练16（抖音28批）",
+   "stem": "2022年4月16日，神舟13号载人飞船返回舱成功着陆，这趟神奇之旅意义非凡，尤其是“天宫课堂”在广大学生心中引起强烈反响，激起了他们对太空知识的浓厚兴趣。某中学在进行太空知识讲座后，从全校学生中随机抽取了 $200$ 名学生进行笔试，并记录下他们的成绩，将数据分成 $6$ 组，并整理得到如下频率分布直方图（图中横轴为成绩，纵轴为频率与组距之比；各组依次为 $[40,50)$、$[50,60)$、$[60,70)$、$[70,80)$、$[80,90)$、$[90,100]$，对应的频率与组距之比依次为 $0.010$、$0.015$、$0.020$、$0.030$、$0.015$、$0.010$）。（1）求这部分学生成绩的中位数、平均数（同组数据用该组区间的中点值作代表）；（2）为了更好地了解学生对太空知识的掌握情况，学校决定在成绩高的第 $5,6$ 组中用分层抽样的方法抽取 $5$ 名学生，进行第二轮面试，最终从这 $5$ 名学生中随机抽取 $2$ 人参加市太空知识竞赛，求 $90$ 分（包括 $90$ 分）以上的同学恰有 $1$ 人被抽到的概率。",
+   "subject": "数学",
+   "tags": [
+    "频率分布直方图",
+    "中位数估计",
+    "平均数估计",
+    "分层抽样",
+    "古典概型列举"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）由 $AB=2AD=2CD=2$ 得 $AD=CD=1$。因 $ABCD$ 是直角梯形且 $AD\\perp DC$、$AB\\parallel DC$，故 $AC=\\sqrt{AD^{2}+CD^{2}}=\\sqrt{2}$，$BC=\\sqrt{AD^{2}+(AB-CD)^{2}}=\\sqrt{2}$，于是 $AC^{2}+BC^{2}=4=AB^{2}$，得 $AC\\perp BC$。又 $PC\\perp$ 底面 $ABCD$，故 $PC\\perp AC$。因 $PC\\cap BC=C$ 且 $PC,BC\\subset$ 平面 $PBC$，所以 $AC\\perp$ 平面 $PBC$。又 $AC\\subset$ 平面 $EAC$，故平面 $EAC\\perp$ 平面 $PBC$。（2）由 $AD\\perp AB$ 且 $PC\\perp$ 底面 $ABCD$，以 $A$ 为坐标原点，分别以 $AD$、$AB$ 所在直线及过 $A$ 且平行于 $PC$ 的直线为坐标轴建立空间直角坐标系。设 $PC=a\\ (a>0)$，则 $A(0,0,0)$，$B(0,2,0)$，$C(1,1,0)$，$P(1,1,a)$，故 $\\overrightarrow{PB}=(-1,1,-a)$，$\\overrightarrow{AC}=(1,1,0)$，$\\overrightarrow{CP}=(0,0,a)$。设平面 $PAC$ 的法向量为 $\\boldsymbol{m}=(x_{1},y_{1},z_{1})$，由 $\\boldsymbol{m}\\cdot\\overrightarrow{AC}=0$、$\\boldsymbol{m}\\cdot\\overrightarrow{CP}=0$ 得 $x_{1}+y_{1}=0$、$az_{1}=0$，取 $\\boldsymbol{m}=(1,-1,0)$。设直线 $PB$ 与平面 $PAC$ 所成角为 $\\theta_{1}$，则 $\\sin\\theta_{1}=\\left|\\cos\\langle\\overrightarrow{PB},\\boldsymbol{m}\\rangle\\right|=\\frac{2}{\\sqrt{2+a^{2}}\\cdot\\sqrt{2}}=\\frac{\\sqrt{3}}{3}$，解得 $a^{2}=4$，由 $a>0$ 得 $a=2$。于是 $P(1,1,2)$，$E$ 为 $PB$ 的中点，得 $E\\left(\\frac{1}{2},\\frac{3}{2},1\\right)$，$\\overrightarrow{AE}=\\left(\\frac{1}{2},\\frac{3}{2},1\\right)$。设平面 $ACE$ 的法向量为 $\\boldsymbol{n}=(x_{2},y_{2},z_{2})$，由 $\\boldsymbol{n}\\cdot\\overrightarrow{AC}=0$、$\\boldsymbol{n}\\cdot\\overrightarrow{AE}=0$ 得 $x_{2}+y_{2}=0$、$\\frac{1}{2}x_{2}+\\frac{3}{2}y_{2}+z_{2}=0$，取 $\\boldsymbol{n}=(1,-1,1)$。设平面 $PAC$ 与平面 $ACE$ 所成角为 $\\theta_{2}$，则 $\\cos\\theta_{2}=\\left|\\cos\\langle\\boldsymbol{m},\\boldsymbol{n}\\rangle\\right|=\\frac{2}{\\sqrt{2}\\cdot\\sqrt{3}}=\\frac{\\sqrt{6}}{3}$。故平面 $PAC$ 与平面 $ACE$ 所成角的余弦值为 $\\frac{\\sqrt{6}}{3}$。",
+   "answer": "（1）见解析；（2）$\\frac{\\sqrt{6}}{3}$",
+   "checkpointTags": [
+    "平面与平面垂直的判定与性质",
+    "直线与平面所成的角",
+    "二面角的向量求法",
+    "法向量的求法"
+   ],
+   "figure": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 300' width='420' height='300'>\n<rect width='420' height='300' fill='white'/>\n<g stroke='black' stroke-width='1.6' fill='none'>\n<line x1='70' y1='235' x2='140' y2='205'/><line x1='140' y1='205' x2='355' y2='205'/>\n<line x1='355' y1='205' x2='205' y2='235'/><line x1='205' y1='235' x2='70' y2='235'/>\n<line x1='205' y1='55' x2='70' y2='235'/><line x1='205' y1='55' x2='140' y2='205'/>\n<line x1='205' y1='55' x2='355' y2='205'/><line x1='205' y1='55' x2='205' y2='235'/>\n<line x1='140' y1='205' x2='280' y2='130'/><line x1='205' y1='235' x2='280' y2='130'/>\n<line x1='140' y1='205' x2='205' y2='235' stroke-dasharray='5 4'/>\n</g>\n<g font-size='18' font-style='italic'>\n<text x='198' y='45'>P</text><text x='285' y='128'>E</text><text x='360' y='210'>B</text>\n<text x='128' y='200'>A</text><text x='52' y='252'>D</text><text x='200' y='258'>C</text>\n</g></svg>",
+   "figureSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 300' width='420' height='300'>\n<rect width='420' height='300' fill='white'/>\n<g stroke='black' stroke-width='1.6' fill='none'>\n<line x1='70' y1='235' x2='140' y2='205'/><line x1='140' y1='205' x2='355' y2='205'/>\n<line x1='355' y1='205' x2='205' y2='235'/><line x1='205' y1='235' x2='70' y2='235'/>\n<line x1='205' y1='55' x2='70' y2='235'/><line x1='205' y1='55' x2='140' y2='205'/>\n<line x1='205' y1='55' x2='355' y2='205'/><line x1='205' y1='55' x2='205' y2='235'/>\n<line x1='140' y1='205' x2='280' y2='130'/><line x1='205' y1='235' x2='280' y2='130'/>\n<line x1='140' y1='205' x2='205' y2='235' stroke-dasharray='5 4'/>\n</g>\n<g font-size='18' font-style='italic'>\n<text x='198' y='45'>P</text><text x='285' y='128'>E</text><text x='360' y='210'>B</text>\n<text x='128' y='200'>A</text><text x='52' y='252'>D</text><text x='200' y='258'>C</text>\n</g></svg>",
+   "id": "mock-douyin28-math2-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-douyin28-math2",
+   "province": "全国",
+   "score": 12,
+   "source": "高二数学周练16（抖音28批）",
+   "stem": "如图，在四棱锥 $P-ABCD$ 中，$PC\\perp$ 底面 $ABCD$，$ABCD$ 是直角梯形，$AD\\perp DC$，$AB\\parallel DC$，$AB=2AD=2CD=2$，点 $E$ 是 $PB$ 的中点（图中 $P$ 在底面上的射影为 $C$，$E$ 位于棱 $PB$ 的中点处）。（1）证明：平面 $EAC\\perp$ 平面 $PBC$；（2）若直线 $PB$ 与平面 $PAC$ 所成角的正弦值为 $\\frac{\\sqrt{3}}{3}$，求平面 $PAC$ 与平面 $ACE$ 所成角的余弦值。",
+   "subject": "数学",
+   "tags": [
+    "面面垂直证明",
+    "线面垂直判定",
+    "空间直角坐标系",
+    "法向量",
+    "线面角与二面角"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}
