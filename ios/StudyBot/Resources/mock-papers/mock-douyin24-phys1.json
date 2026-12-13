@@ -1,0 +1,383 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin24-phys1",
+  "province": "江西",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "由匀变速直线运动位移公式 $x=v_0t+\\frac{1}{2}at^2$，两边除以 $t^2$ 得 $\\frac{x}{t^2}=v_0\\cdot\\frac{1}{t}+\\frac{1}{2}a$。与图线对比，斜率 $k=v_0$，纵截距 $b=\\frac{1}{2}a$，即初速度为 $k$、加速度为 $2b$，故 B 正确。与手写解析（B）一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "匀变速直线运动的定义与特点",
+    "平均速度",
+    "图像纵轴不从零开始时的截距与斜率处理",
+    "x–t 图像的物理意义与斜率"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><line x1=\"120\" y1=\"300\" x2=\"560\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"120\" y1=\"300\" x2=\"120\" y2=\"50\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"120\" y1=\"235\" x2=\"470\" y2=\"95\" stroke=\"black\" stroke-width=\"2\"/><text x=\"120\" y=\"330\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">O</text><text x=\"575\" y=\"305\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">1/t</text><text x=\"105\" y=\"45\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">x/t²</text><text x=\"95\" y=\"240\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">b</text><text x=\"430\" y=\"80\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">斜率 k，纵截距 b</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><line x1=\"120\" y1=\"300\" x2=\"560\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"120\" y1=\"300\" x2=\"120\" y2=\"50\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"120\" y1=\"235\" x2=\"470\" y2=\"95\" stroke=\"black\" stroke-width=\"2\"/><text x=\"120\" y=\"330\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">O</text><text x=\"575\" y=\"305\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">1/t</text><text x=\"105\" y=\"45\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">x/t²</text><text x=\"95\" y=\"240\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">b</text><text x=\"430\" y=\"80\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">斜率 k，纵截距 b</text></svg>",
+   "id": "mock-douyin24-phys1-3",
+   "no": "3",
+   "options": [
+    "A. 初速度为 $b$",
+    "B. 初速度为 $k$",
+    "C. 加速度为 $b$",
+    "D. 加速度为 $k$"
+   ],
+   "paperId": "mock-douyin24-phys1",
+   "province": "江西",
+   "score": 4,
+   "source": "江西2026～2027学年度上学期高三期中考试物理（抖音24批）",
+   "stem": "汽车运动过程中能自动记录位移和时间，$x$ 为汽车运动的位移，$t$ 为汽车运动位移 $x$ 所用的时间，用电脑将记录的 $x$、$t$ 数据处理后绘出 $\\frac{x}{t^2}$—$\\frac{1}{t}$ 的图像如图所示（图线为一条倾斜直线，纵轴截距为 $b$，斜率为 $k$），则下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "匀变速直线运动的定义与特点",
+    "平均速度",
+    "图像纵轴不从零开始时的截距与斜率处理",
+    "x–t 图像的物理意义与斜率"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$AB$、$BC$ 段的平均速度分别为 $\\bar v_{AB}=\\frac{9}{2}=4.5\\ \\text{m/s}$、$\\bar v_{BC}=\\frac{12}{4}=3\\ \\text{m/s}$，它们分别等于 $AB$、$BC$ 中间时刻的瞬时速度，两中间时刻相距 3 s，故 $a=\\frac{3-4.5}{3}=-0.5\\ \\text{m/s}^2$，A错误。由 $\\bar v_{AB}=v_A+a\\cdot\\frac{2}{2}$ 得 $v_A=5\\ \\text{m/s}$，B错误。小车从 $A$ 到停下共需 $t=\\frac{0-5}{-0.5}=10\\ \\text{s}$，故 $C$ 到 $D$ 用时 $10-2-4=4\\ \\text{s}$，C正确。$AD$ 距离为 $\\frac{0-5^2}{2\\times(-0.5)}=25\\ \\text{m}$，D错误。与手写解析（C）一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "平均速度公式与中间时刻速度",
+    "匀变速直线运动的定义与特点",
+    "多过程匀变速问题",
+    "平均速度"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><line x1=\"70\" y1=\"190\" x2=\"580\" y2=\"190\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"190\" r=\"5\" fill=\"black\"/><text x=\"90\" y=\"225\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">A</text><circle cx=\"250\" cy=\"190\" r=\"5\" fill=\"black\"/><text x=\"250\" y=\"225\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"360\" cy=\"190\" r=\"5\" fill=\"black\"/><text x=\"360\" y=\"225\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">C</text><circle cx=\"560\" cy=\"190\" r=\"5\" fill=\"black\"/><text x=\"560\" y=\"225\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">D</text><text x=\"320\" y=\"120\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">小车自 A 向右匀减速，停在 D</text><text x=\"170\" y=\"160\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">x_AB=9 m，2 s</text><text x=\"305\" y=\"160\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">x_BC=12 m，4 s</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><line x1=\"70\" y1=\"190\" x2=\"580\" y2=\"190\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"190\" r=\"5\" fill=\"black\"/><text x=\"90\" y=\"225\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">A</text><circle cx=\"250\" cy=\"190\" r=\"5\" fill=\"black\"/><text x=\"250\" y=\"225\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"360\" cy=\"190\" r=\"5\" fill=\"black\"/><text x=\"360\" y=\"225\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">C</text><circle cx=\"560\" cy=\"190\" r=\"5\" fill=\"black\"/><text x=\"560\" y=\"225\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">D</text><text x=\"320\" y=\"120\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">小车自 A 向右匀减速，停在 D</text><text x=\"170\" y=\"160\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">x_AB=9 m，2 s</text><text x=\"305\" y=\"160\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">x_BC=12 m，4 s</text></svg>",
+   "id": "mock-douyin24-phys1-4",
+   "no": "4",
+   "options": [
+    "A. 小车的加速度大小为 $0.25\\ \\text{m/s}^2$",
+    "B. 小车通过 $A$ 点的速度大小为 $4\\ \\text{m/s}$",
+    "C. 小车从 $C$ 点运动到 $D$ 点所用时间为 4 s",
+    "D. $AD$ 之间的距离为 20 m"
+   ],
+   "paperId": "mock-douyin24-phys1",
+   "province": "江西",
+   "score": 4,
+   "source": "江西2026～2027学年度上学期高三期中考试物理（抖音24批）",
+   "stem": "一辆遥控小车在粗糙水平轨道上做匀减速直线运动，依次通过 $A$、$B$、$C$ 三点，最后停在 $D$ 点（如图所示，$A$、$B$、$C$、$D$ 自左向右依次排列）。小车通过 $AB$ 的时间为 2 s，通过 $BC$ 的时间为 4 s，已知 $x_{AB}=9\\ \\text{m}$，$x_{BC}=12\\ \\text{m}$。下列说法正确的有",
+   "subject": "物理",
+   "tags": [
+    "平均速度公式与中间时刻速度",
+    "匀变速直线运动的定义与特点",
+    "多过程匀变速问题",
+    "平均速度"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "轨迹弯曲方向指向合力（电场力）方向，由图可知电场力方向与场强方向相同，粒子带正电，A错误。沿电场线电势降低，$\\varphi_M>\\varphi_N$，正电荷的电势能 $E_p=q\\varphi$，故 $E_{pM}>E_{pN}$，B正确。电场力做正功，动能增大，$M$ 点速度小于 $N$ 点速度，C错误。电场线是弯曲的，粒子由静止释放后速度方向与电场力方向逐渐不一致，不能沿电场线运动，D错误。与手写解析（B）一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "电场线与带电粒子运动轨迹的区别",
+    "沿电场线电势逐渐降低",
+    "静电力做功与电势能变化的关系",
+    "轨迹、电场线、等势面综合判断题",
+    "根据电场线判断电荷正负与场源"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><path d=\"M120,320 Q180,140 300,60\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M220,330 Q260,150 380,55\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M320,340 Q340,170 450,60\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"470\" y=\"60\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">E</text><path d=\"M150,300 Q300,260 360,200\" fill=\"none\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6,5\"/><text x=\"135\" y=\"325\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">M</text><text x=\"380\" y=\"205\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">N</text><text x=\"320\" y=\"120\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">电场线方向向上，轨迹 M→N（虚线）</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><path d=\"M120,320 Q180,140 300,60\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M220,330 Q260,150 380,55\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M320,340 Q340,170 450,60\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"470\" y=\"60\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">E</text><path d=\"M150,300 Q300,260 360,200\" fill=\"none\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6,5\"/><text x=\"135\" y=\"325\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">M</text><text x=\"380\" y=\"205\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">N</text><text x=\"320\" y=\"120\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">电场线方向向上，轨迹 M→N（虚线）</text></svg>",
+   "id": "mock-douyin24-phys1-5",
+   "no": "5",
+   "options": [
+    "A. 该粒子带负电",
+    "B. 粒子在 $M$ 点的电势能大于在 $N$ 点的电势能",
+    "C. 粒子在 $M$ 点的速度大于在 $N$ 点的速度",
+    "D. 若将粒子从电场线上的某点由静止释放，该粒子将沿电场线运动"
+   ],
+   "paperId": "mock-douyin24-phys1",
+   "province": "江西",
+   "score": 4,
+   "source": "江西2026～2027学年度上学期高三期中考试物理（抖音24批）",
+   "stem": "如图所示，一带电粒子仅在电场力作用下从 $M$ 点运动到 $N$ 点（图中三条曲线为电场线，箭头方向即场强 $E$ 的方向、总体向上；虚线为粒子由 $M$ 到 $N$ 的运动轨迹，轨迹向电场线方向弯曲）。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "电场线与带电粒子运动轨迹的区别",
+    "沿电场线电势逐渐降低",
+    "静电力做功与电势能变化的关系",
+    "轨迹、电场线、等势面综合判断题",
+    "根据电场线判断电荷正负与场源"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "加速过程 $eU_1=\\frac{1}{2}mv_0^2$；偏转过程类平抛，设极板长为 $L$、间距为 $d$，则 $L=v_0t$，偏转位移 $y=\\frac{1}{2}\\cdot\\frac{eU_2}{md}t^2=\\frac{U_2L^2}{4U_1d}$，即 $y\\propto\\frac{U_2}{U_1}$。轨迹不变要求 $\\frac{U_2}{U_1}$ 不变，$U_1$ 变为原来的 2 倍时 $U_2$ 也应变为原来的 2 倍，C正确。与手写解析（C）一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "加速电场与动能定理 qU=¹⁄₂mv²−¹⁄₂mv₀²",
+    "类平抛运动的分解方法",
+    "偏转位移公式 y=qUL²/(2mdv₀²) 的推导",
+    "先加速后偏转的综合计算（y 与加速电压、偏转电压的关系）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><line x1=\"90\" y1=\"70\" x2=\"90\" y2=\"290\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"170\" y1=\"70\" x2=\"170\" y2=\"150\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"170\" y1=\"210\" x2=\"170\" y2=\"290\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"230\" y1=\"90\" x2=\"520\" y2=\"90\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"230\" y1=\"270\" x2=\"520\" y2=\"270\" stroke=\"black\" stroke-width=\"2\"/><text x=\"130\" y=\"60\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">U₁</text><text x=\"545\" y=\"190\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">U₂</text><text x=\"185\" y=\"190\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">e</text><path d=\"M185,185 Q380,200 510,262\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"185\" y1=\"185\" x2=\"520\" y2=\"185\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"6,5\"/><text x=\"350\" y=\"60\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">偏转极板</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><line x1=\"90\" y1=\"70\" x2=\"90\" y2=\"290\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"170\" y1=\"70\" x2=\"170\" y2=\"150\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"170\" y1=\"210\" x2=\"170\" y2=\"290\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"230\" y1=\"90\" x2=\"520\" y2=\"90\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"230\" y1=\"270\" x2=\"520\" y2=\"270\" stroke=\"black\" stroke-width=\"2\"/><text x=\"130\" y=\"60\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">U₁</text><text x=\"545\" y=\"190\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">U₂</text><text x=\"185\" y=\"190\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">e</text><path d=\"M185,185 Q380,200 510,262\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"185\" y1=\"185\" x2=\"520\" y2=\"185\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"6,5\"/><text x=\"350\" y=\"60\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">偏转极板</text></svg>",
+   "id": "mock-douyin24-phys1-6",
+   "no": "6",
+   "options": [
+    "A. 使 $U_2$ 变为原来的 $\\frac{1}{2}$",
+    "B. 使 $U_2$ 变为原来的 $\\sqrt{2}$ 倍",
+    "C. 使 $U_2$ 变为原来的 2 倍",
+    "D. 使 $U_2$ 变为原来的 4 倍"
+   ],
+   "paperId": "mock-douyin24-phys1",
+   "province": "江西",
+   "score": 4,
+   "source": "江西2026～2027学年度上学期高三期中考试物理（抖音24批）",
+   "stem": "如图所示，电子由静止开始经加速电场加速后，沿平行于板面的方向射入偏转电场，并从另一侧射出（左为加速电场，电压为 $U_1$；右为上下两块偏转极板，极板间电压为 $U_2$，电子轨迹向下偏转）。已知加速电场电压为 $U_1$，偏转电场可看作匀强电场，极板间电压为 $U_2$。不计电子重力，现使 $U_1$ 变为原来的 2 倍，要想使电子的运动轨迹不发生变化，应该",
+   "subject": "物理",
+   "tags": [
+    "加速电场与动能定理 qU=¹⁄₂mv²−¹⁄₂mv₀²",
+    "类平抛运动的分解方法",
+    "偏转位移公式 y=qUL²/(2mdv₀²) 的推导",
+    "先加速后偏转的综合计算（y 与加速电压、偏转电压的关系）"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "水只受重力，加速度恒为 $g$，速度变化快慢不变，A错误。水平射程 $x=v\\cos\\theta\\cdot t$，飞行时间由 $h$ 与竖直分速度决定，$\\theta=30^\\circ$ 与 $60^\\circ$ 时射程不相等，B错误；有离地高度时最远射程对应的 $\\theta$ 不等于 $45^\\circ$（约为 $41.8^\\circ$，在可调范围内），C错误。由速度三角形面积 $S_\\triangle=\\frac{1}{2}gt\\cdot v\\cos\\theta=\\frac{1}{2}gx$，且 $S_\\triangle=\\frac{1}{2}vv'\\sin\\alpha$（$v'$ 为落地速度，$\\alpha$ 为初、末速度夹角）；由机械能守恒 $mgh=\\frac{1}{2}mv'^2-\\frac{1}{2}mv²$ 得 $v'=\\sqrt{v²+2gh}$ 为定值，$\\alpha=90^\\circ$ 时面积最大，$x_{\\max}=\\frac{v\\sqrt{v²+2gh}}{g}=\\frac{10\\times\\sqrt{100+25}}{10}=5\\sqrt{5}\\ \\text{m}$，D正确。与手写解析（D）一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "斜抛运动的分解与规律 *",
+    "运动的合成与分解（等时性、独立性）",
+    "平抛的位移规律",
+    "单个物体的机械能守恒计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><line x1=\"80\" y1=\"110\" x2=\"200\" y2=\"110\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"200\" y1=\"110\" x2=\"200\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"200\" y1=\"300\" x2=\"580\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><text x=\"165\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">h=1.25 m</text><path d=\"M200,110 Q360,-40 500,300\" fill=\"none\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"7,6\"/><line x1=\"200\" y1=\"110\" x2=\"265\" y2=\"55\" stroke=\"black\" stroke-width=\"2\"/><text x=\"280\" y=\"55\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">v=10 m/s，θ</text><text x=\"400\" y=\"330\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">水平射程 x</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><line x1=\"80\" y1=\"110\" x2=\"200\" y2=\"110\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"200\" y1=\"110\" x2=\"200\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"200\" y1=\"300\" x2=\"580\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><text x=\"165\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">h=1.25 m</text><path d=\"M200,110 Q360,-40 500,300\" fill=\"none\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"7,6\"/><line x1=\"200\" y1=\"110\" x2=\"265\" y2=\"55\" stroke=\"black\" stroke-width=\"2\"/><text x=\"280\" y=\"55\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">v=10 m/s，θ</text><text x=\"400\" y=\"330\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">水平射程 x</text></svg>",
+   "id": "mock-douyin24-phys1-7",
+   "no": "7",
+   "options": [
+    "A. 水从喷出至落地速度变化先慢后快",
+    "B. 当 $\\theta$ 分别为 $30^\\circ$ 和 $60^\\circ$ 时，喷灌水平射程相等",
+    "C. 当 $\\theta=45^\\circ$ 时，喷灌水平射程最远",
+    "D. 最大喷灌水平射程为 $5\\sqrt{5}\\ \\text{m}$"
+   ],
+   "paperId": "mock-douyin24-phys1",
+   "province": "江西",
+   "score": 4,
+   "source": "江西2026～2027学年度上学期高三期中考试物理（抖音24批）",
+   "stem": "某型号农田喷灌机喷口离地高度 $h=1.25\\ \\text{m}$，喷口出水速度大小 $v=10\\ \\text{m/s}$，方向与水平面所成夹角 $\\theta$ 可在 $30^\\circ$ 至 $60^\\circ$ 之间调节。喷灌时喷口在水平面内匀速旋转，形成圆形喷灌区。取重力加速度 $g=10\\ \\text{m/s}^2$，忽略空气阻力。下列判断正确的是",
+   "subject": "物理",
+   "tags": [
+    "斜抛运动的分解与规律 *",
+    "运动的合成与分解（等时性、独立性）",
+    "平抛的位移规律",
+    "单个物体的机械能守恒计算"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "小球只受重力和绳的拉力，向心力是合力的效果而非独立的力，A错误。竖直方向 $F\\cos\\theta=mg$，得 $F=\\frac{mg}{\\cos\\theta}$，B正确。转动一周拉力的水平分量冲量相互抵消，竖直分量冲量为 $F\\cos\\theta\\cdot T=mgT\\neq0$，C错误。由 $mg\\tan\\theta=m\\frac{4\\pi^2}{T^2}l\\sin\\theta$ 得 $T=2\\pi\\sqrt{\\frac{l\\cos\\theta}{g}}$，$\\theta$ 越大、$\\cos\\theta$ 越小，周期越小，D正确。答案与手写解析（BD）一致（手写周期公式误写为根号内分母含 $\\cos\\theta$，独立求解如上）。",
+   "answer": "BD",
+   "checkpointTags": [
+    "水平面圆周运动（圆盘摩擦、圆锥摆）",
+    "向心力的来源分析（受力分析找指向圆心合力）",
+    "冲量的定义与单位",
+    "动量定理的内容与应用流程",
+    "周期与频率"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><line x1=\"220\" y1=\"60\" x2=\"420\" y2=\"60\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"320\" y1=\"60\" x2=\"190\" y2=\"250\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"320\" y1=\"60\" x2=\"320\" y2=\"250\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"6,5\"/><ellipse cx=\"320\" cy=\"250\" rx=\"130\" ry=\"28\" fill=\"none\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"7,6\"/><circle cx=\"190\" cy=\"250\" r=\"10\" fill=\"black\"/><text x=\"320\" y=\"45\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">P</text><text x=\"300\" y=\"120\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">θ</text><text x=\"150\" y=\"250\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">m</text><text x=\"320\" y=\"320\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">水平面内匀速圆周运动</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><line x1=\"220\" y1=\"60\" x2=\"420\" y2=\"60\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"320\" y1=\"60\" x2=\"190\" y2=\"250\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"320\" y1=\"60\" x2=\"320\" y2=\"250\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"6,5\"/><ellipse cx=\"320\" cy=\"250\" rx=\"130\" ry=\"28\" fill=\"none\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"7,6\"/><circle cx=\"190\" cy=\"250\" r=\"10\" fill=\"black\"/><text x=\"320\" y=\"45\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">P</text><text x=\"300\" y=\"120\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">θ</text><text x=\"150\" y=\"250\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">m</text><text x=\"320\" y=\"320\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">水平面内匀速圆周运动</text></svg>",
+   "id": "mock-douyin24-phys1-9",
+   "no": "9",
+   "options": [
+    "A. 小球受重力、绳的拉力和向心力",
+    "B. 细绳的拉力 $F=\\frac{mg}{\\cos\\theta}$",
+    "C. 小球转动一周，绳拉力的冲量等于 0",
+    "D. $\\theta$ 越大，小球运动周期越小"
+   ],
+   "paperId": "mock-douyin24-phys1",
+   "province": "江西",
+   "score": 6,
+   "source": "江西2026～2027学年度上学期高三期中考试物理（抖音24批）",
+   "stem": "如图所示，长为 $l$ 的细绳上端悬于 $P$ 点，下端拴一个质量为 $m$ 的小球。小球在水平面内做匀速圆周运动（圆锥摆），细绳与竖直方向的夹角为 $\\theta$，不计空气阻力，重力加速度为 $g$。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "水平面圆周运动（圆盘摩擦、圆锥摆）",
+    "向心力的来源分析（受力分析找指向圆心合力）",
+    "冲量的定义与单位",
+    "动量定理的内容与应用流程",
+    "周期与频率"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "设阻力为 $kv$，初态 $kv_0=\\frac{\\sqrt{3}}{3}mg$；令 $kv_1=mg$ 得收尾速度 $v_1=\\sqrt{3}v_0$（竖直向下）。由 $m\\frac{\\text{d}\\boldsymbol v}{\\text{d}t}=m\\boldsymbol g-k\\boldsymbol v$，速度矢量沿直线由 $(v_0,0)$ 趋向 $(0,\\sqrt{3}v_0)$；落地时速度方向与水平成 $60^\\circ$，可得水平、竖直分速度分别为 $\\frac{v_0}{2}$、$\\frac{\\sqrt{3}v_0}{2}$，落地速率为 $v_0$，B错误。速率最小值是原点到该速度矢量直线的距离，为 $\\frac{\\sqrt{3}v_0}{2}$，C正确。水平方向由动量定理 $-k x=m\\left(\\frac{v_0}{2}-v_0\\right)$，结合 $\\frac{k}{m}=\\frac{g}{\\sqrt{3}v_0}$，得水平射程 $x=\\frac{\\sqrt{3}v_0^2}{2g}$，A错误。竖直方向位移 $h=v_1t-\\frac{\\sqrt{3}v_0^2}{2g}\\cdot\\sqrt{3}$，解得 $t=\\frac{\\sqrt{3}h}{3v_0}+\\frac{\\sqrt{3}v_0}{2g}$，D正确。与手写解析（CD）一致。",
+   "answer": "CD",
+   "checkpointTags": [
+    "平抛运动的特点与分解方法",
+    "运动的合成与分解（等时性、独立性）",
+    "动量定理与牛顿第二定律、分方向使用",
+    "变力的冲量与 F-t 图像"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><line x1=\"80\" y1=\"300\" x2=\"560\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M120,70 Q330,90 430,300\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"120\" y1=\"70\" x2=\"200\" y2=\"70\" stroke=\"black\" stroke-width=\"2\"/><text x=\"215\" y=\"65\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">v₀</text><text x=\"105\" y=\"60\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">A</text><text x=\"430\" y=\"330\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">B</text><line x1=\"120\" y1=\"70\" x2=\"120\" y2=\"300\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"6,5\"/><text x=\"100\" y=\"190\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">h</text><text x=\"480\" y=\"285\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">60°</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><line x1=\"80\" y1=\"300\" x2=\"560\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M120,70 Q330,90 430,300\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"120\" y1=\"70\" x2=\"200\" y2=\"70\" stroke=\"black\" stroke-width=\"2\"/><text x=\"215\" y=\"65\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">v₀</text><text x=\"105\" y=\"60\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">A</text><text x=\"430\" y=\"330\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">B</text><line x1=\"120\" y1=\"70\" x2=\"120\" y2=\"300\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"6,5\"/><text x=\"100\" y=\"190\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">h</text><text x=\"480\" y=\"285\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">60°</text></svg>",
+   "id": "mock-douyin24-phys1-10",
+   "no": "10",
+   "options": [
+    "A. 水平射程为 $\\frac{v_0^2}{g}$",
+    "B. 落地速率为 $\\sqrt{3}v_0$",
+    "C. 速率的最小值为 $\\frac{\\sqrt{3}v_0}{2}$",
+    "D. 时间为 $\\frac{\\sqrt{3}h}{3v_0}+\\frac{\\sqrt{3}v_0}{2g}$"
+   ],
+   "paperId": "mock-douyin24-phys1",
+   "province": "江西",
+   "score": 6,
+   "source": "江西2026～2027学年度上学期高三期中考试物理（抖音24批）",
+   "stem": "某同学将一乒乓球从距水平地面高 $h$ 处的 $A$ 点以速度 $v_0$ 水平抛出，乒乓球运动过程中受到的空气阻力大小始终与速率成正比，方向始终与运动方向相反，落到水平地面上的 $B$ 点时速度方向与水平方向成 $60^\\circ$，如图所示。已知乒乓球从 $A$ 点抛出时受到的空气阻力恰好等于自身受到的重力的 $\\frac{\\sqrt{3}}{3}$，重力加速度大小为 $g$。则关于乒乓球从 $A$ 点运动到 $B$ 点的过程，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "平抛运动的特点与分解方法",
+    "运动的合成与分解（等时性、独立性）",
+    "动量定理与牛顿第二定律、分方向使用",
+    "变力的冲量与 F-t 图像"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "遮光条通过两光电门的平均速度分别为 $v_1=\\frac{d}{\\Delta t_1}$、$v_2=\\frac{d}{\\Delta t_2}$。(1)$a_1=\\frac{v_2-v_1}{t}=\\frac{d}{t}\\left(\\frac{1}{\\Delta t_2}-\\frac{1}{\\Delta t_1}\\right)$。(2)由 $v_2^2-v_1^2=2a_2L$ 得 $a_2=\\frac{d^2}{2L}\\left(\\frac{1}{\\Delta t_2^2}-\\frac{1}{\\Delta t_1^2}\\right)$。(3)$v_1$、$v_2$ 实际是遮光时间内中间时刻的瞬时速度，两中间时刻的时间间隔为 $t-\\frac{\\Delta t_1}{2}+\\frac{\\Delta t_2}{2}<t$（因 $\\Delta t_2<\\Delta t_1$），用偏大的 $t$ 计算得 $a_1<a_{\\text{真}}$；两中间时刻之间滑块的实际位移大于 $L$，用偏小的 $L$ 计算得 $a_2>a_{\\text{真}}$。与手写解析一致。",
+   "answer": "(1)$a_1=\\frac{d}{t}\\left(\\frac{1}{\\Delta t_2}-\\frac{1}{\\Delta t_1}\\right)$\n(2)$a_2=\\frac{d^2}{2L}\\left(\\frac{1}{\\Delta t_2^2}-\\frac{1}{\\Delta t_1^2}\\right)$\n(3)小于；大于",
+   "checkpointTags": [
+    "实验原理：气垫导轨法",
+    "平均速度",
+    "瞬时速度",
+    "误差分析",
+    "平均速度公式与中间时刻速度"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><line x1=\"70\" y1=\"220\" x2=\"570\" y2=\"220\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"70\" y1=\"240\" x2=\"570\" y2=\"240\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"430\" y=\"185\" width=\"70\" height=\"35\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"465\" y=\"170\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">滑块·遮光条</text><text x=\"200\" y=\"170\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">光电门2</text><text x=\"330\" y=\"170\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">光电门1</text><text x=\"320\" y=\"120\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">数字毫秒计</text><text x=\"90\" y=\"290\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">钩码</text><text x=\"320\" y=\"300\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">气垫导轨（水平），细线牵引滑块先后通过两光电门</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><line x1=\"70\" y1=\"220\" x2=\"570\" y2=\"220\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"70\" y1=\"240\" x2=\"570\" y2=\"240\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"430\" y=\"185\" width=\"70\" height=\"35\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"465\" y=\"170\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">滑块·遮光条</text><text x=\"200\" y=\"170\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">光电门2</text><text x=\"330\" y=\"170\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">光电门1</text><text x=\"320\" y=\"120\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">数字毫秒计</text><text x=\"90\" y=\"290\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">钩码</text><text x=\"320\" y=\"300\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">气垫导轨（水平），细线牵引滑块先后通过两光电门</text></svg>",
+   "id": "mock-douyin24-phys1-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-douyin24-phys1",
+   "province": "江西",
+   "score": 8,
+   "source": "江西2026～2027学年度上学期高三期中考试物理（抖音24批）",
+   "stem": "为了测定气垫导轨上滑块的加速度，采用如图所示的装置，将宽度为 $d$ 的遮光条安装在滑块上，并置于气垫导轨上，调整气垫导轨至水平，通过挂有钩码的细线牵引滑块先后匀加速通过两个光电门。通过两个配套的数字毫秒计记录了遮光条先后通过两个光电门的时间 $\\Delta t_1$ 和 $\\Delta t_2$。除此之外：\n(1)甲同学还通过时间传感器（图中未画出）测得遮光片前端到达两个光电门的时间差 $t$，则测得的加速度的表达式 $a_1=$______（用题目中给定的符号表示）；\n(2)乙同学还通过位移传感器（图中未画出）测得遮光片前端到达两个光电门的位移为 $L$，则测得的加速度的表达式 $a_2=$______（用题目中给定的符号表示）；\n(3)考虑到遮光条的宽度 $d$ 不是足够小，甲、乙两个同学测量的加速度都可能会存在偏差，其中 $a_1$______$a_{\\text{真}}$；$a_2$______$a_{\\text{真}}$（填“大于”、“小于”、“等于”）。",
+   "subject": "物理",
+   "tags": [
+    "实验原理：气垫导轨法",
+    "平均速度",
+    "瞬时速度",
+    "误差分析",
+    "平均速度公式与中间时刻速度"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)充电过程中电容器两端电压逐渐增大、充电电流逐渐减小，充满后电流为零，故选 B。(2)充电时上极板与电源正极相连，带正电。$I$—$t$ 图像面积表示电荷量：$S_1+S_2=C(U_0-0)$，$S_2=C(U_C-0)$，其中 $U_0=9\\ \\text{V}$；由 $S_1:S_2=5:4$ 得 $\\frac{U_C}{U_0}=\\frac{4}{9}$，$U_C=4.0\\ \\text{V}$。放电时 $U_C=IR$，$R=\\frac{U_C}{I}=\\frac{4.0}{1.0\\times10^{-3}}=4.0\\times10^3\\ \\Omega=4.0\\ \\text{k}\\Omega$。与手写解析一致。",
+   "answer": "(1)B\n(2)上；4.0；4.0",
+   "checkpointTags": [
+    "电容器的结构与充电、放电过程",
+    "电容充放电过程中的电流与电荷量计算",
+    "电容的定义式 C=Q/U 与比值定义法辨析",
+    "电路稳定时电容器所在支路视为断路"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><line x1=\"80\" y1=\"90\" x2=\"80\" y2=\"270\" stroke=\"black\" stroke-width=\"2\"/><text x=\"60\" y=\"185\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">E</text><line x1=\"80\" y1=\"90\" x2=\"200\" y2=\"90\" stroke=\"black\" stroke-width=\"2\"/><text x=\"200\" y=\"75\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">1</text><text x=\"200\" y=\"135\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">2</text><text x=\"225\" y=\"105\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">S</text><rect x=\"260\" y=\"80\" width=\"90\" height=\"55\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"305\" y=\"105\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">电流</text><text x=\"305\" y=\"128\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">传感器</text><line x1=\"350\" y1=\"105\" x2=\"450\" y2=\"105\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"450\" y1=\"105\" x2=\"450\" y2=\"270\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"80\" y1=\"270\" x2=\"450\" y2=\"270\" stroke=\"black\" stroke-width=\"2\"/><text x=\"265\" y=\"255\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">R</text><line x1=\"420\" y1=\"160\" x2=\"480\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"420\" y1=\"180\" x2=\"480\" y2=\"180\" stroke=\"black\" stroke-width=\"2\"/><text x=\"405\" y=\"175\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">C</text><circle cx=\"520\" cy=\"170\" r=\"22\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"520\" y=\"177\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">V</text><text x=\"320\" y=\"330\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">图(a) 电路；图(b) I-t 图像：I 由约2.4 mA 衰减至0，S₁:S₂=5:4</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><line x1=\"80\" y1=\"90\" x2=\"80\" y2=\"270\" stroke=\"black\" stroke-width=\"2\"/><text x=\"60\" y=\"185\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">E</text><line x1=\"80\" y1=\"90\" x2=\"200\" y2=\"90\" stroke=\"black\" stroke-width=\"2\"/><text x=\"200\" y=\"75\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">1</text><text x=\"200\" y=\"135\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">2</text><text x=\"225\" y=\"105\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">S</text><rect x=\"260\" y=\"80\" width=\"90\" height=\"55\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"305\" y=\"105\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">电流</text><text x=\"305\" y=\"128\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">传感器</text><line x1=\"350\" y1=\"105\" x2=\"450\" y2=\"105\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"450\" y1=\"105\" x2=\"450\" y2=\"270\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"80\" y1=\"270\" x2=\"450\" y2=\"270\" stroke=\"black\" stroke-width=\"2\"/><text x=\"265\" y=\"255\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">R</text><line x1=\"420\" y1=\"160\" x2=\"480\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"420\" y1=\"180\" x2=\"480\" y2=\"180\" stroke=\"black\" stroke-width=\"2\"/><text x=\"405\" y=\"175\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">C</text><circle cx=\"520\" cy=\"170\" r=\"22\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"520\" y=\"177\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">V</text><text x=\"320\" y=\"330\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">图(a) 电路；图(b) I-t 图像：I 由约2.4 mA 衰减至0，S₁:S₂=5:4</text></svg>",
+   "id": "mock-douyin24-phys1-12",
+   "no": "12",
+   "options": [
+    "A. 一直稳定在某一数值",
+    "B. 由某一数值逐渐减小为零",
+    "C. 先逐渐增大，后逐渐减小为零",
+    "D. 先逐渐增大，后逐渐减小至某一非零数值"
+   ],
+   "paperId": "mock-douyin24-phys1",
+   "province": "江西",
+   "score": 8,
+   "source": "江西2026～2027学年度上学期高三期中考试物理（抖音24批）",
+   "stem": "某同学用如图（a）所示的电路观察电容器的充放电现象，实验器材有电源 $E$（内阻不计），电容器 $C$，电压表 V（可视为理想电压表），定值电阻 $R$，电流传感器（内阻不计），计算机，单刀双掷开关 S，导线若干。图（a）中：S 接 1 时电源 $E$、电流传感器、电容器 $C$ 与定值电阻 $R$ 串联充电，电压表并联在电容器两端，电容器上极板经电流传感器与 S 的动触点相连；S 接 2 时电容器经电流传感器、定值电阻 $R$ 放电。图（b）为放电的 $I$—$t$ 图像，纵轴 $I/\\text{mA}$、横轴 $t/\\text{s}$，电流由约 2.4 mA 逐渐衰减到零，$t=1.2\\ \\text{s}$ 时 $I=1.0\\ \\text{mA}$，图中 $S_1$ 为 $0\\sim1.2\\ \\text{s}$ 内图线与坐标轴所围面积，$S_2$ 为 $1.2\\ \\text{s}$ 之后图线与坐标轴所围面积。\n(1)将 S 接 1，电压表示数逐渐增大，最后稳定在 9 V，在此过程中，电流传感器的示数______。\n(2)电容器充电完成后，电容器______极板带正电（选填“上”或“下”），再将 S 接 2，通过传感器将电流信息传入计算机，画出电流随时间变化的 $I$—$t$ 图像，如图（b），$t=1.2\\ \\text{s}$ 时，$I=1.0\\ \\text{mA}$，图中两阴影部分的面积之比为 $S_1:S_2=5:4$，则 $t=1.2\\ \\text{s}$ 时，电容器两极板间电压 $U_C=$______ V，定值电阻 $R=$______ kΩ。（结果均保留 2 位有效数字）",
+   "subject": "物理",
+   "tags": [
+    "电容器的结构与充电、放电过程",
+    "电容充放电过程中的电流与电荷量计算",
+    "电容的定义式 C=Q/U 与比值定义法辨析",
+    "电路稳定时电容器所在支路视为断路"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)沿传送带方向香皂盒以 $v_0$ 匀速通过风洞区域，$L=v_0t$，得 $t=\\frac{0.4}{2}=0.2\\ \\text{s}$。垂直传送带方向：从中线到边缘的位移为 $\\frac{d}{2}=\\frac{1}{2}at^2$，得 $a=10\\ \\text{m/s}^2$；由 $F-\\mu mg=ma$，$m=0.02\\ \\text{kg}$，得 $F=0.02\\times10+0.5\\times0.02\\times10=0.3\\ \\text{N}$。(2)风力最小时，香皂盒在风洞区域内沿风力方向加速、离开风洞区域后在摩擦力作用下减速，恰好到达传送带边缘时横向速度减为零。设横向加速度为 $a_1$，$F_{\\min}-\\mu mg=ma_1$；风洞内横向位移 $y_1=\\frac{1}{2}a_1t^2$，离开时横向速度 $v_y=a_1t$；之后 $\\mu mg=ma_2$，$y_2=\\frac{v_y^2}{2a_2}$；由 $y_1+y_2=\\frac{d}{2}$ 解得 $a_1=5\\ \\text{m/s}^2$，$F_{\\min}=0.2\\ \\text{N}$。与手写解析一致。",
+   "answer": "(1)$t=0.2\\ \\text{s}$，$F=0.3\\ \\text{N}$\n(2)$F_{\\min}=0.2\\ \\text{N}$",
+   "checkpointTags": [
+    "传送带模型初步",
+    "滑动摩擦力与公式 f=μN",
+    "摩擦力方向的判断（与相对运动或趋势相反）",
+    "牛顿第二定律的内容与表达式 F=ma",
+    "运动的合成与分解（等时性、独立性）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><rect x=\"90\" y=\"90\" width=\"460\" height=\"170\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"90\" y1=\"175\" x2=\"550\" y2=\"175\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"7,6\"/><line x1=\"190\" y1=\"60\" x2=\"190\" y2=\"290\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"7,6\"/><line x1=\"300\" y1=\"60\" x2=\"300\" y2=\"290\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"7,6\"/><text x=\"245\" y=\"45\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">风洞区域 L=0.4 m</text><text x=\"430\" y=\"70\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">v₀ →</text><text x=\"70\" y=\"180\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">d</text><text x=\"150\" y=\"160\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">香皂盒</text><text x=\"315\" y=\"285\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">P</text><text x=\"430\" y=\"300\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">传送带</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><rect x=\"90\" y=\"90\" width=\"460\" height=\"170\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"90\" y1=\"175\" x2=\"550\" y2=\"175\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"7,6\"/><line x1=\"190\" y1=\"60\" x2=\"190\" y2=\"290\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"7,6\"/><line x1=\"300\" y1=\"60\" x2=\"300\" y2=\"290\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"7,6\"/><text x=\"245\" y=\"45\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">风洞区域 L=0.4 m</text><text x=\"430\" y=\"70\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">v₀ →</text><text x=\"70\" y=\"180\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">d</text><text x=\"150\" y=\"160\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">香皂盒</text><text x=\"315\" y=\"285\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">P</text><text x=\"430\" y=\"300\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">传送带</text></svg>",
+   "id": "mock-douyin24-phys1-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin24-phys1",
+   "province": "江西",
+   "score": 10,
+   "source": "江西2026～2027学年度上学期高三期中考试物理（抖音24批）",
+   "stem": "如图所示，某生产车间对香皂包装进行检验，为检验香皂盒里是否有香皂，让香皂盒在传送带上随传送带传输时，经过一段风洞区域，使空皂盒被吹离传送带，装有香皂的盒子继续随传送带一起运动。已知传送带的宽度为 $d=0.4\\ \\text{m}$，运行速度为 $v_0=2\\ \\text{m/s}$；空香皂盒的质量为 $m=20\\ \\text{g}$，与传送带之间的动摩擦因数为 $\\mu=0.5$，且每个香皂盒到达风洞区域前都位于传送带的中线上；风洞区域宽度为 $L=0.4\\ \\text{m}$，风洞可以对香皂盒产生与传送带速度方向垂直的恒定作用力 $F$（大小可调）。香皂盒可视为质点，最大静摩擦力等于滑动摩擦力，取重力加速度 $g=10\\ \\text{m/s}^2$。图中 $P$ 为风洞区域下游边界与传送带边缘的交点，香皂盒从中线进入风洞区域。\n(1)若空香皂盒刚好可以从图中 $P$ 点处离开传送带，求空香皂盒在风洞区域的运动时间 $t$ 及风力的大小 $F$；\n(2)求能使空香皂盒从传送带上被吹离所需的最小风力 $F_{\\min}$。",
+   "subject": "物理",
+   "tags": [
+    "传送带模型初步",
+    "滑动摩擦力与公式 f=μN",
+    "摩擦力方向的判断（与相对运动或趋势相反）",
+    "牛顿第二定律的内容与表达式 F=ma",
+    "运动的合成与分解（等时性、独立性）"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)小滑块下滑过程 $m$ 与 $M$ 水平方向动量守恒、机械能守恒：$mv_1=Mv_2$，$mgR=\\frac{1}{2}mv_1^2+\\frac{1}{2}Mv_2^2$，解得小滑块分离时速度 $v_1=8\\ \\text{m/s}$（向右）、物块速度 $v_2=2\\ \\text{m/s}$（向左）。分离前瞬间以物块为参考系，小滑块相对物块的速度为 $v_1+v_2=10\\ \\text{m/s}$，由 $F_N-mg=m\\frac{(v_1+v_2)^2}{R}$ 得 $F_N=35\\ \\text{N}$。(2)小滑块滑上传送带后先减速，$a=\\mu g=2\\ \\text{m/s}^2$，与传送带共速时位移 $x=\\frac{v_0^2-v_1^2}{-2a}=7\\ \\text{m}<L$，故滑下传送带时速度为 $v_0=6\\ \\text{m/s}$。与小球 1 第一次弹性正碰：$mv_0=mu_1+3mv'$，$\\frac{1}{2}mv_0^2=\\frac{1}{2}mu_1^2+\\frac{1}{2}\\cdot3mv'^2$，得 $u_1=-3\\ \\text{m/s}$、$v'=3\\ \\text{m/s}$。小滑块以 $3\\ \\text{m/s}$ 向左返回传送带，在摩擦力作用下减速到零再加速到 $3\\ \\text{m/s}$ 向右离开，用时 $t_1=\\frac{2|u_1|}{a}=3\\ \\text{s}$，相对传送带的路程 $\\Delta x_1=v_0t_1=18\\ \\text{m}$，摩擦生热 $Q_1=\\mu mg\\Delta x_1=36\\ \\text{J}$。(3)小球 1 与小球 2 等质量弹性碰撞后小球 1 静止，小滑块返回后与小球 1 第二次碰撞，碰后小滑块速度为 $-1.5\\ \\text{m/s}$，再次返回传送带产生的热量 $Q_2=18\\ \\text{J}=\\frac{1}{2}Q_1$。同理每次返回的热量依次减半，共 2027 次返回后所有小球达到稳定状态，总热量 $Q=Q_1+Q_2+\\cdots+Q_{2027}=72\\left(1-\\frac{1}{2^{2027}}\\right)\\ \\text{J}$。与手写解析一致。",
+   "answer": "(1)$35\\ \\text{N}$\n(2)$36\\ \\text{J}$\n(3)$72\\left(1-\\frac{1}{2^{2027}}\\right)\\ \\text{J}$",
+   "checkpointTags": [
+    "动量守恒定律的内容与表达式",
+    "弹性碰撞及其规律",
+    "一动一静的弹性碰撞结论",
+    "摩擦生热与相对路程 Q=f·s相对",
+    "传送带模型初步",
+    "滑块—斜面与圆弧轨道模型"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><path d=\"M110,60 L110,260 Q110,260 260,260\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"150\" y=\"190\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">M</text><text x=\"110\" y=\"45\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">m</text><line x1=\"260\" y1=\"260\" x2=\"430\" y2=\"260\" stroke=\"black\" stroke-width=\"2\"/><text x=\"345\" y=\"290\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">传送带 L=10 m，v₀=6 m/s 顺时针</text><circle cx=\"470\" cy=\"245\" r=\"15\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"470\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">1</text><circle cx=\"520\" cy=\"245\" r=\"15\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"520\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">2</text><circle cx=\"570\" cy=\"245\" r=\"15\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"570\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">3</text><text x=\"615\" y=\"250\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">…2027</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><path d=\"M110,60 L110,260 Q110,260 260,260\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"150\" y=\"190\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">M</text><text x=\"110\" y=\"45\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">m</text><line x1=\"260\" y1=\"260\" x2=\"430\" y2=\"260\" stroke=\"black\" stroke-width=\"2\"/><text x=\"345\" y=\"290\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">传送带 L=10 m，v₀=6 m/s 顺时针</text><circle cx=\"470\" cy=\"245\" r=\"15\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"470\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">1</text><circle cx=\"520\" cy=\"245\" r=\"15\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"520\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">2</text><circle cx=\"570\" cy=\"245\" r=\"15\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"570\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">3</text><text x=\"615\" y=\"250\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">…2027</text></svg>",
+   "id": "mock-douyin24-phys1-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin24-phys1",
+   "province": "江西",
+   "score": 16,
+   "source": "江西2026～2027学年度上学期高三期中考试物理（抖音24批）",
+   "stem": "如图所示，长 $L=10\\ \\text{m}$ 的粗糙水平传送带与左、右两侧光滑水平面平滑连接，传送带以 $v_0=6\\ \\text{m/s}$ 的速率顺时针匀速转动。质量为 $M=4m$、右侧为带有 $\\frac{1}{4}$ 光滑圆弧的物块静置在左侧水平面上，且圆弧底端与水平面相切。传送带的右端水平面上等间距静置着 2027 个质量为 $3m$ 的相同小球（视为质点）。质量为 $m$ 的小滑块从圆弧顶端由静止释放，并沿圆弧下滑并冲上传送带，小滑块滑上水平面与小球 1 碰撞，以后的所有碰撞均为弹性正碰，最终所有小球都向右运动。已知小滑块与传送带间的动摩擦因数 $\\mu=0.2$，小滑块 $m=1\\ \\text{kg}$，圆弧半径 $R=4\\ \\text{m}$，重力加速度 $g$ 取 $10\\ \\text{m/s}^2$，小滑块视为质点。求：\n(1)小滑块和物块分离前的瞬间，小滑块受到支持力的大小；\n(2)小滑块与小球 1 发生第一次碰撞到第二次碰撞，小滑块与传送带间摩擦产生的总热量；\n(3)小滑块与小球 1 发生第一次碰撞到最终所有小球都达到稳定状态时，小滑块与传送带间因摩擦产生的总热量。",
+   "subject": "物理",
+   "tags": [
+    "动量守恒定律的内容与表达式",
+    "弹性碰撞及其规律",
+    "一动一静的弹性碰撞结论",
+    "摩擦生热与相对路程 Q=f·s相对",
+    "传送带模型初步",
+    "滑块—斜面与圆弧轨道模型"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

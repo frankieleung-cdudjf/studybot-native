@@ -1,0 +1,549 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin24-math3",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "直线可化为 $y=\\sqrt3x+\\frac{2}{\\sqrt3}$，斜率 $k=\\sqrt3=\\tan\\theta$，且倾斜角 $\\theta\\in[0,\\pi)$，故 $\\theta=\\frac{\\pi}{3}$，选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "倾斜角与斜率的概念",
+    "斜率公式与倾斜角的范围",
+    "直线方程的五种形式"
+   ],
+   "id": "mock-douyin24-math3-1",
+   "no": "1",
+   "options": [
+    "A. $\\frac{\\pi}{3}$",
+    "B. $\\frac{\\pi}{4}$",
+    "C. $\\frac{\\pi}{6}$",
+    "D. $\\frac{2\\pi}{3}$"
+   ],
+   "paperId": "mock-douyin24-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "金太阳高二第二次月考数学试卷（人教B版选择性必修第一册至2.6.1，抖音24批）",
+   "stem": "直线 $3x-\\sqrt3y+2=0$ 的倾斜角为",
+   "subject": "数学",
+   "tags": [
+    "倾斜角与斜率的概念",
+    "斜率公式与倾斜角的范围",
+    "直线方程的五种形式"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "与圆的标准方程 $(x-a)^2+(y-b)^2=r^2$ 对照，圆心为 $(-1,2)$，半径 $r=\\sqrt6$，选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "圆的标准方程",
+    "求圆的方程（待定系数与几何法）",
+    "点与圆的位置关系"
+   ],
+   "id": "mock-douyin24-math3-2",
+   "no": "2",
+   "options": [
+    "A. $(1,-2),6$",
+    "B. $(1,-2),\\sqrt6$",
+    "C. $(-1,2),\\sqrt6$",
+    "D. $(-1,2),6$"
+   ],
+   "paperId": "mock-douyin24-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "金太阳高二第二次月考数学试卷（人教B版选择性必修第一册至2.6.1，抖音24批）",
+   "stem": "圆 $(x+1)^2+(y-2)^2=6$ 的圆心和半径分别为",
+   "subject": "数学",
+   "tags": [
+    "圆的标准方程",
+    "求圆的方程（待定系数与几何法）",
+    "点与圆的位置关系"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "椭圆中较大的分母为 $16$，故长半轴长 $a=4$（焦点在 $y$ 轴上）。由椭圆定义，椭圆上一点到两焦点距离之和为 $2a=8$，选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "圆锥曲线定义的应用（最值、转化）"
+   ],
+   "id": "mock-douyin24-math3-3",
+   "no": "3",
+   "options": [
+    "A. $3$",
+    "B. $6$",
+    "C. $4$",
+    "D. $8$"
+   ],
+   "paperId": "mock-douyin24-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "金太阳高二第二次月考数学试卷（人教B版选择性必修第一册至2.6.1，抖音24批）",
+   "stem": "椭圆 $\\frac{x^2}{9}+\\frac{y^2}{16}=1$ 上一点到两个焦点的距离之和为",
+   "subject": "数学",
+   "tags": [
+    "椭圆的定义与标准方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "圆锥曲线定义的应用（最值、转化）"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "双曲线 $a=3$，$c=\\sqrt{9+40}=7$。设左、右焦点为 $F_1,F_2$，则 $||PF_1|-|PF_2||=2a=6$，由 $|PF_1|=9$ 得 $|PF_2|=3$ 或 $15$。若 $P$ 在右支，则 $|PF_1|\\ge c+a=10$，与 $|PF_1|=9$ 矛盾，故 $P$ 在左支，$|PF_2|=15$，选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "双曲线的几何性质与渐近线",
+    "圆锥曲线定义的应用（最值、转化）"
+   ],
+   "id": "mock-douyin24-math3-4",
+   "no": "4",
+   "options": [
+    "A. $3$",
+    "B. $15$",
+    "C. $3$ 或 $15$",
+    "D. $18$"
+   ],
+   "paperId": "mock-douyin24-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "金太阳高二第二次月考数学试卷（人教B版选择性必修第一册至2.6.1，抖音24批）",
+   "stem": "双曲线 $C:\\frac{x^2}{9}-\\frac{y^2}{40}=1$ 上的点 $P$ 到左焦点的距离为 $9$，则点 $P$ 到右焦点的距离为",
+   "subject": "数学",
+   "tags": [
+    "双曲线的定义与标准方程",
+    "双曲线的几何性质与渐近线",
+    "圆锥曲线定义的应用（最值、转化）"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "对椭圆 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$，两条互相垂直切线交点的轨迹（蒙日圆）为 $x^2+y^2=a^2+b^2$，故 $a^2+b^2=82$。焦距 $2c=8$，$c=4$，且 $a^2-b^2=c^2=16$。两式联立得 $a^2=49$，$a=7$，离心率 $e=\\frac{c}{a}=\\frac{4}{7}$，选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "离心率的求值与范围问题",
+    "求轨迹方程（定义法、直接法、相关点法）"
+   ],
+   "id": "mock-douyin24-math3-5",
+   "no": "5",
+   "options": [
+    "A. $\\frac{1}{2}$",
+    "B. $\\frac{2}{3}$",
+    "C. $\\frac{4}{5}$",
+    "D. $\\frac{4}{7}$"
+   ],
+   "paperId": "mock-douyin24-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "金太阳高二第二次月考数学试卷（人教B版选择性必修第一册至2.6.1，抖音24批）",
+   "stem": "画法几何的创始人——法国数学家加斯帕尔·蒙日发现：与椭圆相切的两条垂直切线的交点的轨迹是以椭圆中心为圆心的圆。我们通常把这个圆称为该椭圆的蒙日圆。已知椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的蒙日圆方程为 $x^2+y^2=82$，焦距为 $8$，则椭圆 $C$ 的离心率为",
+   "subject": "数学",
+   "tags": [
+    "椭圆的定义与标准方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "离心率的求值与范围问题",
+    "求轨迹方程（定义法、直接法、相关点法）"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\overrightarrow{PQ}=(3,2,2)$。点 $Q$ 到平面 $\\alpha$ 的距离 $d=\\frac{|\\overrightarrow{PQ}\\cdot\\boldsymbol n|}{|\\boldsymbol n|}=\\frac{|3-4+4|}{\\sqrt{1+4+4}}=\\frac{3}{3}=1$，选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "点到平面的距离",
+    "方向向量与法向量",
+    "数量积的坐标表示与夹角、距离",
+    "空间向量的坐标运算"
+   ],
+   "id": "mock-douyin24-math3-6",
+   "no": "6",
+   "options": [
+    "A. $1$",
+    "B. $2$",
+    "C. $3$",
+    "D. $4$"
+   ],
+   "paperId": "mock-douyin24-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "金太阳高二第二次月考数学试卷（人教B版选择性必修第一册至2.6.1，抖音24批）",
+   "stem": "已知 $P(-2,3,1)$ 是平面 $\\alpha$ 内一点，$Q(1,5,3)$ 是平面 $\\alpha$ 外一点，且平面 $\\alpha$ 的一个法向量为 $\\boldsymbol n=(1,-2,2)$，则点 $Q$ 到平面 $\\alpha$ 的距离为",
+   "subject": "数学",
+   "tags": [
+    "点到平面的距离",
+    "方向向量与法向量",
+    "数量积的坐标表示与夹角、距离",
+    "空间向量的坐标运算"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "曲线化为 $(x-1)^2+(y-2)^2=1\\ (x\\ge1)$，是圆心 $(1,2)$、半径 $1$ 的右半圆（含端点 $(1,1),(1,3)$）。直线 $y=kx-3$ 过定点 $(0,-3)$。它与该圆相切时 $\\frac{|k-2-3|}{\\sqrt{k^2+1}}=1$，解得 $k=\\frac{12}{5}$；过端点 $(1,1)$ 时 $k=4$，过端点 $(1,3)$ 时 $k=6$。结合图形，直线与右半圆有两个不同交点当且仅当 $\\frac{12}{5}<k\\le4$，选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "直线与圆的位置关系判断",
+    "圆的标准方程",
+    "斜率的几何应用（范围、定点意识）",
+    "直线方程的综合应用"
+   ],
+   "id": "mock-douyin24-math3-7",
+   "no": "7",
+   "options": [
+    "A. $\\left[\\frac{12}{5},6\\right]$",
+    "B. $\\left(\\frac{12}{5},4\\right]$",
+    "C. $\\left(\\frac{12}{5},+\\infty\\right)$",
+    "D. $\\left(-6,\\frac{12}{5}\\right)\\cup[4,6)$"
+   ],
+   "paperId": "mock-douyin24-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "金太阳高二第二次月考数学试卷（人教B版选择性必修第一册至2.6.1，抖音24批）",
+   "stem": "若直线 $kx-y-3=0$ 与曲线 $x=1+\\sqrt{1-(y-2)^2}$ 有两个不同的交点，则实数 $k$ 的取值范围是",
+   "subject": "数学",
+   "tags": [
+    "直线与圆的位置关系判断",
+    "圆的标准方程",
+    "斜率的几何应用（范围、定点意识）",
+    "直线方程的综合应用"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$AC=2$，$AB=4$。折叠后 $PC=CD=AB=4$，且由 $CD\\parallel AB$、$AB\\perp AC$ 得 $PC\\perp AC$。以 $A$ 为原点、$AB$ 为 $x$ 轴、$AC$ 为 $y$ 轴建系，则 $B(4,0,0)$，$C(0,2,0)$，设 $P(x,2,z)$。由 $PC=4$ 得 $x^2+z^2=16$；由 $PB=8$ 得 $(x-4)^2+4+z^2=64$，解得 $x=-\\frac{7}{2}$。二面角 $P$-$AC$-$B$ 的平面角可取 $\\overrightarrow{CP}=(x,0,z)$ 与 $B$ 所在一侧垂直于 $AC$ 的方向 $(1,0,0)$ 的夹角，其余弦为 $\\frac{x}{|\\overrightarrow{CP}|}=\\frac{-7/2}{4}=-\\frac{7}{8}$，选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "折叠问题",
+    "二面角的向量求法",
+    "二面角的平面角与法向量夹角的辨析",
+    "空间直角坐标系与点的坐标"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\"><rect width=\"640\" height=\"300\" fill=\"white\"/><text x=\"160\" y=\"28\" font-size=\"17\" text-anchor=\"middle\">图1 平行四边形ABCD</text><polygon points=\"70,220 250,220 320,110 140,110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"70\" y1=\"220\" x2=\"320\" y2=\"110\" stroke=\"black\"/><text x=\"58\" y=\"240\" font-size=\"18\">A</text><text x=\"255\" y=\"240\" font-size=\"18\">B</text><text x=\"325\" y=\"105\" font-size=\"18\">C</text><text x=\"128\" y=\"100\" font-size=\"18\">D</text><text x=\"150\" y=\"205\" font-size=\"15\">AB=4，AC=2，AB⊥AC</text><text x=\"480\" y=\"28\" font-size=\"17\" text-anchor=\"middle\">图2 沿AC折起</text><polygon points=\"400,230 560,230 500,120\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"400\" y1=\"230\" x2=\"470\" y2=\"70\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"500\" y1=\"120\" x2=\"470\" y2=\"70\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"470\" y1=\"70\" x2=\"560\" y2=\"230\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"388\" y=\"250\" font-size=\"18\">A</text><text x=\"565\" y=\"250\" font-size=\"18\">B</text><text x=\"505\" y=\"115\" font-size=\"18\">C</text><text x=\"462\" y=\"60\" font-size=\"18\">P</text><text x=\"440\" y=\"270\" font-size=\"15\">PB=8，求二面角P-AC-B</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\"><rect width=\"640\" height=\"300\" fill=\"white\"/><text x=\"160\" y=\"28\" font-size=\"17\" text-anchor=\"middle\">图1 平行四边形ABCD</text><polygon points=\"70,220 250,220 320,110 140,110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"70\" y1=\"220\" x2=\"320\" y2=\"110\" stroke=\"black\"/><text x=\"58\" y=\"240\" font-size=\"18\">A</text><text x=\"255\" y=\"240\" font-size=\"18\">B</text><text x=\"325\" y=\"105\" font-size=\"18\">C</text><text x=\"128\" y=\"100\" font-size=\"18\">D</text><text x=\"150\" y=\"205\" font-size=\"15\">AB=4，AC=2，AB⊥AC</text><text x=\"480\" y=\"28\" font-size=\"17\" text-anchor=\"middle\">图2 沿AC折起</text><polygon points=\"400,230 560,230 500,120\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"400\" y1=\"230\" x2=\"470\" y2=\"70\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"500\" y1=\"120\" x2=\"470\" y2=\"70\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"470\" y1=\"70\" x2=\"560\" y2=\"230\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"388\" y=\"250\" font-size=\"18\">A</text><text x=\"565\" y=\"250\" font-size=\"18\">B</text><text x=\"505\" y=\"115\" font-size=\"18\">C</text><text x=\"462\" y=\"60\" font-size=\"18\">P</text><text x=\"440\" y=\"270\" font-size=\"15\">PB=8，求二面角P-AC-B</text></svg>",
+   "id": "mock-douyin24-math3-8",
+   "no": "8",
+   "options": [
+    "A. $\\frac{4}{5}$",
+    "B. $-\\frac{4}{5}$",
+    "C. $\\frac{7}{8}$",
+    "D. $-\\frac{7}{8}$"
+   ],
+   "paperId": "mock-douyin24-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "金太阳高二第二次月考数学试卷（人教B版选择性必修第一册至2.6.1，抖音24批）",
+   "stem": "如图 1（数据转述：平行四边形 $ABCD$ 中 $AB\\perp AC$，$AB=2AC=4$），如图 2，沿 $AC$ 将 $\\triangle ACD$ 折起到 $\\triangle PAC$ 的位置，使得点 $P$ 到点 $B$ 的距离为 $8$，则二面角 $P$-$AC$-$B$ 的余弦值为",
+   "subject": "数学",
+   "tags": [
+    "折叠问题",
+    "二面角的向量求法",
+    "二面角的平面角与法向量夹角的辨析",
+    "空间直角坐标系与点的坐标"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "方程中 $y^2$ 项系数为正，焦点在 $y$ 轴上，A 错误、B 正确。$a^2=12$，$b^2=13$，$c^2=a^2+b^2=25$，$c=5$，焦距 $2c=10$，C 错误、D 正确。故选 BD。",
+   "answer": "BD",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "双曲线的几何性质与渐近线",
+    "双曲线与椭圆的对照辨析"
+   ],
+   "id": "mock-douyin24-math3-9",
+   "no": "9",
+   "options": [
+    "A. 双曲线 $C$ 的焦点在 $x$ 轴上",
+    "B. 双曲线 $C$ 的焦点在 $y$ 轴上",
+    "C. 双曲线 $C$ 的焦距为 $2$",
+    "D. 双曲线 $C$ 的焦距为 $10$"
+   ],
+   "paperId": "mock-douyin24-math3",
+   "province": "全国",
+   "score": 6,
+   "source": "金太阳高二第二次月考数学试卷（人教B版选择性必修第一册至2.6.1，抖音24批）",
+   "stem": "已知双曲线 $C$ 的方程为 $\\frac{y^2}{12}-\\frac{x^2}{13}=1$，则",
+   "subject": "数学",
+   "tags": [
+    "双曲线的定义与标准方程",
+    "双曲线的几何性质与渐近线",
+    "双曲线与椭圆的对照辨析"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "椭圆 $a=3$，$b=\\sqrt5$，$c=2$，$F_1(-2,0)$，$F_2(2,0)$。A：$\\triangle PF_1F_2$ 周长 $=|PF_1|+|PF_2|+|F_1F_2|=2a+2c=10$，正确。B：面积 $=\\frac12|F_1F_2|\\cdot|y_P|=2|y_P|\\le2b=2\\sqrt5$，正确。C：$|PM|+|PF_1|=|PM|+6-|PF_2|\\le6+|MF_2|=6+\\sqrt{(2+1)^2+(0-2)^2}=6+\\sqrt{13}$，正确。D：设弦 $AB$ 中点为 $M(-1,2)$，由点差法得斜率 $k=-\\frac{b^2x_M}{a^2y_M}=-\\frac{5\\times(-1)}{9\\times2}=\\frac{5}{18}\\ne\\frac{5}{9}$，错误。故选 ABC。",
+   "answer": "ABC",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "椭圆的焦点三角形",
+    "椭圆中的弦长与中点弦 *",
+    "圆锥曲线定义的应用（最值、转化）"
+   ],
+   "id": "mock-douyin24-math3-10",
+   "no": "10",
+   "options": [
+    "A. $\\triangle PF_1F_2$ 的周长为定值 $10$",
+    "B. $\\triangle PF_1F_2$ 面积的最大值为 $2\\sqrt5$",
+    "C. $|PM|+|PF_1|$ 的最大值为 $6+\\sqrt{13}$",
+    "D. 若直线 $l$ 与椭圆 $C$ 交于 $A,B$ 两点，且 $AB$ 的中点为 $M$，则 $l$ 的斜率为 $\\frac{5}{9}$"
+   ],
+   "paperId": "mock-douyin24-math3",
+   "province": "全国",
+   "score": 6,
+   "source": "金太阳高二第二次月考数学试卷（人教B版选择性必修第一册至2.6.1，抖音24批）",
+   "stem": "已知 $P$ 为椭圆 $C:\\frac{x^2}{9}+\\frac{y^2}{5}=1$ 上一动点，$C$ 的左、右焦点分别为 $F_1,F_2$，定点 $M(-1,2)$，则下列选项正确的是",
+   "subject": "数学",
+   "tags": [
+    "椭圆的定义与标准方程",
+    "椭圆的焦点三角形",
+    "椭圆中的弦长与中点弦 *",
+    "圆锥曲线定义的应用（最值、转化）"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A：$|OP|=\\sqrt{2+3}=\\sqrt5<3$，过 $P$ 的弦长最小为 $2\\sqrt{9-5}=4$（弦垂直于 $OP$ 时），最大为直径 $6$，故 $|AB|\\in[4,6]$，正确。B：圆心 $O$ 到直线 $l:\\sqrt3x-y-2=0$ 的距离为 $\\frac{2}{\\sqrt{3+1}}=1$；与 $l$ 平行且距离为 $1$ 的两条直线到 $O$ 的距离分别为 $0$ 和 $2$，均小于半径 $3$，各与圆交于两点，共 $4$ 个点，正确。C：两圆圆心距为 $\\sqrt{5^2+12^2}=13$；没有公切线意味着一圆在另一圆内部且不相切，即 $|r-3|>13$，得 $r>16$，故 $(0,16)$ 错误。D：设 $Q(x_0,y_0)$ 在 $l:x-y+6=0$ 上，切点弦 $CD$ 方程为 $x_0x+y_0y=9$，其中 $y_0=x_0+6$，即 $x_0(x+y)+6y=9$ 对一切 $x_0$ 成立须 $x+y=0$ 且 $6y=9$，定点为 $\\left(-\\frac{3}{2},\\frac{3}{2}\\right)$，与选项 $\\left(-\\frac{3}{2},-\\frac{3}{2}\\right)$ 不符，错误。故选 AB。",
+   "answer": "AB",
+   "checkpointTags": [
+    "圆的弦长问题（几何法与弦长公式）",
+    "圆的切线问题",
+    "圆与圆的位置关系",
+    "两点间距离与点到直线的距离"
+   ],
+   "id": "mock-douyin24-math3-11",
+   "no": "11",
+   "options": [
+    "A. 若过点 $P(\\sqrt2,-\\sqrt3)$ 的直线与圆 $O$ 交于 $A,B$ 两点，则 $|AB|$ 的取值范围为 $[4,6]$",
+    "B. 圆 $O$ 上有 $4$ 个点到直线 $l:\\sqrt3x-y-2=0$ 的距离为 $1$",
+    "C. 若圆 $O$ 与圆 $C:(x-5)^2+(y-12)^2=r^2(r>0)$ 没有公切线，则 $r$ 的取值范围为 $(0,16)$",
+    "D. 过直线 $l:x-y+6=0$ 上任意一点 $Q$ 作圆 $O$ 的切线，切点分别为 $C,D$，则直线 $CD$ 必过定点 $\\left(-\\frac{3}{2},-\\frac{3}{2}\\right)$"
+   ],
+   "paperId": "mock-douyin24-math3",
+   "province": "全国",
+   "score": 6,
+   "source": "金太阳高二第二次月考数学试卷（人教B版选择性必修第一册至2.6.1，抖音24批）",
+   "stem": "已知圆 $O:x^2+y^2=9$，下列说法正确的是",
+   "subject": "数学",
+   "tags": [
+    "圆的弦长问题（几何法与弦长公式）",
+    "圆的切线问题",
+    "圆与圆的位置关系",
+    "两点间距离与点到直线的距离"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "方程化为 $\\frac{x^2}{4/m}-\\frac{y^2}{2/m}=1$。焦点在 $x$ 轴上，故 $m>0$，且 $c^2=\\frac{4}{m}+\\frac{2}{m}=\\frac{6}{m}$。由 $c=\\sqrt3$ 得 $\\frac{6}{m}=3$，$m=2$。",
+   "answer": "$2$",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "由性质求双曲线方程",
+    "双曲线的几何性质与渐近线"
+   ],
+   "id": "mock-douyin24-math3-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-douyin24-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "金太阳高二第二次月考数学试卷（人教B版选择性必修第一册至2.6.1，抖音24批）",
+   "stem": "已知双曲线 $mx^2-2my^2=4$ 的一个焦点坐标为 $(-\\sqrt3,0)$，则 $m=$ ______。",
+   "subject": "数学",
+   "tags": [
+    "双曲线的定义与标准方程",
+    "由性质求双曲线方程",
+    "双曲线的几何性质与渐近线"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "设椭圆上点为 $(\\sqrt{10}\\cos\\theta,\\sqrt6\\sin\\theta)$，则 $x+y=\\sqrt{10}\\cos\\theta+\\sqrt6\\sin\\theta=4\\sin(\\theta+\\varphi)$（其中 $\\tan\\varphi$ 相应确定），其取值范围为 $[-4,4]$。点到直线距离为 $\\frac{|x+y-8|}{\\sqrt2}$，当 $x+y=-4$ 时最大，最大值为 $\\frac{12}{\\sqrt2}=6\\sqrt2$。",
+   "answer": "$6\\sqrt2$",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "两点间距离与点到直线的距离",
+    "范围与最值问题",
+    "半角与辅助角公式（a sin x + b cos x 的化简）"
+   ],
+   "id": "mock-douyin24-math3-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin24-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "金太阳高二第二次月考数学试卷（人教B版选择性必修第一册至2.6.1，抖音24批）",
+   "stem": "已知椭圆 $C:\\frac{x^2}{10}+\\frac{y^2}{6}=1$，则椭圆 $C$ 上的点到直线 $l:x+y-8=0$ 的距离的最大值为 ______。",
+   "subject": "数学",
+   "tags": [
+    "椭圆的定义与标准方程",
+    "两点间距离与点到直线的距离",
+    "范围与最值问题",
+    "半角与辅助角公式（a sin x + b cos x 的化简）"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "以 $A$ 为原点、$AB,AD,AA_1$ 分别为 $x,y,z$ 轴建系，则 $\\overrightarrow{AC}=(2,2,0)$。设 $P(x,y,2)$，其中 $0\\le x\\le2$，$0\\le y\\le2$。由 $|\\overrightarrow{AP}|=\\sqrt5$ 得 $x^2+y^2+4=5$，即 $x^2+y^2=1$。于是 $D(\\overrightarrow{AC},\\overrightarrow{AP})=|2-x|+|2-y|+|0-2|=6-(x+y)$。在 $x,y\\ge0$、$x^2+y^2=1$ 下，$x+y\\in[1,\\sqrt2]$，故 $D\\in[6-\\sqrt2,5]$，$M=5$，$N=6-\\sqrt2$，$M-N=\\sqrt2-1$。",
+   "answer": "$\\sqrt2-1$",
+   "checkpointTags": [
+    "空间直角坐标系与点的坐标",
+    "空间向量的坐标运算",
+    "数量积的坐标表示与夹角、距离",
+    "立体几何中的动态与最值问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 380\"><rect width=\"640\" height=\"380\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"17\" text-anchor=\"middle\">棱长为2的正方体ABCD-A1B1C1D1，P在上底面内</text><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"170,300 400,300 480,230 250,230\"/><polygon points=\"170,110 400,110 480,40 250,40\"/><line x1=\"170\" y1=\"300\" x2=\"170\" y2=\"110\"/><line x1=\"400\" y1=\"300\" x2=\"400\" y2=\"110\"/><line x1=\"480\" y1=\"230\" x2=\"480\" y2=\"40\"/><line x1=\"250\" y1=\"230\" x2=\"250\" y2=\"40\" stroke-dasharray=\"6 5\"/><line x1=\"170\" y1=\"300\" x2=\"480\" y2=\"230\" stroke-dasharray=\"6 5\"/><line x1=\"170\" y1=\"300\" x2=\"360\" y2=\"80\"/></g><g font-size=\"19\"><text x=\"150\" y=\"320\">A</text><text x=\"405\" y=\"320\">B</text><text x=\"488\" y=\"240\">C</text><text x=\"232\" y=\"248\">D</text><text x=\"140\" y=\"112\">A₁</text><text x=\"405\" y=\"112\">B₁</text><text x=\"488\" y=\"42\">C₁</text><text x=\"235\" y=\"35\">D₁</text><text x=\"365\" y=\"75\">P</text></g><circle cx=\"360\" cy=\"80\" r=\"5\" fill=\"black\"/><text x=\"320\" y=\"355\" font-size=\"16\" text-anchor=\"middle\">|AP|=√5，P∈平面A1B1C1D1（含边界）</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 380\"><rect width=\"640\" height=\"380\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"17\" text-anchor=\"middle\">棱长为2的正方体ABCD-A1B1C1D1，P在上底面内</text><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"170,300 400,300 480,230 250,230\"/><polygon points=\"170,110 400,110 480,40 250,40\"/><line x1=\"170\" y1=\"300\" x2=\"170\" y2=\"110\"/><line x1=\"400\" y1=\"300\" x2=\"400\" y2=\"110\"/><line x1=\"480\" y1=\"230\" x2=\"480\" y2=\"40\"/><line x1=\"250\" y1=\"230\" x2=\"250\" y2=\"40\" stroke-dasharray=\"6 5\"/><line x1=\"170\" y1=\"300\" x2=\"480\" y2=\"230\" stroke-dasharray=\"6 5\"/><line x1=\"170\" y1=\"300\" x2=\"360\" y2=\"80\"/></g><g font-size=\"19\"><text x=\"150\" y=\"320\">A</text><text x=\"405\" y=\"320\">B</text><text x=\"488\" y=\"240\">C</text><text x=\"232\" y=\"248\">D</text><text x=\"140\" y=\"112\">A₁</text><text x=\"405\" y=\"112\">B₁</text><text x=\"488\" y=\"42\">C₁</text><text x=\"235\" y=\"35\">D₁</text><text x=\"365\" y=\"75\">P</text></g><circle cx=\"360\" cy=\"80\" r=\"5\" fill=\"black\"/><text x=\"320\" y=\"355\" font-size=\"16\" text-anchor=\"middle\">|AP|=√5，P∈平面A1B1C1D1（含边界）</text></svg>",
+   "id": "mock-douyin24-math3-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-douyin24-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "金太阳高二第二次月考数学试卷（人教B版选择性必修第一册至2.6.1，抖音24批）",
+   "stem": "对于两个空间向量 $\\boldsymbol a=(x_1,y_1,z_1)$ 与 $\\boldsymbol b=(x_2,y_2,z_2)$，定义它们之间的曼哈顿距离为 $D(\\boldsymbol a,\\boldsymbol b)=|x_1-x_2|+|y_1-y_2|+|z_1-z_2|$。如图（数据转述：棱长为 $2$ 的正方体 $ABCD$-$A_1B_1C_1D_1$，点 $P$ 在上底面 $A_1B_1C_1D_1$ 内（含边界）运动），且 $|\\overrightarrow{AP}|=\\sqrt5$，设 $D(\\overrightarrow{AC},\\overrightarrow{AP})$ 的最大值为 $M$，最小值为 $N$，则 $M-N=$ ______。",
+   "subject": "数学",
+   "tags": [
+    "空间直角坐标系与点的坐标",
+    "空间向量的坐标运算",
+    "数量积的坐标表示与夹角、距离",
+    "立体几何中的动态与最值问题"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "直线 $l_1$ 的斜率 $k_1=\\frac{a}{2}$，$l_2$ 的斜率 $k_2=\\frac12$。（1）由 $l_1\\perp l_2$ 得 $k_1k_2=-1$，即 $\\frac{a}{4}=-1$，解得 $a=-4$。（2）$l_2$ 中令 $x=0$ 得 $y=\\frac94$，即 $l_2$ 在 $y$ 轴上的截距为 $\\frac94$。$l_1$ 中令 $y=0$ 得 $ax=3$；截距存在须 $a\\ne0$，$x$ 轴截距为 $\\frac{3}{a}$。由 $\\frac{3}{a}=\\frac94$ 得 $a=\\frac43$。（3）由 $l_1\\parallel l_2$ 得 $k_1=k_2$，即 $a=1$。此时 $l_1:x-2y-3=0$，$l_2$ 化为 $x-2y+\\frac92=0$，两平行线间距离 $d=\\frac{\\left|-3-\\frac92\\right|}{\\sqrt{1^2+(-2)^2}}=\\frac{15}{2\\sqrt5}=\\frac{3\\sqrt5}{2}$。",
+   "answer": "（1）$a=-4$；（2）$a=\\frac{4}{3}$；（3）$\\frac{3\\sqrt5}{2}$",
+   "checkpointTags": [
+    "两条直线平行与垂直的斜率关系",
+    "两条平行直线间的距离",
+    "直线方程的五种形式",
+    "两条直线的交点与位置关系判定"
+   ],
+   "id": "mock-douyin24-math3-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin24-math3",
+   "province": "全国",
+   "score": 13,
+   "source": "金太阳高二第二次月考数学试卷（人教B版选择性必修第一册至2.6.1，抖音24批）",
+   "stem": "已知直线 $l_1:ax-2y-3=0$，$l_2:2x-4y+9=0$。（1）若 $l_1\\perp l_2$，求 $a$；（2）若 $l_1$ 在 $x$ 轴上的截距与 $l_2$ 在 $y$ 轴上的截距相等，求 $a$；（3）若 $l_1\\parallel l_2$，求 $l_1$ 与 $l_2$ 之间的距离。",
+   "subject": "数学",
+   "tags": [
+    "两条直线平行与垂直的斜率关系",
+    "两条平行直线间的距离",
+    "直线方程的五种形式",
+    "两条直线的交点与位置关系判定"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）设椭圆 $C$ 的长半轴长、短半轴长、半焦距分别为 $a,b,c$。由题意 $a=6$，$2c=\\sqrt5\\,b$，且 $a^2=b^2+c^2$，即 $36=b^2+\\frac54b^2$，解得 $b^2=16$。焦点在 $y$ 轴上，故椭圆 $C$ 的标准方程为 $\\frac{y^2}{36}+\\frac{x^2}{16}=1$。（2）设椭圆 $W$ 的方程为 $mx^2+ny^2=1\\ (m>0,n>0)$。代入两点得 $\\begin{cases}6m+\\frac{18}{5}n=1,\\\\\\frac{20}{3}m+3n=1,\\end{cases}$ 解得 $m=\\frac{1}{10}$，$n=\\frac19$。故椭圆 $W$ 的标准方程为 $\\frac{x^2}{10}+\\frac{y^2}{9}=1$。",
+   "answer": "（1）$\\frac{y^2}{36}+\\frac{x^2}{16}=1$；（2）$\\frac{x^2}{10}+\\frac{y^2}{9}=1$",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "由性质求椭圆方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）"
+   ],
+   "id": "mock-douyin24-math3-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-douyin24-math3",
+   "province": "全国",
+   "score": 15,
+   "source": "金太阳高二第二次月考数学试卷（人教B版选择性必修第一册至2.6.1，抖音24批）",
+   "stem": "（1）若椭圆 $C$ 满足长半轴长为 $6$，焦距是短半轴长的 $\\sqrt5$ 倍，焦点在 $y$ 轴上，求椭圆 $C$ 的标准方程；（2）已知椭圆 $W$ 经过 $\\left(\\sqrt6,-\\frac{3\\sqrt{10}}{5}\\right)$，$\\left(-\\frac{2\\sqrt{15}}{3},\\sqrt3\\right)$ 两点，求椭圆 $W$ 的标准方程。",
+   "subject": "数学",
+   "tags": [
+    "椭圆的定义与标准方程",
+    "由性质求椭圆方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "由直三棱柱高为 $2\\sqrt7$ 得 $BB_1=2\\sqrt7$，$AD=\\sqrt7$。在 $\\mathrm{Rt}\\triangle BB_1C$ 中 $BC=\\sqrt{B_1C^2-BB_1^2}=\\sqrt{48-28}=2\\sqrt5$。（1）$E,F$ 分别为 $CB,CD$ 的中点，故 $EF\\parallel BD$。$BD\\subset$ 平面 $ABB_1D$，而 $EF⊄$ 平面 $ABB_1D$，所以 $EF\\parallel$ 平面 $ABB_1D$。（2）$AB=AC$，$E$ 为 $BC$ 中点，故 $AE\\perp BC$。直三棱柱中 $AA_1\\perp$ 平面 $ABC$，故 $AA_1\\perp BC$。$AE$ 与 $AA_1$ 交于 $A$ 且都在平面 $ADE$ 内，所以 $BC\\perp$ 平面 $ADE$。又 $BC\\subset$ 平面 $BB_1C$，故平面 $ADE\\perp$ 平面 $BB_1C$。（3）以 $E$ 为原点、$EB$ 为 $x$ 轴、$EA$ 为 $y$ 轴、竖直向上为 $z$ 轴建系。$AE=\\sqrt{AB^2-BE^2}=\\sqrt{9-5}=2$，则 $B(\\sqrt5,0,0)$，$C(-\\sqrt5,0,0)$，$A(0,2,0)$，$D(0,2,\\sqrt7)$，$B_1(\\sqrt5,0,2\\sqrt7)$，$F$ 为 $CD$ 中点得 $F\\left(-\\frac{\\sqrt5}{2},1,\\frac{\\sqrt7}{2}\\right)$，$\\overrightarrow{EF}=\\left(-\\frac{\\sqrt5}{2},1,\\frac{\\sqrt7}{2}\\right)$。$\\overrightarrow{CB_1}=(2\\sqrt5,0,2\\sqrt7)$，$\\overrightarrow{CD}=(\\sqrt5,2,\\sqrt7)$。设平面 $B_1CD$ 的法向量 $\\boldsymbol n=(x,y,z)$，由 $\\boldsymbol n\\cdot\\overrightarrow{CB_1}=0$、$\\boldsymbol n\\cdot\\overrightarrow{CD}=0$ 列方程组，取 $\\boldsymbol n=(-\\sqrt7,0,\\sqrt5)$。设直线 $EF$ 与平面 $B_1CD$ 所成角为 $\\theta$，则 $\\sin\\theta=\\frac{|\\overrightarrow{EF}\\cdot\\boldsymbol n|}{|\\overrightarrow{EF}|\\,|\\boldsymbol n|}=\\frac{\\sqrt{35}}{2\\times2\\sqrt3}=\\frac{\\sqrt{105}}{12}$。",
+   "answer": "（1）见解析；（2）见解析；（3）$\\frac{\\sqrt{105}}{12}$",
+   "checkpointTags": [
+    "直线与平面平行的判定定理",
+    "平面与平面垂直的判定与性质",
+    "直线与平面所成的角",
+    "法向量的求法",
+    "空间直角坐标系与点的坐标"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 340\"><rect width=\"700\" height=\"340\" fill=\"white\"/><text x=\"175\" y=\"28\" font-size=\"17\" text-anchor=\"middle\">图1 直三棱柱ABC-A1B1C1</text><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"60,260 240,260 150,180\"/><line x1=\"60\" y1=\"260\" x2=\"110\" y2=\"90\"/><line x1=\"240\" y1=\"260\" x2=\"290\" y2=\"90\"/><line x1=\"150\" y1=\"180\" x2=\"200\" y2=\"60\" stroke-dasharray=\"6 5\"/><line x1=\"110\" y1=\"90\" x2=\"290\" y2=\"90\"/><line x1=\"290\" y1=\"90\" x2=\"200\" y2=\"60\"/><line x1=\"200\" y1=\"60\" x2=\"110\" y2=\"90\"/><line x1=\"150\" y1=\"180\" x2=\"290\" y2=\"90\"/></g><g font-size=\"18\"><text x=\"42\" y=\"280\">A</text><text x=\"245\" y=\"280\">B</text><text x=\"132\" y=\"200\">C</text><text x=\"92\" y=\"82\">A₁</text><text x=\"295\" y=\"82\">B₁</text><text x=\"202\" y=\"52\">C₁</text><text x=\"205\" y=\"78\">D</text></g><circle cx=\"200\" cy=\"90\" r=\"4\" fill=\"black\"/><text x=\"175\" y=\"315\" font-size=\"15\" text-anchor=\"middle\">高2√7，D为AA1中点，沿B1CD切割</text><text x=\"525\" y=\"28\" font-size=\"17\" text-anchor=\"middle\">图2 四棱锥C-ABB1D</text><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"410,260 600,260 620,90 460,90\"/><line x1=\"410\" y1=\"260\" x2=\"525\" y2=\"190\"/><line x1=\"600\" y1=\"260\" x2=\"525\" y2=\"190\"/><line x1=\"620\" y1=\"90\" x2=\"525\" y2=\"190\"/><line x1=\"460\" y1=\"90\" x2=\"525\" y2=\"190\" stroke-dasharray=\"6 5\"/><line x1=\"505\" y1=\"225\" x2=\"572\" y2=\"140\"/></g><g font-size=\"18\"><text x=\"392\" y=\"280\">A</text><text x=\"605\" y=\"280\">B</text><text x=\"625\" y=\"82\">B₁</text><text x=\"442\" y=\"82\">D</text><text x=\"528\" y=\"212\">C</text><text x=\"488\" y=\"245\">E</text><text x=\"578\" y=\"138\">F</text></g><circle cx=\"505\" cy=\"225\" r=\"4\" fill=\"black\"/><circle cx=\"572\" cy=\"140\" r=\"4\" fill=\"black\"/><text x=\"525\" y=\"315\" font-size=\"15\" text-anchor=\"middle\">E、F分别为CB、CD中点，AB=AC=3，B1C=4√3</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 340\"><rect width=\"700\" height=\"340\" fill=\"white\"/><text x=\"175\" y=\"28\" font-size=\"17\" text-anchor=\"middle\">图1 直三棱柱ABC-A1B1C1</text><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"60,260 240,260 150,180\"/><line x1=\"60\" y1=\"260\" x2=\"110\" y2=\"90\"/><line x1=\"240\" y1=\"260\" x2=\"290\" y2=\"90\"/><line x1=\"150\" y1=\"180\" x2=\"200\" y2=\"60\" stroke-dasharray=\"6 5\"/><line x1=\"110\" y1=\"90\" x2=\"290\" y2=\"90\"/><line x1=\"290\" y1=\"90\" x2=\"200\" y2=\"60\"/><line x1=\"200\" y1=\"60\" x2=\"110\" y2=\"90\"/><line x1=\"150\" y1=\"180\" x2=\"290\" y2=\"90\"/></g><g font-size=\"18\"><text x=\"42\" y=\"280\">A</text><text x=\"245\" y=\"280\">B</text><text x=\"132\" y=\"200\">C</text><text x=\"92\" y=\"82\">A₁</text><text x=\"295\" y=\"82\">B₁</text><text x=\"202\" y=\"52\">C₁</text><text x=\"205\" y=\"78\">D</text></g><circle cx=\"200\" cy=\"90\" r=\"4\" fill=\"black\"/><text x=\"175\" y=\"315\" font-size=\"15\" text-anchor=\"middle\">高2√7，D为AA1中点，沿B1CD切割</text><text x=\"525\" y=\"28\" font-size=\"17\" text-anchor=\"middle\">图2 四棱锥C-ABB1D</text><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"410,260 600,260 620,90 460,90\"/><line x1=\"410\" y1=\"260\" x2=\"525\" y2=\"190\"/><line x1=\"600\" y1=\"260\" x2=\"525\" y2=\"190\"/><line x1=\"620\" y1=\"90\" x2=\"525\" y2=\"190\"/><line x1=\"460\" y1=\"90\" x2=\"525\" y2=\"190\" stroke-dasharray=\"6 5\"/><line x1=\"505\" y1=\"225\" x2=\"572\" y2=\"140\"/></g><g font-size=\"18\"><text x=\"392\" y=\"280\">A</text><text x=\"605\" y=\"280\">B</text><text x=\"625\" y=\"82\">B₁</text><text x=\"442\" y=\"82\">D</text><text x=\"528\" y=\"212\">C</text><text x=\"488\" y=\"245\">E</text><text x=\"578\" y=\"138\">F</text></g><circle cx=\"505\" cy=\"225\" r=\"4\" fill=\"black\"/><circle cx=\"572\" cy=\"140\" r=\"4\" fill=\"black\"/><text x=\"525\" y=\"315\" font-size=\"15\" text-anchor=\"middle\">E、F分别为CB、CD中点，AB=AC=3，B1C=4√3</text></svg>",
+   "id": "mock-douyin24-math3-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-douyin24-math3",
+   "province": "全国",
+   "score": 15,
+   "source": "金太阳高二第二次月考数学试卷（人教B版选择性必修第一册至2.6.1，抖音24批）",
+   "stem": "如图 1，在高为 $2\\sqrt7$ 的直三棱柱 $ABC$-$A_1B_1C_1$ 中，$D$ 为棱 $AA_1$ 的中点，沿平面 $B_1CD$ 切割后得到四棱锥 $C$-$ABB_1D$，如图 2，$E,F$ 分别为棱 $CB,CD$ 的中点，$AB=AC=3$，$B_1C=4\\sqrt3$。（图数据转述：图 1 为直三棱柱及切割平面 $B_1CD$；图 2 为切割所得四棱锥，$E$ 在 $CB$ 上、$F$ 在 $CD$ 上。）（1）证明：$EF\\parallel$ 平面 $ABB_1D$。（2）证明：平面 $ADE\\perp$ 平面 $BB_1C$。（3）求直线 $EF$ 与平面 $B_1CD$ 所成角的正弦值。",
+   "subject": "数学",
+   "tags": [
+    "直线与平面平行的判定定理",
+    "平面与平面垂直的判定与性质",
+    "直线与平面所成的角",
+    "法向量的求法",
+    "空间直角坐标系与点的坐标"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$A(3,5)$，$B(2,4)$ 的中点为 $\\left(\\frac52,\\frac92\\right)$，直线 $AB$ 斜率为 $1$，故 $AB$ 的垂直平分线为 $y-\\frac92=-\\left(x-\\frac52\\right)$，即 $x+y-7=0$。圆心 $O_1$ 在该线与直线 $4x-3y=0$ 上，联立解得 $O_1(3,4)$。半径 $r=|O_1B|=\\sqrt{(3-2)^2+(4-4)^2}=1$，故圆 $O_1$ 的标准方程为 $(x-3)^2+(y-4)^2=1$。（2）直线 $x=4$ 到 $O(0,0)$ 的距离为 $4$，到 $O_1(3,4)$ 的距离为 $1$，故 $x=4$ 是两圆的一条公切线。（3）由对称性，定点 $T$ 在 $x$ 轴上，设 $T(t,0)$。过 $T$ 且与圆 $O$ 交于 $P(x_1,y_1),Q(x_2,y_2)$ 的直线（非 $x$ 轴时）设为 $x=my+t$，代入 $x^2+y^2=16$ 得 $(m^2+1)y^2+2mty+t^2-16=0$，故 $y_1+y_2=-\\frac{2mt}{m^2+1}$，$y_1y_2=\\frac{t^2-16}{m^2+1}$。$\\angle PMO=\\angle QMO$ 等价于直线 $MP,MQ$ 关于 $x$ 轴对称，即 $k_{MP}+k_{MQ}=0$，即 $\\frac{y_1}{x_1-8}+\\frac{y_2}{x_2-8}=0$，化为 $2my_1y_2+(t-8)(y_1+y_2)=0$。代入韦达定理得 $\\frac{2m(t^2-16)-2mt(t-8)}{m^2+1}=\\frac{2m(8t-16)}{m^2+1}=0$ 对一切 $m$ 成立，故 $t=2$。当过 $T(2,0)$ 的直线为 $x$ 轴时 $P,Q$ 为 $(-4,0),(4,0)$，两角均为 $0$，亦成立。故存在定点 $T(2,0)$。",
+   "answer": "（1）$(x-3)^2+(y-4)^2=1$；（2）$x=4$（一条即可）；（3）存在，$T(2,0)$",
+   "checkpointTags": [
+    "求圆的方程（待定系数与几何法）",
+    "圆的切线问题",
+    "圆与圆的位置关系",
+    "定点问题",
+    "直线与圆锥曲线联立与韦达定理"
+   ],
+   "id": "mock-douyin24-math3-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-douyin24-math3",
+   "province": "全国",
+   "score": 17,
+   "source": "金太阳高二第二次月考数学试卷（人教B版选择性必修第一册至2.6.1，抖音24批）",
+   "stem": "已知圆 $O:x^2+y^2=16$，圆 $O_1$ 经过 $A(3,5)$，$B(2,4)$ 两点，且圆心 $O_1$ 在直线 $4x-3y=0$ 上。（1）求圆 $O_1$ 的标准方程。（2）写出圆 $O$ 与圆 $O_1$ 的一条公切线方程。（不需要写出解题过程）（3）已知点 $M(8,0)$，是否存在定点 $T$，对于经过点 $T$ 且与圆 $O$ 交于 $P,Q$ 两点的任意直线，恒有 $\\angle PMO=\\angle QMO$？若存在，求出点 $T$ 的坐标；若不存在，请说明理由。",
+   "subject": "数学",
+   "tags": [
+    "求圆的方程（待定系数与几何法）",
+    "圆的切线问题",
+    "圆与圆的位置关系",
+    "定点问题",
+    "直线与圆锥曲线联立与韦达定理"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

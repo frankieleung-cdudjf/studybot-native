@@ -1,0 +1,489 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin24-phys2",
+  "province": "江苏",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "速度变化越快，加速度大小越大，A 正确。路线一般为曲线，位移大小不一定等于路程；研究车轮转动时车轮各部分运动差异不可忽略，不能看作质点；平均速度等于位移与时间之比，总路程除以总时间是平均速率。",
+   "answer": "A",
+   "checkpointTags": [
+    "加速度的定义与物理意义",
+    "路程与位移的区别与联系",
+    "物体能看作质点的条件",
+    "平均速度"
+   ],
+   "id": "mock-douyin24-phys2-1",
+   "no": "1",
+   "options": [
+    "A. 高铁进站刹车时，速度减小得越快，说明高铁的加速度越大",
+    "B. 高铁由起点站行驶至终点站的过程中，位移大小一定等于其行驶的路程",
+    "C. 研究高铁车轮的转动规律时，能够将整列高铁视为质点",
+    "D. 测算高铁全程平均速度时，用行驶的总路程除以总运行时间计算"
+   ],
+   "paperId": "mock-douyin24-phys2",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京七校联考2026~2027学年第一学期12月调研考试高一物理（抖音24批）",
+   "stem": "我国高铁技术处于领先水平。在对高速动车组开展运动性能测试时，需要选用合适的物理量描述列车的运动。下列关于高铁运动描述，说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "加速度",
+    "位移与路程",
+    "质点",
+    "平均速度"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由牛顿第二定律，合外力方向与加速度方向相同，B 正确。吨不是国际单位制基本单位；惯性只由质量量度，不随速度增大；弹射器与飞机间作用力与反作用力等大。",
+   "answer": "B",
+   "checkpointTags": [
+    "牛顿第二定律的内容与表达式 F=ma",
+    "单位制与基本单位、导出单位",
+    "惯性及其量度（质量）",
+    "作用力与反作用力"
+   ],
+   "id": "mock-douyin24-phys2-2",
+   "no": "2",
+   "options": [
+    "A. 题中的单位“米”、“吨”均是国际单位制中基本单位",
+    "B. 歼-15T 在甲板上加速起飞的过程中，其所受的合外力与加速度方向一定相同",
+    "C. 歼-15T 在航母甲板上速度增大的过程中，其惯性也逐渐增大",
+    "D. 歼-15T 弹射过程中，弹射器施加给歼-15T 的力比歼-15T 施加给弹射器的力大"
+   ],
+   "paperId": "mock-douyin24-phys2",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京七校联考2026~2027学年第一学期12月调研考试高一物理（抖音24批）",
+   "stem": "2025 年 7 月 30 日，央视军事频道首次公开福建舰电磁弹射歼-15T 的高清画面。福建舰舰长 $315\\sim320\\,\\mathrm{m}$，满载排水量 8 万余吨，是全球最大的常规动力航母之一。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "牛顿第二定律",
+    "基本单位",
+    "惯性",
+    "作用力与反作用力"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "初速度为零的匀加速运动相邻相等时间内位移之比为 $1:3:5\\cdots$，故 $3\\sim6\\,\\mathrm{s}$ 内位移为 $3\\times9\\,\\mathrm{m}=27\\,\\mathrm{m}$，选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "初速度为零的匀加速比例规律",
+    "位移公式 x=v₀t+¹⁄₂at²",
+    "匀变速直线运动的定义与特点"
+   ],
+   "id": "mock-douyin24-phys2-3",
+   "no": "3",
+   "options": [
+    "A. $9\\,\\mathrm{m}$",
+    "B. $18\\,\\mathrm{m}$",
+    "C. $27\\,\\mathrm{m}$",
+    "D. $36\\,\\mathrm{m}$"
+   ],
+   "paperId": "mock-douyin24-phys2",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京七校联考2026~2027学年第一学期12月调研考试高一物理（抖音24批）",
+   "stem": "一辆货车由静止开始做匀加速直线运动，$0\\sim3\\,\\mathrm{s}$ 内它的位移是 $9\\,\\mathrm{m}$，那么 $3\\sim6\\,\\mathrm{s}$ 内的位移是",
+   "subject": "物理",
+   "tags": [
+    "匀加速直线运动",
+    "位移比例",
+    "初速度为零"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$t_2\\sim t_3$ 内 $v=0$，无人机悬停，A 正确。上升高度在 $t_2$ 时最大；两段图像斜率符号相反，加速度方向相反；$0\\sim t_2$ 位移向上、$t_3\\sim t_4$ 位移向下，方向不同。",
+   "answer": "A",
+   "checkpointTags": [
+    "v–t 图像的斜率与面积",
+    "由图像描述运动过程",
+    "加速度的方向与速度变化量",
+    "位移的概念与矢量性"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">无人机 v-t 图像（竖直向上为正）</text><line x1=\"120\" y1=\"300\" x2=\"560\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"120\" y1=\"300\" x2=\"120\" y2=\"60\" stroke=\"black\" stroke-width=\"2\"/><text x=\"575\" y=\"305\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t</text><text x=\"110\" y=\"50\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">v</text><text x=\"95\" y=\"175\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">v₁</text><line x1=\"120\" y1=\"150\" x2=\"230\" y2=\"150\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"300\" x2=\"230\" y2=\"150\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"230\" y1=\"150\" x2=\"320\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"320\" y1=\"300\" x2=\"380\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M380 300 Q440 380 500 300\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"230\" y1=\"150\" x2=\"230\" y2=\"300\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"230\" y=\"325\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₁</text><text x=\"320\" y=\"325\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₂</text><text x=\"385\" y=\"325\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₃</text><text x=\"505\" y=\"325\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₄</text><text x=\"105\" y=\"320\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">O</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">无人机 v-t 图像（竖直向上为正）</text><line x1=\"120\" y1=\"300\" x2=\"560\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"120\" y1=\"300\" x2=\"120\" y2=\"60\" stroke=\"black\" stroke-width=\"2\"/><text x=\"575\" y=\"305\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t</text><text x=\"110\" y=\"50\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">v</text><text x=\"95\" y=\"175\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">v₁</text><line x1=\"120\" y1=\"150\" x2=\"230\" y2=\"150\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"300\" x2=\"230\" y2=\"150\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"230\" y1=\"150\" x2=\"320\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"320\" y1=\"300\" x2=\"380\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M380 300 Q440 380 500 300\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"230\" y1=\"150\" x2=\"230\" y2=\"300\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"230\" y=\"325\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₁</text><text x=\"320\" y=\"325\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₂</text><text x=\"385\" y=\"325\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₃</text><text x=\"505\" y=\"325\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₄</text><text x=\"105\" y=\"320\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">O</text></svg>",
+   "id": "mock-douyin24-phys2-4",
+   "no": "4",
+   "options": [
+    "A. $t_2\\sim t_3$ 时间段内，无人机处于悬停状态",
+    "B. $t=t_1$ 时，无人机上升的高度达到最大值",
+    "C. $0\\sim t_1$ 与 $t_1\\sim t_2$ 时间段内，无人机的加速度方向相同",
+    "D. 在 $0\\sim t_2$ 与 $t_3\\sim t_4$ 时间段内无人机位移相同"
+   ],
+   "paperId": "mock-douyin24-phys2",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京七校联考2026~2027学年第一学期12月调研考试高一物理（抖音24批）",
+   "stem": "在某次无人机编队表演中，一架无人机起飞后因技术故障紧急返航。已知无人机始终在竖直方向上运动，取竖直向上为正方向。其 $v$-$t$ 图像如图所示（图中数据转述：$0\\sim t_1$ 内速度由 0 线性增至 $v_1$，$t_1\\sim t_2$ 内线性减至 0，$t_2\\sim t_3$ 内速度为 0，$t_3\\sim t_4$ 内速度为负且先减小后增大至 0），且 $t_4$ 时刻返回至出发点。则下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "v-t图像",
+    "悬停",
+    "加速度方向",
+    "位移"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "同一根弦张力大小相等，合力沿角平分线，$F=2F_1\\cos\\frac{\\alpha}{2}$，故 B 不正确。弦的弹力源于弦的形变；夹角增大时合力减小。",
+   "answer": "B",
+   "checkpointTags": [
+    "平行四边形定则与三角形定则",
+    "合力与分力、等效替代",
+    "弹力产生的条件与方向（面面、点面、绳、杆）",
+    "合力的取值范围"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">弦对箭的作用力（乙图）</text><line x1=\"220\" y1=\"180\" x2=\"330\" y2=\"70\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"330\" cy=\"70\" r=\"3\" fill=\"black\"/><line x1=\"220\" y1=\"180\" x2=\"330\" y2=\"290\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"330\" cy=\"290\" r=\"3\" fill=\"black\"/><line x1=\"220\" y1=\"180\" x2=\"500\" y2=\"180\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"500\" cy=\"180\" r=\"3\" fill=\"black\"/><text x=\"345\" y=\"65\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">F₁</text><text x=\"345\" y=\"305\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">F₂</text><text x=\"515\" y=\"175\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">F</text><text x=\"255\" y=\"175\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">α</text><path d=\"M270 145 A60 60 0 0 0 270 215\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">弦对箭的作用力（乙图）</text><line x1=\"220\" y1=\"180\" x2=\"330\" y2=\"70\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"330\" cy=\"70\" r=\"3\" fill=\"black\"/><line x1=\"220\" y1=\"180\" x2=\"330\" y2=\"290\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"330\" cy=\"290\" r=\"3\" fill=\"black\"/><line x1=\"220\" y1=\"180\" x2=\"500\" y2=\"180\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"500\" cy=\"180\" r=\"3\" fill=\"black\"/><text x=\"345\" y=\"65\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">F₁</text><text x=\"345\" y=\"305\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">F₂</text><text x=\"515\" y=\"175\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">F</text><text x=\"255\" y=\"175\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">α</text><path d=\"M270 145 A60 60 0 0 0 270 215\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/></svg>",
+   "id": "mock-douyin24-phys2-5",
+   "no": "5",
+   "options": [
+    "A. $F_1$ 和 $F_2$ 大小相等",
+    "B. $F$ 的大小等于 $2F_1\\sin\\frac{\\alpha}{2}$",
+    "C. 弦对箭的弹力是由于弦发生了形变",
+    "D. 若保持 $F_1$ 和 $F_2$ 大小不变，增大弦的夹角 $\\alpha$，弓弦对箭的合力会变小"
+   ],
+   "paperId": "mock-douyin24-phys2",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京七校联考2026~2027学年第一学期12月调研考试高一物理（抖音24批）",
+   "stem": "运动员射箭松手后，弦对箭产生的作用力如乙图所示，弦的夹角为 $\\alpha$，$F_1$ 和 $F_2$ 为弦的张力，其合力 $F$ 恰好沿着 $\\alpha$ 角的平分线方向。弦质量不计，下列说法不正确的是",
+   "subject": "物理",
+   "tags": [
+    "力的合成",
+    "弦张力",
+    "弹力",
+    "合力"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "以 $A$、$B$ 整体为研究对象，静止时 $C$ 对 $B$ 的作用力与 $A$、$B$ 总重力平衡，大小相等，D 正确。压力是弹力、重力是引力，二者不是同一个力；接触面不一定水平，$C$ 对 $B$ 的弹力方向不一定竖直向上；$B$ 还可能受摩擦力，受力个数可超过 4 个。",
+   "answer": "D",
+   "checkpointTags": [
+    "整体法与隔离法的选择",
+    "共点力与平衡状态、平衡条件",
+    "弹力产生的条件与方向（面面、点面、绳、杆）",
+    "受力分析的步骤（一重、二弹、三摩擦、四其他）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">石块 A、B、C 自上而下叠放并静止</text><polygon points=\"300,70 360,60 340,115 290,105\" fill=\"#dddddd\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"260,150 380,130 400,190 300,215 255,185\" fill=\"#bbbbbb\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"250,240 390,225 410,320 260,320\" fill=\"#999999\" stroke=\"black\" stroke-width=\"2\"/><text x=\"375\" y=\"90\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">A</text><text x=\"420\" y=\"170\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">B</text><text x=\"430\" y=\"285\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">C</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">石块 A、B、C 自上而下叠放并静止</text><polygon points=\"300,70 360,60 340,115 290,105\" fill=\"#dddddd\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"260,150 380,130 400,190 300,215 255,185\" fill=\"#bbbbbb\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"250,240 390,225 410,320 260,320\" fill=\"#999999\" stroke=\"black\" stroke-width=\"2\"/><text x=\"375\" y=\"90\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">A</text><text x=\"420\" y=\"170\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">B</text><text x=\"430\" y=\"285\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">C</text></svg>",
+   "id": "mock-douyin24-phys2-6",
+   "no": "6",
+   "options": [
+    "A. 若石块 $AB$ 接触面水平，$A$ 对 $B$ 的压力就是 $A$ 的重力",
+    "B. $C$ 对 $B$ 的弹力方向一定竖直向上",
+    "C. 石块 $B$ 受力的个数不可能超过 4 个",
+    "D. 石块 $C$ 对石块 $B$ 的作用力大小等于石块 $A$ 和 $B$ 的重力大小之和"
+   ],
+   "paperId": "mock-douyin24-phys2",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京七校联考2026~2027学年第一学期12月调研考试高一物理（抖音24批）",
+   "stem": "如图所示，平衡艺术家将石块 $A$、$B$、$C$ 从上到下依次叠放在一块大石块上，并使它们始终保持静止，整个环境处于无风状态。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "整体法",
+    "共点力平衡",
+    "弹力",
+    "压力与重力"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "竖直方向 $N+F\\sin30^\\circ=mg$，得 $N=5\\,\\mathrm{N}$；滑动摩擦力 $f=\\mu N=2\\,\\mathrm{N}$，木块向左运动，故摩擦力向右，B 正确。水平合力为 $F\\cos30^\\circ+f=(5\\sqrt{3}+2)\\,\\mathrm{N}$；拉力增大时其竖直分量增大，支持力减小。",
+   "answer": "B",
+   "checkpointTags": [
+    "滑动摩擦力与公式 f=μN",
+    "摩擦力方向的判断（与相对运动或趋势相反）",
+    "正交分解法",
+    "摩擦力大小的计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">木块向左运动，拉力 F 与水平面成 30°</text><line x1=\"80\" y1=\"280\" x2=\"560\" y2=\"280\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"100\" y1=\"280\" x2=\"86\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"140\" y1=\"280\" x2=\"126\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"180\" y1=\"280\" x2=\"166\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"220\" y1=\"280\" x2=\"206\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"260\" y1=\"280\" x2=\"246\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"300\" y1=\"280\" x2=\"286\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"340\" y1=\"280\" x2=\"326\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"380\" y1=\"280\" x2=\"366\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"420\" y1=\"280\" x2=\"406\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"460\" y1=\"280\" x2=\"446\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"500\" y1=\"280\" x2=\"486\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"540\" y1=\"280\" x2=\"526\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><rect x=\"220\" y=\"205\" width=\"130\" height=\"75\" fill=\"#eeeeee\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"285\" y1=\"240\" x2=\"470\" y2=\"135\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"470\" cy=\"135\" r=\"3\" fill=\"black\"/><text x=\"485\" y=\"130\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">F</text><line x1=\"285\" y1=\"240\" x2=\"470\" y2=\"240\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"390\" y=\"225\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">30°</text><line x1=\"300\" y1=\"165\" x2=\"190\" y2=\"165\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"190\" cy=\"165\" r=\"3\" fill=\"black\"/><text x=\"175\" y=\"160\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">v</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">木块向左运动，拉力 F 与水平面成 30°</text><line x1=\"80\" y1=\"280\" x2=\"560\" y2=\"280\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"100\" y1=\"280\" x2=\"86\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"140\" y1=\"280\" x2=\"126\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"180\" y1=\"280\" x2=\"166\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"220\" y1=\"280\" x2=\"206\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"260\" y1=\"280\" x2=\"246\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"300\" y1=\"280\" x2=\"286\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"340\" y1=\"280\" x2=\"326\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"380\" y1=\"280\" x2=\"366\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"420\" y1=\"280\" x2=\"406\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"460\" y1=\"280\" x2=\"446\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"500\" y1=\"280\" x2=\"486\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"540\" y1=\"280\" x2=\"526\" y2=\"296\" stroke=\"black\" stroke-width=\"1\"/><rect x=\"220\" y=\"205\" width=\"130\" height=\"75\" fill=\"#eeeeee\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"285\" y1=\"240\" x2=\"470\" y2=\"135\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"470\" cy=\"135\" r=\"3\" fill=\"black\"/><text x=\"485\" y=\"130\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">F</text><line x1=\"285\" y1=\"240\" x2=\"470\" y2=\"240\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"390\" y=\"225\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">30°</text><line x1=\"300\" y1=\"165\" x2=\"190\" y2=\"165\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"190\" cy=\"165\" r=\"3\" fill=\"black\"/><text x=\"175\" y=\"160\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">v</text></svg>",
+   "id": "mock-douyin24-phys2-7",
+   "no": "7",
+   "options": [
+    "A. 木块受到的弹力大小是 $8\\,\\mathrm{N}$",
+    "B. 木块受到的摩擦力大小为 $2\\,\\mathrm{N}$，方向向右",
+    "C. 木块所受的合力大小是 $(5\\sqrt{3}-2)\\,\\mathrm{N}$",
+    "D. 仅增加拉力大小，则支持力一定随之增大"
+   ],
+   "paperId": "mock-douyin24-phys2",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京七校联考2026~2027学年第一学期12月调研考试高一物理（抖音24批）",
+   "stem": "如图所示，一质量为 $1\\,\\mathrm{kg}$ 的木块放在水平面上，向左运动，受到一个与水平面成 $30^\\circ$ 且大小为 $10\\,\\mathrm{N}$ 的拉力 $F$ 的作用，木块与地面的动摩擦因数是 0.4，$g=10\\,\\mathrm{m/s^2}$，则下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "滑动摩擦力",
+    "正交分解",
+    "支持力",
+    "合力"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "支持力 $N$ 垂直木板，竖直方向 $N\\cos37^\\circ=mg$，得 $N=\\frac{5}{4}mg$；水平方向弹簧弹力与 $N\\sin37^\\circ=\\frac{3}{4}mg$ 平衡且方向水平向左。撤去木板瞬间合力为重力与弹簧弹力的合力，大小 $\\sqrt{(mg)^2+\\left(\\frac{3}{4}mg\\right)^2}=\\frac{5}{4}mg$，加速度为 $\\frac{5}{4}g$，C 正确。剪断弹簧瞬间合力大小等于原弹簧弹力 $\\frac{3}{4}mg$，不为零。",
+   "answer": "C",
+   "checkpointTags": [
+    "瞬时加速度问题（剪断弹簧与绳的区别）",
+    "三力平衡的解法（合成法、分解法、封闭三角形法）",
+    "轻绳、轻杆、轻弹簧的弹力特点",
+    "牛顿第二定律的矢量性与瞬时性"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">小球靠在倾角 37° 光滑木板上，水平轻弹簧连墙</text><line x1=\"120\" y1=\"320\" x2=\"520\" y2=\"320\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"520\" y1=\"320\" x2=\"520\" y2=\"90\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"520\" y1=\"110\" x2=\"536\" y2=\"96\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"520\" y1=\"145\" x2=\"536\" y2=\"131\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"520\" y1=\"180\" x2=\"536\" y2=\"166\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"520\" y1=\"215\" x2=\"536\" y2=\"201\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"520\" y1=\"250\" x2=\"536\" y2=\"236\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"520\" y1=\"285\" x2=\"536\" y2=\"271\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"520\" y1=\"320\" x2=\"536\" y2=\"306\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"150\" y1=\"320\" x2=\"430\" y2=\"110\" stroke=\"black\" stroke-width=\"3\"/><text x=\"255\" y=\"315\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">37°</text><circle cx=\"385\" cy=\"165\" r=\"22\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M407 165 l12 -12 l16 24 l16 -24 l16 24 l16 -24 l16 24 l12 -12\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"385\" y=\"140\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">m</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">小球靠在倾角 37° 光滑木板上，水平轻弹簧连墙</text><line x1=\"120\" y1=\"320\" x2=\"520\" y2=\"320\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"520\" y1=\"320\" x2=\"520\" y2=\"90\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"520\" y1=\"110\" x2=\"536\" y2=\"96\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"520\" y1=\"145\" x2=\"536\" y2=\"131\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"520\" y1=\"180\" x2=\"536\" y2=\"166\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"520\" y1=\"215\" x2=\"536\" y2=\"201\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"520\" y1=\"250\" x2=\"536\" y2=\"236\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"520\" y1=\"285\" x2=\"536\" y2=\"271\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"520\" y1=\"320\" x2=\"536\" y2=\"306\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"150\" y1=\"320\" x2=\"430\" y2=\"110\" stroke=\"black\" stroke-width=\"3\"/><text x=\"255\" y=\"315\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">37°</text><circle cx=\"385\" cy=\"165\" r=\"22\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M407 165 l12 -12 l16 24 l16 -24 l16 24 l16 -24 l16 24 l12 -12\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"385\" y=\"140\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">m</text></svg>",
+   "id": "mock-douyin24-phys2-8",
+   "no": "8",
+   "options": [
+    "A. 弹簧对小球的弹力水平向右",
+    "B. 斜面对小球的支持力大小为 $\\frac{5}{3}mg$",
+    "C. 撤去木板的瞬间，小球的加速度大小为 $\\frac{5}{4}g$",
+    "D. 剪断弹簧的瞬间，小球的合力为 0"
+   ],
+   "paperId": "mock-douyin24-phys2",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京七校联考2026~2027学年第一学期12月调研考试高一物理（抖音24批）",
+   "stem": "如图所示，拴有轻弹簧的小球静止靠在光滑木板上，弹簧处于水平，小球质量为 $m$，木板倾角 $\\theta=37^\\circ$，重力加速度为 $g$，$(\\sin37^\\circ=0.6,\\ \\cos37^\\circ=0.8)$ 则",
+   "subject": "物理",
+   "tags": [
+    "瞬时加速度",
+    "弹簧弹力",
+    "斜面支持力",
+    "三力平衡"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "小球 $c$ 缓慢上升时绳与竖直方向夹角增大，由平衡得绳拉力 $T=\\frac{m_cg}{\\cos\\varphi}$ 增大，C 错误。以 $a$、$b$ 为整体，绳拉力沿斜面向上的竖直分量增大，故地面对 $a$ 的支持力减小，A 正确；拉力的水平分量需地面摩擦力平衡，摩擦力不为零；$b$ 所受摩擦力方向取决于拉力与重力沿斜面分量的大小关系，不一定沿斜面向下。",
+   "answer": "A",
+   "checkpointTags": [
+    "动态平衡的解析法 *",
+    "整体法与隔离法的选择",
+    "三力平衡的解法（合成法、分解法、封闭三角形法）",
+    "摩擦力方向的判断（与相对运动或趋势相反）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">斜面体 a、物块 b、小球 c 与定滑轮 O</text><line x1=\"70\" y1=\"310\" x2=\"570\" y2=\"310\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"90\" y1=\"310\" x2=\"76\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"130\" y1=\"310\" x2=\"116\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"170\" y1=\"310\" x2=\"156\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"210\" y1=\"310\" x2=\"196\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"250\" y1=\"310\" x2=\"236\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"290\" y1=\"310\" x2=\"276\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"330\" y1=\"310\" x2=\"316\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"370\" y1=\"310\" x2=\"356\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"410\" y1=\"310\" x2=\"396\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"450\" y1=\"310\" x2=\"436\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"490\" y1=\"310\" x2=\"476\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"530\" y1=\"310\" x2=\"516\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"570\" y1=\"310\" x2=\"556\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><polygon points=\"120,310 360,310 360,120\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"300\" y=\"285\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">a</text><text x=\"150\" y=\"300\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">θ</text><rect x=\"205\" y=\"205\" width=\"55\" height=\"32\" fill=\"#eeeeee\" stroke=\"black\" stroke-width=\"2\" transform=\"rotate(-38 232 221)\"/><text x=\"205\" y=\"195\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">b</text><circle cx=\"385\" cy=\"105\" r=\"20\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"385\" y=\"75\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">O</text><line x1=\"340\" y1=\"70\" x2=\"440\" y2=\"70\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"260\" y1=\"205\" x2=\"372\" y2=\"92\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"405\" y1=\"105\" x2=\"405\" y2=\"225\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"405\" cy=\"245\" r=\"20\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"370\" y=\"250\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">c</text><line x1=\"430\" y1=\"245\" x2=\"510\" y2=\"245\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"510\" cy=\"245\" r=\"3\" fill=\"black\"/><text x=\"525\" y=\"240\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">F</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">斜面体 a、物块 b、小球 c 与定滑轮 O</text><line x1=\"70\" y1=\"310\" x2=\"570\" y2=\"310\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"90\" y1=\"310\" x2=\"76\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"130\" y1=\"310\" x2=\"116\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"170\" y1=\"310\" x2=\"156\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"210\" y1=\"310\" x2=\"196\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"250\" y1=\"310\" x2=\"236\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"290\" y1=\"310\" x2=\"276\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"330\" y1=\"310\" x2=\"316\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"370\" y1=\"310\" x2=\"356\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"410\" y1=\"310\" x2=\"396\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"450\" y1=\"310\" x2=\"436\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"490\" y1=\"310\" x2=\"476\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"530\" y1=\"310\" x2=\"516\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"570\" y1=\"310\" x2=\"556\" y2=\"326\" stroke=\"black\" stroke-width=\"1\"/><polygon points=\"120,310 360,310 360,120\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"300\" y=\"285\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">a</text><text x=\"150\" y=\"300\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">θ</text><rect x=\"205\" y=\"205\" width=\"55\" height=\"32\" fill=\"#eeeeee\" stroke=\"black\" stroke-width=\"2\" transform=\"rotate(-38 232 221)\"/><text x=\"205\" y=\"195\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">b</text><circle cx=\"385\" cy=\"105\" r=\"20\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"385\" y=\"75\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">O</text><line x1=\"340\" y1=\"70\" x2=\"440\" y2=\"70\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"260\" y1=\"205\" x2=\"372\" y2=\"92\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"405\" y1=\"105\" x2=\"405\" y2=\"225\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"405\" cy=\"245\" r=\"20\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"370\" y=\"250\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">c</text><line x1=\"430\" y1=\"245\" x2=\"510\" y2=\"245\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"510\" cy=\"245\" r=\"3\" fill=\"black\"/><text x=\"525\" y=\"240\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">F</text></svg>",
+   "id": "mock-douyin24-phys2-9",
+   "no": "9",
+   "options": [
+    "A. 地面对 $a$ 的支持力一定减小",
+    "B. 地面对 $a$ 可能没有摩擦力",
+    "C. 轻绳的拉力先减小后增大",
+    "D. $b$ 受到的摩擦力方向一定沿斜面向下"
+   ],
+   "paperId": "mock-douyin24-phys2",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京七校联考2026~2027学年第一学期12月调研考试高一物理（抖音24批）",
+   "stem": "如图，斜面体 $a$ 放置在水平地面上。一根跨过光滑定滑轮的轻绳，左侧平行斜面与斜面上的物块 $b$ 相连，另一端与小球 $c$ 相连，整个系统处于静止状态。现对 $c$ 施加一个水平力 $F$，使小球缓慢上升一小段距离，整个过程中 $a$、$b$ 保持静止状态。则该过程中",
+   "subject": "物理",
+   "tags": [
+    "动态平衡",
+    "整体法",
+    "绳拉力",
+    "支持力"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "人随车厢沿索道匀减速向上，加速度沿索道向下。水平方向只有摩擦力，$a_x=\\frac{0.8mg}{m}=0.8g$；$a_y=a_x\\tan37^\\circ=0.6g$。竖直方向 $mg-N=ma_y$，得 $N=0.4mg$，人对厢底压力为重力的 0.4 倍，选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "牛顿第二定律的内容与表达式 F=ma",
+    "正交分解法",
+    "摩擦力大小的计算",
+    "由受力求加速度的规范流程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">倾斜索道与水平面夹角 37°，车厢匀减速向上</text><line x1=\"90\" y1=\"300\" x2=\"560\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"90\" y1=\"300\" x2=\"520\" y2=\"95\" stroke=\"black\" stroke-width=\"2\"/><text x=\"150\" y=\"290\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">37°</text><rect x=\"330\" y=\"165\" width=\"70\" height=\"80\" fill=\"#eeeeee\" stroke=\"black\" stroke-width=\"2\"/><text x=\"365\" y=\"210\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">人</text><line x1=\"430\" y1=\"130\" x2=\"500\" y2=\"95\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"500\" cy=\"95\" r=\"3\" fill=\"black\"/><text x=\"515\" y=\"90\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">运动方向</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">倾斜索道与水平面夹角 37°，车厢匀减速向上</text><line x1=\"90\" y1=\"300\" x2=\"560\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"90\" y1=\"300\" x2=\"520\" y2=\"95\" stroke=\"black\" stroke-width=\"2\"/><text x=\"150\" y=\"290\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">37°</text><rect x=\"330\" y=\"165\" width=\"70\" height=\"80\" fill=\"#eeeeee\" stroke=\"black\" stroke-width=\"2\"/><text x=\"365\" y=\"210\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">人</text><line x1=\"430\" y1=\"130\" x2=\"500\" y2=\"95\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"500\" cy=\"95\" r=\"3\" fill=\"black\"/><text x=\"515\" y=\"90\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">运动方向</text></svg>",
+   "id": "mock-douyin24-phys2-10",
+   "no": "10",
+   "options": [
+    "A. 0.3 倍",
+    "B. 0.4 倍",
+    "C. 0.7 倍",
+    "D. 1.3 倍"
+   ],
+   "paperId": "mock-douyin24-phys2",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京七校联考2026~2027学年第一学期12月调研考试高一物理（抖音24批）",
+   "stem": "如图所示，倾斜索道与水平面夹角为 $37^\\circ$，当载人车厢沿钢索匀减速向上运动时，车厢对人的摩擦力为人的重力的 0.8 倍，那么车厢里的人对厢底的压力为人的重力的（$\\sin37^\\circ=0.6,\\ \\cos37^\\circ=0.8$）",
+   "subject": "物理",
+   "tags": [
+    "牛顿第二定律",
+    "加速度分解",
+    "摩擦力",
+    "压力"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "设 $m_B=m$，整体恰好不滑动时水平力 $F=0.5\\times5mg=2.5mg$，即 $A$、$B$ 间正压力为 $2.5mg$。$B$ 恰好不下滑，$A$ 对 $B$ 的最大静摩擦力等于 $mg$，故 $\\mu\\times2.5mg=mg$，得 $\\mu=0.4$，选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "平衡问题中的临界状态",
+    "静摩擦力的特点与取值范围",
+    "整体法与隔离法的选择",
+    "滑动摩擦力与公式 f=μN"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">B 在水平力作用下紧靠 A，接触面竖直</text><line x1=\"70\" y1=\"300\" x2=\"570\" y2=\"300\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"90\" y1=\"300\" x2=\"76\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"130\" y1=\"300\" x2=\"116\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"170\" y1=\"300\" x2=\"156\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"210\" y1=\"300\" x2=\"196\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"250\" y1=\"300\" x2=\"236\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"290\" y1=\"300\" x2=\"276\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"330\" y1=\"300\" x2=\"316\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"370\" y1=\"300\" x2=\"356\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"410\" y1=\"300\" x2=\"396\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"450\" y1=\"300\" x2=\"436\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"490\" y1=\"300\" x2=\"476\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"530\" y1=\"300\" x2=\"516\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"570\" y1=\"300\" x2=\"556\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><rect x=\"300\" y=\"130\" width=\"150\" height=\"170\" fill=\"#eeeeee\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"225\" y=\"185\" width=\"75\" height=\"75\" fill=\"#dddddd\" stroke=\"black\" stroke-width=\"2\"/><text x=\"375\" y=\"220\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">A</text><text x=\"262\" y=\"228\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">B</text><line x1=\"110\" y1=\"222\" x2=\"220\" y2=\"222\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"222\" r=\"3\" fill=\"black\"/><text x=\"100\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">F</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">B 在水平力作用下紧靠 A，接触面竖直</text><line x1=\"70\" y1=\"300\" x2=\"570\" y2=\"300\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"90\" y1=\"300\" x2=\"76\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"130\" y1=\"300\" x2=\"116\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"170\" y1=\"300\" x2=\"156\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"210\" y1=\"300\" x2=\"196\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"250\" y1=\"300\" x2=\"236\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"290\" y1=\"300\" x2=\"276\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"330\" y1=\"300\" x2=\"316\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"370\" y1=\"300\" x2=\"356\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"410\" y1=\"300\" x2=\"396\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"450\" y1=\"300\" x2=\"436\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"490\" y1=\"300\" x2=\"476\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"530\" y1=\"300\" x2=\"516\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><line x1=\"570\" y1=\"300\" x2=\"556\" y2=\"316\" stroke=\"black\" stroke-width=\"1\"/><rect x=\"300\" y=\"130\" width=\"150\" height=\"170\" fill=\"#eeeeee\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"225\" y=\"185\" width=\"75\" height=\"75\" fill=\"#dddddd\" stroke=\"black\" stroke-width=\"2\"/><text x=\"375\" y=\"220\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">A</text><text x=\"262\" y=\"228\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">B</text><line x1=\"110\" y1=\"222\" x2=\"220\" y2=\"222\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"222\" r=\"3\" fill=\"black\"/><text x=\"100\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">F</text></svg>",
+   "id": "mock-douyin24-phys2-11",
+   "no": "11",
+   "options": [
+    "A. 0.2",
+    "B. 0.3",
+    "C. 0.4",
+    "D. 0.5"
+   ],
+   "paperId": "mock-douyin24-phys2",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京七校联考2026~2027学年第一学期12月调研考试高一物理（抖音24批）",
+   "stem": "如图所示，滑块 $A$ 置于水平地面上，滑块 $B$ 在一水平力作用下紧靠滑块 $A$（$A$、$B$ 接触面竖直），此时 $A$ 恰好不滑动，$B$ 恰好不下滑。已知 $m_A=4m_B$，$A$ 与地面间的动摩擦因数为 0.5，最大静摩擦力等于滑动摩擦力。则 $A$ 与 $B$ 间的动摩擦因数是",
+   "subject": "物理",
+   "tags": [
+    "临界平衡",
+    "最大静摩擦力",
+    "整体法",
+    "动摩擦因数"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）反应时间内匀速，$x_1=v_0t_0=20\\times0.5\\,\\mathrm{m}=10\\,\\mathrm{m}$。（2）刹车位移由 $0-v_0^2=-2ax_2$ 得 $x_2=\\frac{v_0^2}{2a}=\\frac{20^2}{2\\times4}\\,\\mathrm{m}=50\\,\\mathrm{m}$，总距离 $x=x_1+x_2=60\\,\\mathrm{m}$。",
+   "answer": "（1）$10\\,\\mathrm{m}$\n（2）$60\\,\\mathrm{m}$",
+   "checkpointTags": [
+    "多过程匀变速问题",
+    "速度—位移公式 v²−v₀²=2ax",
+    "刹车避撞问题（先判停车时间）"
+   ],
+   "id": "mock-douyin24-phys2-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin24-phys2",
+   "province": "江苏",
+   "score": 6,
+   "source": "南京七校联考2026~2027学年第一学期12月调研考试高一物理（抖音24批）",
+   "stem": "某司机驾车以 $v_0=20\\,\\mathrm{m/s}$ 匀速行驶，发现前方行人横穿马路时，因没有及时减速礼让而险酿成事故。司机经过 $t_0=0.5\\,\\mathrm{s}$ 的反应时间后才刹车，刹车后汽车的加速度大小 $a=4\\,\\mathrm{m/s^2}$。求：\n（1）汽车在反应时间内的位移；\n（2）从发现行人到汽车停下，汽车一共滑行的距离。",
+   "subject": "物理",
+   "tags": [
+    "反应时间",
+    "刹车位移",
+    "匀减速直线运动"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）悬停时升力与重力平衡，$F_1=mg=20\\times10\\,\\mathrm{N}=200\\,\\mathrm{N}$。（2）升力最大时加速度最大，$F-f-mg=ma$，得 $a=\\frac{280-20-200}{20}\\,\\mathrm{m/s^2}=3\\,\\mathrm{m/s^2}$。",
+   "answer": "（1）$200\\,\\mathrm{N}$\n（2）$3\\,\\mathrm{m/s^2}$",
+   "checkpointTags": [
+    "共点力与平衡状态、平衡条件",
+    "牛顿第二定律的内容与表达式 F=ma",
+    "已知受力情况求运动"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><line x1=\"60\" y1=\"70\" x2=\"260\" y2=\"70\" stroke=\"black\" stroke-width=\"3\"/><ellipse cx=\"70\" cy=\"62\" rx=\"42\" ry=\"7\" fill=\"none\" stroke=\"black\"/><ellipse cx=\"250\" cy=\"62\" rx=\"42\" ry=\"7\" fill=\"none\" stroke=\"black\"/><rect x=\"125\" y=\"78\" width=\"70\" height=\"34\" rx=\"8\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"140\" y1=\"112\" x2=\"130\" y2=\"140\" stroke=\"black\"/><line x1=\"180\" y1=\"112\" x2=\"190\" y2=\"140\" stroke=\"black\"/><rect x=\"138\" y=\"140\" width=\"44\" height=\"30\" fill=\"none\" stroke=\"black\"/><text x=\"148\" y=\"160\" font-size=\"15\">装备</text><line x1=\"160\" y1=\"70\" x2=\"160\" y2=\"18\" stroke=\"black\" marker-end=\"url(#a)\"/><text x=\"168\" y=\"30\" font-size=\"16\">F 升力</text><line x1=\"160\" y1=\"170\" x2=\"160\" y2=\"208\" stroke=\"black\"/><text x=\"168\" y=\"205\" font-size=\"16\">mg</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"4\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"black\"/></marker></defs></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><line x1=\"60\" y1=\"70\" x2=\"260\" y2=\"70\" stroke=\"black\" stroke-width=\"3\"/><ellipse cx=\"70\" cy=\"62\" rx=\"42\" ry=\"7\" fill=\"none\" stroke=\"black\"/><ellipse cx=\"250\" cy=\"62\" rx=\"42\" ry=\"7\" fill=\"none\" stroke=\"black\"/><rect x=\"125\" y=\"78\" width=\"70\" height=\"34\" rx=\"8\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"140\" y1=\"112\" x2=\"130\" y2=\"140\" stroke=\"black\"/><line x1=\"180\" y1=\"112\" x2=\"190\" y2=\"140\" stroke=\"black\"/><rect x=\"138\" y=\"140\" width=\"44\" height=\"30\" fill=\"none\" stroke=\"black\"/><text x=\"148\" y=\"160\" font-size=\"15\">装备</text><line x1=\"160\" y1=\"70\" x2=\"160\" y2=\"18\" stroke=\"black\" marker-end=\"url(#a)\"/><text x=\"168\" y=\"30\" font-size=\"16\">F 升力</text><line x1=\"160\" y1=\"170\" x2=\"160\" y2=\"208\" stroke=\"black\"/><text x=\"168\" y=\"205\" font-size=\"16\">mg</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"4\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"black\"/></marker></defs></svg>",
+   "id": "mock-douyin24-phys2-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-douyin24-phys2",
+   "province": "江苏",
+   "score": 8,
+   "source": "南京七校联考2026~2027学年第一学期12月调研考试高一物理（抖音24批）",
+   "stem": "近年来，我国的货运无人机作为“空中快递员”，正逐步融入我们的生活。如图所示，某次测试中的无人机连同装备的质量 $m=20\\,\\mathrm{kg}$，它的动力系统所能提供的最大升力 $F=280\\,\\mathrm{N}$，运动过程中所受空气阻力大小 $f$ 恒为 $20\\,\\mathrm{N}$。$g$ 取 $10\\,\\mathrm{m/s^2}$。\n（1）若无人机悬停在空中，求此时升力大小 $F_1$；\n（2）若无人机竖直向上做匀加速直线运动，求其加速度大小的最大值 $a$。",
+   "subject": "物理",
+   "tags": [
+    "悬停平衡",
+    "牛顿第二定律",
+    "最大升力",
+    "空气阻力"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）对 $B$ 球，$A$ 对 $B$ 的弹力 $F_{AB}$ 沿球心连线方向，竖直方向 $F_{AB}\\sin30^\\circ=6mg$，得 $F_{AB}=12mg$；水平方向挡板弹力 $N=F_{AB}\\cos30^\\circ=6\\sqrt{3}mg$。（2）以两球整体为研究对象，竖直方向只有总重力与左侧挡板摩擦力平衡，$f=7mg$。（3）设球心连线与水平方向夹角为 $\\theta$，两球心水平距离为 $d-R$，球心距为 $2R$。$d$ 最小时 $\\theta$ 最大，$d=2.6R$ 时 $\\tan\\theta=\\frac{\\sqrt{(2R)^2-(1.6R)^2}}{1.6R}=\\frac{3}{4}$。此时挡板对 $B$ 的弹力 $N=\\frac{6mg}{\\tan\\theta}$，左侧挡板对 $A$ 的正压力与之相等，由 $\\mu N\\ge f=7mg$ 得 $\\mu\\ge\\frac{7}{6}\\tan\\theta=0.875$，故 $\\mu$ 至少为 0.875。",
+   "answer": "（1）挡板对 $B$ 球的弹力为 $6\\sqrt{3}mg$，$A$ 球对 $B$ 球的弹力为 $12mg$\n（2）$7mg$\n（3）$0.875$",
+   "checkpointTags": [
+    "弹力产生的条件与方向（面面、点面、绳、杆）",
+    "整体法与隔离法的选择",
+    "平衡问题中的临界状态",
+    "静摩擦力的特点与取值范围"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">竖直两挡板间半圆球 A 与圆球 B，球心连线与水平成 30°</text><line x1=\"150\" y1=\"60\" x2=\"150\" y2=\"330\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"490\" y1=\"60\" x2=\"490\" y2=\"330\" stroke=\"black\" stroke-width=\"3\"/><path d=\"M150 165 A85 85 0 0 1 150 335\" fill=\"#eeeeee\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"385\" cy=\"165\" r=\"105\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"185\" y=\"255\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">A</text><text x=\"385\" y=\"160\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">B</text><line x1=\"150\" y1=\"250\" x2=\"385\" y2=\"165\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"250\" x2=\"385\" y2=\"250\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"245\" y=\"240\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">30°</text><text x=\"320\" y=\"345\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">两球半径均为 R</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">竖直两挡板间半圆球 A 与圆球 B，球心连线与水平成 30°</text><line x1=\"150\" y1=\"60\" x2=\"150\" y2=\"330\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"490\" y1=\"60\" x2=\"490\" y2=\"330\" stroke=\"black\" stroke-width=\"3\"/><path d=\"M150 165 A85 85 0 0 1 150 335\" fill=\"#eeeeee\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"385\" cy=\"165\" r=\"105\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"185\" y=\"255\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">A</text><text x=\"385\" y=\"160\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">B</text><line x1=\"150\" y1=\"250\" x2=\"385\" y2=\"165\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"250\" x2=\"385\" y2=\"250\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"245\" y=\"240\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">30°</text><text x=\"320\" y=\"345\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">两球半径均为 R</text></svg>",
+   "id": "mock-douyin24-phys2-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin24-phys2",
+   "province": "江苏",
+   "score": 12,
+   "source": "南京七校联考2026~2027学年第一学期12月调研考试高一物理（抖音24批）",
+   "stem": "如图所示，在竖直两挡板间有质量分布均匀半圆球 $A$ 和圆球 $B$，半径均为 $R$，半球 $A$ 质量为 $m$，$B$ 球质量为 $6m$，其中 $B$ 球球面光滑，半球 $A$ 与左侧墙壁之间存在摩擦。两球心之间连线与水平方向成 $30^\\circ$ 的夹角，两球保持静止，设最大静摩擦力等于滑动摩擦力，重力加速度 $g$，求：\n（1）挡板对 $B$ 球的弹力大小及 $A$ 球对 $B$ 球的弹力大小；\n（2）挡板对 $A$ 球的摩擦力大小；\n（3）若两个挡板间的距离 $d$ 可调，调节范围为 $2.6R<d<3R$，要保证两球始终静止，则动摩擦因数 $\\mu$ 至少多大。",
+   "subject": "物理",
+   "tags": [
+    "球面弹力",
+    "整体法",
+    "摩擦力临界",
+    "挡板距离"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）若球与筒相对静止，筒对球的摩擦力 $f$ 向下，$mg+f=ma=3.3mg$，得 $f=2.3mg<f_0$，假设成立。由牛顿第三定律，球对筒的摩擦力大小 $f=2.3\\times0.005\\times10\\,\\mathrm{N}=0.115\\,\\mathrm{N}$，方向竖直向上。（2）$a=2.5g$ 时所需静摩擦力为 $1.5mg<f_0$，球随筒一起运动，撞击时速度 $v_0=at=2.5gt$。筒停下后球向下运动，滑动摩擦力向上，球的加速度大小为 $\\frac{f_1-mg}{m}=g$。球恰好到达筒下端时 $d_2=\\frac{v_0^2}{2g}$，解得 $t=0.08\\,\\mathrm{s}$。（3）球随筒加速的最大加速度由 $mg+f_0=ma_1$ 得 $a_1=3.4g$。筒下落 $h$ 撞击桌面时球速 $v=\\sqrt{2a_1h}$，此后球相对筒向下运动的最大距离 $\\Delta x=\\frac{v²}{2g}=\\frac{a_1h}{g}=0.34\\,\\mathrm{m}$，小于筒长 $d_1+d_2=0.4\\,\\mathrm{m}$；若 $a>a_1$ 球将相对筒上滑，净下移更小。故一次撞击不能到达下端，每次至多下移 $0.34\\,\\mathrm{m}$，至少需要 2 次相同操作。",
+   "answer": "（1）$0.115\\,\\mathrm{N}$，方向竖直向上\n（2）$0.08\\,\\mathrm{s}$\n（3）不能一次到达，至少需要 2 次",
+   "checkpointTags": [
+    "静摩擦力的特点与取值范围",
+    "滑动摩擦力与公式 f=μN",
+    "多过程动力学问题",
+    "作用力与反作用力"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">竖直球筒中羽毛球，筒底距桌面 h</text><rect x=\"270\" y=\"60\" width=\"70\" height=\"190\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"305\" y=\"95\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">羽毛球</text><line x1=\"360\" y1=\"60\" x2=\"360\" y2=\"145\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"360\" y1=\"145\" x2=\"360\" y2=\"250\" stroke=\"black\" stroke-width=\"2\"/><text x=\"380\" y=\"110\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">d₁</text><text x=\"380\" y=\"205\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">d₂</text><line x1=\"120\" y1=\"300\" x2=\"520\" y2=\"300\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"430\" y1=\"250\" x2=\"430\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><text x=\"450\" y=\"280\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">h</text><line x1=\"390\" y1=\"70\" x2=\"390\" y2=\"120\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"390\" cy=\"120\" r=\"3\" fill=\"black\"/><text x=\"405\" y=\"75\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">a</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><text x=\"320\" y=\"30\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">竖直球筒中羽毛球，筒底距桌面 h</text><rect x=\"270\" y=\"60\" width=\"70\" height=\"190\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"305\" y=\"95\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">羽毛球</text><line x1=\"360\" y1=\"60\" x2=\"360\" y2=\"145\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"360\" y1=\"145\" x2=\"360\" y2=\"250\" stroke=\"black\" stroke-width=\"2\"/><text x=\"380\" y=\"110\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">d₁</text><text x=\"380\" y=\"205\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">d₂</text><line x1=\"120\" y1=\"300\" x2=\"520\" y2=\"300\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"430\" y1=\"250\" x2=\"430\" y2=\"300\" stroke=\"black\" stroke-width=\"2\"/><text x=\"450\" y=\"280\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">h</text><line x1=\"390\" y1=\"70\" x2=\"390\" y2=\"120\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"390\" cy=\"120\" r=\"3\" fill=\"black\"/><text x=\"405\" y=\"75\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">a</text></svg>",
+   "id": "mock-douyin24-phys2-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-douyin24-phys2",
+   "province": "江苏",
+   "score": 15,
+   "source": "南京七校联考2026~2027学年第一学期12月调研考试高一物理（抖音24批）",
+   "stem": "如图所示，两端开口的竖直球筒中静置着一个羽毛球（视为质点），初始时用手握住球筒，在空中静止。某时刻开始用手带动球筒竖直向下做匀加速运动（加速度记作 $a$），持续时间 $t$ 后撞击桌面，球筒速度立刻变为 0 并保持静止。已知羽毛球的质量大小为 $m=0.005\\,\\mathrm{kg}$，球与筒之间的最大静摩擦力为 $f_0=2.4mg$，滑动摩擦力为 $f_1=2mg$。羽毛球离筒的上、下端距离分别为 $d_1=0.2\\,\\mathrm{m}$、$d_2=0.2\\,\\mathrm{m}$。重力加速度为 $g=10\\,\\mathrm{m/s^2}$，空气阻力不计，全过程筒身始终竖直。\n（1）若 $a=3.3g$，求刚开始运动时羽毛球对筒的摩擦力；\n（2）若 $a=2.5g$，要使羽毛球离开球筒，求 $t$ 的最小值；\n（3）若球筒底部距桌面 $h=0.1\\,\\mathrm{m}$，球位于筒的上边缘，用竖直向下的加速度 $a$ 使球筒由静止开始运动，仅撞击桌面一次，羽毛球能否到达球筒下端。如可以请求出 $a$ 的最小值；如不可以则至少需要几次上述完全相同的操作才能使羽毛球到达球筒下端。",
+   "subject": "物理",
+   "tags": [
+    "静摩擦力",
+    "滑动摩擦力",
+    "多过程动力学",
+    "临界加速度"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}
