@@ -1,0 +1,38 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin32-phys2",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 12,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "电子带负电。\n（1）在 $y$ 轴左侧，电场水平向左，电子所受电场力水平向右，加速度 $a=\\frac{eE}{m}$。电子由静止从 $x=-L$ 运动到 $y$ 轴，位移为 $L$，由 $v²=2aL$ 得进入第一象限时速度大小 $v=\\sqrt{2aL}=\\sqrt{\\frac{2eEL}{m}}$，方向水平向右。\n（2）左侧加速时间 $t_1=\\frac{v}{a}=\\sqrt{\\frac{2mL}{eE}}$。进入第一象限后，电场竖直向上，电子所受电场力竖直向下：水平方向不受力做匀速运动，竖直方向以加速度 $a=\\frac{eE}{m}$ 做初速度为零的匀加速运动（类平抛）。竖直位移为 $L$ 时到达 $x$ 轴，由 $L=\\frac{1}{2}at_2^2$ 得 $t_2=\\sqrt{\\frac{2L}{a}}=\\sqrt{\\frac{2mL}{eE}}$。总时间 $t=t_1+t_2=2\\sqrt{\\frac{2mL}{eE}}$。\n（3）经过 $x$ 轴时水平分速度 $v_x=v=\\sqrt{\\frac{2eEL}{m}}$，竖直分速度 $v_y=at_2=\\frac{eE}{m}\\sqrt{\\frac{2mL}{eE}}=\\sqrt{\\frac{2eEL}{m}}$。故合速度大小 $v'=\\sqrt{v_x^2+v_y^2}=2\\sqrt{\\frac{eEL}{m}}$。设合速度与水平方向夹角为 $\\theta$，则 $\\tan\\theta=\\frac{v_y}{v_x}=1$，$\\theta=45^\\circ$，方向斜向下，与 $x$ 轴正方向成 $45^\\circ$ 角。",
+   "answer": "（1）$\\sqrt{\\frac{2eEL}{m}}$；（2）$2\\sqrt{\\frac{2mL}{eE}}$；（3）大小为 $2\\sqrt{\\frac{eEL}{m}}$，方向与水平方向成 $45^\\circ$ 角斜向下（与 $x$ 轴正方向成 $45^\\circ$ 角指向第四象限）。",
+   "checkpointTags": [
+    "加速电场与动能定理 qU=¹⁄₂mv²−¹⁄₂mv₀²",
+    "类平抛运动的分解方法",
+    "先加速后偏转的综合计算（y 与加速电压、偏转电压的关系）"
+   ],
+   "figure": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 320' width='520' height='320'>\n<defs><marker id='ar' markerWidth='8' markerHeight='8' refX='7' refY='3' orient='auto'><path d='M0,0 L8,3 L0,6 Z' fill='#222'/></marker></defs>\n<rect width='520' height='320' fill='white'/>\n<!-- axes -->\n<line x1='60' y1='260' x2='480' y2='260' stroke='#222' stroke-width='2' marker-end='url(#ar)'/>\n<line x1='260' y1='290' x2='260' y2='30' stroke='#222' stroke-width='2' marker-end='url(#ar)'/>\n<text x='486' y='266' font-size='18'>x</text><text x='268' y='34' font-size='18'>y</text>\n<text x='242' y='280' font-size='18'>O</text>\n<!-- left field arrows pointing left -->\n<g stroke='#222' stroke-width='1.6'>\n<line x1='250' y1='70' x2='80' y2='70' marker-end='url(#ar)'/>\n<line x1='250' y1='110' x2='80' y2='110' marker-end='url(#ar)'/>\n<line x1='250' y1='150' x2='80' y2='150' marker-end='url(#ar)'/>\n<line x1='250' y1='190' x2='80' y2='190' marker-end='url(#ar)'/>\n</g>\n<text x='70' y='215' font-size='18' font-style='italic'>E</text>\n<!-- right field arrows pointing up -->\n<g stroke='#222' stroke-width='1.6'>\n<line x1='310' y1='250' x2='310' y2='70' marker-end='url(#ar)'/>\n<line x1='360' y1='250' x2='360' y2='70' marker-end='url(#ar)'/>\n<line x1='410' y1='250' x2='410' y2='70' marker-end='url(#ar)'/>\n</g>\n<text x='420' y='82' font-size='18' font-style='italic'>E</text>\n<!-- point A (-L,L): x=-L aligns above, y=L -->\n<circle cx='130' cy='70' r='5' fill='#222'/>\n<text x='105' y='62' font-size='18' font-style='italic'>A</text>\n<line x1='130' y1='70' x2='130' y2='260' stroke='#888' stroke-dasharray='5 4'/>\n<text x='112' y='284' font-size='16'>-L</text>\n<text x='268' y='74' font-size='16'>L</text>\n</svg>",
+   "id": "mock-douyin32-phys2-1",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-douyin32-phys2",
+   "province": "全国",
+   "score": 12,
+   "source": "高二物理带电粒子在电场中加速定向练习（抖音定向批）",
+   "stem": "如图所示为某加速设备内电场的简化模型，在 $y$ 轴左侧存在水平向左的匀强电场，在 $y$ 轴右侧（第一象限）存在竖直向上的匀强电场，场强大小均为 $E$。电子枪从 $A$ 处无初速释放一质量为 $m$、电荷量大小为 $e$ 的电子，$A$ 点坐标为 $(-L,L)$，不计电子重力。求：\n（1）电子进入第一象限的速度大小；\n（2）电子从静止加速到经过 $x$ 轴所需的总时间；\n（3）电子经过 $x$ 轴时的速度（大小和方向）。",
+   "subject": "物理",
+   "tags": [
+    "带电粒子在匀强电场中加速",
+    "类平抛运动",
+    "速度合成"
+   ],
+   "type": "计算题",
+   "year": 2026
+  }
+ ]
+}
