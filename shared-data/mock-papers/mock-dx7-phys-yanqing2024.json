@@ -1,0 +1,781 @@
+{
+ "paper": {
+  "duration": 90,
+  "id": "mock-dx7-phys-yanqing2024",
+  "province": "北京",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "双验一致。电场线越密场强越大，E_a>E_b>E_c，A正确。",
+   "answer": "A",
+   "checkpointTags": [
+    "电场线疏密与切线方向的读图",
+    "由电场线判断场强、电场力与加速度",
+    "电场强度的定义式 E=F/q 与比值定义法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"20\" y=\"60\" font-size=\"14\" font-family=\"sans-serif\">阴极</text><text x=\"285\" y=\"125\" font-size=\"14\" font-family=\"sans-serif\">阳极</text><rect x=\"95\" y=\"45\" width=\"10\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"265\" y=\"35\" width=\"10\" height=\"130\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,55 C200,40 140,55 108,80\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,95 L108,95\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,140 C200,155 140,140 108,112\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"88\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"190\" cy=\"95\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"230\" cy=\"100\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"143\" y=\"75\" font-size=\"14\" font-family=\"sans-serif\">a</text><text x=\"183\" y=\"82\" font-size=\"14\" font-family=\"sans-serif\">b</text><text x=\"223\" y=\"87\" font-size=\"14\" font-family=\"sans-serif\">c</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"20\" y=\"60\" font-size=\"14\" font-family=\"sans-serif\">阴极</text><text x=\"285\" y=\"125\" font-size=\"14\" font-family=\"sans-serif\">阳极</text><rect x=\"95\" y=\"45\" width=\"10\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"265\" y=\"35\" width=\"10\" height=\"130\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,55 C200,40 140,55 108,80\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,95 L108,95\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,140 C200,155 140,140 108,112\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"88\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"190\" cy=\"95\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"230\" cy=\"100\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"143\" y=\"75\" font-size=\"14\" font-family=\"sans-serif\">a</text><text x=\"183\" y=\"82\" font-size=\"14\" font-family=\"sans-serif\">b</text><text x=\"223\" y=\"87\" font-size=\"14\" font-family=\"sans-serif\">c</text></svg>",
+   "id": "mock-dx7-phys-yanqing2024-01",
+   "no": "1",
+   "options": [
+    "A. E_a>E_b",
+    "B. E_a<E_b",
+    "C. E_b=E_c",
+    "D. E_b<E_c"
+   ],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 2,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "电子枪内部加速部分的电场线分布如图所示：阴极在左、阳极在右，电场线由阳极指向阴极，a、b、c是同一电场线上的三个点（距离ab=bc，a离阴极最近、电场线最密，c离阳极最近、电场线最疏），场强大小分别为E_a、E_b、E_c，电势分别为φ_a、φ_b、φ_c，电子在a、b、c三点时受到静电力的大小分别为F_a、F_b、F_c。关于电场强度大小的比较，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "电场线疏密"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。由F=qE且E_a>E_b>E_c，得F_a>F_b>F_c，B正确。",
+   "answer": "B",
+   "checkpointTags": [
+    "电场力与场强的综合计算",
+    "由电场线判断场强、电场力与加速度",
+    "电场线疏密与切线方向的读图"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"20\" y=\"60\" font-size=\"14\" font-family=\"sans-serif\">阴极</text><text x=\"285\" y=\"125\" font-size=\"14\" font-family=\"sans-serif\">阳极</text><rect x=\"95\" y=\"45\" width=\"10\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"265\" y=\"35\" width=\"10\" height=\"130\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,55 C200,40 140,55 108,80\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,95 L108,95\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,140 C200,155 140,140 108,112\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"88\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"190\" cy=\"95\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"230\" cy=\"100\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"143\" y=\"75\" font-size=\"14\" font-family=\"sans-serif\">a</text><text x=\"183\" y=\"82\" font-size=\"14\" font-family=\"sans-serif\">b</text><text x=\"223\" y=\"87\" font-size=\"14\" font-family=\"sans-serif\">c</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"20\" y=\"60\" font-size=\"14\" font-family=\"sans-serif\">阴极</text><text x=\"285\" y=\"125\" font-size=\"14\" font-family=\"sans-serif\">阳极</text><rect x=\"95\" y=\"45\" width=\"10\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"265\" y=\"35\" width=\"10\" height=\"130\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,55 C200,40 140,55 108,80\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,95 L108,95\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,140 C200,155 140,140 108,112\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"88\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"190\" cy=\"95\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"230\" cy=\"100\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"143\" y=\"75\" font-size=\"14\" font-family=\"sans-serif\">a</text><text x=\"183\" y=\"82\" font-size=\"14\" font-family=\"sans-serif\">b</text><text x=\"223\" y=\"87\" font-size=\"14\" font-family=\"sans-serif\">c</text></svg>",
+   "id": "mock-dx7-phys-yanqing2024-02",
+   "no": "2",
+   "options": [
+    "A. F_a<F_b",
+    "B. F_a>F_b",
+    "C. F_b=F_c",
+    "D. F_b<F_c"
+   ],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 2,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "电子枪内部加速部分的电场线分布如图所示：阴极在左、阳极在右，电场线由阳极指向阴极，a、b、c是同一电场线上的三个点（距离ab=bc，a离阴极最近、电场线最密，c离阳极最近、电场线最疏），场强大小分别为E_a、E_b、E_c，电势分别为φ_a、φ_b、φ_c，电子在a、b、c三点时受到静电力的大小分别为F_a、F_b、F_c。关于电子所受静电力大小的比较，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "静电力"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。沿电场线方向（阳极到阴极，即c到a）电势降低，故φ_a<φ_b<φ_c，B正确。",
+   "answer": "B",
+   "checkpointTags": [
+    "沿电场线电势逐渐降低",
+    "电势的标量性、正负与高低判断",
+    "电场线的定义与基本特点（不相交、不闭合、起于正止于负）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"20\" y=\"60\" font-size=\"14\" font-family=\"sans-serif\">阴极</text><text x=\"285\" y=\"125\" font-size=\"14\" font-family=\"sans-serif\">阳极</text><rect x=\"95\" y=\"45\" width=\"10\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"265\" y=\"35\" width=\"10\" height=\"130\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,55 C200,40 140,55 108,80\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,95 L108,95\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,140 C200,155 140,140 108,112\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"88\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"190\" cy=\"95\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"230\" cy=\"100\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"143\" y=\"75\" font-size=\"14\" font-family=\"sans-serif\">a</text><text x=\"183\" y=\"82\" font-size=\"14\" font-family=\"sans-serif\">b</text><text x=\"223\" y=\"87\" font-size=\"14\" font-family=\"sans-serif\">c</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"20\" y=\"60\" font-size=\"14\" font-family=\"sans-serif\">阴极</text><text x=\"285\" y=\"125\" font-size=\"14\" font-family=\"sans-serif\">阳极</text><rect x=\"95\" y=\"45\" width=\"10\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"265\" y=\"35\" width=\"10\" height=\"130\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,55 C200,40 140,55 108,80\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,95 L108,95\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,140 C200,155 140,140 108,112\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"88\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"190\" cy=\"95\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"230\" cy=\"100\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"143\" y=\"75\" font-size=\"14\" font-family=\"sans-serif\">a</text><text x=\"183\" y=\"82\" font-size=\"14\" font-family=\"sans-serif\">b</text><text x=\"223\" y=\"87\" font-size=\"14\" font-family=\"sans-serif\">c</text></svg>",
+   "id": "mock-dx7-phys-yanqing2024-03",
+   "no": "3",
+   "options": [
+    "A. φ_a>φ_b",
+    "B. φ_a<φ_b",
+    "C. φ_b=φ_c",
+    "D. φ_b>φ_c"
+   ],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 2,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "电子枪内部加速部分的电场线分布如图所示：阴极在左、阳极在右，电场线由阳极指向阴极，a、b、c是同一电场线上的三个点（距离ab=bc，a离阴极最近、电场线最密，c离阳极最近、电场线最疏），场强大小分别为E_a、E_b、E_c，电势分别为φ_a、φ_b、φ_c，电子在a、b、c三点时受到静电力的大小分别为F_a、F_b、F_c。关于电势高低的比较，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "电势高低"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。U_bc=φ_b−φ_c<0，q<0，W_bc=qU_bc>0，电场力做正功，A正确。",
+   "answer": "A",
+   "checkpointTags": [
+    "电势差与静电力做功 UAB=WAB/q",
+    "静电力做功与电势能变化的关系",
+    "沿电场线电势逐渐降低"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"20\" y=\"60\" font-size=\"14\" font-family=\"sans-serif\">阴极</text><text x=\"285\" y=\"125\" font-size=\"14\" font-family=\"sans-serif\">阳极</text><rect x=\"95\" y=\"45\" width=\"10\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"265\" y=\"35\" width=\"10\" height=\"130\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,55 C200,40 140,55 108,80\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,95 L108,95\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,140 C200,155 140,140 108,112\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"88\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"190\" cy=\"95\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"230\" cy=\"100\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"143\" y=\"75\" font-size=\"14\" font-family=\"sans-serif\">a</text><text x=\"183\" y=\"82\" font-size=\"14\" font-family=\"sans-serif\">b</text><text x=\"223\" y=\"87\" font-size=\"14\" font-family=\"sans-serif\">c</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"20\" y=\"60\" font-size=\"14\" font-family=\"sans-serif\">阴极</text><text x=\"285\" y=\"125\" font-size=\"14\" font-family=\"sans-serif\">阳极</text><rect x=\"95\" y=\"45\" width=\"10\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"265\" y=\"35\" width=\"10\" height=\"130\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,55 C200,40 140,55 108,80\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,95 L108,95\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,140 C200,155 140,140 108,112\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"88\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"190\" cy=\"95\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"230\" cy=\"100\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"143\" y=\"75\" font-size=\"14\" font-family=\"sans-serif\">a</text><text x=\"183\" y=\"82\" font-size=\"14\" font-family=\"sans-serif\">b</text><text x=\"223\" y=\"87\" font-size=\"14\" font-family=\"sans-serif\">c</text></svg>",
+   "id": "mock-dx7-phys-yanqing2024-04",
+   "no": "4",
+   "options": [
+    "A. 做正功",
+    "B. 做负功",
+    "C. 不做功",
+    "D. 先做正功后做负功"
+   ],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 2,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "电子枪内部加速部分的电场线分布如图所示：阴极在左、阳极在右，电场线由阳极指向阴极，a、b、c是同一电场线上的三个点（距离ab=bc，a离阴极最近、电场线最密，c离阳极最近、电场线最疏），场强大小分别为E_a、E_b、E_c，电势分别为φ_a、φ_b、φ_c，电子在a、b、c三点时受到静电力的大小分别为F_a、F_b、F_c。如果将一个负电荷q从b点移动到c点，下列电场力对其做功说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "电场力做功"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。两段位移相等，a到b段场强、静电力较大，负电荷受力方向与位移方向相同，故W_ab>W_bc，A正确。",
+   "answer": "A",
+   "checkpointTags": [
+    "电场力做功的多种求法（W=qU、动能定理等）",
+    "非匀强电场中用 U/d 定性比较场强大小",
+    "由电场线判断场强、电场力与加速度"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"20\" y=\"60\" font-size=\"14\" font-family=\"sans-serif\">阴极</text><text x=\"285\" y=\"125\" font-size=\"14\" font-family=\"sans-serif\">阳极</text><rect x=\"95\" y=\"45\" width=\"10\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"265\" y=\"35\" width=\"10\" height=\"130\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,55 C200,40 140,55 108,80\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,95 L108,95\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,140 C200,155 140,140 108,112\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"88\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"190\" cy=\"95\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"230\" cy=\"100\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"143\" y=\"75\" font-size=\"14\" font-family=\"sans-serif\">a</text><text x=\"183\" y=\"82\" font-size=\"14\" font-family=\"sans-serif\">b</text><text x=\"223\" y=\"87\" font-size=\"14\" font-family=\"sans-serif\">c</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"20\" y=\"60\" font-size=\"14\" font-family=\"sans-serif\">阴极</text><text x=\"285\" y=\"125\" font-size=\"14\" font-family=\"sans-serif\">阳极</text><rect x=\"95\" y=\"45\" width=\"10\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"265\" y=\"35\" width=\"10\" height=\"130\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,55 C200,40 140,55 108,80\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,95 L108,95\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M265,140 C200,155 140,140 108,112\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"88\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"190\" cy=\"95\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"230\" cy=\"100\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"143\" y=\"75\" font-size=\"14\" font-family=\"sans-serif\">a</text><text x=\"183\" y=\"82\" font-size=\"14\" font-family=\"sans-serif\">b</text><text x=\"223\" y=\"87\" font-size=\"14\" font-family=\"sans-serif\">c</text></svg>",
+   "id": "mock-dx7-phys-yanqing2024-05",
+   "no": "5",
+   "options": [
+    "A. W_ab>W_bc",
+    "B. W_ab<W_bc",
+    "C. W_ab=W_bc",
+    "D. 无法判断"
+   ],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 2,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "电子枪内部加速部分的电场线分布如图所示：阴极在左、阳极在右，电场线由阳极指向阴极，a、b、c是同一电场线上的三个点（距离ab=bc，a离阴极最近、电场线最密，c离阳极最近、电场线最疏），场强大小分别为E_a、E_b、E_c，电势分别为φ_a、φ_b、φ_c，电子在a、b、c三点时受到静电力的大小分别为F_a、F_b、F_c。如果将一个负电荷q从a点移动到b点和从b点移动到c点，电场力对其做功分别为W_ab和W_bc，下列判断正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "电场力做功"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。电容的国际单位是法拉（F），C正确。",
+   "answer": "C",
+   "checkpointTags": [
+    "电容的单位法拉与常用换算",
+    "电容的定义式 C=Q/U 与比值定义法辨析",
+    "电容器的结构与充电、放电过程"
+   ],
+   "id": "mock-dx7-phys-yanqing2024-06",
+   "no": "6",
+   "options": [
+    "A. 伏特（V）",
+    "B. 安培（A）",
+    "C. 法拉（F）",
+    "D. 欧姆（Ω）"
+   ],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 2,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "电容器是一种重要的电学元件，任何两个彼此绝缘又相距很近的导体都可以看成一个电容器，它能储存电荷，可用电路对电容器充电，电容表征电容器储存电荷的特性。在国际单位制中，电容的单位是（　）",
+   "subject": "物理",
+   "tags": [
+    "电容单位"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。电容由电容器自身决定，与所带电荷量无关，充电中C不变，C-Q图象为水平直线，D正确。",
+   "answer": "D",
+   "checkpointTags": [
+    "电容的定义式 C=Q/U 与比值定义法辨析",
+    "电容器的结构与充电、放电过程",
+    "电容充放电过程中的电流与电荷量计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"10\" y=\"25\" font-size=\"13\" font-family=\"sans-serif\">A. C-Q曲线上凸递增  B. C-Q正比例直线</text><text x=\"10\" y=\"55\" font-size=\"13\" font-family=\"sans-serif\">C. C-Q递减直线  D. C-Q水平直线</text><line x1=\"60\" y1=\"190\" x2=\"320\" y2=\"190\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"60\" y1=\"190\" x2=\"60\" y2=\"90\" stroke=\"black\" stroke-width=\"2\" /><text x=\"325\" y=\"195\" font-size=\"14\" font-family=\"sans-serif\">Q</text><text x=\"45\" y=\"85\" font-size=\"14\" font-family=\"sans-serif\">C</text><line x1=\"60\" y1=\"130\" x2=\"320\" y2=\"130\" stroke=\"black\" stroke-width=\"2\" /></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><text x=\"10\" y=\"25\" font-size=\"13\" font-family=\"sans-serif\">A. C-Q曲线上凸递增  B. C-Q正比例直线</text><text x=\"10\" y=\"55\" font-size=\"13\" font-family=\"sans-serif\">C. C-Q递减直线  D. C-Q水平直线</text><line x1=\"60\" y1=\"190\" x2=\"320\" y2=\"190\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"60\" y1=\"190\" x2=\"60\" y2=\"90\" stroke=\"black\" stroke-width=\"2\" /><text x=\"325\" y=\"195\" font-size=\"14\" font-family=\"sans-serif\">Q</text><text x=\"45\" y=\"85\" font-size=\"14\" font-family=\"sans-serif\">C</text><line x1=\"60\" y1=\"130\" x2=\"320\" y2=\"130\" stroke=\"black\" stroke-width=\"2\" /></svg>",
+   "id": "mock-dx7-phys-yanqing2024-07",
+   "no": "7",
+   "options": [
+    "A. 上凸递增曲线",
+    "B. 过原点倾斜直线",
+    "C. 递减直线",
+    "D. 水平直线"
+   ],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 2,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "电容器是一种重要的电学元件，任何两个彼此绝缘又相距很近的导体都可以看成一个电容器，它能储存电荷，可用电路对电容器充电，电容表征电容器储存电荷的特性。在充电过程中，电容C与所带电荷量Q之间的关系图象中正确的是（　）\nA. C-Q图象为上凸递增曲线\nB. C-Q图象为过原点的倾斜直线\nC. C-Q图象为递减直线\nD. C-Q图象为水平直线",
+   "subject": "物理",
+   "tags": [
+    "电容定义"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。充电时电荷量逐渐增大，由C=$\\frac{Q}{U}$且C不变，极间电压逐渐增大，C正确。",
+   "answer": "C",
+   "checkpointTags": [
+    "电容器的结构与充电、放电过程",
+    "电容的定义式 C=Q/U 与比值定义法辨析",
+    "电势差与电压（电容器两板间）"
+   ],
+   "id": "mock-dx7-phys-yanqing2024-08",
+   "no": "8",
+   "options": [
+    "A. 电容器所带的电荷量保持不变",
+    "B. 电容器所带的电荷量逐渐减小",
+    "C. 电容器两极间的电压逐渐增大",
+    "D. 电容器两极间的电压逐渐减小"
+   ],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 2,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "电容器是一种重要的电学元件，任何两个彼此绝缘又相距很近的导体都可以看成一个电容器，它能储存电荷，可用电路对电容器充电，电容表征电容器储存电荷的特性。在电容器充电过程中，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "电容器充电"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。A点场强向左、B点向右且大小不同；B、C大小相等、方向均由B指向C（向右）；中垂线上O点场强最强；C点场强强于E、F。C正确。",
+   "answer": "C",
+   "checkpointTags": [
+    "等量异种电荷连线与中垂线上的场强",
+    "电场线疏密与切线方向的读图",
+    "场强叠加原理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"110\" cy=\"110\" r=\"14\" fill=\"white\" stroke=\"black\"/><text x=\"103\" y=\"116\" font-size=\"14\" font-family=\"sans-serif\">+</text><circle cx=\"250\" cy=\"110\" r=\"14\" fill=\"white\" stroke=\"black\"/><text x=\"243\" y=\"116\" font-size=\"14\" font-family=\"sans-serif\">−</text><circle cx=\"60\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"150\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"180\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"210\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"300\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"180\" cy=\"55\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"180\" cy=\"165\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"53\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">A</text><text x=\"143\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">B</text><text x=\"173\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">O</text><text x=\"203\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">C</text><text x=\"293\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">D</text><text x=\"173\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">E</text><text x=\"173\" y=\"190\" font-size=\"14\" font-family=\"sans-serif\">F</text><line x1=\"40\" y1=\"110\" x2=\"325\" y2=\"110\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"180\" y1=\"35\" x2=\"180\" y2=\"185\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"110\" cy=\"110\" r=\"14\" fill=\"white\" stroke=\"black\"/><text x=\"103\" y=\"116\" font-size=\"14\" font-family=\"sans-serif\">+</text><circle cx=\"250\" cy=\"110\" r=\"14\" fill=\"white\" stroke=\"black\"/><text x=\"243\" y=\"116\" font-size=\"14\" font-family=\"sans-serif\">−</text><circle cx=\"60\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"150\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"180\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"210\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"300\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"180\" cy=\"55\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"180\" cy=\"165\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"53\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">A</text><text x=\"143\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">B</text><text x=\"173\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">O</text><text x=\"203\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">C</text><text x=\"293\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">D</text><text x=\"173\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">E</text><text x=\"173\" y=\"190\" font-size=\"14\" font-family=\"sans-serif\">F</text><line x1=\"40\" y1=\"110\" x2=\"325\" y2=\"110\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"180\" y1=\"35\" x2=\"180\" y2=\"185\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/></svg>",
+   "id": "mock-dx7-phys-yanqing2024-09",
+   "no": "9",
+   "options": [
+    "A. A、B两点场强大小和方向都相同",
+    "B. B、C两点场强大小相等，方向相反",
+    "C. E、O、F三点比较，O点场强最强",
+    "D. E、C、F三点比较，C点场强最弱"
+   ],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 2,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "等量异种点电荷形成电场的电场线与场中一些点如图所示：左为正电荷、右为负电荷，O是电荷连线的中点，E、F是连线中垂线上相对O点对称的两点，B、C在连线上相对O对称（B靠近正电荷、C靠近负电荷），A在正电荷左侧、D在负电荷右侧。关于电场强度的比较，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "等量异种电荷"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。B到C电场线先变疏后变密，场强先减小后增大，静电力先变小后变大，D正确。",
+   "answer": "D",
+   "checkpointTags": [
+    "等量异种电荷连线与中垂线上的场强",
+    "由电场线判断场强、电场力与加速度",
+    "电场力与场强的综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"110\" cy=\"110\" r=\"14\" fill=\"white\" stroke=\"black\"/><text x=\"103\" y=\"116\" font-size=\"14\" font-family=\"sans-serif\">+</text><circle cx=\"250\" cy=\"110\" r=\"14\" fill=\"white\" stroke=\"black\"/><text x=\"243\" y=\"116\" font-size=\"14\" font-family=\"sans-serif\">−</text><circle cx=\"60\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"150\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"180\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"210\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"300\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"180\" cy=\"55\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"180\" cy=\"165\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"53\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">A</text><text x=\"143\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">B</text><text x=\"173\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">O</text><text x=\"203\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">C</text><text x=\"293\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">D</text><text x=\"173\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">E</text><text x=\"173\" y=\"190\" font-size=\"14\" font-family=\"sans-serif\">F</text><line x1=\"40\" y1=\"110\" x2=\"325\" y2=\"110\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"180\" y1=\"35\" x2=\"180\" y2=\"185\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"110\" cy=\"110\" r=\"14\" fill=\"white\" stroke=\"black\"/><text x=\"103\" y=\"116\" font-size=\"14\" font-family=\"sans-serif\">+</text><circle cx=\"250\" cy=\"110\" r=\"14\" fill=\"white\" stroke=\"black\"/><text x=\"243\" y=\"116\" font-size=\"14\" font-family=\"sans-serif\">−</text><circle cx=\"60\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"150\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"180\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"210\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"300\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"180\" cy=\"55\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"180\" cy=\"165\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"53\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">A</text><text x=\"143\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">B</text><text x=\"173\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">O</text><text x=\"203\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">C</text><text x=\"293\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">D</text><text x=\"173\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">E</text><text x=\"173\" y=\"190\" font-size=\"14\" font-family=\"sans-serif\">F</text><line x1=\"40\" y1=\"110\" x2=\"325\" y2=\"110\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"180\" y1=\"35\" x2=\"180\" y2=\"185\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/></svg>",
+   "id": "mock-dx7-phys-yanqing2024-10",
+   "no": "10",
+   "options": [
+    "A. 越来越小",
+    "B. 越来越大",
+    "C. 先变大后变小",
+    "D. 先变小后变大"
+   ],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 2,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "等量异种点电荷形成电场的电场线与场中一些点如图所示：左为正电荷、右为负电荷，O是电荷连线的中点，E、F是连线中垂线上相对O点对称的两点，B、C在连线上相对O对称（B靠近正电荷、C靠近负电荷），A在正电荷左侧、D在负电荷右侧。把带正电的点电荷沿电场线由B点移至C点的过程中，该点电荷所受的静电力（　）",
+   "subject": "物理",
+   "tags": [
+    "静电力变化"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。正电荷受力沿电场线方向（向右），与位移同向，电场力做正功，电势能减少，B正确。",
+   "answer": "B",
+   "checkpointTags": [
+    "静电力做功与电势能变化的关系",
+    "沿电场线电势逐渐降低",
+    "电势与电势能的综合判断（正、负电荷分别讨论）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"110\" cy=\"110\" r=\"14\" fill=\"white\" stroke=\"black\"/><text x=\"103\" y=\"116\" font-size=\"14\" font-family=\"sans-serif\">+</text><circle cx=\"250\" cy=\"110\" r=\"14\" fill=\"white\" stroke=\"black\"/><text x=\"243\" y=\"116\" font-size=\"14\" font-family=\"sans-serif\">−</text><circle cx=\"60\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"150\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"180\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"210\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"300\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"180\" cy=\"55\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"180\" cy=\"165\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"53\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">A</text><text x=\"143\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">B</text><text x=\"173\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">O</text><text x=\"203\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">C</text><text x=\"293\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">D</text><text x=\"173\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">E</text><text x=\"173\" y=\"190\" font-size=\"14\" font-family=\"sans-serif\">F</text><line x1=\"40\" y1=\"110\" x2=\"325\" y2=\"110\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"180\" y1=\"35\" x2=\"180\" y2=\"185\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><circle cx=\"110\" cy=\"110\" r=\"14\" fill=\"white\" stroke=\"black\"/><text x=\"103\" y=\"116\" font-size=\"14\" font-family=\"sans-serif\">+</text><circle cx=\"250\" cy=\"110\" r=\"14\" fill=\"white\" stroke=\"black\"/><text x=\"243\" y=\"116\" font-size=\"14\" font-family=\"sans-serif\">−</text><circle cx=\"60\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"150\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"180\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"210\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"300\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"180\" cy=\"55\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"180\" cy=\"165\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"53\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">A</text><text x=\"143\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">B</text><text x=\"173\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">O</text><text x=\"203\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">C</text><text x=\"293\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">D</text><text x=\"173\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">E</text><text x=\"173\" y=\"190\" font-size=\"14\" font-family=\"sans-serif\">F</text><line x1=\"40\" y1=\"110\" x2=\"325\" y2=\"110\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"180\" y1=\"35\" x2=\"180\" y2=\"185\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/></svg>",
+   "id": "mock-dx7-phys-yanqing2024-11",
+   "no": "11",
+   "options": [
+    "A. 电场力做正功，电势能增加",
+    "B. 电场力做正功，电势能减少",
+    "C. 电场力做负功，电势能增加",
+    "D. 电场力做负功，电势能减少"
+   ],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 2,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "等量异种点电荷形成电场的电场线与场中一些点如图所示：左为正电荷、右为负电荷，O是电荷连线的中点，E、F是连线中垂线上相对O点对称的两点，B、C在连线上相对O对称（B靠近正电荷、C靠近负电荷），A在正电荷左侧、D在负电荷右侧。把正点电荷由B点沿电场线移到C点的过程中，关于电场力做功及电势能变化，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "电势能"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。玻璃棒失去电子带正电；电场是客观存在的物质；场强由场源决定、与试探电荷无关；燃气灶点火利用尖端放电，C正确。",
+   "answer": "C",
+   "checkpointTags": [
+    "尖端放电与避雷针",
+    "电场的物质性与基本性质",
+    "场强与电场力、电荷量的关系辨析（E 由场源决定）"
+   ],
+   "id": "mock-dx7-phys-yanqing2024-12",
+   "no": "12",
+   "options": [
+    "A. 玻璃棒与丝绸摩擦后，玻璃棒由于得到电子而带正电",
+    "B. 电场是为了便于研究电荷而引入的理想模型",
+    "C. 家用燃气灶的点火装置是根据尖端放电的原理制成的",
+    "D. 电场强度反映电场的强弱和方向，与试探电荷的电荷量成反比"
+   ],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 2,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "电场看不见摸不着，我们最初是从电荷开始学习电场的。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "尖端放电"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。轨迹凹侧指向场源，负粒子受力指向场源，故场源为正电荷；a离场源较近，φ_a>φ_b、E_a>E_b、加速度较大；负电荷在a点电势能较小，由能量守恒动能较大，D正确。",
+   "answer": "D",
+   "checkpointTags": [
+    "电场线与带电粒子运动轨迹的区别",
+    "根据电场线判断电荷正负与场源",
+    "轨迹、电场线、等势面综合判断题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M60,170 L300,60\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M60,135 L300,105\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M60,100 L300,150\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M90,80 C160,95 210,140 240,185\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"140\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"225\" cy=\"168\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"108\" y=\"130\" font-size=\"14\" font-family=\"sans-serif\">a</text><text x=\"232\" y=\"175\" font-size=\"14\" font-family=\"sans-serif\">b</text><text x=\"250\" y=\"55\" font-size=\"12\" font-family=\"sans-serif\">实线电场线，虚线轨迹</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M60,170 L300,60\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M60,135 L300,105\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M60,100 L300,150\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M90,80 C160,95 210,140 240,185\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"140\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"225\" cy=\"168\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"108\" y=\"130\" font-size=\"14\" font-family=\"sans-serif\">a</text><text x=\"232\" y=\"175\" font-size=\"14\" font-family=\"sans-serif\">b</text><text x=\"250\" y=\"55\" font-size=\"12\" font-family=\"sans-serif\">实线电场线，虚线轨迹</text></svg>",
+   "id": "mock-dx7-phys-yanqing2024-13",
+   "no": "13",
+   "options": [
+    "A. 该电场是由负点电荷所激发的电场",
+    "B. 电场中a点的电势比b点的电势低",
+    "C. 带电粒子在a点的加速度比在b点的加速度小",
+    "D. 带电粒子在a点的动能比在b点的动能大"
+   ],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 2,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "实线为某孤立点电荷产生的电场的几条电场线（自左向右逐渐发散，a点处电场线较密），虚线是一带负电粒子通过该电场区域的运动轨迹，a、b是轨迹上的两点，轨迹向左弯曲。若带电粒子在运动中只受电场力的作用，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "轨迹与电场线"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。闭合前滑片应使阻值最大；串联电流相同，电压比即电阻比，控制变量应分别与a比较：长度测a、b，横截面积测a、c，材料测a、d。B正确。",
+   "answer": "B",
+   "checkpointTags": [
+    "电阻定律 R=ρL/S 的定量计算",
+    "串联电路的电流、电压、总电阻规律",
+    "电阻率的概念、单位 Ω·m 与物理意义"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"60\" width=\"55\" height=\"18\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"57\" cy=\"40\" r=\"13\" fill=\"white\" stroke=\"black\"/><text x=\"50\" y=\"46\" font-size=\"12\" font-family=\"sans-serif\">V</text><text x=\"50\" y=\"100\" font-size=\"14\" font-family=\"sans-serif\">a</text><rect x=\"110\" y=\"60\" width=\"55\" height=\"18\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"137\" cy=\"40\" r=\"13\" fill=\"white\" stroke=\"black\"/><text x=\"130\" y=\"46\" font-size=\"12\" font-family=\"sans-serif\">V</text><text x=\"130\" y=\"100\" font-size=\"14\" font-family=\"sans-serif\">b</text><rect x=\"190\" y=\"60\" width=\"55\" height=\"18\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"217\" cy=\"40\" r=\"13\" fill=\"white\" stroke=\"black\"/><text x=\"210\" y=\"46\" font-size=\"12\" font-family=\"sans-serif\">V</text><text x=\"210\" y=\"100\" font-size=\"14\" font-family=\"sans-serif\">c</text><rect x=\"270\" y=\"60\" width=\"55\" height=\"18\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"297\" cy=\"40\" r=\"13\" fill=\"white\" stroke=\"black\"/><text x=\"290\" y=\"46\" font-size=\"12\" font-family=\"sans-serif\">V</text><text x=\"290\" y=\"100\" font-size=\"14\" font-family=\"sans-serif\">d</text><line x1=\"30\" y1=\"69\" x2=\"350\" y2=\"69\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"350\" y1=\"69\" x2=\"350\" y2=\"150\" stroke=\"black\" stroke-width=\"2\" /><rect x=\"270\" y=\"140\" width=\"60\" height=\"16\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"292\" y=\"172\" font-size=\"14\" font-family=\"sans-serif\">R</text><line x1=\"270\" y1=\"148\" x2=\"120\" y2=\"148\" stroke=\"black\" stroke-width=\"2\" /><circle cx=\"120\" cy=\"148\" r=\"5\" fill=\"white\" stroke=\"black\"/><text x=\"108\" y=\"172\" font-size=\"14\" font-family=\"sans-serif\">S</text><line x1=\"115\" y1=\"148\" x2=\"30\" y2=\"148\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"30\" y1=\"148\" x2=\"30\" y2=\"69\" stroke=\"black\" stroke-width=\"2\" /></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"30\" y=\"60\" width=\"55\" height=\"18\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"57\" cy=\"40\" r=\"13\" fill=\"white\" stroke=\"black\"/><text x=\"50\" y=\"46\" font-size=\"12\" font-family=\"sans-serif\">V</text><text x=\"50\" y=\"100\" font-size=\"14\" font-family=\"sans-serif\">a</text><rect x=\"110\" y=\"60\" width=\"55\" height=\"18\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"137\" cy=\"40\" r=\"13\" fill=\"white\" stroke=\"black\"/><text x=\"130\" y=\"46\" font-size=\"12\" font-family=\"sans-serif\">V</text><text x=\"130\" y=\"100\" font-size=\"14\" font-family=\"sans-serif\">b</text><rect x=\"190\" y=\"60\" width=\"55\" height=\"18\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"217\" cy=\"40\" r=\"13\" fill=\"white\" stroke=\"black\"/><text x=\"210\" y=\"46\" font-size=\"12\" font-family=\"sans-serif\">V</text><text x=\"210\" y=\"100\" font-size=\"14\" font-family=\"sans-serif\">c</text><rect x=\"270\" y=\"60\" width=\"55\" height=\"18\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"297\" cy=\"40\" r=\"13\" fill=\"white\" stroke=\"black\"/><text x=\"290\" y=\"46\" font-size=\"12\" font-family=\"sans-serif\">V</text><text x=\"290\" y=\"100\" font-size=\"14\" font-family=\"sans-serif\">d</text><line x1=\"30\" y1=\"69\" x2=\"350\" y2=\"69\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"350\" y1=\"69\" x2=\"350\" y2=\"150\" stroke=\"black\" stroke-width=\"2\" /><rect x=\"270\" y=\"140\" width=\"60\" height=\"16\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"292\" y=\"172\" font-size=\"14\" font-family=\"sans-serif\">R</text><line x1=\"270\" y1=\"148\" x2=\"120\" y2=\"148\" stroke=\"black\" stroke-width=\"2\" /><circle cx=\"120\" cy=\"148\" r=\"5\" fill=\"white\" stroke=\"black\"/><text x=\"108\" y=\"172\" font-size=\"14\" font-family=\"sans-serif\">S</text><line x1=\"115\" y1=\"148\" x2=\"30\" y2=\"148\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"30\" y1=\"148\" x2=\"30\" y2=\"69\" stroke=\"black\" stroke-width=\"2\" /></svg>",
+   "id": "mock-dx7-phys-yanqing2024-14",
+   "no": "14",
+   "options": [
+    "A. 开关闭合前，移动滑片使滑动变阻器的阻值最小",
+    "B. 研究电阻与长度的关系时，需分别测量a、b两条导体两端的电压值",
+    "C. 研究电阻与横截面积的关系时，需分别测量b、c两条导体两端的电压值",
+    "D. 研究电阻与材料的关系时，需分别测量c、d两条导体两端的电压值"
+   ],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 2,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "“探究导体电阻与其影响因素的定量关系”的电路如图所示：a、b、c、d四条金属导体串联，各并联电压表，串联滑动变阻器与开关。b、c、d与a相比分别只有一个因素不同：b与a长度不同，c与a横截面积不同，d与a材料不同。下列操作正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "电阻定律",
+    "控制变量"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。a点点电荷场强为$k\\frac{q}{d²}$、方向向左，合场强为零故薄板在a点场强为$k\\frac{q}{d²}$向右，薄板带正电；由对称性薄板在b点场强大小同为$k\\frac{q}{d²}$、方向垂直薄板向左，A正确。",
+   "answer": "A",
+   "checkpointTags": [
+    "场强叠加原理",
+    "对称法求场强",
+    "点电荷的场强公式 E=kQ/r²"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M150,35 C185,70 185,150 150,185 C115,150 115,70 150,35\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"35\" y1=\"110\" x2=\"330\" y2=\"110\" stroke=\"black\" stroke-width=\"1\" /><circle cx=\"85\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"215\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"300\" cy=\"110\" r=\"7\" fill=\"white\" stroke=\"black\"/><text x=\"293\" y=\"115\" font-size=\"14\" font-family=\"sans-serif\">+</text><text x=\"78\" y=\"95\" font-size=\"14\" font-family=\"sans-serif\">b</text><text x=\"208\" y=\"95\" font-size=\"14\" font-family=\"sans-serif\">a</text><text x=\"290\" y=\"90\" font-size=\"14\" font-family=\"sans-serif\">+q</text><text x=\"105\" y=\"205\" font-size=\"14\" font-family=\"sans-serif\">d</text><text x=\"170\" y=\"205\" font-size=\"14\" font-family=\"sans-serif\">d</text><text x=\"245\" y=\"205\" font-size=\"14\" font-family=\"sans-serif\">d</text><line x1=\"85\" y1=\"195\" x2=\"150\" y2=\"195\" stroke=\"black\" stroke-width=\"1\" /><line x1=\"150\" y1=\"195\" x2=\"215\" y2=\"195\" stroke=\"black\" stroke-width=\"1\" /><line x1=\"215\" y1=\"195\" x2=\"300\" y2=\"195\" stroke=\"black\" stroke-width=\"1\" /></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M150,35 C185,70 185,150 150,185 C115,150 115,70 150,35\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"35\" y1=\"110\" x2=\"330\" y2=\"110\" stroke=\"black\" stroke-width=\"1\" /><circle cx=\"85\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"215\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"300\" cy=\"110\" r=\"7\" fill=\"white\" stroke=\"black\"/><text x=\"293\" y=\"115\" font-size=\"14\" font-family=\"sans-serif\">+</text><text x=\"78\" y=\"95\" font-size=\"14\" font-family=\"sans-serif\">b</text><text x=\"208\" y=\"95\" font-size=\"14\" font-family=\"sans-serif\">a</text><text x=\"290\" y=\"90\" font-size=\"14\" font-family=\"sans-serif\">+q</text><text x=\"105\" y=\"205\" font-size=\"14\" font-family=\"sans-serif\">d</text><text x=\"170\" y=\"205\" font-size=\"14\" font-family=\"sans-serif\">d</text><text x=\"245\" y=\"205\" font-size=\"14\" font-family=\"sans-serif\">d</text><line x1=\"85\" y1=\"195\" x2=\"150\" y2=\"195\" stroke=\"black\" stroke-width=\"1\" /><line x1=\"150\" y1=\"195\" x2=\"215\" y2=\"195\" stroke=\"black\" stroke-width=\"1\" /><line x1=\"215\" y1=\"195\" x2=\"300\" y2=\"195\" stroke=\"black\" stroke-width=\"1\" /></svg>",
+   "id": "mock-dx7-phys-yanqing2024-15",
+   "no": "15",
+   "options": [
+    "A. $k\\frac{q}{d²}$，垂直薄板向左",
+    "B. $k\\frac{q}{d²}$，垂直薄板向右",
+    "C. $2k\\frac{q}{d²}$，垂直薄板向左",
+    "D. $2k\\frac{q}{d²}$，垂直薄板向右"
+   ],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 2,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "静电力常量为k，带电荷量为+q的点电荷与均匀带电薄板相距2d，点电荷到薄板的垂线通过板的几何中心；a点在薄板与点电荷连线中点（距薄板d、距点电荷d），b点在薄板另一侧距薄板d处。若a点处电场强度为零，根据对称性，带电薄板在b点处产生的电场强度大小和方向是（　）",
+   "subject": "物理",
+   "tags": [
+    "场强叠加",
+    "对称法"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。E=$\\frac{F}{q}$是比值定义，E由场源决定、与试探电荷无关；点电荷场强公式中Q为场源电荷；球面上各点场强大小相等但方向不同，场强不相同。BC正确。",
+   "answer": "BC",
+   "checkpointTags": [
+    "电场强度的定义式 E=F/q 与比值定义法",
+    "场强与电场力、电荷量的关系辨析（E 由场源决定）",
+    "点电荷的场强公式 E=kQ/r²"
+   ],
+   "id": "mock-dx7-phys-yanqing2024-16",
+   "no": "16",
+   "options": [
+    "A. 由$E=\\frac{F}{q}$可知，某电场的场强E跟F成正比，跟q成反比",
+    "B. 电场中某一点的场强与放入该点的试探电荷无关",
+    "C. $E=k\\frac{Q}{r²}$是点电荷的电场强度公式，其中Q是场源电荷的电荷量",
+    "D. 以点电荷Q为中心、r为半径的球面上各处的场强E相同"
+   ],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 3,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "关于电场强度的概念，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "场强概念"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。由$C=\\frac{ε_rS}{4πkd}$、$C=\\frac{Q}{U}$且Q不变：减小S或增大d使C减小、U增大、θ变大；放入塑料板使C增大、U减小、θ变小。只有B正确。",
+   "answer": "B",
+   "checkpointTags": [
+    "平行板电容器的决定式 C=εrS/(4πkd)",
+    "两类基本情形（始终接电源 U 不变 / 充电后断开 Q 不变）",
+    "改变正对面积 S 或插入电介质时各量变化"
+   ],
+   "id": "mock-dx7-phys-yanqing2024-17",
+   "matchExcluded": true,
+   "no": "17",
+   "options": [
+    "A. 保持d不变，减小S，则θ变小",
+    "B. 保持d不变，减小S，则θ变大",
+    "C. 保持S不变，增大d，则θ变小",
+    "D. 保持S、d不变，极板间放入塑料板，则θ变大"
+   ],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 3,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "在“研究影响平行板电容器电容的因素”实验中，极板所带电荷量保持不变，静电计测两极板间电势差。设两极板正对面积为S，极板间距离为d，静电计指针偏角为θ，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "平行板电容器"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。U_AB=$\\frac{W_AB}{q}$=4 V，U_BC=$\\frac{W_BC}{q}$=−2 V；设φ_B=0则φ_A=4 V、φ_C=2 V，AB中点D电势2 V，CD为等势线，B到CD距离为$\\frac{12}{5}$ cm，E=$\\frac{2}{0.024}$ V/m=$\\frac{5}{6}$×10² V/m，方向垂直CD由高电势指向低电势、不垂直AC。AC正确。",
+   "answer": "AC",
+   "checkpointTags": [
+    "电势差与静电力做功 UAB=WAB/q",
+    "匀强电场中等分法找等势点、作等势线定场强方向",
+    "用 U=Ed 求匀强电场场强"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M70,50 L260,50 L260,170 Z\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"55\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">A</text><text x=\"262\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">B</text><text x=\"262\" y=\"190\" font-size=\"14\" font-family=\"sans-serif\">C</text><text x=\"150\" y=\"40\" font-size=\"14\" font-family=\"sans-serif\">AB=6cm</text><text x=\"268\" y=\"115\" font-size=\"14\" font-family=\"sans-serif\">BC=4cm</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M70,50 L260,50 L260,170 Z\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"55\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">A</text><text x=\"262\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">B</text><text x=\"262\" y=\"190\" font-size=\"14\" font-family=\"sans-serif\">C</text><text x=\"150\" y=\"40\" font-size=\"14\" font-family=\"sans-serif\">AB=6cm</text><text x=\"268\" y=\"115\" font-size=\"14\" font-family=\"sans-serif\">BC=4cm</text></svg>",
+   "id": "mock-dx7-phys-yanqing2024-18",
+   "no": "18",
+   "options": [
+    "A. A、B两点间的电势差U_AB=4 V",
+    "B. B、C两点间的电势差U_BC=2 V",
+    "C. 电场强度的大小为$\\frac{5}{6}$×10² V/m",
+    "D. 场强的方向垂直于AC指向B"
+   ],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 3,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "在匀强电场中，将电荷量为−6×10⁻⁶ C的点电荷从A点移到B点，静电力做了−2.4×10⁻⁵ J的功，再从B点移到C点，静电力做了1.2×10⁻⁵ J的功。电场方向与直角三角形ABC所在平面平行，∠B为直角，AB长6 cm，BC长4 cm。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "匀强电场",
+    "等势线"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。电场方向向下，负油滴受静电力向上、位移向下，静电力做负功、电势能增加；向下加速说明重力大于静电力，合力做正功，重力势能减少量大于电势能增加量、也大于动能增加量。BD正确。",
+   "answer": "BD",
+   "checkpointTags": [
+    "带电液滴/小球在板间的平衡（密立根实验思想）",
+    "静电力做功与电势能变化的关系",
+    "电场中的功能关系总结"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"90\" y=\"60\" width=\"180\" height=\"14\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"90\" y=\"150\" width=\"180\" height=\"14\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"275\" y=\"72\" font-size=\"14\" font-family=\"sans-serif\">+</text><text x=\"275\" y=\"162\" font-size=\"14\" font-family=\"sans-serif\">−</text><circle cx=\"180\" cy=\"105\" r=\"7\" fill=\"white\" stroke=\"black\"/><text x=\"168\" y=\"92\" font-size=\"14\" font-family=\"sans-serif\">油滴</text><line x1=\"180\" y1=\"112\" x2=\"180\" y2=\"140\" stroke=\"black\" stroke-width=\"2\" /><polygon points=\"180,140 171,136 171,144\" fill=\"black\"/><text x=\"190\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">向下加速</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"90\" y=\"60\" width=\"180\" height=\"14\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"90\" y=\"150\" width=\"180\" height=\"14\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"275\" y=\"72\" font-size=\"14\" font-family=\"sans-serif\">+</text><text x=\"275\" y=\"162\" font-size=\"14\" font-family=\"sans-serif\">−</text><circle cx=\"180\" cy=\"105\" r=\"7\" fill=\"white\" stroke=\"black\"/><text x=\"168\" y=\"92\" font-size=\"14\" font-family=\"sans-serif\">油滴</text><line x1=\"180\" y1=\"112\" x2=\"180\" y2=\"140\" stroke=\"black\" stroke-width=\"2\" /><polygon points=\"180,140 171,136 171,144\" fill=\"black\"/><text x=\"190\" y=\"135\" font-size=\"14\" font-family=\"sans-serif\">向下加速</text></svg>",
+   "id": "mock-dx7-phys-yanqing2024-19",
+   "no": "19",
+   "options": [
+    "A. 静电力做正功",
+    "B. 重力和静电力的合力做正功",
+    "C. 重力势能的减少量小于动能的增加量",
+    "D. 重力势能的减少量大于电势能的增加量"
+   ],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 3,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "密立根油滴实验示意图：水平极板上板带正电、下板带负电，带负电油滴在板间向下加速运动。在该油滴向下运动的过程中，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "密立根油滴",
+    "功能关系"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。φ-x图象斜率绝对值表示场强大小，先减小后增大；场强方向先沿Ox负方向、后沿Ox正方向；电子受力先沿Ox正方向后沿负方向，电场力先做正功后做负功，速度先增大后减小，电势能先减小后增大。CD正确。",
+   "answer": "CD",
+   "checkpointTags": [
+    "电场强度与电势的辨析（场强大处电势未必高）",
+    "沿电场线电势逐渐降低",
+    "带电粒子在电场中运动的能量问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"50\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"50\" y1=\"180\" x2=\"50\" y2=\"35\" stroke=\"black\" stroke-width=\"2\" /><text x=\"335\" y=\"185\" font-size=\"14\" font-family=\"sans-serif\">x</text><text x=\"35\" y=\"30\" font-size=\"14\" font-family=\"sans-serif\">φ</text><path d=\"M50,180 C110,55 220,55 300,180\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"38\" y=\"200\" font-size=\"14\" font-family=\"sans-serif\">O</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"50\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"50\" y1=\"180\" x2=\"50\" y2=\"35\" stroke=\"black\" stroke-width=\"2\" /><text x=\"335\" y=\"185\" font-size=\"14\" font-family=\"sans-serif\">x</text><text x=\"35\" y=\"30\" font-size=\"14\" font-family=\"sans-serif\">φ</text><path d=\"M50,180 C110,55 220,55 300,180\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"38\" y=\"200\" font-size=\"14\" font-family=\"sans-serif\">O</text></svg>",
+   "id": "mock-dx7-phys-yanqing2024-20",
+   "no": "20",
+   "options": [
+    "A. 电场强度先增大后减小",
+    "B. 电场线一直沿Ox负方向",
+    "C. 若在O点由静止释放一电子，仅受电场力作用的运动中，电子速度先增大后减小",
+    "D. 若在O点由静止释放一电子，仅受电场力作用的运动中，电势能先减小后增大"
+   ],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 3,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "一条电场线与Ox轴重合，取O点电势为零，Ox方向上各点的电势φ随x变化的图象如图所示：φ先增大到最大值后减小，曲线斜率绝对值先减小后增大。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "φ-x图象"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。螺旋测微器读数1.5 mm+25.0×0.01 mm=1.750 mm；分压接法闭合前滑片置于输出为零的左端；由R=$\\frac{U}{I}$、R=ρ$\\frac{L}{S}$、S=$\\frac{πd²}{4}$得ρ=$\\frac{Uπd²}{4IL}$。",
+   "answer": "（1）1.750。（2）按分压式、外接法连接：电源经开关接滑动变阻器两端，滑片与一端引出接电流表、金属丝串联支路，电压表并联在金属丝两端（连线图略，连接关系如述）。（3）左。（4）ρ=$\\frac{Uπd²}{4IL}$。",
+   "checkpointTags": [
+    "螺旋测微器的读数",
+    "实验原理与合成式 ρ=πd²R/(4L)",
+    "实物图连线与电路图互画"
+   ],
+   "id": "mock-dx7-phys-yanqing2024-21",
+   "matchExcluded": true,
+   "no": "21",
+   "options": [],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 8,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "在“测量金属丝的电阻率”的实验中，测量一段阻值约为6 Ω、粗细均匀金属丝的电阻率。\n（1）用螺旋测微器测量金属丝直径，某次示数图示要点：固定刻度1.5 mm，可动刻度25.0格（每格0.01 mm）。该次测量值为________mm。\n（2）采用伏安法测电阻的电路图要点：滑动变阻器分压接法，电流表外接（电压表并联在金属丝两端，电流表串联在干路测总电流）。请按电路图补充实物连线（文字说明连接方式）：________。\n（3）为了保护电路，闭合开关之前滑动变阻器滑片P应置于________（选填“左”或“右”）端（实物图中滑片在左端时分压输出为零）。\n（4）测出金属丝直径为d、长度为L，电压表示数为U，电流表示数为I，则电阻率测量值的表达式ρ=________。",
+   "subject": "物理",
+   "tags": [
+    "电阻率测量"
+   ],
+   "type": "实验",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。平衡时F=mg tanθ，比较偏角即比较静电力；固定位置改变电荷量是控制变量法；由mg tanθ=$\\frac{kQq_B}{(L\\sinθ)²}$得Q∝tanθ·sin²θ，代入30°与60°得比值$\\frac{1}{9}$。",
+   "answer": "（1）C。（2）B。（3）$\\frac{1}{9}$。",
+   "checkpointTags": [
+    "库仑定律的内容与表达式",
+    "悬挂带电小球的共点力平衡",
+    "两点电荷库仑力计算"
+   ],
+   "id": "mock-dx7-phys-yanqing2024-22",
+   "matchExcluded": true,
+   "no": "22",
+   "options": [],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 6,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "某物理兴趣小组利用图示装置探究影响电荷间静电力的因素：A是电荷量为Q的带正电物体，把系在绝缘丝线上的带正电小球先后挂在P₁、P₂、P₃等位置（离A由近到远），小球电荷量为q，小球被排斥偏离竖直方向。\n（1）为了比较小球在不同位置所受带电体的作用力的大小，下列方法最好的是________。\nA. 比较小球抬起的高度　B. 比较小球往右偏移的距离　C. 比较丝线偏离竖直方向的角度　D. 比较丝线的长度\n（2）使小球系于同一位置，增大或减小小球所带的电荷量，比较小球所受作用力的大小。上述操作所采用的物理方法是________。\nA. 等效替代法　B. 控制变量法　C. 理想模型法　D. 微小量放大法\n（3）悬挂在P点的不可伸长绝缘细线下端有带电量不变的小球B，缓慢移动另一带同种电荷的小球A，当A到达悬点P正下方并与B在同一水平线上、B平衡时，悬线偏离竖直方向角度为θ。若两次实验中A的电量分别为Q₁和Q₂，θ分别为30°和60°，则$\\frac{Q₁}{Q₂}$=________。",
+   "subject": "物理",
+   "tags": [
+    "库仑力探究"
+   ],
+   "type": "实验",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。匀强电场U_AB=Ed=4.0×10⁴×0.10 V=4.0×10³ V；W=qU_AB=2.0×10⁻⁸×4.0×10³ J=8.0×10⁻⁵ J。",
+   "answer": "（1）U_AB=Ed=4.0×10³ V。（2）W=qU_AB=8.0×10⁻⁵ J。",
+   "checkpointTags": [
+    "公式 U=Ed 的推导",
+    "电势差与静电力做功 UAB=WAB/q",
+    "匀强电场"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"35\" y1=\"70\" x2=\"325\" y2=\"70\" stroke=\"black\" stroke-width=\"2\" /><polygon points=\"325,70 316,66 316,74\" fill=\"black\"/><line x1=\"35\" y1=\"115\" x2=\"325\" y2=\"115\" stroke=\"black\" stroke-width=\"2\" /><polygon points=\"325,115 316,111 316,119\" fill=\"black\"/><line x1=\"35\" y1=\"160\" x2=\"325\" y2=\"160\" stroke=\"black\" stroke-width=\"2\" /><polygon points=\"325,160 316,156 316,164\" fill=\"black\"/><text x=\"328\" y=\"75\" font-size=\"14\" font-family=\"sans-serif\">E</text><circle cx=\"110\" cy=\"115\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"215\" cy=\"115\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"103\" y=\"103\" font-size=\"14\" font-family=\"sans-serif\">A</text><text x=\"208\" y=\"103\" font-size=\"14\" font-family=\"sans-serif\">B</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"35\" y1=\"70\" x2=\"325\" y2=\"70\" stroke=\"black\" stroke-width=\"2\" /><polygon points=\"325,70 316,66 316,74\" fill=\"black\"/><line x1=\"35\" y1=\"115\" x2=\"325\" y2=\"115\" stroke=\"black\" stroke-width=\"2\" /><polygon points=\"325,115 316,111 316,119\" fill=\"black\"/><line x1=\"35\" y1=\"160\" x2=\"325\" y2=\"160\" stroke=\"black\" stroke-width=\"2\" /><polygon points=\"325,160 316,156 316,164\" fill=\"black\"/><text x=\"328\" y=\"75\" font-size=\"14\" font-family=\"sans-serif\">E</text><circle cx=\"110\" cy=\"115\" r=\"4\" fill=\"black\" stroke=\"black\"/><circle cx=\"215\" cy=\"115\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"103\" y=\"103\" font-size=\"14\" font-family=\"sans-serif\">A</text><text x=\"208\" y=\"103\" font-size=\"14\" font-family=\"sans-serif\">B</text></svg>",
+   "id": "mock-dx7-phys-yanqing2024-23",
+   "no": "23",
+   "options": [],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 6,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "在匀强电场中，A、B为同一条电场线上的两点（A在左、B在右，场强方向向右）。已知电场强度大小E=4.0×10⁴ V/m，A、B两点相距d=0.10 m。\n（1）求A、B两点之间的电势差U_AB；\n（2）将电荷量q=+2.0×10⁻⁸ C的试探电荷沿电场线由A点移至B点，求静电力所做的功W。",
+   "subject": "物理",
+   "tags": [
+    "匀强电场电势差"
+   ],
+   "type": "解答",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。小球右偏说明电场力向右、与场强同向，带正电；tanθ=$\\frac{qE}{mg}$得q=$\\frac{mg\\tanθ}{E}$=3×10⁻⁴ C；烧断后合力与原拉力等大反向，a=$\\frac{g}{\\cosθ}$=12.5 m/s²，沿合力方向做匀加速直线运动。",
+   "answer": "（1）带正电。（2）3×10⁻⁴ C。（3）做加速度为12.5 m/s²、方向与竖直方向成37°右偏下的匀加速直线运动。",
+   "checkpointTags": [
+    "悬挂带电小球的共点力平衡",
+    "带电微粒在电场与重力场中的直线运动",
+    "电场力与场强的综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M60,25 L300,25\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"150\" y1=\"25\" x2=\"205\" y2=\"155\" stroke=\"black\" stroke-width=\"2\" /><circle cx=\"208\" cy=\"162\" r=\"10\" fill=\"white\" stroke=\"black\"/><text x=\"215\" y=\"168\" font-size=\"14\" font-family=\"sans-serif\">P</text><text x=\"158\" y=\"60\" font-size=\"14\" font-family=\"sans-serif\">θ</text><line x1=\"40\" y1=\"90\" x2=\"320\" y2=\"90\" stroke=\"black\" stroke-width=\"2\" /><polygon points=\"320,90 311,86 311,94\" fill=\"black\"/><line x1=\"40\" y1=\"130\" x2=\"320\" y2=\"130\" stroke=\"black\" stroke-width=\"2\" /><polygon points=\"320,130 311,126 311,134\" fill=\"black\"/><text x=\"325\" y=\"95\" font-size=\"14\" font-family=\"sans-serif\">E</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><path d=\"M60,25 L300,25\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"150\" y1=\"25\" x2=\"205\" y2=\"155\" stroke=\"black\" stroke-width=\"2\" /><circle cx=\"208\" cy=\"162\" r=\"10\" fill=\"white\" stroke=\"black\"/><text x=\"215\" y=\"168\" font-size=\"14\" font-family=\"sans-serif\">P</text><text x=\"158\" y=\"60\" font-size=\"14\" font-family=\"sans-serif\">θ</text><line x1=\"40\" y1=\"90\" x2=\"320\" y2=\"90\" stroke=\"black\" stroke-width=\"2\" /><polygon points=\"320,90 311,86 311,94\" fill=\"black\"/><line x1=\"40\" y1=\"130\" x2=\"320\" y2=\"130\" stroke=\"black\" stroke-width=\"2\" /><polygon points=\"320,130 311,126 311,134\" fill=\"black\"/><text x=\"325\" y=\"95\" font-size=\"14\" font-family=\"sans-serif\">E</text></svg>",
+   "id": "mock-dx7-phys-yanqing2024-24",
+   "no": "24",
+   "options": [],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 8,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "用一条绝缘细线悬挂一个质量m=0.4 kg的带电小球P，小球处于水平向右的匀强电场中，静止时细线与竖直方向的夹角为θ=37°（小球偏向右侧）。已知电场强度大小E=1×10⁴ N/C，g取10 m/s²，sin37°=0.6，cos37°=0.8。求：\n（1）判断小球带正电荷还是带负电荷？\n（2）小球所带的电荷量q；\n（3）若将丝线烧断，则小球在电场中将做什么运动？",
+   "subject": "物理",
+   "tags": [
+    "带电小球平衡"
+   ],
+   "type": "解答",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。加速：eU₀=$\\frac{1}{2}$mv₀²得v₀=$\\sqrt{\\frac{2eU₀}{m}}$；偏转时间t=$\\frac{L}{v₀}$，加速度a=$\\frac{eU}{md}$，Δy=$\\frac{1}{2}$at²=$\\frac{UL²}{4U₀d}$。",
+   "answer": "v₀=$\\sqrt{\\frac{2eU₀}{m}}$；Δy=$\\frac{UL²}{4U₀d}$。",
+   "checkpointTags": [
+    "加速电场与动能定理 qU=¹⁄₂mv²−¹⁄₂mv₀²",
+    "类平抛运动的分解方法",
+    "先加速后偏转的综合计算（y 与加速电压、偏转电压的关系）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"35\" y=\"55\" width=\"10\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"75\" y=\"55\" width=\"10\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"120\" y=\"60\" width=\"190\" height=\"10\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"120\" y=\"150\" width=\"190\" height=\"10\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"40\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">U₀</text><text x=\"315\" y=\"115\" font-size=\"14\" font-family=\"sans-serif\">U,d</text><text x=\"200\" y=\"50\" font-size=\"14\" font-family=\"sans-serif\">L</text><path d=\"M95,110 L310,145\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"250\" y=\"165\" font-size=\"14\" font-family=\"sans-serif\">Δy</text><circle cx=\"100\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"88\" y=\"100\" font-size=\"14\" font-family=\"sans-serif\">m,e</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><rect x=\"35\" y=\"55\" width=\"10\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"75\" y=\"55\" width=\"10\" height=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"120\" y=\"60\" width=\"190\" height=\"10\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"120\" y=\"150\" width=\"190\" height=\"10\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"40\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">U₀</text><text x=\"315\" y=\"115\" font-size=\"14\" font-family=\"sans-serif\">U,d</text><text x=\"200\" y=\"50\" font-size=\"14\" font-family=\"sans-serif\">L</text><path d=\"M95,110 L310,145\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"250\" y=\"165\" font-size=\"14\" font-family=\"sans-serif\">Δy</text><circle cx=\"100\" cy=\"110\" r=\"4\" fill=\"black\" stroke=\"black\"/><text x=\"88\" y=\"100\" font-size=\"14\" font-family=\"sans-serif\">m,e</text></svg>",
+   "id": "mock-dx7-phys-yanqing2024-25",
+   "no": "25",
+   "options": [],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 8,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "电子由静止开始经加速电场加速后，沿平行于板面的方向射入偏转电场，并从另一侧射出。已知电子质量为m，电荷量为e，加速电场电压为U₀，偏转电场可看成匀强电场，极板间电压为U，极板长度为L，板间距为d。忽略电子所受重力，电子射入偏转电场时初速度v₀和从偏转电场射出时沿垂直板面方向的偏转距离Δy分别是多少？",
+   "subject": "物理",
+   "tags": [
+    "加速与偏转"
+   ],
+   "type": "解答",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。恰过C点：mg=m$\\frac{v_C²}{R}$得v_C=2 m/s；B到C动能定理−2mgR=$\\frac{1}{2}$mv_C²−$\\frac{1}{2}$mv_B²得v_B²=20（m/s）²；P到B：qEx−μmgx=$\\frac{1}{2}$mv_B²得x=1.25 m；重力与电场力均为1 N，等效重力方向与竖直成45°，等效最低点动能最大，由动能定理得约1.2 J。（原题第（3）问表述为“落至C点”，按卷内答案限定为B到C过程。）",
+   "answer": "（1）2 m/s。（2）1.25 m。（3）在半圆轨道上与圆心连线与竖直方向成45°（等效最低点）处动能最大，最大动能约1.2 J。",
+   "checkpointTags": [
+    "带电粒子在组合场（重力+电场）中的曲线运动定性分析",
+    "电场力做功与能量转化的综合计算",
+    "带电粒子在电场中运动的能量问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"25\" y1=\"175\" x2=\"180\" y2=\"175\" stroke=\"black\" stroke-width=\"2\" /><path d=\"M180,175 C180,60 300,60 300,175\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"178\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">C</text><text x=\"168\" y=\"190\" font-size=\"14\" font-family=\"sans-serif\">B</text><text x=\"235\" y=\"120\" font-size=\"14\" font-family=\"sans-serif\">O</text><rect x=\"70\" y=\"160\" width=\"28\" height=\"15\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"76\" y=\"155\" font-size=\"14\" font-family=\"sans-serif\">P</text><text x=\"25\" y=\"195\" font-size=\"14\" font-family=\"sans-serif\">A</text><line x1=\"40\" y1=\"80\" x2=\"330\" y2=\"80\" stroke=\"black\" stroke-width=\"2\" /><polygon points=\"330,80 321,76 321,84\" fill=\"black\"/><text x=\"335\" y=\"85\" font-size=\"14\" font-family=\"sans-serif\">E</text><text x=\"240\" y=\"205\" font-size=\"14\" font-family=\"sans-serif\">R=0.4m</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\"><line x1=\"25\" y1=\"175\" x2=\"180\" y2=\"175\" stroke=\"black\" stroke-width=\"2\" /><path d=\"M180,175 C180,60 300,60 300,175\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"178\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">C</text><text x=\"168\" y=\"190\" font-size=\"14\" font-family=\"sans-serif\">B</text><text x=\"235\" y=\"120\" font-size=\"14\" font-family=\"sans-serif\">O</text><rect x=\"70\" y=\"160\" width=\"28\" height=\"15\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"76\" y=\"155\" font-size=\"14\" font-family=\"sans-serif\">P</text><text x=\"25\" y=\"195\" font-size=\"14\" font-family=\"sans-serif\">A</text><line x1=\"40\" y1=\"80\" x2=\"330\" y2=\"80\" stroke=\"black\" stroke-width=\"2\" /><polygon points=\"330,80 321,76 321,84\" fill=\"black\"/><text x=\"335\" y=\"85\" font-size=\"14\" font-family=\"sans-serif\">E</text><text x=\"240\" y=\"205\" font-size=\"14\" font-family=\"sans-serif\">R=0.4m</text></svg>",
+   "id": "mock-dx7-phys-yanqing2024-26",
+   "no": "26",
+   "options": [],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 9,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "绝缘粗糙的水平轨道AB（动摩擦因数μ=0.2）与处于竖直平面内的半圆形绝缘光滑轨道BC平滑连接，BC为竖直直径，半圆形轨道半径R=0.4 m，轨道所在空间存在水平向右的匀强电场，电场强度E=1 N/C。现有一电荷量q=+1 C、质量m=0.1 kg的带电体（可视为质点）在水平轨道上的P点由静止释放，带电体恰好能通过半圆形轨道的最高点C，然后落至水平轨道上。g取10 m/s²，求：\n（1）带电体运动到半圆形轨道C点时速度v_C的大小；\n（2）P点到B点的距离x；\n（3）带电体在从B点运动到C点的过程中何处动能最大？并求出最大动能（保留两位有效数字）。",
+   "subject": "物理",
+   "tags": [
+    "复合场",
+    "圆周运动"
+   ],
+   "type": "解答",
+   "year": 2024
+  },
+  {
+   "analysis": "双验一致。由F=k$\\frac{Qq}{r²}$、E=$\\frac{F}{q}$得E=k$\\frac{Q}{r²}$；E_A=E_B（矢量相同）须在B右侧，k$\\frac{4q}{x₁²}$=k$\\frac{q}{(x₁-L)²}$得x₁=2L；连线间电势最低处合场强为零，k$\\frac{4q}{x₂²}$=k$\\frac{q}{(L-x₂)²}$得x₂=$\\frac{2}{3}$L，等势线与电场线垂直；能量角度共同点如答案所述。",
+   "answer": "（1）E=k$\\frac{Q}{r²}$。（2）x₁=2L。（3）x₂=$\\frac{2}{3}$L；该点等势线为过该点、与x轴垂直相切的闭合曲线（环绕两电荷的等势线在此处相接成“8”字形临界曲线，定性作图）。（4）共同特点：等势线（等高线）密集处场强（坡度）大、稀疏处小；沿电场线（下坡）方向电势（高度）降低，电场力（重力）做正功时电势能（重力势能）减小，反之增加；等差等势线间距随远离场源（山顶）而增大。",
+   "checkpointTags": [
+    "点电荷的场强公式 E=kQ/r²",
+    "场强为零点的位置判断",
+    "等势面与电场线的关系（处处垂直）"
+   ],
+   "id": "mock-dx7-phys-yanqing2024-27",
+   "matchExcluded": true,
+   "no": "27",
+   "options": [],
+   "paperId": "mock-dx7-phys-yanqing2024",
+   "province": "北京",
+   "score": 10,
+   "source": "2024北京延庆高二（上）期中物理",
+   "stem": "两点电荷A和B均为正电荷，A的电量是B的电量的4倍，小球B带电量为q（即A为4q、B为q）。实线为电场线、虚线为等势线，图1显示两正电荷电场线向外发散、等势线为环绕电荷的闭合曲线。以点电荷A位置作为坐标原点，A指向B为x轴正方向，A、B距离为L。\n（1）请根据电场强度E的定义和库仑定律推导出距场源点电荷Q为r处的电场强度表达式。\n（2）用E_A和E_B分别表示点电荷A、B产生的场强。请求出在x轴上E_A与E_B相同的点的坐标x₁。\n（3）请求出A、B连线上在0<x<L的范围内电势最低的点的坐标x₂，并定性画出该点的等势线。\n（4）若点电荷电场的电势公式是φ=k$\\frac{Q}{r}$，描述电场能量性质分布的等势线与重力场中的等高线有很多相似之处。图2为山地地形等高线分布图，每两条等高线间表示相同的高度差。试比较等高线分布图与点电荷电场的等势线分布图，从能量的角度分析两者有何共同特点。",
+   "subject": "物理",
+   "tags": [
+    "点电荷场强",
+    "等势线"
+   ],
+   "type": "解答",
+   "year": 2024
+  }
+ ]
+}

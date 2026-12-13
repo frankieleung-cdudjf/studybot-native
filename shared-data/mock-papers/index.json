@@ -1,5 +1,5 @@
 {
- "batch": "概念批合入（2026-12-14，Victoria 02:16明确同意）新增5套/94题（物理94；终查重剔除9题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1457套、结构化1450套/20431题，距25000差4569道。三镜像已同步。语文/地理零新增。",
+ "batch": "定向第7批合入（2026-12-14，Victoria 02:16明确同意）新增15套/300题（化学85、生物101、物理114；终查重剔除16题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1472套、结构化1465套/20731题，距25000差4269道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -44986,24 +44986,489 @@
    "title": "第4.6节 光的偏振 激光课后练",
    "totalScore": 136,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2023北京房山高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx7-chem-fangshan2023",
+   "note": "定向第7批合入（双验闸门，终查重后入库18题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2023北京房山高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 18,
+   "structure": {
+    "objective": 13,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx7-chem-fangshan2023.json",
+   "subject": "化学",
+   "title": "2023北京房山高二（下）期末化学",
+   "totalScore": 97,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "2025北京海淀高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx7-chem-haidian2025",
+   "note": "定向第7批合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2025北京海淀高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 19,
+   "structure": {
+    "objective": 14,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx7-chem-haidian2025.json",
+   "subject": "化学",
+   "title": "2025北京海淀高二（下）期末化学",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "2024北京石景山高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx7-chem-shijingshan2024",
+   "note": "定向第7批合入（双验闸门，终查重后入库18题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2024北京石景山高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 18,
+   "structure": {
+    "objective": 14,
+    "subjective": 4
+   },
+   "structuredFile": "mock-dx7-chem-shijingshan2024.json",
+   "subject": "化学",
+   "title": "2024北京石景山高二（下）期末化学",
+   "totalScore": 77,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "2024北京丰台高二（下）期末生物",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx7-bio-fengtai2024qimo",
+   "note": "定向第7批合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2024北京丰台高二（下）期末生物",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 19,
+   "structure": {
+    "objective": 15,
+    "subjective": 4
+   },
+   "structuredFile": "mock-dx7-bio-fengtai2024qimo.json",
+   "subject": "生物",
+   "title": "2024北京丰台高二（下）期末生物",
+   "totalScore": 78,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "2022北京朝阳高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx7-chem-chaoyang2022",
+   "note": "定向第7批合入（双验闸门，终查重后入库17题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2022北京朝阳高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 17,
+   "structure": {
+    "objective": 12,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx7-chem-chaoyang2022.json",
+   "subject": "化学",
+   "title": "2022北京朝阳高二（下）期末化学",
+   "totalScore": 94,
+   "year": 2022
+  },
+  {
+   "answerFile": {
+    "filename": "2022北京东城高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx7-chem-dongcheng2022",
+   "note": "定向第7批合入（双验闸门，终查重后入库13题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2022北京东城高二（下）期末化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 13,
+   "structure": {
+    "objective": 7,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx7-chem-dongcheng2022.json",
+   "subject": "化学",
+   "title": "2022北京东城高二（下）期末化学",
+   "totalScore": 79,
+   "year": 2022
+  },
+  {
+   "answerFile": {
+    "filename": "2021北京房山高二（下）期中生物",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx7-bio-fangshan2021",
+   "note": "定向第7批合入（双验闸门，终查重后入库21题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2021北京房山高二（下）期中生物",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 21,
+   "structure": {
+    "objective": 15,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx7-bio-fangshan2021.json",
+   "subject": "生物",
+   "title": "2021北京房山高二（下）期中生物",
+   "totalScore": 100,
+   "year": 2021
+  },
+  {
+   "answerFile": {
+    "filename": "2024北京丰台高二（下）期中生物（A卷）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx7-bio-fengtai2024A",
+   "note": "定向第7批合入（双验闸门，终查重后入库20题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2024北京丰台高二（下）期中生物（A卷）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 20,
+   "structure": {
+    "objective": 14,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx7-bio-fengtai2024A.json",
+   "subject": "生物",
+   "title": "2024北京丰台高二（下）期中生物（A卷）",
+   "totalScore": 98,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "2024北京丰台高二（下）期中生物（B卷）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx7-bio-fengtai2024B",
+   "note": "定向第7批合入（双验闸门，终查重后入库20题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2024北京丰台高二（下）期中生物（B卷）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 20,
+   "structure": {
+    "objective": 14,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx7-bio-fengtai2024B.json",
+   "subject": "生物",
+   "title": "2024北京丰台高二（下）期中生物（B卷）",
+   "totalScore": 98,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "2024北京延庆高二（下）期末生物",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx7-bio-yanqing2024",
+   "note": "定向第7批合入（双验闸门，终查重后入库21题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2024北京延庆高二（下）期末生物",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 21,
+   "structure": {
+    "objective": 15,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx7-bio-yanqing2024.json",
+   "subject": "生物",
+   "title": "2024北京延庆高二（下）期末生物",
+   "totalScore": 100,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "2023北京通州高二（上）期中物理",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx7-phys-tongzhou2023",
+   "note": "定向第7批合入（双验闸门，终查重后入库25题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2023北京通州高二（上）期中物理",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 25,
+   "structure": {
+    "objective": 19,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx7-phys-tongzhou2023.json",
+   "subject": "物理",
+   "title": "2023北京通州高二（上）期中物理",
+   "totalScore": 97,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "2024北京延庆高二（上）期中物理",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx7-phys-yanqing2024",
+   "note": "定向第7批合入（双验闸门，终查重后入库27题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2024北京延庆高二（上）期中物理",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 27,
+   "structure": {
+    "objective": 20,
+    "subjective": 7
+   },
+   "structuredFile": "mock-dx7-phys-yanqing2024.json",
+   "subject": "物理",
+   "title": "2024北京延庆高二（上）期中物理",
+   "totalScore": 100,
+   "year": 2024
+  },
+  {
+   "answerFile": {
+    "filename": "2023北京市八一学校高二上期中物理选考",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx7-phys-bayi2023",
+   "note": "定向第7批合入（双验闸门，终查重后入库22题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2023北京市八一学校高二上期中物理选考",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 22,
+   "structure": {
+    "objective": 17,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx7-phys-bayi2023.json",
+   "subject": "物理",
+   "title": "2023北京市八一学校高二上期中物理选考",
+   "totalScore": 92,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "北京交大附中2023-2024学年第一学期期中高二物理",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx7-phys-jiaodafu2023",
+   "note": "定向第7批合入（双验闸门，终查重后入库21题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "北京交大附中2023-2024学年第一学期期中高二物理",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 21,
+   "structure": {
+    "objective": 15,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx7-phys-jiaodafu2023.json",
+   "subject": "物理",
+   "title": "北京交大附中2023-2024学年第一学期期中高二物理",
+   "totalScore": 91,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "2024北京育才学校高二上期中物理选考班",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx7-phys-yucai2024",
+   "note": "定向第7批合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2024北京育才学校高二上期中物理选考班",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京",
+   "questionCount": 19,
+   "structure": {
+    "objective": 14,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx7-phys-yucai2024.json",
+   "subject": "物理",
+   "title": "2024北京育才学校高二上期中物理选考班",
+   "totalScore": 91,
+   "year": 2024
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 285,
-   "structured": 3868
+   "papers": 290,
+   "structured": 3953
   },
   "数学": {
    "papers": 343,
    "structured": 4623
   },
   "物理": {
-   "papers": 338,
-   "structured": 3941
+   "papers": 343,
+   "structured": 4055
   },
   "生物": {
-   "papers": 273,
-   "structured": 3914
+   "papers": 278,
+   "structured": 4015
   },
   "英语": {
    "papers": 218,
@@ -45014,11 +45479,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 1457,
+  "papers": 1472,
   "searchIndexEntries": 728,
-  "structuredPapers": 1450,
-  "structuredQuestions": 20431
+  "structuredPapers": 1465,
+  "structuredQuestions": 20731
  },
  "updatedAt": "2026-12-14",
- "version": 138
+ "version": 139
 }
