@@ -1,5 +1,5 @@
 {
- "batch": "小红书24批合入（2026-12-13，Victoria明确同意）新增16套/299题（化学121、生物178；终查重剔除18题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1205套、结构化1198套/16561题，距25000差8439道。三镜像已同步。语文/地理零新增。",
+ "batch": "抖音18批合入（2026-12-13，Victoria明确同意）新增2套/29题（化学16、物理13；终查重剔除4题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1207套、结构化1200套/16590题，距25000差8410道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -37174,20 +37174,82 @@
    "title": "高三生物学（高三期末检测B卷）",
    "totalScore": 100,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2026届山东省济南市高三第一次模拟考试化学试题",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin18-chem",
+   "note": "抖音18批合入（双验闸门，终查重后入库16题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026届山东省济南市高三第一次模拟考试化学试题",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "山东",
+   "questionCount": 16,
+   "structure": {
+    "objective": 13,
+    "subjective": 3
+   },
+   "structuredFile": "mock-douyin18-chem.json",
+   "subject": "化学",
+   "title": "2026届山东省济南市高三第一次模拟考试化学试题",
+   "totalScore": 72,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2026年普通高等学校招生全国统一考试（第一次模拟考试）物理试题",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin18-phys",
+   "note": "抖音18批合入（双验闸门，终查重后入库13题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026年普通高等学校招生全国统一考试（第一次模拟考试）物理试题",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 13,
+   "structure": {
+    "objective": 8,
+    "subjective": 5
+   },
+   "structuredFile": "mock-douyin18-phys.json",
+   "subject": "物理",
+   "title": "2026年普通高等学校招生全国统一考试（第一次模拟考试）物理试题",
+   "totalScore": 92,
+   "year": 2026
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 236,
-   "structured": 3027
+   "papers": 237,
+   "structured": 3043
   },
   "数学": {
    "papers": 285,
    "structured": 3751
   },
   "物理": {
-   "papers": 240,
-   "structured": 2701
+   "papers": 241,
+   "structured": 2714
   },
   "生物": {
    "papers": 226,
@@ -37202,11 +37264,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 1205,
+  "papers": 1207,
   "searchIndexEntries": 728,
-  "structuredPapers": 1198,
-  "structuredQuestions": 16561
+  "structuredPapers": 1200,
+  "structuredQuestions": 16590
  },
  "updatedAt": "2026-12-13",
- "version": 115
+ "version": 116
 }

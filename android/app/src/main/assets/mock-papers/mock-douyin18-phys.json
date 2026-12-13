@@ -1,0 +1,415 @@
+{
+ "answerNote": "共15题全部转录，无跳过。逐题独立求解与参考答案页对照一致：选择题1D、2C、3C、4B、5B、6A、7D、8AD、9AC、10BCD；11题1.1、\\frac{b}{4\\pi^{2}}；12题b、5、变大、3.2、偏小；13题μ=\\frac{\\sqrt{3}}{3}、θ=60°、比荷\\frac{\\sqrt{3}g}{3E_0}；14题v=\\frac{\\sqrt{2}E}{B}、N(-(√2+1)d,0)、总时间(2√2+5√2π+5π)dB/(4E)；15题\\frac{\\sqrt{30}}{2}m/s、1m/s、0.2m。第6题D选项分母下部被试卷页脚裁切、字形残存，依据残存字形转录为ηv，特此明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin18-phys",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "由图读得\\varphi_a=-5\\text{kV}，\\varphi_b=\\varphi_c=-3\\text{kV}，\\varphi_d=-1\\text{kV}，故a点电势低于b点，A错误；电场线与等势面处处垂直，c点场强沿实线（电场线）切线方向，B错误；电子电势能E_p=-e\\varphi，c点为3\\text{keV}量级、d点为1\\text{keV}量级，c点电势能更大，C正确；尖端附近电荷面密度大、场强强，尖端放电引雷效果优于圆顶，D错误。",
+   "answer": "C",
+   "checkpointTags": [
+    "等势面与电场线的关系（处处垂直）",
+    "由等势面判断场强方向、电势高低与做功",
+    "电势与电势能的综合判断（正、负电荷分别讨论）",
+    "尖端放电与避雷针"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 240\" width=\"480\" height=\"240\"><rect width=\"480\" height=\"240\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><path d=\"M240 230 L215 300 L265 300 Z\" transform=\"translate(0,-70)\"/><path d=\"M240 160 C235 110 235 60 240 20\"/><path d=\"M225 165 C200 110 190 60 185 25\"/><path d=\"M255 165 C280 110 290 60 295 25\"/><path d=\"M210 175 C160 130 120 80 95 30\"/><path d=\"M270 175 C320 130 360 80 385 30\"/><path d=\"M90 110 Q240 10 390 110\" stroke-dasharray=\"6 5\"/><path d=\"M140 155 Q240 75 340 155\" stroke-dasharray=\"6 5\"/><path d=\"M175 180 Q240 125 305 180\" stroke-dasharray=\"6 5\"/><circle cx=\"112\" cy=\"88\" r=\"4\" fill=\"black\"/><circle cx=\"175\" cy=\"132\" r=\"4\" fill=\"black\"/><circle cx=\"292\" cy=\"112\" r=\"4\" fill=\"black\"/><circle cx=\"330\" cy=\"178\" r=\"4\" fill=\"black\"/><text x=\"128\" y=\"84\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"158\" y=\"128\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"308\" y=\"108\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">c</text><text x=\"330\" y=\"200\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">d</text><text x=\"55\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">-5kV</text><text x=\"95\" y=\"160\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">-3kV</text><text x=\"130\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">-1kV</text><text x=\"240\" y=\"215\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">避雷针</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 240\" width=\"480\" height=\"240\"><rect width=\"480\" height=\"240\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><path d=\"M240 230 L215 300 L265 300 Z\" transform=\"translate(0,-70)\"/><path d=\"M240 160 C235 110 235 60 240 20\"/><path d=\"M225 165 C200 110 190 60 185 25\"/><path d=\"M255 165 C280 110 290 60 295 25\"/><path d=\"M210 175 C160 130 120 80 95 30\"/><path d=\"M270 175 C320 130 360 80 385 30\"/><path d=\"M90 110 Q240 10 390 110\" stroke-dasharray=\"6 5\"/><path d=\"M140 155 Q240 75 340 155\" stroke-dasharray=\"6 5\"/><path d=\"M175 180 Q240 125 305 180\" stroke-dasharray=\"6 5\"/><circle cx=\"112\" cy=\"88\" r=\"4\" fill=\"black\"/><circle cx=\"175\" cy=\"132\" r=\"4\" fill=\"black\"/><circle cx=\"292\" cy=\"112\" r=\"4\" fill=\"black\"/><circle cx=\"330\" cy=\"178\" r=\"4\" fill=\"black\"/><text x=\"128\" y=\"84\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"158\" y=\"128\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"308\" y=\"108\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">c</text><text x=\"330\" y=\"200\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">d</text><text x=\"55\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">-5kV</text><text x=\"95\" y=\"160\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">-3kV</text><text x=\"130\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">-1kV</text><text x=\"240\" y=\"215\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">避雷针</text></g></svg>",
+   "id": "mock-douyin18-phys-2",
+   "no": "2",
+   "options": [
+    "A. a点的电势高于b点的电势",
+    "B. c点电场强度方向为虚线切线方向",
+    "C. 电子在c点的电势能大于其在d点的电势能",
+    "D. 若将避雷针设计为圆顶形状，其引雷效果会更优于尖端形状"
+   ],
+   "paperId": "mock-douyin18-phys",
+   "province": "全国",
+   "score": 4,
+   "source": "抖音18批物理卷试题第1页",
+   "stem": "避雷针是保障建筑物安全的重要防雷装置。某避雷针周围的电场分布情况如图所示，实线为电场线，虚线为等势面，三条虚线由外向内电势依次为-5kV、-3kV、-1kV，a点在-5kV等势面上，b、c两点在-3kV等势面上，d点在-1kV等势面上，a、b、c、d为电场中的四个点，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "等势面",
+    "电势能",
+    "尖端放电"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由图可写v_x=-v_0\\sin\\frac{\\pi t}{2t_0}，v_y=v_0\\cos\\frac{\\pi t}{2t_0}，合运动为周期T=4t_0的匀速圆周运动，周期保持不变，B正确；它不是沿一直线的简谐运动，A错误；速度大小恒为v_0但方向不断改变，速度（矢量）不保持不变，C错误；加速度大小恒定但方向指向圆心不断改变，D错误。",
+   "answer": "B",
+   "checkpointTags": [
+    "运动的合成与分解（等时性、独立性）",
+    "振动图像的分析与应用",
+    "匀速圆周运动的特点",
+    "曲线运动的速度方向与产生条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 270\" width=\"480\" height=\"270\"><rect width=\"480\" height=\"270\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><path d=\"M60 130 H210 M75 30 V230\"/><path d=\"M270 130 H440 M285 30 V230\"/><path d=\"M75 130 C95 190 115 190 135 130 C155 70 175 70 195 130\" /><path d=\"M285 70 C310 70 325 190 350 190 C375 190 390 70 415 70\" /><path d=\"M60 70 H200 M60 190 H200 M270 70 H430 M270 190 H430\" stroke-dasharray=\"5 5\"/><text x=\"90\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">vx</text><text x=\"300\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">vy</text><text x=\"215\" y=\"145\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"445\" y=\"145\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"45\" y=\"75\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">v₀</text><text x=\"40\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">-v0</text><text x=\"255\" y=\"75\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">v₀</text><text x=\"250\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">-v0</text><text x=\"180\" y=\"150\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">4t0</text><text x=\"400\" y=\"150\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">4t0</text><text x=\"135\" y=\"255\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(a)</text><text x=\"360\" y=\"255\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(b)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 270\" width=\"480\" height=\"270\"><rect width=\"480\" height=\"270\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><path d=\"M60 130 H210 M75 30 V230\"/><path d=\"M270 130 H440 M285 30 V230\"/><path d=\"M75 130 C95 190 115 190 135 130 C155 70 175 70 195 130\" /><path d=\"M285 70 C310 70 325 190 350 190 C375 190 390 70 415 70\" /><path d=\"M60 70 H200 M60 190 H200 M270 70 H430 M270 190 H430\" stroke-dasharray=\"5 5\"/><text x=\"90\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">vx</text><text x=\"300\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">vy</text><text x=\"215\" y=\"145\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"445\" y=\"145\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"45\" y=\"75\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">v₀</text><text x=\"40\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">-v0</text><text x=\"255\" y=\"75\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">v₀</text><text x=\"250\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">-v0</text><text x=\"180\" y=\"150\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">4t0</text><text x=\"400\" y=\"150\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">4t0</text><text x=\"135\" y=\"255\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(a)</text><text x=\"360\" y=\"255\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(b)</text></g></svg>",
+   "id": "mock-douyin18-phys-4",
+   "no": "4",
+   "options": [
+    "A. 质点做简谐运动",
+    "B. 质点的周期保持不变",
+    "C. 质点的速度保持不变",
+    "D. 质点的加速度保持不变"
+   ],
+   "paperId": "mock-douyin18-phys",
+   "province": "全国",
+   "score": 4,
+   "source": "抖音18批物理卷试题第2页",
+   "stem": "一质点在某平面内运动，其沿该平面内相互垂直的x轴、y轴的分速度—时间图像分别如图(a)、(b)所示。图(a)中v_x由0变负、最小值-v_0、再变正、最大值v_0，在4t_0时回到0；图(b)中v_y由最大值v_0减小、最小值-v_0、再回到最大值v_0，周期同为4t_0。关于质点的运动，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "分速度图像",
+    "运动合成",
+    "匀速圆周运动"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "手机滑落时有水平初速度3m/s，做平抛运动而非自由落体，A错误；竖直分速度v_y=\\sqrt{2gh}=\\sqrt{2\\times10\\times20}\\text{ m/s}=20\\text{ m/s}，落地时重力瞬时功率P=mgv_y=0.2\\times10\\times20\\text{ W}=40\\text{ W}，B正确；落地速度v=\\sqrt{3^2+20^2}\\text{ m/s}=\\sqrt{409}\\text{ m/s}\\approx20.2\\text{ m/s}，C错误；速度变化量\\Delta v=gt方向始终竖直向下，与竖直方向夹角恒为0，D错误。",
+   "answer": "B",
+   "checkpointTags": [
+    "平抛运动的特点与分解方法",
+    "平抛的速度规律与速度偏角、位移偏角",
+    "瞬时功率 P=Fvcosα",
+    "动量的变化量 Δp"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 220\" width=\"480\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><path d=\"M30 190 L150 190 Q190 60 260 55 Q330 60 370 190 L450 190\"/><line x1=\"20\" y1=\"200\" x2=\"460\" y2=\"200\"/><rect x=\"238\" y=\"38\" width=\"44\" height=\"16\" rx=\"4\" fill=\"white\"/><circle cx=\"250\" cy=\"56\" r=\"5\" fill=\"white\"/><circle cx=\"270\" cy=\"56\" r=\"5\" fill=\"white\"/><path d=\"M285 45 Q360 60 395 195\" stroke-dasharray=\"5 4\"/><rect x=\"300\" y=\"52\" width=\"10\" height=\"16\" fill=\"white\" transform=\"rotate(20 305 60)\"/><line x1=\"290\" y1=\"45\" x2=\"335\" y2=\"45\"/><path d=\"M328 40 l8 5 l-8 5\"/><text x=\"318\" y=\"36\" font-size=\"14\" fill=\"#222\" stroke=\"none\">v=3 m/s</text><line x1=\"430\" y1=\"55\" x2=\"430\" y2=\"200\" stroke-dasharray=\"4 4\"/><text x=\"405\" y=\"130\" font-size=\"14\" fill=\"#222\" stroke=\"none\">h=20 m</text><text x=\"240\" y=\"215\" font-size=\"14\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">圆弧轨道最高点手机滑落（平抛）</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 220\" width=\"480\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><path d=\"M30 190 L150 190 Q190 60 260 55 Q330 60 370 190 L450 190\"/><line x1=\"20\" y1=\"200\" x2=\"460\" y2=\"200\"/><rect x=\"238\" y=\"38\" width=\"44\" height=\"16\" rx=\"4\" fill=\"white\"/><circle cx=\"250\" cy=\"56\" r=\"5\" fill=\"white\"/><circle cx=\"270\" cy=\"56\" r=\"5\" fill=\"white\"/><path d=\"M285 45 Q360 60 395 195\" stroke-dasharray=\"5 4\"/><rect x=\"300\" y=\"52\" width=\"10\" height=\"16\" fill=\"white\" transform=\"rotate(20 305 60)\"/><line x1=\"290\" y1=\"45\" x2=\"335\" y2=\"45\"/><path d=\"M328 40 l8 5 l-8 5\"/><text x=\"318\" y=\"36\" font-size=\"14\" fill=\"#222\" stroke=\"none\">v=3 m/s</text><line x1=\"430\" y1=\"55\" x2=\"430\" y2=\"200\" stroke-dasharray=\"4 4\"/><text x=\"405\" y=\"130\" font-size=\"14\" fill=\"#222\" stroke=\"none\">h=20 m</text><text x=\"240\" y=\"215\" font-size=\"14\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">圆弧轨道最高点手机滑落（平抛）</text></g></svg>",
+   "id": "mock-douyin18-phys-5",
+   "no": "5",
+   "options": [
+    "A. 手机落地前做自由落体运动",
+    "B. 手机落地时重力的瞬时功率为40W",
+    "C. 手机落地时速度大小为23m/s",
+    "D. 从滑落到落地前，手机速度变化量的方向与竖直方向的夹角不断减小"
+   ],
+   "paperId": "mock-douyin18-phys",
+   "province": "全国",
+   "score": 4,
+   "source": "抖音18批物理卷试题第2页",
+   "stem": "如图，一名游客体验过山车项目，当过山车以3m/s的速度通过圆弧形轨道最高点时，游客手中的手机不慎滑落。此时手机距地面高度为20m，重力加速度为10m/s^2，手机质量为0.2kg，不计空气阻力，则",
+   "subject": "物理",
+   "tags": [
+    "平抛运动",
+    "瞬时功率",
+    "速度变化量"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设单位时间喷出离子质量为\\frac{\\Delta m}{\\Delta t}，由能量转化\\eta P=\\frac{1}{2}\\frac{\\Delta m}{\\Delta t}v²；由动量定理，推力F=\\frac{\\Delta m}{\\Delta t}v。联立消去\\frac{\\Delta m}{\\Delta t}得F=\\frac{2\\eta P}{v}，A正确。",
+   "answer": "A",
+   "checkpointTags": [
+    "动量定理的内容与应用流程",
+    "反冲现象与原理",
+    "火箭原理与速度计算",
+    "流体问题：连续介质的冲击力"
+   ],
+   "id": "mock-douyin18-phys-6",
+   "no": "6",
+   "options": [
+    "A. \\frac{2\\eta P}{v}",
+    "B. \\frac{\\eta P}{v}",
+    "C. \\frac{P}{2v}",
+    "D. \\frac{2P}{\\eta v}"
+   ],
+   "paperId": "mock-douyin18-phys",
+   "province": "全国",
+   "score": 4,
+   "source": "抖音18批物理卷试题第2页",
+   "stem": "我国空间站的姿态调整和轨道维持使用了一种先进的“电推进系统”，其工作原理可简述为：将正离子由静止开始经强电场加速后喷出，从而对航天器产生推力。已知推进器消耗的电功率为P，将电能转化为离子动能的效率为\\eta，离子喷出的速度大小为v，忽略航天器质量变化，则推进器产生的平均推力大小F为",
+   "subject": "物理",
+   "tags": [
+    "电推进",
+    "动量定理",
+    "功率与动能"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "匀加速阶段拉力F-mg=ma，t_1末速度v_1=at_1，额定功率P=Fv_1=(mg+ma)at_1，A错误；匀速时F=mg，最大速度v_m=\\frac{P}{mg}=\\frac{(g+a)at_1}{g}（应为t_1而非t_2），B错误；t_1内位移x=\\frac{1}{2}at_1^2，机械能增量等于拉力做功Fx=\\frac{1}{2}(mg+ma)at_1^2，C错误；t_2内以额定功率工作，机械能增量\\Delta E=Pt_2=(mg+ma)at_1t_2，D正确。",
+   "answer": "D",
+   "checkpointTags": [
+    "机车启动问题（恒定功率与恒定加速度两种方式）",
+    "功率与平均功率",
+    "功与能的对应关系汇总（一一对应）",
+    "功能关系的综合应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 220\" width=\"480\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><line x1=\"90\" y1=\"200\" x2=\"90\" y2=\"40\"/><line x1=\"90\" y1=\"40\" x2=\"360\" y2=\"40\"/><line x1=\"90\" y1=\"90\" x2=\"170\" y2=\"40\"/><rect x=\"70\" y=\"190\" width=\"40\" height=\"12\" fill=\"white\"/><line x1=\"330\" y1=\"40\" x2=\"330\" y2=\"120\"/><rect x=\"300\" y=\"120\" width=\"60\" height=\"44\" fill=\"white\"/><text x=\"330\" y=\"147\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">m</text><line x1=\"385\" y1=\"160\" x2=\"385\" y2=\"95\"/><path d=\"M378 105 l7 -12 l7 12\"/><text x=\"395\" y=\"125\" font-size=\"14\" fill=\"#222\" stroke=\"none\">a 竖直向上</text><line x1=\"20\" y1=\"202\" x2=\"460\" y2=\"202\"/><text x=\"240\" y=\"218\" font-size=\"14\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">起重机匀加速提升重物（额定功率 P）</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 220\" width=\"480\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><line x1=\"90\" y1=\"200\" x2=\"90\" y2=\"40\"/><line x1=\"90\" y1=\"40\" x2=\"360\" y2=\"40\"/><line x1=\"90\" y1=\"90\" x2=\"170\" y2=\"40\"/><rect x=\"70\" y=\"190\" width=\"40\" height=\"12\" fill=\"white\"/><line x1=\"330\" y1=\"40\" x2=\"330\" y2=\"120\"/><rect x=\"300\" y=\"120\" width=\"60\" height=\"44\" fill=\"white\"/><text x=\"330\" y=\"147\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">m</text><line x1=\"385\" y1=\"160\" x2=\"385\" y2=\"95\"/><path d=\"M378 105 l7 -12 l7 12\"/><text x=\"395\" y=\"125\" font-size=\"14\" fill=\"#222\" stroke=\"none\">a 竖直向上</text><line x1=\"20\" y1=\"202\" x2=\"460\" y2=\"202\"/><text x=\"240\" y=\"218\" font-size=\"14\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">起重机匀加速提升重物（额定功率 P）</text></g></svg>",
+   "id": "mock-douyin18-phys-7",
+   "no": "7",
+   "options": [
+    "A. 起重机的额定功率为ma^2t_1",
+    "B. 重物的最大速度大小为\\frac{(g+a)at_2}{g}",
+    "C. t_1时间内，重物机械能的增量为(mg+ma)at_1^2",
+    "D. t_2时间内，重物机械能的增量为(mg+ma)at_1t_2"
+   ],
+   "paperId": "mock-douyin18-phys",
+   "province": "全国",
+   "score": 4,
+   "source": "抖音18批物理卷试题第3页",
+   "stem": "我国某新型起重机性能优异，可满足大型工程的吊装需求。如图，现将质量为m的重物由静止开始以加速度a竖直向上匀加速提升，经过时间t_1起重机达到额定功率P，此后以额定功率提升重物，又经过时间t_2重物开始匀速上升。已知重力加速度为g，不计空气阻力，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "起重机功率",
+    "机车启动模型",
+    "机械能增量"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "遏止电压满足eU_c=E_{km}=h\\nu-W_0。Q的|U_c|最大，故\\nu_Q最大、波长最短，Q波长小于R，A正确；P与R遏止电压相同，最大初动能相等且小于Q，B错误；滑片左移使A、K间电压减小（或趋于饱和区变化），光电流不一定增大，达到饱和后不变，C错误；频率越大折射率越大、临界角越小，\\nu_Q>\\nu_P，故Q先发生全反射，进入空气的是P，D正确。",
+   "answer": "AD",
+   "checkpointTags": [
+    "光电效应现象与实验规律",
+    "爱因斯坦光电效应方程",
+    "光电管与光电流：饱和电流与遏止电压",
+    "全反射现象与条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 250\" width=\"480\" height=\"250\"><rect width=\"480\" height=\"250\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><rect x=\"30\" y=\"55\" width=\"110\" height=\"70\"/><path d=\"M50 65 V115 M120 65 V115\"/><path d=\"M60 20 L115 70\"/><text x=\"50\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"125\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">K</text><text x=\"35\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">光束</text><text x=\"105\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">窗口</text><path d=\"M50 125 V200 H150 M120 125 H165 V200 H95\"/><circle cx=\"165\" cy=\"150\" r=\"14\"/><text x=\"165\" y=\"155\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">μA</text><path d=\"M185 190 H320 M200 55 V190\"/><path d=\"M200 165 C230 160 245 80 315 65\"/><path d=\"M185 190 C225 130 260 105 315 100\"/><path d=\"M215 190 C250 150 285 135 315 132\"/><text x=\"205\" y=\"50\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">I</text><text x=\"330\" y=\"205\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">U</text><text x=\"325\" y=\"65\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><text x=\"325\" y=\"102\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Q</text><text x=\"325\" y=\"135\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R</text><text x=\"200\" y=\"210\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><path d=\"M345 110 H475 M420 70 V150\" stroke-dasharray=\"4 4\"/><path d=\"M365 200 L420 110 L465 75 M420 110 L465 165\"/><text x=\"365\" y=\"100\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">空气</text><text x=\"365\" y=\"135\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">水</text><text x=\"455\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">单色光</text><text x=\"390\" y=\"175\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P Q</text><text x=\"450\" y=\"150\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P Q</text><text x=\"85\" y=\"235\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(a)</text><text x=\"255\" y=\"235\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(b)</text><text x=\"410\" y=\"235\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(c)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 250\" width=\"480\" height=\"250\"><rect width=\"480\" height=\"250\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><rect x=\"30\" y=\"55\" width=\"110\" height=\"70\"/><path d=\"M50 65 V115 M120 65 V115\"/><path d=\"M60 20 L115 70\"/><text x=\"50\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"125\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">K</text><text x=\"35\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">光束</text><text x=\"105\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">窗口</text><path d=\"M50 125 V200 H150 M120 125 H165 V200 H95\"/><circle cx=\"165\" cy=\"150\" r=\"14\"/><text x=\"165\" y=\"155\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">μA</text><path d=\"M185 190 H320 M200 55 V190\"/><path d=\"M200 165 C230 160 245 80 315 65\"/><path d=\"M185 190 C225 130 260 105 315 100\"/><path d=\"M215 190 C250 150 285 135 315 132\"/><text x=\"205\" y=\"50\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">I</text><text x=\"330\" y=\"205\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">U</text><text x=\"325\" y=\"65\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><text x=\"325\" y=\"102\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Q</text><text x=\"325\" y=\"135\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R</text><text x=\"200\" y=\"210\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><path d=\"M345 110 H475 M420 70 V150\" stroke-dasharray=\"4 4\"/><path d=\"M365 200 L420 110 L465 75 M420 110 L465 165\"/><text x=\"365\" y=\"100\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">空气</text><text x=\"365\" y=\"135\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">水</text><text x=\"455\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">单色光</text><text x=\"390\" y=\"175\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P Q</text><text x=\"450\" y=\"150\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P Q</text><text x=\"85\" y=\"235\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(a)</text><text x=\"255\" y=\"235\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(b)</text><text x=\"410\" y=\"235\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(c)</text></g></svg>",
+   "id": "mock-douyin18-phys-8",
+   "no": "8",
+   "options": [
+    "A. Q的波长小于R的波长",
+    "B. P产生的光电子最大初动能最大",
+    "C. 滑片向左滑电流表示数一定增大",
+    "D. 图(c)中进入空气的单色光是P"
+   ],
+   "paperId": "mock-douyin18-phys",
+   "province": "全国",
+   "score": 6,
+   "source": "抖音18批物理卷试题第3页",
+   "stem": "如图(a)所示，三束由氢原子发出的可见光P、Q、R分别由真空玻璃管的窗口射向阴极K，阳极为A，电流表测光电流、电压表测A、K间电压。调节滑动变阻器滑片，记录电流表与电压表示数，两者关系如图(b)所示：图(b)中Q的遏止电压绝对值最大，P、R的遏止电压相同且较小，饱和光电流P最大、Q次之、R最小。P、Q两束光从水中以相同入射角射向空气的光路图如图(c)所示，一束折射进入空气、两束在水面反射，则",
+   "subject": "物理",
+   "tags": [
+    "光电效应",
+    "遏止电压",
+    "全反射"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "进入大气层时空气阻力与反推力做负功，机械能不断减小，A正确；圆轨道速度v=\\sqrt{\\frac{GM}{r}}随半径增大而减小，预定轨道速度小于第一宇宙速度7.9km/s，B错误；着陆前向下运动而减速，加速度向上，处于超重状态，C正确；同一点加速度a=\\frac{GM}{r^2}只由位置决定，两轨道在近地点加速度相等，D错误。",
+   "answer": "AC",
+   "checkpointTags": [
+    "第一宇宙速度的推导与双重意义",
+    "人造卫星的轨道与运行参量",
+    "卫星的变轨问题（点火加速离心、减速向心）",
+    "超重与失重"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 290\" width=\"480\" height=\"290\"><rect width=\"480\" height=\"290\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><circle cx=\"220\" cy=\"140\" r=\"28\"/><circle cx=\"220\" cy=\"140\" r=\"55\" stroke-dasharray=\"5 5\"/><ellipse cx=\"250\" cy=\"140\" rx=\"150\" ry=\"115\"/><path d=\"M400 190 l12 4 l-10 8\"/><text x=\"220\" y=\"145\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">地球</text><text x=\"220\" y=\"75\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">停泊轨道</text><text x=\"425\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">转移轨道</text><text x=\"250\" y=\"275\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">预定圆轨道</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 290\" width=\"480\" height=\"290\"><rect width=\"480\" height=\"290\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><circle cx=\"220\" cy=\"140\" r=\"28\"/><circle cx=\"220\" cy=\"140\" r=\"55\" stroke-dasharray=\"5 5\"/><ellipse cx=\"250\" cy=\"140\" rx=\"150\" ry=\"115\"/><path d=\"M400 190 l12 4 l-10 8\"/><text x=\"220\" y=\"145\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">地球</text><text x=\"220\" y=\"75\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">停泊轨道</text><text x=\"425\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">转移轨道</text><text x=\"250\" y=\"275\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">预定圆轨道</text></g></svg>",
+   "id": "mock-douyin18-phys-9",
+   "no": "9",
+   "options": [
+    "A. 一子级箭体进入大气层的过程机械能不断减小",
+    "B. 卫星进入预定圆轨道的运行速度大于第一宇宙速度",
+    "C. 一子级箭体着陆前再次点火减速，此过程箭体处于超重状态",
+    "D. 卫星在转移轨道经近地点的加速度小于在停泊轨道运行经过该点的加速度"
+   ],
+   "paperId": "mock-douyin18-phys",
+   "province": "全国",
+   "score": 6,
+   "source": "抖音18批物理卷试题第3页",
+   "stem": "如图，火箭在发射过程中，一子级箭体与二子级箭体在大气层外分离后，二子级箭体继续将卫星经停泊轨道、转移轨道送入预定圆轨道，一子级箭体调姿使发动机喷口朝向飞行方向，通过多次反推发动机点火，进入大气层并最终实现一子级箭体垂直着陆回收。图中停泊轨道为近地小圆轨道，转移轨道为椭圆，预定圆轨道半径更大。忽略地球自转影响，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "卫星轨道",
+    "第一宇宙速度",
+    "超重"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "图(a)末态电容器电压等于导体棒切割电动势BLv，释放电能\\Delta E′=\\frac{1}{2}CE^2-\\frac{1}{2}C(BLv)^2，B正确；弹射距离与放电全过程有关，不能由动量关系推出A式且其并非最小值，A错误。图(b)电荷量q=\\frac{\\Delta\\Phi}{R+r}=\\frac{BLs}{R+r}，C正确；对b用动量定理（取初速度方向为正）-BLq-F_ft=0-mv_0，代入q得t=\\frac{mv_0(R+r)-B^2L^2s}{F_f(R+r)}，D正确。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "含电容器的单杆模型",
+    "感应电荷量",
+    "安培力的冲量与动量观点",
+    "电磁感应中的能量转化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 230\" width=\"480\" height=\"230\"><rect width=\"480\" height=\"230\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><path d=\"M40 60 H120 M40 160 H200 M40 60 V160\"/><path d=\"M30 95 H50 M30 115 H50\"/><text x=\"25\" y=\"110\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><circle cx=\"105\" cy=\"60\" r=\"4\" fill=\"black\"/><circle cx=\"140\" cy=\"60\" r=\"4\" fill=\"black\"/><path d=\"M125 110 L140 68 M125 110 V140 M105 140 H145 M105 150 H145\"/><text x=\"105\" y=\"45\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1</text><text x=\"140\" y=\"45\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2</text><text x=\"112\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><text x=\"90\" y=\"150\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><path d=\"M140 60 H230 M145 160 H230 M185 50 V170\"/><text x=\"185\" y=\"190\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"140\" y=\"215\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(a)</text><text x=\"160\" y=\"95\" fill=\"black\" stroke=\"none\">× ×</text><text x=\"160\" y=\"135\" fill=\"black\" stroke=\"none\">× ×</text><rect x=\"290\" y=\"85\" width=\"22\" height=\"55\"/><path d=\"M312 60 H450 M312 160 H450 M335 50 V170 M335 110 H385\"/><text x=\"335\" y=\"190\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"395\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">v₀</text><text x=\"380\" y=\"215\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(b)</text><text x=\"355\" y=\"90\" fill=\"black\" stroke=\"none\">× × ×</text><text x=\"355\" y=\"140\" fill=\"black\" stroke=\"none\">× × ×</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 230\" width=\"480\" height=\"230\"><rect width=\"480\" height=\"230\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><path d=\"M40 60 H120 M40 160 H200 M40 60 V160\"/><path d=\"M30 95 H50 M30 115 H50\"/><text x=\"25\" y=\"110\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><circle cx=\"105\" cy=\"60\" r=\"4\" fill=\"black\"/><circle cx=\"140\" cy=\"60\" r=\"4\" fill=\"black\"/><path d=\"M125 110 L140 68 M125 110 V140 M105 140 H145 M105 150 H145\"/><text x=\"105\" y=\"45\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1</text><text x=\"140\" y=\"45\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2</text><text x=\"112\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><text x=\"90\" y=\"150\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><path d=\"M140 60 H230 M145 160 H230 M185 50 V170\"/><text x=\"185\" y=\"190\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"140\" y=\"215\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(a)</text><text x=\"160\" y=\"95\" fill=\"black\" stroke=\"none\">× ×</text><text x=\"160\" y=\"135\" fill=\"black\" stroke=\"none\">× ×</text><rect x=\"290\" y=\"85\" width=\"22\" height=\"55\"/><path d=\"M312 60 H450 M312 160 H450 M335 50 V170 M335 110 H385\"/><text x=\"335\" y=\"190\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"395\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">v₀</text><text x=\"380\" y=\"215\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(b)</text><text x=\"355\" y=\"90\" fill=\"black\" stroke=\"none\">× × ×</text><text x=\"355\" y=\"140\" fill=\"black\" stroke=\"none\">× × ×</text></g></svg>",
+   "id": "mock-douyin18-phys-10",
+   "no": "10",
+   "options": [
+    "A. 图(a)中，导体棒a的弹射距离最小值等于\\frac{mvr}{B^2L^2}",
+    "B. 图(a)中，弹射导体棒a的过程中，电容器释放的电能为\\frac{1}{2}CE^2-\\frac{1}{2}CB^2L^2v²",
+    "C. 图(b)中，通过导体棒b的电荷量为\\frac{BLs}{R+r}",
+    "D. 图(b)中，导体棒b运动的时间为\\frac{mv_0(R+r)-B^2L^2s}{F_f(R+r)}"
+   ],
+   "paperId": "mock-douyin18-phys",
+   "province": "全国",
+   "score": 6,
+   "source": "抖音18批物理卷试题第4页",
+   "stem": "2025年12月福建舰弹射超近画面播出：2秒起飞，“0帧”急停，展示了中国航空母舰技术的世界领先水平。如图(a)、(b)所示的简易装置，可分别模拟电磁弹射和急停。两条足够长的水平平行导轨间距为L，其所在空间存在垂直纸面向内、磁感应强度大小为B的匀强磁场，导体棒a、b质量均为m，接入电阻均为r。图(a)中，导轨光滑，电源电动势为E，电容器电容为C，导体棒a与导轨垂直且静置于导轨上，电容器充满后，开关S由1拨至2，最终导体棒a以速度v匀速运动并弹射出去；图(b)中，导轨左端接有阻值为R的电阻，导体棒b垂直于导轨以初速度v_0沿导轨滑行距离s后停在导轨上，导体棒b与导轨间的摩擦力恒为F_f。已知电容器储存的电能E′=\\frac{1}{2}CU^2，U为电容器两极板间电压，不计空气阻力，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "含电容单杆",
+    "感应电荷量",
+    "动量定理"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)标准物块周期T_0=\\frac{60}{50}\\text{ s}=1.2\\text{ s}，待测物块周期T_x=\\frac{90}{50}\\text{ s}=1.8\\text{ s}。同一弹簧k相同，由T=2\\pi\\sqrt{\\frac{m}{k}}得\\frac{m_x}{m_0}=(\\frac{T_x}{T_0})^2=(\\frac{1.8}{1.2})^2=2.25，m_x=2.25\\times0.5\\text{ kg}=1.125\\text{ kg}\\approx1.1\\text{ kg}。(2)T^2=\\frac{4\\pi^2m_x}{k}，T^2-\\frac{1}{k}图线斜率b=4\\pi^2m_x，故m_x=\\frac{b}{4\\pi^2}。(3)如更换劲度系数适中的弹簧使周期适中、多次测量取平均值、增加全振动次数等。",
+   "answer": "(1)1.1；(2)\\frac{b}{4\\pi^2}；(3)更换劲度系数适中的弹簧使周期适中便于计时（或多次测量取平均值、增加全振动次数、保证弹簧形变在弹性限度内等，合理即可）",
+   "checkpointTags": [
+    "弹簧振子模型",
+    "周期与频率",
+    "数据处理：公式法与图像法",
+    "误差分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 250\" width=\"480\" height=\"250\"><rect width=\"480\" height=\"250\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><path d=\"M90 210 H430 M120 230 V30\"/><path d=\"M120 210 L380 50\"/><text x=\"105\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">T²</text><text x=\"435\" y=\"225\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1/k</text><text x=\"105\" y=\"230\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 250\" width=\"480\" height=\"250\"><rect width=\"480\" height=\"250\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><path d=\"M90 210 H430 M120 230 V30\"/><path d=\"M120 210 L380 50\"/><text x=\"105\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">T²</text><text x=\"435\" y=\"225\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1/k</text><text x=\"105\" y=\"230\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text></g></svg>",
+   "id": "mock-douyin18-phys-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-douyin18-phys",
+   "province": "全国",
+   "score": 6,
+   "source": "抖音18批物理卷试题第4页",
+   "stem": "(6分)在空间站的失重环境中，无法通过重力直接测量物体质量，甲、乙两个实验小组利用弹簧振子的简谐运动装置设计了质量测量方案，弹簧振子做简谐运动的周期公式为T=2\\pi\\sqrt{\\frac{m}{k}}，其中T为振动周期，m为振子的质量，k为弹簧的劲度系数。(1)甲实验小组同学首先用m_0=0.5kg的标准物块作为弹簧振子，测出振子完成n_1=50次全振动的总时间t_1=60s；然后取下标准物块，用未知质量的待测物块m_x固定在同一根弹簧上重复实验，测出完成n_2=50次全振动的总时间t_2=90s。则待测物块质量m_x=____kg（结果保留两位有效数字）。(2)乙组实验小组将待测物块作为弹簧振子，更换不同的劲度系数的弹簧多次实验，得到对应的弹簧振子的周期T，并作出T^2-\\frac{1}{k}图像如图所示（图线为过原点的倾斜直线），若已知图线的斜率为b，则待测物块质量的表达式m_x=____。（结果用字母b、\\pi表示）(3)为减小实验误差，请再提出一条合理的改进措施：____。",
+   "subject": "物理",
+   "tags": [
+    "弹簧振子测质量",
+    "周期公式",
+    "图像斜率"
+   ],
+   "type": "实验",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)按图(b)：R_x与电阻箱分别接开关a、b端，开关公共端经定值电阻R回电源，电压表并联在R两端，连线见答案。(2)①定标时用电阻箱代替传感器，开关接b端；30Ω对应图(a)中5℃，故标记为5℃。②减小电阻箱阻值，串联总电阻减小，R两端电压U=\\frac{ER}{R+R_{箱}}不断变大，对应温度升高。(3)10℃时R_x=15Ω，U=\\frac{8\\times10}{15+10}\\text{ V}=3.2\\text{ V}，温度低于10℃时R_x更大、U更小，故示数降低到3.2V报警。(4)电动势变小使同一温度下U偏小，按原刻度读得的温度偏低，即测量结果偏小。",
+   "answer": "(1)实物连线：传感器R_x一端接开关a端、另一端接电源负极，电阻箱一端接开关b端、另一端接电源负极，开关公共端接定值电阻R与电压表一端，R与电压表另一端接电源正极（电压表并联在R两端）；(2)①b，5；②变大；(3)3.2；(4)偏小",
+   "checkpointTags": [
+    "温度传感器的应用",
+    "热敏电阻与金属热电阻",
+    "串联分压公式及应用",
+    "传感器的综合应用分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 255\" width=\"480\" height=\"255\"><rect width=\"480\" height=\"255\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><path d=\"M70 200 H240 M80 210 V30\"/><path d=\"M80 45 C95 110 130 150 165 172 C195 188 220 192 235 193\"/><text x=\"95\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Rx/Ω</text><text x=\"250\" y=\"215\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t/℃</text><text x=\"55\" y=\"50\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">80</text><text x=\"55\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">50</text><text x=\"55\" y=\"160\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">20</text><text x=\"80\" y=\"225\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">0</text><text x=\"130\" y=\"225\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">5</text><text x=\"180\" y=\"225\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">10</text><text x=\"225\" y=\"225\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">15</text><circle cx=\"130\" cy=\"145\" r=\"4\" fill=\"black\"/><circle cx=\"180\" cy=\"168\" r=\"4\" fill=\"black\"/><text x=\"150\" y=\"240\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(a) Rx=30Ω(5℃),15Ω(10℃)</text><path d=\"M300 60 H360 M300 110 H360 M300 60 V180 H440 M360 85 L405 95 M405 95 V180\"/><rect x=\"295\" y=\"50\" width=\"45\" height=\"18\"/><rect x=\"295\" y=\"100\" width=\"45\" height=\"18\"/><rect x=\"425\" y=\"105\" width=\"20\" height=\"45\"/><text x=\"317\" y=\"45\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Rx</text><text x=\"370\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"370\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"410\" y=\"85\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><text x=\"435\" y=\"100\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R</text><text x=\"460\" y=\"130\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">V</text><text x=\"370\" y=\"240\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(b)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 255\" width=\"480\" height=\"255\"><rect width=\"480\" height=\"255\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><path d=\"M70 200 H240 M80 210 V30\"/><path d=\"M80 45 C95 110 130 150 165 172 C195 188 220 192 235 193\"/><text x=\"95\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Rx/Ω</text><text x=\"250\" y=\"215\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t/℃</text><text x=\"55\" y=\"50\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">80</text><text x=\"55\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">50</text><text x=\"55\" y=\"160\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">20</text><text x=\"80\" y=\"225\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">0</text><text x=\"130\" y=\"225\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">5</text><text x=\"180\" y=\"225\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">10</text><text x=\"225\" y=\"225\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">15</text><circle cx=\"130\" cy=\"145\" r=\"4\" fill=\"black\"/><circle cx=\"180\" cy=\"168\" r=\"4\" fill=\"black\"/><text x=\"150\" y=\"240\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(a) Rx=30Ω(5℃),15Ω(10℃)</text><path d=\"M300 60 H360 M300 110 H360 M300 60 V180 H440 M360 85 L405 95 M405 95 V180\"/><rect x=\"295\" y=\"50\" width=\"45\" height=\"18\"/><rect x=\"295\" y=\"100\" width=\"45\" height=\"18\"/><rect x=\"425\" y=\"105\" width=\"20\" height=\"45\"/><text x=\"317\" y=\"45\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Rx</text><text x=\"370\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"370\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"410\" y=\"85\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><text x=\"435\" y=\"100\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R</text><text x=\"460\" y=\"130\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">V</text><text x=\"370\" y=\"240\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(b)</text></g></svg>",
+   "id": "mock-douyin18-phys-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-douyin18-phys",
+   "province": "全国",
+   "score": 8,
+   "source": "抖音18批物理卷试题第5页",
+   "stem": "(8分)北方地区冬季温度较低，小明想为自家蔬菜大棚设计一个低温报警装置，该报警装置可用于观测棚内温度(0~15℃)，同时当温度低于10℃时装置会自动报警。所用温度传感器的电阻R_x随温度的变化规律如图(a)所示，R_x随温度升高而减小，读图可得5℃时R_x=30Ω、10℃时R_x=15Ω（0℃时约80Ω）；实验电路如图(b)所示，电源、定值电阻R与传感器R_x（或电阻箱）串联，电压表并联在R两端，单刀双掷开关S可接a端（传感器）或b端（电阻箱）。实验室提供的器材有：A.直流电源（电动势为8V，内阻不计）；B.电压表（量程为6V，内阻非常大）；C.温度传感器R_x；D.电阻箱（最大阻值为999.9Ω）；E.定值电阻R（阻值为10Ω）；F.单刀双掷开关一个，导线若干；G.报警器（电阻非常大）。(1)请根据图(b)所示的电路图，在图(c)中完成实物连线。(2)按下列步骤进行调试：①电路接通前，先将电阻箱调为30Ω，然后开关向____（填“a”或“b”）端闭合，将电压表此时指针对应的刻度线标记为温度____℃；②逐步减小电阻箱的阻值，电压表的示数不断____（填“变大”或“变小”），按照图(a)中数据将电压表上“电压”刻度线标为对应的“温度”；③将开关向另一端闭合，温度计即可正常使用。(3)电压表示数降低到____V，报警器报警。(4)使用一段时间后，由于电源的电动势略微变小，温度的测量结果____（填“偏大”“偏小”或“不变”）。",
+   "subject": "物理",
+   "tags": [
+    "温度传感器",
+    "串联分压",
+    "定标"
+   ],
+   "type": "实验",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)E大到一定程度后a恒为\\frac{\\sqrt{3}}{3}g。此时电场力竖直分量大于重力，杆对环的弹力向下，F_N=Eq\\sin\\theta-mg，摩擦力F_f=\\mu F_N。水平方向由牛顿第二定律Eq\\cos\\theta-F_f=ma，联立得a=\\frac{Eq}{m}(\\cos\\theta-\\mu\\sin\\theta)+\\mu g。a与E无关（恒定），故\\cos\\theta-\\mu\\sin\\theta=0且\\mu g=\\frac{\\sqrt{3}}{3}g，解得\\mu=\\frac{\\sqrt{3}}{3}，\\tan\\theta=\\frac{1}{\\mu}=\\sqrt{3}，\\theta=60°。(2)E=E_0时圆环恰好处于平衡（临界滑动）状态，此时弹力向上F_N′=mg-E_0q\\sin\\theta，最大静摩擦力F_{fm}=\\mu F_N′，水平方向F_{fm}=E_0q\\cos\\theta。代入\\mu=\\frac{\\sqrt{3}}{3}、\\theta=60°联立解得\\frac{q}{m}=\\frac{\\sqrt{3}g}{3E_0}。",
+   "answer": "(1)\\mu=\\frac{\\sqrt{3}}{3}，\\theta=60°；(2)比荷\\frac{q}{m}=\\frac{\\sqrt{3}g}{3E_0}",
+   "checkpointTags": [
+    "滑动摩擦力与公式 f=μN",
+    "牛顿第二定律的内容与表达式 F=ma",
+    "受力分析的步骤（一重、二弹、三摩擦、四其他）",
+    "电场力与场强的综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 250\" width=\"480\" height=\"250\"><rect width=\"480\" height=\"250\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><path d=\"M40 160 H220\"/><circle cx=\"130\" cy=\"160\" r=\"10\"/><path d=\"M60 200 L150 60 M110 200 L200 60 M160 200 L250 60\"/><text x=\"160\" y=\"55\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><text x=\"85\" y=\"145\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">θ</text><text x=\"130\" y=\"235\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(a)</text><path d=\"M300 180 H460 M320 200 V40\"/><path d=\"M345 180 L395 80 H455\"/><path d=\"M395 80 V180\" stroke-dasharray=\"5 5\"/><text x=\"310\" y=\"35\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"465\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><text x=\"345\" y=\"200\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E₀</text><text x=\"275\" y=\"85\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">√3g/3</text><text x=\"390\" y=\"235\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(b)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 250\" width=\"480\" height=\"250\"><rect width=\"480\" height=\"250\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><path d=\"M40 160 H220\"/><circle cx=\"130\" cy=\"160\" r=\"10\"/><path d=\"M60 200 L150 60 M110 200 L200 60 M160 200 L250 60\"/><text x=\"160\" y=\"55\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><text x=\"85\" y=\"145\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">θ</text><text x=\"130\" y=\"235\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(a)</text><path d=\"M300 180 H460 M320 200 V40\"/><path d=\"M345 180 L395 80 H455\"/><path d=\"M395 80 V180\" stroke-dasharray=\"5 5\"/><text x=\"310\" y=\"35\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"465\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><text x=\"345\" y=\"200\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E₀</text><text x=\"275\" y=\"85\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">√3g/3</text><text x=\"390\" y=\"235\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图(b)</text></g></svg>",
+   "id": "mock-douyin18-phys-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin18-phys",
+   "province": "全国",
+   "score": 10,
+   "source": "抖音18批物理卷试题第6页",
+   "stem": "(10分)如图(a)所示，一带正电的圆环套在粗糙绝缘水平杆上，处于静止状态，在整个空间加平行于竖直平面与水平方向成\\theta角的匀强电场（电场方向斜向上），且电场强度从零逐渐增大，圆环的加速度大小随电场强度的变化如图(b)所示：E<E_0时a=0，E=E_0时圆环恰好开始滑动，其后a随E增大而增大，最终a恒为\\frac{\\sqrt{3}}{3}g。不计空气阻力，重力加速度为g，E_0为已知量，取最大静摩擦力等于滑动摩擦力。求：(1)圆环与水平杆间的动摩擦因数\\mu及\\theta；(2)圆环的比荷。",
+   "subject": "物理",
+   "tags": [
+    "电场力平衡",
+    "摩擦力",
+    "a-E图像"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)第四象限内电子沿直线运动，所受洛伦兹力与电场力平衡。电场力沿y轴负方向，由左手定则判断速度方向沿x轴负方向。qvB=\\sqrt{2}Eq，解得v=\\frac{\\sqrt{2}E}{B}。(2)第三象限无电场，电子做匀速圆周运动Bqv=\\frac{mv²}{r}，结合比荷\\frac{q}{m}=\\frac{(\\sqrt{2}-1)E}{B^2d}解得r=(\\sqrt{2}+2)d。M点为(0,-d)，设转过的圆心角为\\theta，由几何关系r\\cos\\theta=r-d，解得\\theta=\\frac{\\pi}{4}，N点横坐标x_N=-r\\sin\\theta=-(\\sqrt{2}+1)d，故N点坐标为(-(\\sqrt{2}+1)d,0)，经过N点时速度方向与x轴负方向夹角成\\frac{\\pi}{4}射向第二象限。(3)进入第二象限后Bqv\\cos\\theta=Eq，运动可分解为沿x轴负方向、大小为v\\cos\\theta的匀速直线运动，和速度大小为v\\sin\\theta、开始时沿y轴正方向的圆周运动，Bqv\\sin\\theta=m\\frac{(v\\sin\\theta)^2}{r′}，解得r′=(\\sqrt{2}+1)d，周期T=\\frac{2\\pi r′}{v\\sin\\theta}，经t_3=\\frac{1}{2}T=\\frac{(\\sqrt{2}+1)\\pi dB}{E}第二次经过x轴。第四象限A到M时间t_1=\\frac{d}{v}=\\frac{\\sqrt{2}dB}{2E}；第三象限圆心角\\frac{\\pi}{4}，t_2=\\frac{\\theta}{2\\pi}\\cdot\\frac{2\\pi r}{v}=\\frac{(\\sqrt{2}+1)\\pi dB}{4E}。总时间t=t_1+t_2+t_3=\\frac{(2\\sqrt{2}+5\\sqrt{2}\\pi+5\\pi)dB}{4E}。",
+   "answer": "(1)v=\\frac{\\sqrt{2}E}{B}，方向沿x轴负方向；(2)N点坐标(-(\\sqrt{2}+1)d,0)，速度方向与x轴负方向成\\frac{\\pi}{4}角射向第二象限；(3)t=\\frac{(2\\sqrt{2}+5\\sqrt{2}\\pi+5\\pi)dB}{4E}",
+   "checkpointTags": [
+    "带电粒子在复合场中的直线与圆周运动",
+    "速度选择器",
+    "匀速圆周运动的半径与周期",
+    "洛伦兹力的大小"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 260\" width=\"480\" height=\"260\"><rect width=\"480\" height=\"260\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><path d=\"M40 140 H450 M240 240 V30\"/><text x=\"455\" y=\"145\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">x</text><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><text x=\"225\" y=\"160\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"90\" y=\"80\" fill=\"black\" stroke=\"none\">× ×</text><text x=\"290\" y=\"80\" fill=\"black\" stroke=\"none\">× ×</text><text x=\"90\" y=\"200\" fill=\"black\" stroke=\"none\">× ×</text><text x=\"290\" y=\"200\" fill=\"black\" stroke=\"none\">× ×</text><path d=\"M110 130 V50 M180 130 V50 M300 130 V50 M370 130 V50 M300 230 V160 M370 230 V160\"/><text x=\"95\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><text x=\"395\" y=\"175\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">√2E</text><circle cx=\"335\" cy=\"185\" r=\"4\" fill=\"black\"/><text x=\"350\" y=\"205\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A(d,-d)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 260\" width=\"480\" height=\"260\"><rect width=\"480\" height=\"260\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><path d=\"M40 140 H450 M240 240 V30\"/><text x=\"455\" y=\"145\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">x</text><text x=\"250\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><text x=\"225\" y=\"160\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"90\" y=\"80\" fill=\"black\" stroke=\"none\">× ×</text><text x=\"290\" y=\"80\" fill=\"black\" stroke=\"none\">× ×</text><text x=\"90\" y=\"200\" fill=\"black\" stroke=\"none\">× ×</text><text x=\"290\" y=\"200\" fill=\"black\" stroke=\"none\">× ×</text><path d=\"M110 130 V50 M180 130 V50 M300 130 V50 M370 130 V50 M300 230 V160 M370 230 V160\"/><text x=\"95\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><text x=\"395\" y=\"175\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">√2E</text><circle cx=\"335\" cy=\"185\" r=\"4\" fill=\"black\"/><text x=\"350\" y=\"205\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A(d,-d)</text></g></svg>",
+   "id": "mock-douyin18-phys-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-douyin18-phys",
+   "province": "全国",
+   "score": 14,
+   "source": "抖音18批物理卷试题第6页",
+   "stem": "(14分)如图所示的整个空间存在垂直纸面向里、磁感应强度大小为B的匀强磁场，第一、二象限存在沿y轴正方向、电场强度大小为E的匀强电场，第四象限存在沿y轴正方向、电场强度大小为\\sqrt{2}E的匀强电场（第三象限无电场），一电子从第四象限的A(d,-d)点开始，沿直线运动并通过y轴上的M点（未画出）进入第三象限，经磁场偏转后从x轴上的N点（未画出）进入第二象限，已知电子的比荷为\\frac{\\sqrt{2}-1}{B^2d}E（E、B、d为已知量，不计电子重力及空气阻力），求：(1)电子从A点出发时速度的大小和方向；(2)N点的坐标及电子经过N点时速度的方向；(3)电子从开始运动到第二次经过x轴所用的时间。",
+   "subject": "物理",
+   "tags": [
+    "复合场",
+    "速度选择器",
+    "圆周运动几何"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)B开始运动时弹簧弹力等于最大静摩擦力，kx_1=\\mu mg，解得x_1=\\frac{0.5\\times2\\times10}{100}\\text{ m}=0.1\\text{ m}，此时A位移也为x_1。对A用动能定理-\\mu mgx_1-\\frac{kx_1^2}{2}=\\frac{1}{2}mv_1^2-\\frac{1}{2}mv_0^2，代入数据-1-0.5= v_1^2-9（单位：J与m/s），解得v_1=\\frac{\\sqrt{30}}{2}\\text{ m/s}，方向向左。(2)传送带上表面向左以2m/s运行。A、B均未与传送带共速时，A受摩擦力向右、B受摩擦力向左，大小均为\\mu mg、方向相反，A、B系统动量守恒。假设A先与传送带共速（t时刻A速度为v=2m/s向左），以向左为正，mv_0=mv+mv_2，解得v_2=1\\text{ m/s}<v，假设成立，即t时刻B速度大小为1m/s（向左）。(3)A、B与传送带间的相对路程分别为s_1=x_A-vt，s_2=vt-x_B，弹簧伸长量x=s_1+s_2=x_A-x_B。由能量守恒\\frac{1}{2}mv_0^2=\\frac{1}{2}mv²+\\frac{1}{2}mv_2^2+\\frac{1}{2}kx^2+\\mu mgx，代入m=2kg、v_0=3m/s、v=2m/s、v_2=1m/s、k=100N/m、\\mu mg=10N，得9=4+1+50x^2+10x，解得x=0.2\\text{ m}（舍去负根）。",
+   "answer": "(1)\\frac{\\sqrt{30}}{2}m/s（方向向左）；(2)1m/s；(3)0.2m",
+   "checkpointTags": [
+    "滑块—弹簧模型",
+    "动量守恒定律的内容与表达式",
+    "摩擦生热与相对路程 Q=f·s相对",
+    "传送带模型初步"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 260\" width=\"480\" height=\"260\"><rect width=\"480\" height=\"260\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><rect x=\"120\" y=\"70\" width=\"55\" height=\"45\"/><rect x=\"290\" y=\"70\" width=\"55\" height=\"45\"/><path d=\"M175 92 l12-12 l12 24 l12-24 l12 24 l12-24 l12 24 l12-12\"/><path d=\"M70 150 H410 M70 210 H410\"/><circle cx=\"70\" cy=\"180\" r=\"30\"/><circle cx=\"410\" cy=\"180\" r=\"30\"/><text x=\"147\" y=\"98\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"317\" y=\"98\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"240\" y=\"245\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">传送带</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 260\" width=\"480\" height=\"260\"><rect width=\"480\" height=\"260\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><rect x=\"120\" y=\"70\" width=\"55\" height=\"45\"/><rect x=\"290\" y=\"70\" width=\"55\" height=\"45\"/><path d=\"M175 92 l12-12 l12 24 l12-24 l12 24 l12-24 l12 24 l12-12\"/><path d=\"M70 150 H410 M70 210 H410\"/><circle cx=\"70\" cy=\"180\" r=\"30\"/><circle cx=\"410\" cy=\"180\" r=\"30\"/><text x=\"147\" y=\"98\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"317\" y=\"98\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"240\" y=\"245\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">传送带</text></g></svg>",
+   "id": "mock-douyin18-phys-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin18-phys",
+   "province": "全国",
+   "score": 16,
+   "source": "抖音18批物理卷试题第6页",
+   "stem": "(16分)将物块A和物块B用一根轻弹簧连接放置在传送带上，A在左、B在右，已知物块A和物块B的质量相等均为m=2kg，物块A和物块B与传送带的动摩擦因数相等均为\\mu=0.5，弹簧劲度系数k=100N/m，零时刻，弹簧处于原长，使物块A以v_0=3m/s的初速度水平向左运动，物块B的初速度为零，t时刻，物块A与传送带第一次共速，传送带足够长，弹性势能E_p=\\frac{1}{2}kx^2（x为弹簧的形变量），重力加速度g=10m/s^2。取最大静摩擦力等于滑动摩擦力。(1)若传送带始终静止，求物块B开始运动时，物块A的速度（结果可以用根式表示）；(2)若传送带逆时针以v=2m/s的速度运行（上表面向左运动），求t时刻物块B的速度大小；(3)在(2)的前提下，求t时刻弹簧的伸长量。",
+   "subject": "物理",
+   "tags": [
+    "传送带弹簧",
+    "动量守恒",
+    "摩擦生热"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}
