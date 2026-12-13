@@ -1,0 +1,44 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin16-phys4",
+  "province": "安徽",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "前5s加速度 $a_1=\\dfrac{10}{5}=2\\ \\mathrm{m/s^2}$，最后5s加速度大小 $a_2=\\dfrac{5}{5}=1\\ \\mathrm{m/s^2}$，A错；$v$-$t$ 图线在 $t$ 轴上方，位移为正，B错；8s时无人机向上减速、加速度向下，处于失重状态，C错；5~9s图线位于连接两端点弦的下方，面积小于梯形面积，平均速度小于 $\\dfrac{10+5}{2}=7.5\\ \\mathrm{m/s}$，D对。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "v–t 图像的斜率与面积",
+    "超重与失重"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/>\n<path d=\"M70 195 L70 25 M65 35 L70 22 L75 35 M70 195 L320 195 M310 190 L323 195 L310 200\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M70 195 L150 75 C175 105 195 125 215 125 L285 195\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M70 75 L150 75 L150 195 M70 125 L215 125 L215 195\" stroke=\"#222\" stroke-dasharray=\"6 5\" fill=\"none\"/>\n<text x=\"42\" y=\"80\" font-size=\"15\" fill=\"#222\">10</text><text x=\"50\" y=\"130\" font-size=\"15\" fill=\"#222\">5</text><text x=\"52\" y=\"200\" font-size=\"15\" fill=\"#222\">O</text><text x=\"143\" y=\"215\" font-size=\"15\" fill=\"#222\">5</text><text x=\"208\" y=\"215\" font-size=\"15\" fill=\"#222\">9</text><text x=\"278\" y=\"215\" font-size=\"15\" fill=\"#222\">14</text><text x=\"75\" y=\"32\" font-size=\"13\" fill=\"#222\">v/(m·s⁻¹)</text><text x=\"305\" y=\"215\" font-size=\"15\" fill=\"#222\">t/s</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/>\n<path d=\"M70 195 L70 25 M65 35 L70 22 L75 35 M70 195 L320 195 M310 190 L323 195 L310 200\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M70 195 L150 75 C175 105 195 125 215 125 L285 195\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M70 75 L150 75 L150 195 M70 125 L215 125 L215 195\" stroke=\"#222\" stroke-dasharray=\"6 5\" fill=\"none\"/>\n<text x=\"42\" y=\"80\" font-size=\"15\" fill=\"#222\">10</text><text x=\"50\" y=\"130\" font-size=\"15\" fill=\"#222\">5</text><text x=\"52\" y=\"200\" font-size=\"15\" fill=\"#222\">O</text><text x=\"143\" y=\"215\" font-size=\"15\" fill=\"#222\">5</text><text x=\"208\" y=\"215\" font-size=\"15\" fill=\"#222\">9</text><text x=\"278\" y=\"215\" font-size=\"15\" fill=\"#222\">14</text><text x=\"75\" y=\"32\" font-size=\"13\" fill=\"#222\">v/(m·s⁻¹)</text><text x=\"305\" y=\"215\" font-size=\"15\" fill=\"#222\">t/s</text></svg>",
+   "id": "mock-douyin16-phys4-2",
+   "no": "2",
+   "options": [
+    "A. 前 $5\\mathrm{s}$ 内的加速度比最后 $5\\mathrm{s}$ 内的加速度小",
+    "B. 前 $14\\mathrm{s}$ 内的总位移为零",
+    "C. $8\\mathrm{s}$ 时，无人机处于超重状态",
+    "D. $5\\sim9\\mathrm{s}$ 内的平均速度小于 $7.5\\mathrm{m/s}$"
+   ],
+   "paperId": "mock-douyin16-phys4",
+   "province": "安徽",
+   "score": 4,
+   "source": "抖音16批物理（2026届淮南市高三第一次教学质量检测物理，第1页）",
+   "stem": "我国的无人机技术世界领先，多次打破世界纪录。在某次无人机性能测试中，能看成质点的无人机从地面由静止出发，沿竖直方向运动，以向上为正方向，运动过程的 $v$-$t$ 图像如图所示，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "v-t图像",
+    "加速度",
+    "超重与失重",
+    "平均速度"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin16-math7",
+  "province": "上海",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$x>0$ 时：第一段零点要求 $m\\in[1,4)$（$x=\\log_2 m$，$m=1$ 时零点为 $0$）；第二段零点 $x=\\frac{8}{m}\\ge 2$ 要求 $0<m\\le 4$。由偶函数对称性，恰有 $4$ 个零点需 $x>0$ 时恰有 $2$ 个零点，即 $1<m<4$（$m=1$ 时零点为 $0,\\pm 8$ 共 $3$ 个；$m=4$ 时零点为 $\\pm 2$ 共 $2$ 个）。故 $m$ 的取值范围是 $(1,4)$。",
+   "answer": "$(1,4)$",
+   "checkpointTags": [
+    "奇偶性的概念与图像特征",
+    "分段函数的求值与图像",
+    "判断零点个数与所在区间"
+   ],
+   "id": "mock-douyin16-math7-8",
+   "no": "8",
+   "options": [],
+   "paperId": "mock-douyin16-math7",
+   "province": "上海",
+   "score": 5,
+   "source": "抖音16批数学（2026上海徐汇高三数学一模，60-3477d793bcbd-1180x1656.jpg）",
+   "stem": "已知函数 $y=f(x)$ 是偶函数，当 $x\\ge 0$ 时，$f(x)=\\begin{cases}2^x-m,&0\\le x<2,\\\\ \\frac{8}{x}-m,&x\\ge 2.\\end{cases}$ 若 $y=f(x)$ 恰有 $4$ 个零点，则实数 $m$ 的取值范围是________。",
+   "subject": "数学",
+   "tags": [
+    "偶函数零点个数",
+    "分段函数",
+    "含参讨论"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "设 $A(x_1,y_1)$，$B(x_2,y_2)$，$D(d,0)$，$x_i=\\frac{y_i^2}{4}$。由 $|DA|=|DB|$ 且 $AB$ 不垂直于 $x$ 轴（$y_1+y_2\\ne 0$）可得 $d=\\frac{x_1+x_2}{2}+2$。再由 $\\overrightarrow{DA}\\cdot\\overrightarrow{DB}=0$ 得 $4-\\frac{(x_1-x_2)^2}{4}+y_1y_2=0$。记 $s=y_1+y_2$，$\\Delta=y_1-y_2$，代入整理得 $4+\\frac{s^2}{4}=\\Delta^2\\cdot\\frac{s^2+16}{64}$，故 $\\Delta^2=16$，纵坐标之差的绝对值为 $4$。",
+   "answer": "$4$",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "直线与抛物线的位置关系初步",
+    "定值问题"
+   ],
+   "id": "mock-douyin16-math7-9",
+   "no": "9",
+   "options": [],
+   "paperId": "mock-douyin16-math7",
+   "province": "上海",
+   "score": 5,
+   "source": "抖音16批数学（2026上海徐汇高三数学一模，60-3477d793bcbd-1180x1656.jpg）",
+   "stem": "已知直线 $l$ 与抛物线 $C:y^2=4x$ 相交于 $A,B$ 两点，$AB$ 不垂直于 $x$ 轴。以 $AB$ 为斜边作等腰直角三角形 $ABD$，直角顶点 $D$ 在 $x$ 轴上，则 $A,B$ 两点的纵坐标之差的绝对值为________。",
+   "subject": "数学",
+   "tags": [
+    "抛物线弦",
+    "等腰直角三角形",
+    "定值问题"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "点 $0$ 与 $1+\\mathrm{i}$ 的距离为 $\\sqrt{2}$，由 $|z|+|z-1-\\mathrm{i}|=\\sqrt{2}$ 知 $z$ 对应点在线段上：$z=t(1+\\mathrm{i})$，$t\\in[0,1]$。$|z-a|\\ge |a|$ 平方得 $|z|^2-2a\\operatorname{Re}z\\ge 0$，即 $2t^2-2at\\ge 0$ 对一切 $t\\in[0,1]$ 成立，等价于 $a\\le t$ 对一切 $t\\in(0,1]$ 成立，故 $a\\le 0$，取值范围为 $(-\\infty,0]$。",
+   "answer": "$(-\\infty,0]$",
+   "checkpointTags": [
+    "模的几何意义与轨迹问题",
+    "复数与轨迹、几何综合",
+    "利用性质求取值范围"
+   ],
+   "id": "mock-douyin16-math7-10",
+   "no": "10",
+   "options": [],
+   "paperId": "mock-douyin16-math7",
+   "province": "上海",
+   "score": 5,
+   "source": "抖音16批数学（2026上海徐汇高三数学一模，60-3477d793bcbd-1180x1656.jpg）",
+   "stem": "设 $\\mathrm{i}$ 为虚数单位。记集合 $C_1=\\{z\\mid |z|+|z-1-\\mathrm{i}|=\\sqrt{2},\\ z\\in\\mathbf{C}\\}$。若实数 $a$ 满足：对任意复数 $z\\in C_1$，均有 $|z-a|\\ge |a|$ 成立，则 $a$ 的取值范围为________。",
+   "subject": "数学",
+   "tags": [
+    "复数模的几何意义",
+    "线段轨迹",
+    "恒成立"
+   ],
+   "type": "填空",
+   "year": 2026
+  }
+ ]
+}

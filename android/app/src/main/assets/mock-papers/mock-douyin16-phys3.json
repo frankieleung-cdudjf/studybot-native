@@ -1,0 +1,102 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin16-phys3",
+  "province": "山东",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "由质量数、电荷数守恒，$X$ 的质量数为1、电荷数为0，是中子，A、B错；聚变需核力起作用，核力作用范围约 $10^{-15}\\ \\mathrm{m}$，高温使氘、氚核间距达到该量级才能聚变，C错、D对。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "轻核聚变",
+    "核力及其特点",
+    "核反应方程与守恒定律"
+   ],
+   "id": "mock-douyin16-phys3-1",
+   "no": "1",
+   "options": [
+    "A. 反应产物中的 $X$ 为质子",
+    "B. 反应产物中的 $X$ 为电子",
+    "C. 温度足够高，可使氘和氚的间距达到 $10^{-10}\\mathrm{m}$ 以内，从而发生聚变",
+    "D. 温度足够高，可使氘和氚的间距达到 $10^{-15}\\mathrm{m}$ 以内，从而发生聚变"
+   ],
+   "paperId": "mock-douyin16-phys3",
+   "province": "山东",
+   "score": 3,
+   "source": "抖音16批物理（2026年青岛市高三年级第一次适应性检测物理，第1页）",
+   "stem": "新一代人造太阳“中国环流三号”首次达到原子核温度1.17亿度、电子温度1.6亿度。环流三号的目标反应是氘-氚聚变，其反应方程为：${}^{2}_{1}\\mathrm{H}+{}^{3}_{1}\\mathrm{H}\\to{}^{4}_{2}\\mathrm{He}+X$，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "轻核聚变",
+    "核力",
+    "守恒定律"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "起跳蹬地阶段机器人加速上升、离地后减速上升至最高点，动能先增大、离地时最大、随后减小至零，B可能正确；加速度在蹬地阶段方向向上且大小变化、离地后为 $g$ 向下，A错；$E_p=mgh$ 与 $h$ 成正比应为过原点直线，C错；蹬地阶段机械能增大、离地后机械能守恒不变，D中离地后仍增大，错。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "动能与势能的转化",
+    "图像交点、面积类综合题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 300\" width=\"460\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><path d=\"M55 105 L55 25 M55 105 L150 105\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M55 105 C75 105 80 45 150 42\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"37\" y=\"37\" font-size=\"15\" fill=\"#222\">a</text><text x=\"143\" y=\"123\" font-size=\"15\" fill=\"#222\">h</text><text x=\"93\" y=\"137\" font-size=\"15\" fill=\"#222\">A</text><path d=\"M285 105 L285 25 M285 105 L380 105\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M285 105 L330 35 L380 105\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"267\" y=\"37\" font-size=\"15\" fill=\"#222\">E_k</text><text x=\"373\" y=\"123\" font-size=\"15\" fill=\"#222\">h</text><text x=\"323\" y=\"137\" font-size=\"15\" fill=\"#222\">B</text><path d=\"M55 245 L55 165 M55 245 L150 245\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M55 245 L85 195 L150 178\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"37\" y=\"177\" font-size=\"15\" fill=\"#222\">E_p</text><text x=\"143\" y=\"263\" font-size=\"15\" fill=\"#222\">h</text><text x=\"93\" y=\"277\" font-size=\"15\" fill=\"#222\">C</text><path d=\"M285 245 L285 165 M285 245 L380 245\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M285 245 L320 200 L380 182\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"267\" y=\"177\" font-size=\"15\" fill=\"#222\">E</text><text x=\"373\" y=\"263\" font-size=\"15\" fill=\"#222\">h</text><text x=\"323\" y=\"277\" font-size=\"15\" fill=\"#222\">D</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 300\" width=\"460\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><path d=\"M55 105 L55 25 M55 105 L150 105\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M55 105 C75 105 80 45 150 42\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"37\" y=\"37\" font-size=\"15\" fill=\"#222\">a</text><text x=\"143\" y=\"123\" font-size=\"15\" fill=\"#222\">h</text><text x=\"93\" y=\"137\" font-size=\"15\" fill=\"#222\">A</text><path d=\"M285 105 L285 25 M285 105 L380 105\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M285 105 L330 35 L380 105\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"267\" y=\"37\" font-size=\"15\" fill=\"#222\">E_k</text><text x=\"373\" y=\"123\" font-size=\"15\" fill=\"#222\">h</text><text x=\"323\" y=\"137\" font-size=\"15\" fill=\"#222\">B</text><path d=\"M55 245 L55 165 M55 245 L150 245\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M55 245 L85 195 L150 178\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"37\" y=\"177\" font-size=\"15\" fill=\"#222\">E_p</text><text x=\"143\" y=\"263\" font-size=\"15\" fill=\"#222\">h</text><text x=\"93\" y=\"277\" font-size=\"15\" fill=\"#222\">C</text><path d=\"M285 245 L285 165 M285 245 L380 245\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M285 245 L320 200 L380 182\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"267\" y=\"177\" font-size=\"15\" fill=\"#222\">E</text><text x=\"373\" y=\"263\" font-size=\"15\" fill=\"#222\">h</text><text x=\"323\" y=\"277\" font-size=\"15\" fill=\"#222\">D</text></svg>",
+   "id": "mock-douyin16-phys3-2",
+   "no": "2",
+   "options": [
+    "A. 见图A",
+    "B. 见图B",
+    "C. 见图C",
+    "D. 见图D"
+   ],
+   "paperId": "mock-douyin16-phys3",
+   "province": "山东",
+   "score": 3,
+   "source": "抖音16批物理（2026年青岛市高三年级第一次适应性检测物理，第1页）",
+   "stem": "2026年春晚舞台上，机器人为观众展现了精彩的舞蹈动作。表演过程中，机器人屈膝下蹲，然后跳离地面。从起跳到升至最高点的过程中，不计空气阻力，下列关于机器人的加速度 $a$、动能 $E_k$、重力势能 $E_p$、机械能 $E$ 随高度 $h$ 变化的图像，可能正确的是（图中A为 $a$-$h$、B为 $E_k$-$h$、C为 $E_p$-$h$、D为 $E$-$h$）",
+   "subject": "物理",
+   "tags": [
+    "动能",
+    "机械能",
+    "图像分析"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "卫星轨道半径 $r\\approx7000\\ \\mathrm{km}$，与静止轨道半径之比约为 $\\dfrac16$。由开普勒第三定律 $\\dfrac{T^2}{T_\\text{静}^2}=\\left(\\dfrac16\\right)^3$，$T_\\text{静}=24\\ \\mathrm{h}$，得 $T=\\dfrac{24}{6\\sqrt6}\\ \\mathrm{h}\\approx1.63\\ \\mathrm{h}$，一天圈数约 $\\dfrac{24}{1.63}\\approx15$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "开普勒三定律及其应用",
+    "人造卫星的轨道与运行参量"
+   ],
+   "id": "mock-douyin16-phys3-3",
+   "no": "3",
+   "options": [
+    "A. 12",
+    "B. 15",
+    "C. 16",
+    "D. 18"
+   ],
+   "paperId": "mock-douyin16-phys3",
+   "province": "山东",
+   "score": 3,
+   "source": "抖音16批物理（2026年青岛市高三年级第一次适应性检测物理，第1页）",
+   "stem": "2025年，捷龙三号遥八运载火箭在山东近海海域将吉利星座06组卫星送入约 $600\\mathrm{km}$ 高度的圆轨道。已知地球半径约为 $6400\\mathrm{km}$，地球静止轨道半径约为 $42000\\mathrm{km}$，则卫星一天绕地球运动的圈数约为",
+   "subject": "物理",
+   "tags": [
+    "开普勒第三定律",
+    "人造卫星",
+    "周期"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}

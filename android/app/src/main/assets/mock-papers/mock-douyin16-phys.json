@@ -1,0 +1,167 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin16-phys",
+  "province": "内蒙古",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "蹬地起跳时机器人有向上的加速度（至少在加速阶段），支持力与重力大小不相等，A错；蹬地全过程加速度方向并非始终向上，不能一直超重，B错；机器人脚相对地面有向后运动趋势，地面对脚的摩擦力向前，C错；支持力与压力是作用力与反作用力，大小相等，D对。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "超重与失重",
+    "摩擦力方向的判断（与相对运动或趋势相反）",
+    "作用力与反作用力"
+   ],
+   "id": "mock-douyin16-phys-1",
+   "no": "1",
+   "options": [
+    "A. 机器人所受支持力和重力是一对平衡力",
+    "B. 蹬地过程中机器人一直处于超重状态",
+    "C. 蹬地过程中机器人受到向后的摩擦力",
+    "D. 地面对机器人的支持力与机器人对地面的压力大小相等"
+   ],
+   "paperId": "mock-douyin16-phys",
+   "province": "内蒙古",
+   "score": 4,
+   "source": "抖音16批物理（2026年包头市高三一模物理，第1页）",
+   "stem": "机器人在跨越垂直障碍栏时，完成了一次精准的蹬地跳跃动作，机器人蹬地起跳过程中，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "超重与失重",
+    "摩擦力方向",
+    "牛顿第三定律"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由图 $\\varphi_a=-5\\ \\mathrm{kV}$，$\\varphi_b=\\varphi_c=-3\\ \\mathrm{kV}$，$\\varphi_d=-1\\ \\mathrm{kV}$，A错；场强方向与等势面垂直，B错；电子电势能 $E_p=-e\\varphi$，$c$ 点电势较低，故电子在 $c$ 点电势能大于在 $d$ 点，C对；尖端附近场强强、易尖端放电，圆顶引雷效果不如尖端，D错。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "等势面与电场线的关系（处处垂直）",
+    "电势与电势能的综合判断（正、负电荷分别讨论）",
+    "尖端放电与避雷针"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/>\n<path d=\"M180 215 L165 215 L180 150 L195 215 Z\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"168\" y=\"235\" font-size=\"13\" fill=\"#222\">避雷针</text>\n<path d=\"M60 40 Q110 160 175 205 M105 25 Q140 140 178 195 M150 18 Q165 120 180 180 M180 15 L180 165 M215 18 Q200 120 185 180 M255 28 Q225 140 188 195 M305 45 Q255 160 190 205\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M45 95 Q180 5 320 95\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"7 6\"/>\n<path d=\"M85 150 Q180 70 280 150\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"7 6\"/>\n<path d=\"M120 190 Q180 130 245 190\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"7 6\"/>\n<circle cx=\"72\" cy=\"78\" r=\"4\" fill=\"#222\"/><text x=\"80\" y=\"75\" font-size=\"15\" fill=\"#222\">a</text><text x=\"5\" y=\"100\" font-size=\"15\" fill=\"#222\">-5kV</text>\n<circle cx=\"140\" cy=\"118\" r=\"4\" fill=\"#222\"/><text x=\"125\" y=\"112\" font-size=\"15\" fill=\"#222\">b</text><text x=\"45\" y=\"165\" font-size=\"15\" fill=\"#222\">-3kV</text>\n<circle cx=\"232\" cy=\"112\" r=\"4\" fill=\"#222\"/><text x=\"240\" y=\"108\" font-size=\"15\" fill=\"#222\">c</text>\n<circle cx=\"252\" cy=\"172\" r=\"4\" fill=\"#222\"/><text x=\"260\" y=\"178\" font-size=\"15\" fill=\"#222\">d</text><text x=\"80\" y=\"200\" font-size=\"15\" fill=\"#222\">-1kV</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/>\n<path d=\"M180 215 L165 215 L180 150 L195 215 Z\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"168\" y=\"235\" font-size=\"13\" fill=\"#222\">避雷针</text>\n<path d=\"M60 40 Q110 160 175 205 M105 25 Q140 140 178 195 M150 18 Q165 120 180 180 M180 15 L180 165 M215 18 Q200 120 185 180 M255 28 Q225 140 188 195 M305 45 Q255 160 190 205\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M45 95 Q180 5 320 95\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"7 6\"/>\n<path d=\"M85 150 Q180 70 280 150\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"7 6\"/>\n<path d=\"M120 190 Q180 130 245 190\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"7 6\"/>\n<circle cx=\"72\" cy=\"78\" r=\"4\" fill=\"#222\"/><text x=\"80\" y=\"75\" font-size=\"15\" fill=\"#222\">a</text><text x=\"5\" y=\"100\" font-size=\"15\" fill=\"#222\">-5kV</text>\n<circle cx=\"140\" cy=\"118\" r=\"4\" fill=\"#222\"/><text x=\"125\" y=\"112\" font-size=\"15\" fill=\"#222\">b</text><text x=\"45\" y=\"165\" font-size=\"15\" fill=\"#222\">-3kV</text>\n<circle cx=\"232\" cy=\"112\" r=\"4\" fill=\"#222\"/><text x=\"240\" y=\"108\" font-size=\"15\" fill=\"#222\">c</text>\n<circle cx=\"252\" cy=\"172\" r=\"4\" fill=\"#222\"/><text x=\"260\" y=\"178\" font-size=\"15\" fill=\"#222\">d</text><text x=\"80\" y=\"200\" font-size=\"15\" fill=\"#222\">-1kV</text></svg>",
+   "id": "mock-douyin16-phys-2",
+   "no": "2",
+   "options": [
+    "A. $a$ 点的电势高于 $b$ 点的电势",
+    "B. $c$ 点电场强度方向为虚线切线方向",
+    "C. 电子在 $c$ 点的电势能大于其在 $d$ 点的电势能",
+    "D. 若将避雷针设计为圆顶形状，其引雷效果会更优于尖端形状"
+   ],
+   "paperId": "mock-douyin16-phys",
+   "province": "内蒙古",
+   "score": 4,
+   "source": "抖音16批物理（2026年包头市高三一模物理，第1页）",
+   "stem": "避雷针是保障建筑物安全的重要防雷装置。某避雷针周围的电场分布情况如图所示，实线为电场线，虚线为等势面，$a$、$b$、$c$、$d$ 为电场中的四个点，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "等势面",
+    "电势与电势能",
+    "尖端放电"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "热泵靠外界做功把热量从低温处搬到高温处，不违背热力学第二定律，A错；放出的热量等于从外界吸收的热量与消耗电能转化热量之和，B错；绝热压缩时外界做功、内能增加，理想气体升温，体积减小又使压强升高，C对；温度升高只是分子平均动能增大，并非每个分子速率都增大，D错。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "热力学第二定律的克劳修斯表述",
+    "热机与制冷机的工作原理",
+    "温度的微观意义：分子平均动能"
+   ],
+   "id": "mock-douyin16-phys-3",
+   "no": "3",
+   "options": [
+    "A. 其工作过程违背了热力学第二定律",
+    "B. 制热循环中，其向车厢放出的热量全部来自消耗的电能",
+    "C. 在绝热压缩过程中，压缩机对制冷剂（视为理想气体）做功，可使其升压升温",
+    "D. 当制冷剂温度升高时，组成它的所有分子的热运动速率都增大"
+   ],
+   "paperId": "mock-douyin16-phys",
+   "province": "内蒙古",
+   "score": 4,
+   "source": "抖音16批物理（2026年包头市高三一模物理，第2页）",
+   "stem": "热泵空调被广泛视为缓解电动汽车冬季续航焦虑的关键技术之一，其核心原理是通过“逆卡诺循环”实现热量的搬运，它能在冬季从低温环境中提取热量送入车厢，能效比（制热量与耗电量之比）在 $2.0\\sim4.5$ 之间，可提升续航 $20\\sim30\\mathrm{km}$。关于热泵空调，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "热力学第二定律",
+    "热泵",
+    "理想气体",
+    "分子平均动能"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由图可写 $v_x=-v_0\\sin\\dfrac{\\pi t}{2t_0}$、$v_y=v_0\\cos\\dfrac{\\pi t}{2t_0}$，两分运动周期均为 $4t_0$，合运动为匀速圆周运动，周期保持不变，B对、A错；速度大小不变但方向不断变化，C错；加速度大小不变、方向指向圆心不断变化，D错。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "运动的合成与分解（等时性、独立性）",
+    "匀速圆周运动的特点",
+    "匀速圆周运动的半径与周期"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 220\" width=\"440\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/>\n<path d=\"M60 180 L60 25 M55 35 L60 22 L65 35 M60 105 L205 105 M195 100 L208 105 L195 110\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M60 105 C85 165 110 165 125 105 C140 45 165 45 180 105\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M60 55 L190 55 M60 155 L190 155\" stroke=\"#222\" stroke-dasharray=\"6 5\" fill=\"none\"/>\n<text x=\"28\" y=\"60\" font-size=\"15\" fill=\"#222\">v₀</text><text x=\"20\" y=\"160\" font-size=\"15\" fill=\"#222\">-v₀</text><text x=\"38\" y=\"110\" font-size=\"15\" fill=\"#222\">O</text><text x=\"168\" y=\"125\" font-size=\"15\" fill=\"#222\">4t₀</text><text x=\"65\" y=\"32\" font-size=\"15\" fill=\"#222\">vₓ</text><text x=\"200\" y=\"125\" font-size=\"15\" fill=\"#222\">t</text><text x=\"105\" y=\"205\" font-size=\"15\" fill=\"#222\">图(a)</text>\n<path d=\"M280 180 L280 25 M275 35 L280 22 L285 35 M280 105 L425 105 M415 100 L428 105 L415 110\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M280 55 C305 55 315 155 345 155 C375 155 380 55 405 55 C415 55 420 70 425 85\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M280 55 L420 55 M280 155 L400 155 M405 55 L405 105\" stroke=\"#222\" stroke-dasharray=\"6 5\" fill=\"none\"/>\n<text x=\"248\" y=\"60\" font-size=\"15\" fill=\"#222\">v₀</text><text x=\"240\" y=\"160\" font-size=\"15\" fill=\"#222\">-v₀</text><text x=\"258\" y=\"110\" font-size=\"15\" fill=\"#222\">O</text><text x=\"392\" y=\"125\" font-size=\"15\" fill=\"#222\">4t₀</text><text x=\"285\" y=\"32\" font-size=\"15\" fill=\"#222\">v_y</text><text x=\"420\" y=\"125\" font-size=\"15\" fill=\"#222\">t</text><text x=\"325\" y=\"205\" font-size=\"15\" fill=\"#222\">图(b)</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 220\" width=\"440\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/>\n<path d=\"M60 180 L60 25 M55 35 L60 22 L65 35 M60 105 L205 105 M195 100 L208 105 L195 110\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M60 105 C85 165 110 165 125 105 C140 45 165 45 180 105\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M60 55 L190 55 M60 155 L190 155\" stroke=\"#222\" stroke-dasharray=\"6 5\" fill=\"none\"/>\n<text x=\"28\" y=\"60\" font-size=\"15\" fill=\"#222\">v₀</text><text x=\"20\" y=\"160\" font-size=\"15\" fill=\"#222\">-v₀</text><text x=\"38\" y=\"110\" font-size=\"15\" fill=\"#222\">O</text><text x=\"168\" y=\"125\" font-size=\"15\" fill=\"#222\">4t₀</text><text x=\"65\" y=\"32\" font-size=\"15\" fill=\"#222\">vₓ</text><text x=\"200\" y=\"125\" font-size=\"15\" fill=\"#222\">t</text><text x=\"105\" y=\"205\" font-size=\"15\" fill=\"#222\">图(a)</text>\n<path d=\"M280 180 L280 25 M275 35 L280 22 L285 35 M280 105 L425 105 M415 100 L428 105 L415 110\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M280 55 C305 55 315 155 345 155 C375 155 380 55 405 55 C415 55 420 70 425 85\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M280 55 L420 55 M280 155 L400 155 M405 55 L405 105\" stroke=\"#222\" stroke-dasharray=\"6 5\" fill=\"none\"/>\n<text x=\"248\" y=\"60\" font-size=\"15\" fill=\"#222\">v₀</text><text x=\"240\" y=\"160\" font-size=\"15\" fill=\"#222\">-v₀</text><text x=\"258\" y=\"110\" font-size=\"15\" fill=\"#222\">O</text><text x=\"392\" y=\"125\" font-size=\"15\" fill=\"#222\">4t₀</text><text x=\"285\" y=\"32\" font-size=\"15\" fill=\"#222\">v_y</text><text x=\"420\" y=\"125\" font-size=\"15\" fill=\"#222\">t</text><text x=\"325\" y=\"205\" font-size=\"15\" fill=\"#222\">图(b)</text></svg>",
+   "id": "mock-douyin16-phys-4",
+   "no": "4",
+   "options": [
+    "A. 质点做简谐运动",
+    "B. 质点的周期保持不变",
+    "C. 质点的速度保持不变",
+    "D. 质点的加速度保持不变"
+   ],
+   "paperId": "mock-douyin16-phys",
+   "province": "内蒙古",
+   "score": 4,
+   "source": "抖音16批物理（2026年包头市高三一模物理，第2页）",
+   "stem": "一质点在某平面内运动，其沿该平面内相互垂直的 $x$ 轴、$y$ 轴的分速度—时间图像分别如图(a)、(b)所示，关于质点的运动，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "运动的合成与分解",
+    "匀速圆周运动",
+    "周期"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "手机有水平初速度，做平抛运动，A错；下落时间 $t=\\sqrt{\\dfrac{2h}{g}}=2\\ \\mathrm{s}$，落地竖直分速度 $v_y=gt=20\\ \\mathrm{m/s}$，重力瞬时功率 $P=mgv_y=0.2\\times10\\times20\\ \\mathrm{W}=40\\ \\mathrm{W}$，B对；落地速度 $v=\\sqrt{3^2+20^2}\\ \\mathrm{m/s}\\approx20.2\\ \\mathrm{m/s}$，C错；速度变化量 $\\Delta v=gt$ 方向始终竖直向下，夹角恒为零，D错。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "平抛运动的特点与分解方法",
+    "瞬时功率 P=Fvcosα",
+    "平抛的速度规律与速度偏角、位移偏角"
+   ],
+   "id": "mock-douyin16-phys-5",
+   "no": "5",
+   "options": [
+    "A. 手机落地前做自由落体运动",
+    "B. 手机落地时重力的瞬时功率为 $40\\mathrm{W}$",
+    "C. 手机落地时速度大小为 $23\\mathrm{m/s}$",
+    "D. 从滑落到落地前，手机速度变化量的方向与竖直方向的夹角不断减小"
+   ],
+   "paperId": "mock-douyin16-phys",
+   "province": "内蒙古",
+   "score": 4,
+   "source": "抖音16批物理（2026年包头市高三一模物理，第2页）",
+   "stem": "一名游客体验过山车项目，当过山车以 $3\\mathrm{m/s}$ 的速度通过圆弧形轨道最高点时，游客手中的手机不慎滑落。此时手机距地面高度为 $20\\mathrm{m}$，重力加速度为 $10\\mathrm{m/s^2}$，手机质量为 $0.2\\mathrm{kg}$，不计空气阻力，则",
+   "subject": "物理",
+   "tags": [
+    "平抛运动",
+    "瞬时功率",
+    "速度变化量"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}

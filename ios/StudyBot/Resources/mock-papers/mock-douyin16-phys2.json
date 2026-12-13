@@ -1,0 +1,102 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin16-phys2",
+  "province": "广东",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "由图 $t=16$ 天时 $N=\\dfrac{N_0}{4}=N_0\\left(\\dfrac12\\right)^2$，即经过了2个半衰期，故半衰期为 $8$ 天。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "半衰期",
+    "半衰期的计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/>\n<path d=\"M70 190 L70 25 M65 35 L70 22 L75 35 M70 190 L290 190 M280 185 L293 190 L280 195\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M70 55 C120 130 180 155 275 168\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M70 160 L205 160 L205 190\" stroke=\"#222\" stroke-dasharray=\"6 5\" fill=\"none\"/>\n<text x=\"30\" y=\"60\" font-size=\"15\" fill=\"#222\">N₀</text><text x=\"18\" y=\"165\" font-size=\"15\" fill=\"#222\">N₀/4</text><text x=\"195\" y=\"210\" font-size=\"15\" fill=\"#222\">16</text><text x=\"75\" y=\"32\" font-size=\"15\" fill=\"#222\">N</text><text x=\"255\" y=\"210\" font-size=\"15\" fill=\"#222\">t/天</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/>\n<path d=\"M70 190 L70 25 M65 35 L70 22 L75 35 M70 190 L290 190 M280 185 L293 190 L280 195\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M70 55 C120 130 180 155 275 168\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M70 160 L205 160 L205 190\" stroke=\"#222\" stroke-dasharray=\"6 5\" fill=\"none\"/>\n<text x=\"30\" y=\"60\" font-size=\"15\" fill=\"#222\">N₀</text><text x=\"18\" y=\"165\" font-size=\"15\" fill=\"#222\">N₀/4</text><text x=\"195\" y=\"210\" font-size=\"15\" fill=\"#222\">16</text><text x=\"75\" y=\"32\" font-size=\"15\" fill=\"#222\">N</text><text x=\"255\" y=\"210\" font-size=\"15\" fill=\"#222\">t/天</text></svg>",
+   "id": "mock-douyin16-phys2-1",
+   "no": "1",
+   "options": [
+    "A. 4天",
+    "B. 8天",
+    "C. 16天",
+    "D. 32天"
+   ],
+   "paperId": "mock-douyin16-phys2",
+   "province": "广东",
+   "score": 4,
+   "source": "抖音16批物理（2026年深圳市高三年级第一次调研考试物理，第1页）",
+   "stem": "患者服用碘131后，碘131会聚集到人体的甲状腺区域，可用于靶向治疗甲状腺疾病。碘131发生$\\beta$衰变，其原子核个数 $N$ 随时间变化关系如图所示。则碘131的半衰期为",
+   "subject": "物理",
+   "tags": [
+    "半衰期",
+    "衰变图像"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由万有引力提供向心力 $\\dfrac{GMm}{r^2}=m\\dfrac{4\\pi^2}{T^2}r$ 得 $M=\\dfrac{4\\pi^2r^3}{GT^2}$，故质量比 $\\dfrac{M_\\text{土}}{M_\\text{地}}=\\dfrac{3^3}{\\left(\\dfrac35\\right)^2}=75$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "万有引力定律的内容与公式",
+    "开普勒三定律及其应用"
+   ],
+   "id": "mock-douyin16-phys2-2",
+   "no": "2",
+   "options": [
+    "A. 225",
+    "B. 75",
+    "C. 5",
+    "D. 1.8"
+   ],
+   "paperId": "mock-douyin16-phys2",
+   "province": "广东",
+   "score": 4,
+   "source": "抖音16批物理（2026年深圳市高三年级第一次调研考试物理，第1页）",
+   "stem": "在人类星际移民探索中，中国科学家正将目光投向土星的卫星“土卫六”。土卫六绕土星、月球绕地球的运动均可视为匀速圆周运动，土卫六的轨道半径约为月球轨道半径的3倍，公转周期约为月球公转周期的$\\dfrac35$。土星与地球质量之比约为",
+   "subject": "物理",
+   "tags": [
+    "万有引力定律",
+    "匀速圆周运动",
+    "中心天体质量"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$ab$ 重心在中点 $d$。悬绳 $Od$ 与竖直方向夹角 $\\theta$ 满足 $\\sin\\theta=\\dfrac{l_{cd}}{l_{Od}}=\\dfrac12$，即 $\\theta=30^\\circ$。$ab$ 受重力 $G$、悬绳拉力及摇臂水平作用力 $F$ 而平衡，由力三角形 $F=G\\tan30^\\circ=\\dfrac{\\sqrt3}{3}G$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "共点力与平衡状态、平衡条件",
+    "三力平衡的解法（合成法、分解法、封闭三角形法）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/>\n<path d=\"M60 30 L300 30\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M120 30 L120 175\" stroke=\"#222\" stroke-dasharray=\"6 5\" fill=\"none\"/>\n<path d=\"M120 30 L235 175 M120 175 L235 175\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M235 120 L235 230\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"175\" r=\"5\" fill=\"white\" stroke=\"#222\"/><circle cx=\"235\" cy=\"175\" r=\"4\" fill=\"#222\"/>\n<text x=\"108\" y=\"25\" font-size=\"15\" fill=\"#222\">O</text><text x=\"100\" y=\"195\" font-size=\"15\" fill=\"#222\">c</text><text x=\"242\" y=\"180\" font-size=\"15\" fill=\"#222\">d</text><text x=\"242\" y=\"125\" font-size=\"15\" fill=\"#222\">a</text><text x=\"242\" y=\"235\" font-size=\"15\" fill=\"#222\">b</text>\n<text x=\"150\" y=\"160\" font-size=\"15\" fill=\"#222\">摇臂 cd</text><text x=\"245\" y=\"165\" font-size=\"13\" fill=\"#222\">手柄 ab（⊥cd）</text><text x=\"150\" y=\"90\" font-size=\"13\" fill=\"#222\">悬绳 Od</text><text x=\"60\" y=\"220\" font-size=\"13\" fill=\"#222\">l_Od = 2l_cd，c 在 O 正下方</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/>\n<path d=\"M60 30 L300 30\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M120 30 L120 175\" stroke=\"#222\" stroke-dasharray=\"6 5\" fill=\"none\"/>\n<path d=\"M120 30 L235 175 M120 175 L235 175\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M235 120 L235 230\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"175\" r=\"5\" fill=\"white\" stroke=\"#222\"/><circle cx=\"235\" cy=\"175\" r=\"4\" fill=\"#222\"/>\n<text x=\"108\" y=\"25\" font-size=\"15\" fill=\"#222\">O</text><text x=\"100\" y=\"195\" font-size=\"15\" fill=\"#222\">c</text><text x=\"242\" y=\"180\" font-size=\"15\" fill=\"#222\">d</text><text x=\"242\" y=\"125\" font-size=\"15\" fill=\"#222\">a</text><text x=\"242\" y=\"235\" font-size=\"15\" fill=\"#222\">b</text>\n<text x=\"150\" y=\"160\" font-size=\"15\" fill=\"#222\">摇臂 cd</text><text x=\"245\" y=\"165\" font-size=\"13\" fill=\"#222\">手柄 ab（⊥cd）</text><text x=\"150\" y=\"90\" font-size=\"13\" fill=\"#222\">悬绳 Od</text><text x=\"60\" y=\"220\" font-size=\"13\" fill=\"#222\">l_Od = 2l_cd，c 在 O 正下方</text></svg>",
+   "id": "mock-douyin16-phys2-3",
+   "no": "3",
+   "options": [
+    "A. $2G$",
+    "B. $\\sqrt3G$",
+    "C. $\\dfrac{\\sqrt3}{3}G$",
+    "D. $\\dfrac12G$"
+   ],
+   "paperId": "mock-douyin16-phys2",
+   "province": "广东",
+   "score": 4,
+   "source": "抖音16批物理（2026年深圳市高三年级第一次调研考试物理，第1页）",
+   "stem": "《天工开物》中记载了谷物脱壳工具——土碓（图甲）。如图乙所示，手柄 $ab$ 和摇臂 $cd$ 位于同一水平面内且相互垂直，$c$ 端通过光滑铰链相连，$d$ 为 $ab$ 中点，$c$ 位于悬点 $O$ 的正下方，$l_{Od}=2l_{cd}$，手柄 $ab$ 重力为 $G$ 且质量分布均匀，摇臂 $cd$ 质量忽略不计。人不施加作用力时 $ab$ 处于静止状态，则摇臂 $cd$ 对手柄 $ab$ 的作用力大小为",
+   "subject": "物理",
+   "tags": [
+    "共点力平衡",
+    "三力平衡",
+    "力三角形"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}

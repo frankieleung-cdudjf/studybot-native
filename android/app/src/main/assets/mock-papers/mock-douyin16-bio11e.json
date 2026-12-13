@@ -1,0 +1,74 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin16-bio11e",
+  "province": "",
+  "subject": "生物",
+  "totalScore": 100,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "过敏时血浆蛋白外渗，血浆胶体渗透压降低而非增大，C错误；A、B、D正确。",
+   "answer": "C",
+   "checkpointTags": [
+    "内环境的理化性质（渗透压、酸碱度、温度）",
+    "稳态失调的实例分析（组织水肿等）",
+    "血浆、组织液与淋巴液之间的关系"
+   ],
+   "id": "mock-douyin16-bio11e-1",
+   "no": "1",
+   "options": [
+    "A. 血浆胶体渗透压降低可引起组织水肿",
+    "B. 正常人大量饮用清水后，血浆晶体渗透压下降",
+    "C. 过敏反应中浆细胞释放组胺增大毛细血管壁通透性导致血浆胶体渗透压增大",
+    "D. 健康人内环境的每一种成分和渗透压等理化性质都是不断变化的"
+   ],
+   "paperId": "mock-douyin16-bio11e",
+   "province": "",
+   "score": 3,
+   "source": "抖音16批生物（2024-2025学年高二生物上学期期末模拟卷，第1页）",
+   "stem": "血浆渗透压的大小主要与无机盐和蛋白质的含量有关，由无机盐等小分子物质形成的渗透压为晶体渗透压，由蛋白质等大分子物质形成的渗透压为胶体渗透压。下列说法错误的是",
+   "subject": "生物",
+   "tags": [
+    "渗透压",
+    "组织水肿",
+    "过敏反应"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "e点为静息电位，细胞内K⁺增多使K⁺外流的浓度梯度增大，静息电位更负、e点下移，A正确；c~e为兴奋波前锋一侧，并非静息电位恢复过程，B错误；膜外电流方向与传导方向相反，C错误；动作电位幅度不随刺激强度增大而增大，D错误。",
+   "answer": "A",
+   "checkpointTags": [
+    "静息电位的形成",
+    "动作电位的形成与恢复",
+    "兴奋在神经纤维上的传导（电流表偏转问题）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 300\"><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><path d=\"M80 20 V250 H520\"/><path d=\"M80 110 H520\" stroke-dasharray=\"5 5\"/><path d=\"M80 225 C150 245 190 235 220 220 C250 205 255 70 300 55 C335 45 345 180 375 215 C400 240 470 235 520 235\"/><text x=\"25\" y=\"65\" font-size=\"16\" fill=\"#222\" stroke=\"none\">40</text><text x=\"35\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">0</text><text x=\"15\" y=\"240\" font-size=\"16\" fill=\"#222\" stroke=\"none\">-70</text><text x=\"205\" y=\"245\" font-size=\"17\" fill=\"#222\" stroke=\"none\">a</text><text x=\"245\" y=\"105\" font-size=\"17\" fill=\"#222\" stroke=\"none\">b</text><text x=\"305\" y=\"45\" font-size=\"17\" fill=\"#222\" stroke=\"none\">c</text><text x=\"350\" y=\"105\" font-size=\"17\" fill=\"#222\" stroke=\"none\">d</text><text x=\"395\" y=\"245\" font-size=\"17\" fill=\"#222\" stroke=\"none\">e</text><text x=\"300\" y=\"25\" font-size=\"16\" fill=\"#222\" stroke=\"none\">兴奋传导方向→</text><text x=\"330\" y=\"285\" font-size=\"15\" fill=\"#222\" stroke=\"none\">离刺激点的相对距离</text><text x=\"5\" y=\"160\" font-size=\"15\" fill=\"#222\" stroke=\"none\">膜电位(mV)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 300\"><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><path d=\"M80 20 V250 H520\"/><path d=\"M80 110 H520\" stroke-dasharray=\"5 5\"/><path d=\"M80 225 C150 245 190 235 220 220 C250 205 255 70 300 55 C335 45 345 180 375 215 C400 240 470 235 520 235\"/><text x=\"25\" y=\"65\" font-size=\"16\" fill=\"#222\" stroke=\"none\">40</text><text x=\"35\" y=\"115\" font-size=\"16\" fill=\"#222\" stroke=\"none\">0</text><text x=\"15\" y=\"240\" font-size=\"16\" fill=\"#222\" stroke=\"none\">-70</text><text x=\"205\" y=\"245\" font-size=\"17\" fill=\"#222\" stroke=\"none\">a</text><text x=\"245\" y=\"105\" font-size=\"17\" fill=\"#222\" stroke=\"none\">b</text><text x=\"305\" y=\"45\" font-size=\"17\" fill=\"#222\" stroke=\"none\">c</text><text x=\"350\" y=\"105\" font-size=\"17\" fill=\"#222\" stroke=\"none\">d</text><text x=\"395\" y=\"245\" font-size=\"17\" fill=\"#222\" stroke=\"none\">e</text><text x=\"300\" y=\"25\" font-size=\"16\" fill=\"#222\" stroke=\"none\">兴奋传导方向→</text><text x=\"330\" y=\"285\" font-size=\"15\" fill=\"#222\" stroke=\"none\">离刺激点的相对距离</text><text x=\"5\" y=\"160\" font-size=\"15\" fill=\"#222\" stroke=\"none\">膜电位(mV)</text></g></svg>",
+   "id": "mock-douyin16-bio11e-2",
+   "no": "2",
+   "options": [
+    "A. 细胞内液K⁺增多会导致e点下移",
+    "B. 图中c~e段表示静息电位重新恢复",
+    "C. 兴奋在神经纤维上的传导方向与膜外电流方向一致",
+    "D. 若适当增大刺激强度，则c点对应的动作电位值增大"
+   ],
+   "paperId": "mock-douyin16-bio11e",
+   "province": "",
+   "score": 3,
+   "source": "抖音16批生物（2024-2025学年高二生物上学期期末模拟卷，第1页）",
+   "stem": "某刺激产生的兴奋在枪乌贼神经纤维上的传导过程如图所示。下列叙述正确的是",
+   "subject": "生物",
+   "tags": [
+    "静息电位",
+    "动作电位",
+    "兴奋传导"
+   ],
+   "type": "单选",
+   "year": 2025
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin16-phys7",
+  "province": "内蒙古",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "平抛运动中只有重力做功，动能增加、重力势能减小，机械能守恒，A错；速度变化量 $\\Delta\\vec v=\\vec g t$ 方向始终竖直向下，B错；速度方向不断向竖直方向偏转，加速度恒为重力加速度、方向不变，C对；合力恒为重力，不变化，D错。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "平抛运动的特点与分解方法",
+    "动能与势能的转化"
+   ],
+   "id": "mock-douyin16-phys7-1",
+   "no": "1",
+   "options": [
+    "A. 水珠动能增加，机械能也增加",
+    "B. 水珠速度变化量的方向不断改变",
+    "C. 水珠速度方向不断改变，加速度方向不变",
+    "D. 水珠速度不断变化，说明它受到的合力也不断变化"
+   ],
+   "paperId": "mock-douyin16-phys7",
+   "province": "内蒙古",
+   "score": 4,
+   "source": "抖音16批物理（2026—2027学年度第一学期高三年级期中教学质量检测试卷物理，第1页）",
+   "stem": "泄水管沿水平方向向前喷出一股水流。水流可视为由许多小水珠组成，各水珠均做平抛运动（不计空气阻力）。在水珠落地前的过程中",
+   "subject": "物理",
+   "tags": [
+    "平抛运动",
+    "机械能守恒",
+    "速度变化量"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "气球受浮力、重力、水平风力和细绳拉力而平衡，$\\tan\\theta=\\dfrac{F_\\text{风}}{F_\\text{浮}-mg}$，风力增大时 $\\theta$ 增大，A对；细绳对气球的拉力沿绳指向配速员，斜向下，B错；浮力与重力的合力竖直向上，C错；绳断后气球在浮力、重力与风力作用下斜向上飞出，D错。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "共点力与平衡状态、平衡条件",
+    "三力平衡的解法（合成法、分解法、封闭三角形法）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/>\n<ellipse cx=\"105\" cy=\"55\" rx=\"34\" ry=\"42\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M118 92 L205 160\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M105 20 L105 130\" stroke=\"#222\" stroke-dasharray=\"6 5\" fill=\"none\"/>\n<path d=\"M205 160 L235 145 L250 180 L275 205 M235 145 L220 190 L195 215 M250 180 L225 205\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<circle cx=\"242\" cy=\"132\" r=\"12\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M40 218 L330 218\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"135\" font-size=\"15\" fill=\"#222\">θ</text><text x=\"255\" y=\"225\" font-size=\"13\" fill=\"#222\">配速员匀速领跑</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/>\n<ellipse cx=\"105\" cy=\"55\" rx=\"34\" ry=\"42\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M118 92 L205 160\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M105 20 L105 130\" stroke=\"#222\" stroke-dasharray=\"6 5\" fill=\"none\"/>\n<path d=\"M205 160 L235 145 L250 180 L275 205 M235 145 L220 190 L195 215 M250 180 L225 205\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<circle cx=\"242\" cy=\"132\" r=\"12\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><path d=\"M40 218 L330 218\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"135\" font-size=\"15\" fill=\"#222\">θ</text><text x=\"255\" y=\"225\" font-size=\"13\" fill=\"#222\">配速员匀速领跑</text></svg>",
+   "id": "mock-douyin16-phys7-2",
+   "no": "2",
+   "options": [
+    "A. 若水平风力增大，夹角 $\\theta$ 将增大",
+    "B. 细绳对气球的拉力方向沿绳斜向上",
+    "C. 气球所受浮力与重力的合力方向沿细绳",
+    "D. 细绳一旦断裂，气球将竖直向上飞出"
+   ],
+   "paperId": "mock-douyin16-phys7",
+   "province": "内蒙古",
+   "score": 4,
+   "source": "抖音16批物理（2026—2027学年度第一学期高三年级期中教学质量检测试卷物理，第1页）",
+   "stem": "在包头马拉松比赛中，配速员匀速领跑，身后用细绳系着一个氦气球。气球稳定地悬于身后，细绳与竖直方向成 $\\theta$ 角。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "共点力平衡",
+    "浮力",
+    "三力平衡"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "测力计示数 $F=1.0\\ \\mathrm{N}$。由方格图，橡皮筋方向的水平投影与竖直投影之比为 $1:3$。结点平衡时橡皮筋拉力的水平分量等于 $F$、竖直分量等于苹果重力 $G$，故 $\\dfrac{G}{F}=\\dfrac31$，$G=3.0\\ \\mathrm{N}$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "共点力与平衡状态、平衡条件",
+    "弹簧测力计的使用与读数规范",
+    "正交分解法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"380\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/>\n<path d=\"M70 30 L250 30 L250 210 L70 210 Z M130 30 L130 210 M190 30 L190 210 M70 90 L250 90 M70 150 L250 150\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M130 30 L190 180\" stroke=\"#222\" stroke-dasharray=\"7 5\" stroke-width=\"2\" fill=\"none\"/>\n<circle cx=\"190\" cy=\"180\" r=\"4\" fill=\"#222\"/><path d=\"M190 180 L245 180 M235 174 L248 180 L235 186\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<rect x=\"168\" y=\"196\" width=\"44\" height=\"26\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"182\" y=\"215\" font-size=\"15\" fill=\"#222\">m</text><text x=\"252\" y=\"175\" font-size=\"15\" fill=\"#222\">F</text>\n<text x=\"55\" y=\"235\" font-size=\"14\" fill=\"#222\">橡皮筋沿虚线，测力计示数 F=1.0 N</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"380\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/>\n<path d=\"M70 30 L250 30 L250 210 L70 210 Z M130 30 L130 210 M190 30 L190 210 M70 90 L250 90 M70 150 L250 150\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<path d=\"M130 30 L190 180\" stroke=\"#222\" stroke-dasharray=\"7 5\" stroke-width=\"2\" fill=\"none\"/>\n<circle cx=\"190\" cy=\"180\" r=\"4\" fill=\"#222\"/><path d=\"M190 180 L245 180 M235 174 L248 180 L235 186\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/>\n<rect x=\"168\" y=\"196\" width=\"44\" height=\"26\" stroke=\"#222\" fill=\"none\" stroke-width=\"2\"/><text x=\"182\" y=\"215\" font-size=\"15\" fill=\"#222\">m</text><text x=\"252\" y=\"175\" font-size=\"15\" fill=\"#222\">F</text>\n<text x=\"55\" y=\"235\" font-size=\"14\" fill=\"#222\">橡皮筋沿虚线，测力计示数 F=1.0 N</text></svg>",
+   "id": "mock-douyin16-phys7-3",
+   "no": "3",
+   "options": [
+    "A. $1.0\\mathrm{N}$",
+    "B. $2.0\\mathrm{N}$",
+    "C. $3.0\\mathrm{N}$",
+    "D. $4.0\\mathrm{N}$"
+   ],
+   "paperId": "mock-douyin16-phys7",
+   "province": "内蒙古",
+   "score": 4,
+   "source": "抖音16批物理（2026—2027学年度第一学期高三年级期中教学质量检测试卷物理，第1页）",
+   "stem": "某同学利用橡皮筋测量苹果重力，用轻绳悬挂苹果后，将绳系在橡皮筋底端，在橡皮筋底端施以水平向右的力 $F$，平衡时橡皮筋方向如图中虚线所示，拉力 $F$ 的大小为图中测力计的示数。则苹果的重力为",
+   "subject": "物理",
+   "tags": [
+    "共点力平衡",
+    "力的分解",
+    "测力计读数"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}

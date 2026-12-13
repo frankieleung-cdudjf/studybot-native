@@ -1,0 +1,74 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin16-bio11k",
+  "province": "",
+  "subject": "生物",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "种内竞争加剧既可提高死亡率，也可降低出生率，B错误；A、C、D正确。",
+   "answer": "B",
+   "checkpointTags": [
+    "种群的概念与种群密度",
+    "年龄结构和性别比例",
+    "种群数量特征之间的关系"
+   ],
+   "id": "mock-douyin16-bio11k-1",
+   "no": "1",
+   "options": [
+    "A. 调查该保护区内紫貂的种群密度可采用红外相机自动拍摄技术",
+    "B. 种内竞争加剧会造成种群死亡率上升，对种群的出生率没有影响",
+    "C. 若种群性别比例失衡，会通过影响出生率间接导致种群密度改变",
+    "D. 种群密度是种群最基本的数量特征，可反映一定时期的种群数量"
+   ],
+   "paperId": "mock-douyin16-bio11k",
+   "province": "",
+   "score": 3,
+   "source": "抖音16批生物（高二生物学，第1页）",
+   "stem": "紫貂是哺乳动物，常在树洞、石缝中筑巢。科研人员对某自然保护区内的紫貂种群进行长期监测，发现其种群密度、年龄结构、性别比例等特征会发生动态改变。下列叙述错误的是",
+   "subject": "生物",
+   "tags": [
+    "种群密度",
+    "种内竞争",
+    "性别比例"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "P值先升后降反映种内竞争等对种群数量的调节，A正确；bc段P>1，种群仍增长，B错误；cd段前期P>1种群仍增加，C错误；种群数量最大、竞争最激烈在P=1时而非c点，D错误。",
+   "answer": "A",
+   "checkpointTags": [
+    "出生率、死亡率与迁入率、迁出率",
+    "种群数量变化的综合分析",
+    "种群的\"S\"形增长与环境容纳量"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\"><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><path d=\"M80 20 V250 H470\"/><path d=\"M80 150 C150 100 220 65 300 65 H360 C390 65 395 190 440 215 C460 225 475 228 490 228\"/><text x=\"35\" y=\"155\" font-size=\"16\" fill=\"#222\" stroke=\"none\">1</text><text x=\"20\" y=\"90\" font-size=\"15\" fill=\"#222\" stroke=\"none\">P值</text><text x=\"90\" y=\"145\" font-size=\"16\" fill=\"#222\" stroke=\"none\">a</text><text x=\"285\" y=\"55\" font-size=\"16\" fill=\"#222\" stroke=\"none\">b</text><text x=\"355\" y=\"55\" font-size=\"16\" fill=\"#222\" stroke=\"none\">c</text><text x=\"445\" y=\"210\" font-size=\"16\" fill=\"#222\" stroke=\"none\">d</text><text x=\"440\" y=\"280\" font-size=\"15\" fill=\"#222\" stroke=\"none\">时间</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\"><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><path d=\"M80 20 V250 H470\"/><path d=\"M80 150 C150 100 220 65 300 65 H360 C390 65 395 190 440 215 C460 225 475 228 490 228\"/><text x=\"35\" y=\"155\" font-size=\"16\" fill=\"#222\" stroke=\"none\">1</text><text x=\"20\" y=\"90\" font-size=\"15\" fill=\"#222\" stroke=\"none\">P值</text><text x=\"90\" y=\"145\" font-size=\"16\" fill=\"#222\" stroke=\"none\">a</text><text x=\"285\" y=\"55\" font-size=\"16\" fill=\"#222\" stroke=\"none\">b</text><text x=\"355\" y=\"55\" font-size=\"16\" fill=\"#222\" stroke=\"none\">c</text><text x=\"445\" y=\"210\" font-size=\"16\" fill=\"#222\" stroke=\"none\">d</text><text x=\"440\" y=\"280\" font-size=\"15\" fill=\"#222\" stroke=\"none\">时间</text></g></svg>",
+   "id": "mock-douyin16-bio11k-2",
+   "no": "2",
+   "options": [
+    "A. P值变化反映出种内竞争能够调节种群数量",
+    "B. bc段P值相对稳定，说明种群数量相对稳定",
+    "C. ac段种群数量呈“S”形增长，cd段则逐渐下降",
+    "D. c点对应的时间该种群的种内竞争最为激烈"
+   ],
+   "paperId": "mock-douyin16-bio11k",
+   "province": "",
+   "score": 3,
+   "source": "抖音16批生物（高二生物学，第1页）",
+   "stem": "下图为封闭环境中某生物种群出生率/死亡率的值（P值）随时间的变化曲线，不考虑种群的迁入和迁出。下列叙述正确的是",
+   "subject": "生物",
+   "tags": [
+    "出生率死亡率",
+    "种内竞争",
+    "种群数量"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}
