@@ -1,0 +1,455 @@
+{
+ "answerNote": "原图7页无答案；15题全部独立求解自制解析，无跳过。实验题与计算题单题分值卷面未逐题标注，按实验14分（6加8）、计算40分（14加10加16）分配，总分100分。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs18-physics-xuanbi2-unit1-2026-11",
+  "province": "选必二第一章",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "两环相邻部分电流方向相同，同向电流相互吸引，故两环相互吸引。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "两平行通电导线之间的相互作用",
+    "安培力的方向——左手定则"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><line x1=\"80\" y1=\"25\" x2=\"240\" y2=\"25\"/><line x1=\"140\" y1=\"25\" x2=\"140\" y2=\"70\"/><line x1=\"180\" y1=\"25\" x2=\"180\" y2=\"70\"/><ellipse cx=\"140\" cy=\"115\" rx=\"28\" ry=\"48\"/><ellipse cx=\"180\" cy=\"115\" rx=\"28\" ry=\"48\"/><path d=\"M168 140 a10 14 0 0 1 0 18\"/><polygon points=\"168,162 162,150 174,150\" fill=\"black\"/><text x=\"132\" y=\"185\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">I₁</text><text x=\"188\" y=\"185\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">I₂</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><line x1=\"80\" y1=\"25\" x2=\"240\" y2=\"25\"/><line x1=\"140\" y1=\"25\" x2=\"140\" y2=\"70\"/><line x1=\"180\" y1=\"25\" x2=\"180\" y2=\"70\"/><ellipse cx=\"140\" cy=\"115\" rx=\"28\" ry=\"48\"/><ellipse cx=\"180\" cy=\"115\" rx=\"28\" ry=\"48\"/><path d=\"M168 140 a10 14 0 0 1 0 18\"/><polygon points=\"168,162 162,150 174,150\" fill=\"black\"/><text x=\"132\" y=\"185\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">I₁</text><text x=\"188\" y=\"185\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">I₂</text></g></svg>",
+   "id": "mock-xhs18-physics-xuanbi2-unit1-2026-11-1",
+   "no": "1",
+   "options": [
+    "A. 两导线环相互吸引",
+    "B. 两导线环相互排斥",
+    "C. 两导线环无相互作用力",
+    "D. 两导线环先吸引后排斥"
+   ],
+   "paperId": "mock-xhs18-physics-xuanbi2-unit1-2026-11",
+   "province": "选必二第一章",
+   "score": 4,
+   "source": "小红书18批物理选必二安培力单元第1题",
+   "stem": "用两根细线把两个完全相同的圆形导线环悬挂起来，让二者等高平行放置，如图所示，当两导线环中通入方向相同的电流$I_1$、$I_2$时，则有（　）。（图示：两圆环等高平行悬挂，电流方向相同）",
+   "subject": "物理",
+   "tags": [
+    "安培力",
+    "同向电流吸引"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "上方半径$r_1$为下方半径$r_2$的2倍。动能损失一半，穿越后速度变为原来的$\\dfrac{1}{\\sqrt2}$。由$r=\\dfrac{mv}{|q|B}$得$\\dfrac{r_1}{r_2}=\\dfrac{v_1}{v_2}\\cdot\\dfrac{B_{下}}{B_{上}}=2$，即$\\sqrt2\\cdot\\dfrac{B_{下}}{B_{上}}=2$，故$B_{上}:B_{下}=1:\\sqrt2=\\sqrt2:2$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "匀速圆周运动的半径与周期",
+    "半径的确定与几何关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><line x1=\"35\" y1=\"120\" x2=\"295\" y2=\"120\"/><path d=\"M80 120 A75 75 0 0 1 230 120\"/><path d=\"M230 120 A37 37 0 0 1 155 120\"/><text x=\"45\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">M</text><text x=\"285\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">N</text><text x=\"80\" y=\"140\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><text x=\"155\" y=\"140\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"230\" y=\"140\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Q</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><line x1=\"35\" y1=\"120\" x2=\"295\" y2=\"120\"/><path d=\"M80 120 A75 75 0 0 1 230 120\"/><path d=\"M230 120 A37 37 0 0 1 155 120\"/><text x=\"45\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">M</text><text x=\"285\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">N</text><text x=\"80\" y=\"140\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><text x=\"155\" y=\"140\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"230\" y=\"140\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Q</text></g></svg>",
+   "id": "mock-xhs18-physics-xuanbi2-unit1-2026-11-2",
+   "no": "2",
+   "options": [
+    "A. $1:2$",
+    "B. $2:1$",
+    "C. $\\sqrt2:2$",
+    "D. $\\sqrt2:1$"
+   ],
+   "paperId": "mock-xhs18-physics-xuanbi2-unit1-2026-11",
+   "province": "选必二第一章",
+   "score": 4,
+   "source": "小红书18批物理选必二安培力单元第2题",
+   "stem": "如图所示，$MN$为铝质薄平板，铝板上方和下方分别有垂直于纸面的匀强磁场（未画出）。一带电粒子从紧贴铝板上表面的$P$点垂直于铝板向上射出，从$Q$点穿越铝板后到达$PQ$的中点$O$。已知粒子穿越铝板时，其动能损失一半，速度方向和电荷量不变，不计重力。铝板上方和下方的磁感应强度大小之比（　）。（图示：上方轨迹为以$PQ$为直径的半圆，下方轨迹为以$QO$为直径的半圆）",
+   "subject": "物理",
+   "tags": [
+    "洛伦兹力",
+    "圆周运动半径"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "导线与磁场平行时不受力而磁感应强度不为零，A错误。磁感应强度方向与安培力方向垂直，B错误。小磁针静止时N极指向即磁感应强度方向，C正确。$B$由磁场本身决定，与$F$、$IL$无关，D错误。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "磁感应强度的引入",
+    "定义式 B=F/(IL) 的适用条件",
+    "磁感应强度是矢量及其叠加"
+   ],
+   "id": "mock-xhs18-physics-xuanbi2-unit1-2026-11-3",
+   "no": "3",
+   "options": [
+    "A. 将一小段通电导线置于磁场中某处，若该导线不受磁场力，则说明此处的磁感应强度为零",
+    "B. 磁感应强度的方向与置于该处的通电导线受到的磁场力的方向相同",
+    "C. 将小磁针放在磁场中某处，小磁针静止时N极所指的方向就是该处磁感应强度的方向",
+    "D. 根据磁感应强度的定义式$B=\\dfrac{F}{IL}$可知，$B$与$F$成正比，与$IL$成反比"
+   ],
+   "paperId": "mock-xhs18-physics-xuanbi2-unit1-2026-11",
+   "province": "选必二第一章",
+   "score": 4,
+   "source": "小红书18批物理选必二安培力单元第3题",
+   "stem": "关于磁场的认识，下列说法正确的是（　）。",
+   "subject": "物理",
+   "tags": [
+    "磁感应强度",
+    "磁场方向"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$A$、$C$电流反向，相互排斥，A错误。$B$受$A$的排斥力向右、受$C$的吸引力指向$C$，合力不指向$O$，B错误。由右手定则叠加，$O$处磁场方向不是水平向右，C错误。$B$、$C$在其中点处磁场等大反向抵消，$A$在该点的磁场方向由$B$指向$C$，D正确。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "两平行通电导线之间的相互作用",
+    "磁感应强度是矢量及其叠加",
+    "安培力的方向——左手定则"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><polygon points=\"90,45 230,45 160,160 90,45\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"45\" r=\"16\" fill=\"white\"/><circle cx=\"230\" cy=\"45\" r=\"16\" fill=\"white\"/><circle cx=\"160\" cy=\"160\" r=\"16\" fill=\"white\"/><text x=\"90\" y=\"50\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"230\" y=\"50\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"160\" y=\"165\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"70\" y=\"35\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"250\" y=\"35\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"160\" y=\"190\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"160\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><polygon points=\"90,45 230,45 160,160 90,45\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"45\" r=\"16\" fill=\"white\"/><circle cx=\"230\" cy=\"45\" r=\"16\" fill=\"white\"/><circle cx=\"160\" cy=\"160\" r=\"16\" fill=\"white\"/><text x=\"90\" y=\"50\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"230\" y=\"50\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"160\" y=\"165\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"70\" y=\"35\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"250\" y=\"35\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"160\" y=\"190\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"160\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text></g></svg>",
+   "id": "mock-xhs18-physics-xuanbi2-unit1-2026-11-4",
+   "no": "4",
+   "options": [
+    "A. $A$、$C$输电线缆相互吸引",
+    "B. 输电线缆$B$所受安培力方向指向$O$点",
+    "C. 输电线缆$A$、$B$、$C$在正三角形中心$O$处的磁感应强度方向水平向右",
+    "D. 输电线缆$A$、$B$、$C$在$B$、$C$连线中点处的磁感应强度方向由$B$指向$C$"
+   ],
+   "paperId": "mock-xhs18-physics-xuanbi2-unit1-2026-11",
+   "province": "选必二第一章",
+   "score": 4,
+   "source": "小红书18批物理选必二安培力单元第4题",
+   "stem": "《大国重器》节目介绍的GIL输电系统的三相共箱技术，如图甲所示，管道内部有三根绝缘超高压输电线缆平行且间距相等，截面图如图乙所示，上方两根输电线缆$A$、$B$圆心连线水平，某时刻$B$、$C$中电流方向垂直于纸面向外，$A$中电流方向垂直于纸面向里，$A$、$B$、$C$中电流大小均为$I$，则（　）。（图示：$A$左上、$B$右上、$C$正下方，三者构成正三角形，$O$为中心）",
+   "subject": "物理",
+   "tags": [
+    "通电导线磁场叠加",
+    "安培力"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "安培力水平分量$BIL\\sin\\theta$，竖直分量$BIL\\cos\\theta$向上，支持力$N=mg-BIL\\cos\\theta$。静止须$BIL\\sin\\theta\\le\\mu(mg-BIL\\cos\\theta)$。代入$B=0.2\\ \\mathrm T$、$L=0.5\\ \\mathrm m$、$\\sin\\theta=0.6$、$\\cos\\theta=0.8$得$I\\le2.5\\ \\mathrm A$。总电阻至少$\\dfrac{6}{2.5}\\ \\Omega=2.4\\ \\Omega$，电阻箱最小阻值为$2.4\\ \\Omega-0.4\\ \\Omega=2\\ \\Omega$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "安培力作用下导体的平衡问题",
+    "安培力的大小",
+    "安培力与电流方向、磁场方向的空间关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><line x1=\"70\" y1=\"55\" x2=\"275\" y2=\"55\"/><line x1=\"70\" y1=\"145\" x2=\"275\" y2=\"145\"/><line x1=\"225\" y1=\"35\" x2=\"195\" y2=\"165\"/><line x1=\"70\" y1=\"55\" x2=\"45\" y2=\"100\"/><line x1=\"45\" y1=\"100\" x2=\"70\" y2=\"145\"/><line x1=\"210\" y1=\"70\" x2=\"255\" y2=\"30\"/><polygon points=\"258,26 244,30 252,42\" fill=\"black\"/><line x1=\"195\" y1=\"70\" x2=\"245\" y2=\"70\" stroke-dasharray=\"4 3\"/><text x=\"235\" y=\"35\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"185\" y=\"180\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"262\" y=\"35\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"225\" y=\"65\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">θ</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><line x1=\"70\" y1=\"55\" x2=\"275\" y2=\"55\"/><line x1=\"70\" y1=\"145\" x2=\"275\" y2=\"145\"/><line x1=\"225\" y1=\"35\" x2=\"195\" y2=\"165\"/><line x1=\"70\" y1=\"55\" x2=\"45\" y2=\"100\"/><line x1=\"45\" y1=\"100\" x2=\"70\" y2=\"145\"/><line x1=\"210\" y1=\"70\" x2=\"255\" y2=\"30\"/><polygon points=\"258,26 244,30 252,42\" fill=\"black\"/><line x1=\"195\" y1=\"70\" x2=\"245\" y2=\"70\" stroke-dasharray=\"4 3\"/><text x=\"235\" y=\"35\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"185\" y=\"180\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"262\" y=\"35\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"225\" y=\"65\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">θ</text></g></svg>",
+   "id": "mock-xhs18-physics-xuanbi2-unit1-2026-11-5",
+   "no": "5",
+   "options": [
+    "A. $1\\ \\Omega$",
+    "B. $1.5\\ \\Omega$",
+    "C. $2\\ \\Omega$",
+    "D. $4\\ \\Omega$"
+   ],
+   "paperId": "mock-xhs18-physics-xuanbi2-unit1-2026-11",
+   "province": "选必二第一章",
+   "score": 4,
+   "source": "小红书18批物理选必二安培力单元第5题",
+   "stem": "如图所示，与电源、电阻箱连接的水平导轨固定在匀强磁场中，磁场的磁感应强度大小为$0.2\\ \\mathrm T$、方向与导轨所在平面的夹角为$\\theta$。质量为$0.05\\ \\mathrm{kg}$的金属杆垂直于导轨和磁场放置，金属杆接入电路中的长度为$0.5\\ \\mathrm m$。已知电源的电动势为$6\\ \\mathrm V$，内阻为$0.4\\ \\Omega$，金属杆与水平导轨间的动摩擦因数为$0.5$且最大静摩擦力等于滑动摩擦力，$\\sin\\theta=0.6$，取重力加速度大小$g=10\\ \\mathrm{m\\cdot s^{-2}}$，不计金属杆和导轨的电阻。若金属杆始终静止，则电阻箱接入电路的最小阻值为（　）。（图示：磁场斜向上与导轨平面成$\\theta$角，安培力竖直分量向上）",
+   "subject": "物理",
+   "tags": [
+    "安培力平衡",
+    "摩擦力"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "回旋加速器出射速度由磁场和半径决定，与加速电压无关，A错误。图2中$a$轨迹半径较大，比荷较小，B错误。避雷针尖端放电中和云层电荷，C正确。电源靠非静电力做功，D错误。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "回旋加速器的相关计算",
+    "质谱仪的计算",
+    "尖端放电与避雷针",
+    "电动势的物理意义与定义式 E=W非/q"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><ellipse cx=\"75\" cy=\"95\" rx=\"55\" ry=\"35\"/><line x1=\"75\" y1=\"60\" x2=\"75\" y2=\"130\"/><path d=\"M150 60 h70 M150 60 v25 M220 60 v25\"/><path d=\"M160 105 Q190 160 235 105 M175 105 Q200 140 235 105\" stroke-dasharray=\"4 3\"/><rect x=\"255\" y=\"45\" width=\"35\" height=\"85\"/><text x=\"75\" y=\"155\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图1</text><text x=\"195\" y=\"180\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图2</text><text x=\"272\" y=\"155\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图3</text><text x=\"160\" y=\"100\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"195\" y=\"100\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><ellipse cx=\"75\" cy=\"95\" rx=\"55\" ry=\"35\"/><line x1=\"75\" y1=\"60\" x2=\"75\" y2=\"130\"/><path d=\"M150 60 h70 M150 60 v25 M220 60 v25\"/><path d=\"M160 105 Q190 160 235 105 M175 105 Q200 140 235 105\" stroke-dasharray=\"4 3\"/><rect x=\"255\" y=\"45\" width=\"35\" height=\"85\"/><text x=\"75\" y=\"155\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图1</text><text x=\"195\" y=\"180\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图2</text><text x=\"272\" y=\"155\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">图3</text><text x=\"160\" y=\"100\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"195\" y=\"100\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text></g></svg>",
+   "id": "mock-xhs18-physics-xuanbi2-unit1-2026-11-6",
+   "no": "6",
+   "options": [
+    "A. 图1中，交流电压$U$越大，粒子出射速度越大",
+    "B. 图2中，粒子$a$的比荷大于$b$的比荷",
+    "C. 图3中，避雷针通过尖端放电，将金属棒内电荷释放至大气，中和空气中的电荷",
+    "D. 图4中，电源通过静电力做功将其他形式的能转化为电势能"
+   ],
+   "paperId": "mock-xhs18-physics-xuanbi2-unit1-2026-11",
+   "province": "选必二第一章",
+   "score": 4,
+   "source": "小红书18批物理选必二安培力单元第6题",
+   "stem": "有关下列四幅图的描述正确的是（　）。（图示：图1为回旋加速器，图2为质谱仪，图3为建筑物避雷针，图4为电源与外电路构成的闭合回路）",
+   "subject": "物理",
+   "tags": [
+    "回旋加速器",
+    "质谱仪",
+    "尖端放电",
+    "电源"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由左手定则正离子向上极板偏转，上极板带正电，A正确。负载电流由$a$经电阻流向$b$，B错误。稳定时$q vB=q\\dfrac{U}{d}$，电动势$E=Bdv$，C错误。等效内阻$r=\\dfrac{E}{I}-R=\\dfrac{Bdv}{I}-R$，D错误。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "磁流体发电机",
+    "洛伦兹力的方向",
+    "带电粒子在复合场中的直线与圆周运动"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><polygon points=\"45,70 105,45 105,105 45,130\"/><polygon points=\"235,45 295,70 295,130 235,105\"/><polygon points=\"125,75 215,60 215,85 125,100\"/><polygon points=\"125,125 215,110 215,135 125,150\"/><path d=\"M90 150 L150 105 M115 155 L175 110\" stroke-dasharray=\"4 3\"/><circle cx=\"245\" cy=\"45\" r=\"12\" fill=\"white\"/><text x=\"65\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">N</text><text x=\"265\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><text x=\"245\" y=\"50\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"275\" y=\"70\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R</text><text x=\"95\" y=\"175\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">等离子体</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><polygon points=\"45,70 105,45 105,105 45,130\"/><polygon points=\"235,45 295,70 295,130 235,105\"/><polygon points=\"125,75 215,60 215,85 125,100\"/><polygon points=\"125,125 215,110 215,135 125,150\"/><path d=\"M90 150 L150 105 M115 155 L175 110\" stroke-dasharray=\"4 3\"/><circle cx=\"245\" cy=\"45\" r=\"12\" fill=\"white\"/><text x=\"65\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">N</text><text x=\"265\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><text x=\"245\" y=\"50\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"275\" y=\"70\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R</text><text x=\"95\" y=\"175\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">等离子体</text></g></svg>",
+   "id": "mock-xhs18-physics-xuanbi2-unit1-2026-11-7",
+   "no": "7",
+   "options": [
+    "A. 上极板带正电",
+    "B. 有电流从$b$经电阻流向$a$",
+    "C. 产生的电动势大小为$BLv$",
+    "D. 板间等离子体的等效阻值为$\\dfrac{BLv}{I}-R$"
+   ],
+   "paperId": "mock-xhs18-physics-xuanbi2-unit1-2026-11",
+   "province": "选必二第一章",
+   "score": 4,
+   "source": "小红书18批物理选必二安培力单元第7题",
+   "stem": "磁流体发电技术就是用燃料直接加热成易于电离的气体，使之在$2000^\\circ\\mathrm C$的高温下电离成导电的等离子体，与磁场相互作用而产生电能。如图所示，等离子体以速度$v$进入两平行极板之间的区域，两金属板的板长均为$L$，且处于正对状态，板间距离为$d$，金属板的正对面积为$S$。磁感应强度为$B$的匀强磁场方向垂直于等离子体初速度方向，且与极板平行，负载电阻为$R$。当稳定发电时，理想电流表的示数为$I$。当稳定发电时，下列说法正确的是（　）。（图示：N极在左、S极在右，上极板经电流表接负载电阻上端$a$，下极板接下端$b$，等离子体射入方向与磁场垂直）",
+   "subject": "物理",
+   "tags": [
+    "磁流体发电机",
+    "洛伦兹力"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "加速后$qU=\\dfrac{1}{2}mv²$，轨迹半径$r=\\dfrac{mv}{qB}$，$x=2r=\\dfrac{2}{B}\\sqrt{\\dfrac{2mU}{q}}$，$x$与$\\sqrt{\\dfrac{m}{q}}$成正比。同位素电荷量相同，$x$越大质量越大，A正确、B错误。$x$相同则比荷相同，C正确；质量不一定相同，D错误。故选AC。",
+   "answer": "AC",
+   "checkpointTags": [
+    "质谱仪的原理",
+    "质谱仪的计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><rect x=\"60\" y=\"35\" width=\"210\" height=\"105\"/><text x=\"85\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"85\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"85\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"120\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"120\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"120\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"155\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"155\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"155\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"190\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"190\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"190\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"225\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"225\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"225\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"260\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"260\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"260\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><path d=\"M110 140 A55 55 0 0 1 220 140\"/><line x1=\"110\" y1=\"140\" x2=\"110\" y2=\"175\"/><line x1=\"220\" y1=\"140\" x2=\"245\" y2=\"140\"/><text x=\"95\" y=\"165\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><text x=\"235\" y=\"130\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><rect x=\"60\" y=\"35\" width=\"210\" height=\"105\"/><text x=\"85\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"85\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"85\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"120\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"120\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"120\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"155\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"155\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"155\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"190\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"190\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"190\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"225\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"225\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"225\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"260\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"260\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"260\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><path d=\"M110 140 A55 55 0 0 1 220 140\"/><line x1=\"110\" y1=\"140\" x2=\"110\" y2=\"175\"/><line x1=\"220\" y1=\"140\" x2=\"245\" y2=\"140\"/><text x=\"95\" y=\"165\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><text x=\"235\" y=\"130\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text></g></svg>",
+   "id": "mock-xhs18-physics-xuanbi2-unit1-2026-11-8",
+   "no": "8",
+   "options": [
+    "A. 若离子束是同位素，则$x$越大，离子的质量越大",
+    "B. 若离子束是同位素，则$x$越大，离子的质量越小",
+    "C. 只要$x$相同，则离子的比荷一定相等",
+    "D. 只要$x$相同，则离子的质量一定相等"
+   ],
+   "paperId": "mock-xhs18-physics-xuanbi2-unit1-2026-11",
+   "province": "选必二第一章",
+   "score": 6,
+   "source": "小红书18批物理选必二安培力单元第8题",
+   "stem": "质谱仪是一种测定带电粒子质量和分析同位素的重要工具，它的构造和原理如图，离子源$S$产生的各种不同正离子束（速度可看作0），经加速电场加速后垂直进入有界匀强磁场，到达记录它的照相底片$P$上，设离子在$P$上的位置到进入磁场处的距离为$x$，可以判断（　）。（图示：正离子加速后进入磁场做半圆运动打在底片上）",
+   "subject": "物理",
+   "tags": [
+    "质谱仪",
+    "同位素",
+    "比荷"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "海水通电后受安培力向后，船获得向前的反作用推力，A错误。电源电动势影响海水电流大小从而影响推力，B正确。船前进须海水受力向左，由左手定则海水中电流由$AB$流向$CD$，$AB$接正极，C错误。改变电源极性可改变电流和推力方向，D正确。故选BD。",
+   "answer": "BD",
+   "checkpointTags": [
+    "安培力的方向——左手定则",
+    "安培力的大小"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><rect x=\"55\" y=\"45\" width=\"180\" height=\"105\"/><text x=\"80\" y=\"70\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"80\" y=\"102\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"80\" y=\"134\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"115\" y=\"70\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"115\" y=\"102\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"115\" y=\"134\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"150\" y=\"70\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"150\" y=\"102\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"150\" y=\"134\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"185\" y=\"70\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"185\" y=\"102\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"185\" y=\"134\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"220\" y=\"70\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"220\" y=\"102\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"220\" y=\"134\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><polygon points=\"235,45 300,97 235,150\"/><line x1=\"55\" y1=\"45\" x2=\"235\" y2=\"45\"/><line x1=\"55\" y1=\"150\" x2=\"235\" y2=\"150\"/><text x=\"45\" y=\"40\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"240\" y=\"40\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text><text x=\"45\" y=\"165\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"240\" y=\"165\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"262\" y=\"102\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">船头</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><rect x=\"55\" y=\"45\" width=\"180\" height=\"105\"/><text x=\"80\" y=\"70\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"80\" y=\"102\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"80\" y=\"134\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"115\" y=\"70\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"115\" y=\"102\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"115\" y=\"134\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"150\" y=\"70\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"150\" y=\"102\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"150\" y=\"134\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"185\" y=\"70\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"185\" y=\"102\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"185\" y=\"134\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"220\" y=\"70\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"220\" y=\"102\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"220\" y=\"134\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><polygon points=\"235,45 300,97 235,150\"/><line x1=\"55\" y1=\"45\" x2=\"235\" y2=\"45\"/><line x1=\"55\" y1=\"150\" x2=\"235\" y2=\"150\"/><text x=\"45\" y=\"40\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"240\" y=\"40\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text><text x=\"45\" y=\"165\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"240\" y=\"165\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"262\" y=\"102\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">船头</text></g></svg>",
+   "id": "mock-xhs18-physics-xuanbi2-unit1-2026-11-9",
+   "no": "9",
+   "options": [
+    "A. 船的动力来自于海水对超导线圈的作用力",
+    "B. 船所获得的推力，与电源的电动势有关",
+    "C. 要使船前进，图中$CD$应接电源的正极",
+    "D. 仅改变电源的正负极，可以控制船的前进和后退"
+   ],
+   "paperId": "mock-xhs18-physics-xuanbi2-unit1-2026-11",
+   "province": "选必二第一章",
+   "score": 6,
+   "source": "小红书18批物理选必二安培力单元第9题",
+   "stem": "超导电磁船是一种不需要螺旋桨推进的低噪声新型船，如图所示是电磁船的简化俯视图，$AB$和$CD$是与电源相连的导体板，$AB$与$CD$之间部分区域浸没在海水中，固定在船上的超导线圈（其独立电路部分未画出）产生垂直纸面向里的匀强磁场，下列说法正确的是（　）。（图示：俯视图中$CD$在上、$AB$在下，船头向右，磁场垂直纸面向里）",
+   "subject": "物理",
+   "tags": [
+    "电磁推进",
+    "安培力"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "轨迹半径$r=\\dfrac{mv}{|q|B}=0.3\\ \\mathrm m=R$。正电粒子轨迹圆心在入射点正上方，轨迹恒过$b$点，出射方向随入射位置变化，A错误、B正确。负电粒子轨迹圆心在入射点正下方，轨迹恒过$e$点，C正确。周期$T=\\dfrac{2\\pi m}{|q|B}=12\\pi\\times10^{-4}\\ \\mathrm s$，负电粒子最长转过半圆，时间为$\\dfrac{T}{2}=6\\pi\\times10^{-4}\\ \\mathrm s$，D正确。故选BCD。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "磁聚焦与磁发散",
+    "带电粒子在有界磁场中的运动",
+    "轨迹的描绘与运动时间",
+    "匀速圆周运动的半径与周期"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><path d=\"M70 160 L70 55 A85 85 0 0 1 155 40 L155 190 A85 85 0 0 0 240 105 A85 85 0 0 0 155 40\" /><line x1=\"70\" y1=\"160\" x2=\"155\" y2=\"160\"/><line x1=\"155\" y1=\"40\" x2=\"155\" y2=\"190\"/><text x=\"95\" y=\"75\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"95\" y=\"107\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"95\" y=\"139\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"127\" y=\"75\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"127\" y=\"107\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"127\" y=\"139\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"159\" y=\"75\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"159\" y=\"107\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"159\" y=\"139\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"191\" y=\"75\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"191\" y=\"107\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"191\" y=\"139\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><line x1=\"15\" y1=\"70\" x2=\"60\" y2=\"70\"/><polygon points=\"65,70 53,64 53,76\" fill=\"black\"/><line x1=\"15\" y1=\"120\" x2=\"60\" y2=\"120\"/><polygon points=\"65,120 53,114 53,126\" fill=\"black\"/><text x=\"62\" y=\"50\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"155\" y=\"32\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"60\" y=\"178\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"148\" y=\"178\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">f</text><text x=\"155\" y=\"205\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">e</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><path d=\"M70 160 L70 55 A85 85 0 0 1 155 40 L155 190 A85 85 0 0 0 240 105 A85 85 0 0 0 155 40\" /><line x1=\"70\" y1=\"160\" x2=\"155\" y2=\"160\"/><line x1=\"155\" y1=\"40\" x2=\"155\" y2=\"190\"/><text x=\"95\" y=\"75\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"95\" y=\"107\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"95\" y=\"139\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"127\" y=\"75\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"127\" y=\"107\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"127\" y=\"139\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"159\" y=\"75\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"159\" y=\"107\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"159\" y=\"139\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"191\" y=\"75\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"191\" y=\"107\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"191\" y=\"139\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><line x1=\"15\" y1=\"70\" x2=\"60\" y2=\"70\"/><polygon points=\"65,70 53,64 53,76\" fill=\"black\"/><line x1=\"15\" y1=\"120\" x2=\"60\" y2=\"120\"/><polygon points=\"65,120 53,114 53,126\" fill=\"black\"/><text x=\"62\" y=\"50\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"155\" y=\"32\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"60\" y=\"178\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"148\" y=\"178\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">f</text><text x=\"155\" y=\"205\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">e</text></g></svg>",
+   "id": "mock-xhs18-physics-xuanbi2-unit1-2026-11-10",
+   "no": "10",
+   "options": [
+    "A. 若粒子带正电，所有粒子射出磁场时的速度方向都平行",
+    "B. 若粒子带正电，所有粒子出射点都在$b$点",
+    "C. 若粒子带负电，所有粒子出射点都在$e$点",
+    "D. 所有粒子在磁场中运动的最长时间为$6\\pi\\times10^{-4}\\ \\mathrm s$"
+   ],
+   "paperId": "mock-xhs18-physics-xuanbi2-unit1-2026-11",
+   "province": "选必二第一章",
+   "score": 6,
+   "source": "小红书18批物理选必二安培力单元第10题",
+   "stem": "如图，以$f$为圆心、半径为$R=0.3\\ \\mathrm m$的四分之三圆弧区域内有方向垂直纸面向里的匀强磁场，磁感应强度$B=0.25\\ \\mathrm T$。一群不计重力、质量$m=3\\times10^{-9}\\ \\mathrm{kg}$、电荷量$q=2\\times10^{-5}\\ \\mathrm C$的带电粒子垂直于$Oa$边以$v=5\\times10^2\\ \\mathrm{m\\cdot s^{-1}}$的速度射入磁场区域。下列判断正确的是（　）。（图示：缺失左下四分之一的四分之三圆区域，$b$为最高点，$e$为最低点，粒子自左向右射入）",
+   "subject": "物理",
+   "tags": [
+    "磁聚焦",
+    "有界磁场",
+    "运动时间"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）若载流子带正电，沿电流方向运动时受洛伦兹力向上，上表面电势高，3点为正；若为电子，上表面聚集电子电势低。故该金属是锌。（2）稳定时$q\\dfrac{U}{b}=qvB$，得$U=vBb$。电流$I=nqvbd$，代入$U=K\\dfrac{IB}{d}$比较得$K=\\dfrac{1}{nq}$。",
+   "answer": "（1）锌；（2）$vBb$，$\\dfrac{1}{nq}$",
+   "checkpointTags": [
+    "霍尔效应",
+    "霍尔元件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><polygon points=\"70,75 245,75 270,50 95,50\"/><polygon points=\"70,75 245,75 245,125 70,125\"/><line x1=\"35\" y1=\"95\" x2=\"65\" y2=\"95\"/><polygon points=\"70,95 58,89 58,101\" fill=\"black\"/><line x1=\"245\" y1=\"100\" x2=\"290\" y2=\"100\"/><polygon points=\"295,100 283,94 283,106\" fill=\"black\"/><line x1=\"160\" y1=\"62\" x2=\"160\" y2=\"30\"/><line x1=\"160\" y1=\"125\" x2=\"160\" y2=\"160\"/><line x1=\"205\" y1=\"65\" x2=\"235\" y2=\"35\"/><polygon points=\"238,31 226,35 233,46\" fill=\"black\"/><text x=\"28\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1</text><text x=\"300\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2</text><text x=\"160\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">3</text><text x=\"160\" y=\"178\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">4</text><text x=\"245\" y=\"35\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"225\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"82\" y=\"45\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">d</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><polygon points=\"70,75 245,75 270,50 95,50\"/><polygon points=\"70,75 245,75 245,125 70,125\"/><line x1=\"35\" y1=\"95\" x2=\"65\" y2=\"95\"/><polygon points=\"70,95 58,89 58,101\" fill=\"black\"/><line x1=\"245\" y1=\"100\" x2=\"290\" y2=\"100\"/><polygon points=\"295,100 283,94 283,106\" fill=\"black\"/><line x1=\"160\" y1=\"62\" x2=\"160\" y2=\"30\"/><line x1=\"160\" y1=\"125\" x2=\"160\" y2=\"160\"/><line x1=\"205\" y1=\"65\" x2=\"235\" y2=\"35\"/><polygon points=\"238,31 226,35 233,46\" fill=\"black\"/><text x=\"28\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1</text><text x=\"300\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2</text><text x=\"160\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">3</text><text x=\"160\" y=\"178\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">4</text><text x=\"245\" y=\"35\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"225\" y=\"105\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"82\" y=\"45\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">d</text></g></svg>",
+   "id": "mock-xhs18-physics-xuanbi2-unit1-2026-11-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs18-physics-xuanbi2-unit1-2026-11",
+   "province": "选必二第一章",
+   "score": 6,
+   "source": "小红书18批物理选必二安培力单元第11题",
+   "stem": "霍尔传感器是根据霍尔效应制作的一种磁传感器，广泛地应用于工业自动化技术、检测技术及信息处理等方面，通过霍尔效应实验测定的霍尔系数，能够判断半导体材料的导电类型、载流子浓度及载流子迁移率等参数，霍尔电压$U$、电流$I$和磁感应强度大小$B$的关系为$U=K\\dfrac{IB}{d}$，式中的比例系数$K$称为霍尔系数，$d$为导体厚度，如下图所示。实验表明，铜以及大多数金属的导电物质是带负电荷的电子，但锌中的导电物质带的是正电。（图示：电流由接线端1流向2，磁场垂直于元件大面指向内侧，接线端3在上、4在下，元件厚度为$d$、宽度为$b$）（1）霍尔元件通过如图所示电流$I$时，电压表的正极应接在接线段3点，则该金属是______（填“铜”或“锌”）。（2）已知霍尔元件的厚度为$d$，宽度为$b$，磁感应强度大小为$B$，自由电荷带电量为$q$，单位体积内自由电荷的个数为$n$，自由电荷的平均定向移动速率为$v$，则金属板上、下两面之间的电势差（霍尔电压）$U=$______，则霍尔系数$K=$______。",
+   "subject": "物理",
+   "tags": [
+    "霍尔效应",
+    "载流子类型"
+   ],
+   "type": "实验",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）各元件串联：电源正极经开关、电流表、电阻箱接$D$的一端，$D$的另一端接电源负极。（2）③须读出电流表示数$I$。（3）通电后安培力向上，多加细沙重力与安培力平衡：$(m_2-m_1)g=BIl$，得$B=\\dfrac{(m_2-m_1)g}{Il}$。（4）底边电流向右、安培力向上，由左手定则磁感应强度方向垂直纸面向外。",
+   "answer": "（1）将电源、开关、电流表、电阻箱与U形框$D$串联成闭合回路（文字说明连接）；（2）③电流表示数$I$；（3）$\\dfrac{(m_2-m_1)g}{Il}$；（4）外",
+   "checkpointTags": [
+    "安培力的大小",
+    "安培力的方向——左手定则",
+    "传感器实验的设计与数据处理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><rect x=\"120\" y=\"75\" width=\"150\" height=\"95\" stroke-dasharray=\"5 4\"/><path d=\"M160 55 v80 h70 v-80\"/><line x1=\"130\" y1=\"35\" x2=\"260\" y2=\"35\"/><circle cx=\"165\" cy=\"48\" r=\"13\"/><circle cx=\"225\" cy=\"48\" r=\"13\"/><path d=\"M225 61 v45 M205 135 h40 l-20-28 z\"/><line x1=\"35\" y1=\"60\" x2=\"95\" y2=\"60\"/><circle cx=\"65\" cy=\"60\" r=\"12\" fill=\"white\"/><line x1=\"35\" y1=\"105\" x2=\"95\" y2=\"105\"/><rect x=\"50\" y=\"97\" width=\"30\" height=\"16\" fill=\"white\"/><line x1=\"35\" y1=\"150\" x2=\"95\" y2=\"150\"/><text x=\"65\" y=\"65\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"65\" y=\"128\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R</text><text x=\"65\" y=\"172\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S E</text><text x=\"195\" y=\"160\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><rect x=\"120\" y=\"75\" width=\"150\" height=\"95\" stroke-dasharray=\"5 4\"/><path d=\"M160 55 v80 h70 v-80\"/><line x1=\"130\" y1=\"35\" x2=\"260\" y2=\"35\"/><circle cx=\"165\" cy=\"48\" r=\"13\"/><circle cx=\"225\" cy=\"48\" r=\"13\"/><path d=\"M225 61 v45 M205 135 h40 l-20-28 z\"/><line x1=\"35\" y1=\"60\" x2=\"95\" y2=\"60\"/><circle cx=\"65\" cy=\"60\" r=\"12\" fill=\"white\"/><line x1=\"35\" y1=\"105\" x2=\"95\" y2=\"105\"/><rect x=\"50\" y=\"97\" width=\"30\" height=\"16\" fill=\"white\"/><line x1=\"35\" y1=\"150\" x2=\"95\" y2=\"150\"/><text x=\"65\" y=\"65\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"65\" y=\"128\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R</text><text x=\"65\" y=\"172\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S E</text><text x=\"195\" y=\"160\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text></g></svg>",
+   "id": "mock-xhs18-physics-xuanbi2-unit1-2026-11-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs18-physics-xuanbi2-unit1-2026-11",
+   "province": "选必二第一章",
+   "score": 8,
+   "source": "小红书18批物理选必二安培力单元第12题",
+   "stem": "图中虚线框内存在一沿水平方向、且与纸面垂直的匀强磁场。现通过测量通电导线在磁场中所受的安培力，来测量磁场的磁感应强度大小、并判定其方向。所用部分器材已在图中给出，其中$D$为位于纸面内的U形金属框，其底边水平，两侧边竖直且等长，$E$为直流电源，$R$为电阻箱，$A$为电流表，$S$为开关。此外还有细沙、天平、米尺和若干轻质导线，不计一切摩擦阻力。（图示：U形框$D$悬挂于轻绳一端，另一端为轻质托盘，电源一端已与$D$一端相连）（1）在图中画线连接成实验电路图______。（2）完成下列主要实验步骤中的填空。①按图接线；②保持开关$S$断开，在托盘内加入适量细沙，使$D$处于平衡状态，然后用天平称出细沙质量$m_1$；③闭合开关$S$，调节$R$的阻值使电流大小适当，在托盘内继续加入适量细沙，$D$重新处于平衡状态，然后读出______，并用天平称出细沙总质量$m_2$；④用米尺测量$D$的底边长度$l$。（3）用测量的物理量和重力加速度$g$表示磁感应强度的大小，可以得出$B=$______。（4）根据以上操作可知磁感应强度方向垂直纸面向______。",
+   "subject": "物理",
+   "tags": [
+    "安培力测量磁场",
+    "实验设计"
+   ],
+   "type": "实验",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）粒子在电场中竖直方向匀速：$2\\sqrt3L=v_0t_1$；水平方向$3L=\\dfrac{1}{2}\\cdot\\dfrac{qE}{m}t_1^2$，解得$E=\\dfrac{mv_0^2}{2qL}$。到达$Q$时水平速度$v_x=\\dfrac{qE}{m}t_1=\\sqrt3v_0$，速度大小$2v_0$，与$x$轴成$30^\\circ$。（2）粒子在磁场中从$Q$到等高的$M(4L,2\\sqrt3L)$，弦$QM=4L$，速度偏转$60^\\circ$，轨迹半径$r$满足$4L=2r\\sin30^\\circ$，得$r=4L$。由$r=\\dfrac{m\\cdot2v_0}{qB}$得$B=\\dfrac{mv_0}{2qL}$。（3）电场中时间$t_1=\\dfrac{2\\sqrt3L}{v_0}$；磁场中转过$60^\\circ$，周期$T=\\dfrac{2\\pi m}{qB}=\\dfrac{4\\pi L}{v_0}$，时间$t_2=\\dfrac{T}{6}=\\dfrac{2\\pi L}{3v_0}$；离开磁场后速度与$x$轴成$30^\\circ$向下，竖直分速度$v_0$，下落$2\\sqrt3L$用时$t_3=\\dfrac{2\\sqrt3L}{v_0}$。总时间$t=t_1+t_2+t_3=\\dfrac{L}{v_0}\\left(4\\sqrt3+\\dfrac{2\\pi}{3}\\right)$。",
+   "answer": "（1）$\\dfrac{mv_0^2}{2qL}$；（2）$\\dfrac{mv_0}{2qL}$；（3）$\\dfrac{L}{v_0}\\left(4\\sqrt3+\\dfrac{2\\pi}{3}\\right)$",
+   "checkpointTags": [
+    "类平抛运动的分解方法",
+    "带电粒子在有界磁场中的运动",
+    "轨迹的描绘与运动时间",
+    "带电粒子在复合场中的一般运动分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><line x1=\"30\" y1=\"150\" x2=\"300\" y2=\"150\"/><line x1=\"150\" y1=\"185\" x2=\"150\" y2=\"20\"/><line x1=\"255\" y1=\"30\" x2=\"255\" y2=\"150\" stroke-dasharray=\"5 4\"/><text x=\"175\" y=\"55\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"175\" y=\"85\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"175\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"203\" y=\"55\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"203\" y=\"85\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"203\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"231\" y=\"55\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"231\" y=\"85\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"231\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><line x1=\"40\" y1=\"60\" x2=\"140\" y2=\"60\"/><polygon points=\"145,60 133,54 133,66\" fill=\"black\"/><line x1=\"40\" y1=\"95\" x2=\"140\" y2=\"95\"/><polygon points=\"145,95 133,89 133,101\" fill=\"black\"/><line x1=\"95\" y1=\"150\" x2=\"95\" y2=\"115\"/><polygon points=\"95,110 89,122 101,122\" fill=\"black\"/><text x=\"88\" y=\"168\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><text x=\"140\" y=\"65\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Q</text><text x=\"142\" y=\"168\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"300\" y=\"168\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">x</text><text x=\"142\" y=\"28\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><line x1=\"30\" y1=\"150\" x2=\"300\" y2=\"150\"/><line x1=\"150\" y1=\"185\" x2=\"150\" y2=\"20\"/><line x1=\"255\" y1=\"30\" x2=\"255\" y2=\"150\" stroke-dasharray=\"5 4\"/><text x=\"175\" y=\"55\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"175\" y=\"85\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"175\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"203\" y=\"55\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"203\" y=\"85\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"203\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"231\" y=\"55\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"231\" y=\"85\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><text x=\"231\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">·</text><line x1=\"40\" y1=\"60\" x2=\"140\" y2=\"60\"/><polygon points=\"145,60 133,54 133,66\" fill=\"black\"/><line x1=\"40\" y1=\"95\" x2=\"140\" y2=\"95\"/><polygon points=\"145,95 133,89 133,101\" fill=\"black\"/><line x1=\"95\" y1=\"150\" x2=\"95\" y2=\"115\"/><polygon points=\"95,110 89,122 101,122\" fill=\"black\"/><text x=\"88\" y=\"168\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><text x=\"140\" y=\"65\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Q</text><text x=\"142\" y=\"168\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"300\" y=\"168\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">x</text><text x=\"142\" y=\"28\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text></g></svg>",
+   "id": "mock-xhs18-physics-xuanbi2-unit1-2026-11-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs18-physics-xuanbi2-unit1-2026-11",
+   "province": "选必二第一章",
+   "score": 14,
+   "source": "小红书18批物理选必二安培力单元第13题",
+   "stem": "如图所示，$xOy$竖直平面的第一象限$0\\le x\\le4L$区域内存在垂直$xOy$平面向外的匀强磁场，第二象限存在水平向右的匀强电场。一质量为$m$，电荷量为$q$的带电粒子从$x$轴上的$P$点以初速度$v_0$垂直$x$轴进入电场中，粒子经$y$轴上的$Q$点进入磁场中、又从与$Q$等高的$M$点（未标出）离开磁场，最后到达$x$轴上的$N$点（未标出）。已知$P$点坐标为$(-3L,0)$，$Q$点坐标为$(0,2\\sqrt3L)$，粒子重力不计。求：（1）匀强电场的电场强度大小；（2）匀强磁场的磁感应强度大小；（3）粒子从$P$到$N$的时间。",
+   "subject": "物理",
+   "tags": [
+    "电场偏转",
+    "有界磁场",
+    "组合场时间"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）磁场竖直向上时安培力水平。沿导轨平面方向平衡：$F\\cos\\alpha=mg\\sin\\alpha$，得$F=mg\\tan\\alpha=0.8\\times10\\times\\dfrac{0.6}{0.8}\\ \\mathrm N=6\\ \\mathrm N$。（2）安培力沿导轨平面向上时所需安培力最小，等于$mg\\sin\\alpha=4.8\\ \\mathrm N$。由$F=BIL$得$B$最小值为$\\dfrac{4.8}{2\\times1}\\ \\mathrm T=2.4\\ \\mathrm T$，此时磁场方向垂直导轨平面向上。",
+   "answer": "（1）$6\\ \\mathrm N$；（2）最小值$2.4\\ \\mathrm T$，方向垂直导轨平面向上",
+   "checkpointTags": [
+    "安培力作用下导体的平衡问题",
+    "安培力与电流方向、磁场方向的空间关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><polygon points=\"70,150 190,55 275,95 155,190\"/><line x1=\"105\" y1=\"132\" x2=\"225\" y2=\"72\"/><line x1=\"190\" y1=\"55\" x2=\"235\" y2=\"75\"/><path d=\"M70 150 h45 M155 190 h45\" stroke-dasharray=\"4 3\"/><text x=\"95\" y=\"145\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"232\" y=\"85\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"95\" y=\"165\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">α</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><polygon points=\"70,150 190,55 275,95 155,190\"/><line x1=\"105\" y1=\"132\" x2=\"225\" y2=\"72\"/><line x1=\"190\" y1=\"55\" x2=\"235\" y2=\"75\"/><path d=\"M70 150 h45 M155 190 h45\" stroke-dasharray=\"4 3\"/><text x=\"95\" y=\"145\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"232\" y=\"85\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><text x=\"95\" y=\"165\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">α</text></g></svg>",
+   "id": "mock-xhs18-physics-xuanbi2-unit1-2026-11-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs18-physics-xuanbi2-unit1-2026-11",
+   "province": "选必二第一章",
+   "score": 10,
+   "source": "小红书18批物理选必二安培力单元第14题",
+   "stem": "如图所示，两条平行的光滑金属导轨间距$L=1\\ \\mathrm m$，导轨平面与水平面夹角$\\alpha=37^\\circ$，两导轨顶端接有电源，将一根质量$m=0.8\\ \\mathrm{kg}$的直导棒$ab$垂直放在两导轨上。已知通过导电棒的电流$I=2\\ \\mathrm A$，在两导轨间加一竖直向上的匀强磁场，使导电棒在导轨上保持静止，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$，$g$取$10\\ \\mathrm{m\\cdot s^{-2}}$。（1）求导电棒所受安培力的大小；（2）若只改变两导轨间的磁场方向，且保持导电棒静止，求磁感应强度$B$的最小值及方向。",
+   "subject": "物理",
+   "tags": [
+    "安培力平衡",
+    "磁场方向最值"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）设轨迹半径为$r$，轨迹圆心在入射点水平方向距入射点$r$处。恰好打不到防护区内部时轨迹圆与小圆相切，两圆心距为$R+r$。由几何关系$(\\sqrt3R)^2+r^2=(R+r)^2$，得$r=R$。由$r=\\dfrac{mv_0}{qB}$得$B=\\dfrac{mv_0}{qR}$。（2）周期$T=\\dfrac{2\\pi m}{qB}=\\dfrac{2\\pi R}{v_0}$。（3）粒子在设定区内轨迹圆心角为$120^\\circ$，运动时间为$\\dfrac{T}{3}=\\dfrac{2\\pi R}{3v_0}$。",
+   "answer": "（1）$\\dfrac{mv_0}{qR}$；（2）$\\dfrac{2\\pi R}{v_0}$；（3）$\\dfrac{2\\pi R}{3v_0}$",
+   "checkpointTags": [
+    "临界问题与多解问题",
+    "带电粒子在有界磁场中的运动",
+    "轨迹的描绘与运动时间",
+    "圆心的确定"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><circle cx=\"160\" cy=\"100\" r=\"78\"/><circle cx=\"160\" cy=\"100\" r=\"47\"/><text x=\"222.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"203.85807268836638\" y=\"143.82316122853268\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"160.04937225606545\" y=\"161.99998034177375\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"116.21177802115969\" y=\"143.8929563362028\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"98.00007863289255\" y=\"100.09874448082218\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"116.07218785007909\" y=\"56.246745038554444\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"159.85188335703853\" y=\"38.00017692396148\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"203.71826019852222\" y=\"56.03735989258256\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><line x1=\"160\" y1=\"22\" x2=\"160\" y2=\"48\"/><polygon points=\"160,53 154,41 166,41\" fill=\"black\"/><circle cx=\"160\" cy=\"100\" r=\"3\" fill=\"black\"/><text x=\"160\" y=\"16\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"175\" y=\"40\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">v₀</text><text x=\"55\" y=\"70\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">设定区</text><text x=\"55\" y=\"125\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">防护区</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><circle cx=\"160\" cy=\"100\" r=\"78\"/><circle cx=\"160\" cy=\"100\" r=\"47\"/><text x=\"222.0\" y=\"100.0\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"203.85807268836638\" y=\"143.82316122853268\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"160.04937225606545\" y=\"161.99998034177375\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"116.21177802115969\" y=\"143.8929563362028\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"98.00007863289255\" y=\"100.09874448082218\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"116.07218785007909\" y=\"56.246745038554444\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"159.85188335703853\" y=\"38.00017692396148\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"203.71826019852222\" y=\"56.03735989258256\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><line x1=\"160\" y1=\"22\" x2=\"160\" y2=\"48\"/><polygon points=\"160,53 154,41 166,41\" fill=\"black\"/><circle cx=\"160\" cy=\"100\" r=\"3\" fill=\"black\"/><text x=\"160\" y=\"16\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"175\" y=\"40\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">v₀</text><text x=\"55\" y=\"70\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">设定区</text><text x=\"55\" y=\"125\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">防护区</text></g></svg>",
+   "id": "mock-xhs18-physics-xuanbi2-unit1-2026-11-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs18-physics-xuanbi2-unit1-2026-11",
+   "province": "选必二第一章",
+   "score": 16,
+   "source": "小红书18批物理选必二安培力单元第15题",
+   "stem": "神舟二十号载人飞船于2025年4月24日在酒泉卫星发射中心顺利进入中国空间站，将进行大量的科学实验。高能宇宙射线对航天员的辐射具有非常大的危害，如图所示为某种磁防护方案截面图，在航天器内建立同心圆柱形屏蔽磁场，设同心圆的小圆半径为$R$，大圆半径为$\\sqrt3R$，轴向足够长。设定区内为匀强磁场，磁场方向与轴平行，设定区外和防护区内无磁场。若一个质量为$m$、带电荷量为$q\\ (q>0)$的粒子在平行于圆柱横截面的平面内，以速度$v_0$沿指向圆心方向入射，恰好打不到防护区内部。不计粒子重力，求：（图示：环形设定区内磁场垂直纸面向里，粒子自大圆最高点$A$沿指向圆心方向入射）（1）磁感应强度$B$的大小；（2）粒子做圆周运动的周期；（3）粒子在设定区内的运动时间。",
+   "subject": "物理",
+   "tags": [
+    "环形磁场",
+    "临界问题",
+    "运动时间"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

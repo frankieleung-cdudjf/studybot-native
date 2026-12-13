@@ -1,0 +1,464 @@
+{
+ "answerNote": "原图8页无答案，15题全部独立求解自制解析，全收无跳过。分值原图未逐题标注，按同系列预测卷结构记单选4分、多选4分、实验8与10分、计算各14分，合计100分。原图第8、13题题干中夹带资料推广文字，转录时已删去，不影响题意。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs18-phys-g1-final-predict2-2026",
+  "province": "必修二与必修三第九、十章",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "夏至到秋分扫过的面积大于椭圆面积的四分之一，由开普勒第二定律时间大于$\\dfrac T4$，A正确。春分、秋分时地球到太阳距离相等，加速度大小相等但方向不同，加速度不相同，B不正确。绕太阳行星的$k$相同，C正确。不同行星面积速度一般不同，D正确。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "开普勒三定律及其应用",
+    "万有引力定律的内容与公式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><ellipse cx=\"160\" cy=\"110\" rx=\"120\" ry=\"75\"/><line x1=\"40\" y1=\"110\" x2=\"280\" y2=\"110\" stroke-dasharray=\"5 4\"/><line x1=\"160\" y1=\"35\" x2=\"160\" y2=\"185\" stroke-dasharray=\"5 4\"/><circle cx=\"235\" cy=\"110\" r=\"3\" fill=\"black\" stroke=\"none\"/><circle cx=\"40\" cy=\"110\" r=\"3\" fill=\"black\" stroke=\"none\"/><circle cx=\"280\" cy=\"110\" r=\"3\" fill=\"black\" stroke=\"none\"/><circle cx=\"160\" cy=\"35\" r=\"3\" fill=\"black\" stroke=\"none\"/><circle cx=\"160\" cy=\"185\" r=\"3\" fill=\"black\" stroke=\"none\"/><text x=\"222\" y=\"100\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">太阳</text><text x=\"8\" y=\"114\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">夏至</text><text x=\"284\" y=\"114\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">冬至</text><text x=\"148\" y=\"28\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">春分</text><text x=\"148\" y=\"204\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">秋分</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><ellipse cx=\"160\" cy=\"110\" rx=\"120\" ry=\"75\"/><line x1=\"40\" y1=\"110\" x2=\"280\" y2=\"110\" stroke-dasharray=\"5 4\"/><line x1=\"160\" y1=\"35\" x2=\"160\" y2=\"185\" stroke-dasharray=\"5 4\"/><circle cx=\"235\" cy=\"110\" r=\"3\" fill=\"black\" stroke=\"none\"/><circle cx=\"40\" cy=\"110\" r=\"3\" fill=\"black\" stroke=\"none\"/><circle cx=\"280\" cy=\"110\" r=\"3\" fill=\"black\" stroke=\"none\"/><circle cx=\"160\" cy=\"35\" r=\"3\" fill=\"black\" stroke=\"none\"/><circle cx=\"160\" cy=\"185\" r=\"3\" fill=\"black\" stroke=\"none\"/><text x=\"222\" y=\"100\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">太阳</text><text x=\"8\" y=\"114\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">夏至</text><text x=\"284\" y=\"114\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">冬至</text><text x=\"148\" y=\"28\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">春分</text><text x=\"148\" y=\"204\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">秋分</text></g></svg>",
+   "id": "mock-xhs18-phys-g1-final-predict2-2026-1",
+   "no": "1",
+   "options": [
+    "A. 从夏至到秋分，地球的运行时间大于公转周期的$\\dfrac{1}{4}$",
+    "B. 春分和秋分时，地球运动的加速度相同",
+    "C. 若用$a$代表椭圆轨道的半长轴，$T$代表公转周期，$\\dfrac{a^3}{T^2}=k$，则地球与木星对应的$k$值相同",
+    "D. 火星与太阳连线单位时间扫过的面积不等于地球与太阳连线单位时间扫过的面积"
+   ],
+   "paperId": "mock-xhs18-phys-g1-final-predict2-2026",
+   "province": "必修二与必修三第九、十章",
+   "score": 4,
+   "source": "小红书18批高一下物理必修二与必修三预测卷二第1题",
+   "stem": "如图所示是地球绕太阳运动的椭圆轨迹，短轴和长轴的四个位置所对应的节气分别是春分、秋分、夏至和冬至。假设地球只受到太阳的引力，下列说法不正确的是（　）。（图示转述：太阳在椭圆右焦点，冬至在最右端、夏至在最左端，春分在上、秋分在下。）",
+   "subject": "物理",
+   "tags": [
+    "开普勒定律",
+    "椭圆轨道"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "取$O$为原点、$ON$为$x$轴、竖直向上为$y$轴，合加速度恒定。由$\\boldsymbol r(1)=(0,3)$，$\\boldsymbol r(2)=(3,0)$得合加速度$\\boldsymbol a=\\boldsymbol r(2)-2\\boldsymbol r(1)=(3,-6)\\,\\mathrm{m/s^2}$。减去重力加速度$(0,-10)$得电场力产生的加速度为$(3,4)\\,\\mathrm{m/s^2}$，大小$5\\,\\mathrm{m/s^2}$，$E=\\dfrac{ma}{q}=5.0\\times10^5\\,\\mathrm{V/m}$。场强$x$分量为正，沿$ON$方向电势降低，$\\varphi_O>\\varphi_N$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "匀强电场",
+    "沿电场线电势逐渐降低",
+    "带电粒子在组合场（重力+电场）中的曲线运动定性分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"80\" y1=\"180\" x2=\"80\" y2=\"40\" stroke-dasharray=\"5 4\"/><line x1=\"80\" y1=\"180\" x2=\"230\" y2=\"180\" stroke-dasharray=\"5 4\"/><circle cx=\"80\" cy=\"180\" r=\"3\" fill=\"black\" stroke=\"none\"/><circle cx=\"80\" cy=\"40\" r=\"3\" fill=\"black\" stroke=\"none\"/><circle cx=\"230\" cy=\"180\" r=\"3\" fill=\"black\" stroke=\"none\"/><text x=\"62\" y=\"184\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"72\" y=\"32\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">M</text><text x=\"228\" y=\"200\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">N</text><text x=\"88\" y=\"115\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">3m</text><text x=\"145\" y=\"172\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">3m</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"80\" y1=\"180\" x2=\"80\" y2=\"40\" stroke-dasharray=\"5 4\"/><line x1=\"80\" y1=\"180\" x2=\"230\" y2=\"180\" stroke-dasharray=\"5 4\"/><circle cx=\"80\" cy=\"180\" r=\"3\" fill=\"black\" stroke=\"none\"/><circle cx=\"80\" cy=\"40\" r=\"3\" fill=\"black\" stroke=\"none\"/><circle cx=\"230\" cy=\"180\" r=\"3\" fill=\"black\" stroke=\"none\"/><text x=\"62\" y=\"184\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"72\" y=\"32\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">M</text><text x=\"228\" y=\"200\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">N</text><text x=\"88\" y=\"115\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">3m</text><text x=\"145\" y=\"172\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">3m</text></g></svg>",
+   "id": "mock-xhs18-phys-g1-final-predict2-2026-2",
+   "no": "2",
+   "options": [
+    "A. $E=6.7\\times10^5\\,\\mathrm{V/m}$，$\\varphi_O>\\varphi_N$",
+    "B. $E=6.7\\times10^5\\,\\mathrm{V/m}$，$\\varphi_O<\\varphi_N$",
+    "C. $E=5.0\\times10^5\\,\\mathrm{V/m}$，$\\varphi_O>\\varphi_N$",
+    "D. $E=5.0\\times10^5\\,\\mathrm{V/m}$，$\\varphi_O<\\varphi_N$"
+   ],
+   "paperId": "mock-xhs18-phys-g1-final-predict2-2026",
+   "province": "必修二与必修三第九、十章",
+   "score": 4,
+   "source": "小红书18批高一下物理必修二与必修三预测卷二第2题",
+   "stem": "如图所示，在大小、方向均未知的匀强电场中，$O$、$M$、$N$三点处于同一竖直面内，将一质量为$0.1\\,\\mathrm{kg}$、电荷量为$1.0\\times10^{-6}\\,\\mathrm C$的带正电的小球（视为质点）从$O$点抛出，小球$1\\,\\mathrm s$后到达$O$点正上方$3\\,\\mathrm m$处的$M$点，再经$1\\,\\mathrm s$到达$N$点，$O$、$N$两点在同一水平线上且相距$3\\,\\mathrm m$。不计空气阻力，重力加速度$g$取$10\\,\\mathrm{m/s^2}$，设电场强度大小为$E$，$O$、$N$两点的电势分别为$\\varphi_O$和$\\varphi_N$，则（　）。（图示转述：$M$在$O$正上方$3\\,\\mathrm m$，$N$在$O$水平方向$3\\,\\mathrm m$处。）",
+   "subject": "物理",
+   "tags": [
+    "匀强电场",
+    "带电小球",
+    "电势"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$A$到$B$重力势能减少$mgR$，A错误。对应位置比较，$A$到$B$速率大于$B$到$C$速率，支持力与摩擦力较大，摩擦力做功绝对值较大，B错误、C错误（$A$到$C$摩擦力做功为$-\\dfrac{1}{2}mv_0^2$）。机械能减少量等于克服摩擦力做功，$A$到$B$较大，D正确。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "动能定理的内容与推导",
+    "摩擦生热与相对路程 Q=f·s相对",
+    "重力做功与重力势能变化的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M50,60 A110,110 0 0 0 270,60\"/><line x1=\"50\" y1=\"60\" x2=\"270\" y2=\"60\" stroke-dasharray=\"5 4\"/><circle cx=\"160\" cy=\"60\" r=\"3\" fill=\"black\" stroke=\"none\"/><text x=\"38\" y=\"58\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"272\" y=\"58\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"154\" y=\"188\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"156\" y=\"54\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"30\" y=\"88\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">v₀</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M50,60 A110,110 0 0 0 270,60\"/><line x1=\"50\" y1=\"60\" x2=\"270\" y2=\"60\" stroke-dasharray=\"5 4\"/><circle cx=\"160\" cy=\"60\" r=\"3\" fill=\"black\" stroke=\"none\"/><text x=\"38\" y=\"58\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"272\" y=\"58\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"154\" y=\"188\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"156\" y=\"54\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"30\" y=\"88\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">v₀</text></g></svg>",
+   "id": "mock-xhs18-phys-g1-final-predict2-2026-3",
+   "no": "3",
+   "options": [
+    "A. $A$到$B$过程中，重力做功为$mgR$，重力势能增加$mgR$",
+    "B. $A$到$B$过程与$B$到$C$过程所受摩擦力做的功相等",
+    "C. $A$到$C$过程所受摩擦力做的功为$\\dfrac{1}{2}mv_0^2$",
+    "D. $A$到$B$过程机械能减少量大于$B$到$C$过程的机械能减少量"
+   ],
+   "paperId": "mock-xhs18-phys-g1-final-predict2-2026",
+   "province": "必修二与必修三第九、十章",
+   "score": 4,
+   "source": "小红书18批高一下物理必修二与必修三预测卷二第3题",
+   "stem": "如图质量为$m$的滑块（可视为质点），从半径为$R$的半球面的上端$A$以初速度$v_0$滑下，经最低点$B$，恰好滑至与$A$等高的$C$点。滑块与半球面的动摩擦因数为定值，重力加速度为$g$。则滑块（　）。（图示转述：$A$、$C$为半球面两端且等高，$B$为最低点。）",
+   "subject": "物理",
+   "tags": [
+    "半球面",
+    "摩擦力做功",
+    "机械能"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "合外力做功等于动能增量$\\dfrac{1}{2}mv²$，A错误。最低点拉力满足$T-mg=m\\dfrac{v²}{l}$，B错误。绳拉力始终与速度垂直，做功为$0$，C错误。重力瞬时功率等于$mg$与竖直分速度之积，竖直分速度先增大后减小到$0$，D正确。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "瞬时功率 P=Fvcosα",
+    "竖直面圆周的动力学与能量综合",
+    "动能定理的内容与推导"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"120\" y1=\"30\" x2=\"230\" y2=\"30\"/><line x1=\"175\" y1=\"30\" x2=\"175\" y2=\"175\" stroke-dasharray=\"5 4\"/><line x1=\"175\" y1=\"30\" x2=\"85\" y2=\"155\"/><path d=\"M85,155 Q130,190 175,175\" stroke-dasharray=\"5 4\"/><text x=\"180\" y=\"48\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"66\" y=\"162\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"178\" y=\"190\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"140\" y=\"72\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">θ</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"120\" y1=\"30\" x2=\"230\" y2=\"30\"/><line x1=\"175\" y1=\"30\" x2=\"175\" y2=\"175\" stroke-dasharray=\"5 4\"/><line x1=\"175\" y1=\"30\" x2=\"85\" y2=\"155\"/><path d=\"M85,155 Q130,190 175,175\" stroke-dasharray=\"5 4\"/><text x=\"180\" y=\"48\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"66\" y=\"162\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"178\" y=\"190\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"140\" y=\"72\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">θ</text></g></svg>",
+   "id": "mock-xhs18-phys-g1-final-predict2-2026-4",
+   "no": "4",
+   "options": [
+    "A. 合外力对摆球做功等于$0$",
+    "B. 摆球运动到最低点$B$时绳的拉力为$m\\dfrac{v²}{l}$",
+    "C. 弹力对摆球做的功为$mgl(1-\\cos\\theta)$",
+    "D. 重力对摆球做功的瞬时功率先增大后减小"
+   ],
+   "paperId": "mock-xhs18-phys-g1-final-predict2-2026",
+   "province": "必修二与必修三第九、十章",
+   "score": 4,
+   "source": "小红书18批高一下物理必修二与必修三预测卷二第4题",
+   "stem": "如图所示，单摆摆球的质量为$m$，摆长为$l$，摆球从最大位移$A$处由静止释放，摆线摆过$\\theta$角时摆球运动到最低点$B$。摆球运动到最低点$B$的速度为$v$，不计空气阻力，重力加速度为$g$，对于摆球从$A$运动到$B$的过程中，下列说法中正确的是（　）。（图示转述：摆线与竖直方向夹角为$\\theta$，$B$为最低点。）",
+   "subject": "物理",
+   "tags": [
+    "单摆",
+    "功率",
+    "向心力"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设$B$板电势为$\\varphi_B$，$A$、$C$电势为$0$。$E_a=\\dfrac{|\\varphi_B|}{d_1}$，$E_b=\\dfrac{|\\varphi_B|}{d_2}$，$d_1<d_2$故$E_a>E_b$；$\\varphi_a=\\varphi_b=\\dfrac{\\varphi_B}{2}$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "公式 U=Ed 的推导",
+    "U=Ed 的适用条件与 d 的含义（沿场强方向的距离）",
+    "电势的标量性、正负与高低判断"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"50\" x2=\"260\" y2=\"50\"/><line x1=\"60\" y1=\"115\" x2=\"260\" y2=\"115\"/><line x1=\"60\" y1=\"180\" x2=\"260\" y2=\"180\"/><circle cx=\"160\" cy=\"82\" r=\"3\" fill=\"black\" stroke=\"none\"/><circle cx=\"160\" cy=\"148\" r=\"3\" fill=\"black\" stroke=\"none\"/><text x=\"42\" y=\"54\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"42\" y=\"119\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"42\" y=\"184\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"166\" y=\"86\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">a</text><text x=\"166\" y=\"152\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">b</text><text x=\"70\" y=\"86\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">d₁</text><text x=\"70\" y=\"152\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">d₂</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"50\" x2=\"260\" y2=\"50\"/><line x1=\"60\" y1=\"115\" x2=\"260\" y2=\"115\"/><line x1=\"60\" y1=\"180\" x2=\"260\" y2=\"180\"/><circle cx=\"160\" cy=\"82\" r=\"3\" fill=\"black\" stroke=\"none\"/><circle cx=\"160\" cy=\"148\" r=\"3\" fill=\"black\" stroke=\"none\"/><text x=\"42\" y=\"54\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"42\" y=\"119\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"42\" y=\"184\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"166\" y=\"86\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">a</text><text x=\"166\" y=\"152\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">b</text><text x=\"70\" y=\"86\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">d₁</text><text x=\"70\" y=\"152\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">d₂</text></g></svg>",
+   "id": "mock-xhs18-phys-g1-final-predict2-2026-5",
+   "no": "5",
+   "options": [
+    "A. $E_a>E_b$",
+    "B. $E_a<E_b$",
+    "C. $\\varphi_a>\\varphi_b$",
+    "D. $\\varphi_a<\\varphi_b$"
+   ],
+   "paperId": "mock-xhs18-phys-g1-final-predict2-2026",
+   "province": "必修二与必修三第九、十章",
+   "score": 4,
+   "source": "小红书18批高一下物理必修二与必修三预测卷二第5题",
+   "stem": "如图，三个足够大的金属板$A$、$B$、$C$平行放置，$B$板到$A$、$C$板的距离分别为$d_1$、$d_2$，$d_1<d_2$。$a$点到$A$、$B$板的距离相等，$b$点到$B$、$C$板的距离相等。$A$、$C$板均接地，$B$板带电。关于$a$、$b$两点的电场强度$E_a$、$E_b$和电势$\\varphi_a$、$\\varphi_b$，下列关系正确的是（　）。（图示转述：自上而下为$A$、$B$、$C$板，$a$在$A$、$B$正中间，$b$在$B$、$C$正中间。）",
+   "subject": "物理",
+   "tags": [
+    "平行板",
+    "电场强度",
+    "电势"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "最高点$v=0$时杆支持力$F=c=mg$；$F=0$时$mg=m\\dfrac{a}{R}$，得$R=\\dfrac ag$，A正确、D错误（$m=\\dfrac cg$）。$v²=b<a$时弹力向上，B错误。$v²=2a$时弹力向下，大小为$m\\dfrac{2a}{R}-mg=mg=c$，C错误。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "轻杆模型（最高点 v 可为 0 的两种情形）",
+    "竖直面圆周的动力学与能量综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><circle cx=\"95\" cy=\"110\" r=\"72\" stroke-dasharray=\"5 4\"/><line x1=\"95\" y1=\"38\" x2=\"95\" y2=\"110\"/><circle cx=\"95\" cy=\"38\" r=\"3\" fill=\"black\" stroke=\"none\"/><circle cx=\"95\" cy=\"110\" r=\"3\" fill=\"black\" stroke=\"none\"/><line x1=\"215\" y1=\"185\" x2=\"215\" y2=\"35\"/><line x1=\"215\" y1=\"185\" x2=\"305\" y2=\"185\"/><polyline points=\"215,65 265,165 305,75\"/><text x=\"100\" y=\"80\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">R</text><text x=\"100\" y=\"114\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"205\" y=\"30\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F</text><text x=\"300\" y=\"202\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">v²</text><text x=\"198\" y=\"70\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">c</text><text x=\"258\" y=\"202\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">a</text><text x=\"232\" y=\"202\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">b</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><circle cx=\"95\" cy=\"110\" r=\"72\" stroke-dasharray=\"5 4\"/><line x1=\"95\" y1=\"38\" x2=\"95\" y2=\"110\"/><circle cx=\"95\" cy=\"38\" r=\"3\" fill=\"black\" stroke=\"none\"/><circle cx=\"95\" cy=\"110\" r=\"3\" fill=\"black\" stroke=\"none\"/><line x1=\"215\" y1=\"185\" x2=\"215\" y2=\"35\"/><line x1=\"215\" y1=\"185\" x2=\"305\" y2=\"185\"/><polyline points=\"215,65 265,165 305,75\"/><text x=\"100\" y=\"80\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">R</text><text x=\"100\" y=\"114\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"205\" y=\"30\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F</text><text x=\"300\" y=\"202\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">v²</text><text x=\"198\" y=\"70\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">c</text><text x=\"258\" y=\"202\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">a</text><text x=\"232\" y=\"202\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">b</text></g></svg>",
+   "id": "mock-xhs18-phys-g1-final-predict2-2026-6",
+   "no": "6",
+   "options": [
+    "A. 小球做圆周运动的半径$R=\\dfrac ag$",
+    "B. $v²=b$时，小球受到的弹力方向向下",
+    "C. $v²=2a$时，小球受到的弹力大小为$2c$",
+    "D. 小球的质量为$m=\\dfrac gc$"
+   ],
+   "paperId": "mock-xhs18-phys-g1-final-predict2-2026",
+   "province": "必修二与必修三第九、十章",
+   "score": 4,
+   "source": "小红书18批高一下物理必修二与必修三预测卷二第6题",
+   "stem": "如图甲所示，轻杆一端固定在$O$点，另一端固定一质量未知的小球。现让小球在竖直平面内做圆周运动，小球运动到最高点时，杆与小球间弹力大小为$F$，速度大小为$v$，其$F-v²$图像如图乙所示，$a$、$b$、$c$均已知，当地重力加速度为$g$，不计一切阻力。则（　）。（图示转述：图乙中$F$随$v²$先线性减小到$0$，$v²=a$时$F=0$，$v²=0$时$F=c$，$b<a$，随后线性增大。）",
+   "subject": "物理",
+   "tags": [
+    "轻杆模型",
+    "圆周运动",
+    "图像"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设两球距离为$s$。缓慢运动时沿环切线方向平衡可得库仑力$F=\\dfrac{mgs}{R}$（由切向分量关系化简），故$q=\\dfrac{Fs^2}{kQ}=\\dfrac{mgs^3}{kQR}$，与$s^3$成正比，C错误；漏电前$s=\\sqrt2R$，$q=\\dfrac{2\\sqrt2mgR^2}{kQ}$，A错误。径向平衡得支持力恒为$mg$，B错误。$s$减小，$F=\\dfrac{mgs}{R}$减小，D正确。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "库仑定律的内容与表达式",
+    "多个点电荷对某电荷库仑力的叠加",
+    "共点力与平衡状态、平衡条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M110,25 A85,85 0 0 1 110,195\"/><line x1=\"110\" y1=\"25\" x2=\"110\" y2=\"195\" stroke-dasharray=\"5 4\"/><line x1=\"110\" y1=\"110\" x2=\"195\" y2=\"110\" stroke-dasharray=\"5 4\"/><circle cx=\"110\" cy=\"195\" r=\"3\" fill=\"black\" stroke=\"none\"/><circle cx=\"195\" cy=\"110\" r=\"3\" fill=\"black\" stroke=\"none\"/><text x=\"102\" y=\"20\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"102\" y=\"214\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B(a)</text><text x=\"200\" y=\"106\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C(b)</text><text x=\"96\" y=\"114\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M110,25 A85,85 0 0 1 110,195\"/><line x1=\"110\" y1=\"25\" x2=\"110\" y2=\"195\" stroke-dasharray=\"5 4\"/><line x1=\"110\" y1=\"110\" x2=\"195\" y2=\"110\" stroke-dasharray=\"5 4\"/><circle cx=\"110\" cy=\"195\" r=\"3\" fill=\"black\" stroke=\"none\"/><circle cx=\"195\" cy=\"110\" r=\"3\" fill=\"black\" stroke=\"none\"/><text x=\"102\" y=\"20\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"102\" y=\"214\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B(a)</text><text x=\"200\" y=\"106\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C(b)</text><text x=\"96\" y=\"114\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text></g></svg>",
+   "id": "mock-xhs18-phys-g1-final-predict2-2026-7",
+   "no": "7",
+   "options": [
+    "A. 小球$b$漏电前的电荷量$q=\\dfrac{\\sqrt2mgR^2}{kQ}$",
+    "B. 漏电过程中，圆环对小球$b$的支持力大小变小",
+    "C. 漏电过程中，小球$b$的电荷量与两球间的距离的平方成正比",
+    "D. 漏电过程中，两球间的库仑力逐渐减小"
+   ],
+   "paperId": "mock-xhs18-phys-g1-final-predict2-2026",
+   "province": "必修二与必修三第九、十章",
+   "score": 4,
+   "source": "小红书18批高一下物理必修二与必修三预测卷二第7题",
+   "stem": "如图所示，一光滑绝缘半圆环固定在竖直面内，半径为$R$，圆环最低点固定一电荷量为$+Q$的小球$a$，另一质量为$m$的小球$b$恰好静止在与圆心$O$等高的$C$点，某时刻起，小球$b$缓慢漏电，开始在竖直圆环上缓慢运动。下列说法中正确的是（　）。（图示转述：半圆环在右侧，$A$为最高点，$C$为最右点，$B$为最低点且固定小球$a$，$b$在$C$点。）",
+   "subject": "物理",
+   "tags": [
+    "库仑力",
+    "圆环平衡",
+    "漏电"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "凹形桥最低点支持力大于重力，A错误。圆锥摆$\\omega=\\sqrt{\\dfrac gh}$，$h$不变则$\\omega$不变，B正确。火车超速时所需向心力大于重力与支持力合力提供的向心力，挤压外轨，C正确。脱水是附着力不足以提供向心力，并非受离心力，D错误。故选BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "汽车过桥（拱形、凹形）",
+    "水平面圆周运动（圆盘摩擦、圆锥摆）",
+    "火车转弯与倾斜路面",
+    "离心现象及其应用、危害"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M20,160 Q70,195 120,160\"/><text x=\"52\" y=\"150\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">甲</text><line x1=\"165\" y1=\"40\" x2=\"165\" y2=\"150\" stroke-dasharray=\"5 4\"/><line x1=\"165\" y1=\"40\" x2=\"120\" y2=\"140\"/><ellipse cx=\"165\" cy=\"150\" rx=\"48\" ry=\"13\" stroke-dasharray=\"5 4\"/><text x=\"152\" y=\"185\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">乙</text><polyline points=\"225,170 300,140\"/><text x=\"238\" y=\"150\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">丙</text><text x=\"292\" y=\"185\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">丁</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M20,160 Q70,195 120,160\"/><text x=\"52\" y=\"150\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">甲</text><line x1=\"165\" y1=\"40\" x2=\"165\" y2=\"150\" stroke-dasharray=\"5 4\"/><line x1=\"165\" y1=\"40\" x2=\"120\" y2=\"140\"/><ellipse cx=\"165\" cy=\"150\" rx=\"48\" ry=\"13\" stroke-dasharray=\"5 4\"/><text x=\"152\" y=\"185\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">乙</text><polyline points=\"225,170 300,140\"/><text x=\"238\" y=\"150\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">丙</text><text x=\"292\" y=\"185\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">丁</text></g></svg>",
+   "id": "mock-xhs18-phys-g1-final-predict2-2026-8",
+   "no": "8",
+   "options": [
+    "A. 图甲所示为汽车通过凹形桥最低点的情境，此时汽车受到的支持力小于重力",
+    "B. 图乙所示为一圆锥摆，增加绳长，保持圆锥的高度不变，则圆锥摆的角速度大小不变",
+    "C. 图丙所示为火车转弯的情境，火车超过规定速度转弯时，车轮会挤压外轨",
+    "D. 图丁所示为洗衣机脱水桶脱水的情境，其脱水原理是水滴受到的离心力大于它受到的向心力，从而被甩出"
+   ],
+   "paperId": "mock-xhs18-phys-g1-final-predict2-2026",
+   "province": "必修二与必修三第九、十章",
+   "score": 4,
+   "source": "小红书18批高一下物理必修二与必修三预测卷二第8题",
+   "stem": "下列有关生活中的圆周运动的实例分析，正确的是（　）。（图示转述：甲为汽车过凹形桥最低点，乙为圆锥摆，丙为火车转弯且外轨较高，丁为洗衣机脱水桶。）",
+   "subject": "物理",
+   "tags": [
+    "圆周运动",
+    "生活实例"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "轨迹凹侧为合力方向，合力有向左分量，与场强方向相反，粒子带负电，B正确、A错误。电场力做负功，速度减小，C错误。电场线变疏，场强减小，加速度减小，D正确。故选BD。",
+   "answer": "BD",
+   "checkpointTags": [
+    "电场线疏密与切线方向的读图",
+    "由电场线判断场强、电场力与加速度",
+    "轨迹、电场线、等势面综合判断题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"25,55 285,20\"/><polyline points=\"25,85 285,60\"/><polyline points=\"25,110 285,110\"/><polyline points=\"25,135 285,160\"/><polyline points=\"25,165 285,205\"/><path d=\"M110,72 Q175,105 185,168\" stroke-dasharray=\"5 4\"/><circle cx=\"110\" cy=\"72\" r=\"3\" fill=\"black\" stroke=\"none\"/><circle cx=\"185\" cy=\"168\" r=\"3\" fill=\"black\" stroke=\"none\"/><text x=\"88\" y=\"70\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"190\" y=\"176\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"288\" y=\"114\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">E</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"25,55 285,20\"/><polyline points=\"25,85 285,60\"/><polyline points=\"25,110 285,110\"/><polyline points=\"25,135 285,160\"/><polyline points=\"25,165 285,205\"/><path d=\"M110,72 Q175,105 185,168\" stroke-dasharray=\"5 4\"/><circle cx=\"110\" cy=\"72\" r=\"3\" fill=\"black\" stroke=\"none\"/><circle cx=\"185\" cy=\"168\" r=\"3\" fill=\"black\" stroke=\"none\"/><text x=\"88\" y=\"70\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"190\" y=\"176\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"288\" y=\"114\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">E</text></g></svg>",
+   "id": "mock-xhs18-phys-g1-final-predict2-2026-9",
+   "no": "9",
+   "options": [
+    "A. 粒子带正电",
+    "B. 粒子带负电",
+    "C. 粒子在$A$点的速度小于在$B$点的速度",
+    "D. 粒子的加速度逐渐减小"
+   ],
+   "paperId": "mock-xhs18-phys-g1-final-predict2-2026",
+   "province": "必修二与必修三第九、十章",
+   "score": 4,
+   "source": "小红书18批高一下物理必修二与必修三预测卷二第9题",
+   "stem": "一带电粒子从电场中的$A$点运动到$B$点，轨迹如图中虚线所示。不计粒子所受重力，则下列说法正确的是（　）。（图示转述：电场线向右且逐渐发散，轨迹由左上$A$点弯向右下$B$点，轨迹凹侧朝左。）",
+   "subject": "物理",
+   "tags": [
+    "电场线",
+    "轨迹",
+    "带电粒子"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$O$到各顶点距离$r=\\dfrac{a}{\\sqrt3}$，电势叠加得$\\varphi_O=k\\dfrac{9q}{r}=\\dfrac{9\\sqrt3kq}{a}$，A正确。场强矢量叠加得大小$\\dfrac{6\\sqrt3kq}{a^2}$、方向平行于$AC$指向$C$一侧，B、C正确。$B$处电荷受力为$\\dfrac{15kq^2}{a^2}$与$\\dfrac{3kq^2}{a^2}$两力合成，夹角$60^\\circ$，大小为$\\dfrac{3\\sqrt{31}kq^2}{a^2}$，D错误。故选ABC。",
+   "answer": "ABC",
+   "checkpointTags": [
+    "场强叠加原理",
+    "多电荷场强合成的计算题",
+    "电势的标量性、正负与高低判断"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"160,30 60,190 260,190 160,30\"/><circle cx=\"160\" cy=\"137\" r=\"3\" fill=\"black\" stroke=\"none\"/><text x=\"152\" y=\"24\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A(+5q)</text><text x=\"18\" y=\"206\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B(+3q)</text><text x=\"262\" y=\"206\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C(+q)</text><text x=\"166\" y=\"142\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"160,30 60,190 260,190 160,30\"/><circle cx=\"160\" cy=\"137\" r=\"3\" fill=\"black\" stroke=\"none\"/><text x=\"152\" y=\"24\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A(+5q)</text><text x=\"18\" y=\"206\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B(+3q)</text><text x=\"262\" y=\"206\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C(+q)</text><text x=\"166\" y=\"142\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text></g></svg>",
+   "id": "mock-xhs18-phys-g1-final-predict2-2026-10",
+   "no": "10",
+   "options": [
+    "A. $O$点的电势为$\\dfrac{9\\sqrt3kq}{a}$",
+    "B. $O$点的电场强度大小为$\\dfrac{6\\sqrt3kq}{a^2}$",
+    "C. $O$点的电场强度的方向平行于$AC$指向$C$",
+    "D. 固定在$B$点的点电荷受到另外两个点电荷的作用力大小为$\\dfrac{18kq^2}{a^2}$"
+   ],
+   "paperId": "mock-xhs18-phys-g1-final-predict2-2026",
+   "province": "必修二与必修三第九、十章",
+   "score": 4,
+   "source": "小红书18批高一下物理必修二与必修三预测卷二第10题",
+   "stem": "如图所示，$A$、$B$、$C$为真空中边长为$a$的正三角形的三个顶点，三个顶点上分别固定了电荷量为$+5q$、$+3q$、$+q$的点电荷，$O$为正三角形的中心，若规定$\\varphi_\\infty=0$，点电荷产生的电势$\\varphi=k\\dfrac Qr$（$k$为静电力常量，$Q$为点电荷电量，$r$为到点电荷的距离），下列说法正确的是（　）。（图示转述：$A$在上方，$B$在左下，$C$在右下，$O$为中心。）",
+   "subject": "物理",
+   "tags": [
+    "点电荷",
+    "电势叠加",
+    "场强叠加"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)$i-t$图面积为电荷量$Q=6.0\\times10^{-3}\\,\\mathrm C$，稳定时电容器电压等于电源电压$6\\,\\mathrm V$，$C=\\dfrac QU=1.0\\times10^{-3}\\,\\mathrm F$。充电电流在图1下支路中由右向左通过$R$。增大$R$只改变充放电快慢，总电荷量不变，面积不变。(2)$M$、$N$面积相等，电流降到$1.5\\,\\mathrm{mA}$时已放出与剩余电荷量各为$3.0\\times10^{-3}\\,\\mathrm C$，电容器电压为$\\dfrac{3.0\\times10^{-3}}{1.0\\times10^{-3}}=3\\,\\mathrm V$，$R=\\dfrac{3}{1.5\\times10^{-3}}=2000\\,\\Omega$。",
+   "answer": "(1)$1.0\\times10^{-3}$；从右到左；不变　(2)$2000$",
+   "checkpointTags": [
+    "电容的定义式 C=Q/U 与比值定义法辨析",
+    "电容充放电过程中的电流与电荷量计算",
+    "电容器的结构与充电、放电过程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"45,60 130,60\"/><polyline points=\"45,150 260,150\"/><line x1=\"45\" y1=\"60\" x2=\"45\" y2=\"150\"/><line x1=\"185\" y1=\"75\" x2=\"185\" y2=\"135\"/><line x1=\"205\" y1=\"75\" x2=\"205\" y2=\"135\"/><line x1=\"185\" y1=\"75\" x2=\"205\" y2=\"75\"/><line x1=\"185\" y1=\"135\" x2=\"205\" y2=\"135\"/><text x=\"30\" y=\"110\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">E</text><text x=\"132\" y=\"58\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">S</text><text x=\"140\" y=\"95\" font-size=\"12\" fill=\"black\" stroke=\"none\" font-family=\"serif\">电流传感器</text><text x=\"212\" y=\"110\" font-size=\"12\" fill=\"black\" stroke=\"none\" font-family=\"serif\">电压传感器</text><text x=\"190\" y=\"70\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"130\" y=\"168\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">R</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"45,60 130,60\"/><polyline points=\"45,150 260,150\"/><line x1=\"45\" y1=\"60\" x2=\"45\" y2=\"150\"/><line x1=\"185\" y1=\"75\" x2=\"185\" y2=\"135\"/><line x1=\"205\" y1=\"75\" x2=\"205\" y2=\"135\"/><line x1=\"185\" y1=\"75\" x2=\"205\" y2=\"75\"/><line x1=\"185\" y1=\"135\" x2=\"205\" y2=\"135\"/><text x=\"30\" y=\"110\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">E</text><text x=\"132\" y=\"58\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">S</text><text x=\"140\" y=\"95\" font-size=\"12\" fill=\"black\" stroke=\"none\" font-family=\"serif\">电流传感器</text><text x=\"212\" y=\"110\" font-size=\"12\" fill=\"black\" stroke=\"none\" font-family=\"serif\">电压传感器</text><text x=\"190\" y=\"70\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"130\" y=\"168\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">R</text></g></svg>",
+   "id": "mock-xhs18-phys-g1-final-predict2-2026-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs18-phys-g1-final-predict2-2026",
+   "province": "必修二与必修三第九、十章",
+   "score": 8,
+   "source": "小红书18批高一下物理必修二与必修三预测卷二第11题",
+   "stem": "在“观察电容器的充、放电现象”实验中，某同学利用图1所示电路来探究一个电容器的充放电能力，其中直流电源电压$E=6\\,\\mathrm V$。（图示转述：开关接$1$时电源、电容$C$、电阻箱$R$串联充电，电流、电压传感器测电容支路；开关接$2$时电容经$R$放电。图2为充电电流随时间衰减且为负值；图3为放电电流衰减曲线，电流降到$1.5\\,\\mathrm{mA}$前后曲线下方面积分别为$M$、$N$。）(1)开关接$1$时，电流传感器测得的电流$i$随时间$t$变化的图像如图2所示，图线与坐标轴围成的面积大小为$S=6.0\\,\\mathrm{mA\\cdot s}$，则该电容器的电容$C=$________$\\mathrm F$（保留两位有效数字）；电容器充电时，通过电阻$R$的电流方向是________（选填“从左到右”、“从右到左”）；若增大电阻箱的阻值重做实验，电路稳定后$i-t$曲线与坐标轴所围面积相较之前________（选填“增大”、“减小”、“不变”）。(2)充电结束开关接$2$时，电流传感器测得的电流$i$随时间$t$变化的图像如图3所示，且图中$M$、$N$区域的面积之比为$1:1$，则电阻箱阻值$R=$________$\\Omega$。",
+   "subject": "物理",
+   "tags": [
+    "电容器",
+    "充放电实验",
+    "i-t图像"
+   ],
+   "type": "实验",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)末端须水平以保证初速度水平；轨道不必光滑，本实验也不要求每次同位置释放，选A。(2)同时落地说明竖直分运动与自由落体相同，选B。(3)相邻位置竖直位移差为$L$，由$\\Delta y=gT^2$得$T=0.05\\,\\mathrm s$；水平速度$v_x=\\dfrac{2L}{T}=1\\,\\mathrm{m/s}$，$b$点竖直速度$v_{by}=\\dfrac{3L}{2T}=0.75\\,\\mathrm{m/s}$，$v_b=1.25\\,\\mathrm{m/s}$。$b$点对应抛出后$0.075\\,\\mathrm s$，$a$点对应抛出后$0.025\\,\\mathrm s$，抛出点相对$a$的坐标为$x=-1\\times0.025\\,\\mathrm m=-2.5\\,\\mathrm{cm}$，$y=-\\dfrac{1}{2}\\times10\\times0.025^2\\,\\mathrm m\\approx-0.31\\,\\mathrm{cm}$。",
+   "answer": "(1)A　(2)B　(3)$1.25$；$-2.5$；$-0.31$",
+   "checkpointTags": [
+    "平抛运动的特点与分解方法",
+    "平抛的位移规律",
+    "平抛的速度规律与速度偏角、位移偏角"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"60,45 60,120 120,120\"/><path d=\"M120,120 Q150,170 150,205\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"70\" x2=\"150\" y2=\"120\"/><line x1=\"70\" y1=\"212\" x2=\"250\" y2=\"212\"/><text x=\"42\" y=\"60\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">P</text><text x=\"118\" y=\"138\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">N</text><text x=\"154\" y=\"128\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">Q</text><text x=\"160\" y=\"95\" font-size=\"13\" fill=\"black\" stroke=\"none\" font-family=\"serif\">电磁铁</text><text x=\"156\" y=\"175\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">H</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"60,45 60,120 120,120\"/><path d=\"M120,120 Q150,170 150,205\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"70\" x2=\"150\" y2=\"120\"/><line x1=\"70\" y1=\"212\" x2=\"250\" y2=\"212\"/><text x=\"42\" y=\"60\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">P</text><text x=\"118\" y=\"138\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">N</text><text x=\"154\" y=\"128\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">Q</text><text x=\"160\" y=\"95\" font-size=\"13\" fill=\"black\" stroke=\"none\" font-family=\"serif\">电磁铁</text><text x=\"156\" y=\"175\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">H</text></g></svg>",
+   "id": "mock-xhs18-phys-g1-final-predict2-2026-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs18-phys-g1-final-predict2-2026",
+   "province": "必修二与必修三第九、十章",
+   "score": 10,
+   "source": "小红书18批高一下物理必修二与必修三预测卷二第12题",
+   "stem": "图甲是某种“研究平抛运动”的实验装置，斜槽末端口$N$与小球离地面的高度均为$H$，实验时，当$P$小球从斜槽末端飞出与挡片相碰，立即断开电路使电磁铁释放$Q$小球，发现两小球同时落地，改变$H$大小，重复实验，$P$、$Q$仍同时落地。（图示转述：$P$沿斜槽飞出做平抛，$Q$由电磁铁释放做自由落体，两者初始高度相同。图乙小方格边长$L=2.5\\,\\mathrm{cm}$，以$a$为原点，$b$、$c$、$d$相对$a$的格点坐标依次为$(2,1)$、$(4,3)$、$(6,6)$。）(1)关于实验条件的说法，正确的有（　）。A. 斜槽轨道末段$N$端必须水平　B. 斜槽轨道必须光滑　C. $P$小球每次必须从斜槽上相同的位置无初速度释放　(2)该实验结果可表明（　）。A. 两小球落地速度的大小相同　B. $P$小球在竖直方向的分运动与$Q$小球的运动相同　C. $P$小球在水平方向的分运动是匀速直线运动　(3)若用一张印有小方格（小方格的边长为$L=2.5\\,\\mathrm{cm}$）的纸记录$P$小球的轨迹，小球在同一初速平抛运动途中的几个位置如图乙中的$a$、$b$、$c$、$d$所示，重力加速度$g=10\\,\\mathrm{m/s^2}$，则$P$小球在$b$处的瞬时速度的大小为$v_b=$________$\\mathrm{m/s}$，若以$a$点为坐标原点$(0,0)$，水平向右为$x$轴正方向，竖直向下为$y$轴正方向，小球抛出点的坐标为$x=$________$\\mathrm{cm}$，$y=$________$\\mathrm{cm}$。",
+   "subject": "物理",
+   "tags": [
+    "平抛运动实验",
+    "方格纸"
+   ],
+   "type": "实验",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）落到传送带时竖直分速度$v_y=gt_0=0.3v_0$。速度沿传送带方向，$\\tan37^\\circ=\\dfrac{v_y}{v_{\\text{初}}}$，得初速度$v_{\\text{初}}=0.4v_0$，落到传送带时速度$v=\\dfrac{v_y}{\\sin37^\\circ}=0.5v_0$。（2）物块速度小于带速，摩擦力沿斜面向下，加速度$a=g\\sin37^\\circ+\\mu g\\cos37^\\circ$。由图2，速度增至$v_0$时位移为$\\dfrac{3v_0^2}{8g}$，$v_0^2-(0.5v_0)^2=2a\\cdot\\dfrac{3v_0^2}{8g}$，得$a=g$，即$0.6g+0.8\\mu g=g$，$\\mu=0.5$。",
+   "answer": "（1）初速度$0.4v_0$，落到传送带时速度$0.5v_0$；（2）$\\mu=0.5$",
+   "checkpointTags": [
+    "平抛的速度规律与速度偏角、位移偏角",
+    "传送带模型初步",
+    "牛顿第二定律的内容与表达式 F=ma"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"80,55 220,165\"/><polyline points=\"80,85 220,195\"/><circle cx=\"80\" cy=\"70\" r=\"16\"/><circle cx=\"220\" cy=\"180\" r=\"16\"/><text x=\"120\" y=\"105\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">v₀</text><text x=\"225\" y=\"205\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">37°</text><line x1=\"255\" y1=\"185\" x2=\"255\" y2=\"45\"/><line x1=\"255\" y1=\"185\" x2=\"315\" y2=\"185\"/><polyline points=\"255,185 300,150 308,70\"/><text x=\"240\" y=\"42\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">x</text><text x=\"300\" y=\"202\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">v²</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"80,55 220,165\"/><polyline points=\"80,85 220,195\"/><circle cx=\"80\" cy=\"70\" r=\"16\"/><circle cx=\"220\" cy=\"180\" r=\"16\"/><text x=\"120\" y=\"105\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">v₀</text><text x=\"225\" y=\"205\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">37°</text><line x1=\"255\" y1=\"185\" x2=\"255\" y2=\"45\"/><line x1=\"255\" y1=\"185\" x2=\"315\" y2=\"185\"/><polyline points=\"255,185 300,150 308,70\"/><text x=\"240\" y=\"42\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">x</text><text x=\"300\" y=\"202\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">v²</text></g></svg>",
+   "id": "mock-xhs18-phys-g1-final-predict2-2026-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs18-phys-g1-final-predict2-2026",
+   "province": "必修二与必修三第九、十章",
+   "score": 14,
+   "source": "小红书18批高一下物理必修二与必修三预测卷二第13题",
+   "stem": "如图1所示，倾角为$37^\\circ$的足够长传送带以速度$v_0$顺时针匀速运行。在传送带的左上方将一物块（视为质点）以水平向右的初速度抛出，经过一段时间$t_0=\\dfrac{3v_0}{10g}$物块落到传送带左端，速度正好沿着传送带。设物块落到传送带上后运动的位移为$x$时，物块的速度为$v$，$x-v²$关系图像如图2所示，已知重力加速度为$g$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。求：（1）物块平抛运动的初速度大小以及物块刚落到传送带上时的速度大小；（2）物块与传送带间的动摩擦因数。（图示转述：传送带向右下方运行；图2中$x-v²$图线在$v²=v_0^2$、$x=\\dfrac{3v_0^2}{8g}$处出现拐点。）",
+   "subject": "物理",
+   "tags": [
+    "平抛运动",
+    "传送带",
+    "图像"
+   ],
+   "type": "计算",
+   "year": 2026
+  },
+  {
+   "analysis": "电场力$qE=0.3\\,\\mathrm N$向左，$mg=0.4\\,\\mathrm N$。（1）释放点到$P$：电场力做功$0.3\\times2=0.6\\,\\mathrm J$，重力做功$-0.4\\,\\mathrm J$，摩擦力做功$-0.25\\times0.4\\times1=-0.1\\,\\mathrm J$，由动能定理$\\dfrac{1}{2}mv_P^2=0.1\\,\\mathrm J$，$v_P^2=5$。$P$点向心方向向右，$N-qE=m\\dfrac{v_P^2}{R}=0.2\\,\\mathrm N$，$N=0.5\\,\\mathrm N$，滑块对轨道压力为$0.5\\,\\mathrm N$。（2）重力与电场力的合力大小为$0.5\\,\\mathrm N$，等效最高点在圆心右上方、相对圆心坐标$(0.6,0.8)\\,\\mathrm m$处，临界条件为$m\\dfrac{v²}{R}=0.5\\,\\mathrm N$。设释放点距$M$为$s$，到等效最高点由动能定理：$0.3(s-0.6)-0.4\\times1.8-0.1s=\\dfrac{1}{2}mv²=0.25$，解得$s=5.75\\,\\mathrm m$，即最小距离为$5.75\\,\\mathrm m$。",
+   "answer": "（1）$0.5\\,\\mathrm N$；（2）$5.75\\,\\mathrm m$",
+   "checkpointTags": [
+    "电场力做功与能量转化的综合计算",
+    "竖直面圆周的动力学与能量综合",
+    "动能定理的内容与推导"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M150,170 A62,62 0 1 1 212,108\"/><line x1=\"60\" y1=\"172\" x2=\"300\" y2=\"172\"/><line x1=\"40\" y1=\"45\" x2=\"300\" y2=\"45\"/><polyline points=\"40,45 55,40\"/><polyline points=\"40,45 55,50\"/><circle cx=\"150\" cy=\"110\" r=\"3\" fill=\"black\" stroke=\"none\"/><text x=\"78\" y=\"112\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">P</text><text x=\"152\" y=\"114\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"216\" y=\"112\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">Q</text><text x=\"112\" y=\"190\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">M</text><text x=\"262\" y=\"164\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">N</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M150,170 A62,62 0 1 1 212,108\"/><line x1=\"60\" y1=\"172\" x2=\"300\" y2=\"172\"/><line x1=\"40\" y1=\"45\" x2=\"300\" y2=\"45\"/><polyline points=\"40,45 55,40\"/><polyline points=\"40,45 55,50\"/><circle cx=\"150\" cy=\"110\" r=\"3\" fill=\"black\" stroke=\"none\"/><text x=\"78\" y=\"112\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">P</text><text x=\"152\" y=\"114\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"216\" y=\"112\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">Q</text><text x=\"112\" y=\"190\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">M</text><text x=\"262\" y=\"164\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">N</text></g></svg>",
+   "id": "mock-xhs18-phys-g1-final-predict2-2026-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs18-phys-g1-final-predict2-2026",
+   "province": "必修二与必修三第九、十章",
+   "score": 14,
+   "source": "小红书18批高一下物理必修二与必修三预测卷二第14题",
+   "stem": "如图所示，在电场强度$E$为$1\\times10^4\\,\\mathrm{N/C}$的水平向左的匀强电场中，有一半径$R$为$1\\,\\mathrm m$的光滑四分之三圆弧绝缘轨道$MPQ$竖直放置，圆弧轨道与水平绝缘轨道$MN$相切于点$M$，圆弧轨道所在竖直平面与电场线平行。一带电荷量$q$为$+3\\times10^{-5}\\,\\mathrm C$的小滑块，质量$m$为$0.04\\,\\mathrm{kg}$，滑块从水平轨道上的某处由静止释放。小滑块与水平轨道间的动摩擦因数$\\mu=0.25$，重力加速度$g$取$10\\,\\mathrm{m/s^2}$。（1）小滑块从水平轨道$MN$上距离$M$点$1\\,\\mathrm m$处释放，求滑行至$P$点时滑块对轨道的压力；（2）若小滑块能够从$Q$点离开圆弧轨道（运动过程中不脱离圆弧轨道），求小滑块的释放位置到$M$点的最小距离。（图示转述：$M$为圆弧最低点，$P$为最左点，$Q$为与圆心等高的最右点，圆弧由$M$经$P$、最高点到$Q$。）",
+   "subject": "物理",
+   "tags": [
+    "匀强电场",
+    "圆弧轨道",
+    "临界条件"
+   ],
+   "type": "计算",
+   "year": 2026
+  },
+  {
+   "analysis": "沿斜面向下为正。$A$、$B$间滑动摩擦力为$\\mu_2mg\\cos30^\\circ=30\\,\\mathrm N$，$B$与斜面间滑动摩擦力为$\\mu_1\\cdot2mg\\cos30^\\circ=40\\,\\mathrm N$。（1）$A$加速度$a_A=\\dfrac{20-30}{4}=-2.5\\,\\mathrm{m/s^2}$；$B$受重力分力$20\\,\\mathrm N$、$A$的摩擦力$30\\,\\mathrm N$向下、斜面摩擦力$40\\,\\mathrm N$向上，$a_B=2.5\\,\\mathrm{m/s^2}$。共速时$5-2.5t=2.5t$，$t=1\\,\\mathrm s$，速度为$2.5\\,\\mathrm{m/s}$。（2）$A$位移$3.75\\,\\mathrm m$，$B$位移$1.25\\,\\mathrm m$，相对位移$2.5\\,\\mathrm m$。热量$Q=30\\times2.5+40\\times1.25=125\\,\\mathrm J$。（3）共速后$A$、$B$一起匀速下滑至弹簧。压缩弹簧时若不相对滑动，整体加速度$a=\\dfrac{40-40-kx}{8}=-\\dfrac{kx}{8}$；$A$所需静摩擦力$f=20-4a$，最大为$30\\,\\mathrm N$，临界$a=-2.5\\,\\mathrm{m/s^2}$，对应$kx=20\\,\\mathrm N$，$x=0.4\\,\\mathrm m$。若不滑动，由能量关系最大压缩量满足$25x^2=25$，$x=1\\,\\mathrm m>0.4\\,\\mathrm m$，故压缩过程中$A$与$B$会发生相对滑动。",
+   "answer": "（1）$2.5\\,\\mathrm{m/s}$；（2）$125\\,\\mathrm J$；（3）会发生相对滑动",
+   "checkpointTags": [
+    "板块模型初步 *",
+    "摩擦生热与相对路程 Q=f·s相对",
+    "滑块—弹簧模型"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"60,185 285,65 285,185 60,185\"/><polyline points=\"105,158 265,78\"/><polyline points=\"60,185 82,172 92,182 104,168\"/><text x=\"262\" y=\"72\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"120\" y=\"150\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"70\" y=\"204\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">θ=30°</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"60,185 285,65 285,185 60,185\"/><polyline points=\"105,158 265,78\"/><polyline points=\"60,185 82,172 92,182 104,168\"/><text x=\"262\" y=\"72\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"120\" y=\"150\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"70\" y=\"204\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">θ=30°</text></g></svg>",
+   "id": "mock-xhs18-phys-g1-final-predict2-2026-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs18-phys-g1-final-predict2-2026",
+   "province": "必修二与必修三第九、十章",
+   "score": 14,
+   "source": "小红书18批高一下物理必修二与必修三预测卷二第15题",
+   "stem": "如图所示，一倾角$\\theta=30^\\circ$、足够长的固定斜面上静置一长木板$B$，长木板$B$右上端有一可视为质点的小物块$A$、一挡板垂直固定在斜面底端，并连接处于原长状态的轻质弹簧。现给小物块$A$沿斜面向下的初速度$v_0=5\\,\\mathrm{m/s}$，整个运动过程中小物块$A$始终未滑离长木板$B$。已知长木板$B$与斜面间的动摩擦因数$\\mu_1=\\dfrac{\\sqrt3}{3}$，小物块$A$与长木板$B$间的动摩擦因数$\\mu_2=\\dfrac{\\sqrt3}{2}$，$A$、$B$质量均为$m=4\\,\\mathrm{kg}$，最大静摩擦力等于滑动摩擦力，重力加速度$g$取$10\\,\\mathrm{m/s^2}$，弹簧始终在弹性限度内，弹簧的弹性势能为$E_p=\\dfrac{1}{2}kx^2$（$k$为劲度系数，$x$为弹簧形变量）。（1）求小物块$A$、长木板$B$第一次共速时的速度大小；（2）求当$A$、$B$第一次共速过程中产生的总热量$Q$；（3）若弹簧的劲度系数$k=50\\,\\mathrm{N/m}$，试通过计算判断在弹簧被长木板$B$压缩的过程中小物块$A$与长木板$B$是否会发生相对滑动。（图示转述：斜面左低右高，弹簧在斜面底端，$A$在木板$B$上端向下滑。）",
+   "subject": "物理",
+   "tags": [
+    "板块模型",
+    "摩擦生热",
+    "弹簧"
+   ],
+   "type": "计算",
+   "year": 2026
+  }
+ ]
+}

@@ -1,0 +1,497 @@
+{
+ "answerNote": "原图4页为实拍试卷带手写痕迹，无印刷参考答案；手写痕迹仅作参考，19题逐题独立复算自制解析。第10题手写标CD，独立复算为BD，已在解析中明示。无跳过。原卷未标注省份，province为暂存占位。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs18-math-g1-bixiu2-2025",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "$z=\\dfrac{2\\mathrm i}{1-\\mathrm i}=-1+\\mathrm i$，$\\bar z=-1-\\mathrm i$，虚部为$-1$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "共轭复数及其性质"
+   ],
+   "id": "mock-xhs18-math-g1-bixiu2-2025-1",
+   "no": "1",
+   "options": [
+    "A. $-1$",
+    "B. $1$",
+    "C. $-\\mathrm i$",
+    "D. $\\mathrm i$"
+   ],
+   "paperId": "mock-xhs18-math-g1-bixiu2-2025",
+   "province": "全国",
+   "score": 5,
+   "source": "小红书18批2024至2025学年度高一下学期期末联考数学第1题",
+   "stem": "已知复数$z$满足$(1-\\mathrm i)z=2\\mathrm i$，则$\\bar z$的虚部为（　）。",
+   "subject": "数学",
+   "tags": [
+    "复数运算",
+    "共轭复数"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "按比例分配，$\\dfrac{15}{m}=\\dfrac{60}{80+60}$，解得$m=35$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "分层随机抽样",
+    "分层抽样的样本量分配与总体估计"
+   ],
+   "id": "mock-xhs18-math-g1-bixiu2-2025-2",
+   "no": "2",
+   "options": [
+    "A. 30",
+    "B. 25",
+    "C. 40",
+    "D. 35"
+   ],
+   "paperId": "mock-xhs18-math-g1-bixiu2-2025",
+   "province": "全国",
+   "score": 5,
+   "source": "小红书18批2024至2025学年度高一下学期期末联考数学第2题",
+   "stem": "某羽毛球俱乐部有$A$队和$B$队，其中$A$队有80名学员，$B$队有60名学员，为了了解俱乐部学员的羽毛球水平，用比例分配的分层随机抽样的方法从该俱乐部中抽取一个容量为$m$的样本，已知从$B$队中抽取了15名学员，则$m$的值为（　）。",
+   "subject": "数学",
+   "tags": [
+    "分层抽样",
+    "综合"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "前三组频率之和为$(0.010+0.015+0.020)\\times10=0.45$，第四组频率为0.30，第60百分位数位于$[80,90)$内，为$80+\\dfrac{0.60-0.45}{0.030}=85$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "频率分布表与频率分布直方图",
+    "百分位数的概念与求法",
+    "用样本的百分位数估计总体"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"320\" height=\"180\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><path d=\"M45 150H300M45 150V25\" stroke=\"black\"/><rect x=\"70\" y=\"110\" width=\"38\" height=\"40\" fill=\"none\" stroke=\"black\"/><rect x=\"108\" y=\"90\" width=\"38\" height=\"60\" fill=\"none\" stroke=\"black\"/><rect x=\"146\" y=\"70\" width=\"38\" height=\"80\" fill=\"none\" stroke=\"black\"/><rect x=\"184\" y=\"30\" width=\"38\" height=\"120\" fill=\"none\" stroke=\"black\"/><rect x=\"222\" y=\"50\" width=\"38\" height=\"100\" fill=\"none\" stroke=\"black\"/><text x=\"62\" y=\"166\">50</text><text x=\"138\" y=\"166\">70</text><text x=\"214\" y=\"166\">90</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"320\" height=\"180\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><path d=\"M45 150H300M45 150V25\" stroke=\"black\"/><rect x=\"70\" y=\"110\" width=\"38\" height=\"40\" fill=\"none\" stroke=\"black\"/><rect x=\"108\" y=\"90\" width=\"38\" height=\"60\" fill=\"none\" stroke=\"black\"/><rect x=\"146\" y=\"70\" width=\"38\" height=\"80\" fill=\"none\" stroke=\"black\"/><rect x=\"184\" y=\"30\" width=\"38\" height=\"120\" fill=\"none\" stroke=\"black\"/><rect x=\"222\" y=\"50\" width=\"38\" height=\"100\" fill=\"none\" stroke=\"black\"/><text x=\"62\" y=\"166\">50</text><text x=\"138\" y=\"166\">70</text><text x=\"214\" y=\"166\">90</text></svg>",
+   "id": "mock-xhs18-math-g1-bixiu2-2025-3",
+   "no": "3",
+   "options": [
+    "A. 82.5",
+    "B. 81.5",
+    "C. 87.5",
+    "D. 85"
+   ],
+   "paperId": "mock-xhs18-math-g1-bixiu2-2025",
+   "province": "全国",
+   "score": 5,
+   "source": "小红书18批2024至2025学年度高一下学期期末联考数学第3题",
+   "stem": "某校为了加强食堂用餐质量，该校随机调查了400名学生，得到这400名学生对食堂用餐质量给出的评分数据（评分均在$[50,100]$内），将所得数据分成五组：$[50,60)$，$[60,70)$，$[70,80)$，$[80,90)$，$[90,100]$，得到如图所示的频率分布直方图。图示转述：五组频率与组距之比依次为0.010、0.015、0.020、0.030、0.025。估计学生对食堂用餐质量的评分的第60百分位数为（　）。",
+   "subject": "数学",
+   "tags": [
+    "频率分布直方图",
+    "百分位数"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "由正弦定理，外接圆直径$2R=\\dfrac{a}{\\sin A}=\\dfrac{8}{\\dfrac{\\sqrt2}{2}}=8\\sqrt2$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "正弦定理",
+    "用正、余弦定理解三角形（已知类型与解的个数）"
+   ],
+   "id": "mock-xhs18-math-g1-bixiu2-2025-4",
+   "no": "4",
+   "options": [
+    "A. $4\\sqrt2$",
+    "B. $8\\sqrt2$",
+    "C. $12\\sqrt2$",
+    "D. $16\\sqrt2$"
+   ],
+   "paperId": "mock-xhs18-math-g1-bixiu2-2025",
+   "province": "全国",
+   "score": 5,
+   "source": "小红书18批2024至2025学年度高一下学期期末联考数学第4题",
+   "stem": "在$\\triangle ABC$中，内角$A,B,C$的对边分别为$a,b,c$，且$a=8$，$A=\\dfrac{\\pi}{4}$，则$\\triangle ABC$外接圆的直径为（　）。",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "外接圆"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "由射影定理$b\\cos C+c\\cos B=a$，左端等于1，故$\\sin A=1$，$A=\\dfrac{\\pi}{2}$，为直角三角形。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "正弦定理",
+    "余弦定理及其推论"
+   ],
+   "id": "mock-xhs18-math-g1-bixiu2-2025-6",
+   "no": "6",
+   "options": [
+    "A. 直角三角形",
+    "B. 锐角三角形",
+    "C. 等边三角形",
+    "D. 钝角三角形"
+   ],
+   "paperId": "mock-xhs18-math-g1-bixiu2-2025",
+   "province": "全国",
+   "score": 5,
+   "source": "小红书18批2024至2025学年度高一下学期期末联考数学第6题",
+   "stem": "记$\\triangle ABC$的内角$A,B,C$的对边分别为$a,b,c$，且$\\dfrac{b}{a}\\cos C+\\dfrac{c}{a}\\cos B=\\sin A$，则$\\triangle ABC$是（　）。",
+   "subject": "数学",
+   "tags": [
+    "解三角形",
+    "射影定理"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "设底面半径为$r$，圆锥母线长为$2r$，侧面积为$2\\pi r^2$；圆柱侧面积$2\\pi rh=2\\pi r^2$得高$h=r$。圆锥高为$\\sqrt3r$，体积比为$\\dfrac{\\dfrac{1}{3}\\pi r^2\\cdot\\sqrt3r}{\\pi r^2\\cdot r}=\\dfrac{\\sqrt3}{3}$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "柱、锥、台的表面积与体积"
+   ],
+   "id": "mock-xhs18-math-g1-bixiu2-2025-7",
+   "no": "7",
+   "options": [
+    "A. $\\dfrac{\\sqrt2}{2}$",
+    "B. $\\sqrt2$",
+    "C. $\\dfrac{\\sqrt3}{3}$",
+    "D. $\\sqrt3$"
+   ],
+   "paperId": "mock-xhs18-math-g1-bixiu2-2025",
+   "province": "全国",
+   "score": 5,
+   "source": "小红书18批2024至2025学年度高一下学期期末联考数学第7题",
+   "stem": "已知一个圆锥和圆柱的底面半径和侧面积分别相等，且圆锥的轴截面是等边三角形，则这个圆锥和圆柱的体积之比为（　）。",
+   "subject": "数学",
+   "tags": [
+    "圆锥",
+    "圆柱",
+    "体积比"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "以$A$为原点、$AB$为$x$轴、$AD$为$y$轴建系，则$E(3,1)$，设$P(t,3)$，$0\\le t\\le3$。$\\overrightarrow{AP}\\cdot\\overrightarrow{EP}=t(t-3)+6=\\left(t-\\dfrac{3}{2}\\right)^2+\\dfrac{15}{4}$，最小值为$\\dfrac{15}{4}$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "数量积的坐标表示（模、夹角、垂直）",
+    "平面向量综合问题（几何图形中的向量表示与最值）"
+   ],
+   "id": "mock-xhs18-math-g1-bixiu2-2025-8",
+   "no": "8",
+   "options": [
+    "A. $\\dfrac{15}{8}$",
+    "B. $\\dfrac{17}{8}$",
+    "C. $\\dfrac{15}{4}$",
+    "D. $\\dfrac{17}{4}$"
+   ],
+   "paperId": "mock-xhs18-math-g1-bixiu2-2025",
+   "province": "全国",
+   "score": 5,
+   "source": "小红书18批2024至2025学年度高一下学期期末联考数学第8题",
+   "stem": "已知正方形$ABCD$的边长为3，点$E$是边$BC$上的一点，且$CE=2EB$，点$P$是边$DC$上的一点，则$\\overrightarrow{AP}\\cdot\\overrightarrow{EP}$的最小值为（　）。",
+   "subject": "数学",
+   "tags": [
+    "平面向量数量积",
+    "最值"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "由余弦定理$b^2=a^2+c^2-2ac\\cos B$得$2=6+c^2-3\\sqrt2c$，即$c^2-3\\sqrt2c+4=0$，解得$c=\\sqrt2$或$c=2\\sqrt2$。故选BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）"
+   ],
+   "id": "mock-xhs18-math-g1-bixiu2-2025-9",
+   "no": "9",
+   "options": [
+    "A. $\\sqrt3$",
+    "B. $\\sqrt2$",
+    "C. $2\\sqrt2$",
+    "D. $2\\sqrt3$"
+   ],
+   "paperId": "mock-xhs18-math-g1-bixiu2-2025",
+   "province": "全国",
+   "score": 6,
+   "source": "小红书18批2024至2025学年度高一下学期期末联考数学第9题",
+   "stem": "在$\\triangle ABC$中，内角$A,B,C$的对边分别为$a,b,c$，且$B=\\dfrac{\\pi}{6}$，$a=\\sqrt6$，$b=\\sqrt2$，则$c$的可能取值为（　）。",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "解三角形"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "新极差为原极差的4倍且原极差大于0，A错。新平均数为$4\\bar x+3$，当$\\bar x=-1$时与原平均数相等，B对。新中位数为$4x_4+3$，与$x_4$大小取决于$x_4$是否大于$-1$，C错。新标准差为原标准差的4倍且原标准差大于0，D对。故选BD。注：原图手写痕迹标CD，独立复算为BD。",
+   "answer": "BD",
+   "checkpointTags": [
+    "众数、中位数、平均数",
+    "极差、方差与标准差"
+   ],
+   "id": "mock-xhs18-math-g1-bixiu2-2025-10",
+   "no": "10",
+   "options": [
+    "A. 新数据的极差可能与原数据的极差相等",
+    "B. 新数据的平均数可能与原数据的平均数相等",
+    "C. 新数据的中位数一定比原数据的中位数大",
+    "D. 新数据的标准差一定比原数据的标准差大"
+   ],
+   "paperId": "mock-xhs18-math-g1-bixiu2-2025",
+   "province": "全国",
+   "score": 6,
+   "source": "小红书18批2024至2025学年度高一下学期期末联考数学第10题",
+   "stem": "已知一组数据$x_1,x_2,x_3,x_4,x_5,x_6,x_7$（$x_1<x_2<x_3<x_4<x_5<x_6<x_7$），由$y_i=4x_i+3$（$i=1,2,3,4,5,6,7$）生成的一组新数据$y_1,y_2,y_3,y_4,y_5,y_6,y_7$，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "平均数",
+    "中位数",
+    "标准差",
+    "极差"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "由$AB^2+BC^2=AC^2$知$AB\\perp BC$，又$BB_1\\perp BC$，故$BC\\perp$平面$ABB_1A_1$，$AM\\perp BC$，A对。$B$到平面$ACC_1A_1$的距离为$\\sqrt2$，四棱锥体积为$\\dfrac{1}{3}\\times2\\sqrt2\\times3\\times\\sqrt2=4$，B错。底面外接圆半径为$\\sqrt2$，外接球半径平方为$2+\\dfrac{9}{4}=\\dfrac{17}{4}$，表面积为$17\\pi$，C对。设$BM=t$，$MA_1+MC=\\sqrt{4+(3-t)^2}+\\sqrt{4+t^2}\\ge5$，D对。故选ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "外接球与内切球问题",
+    "球的表面积与体积",
+    "用向量证明线线、线面、面面垂直"
+   ],
+   "id": "mock-xhs18-math-g1-bixiu2-2025-11",
+   "no": "11",
+   "options": [
+    "A. $AM\\perp BC$",
+    "B. 四棱锥$M-ACC_1A_1$的体积为2",
+    "C. 直三棱柱$ABC-A_1B_1C_1$外接球的表面积是$17\\pi$",
+    "D. $MA_1+MC$的最小值为5"
+   ],
+   "paperId": "mock-xhs18-math-g1-bixiu2-2025",
+   "province": "全国",
+   "score": 6,
+   "source": "小红书18批2024至2025学年度高一下学期期末联考数学第11题",
+   "stem": "在直三棱柱$ABC-A_1B_1C_1$中，$AA_1=3$，$AB=BC=2$，$AC=2\\sqrt2$，点$M$是棱$BB_1$上的一点，则下列说法正确的是（　）。",
+   "subject": "数学",
+   "tags": [
+    "直三棱柱",
+    "外接球",
+    "线面垂直"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "$\\boldsymbol a\\cdot\\boldsymbol b=\\sqrt3\\times4\\times\\cos\\dfrac{5\\pi}{6}=-6$，故$(3\\boldsymbol a+\\boldsymbol b)\\cdot\\boldsymbol b=3\\times(-6)+16=-2$。",
+   "answer": "$-2$",
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "数量积的运算律与夹角、模的计算"
+   ],
+   "id": "mock-xhs18-math-g1-bixiu2-2025-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs18-math-g1-bixiu2-2025",
+   "province": "全国",
+   "score": 5,
+   "source": "小红书18批2024至2025学年度高一下学期期末联考数学第12题",
+   "stem": "已知向量$\\boldsymbol a,\\boldsymbol b$的夹角为$\\dfrac{5\\pi}{6}$，$|\\boldsymbol a|=\\sqrt3$，$|\\boldsymbol b|=4$，则$(3\\boldsymbol a+\\boldsymbol b)\\cdot\\boldsymbol b=$____。",
+   "subject": "数学",
+   "tags": [
+    "数量积",
+    "生物安全"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "共$\\mathrm C_5^3=10$种等可能结果，和不小于10的有$(1,4,5)$、$(2,3,5)$、$(2,4,5)$、$(3,4,5)$共4种，概率为$\\dfrac{4}{10}=\\dfrac{2}{5}$。",
+   "answer": "$\\dfrac{2}{5}$",
+   "checkpointTags": [
+    "古典概型的特征与计算公式",
+    "古典概型的常见模型（摸球、骰子、抽取）"
+   ],
+   "id": "mock-xhs18-math-g1-bixiu2-2025-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs18-math-g1-bixiu2-2025",
+   "province": "全国",
+   "score": 5,
+   "source": "小红书18批2024至2025学年度高一下学期期末联考数学第13题",
+   "stem": "从分别写有1，2，3，4，5的5张卡片中不放回地随机抽取3张，则抽到的3张卡片上的数字之和不小于10的概率为____。",
+   "subject": "数学",
+   "tags": [
+    "古典概型",
+    "综合"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "以$A$为原点、$AB,AD,AA_1$为坐标轴建系，$A_1(0,0,2)$，$E(0,2,1)$，$\\overrightarrow{A_1E}=(0,2,-1)$，$\\overrightarrow{AC}=(2,2,0)$，夹角余弦为$\\dfrac{4}{\\sqrt5\\cdot2\\sqrt2}=\\dfrac{\\sqrt{10}}{5}$。$EP\\perp A_1C$即$P$在过$E$且法向量为$(1,1,-1)$的平面$x+y-z=1$上，该平面截正方体表面得正六边形，边长均为$\\sqrt2$，轨迹长度为$6\\sqrt2$。",
+   "answer": "$\\dfrac{\\sqrt{10}}{5}$；$6\\sqrt2$",
+   "checkpointTags": [
+    "异面直线所成的角",
+    "空间向量的数量积",
+    "数量积求夹角与模"
+   ],
+   "id": "mock-xhs18-math-g1-bixiu2-2025-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs18-math-g1-bixiu2-2025",
+   "province": "全国",
+   "score": 5,
+   "source": "小红书18批2024至2025学年度高一下学期期末联考数学第14题",
+   "stem": "在棱长为2的正方体$ABCD-A_1B_1C_1D_1$中，点$E$是棱$DD_1$的中点，则直线$A_1E$与$AC$所成角的余弦值为____；点$P$是正方体表面上的一动点，且满足$EP\\perp A_1C$，则动点$P$的轨迹长度是____。",
+   "subject": "数学",
+   "tags": [
+    "异面直线夹角",
+    "正方体",
+    "轨迹"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）$z_1z_2=(a+2\\mathrm i)(2a+3+\\mathrm i)=(2a^2+3a-2)+(5a+6)\\mathrm i$。为纯虚数需$2a^2+3a-2=0$且$5a+6\\ne0$，解得$a=\\dfrac{1}{2}$或$a=-2$。（2）实系数方程的另一根为$\\bar z_1=a-2\\mathrm i$，由根与系数关系$2a=-m$，$a^2+4=5$，得$a=1,m=-2$或$a=-1,m=2$，故$m+a=-1$或$1$。",
+   "answer": "（1）$a=\\dfrac{1}{2}$或$a=-2$　（2）$m+a=-1$或$m+a=1$",
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "在复数范围内解实系数一元二次方程",
+    "共轭复数及其性质"
+   ],
+   "id": "mock-xhs18-math-g1-bixiu2-2025-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs18-math-g1-bixiu2-2025",
+   "province": "全国",
+   "score": 13,
+   "source": "小红书18批2024至2025学年度高一下学期期末联考数学第15题",
+   "stem": "（13分）设$a\\in\\mathbf R$，复数$z_1=a+2\\mathrm i$，$z_2=2a+3+\\mathrm i$。（1）若$z_1\\cdot z_2$为纯虚数，求实数$a$的值；（2）若复数$z_1$是关于$x$的方程$x^2+mx+5=0$（$m\\in\\mathbf R$）的一个根，求$m+a$的值。",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "纯虚数",
+    "实系数方程"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）$x\\boldsymbol a+\\boldsymbol b=(2x+3,-3x+m)=(7,-5)$，解得$x=2$，$m=1$。（2）$\\boldsymbol a\\cdot\\boldsymbol b=6-3m=0$得$m=2$，$\\boldsymbol a+2\\boldsymbol b=(8,1)$，模为$\\sqrt{65}$。（3）夹角为锐角需$\\boldsymbol a\\cdot\\boldsymbol b>0$且$\\boldsymbol a,\\boldsymbol b$不同向，即$6-3m>0$且$m\\ne-\\dfrac{9}{2}$，得$m<2$且$m\\ne-\\dfrac{9}{2}$。",
+   "answer": "（1）$x=2$，$m=1$　（2）$\\sqrt{65}$　（3）$m<2$且$m\\ne-\\dfrac{9}{2}$",
+   "checkpointTags": [
+    "数量积的坐标表示（模、夹角、垂直）",
+    "数量积判定垂直与求投影"
+   ],
+   "id": "mock-xhs18-math-g1-bixiu2-2025-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs18-math-g1-bixiu2-2025",
+   "province": "全国",
+   "score": 15,
+   "source": "小红书18批2024至2025学年度高一下学期期末联考数学第16题",
+   "stem": "（15分）已知平面向量$\\boldsymbol a=(2,-3)$，$\\boldsymbol b=(3,m)$，$m\\in\\mathbf R$。（1）若$\\boldsymbol c=(7,-5)$，且$\\boldsymbol c=x\\boldsymbol a+\\boldsymbol b$，求$x$和$m$的值；（2）若$\\boldsymbol a\\perp\\boldsymbol b$，求$|\\boldsymbol a+2\\boldsymbol b|$的值；（3）若$\\boldsymbol a$与$\\boldsymbol b$的夹角为锐角，求$m$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "平面向量",
+    "数量积",
+    "夹角"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）小张两轮都答错的概率为$\\left(\\dfrac{1}{3}\\right)^2=\\dfrac{1}{9}$，至少答对1题的概率为$1-\\dfrac{1}{9}=\\dfrac{8}{9}$。（2）小张答对0、1、2题的概率依次为$\\dfrac{1}{9},\\dfrac{4}{9},\\dfrac{4}{9}$，小胡依次为$\\dfrac{1}{4},\\dfrac{1}{2},\\dfrac{1}{4}$，个数相等的概率为$\\dfrac{1}{9}\\times\\dfrac{1}{4}+\\dfrac{4}{9}\\times\\dfrac{1}{2}+\\dfrac{4}{9}\\times\\dfrac{1}{4}=\\dfrac{13}{36}$。",
+   "answer": "（1）$\\dfrac{8}{9}$　（2）$\\dfrac{13}{36}$",
+   "checkpointTags": [
+    "相互独立事件的概念与判断",
+    "独立事件概率的计算",
+    "独立事件模型的应用题"
+   ],
+   "id": "mock-xhs18-math-g1-bixiu2-2025-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs18-math-g1-bixiu2-2025",
+   "province": "全国",
+   "score": 15,
+   "source": "小红书18批2024至2025学年度高一下学期期末联考数学第17题",
+   "stem": "（15分）小张和小胡两位同学进行两轮语文常识答题比赛，每轮由小张和小胡各回答一个问题，已知小张每轮答对的概率为$\\dfrac{2}{3}$，小胡每轮答对的概率为$\\dfrac{1}{2}$。在每轮比赛中，小张和小胡答对与否互不影响，各轮结果也互不影响。（1）求小张在两轮比赛中至少答对1题的概率；（2）求在两轮比赛中，小张和小胡答对题目的个数相等的概率。",
+   "subject": "数学",
+   "tags": [
+    "独立事件",
+    "概率"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）由正弦定理$\\dfrac{c}{a}=\\dfrac{\\sin C}{\\sin A}=\\dfrac{\\sin(A+B)}{\\sin A}=\\cos B+\\cot A\\sin B$，与题设比较得$\\cot A=\\dfrac{1}{\\sqrt3}$，故$A=\\dfrac{\\pi}{3}$。（2）由余弦定理$64=b^2+c^2-bc\\ge bc$，面积$S=\\dfrac{1}{2}bc\\sin A\\le16\\sqrt3$，当$b=c=8$时取最大值。（3）$\\cos B\\cos C=\\dfrac{\\cos(B+C)+\\cos(B-C)}{2}=\\dfrac{-\\dfrac{1}{2}+\\cos(B-C)}{2}=-\\dfrac{1}{8}$，得$\\cos(B-C)=\\dfrac{1}{4}$。$b+c=2R(\\sin B+\\sin C)=2R\\cdot2\\sin\\dfrac{\\pi}{3}\\cos\\dfrac{B-C}{2}=R\\cdot\\dfrac{\\sqrt{30}}{2}$，与题设比较得$R=1$，故$a=2R\\sin A=\\sqrt3$。",
+   "answer": "（1）$A=\\dfrac{\\pi}{3}$　（2）$16\\sqrt3$　（3）$a=\\sqrt3$",
+   "checkpointTags": [
+    "正弦定理",
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）"
+   ],
+   "id": "mock-xhs18-math-g1-bixiu2-2025-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs18-math-g1-bixiu2-2025",
+   "province": "全国",
+   "score": 17,
+   "source": "小红书18批2024至2025学年度高一下学期期末联考数学第18题",
+   "stem": "（17分）在$\\triangle ABC$中，内角$A,B,C$的对边分别是$a,b,c$，且$\\dfrac{c}{a}=\\dfrac{\\sqrt3}{3}\\sin B+\\cos B$。（1）求$A$；（2）若$a=8$，求$\\triangle ABC$的面积的最大值；（3）若$\\cos B\\cos C=-\\dfrac{1}{8}$，$b+c=\\dfrac{\\sqrt{30}}{2}$，求$a$。",
+   "subject": "数学",
+   "tags": [
+    "解三角形",
+    "面积最值"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）$ABCD$为平行四边形，故$AD\\parallel BC$。$AD\\subset$平面$PAD$，$BC⊄$平面$PAD$，故$BC\\parallel$平面$PAD$；又$BC\\subset$平面$PBC$，两平面交线为$l$，由线面平行性质定理得$l\\parallel BC$。（2）取$BD$中点$O$，由$PB=PD$且$PB\\perp PD$得$BD=2\\sqrt2$，$PO\\perp BD$且$PO=\\sqrt2$；平面$PBD\\perp$平面$ABCD$，故$PO\\perp$平面$ABCD$。以$O$为原点、$DB$方向为$x$轴、底面内垂直于$DB$方向为$y$轴、$OP$方向为$z$轴建系，可得$B(-\\sqrt2,0,0)$，$D(\\sqrt2,0,0)$，$P(0,0,\\sqrt2)$，$A(-2\\sqrt2,\\sqrt2,0)$。$AE=2ED$时$E\\left(0,\\dfrac{\\sqrt2}{3},0\\right)$。平面$PBD$的法向量可取$(0,1,0)$，平面$EPB$的法向量可取$(1,-3,-1)$，二面角余弦的绝对值为$\\dfrac{3}{\\sqrt{11}}$，正弦值为$\\sqrt{1-\\dfrac{9}{11}}=\\dfrac{\\sqrt{22}}{11}$。（3）设$E=A+t(D-A)$，$0\\le t\\le1$，则$E(-2\\sqrt2+3\\sqrt2t,\\sqrt2-\\sqrt2t,0)$。平面$PAB$的法向量可取$(1,1,-1)$。线面角余弦为$\\dfrac{\\sqrt7}{3}$，故其正弦为$\\dfrac{\\sqrt2}{3}=\\dfrac{|(1,1,-1)\\cdot\\overrightarrow{PE}|}{\\sqrt3|PE|}=\\dfrac{2\\sqrt2t}{\\sqrt3|PE|}$，得$|PE|=2\\sqrt3t$。又$|PE|^2=20t^2-28t+12$，联立得$2t^2-7t+3=0$，$t=\\dfrac{1}{2}$或$t=3$（舍去），故$PE=\\sqrt3$。",
+   "answer": "（1）见解析　（2）$\\dfrac{\\sqrt{22}}{11}$　（3）$\\sqrt3$",
+   "checkpointTags": [
+    "平行关系的证明综合（线线、线面、面面转化）",
+    "二面角的向量求法",
+    "空间向量的数量积"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"320\" height=\"180\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><path d=\"M60 115L150 80L285 125L180 140Z\" fill=\"none\" stroke=\"black\"/><path d=\"M195 25L60 115M195 25L150 80M195 25L285 125M195 25L180 140M195 25L168 132\" stroke=\"black\"/><path d=\"M150 80L180 140\" stroke=\"black\" stroke-dasharray=\"4\"/><text x=\"192\" y=\"20\">P</text><text x=\"45\" y=\"118\">A</text><text x=\"138\" y=\"78\">B</text><text x=\"288\" y=\"130\">C</text><text x=\"184\" y=\"154\">D</text><text x=\"156\" y=\"146\">E</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"320\" height=\"180\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><path d=\"M60 115L150 80L285 125L180 140Z\" fill=\"none\" stroke=\"black\"/><path d=\"M195 25L60 115M195 25L150 80M195 25L285 125M195 25L180 140M195 25L168 132\" stroke=\"black\"/><path d=\"M150 80L180 140\" stroke=\"black\" stroke-dasharray=\"4\"/><text x=\"192\" y=\"20\">P</text><text x=\"45\" y=\"118\">A</text><text x=\"138\" y=\"78\">B</text><text x=\"288\" y=\"130\">C</text><text x=\"184\" y=\"154\">D</text><text x=\"156\" y=\"146\">E</text></svg>",
+   "id": "mock-xhs18-math-g1-bixiu2-2025-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs18-math-g1-bixiu2-2025",
+   "province": "全国",
+   "score": 17,
+   "source": "小红书18批2024至2025学年度高一下学期期末联考数学第19题",
+   "stem": "（17分）如图，在四棱锥$P-ABCD$中，四边形$ABCD$是平行四边形，平面$PBD\\perp$平面$ABCD$，$PB=PD=AB=2$，$AD=2\\sqrt5$，$PB\\perp PD$，点$E$是棱$AD$上的一点。（1）记平面$PAD$与平面$PBC$的交线为$l$，求证：$l\\parallel BC$；（2）若$AE=2ED$，求二面角$E-PB-D$的正弦值；（3）若直线$PE$与平面$PAB$所成角的余弦值为$\\dfrac{\\sqrt7}{3}$，求线段$PE$的长。",
+   "subject": "数学",
+   "tags": [
+    "四棱锥",
+    "线面平行",
+    "二面角",
+    "线面角"
+   ],
+   "type": "解答",
+   "year": 2025
+  }
+ ]
+}

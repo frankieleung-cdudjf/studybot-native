@@ -1,0 +1,530 @@
+{
+ "answerNote": "原图4页无答案，19题全部独立求解自制解析，全收无跳过。解答题分值原图未逐题标注，按总分150分与新高考结构记13、15、15、17、17分；年份原图未标，按18批暂存年份记2026。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs18-math-zhengzhou-sizhong-g2",
+  "province": "河南郑州四中",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "斜率为$\\tan45^\\circ=1$，即$\\dfrac{3-a}{a-2}=1$，解得$a=\\dfrac{5}{2}$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "倾斜角与斜率的概念",
+    "斜率公式与倾斜角的范围"
+   ],
+   "id": "mock-xhs18-math-zhengzhou-sizhong-g2-1",
+   "no": "1",
+   "options": [
+    "A. $2$",
+    "B. $\\dfrac{5}{2}$",
+    "C. $3$",
+    "D. $\\dfrac{7}{2}$"
+   ],
+   "paperId": "mock-xhs18-math-zhengzhou-sizhong-g2",
+   "province": "河南郑州四中",
+   "score": 5,
+   "source": "小红书18批郑州四中高二数学第1题",
+   "stem": "已知过两点$A(2,a)$，$B(a,3)$的直线的倾斜角为$45^\\circ$，则实数$a$的值为（　）。",
+   "subject": "数学",
+   "tags": [
+    "倾斜角",
+    "斜率"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$a_2+a_4+a_6=3a_4=12$，$a_4=4$，$S_7=7a_4=28$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "等差中项与等差数列的性质",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs18-math-zhengzhou-sizhong-g2-2",
+   "no": "2",
+   "options": [
+    "A. $18$",
+    "B. $21$",
+    "C. $24$",
+    "D. $28$"
+   ],
+   "paperId": "mock-xhs18-math-zhengzhou-sizhong-g2",
+   "province": "河南郑州四中",
+   "score": 5,
+   "source": "小红书18批郑州四中高二数学第2题",
+   "stem": "在等差数列$\\{a_n\\}$中，$a_2+a_4+a_6=12$，则它的前$7$项和$S_7=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "前n项和"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "已知椭圆化为$\\dfrac{x^2}{4}+\\dfrac{y^2}{9}=1$，焦点为$(0,\\pm\\sqrt5)$。所求椭圆焦点在$y$轴上，半短轴长为$1$，半长轴平方为$1+5=6$，方程为$x^2+\\dfrac{y^2}{6}=1$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "由性质求椭圆方程"
+   ],
+   "id": "mock-xhs18-math-zhengzhou-sizhong-g2-3",
+   "no": "3",
+   "options": [
+    "A. $\\dfrac{x^2}{2}+\\dfrac{y^2}{4}=1$",
+    "B. $x^2+\\dfrac{y^2}{6}=1$",
+    "C. $\\dfrac{x^2}{6}+y^2=1$",
+    "D. $\\dfrac{x^2}{8}+\\dfrac{y^2}{5}=1$"
+   ],
+   "paperId": "mock-xhs18-math-zhengzhou-sizhong-g2",
+   "province": "河南郑州四中",
+   "score": 5,
+   "source": "小红书18批郑州四中高二数学第3题",
+   "stem": "与椭圆$9x^2+4y^2=36$有相同焦点，且短轴长为$2$的椭圆的标准方程是（　）。",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "焦点"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\overrightarrow{OM}=\\dfrac{3}{4}\\overrightarrow{OA}$，$\\overrightarrow{ON}=\\dfrac{1}{2}\\overrightarrow{OB}+\\dfrac{1}{2}\\overrightarrow{OC}$，故$\\overrightarrow{MN}=\\overrightarrow{ON}-\\overrightarrow{OM}=-\\dfrac{3}{4}\\overrightarrow{OA}+\\dfrac{1}{2}\\overrightarrow{OB}+\\dfrac{1}{2}\\overrightarrow{OC}$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "空间向量的概念与线性运算",
+    "空间向量基本定理与基底"
+   ],
+   "id": "mock-xhs18-math-zhengzhou-sizhong-g2-4",
+   "no": "4",
+   "options": [
+    "A. $x=-\\dfrac{3}{4}$，$y=-\\dfrac{1}{3}$，$z=\\dfrac{1}{2}$",
+    "B. $x=\\dfrac{3}{4}$，$y=\\dfrac{1}{2}$，$z=\\dfrac{1}{2}$",
+    "C. $x=-\\dfrac{3}{4}$，$y=\\dfrac{1}{2}$，$z=\\dfrac{1}{2}$",
+    "D. $x=\\dfrac{3}{4}$，$y=-\\dfrac{1}{2}$，$z=\\dfrac{1}{2}$"
+   ],
+   "paperId": "mock-xhs18-math-zhengzhou-sizhong-g2",
+   "province": "河南郑州四中",
+   "score": 5,
+   "source": "小红书18批郑州四中高二数学第4题",
+   "stem": "在空间四边形$OABC$中，点$M$在线段$OA$上，且$OM=3MA$，$N$为线段$BC$的中点，$\\overrightarrow{MN}=x\\overrightarrow{OA}+y\\overrightarrow{OB}+z\\overrightarrow{OC}$，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "空间向量",
+    "线性表示"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$a_n=3^{n-1}>0$，$S_n=\\dfrac{3^n-1}{2}$。不等式两边除以$a_n$得$m\\le2S_n+\\dfrac{27}{a_n}=3^n-1+3^{4-n}$。右端在$n=1,2,3$时分别为$29,17,29$，$n\\ge3$后递增，最小值为$17$，故$m\\le17$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "等比数列的前 n 项和公式",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-xhs18-math-zhengzhou-sizhong-g2-5",
+   "no": "5",
+   "options": [
+    "A. $(-\\infty,9]$",
+    "B. $(-\\infty,16]$",
+    "C. $(-\\infty,17]$",
+    "D. $(-\\infty,29]$"
+   ],
+   "paperId": "mock-xhs18-math-zhengzhou-sizhong-g2",
+   "province": "河南郑州四中",
+   "score": 5,
+   "source": "小红书18批郑州四中高二数学第5题",
+   "stem": "已知公比为$3$的等比数列$\\{a_n\\}$的前$n$项和为$S_n$，$a_1=1$，且$\\forall n\\in\\mathbf N^*$，不等式$2S_na_n-ma_n+27\\ge0$恒成立，则实数$m$的取值范围为（　）。",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "恒成立"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "圆心$C(-2,0)$，半径为$1$。四边形面积为$2\\cdot\\dfrac{1}{2}\\cdot1\\cdot|QA|=\\sqrt{|QC|^2-1}$。$|QC|$最小值为$C$到直线$l$的距离$\\dfrac{|-2-2|}{\\sqrt2}=2\\sqrt2$，面积最小值为$\\sqrt{8-1}=\\sqrt7$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "圆的切线问题",
+    "两点间距离与点到直线的距离"
+   ],
+   "id": "mock-xhs18-math-zhengzhou-sizhong-g2-6",
+   "no": "6",
+   "options": [
+    "A. $\\sqrt7$",
+    "B. $2\\sqrt2$",
+    "C. $2\\sqrt7$",
+    "D. $4$"
+   ],
+   "paperId": "mock-xhs18-math-zhengzhou-sizhong-g2",
+   "province": "河南郑州四中",
+   "score": 5,
+   "source": "小红书18批郑州四中高二数学第6题",
+   "stem": "点$Q$为直线$l:x+y-2=0$上的一点，过点$Q$作圆$C:(x+2)^2+y^2=1$的两条切线，切点分别为$A$，$B$，则四边形$QACB$面积的最小值为（　）。",
+   "subject": "数学",
+   "tags": [
+    "圆的切线",
+    "面积最值"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$EF$最小值即异面直线$A_1P$与$CC_1$的距离。建系$C(0,0,0)$，$A(2,0,0)$，$B(0,2,0)$，$C_1(0,0,2)$，$A_1(2,0,2)$，$P(0,1,0)$。两直线方向向量为$(-2,1,-2)$与$(0,0,1)$，公垂线方向设为$\\boldsymbol n=(x,y,z)$，由数量积为零得可取$\\boldsymbol n=(1,2,0)$。距离为$\\dfrac{|(\\overrightarrow{A_1C})\\cdot\\boldsymbol n|}{|\\boldsymbol n|}=\\dfrac{2}{\\sqrt5}=\\dfrac{2\\sqrt5}{5}$，且垂足均在线段内部。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "空间距离的综合计算",
+    "空间直角坐标系与点的坐标"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"70,180 70,40 210,40 210,180 70,180\"/><polyline points=\"70,180 150,205 210,180\"/><line x1=\"150\" y1=\"205\" x2=\"150\" y2=\"90\"/><line x1=\"70\" y1=\"40\" x2=\"150\" y2=\"205\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"40\" x2=\"150\" y2=\"90\"/><line x1=\"150\" y1=\"90\" x2=\"210\" y2=\"40\"/><text x=\"58\" y=\"36\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A₁</text><text x=\"212\" y=\"36\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C₁</text><text x=\"152\" y=\"92\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B₁</text><text x=\"58\" y=\"196\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"212\" y=\"196\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"148\" y=\"220\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"118\" y=\"150\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">E</text><text x=\"214\" y=\"145\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"70,180 70,40 210,40 210,180 70,180\"/><polyline points=\"70,180 150,205 210,180\"/><line x1=\"150\" y1=\"205\" x2=\"150\" y2=\"90\"/><line x1=\"70\" y1=\"40\" x2=\"150\" y2=\"205\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"40\" x2=\"150\" y2=\"90\"/><line x1=\"150\" y1=\"90\" x2=\"210\" y2=\"40\"/><text x=\"58\" y=\"36\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A₁</text><text x=\"212\" y=\"36\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C₁</text><text x=\"152\" y=\"92\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B₁</text><text x=\"58\" y=\"196\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"212\" y=\"196\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"148\" y=\"220\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"118\" y=\"150\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">E</text><text x=\"214\" y=\"145\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F</text></g></svg>",
+   "id": "mock-xhs18-math-zhengzhou-sizhong-g2-7",
+   "no": "7",
+   "options": [
+    "A. $\\dfrac{2\\sqrt3}{3}$",
+    "B. $\\dfrac{3\\sqrt6}{4}$",
+    "C. $\\dfrac{2\\sqrt5}{5}$",
+    "D. $\\dfrac{3\\sqrt7}{7}$"
+   ],
+   "paperId": "mock-xhs18-math-zhengzhou-sizhong-g2",
+   "province": "河南郑州四中",
+   "score": 5,
+   "source": "小红书18批郑州四中高二数学第7题",
+   "stem": "如图，在直三棱柱$ABC-A_1B_1C_1$中，$\\angle ACB=90^\\circ$，$AA_1=AC=BC=2$，$P$为线段$BC$的中点，$E$，$F$分别为线段$A_1P$与线段$CC_1$上的点，则线段$EF$长的最小值为（　）。（图示转述：$C$为直角顶点，$CC_1$竖直，$E$在$A_1P$上，$F$在$CC_1$上。）",
+   "subject": "数学",
+   "tags": [
+    "直三棱柱",
+    "异面直线距离"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由角平分线与内心性质$\\dfrac{|PI|}{|ID|}=\\dfrac{|PF_1|+|PF_2|}{|F_1F_2|}=2$，故$|PF_1|+|PF_2|=4c$；又$|PF_1|-|PF_2|=2a$，得$|PF_1|=2c+a$，$|PF_2|=2c-a$。设$P(c+u,2\\sqrt2u)$，则$|PF_2|=3u=2c-a$；由$|PF_1|^2=(2c+u)^2+8u^2=(2c+a)^2$并代入$u=\\dfrac{2c-a}{3}$，化简得$20c^2-28ac=0$，$e=\\dfrac ca=\\dfrac{7}{5}$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "离心率的求值与范围问题"
+   ],
+   "id": "mock-xhs18-math-zhengzhou-sizhong-g2-8",
+   "no": "8",
+   "options": [
+    "A. $\\dfrac{5}{4}$",
+    "B. $\\dfrac{13}{8}$",
+    "C. $2$",
+    "D. $\\dfrac{7}{5}$"
+   ],
+   "paperId": "mock-xhs18-math-zhengzhou-sizhong-g2",
+   "province": "河南郑州四中",
+   "score": 5,
+   "source": "小红书18批郑州四中高二数学第8题",
+   "stem": "已知双曲线$C:\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1\\ (a>b>0)$的左、右焦点分别为$F_1$，$F_2$，点$P$为双曲线$C$上位于第一象限内的一点，$I$为$\\triangle F_1PF_2$的内心，$PI$交$x$轴于点$D$，且$\\overrightarrow{PI}=2\\overrightarrow{ID}$，直线$PF_2$的斜率为$2\\sqrt2$，则双曲线$C$的离心率为（　）。",
+   "subject": "数学",
+   "tags": [
+    "双曲线",
+    "内心",
+    "离心率"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "等差数列公差$d=\\dfrac{8-2}{2}=3$，A正确；等比数列公比$q$满足$q^2=4$，$q=\\pm2$，B错误；$a_{11}=2+30=32$，$b_5=2q^4=32$，C正确；$a_n=3n-1$，$\\dfrac1{a_na_{n+1}}=\\dfrac{1}{3}\\left(\\dfrac1{3n-1}-\\dfrac1{3n+2}\\right)$，$T_n=\\dfrac{1}{3}\\left(\\dfrac{1}{2}-\\dfrac1{3n+2}\\right)<\\dfrac{1}{6}$，D正确。故选ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等比数列的定义与通项公式",
+    "裂项相消法"
+   ],
+   "id": "mock-xhs18-math-zhengzhou-sizhong-g2-9",
+   "no": "9",
+   "options": [
+    "A. $\\{a_n\\}$的公差为$3$",
+    "B. $\\{b_n\\}$的公比为$2$",
+    "C. $a_{11}=b_5$",
+    "D. $T_n<\\dfrac{1}{6}$"
+   ],
+   "paperId": "mock-xhs18-math-zhengzhou-sizhong-g2",
+   "province": "河南郑州四中",
+   "score": 6,
+   "source": "小红书18批郑州四中高二数学第9题",
+   "stem": "在等差数列$\\{a_n\\}$和等比数列$\\{b_n\\}$中，$a_1=b_1=2$，$a_3=b_3=8$，数列$\\left\\{\\dfrac1{a_na_{n+1}}\\right\\}$的前$n$项和为$T_n$，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "等比数列",
+    "裂项相消"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "建系$A(0,0,0)$，$B(1,0,0)$，$C(1,1,0)$，$D(0,1,0)$，$B_1(1,0,1)$，$D_1(0,1,1)$，$P(0,t,0)$，$0\\le t\\le1$。$\\overrightarrow{B_1P}=(-1,t,-1)$，$\\overrightarrow{CD_1}=(-1,0,1)$，数量积为$0$，A正确。平面$B_1CD_1$方程为$x+y+z=2$，$P$到平面距离为$\\dfrac{2-t}{\\sqrt3}$，范围为$\\left[\\dfrac{\\sqrt3}{3},\\dfrac{2\\sqrt3}{3}\\right]$，B错误。$P$为中点时$\\overrightarrow{PD_1}=\\left(0,\\dfrac{1}{2},1\\right)$，$\\overrightarrow{CB_1}=(0,-1,1)$，所成角余弦为$\\dfrac{\\sqrt{10}}{10}$，C错误。$\\overrightarrow{PB_1}=\\left(1,-\\dfrac{1}{2},1\\right)$，平面法向量可取$(1,1,1)$，所成角正弦为$\\dfrac{\\sqrt3}{3}$，D正确。故选AD。",
+   "answer": "AD",
+   "checkpointTags": [
+    "用向量证明线线、线面、面面垂直",
+    "点到平面的距离",
+    "直线与平面所成的角"
+   ],
+   "id": "mock-xhs18-math-zhengzhou-sizhong-g2-10",
+   "no": "10",
+   "options": [
+    "A. $B_1P\\perp CD_1$",
+    "B. 点$P$到平面$B_1CD_1$的距离的取值范围为$\\left[\\dfrac{\\sqrt3}{3},\\dfrac{4}{3}\\right]$",
+    "C. 若$P$为棱$AD$的中点，直线$PD_1$与直线$CB_1$所成角的余弦值为$\\dfrac{\\sqrt{10}}{5}$",
+    "D. 若$P$为棱$AD$的中点，则直线$PB_1$与平面$B_1CD_1$所成角的正弦值为$\\dfrac{\\sqrt3}{3}$"
+   ],
+   "paperId": "mock-xhs18-math-zhengzhou-sizhong-g2",
+   "province": "河南郑州四中",
+   "score": 6,
+   "source": "小红书18批郑州四中高二数学第10题",
+   "stem": "在棱长为$1$的正方体$ABCD-A_1B_1C_1D_1$中，$P$是棱$AD$上的动点（包括端点），则（　）。",
+   "subject": "数学",
+   "tags": [
+    "正方体",
+    "线面角",
+    "点面距离"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "抛物线为$y^2=4x$。A中圆心横坐标与半径均为$\\dfrac{x_A+1}{2}$，与$y$轴相切，正确。B中$P(-1,y_A)$，$Q(-1,y_B)$，$\\overrightarrow{FP}\\cdot\\overrightarrow{FQ}=4+y_Ay_B=4-4=0$，正确。C中$|PQ|^2=(y_A-y_B)^2$，$|AF|\\cdot|BF|=(x_A+1)(x_B+1)$，一般不相等，错误。D中由$\\overrightarrow{AF}=2\\overrightarrow{FB}$得$x_A=2$，$x_B=\\dfrac{1}{2}$，$|y_A|=2\\sqrt2$，$|y_B|=\\sqrt2$且异号，坐标法得面积为$\\dfrac{3\\sqrt2}{2}$，正确。故选ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "焦点弦与焦半径公式",
+    "圆锥曲线中的焦点、准线问题",
+    "直线与圆锥曲线联立与韦达定理"
+   ],
+   "id": "mock-xhs18-math-zhengzhou-sizhong-g2-11",
+   "no": "11",
+   "options": [
+    "A. 以线段$AF$为直径的圆与$y$轴相切",
+    "B. $PF\\perp QF$",
+    "C. $|PQ|^2=|AF|\\cdot|BF|$",
+    "D. 当$\\overrightarrow{AF}=2\\overrightarrow{FB}$时，$\\triangle AFQ$的面积为$\\dfrac{3\\sqrt2}{2}$"
+   ],
+   "paperId": "mock-xhs18-math-zhengzhou-sizhong-g2",
+   "province": "河南郑州四中",
+   "score": 6,
+   "source": "小红书18批郑州四中高二数学第11题",
+   "stem": "已知抛物线$C:y^2=2px\\ (p>0)$的焦点为$F(1,0)$，过$F$的直线交$C$于$A$，$B$两点，过$A$，$B$分别作$C$的准线的垂线，垂足分别为$P$，$Q$，则下列说法正确的是（　）。",
+   "subject": "数学",
+   "tags": [
+    "抛物线",
+    "焦点弦",
+    "准线"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$a_2=S_2-S_1=2$，$a_6=S_6-S_5=32$，$\\log_2a_2+\\log_2a_6=1+5=6$。",
+   "answer": "$6$",
+   "checkpointTags": [
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
+    "对数的运算性质"
+   ],
+   "id": "mock-xhs18-math-zhengzhou-sizhong-g2-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs18-math-zhengzhou-sizhong-g2",
+   "province": "河南郑州四中",
+   "score": 5,
+   "source": "小红书18批郑州四中高二数学第12题",
+   "stem": "已知等比数列$\\{a_n\\}$的前$n$项和为$S_n=2^n-1$，则$\\log_2a_2+\\log_2a_6=$________。",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "对数"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$F(c,0)$到渐近线$bx-ay=0$的垂足$M$的横坐标为$\\dfrac{a^2}{c}$。$N$为$OF$中点得$\\dfrac{a^2}{c}=\\dfrac c2$，$c^2=2a^2$，$e=\\sqrt2$。",
+   "answer": "$\\sqrt2$",
+   "checkpointTags": [
+    "双曲线的几何性质与渐近线",
+    "离心率与渐近线的互求"
+   ],
+   "id": "mock-xhs18-math-zhengzhou-sizhong-g2-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs18-math-zhengzhou-sizhong-g2",
+   "province": "河南郑州四中",
+   "score": 5,
+   "source": "小红书18批郑州四中高二数学第13题",
+   "stem": "已知$O$为坐标原点，过双曲线$C:\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1\\ (a>0,b>0)$的右焦点$F$作一条渐近线的垂线，垂足为点$M$，过$M$作$x$轴的垂线，垂足为$N$，若$N$为$OF$的中点，则双曲线的离心率为________。",
+   "subject": "数学",
+   "tags": [
+    "双曲线",
+    "渐近线",
+    "离心率"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "设$\\overrightarrow{AP}=s\\overrightarrow{AB}$，$\\overrightarrow{AQ}=t\\overrightarrow{AC}$，由$\\overrightarrow{AB}$，$\\overrightarrow{AC}$不共线得$\\lambda s=1$，$(1-\\lambda)t=\\dfrac{1}{2}$，$\\lambda\\ne0,1$。建系$A(0,0,0)$，$B(\\sqrt2,0,0)$，$C(0,1,0)$，由题设得$D$在平面$ABC$上的投影为$\\left(\\dfrac{\\sqrt2}{2},1\\right)$且$D$到该平面距离为$\\dfrac{\\sqrt2}{2}$。直线$PQ$方程为$\\dfrac{\\lambda x}{\\sqrt2}+2(1-\\lambda)y=1$，故$d^2=\\dfrac{1}{2}+\\dfrac{\\left(1-\\dfrac{3}{2}\\lambda\\right)^2}{\\dfrac{\\lambda^2}{2}+4(1-\\lambda)^2}$。后一分式取值范围为$\\left[0,\\dfrac{3}{4}\\right]$但取不到$\\dfrac{1}{2}$（该值仅在$\\lambda=1$或极限情形出现，而$\\lambda\\ne1$），故$d\\in\\left[\\dfrac{\\sqrt2}{2},1\\right)\\cup\\left(1,\\dfrac{\\sqrt5}{2}\\right]$。",
+   "answer": "$\\left[\\dfrac{\\sqrt2}{2},1\\right)\\cup\\left(1,\\dfrac{\\sqrt5}{2}\\right]$",
+   "checkpointTags": [
+    "空间向量的概念与线性运算",
+    "空间距离的综合计算",
+    "范围与最值问题"
+   ],
+   "id": "mock-xhs18-math-zhengzhou-sizhong-g2-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs18-math-zhengzhou-sizhong-g2",
+   "province": "河南郑州四中",
+   "score": 5,
+   "source": "小红书18批郑州四中高二数学第14题",
+   "stem": "已知在三棱锥$A-BCD$中，$BA\\perp AC$，$\\angle DAB=\\dfrac{\\pi}{3}$，$\\angle CAD=\\dfrac{\\pi}{4}$，$AB=AD=\\sqrt2$，$AC=1$，$P$，$Q$分别是直线$AB$和$AC$上的动点，存在实数$\\lambda$，使得$\\lambda\\overrightarrow{AP}+(1-\\lambda)\\overrightarrow{AQ}=\\overrightarrow{AB}+\\dfrac{1}{2}\\overrightarrow{AC}$成立，则$D$到直线$PQ$距离$d$的取值范围为________。",
+   "subject": "数学",
+   "tags": [
+    "空间向量",
+    "动点",
+    "距离范围"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）设圆心为$(t,t)$，由到$A$，$B$距离相等得$(t+3)^2+(t-3)^2=(t+1)^2+(t-5)^2$，解得$t=1$，半径平方为$20$，方程为$(x-1)^2+(y-1)^2=20$。（2）圆心到直线$l$的距离为$\\sqrt{20-11}=3$。$l$竖直时为$x=4$，符合；$l$不竖直时设$y-3=k(x-4)$，由距离公式$\\dfrac{|2-3k|}{\\sqrt{k^2+1}}=3$得$k=-\\dfrac5{12}$，方程为$5x+12y-56=0$。",
+   "answer": "（1）$(x-1)^2+(y-1)^2=20$；（2）$x=4$或$5x+12y-56=0$",
+   "checkpointTags": [
+    "求圆的方程（待定系数与几何法）",
+    "圆的弦长问题（几何法与弦长公式）"
+   ],
+   "id": "mock-xhs18-math-zhengzhou-sizhong-g2-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs18-math-zhengzhou-sizhong-g2",
+   "province": "河南郑州四中",
+   "score": 13,
+   "source": "小红书18批郑州四中高二数学第15题",
+   "stem": "已知圆$C$的圆心在$x-y=0$上，点$A(-3,3)$，$B(-1,5)$在圆$C$上。（1）求圆$C$的标准方程；（2）过点$N(4,3)$的直线$l$与圆$C$相交于$P$，$Q$两点，且$|PQ|=2\\sqrt{11}$，求直线$l$的方程。",
+   "subject": "数学",
+   "tags": [
+    "圆的方程",
+    "弦长"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）准线$l:x=-1$。设$A(x_1,y_1)$，$B(x_2,y_2)$，焦点弦满足$y_1y_2=-4$。直线$AO$在$x=-1$处纵坐标$y_P=-\\dfrac{y_1}{x_1}=-\\dfrac4{y_1}=y_2$，故$P$与$B$纵坐标相同，$BP$水平，$l$竖直，$BP\\perp l$。（2）$P$，$O$，$A$共线且$O$在$P$，$A$之间，$|PA|=|PO|+|OA|$。记$t=|y_1|>0$，则$|PO|=\\sqrt{1+\\dfrac{16}{t^2}}$，$|OA|=\\dfrac t4\\sqrt{t^2+16}$，乘积化简为$\\dfrac{t^2}{4}+\\dfrac{16}{t^2}+5\\ge2\\sqrt4+5=9$，$t^2=8$时取等号，最小值为$9$。",
+   "answer": "（1）见解析；（2）$9$",
+   "checkpointTags": [
+    "焦点弦与焦半径公式",
+    "直线与抛物线的位置关系初步",
+    "基本不等式求最值（“一正、二定、三相等”）"
+   ],
+   "id": "mock-xhs18-math-zhengzhou-sizhong-g2-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs18-math-zhengzhou-sizhong-g2",
+   "province": "河南郑州四中",
+   "score": 15,
+   "source": "小红书18批郑州四中高二数学第16题",
+   "stem": "已知抛物线$C:y^2=4x$，过$C$的焦点$F$作直线交$C$于$A$、$B$两点，直线$AO$（$O$为$C$的顶点）交$C$的准线$l$于点$P$。（1）求证：$BP\\perp l$；（2）求$|PO|\\cdot|PA|$的最小值。",
+   "subject": "数学",
+   "tags": [
+    "抛物线",
+    "焦点弦",
+    "最值"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$n=1$时$6a_1=a_1^2+3a_1$，由$a_1>0$得$a_1=3$。$n\\ge2$时两式相减得$6a_n=a_n^2+3a_n-a_{n-1}^2-3a_{n-1}$，整理为$(a_n+a_{n-1})(a_n-a_{n-1}-3)=0$，由正项得$a_n-a_{n-1}=3$，故$a_n=3n$。（2）$3\\log_2b_n=3n+3$，$b_n=2^{n+1}$，$a_nb_n=6n\\cdot2^n$。错位相减得$\\sum_{k=1}^{n}k2^k=(n-1)2^{n+1}+2$，故$T_n=6(n-1)2^{n+1}+12=3(n-1)2^{n+2}+12$。",
+   "answer": "（1）$a_n=3n$；（2）$T_n=3(n-1)2^{n+2}+12$",
+   "checkpointTags": [
+    "等差数列的判定与证明",
+    "错位相减法",
+    "对数的运算性质"
+   ],
+   "id": "mock-xhs18-math-zhengzhou-sizhong-g2-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs18-math-zhengzhou-sizhong-g2",
+   "province": "河南郑州四中",
+   "score": 15,
+   "source": "小红书18批郑州四中高二数学第17题",
+   "stem": "记$S_n$为正项数列$\\{a_n\\}$的前$n$项和，已知$6S_n=a_n^2+3a_n\\ (n\\in\\mathbf N^*)$。（1）求$\\{a_n\\}$的通项公式；（2）令$3\\log_2b_n=a_n+3\\ (n\\in\\mathbf N^*)$，求数列$\\{a_nb_n\\}$的前$n$项和$T_n$。",
+   "subject": "数学",
+   "tags": [
+    "数列",
+    "通项",
+    "错位相减"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "建系$A(0,0,0)$，$B(2,0,0)$，设$D(0,d,0)$，$C(2,4,0)$，$M(0,0,2)$。由$\\overrightarrow{AC}\\cdot\\overrightarrow{BD}=0$得$d=1$。（1）$AC\\perp BD$，且$AM\\perp$底面得$AM\\perp BD$，故$BD\\perp$平面$ACM$；$BD$在平面$MBD$内，故两平面垂直。（2）平面$MBD$的法向量设为$\\boldsymbol n=(x,y,z)$，由与$\\overrightarrow{BD}$，$\\overrightarrow{BM}$数量积为零解得可取$\\boldsymbol n=(1,2,1)$；底面法向量为$(0,0,1)$，锐二面角余弦为$\\dfrac1{\\sqrt6}=\\dfrac{\\sqrt6}{6}$。（3）设$F=D+t(M-D)=(0,1-t,2t)$，$0<t<1$。平面$FAC$的法向量设为$(x,y,z)$，由数量积方程组及$MB\\parallel$平面$FAC$的条件$\\overrightarrow{MB}\\cdot\\boldsymbol n=0$解得$t=\\dfrac{1}{5}$，且$B$不在平面$FAC$内，故存在，$\\dfrac{DF}{DM}=t=\\dfrac{1}{5}$。",
+   "answer": "（1）见解析；（2）$\\dfrac{\\sqrt6}{6}$；（3）存在，$\\dfrac{DF}{DM}=\\dfrac{1}{5}$",
+   "checkpointTags": [
+    "平面与平面垂直的判定与性质",
+    "二面角的向量求法",
+    "用向量证明线线、线面、面面平行"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"170,30 60,180 280,180 170,30\"/><line x1=\"170\" y1=\"30\" x2=\"150\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"30\" x2=\"205\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"60\" y1=\"180\" x2=\"205\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"140\" x2=\"205\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"140\" x2=\"280\" y2=\"180\" stroke-dasharray=\"5 4\"/><text x=\"164\" y=\"24\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">M</text><text x=\"48\" y=\"196\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"282\" y=\"196\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"140\" y=\"138\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text><text x=\"208\" y=\"138\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"170,30 60,180 280,180 170,30\"/><line x1=\"170\" y1=\"30\" x2=\"150\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"30\" x2=\"205\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"60\" y1=\"180\" x2=\"205\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"140\" x2=\"205\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"140\" x2=\"280\" y2=\"180\" stroke-dasharray=\"5 4\"/><text x=\"164\" y=\"24\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">M</text><text x=\"48\" y=\"196\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"282\" y=\"196\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"140\" y=\"138\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text><text x=\"208\" y=\"138\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text></g></svg>",
+   "id": "mock-xhs18-math-zhengzhou-sizhong-g2-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs18-math-zhengzhou-sizhong-g2",
+   "province": "河南郑州四中",
+   "score": 17,
+   "source": "小红书18批郑州四中高二数学第18题",
+   "stem": "如图，在四棱锥$M-ABCD$中，$AM\\perp$平面$ABCD$，$AD\\parallel BC$，$AB\\perp AD$，$AC\\perp BD$，$BC=4$，$AB=AM=2$。（1）证明：平面$MBD\\perp$平面$ACM$；（2）求平面$MBD$与平面$ABCD$所成锐二面角的余弦值；（3）在棱$MD$上（不含端点）是否存在点$F$，使得$MB\\parallel$平面$FAC$？若存在，求出$\\dfrac{DF}{DM}$的值；若不存在，请说明理由。（图示转述：$AM$竖直，底面$ABCD$中$AD\\parallel BC$。）",
+   "subject": "数学",
+   "tags": [
+    "四棱锥",
+    "面面垂直",
+    "二面角",
+    "线面平行"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$B(2,0)$，$a=2$，由$e=\\dfrac{\\sqrt3}{2}$得$c=\\sqrt3$，$b=1$，方程为$\\dfrac{x^2}{4}+y^2=1$。（2）设$l:x=my+1$，$C(x_1,y_1)$，$D(x_2,y_2)$，联立得$(m^2+4)y^2+2my-3=0$，$y_1+y_2=-\\dfrac{2m}{m^2+4}$，$y_1y_2=-\\dfrac3{m^2+4}$。（i）$k_1k_2=\\dfrac{y_1y_2}{(my_1-1)(my_2-1)}=-\\dfrac{3}{4}$，为定值。（ii）由斜率关系可验证$M$，$N$横坐标均为$4$：如直线$AC$与$BD$在$x=4$处纵坐标相等，因为$3(y_1+y_2)=2my_1y_2$。记$M(4,y_M)$，$N(4,y_N)$，则$y_M=6\\cdot\\dfrac{y_1}{x_1+2}$，$y_N=6\\cdot\\dfrac{y_2}{x_2+2}$，乘积$y_My_N=-3$。以$MN$为直径的圆被$x$轴截得弦的半长平方为$-y_My_N=3$，弦长为$2\\sqrt3$，为定值。",
+   "answer": "（1）$\\dfrac{x^2}{4}+y^2=1$；（2）（i）$k_1k_2=-\\dfrac{3}{4}$；（ii）定值$2\\sqrt3$",
+   "checkpointTags": [
+    "由性质求椭圆方程",
+    "定值问题",
+    "直线与圆锥曲线联立与韦达定理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"20\" y1=\"110\" x2=\"300\" y2=\"110\"/><line x1=\"110\" y1=\"200\" x2=\"110\" y2=\"20\"/><ellipse cx=\"110\" cy=\"110\" rx=\"80\" ry=\"45\"/><polyline points=\"30,110 235,45 235,180 30,110\"/><line x1=\"110\" y1=\"75\" x2=\"235\" y2=\"180\"/><line x1=\"110\" y1=\"145\" x2=\"235\" y2=\"45\"/><circle cx=\"150\" cy=\"110\" r=\"3\" fill=\"black\" stroke=\"none\"/><text x=\"304\" y=\"114\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">x</text><text x=\"114\" y=\"24\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">y</text><text x=\"18\" y=\"114\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"192\" y=\"106\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"146\" y=\"100\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">E</text><text x=\"238\" y=\"42\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">M</text><text x=\"238\" y=\"190\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">N</text><text x=\"112\" y=\"72\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"112\" y=\"158\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"20\" y1=\"110\" x2=\"300\" y2=\"110\"/><line x1=\"110\" y1=\"200\" x2=\"110\" y2=\"20\"/><ellipse cx=\"110\" cy=\"110\" rx=\"80\" ry=\"45\"/><polyline points=\"30,110 235,45 235,180 30,110\"/><line x1=\"110\" y1=\"75\" x2=\"235\" y2=\"180\"/><line x1=\"110\" y1=\"145\" x2=\"235\" y2=\"45\"/><circle cx=\"150\" cy=\"110\" r=\"3\" fill=\"black\" stroke=\"none\"/><text x=\"304\" y=\"114\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">x</text><text x=\"114\" y=\"24\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">y</text><text x=\"18\" y=\"114\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"192\" y=\"106\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"146\" y=\"100\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">E</text><text x=\"238\" y=\"42\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">M</text><text x=\"238\" y=\"190\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">N</text><text x=\"112\" y=\"72\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"112\" y=\"158\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text></g></svg>",
+   "id": "mock-xhs18-math-zhengzhou-sizhong-g2-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs18-math-zhengzhou-sizhong-g2",
+   "province": "河南郑州四中",
+   "score": 17,
+   "source": "小红书18批郑州四中高二数学第19题",
+   "stem": "已知椭圆$G:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\ (a>b>0)$的离心率为$\\dfrac{\\sqrt3}{2}$，左、右顶点分别为$A$，$B$，点$E$的坐标为$(1,0)$，且$E$为$OB$的中点。（1）求椭圆$G$的方程；（2）斜率不为$0$的动直线$l$过点$E$交椭圆$G$于$C$，$D$两点，直线$AC$，$BD$交于点$M$，直线$AD$，$BC$交于点$N$。（i）设直线$BC$的斜率为$k_1$，直线$BD$的斜率为$k_2$，证明$k_1k_2$为定值；（ii）以$MN$为直径的圆被$x$轴所截得的弦长是否为定值？如果是定值，请求出定值；如果不是定值，请说明理由。（图示转述：$M$在右上方，$N$在右下方，$MN$竖直。）",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "定值",
+    "弦长"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

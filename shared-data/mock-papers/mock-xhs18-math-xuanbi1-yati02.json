@@ -1,0 +1,613 @@
+{
+ "answerNote": "原图10页：前5页为试卷，第6至10页为解析但仅到第11题（第12题解析截断）。第1至11题答案逐题独立复算与原解析一致；第12至22题无原答案，全部独立求解自制解析。22题全收，无跳过。年份原图未标，按18批暂存年份记2026。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs18-math-xuanbi1-yati02",
+  "province": "选择性必修第一册与数列",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "设所求直线为$x-2y+c=0\\ (c\\ne3)$，代入$(-1,3)$得$-1-6+c=0$，$c=7$，方程为$x-2y+7=0$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "直线方程的选择与求法",
+    "两条直线平行与垂直的斜率关系"
+   ],
+   "id": "mock-xhs18-math-xuanbi1-yati02-1",
+   "no": "1",
+   "options": [
+    "A. $x-2y+7=0$",
+    "B. $2x+y-1=0$",
+    "C. $x-2y-5=0$",
+    "D. $2x+y-5=0$"
+   ],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 5,
+   "source": "小红书18批数学选必一押题卷02第1题",
+   "stem": "过点$(-1,3)$且平行于直线$x-2y+3=0$的直线方程为（　）。",
+   "subject": "数学",
+   "tags": [
+    "直线方程",
+    "平行直线"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "配方得$(x-m)^2+[y-(2m+1)]^2=m^2$，圆心为$(m,2m+1)$，半径为$|m|$。由$m+2m+1-7=0$得$m=2$，半径为$2$，面积为$4\\pi$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "圆的一般方程",
+    "圆的标准方程"
+   ],
+   "id": "mock-xhs18-math-xuanbi1-yati02-2",
+   "no": "2",
+   "options": [
+    "A. $4\\pi$",
+    "B. $2\\pi$",
+    "C. $\\pi$",
+    "D. $\\dfrac{\\pi}{2}$"
+   ],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 5,
+   "source": "小红书18批数学选必一押题卷02第2题",
+   "stem": "已知圆$x^2+y^2-2mx-(4m+2)y+4m^2+4m+1=0$的圆心在直线$x+y-7=0$上，则该圆的面积为（　）。",
+   "subject": "数学",
+   "tags": [
+    "圆的方程",
+    "圆心"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$n=1$时$a_1=S_1=3$；$n>1$时$a_n=S_n-S_{n-1}=2n^2+1-2(n-1)^2-1=4n-2$，且$n=1$时$4n-2=2\\ne3$，故分段表示。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
+    "数列的概念与通项公式"
+   ],
+   "id": "mock-xhs18-math-xuanbi1-yati02-3",
+   "no": "3",
+   "options": [
+    "A. $a_n=4n+2$",
+    "B. $a_n=4n-2$",
+    "C. $a_n=\\begin{cases}3,n=1\\\\4n+2,n>1\\end{cases}$",
+    "D. $a_n=\\begin{cases}3,n=1\\\\4n-2,n>1\\end{cases}$"
+   ],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 5,
+   "source": "小红书18批数学选必一押题卷02第3题",
+   "stem": "若数列$\\{a_n\\}$的前$n$项和$S_n=2n^2+1$，则下列结论正确的是（　）。",
+   "subject": "数学",
+   "tags": [
+    "数列",
+    "前n项和"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由共面存在$x,y$使$\\boldsymbol c=x\\boldsymbol a+y\\boldsymbol b$，即$(1,t,-1)=(-2x-y,x+3y,3x+2y)$，解得$x=-1$，$y=1$，$t=2$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "共线向量定理与共面向量定理",
+    "空间向量的坐标运算"
+   ],
+   "id": "mock-xhs18-math-xuanbi1-yati02-4",
+   "no": "4",
+   "options": [
+    "A. $1$",
+    "B. $-1$",
+    "C. $2$",
+    "D. $-2$"
+   ],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 5,
+   "source": "小红书18批数学选必一押题卷02第4题",
+   "stem": "已知向量$\\boldsymbol a=(-2,1,3)$，$\\boldsymbol b=(-1,3,2)$，$\\boldsymbol c=(1,t,-1)$共面，则实数$t$的值是（　）。",
+   "subject": "数学",
+   "tags": [
+    "空间向量",
+    "共面"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设$l$与$x$轴交于$M$，则$|FM|=\\dfrac{1}{2}$。由$|BF|=1$得$\\angle BFM=60^\\circ$，又$AB\\parallel FM$，故$\\angle FBA=60^\\circ$；由抛物线定义$|AB|=|AF|$，三角形$ABF$为正三角形，$\\angle BAF=60^\\circ$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "圆锥曲线中的焦点、准线问题"
+   ],
+   "id": "mock-xhs18-math-xuanbi1-yati02-5",
+   "no": "5",
+   "options": [
+    "A. $30^\\circ$",
+    "B. $45^\\circ$",
+    "C. $60^\\circ$",
+    "D. $90^\\circ$"
+   ],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 5,
+   "source": "小红书18批数学选必一押题卷02第5题",
+   "stem": "已知抛物线$C:y^2=x$的焦点为$F$，准线为$l$，$A$为$C$上的点，过$A$作$l$的垂线，垂足为$B$，$|BF|=1$，则$\\angle BAF=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "抛物线",
+    "准线"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$C_1$的圆心为$(1,0)$、半径$r_1=2$；$C_2$的圆心为$(a+1,2a)$、半径$r_2=3$。两条公切线说明两圆相交，$1<|C_1C_2|<5$，即$1<\\sqrt{a^2+4a^2}<5$，得$\\dfrac{1}{5}<a^2<5$，解得$a\\in\\left(-\\sqrt5,-\\dfrac{\\sqrt5}{5}\\right)\\cup\\left(\\dfrac{\\sqrt5}{5},\\sqrt5\\right)$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "圆与圆的位置关系",
+    "圆的标准方程"
+   ],
+   "id": "mock-xhs18-math-xuanbi1-yati02-6",
+   "no": "6",
+   "options": [
+    "A. $\\left(-\\sqrt5,-\\dfrac{\\sqrt5}{5}\\right)\\cup\\left(\\dfrac{\\sqrt5}{5},\\sqrt5\\right)$",
+    "B. $\\left(-\\dfrac{\\sqrt5}{2},-\\dfrac{\\sqrt5}{5}\\right)\\cup\\left(\\dfrac{\\sqrt5}{5},\\dfrac{\\sqrt5}{2}\\right)$",
+    "C. $\\left(-\\dfrac{\\sqrt5}{5},-\\dfrac{\\sqrt5}{10}\\right)\\cup\\left(\\dfrac{\\sqrt5}{10},\\dfrac{\\sqrt5}{5}\\right)$",
+    "D. $\\left(-\\infty,-\\dfrac{\\sqrt5}{2}\\right)\\cup\\left(\\dfrac{\\sqrt5}{2},+\\infty\\right)$"
+   ],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 5,
+   "source": "小红书18批数学选必一押题卷02第6题",
+   "stem": "已知圆$C_1:x^2+y^2-2x-3=0$，圆$C_2:(x-a-1)^2+(y-2a)^2=9$，且圆$C_1$，$C_2$有且仅有两条公切线，则实数$a$的取值范围为（　）。",
+   "subject": "数学",
+   "tags": [
+    "圆与圆",
+    "公切线"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设弦的端点为$(x_1,y_1)$，$(x_2,y_2)$，则$x_1+x_2=-\\dfrac{40}{9}$，$y_1+y_2=\\dfrac{10}{9}$，弦的斜率为$2$。两式作差得$\\dfrac{(x_1+x_2)(x_1-x_2)}{a^2}+\\dfrac{(y_1+y_2)(y_1-y_2)}{b^2}=0$，由此$\\dfrac{b^2}{a^2}=\\dfrac{1}{2}$，离心率$e=\\sqrt{1-\\dfrac{b^2}{a^2}}=\\dfrac{\\sqrt2}{2}$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "椭圆中的弦长与中点弦 *",
+    "离心率的求值与范围问题"
+   ],
+   "id": "mock-xhs18-math-xuanbi1-yati02-7",
+   "no": "7",
+   "options": [
+    "A. $\\dfrac{1}{2}$",
+    "B. $\\dfrac{\\sqrt2}{2}$",
+    "C. $\\dfrac{\\sqrt3}{2}$",
+    "D. $\\dfrac{\\sqrt5}{5}$"
+   ],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 5,
+   "source": "小红书18批数学选必一押题卷02第7题",
+   "stem": "已知椭圆$\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\ (a>b>0)$的一条弦所在的直线方程是$2x-y+5=0$，弦的中点坐标是$M\\left(-\\dfrac{20}{9},\\dfrac{5}{9}\\right)$，则椭圆的离心率是（　）。",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "中点弦",
+    "离心率"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$x\\le0$时$g(x)=-\\dfrac{1}{2}x$，零点为$0$，即$a_1=0$。$a_{n+1}>0$时由$f(a_{n+1})=a_{n+1}$及$f(a_{n+1})=f(a_{n+1}-1)+1$可得$a_{n+1}-1$也是零点，结合零点递增排列得$a_{n+1}-a_n=1$。故$a_n=n-1$，$S_n=\\dfrac{n(n-1)}2$。$n\\ge2$时$\\dfrac1{S_n}=2\\left(\\dfrac1{n-1}-\\dfrac1n\\right)$，求和得$2\\left(1-\\dfrac1n\\right)<2$且可任意接近$2$，故$k\\ge2$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "函数的零点与方程的根",
+    "裂项相消法",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs18-math-xuanbi1-yati02-8",
+   "no": "8",
+   "options": [
+    "A. $(2,+\\infty)$",
+    "B. $(1,+\\infty)$",
+    "C. $[2,+\\infty)$",
+    "D. $[1,+\\infty)$"
+   ],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 5,
+   "source": "小红书18批数学选必一押题卷02第8题",
+   "stem": "已知函数$f(x)=\\begin{cases}\\dfrac{1}{2}x,x\\le0\\；f(x-1)+1,x>0\\end{cases}$，把函数$g(x)=f(x)-x$的零点从小到大的顺序排成一个数列，记该数列为$\\{a_n\\}$。数列$\\{a_n\\}$的前$n$项和为$S_n$，若$\\dfrac1{S_2}+\\dfrac1{S_3}+\\cdots+\\dfrac1{S_n}<k$对任意$n\\in\\mathbf N^*$，且$n\\ge2$恒成立，则实数$k$的取值范围是（　）。",
+   "subject": "数学",
+   "tags": [
+    "函数零点",
+    "等差数列",
+    "裂项相消"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "A中终点构成球面，错误；B中$\\boldsymbol m\\cdot\\boldsymbol n=0$只能得$l\\parallel\\alpha$或$l\\subset\\alpha$，错误；C中$\\overrightarrow{AB}=(-1,1,1)$，$\\overrightarrow{AC}=(1,3,0)$，由$\\boldsymbol n\\cdot\\overrightarrow{AB}=0$，$\\boldsymbol n\\cdot\\overrightarrow{AC}=0$得$u=-6$，$t=-8$，$u+t=-14$，正确；D中距离为$\\dfrac{|\\overrightarrow{AM}\\cdot\\boldsymbol n|}{|\\boldsymbol n|}=\\dfrac{|4+2|}{\\sqrt5}=\\dfrac{6\\sqrt5}{5}$，错误。故选ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "方向向量与法向量",
+    "点到平面的距离",
+    "法向量的求法"
+   ],
+   "id": "mock-xhs18-math-xuanbi1-yati02-9",
+   "no": "9",
+   "options": [
+    "A. 将空间中所有单位向量的起点移到同一点，则它们的终点构成一个圆",
+    "B. 直线$l$的一个方向向量是$\\boldsymbol m=(2,1,-1)$，平面$\\alpha$的一个法向量是$\\boldsymbol n=(1,1,3)$，则$l\\parallel\\alpha$",
+    "C. 平面$\\alpha$经过三点$A(1,0,-1)$，$B(0,1,0)$，$C(2,3,-1)$，向量$\\boldsymbol n=(u,2,t)$是平面$\\alpha$的法向量，则$u+t=-14$",
+    "D. 平面$\\alpha$的一个法向量$\\boldsymbol n=(2,0,1)$，点$A(-1,2,1)$在$\\alpha$内，则点$M(1,2,3)$到平面$\\alpha$的距离为$\\dfrac{2\\sqrt5}{5}$"
+   ],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 5,
+   "source": "小红书18批数学选必一押题卷02第9题",
+   "stem": "下列说法错误的是（　）。",
+   "subject": "数学",
+   "tags": [
+    "空间向量",
+    "法向量",
+    "点面距离"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$d<0$时$a_n$单调递减，A正确、B错误；$S_n=\\dfrac d2n^2+\\left(a_1-\\dfrac d2\\right)n$是开口向下的二次函数，$S_n$有最大值、无最小值，C正确、D错误。故选AC。",
+   "answer": "AC",
+   "checkpointTags": [
+    "等差数列前 n 项和的最值",
+    "数列的单调性"
+   ],
+   "id": "mock-xhs18-math-xuanbi1-yati02-10",
+   "no": "10",
+   "options": [
+    "A. 数列$\\{a_n\\}$单调递减",
+    "B. 数列$\\{a_n\\}$单调递增",
+    "C. $S_n$有最大值",
+    "D. $S_n$有最小值"
+   ],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 5,
+   "source": "小红书18批数学选必一押题卷02第10题",
+   "stem": "已知等差数列$\\{a_n\\}$的前$n$项和为$S_n$，$a_1>0$，$d<0$，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "单调性",
+    "前n项和最值"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "A正确。B中$m=5$时直线$5x-4y-1=0$与双曲线$\\dfrac{x^2}{4}-\\dfrac{y^2}{5}=1$联立得$4y^2-8y+99=0$，判别式小于$0$，无交点，错误。C中椭圆半长轴平方为$-m$、半短轴平方为$4$，由$|PF_1|^2+|PF_2|^2=4c^2$与$|PF_1|+|PF_2|=2a$得$|PF_1|\\cdot|PF_2|=2b^2=8$，面积为$4$，正确。D中取$l$为$x$轴、$F(c,0)$，$A$，$B$为$(-2,0)$，$(2,0)$，则$\\dfrac1{|AF|}+\\dfrac1{|BF|}=\\dfrac{2c}{m}=\\dfrac{2\\sqrt{4+m}}{m}>\\dfrac4m$，错误。故选AC。",
+   "answer": "AC",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "双曲线的定义与标准方程",
+    "椭圆的焦点三角形"
+   ],
+   "id": "mock-xhs18-math-xuanbi1-yati02-11",
+   "no": "11",
+   "options": [
+    "A. 若曲线$C$表示椭圆，则$m<0$且$m\\ne-4$",
+    "B. 若$m=5$时，以$P(1,1)$为中点的弦$AB$所在的直线方程为$5x-4y-1=0$",
+    "C. 当$m<-4$时，$F_1$，$F_2$为曲线$C$的焦点，$P$为曲线$C$上一点，且$PF_1\\perp PF_2$，则$\\triangle PF_1F_2$的面积等于$4$",
+    "D. 若$m>0$时，直线$l$过曲线$C$的焦点$F$且与曲线相交于$A$，$B$两点，则$\\dfrac1{|AF|}+\\dfrac1{|BF|}=\\dfrac4m$"
+   ],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 5,
+   "source": "小红书18批数学选必一押题卷02第11题",
+   "stem": "已知曲线$C:\\dfrac{x^2}{4}-\\dfrac{y^2}{m}=1\\ (m\\ne0)$（　）。",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "双曲线",
+    "焦点三角形"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$AD\\parallel BC$，由线面平行性质得交线$l$过$P$且$l\\parallel AD$，A正确。$AD\\perp DC$且$AD\\perp PD$，故$AD\\perp$平面$PDC$，从而$l\\perp$平面$PDC$，B正确。$l$上各点到底面的距离恒为$PD=1$，四棱锥$Q-ABD$体积不变，C错误。建系$D(0,0,0)$，$A(1,0,0)$，$B(1,1,0)$，$C(0,1,0)$，$P(0,0,1)$，设$Q(t,0,1)$，平面$QCD$的法向量可取$\\boldsymbol n=(1,0,-t)$（由数量积方程组解出），$\\overrightarrow{PB}=(1,1,-1)$，所成角正弦为$\\dfrac{|1+t|}{\\sqrt3\\sqrt{1+t^2}}\\le\\dfrac{\\sqrt6}{3}$，$t=1$时取等号，D正确。故选ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "用向量证明线线、线面、面面平行",
+    "直线与平面所成的角",
+    "探索性问题（存在性、定值、定点）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"150,25 55,175 235,175 150,25\"/><polyline points=\"55,175 120,140 275,140 235,175\"/><line x1=\"150\" y1=\"25\" x2=\"120\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"140\" x2=\"275\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"55\" y1=\"175\" x2=\"120\" y2=\"140\" stroke-dasharray=\"5 4\"/><text x=\"145\" y=\"20\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">P</text><text x=\"42\" y=\"190\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"232\" y=\"192\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"278\" y=\"145\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"112\" y=\"158\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"150,25 55,175 235,175 150,25\"/><polyline points=\"55,175 120,140 275,140 235,175\"/><line x1=\"150\" y1=\"25\" x2=\"120\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"140\" x2=\"275\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"55\" y1=\"175\" x2=\"120\" y2=\"140\" stroke-dasharray=\"5 4\"/><text x=\"145\" y=\"20\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">P</text><text x=\"42\" y=\"190\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"232\" y=\"192\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"278\" y=\"145\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"112\" y=\"158\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text></g></svg>",
+   "id": "mock-xhs18-math-xuanbi1-yati02-12",
+   "no": "12",
+   "options": [
+    "A. $l\\parallel AD$",
+    "B. $l\\perp$平面$PDC$",
+    "C. 四棱锥$Q-ABD$的体积随$Q$点的移动而改变",
+    "D. 直线$PB$与平面$QCD$所成角的正弦值的最大值为$\\dfrac{\\sqrt6}{3}$"
+   ],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 5,
+   "source": "小红书18批数学选必一押题卷02第12题",
+   "stem": "如图，四棱锥$P-ABCD$的底面为正方形，$PD\\perp$底面$ABCD$，$PD=AD=1$，设平面$PAD$与平面$PBC$的交线为$l$，$Q$为$l$上的点，下列说法正确的为（　）。（图示转述：$P$在底面正方形顶点$D$的正上方，$PD$为虚线，底面$ABCD$中$AD$、$DC$为虚线。）",
+   "subject": "数学",
+   "tags": [
+    "四棱锥",
+    "线面平行",
+    "线面角最值"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "关于$yOz$平面对称时$x$坐标变号，$B(2,1,3)$，$|OB|=\\sqrt{4+1+9}=\\sqrt{14}$。",
+   "answer": "$\\sqrt{14}$",
+   "checkpointTags": [
+    "空间直角坐标系与点的坐标",
+    "数量积的坐标表示与夹角、距离"
+   ],
+   "id": "mock-xhs18-math-xuanbi1-yati02-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 5,
+   "source": "小红书18批数学选必一押题卷02第13题",
+   "stem": "已知点$B$是点$A(-2,1,3)$关于坐标平面$yOz$的对称点，则$|OB|=$________。",
+   "subject": "数学",
+   "tags": [
+    "空间坐标",
+    "对称点"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "设第$n$次扩展后项数为$a_n$，则$a_0=2$，$a_{n+1}=2a_n-1$，故$a_n-1=2^n(a_0-1)=2^n$，$a_6=65$。",
+   "answer": "$65$",
+   "checkpointTags": [
+    "由递推关系求通项（构造等差、等比）",
+    "数列的概念与通项公式"
+   ],
+   "id": "mock-xhs18-math-xuanbi1-yati02-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 5,
+   "source": "小红书18批数学选必一押题卷02第14题",
+   "stem": "在一个有穷数列的每相邻两项之间插入这两项的和，形成新的数列，我们把这样的操作叫做该数列的一次“$H$扩展”。已知数列$1$，$2$，第一次“$H$扩展”后得到$1$，$3$，$2$；第二次“$H$扩展”后得到$1$，$4$，$3$，$5$，$2$。则第六次“$H$扩展”后得到的数列的项数为________。",
+   "subject": "数学",
+   "tags": [
+    "递推数列",
+    "新定义"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$a+c=2b$，直线方程化为$a(x-1)+b(y+2)=0$，恒过定点$(1,-2)$。$Q$为$P(-1,0)$在过定点直线上射影，$Q$的轨迹是以$P$与$(1,-2)$为直径端点的圆，圆心$(0,-1)$、半径$\\sqrt2$，方程为$x^2+(y+1)^2=2$。",
+   "answer": "$x^2+(y+1)^2=2$",
+   "checkpointTags": [
+    "含参直线的过定点问题",
+    "求轨迹方程（定义法、直接法、相关点法）",
+    "等差中项与等差数列的性质"
+   ],
+   "id": "mock-xhs18-math-xuanbi1-yati02-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 5,
+   "source": "小红书18批数学选必一押题卷02第15题",
+   "stem": "已知实数$a$，$b$，$c$成等差数列，点$P(-1,0)$在直线$ax+by+c=0$上的射影是$Q$，则$Q$的轨迹方程是________。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "直线定点",
+    "轨迹"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "内心向量式中系数与对边长成正比，故$|BF_2|:|AF_2|:|AB|=3:5:6$，设为$3k$，$5k$，$6k$。由椭圆定义$|AB|+|AF_2|+|BF_2|=4a$得$k=\\dfrac{2a}{7}$，进而$|AF_1|=2k$，$|BF_1|=4k$。在$\\triangle AF_1F_2$与$\\triangle BF_1F_2$中对$\\angle AF_1F_2$与$\\angle BF_1F_2$互补用余弦定理消去余弦，得$|F_1F_2|^2=\\dfrac{35}{3}k^2$，即$4c^2=\\dfrac{35}{3}\\cdot\\dfrac{4a^2}{49}$，$e^2=\\dfrac{c^2}{a^2}=\\dfrac{5}{21}$，$e=\\dfrac{\\sqrt{105}}{21}$。",
+   "answer": "$\\dfrac{\\sqrt{105}}{21}$",
+   "checkpointTags": [
+    "椭圆的焦点三角形",
+    "离心率的求值与范围问题",
+    "余弦定理及其推论"
+   ],
+   "id": "mock-xhs18-math-xuanbi1-yati02-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 5,
+   "source": "小红书18批数学选必一押题卷02第16题",
+   "stem": "已知椭圆$\\dfrac{y^2}{a^2}+\\dfrac{x^2}{b^2}=1\\ (a>b>0)$的两个焦点分别为$F_1$、$F_2$，经过$F_1$的直线交椭圆于$A$，$B$两点，$\\triangle ABF_2$的内切圆的圆心为$I$，若$3\\overrightarrow{IA}+5\\overrightarrow{IB}+6\\overrightarrow{IF_2}=\\boldsymbol0$，则该椭圆的离心率是________。",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "内心",
+    "离心率"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）设公差为$d$，则$a_1+d=8$，$4a_1+6d=28$，解得$a_1=10$，$d=-2$，$a_n=12-2n$。（2）$S_n=11n-n^2$，当$n=5$或$n=6$时最大，最大值$S_5=S_6=30$（亦可由$a_6=0$、此前各项为正判断）。",
+   "answer": "（1）$a_n=12-2n$；（2）$S_n$最大值为$30$，$n=5$或$n=6$时取得",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列前 n 项和的最值"
+   ],
+   "id": "mock-xhs18-math-xuanbi1-yati02-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 10,
+   "source": "小红书18批数学选必一押题卷02第17题",
+   "stem": "设等差数列$\\{a_n\\}$的前$n$项和为$S_n$，且$a_2=8$，$S_4=28$。（1）求数列$\\{a_n\\}$的通项公式；（2）求$S_n$的最大值及取得最大值时的$n$的值。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "通项",
+    "前n项和最值"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "记$\\overrightarrow{CB}$，$\\overrightarrow{CD}$，$\\overrightarrow{CC_1}$长均为$2$且两两夹角$60^\\circ$，两两数量积均为$2$。（1）$\\overrightarrow{AC_1}=\\overrightarrow{CC_1}-\\overrightarrow{CB}-\\overrightarrow{CD}$，平方得$|\\overrightarrow{AC_1}|^2=4+4+4-4-4+4=8$，$AC_1=2\\sqrt2$。（2）$\\overrightarrow{CA_1}=\\overrightarrow{CB}+\\overrightarrow{CD}+\\overrightarrow{CC_1}$，$\\overrightarrow{DC_1}=\\overrightarrow{CC_1}-\\overrightarrow{CD}$，数量积为$2-2+2-4+4-2=0$，两直线垂直，所成角为$90^\\circ$。",
+   "answer": "（1）$2\\sqrt2$；（2）$90^\\circ$",
+   "checkpointTags": [
+    "空间向量的数量积",
+    "异面直线所成的角",
+    "数量积求夹角与模"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"70,175 190,175 255,120 135,120 70,175\"/><polyline points=\"135,120 255,120 300,55 180,55 135,120\"/><line x1=\"70\" y1=\"175\" x2=\"135\" y2=\"120\"/><line x1=\"190\" y1=\"175\" x2=\"255\" y2=\"120\"/><line x1=\"190\" y1=\"175\" x2=\"135\" y2=\"120\"/><line x1=\"70\" y1=\"175\" x2=\"255\" y2=\"120\" stroke-dasharray=\"5 4\"/><line x1=\"135\" y1=\"120\" x2=\"190\" y2=\"175\"/><text x=\"58\" y=\"192\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"190\" y=\"192\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text><text x=\"258\" y=\"122\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"118\" y=\"128\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"120\" y=\"112\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C₁</text><text x=\"252\" y=\"112\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D₁</text><text x=\"298\" y=\"50\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A₁</text><text x=\"168\" y=\"48\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B₁</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"70,175 190,175 255,120 135,120 70,175\"/><polyline points=\"135,120 255,120 300,55 180,55 135,120\"/><line x1=\"70\" y1=\"175\" x2=\"135\" y2=\"120\"/><line x1=\"190\" y1=\"175\" x2=\"255\" y2=\"120\"/><line x1=\"190\" y1=\"175\" x2=\"135\" y2=\"120\"/><line x1=\"70\" y1=\"175\" x2=\"255\" y2=\"120\" stroke-dasharray=\"5 4\"/><line x1=\"135\" y1=\"120\" x2=\"190\" y2=\"175\"/><text x=\"58\" y=\"192\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"190\" y=\"192\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text><text x=\"258\" y=\"122\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"118\" y=\"128\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"120\" y=\"112\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C₁</text><text x=\"252\" y=\"112\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D₁</text><text x=\"298\" y=\"50\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A₁</text><text x=\"168\" y=\"48\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B₁</text></g></svg>",
+   "id": "mock-xhs18-math-xuanbi1-yati02-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 12,
+   "source": "小红书18批数学选必一押题卷02第18题",
+   "stem": "如图，平行六面体$ABCD-A_1B_1C_1D_1$的底面是菱形，且$\\angle C_1CB=\\angle C_1CD=\\angle BCD=60^\\circ$，$CD=CC_1=2$。（1）求$AC_1$的长；（2）求异面直线$CA_1$与$DC_1$所成的角。（图示转述：底面$ABCD$为菱形，$C_1$在$C$上方，$AC_1$、$CA_1$、$DC_1$为图中连线。）",
+   "subject": "数学",
+   "tags": [
+    "平行六面体",
+    "空间向量",
+    "异面直线角"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）双曲线化为$\\dfrac{x^2}{\\dfrac{1}{4}}-y^2=1$，右顶点为$\\left(\\dfrac{1}{2},0\\right)$，故抛物线焦点为$\\left(\\dfrac{1}{2},0\\right)$，方程为$y^2=2x$。（2）联立$y=x-2$与$y^2=2x$，以$y$为变量得$y^2-2y-4=0$，$y_A+y_B=2$，$y_Ay_B=-4$；$x_Ax_B=(y_A+2)(y_B+2)=4$。斜率之积为$\\dfrac{y_Ay_B}{x_Ax_B}=-1$。",
+   "answer": "（1）$y^2=2x$；（2）$-1$",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "双曲线的定义与标准方程",
+    "直线与圆锥曲线联立与韦达定理"
+   ],
+   "id": "mock-xhs18-math-xuanbi1-yati02-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 12,
+   "source": "小红书18批数学选必一押题卷02第19题",
+   "stem": "已知抛物线$C$的顶点是坐标原点$O$，而焦点是双曲线$4x^2-y^2=1$的右顶点。（1）求抛物线$C$的方程；（2）若直线$l:y=x-2$与抛物线相交于$A$、$B$两点，求直线$OA$与$OB$的斜率之积。",
+   "subject": "数学",
+   "tags": [
+    "抛物线",
+    "双曲线",
+    "斜率之积"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$T_n=S_n-S_{n-1}$，代入得$S_n-S_{n-1}+2S_nS_{n-1}=0$，两边除以$S_nS_{n-1}$得$\\dfrac1{S_n}-\\dfrac1{S_{n-1}}=2$，故$\\left\\{\\dfrac1{S_n}\\right\\}$是等差数列。（2）$S_1=T_1=a_1=\\dfrac{1}{2}$，$\\dfrac1{S_1}=2$，故$\\dfrac1{S_n}=2n$，$S_n=\\dfrac1{2n}$。$n\\ge2$时$T_n=S_n-S_{n-1}=-\\dfrac1{2n(n-1)}$。$a_2=\\dfrac{T_2}{T_1}=-\\dfrac{1}{2}$；$n\\ge3$时$a_n=\\dfrac{T_n}{T_{n-1}}=\\dfrac{n-2}{n}$。（3）$S_k^2=\\dfrac1{4k^2}$。$n=1$时左边$=\\dfrac{1}{4}=$右边；$n\\ge2$时$k\\ge2$有$\\dfrac1{k^2}<\\dfrac1{k(k-1)}=\\dfrac1{k-1}-\\dfrac1k$，求和得左边$<\\dfrac{1}{4}\\left[1+\\left(1-\\dfrac1n\\right)\\right]=\\dfrac{1}{2}-\\dfrac1{4n}$，故不等式成立。",
+   "answer": "（1）见解析；（2）$a_1=\\dfrac{1}{2}$，$a_2=-\\dfrac{1}{2}$，$n\\ge3$时$a_n=\\dfrac{n-2}{n}$；（3）见解析",
+   "checkpointTags": [
+    "等差数列的判定与证明",
+    "数列与不等式（放缩证明）",
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）"
+   ],
+   "id": "mock-xhs18-math-xuanbi1-yati02-20",
+   "no": "20",
+   "options": [],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 12,
+   "source": "小红书18批数学选必一押题卷02第20题",
+   "stem": "已知$T_n$为数列$\\{a_n\\}$的前$n$项积，且$a_1=\\dfrac{1}{2}$，$S_n$为数列$\\{T_n\\}$的前$n$项和，满足$T_n+2S_nS_{n-1}=0\\ (n\\in\\mathbf N^*$，$n\\ge2)$。（1）求证：数列$\\left\\{\\dfrac1{S_n}\\right\\}$是等差数列；（2）求$\\{a_n\\}$的通项公式；（3）求证：$S_1^2+S_2^2+\\cdots+S_n^2\\le\\dfrac{1}{2}-\\dfrac1{4n}$。",
+   "subject": "数学",
+   "tags": [
+    "数列",
+    "等差数列",
+    "不等式证明"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "建系$A(0,0,0)$，$B(1,0,0)$，$C(1,1,0)$，$D(0,2,0)$，$P(0,0,2)$。（1）$\\overrightarrow{AB}=(1,0,0)$，$\\overrightarrow{PD}=(0,2,-2)$，数量积为$0$，故$AB\\perp PD$。（2）平面$PCD$的法向量设为$\\boldsymbol n=(x,y,z)$，由$\\boldsymbol n\\cdot\\overrightarrow{CD}=0$，$\\boldsymbol n\\cdot\\overrightarrow{CP}=0$解得可取$\\boldsymbol n=(1,1,1)$。设$M=C+t(P-C)=(1-t,1-t,2t)$，$\\overrightarrow{AM}\\parallel\\boldsymbol n$得$1-t=2t$，$t=\\dfrac{1}{3}$，$M$存在，$AM=\\sqrt{3\\cdot\\left(\\dfrac{2}{3}\\right)^2}=\\dfrac{2\\sqrt3}{3}$。（3）设$Q=B+s(P-B)=(1-s,0,2s)$，$0\\le s\\le1$，$\\overrightarrow{CQ}=(-s,-1,2s)$，$\\overrightarrow{DP}=(0,-2,2)$。所成角余弦为$\\dfrac{1+2s}{\\sqrt2\\sqrt{5s^2+1}}$，其平方最大时角最小；求导或配方可得$s=\\dfrac{2}{5}$时最大，故$BQ=s|BP|=\\dfrac{2}{5}\\sqrt5=\\dfrac{2\\sqrt5}{5}$。",
+   "answer": "（1）见解析；（2）存在，$AM=\\dfrac{2\\sqrt3}{3}$；（3）$BQ=\\dfrac{2\\sqrt5}{5}$",
+   "checkpointTags": [
+    "用向量证明线线、线面、面面垂直",
+    "法向量的求法",
+    "探索性问题（存在性、定值、定点）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"90,30 55,185 150,185 90,30\"/><polyline points=\"55,185 150,185 260,150 90,30\"/><line x1=\"90\" y1=\"30\" x2=\"105\" y2=\"150\" stroke-dasharray=\"5 4\"/><line x1=\"105\" y1=\"150\" x2=\"260\" y2=\"150\" stroke-dasharray=\"5 4\"/><line x1=\"55\" y1=\"185\" x2=\"105\" y2=\"150\" stroke-dasharray=\"5 4\"/><line x1=\"75\" y1=\"105\" x2=\"150\" y2=\"185\"/><text x=\"84\" y=\"24\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">P</text><text x=\"60\" y=\"108\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">Q</text><text x=\"42\" y=\"198\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A/B</text><text x=\"148\" y=\"200\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"264\" y=\"152\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polyline points=\"90,30 55,185 150,185 90,30\"/><polyline points=\"55,185 150,185 260,150 90,30\"/><line x1=\"90\" y1=\"30\" x2=\"105\" y2=\"150\" stroke-dasharray=\"5 4\"/><line x1=\"105\" y1=\"150\" x2=\"260\" y2=\"150\" stroke-dasharray=\"5 4\"/><line x1=\"55\" y1=\"185\" x2=\"105\" y2=\"150\" stroke-dasharray=\"5 4\"/><line x1=\"75\" y1=\"105\" x2=\"150\" y2=\"185\"/><text x=\"84\" y=\"24\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">P</text><text x=\"60\" y=\"108\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">Q</text><text x=\"42\" y=\"198\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A/B</text><text x=\"148\" y=\"200\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"264\" y=\"152\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text></g></svg>",
+   "id": "mock-xhs18-math-xuanbi1-yati02-21",
+   "no": "21",
+   "options": [],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 12,
+   "source": "小红书18批数学选必一押题卷02第21题",
+   "stem": "如图，在四棱锥$P-ABCD$中，已知$PA\\perp$平面$ABCD$，且四边形$ABCD$为直角梯形，$\\angle ABC=\\angle BAD=\\dfrac{\\pi}{2}$，$PA=AD=2$，$AB=BC=1$。（1）证明：$AB\\perp PD$；（2）线段$CP$上是否存在一点$M$，使得直线$AM$垂直平面$PCD$，若存在，求出线段$AM$的长，若不存在，说明理由；（3）点$Q$是线段$BP$上的动点，当直线$CQ$与$DP$所成的角最小时，求线段$BQ$的长。（图示转述：$PA$竖直，$Q$在$BP$上，底面为直角梯形$ABCD$。）",
+   "subject": "数学",
+   "tags": [
+    "四棱锥",
+    "线面垂直",
+    "动点最值"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）抛物线焦点为$(1,0)$，故$c=1$。$x=1$时抛物线上$y=\\pm2$，$|CD|=4$；椭圆上$|AB|=\\dfrac{2b^2}{a}$。由$4|AB|=3|CD|$得$\\dfrac{b^2}{a}=\\dfrac{3}{2}$，结合$a^2-b^2=1$解得$a=2$，$b^2=3$，椭圆方程为$\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$。（2）设$P(x_1,y_1)$，$Q(x_2,y_2)$，则$M\\left(\\dfrac{x_1+x_2}{2},\\dfrac{y_1+y_2}{2}\\right)$，$N\\left(\\dfrac{x_1-x_2}{2},\\dfrac{y_1-y_2}{2}\\right)$同在椭圆上，两式相减得$\\dfrac{x_1x_2}{4}+\\dfrac{y_1y_2}{3}=0$。直线与抛物线联立得$x_1x_2=\\dfrac{m^2}{k^2}$，$y_1y_2=\\dfrac{4m}{k}$，代入得$m\\left(\\dfrac{m}{4k^2}+\\dfrac{4}{3k}\\right)=0$。若$m=-\\dfrac{16k}{3}$，则$x_1+x_2=\\dfrac4{k^2}+\\dfrac{32}{3}$，再由$M$、$N$在椭圆上两式相加得$\\dfrac{x_1^2+x_2^2}{8}+\\dfrac{2}{3}(x_1+x_2)=2$，左边大于$2$，不可能。故$m=0$，直线过原点，$P$为原点，$Q\\left(\\dfrac4{k^2},\\dfrac4k\\right)$，$M\\left(\\dfrac2{k^2},\\dfrac2k\\right)$在椭圆上得$\\dfrac1{k^4}+\\dfrac4{3k^2}=1$，解得$\\dfrac1{k^2}=\\dfrac{\\sqrt{13}-2}{3}$。由抛物线定义$|QF_2|=x_Q+1=\\dfrac4{k^2}+1=\\dfrac{4\\sqrt{13}-5}{3}$。",
+   "answer": "（1）$\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$；（2）$\\dfrac{4\\sqrt{13}-5}{3}$",
+   "checkpointTags": [
+    "由性质求椭圆方程",
+    "焦点弦与焦半径公式",
+    "直线与圆锥曲线联立与韦达定理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"20\" y1=\"115\" x2=\"305\" y2=\"115\"/><line x1=\"110\" y1=\"205\" x2=\"110\" y2=\"15\"/><ellipse cx=\"110\" cy=\"115\" rx=\"82\" ry=\"58\"/><path d=\"M110,205 Q150,115 215,25\" /><path d=\"M110,25 Q150,115 215,205\" transform=\"translate(0,-90) scale(1,1)\"/><line x1=\"185\" y1=\"25\" x2=\"185\" y2=\"205\"/><circle cx=\"185\" cy=\"115\" r=\"3\" fill=\"black\" stroke=\"none\"/><text x=\"312\" y=\"118\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">x</text><text x=\"114\" y=\"20\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">y</text><text x=\"96\" y=\"132\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"188\" y=\"132\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F₂</text><text x=\"190\" y=\"62\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"190\" y=\"175\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"168\" y=\"55\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text><text x=\"168\" y=\"190\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"20\" y1=\"115\" x2=\"305\" y2=\"115\"/><line x1=\"110\" y1=\"205\" x2=\"110\" y2=\"15\"/><ellipse cx=\"110\" cy=\"115\" rx=\"82\" ry=\"58\"/><path d=\"M110,205 Q150,115 215,25\" /><path d=\"M110,25 Q150,115 215,205\" transform=\"translate(0,-90) scale(1,1)\"/><line x1=\"185\" y1=\"25\" x2=\"185\" y2=\"205\"/><circle cx=\"185\" cy=\"115\" r=\"3\" fill=\"black\" stroke=\"none\"/><text x=\"312\" y=\"118\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">x</text><text x=\"114\" y=\"20\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">y</text><text x=\"96\" y=\"132\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"188\" y=\"132\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F₂</text><text x=\"190\" y=\"62\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"190\" y=\"175\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"168\" y=\"55\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text><text x=\"168\" y=\"190\" font-size=\"15\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text></g></svg>",
+   "id": "mock-xhs18-math-xuanbi1-yati02-22",
+   "no": "22",
+   "options": [],
+   "paperId": "mock-xhs18-math-xuanbi1-yati02",
+   "province": "选择性必修第一册与数列",
+   "score": 12,
+   "source": "小红书18批数学选必一押题卷02第22题",
+   "stem": "已知椭圆$C_1:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\ (a>b>0)$的右焦点$F_2$与抛物线$C_2:y^2=4x$的焦点重合，过$F_2$作$x$轴的垂线，与$C_1$和$C_2$分别交于$A$、$B$和$C$、$D$，且$4|AB|=3|CD|$。（1）求椭圆$C_1$的标准方程；（2）直线$l:y=kx+m\\ (k>0)$与$C_2$交于两点$P$、$Q$（$Q$在$x$轴上方），点$Q$关于原点$O$的对称点为$Q_1$，$M$为线段$PQ$的中点，$N$为线段$PQ_1$的中点，若$M$、$N$都在椭圆$C_1$上，求$|QF_2|$。（图示转述：椭圆与抛物线同以$F_2$为焦点，竖直线$x=1$交椭圆于$A$、$B$，交抛物线于$C$、$D$。）",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "抛物线",
+    "中点",
+    "焦半径"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

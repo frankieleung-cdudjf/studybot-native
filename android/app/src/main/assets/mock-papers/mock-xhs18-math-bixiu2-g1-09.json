@@ -1,0 +1,72 @@
+{
+ "answerNote": "原图4页无答案；19题全部独立求解自制解析，无跳过。卷面未注明地区与年份，年份按卷面编号24-597A记为2024，province记为必修二。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs18-math-bixiu2-g1-09",
+  "province": "必修二",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "$\\bar z=-1-\\sqrt3\\mathrm i$，$z-\\bar z=2\\sqrt3\\mathrm i$，故$\\mathrm i(z-\\bar z)=2\\sqrt3\\mathrm i^2=-2\\sqrt3$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "共轭复数及其性质",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-xhs18-math-bixiu2-g1-09-1",
+   "no": "1",
+   "options": [
+    "A. $-2\\sqrt3$",
+    "B. $-2\\sqrt3\\mathrm i$",
+    "C. $-2$",
+    "D. $-2\\mathrm i$"
+   ],
+   "paperId": "mock-xhs18-math-bixiu2-g1-09",
+   "province": "必修二",
+   "score": 5,
+   "source": "小红书18批高一数学必修二第1题",
+   "stem": "设复数$z=-1+\\sqrt3\\mathrm i$，则$\\mathrm i(z-\\bar z)=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "共轭复数"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "$z=1-\\mathrm i$，$|z|=\\sqrt2$，A错误。$z^2=-2\\mathrm i$，$z^6=(-2\\mathrm i)^3=8\\mathrm i$，虚部为8，B正确。$\\dfrac{1}{1+8\\mathrm i}=\\dfrac{1-8\\mathrm i}{65}$，C正确。$z^5=z^4z=-4(1-\\mathrm i)$，$1-z^5=5-4\\mathrm i$对应点在第四象限，D错误。故选BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "i 的幂的周期性",
+    "复数的乘、除法运算",
+    "复平面与复数的点表示",
+    "复数的模"
+   ],
+   "id": "mock-xhs18-math-bixiu2-g1-09-10",
+   "no": "10",
+   "options": [
+    "A. $|z|=2$",
+    "B. $z^6$的虚部为8",
+    "C. $\\dfrac{1}{1+z^6}=\\dfrac{1-8\\mathrm i}{65}$",
+    "D. $1-z^5$在复平面内对应的点位于第二象限"
+   ],
+   "paperId": "mock-xhs18-math-bixiu2-g1-09",
+   "province": "必修二",
+   "score": 6,
+   "source": "小红书18批高一数学必修二第10题",
+   "stem": "若$z=\\mathrm i^3+\\mathrm i^{16}$，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "复数运算",
+    "虚数单位幂",
+    "复平面"
+   ],
+   "type": "多选",
+   "year": 2024
+  }
+ ]
+}

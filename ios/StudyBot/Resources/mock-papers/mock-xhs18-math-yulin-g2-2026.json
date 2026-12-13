@@ -1,0 +1,530 @@
+{
+ "answerNote": "原图2页（横版4页试卷）无答案；19题全部独立求解自制解析，无跳过。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs18-math-yulin-g2-2026",
+  "province": "陕西榆林",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "化为$x^2=\\dfrac1a y$，即$2p=\\dfrac1a$，焦点为$\\left(0,\\dfrac p2\\right)=\\left(0,\\dfrac{1}{4a}\\right)$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "抛物线的几何性质"
+   ],
+   "id": "mock-xhs18-math-yulin-g2-2026-1",
+   "no": "1",
+   "options": [
+    "A. $\\left(\\dfrac{a}{4},0\\right)$",
+    "B. $\\left(0,\\dfrac{a}{4}\\right)$",
+    "C. $\\left(\\dfrac{1}{4a},0\\right)$",
+    "D. $\\left(0,\\dfrac{1}{4a}\\right)$"
+   ],
+   "paperId": "mock-xhs18-math-yulin-g2-2026",
+   "province": "陕西榆林",
+   "score": 5,
+   "source": "小红书18批榆林高二上数学第1题",
+   "stem": "抛物线$y=ax^2$（其中$a>0$）的焦点坐标是（　）。",
+   "subject": "数学",
+   "tags": [
+    "抛物线",
+    "焦点"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "斜率为$\\dfrac{-1-3}{2}=-2$，方程为$y=-2x+3$，即$2x+y-3=0$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "直线方程的五种形式",
+    "斜率公式与倾斜角的范围"
+   ],
+   "id": "mock-xhs18-math-yulin-g2-2026-2",
+   "no": "2",
+   "options": [
+    "A. $2x+y+3=0$",
+    "B. $2x+y-3=0$",
+    "C. $x-2y-4=0$",
+    "D. $x-2y+6=0$"
+   ],
+   "paperId": "mock-xhs18-math-yulin-g2-2026",
+   "province": "陕西榆林",
+   "score": 5,
+   "source": "小红书18批榆林高二上数学第2题",
+   "stem": "已知直线$l$过点$(2,-1)$，且在$y$轴上的截距为3，则直线$l$的方程为（　）。",
+   "subject": "数学",
+   "tags": [
+    "直线方程",
+    "截距"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "须$2-k>3+k>0$，解得$-3<k<-\\dfrac{1}{2}$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）"
+   ],
+   "id": "mock-xhs18-math-yulin-g2-2026-3",
+   "no": "3",
+   "options": [
+    "A. $\\left(-\\dfrac{1}{2},2\\right)$",
+    "B. $(2,+\\infty)$",
+    "C. $\\left(-3,-\\dfrac{1}{2}\\right)$",
+    "D. $(-\\infty,-3)$"
+   ],
+   "paperId": "mock-xhs18-math-yulin-g2-2026",
+   "province": "陕西榆林",
+   "score": 5,
+   "source": "小红书18批榆林高二上数学第3题",
+   "stem": "若方程$\\dfrac{x^2}{3+k}+\\dfrac{y^2}{2-k}=1$表示焦点在$y$轴上的椭圆，则实数$k$的取值范围为（　）。",
+   "subject": "数学",
+   "tags": [
+    "椭圆方程",
+    "焦点位置"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "卡车半宽为0.8米，隧道在距中心0.8米处的高度为$\\sqrt{3.6^2-0.8^2}=\\sqrt{12.32}\\approx3.51$米，故车篷顶距地面高度不得超过3.5米。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "圆的标准方程",
+    "抛物线的实际应用（拱桥、探照灯建模）",
+    "两点间距离与点到直线的距离"
+   ],
+   "id": "mock-xhs18-math-yulin-g2-2026-4",
+   "no": "4",
+   "options": [
+    "A. 1.4米",
+    "B. 3.5米",
+    "C. 3.9米",
+    "D. 2米"
+   ],
+   "paperId": "mock-xhs18-math-yulin-g2-2026",
+   "province": "陕西榆林",
+   "score": 5,
+   "source": "小红书18批榆林高二上数学第4题",
+   "stem": "一辆卡车宽为1.6米，要经过一个半径为3.6米的半圆形隧道，则这辆卡车的车篷顶距地面的高度不得超过（　）。",
+   "subject": "数学",
+   "tags": [
+    "圆的方程",
+    "实际应用"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "渐近线斜率$\\dfrac ba=\\dfrac{1}{2}$，离心率$e=\\sqrt{1+\\left(\\dfrac ba\\right)^2}=\\dfrac{\\sqrt5}{2}$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "双曲线的几何性质与渐近线",
+    "离心率与渐近线的互求"
+   ],
+   "id": "mock-xhs18-math-yulin-g2-2026-5",
+   "no": "5",
+   "options": [
+    "A. $\\sqrt3$",
+    "B. $\\sqrt5$",
+    "C. 2",
+    "D. $\\dfrac{\\sqrt5}{2}$"
+   ],
+   "paperId": "mock-xhs18-math-yulin-g2-2026",
+   "province": "陕西榆林",
+   "score": 5,
+   "source": "小红书18批榆林高二上数学第5题",
+   "stem": "已知双曲线$\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1\\ (a>0,b>0)$的一条渐近线的斜率为$\\dfrac{1}{2}$，则该双曲线的离心率为（　）。",
+   "subject": "数学",
+   "tags": [
+    "双曲线",
+    "渐近线",
+    "离心率"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$N$为抛物线焦点，准线为$x=-2$，$|MN|$等于$M$到准线的距离。$|MQ|+|MN|$的最小值为$Q$到准线的距离$4-(-2)=6$，当$M$在过$Q$的水平线与抛物线交点处时取得。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "圆锥曲线定义的应用（最值、转化）",
+    "圆锥曲线中的焦点、准线问题"
+   ],
+   "id": "mock-xhs18-math-yulin-g2-2026-6",
+   "no": "6",
+   "options": [
+    "A. 3",
+    "B. 4",
+    "C. 5",
+    "D. 6"
+   ],
+   "paperId": "mock-xhs18-math-yulin-g2-2026",
+   "province": "陕西榆林",
+   "score": 5,
+   "source": "小红书18批榆林高二上数学第6题",
+   "stem": "已知$Q(4,3),N(2,0)$，$M$为抛物线$C:y^2=8x$上一动点，则$|MQ|+|MN|$的最小值是（　）。",
+   "subject": "数学",
+   "tags": [
+    "抛物线定义",
+    "最值"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "圆心$(0,2)$，半径$\\sqrt2$。截距相等且非零的直线设为$x+y=a$，由$\\dfrac{|2-a|}{\\sqrt2}=\\sqrt2$得$a=0$或$a=4$，其中$a=0$即过原点的直线$x+y=0$。过原点的切线$y=kx$满足$\\dfrac{2}{\\sqrt{k^2+1}}=\\sqrt2$，得$k=\\pm1$，新增$y=x$。共3条。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "圆的切线问题",
+    "直线方程的五种形式",
+    "两点间距离与点到直线的距离"
+   ],
+   "id": "mock-xhs18-math-yulin-g2-2026-7",
+   "no": "7",
+   "options": [
+    "A. 3条",
+    "B. 4条",
+    "C. 5条",
+    "D. 6条"
+   ],
+   "paperId": "mock-xhs18-math-yulin-g2-2026",
+   "province": "陕西榆林",
+   "score": 5,
+   "source": "小红书18批榆林高二上数学第7题",
+   "stem": "与圆$x^2+y^2-4y+2=0$相切，且在$x,y$轴上的截距相等的直线有（　）。",
+   "subject": "数学",
+   "tags": [
+    "圆的切线",
+    "截距"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "公共焦点给出$a^2-b^2=1+4=5$。取渐近线$y=2x$，它与圆的交点到原点距离为$a$，三等分点到原点距离为$\\dfrac a3$，坐标可取$\\left(\\dfrac{a}{3\\sqrt5},\\dfrac{2a}{3\\sqrt5}\\right)$，代入椭圆得$\\dfrac{1}{45}+\\dfrac{4a^2}{45b^2}=1$，即$a^2=11b^2$。结合$a^2-b^2=5$得$b^2=\\dfrac{1}{2}$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "双曲线的几何性质与渐近线",
+    "直线与椭圆的位置关系初步"
+   ],
+   "id": "mock-xhs18-math-yulin-g2-2026-8",
+   "no": "8",
+   "options": [
+    "A. $a^2=\\dfrac{13}{2}$",
+    "B. $a^2=13$",
+    "C. $b^2=\\dfrac{1}{2}$",
+    "D. $b^2=2$"
+   ],
+   "paperId": "mock-xhs18-math-yulin-g2-2026",
+   "province": "陕西榆林",
+   "score": 5,
+   "source": "小红书18批榆林高二上数学第8题",
+   "stem": "已知椭圆$C_1:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\ (a>b>0)$与双曲线$C_2:x^2-\\dfrac{y^2}{4}=1$有公共的焦点，双曲线$C_2$的一条渐近线与圆$x^2+y^2=a^2$相交于$A,B$两点，若椭圆$C_1$恰好将线段$AB$三等分，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "双曲线",
+    "公共焦点",
+    "渐近线"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "两圆圆心距为$\\sqrt5$，半径为1和2，$1<\\sqrt5<3$，两圆相交，公切线2条，A错误。两圆方程相减得$x+2y=0$，B正确。$|PQ|$最大值为圆心距加两半径$\\sqrt5+3$，C正确。$C_1$圆心到公共弦距离为$\\dfrac{1}{\\sqrt5}$，弦长为$2\\sqrt{1-\\dfrac{1}{5}}=\\dfrac{4\\sqrt5}{5}$，D错误。故选BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "圆与圆的位置关系",
+    "圆系与公共弦 *",
+    "圆的弦长问题（几何法与弦长公式）"
+   ],
+   "id": "mock-xhs18-math-yulin-g2-2026-9",
+   "no": "9",
+   "options": [
+    "A. 两圆有3条公切线",
+    "B. 两圆公共弦所在直线方程为$x+2y=0$",
+    "C. $|PQ|$的最大值为$\\sqrt5+3$",
+    "D. 两圆公共弦长为$\\dfrac{2\\sqrt5}{5}$"
+   ],
+   "paperId": "mock-xhs18-math-yulin-g2-2026",
+   "province": "陕西榆林",
+   "score": 6,
+   "source": "小红书18批榆林高二上数学第9题",
+   "stem": "若动点$P$在圆$C_1:(x-1)^2+y^2=1$上，动点$Q$在圆$C_2:x^2+(y+2)^2=4$上，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "圆与圆",
+    "公共弦",
+    "公切线"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$k_1=\\dfrac{y}{x+2}$，$k_2=\\dfrac{y}{x-2}$。$k_1+k_2=\\dfrac{2xy}{x^2-4}=2$得$x^2-xy-4=0$，A正确。$k_1-k_2=\\dfrac{-4y}{x^2-4}=2$得$y=-\\dfrac{x^2-4}{2}$，为抛物线的一部分，B正确。$k_1k_2=\\dfrac{y^2}{x^2-4}=2$得$y^2=2x^2-8$，为双曲线的一部分，C错误。$\\dfrac{k_1}{k_2}=\\dfrac{x-2}{x+2}=2$得$x=-6\\ (y\\ne0)$，D正确。故选ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "求轨迹方程（定义法、直接法、相关点法）",
+    "斜率公式与倾斜角的范围",
+    "双曲线的定义与标准方程"
+   ],
+   "id": "mock-xhs18-math-yulin-g2-2026-10",
+   "no": "10",
+   "options": [
+    "A. 若$k_1+k_2=2$，则点$M$的轨迹方程为$x^2-xy-4=0\\ (x\\ne-2$且$x\\ne2)$",
+    "B. 若$k_1-k_2=2$，则点$M$的轨迹为抛物线的一部分",
+    "C. 若$k_1\\cdot k_2=2$，则点$M$的轨迹为椭圆的一部分",
+    "D. 若$\\dfrac{k_1}{k_2}=2$，则点$M$的轨迹方程为$x=-6\\ (y\\ne0)$"
+   ],
+   "paperId": "mock-xhs18-math-yulin-g2-2026",
+   "province": "陕西榆林",
+   "score": 6,
+   "source": "小红书18批榆林高二上数学第10题",
+   "stem": "已知$A(-2,0),B(2,0)$，直线$AM$与$BM$相交于点$M(x,y)$，设直线$AM,BM$的斜率分别为$k_1,k_2$，则下列说法正确的有（　）。",
+   "subject": "数学",
+   "tags": [
+    "轨迹方程",
+    "斜率"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$F(0,1)$。$|FA|=y_A+1=3$得$y_A=2$，$x_A=2\\sqrt2$，$|OA|=\\sqrt{8+4}=2\\sqrt3$，A正确。设$A(2a,a^2),B(2b,b^2)$，焦点弦满足$ab=-1$。$\\overrightarrow{FA}=2\\overrightarrow{BF}$给出$a=-2b$，结合$ab=-1$与$a>0$得$b=-\\dfrac{1}{\\sqrt2}$，$|BF|=b^2+1=\\dfrac{3}{2}$，B错误。斜率为1时直线$y=x+1$，与抛物线联立得$x^2-4x-4=0$，$|AB|=\\sqrt2\\cdot4\\sqrt2=8$，C正确。弦$AM$过$P$给出$M$对应参数$m=\\dfrac{2a}{a-2}$，同理$N$对应参数$n=\\dfrac{2}{2a+1}$；$AB\\parallel MN$即$m+n=a+b=a-\\dfrac1a$，结合$a>1$解得$a=2+\\sqrt5$，$AB$斜率为$\\dfrac{a+b}{2}=2$，D正确。故选ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "焦点弦与焦半径公式",
+    "直线与抛物线的位置关系初步",
+    "直线与圆锥曲线联立与韦达定理"
+   ],
+   "id": "mock-xhs18-math-yulin-g2-2026-11",
+   "no": "11",
+   "options": [
+    "A. 当$|FA|=3$时，$|OA|=2\\sqrt3$",
+    "B. 当$\\overrightarrow{FA}=2\\overrightarrow{BF}$时，$|BF|=3$",
+    "C. 当直线$AB$的斜率为1时，$|AB|=8$",
+    "D. 当直线$AB$与直线$MN$平行时，直线$AB$的斜率为2"
+   ],
+   "paperId": "mock-xhs18-math-yulin-g2-2026",
+   "province": "陕西榆林",
+   "score": 6,
+   "source": "小红书18批榆林高二上数学第11题",
+   "stem": "过抛物线$C:x^2=4y$的焦点$F$的直线与$C$交于$A,B$两点，其中$A$在第一象限且$|FA|>|FB|$，已知点$P(4,0)$，若直线$PA,PB$与$C$分别交于另外的$M,N$两点，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "抛物线焦点弦",
+    "平行"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "圆心$(-3,2)$，半径4。由$\\angle ACB=120^\\circ$得圆心到直线距离为$4\\cos60^\\circ=2$，即$\\dfrac{|a-1|}{5}=2$，解得$a=11$或$a=-9$。",
+   "answer": "11或-9",
+   "checkpointTags": [
+    "直线与圆的位置关系判断",
+    "两点间距离与点到直线的距离",
+    "圆的弦长问题（几何法与弦长公式）"
+   ],
+   "id": "mock-xhs18-math-yulin-g2-2026-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs18-math-yulin-g2-2026",
+   "province": "陕西榆林",
+   "score": 5,
+   "source": "小红书18批榆林高二上数学第12题",
+   "stem": "已知直线$3x+4y+a=0$与圆$C:(x+3)^2+(y-2)^2=16$相交于$A,B$两点，且$\\angle ACB=120^\\circ$，则实数$a$的值为______。",
+   "subject": "数学",
+   "tags": [
+    "直线与圆",
+    "弦心距"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "设三点横坐标为$x_1,x_2,x_3$。焦半径和为$x_1+x_2+x_3+\\dfrac{3p}{2}=12$；向量和为零的横坐标分量给出$x_1+x_2+x_3-\\dfrac{3p}{2}=0$。两式相减得$3p=12$，$p=4$。",
+   "answer": "4",
+   "checkpointTags": [
+    "焦点弦与焦半径公式",
+    "圆锥曲线中的焦点、准线问题"
+   ],
+   "id": "mock-xhs18-math-yulin-g2-2026-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs18-math-yulin-g2-2026",
+   "province": "陕西榆林",
+   "score": 5,
+   "source": "小红书18批榆林高二上数学第13题",
+   "stem": "已知抛物线$y^2=2px\\ (p>0)$的焦点为$F$，$A,B,C$为此抛物线上异于坐标原点$O$的三个不同点，满足$|\\overrightarrow{FA}|+|\\overrightarrow{FB}|+|\\overrightarrow{FC}|=12$，且$\\overrightarrow{FA}+\\overrightarrow{FB}+\\overrightarrow{FC}=\\boldsymbol0$，则$p=$______。",
+   "subject": "数学",
+   "tags": [
+    "抛物线焦半径",
+    "向量和"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$a=3,c=5$，$|F_1F_2|=10$，$|PF_2|=10$，由双曲线定义$|PF_1|=|PF_2|+2a=16$。三角形三边为16，10，10，半周长18，面积为$\\sqrt{18\\times2\\times8\\times8}=48$。",
+   "answer": "48",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "双曲线的几何性质与渐近线"
+   ],
+   "id": "mock-xhs18-math-yulin-g2-2026-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs18-math-yulin-g2-2026",
+   "province": "陕西榆林",
+   "score": 5,
+   "source": "小红书18批榆林高二上数学第14题",
+   "stem": "已知双曲线$C:\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1$的左、右焦点分别为$F_1,F_2$，$P$为$C$的右支上一点，且$|PF_2|=|F_1F_2|$，则$\\triangle PF_1F_2$的面积为______。",
+   "subject": "数学",
+   "tags": [
+    "双曲线定义",
+    "焦点三角形面积"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$|HF|=p$，故$p=p^2-p$，由$p>0$得$p=2$，标准方程为$y^2=4x$。（2）设$P(x,y)$，则$y^2=4x\\ (x\\ge0)$，$|AP|^2=(x-7)^2+4x=(x-5)^2+24$，当$x=5$时最小，$|AP|$最小值为$2\\sqrt6$。",
+   "answer": "（1）$y^2=4x$；（2）$2\\sqrt6$",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "范围与最值问题"
+   ],
+   "id": "mock-xhs18-math-yulin-g2-2026-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs18-math-yulin-g2-2026",
+   "province": "陕西榆林",
+   "score": 13,
+   "source": "小红书18批榆林高二上数学第15题",
+   "stem": "已知抛物线$C:y^2=2px\\ (p>0)$的焦点为$F$，$C$的准线与$x$轴交于点$H$，$|HF|=p^2-p$。（1）求$C$的标准方程；（2）若点$A(7,0)$，$P$为$C$上一点，求$|AP|$的最小值。",
+   "subject": "数学",
+   "tags": [
+    "抛物线方程",
+    "距离最值"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）圆$N$圆心$(0,4)$、半径2。圆$M$与$y$轴相切于原点，设圆心$(a,0)$、半径$|a|$。外切给出$\\sqrt{a^2+16}=|a|+2$，得$|a|=3$；切点在第一象限须$a=3$，故圆$M$方程为$(x-3)^2+y^2=9$。（2）设两直线为$y=kx$与$y=-\\dfrac1k x\\ (k\\ne0)$。与圆$M$联立得$P\\left(\\dfrac{6}{1+k^2},\\dfrac{6k}{1+k^2}\\right)$，$Q\\left(\\dfrac{6k^2}{1+k^2},-\\dfrac{6k}{1+k^2}\\right)$。$P,Q$关于圆心$(3,0)$对称，故直线$PQ$过定点$(3,0)$。坐标轴情形亦然。",
+   "answer": "（1）$(x-3)^2+y^2=9$；（2）定点$(3,0)$",
+   "checkpointTags": [
+    "圆与圆的位置关系",
+    "圆的标准方程",
+    "定点问题"
+   ],
+   "id": "mock-xhs18-math-yulin-g2-2026-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs18-math-yulin-g2-2026",
+   "province": "陕西榆林",
+   "score": 15,
+   "source": "小红书18批榆林高二上数学第16题",
+   "stem": "已知圆$M$与圆$N:x^2+y^2-8y+12=0$相外切，与$y$轴相切于原点$O$。（1）求圆$M$的方程；（2）若$M$与$N$的切点在第一象限，过原点$O$的两条直线与圆$M$分别交于点$P,Q$，且两直线互相垂直，证明：直线$PQ$过定点，并求出该定点坐标。",
+   "subject": "数学",
+   "tags": [
+    "圆与圆外切",
+    "定点问题"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）右焦点$(\\sqrt3,0)$，渐近线$y=\\pm\\sqrt2x$，距离为$\\dfrac{\\sqrt6}{\\sqrt3}=\\sqrt2$。（2）直线$x=0$与$\\Gamma$无交点，设$y=kx+1$，代入得$(2-k^2)x^2-2kx-3=0$。两交点须$2-k^2\\ne0$且判别式$24-8k^2>0$，即$k^2<3$且$k^2\\ne2$。由韦达定理$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=\\dfrac{-1-2k^2}{2-k^2}=2-\\dfrac{5}{2-k^2}$。令$t=k^2\\in[0,3)$且$t\\ne2$，当$t\\in[0,2)$时该式取值$(-\\infty,-\\dfrac{1}{2}]$，当$t\\in(2,3)$时取值$(7,+\\infty)$，故范围为$(-\\infty,-\\dfrac{1}{2}]\\cup(7,+\\infty)$。",
+   "answer": "（1）$\\sqrt2$；（2）$(-\\infty,-\\dfrac{1}{2}]\\cup(7,+\\infty)$",
+   "checkpointTags": [
+    "双曲线的几何性质与渐近线",
+    "直线与双曲线的位置关系初步",
+    "直线与圆锥曲线联立与韦达定理",
+    "范围与最值问题"
+   ],
+   "id": "mock-xhs18-math-yulin-g2-2026-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs18-math-yulin-g2-2026",
+   "province": "陕西榆林",
+   "score": 15,
+   "source": "小红书18批榆林高二上数学第17题",
+   "stem": "已知双曲线$\\Gamma:x^2-\\dfrac{y^2}{2}=1$，$O$为坐标原点。（1）求$\\Gamma$的右焦点到渐近线的距离；（2）若过点$(0,1)$的直线与$\\Gamma$交于不同的两点$A,B$，求$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "双曲线渐近线",
+    "直线与双曲线",
+    "数量积范围"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）圆心在直线$2x+y+1=0$上且到两点等距。设圆心$(a,b)$，则$2a+b+1=0$且$a+b=2$，解得$a=-3,b=5$，半径为2，方程为$(x+3)^2+(y-5)^2=4$。（2）直线$x=-1$到圆心距离为2，是切线；另一条设$y-2=k(x+1)$，由圆心到直线距离为2得$k=-\\dfrac{5}{12}$，方程为$5x+12y-19=0$。（3）$A$到圆心距离为$2\\sqrt5$。$E$为$AF$中点且$E,F$为交点，由圆幂$AE\\cdot AF=20-4=16$及$AF=2AE$得$AE=2\\sqrt2$，弦$EF=2\\sqrt2$，圆心到直线$m$距离为$\\sqrt{4-2}=\\sqrt2$。设$m$斜率为$k$，由距离公式$\\dfrac{|2-4k|}{\\sqrt{k^2+1}}=\\sqrt2$得$7k^2-8k+1=0$，$k=1$或$k=\\dfrac{1}{7}$，均符合题意。",
+   "answer": "（1）$(x+3)^2+(y-5)^2=4$；（2）$x=-1$或$5x+12y-19=0$；（3）1或$\\dfrac{1}{7}$",
+   "checkpointTags": [
+    "求圆的方程（待定系数与几何法）",
+    "圆的切线问题",
+    "圆的弦长问题（几何法与弦长公式）",
+    "对称问题（点关于线、线关于点、线关于线）"
+   ],
+   "id": "mock-xhs18-math-yulin-g2-2026-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs18-math-yulin-g2-2026",
+   "province": "陕西榆林",
+   "score": 17,
+   "source": "小红书18批榆林高二上数学第18题",
+   "stem": "已知圆$C$过$(-3,3)$与$(-1,5)$两点，且关于直线$2x+y+1=0$对称。（1）求圆$C$的方程；（2）过点$(-1,2)$作圆$C$的切线$l$，求$l$的方程；（3）过点$A(1,7)$的直线$m$与圆$C$交于$E,F$两点，且$E$为$AF$的中点，求直线$m$的斜率。",
+   "subject": "数学",
+   "tags": [
+    "圆的方程",
+    "圆的切线",
+    "弦长"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）设$E(x_1,y_1),F(x_2,y_2)$。切线$l_1:\\dfrac{x_1x}{8}+\\dfrac{y_1y}{2}=1$过$P(m,n)$，故$\\dfrac{mx_1}{8}+\\dfrac{ny_1}{2}=1$；同理$\\dfrac{mx_2}{8}+\\dfrac{ny_2}{2}=1$。即$E,F$都满足方程$\\dfrac{mx}{8}+\\dfrac{ny}{2}=1$，这就是直线$EF$的方程。（2）$k_1=\\dfrac{y_0}{x_0+a}$，$k_2=\\dfrac{y_0}{x_0-a}$，故$\\dfrac{1}{k_1}+\\dfrac{1}{k_2}=\\dfrac{2x_0}{y_0}$。$D$在椭圆上，$x_0$增大时$y_0$减小，该式随$x_0$增大而增大；$0<x_0<a$，当$x_0\\to a$时$y_0\\to\\sqrt{2-\\dfrac{a^2}{4}}$，故取值范围为$\\left(0,\\dfrac{4a}{\\sqrt{8-a^2}}\\right)$。（3）$D(2,1)$时直线$DB:y=\\dfrac{x+a}{a+2}$，与椭圆联立得$(a^2+4a+8)x^2+8ax-4(a^2+8a+8)=0$，两根为$2$与$x_E$，由韦达定理$x_E=-\\dfrac{2(a^2+8a+8)}{a^2+4a+8}$，$y_E=\\dfrac{a^2-8}{a^2+4a+8}$。同理$x_F=-\\dfrac{2(a^2-8a+8)}{a^2-4a+8}$，$y_F=\\dfrac{a^2-8}{a^2-4a+8}$。验证点$\\left(-2,\\dfrac{a^2+8}{a^2-8}\\right)$同时满足$E,F$两处切线方程：对$E$，$-\\dfrac{x_E}{4}+\\dfrac{y_E}{2}\\cdot\\dfrac{a^2+8}{a^2-8}=\\dfrac{a^2+8a+8}{2(a^2+4a+8)}+\\dfrac{a^2+8}{2(a^2+4a+8)}=1$；对$F$同理等于1。故两切线交点$P$的横坐标恒为$-2$。",
+   "answer": "（1）见解析；（2）$\\left(0,\\dfrac{4a}{\\sqrt{8-a^2}}\\right)$；（3）见解析",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "直线与椭圆的位置关系初步",
+    "定值问题",
+    "范围与最值问题",
+    "直线与圆锥曲线联立与韦达定理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><ellipse cx=\"160\" cy=\"100\" rx=\"120\" ry=\"60\"/><line x1=\"40\" y1=\"100\" x2=\"290\" y2=\"100\"/><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"180\"/><line x1=\"100\" y1=\"100\" x2=\"240\" y2=\"55\"/><line x1=\"220\" y1=\"100\" x2=\"240\" y2=\"55\"/><line x1=\"60\" y1=\"135\" x2=\"260\" y2=\"145\"/><line x1=\"70\" y1=\"175\" x2=\"250\" y2=\"40\"/><text x=\"245\" y=\"50\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text><text x=\"95\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"225\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"165\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"50\" y=\"140\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><text x=\"255\" y=\"160\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">F</text><text x=\"85\" y=\"185\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><ellipse cx=\"160\" cy=\"100\" rx=\"120\" ry=\"60\"/><line x1=\"40\" y1=\"100\" x2=\"290\" y2=\"100\"/><line x1=\"160\" y1=\"20\" x2=\"160\" y2=\"180\"/><line x1=\"100\" y1=\"100\" x2=\"240\" y2=\"55\"/><line x1=\"220\" y1=\"100\" x2=\"240\" y2=\"55\"/><line x1=\"60\" y1=\"135\" x2=\"260\" y2=\"145\"/><line x1=\"70\" y1=\"175\" x2=\"250\" y2=\"40\"/><text x=\"245\" y=\"50\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text><text x=\"95\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"225\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"165\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"50\" y=\"140\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><text x=\"255\" y=\"160\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">F</text><text x=\"85\" y=\"185\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text></g></svg>",
+   "id": "mock-xhs18-math-yulin-g2-2026-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs18-math-yulin-g2-2026",
+   "province": "陕西榆林",
+   "score": 17,
+   "source": "小红书18批榆林高二上数学第19题",
+   "stem": "如图，已知椭圆$\\dfrac{x^2}{8}+\\dfrac{y^2}{2}=1$，点$B(-a,0),C(a,0)$，其中$0<a<2\\sqrt2$，$D(x_0,y_0)\\ (0<x_0<a,y_0>0)$是椭圆上的一点，直线$DB$与椭圆的另一个交点为$E$，直线$DC$与椭圆的另一个交点为$F$，椭圆在$E,F$两点处的切线$l_1$与$l_2$相交于点$P(m,n)$，设直线$DB,DC$的斜率分别为$k_1,k_2$。（附：若$(x',y')$是椭圆$\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1$上一点，则椭圆在点$(x',y')$处的切线方程为$\\dfrac{x'x}{a^2}+\\dfrac{y'y}{b^2}=1$）（1）证明：直线$EF$的方程为$\\dfrac{mx}{8}+\\dfrac{ny}{2}=1$；（2）求$\\dfrac{1}{k_1}+\\dfrac{1}{k_2}$的取值范围（用$a$表示）；（3）若点$D$的坐标为$(2,1)$，证明：点$P$的横坐标恒为$-2$。",
+   "subject": "数学",
+   "tags": [
+    "椭圆切线",
+    "定值",
+    "斜率范围"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

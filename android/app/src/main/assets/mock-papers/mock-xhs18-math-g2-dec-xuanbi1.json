@@ -1,0 +1,533 @@
+{
+ "answerNote": "原图前4页为试卷、后4页为同一试卷手写解析。19题逐题独立复算：手写答案除第19题（3）余弦最小值误算为$\\dfrac{\\sqrt6}{3}$外其余一致；入库采用独立复算结果$\\dfrac{\\sqrt3}{3}$并在解析中给出端点验算。无跳过题。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs18-math-g2-dec-xuanbi1",
+  "province": "未标注",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "关于$xOy$平面对称时横、纵坐标不变，竖坐标变为相反数，得$(1,-2,1)$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "空间直角坐标系与点的坐标",
+    "空间向量的坐标运算"
+   ],
+   "id": "mock-xhs18-math-g2-dec-xuanbi1-1",
+   "no": "1",
+   "options": [
+    "A. $(1,2,-1)$",
+    "B. $(-1,-2,-1)$",
+    "C. $(1,-2,1)$",
+    "D. $(-1,2,-1)$"
+   ],
+   "paperId": "mock-xhs18-math-g2-dec-xuanbi1",
+   "province": "未标注",
+   "score": 5,
+   "source": "小红书18批高二12月质量检测数学（北师大版选择性必修第一册第一章至第三章）第1题",
+   "stem": "点$(1,-2,-1)$关于$xOy$平面的对称点的坐标为（　）。",
+   "subject": "数学",
+   "tags": [
+    "空间直角坐标系",
+    "对称点"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "长半轴在$y$轴上，$a=4$，$b=3$，$c=\\sqrt{a^2-b^2}=\\sqrt7$，焦点为$(0,\\pm\\sqrt7)$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）"
+   ],
+   "id": "mock-xhs18-math-g2-dec-xuanbi1-2",
+   "no": "2",
+   "options": [
+    "A. $(\\pm\\sqrt7,0)$",
+    "B. $(0,\\pm\\sqrt7)$",
+    "C. $(\\pm5,0)$",
+    "D. $(0,\\pm5)$"
+   ],
+   "paperId": "mock-xhs18-math-g2-dec-xuanbi1",
+   "province": "未标注",
+   "score": 5,
+   "source": "小红书18批高二12月质量检测数学（北师大版选择性必修第一册第一章至第三章）第2题",
+   "stem": "椭圆$\\dfrac{y^2}{16}+\\dfrac{x^2}{9}=1$的焦点坐标为（　）。",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "焦点"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$\\overrightarrow{B_1M}=\\overrightarrow{B_1A_1}+\\overrightarrow{A_1A}+\\overrightarrow{AM}=-\\boldsymbol a+\\boldsymbol c+\\dfrac{1}{2}(\\overrightarrow{AB}+\\overrightarrow{AD})=-\\boldsymbol a+\\boldsymbol c+\\dfrac{1}{2}(\\boldsymbol a+\\boldsymbol b)=-\\dfrac{1}{2}\\boldsymbol a+\\dfrac{1}{2}\\boldsymbol b+\\boldsymbol c$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "空间向量的概念与线性运算",
+    "空间向量基本定理与基底"
+   ],
+   "id": "mock-xhs18-math-g2-dec-xuanbi1-3",
+   "no": "3",
+   "options": [
+    "A. $\\dfrac{1}{2}\\boldsymbol a-\\dfrac{1}{2}\\boldsymbol b+\\boldsymbol c$",
+    "B. $\\dfrac{1}{2}\\boldsymbol a+\\dfrac{1}{2}\\boldsymbol b+\\boldsymbol c$",
+    "C. $-\\dfrac{1}{2}\\boldsymbol a-\\dfrac{1}{2}\\boldsymbol b+\\boldsymbol c$",
+    "D. $-\\dfrac{1}{2}\\boldsymbol a+\\dfrac{1}{2}\\boldsymbol b+\\boldsymbol c$"
+   ],
+   "paperId": "mock-xhs18-math-g2-dec-xuanbi1",
+   "province": "未标注",
+   "score": 5,
+   "source": "小红书18批高二12月质量检测数学（北师大版选择性必修第一册第一章至第三章）第3题",
+   "stem": "在平行六面体$ABCD-A_1B_1C_1D_1$中，$AC$与$BD$的交点为$M$，设$\\overrightarrow{A_1B_1}=\\boldsymbol a$，$\\overrightarrow{A_1D_1}=\\boldsymbol b$，$\\overrightarrow{A_1A}=\\boldsymbol c$，则$\\overrightarrow{B_1M}$等于（　）。",
+   "subject": "数学",
+   "tags": [
+    "空间向量",
+    "平行六面体"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "抛物线准线为$x=-2$。由抛物线定义，$M$到准线的距离等于$|MF|=5$，故$M$的横坐标为$3$，到直线$x=-4$的距离为$7$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "焦点弦与焦半径公式",
+    "圆锥曲线中的焦点、准线问题"
+   ],
+   "id": "mock-xhs18-math-g2-dec-xuanbi1-4",
+   "no": "4",
+   "options": [
+    "A. 7",
+    "B. 6",
+    "C. 5",
+    "D. 4"
+   ],
+   "paperId": "mock-xhs18-math-g2-dec-xuanbi1",
+   "province": "未标注",
+   "score": 5,
+   "source": "小红书18批高二12月质量检测数学（北师大版选择性必修第一册第一章至第三章）第4题",
+   "stem": "已知抛物线$C:y^2=8x$的焦点为$F$，点$M$在$C$上，$|MF|=5$，则点$M$到直线$x=-4$的距离为（　）。",
+   "subject": "数学",
+   "tags": [
+    "抛物线",
+    "准线"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "两圆圆心为$M(a,0)$、$N(0,a)$，半径分别为$\\sqrt2$、$2\\sqrt2$，圆心距$|MN|=\\sqrt2|a|$。相交时$2\\sqrt2-\\sqrt2<\\sqrt2|a|<2\\sqrt2+\\sqrt2$，即$1<|a|<3$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "圆与圆的位置关系",
+    "圆的标准方程"
+   ],
+   "id": "mock-xhs18-math-g2-dec-xuanbi1-5",
+   "no": "5",
+   "options": [
+    "A. $(-\\sqrt2,-1)\\cup(1,\\sqrt2)$",
+    "B. $(-2,-1)\\cup(1,2)$",
+    "C. $(-3,-1)\\cup(1,3)$",
+    "D. $(-2\\sqrt2,-\\sqrt2)\\cup(\\sqrt2,2\\sqrt2)$"
+   ],
+   "paperId": "mock-xhs18-math-g2-dec-xuanbi1",
+   "province": "未标注",
+   "score": 5,
+   "source": "小红书18批高二12月质量检测数学（北师大版选择性必修第一册第一章至第三章）第5题",
+   "stem": "已知圆$M:(x-a)^2+y^2=2$与圆$N:x^2+(y-a)^2=8$相交，则$a$的取值范围为（　）。",
+   "subject": "数学",
+   "tags": [
+    "圆与圆",
+    "相交"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "设$P(x,y)$，由距离公式得$\\dfrac{|x+\\sqrt3y|}{2}\\cdot\\dfrac{|x-\\sqrt3y|}{2}=3$，即$|x^2-3y^2|=12$。曲线由$\\dfrac{x^2}{12}-\\dfrac{y^2}{4}=1$与$\\dfrac{y^2}{4}-\\dfrac{x^2}{12}=1$两支双曲线组成，不是单条双曲线；其上点到原点距离的最小值为$2$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "求轨迹方程（定义法、直接法、相关点法）",
+    "两点间距离与点到直线的距离",
+    "双曲线的定义与标准方程"
+   ],
+   "id": "mock-xhs18-math-g2-dec-xuanbi1-6",
+   "no": "6",
+   "options": [
+    "A. $C$是两条互相垂直的直线",
+    "B. $C$是焦点在$x$轴上的椭圆",
+    "C. $C$是离心率为$2$的双曲线",
+    "D. $C$上的点与原点之间的距离不小于$2$"
+   ],
+   "paperId": "mock-xhs18-math-g2-dec-xuanbi1",
+   "province": "未标注",
+   "score": 5,
+   "source": "小红书18批高二12月质量检测数学（北师大版选择性必修第一册第一章至第三章）第6题",
+   "stem": "已知点$P$到直线$l_1:x+\\sqrt3y=0$和$l_2:x-\\sqrt3y=0$的距离之积为$3$，记$P$的轨迹为曲线$C$，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "轨迹方程",
+    "双曲线"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "联立得$(4+4m)x^2-12mx+5m=0$。设$A(x_1,y_1),B(x_2,y_2)$，则$x_1+x_2=\\dfrac{12m}{4+4m}=2$，解得$m=2$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "直线与椭圆的位置关系初步",
+    "椭圆中的弦长与中点弦 *",
+    "直线与圆锥曲线联立与韦达定理"
+   ],
+   "id": "mock-xhs18-math-g2-dec-xuanbi1-7",
+   "no": "7",
+   "options": [
+    "A. 1",
+    "B. 2",
+    "C. 3",
+    "D. 5"
+   ],
+   "paperId": "mock-xhs18-math-g2-dec-xuanbi1",
+   "province": "未标注",
+   "score": 5,
+   "source": "小红书18批高二12月质量检测数学（北师大版选择性必修第一册第一章至第三章）第7题",
+   "stem": "已知椭圆$\\dfrac{x^2}{m}+\\dfrac{y^2}{4}=1(m>0$且$m\\ne4)$与直线$y=2x-3$相交于$A,B$两点，且线段$AB$的中点的横坐标为$1$，则$m=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "中点弦"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$\\overrightarrow{OM}=\\overrightarrow{OA}+\\overrightarrow{AM}=\\dfrac{1}{2}\\overrightarrow{OA}+\\dfrac{1}{4}\\overrightarrow{OB}+m\\overrightarrow{OC}$。$M$在平面$ABC$内时三个系数之和为$1$，故$m=\\dfrac{1}{4}$。再用数量积展开，三个模平方项与三个交叉项各为$\\dfrac{1}{4}$，得$|\\overrightarrow{OM}|^2=\\dfrac{3}{2}$，$|\\overrightarrow{OM}|=\\dfrac{\\sqrt6}{2}$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "共线向量定理与共面向量定理",
+    "空间向量的数量积",
+    "数量积求夹角与模"
+   ],
+   "id": "mock-xhs18-math-g2-dec-xuanbi1-8",
+   "no": "8",
+   "options": [
+    "A. $\\dfrac{\\sqrt3}{2}$",
+    "B. $\\dfrac{\\sqrt6}{2}$",
+    "C. $\\sqrt2$",
+    "D. $\\sqrt3$"
+   ],
+   "paperId": "mock-xhs18-math-g2-dec-xuanbi1",
+   "province": "未标注",
+   "score": 5,
+   "source": "小红书18批高二12月质量检测数学（北师大版选择性必修第一册第一章至第三章）第8题",
+   "stem": "已知四面体$OABC$中，$OA=1,OB=2,OC=2$，$\\angle AOB=\\angle AOC=\\angle BOC=\\dfrac{\\pi}{3}$，空间一点$M$满足$\\overrightarrow{AM}=-\\dfrac{1}{2}\\overrightarrow{OA}+\\dfrac{1}{4}\\overrightarrow{OB}+m\\overrightarrow{OC}$，若$A,B,C,M$四点共面，则$|\\overrightarrow{OM}|=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "空间向量",
+    "共面"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "圆心$(-2,0)$，半径$2$。直线$x=0$到圆心的距离为$2$，相切；斜率存在时设$y=kx+1$，由$\\dfrac{|-2k+1|}{\\sqrt{k^2+1}}=2$得$k=-\\dfrac{3}{4}$，方程为$3x+4y-4=0$。故选AC。",
+   "answer": "AC",
+   "checkpointTags": [
+    "圆的切线问题",
+    "直线方程的选择与求法",
+    "两点间距离与点到直线的距离"
+   ],
+   "id": "mock-xhs18-math-g2-dec-xuanbi1-9",
+   "no": "9",
+   "options": [
+    "A. $x=0$",
+    "B. $y=1$",
+    "C. $3x+4y-4=0$",
+    "D. $2x+y-1=0$"
+   ],
+   "paperId": "mock-xhs18-math-g2-dec-xuanbi1",
+   "province": "未标注",
+   "score": 6,
+   "source": "小红书18批高二12月质量检测数学（北师大版选择性必修第一册第一章至第三章）第9题",
+   "stem": "已知直线$l$过点$P(0,1)$，且与圆$C:(x+2)^2+y^2=4$相切，则直线$l$的方程可能为（　）。",
+   "subject": "数学",
+   "tags": [
+    "直线与圆",
+    "切线"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "$a=2,b=1$，A正确。由椭圆定义，$\\triangle ABF_2$周长为$4a=8$，B正确。$|AF_1|+|AF_2|=4$，乘积不大于$4$，C错误。$A(0,1)$、$F_1(-\\sqrt3,0)$时直线为$y=1+\\dfrac{x}{\\sqrt3}$，另一交点横坐标为$-\\dfrac{8\\sqrt3}{7}$，算得$|AB|=\\dfrac{16}{7}$，D正确。故选ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "椭圆的焦点三角形",
+    "直线与椭圆的位置关系初步"
+   ],
+   "id": "mock-xhs18-math-g2-dec-xuanbi1-10",
+   "no": "10",
+   "options": [
+    "A. $C$的方程为$\\dfrac{x^2}{4}+y^2=1$",
+    "B. $\\triangle ABF_2$的周长为$8$",
+    "C. $|AF_1|\\cdot|AF_2|$的最大值为$6$",
+    "D. 当$A$为$C$的上顶点时，$|AB|=\\dfrac{16}{7}$"
+   ],
+   "paperId": "mock-xhs18-math-g2-dec-xuanbi1",
+   "province": "未标注",
+   "score": 6,
+   "source": "小红书18批高二12月质量检测数学（北师大版选择性必修第一册第一章至第三章）第10题",
+   "stem": "已知椭圆$C:\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1(a>b>0)$的长轴长为$4$，短轴长为$2$，$F_1,F_2$分别是$C$的左、右焦点，过点$F_1$的直线与$C$交于$A,B$两点（异于$C$的左、右顶点），则（　）。",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "焦点三角形"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "以$A$为原点、$AB,AD,AA_1$为坐标轴，设$P(x,y,0)$。A中体积为$\\dfrac{1}{3}\\cdot S_{PBC}\\cdot2$，$S_{PBC}$最大为$2$，体积最大为$\\dfrac{4}{3}$，A错误。B中$\\overrightarrow{PD_1}=(-x,2-y,2)$，与$AB$方向夹角余弦为$\\dfrac{x}{\\sqrt{x^2+(2-y)^2+4}}$，在$x=2,y=2$时最大为$\\dfrac{\\sqrt2}{2}$，最小角为$\\dfrac{\\pi}{4}$，B正确。C中线面角为$\\dfrac{\\pi}{4}$给出$DP=2$，故$BP\\ge BD-DP=2\\sqrt2-2$，C正确。D中由$BP^2=PD_1^2$得$y=x+1$，在正方形内为长$\\sqrt2$的线段，D错误。故选BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "异面直线所成的角",
+    "直线与平面所成的角",
+    "立体几何中的动态与最值问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><polyline points=\"70,190 210,190 210,60 70,60 70,190\"/><polyline points=\"120,150 260,150 260,25 120,25 120,150\"/><line x1=\"70\" y1=\"190\" x2=\"120\" y2=\"150\"/><line x1=\"210\" y1=\"190\" x2=\"260\" y2=\"150\"/><line x1=\"210\" y1=\"60\" x2=\"260\" y2=\"25\"/><line x1=\"70\" y1=\"60\" x2=\"120\" y2=\"25\"/><line x1=\"120\" y1=\"150\" x2=\"210\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"25\" x2=\"165\" y2=\"165\" stroke-dasharray=\"5 4\"/><circle cx=\"165\" cy=\"165\" r=\"3\"/><text x=\"60\" y=\"205\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"215\" y=\"205\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"270\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><text x=\"110\" y=\"165\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><text x=\"60\" y=\"55\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A₁</text><text x=\"215\" y=\"55\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B₁</text><text x=\"270\" y=\"22\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C₁</text><text x=\"115\" y=\"20\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D₁</text><text x=\"175\" y=\"180\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><polyline points=\"70,190 210,190 210,60 70,60 70,190\"/><polyline points=\"120,150 260,150 260,25 120,25 120,150\"/><line x1=\"70\" y1=\"190\" x2=\"120\" y2=\"150\"/><line x1=\"210\" y1=\"190\" x2=\"260\" y2=\"150\"/><line x1=\"210\" y1=\"60\" x2=\"260\" y2=\"25\"/><line x1=\"70\" y1=\"60\" x2=\"120\" y2=\"25\"/><line x1=\"120\" y1=\"150\" x2=\"210\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"25\" x2=\"165\" y2=\"165\" stroke-dasharray=\"5 4\"/><circle cx=\"165\" cy=\"165\" r=\"3\"/><text x=\"60\" y=\"205\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"215\" y=\"205\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"270\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><text x=\"110\" y=\"165\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><text x=\"60\" y=\"55\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A₁</text><text x=\"215\" y=\"55\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B₁</text><text x=\"270\" y=\"22\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C₁</text><text x=\"115\" y=\"20\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D₁</text><text x=\"175\" y=\"180\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P</text></g></svg>",
+   "id": "mock-xhs18-math-g2-dec-xuanbi1-11",
+   "no": "11",
+   "options": [
+    "A. 当$P,B,C$不共线时，三棱锥$D_1-PBC$体积的最大值为$1$",
+    "B. $AB$与$PD_1$所成角的最小值为$\\dfrac{\\pi}{4}$",
+    "C. 当$D_1P$与底面$ABCD$所成的角为$\\dfrac{\\pi}{4}$时，$BP$的最小值为$2\\sqrt2-2$",
+    "D. 当$BP=PD_1$时，点$P$的轨迹长度为$\\dfrac{\\sqrt2}{2}$"
+   ],
+   "paperId": "mock-xhs18-math-g2-dec-xuanbi1",
+   "province": "未标注",
+   "score": 6,
+   "source": "小红书18批高二12月质量检测数学（北师大版选择性必修第一册第一章至第三章）第11题",
+   "stem": "如图，在棱长为$2$的正方体$ABCD-A_1B_1C_1D_1$中，点$P$是底面正方形$ABCD$内的动点（包括边界），则（　）。图示数据转述：$A,B,C,D$为下底面顶点，$A_1,B_1,C_1,D_1$为上底面对应顶点，$P$在底面$ABCD$内。",
+   "subject": "数学",
+   "tags": [
+    "正方体",
+    "动点轨迹"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "由$\\boldsymbol b=2\\boldsymbol a$得$m=4$。",
+   "answer": "$4$",
+   "checkpointTags": [
+    "空间向量的坐标运算",
+    "共线向量定理与共面向量定理"
+   ],
+   "id": "mock-xhs18-math-g2-dec-xuanbi1-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs18-math-g2-dec-xuanbi1",
+   "province": "未标注",
+   "score": 5,
+   "source": "小红书18批高二12月质量检测数学（北师大版选择性必修第一册第一章至第三章）第12题",
+   "stem": "已知向量$\\boldsymbol a=(1,1,2)$，$\\boldsymbol b=(2,2,m)$，若$\\boldsymbol a\\parallel\\boldsymbol b$，则$m=$________。",
+   "subject": "数学",
+   "tags": [
+    "空间向量",
+    "平行"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "$A$关于$l$的对称点为$A(0,3)$，则$|PA|+|PB|=|PA|+|PB|\\ge|AB|=\\sqrt{(0+1)^2+(3+2)^2}=\\sqrt{26}$。",
+   "answer": "$\\sqrt{26}$",
+   "checkpointTags": [
+    "对称问题（点关于线、线关于点、线关于线）",
+    "距离公式的综合应用"
+   ],
+   "id": "mock-xhs18-math-g2-dec-xuanbi1-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs18-math-g2-dec-xuanbi1",
+   "province": "未标注",
+   "score": 5,
+   "source": "小红书18批高二12月质量检测数学（北师大版选择性必修第一册第一章至第三章）第13题",
+   "stem": "已知直线$l:x+y-1=0$和点$A(-2,1),B(-1,-2)$，$P$是$l$上一点，则$|PA|+|PB|$的最小值为________。",
+   "subject": "数学",
+   "tags": [
+    "对称点",
+    "最值"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "由双曲线定义及$A,B$关于原点对称得$|BF|=|AF|+2a$，结合$|BF|=3|AF|$得$|AF|=a$。设$A(x_0,y_0)$，由$M$为$BF$中点且$OM$为渐近线$y=\\dfrac{b}{a}x$，可得$x_0=-\\dfrac{b^2}{c}$、$y_0=\\dfrac{ab}{c}$；代入双曲线方程整理得$\\dfrac{b^2}{a^2}=2$，故$OM$方程为$y=\\sqrt2x$。",
+   "answer": "$y=\\sqrt2x$",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "双曲线的几何性质与渐近线",
+    "离心率与渐近线的互求"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><line x1=\"20\" y1=\"120\" x2=\"340\" y2=\"120\"/><line x1=\"180\" y1=\"15\" x2=\"180\" y2=\"225\"/><path d=\"M95,25 Q130,120 95,215\"/><path d=\"M265,25 Q230,120 265,215\"/><line x1=\"105\" y1=\"55\" x2=\"255\" y2=\"185\"/><line x1=\"55\" y1=\"120\" x2=\"255\" y2=\"185\"/><line x1=\"180\" y1=\"120\" x2=\"145\" y2=\"155\"/><circle cx=\"55\" cy=\"120\" r=\"3\"/><circle cx=\"105\" cy=\"55\" r=\"3\"/><circle cx=\"255\" cy=\"185\" r=\"3\"/><circle cx=\"145\" cy=\"155\" r=\"3\"/><text x=\"45\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">F</text><text x=\"95\" y=\"45\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"265\" y=\"205\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"135\" y=\"175\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M</text><text x=\"190\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"335\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x</text><text x=\"190\" y=\"25\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">y</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><line x1=\"20\" y1=\"120\" x2=\"340\" y2=\"120\"/><line x1=\"180\" y1=\"15\" x2=\"180\" y2=\"225\"/><path d=\"M95,25 Q130,120 95,215\"/><path d=\"M265,25 Q230,120 265,215\"/><line x1=\"105\" y1=\"55\" x2=\"255\" y2=\"185\"/><line x1=\"55\" y1=\"120\" x2=\"255\" y2=\"185\"/><line x1=\"180\" y1=\"120\" x2=\"145\" y2=\"155\"/><circle cx=\"55\" cy=\"120\" r=\"3\"/><circle cx=\"105\" cy=\"55\" r=\"3\"/><circle cx=\"255\" cy=\"185\" r=\"3\"/><circle cx=\"145\" cy=\"155\" r=\"3\"/><text x=\"45\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">F</text><text x=\"95\" y=\"45\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"265\" y=\"205\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"135\" y=\"175\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M</text><text x=\"190\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"335\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x</text><text x=\"190\" y=\"25\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">y</text></g></svg>",
+   "id": "mock-xhs18-math-g2-dec-xuanbi1-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs18-math-g2-dec-xuanbi1",
+   "province": "未标注",
+   "score": 5,
+   "source": "小红书18批高二12月质量检测数学（北师大版选择性必修第一册第一章至第三章）第14题",
+   "stem": "如图，双曲线$C:\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1(a>0,b>0)$的左焦点为$F$，过原点$O$的直线与$C$交于$A,B$两点（点$A$位于第二象限），$M$为$BF$的中点，直线$OM$为$C$的一条渐近线，且$|BF|=3|AF|$，则直线$OM$的方程为________。图示数据转述：$A$在左支第二象限，$B$与$A$关于原点对称，$M$在第三象限，$OM$斜率为正。",
+   "subject": "数学",
+   "tags": [
+    "双曲线",
+    "渐近线"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）方程表示双曲线时$m$与$m-1$同号，即$m(m-1)>0$，得$m>1$或$m<0$。（2）当$m>1$时焦点在$x$轴上，$a^2=m$，$b^2=m-1$，$c^2=2m-1$，由$e^2=\\dfrac{2m-1}{m}=\\dfrac{3}{2}$得$m=2$。当$m<0$时焦点在$y$轴上，$a^2=1-m$，$b^2=-m$，$c^2=1-2m$，由$e^2=\\dfrac{1-2m}{1-m}=\\dfrac{3}{2}$得$m=-1$。故$m=2$或$m=-1$。",
+   "answer": "（1）$m>1$或$m<0$。（2）$m=2$或$m=-1$。",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "由性质求双曲线方程",
+    "离心率的求值与范围问题"
+   ],
+   "id": "mock-xhs18-math-g2-dec-xuanbi1-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs18-math-g2-dec-xuanbi1",
+   "province": "未标注",
+   "score": 13,
+   "source": "小红书18批高二12月质量检测数学（北师大版选择性必修第一册第一章至第三章）第15题",
+   "stem": "已知双曲线$C:\\dfrac{x^2}{m}-\\dfrac{y^2}{m-1}=1$。（1）求实数$m$的取值范围；（2）若$C$的离心率为$\\dfrac{\\sqrt6}{2}$，求实数$m$的值。",
+   "subject": "数学",
+   "tags": [
+    "双曲线",
+    "离心率"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）设圆心为$(a,b)$、半径为$r$，由三点到圆心距离相等解得$a=1,b=0,r=2$，标准方程为$(x-1)^2+y^2=4$。（2）弦长为$\\sqrt{14}$时圆心$(1,0)$到$l$的距离为$\\sqrt{4-\\dfrac{14}{4}}=\\dfrac{\\sqrt2}{2}$。$l$不是$y$轴，设$l:y=kx$，则$\\dfrac{|k|}{\\sqrt{k^2+1}}=\\dfrac{\\sqrt2}{2}$，得$k=\\pm1$，故$l$为$y=x$或$y=-x$。",
+   "answer": "（1）$(x-1)^2+y^2=4$。（2）$y=x$或$y=-x$。",
+   "checkpointTags": [
+    "圆的标准方程",
+    "求圆的方程（待定系数与几何法）",
+    "圆的弦长问题（几何法与弦长公式）"
+   ],
+   "id": "mock-xhs18-math-g2-dec-xuanbi1-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs18-math-g2-dec-xuanbi1",
+   "province": "未标注",
+   "score": 15,
+   "source": "小红书18批高二12月质量检测数学（北师大版选择性必修第一册第一章至第三章）第16题",
+   "stem": "已知圆$M$经过三点$A(-1,0),B(1,2),C(0,\\sqrt3)$，$O$为坐标原点。（1）求圆$M$的标准方程；（2）过原点$O$的直线$l$被圆$M$截得的弦长为$\\sqrt{14}$，求直线$l$的方程。",
+   "subject": "数学",
+   "tags": [
+    "圆的方程",
+    "弦长"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）连$AC$交$BD$于$E$，连$ME$。由$AD\\parallel BC$及$AD=2BC$得$\\dfrac{AE}{EC}=2$；又$\\dfrac{PM}{MC}=2$，故$AP\\parallel ME$。$AP$不在平面$MBD$内而$ME$在该平面内，所以$AP\\parallel$平面$MBD$。（2）以$A$为原点、$AB,AD,AP$为$x,y,z$轴建系，则$B(1,0,0),C(1,1,0),D(0,2,0),P(0,0,1)$。设平面$PBC$法向量$\\boldsymbol n_1=(x,y,z)$，由$\\boldsymbol n_1\\cdot\\overrightarrow{PB}=0$、$\\boldsymbol n_1\\cdot\\overrightarrow{BC}=0$得$\\boldsymbol n_1=(1,0,1)$；同理由数量积方程组得平面$PCD$法向量$\\boldsymbol n_2=(1,1,2)$。两法向量夹角余弦为$\\dfrac{3}{\\sqrt2\\cdot\\sqrt6}=\\dfrac{\\sqrt3}{2}$，结合$B,D$位于公共棱$PC$两侧的图形位置，所求二面角为钝角，故为$\\dfrac{5\\pi}{6}$。（3）点$A$到平面$PCD$的距离为$\\dfrac{|\\overrightarrow{AP}\\cdot\\boldsymbol n_2|}{|\\boldsymbol n_2|}=\\dfrac{2}{\\sqrt6}=\\dfrac{\\sqrt6}{3}$。",
+   "answer": "（1）见解析。（2）$\\dfrac{5\\pi}{6}$。（3）$\\dfrac{\\sqrt6}{3}$。",
+   "checkpointTags": [
+    "直线与平面平行的判定定理",
+    "二面角的向量求法",
+    "二面角的平面角与法向量夹角的辨析",
+    "点到平面的距离"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><polyline points=\"150,25 70,200 250,200 150,25\"/><polyline points=\"70,200 150,165 300,140 250,200\"/><line x1=\"150\" y1=\"25\" x2=\"150\" y2=\"165\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"165\" x2=\"300\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"200\" x2=\"300\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"25\" x2=\"205\" y2=\"180\"/><circle cx=\"205\" cy=\"180\" r=\"3\"/><text x=\"150\" y=\"18\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P</text><text x=\"140\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"60\" y=\"215\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"255\" y=\"215\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><text x=\"310\" y=\"145\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><text x=\"215\" y=\"175\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><polyline points=\"150,25 70,200 250,200 150,25\"/><polyline points=\"70,200 150,165 300,140 250,200\"/><line x1=\"150\" y1=\"25\" x2=\"150\" y2=\"165\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"165\" x2=\"300\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"200\" x2=\"300\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"25\" x2=\"205\" y2=\"180\"/><circle cx=\"205\" cy=\"180\" r=\"3\"/><text x=\"150\" y=\"18\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P</text><text x=\"140\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"60\" y=\"215\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"255\" y=\"215\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><text x=\"310\" y=\"145\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><text x=\"215\" y=\"175\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M</text></g></svg>",
+   "id": "mock-xhs18-math-g2-dec-xuanbi1-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs18-math-g2-dec-xuanbi1",
+   "province": "未标注",
+   "score": 15,
+   "source": "小红书18批高二12月质量检测数学（北师大版选择性必修第一册第一章至第三章）第17题",
+   "stem": "如图，在四棱锥$P-ABCD$中，$PA\\perp$平面$ABCD$，$AD\\parallel BC$，$AB\\perp BC$，$PA=AB=BC=1$，$AD=2$，点$M$满足$\\overrightarrow{PM}=2\\overrightarrow{MC}$。（1）证明：$AP\\parallel$平面$MBD$；（2）求平面$PBC$与平面$PCD$所成二面角的平面角的大小；（3）求点$A$到平面$PCD$的距离。图示数据转述：$P$在$A$正上方，底面为直角梯形，$M$在线段$PC$上且$PM=2MC$。",
+   "subject": "数学",
+   "tags": [
+    "四棱锥",
+    "二面角",
+    "点面距离"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）设$l_1:x=ty+\\dfrac{p}{2}$，$A(x_1,y_1),B(x_2,y_2)$。联立抛物线得$y^2-2pty-p^2=0$，故$y_1y_2=-p^2$，$x_1x_2=\\dfrac{p^2}{4}$。由$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=x_1x_2+y_1y_2=\\dfrac{p^2}{4}-p^2=-3$得$p=2$，$C$的方程为$y^2=4x$。（2）此时$F(1,0)$，准线$x=-1$，$l_1:x=ty+1$且$t\\ne0$，$P(-1,-\\dfrac{2}{t})$。两直线倾斜角互补，故$l_2$斜率为$-\\dfrac1t$，方程为$y+\\dfrac2t=-\\dfrac1t(x+1)$，即$x+ty+3=0$，恒过定点$(-3,0)$。（ii）设$M(x_3,y_3)$，由$l_2:x=-ty-3$与$y^2=4x$得$y_3^2+4ty_3+12=0$；又$y_1+y_2=4t$，$y_1y_2=-4$。抛物线上两点连线斜率为$\\dfrac{4}{y_i+y_j}$，故$k_{AM}k_{BM}=\\dfrac{16}{(y_3+y_1)(y_3+y_2)}=\\dfrac{16}{y_3^2+4ty_3-4}=-1$，即$AM\\perp BM$。同理$AN\\perp BN$。于是$M,N$都在以$AB$为直径的圆上，$A,B,M,N$四点共圆。",
+   "answer": "（1）$y^2=4x$。（2）（i）$(-3,0)$；（ii）见解析。",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "直线与抛物线的位置关系初步",
+    "定点问题",
+    "两条直线平行与垂直的斜率关系"
+   ],
+   "id": "mock-xhs18-math-g2-dec-xuanbi1-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs18-math-g2-dec-xuanbi1",
+   "province": "未标注",
+   "score": 17,
+   "source": "小红书18批高二12月质量检测数学（北师大版选择性必修第一册第一章至第三章）第18题",
+   "stem": "已知抛物线$C:y^2=2px(p>0)$的焦点为$F$，过点$F$的直线$l_1$与$C$交于$A,B$两点，且$\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=-3$，$O$为坐标原点。（1）求$C$的方程；（2）若直线$l_1$与$C$的准线交于点$P$，过点$P$作直线$l_2$交$C$于$M,N$两点，且直线$l_1$与$l_2$的倾斜角互补。（i）求直线$l_2$所过定点的坐标；（ii）证明：$A,B,M,N$四点共圆。",
+   "subject": "数学",
+   "tags": [
+    "抛物线",
+    "定点",
+    "四点共圆"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）直三棱柱中$CC_1\\perp$平面$ABC$，故$BC\\perp CC_1$；又$BC\\perp AC$，且$AC\\cap CC_1=C$，所以$BC\\perp$平面$ACC_1A_1$。$C_1N$在该平面内，故$BC\\perp C_1N$。（2）设$\\angle CAB=\\theta$，$0<\\theta<\\dfrac{\\pi}{2}$，则$AC=2\\sqrt2\\cos\\theta$，$BC=2\\sqrt2\\sin\\theta$。体积$V=\\dfrac{1}{2}\\cdot AC\\cdot BC\\cdot AA_1=4\\sqrt2\\sin2\\theta\\le4\\sqrt2$，当$\\theta=\\dfrac{\\pi}{4}$时取得最大值$4\\sqrt2$。（3）此时$AC=BC=2$。以$C$为原点、$CA,CB,CC_1$为$x,y,z$轴建系，则$\\overrightarrow{C_1N}=(2,0,-\\sqrt2)$，$\\overrightarrow{AB}=(-2,2,0)$，$\\overrightarrow{AM}=(-1,0,2\\sqrt2)$。设$\\overrightarrow{AP}=\\lambda\\overrightarrow{AM}+(1-\\lambda)\\overrightarrow{AB}=(\\lambda-2,2-2\\lambda,2\\sqrt2\\lambda)$，$0\\le\\lambda\\le1$。所成角$\\theta$满足$\\cos\\theta=\\dfrac{|\\overrightarrow{AP}\\cdot\\overrightarrow{C_1N}|}{|\\overrightarrow{AP}||\\overrightarrow{C_1N}|}=\\dfrac{\\sqrt6}{3}\\cdot\\dfrac{\\lambda+2}{\\sqrt{13\\lambda^2-12\\lambda+8}}$。令$t=\\lambda+2$，化为$\\cos\\theta=\\dfrac{\\sqrt6}{3}\\cdot\\dfrac{1}{\\sqrt{84\\left(\\dfrac1t\\right)^2-64\\left(\\dfrac1t\\right)+13}}$，$\\dfrac1t\\in\\left[\\dfrac{1}{3},\\dfrac{1}{2}\\right]$。根号内二次式在$\\dfrac1t=\\dfrac{8}{21}$时最小，端点$\\dfrac1t=\\dfrac{1}{2}$时最大，故$\\cos\\theta$最小值为$\\dfrac{\\sqrt3}{3}$，最大值为$\\dfrac{\\sqrt{238}}{17}$，取值范围为$\\left[\\dfrac{\\sqrt3}{3},\\dfrac{\\sqrt{238}}{17}\\right]$。",
+   "answer": "（1）见解析。（2）$4\\sqrt2$。（3）$\\left[\\dfrac{\\sqrt3}{3},\\dfrac{\\sqrt{238}}{17}\\right]$。",
+   "checkpointTags": [
+    "直线与平面垂直的判定与性质",
+    "柱、锥、台的表面积与体积",
+    "异面直线所成的角",
+    "范围与最值问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><polyline points=\"80,205 260,205 260,70 80,70 80,205\"/><polyline points=\"80,70 180,35 260,70\"/><line x1=\"180\" y1=\"35\" x2=\"180\" y2=\"170\" stroke-dasharray=\"5 4\"/><line x1=\"80\" y1=\"205\" x2=\"180\" y2=\"170\" stroke-dasharray=\"5 4\"/><line x1=\"260\" y1=\"205\" x2=\"180\" y2=\"170\" stroke-dasharray=\"5 4\"/><line x1=\"125\" y1=\"52\" x2=\"260\" y2=\"205\" stroke-dasharray=\"5 4\"/><line x1=\"180\" y1=\"35\" x2=\"80\" y2=\"140\" stroke-dasharray=\"5 4\"/><circle cx=\"215\" cy=\"165\" r=\"3\"/><text x=\"70\" y=\"220\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"270\" y=\"220\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"185\" y=\"185\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><text x=\"70\" y=\"65\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A₁</text><text x=\"270\" y=\"65\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B₁</text><text x=\"185\" y=\"28\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C₁</text><text x=\"120\" y=\"48\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M</text><text x=\"65\" y=\"145\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">N</text><text x=\"228\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><polyline points=\"80,205 260,205 260,70 80,70 80,205\"/><polyline points=\"80,70 180,35 260,70\"/><line x1=\"180\" y1=\"35\" x2=\"180\" y2=\"170\" stroke-dasharray=\"5 4\"/><line x1=\"80\" y1=\"205\" x2=\"180\" y2=\"170\" stroke-dasharray=\"5 4\"/><line x1=\"260\" y1=\"205\" x2=\"180\" y2=\"170\" stroke-dasharray=\"5 4\"/><line x1=\"125\" y1=\"52\" x2=\"260\" y2=\"205\" stroke-dasharray=\"5 4\"/><line x1=\"180\" y1=\"35\" x2=\"80\" y2=\"140\" stroke-dasharray=\"5 4\"/><circle cx=\"215\" cy=\"165\" r=\"3\"/><text x=\"70\" y=\"220\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"270\" y=\"220\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"185\" y=\"185\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><text x=\"70\" y=\"65\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A₁</text><text x=\"270\" y=\"65\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B₁</text><text x=\"185\" y=\"28\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C₁</text><text x=\"120\" y=\"48\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M</text><text x=\"65\" y=\"145\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">N</text><text x=\"228\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P</text></g></svg>",
+   "id": "mock-xhs18-math-g2-dec-xuanbi1-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs18-math-g2-dec-xuanbi1",
+   "province": "未标注",
+   "score": 17,
+   "source": "小红书18批高二12月质量检测数学（北师大版选择性必修第一册第一章至第三章）第19题",
+   "stem": "如图，在直三棱柱$ABC-A_1B_1C_1$中，$AC\\perp BC$，$AB=AA_1=2\\sqrt2$，点$M,N$分别是$A_1C_1,AA_1$的中点，点$P$是线段$BM$上的点。（1）证明：$BC\\perp C_1N$；（2）求三棱柱$ABC-A_1B_1C_1$体积的最大值；（3）当三棱柱$ABC-A_1B_1C_1$的体积取得最大值时，求直线$AP$与$C_1N$所成角的余弦值的取值范围。图示数据转述：$C$为直角顶点，$CC_1$竖直，$M$为上底边$A_1C_1$中点，$N$为侧棱$AA_1$中点，$P$在线段$BM$上。",
+   "subject": "数学",
+   "tags": [
+    "直三棱柱",
+    "体积最值",
+    "异面直线角"
+   ],
+   "type": "解答",
+   "year": 2025
+  }
+ ]
+}
