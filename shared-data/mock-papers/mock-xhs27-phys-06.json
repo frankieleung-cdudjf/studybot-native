@@ -1,0 +1,452 @@
+{
+ "answerNote": "原卷无参考答案（docx，公式为OLE对象，LibreOffice转PDF渲染逐页看图核对），全部答案由独立求解得出并标注自做；逐题复核无印刷错误。",
+ "paper": {
+  "duration": 90,
+  "id": "mock-xhs27-phys-06",
+  "province": "未知",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "李聪随空间站绕地球运动，以地球为参考系是运动的；研究行走细节不能看成质点；搭乘机械臂时与机械臂前端无相对运动，相对静止，C正确；机械臂各部分运动不同，不能看成质点。",
+   "answer": "C",
+   "checkpointTags": [
+    "物体能看作质点的条件",
+    "参考系的选择与相对运动初步",
+    "质点概念的辨析题"
+   ],
+   "id": "mock-xhs27-phys-06-q01",
+   "no": "1",
+   "options": [
+    "A. 以地球为参考系，李聪是静止的",
+    "B. 研究李聪在太空行走的细节时，可将李聪看成质点",
+    "C. 李聪搭乘机械臂转移时，李聪相对机械臂前端静止",
+    "D. 李聪搭乘机械臂转移时，机械臂可看成质点"
+   ],
+   "paperId": "mock-xhs27-phys-06",
+   "province": "未知",
+   "score": 4,
+   "source": "小红书27批 f25 第1页",
+   "stem": "2024年7月3日22时51分，经过约6.5小时，神舟十八号乘组航天员叶光富、李聪、李广苏密切协同，圆满完成第二次出舱活动。在出舱活动中，航天员李聪打开问天实验舱出舱舱门，开始个人首次太空行走，随后登上机械臂，拆分固定装置后，搭乘机械臂转移至另一工作点。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "质点",
+    "参考系"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "$\\Delta v=a\\Delta t$，相同时间内加速度越大速度改变量越大，A正确；加速度与速度方向相反时速度减小；加速度大速度未必大；速率不变但方向可变（如匀速圆周），加速度不为零。",
+   "answer": "A",
+   "checkpointTags": [
+    "加速度的定义与物理意义",
+    "速度、速度变化量与加速度的辨析",
+    "加速与减速的判断（a 与 v 的方向关系）"
+   ],
+   "id": "mock-xhs27-phys-06-q02",
+   "no": "2",
+   "options": [
+    "A. 加速度越大，则在相同的时间内速度改变量就越大",
+    "B. 加速度增大，则物体的速度也正在增大",
+    "C. 加速度越大，则物体的速度也越大",
+    "D. 速率不变，则物体的加速度为零"
+   ],
+   "paperId": "mock-xhs27-phys-06",
+   "province": "未知",
+   "score": 4,
+   "source": "小红书27批 f25 第1页",
+   "stem": "北京大学著名物理学赵凯华教授曾经说过这样一句话：“加速度是人类认识史上最难建立的概念之一，也是每个初学物理的人最不易掌握的概念……”。以下关于加速度的说法中正确的是",
+   "subject": "物理",
+   "tags": [
+    "加速度概念"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "1～4 s斜率$a=\\dfrac{-2-4}{3}=-2\\ \\mathrm{m/s^2}$，第3 s内加速度大小2 m/s²向西，A正确。0～5 s位移为图线面积代数和4 m向东，平均速度0.8 m/s向东，B错误。运动方向在3 s末改变，C错误。1～4 s加速度恒定，D错误。",
+   "answer": "A",
+   "checkpointTags": [
+    "v–t 图像的斜率与面积",
+    "加速度的方向与速度变化量",
+    "平均速度"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"50\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"330,170 321.0,174.3 321.0,165.7\" fill=\"black\"/><text x=\"190.0\" y=\"162.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">t/s</text><line x1=\"50\" y1=\"170\" x2=\"50\" y2=\"20\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"50,20 54.3,29.0 45.7,29.0\" fill=\"black\"/><text x=\"50.0\" y=\"87.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">v/(m·s⁻¹)</text><line x1=\"50\" y1=\"170\" x2=\"95\" y2=\"55\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"95\" y1=\"55\" x2=\"230\" y2=\"170\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"230\" y1=\"170\" x2=\"275\" y2=\"140\" stroke=\"black\" stroke-width=\"2\"/><text x=\"35\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">4</text><text x=\"35\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">-2</text><text x=\"95\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">1</text><text x=\"185\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">3</text><text x=\"230\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">4</text><text x=\"275\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">5</text><line x1=\"50\" y1=\"55\" x2=\"95\" y2=\"55\" stroke=\"#999\" stroke-width=\"2\" stroke-dasharray=\"4,4\"/><line x1=\"50\" y1=\"140\" x2=\"230\" y2=\"140\" stroke=\"#999\" stroke-width=\"2\" stroke-dasharray=\"4,4\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"50\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"330,170 321.0,174.3 321.0,165.7\" fill=\"black\"/><text x=\"190.0\" y=\"162.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">t/s</text><line x1=\"50\" y1=\"170\" x2=\"50\" y2=\"20\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"50,20 54.3,29.0 45.7,29.0\" fill=\"black\"/><text x=\"50.0\" y=\"87.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">v/(m·s⁻¹)</text><line x1=\"50\" y1=\"170\" x2=\"95\" y2=\"55\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"95\" y1=\"55\" x2=\"230\" y2=\"170\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"230\" y1=\"170\" x2=\"275\" y2=\"140\" stroke=\"black\" stroke-width=\"2\"/><text x=\"35\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">4</text><text x=\"35\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">-2</text><text x=\"95\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">1</text><text x=\"185\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">3</text><text x=\"230\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">4</text><text x=\"275\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">5</text><line x1=\"50\" y1=\"55\" x2=\"95\" y2=\"55\" stroke=\"#999\" stroke-width=\"2\" stroke-dasharray=\"4,4\"/><line x1=\"50\" y1=\"140\" x2=\"230\" y2=\"140\" stroke=\"#999\" stroke-width=\"2\" stroke-dasharray=\"4,4\"/></svg>",
+   "id": "mock-xhs27-phys-06-q03",
+   "no": "3",
+   "options": [
+    "A. 第3 s内加速度大小为2 m/s²，方向水平向西",
+    "B. 0～5 s内的平均速度方向向西，大小为4 m/s",
+    "C. 第4 s末质点的运动方向发生改变",
+    "D. 第1 s～3 s内和第3 s～4 s内加速度大小相同，方向相反"
+   ],
+   "paperId": "mock-xhs27-phys-06",
+   "province": "未知",
+   "score": 4,
+   "source": "小红书27批 f25 第2页",
+   "stem": "一物体从静止开始水平向东运动，图为该物体的v-t图像：0～1 s速度由0增至4 m/s，1～4 s线性减小，3 s时速度为零，4 s时速度为-2 m/s，4～5 s线性增至0。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "v-t图像"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "图甲鹅卵石受重力、两筷子的弹力与摩擦力，不止两个力；作用力与反作用力等大；图丙两弹力与重力三力平衡，两弹力不是一对平衡力；匀速上升时摩擦力与重力平衡，方向竖直向上，D正确。",
+   "answer": "D",
+   "checkpointTags": [
+    "受力分析的步骤（一重、二弹、三摩擦、四其他）",
+    "作用力与反作用力",
+    "摩擦力方向的判断（与相对运动或趋势相反）",
+    "相互作用力与平衡力的辨析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"70\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" font-family=\"sans-serif\">甲：筷子竖直</text><line x1=\"55\" y1=\"50\" x2=\"55\" y2=\"150\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"85\" y1=\"50\" x2=\"85\" y2=\"150\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"158\" r=\"10\" fill=\"white\" stroke=\"black\"/><text x=\"180\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" font-family=\"sans-serif\">乙：筷子水平</text><line x1=\"125\" y1=\"85\" x2=\"235\" y2=\"85\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"125\" y1=\"115\" x2=\"235\" y2=\"115\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"118\" cy=\"100\" r=\"10\" fill=\"white\" stroke=\"black\"/><text x=\"300\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" font-family=\"sans-serif\">丙：筷子倾斜</text><line x1=\"255\" y1=\"115\" x2=\"345\" y2=\"75\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"255\" y1=\"140\" x2=\"345\" y2=\"100\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"128\" r=\"10\" fill=\"white\" stroke=\"black\"/><text x=\"70\" y=\"190\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">鹅卵石均静止</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"70\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" font-family=\"sans-serif\">甲：筷子竖直</text><line x1=\"55\" y1=\"50\" x2=\"55\" y2=\"150\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"85\" y1=\"50\" x2=\"85\" y2=\"150\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"70\" cy=\"158\" r=\"10\" fill=\"white\" stroke=\"black\"/><text x=\"180\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" font-family=\"sans-serif\">乙：筷子水平</text><line x1=\"125\" y1=\"85\" x2=\"235\" y2=\"85\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"125\" y1=\"115\" x2=\"235\" y2=\"115\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"118\" cy=\"100\" r=\"10\" fill=\"white\" stroke=\"black\"/><text x=\"300\" y=\"35\" font-size=\"13\" text-anchor=\"middle\" font-family=\"sans-serif\">丙：筷子倾斜</text><line x1=\"255\" y1=\"115\" x2=\"345\" y2=\"75\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"255\" y1=\"140\" x2=\"345\" y2=\"100\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"250\" cy=\"128\" r=\"10\" fill=\"white\" stroke=\"black\"/><text x=\"70\" y=\"190\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">鹅卵石均静止</text></svg>",
+   "id": "mock-xhs27-phys-06-q04",
+   "no": "4",
+   "options": [
+    "A. 图甲中的鹅卵石受到两个力的作用",
+    "B. 图乙中上方筷子对鹅卵石的弹力大于鹅卵石对其的弹力",
+    "C. 图丙中上方筷子对鹅卵石的弹力和下方筷子对鹅卵石的弹力是一对平衡力",
+    "D. 若图甲中筷子夹着鹅卵石一起向上匀速运动，鹅卵石受到摩擦力方向为竖直向上"
+   ],
+   "paperId": "mock-xhs27-phys-06",
+   "province": "未知",
+   "score": 4,
+   "source": "小红书27批 f25 第2页",
+   "stem": "筷子夹鹅卵石时的三个动作示意图，筷子均在同一竖直平面内：图甲中的筷子处于竖直方向，图乙中的筷子处于水平方向，图丙中的筷子处于与水平面成一定夹角的倾斜方向（见图）。三个图中的鹅卵石均处于静止状态，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "受力分析",
+    "摩擦力方向"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "另一分力最小时与沿$OO'$的分力垂直，最小值$F\\sin60°=5\\sqrt{3}\\ \\mathrm{N}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "力的分解（按效果分解）",
+    "平行四边形定则与三角形定则",
+    "合成与分解的综合应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><rect x=\"90\" y=\"70\" width=\"70\" height=\"90\" fill=\"#fdb\" stroke=\"black\"/><text x=\"125\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">O</text><line x1=\"125\" y1=\"145\" x2=\"285\" y2=\"145\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"285,145 276.0,149.3 276.0,140.7\" fill=\"black\"/><text x=\"205.0\" y=\"137.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">F=10 N</text><line x1=\"125\" y1=\"145\" x2=\"255\" y2=\"45\" stroke=\"#69c\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><text x=\"265\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">O′</text><text x=\"175\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">θ=60°</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><rect x=\"90\" y=\"70\" width=\"70\" height=\"90\" fill=\"#fdb\" stroke=\"black\"/><text x=\"125\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">O</text><line x1=\"125\" y1=\"145\" x2=\"285\" y2=\"145\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"285,145 276.0,149.3 276.0,140.7\" fill=\"black\"/><text x=\"205.0\" y=\"137.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">F=10 N</text><line x1=\"125\" y1=\"145\" x2=\"255\" y2=\"45\" stroke=\"#69c\" stroke-width=\"2\" stroke-dasharray=\"6,4\"/><text x=\"265\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">O′</text><text x=\"175\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">θ=60°</text></svg>",
+   "id": "mock-xhs27-phys-06-q05",
+   "no": "5",
+   "options": [
+    "A. $5\\sqrt{3}\\ \\mathrm{N}$",
+    "B. $10\\ \\mathrm{N}$",
+    "C. $5\\ \\mathrm{N}$",
+    "D. $0$"
+   ],
+   "paperId": "mock-xhs27-phys-06",
+   "province": "未知",
+   "score": 4,
+   "source": "小红书27批 f25 第2页",
+   "stem": "物体静止于光滑水平面上，在两个力作用下沿合力F方向运动，分力和F均在同一水平面上，其中F＝10 N，一个分力沿着$OO'$方向，$\\theta$＝60°（$OO'$与F的夹角，见图），则另一分力的最小值为",
+   "subject": "物理",
+   "tags": [
+    "力的分解最小值"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "斜面支持力$F_N=\\dfrac{mg}{\\cos\\theta}>mg$，①正确；挡板弹力$mg\\tan\\theta<F_N$，②错误；$\\theta$增大时$mg\\tan\\theta$增大、$\\dfrac{mg}{\\cos\\theta}$也增大，③正确、④错误。",
+   "answer": "A",
+   "checkpointTags": [
+    "三力平衡的解法（合成法、分解法、封闭三角形法）",
+    "动态平衡的解析法 *",
+    "弹力产生的条件与方向（面面、点面、绳、杆）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"60\" y1=\"180\" x2=\"320\" y2=\"180\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"60\" y1=\"180\" x2=\"300\" y2=\"45\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"180\" stroke=\"black\" stroke-width=\"2\"/><text x=\"95\" y=\"172\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">θ</text><line x1=\"185\" y1=\"70\" x2=\"185\" y2=\"150\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"215\" cy=\"92\" r=\"27\" fill=\"#fbb\" stroke=\"black\"/><text x=\"215\" y=\"98\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">铅球</text><text x=\"165\" y=\"65\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">竖直挡板</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"60\" y1=\"180\" x2=\"320\" y2=\"180\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"60\" y1=\"180\" x2=\"300\" y2=\"45\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"180\" stroke=\"black\" stroke-width=\"2\"/><text x=\"95\" y=\"172\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">θ</text><line x1=\"185\" y1=\"70\" x2=\"185\" y2=\"150\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"215\" cy=\"92\" r=\"27\" fill=\"#fbb\" stroke=\"black\"/><text x=\"215\" y=\"98\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">铅球</text><text x=\"165\" y=\"65\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">竖直挡板</text></svg>",
+   "id": "mock-xhs27-phys-06-q06",
+   "no": "6",
+   "options": [
+    "A. ①③",
+    "B. ①④",
+    "C. ②③",
+    "D. ②④"
+   ],
+   "paperId": "mock-xhs27-phys-06",
+   "province": "未知",
+   "score": 4,
+   "source": "小红书27批 f25 第3页",
+   "stem": "将铅球放在固定的斜面上，用竖直挡板挡住并使其处于静止状态（见图，斜面倾角为$\\theta$，挡板在铅球左侧）。不计一切摩擦。下列说法正确的是\n①铅球对斜面的压力大于铅球所受的重力\n②铅球对挡板的压力大于铅球对斜面的压力\n③若增大斜面倾角$\\theta$，铅球对挡板的压力增大\n④若增大斜面倾角$\\theta$，铅球对斜面的压力减小",
+   "subject": "物理",
+   "tags": [
+    "三力平衡",
+    "动态平衡"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "图甲匀速：$\\mu Mg=mg$，$\\mu=\\dfrac{m}{M}$。图乙：$Mg-\\mu mg=(M+m)a$，解得$a=\\dfrac{(M-m)g}{M}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "连接体问题（整体法求 a、隔离法求内力）",
+    "滑动摩擦力与公式 f=μN",
+    "牛顿第二定律的内容与表达式 F=ma"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"95\" y=\"30\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">甲</text><text x=\"275\" y=\"30\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">乙</text><line x1=\"35\" y1=\"90\" x2=\"150\" y2=\"90\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"215\" y1=\"90\" x2=\"330\" y2=\"90\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"45\" y=\"58\" width=\"42\" height=\"32\" fill=\"#eef\" stroke=\"black\"/><text x=\"66\" y=\"79\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">M</text><rect x=\"225\" y=\"58\" width=\"42\" height=\"32\" fill=\"#eef\" stroke=\"black\"/><text x=\"246\" y=\"79\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">m</text><circle cx=\"155\" cy=\"82\" r=\"12\" fill=\"white\" stroke=\"black\"/><circle cx=\"335\" cy=\"82\" r=\"12\" fill=\"white\" stroke=\"black\"/><line x1=\"87\" y1=\"74\" x2=\"155\" y2=\"74\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"267\" y1=\"74\" x2=\"335\" y2=\"74\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"155\" y1=\"94\" x2=\"155\" y2=\"140\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"335\" y1=\"94\" x2=\"335\" y2=\"140\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"135\" y=\"140\" width=\"40\" height=\"32\" fill=\"#fee\" stroke=\"black\"/><text x=\"155\" y=\"161\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">m</text><rect x=\"315\" y=\"140\" width=\"40\" height=\"32\" fill=\"#fee\" stroke=\"black\"/><text x=\"335\" y=\"161\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">M</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"95\" y=\"30\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">甲</text><text x=\"275\" y=\"30\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">乙</text><line x1=\"35\" y1=\"90\" x2=\"150\" y2=\"90\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"215\" y1=\"90\" x2=\"330\" y2=\"90\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"45\" y=\"58\" width=\"42\" height=\"32\" fill=\"#eef\" stroke=\"black\"/><text x=\"66\" y=\"79\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">M</text><rect x=\"225\" y=\"58\" width=\"42\" height=\"32\" fill=\"#eef\" stroke=\"black\"/><text x=\"246\" y=\"79\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">m</text><circle cx=\"155\" cy=\"82\" r=\"12\" fill=\"white\" stroke=\"black\"/><circle cx=\"335\" cy=\"82\" r=\"12\" fill=\"white\" stroke=\"black\"/><line x1=\"87\" y1=\"74\" x2=\"155\" y2=\"74\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"267\" y1=\"74\" x2=\"335\" y2=\"74\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"155\" y1=\"94\" x2=\"155\" y2=\"140\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"335\" y1=\"94\" x2=\"335\" y2=\"140\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"135\" y=\"140\" width=\"40\" height=\"32\" fill=\"#fee\" stroke=\"black\"/><text x=\"155\" y=\"161\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">m</text><rect x=\"315\" y=\"140\" width=\"40\" height=\"32\" fill=\"#fee\" stroke=\"black\"/><text x=\"335\" y=\"161\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">M</text></svg>",
+   "id": "mock-xhs27-phys-06-q07",
+   "no": "7",
+   "options": [
+    "A. $\\dfrac{(M-m)g}{M}$",
+    "B. $\\dfrac{(M-m)g}{m}$",
+    "C. $\\dfrac{Mg}{M+m}$",
+    "D. $\\dfrac{(M+m)g}{m}$"
+   ],
+   "paperId": "mock-xhs27-phys-06",
+   "province": "未知",
+   "score": 4,
+   "source": "小红书27批 f25 第3页",
+   "stem": "质量分别为M和m的物块由相同的材料制成，且M＞m，将它们用通过光滑的轻质定滑轮的轻细线连接。如果按图甲放置（M在水平平台上，m悬挂），则质量为m的物块恰好匀速下降。若将两物块互换位置，如图乙所示（m在水平平台上，M悬挂，见图），它们的共同加速度大小为",
+   "subject": "物理",
+   "tags": [
+    "连接体",
+    "摩擦因数"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "总时间3t、末速0，加速度大小$\\dfrac{v_0}{3t}$，射出A时速度$\\dfrac{2v_0}{3}$，A正确。三段平均速度之比$\\dfrac{5v_0}{6}:\\dfrac{v_0}{2}:\\dfrac{v_0}{6}=5:3:1$，长度之比5∶3∶1，B、C错误。初速$\\dfrac{2v_0}{3}$时停止距离小于A的长度，停留在A中，D正确。",
+   "answer": "AD",
+   "checkpointTags": [
+    "平均速度公式与中间时刻速度",
+    "速度公式 v=v₀+at",
+    "推论的综合选用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"30\" y1=\"155\" x2=\"340\" y2=\"155\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"110\" y=\"95\" width=\"105\" height=\"60\" fill=\"#fdb\" stroke=\"black\"/><text x=\"162\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><rect x=\"215\" y=\"95\" width=\"62\" height=\"60\" fill=\"#fec\" stroke=\"black\"/><text x=\"246\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><rect x=\"277\" y=\"95\" width=\"38\" height=\"60\" fill=\"#fee\" stroke=\"black\"/><text x=\"296\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><line x1=\"45\" y1=\"125\" x2=\"100\" y2=\"125\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"100,125 91.0,129.3 91.0,120.7\" fill=\"black\"/><text x=\"72.5\" y=\"117.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">v₀</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"30\" y1=\"155\" x2=\"340\" y2=\"155\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"110\" y=\"95\" width=\"105\" height=\"60\" fill=\"#fdb\" stroke=\"black\"/><text x=\"162\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><rect x=\"215\" y=\"95\" width=\"62\" height=\"60\" fill=\"#fec\" stroke=\"black\"/><text x=\"246\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><rect x=\"277\" y=\"95\" width=\"38\" height=\"60\" fill=\"#fee\" stroke=\"black\"/><text x=\"296\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><line x1=\"45\" y1=\"125\" x2=\"100\" y2=\"125\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"100,125 91.0,129.3 91.0,120.7\" fill=\"black\"/><text x=\"72.5\" y=\"117.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">v₀</text></svg>",
+   "id": "mock-xhs27-phys-06-q08",
+   "no": "8",
+   "options": [
+    "A. 子弹刚射出木块A时的速度大小为$\\dfrac{2v_0}{3}$",
+    "B. 木块A、B、C的长度之比为3∶2∶1",
+    "C. 子弹在木块A中运动的平均速度是在木块C中运动的平均速度的3倍",
+    "D. 若子弹射入木块A的初速度变为$\\dfrac{2v_0}{3}$，则子弹将停留在木块A中"
+   ],
+   "paperId": "mock-xhs27-phys-06",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书27批 f25 第3页",
+   "stem": "木块A、B、C并排固定在水平地面上（见图），可视为质点的子弹以水平速度$v_0$射入木块A，子弹在木块A、B、C中运动的时间相等，子弹在木块中运动时加速度恒定，子弹刚好射出木块C，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "匀变速比例"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "甲水平平衡：摩擦力$=F_2\\cos53°=6\\ \\mathrm{N}$向右，A正确。整体水平平衡：$F_1$向右4 N、$F_2$水平分量向左6 N，故地面对乙摩擦力2 N向右，C正确。",
+   "answer": "AC",
+   "checkpointTags": [
+    "静摩擦力的特点与取值范围",
+    "整体法与隔离法的选择",
+    "多力平衡与正交分解"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"55\" y1=\"25\" x2=\"55\" y2=\"175\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"55\" y=\"35\" width=\"24\" height=\"55\" fill=\"#f66\" stroke=\"black\"/><text x=\"42\" y=\"65\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\">传感器</text><line x1=\"79\" y1=\"70\" x2=\"190\" y2=\"135\" stroke=\"black\" stroke-width=\"2\"/><text x=\"140\" y=\"95\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">F2=10 N</text><text x=\"150\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">53°</text><rect x=\"190\" y=\"105\" width=\"55\" height=\"42\" fill=\"#fdb\" stroke=\"black\"/><text x=\"217\" y=\"132\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">甲</text><rect x=\"110\" y=\"147\" width=\"160\" height=\"28\" fill=\"#fec\" stroke=\"black\"/><text x=\"190\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">乙</text><line x1=\"270\" y1=\"161\" x2=\"330\" y2=\"161\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"330,161 321.0,165.3 321.0,156.7\" fill=\"black\"/><text x=\"300.0\" y=\"153.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">F1=4 N</text><line x1=\"60\" y1=\"178\" x2=\"340\" y2=\"178\" stroke=\"black\" stroke-width=\"2\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"55\" y1=\"25\" x2=\"55\" y2=\"175\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"55\" y=\"35\" width=\"24\" height=\"55\" fill=\"#f66\" stroke=\"black\"/><text x=\"42\" y=\"65\" font-size=\"11\" text-anchor=\"middle\" font-family=\"sans-serif\">传感器</text><line x1=\"79\" y1=\"70\" x2=\"190\" y2=\"135\" stroke=\"black\" stroke-width=\"2\"/><text x=\"140\" y=\"95\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">F2=10 N</text><text x=\"150\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">53°</text><rect x=\"190\" y=\"105\" width=\"55\" height=\"42\" fill=\"#fdb\" stroke=\"black\"/><text x=\"217\" y=\"132\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">甲</text><rect x=\"110\" y=\"147\" width=\"160\" height=\"28\" fill=\"#fec\" stroke=\"black\"/><text x=\"190\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">乙</text><line x1=\"270\" y1=\"161\" x2=\"330\" y2=\"161\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"330,161 321.0,165.3 321.0,156.7\" fill=\"black\"/><text x=\"300.0\" y=\"153.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">F1=4 N</text><line x1=\"60\" y1=\"178\" x2=\"340\" y2=\"178\" stroke=\"black\" stroke-width=\"2\"/></svg>",
+   "id": "mock-xhs27-phys-06-q09",
+   "no": "9",
+   "options": [
+    "A. 木块甲受到的摩擦力为6 N，方向水平向右",
+    "B. 木块甲受到的摩擦力为10 N，方向水平向左",
+    "C. 地面对长木板乙的摩擦力为2 N，方向水平向右",
+    "D. 地面对长木板乙的摩擦力为4 N，方向水平向左"
+   ],
+   "paperId": "mock-xhs27-phys-06",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书27批 f25 第4页",
+   "stem": "木块甲与长木板乙叠放在水平地面上，一固定于墙面上的拉力传感器（能够测量拉力大小）与木块甲相连接，连接拉力传感器和木块甲的细绳与水平方向的夹角为53°（见图，细绳向左上拉甲）。现用$F_1$＝4 N的拉力水平向右拉长木板乙，长木板与木块均静止不动，拉力传感器显示拉力大小$F_2$＝10 N。已知木块甲的质量为2.8 kg，木块与长木板之间的动摩擦因数为0.5，重力加速度g＝10 m/s²，$\\sin53°$＝0.8，$\\cos53°$＝0.6，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "静摩擦力",
+    "整体法"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "x＝0时沿斜面：$g\\sin37°=a_0\\cos37°$，$a_0=7.5\\ \\mathrm{m/s^2}$，A正确。a＝0时$k\\times0.036=(m_A+m_B)g\\sin37°$得$m_A+m_B=3\\ \\mathrm{kg}$。$a>a_0$时B与A分离，A满足$kx=m_A(a\\cos37°-g\\sin37°)$，由延长线截距得斜率$\\dfrac{0.012}{7.5}=\\dfrac{m_A\\cos37°}{k}$，$m_A=1\\ \\mathrm{kg}$、$m_B=2\\ \\mathrm{kg}$，B正确、C错误。B的支持力$F_N=m_B(g\\cos37°+a\\sin37°)=16+1.2a$，D正确。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "胡克定律与弹簧问题",
+    "牛顿第二定律的矢量性与瞬时性",
+    "正交分解法",
+    "动力学中的图像问题（F–t、a–t）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"50\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"330,170 321.0,174.3 321.0,165.7\" fill=\"black\"/><text x=\"190.0\" y=\"162.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">a/(m·s⁻²)</text><line x1=\"50\" y1=\"170\" x2=\"50\" y2=\"20\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"50,20 54.3,29.0 45.7,29.0\" fill=\"black\"/><text x=\"50.0\" y=\"87.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">x/10⁻²m</text><text x=\"32\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">3.6</text><text x=\"32\" y=\"158\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">-1.2</text><line x1=\"50\" y1=\"50\" x2=\"165\" y2=\"140\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"165\" y1=\"140\" x2=\"300\" y2=\"85\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"50\" y1=\"158\" x2=\"165\" y2=\"140\" stroke=\"#69c\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><text x=\"165\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">a₀</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"50\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"330,170 321.0,174.3 321.0,165.7\" fill=\"black\"/><text x=\"190.0\" y=\"162.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">a/(m·s⁻²)</text><line x1=\"50\" y1=\"170\" x2=\"50\" y2=\"20\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"50,20 54.3,29.0 45.7,29.0\" fill=\"black\"/><text x=\"50.0\" y=\"87.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">x/10⁻²m</text><text x=\"32\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">3.6</text><text x=\"32\" y=\"158\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">-1.2</text><line x1=\"50\" y1=\"50\" x2=\"165\" y2=\"140\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"165\" y1=\"140\" x2=\"300\" y2=\"85\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"50\" y1=\"158\" x2=\"165\" y2=\"140\" stroke=\"#69c\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><text x=\"165\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">a₀</text></svg>",
+   "id": "mock-xhs27-phys-06-q10",
+   "no": "10",
+   "options": [
+    "A. 乙图中$a_0=7.5\\ \\mathrm{m/s^2}$",
+    "B. 物块A的质量$m_A=1\\ \\mathrm{kg}$",
+    "C. 物块B的质量$m_B=1\\ \\mathrm{kg}$",
+    "D. 当$a>a_0$时，斜面体对物块B的支持力$F_N$与a的关系式为$F_N=16+1.2a$（N）"
+   ],
+   "paperId": "mock-xhs27-phys-06",
+   "province": "未知",
+   "score": 6,
+   "source": "小红书27批 f25 第4页",
+   "stem": "倾角$\\theta$＝37°、底端带有固定挡板的足够长的斜面体置于水平面上，斜面光滑，劲度系数k＝500 N/m的轻质弹簧，一端固定在斜面体底端挡板上，另一端与小物块A相连，小物块B紧靠着A一起静止在斜面上（图甲，A在下、B在上）。现用水平向左的推力使斜面体向左以加速度a做匀加速运动，稳定后弹簧的形变量大小为x，图乙所示为弹簧形变量x与相应加速度a间的x-a关系图像：a＝0时x＝3.6×10⁻² m，x随a增大线性减小到0（对应$a_0$），其后x随a增大线性增大，该支延长线在x轴上的截距为-1.2×10⁻² m。弹簧始终在弹性限度内，重力加速度g＝10 m/s²，$\\sin37°$＝0.6，$\\cos37°$＝0.8。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "斜面弹簧",
+    "x-a图像",
+    "分离"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "等效替代法；弹簧秤须与木板平行；单测力计拉力F′方向沿AO；$F_1$、$F_2$分量合成得水平6格、竖直0格，合力$6\\times2=12\\ \\mathrm{N}$。",
+   "answer": "(1)B；(2)C；(3)F′；(4)12",
+   "checkpointTags": [
+    "验证力的平行四边形定则（等效替代思想）",
+    "平行四边形定则与三角形定则",
+    "两个实验的误差分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"60\" y1=\"35\" x2=\"60\" y2=\"179\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"96\" y1=\"35\" x2=\"96\" y2=\"179\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"132\" y1=\"35\" x2=\"132\" y2=\"179\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"168\" y1=\"35\" x2=\"168\" y2=\"179\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"204\" y1=\"35\" x2=\"204\" y2=\"179\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"240\" y1=\"35\" x2=\"240\" y2=\"179\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"276\" y1=\"35\" x2=\"276\" y2=\"179\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"312\" y1=\"35\" x2=\"312\" y2=\"179\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"60\" y1=\"35\" x2=\"312\" y2=\"35\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"60\" y1=\"71\" x2=\"312\" y2=\"71\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"60\" y1=\"107\" x2=\"312\" y2=\"107\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"60\" y1=\"143\" x2=\"312\" y2=\"143\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"60\" y1=\"179\" x2=\"312\" y2=\"179\" stroke=\"#999\" stroke-width=\"2\"/><text x=\"96\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">O</text><line x1=\"96\" y1=\"107\" x2=\"168\" y2=\"35\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"168,35 164.7,44.4 158.6,38.3\" fill=\"black\"/><text x=\"132.0\" y=\"63.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">F₁</text><line x1=\"96\" y1=\"107\" x2=\"240\" y2=\"179\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"240,179 230.0,178.9 233.9,171.1\" fill=\"black\"/><text x=\"168.0\" y=\"135.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">F₂</text><line x1=\"168\" y1=\"35\" x2=\"312\" y2=\"107\" stroke=\"#69c\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><line x1=\"240\" y1=\"179\" x2=\"312\" y2=\"107\" stroke=\"#69c\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><text x=\"186\" y=\"195\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">每小格边长表示 2 N</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"60\" y1=\"35\" x2=\"60\" y2=\"179\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"96\" y1=\"35\" x2=\"96\" y2=\"179\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"132\" y1=\"35\" x2=\"132\" y2=\"179\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"168\" y1=\"35\" x2=\"168\" y2=\"179\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"204\" y1=\"35\" x2=\"204\" y2=\"179\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"240\" y1=\"35\" x2=\"240\" y2=\"179\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"276\" y1=\"35\" x2=\"276\" y2=\"179\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"312\" y1=\"35\" x2=\"312\" y2=\"179\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"60\" y1=\"35\" x2=\"312\" y2=\"35\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"60\" y1=\"71\" x2=\"312\" y2=\"71\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"60\" y1=\"107\" x2=\"312\" y2=\"107\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"60\" y1=\"143\" x2=\"312\" y2=\"143\" stroke=\"#999\" stroke-width=\"2\"/><line x1=\"60\" y1=\"179\" x2=\"312\" y2=\"179\" stroke=\"#999\" stroke-width=\"2\"/><text x=\"96\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">O</text><line x1=\"96\" y1=\"107\" x2=\"168\" y2=\"35\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"168,35 164.7,44.4 158.6,38.3\" fill=\"black\"/><text x=\"132.0\" y=\"63.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">F₁</text><line x1=\"96\" y1=\"107\" x2=\"240\" y2=\"179\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"240,179 230.0,178.9 233.9,171.1\" fill=\"black\"/><text x=\"168.0\" y=\"135.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">F₂</text><line x1=\"168\" y1=\"35\" x2=\"312\" y2=\"107\" stroke=\"#69c\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><line x1=\"240\" y1=\"179\" x2=\"312\" y2=\"107\" stroke=\"#69c\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><text x=\"186\" y=\"195\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">每小格边长表示 2 N</text></svg>",
+   "id": "mock-xhs27-phys-06-q11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs27-phys-06",
+   "province": "未知",
+   "score": 8,
+   "source": "小红书27批 f25 第5页",
+   "stem": "某同学设计的“验证力的平行四边形定则”的实验装置，如图甲所示，其中A为固定橡皮条的图钉，O为橡皮条与细绳的结点，OB和OC为细绳。图乙为根据实验结果画出的力的图示（F为平行四边形对角线，F′为单测力计拉力）。\n(1)本实验采用的科学方法是（　）A. 理想实验法 B. 等效替代法 C. 控制变量法\n(2)下列说法正确的是（　）A. 两根细绳必须等长 B. 橡皮条必须沿两绳夹角的角平分线 C. 在使用弹簧秤时要注意使弹簧秤与木板平面平行\n(3)图乙是根据实验结果画出的力的图示，____（选填“F”或“F′”）的方向一定沿AO方向。\n(4)坐标纸上画出的两个力$F_1$和$F_2$的图示，如图丙所示（$F_1$由O指向右上2格、2格处，$F_2$由O指向右下4格、2格处），图中小正方形的边长表示2 N，则$F_1$和$F_2$的合力F＝____N。",
+   "subject": "物理",
+   "tags": [
+    "平行四边形定则实验",
+    "作图法"
+   ],
+   "type": "实验题",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)需垫高木板平衡摩擦力；传感器测拉力，无需测m、无需m远小于M；应先通电后释放。(2)小车与滑轮受力2F，$2F=(M+m_0)a$，斜率$k=\\dfrac{2}{M+m_0}$，$M=\\dfrac{2}{k}-m_0$。(3)逐差法$a=\\dfrac{(s_4+s_5+s_6)-(s_1+s_2+s_3)}{9T^2}=0.80\\ \\mathrm{m/s^2}$（T＝0.1 s）；砂桶加速度为2a，$mg-F=m\\cdot2a$得$m=\\dfrac{4}{9.8-1.6}\\approx0.49\\ \\mathrm{kg}$。",
+   "answer": "(1)B；(2)C；(3)0.80；0.49",
+   "checkpointTags": [
+    "平衡摩擦力与槽码质量远小于小车质量的条件",
+    "由纸带求瞬时速度与加速度（逐差法）",
+    "a–F 与 a–1/m 图像处理",
+    "打点计时器与纸带处理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><rect x=\"30\" y=\"70\" width=\"310\" height=\"55\" fill=\"white\" stroke=\"black\"/><circle cx=\"50\" cy=\"98\" r=\"4\" fill=\"black\"/><text x=\"50\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><circle cx=\"98\" cy=\"98\" r=\"4\" fill=\"black\"/><text x=\"98\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><circle cx=\"146\" cy=\"98\" r=\"4\" fill=\"black\"/><text x=\"146\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><circle cx=\"194\" cy=\"98\" r=\"4\" fill=\"black\"/><text x=\"194\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text><circle cx=\"242\" cy=\"98\" r=\"4\" fill=\"black\"/><text x=\"242\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">E</text><circle cx=\"290\" cy=\"98\" r=\"4\" fill=\"black\"/><text x=\"290\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">F</text><circle cx=\"338\" cy=\"98\" r=\"4\" fill=\"black\"/><text x=\"338\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">G</text><text x=\"185\" y=\"155\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">s1=4.79，s2=5.61，s3=6.39，s4=7.17，s5=7.98，s6=8.84（cm）</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><rect x=\"30\" y=\"70\" width=\"310\" height=\"55\" fill=\"white\" stroke=\"black\"/><circle cx=\"50\" cy=\"98\" r=\"4\" fill=\"black\"/><text x=\"50\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><circle cx=\"98\" cy=\"98\" r=\"4\" fill=\"black\"/><text x=\"98\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><circle cx=\"146\" cy=\"98\" r=\"4\" fill=\"black\"/><text x=\"146\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">C</text><circle cx=\"194\" cy=\"98\" r=\"4\" fill=\"black\"/><text x=\"194\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">D</text><circle cx=\"242\" cy=\"98\" r=\"4\" fill=\"black\"/><text x=\"242\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">E</text><circle cx=\"290\" cy=\"98\" r=\"4\" fill=\"black\"/><text x=\"290\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">F</text><circle cx=\"338\" cy=\"98\" r=\"4\" fill=\"black\"/><text x=\"338\" y=\"88\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">G</text><text x=\"185\" y=\"155\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">s1=4.79，s2=5.61，s3=6.39，s4=7.17，s5=7.98，s6=8.84（cm）</text></svg>",
+   "id": "mock-xhs27-phys-06-q12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs27-phys-06",
+   "province": "未知",
+   "score": 8,
+   "source": "小红书27批 f25 第6页",
+   "stem": "如图为孙华和刘刚两位同学设计的一个实验装置，用来探究一定质量的小车其加速度与力的关系。其中电源为50 Hz的交流电，一质量为$m_0$的光滑滑轮用一轻质细杆固定在小车的前端，小车的质量为M，砂和砂桶的质量为m。（装置见图：力传感器固定于墙面，细绳一端连传感器、绕过小车前端动滑轮后悬挂砂桶，小车带纸带经打点计时器。）\n(1)此实验中正确的操作是____。A. 实验需要用天平测出砂和砂桶的质量m B. 实验前需要将带滑轮的长木板右端垫高，以平衡摩擦力 C. 小车靠近打点计时器，应先释放小车，再接通电源 D. 为减小系统误差，实验中一定要保证砂和砂桶的质量m远小于小车的质量M\n(2)孙华同学以小车的加速度a为纵坐标，力传感器的示数F为横坐标，画出的a-F图线与横坐标的夹角为$\\theta$，且斜率为k，则小车的质量为____。A. $\\dfrac{1}{\\tan\\theta}$ B. $\\dfrac{2}{\\tan\\theta}-m_0$ C. $\\dfrac{2}{k}-m_0$ D. $\\dfrac{2}{k}$\n(3)刘刚同学实验中测得，拉力传感器显示的示数为4 N，打出的部分计数点如图所示（每相邻两个计数点间还有4个点未画出），其中$s_1$＝4.79 cm，$s_2$＝5.61 cm，$s_3$＝6.39 cm，$s_4$＝7.17 cm，$s_5$＝7.98 cm，$s_6$＝8.84 cm，则小车的加速度a＝____m/s²，此次实验中砂和砂桶的质量m＝____kg。（重力加速度取9.8 m/s²，结果均保留2位有效数字）",
+   "subject": "物理",
+   "tags": [
+    "探究加速度与力",
+    "纸带逐差法",
+    "动滑轮"
+   ],
+   "type": "实验题",
+   "year": 2025
+  },
+  {
+   "analysis": "花盆下落时间$t=\\sqrt{\\dfrac{2H}{g}}=3\\ \\mathrm{s}$。(1)板车3 s行驶27 m，车头越过花盆正下方3 m、车尾尚在后方5 m，花盆落在车身上，会被砸到。(2)反应1 s行驶9 m，车头距花盆正下方15 m，剩余2 s。加速通过需行驶$15+8=23\\ \\mathrm{m}$，最大加速2 s行驶$9\\times2+\\dfrac{1}{2}\\times2\\times2^2=22\\ \\mathrm{m}<23\\ \\mathrm{m}$，不能通过；刹车2 s行驶$9\\times2-\\dfrac{1}{2}\\times2\\times2^2=14\\ \\mathrm{m}<15\\ \\mathrm{m}$，车头未到达花盆正下方，可避险，故应立即刹车。",
+   "answer": "(1)会被砸到；(2)应立即刹车",
+   "checkpointTags": [
+    "自由落体公式与比例规律",
+    "刹车避撞问题（先判停车时间）",
+    "多过程匀变速问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><circle cx=\"90\" cy=\"35\" r=\"7\" fill=\"black\"/><line x1=\"90\" y1=\"42\" x2=\"90\" y2=\"165\" stroke=\"#69c\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><text x=\"70\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">H=45 m</text><line x1=\"50\" y1=\"168\" x2=\"340\" y2=\"168\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"235\" y=\"140\" width=\"85\" height=\"22\" fill=\"#eef\" stroke=\"black\"/><text x=\"277\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">板车 L1=8 m</text><line x1=\"230\" y1=\"155\" x2=\"180\" y2=\"155\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"180,155 189.0,150.7 189.0,159.3\" fill=\"black\"/><text x=\"205.0\" y=\"147.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">v0=9 m/s</text><text x=\"160\" y=\"190\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">车头距花盆正下方 L2=24 m</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><circle cx=\"90\" cy=\"35\" r=\"7\" fill=\"black\"/><line x1=\"90\" y1=\"42\" x2=\"90\" y2=\"165\" stroke=\"#69c\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><text x=\"70\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">H=45 m</text><line x1=\"50\" y1=\"168\" x2=\"340\" y2=\"168\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"235\" y=\"140\" width=\"85\" height=\"22\" fill=\"#eef\" stroke=\"black\"/><text x=\"277\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">板车 L1=8 m</text><line x1=\"230\" y1=\"155\" x2=\"180\" y2=\"155\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"180,155 189.0,150.7 189.0,159.3\" fill=\"black\"/><text x=\"205.0\" y=\"147.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">v0=9 m/s</text><text x=\"160\" y=\"190\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">车头距花盆正下方 L2=24 m</text></svg>",
+   "id": "mock-xhs27-phys-06-q13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs27-phys-06",
+   "province": "未知",
+   "score": 12,
+   "source": "小红书27批 f25 第7页",
+   "stem": "某高楼距地面高H＝45 m的阳台上的花盆因受扰动而掉落，掉落过程可看作自由落体运动（花盆可视为质点）。现有一辆长$L_1$＝8 m，高度可忽略不计的电动板车，正以$v_0$＝9 m/s的速度驶向阳台正下方的通道。花盆刚开始掉落时，板车车头距花盆的水平距离为$L_2$＝24 m，由于道路限制，板车只能直行通过阳台的正下方的通道，板车加速或减速的最大加速度大小均为2 m/s²，g取10 m/s²（见图）。(1)若板车司机没有发现花盆掉落，板车保持$v_0$＝9 m/s的速度匀速直行，通过计算说明板车是否会被花盆砸到？(2)若板车司机发现花盆开始掉落，司机反应时间为$\\Delta t$＝1 s，则司机应采取加速通过还是立即刹车的方式进行避险？说明理由。",
+   "subject": "物理",
+   "tags": [
+    "自由落体",
+    "刹车避撞"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)$k=\\dfrac{8}{0.02}=400\\ \\mathrm{N/m}$。(2)A静止，摩擦力与弹簧拉力平衡为8 N，$\\mu=\\dfrac{8}{m_Ag}=0.4$。(3)B匀速：$F=8+0.2(m_A+m_B)g=8+12=20\\ \\mathrm{N}$。",
+   "answer": "(1)400 N/m；(2)0.4；(3)20 N",
+   "checkpointTags": [
+    "胡克定律与弹簧问题",
+    "滑动摩擦力与公式 f=μN",
+    "共点力与平衡状态、平衡条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"30\" y1=\"160\" x2=\"340\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"80\" y=\"122\" width=\"190\" height=\"38\" fill=\"#fec\" stroke=\"black\"/><text x=\"175\" y=\"146\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><rect x=\"160\" y=\"78\" width=\"60\" height=\"44\" fill=\"#fdb\" stroke=\"black\"/><text x=\"190\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><line x1=\"80\" y1=\"141\" x2=\"35\" y2=\"141\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"35,141 44.0,136.7 44.0,145.3\" fill=\"black\"/><text x=\"57.5\" y=\"133.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">F</text><path d=\"M220 100 h25 l12 -14 l18 28 l18 -28 l12 14 h25\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"330\" y1=\"65\" x2=\"330\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><text x=\"285\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">弹簧秤 8 N</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"30\" y1=\"160\" x2=\"340\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"80\" y=\"122\" width=\"190\" height=\"38\" fill=\"#fec\" stroke=\"black\"/><text x=\"175\" y=\"146\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">B</text><rect x=\"160\" y=\"78\" width=\"60\" height=\"44\" fill=\"#fdb\" stroke=\"black\"/><text x=\"190\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">A</text><line x1=\"80\" y1=\"141\" x2=\"35\" y2=\"141\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"35,141 44.0,136.7 44.0,145.3\" fill=\"black\"/><text x=\"57.5\" y=\"133.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">F</text><path d=\"M220 100 h25 l12 -14 l18 28 l18 -28 l12 14 h25\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"330\" y1=\"65\" x2=\"330\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><text x=\"285\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">弹簧秤 8 N</text></svg>",
+   "id": "mock-xhs27-phys-06-q14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs27-phys-06",
+   "province": "未知",
+   "score": 10,
+   "source": "小红书27批 f25 第8页",
+   "stem": "在水平拉力F的作用下，木板B在水平地面上向左匀速运动，木块A静止不动，与之相连的固定在竖直墙上的弹簧秤的示数为8 N（见图，弹簧秤在A右侧、F向左拉B）。已知木块A、木板B的质量分别为$m_A$＝2 kg、$m_B$＝4 kg（g＝10 m/s²）。(1)若此时弹簧秤弹簧的伸长量为2 cm，则该弹簧秤弹簧的劲度系数为多少；(2)木块A与木板B之间的动摩擦因数为多少；(3)若木板与水平地面间的动摩擦因数为0.2，则水平拉力为多大。",
+   "subject": "物理",
+   "tags": [
+    "胡克定律",
+    "摩擦力平衡"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)v-t图面积：$\\dfrac{12+2}{2}\\times1+\\dfrac{2+0}{2}\\times1=8\\ \\mathrm{m}$。(2)0～1 s加速度大小10 m/s²：$g\\sin\\theta+\\mu g\\cos\\theta=10$；1～2 s加速度大小2 m/s²：$g\\sin\\theta-\\mu g\\cos\\theta=2$，解得$\\sin\\theta=0.6$、$\\mu=0.5$。(3)下滑加速度大小2 m/s²，$8=\\dfrac{1}{2}\\times2t^2$得下滑$2\\sqrt{2}\\ \\mathrm{s}$，总时间$(2+2\\sqrt{2})\\ \\mathrm{s}$。(4)相对位移：0～1 s煤块相对带上滑5 m，1～2 s相对下滑1 m，下滑阶段相对下滑$8+4\\sqrt{2}\\ \\mathrm{m}$，划痕为相对位置最大范围$5+4+4\\sqrt{2}=9+4\\sqrt{2}\\ \\mathrm{m}$。",
+   "answer": "(1)8 m；(2)0.5；(3)$(2+2\\sqrt{2})\\ \\mathrm{s}$；(4)$(9+4\\sqrt{2})\\ \\mathrm{m}$",
+   "checkpointTags": [
+    "传送带模型初步",
+    "v–t 图像的斜率与面积",
+    "滑动摩擦力与公式 f=μN",
+    "多过程动力学问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"50\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"330,170 321.0,174.3 321.0,165.7\" fill=\"black\"/><text x=\"190.0\" y=\"162.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">t/s</text><line x1=\"50\" y1=\"170\" x2=\"50\" y2=\"20\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"50,20 54.3,29.0 45.7,29.0\" fill=\"black\"/><text x=\"50.0\" y=\"87.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">v/(m·s⁻¹)</text><line x1=\"50\" y1=\"35\" x2=\"125\" y2=\"125\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"125\" y1=\"125\" x2=\"205\" y2=\"170\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"205\" y1=\"170\" x2=\"285\" y2=\"195\" stroke=\"black\" stroke-width=\"2\"/><text x=\"32\" y=\"42\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">12</text><text x=\"35\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">2</text><text x=\"125\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">1</text><text x=\"205\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">2</text><line x1=\"50\" y1=\"125\" x2=\"125\" y2=\"125\" stroke=\"#999\" stroke-width=\"2\" stroke-dasharray=\"4,4\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"50\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"330,170 321.0,174.3 321.0,165.7\" fill=\"black\"/><text x=\"190.0\" y=\"162.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">t/s</text><line x1=\"50\" y1=\"170\" x2=\"50\" y2=\"20\" stroke=\"black\" stroke-width=\"2\"/><polygon points=\"50,20 54.3,29.0 45.7,29.0\" fill=\"black\"/><text x=\"50.0\" y=\"87.0\" font-size=\"14\" text-anchor=\"middle\" font-family=\"sans-serif\">v/(m·s⁻¹)</text><line x1=\"50\" y1=\"35\" x2=\"125\" y2=\"125\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"125\" y1=\"125\" x2=\"205\" y2=\"170\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"205\" y1=\"170\" x2=\"285\" y2=\"195\" stroke=\"black\" stroke-width=\"2\"/><text x=\"32\" y=\"42\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">12</text><text x=\"35\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">2</text><text x=\"125\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">1</text><text x=\"205\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" font-family=\"sans-serif\">2</text><line x1=\"50\" y1=\"125\" x2=\"125\" y2=\"125\" stroke=\"#999\" stroke-width=\"2\" stroke-dasharray=\"4,4\"/></svg>",
+   "id": "mock-xhs27-phys-06-q15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs27-phys-06",
+   "province": "未知",
+   "score": 16,
+   "source": "小红书27批 f25 第8页",
+   "stem": "一足够长的传送带倾斜放置，以大小为v＝2 m/s的恒定速率顺时针运转（上表面向上运动，A为下端、B为上端，见图甲）。一质量m＝2 kg的煤块以初速度$v_0$＝12 m/s从A端冲上传送带又滑了下来，煤块的速度随时间变化的图像如图乙所示：0～1 s速度由12 m/s线性减小到2 m/s，1～2 s线性减小到0，其后沿斜面下滑。g＝10 m/s²，求：(1)煤块上升的最大位移为多少？(2)煤块与传送带间的动摩擦因数$\\mu$；(3)煤块从冲上传送带到返回A端所用的时间为多少？(4)煤块在传送带上留下的划痕为多少？",
+   "subject": "物理",
+   "tags": [
+    "传送带",
+    "v-t图像",
+    "划痕"
+   ],
+   "type": "解答题",
+   "year": 2025
+  }
+ ]
+}

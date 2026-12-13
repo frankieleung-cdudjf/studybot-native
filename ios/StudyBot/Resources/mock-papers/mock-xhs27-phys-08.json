@@ -1,0 +1,265 @@
+{
+ "answerNote": "原卷无答案（f58-f65），全部题目自做并标注于各题解析。卷面未标每题分值，本文件按单选每题4分、多选每题6分、解答每题10分分配，总分100分，此分值分配非原卷标注。题面中推广联系方式已删去。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs27-phys-08",
+  "province": "未标注",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "由状态方程得 $V_2=0.025\\,\\mathrm{m^3}$；温度降低内能减小，外界对气体做功，故气体放热。无原答案，自做。",
+   "answer": "C",
+   "checkpointTags": [
+    "理想气体与状态方程",
+    "气体实验定律与热力学第一定律综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"200\" y=\"40\" width=\"130\" height=\"220\" fill=\"none\"/><line x1=\"200\" y1=\"110\" x2=\"330\" y2=\"110\" stroke-width=\"6\"/><text x=\"235\" y=\"95\" stroke=\"none\">活塞</text><text x=\"225\" y=\"190\" stroke=\"none\">理想气体</text><text x=\"60\" y=\"120\" stroke=\"none\">海平面 T1=300K p1=1atm V1=1.5m³</text><text x=\"60\" y=\"160\" stroke=\"none\">深潜 T2=280K p2=56atm</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"200\" y=\"40\" width=\"130\" height=\"220\" fill=\"none\"/><line x1=\"200\" y1=\"110\" x2=\"330\" y2=\"110\" stroke-width=\"6\"/><text x=\"235\" y=\"95\" stroke=\"none\">活塞</text><text x=\"225\" y=\"190\" stroke=\"none\">理想气体</text><text x=\"60\" y=\"120\" stroke=\"none\">海平面 T1=300K p1=1atm V1=1.5m³</text><text x=\"60\" y=\"160\" stroke=\"none\">深潜 T2=280K p2=56atm</text></g></svg>",
+   "id": "mock-xhs27-phys-08-q04",
+   "no": "4",
+   "options": [
+    "A. $V_2=0.050\\,\\mathrm{m^3}$，在下潜过程中气体对外放热",
+    "B. $V_2=0.050\\,\\mathrm{m^3}$，在下潜过程中气体从外界吸热",
+    "C. $V_2=0.025\\,\\mathrm{m^3}$，在下潜过程中气体对外放热",
+    "D. $V_2=0.025\\,\\mathrm{m^3}$，在下潜过程中气体从外界吸热"
+   ],
+   "paperId": "mock-xhs27-phys-08",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书27批 f59",
+   "stem": "蛟龙号载人潜水器在深潜时，一汽缸导热性能良好，内封一定质量理想气体。海平面温度 $T_1=300\\,\\mathrm{K}$、大气压强 $p_1=1\\,\\mathrm{atm}$、气体体积 $V_1=1.5\\,\\mathrm{m^3}$；深潜处海水温度 $T_2=280\\,\\mathrm{K}$、压强 $p_2=56\\,\\mathrm{atm}$、气体体积为 $V_2$。不计活塞质量和摩擦，则",
+   "subject": "物理",
+   "tags": [
+    "理想气体",
+    "热力学第一定律"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "活塞受力 $pS-p_0S=ma$；等温压缩后气柱长度为 $\\dfrac{p_0S}{p_0S+ma}L$，移动距离为 $\\dfrac{ma}{p_0S+ma}L$，D 给出的是末长度而非位移。无原答案，自做。",
+   "answer": "A",
+   "checkpointTags": [
+    "封闭气体压强的计算：液柱与活塞",
+    "玻意耳定律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"110\" y=\"70\" width=\"260\" height=\"110\" fill=\"none\"/><rect x=\"320\" y=\"70\" width=\"24\" height=\"110\" fill=\"#bbb\"/><text x=\"120\" y=\"60\" stroke=\"none\">左 气缸</text><text x=\"390\" y=\"60\" stroke=\"none\">右 活塞m S</text><line x1=\"130\" y1=\"200\" x2=\"320\" y2=\"200\"/><text x=\"205\" y=\"225\" stroke=\"none\">L</text><line x1=\"80\" y1=\"245\" x2=\"440\" y2=\"245\"/><circle cx=\"150\" cy=\"232\" r=\"12\" fill=\"white\"/><circle cx=\"380\" cy=\"232\" r=\"12\" fill=\"white\"/><text x=\"300\" y=\"285\" stroke=\"none\">小车向右加速 a</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"110\" y=\"70\" width=\"260\" height=\"110\" fill=\"none\"/><rect x=\"320\" y=\"70\" width=\"24\" height=\"110\" fill=\"#bbb\"/><text x=\"120\" y=\"60\" stroke=\"none\">左 气缸</text><text x=\"390\" y=\"60\" stroke=\"none\">右 活塞m S</text><line x1=\"130\" y1=\"200\" x2=\"320\" y2=\"200\"/><text x=\"205\" y=\"225\" stroke=\"none\">L</text><line x1=\"80\" y1=\"245\" x2=\"440\" y2=\"245\"/><circle cx=\"150\" cy=\"232\" r=\"12\" fill=\"white\"/><circle cx=\"380\" cy=\"232\" r=\"12\" fill=\"white\"/><text x=\"300\" y=\"285\" stroke=\"none\">小车向右加速 a</text></g></svg>",
+   "id": "mock-xhs27-phys-08-q06",
+   "no": "6",
+   "options": [
+    "A. 汽缸内气体的压强为 $p_0+\\dfrac{ma}{S}$",
+    "B. 汽缸内气体的压强为 $p_0-\\dfrac{ma}{S}$",
+    "C. 活塞移动的距离为 $\\dfrac{ma}{p_0S-ma}L$",
+    "D. 活塞移动的距离为 $\\dfrac{p_0S}{p_0S+ma}L$"
+   ],
+   "paperId": "mock-xhs27-phys-08",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书27批 f59-f60",
+   "stem": "一汽缸水平固定在静止的小车上，汽缸开口向右，一质量为 $m$、横截面积为 $S$ 的活塞将一定质量的气体封闭在汽缸左侧内，平衡时活塞与汽缸底相距 $L$。现让小车以一较小的水平恒定加速度 $a$ 向右加速运动，稳定时发现活塞相对于汽缸移动了一定的距离。已知大气压强为 $p_0$，不计汽缸和活塞间的摩擦，且小车运动时大气对活塞的压强仍可视为 $p_0$，整个过程中气体温度保持不变，气体可视为理想气体，则此时",
+   "subject": "物理",
+   "tags": [
+    "活塞",
+    "玻意耳定律",
+    "牛顿第二定律"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$A\\rightarrow B$ 为等压变化；$B\\rightarrow C$ 等容降温压强减小；$C\\rightarrow D$ 等温压缩压强增大。无原答案，自做。",
+   "answer": "C",
+   "checkpointTags": [
+    "V-T 图像与 p-T 图像",
+    "三种等值过程图像辨析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">T</text><text x=\"78\" y=\"45\" stroke=\"none\">V</text><line x1=\"70\" y1=\"250\" x2=\"300\" y2=\"90\"/><line x1=\"300\" y1=\"90\" x2=\"150\" y2=\"90\"/><line x1=\"150\" y1=\"90\" x2=\"150\" y2=\"170\"/><text x=\"155\" y=\"185\" stroke=\"none\">A</text><text x=\"305\" y=\"95\" stroke=\"none\">B</text><text x=\"125\" y=\"85\" stroke=\"none\">C</text><text x=\"125\" y=\"175\" stroke=\"none\">D</text><text x=\"200\" y=\"60\" stroke=\"none\">A到B直线延长过原点</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">T</text><text x=\"78\" y=\"45\" stroke=\"none\">V</text><line x1=\"70\" y1=\"250\" x2=\"300\" y2=\"90\"/><line x1=\"300\" y1=\"90\" x2=\"150\" y2=\"90\"/><line x1=\"150\" y1=\"90\" x2=\"150\" y2=\"170\"/><text x=\"155\" y=\"185\" stroke=\"none\">A</text><text x=\"305\" y=\"95\" stroke=\"none\">B</text><text x=\"125\" y=\"85\" stroke=\"none\">C</text><text x=\"125\" y=\"175\" stroke=\"none\">D</text><text x=\"200\" y=\"60\" stroke=\"none\">A到B直线延长过原点</text></g></svg>",
+   "id": "mock-xhs27-phys-08-q08",
+   "no": "8",
+   "options": [
+    "A. $A\\rightarrow B$ 过程温度升高，压强变大",
+    "B. $B\\rightarrow C$ 过程体积不变，压强变大",
+    "C. $B\\rightarrow C$ 过程体积不变，压强变小",
+    "D. $C\\rightarrow D$ 过程体积变小，压强变小"
+   ],
+   "paperId": "mock-xhs27-phys-08",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书27批 f60",
+   "stem": "一定质量的理想气体在 $V-T$ 图像中从 $A$ 状态开始，经历 $B$、$C$ 状态，最后到 $D$ 状态：$A$ 到 $B$ 的直线延长线过原点，温度和体积均增大；$B$ 到 $C$ 体积不变、温度减小；$C$ 到 $D$ 温度不变、体积减小。下列判断中正确的是",
+   "subject": "物理",
+   "tags": [
+    "气体图像",
+    "等压等容等温"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "等温膨胀吸热且内能不变；绝热膨胀温度降低；$c$ 到 $a$ 内能增大，放热小于外界做功；高温等温膨胀吸热大于低温等温压缩放热。无原答案，自做。",
+   "answer": "A",
+   "checkpointTags": [
+    "循环过程的能量分析",
+    "p-V 图像中功的计算",
+    "热力学第一定律与符号规则"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">V</text><text x=\"78\" y=\"45\" stroke=\"none\">p</text><path d=\"M150 60 C190 130 240 180 320 215\" fill=\"none\"/><path d=\"M320 215 C250 225 190 200 150 60\" fill=\"none\"/><text x=\"155\" y=\"55\" stroke=\"none\">a</text><text x=\"235\" y=\"150\" stroke=\"none\">b</text><text x=\"325\" y=\"220\" stroke=\"none\">c</text><text x=\"205\" y=\"210\" stroke=\"none\">d</text><text x=\"120\" y=\"285\" stroke=\"none\">a-b等温 b-c绝热 c-d等温 d-a绝热</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">V</text><text x=\"78\" y=\"45\" stroke=\"none\">p</text><path d=\"M150 60 C190 130 240 180 320 215\" fill=\"none\"/><path d=\"M320 215 C250 225 190 200 150 60\" fill=\"none\"/><text x=\"155\" y=\"55\" stroke=\"none\">a</text><text x=\"235\" y=\"150\" stroke=\"none\">b</text><text x=\"325\" y=\"220\" stroke=\"none\">c</text><text x=\"205\" y=\"210\" stroke=\"none\">d</text><text x=\"120\" y=\"285\" stroke=\"none\">a-b等温 b-c绝热 c-d等温 d-a绝热</text></g></svg>",
+   "id": "mock-xhs27-phys-08-q09",
+   "no": "9",
+   "options": [
+    "A. $a\\rightarrow b$ 过程，气体吸收热量，内能不变",
+    "B. $b\\rightarrow c$ 过程，气体对外做功，温度不变",
+    "C. $c\\rightarrow d\\rightarrow a$ 过程，气体放出的热量大于外界对气体做的功",
+    "D. $a\\rightarrow b$ 过程，气体从外界吸收的热量小于 $c\\rightarrow d$ 过程放出的热量"
+   ],
+   "paperId": "mock-xhs27-phys-08",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书27批 f61",
+   "stem": "一定质量的理想气体经历 $p-V$ 图像所示的循环过程，$a\\rightarrow b$ 过程是等温膨胀，$b\\rightarrow c$ 过程中气体与外界无热量交换且继续膨胀，$c\\rightarrow d$ 过程是等温压缩，$d\\rightarrow a$ 过程中气体与外界无热量交换且继续压缩。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "循环过程",
+    "绝热过程",
+    "热力学第一定律"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "引力与斥力始终同时存在；$r_0$ 处势能最小；$r>r_0$ 时分子力大小先增大后减小。无原答案，自做。",
+   "answer": "B",
+   "checkpointTags": [
+    "分子力随距离的变化 F-r 图像",
+    "分子势能曲线 Ep-r 图像",
+    "分子间引力与斥力同时存在"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">r</text><text x=\"78\" y=\"45\" stroke=\"none\">F、Ep</text><path d=\"M80 50 C110 150 150 165 220 150 C300 135 400 145 460 148\" fill=\"none\"/><path d=\"M80 70 C100 210 150 235 220 200 C300 165 400 150 460 149\" fill=\"none\"/><text x=\"130\" y=\"130\" stroke=\"none\">F</text><text x=\"300\" y=\"190\" stroke=\"none\">Ep</text><line x1=\"170\" y1=\"150\" x2=\"170\" y2=\"235\" stroke-dasharray=\"5\"/><text x=\"155\" y=\"260\" stroke=\"none\">r₀</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">r</text><text x=\"78\" y=\"45\" stroke=\"none\">F、Ep</text><path d=\"M80 50 C110 150 150 165 220 150 C300 135 400 145 460 148\" fill=\"none\"/><path d=\"M80 70 C100 210 150 235 220 200 C300 165 400 150 460 149\" fill=\"none\"/><text x=\"130\" y=\"130\" stroke=\"none\">F</text><text x=\"300\" y=\"190\" stroke=\"none\">Ep</text><line x1=\"170\" y1=\"150\" x2=\"170\" y2=\"235\" stroke-dasharray=\"5\"/><text x=\"155\" y=\"260\" stroke=\"none\">r₀</text></g></svg>",
+   "id": "mock-xhs27-phys-08-q10",
+   "no": "10",
+   "options": [
+    "A. 当 $r=r_0$，$F=0$，$E_p$ 最大",
+    "B. 当 $r<r_0$，分子间仍然存在引力的作用",
+    "C. 当 $r>r_0$，随着 $r$ 的增大，$F$ 和 $E_p$ 均增大",
+    "D. 当 $r<r_0$，随着 $r$ 的减小，$F$ 和 $E_p$ 均减小"
+   ],
+   "paperId": "mock-xhs27-phys-08",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书27批 f61",
+   "stem": "分子间的分子力 $F$ 与分子势能 $E_p$ 随分子间距离 $r$ 变化的关系示意图中，$r=r_0$ 时 $F=0$ 且 $E_p$ 最小。下列关于分子力 $F$ 和分子势能 $E_p$ 的描述，正确的是",
+   "subject": "物理",
+   "tags": [
+    "分子力",
+    "分子势能"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$a$ 光遏止电压绝对值较小故频率较小；裂变放能伴随质量亏损；黑体辐射峰值向短波即高频方向移动。无原答案，自做。",
+   "answer": "BC",
+   "checkpointTags": [
+    "光电效应图像问题",
+    "α 粒子散射实验",
+    "比结合能与比结合能曲线",
+    "黑体辐射的实验规律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><text x=\"40\" y=\"50\" stroke=\"none\">甲 I-U：a饱和电流最大，Uc2绝对值较小；b的Uc1绝对值较大</text><text x=\"40\" y=\"100\" stroke=\"none\">乙 α粒子散射：α源、金箔、荧光屏</text><text x=\"40\" y=\"150\" stroke=\"none\">丙 比结合能随质量数先增后减，铀235在右侧低处</text><text x=\"40\" y=\"200\" stroke=\"none\">丁 黑体辐射：1100K、1300K、1500K、1700K</text><path d=\"M80 270 C140 190 200 190 300 265\" fill=\"none\"/><path d=\"M80 270 C120 230 180 225 300 265\" fill=\"none\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><text x=\"40\" y=\"50\" stroke=\"none\">甲 I-U：a饱和电流最大，Uc2绝对值较小；b的Uc1绝对值较大</text><text x=\"40\" y=\"100\" stroke=\"none\">乙 α粒子散射：α源、金箔、荧光屏</text><text x=\"40\" y=\"150\" stroke=\"none\">丙 比结合能随质量数先增后减，铀235在右侧低处</text><text x=\"40\" y=\"200\" stroke=\"none\">丁 黑体辐射：1100K、1300K、1500K、1700K</text><path d=\"M80 270 C140 190 200 190 300 265\" fill=\"none\"/><path d=\"M80 270 C120 230 180 225 300 265\" fill=\"none\"/></g></svg>",
+   "id": "mock-xhs27-phys-08-q12",
+   "no": "12",
+   "options": [
+    "A. 甲图为不同频率的光照射同种金属材料，光电效应实验中光电流与电压的关系，$a$ 光的频率大于 $b$ 光的频率",
+    "B. 乙图是 $\\alpha$ 粒子散射实验，卢瑟福据此提出了原子的核式结构模型",
+    "C. 丙图是不同原子核比结合能按照实际测量结果画的图线，${}^{235}_{92}\\mathrm{U}$ 裂变成 A、B 原子核，A、B 原子核的总质量小于 ${}^{235}_{92}\\mathrm{U}$ 原子核的质量",
+    "D. 丁图为黑体辐射的实验规律，由图可知，黑体温度升高时，各种波长的电磁波辐射强度都增加，辐射强度的极大值向频率较低的方向移动"
+   ],
+   "paperId": "mock-xhs27-phys-08",
+   "province": "未标注",
+   "score": 6,
+   "source": "小红书27批 f62",
+   "stem": "四幅图分别为：甲图光电流与电压关系，$a$ 光饱和电流最大、遏止电压绝对值较小，$b$ 光遏止电压绝对值较大；乙图阿尔法粒子散射实验装置；丙图比结合能随质量数变化曲线；丁图不同温度黑体辐射强度随波长变化曲线。下面说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "光电效应图像",
+    "核式结构",
+    "比结合能",
+    "黑体辐射"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$A$ 到 $B$ 温度升高且对外做功，故吸热；$B$ 到 $C$ 等容升温内能增大；$C$ 与 $A$ 的压强体积乘积不等，非等温；$A$ 状态体积和温度均小于 $C$ 状态。无原答案，自做。",
+   "answer": "AD",
+   "checkpointTags": [
+    "气体图像问题与循环过程",
+    "热力学第一定律与符号规则",
+    "温度的微观意义：分子平均动能"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">V</text><text x=\"78\" y=\"45\" stroke=\"none\">p</text><line x1=\"180\" y1=\"190\" x2=\"360\" y2=\"140\"/><line x1=\"360\" y1=\"140\" x2=\"360\" y2=\"70\"/><line x1=\"360\" y1=\"70\" x2=\"180\" y2=\"190\"/><line x1=\"70\" y1=\"250\" x2=\"180\" y2=\"190\" stroke-dasharray=\"5\"/><text x=\"165\" y=\"185\" stroke=\"none\">A p0 V0</text><text x=\"365\" y=\"145\" stroke=\"none\">B 3V0</text><text x=\"365\" y=\"75\" stroke=\"none\">C 3p0 3V0</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">V</text><text x=\"78\" y=\"45\" stroke=\"none\">p</text><line x1=\"180\" y1=\"190\" x2=\"360\" y2=\"140\"/><line x1=\"360\" y1=\"140\" x2=\"360\" y2=\"70\"/><line x1=\"360\" y1=\"70\" x2=\"180\" y2=\"190\"/><line x1=\"70\" y1=\"250\" x2=\"180\" y2=\"190\" stroke-dasharray=\"5\"/><text x=\"165\" y=\"185\" stroke=\"none\">A p0 V0</text><text x=\"365\" y=\"145\" stroke=\"none\">B 3V0</text><text x=\"365\" y=\"75\" stroke=\"none\">C 3p0 3V0</text></g></svg>",
+   "id": "mock-xhs27-phys-08-q14",
+   "no": "14",
+   "options": [
+    "A. 由状态 $A$ 到状态 $B$ 的过程中，气体吸收热量，内能增大",
+    "B. 由状态 $B$ 到状态 $C$ 的过程中，气体吸收热量，内能不变",
+    "C. 由状态 $C$ 到状态 $A$ 的过程中，气体做等温变化",
+    "D. 气体处于状态 $A$ 时与处于状态 $C$ 时相比，气体分子间的平均距离较小，分子平均动能较小"
+   ],
+   "paperId": "mock-xhs27-phys-08",
+   "province": "未标注",
+   "score": 6,
+   "source": "小红书27批 f63",
+   "stem": "某容器内一定量理想气体的状态变化 $A\\rightarrow B\\rightarrow C\\rightarrow A$ 过程的 $p-V$ 图像中，$A$ 状态为 $(V_0,p_0)$，$B$ 状态体积为 $3V_0$ 且压强介于 $p_0$ 与 $3p_0$ 之间，$C$ 状态为 $(3V_0,3p_0)$；$A\\rightarrow B$ 为直线且延长线过原点，$B\\rightarrow C$ 为等容升压，$C\\rightarrow A$ 为直线压缩。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "气体图像",
+    "热力学第一定律",
+    "分子平均动能"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "气体压强恒为 $p_0+\\dfrac{mg}{S}$，等压变化中体积变为三倍时温度变为 $900\\,\\mathrm{K}$；$A$ 到 $B$ 对外做功为压强乘体积增量 $V_0$；到报警时吸热应为 $\\Delta U+2(p_0+\\dfrac{mg}{S})V_0$。无原答案，自做。",
+   "answer": "AC",
+   "checkpointTags": [
+    "盖-吕萨克定律",
+    "封闭气体压强的计算：液柱与活塞",
+    "气体实验定律与热力学第一定律综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"110\" y=\"110\" width=\"150\" height=\"150\" fill=\"none\"/><line x1=\"110\" y1=\"190\" x2=\"260\" y2=\"190\" stroke-width=\"6\"/><text x=\"150\" y=\"100\" stroke=\"none\">报警器</text><text x=\"145\" y=\"235\" stroke=\"none\">活塞m S</text><line x1=\"330\" y1=\"250\" x2=\"500\" y2=\"250\"/><line x1=\"330\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">T</text><text x=\"78\" y=\"45\" stroke=\"none\">V</text><text x=\"350\" y=\"120\" stroke=\"none\">B 2V0 600K</text><text x=\"350\" y=\"180\" stroke=\"none\">A V0 300K</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"110\" y=\"110\" width=\"150\" height=\"150\" fill=\"none\"/><line x1=\"110\" y1=\"190\" x2=\"260\" y2=\"190\" stroke-width=\"6\"/><text x=\"150\" y=\"100\" stroke=\"none\">报警器</text><text x=\"145\" y=\"235\" stroke=\"none\">活塞m S</text><line x1=\"330\" y1=\"250\" x2=\"500\" y2=\"250\"/><line x1=\"330\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">T</text><text x=\"78\" y=\"45\" stroke=\"none\">V</text><text x=\"350\" y=\"120\" stroke=\"none\">B 2V0 600K</text><text x=\"350\" y=\"180\" stroke=\"none\">A V0 300K</text></g></svg>",
+   "id": "mock-xhs27-phys-08-q15",
+   "no": "15",
+   "options": [
+    "A. 报警温度为 $900\\,\\mathrm{K}$",
+    "B. 封闭气体的压强为 $p_0-\\dfrac{mg}{S}$",
+    "C. 从状态 $A$ 变化到状态 $B$，气体对外做的功为 $(p_0+\\dfrac{mg}{S})V_0$",
+    "D. 从初始状态到开始报警，气体吸收的热量为 $\\Delta U-2(p_0+\\dfrac{mg}{S})V_0$"
+   ],
+   "paperId": "mock-xhs27-phys-08",
+   "province": "未标注",
+   "score": 6,
+   "source": "小红书27批 f63",
+   "stem": "某恒压高温报警器中，导热性能良好的圆柱形汽缸开口向上，用质量为 $m$、横截面积为 $S$ 的活塞封闭一定质量的理想气体，封闭气体在初始状态时的体积为 $V_0$、温度为 $300\\,\\mathrm{K}$，随着环境温度缓慢升高，当活塞上表面接触报警器的下端时开始报警，报警前气体由初始状态 $A$ 变化到某一状态 $B$ 的 $V-T$ 图像中 $B$ 状态为 $2V_0$、$600\\,\\mathrm{K}$。已知缸外大气压强为 $p_0$，开始报警时封闭气体的体积为 $3V_0$，气体由初始状态到开始报警的过程中内能的增加量为 $\\Delta U$，重力加速度大小为 $g$，忽略活塞与缸壁间的摩擦。则",
+   "subject": "物理",
+   "tags": [
+    "等压变化",
+    "热力学第一定律",
+    "活塞"
+   ],
+   "type": "多选题",
+   "year": 2026
+  }
+ ]
+}

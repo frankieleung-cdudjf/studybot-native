@@ -1,0 +1,486 @@
+{
+ "answerNote": "原卷无答案（f07-f11共5图），全部题目由转录者独立求解生成参考答案；第19题所在页缺失，未收录，收录18题合计133分。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs27-math-04",
+  "province": "未注明",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$\\left|\\sqrt7+3\\mathrm{i}\\right|=4$，故 $z=\\dfrac{4}{1+\\mathrm{i}}=2-2\\mathrm{i}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数的模",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-xhs27-math-04-q01",
+   "no": "1",
+   "options": [
+    "A. $2-\\mathrm{i}$",
+    "B. $2+\\mathrm{i}$",
+    "C. $2-2\\mathrm{i}$",
+    "D. $8+8\\mathrm{i}$"
+   ],
+   "paperId": "mock-xhs27-math-04",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书27批 f07",
+   "stem": "复数 $z$ 满足 $z(1+\\mathrm{i})=\\left|\\sqrt7+3\\mathrm{i}\\right|$，则复数 $z=$（　）",
+   "subject": "数学",
+   "tags": [
+    "复数模",
+    "复数除法"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\vec a\\cdot\\vec b=2m^2-72=0$，得 $m=\\pm6$。",
+   "answer": "D",
+   "checkpointTags": [
+    "数量积的坐标表示（模、夹角、垂直）",
+    "数量积判定垂直与求投影"
+   ],
+   "id": "mock-xhs27-math-04-q02",
+   "no": "2",
+   "options": [
+    "A. $-6$",
+    "B. $0$",
+    "C. $6$",
+    "D. $\\pm6$"
+   ],
+   "paperId": "mock-xhs27-math-04",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书27批 f07",
+   "stem": "设 $\\vec a=(m,12)$，$\\vec b=(2m,-6)$，若 $\\vec a\\perp\\vec b$，则 $m=$（　）",
+   "subject": "数学",
+   "tags": [
+    "向量垂直",
+    "坐标数量积"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "设母线长为 $l$，$\\dfrac12\\cdot\\dfrac{2\\pi}{3}l^2=3\\pi$ 得 $l=3$；弧长 $2\\pi$ 等于底面周长，得底面半径 $1$，高 $2\\sqrt2$，轴截面面积为 $\\dfrac12\\times2\\times2\\sqrt2=2\\sqrt2$。",
+   "answer": "C",
+   "checkpointTags": [
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "柱、锥、台的表面积与体积"
+   ],
+   "id": "mock-xhs27-math-04-q03",
+   "no": "3",
+   "options": [
+    "A. $\\dfrac{9}{2}$",
+    "B. $4\\sqrt2$",
+    "C. $2\\sqrt2$",
+    "D. $2$"
+   ],
+   "paperId": "mock-xhs27-math-04",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书27批 f07",
+   "stem": "某圆锥的侧面展开图是面积为 $3\\pi$，圆心角为 $\\dfrac{2\\pi}{3}$ 的扇形，则该圆锥的轴截面的面积为（　）",
+   "subject": "数学",
+   "tags": [
+    "圆锥",
+    "侧面展开图",
+    "轴截面"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "半小时航行 $10$ 海里，出发点处两方向夹角为 $60^\\circ$，由余弦定理得所求距离平方为 $16^2+10^2-2\\times16\\times10\\cos60^\\circ=196$，距离为 $14$ 海里。",
+   "answer": "A",
+   "checkpointTags": [
+    "测量问题（距离、高度、角度建模）",
+    "余弦定理及其推论"
+   ],
+   "id": "mock-xhs27-math-04-q04",
+   "no": "4",
+   "options": [
+    "A. $14$ 海里",
+    "B. $16$ 海里",
+    "C. $18$ 海里",
+    "D. $12$ 海里"
+   ],
+   "paperId": "mock-xhs27-math-04",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书27批 f07",
+   "stem": "一艘轮船北偏西 $65^\\circ$ 方向上有一灯塔，此时二者之间的距离为 $16$ 海里，该轮船以 $20$ 海里每小时的速度沿南偏西 $55^\\circ$ 的方向直线航行，行驶半小时后，轮船与灯塔之间的距离为（　）",
+   "subject": "数学",
+   "tags": [
+    "方位角",
+    "余弦定理",
+    "测量"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由 $\\angle A^\\prime O^\\prime B^\\prime=45^\\circ$ 及 $A^\\prime B^\\prime=1$ 得 $O^\\prime B^\\prime=1$，$O^\\prime A^\\prime=\\sqrt2$；还原得 $B(1,0)$，$A(0,2\\sqrt2)$，$C(4,0)$，$D(3,2\\sqrt2)$，故 $AB=3$，$BC=3$，周长为 $12$。",
+   "answer": "A",
+   "checkpointTags": [
+    "斜二测画法",
+    "直观图与原图面积的关系"
+   ],
+   "figure": "<svg viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M30 170 L330 170 M55 190 L210 35\"/><path d=\"M110 170 L110 110 L240 110 L240 170\"/><text x=\"82\" y=\"188\" font-size=\"15\" fill=\"black\" stroke=\"none\">O′</text><text x=\"102\" y=\"188\" font-size=\"15\" fill=\"black\" stroke=\"none\">B′</text><text x=\"232\" y=\"188\" font-size=\"15\" fill=\"black\" stroke=\"none\">C′</text><text x=\"92\" y=\"108\" font-size=\"15\" fill=\"black\" stroke=\"none\">A′</text><text x=\"244\" y=\"108\" font-size=\"15\" fill=\"black\" stroke=\"none\">D′</text><text x=\"318\" y=\"188\" font-size=\"15\" fill=\"black\" stroke=\"none\">x′</text><text x=\"214\" y=\"32\" font-size=\"15\" fill=\"black\" stroke=\"none\">y′</text></g></svg>",
+   "figureSvg": "<svg viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M30 170 L330 170 M55 190 L210 35\"/><path d=\"M110 170 L110 110 L240 110 L240 170\"/><text x=\"82\" y=\"188\" font-size=\"15\" fill=\"black\" stroke=\"none\">O′</text><text x=\"102\" y=\"188\" font-size=\"15\" fill=\"black\" stroke=\"none\">B′</text><text x=\"232\" y=\"188\" font-size=\"15\" fill=\"black\" stroke=\"none\">C′</text><text x=\"92\" y=\"108\" font-size=\"15\" fill=\"black\" stroke=\"none\">A′</text><text x=\"244\" y=\"108\" font-size=\"15\" fill=\"black\" stroke=\"none\">D′</text><text x=\"318\" y=\"188\" font-size=\"15\" fill=\"black\" stroke=\"none\">x′</text><text x=\"214\" y=\"32\" font-size=\"15\" fill=\"black\" stroke=\"none\">y′</text></g></svg>",
+   "id": "mock-xhs27-math-04-q05",
+   "no": "5",
+   "options": [
+    "A. $12$",
+    "B. $2\\sqrt5+6$",
+    "C. $2\\sqrt{35}+6$",
+    "D. $2\\sqrt{33}+6$"
+   ],
+   "paperId": "mock-xhs27-math-04",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书27批 f07",
+   "stem": "如图，矩形 $A^\\prime B^\\prime C^\\prime D^\\prime$ 是水平放置的平面四边形 $ABCD$ 用斜二测画法画出的直观图，其中 $A^\\prime$ 在 $y^\\prime$ 轴上，$B^\\prime,C^\\prime$ 在 $x^\\prime$ 轴上，$A^\\prime B^\\prime=1$，$B^\\prime C^\\prime=3$，则原四边形 $ABCD$ 的周长为（　）",
+   "subject": "数学",
+   "tags": [
+    "斜二测画法",
+    "直观图还原"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "单个表面积为 $2\\times6+(3+4+5)\\times1=24$。拼成三棱柱可沿三角形面拼合得 $36$，沿 $3\\times1$ 或 $4\\times1$ 矩形面拼合分别得 $42$、$40$；沿 $5\\times1$ 面拼合得到的是四棱柱，表面积 $38$ 不可能。",
+   "answer": "B",
+   "checkpointTags": [
+    "多面体（棱柱、棱锥、棱台）",
+    "柱、锥、台的表面积与体积"
+   ],
+   "figure": "<svg viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M60 160 L260 160 L260 80 L160 30 L60 80 Z M60 80 L260 80\"/><path d=\"M60 160 L160 110 L260 160 M160 110 L160 30\" stroke-dasharray=\"5 4\"/><text x=\"30\" y=\"125\" font-size=\"15\" fill=\"black\" stroke=\"none\">1</text><text x=\"105\" y=\"135\" font-size=\"15\" fill=\"black\" stroke=\"none\">4</text><text x=\"190\" y=\"135\" font-size=\"15\" fill=\"black\" stroke=\"none\">3</text><text x=\"150\" y=\"178\" font-size=\"15\" fill=\"black\" stroke=\"none\">5</text></g></svg>",
+   "figureSvg": "<svg viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M60 160 L260 160 L260 80 L160 30 L60 80 Z M60 80 L260 80\"/><path d=\"M60 160 L160 110 L260 160 M160 110 L160 30\" stroke-dasharray=\"5 4\"/><text x=\"30\" y=\"125\" font-size=\"15\" fill=\"black\" stroke=\"none\">1</text><text x=\"105\" y=\"135\" font-size=\"15\" fill=\"black\" stroke=\"none\">4</text><text x=\"190\" y=\"135\" font-size=\"15\" fill=\"black\" stroke=\"none\">3</text><text x=\"150\" y=\"178\" font-size=\"15\" fill=\"black\" stroke=\"none\">5</text></g></svg>",
+   "id": "mock-xhs27-math-04-q07",
+   "no": "7",
+   "options": [
+    "A. $36$",
+    "B. $38$",
+    "C. $40$",
+    "D. $42$"
+   ],
+   "paperId": "mock-xhs27-math-04",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书27批 f08",
+   "stem": "如图，有两个相同的直三棱柱，高为 $1$，底面三角形的三边长分别为 $3,4,5$，用这两个三棱柱拼成一个三棱柱，在所有可能组成的三棱柱中，表面积不可能为（　）",
+   "subject": "数学",
+   "tags": [
+    "三棱柱拼合",
+    "表面积"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\cos B=\\cos2A$ 且 $A,B$ 为三角形内角，得 $B=2A$，$0<A<\\dfrac{\\pi}{3}$。由正弦定理，所求式为 $\\dfrac{\\sin2A-\\sin A}{\\sin3A}=\\dfrac{1}{2\\cos A+1}\\in\\left(\\dfrac13,\\dfrac12\\right)$。",
+   "answer": "B",
+   "checkpointTags": [
+    "正弦定理",
+    "边角互化与齐次式处理",
+    "解三角形中的范围与最值问题"
+   ],
+   "id": "mock-xhs27-math-04-q08",
+   "no": "8",
+   "options": [
+    "A. $\\left(-1,\\dfrac12\\right)$",
+    "B. $\\left(\\dfrac13,\\dfrac12\\right)$",
+    "C. $\\left(\\dfrac12,\\dfrac23\\right)$",
+    "D. $\\left(\\dfrac13,\\dfrac23\\right)$"
+   ],
+   "paperId": "mock-xhs27-math-04",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书27批 f08",
+   "stem": "$\\triangle ABC$ 中，$\\sin\\left(\\dfrac{\\pi}{2}-B\\right)=\\cos2A$，则 $\\dfrac{AC-BC}{AB}$ 的取值范围是（　）",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "边角互化",
+    "取值范围"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\omega$ 对应辐角 $\\dfrac{2\\pi}{3}$，模为 $1$，$\\omega^2=-\\dfrac12-\\dfrac{\\sqrt3}{2}\\mathrm{i}=\\overline{\\omega}$，故 $\\omega^2+\\omega=-1$，$\\omega^3=1$，$\\omega^{2025}=1$，而 $\\omega^2+\\overline{\\omega}=2\\omega^2\\ne0$。",
+   "answer": "ABC",
+   "checkpointTags": [
+    "复数的模",
+    "共轭复数及其性质",
+    "复数运算的综合问题"
+   ],
+   "id": "mock-xhs27-math-04-q09",
+   "no": "9",
+   "options": [
+    "A. $|\\omega|=1$",
+    "B. $\\omega^2+\\omega=-1$",
+    "C. $\\omega^{2025}=1$",
+    "D. $\\omega^2+\\overline{\\omega}=0$"
+   ],
+   "paperId": "mock-xhs27-math-04",
+   "province": "未注明",
+   "score": 6,
+   "source": "小红书27批 f08",
+   "stem": "记 $\\omega=-\\dfrac12+\\dfrac{\\sqrt3}{2}\\mathrm{i}$，则下列结论正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "复数模",
+    "共轭复数",
+    "复数幂"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "余弦定理得 $BC=\\sqrt7$；外接圆半径为 $\\dfrac{BC}{2\\sin A}=\\dfrac{\\sqrt{21}}{3}$；中线长由 $2AD^2=AB^2+AC^2-\\dfrac{BC^2}{2}$ 得 $AD=\\dfrac{\\sqrt{19}}{2}$，C 错；角平分线长为 $\\dfrac{2\\cdot2\\cdot3\\cos\\dfrac{\\pi}{6}}{2+3}=\\dfrac{6\\sqrt3}{5}$。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "解三角形的综合计算（多小问递进）",
+    "三角形面积公式体系"
+   ],
+   "id": "mock-xhs27-math-04-q10",
+   "no": "10",
+   "options": [
+    "A. $BC=\\sqrt7$",
+    "B. $\\triangle ABC$ 的外接圆半径为 $\\dfrac{\\sqrt{21}}{3}$",
+    "C. 当 $D$ 为 $BC$ 中点时，$AD=\\dfrac{\\sqrt7}{2}$",
+    "D. 当 $AD$ 为角 $A$ 的角平分线时，$AD=\\dfrac{6\\sqrt3}{5}$"
+   ],
+   "paperId": "mock-xhs27-math-04",
+   "province": "未注明",
+   "score": 6,
+   "source": "小红书27批 f08",
+   "stem": "在 $\\triangle ABC$ 中，$AB=2$，$AC=3$，$A=\\dfrac{\\pi}{3}$，$D$ 为边 $BC$ 上一动点，则（　）",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "外接圆",
+    "中线",
+    "角平分线"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "建系 $A(0,0,0),B(2,0,0),C(2,2,0),D_1(0,2,2),E(2,2,1)$。截面为四边形 $A$、$BC$ 中点、$E$、$D_1$，坐标计算面积为 $\\dfrac92$。平面 $AD_1C$ 方程为 $-x+y-z=0$，$E$ 处值为 $-1$，$F$ 处恒为 $-2$，故 $EF$ 不平行该平面，B 错。$A_1B$ 平行平面 $ACD_1$，故以 $ACD_1$ 为底时 $F$ 到该平面距离不变，C 对。设 $F(2t,0,2-2t)$，$FA+FC$ 在 $t=\\dfrac{\\sqrt2}{2}$ 时最小，最小值 $2\\sqrt{2+\\sqrt2}$，D 对。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "截面问题（作截面与截面计算）",
+    "平行关系的证明综合（线线、线面、面面转化）",
+    "立体几何中的动态与最值问题"
+   ],
+   "figure": "<svg viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M70 170 L70 60 L180 60 L180 170 Z M110 130 L110 30 L220 30 L220 130 M70 60 L110 30 M180 60 L220 30 M180 170 L220 130 M70 170 L110 130\" stroke-dasharray=\"0\"/><path d=\"M110 130 L220 130\" stroke-dasharray=\"5 4\"/><text x=\"58\" y=\"185\" font-size=\"15\" fill=\"black\" stroke=\"none\">A</text><text x=\"182\" y=\"185\" font-size=\"15\" fill=\"black\" stroke=\"none\">B</text><text x=\"224\" y=\"145\" font-size=\"15\" fill=\"black\" stroke=\"none\">C</text><text x=\"96\" y=\"145\" font-size=\"15\" fill=\"black\" stroke=\"none\">D</text><text x=\"52\" y=\"62\" font-size=\"15\" fill=\"black\" stroke=\"none\">A₁</text><text x=\"184\" y=\"58\" font-size=\"15\" fill=\"black\" stroke=\"none\">B₁</text><text x=\"224\" y=\"28\" font-size=\"15\" fill=\"black\" stroke=\"none\">C₁</text><text x=\"96\" y=\"26\" font-size=\"15\" fill=\"black\" stroke=\"none\">D₁</text></g></svg>",
+   "figureSvg": "<svg viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M70 170 L70 60 L180 60 L180 170 Z M110 130 L110 30 L220 30 L220 130 M70 60 L110 30 M180 60 L220 30 M180 170 L220 130 M70 170 L110 130\" stroke-dasharray=\"0\"/><path d=\"M110 130 L220 130\" stroke-dasharray=\"5 4\"/><text x=\"58\" y=\"185\" font-size=\"15\" fill=\"black\" stroke=\"none\">A</text><text x=\"182\" y=\"185\" font-size=\"15\" fill=\"black\" stroke=\"none\">B</text><text x=\"224\" y=\"145\" font-size=\"15\" fill=\"black\" stroke=\"none\">C</text><text x=\"96\" y=\"145\" font-size=\"15\" fill=\"black\" stroke=\"none\">D</text><text x=\"52\" y=\"62\" font-size=\"15\" fill=\"black\" stroke=\"none\">A₁</text><text x=\"184\" y=\"58\" font-size=\"15\" fill=\"black\" stroke=\"none\">B₁</text><text x=\"224\" y=\"28\" font-size=\"15\" fill=\"black\" stroke=\"none\">C₁</text><text x=\"96\" y=\"26\" font-size=\"15\" fill=\"black\" stroke=\"none\">D₁</text></g></svg>",
+   "id": "mock-xhs27-math-04-q11",
+   "no": "11",
+   "options": [
+    "A. 过 $A,D_1,E$ 三点的平面截正方体所得截面的面积为 $\\dfrac92$",
+    "B. 存在点 $F$，使得直线 $EF$ 平行于平面 $AD_1C$",
+    "C. 当 $F$ 在线段 $A_1B$ 上运动时，三棱锥 $C-AFD_1$ 的体积不变",
+    "D. $FA+FC$ 的最小值为 $2\\sqrt{2+\\sqrt2}$"
+   ],
+   "paperId": "mock-xhs27-math-04",
+   "province": "未注明",
+   "score": 6,
+   "source": "小红书27批 f09",
+   "stem": "如图，在棱长为 $2$ 的正方体 $ABCD-A_1B_1C_1D_1$ 中，$E$ 为线段 $CC_1$ 的中点，$F$ 为线段 $A_1B$ 上的动点（含端点），则下列结论正确的有（　）",
+   "subject": "数学",
+   "tags": [
+    "正方体截面",
+    "线面平行",
+    "体积不变",
+    "距离最值"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "投影向量为 $\\dfrac{\\vec a\\cdot\\vec b}{|\\vec a|^2}\\vec a=(-1)(-1,0)=(1,0)$。",
+   "answer": "$(1,0)$",
+   "checkpointTags": [
+    "数量积判定垂直与求投影",
+    "数量积的坐标表示（模、夹角、垂直）"
+   ],
+   "id": "mock-xhs27-math-04-q12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs27-math-04",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书27批 f09",
+   "stem": "已知向量 $\\vec a=(-1,0)$，向量 $\\vec b=(1,2)$，则 $\\vec b$ 在 $\\vec a$ 上的投影向量是________（注：本题答案用坐标表示）。",
+   "subject": "数学",
+   "tags": [
+    "投影向量"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "原数据和为 $64$，修正后和为 $64-7+10+14=81$，平均数 $9$。原平方和为 $8\\times(16+64)=640$，修正后平方和为 $640-49+100+196=887$，方差为 $\\dfrac{887}{9}-81=\\dfrac{158}{9}$。",
+   "answer": "平均数 $9$；方差 $\\dfrac{158}{9}$",
+   "checkpointTags": [
+    "众数、中位数、平均数",
+    "极差、方差与标准差"
+   ],
+   "id": "mock-xhs27-math-04-q13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs27-math-04",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书27批 f09",
+   "stem": "在某次活动中，登记的 $8$ 个数据 $x_1,x_2,x_3,\\cdots,x_8$ 的平均数为 $8$，方差为 $16$，其中 $x_1=7$。后来发现 $x_1$ 应该为 $10$，并且漏登记了一个数据 $14$，则修正后的 $9$ 个数据的平均数为________，方差为________。",
+   "subject": "数学",
+   "tags": [
+    "平均数修正",
+    "方差修正"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "$AC=5$，外心 $O$ 为 $AC$ 中点，$OA=\\dfrac52$。设球心在 $PO$ 上距底面 $h$，半径 $R$ 满足 $R^2=\\dfrac{25}{4}+h^2=(5-h)^2$，得 $R=\\dfrac{25}{8}$，表面积 $4\\pi R^2=\\dfrac{625\\pi}{16}$。",
+   "answer": "$\\dfrac{625\\pi}{16}$",
+   "checkpointTags": [
+    "外接球与内切球问题",
+    "球的表面积与体积"
+   ],
+   "id": "mock-xhs27-math-04-q14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs27-math-04",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书27批 f09",
+   "stem": "在三棱锥 $P-ABC$ 中，$AB\\perp BC$，点 $P$ 在底面的投影 $O$ 为 $\\triangle ABC$ 的外心，若 $AB=4$，$BC=3$，$PO=5$，则三棱锥 $P-ABC$ 的外接球的表面积为________。",
+   "subject": "数学",
+   "tags": [
+    "外接球",
+    "直角三角形外心"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）左边化为 $2\\sin B\\cos C$，由 $\\sin B\\ne0$ 得 $\\cos C=\\dfrac12$，故 $C=\\dfrac{\\pi}{3}$。（2）面积 $\\dfrac12ab\\sin C=2\\sqrt3$ 得 $ab=8$；余弦定理 $12=a^2+b^2-ab$ 得 $a^2+b^2=20$，$(a+b)^2=36$，$a+b=6$，周长 $6+2\\sqrt3$。",
+   "answer": "（1）$C=\\dfrac{\\pi}{3}$；（2）周长为 $6+2\\sqrt3$。",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "三角形面积公式体系",
+    "解三角形的综合计算（多小问递进）"
+   ],
+   "id": "mock-xhs27-math-04-q15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs27-math-04",
+   "province": "未注明",
+   "score": 13,
+   "source": "小红书27批 f09",
+   "stem": "$\\triangle ABC$ 内角 $A,B,C$ 的对边分别为 $a,b,c$，已知 $\\sin(B-C)+\\sin(B+C)=\\sin B$。（1）求角 $C$；（2）若 $c=2\\sqrt3$，$\\triangle ABC$ 的面积为 $2\\sqrt3$，求 $\\triangle ABC$ 的周长。",
+   "subject": "数学",
+   "tags": [
+    "三角恒等变换",
+    "余弦定理",
+    "面积"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$(x+0.015+0.020+0.030+0.025)\\times10=1$ 得 $x=0.010$。累计频率至 $80$ 分为 $0.45$，至 $90$ 分为 $0.75$，第 $70$ 百分位数为 $80+\\dfrac{0.70-0.45}{0.030}\\approx88.33$。（2）低于 $80$ 分三组频率为 $0.10,0.15,0.20$，抽取 $[60,70)$ 人数为 $30\\times\\dfrac{0.15}{0.45}=10$。（3）平均分估计为 $55\\times0.10+65\\times0.15+75\\times0.20+85\\times0.30+95\\times0.25=79.5$，认可系数 $0.795<0.85$，需整改。",
+   "answer": "（1）$x=0.010$，第 $70$ 百分位数约为 $88.33$；（2）$10$ 人；（3）需要进一步整改。",
+   "checkpointTags": [
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "用样本的百分位数估计总体",
+    "分层抽样的样本量分配与总体估计"
+   ],
+   "figure": "<svg viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M50 180 L330 180 M50 180 L50 25\"/><path d=\"M70 180 L70 120 L110 120 L110 180 M110 180 L110 95 L150 95 L150 180 M150 180 L150 75 L190 75 L190 180 M190 180 L190 45 L230 45 L230 180 M230 180 L230 60 L270 60 L270 180\"/><text x=\"62\" y=\"200\" font-size=\"15\" fill=\"black\" stroke=\"none\">50</text><text x=\"102\" y=\"200\" font-size=\"15\" fill=\"black\" stroke=\"none\">60</text><text x=\"142\" y=\"200\" font-size=\"15\" fill=\"black\" stroke=\"none\">70</text><text x=\"182\" y=\"200\" font-size=\"15\" fill=\"black\" stroke=\"none\">80</text><text x=\"222\" y=\"200\" font-size=\"15\" fill=\"black\" stroke=\"none\">90</text><text x=\"258\" y=\"200\" font-size=\"15\" fill=\"black\" stroke=\"none\">100</text><text x=\"58\" y=\"18\" font-size=\"15\" fill=\"black\" stroke=\"none\">频率与组距之比</text></g></svg>",
+   "figureSvg": "<svg viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M50 180 L330 180 M50 180 L50 25\"/><path d=\"M70 180 L70 120 L110 120 L110 180 M110 180 L110 95 L150 95 L150 180 M150 180 L150 75 L190 75 L190 180 M190 180 L190 45 L230 45 L230 180 M230 180 L230 60 L270 60 L270 180\"/><text x=\"62\" y=\"200\" font-size=\"15\" fill=\"black\" stroke=\"none\">50</text><text x=\"102\" y=\"200\" font-size=\"15\" fill=\"black\" stroke=\"none\">60</text><text x=\"142\" y=\"200\" font-size=\"15\" fill=\"black\" stroke=\"none\">70</text><text x=\"182\" y=\"200\" font-size=\"15\" fill=\"black\" stroke=\"none\">80</text><text x=\"222\" y=\"200\" font-size=\"15\" fill=\"black\" stroke=\"none\">90</text><text x=\"258\" y=\"200\" font-size=\"15\" fill=\"black\" stroke=\"none\">100</text><text x=\"58\" y=\"18\" font-size=\"15\" fill=\"black\" stroke=\"none\">频率与组距之比</text></g></svg>",
+   "id": "mock-xhs27-math-04-q16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs27-math-04",
+   "province": "未注明",
+   "score": 15,
+   "source": "小红书27批 f10",
+   "stem": "树人中学为了学生的身心健康，加强食堂用餐质量（简称“美食”）的过程管理，后勤部门需了解学生对“美食”工作的认可程度，若学生认可系数（认可系数等于认可程度平均分除以 $100$）不低于 $0.85$、“美食”工作按原方案继续实施，否则需进一步整改。为此随机调查了该校 $600$ 名学生，根据评分分成 $[50,60),[60,70),[70,80),[80,90),[90,100]$ 五组，得到频率分布直方图：五组频率与组距之比依次为 $x,0.015,0.020,0.030,0.025$。（1）求 $x$ 的值和第 $70$ 百分位数（结果保留两位小数）；（2）从评分低于 $80$ 分的学生中，按照评分分组分为 $3$ 层，通过分层随机抽样抽取 $30$ 人进行座谈，求应选取评分在 $[60,70)$ 的学生人数；（3）结合认可系数，判断“美食”工作是否需要进一步整改，并说明理由。",
+   "subject": "数学",
+   "tags": [
+    "频率分布直方图",
+    "百分位数",
+    "分层抽样",
+    "平均数估计"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）以 $\\overrightarrow{AB},\\overrightarrow{AC}$ 为基底，$\\overrightarrow{AD}=\\dfrac13\\overrightarrow{AB}+\\dfrac23\\overrightarrow{AC}$，$\\overrightarrow{AF}=\\lambda\\overrightarrow{AD}$；又 $F$ 在 $BE$ 上，比较系数得 $\\lambda=\\dfrac35$。（2）由条件得 $\\overrightarrow{MB}\\cdot(\\overrightarrow{MA}-\\overrightarrow{MC})=\\overrightarrow{MB}\\cdot\\overrightarrow{CA}=0$。建系 $B(0,0),A(2,0),C(0,\\sqrt5)$，得 $F\\left(\\dfrac45,\\dfrac{2\\sqrt5}{5}\\right)$，$M\\left(\\dfrac{10}{11},\\dfrac{4\\sqrt5}{11}\\right)$，故 $\\overrightarrow{FM}\\cdot\\overrightarrow{CA}=\\dfrac25$。",
+   "answer": "（1）$\\lambda=\\dfrac35$；（2）$\\dfrac25$。",
+   "checkpointTags": [
+    "平面向量基本定理与基底",
+    "向量的数量积的概念与几何意义",
+    "数量积的坐标表示（模、夹角、垂直）"
+   ],
+   "id": "mock-xhs27-math-04-q17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs27-math-04",
+   "province": "未注明",
+   "score": 15,
+   "source": "小红书27批 f10",
+   "stem": "在 $\\triangle ABC$ 中，$\\overrightarrow{BD}=2\\overrightarrow{DC}$，$E$ 为 $AC$ 中点，$BE$ 与 $AD$ 交于点 $F$。（1）设 $\\overrightarrow{AF}=\\lambda\\overrightarrow{AD}$，求实数 $\\lambda$ 的值；（2）若 $\\angle ABC=90^\\circ$，$AB=2$，$AC=3$，设 $M$ 是 $AD$ 上一点，且 $\\overrightarrow{MB}\\cdot\\overrightarrow{MA}=\\overrightarrow{MC}\\cdot\\overrightarrow{MB}$，求 $\\overrightarrow{FM}\\cdot\\overrightarrow{CA}$ 的值。",
+   "subject": "数学",
+   "tags": [
+    "平面向量基本定理",
+    "数量积",
+    "坐标法"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "翻折后 $BC_1=2$，$DC_1=4$。（1）$AB^2=BC_1^2+AC_1^2$ 且 $DC_1^2=AD^2+AC_1^2$ 中结合 $AD\\perp AB$、$AD\\perp AC_1$，得 $AD\\perp$ 平面 $ABC_1$；$AD$ 在平面 $AC_1D$ 内，故两平面垂直。（2）建系 $A(0,0,0),B(4,0,0),D(0,2,0)$，由 $AC_1=2\\sqrt3,BC_1=2,DC_1=4$ 解得 $C_1(3,0,\\sqrt3)$，到平面 $ABD$ 的距离为 $\\sqrt3$。（3）平面 $ABD$ 的法向量可取 $(0,0,1)$，平面 $C_1BD$ 的法向量可取 $(\\sqrt3,2\\sqrt3,1)$，且 $A$ 与 $C_1$ 在 $BD$ 同侧，二面角为锐角，余弦值为 $\\dfrac14$。",
+   "answer": "（1）证明见解析；（2）$d=\\sqrt3$；（3）余弦值为 $\\dfrac14$。",
+   "checkpointTags": [
+    "折叠问题",
+    "平面与平面垂直的判定与性质",
+    "点到平面的距离",
+    "二面角的概念与作法初步"
+   ],
+   "figure": "<svg viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M40 160 L160 160 L160 60 L40 60 Z M40 60 L160 160\"/><path d=\"M200 150 L330 150 L300 60 L185 95 Z M200 150 L300 60\"/><path d=\"M185 95 L330 150\" stroke-dasharray=\"5 4\"/><text x=\"28\" y=\"175\" font-size=\"15\" fill=\"black\" stroke=\"none\">A</text><text x=\"164\" y=\"175\" font-size=\"15\" fill=\"black\" stroke=\"none\">B</text><text x=\"164\" y=\"58\" font-size=\"15\" fill=\"black\" stroke=\"none\">C</text><text x=\"28\" y=\"58\" font-size=\"15\" fill=\"black\" stroke=\"none\">D</text><text x=\"188\" y=\"168\" font-size=\"15\" fill=\"black\" stroke=\"none\">A</text><text x=\"334\" y=\"168\" font-size=\"15\" fill=\"black\" stroke=\"none\">B</text><text x=\"304\" y=\"52\" font-size=\"15\" fill=\"black\" stroke=\"none\">C₁</text><text x=\"168\" y=\"98\" font-size=\"15\" fill=\"black\" stroke=\"none\">D</text></g></svg>",
+   "figureSvg": "<svg viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M40 160 L160 160 L160 60 L40 60 Z M40 60 L160 160\"/><path d=\"M200 150 L330 150 L300 60 L185 95 Z M200 150 L300 60\"/><path d=\"M185 95 L330 150\" stroke-dasharray=\"5 4\"/><text x=\"28\" y=\"175\" font-size=\"15\" fill=\"black\" stroke=\"none\">A</text><text x=\"164\" y=\"175\" font-size=\"15\" fill=\"black\" stroke=\"none\">B</text><text x=\"164\" y=\"58\" font-size=\"15\" fill=\"black\" stroke=\"none\">C</text><text x=\"28\" y=\"58\" font-size=\"15\" fill=\"black\" stroke=\"none\">D</text><text x=\"188\" y=\"168\" font-size=\"15\" fill=\"black\" stroke=\"none\">A</text><text x=\"334\" y=\"168\" font-size=\"15\" fill=\"black\" stroke=\"none\">B</text><text x=\"304\" y=\"52\" font-size=\"15\" fill=\"black\" stroke=\"none\">C₁</text><text x=\"168\" y=\"98\" font-size=\"15\" fill=\"black\" stroke=\"none\">D</text></g></svg>",
+   "id": "mock-xhs27-math-04-q18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs27-math-04",
+   "province": "未注明",
+   "score": 17,
+   "source": "小红书27批 f11",
+   "stem": "如图 $1$，在矩形 $ABCD$ 中，$AB=4$，$AD=2$，将 $\\triangle BCD$ 沿 $BD$ 翻折至 $\\triangle BC_1D$，且 $AC_1=2\\sqrt3$，如图 $2$ 所示。在图 $2$ 中：（1）求证：平面 $ABC_1\\perp$ 平面 $AC_1D$；（2）求点 $C_1$ 到平面 $ABD$ 的距离 $d$；（3）求二面角 $C_1-BD-A$ 的余弦值。",
+   "subject": "数学",
+   "tags": [
+    "翻折",
+    "面面垂直",
+    "点面距离",
+    "二面角"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

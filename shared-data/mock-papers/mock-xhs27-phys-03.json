@@ -1,0 +1,459 @@
+{
+ "answerNote": "原卷为解析版（f05共19页，卷面题为“高三物理三”，搜集者标注为长郡高三上第三次物理），逐题独立求解与原解析答案一致后收录；首页“时量：75分钟、满分100分”为新高考物理常规时量，非印刷错误。卷面未标非选择题每题分值，按总分57分与常规分配记为6、9、10、14、18分。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs27-phys-03",
+  "province": "湖南",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$0\\sim t_{1}$ 内加速度向上，无人机处于超重状态；$t_{2}$ 时加速度为零、升力与重力平衡；$t_{3}\\sim t_{5}$ 内速度仍为正，无人机向上匀减速到静止；研究螺旋桨转动不能视为质点。选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "质点的概念与理想化模型",
+    "超重与失重",
+    "v–t 图像的斜率与面积"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 225\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"223\" fill=\"#fff\" stroke=\"#ccc\"/><line x1=\"60\" y1=\"190\" x2=\"350\" y2=\"190\"/><line x1=\"60\" y1=\"190\" x2=\"60\" y2=\"30\"/><path d=\"M350 190 l-9 -4 M350 190 l-9 4\"/><path d=\"M60 30 l-4 9 M60 30 l4 9\"/><text x=\"346\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">t</text><text x=\"46\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">v</text><text x=\"48\" y=\"206\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><path d=\"M60 190 Q110 185 140 110 Q165 45 200 42 Q225 42 245 70 L330 190\"/><line x1=\"140\" y1=\"110\" x2=\"140\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"200\" y1=\"42\" x2=\"200\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"245\" y1=\"70\" x2=\"245\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"295\" y1=\"128\" x2=\"295\" y2=\"190\" stroke-dasharray=\"5 4\"/><text x=\"140\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">t₁</text><text x=\"200\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">t₂</text><text x=\"245\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">t₃</text><text x=\"295\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">t₄</text><text x=\"335\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">t₅</text><text x=\"40\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">v₁</text><text x=\"40\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">v₂</text><text x=\"258\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"308\" y=\"122\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 225\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"223\" fill=\"#fff\" stroke=\"#ccc\"/><line x1=\"60\" y1=\"190\" x2=\"350\" y2=\"190\"/><line x1=\"60\" y1=\"190\" x2=\"60\" y2=\"30\"/><path d=\"M350 190 l-9 -4 M350 190 l-9 4\"/><path d=\"M60 30 l-4 9 M60 30 l4 9\"/><text x=\"346\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">t</text><text x=\"46\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">v</text><text x=\"48\" y=\"206\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><path d=\"M60 190 Q110 185 140 110 Q165 45 200 42 Q225 42 245 70 L330 190\"/><line x1=\"140\" y1=\"110\" x2=\"140\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"200\" y1=\"42\" x2=\"200\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"245\" y1=\"70\" x2=\"245\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"295\" y1=\"128\" x2=\"295\" y2=\"190\" stroke-dasharray=\"5 4\"/><text x=\"140\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">t₁</text><text x=\"200\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">t₂</text><text x=\"245\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">t₃</text><text x=\"295\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">t₄</text><text x=\"335\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">t₅</text><text x=\"40\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">v₁</text><text x=\"40\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">v₂</text><text x=\"258\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"308\" y=\"122\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text></svg>",
+   "id": "mock-xhs27-phys-03-q01",
+   "no": "1",
+   "options": [
+    "A. 研究无人机螺旋桨的转动状态，可将它视为质点",
+    "B. $0\\sim t_{1}$，无人机处于超重状态",
+    "C. $t_{2}$ 时，无人机只受重力",
+    "D. $t_{3}\\sim t_{5}$，无人机做匀减速直线运动回到地面"
+   ],
+   "paperId": "mock-xhs27-phys-03",
+   "province": "湖南",
+   "score": 4,
+   "source": "小红书27批 f05 第1页",
+   "stem": "低空经济正迅猛崛起。无人机从地面静止开始配送物资，竖直方向运动的 $v-t$ 图像为：速度先由零非线性增大，$t_{2}$ 时刻达到最大值 $v_{2}$，随后略减小到 $t_{3}$ 时刻的 $v_{3}$（$A$ 点），$t_{3}\\sim t_{5}$ 过程图像为直线，速度线性减小到零；$t_{1}$ 时刻速度为 $v_{1}$，$t_{4}$ 时刻速度为 $v_{4}$（$B$ 点）。以竖直向上为正方向，设水平方向速度始终为 0，不计空气阻力和水平作用力。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "v-t图像",
+    "超重失重",
+    "质点"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "两段绳拉力均为 $kx$，正交分解得水平、竖直分量均为 $\\dfrac{7}{5}kx$，合力为 $\\dfrac{7\\sqrt{2}}{5}kx$，方向与水平方向成 $45^{\\circ}$；由牛顿第三定律，耳朵对口罩带作用力方向与水平方向夹角也为 $45^{\\circ}$。选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "胡克定律与弹簧问题",
+    "正交分解法",
+    "平行四边形定则与三角形定则",
+    "作用力与反作用力"
+   ],
+   "id": "mock-xhs27-phys-03-q02",
+   "no": "2",
+   "options": [
+    "A. 耳朵受到的口罩带的作用力为 $2kx$",
+    "B. 耳朵受到的口罩带的作用力为 $kx$",
+    "C. 耳朵对口罩带的作用力方向与水平方向夹角为 $45^{\\circ}$",
+    "D. 耳朵对口罩带的作用力方向与水平方向夹角为 $53^{\\circ}$"
+   ],
+   "paperId": "mock-xhs27-phys-03",
+   "province": "湖南",
+   "score": 4,
+   "source": "小红书27批 f05 第2页",
+   "stem": "一侧耳朵佩戴口罩时，一侧的口罩带是由直线 $AB$、弧线 $BCD$ 和直线 $DE$ 组成的。假若口罩带可认为是一段劲度系数为 $k$ 的弹性轻绳（遵循胡克定律），在佩戴好口罩后弹性轻绳被拉长了 $x$，此时 $AB$ 段与水平方向的夹角为 $37^{\\circ}$，$DE$ 段与水平方向的夹角为 $53^{\\circ}$，弹性绳涉及的受力均在同一平面内，不计摩擦，已知 $\\sin37^{\\circ}=0.6$，$\\cos37^{\\circ}=0.8$，认为耳朵受到口罩带的作用是沿 $BA$ 方向和 $DE$ 方向的力的合成，则下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "胡克定律",
+    "力的合成",
+    "正交分解"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由 $Q$ 点振动方向和波形平移可知波沿 $x$ 轴正方向传播；$P$、$Q$ 相位差为 $\\dfrac{\\pi}{3}$，得波长 $24\\ \\mathrm{m}$、波速 $6\\ \\mathrm{m/s}$；$P$ 首次回到平衡位置需 $\\dfrac{5}{3}\\ \\mathrm{s}$；$M$ 点初相位为 $\\dfrac{5\\pi}{6}$，振动方程如 D 项。选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "由波形图读取波长、振幅与位移",
+    "传播方向与振动方向的判断：上下坡法",
+    "简谐运动的表达式",
+    "波长、频率与波速"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"218\" fill=\"#fff\" stroke=\"#ccc\"/><line x1=\"60\" y1=\"120\" x2=\"350\" y2=\"120\"/><line x1=\"60\" y1=\"120\" x2=\"60\" y2=\"25\"/><path d=\"M350 120 l-9 -4 M350 120 l-9 4\"/><path d=\"M60 25 l-4 9 M60 25 l4 9\"/><text x=\"346\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x/m</text><text x=\"46\" y=\"31\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">y/cm</text><text x=\"48\" y=\"136\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><path d=\"M35 120 Q75 35 115 120 Q155 205 195 120 Q235 35 275 120 Q315 205 350 120\"/><circle cx=\"128\" cy=\"82\" r=\"4\" fill=\"#222\"/><text x=\"128\" y=\"68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P(6,2)</text><circle cx=\"168\" cy=\"158\" r=\"4\" fill=\"#222\"/><text x=\"168\" y=\"182\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Q(10,-2)</text><circle cx=\"222\" cy=\"82\" r=\"4\" fill=\"#222\"/><text x=\"222\" y=\"68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M</text><text x=\"40\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">4</text><text x=\"40\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">-4</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"218\" fill=\"#fff\" stroke=\"#ccc\"/><line x1=\"60\" y1=\"120\" x2=\"350\" y2=\"120\"/><line x1=\"60\" y1=\"120\" x2=\"60\" y2=\"25\"/><path d=\"M350 120 l-9 -4 M350 120 l-9 4\"/><path d=\"M60 25 l-4 9 M60 25 l4 9\"/><text x=\"346\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x/m</text><text x=\"46\" y=\"31\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">y/cm</text><text x=\"48\" y=\"136\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><path d=\"M35 120 Q75 35 115 120 Q155 205 195 120 Q235 35 275 120 Q315 205 350 120\"/><circle cx=\"128\" cy=\"82\" r=\"4\" fill=\"#222\"/><text x=\"128\" y=\"68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P(6,2)</text><circle cx=\"168\" cy=\"158\" r=\"4\" fill=\"#222\"/><text x=\"168\" y=\"182\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Q(10,-2)</text><circle cx=\"222\" cy=\"82\" r=\"4\" fill=\"#222\"/><text x=\"222\" y=\"68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M</text><text x=\"40\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">4</text><text x=\"40\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">-4</text></svg>",
+   "id": "mock-xhs27-phys-03-q03",
+   "no": "3",
+   "options": [
+    "A. 该波沿 $x$ 轴负方向传播",
+    "B. 从图示时刻起质点 $P$ 经过 $\\dfrac{1}{3}\\ \\mathrm{s}$ 回到平衡位置",
+    "C. 该波的波速为 $5\\ \\mathrm{m/s}$",
+    "D. 从图示时刻起质点 $M$ 的振动方程为 $y=4\\sin\\left(0.5\\pi t+\\dfrac{5\\pi}{6}\\right)\\ \\mathrm{cm}$"
+   ],
+   "paperId": "mock-xhs27-phys-03",
+   "province": "湖南",
+   "score": 4,
+   "source": "小红书27批 f05 第3页",
+   "stem": "一列周期为 $T=4\\ \\mathrm{s}$、沿 $x$ 轴方向传播的简谐横波在某时刻的部分波形数据如下：振幅为 $4\\ \\mathrm{cm}$，质点 $P$、$Q$ 坐标分别为 $(6\\ \\mathrm{m},2\\ \\mathrm{cm})$、$(10\\ \\mathrm{m},-2\\ \\mathrm{cm})$，且 $P$、$Q$ 均位于波形的下降段；质点 $M$ 位于下一波峰的上升段上，位移为 $2\\ \\mathrm{cm}$。质点 $Q$ 正沿 $y$ 轴正方向振动，则",
+   "subject": "物理",
+   "tags": [
+    "机械波",
+    "振动方程"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "轨道半径 $r=\\dfrac{l}{\\theta}$，线速度 $v=\\dfrac{l}{t}$，由 $\\dfrac{GMm}{r^{2}}=\\dfrac{mv^{2}}{r}$ 得 $M=\\dfrac{l^{3}}{G\\theta t^{2}}$，选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "计算天体的质量（环绕法）",
+    "万有引力定律的内容与公式",
+    "线速度与角速度"
+   ],
+   "id": "mock-xhs27-phys-03-q04",
+   "no": "4",
+   "options": [
+    "A. $\\dfrac{l^{3}}{G\\theta t^{2}}$",
+    "B. $\\dfrac{2l^{3}}{G\\theta t^{2}}$",
+    "C. $2\\pi\\sqrt{\\dfrac{l^{3}}{G\\theta t^{2}}}$",
+    "D. $4\\pi\\sqrt{\\dfrac{l^{3}}{G\\theta t^{2}}}$"
+   ],
+   "paperId": "mock-xhs27-phys-03",
+   "province": "湖南",
+   "score": 4,
+   "source": "小红书27批 f05 第4页",
+   "stem": "2026 年 8 月 5 日，我国成功将东方慧眼高光谱 01、02 星发射升空，进入预定圆轨道稳定运行。若东方慧眼高光谱 01 星在时间 $t$ 内通过的弧长为 $l$，该弧长对应的圆心角为 $\\theta$（弧度）。已知引力常量为 $G$，据此可推得地球的质量为",
+   "subject": "物理",
+   "tags": [
+    "万有引力",
+    "天体质量"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$E_{\\mathrm{p}}-x$ 图线斜率绝对值表示电场力大小，从 $x_{2}$ 到 $x_{4}$ 斜率减小，A 正确；$Q_{1}$ 带负电、$Q_{2}$ 带正电；$x_{4}$ 处电势能最大、动能最小；$-x_{1}$ 和 $x_{4}$ 之间有两个零电势点。选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "静电力做功与电势能变化的关系",
+    "电势的定义式 φ=Ep/q",
+    "场强为零点的位置判断"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"218\" fill=\"#fff\" stroke=\"#ccc\"/><line x1=\"150\" y1=\"130\" x2=\"355\" y2=\"130\"/><line x1=\"150\" y1=\"130\" x2=\"150\" y2=\"30\"/><path d=\"M355 130 l-9 -4 M355 130 l-9 4\"/><path d=\"M150 30 l-4 9 M150 30 l4 9\"/><text x=\"351\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x</text><text x=\"136\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Eₚ</text><text x=\"138\" y=\"146\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><path d=\"M158 205 Q175 80 205 62 Q245 45 285 95 Q320 125 350 122\"/><circle cx=\"70\" cy=\"130\" r=\"4\" fill=\"#222\"/><text x=\"70\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Q₂</text><text x=\"70\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">-x₁</text><text x=\"140\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Q₁</text><text x=\"140\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><line x1=\"168\" y1=\"130\" x2=\"168\" y2=\"180\" stroke-dasharray=\"5 4\"/><text x=\"168\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x₂</text><text x=\"198\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x₃</text><line x1=\"228\" y1=\"62\" x2=\"228\" y2=\"130\" stroke-dasharray=\"5 4\"/><text x=\"228\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x₄</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"218\" fill=\"#fff\" stroke=\"#ccc\"/><line x1=\"150\" y1=\"130\" x2=\"355\" y2=\"130\"/><line x1=\"150\" y1=\"130\" x2=\"150\" y2=\"30\"/><path d=\"M355 130 l-9 -4 M355 130 l-9 4\"/><path d=\"M150 30 l-4 9 M150 30 l4 9\"/><text x=\"351\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x</text><text x=\"136\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Eₚ</text><text x=\"138\" y=\"146\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><path d=\"M158 205 Q175 80 205 62 Q245 45 285 95 Q320 125 350 122\"/><circle cx=\"70\" cy=\"130\" r=\"4\" fill=\"#222\"/><text x=\"70\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Q₂</text><text x=\"70\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">-x₁</text><text x=\"140\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Q₁</text><text x=\"140\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><line x1=\"168\" y1=\"130\" x2=\"168\" y2=\"180\" stroke-dasharray=\"5 4\"/><text x=\"168\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x₂</text><text x=\"198\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x₃</text><line x1=\"228\" y1=\"62\" x2=\"228\" y2=\"130\" stroke-dasharray=\"5 4\"/><text x=\"228\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x₄</text></svg>",
+   "id": "mock-xhs27-phys-03-q05",
+   "no": "5",
+   "options": [
+    "A. 从 $x_{2}$ 到 $x_{4}$，试探电荷所受电场力大小逐渐减小",
+    "B. 点电荷 $Q_{1}$、$Q_{2}$ 均带正电",
+    "C. $x$ 轴正半轴上，$x_{4}$ 处的动能最大",
+    "D. $-x_{1}$ 和 $x_{4}$ 之间，有三个点的电势为零"
+   ],
+   "paperId": "mock-xhs27-phys-03",
+   "province": "湖南",
+   "score": 4,
+   "source": "小红书27批 f05 第5页",
+   "stem": "在原点 $O$ 和 $x$ 轴负半轴上坐标为 $-x_{1}$ 处分别固定两点电荷 $Q_{1}$、$Q_{2}$。一带正电的试探电荷从坐标为 $x_{2}$ 处以一定的初速度沿 $x$ 轴正方向运动，其电势能 $E_{\\mathrm{p}}$ 随 $x$ 的变化图线为：从 $x_{2}$ 处负值陡峭上升，在 $x_{3}$ 处与 $x$ 轴相交，在 $x_{4}$ 处达到最高点，随后缓慢下降并趋于正的恒定值。不计试探电荷的重力，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "电势能图像",
+    "场强零点"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "设以 $D$ 为圆心的圆周半径为 $r$，恰能通过 $C$ 点时 $mg=\\dfrac{mv_{C}^{2}}{r}$，由机械能守恒 $mg(l-2r)=\\dfrac{1}{2}mv_{C}^{2}$，解得 $r=0.4l$，$OD$ 最小距离为 $l-r=0.6l$，选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "轻绳模型（最高点临界速度 √gr）",
+    "机械能守恒的条件判断（只有重力或弹力做功）",
+    "机械能守恒的三种表达式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 225\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"223\" fill=\"#fff\" stroke=\"#ccc\"/><line x1=\"120\" y1=\"60\" x2=\"240\" y2=\"60\"/><circle cx=\"105\" cy=\"60\" r=\"13\" fill=\"none\"/><text x=\"105\" y=\"38\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A(m)</text><text x=\"252\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><line x1=\"240\" y1=\"60\" x2=\"240\" y2=\"190\"/><text x=\"255\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><text x=\"255\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><text x=\"240\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><path d=\"M105 73 Q140 185 240 190 Q300 185 285 130 Q272 88 240 95\" stroke-dasharray=\"6 4\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 225\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"223\" fill=\"#fff\" stroke=\"#ccc\"/><line x1=\"120\" y1=\"60\" x2=\"240\" y2=\"60\"/><circle cx=\"105\" cy=\"60\" r=\"13\" fill=\"none\"/><text x=\"105\" y=\"38\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A(m)</text><text x=\"252\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><line x1=\"240\" y1=\"60\" x2=\"240\" y2=\"190\"/><text x=\"255\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><text x=\"255\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><text x=\"240\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><path d=\"M105 73 Q140 185 240 190 Q300 185 285 130 Q272 88 240 95\" stroke-dasharray=\"6 4\"/></svg>",
+   "id": "mock-xhs27-phys-03-q06",
+   "no": "6",
+   "options": [
+    "A. $0.5l$",
+    "B. $0.6l$",
+    "C. $0.7l$",
+    "D. $0.8l$"
+   ],
+   "paperId": "mock-xhs27-phys-03",
+   "province": "湖南",
+   "score": 4,
+   "source": "小红书27批 f05 第6页",
+   "stem": "质量为 $m$ 的小球，用一长为 $l$ 的细线悬于 $O$ 点，将悬线拉直成水平状态，小球位于 $A$ 点，松手让小球由静止开始下落，$O$ 点正下方 $D$ 处有一钉子，小球运动到最低点 $B$ 处时会以 $D$ 为圆心做圆周运动，$C$ 点为以 $D$ 为圆心的圆周的最高点。若小球能够通过 $C$ 点，不计空气阻力，那么 $OD$ 的距离最少为",
+   "subject": "物理",
+   "tags": [
+    "轻绳模型",
+    "机械能守恒"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由 $t=0$ 时机械能得物块初速度 $4\\ \\mathrm{m/s}$；$t=0.2\\ \\mathrm{s}$ 时物块与传送带共速，$t=1.2\\ \\mathrm{s}$ 时物块速度为零，联立两段加速度得传送带速度 $2\\ \\mathrm{m/s}$、动摩擦因数 $0.5$；物块上滑距离 $1.6\\ \\mathrm{m}$，下滑过程机械能损失 $\\mu mg\\cos\\theta\\times1.6\\ \\mathrm{m}=6.4\\ \\mathrm{J}$；$0\\sim1.2\\ \\mathrm{s}$ 摩擦生热 $4.8\\ \\mathrm{J}$。选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "传送带模型初步",
+    "摩擦生热与相对路程 Q=f·s相对",
+    "功能关系的综合应用",
+    "机械能的概念"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 225\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"223\" fill=\"#fff\" stroke=\"#ccc\"/><line x1=\"60\" y1=\"190\" x2=\"350\" y2=\"190\"/><line x1=\"60\" y1=\"190\" x2=\"60\" y2=\"30\"/><path d=\"M350 190 l-9 -4 M350 190 l-9 4\"/><path d=\"M60 30 l-4 9 M60 30 l4 9\"/><text x=\"346\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">t/s</text><text x=\"46\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E/J</text><text x=\"48\" y=\"206\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><path d=\"M60 70 Q95 105 120 118 Q210 78 300 62 L300 190\" stroke-dasharray=\"0\"/><line x1=\"120\" y1=\"118\" x2=\"120\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"300\" y1=\"62\" x2=\"300\" y2=\"190\" stroke-dasharray=\"5 4\"/><text x=\"40\" y=\"75\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">8</text><text x=\"120\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">0.2</text><text x=\"300\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1.2</text><text x=\"190\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">t=1.2s 处切线水平</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 225\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"223\" fill=\"#fff\" stroke=\"#ccc\"/><line x1=\"60\" y1=\"190\" x2=\"350\" y2=\"190\"/><line x1=\"60\" y1=\"190\" x2=\"60\" y2=\"30\"/><path d=\"M350 190 l-9 -4 M350 190 l-9 4\"/><path d=\"M60 30 l-4 9 M60 30 l4 9\"/><text x=\"346\" y=\"210\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">t/s</text><text x=\"46\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E/J</text><text x=\"48\" y=\"206\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><path d=\"M60 70 Q95 105 120 118 Q210 78 300 62 L300 190\" stroke-dasharray=\"0\"/><line x1=\"120\" y1=\"118\" x2=\"120\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"300\" y1=\"62\" x2=\"300\" y2=\"190\" stroke-dasharray=\"5 4\"/><text x=\"40\" y=\"75\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">8</text><text x=\"120\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">0.2</text><text x=\"300\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1.2</text><text x=\"190\" y=\"45\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">t=1.2s 处切线水平</text></svg>",
+   "id": "mock-xhs27-phys-03-q07",
+   "no": "7",
+   "options": [
+    "A. 传送带的运行速度大小为 $2.5\\ \\mathrm{m/s}$",
+    "B. 物块与传送带间的动摩擦因数为 0.4",
+    "C. 物块下滑过程中，机械能损失了 $6.4\\ \\mathrm{J}$",
+    "D. $0\\sim1.2\\ \\mathrm{s}$，物块与传送带间摩擦生热为 $3.2\\ \\mathrm{J}$"
+   ],
+   "paperId": "mock-xhs27-phys-03",
+   "province": "湖南",
+   "score": 4,
+   "source": "小红书27批 f05 第6-7页",
+   "stem": "足够长倾角为 $\\theta=37^{\\circ}$ 的倾斜传送带（转轮大小忽略不计）顺时针方向匀速运行。质量为 $m=1\\ \\mathrm{kg}$ 可视为质点的物块，在 $t=0$ 时刻从传送带底端（取该位置所在平面为零势能面）开始沿传送带上滑。物块在传送带上运动时的机械能 $E$ 随时间 $t$ 的变化关系图线为：$t=0$ 时 $E=8\\ \\mathrm{J}$，先减小到 $t=0.2\\ \\mathrm{s}$ 时的最小值，随后增大，$t=1.2\\ \\mathrm{s}$ 时达到最大值且切线水平；两段图线均为曲线。重力加速度 $g$ 取 $10\\ \\mathrm{m/s^{2}}$，$\\sin37^{\\circ}=0.6$，$\\cos37^{\\circ}=0.8$。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "倾斜传送带",
+    "机械能图像",
+    "摩擦生热"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "恒定牵引力时阻力随速度增大、加速度减小；匀加速时 $F=ma+kat$，与时间成线性关系；最大速度时 $P=kv_{\\mathrm{m}}^{2}$，功率减半时最大速度为 $\\dfrac{\\sqrt{2}}{2}v_{\\mathrm{m}}$；由动能定理得克服阻力做功 $Pt-\\dfrac{1}{2}mv_{\\mathrm{m}}^{2}$。选 BD。",
+   "answer": "BD",
+   "checkpointTags": [
+    "机车启动问题（恒定功率与恒定加速度两种方式）",
+    "瞬时功率 P=Fvcosα",
+    "动能定理的内容与推导"
+   ],
+   "id": "mock-xhs27-phys-03-q08",
+   "no": "8",
+   "options": [
+    "A. 动车组在恒定牵引力启动过程中，加速度恒定不变",
+    "B. 动车组在匀加速启动过程中，牵引力与时间成线性关系",
+    "C. 若四节动力车厢输出功率之和为 $\\dfrac{P}{2}$，则动车组最大速度为 $\\dfrac{v_{\\mathrm{m}}}{2}$",
+    "D. 若四节动力车厢均输出额定功率值，经过时间 $t$，从静止达到最大速度，克服阻力做功为 $Pt-\\dfrac{1}{2}mv_{\\mathrm{m}}^{2}$"
+   ],
+   "paperId": "mock-xhs27-phys-03",
+   "province": "湖南",
+   "score": 5,
+   "source": "小红书27批 f05 第8页",
+   "stem": "“复兴号”动车组用多节车厢提供动力，从而达到提速的目的。该动车组有四节动力车厢，动车组总质量为 $m$，四节车厢发动机的额定功率之和为 $P$，动车组在平直的轨道上行驶。若动车组所受的阻力与其速率成正比（$F_{\\text{阻}}=kv$，$k$ 为常量），动车组能达到的最大速度为 $v_{\\mathrm{m}}$。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "机车启动",
+    "功率"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "静止时 $A$、$B$ 间拉力 $2mg$，$B$、$C$ 间拉力 $mg$，弹簧拉力 $\\dfrac{1}{2}mg$ 沿斜面向下，弹簧伸长；剪断 $A$、$B$ 间细线瞬间 $B$、$C$ 加速度为 $\\dfrac{2g}{3}$，其间拉力为 $\\dfrac{mg}{3}$；剪断 $B$、$C$ 间细线瞬间 $A$ 球加速度为 $\\dfrac{g}{4}$。选 AC。",
+   "answer": "AC",
+   "checkpointTags": [
+    "瞬时加速度问题（剪断弹簧与绳的区别）",
+    "胡克定律与弹簧问题",
+    "连接体问题（整体法求 a、隔离法求内力）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"218\" fill=\"#fff\" stroke=\"#ccc\"/><path d=\"M60 200 L300 200 L120 70 Z\"/><line x1=\"120\" y1=\"70\" x2=\"120\" y2=\"200\"/><circle cx=\"105\" cy=\"110\" r=\"12\" fill=\"none\"/><text x=\"85\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A(2m)</text><circle cx=\"175\" cy=\"92\" r=\"11\" fill=\"none\"/><text x=\"175\" y=\"72\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B(2m)</text><circle cx=\"225\" cy=\"122\" r=\"10\" fill=\"none\"/><text x=\"225\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C(m)</text><path d=\"M235 130 q10 6 20 12 q10 6 20 12\"/><line x1=\"278\" y1=\"158\" x2=\"292\" y2=\"140\"/><text x=\"300\" y=\"185\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">θ=30°</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"218\" fill=\"#fff\" stroke=\"#ccc\"/><path d=\"M60 200 L300 200 L120 70 Z\"/><line x1=\"120\" y1=\"70\" x2=\"120\" y2=\"200\"/><circle cx=\"105\" cy=\"110\" r=\"12\" fill=\"none\"/><text x=\"85\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A(2m)</text><circle cx=\"175\" cy=\"92\" r=\"11\" fill=\"none\"/><text x=\"175\" y=\"72\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B(2m)</text><circle cx=\"225\" cy=\"122\" r=\"10\" fill=\"none\"/><text x=\"225\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C(m)</text><path d=\"M235 130 q10 6 20 12 q10 6 20 12\"/><line x1=\"278\" y1=\"158\" x2=\"292\" y2=\"140\"/><text x=\"300\" y=\"185\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">θ=30°</text></svg>",
+   "id": "mock-xhs27-phys-03-q09",
+   "no": "9",
+   "options": [
+    "A. 系统静止时，轻弹簧处于伸长状态",
+    "B. 剪断 $A$、$B$ 间细线的瞬间，$B$、$C$ 球的加速度大小为 $\\dfrac{g}{3}$",
+    "C. 剪断 $A$、$B$ 间细线的瞬间，$B$、$C$ 球间细线的拉力突变为 $\\dfrac{mg}{3}$",
+    "D. 剪断 $B$、$C$ 间细线的瞬间，$A$ 球的加速度大小为 $\\dfrac{g}{2}$"
+   ],
+   "paperId": "mock-xhs27-phys-03",
+   "province": "湖南",
+   "score": 5,
+   "source": "小红书27批 f05 第9页",
+   "stem": "倾角 $\\theta=30^{\\circ}$ 的光滑斜面固定于地面上，$A$、$B$、$C$ 三个小球的质量分别为 $2m$、$2m$、$m$。$A$ 球竖直悬挂，$A$、$B$ 间细线绕过斜面顶端的轻质光滑定滑轮，$B$ 球在斜面上；$B$、$C$ 间由细线连接，$C$ 球在斜面下方，轻质弹簧一端固定在斜面下端的挡板上，另一端与 $C$ 球相连。弹簧与细线均平行于斜面，初始系统处于静止状态，重力加速度为 $g$。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "瞬时加速度",
+    "连接体"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "小球沿圆弧下滑合力做功等于重力做功 $mgR$；设刚接触弹簧速度为 $v_{0}$，由机械能守恒得 $v_{0}^{2}=8gR$，进而 $B$、$A$ 间距为 $3R$；$Q$ 质量为 $3m$ 时弹簧最大弹性势能为 $\\dfrac{15}{4}mgR$；断开时系统总能量为 $4mgR$，小球分离时速度为零时 $Q$ 动能最大，由动量与能量守恒得 $Q$ 质量为 $\\dfrac{m}{4}$。选 AD。",
+   "answer": "AD",
+   "checkpointTags": [
+    "滑块—斜面与圆弧轨道模型",
+    "滑块—弹簧模型",
+    "动量守恒定律的内容与表达式",
+    "机械能守恒的条件判断（只有重力或弹力做功）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"218\" fill=\"#fff\" stroke=\"#ccc\"/><path d=\"M70 200 h280\"/><path d=\"M90 200 V90 h28 Q118 175 175 182 L175 200\"/><text x=\"105\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P</text><circle cx=\"118\" cy=\"72\" r=\"11\" fill=\"none\"/><text x=\"100\" y=\"72\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"118\" cy=\"98\" r=\"11\" fill=\"none\"/><text x=\"100\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><line x1=\"118\" y1=\"83\" x2=\"118\" y2=\"87\" stroke-dasharray=\"4 3\"/><rect x=\"175\" y=\"182\" width=\"150\" height=\"18\" fill=\"none\"/><text x=\"250\" y=\"196\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Q</text><path d=\"M215 175 q8 -10 16 0 q8 10 16 0 q8 -10 16 0\"/><rect x=\"268\" y=\"158\" width=\"10\" height=\"26\" fill=\"none\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"218\" fill=\"#fff\" stroke=\"#ccc\"/><path d=\"M70 200 h280\"/><path d=\"M90 200 V90 h28 Q118 175 175 182 L175 200\"/><text x=\"105\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P</text><circle cx=\"118\" cy=\"72\" r=\"11\" fill=\"none\"/><text x=\"100\" y=\"72\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><circle cx=\"118\" cy=\"98\" r=\"11\" fill=\"none\"/><text x=\"100\" y=\"102\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><line x1=\"118\" y1=\"83\" x2=\"118\" y2=\"87\" stroke-dasharray=\"4 3\"/><rect x=\"175\" y=\"182\" width=\"150\" height=\"18\" fill=\"none\"/><text x=\"250\" y=\"196\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Q</text><path d=\"M215 175 q8 -10 16 0 q8 10 16 0 q8 -10 16 0\"/><rect x=\"268\" y=\"158\" width=\"10\" height=\"26\" fill=\"none\"/></svg>",
+   "id": "mock-xhs27-phys-03-q10",
+   "no": "10",
+   "options": [
+    "A. 小球从落入圆弧轨道至离开圆弧轨道，合力对其做功 $mgR$",
+    "B. $B$、$A$ 两点间的距离为 $4R$",
+    "C. 若 $P$ 和 $Q$ 断开后，$Q$ 的质量为 $3m$，弹簧的最大弹性势能等于 $4mgR$",
+    "D. 欲使 $P$ 和 $Q$ 断开后，$Q$ 的最终动能最大，$Q$ 的质量应为 $\\dfrac{m}{4}$"
+   ],
+   "paperId": "mock-xhs27-phys-03",
+   "province": "湖南",
+   "score": 5,
+   "source": "小红书27批 f05 第10页",
+   "stem": "物块 $P$ 固定在水平面上，其上表面有半径为 $R$ 的四分之一圆弧轨道，圆弧顶端为 $A$ 点、底端与水平面相切。$P$ 右端与薄板 $Q$ 连在一起，圆弧轨道与 $Q$ 上表面平滑连接。一轻弹簧的右端固定在 $Q$ 上，另一端自由。质量为 $m$ 的小球自圆弧顶端 $A$ 点上方的 $B$ 点自由下落，落到 $A$ 点后沿圆弧轨道下滑，小球与弹簧接触后，当速度减小至刚接触时的二分之一时弹簧的弹性势能为 $3mgR$，此时断开 $P$ 和 $Q$ 的连接，$Q$ 从静止开始向右滑动。$g$ 为重力加速度大小，忽略空气阻力，圆弧轨道及 $Q$ 的上、下表面均光滑，弹簧长度的变化始终在弹性限度内。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "圆弧轨道",
+    "滑块弹簧",
+    "动量守恒"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "平衡摩擦力时不挂钩码；改变小车质量后重力分力与摩擦力同比例变化，不需重新调倾角；力传感器直接测拉力，不需钩码质量远小于小车质量。相邻计数点时间间隔 $0.10\\ \\mathrm{s}$，逐差法得 $a=0.34\\ \\mathrm{m/s^{2}}$。由 $2F=Ma$ 及图像斜率 $\\dfrac{a_{0}}{F_{0}}=\\dfrac{2}{M}$ 得 $M=\\dfrac{2F_{0}}{a_{0}}$。",
+   "answer": "（1）B；（2）$0.34\\ \\mathrm{m/s^{2}}$；（3）$M=\\dfrac{2F_{0}}{a_{0}}$",
+   "checkpointTags": [
+    "控制变量法与实验方案设计",
+    "平衡摩擦力与槽码质量远小于小车质量的条件",
+    "由纸带求瞬时速度与加速度（逐差法）",
+    "a–F 与 a–1/m 图像处理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"228\" fill=\"#fff\" stroke=\"#ccc\"/><line x1=\"50\" y1=\"90\" x2=\"330\" y2=\"90\"/><path d=\"M70 90 v-12 M120 90 v-12 M175 90 v-12 M235 90 v-12 M300 90 v-12\"/><text x=\"70\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">0</text><text x=\"120\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1</text><text x=\"175\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">2</text><text x=\"235\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">3</text><text x=\"300\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">4</text><text x=\"190\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">乙：计数点位置（cm）0、3.86、8.05、12.59、17.46</text><line x1=\"70\" y1=\"205\" x2=\"210\" y2=\"205\"/><line x1=\"70\" y1=\"205\" x2=\"70\" y2=\"140\"/><path d=\"M210 205 l-9 -4 M210 205 l-9 4\"/><path d=\"M70 140 l-4 9 M70 140 l4 9\"/><text x=\"206\" y=\"225\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">F</text><text x=\"56\" y=\"146\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">a</text><text x=\"58\" y=\"221\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><line x1=\"70\" y1=\"205\" x2=\"190\" y2=\"148\"/><text x=\"150\" y=\"168\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">(F₀,a₀)</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"228\" fill=\"#fff\" stroke=\"#ccc\"/><line x1=\"50\" y1=\"90\" x2=\"330\" y2=\"90\"/><path d=\"M70 90 v-12 M120 90 v-12 M175 90 v-12 M235 90 v-12 M300 90 v-12\"/><text x=\"70\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">0</text><text x=\"120\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1</text><text x=\"175\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">2</text><text x=\"235\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">3</text><text x=\"300\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">4</text><text x=\"190\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">乙：计数点位置（cm）0、3.86、8.05、12.59、17.46</text><line x1=\"70\" y1=\"205\" x2=\"210\" y2=\"205\"/><line x1=\"70\" y1=\"205\" x2=\"70\" y2=\"140\"/><path d=\"M210 205 l-9 -4 M210 205 l-9 4\"/><path d=\"M70 140 l-4 9 M70 140 l4 9\"/><text x=\"206\" y=\"225\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">F</text><text x=\"56\" y=\"146\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">a</text><text x=\"58\" y=\"221\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><line x1=\"70\" y1=\"205\" x2=\"190\" y2=\"148\"/><text x=\"150\" y=\"168\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">(F₀,a₀)</text></svg>",
+   "id": "mock-xhs27-phys-03-q11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs27-phys-03",
+   "province": "湖南",
+   "score": 6,
+   "source": "小红书27批 f05 第11-12页",
+   "stem": "某班同学利用实验装置探究小车加速度 $a$ 与受力 $F$、质量 $M$ 的关系。装置拓扑：小车在倾斜木板上，纸带穿过打点计时器；小车经动滑轮与力传感器、钩码相连，小车受到两段绳的拉力，每段绳的拉力均等于力传感器的示数 $F$。（1）关于本实验，下列说法正确的是____。（填正确答案标号）A. 平衡小车受到的摩擦力时，应该挂上钩码；B. 通过增减小车上的砝码改变质量时，不需要重新调节木板的倾斜度；C. 该实验需要满足钩码的总质量远小于小车的质量。（2）某次实验所打出的一条纸带上，在纸带上标出了 5 个计数点，在相邻的两个计数点之间还有 4 个点未标出，计数点 0、1、2、3、4 相对起点的位置依次为 $0$、$3.86\\ \\mathrm{cm}$、$8.05\\ \\mathrm{cm}$、$12.59\\ \\mathrm{cm}$、$17.46\\ \\mathrm{cm}$。实验中使用的电源是频率 $f=50\\ \\mathrm{Hz}$ 的交变电源。根据以上数据，可以算出小车的加速度 $a=$____$\\ \\mathrm{m/s^{2}}$（保留 2 位有效数字）。（3）如果以力传感器的示数 $F$ 为横坐标、小车的加速度大小 $a$ 为纵坐标，作出的 $a-F$ 图像为过原点的直线，直线上标出的点为 $(F_{0},a_{0})$，根据该直线可得小车的质量 $M=$____（用 $F_{0}$、$a_{0}$ 表示）。",
+   "subject": "物理",
+   "tags": [
+    "探究加速度与力质量关系",
+    "逐差法"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "小球平抛落在斜面上时初速度与飞行时间成正比，比例系数只与斜面倾角和 $g$ 有关，故动量守恒等价于 $m_{1}t_{1}=m_{1}(t_{3}-t_{2})+m_{2}(t_{4}-t_{2})$；再结合动能守恒得弹性碰撞条件 $t_{1}=t_{4}-t_{3}$。为使 $m_{1}$ 碰后不反弹须 $m_{1}>m_{2}$，轨道末端须水平，轨道不必光滑、不必测倾角；步骤一落点在 $D$、$F$ 之间的 $E$ 点。",
+   "answer": "（1）AC；（2）E；（3）$m_{1}t_{1}=m_{1}(t_{3}-t_{2})+m_{2}(t_{4}-t_{2})$；（4）$t_{1}=t_{4}-t_{3}$",
+   "checkpointTags": [
+    "实验原理：斜槽平抛法",
+    "平抛运动的特点与分解方法",
+    "弹性碰撞及其规律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"233\" fill=\"#fff\" stroke=\"#ccc\"/><path d=\"M50 70 L180 125 h55 L330 205\"/><line x1=\"50\" y1=\"205\" x2=\"330\" y2=\"205\"/><circle cx=\"85\" cy=\"72\" r=\"11\" fill=\"none\"/><text x=\"85\" y=\"52\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M(m₁)</text><circle cx=\"225\" cy=\"118\" r=\"11\" fill=\"none\"/><text x=\"225\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">N</text><text x=\"262\" y=\"142\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><text x=\"292\" y=\"168\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><text x=\"320\" y=\"192\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">F</text><text x=\"338\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><line x1=\"225\" y1=\"129\" x2=\"225\" y2=\"205\" stroke-dasharray=\"5 4\"/><text x=\"225\" y=\"222\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"233\" fill=\"#fff\" stroke=\"#ccc\"/><path d=\"M50 70 L180 125 h55 L330 205\"/><line x1=\"50\" y1=\"205\" x2=\"330\" y2=\"205\"/><circle cx=\"85\" cy=\"72\" r=\"11\" fill=\"none\"/><text x=\"85\" y=\"52\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M(m₁)</text><circle cx=\"225\" cy=\"118\" r=\"11\" fill=\"none\"/><text x=\"225\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">N</text><text x=\"262\" y=\"142\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><text x=\"292\" y=\"168\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><text x=\"320\" y=\"192\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">F</text><text x=\"338\" y=\"212\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><line x1=\"225\" y1=\"129\" x2=\"225\" y2=\"205\" stroke-dasharray=\"5 4\"/><text x=\"225\" y=\"222\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text></svg>",
+   "id": "mock-xhs27-phys-03-q12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs27-phys-03",
+   "province": "湖南",
+   "score": 9,
+   "source": "小红书27批 f05 第12-13页",
+   "stem": "某同学打算用手机中的“掌声计”（可以记录声响产生的时刻以及连续声响产生的时间）来验证碰撞过程中的动量守恒定律。装置拓扑：斜槽轨道末端 $N$ 点水平，$N$ 点正下方为 $B$ 点，斜面 $BC$ 位于 $N$ 点右下方，斜面上依次有 $D$、$E$、$F$ 三个落点标记，$D$ 离 $N$ 最近、$F$ 最远。重力加速度为 $g$。步骤一：选取两个体积相同、质量不等的小球，先让质量为 $m_{1}$ 的小球从轨道上 $M$ 点由静止释放，由轨道末端的 $N$ 点飞出时开始计时，小球落在斜面上发出声响的时刻为 $t_{1}$。步骤二：再把质量为 $m_{2}$ 的小球放在 $N$ 点，让质量为 $m_{1}$ 的小球仍从原位置由静止释放，与质量为 $m_{2}$ 的小球碰后两小球分别落在斜面上的 $D$ 点和 $F$ 点，“掌声计”记录的三个时刻分别是 $t_{2}$、$t_{3}$、$t_{4}$（依次为碰撞声、$m_{1}$ 落地声、$m_{2}$ 落地声）。（1）关于该实验，下列说法正确的是____（填正确答案标号）。A. 必须满足 $m_{1}>m_{2}$；B. 轨道必须光滑；C. 轨道末端必须水平；D. 必须测出斜面倾角。（2）在步骤一中，质量为 $m_{1}$ 的小球的落点是____（选填“D”“E”或“F”）。（3）在实验误差允许的范围内，若满足关系式____（用题目中的物理量表示），则可认为两球碰撞过程中动量守恒。（4）若满足关系式____（用题目中的物理量表示），则可证明两球间的碰撞是弹性的。",
+   "subject": "物理",
+   "tags": [
+    "验证动量守恒",
+    "平抛运动",
+    "弹性碰撞"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "自由落体 $v^{2}=2gh$ 得 $v=4\\ \\mathrm{m/s}$，下落时间 $0.4\\ \\mathrm{s}$，空中物料质量 $m=Q\\times0.4\\ \\mathrm{s}=4\\ \\mathrm{kg}$。稳定落料时对 $\\Delta t$ 内撞击舱底的物料用动量定理得舱底作用力 $F'=Qv=40\\ \\mathrm{N}$，由牛顿第三定律冲击力大小为 $40\\ \\mathrm{N}$。",
+   "answer": "（1）$v=4\\ \\mathrm{m/s}$，$m=4\\ \\mathrm{kg}$；（2）$F=40\\ \\mathrm{N}$",
+   "checkpointTags": [
+    "自由落体运动的条件与性质",
+    "流体问题：连续介质的冲击力",
+    "动量定理的内容与应用流程"
+   ],
+   "id": "mock-xhs27-phys-03-q13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs27-phys-03",
+   "province": "湖南",
+   "score": 10,
+   "source": "小红书27批 f05 第14-15页",
+   "stem": "随着平陆运河开通，西南地区拥有了独属的出海口，对货运码头的货物装卸速度提出了更高要求。现有码头自动装料机，装料机阀门距船舱底部的高度 $h=0.8\\ \\mathrm{m}$，当阀门打开时，物料持续下落一段时间后关闭阀门，颗粒状物料从静止开始下落，物料与船舱底部的碰撞时间极短且不反弹（碰撞过程重力影响可忽略）。已知物料的流量（单位时间内流出的质量）$Q=10\\ \\mathrm{kg/s}$，重力加速度 $g$ 取 $10\\ \\mathrm{m/s^{2}}$，忽略空气阻力及物料在船舱底部堆积的高度，求：（1）物料落到船舱底部前瞬间速度的大小 $v$ 和阀门关闭瞬间空中物料的质量 $m$；（2）物料与船舱底部碰撞时对舱底冲击力的大小 $F$。",
+   "subject": "物理",
+   "tags": [
+    "自由落体",
+    "流体冲击力",
+    "动量定理"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "辐向电场中 $eE_{0}=\\dfrac{mv^{2}}{R_{0}}$，加速过程 $eU=\\dfrac{1}{2}mv^{2}$，得 $U=\\dfrac{E_{0}R_{0}}{2}$。圆形区域内类平抛运动竖直位移 $\\dfrac{R}{2}$、水平位移 $\\dfrac{\\sqrt{3}}{2}R$，得 $E=\\dfrac{4\\sqrt{3}E_{0}R_{0}}{R}$。击中 $S$ 点时竖直、水平位移均为 $R$，联立类平抛、加速与辐向圆周运动方程得 $U'$、$E'$。",
+   "answer": "（1）$U=\\dfrac{E_{0}R_{0}}{2}$；（2）$E=\\dfrac{4\\sqrt{3}E_{0}R_{0}}{R}$；（3）$U'=\\sqrt{3}E_{0}R_{0}$，$E'=2\\sqrt{3}E_{0}$",
+   "checkpointTags": [
+    "加速电场与动能定理 qU=¹⁄₂mv²−¹⁄₂mv₀²",
+    "类平抛运动的分解方法",
+    "向心力的来源分析（受力分析找指向圆心合力）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"233\" fill=\"#fff\" stroke=\"#ccc\"/><circle cx=\"230\" cy=\"85\" r=\"62\" fill=\"none\"/><text x=\"230\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O′</text><line x1=\"230\" y1=\"85\" x2=\"292\" y2=\"85\"/><text x=\"262\" y=\"75\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R</text><circle cx=\"230\" cy=\"147\" r=\"4\" fill=\"#222\"/><text x=\"215\" y=\"165\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P</text><circle cx=\"284\" cy=\"116\" r=\"4\" fill=\"#222\"/><text x=\"300\" y=\"120\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Q</text><path d=\"M190 60 h70 M190 110 h70\"/><text x=\"272\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E 向右</text><path d=\"M230 147 Q200 185 150 190\"/><text x=\"120\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">辐向电场 E₀</text><rect x=\"45\" y=\"178\" width=\"42\" height=\"24\" fill=\"none\"/><text x=\"66\" y=\"222\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">质子源</text><path d=\"M90 190 h55\"/><text x=\"118\" y=\"175\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">加速电压 U</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"233\" fill=\"#fff\" stroke=\"#ccc\"/><circle cx=\"230\" cy=\"85\" r=\"62\" fill=\"none\"/><text x=\"230\" y=\"90\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O′</text><line x1=\"230\" y1=\"85\" x2=\"292\" y2=\"85\"/><text x=\"262\" y=\"75\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R</text><circle cx=\"230\" cy=\"147\" r=\"4\" fill=\"#222\"/><text x=\"215\" y=\"165\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P</text><circle cx=\"284\" cy=\"116\" r=\"4\" fill=\"#222\"/><text x=\"300\" y=\"120\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Q</text><path d=\"M190 60 h70 M190 110 h70\"/><text x=\"272\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E 向右</text><path d=\"M230 147 Q200 185 150 190\"/><text x=\"120\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">辐向电场 E₀</text><rect x=\"45\" y=\"178\" width=\"42\" height=\"24\" fill=\"none\"/><text x=\"66\" y=\"222\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">质子源</text><path d=\"M90 190 h55\"/><text x=\"118\" y=\"175\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">加速电压 U</text></svg>",
+   "id": "mock-xhs27-phys-03-q14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs27-phys-03",
+   "province": "湖南",
+   "score": 14,
+   "source": "小红书27批 f05 第15-16页",
+   "stem": "某些病毒可以用“质子疗法”进行治疗。来自质子源的质子初速度为零，经加速电压加速后，沿四分之一圆弧虚线通过辐向电场，质子只能从 $P$ 点竖直向上进入存在水平向右的匀强电场的圆形区域，最终轰击处在圆上 $Q$ 点的病毒细胞。已知四分之一圆弧虚线处的电场强度大小为 $E_{0}$，方向沿半径指向圆心 $O$，圆形区域的圆心为 $O'$、半径为 $R$，圆 $O'$ 与 $OP$ 相切于 $P$ 点（$P$ 为圆形区域最低点，$OP$ 为水平线），$OP=R_{0}$，$Q$ 点到 $OP$ 距离为 $\\dfrac{R}{2}$，质子质量为 $m$、电荷量为 $e$。不计质子间相互作用。求：（1）加速电场的电压 $U$；（2）圆形区域内电场的电场强度大小 $E$；（3）为击中位于圆上 $S$ 处（$O'S$ 水平）的病毒细胞，需要同时调节加速电场的电压与辐向电场的电场强度（圆形区域内电场不变），求调节后的加速电场电压 $U'$ 和辐向电场虚线处电场强度大小 $E'$。",
+   "subject": "物理",
+   "tags": [
+    "加速电场",
+    "类平抛",
+    "圆周运动"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "碰撞瞬间 $A$、$B$ 动量不变，等效为质量 $\\dfrac{m}{2}$ 的 $C$ 球与质量 $m$ 的管道弹性碰撞，得管道速度 $\\dfrac{2}{3}v_{0}$。碰后系统动量守恒并对时间积分，结合 $A$、$B$ 在管道最左端相遇的几何关系得管位移。$A$ 速度最大时管道速度为零，由系统动量与能量守恒得 $\\theta=\\dfrac{\\pi}{4}$ 及两种通过方向的速度大小。",
+   "answer": "（1）$v_{1}=\\dfrac{2}{3}v_{0}$；（2）$x=\\dfrac{2}{9}v_{0}t+\\dfrac{2}{3}R$；（3）$\\theta=\\dfrac{\\pi}{4}$，$A$ 偶数次通过该位置时速度为 $\\dfrac{\\sqrt{2}}{3}v_{0}$，奇数次通过时速度为 $\\dfrac{\\sqrt{10}}{9}v_{0}$",
+   "checkpointTags": [
+    "弹性碰撞及其规律",
+    "动量守恒定律的内容与表达式",
+    "人船模型",
+    "动量—能量综合问题的分析方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"233\" fill=\"#fff\" stroke=\"#ccc\"/><circle cx=\"215\" cy=\"115\" r=\"82\" fill=\"none\"/><circle cx=\"215\" cy=\"115\" r=\"68\" fill=\"none\"/><circle cx=\"215\" cy=\"33\" r=\"10\" fill=\"none\"/><text x=\"215\" y=\"20\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A(m)</text><circle cx=\"215\" cy=\"197\" r=\"10\" fill=\"none\"/><text x=\"215\" y=\"222\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B(m)</text><circle cx=\"215\" cy=\"115\" r=\"3\" fill=\"#222\"/><text x=\"230\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"140\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O′</text><line x1=\"133\" y1=\"115\" x2=\"297\" y2=\"115\" stroke-dasharray=\"5 4\"/><line x1=\"215\" y1=\"33\" x2=\"215\" y2=\"197\" stroke-dasharray=\"5 4\"/><circle cx=\"65\" cy=\"115\" r=\"16\" fill=\"none\"/><text x=\"65\" y=\"148\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C(m₀)</text><path d=\"M85 115 h32\"/><path d=\"M117 115 l-10 -5 M117 115 l-10 5\"/><text x=\"100\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">v₀</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 235\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"233\" fill=\"#fff\" stroke=\"#ccc\"/><circle cx=\"215\" cy=\"115\" r=\"82\" fill=\"none\"/><circle cx=\"215\" cy=\"115\" r=\"68\" fill=\"none\"/><circle cx=\"215\" cy=\"33\" r=\"10\" fill=\"none\"/><text x=\"215\" y=\"20\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A(m)</text><circle cx=\"215\" cy=\"197\" r=\"10\" fill=\"none\"/><text x=\"215\" y=\"222\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B(m)</text><circle cx=\"215\" cy=\"115\" r=\"3\" fill=\"#222\"/><text x=\"230\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"140\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O′</text><line x1=\"133\" y1=\"115\" x2=\"297\" y2=\"115\" stroke-dasharray=\"5 4\"/><line x1=\"215\" y1=\"33\" x2=\"215\" y2=\"197\" stroke-dasharray=\"5 4\"/><circle cx=\"65\" cy=\"115\" r=\"16\" fill=\"none\"/><text x=\"65\" y=\"148\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C(m₀)</text><path d=\"M85 115 h32\"/><path d=\"M117 115 l-10 -5 M117 115 l-10 5\"/><text x=\"100\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">v₀</text></svg>",
+   "id": "mock-xhs27-phys-03-q15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs27-phys-03",
+   "province": "湖南",
+   "score": 18,
+   "source": "小红书27批 f05 第17页",
+   "stem": "光滑水平桌面上放有一个质量为 $m$、半径为 $R$、内部光滑的细管（圆环形管道，圆心为 $O$，最左端为 $O'$），在管道内部直径两端（最上端和最下端）有两个质量均为 $m$ 的小球 $A$、$B$，管道外有一个质量 $m_{0}=\\dfrac{1}{2}m$ 的小球 $C$ 以速度 $v_{0}$ 沿 $O'O$ 的方向（水平向右）运动。设所有碰撞均为弹性碰撞，管道内径与小球半径均可忽略，求：（1）小球 $C$ 与管道碰后瞬间，管道的速度 $v_{1}$ 大小；（2）碰撞后，经过时间 $t$，$A$、$B$ 小球第一次相遇，求该过程中管的位移 $x$；（3）$A$ 小球第一次达到最大速度时在管道内的位置（用该位置与 $O$ 点连线和 $O'O$ 的夹角 $\\theta$ 表示），$A$ 小球每次通过管道内的该点时的速度大小 $v_{A}$。",
+   "subject": "物理",
+   "tags": [
+    "弹性碰撞",
+    "动量守恒",
+    "人船模型"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

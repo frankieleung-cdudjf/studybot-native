@@ -1,0 +1,43 @@
+{
+ "answerNote": "无答案卷：19题全部自做并独立复核，答案为自做参考答案。卷面未印省份，province 记未注明。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs27-math-09",
+  "province": "未注明",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$p_1+2p_1+4p_1=1$ 得 $p_1=\\dfrac{1}{7}$，$E(X)=\\dfrac{1+4+12}{7}=\\dfrac{17}{7}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "分布列及其性质",
+    "等比数列的定义与通项公式",
+    "离散型随机变量的均值（期望）"
+   ],
+   "id": "mock-xhs27-math-09-q02",
+   "no": "2",
+   "options": [
+    "A. $\\dfrac{11}{7}$",
+    "B. $\\dfrac{13}{7}$",
+    "C. $\\dfrac{15}{7}$",
+    "D. $\\dfrac{17}{7}$"
+   ],
+   "paperId": "mock-xhs27-math-09",
+   "province": "未注明",
+   "score": 5,
+   "source": "小红书27批 f53 第1页（无答案，自做）",
+   "stem": "若随机变量 $X$ 的分布列为：$X$ 取 $1,2,3$ 的概率依次为 $p_1,p_2,p_3$，表中数列 $\\{p_n\\}$ 是公比为 $2$ 的等比数列，则 $E(X)=$（　　）",
+   "subject": "数学",
+   "tags": [
+    "分布列",
+    "等比数列",
+    "期望"
+   ],
+   "type": "单选题",
+   "year": 2026
+  }
+ ]
+}

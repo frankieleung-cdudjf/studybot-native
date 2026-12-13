@@ -1,0 +1,453 @@
+{
+ "answerNote": "原卷含答案（f40-f42）；逐题独立求解与原答案一致，答案表第6题为 B、并非空白。卷面实验题与计算题分项总分误印为16分与38分，按每题标注分值应为14分与40分，本文件采用每题标注分值，总分100分。卷面未标年份与省份，年份按任务格式填2026。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs27-phys-09",
+  "province": "未标注",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "X 为阿尔法粒子，质量数守恒；伽马光子不带电；两个半衰期后剩余四分之一。",
+   "answer": "C",
+   "checkpointTags": [
+    "天然放射性与三种射线",
+    "α 衰变与 β 衰变",
+    "半衰期的计算"
+   ],
+   "id": "mock-xhs27-phys-09-q01",
+   "no": "1",
+   "options": [
+    "A. 该衰变过程要放出能量，故而质量数不守恒",
+    "B. X 是 $\\beta$ 粒子，具有很强的电离本领",
+    "C. $\\gamma$ 是波长很短的光子，在磁场中不会发生偏转",
+    "D. 经过 $864$ 年，该报警器中的镅核全部消失"
+   ],
+   "paperId": "mock-xhs27-phys-09",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书27批 f32",
+   "stem": "离子烟雾报警器中装有放射性元素镅（${}^{241}_{95}\\mathrm{Am}$），其半衰期为 $432$ 年，衰变方程为 ${}^{241}_{95}\\mathrm{Am}\\rightarrow{}^{237}_{93}\\mathrm{Np}+\\mathrm{X}+\\gamma$。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "放射性",
+    "衰变",
+    "半衰期"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "快速挤压近似绝热压缩，温度升高；缓慢离开时气体膨胀，数密度减小且近似等温吸热。",
+   "answer": "B",
+   "checkpointTags": [
+    "热力学第一定律与符号规则",
+    "温度的微观意义：分子平均动能"
+   ],
+   "id": "mock-xhs27-phys-09-q02",
+   "no": "2",
+   "options": [
+    "A. 人体快速挤压健身球过程中，球内气体压强变小",
+    "B. 人体快速挤压健身球过程中，球内气体分子的平均动能增大",
+    "C. 人体缓慢离开健身球过程中，球内气体分子的数密度增加",
+    "D. 人体缓慢离开健身球过程中，球内气体对外放热"
+   ],
+   "paperId": "mock-xhs27-phys-09",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书27批 f32",
+   "stem": "健身球是一种内部充气的健身辅助器材，球内的气体可视为理想气体，当球内气体被快速挤压时来不及与外界热交换，而缓慢变化时可认为能发生充分的热交换。则下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "绝热过程",
+    "分子平均动能"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$b$ 光折射率和频率较大、波长较小；$O$ 左移使入射角减小，不会发生全反射；$a$ 光波长较大，干涉条纹间距较宽。",
+   "answer": "C",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "双缝干涉的图样",
+    "全反射现象与条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"150\" y1=\"110\" x2=\"430\" y2=\"110\"/><rect x=\"150\" y=\"110\" width=\"280\" height=\"150\" fill=\"none\"/><text x=\"125\" y=\"115\" stroke=\"none\">P</text><text x=\"435\" y=\"115\" stroke=\"none\">M水面</text><text x=\"255\" y=\"100\" stroke=\"none\">O</text><text x=\"170\" y=\"235\" stroke=\"none\">A</text><line x1=\"185\" y1=\"225\" x2=\"265\" y2=\"110\"/><line x1=\"265\" y1=\"110\" x2=\"385\" y2=\"35\"/><line x1=\"265\" y1=\"110\" x2=\"415\" y2=\"65\"/><text x=\"390\" y=\"35\" stroke=\"none\">a</text><text x=\"420\" y=\"65\" stroke=\"none\">b</text><text x=\"250\" y=\"285\" stroke=\"none\">a折射角较小，b折射角较大</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"150\" y1=\"110\" x2=\"430\" y2=\"110\"/><rect x=\"150\" y=\"110\" width=\"280\" height=\"150\" fill=\"none\"/><text x=\"125\" y=\"115\" stroke=\"none\">P</text><text x=\"435\" y=\"115\" stroke=\"none\">M水面</text><text x=\"255\" y=\"100\" stroke=\"none\">O</text><text x=\"170\" y=\"235\" stroke=\"none\">A</text><line x1=\"185\" y1=\"225\" x2=\"265\" y2=\"110\"/><line x1=\"265\" y1=\"110\" x2=\"385\" y2=\"35\"/><line x1=\"265\" y1=\"110\" x2=\"415\" y2=\"65\"/><text x=\"390\" y=\"35\" stroke=\"none\">a</text><text x=\"420\" y=\"65\" stroke=\"none\">b</text><text x=\"250\" y=\"285\" stroke=\"none\">a折射角较小，b折射角较大</text></g></svg>",
+   "id": "mock-xhs27-phys-09-q03",
+   "no": "3",
+   "options": [
+    "A. 若发光点 $A$ 不变而入射点 $O$ 向左移，则 $b$ 光可能发生全反射",
+    "B. 若 $a$ 光照射某金属能发生光电效应，则 $b$ 光照射该金属不一定发生光电效应",
+    "C. 用 $a$ 光和 $b$ 光分别在同一套双缝干涉实验装置上做实验，$a$ 光的条纹间距较宽",
+    "D. $a$ 光的光子能量大于 $b$ 光的光子能量"
+   ],
+   "paperId": "mock-xhs27-phys-09",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书27批 f33",
+   "stem": "容器中盛有水，$PM$ 为水面，从 $A$ 点发出一束白光，射到水面上的 $O$ 点后，折射光发生了色散，照到器壁上 $a$、$b$ 之间，对应 $a$、$b$ 两种颜色的单色光，其中 $a$ 光折射角较小、$b$ 光折射角较大。则",
+   "subject": "物理",
+   "tags": [
+    "色散",
+    "折射率",
+    "双缝干涉"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "平行玻璃砖的侧移量只由砖厚、入射角和折射率决定，与砖的高度无关，出射光线位置不变。",
+   "answer": "A",
+   "checkpointTags": [
+    "折射光路作图与角度计算",
+    "折射现象与折射定律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"150\" y=\"110\" width=\"280\" height=\"110\" fill=\"none\"/><text x=\"135\" y=\"105\" stroke=\"none\">a</text><text x=\"435\" y=\"105\" stroke=\"none\">d</text><text x=\"135\" y=\"235\" stroke=\"none\">b</text><text x=\"435\" y=\"235\" stroke=\"none\">c</text><line x1=\"70\" y1=\"260\" x2=\"480\" y2=\"260\"/><text x=\"455\" y=\"250\" stroke=\"none\">P光屏</text><line x1=\"80\" y1=\"45\" x2=\"180\" y2=\"110\"/><line x1=\"140\" y1=\"45\" x2=\"240\" y2=\"110\"/><text x=\"70\" y=\"40\" stroke=\"none\">A</text><text x=\"135\" y=\"40\" stroke=\"none\">B</text><text x=\"180\" y=\"285\" stroke=\"none\">入射点间距x1，屏上间距x2，x1大于x2</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"150\" y=\"110\" width=\"280\" height=\"110\" fill=\"none\"/><text x=\"135\" y=\"105\" stroke=\"none\">a</text><text x=\"435\" y=\"105\" stroke=\"none\">d</text><text x=\"135\" y=\"235\" stroke=\"none\">b</text><text x=\"435\" y=\"235\" stroke=\"none\">c</text><line x1=\"70\" y1=\"260\" x2=\"480\" y2=\"260\"/><text x=\"455\" y=\"250\" stroke=\"none\">P光屏</text><line x1=\"80\" y1=\"45\" x2=\"180\" y2=\"110\"/><line x1=\"140\" y1=\"45\" x2=\"240\" y2=\"110\"/><text x=\"70\" y=\"40\" stroke=\"none\">A</text><text x=\"135\" y=\"40\" stroke=\"none\">B</text><text x=\"180\" y=\"285\" stroke=\"none\">入射点间距x1，屏上间距x2，x1大于x2</text></g></svg>",
+   "id": "mock-xhs27-phys-09-q04",
+   "no": "4",
+   "options": [
+    "A. 位置不变，距离不变",
+    "B. 位置右移，距离不变",
+    "C. 位置左移，距离变大",
+    "D. 位置右移，距离变大"
+   ],
+   "paperId": "mock-xhs27-phys-09",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书27批 f33",
+   "stem": "矩形玻璃砖 $abcd$ 平行于光屏 $P$ 放置于上方高 $H$ 处，两束平行的单色光 $A$、$B$ 斜射到玻璃砖的 $ad$ 面，两个入射点间距离为 $x_1$，穿过玻璃砖下表面 $bc$ 后，射在光屏 $P$ 上两个点间距离为 $x_2$，已知 $x_1>x_2$。不考虑光在玻璃砖中的反射。只向上平移玻璃砖，其他条件和状态保持不变，射在光屏上两个点",
+   "subject": "物理",
+   "tags": [
+    "玻璃砖",
+    "光的折射"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "任意四分之一周期路程不一定相同；第 $2$ 秒末与第 $4$ 秒末速度方向相反；$2$ 至 $3$ 秒内位移和速度均沿负方向。",
+   "answer": "D",
+   "checkpointTags": [
+    "简谐运动的位移-时间图像",
+    "简谐运动及其判定条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">t</text><text x=\"78\" y=\"45\" stroke=\"none\">x</text><path d=\"M70 150 C110 50 160 50 200 150 C240 250 290 250 330 150 C370 50 420 50 460 150\" fill=\"none\"/><text x=\"35\" y=\"75\" stroke=\"none\">5cm</text><text x=\"25\" y=\"235\" stroke=\"none\">-5cm</text><text x=\"190\" y=\"275\" stroke=\"none\">2s</text><text x=\"320\" y=\"275\" stroke=\"none\">4s</text><text x=\"150\" y=\"40\" stroke=\"none\">周期4s 振幅5cm</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">t</text><text x=\"78\" y=\"45\" stroke=\"none\">x</text><path d=\"M70 150 C110 50 160 50 200 150 C240 250 290 250 330 150 C370 50 420 50 460 150\" fill=\"none\"/><text x=\"35\" y=\"75\" stroke=\"none\">5cm</text><text x=\"25\" y=\"235\" stroke=\"none\">-5cm</text><text x=\"190\" y=\"275\" stroke=\"none\">2s</text><text x=\"320\" y=\"275\" stroke=\"none\">4s</text><text x=\"150\" y=\"40\" stroke=\"none\">周期4s 振幅5cm</text></g></svg>",
+   "id": "mock-xhs27-phys-09-q05",
+   "no": "5",
+   "options": [
+    "A. 在任意 $1\\,\\mathrm{s}$ 内通过的路程相同",
+    "B. 在第 $2\\,\\mathrm{s}$ 末和第 $4\\,\\mathrm{s}$ 末的速度相同",
+    "C. 在 $1\\,\\mathrm{s}\\sim3\\,\\mathrm{s}$ 内所受回复力沿 $x$ 轴正方向",
+    "D. 在 $2\\,\\mathrm{s}\\sim3\\,\\mathrm{s}$ 内位移方向与瞬时速度方向相同"
+   ],
+   "paperId": "mock-xhs27-phys-09",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书27批 f33-f34",
+   "stem": "某质点沿 $x$ 轴做简谐运动的图像振幅为 $5\\,\\mathrm{cm}$、周期为 $4\\,\\mathrm{s}$，$t=0$ 时位移为零且向正方向运动。根据图像可知该质点",
+   "subject": "物理",
+   "tags": [
+    "简谐运动",
+    "振动图像"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "等温膨胀中分子数密度减小，撞击率减小；两个等容过程温度变化量大小相等，内能变化量大小相等；循环净对外做功，净吸热；$A$、$B$ 温度相同。原答案表第6题为 B，并非空白，独立求解一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "循环过程的能量分析",
+    "气体压强的微观解释",
+    "温度的微观意义：分子平均动能"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">V</text><text x=\"78\" y=\"45\" stroke=\"none\">p</text><path d=\"M170 60 C210 130 270 180 350 205\" fill=\"none\"/><line x1=\"350\" y1=\"205\" x2=\"350\" y2=\"235\"/><path d=\"M350 235 C270 240 200 215 170 165\" fill=\"none\"/><line x1=\"170\" y1=\"165\" x2=\"170\" y2=\"60\"/><text x=\"175\" y=\"55\" stroke=\"none\">A</text><text x=\"355\" y=\"205\" stroke=\"none\">B</text><text x=\"355\" y=\"245\" stroke=\"none\">C</text><text x=\"140\" y=\"170\" stroke=\"none\">D</text><text x=\"110\" y=\"285\" stroke=\"none\">A-B等温T1 B-C等容 C-D等温T2 D-A等容</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">V</text><text x=\"78\" y=\"45\" stroke=\"none\">p</text><path d=\"M170 60 C210 130 270 180 350 205\" fill=\"none\"/><line x1=\"350\" y1=\"205\" x2=\"350\" y2=\"235\"/><path d=\"M350 235 C270 240 200 215 170 165\" fill=\"none\"/><line x1=\"170\" y1=\"165\" x2=\"170\" y2=\"60\"/><text x=\"175\" y=\"55\" stroke=\"none\">A</text><text x=\"355\" y=\"205\" stroke=\"none\">B</text><text x=\"355\" y=\"245\" stroke=\"none\">C</text><text x=\"140\" y=\"170\" stroke=\"none\">D</text><text x=\"110\" y=\"285\" stroke=\"none\">A-B等温T1 B-C等容 C-D等温T2 D-A等容</text></g></svg>",
+   "id": "mock-xhs27-phys-09-q06",
+   "no": "6",
+   "options": [
+    "A. $A\\rightarrow B$ 过程，单位时间撞击单位面积器壁的分子数不变",
+    "B. $B\\rightarrow C$ 放出的热量等于 $D\\rightarrow A$ 吸收的热量",
+    "C. 整个过程，气体向外界放出热量",
+    "D. 气体分子在状态 $A$ 时的平均动能大于在状态 $B$ 时的平均动能"
+   ],
+   "paperId": "mock-xhs27-phys-09",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书27批 f34",
+   "stem": "一定质量的理想气体经历 $p-V$ 图像所示的循环过程，由两个等容过程和两个等温过程组成，$A\\rightarrow B$ 为等温膨胀、温度为 $T_1$，$B\\rightarrow C$ 为等容降压，$C\\rightarrow D$ 为等温压缩、温度为 $T_2$，$D\\rightarrow A$ 为等容升压，关于该循环，下列判断正确的是",
+   "subject": "物理",
+   "tags": [
+    "气体循环",
+    "等温等容",
+    "分子动理论"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$n=3$ 电离需 $1.51\\,\\mathrm{eV}$，紫外光子能量大于可见光上限；$n=3$ 到 $n=2$ 光子能量 $1.89\\,\\mathrm{eV}$ 属可见光；单个原子至多辐射一种可见光。",
+   "answer": "A",
+   "checkpointTags": [
+    "氢原子的能级",
+    "能级跃迁与光子能量",
+    "电离与跃迁综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><text x=\"80\" y=\"60\" stroke=\"none\">n=4  -0.85eV</text><text x=\"80\" y=\"100\" stroke=\"none\">n=3  -1.51eV</text><text x=\"80\" y=\"150\" stroke=\"none\">n=2  -3.40eV</text><text x=\"80\" y=\"240\" stroke=\"none\">n=1  -13.6eV</text><line x1=\"220\" y1=\"55\" x2=\"440\" y2=\"55\"/><line x1=\"220\" y1=\"95\" x2=\"440\" y2=\"95\"/><line x1=\"220\" y1=\"145\" x2=\"440\" y2=\"145\"/><line x1=\"220\" y1=\"235\" x2=\"440\" y2=\"235\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><text x=\"80\" y=\"60\" stroke=\"none\">n=4  -0.85eV</text><text x=\"80\" y=\"100\" stroke=\"none\">n=3  -1.51eV</text><text x=\"80\" y=\"150\" stroke=\"none\">n=2  -3.40eV</text><text x=\"80\" y=\"240\" stroke=\"none\">n=1  -13.6eV</text><line x1=\"220\" y1=\"55\" x2=\"440\" y2=\"55\"/><line x1=\"220\" y1=\"95\" x2=\"440\" y2=\"95\"/><line x1=\"220\" y1=\"145\" x2=\"440\" y2=\"145\"/><line x1=\"220\" y1=\"235\" x2=\"440\" y2=\"235\"/></g></svg>",
+   "id": "mock-xhs27-phys-09-q07",
+   "no": "7",
+   "options": [
+    "A. 处于 $n=3$ 能级的氢原子可以吸收任意频率的紫外线并发生电离",
+    "B. 氢原子从高能级向低能级跃迁时可能辐射出 $\\gamma$ 射线",
+    "C. 氢原子从 $n=3$ 能级向 $n=2$ 能级跃迁时会辐射出红外线",
+    "D. 一个氢原子从 $n=4$ 能级向低能级跃迁过程中可能辐射出 $2$ 种频率的可见光"
+   ],
+   "paperId": "mock-xhs27-phys-09",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书27批 f34",
+   "stem": "玻尔原子模型理论下的氢原子能级图中，$n=1$、$2$、$3$、$4$ 能级能量分别为 $-13.6\\,\\mathrm{eV}$、$-3.40\\,\\mathrm{eV}$、$-1.51\\,\\mathrm{eV}$、$-0.85\\,\\mathrm{eV}$，已知可见光的光子能量在 $1.62\\,\\mathrm{eV}$ 到 $3.11\\,\\mathrm{eV}$ 之间，则下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "氢原子能级",
+    "跃迁",
+    "电离"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "狭缝图样为衍射；增透膜利用薄膜干涉而非偏振。",
+   "answer": "AB",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "薄膜干涉",
+    "单缝衍射图样",
+    "偏振的应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><text x=\"40\" y=\"60\" stroke=\"none\">甲 内窥镜光导纤维</text><text x=\"40\" y=\"110\" stroke=\"none\">乙 肥皂膜彩色条纹</text><text x=\"40\" y=\"160\" stroke=\"none\">丙 单色光通过狭缝的图样</text><text x=\"40\" y=\"210\" stroke=\"none\">丁 立体电影偏振眼镜</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><text x=\"40\" y=\"60\" stroke=\"none\">甲 内窥镜光导纤维</text><text x=\"40\" y=\"110\" stroke=\"none\">乙 肥皂膜彩色条纹</text><text x=\"40\" y=\"160\" stroke=\"none\">丙 单色光通过狭缝的图样</text><text x=\"40\" y=\"210\" stroke=\"none\">丁 立体电影偏振眼镜</text></g></svg>",
+   "id": "mock-xhs27-phys-09-q08",
+   "no": "8",
+   "options": [
+    "A. 如图甲，内窥镜利用了光的全反射原理",
+    "B. 如图乙，肥皂膜上的彩色条纹是光的干涉现象",
+    "C. 如图丙，是单色平行光线通过狭缝得到的干涉图样",
+    "D. 如图丁，立体电影的原理和照相机镜头表面涂上增透膜的原理均是光的偏振"
+   ],
+   "paperId": "mock-xhs27-phys-09",
+   "province": "未标注",
+   "score": 6,
+   "source": "小红书27批 f34-f35",
+   "stem": "关于下列图片场景解释正确的有：甲图为内窥镜光导纤维，乙图为肥皂膜上的彩色条纹，丙图为单色平行光通过狭缝得到的图样，丁图为立体电影偏振眼镜场景。",
+   "subject": "物理",
+   "tags": [
+    "全反射",
+    "薄膜干涉",
+    "衍射",
+    "偏振"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "振幅比为 $2:1$；周期比为 $1:2$，由单摆周期公式得摆长比为 $1:4$。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "单摆的周期公式",
+    "简谐运动的位移-时间图像"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">t</text><text x=\"78\" y=\"45\" stroke=\"none\">x</text><path d=\"M70 150 C100 60 140 60 170 150 C200 240 240 240 270 150 C300 60 340 60 370 150\" fill=\"none\"/><path d=\"M70 150 C140 90 220 90 270 150 C320 210 400 210 450 150\" fill=\"none\" stroke-dasharray=\"6\"/><text x=\"120\" y=\"70\" stroke=\"none\">甲 2cm T=4s</text><text x=\"220\" y=\"105\" stroke=\"none\">乙 1cm T=8s</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">t</text><text x=\"78\" y=\"45\" stroke=\"none\">x</text><path d=\"M70 150 C100 60 140 60 170 150 C200 240 240 240 270 150 C300 60 340 60 370 150\" fill=\"none\"/><path d=\"M70 150 C140 90 220 90 270 150 C320 210 400 210 450 150\" fill=\"none\" stroke-dasharray=\"6\"/><text x=\"120\" y=\"70\" stroke=\"none\">甲 2cm T=4s</text><text x=\"220\" y=\"105\" stroke=\"none\">乙 1cm T=8s</text></g></svg>",
+   "id": "mock-xhs27-phys-09-q09",
+   "no": "9",
+   "options": [
+    "A. $t=2\\,\\mathrm{s}$ 时，甲所受的回复力为 $0$，乙的速度大小为 $0$",
+    "B. $t=4\\,\\mathrm{s}$ 时，甲、乙的速度方向相反",
+    "C. 甲、乙两摆的振幅之比是 $1:2$",
+    "D. 甲、乙两摆的摆长之比是 $1:4$"
+   ],
+   "paperId": "mock-xhs27-phys-09",
+   "province": "未标注",
+   "score": 6,
+   "source": "小红书27批 f35",
+   "stem": "甲、乙两个单摆的振动图像中，甲振幅 $2\\,\\mathrm{cm}$、周期 $4\\,\\mathrm{s}$，乙振幅 $1\\,\\mathrm{cm}$、周期 $8\\,\\mathrm{s}$，两者均从平衡位置向正方向起振。由图可知",
+   "subject": "物理",
+   "tags": [
+    "单摆",
+    "振动图像"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "右管气体初压强为 $88\\,\\mathrm{cmHg}$，末气柱长 $22\\,\\mathrm{cm}$，末压强 $112\\,\\mathrm{cmHg}$；左管水银面下降 $6\\,\\mathrm{cm}$，由左管气体等温变化得活塞下移 $24\\,\\mathrm{cm}$；降温后左管水银面将高于右管。",
+   "answer": "BC",
+   "checkpointTags": [
+    "关联气体问题：液柱与活塞分隔",
+    "玻意耳定律",
+    "封闭气体压强的计算：液柱与活塞"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><path d=\"M180 50 L180 240 L340 240 L340 110\" fill=\"none\"/><path d=\"M220 50 L220 200 L300 200 L300 110\" fill=\"none\"/><rect x=\"180\" y=\"165\" width=\"40\" height=\"75\" fill=\"#bbb\"/><rect x=\"300\" y=\"185\" width=\"40\" height=\"55\" fill=\"#bbb\"/><text x=\"90\" y=\"90\" stroke=\"none\">左开口 h1=56cm</text><text x=\"355\" y=\"140\" stroke=\"none\">右封闭 h2=28cm</text><text x=\"225\" y=\"180\" stroke=\"none\">左面高12cm</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><path d=\"M180 50 L180 240 L340 240 L340 110\" fill=\"none\"/><path d=\"M220 50 L220 200 L300 200 L300 110\" fill=\"none\"/><rect x=\"180\" y=\"165\" width=\"40\" height=\"75\" fill=\"#bbb\"/><rect x=\"300\" y=\"185\" width=\"40\" height=\"55\" fill=\"#bbb\"/><text x=\"90\" y=\"90\" stroke=\"none\">左开口 h1=56cm</text><text x=\"355\" y=\"140\" stroke=\"none\">右封闭 h2=28cm</text><text x=\"225\" y=\"180\" stroke=\"none\">左面高12cm</text></g></svg>",
+   "id": "mock-xhs27-phys-09-q10",
+   "no": "10",
+   "options": [
+    "A. 左管内水银面向下移动的距离为 $12\\,\\mathrm{cm}$",
+    "B. 活塞向下移动的距离为 $24\\,\\mathrm{cm}$",
+    "C. 稳定后右管中气体的压强为 $112\\,\\mathrm{cmHg}$",
+    "D. 稳定后固定活塞，若环境温度缓慢降低，则左管内水银面逐渐低于右管"
+   ],
+   "paperId": "mock-xhs27-phys-09",
+   "province": "未标注",
+   "score": 6,
+   "source": "小红书27批 f35-f36",
+   "stem": "粗细相同、导热良好的薄壁 U 形管竖直放置，左管开口，右管封闭。管中装有水银，左管内水银面比右管内水银面高 $\\Delta h=12\\,\\mathrm{cm}$，左管内水银面到管口的距离 $h_1=56\\,\\mathrm{cm}$，右管内封闭的空气柱长度 $h_2=28\\,\\mathrm{cm}$。现用活塞把开口端封住，并缓慢推动活塞，使左、右管内水银面齐平。已知大气压强恒为 $p_0=76\\,\\mathrm{cmHg}$，活塞可沿左管壁无摩擦地滑动，推动过程中气体温度始终不变，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "U形管",
+    "关联气体",
+    "玻意耳定律"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "条纹间距与遮光筒长度成正比，增大长度可减少视场内条纹数；白光中央条纹为白色。",
+   "answer": "（1）B；（2）B；（3）白色",
+   "checkpointTags": [
+    "双缝干涉的图样",
+    "数据处理与波长计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"50\" y1=\"220\" x2=\"480\" y2=\"220\"/><text x=\"55\" y=\"120\" stroke=\"none\">光源</text><text x=\"140\" y=\"120\" stroke=\"none\">a</text><text x=\"190\" y=\"120\" stroke=\"none\">b</text><text x=\"240\" y=\"120\" stroke=\"none\">c</text><text x=\"300\" y=\"120\" stroke=\"none\">遮光筒 屏</text><text x=\"420\" y=\"260\" stroke=\"none\">目镜</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"50\" y1=\"220\" x2=\"480\" y2=\"220\"/><text x=\"55\" y=\"120\" stroke=\"none\">光源</text><text x=\"140\" y=\"120\" stroke=\"none\">a</text><text x=\"190\" y=\"120\" stroke=\"none\">b</text><text x=\"240\" y=\"120\" stroke=\"none\">c</text><text x=\"300\" y=\"120\" stroke=\"none\">遮光筒 屏</text><text x=\"420\" y=\"260\" stroke=\"none\">目镜</text></g></svg>",
+   "id": "mock-xhs27-phys-09-q11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs27-phys-09",
+   "province": "未标注",
+   "score": 6,
+   "source": "小红书27批 f36",
+   "stem": "（6 分）某同学用双缝干涉测量光的波长实验装置做实验，光源采用的是小白炽灯泡，光具座上依次为光源、位置 $a$、位置 $b$、位置 $c$、遮光筒、屏、测量头和目镜。（1）光具座上标注为 $a$、$b$、$c$ 的仪器依次为 ______。A. 滤光片、双缝和单缝 B. 滤光片、单缝和双缝 C. 单缝、滤光片和单缝 D. 双缝、滤光片和双缝。（2）先用红色滤光片进行实验，在目镜中可以看到红色干涉条纹，若想减少从目镜中观察到的条纹个数，该同学可以 ______。A. 将单缝向双缝靠近 B. 增大遮光筒的长度 C. 减小遮光筒的长度 D. 使用间距更大的双缝。（3）取下红色滤光片，调节装置后在目镜中观察到的图样中，其中央条纹是 ______（选填白色、黑色、紫色或红色）。",
+   "subject": "物理",
+   "tags": [
+    "双缝干涉实验"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "注射器读数未计胶管内气体体积；图线向下弯曲表示压强偏大，可能进气或温度升高。原题第（2）问将图（b）误印为图（a），已按图面更正并在此明示。",
+   "answer": "（1）C；（2）胶管内气体的体积；系统误差；（3）BC",
+   "checkpointTags": [
+    "实验：探究气体等温变化的规律",
+    "p 与 1/V 的线性图像",
+    "玻意耳定律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><text x=\"40\" y=\"60\" stroke=\"none\">图a 注射器、压强传感器、数据采集器、计算机</text><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">V</text><text x=\"78\" y=\"45\" stroke=\"none\">p的倒数</text><line x1=\"110\" y1=\"250\" x2=\"430\" y2=\"80\"/><text x=\"95\" y=\"275\" stroke=\"none\">-V1</text><text x=\"180\" y=\"60\" stroke=\"none\">图b 直线不过原点；图c 大体积端向下弯曲</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><text x=\"40\" y=\"60\" stroke=\"none\">图a 注射器、压强传感器、数据采集器、计算机</text><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">V</text><text x=\"78\" y=\"45\" stroke=\"none\">p的倒数</text><line x1=\"110\" y1=\"250\" x2=\"430\" y2=\"80\"/><text x=\"95\" y=\"275\" stroke=\"none\">-V1</text><text x=\"180\" y=\"60\" stroke=\"none\">图b 直线不过原点；图c 大体积端向下弯曲</text></g></svg>",
+   "id": "mock-xhs27-phys-09-q12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs27-phys-09",
+   "province": "未标注",
+   "score": 8,
+   "source": "小红书27批 f36-f37",
+   "stem": "（8 分）用气体压强传感器做探究气体等温变化的规律实验，装置由注射器、胶管、压强传感器、数据采集器和计算机组成。（1）关于该实验下列说法正确的是 ______；A. 实验时要测出封闭气体的质量 B. 为增加稳定性，需要用手握住注射器 C. 活塞和针筒之间的摩擦并不影响压强的测量 D. 为节约时间，实验时应快速推拉柱塞和读取数据。（2）A 组同学在操作规范、不漏气的前提下，测得多组压强 $p$ 和体积 $V$ 的数据并作出 $\\dfrac1p-V$ 图线，发现图线不通过坐标原点，如图（b）所示，图中横轴截距的绝对值代表的物理含义是 ______，实验中出现的误差属于 ______（选填系统误差或偶然误差）。（3）另一小组所做的实验中，画出的 $\\dfrac1p-V$ 图像如图（c）所示，大体积端图线向下弯曲，则图线发生弯曲的原因可能有 ______。A. 实验过程中有漏气现象 B. 实验过程中有进气现象 C. 实验过程中气体温度升高 D. 实验过程中气体温度降低。",
+   "subject": "物理",
+   "tags": [
+    "气体等温实验",
+    "系统误差"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "$B$ 点入射角为 $60$ 度且等于临界角；$D$ 点入射角正弦为 $\\dfrac12$，由折射定律求折射角正弦；光在玻璃中路程为 $\\dfrac{3\\sqrt3}{2}R$、速度为 $\\dfrac{\\sqrt3}{2}c$。",
+   "answer": "（1）$n=\\dfrac{2\\sqrt3}{3}$，$\\sin\\theta=\\dfrac{\\sqrt3}{3}$；（2）$t=\\dfrac{3R}{c}$",
+   "checkpointTags": [
+    "全反射的判断与综合计算",
+    "折射光路作图与角度计算",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><path d=\"M260 35 L150 190 L370 190 Z\" fill=\"none\"/><path d=\"M150 190 A110 110 0 0 0 370 190\" fill=\"none\"/><circle cx=\"260\" cy=\"190\" r=\"4\" fill=\"#111\"/><text x=\"265\" y=\"205\" stroke=\"none\">O</text><text x=\"185\" y=\"105\" stroke=\"none\">A</text><text x=\"335\" y=\"135\" stroke=\"none\">B</text><text x=\"335\" y=\"255\" stroke=\"none\">D</text><line x1=\"150\" y1=\"75\" x2=\"205\" y2=\"110\"/><line x1=\"205\" y1=\"110\" x2=\"330\" y2=\"140\"/><line x1=\"330\" y1=\"140\" x2=\"330\" y2=\"250\"/><line x1=\"330\" y1=\"250\" x2=\"355\" y2=\"290\"/><text x=\"120\" y=\"285\" stroke=\"none\">等边三角形边长2R，下方半圆半径R</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><path d=\"M260 35 L150 190 L370 190 Z\" fill=\"none\"/><path d=\"M150 190 A110 110 0 0 0 370 190\" fill=\"none\"/><circle cx=\"260\" cy=\"190\" r=\"4\" fill=\"#111\"/><text x=\"265\" y=\"205\" stroke=\"none\">O</text><text x=\"185\" y=\"105\" stroke=\"none\">A</text><text x=\"335\" y=\"135\" stroke=\"none\">B</text><text x=\"335\" y=\"255\" stroke=\"none\">D</text><line x1=\"150\" y1=\"75\" x2=\"205\" y2=\"110\"/><line x1=\"205\" y1=\"110\" x2=\"330\" y2=\"140\"/><line x1=\"330\" y1=\"140\" x2=\"330\" y2=\"250\"/><line x1=\"330\" y1=\"250\" x2=\"355\" y2=\"290\"/><text x=\"120\" y=\"285\" stroke=\"none\">等边三角形边长2R，下方半圆半径R</text></g></svg>",
+   "id": "mock-xhs27-phys-09-q13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs27-phys-09",
+   "province": "未标注",
+   "score": 10,
+   "source": "小红书27批 f37",
+   "stem": "（10 分）由玻璃制成的光学柱状组件的横截面可分为一个等边三角形和一个半圆形，半圆形的半径为 $R$，等边三角形边长为 $2R$。一束单色光在距上顶点 $0.5R$ 处的 $A$ 点垂直于左侧腰入射，恰好在另一腰面上的 $B$ 点发生全反射，反射光竖直向下，并从圆弧面上的 $D$ 点射出，射出时的折射角为 $\\theta$（未知），光在真空中的传播速度为 $c$。求：（1）玻璃对该单色光的折射率及 $D$ 点处折射角的正弦值 $\\sin\\theta$；（2）光在组件中从 $A$ 点射入至 $D$ 点射出过程的时间。",
+   "subject": "物理",
+   "tags": [
+    "全反射",
+    "折射率",
+    "光路"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "底座恰不离地时弹簧伸长量为 $0.2\\,\\mathrm{m}$，货物与平台平衡时弹簧压缩量为 $0.2\\,\\mathrm{m}$；再由自由落体、碰撞动量守恒和能量守恒求最大下落高度。",
+   "answer": "（1）最大振幅 $0.4\\,\\mathrm{m}$，弹簧最大形变量 $0.6\\,\\mathrm{m}$；（2）不能超过 $1.5\\,\\mathrm{m}$",
+   "checkpointTags": [
+    "简谐运动及其判定条件",
+    "动量守恒定律的内容与表达式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"220\" y=\"35\" width=\"90\" height=\"40\" fill=\"none\"/><text x=\"255\" y=\"60\" stroke=\"none\">m货物</text><rect x=\"205\" y=\"110\" width=\"120\" height=\"45\" fill=\"none\"/><text x=\"250\" y=\"140\" stroke=\"none\">m平台</text><path d=\"M265 155 l-18 18 l36 18 l-36 18 l18 18\" fill=\"none\"/><rect x=\"180\" y=\"230\" width=\"170\" height=\"40\" fill=\"none\"/><text x=\"250\" y=\"255\" stroke=\"none\">M底座</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"220\" y=\"35\" width=\"90\" height=\"40\" fill=\"none\"/><text x=\"255\" y=\"60\" stroke=\"none\">m货物</text><rect x=\"205\" y=\"110\" width=\"120\" height=\"45\" fill=\"none\"/><text x=\"250\" y=\"140\" stroke=\"none\">m平台</text><path d=\"M265 155 l-18 18 l36 18 l-36 18 l18 18\" fill=\"none\"/><rect x=\"180\" y=\"230\" width=\"170\" height=\"40\" fill=\"none\"/><text x=\"250\" y=\"255\" stroke=\"none\">M底座</text></g></svg>",
+   "id": "mock-xhs27-phys-09-q14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs27-phys-09",
+   "province": "未标注",
+   "score": 14,
+   "source": "小红书27批 f38",
+   "stem": "（14 分）某工厂在卸货时需要一个缓冲装置，货物落入平台卡槽并卡在一起，平台通过强力弹簧装置连在一个稳定底座上，已知底座质量 $M=200\\,\\mathrm{kg}$，平台质量 $m=100\\,\\mathrm{kg}$，假如货物质量也为 $m$，当货物落下后和平台结合在一起振动，最后逐渐停止，可认为刚开始时是简谐振动，振动过程中稳定底座始终没离开地面。$g$ 取 $10\\,\\mathrm{m\\cdot s^{-2}}$，弹簧始终在弹性限度内，劲度系数 $k=1.0\\times10^4\\,\\mathrm{N\\cdot m^{-1}}$，弹性势能公式 $E_p=\\dfrac12k\\Delta x^2$。求：（1）货物振动的最大振幅及弹簧最大形变量；（2）货物下落时离平台高度不能超过多少？",
+   "subject": "物理",
+   "tags": [
+    "简谐振动",
+    "碰撞",
+    "能量守恒"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "由两活塞平衡得 $p_A=\\dfrac43p_0$、$p_B=p_0$；升温中活塞 II 上升 $\\dfrac{L}{8}$、B 气体末压强 $\\dfrac53p_0$；系统对外做功 $\\dfrac{33p_0LS}{24}$，再用热力学第一定律。",
+   "answer": "（1）$p_B=p_0$；（2）$T_1=\\dfrac{15}{8}T_0$；（3）$\\Delta U=Q_1+Q_2-\\dfrac{33p_0LS}{24}$",
+   "checkpointTags": [
+    "关联气体问题：液柱与活塞分隔",
+    "状态方程的综合计算",
+    "热力学第一定律与符号规则"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"190\" y=\"40\" width=\"170\" height=\"240\" fill=\"none\"/><line x1=\"190\" y1=\"120\" x2=\"360\" y2=\"120\" stroke-width=\"5\"/><line x1=\"190\" y1=\"200\" x2=\"360\" y2=\"200\" stroke-width=\"5\"/><text x=\"160\" y=\"50\" stroke=\"none\">M N卡销</text><text x=\"150\" y=\"205\" stroke=\"none\">P Q卡销</text><text x=\"260\" y=\"165\" stroke=\"none\">A气体 L</text><text x=\"260\" y=\"245\" stroke=\"none\">B气体 L</text><text x=\"370\" y=\"85\" stroke=\"none\">活塞I距顶L</text><text x=\"370\" y=\"205\" stroke=\"none\">活塞II</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"190\" y=\"40\" width=\"170\" height=\"240\" fill=\"none\"/><line x1=\"190\" y1=\"120\" x2=\"360\" y2=\"120\" stroke-width=\"5\"/><line x1=\"190\" y1=\"200\" x2=\"360\" y2=\"200\" stroke-width=\"5\"/><text x=\"160\" y=\"50\" stroke=\"none\">M N卡销</text><text x=\"150\" y=\"205\" stroke=\"none\">P Q卡销</text><text x=\"260\" y=\"165\" stroke=\"none\">A气体 L</text><text x=\"260\" y=\"245\" stroke=\"none\">B气体 L</text><text x=\"370\" y=\"85\" stroke=\"none\">活塞I距顶L</text><text x=\"370\" y=\"205\" stroke=\"none\">活塞II</text></g></svg>",
+   "id": "mock-xhs27-phys-09-q15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs27-phys-09",
+   "province": "未标注",
+   "score": 16,
+   "source": "小红书27批 f39",
+   "stem": "（16 分）竖直放置的开口向上、导热性良好的气缸内通过活塞 I、活塞 II 封闭着气体 A、B，两活塞质量均为 $\\dfrac{p_0S}{3g}$，气缸内有厚度不计的卡销 $PQ$、$MN$，$PQ$ 离气缸底部距离为 $L$，$MN$ 在气缸顶部，气缸高度为 $3L$，横截面积为 $S$，重力加速度为 $g$，不计摩擦。初始状态，活塞 I 离气缸顶部距离为 $L$，活塞 II 在卡销 $PQ$ 处，受到卡销 $PQ$ 的弹力之和为 $\\dfrac23p_0S$，环境温度为 $T_0$，大气压强为 $p_0$，气体 A、B 气柱长均为 $L$。（1）求 B 气体的压强；（2）当环境温度缓慢升高至 $T_1$ 时，活塞 I 恰好上升至卡销 $MN$ 处，求 $T_1$；（3）在（2）的变化中，气体 A 吸收热量 $Q_1$，气体 B 吸收热量 $Q_2$，求气体 A、B 构成的系统内能的变化量。",
+   "subject": "物理",
+   "tags": [
+    "关联气体",
+    "活塞卡销",
+    "热力学第一定律"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

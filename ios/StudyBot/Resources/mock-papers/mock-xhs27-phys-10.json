@@ -1,0 +1,169 @@
+{
+ "answerNote": "原卷仅存第1至5题完整题面（f28-f29），第6题题面截断、其后试题页缺失；参考答案页（f30-f31）含第1至15题答案。本文件只收录完整可见的第1至5题，逐题独立求解与原答案一致，收录分值合计20分，卷面总分100分；缺失题目不编造、不收录。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs27-phys-10",
+  "province": "广东",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "频率越高波长越短、衍射越不明显；电磁波可在真空中传播，传播方向与电场、磁场方向均垂直。",
+   "answer": "B",
+   "checkpointTags": [
+    "电磁波谱各波段的特性与应用综合",
+    "波长、频率与波速"
+   ],
+   "id": "mock-xhs27-phys-10-q01",
+   "no": "1",
+   "options": [
+    "A. 5G 和 6G 使用的无线电波均需要在介质中才能传播",
+    "B. 6G 使用的无线电波波长比 5G 更短",
+    "C. 6G 使用的无线电波比 5G 更容易绕过障碍物",
+    "D. 无线电波传播方向与其周期性变化的磁场方向相同"
+   ],
+   "paperId": "mock-xhs27-phys-10",
+   "province": "广东",
+   "score": 4,
+   "source": "小红书27批 f28",
+   "stem": "2025 年 4 月 12 日，全球首个 6G 通感融合外场试验网公开亮相，实现了空天地一体化网络的初步验证。6G 使用的无线电波频率在 $100\\,\\mathrm{GHz}$ 以上，比 5G 更高，相同时间传递的信息量更大。下列关于无线电波的说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "电磁波",
+    "波长频率"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "等压线斜率与压强成反比；温度越高速率分布峰值右移；分子力大小从 $r_0$ 增大时先增大后减小；折线是炭微粒位置连线而非分子轨迹。",
+   "answer": "B",
+   "checkpointTags": [
+    "盖-吕萨克定律",
+    "速率分布规律：中间多、两头少",
+    "分子力随距离的变化 F-r 图像",
+    "布朗运动及其特点"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><text x=\"40\" y=\"55\" stroke=\"none\">甲 V-T：图线1斜率大于图线2</text><text x=\"40\" y=\"105\" stroke=\"none\">乙 速率分布：图线2峰值右移且较平坦</text><text x=\"40\" y=\"155\" stroke=\"none\">丙 分子力随距离变化，r0处为零</text><text x=\"40\" y=\"205\" stroke=\"none\">丁 炭微粒位置折线</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><text x=\"40\" y=\"55\" stroke=\"none\">甲 V-T：图线1斜率大于图线2</text><text x=\"40\" y=\"105\" stroke=\"none\">乙 速率分布：图线2峰值右移且较平坦</text><text x=\"40\" y=\"155\" stroke=\"none\">丙 分子力随距离变化，r0处为零</text><text x=\"40\" y=\"205\" stroke=\"none\">丁 炭微粒位置折线</text></g></svg>",
+   "id": "mock-xhs27-phys-10-q02",
+   "no": "2",
+   "options": [
+    "A. 图甲中，图线①对应的气体压强较高",
+    "B. 图乙中，图线②对应的气体温度较高",
+    "C. 图丙中，分子间距离从 $r_0$ 增大的过程中，分子力先减小后增大",
+    "D. 图丁说明分子在相隔的时间内沿直线运动"
+   ],
+   "paperId": "mock-xhs27-phys-10",
+   "province": "广东",
+   "score": 4,
+   "source": "小红书27批 f28",
+   "stem": "物理学常用图像或示意图描述现象及其规律，甲图是一定质量理想气体的等压变化 $V-T$ 图像，图线①斜率大于图线②；乙图是氧气分子的速率分布规律图像，图线②峰值右移且较平坦；丙图是分子间作用力随分子间距的变化图像；丁图是悬浮在水中的炭微粒每隔一定时间的位置折线图。下列对四幅图的说法中，正确的是",
+   "subject": "物理",
+   "tags": [
+    "气体图像",
+    "速率分布",
+    "分子力",
+    "布朗运动"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "大量原子可辐射六种光子，其中可见光两种；能量大于锌逸出功的光子有跃迁到基态的三种。",
+   "answer": "D",
+   "checkpointTags": [
+    "跃迁种数与谱线条数",
+    "光电效应综合计算",
+    "发生明显衍射的条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><text x=\"60\" y=\"55\" stroke=\"none\">n=5 -0.54eV，n=4 -0.85eV</text><text x=\"60\" y=\"95\" stroke=\"none\">n=3 -1.51eV，n=2 -3.40eV</text><text x=\"60\" y=\"170\" stroke=\"none\">n=1 -13.6eV</text><line x1=\"260\" y1=\"50\" x2=\"460\" y2=\"50\"/><line x1=\"260\" y1=\"90\" x2=\"460\" y2=\"90\"/><line x1=\"260\" y1=\"165\" x2=\"460\" y2=\"165\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><text x=\"60\" y=\"55\" stroke=\"none\">n=5 -0.54eV，n=4 -0.85eV</text><text x=\"60\" y=\"95\" stroke=\"none\">n=3 -1.51eV，n=2 -3.40eV</text><text x=\"60\" y=\"170\" stroke=\"none\">n=1 -13.6eV</text><line x1=\"260\" y1=\"50\" x2=\"460\" y2=\"50\"/><line x1=\"260\" y1=\"90\" x2=\"460\" y2=\"90\"/><line x1=\"260\" y1=\"165\" x2=\"460\" y2=\"165\"/></g></svg>",
+   "id": "mock-xhs27-phys-10-q03",
+   "no": "3",
+   "options": [
+    "A. 最多可辐射出 $3$ 种不同频率的光子",
+    "B. 最多可辐射出 $3$ 种不同频率的可见光",
+    "C. 从 $n=4$ 向 $n=1$ 能级跃迁发出的光最容易发生衍射",
+    "D. 辐射出的不同频率的光子最多有 $3$ 种能使锌发生光电效应"
+   ],
+   "paperId": "mock-xhs27-phys-10",
+   "province": "广东",
+   "score": 4,
+   "source": "小红书27批 f28-f29",
+   "stem": "氢原子能级中 $n=1$、$2$、$3$、$4$、$5$ 能级能量分别为 $-13.6\\,\\mathrm{eV}$、$-3.40\\,\\mathrm{eV}$、$-1.51\\,\\mathrm{eV}$、$-0.85\\,\\mathrm{eV}$、$-0.54\\,\\mathrm{eV}$，现有大量氢原子从 $n=4$ 能级自发向低能级跃迁。已知金属锌的逸出功为 $3.34\\,\\mathrm{eV}$，可见光的光子能量范围为 $1.62\\sim3.11\\,\\mathrm{eV}$。则大量氢原子跃迁时",
+   "subject": "物理",
+   "tags": [
+    "能级跃迁",
+    "光电效应",
+    "衍射"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "X 为贝塔电子，来自核内中子转化；衰变放能说明产物比结合能较大；半衰期与温度无关。",
+   "answer": "C",
+   "checkpointTags": [
+    "α 衰变与 β 衰变",
+    "比结合能与比结合能曲线",
+    "半衰期"
+   ],
+   "id": "mock-xhs27-phys-10-q04",
+   "no": "4",
+   "options": [
+    "A. X 来自碳原子的核外电子",
+    "B. ${}^{14}_{6}\\mathrm{C}$ 衰变过程属于重核裂变",
+    "C. ${}^{14}_{6}\\mathrm{C}$ 的比结合能小于 ${}^{14}_{7}\\mathrm{N}$ 的比结合能",
+    "D. 如果温度升高，${}^{14}_{6}\\mathrm{C}$ 的半衰期会变短"
+   ],
+   "paperId": "mock-xhs27-phys-10",
+   "province": "广东",
+   "score": 4,
+   "source": "小红书27批 f29",
+   "stem": "2025 年 3 月 9 日，国内首款碳-14 微型核电池烛龙一号正式发布。${}^{14}_{6}\\mathrm{C}$ 具有放射性，半衰期长达 $5730$ 年，理论上可为脑机接口、心脏起搏器等植入式设备提供永久能源。${}^{14}_{6}\\mathrm{C}$ 衰变方程为 ${}^{14}_{6}\\mathrm{C}\\rightarrow{}^{14}_{7}\\mathrm{N}+\\mathrm{X}$，则",
+   "subject": "物理",
+   "tags": [
+    "贝塔衰变",
+    "比结合能",
+    "半衰期"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "电动势有效值为 $220\\,\\mathrm{V}$，但内阻分压使电压表示数小于 $220\\,\\mathrm{V}$；表达式应为 $e=220\\sqrt2\\sin100\\pi t\\,\\mathrm{V}$；中性面处电动势为零；最大值与转速成正比。",
+   "answer": "D",
+   "checkpointTags": [
+    "交变电流的产生原理",
+    "交变电流的表达式",
+    "交变电流的四值辨析与电表读数"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">t</text><text x=\"78\" y=\"45\" stroke=\"none\">e</text><path d=\"M70 150 C120 70 180 70 230 150 C280 230 340 230 390 150\" fill=\"none\"/><text x=\"35\" y=\"85\" stroke=\"none\">220√2 V</text><text x=\"220\" y=\"275\" stroke=\"none\">1</text><text x=\"380\" y=\"275\" stroke=\"none\">2</text><text x=\"250\" y=\"290\" stroke=\"none\">t单位 0.01s</text><text x=\"60\" y=\"40\" stroke=\"none\">发电机、交流电压表、小灯泡串联，内阻不可忽略</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">t</text><text x=\"78\" y=\"45\" stroke=\"none\">e</text><path d=\"M70 150 C120 70 180 70 230 150 C280 230 340 230 390 150\" fill=\"none\"/><text x=\"35\" y=\"85\" stroke=\"none\">220√2 V</text><text x=\"220\" y=\"275\" stroke=\"none\">1</text><text x=\"380\" y=\"275\" stroke=\"none\">2</text><text x=\"250\" y=\"290\" stroke=\"none\">t单位 0.01s</text><text x=\"60\" y=\"40\" stroke=\"none\">发电机、交流电压表、小灯泡串联，内阻不可忽略</text></g></svg>",
+   "id": "mock-xhs27-phys-10-q05",
+   "no": "5",
+   "options": [
+    "A. 交流电压表的示数为 $220\\,\\mathrm{V}$",
+    "B. 电动势表达式为 $e=220\\sin100\\pi t\\,\\mathrm{V}$",
+    "C. 当线圈转动至中性面位置时，线圈的电动势为最大值",
+    "D. 若线圈的转速提升至原来的两倍，其电动势的最大值也将变为原来的两倍"
+   ],
+   "paperId": "mock-xhs27-phys-10",
+   "province": "广东",
+   "score": 4,
+   "source": "小红书27批 f29",
+   "stem": "一台小型发电机与交流电压表、小灯泡串联连接，发电机产生的电动势随时间变化的规律为正弦曲线，最大值 $220\\sqrt2\\,\\mathrm{V}$、周期 $2\\times10^{-2}\\,\\mathrm{s}$，发电机内阻不可忽略，交流电压表视为理想电压表，则",
+   "subject": "物理",
+   "tags": [
+    "交变电流",
+    "发电机",
+    "有效值"
+   ],
+   "type": "单选题",
+   "year": 2026
+  }
+ ]
+}

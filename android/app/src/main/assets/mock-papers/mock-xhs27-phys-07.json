@@ -1,0 +1,423 @@
+{
+ "answerNote": "原卷含答案（f50-f52）；逐题独立求解与原答案一致。第8、10、13题各有 A、B 选做题，本文件两题均收录并以 id 后缀 a、b 区分，计分时每组只计一题，卷面总分100分。原答案两处编号误印已在对应题解析中明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs27-phys-07",
+  "province": "未标注",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "两时刻位移大小相等、方向相反，速度大小相等且方向相同；加速度与回复力方向相反。",
+   "answer": "B",
+   "checkpointTags": [
+    "简谐运动的位移-时间图像",
+    "简谐运动及其判定条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">t</text><text x=\"78\" y=\"45\" stroke=\"none\">x</text><path d=\"M70 150 C120 40 180 40 220 150 C260 260 330 260 370 150\" fill=\"none\"/><text x=\"35\" y=\"75\" stroke=\"none\">A</text><text x=\"20\" y=\"115\" stroke=\"none\">0.5A</text><text x=\"15\" y=\"195\" stroke=\"none\">-0.5A</text><text x=\"195\" y=\"275\" stroke=\"none\">t₁</text><text x=\"230\" y=\"140\" stroke=\"none\">t₂</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">t</text><text x=\"78\" y=\"45\" stroke=\"none\">x</text><path d=\"M70 150 C120 40 180 40 220 150 C260 260 330 260 370 150\" fill=\"none\"/><text x=\"35\" y=\"75\" stroke=\"none\">A</text><text x=\"20\" y=\"115\" stroke=\"none\">0.5A</text><text x=\"15\" y=\"195\" stroke=\"none\">-0.5A</text><text x=\"195\" y=\"275\" stroke=\"none\">t₁</text><text x=\"230\" y=\"140\" stroke=\"none\">t₂</text></g></svg>",
+   "id": "mock-xhs27-phys-07-q02",
+   "no": "2",
+   "options": [
+    "A. 位移",
+    "B. 速度",
+    "C. 加速度",
+    "D. 回复力"
+   ],
+   "paperId": "mock-xhs27-phys-07",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书27批 f44",
+   "stem": "简谐运动图像中，$t_1$ 时刻位移为 $0.5A$ 且质点向负方向运动，$t_2$ 时刻位移为 $-0.5A$ 且质点也向负方向运动。在 $t_1$ 和 $t_2$ 时刻，运动质点具有相同的物理量为",
+   "subject": "物理",
+   "tags": [
+    "简谐运动",
+    "振动图像"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "每周期正弦段等效电流为 $4\\,\\mathrm{A}$、时长 $0.04\\,\\mathrm{s}$，恒定段电流 $2\\,\\mathrm{A}$、时长 $0.02\\,\\mathrm{s}$，每周期热量 $1.44\\,\\mathrm{J}$，一分钟 $1000$ 个周期共 $1440\\,\\mathrm{J}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "交变电流的图像",
+    "焦耳定律 Q=I²Rt 与热功率 P热=I²R"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">t</text><text x=\"78\" y=\"45\" stroke=\"none\">i</text><path d=\"M70 150 C100 230 150 230 180 150\" fill=\"none\"/><path d=\"M240 150 C270 230 320 230 350 150\" fill=\"none\"/><line x1=\"180\" y1=\"110\" x2=\"240\" y2=\"110\"/><line x1=\"350\" y1=\"110\" x2=\"410\" y2=\"110\"/><text x=\"35\" y=\"115\" stroke=\"none\">2A</text><text x=\"5\" y=\"225\" stroke=\"none\">-4√2 A</text><text x=\"175\" y=\"275\" stroke=\"none\">2</text><text x=\"235\" y=\"275\" stroke=\"none\">3</text><text x=\"345\" y=\"275\" stroke=\"none\">5</text><text x=\"405\" y=\"275\" stroke=\"none\">6</text><text x=\"280\" y=\"290\" stroke=\"none\">t单位 0.01s</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">t</text><text x=\"78\" y=\"45\" stroke=\"none\">i</text><path d=\"M70 150 C100 230 150 230 180 150\" fill=\"none\"/><path d=\"M240 150 C270 230 320 230 350 150\" fill=\"none\"/><line x1=\"180\" y1=\"110\" x2=\"240\" y2=\"110\"/><line x1=\"350\" y1=\"110\" x2=\"410\" y2=\"110\"/><text x=\"35\" y=\"115\" stroke=\"none\">2A</text><text x=\"5\" y=\"225\" stroke=\"none\">-4√2 A</text><text x=\"175\" y=\"275\" stroke=\"none\">2</text><text x=\"235\" y=\"275\" stroke=\"none\">3</text><text x=\"345\" y=\"275\" stroke=\"none\">5</text><text x=\"405\" y=\"275\" stroke=\"none\">6</text><text x=\"280\" y=\"290\" stroke=\"none\">t单位 0.01s</text></g></svg>",
+   "id": "mock-xhs27-phys-07-q03",
+   "no": "3",
+   "options": [
+    "A. $1440\\,\\mathrm{J}$",
+    "B. $480\\,\\mathrm{J}$",
+    "C. $1220\\,\\mathrm{J}$",
+    "D. $600\\,\\mathrm{J}$"
+   ],
+   "paperId": "mock-xhs27-phys-07",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书27批 f44",
+   "stem": "某一交变电流的 $i-t$ 图像周期为 $6\\times10^{-2}\\,\\mathrm{s}$：$0\\sim2\\times10^{-2}\\,\\mathrm{s}$ 与 $3\\times10^{-2}\\sim5\\times10^{-2}\\,\\mathrm{s}$ 为负向半个正弦波，峰值为 $4\\sqrt2\\,\\mathrm{A}$；$2\\times10^{-2}\\sim3\\times10^{-2}\\,\\mathrm{s}$ 与 $5\\times10^{-2}\\sim6\\times10^{-2}\\,\\mathrm{s}$ 电流恒为 $2\\,\\mathrm{A}$。当该交变电流通过 $R=2\\,\\Omega$ 电阻时，一分钟内该电阻产生的热量为",
+   "subject": "物理",
+   "tags": [
+    "交变电流",
+    "焦耳热",
+    "有效值"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "波源起振向上；相邻质点间距为八分之一波长，$P_2$ 在四分之一周期时起振，到二分之一周期时到达最大位移处速度为零；$P_1$ 与 $P_3$ 并非反相；$P_2$ 在 $0\\sim T$ 内只振动四分之三周期，路程为 $3A$。",
+   "answer": "B",
+   "checkpointTags": [
+    "由波形图读取波长、振幅与位移",
+    "波长、频率与波速"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">x</text><text x=\"78\" y=\"45\" stroke=\"none\">y</text><path d=\"M70 220 C140 220 180 150 240 110 C300 75 380 110 430 150\" fill=\"none\"/><text x=\"60\" y=\"245\" stroke=\"none\">P0 -A</text><text x=\"150\" y=\"245\" stroke=\"none\">P2 0</text><text x=\"230\" y=\"95\" stroke=\"none\">P4 A</text><text x=\"410\" y=\"175\" stroke=\"none\">P6波前</text><text x=\"270\" y=\"40\" stroke=\"none\">t=0.75T 间距相等</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">x</text><text x=\"78\" y=\"45\" stroke=\"none\">y</text><path d=\"M70 220 C140 220 180 150 240 110 C300 75 380 110 430 150\" fill=\"none\"/><text x=\"60\" y=\"245\" stroke=\"none\">P0 -A</text><text x=\"150\" y=\"245\" stroke=\"none\">P2 0</text><text x=\"230\" y=\"95\" stroke=\"none\">P4 A</text><text x=\"410\" y=\"175\" stroke=\"none\">P6波前</text><text x=\"270\" y=\"40\" stroke=\"none\">t=0.75T 间距相等</text></g></svg>",
+   "id": "mock-xhs27-phys-07-q05",
+   "no": "5",
+   "options": [
+    "A. 波源起振方向沿 $y$ 轴负方向",
+    "B. $t=\\dfrac12T$ 时，质点 $P_2$ 的速度为 $0$",
+    "C. 质点 $P_1$ 和 $P_3$ 起振后，任意时刻位移大小相等，方向相反",
+    "D. 在 $0\\sim T$ 这段时间内，质点 $P_2$ 运动的路程为 $4A$"
+   ],
+   "paperId": "mock-xhs27-phys-07",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书27批 f44",
+   "stem": "$xOy$ 坐标系中 $P_0$ 处波源振动 $t=\\dfrac34T$ 后形成的简谐横波，振幅为 $A$、周期为 $T$，$P_0\\sim P_9$ 为横波上间距相等的质点。此时 $P_0$ 位移为 $-A$，$P_2$ 位移为零，$P_4$ 位移为 $A$，波前到达 $P_6$。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "机械波",
+    "波形图",
+    "质点振动"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "两个翅膀单位时间推动空气质量为 $2S\\rho v$，由动量定理悬停时 $2S\\rho v²=mg$，蜂鸟质量为 $\\dfrac{2S\\rho v²}{g}$，故只有 A 正确。",
+   "answer": "A",
+   "checkpointTags": [
+    "动量定理的内容与应用流程",
+    "动量的变化量 Δp"
+   ],
+   "id": "mock-xhs27-phys-07-q06",
+   "no": "6",
+   "options": [
+    "A. 单位时间内翅膀拍动空气的质量为 $2S\\rho v$",
+    "B. 单位时间内翅膀拍动空气的质量为 $S\\rho v²$",
+    "C. 蜂鸟的质量为 $\\dfrac{S\\rho v²}{g}$",
+    "D. 蜂鸟的质量为 $\\dfrac{2S\\rho v^3}{g}$"
+   ],
+   "paperId": "mock-xhs27-phys-07",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书27批 f44-f45",
+   "stem": "蜂鸟可以通过快速拍打翅膀，使自己悬停在一朵花的前面。假设蜂鸟单个翅膀扇动空气的面积为 $S$，翅膀扇动对空气的作用力效果与翅膀用速度 $v$ 平推空气的效果相同。已知空气密度为 $\\rho$，重力加速度大小为 $g$，则",
+   "subject": "物理",
+   "tags": [
+    "动量定理",
+    "流体模型"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "感应电动势 $E=S\\dfrac{B_0}{t_0}$，电流为逆时针方向，流过 $R$ 由 $a$ 到 $b$；$cd$ 边电流向左，安培力向下；$U_{ab}$ 大小为电动势的三分之二。",
+   "answer": "D",
+   "checkpointTags": [
+    "法拉第电磁感应定律",
+    "楞次定律的内容",
+    "安培力的大小"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"90\" y=\"50\" width=\"180\" height=\"150\" fill=\"none\" stroke-dasharray=\"6\"/><text x=\"75\" y=\"45\" stroke=\"none\">d</text><text x=\"275\" y=\"45\" stroke=\"none\">c</text><text x=\"150\" y=\"110\" stroke=\"none\">× × ×</text><text x=\"150\" y=\"150\" stroke=\"none\">× × ×</text><line x1=\"140\" y1=\"200\" x2=\"140\" y2=\"240\"/><line x1=\"220\" y1=\"200\" x2=\"220\" y2=\"240\"/><rect x=\"140\" y=\"235\" width=\"80\" height=\"18\" fill=\"white\"/><text x=\"170\" y=\"250\" stroke=\"none\">R</text><text x=\"115\" y=\"250\" stroke=\"none\">a</text><text x=\"235\" y=\"250\" stroke=\"none\">b</text><line x1=\"340\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"340\" y1=\"250\" x2=\"340\" y2=\"60\"/><line x1=\"340\" y1=\"180\" x2=\"430\" y2=\"110\"/><line x1=\"430\" y1=\"110\" x2=\"470\" y2=\"110\"/><text x=\"295\" y=\"185\" stroke=\"none\">B₀</text><text x=\"290\" y=\"115\" stroke=\"none\">2B0</text><text x=\"420\" y=\"275\" stroke=\"none\">t₀</text><text x=\"350\" y=\"80\" stroke=\"none\">B-t</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"90\" y=\"50\" width=\"180\" height=\"150\" fill=\"none\" stroke-dasharray=\"6\"/><text x=\"75\" y=\"45\" stroke=\"none\">d</text><text x=\"275\" y=\"45\" stroke=\"none\">c</text><text x=\"150\" y=\"110\" stroke=\"none\">× × ×</text><text x=\"150\" y=\"150\" stroke=\"none\">× × ×</text><line x1=\"140\" y1=\"200\" x2=\"140\" y2=\"240\"/><line x1=\"220\" y1=\"200\" x2=\"220\" y2=\"240\"/><rect x=\"140\" y=\"235\" width=\"80\" height=\"18\" fill=\"white\"/><text x=\"170\" y=\"250\" stroke=\"none\">R</text><text x=\"115\" y=\"250\" stroke=\"none\">a</text><text x=\"235\" y=\"250\" stroke=\"none\">b</text><line x1=\"340\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"340\" y1=\"250\" x2=\"340\" y2=\"60\"/><line x1=\"340\" y1=\"180\" x2=\"430\" y2=\"110\"/><line x1=\"430\" y1=\"110\" x2=\"470\" y2=\"110\"/><text x=\"295\" y=\"185\" stroke=\"none\">B₀</text><text x=\"290\" y=\"115\" stroke=\"none\">2B0</text><text x=\"420\" y=\"275\" stroke=\"none\">t₀</text><text x=\"350\" y=\"80\" stroke=\"none\">B-t</text></g></svg>",
+   "id": "mock-xhs27-phys-07-q08a",
+   "no": "8",
+   "options": [
+    "A. 流过电阻 $R$ 的感应电流方向由 $b$ 到 $a$",
+    "B. 线框 $cd$ 边受到的安培力方向向上",
+    "C. 感应电动势大小为 $\\dfrac{2B_0S}{t_0}$",
+    "D. $a$、$b$ 间的电压大小为 $\\dfrac{2B_0S}{3t_0}$"
+   ],
+   "paperId": "mock-xhs27-phys-07",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书27批 f45",
+   "stem": "（A 题）虚线区域有垂直纸面向里的匀强磁场，磁感应强度由 $B_0$ 线性增大到 $2B_0$，历时 $t_0$。面积为 $S$ 的单匝金属线框固定在磁场中，线框上边为 $cd$（$d$ 左、$c$ 右），下端经电阻 $R$ 相连，$R$ 左端为 $a$、右端为 $b$。若金属线框的电阻为 $\\dfrac{R}{2}$，不考虑金属线框的形状变化，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "电磁感应",
+    "楞次定律",
+    "安培力"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$n=2$ 跃迁到基态光子能量为 $4.9\\,\\mathrm{eV}$，逸出功为 $4.9\\,\\mathrm{eV}$；一群 $n=3$ 原子可发出 $2.8\\,\\mathrm{eV}$、$4.9\\,\\mathrm{eV}$、$7.7\\,\\mathrm{eV}$ 三种光子，其中后两种可引发光电效应；正向电压不能使电流为零。",
+   "answer": "B",
+   "checkpointTags": [
+    "光电效应现象与实验规律",
+    "能级跃迁与光子能量",
+    "爱因斯坦光电效应方程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"80\" y=\"60\" width=\"220\" height=\"90\" rx=\"40\" fill=\"none\"/><text x=\"95\" y=\"110\" stroke=\"none\">K阴极</text><text x=\"240\" y=\"110\" stroke=\"none\">A阳极</text><line x1=\"150\" y1=\"20\" x2=\"110\" y2=\"70\"/><text x=\"155\" y=\"35\" stroke=\"none\">光</text><circle cx=\"190\" cy=\"220\" r=\"22\" fill=\"white\"/><text x=\"183\" y=\"227\" stroke=\"none\">G</text><line x1=\"110\" y1=\"150\" x2=\"110\" y2=\"260\"/><line x1=\"280\" y1=\"150\" x2=\"280\" y2=\"260\"/><text x=\"340\" y=\"60\" stroke=\"none\">n=4 -1.6eV</text><text x=\"340\" y=\"95\" stroke=\"none\">n=3 -2.7eV</text><text x=\"340\" y=\"140\" stroke=\"none\">n=2 -5.5eV</text><text x=\"340\" y=\"220\" stroke=\"none\">n=1 -10.4eV</text><line x1=\"330\" y1=\"55\" x2=\"500\" y2=\"55\"/><line x1=\"330\" y1=\"90\" x2=\"500\" y2=\"90\"/><line x1=\"330\" y1=\"135\" x2=\"500\" y2=\"135\"/><line x1=\"330\" y1=\"215\" x2=\"500\" y2=\"215\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"80\" y=\"60\" width=\"220\" height=\"90\" rx=\"40\" fill=\"none\"/><text x=\"95\" y=\"110\" stroke=\"none\">K阴极</text><text x=\"240\" y=\"110\" stroke=\"none\">A阳极</text><line x1=\"150\" y1=\"20\" x2=\"110\" y2=\"70\"/><text x=\"155\" y=\"35\" stroke=\"none\">光</text><circle cx=\"190\" cy=\"220\" r=\"22\" fill=\"white\"/><text x=\"183\" y=\"227\" stroke=\"none\">G</text><line x1=\"110\" y1=\"150\" x2=\"110\" y2=\"260\"/><line x1=\"280\" y1=\"150\" x2=\"280\" y2=\"260\"/><text x=\"340\" y=\"60\" stroke=\"none\">n=4 -1.6eV</text><text x=\"340\" y=\"95\" stroke=\"none\">n=3 -2.7eV</text><text x=\"340\" y=\"140\" stroke=\"none\">n=2 -5.5eV</text><text x=\"340\" y=\"220\" stroke=\"none\">n=1 -10.4eV</text><line x1=\"330\" y1=\"55\" x2=\"500\" y2=\"55\"/><line x1=\"330\" y1=\"90\" x2=\"500\" y2=\"90\"/><line x1=\"330\" y1=\"135\" x2=\"500\" y2=\"135\"/><line x1=\"330\" y1=\"215\" x2=\"500\" y2=\"215\"/></g></svg>",
+   "id": "mock-xhs27-phys-07-q08b",
+   "no": "8",
+   "options": [
+    "A. 该金属的逸出功 $W_0=5.5\\,\\mathrm{eV}$",
+    "B. 用一群处于 $n=3$ 能级的汞原子跃迁发出的光子照射该金属，一定能发生光电效应",
+    "C. 一群处于 $n=3$ 能级的汞原子跃迁发出的光子种类只有两种",
+    "D. 用一群处于 $n=3$ 能级的汞原子跃迁发出的光子照射该金属时，将滑动变阻器的滑动端移动到合适位置，可使电路中电流表示数为零"
+   ],
+   "paperId": "mock-xhs27-phys-07",
+   "province": "未标注",
+   "score": 4,
+   "source": "小红书27批 f45",
+   "stem": "（B 题）研究光电效应的电路中阴极 $K$ 受光照射、阳极 $A$ 收集光电子，电源只能提供正向电压。汞原子能级：$n=1$ 为 $-10.4\\,\\mathrm{eV}$，$n=2$ 为 $-5.5\\,\\mathrm{eV}$，$n=3$ 为 $-2.7\\,\\mathrm{eV}$，$n=4$ 为 $-1.6\\,\\mathrm{eV}$。若用处于 $n=2$ 能级的汞原子跃迁发出的光子照射某种金属，恰好可以使它发生光电效应，则",
+   "subject": "物理",
+   "tags": [
+    "光电效应",
+    "能级跃迁"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "升压后电压 $5000\\,\\mathrm{V}$，输电电流 $20\\,\\mathrm{A}$，导线电压损失 $160\\,\\mathrm{V}$、功率损失 $3200\\,\\mathrm{W}$；降压变压器原线圈电压 $4840\\,\\mathrm{V}$，匝数比 $22:1$；用户增多使导线电压损失增大，输出电压减小。",
+   "answer": "BD",
+   "checkpointTags": [
+    "变压器的构造与原理",
+    "远距离输电的模型与计算",
+    "输电线上的功率损失"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"40\" y=\"90\" width=\"70\" height=\"110\" fill=\"none\"/><text x=\"50\" y=\"150\" stroke=\"none\">发电机</text><text x=\"120\" y=\"150\" stroke=\"none\">n1:n2=1:20</text><rect x=\"240\" y=\"80\" width=\"90\" height=\"18\" fill=\"white\"/><text x=\"245\" y=\"70\" stroke=\"none\">导线8Ω</text><text x=\"345\" y=\"150\" stroke=\"none\">n3:n4</text><rect x=\"430\" y=\"90\" width=\"60\" height=\"110\" fill=\"none\"/><text x=\"440\" y=\"150\" stroke=\"none\">用户</text><line x1=\"110\" y1=\"100\" x2=\"430\" y2=\"100\"/><line x1=\"110\" y1=\"190\" x2=\"430\" y2=\"190\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"40\" y=\"90\" width=\"70\" height=\"110\" fill=\"none\"/><text x=\"50\" y=\"150\" stroke=\"none\">发电机</text><text x=\"120\" y=\"150\" stroke=\"none\">n1:n2=1:20</text><rect x=\"240\" y=\"80\" width=\"90\" height=\"18\" fill=\"white\"/><text x=\"245\" y=\"70\" stroke=\"none\">导线8Ω</text><text x=\"345\" y=\"150\" stroke=\"none\">n3:n4</text><rect x=\"430\" y=\"90\" width=\"60\" height=\"110\" fill=\"none\"/><text x=\"440\" y=\"150\" stroke=\"none\">用户</text><line x1=\"110\" y1=\"100\" x2=\"430\" y2=\"100\"/><line x1=\"110\" y1=\"190\" x2=\"430\" y2=\"190\"/></g></svg>",
+   "id": "mock-xhs27-phys-07-q09",
+   "no": "9",
+   "options": [
+    "A. 输电导线上损失的电压 $80\\,\\mathrm{V}$",
+    "B. 输电导线上损失的功率为 $3200\\,\\mathrm{W}$",
+    "C. 降压变压器原、副线圈的匝数比 $20:1$",
+    "D. 若用户增多，则降压变压器输出电压减小"
+   ],
+   "paperId": "mock-xhs27-phys-07",
+   "province": "未标注",
+   "score": 5,
+   "source": "小红书27批 f46",
+   "stem": "一台发电机通过升压和降压变压器给用户供电。已知发电机的输出电压为 $250\\,\\mathrm{V}$，升压变压器原、副线圈的匝数比是 $1:20$，两变压器之间输电导线的总电阻为 $8\\,\\Omega$，向用户供 $220\\,\\mathrm{V}$ 交流电，若变压器是理想变压器，当发电机的输出电功率为 $100\\,\\mathrm{kW}$ 时，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "变压器",
+    "远距离输电"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "波长 $8\\,\\mathrm{m}$、周期 $4\\,\\mathrm{s}$，波速 $2\\,\\mathrm{m\\cdot s^{-1}}$；由 $Q$ 点振动方向和波形斜率判断波沿正方向传播；质点只在平衡位置附近振动，不随波迁移。",
+   "answer": "BC",
+   "checkpointTags": [
+    "由波形图读取波长、振幅与位移",
+    "波长、频率与波速"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">x</text><text x=\"78\" y=\"45\" stroke=\"none\">y</text><path d=\"M70 150 C120 60 180 60 230 150 C280 240 330 240 380 150\" fill=\"none\"/><text x=\"130\" y=\"70\" stroke=\"none\">P 13cm x=2m</text><text x=\"225\" y=\"140\" stroke=\"none\">Q x=4m</text><text x=\"290\" y=\"255\" stroke=\"none\">R -13cm x=6m</text><text x=\"375\" y=\"140\" stroke=\"none\">S x=8m</text><text x=\"90\" y=\"40\" stroke=\"none\">t=4s波形；Q振动 T=4s 振幅13cm</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">x</text><text x=\"78\" y=\"45\" stroke=\"none\">y</text><path d=\"M70 150 C120 60 180 60 230 150 C280 240 330 240 380 150\" fill=\"none\"/><text x=\"130\" y=\"70\" stroke=\"none\">P 13cm x=2m</text><text x=\"225\" y=\"140\" stroke=\"none\">Q x=4m</text><text x=\"290\" y=\"255\" stroke=\"none\">R -13cm x=6m</text><text x=\"375\" y=\"140\" stroke=\"none\">S x=8m</text><text x=\"90\" y=\"40\" stroke=\"none\">t=4s波形；Q振动 T=4s 振幅13cm</text></g></svg>",
+   "id": "mock-xhs27-phys-07-q10a",
+   "no": "10",
+   "options": [
+    "A. 该波的波速为 $4\\,\\mathrm{m\\cdot s^{-1}}$",
+    "B. 波沿 $x$ 轴正方向传播",
+    "C. 质点 $Q$ 振幅为 $13\\,\\mathrm{cm}$",
+    "D. 质点 $P$ 经过 $1\\,\\mathrm{s}$ 沿 $x$ 轴正方向移动 $2\\,\\mathrm{m}$"
+   ],
+   "paperId": "mock-xhs27-phys-07",
+   "province": "未标注",
+   "score": 5,
+   "source": "小红书27批 f46",
+   "stem": "（A 题）一列沿 $x$ 轴传播的横波，在 $t=4\\,\\mathrm{s}$ 时刻的波形中，$P$ 点在 $x=2\\,\\mathrm{m}$、位移 $13\\,\\mathrm{cm}$，$Q$ 点在 $x=4\\,\\mathrm{m}$、位移为零，$R$ 点在 $x=6\\,\\mathrm{m}$、位移 $-13\\,\\mathrm{cm}$，$S$ 点在 $x=8\\,\\mathrm{m}$。$Q$ 点的振动图像周期为 $4\\,\\mathrm{s}$、振幅 $13\\,\\mathrm{cm}$，且 $t=4\\,\\mathrm{s}$ 时 $Q$ 点向上运动。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "机械波",
+    "波形图",
+    "振动图像"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "气体初体积 $300\\,\\mathrm{cm^3}$、初温度 $300\\,\\mathrm{K}$，等压变化中油柱位移与温度变化成正比，刻度均匀；油柱右移到吸管口对应 $32\\,^{\\circ}\\mathrm{C}$，左移到罐口对应 $22\\,^{\\circ}\\mathrm{C}$；拉出吸管后等温等压使气体体积不变，油柱离罐口距离不变。",
+   "answer": "CD",
+   "checkpointTags": [
+    "理想气体与状态方程",
+    "盖-吕萨克定律",
+    "状态方程的综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"60\" y=\"90\" width=\"240\" height=\"120\" rx=\"55\" fill=\"none\"/><line x1=\"300\" y1=\"140\" x2=\"480\" y2=\"140\"/><line x1=\"300\" y1=\"165\" x2=\"480\" y2=\"165\"/><rect x=\"380\" y=\"140\" width=\"18\" height=\"25\" fill=\"#999\"/><text x=\"105\" y=\"155\" stroke=\"none\">罐295cm³</text><text x=\"325\" y=\"125\" stroke=\"none\">罐外吸管20cm</text><text x=\"350\" y=\"195\" stroke=\"none\">油柱距罐口10cm</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"60\" y=\"90\" width=\"240\" height=\"120\" rx=\"55\" fill=\"none\"/><line x1=\"300\" y1=\"140\" x2=\"480\" y2=\"140\"/><line x1=\"300\" y1=\"165\" x2=\"480\" y2=\"165\"/><rect x=\"380\" y=\"140\" width=\"18\" height=\"25\" fill=\"#999\"/><text x=\"105\" y=\"155\" stroke=\"none\">罐295cm³</text><text x=\"325\" y=\"125\" stroke=\"none\">罐外吸管20cm</text><text x=\"350\" y=\"195\" stroke=\"none\">油柱距罐口10cm</text></g></svg>",
+   "id": "mock-xhs27-phys-07-q10b",
+   "no": "10",
+   "options": [
+    "A. 若在吸管上标注等差温度值，则刻度左密右疏",
+    "B. 该装置所测温度不高于 $31\\,^{\\circ}\\mathrm{C}$",
+    "C. 该装置所测温度不低于 $22\\,^{\\circ}\\mathrm{C}$",
+    "D. 其他条件不变，缓慢把吸管拉出来一点（不漏气），则油柱离罐口距离不变"
+   ],
+   "paperId": "mock-xhs27-phys-07",
+   "province": "未标注",
+   "score": 5,
+   "source": "小红书27批 f46",
+   "stem": "（B 题）用铝制易拉罐制作温度计，一透明薄吸管里有一段油柱（长度不计、粗细均匀），吸管与罐密封性良好，罐内气体可视为理想气体，已知罐体积为 $295\\,\\mathrm{cm^3}$，薄吸管底面积为 $0.5\\,\\mathrm{cm^2}$，罐外吸管总长度为 $20\\,\\mathrm{cm}$，当温度为 $27\\,^{\\circ}\\mathrm{C}$ 时，油柱离罐口 $10\\,\\mathrm{cm}$，不考虑大气压强变化，$T=t+273\\,\\mathrm{K}$，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "理想气体",
+    "等压变化",
+    "温度计"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "双缝位于遮光筒入口处；游标读数为 $0.900\\,\\mathrm{cm}$；条纹间距 $\\Delta x=\\dfrac{x}{n}=\\dfrac{\\lambda l_2}{d_2}$。原答案将第（2）问后两空编号误印为（2）（3），内容与独立求解一致。",
+   "answer": "（1）C；（2）$0.900$；$\\lambda=\\dfrac{xd_2}{nl_2}$",
+   "checkpointTags": [
+    "双缝干涉的图样",
+    "游标卡尺的读数",
+    "数据处理与波长计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"50\" y1=\"220\" x2=\"480\" y2=\"220\"/><text x=\"55\" y=\"120\" stroke=\"none\">光源</text><text x=\"140\" y=\"120\" stroke=\"none\">A</text><text x=\"190\" y=\"120\" stroke=\"none\">B</text><text x=\"240\" y=\"120\" stroke=\"none\">C</text><text x=\"295\" y=\"120\" stroke=\"none\">拨杆 遮光筒 毛玻璃</text><text x=\"430\" y=\"260\" stroke=\"none\">目镜</text><line x1=\"80\" y1=\"150\" x2=\"450\" y2=\"150\" stroke-dasharray=\"5\"/><text x=\"60\" y=\"285\" stroke=\"none\">游标读数x：零线在主尺0.9cm，10分度</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"50\" y1=\"220\" x2=\"480\" y2=\"220\"/><text x=\"55\" y=\"120\" stroke=\"none\">光源</text><text x=\"140\" y=\"120\" stroke=\"none\">A</text><text x=\"190\" y=\"120\" stroke=\"none\">B</text><text x=\"240\" y=\"120\" stroke=\"none\">C</text><text x=\"295\" y=\"120\" stroke=\"none\">拨杆 遮光筒 毛玻璃</text><text x=\"430\" y=\"260\" stroke=\"none\">目镜</text><line x1=\"80\" y1=\"150\" x2=\"450\" y2=\"150\" stroke-dasharray=\"5\"/><text x=\"60\" y=\"285\" stroke=\"none\">游标读数x：零线在主尺0.9cm，10分度</text></g></svg>",
+   "id": "mock-xhs27-phys-07-q11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs27-phys-07",
+   "province": "未标注",
+   "score": 8,
+   "source": "小红书27批 f46-f47",
+   "stem": "小丽用双缝干涉实验装置测量某单色光的波长。光具座上依次有光源、位置 $A$ 的凸透镜、位置 $B$ 的单缝、位置 $C$ 的遮光筒入口、拨杆、遮光筒、毛玻璃和目镜。（1）图中 ______（选填 A、B 或 C）位置是双缝的位置。（2）从目镜中看到干涉图样，将中心刻线对准某一条亮条纹中心时记为第 $0$ 条，测量头标卡尺读数为零，当移至第 $n$ 条亮条纹中央时，测量头游标卡尺读数 $x$ 中游标零线在主尺 $0.9\\,\\mathrm{cm}$ 处且游标第 $1$ 格与主尺 $1\\,\\mathrm{cm}$ 刻线对齐（$10$ 分度），则读数 $x$ 为 ______ $\\mathrm{cm}$。已知单缝与双缝的距离为 $l_1$，双缝与屏的距离为 $l_2$，单缝宽为 $d_1$，双缝间距为 $d_2$，由以上物理量求得所测单色光的波长为 ______（用已知物理量符号表示）。",
+   "subject": "物理",
+   "tags": [
+    "双缝干涉",
+    "游标卡尺",
+    "波长测量"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "平抛时间相同，水平距离与初速度成正比；弹性碰撞再结合动能守恒可得 $x_1+x_2=x_3$。",
+   "answer": "（1）C；（2）为保证小球每次平抛初速度相同；（3）$m_1>m_2$；（4）$m_1x_2=m_1x_1+m_2x_3$；$x_1+x_2=x_3$",
+   "checkpointTags": [
+    "动量守恒定律的内容与表达式",
+    "弹性碰撞及其规律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"60\" y1=\"230\" x2=\"460\" y2=\"230\"/><path d=\"M110 90 L190 230\" fill=\"none\"/><circle cx=\"115\" cy=\"85\" r=\"12\" fill=\"white\"/><text x=\"85\" y=\"60\" stroke=\"none\">小球a</text><circle cx=\"205\" cy=\"110\" r=\"12\" fill=\"white\"/><text x=\"215\" y=\"105\" stroke=\"none\">小球b</text><line x1=\"205\" y1=\"122\" x2=\"205\" y2=\"230\" stroke-dasharray=\"5\"/><text x=\"195\" y=\"255\" stroke=\"none\">O</text><text x=\"260\" y=\"255\" stroke=\"none\">M</text><text x=\"330\" y=\"255\" stroke=\"none\">P</text><text x=\"400\" y=\"255\" stroke=\"none\">N</text><path d=\"M205 110 C250 150 270 190 275 230\" fill=\"none\" stroke-dasharray=\"4\"/><path d=\"M205 110 C290 140 330 190 340 230\" fill=\"none\" stroke-dasharray=\"4\"/><path d=\"M205 110 C330 130 395 185 410 230\" fill=\"none\" stroke-dasharray=\"4\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"60\" y1=\"230\" x2=\"460\" y2=\"230\"/><path d=\"M110 90 L190 230\" fill=\"none\"/><circle cx=\"115\" cy=\"85\" r=\"12\" fill=\"white\"/><text x=\"85\" y=\"60\" stroke=\"none\">小球a</text><circle cx=\"205\" cy=\"110\" r=\"12\" fill=\"white\"/><text x=\"215\" y=\"105\" stroke=\"none\">小球b</text><line x1=\"205\" y1=\"122\" x2=\"205\" y2=\"230\" stroke-dasharray=\"5\"/><text x=\"195\" y=\"255\" stroke=\"none\">O</text><text x=\"260\" y=\"255\" stroke=\"none\">M</text><text x=\"330\" y=\"255\" stroke=\"none\">P</text><text x=\"400\" y=\"255\" stroke=\"none\">N</text><path d=\"M205 110 C250 150 270 190 275 230\" fill=\"none\" stroke-dasharray=\"4\"/><path d=\"M205 110 C290 140 330 190 340 230\" fill=\"none\" stroke-dasharray=\"4\"/><path d=\"M205 110 C330 130 395 185 410 230\" fill=\"none\" stroke-dasharray=\"4\"/></g></svg>",
+   "id": "mock-xhs27-phys-07-q12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs27-phys-07",
+   "province": "未标注",
+   "score": 8,
+   "source": "小红书27批 f47",
+   "stem": "验证碰撞中动量守恒实验中，$a$ 是入射小球，$b$ 是被碰撞小球，两球直径相等，质量分别为 $m_1$ 和 $m_2$，斜槽轨道末端在水平地面上的投影为 $O$ 点。先让 $a$ 从斜槽上某一固定位置由静止释放，描出平均落点 $P$；再把 $b$ 放在斜槽末端，让 $a$ 仍从同一位置释放碰撞，描出碰后 $a$、$b$ 的平均落点 $M$、$N$，且 $O$、$M$、$P$、$N$ 依次排列。（1）实验中需要注意的事项，下列说法不正确的是（单选）：______ A. 斜槽轨道末端应该保持水平 B. 天平和刻度尺是必需的测量工具 C. 小球抛出点距地面的高度需要测出。（2）实验中重复多次让入射小球从斜槽上的同一位置静止释放，其中同一位置静止释放的目的 是 ______。（3）实验中对两小球质量要求 $m_1$ ______ $m_2$（选填大于、等于或小于符号）。（4）测得 $O$ 与 $M$、$P$、$N$ 三点的水平距离分别为 $x_1$、$x_2$、$x_3$，若两小球碰撞前后动量守恒，需要验证的关系式满足 ______（用 $m_1$、$m_2$、$x_1$、$x_2$、$x_3$ 表示）；若测量物理量又满足关系式 ______，则两小球碰撞为弹性碰撞（此空须用 $x_1$、$x_2$、$x_3$ 表示）。",
+   "subject": "物理",
+   "tags": [
+    "动量守恒",
+    "碰撞实验",
+    "平抛"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "临界角正弦为 $\\dfrac{\\sqrt{L^2-h^2}}{L}=\\dfrac45$，故 $n=\\dfrac{1}{\\sin C}=\\dfrac54$，$v=\\dfrac{c}{n}$。",
+   "answer": "（1）$n=\\dfrac54$；（2）$v=2.4\\times10^8\\,\\mathrm{m\\cdot s^{-1}}$",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"60\" y1=\"90\" x2=\"480\" y2=\"90\"/><text x=\"440\" y=\"75\" stroke=\"none\">P</text><circle cx=\"220\" cy=\"230\" r=\"8\" fill=\"white\"/><text x=\"195\" y=\"255\" stroke=\"none\">S</text><line x1=\"220\" y1=\"230\" x2=\"220\" y2=\"90\" stroke-dasharray=\"5\"/><text x=\"230\" y=\"165\" stroke=\"none\">h=3m</text><line x1=\"220\" y1=\"230\" x2=\"440\" y2=\"90\"/><text x=\"325\" y=\"180\" stroke=\"none\">SP L=5m</text><text x=\"80\" y=\"130\" stroke=\"none\">水</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"60\" y1=\"90\" x2=\"480\" y2=\"90\"/><text x=\"440\" y=\"75\" stroke=\"none\">P</text><circle cx=\"220\" cy=\"230\" r=\"8\" fill=\"white\"/><text x=\"195\" y=\"255\" stroke=\"none\">S</text><line x1=\"220\" y1=\"230\" x2=\"220\" y2=\"90\" stroke-dasharray=\"5\"/><text x=\"230\" y=\"165\" stroke=\"none\">h=3m</text><line x1=\"220\" y1=\"230\" x2=\"440\" y2=\"90\"/><text x=\"325\" y=\"180\" stroke=\"none\">SP L=5m</text><text x=\"80\" y=\"130\" stroke=\"none\">水</text></g></svg>",
+   "id": "mock-xhs27-phys-07-q13a",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs27-phys-07",
+   "province": "未标注",
+   "score": 10,
+   "source": "小红书27批 f47",
+   "stem": "（A 题，10 分）光源 $S$ 到水面的距离为 $h=3\\,\\mathrm{m}$，其发出的光照射到水面 $P$ 点恰好发生全反射，$S$ 到 $P$ 的距离为 $L=5\\,\\mathrm{m}$，真空中光速 $c=3\\times10^8\\,\\mathrm{m\\cdot s^{-1}}$。求：（1）光在水中的折射率 $n$；（2）光在水中的传播速度 $v$。",
+   "subject": "物理",
+   "tags": [
+    "全反射",
+    "折射率"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "两波源频率相同、起振方向相反，中点到两波源路程差为零，满足减弱条件，合振幅为两振幅之差；波到达中点需 $2\\,\\mathrm{s}$，其后振动 $8\\,\\mathrm{s}$ 即四个周期，每周期路程 $4\\,\\mathrm{cm}$。",
+   "answer": "（1）$\\lambda=10\\,\\mathrm{m}$；（2）振动减弱点，振幅 $1\\,\\mathrm{cm}$；（3）$16\\,\\mathrm{cm}$",
+   "checkpointTags": [
+    "波的干涉现象与相干条件",
+    "干涉图样：加强点与减弱点",
+    "波长、频率与波速"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">t</text><text x=\"78\" y=\"45\" stroke=\"none\">y</text><path d=\"M70 150 C110 50 160 50 200 150 C240 250 290 250 330 150\" fill=\"none\"/><text x=\"80\" y=\"60\" stroke=\"none\">乙 O源 4cm T=2s 先向上</text><path d=\"M70 150 C110 250 160 250 200 150 C240 50 290 50 330 150\" fill=\"none\" stroke-dasharray=\"6\"/><text x=\"80\" y=\"285\" stroke=\"none\">丙 M源 3cm T=2s 先向下；O在0 M在20m</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"70\" y1=\"250\" x2=\"470\" y2=\"250\"/><line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\"/><text x=\"440\" y=\"275\" stroke=\"none\">t</text><text x=\"78\" y=\"45\" stroke=\"none\">y</text><path d=\"M70 150 C110 50 160 50 200 150 C240 250 290 250 330 150\" fill=\"none\"/><text x=\"80\" y=\"60\" stroke=\"none\">乙 O源 4cm T=2s 先向上</text><path d=\"M70 150 C110 250 160 250 200 150 C240 50 290 50 330 150\" fill=\"none\" stroke-dasharray=\"6\"/><text x=\"80\" y=\"285\" stroke=\"none\">丙 M源 3cm T=2s 先向下；O在0 M在20m</text></g></svg>",
+   "id": "mock-xhs27-phys-07-q14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs27-phys-07",
+   "province": "未标注",
+   "score": 14,
+   "source": "小红书27批 f48",
+   "stem": "（14 分）均匀介质中两波源 $O$、$M$ 分别位于 $x$ 轴上 $x_O=0$、$x_M=20\\,\\mathrm{m}$ 处，$t=0$ 时刻两波源都沿 $y$ 轴方向开始振动。$O$ 源振动图像振幅 $4\\,\\mathrm{cm}$、周期 $2\\,\\mathrm{s}$、起振向上；$M$ 源振动图像振幅 $3\\,\\mathrm{cm}$、周期 $2\\,\\mathrm{s}$、起振向下。已知两列波的传播速度均为 $5\\,\\mathrm{m\\cdot s^{-1}}$。求：（1）两列波的波长 $\\lambda$；（2）判断 $x=10\\,\\mathrm{m}$ 处质点是振动加强点还是减弱点（需要说明理由），并求出其振幅；（3）$x=10\\,\\mathrm{m}$ 处质点在 $10\\,\\mathrm{s}$ 内通过的总路程。",
+   "subject": "物理",
+   "tags": [
+    "波的干涉",
+    "加强减弱",
+    "路程"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "锁定阶段感应电动势 $0.5\\,\\mathrm{V}$、电流 $0.25\\,\\mathrm{A}$；运动阶段切割电动势 $BLv=1.0\\,\\mathrm{V}$，$b$ 点电势较高，$U_{ab}$ 为负；锁定阶段电荷量 $0.5\\,\\mathrm{C}$，减速阶段由动量定理得电荷量 $2.0\\,\\mathrm{C}$。",
+   "answer": "（1）$Q=0.25\\,\\mathrm{J}$；（2）$U_{ab}=-0.25\\,\\mathrm{V}$；（3）$q=2.5\\,\\mathrm{C}$",
+   "checkpointTags": [
+    "法拉第电磁感应定律",
+    "电磁感应中的能量转化",
+    "安培力的冲量与动量观点"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"60\" y1=\"90\" x2=\"360\" y2=\"90\"/><line x1=\"60\" y1=\"200\" x2=\"360\" y2=\"200\"/><text x=\"70\" y=\"80\" stroke=\"none\">M</text><text x=\"345\" y=\"80\" stroke=\"none\">N</text><text x=\"70\" y=\"225\" stroke=\"none\">P</text><text x=\"320\" y=\"225\" stroke=\"none\">Q R=0.50Ω</text><line x1=\"250\" y1=\"90\" x2=\"210\" y2=\"200\"/><text x=\"255\" y=\"85\" stroke=\"none\">a</text><text x=\"195\" y=\"225\" stroke=\"none\">b</text><text x=\"85\" y=\"150\" stroke=\"none\">B竖直向下</text><line x1=\"400\" y1=\"240\" x2=\"500\" y2=\"240\"/><line x1=\"400\" y1=\"240\" x2=\"400\" y2=\"60\"/><line x1=\"400\" y1=\"240\" x2=\"450\" y2=\"100\"/><line x1=\"450\" y1=\"100\" x2=\"500\" y2=\"100\"/><text x=\"405\" y=\"90\" stroke=\"none\">1.0T</text><text x=\"435\" y=\"265\" stroke=\"none\">2.0s</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"60\" y1=\"90\" x2=\"360\" y2=\"90\"/><line x1=\"60\" y1=\"200\" x2=\"360\" y2=\"200\"/><text x=\"70\" y=\"80\" stroke=\"none\">M</text><text x=\"345\" y=\"80\" stroke=\"none\">N</text><text x=\"70\" y=\"225\" stroke=\"none\">P</text><text x=\"320\" y=\"225\" stroke=\"none\">Q R=0.50Ω</text><line x1=\"250\" y1=\"90\" x2=\"210\" y2=\"200\"/><text x=\"255\" y=\"85\" stroke=\"none\">a</text><text x=\"195\" y=\"225\" stroke=\"none\">b</text><text x=\"85\" y=\"150\" stroke=\"none\">B竖直向下</text><line x1=\"400\" y1=\"240\" x2=\"500\" y2=\"240\"/><line x1=\"400\" y1=\"240\" x2=\"400\" y2=\"60\"/><line x1=\"400\" y1=\"240\" x2=\"450\" y2=\"100\"/><line x1=\"450\" y1=\"100\" x2=\"500\" y2=\"100\"/><text x=\"405\" y=\"90\" stroke=\"none\">1.0T</text><text x=\"435\" y=\"265\" stroke=\"none\">2.0s</text></g></svg>",
+   "id": "mock-xhs27-phys-07-q15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs27-phys-07",
+   "province": "未标注",
+   "score": 18,
+   "source": "小红书27批 f49",
+   "stem": "（18 分）两根足够长的平行光滑直导轨 $MN$、$PQ$ 水平固定，其间距为 $L=1.0\\,\\mathrm{m}$，阻值 $R=0.50\\,\\Omega$ 的电阻接在导轨 $N$、$Q$ 端，质量 $m=1.0\\,\\mathrm{kg}$ 的导体棒 $ab$ 静止在导轨上，$ab$ 棒接入电路的电阻为 $r=1.5\\,\\Omega$，初始时 $ab$ 棒离 $NQ$ 距离为 $x_0=1.0\\,\\mathrm{m}$。从 $0$ 时刻开始，$ab$ 棒被锁定保持静止，给空间加入方向竖直向下的磁场，磁感应强度由 $0$ 线性增大到 $1.0\\,\\mathrm{T}$，历时 $2.0\\,\\mathrm{s}$，其后保持 $1.0\\,\\mathrm{T}$ 不变；$t_1=2.0\\,\\mathrm{s}$ 时解除锁定并给 $ab$ 棒一个向左的初速度 $v_0=2.0\\,\\mathrm{m\\cdot s^{-1}}$，$ab$ 棒向左运动，最终停在导轨上。$ab$ 棒始终保持与导轨垂直且接触良好，导轨电阻不计。求：（1）$0\\sim2.0\\,\\mathrm{s}$ 内整个回路内产生的热量 $Q$；（2）当 $ab$ 棒的速度 $v=1.0\\,\\mathrm{m\\cdot s^{-1}}$ 时，$a$、$b$ 两点的电势差 $U_{ab}$；（3）整个过程流过 $ab$ 棒的电荷量 $q$。",
+   "subject": "物理",
+   "tags": [
+    "电磁感应",
+    "导轨棒",
+    "电荷量",
+    "动量定理"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}
