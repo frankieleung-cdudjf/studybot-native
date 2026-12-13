@@ -1,0 +1,539 @@
+{
+ "answerNote": "试卷4页+参考答案6页（@树先生高一下期末数学，人教A卷），19题齐全。逐题独立复算与原参考答案全部一致，无不一致、无印刷错误，跳过0题。省份题面未显示，province留空不编造；年份据卷面2025—2026学年（下）取2026。第8题下标经答案页核对为b=a_{π/2}、c=a_{5π/6}；第18题直方图各组频率/组距已转述入题干并配figureSvg；第15、16、19题图示已转述并配figureSvg。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin11-math-bixiu2",
+  "province": "",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$M$中满足$-2<x<2$的元素为$-1,0$，故$M\\cap N=\\{-1,0\\}$，选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "并集与交集",
+    "元素与集合的属于关系及求参问题"
+   ],
+   "id": "mock-douyin11-math-bixiu2-1",
+   "no": "1",
+   "options": [
+    "A. $\\{-2,-1,0\\}$",
+    "B. $\\{-1,0\\}$",
+    "C. $\\{-2,-1\\}$",
+    "D. $\\{0\\}$"
+   ],
+   "paperId": "mock-douyin11-math-bixiu2",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十一批数学必修二高一下期末卷（@树先生）第1题",
+   "stem": "已知集合$M=\\{-2,-1,0,3,5\\}$，集合$N=\\{x\\mid -2<x<2\\}$，则$M\\cap N=$",
+   "subject": "数学",
+   "tags": [
+    "集合交集"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "数据已从小到大排列，共$8$个，$8\\times60\\%=4.8$，取第$5$个数据$4.2$为$60\\%$分位数，选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "百分位数的概念与求法",
+    "用样本的百分位数估计总体"
+   ],
+   "id": "mock-douyin11-math-bixiu2-2",
+   "no": "2",
+   "options": [
+    "A. $4.0$",
+    "B. $4.1$",
+    "C. $4.2$",
+    "D. $4.5$"
+   ],
+   "paperId": "mock-douyin11-math-bixiu2",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十一批数学必修二高一下期末卷（@树先生）第2题",
+   "stem": "样本数据$2.9,3.5,3.8,4.0,4.2,4.5,4.8,5.0$的$60\\%$分位数为",
+   "subject": "数学",
+   "tags": [
+    "百分位数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "不等式化为$x^2-2x-3\\geqslant0$，即$(x-3)(x+1)\\geqslant0$，解得$x\\leqslant-1$或$x\\geqslant3$，选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "一元二次不等式的标准解法",
+    "一元二次方程根与系数的关系（韦达定理）"
+   ],
+   "id": "mock-douyin11-math-bixiu2-3",
+   "no": "3",
+   "options": [
+    "A. $(-\\infty,-1]\\cup[3,+\\infty)$",
+    "B. $[-1,3]$",
+    "C. $(-\\infty,-3]\\cup[1,+\\infty)$",
+    "D. $[-3,1]$"
+   ],
+   "paperId": "mock-douyin11-math-bixiu2",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十一批数学必修二高一下期末卷（@树先生）第3题",
+   "stem": "不等式$-x^2+2x+3\\leqslant0$的解集为",
+   "subject": "数学",
+   "tags": [
+    "一元二次不等式"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=\\frac{(1-a\\mathrm{i})(2+3\\mathrm{i})}{13}=\\frac{2+3a}{13}+\\frac{3-2a}{13}\\mathrm{i}$。纯虚数要求实部为$0$、虚部不为$0$，得$a=-\\frac{2}{3}$，选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "由复数分类求参数",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-douyin11-math-bixiu2-4",
+   "no": "4",
+   "options": [
+    "A. $-\\frac{3}{2}$",
+    "B. $-\\frac{2}{3}$",
+    "C. $\\frac{2}{3}$",
+    "D. $\\frac{3}{2}$"
+   ],
+   "paperId": "mock-douyin11-math-bixiu2",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十一批数学必修二高一下期末卷（@树先生）第4题",
+   "stem": "若复数$z=\\frac{1-a\\mathrm{i}}{2-3\\mathrm{i}}$（$a\\in\\mathbf{R}$）为纯虚数，则$a=$",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "纯虚数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "①与$\\alpha\\cap\\beta$平行的直线（不在两平面内）与两平面都平行，正确；②若直线与两平面都垂直则$\\alpha\\parallel\\beta$，与相交矛盾，错误；③同理错误；④过交线上一点作垂直于交线的平面，则该平面与$\\alpha,\\beta$都垂直，正确。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "直线与平面、平面与平面的位置关系",
+    "平面与平面垂直的判定与性质",
+    "直线与平面平行的判定定理"
+   ],
+   "id": "mock-douyin11-math-bixiu2-5",
+   "no": "5",
+   "options": [
+    "A. ①④",
+    "B. ②③",
+    "C. ②④",
+    "D. ①③"
+   ],
+   "paperId": "mock-douyin11-math-bixiu2",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十一批数学必修二高一下期末卷（@树先生）第5题",
+   "stem": "已知$\\alpha,\\beta$是两个相交平面，有下列四个命题：①存在直线与$\\alpha,\\beta$都平行；②存在直线与$\\alpha,\\beta$都垂直；③存在平面与$\\alpha,\\beta$都平行；④存在平面与$\\alpha,\\beta$都垂直。其中正确的命题为",
+   "subject": "数学",
+   "tags": [
+    "空间线面位置关系"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\cos2\\alpha=\\frac{1-\\tan^2\\alpha}{1+\\tan^2\\alpha}=-\\frac{4}{5}$，得$\\tan^2\\alpha=9$，$\\alpha$为锐角故$\\tan\\alpha=3$。于是$\\tan\\left(\\alpha-\\frac{\\pi}{4}\\right)=\\frac{\\tan\\alpha-1}{1+\\tan\\alpha}=\\frac{1}{2}$，选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "二倍角公式及其变形",
+    "两角和与差的正弦、余弦、正切公式",
+    "同角三角函数的基本关系"
+   ],
+   "id": "mock-douyin11-math-bixiu2-6",
+   "no": "6",
+   "options": [
+    "A. $\\frac{1}{4}$",
+    "B. $\\frac{3}{4}$",
+    "C. $1$",
+    "D. $\\frac{1}{2}$"
+   ],
+   "paperId": "mock-douyin11-math-bixiu2",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十一批数学必修二高一下期末卷（@树先生）第6题",
+   "stem": "已知$\\alpha$为锐角，且$\\cos2\\alpha=-\\frac{4}{5}$，则$\\tan\\left(\\alpha-\\frac{\\pi}{4}\\right)=$",
+   "subject": "数学",
+   "tags": [
+    "二倍角",
+    "两角差正切"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$f$为奇函数，故$f(0)=0$，$f(-1)=0$，且$f$在$(-\\infty,0)$与$(0,+\\infty)$上均单调递增。由$\\log_{\\frac{1}{3}}a=-\\log_3a$，原不等式化为$-f(\\log_3a)<f(\\log_3a)$，即$f(\\log_3a)>0$。由单调性与零点$-1,0,1$得$-1<\\log_3a<0$或$\\log_3a>1$，解得$\\frac{1}{3}<a<1$或$a>3$，选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "奇偶性与单调性的综合应用",
+    "利用单调性比较大小与解不等式",
+    "对数的运算性质"
+   ],
+   "id": "mock-douyin11-math-bixiu2-7",
+   "no": "7",
+   "options": [
+    "A. $\\left(\\frac{1}{3},1\\right)\\cup(3,+\\infty)$",
+    "B. $\\left(\\frac{1}{3},1\\right)\\cup(1,3)$",
+    "C. $\\left(0,\\frac{1}{3}\\right)\\cup(3,+\\infty)$",
+    "D. $(-1,0)\\cup(1,+\\infty)$"
+   ],
+   "paperId": "mock-douyin11-math-bixiu2",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十一批数学必修二高一下期末卷（@树先生）第7题",
+   "stem": "已知函数$f(x)$是定义在$\\mathbf{R}$上的奇函数，且对于任意$x_1<x_2<0$，都有$f(x_1)<f(x_2)$，$f(1)=0$，若$f\\left(\\log_{\\frac{1}{3}}a\\right)+f(0)<f(\\log_3a)$，则实数$a$的取值范围为",
+   "subject": "数学",
+   "tags": [
+    "奇函数",
+    "单调性",
+    "对数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\boldsymbol{a}$的模为$2$、方向角为$\\frac{2\\pi}{3}$。逆时针旋转$\\frac{\\pi}{2}$得$\\boldsymbol{b}=(-\\sqrt{3},-1)$；旋转$\\frac{5\\pi}{6}$得$\\boldsymbol{c}=(0,-2)$。故$\\boldsymbol{b}+\\boldsymbol{c}=(-\\sqrt{3},-3)$。由$(\\boldsymbol{b}+\\boldsymbol{c})\\perp(\\boldsymbol{d}-\\boldsymbol{c})$得$(\\boldsymbol{b}+\\boldsymbol{c})\\cdot\\boldsymbol{d}=(\\boldsymbol{b}+\\boldsymbol{c})\\cdot\\boldsymbol{c}=6$。投影向量为$\\frac{\\boldsymbol{d}\\cdot(\\boldsymbol{b}+\\boldsymbol{c})}{|\\boldsymbol{b}+\\boldsymbol{c}|^2}(\\boldsymbol{b}+\\boldsymbol{c})=\\frac{6}{12}(-\\sqrt{3},-3)=\\left(-\\frac{\\sqrt{3}}{2},-\\frac{3}{2}\\right)$，选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "数量积判定垂直与求投影",
+    "数量积的坐标表示（模、夹角、垂直）",
+    "平面向量基本定理与基底"
+   ],
+   "id": "mock-douyin11-math-bixiu2-8",
+   "no": "8",
+   "options": [
+    "A. $(\\sqrt{3},3)$",
+    "B. $\\left(\\frac{\\sqrt{3}}{2},\\frac{3}{2}\\right)$",
+    "C. $\\left(-\\frac{\\sqrt{3}}{2},-\\frac{3}{2}\\right)$",
+    "D. $(-\\sqrt{3},-3)$"
+   ],
+   "paperId": "mock-douyin11-math-bixiu2",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十一批数学必修二高一下期末卷（@树先生）第8题",
+   "stem": "将$\\boldsymbol{m}=\\overrightarrow{MN}$绕其起点$M$逆时针旋转角$\\alpha$（$\\alpha>0$）得到$\\boldsymbol{n}$，记作$\\boldsymbol{n}=\\boldsymbol{m}_{\\alpha}$。已知$\\boldsymbol{a}=(-1,\\sqrt{3})$，且$\\boldsymbol{b}=\\boldsymbol{a}_{\\frac{\\pi}{2}}$，$\\boldsymbol{c}=\\boldsymbol{a}_{\\frac{5\\pi}{6}}$，$|\\boldsymbol{d}|=2\\sqrt{3}$，若$(\\boldsymbol{b}+\\boldsymbol{c})\\perp(\\boldsymbol{d}-\\boldsymbol{c})$，则$\\boldsymbol{d}$在$\\boldsymbol{b}+\\boldsymbol{c}$上的投影向量为",
+   "subject": "数学",
+   "tags": [
+    "平面向量",
+    "旋转",
+    "投影向量"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z_1=-1+\\mathrm{i}$，$\\bar{z}_1=-1-\\mathrm{i}$，A正确。由$(1-z_2)(1-\\mathrm{i})=2$得$1-z_2=\\frac{2}{1-\\mathrm{i}}=1+\\mathrm{i}$，$z_2=-\\mathrm{i}$，B错误。$|z_1|^2=2$，$|z_2|^2=1$，C正确。$z_2^{2026}=(-\\mathrm{i})^{2026}=\\mathrm{i}^{2026}=-1$，D正确。故选ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "复平面与复数的点表示",
+    "共轭复数及其性质",
+    "复数的模",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-douyin11-math-bixiu2-9",
+   "no": "9",
+   "options": [
+    "A. $\\bar{z}_1=-1-\\mathrm{i}$",
+    "B. $z_2=\\mathrm{i}$",
+    "C. $|z_1|^2=2|z_2|^2$",
+    "D. $z_2^{2026}=-1$"
+   ],
+   "paperId": "mock-douyin11-math-bixiu2",
+   "province": "",
+   "score": 6,
+   "source": "抖音第十一批数学必修二高一下期末卷（@树先生）第9题",
+   "stem": "已知复数$z_1$在复平面内对应的点为$Z_1(-1,1)$，复数$z_2$满足$(1-z_2)(1-\\mathrm{i})=2$，则",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "共轭复数",
+    "复数的模"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "令共同值为$k$。三个函数$y_1=\\left(\\frac{1}{2}\\right)^x-2$，$y_2=\\left(\\frac{1}{3}\\right)^x-3$，$y_3=\\left(\\frac{1}{4}\\right)^x-4$均单调递减且都过点$(-1,0)$。由图像：$k>0$时$a<b<c$；$k=0$时$a=b=c=-1$；$k<0$时$c<b<a$。故A、B、D可能正确，选ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "指数函数的图像与性质",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "mock-douyin11-math-bixiu2-10",
+   "no": "10",
+   "options": [
+    "A. $a<b<c$",
+    "B. $a=b=c$",
+    "C. $a<c<b$",
+    "D. $c<b<a$"
+   ],
+   "paperId": "mock-douyin11-math-bixiu2",
+   "province": "",
+   "score": 6,
+   "source": "抖音第十一批数学必修二高一下期末卷（@树先生）第10题",
+   "stem": "已知实数$a,b,c$满足$\\left(\\frac{1}{2}\\right)^a-2=\\left(\\frac{1}{3}\\right)^b-3=\\left(\\frac{1}{4}\\right)^c-4$，则下列关系可能正确的是",
+   "subject": "数学",
+   "tags": [
+    "指数函数",
+    "比较大小"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "设甲、乙攻克概率为$p,q$。由$(1-p)q=\\frac{1}{6}$及$1-(1-p)(1-q)\\left(1-\\frac{1}{3}\\right)=\\frac{2}{3}$，解得$p=\\frac{1}{3}$，$q=\\frac{1}{4}$，A错误。甲或乙攻克概率为$\\frac{1}{3}+\\frac{1}{4}-\\frac{1}{3}\\times\\frac{1}{4}=\\frac{1}{2}$，B正确。恰有两个攻克概率为$\\frac{1}{3}\\cdot\\frac{1}{4}\\cdot\\frac{2}{3}+\\frac{1}{3}\\cdot\\frac{3}{4}\\cdot\\frac{1}{3}+\\frac{2}{3}\\cdot\\frac{1}{4}\\cdot\\frac{1}{3}=\\frac{7}{36}<\\frac{1}{2}$，C正确。至多一个攻克概率为$1-\\frac{7}{36}-\\frac{1}{3}\\cdot\\frac{1}{4}\\cdot\\frac{1}{3}=\\frac{7}{9}$，D正确。故选BCD。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "独立事件概率的计算",
+    "独立事件模型的应用题",
+    "互斥事件与对立事件"
+   ],
+   "id": "mock-douyin11-math-bixiu2-11",
+   "no": "11",
+   "options": [
+    "A. 甲攻克的概率为$\\frac{1}{4}$",
+    "B. 甲或乙攻克的概率为$\\frac{1}{2}$",
+    "C. 恰有两个团队攻克的概率小于甲或乙攻克的概率",
+    "D. 至多有一个团队攻克的概率为$\\frac{7}{9}$"
+   ],
+   "paperId": "mock-douyin11-math-bixiu2",
+   "province": "",
+   "score": 6,
+   "source": "抖音第十一批数学必修二高一下期末卷（@树先生）第11题",
+   "stem": "已知甲、乙、丙三个医学科研团队独立攻关某一医学难题，若甲没有攻克而乙攻克的概率为$\\frac{1}{6}$，丙攻克的概率为$\\frac{1}{3}$，且该医学难题被攻克的概率为$\\frac{2}{3}$，则",
+   "subject": "数学",
+   "tags": [
+    "独立事件",
+    "概率"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "幂函数系数为$1$：$m^2+\\frac{1}{2}m+\\frac{1}{2}=1$，解得$m=\\frac{1}{2}$或$m=-1$。$m=\\frac{1}{2}$时$f(x)=\\sqrt{x}$，$f(0.1)<1$；$m=-1$时$f(x)=\\frac{1}{x}$，$f(0.1)=10>1$。故$m=-1$。",
+   "answer": "$-1$",
+   "checkpointTags": [
+    "幂函数的概念",
+    "幂函数含参问题",
+    "五个常见幂函数的图像与性质"
+   ],
+   "id": "mock-douyin11-math-bixiu2-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-douyin11-math-bixiu2",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十一批数学必修二高一下期末卷（@树先生）第12题",
+   "stem": "若幂函数$f(x)=\\left(m^2+\\frac{1}{2}m+\\frac{1}{2}\\right)x^m$满足$f(0.1)>1$，则实数$m$的值为______。",
+   "subject": "数学",
+   "tags": [
+    "幂函数"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "外接球半径$R$满足$4\\pi R^2=40\\pi$，$R=\\sqrt{10}$。球心到上、下底面的距离分别为$\\sqrt{R^2-1}=3$与$\\sqrt{R^2-9}=1$，球心在两底面之间，故圆台高$h=3+1=4$。体积$V=\\frac{1}{3}\\pi h(1^2+1\\times3+3^2)=\\frac{52\\pi}{3}$。",
+   "answer": "$\\frac{52\\pi}{3}$",
+   "checkpointTags": [
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "球的表面积与体积",
+    "外接球与内切球问题"
+   ],
+   "id": "mock-douyin11-math-bixiu2-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin11-math-bixiu2",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十一批数学必修二高一下期末卷（@树先生）第13题",
+   "stem": "已知圆台的上、下底面半径分别为$1$和$3$，若该圆台的外接球的表面积为$40\\pi$，且外接球球心在圆台的两底面之间，则该圆台的体积为______。",
+   "subject": "数学",
+   "tags": [
+    "圆台体积",
+    "外接球"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "记$\\boldsymbol{a}=\\overrightarrow{CA}$，$\\boldsymbol{b}=\\overrightarrow{CB}$，则$\\overrightarrow{CO}=3\\boldsymbol{a}+2\\boldsymbol{b}$。由$|\\overrightarrow{CO}|=|\\overrightarrow{CO}-\\boldsymbol{a}|$得$5|\\boldsymbol{a}|^2+4\\boldsymbol{a}\\cdot\\boldsymbol{b}=0$；由$|\\overrightarrow{CO}|=|\\overrightarrow{CO}-\\boldsymbol{b}|$得$2\\boldsymbol{a}\\cdot\\boldsymbol{b}+|\\boldsymbol{b}|^2=0$。于是$\\boldsymbol{a}\\cdot\\boldsymbol{b}=-\\frac{5}{4}|\\boldsymbol{a}|^2$且$|\\boldsymbol{b}|^2=\\frac{5}{2}|\\boldsymbol{a}|^2$，故$\\cos^2\\angle ACB=\\frac{(\\boldsymbol{a}\\cdot\\boldsymbol{b})^2}{|\\boldsymbol{a}|^2|\\boldsymbol{b}|^2}=\\frac{5}{8}$，$\\sin\\angle ACB=\\sqrt{1-\\frac{5}{8}}=\\frac{\\sqrt{6}}{4}$。",
+   "answer": "$\\frac{\\sqrt{6}}{4}$",
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "数量积求夹角与模",
+    "平面向量综合问题（几何图形中的向量表示与最值）"
+   ],
+   "id": "mock-douyin11-math-bixiu2-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-douyin11-math-bixiu2",
+   "province": "",
+   "score": 5,
+   "source": "抖音第十一批数学必修二高一下期末卷（@树先生）第14题",
+   "stem": "已知$O$为$\\triangle ABC$的外心，若$\\overrightarrow{CO}=2\\overrightarrow{CB}+3\\overrightarrow{CA}$，则$\\sin\\angle ACB=$______。",
+   "subject": "数学",
+   "tags": [
+    "平面向量",
+    "外心",
+    "数量积"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）取$DE$的中点$F$，连接$MF,C_1F$。$D,E$分别为$AA_1,BB_1$的中点，四边形$ABED$为矩形；$M$为$AB$的中点，故四边形$AMFD$为矩形，$MF\\parallel AD$且$MF=\\frac{1}{2}AA_1$。又$N$为$CC_1$的中点，$C_1N\\parallel AA_1$且$C_1N=\\frac{1}{2}AA_1$，故$MF\\parallel C_1N$且$MF=C_1N$，四边形$MNC_1F$为平行四边形，$MN\\parallel C_1F$。又$MN⊄$平面$C_1DE$，$C_1F\\subset$平面$C_1DE$，故$MN\\parallel$平面$C_1DE$。\n（2）延长$C_1D,CA$交于点$G$，延长$C_1E,CB$交于点$H$，连接$GH$，则$GH$为平面$ABC$与平面$C_1DE$的交线。设棱长为$1$，由中位线得$CG=CH=2$，$GH=2$。取$GH$的中点$K$，连接$CK,C_1K$，则$CK\\perp GH$，$C_1K\\perp GH$，$\\angle CKC_1$为所求锐二面角的平面角。$CK=\\sqrt{CG^2-\\left(\\frac{GH}{2}\\right)^2}=\\sqrt{3}$，$\\tan\\angle CKC_1=\\frac{CC_1}{CK}=\\frac{1}{\\sqrt{3}}$，故所成锐二面角为$\\frac{\\pi}{6}$。",
+   "answer": "（1）见证明；（2）$\\frac{\\pi}{6}$",
+   "checkpointTags": [
+    "直线与平面平行的判定定理",
+    "平行关系的证明综合（线线、线面、面面转化）",
+    "二面角的概念与作法初步"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 240\" width=\"280\" height=\"240\"><line x1=\"70\" y1=\"200\" x2=\"220\" y2=\"200\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"200\" x2=\"145\" y2=\"150\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"200\" x2=\"145\" y2=\"150\" stroke=\"#333\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"70\" x2=\"220\" y2=\"70\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"70\" x2=\"145\" y2=\"20\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"145\" y1=\"20\" x2=\"70\" y2=\"70\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"200\" x2=\"70\" y2=\"70\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"200\" x2=\"220\" y2=\"70\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"145\" y1=\"150\" x2=\"145\" y2=\"20\" stroke=\"#333\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"135\" x2=\"220\" y2=\"135\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"145\" y1=\"20\" x2=\"70\" y2=\"135\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"145\" y1=\"20\" x2=\"220\" y2=\"135\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"145\" y1=\"200\" x2=\"145\" y2=\"85\" stroke=\"#333\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><text x=\"56\" y=\"206\" font-size=\"15\" fill=\"#333\">A</text><text x=\"228\" y=\"206\" font-size=\"15\" fill=\"#333\">B</text><text x=\"129\" y=\"154\" font-size=\"15\" fill=\"#333\">C</text><text x=\"46\" y=\"74\" font-size=\"15\" fill=\"#333\">A₁</text><text x=\"228\" y=\"74\" font-size=\"15\" fill=\"#333\">B₁</text><text x=\"141\" y=\"12\" font-size=\"15\" fill=\"#333\">C₁</text><text x=\"54\" y=\"139\" font-size=\"15\" fill=\"#333\">D</text><text x=\"228\" y=\"139\" font-size=\"15\" fill=\"#333\">E</text><text x=\"141\" y=\"218\" font-size=\"15\" fill=\"#333\">M</text><text x=\"127\" y=\"89\" font-size=\"15\" fill=\"#333\">N</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 240\" width=\"280\" height=\"240\"><line x1=\"70\" y1=\"200\" x2=\"220\" y2=\"200\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"200\" x2=\"145\" y2=\"150\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"200\" x2=\"145\" y2=\"150\" stroke=\"#333\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"70\" x2=\"220\" y2=\"70\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"70\" x2=\"145\" y2=\"20\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"145\" y1=\"20\" x2=\"70\" y2=\"70\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"70\" y1=\"200\" x2=\"70\" y2=\"70\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"220\" y1=\"200\" x2=\"220\" y2=\"70\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"145\" y1=\"150\" x2=\"145\" y2=\"20\" stroke=\"#333\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"135\" x2=\"220\" y2=\"135\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"145\" y1=\"20\" x2=\"70\" y2=\"135\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"145\" y1=\"20\" x2=\"220\" y2=\"135\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"145\" y1=\"200\" x2=\"145\" y2=\"85\" stroke=\"#333\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><text x=\"56\" y=\"206\" font-size=\"15\" fill=\"#333\">A</text><text x=\"228\" y=\"206\" font-size=\"15\" fill=\"#333\">B</text><text x=\"129\" y=\"154\" font-size=\"15\" fill=\"#333\">C</text><text x=\"46\" y=\"74\" font-size=\"15\" fill=\"#333\">A₁</text><text x=\"228\" y=\"74\" font-size=\"15\" fill=\"#333\">B₁</text><text x=\"141\" y=\"12\" font-size=\"15\" fill=\"#333\">C₁</text><text x=\"54\" y=\"139\" font-size=\"15\" fill=\"#333\">D</text><text x=\"228\" y=\"139\" font-size=\"15\" fill=\"#333\">E</text><text x=\"141\" y=\"218\" font-size=\"15\" fill=\"#333\">M</text><text x=\"127\" y=\"89\" font-size=\"15\" fill=\"#333\">N</text></svg>",
+   "id": "mock-douyin11-math-bixiu2-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin11-math-bixiu2",
+   "province": "",
+   "score": 13,
+   "source": "抖音第十一批数学必修二高一下期末卷（@树先生）第15题",
+   "stem": "如图，已知正三棱柱$ABC-A_1B_1C_1$的所有棱长均相等，$D,E,M,N$分别为线段$AA_1,BB_1,AB,CC_1$的中点。（图示转述：底面$\\triangle ABC$与顶面$\\triangle A_1B_1C_1$对应，$AA_1,BB_1,CC_1$为侧棱，$D$在$AA_1$上、$E$在$BB_1$上、$M$在$AB$上、$N$在$CC_1$上，图中连有$DE,C_1D,C_1E$，$MN$为虚线。）\n（1）证明：$MN\\parallel$平面$C_1DE$；\n（2）求平面$ABC$与平面$C_1DE$所成的锐二面角的大小。",
+   "subject": "数学",
+   "tags": [
+    "正三棱柱",
+    "线面平行",
+    "二面角"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$A$为最低点，$\\triangle ABC$的边$BC$上的高为$1$；又$\\triangle ABC$为等腰直角三角形，故$BC=2$。$BC$为半个周期，$f(x)$的最小正周期$T=2BC=4$，由$\\frac{2\\pi}{\\omega}=4$得$\\omega=\\frac{\\pi}{2}$。故$f(x)=\\sin\\left(\\frac{\\pi}{2}x+\\frac{\\pi}{4}\\right)$。\n（2）方程化为$\\sin\\left(\\frac{m\\pi}{2}x+\\frac{\\pi}{4}\\right)=\\frac{\\sqrt{2}}{2}$。$x\\in[0,2]$，$m>0$时$\\frac{m\\pi}{2}x+\\frac{\\pi}{4}\\in\\left[\\frac{\\pi}{4},m\\pi+\\frac{\\pi}{4}\\right]$。左端点处正弦值为$\\frac{\\sqrt{2}}{2}$，要使方程恰有$2$个解，需$\\frac{3\\pi}{4}\\leqslant m\\pi+\\frac{\\pi}{4}<\\frac{9\\pi}{4}$，解得$\\frac{1}{2}\\leqslant m<2$。",
+   "answer": "（1）$f(x)=\\sin\\left(\\frac{\\pi}{2}x+\\frac{\\pi}{4}\\right)$；（2）$\\left[\\frac{1}{2},2\\right)$",
+   "checkpointTags": [
+    "y=Asin(ωx+φ) 中 A、ω、φ 的物理与图像意义",
+    "由图像求解析式",
+    "正弦函数的图像与五点法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><line x1=\"30\" y1=\"110\" x2=\"340\" y2=\"110\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"200\" x2=\"80\" y2=\"15\" stroke=\"#333\" stroke-width=\"1.5\"/><path d=\"M45 75 Q110 25 165 70 Q205 105 215 110 Q245 175 275 180 Q305 175 325 110\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"215\" y1=\"110\" x2=\"275\" y2=\"180\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"325\" y1=\"110\" x2=\"275\" y2=\"180\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"62\" y=\"128\" font-size=\"15\" fill=\"#333\">O</text><text x=\"208\" y=\"102\" font-size=\"15\" fill=\"#333\">B</text><text x=\"328\" y=\"102\" font-size=\"15\" fill=\"#333\">C</text><text x=\"270\" y=\"200\" font-size=\"15\" fill=\"#333\">A</text><text x=\"338\" y=\"128\" font-size=\"15\" fill=\"#333\">x</text><text x=\"86\" y=\"24\" font-size=\"15\" fill=\"#333\">y</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><line x1=\"30\" y1=\"110\" x2=\"340\" y2=\"110\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"80\" y1=\"200\" x2=\"80\" y2=\"15\" stroke=\"#333\" stroke-width=\"1.5\"/><path d=\"M45 75 Q110 25 165 70 Q205 105 215 110 Q245 175 275 180 Q305 175 325 110\" fill=\"none\" stroke=\"#333\" stroke-width=\"1.8\"/><line x1=\"215\" y1=\"110\" x2=\"275\" y2=\"180\" stroke=\"#333\" stroke-width=\"1.2\"/><line x1=\"325\" y1=\"110\" x2=\"275\" y2=\"180\" stroke=\"#333\" stroke-width=\"1.2\"/><text x=\"62\" y=\"128\" font-size=\"15\" fill=\"#333\">O</text><text x=\"208\" y=\"102\" font-size=\"15\" fill=\"#333\">B</text><text x=\"328\" y=\"102\" font-size=\"15\" fill=\"#333\">C</text><text x=\"270\" y=\"200\" font-size=\"15\" fill=\"#333\">A</text><text x=\"338\" y=\"128\" font-size=\"15\" fill=\"#333\">x</text><text x=\"86\" y=\"24\" font-size=\"15\" fill=\"#333\">y</text></svg>",
+   "id": "mock-douyin11-math-bixiu2-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-douyin11-math-bixiu2",
+   "province": "",
+   "score": 15,
+   "source": "抖音第十一批数学必修二高一下期末卷（@树先生）第16题",
+   "stem": "已知函数$f(x)=\\sin\\omega\\left(x+\\frac{1}{2}\\right)$（$\\omega>0$）的部分图象如图所示，点$A$为函数$f(x)$的图象的最低点，$B,C$为函数$f(x)$的图象与$x$轴的交点，且$\\triangle ABC$是等腰直角三角形。（图示转述：曲线自左向右先升后降，在$B$处向下穿过$x$轴，降至最低点$A$后再上升，在$C$处向上穿过$x$轴，图中连有$BA,CA$。）\n（1）求$f(x)$的解析式；\n（2）若关于$x$的方程$f(mx)-\\frac{\\sqrt{2}}{2}=0$（$m>0$）在$[0,2]$上只有$2$个解，求实数$m$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "正弦函数图象",
+    "周期",
+    "三角方程"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）由正弦定理得$\\sin B\\sin2A+\\sin A\\sin B=0$，即$2\\sin B\\sin A\\cos A+\\sin A\\sin B=0$。$\\sin A\\sin B\\neq0$，故$\\cos A=-\\frac{1}{2}$，$A\\in(0,\\pi)$，得$A=\\frac{2\\pi}{3}$。\n（2）由$S_{\\triangle ABC}=\\frac{1}{2}ah=\\frac{1}{2}bc\\sin A$及$a=2$得$h=\\frac{\\sqrt{3}}{4}bc$。由余弦定理$4=b^2+c^2+bc\\geqslant3bc$，得$bc\\leqslant\\frac{4}{3}$（$b=c$时取等号），故$h\\leqslant\\frac{\\sqrt{3}}{4}\\times\\frac{4}{3}=\\frac{\\sqrt{3}}{3}$，最大值为$\\frac{\\sqrt{3}}{3}$。\n（3）设$\\angle BAD=\\theta$，则$\\angle CAD=\\frac{2\\pi}{3}-\\theta$。在$\\triangle ABD$中由正弦定理得$\\sin\\angle ADB=\\frac{3\\sin\\theta}{BD}$；在$\\triangle ACD$中得$\\sin\\angle ADC=\\frac{2\\sin\\left(\\frac{2\\pi}{3}-\\theta\\right)}{CD}$。由$\\sin\\angle ADB=\\sin\\angle ADC$及$BD=2CD$得$\\frac{3}{2}\\sin\\theta=2\\sin\\left(\\frac{2\\pi}{3}-\\theta\\right)=\\sqrt{3}\\cos\\theta+\\sin\\theta$，化简得$\\tan\\theta=2\\sqrt{3}$。",
+   "answer": "（1）$A=\\frac{2\\pi}{3}$；（2）$h$的最大值为$\\frac{\\sqrt{3}}{3}$；（3）$\\tan\\angle BAD=2\\sqrt{3}$",
+   "checkpointTags": [
+    "正弦定理",
+    "余弦定理及其推论",
+    "解三角形中的范围与最值问题",
+    "三角形面积公式体系"
+   ],
+   "id": "mock-douyin11-math-bixiu2-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-douyin11-math-bixiu2",
+   "province": "",
+   "score": 15,
+   "source": "抖音第十一批数学必修二高一下期末卷（@树先生）第17题",
+   "stem": "记$\\triangle ABC$的内角$A,B,C$的对边分别为$a,b,c$，已知$b\\sin2A+a\\sin B=0$。\n（1）求$A$；\n（2）若$a=2$，求边$BC$上的高$h$的最大值；\n（3）若$b=2,c=3$，线段$BC$上的点$D$满足$BD=2CD$，求$\\tan\\angle BAD$的值。",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "余弦定理",
+    "解三角形最值"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）非实验班各组频率依次为$0.08,0.12,0.16,0.24,0.20,0.08,0.08,0.04$，$\\bar{x}_1\\approx0.08\\times75+0.12\\times85+0.16\\times95+0.24\\times105+0.20\\times115+0.08\\times125+0.08\\times135+0.04\\times145=106.2$。实验班各组频率依次为$0.02,0.08,0.12,0.24,0.24,0.16,0.10,0.04$，$\\bar{x}_2\\approx0.02\\times75+0.08\\times85+0.12\\times95+0.24\\times105+0.24\\times115+0.16\\times125+0.10\\times135+0.04\\times145=111.8$。$|\\bar{x}_1-\\bar{x}_2|=5.6>5$，故有明显差异。\n（2）实验班三区间人数之比为$0.08:0.12:0.04=2:3:1$，分层抽取$6$人中三区间分别抽$2,3,1$人。从$6$人中抽$3$人共$\\binom{6}{3}=20$种等可能结果，其中至少$2$人在$[90,100)$的有$\\binom{3}{2}\\binom{3}{1}+\\binom{3}{3}=10$种，概率为$\\frac{10}{20}=\\frac{1}{2}$。\n（3）非实验班学生成绩低于$120$分、低于$90$分的概率分别为$0.8,0.2$；实验班分别为$0.7,0.1$。$P(A_1)=0.8\\times0.7=0.56$；$P(A_2)=0.2\\times(1-0.1)+(1-0.2)\\times0.1=0.26$；$P(A_1A_2)=(0.8-0.2)\\times0.1+0.2\\times(0.7-0.1)=0.18$。$P(A_1)P(A_2)=0.1456\\neq0.18=P(A_1A_2)$，故$A_1,A_2$不相互独立。",
+   "answer": "（1）有明显差异（$\\bar{x}_1\\approx106.2$，$\\bar{x}_2\\approx111.8$）；（2）$\\frac{1}{2}$；（3）见证明",
+   "checkpointTags": [
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "分层抽样的样本量分配与总体估计",
+    "古典概型的特征与计算公式",
+    "独立事件概率的计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 260\" width=\"640\" height=\"260\"><line x1=\"45\" y1=\"215\" x2=\"320\" y2=\"215\" stroke=\"#333\"/><line x1=\"45\" y1=\"215\" x2=\"45\" y2=\"25\" stroke=\"#333\"/><text x=\"53\" y=\"20\" font-size=\"13\" fill=\"#333\">频率/组距</text><rect x=\"45\" y=\"167\" width=\"32\" height=\"48\" fill=\"none\" stroke=\"#333\"/><text x=\"41\" y=\"231\" font-size=\"11\" fill=\"#333\">70</text><rect x=\"77\" y=\"143\" width=\"32\" height=\"72\" fill=\"none\" stroke=\"#333\"/><text x=\"73\" y=\"231\" font-size=\"11\" fill=\"#333\">80</text><rect x=\"109\" y=\"119\" width=\"32\" height=\"96\" fill=\"none\" stroke=\"#333\"/><text x=\"105\" y=\"231\" font-size=\"11\" fill=\"#333\">90</text><rect x=\"141\" y=\"71\" width=\"32\" height=\"144\" fill=\"none\" stroke=\"#333\"/><text x=\"137\" y=\"231\" font-size=\"11\" fill=\"#333\">100</text><rect x=\"173\" y=\"95\" width=\"32\" height=\"120\" fill=\"none\" stroke=\"#333\"/><text x=\"169\" y=\"231\" font-size=\"11\" fill=\"#333\">110</text><rect x=\"205\" y=\"167\" width=\"32\" height=\"48\" fill=\"none\" stroke=\"#333\"/><text x=\"201\" y=\"231\" font-size=\"11\" fill=\"#333\">120</text><rect x=\"237\" y=\"167\" width=\"32\" height=\"48\" fill=\"none\" stroke=\"#333\"/><text x=\"233\" y=\"231\" font-size=\"11\" fill=\"#333\">130</text><rect x=\"269\" y=\"191\" width=\"32\" height=\"24\" fill=\"none\" stroke=\"#333\"/><text x=\"265\" y=\"231\" font-size=\"11\" fill=\"#333\">140</text><text x=\"297\" y=\"231\" font-size=\"11\" fill=\"#333\">150</text><line x1=\"45\" y1=\"191\" x2=\"301\" y2=\"191\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"7\" y=\"195\" font-size=\"10\" fill=\"#333\">0.004</text><line x1=\"45\" y1=\"167\" x2=\"301\" y2=\"167\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"7\" y=\"171\" font-size=\"10\" fill=\"#333\">0.008</text><line x1=\"45\" y1=\"143\" x2=\"301\" y2=\"143\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"7\" y=\"147\" font-size=\"10\" fill=\"#333\">0.012</text><line x1=\"45\" y1=\"119\" x2=\"301\" y2=\"119\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"7\" y=\"123\" font-size=\"10\" fill=\"#333\">0.016</text><line x1=\"45\" y1=\"95\" x2=\"301\" y2=\"95\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"7\" y=\"99\" font-size=\"10\" fill=\"#333\">0.020</text><line x1=\"45\" y1=\"71\" x2=\"301\" y2=\"71\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"7\" y=\"75\" font-size=\"10\" fill=\"#333\">0.024</text><text x=\"150\" y=\"252\" font-size=\"14\" fill=\"#333\">非实验班</text><line x1=\"370\" y1=\"215\" x2=\"645\" y2=\"215\" stroke=\"#333\"/><line x1=\"370\" y1=\"215\" x2=\"370\" y2=\"25\" stroke=\"#333\"/><text x=\"378\" y=\"20\" font-size=\"13\" fill=\"#333\">频率/组距</text><rect x=\"370\" y=\"203\" width=\"32\" height=\"12\" fill=\"none\" stroke=\"#333\"/><text x=\"366\" y=\"231\" font-size=\"11\" fill=\"#333\">70</text><rect x=\"402\" y=\"167\" width=\"32\" height=\"48\" fill=\"none\" stroke=\"#333\"/><text x=\"398\" y=\"231\" font-size=\"11\" fill=\"#333\">80</text><rect x=\"434\" y=\"143\" width=\"32\" height=\"72\" fill=\"none\" stroke=\"#333\"/><text x=\"430\" y=\"231\" font-size=\"11\" fill=\"#333\">90</text><rect x=\"466\" y=\"71\" width=\"32\" height=\"144\" fill=\"none\" stroke=\"#333\"/><text x=\"462\" y=\"231\" font-size=\"11\" fill=\"#333\">100</text><rect x=\"498\" y=\"71\" width=\"32\" height=\"144\" fill=\"none\" stroke=\"#333\"/><text x=\"494\" y=\"231\" font-size=\"11\" fill=\"#333\">110</text><rect x=\"530\" y=\"119\" width=\"32\" height=\"96\" fill=\"none\" stroke=\"#333\"/><text x=\"526\" y=\"231\" font-size=\"11\" fill=\"#333\">120</text><rect x=\"562\" y=\"155\" width=\"32\" height=\"60\" fill=\"none\" stroke=\"#333\"/><text x=\"558\" y=\"231\" font-size=\"11\" fill=\"#333\">130</text><rect x=\"594\" y=\"191\" width=\"32\" height=\"24\" fill=\"none\" stroke=\"#333\"/><text x=\"590\" y=\"231\" font-size=\"11\" fill=\"#333\">140</text><text x=\"622\" y=\"231\" font-size=\"11\" fill=\"#333\">150</text><line x1=\"370\" y1=\"191\" x2=\"626\" y2=\"191\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"332\" y=\"195\" font-size=\"10\" fill=\"#333\">0.004</text><line x1=\"370\" y1=\"167\" x2=\"626\" y2=\"167\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"332\" y=\"171\" font-size=\"10\" fill=\"#333\">0.008</text><line x1=\"370\" y1=\"143\" x2=\"626\" y2=\"143\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"332\" y=\"147\" font-size=\"10\" fill=\"#333\">0.012</text><line x1=\"370\" y1=\"119\" x2=\"626\" y2=\"119\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"332\" y=\"123\" font-size=\"10\" fill=\"#333\">0.016</text><line x1=\"370\" y1=\"95\" x2=\"626\" y2=\"95\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"332\" y=\"99\" font-size=\"10\" fill=\"#333\">0.020</text><line x1=\"370\" y1=\"71\" x2=\"626\" y2=\"71\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"332\" y=\"75\" font-size=\"10\" fill=\"#333\">0.024</text><text x=\"475\" y=\"252\" font-size=\"14\" fill=\"#333\">实验班</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 260\" width=\"640\" height=\"260\"><line x1=\"45\" y1=\"215\" x2=\"320\" y2=\"215\" stroke=\"#333\"/><line x1=\"45\" y1=\"215\" x2=\"45\" y2=\"25\" stroke=\"#333\"/><text x=\"53\" y=\"20\" font-size=\"13\" fill=\"#333\">频率/组距</text><rect x=\"45\" y=\"167\" width=\"32\" height=\"48\" fill=\"none\" stroke=\"#333\"/><text x=\"41\" y=\"231\" font-size=\"11\" fill=\"#333\">70</text><rect x=\"77\" y=\"143\" width=\"32\" height=\"72\" fill=\"none\" stroke=\"#333\"/><text x=\"73\" y=\"231\" font-size=\"11\" fill=\"#333\">80</text><rect x=\"109\" y=\"119\" width=\"32\" height=\"96\" fill=\"none\" stroke=\"#333\"/><text x=\"105\" y=\"231\" font-size=\"11\" fill=\"#333\">90</text><rect x=\"141\" y=\"71\" width=\"32\" height=\"144\" fill=\"none\" stroke=\"#333\"/><text x=\"137\" y=\"231\" font-size=\"11\" fill=\"#333\">100</text><rect x=\"173\" y=\"95\" width=\"32\" height=\"120\" fill=\"none\" stroke=\"#333\"/><text x=\"169\" y=\"231\" font-size=\"11\" fill=\"#333\">110</text><rect x=\"205\" y=\"167\" width=\"32\" height=\"48\" fill=\"none\" stroke=\"#333\"/><text x=\"201\" y=\"231\" font-size=\"11\" fill=\"#333\">120</text><rect x=\"237\" y=\"167\" width=\"32\" height=\"48\" fill=\"none\" stroke=\"#333\"/><text x=\"233\" y=\"231\" font-size=\"11\" fill=\"#333\">130</text><rect x=\"269\" y=\"191\" width=\"32\" height=\"24\" fill=\"none\" stroke=\"#333\"/><text x=\"265\" y=\"231\" font-size=\"11\" fill=\"#333\">140</text><text x=\"297\" y=\"231\" font-size=\"11\" fill=\"#333\">150</text><line x1=\"45\" y1=\"191\" x2=\"301\" y2=\"191\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"7\" y=\"195\" font-size=\"10\" fill=\"#333\">0.004</text><line x1=\"45\" y1=\"167\" x2=\"301\" y2=\"167\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"7\" y=\"171\" font-size=\"10\" fill=\"#333\">0.008</text><line x1=\"45\" y1=\"143\" x2=\"301\" y2=\"143\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"7\" y=\"147\" font-size=\"10\" fill=\"#333\">0.012</text><line x1=\"45\" y1=\"119\" x2=\"301\" y2=\"119\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"7\" y=\"123\" font-size=\"10\" fill=\"#333\">0.016</text><line x1=\"45\" y1=\"95\" x2=\"301\" y2=\"95\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"7\" y=\"99\" font-size=\"10\" fill=\"#333\">0.020</text><line x1=\"45\" y1=\"71\" x2=\"301\" y2=\"71\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"7\" y=\"75\" font-size=\"10\" fill=\"#333\">0.024</text><text x=\"150\" y=\"252\" font-size=\"14\" fill=\"#333\">非实验班</text><line x1=\"370\" y1=\"215\" x2=\"645\" y2=\"215\" stroke=\"#333\"/><line x1=\"370\" y1=\"215\" x2=\"370\" y2=\"25\" stroke=\"#333\"/><text x=\"378\" y=\"20\" font-size=\"13\" fill=\"#333\">频率/组距</text><rect x=\"370\" y=\"203\" width=\"32\" height=\"12\" fill=\"none\" stroke=\"#333\"/><text x=\"366\" y=\"231\" font-size=\"11\" fill=\"#333\">70</text><rect x=\"402\" y=\"167\" width=\"32\" height=\"48\" fill=\"none\" stroke=\"#333\"/><text x=\"398\" y=\"231\" font-size=\"11\" fill=\"#333\">80</text><rect x=\"434\" y=\"143\" width=\"32\" height=\"72\" fill=\"none\" stroke=\"#333\"/><text x=\"430\" y=\"231\" font-size=\"11\" fill=\"#333\">90</text><rect x=\"466\" y=\"71\" width=\"32\" height=\"144\" fill=\"none\" stroke=\"#333\"/><text x=\"462\" y=\"231\" font-size=\"11\" fill=\"#333\">100</text><rect x=\"498\" y=\"71\" width=\"32\" height=\"144\" fill=\"none\" stroke=\"#333\"/><text x=\"494\" y=\"231\" font-size=\"11\" fill=\"#333\">110</text><rect x=\"530\" y=\"119\" width=\"32\" height=\"96\" fill=\"none\" stroke=\"#333\"/><text x=\"526\" y=\"231\" font-size=\"11\" fill=\"#333\">120</text><rect x=\"562\" y=\"155\" width=\"32\" height=\"60\" fill=\"none\" stroke=\"#333\"/><text x=\"558\" y=\"231\" font-size=\"11\" fill=\"#333\">130</text><rect x=\"594\" y=\"191\" width=\"32\" height=\"24\" fill=\"none\" stroke=\"#333\"/><text x=\"590\" y=\"231\" font-size=\"11\" fill=\"#333\">140</text><text x=\"622\" y=\"231\" font-size=\"11\" fill=\"#333\">150</text><line x1=\"370\" y1=\"191\" x2=\"626\" y2=\"191\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"332\" y=\"195\" font-size=\"10\" fill=\"#333\">0.004</text><line x1=\"370\" y1=\"167\" x2=\"626\" y2=\"167\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"332\" y=\"171\" font-size=\"10\" fill=\"#333\">0.008</text><line x1=\"370\" y1=\"143\" x2=\"626\" y2=\"143\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"332\" y=\"147\" font-size=\"10\" fill=\"#333\">0.012</text><line x1=\"370\" y1=\"119\" x2=\"626\" y2=\"119\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"332\" y=\"123\" font-size=\"10\" fill=\"#333\">0.016</text><line x1=\"370\" y1=\"95\" x2=\"626\" y2=\"95\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"332\" y=\"99\" font-size=\"10\" fill=\"#333\">0.020</text><line x1=\"370\" y1=\"71\" x2=\"626\" y2=\"71\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"332\" y=\"75\" font-size=\"10\" fill=\"#333\">0.024</text><text x=\"475\" y=\"252\" font-size=\"14\" fill=\"#333\">实验班</text></svg>",
+   "id": "mock-douyin11-math-bixiu2-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-douyin11-math-bixiu2",
+   "province": "",
+   "score": 17,
+   "source": "抖音第十一批数学必修二高一下期末卷（@树先生）第18题",
+   "stem": "某校积极开展教改活动，将$20$个水平相近的教学班（每班学生数均相等）分成两组，其中$10$个班采用全新的教学法，称之为实验班，另外$10$个班采用原来的教学法，称之为非实验班。通过一个学期的教学实验，为检验新教改的效果，统计了这$20$个班的数学期末成绩（满分$150$分），成绩均在$[70,150]$内，按$[70,80),[80,90),[90,100),[100,110),[110,120),[120,130),[130,140),[140,150]$分组，作出如下频率分布直方图。（图示转述：横轴为数学成绩/分，纵轴为频率/组距，组距为$10$。非实验班各组频率/组距依次为$0.008,0.012,0.016,0.024,0.020,0.008,0.008,0.004$；实验班各组频率/组距依次为$0.002,0.008,0.012,0.024,0.024,0.016,0.010,0.004$。）\n（1）设非实验班、实验班数学平均分分别为$\\bar{x}_1,\\bar{x}_2$（同一组数据以该组所在区间的中间值作代表），若$|\\bar{x}_1-\\bar{x}_2|>5$，则认为非实验班与实验班数学成绩有明显差异，否则，认为非实验班与实验班数学成绩无明显差异。请通过计算说明非实验班与实验班数学成绩是否有明显差异；\n（2）从实验班数学成绩在区间$[80,90),[90,100),[140,150]$内的学生中，按区间采用比例分配的分层随机抽样方法抽取$6$人，再从这$6$人中随机抽取$3$人，求抽取的$3$人中至少$2$人的数学成绩在区间$[90,100)$的概率；\n（3）若以频率估计概率，从非实验班、实验班各随机抽取一名学生的数学成绩，记事件$A_1$表示“抽取的两学生的数学成绩均低于$120$分”，事件$A_2$表示“抽取的两学生中仅有一人的数学成绩不低于$90$分”，证明：事件$A_1,A_2$不相互独立。",
+   "subject": "数学",
+   "tags": [
+    "频率分布直方图",
+    "分层抽样",
+    "古典概型",
+    "事件独立性"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）在$\\triangle ABD$中，$BD\\perp AD$，$AD=1$，$AB=2$，得$BD=\\sqrt{3}$。在$\\triangle ABF$中，$AB\\perp BF$，$AB=2$，$AF=4$，得$BF=2\\sqrt{3}$。由$DF=\\sqrt{15}$得$DF^2=BD^2+BF^2$，故$BF\\perp BD$。又$AB\\perp BF$，$AB\\cap BD=B$，故$BF\\perp$平面$ABCD$。$BF\\subset$平面$BDF$，故平面$ABCD\\perp$平面$BDF$。\n（2）在$\\mathrm{Rt}\\triangle ABD$中$\\sin\\angle ABD=\\frac{AD}{AB}=\\frac{1}{2}$，$\\angle ABD=30^\\circ$。在$\\triangle BCD$中由余弦定理得$\\cos\\angle BCD=\\frac{BC^2+CD^2-BD^2}{2\\cdot BC\\cdot CD}=-\\frac{1}{2}$，$\\angle BCD=120^\\circ$；$BC=CD$得$\\angle CBD=30^\\circ$，故$\\angle ABC=60^\\circ$，$\\angle BCD+\\angle ABC=180^\\circ$，$AB\\parallel CD$。于是$AB\\parallel$平面$CDE$；又$AF\\parallel DE$得$AF\\parallel$平面$CDE$。$AB\\cap AF=A$，故平面$BAF\\parallel$平面$CDE$。延长射线$BC,AD$交于点$G$，则$G$在平面$BCEF$内，也在平面$ADEF$内，故$G\\in EF$，即直线$CB,DA,EF$交于点$G$，$G-CDE$为三棱锥，故五面体$ABCDEF$为三棱台。\n（3）连接$AC$，易求$AC=\\sqrt{3}$，$AC^2+BC^2=AB^2$，$AC\\perp BC$。平面$ABCD\\perp$平面$BCEF$且交线为$BC$，故$AC\\perp$平面$BCEF$。过$M$作$MH\\parallel AC$交$CE$于$H$，则$MH\\perp$平面$BCEF$，$\\angle MBH$为直线$BM$与平面$BCEF$所成的角。由（2）知$BF\\parallel CE$且$CE=\\frac{1}{2}BF=\\sqrt{3}$，$CE\\perp BC$。设$\\frac{EM}{AE}=t$，则$MH=\\sqrt{3}t$，$CH=\\sqrt{3}(1-t)$，$BH=\\sqrt{3(1-t)^2+1}$。$\\angle MBH=45^\\circ$要求$MH=BH$，即$3t^2=3(1-t)^2+1$，解得$t=\\frac{2}{3}$。故存在点$M$，且$\\frac{AM}{AE}=1-t=\\frac{1}{3}$。",
+   "answer": "（1）（2）见证明；（3）存在，$\\frac{AM}{AE}=\\frac{1}{3}$",
+   "checkpointTags": [
+    "平面与平面垂直的判定与性质",
+    "平面与平面平行的判定定理",
+    "多面体（棱柱、棱锥、棱台）",
+    "直线与平面所成的角",
+    "垂直关系的证明综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 310\" width=\"330\" height=\"310\"><line x1=\"185\" y1=\"25\" x2=\"65\" y2=\"125\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"185\" y1=\"25\" x2=\"290\" y2=\"175\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"185\" y1=\"25\" x2=\"235\" y2=\"280\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"65\" y1=\"125\" x2=\"115\" y2=\"260\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"115\" y1=\"260\" x2=\"235\" y2=\"280\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"235\" y1=\"280\" x2=\"290\" y2=\"175\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"65\" y1=\"125\" x2=\"155\" y2=\"185\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"155\" y1=\"185\" x2=\"290\" y2=\"175\" stroke=\"#333\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"155\" y1=\"185\" x2=\"115\" y2=\"260\" stroke=\"#333\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"115\" y1=\"260\" x2=\"290\" y2=\"175\" stroke=\"#333\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"65\" y1=\"125\" x2=\"235\" y2=\"280\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"185\" y1=\"25\" x2=\"115\" y2=\"260\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"191\" y=\"21\" font-size=\"15\" fill=\"#333\">F</text><text x=\"49\" y=\"129\" font-size=\"15\" fill=\"#333\">E</text><text x=\"298\" y=\"179\" font-size=\"15\" fill=\"#333\">B</text><text x=\"139\" y=\"189\" font-size=\"15\" fill=\"#333\">C</text><text x=\"99\" y=\"268\" font-size=\"15\" fill=\"#333\">D</text><text x=\"241\" y=\"292\" font-size=\"15\" fill=\"#333\">A</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 310\" width=\"330\" height=\"310\"><line x1=\"185\" y1=\"25\" x2=\"65\" y2=\"125\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"185\" y1=\"25\" x2=\"290\" y2=\"175\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"185\" y1=\"25\" x2=\"235\" y2=\"280\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"65\" y1=\"125\" x2=\"115\" y2=\"260\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"115\" y1=\"260\" x2=\"235\" y2=\"280\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"235\" y1=\"280\" x2=\"290\" y2=\"175\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"65\" y1=\"125\" x2=\"155\" y2=\"185\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"155\" y1=\"185\" x2=\"290\" y2=\"175\" stroke=\"#333\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"155\" y1=\"185\" x2=\"115\" y2=\"260\" stroke=\"#333\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"115\" y1=\"260\" x2=\"290\" y2=\"175\" stroke=\"#333\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><line x1=\"65\" y1=\"125\" x2=\"235\" y2=\"280\" stroke=\"#333\" stroke-width=\"1.5\"/><line x1=\"185\" y1=\"25\" x2=\"115\" y2=\"260\" stroke=\"#333\" stroke-width=\"1.5\"/><text x=\"191\" y=\"21\" font-size=\"15\" fill=\"#333\">F</text><text x=\"49\" y=\"129\" font-size=\"15\" fill=\"#333\">E</text><text x=\"298\" y=\"179\" font-size=\"15\" fill=\"#333\">B</text><text x=\"139\" y=\"189\" font-size=\"15\" fill=\"#333\">C</text><text x=\"99\" y=\"268\" font-size=\"15\" fill=\"#333\">D</text><text x=\"241\" y=\"292\" font-size=\"15\" fill=\"#333\">A</text></svg>",
+   "id": "mock-douyin11-math-bixiu2-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-douyin11-math-bixiu2",
+   "province": "",
+   "score": 17,
+   "source": "抖音第十一批数学必修二高一下期末卷（@树先生）第19题",
+   "stem": "如图，在五面体$ABCDEF$中，平面$ABCD\\perp$平面$BCEF$，$AD=BC=CD=\\frac{1}{2}AB=1$，$AB\\perp BF$，$BD\\perp AD$，$AF\\parallel DE$，且$AF=2DE=4$，$DF=\\sqrt{15}$。（图示转述：$F$在上方，$E$在左中，$B$在右中，$C$在内部偏左下，$D$在左下，$A$在右下；图中连有$FE,FB,FA,FD,ED,DA,AB,EC,EA$，$CB,CD,DB$为虚线。）\n（1）证明：平面$ABCD\\perp$平面$BDF$；\n（2）证明：五面体$ABCDEF$为三棱台；\n（3）线段$AE$上是否存在点$M$，使得直线$BM$与平面$BCEF$所成的角为$45^\\circ$？若存在，求$\\frac{AM}{AE}$的值，若不存在，请说明理由。",
+   "subject": "数学",
+   "tags": [
+    "五面体",
+    "三棱台",
+    "面面垂直",
+    "线面角"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

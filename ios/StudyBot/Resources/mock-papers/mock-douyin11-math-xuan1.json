@@ -1,0 +1,484 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin11-math-xuan1",
+  "province": "未知",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "直线$x=\\dfrac{\\pi}{6}$与$y$轴平行（垂直于$x$轴），故倾斜角为$\\dfrac{\\pi}{2}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "倾斜角与斜率的概念",
+    "斜率公式与倾斜角的范围"
+   ],
+   "id": "mock-douyin11-math-xuan1-1",
+   "no": "1",
+   "options": [
+    "A. $0$",
+    "B. $\\dfrac{\\pi}{6}$",
+    "C. $\\dfrac{\\pi}{3}$",
+    "D. $\\dfrac{\\pi}{2}$"
+   ],
+   "paperId": "mock-douyin11-math-xuan1",
+   "province": "未知",
+   "score": 5,
+   "source": "抖音第十一批数学选必一卷第1题",
+   "stem": "直线$x=\\dfrac{\\pi}{6}$的倾斜角为",
+   "subject": "数学",
+   "tags": [
+    "倾斜角",
+    "竖直直线"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "由椭圆定义$|PF_{1}|+|PF_{2}|=2a=6$，故$|PF_{2}|=6-1=5$。",
+   "answer": "A",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "椭圆的焦点三角形"
+   ],
+   "id": "mock-douyin11-math-xuan1-2",
+   "no": "2",
+   "options": [
+    "A. $5$",
+    "B. $4$",
+    "C. $3$",
+    "D. $2$"
+   ],
+   "paperId": "mock-douyin11-math-xuan1",
+   "province": "未知",
+   "score": 5,
+   "source": "抖音第十一批数学选必一卷第2题",
+   "stem": "若椭圆$\\Gamma:\\dfrac{x^{2}}{9}+\\dfrac{y^{2}}{4}=1$上一点$P$与焦点$F_{1}$的距离为$1$，则点$P$与另一个焦点$F_{2}$的距离是",
+   "subject": "数学",
+   "tags": [
+    "椭圆定义",
+    "焦点距离"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "共线得$\\dfrac{-4}{1}=\\dfrac{4}{x}=\\dfrac{y}{2}$，解得$x=-1$，$y=-8$，故$x+y=-9$。",
+   "answer": "C",
+   "checkpointTags": [
+    "空间向量的坐标运算",
+    "共线向量定理与共面向量定理"
+   ],
+   "id": "mock-douyin11-math-xuan1-3",
+   "no": "3",
+   "options": [
+    "A. $12$",
+    "B. $9$",
+    "C. $-9$",
+    "D. $-12$"
+   ],
+   "paperId": "mock-douyin11-math-xuan1",
+   "province": "未知",
+   "score": 5,
+   "source": "抖音第十一批数学选必一卷第3题",
+   "stem": "已知向量$\\boldsymbol a=(1,x,2)$，$\\boldsymbol b=(-4,4,y)$，若$\\boldsymbol a$与$\\boldsymbol b$共线，则$x+y=$",
+   "subject": "数学",
+   "tags": [
+    "空间向量共线",
+    "坐标运算"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "圆$O_{2}$化为$(x-4)^{2}+y^{2}=9$，圆心$O_{2}(4,0)$、半径$3$；圆$O_{1}$圆心$(0,0)$、半径$r$。外切时$|O_{1}O_{2}|=r+3$，即$4=r+3$，得$r=1$。",
+   "answer": "A",
+   "checkpointTags": [
+    "圆与圆的位置关系",
+    "圆的标准方程",
+    "圆的一般方程"
+   ],
+   "id": "mock-douyin11-math-xuan1-4",
+   "no": "4",
+   "options": [
+    "A. $1$",
+    "B. $2$",
+    "C. $5$",
+    "D. $1$或$5$"
+   ],
+   "paperId": "mock-douyin11-math-xuan1",
+   "province": "未知",
+   "score": 5,
+   "source": "抖音第十一批数学选必一卷第4题",
+   "stem": "若圆$O_{1}:x^{2}+y^{2}=r^{2}\\ (r>0)$与圆$O_{2}:x^{2}-8x+y^{2}+7=0$外切，则$r$为",
+   "subject": "数学",
+   "tags": [
+    "圆与圆外切",
+    "圆的标准方程"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$\\overrightarrow{AB}=(2,1,2)$，$\\overrightarrow{AB}\\cdot\\boldsymbol n=0-2+2=0$，故$AB$的方向向量与平面法向量垂直，只能断定$AB\\parallel\\alpha$或$AB\\subset\\alpha$。",
+   "answer": "D",
+   "checkpointTags": [
+    "方向向量与法向量",
+    "用向量证明线线、线面、面面平行",
+    "数量积的坐标表示（模、夹角、垂直）"
+   ],
+   "id": "mock-douyin11-math-xuan1-5",
+   "no": "5",
+   "options": [
+    "A. $AB\\parallel\\alpha$",
+    "B. $AB\\perp\\alpha$",
+    "C. $AB\\subset\\alpha$",
+    "D. $AB\\parallel\\alpha$或$AB\\subset\\alpha$"
+   ],
+   "paperId": "mock-douyin11-math-xuan1",
+   "province": "未知",
+   "score": 5,
+   "source": "抖音第十一批数学选必一卷第5题",
+   "stem": "已知点$A(1,0,-2)$，$B(3,1,0)$，若平面$\\alpha$的一个法向量$\\boldsymbol n=(0,-2,1)$，则直线$AB$与平面$\\alpha$的位置关系是",
+   "subject": "数学",
+   "tags": [
+    "法向量",
+    "线面平行"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$\\overrightarrow{PM}-\\overrightarrow{PA}=y(\\overrightarrow{PB}-\\overrightarrow{PA})+z(\\overrightarrow{PC}-\\overrightarrow{PA})$，即$\\overrightarrow{AM}=y\\overrightarrow{AB}+z\\overrightarrow{AC}$，故$M$在平面$ABC$内。$|\\overrightarrow{PM}|$最小时$PM\\perp$平面$ABC$，$M$为正三角形$ABC$的中心，$AM=\\dfrac{2}{3}\\cdot\\dfrac{\\sqrt{3}}{2}\\times3=\\sqrt{3}$，故$PM=\\sqrt{PA^{2}-AM^{2}}=\\sqrt{9-3}=\\sqrt{6}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "共线向量定理与共面向量定理",
+    "空间向量的数量积",
+    "点到平面的距离"
+   ],
+   "id": "mock-douyin11-math-xuan1-7",
+   "no": "7",
+   "options": [
+    "A. $\\sqrt{3}$",
+    "B. $\\sqrt{6}$",
+    "C. $2$",
+    "D. $3$"
+   ],
+   "paperId": "mock-douyin11-math-xuan1",
+   "province": "未知",
+   "score": 5,
+   "source": "抖音第十一批数学选必一卷第7题",
+   "stem": "已知正四面体$PABC$的棱长为$3$，动点$M$满足$\\overrightarrow{PM}=(1-y-z)\\overrightarrow{PA}+y\\overrightarrow{PB}+z\\overrightarrow{PC}$，则$|\\overrightarrow{PM}|$的最小值为",
+   "subject": "数学",
+   "tags": [
+    "共面向量",
+    "正四面体",
+    "点面距离"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "设$P(x,y)$，由$|PA|=2|PB|$平方整理得$\\left(x-\\dfrac{10}{3}\\right)^{2}+y^{2}=\\dfrac{64}{9}$（阿波罗尼斯圆）。直线$l$与该圆有公共点，故圆心$\\left(\\dfrac{10}{3},0\\right)$到$l$的距离$\\dfrac{|10-m|}{5}\\le\\dfrac{8}{3}$，即$|m-10|\\le\\dfrac{40}{3}$，解得$-\\dfrac{10}{3}\\le m\\le\\dfrac{70}{3}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "求轨迹方程（定义法、直接法、相关点法）",
+    "直线与圆的位置关系判断",
+    "两点间距离与点到直线的距离"
+   ],
+   "id": "mock-douyin11-math-xuan1-8",
+   "no": "8",
+   "options": [
+    "A. $\\left[0,\\dfrac{80}{3}\\right]$",
+    "B. $\\left[-\\dfrac{80}{3},0\\right]$",
+    "C. $\\left[-\\dfrac{10}{3},\\dfrac{70}{3}\\right]$",
+    "D. $\\left[-\\dfrac{70}{3},\\dfrac{10}{3}\\right]$"
+   ],
+   "paperId": "mock-douyin11-math-xuan1",
+   "province": "未知",
+   "score": 5,
+   "source": "抖音第十一批数学选必一卷第8题",
+   "stem": "已知点$A(-2,0)$，$B(2,0)$，直线$l:3x-4y-m=0$，若直线$l$上存在点$P$，使得$|PA|=2|PB|$，则实数$m$的取值范围是",
+   "subject": "数学",
+   "tags": [
+    "阿波罗尼斯圆",
+    "轨迹",
+    "直线与圆"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "焦点在$x$轴上需$a^{2}>a+6>0$。由$a+6>0$得$a>-6$；由$a^{2}-a-6>0$得$a>3$或$a<-2$。合并得$a>3$或$-6<a<-2$，故选CD。",
+   "answer": "CD",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "由性质求椭圆方程"
+   ],
+   "id": "mock-douyin11-math-xuan1-9",
+   "no": "9",
+   "options": [
+    "A. $(-\\infty,-2)$",
+    "B. $(-3,+\\infty)$",
+    "C. $(-6,-2)$",
+    "D. $(3,+\\infty)$"
+   ],
+   "paperId": "mock-douyin11-math-xuan1",
+   "province": "未知",
+   "score": 6,
+   "source": "抖音第十一批数学选必一卷第9题",
+   "stem": "如果方程$\\dfrac{x^{2}}{a^{2}}+\\dfrac{y^{2}}{a+6}=1$表示焦点在$x$轴上的椭圆，则实数$a$的取值范围可以是",
+   "subject": "数学",
+   "tags": [
+    "椭圆方程",
+    "参数范围"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "设$l$的截距式为$\\dfrac{x}{a}+\\dfrac{y}{b}=1$，则$-\\dfrac{1}{a}+\\dfrac{1}{b}=1$，且$\\dfrac{1}{2}|ab|=2$。当$b=\\dfrac{4}{a}$时得$a^{2}-4a-4=0$，$a=2\\pm2\\sqrt{2}$；当$b=-\\dfrac{4}{a}$时得$a^{2}+4a+4=0$，$a=-2$。故选ABC。",
+   "answer": "ABC",
+   "checkpointTags": [
+    "直线方程的五种形式",
+    "直线方程的选择与求法"
+   ],
+   "id": "mock-douyin11-math-xuan1-10",
+   "no": "10",
+   "options": [
+    "A. $2+2\\sqrt{2}$",
+    "B. $2-2\\sqrt{2}$",
+    "C. $-2$",
+    "D. $2$"
+   ],
+   "paperId": "mock-douyin11-math-xuan1",
+   "province": "未知",
+   "score": 6,
+   "source": "抖音第十一批数学选必一卷第10题",
+   "stem": "已知$O$为坐标原点，过点$M(-1,1)$的直线$l$与坐标轴交于$A,B$两点，若$\\triangle AOB$的面积为$2$，则直线$l$在$x$轴上的截距可以是",
+   "subject": "数学",
+   "tags": [
+    "截距式",
+    "三角形面积"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "由重心公式$\\overrightarrow{AP}=\\dfrac{1}{3}(\\overrightarrow{AC}+\\overrightarrow{AF}+\\overrightarrow{AH})=\\dfrac{2}{3}(\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AE})$。三棱长均为$1$且两两夹角$60^{\\circ}$，数量积均为$\\dfrac{1}{2}$，故$|\\overrightarrow{AP}|^{2}=\\dfrac{4}{9}(3+2\\cdot3\\cdot\\dfrac{1}{2})=\\dfrac{8}{3}$，$AP=\\dfrac{2\\sqrt{6}}{3}$，A错误。$\\overrightarrow{AP}\\cdot\\overrightarrow{AB}=\\dfrac{4}{3}$，而$CD\\parallel AB$，异面直线$AP,CD$所成角余弦为$\\dfrac{4}{3}\\div\\dfrac{2\\sqrt{6}}{3}=\\dfrac{\\sqrt{6}}{3}$，B正确。$\\overrightarrow{AP}\\cdot\\overrightarrow{BD}=\\dfrac{2}{3}(\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AE})\\cdot(\\overrightarrow{AD}-\\overrightarrow{AB})=0$，C正确。$E,Q,B,D$共面时由基底$\\{\\overrightarrow{AB},\\overrightarrow{AD},\\overrightarrow{AE}\\}$下系数唯一性可解得$\\lambda=\\dfrac{1}{2}$，即$Q$为$AP$中点，D正确。故选BCD。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "空间向量基本定理与基底",
+    "空间向量的数量积",
+    "异面直线所成的角",
+    "共线向量定理与共面向量定理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 270\" width=\"360\" height=\"270\"><g stroke=\"#333\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M55 235 L205 235 L275 185\"/><path d=\"M275 185 L255 95 L105 95 L55 235\"/><path d=\"M205 235 L255 95\"/><path d=\"M105 95 L175 42 L255 95\"/><path d=\"M55 235 L125 185\" stroke-dasharray=\"5 4\"/><path d=\"M125 185 L275 185\" stroke-dasharray=\"5 4\"/><path d=\"M125 185 L175 42\" stroke-dasharray=\"5 4\"/><path d=\"M175 42 L275 185\" stroke-dasharray=\"5 4\"/><path d=\"M125 185 L255 95\" stroke-dasharray=\"5 4\"/><path d=\"M55 235 L238 112\" stroke-dasharray=\"5 4\"/><circle cx=\"238\" cy=\"112\" r=\"2.6\" fill=\"#333\" stroke=\"none\"/><circle cx=\"168\" cy=\"172\" r=\"2.6\" fill=\"#333\" stroke=\"none\"/><text x=\"38\" y=\"242\" font-size=\"16\" fill=\"#333\" stroke=\"none\">A</text><text x=\"208\" y=\"248\" font-size=\"16\" fill=\"#333\" stroke=\"none\">B</text><text x=\"282\" y=\"190\" font-size=\"16\" fill=\"#333\" stroke=\"none\">C</text><text x=\"108\" y=\"190\" font-size=\"16\" fill=\"#333\" stroke=\"none\">D</text><text x=\"86\" y=\"98\" font-size=\"16\" fill=\"#333\" stroke=\"none\">E</text><text x=\"262\" y=\"98\" font-size=\"16\" fill=\"#333\" stroke=\"none\">F</text><text x=\"170\" y=\"34\" font-size=\"16\" fill=\"#333\" stroke=\"none\">H</text><text x=\"246\" y=\"112\" font-size=\"16\" fill=\"#333\" stroke=\"none\">P</text><text x=\"172\" y=\"166\" font-size=\"16\" fill=\"#333\" stroke=\"none\">Q</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 270\" width=\"360\" height=\"270\"><g stroke=\"#333\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M55 235 L205 235 L275 185\"/><path d=\"M275 185 L255 95 L105 95 L55 235\"/><path d=\"M205 235 L255 95\"/><path d=\"M105 95 L175 42 L255 95\"/><path d=\"M55 235 L125 185\" stroke-dasharray=\"5 4\"/><path d=\"M125 185 L275 185\" stroke-dasharray=\"5 4\"/><path d=\"M125 185 L175 42\" stroke-dasharray=\"5 4\"/><path d=\"M175 42 L275 185\" stroke-dasharray=\"5 4\"/><path d=\"M125 185 L255 95\" stroke-dasharray=\"5 4\"/><path d=\"M55 235 L238 112\" stroke-dasharray=\"5 4\"/><circle cx=\"238\" cy=\"112\" r=\"2.6\" fill=\"#333\" stroke=\"none\"/><circle cx=\"168\" cy=\"172\" r=\"2.6\" fill=\"#333\" stroke=\"none\"/><text x=\"38\" y=\"242\" font-size=\"16\" fill=\"#333\" stroke=\"none\">A</text><text x=\"208\" y=\"248\" font-size=\"16\" fill=\"#333\" stroke=\"none\">B</text><text x=\"282\" y=\"190\" font-size=\"16\" fill=\"#333\" stroke=\"none\">C</text><text x=\"108\" y=\"190\" font-size=\"16\" fill=\"#333\" stroke=\"none\">D</text><text x=\"86\" y=\"98\" font-size=\"16\" fill=\"#333\" stroke=\"none\">E</text><text x=\"262\" y=\"98\" font-size=\"16\" fill=\"#333\" stroke=\"none\">F</text><text x=\"170\" y=\"34\" font-size=\"16\" fill=\"#333\" stroke=\"none\">H</text><text x=\"246\" y=\"112\" font-size=\"16\" fill=\"#333\" stroke=\"none\">P</text><text x=\"172\" y=\"166\" font-size=\"16\" fill=\"#333\" stroke=\"none\">Q</text></g></svg>",
+   "id": "mock-douyin11-math-xuan1-11",
+   "no": "11",
+   "options": [
+    "A. $AP=\\dfrac{8}{3}$",
+    "B. 异面直线$AP,CD$所成角的余弦值为$\\dfrac{\\sqrt{6}}{3}$",
+    "C. $AP\\perp BD$",
+    "D. 若$E,Q,B,D$四点共面，则点$Q$是线段$AP$的中点"
+   ],
+   "paperId": "mock-douyin11-math-xuan1",
+   "province": "未知",
+   "score": 6,
+   "source": "抖音第十一批数学选必一卷第11题",
+   "stem": "如图，多面体$ABCD-EFH$是各棱长均为$1$的平行六面体$ABCD-EFGH$截去三棱锥$G-CFH$后剩下的几何体（图中$ABCD$为底面，$E,F,H$分别与$A,B,D$对应，$G$已被截去，截面为三角形$CHF$，$P$在截面内，$Q$在$AP$上），若点$P$是三角形$CHF$的重心，$\\angle EAB=\\angle EAD=\\angle DAB=60^{\\circ}$，$\\overrightarrow{AQ}=\\lambda\\overrightarrow{AP}$，则下列说法正确的是",
+   "subject": "数学",
+   "tags": [
+    "平行六面体",
+    "重心",
+    "异面直线角",
+    "共面"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "圆的一般方程需$(-2)^{2}+6^{2}-4m>0$，即$40-4m>0$，解得$m<10$。",
+   "answer": "$(-\\infty,10)$",
+   "checkpointTags": [
+    "圆的一般方程",
+    "圆的方程含参问题"
+   ],
+   "id": "mock-douyin11-math-xuan1-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-douyin11-math-xuan1",
+   "province": "未知",
+   "score": 5,
+   "source": "抖音第十一批数学选必一卷第12题",
+   "stem": "已知圆$C:x^{2}+y^{2}-2x+6y+m=0$，则$m$的取值范围为______。",
+   "subject": "数学",
+   "tags": [
+    "圆的一般方程",
+    "参数范围"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "$\\overrightarrow{OP}=(1,1,1)$，其在$l$方向上的投影长为$\\dfrac{|\\overrightarrow{OP}\\cdot\\boldsymbol u|}{|\\boldsymbol u|}=\\dfrac{3}{\\sqrt{5}}$。故距离为$\\sqrt{|\\overrightarrow{OP}|^{2}-\\dfrac{9}{5}}=\\sqrt{3-\\dfrac{9}{5}}=\\dfrac{\\sqrt{30}}{5}$。",
+   "answer": "$\\dfrac{\\sqrt{30}}{5}$",
+   "checkpointTags": [
+    "数量积的坐标表示（模、夹角、垂直）",
+    "空间距离的综合计算",
+    "方向向量与法向量"
+   ],
+   "id": "mock-douyin11-math-xuan1-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin11-math-xuan1",
+   "province": "未知",
+   "score": 5,
+   "source": "抖音第十一批数学选必一卷第13题",
+   "stem": "若直线$l$过原点$O$，且直线$l$的方向向量$\\boldsymbol u=(2,0,1)$，则点$P(1,1,1)$到直线$l$的距离为______。",
+   "subject": "数学",
+   "tags": [
+    "点到直线距离",
+    "投影"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "原式$=\\sqrt{(m-1)^{2}+n^{2}}+\\sqrt{(m-4)^{2}+(n+2)^{2}}=|PA|+|PB|$，其中$A(1,0)$，$B(4,-2)$。$B$关于$y=x$的对称点为$B'(-2,4)$，故$|PA|+|PB|=|PA|+|PB'|\\ge|AB'|=5$，等号在$P$为$AB'$与$y=x$交点时成立，最小值为$5$。",
+   "answer": "5",
+   "checkpointTags": [
+    "两点间距离与点到直线的距离",
+    "对称问题（点关于线、线关于点、线关于线）",
+    "距离公式的综合应用"
+   ],
+   "id": "mock-douyin11-math-xuan1-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-douyin11-math-xuan1",
+   "province": "未知",
+   "score": 5,
+   "source": "抖音第十一批数学选必一卷第14题",
+   "stem": "已知点$P(m,n)$是直线$y=x$上一点，则$\\sqrt{m^{2}+n^{2}-2m+1}+\\sqrt{m^{2}+n^{2}-8m+4n+20}$的最小值是______。",
+   "subject": "数学",
+   "tags": [
+    "两点间距离",
+    "对称",
+    "最值"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）$l$的斜率为$\\dfrac{1}{2}$，由$l_{1}\\perp l$得$l_{1}$斜率为$-2$，又过$M(2,-1)$，故$y+1=-2(x-2)$，即$2x+y-3=0$。（2）设$l_{2}:x-2y+m=0$，由平行线间距离公式$\\dfrac{|m+3|}{\\sqrt{5}}=\\sqrt{5}$，得$|m+3|=5$，$m=2$或$m=-8$，故$l_{2}$为$x-2y+2=0$或$x-2y-8=0$。",
+   "answer": "（1）$2x+y-3=0$；（2）$x-2y-8=0$或$x-2y+2=0$",
+   "checkpointTags": [
+    "两条直线平行与垂直的斜率关系",
+    "两条平行直线间的距离",
+    "直线方程的五种形式"
+   ],
+   "id": "mock-douyin11-math-xuan1-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin11-math-xuan1",
+   "province": "未知",
+   "score": 13,
+   "source": "抖音第十一批数学选必一卷第15题",
+   "stem": "已知直线$l:x-2y-3=0$。（1）若直线$l_{1}$过点$M(2,-1)$，且$l_{1}\\perp l$，求直线$l_{1}$的方程；（2）若直线$l_{2}\\parallel l$，且直线$l_{2}$与直线$l$之间的距离为$\\sqrt{5}$，求直线$l_{2}$的方程。",
+   "subject": "数学",
+   "tags": [
+    "直线垂直",
+    "平行线距离"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "以$\\{\\overrightarrow{AB},\\overrightarrow{AD},\\overrightarrow{AA_{1}}\\}$为基底，$|\\overrightarrow{AB}|=|\\overrightarrow{AD}|=2$，$|\\overrightarrow{AA_{1}}|=3$，$\\overrightarrow{AB}\\cdot\\overrightarrow{AD}=2$，$\\overrightarrow{AB}\\cdot\\overrightarrow{AA_{1}}=\\overrightarrow{AD}\\cdot\\overrightarrow{AA_{1}}=3$。（1）$\\overrightarrow{A_{1}O}=\\dfrac{1}{2}\\overrightarrow{AB}+\\dfrac{1}{2}\\overrightarrow{AD}-\\overrightarrow{AA_{1}}$，平方得$|\\overrightarrow{A_{1}O}|^{2}=1+1+9+1-3-3=6$，故$A_{1}O=\\sqrt{6}$。（2）$\\overrightarrow{BD}=\\overrightarrow{AD}-\\overrightarrow{AB}$，$\\overrightarrow{A_{1}O}\\cdot\\overrightarrow{BD}=\\left(\\dfrac{1}{2}\\overrightarrow{AB}+\\dfrac{1}{2}\\overrightarrow{AD}-\\overrightarrow{AA_{1}}\\right)\\cdot(\\overrightarrow{AD}-\\overrightarrow{AB})=1+2-3-2-1+3=0$，故$OA_{1}\\perp BD$。",
+   "answer": "（1）$\\sqrt{6}$；（2）见解析",
+   "checkpointTags": [
+    "空间向量基本定理与基底",
+    "空间向量的数量积",
+    "用向量证明线线、线面、面面垂直"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"380\" height=\"270\"><g stroke=\"#333\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M45 235 L185 235\"/><path d=\"M185 235 L255 188\"/><path d=\"M45 235 L125 95 L265 95\"/><path d=\"M185 235 L265 95\"/><path d=\"M265 95 L335 48 L195 48 L125 95\"/><path d=\"M255 188 L335 48\"/><path d=\"M45 235 L115 188\" stroke-dasharray=\"5 4\"/><path d=\"M115 188 L255 188\" stroke-dasharray=\"5 4\"/><path d=\"M45 235 L255 188\" stroke-dasharray=\"5 4\"/><path d=\"M185 235 L115 188\" stroke-dasharray=\"5 4\"/><path d=\"M115 188 L195 48\" stroke-dasharray=\"5 4\"/><path d=\"M125 95 L150 211\" stroke-dasharray=\"5 4\"/><path d=\"M125 95 L115 188\" stroke-dasharray=\"5 4\"/><circle cx=\"150\" cy=\"211\" r=\"2.6\" fill=\"#333\" stroke=\"none\"/><text x=\"28\" y=\"242\" font-size=\"16\" fill=\"#333\" stroke=\"none\">A</text><text x=\"188\" y=\"248\" font-size=\"16\" fill=\"#333\" stroke=\"none\">B</text><text x=\"260\" y=\"193\" font-size=\"16\" fill=\"#333\" stroke=\"none\">C</text><text x=\"98\" y=\"193\" font-size=\"16\" fill=\"#333\" stroke=\"none\">D</text><text x=\"152\" y=\"226\" font-size=\"16\" fill=\"#333\" stroke=\"none\">O</text><text x=\"104\" y=\"92\" font-size=\"16\" fill=\"#333\" stroke=\"none\">A₁</text><text x=\"268\" y=\"92\" font-size=\"16\" fill=\"#333\" stroke=\"none\">B₁</text><text x=\"340\" y=\"48\" font-size=\"16\" fill=\"#333\" stroke=\"none\">C₁</text><text x=\"192\" y=\"38\" font-size=\"16\" fill=\"#333\" stroke=\"none\">D₁</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"380\" height=\"270\"><g stroke=\"#333\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M45 235 L185 235\"/><path d=\"M185 235 L255 188\"/><path d=\"M45 235 L125 95 L265 95\"/><path d=\"M185 235 L265 95\"/><path d=\"M265 95 L335 48 L195 48 L125 95\"/><path d=\"M255 188 L335 48\"/><path d=\"M45 235 L115 188\" stroke-dasharray=\"5 4\"/><path d=\"M115 188 L255 188\" stroke-dasharray=\"5 4\"/><path d=\"M45 235 L255 188\" stroke-dasharray=\"5 4\"/><path d=\"M185 235 L115 188\" stroke-dasharray=\"5 4\"/><path d=\"M115 188 L195 48\" stroke-dasharray=\"5 4\"/><path d=\"M125 95 L150 211\" stroke-dasharray=\"5 4\"/><path d=\"M125 95 L115 188\" stroke-dasharray=\"5 4\"/><circle cx=\"150\" cy=\"211\" r=\"2.6\" fill=\"#333\" stroke=\"none\"/><text x=\"28\" y=\"242\" font-size=\"16\" fill=\"#333\" stroke=\"none\">A</text><text x=\"188\" y=\"248\" font-size=\"16\" fill=\"#333\" stroke=\"none\">B</text><text x=\"260\" y=\"193\" font-size=\"16\" fill=\"#333\" stroke=\"none\">C</text><text x=\"98\" y=\"193\" font-size=\"16\" fill=\"#333\" stroke=\"none\">D</text><text x=\"152\" y=\"226\" font-size=\"16\" fill=\"#333\" stroke=\"none\">O</text><text x=\"104\" y=\"92\" font-size=\"16\" fill=\"#333\" stroke=\"none\">A₁</text><text x=\"268\" y=\"92\" font-size=\"16\" fill=\"#333\" stroke=\"none\">B₁</text><text x=\"340\" y=\"48\" font-size=\"16\" fill=\"#333\" stroke=\"none\">C₁</text><text x=\"192\" y=\"38\" font-size=\"16\" fill=\"#333\" stroke=\"none\">D₁</text></g></svg>",
+   "id": "mock-douyin11-math-xuan1-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-douyin11-math-xuan1",
+   "province": "未知",
+   "score": 15,
+   "source": "抖音第十一批数学选必一卷第17题",
+   "stem": "如图，在四棱柱$ABCD-A_{1}B_{1}C_{1}D_{1}$中（$ABCD$为底面菱形，$A_{1},B_{1},C_{1},D_{1}$分别与$A,B,C,D$对应，$O$在底面内为对角线交点），$\\angle BAD=\\angle BAA_{1}=\\angle DAA_{1}=\\dfrac{\\pi}{3}$，四边形$ABCD$是边长为$2$的菱形，$AA_{1}=3$，$O$为$AC$与$BD$的交点。（1）求$A_{1}O$的长；（2）证明：$OA_{1}\\perp BD$。",
+   "subject": "数学",
+   "tags": [
+    "空间向量基底",
+    "数量积",
+    "线线垂直"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "以$A$为原点，$AB,AD,AP$所在直线分别为$x,y,z$轴建系，则$A(0,0,0)$，$B(1,0,0)$，$C(2,2,0)$，$D(0,2,0)$，$P(0,0,3)$，$E\\left(1,1,\\dfrac{3}{2}\\right)$。（1）平面$PAD$的一个法向量为$\\overrightarrow{AB}=(1,0,0)$，$\\overrightarrow{BE}=\\left(0,1,\\dfrac{3}{2}\\right)$，$\\overrightarrow{BE}\\cdot\\overrightarrow{AB}=0$且$BE⊄$平面$PAD$，故$BE\\parallel$平面$PAD$。（2）$\\overrightarrow{BD}=(-1,2,0)$，设平面$BDE$法向量$\\boldsymbol n=(x,y,z)$，由$\\boldsymbol n\\cdot\\overrightarrow{BD}=0$、$\\boldsymbol n\\cdot\\overrightarrow{BE}=0$取$\\boldsymbol n=(6,3,-2)$。$\\overrightarrow{AC}=(2,2,0)$，线面角$\\theta$满足$\\sin\\theta=\\dfrac{|\\overrightarrow{AC}\\cdot\\boldsymbol n|}{|\\overrightarrow{AC}||\\boldsymbol n|}=\\dfrac{18}{2\\sqrt{2}\\times7}=\\dfrac{9\\sqrt{2}}{14}$。（3）平面$PAD$法向量$\\boldsymbol m=(1,0,0)$，两平面所成角余弦为$\\dfrac{|\\boldsymbol m\\cdot\\boldsymbol n|}{|\\boldsymbol m||\\boldsymbol n|}=\\dfrac{6}{7}$，故正弦值为$\\sqrt{1-\\dfrac{36}{49}}=\\dfrac{\\sqrt{13}}{7}$。",
+   "answer": "（1）见解析；（2）$\\dfrac{9\\sqrt{2}}{14}$；（3）$\\dfrac{\\sqrt{13}}{7}$",
+   "checkpointTags": [
+    "用向量证明线线、线面、面面平行",
+    "直线与平面所成的角",
+    "二面角的向量求法",
+    "法向量的求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 285\" width=\"380\" height=\"285\"><g stroke=\"#333\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M65 48 L65 232 L150 248 L335 192\"/><path d=\"M65 48 L335 192\"/><path d=\"M65 48 L150 248\"/><path d=\"M150 248 L242 118\"/><path d=\"M65 232 L182 176\" stroke-dasharray=\"5 4\"/><path d=\"M182 176 L335 192\" stroke-dasharray=\"5 4\"/><path d=\"M65 232 L335 192\" stroke-dasharray=\"5 4\"/><path d=\"M150 248 L182 176\" stroke-dasharray=\"5 4\"/><path d=\"M65 48 L182 176\" stroke-dasharray=\"5 4\"/><path d=\"M182 176 L242 118\" stroke-dasharray=\"5 4\"/><circle cx=\"242\" cy=\"118\" r=\"2.6\" fill=\"#333\" stroke=\"none\"/><text x=\"52\" y=\"42\" font-size=\"16\" fill=\"#333\" stroke=\"none\">P</text><text x=\"46\" y=\"238\" font-size=\"16\" fill=\"#333\" stroke=\"none\">A</text><text x=\"148\" y=\"266\" font-size=\"16\" fill=\"#333\" stroke=\"none\">B</text><text x=\"342\" y=\"196\" font-size=\"16\" fill=\"#333\" stroke=\"none\">C</text><text x=\"186\" y=\"172\" font-size=\"16\" fill=\"#333\" stroke=\"none\">D</text><text x=\"248\" y=\"114\" font-size=\"16\" fill=\"#333\" stroke=\"none\">E</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 285\" width=\"380\" height=\"285\"><g stroke=\"#333\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M65 48 L65 232 L150 248 L335 192\"/><path d=\"M65 48 L335 192\"/><path d=\"M65 48 L150 248\"/><path d=\"M150 248 L242 118\"/><path d=\"M65 232 L182 176\" stroke-dasharray=\"5 4\"/><path d=\"M182 176 L335 192\" stroke-dasharray=\"5 4\"/><path d=\"M65 232 L335 192\" stroke-dasharray=\"5 4\"/><path d=\"M150 248 L182 176\" stroke-dasharray=\"5 4\"/><path d=\"M65 48 L182 176\" stroke-dasharray=\"5 4\"/><path d=\"M182 176 L242 118\" stroke-dasharray=\"5 4\"/><circle cx=\"242\" cy=\"118\" r=\"2.6\" fill=\"#333\" stroke=\"none\"/><text x=\"52\" y=\"42\" font-size=\"16\" fill=\"#333\" stroke=\"none\">P</text><text x=\"46\" y=\"238\" font-size=\"16\" fill=\"#333\" stroke=\"none\">A</text><text x=\"148\" y=\"266\" font-size=\"16\" fill=\"#333\" stroke=\"none\">B</text><text x=\"342\" y=\"196\" font-size=\"16\" fill=\"#333\" stroke=\"none\">C</text><text x=\"186\" y=\"172\" font-size=\"16\" fill=\"#333\" stroke=\"none\">D</text><text x=\"248\" y=\"114\" font-size=\"16\" fill=\"#333\" stroke=\"none\">E</text></g></svg>",
+   "id": "mock-douyin11-math-xuan1-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-douyin11-math-xuan1",
+   "province": "未知",
+   "score": 17,
+   "source": "抖音第十一批数学选必一卷第18题",
+   "stem": "如图，在四棱锥$P-ABCD$中（$P$为顶点，$ABCD$为底面，$PA$竖直，$E$在棱$PC$上），$PA\\perp$底面$ABCD$，$AD\\perp AB$，$AB\\parallel DC$，$AD=DC=2$，$AP=3$，$AB=1$，$E$为棱$PC$的中点。（1）求证：$BE\\parallel$平面$PAD$；（2）求直线$AC$与平面$BDE$所成角的正弦值；（3）求平面$PAD$与平面$BDE$所成角的正弦值。",
+   "subject": "数学",
+   "tags": [
+    "线面平行",
+    "线面角",
+    "二面角",
+    "法向量"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）设圆$Q:x^{2}+y^{2}+Dx+Ey+F=0$，代入$A,B,D$得$D=-4$，$E=F=0$，故圆$Q$为$x^{2}+y^{2}-4x=0$，即$(x-2)^{2}+y^{2}=4$。（2）设$P(x,y)$，由$|PA|^{2}+|PC|^{2}=2\\lambda$整理得$(x+1)^{2}+(y-\\sqrt{3})^{2}=\\lambda-4$。该圆（$\\lambda>4$时）与圆$Q$有公共点，两圆心距为$2\\sqrt{3}$，故$|\\sqrt{\\lambda-4}-2|\\le2\\sqrt{3}\\le\\sqrt{\\lambda-4}+2$，解得$20-8\\sqrt{3}\\le\\lambda\\le20+8\\sqrt{3}$（$\\lambda=4$时点$(-1,\\sqrt{3})$不在圆$Q$上，已排除）。（3）$l$竖直时$E,F$关于$x$轴对称，$k_{1}k_{2}<0$，不可能为$3$，故设$l:y=kx+m$，$E(x_{1},y_{1})$，$F(x_{2},y_{2})$。与圆联立得$(1+k^{2})x^{2}+2(km-2)x+m^{2}=0$，$x_{1}+x_{2}=-\\dfrac{2(km-2)}{1+k^{2}}$，$x_{1}x_{2}=\\dfrac{m^{2}}{1+k^{2}}$，$m\\ne0$。$k_{1}k_{2}=\\dfrac{y_{1}y_{2}}{x_{1}x_{2}}=1+\\dfrac{4k}{m}=3$，得$m=2k$，故$l:y=k(x+2)$，恒过定点$(-2,0)$。",
+   "answer": "（1）$(x-2)^{2}+y^{2}=4$；（2）$[20-8\\sqrt{3},\\,20+8\\sqrt{3}]$；（3）恒过定点$(-2,0)$",
+   "checkpointTags": [
+    "求圆的方程（待定系数与几何法）",
+    "圆与圆的位置关系",
+    "定点问题",
+    "直线与圆锥曲线联立与韦达定理"
+   ],
+   "id": "mock-douyin11-math-xuan1-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-douyin11-math-xuan1",
+   "province": "未知",
+   "score": 17,
+   "source": "抖音第十一批数学选必一卷第19题",
+   "stem": "设$A(1,\\sqrt{3})$，$B(4,0)$，$D(1,-\\sqrt{3})$，圆$Q$过$A,B,D$三个点。（1）求圆$Q$的方程；（2）设点$C(-3,\\sqrt{3})$，若圆$Q$上存在点$P$，使得$|PA|^{2}+|PC|^{2}=2\\lambda$成立，求实数$\\lambda$的取值范围；（3）若直线$l$与圆$Q$相交于$E,F$两点（不与原点$O$重合），直线$OE,OF$的斜率分别为$k_{1},k_{2}$，且$k_{1}k_{2}=3$，证明：直线$l$恒过定点。",
+   "subject": "数学",
+   "tags": [
+    "圆的方程",
+    "圆与圆位置关系",
+    "直线与圆",
+    "定点",
+    "韦达定理"
+   ],
+   "type": "解答",
+   "year": 2025
+  }
+ ]
+}
