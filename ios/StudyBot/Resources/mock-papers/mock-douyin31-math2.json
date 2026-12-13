@@ -1,0 +1,68 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin31-math2",
+  "province": "江苏",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "(1) 因为 $PA\\perp$ 平面 $ABCD$，$BD\\subset$ 平面 $ABCD$，所以 $PA\\perp BD$。底面 $ABCD$ 是菱形，其对角线互相垂直，所以 $BD\\perp AC$。又 $PA\\cap AC=A$，$PA,AC\\subset$ 平面 $PAC$，故 $BD\\perp$ 平面 $PAC$。\n(2) 菱形 $ABCD$ 中 $AB=BC=2$，$\\angle ABC=60^{\\circ}$，故 $\\triangle ABC$ 为等边三角形，$AC=2$；同理 $\\triangle ACD$ 为等边三角形，面积 $S_{\\triangle ACD}=\\dfrac{\\sqrt{3}}{4}\\cdot 2^{2}=\\sqrt{3}$。由 $PA\\perp$ 平面 $ABCD$ 得 $PA\\perp AC$，$PA\\perp AD$，所以 $PC=\\sqrt{PA^{2}+AC^{2}}=\\sqrt{5+4}=3$，$PD=\\sqrt{PA^{2}+AD^{2}}=3$。取 $CD$ 的中点 $M$，连接 $PM$。因 $PC=PD$，故 $PM\\perp CD$，$PM=\\sqrt{PC^{2}-CM^{2}}=\\sqrt{9-1}=2\\sqrt{2}$，于是 $S_{\\triangle PCD}=\\dfrac{1}{2}\\cdot CD\\cdot PM=\\dfrac{1}{2}\\cdot 2\\cdot 2\\sqrt{2}=2\\sqrt{2}$。设点 $A$ 到平面 $PCD$ 的距离为 $h$。由等体积法，$V_{A-PCD}=V_{P-ACD}$，即 $\\dfrac{1}{3}S_{\\triangle PCD}\\cdot h=\\dfrac{1}{3}S_{\\triangle ACD}\\cdot PA$，代入得 $\\dfrac{1}{3}\\cdot 2\\sqrt{2}\\,h=\\dfrac{1}{3}\\cdot\\sqrt{3}\\cdot\\sqrt{5}=\\dfrac{\\sqrt{15}}{3}$，解得 $h=\\dfrac{\\sqrt{30}}{4}$。即点 $A$ 到平面 $PCD$ 的距离为 $\\dfrac{\\sqrt{30}}{4}$。\n(3) 设点 $B$ 到平面 $PCD$ 的距离为 $d$。因 $AB\\parallel CD$，$CD\\subset$ 平面 $PCD$，$AB⊄$ 平面 $PCD$，所以 $AB\\parallel$ 平面 $PCD$，故 $d=h=\\dfrac{\\sqrt{30}}{4}$。点 $E$ 在平面 $PCD$ 内，由线面角的定义得 $\\sin\\theta=\\dfrac{d}{BE}$，故 $BE$ 最小时 $\\sin\\theta$ 最大。菱形中 $BD=2\\cdot 2\\cos 30^{\\circ}=2\\sqrt{3}$；又 $PA\\perp AB$，得 $PB=\\sqrt{PA^{2}+AB^{2}}=3$，且 $PD=3$。在 $\\triangle BPD$ 中，由余弦定理 $\\cos\\angle BPD=\\dfrac{PB^{2}+PD^{2}-BD^{2}}{2\\cdot PB\\cdot PD}=\\dfrac{9+9-12}{2\\cdot 3\\cdot 3}=\\dfrac{1}{3}>0$，所以 $\\sin\\angle BPD=\\dfrac{2\\sqrt{2}}{3}$。点 $B$ 到直线 $PD$ 的距离为 $PB\\sin\\angle BPD=3\\cdot\\dfrac{2\\sqrt{2}}{3}=2\\sqrt{2}$，垂足到 $P$ 的距离为 $PB\\cos\\angle BPD=3\\cdot\\dfrac{1}{3}=1<PD=3$，垂足在线段 $PD$ 上，故 $BE$ 的最小值为 $2\\sqrt{2}$。于是 $(\\sin\\theta)_{\\max}=\\dfrac{\\sqrt{30}/4}{2\\sqrt{2}}=\\dfrac{\\sqrt{15}}{8}$。",
+   "answer": "(1) 见解析。(2) $\\dfrac{\\sqrt{30}}{4}$。(3) $\\dfrac{\\sqrt{15}}{8}$。",
+   "checkpointTags": [
+    "直线与平面垂直的判定与性质",
+    "点到平面的距离",
+    "直线与平面所成的角",
+    "等体积法与割补法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" width=\"640\" height=\"400\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"400\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"320\" y1=\"270\" x2=\"540\" y2=\"300\" stroke-dasharray=\"7 5\"/><line x1=\"320\" y1=\"270\" x2=\"330\" y2=\"350\" stroke-dasharray=\"7 5\"/><line x1=\"110\" y1=\"320\" x2=\"540\" y2=\"300\" stroke-dasharray=\"7 5\"/><line x1=\"360\" y1=\"40\" x2=\"320\" y2=\"270\" stroke-dasharray=\"7 5\"/><line x1=\"110\" y1=\"320\" x2=\"320\" y2=\"270\"/><line x1=\"110\" y1=\"320\" x2=\"330\" y2=\"350\"/><line x1=\"330\" y1=\"350\" x2=\"540\" y2=\"300\"/><line x1=\"360\" y1=\"40\" x2=\"110\" y2=\"320\"/><line x1=\"360\" y1=\"40\" x2=\"330\" y2=\"350\"/><line x1=\"360\" y1=\"40\" x2=\"540\" y2=\"300\"/><line x1=\"360\" y1=\"40\" x2=\"435\" y2=\"325\"/><line x1=\"110\" y1=\"320\" x2=\"423\" y2=\"131\" stroke-width=\"1.6\"/></g><g font-family=\"serif\" font-size=\"24\" fill=\"black\"><text x=\"352\" y=\"30\">P</text><text x=\"82\" y=\"330\">B</text><text x=\"322\" y=\"382\">C</text><text x=\"550\" y=\"306\">D</text><text x=\"292\" y=\"266\">A</text><text x=\"434\" y=\"128\">E</text><text x=\"442\" y=\"352\">M</text></g></svg>",
+   "id": "mock-douyin31-math2-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-douyin31-math2",
+   "province": "江苏",
+   "score": 17,
+   "source": "2026年11月南京高二期中数学统考（抖音31批，残卷：仅第18、19题）",
+   "stem": "如图，在四棱锥 $P-ABCD$ 中，$PA\\perp$ 平面 $ABCD$，$PA=\\sqrt{5}$，底面 $ABCD$ 是边长为 $2$ 的菱形，$\\angle ABC=60^{\\circ}$。(1) 证明：$BD\\perp$ 平面 $PAC$；(2) 求点 $A$ 到平面 $PCD$ 的距离；(3) 若 $E$ 为 $PD$ 上的动点，设 $BE$ 与平面 $PCD$ 所成角为 $\\theta$，求 $\\sin\\theta$ 的最大值。",
+   "subject": "数学",
+   "tags": [
+    "四棱锥",
+    "线面垂直",
+    "等体积法",
+    "线面角最值"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) 椭圆经过点 $P(0,1)$，故 $b=1$。由离心率 $\\dfrac{c}{a}=\\dfrac{\\sqrt{2}}{2}$ 及 $a^{2}=b^{2}+c^{2}$，解得 $a=\\sqrt{2}$，$c=1$。故 $C$ 的方程为 $\\dfrac{x^{2}}{2}+y^{2}=1$。\n(2) ①设直线 $AB$ 的方程为 $y=x+m$，$A(x_{1},y_{1})$，$B(x_{2},y_{2})$。直线 $PA,PB$ 的斜率存在，故 $x_{1}x_{2}\\ne 0$。联立 $\\begin{cases}y=x+m\\\\ \\dfrac{x^{2}}{2}+y^{2}=1\\end{cases}$，消去 $y$ 得 $3x^{2}+4mx+2m^{2}-2=0$，故 $x_{1}+x_{2}=-\\dfrac{4m}{3}$。直线 $PA,PB$ 的斜率之和为 $\\dfrac{y_{1}-1}{x_{1}}+\\dfrac{y_{2}-1}{x_{2}}=\\dfrac{x_{1}+m-1}{x_{1}}+\\dfrac{x_{2}+m-1}{x_{2}}=2+(m-1)\\left(\\dfrac{1}{x_{1}}+\\dfrac{1}{x_{2}}\\right)=2+(m-1)\\dfrac{x_{1}+x_{2}}{x_{1}x_{2}}$。由斜率之和为 $2$ 得 $(m-1)(x_{1}+x_{2})=0$，即 $(m-1)\\cdot\\left(-\\dfrac{4m}{3}\\right)=0$，解得 $m=0$ 或 $m=1$。当 $m=1$ 时直线 $AB$ 为 $y=x+1$，它与椭圆的交点为 $P(0,1)$ 与另一点，与 $A,B$ 均异于 $P$ 矛盾，舍去；当 $m=0$ 时直线 $y=x$ 与椭圆交于两点，均异于 $P$，且斜率之和为 $2$，符合题意。故直线 $AB$ 的方程为 $x-y=0$。\n②由 $\\overrightarrow{OA}=2\\overrightarrow{BD}$ 知 $OA\\parallel BD$ 且 $OA=2BD$，四边形 $OADB$ 是以 $OA,BD$ 为两底的梯形，其高为直线 $OA$ 与直线 $BD$ 之间的距离。分两种情形讨论。\n情形一：直线 $BD$ 的斜率存在，设 $BD:y=kx+t$，则直线 $OA:y=kx$。联立 $\\begin{cases}y=kx+t\\\\ \\dfrac{x^{2}}{2}+y^{2}=1\\end{cases}$，得 $(1+2k^{2})x^{2}+4ktx+2t^{2}-2=0$，判别式 $\\Delta=16k^{2}t^{2}-4(1+2k^{2})(2t^{2}-2)=8(2k^{2}-t^{2}+1)>0$，由弦长公式 $BD=\\sqrt{1+k^{2}}\\cdot\\dfrac{\\sqrt{\\Delta}}{1+2k^{2}}=\\sqrt{1+k^{2}}\\cdot\\dfrac{2\\sqrt{2}\\sqrt{2k^{2}-t^{2}+1}}{1+2k^{2}}$。直线 $OA:y=kx$ 与椭圆联立得 $x^{2}=\\dfrac{2}{1+2k^{2}}$，故 $OA=\\sqrt{1+k^{2}}\\cdot\\dfrac{\\sqrt{2}}{\\sqrt{1+2k^{2}}}$。由 $OA=2BD$，两边平方并化简得 $16t^{2}=15(2k^{2}+1)$（特别地 $t\\ne 0$，两直线不重合）。两平行线 $y=kx$ 与 $y=kx+t$ 之间的距离 $h=\\dfrac{|t|}{\\sqrt{1+k^{2}}}$。于是 $S_{OADB}=\\dfrac{1}{2}(OA+BD)h=\\dfrac{1}{2}\\cdot\\dfrac{3}{2}OA\\cdot h=\\dfrac{3}{4}\\cdot\\dfrac{\\sqrt{2}|t|}{\\sqrt{1+2k^{2}}}=\\dfrac{3}{4}\\cdot\\sqrt{2}\\cdot\\dfrac{\\sqrt{15}}{4}=\\dfrac{3\\sqrt{30}}{16}$。\n情形二：直线 $BD$ 的斜率不存在，设 $BD:x=t$，则 $OA$ 在 $y$ 轴上，$OA=1$，$BD=\\dfrac{1}{2}$。此时 $B,D$ 的纵坐标为 $\\pm\\sqrt{1-\\dfrac{t^{2}}{2}}$，故 $BD=2\\sqrt{1-\\dfrac{t^{2}}{2}}=\\dfrac{1}{2}$，解得 $t^{2}=\\dfrac{15}{8}$。两直线之间的距离 $h=|t|=\\dfrac{\\sqrt{30}}{4}$，故 $S_{OADB}=\\dfrac{1}{2}\\left(1+\\dfrac{1}{2}\\right)\\cdot\\dfrac{\\sqrt{30}}{4}=\\dfrac{3\\sqrt{30}}{16}$。\n综上，四边形 $OADB$ 的面积为定值 $\\dfrac{3\\sqrt{30}}{16}$。",
+   "answer": "(1) $\\dfrac{x^{2}}{2}+y^{2}=1$。(2) ① $x-y=0$；② 面积为定值 $\\dfrac{3\\sqrt{30}}{16}$，证明见解析。",
+   "checkpointTags": [
+    "由性质求椭圆方程",
+    "直线与圆锥曲线联立与韦达定理",
+    "斜率公式与倾斜角的范围",
+    "椭圆中的弦长与中点弦 *"
+   ],
+   "id": "mock-douyin31-math2-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-douyin31-math2",
+   "province": "江苏",
+   "score": 17,
+   "source": "2026年11月南京高二期中数学统考（抖音31批，残卷：仅第18、19题）",
+   "stem": "已知椭圆 $C:\\dfrac{x^{2}}{a^{2}}+\\dfrac{y^{2}}{b^{2}}=1\\ (a>b>0)$ 的离心率为 $\\dfrac{\\sqrt{2}}{2}$，且经过点 $P(0,1)$。(1) 求 $C$ 的方程；(2) 已知点 $A,B$ 在 $C$ 上，且 $A,B$ 异于点 $P$。①若直线 $AB$ 的斜率为 $1$，且直线 $PA,PB$ 的斜率之和为 $2$，求直线 $AB$ 的方程；②若点 $D$ 在 $C$ 上，且 $\\overrightarrow{OA}=2\\overrightarrow{BD}$，求证：四边形 $OADB$ 的面积为定值。",
+   "subject": "数学",
+   "tags": [
+    "椭圆方程",
+    "离心率",
+    "斜率之和",
+    "弦长",
+    "面积定值"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

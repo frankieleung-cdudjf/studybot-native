@@ -1,0 +1,131 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin31-phys1",
+  "province": "江苏",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "电场线汇入 $q_1$、由 $q_2$ 发出，故 $q_1$ 带负电、$q_2$ 带正电；有电场线从无穷远汇入 $q_1$，说明 $|q_1|>|q_2|$，A错误；轨迹向左弯曲，粒子所受电场力背离负电荷 $q_1$，粒子带负电；从 $M$ 至 $N$ 先靠近 $q_1$ 后远离，电势先降低后升高，负电荷电势能先变大后变小，B正确；$A$ 点两电荷场强同向叠加，$B$ 点两场强反向相减，故 $E_A>E_B$；但 $A$ 离正电荷 $q_2$ 更近，$\\varphi_A>\\varphi_B$，C错误；在 $q_2$ 右侧足够远处，电量较大的负电荷 $q_1$ 占主导，电子可能背离 $q_2$ 运动，D错误。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "根据电场线判断电荷正负与场源",
+    "轨迹、电场线、等势面综合判断题",
+    "电势与电势能的综合判断（正、负电荷分别讨论）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"300\" fill=\"white\"/><path d=\"M470 150 C400 150 330 150 275 150\" fill=\"none\" stroke=\"black\" stroke-width=\"1.8\"/><path d=\"M470 150 C400 150 330 150 275 150\" fill=\"none\" stroke=\"black\" stroke-width=\"1.8\"/><path d=\"M470 150 C400 95 330 95 275 150\" fill=\"none\" stroke=\"black\" stroke-width=\"1.8\"/><path d=\"M470 150 C400 205 330 205 275 150\" fill=\"none\" stroke=\"black\" stroke-width=\"1.8\"/><path d=\"M470 150 C400 45 330 45 275 150\" fill=\"none\" stroke=\"black\" stroke-width=\"1.8\"/><path d=\"M470 150 C400 255 330 255 275 150\" fill=\"none\" stroke=\"black\" stroke-width=\"1.8\"/><path d=\"M275 150 C220 90 190 60 150 25\" fill=\"none\" stroke=\"black\" stroke-width=\"1.8\"/><path d=\"M275 150 C220 210 190 240 150 275\" fill=\"none\" stroke=\"black\" stroke-width=\"1.8\"/><path d=\"M275 150 C210 130 160 130 105 145\" fill=\"none\" stroke=\"black\" stroke-width=\"1.8\"/><path d=\"M275 150 C210 170 160 175 110 190\" fill=\"none\" stroke=\"black\" stroke-width=\"1.8\"/><path d=\"M185 55 Q235 150 185 245\" fill=\"none\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><circle cx=\"275\" cy=\"150\" r=\"7\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"470\" cy=\"150\" r=\"7\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"275\" y=\"180\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">q₁</text><text x=\"470\" y=\"180\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">q₂</text><text x=\"372\" y=\"140\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">A</text><circle cx=\"372\" cy=\"150\" r=\"3.5\" fill=\"black\"/><text x=\"178\" y=\"140\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">B</text><circle cx=\"178\" cy=\"150\" r=\"3.5\" fill=\"black\"/><text x=\"175\" y=\"50\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">M</text><circle cx=\"188\" cy=\"58\" r=\"3.5\" fill=\"black\"/><text x=\"175\" y=\"262\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">N</text><circle cx=\"188\" cy=\"242\" r=\"3.5\" fill=\"black\"/></svg>",
+   "id": "mock-douyin31-phys1-7",
+   "no": "7",
+   "options": [
+    "A. $q_1$、$q_2$ 是异种电荷，且 $q_1$ 所带电荷量的绝对值小于 $q_2$",
+    "B. 粒子带负电，从 $M$ 至 $N$ 过程中电势能先变大后变小",
+    "C. $E_A>E_B$，$\\varphi_A=\\varphi_B$",
+    "D. 在 $q_2$ 右侧、$q_1q_2$ 连线的延长线上由静止释放一个电子，它一定向着 $q_2$ 运动"
+   ],
+   "paperId": "mock-douyin31-phys1",
+   "province": "江苏",
+   "score": 4,
+   "source": "2026年南京高三七校联考12月物理（抖音31批）",
+   "stem": "真空中存在点电荷 $q_1$、$q_2$ 产生的静电场，其电场线分布如图所示：电场线由 $q_2$ 发出并汇入 $q_1$，且有电场线从无穷远汇入 $q_1$；图中 $A$、$B$ 两点关于点电荷 $q_1$ 水平对称，$A$ 在 $q_1$、$q_2$ 之间，$B$ 在 $q_1$ 左侧。$A$、$B$ 两点电场强度大小分别为 $E_A$、$E_B$，电势分别为 $\\varphi_A$、$\\varphi_B$。一个带电粒子只在电场力作用下沿虚线轨迹从 $M$ 运动至 $N$，轨迹在 $q_1$ 左侧向左弯曲，则",
+   "subject": "物理",
+   "tags": [
+    "电场线",
+    "电势能",
+    "带电粒子轨迹"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由图甲波长 $\\lambda=4\\ \\mathrm{m}$，由图乙周期 $T=4\\ \\mathrm{s}$。$t=1\\ \\mathrm{s}$ 时 $Q$ 在平衡位置且向负方向振动，结合波形图可知波沿 $x$ 轴负方向传播，A错误；$t=1\\ \\mathrm{s}$ 时 $P$ 在波谷、$Q$ 过平衡位置向下，再经 $0.5\\ \\mathrm{s}$ 即 $\\frac{T}{8}$，两者位移同为 $-\\frac{\\sqrt{2}}{2}A$，B正确；$t=0$ 时 $P$ 在平衡位置、加速度为零，$Q$ 在最大位移处、加速度最大，C错误；$P$、$N$ 平衡位置相距 $2\\ \\mathrm{m}=\\frac{\\lambda}{2}$，振动始终反相，方向永不相同，D错误。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "由波形图与振动图像互求信息",
+    "传播方向与振动方向的判断：上下坡法",
+    "波长、频率与波速"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"300\" fill=\"white\"/><line x1=\"45\" y1=\"150\" x2=\"320\" y2=\"150\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"150\" y1=\"245\" x2=\"150\" y2=\"45\" stroke=\"black\" stroke-width=\"2\"/><text x=\"325\" y=\"172\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">x/m</text><text x=\"165\" y=\"52\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">y</text><text x=\"78\" y=\"172\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">-2</text><text x=\"114\" y=\"172\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">-1</text><text x=\"150\" y=\"172\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">0</text><text x=\"186\" y=\"172\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"222\" y=\"172\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">2</text><text x=\"258\" y=\"172\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">3</text><text x=\"294\" y=\"172\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">4</text><text x=\"330\" y=\"172\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">5</text><path d=\"M64,186 L65,182 L67,178 L69,174 L71,169 L73,164 L74,160 L76,155 L78,150 L80,145 L82,140 L83,136 L85,131 L87,126 L89,122 L91,118 L92,114 L94,110 L96,106 L98,103 L100,100 L101,97 L103,95 L105,93 L107,91 L109,90 L110,89 L112,88 L114,88 L116,88 L118,89 L119,90 L121,91 L123,93 L125,95 L127,97 L128,100 L130,103 L132,106 L134,110 L136,114 L137,118 L139,122 L141,126 L143,131 L145,136 L146,140 L148,145 L150,150 L152,155 L154,160 L155,164 L157,169 L159,174 L161,178 L163,182 L164,186 L166,190 L168,194 L170,197 L172,200 L173,203 L175,205 L177,207 L179,209 L181,210 L182,211 L184,212 L186,212 L188,212 L190,211 L191,210 L193,209 L195,207 L197,205 L199,203 L200,200 L202,197 L204,194 L206,190 L208,186 L209,182 L211,178 L213,174 L215,169 L217,164 L218,160 L220,155 L222,150 L224,145 L226,140 L227,136 L229,131 L231,126 L233,122 L235,118 L236,114 L238,110 L240,106 L242,103 L244,100 L245,97 L247,95 L249,93 L251,91 L253,90 L254,89 L256,88 L258,88 L260,88 L262,89 L263,90 L265,91 L267,93 L269,95 L271,97 L272,100 L274,103 L276,106 L278,110 L280,114 L281,118 L283,122 L285,126 L287,131 L289,136 L290,140 L292,145 L294,150 L296,155 L298,160 L299,164 L301,169 L303,174 L305,178 L307,182 L308,186 L310,190 L312,194 L314,197 L316,200 L317,203 L319,205 L321,207 L323,209\" fill=\"none\" stroke=\"black\" stroke-width=\"2.5\"/><circle cx=\"114\" cy=\"88\" r=\"4\" fill=\"black\"/><text x=\"114\" y=\"72\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">N</text><circle cx=\"186\" cy=\"212\" r=\"4\" fill=\"black\"/><text x=\"186\" y=\"235\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">P</text><circle cx=\"294\" cy=\"150\" r=\"4\" fill=\"black\"/><text x=\"300\" y=\"135\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">Q</text><text x=\"185\" y=\"285\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">甲</text><line x1=\"385\" y1=\"150\" x2=\"610\" y2=\"150\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"400\" y1=\"245\" x2=\"400\" y2=\"45\" stroke=\"black\" stroke-width=\"2\"/><text x=\"615\" y=\"172\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">t/s</text><text x=\"415\" y=\"52\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">y</text><text x=\"400\" y=\"172\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">0</text><text x=\"438\" y=\"172\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"476\" y=\"172\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">2</text><text x=\"514\" y=\"172\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">3</text><text x=\"552\" y=\"172\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">4</text><text x=\"590\" y=\"172\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">5</text><path d=\"M400,88 L402,88 L404,89 L406,90 L408,91 L410,93 L411,95 L413,97 L415,100 L417,103 L419,106 L421,110 L423,114 L425,118 L427,122 L428,126 L430,131 L432,136 L434,140 L436,145 L438,150 L440,155 L442,160 L444,164 L446,169 L448,174 L449,178 L451,182 L453,186 L455,190 L457,194 L459,197 L461,200 L463,203 L465,205 L466,207 L468,209 L470,210 L472,211 L474,212 L476,212 L478,212 L480,211 L482,210 L484,209 L486,207 L487,205 L489,203 L491,200 L493,197 L495,194 L497,190 L499,186 L501,182 L503,178 L504,174 L506,169 L508,164 L510,160 L512,155 L514,150 L516,145 L518,140 L520,136 L522,131 L524,126 L525,122 L527,118 L529,114 L531,110 L533,106 L535,103 L537,100 L539,97 L541,95 L542,93 L544,91 L546,90 L548,89 L550,88 L552,88 L554,88 L556,89 L558,90 L560,91 L562,93 L563,95 L565,97 L567,100 L569,103 L571,106 L573,110 L575,114 L577,118 L579,122 L580,126 L582,131 L584,136 L586,140 L588,145 L590,150\" fill=\"none\" stroke=\"black\" stroke-width=\"2.5\"/><text x=\"500\" y=\"285\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">乙</text></svg>",
+   "id": "mock-douyin31-phys1-8",
+   "no": "8",
+   "options": [
+    "A. 波沿 $x$ 轴正方向传播",
+    "B. 在 $t=1.5\\ \\mathrm{s}$ 时刻，质点 $P$ 的位移与质点 $Q$ 的位移相同",
+    "C. 在 $t=0$ 时刻，质点 $P$ 的加速度比质点 $Q$ 的加速度大",
+    "D. 质点 $P$ 与质点 $N$ 可能在某时刻振动方向相同"
+   ],
+   "paperId": "mock-douyin31-phys1",
+   "province": "江苏",
+   "score": 4,
+   "source": "2026年南京高三七校联考12月物理（抖音31批）",
+   "stem": "如图所示，一简谐横波沿 $x$ 轴传播，$P$、$Q$、$N$ 分别是介质中平衡位置位于 $1\\ \\mathrm{m}$、$4\\ \\mathrm{m}$、$-1\\ \\mathrm{m}$ 的三个质点。在 $t=1\\ \\mathrm{s}$ 时刻，波形图如图甲所示，$N$ 位于波峰、$P$ 位于波谷、$Q$ 位于平衡位置。图乙表示质点 $Q$ 的振动图像，$Q$ 在 $t=0$ 时位于正向最大位移处。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "机械波",
+    "波形图",
+    "振动图像"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\theta=\\pi$ 时小球位于 $A$ 的对径点（最右端），电势能最大，正电荷在该处电势最高，故电场方向水平向左，A错误；电势能最大值与最小值之差 $2E_{p0}=qE\\cdot2R$，得 $E=\\frac{2E_{p0}}{2Rq}=\\frac{24}{2}\\ \\mathrm{N\\cdot C^{-1}}=12\\ \\mathrm{N\\cdot C^{-1}}$，B错误；$A$ 到 $C$ 过程中小球水平位移向右、逆着电场方向，电势能一直增大，机械能一直减小，C错误；$qE=6\\ \\mathrm{N}$、$mg=8\\ \\mathrm{N}$，等效重力为 $10\\ \\mathrm{N}$；恰好做完整圆周运动时轨道支持力最小值为零，最大值与最小值之差为等效重力的6倍，即 $60\\ \\mathrm{N}$，由牛顿第三定律对轨道压力最大值也为 $60\\ \\mathrm{N}$，D正确。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "静电力做功与电势能变化的关系",
+    "竖直面圆周的动力学与能量综合",
+    "圆周运动临界问题的一般方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 310\" width=\"640\" height=\"310\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"310\" fill=\"white\"/><circle cx=\"175\" cy=\"145\" r=\"105\" fill=\"none\" stroke=\"black\" stroke-width=\"2.5\"/><circle cx=\"70\" cy=\"145\" r=\"6\" fill=\"white\" stroke=\"black\" stroke-width=\"2\"/><text x=\"52\" y=\"132\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"185\" y=\"138\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">O</text><text x=\"175\" y=\"272\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">C</text><line x1=\"70\" y1=\"155\" x2=\"70\" y2=\"205\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M70 205 L62 190 M70 205 L78 190\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"92\" y=\"205\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">v₀</text><line x1=\"70\" y1=\"145\" x2=\"175\" y2=\"145\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"175\" y1=\"145\" x2=\"175\" y2=\"250\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"120\" y=\"292\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">图甲</text><line x1=\"360\" y1=\"160\" x2=\"610\" y2=\"160\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"385\" y1=\"270\" x2=\"385\" y2=\"35\" stroke=\"black\" stroke-width=\"2\"/><text x=\"618\" y=\"168\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">θ</text><text x=\"405\" y=\"45\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">Ep</text><text x=\"350\" y=\"72\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">Ep0</text><text x=\"345\" y=\"252\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">-Ep0</text><path d=\"M385,252 L386,252 L387,252 L388,252 L389,251 L390,251 L392,250 L393,250 L394,249 L395,248 L396,247 L397,246 L398,245 L399,243 L400,242 L401,241 L402,239 L403,238 L405,236 L406,234 L407,232 L408,230 L409,228 L410,226 L411,224 L412,222 L413,220 L414,217 L415,215 L417,212 L418,210 L419,207 L420,204 L421,202 L422,199 L423,196 L424,193 L425,190 L426,188 L427,185 L429,182 L430,179 L431,176 L432,173 L433,170 L434,167 L435,163 L436,160 L437,157 L438,154 L439,151 L440,148 L442,145 L443,142 L444,139 L445,136 L446,133 L447,130 L448,127 L449,125 L450,122 L451,119 L452,116 L454,114 L455,111 L456,108 L457,106 L458,103 L459,101 L460,99 L461,96 L462,94 L463,92 L464,90 L465,88 L467,86 L468,85 L469,83 L470,81 L471,80 L472,78 L473,77 L474,76 L475,74 L476,73 L477,72 L479,71 L480,71 L481,70 L482,69 L483,69 L484,69 L485,68 L486,68 L487,68 L488,68 L489,68 L490,68 L492,69 L493,69 L494,70 L495,70 L496,71 L497,72 L498,73 L499,74 L500,75 L501,76 L502,77 L504,79 L505,80 L506,82 L507,84 L508,85 L509,87 L510,89 L511,91 L512,93 L513,95 L514,98 L516,100 L517,102 L518,105 L519,107 L520,110 L521,112 L522,115 L523,118 L524,120 L525,123 L526,126 L527,129 L529,132 L530,135 L531,138 L532,141 L533,144 L534,147 L535,150 L536,153 L537,156 L538,159 L539,162 L541,165 L542,168 L543,171 L544,174 L545,177 L546,180 L547,183 L548,186 L549,189 L550,192 L551,195 L552,198 L554,200 L555,203 L556,206 L557,208 L558,211 L559,214 L560,216 L561,218 L562,221 L563,223 L564,225 L566,227 L567,229 L568,231 L569,233 L570,235 L571,237 L572,238 L573,240 L574,241 L575,243 L576,244 L577,245 L579,246 L580,247 L581,248 L582,249 L583,250 L584,250 L585,251 L586,251 L587,252 L588,252 L589,252\" fill=\"none\" stroke=\"black\" stroke-width=\"2.5\"/><text x=\"488\" y=\"185\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">π</text><text x=\"590\" y=\"185\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">2π</text><text x=\"490\" y=\"292\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">图乙</text></svg>",
+   "id": "mock-douyin31-phys1-11",
+   "no": "11",
+   "options": [
+    "A. 电场强度的方向水平向右",
+    "B. 电场强度的大小为 $6\\ \\mathrm{N\\cdot C^{-1}}$",
+    "C. 小球从 $A$ 点运动到 $C$ 点的过程中机械能先增大后减小",
+    "D. 小球在运动过程中对轨道压力的最大值为 $60\\ \\mathrm{N}$"
+   ],
+   "paperId": "mock-douyin31-phys1",
+   "province": "江苏",
+   "score": 4,
+   "source": "2026年南京高三七校联考12月物理（抖音31批）",
+   "stem": "如图甲所示，竖直平面内的匀强电场中，有一质量为 $m=0.8\\ \\mathrm{kg}$、带电量为 $q=+0.5\\ \\mathrm{C}$ 的小球（可视为质点），小球在半径 $R=2\\ \\mathrm{m}$ 的竖直光滑圆轨道内，从与圆心等高的 $A$ 点以初速度 $v_0$ 沿轨道切线向下运动，恰好能做完整的圆周运动。角度 $\\theta$ 为小球从 $A$ 点起沿运动方向转过的圆心角，$C$ 点为轨道最低点。已知小球在运动过程中电势能 $E_p$ 随角度 $\\theta$ 的变化如图乙所示，$\\theta=0$ 时 $E_p=-E_{p0}$，$\\theta=\\pi$ 时 $E_p$ 取最大值，电势能的最大值 $E_{p0}=12\\ \\mathrm{J}$，$g=10\\ \\mathrm{m\\cdot s^{-2}}$，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "电势能",
+    "等效重力",
+    "圆周运动临界"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）相邻计数点时间间隔 $T=2\\times\\frac{1}{50}\\ \\mathrm{s}=0.04\\ \\mathrm{s}$，由逐差法 $a=\\frac{(8.27+8.80)-(7.21+7.74)}{4T^2}\\times10^{-2}\\ \\mathrm{m\\cdot s^{-2}}\\approx3.3\\ \\mathrm{m\\cdot s^{-2}}$。（2）弹簧测力计直接测出轻绳拉力，不需要用钩码重力近似拉力，故钩码质量不需要远小于小车质量。（3）平衡摩擦力后小车所受合力即绳拉力 $F$，由 $F=Ma$ 得 $a=\\frac{1}{M}F$，$a$-$F$ 图像为过原点的倾斜直线，选A。（4）斜率 $k=\\frac{1}{M}$，故 $M=\\frac{1}{k}$。（5）设钩码加速度为 $a_1$、小车加速度为 $a_2$，动滑轮使 $a_2=2a_1$；对钩码 $mg-2F=ma_1$，对小车 $F=Ma_2$，解得 $a_2=\\frac{2m}{m+4M}g<2g$，最大值不会超过 $2g$。",
+   "answer": "（1）$3.3\\ \\mathrm{m\\cdot s^{-2}}$；（2）不需要；（3）A；（4）$M=\\frac{1}{k}$；（5）$2g$",
+   "checkpointTags": [
+    "a–F 与 a–1/m 图像处理",
+    "逐差公式 Δx=aT²",
+    "平衡摩擦力与槽码质量远小于小车质量的条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 320\" width=\"640\" height=\"320\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"320\" fill=\"white\"/><line x1=\"60\" y1=\"150\" x2=\"330\" y2=\"150\" stroke=\"black\" stroke-width=\"3\"/><rect x=\"95\" y=\"112\" width=\"55\" height=\"38\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"122\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">打点计时器</text><rect x=\"205\" y=\"112\" width=\"62\" height=\"34\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"236\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\">小车</text><line x1=\"150\" y1=\"130\" x2=\"205\" y2=\"130\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"267\" y1=\"130\" x2=\"345\" y2=\"130\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"358\" cy=\"130\" r=\"13\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"430\" y1=\"25\" x2=\"470\" y2=\"25\" stroke=\"black\" stroke-width=\"3\"/><rect x=\"438\" y=\"25\" width=\"24\" height=\"72\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"500\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\">弹簧测力计</text><line x1=\"450\" y1=\"97\" x2=\"450\" y2=\"150\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"450\" cy=\"168\" r=\"18\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"505\" y=\"172\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\">轻动滑轮</text><path d=\"M371 130 L432 130 L432 168\" fill=\"none\" stroke=\"black\" stroke-width=\"1.8\"/><line x1=\"450\" y1=\"186\" x2=\"450\" y2=\"205\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"432\" y=\"205\" width=\"36\" height=\"24\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"500\" y=\"222\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\">钩码</text><line x1=\"60\" y1=\"262\" x2=\"580\" y2=\"262\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"60\" y1=\"282\" x2=\"580\" y2=\"282\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"272\" r=\"3\" fill=\"black\"/><circle cx=\"105\" cy=\"272\" r=\"3\" fill=\"black\"/><circle cx=\"140\" cy=\"272\" r=\"3\" fill=\"black\"/><circle cx=\"185\" cy=\"272\" r=\"3\" fill=\"black\"/><circle cx=\"245\" cy=\"272\" r=\"3\" fill=\"black\"/><circle cx=\"320\" cy=\"272\" r=\"3\" fill=\"black\"/><circle cx=\"405\" cy=\"272\" r=\"3\" fill=\"black\"/><circle cx=\"510\" cy=\"272\" r=\"3\" fill=\"black\"/><text x=\"80\" y=\"252\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"140\" y=\"252\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"245\" y=\"252\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">C</text><text x=\"320\" y=\"252\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"510\" y=\"252\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">E</text><text x=\"110\" y=\"305\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\">7.21</text><text x=\"192\" y=\"305\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\">7.74</text><text x=\"282\" y=\"305\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\">8.27</text><text x=\"415\" y=\"305\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\">8.80</text><text x=\"565\" y=\"305\" font-size=\"13\" text-anchor=\"middle\" font-family=\"serif\">单位：cm</text></svg>",
+   "id": "mock-douyin31-phys1-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-douyin31-phys1",
+   "province": "江苏",
+   "score": 15,
+   "source": "2026年南京高三七校联考12月物理（抖音31批）",
+   "stem": "为了探究质量一定时，物体的加速度与力的关系，某同学设计了如图甲所示的实验装置。其中小车质量为 $M$，钩码质量为 $m$，小车经轻绳绕过定滑轮和挂钩码的轻动滑轮，轻绳另一端连在竖直固定的弹簧测力计上，弹簧测力计可测出轻绳中的拉力大小，重力加速度为 $g$，实验时先平衡好摩擦力。（1）如图乙为某次实验得到的纸带，$A$、$B$、$C$、$D$、$E$ 为计数点，相邻计数点间还有一个打点，相邻计数点间距离依次为 $7.21\\ \\mathrm{cm}$、$7.74\\ \\mathrm{cm}$、$8.27\\ \\mathrm{cm}$、$8.80\\ \\mathrm{cm}$，已知打点计时器采用的是频率为 $50\\ \\mathrm{Hz}$ 的交流电，根据纸带可求出小车的加速度大小为____ $\\mathrm{m\\cdot s^{-2}}$（结果保留两位有效数字）；（2）本实验中钩码的质量____（填“需要”或“不需要”）远小于小车的质量；（3）在探究加速度与力的关系时，弹簧测力计的示数记为 $F$，改变钩码的质量 $m$，依次记录弹簧测力计的示数 $F$ 并求出所对应的小车加速度大小 $a$，以下图像中能正确反映小车加速度 $a$ 与弹簧测力计的示数 $F$ 之间规律的是____（A. 过原点的倾斜直线；B. 纵轴截距为正的倾斜直线；C. 过原点且向上弯曲的曲线；D. 过原点且向下弯曲的曲线）；（4）已知第（3）问中正确图像中的直线（或直线部分）的斜率大小为 $k$，则该小车的质量 $M=$____；（5）若不断增大钩码质量，小车的加速度随之增大，但最大值不会超过____。",
+   "subject": "物理",
+   "tags": [
+    "探究加速度与力关系",
+    "纸带",
+    "动滑轮"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

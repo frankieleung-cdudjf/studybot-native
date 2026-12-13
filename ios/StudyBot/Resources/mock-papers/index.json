@@ -1,5 +1,5 @@
 {
- "batch": "抖音30批合入（2026-12-14，Victoria明确同意）新增5套/61题（数学33、物理28；终查重剔除13题，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1329套、结构化1322套/18394题，距25000差6606道。三镜像已同步。语文/地理零新增。",
+ "batch": "抖音31批合入（2026-12-14，Victoria明确同意）新增5套/19题（化学7、数学7、物理5；终查重剔除27题，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1334套、结构化1327套/18413题，距25000差6587道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -41018,20 +41018,175 @@
    "title": "2025年“三新”协同教研共同体高二联考物理试卷（抖音30批）",
    "totalScore": 68,
    "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "高二化学金太阳第一次联考（抖音31批·残卷第3—4页）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-douyin31-chem1",
+   "note": "抖音31批合入（双验闸门，终查重后入库7题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高二化学金太阳第一次联考（抖音31批·残卷第3—4页）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 7,
+   "structure": {
+    "objective": 6,
+    "subjective": 1
+   },
+   "structuredFile": "mock-douyin31-chem1.json",
+   "subject": "化学",
+   "title": "高二化学金太阳第一次联考（抖音31批·残卷第3—4页）",
+   "totalScore": 32,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "桂林市2027届高三第一次适应性调研数学2026.12",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin31-math1",
+   "note": "抖音31批合入（双验闸门，终查重后入库5题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "桂林市2027届高三第一次适应性调研数学2026.12",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "广西",
+   "questionCount": 5,
+   "structure": {
+    "objective": 3,
+    "subjective": 2
+   },
+   "structuredFile": "mock-douyin31-math1.json",
+   "subject": "数学",
+   "title": "桂林市2027届高三第一次适应性调研数学2026.12",
+   "totalScore": 37,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2026年11月南京高二期中数学统考（抖音31批，残卷：仅第18、19题）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-douyin31-math2",
+   "note": "抖音31批合入（双验闸门，终查重后入库2题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026年11月南京高二期中数学统考（抖音31批，残卷：仅第18、19题）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "江苏",
+   "questionCount": 2,
+   "structure": {
+    "objective": 0,
+    "subjective": 2
+   },
+   "structuredFile": "mock-douyin31-math2.json",
+   "subject": "数学",
+   "title": "2026年11月南京高二期中数学统考（抖音31批，残卷：仅第18、19题）",
+   "totalScore": 34,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2026年南京高三七校联考12月物理（抖音31批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin31-phys1",
+   "note": "抖音31批合入（双验闸门，终查重后入库4题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026年南京高三七校联考12月物理（抖音31批）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "江苏",
+   "questionCount": 4,
+   "structure": {
+    "objective": 3,
+    "subjective": 1
+   },
+   "structuredFile": "mock-douyin31-phys1.json",
+   "subject": "物理",
+   "title": "2026年南京高三七校联考12月物理（抖音31批）",
+   "totalScore": 27,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "mock-douyin31-phys2",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin31-phys2",
+   "note": "抖音31批合入（双验闸门，终查重后入库1题，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "mock-douyin31-phys2",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "江苏",
+   "questionCount": 1,
+   "structure": {
+    "objective": 0,
+    "subjective": 1
+   },
+   "structuredFile": "mock-douyin31-phys2.json",
+   "subject": "物理",
+   "title": "mock-douyin31-phys2",
+   "totalScore": 15,
+   "year": 2026
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 263,
-   "structured": 3442
+   "papers": 264,
+   "structured": 3449
   },
   "数学": {
-   "papers": 320,
-   "structured": 4218
+   "papers": 322,
+   "structured": 4225
   },
   "物理": {
-   "papers": 274,
-   "structured": 3104
+   "papers": 276,
+   "structured": 3109
   },
   "生物": {
    "papers": 254,
@@ -41046,11 +41201,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 1329,
+  "papers": 1334,
   "searchIndexEntries": 728,
-  "structuredPapers": 1322,
-  "structuredQuestions": 18394
+  "structuredPapers": 1327,
+  "structuredQuestions": 18413
  },
  "updatedAt": "2026-12-14",
- "version": 130
+ "version": 131
 }

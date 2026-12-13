@@ -1,0 +1,153 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin31-math1",
+  "province": "广西",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "圆心 $(m,3)$，半径 $2$。相切时圆心到直线距离等于半径：$\\frac{|3m-12-1|}{5}=2$，即 $|3m-13|=10$，解得 $m=1$ 或 $m=\\frac{23}{3}$，选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "直线与圆的位置关系判断",
+    "圆的切线问题",
+    "两点间距离与点到直线的距离"
+   ],
+   "id": "mock-douyin31-math1-q5",
+   "no": "5",
+   "options": [
+    "A. $m=-1$",
+    "B. $m=1$",
+    "C. $m=-\\frac{23}{3}$ 或 $m=-1$",
+    "D. $m=1$ 或 $m=\\frac{23}{3}$"
+   ],
+   "paperId": "mock-douyin31-math1",
+   "province": "广西",
+   "score": 5,
+   "source": "抖音31批·桂林市2027届高三第一次适应性调研数学2026.12",
+   "stem": "已知直线 $l:3x-4y-1=0$ 与圆 $C:(x-m)^2+(y-3)^2=4$ 相切，则",
+   "subject": "数学",
+   "tags": [
+    "直线与圆",
+    "相切",
+    "点到直线距离"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "6的约数为1,2,3,6，单枚骰子点数为6的约数的概率 $p=\\frac{4}{6}=\\frac23$。$X\\sim B(3,\\frac23)$，$D(X)=3\\times\\frac23\\times\\frac13=\\frac23$，选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "伯努利试验与二项分布",
+    "二项分布的均值与方差"
+   ],
+   "id": "mock-douyin31-math1-q7",
+   "no": "7",
+   "options": [
+    "A. $\\frac{2}{3}$",
+    "B. 1",
+    "C. $\\frac{4}{3}$",
+    "D. 2"
+   ],
+   "paperId": "mock-douyin31-math1",
+   "province": "广西",
+   "score": 5,
+   "source": "抖音31批·桂林市2027届高三第一次适应性调研数学2026.12",
+   "stem": "抛掷3枚质地均匀的骰子，记点数为6的约数的骰子枚数为 $X$，则 $D(X)=$",
+   "subject": "数学",
+   "tags": [
+    "二项分布",
+    "方差"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$f(x)=\\sin2x+\\sqrt3\\cos2x=2\\sin(2x+\\frac{\\pi}{3})$，故 $g(x)=2\\sin(2\\omega x+\\frac{\\pi}{3})$。图象关于 $x=\\frac{\\pi}{3}$ 对称得 $\\frac{2\\omega\\pi}{3}+\\frac{\\pi}{3}=k\\pi+\\frac{\\pi}{2}$（$k\\in\\mathbb{Z}$），$\\omega=\\frac32k+\\frac14$。在 $[-\\frac{\\pi}{3},0]$ 上最小值为 $-2$ 要求相位区间 $[-\\frac{2\\omega\\pi}{3}+\\frac{\\pi}{3},\\frac{\\pi}{3}]$ 含 $-\\frac{\\pi}{2}$，即 $\\omega\\ge\\frac54$，结合 $\\omega=\\frac32k+\\frac14>0$ 得 $k\\ge1$，$\\omega\\ge\\frac74$。最小正周期 $T=\\frac{\\pi}{\\omega}$，最大值在 $\\omega=\\frac74$ 时取得，为 $\\frac{4\\pi}{7}$，选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "半角与辅助角公式（a sin x + b cos x 的化简）",
+    "三角函数的图像变换（平移与伸缩的两种路径）",
+    "正弦、余弦函数的单调性与最值"
+   ],
+   "id": "mock-douyin31-math1-q8",
+   "no": "8",
+   "options": [
+    "A. $\\frac{4\\pi}{13}$",
+    "B. $\\frac{4\\pi}{7}$",
+    "C. $\\frac{8\\pi}{7}$",
+    "D. $4\\pi$"
+   ],
+   "paperId": "mock-douyin31-math1",
+   "province": "广西",
+   "score": 5,
+   "source": "抖音31批·桂林市2027届高三第一次适应性调研数学2026.12",
+   "stem": "将函数 $f(x)=2\\sin x\\cos x+2\\sqrt3\\cos^2x-\\sqrt3$ 图象上所有点的横坐标变为原来的 $\\frac{1}{\\omega}$（$\\omega>0$），纵坐标不变，得到函数 $g(x)$ 的图象，若 $g(x)$ 的图象关于直线 $x=\\frac{\\pi}{3}$ 对称，且 $g(x)$ 在 $[-\\frac{\\pi}{3},0]$ 上的最小值为 $-2$，则 $g(x)$ 的最小正周期的最大值为",
+   "subject": "数学",
+   "tags": [
+    "三角函数",
+    "图象变换",
+    "对称轴",
+    "周期"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "令 $s=x+y$，$t=x-y$，原式化为 $f(s+t)+f(s-t)=f(s)f(t)$。取 $x=y=1$：$2f(2)=f(2)f(0)$，得 $f(0)=2$。取 $x=\\frac12,y=0$：$f(1)+f(0)=f(\\frac12)^2$，得 $f(\\frac12)^2=2$，由 $f(\\frac12)>0$ 得 $f(\\frac12)=\\sqrt2$。取 $t=1$：$f(s+1)+f(s-1)=f(s)f(1)=0$，故 $f(s+2)=-f(s)$，周期为4。$f(\\frac{205}{2})=f(\\frac52)=f(\\frac12+2)=-f(\\frac12)=-\\sqrt2$。",
+   "answer": "$-\\sqrt2$",
+   "checkpointTags": [
+    "求函数解析式（待定系数、换元、配凑、方程组法）",
+    "奇偶性与单调性的综合应用"
+   ],
+   "id": "mock-douyin31-math1-q14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-douyin31-math1",
+   "province": "广西",
+   "score": 5,
+   "source": "抖音31批·桂林市2027届高三第一次适应性调研数学2026.12",
+   "stem": "已知函数 $f(x)$ 满足：对 $\\forall x,y\\in\\mathbb{R}$，$f(2x)+f(2y)=f(x+y)f(x-y)$，且 $f(\\frac12)>0$，$f(1)=0$，$f(2)=-2$，则 $f(\\frac{205}{2})=$ ____。",
+   "subject": "数学",
+   "tags": [
+    "抽象函数",
+    "周期性"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) $f_3(x)=-1+x+\\frac{x^2}{4}+\\frac{x^3}{9}$，$f_3'(x)=1+\\frac{x}{2}+\\frac{x^2}{3}$，$f_3(1)=\\frac{13}{36}$，$f_3'(1)=\\frac{11}{6}$，切线 $y-\\frac{13}{36}=\\frac{11}{6}(x-1)$，即 $y=\\frac{11}{6}x-\\frac{53}{36}$。(2) $g(x)=(x+1)e^x-a(x+\\frac{x^2}{4})$，$g'(x)=(x+2)e^x-a(1+\\frac{x}{2})$，$g'(-2)=0$ 恒成立；$g''(x)=(x+3)e^x-\\frac{a}{2}$，$g''(-2)=e^{-2}-\\frac{a}{2}$。若 $a<2e^{-2}$，则 $g''(-2)>0$，$g'$ 在 $x=-2$ 附近左负右正，$x=-2$ 为极小值点。若 $a>2e^{-2}$，则 $g''(-2)<0$，$g'$ 左正右负，$x=-2$ 为极大值点。若 $a=2e^{-2}$，则 $x<-2$ 时 $g''(x)<g''(-2)=0$（因 $(x+3)e^x$ 在 $x<-2$ 时递增），$g'$ 在 $(-\\infty,-2)$ 递减，$g'(x)>g'(-2)=0$，$g$ 在 $(-\\infty,-2)$ 递增，$x=-2$ 不是极小值点。综上 $a\\in(-\\infty,2e^{-2})$。(3)(i) $f_n(1)=-1+\\sum_{i=1}^n\\frac{1}{i^2}\\ge0$（$n=1$ 时为0）；$f_n(\\frac23)=-\\frac13+\\sum_{i=2}^n\\frac{(2/3)^i}{i^2}<-\\frac13+\\frac14\\sum_{i=2}^n(\\frac23)^i<-\\frac13+\\frac14\\cdot\\frac{(2/3)^2}{1-2/3}=0$。由零点存在定理 $f_n$ 在 $(\\frac23,1]$ 有零点；又 $f_n'(x)=\\sum_{i=1}^n\\frac{x^{i-1}}{i}>0$（$x\\in[\\frac23,1]$），$f_n$ 单调递增，零点唯一。(ii) 先证右端：$f_{n+m}(x_n)=f_n(x_n)+\\sum_{i=n+1}^{n+m}\\frac{x_n^i}{i^2}>0=f_{n+m}(x_{n+m})$，由 $f_{n+m}$ 单调递增得 $x_{n+m}<x_n$，即 $x_{n+m}-x_n<0$。再证左端：当 $n\\ge2$ 时 $f_n(x)-x=-1+\\sum_{i=2}^n\\frac{x^i}{i^2}$ 在 $(\\frac23,1]$ 单调递增，由 $x_n>x_{n+m}$ 得 $f_n(x_n)-x_n>f_n(x_{n+m})-x_{n+m}$，结合 $f_n(x_n)=0$ 得 $x_n-x_{n+m}<-f_n(x_{n+m})$。而 $0=f_{n+m}(x_{n+m})=f_n(x_{n+m})+\\sum_{i=n+1}^{n+m}\\frac{x_{n+m}^i}{i^2}$，故 $-f_n(x_{n+m})=\\sum_{i=n+1}^{n+m}\\frac{x_{n+m}^i}{i^2}<\\sum_{i=n+1}^{n+m}\\frac{1}{i^2}<\\sum_{i=n+1}^{n+m}(\\frac{1}{i-1}-\\frac1i)=\\frac1n-\\frac{1}{n+m}=\\frac{m}{n(n+m)}$，得 $x_{n+m}-x_n>-\\frac{m}{n(n+m)}$。当 $n=1$ 时 $x_1=1$，$1-x_{1+m}=\\sum_{i=2}^{m+1}\\frac{x_{1+m}^i}{i^2}<\\sum_{i=2}^{m+1}\\frac{1}{i^2}<\\sum_{i=2}^{m+1}(\\frac{1}{i-1}-\\frac1i)=\\frac{m}{m+1}$，同样成立。综上 $-\\frac{m}{n(n+m)}<x_{n+m}-x_n<0$。",
+   "answer": "(1) $y=\\frac{11}{6}x-\\frac{53}{36}$；(2) $a\\in(-\\infty,2e^{-2})$；(3)见解析",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "极值的概念与求法",
+    "利用导数研究函数的零点与方程的根",
+    "零点存在定理"
+   ],
+   "id": "mock-douyin31-math1-q19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-douyin31-math1",
+   "province": "广西",
+   "score": 17,
+   "source": "抖音31批·桂林市2027届高三第一次适应性调研数学2026.12",
+   "stem": "设 $f_n(x)=-1+\\sum_{i=1}^{n}\\frac{x^i}{i^2}\\ (x\\in\\mathbb{R},n\\in\\mathbb{N}^*)$。(1)求函数 $f_3(x)$ 的图象在 $x=1$ 处的切线方程；(2)已知函数 $g(x)=(x+1)e^x-a[f_2(x)+1]$，若 $x=-2$ 是 $g(x)$ 的极小值点，求实数 $a$ 的取值范围；(3)(i)求证：对 $\\forall n\\in\\mathbb{N}^*$，函数 $f_n(x)$ 在 $(\\frac23,1]$ 上有且只有一个零点；(ii)记函数 $f_n(x)$ 在 $(\\frac23,1]$ 上的零点为 $x_n$，求证：对 $\\forall m,n\\in\\mathbb{N}^*$，$-\\frac{m}{n(n+m)}<x_{n+m}-x_n<0$。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "切线",
+    "极小值点",
+    "零点",
+    "放缩",
+    "裂项"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}
