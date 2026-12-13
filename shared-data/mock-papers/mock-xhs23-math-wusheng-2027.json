@@ -1,0 +1,531 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs23-math-wusheng-2027",
+  "province": "五省联考",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2027
+ },
+ "questions": [
+  {
+   "analysis": "$z=\\dfrac{-5+3\\mathrm{i}}{3+\\mathrm{i}}=\\dfrac{(-5+3\\mathrm{i})(3-\\mathrm{i})}{10}=-\\dfrac{6}{5}+\\dfrac{7}{5}\\mathrm{i}$，对应点$\\left(-\\dfrac{6}{5},\\dfrac{7}{5}\\right)$在第二象限。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "复平面与复数的点表示"
+   ],
+   "id": "mock-xhs23-math-wusheng-2027-1",
+   "no": "1",
+   "options": [
+    "A. 第一象限",
+    "B. 第二象限",
+    "C. 第三象限",
+    "D. 第四象限"
+   ],
+   "paperId": "mock-xhs23-math-wusheng-2027",
+   "province": "五省联考",
+   "score": 5,
+   "source": "小红书23批五省联考数学第1题",
+   "stem": "已知复数$z$满足$z(3+\\mathrm{i})=-5+3\\mathrm{i}$，则在复平面内，$z$对应的点位于（　）。",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "复平面"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "$\\dfrac{1}{16}<2^{x}<8$即$2^{-4}<2^{x}<2^{3}$，得$A=(-4,3)$；$x^{2}+5x>0$即$x(x+5)>0$，得$B=\\{x\\mid x<-5$或$x>0\\}$。故$A\\cap B=(0,3)$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "并集与交集",
+    "指数方程与指数不等式",
+    "一元二次不等式的标准解法"
+   ],
+   "id": "mock-xhs23-math-wusheng-2027-2",
+   "no": "2",
+   "options": [
+    "A. $(-4,3)$",
+    "B. $(0,3)$",
+    "C. $(-3,0)$",
+    "D. $(-4,0)$"
+   ],
+   "paperId": "mock-xhs23-math-wusheng-2027",
+   "province": "五省联考",
+   "score": 5,
+   "source": "小红书23批五省联考数学第2题",
+   "stem": "已知集合$A=\\left\\{x\\mid\\dfrac{1}{16}<2^{x}<8\\right\\}$，$B=\\{x\\mid x^{2}+5x>0\\}$，则$A\\cap B=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "集合",
+    "指数不等式"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "$\\boldsymbol{a}-\\boldsymbol{c}=(m+1,-2)$，由$(\\boldsymbol{a}-\\boldsymbol{c})\\parallel\\boldsymbol{b}$得$-(m+1)-(-2)\\cdot2=0$，$m=3$，$\\boldsymbol{a}=(3,1)$。$\\boldsymbol{a}$在$\\boldsymbol{b}$上的投影向量为$\\dfrac{\\boldsymbol{a}\\cdot\\boldsymbol{b}}{|\\boldsymbol{b}|^{2}}\\boldsymbol{b}=\\dfrac{5}{5}\\boldsymbol{b}=\\boldsymbol{b}$，故$\\lambda=1$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "向量共线的坐标表示",
+    "数量积判定垂直与求投影",
+    "数量积的坐标表示（模、夹角、垂直）"
+   ],
+   "id": "mock-xhs23-math-wusheng-2027-3",
+   "no": "3",
+   "options": [
+    "A. $\\dfrac{1}{3}$",
+    "B. $\\dfrac{1}{2}$",
+    "C. $\\dfrac{2}{3}$",
+    "D. $1$"
+   ],
+   "paperId": "mock-xhs23-math-wusheng-2027",
+   "province": "五省联考",
+   "score": 5,
+   "source": "小红书23批五省联考数学第3题",
+   "stem": "已知平面向量$\\boldsymbol{a}=(m,1)$，$\\boldsymbol{b}=(2,-1)$，$\\boldsymbol{c}=(-1,3)$，$(\\boldsymbol{a}-\\boldsymbol{c})\\parallel\\boldsymbol{b}$，若$\\boldsymbol{a}$在$\\boldsymbol{b}$上的投影向量为$\\lambda\\boldsymbol{b}$，则$\\lambda=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "平面向量",
+    "投影向量"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "由等比数列性质$a_{1}a_{5}=a_{2}a_{4}=81$，又$a_{2}+a_{4}=30$，故$a_{2},a_{4}$是方程$t^{2}-30t+81=0$的两根3与27。数列正项递增，得$a_{2}=3$，$a_{4}=27$，$q^{2}=9$，$q=3$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "等比中项与等比数列的性质",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-xhs23-math-wusheng-2027-4",
+   "no": "4",
+   "options": [
+    "A. $3$",
+    "B. $\\dfrac{1}{3}$",
+    "C. $4$",
+    "D. $\\dfrac{1}{4}$"
+   ],
+   "paperId": "mock-xhs23-math-wusheng-2027",
+   "province": "五省联考",
+   "score": 5,
+   "source": "小红书23批五省联考数学第4题",
+   "stem": "正项递增等比数列$\\{a_{n}\\}$，前$n$项的和为$S_{n}$，若$a_{2}+a_{4}=30$，$a_{1}a_{5}=81$，则$q=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "公比"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "上半部分底面是边长20的正方形，顶部是一条长10的水平顶棱，4条侧棱长均为25。由对称性，顶棱端点在底面的投影距底面中心5，侧棱的水平投影长为$\\sqrt{5^{2}+10^{2}}=5\\sqrt{5}$，故上半部分的高为$\\sqrt{25^{2}-(5\\sqrt{5})^{2}}=10\\sqrt{5}$。过顶棱作垂直于底面的截面，上半部分分成一个直三棱柱与两个对称部分，后者拼成一个四棱锥，体积为$\\dfrac{1}{2}\\cdot20\\cdot10\\sqrt{5}\\cdot10+\\dfrac{1}{3}\\cdot20\\cdot10\\cdot10\\sqrt{5}=\\dfrac{5000\\sqrt{5}}{3}$。下半部分是上底边长20、下底边长40、侧棱长20的正四棱台，高为$\\sqrt{20^{2}-(20\\sqrt{2}-10\\sqrt{2})^{2}}=10\\sqrt{2}$，体积为$\\dfrac{1}{3}\\cdot10\\sqrt{2}\\cdot(400+1600+800)=\\dfrac{28000\\sqrt{2}}{3}$。两者之比为$\\dfrac{5000\\sqrt{5}}{28000\\sqrt{2}}=\\dfrac{5\\sqrt{10}}{56}$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "多面体（棱柱、棱锥、棱台）",
+    "柱、锥、台的表面积与体积",
+    "等体积法与割补法"
+   ],
+   "figure": "<svg viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><line x1=\"70\" y1=\"198\" x2=\"232\" y2=\"198\"/><line x1=\"232\" y1=\"198\" x2=\"268\" y2=\"172\"/><line x1=\"268\" y1=\"172\" x2=\"106\" y2=\"172\" stroke-dasharray=\"6 5\"/><line x1=\"106\" y1=\"172\" x2=\"70\" y2=\"198\" stroke-dasharray=\"6 5\"/><line x1=\"106\" y1=\"128\" x2=\"196\" y2=\"128\"/><line x1=\"196\" y1=\"128\" x2=\"232\" y2=\"102\"/><line x1=\"232\" y1=\"102\" x2=\"142\" y2=\"102\" stroke-dasharray=\"6 5\"/><line x1=\"142\" y1=\"102\" x2=\"106\" y2=\"128\" stroke-dasharray=\"6 5\"/><line x1=\"70\" y1=\"198\" x2=\"106\" y2=\"128\"/><line x1=\"232\" y1=\"198\" x2=\"196\" y2=\"128\"/><line x1=\"268\" y1=\"172\" x2=\"232\" y2=\"102\"/><line x1=\"106\" y1=\"172\" x2=\"142\" y2=\"102\" stroke-dasharray=\"6 5\"/><line x1=\"140\" y1=\"38\" x2=\"178\" y2=\"28\"/><line x1=\"140\" y1=\"38\" x2=\"106\" y2=\"128\"/><line x1=\"140\" y1=\"38\" x2=\"142\" y2=\"102\"/><line x1=\"178\" y1=\"28\" x2=\"196\" y2=\"128\"/><line x1=\"178\" y1=\"28\" x2=\"232\" y2=\"102\"/><text x=\"148\" y=\"24\" font-size=\"14\" font-family=\"serif\" stroke=\"none\" fill=\"black\">10</text><text x=\"222\" y=\"72\" font-size=\"14\" font-family=\"serif\" stroke=\"none\" fill=\"black\">25</text><text x=\"140\" y=\"122\" font-size=\"14\" font-family=\"serif\" stroke=\"none\" fill=\"black\">20</text><text x=\"252\" y=\"142\" font-size=\"14\" font-family=\"serif\" stroke=\"none\" fill=\"black\">20</text><text x=\"140\" y=\"214\" font-size=\"14\" font-family=\"serif\" stroke=\"none\" fill=\"black\">40</text></g></svg>",
+   "figureSvg": "<svg viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><line x1=\"70\" y1=\"198\" x2=\"232\" y2=\"198\"/><line x1=\"232\" y1=\"198\" x2=\"268\" y2=\"172\"/><line x1=\"268\" y1=\"172\" x2=\"106\" y2=\"172\" stroke-dasharray=\"6 5\"/><line x1=\"106\" y1=\"172\" x2=\"70\" y2=\"198\" stroke-dasharray=\"6 5\"/><line x1=\"106\" y1=\"128\" x2=\"196\" y2=\"128\"/><line x1=\"196\" y1=\"128\" x2=\"232\" y2=\"102\"/><line x1=\"232\" y1=\"102\" x2=\"142\" y2=\"102\" stroke-dasharray=\"6 5\"/><line x1=\"142\" y1=\"102\" x2=\"106\" y2=\"128\" stroke-dasharray=\"6 5\"/><line x1=\"70\" y1=\"198\" x2=\"106\" y2=\"128\"/><line x1=\"232\" y1=\"198\" x2=\"196\" y2=\"128\"/><line x1=\"268\" y1=\"172\" x2=\"232\" y2=\"102\"/><line x1=\"106\" y1=\"172\" x2=\"142\" y2=\"102\" stroke-dasharray=\"6 5\"/><line x1=\"140\" y1=\"38\" x2=\"178\" y2=\"28\"/><line x1=\"140\" y1=\"38\" x2=\"106\" y2=\"128\"/><line x1=\"140\" y1=\"38\" x2=\"142\" y2=\"102\"/><line x1=\"178\" y1=\"28\" x2=\"196\" y2=\"128\"/><line x1=\"178\" y1=\"28\" x2=\"232\" y2=\"102\"/><text x=\"148\" y=\"24\" font-size=\"14\" font-family=\"serif\" stroke=\"none\" fill=\"black\">10</text><text x=\"222\" y=\"72\" font-size=\"14\" font-family=\"serif\" stroke=\"none\" fill=\"black\">25</text><text x=\"140\" y=\"122\" font-size=\"14\" font-family=\"serif\" stroke=\"none\" fill=\"black\">20</text><text x=\"252\" y=\"142\" font-size=\"14\" font-family=\"serif\" stroke=\"none\" fill=\"black\">20</text><text x=\"140\" y=\"214\" font-size=\"14\" font-family=\"serif\" stroke=\"none\" fill=\"black\">40</text></g></svg>",
+   "id": "mock-xhs23-math-wusheng-2027-5",
+   "no": "5",
+   "options": [
+    "A. $\\dfrac{3\\sqrt{10}}{56}$",
+    "B. $\\dfrac{\\sqrt{10}}{14}$",
+    "C. $\\dfrac{5\\sqrt{10}}{56}$",
+    "D. $\\dfrac{3\\sqrt{10}}{28}$"
+   ],
+   "paperId": "mock-xhs23-math-wusheng-2027",
+   "province": "五省联考",
+   "score": 5,
+   "source": "小红书23批五省联考数学第5题",
+   "stem": "自驾旅游已成为很多家庭节假日休闲娱乐的首选。小明一家人自驾旅行途中，看到一座特色建筑，小明根据实景绘制出该建筑的几何示意图，并且根据介绍标记了其中一些数据，如图所示（单位：m），建筑上半部分的侧棱长都相等，下半部分是正棱台，则该建筑上半部分与下半部分体积的比为（　）。",
+   "subject": "数学",
+   "tags": [
+    "立体几何",
+    "棱台体积"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "$\\dfrac{\\tan81^{\\circ}}{1+\\tan^{2}81^{\\circ}}=\\sin81^{\\circ}\\cos81^{\\circ}=\\dfrac{1}{2}\\sin162^{\\circ}=\\dfrac{1}{2}\\sin18^{\\circ}$。由$m=2\\sin18^{\\circ}$得该式等于$\\dfrac{m}{4}$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "二倍角公式及其变形",
+    "诱导公式的体系（奇变偶不变，符号看象限）",
+    "同角三角函数的基本关系"
+   ],
+   "id": "mock-xhs23-math-wusheng-2027-6",
+   "no": "6",
+   "options": [
+    "A. $-\\dfrac{m}{4}$",
+    "B. $-\\dfrac{m}{2}$",
+    "C. $\\dfrac{m}{2}$",
+    "D. $\\dfrac{m}{4}$"
+   ],
+   "paperId": "mock-xhs23-math-wusheng-2027",
+   "province": "五省联考",
+   "score": 5,
+   "source": "小红书23批五省联考数学第6题",
+   "stem": "古希腊数学家毕达哥拉斯通过研究正五边形和正十边形的作图，发现了黄金分割率，黄金分割率的值也可以用$2\\sin18^{\\circ}$表示，即$\\dfrac{\\sqrt{5}-1}{2}=2\\sin18^{\\circ}$，设$m=\\dfrac{\\sqrt{5}-1}{2}$，则$\\dfrac{\\tan81^{\\circ}}{1+\\tan^{2}81^{\\circ}}=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "三角恒等变换",
+    "二倍角"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "$f$为偶函数得$\\varphi=\\pi$，$f(x)=1-\\cos\\omega x$；平移后与原图象重合的最小正$m$即最小正周期，故周期为1，$\\omega=2\\pi$，$f(x)=1-\\cos2\\pi x$。两曲线交点满足$2-\\cos2\\pi x=a\\left(x-\\dfrac{1}{2}\\right)^{2}+a$，两边均关于直线$x=\\dfrac{1}{2}$对称，交点成对出现；恰有一个交点时交点在对称轴上，代入$x=\\dfrac{1}{2}$得$a=3$。此时左端不超过3、右端不小于3，等号仅在$x=\\dfrac{1}{2}$成立，确只有一个交点。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "正弦、余弦函数的周期性与奇偶性",
+    "函数的对称性（轴对称与中心对称）",
+    "图像交点与方程根的个数"
+   ],
+   "id": "mock-xhs23-math-wusheng-2027-7",
+   "no": "7",
+   "options": [
+    "A. 0",
+    "B. 1",
+    "C. 2",
+    "D. 3"
+   ],
+   "paperId": "mock-xhs23-math-wusheng-2027",
+   "province": "五省联考",
+   "score": 5,
+   "source": "小红书23批五省联考数学第7题",
+   "stem": "已知偶函数$f(x)=\\cos(\\omega x+\\varphi)+1\\ (\\omega>0,0<\\varphi<2\\pi)$的图象向右平移$m\\ (m>0)$个单位长度所得的图象与原图象重合，若$m$的最小值为1，曲线$y=f(x)+ax$与$g(x)=ax^{2}+\\dfrac{5}{4}a-1$恰有一个交点，则实数$a$的值为（　）。",
+   "subject": "数学",
+   "tags": [
+    "三角函数",
+    "函数对称性"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "设正四面体棱长为$a$，内切球半径$r=\\dfrac{\\sqrt{6}}{12}a$，球心为$O$。$M,N$在球面上时，$\\angle MTN$最大当$TM,TN$与内切球相切，此时$OT$平分$\\angle MTN$，且$\\sin\\dfrac{\\angle MTN}{2}=\\dfrac{r}{OT}$。$OT$最小时该角最大，即$T$为$AB$中点时$OT$最小；由外接球半径$R=\\dfrac{\\sqrt{6}}{4}a$得$OT=\\sqrt{R^{2}-\\dfrac{a^{2}}{4}}=\\dfrac{\\sqrt{2}}{4}a$。于是$\\sin\\dfrac{\\angle MTN}{2}=\\dfrac{1}{\\sqrt{3}}$，$\\tan\\dfrac{\\angle MTN}{2}=\\dfrac{\\sqrt{2}}{2}$，由二倍角公式$\\tan\\angle MTN=\\dfrac{2\\cdot\\dfrac{\\sqrt{2}}{2}}{1-\\dfrac{1}{2}}=2\\sqrt{2}$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "外接球与内切球问题",
+    "立体几何中的动态与最值问题",
+    "二倍角公式及其变形"
+   ],
+   "id": "mock-xhs23-math-wusheng-2027-8",
+   "no": "8",
+   "options": [
+    "A. $1$",
+    "B. $\\sqrt{2}$",
+    "C. $2\\sqrt{2}$",
+    "D. $4\\sqrt{2}$"
+   ],
+   "paperId": "mock-xhs23-math-wusheng-2027",
+   "province": "五省联考",
+   "score": 5,
+   "source": "小红书23批五省联考数学第8题",
+   "stem": "点$M,N$为正四面体$ABCD$的内切球球面上的两个动点，$T$为棱$AB$上的一个动点，则当$\\angle MTN$取最大值时，$\\tan\\angle MTN=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "立体几何",
+    "内切球"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "图象过最高点$\\left(\\dfrac{\\pi}{6},2\\right)$且在原点附近递增，由$f^{\\prime}(0)=\\omega>0$及$\\dfrac{\\omega\\pi}{6}+\\dfrac{\\pi}{3}=\\dfrac{\\pi}{2}+2k\\pi$、$\\omega\\leqslant1$得$\\omega=1$，A正确。$f\\left(\\dfrac{\\pi}{3}\\right)=2\\sin\\dfrac{2\\pi}{3}=\\sqrt{3}\\ne0$，B错误。向左平移$\\dfrac{\\pi}{3}$得$y=2\\sin\\left(x+\\dfrac{2\\pi}{3}\\right)=2\\cos\\left(x+\\dfrac{\\pi}{6}\\right)$，C正确。$f(2x)=2\\sin\\left(2x+\\dfrac{\\pi}{3}\\right)$，$x\\in\\left[0,\\dfrac{\\pi}{2}\\right]$时$2x+\\dfrac{\\pi}{3}\\in\\left[\\dfrac{\\pi}{3},\\dfrac{4\\pi}{3}\\right]$，方程有2个不等实根当且仅当$m\\in[\\sqrt{3},2)$，D错误。故选AC。",
+   "answer": "AC",
+   "checkpointTags": [
+    "由图像求解析式",
+    "三角函数的图像变换（平移与伸缩的两种路径）",
+    "正弦、余弦函数的单调性与最值"
+   ],
+   "figure": "<svg viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><line x1=\"15\" y1=\"105\" x2=\"305\" y2=\"105\"/><line x1=\"70\" y1=\"15\" x2=\"70\" y2=\"195\"/><polyline points=\"29.2,114.7 30.9,111.6 32.6,108.4 34.3,105.2 36.0,102.0 37.7,98.8 39.4,95.6 41.1,92.5 42.8,89.3 44.5,86.3 46.2,83.2 47.9,80.2 49.6,77.3 51.3,74.5 53.0,71.7 54.7,69.0 56.4,66.4 58.1,63.9 59.8,61.5 61.5,59.2 63.2,57.0 64.9,55.0 66.6,53.0 68.3,51.2 70.0,49.6 71.7,48.0 73.4,46.7 75.1,45.4 76.8,44.3 78.5,43.4 80.2,42.6 81.9,42.0 83.6,41.5 85.3,41.2 87.0,41.0 88.7,41.0 90.4,41.2 92.1,41.5 93.8,42.0 95.5,42.6 97.2,43.4 98.9,44.4 100.6,45.5 102.3,46.7 104.0,48.1 105.7,49.7 107.4,51.3 109.1,53.2 110.8,55.1 112.5,57.2 114.2,59.3 115.9,61.6 117.6,64.0 119.3,66.6 121.0,69.2 122.7,71.9 124.4,74.6 126.1,77.5 127.8,80.4 129.5,83.4 131.2,86.4 132.9,89.5 134.6,92.6 136.3,95.8 138.0,99.0 139.7,102.2 141.4,105.4 143.1,108.6 144.8,111.7 146.5,114.9 148.2,118.1 149.9,121.2 151.6,124.3 153.3,127.3 155.0,130.3 156.7,133.2 158.4,136.0 160.1,138.8 161.8,141.4 163.5,144.0 165.2,146.5 166.9,148.9 168.6,151.2 170.3,153.3 172.0,155.4 173.7,157.3 175.4,159.0 177.1,160.7 178.8,162.2 180.5,163.6 182.2,164.8 183.9,165.8 185.6,166.8 187.3,167.5 189.0,168.1 190.7,168.6 192.4,168.9 194.1,169.0 195.8,169.0 197.5,168.8 199.2,168.4 200.9,167.9 202.6,167.2 204.3,166.4 206.0,165.4 207.7,164.3 209.4,163.0 211.1,161.6 212.8,160.1 214.5,158.4 216.2,156.5 217.9,154.6 219.6,152.5 221.3,150.3 223.0,148.0 224.7,145.5 226.4,143.0 228.1,140.4 229.8,137.7 231.5,134.9 233.2,132.0 234.9,129.1 236.6,126.1 238.3,123.1 240.0,120.0 241.7,116.8 243.4,113.7 245.1,110.5 246.8,107.3 248.5,104.1 250.2,100.9 251.9,97.7 253.6,94.6 255.3,91.4 257.0,88.3 258.7,85.2 260.4,82.2 262.1,79.3 263.8,76.4 265.5,73.5 267.2,70.8\" stroke-width=\"2.5\"/><line x1=\"87.80235837034216\" y1=\"105\" x2=\"87.80235837034216\" y2=\"41\" stroke-dasharray=\"6 5\"/><line x1=\"70\" y1=\"41\" x2=\"88\" y2=\"41\" stroke-dasharray=\"6 5\"/><line x1=\"70\" y1=\"169\" x2=\"240\" y2=\"169\" stroke-dasharray=\"6 5\"/><text x=\"76\" y=\"28\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">y</text><text x=\"296\" y=\"100\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">x</text><text x=\"58\" y=\"122\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">O</text><text x=\"50\" y=\"46\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">2</text><text x=\"42\" y=\"174\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">-2</text><text x=\"86\" y=\"118\" font-size=\"13\" font-family=\"serif\" stroke=\"none\" fill=\"black\">π</text><line x1=\"84\" y1=\"121\" x2=\"96\" y2=\"121\"/><text x=\"87\" y=\"134\" font-size=\"13\" font-family=\"serif\" stroke=\"none\" fill=\"black\">6</text></g></svg>",
+   "figureSvg": "<svg viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><line x1=\"15\" y1=\"105\" x2=\"305\" y2=\"105\"/><line x1=\"70\" y1=\"15\" x2=\"70\" y2=\"195\"/><polyline points=\"29.2,114.7 30.9,111.6 32.6,108.4 34.3,105.2 36.0,102.0 37.7,98.8 39.4,95.6 41.1,92.5 42.8,89.3 44.5,86.3 46.2,83.2 47.9,80.2 49.6,77.3 51.3,74.5 53.0,71.7 54.7,69.0 56.4,66.4 58.1,63.9 59.8,61.5 61.5,59.2 63.2,57.0 64.9,55.0 66.6,53.0 68.3,51.2 70.0,49.6 71.7,48.0 73.4,46.7 75.1,45.4 76.8,44.3 78.5,43.4 80.2,42.6 81.9,42.0 83.6,41.5 85.3,41.2 87.0,41.0 88.7,41.0 90.4,41.2 92.1,41.5 93.8,42.0 95.5,42.6 97.2,43.4 98.9,44.4 100.6,45.5 102.3,46.7 104.0,48.1 105.7,49.7 107.4,51.3 109.1,53.2 110.8,55.1 112.5,57.2 114.2,59.3 115.9,61.6 117.6,64.0 119.3,66.6 121.0,69.2 122.7,71.9 124.4,74.6 126.1,77.5 127.8,80.4 129.5,83.4 131.2,86.4 132.9,89.5 134.6,92.6 136.3,95.8 138.0,99.0 139.7,102.2 141.4,105.4 143.1,108.6 144.8,111.7 146.5,114.9 148.2,118.1 149.9,121.2 151.6,124.3 153.3,127.3 155.0,130.3 156.7,133.2 158.4,136.0 160.1,138.8 161.8,141.4 163.5,144.0 165.2,146.5 166.9,148.9 168.6,151.2 170.3,153.3 172.0,155.4 173.7,157.3 175.4,159.0 177.1,160.7 178.8,162.2 180.5,163.6 182.2,164.8 183.9,165.8 185.6,166.8 187.3,167.5 189.0,168.1 190.7,168.6 192.4,168.9 194.1,169.0 195.8,169.0 197.5,168.8 199.2,168.4 200.9,167.9 202.6,167.2 204.3,166.4 206.0,165.4 207.7,164.3 209.4,163.0 211.1,161.6 212.8,160.1 214.5,158.4 216.2,156.5 217.9,154.6 219.6,152.5 221.3,150.3 223.0,148.0 224.7,145.5 226.4,143.0 228.1,140.4 229.8,137.7 231.5,134.9 233.2,132.0 234.9,129.1 236.6,126.1 238.3,123.1 240.0,120.0 241.7,116.8 243.4,113.7 245.1,110.5 246.8,107.3 248.5,104.1 250.2,100.9 251.9,97.7 253.6,94.6 255.3,91.4 257.0,88.3 258.7,85.2 260.4,82.2 262.1,79.3 263.8,76.4 265.5,73.5 267.2,70.8\" stroke-width=\"2.5\"/><line x1=\"87.80235837034216\" y1=\"105\" x2=\"87.80235837034216\" y2=\"41\" stroke-dasharray=\"6 5\"/><line x1=\"70\" y1=\"41\" x2=\"88\" y2=\"41\" stroke-dasharray=\"6 5\"/><line x1=\"70\" y1=\"169\" x2=\"240\" y2=\"169\" stroke-dasharray=\"6 5\"/><text x=\"76\" y=\"28\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">y</text><text x=\"296\" y=\"100\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">x</text><text x=\"58\" y=\"122\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">O</text><text x=\"50\" y=\"46\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">2</text><text x=\"42\" y=\"174\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">-2</text><text x=\"86\" y=\"118\" font-size=\"13\" font-family=\"serif\" stroke=\"none\" fill=\"black\">π</text><line x1=\"84\" y1=\"121\" x2=\"96\" y2=\"121\"/><text x=\"87\" y=\"134\" font-size=\"13\" font-family=\"serif\" stroke=\"none\" fill=\"black\">6</text></g></svg>",
+   "id": "mock-xhs23-math-wusheng-2027-9",
+   "no": "9",
+   "options": [
+    "A. $\\omega=1$",
+    "B. 函数$f(x)$的图象关于点$\\left(\\dfrac{\\pi}{3},0\\right)$对称",
+    "C. 将$y=f(x)$向左平移$\\dfrac{\\pi}{3}$个单位长度，得到函数$g(x)=2\\cos\\left(x+\\dfrac{\\pi}{6}\\right)$",
+    "D. 若方程$f(2x)=m$在$\\left[0,\\dfrac{\\pi}{2}\\right]$上有2个不相等的实数根，则$m$的取值范围是$[\\sqrt{3},2]$"
+   ],
+   "paperId": "mock-xhs23-math-wusheng-2027",
+   "province": "五省联考",
+   "score": 6,
+   "source": "小红书23批五省联考数学第9题",
+   "stem": "函数$f(x)=2\\sin\\left(\\omega x+\\dfrac{\\pi}{3}\\right)\\ (\\omega\\leqslant1)$的图象如图所示，则下列说法中正确的是（　）。",
+   "subject": "数学",
+   "tags": [
+    "三角函数图象",
+    "平移"
+   ],
+   "type": "多选",
+   "year": 2027
+  },
+  {
+   "analysis": "以底面$BCD$的中心为原点建系，可取$B(-3,-\\sqrt{3},0)$，$C(3,-\\sqrt{3},0)$，$D(0,2\\sqrt{3},0)$，$M(0,-\\sqrt{3},0)$，$A(0,0,2\\sqrt{6})$。$\\overrightarrow{AB}=(-3,-\\sqrt{3},-2\\sqrt{6})$，$\\overrightarrow{DM}=(0,-3\\sqrt{3},0)$，数量积为9，模分别为6与$3\\sqrt{3}$，夹角余弦为$\\dfrac{9}{6\\cdot3\\sqrt{3}}=\\dfrac{\\sqrt{3}}{6}$，A正确。将$\\triangle ABC$与$\\triangle ABD$沿$AB$展开，$\\angle DBC=120^{\\circ}$，由余弦定理$DM^{2}=6^{2}+3^{2}-2\\cdot6\\cdot3\\cos120^{\\circ}=63$，$PM+PD$最小值为$DM=3\\sqrt{7}$，B正确。平面$ABC$截外接球所得截面圆即$\\triangle ABC$的外接圆，半径为$2\\sqrt{3}$，面积为$12\\pi$，C错误。内切球半径为$\\dfrac{\\sqrt{6}}{2}$，体积为$\\sqrt{6}\\pi$；球心与四个顶点构成的四个三棱锥等积，把内切球分成体积相等的4部分，公共部分体积为$\\dfrac{\\sqrt{6}\\pi}{4}$，D正确。故选ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "异面直线所成的角",
+    "立体图形的展开图与折叠还原",
+    "外接球与内切球问题",
+    "球的表面积与体积"
+   ],
+   "id": "mock-xhs23-math-wusheng-2027-10",
+   "no": "10",
+   "options": [
+    "A. 异面直线$AB$与$DM$所成角的余弦值为$\\dfrac{\\sqrt{3}}{6}$",
+    "B. 若$P$为棱$AB$上的动点，则$PM+PD$的最小值为$3\\sqrt{7}$",
+    "C. 正四面体$A-BCD$的外接球被平面$ABC$所截得的截面面积为$48\\pi$",
+    "D. 若正四面体$A-BCD$外接球的球心为$O$，则三棱锥$O-BCD$与正四面体$A-BCD$内切球公共部分的体积为$\\dfrac{\\sqrt{6}\\pi}{4}$"
+   ],
+   "paperId": "mock-xhs23-math-wusheng-2027",
+   "province": "五省联考",
+   "score": 6,
+   "source": "小红书23批五省联考数学第10题",
+   "stem": "已知在棱长为6的正四面体$A-BCD$中，$M$为$BC$的中点，则下列说法正确的有（　）。",
+   "subject": "数学",
+   "tags": [
+    "正四面体",
+    "外接球与内切球"
+   ],
+   "type": "多选",
+   "year": 2027
+  },
+  {
+   "analysis": "$f^{\\prime}(x)=3x^{2}+6x+m$。$m=4$时判别式$36-48<0$，$f^{\\prime}(x)>0$恒成立，A正确。有两个极值当且仅当$f^{\\prime}(x)$有两个不同零点，即$36-12m>0$，$m<3$；$m=3$时无极值，B错误。设切点横坐标为$t$，切线过$(0,1)$得$2t^{3}+3t^{2}+4=0$，即$(t+2)(2t^{2}-t+2)=0$，后一因子无实根，故仅$t=-2$，切线有且仅有一条，C正确。$m=1$时由$2b=a+c$及三交点条件可知$a+c\\ne0$，联立直线与曲线得$(a+c)x^{3}+3(a+c)x^{2}+(c-a)x-(3a+c)=0$，由韦达定理$x_{1}+x_{2}+x_{3}=-3$，D错误。故选AC。",
+   "answer": "AC",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "极值的概念与求法",
+    "切线问题（在点处、过点、公切线）",
+    "一元二次方程根与系数的关系（韦达定理）"
+   ],
+   "id": "mock-xhs23-math-wusheng-2027-11",
+   "no": "11",
+   "options": [
+    "A. 当$m=4$时，函数$f(x)$单调递增",
+    "B. 当$m\\leqslant3$时，函数$f(x)$有两个极值",
+    "C. 过点$(0,1)$且与曲线$y=f(x)$相切的直线有且仅有一条",
+    "D. 当$m=1$时，若$b$是$a$与$c$的等差中项，直线$ax-by-c=0$与曲线$y=f(x)$有三个交点$P(x_{1},y_{1}),Q(x_{2},y_{2}),R(x_{3},y_{3})$，则$x_{1}+x_{2}+x_{3}=-6$"
+   ],
+   "paperId": "mock-xhs23-math-wusheng-2027",
+   "province": "五省联考",
+   "score": 6,
+   "source": "小红书23批五省联考数学第11题",
+   "stem": "已知函数$f(x)=x^{3}+3x^{2}+mx-3$，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "极值与切线"
+   ],
+   "type": "多选",
+   "year": 2027
+  },
+  {
+   "analysis": "$|\\boldsymbol{a}+\\boldsymbol{b}|^{2}=|\\boldsymbol{a}|^{2}+|\\boldsymbol{b}|^{2}+2\\boldsymbol{a}\\cdot\\boldsymbol{b}=9+9+2=20$，故$|\\boldsymbol{a}+\\boldsymbol{b}|=2\\sqrt{5}$。",
+   "answer": "$2\\sqrt{5}$",
+   "checkpointTags": [
+    "数量积的运算律与夹角、模的计算",
+    "向量的数量积的概念与几何意义"
+   ],
+   "id": "mock-xhs23-math-wusheng-2027-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs23-math-wusheng-2027",
+   "province": "五省联考",
+   "score": 5,
+   "source": "小红书23批五省联考数学第12题",
+   "stem": "已知$|\\boldsymbol{a}|=|\\boldsymbol{b}|=3$，且$\\boldsymbol{a}\\cdot\\boldsymbol{b}=1$，则$|\\boldsymbol{a}+\\boldsymbol{b}|=$______。",
+   "subject": "数学",
+   "tags": [
+    "平面向量",
+    "模"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "$f(0)=1$。$x>0$时$x+\\dfrac{1}{x}+m\\geqslant2+m$，须$2+m\\geqslant1$，即$m\\geqslant-1$。$x\\leqslant0$时$g(x)=x^{2}+mx+1$的对称轴为$x=-\\dfrac{m}{2}$；若$m>0$，最小值$g\\left(-\\dfrac{m}{2}\\right)=1-\\dfrac{m^{2}}{4}<1$，不合题意；若$m\\leqslant0$，$g$在$(-\\infty,0]$上递减，最小值$g(0)=1$。综上$m\\in[-1,0]$。",
+   "answer": "$[-1,0]$",
+   "checkpointTags": [
+    "分段函数的单调性与值域",
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "二次函数在闭区间上的最值"
+   ],
+   "id": "mock-xhs23-math-wusheng-2027-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs23-math-wusheng-2027",
+   "province": "五省联考",
+   "score": 5,
+   "source": "小红书23批五省联考数学第13题",
+   "stem": "若函数$f(x)=\\begin{cases}x^{2}+mx+1,&x\\leqslant0,\\\\ x+\\dfrac{1}{x}+m,&x>0\\end{cases}$的最小值为$f(0)$，则实数$m$的取值范围是______。",
+   "subject": "数学",
+   "tags": [
+    "分段函数",
+    "最值"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "$n$为奇数且$n\\geqslant3$时$S_{n}-a_{n}=n-1$，而$S_{n}=S_{n-1}+a_{n}$，故$S_{n-1}=n-1$。取$n=2027$得$S_{2026}=2026$。$n=2028$时$S_{2028}+a_{2028}=2027$，$n=2029$时$S_{2028}=2028$，两式相减得$a_{2028}=-1$、$S_{2027}=2029$，故$a_{2027}=S_{2027}-S_{2026}=3$。",
+   "answer": "$2026$；$3$",
+   "checkpointTags": [
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
+    "数列的概念与通项公式"
+   ],
+   "id": "mock-xhs23-math-wusheng-2027-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs23-math-wusheng-2027",
+   "province": "五省联考",
+   "score": 5,
+   "source": "小红书23批五省联考数学第14题",
+   "stem": "$S_{n}$为数列$\\{a_{n}\\}$的前$n$项和，满足$S_{n}+(-1)^{n}a_{n}=n-1$，则$S_{2026}=$______；$a_{2027}=$______。",
+   "subject": "数学",
+   "tags": [
+    "数列",
+    "前n项和"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "（1）由$a_{n+1}=2a_{n}+2^{n+1}$两边同除以$2^{n+1}$得$\\dfrac{a_{n+1}}{2^{n+1}}=\\dfrac{a_{n}}{2^{n}}+1$。$\\dfrac{a_{1}}{2}=\\dfrac{1}{2}$，故$\\left\\{\\dfrac{a_{n}}{2^{n}}\\right\\}$是首项为$\\dfrac{1}{2}$、公差为1的等差数列，$\\dfrac{a_{n}}{2^{n}}=n-\\dfrac{1}{2}$，$a_{n}=(2n-1)2^{n-1}$。（2）$S_{n}=1\\cdot2^{0}+3\\cdot2^{1}+5\\cdot2^{2}+\\cdots+(2n-1)2^{n-1}$。错位相减：$2S_{n}-S_{n}=-1-2(2+2^{2}+\\cdots+2^{n-1})+(2n-1)2^{n}=(2n-3)2^{n}+3$，即$S_{n}=(2n-3)2^{n}+3$。",
+   "answer": "（1）$a_{n}=(2n-1)2^{n-1}$；（2）$S_{n}=(2n-3)2^{n}+3$。",
+   "checkpointTags": [
+    "等差数列的判定与证明",
+    "由递推关系求通项（构造等差、等比）",
+    "错位相减法"
+   ],
+   "id": "mock-xhs23-math-wusheng-2027-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs23-math-wusheng-2027",
+   "province": "五省联考",
+   "score": 13,
+   "source": "小红书23批五省联考数学第15题",
+   "stem": "已知数列$\\{a_{n}\\}$满足$a_{1}=1$，$a_{n+1}=2a_{n}+2^{n+1}$。（1）证明：数列$\\left\\{\\dfrac{a_{n}}{2^{n}}\\right\\}$为等差数列，并求通项$a_{n}$；（2）求数列$\\{a_{n}\\}$的前$n$项和$S_{n}$。",
+   "subject": "数学",
+   "tags": [
+    "数列",
+    "错位相减"
+   ],
+   "type": "解答",
+   "year": 2027
+  },
+  {
+   "analysis": "（1）取$PC$的中点$N$，连接$MN,DN$。在$\\triangle PBC$中$MN\\parallel BC$且$MN=\\dfrac{1}{2}BC=2$；$D,E$为中点得$DE\\parallel BC$且$DE=2$。故$DE\\parallel MN$且$DE=MN$，四边形$DEMN$为平行四边形，$EM\\parallel DN$。又$DN\\subset$平面$PDC$，$EM$不在平面$PDC$内，故$EM\\parallel$平面$PDC$。（2）建立坐标系：$C(0,0,0)$，$B(4,0,0)$，$D(0,2,0)$，$E(2,2,0)$。翻折中$PD\\perp DE$恒成立，设$P=(0,2+2\\cos\\theta,2\\sin\\theta)$，则$PB^{2}=24+8\\cos\\theta$。由$PB=2\\sqrt{6}$得$\\cos\\theta=0$，$P=(0,2,2)$。设平面$PBC$的法向量$\\boldsymbol{n}_{1}=(x_{1},y_{1},z_{1})$，由$\\boldsymbol{n}_{1}\\cdot\\overrightarrow{CB}=0$、$\\boldsymbol{n}_{1}\\cdot\\overrightarrow{CP}=0$取$\\boldsymbol{n}_{1}=(0,1,-1)$；设平面$PEC$的法向量$\\boldsymbol{n}_{2}=(x_{2},y_{2},z_{2})$，由$\\boldsymbol{n}_{2}\\cdot\\overrightarrow{CP}=0$、$\\boldsymbol{n}_{2}\\cdot\\overrightarrow{CE}=0$取$\\boldsymbol{n}_{2}=(1,-1,1)$。两平面夹角的余弦值为$\\dfrac{|\\boldsymbol{n}_{1}\\cdot\\boldsymbol{n}_{2}|}{|\\boldsymbol{n}_{1}||\\boldsymbol{n}_{2}|}=\\dfrac{2}{\\sqrt{6}}=\\dfrac{\\sqrt{6}}{3}$，存在且等于该值。",
+   "answer": "（1）见解析；（2）等于$\\dfrac{\\sqrt{6}}{3}$，证明见解析。",
+   "checkpointTags": [
+    "直线与平面平行的判定定理",
+    "折叠问题",
+    "法向量的求法",
+    "二面角的向量求法"
+   ],
+   "figure": "<svg viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><line x1=\"45\" y1=\"140\" x2=\"285\" y2=\"120\" stroke-dasharray=\"6 5\"/><line x1=\"45\" y1=\"140\" x2=\"120\" y2=\"178\"/><line x1=\"120\" y1=\"178\" x2=\"238\" y2=\"198\"/><line x1=\"238\" y1=\"198\" x2=\"285\" y2=\"120\"/><line x1=\"120\" y1=\"178\" x2=\"285\" y2=\"120\" stroke-dasharray=\"6 5\"/><line x1=\"165\" y1=\"135\" x2=\"285\" y2=\"120\" stroke-dasharray=\"6 5\"/><line x1=\"120\" y1=\"178\" x2=\"165\" y2=\"135\" stroke-dasharray=\"6 5\"/><line x1=\"175\" y1=\"35\" x2=\"120\" y2=\"178\"/><line x1=\"175\" y1=\"35\" x2=\"238\" y2=\"198\"/><line x1=\"175\" y1=\"35\" x2=\"285\" y2=\"120\"/><line x1=\"175\" y1=\"35\" x2=\"165\" y2=\"135\" stroke-dasharray=\"6 5\"/><text x=\"168\" y=\"28\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">P</text><text x=\"32\" y=\"144\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">A</text><text x=\"112\" y=\"196\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">E</text><text x=\"238\" y=\"214\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">B</text><text x=\"290\" y=\"124\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">C</text><text x=\"150\" y=\"132\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">D</text><text x=\"210\" y=\"112\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">M</text></g></svg>",
+   "figureSvg": "<svg viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"320\" height=\"220\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><line x1=\"45\" y1=\"140\" x2=\"285\" y2=\"120\" stroke-dasharray=\"6 5\"/><line x1=\"45\" y1=\"140\" x2=\"120\" y2=\"178\"/><line x1=\"120\" y1=\"178\" x2=\"238\" y2=\"198\"/><line x1=\"238\" y1=\"198\" x2=\"285\" y2=\"120\"/><line x1=\"120\" y1=\"178\" x2=\"285\" y2=\"120\" stroke-dasharray=\"6 5\"/><line x1=\"165\" y1=\"135\" x2=\"285\" y2=\"120\" stroke-dasharray=\"6 5\"/><line x1=\"120\" y1=\"178\" x2=\"165\" y2=\"135\" stroke-dasharray=\"6 5\"/><line x1=\"175\" y1=\"35\" x2=\"120\" y2=\"178\"/><line x1=\"175\" y1=\"35\" x2=\"238\" y2=\"198\"/><line x1=\"175\" y1=\"35\" x2=\"285\" y2=\"120\"/><line x1=\"175\" y1=\"35\" x2=\"165\" y2=\"135\" stroke-dasharray=\"6 5\"/><text x=\"168\" y=\"28\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">P</text><text x=\"32\" y=\"144\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">A</text><text x=\"112\" y=\"196\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">E</text><text x=\"238\" y=\"214\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">B</text><text x=\"290\" y=\"124\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">C</text><text x=\"150\" y=\"132\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">D</text><text x=\"210\" y=\"112\" font-size=\"16\" font-family=\"serif\" stroke=\"none\" fill=\"black\">M</text></g></svg>",
+   "id": "mock-xhs23-math-wusheng-2027-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs23-math-wusheng-2027",
+   "province": "五省联考",
+   "score": 15,
+   "source": "小红书23批五省联考数学第16题",
+   "stem": "如图，在$\\mathrm{Rt}\\triangle ABC$中，$\\angle C=90^{\\circ}$，$AC=BC=4$，$D,E$分别为$AC,AB$中点，将$\\triangle ADE$沿$DE$翻折成$\\triangle PDE$，得到四棱锥$P-BCDE$，$M$为$PB$中点。（1）证明：$EM\\parallel$平面$PDC$；（2）若$PB=2\\sqrt{6}$，试问平面$PBC$与平面$PEC$夹角的余弦值是否等于$\\dfrac{\\sqrt{6}}{3}$？若存在，请给出证明，若不存在，请说明理由。",
+   "subject": "数学",
+   "tags": [
+    "立体几何",
+    "翻折",
+    "面面角"
+   ],
+   "type": "解答",
+   "year": 2027
+  },
+  {
+   "analysis": "由余弦定理$\\cos A=\\dfrac{b^{2}+c^{2}-a^{2}}{2bc}$，代入$a+c=2b\\cos A$并整理得$b^{2}=a^{2}+ac$。（1）$a=5,c=4$时$b^{2}=25+20=45$，$b=3\\sqrt{5}$。（2）令$t=\\dfrac{a}{c}>0$，则$\\dfrac{b}{c}=\\sqrt{t^{2}+t}$，随$t$递增。$\\triangle ABC$为锐角三角形：$B$为锐角得$b^{2}<a^{2}+c^{2}$，即$a<c$，$t<1$；$C$为锐角得$c^{2}<a^{2}+b^{2}=2a^{2}+ac$，即$2t^{2}+t-1>0$，$t>\\dfrac{1}{2}$；$A$为锐角自动成立。故$t\\in\\left(\\dfrac{1}{2},1\\right)$，$\\dfrac{b}{c}\\in\\left(\\dfrac{\\sqrt{3}}{2},\\sqrt{2}\\right)$。",
+   "answer": "（1）$3\\sqrt{5}$；（2）$\\left(\\dfrac{\\sqrt{3}}{2},\\sqrt{2}\\right)$。",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "边角互化与齐次式处理",
+    "解三角形中的范围与最值问题"
+   ],
+   "id": "mock-xhs23-math-wusheng-2027-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs23-math-wusheng-2027",
+   "province": "五省联考",
+   "score": 15,
+   "source": "小红书23批五省联考数学第17题",
+   "stem": "锐角$\\triangle ABC$的内角$A,B,C$的对边分别为$a,b,c$，且$a+c=2b\\cos A$。（1）若$a=5$，$c=4$，求$b$；（2）求$\\dfrac{b}{c}$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "解三角形",
+    "范围"
+   ],
+   "type": "解答",
+   "year": 2027
+  },
+  {
+   "analysis": "（1）$|F_{1}F_{2}|=2c=2|OM|=2\\sqrt{2}$，$c=\\sqrt{2}$，$a^{2}=c^{2}+1=3$，离心率$e=\\dfrac{c}{a}=\\dfrac{\\sqrt{6}}{3}$。（2）$M$在椭圆外，从$M$向椭圆所作两条切线夹住所有指向椭圆的射线，$\\angle AMB$最大时$MA,MB$为两条切线。设切线$y=k\\left(x-\\dfrac{3\\sqrt{2}}{2}\\right)$，代入椭圆方程并令判别式为零得$k^{2}=\\dfrac{1}{m^{2}-a^{2}}=\\dfrac{4}{9}$，$k=\\pm\\dfrac{2}{3}$。两切线关于$x$轴对称，$\\angle AMB$最大值为$2\\arctan\\dfrac{2}{3}=\\arctan\\dfrac{12}{5}$。（3）$P,Q$均在$x$轴上方且直线过$M(m,0)$，须$M$在椭圆外，即$m>a$对一切$m\\in[2,3)$成立，故$a<2$；此时$l$斜率$k$存在且不为0，设$l:y=k(x-m)$。联立椭圆方程，用韦达定理可得$\\overrightarrow{OP}\\cdot\\overrightarrow{OQ}=\\dfrac{k^{2}\\left[m^{2}(a^{2}+1)-a^{2}\\right]-a^{2}}{1+a^{2}k^{2}}$。令其等于$\\dfrac{17}{12}$，解得$k^{2}=\\dfrac{17+12a^{2}}{12m^{2}(a^{2}+1)-29a^{2}}$，分母为正。直线与椭圆交于两点当且仅当$k^{2}\\leqslant\\dfrac{1}{m^{2}-a^{2}}$，代入整理得$12a^{4}-12a^{2}\\geqslant5m^{2}$。该式须对一切$m\\in[2,3)$成立，故$12a^{2}(a^{2}-1)\\geqslant45$，即$a^{2}\\geqslant\\dfrac{5}{2}$。结合$a<2$得$a\\in\\left[\\dfrac{\\sqrt{10}}{2},2\\right)$；此时取$k<0$可使$P,Q$均在$x$轴上方，且交点为两个不同点，满足要求。",
+   "answer": "（1）$\\dfrac{\\sqrt{6}}{3}$；（2）$\\arctan\\dfrac{12}{5}$；（3）$\\left[\\dfrac{\\sqrt{10}}{2},2\\right)$。",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "离心率的求值与范围问题",
+    "直线与圆锥曲线联立与韦达定理",
+    "范围与最值问题"
+   ],
+   "id": "mock-xhs23-math-wusheng-2027-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs23-math-wusheng-2027",
+   "province": "五省联考",
+   "score": 17,
+   "source": "小红书23批五省联考数学第18题",
+   "stem": "已知椭圆$\\Gamma:\\dfrac{x^{2}}{a^{2}}+y^{2}=1\\ (a>1)$，$M(m,0)$为$x$轴上的一点，椭圆$\\Gamma$的左、右焦点分别为$F_{1},F_{2}$，$O$为坐标原点。（1）若$m=\\sqrt{2}$，且$|F_{1}F_{2}|=2|OM|$，求椭圆$\\Gamma$的离心率；（2）若$a=\\dfrac{3}{2}$且$m=\\dfrac{3\\sqrt{2}}{2}$，$A,B$是$\\Gamma$上两个不同的点（$A,B,M$不共线），求$\\angle AMB$的最大值；（3）设经过点$M$的直线$l$交椭圆$\\Gamma$于$P,Q$两点（点$P,Q$均在$x$轴上方），若对于任意的$m\\in[2,3)$，都存在直线$l$，使得$\\overrightarrow{OP}\\cdot\\overrightarrow{OQ}=\\dfrac{17}{12}$，求实数$a$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "范围与最值"
+   ],
+   "type": "解答",
+   "year": 2027
+  },
+  {
+   "analysis": "先说明判据：$f$具有性质$p$当且仅当$f$不是单射。若$f(x_{1})=f(x_{2})$且$x_{1}\\ne x_{2}$，取$E=D-\\{x_{1}\\}$即为代表集；若$f$是单射且$f(E)=f(D)$，则$E=D$，不是真子集。（1）$f(x)=x^{3}+x$在$\\mathbf{R}$上严格递增，是单射，不具有性质$p$；$g(x)=\\sin x$在$[0,\\pi]$上不是单射，具有性质$p$，$\\left[0,\\dfrac{\\pi}{2}\\right]$上值域已为$[0,1]$，是一个代表集。（2）由判据，须存在$x_{1}\\ne x_{2}$使$f(x_{1})=f(x_{2})$。记$h(x)=x^{2}+mx\\ (x\\in[-2,-1])$，第二段值域为$(0,1]$。$m<2$时$h$在$[-2,-1]$递减，值域为$[1-m,4-2m]$，与$(0,1]$相交当且仅当$0\\leqslant m<2$；$m=2$时$h$值域为$[-1,0]$，$f$为单射；$2<m<4$时$h$对称轴在区间内部，$h$内部取得相同值；$m\\geqslant4$时$h$递增且值域含于$(-\\infty,-3]$，$f$为单射。故$m$的取值范围是$[0,2)\\cup(2,4)$。（3）由$F$严格递增且$F(0)=0$，$F(t+x-1)F(t-x+1)\\leqslant0$当且仅当$|t|\\leqslant|x-1|$，即$B_{x}=[-|x-1|,|x-1|]$，故$B_{x}\\subseteq B_{y}$当且仅当$|x-1|\\leqslant|y-1|$。题设即对任意$x,y\\in[0,2]$，$f(x)\\leqslant f(y)$当且仅当$|x-1|\\leqslant|y-1|$。取$x=0,y=2$得$f(0)=f(2)$，$f$不是单射，由判据具有性质$p$，如$E=(0,2]$为代表集。再取$y=1$得$f(x)\\leqslant f(1)$当且仅当$x=1$，故$f(1)$是唯一严格最小值，只能在$x=1$处取得。任一代表集$E$须取到值$f(1)$，故$1\\in E$。证毕。",
+   "answer": "（1）$f(x)=x^{3}+x$不具有性质$p$；$g(x)=\\sin x$具有性质$p$，一个代表集为$\\left[0,\\dfrac{\\pi}{2}\\right]$；（2）$[0,2)\\cup(2,4)$；（3）见解析。",
+   "checkpointTags": [
+    "集合的新定义问题",
+    "函数的定义与三要素",
+    "分段函数的求值与图像",
+    "函数的对称性（轴对称与中心对称）"
+   ],
+   "id": "mock-xhs23-math-wusheng-2027-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs23-math-wusheng-2027",
+   "province": "五省联考",
+   "score": 17,
+   "source": "小红书23批五省联考数学第19题",
+   "stem": "设函数$f(x)$的定义域为$D$，$A_{f}=\\{y\\mid y=f(x),x\\in D\\}$为$f(x)$的值域，若存在$D$的真子集$E$，使得$\\{y\\mid y=f(x),x\\in E\\}=A_{f}$，则称$f(x)$具有性质$p$，且$E$为$f(x)$的一个“代表集”。（1）判断函数$f(x)=x^{3}+x,x\\in\\mathbf{R}$和$g(x)=\\sin x,x\\in[0,\\pi]$是否具有性质$p$（无需说明理由）。若具有性质$p$，直接写出它的一个“代表集”；（2）设$m\\in\\mathbf{R}$，函数$f(x)$的定义域$D=[-2,0]$，且$f(x)=\\begin{cases}x^{2}+mx,&-2\\leqslant x\\leqslant-1,\\\\ x+1,&-1<x\\leqslant0,\\end{cases}$若$f(x)$具有性质$p$，求实数$m$的取值范围；（3）设函数$f(x)$的定义域$D=[0,2]$，$F(x)$是定义在$\\mathbf{R}$上的严格增函数且$F(0)=0$，集合$B_{x}=\\{t\\mid F(t+x-1)F(t-x+1)\\leqslant0\\}$。若$f(x)$满足$\\{(x,y)\\mid f(x)\\leqslant f(y)\\}=\\{(x,y)\\mid B_{x}\\subseteq B_{y}\\}$，证明：函数$f(x)$具有性质$p$，且对$f(x)$的任意“代表集”$E$，都有$1\\in E$。",
+   "subject": "数学",
+   "tags": [
+    "函数新定义",
+    "单射与值域"
+   ],
+   "type": "解答",
+   "year": 2027
+  }
+ ]
+}
