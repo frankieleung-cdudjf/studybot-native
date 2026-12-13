@@ -1,0 +1,165 @@
+{
+ "answerNote": "无答案页，卷面手写批注仅作参考，15题全部独立求解。题面页眉称单项选择题共10题、每题4分、共40分，但第8题有三个错误选项、第9、10题各有两个正确选项，且按单选计分全卷仅94分，与满分100分矛盾；按第1-7题单选每题4分、第8-10题多选每题6分计，恰为100分，故第8-10题按多选题入库并在题面结构上如此处理，此为题面印刷矛盾的明示说明。独立求解答案：1B 2D 3A 4A 5C 6A 7A 8ABD 9CD 10BD；11题A、B、1、先做加速度逐渐减小的加速运动后做匀速直线运动；12题串联12kΩ、30、a=4U-30、增大劲度系数等；13题按等温变化模型求解；14、15题见各题解析。无整题跳过。第13题题面“把胶头内空气全部挤出”的表述与等温膨胀模型存在张力，入库解析按该题预设的玻意耳定律模型（胶头气体初态体积V、大瓶气体初态体积V0）求解并在此明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin13-phys-gaosan",
+  "province": "全国（高三模拟）",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "近地卫星环绕速度即第一宇宙速度，约为$7.9\\mathrm{km/s}$，且为地球卫星环绕速度的最大值。低轨卫星轨道半径略大于地球半径，由$v=\\sqrt{\\frac{GM}{r}}$知其速度略小于$7.9\\mathrm{km/s}$，约为$7.3\\mathrm{km/s}$，选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "第一宇宙速度的推导与双重意义",
+    "人造卫星的轨道与运行参量",
+    "万有引力定律的内容与公式"
+   ],
+   "id": "mock-douyin13-phys-gaosan-1",
+   "no": "1",
+   "options": [
+    "A. $3.1\\mathrm{km/s}$",
+    "B. $7.3\\mathrm{km/s}$",
+    "C. $7.9\\mathrm{km/s}$",
+    "D. $8.2\\mathrm{km/s}$"
+   ],
+   "paperId": "mock-douyin13-phys-gaosan",
+   "province": "全国（高三模拟）",
+   "score": 4,
+   "source": "抖音第十三批物理卷（高三物理试卷，名校教研联盟A卷，无答案页，卷面手写批注仅参考、逐题独立求解）",
+   "stem": "“千帆星座”计划到2030年底形成1.5万颗低轨卫星部署，这些卫星的环绕速度约为（　）",
+   "subject": "物理",
+   "tags": [
+    "万有引力",
+    "第一宇宙速度",
+    "低轨卫星"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "轨道半径$r$不变，由$\\frac{GMm}{r^{2}}=m\\frac{v^{2}}{r}=m\\left(\\frac{2\\pi}{T}\\right)^{2}r=ma$得$v$、$T$、$a$均与空间站质量$m$无关，A、B、C错；地球引力$F=\\frac{GMm}{r^{2}}$随$m$增大而变大，D对，选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "人造卫星的轨道与运行参量",
+    "万有引力定律的内容与公式",
+    "v、ω、T 的关系与向心加速度 a=v²/r=ω²r"
+   ],
+   "id": "mock-douyin13-phys-gaosan-2",
+   "no": "2",
+   "options": [
+    "A. 周期变大",
+    "B. 速度变小",
+    "C. 向心加速度变大",
+    "D. 受地球引力变大"
+   ],
+   "paperId": "mock-douyin13-phys-gaosan",
+   "province": "全国（高三模拟）",
+   "score": 4,
+   "source": "抖音第十三批物理卷（高三物理试卷，名校教研联盟A卷，无答案页，卷面手写批注仅参考、逐题独立求解）",
+   "stem": "中国空间站将启动扩建工程，逐步升级为六舱“干”字构型，从当前的90吨级跃升至最大180吨，仍在原轨道运行。扩建后相比扩建前，空间站（　）",
+   "subject": "物理",
+   "tags": [
+    "万有引力",
+    "空间站",
+    "圆周运动"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "图1中②先冲过终点；图2中乙在$t_{1}$后斜率更大、先到达百米位移，故②对应乙，A对。$x$-$t$图像斜率表示速度，$t_{1}$时刻乙的斜率大于甲，B错；$0$-$t_{1}$时间内两者位移相等，平均速度也相等，C、D错。选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "x–t 图像的物理意义与斜率",
+    "平均速度",
+    "瞬时速度"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" width=\"360\" height=\"210\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"180\" x2=\"330\" y2=\"180\"/><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"20\"/><path d=\"M60 180 Q170 150 240 95 Q290 55 305 30\"/><path d=\"M60 180 Q180 175 240 95 Q285 45 320 30\"/><line x1=\"60\" y1=\"95\" x2=\"240\" y2=\"95\" stroke-dasharray=\"5 4\"/><line x1=\"240\" y1=\"95\" x2=\"240\" y2=\"180\" stroke-dasharray=\"5 4\"/><line x1=\"60\" y1=\"30\" x2=\"320\" y2=\"30\" stroke-dasharray=\"5 4\"/><text x=\"150\" y=\"130\" font-size=\"14\" stroke=\"none\" fill=\"black\">甲</text><text x=\"190\" y=\"160\" font-size=\"14\" stroke=\"none\" fill=\"black\">乙</text><text x=\"232\" y=\"198\" font-size=\"14\" stroke=\"none\" fill=\"black\">t₁</text><text x=\"335\" y=\"185\" font-size=\"14\" stroke=\"none\" fill=\"black\">t</text><text x=\"45\" y=\"25\" font-size=\"14\" stroke=\"none\" fill=\"black\">x</text><text x=\"40\" y=\"195\" font-size=\"14\" stroke=\"none\" fill=\"black\">O</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" width=\"360\" height=\"210\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"180\" x2=\"330\" y2=\"180\"/><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"20\"/><path d=\"M60 180 Q170 150 240 95 Q290 55 305 30\"/><path d=\"M60 180 Q180 175 240 95 Q285 45 320 30\"/><line x1=\"60\" y1=\"95\" x2=\"240\" y2=\"95\" stroke-dasharray=\"5 4\"/><line x1=\"240\" y1=\"95\" x2=\"240\" y2=\"180\" stroke-dasharray=\"5 4\"/><line x1=\"60\" y1=\"30\" x2=\"320\" y2=\"30\" stroke-dasharray=\"5 4\"/><text x=\"150\" y=\"130\" font-size=\"14\" stroke=\"none\" fill=\"black\">甲</text><text x=\"190\" y=\"160\" font-size=\"14\" stroke=\"none\" fill=\"black\">乙</text><text x=\"232\" y=\"198\" font-size=\"14\" stroke=\"none\" fill=\"black\">t₁</text><text x=\"335\" y=\"185\" font-size=\"14\" stroke=\"none\" fill=\"black\">t</text><text x=\"45\" y=\"25\" font-size=\"14\" stroke=\"none\" fill=\"black\">x</text><text x=\"40\" y=\"195\" font-size=\"14\" stroke=\"none\" fill=\"black\">O</text></g></svg>",
+   "id": "mock-douyin13-phys-gaosan-3",
+   "no": "3",
+   "options": [
+    "A. 机器人②的$x$-$t$图像是乙",
+    "B. $t_{1}$时刻，甲的速度比乙的大",
+    "C. $0$-$t_{1}$时间内，甲的位移比乙的大",
+    "D. $0$-$t_{1}$时间内，甲的平均速度比乙的大"
+   ],
+   "paperId": "mock-douyin13-phys-gaosan",
+   "province": "全国（高三模拟）",
+   "score": 4,
+   "source": "抖音第十三批物理卷（高三物理试卷，名校教研联盟A卷，无答案页，卷面手写批注仅参考、逐题独立求解）",
+   "stem": "人形机器人百米赛跑冲过终点的情景如图1所示。已知机器人①、②百米全程的位移-时间图像如图2所示。则（　）（图示转述：图1中②已冲过终点线、①尚在终点线后；图2中甲、乙两曲线在$t_{1}$时刻相交，$t_{1}$前甲的位移较大，$t_{1}$后乙的曲线更陡并先到达百米位移）",
+   "subject": "物理",
+   "tags": [
+    "x-t图像",
+    "平均速度",
+    "斜率"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "平衡要求$P$点合场强为零。设$PQ_{2}=h$，则$PQ_{1}=\\frac{2h}{\\sqrt{3}}$、$PQ_{3}=2h$。沿电荷所在直线方向列场强叠加方程得$Q_{3}=\\sqrt{3}Q_{1}$；沿竖直方向列方程得$Q_{2}=-\\frac{\\sqrt{3}}{2}Q_{1}$。只有C满足两式，选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "场强叠加原理",
+    "库仑定律的内容与表达式",
+    "多个点电荷对某电荷库仑力的叠加",
+    "库仑力作用下的变加速运动定性判断"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" width=\"360\" height=\"210\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"50\" y1=\"160\" x2=\"330\" y2=\"160\"/><line x1=\"110\" y1=\"160\" x2=\"150\" y2=\"45\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"45\" x2=\"150\" y2=\"160\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"45\" x2=\"300\" y2=\"160\" stroke-dasharray=\"5 4\"/><text x=\"145\" y=\"38\" font-size=\"14\" stroke=\"none\" fill=\"black\">P</text><text x=\"95\" y=\"180\" font-size=\"14\" stroke=\"none\" fill=\"black\">Q₁</text><text x=\"140\" y=\"180\" font-size=\"14\" stroke=\"none\" fill=\"black\">Q₂</text><text x=\"292\" y=\"180\" font-size=\"14\" stroke=\"none\" fill=\"black\">Q₃</text><text x=\"118\" y=\"150\" font-size=\"14\" stroke=\"none\" fill=\"black\">60°</text><text x=\"255\" y=\"150\" font-size=\"14\" stroke=\"none\" fill=\"black\">30°</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" width=\"360\" height=\"210\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"50\" y1=\"160\" x2=\"330\" y2=\"160\"/><line x1=\"110\" y1=\"160\" x2=\"150\" y2=\"45\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"45\" x2=\"150\" y2=\"160\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"45\" x2=\"300\" y2=\"160\" stroke-dasharray=\"5 4\"/><text x=\"145\" y=\"38\" font-size=\"14\" stroke=\"none\" fill=\"black\">P</text><text x=\"95\" y=\"180\" font-size=\"14\" stroke=\"none\" fill=\"black\">Q₁</text><text x=\"140\" y=\"180\" font-size=\"14\" stroke=\"none\" fill=\"black\">Q₂</text><text x=\"292\" y=\"180\" font-size=\"14\" stroke=\"none\" fill=\"black\">Q₃</text><text x=\"118\" y=\"150\" font-size=\"14\" stroke=\"none\" fill=\"black\">60°</text><text x=\"255\" y=\"150\" font-size=\"14\" stroke=\"none\" fill=\"black\">30°</text></g></svg>",
+   "id": "mock-douyin13-phys-gaosan-5",
+   "no": "5",
+   "options": [
+    "A. $Q_{1}=2q$，$Q_{2}=\\sqrt{3}q$，$Q_{3}=2\\sqrt{3}q$",
+    "B. $Q_{1}=-2q$，$Q_{2}=-\\sqrt{2}q$，$Q_{3}=-2\\sqrt{3}q$",
+    "C. $Q_{1}=-2q$，$Q_{2}=\\sqrt{3}q$，$Q_{3}=-2\\sqrt{3}q$",
+    "D. $Q_{1}=2q$，$Q_{2}=-\\sqrt{2}q$，$Q_{3}=2\\sqrt{3}q$"
+   ],
+   "paperId": "mock-douyin13-phys-gaosan",
+   "province": "全国（高三模拟）",
+   "score": 4,
+   "source": "抖音第十三批物理卷（高三物理试卷，名校教研联盟A卷，无答案页，卷面手写批注仅参考、逐题独立求解）",
+   "stem": "如图，真空中有三个点电荷固定在同一直线上，电荷量分别为$Q_{1}$、$Q_{2}$和$Q_{3}$，$P$点和三个点电荷的连线与点电荷所在直线的夹角分别为$60^{\\circ}$、$90^{\\circ}$、和$30^{\\circ}$。若位于$P$点的某负点电荷在这三个电荷的静电力作用下平衡，$q>0$，则三个点电荷的电荷量可能为（　）（图示转述：$Q_{1}$、$Q_{2}$、$Q_{3}$自左向右排列，$P$在$Q_{2}$正上方，$PQ_{1}$与直线夹角$60^{\\circ}$，$PQ_{3}$与直线夹角$30^{\\circ}$）",
+   "subject": "物理",
+   "tags": [
+    "库仑定律",
+    "场强叠加",
+    "平衡"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）按等温变化处理胶头内气体：初态压强$p_{0}$、体积$V$；吸进$0.7L$液体后，胶头与吸管内气体体积为$V+(L-0.7L)S=V+0.3SL$。由玻意耳定律$p_{0}V=p_{1}(V+0.3SL)$，得$p_{1}=\\frac{V}{V+0.3SL}p_{0}$。（2）大瓶$A$内气体等温膨胀，初态压强$p_{0}$、体积$V_{0}$；吸管内吸进$0.8L$液体后，大瓶内气体体积变为$V_{0}+0.8SL$。由玻意耳定律$p_{0}V_{0}=p_{2}(V_{0}+0.8SL)$，得$p_{2}=\\frac{V_{0}}{V_{0}+0.8SL}p_{0}$。",
+   "answer": "（1）$p_{1}=\\frac{V}{V+0.3SL}p_{0}$；（2）$p_{2}=\\frac{V_{0}}{V_{0}+0.8SL}p_{0}$",
+   "checkpointTags": [
+    "玻意耳定律",
+    "等温变化的 p-V 图像",
+    "理想气体与状态方程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" width=\"360\" height=\"210\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"80\" height=\"110\"/><rect x=\"148\" y=\"45\" width=\"24\" height=\"38\"/><ellipse cx=\"160\" cy=\"32\" rx=\"22\" ry=\"16\"/><line x1=\"160\" y1=\"48\" x2=\"160\" y2=\"165\"/><path d=\"M120 130 L200 130\"/><text x=\"205\" y=\"150\" font-size=\"14\" stroke=\"none\" fill=\"black\">大瓶A</text><text x=\"190\" y=\"35\" font-size=\"14\" stroke=\"none\" fill=\"black\">胶头</text><text x=\"172\" y=\"110\" font-size=\"14\" stroke=\"none\" fill=\"black\">吸管B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 210\" width=\"360\" height=\"210\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><rect x=\"120\" y=\"80\" width=\"80\" height=\"110\"/><rect x=\"148\" y=\"45\" width=\"24\" height=\"38\"/><ellipse cx=\"160\" cy=\"32\" rx=\"22\" ry=\"16\"/><line x1=\"160\" y1=\"48\" x2=\"160\" y2=\"165\"/><path d=\"M120 130 L200 130\"/><text x=\"205\" y=\"150\" font-size=\"14\" stroke=\"none\" fill=\"black\">大瓶A</text><text x=\"190\" y=\"35\" font-size=\"14\" stroke=\"none\" fill=\"black\">胶头</text><text x=\"172\" y=\"110\" font-size=\"14\" stroke=\"none\" fill=\"black\">吸管B</text></g></svg>",
+   "id": "mock-douyin13-phys-gaosan-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin13-phys-gaosan",
+   "province": "全国（高三模拟）",
+   "score": 7,
+   "source": "抖音第十三批物理卷（高三物理试卷，名校教研联盟A卷，无答案页，卷面手写批注仅参考、逐题独立求解）",
+   "stem": "（7分）如图所示为某品牌精华液瓶子，瓶盖和胶头吸管是一体化设计。已知装液体的大瓶$A$内还有大概一半液体，插入吸管后，液体上方除胶头吸管外的空气体积为$V_{0}$，吸管$B$玻璃部分管内横截面积为$S$，长为$L$，上面胶头中空部分容积为$V$，挤压胶头把胶头内空气全部挤出，玻璃吸管中的液体也会全部挤出。保持胶头捏紧状态把吸管插入液体中，放松胶头让其恢复体积为$V$，发现玻璃吸管中被吸进了长为$0.7L$的液体，已知大气压为$p_{0}$，瓶中气体可看成理想气体，不考虑气体温度变化。（图示转述：大瓶$A$上方为带胶头的吸管$B$）（1）求此时胶头内空气压强$p_{1}$；（2）若排空吸管内液体后放松胶头，将吸管插入液体密封瓶盖不漏气（若此时大瓶$A$液体上方和吸管中气体压强都为$p_{0}$，液体还未进入吸管），迅速完全把胶头挤瘪，放手后，吸管内吸进长度为$0.8L$的液体，忽略大瓶上方细管口的容积，求此时大瓶$A$内气体压强$p_{2}$。",
+   "subject": "物理",
+   "tags": [
+    "理想气体",
+    "玻意耳定律",
+    "等温变化"
+   ],
+   "type": "calculation",
+   "year": 2026
+  }
+ ]
+}

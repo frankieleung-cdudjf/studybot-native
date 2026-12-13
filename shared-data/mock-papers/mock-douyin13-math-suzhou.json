@@ -1,0 +1,540 @@
+{
+ "answerNote": "抖音第十三批苏州高一数学必修二期末手写解析卷，图片f26-f30共5图逐图转录：单选8题（每题5分）、多选3题（每题6分）、填空3题（每题5分）、解答5题（13/15/15/17/17分），合计150分，题号1-19完整无缺页。逐题独立复算与手写答案全部一致：单选1-8为B A C B C D C A；多选9-11为BD、ACD、ABC；填空12-14为2i、√10/2、2；15题A=π/4、周长2+√2；16题数量积1、模√7、k∈(-1/2,1/2)∪(1/2,+∞)；17题两问证明成立；18题b=√21/7、B=π/4、直角三角形；19题体积2√2/3、球表面积[52π/9,28π/3]。无不一致、无印刷错误跳过题，19题全部入库。第7、11、17、19题为图依赖题，已配figureSvg并在题干转述图示。卷面标题仅为《高一数学试卷》，未标年份与学校；省份按任务标注记江苏（苏州），年份按收录年记2026（推定，不作卷面事实），时长按数学期末卷惯例记120分钟。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin13-math-suzhou",
+  "province": "江苏（苏州）",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$z\\cdot\\mathrm{i}=(1+\\mathrm{i})\\mathrm{i}=\\mathrm{i}+\\mathrm{i}^2=-1+\\mathrm{i}$，选B。手写答案B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "数系的扩充与虚数单位 i",
+    "复数的乘、除法运算",
+    "i 的幂的周期性"
+   ],
+   "id": "mock-douyin13-math-suzhou-1",
+   "no": "1",
+   "options": [
+    "A. $-1-\\mathrm{i}$",
+    "B. $-1+\\mathrm{i}$",
+    "C. $1-\\mathrm{i}$",
+    "D. $1+\\mathrm{i}$"
+   ],
+   "paperId": "mock-douyin13-math-suzhou",
+   "province": "江苏（苏州）",
+   "score": 5,
+   "source": "抖音第十三批苏州高一数学必修二期末手写解析卷（图f26-f30）第1题",
+   "stem": "设$\\mathrm{i}$为虚数单位，已知复数$z=1+\\mathrm{i}$，则$z\\cdot\\mathrm{i}=$",
+   "subject": "数学",
+   "tags": [
+    "复数乘法",
+    "虚数单位"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\vec{a}\\perp\\vec{b}\\iff\\vec{a}\\cdot\\vec{b}=2x+4=0$，得$x=-2$，选A。手写答案A，复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "数量积的坐标表示（模、夹角、垂直）",
+    "数量积判定垂直与求投影",
+    "向量的坐标表示与坐标运算"
+   ],
+   "id": "mock-douyin13-math-suzhou-2",
+   "no": "2",
+   "options": [
+    "A. $-2$",
+    "B. $-\\frac{1}{2}$",
+    "C. $\\frac{1}{2}$",
+    "D. $2$"
+   ],
+   "paperId": "mock-douyin13-math-suzhou",
+   "province": "江苏（苏州）",
+   "score": 5,
+   "source": "抖音第十三批苏州高一数学必修二期末手写解析卷（图f26-f30）第2题",
+   "stem": "已知向量$\\vec{a}=(2,4)$，$\\vec{b}=(x,1)$，若$\\vec{a}\\perp\\vec{b}$，则实数$x$的值为",
+   "subject": "数学",
+   "tags": [
+    "向量垂直",
+    "数量积坐标表示"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "母线长$l=\\sqrt{4^2+3^2}=5$，侧面积$S=\\pi r l=\\pi\\cdot4\\cdot5=20\\pi$，选C。手写答案C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "柱、锥、台的表面积与体积"
+   ],
+   "id": "mock-douyin13-math-suzhou-3",
+   "no": "3",
+   "options": [
+    "A. $40\\pi$",
+    "B. $24\\pi$",
+    "C. $20\\pi$",
+    "D. $10\\pi$"
+   ],
+   "paperId": "mock-douyin13-math-suzhou",
+   "province": "江苏（苏州）",
+   "score": 5,
+   "source": "抖音第十三批苏州高一数学必修二期末手写解析卷（图f26-f30）第3题",
+   "stem": "已知圆锥的底面半径为$4$，高为$3$，则该圆锥的侧面积为",
+   "subject": "数学",
+   "tags": [
+    "圆锥",
+    "侧面积"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "等腰三角形底边上的高$h=\\sqrt{AC^2-\\left(\\frac{AB}{2}\\right)^2}=\\sqrt{5-1}=2$，原面积$S=\\frac{1}{2}\\cdot2\\cdot2=2$。斜二测画法直观图面积与原图面积之比为$\\frac{\\sqrt{2}}{4}$，故$S'=\\frac{\\sqrt{2}}{4}\\cdot2=\\frac{\\sqrt{2}}{2}$，选B。手写答案B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "斜二测画法",
+    "直观图与原图面积的关系"
+   ],
+   "id": "mock-douyin13-math-suzhou-4",
+   "no": "4",
+   "options": [
+    "A. $\\frac{\\sqrt{2}}{4}$",
+    "B. $\\frac{\\sqrt{2}}{2}$",
+    "C. $2$",
+    "D. $4\\sqrt{2}$"
+   ],
+   "paperId": "mock-douyin13-math-suzhou",
+   "province": "江苏（苏州）",
+   "score": 5,
+   "source": "抖音第十三批苏州高一数学必修二期末手写解析卷（图f26-f30）第4题",
+   "stem": "在平面直角坐标系$xOy$中，已知等腰$\\triangle ABC$的底边$AB$在$x$轴上，$AB=2$，$AC=\\sqrt{5}$，按斜二测画法所得$\\triangle ABC$的直观图为$\\triangle A'B'C'$，则$\\triangle A'B'C'$的面积为",
+   "subject": "数学",
+   "tags": [
+    "斜二测画法",
+    "直观图面积"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "若$AB\\parallel CD$，则两直线共面，该平面含直线$AB$与点$C$；$C$在直线$AB$上时该直线即$AB\\subset\\alpha$，$C$不在直线$AB$上时该平面由$AB$与$C$确定即为$\\alpha$，两种情形都有$D\\in\\alpha$，于是$D\\in\\alpha\\cap\\beta=l$，与$D∉ l$矛盾，故不可能平行。相交、垂直、异面均可出现，选C。手写答案C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "空间中直线与直线的位置关系（异面直线）",
+    "直线与平面、平面与平面的位置关系",
+    "平面的基本性质与三个基本事实"
+   ],
+   "id": "mock-douyin13-math-suzhou-5",
+   "no": "5",
+   "options": [
+    "A. 相交",
+    "B. 垂直",
+    "C. 平行",
+    "D. 异面"
+   ],
+   "paperId": "mock-douyin13-math-suzhou",
+   "province": "江苏（苏州）",
+   "score": 5,
+   "source": "抖音第十三批苏州高一数学必修二期末手写解析卷（图f26-f30）第5题",
+   "stem": "若平面$\\alpha\\cap$平面$\\beta=l$，$A\\in\\alpha$，$B\\in\\alpha$，$C\\in\\alpha$，$D\\in\\beta$，$D∉ l$，则直线$AB$与$CD$不可能",
+   "subject": "数学",
+   "tags": [
+    "空间直线位置关系",
+    "平面交线"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "记$\\theta=\\alpha+\\frac{\\pi}{6}$，则$\\frac{\\pi}{6}-2\\alpha=\\frac{\\pi}{2}-2\\theta$，故$\\sin\\left(\\frac{\\pi}{6}-2\\alpha\\right)=\\cos2\\theta=1-2\\sin^2\\theta=1-2\\cdot\\frac{1}{9}=\\frac{7}{9}$，选D。手写答案D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "二倍角公式及其变形",
+    "给值求值（角的配凑）",
+    "诱导公式的体系（奇变偶不变，符号看象限）"
+   ],
+   "id": "mock-douyin13-math-suzhou-6",
+   "no": "6",
+   "options": [
+    "A. $-\\frac{7}{9}$",
+    "B. $-\\frac{1}{9}$",
+    "C. $\\frac{1}{9}$",
+    "D. $\\frac{7}{9}$"
+   ],
+   "paperId": "mock-douyin13-math-suzhou",
+   "province": "江苏（苏州）",
+   "score": 5,
+   "source": "抖音第十三批苏州高一数学必修二期末手写解析卷（图f26-f30）第6题",
+   "stem": "已知$\\sin\\left(\\alpha+\\frac{\\pi}{6}\\right)=\\frac{1}{3}$，则$\\sin\\left(\\frac{\\pi}{6}-2\\alpha\\right)=$",
+   "subject": "数学",
+   "tags": [
+    "二倍角公式",
+    "角的配凑"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设棱长为$1$，以$A$为原点、$AB$，$AD$，$AA_1$为坐标轴建系，则$M\\left(1,0,\\frac{1}{2}\\right)$，$N\\left(\\frac{1}{2},1,1\\right)$。平面$AMN$上的点可写为$s\\overrightarrow{AM}+t\\overrightarrow{AN}$；$P$在$B_1C_1$上满足$x=1$，$z=1$，即$s+\\frac{1}{2}t=1$，$\\frac{1}{2}s+t=1$，解得$s=t=\\frac{2}{3}$，故$P$的$y$坐标为$\\frac{2}{3}$，$B_1P=\\frac{2}{3}$，$PC_1=\\frac{1}{3}$，$\\lambda=2$，选C。手写答案C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "截面问题（作截面与截面计算）",
+    "空间直角坐标系与点的坐标",
+    "空间向量的坐标运算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"70\" y1=\"215\" x2=\"215\" y2=\"215\"/><line x1=\"215\" y1=\"215\" x2=\"275\" y2=\"170\"/><line x1=\"275\" y1=\"170\" x2=\"130\" y2=\"170\" stroke-dasharray=\"5 4\"/><line x1=\"130\" y1=\"170\" x2=\"70\" y2=\"215\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"215\" x2=\"70\" y2=\"70\"/><line x1=\"215\" y1=\"215\" x2=\"215\" y2=\"70\"/><line x1=\"275\" y1=\"170\" x2=\"275\" y2=\"25\"/><line x1=\"130\" y1=\"170\" x2=\"130\" y2=\"25\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"70\" x2=\"215\" y2=\"70\"/><line x1=\"215\" y1=\"70\" x2=\"275\" y2=\"25\"/><line x1=\"275\" y1=\"25\" x2=\"130\" y2=\"25\"/><line x1=\"130\" y1=\"25\" x2=\"70\" y2=\"70\"/><line x1=\"70\" y1=\"215\" x2=\"215\" y2=\"142\"/><line x1=\"215\" y1=\"142\" x2=\"202\" y2=\"25\"/><line x1=\"202\" y1=\"25\" x2=\"70\" y2=\"215\"/><circle cx=\"215\" cy=\"142\" r=\"2.6\" fill=\"black\" stroke=\"none\"/><circle cx=\"202\" cy=\"25\" r=\"2.6\" fill=\"black\" stroke=\"none\"/><circle cx=\"255\" cy=\"40\" r=\"2.6\" fill=\"black\" stroke=\"none\"/><text x=\"52\" y=\"222\" font-size=\"15\" stroke=\"none\" fill=\"black\">A</text><text x=\"218\" y=\"232\" font-size=\"15\" stroke=\"none\" fill=\"black\">B</text><text x=\"280\" y=\"172\" font-size=\"15\" stroke=\"none\" fill=\"black\">C</text><text x=\"112\" y=\"168\" font-size=\"15\" stroke=\"none\" fill=\"black\">D</text><text x=\"38\" y=\"72\" font-size=\"15\" stroke=\"none\" fill=\"black\">A₁</text><text x=\"196\" y=\"62\" font-size=\"15\" stroke=\"none\" fill=\"black\">B₁</text><text x=\"280\" y=\"24\" font-size=\"15\" stroke=\"none\" fill=\"black\">C₁</text><text x=\"104\" y=\"22\" font-size=\"15\" stroke=\"none\" fill=\"black\">D₁</text><text x=\"222\" y=\"146\" font-size=\"15\" stroke=\"none\" fill=\"black\">M</text><text x=\"196\" y=\"16\" font-size=\"15\" stroke=\"none\" fill=\"black\">N</text><text x=\"260\" y=\"38\" font-size=\"15\" stroke=\"none\" fill=\"black\">P</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"70\" y1=\"215\" x2=\"215\" y2=\"215\"/><line x1=\"215\" y1=\"215\" x2=\"275\" y2=\"170\"/><line x1=\"275\" y1=\"170\" x2=\"130\" y2=\"170\" stroke-dasharray=\"5 4\"/><line x1=\"130\" y1=\"170\" x2=\"70\" y2=\"215\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"215\" x2=\"70\" y2=\"70\"/><line x1=\"215\" y1=\"215\" x2=\"215\" y2=\"70\"/><line x1=\"275\" y1=\"170\" x2=\"275\" y2=\"25\"/><line x1=\"130\" y1=\"170\" x2=\"130\" y2=\"25\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"70\" x2=\"215\" y2=\"70\"/><line x1=\"215\" y1=\"70\" x2=\"275\" y2=\"25\"/><line x1=\"275\" y1=\"25\" x2=\"130\" y2=\"25\"/><line x1=\"130\" y1=\"25\" x2=\"70\" y2=\"70\"/><line x1=\"70\" y1=\"215\" x2=\"215\" y2=\"142\"/><line x1=\"215\" y1=\"142\" x2=\"202\" y2=\"25\"/><line x1=\"202\" y1=\"25\" x2=\"70\" y2=\"215\"/><circle cx=\"215\" cy=\"142\" r=\"2.6\" fill=\"black\" stroke=\"none\"/><circle cx=\"202\" cy=\"25\" r=\"2.6\" fill=\"black\" stroke=\"none\"/><circle cx=\"255\" cy=\"40\" r=\"2.6\" fill=\"black\" stroke=\"none\"/><text x=\"52\" y=\"222\" font-size=\"15\" stroke=\"none\" fill=\"black\">A</text><text x=\"218\" y=\"232\" font-size=\"15\" stroke=\"none\" fill=\"black\">B</text><text x=\"280\" y=\"172\" font-size=\"15\" stroke=\"none\" fill=\"black\">C</text><text x=\"112\" y=\"168\" font-size=\"15\" stroke=\"none\" fill=\"black\">D</text><text x=\"38\" y=\"72\" font-size=\"15\" stroke=\"none\" fill=\"black\">A₁</text><text x=\"196\" y=\"62\" font-size=\"15\" stroke=\"none\" fill=\"black\">B₁</text><text x=\"280\" y=\"24\" font-size=\"15\" stroke=\"none\" fill=\"black\">C₁</text><text x=\"104\" y=\"22\" font-size=\"15\" stroke=\"none\" fill=\"black\">D₁</text><text x=\"222\" y=\"146\" font-size=\"15\" stroke=\"none\" fill=\"black\">M</text><text x=\"196\" y=\"16\" font-size=\"15\" stroke=\"none\" fill=\"black\">N</text><text x=\"260\" y=\"38\" font-size=\"15\" stroke=\"none\" fill=\"black\">P</text></g></svg>",
+   "id": "mock-douyin13-math-suzhou-7",
+   "no": "7",
+   "options": [
+    "A. $\\frac{1}{2}$",
+    "B. $1$",
+    "C. $2$",
+    "D. $3$"
+   ],
+   "paperId": "mock-douyin13-math-suzhou",
+   "province": "江苏（苏州）",
+   "score": 5,
+   "source": "抖音第十三批苏州高一数学必修二期末手写解析卷（图f26-f30）第7题",
+   "stem": "如图，在正方体$ABCD-A_1B_1C_1D_1$中，已知$M$，$N$分别为棱$BB_1$，$C_1D_1$的中点，过$A$，$M$，$N$三点的平面交棱$B_1C_1$于点$P$，设$B_1P=\\lambda PC_1$，则$\\lambda=$（图示转述：正方体$ABCD-A_1B_1C_1D_1$，$M$为$BB_1$中点，$N$为$C_1D_1$中点，平面$AMN$交$B_1C_1$于$P$）",
+   "subject": "数学",
+   "tags": [
+    "正方体截面",
+    "平面交线"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设$\\overrightarrow{AB}=2\\vec{u}$，$\\overrightarrow{AD}=\\vec{v}$，则$\\overrightarrow{DC}=\\vec{u}$，$C$对应$\\vec{v}+\\vec{u}$，$B$对应$2\\vec{u}$。设$\\overrightarrow{BE}=t\\overrightarrow{BC}$（$0<t<1$），由$F$在$AE$与$BD$上可得$\\overrightarrow{AF}=\\frac{2}{2+t}\\overrightarrow{AE}$，进而$\\overrightarrow{CF}=\\frac{2-3t}{2+t}\\vec{u}+\\frac{t-2}{2+t}\\vec{v}$。由$AH\\perp BD$得$\\overrightarrow{AH}\\cdot(\\vec{v}-2\\vec{u})=0$，即$\\overrightarrow{AH}\\cdot\\vec{v}=2\\overrightarrow{AH}\\cdot\\vec{u}$，故$\\overrightarrow{CF}\\cdot\\overrightarrow{AH}=-\\overrightarrow{AH}\\cdot\\vec{u}$。又$H$在$BD$上，$|\\overrightarrow{AH}|^2=\\overrightarrow{AH}\\cdot\\overrightarrow{AH}=2\\overrightarrow{AH}\\cdot\\vec{u}=16$，得$\\overrightarrow{AH}\\cdot\\vec{u}=8$，所以$\\overrightarrow{CF}\\cdot\\overrightarrow{AH}=-8$，与$E$的位置无关，选A。手写答案A，复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "平面向量综合问题（几何图形中的向量表示与最值）",
+    "数量积判定垂直与求投影"
+   ],
+   "id": "mock-douyin13-math-suzhou-8",
+   "no": "8",
+   "options": [
+    "A. $-8$",
+    "B. $-4$",
+    "C. $4$",
+    "D. $8$"
+   ],
+   "paperId": "mock-douyin13-math-suzhou",
+   "province": "江苏（苏州）",
+   "score": 5,
+   "source": "抖音第十三批苏州高一数学必修二期末手写解析卷（图f26-f30）第8题",
+   "stem": "已知梯形$ABCD$中，$DC\\parallel AB$，$DC=\\frac{1}{2}AB$，动点$E$在边$BC$上（不含端点$B$，$C$），$AE$交$BD$于点$F$，过$A$作$AH\\perp BD$于点$H$，若$|\\overrightarrow{AH}|=4$，则$\\overrightarrow{CF}\\cdot\\overrightarrow{AH}=$",
+   "subject": "数学",
+   "tags": [
+    "平面向量数量积",
+    "梯形",
+    "定值"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z\\cdot\\bar{z}=|z|^2=\\frac{1}{4}+b^2=1$，得$b=\\pm\\frac{\\sqrt{3}}{2}$，A错。此时$z=-\\frac{1}{2}\\pm\\frac{\\sqrt{3}}{2}\\mathrm{i}$，$z^2=-\\frac{1}{2}\\mp\\frac{\\sqrt{3}}{2}\\mathrm{i}=\\bar{z}$，故$z^3=z\\cdot\\bar{z}=1$，B对。由$|z|=1$得$\\frac{1}{z}=\\bar{z}$，$z-\\frac{1}{z}=z-\\bar{z}=2b\\mathrm{i}∉\\mathbf{R}$（$b\\ne0$），C错。$|z-1|=\\left|-\\frac{3}{2}+b\\mathrm{i}\\right|=\\sqrt{\\frac{9}{4}+\\frac{3}{4}}=\\sqrt{3}>1$，D对。选BD。手写答案BD，复算一致。",
+   "answer": "BD",
+   "checkpointTags": [
+    "共轭复数及其性质",
+    "复数的模",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-douyin13-math-suzhou-9",
+   "no": "9",
+   "options": [
+    "A. $b=\\frac{1}{2}$",
+    "B. $z^3=1$",
+    "C. $z-\\frac{1}{z}\\in\\mathbf{R}$",
+    "D. $|z-1|>1$"
+   ],
+   "paperId": "mock-douyin13-math-suzhou",
+   "province": "江苏（苏州）",
+   "score": 6,
+   "source": "抖音第十三批苏州高一数学必修二期末手写解析卷（图f26-f30）第9题",
+   "stem": "设$\\mathrm{i}$为虚数单位，已知复数$z=-\\frac{1}{2}+b\\mathrm{i}$（$b\\in\\mathbf{R}$），若$z\\cdot\\bar{z}=1$，则",
+   "subject": "数学",
+   "tags": [
+    "共轭复数",
+    "复数的模"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "A：$\\overrightarrow{BM}=\\overrightarrow{AM}-\\overrightarrow{AB}=-\\frac{1}{3}\\overrightarrow{AB}+\\frac{1}{3}\\overrightarrow{AC}$，$\\overrightarrow{MC}=\\overrightarrow{AC}-\\overrightarrow{AM}=-\\frac{2}{3}\\overrightarrow{AB}+\\frac{2}{3}\\overrightarrow{AC}=2\\overrightarrow{BM}$，A对。B：$\\overrightarrow{AM}=2\\overrightarrow{AB}-\\overrightarrow{AC}$时$\\overrightarrow{BC}=\\overrightarrow{AC}-\\overrightarrow{AB}$，$\\overrightarrow{CM}=\\overrightarrow{AM}-\\overrightarrow{AC}=2\\overrightarrow{AB}-2\\overrightarrow{AC}=-2\\overrightarrow{BC}$，即$B$是线段$CM$的中点而非$C$是$BM$的中点，B错。C：$\\overrightarrow{AM}=\\frac{1}{3}\\left(\\overrightarrow{AB}+\\overrightarrow{AC}\\right)$为重心的位置向量表示，C对。D：以$A$为原点、$\\overrightarrow{AB}$，$\\overrightarrow{AC}$为基底时直线$BC$满足$x+y=1$，$M$到$BC$的距离与$A$到$BC$的距离之比为$|1-(x+y)|=\\frac{1}{4}$，同底$BC$故面积比为$\\frac{1}{4}$，D对。选ACD。手写答案ACD，复算一致。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "平面向量基本定理与基底",
+    "向量共线定理",
+    "定比分点与中点坐标 *"
+   ],
+   "id": "mock-douyin13-math-suzhou-10",
+   "no": "10",
+   "options": [
+    "A. 当$x=\\frac{2}{3}$，$y=\\frac{1}{3}$时，$\\overrightarrow{BM}=\\frac{1}{2}\\overrightarrow{MC}$",
+    "B. 当$x=2$，$y=-1$时，$C$是线段$BM$的中点",
+    "C. 当$x=\\frac{1}{3}$，$y=\\frac{1}{3}$时，$M$是$\\triangle ABC$的重心",
+    "D. 当$x+y=\\frac{3}{4}$时，$\\triangle MBC$的面积是$\\triangle ABC$面积的$\\frac{1}{4}$"
+   ],
+   "paperId": "mock-douyin13-math-suzhou",
+   "province": "江苏（苏州）",
+   "score": 6,
+   "source": "抖音第十三批苏州高一数学必修二期末手写解析卷（图f26-f30）第10题",
+   "stem": "设$M$是$\\triangle ABC$所在平面内一点，记$\\overrightarrow{AM}=x\\overrightarrow{AB}+y\\overrightarrow{AC}$（$x,y\\in\\mathbf{R}$），则",
+   "subject": "数学",
+   "tags": [
+    "平面向量基本定理",
+    "重心",
+    "面积比"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "建系：$A(0,0,0)$，$B(2,0,0)$，$C(2,2,0)$，$D(0,2,0)$，$A_1(0,0,3)$，$B_1(2,0,3)$，$E(0,0,1)$，设$F(2-2t,2t,0)$（$0<t\\le1$）。A：平面$A_1EF$含竖直线$A_1E$，与竖直平面$DCC_1D_1$的交线$l$为竖直线，故$l\\parallel BB_1$，A对。B：$\\overrightarrow{B_1E}=(-2,0,-2)$，$\\overrightarrow{A_1F}=(2-2t,2t,-3)$，数量积为$-2(2-2t)+6=2+4t>0$，永不为$0$，故不存在$F$使$B_1E\\perp A_1F$，B对。C：记$d$为$F$到$A$的水平距离，$d^2=(2-2t)^2+(2t)^2\\in[2,4)$；$\\overrightarrow{FE}$与$\\overrightarrow{FA_1}$的水平分量相同、竖直分量分别为$1$与$3$，$\\cos\\angle A_1FE=\\frac{d^2+3}{\\sqrt{d^2+1}\\sqrt{d^2+9}}$，其平方$\\frac{(d^2+3)^2}{(d^2+1)(d^2+9)}$在$d^2=3$时最小、值为$\\frac{3}{4}$（$d^2=3$可由$t=\\frac{1\\pm\\frac{\\sqrt{2}}{2}}{2}$取得），故$\\angle A_1FE$最大为$\\frac{\\pi}{6}$，C对。D：$l$为竖直方向，平面$B_1EF$的法向量可取$\\vec{n}=(2t,-(3-2t),-2t)$（由$\\vec{n}\\cdot\\overrightarrow{EB_1}=0$，$\\vec{n}\\cdot\\overrightarrow{EF}=0$解得），设$l$与该平面所成角为$\\varphi$，则$\\sin\\varphi=\\frac{2t}{\\sqrt{12t^2-12t+9}}$在$(0,1]$上递增，最大值在$t=1$处为$\\frac{2}{3}$，$\\varphi_{\\max}=\\arcsin\\frac{2}{3}\\ne\\frac{\\pi}{4}$，D错。选ABC。手写答案ABC，复算一致。",
+   "answer": "ABC",
+   "checkpointTags": [
+    "直线与平面所成的角",
+    "立体几何中的动态与最值问题",
+    "直线与平面平行的性质定理",
+    "空间向量的数量积"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"90\" y1=\"225\" x2=\"235\" y2=\"225\"/><line x1=\"235\" y1=\"225\" x2=\"295\" y2=\"180\"/><line x1=\"295\" y1=\"180\" x2=\"150\" y2=\"180\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"180\" x2=\"90\" y2=\"225\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"225\" x2=\"90\" y2=\"45\"/><line x1=\"235\" y1=\"225\" x2=\"235\" y2=\"45\"/><line x1=\"295\" y1=\"180\" x2=\"295\" y2=\"15\"/><line x1=\"150\" y1=\"180\" x2=\"150\" y2=\"15\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"45\" x2=\"235\" y2=\"45\"/><line x1=\"235\" y1=\"45\" x2=\"295\" y2=\"15\"/><line x1=\"295\" y1=\"15\" x2=\"150\" y2=\"15\"/><line x1=\"150\" y1=\"15\" x2=\"90\" y2=\"45\"/><line x1=\"235\" y1=\"225\" x2=\"150\" y2=\"180\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"45\" x2=\"190\" y2=\"198\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"165\" x2=\"235\" y2=\"45\"/><line x1=\"90\" y1=\"165\" x2=\"190\" y2=\"198\" stroke-dasharray=\"5 4\"/><line x1=\"235\" y1=\"45\" x2=\"190\" y2=\"198\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"165\" r=\"2.6\" fill=\"black\" stroke=\"none\"/><circle cx=\"190\" cy=\"198\" r=\"2.6\" fill=\"black\" stroke=\"none\"/><text x=\"72\" y=\"232\" font-size=\"15\" stroke=\"none\" fill=\"black\">A</text><text x=\"238\" y=\"242\" font-size=\"15\" stroke=\"none\" fill=\"black\">B</text><text x=\"300\" y=\"182\" font-size=\"15\" stroke=\"none\" fill=\"black\">C</text><text x=\"132\" y=\"178\" font-size=\"15\" stroke=\"none\" fill=\"black\">D</text><text x=\"58\" y=\"47\" font-size=\"15\" stroke=\"none\" fill=\"black\">A₁</text><text x=\"240\" y=\"42\" font-size=\"15\" stroke=\"none\" fill=\"black\">B₁</text><text x=\"300\" y=\"14\" font-size=\"15\" stroke=\"none\" fill=\"black\">C₁</text><text x=\"124\" y=\"13\" font-size=\"15\" stroke=\"none\" fill=\"black\">D₁</text><text x=\"66\" y=\"169\" font-size=\"15\" stroke=\"none\" fill=\"black\">E</text><text x=\"194\" y=\"214\" font-size=\"15\" stroke=\"none\" fill=\"black\">F</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"90\" y1=\"225\" x2=\"235\" y2=\"225\"/><line x1=\"235\" y1=\"225\" x2=\"295\" y2=\"180\"/><line x1=\"295\" y1=\"180\" x2=\"150\" y2=\"180\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"180\" x2=\"90\" y2=\"225\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"225\" x2=\"90\" y2=\"45\"/><line x1=\"235\" y1=\"225\" x2=\"235\" y2=\"45\"/><line x1=\"295\" y1=\"180\" x2=\"295\" y2=\"15\"/><line x1=\"150\" y1=\"180\" x2=\"150\" y2=\"15\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"45\" x2=\"235\" y2=\"45\"/><line x1=\"235\" y1=\"45\" x2=\"295\" y2=\"15\"/><line x1=\"295\" y1=\"15\" x2=\"150\" y2=\"15\"/><line x1=\"150\" y1=\"15\" x2=\"90\" y2=\"45\"/><line x1=\"235\" y1=\"225\" x2=\"150\" y2=\"180\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"45\" x2=\"190\" y2=\"198\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"165\" x2=\"235\" y2=\"45\"/><line x1=\"90\" y1=\"165\" x2=\"190\" y2=\"198\" stroke-dasharray=\"5 4\"/><line x1=\"235\" y1=\"45\" x2=\"190\" y2=\"198\" stroke-dasharray=\"5 4\"/><circle cx=\"90\" cy=\"165\" r=\"2.6\" fill=\"black\" stroke=\"none\"/><circle cx=\"190\" cy=\"198\" r=\"2.6\" fill=\"black\" stroke=\"none\"/><text x=\"72\" y=\"232\" font-size=\"15\" stroke=\"none\" fill=\"black\">A</text><text x=\"238\" y=\"242\" font-size=\"15\" stroke=\"none\" fill=\"black\">B</text><text x=\"300\" y=\"182\" font-size=\"15\" stroke=\"none\" fill=\"black\">C</text><text x=\"132\" y=\"178\" font-size=\"15\" stroke=\"none\" fill=\"black\">D</text><text x=\"58\" y=\"47\" font-size=\"15\" stroke=\"none\" fill=\"black\">A₁</text><text x=\"240\" y=\"42\" font-size=\"15\" stroke=\"none\" fill=\"black\">B₁</text><text x=\"300\" y=\"14\" font-size=\"15\" stroke=\"none\" fill=\"black\">C₁</text><text x=\"124\" y=\"13\" font-size=\"15\" stroke=\"none\" fill=\"black\">D₁</text><text x=\"66\" y=\"169\" font-size=\"15\" stroke=\"none\" fill=\"black\">E</text><text x=\"194\" y=\"214\" font-size=\"15\" stroke=\"none\" fill=\"black\">F</text></g></svg>",
+   "id": "mock-douyin13-math-suzhou-11",
+   "no": "11",
+   "options": [
+    "A. $l\\parallel BB_1$",
+    "B. 不存在点$F$，使得$B_1E\\perp A_1F$",
+    "C. $\\angle A_1FE$的最大值为$\\frac{\\pi}{6}$",
+    "D. $l$与平面$B_1EF$所成角的最大值为$\\frac{\\pi}{4}$"
+   ],
+   "paperId": "mock-douyin13-math-suzhou",
+   "province": "江苏（苏州）",
+   "score": 6,
+   "source": "抖音第十三批苏州高一数学必修二期末手写解析卷（图f26-f30）第11题",
+   "stem": "如图，在正四棱柱$ABCD-A_1B_1C_1D_1$中，已知$AB=2$，$AA_1=3$，点$E$在棱$AA_1$上，$A_1E=2EA$，动点$F$在线段$BD$上（不含端点$B$），平面$A_1EF$与平面$DCC_1D_1$交于直线$l$，则（图示转述：正四棱柱$ABCD-A_1B_1C_1D_1$，$E$在$AA_1$上且$EA=1$，$F$在对角线$BD$上）",
+   "subject": "数学",
+   "tags": [
+    "正四棱柱",
+    "线面角",
+    "动态最值"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$x^2=-4$，$x=\\pm2\\mathrm{i}$，写出一个即可，如$2\\mathrm{i}$。手写答案$2\\mathrm{i}$，复算一致。",
+   "answer": "$2\\mathrm{i}$",
+   "checkpointTags": [
+    "在复数范围内解实系数一元二次方程",
+    "数系的扩充与虚数单位 i"
+   ],
+   "id": "mock-douyin13-math-suzhou-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-douyin13-math-suzhou",
+   "province": "江苏（苏州）",
+   "score": 5,
+   "source": "抖音第十三批苏州高一数学必修二期末手写解析卷（图f26-f30）第12题",
+   "stem": "在复数范围内写出符合方程$x^2+4=0$的一个解$x=$______。",
+   "subject": "数学",
+   "tags": [
+    "复数方程"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "投影向量为$\\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{a}|^2}\\vec{a}=\\frac{1}{2}\\vec{a}$且$|\\vec{a}|=1$，得$\\vec{a}\\cdot\\vec{b}=\\frac{1}{2}$。$|\\vec{a}-2\\vec{b}|^2=|\\vec{a}|^2-4\\vec{a}\\cdot\\vec{b}+4|\\vec{b}|^2=1-2+4|\\vec{b}|^2=9$，得$|\\vec{b}|^2=\\frac{5}{2}$，$|\\vec{b}|=\\frac{\\sqrt{10}}{2}$。手写答案$\\frac{\\sqrt{10}}{2}$，复算一致。",
+   "answer": "$\\frac{\\sqrt{10}}{2}$",
+   "checkpointTags": [
+    "数量积判定垂直与求投影",
+    "数量积的运算律与夹角、模的计算"
+   ],
+   "id": "mock-douyin13-math-suzhou-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin13-math-suzhou",
+   "province": "江苏（苏州）",
+   "score": 5,
+   "source": "抖音第十三批苏州高一数学必修二期末手写解析卷（图f26-f30）第13题",
+   "stem": "已知向量$\\vec{a}$，$\\vec{b}$满足$\\vec{b}$在$\\vec{a}$方向上的投影向量为$\\frac{1}{2}\\vec{a}$，若$|\\vec{a}|=1$，$|\\vec{a}-2\\vec{b}|=3$，则$|\\vec{b}|=$______。",
+   "subject": "数学",
+   "tags": [
+    "投影向量",
+    "向量模"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "由正弦定理边化角：$\\sin B\\sin C-\\sin B\\cos C=\\sin C\\cos B-\\sin C\\sin B$，整理得$2\\sin B\\sin C=\\sin B\\cos C+\\cos B\\sin C=\\sin(B+C)=\\sin A$。面积$S=\\frac{1}{2}bc\\sin A$，而$b=2R\\sin B$，$c=2R\\sin C$，$a=2R\\sin A$，故$S=2R^2\\sin B\\sin C\\sin A=R^2\\sin^2A=\\frac{a^2}{4}=\\frac{8}{4}=2$。手写答案$2$，复算一致。",
+   "answer": "$2$",
+   "checkpointTags": [
+    "正弦定理",
+    "边角互化与齐次式处理",
+    "三角形面积公式体系"
+   ],
+   "id": "mock-douyin13-math-suzhou-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-douyin13-math-suzhou",
+   "province": "江苏（苏州）",
+   "score": 5,
+   "source": "抖音第十三批苏州高一数学必修二期末手写解析卷（图f26-f30）第14题",
+   "stem": "记$\\triangle ABC$的内角$A$，$B$，$C$的对边分别为$a$，$b$，$c$，若$b(\\sin C-\\cos C)=c(\\cos B-\\sin B)$，$a=2\\sqrt{2}$，则$\\triangle ABC$的面积为______。",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "三角形面积",
+    "边角互化"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)由余弦定理$\\cos A=\\frac{b^2+c^2-a^2}{2bc}=\\frac{\\sqrt{2}bc}{2bc}=\\frac{\\sqrt{2}}{2}$，$A\\in(0,\\pi)$，得$A=\\frac{\\pi}{4}$。(2)$B=\\frac{3\\pi}{4}-C$，$\\sin B=\\sin\\left(\\frac{3\\pi}{4}-C\\right)=\\frac{\\sqrt{2}}{2}(\\cos C+\\sin C)=\\sqrt{2}\\cos C$，得$\\sin C=\\cos C$，$C\\in\\left(0,\\frac{3\\pi}{4}\\right)$，故$C=\\frac{\\pi}{4}$，$B=\\frac{\\pi}{2}$。由正弦定理$c=a=1$，$b=\\sqrt{2}a=\\sqrt{2}$，周长$a+b+c=2+\\sqrt{2}$。手写答案一致，复算无误。",
+   "answer": "(1)$A=\\frac{\\pi}{4}$；(2)周长为$2+\\sqrt{2}$",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "正弦定理",
+    "解三角形的综合计算（多小问递进）"
+   ],
+   "id": "mock-douyin13-math-suzhou-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin13-math-suzhou",
+   "province": "江苏（苏州）",
+   "score": 13,
+   "source": "抖音第十三批苏州高一数学必修二期末手写解析卷（图f26-f30）第15题",
+   "stem": "记$\\triangle ABC$的内角$A$，$B$，$C$的对边分别为$a$，$b$，$c$，已知$b^2+c^2=a^2+\\sqrt{2}bc$。(1)求$A$；(2)若$a=1$，$\\sin B=\\sqrt{2}\\cos C$，求$\\triangle ABC$的周长。",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "正弦定理",
+    "解三角形"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)$\\vec{a}\\cdot\\vec{b}=|\\vec{a}||\\vec{b}|\\cos\\frac{\\pi}{3}=2\\cdot1\\cdot\\frac{1}{2}=1$；$|\\vec{a}+\\vec{b}|^2=|\\vec{a}|^2+|\\vec{b}|^2+2\\vec{a}\\cdot\\vec{b}=4+1+2=7$，$|\\vec{a}+\\vec{b}|=\\sqrt{7}$。(2)两向量夹角为锐角需数量积为正且不共线同向。$(k\\vec{a}+\\vec{b})\\cdot(\\vec{a}+2\\vec{b})=k|\\vec{a}|^2+(2k+1)\\vec{a}\\cdot\\vec{b}+2|\\vec{b}|^2=4k+2k+1+2=6k+3>0$，得$k>-\\frac{1}{2}$；共线时由$\\vec{a}$，$\\vec{b}$不共线得$k=\\frac{1}{2}$（此时两向量同向、夹角为$0$），须排除。故$k$的取值范围为$\\left(-\\frac{1}{2},\\frac{1}{2}\\right)\\cup\\left(\\frac{1}{2},+\\infty\\right)$。手写答案一致，复算无误。",
+   "answer": "(1)$\\vec{a}\\cdot\\vec{b}=1$，$|\\vec{a}+\\vec{b}|=\\sqrt{7}$；(2)$\\left(-\\frac{1}{2},\\frac{1}{2}\\right)\\cup\\left(\\frac{1}{2},+\\infty\\right)$",
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "数量积的运算律与夹角、模的计算",
+    "向量共线定理"
+   ],
+   "id": "mock-douyin13-math-suzhou-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-douyin13-math-suzhou",
+   "province": "江苏（苏州）",
+   "score": 15,
+   "source": "抖音第十三批苏州高一数学必修二期末手写解析卷（图f26-f30）第16题",
+   "stem": "已知向量$\\vec{a}$与$\\vec{b}$的夹角为$\\frac{\\pi}{3}$，$|\\vec{a}|=2$，$|\\vec{b}|=1$。(1)求$\\vec{a}\\cdot\\vec{b}$和$|\\vec{a}+\\vec{b}|$的值；(2)若向量$k\\vec{a}+\\vec{b}$与$\\vec{a}+2\\vec{b}$的夹角为锐角，求实数$k$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "数量积",
+    "夹角为锐角",
+    "参数范围"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)四棱台上下底面对应边平行且$A_1B_1=\\frac{1}{2}AB$，故$D_1C_1\\parallel AB$且$D_1C_1=A_1B_1=\\frac{1}{2}AB=EB$，于是四边形$EBC_1D_1$为平行四边形，$D_1E\\parallel BC_1$。$BC_1\\subset$平面$A_1BC_1$；平面$A_1BC_1$与上底面交于直线$A_1C_1$，$D_1$不在直线$A_1C_1$上，故$D_1∉$平面$A_1BC_1$，$D_1E⊄$平面$A_1BC_1$。由线面平行判定定理，$D_1E\\parallel$平面$A_1BC_1$。(2)过$B$作$BF\\perp A_1B$于$F$。平面$A_1BC_1\\perp$平面$ABB_1A_1$，交线为$A_1B$，$BF\\subset$平面$A_1BC_1$且$BF\\perp A_1B$，由面面垂直的性质定理$BF\\perp$平面$ABB_1A_1$，故$BF\\perp A_1C_1$。又$A_1C_1\\perp BB_1$，$BB_1\\cap BF=B$且$BB_1$，$BF\\subset$平面$ABB_1A_1$，由线面垂直判定定理$A_1C_1\\perp$平面$ABB_1A_1$。四棱台中$AC\\parallel A_1C_1$，故$AC\\perp$平面$ABB_1A_1$。手写证明一致，复算无误。",
+   "answer": "(1)(2)证明见解析",
+   "checkpointTags": [
+    "直线与平面平行的判定定理",
+    "平面与平面垂直的判定与性质",
+    "直线与平面垂直的判定与性质",
+    "多面体（棱柱、棱锥、棱台）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"120\" y1=\"215\" x2=\"300\" y2=\"215\"/><line x1=\"300\" y1=\"215\" x2=\"215\" y2=\"150\"/><line x1=\"215\" y1=\"150\" x2=\"35\" y2=\"150\" stroke-dasharray=\"5 4\"/><line x1=\"35\" y1=\"150\" x2=\"120\" y2=\"215\"/><line x1=\"120\" y1=\"215\" x2=\"165\" y2=\"95\"/><line x1=\"300\" y1=\"215\" x2=\"255\" y2=\"95\"/><line x1=\"215\" y1=\"150\" x2=\"210\" y2=\"62\"/><line x1=\"35\" y1=\"150\" x2=\"120\" y2=\"62\"/><line x1=\"165\" y1=\"95\" x2=\"255\" y2=\"95\"/><line x1=\"255\" y1=\"95\" x2=\"210\" y2=\"62\"/><line x1=\"210\" y1=\"62\" x2=\"120\" y2=\"62\"/><line x1=\"120\" y1=\"62\" x2=\"165\" y2=\"95\"/><line x1=\"165\" y1=\"95\" x2=\"300\" y2=\"215\"/><line x1=\"165\" y1=\"95\" x2=\"215\" y2=\"150\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"62\" x2=\"210\" y2=\"215\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"215\" x2=\"215\" y2=\"150\" stroke-dasharray=\"5 4\"/><circle cx=\"210\" cy=\"215\" r=\"2.6\" fill=\"black\" stroke=\"none\"/><text x=\"104\" y=\"222\" font-size=\"15\" stroke=\"none\" fill=\"black\">A</text><text x=\"304\" y=\"222\" font-size=\"15\" stroke=\"none\" fill=\"black\">B</text><text x=\"220\" y=\"146\" font-size=\"15\" stroke=\"none\" fill=\"black\">C</text><text x=\"14\" y=\"152\" font-size=\"15\" stroke=\"none\" fill=\"black\">D</text><text x=\"204\" y=\"234\" font-size=\"15\" stroke=\"none\" fill=\"black\">E</text><text x=\"140\" y=\"92\" font-size=\"15\" stroke=\"none\" fill=\"black\">A₁</text><text x=\"258\" y=\"92\" font-size=\"15\" stroke=\"none\" fill=\"black\">B₁</text><text x=\"212\" y=\"56\" font-size=\"15\" stroke=\"none\" fill=\"black\">C₁</text><text x=\"94\" y=\"58\" font-size=\"15\" stroke=\"none\" fill=\"black\">D₁</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"120\" y1=\"215\" x2=\"300\" y2=\"215\"/><line x1=\"300\" y1=\"215\" x2=\"215\" y2=\"150\"/><line x1=\"215\" y1=\"150\" x2=\"35\" y2=\"150\" stroke-dasharray=\"5 4\"/><line x1=\"35\" y1=\"150\" x2=\"120\" y2=\"215\"/><line x1=\"120\" y1=\"215\" x2=\"165\" y2=\"95\"/><line x1=\"300\" y1=\"215\" x2=\"255\" y2=\"95\"/><line x1=\"215\" y1=\"150\" x2=\"210\" y2=\"62\"/><line x1=\"35\" y1=\"150\" x2=\"120\" y2=\"62\"/><line x1=\"165\" y1=\"95\" x2=\"255\" y2=\"95\"/><line x1=\"255\" y1=\"95\" x2=\"210\" y2=\"62\"/><line x1=\"210\" y1=\"62\" x2=\"120\" y2=\"62\"/><line x1=\"120\" y1=\"62\" x2=\"165\" y2=\"95\"/><line x1=\"165\" y1=\"95\" x2=\"300\" y2=\"215\"/><line x1=\"165\" y1=\"95\" x2=\"215\" y2=\"150\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"62\" x2=\"210\" y2=\"215\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"215\" x2=\"215\" y2=\"150\" stroke-dasharray=\"5 4\"/><circle cx=\"210\" cy=\"215\" r=\"2.6\" fill=\"black\" stroke=\"none\"/><text x=\"104\" y=\"222\" font-size=\"15\" stroke=\"none\" fill=\"black\">A</text><text x=\"304\" y=\"222\" font-size=\"15\" stroke=\"none\" fill=\"black\">B</text><text x=\"220\" y=\"146\" font-size=\"15\" stroke=\"none\" fill=\"black\">C</text><text x=\"14\" y=\"152\" font-size=\"15\" stroke=\"none\" fill=\"black\">D</text><text x=\"204\" y=\"234\" font-size=\"15\" stroke=\"none\" fill=\"black\">E</text><text x=\"140\" y=\"92\" font-size=\"15\" stroke=\"none\" fill=\"black\">A₁</text><text x=\"258\" y=\"92\" font-size=\"15\" stroke=\"none\" fill=\"black\">B₁</text><text x=\"212\" y=\"56\" font-size=\"15\" stroke=\"none\" fill=\"black\">C₁</text><text x=\"94\" y=\"58\" font-size=\"15\" stroke=\"none\" fill=\"black\">D₁</text></g></svg>",
+   "id": "mock-douyin13-math-suzhou-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-douyin13-math-suzhou",
+   "province": "江苏（苏州）",
+   "score": 15,
+   "source": "抖音第十三批苏州高一数学必修二期末手写解析卷（图f26-f30）第17题",
+   "stem": "如图，已知四棱台$ABCD-A_1B_1C_1D_1$的底面是平行四边形，$AB=2A_1B_1$，$E$为$AB$的中点，$\\triangle A_1B_1B$为钝角三角形。(1)求证：$D_1E\\parallel$平面$A_1BC_1$；(2)若平面$A_1BC_1\\perp$平面$ABB_1A_1$，$A_1C_1\\perp BB_1$，求证：$AC\\perp$平面$ABB_1A_1$。（图示转述：四棱台$ABCD-A_1B_1C_1D_1$，下底$ABCD$为平行四边形，上底$A_1B_1C_1D_1$与之对应，$E$为$AB$中点）",
+   "subject": "数学",
+   "tags": [
+    "四棱台",
+    "线面平行",
+    "面面垂直"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)由$\\overrightarrow{CD}=2\\overrightarrow{DB}$知$D$在边$BC$上且$BD=\\frac{1}{3}BC$，$\\overrightarrow{AD}=\\frac{2}{3}\\overrightarrow{AB}+\\frac{1}{3}\\overrightarrow{AC}$。①$|\\overrightarrow{AD}|^2=\\frac{4}{9}c^2+\\frac{1}{9}b^2+\\frac{4}{9}\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=\\frac{4}{9}\\cdot4b^2+\\frac{1}{9}b^2+\\frac{4}{9}bc\\cos\\frac{\\pi}{3}=\\frac{7}{3}b^2=1$，得$b=\\frac{\\sqrt{21}}{7}$。②$\\angle DAC=\\frac{\\pi}{2}-B$，$\\angle BAD=B-\\frac{\\pi}{6}$，$\\angle C=\\frac{2\\pi}{3}-B$，且$\\frac{\\pi}{6}<B<\\frac{\\pi}{2}$。在$\\triangle ABD$中由正弦定理$AD=\\frac{BD\\sin B}{\\sin\\left(B-\\frac{\\pi}{6}\\right)}$；在$\\triangle ACD$中$CD=2BD$，$AD=\\frac{2BD\\sin\\left(\\frac{2\\pi}{3}-B\\right)}{\\cos B}$。两式相等得$\\sin B\\cos B=2\\sin\\left(B-\\frac{\\pi}{6}\\right)\\sin\\left(\\frac{2\\pi}{3}-B\\right)=\\cos\\left(2B-\\frac{5\\pi}{6}\\right)=-\\frac{\\sqrt{3}}{2}\\cos2B+\\frac{1}{2}\\sin2B$，而$\\sin B\\cos B=\\frac{1}{2}\\sin2B$，故$\\cos2B=0$，$B=\\frac{\\pi}{4}$。(2)$\\overrightarrow{BA}\\cdot\\overrightarrow{BC}=ca\\cos B=\\sqrt{3}ab$，得$c\\cos B=\\sqrt{3}b$，$\\cos B>0$。边化角：$\\sin C\\cos B=\\sqrt{3}\\sin B$，$C=\\frac{2\\pi}{3}-B$，$\\sin C=\\frac{\\sqrt{3}}{2}\\cos B+\\frac{1}{2}\\sin B$，代入整理得$\\sqrt{3}\\cos^2B+\\sin B\\cos B=2\\sqrt{3}\\sin B$，两边除以$\\sin B$得$\\sqrt{3}\\cdot\\frac{1-\\sin^2B}{\\sin B}+\\cos B=2\\sqrt{3}$。左端在$B\\in\\left(0,\\frac{\\pi}{2}\\right)$上严格递减（$\\frac{1}{\\sin B}-\\sin B$与$\\cos B$均递减），且$B=\\frac{\\pi}{6}$时左端为$2\\sqrt{3}$，故唯一解$B=\\frac{\\pi}{6}$，$C=\\frac{2\\pi}{3}-\\frac{\\pi}{6}=\\frac{\\pi}{2}$，$\\triangle ABC$为直角三角形。手写答案一致，复算无误。",
+   "answer": "(1)①$b=\\frac{\\sqrt{21}}{7}$；②$B=\\frac{\\pi}{4}$；(2)$\\triangle ABC$为直角三角形（$\\angle C=\\frac{\\pi}{2}$）",
+   "checkpointTags": [
+    "正弦定理",
+    "判断三角形的形状",
+    "解三角形与三角恒等变换的综合",
+    "向量的数量积的概念与几何意义"
+   ],
+   "id": "mock-douyin13-math-suzhou-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-douyin13-math-suzhou",
+   "province": "江苏（苏州）",
+   "score": 17,
+   "source": "抖音第十三批苏州高一数学必修二期末手写解析卷（图f26-f30）第18题",
+   "stem": "记$\\triangle ABC$的内角$A$，$B$，$C$的对边分别为$a$，$b$，$c$，已知$\\angle BAC=\\frac{\\pi}{3}$。(1)当点$D$满足$\\overrightarrow{CD}=2\\overrightarrow{DB}$时，①若$AD=1$，$c=2b$，求$b$；②若$\\angle B+\\angle DAC=\\frac{\\pi}{2}$，求$B$。(2)当$\\overrightarrow{BA}\\cdot\\overrightarrow{BC}=\\sqrt{3}ab$时，判断$\\triangle ABC$的形状并证明。",
+   "subject": "数学",
+   "tags": [
+    "解三角形",
+    "向量分点",
+    "判断形状"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "菱形边长$2$、$\\angle DAB=\\frac{\\pi}{3}$，故$\\triangle ABD$与$\\triangle BCD$均为边长$2$的等边三角形，$BD=2$。取$BD$中点$O$，连接$A'O$，$CO$，则$A'O=CO=\\sqrt{3}$且$A'O\\perp BD$，$CO\\perp BD$。(1)$\\angle A'OC$为二面角$A'-BD-C$的平面角，$\\cos\\angle A'OC=-\\frac{1}{3}$。过$A'$作$A'E\\perp$直线$OC$于$E$，则$BD\\perp$平面$A'OE$，故$A'E\\perp BD$，$A'E\\perp$平面$BCD$，$A'E$为三棱锥的高。$\\sin\\angle A'OC=\\frac{2\\sqrt{2}}{3}$，$A'E=A'O\\sin\\angle A'OC=\\sqrt{3}\\cdot\\frac{2\\sqrt{2}}{3}=\\frac{2\\sqrt{6}}{3}$。$S_{\\triangle BCD}=\\sqrt{3}$，体积$V=\\frac{1}{3}S_{\\triangle BCD}\\cdot A'E=\\frac{1}{3}\\cdot\\sqrt{3}\\cdot\\frac{2\\sqrt{6}}{3}=\\frac{2\\sqrt{2}}{3}$。(2)记$\\theta=\\angle A'OC$。设$E$为$A'$在平面$BCD$上的射影（在直线$OC$上），过$E$作$EF\\perp BC$于$F$，连接$A'F$，由三垂线定理$A'F\\perp BC$，$\\angle A'FE$为二面角$A'-BC-D$的平面角。$A'E=\\sqrt{3}\\sin\\theta$，$CE=\\sqrt{3}-\\sqrt{3}\\cos\\theta$，$E$到$BC$的距离$EF=\\frac{1}{2}CE=\\frac{\\sqrt{3}}{2}(1-\\cos\\theta)$，故该二面角的正切值为$\\frac{A'E}{EF}=\\frac{2\\sin\\theta}{1-\\cos\\theta}=\\frac{2}{\\tan\\frac{\\theta}{2}}\\in\\left[\\frac{2\\sqrt{3}}{3},2\\sqrt{3}\\right]$，得$\\tan\\frac{\\theta}{2}\\in\\left[\\frac{\\sqrt{3}}{3},\\sqrt{3}\\right]$。设过$A'$，$B$，$C$，$D$的球球心为$H$，半径为$R$。由$B$，$D$对称$H$在$BD$的垂直平分面内；以$O$为原点、$OC$方向与平面$BCD$的垂线方向为坐标轴可设$H$的坐标并由$HB=HC$得$H$沿$OC$方向的坐标为$\\frac{\\sqrt{3}}{3}$，由$HC=HA'$得$H$的高度为$\\frac{\\sqrt{3}}{3}\\tan\\frac{\\theta}{2}$，于是$R^2=1+\\frac{1}{3}+\\frac{1}{3}\\tan^2\\frac{\\theta}{2}=\\frac{4}{3}+\\frac{1}{3}\\tan^2\\frac{\\theta}{2}$。$\\tan^2\\frac{\\theta}{2}\\in\\left[\\frac{1}{3},3\\right]$，$R^2\\in\\left[\\frac{13}{9},\\frac{7}{3}\\right]$，球的表面积$S=4\\pi R^2\\in\\left[\\frac{52\\pi}{9},\\frac{28\\pi}{3}\\right]$。手写答案一致，复算无误。",
+   "answer": "(1)$\\frac{2\\sqrt{2}}{3}$；(2)$\\left[\\frac{52\\pi}{9},\\frac{28\\pi}{3}\\right]$",
+   "checkpointTags": [
+    "折叠问题",
+    "二面角的概念与作法初步",
+    "外接球与内切球问题",
+    "球的表面积与体积"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"45\" y1=\"170\" x2=\"150\" y2=\"225\"/><line x1=\"150\" y1=\"225\" x2=\"325\" y2=\"170\"/><line x1=\"325\" y1=\"170\" x2=\"205\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"205\" y1=\"140\" x2=\"45\" y2=\"170\" stroke-dasharray=\"5 4\"/><line x1=\"45\" y1=\"170\" x2=\"325\" y2=\"170\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"225\" x2=\"205\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"40\" x2=\"150\" y2=\"225\"/><line x1=\"150\" y1=\"40\" x2=\"205\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"40\" x2=\"325\" y2=\"170\"/><line x1=\"150\" y1=\"40\" x2=\"45\" y2=\"170\"/><line x1=\"150\" y1=\"40\" x2=\"178\" y2=\"182\" stroke-dasharray=\"5 4\"/><text x=\"26\" y=\"172\" font-size=\"15\" stroke=\"none\" fill=\"black\">A</text><text x=\"146\" y=\"246\" font-size=\"15\" stroke=\"none\" fill=\"black\">B</text><text x=\"330\" y=\"172\" font-size=\"15\" stroke=\"none\" fill=\"black\">C</text><text x=\"210\" y=\"136\" font-size=\"15\" stroke=\"none\" fill=\"black\">D</text><text x=\"140\" y=\"32\" font-size=\"15\" stroke=\"none\" fill=\"black\">A′</text><text x=\"182\" y=\"198\" font-size=\"15\" stroke=\"none\" fill=\"black\">O</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"45\" y1=\"170\" x2=\"150\" y2=\"225\"/><line x1=\"150\" y1=\"225\" x2=\"325\" y2=\"170\"/><line x1=\"325\" y1=\"170\" x2=\"205\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"205\" y1=\"140\" x2=\"45\" y2=\"170\" stroke-dasharray=\"5 4\"/><line x1=\"45\" y1=\"170\" x2=\"325\" y2=\"170\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"225\" x2=\"205\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"40\" x2=\"150\" y2=\"225\"/><line x1=\"150\" y1=\"40\" x2=\"205\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"40\" x2=\"325\" y2=\"170\"/><line x1=\"150\" y1=\"40\" x2=\"45\" y2=\"170\"/><line x1=\"150\" y1=\"40\" x2=\"178\" y2=\"182\" stroke-dasharray=\"5 4\"/><text x=\"26\" y=\"172\" font-size=\"15\" stroke=\"none\" fill=\"black\">A</text><text x=\"146\" y=\"246\" font-size=\"15\" stroke=\"none\" fill=\"black\">B</text><text x=\"330\" y=\"172\" font-size=\"15\" stroke=\"none\" fill=\"black\">C</text><text x=\"210\" y=\"136\" font-size=\"15\" stroke=\"none\" fill=\"black\">D</text><text x=\"140\" y=\"32\" font-size=\"15\" stroke=\"none\" fill=\"black\">A′</text><text x=\"182\" y=\"198\" font-size=\"15\" stroke=\"none\" fill=\"black\">O</text></g></svg>",
+   "id": "mock-douyin13-math-suzhou-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-douyin13-math-suzhou",
+   "province": "江苏（苏州）",
+   "score": 17,
+   "source": "抖音第十三批苏州高一数学必修二期末手写解析卷（图f26-f30）第19题",
+   "stem": "如图，已知菱形$ABCD$的边长为$2$，$\\angle DAB=\\frac{\\pi}{3}$，将$\\triangle ABD$沿$BD$翻折至$\\triangle A'BD$。(1)若二面角$A'-BD-C$的余弦值等于$-\\frac{1}{3}$，求三棱锥$A'-BCD$的体积；(2)若二面角$A'-BC-D$的正切值的取值范围是$\\left[\\frac{2\\sqrt{3}}{3},2\\sqrt{3}\\right]$，$A'$，$B$，$C$，$D$在同一个球面上，求该球的表面积的取值范围。（图示转述：菱形$ABCD$边长$2$，$\\angle DAB=\\frac{\\pi}{3}$，$\\triangle ABD$沿对角线$BD$翻折到$A'BD$，$A'$位于平面$BCD$上方）",
+   "subject": "数学",
+   "tags": [
+    "翻折问题",
+    "二面角",
+    "外接球"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

@@ -1,0 +1,574 @@
+{
+ "answerNote": "抖音第十三批数学高三模拟卷一：试卷5页（f01-f05的1320宽图）、参考答案14页（f06-f19的1320宽图）齐全，题号1-19完整，无缺页。卷名《2027年普通高校招生全国统一模拟考试（一）数学》，单选8题40分、多选3题18分、填空3题15分、解答5题77分，合计150分；解答题分项分值题面未标，按13、15、15、17、17分配（合计77分，为推定），时长按高考数学常规记120分钟（题面未标）。逐题独立复算与原答案全部一致：单选1-8为B C C B D D A C；多选9-11为ABC、BCD、BCD；填空12为椭圆标准方程（分母依次为10与6），13为区间(1,+∞)，14为52与4n²+12n+36；解答15无关联、分布列三概率依次为十五分之七、十五分之七、十五分之一、期望五分之三，16二面角余弦为七分之根号21，17为m≥7，18双曲线方程分母为4、定点G(4,0)、面积最小值3√3，19单调递减区间(0,1)、递增区间(1,+∞)、a∈[-2,+∞)、第(3)问不等式成立。无不一致题、无印刷错误跳过题，19题全收。原答案个别字形渲染瑕疵（如第11题根号、第12题2√10、第18题判别式括号）均可由上下文唯一确定，已按原意呈现；第15题答案解析将第(2)问误标为(3)，不影响结论，已按题面编号转录。第10、16题配自绘SVG并在题干作图示转述。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin13-math-gaosan",
+  "province": "全国（模拟）",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2027
+ },
+ "questions": [
+  {
+   "analysis": "由 $x^{2}-x-6<0$ 得 $-2<x<3$，即 $B=\\{x\\mid -2<x<3\\}$；$A=\\{0,1,2,3\\}$，故 $A\\cap B=\\{0,1,2\\}$，选 B。原答案 B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "并集与交集",
+    "一元二次不等式的标准解法",
+    "集合与元素的概念"
+   ],
+   "id": "mock-douyin13-math-gaosan-1",
+   "no": "1",
+   "options": [
+    "A. $\\{1,2\\}$",
+    "B. $\\{0,1,2\\}$",
+    "C. $\\{1,2,3\\}$",
+    "D. $\\{-1,0,1,2\\}$"
+   ],
+   "paperId": "mock-douyin13-math-gaosan",
+   "province": "全国（模拟）",
+   "score": 5,
+   "source": "抖音第十三批数学高三模拟卷一（2027年普通高校招生全国统一模拟考试（一）数学）",
+   "stem": "已知集合 $A=\\{x\\in\\mathbb{N}\\mid 0\\leqslant x\\leqslant 3\\}$，$B=\\{x\\mid x^{2}-x-6<0\\}$，则 $A\\cap B=$（　）",
+   "subject": "数学",
+   "tags": [
+    "集合交集",
+    "一元二次不等式",
+    "自然数集"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "$\\frac{1-\\mathrm{i}}{2+\\mathrm{i}}=\\frac{(1-\\mathrm{i})(2-\\mathrm{i})}{(2+\\mathrm{i})(2-\\mathrm{i})}=\\frac{1-3\\mathrm{i}}{5}=\\frac{1}{5}-\\frac{3}{5}\\mathrm{i}$，虚部为 $-\\frac{3}{5}$，选 C。原答案 C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "复数的代数形式与分类",
+    "共轭复数及其性质"
+   ],
+   "id": "mock-douyin13-math-gaosan-2",
+   "no": "2",
+   "options": [
+    "A. $-3$",
+    "B. $-3\\mathrm{i}$",
+    "C. $-\\frac{3}{5}$",
+    "D. $-\\frac{3}{5}\\mathrm{i}$"
+   ],
+   "paperId": "mock-douyin13-math-gaosan",
+   "province": "全国（模拟）",
+   "score": 5,
+   "source": "抖音第十三批数学高三模拟卷一（2027年普通高校招生全国统一模拟考试（一）数学）",
+   "stem": "复数 $\\frac{1-\\mathrm{i}}{2+\\mathrm{i}}$ 的虚部为（　）",
+   "subject": "数学",
+   "tags": [
+    "复数除法",
+    "虚部",
+    "共轭复数"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "$\\overrightarrow{EF}=\\overrightarrow{EC}+\\overrightarrow{CF}=\\frac{1}{2}\\overrightarrow{DC}+\\frac{1}{3}\\overrightarrow{CB}=\\frac{1}{2}\\overrightarrow{AB}-\\frac{1}{3}\\overrightarrow{AD}$，选 C。原答案 C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "向量的数乘运算",
+    "向量的加法与减法（三角形法则、平行四边形法则）",
+    "平面向量基本定理与基底"
+   ],
+   "id": "mock-douyin13-math-gaosan-3",
+   "no": "3",
+   "options": [
+    "A. $\\overrightarrow{EF}=\\frac{1}{2}\\overrightarrow{AB}+\\frac{1}{3}\\overrightarrow{AD}$",
+    "B. $\\overrightarrow{EF}=\\frac{1}{2}\\overrightarrow{AB}+\\frac{2}{3}\\overrightarrow{AD}$",
+    "C. $\\overrightarrow{EF}=\\frac{1}{2}\\overrightarrow{AB}-\\frac{1}{3}\\overrightarrow{AD}$",
+    "D. $\\overrightarrow{EF}=\\frac{1}{2}\\overrightarrow{AB}-\\frac{2}{3}\\overrightarrow{AD}$"
+   ],
+   "paperId": "mock-douyin13-math-gaosan",
+   "province": "全国（模拟）",
+   "score": 5,
+   "source": "抖音第十三批数学高三模拟卷一（2027年普通高校招生全国统一模拟考试（一）数学）",
+   "stem": "在平行四边形 $ABCD$ 中，$E$ 是 $CD$ 中点，$F$ 是 $BC$ 上靠近 $C$ 的三等分点，则（　）",
+   "subject": "数学",
+   "tags": [
+    "平面向量线性运算",
+    "平行四边形",
+    "中点与三等分点"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "任取两数共 $\\{1,2\\},\\{1,3\\},\\{1,4\\},\\{2,3\\},\\{2,4\\},\\{3,4\\}$ 共 $6$ 种，和为 $5$ 的有 $\\{1,4\\},\\{2,3\\}$ 共 $2$ 种，概率为 $\\frac{2}{6}=\\frac{1}{3}$，选 B。原答案 B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "古典概型的特征与计算公式",
+    "组合与组合数公式",
+    "古典概型的常见模型（摸球、骰子、抽取）"
+   ],
+   "id": "mock-douyin13-math-gaosan-4",
+   "no": "4",
+   "options": [
+    "A. $\\frac{1}{2}$",
+    "B. $\\frac{1}{3}$",
+    "C. $\\frac{1}{6}$",
+    "D. $\\frac{1}{12}$"
+   ],
+   "paperId": "mock-douyin13-math-gaosan",
+   "province": "全国（模拟）",
+   "score": 5,
+   "source": "抖音第十三批数学高三模拟卷一（2027年普通高校招生全国统一模拟考试（一）数学）",
+   "stem": "从 $1,2,3,4$ 这四个数中随机选取两个数，所取两个数之和为 $5$ 的概率是（　）",
+   "subject": "数学",
+   "tags": [
+    "古典概型",
+    "列举法",
+    "组合计数"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "因 $AB\\parallel CD$，所求角即 $\\angle DCE$。$PA\\perp$ 平面 $ABCD$，$AD=CD=2$，$AC=2\\sqrt{2}$，故 $PD=\\sqrt{PA^{2}+AD^{2}}=2\\sqrt{2}$，$PC=\\sqrt{PA^{2}+AC^{2}}=2\\sqrt{3}$，由 $PD^{2}+CD^{2}=PC^{2}$ 得 $\\angle PDC=90^{\\circ}$。$E$ 为 $PD$ 中点，$DE=\\sqrt{2}$，$CE=\\sqrt{CD^{2}+DE^{2}}=\\sqrt{6}$，$\\cos\\angle DCE=\\frac{CD}{CE}=\\frac{2}{\\sqrt{6}}=\\frac{\\sqrt{6}}{3}$，选 D。原答案 D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "异面直线所成的角",
+    "直线与平面垂直的判定与性质",
+    "空间中直线与直线的位置关系（异面直线）"
+   ],
+   "id": "mock-douyin13-math-gaosan-5",
+   "no": "5",
+   "options": [
+    "A. $\\frac{3\\sqrt{6}}{8}$",
+    "B. $\\frac{\\sqrt{6}}{12}$",
+    "C. $\\frac{\\sqrt{6}}{6}$",
+    "D. $\\frac{\\sqrt{6}}{3}$"
+   ],
+   "paperId": "mock-douyin13-math-gaosan",
+   "province": "全国（模拟）",
+   "score": 5,
+   "source": "抖音第十三批数学高三模拟卷一（2027年普通高校招生全国统一模拟考试（一）数学）",
+   "stem": "在四棱锥 $P-ABCD$ 中，$PA\\perp$ 平面 $ABCD$，四边形 $ABCD$ 是正方形，$AB=AP=2$，$E$ 是 $PD$ 的中点，则异面直线 $AB$ 与 $CE$ 所成角的余弦值为（　）",
+   "subject": "数学",
+   "tags": [
+    "异面直线所成角",
+    "线面垂直",
+    "勾股定理",
+    "正方形"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "$g(x)=3\\sin\\left(2x-\\frac{\\pi}{3}+\\varphi\\right)+1$。$g(x)$ 为偶函数，则 $-\\frac{\\pi}{3}+\\varphi=\\frac{\\pi}{2}+k\\pi\\ (k\\in\\mathbb{Z})$，即 $\\varphi=\\frac{5\\pi}{6}+k\\pi$；取 $k=-1$ 得 $\\varphi=-\\frac{\\pi}{6}$，选 D。原答案 D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "三角函数的图像变换（平移与伸缩的两种路径）",
+    "正弦、余弦函数的周期性与奇偶性"
+   ],
+   "id": "mock-douyin13-math-gaosan-6",
+   "no": "6",
+   "options": [
+    "A. $\\frac{\\pi}{6}$",
+    "B. $\\frac{2\\pi}{3}$",
+    "C. $-\\frac{5\\pi}{6}$",
+    "D. $-\\frac{\\pi}{6}$"
+   ],
+   "paperId": "mock-douyin13-math-gaosan",
+   "province": "全国（模拟）",
+   "score": 5,
+   "source": "抖音第十三批数学高三模拟卷一（2027年普通高校招生全国统一模拟考试（一）数学）",
+   "stem": "将函数 $f(x)=3\\sin(2x+\\varphi)+1$ 的图象向右平移 $\\frac{\\pi}{6}$ 个单位长度得到函数 $g(x)$ 的图象，若 $g(x)$ 为偶函数，则 $\\varphi$ 的值可以是（　）",
+   "subject": "数学",
+   "tags": [
+    "三角函数图象平移",
+    "偶函数",
+    "正弦函数对称性"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "$M(-1,0),N(0,1)$；圆 $C_{1}:(x-1)^{2}+y^{2}=1$，圆心 $C_{1}(1,0)$，半径 $r=1$。圆心到直线 $y=x+1$ 的距离 $d=\\frac{|1-0+1|}{\\sqrt{2}}=\\sqrt{2}>r$，直线与圆相离。$\\triangle MNP$ 面积最大时 $P$ 到直线 $MN$ 距离最大，此时 $N,C_{1},P$ 共线且 $PN\\perp MN$，$|PN|=d+r=\\sqrt{2}+1$。$\\overrightarrow{PM}\\cdot\\overrightarrow{PN}=(\\overrightarrow{PN}+\\overrightarrow{NM})\\cdot\\overrightarrow{PN}=|\\overrightarrow{PN}|^{2}=(\\sqrt{2}+1)^{2}=3+2\\sqrt{2}$，选 A。原答案 A，复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "直线与圆的位置关系判断",
+    "圆的标准方程",
+    "数量积的坐标表示与夹角、距离",
+    "两点间距离与点到直线的距离"
+   ],
+   "id": "mock-douyin13-math-gaosan-7",
+   "no": "7",
+   "options": [
+    "A. $3+2\\sqrt{2}$",
+    "B. $3-2\\sqrt{2}$",
+    "C. $1+\\sqrt{2}$",
+    "D. $\\sqrt{2}-1$"
+   ],
+   "paperId": "mock-douyin13-math-gaosan",
+   "province": "全国（模拟）",
+   "score": 5,
+   "source": "抖音第十三批数学高三模拟卷一（2027年普通高校招生全国统一模拟考试（一）数学）",
+   "stem": "直线 $y=x+1$ 与 $x,y$ 轴分别交于 $M,N$ 两点，点 $P$ 在圆 $C_{1}:x^{2}-2x+y^{2}=0$ 上，当 $\\triangle MNP$ 面积最大时，$\\overrightarrow{PM}\\cdot\\overrightarrow{PN}=$（　）",
+   "subject": "数学",
+   "tags": [
+    "直线与圆相离",
+    "点到直线距离",
+    "数量积",
+    "面积最值"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "直线 $AB$ 斜率不存在时 $Q(1,0)$，$|HQ|=\\frac{\\sqrt{101}}{2}$。斜率存在时设 $Q(x_{0},y_{0})$，$AB$ 斜率为 $k$，$A(x_{1},y_{1}),B(x_{2},y_{2})$，两式 $\\frac{x_{1}^{2}}{4}+\\frac{y_{1}^{2}}{20}=1$ 与 $\\frac{x_{2}^{2}}{4}+\\frac{y_{2}^{2}}{20}=1$ 相减整理得 $k\\cdot\\frac{y_{0}}{x_{0}}=-5$（点差法）；又 $\\frac{y_{0}-2}{x_{0}-1}=k$，消去 $k$ 得 $Q$ 的轨迹方程 $(y_{0}-1)^{2}+5\\left(x_{0}-\\frac{1}{2}\\right)^{2}=\\frac{9}{4}$。于是 $|HQ|^{2}=\\left(x_{0}-\\frac{1}{2}\\right)^{2}+(y_{0}-5)^{2}=\\frac{4}{5}y_{0}^{2}-\\frac{48}{5}y_{0}+\\frac{101}{4}$，且 $-\\frac{1}{2}\\leqslant y_{0}\\leqslant\\frac{5}{2}$；该二次函数对称轴为 $y_{0}=6$，故 $y_{0}=-\\frac{1}{2}$ 时 $|HQ|^{2}$ 最大为 $\\frac{121}{4}$，$|HQ|$ 最大为 $\\frac{11}{2}$（此时 $Q\\left(\\frac{1}{2},-\\frac{1}{2}\\right)$，对应直线斜率 $5$，确与椭圆交于两点）。选 C。原答案 C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "椭圆中的弦长与中点弦 *",
+    "求轨迹方程（定义法、直接法、相关点法）",
+    "二次函数在闭区间上的最值",
+    "直线与椭圆的位置关系初步"
+   ],
+   "id": "mock-douyin13-math-gaosan-8",
+   "no": "8",
+   "options": [
+    "A. $\\frac{121}{4}$",
+    "B. $\\frac{101}{4}$",
+    "C. $\\frac{11}{2}$",
+    "D. $\\frac{\\sqrt{101}}{2}$"
+   ],
+   "paperId": "mock-douyin13-math-gaosan",
+   "province": "全国（模拟）",
+   "score": 5,
+   "source": "抖音第十三批数学高三模拟卷一（2027年普通高校招生全国统一模拟考试（一）数学）",
+   "stem": "已知椭圆 $\\frac{x^{2}}{4}+\\frac{y^{2}}{20}=1$，点 $M(1,2)$，过点 $M$ 的直线交椭圆于 $A,B$ 两点，$AB$ 的中点为 $Q$，定点 $H\\left(\\frac{1}{2},5\\right)$，则 $|HQ|$ 的最大值为（　）",
+   "subject": "数学",
+   "tags": [
+    "椭圆中点弦",
+    "点差法",
+    "轨迹方程",
+    "二次函数最值"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "$f(x)$ 图象为开口向上的抛物线，对称轴 $x=1$，在 $[0,1]$ 上单调递减、$[1,3]$ 上单调递增，故 $x=1$ 处取极小值，A 正确、D 错误；$f(1)=-1$ 为最小值，B 正确；$f(0)=0,f(3)=3$，最大值为 $3$，C 正确。选 ABC。原答案 ABC，复算一致。",
+   "answer": "ABC",
+   "checkpointTags": [
+    "二次函数的图像与性质（一元二次型）",
+    "二次函数在闭区间上的最值",
+    "极值的概念与求法"
+   ],
+   "id": "mock-douyin13-math-gaosan-9",
+   "no": "9",
+   "options": [
+    "A. $f(x)$ 在 $x=1$ 处取得极小值",
+    "B. 函数最小值为 $-1$",
+    "C. 函数最大值为 $3$",
+    "D. $f(x)$ 在区间 $[1,3]$ 单调递减"
+   ],
+   "paperId": "mock-douyin13-math-gaosan",
+   "province": "全国（模拟）",
+   "score": 6,
+   "source": "抖音第十三批数学高三模拟卷一（2027年普通高校招生全国统一模拟考试（一）数学）",
+   "stem": "已知函数 $f(x)=x^{2}-2x$，定义域 $x\\in[0,3]$，下列说法正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "二次函数",
+    "极小值",
+    "闭区间最值",
+    "单调性"
+   ],
+   "type": "多选",
+   "year": 2027
+  },
+  {
+   "analysis": "以 $D$ 为原点，$DA,DC,DD_{1}$ 所在直线分别为 $x,y,z$ 轴建系，则 $D(0,0,0),A(2,0,0),B(2,2,0),C(0,2,0),D_{1}(0,0,2),B_{1}(2,2,2),C_{1}(0,2,2)$，$E(1,2,0),F(0,2,1),G(2,2,1)$。A：正方体体积 $8$；$V_{D-EFC}=\\frac{1}{3}S_{\\triangle CEF}\\cdot DC=\\frac{1}{3}\\cdot\\frac{1}{2}\\cdot 2=\\frac{1}{3}$，正方体体积是其 $24$ 倍，A 错误。B：$\\overrightarrow{DE}=(1,2,0),\\overrightarrow{DF}=(0,2,1)$，设平面 $DEF$ 法向量 $\\vec{n}=(x,y,z)$，由 $\\vec{n}\\cdot\\overrightarrow{DE}=x+2y=0$、$\\vec{n}\\cdot\\overrightarrow{DF}=2y+z=0$，取 $y=-1$ 得 $\\vec{n}=(2,-1,2)$；$\\overrightarrow{D_{1}G}=(2,2,-1)$，$\\vec{n}\\cdot\\overrightarrow{D_{1}G}=4-2-2=0$，且 $D_{1}∉$ 平面 $DEF$，故 $D_{1}G\\parallel$ 平面 $DEF$，B 正确。C：$DE=DF=\\sqrt{5},EF=\\sqrt{2}$，$\\triangle DEF$ 底边 $EF$ 上的高为 $\\sqrt{5-\\frac{1}{2}}=\\frac{3\\sqrt{2}}{2}$，截面面积 $\\frac{1}{2}\\cdot\\sqrt{2}\\cdot\\frac{3\\sqrt{2}}{2}=\\frac{3}{2}$，C 正确。D：$V_{C-DEF}=\\frac{1}{3}$；$\\triangle GEF$ 在平面 $y=2$ 上，$S_{\\triangle GEF}=1$，$D$ 到该平面距离为 $2$，$V_{G-DEF}=\\frac{1}{3}\\cdot 1\\cdot 2=\\frac{2}{3}$，体积之比为 $\\frac{1}{2}$，D 正确。选 BCD。原答案 BCD，复算一致。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "空间向量的坐标运算",
+    "法向量的求法",
+    "截面问题（作截面与截面计算）",
+    "柱、锥、台的表面积与体积"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"380\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M70 240 L230 240 L300 195 L300 35 L140 35 L70 80 Z\"/><path d=\"M70 80 L230 80 L230 240 M230 80 L300 35 M140 35 L140 195\" stroke-dasharray=\"5 4\"/><path d=\"M70 240 L140 195 L300 195 M140 195 L230 240\" stroke-dasharray=\"5 4\"/><path d=\"M140 195 L265 217 L300 115 Z\"/><path d=\"M140 35 L230 160\" stroke-dasharray=\"5 4\"/><circle cx=\"265\" cy=\"217\" r=\"3\" fill=\"black\"/><circle cx=\"300\" cy=\"115\" r=\"3\" fill=\"black\"/><circle cx=\"230\" cy=\"160\" r=\"3\" fill=\"black\"/></g><g font-size=\"17\" fill=\"black\" font-style=\"italic\"><text x=\"52\" y=\"255\">A</text><text x=\"228\" y=\"262\">B</text><text x=\"308\" y=\"200\">C</text><text x=\"122\" y=\"200\">D</text><text x=\"42\" y=\"82\">A₁</text><text x=\"236\" y=\"82\">B₁</text><text x=\"306\" y=\"38\">C₁</text><text x=\"126\" y=\"28\">D₁</text><text x=\"268\" y=\"240\">E</text><text x=\"308\" y=\"118\">F</text><text x=\"238\" y=\"163\">G</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"380\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M70 240 L230 240 L300 195 L300 35 L140 35 L70 80 Z\"/><path d=\"M70 80 L230 80 L230 240 M230 80 L300 35 M140 35 L140 195\" stroke-dasharray=\"5 4\"/><path d=\"M70 240 L140 195 L300 195 M140 195 L230 240\" stroke-dasharray=\"5 4\"/><path d=\"M140 195 L265 217 L300 115 Z\"/><path d=\"M140 35 L230 160\" stroke-dasharray=\"5 4\"/><circle cx=\"265\" cy=\"217\" r=\"3\" fill=\"black\"/><circle cx=\"300\" cy=\"115\" r=\"3\" fill=\"black\"/><circle cx=\"230\" cy=\"160\" r=\"3\" fill=\"black\"/></g><g font-size=\"17\" fill=\"black\" font-style=\"italic\"><text x=\"52\" y=\"255\">A</text><text x=\"228\" y=\"262\">B</text><text x=\"308\" y=\"200\">C</text><text x=\"122\" y=\"200\">D</text><text x=\"42\" y=\"82\">A₁</text><text x=\"236\" y=\"82\">B₁</text><text x=\"306\" y=\"38\">C₁</text><text x=\"126\" y=\"28\">D₁</text><text x=\"268\" y=\"240\">E</text><text x=\"308\" y=\"118\">F</text><text x=\"238\" y=\"163\">G</text></g></svg>",
+   "id": "mock-douyin13-math-gaosan-10",
+   "no": "10",
+   "options": [
+    "A. 正方体体积是三棱锥 $D-EFC$ 体积的 $12$ 倍",
+    "B. 直线 $D_{1}G$ 与平面 $DEF$ 平行",
+    "C. 平面 $DEF$ 截正方体所得的截面面积为 $\\frac{3}{2}$",
+    "D. 三棱锥 $C-DEF$ 与三棱锥 $G-DEF$ 的体积之比为 $\\frac{1}{2}$"
+   ],
+   "paperId": "mock-douyin13-math-gaosan",
+   "province": "全国（模拟）",
+   "score": 6,
+   "source": "抖音第十三批数学高三模拟卷一（2027年普通高校招生全国统一模拟考试（一）数学）",
+   "stem": "正方体 $ABCD-A_{1}B_{1}C_{1}D_{1}$ 的棱长为 $2$，$E,F,G$ 分别为 $BC,CC_{1},BB_{1}$ 的中点，则（　）（图示转述：正方体中 $E$ 在底面边 $BC$ 中点、$F$ 在侧棱 $CC_{1}$ 中点、$G$ 在侧棱 $BB_{1}$ 中点，平面 $DEF$ 为截面，虚线为隐藏棱 $AD,DC,DD_{1}$ 及 $D_{1}G$ 等）",
+   "subject": "数学",
+   "tags": [
+    "正方体",
+    "空间向量",
+    "法向量",
+    "线面平行",
+    "截面面积",
+    "棱锥体积比"
+   ],
+   "type": "多选",
+   "year": 2027
+  },
+  {
+   "analysis": "由 $\\sin A=\\cos B=\\sin\\left(\\frac{\\pi}{2}-B\\right)$ 得 $A=\\frac{\\pi}{2}-B$ 或 $A=\\frac{\\pi}{2}+B$；前者给出 $C=\\frac{\\pi}{2}$，与斜三角形矛盾，故 $A=\\frac{\\pi}{2}+B$，$A$ 为钝角，A 错误。由 $A+B+C=\\pi$ 得 $C=\\frac{\\pi}{2}-2B$，$B\\in\\left(0,\\frac{\\pi}{4}\\right)$。B：由正弦定理 $\\frac{a}{\\sin A}=\\frac{b}{\\sin B}$，$a=1$、$\\sin A=\\cos B$，得 $b=\\frac{\\sin B}{\\cos B}=\\tan B$，正确。C：$2\\tan B+\\tan C=2\\tan B+\\frac{1}{\\tan 2B}=2\\tan B+\\frac{1-\\tan^{2}B}{2\\tan B}=\\frac{3}{2}\\tan B+\\frac{1}{2\\tan B}\\geqslant 2\\sqrt{\\frac{3}{4}}=\\sqrt{3}$，当 $\\tan B=\\frac{\\sqrt{3}}{3}$ 时取等，正确。D：$\\cos A+\\cos B+\\cos C=-\\sin B+\\cos B+\\sin 2B$，令 $t=\\sin B-\\cos B\\in(-1,0)$，$\\sin 2B=1-t^{2}$，原式 $=-t+1-t^{2}=-\\left(t+\\frac{1}{2}\\right)^{2}+\\frac{5}{4}\\in\\left(1,\\frac{5}{4}\\right]$，正确。选 BCD。原答案 BCD，复算一致。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "诱导公式与同角关系的综合",
+    "正弦定理",
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "解三角形中的范围与最值问题"
+   ],
+   "id": "mock-douyin13-math-gaosan-11",
+   "no": "11",
+   "options": [
+    "A. $\\triangle ABC$ 为锐角三角形",
+    "B. 若 $a=1$，则 $b=\\tan B$",
+    "C. $2\\tan B+\\tan C$ 的最小值为 $\\sqrt{3}$",
+    "D. $1<\\cos A+\\cos B+\\cos C\\leqslant\\frac{5}{4}$"
+   ],
+   "paperId": "mock-douyin13-math-gaosan",
+   "province": "全国（模拟）",
+   "score": 6,
+   "source": "抖音第十三批数学高三模拟卷一（2027年普通高校招生全国统一模拟考试（一）数学）",
+   "stem": "在斜三角形 $ABC$ 中，角 $A,B,C$ 的对边分别为 $a,b,c$。若 $\\sin A=\\cos B$，则（　）",
+   "subject": "数学",
+   "tags": [
+    "斜三角形",
+    "诱导公式",
+    "正弦定理",
+    "基本不等式",
+    "换元求值域"
+   ],
+   "type": "多选",
+   "year": 2027
+  },
+  {
+   "analysis": "焦点在 $x$ 轴上，设标准方程为 $\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1\\ (a>b>0)$，$c=2$。由椭圆定义 $2a=\\sqrt{\\left(\\frac{5}{2}+2\\right)^{2}+\\left(-\\frac{3}{2}\\right)^{2}}+\\sqrt{\\left(\\frac{5}{2}-2\\right)^{2}+\\left(-\\frac{3}{2}\\right)^{2}}=\\frac{3\\sqrt{10}}{2}+\\frac{\\sqrt{10}}{2}=2\\sqrt{10}$，故 $a=\\sqrt{10}$，$b^{2}=a^{2}-c^{2}=6$，标准方程为 $\\frac{x^{2}}{10}+\\frac{y^{2}}{6}=1$。原答案相同，复算一致。",
+   "answer": "$\\frac{x^{2}}{10}+\\frac{y^{2}}{6}=1$",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "由性质求椭圆方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）"
+   ],
+   "id": "mock-douyin13-math-gaosan-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-douyin13-math-gaosan",
+   "province": "全国（模拟）",
+   "score": 5,
+   "source": "抖音第十三批数学高三模拟卷一（2027年普通高校招生全国统一模拟考试（一）数学）",
+   "stem": "已知椭圆两个焦点分别为 $(-2,0),(2,0)$，且过点 $\\left(\\frac{5}{2},-\\frac{3}{2}\\right)$，则它的标准方程为______。",
+   "subject": "数学",
+   "tags": [
+    "椭圆定义",
+    "焦点",
+    "标准方程"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "令 $g(x)=f(x)-1=\\mathrm{e}^{x}-\\mathrm{e}^{-x}-2\\sin x$，定义域为 $\\mathbb{R}$，$g(-x)=-g(x)$，$g$ 为奇函数；$g'(x)=\\mathrm{e}^{x}+\\mathrm{e}^{-x}-2\\cos x\\geqslant 2-2\\cos x\\geqslant 0$，仅 $x=0$ 时取等号，故 $g$ 在 $\\mathbb{R}$ 上单调递增。不等式化为 $g(2m-1)>-g(m-2)=g(2-m)$，得 $2m-1>2-m$，即 $m>1$，取值范围为 $(1,+\\infty)$。原答案相同，复算一致。",
+   "answer": "$(1,+\\infty)$",
+   "checkpointTags": [
+    "奇偶性与单调性的综合应用",
+    "导数与单调性的关系",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "mock-douyin13-math-gaosan-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin13-math-gaosan",
+   "province": "全国（模拟）",
+   "score": 5,
+   "source": "抖音第十三批数学高三模拟卷一（2027年普通高校招生全国统一模拟考试（一）数学）",
+   "stem": "已知函数 $f(x)=\\mathrm{e}^{x}-\\mathrm{e}^{-x}-2\\sin x+1$，若 $f(2m-1)+f(m-2)>2$，则 $m$ 的取值范围为______。",
+   "subject": "数学",
+   "tags": [
+    "奇函数",
+    "导数判单调",
+    "利用单调性解不等式"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "序列共 $8$ 项，奇数项、偶数项各 $4$ 项。$G_{1}=[3,1,5,3,7,5,9,7]$，$G_{2}=[7,0,9,2,11,4,13,6]$，各项和为 $52$。记 $G_{i}$ 各项和为 $S_{i}$，$i$ 为奇数时 $S_{i}-S_{i-1}=2\\cdot 4-4i=8-4i$，$S_{i+1}-S_{i}=2(i+1)\\cdot 4-4=8i+4$，两轮合计增加 $12+4i$。取 $i=1,3,\\cdots,2n-1$ 累加，$G_{2n}$ 各项和 $=36+\\sum(12+4i)=36+12n+4\\cdot\\frac{n(1+2n-1)}{2}=4n^{2}+12n+36$。原答案 $52$ 与 $4n^{2}+12n+36$，复算一致。",
+   "answer": "$52$；$4n^{2}+12n+36$",
+   "checkpointTags": [
+    "数列的概念与通项公式",
+    "等差数列的前 n 项和公式",
+    "由递推公式求通项（累加、累乘、构造）初步"
+   ],
+   "id": "mock-douyin13-math-gaosan-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-douyin13-math-gaosan",
+   "province": "全国（模拟）",
+   "score": 5,
+   "source": "抖音第十三批数学高三模拟卷一（2027年普通高校招生全国统一模拟考试（一）数学）",
+   "stem": "定义一个简单的加密算法 $A_{i}$，让其在第 $i\\ (i\\in\\mathbb{N}^{*})$ 轮对密钥序列片段进行一次变换，变换规则如下：在第 $i$ 轮变换中，若 $i$ 为奇数，则 $A_{i}$ 将让序列 $G_{i-1}$ 的奇数项的值增加 $2$，偶数项的值减少 $i$；若 $i$ 为偶数，则 $A_{i}$ 将让序列 $G_{i-1}$ 的奇数项的值增加 $2i$，偶数项的值减少 $1$。若初始密钥序列 $G_{0}=[1,2,3,4,5,6,7,8]$，$G_{n}=A_{n}(G_{n-1})\\ (n\\in\\mathbb{N}^{*})$，则加密序列 $G_{2}$ 的所有项之和为______；加密序列 $G_{2n}$ 的所有项之和为______。（用含 $n$ 的式子表示）",
+   "subject": "数学",
+   "tags": [
+    "新定义数列",
+    "奇偶分类",
+    "累加法",
+    "等差数列求和"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "由男生 $5m+5=30$ 得 $m=5$（女生 $40+2m=50$ 亦合），列联表为男中度 $25$、轻度 $5$，女中度 $40$、轻度 $10$。（1）零假设 $H_{0}$：“中度感冒”与性别无关联。$\\chi^{2}=\\frac{80\\cdot(25\\cdot 10-5\\cdot 40)^{2}}{30\\cdot 50\\cdot 65\\cdot 15}=\\frac{16}{117}\\approx 0.137<6.635$，根据小概率值 $\\alpha=0.01$ 的独立性检验，没有充分证据推断 $H_{0}$ 不成立，即“中度感冒”与性别无关联。（2）分层抽样抽 $10$ 名女生，其中中度感冒 $8$ 人、轻度感冒 $2$ 人，$X$ 可取 $0,1,2$。$P(X=0)=\\frac{\\mathrm{C}_{2}^{0}\\mathrm{C}_{8}^{3}}{\\mathrm{C}_{10}^{3}}=\\frac{7}{15}$，$P(X=1)=\\frac{\\mathrm{C}_{2}^{1}\\mathrm{C}_{8}^{2}}{\\mathrm{C}_{10}^{3}}=\\frac{7}{15}$，$P(X=2)=\\frac{\\mathrm{C}_{2}^{2}\\mathrm{C}_{8}^{1}}{\\mathrm{C}_{10}^{3}}=\\frac{1}{15}$，分布列即此三值；$E(X)=0\\cdot\\frac{7}{15}+1\\cdot\\frac{7}{15}+2\\cdot\\frac{1}{15}=\\frac{3}{5}$。原答案相同，复算一致。",
+   "answer": "（1）无关联；（2）$P(X=0)=\\frac{7}{15}$，$P(X=1)=\\frac{7}{15}$，$P(X=2)=\\frac{1}{15}$，$E(X)=\\frac{3}{5}$",
+   "checkpointTags": [
+    "独立性检验的规范答题流程",
+    "独立性检验的基本思想",
+    "分层抽样的样本量分配与总体估计",
+    "离散型随机变量的均值（期望）"
+   ],
+   "id": "mock-douyin13-math-gaosan-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin13-math-gaosan",
+   "province": "全国（模拟）",
+   "score": 13,
+   "source": "抖音第十三批数学高三模拟卷一（2027年普通高校招生全国统一模拟考试（一）数学）",
+   "stem": "秋季是病毒感染的重发季，若感冒超过 $10$ 小时，则称“中度感冒”，否则称为“轻度感冒”。从全校随机抽取 $30$ 个男生和 $50$ 个女生进行调查，得到数据如表所示：男：中度感冒 $5m$ 人、轻度感冒 $5$ 人；女：中度感冒 $40$ 人、轻度感冒 $2m$ 人。（1）根据小概率值 $\\alpha=0.01$ 的独立性检验，判断“中度感冒”与性别是否有关联？（2）现从抽取的 $50$ 个女生中，用分层抽样的方法抽取 $10$ 人，再从这 $10$ 人中随机抽取 $3$ 人，记这 $3$ 人中“轻度感冒”的人数为 $X$，求 $X$ 的分布列和数学期望。附：参考公式 $\\chi^{2}=\\frac{n(ad-bc)^{2}}{(a+b)(c+d)(a+c)(b+d)}$，其中 $n=a+b+c+d$；临界值表：$\\alpha=0.10$ 时 $x_{\\alpha}=2.706$，$\\alpha=0.05$ 时 $3.841$，$\\alpha=0.01$ 时 $6.635$，$\\alpha=0.005$ 时 $7.879$，$\\alpha=0.001$ 时 $10.828$。",
+   "subject": "数学",
+   "tags": [
+    "独立性检验",
+    "列联表",
+    "分层抽样",
+    "超几何分布",
+    "分布列与期望"
+   ],
+   "type": "解答",
+   "year": 2027
+  },
+  {
+   "analysis": "（1）由余弦定理 $BD^{2}=AB^{2}+AD^{2}-2\\cdot AB\\cdot AD\\cos 60^{\\circ}=16+4-8=12$，$BD=2\\sqrt{3}$；又 $AD^{2}+BD^{2}=4+12=16=AB^{2}$，故 $\\angle ADB=90^{\\circ}$，即 $AD\\perp BD$。又 $AD\\perp PB$，$PB\\cap BD=B$，故 $AD\\perp$ 平面 $PBD$；平行四边形中 $BC\\parallel AD$，所以 $BC\\perp$ 平面 $PBD$。（2）设 $AC$ 与 $BD$ 交于 $O$，$PB=PD$ 且 $O$ 为 $BD$ 中点，故 $PO\\perp BD$；由（1）$BC\\perp PO$，得 $PO\\perp$ 平面 $ABCD$。以 $D$ 为原点、$DA$ 方向为 $x$ 轴、$DB$ 方向为 $y$ 轴、竖直方向为 $z$ 轴建系：$D(0,0,0),A(2,0,0),B(0,2\\sqrt{3},0),C(-2,2\\sqrt{3},0),P(0,\\sqrt{3},3)$（$PO=\\sqrt{PB^{2}-OB^{2}}=\\sqrt{12-3}=3$）。$\\overrightarrow{AC}=(-4,2\\sqrt{3},0)$，$\\overrightarrow{PA}=(2,-\\sqrt{3},-3)$，$\\overrightarrow{AD}=(-2,0,0)$。设平面 $PAC$ 法向量 $\\vec{m}=(x,y,z)$，由 $\\vec{m}\\cdot\\overrightarrow{PA}=0$、$\\vec{m}\\cdot\\overrightarrow{AC}=0$ 解得 $\\vec{m}=(\\sqrt{3},2,0)$；设平面 $PAD$ 法向量 $\\vec{n}=(x,y,z)$，由 $\\vec{n}\\cdot\\overrightarrow{PA}=0$、$\\vec{n}\\cdot\\overrightarrow{AD}=0$ 解得 $\\vec{n}=(0,-\\sqrt{3},1)$。二面角 $C-PA-D$ 的平面角 $\\theta$ 满足 $\\cos\\theta=\\left|\\cos\\langle\\vec{n},\\vec{m}\\rangle\\right|=\\frac{2\\sqrt{3}}{2\\cdot\\sqrt{7}}=\\frac{\\sqrt{21}}{7}$。原答案相同，复算一致。",
+   "answer": "（1）见解析；（2）$\\frac{\\sqrt{21}}{7}$",
+   "checkpointTags": [
+    "垂直关系的证明综合",
+    "二面角的向量求法",
+    "法向量的求法",
+    "余弦定理及其推论"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 280\" width=\"380\" height=\"280\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M60 225 L215 225 L315 175 L175 45 L60 225\"/><path d=\"M175 45 L215 225\"/><path d=\"M175 45 L160 175 L315 175 M160 175 L60 225 M60 225 L315 175 M160 175 L215 225\" stroke-dasharray=\"5 4\"/></g><g font-size=\"18\" fill=\"black\" font-style=\"italic\"><text x=\"40\" y=\"235\">A</text><text x=\"212\" y=\"248\">B</text><text x=\"322\" y=\"180\">C</text><text x=\"140\" y=\"172\">D</text><text x=\"170\" y=\"35\">P</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 280\" width=\"380\" height=\"280\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M60 225 L215 225 L315 175 L175 45 L60 225\"/><path d=\"M175 45 L215 225\"/><path d=\"M175 45 L160 175 L315 175 M160 175 L60 225 M60 225 L315 175 M160 175 L215 225\" stroke-dasharray=\"5 4\"/></g><g font-size=\"18\" fill=\"black\" font-style=\"italic\"><text x=\"40\" y=\"235\">A</text><text x=\"212\" y=\"248\">B</text><text x=\"322\" y=\"180\">C</text><text x=\"140\" y=\"172\">D</text><text x=\"170\" y=\"35\">P</text></g></svg>",
+   "id": "mock-douyin13-math-gaosan-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-douyin13-math-gaosan",
+   "province": "全国（模拟）",
+   "score": 15,
+   "source": "抖音第十三批数学高三模拟卷一（2027年普通高校招生全国统一模拟考试（一）数学）",
+   "stem": "如图，四棱锥 $P-ABCD$ 中，底面 $ABCD$ 是平行四边形，$\\angle BAD=60^{\\circ}$，$AB=4$，$AD=2$，$PB=PD=2\\sqrt{3}$，且 $AD\\perp PB$。（1）证明：$BC\\perp$ 平面 $PBD$；（2）求二面角 $C-PA-D$ 的余弦值。（图示转述：底面平行四边形 $ABCD$，$A$ 在左、$B$ 在右下、$C$ 在右、$D$ 在内侧，顶点 $P$ 在上方，虚线为 $PD,DC,AD,AC,BD$ 等隐藏线）",
+   "subject": "数学",
+   "tags": [
+    "线面垂直判定",
+    "余弦定理",
+    "空间直角坐标系",
+    "法向量",
+    "二面角"
+   ],
+   "type": "解答",
+   "year": 2027
+  },
+  {
+   "analysis": "（1）由 $2a_{n+2}=3a_{n+1}-a_{n}$ 得 $2(a_{n+2}-a_{n+1})=a_{n+1}-a_{n}$，即 $2b_{n+1}=b_{n}$；$b_{1}=a_{2}-a_{1}=2\\neq 0$，故 $\\frac{b_{n+1}}{b_{n}}=\\frac{1}{2}$，$\\{b_{n}\\}$ 是首项 $2$、公比 $\\frac{1}{2}$ 的等比数列。（2）$b_{n}=2^{2-n}$。$n\\geqslant 2$ 时 $a_{n}-a_{1}=b_{1}+b_{2}+\\cdots+b_{n-1}=2\\cdot\\frac{1-\\left(\\frac{1}{2}\\right)^{n-1}}{1-\\frac{1}{2}}$，得 $a_{n}=7-2^{3-n}$，$n=1$ 时亦成立。$a_{n}=7-2^{3-n}<7$ 且可任意接近 $7$，故 $a_{n}\\leqslant m$ 对一切 $n$ 成立当且仅当 $m\\geqslant 7$。原答案相同，复算一致。",
+   "answer": "（1）见解析；（2）$m\\geqslant 7$",
+   "checkpointTags": [
+    "等比数列的判定与证明",
+    "由递推关系求通项（构造等差、等比）",
+    "等比数列的前 n 项和公式"
+   ],
+   "id": "mock-douyin13-math-gaosan-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-douyin13-math-gaosan",
+   "province": "全国（模拟）",
+   "score": 15,
+   "source": "抖音第十三批数学高三模拟卷一（2027年普通高校招生全国统一模拟考试（一）数学）",
+   "stem": "已知数列 $\\{a_{n}\\}$ 满足 $a_{1}=3$，$a_{2}=5$，且 $2a_{n+2}=3a_{n+1}-a_{n}$，$n\\in\\mathbb{N}^{*}$。（1）设 $b_{n}=a_{n+1}-a_{n}$，求证：数列 $\\{b_{n}\\}$ 是等比数列；（2）若数列 $\\{a_{n}\\}$ 满足 $a_{n}\\leqslant m\\ (n\\in\\mathbb{N}^{*})$，求实数 $m$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "递推数列",
+    "等比数列判定",
+    "累加法",
+    "数列上界"
+   ],
+   "type": "解答",
+   "year": 2027
+  },
+  {
+   "analysis": "（1）离心率 $\\frac{c}{a}=\\frac{\\sqrt{5}}{2}$，故 $c=\\frac{\\sqrt{5}}{2}a$，$b^{2}=c^{2}-a^{2}=\\frac{1}{4}a^{2}$，$W$ 方程为 $\\frac{x^{2}}{a^{2}}-\\frac{4y^{2}}{a^{2}}=1$；代入 $(4,\\sqrt{3})$ 得 $\\frac{16-12}{a^{2}}=1$，$a^{2}=4$，故 $W:\\frac{x^{2}}{4}-y^{2}=1$。（2）（i）设 $A(x_{1},y_{1}),C(x_{2},y_{2})$，则 $B(x_{1},-y_{1})$，直线 $AM:y=k(x-1)$（$k\\neq 0$，否则 $A,M,C$ 不构成题设交点）。联立 $W$ 得 $(1-4k^{2})x^{2}+8k^{2}x-4k^{2}-4=0$，判别式 $16-48k^{2}>0$，$x_{1}+x_{2}=\\frac{8k^{2}}{4k^{2}-1}$，$x_{1}x_{2}=\\frac{4k^{2}+4}{4k^{2}-1}$。直线 $BC$ 斜率 $\\frac{y_{2}+y_{1}}{x_{2}-x_{1}}$，方程整理为 $y=\\frac{y_{2}+y_{1}}{x_{2}-x_{1}}x-\\frac{x_{1}y_{2}+x_{2}y_{1}}{x_{2}-x_{1}}$；由 $y_{1}+y_{2}=k(x_{1}+x_{2})-2k=\\frac{2k}{4k^{2}-1}$，$x_{1}y_{2}+x_{2}y_{1}=2kx_{1}x_{2}-k(x_{1}+x_{2})=\\frac{8k}{4k^{2}-1}$，得 $y=\\frac{2k}{(x_{2}-x_{1})(4k^{2}-1)}(x-4)$，故直线 $BC$ 过定点 $G(4,0)$。（ii）设 $l:x=my+4$，$E(x_{3},y_{3}),F(x_{4},y_{4})$，联立 $W$ 得 $(m^{2}-4)y^{2}+8my+12=0$，$y_{3}+y_{4}=-\\frac{8m}{m^{2}-4}$，$y_{3}y_{4}=\\frac{12}{m^{2}-4}$；$E,F$ 同在右支要求 $x_{3}+x_{4}=-\\frac{32}{m^{2}-4}>0$，得 $m^{2}\\in[0,4)$。$S_{\\triangle MEF}=\\frac{1}{2}|MG|\\cdot|y_{3}-y_{4}|=\\frac{3}{2}\\sqrt{\\frac{64m^{2}-48(m^{2}-4)}{(m^{2}-4)^{2}}}=6\\sqrt{\\frac{m^{2}+12}{(m^{2}-4)^{2}}}$。令 $t=m^{2}+12\\in[12,16)$，$S_{\\triangle MEF}=6\\sqrt{\\frac{1}{t+\\frac{256}{t}-32}}$；$H(t)=t+\\frac{256}{t}$ 在 $[12,16)$ 上 $H'(t)=1-\\frac{256}{t^{2}}<0$，单调递减，$t=12$（即 $m=0$）时 $H$ 最大、面积最小，最小值为 $3\\sqrt{3}$。原答案相同，复算一致。",
+   "answer": "（1）$\\frac{x^{2}}{4}-y^{2}=1$；（2）（i）定点 $G(4,0)$；（ii）最小值 $3\\sqrt{3}$",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "离心率与渐近线的互求",
+    "直线与圆锥曲线联立与韦达定理",
+    "定点问题"
+   ],
+   "id": "mock-douyin13-math-gaosan-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-douyin13-math-gaosan",
+   "province": "全国（模拟）",
+   "score": 17,
+   "source": "抖音第十三批数学高三模拟卷一（2027年普通高校招生全国统一模拟考试（一）数学）",
+   "stem": "已知双曲线 $W:\\frac{x^{2}}{a^{2}}-\\frac{y^{2}}{b^{2}}=1$ 的离心率为 $\\frac{\\sqrt{5}}{2}$，且经过点 $(4,\\sqrt{3})$。（1）求 $W$ 的方程；（2）已知 $M(1,0)$，若垂直于 $x$ 轴的直线与 $W$ 相交于 $A,B$ 两点，直线 $AM$ 和 $W$ 的另外一个交点为 $C$。（i）求证：直线 $BC$ 过定点 $G$；（ii）过点 $G$ 作直线 $l$ 交 $W$ 的右支于 $E,F$ 两点，求 $\\triangle MEF$ 的面积的最小值。",
+   "subject": "数学",
+   "tags": [
+    "双曲线方程",
+    "离心率",
+    "直线与双曲线联立",
+    "韦达定理",
+    "定点问题",
+    "三角形面积最值"
+   ],
+   "type": "解答",
+   "year": 2027
+  },
+  {
+   "analysis": "（1）$f$ 定义域 $(0,+\\infty)$，$f'(x)=\\frac{2}{x}-\\frac{2}{x^{3}}=\\frac{2x^{2}-2}{x^{3}}$。$0<x<1$ 时 $f'(x)<0$，$f$ 单调递减；$x>1$ 时 $f'(x)>0$，$f$ 单调递增。（2）设 $h(x)=g(x)-\\mathrm{e}^{2x}-ax=\\mathrm{e}^{x}-\\mathrm{e}^{2x}-\\sin x-ax$，$h(0)=0$，$h'(x)=\\mathrm{e}^{x}-2\\mathrm{e}^{2x}-\\cos x-a$，$h'(0)=-2-a$。若 $a<-2$，则 $h'(0)>0$，存在 $\\delta>0$ 使 $x\\in(0,\\delta)$ 时 $h$ 单调递增，$h(x)>h(0)=0$，不合题意。若 $a\\geqslant -2$，则 $h'(x)\\leqslant\\mathrm{e}^{x}-2\\mathrm{e}^{2x}-\\cos x+2<-\\mathrm{e}^{2x}-\\cos x+2=:k(x)$（$x>0$ 时 $\\mathrm{e}^{x}<\\mathrm{e}^{2x}$）；$k'(x)=-2\\mathrm{e}^{2x}+\\sin x<0$，$k$ 单调递减，$k(x)<k(0)=0$，故 $h'(x)<0$，$h(x)<h(0)=0$，合题意。综上 $a\\in[-2,+\\infty)$。（3）由（2）取 $a=-2$，对 $u>0$ 有 $g(u)<\\mathrm{e}^{2u}-2u$；取 $u=\\ln\\frac{1}{t}>0$，右端 $=\\frac{1}{t^{2}}+2\\ln t=f(t)$，故 $f(1-s)=g\\left(\\ln\\frac{1}{t}\\right)<f(t)$。$1-s,t\\in(0,1)$ 且 $f$ 在 $(0,1)$ 上单调递减，得 $1-s>t$。记 $F(x)=f(x)-f'(x)=2\\ln x+\\frac{1}{x^{2}}-\\frac{2}{x}+\\frac{2}{x^{3}}$，$G(x)=g(x)+g'(x)=2\\mathrm{e}^{x}-(\\sin x+\\cos x)$，需证 $F(t)>G(s)$。$x\\in(0,1)$ 时 $F'(x)=\\frac{2}{x}-\\frac{2}{x^{3}}+\\frac{2}{x^{2}}-\\frac{6}{x^{4}}=\\frac{2(x^{3}+x^{2}-x-3)}{x^{4}}<0$（分子在 $(0,1)$ 上小于其在 $x=1$ 处的值 $-2$，因其导数 $3x^{2}+2x-1$ 先负后正、最大值在端点取得），故 $F$ 在 $(0,1)$ 上单调递减，$F(t)>F(1-s)$。再令 $H(x)=F(x)-G(1-x)$，$H(1)=F(1)-G(0)=1-1=0$；$H''(x)=\\frac{24}{x^{5}}-\\frac{2}{x^{2}}+\\frac{6}{x^{4}}-\\frac{4}{x^{3}}-2\\mathrm{e}^{1-x}-\\sin(1-x)-\\cos(1-x)$，$x\\in(0,1)$ 时 $\\frac{24}{x^{5}}-\\frac{4}{x^{3}}\\geqslant 20$、$\\frac{6}{x^{4}}-\\frac{2}{x^{2}}>0$，而 $2\\mathrm{e}^{1-x}+\\sin(1-x)+\\cos(1-x)<2\\mathrm{e}+\\sqrt{2}<7$，故 $H''(x)>0$，$H'$ 单调递增，$H'(x)<H'(1)=-3<0$，$H$ 单调递减，于是 $H(1-s)>H(1)=0$，即 $F(1-s)>G(s)$。综上 $F(t)>F(1-s)>G(s)$，即 $f(t)-f'(t)>g(s)+g'(s)$。原答案相同，复算一致。",
+   "answer": "（1）单调递减区间 $(0,1)$，单调递增区间 $(1,+\\infty)$；（2）$[-2,+\\infty)$；（3）见解析",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "恒成立与能成立问题的导数处理初步",
+    "含参导数综合大题的结构",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "mock-douyin13-math-gaosan-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-douyin13-math-gaosan",
+   "province": "全国（模拟）",
+   "score": 17,
+   "source": "抖音第十三批数学高三模拟卷一（2027年普通高校招生全国统一模拟考试（一）数学）",
+   "stem": "已知函数 $f(x)=2\\ln x+\\frac{1}{x^{2}}$，$g(x)=\\mathrm{e}^{x}-\\sin x$。（1）求 $f(x)$ 的单调区间；（2）当 $x>0$ 时，$g(x)<\\mathrm{e}^{2x}+ax$，求 $a$ 的取值范围；（3）设 $s,t\\in(0,1)$，且 $f(1-s)=g\\left(\\ln\\frac{1}{t}\\right)$，证明：$f(t)-f'(t)>g(s)+g'(s)$。",
+   "subject": "数学",
+   "tags": [
+    "导数单调区间",
+    "含参不等式恒成立",
+    "构造函数",
+    "放缩证明",
+    "复合函数"
+   ],
+   "type": "解答",
+   "year": 2027
+  }
+ ]
+}

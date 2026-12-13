@@ -1,5 +1,5 @@
 {
- "batch": "小红书19批合入（2026-12-13，Victoria明确同意）新增15套/272题（数学95、物理92、化学35、生物50；终查重剔除1题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1060套、结构化1053套/14781题，距25000差10219道。三镜像已同步。语文/地理零新增。",
+ "batch": "抖音13批合入（2026-12-13，Victoria明确同意）新增5套/78题（生物18、化学17、数学38、物理5；终查重剔除10题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1065套、结构化1058套/14859题，距25000差10141道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -32679,24 +32679,179 @@
    "title": "河北八省联考T8联盟高三12月检测物理",
    "totalScore": 100,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin13-bio",
+   "note": "抖音13批合入（双验闸门，终查重后入库18题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（仿真模拟）",
+   "questionCount": 18,
+   "structure": {
+    "objective": 15,
+    "subjective": 3
+   },
+   "structuredFile": "mock-douyin13-bio.json",
+   "subject": "生物",
+   "title": "2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学",
+   "totalScore": 72,
+   "year": 2027
+  },
+  {
+   "answerFile": {
+    "filename": "2027年高三年级七校12月联合学业质量评价·化学（衡水中学、巴蜀中学、绵阳中学、晋城一中、历城二中、襄阳四中、郑州外国语学校联合命题）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin13-chem",
+   "note": "抖音13批合入（双验闸门，终查重后入库17题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2027年高三年级七校12月联合学业质量评价·化学（衡水中学、巴蜀中学、绵阳中学、晋城一中、历城二中、襄阳四中、郑州外国语学校联合命题）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "七校联考",
+   "questionCount": 17,
+   "structure": {
+    "objective": 13,
+    "subjective": 4
+   },
+   "structuredFile": "mock-douyin13-chem.json",
+   "subject": "化学",
+   "title": "2027年高三年级七校12月联合学业质量评价·化学（衡水中学、巴蜀中学、绵阳中学、晋城一中、历城二中、襄阳四中、郑州外国语学校联合命题）",
+   "totalScore": 97,
+   "year": 2027
+  },
+  {
+   "answerFile": {
+    "filename": "2027年普通高校招生全国统一模拟考试（一）数学",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin13-math-gaosan",
+   "note": "抖音13批合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2027年普通高校招生全国统一模拟考试（一）数学",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（模拟）",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-douyin13-math-gaosan.json",
+   "subject": "数学",
+   "title": "2027年普通高校招生全国统一模拟考试（一）数学",
+   "totalScore": 150,
+   "year": 2027
+  },
+  {
+   "answerFile": {
+    "filename": "高一数学试卷（苏州高一数学必修二期末）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-douyin13-math-suzhou",
+   "note": "抖音13批合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高一数学试卷（苏州高一数学必修二期末）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "江苏（苏州）",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-douyin13-math-suzhou.json",
+   "subject": "数学",
+   "title": "高一数学试卷（苏州高一数学必修二期末）",
+   "totalScore": 150,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高三物理试卷（名校教研联盟A卷）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin13-phys-gaosan",
+   "note": "抖音13批合入（双验闸门，终查重后入库5题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高三物理试卷（名校教研联盟A卷）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（高三模拟）",
+   "questionCount": 5,
+   "structure": {
+    "objective": 4,
+    "subjective": 1
+   },
+   "structuredFile": "mock-douyin13-phys-gaosan.json",
+   "subject": "物理",
+   "title": "高三物理试卷（名校教研联盟A卷）",
+   "totalScore": 23,
+   "year": 2026
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 201,
-   "structured": 2551
+   "papers": 202,
+   "structured": 2568
   },
   "数学": {
-   "papers": 255,
-   "structured": 3340
+   "papers": 257,
+   "structured": 3378
   },
   "物理": {
-   "papers": 198,
-   "structured": 2370
+   "papers": 199,
+   "structured": 2375
   },
   "生物": {
-   "papers": 188,
-   "structured": 2435
+   "papers": 189,
+   "structured": 2453
   },
   "英语": {
    "papers": 218,
@@ -32707,11 +32862,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 1060,
+  "papers": 1065,
   "searchIndexEntries": 728,
-  "structuredPapers": 1053,
-  "structuredQuestions": 14781
+  "structuredPapers": 1058,
+  "structuredQuestions": 14859
  },
  "updatedAt": "2026-12-13",
- "version": 104
+ "version": 105
 }

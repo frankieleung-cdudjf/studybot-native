@@ -1,0 +1,557 @@
+{
+ "answerNote": "抖音13批生物仿真模拟卷一：2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学（页脚HN），试卷6页（f41-f46）、参考答案2页（f47-f48），满分100分、75分钟。原卷21题：单选12题×2分、多选4题×4分、非选择5题×12分。逐题独立复算后入库18题（单选1-12、多选13、15、16、非选择17、18、21），入库分值合计72分。跳过3题明示如下，不编造：第14题原答案AC，但按图示链条ERf→MPK36⊣SPCH（SPCH促进保卫细胞形成），D项“高浓度生长素条件下，抑制MPK36表达可促进保卫细胞发育”逻辑上成立，应为ACD，与原答案不一致，跳过；第19题（3）题面问“第一、第三营养级之间的能量传递效率”，按数据第三营养级同化量18、第一营养级同化量426，效率应约4.2%，原答案8.5%实为第一、二营养级之间效率（$\\frac{36}{426}$），题面与答案不一致（疑印刷错误），整题跳过；第20题（3）电泳图F2第一个浓香型个体3号染色体SSR仅有无香型亲本条带（按原答案定位B/b在3号染色体，该个体应为bb无香型），与表型矛盾，且原答案解析对亲本条带上下位置的描述与图面相反，图面与答案不一致，整题跳过。其余18题复算与原答案全部一致：单选1-12为A D B D C D C D C A C D；多选13 B、15 ACD、16 ABD；17、18、21各小问与原答案一致。第2题表内Ca3(PO4)2下标在源图较淡，按化学式补全；第2题D项Na+、NO3-电荷按原答案补全。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin13-bio",
+  "province": "全国（仿真模拟）",
+  "subject": "生物",
+  "totalScore": 100,
+  "year": 2027
+ },
+ "questions": [
+  {
+   "analysis": "HIV为逆转录病毒，RNA中含抗原蛋白基因、逆转录酶基因和入侵T细胞的表面蛋白基因，不含RNA复制酶基因，选A。原答案A，复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "病毒的结构与生活方式",
+    "免疫缺陷病与艾滋病",
+    "中心法则"
+   ],
+   "id": "mock-douyin13-bio-1",
+   "no": "1",
+   "options": [
+    "A. ①②④",
+    "B. ②③④",
+    "C. ①②③",
+    "D. ①③④"
+   ],
+   "paperId": "mock-douyin13-bio",
+   "province": "全国（仿真模拟）",
+   "score": 2,
+   "source": "抖音第十三批生物卷一（2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学，页脚HN，试卷6页+参考答案2页）",
+   "stem": "2025年全球新增艾滋病病毒感染者120万，目前仍有约900万感染者无法获得挽救生命的治疗服务。该病毒含有的基因有①抗原蛋白基因　②逆转录酶基因　③RNA复制酶基因　④人侵T细胞的表面蛋白基因（　）",
+   "subject": "生物",
+   "tags": [
+    "病毒",
+    "HIV",
+    "逆转录"
+   ],
+   "type": "single_choice",
+   "year": 2027
+  },
+  {
+   "analysis": "N是核酸组成元素，A正确；Mg是叶绿素组成元素，B正确；Hoagland营养液不含磷酸盐，适于磷需求量较少的植物，C正确；根细胞吸收Na$^+$和NO$_3^-$均需转运蛋白参与，D错误。原答案D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "细胞中的无机盐及其存在形式",
+    "无机盐的功能实例（Fe、Mg、I、Ca 等）",
+    "主动运输的过程与特点"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 230\" width=\"520\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\"><rect x=\"60\" y=\"30\" width=\"400\" height=\"34\"/><text x=\"260.0\" y=\"52.0\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Sachs：NaCl 0.25，KNO3 1.0，Ca3(PO4)2 0.5，MgSO4·7H2O 0.5</text><rect x=\"60\" y=\"80\" width=\"400\" height=\"34\"/><text x=\"260.0\" y=\"102.0\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Knop：Ca(NO3)2·4H2O 0.8，NaCl 0.1，KNO3 0.2，MgSO4·7H2O 0.2</text><rect x=\"60\" y=\"130\" width=\"400\" height=\"34\"/><text x=\"260.0\" y=\"152.0\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Hoagland：Ca(NO3)2·4H2O 1.18，KNO3 0.51，MgSO4·7H2O 0.49</text><text x=\"260\" y=\"200\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">单位 g/L；未列成分表示不含</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 230\" width=\"520\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\"><rect x=\"60\" y=\"30\" width=\"400\" height=\"34\"/><text x=\"260.0\" y=\"52.0\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Sachs：NaCl 0.25，KNO3 1.0，Ca3(PO4)2 0.5，MgSO4·7H2O 0.5</text><rect x=\"60\" y=\"80\" width=\"400\" height=\"34\"/><text x=\"260.0\" y=\"102.0\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Knop：Ca(NO3)2·4H2O 0.8，NaCl 0.1，KNO3 0.2，MgSO4·7H2O 0.2</text><rect x=\"60\" y=\"130\" width=\"400\" height=\"34\"/><text x=\"260.0\" y=\"152.0\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Hoagland：Ca(NO3)2·4H2O 1.18，KNO3 0.51，MgSO4·7H2O 0.49</text><text x=\"260\" y=\"200\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">单位 g/L；未列成分表示不含</text></g></svg>",
+   "id": "mock-douyin13-bio-2",
+   "no": "2",
+   "options": [
+    "A. Sachs营养液中的N元素可参与细胞中核酸的合成",
+    "B. MgSO$_4$·7H$_2$O可满足植物合成叶绿素进行光合作用",
+    "C. 培养磷元素需求量较少的植物可用Hoagland营养液",
+    "D. 根细胞吸收Na$^+$和NO$_3^-$的过程均无需与转运蛋白结合"
+   ],
+   "paperId": "mock-douyin13-bio",
+   "province": "全国（仿真模拟）",
+   "score": 2,
+   "source": "抖音第十三批生物卷一（2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学，页脚HN，试卷6页+参考答案2页）",
+   "stem": "下表是三种常用植物营养液的配方。下列叙述错误的是（　）（表格转述：成分单位g/L。Sachs营养液：NaCl 0.25、KNO$_3$ 1.0、Ca$_3$(PO$_4$)$_2$ 0.5、MgSO$_4$·7H$_2$O 0.5；Knop营养液：Ca(NO$_3$)$_2$·4H$_2$O 0.8、NaCl 0.1、KNO$_3$ 0.2、MgSO$_4$·7H$_2$O 0.2；Hoagland营养液：Ca(NO$_3$)$_2$·4H$_2$O 1.18、KNO$_3$ 0.51、MgSO$_4$·7H$_2$O 0.49；“—”表示不含相应的物质）",
+   "subject": "生物",
+   "tags": [
+    "无机盐",
+    "营养液",
+    "主动运输"
+   ],
+   "type": "single_choice",
+   "year": 2027
+  },
+  {
+   "analysis": "品系N为AABB，野生型为aabb，F$_1$为AaBb；F$_2$中只有A或只有B者胚胎致死，存活基因型为AABB、AaBB、AABb、AaBb、aabb共5种，比例1∶2∶2∶4∶1，A错误；A基因频率为$\\frac{12}{20}=60\\%$，B正确；F$_2$配子AB∶Ab∶aB∶ab=2∶1∶1∶1，后代存活个体中野生型占$\\frac{1}{19}$，其中雌蚊占$\\frac{1}{38}$，C错误；S基因抑制病毒复制，释放品系N后病毒平均含量逐代降低，D错误。原答案B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "自由组合定律的应用（分支法与概率）",
+    "基因频率与基因型频率的计算",
+    "自交与自由交配的辨析"
+   ],
+   "id": "mock-douyin13-bio-3",
+   "no": "3",
+   "options": [
+    "A. F$_2$个体中有7种基因型",
+    "B. F$_2$个体中A基因频率为60%",
+    "C. 若F$_2$个体自由交配，则后代中野生型雌蚊的比例为$\\frac{1}{19}$",
+    "D. 若将品系N释放，则蚊子体内登革热病毒的平均含量会逐代升高"
+   ],
+   "paperId": "mock-douyin13-bio",
+   "province": "全国（仿真模拟）",
+   "score": 2,
+   "source": "抖音第十三批生物卷一（2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学，页脚HN，试卷6页+参考答案2页）",
+   "stem": "蚊子在叮咬人时传播疾病（如登革热），S基因表达的蛋白能抑制登革热病毒复制。为控制蚊子传播登革热疾病，科研人员将S基因分别与A、B基因构成融合基因，并利用转基因技术将两种融合基因分别插入两对常染色体上，获得纯合的显性突变雄蚊（品系N）。已知只有A或B基因的胚胎致死，让品系N与野生型雌蚊（不含A、B基因）交配获得F$_1$，F$_1$自由交配得F$_2$。下列叙述正确的是（　）",
+   "subject": "生物",
+   "tags": [
+    "自由组合",
+    "致死",
+    "基因频率"
+   ],
+   "type": "single_choice",
+   "year": 2027
+  },
+  {
+   "analysis": "三条相关染色体组合可形成6种配子，其中只含正常Ⅲ号者不含关键基因、无受精能力，故能正常受精者5种，A错误；次级精母细胞中染色体形态可能有3种或4种，B错误；该变异兼有染色体结构变异和数目变异，体细胞染色体数目少1条，C错误；5种可育配子等概率，其中含正常Ⅱ号+正常Ⅲ号者占$\\frac{1}{5}$，子代染色体组成正常者占$\\frac{1}{5}$，D正确。原答案D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "染色体结构变异的类型",
+    "染色体数目变异",
+    "配子中染色体组合的多样性"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 240\" width=\"520\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\"><rect x=\"90\" y=\"50\" width=\"18\" height=\"120\" fill=\"black\"/><rect x=\"150\" y=\"40\" width=\"18\" height=\"140\"/><rect x=\"220\" y=\"40\" width=\"18\" height=\"80\"/><rect x=\"220\" y=\"120\" width=\"18\" height=\"60\" fill=\"black\"/><text x=\"99\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Ⅱ号</text><text x=\"159\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Ⅲ号</text><text x=\"229\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">异常</text><text x=\"160\" y=\"25\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">图1 变异：Ⅱ号长臂片段接至Ⅲ号，小片段消失</text><ellipse cx=\"400\" cy=\"110\" rx=\"85\" ry=\"85\"/><rect x=\"355\" y=\"60\" width=\"16\" height=\"100\" fill=\"black\"/><rect x=\"390\" y=\"45\" width=\"16\" height=\"115\"/><rect x=\"420\" y=\"45\" width=\"16\" height=\"70\"/><rect x=\"420\" y=\"115\" width=\"16\" height=\"45\" fill=\"black\"/><text x=\"400\" y=\"220\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">图2 雄果蝇相关染色体</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 240\" width=\"520\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\"><rect x=\"90\" y=\"50\" width=\"18\" height=\"120\" fill=\"black\"/><rect x=\"150\" y=\"40\" width=\"18\" height=\"140\"/><rect x=\"220\" y=\"40\" width=\"18\" height=\"80\"/><rect x=\"220\" y=\"120\" width=\"18\" height=\"60\" fill=\"black\"/><text x=\"99\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Ⅱ号</text><text x=\"159\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Ⅲ号</text><text x=\"229\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">异常</text><text x=\"160\" y=\"25\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">图1 变异：Ⅱ号长臂片段接至Ⅲ号，小片段消失</text><ellipse cx=\"400\" cy=\"110\" rx=\"85\" ry=\"85\"/><rect x=\"355\" y=\"60\" width=\"16\" height=\"100\" fill=\"black\"/><rect x=\"390\" y=\"45\" width=\"16\" height=\"115\"/><rect x=\"420\" y=\"45\" width=\"16\" height=\"70\"/><rect x=\"420\" y=\"115\" width=\"16\" height=\"45\" fill=\"black\"/><text x=\"400\" y=\"220\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">图2 雄果蝇相关染色体</text></g></svg>",
+   "id": "mock-douyin13-bio-4",
+   "no": "4",
+   "options": [
+    "A. 该果蝇理论上可产生6种能正常受精的配子",
+    "B. 该果蝇的次级精母细胞中染色体形态可能有4种或5种",
+    "C. 该果蝇发生的变异属于染色体结构变异，体细胞中染色体数目正常",
+    "D. 该果蝇与正常果蝇杂交，子代中染色体组成正常的果蝇占$\\frac{1}{5}$"
+   ],
+   "paperId": "mock-douyin13-bio",
+   "province": "全国（仿真模拟）",
+   "score": 2,
+   "source": "抖音第十三批生物卷一（2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学，页脚HN，试卷6页+参考答案2页）",
+   "stem": "研究发现，果蝇的Ⅱ号染色体长臂上有一个关键基因，不含该基因的配子没有受精能力，并且Ⅱ号染色体和Ⅲ号染色体之间可发生如图1所示的变异。现有一只相关染色体组成如图2所示的雄果蝇，假如这三条染色体中，任意配对的两条染色体分离，第三条染色体随机移向细胞任意一极，不考虑其他变异。下列叙述正确的是（　）（图示转述：图1Ⅱ号染色体长臂片段接至Ⅲ号染色体形成异常染色体，小片段消失；图2该雄果蝇含正常Ⅱ号、正常Ⅲ号和异常染色体各一条）",
+   "subject": "生物",
+   "tags": [
+    "染色体变异",
+    "易位",
+    "配子"
+   ],
+   "type": "single_choice",
+   "year": 2027
+  },
+  {
+   "analysis": "碱基编辑实现碱基替换，A正确；引导RNA与靶序列互补配对，B正确；编辑仅改变特定碱基序列，碱基种类未改变，C错误；转录时RNA聚合酶识别并结合启动子，D正确。原答案C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "基因突变的概念与发生时期",
+    "碱基互补配对原则",
+    "转录的过程"
+   ],
+   "id": "mock-douyin13-bio-5",
+   "no": "5",
+   "options": [
+    "A. 对造血干细胞进行碱基编辑时，基因发生了碱基的替换",
+    "B. 引导RNA可通过碱基互补配对精准识别目标DNA序列",
+    "C. 体外对造血干细胞碱基编辑后回输体内，基因的碱基种类发生改变",
+    "D. 基因转录时，RNA聚合酶需识别并结合β-珠蛋白基因的启动子"
+   ],
+   "paperId": "mock-douyin13-bio",
+   "province": "全国（仿真模拟）",
+   "score": 2,
+   "source": "抖音第十三批生物卷一（2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学，页脚HN，试卷6页+参考答案2页）",
+   "stem": "2026年《自然》发表了我国碱基编辑疗法CS-101，碱基编辑技术能对靶位点进行精准碱基编辑，实现C→T或A→G的碱基替换。在体外对造血干细胞进行碱基编辑时，需将碱基编辑器和引导RNA导入细胞，从而精准修复β-珠蛋白基因，治愈β-地中海贫血。下列叙述错误的是（　）",
+   "subject": "生物",
+   "tags": [
+    "碱基编辑",
+    "基因突变",
+    "转录"
+   ],
+   "type": "single_choice",
+   "year": 2027
+  },
+  {
+   "analysis": "杂交与诱变均提供进化原材料，A正确；秋水仙素抑制纺锤体形成使染色体加倍，B正确；人工选择定向改变基因频率，C正确；变异不一定有利、也不一定适应自然环境，D错误。原答案D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "突变和基因重组提供进化的原材料",
+    "二倍体、多倍体与单倍体",
+    "自然选择对种群基因频率的影响"
+   ],
+   "id": "mock-douyin13-bio-6",
+   "no": "6",
+   "options": [
+    "A. 通过人工杂交和诱变育种都能为葡萄的进化提供原材料",
+    "B. 秋水仙素诱导多倍体的原理是抑制纺锤体形成，导致染色体数目加倍",
+    "C. 人工选择定向改变了葡萄种群的基因频率，决定了新品种的进化方向",
+    "D. 葡萄在人工培育过程中发生的变异都是适应自然环境的有利变异"
+   ],
+   "paperId": "mock-douyin13-bio",
+   "province": "全国（仿真模拟）",
+   "score": 2,
+   "source": "抖音第十三批生物卷一（2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学，页脚HN，试卷6页+参考答案2页）",
+   "stem": "科学家通过人工杂交、多倍体育种和辐射诱变等技术，培育出观赏营养价值高、抗病、高产的葡萄品种。下列相关叙述错误的是（　）",
+   "subject": "生物",
+   "tags": [
+    "育种",
+    "进化",
+    "多倍体"
+   ],
+   "type": "single_choice",
+   "year": 2027
+  },
+  {
+   "analysis": "醛固酮由肾上腺皮质合成分泌，A错误；甲状腺激素调节为负反馈，B错误；大脑皮层控制脊髓排尿中枢属分级调节，C正确；交感神经兴奋抑制胃肠蠕动，D错误。原答案C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "水和无机盐平衡的调节（抗利尿激素与醛固酮）",
+    "甲状腺激素分泌的分级调节",
+    "低级中枢与高级中枢的关系（排尿反射）"
+   ],
+   "id": "mock-douyin13-bio-7",
+   "no": "7",
+   "options": [
+    "A. 血浆中钠离子含量过低时，机体会促进垂体合成和分泌大量的醛固酮",
+    "B. 血浆中甲状腺激素含量降低时，可通过正反馈调节促进下丘脑分泌TRH",
+    "C. 机体排尿时，脊髓的排尿中枢受大脑皮层高级中枢的控制属于分级调节",
+    "D. 运动过程中交感神经兴奋使胃肠蠕动加快，有助于消化道内食物的消化吸收"
+   ],
+   "paperId": "mock-douyin13-bio",
+   "province": "全国（仿真模拟）",
+   "score": 2,
+   "source": "抖音第十三批生物卷一（2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学，页脚HN，试卷6页+参考答案2页）",
+   "stem": "下列关于人体生命活动调节的叙述正确的是（　）",
+   "subject": "生物",
+   "tags": [
+    "神经调节",
+    "激素调节",
+    "分级调节"
+   ],
+   "type": "single_choice",
+   "year": 2027
+  },
+  {
+   "analysis": "ADH由下丘脑合成、垂体释放，ADH基因不在垂体细胞表达，A错误；原尿不属于内环境，B错误；ADH经信号转导间接影响相关基因表达，不直接参与，C错误；膜蛋白合成加工与核糖体、内质网等有关，D正确。原答案D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "水和无机盐平衡的调节（抗利尿激素与醛固酮）",
+    "水通道蛋白与转运蛋白",
+    "内质网、高尔基体与核糖体"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 250\" width=\"520\" height=\"250\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\"><rect x=\"30\" y=\"95\" width=\"90\" height=\"40\"/><text x=\"75.0\" y=\"120.0\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">原尿</text><line x1=\"120\" y1=\"115\" x2=\"180\" y2=\"115\"/><path d=\"M180 115 l-7 -4 M180 115 l-7 4\"/><rect x=\"180\" y=\"40\" width=\"150\" height=\"44\"/><text x=\"255.0\" y=\"67.0\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">集合管上皮细胞</text><rect x=\"180\" y=\"150\" width=\"150\" height=\"40\"/><text x=\"255.0\" y=\"175.0\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">水通道蛋白增多</text><line x1=\"255\" y1=\"84\" x2=\"255\" y2=\"150\"/><path d=\"M255 150 l-7 -4 M255 150 l-7 4\"/><rect x=\"390\" y=\"40\" width=\"110\" height=\"40\"/><text x=\"445.0\" y=\"65.0\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">ADH—特异性受体</text><line x1=\"390\" y1=\"80\" x2=\"330\" y2=\"70\"/><path d=\"M330 70 l-7 -4 M330 70 l-7 4\"/><text x=\"255\" y=\"225\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">H2O 经水通道蛋白重吸收回内环境</text><text x=\"430\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">AMP/ATP·酶·囊泡转运</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 250\" width=\"520\" height=\"250\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\"><rect x=\"30\" y=\"95\" width=\"90\" height=\"40\"/><text x=\"75.0\" y=\"120.0\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">原尿</text><line x1=\"120\" y1=\"115\" x2=\"180\" y2=\"115\"/><path d=\"M180 115 l-7 -4 M180 115 l-7 4\"/><rect x=\"180\" y=\"40\" width=\"150\" height=\"44\"/><text x=\"255.0\" y=\"67.0\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">集合管上皮细胞</text><rect x=\"180\" y=\"150\" width=\"150\" height=\"40\"/><text x=\"255.0\" y=\"175.0\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">水通道蛋白增多</text><line x1=\"255\" y1=\"84\" x2=\"255\" y2=\"150\"/><path d=\"M255 150 l-7 -4 M255 150 l-7 4\"/><rect x=\"390\" y=\"40\" width=\"110\" height=\"40\"/><text x=\"445.0\" y=\"65.0\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">ADH—特异性受体</text><line x1=\"390\" y1=\"80\" x2=\"330\" y2=\"70\"/><path d=\"M330 70 l-7 -4 M330 70 l-7 4\"/><text x=\"255\" y=\"225\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">H2O 经水通道蛋白重吸收回内环境</text><text x=\"430\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">AMP/ATP·酶·囊泡转运</text></g></svg>",
+   "id": "mock-douyin13-bio-8",
+   "no": "8",
+   "options": [
+    "A. ADH基因会在人体的垂体细胞中持续表达",
+    "B. ADH与受体结合后会使内环境中的原尿渗透压升高",
+    "C. ADH与受体结合后会直接参与水通道蛋白基因的表达",
+    "D. 膜上水通道蛋白的合成和加工与核糖体、内质网等细胞器有关"
+   ],
+   "paperId": "mock-douyin13-bio",
+   "province": "全国（仿真模拟）",
+   "score": 2,
+   "source": "抖音第十三批生物卷一（2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学，页脚HN，试卷6页+参考答案2页）",
+   "stem": "如图表示抗利尿激素（ADH）促进集合管上皮细胞重吸收原尿中水分的过程。下列叙述正确的是（　）（图示转述：ADH与集合管上皮细胞特异性受体结合，经酶与AMP/ATP等信号促进储存水通道蛋白的囊泡与膜融合，膜上水通道蛋白增多，H$_2$O由原尿侧重吸收）",
+   "subject": "生物",
+   "tags": [
+    "抗利尿激素",
+    "水盐平衡",
+    "水通道蛋白"
+   ],
+   "type": "single_choice",
+   "year": 2027
+  },
+  {
+   "analysis": "组胺由肥大细胞等释放，A错误；浆细胞不能识别过敏原，B错误；避免再次接触过敏原可预防过敏，C正确；过敏反应是免疫防御异常（过强）导致，并非免疫缺陷，D错误。原答案C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "过敏反应",
+    "体液免疫的过程",
+    "免疫系统的功能（免疫防御、自稳、监视）"
+   ],
+   "id": "mock-douyin13-bio-9",
+   "no": "9",
+   "options": [
+    "A. 过敏性鼻炎患者接触过敏原后会促使T细胞释放组胺物质",
+    "B. 过敏性鼻炎患者体内浆细胞识别过敏原后可分泌大量抗体",
+    "C. 过敏性鼻炎患者应注意戴口罩，尽量避免再次接触过敏原",
+    "D. 过敏反应是因患者机体免疫系统对过敏原存在免疫缺陷导致的"
+   ],
+   "paperId": "mock-douyin13-bio",
+   "province": "全国（仿真模拟）",
+   "score": 2,
+   "source": "抖音第十三批生物卷一（2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学，页脚HN，试卷6页+参考答案2页）",
+   "stem": "过敏性鼻炎在各种过敏性疾病中约占50%，临床上发病率高，治愈率低，治疗不及时会产生鼻窦炎、鼻息肉等并发症，给患者的生活和工作产生极大的影响。下列叙述正确的是（　）",
+   "subject": "生物",
+   "tags": [
+    "过敏反应",
+    "免疫失调"
+   ],
+   "type": "single_choice",
+   "year": 2027
+  },
+  {
+   "analysis": "鱼、鸭排遗物可为水稻提供无机盐等物质，不能提供能量，A错误；生态位研究包括栖息地、食物、天敌等，B正确；物种组成更复杂，自我调节能力更强，C正确；共生种养兼顾经济与生态效益，D正确。原答案A，复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "群落的季节性与生态位",
+    "生态平衡与自我调节能力",
+    "生态工程的实例分析"
+   ],
+   "id": "mock-douyin13-bio-10",
+   "no": "10",
+   "options": [
+    "A. 稻田中鱼和鸭的排遗物可为水稻的生长提供物质和能量",
+    "B. 研究稻田中鲤鱼的生态位，需要研究其栖息地、食物、天敌等",
+    "C. 与单一植物水稻的农田相比，该农田的自我调节能力更强",
+    "D. “稻—萍—鱼”共生种养，实现了经济效益和生态效益的双赢"
+   ],
+   "paperId": "mock-douyin13-bio",
+   "province": "全国（仿真模拟）",
+   "score": 2,
+   "source": "抖音第十三批生物卷一（2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学，页脚HN，试卷6页+参考答案2页）",
+   "stem": "以“稻—萍—鱼”和“稻—萍—鸭”模式为例，在同一块农田中实现水稻种植、红萍繁殖与鱼（鸭）养殖的立体组合。下列叙述错误的是（　）",
+   "subject": "生物",
+   "tags": [
+    "生态农业",
+    "生态位",
+    "稳定性"
+   ],
+   "type": "single_choice",
+   "year": 2027
+  },
+  {
+   "analysis": "复性温度与引物长度及G—C含量有关，A正确；引物设计决定扩增特异性，B正确；指示剂指示样品溶液迁移位置，不指示DNA具体位置，C错误；片段越长迁移越慢，D正确。原答案C，复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "PCR 技术",
+    "碱基互补配对原则",
+    "基因工程操作程序的综合分析"
+   ],
+   "id": "mock-douyin13-bio-11",
+   "no": "11",
+   "options": [
+    "A. PCR复性温度与引物的长度及引物中G—C碱基对的相对含量有关",
+    "B. PCR是酶促反应，通过引物的设计可以做到选择性扩增DNA片段",
+    "C. 凝胶载样缓冲液中指示剂的作用是指示DNA分子的具体位置",
+    "D. 同一电场作用下，通常DNA片段越长，在凝胶中迁移速率越慢"
+   ],
+   "paperId": "mock-douyin13-bio",
+   "province": "全国（仿真模拟）",
+   "score": 2,
+   "source": "抖音第十三批生物卷一（2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学，页脚HN，试卷6页+参考答案2页）",
+   "stem": "下列关于“DNA片段的扩增及电泳鉴定”实验的叙述错误的是（　）",
+   "subject": "生物",
+   "tags": [
+    "PCR",
+    "电泳"
+   ],
+   "type": "single_choice",
+   "year": 2027
+  },
+  {
+   "analysis": "酵母菌酿酒温度18～30 ℃并及时排气，A正确；发酵瓶留约$\\frac{1}{3}$空间，B正确；酿酒产CO$_2$、酿醋产乙酸，pH均降低，C正确；醋酸菌酿醋需O$_2$，缺糖时才将乙醇经乙醛转为乙酸，D错误。原答案D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "果酒的制作",
+    "果醋的制作",
+    "发酵与传统发酵技术"
+   ],
+   "id": "mock-douyin13-bio-12",
+   "no": "12",
+   "options": [
+    "A. 酿制果酒阶段，温度应控制在18～30 ℃且及时排气",
+    "B. 将猕猴桃果汁装入发酵瓶中，要留有约$\\frac{1}{3}$的空间",
+    "C. 制取猕猴桃果酒和果醋过程中，发酵液的pH都降低",
+    "D. 醋酸菌在缺少O$_2$时，可直接将乙醇转化为乙醛，再转变为乙酸"
+   ],
+   "paperId": "mock-douyin13-bio",
+   "province": "全国（仿真模拟）",
+   "score": 2,
+   "source": "抖音第十三批生物卷一（2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学，页脚HN，试卷6页+参考答案2页）",
+   "stem": "以猕猴桃为原料酿制的果醋中维生素含量丰富、醋香纯正，生产过程是先酿制果酒再酿制果醋。下列叙述错误的是（　）",
+   "subject": "生物",
+   "tags": [
+    "果酒",
+    "果醋",
+    "发酵"
+   ],
+   "type": "single_choice",
+   "year": 2027
+  },
+  {
+   "analysis": "正常基因酶切得310、118 bp，致病基因得217、118、93 bp；I$_1$、II$_2$为携带者，II$_4$男性患者，遗传病为伴X隐性，A正确；女性发病率$\\frac{1}{2500}$得致病基因频率$\\frac{1}{50}$，人群中携带者（女性杂合子）概率约为$\\frac{1}{2}\\times2\\times\\frac{49}{50}\\times\\frac{1}{50}=1.96\\%$，B错误；II$_3$为正常男性，条带与正常男性II$_1$相同（310、118 bp），C正确；正常女性为携带者概率约$\\frac{2}{51}$，所生男孩患病概率约$\\frac{1}{51}$，D正确。原答案B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "伴 X 染色体隐性遗传（红绿色盲）",
+    "遗传系谱图的分析方法",
+    "基因频率与基因型频率的计算",
+    "PCR 技术"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 255\" width=\"520\" height=\"255\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\"><circle cx=\"90\" cy=\"45\" r=\"16\"/><rect x=\"150\" y=\"29\" width=\"32\" height=\"32\"/><line x1=\"106\" y1=\"45\" x2=\"150\" y2=\"45\"/><path d=\"M128 45 V85 M70 85 H190 M70 85 V105 M128 85 V105 M190 85 V105\"/><circle cx=\"70\" cy=\"121\" r=\"16\"/><rect x=\"112\" y=\"105\" width=\"32\" height=\"32\"/><rect x=\"174\" y=\"105\" width=\"32\" height=\"32\" fill=\"black\"/><rect x=\"8\" y=\"105\" width=\"32\" height=\"32\"/><line x1=\"40\" y1=\"121\" x2=\"54\" y2=\"121\"/><text x=\"90\" y=\"25\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">I₁</text><text x=\"166\" y=\"25\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">I₂</text><text x=\"24\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">II1</text><text x=\"70\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">II2</text><text x=\"128\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">II3</text><text x=\"190\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">II4患者</text><text x=\"110\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">图1 家系</text><text x=\"395\" y=\"235\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">图2 电泳（bp；II3未测）</text><rect x=\"285\" y=\"25\" width=\"220\" height=\"185\"/><text x=\"319\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">I₁</text><rect x=\"305\" y=\"45\" width=\"28\" height=\"9\" fill=\"black\"/><rect x=\"305\" y=\"85\" width=\"28\" height=\"9\" fill=\"black\"/><rect x=\"305\" y=\"150\" width=\"28\" height=\"9\" fill=\"black\"/><rect x=\"305\" y=\"180\" width=\"28\" height=\"9\" fill=\"black\"/><text x=\"361\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">I₂</text><rect x=\"347\" y=\"45\" width=\"28\" height=\"9\" fill=\"black\"/><rect x=\"347\" y=\"150\" width=\"28\" height=\"9\" fill=\"black\"/><text x=\"403\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">II2</text><rect x=\"389\" y=\"45\" width=\"28\" height=\"9\" fill=\"black\"/><rect x=\"389\" y=\"85\" width=\"28\" height=\"9\" fill=\"black\"/><rect x=\"389\" y=\"150\" width=\"28\" height=\"9\" fill=\"black\"/><rect x=\"389\" y=\"180\" width=\"28\" height=\"9\" fill=\"black\"/><text x=\"445\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">II3</text><text x=\"487\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">II4</text><rect x=\"473\" y=\"85\" width=\"28\" height=\"9\" fill=\"black\"/><rect x=\"473\" y=\"150\" width=\"28\" height=\"9\" fill=\"black\"/><rect x=\"473\" y=\"180\" width=\"28\" height=\"9\" fill=\"black\"/><text x=\"268\" y=\"53\" font-size=\"12\" text-anchor=\"end\" stroke=\"none\" fill=\"black\">310</text><text x=\"268\" y=\"93\" font-size=\"12\" text-anchor=\"end\" stroke=\"none\" fill=\"black\">217</text><text x=\"268\" y=\"158\" font-size=\"12\" text-anchor=\"end\" stroke=\"none\" fill=\"black\">118</text><text x=\"268\" y=\"188\" font-size=\"12\" text-anchor=\"end\" stroke=\"none\" fill=\"black\">93</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 255\" width=\"520\" height=\"255\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\"><circle cx=\"90\" cy=\"45\" r=\"16\"/><rect x=\"150\" y=\"29\" width=\"32\" height=\"32\"/><line x1=\"106\" y1=\"45\" x2=\"150\" y2=\"45\"/><path d=\"M128 45 V85 M70 85 H190 M70 85 V105 M128 85 V105 M190 85 V105\"/><circle cx=\"70\" cy=\"121\" r=\"16\"/><rect x=\"112\" y=\"105\" width=\"32\" height=\"32\"/><rect x=\"174\" y=\"105\" width=\"32\" height=\"32\" fill=\"black\"/><rect x=\"8\" y=\"105\" width=\"32\" height=\"32\"/><line x1=\"40\" y1=\"121\" x2=\"54\" y2=\"121\"/><text x=\"90\" y=\"25\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">I₁</text><text x=\"166\" y=\"25\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">I₂</text><text x=\"24\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">II1</text><text x=\"70\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">II2</text><text x=\"128\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">II3</text><text x=\"190\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">II4患者</text><text x=\"110\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">图1 家系</text><text x=\"395\" y=\"235\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">图2 电泳（bp；II3未测）</text><rect x=\"285\" y=\"25\" width=\"220\" height=\"185\"/><text x=\"319\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">I₁</text><rect x=\"305\" y=\"45\" width=\"28\" height=\"9\" fill=\"black\"/><rect x=\"305\" y=\"85\" width=\"28\" height=\"9\" fill=\"black\"/><rect x=\"305\" y=\"150\" width=\"28\" height=\"9\" fill=\"black\"/><rect x=\"305\" y=\"180\" width=\"28\" height=\"9\" fill=\"black\"/><text x=\"361\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">I₂</text><rect x=\"347\" y=\"45\" width=\"28\" height=\"9\" fill=\"black\"/><rect x=\"347\" y=\"150\" width=\"28\" height=\"9\" fill=\"black\"/><text x=\"403\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">II2</text><rect x=\"389\" y=\"45\" width=\"28\" height=\"9\" fill=\"black\"/><rect x=\"389\" y=\"85\" width=\"28\" height=\"9\" fill=\"black\"/><rect x=\"389\" y=\"150\" width=\"28\" height=\"9\" fill=\"black\"/><rect x=\"389\" y=\"180\" width=\"28\" height=\"9\" fill=\"black\"/><text x=\"445\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">II3</text><text x=\"487\" y=\"20\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">II4</text><rect x=\"473\" y=\"85\" width=\"28\" height=\"9\" fill=\"black\"/><rect x=\"473\" y=\"150\" width=\"28\" height=\"9\" fill=\"black\"/><rect x=\"473\" y=\"180\" width=\"28\" height=\"9\" fill=\"black\"/><text x=\"268\" y=\"53\" font-size=\"12\" text-anchor=\"end\" stroke=\"none\" fill=\"black\">310</text><text x=\"268\" y=\"93\" font-size=\"12\" text-anchor=\"end\" stroke=\"none\" fill=\"black\">217</text><text x=\"268\" y=\"158\" font-size=\"12\" text-anchor=\"end\" stroke=\"none\" fill=\"black\">118</text><text x=\"268\" y=\"188\" font-size=\"12\" text-anchor=\"end\" stroke=\"none\" fill=\"black\">93</text></g></svg>",
+   "id": "mock-douyin13-bio-13",
+   "no": "13",
+   "options": [
+    "A. 该遗传病为伴X染色体隐性遗传病",
+    "B. 推测人群中该遗传病致病基因携带者的概率为3.92%",
+    "C. 推测II$_3$个体电泳检测结果与II$_1$条带完全相同",
+    "D. 若II$_4$与正常女性婚配，所生男孩患病概率为$\\frac{1}{51}$"
+   ],
+   "paperId": "mock-douyin13-bio",
+   "province": "全国（仿真模拟）",
+   "score": 4,
+   "source": "抖音第十三批生物卷一（2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学，页脚HN，试卷6页+参考答案2页）",
+   "stem": "某W1基因发生突变而导致一种单基因遗传病，其在女性中的发病率为$\\frac{1}{2500}$。图1是该遗传病患者家系图，图2是该家系成员相关基因中某一片段进行PCR，产物经酶切后电泳的结果（已知正常基因只含一个酶切位点，致病基因含有两个酶切位点）。下列叙述错误的是（　）（图示转述：图1中I$_1$、I$_2$正常，子女II$_2$、II$_3$正常、II$_4$为男性患者，II$_1$为II$_2$配偶；图2条带bp：I$_1$为310、217、118、93，I$_2$为310、118，II$_2$为310、217、118、93，II$_3$未测，II$_4$为217、118、93）",
+   "subject": "生物",
+   "tags": [
+    "伴性遗传",
+    "电泳",
+    "基因频率"
+   ],
+   "type": "multiple_choice",
+   "year": 2027
+  },
+  {
+   "analysis": "协同进化发生在不同物种之间及生物与无机环境之间，同种不同种群之间不构成协同进化，A错误；粪便DNA可用于数量统计与遗传多样性分析，B正确；模型能解析生态位特性，不能准确预测年龄结构和性别比例，C错误；就地保护下种群数量呈“S”形增长并维持稳定，D错误。原答案ACD，复算一致。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "协同进化",
+    "生物多样性的层次与形成",
+    "就地保护与易地保护",
+    "种群数量特征之间的关系"
+   ],
+   "id": "mock-douyin13-bio-15",
+   "no": "15",
+   "options": [
+    "A. 不同黑颈鹤种群之间及生物与无机环境之间协同进化，形成生物多样性",
+    "B. 通过粪便DNA分析不仅可辅助种群数量统计，还可用于分析种群的遗传多样性",
+    "C. 构建“种群—栖息地—食性”模型能准确预测黑颈鹤种群的年龄结构和性别比例",
+    "D. 建立保护区保护黑颈鹤的方式属于就地保护，有利于黑颈鹤种群数量呈“J”形增长"
+   ],
+   "paperId": "mock-douyin13-bio",
+   "province": "全国（仿真模拟）",
+   "score": 4,
+   "source": "抖音第十三批生物卷一（2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学，页脚HN，试卷6页+参考答案2页）",
+   "stem": "黑颈鹤是国家一级保护动物，主要分布于青藏高原和云贵高原，以植物、鱼、螺等为食。在黑颈鹤越冬地建立自然保护区后，其种群数量逐步增加并维持在一定数量。科研人员通过收集粪便进行DNA分析，构建“种群—栖息地—食性”关联模型，以解析其越冬能量供给策略。下列叙述错误的是（　）",
+   "subject": "生物",
+   "tags": [
+    "协同进化",
+    "生物多样性",
+    "就地保护"
+   ],
+   "type": "multiple_choice",
+   "year": 2027
+  },
+  {
+   "analysis": "超数排卵用促性腺激素，A错误；动物细胞培养需95%空气和5% CO$_2$，B错误；雌性内细胞团细胞有丝分裂后期可含4条X染色体，C正确；胚胎移植受体需同期发情处理，受体对胚胎不发生免疫排斥，无需免疫处理，D错误。原答案ABD，复算一致。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "动物细胞培养",
+    "胚胎移植",
+    "有丝分裂中染色体、DNA 数量的变化规律",
+    "干细胞及其应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 220\" width=\"520\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\"><rect x=\"20\" y=\"95\" width=\"80\" height=\"40\"/><text x=\"60.0\" y=\"120.0\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">卵细胞</text><line x1=\"100\" y1=\"115\" x2=\"140\" y2=\"115\"/><path d=\"M140 115 l-7 -4 M140 115 l-7 4\"/><rect x=\"140\" y=\"85\" width=\"130\" height=\"60\"/><text x=\"205.0\" y=\"120.0\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">孤雌胚胎干细胞 phESC</text><line x1=\"270\" y1=\"115\" x2=\"310\" y2=\"115\"/><path d=\"M310 115 l-7 -4 M310 115 l-7 4\"/><rect x=\"310\" y=\"85\" width=\"110\" height=\"60\"/><text x=\"365.0\" y=\"120.0\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">基因编辑具精子特点 phESC</text><line x1=\"420\" y1=\"115\" x2=\"455\" y2=\"115\"/><path d=\"M455 115 l-7 -4 M455 115 l-7 4\"/><text x=\"485\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">甲→孤雌小鼠</text><text x=\"260\" y=\"50\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">激活、培养、转化 → 基因编辑 → 甲 → 孤雌小鼠</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 220\" width=\"520\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\"><rect x=\"20\" y=\"95\" width=\"80\" height=\"40\"/><text x=\"60.0\" y=\"120.0\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">卵细胞</text><line x1=\"100\" y1=\"115\" x2=\"140\" y2=\"115\"/><path d=\"M140 115 l-7 -4 M140 115 l-7 4\"/><rect x=\"140\" y=\"85\" width=\"130\" height=\"60\"/><text x=\"205.0\" y=\"120.0\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">孤雌胚胎干细胞 phESC</text><line x1=\"270\" y1=\"115\" x2=\"310\" y2=\"115\"/><path d=\"M310 115 l-7 -4 M310 115 l-7 4\"/><rect x=\"310\" y=\"85\" width=\"110\" height=\"60\"/><text x=\"365.0\" y=\"120.0\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">基因编辑具精子特点 phESC</text><line x1=\"420\" y1=\"115\" x2=\"455\" y2=\"115\"/><path d=\"M455 115 l-7 -4 M455 115 l-7 4\"/><text x=\"485\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">甲→孤雌小鼠</text><text x=\"260\" y=\"50\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">激活、培养、转化 → 基因编辑 → 甲 → 孤雌小鼠</text></g></svg>",
+   "id": "mock-douyin13-bio-16",
+   "no": "16",
+   "options": [
+    "A. 用雌激素对雌鼠进行超数排卵处理可得到大量卵母细胞",
+    "B. 体外培养phESC细胞时，培养环境中需要95% O$_2$和5% CO$_2$",
+    "C. 甲中的内细胞团细胞在增殖过程中可能出现4条X染色体",
+    "D. 将甲移植到经免疫处理过的雌性小鼠子宫后，还需妊娠检查"
+   ],
+   "paperId": "mock-douyin13-bio",
+   "province": "全国（仿真模拟）",
+   "score": 4,
+   "source": "抖音第十三批生物卷一（2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学，页脚HN，试卷6页+参考答案2页）",
+   "stem": "中国科学院的研究团队利用细胞工程和基因编辑技术，成功培育出世界首例只有双母亲来源的孤雌小鼠，实现了哺乳动物的同性繁殖，实验流程如图所示。下列叙述错误的是（　）（图示转述：卵细胞经激活、培养、转化得孤雌胚胎干细胞（phESC），基因编辑得具精子细胞核特点的phESC，与卵细胞结合形成甲，发育为孤雌小鼠）",
+   "subject": "生物",
+   "tags": [
+    "细胞工程",
+    "胚胎工程",
+    "干细胞"
+   ],
+   "type": "multiple_choice",
+   "year": 2027
+  },
+  {
+   "analysis": "由图L$_0$下施肥组Pn高于N$_0$，与原答案逐项核对一致；色素分离中距滤液细线最近为叶黄素（黄绿色），NADPH用于C$_3$还原，$^{14}$C标记可直接比较C$_3$生成速率。原答案与复算一致。",
+   "answer": "（1）ADP、NADPH、酶等（答两种）；黄绿色；C$_3$的还原；强光下光反应产生的NADPH量大于暗反应的消耗量（或光反应NADP$^+$的消耗量大于暗反应NADP$^+$的生成量）。（2）N$_{15}$和N$_{19}$与N$_0$相比单株Pn均更高，有利于有机物积累；光照强度减弱，使叶肉细胞光反应合成ATP和NADPH减少，导致Pn下降；植物为适应弱光环境，需要合成更多的叶绿素来吸收和转化光能。（3）用$^{14}$C标记CO$_2$，分别将N$_{15}$培养植株与N$_0$培养植株置于相同的饱和光照和适宜$^{14}$CO$_2$浓度条件下，定时检测C$_3$的放射性强度，比较两组C$_3$生成速率。",
+   "checkpointTags": [
+    "光反应阶段",
+    "暗反应阶段（卡尔文循环）",
+    "绿叶中色素的提取和分离实验",
+    "光合作用的反应式与元素追踪"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 240\" width=\"520\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\"><text x=\"80\" y=\"25\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Gs</text><line x1=\"15\" y1=\"190\" x2=\"155\" y2=\"190\"/><line x1=\"15\" y1=\"190\" x2=\"15\" y2=\"40\"/><rect x=\"23\" y=\"114\" width=\"15\" height=\"76\"/><text x=\"30\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N₀</text><rect x=\"45\" y=\"92\" width=\"15\" height=\"98\"/><text x=\"52\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N15</text><rect x=\"67\" y=\"126\" width=\"15\" height=\"64\"/><text x=\"74\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N19</text><rect x=\"89\" y=\"151\" width=\"15\" height=\"39\"/><text x=\"96\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N₀</text><rect x=\"111\" y=\"168\" width=\"15\" height=\"22\"/><text x=\"118\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N15</text><rect x=\"133\" y=\"170\" width=\"15\" height=\"20\"/><text x=\"140\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N19</text><text x=\"53\" y=\"222\" font-size=\"11\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">L₀</text><text x=\"119\" y=\"222\" font-size=\"11\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">L₁</text><text x=\"250\" y=\"25\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Pn</text><line x1=\"185\" y1=\"190\" x2=\"325\" y2=\"190\"/><line x1=\"185\" y1=\"190\" x2=\"185\" y2=\"40\"/><rect x=\"193\" y=\"137\" width=\"15\" height=\"53\"/><text x=\"200\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N₀</text><rect x=\"215\" y=\"103\" width=\"15\" height=\"87\"/><text x=\"222\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N15</text><rect x=\"237\" y=\"128\" width=\"15\" height=\"62\"/><text x=\"244\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N19</text><rect x=\"259\" y=\"140\" width=\"15\" height=\"50\"/><text x=\"266\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N₀</text><rect x=\"281\" y=\"138\" width=\"15\" height=\"52\"/><text x=\"288\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N15</text><rect x=\"303\" y=\"142\" width=\"15\" height=\"48\"/><text x=\"310\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N19</text><text x=\"223\" y=\"222\" font-size=\"11\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">L₀</text><text x=\"289\" y=\"222\" font-size=\"11\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">L₁</text><text x=\"420\" y=\"25\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Ci</text><line x1=\"355\" y1=\"190\" x2=\"495\" y2=\"190\"/><line x1=\"355\" y1=\"190\" x2=\"355\" y2=\"40\"/><rect x=\"363\" y=\"83\" width=\"15\" height=\"107\"/><text x=\"370\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N₀</text><rect x=\"385\" y=\"82\" width=\"15\" height=\"108\"/><text x=\"392\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N15</text><rect x=\"407\" y=\"80\" width=\"15\" height=\"110\"/><text x=\"414\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N19</text><rect x=\"429\" y=\"106\" width=\"15\" height=\"84\"/><text x=\"436\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N₀</text><rect x=\"451\" y=\"90\" width=\"15\" height=\"100\"/><text x=\"458\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N15</text><rect x=\"473\" y=\"96\" width=\"15\" height=\"94\"/><text x=\"480\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N19</text><text x=\"393\" y=\"222\" font-size=\"11\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">L₀</text><text x=\"459\" y=\"222\" font-size=\"11\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">L₁</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 240\" width=\"520\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\"><text x=\"80\" y=\"25\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Gs</text><line x1=\"15\" y1=\"190\" x2=\"155\" y2=\"190\"/><line x1=\"15\" y1=\"190\" x2=\"15\" y2=\"40\"/><rect x=\"23\" y=\"114\" width=\"15\" height=\"76\"/><text x=\"30\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N₀</text><rect x=\"45\" y=\"92\" width=\"15\" height=\"98\"/><text x=\"52\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N15</text><rect x=\"67\" y=\"126\" width=\"15\" height=\"64\"/><text x=\"74\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N19</text><rect x=\"89\" y=\"151\" width=\"15\" height=\"39\"/><text x=\"96\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N₀</text><rect x=\"111\" y=\"168\" width=\"15\" height=\"22\"/><text x=\"118\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N15</text><rect x=\"133\" y=\"170\" width=\"15\" height=\"20\"/><text x=\"140\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N19</text><text x=\"53\" y=\"222\" font-size=\"11\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">L₀</text><text x=\"119\" y=\"222\" font-size=\"11\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">L₁</text><text x=\"250\" y=\"25\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Pn</text><line x1=\"185\" y1=\"190\" x2=\"325\" y2=\"190\"/><line x1=\"185\" y1=\"190\" x2=\"185\" y2=\"40\"/><rect x=\"193\" y=\"137\" width=\"15\" height=\"53\"/><text x=\"200\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N₀</text><rect x=\"215\" y=\"103\" width=\"15\" height=\"87\"/><text x=\"222\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N15</text><rect x=\"237\" y=\"128\" width=\"15\" height=\"62\"/><text x=\"244\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N19</text><rect x=\"259\" y=\"140\" width=\"15\" height=\"50\"/><text x=\"266\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N₀</text><rect x=\"281\" y=\"138\" width=\"15\" height=\"52\"/><text x=\"288\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N15</text><rect x=\"303\" y=\"142\" width=\"15\" height=\"48\"/><text x=\"310\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N19</text><text x=\"223\" y=\"222\" font-size=\"11\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">L₀</text><text x=\"289\" y=\"222\" font-size=\"11\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">L₁</text><text x=\"420\" y=\"25\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Ci</text><line x1=\"355\" y1=\"190\" x2=\"495\" y2=\"190\"/><line x1=\"355\" y1=\"190\" x2=\"355\" y2=\"40\"/><rect x=\"363\" y=\"83\" width=\"15\" height=\"107\"/><text x=\"370\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N₀</text><rect x=\"385\" y=\"82\" width=\"15\" height=\"108\"/><text x=\"392\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N15</text><rect x=\"407\" y=\"80\" width=\"15\" height=\"110\"/><text x=\"414\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N19</text><rect x=\"429\" y=\"106\" width=\"15\" height=\"84\"/><text x=\"436\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N₀</text><rect x=\"451\" y=\"90\" width=\"15\" height=\"100\"/><text x=\"458\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N15</text><rect x=\"473\" y=\"96\" width=\"15\" height=\"94\"/><text x=\"480\" y=\"205\" font-size=\"10\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">N19</text><text x=\"393\" y=\"222\" font-size=\"11\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">L₀</text><text x=\"459\" y=\"222\" font-size=\"11\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">L₁</text></g></svg>",
+   "id": "mock-douyin13-bio-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-douyin13-bio",
+   "province": "全国（仿真模拟）",
+   "score": 12,
+   "source": "抖音第十三批生物卷一（2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学，页脚HN，试卷6页+参考答案2页）",
+   "stem": "（12分）为探究七子花扦插苗移栽定植后遮阴与施肥等常规管理措施对七子花光合作用的影响，以2年生扦插苗为试验对象，设置不遮阴（L$_0$）与遮阴（遮光度60%，L$_1$）；分别不施肥（N$_0$）、施P含量较高的复合肥（N$_{15}$）和K含量较高的复合肥（N$_{19}$），测定苗木叶片瞬时光合指标，包括净光合速率（Pn）、气孔导度（Gs）、胞间CO$_2$浓度（Ci），如图所示。回答下列问题：（图示转述：柱形图约读数，L$_0$下Gs依次约0.27、0.35、0.23，Pn约9.5、15.5、11，Ci约305、310、315；L$_1$下Gs约0.14、0.08、0.07，Pn约9、9.3、8.5，Ci约240、285、270；每组顺序为N$_0$、N$_{15}$、N$_{19}$）\n（1）施含N、P的复合肥有利于与光合作用有关的________（答两种物质）的合成。对七子花扦插苗光合色素进行提取及分离的实验中，距离滤液细线最近的色素带颜色为________。叶肉细胞中NADPH直接参与的反应过程是________。强光下，NADP$^+$不足的原因可能是________。\n（2）相同光照下，施用两种复合肥都能促进其生长，依据是________。L$_1$条件下，各组的Pn均明显下降，主要原因是________。实验检测，与L$_0$相比，L$_1$条件下叶绿素含量增多，其主要原因是________。\n（3）研究发现，在饱和光照和适宜CO$_2$浓度条件下，七子花植株在N$_{15}$条件下固定CO$_2$生成C$_3$的速率比N$_0$更快。使用同位素标记的方法设计实验直接加以验证，简要写出实验思路________。",
+   "subject": "生物",
+   "tags": [
+    "光合作用",
+    "色素分离",
+    "同位素标记"
+   ],
+   "type": "non_choice",
+   "year": 2027
+  },
+  {
+   "analysis": "交感神经兴奋使心跳加快、瞳孔扩张、胃肠蠕动减慢；类固醇经负反馈抑制下丘脑—垂体—性腺轴；实验须设H单独组与H+K组，H单独无效、H增强K降压，故甲=乙>丙>丁。原答案与复算一致。",
+   "answer": "（1）语言、学习与记忆、情绪（答两点）；交感；瞳孔扩张、心跳加快、胃肠蠕动减慢（答两点）。（2）突触；性激素的本质也为类固醇，当外源类固醇含量增多，会加强对下丘脑和垂体的负反馈作用，使得分泌的促性腺激素释放激素和促性腺激素含量减少，影响生殖器官的发育和功能。（3）①辅助剂H；②辅助剂H+药物K；③一段时间后测量各组小鼠的血压变化。预测结果：甲=乙>丙>丁。",
+   "checkpointTags": [
+    "语言功能与言语区",
+    "学习与记忆",
+    "突触的结构",
+    "反馈调节"
+   ],
+   "id": "mock-douyin13-bio-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-douyin13-bio",
+   "province": "全国（仿真模拟）",
+   "score": 12,
+   "source": "抖音第十三批生物卷一（2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学，页脚HN，试卷6页+参考答案2页）",
+   "stem": "（12分）2026年8月16日世界攀岩亚洲青年杯在全南攀岩小镇落下帷幕。中国队在攀石、难度、速度项目共收获8金6银5铜，其中速度赛尽显团队优势，包揽U15男子、U15女子、U17男子三个项目的奖牌。回答下列问题：\n（1）运动员在比赛过程中离不开大脑的协调配合，大脑具有________（答两点）等方面的高级功能。运动员会出现面部发红、呼吸急促等现象，这是________神经活动占据优势的结果，写出此时该神经控制的其他部位器官的变化________（答两点）。\n（2）严禁运动员使用兴奋剂，兴奋剂会对神经系统产生影响，大多是通过________（结构）发挥作用。促进蛋白质合成的类固醇是一种常见兴奋剂，服用过量类固醇药物会影响运动员生殖器官的发育和功能，试从反馈的角度解释上述现象________。\n（3）在热烈气氛的感染下，运动员和观众的血压往往会上升，但血压过高对人体健康有显著影响。研究表明辅助剂H不能直接降低血压但能加强药物K的降压效果。为验证这一结论，科研人员用小鼠进行实验研究，请完善表格中的实验方案并预测实验结果。（表格转述：甲组高血压模型鼠+生理盐水；乙组高血压模型鼠+生理盐水+①________；丙组高血压模型鼠+生理盐水+药物K；丁组高血压模型鼠+生理盐水+②________；检测③________）预测结果：________（用“=”“<”“>”表示血压高低关系）。",
+   "subject": "生物",
+   "tags": [
+    "人脑高级功能",
+    "交感神经",
+    "负反馈",
+    "实验设计"
+   ],
+   "type": "non_choice",
+   "year": 2027
+  },
+  {
+   "analysis": "引物与模板链互补，其序列与编码链5'端八个碱基一致，为TGCTCCAG；载体在T-DNA区用Sac I与Xho I双酶切可定向连接且不破坏卡那霉素抗性基因，故以卡那霉素筛选。原答案与复算一致。",
+   "answer": "（1）化学；疫霉根腐病病原菌产生抗药性。（2）5'-TGCTCCAG-3'；dNTP、耐高温的DNA聚合酶；引物结合到互补DNA链上（复性）。（3）Sac I和Xho I；避免目的基因、载体自身环化或反向连接（保证目的基因与载体正确连接）。（4）卡那霉素；转基因大豆植株接种疫霉根腐病病原菌，一段时间后观察其发病情况。",
+   "checkpointTags": [
+    "限制性内切核酸酶",
+    "PCR 技术",
+    "基因表达载体的构建",
+    "将目的基因导入受体细胞"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 255\" width=\"520\" height=\"255\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\"><circle cx=\"260\" cy=\"125\" r=\"85\"/><path d=\"M205 62 A85 85 0 0 1 320 70\" stroke-width=\"10\"/><text x=\"260\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Ti质粒</text><text x=\"200\" y=\"45\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">卡那霉素抗性基因·启动子</text><text x=\"330\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">SacI BglII XhoI 终止子</text><text x=\"260\" y=\"95\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">T-DNA</text><text x=\"150\" y=\"190\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">四环素抗性基因(BglII)</text><text x=\"260\" y=\"230\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">复制原点</text><text x=\"95\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">NPRI编码链 3'-AAAGATCT……GACCTCGT-5'</text><text x=\"430\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">BglII AGATCT</text><text x=\"430\" y=\"175\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">XhoI CTCGAG</text><text x=\"430\" y=\"200\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">SacI GAGCTC</text><text x=\"430\" y=\"225\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Sau3AI GATC</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 255\" width=\"520\" height=\"255\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\"><circle cx=\"260\" cy=\"125\" r=\"85\"/><path d=\"M205 62 A85 85 0 0 1 320 70\" stroke-width=\"10\"/><text x=\"260\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Ti质粒</text><text x=\"200\" y=\"45\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">卡那霉素抗性基因·启动子</text><text x=\"330\" y=\"55\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">SacI BglII XhoI 终止子</text><text x=\"260\" y=\"95\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">T-DNA</text><text x=\"150\" y=\"190\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">四环素抗性基因(BglII)</text><text x=\"260\" y=\"230\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">复制原点</text><text x=\"95\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">NPRI编码链 3'-AAAGATCT……GACCTCGT-5'</text><text x=\"430\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">BglII AGATCT</text><text x=\"430\" y=\"175\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">XhoI CTCGAG</text><text x=\"430\" y=\"200\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">SacI GAGCTC</text><text x=\"430\" y=\"225\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Sau3AI GATC</text></g></svg>",
+   "id": "mock-douyin13-bio-21",
+   "no": "21",
+   "options": [],
+   "paperId": "mock-douyin13-bio",
+   "province": "全国（仿真模拟）",
+   "score": 12,
+   "source": "抖音第十三批生物卷一（2027年普通高中学业水平选择性考试仿真模拟卷（一）·生物学，页脚HN，试卷6页+参考答案2页）",
+   "stem": "（12分）为培育抗疫霉根腐病（根部变褐腐烂、侧根支根坏死等）大豆新品种，科研人员把NPRI基因导入普通大豆细胞中，部分操作流程及可能用到的限制酶如图所示，回答下列问题：（图示转述：NPRI基因编码链序列3'-AAAGATCT……GACCTCGT-5'；Ti质粒T-DNA区含卡那霉素抗性基因、启动子、Sac I、Bgl II、Xho I酶切位点和终止子，T-DNA外有四环素抗性基因（含Bgl II位点）与复制原点；限制酶识别序列：Bgl II 5'-A↓GATCT-3'，Xho I 5'-C↓TCGAG-3'，Sac I 5'-GAGCT↓C-3'，Sau3A I 5'-↓GATC-3'）\n（1）通过对大豆施用甲霜灵等抗生素抑制疫霉根腐病病原菌的防治方法属于________防治。研究发现，连续使用抗生素会使防治效果下降，分析其原因是________。\n（2）对NPRI基因进行PCR扩增时，其中结合到模板链上的引物前八个碱基序列是________（方向为5'→3'）；扩增时除加入模板、含Mg$^{2+}$的缓冲液、引物外，还需添加________（答两点）；当温度下降到50 ℃时，PCR反应体系中发生的反应阶段是________。\n（3）构建NPRI基因表达载体时，切割载体用到的限制酶有________。与单酶切相比，双酶切的优点是________（答1点）。\n（4）据图分析，转化成功的农杆菌侵染大豆外植体，在含________的培养基中筛选成功转入T-DNA的植物组织。为鉴定转基因大豆植株是否具有抗疫霉根腐病特性，在个体生物学水平上，可采用的方法是________。",
+   "subject": "生物",
+   "tags": [
+    "基因工程",
+    "PCR",
+    "表达载体"
+   ],
+   "type": "non_choice",
+   "year": 2027
+  }
+ ]
+}
