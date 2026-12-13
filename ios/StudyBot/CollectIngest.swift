@@ -36,7 +36,7 @@ var sourceFilename: String = ""
 var sourceURL: String = ""
 var ingestedAtEpochMs: Int64 = 0
 var selfMadeAnswer: Bool = false // 无原答案、自做参考答案时为 true
-var figureNote: String? = nil
+var figureNote: String ? = nil
 var matchExcluded: Bool = false // 图依赖但无图：入库但不进考点匹配池
 
 enum CodingKeys: String, CodingKey {
@@ -50,7 +50,7 @@ stem: String = "", options: [String] = [], answer: String = "",
 analysis: String = "", score: Double = 0, tags: [String] = [],
 checkpointTags: [String] = [], sourceFilename: String = "",
 sourceURL: String = "", ingestedAtEpochMs: Int64 = 0,
-selfMadeAnswer: Bool = false, figureNote: String? = nil,
+selfMadeAnswer: Bool = false, figureNote: String ? = nil,
 matchExcluded: Bool = false) {
 self.id = id; self.subject = subject; self.chapter = chapter
 self.type = type; self.stem = stem; self.options = options
@@ -64,33 +64,33 @@ self.matchExcluded = matchExcluded
 
 init(from decoder: Decoder) throws {
 let c = try decoder.container(keyedBy: CodingKeys.self)
-id = try c.decodeIfPresent(String.self, forKey:.id)?? ""
-subject = try c.decodeIfPresent(String.self, forKey:.subject)?? ""
-chapter = try c.decodeIfPresent(String.self, forKey:.chapter)?? ""
-type = try c.decodeIfPresent(String.self, forKey:.type)?? "解答题"
-stem = try c.decodeIfPresent(String.self, forKey:.stem)?? ""
-options = try c.decodeIfPresent([String].self, forKey:.options)?? []
-answer = try c.decodeIfPresent(String.self, forKey:.answer)?? ""
-analysis = try c.decodeIfPresent(String.self, forKey:.analysis)?? ""
-score = try c.decodeIfPresent(Double.self, forKey:.score)?? 0
-tags = try c.decodeIfPresent([String].self, forKey:.tags)?? []
-checkpointTags = try c.decodeIfPresent([String].self, forKey:.checkpointTags)?? []
-sourceFilename = try c.decodeIfPresent(String.self, forKey:.sourceFilename)?? ""
-sourceURL = try c.decodeIfPresent(String.self, forKey:.sourceURL)?? ""
-ingestedAtEpochMs = try c.decodeIfPresent(Int64.self, forKey:.ingestedAtEpochMs)?? 0
-selfMadeAnswer = try c.decodeIfPresent(Bool.self, forKey:.selfMadeAnswer)?? false
+id = try c.decodeIfPresent(String.self, forKey:.id) ?? ""
+subject = try c.decodeIfPresent(String.self, forKey:.subject) ?? ""
+chapter = try c.decodeIfPresent(String.self, forKey:.chapter) ?? ""
+type = try c.decodeIfPresent(String.self, forKey:.type) ?? "解答题"
+stem = try c.decodeIfPresent(String.self, forKey:.stem) ?? ""
+options = try c.decodeIfPresent([String].self, forKey:.options) ?? []
+answer = try c.decodeIfPresent(String.self, forKey:.answer) ?? ""
+analysis = try c.decodeIfPresent(String.self, forKey:.analysis) ?? ""
+score = try c.decodeIfPresent(Double.self, forKey:.score) ?? 0
+tags = try c.decodeIfPresent([String].self, forKey:.tags) ?? []
+checkpointTags = try c.decodeIfPresent([String].self, forKey:.checkpointTags) ?? []
+sourceFilename = try c.decodeIfPresent(String.self, forKey:.sourceFilename) ?? ""
+sourceURL = try c.decodeIfPresent(String.self, forKey:.sourceURL) ?? ""
+ingestedAtEpochMs = try c.decodeIfPresent(Int64.self, forKey:.ingestedAtEpochMs) ?? 0
+selfMadeAnswer = try c.decodeIfPresent(Bool.self, forKey:.selfMadeAnswer) ?? false
 figureNote = try c.decodeIfPresent(String.self, forKey:.figureNote)
-matchExcluded = try c.decodeIfPresent(Bool.self, forKey:.matchExcluded)?? false
+matchExcluded = try c.decodeIfPresent(Bool.self, forKey:.matchExcluded) ?? false
 }
 
 /// 转统一练习题，进考点匹配池（matchExcluded 由 matchQuestions 过滤）。
 var practiceQuestion: PracticeQuestion {
 var source = "本机搜集"
-if!sourceFilename.isEmpty { source += " · \(sourceFilename)"}
+if !sourceFilename.isEmpty { source += " · \(sourceFilename)"}
 if selfMadeAnswer { source += " · 自做参考答案"}
 return PracticeQuestion(
 id: id, no: nil, subject: subject,
-chapter: chapter.isEmpty? "本机搜集": chapter,
+chapter: chapter.isEmpty ? "本机搜集" : chapter,
 type: type, stem: stem, options: options, answer: answer,
 analysis: analysis, score: score, tags: tags,
 checkpointTags: checkpointTags, source: source,
@@ -141,7 +141,7 @@ var list = load()
 var ids = Set(list.map { $0.id})
 var stems = Set(list.map { normalizedStem($0.stem)})
 var added = 0
-for q in newOnes where!ids.contains(q.id) &&!stems.contains(normalizedStem(q.stem)) {
+for q in newOnes where !ids.contains(q.id) && !stems.contains(normalizedStem(q.stem)) {
 list.append(q); ids.insert(q.id); stems.insert(normalizedStem(q.stem)); added += 1
 }
 if added > 0 { try save(list)}
@@ -179,10 +179,10 @@ let unicodeFractions: [(String, String)] = [
 for (from, to) in unicodeFractions {
 out = out.replacingOccurrences(of: from, with: to)
 }
-// 纯数字斜杠分数 1/2、3.5/2 → \frac{1}{2}；单位 m/s、km/h 不动（非数字开头）。
+// 纯数字斜杠分数 1/2、3.5/2 → \frac{1 }{2}；单位 m/s、km/h 不动（非数字开头）。
 out = replace(pattern: #"(?<![\w.\\])(\d+(?:\.\d+)?)\s*/\s*(\d+(?:\.\d+)?)(?![\w.])"#,
 in: out, template: "\\\\frac{$1}{$2}")
-// 括号式斜杠分数 (a+b)/(c+d) → \frac{a+b}{c+d}
+// 括号式斜杠分数 (a+b)/(c+d) → \frac{a+b }{c+d}
 out = replace(pattern: #"\(([^()]{1,40})\)\s*/\s*\(([^()]{1,40})\)"#,
 in: out, template: "\\\\frac{$1}{$2}")
 return out
@@ -208,11 +208,11 @@ enum CollectIngestError: LocalizedError {
 case unsupportedFile(String)
 case noText(String)
 case badModelJSON(String)
-var errorDescription: String? {
+var errorDescription: String ? {
 switch self {
-case.unsupportedFile(let m): return m
-case.noText(let m): return m
-case.badModelJSON(let m): return m
+case .unsupportedFile(let m): return m
+case .noText(let m): return m
+case .badModelJSON(let m): return m
 }
 }
 }
@@ -261,20 +261,20 @@ progress("「\(record.title)」第 \(idx + 1)/\(chunks.count) 段转录中…")
 let drafts = try await transcribe(chunk: chunk, subject: subject,
 provider: provider, apiKey: apiKey,
 model: model,
-imageBase64: idx == 0? extracted.imageBase64: nil)
+imageBase64: idx == 0 ? extracted.imageBase64 : nil)
 for draft in drafts {
 fileQuestions += 1
-let label = "\(record.title) · 第\(draft.no > 0? "\(draft.no)": "\(fileQuestions)")题"
+let label = "\(record.title) · 第\(draft.no > 0 ? "\(draft.no)" : "\(fileQuestions)")题"
 let outcome = await verifyAndBuild(
 draft: draft, subject: subject, record: record,
 provider: provider, apiKey: apiKey, model: model,
 seenStems: seenStems)
 switch outcome {
-case.ingested(let q, let note):
+case .ingested(let q, let note):
 seenStems.insert(LocalQuestionStore.normalizedStem(q.stem))
 toSave.append(q)
 results.append(CollectItemResult(title: label, ingested: true, reason: note))
-case.skipped(let reason):
+case .skipped(let reason):
 results.append(CollectItemResult(title: label, ingested: false, reason: reason))
 }
 }
@@ -289,7 +289,7 @@ title: record.title, ingested: false,
 reason: "处理失败：\(error.localizedDescription)"))
 }
 }
-if!toSave.isEmpty {
+if !toSave.isEmpty {
 do {
 let added = try LocalQuestionStore.append(toSave)
 if added < toSave.count {
@@ -326,7 +326,7 @@ return Extracted(text: text, imageBase64: nil)
 }
 // 扫描版 PDF：渲染前 6 页走本机 OCR；豆包另附第一页图走视觉。
 var ocrParts: [String] = []
-var firstImageB64: String? = nil
+var firstImageB64: String ? = nil
 for i in 0..<min(doc.pageCount, 6) {
 guard let page = doc.page(at: i) else { continue}
 let bounds = page.bounds(for:.mediaBox)
@@ -357,17 +357,17 @@ guard let image = UIImage(contentsOfFile: url.path) else {
 throw CollectIngestError.noText("图片无法打开")
 }
 let normalized = PhotoSolveService.normalizedImage(image)
-let ocrText = (try? await PhotoSolveService.recognizeText(in: normalized))?? ""
+let ocrText = (try? await PhotoSolveService.recognizeText(in: normalized)) ?? ""
 let b64 = provider == "豆包"
-? PhotoSolveService.jpegData(of: normalized)?.base64EncodedString(): nil
+? PhotoSolveService.jpegData(of: normalized)?.base64EncodedString() : nil
 if ocrText.trimmingCharacters(in:.whitespacesAndNewlines).isEmpty && b64 == nil {
 throw CollectIngestError.noText("图片 OCR 未识别出文字，已跳过（豆包服务商可走视觉看图）")
 }
-return Extracted(text: ocrText.isEmpty? "（请直接看图转录）": ocrText,
+return Extracted(text: ocrText.isEmpty ? "（请直接看图转录）" : ocrText,
 imageBase64: b64)
 }
 if ext == "txt" || ext == "md" {
-let text = (try? String(contentsOf: url, encoding:.utf8))?? ""
+let text = (try? String(contentsOf: url, encoding:.utf8)) ?? ""
 if text.trimmingCharacters(in:.whitespacesAndNewlines).isEmpty {
 throw CollectIngestError.noText("文本文件为空")
 }
@@ -382,15 +382,15 @@ if text.count <= limit { return [text]}
 var chunks: [String] = []
 var current = ""
 for para in text.components(separatedBy: "\n") {
-if current.count + para.count > limit &&!current.isEmpty {
+if current.count + para.count > limit && !current.isEmpty {
 chunks.append(current); current = ""
 }
 current += para + "\n"
 }
-if!current.trimmingCharacters(in:.whitespacesAndNewlines).isEmpty {
+if !current.trimmingCharacters(in:.whitespacesAndNewlines).isEmpty {
 chunks.append(current)
 }
-return chunks.isEmpty? [text]: chunks
+return chunks.isEmpty ? [text] : chunks
 }
 
 // MARK: 第一遍转录
@@ -427,18 +427,18 @@ throw CollectIngestError.badModelJSON("转录结果不是合法 JSON，已跳过
 }
 return arr.map { q in
 var d = Draft()
-d.no = (q["no"] as? NSNumber)?.intValue?? 0
-d.type = q["type"] as? String?? "解答题"
-d.stem = q["stem"] as? String?? ""
-d.options = (q["options"] as? [Any])?.compactMap { $0 as? String}?? []
-d.originalAnswer = q["originalAnswer"] as? String?? ""
-d.analysis = q["analysis"] as? String?? ""
-d.checkpointTags = (q["checkpointTags"] as? [Any])?.compactMap { $0 as? String}?? []
-d.figureDependent = (q["figureDependent"] as? NSNumber)?.boolValue?? false
-d.figureNote = q["figureNote"] as? String?? ""
-d.printingError = (q["printingError"] as? NSNumber)?.boolValue?? false
-d.unclear = (q["unclear"] as? NSNumber)?.boolValue?? false
-d.score = (q["score"] as? NSNumber)?.doubleValue?? 0
+d.no = (q["no"] as? NSNumber)?.intValue ?? 0
+d.type = q["type"] as? String ?? "解答题"
+d.stem = q["stem"] as? String ?? ""
+d.options = (q["options"] as? [Any])?.compactMap { $0 as? String } ?? []
+d.originalAnswer = q["originalAnswer"] as? String ?? ""
+d.analysis = q["analysis"] as? String ?? ""
+d.checkpointTags = (q["checkpointTags"] as? [Any])?.compactMap { $0 as? String } ?? []
+d.figureDependent = (q["figureDependent"] as? NSNumber)?.boolValue ?? false
+d.figureNote = q["figureNote"] as? String ?? ""
+d.printingError = (q["printingError"] as? NSNumber)?.boolValue ?? false
+d.unclear = (q["unclear"] as? NSNumber)?.boolValue ?? false
+d.score = (q["score"] as? NSNumber)?.doubleValue ?? 0
 return d
 }
 }
@@ -462,7 +462,7 @@ return.skipped("与内置题库/本机题库重复，已跳过")
 }
 // 第二遍：只给题干独立求解
 var optionsText = ""
-if!draft.options.isEmpty {
+if !draft.options.isEmpty {
 optionsText = "\n选项：\n" + draft.options.joined(separator: "\n")
 }
 let solvePrompt = "科目：\(subject)。题型：\(draft.type)。请独立求解：\n\n\(stem)\(optionsText)"
@@ -477,29 +477,29 @@ let data = jsonText.data(using:.utf8),
 let obj = try? JSONSerialization.jsonObject(with: data) as? [String: Any] else {
 return.skipped("独立求解结果无法解析，无法核实，已跳过")
 }
-solved = (obj["answer"] as? String?? "",
-obj["analysis"] as? String?? "",
-(obj["solvable"] as? NSNumber)?.boolValue?? true)
+solved = (obj["answer"] as? String ?? "",
+obj["analysis"] as? String ?? "",
+(obj["solvable"] as? NSNumber)?.boolValue ?? true)
 } catch {
 return.skipped("独立求解调用失败（\(error.localizedDescription)），无法核实，已跳过")
 }
-if!solved.solvable || solved.answer.trimmingCharacters(in:.whitespacesAndNewlines).isEmpty {
+if !solved.solvable || solved.answer.trimmingCharacters(in:.whitespacesAndNewlines).isEmpty {
 return.skipped("独立求解判定题干条件不足/无法求解，已跳过")
 }
 let original = draft.originalAnswer.trimmingCharacters(in:.whitespacesAndNewlines)
 let selfMade = original.isEmpty
-if!selfMade &&!answersAgree(original: original, solved: solved.answer, type: draft.type) {
+if !selfMade && !answersAgree(original: original, solved: solved.answer, type: draft.type) {
 return.skipped("答案不一致（原答案「\(original.prefix(40))」vs 独立求解「\(solved.answer.prefix(40))」），无法核实，已跳过")
 }
-let answer = FormulaCleaner.clean(selfMade? solved.answer: original)
+let answer = FormulaCleaner.clean(selfMade ? solved.answer: original)
 var analysis = FormulaCleaner.clean(
 draft.analysis.trimmingCharacters(in:.whitespacesAndNewlines).isEmpty
 ? solved.analysis: draft.analysis)
-if selfMade &&!analysis.contains("自做参考答案") {
+if selfMade && !analysis.contains("自做参考答案") {
 analysis = "" + analysis
 }
 let matchExcluded = draft.figureDependent
-var figureNote: String? = nil
+var figureNote: String ? = nil
 if matchExcluded {
 let note = FormulaCleaner.clean(draft.figureNote.trimmingCharacters(in:.whitespacesAndNewlines))
 figureNote = note.isEmpty
@@ -517,7 +517,7 @@ sourceFilename: record.filename, sourceURL: "",
 ingestedAtEpochMs: Int64(Date().timeIntervalSince1970 * 1000),
 selfMadeAnswer: selfMade, figureNote: figureNote,
 matchExcluded: matchExcluded)
-var note = selfMade? "已入库（自做参考答案）": "已入库（双验一致）"
+var note = selfMade ? "已入库（自做参考答案）" : "已入库（双验一致）"
 if matchExcluded { note += "；图无法恢复，不进考点匹配池"}
 return.ingested(q, note)
 }
@@ -529,7 +529,7 @@ Set(s.uppercased().filter { ("A"..."H").contains($0)})
 }
 if type.contains("选") {
 let a = letters(original), b = letters(solved)
-if!a.isEmpty &&!b.isEmpty { return a == b}
+if !a.isEmpty && !b.isEmpty { return a == b }
 }
 func norm(_ s: String) -> String {
 LocalQuestionStore.normalizedStem(
@@ -571,7 +571,7 @@ private var hasKey: Bool {
 !favorites.apiKey.trimmingCharacters(in:.whitespacesAndNewlines).isEmpty
 }
 private var selectedRecords: [DownloadRecord] {
-pending.filter { selectedIds.contains($0.id) && downloads.isDownloaded(id: $0.id)}
+pending.filter { selectedIds.contains($0.id) && downloads.isDownloaded(id: $0.id) }
 }
 
 var body: some View {
@@ -610,7 +610,7 @@ pendingRow(record)
 }
 }
 Section(header: SBSectionHeader(title: "转录入库")) {
-if!hasKey {
+if !hasKey {
 Label("尚未填写 API Key：可以先搜集下载，但转录入库需先去「我的 → 设置」填自己的 Key（DeepSeek / 豆包），不会假装免费转录。",
 systemImage: "key.slash")
 .font(.subheadline).foregroundStyle(.orange)
@@ -621,7 +621,7 @@ startIngest()
 if running {
 HStack(spacing: 8) {
 ProgressView()
-Text(progressText.isEmpty? "转录中…": progressText)
+Text(progressText.isEmpty ? "转录中…" : progressText)
 }
 .frame(maxWidth:.infinity, minHeight: 44)
 } else {
@@ -637,13 +637,13 @@ Text("用你的 Key 两遍核验：逐题转录 → 独立求解与原答案对�
 Text("本机题库现有 \(localCount) 题（其中图无法恢复、不进匹配池 \(localExcludedCount) 题）。入库题可在考点匹配中搜到，引用次数/收藏/错题与 JSON 备份同样生效。")
 .font(.footnote).foregroundStyle(.secondary)
 }
-if!results.isEmpty {
+if !results.isEmpty {
 Section(header: SBSectionHeader(
 title: "入库结果",
 subtitle: "入库 \(results.filter { $0.ingested}.count) 题 · 跳过 \(results.filter {!$0.ingested}.count) 题")) {
 ForEach(results) { r in
 HStack(alignment:.top, spacing: 10) {
-Image(systemName: r.ingested? "checkmark.circle.fill": "xmark.circle.fill")
+Image(systemName: r.ingested ? "checkmark.circle.fill" : "xmark.circle.fill")
 .foregroundStyle(r.ingested?.green:.orange)
 VStack(alignment:.leading, spacing: 2) {
 Text(r.title).font(.subheadline.weight(.medium))
@@ -664,7 +664,7 @@ Text(r.reason).font(.caption).foregroundStyle(.secondary)
 .onAppear {
 refreshLocalCount()
 if selectedIds.isEmpty {
-selectedIds = Set(pending.filter { downloads.isDownloaded(id: $0.id)}.map { $0.id})
+selectedIds = Set(pending.filter { downloads.isDownloaded(id: $0.id) }.map { $0.id})
 }
 }
 .sheet(isPresented: $showBrowser) {
@@ -673,31 +673,31 @@ BrowserHomeView(initialQuery: CollectIngestService.searchTemplate(subject: subje
 }
 .sbSheetStyle()
 .onDisappear {
-selectedIds.formUnion(pending.filter { downloads.isDownloaded(id: $0.id)}.map { $0.id})
+selectedIds.formUnion(pending.filter { downloads.isDownloaded(id: $0.id) }.map { $0.id})
 }
 }
 .fileImporter(isPresented: $showImporter,
 allowedContentTypes: [.pdf,.image],
 allowsMultipleSelection: true) { result in
 switch result {
-case.success(let urls):
+case .success(let urls):
 var ok = 0
 for url in urls {
-if downloads.registerImportedFile(url) != nil { ok += 1}
+if downloads.registerImportedFile(url) != nil { ok += 1 }
 }
-selectedIds.formUnion(pending.filter { downloads.isDownloaded(id: $0.id)}.map { $0.id})
+selectedIds.formUnion(pending.filter { downloads.isDownloaded(id: $0.id) }.map { $0.id})
 message = ok == urls.count
 ? "已导入 \(ok) 个文件到待入库。"
 : "导入 \(ok)/\(urls.count) 个文件，其余读取失败。"
-case.failure(let error):
+case .failure(let error):
 message = "选择文件失败：\(error.localizedDescription)"
 }
 }
 .alert("搜集入库", isPresented: Binding(
-get: { message != nil}, set: { if!$0 { message = nil}})) {
+get: { message != nil}, set: { if !$0 { message = nil}})) {
 Button("好的", role:.cancel) {}
 } message: {
-Text(message?? "")
+Text(message ?? "")
 }
 }
 
@@ -707,8 +707,8 @@ let done = downloads.isDownloaded(id: record.id)
 let state = downloads.states[record.id]
 HStack(spacing: 12) {
 Button {
-if selectedIds.contains(record.id) { selectedIds.remove(record.id)}
-else if done { selectedIds.insert(record.id)}
+if selectedIds.contains(record.id) { selectedIds.remove(record.id) }
+else if done { selectedIds.insert(record.id) }
 } label: {
 Image(systemName: selectedIds.contains(record.id) && done
 ? "checkmark.circle.fill": "circle")
@@ -726,7 +726,7 @@ if let size = record.size, size > 0 {
 SBChip(text: ByteCountFormatter.string(fromByteCount: Int64(size), countStyle:.file),
 systemImage: "internaldrive", tint:.gray)
 }
-SBChip(text: done? "已下载": (state ==.downloading? "下载中": "未完成"),
+SBChip(text: done ? "已下载" : (state == .downloading ? "下载中" : "未完成"),
 tint: done?.green:.orange)
 }
 }
