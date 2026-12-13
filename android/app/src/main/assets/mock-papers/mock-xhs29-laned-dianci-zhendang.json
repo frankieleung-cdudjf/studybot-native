@@ -1,0 +1,142 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs29-laned-dianci-zhendang",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 30,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "由 $LC$ 振荡电路频率公式 $f=\\frac{1}{2\\pi\\sqrt{LC}}$：电容最小时频率最大，$f_{\\max}=\\frac{1}{2\\pi\\sqrt{30\\times10^{-6}\\times1.2\\times10^{-12}}}\\ \\mathrm{Hz}\\approx2.65\\times10^7\\ \\mathrm{Hz}$；电容最大时频率最小，$f_{\\min}=\\frac{1}{2\\pi\\sqrt{30\\times10^{-6}\\times270\\times10^{-12}}}\\ \\mathrm{Hz}\\approx1.77\\times10^6\\ \\mathrm{Hz}$。故频率范围为 $1.77\\times10^6\\sim2.65\\times10^7\\ \\mathrm{Hz}$。",
+   "answer": "$1.77\\times10^6\\sim2.65\\times10^7\\ \\mathrm{Hz}$",
+   "checkpointTags": [
+    "电磁振荡的周期与频率",
+    "LC振荡电路与振荡的产生"
+   ],
+   "id": "MOCK-XHS29-LANED-DIANCI-ZHENDANG-01",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-xhs29-laned-dianci-zhendang",
+   "province": "全国",
+   "score": 6,
+   "source": "选择性必修二第四章电磁振荡例题与练习",
+   "stem": "在 $LC$ 振荡电路中，线圈 $L$ 的自感系数为 $30\\ \\mu\\mathrm{H}$，可调电容器 $C$ 的可调范围为 $1.2\\sim270\\ \\mathrm{pF}$。求振荡电路的频率范围。",
+   "subject": "物理",
+   "tags": [
+    "选择性必修二·第四章 电磁振荡与电磁波",
+    "LC振荡电路",
+    "振荡频率"
+   ],
+   "type": "计算",
+   "year": 2026
+  },
+  {
+   "analysis": "设振荡周期为 $T$，放电开始时电容器电荷量和电压最大、电流为零。$u$-$t$ 图像为余弦曲线：$t=0$ 时 $|u|$ 最大，$t=\\frac{T}{4}$ 时 $u=0$，$t=\\frac{T}{2}$ 时 $u$ 反向最大，$t=\\frac{3T}{4}$ 时 $u=0$，$t=T$ 时回到初始值。$i$-$t$ 图像为正弦型曲线：$t=0$ 时 $i=0$，放电过程中 $|i|$ 增大，$t=\\frac{T}{4}$ 时 $|i|$ 最大，$t=\\frac{T}{2}$ 时 $i=0$，$t=\\frac{3T}{4}$ 时 $i$ 反向最大，$t=T$ 时 $i=0$。两图像周期相同、相位相差四分之一周期（电流的正负号取决于所取正方向）。",
+   "answer": "见解析：$u$-$t$ 为余弦曲线，$i$-$t$ 为正弦型曲线，二者相位相差四分之一周期",
+   "checkpointTags": [
+    "LC回路的图像问题",
+    "振荡过程中的电荷与电流变化",
+    "LC振荡电路与振荡的产生"
+   ],
+   "id": "MOCK-XHS29-LANED-DIANCI-ZHENDANG-02",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-xhs29-laned-dianci-zhendang",
+   "province": "全国",
+   "score": 6,
+   "source": "选择性必修二第四章电磁振荡例题与练习",
+   "stem": "一个 $LC$ 电路产生电磁振荡。以横坐标轴表示时间，纵坐标轴既表示电流又表示电压，试在同一坐标系内，从某一次放电开始，画出该电路中电流和电容器两极板间电压随时间变化的 $i$-$t$ 图像和 $u$-$t$ 图像。",
+   "subject": "物理",
+   "tags": [
+    "选择性必修二·第四章 电磁振荡与电磁波",
+    "LC振荡电路",
+    "i-t图像",
+    "u-t图像"
+   ],
+   "type": "简答",
+   "year": 2026
+  },
+  {
+   "analysis": "从放电开始计时：$0\\sim\\frac{T}{4}$ 和 $\\frac{T}{2}\\sim\\frac{3T}{4}$ 为放电过程，电场能减小、磁场能增大；$\\frac{T}{4}\\sim\\frac{T}{2}$ 和 $\\frac{3T}{4}\\sim T$ 为充电过程，磁场能减小、电场能增大。电场能最大时（$t=0$、$\\frac{T}{2}$、$T$）电容器电压大小最大、电流为零；磁场能最大时（$t=\\frac{T}{4}$、$\\frac{3T}{4}$）电流大小最大、电容器电压为零。",
+   "answer": "见解析：充电过程电场能增大，放电过程磁场能增大",
+   "checkpointTags": [
+    "振荡过程的能量转化",
+    "振荡过程中的电荷与电流变化",
+    "LC回路的图像问题"
+   ],
+   "id": "MOCK-XHS29-LANED-DIANCI-ZHENDANG-03",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-xhs29-laned-dianci-zhendang",
+   "province": "全国",
+   "score": 6,
+   "source": "选择性必修二第四章电磁振荡例题与练习",
+   "stem": "在上题图像中的一周期内，哪段时间电场能在增大？电场能最大时电流和电压的大小有什么特点？哪段时间磁场能在增大？磁场能最大时电流和电压的大小有什么特点？",
+   "subject": "物理",
+   "tags": [
+    "选择性必修二·第四章 电磁振荡与电磁波",
+    "电磁振荡",
+    "电场能",
+    "磁场能",
+    "能量转化"
+   ],
+   "type": "简答",
+   "year": 2026
+  },
+  {
+   "analysis": "线圈电感 $L$ 不变，由 $f=\\frac{1}{2\\pi\\sqrt{LC}}$ 得 $C\\propto\\frac{1}{f^2}$。频率最小时电容最大、频率最大时电容最小，故 $\\frac{C_{\\max}}{C_{\\min}}=\\left(\\frac{f_{\\max}}{f_{\\min}}\\right)^2=\\left(\\frac{1605}{535}\\right)^2=3^2=9$，即最大电容与最小电容之比为 $9:1$。",
+   "answer": "$9:1$",
+   "checkpointTags": [
+    "电磁振荡的周期与频率",
+    "LC振荡电路与振荡的产生"
+   ],
+   "id": "MOCK-XHS29-LANED-DIANCI-ZHENDANG-04",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-xhs29-laned-dianci-zhendang",
+   "province": "全国",
+   "score": 6,
+   "source": "选择性必修二第四章电磁振荡例题与练习",
+   "stem": "某收音机中的 $LC$ 电路，由固定线圈和可调电容器组成，能够产生 $535\\ \\mathrm{kHz}$ 到 $1605\\ \\mathrm{kHz}$ 的电磁振荡。可调电容器的最大电容和最小电容之比是多少？",
+   "subject": "物理",
+   "tags": [
+    "选择性必修二·第四章 电磁振荡与电磁波",
+    "LC振荡电路",
+    "振荡频率",
+    "电容"
+   ],
+   "type": "计算",
+   "year": 2026
+  },
+  {
+   "analysis": "液面高度降低时，两极板间作为电介质的不导电液体减少，电容 $C$ 减小。电感 $L$ 不变，由 $f=\\frac{1}{2\\pi\\sqrt{LC}}$ 可知振荡频率增大。",
+   "answer": "频率增大",
+   "checkpointTags": [
+    "电磁振荡的周期与频率",
+    "LC振荡电路与振荡的产生"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 320\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"80\" y1=\"60\" x2=\"80\" y2=\"150\"/><line x1=\"80\" y1=\"60\" x2=\"300\" y2=\"60\"/><line x1=\"300\" y1=\"60\" x2=\"300\" y2=\"150\"/><line x1=\"80\" y1=\"150\" x2=\"300\" y2=\"150\"/><text x=\"190\" y=\"45\" text-anchor=\"middle\" font-size=\"15\" fill=\"#222\" stroke=\"none\">电源</text><text x=\"120\" y=\"135\" text-anchor=\"middle\" font-size=\"15\" fill=\"#222\" stroke=\"none\">S</text><text x=\"105\" y=\"120\" text-anchor=\"middle\" font-size=\"15\" fill=\"#222\" stroke=\"none\">a</text><text x=\"140\" y=\"120\" text-anchor=\"middle\" font-size=\"15\" fill=\"#222\" stroke=\"none\">b</text><text x=\"210\" y=\"110\" text-anchor=\"middle\" font-size=\"15\" fill=\"#222\" stroke=\"none\">L</text><text x=\"240\" y=\"145\" text-anchor=\"middle\" font-size=\"15\" fill=\"#222\" stroke=\"none\">C</text><polyline points=\"160,110 175,95 190,110 205,95 220,110 235,95 250,110\"/><circle cx=\"240\" cy=\"235\" r=\"55\"/><line x1=\"228\" y1=\"185\" x2=\"228\" y2=\"285\"/><line x1=\"252\" y1=\"185\" x2=\"252\" y2=\"285\"/><line x1=\"195\" y1=\"215\" x2=\"285\" y2=\"215\" stroke-dasharray=\"4,4\"/><line x1=\"195\" y1=\"235\" x2=\"285\" y2=\"235\" stroke-dasharray=\"4,4\"/><line x1=\"195\" y1=\"255\" x2=\"285\" y2=\"255\" stroke-dasharray=\"4,4\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 320\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"80\" y1=\"60\" x2=\"80\" y2=\"150\"/><line x1=\"80\" y1=\"60\" x2=\"300\" y2=\"60\"/><line x1=\"300\" y1=\"60\" x2=\"300\" y2=\"150\"/><line x1=\"80\" y1=\"150\" x2=\"300\" y2=\"150\"/><text x=\"190\" y=\"45\" text-anchor=\"middle\" font-size=\"15\" fill=\"#222\" stroke=\"none\">电源</text><text x=\"120\" y=\"135\" text-anchor=\"middle\" font-size=\"15\" fill=\"#222\" stroke=\"none\">S</text><text x=\"105\" y=\"120\" text-anchor=\"middle\" font-size=\"15\" fill=\"#222\" stroke=\"none\">a</text><text x=\"140\" y=\"120\" text-anchor=\"middle\" font-size=\"15\" fill=\"#222\" stroke=\"none\">b</text><text x=\"210\" y=\"110\" text-anchor=\"middle\" font-size=\"15\" fill=\"#222\" stroke=\"none\">L</text><text x=\"240\" y=\"145\" text-anchor=\"middle\" font-size=\"15\" fill=\"#222\" stroke=\"none\">C</text><polyline points=\"160,110 175,95 190,110 205,95 220,110 235,95 250,110\"/><circle cx=\"240\" cy=\"235\" r=\"55\"/><line x1=\"228\" y1=\"185\" x2=\"228\" y2=\"285\"/><line x1=\"252\" y1=\"185\" x2=\"252\" y2=\"285\"/><line x1=\"195\" y1=\"215\" x2=\"285\" y2=\"215\" stroke-dasharray=\"4,4\"/><line x1=\"195\" y1=\"235\" x2=\"285\" y2=\"235\" stroke-dasharray=\"4,4\"/><line x1=\"195\" y1=\"255\" x2=\"285\" y2=\"255\" stroke-dasharray=\"4,4\"/></svg>",
+   "id": "MOCK-XHS29-LANED-DIANCI-ZHENDANG-05",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-xhs29-laned-dianci-zhendang",
+   "province": "全国",
+   "score": 6,
+   "source": "选择性必修二第四章电磁振荡例题与练习",
+   "stem": "为了测量储罐中不导电液体的高度，将与储罐外壳绝缘的两块平行金属板构成的电容 $C$ 置于储罐中，电容 $C$ 可通过开关 S 与电感 $L$ 或电源相连，如图所示。当开关从 $a$ 拨到 $b$ 时，由电感 $L$ 与电容 $C$ 构成的回路中产生振荡电流。现知道平行板电容器极板面积一定、两极板间距离一定的条件下，平行板电容器的电容与两极板间是否有电介质存在着确定的关系，当两极板间充入电介质时，电容增大。问：当储罐内的液面高度降低时，所测得的 $LC$ 回路振荡电流的频率如何变化？",
+   "subject": "物理",
+   "tags": [
+    "选择性必修二·第四章 电磁振荡与电磁波",
+    "LC振荡电路",
+    "电容",
+    "液位测量",
+    "振荡频率"
+   ],
+   "type": "简答",
+   "year": 2026
+  }
+ ]
+}

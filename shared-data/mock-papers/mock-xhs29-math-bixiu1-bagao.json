@@ -1,0 +1,532 @@
+{
+ "answerNote": "f97-f100；无原答案页，独立求解并复核。注：第1题与提升卷第1题相同、选项顺序不同，系原卷如此。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs29-math-bixiu1-bagao",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$B=[-2,2]$，交集为 $[-2,1]$。",
+   "answer": "B",
+   "checkpointTags": [
+    "并集与交集",
+    "用数轴求交、并、补"
+   ],
+   "id": "mock-xhs29-math-bixiu1-bagao-1",
+   "no": "1",
+   "options": [
+    "A. $\\{x\\mid-3\\le x\\le2\\}$",
+    "B. $\\{x\\mid-2\\le x\\le1\\}$",
+    "C. $\\{x\\mid0\\le x\\le1\\}$",
+    "D. $\\{x\\mid1\\le x\\le2\\}$"
+   ],
+   "paperId": "mock-xhs29-math-bixiu1-bagao",
+   "province": "全国",
+   "score": 5,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "已知集合 $A=\\{x\\mid-3\\le x\\le1\\}$，$B=\\{x\\mid |x|\\le2\\}$，则 $A\\cap B=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "并集与交集",
+    "用数轴求交、并、补",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "等价于 $(4x-5)(1-x)\\ge0$ 且 $x\\ne1$，得 $1<x\\le\\frac54$。",
+   "answer": "A",
+   "checkpointTags": [
+    "分式不等式与高次不等式（穿针引线）*",
+    "一元二次不等式的标准解法"
+   ],
+   "id": "mock-xhs29-math-bixiu1-bagao-2",
+   "no": "2",
+   "options": [
+    "A. $\\left\\{x\\mid1<x\\le\\frac54\\right\\}$",
+    "B. $\\left\\{x\\mid1\\le x\\le\\frac54\\right\\}$",
+    "C. $\\left\\{x\\mid x\\le1$ 或 $x\\ge\\frac54\\right\\}$",
+    "D. $\\left\\{x\\mid x<1$ 或 $x\\ge\\frac54\\right\\}$"
+   ],
+   "paperId": "mock-xhs29-math-bixiu1-bagao",
+   "province": "全国",
+   "score": 5,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "不等式 $\\frac{4x-5}{1-x}\\ge0$ 的解集是（ ）",
+   "subject": "数学",
+   "tags": [
+    "分式不等式与高次不等式（穿针引线）*",
+    "一元二次不等式的标准解法",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "命题为真当且仅当判别式 $(a-2)^2-4<0$，即 $0<a<4$；为假时 $a\\le0$ 或 $a\\ge4$。",
+   "answer": "A",
+   "checkpointTags": [
+    "由命题真假求参数范围",
+    "一元二次不等式恒成立问题"
+   ],
+   "id": "mock-xhs29-math-bixiu1-bagao-3",
+   "no": "3",
+   "options": [
+    "A. $\\{a\\mid a\\le0$ 或 $a\\ge4\\}$",
+    "B. $\\{a\\mid0\\le a\\le4\\}$",
+    "C. $\\{a\\mid a\\ge4\\}$",
+    "D. $\\{a\\mid0<a<4\\}$"
+   ],
+   "paperId": "mock-xhs29-math-bixiu1-bagao",
+   "province": "全国",
+   "score": 5,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "已知命题“$\\forall x\\in\\mathbf R$，$4x^2+(a-2)x+\\frac14>0$”是假命题，则实数 $a$ 的取值范围为（ ）",
+   "subject": "数学",
+   "tags": [
+    "由命题真假求参数范围",
+    "一元二次不等式恒成立问题",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "令 $u=2x,v=1-3x$，则 $3u+2v=2$，$y=\\frac3u+\\frac2v$。由柯西不等式 $y(3u+2v)\\ge(3+2)^2$，得 $y\\ge\\frac{25}{2}$，$x=\\frac15$ 时取等。",
+   "answer": "D",
+   "checkpointTags": [
+    "基本不等式求最值的综合应用",
+    "配凑法（凑项、凑系数）"
+   ],
+   "id": "mock-xhs29-math-bixiu1-bagao-4",
+   "no": "4",
+   "options": [
+    "A. $13$",
+    "B. $6+4\\sqrt3$",
+    "C. $9+\\sqrt6$",
+    "D. $\\frac{25}{2}$"
+   ],
+   "paperId": "mock-xhs29-math-bixiu1-bagao",
+   "province": "全国",
+   "score": 5,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "若 $0<x<\\frac13$，则 $y=\\frac{3}{2x}+\\frac{2}{1-3x}$ 的最小值为（ ）",
+   "subject": "数学",
+   "tags": [
+    "基本不等式求最值的综合应用",
+    "配凑法（凑项、凑系数）",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "$x<0$ 时 $f(x)=-f(-x)=x(1+x)=x(1-|x|)$，与 $x\\ge0$ 时统一为 $x(1-|x|)$。",
+   "answer": "A",
+   "checkpointTags": [
+    "奇偶性含参问题（由奇偶性求参数与解析式）",
+    "对称变换（翻折：|f(x)| 与 f(|x|)）"
+   ],
+   "id": "mock-xhs29-math-bixiu1-bagao-5",
+   "no": "5",
+   "options": [
+    "A. $f(x)=x(1-|x|)$",
+    "B. $f(x)=-x(1-|x|)$",
+    "C. $f(x)=x(|x|-1)$",
+    "D. $f(x)=-x(1+|x|)$"
+   ],
+   "paperId": "mock-xhs29-math-bixiu1-bagao",
+   "province": "全国",
+   "score": 5,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "已知 $f(x)$ 是定义在 $\\mathbf R$ 上的奇函数，当 $x\\ge0$ 时，$f(x)=x(1-x)$，则 $f(x)$ 在 $\\mathbf R$ 上的解析式是（ ）",
+   "subject": "数学",
+   "tags": [
+    "奇偶性含参问题（由奇偶性求参数与解析式）",
+    "对称变换（翻折：|f(x)| 与 f(|x|)）",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "区间非空得 $a>0$。设其中整数为 $n,n+1,\\ldots,n+5$，则 $n-1\\le\\frac a4<n$ 且 $n+5<\\frac{4a}{3}\\le n+6$。只有 $n=2$ 时有解，得 $\\frac{21}{4}<a\\le6$。",
+   "answer": "B",
+   "checkpointTags": [
+    "集合运算中的含参问题",
+    "元素的三性（确定性、互异性、无序性）"
+   ],
+   "id": "mock-xhs29-math-bixiu1-bagao-6",
+   "no": "6",
+   "options": [
+    "A. $\\left(\\frac{18}{5},\\frac{24}{5}\\right]$",
+    "B. $\\left(\\frac{21}{4},6\\right]$",
+    "C. $\\left[\\frac{20}{3},\\frac{22}{3}\\right)$",
+    "D. $(4,8]$"
+   ],
+   "paperId": "mock-xhs29-math-bixiu1-bagao",
+   "province": "全国",
+   "score": 5,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "若集合 $\\left\\{x\\mid\\frac a4<x<\\frac{4a}{3}\\right\\}$ 中恰有 6 个整数元素，则 $a$ 的取值范围为（ ）",
+   "subject": "数学",
+   "tags": [
+    "集合运算中的含参问题",
+    "元素的三性（确定性、互异性、无序性）",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "偶函数得 $b=0$，$f(1)=\\frac a2=\\frac12$ 得 $a=1$，$f(x)=\\frac{x^2}{x^2+1}$ 随 $|x|$ 增大而增大。不等式等价于 $|2m-1|\\le|m|$，即 $3m^2-4m+1\\le0$，$\\frac13\\le m\\le1$。",
+   "answer": "D",
+   "checkpointTags": [
+    "奇偶性的判断与证明",
+    "奇偶性与单调性的综合应用"
+   ],
+   "id": "mock-xhs29-math-bixiu1-bagao-7",
+   "no": "7",
+   "options": [
+    "A. $\\left(-\\infty,\\frac13\\right)\\cup(1,+\\infty)$",
+    "B. $\\left(\\frac13,1\\right)$",
+    "C. $\\left(-\\infty,\\frac13\\right]\\cup[1,+\\infty)$",
+    "D. $\\left[\\frac13,1\\right]$"
+   ],
+   "paperId": "mock-xhs29-math-bixiu1-bagao",
+   "province": "全国",
+   "score": 5,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "已知函数 $f(x)=\\frac{ax^2+bx}{x^2+1}$ 在其定义域内为偶函数，且 $f(1)=\\frac12$，若 $f(2m-1)-f(m)\\le0$，则实数 $m$ 的取值范围为（ ）",
+   "subject": "数学",
+   "tags": [
+    "奇偶性的判断与证明",
+    "奇偶性与单调性的综合应用",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "令 $g(x)=f(x)-2026$，则 $g(x_1+x_2)=g(x_1)+g(x_2)$，$x>0$ 时 $g(x)>0$，故 $g$ 递增且为奇函数。最大值在 $x=2026$、最小值在 $x=-2026$ 处取得，$M+N=g(2026)+g(-2026)+4052=4052$。",
+   "answer": "B",
+   "checkpointTags": [
+    "单调性与单调区间的概念",
+    "奇偶性的判断与证明"
+   ],
+   "id": "mock-xhs29-math-bixiu1-bagao-8",
+   "no": "8",
+   "options": [
+    "A. $0$",
+    "B. $4052$",
+    "C. $2026$",
+    "D. $-4052$"
+   ],
+   "paperId": "mock-xhs29-math-bixiu1-bagao",
+   "province": "全国",
+   "score": 5,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "定义在 $[-2026,2026]$ 上的函数 $f(x)$ 满足：对 $\\forall x_1,x_2\\in[-2026,2026]$ 且 $x_1+x_2\\in[-2026,2026]$，有 $f(x_1+x_2)=f(x_1)+f(x_2)-2026$，且 $x>0$ 时有 $f(x)>2026$，若 $f(x)$ 的最大值、最小值分别为 $M,N$，则 $M+N$ 的值为（ ）",
+   "subject": "数学",
+   "tags": [
+    "单调性与单调区间的概念",
+    "奇偶性的判断与证明",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "B 由 $a<c,b<c$ 相加得；C 两边同加 $c$ 得。A、D 在 $b$ 或 $c$ 为 $0$ 等情形下不成立。",
+   "answer": "BC",
+   "checkpointTags": [
+    "不等式的性质体系",
+    "不等式性质的辨析与证明"
+   ],
+   "id": "mock-xhs29-math-bixiu1-bagao-9",
+   "no": "9",
+   "options": [
+    "A. $ab<bc$",
+    "B. $a+b<2c$",
+    "C. $a+c<b+c$",
+    "D. $ac^2<bc^2$"
+   ],
+   "paperId": "mock-xhs29-math-bixiu1-bagao",
+   "province": "全国",
+   "score": 6,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "已知实数 $a,b,c$ 满足 $a<b<c$，则（ ）",
+   "subject": "数学",
+   "tags": [
+    "不等式的性质体系",
+    "不等式性质的辨析与证明",
+    "多项选择"
+   ],
+   "type": "多项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "A 为量词命题否定；B 中 $|x|+1\\ge1$；C 前者为点集、后者为数集。D 中 $m+2=3$ 或 $2m^2+m=3$ 得 $m=1$ 或 $m=-\\frac32$，$m=1$ 时两元素相同，舍去。",
+   "answer": "AD",
+   "checkpointTags": [
+    "命题的否定",
+    "集合的表示方法（列举法与描述法）",
+    "元素的三性（确定性、互异性、无序性）"
+   ],
+   "id": "mock-xhs29-math-bixiu1-bagao-10",
+   "no": "10",
+   "options": [
+    "A. 命题“$\\exists x\\in\\mathbf R$，使得 $x^2+x+1<0$”的否定是“$\\forall x\\in\\mathbf R$，都有 $x^2+x+1\\ge0$”",
+    "B. 命题“$\\exists x\\in\\mathbf R$，$|x|+1=0$”是真命题",
+    "C. 集合 $\\{(x,y)\\mid y=x^2\\}$ 与集合 $\\{y\\mid y=x^2\\}$ 表示同一集合",
+    "D. 已知集合 $A=\\{m+2,2m^2+m\\}$，若 $3\\in A$，则 $m$ 的值为 $-\\frac32$"
+   ],
+   "paperId": "mock-xhs29-math-bixiu1-bagao",
+   "province": "全国",
+   "score": 6,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "在下列四个命题中，正确的是（ ）",
+   "subject": "数学",
+   "tags": [
+    "命题的否定",
+    "集合的表示方法（列举法与描述法）",
+    "元素的三性（确定性、互异性、无序性）",
+    "多项选择"
+   ],
+   "type": "多项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "由 $f(2x-3)$ 关于 $(2,1)$ 对称得 $f(1+t)+f(1-t)=2$，即 $f$ 关于 $(1,1)$ 对称，C 正确；第二式说明 $f$ 关于 $(3,5)$ 对称，取 $x=0$ 得 $f(3)=5$。两中心对称复合得 $f(x+4)=f(x)+8$，B 错；于是 $g(x+4)=f(x)+8-2x-8=g(x)$，D 正确。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "函数的对称性（轴对称与中心对称）",
+    "奇偶性的概念与图像特征"
+   ],
+   "id": "mock-xhs29-math-bixiu1-bagao-11",
+   "no": "11",
+   "options": [
+    "A. $f(3)=5$",
+    "B. $f(x+4)=f(x)$",
+    "C. $f(x)$ 的图象关于点 $(1,1)$ 对称",
+    "D. $g(x)=g(x+4)$"
+   ],
+   "paperId": "mock-xhs29-math-bixiu1-bagao",
+   "province": "全国",
+   "score": 6,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "已知函数 $f(x)$ 的定义域为 $\\mathbf R$。若函数 $f(2x-3)$ 的图象关于点 $(2,1)$ 对称，$f(3+x)+f(3-x)=10$，令 $g(x)=f(x)-2x$，则（ ）",
+   "subject": "数学",
+   "tags": [
+    "函数的对称性（轴对称与中心对称）",
+    "奇偶性的概念与图像特征",
+    "多项选择"
+   ],
+   "type": "多项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "需 $\\frac1{x-2}>0$，即 $x>2$。",
+   "answer": "$(2,+\\infty)$",
+   "checkpointTags": [
+    "函数的定义域（具体型）",
+    "函数定义域、值域的综合问题"
+   ],
+   "id": "mock-xhs29-math-bixiu1-bagao-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs29-math-bixiu1-bagao",
+   "province": "全国",
+   "score": 5,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "函数 $y=\\sqrt{\\frac1{x-2}}$ 的定义域为________。",
+   "subject": "数学",
+   "tags": [
+    "函数的定义域（具体型）",
+    "函数定义域、值域的综合问题",
+    "填空"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$p$ 等价于 $2<x<8$；$\\neg q$ 等价于 $3m-3<x<3m+1$。$p$ 是 $\\neg q$ 的必要不充分条件即 $(3m-3,3m+1)$ 为 $(2,8)$ 的真子集，需 $3m-3\\ge2$ 且 $3m+1\\le8$（区间长度 $4<6$，真子集自动成立），得 $\\frac53\\le m\\le\\frac73$。",
+   "answer": "$\\left[\\frac53,\\frac73\\right]$",
+   "checkpointTags": [
+    "充分、必要条件与集合包含的对应",
+    "由条件关系求参数范围",
+    "命题的否定"
+   ],
+   "id": "mock-xhs29-math-bixiu1-bagao-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs29-math-bixiu1-bagao",
+   "province": "全国",
+   "score": 5,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "已知 $p:\\begin{cases}3x-1>5\\\\15>2x-1>0\\end{cases}$，$q:x\\ge3m+1$ 或 $x\\le3m-3$。若 $p$ 是 $\\neg q$ 的必要不充分条件，则实数 $m$ 的取值范围是________。",
+   "subject": "数学",
+   "tags": [
+    "充分、必要条件与集合包含的对应",
+    "由条件关系求参数范围",
+    "命题的否定",
+    "填空"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "由 $x^2+2y^2\\ge2\\sqrt2xy$ 得 $\\frac{2\\sqrt2y}{x^2+2y^2}\\le\\frac1x$，故 $t\\le\\min\\left\\{2x,\\frac1x\\right\\}\\le\\sqrt2$。$x=\\frac1{\\sqrt2},y=\\frac12$ 时两式都等于 $\\sqrt2$，最大值 $\\sqrt2$。",
+   "answer": "$\\sqrt2$",
+   "checkpointTags": [
+    "基本不等式求最值的综合应用",
+    "函数的最大（小）值"
+   ],
+   "id": "mock-xhs29-math-bixiu1-bagao-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs29-math-bixiu1-bagao",
+   "province": "全国",
+   "score": 5,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "记 $\\min\\{a,b\\}=\\begin{cases}b,&a\\ge b\\\\a,&a<b\\end{cases}$，当正数 $x,y$ 变化时，$t=\\min\\left\\{2x,\\frac{2\\sqrt2y}{x^2+2y^2}\\right\\}$ 也在变化，则 $t$ 的最大值为________。",
+   "subject": "数学",
+   "tags": [
+    "基本不等式求最值的综合应用",
+    "函数的最大（小）值",
+    "填空"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) $m-3\\le m+1\\le2m+1$，右端不等式得 $m\\ge0$。(2) $A$ 中整数只有 $1,2,3$，三者都须属于 $B$，即 $m-3\\le1$ 且 $2m+1\\ge3$，得 $1\\le m\\le4$。",
+   "answer": "(1) $m\\ge0$；(2) $1\\le m\\le4$",
+   "checkpointTags": [
+    "元素与集合的属于关系及求参问题",
+    "集合运算中的含参问题"
+   ],
+   "id": "mock-xhs29-math-bixiu1-bagao-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs29-math-bixiu1-bagao",
+   "province": "全国",
+   "score": 13,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "设 $m\\in\\mathbf R$，已知集合 $A=\\{x\\mid1\\le x\\le3\\}$，$B=\\{x\\mid m-3\\le x\\le2m+1\\}$。(1)若 $m+1\\in B$，求 $m$ 的取值范围；(2)若 $A\\cap B$ 中有且仅有 3 个整数元素，求 $m$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "元素与集合的属于关系及求参问题",
+    "集合运算中的含参问题",
+    "解答"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) $0<x_1<x_2$ 时 $f(x_2)-f(x_1)=(x_2-x_1)\\left(a+\\frac1{x_1x_2}\\right)>0$。(2) 由条件 $-\\frac a3+3=a-1$ 得 $a=3$。存在 $x\\in[1,3]$ 使 $m>2x-\\frac1x+2$，右端递增、最小值在 $x=1$ 处为 $3$，故 $m>3$。",
+   "answer": "(1) 见解析；(2) $m>3$",
+   "checkpointTags": [
+    "单调性的证明（定义法五步）",
+    "一元二次不等式有解（存在性）问题"
+   ],
+   "id": "mock-xhs29-math-bixiu1-bagao-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs29-math-bixiu1-bagao",
+   "province": "全国",
+   "score": 15,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "已知函数 $f(x)=ax-\\frac1x$（$a>0$）。(1)用定义法证明：函数 $f(x)$ 在区间 $(0,+\\infty)$ 上单调递增；(2)若 $f\\left(-\\frac13\\right)=2f\\left(\\frac12\\right)+3$，且存在 $x\\in[1,3]$，使得 $f(x)<x-2+m$，求实数 $m$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "单调性的证明（定义法五步）",
+    "一元二次不等式有解（存在性）问题",
+    "解答"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) $m,n$ 为 $t^2-6t-5=0$ 的两根，$m+n=6,mn=-5$，$\\frac1m+\\frac1n=\\frac{m+n}{mn}=-\\frac65$。(2) 记 $s=x+y,p=xy$，则 $s+p=17,sp=72$，$\\{s,p\\}=\\{8,9\\}$。$x^2+y^2=s^2-2p$，两种情形分别为 $64-18=46$、$81-16=65$（均有实数 $x,y$）。",
+   "answer": "(1) $-\\frac65$；(2) $46$ 或 $65$",
+   "checkpointTags": [
+    "一元二次方程根与系数的关系（韦达定理）",
+    "三个“二次”之间的关系"
+   ],
+   "id": "mock-xhs29-math-bixiu1-bagao-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs29-math-bixiu1-bagao",
+   "province": "全国",
+   "score": 15,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "法国数学家弗朗索瓦·韦达 1615 年在著作《论方程的识别与订正》中建立了方程根与系数的关系。发现一元二次方程 $ax^2+bx+c=0$，$a\\ne0$ 的根与系数有如下的关系：$x_1+x_2=-\\frac ba$，$x_1x_2=\\frac ca$，此即为韦达定理。韦达定理的逆定理仍成立：如果两个数 $x_1,x_2$ 满足 $x_1+x_2=-\\frac ba$，$x_1x_2=\\frac ca$，则这两个数 $x_1,x_2$ 是方程 $ax^2+bx+c=0$，$a\\ne0$ 的两个根。例如：$m+n=-3$，$mn=2$，则 $m,n$ 是方程 $x^2+3x+2=0$ 的两个根。请根据上述材料解决以下问题。(1)已知 $m,n$ 是两个不相等的实数，满足 $m^2-6m-5=0$，$n^2-6n-5=0$，求 $\\frac1m+\\frac1n$ 的值；(2)已知实数 $x,y$ 满足 $x+y+xy=17$，$x^2y+xy^2=72$，求 $x^2+y^2$ 的值。",
+   "subject": "数学",
+   "tags": [
+    "一元二次方程根与系数的关系（韦达定理）",
+    "三个“二次”之间的关系",
+    "解答"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) 奇函数得 $m=0$；$f(1)=\\frac2{1+n}=\\frac15$ 得 $n=9$。(2) $f(x)=\\frac{2x}{x^2+9}$，$-3\\le x_1<x_2\\le3$ 时 $f(x_2)-f(x_1)=\\frac{2(x_2-x_1)(9-x_1x_2)}{(x_1^2+9)(x_2^2+9)}>0$，递增。(3) $f$ 最大值 $f(3)=\\frac13$，需 $p^2-2tp\\ge0$ 对一切 $t\\in[-2,2]$ 成立。$p>0$ 时取 $t=2$ 得 $p\\ge4$；$p<0$ 时取 $t=-2$ 得 $p\\le-4$；$p=0$ 成立。",
+   "answer": "(1) $m=0,n=9$；(2) 单调递增；(3) $p\\le-4$ 或 $p=0$ 或 $p\\ge4$",
+   "checkpointTags": [
+    "奇偶性含参问题（由奇偶性求参数与解析式）",
+    "单调性的证明（定义法五步）",
+    "一元二次不等式恒成立问题"
+   ],
+   "id": "mock-xhs29-math-bixiu1-bagao-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs29-math-bixiu1-bagao",
+   "province": "全国",
+   "score": 17,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "已知奇函数 $f(x)=\\frac{2x+m}{x^2+n},x\\in[-3,3]$，满足 $f(1)=\\frac15$。(1)求实数 $m,n$ 的值；(2)判断 $f(x)$ 的单调性，并利用定义证明；(3)若对 $\\forall x\\in[-3,3]$，$f(x)\\le p^2-2tp+\\frac13$ 对 $\\forall t\\in[-2,2]$ 恒成立，求实数 $p$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "奇偶性含参问题（由奇偶性求参数与解析式）",
+    "单调性的证明（定义法五步）",
+    "一元二次不等式恒成立问题",
+    "解答"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) $x^2+3x+1<0$，解集如上。(2) 化为 $(a-2)x^2+(2a-4)x-4<0$ 对一切 $x$ 成立。记 $k=a-2$：$k=0$ 成立；$k<0$ 时需判别式 $4k(k+4)<0$，即 $-4<k<0$。得 $-2<a\\le2$。(3) $M_{f h}=\\left(\\frac{b-2}{2},\\frac{b+2}{2}\\right)$；$g(x)<2$ 化为 $\\frac{x-(4b+2)}{x-1}>0$，其补集为 $1$ 与 $4b+2$ 之间的闭区间。两集合交集为空当且仅当 $b\\ge4$ 或 $b\\le-\\frac67$，故交集非空时 $-\\frac67<b<4$。",
+   "answer": "(1) $\\left(\\frac{-3-\\sqrt5}{2},\\frac{-3+\\sqrt5}{2}\\right)$；(2) $(-2,2]$；(3) $\\left(-\\frac67,4\\right)$",
+   "checkpointTags": [
+    "集合的新定义问题",
+    "一元二次不等式恒成立问题",
+    "分式不等式与高次不等式（穿针引线）*"
+   ],
+   "id": "mock-xhs29-math-bixiu1-bagao-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs29-math-bixiu1-bagao",
+   "province": "全国",
+   "score": 17,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "已知函数 $f(x)$ 和 $g(x)$，定义集合 $M_{f(x)g(x)}=\\{x\\mid f(x)<g(x)\\}$。(1)设 $f(x)=x^2+2x+3$，$g(x)=-x+2$，求 $M_{f(x)g(x)}$；(2)设 $f(x)=ax^2+2ax-4$，$g(x)=2x(x+2)$，当 $M_{f(x)g(x)}=\\mathbf R$ 时，求 $a$ 的取值范围；(3)设 $f(x)=|2x-b|$，$g(x)=\\frac{x+4b}{x-1}$，$h(x)=2$，若 $M_{f(x)h(x)}\\cap M_{g(x)h(x)}\\ne\\varnothing$，求 $b$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "集合的新定义问题",
+    "一元二次不等式恒成立问题",
+    "分式不等式与高次不等式（穿针引线）*",
+    "解答"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

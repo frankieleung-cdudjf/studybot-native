@@ -1,0 +1,522 @@
+{
+ "answerNote": "原卷无正式答案页，卷面有手写解答；全部独立求解双验一致。年份据第19题T2026推定。第20题在PDF中重复出现两页（均为第9页），只录一次。未发现印刷错误/双解题。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs29-hexi-gaosan-math",
+  "province": "天津市",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "自做答案（与卷面手写一致）：$M\\cup N=\\{1,2,3,5\\}$，补集为 $\\{4\\}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "并集与交集",
+    "全集与补集"
+   ],
+   "id": "mock-xhs29-hexi-gaosan-math-1",
+   "no": "1",
+   "options": [
+    "A. {4,5}",
+    "B. {1,4,5}",
+    "C. {2,3,4}",
+    "D. {4}"
+   ],
+   "paperId": "mock-xhs29-hexi-gaosan-math",
+   "province": "天津市",
+   "score": 5,
+   "source": "河西区高三上学期期中数学试卷",
+   "stem": "已知全集 $U=\\{1,2,3,4,5\\}$，集合 $M=\\{1,2,3\\}$，集合 $N=\\{1,5\\}$，则 $C_U(M\\cup N)=$（　）",
+   "subject": "数学",
+   "tags": [
+    "集合"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：$a^2+b^2<9$ 可推出 $|a|<3$ 且 $|b|<3$；反之如 $a=b=2.9$ 时 $a^2+b^2>9$，故为必要不充分条件。",
+   "answer": "B",
+   "checkpointTags": [
+    "充分条件、必要条件与充要条件的概念",
+    "充分、必要条件与集合包含的对应"
+   ],
+   "id": "mock-xhs29-hexi-gaosan-math-2",
+   "no": "2",
+   "options": [
+    "A. 充分不必要条件",
+    "B. 必要不充分条件",
+    "C. 充分必要条件",
+    "D. 既不充分又不必要条件"
+   ],
+   "paperId": "mock-xhs29-hexi-gaosan-math",
+   "province": "天津市",
+   "score": 5,
+   "source": "河西区高三上学期期中数学试卷",
+   "stem": "设 $a,b\\in\\mathbf{R}$，则“$|a|<3$ 且 $|b|<3$”是“$a^2+b^2<9$”的（　）",
+   "subject": "数学",
+   "tags": [
+    "充分必要条件"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：$k>0$ 时 $f^\\prime(x)=2kx-\\frac{k}{x^2}$，$x<0$ 时导数恒负，左支递减；$x>0$ 时先减后增。$k<0$ 时图象关于原点中心对称的翻转亦不合其余选项。选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "函数图像的识别（排除法）",
+    "求函数的单调区间"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"200\" viewBox=\"0 0 560 200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"30\" y1=\"150\" x2=\"130\" y2=\"150\"/><line x1=\"80\" y1=\"150\" x2=\"80\" y2=\"25\"/><text x=\"35\" y=\"180\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><line x1=\"170\" y1=\"150\" x2=\"270\" y2=\"150\"/><line x1=\"220\" y1=\"150\" x2=\"220\" y2=\"25\"/><text x=\"175\" y=\"180\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><line x1=\"310\" y1=\"150\" x2=\"410\" y2=\"150\"/><line x1=\"360\" y1=\"150\" x2=\"360\" y2=\"25\"/><text x=\"315\" y=\"180\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><line x1=\"450\" y1=\"150\" x2=\"550\" y2=\"150\"/><line x1=\"500\" y1=\"150\" x2=\"500\" y2=\"25\"/><text x=\"455\" y=\"180\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text><path d=\"M35 60 Q65 145 76 60 M86 60 Q100 140 135 55\" fill=\"none\" stroke=\"black\"/><path d=\"M175 175 Q235 150 243 30 M248 180 Q260 90 275 70\" fill=\"none\" stroke=\"black\"/><path d=\"M315 35 Q375 120 383 185 M388 55 Q400 135 415 45\" fill=\"none\" stroke=\"black\"/><path d=\"M455 175 Q515 150 523 30 M528 90 Q540 140 555 55\" fill=\"none\" stroke=\"black\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"200\" viewBox=\"0 0 560 200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"30\" y1=\"150\" x2=\"130\" y2=\"150\"/><line x1=\"80\" y1=\"150\" x2=\"80\" y2=\"25\"/><text x=\"35\" y=\"180\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><line x1=\"170\" y1=\"150\" x2=\"270\" y2=\"150\"/><line x1=\"220\" y1=\"150\" x2=\"220\" y2=\"25\"/><text x=\"175\" y=\"180\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><line x1=\"310\" y1=\"150\" x2=\"410\" y2=\"150\"/><line x1=\"360\" y1=\"150\" x2=\"360\" y2=\"25\"/><text x=\"315\" y=\"180\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><line x1=\"450\" y1=\"150\" x2=\"550\" y2=\"150\"/><line x1=\"500\" y1=\"150\" x2=\"500\" y2=\"25\"/><text x=\"455\" y=\"180\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text><path d=\"M35 60 Q65 145 76 60 M86 60 Q100 140 135 55\" fill=\"none\" stroke=\"black\"/><path d=\"M175 175 Q235 150 243 30 M248 180 Q260 90 275 70\" fill=\"none\" stroke=\"black\"/><path d=\"M315 35 Q375 120 383 185 M388 55 Q400 135 415 45\" fill=\"none\" stroke=\"black\"/><path d=\"M455 175 Q515 150 523 30 M528 90 Q540 140 555 55\" fill=\"none\" stroke=\"black\"/></g></svg>",
+   "id": "mock-xhs29-hexi-gaosan-math-3",
+   "no": "3",
+   "options": [
+    "A. 两支均在x轴上方",
+    "B. 左支递增、右支递增且右支在x轴上方",
+    "C. 左支递减、右支先减后增",
+    "D. 左支递增、右支先减后增"
+   ],
+   "paperId": "mock-xhs29-hexi-gaosan-math",
+   "province": "天津市",
+   "score": 5,
+   "source": "河西区高三上学期期中数学试卷",
+   "stem": "函数 $f(x)=kx^2+\\frac{k}{x}$ 的图象可能是（　）（选项图见figureSvg）",
+   "subject": "数学",
+   "tags": [
+    "函数图象",
+    "导数"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：$f(x)=x+\\ln x-8$ 单调递增，$f(6)= \\ln6-2<0$，$f(7)=\\ln7-1>0$，故 $n=6$。",
+   "answer": "C",
+   "checkpointTags": [
+    "零点存在定理",
+    "函数的零点与方程的根"
+   ],
+   "id": "mock-xhs29-hexi-gaosan-math-4",
+   "no": "4",
+   "options": [
+    "A. 4",
+    "B. 5",
+    "C. 6",
+    "D. 7"
+   ],
+   "paperId": "mock-xhs29-hexi-gaosan-math",
+   "province": "天津市",
+   "score": 5,
+   "source": "河西区高三上学期期中数学试卷",
+   "stem": "方程 $x+\\ln x=8$ 在区间 $(n,n+1)$（$n\\in\\mathbf{N}^*$）上有解，则 $n=$（　）",
+   "subject": "数学",
+   "tags": [
+    "函数零点"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：$f$ 为偶函数且在 $[0,+\\infty)$ 上递减。$|\\log_5 0.5|=\\log_5 2\\in(0,1)$，$0.5^{0.6}\\in(0.5,1)$ 且 $\\log_5 2<0.5^{0.6}<5^{0.5}$，故 $b<c<a$。",
+   "answer": "D",
+   "checkpointTags": [
+    "奇偶性的概念与图像特征",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "mock-xhs29-hexi-gaosan-math-5",
+   "no": "5",
+   "options": [
+    "A. a<c<b",
+    "B. c<b<a",
+    "C. b<a<c",
+    "D. b<c<a"
+   ],
+   "paperId": "mock-xhs29-hexi-gaosan-math",
+   "province": "天津市",
+   "score": 5,
+   "source": "河西区高三上学期期中数学试卷",
+   "stem": "已知函数 $f(x)=\\frac{1}{e^{|x|}}$，若 $a=f(\\log_5 0.5)$，$b=f(5^{0.5})$，$c=f(0.5^{0.6})$，则 $a,b,c$ 的大小关系为（　）",
+   "subject": "数学",
+   "tags": [
+    "函数单调性",
+    "奇偶性"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：$-a_1+a_3=2(a_1+a_2)$，得 $q^2-2q-3=0$，$q=3$ 或 $-1$；数列单调递增，舍去 $-1$。",
+   "answer": "A",
+   "checkpointTags": [
+    "等比数列的定义与通项公式",
+    "等差数列的定义与通项公式"
+   ],
+   "id": "mock-xhs29-hexi-gaosan-math-6",
+   "no": "6",
+   "options": [
+    "A. 3",
+    "B. -1",
+    "C. $\\sqrt3$",
+    "D. 3或-1"
+   ],
+   "paperId": "mock-xhs29-hexi-gaosan-math",
+   "province": "天津市",
+   "score": 5,
+   "source": "河西区高三上学期期中数学试卷",
+   "stem": "设单调递增的等比数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，$-S_1$、$S_2$、$a_3$ 成等差数列，则数列 $\\{a_n\\}$ 的公比为（　）",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "等差数列"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：由分点关系 $\\overrightarrow{BC}=3\\overrightarrow{MN}=3(\\overrightarrow{ON}-\\overrightarrow{OM})$，点积为 $3(2\\cos120^\\circ-1)=-6$。",
+   "answer": "C",
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "向量共线定理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"220\" viewBox=\"0 0 380 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"60\" y1=\"190\" x2=\"300\" y2=\"60\"/><line x1=\"300\" y1=\"60\" x2=\"350\" y2=\"140\"/><line x1=\"60\" y1=\"190\" x2=\"350\" y2=\"140\"/><circle cx=\"215\" cy=\"105\" r=\"4\"/><text x=\"195\" y=\"100\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">M</text><circle cx=\"300\" cy=\"60\" r=\"4\"/><text x=\"305\" y=\"55\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><circle cx=\"315\" cy=\"95\" r=\"4\"/><text x=\"322\" y=\"95\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">N</text><circle cx=\"235\" cy=\"145\" r=\"4\"/><text x=\"228\" y=\"168\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><line x1=\"235\" y1=\"145\" x2=\"215\" y2=\"105\"/><line x1=\"235\" y1=\"145\" x2=\"315\" y2=\"95\"/><text x=\"45\" y=\"205\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"352\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"245\" y=\"125\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">120°</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"220\" viewBox=\"0 0 380 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"60\" y1=\"190\" x2=\"300\" y2=\"60\"/><line x1=\"300\" y1=\"60\" x2=\"350\" y2=\"140\"/><line x1=\"60\" y1=\"190\" x2=\"350\" y2=\"140\"/><circle cx=\"215\" cy=\"105\" r=\"4\"/><text x=\"195\" y=\"100\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">M</text><circle cx=\"300\" cy=\"60\" r=\"4\"/><text x=\"305\" y=\"55\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><circle cx=\"315\" cy=\"95\" r=\"4\"/><text x=\"322\" y=\"95\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">N</text><circle cx=\"235\" cy=\"145\" r=\"4\"/><text x=\"228\" y=\"168\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><line x1=\"235\" y1=\"145\" x2=\"215\" y2=\"105\"/><line x1=\"235\" y1=\"145\" x2=\"315\" y2=\"95\"/><text x=\"45\" y=\"205\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"352\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"245\" y=\"125\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">120°</text></g></svg>",
+   "id": "mock-xhs29-hexi-gaosan-math-7",
+   "no": "7",
+   "options": [
+    "A. -15",
+    "B. -7",
+    "C. -6",
+    "D. 0"
+   ],
+   "paperId": "mock-xhs29-hexi-gaosan-math",
+   "province": "天津市",
+   "score": 5,
+   "source": "河西区高三上学期期中数学试卷",
+   "stem": "在如图的平面图形中，已知 $OM=1$，$ON=2$，$\\angle MON=120^\\circ$，$\\overrightarrow{BM}=2\\overrightarrow{MA}$，$\\overrightarrow{CN}=2\\overrightarrow{NA}$，则 $\\overrightarrow{BC}\\cdot\\overrightarrow{OM}$ 的值为（　）",
+   "subject": "数学",
+   "tags": [
+    "平面向量",
+    "数量积"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：$a=1-\\frac1b$，$b>1$，原式化为 $\\frac{b}{b-1}+\\frac{4b}{b+1}$，求导或配凑得 $b=3$ 时最小值 $\\frac92$。",
+   "answer": "B",
+   "checkpointTags": [
+    "基本不等式求最值的综合应用",
+    "函数的最大值与最小值"
+   ],
+   "id": "mock-xhs29-hexi-gaosan-math-8",
+   "no": "8",
+   "options": [
+    "A. $\\frac52$",
+    "B. $\\frac92$",
+    "C. 2",
+    "D. 5"
+   ],
+   "paperId": "mock-xhs29-hexi-gaosan-math",
+   "province": "天津市",
+   "score": 5,
+   "source": "河西区高三上学期期中数学试卷",
+   "stem": "已知 $a>0$，$b>0$，$a+\\frac1b=1$，则 $\\frac1a+\\frac{4b}{ab+2}$ 的最小值为（　）",
+   "subject": "数学",
+   "tags": [
+    "基本不等式",
+    "最值"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：$\\omega=2$，由平移后为偶函数得 $\\varphi=-\\frac{\\pi}{6}$，$f(x)=\\sin\\left(2x-\\frac{\\pi}{6}\\right)$。$x_1$ 对应相位在 $\\left[-\\pi,-\\frac{2\\pi}{3}\\right]$，需 $x_2$ 相位区间 $\\left[-\\frac{\\pi}{6},2t-\\frac{\\pi}{6}\\right]$ 恰好唯一覆盖相反值，得 $\\frac{\\pi}{3}\\le2t-\\frac{\\pi}{6}<\\frac{2\\pi}{3}$，即 $\\frac{\\pi}{4}\\le t<\\frac{5\\pi}{12}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "三角函数的图像变换（平移与伸缩的两种路径）",
+    "正弦函数的图像与五点法"
+   ],
+   "id": "mock-xhs29-hexi-gaosan-math-9",
+   "no": "9",
+   "options": [
+    "A. $\\left[\\frac{\\pi}{4},\\frac{\\pi}{3}\\right]$",
+    "B. $\\left[\\frac{\\pi}{4},\\frac{5\\pi}{12}\\right]$",
+    "C. $\\left[\\frac{\\pi}{4},\\frac{\\pi}{3}\\right)$",
+    "D. $\\left[\\frac{\\pi}{4},\\frac{5\\pi}{12}\\right)$"
+   ],
+   "paperId": "mock-xhs29-hexi-gaosan-math",
+   "province": "天津市",
+   "score": 5,
+   "source": "河西区高三上学期期中数学试卷",
+   "stem": "已知函数 $f(x)=\\sin(\\omega x+\\varphi)$（$\\omega>0$，$|\\varphi|<\\frac{\\pi}{2}$）的最小正周期为 $\\pi$，将该函数的图象向右平移 $\\frac{\\pi}{6}$ 个单位长度后，得到的图象对应的函数为偶函数，若对 $\\forall x_1\\in\\left[-\\frac{5\\pi}{12},-\\frac{\\pi}{4}\\right]$ 总存在唯一实数 $x_2\\in[0,t]$，使得 $f(x_1)+f(x_2)=0$，则实数 $t$ 的取值范围是（　）",
+   "subject": "数学",
+   "tags": [
+    "三角函数",
+    "图象变换"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：$\\tan\\alpha=2$，$\\tan\\left(\\alpha+\\frac{\\pi}{4}\\right)=\\frac{2+1}{1-2}=-3$。",
+   "answer": "-3",
+   "checkpointTags": [
+    "任意角与象限角",
+    "两角和与差的正弦、余弦、正切公式"
+   ],
+   "id": "mock-xhs29-hexi-gaosan-math-10",
+   "no": "10",
+   "options": [],
+   "paperId": "mock-xhs29-hexi-gaosan-math",
+   "province": "天津市",
+   "score": 5,
+   "source": "河西区高三上学期期中数学试卷",
+   "stem": "已知角 $\\alpha$ 的终边上有一点 $P(-1,-2)$，则 $\\tan\\left(\\alpha+\\frac{\\pi}{4}\\right)=$____。",
+   "subject": "数学",
+   "tags": [
+    "三角函数"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：$2<2b<6$，$1<-a<2$，相加得 $3<2b-a<8$。",
+   "answer": "(3,8)",
+   "checkpointTags": [
+    "不等式性质的辨析与证明"
+   ],
+   "id": "mock-xhs29-hexi-gaosan-math-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs29-hexi-gaosan-math",
+   "province": "天津市",
+   "score": 5,
+   "source": "河西区高三上学期期中数学试卷",
+   "stem": "已知实数 $a,b$ 满足 $-2<a<-1$，$1<b<3$，则 $2b-a$ 的取值范围是____。",
+   "subject": "数学",
+   "tags": [
+    "不等式"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：零点等价于 $e^{a/x}=\\frac1a$。左端值域为 $(0,1)\\cup(1,+\\infty)$，无解须 $\\frac1a=1$，$a=1$。",
+   "answer": "1",
+   "checkpointTags": [
+    "函数的零点与方程的根",
+    "指数函数的图像与性质"
+   ],
+   "id": "mock-xhs29-hexi-gaosan-math-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs29-hexi-gaosan-math",
+   "province": "天津市",
+   "score": 5,
+   "source": "河西区高三上学期期中数学试卷",
+   "stem": "已知函数 $f(x)=a\\cdot e^{\\frac{a}{x}}-1$（$a>0$）没有零点，则 $a=$____。",
+   "subject": "数学",
+   "tags": [
+    "函数零点",
+    "指数函数"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：$\\sin C=\\frac{4\\sqrt3}{7}$，$\\sin B=\\sin(A+C)=\\frac{3\\sqrt3}{14}$，由正弦定理 $\\frac{AC}{\\sin B}=\\frac{AB}{\\sin C}$ 得 $AC=3$。",
+   "answer": "3",
+   "checkpointTags": [
+    "正弦定理",
+    "两角和与差的正弦、余弦、正切公式"
+   ],
+   "id": "mock-xhs29-hexi-gaosan-math-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs29-hexi-gaosan-math",
+   "province": "天津市",
+   "score": 5,
+   "source": "河西区高三上学期期中数学试卷",
+   "stem": "在 $\\triangle ABC$ 中，$A=\\frac{\\pi}{3}$，$AB=8$，$\\cos C=-\\frac17$，则 $AC=$____。",
+   "subject": "数学",
+   "tags": [
+    "解三角形"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：$k\\mathbf{a}+\\mathbf{b}=(k-5,3-k)$，垂直得 $2k-8=0$，$k=4$。$f(x)=4x-\\ln x$ 在 $x=\\frac14$ 处取最小值 $1+\\ln4$。",
+   "answer": "$1+\\ln4$",
+   "checkpointTags": [
+    "数量积的坐标表示（模、夹角、垂直）",
+    "函数的最大值与最小值"
+   ],
+   "id": "mock-xhs29-hexi-gaosan-math-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs29-hexi-gaosan-math",
+   "province": "天津市",
+   "score": 5,
+   "source": "河西区高三上学期期中数学试卷",
+   "stem": "已知向量 $\\mathbf{a}=(1,-1)$，$\\mathbf{b}=(-5,3)$，若 $\\mathbf{a}\\perp(k\\mathbf{a}+\\mathbf{b})$，则函数 $f(x)=kx-\\ln x$ 的最小值为____。",
+   "subject": "数学",
+   "tags": [
+    "平面向量",
+    "导数最值"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：$a_{n+1}=\\frac12+\\sqrt{a_n+\\frac14}$。①$a_1$ 可小于1，错误；②$a_2=6,a_3=3$，正确；③常数列 $a_n=2$ 可能，错误；④⑤由递推函数与 $y=x$ 交点 $(2,2)$ 及单调性可得，正确。",
+   "answer": "②④⑤",
+   "checkpointTags": [
+    "由递推公式求通项（累加、累乘、构造）初步",
+    "由递推关系求通项（构造等差、等比）"
+   ],
+   "id": "mock-xhs29-hexi-gaosan-math-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs29-hexi-gaosan-math",
+   "province": "天津市",
+   "score": 5,
+   "source": "河西区高三上学期期中数学试卷",
+   "stem": "已知数列 $\\{a_n\\}$ 中各项均为正数，且 $a_{n+1}^2-a_{n+1}=a_n$（$n=1,2,3,\\cdots$），以下说法正确的是____。①对 $\\forall n\\in\\mathbf{N}^*$，都有 $a_n>1$；②若 $a_1=30$，则 $a_3=3$；③数列 $\\{a_n\\}$ 不可能为常数列；④若 $0<a_1<2$，则当 $n\\ge2$ 时，$a_1<a_n<2$；⑤若 $a_1>2$，则 $a_n>a_{n+1}$。",
+   "subject": "数学",
+   "tags": [
+    "数列递推"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：化简得 $f(x)=\\frac14\\sin2x-\\frac{\\sqrt3}{4}\\cos2x=\\frac12\\sin\\left(2x-\\frac{\\pi}{3}\\right)$，周期 $\\pi$，递增区间如上。$g(x)=\\sin\\left(2x+\\frac{\\pi}{3}\\right)$，零点为 $\\frac{\\pi}{2},\\frac{2\\pi}{3},\\frac{3\\pi}{2},\\frac{5\\pi}{3}$，和为 $\\frac{13\\pi}{3}$。",
+   "answer": "(Ⅰ) $f(x)=\\frac12\\sin\\left(2x-\\frac{\\pi}{3}\\right)$；(Ⅱ) 周期 $\\pi$，递增区间 $\\left[k\\pi-\\frac{\\pi}{12},k\\pi+\\frac{5\\pi}{12}\\right](k\\in\\mathbf{Z})$；(Ⅲ) $\\frac{13\\pi}{3}$",
+   "checkpointTags": [
+    "三角恒等变换的综合应用",
+    "三角函数的图像变换（平移与伸缩的两种路径）"
+   ],
+   "id": "mock-xhs29-hexi-gaosan-math-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs29-hexi-gaosan-math",
+   "province": "天津市",
+   "score": 14,
+   "source": "河西区高三上学期期中数学试卷",
+   "stem": "已知函数 $f(x)=\\frac12\\sin x\\cos x-\\frac{\\sqrt3}{2}\\cos^2x+\\frac{\\sqrt3}{4}$，$x\\in\\mathbf{R}$。\n(Ⅰ) 求函数 $f(x)$ 的解析式；\n(Ⅱ) 求函数 $f(x)$ 的最小正周期和单调递增区间；\n(Ⅲ) 将函数 $f(x)$ 的图象向左平移 $\\frac{\\pi}{3}$ 个单位长度，再将所得图象的纵坐标伸长为原来的2倍，横坐标不变，得到 $g(x)$ 的图象，求函数 $y=g(x)+\\frac{\\sqrt3}{2}$ 在 $[0,2\\pi]$ 上所有零点之和。",
+   "subject": "数学",
+   "tags": [
+    "三角函数",
+    "图象变换"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：正弦定理得 $1+\\cos B=\\sqrt3\\sin B$，$B=\\frac{\\pi}{3}$。余弦定理 $28=a^2+(a-2)^2-a(a-2)$，得 $a=6,c=4$。$\\sin A=\\frac{3\\sqrt3}{2\\sqrt7}$，$\\cos A=\\frac{1}{2\\sqrt7}$，展开 $\\sin(2A+B)$ 得 $-\\frac{5\\sqrt3}{14}$。",
+   "answer": "(Ⅰ) $B=\\frac{\\pi}{3}$；(Ⅱ)(i) $a=6$；(ii) $-\\frac{5\\sqrt3}{14}$",
+   "checkpointTags": [
+    "正弦定理",
+    "余弦定理及其推论",
+    "二倍角公式及其变形"
+   ],
+   "id": "mock-xhs29-hexi-gaosan-math-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs29-hexi-gaosan-math",
+   "province": "天津市",
+   "score": 15,
+   "source": "河西区高三上学期期中数学试卷",
+   "stem": "在 $\\triangle ABC$ 中，内角 $A,B,C$ 的对边分别为 $a,b,c$，且 $a(1+\\cos B)=\\sqrt3\\,b\\sin A$。\n(Ⅰ) 求角 $B$ 的大小；\n(Ⅱ) 设 $b=2\\sqrt7$，$a-c=2$。(i) 求 $a$ 的值；(ii) 求 $\\sin(2A+B)$ 的值。",
+   "subject": "数学",
+   "tags": [
+    "解三角形"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：$D$ 分 $BC$ 为 $BD:DC=3:1$，$\\overrightarrow{AD}=\\frac14\\overrightarrow{AB}+\\frac34\\overrightarrow{AC}$。$G$ 分 $AB$ 为 $AG:GB=2:3$，由 $O,G,C$ 共线得 $\\frac{5t}{8}+\\frac{3t}{4}=1$，$t=\\frac{8}{11}$。$\\overrightarrow{AO}=\\frac{2}{11}\\overrightarrow{AB}+\\frac{6}{11}\\overrightarrow{AC}$，由 $E,O,F$ 共线 $\\frac{2}{11\\lambda}+\\frac{6}{11\\mu}=1$，基本不等式得 $\\lambda+\\mu\\ge\\frac{8+4\\sqrt3}{11}$。",
+   "answer": "(Ⅰ) $x=\\frac14,y=\\frac34$；(Ⅱ)(i) $t=\\frac{8}{11}$；(ii) $\\frac{8+4\\sqrt3}{11}$",
+   "checkpointTags": [
+    "平面向量基本定理与基底",
+    "向量共线定理",
+    "基本不等式求最值（“一正、二定、三相等”）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"220\" viewBox=\"0 0 520 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"60\" y1=\"185\" x2=\"210\" y2=\"45\"/><line x1=\"210\" y1=\"45\" x2=\"330\" y2=\"185\"/><line x1=\"60\" y1=\"185\" x2=\"330\" y2=\"185\"/><circle cx=\"150\" cy=\"100\" r=\"4\"/><text x=\"130\" y=\"95\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">G</text><circle cx=\"290\" cy=\"185\" r=\"4\"/><text x=\"285\" y=\"208\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text><line x1=\"330\" y1=\"185\" x2=\"150\" y2=\"100\"/><line x1=\"210\" y1=\"45\" x2=\"290\" y2=\"185\"/><circle cx=\"235\" cy=\"140\" r=\"4\"/><text x=\"240\" y=\"135\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"205\" y=\"35\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A 图1</text><text x=\"45\" y=\"200\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"335\" y=\"200\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><line x1=\"380\" y1=\"185\" x2=\"470\" y2=\"45\"/><line x1=\"470\" y1=\"45\" x2=\"510\" y2=\"185\"/><line x1=\"380\" y1=\"185\" x2=\"510\" y2=\"185\"/><line x1=\"425\" y1=\"110\" x2=\"495\" y2=\"135\"/><text x=\"465\" y=\"35\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A 图2</text><text x=\"405\" y=\"105\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">E</text><text x=\"498\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F</text><text x=\"465\" y=\"160\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"220\" viewBox=\"0 0 520 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"60\" y1=\"185\" x2=\"210\" y2=\"45\"/><line x1=\"210\" y1=\"45\" x2=\"330\" y2=\"185\"/><line x1=\"60\" y1=\"185\" x2=\"330\" y2=\"185\"/><circle cx=\"150\" cy=\"100\" r=\"4\"/><text x=\"130\" y=\"95\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">G</text><circle cx=\"290\" cy=\"185\" r=\"4\"/><text x=\"285\" y=\"208\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text><line x1=\"330\" y1=\"185\" x2=\"150\" y2=\"100\"/><line x1=\"210\" y1=\"45\" x2=\"290\" y2=\"185\"/><circle cx=\"235\" cy=\"140\" r=\"4\"/><text x=\"240\" y=\"135\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"205\" y=\"35\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A 图1</text><text x=\"45\" y=\"200\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"335\" y=\"200\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><line x1=\"380\" y1=\"185\" x2=\"470\" y2=\"45\"/><line x1=\"470\" y1=\"45\" x2=\"510\" y2=\"185\"/><line x1=\"380\" y1=\"185\" x2=\"510\" y2=\"185\"/><line x1=\"425\" y1=\"110\" x2=\"495\" y2=\"135\"/><text x=\"465\" y=\"35\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A 图2</text><text x=\"405\" y=\"105\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">E</text><text x=\"498\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F</text><text x=\"465\" y=\"160\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text></g></svg>",
+   "id": "mock-xhs29-hexi-gaosan-math-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs29-hexi-gaosan-math",
+   "province": "天津市",
+   "score": 15,
+   "source": "河西区高三上学期期中数学试卷",
+   "stem": "如图1所示，在 $\\triangle ABC$ 中，点 $D$ 在线段 $BC$ 上，满足 $3\\overrightarrow{CD}=\\overrightarrow{DB}$，$G$ 是线段 $AB$ 上的点，线段 $CG$ 与线段 $AD$ 交于点 $O$。\n(Ⅰ) 若 $\\overrightarrow{AD}=x\\overrightarrow{AB}+y\\overrightarrow{AC}$，求实数 $x,y$ 的值；\n(Ⅱ) 若 $3\\overrightarrow{AG}=2\\overrightarrow{GB}$，且满足 $\\overrightarrow{AO}=t\\overrightarrow{AD}$，(i) 求实数 $t$ 的值；(ii) 如图2，过点 $O$ 的直线与边 $AB,AC$ 分别交于点 $E,F$，设 $\\overrightarrow{AE}=\\lambda\\overrightarrow{AB}$，$\\overrightarrow{AF}=\\mu\\overrightarrow{AC}$（$\\lambda>0,\\mu>0$），求 $\\lambda+\\mu$ 的最小值。",
+   "subject": "数学",
+   "tags": [
+    "平面向量",
+    "基本不等式"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：公差 $d=3$，$a_1=2$，$S_{11}=187$ 得 $b_4=16$，公比2。奇数项 $c_n=\\tan(3n+5)-\\tan(3n-1)$，裂项求和得 $\\tan(6n+2)-\\tan2$；偶数项和为 $\\sum_{k=1}^n(-4)^k(2k-1)=\\frac{12+(40n-12)(-4)^n}{25}$。新数列中 $a_{11}$ 位于第2057项，第2026项在 $a_{10}$ 后的1中，$T_{2026}=(a_1+\\cdots+a_{10})+2016=2171$。",
+   "answer": "(Ⅰ) $a_n=3n-1$，$b_n=2^n$；(Ⅱ) $\\tan(6n+2)-\\tan2+\\frac{12+(40n-12)(-4)^n}{25}$；(Ⅲ) 2171",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等比数列的定义与通项公式",
+    "裂项相消法",
+    "错位相减法"
+   ],
+   "id": "mock-xhs29-hexi-gaosan-math-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs29-hexi-gaosan-math",
+   "province": "天津市",
+   "score": 15,
+   "source": "河西区高三上学期期中数学试卷",
+   "stem": "已知等差数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，数列 $\\{b_n\\}$ 是等比数列，满足 $a_1=b_1$，$a_2=5$，$a_3+a_4=19$，$S_{11}=11(b_4+1)$。\n(Ⅰ) 求 $\\{a_n\\}$ 和 $\\{b_n\\}$ 的通项公式；\n(Ⅱ) 对任意的正整数 $n$，设 $c_n=\\begin{cases}\\frac{\\sin6}{\\cos(a_n)\\cos(a_{n+2})},&n\\text{为奇数}\\(-1)^{\\frac{n}{2}}(n-1)b_n,&n\\text{为偶数}\\end{cases}$，求 $\\sum_{i=1}^{2n}c_i$（$n\\in\\mathbf{N}^*$）。\n(Ⅲ) 若对于数列 $\\{a_n\\}$，在 $a_k$ 和 $a_{k+1}$ 之间插入 $b_k$ 个1（$k\\in\\mathbf{N}^*$），组成一个新数列 $\\{d_n\\}$，记数列 $\\{d_n\\}$ 的前 $n$ 项和为 $T_n$，求 $T_{2026}$ 的值。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "等比数列",
+    "裂项求和"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：(Ⅰ) $f(0)=0$，$f^\\prime(0)=2$，切线 $y=2x$。(Ⅱ) $a\\ge0$ 时 $f>0$ 无零点；$-1\\le a<0$ 时 $f^\\prime>0$ 且 $f(0)=0$ 无零点；$a<-1$ 时 $f$ 先减后增且 $f(\\pi)>0$，有零点。故 $a<-1$。(Ⅲ) 由(Ⅱ) $a<-1$，$x_1\\in\\left(0,\\frac{\\pi}{2}\\right)$ 为极小值点，$f$ 在 $(x_1,\\pi)$ 上递增。由 $f^\\prime(x_1)=0$ 得 $a=-\\frac{e^{x_1}(x_1+1)}{\\cos x_1}$，代入得 $f(2x_1)=2e^{x_1}[x_1e^{x_1}-(x_1+1)\\sin x_1]>0=f(x_0)$，故 $x_0<2x_1$。",
+   "answer": "(Ⅰ) $y=2x$；(Ⅱ) $a<-1$；(Ⅲ) 见解析",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "利用导数研究函数的零点与方程的根",
+    "构造函数证明不等式"
+   ],
+   "id": "mock-xhs29-hexi-gaosan-math-20",
+   "no": "20",
+   "options": [],
+   "paperId": "mock-xhs29-hexi-gaosan-math",
+   "province": "天津市",
+   "score": 16,
+   "source": "河西区高三上学期期中数学试卷",
+   "stem": "已知函数 $f(x)=x\\cdot e^x+a\\sin x$（$a\\in\\mathbf{R}$，$e$ 为自然对数的底数）。\n(Ⅰ) 当 $a=1$ 时，求曲线 $y=f(x)$ 在点 $(0,f(0))$ 处的切线方程；\n(Ⅱ) 若函数 $f(x)$ 在 $(0,\\pi)$ 内有零点，求实数 $a$ 的取值范围；\n(Ⅲ) 若存在 $x_0,x_1\\in(0,\\pi)$，使得 $f(x_0)=f^\\prime(x_1)=0$，求证：$x_0<2x_1$。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "函数零点",
+    "不等式证明"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

@@ -1,0 +1,368 @@
+{
+ "answerNote": "原卷附参考答案，逐题独立求解双验一致；无省份/年份/分值信息，省份填全国、年份与分值分配为推定明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs29-bixiu1-qizhong-yicuo-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 86,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "独立求解与原答案一致：初速度 $20\\mathrm{m/s}$，加速度大小 $4\\mathrm{m/s^2}$，停车时间 $5\\mathrm{s}$，位移 $50\\mathrm{m}$，平均速度 $10\\mathrm{m/s}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "速度公式 v=v₀+at",
+    "平均速度公式与中间时刻速度",
+    "刹车避撞问题（先判停车时间）"
+   ],
+   "id": "mock-xhs29-bixiu1-qizhong-yicuo-physics-1",
+   "no": "1",
+   "options": [
+    "A. 汽车开始刹车2.5s后停止运动",
+    "B. 汽车开始刹车6s内运动位移为48m",
+    "C. 汽车开始刹车时的速度大小为4m/s",
+    "D. 汽车从开始刹车到停止的过程，平均速度大小为10m/s"
+   ],
+   "paperId": "mock-xhs29-bixiu1-qizhong-yicuo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "高中物理必修一期中考试易错题集及参考解析",
+   "stem": "一辆汽车在水平路面上刹车减速，若以开始刹车时作为计时起点，汽车速度随时间变化的规律为 $v=20-4t$（其中 $v$ 的单位是 $\\mathrm{m/s}$，$t$ 的单位是 $\\mathrm{s}$）。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "匀变速直线运动",
+    "刹车"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：交点表示速度相等；两图线斜率绝对值均减小；速度始终为正，位移不断增大；非匀变速运动平均速度不等于初末速度平均值。",
+   "answer": "C",
+   "checkpointTags": [
+    "v–t 图像的斜率与面积",
+    "图像交点、面积类综合题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"220\" viewBox=\"0 0 320 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"45\" y1=\"185\" x2=\"290\" y2=\"185\"/><line x1=\"45\" y1=\"185\" x2=\"45\" y2=\"25\"/><path d=\"M45 160 Q160 150 260 55\" fill=\"none\" stroke=\"black\"/><path d=\"M45 45 Q160 70 260 155\" fill=\"none\" stroke=\"black\"/><text x=\"25\" y=\"50\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">v₂</text><text x=\"25\" y=\"165\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">v₁</text><text x=\"150\" y=\"90\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">I</text><text x=\"150\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">II</text><text x=\"255\" y=\"205\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">t₀</text><text x=\"285\" y=\"190\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">t</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"220\" viewBox=\"0 0 320 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"45\" y1=\"185\" x2=\"290\" y2=\"185\"/><line x1=\"45\" y1=\"185\" x2=\"45\" y2=\"25\"/><path d=\"M45 160 Q160 150 260 55\" fill=\"none\" stroke=\"black\"/><path d=\"M45 45 Q160 70 260 155\" fill=\"none\" stroke=\"black\"/><text x=\"25\" y=\"50\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">v₂</text><text x=\"25\" y=\"165\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">v₁</text><text x=\"150\" y=\"90\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">I</text><text x=\"150\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">II</text><text x=\"255\" y=\"205\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">t₀</text><text x=\"285\" y=\"190\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">t</text></g></svg>",
+   "id": "mock-xhs29-bixiu1-qizhong-yicuo-physics-2",
+   "no": "2",
+   "options": [
+    "A. 两条图像的交点代表此时两物体相遇",
+    "B. Ⅰ物体加速度不断减小，Ⅱ物体加速度不断增加",
+    "C. Ⅰ、Ⅱ两物体的位移都在不断增大",
+    "D. Ⅰ、Ⅱ两个物体的平均速度大小都是 $(v_1+v_2)/2$"
+   ],
+   "paperId": "mock-xhs29-bixiu1-qizhong-yicuo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "高中物理必修一期中考试易错题集及参考解析",
+   "stem": "从同一地点同时开始沿同一方向做直线运动的两个物体Ⅰ、Ⅱ的速度图像如图所示。在 $0\\sim t_0$ 时间内，下列说法中正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "v-t图像"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：$m_1$ 在碗底受重力和支持力，若细线有拉力则不能平衡，故拉力为零；$m_2$ 受重力和地面支持力。",
+   "answer": "D",
+   "checkpointTags": [
+    "受力分析的步骤（一重、二弹、三摩擦、四其他）",
+    "弹力有无的判断（假设法）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"220\" viewBox=\"0 0 360 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><path d=\"M45 60 A105 105 0 0 0 255 60\" fill=\"none\" stroke=\"black\"/><line x1=\"45\" y1=\"60\" x2=\"255\" y2=\"60\" stroke-dasharray=\"5 4\"/><circle cx=\"150\" cy=\"165\" r=\"13\"/><text x=\"120\" y=\"160\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">m₁</text><line x1=\"150\" y1=\"60\" x2=\"150\" y2=\"152\"/><line x1=\"150\" y1=\"152\" x2=\"255\" y2=\"60\"/><text x=\"145\" y=\"52\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"160\" y=\"95\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">α=90°</text><line x1=\"255\" y1=\"60\" x2=\"255\" y2=\"185\"/><circle cx=\"255\" cy=\"198\" r=\"13\"/><text x=\"272\" y=\"202\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">m₂</text><line x1=\"225\" y1=\"212\" x2=\"290\" y2=\"212\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"220\" viewBox=\"0 0 360 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><path d=\"M45 60 A105 105 0 0 0 255 60\" fill=\"none\" stroke=\"black\"/><line x1=\"45\" y1=\"60\" x2=\"255\" y2=\"60\" stroke-dasharray=\"5 4\"/><circle cx=\"150\" cy=\"165\" r=\"13\"/><text x=\"120\" y=\"160\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">m₁</text><line x1=\"150\" y1=\"60\" x2=\"150\" y2=\"152\"/><line x1=\"150\" y1=\"152\" x2=\"255\" y2=\"60\"/><text x=\"145\" y=\"52\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"160\" y=\"95\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">α=90°</text><line x1=\"255\" y1=\"60\" x2=\"255\" y2=\"185\"/><circle cx=\"255\" cy=\"198\" r=\"13\"/><text x=\"272\" y=\"202\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">m₂</text><line x1=\"225\" y1=\"212\" x2=\"290\" y2=\"212\"/></g></svg>",
+   "id": "mock-xhs29-bixiu1-qizhong-yicuo-physics-3",
+   "no": "3",
+   "options": [
+    "A. m1受4个力、m2受3个力作用",
+    "B. m1受3个力、m2受3个力作用",
+    "C. m1受2个力、m2受3个力作用",
+    "D. m1受2个力、m2受2个力作用"
+   ],
+   "paperId": "mock-xhs29-bixiu1-qizhong-yicuo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "高中物理必修一期中考试易错题集及参考解析",
+   "stem": "如图所示，一个半球形的碗放在桌面上，碗口水平，$O$ 点为其球心，碗的内表面及碗口是光滑的。一根细线跨在碗口上，线的两端分别系有质量为 $m_1$ 和 $m_2$ 的小球。当它们处于平衡状态时，质量为 $m_1$ 的小球与 $O$ 点的连线与水平线的夹角为 $\\alpha=90^\\circ$，质量为 $m_2$ 的小球位于水平地面上。现对两个小球的受力情况进行分析，你认为正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "受力分析",
+    "平衡"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：相邻位移差 $\\Delta y=10\\mathrm{cm}=gT^2$，得 $T=0.1\\mathrm{s}$，相邻时间相等。$v_C=\\frac{BD}{2T}=\\frac{0.80}{0.2}=4\\mathrm{m/s}$；B、C、D速度比为 $3:4:5$。",
+   "answer": "B",
+   "checkpointTags": [
+    "自由落体公式与比例规律",
+    "逐差公式 Δx=aT²"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"300\" viewBox=\"0 0 220 300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"80\" y1=\"25\" x2=\"150\" y2=\"25\"/><line x1=\"95\" y1=\"25\" x2=\"95\" y2=\"270\"/><line x1=\"135\" y1=\"25\" x2=\"135\" y2=\"270\"/><circle cx=\"115\" cy=\"45\" r=\"6\"/><text x=\"140\" y=\"50\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A 0</text><circle cx=\"115\" cy=\"80\" r=\"6\"/><text x=\"140\" y=\"85\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B 25</text><circle cx=\"115\" cy=\"140\" r=\"6\"/><text x=\"140\" y=\"145\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C 60</text><circle cx=\"115\" cy=\"235\" r=\"6\"/><text x=\"140\" y=\"240\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D 105(cm)</text><text x=\"35\" y=\"160\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">光源</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"300\" viewBox=\"0 0 220 300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"80\" y1=\"25\" x2=\"150\" y2=\"25\"/><line x1=\"95\" y1=\"25\" x2=\"95\" y2=\"270\"/><line x1=\"135\" y1=\"25\" x2=\"135\" y2=\"270\"/><circle cx=\"115\" cy=\"45\" r=\"6\"/><text x=\"140\" y=\"50\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A 0</text><circle cx=\"115\" cy=\"80\" r=\"6\"/><text x=\"140\" y=\"85\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B 25</text><circle cx=\"115\" cy=\"140\" r=\"6\"/><text x=\"140\" y=\"145\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C 60</text><circle cx=\"115\" cy=\"235\" r=\"6\"/><text x=\"140\" y=\"240\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D 105(cm)</text><text x=\"35\" y=\"160\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">光源</text></g></svg>",
+   "id": "mock-xhs29-bixiu1-qizhong-yicuo-physics-4",
+   "no": "4",
+   "options": [
+    "A. 间歇发光的时间间隔是0.2s",
+    "B. 水滴在C点的速度是4m/s",
+    "C. 水滴在B、C、D点速度之比满足 $v_B:v_C:v_D=1:2:3$",
+    "D. 水滴在下落过程中通过相邻两点间的时间满足 $t_{AB}<t_{BC}<t_{CD}$"
+   ],
+   "paperId": "mock-xhs29-bixiu1-qizhong-yicuo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "高中物理必修一期中考试易错题集及参考解析",
+   "stem": "科技馆中有一个“反重力”展品，其上端有一个不断均匀滴水的水龙头，在一种特殊的间歇闪光灯的照射下，若调节间歇闪光时间间隔，每次闪光时上一个水滴刚好下到下一个水滴的位置，可以看到一种奇特的现象，水滴似乎不再下落，而仿佛是固定在图中的A、B、C、D四个位置不动（位置读数依次为0、25、60、105，单位：cm），不计水滴受到的空气阻力，取重力加速度 $g=10\\mathrm{m/s^2}$，对出现的这种现象，下列描述正确的有（　）",
+   "subject": "物理",
+   "tags": [
+    "自由落体",
+    "频闪"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：滑动摩擦力与相对运动方向相反；桌面对砚台为静摩擦力，与压力不成正比；压力由砚台形变产生；支持力等于砚台重力与墨条压力之和。",
+   "answer": "AD",
+   "checkpointTags": [
+    "摩擦力方向的判断（与相对运动或趋势相反）",
+    "静摩擦力的特点与取值范围",
+    "弹力产生的条件与方向（面面、点面、绳、杆）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"180\" viewBox=\"0 0 360 180\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"40\" y1=\"150\" x2=\"320\" y2=\"150\"/><line x1=\"70\" y1=\"150\" x2=\"70\" y2=\"115\"/><line x1=\"70\" y1=\"115\" x2=\"290\" y2=\"115\"/><line x1=\"290\" y1=\"115\" x2=\"290\" y2=\"150\"/><rect x=\"165\" y=\"35\" width=\"18\" height=\"80\" fill=\"none\" stroke=\"black\"/><line x1=\"190\" y1=\"60\" x2=\"230\" y2=\"60\"/><text x=\"195\" y=\"50\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">墨条→</text><text x=\"155\" y=\"140\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">砚台</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"180\" viewBox=\"0 0 360 180\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"40\" y1=\"150\" x2=\"320\" y2=\"150\"/><line x1=\"70\" y1=\"150\" x2=\"70\" y2=\"115\"/><line x1=\"70\" y1=\"115\" x2=\"290\" y2=\"115\"/><line x1=\"290\" y1=\"115\" x2=\"290\" y2=\"150\"/><rect x=\"165\" y=\"35\" width=\"18\" height=\"80\" fill=\"none\" stroke=\"black\"/><line x1=\"190\" y1=\"60\" x2=\"230\" y2=\"60\"/><text x=\"195\" y=\"50\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">墨条→</text><text x=\"155\" y=\"140\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">砚台</text></g></svg>",
+   "id": "mock-xhs29-bixiu1-qizhong-yicuo-physics-5",
+   "no": "5",
+   "options": [
+    "A. 砚台对墨条的摩擦力方向水平向左",
+    "B. 桌面对砚台的摩擦力跟压力的大小成正比",
+    "C. 砚台对桌面的压力产生的直接原因是桌面的形变",
+    "D. 桌面对砚台的支持力大于墨条对砚台的压力"
+   ],
+   "paperId": "mock-xhs29-bixiu1-qizhong-yicuo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "高中物理必修一期中考试易错题集及参考解析",
+   "stem": "（多选）利用砚台磨墨是我国书法中的优良传统。如图，在磨墨过程中砚台始终静止在水平桌面上，当墨条的速度方向水平向右时，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "摩擦力",
+    "弹力"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：0～2s加速、2～4s减速到零，之后重复，速度方向始终不变；两段位移相等；速度变化大小相等但方向相反。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "动力学中的图像问题（F–t、a–t）",
+    "多过程匀变速问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"220\" viewBox=\"0 0 380 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"50\" y1=\"110\" x2=\"350\" y2=\"110\"/><line x1=\"50\" y1=\"190\" x2=\"50\" y2=\"25\"/><line x1=\"50\" y1=\"45\" x2=\"130\" y2=\"45\"/><line x1=\"130\" y1=\"45\" x2=\"130\" y2=\"175\"/><line x1=\"130\" y1=\"175\" x2=\"210\" y2=\"175\"/><line x1=\"210\" y1=\"175\" x2=\"210\" y2=\"45\"/><line x1=\"210\" y1=\"45\" x2=\"290\" y2=\"45\"/><line x1=\"290\" y1=\"45\" x2=\"290\" y2=\"175\"/><line x1=\"290\" y1=\"175\" x2=\"350\" y2=\"175\" stroke-dasharray=\"5 4\"/><text x=\"25\" y=\"50\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">2</text><text x=\"18\" y=\"180\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">-2</text><text x=\"125\" y=\"205\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">2</text><text x=\"205\" y=\"205\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">4</text><text x=\"285\" y=\"205\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">6 8 t/s</text><text x=\"35\" y=\"30\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">a</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"220\" viewBox=\"0 0 380 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"50\" y1=\"110\" x2=\"350\" y2=\"110\"/><line x1=\"50\" y1=\"190\" x2=\"50\" y2=\"25\"/><line x1=\"50\" y1=\"45\" x2=\"130\" y2=\"45\"/><line x1=\"130\" y1=\"45\" x2=\"130\" y2=\"175\"/><line x1=\"130\" y1=\"175\" x2=\"210\" y2=\"175\"/><line x1=\"210\" y1=\"175\" x2=\"210\" y2=\"45\"/><line x1=\"210\" y1=\"45\" x2=\"290\" y2=\"45\"/><line x1=\"290\" y1=\"45\" x2=\"290\" y2=\"175\"/><line x1=\"290\" y1=\"175\" x2=\"350\" y2=\"175\" stroke-dasharray=\"5 4\"/><text x=\"25\" y=\"50\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">2</text><text x=\"18\" y=\"180\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">-2</text><text x=\"125\" y=\"205\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">2</text><text x=\"205\" y=\"205\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">4</text><text x=\"285\" y=\"205\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">6 8 t/s</text><text x=\"35\" y=\"30\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">a</text></g></svg>",
+   "id": "mock-xhs29-bixiu1-qizhong-yicuo-physics-6",
+   "no": "6",
+   "options": [
+    "A. 物体在2s、4s等时刻改变运动方向",
+    "B. 物体在4s、8s等时刻改变运动方向",
+    "C. 0～2s内与2s～4s内物体的位移相等",
+    "D. 0～2s内与2s～4s内物体的速度变化相同"
+   ],
+   "paperId": "mock-xhs29-bixiu1-qizhong-yicuo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "高中物理必修一期中考试易错题集及参考解析",
+   "stem": "（多选）一物体从静止开始做直线运动，其加速度a与时间t的变化关系如图所示，则下列判断不正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "a-t图像",
+    "匀变速运动"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：匀速爬升时静摩擦力向上且与重力平衡；下滑未说明匀速，摩擦力与重力关系不确定；握紧只增大最大静摩擦力。",
+   "answer": "AB",
+   "checkpointTags": [
+    "静摩擦力的特点与取值范围",
+    "共点力与平衡状态、平衡条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"265\" viewBox=\"0 0 340 265\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"60\" y1=\"245\" x2=\"300\" y2=\"245\"/><line x1=\"66\" y1=\"245\" x2=\"59\" y2=\"254\"/><line x1=\"84\" y1=\"245\" x2=\"77\" y2=\"254\"/><line x1=\"102\" y1=\"245\" x2=\"95\" y2=\"254\"/><line x1=\"120\" y1=\"245\" x2=\"113\" y2=\"254\"/><line x1=\"138\" y1=\"245\" x2=\"131\" y2=\"254\"/><line x1=\"156\" y1=\"245\" x2=\"149\" y2=\"254\"/><line x1=\"174\" y1=\"245\" x2=\"167\" y2=\"254\"/><line x1=\"192\" y1=\"245\" x2=\"185\" y2=\"254\"/><line x1=\"210\" y1=\"245\" x2=\"203\" y2=\"254\"/><line x1=\"228\" y1=\"245\" x2=\"221\" y2=\"254\"/><line x1=\"246\" y1=\"245\" x2=\"239\" y2=\"254\"/><line x1=\"264\" y1=\"245\" x2=\"257\" y2=\"254\"/><line x1=\"282\" y1=\"245\" x2=\"275\" y2=\"254\"/><line x1=\"150\" y1=\"25\" x2=\"150\" y2=\"245\"/><line x1=\"162\" y1=\"25\" x2=\"162\" y2=\"245\"/><circle cx=\"205\" cy=\"70\" r=\"15\"/><line x1=\"200\" y1=\"85\" x2=\"190\" y2=\"145\"/><line x1=\"190\" y1=\"145\" x2=\"168\" y2=\"175\"/><line x1=\"190\" y1=\"145\" x2=\"215\" y2=\"180\"/><line x1=\"196\" y1=\"100\" x2=\"163\" y2=\"88\"/><line x1=\"196\" y1=\"118\" x2=\"163\" y2=\"128\"/><line x1=\"168\" y1=\"175\" x2=\"163\" y2=\"205\"/><line x1=\"215\" y1=\"180\" x2=\"205\" y2=\"212\"/><line x1=\"120\" y1=\"150\" x2=\"120\" y2=\"92\"/><polyline points=\"123.4,100.3 120,92 116.6,100.3\" fill=\"none\"/><text x=\"78\" y=\"118\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">摩擦力 f</text><line x1=\"245\" y1=\"120\" x2=\"245\" y2=\"185\"/><polyline points=\"241.6,176.7 245,185 248.4,176.7\" fill=\"none\"/><text x=\"252\" y=\"158\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">重力 mg</text><line x1=\"205\" y1=\"45\" x2=\"205\" y2=\"25\"/><polyline points=\"208.4,33.3 205,25 201.6,33.3\" fill=\"none\"/><text x=\"212\" y=\"38\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">匀速上升</text><text x=\"140\" y=\"18\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">杆</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"265\" viewBox=\"0 0 340 265\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"60\" y1=\"245\" x2=\"300\" y2=\"245\"/><line x1=\"66\" y1=\"245\" x2=\"59\" y2=\"254\"/><line x1=\"84\" y1=\"245\" x2=\"77\" y2=\"254\"/><line x1=\"102\" y1=\"245\" x2=\"95\" y2=\"254\"/><line x1=\"120\" y1=\"245\" x2=\"113\" y2=\"254\"/><line x1=\"138\" y1=\"245\" x2=\"131\" y2=\"254\"/><line x1=\"156\" y1=\"245\" x2=\"149\" y2=\"254\"/><line x1=\"174\" y1=\"245\" x2=\"167\" y2=\"254\"/><line x1=\"192\" y1=\"245\" x2=\"185\" y2=\"254\"/><line x1=\"210\" y1=\"245\" x2=\"203\" y2=\"254\"/><line x1=\"228\" y1=\"245\" x2=\"221\" y2=\"254\"/><line x1=\"246\" y1=\"245\" x2=\"239\" y2=\"254\"/><line x1=\"264\" y1=\"245\" x2=\"257\" y2=\"254\"/><line x1=\"282\" y1=\"245\" x2=\"275\" y2=\"254\"/><line x1=\"150\" y1=\"25\" x2=\"150\" y2=\"245\"/><line x1=\"162\" y1=\"25\" x2=\"162\" y2=\"245\"/><circle cx=\"205\" cy=\"70\" r=\"15\"/><line x1=\"200\" y1=\"85\" x2=\"190\" y2=\"145\"/><line x1=\"190\" y1=\"145\" x2=\"168\" y2=\"175\"/><line x1=\"190\" y1=\"145\" x2=\"215\" y2=\"180\"/><line x1=\"196\" y1=\"100\" x2=\"163\" y2=\"88\"/><line x1=\"196\" y1=\"118\" x2=\"163\" y2=\"128\"/><line x1=\"168\" y1=\"175\" x2=\"163\" y2=\"205\"/><line x1=\"215\" y1=\"180\" x2=\"205\" y2=\"212\"/><line x1=\"120\" y1=\"150\" x2=\"120\" y2=\"92\"/><polyline points=\"123.4,100.3 120,92 116.6,100.3\" fill=\"none\"/><text x=\"78\" y=\"118\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">摩擦力 f</text><line x1=\"245\" y1=\"120\" x2=\"245\" y2=\"185\"/><polyline points=\"241.6,176.7 245,185 248.4,176.7\" fill=\"none\"/><text x=\"252\" y=\"158\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">重力 mg</text><line x1=\"205\" y1=\"45\" x2=\"205\" y2=\"25\"/><polyline points=\"208.4,33.3 205,25 201.6,33.3\" fill=\"none\"/><text x=\"212\" y=\"38\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">匀速上升</text><text x=\"140\" y=\"18\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">杆</text></g></svg>",
+   "id": "mock-xhs29-bixiu1-qizhong-yicuo-physics-7",
+   "no": "7",
+   "options": [
+    "A. 战士向上爬升时受到的摩擦力方向向上",
+    "B. 战士向上爬升时受到的摩擦力与其受到的重力一定大小相等",
+    "C. 战士下滑时的摩擦力一定小于战士的重力",
+    "D. 战士向上爬升时手握得越紧，杆子与手之间的摩擦力就会越大"
+   ],
+   "paperId": "mock-xhs29-bixiu1-qizhong-yicuo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "高中物理必修一期中考试易错题集及参考解析",
+   "stem": "（多选）某战士爬杆训练的场景如图所示，关于战士在匀速竖直向上爬升的过程和下滑的过程中的受力情况，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "静摩擦力",
+    "平衡"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：$F=k(l+h-l_0)$，图线斜率 $k=\\frac{30-10}{0.40}=50\\mathrm{N/m}$；$l=0$ 时 $F=10\\mathrm{N}$，得 $l_0=h-F/k=0.3\\mathrm{m}$。",
+   "answer": "(1) 50；(2) 0.3；(3) 在弹性限度内，弹簧的弹力与弹簧的伸长量成正比",
+   "checkpointTags": [
+    "胡克定律与弹簧问题",
+    "探究弹簧弹力与形变量的关系（图像法处理）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"220\" viewBox=\"0 0 460 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"40\" y1=\"70\" x2=\"220\" y2=\"70\"/><path d=\"M45 85 q12 -14 24 0 q12 14 24 0 q12 -14 24 0 q12 14 24 0\" fill=\"none\" stroke=\"black\"/><line x1=\"40\" y1=\"120\" x2=\"300\" y2=\"120\"/><text x=\"110\" y=\"145\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">h</text><text x=\"235\" y=\"110\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">l</text><circle cx=\"320\" cy=\"120\" r=\"18\"/><line x1=\"320\" y1=\"138\" x2=\"320\" y2=\"190\"/><rect x=\"305\" y=\"190\" width=\"30\" height=\"22\" fill=\"none\" stroke=\"black\"/><line x1=\"360\" y1=\"185\" x2=\"445\" y2=\"185\"/><line x1=\"360\" y1=\"185\" x2=\"360\" y2=\"35\"/><line x1=\"360\" y1=\"145\" x2=\"440\" y2=\"65\"/><text x=\"350\" y=\"55\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">30</text><text x=\"350\" y=\"110\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">20</text><text x=\"350\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">10</text><text x=\"395\" y=\"205\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">20 40 l/cm</text><text x=\"365\" y=\"30\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F/N 乙</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"220\" viewBox=\"0 0 460 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"40\" y1=\"70\" x2=\"220\" y2=\"70\"/><path d=\"M45 85 q12 -14 24 0 q12 14 24 0 q12 -14 24 0 q12 14 24 0\" fill=\"none\" stroke=\"black\"/><line x1=\"40\" y1=\"120\" x2=\"300\" y2=\"120\"/><text x=\"110\" y=\"145\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">h</text><text x=\"235\" y=\"110\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">l</text><circle cx=\"320\" cy=\"120\" r=\"18\"/><line x1=\"320\" y1=\"138\" x2=\"320\" y2=\"190\"/><rect x=\"305\" y=\"190\" width=\"30\" height=\"22\" fill=\"none\" stroke=\"black\"/><line x1=\"360\" y1=\"185\" x2=\"445\" y2=\"185\"/><line x1=\"360\" y1=\"185\" x2=\"360\" y2=\"35\"/><line x1=\"360\" y1=\"145\" x2=\"440\" y2=\"65\"/><text x=\"350\" y=\"55\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">30</text><text x=\"350\" y=\"110\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">20</text><text x=\"350\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">10</text><text x=\"395\" y=\"205\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">20 40 l/cm</text><text x=\"365\" y=\"30\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F/N 乙</text></g></svg>",
+   "id": "mock-xhs29-bixiu1-qizhong-yicuo-physics-8",
+   "no": "8",
+   "options": [],
+   "paperId": "mock-xhs29-bixiu1-qizhong-yicuo-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "高中物理必修一期中考试易错题集及参考解析",
+   "stem": "如图甲所示，一轻弹簧一端固定于深度 $h=0.5\\mathrm{m}$ 的小筒中（没有外力作用时弹簧的另一端也位于筒内），实验只能测量出筒外弹簧的长度 $l$，现要测出弹簧的原长 $l_0$ 和弹簧的劲度系数 $k$，实验小组的同学将小筒水平固定在桌面上，通过改变所挂钩码的个数来改变 $l$，作出的 $F$-$l$ 图线为如图乙所示的直线，试回答下列问题：(1) 弹簧的劲度系数 $k=$____ $\\mathrm{N/m}$。(2) 弹簧的原长 $l_0=$____ $\\mathrm{m}$。(3) 该实验说明____。",
+   "subject": "物理",
+   "tags": [
+    "胡克定律",
+    "图像法"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：计数点时间间隔 $0.1\\mathrm{s}$，$v_C=\\frac{OD-OB}{0.2}=0.96\\mathrm{m/s}$；相邻位移差约 $2.4\\mathrm{cm}$，$a=\\frac{\\Delta x}{T^2}=2.4\\mathrm{m/s^2}$。实际频率变低、实际时间间隔变大，按原间隔计算速度偏大。",
+   "answer": "(1) AD；(2) 之前；(3) 0.96；2.4；偏大",
+   "checkpointTags": [
+    "打点计时器与纸带处理",
+    "由纸带求瞬时速度与加速度（逐差法）",
+    "实验误差与注意事项"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"140\" viewBox=\"0 0 520 140\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><rect x=\"25\" y=\"35\" width=\"470\" height=\"55\" fill=\"none\" stroke=\"black\"/><circle cx=\"70\" cy=\"62\" r=\"4\"/><text x=\"65\" y=\"30\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><circle cx=\"130\" cy=\"62\" r=\"4\"/><text x=\"125\" y=\"30\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><circle cx=\"230\" cy=\"62\" r=\"4\"/><text x=\"225\" y=\"30\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><circle cx=\"360\" cy=\"62\" r=\"4\"/><text x=\"355\" y=\"30\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><circle cx=\"475\" cy=\"62\" r=\"4\"/><text x=\"470\" y=\"30\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text><text x=\"70\" y=\"115\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">OA=3.60  OB=9.61  OC=18.01  OD=28.81 (cm)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"140\" viewBox=\"0 0 520 140\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><rect x=\"25\" y=\"35\" width=\"470\" height=\"55\" fill=\"none\" stroke=\"black\"/><circle cx=\"70\" cy=\"62\" r=\"4\"/><text x=\"65\" y=\"30\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><circle cx=\"130\" cy=\"62\" r=\"4\"/><text x=\"125\" y=\"30\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><circle cx=\"230\" cy=\"62\" r=\"4\"/><text x=\"225\" y=\"30\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><circle cx=\"360\" cy=\"62\" r=\"4\"/><text x=\"355\" y=\"30\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><circle cx=\"475\" cy=\"62\" r=\"4\"/><text x=\"470\" y=\"30\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text><text x=\"70\" y=\"115\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">OA=3.60  OB=9.61  OC=18.01  OD=28.81 (cm)</text></g></svg>",
+   "id": "mock-xhs29-bixiu1-qizhong-yicuo-physics-9",
+   "no": "9",
+   "options": [],
+   "paperId": "mock-xhs29-bixiu1-qizhong-yicuo-physics",
+   "province": "全国",
+   "score": 8,
+   "source": "高中物理必修一期中考试易错题集及参考解析",
+   "stem": "小明在研究小车做匀变速直线运动的规律时，用打点计时器记录了被小车拖动的纸带的运动情况。如图所示是他选取的一条点迹清晰的纸带，每隔4个点取一个计数点，图中O、A、B、C、D为相邻的计数点（单位：cm，OA=3.60，OB=9.61，OC=18.01，OD=28.81）。\n(1) 实验中除电磁打点计时器（含纸带、复写纸）、小车、平板、重锤、导线及开关外，在下面的仪器和器材中，还需使用的有____。（多选）A. 频率为50Hz电压为8V的交流电源；B. 频率为50Hz电压为220V的交流电源；C. 秒表；D. 刻度尺。\n(2) 安装纸带时，应将纸带置于复写纸的下方，把纸带固定在小车上，应在放开小车____（填“之前”或“之后”）接通打点计时器的电源。\n(3) 由图中数据可知，打点计时器打下C点时小车速度大小是____ $\\mathrm{m/s}$，小车运动的加速度是____ $\\mathrm{m/s^2}$（结果均保留2位有效数字）；若实际工作时电源频率变成40Hz而没有察觉，则计算出打下B点时小车的速度将____（填“偏大”“偏小”或“无法确定”）。",
+   "subject": "物理",
+   "tags": [
+    "打点计时器",
+    "纸带处理"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：$t=v_0/a=4\\mathrm{s}$；反应距离 $10\\mathrm{m}$，刹车距离 $v_0^2/(2a)=40\\mathrm{m}$，距障碍物 $105-10-40=55\\mathrm{m}$。",
+   "answer": "(1) $4\\mathrm{s}$；(2) $55\\mathrm{m}$",
+   "checkpointTags": [
+    "刹车避撞问题（先判停车时间）",
+    "速度—位移公式 v²−v₀²=2ax"
+   ],
+   "id": "mock-xhs29-bixiu1-qizhong-yicuo-physics-10",
+   "no": "10",
+   "options": [],
+   "paperId": "mock-xhs29-bixiu1-qizhong-yicuo-physics",
+   "province": "全国",
+   "score": 10,
+   "source": "高中物理必修一期中考试易错题集及参考解析",
+   "stem": "某公路上汽车驾驶员以 $v_0=20\\mathrm{m/s}$ 的速度匀速行驶，突然发现距离前方 $s_1=105\\mathrm{m}$ 处有一障碍物，经过反应时间 $t_0=0.5\\mathrm{s}$ 后，该驾驶员立即操纵刹车，刹车后汽车加速度大小为 $a=5\\mathrm{m/s^2}$，求：(1) 开始刹车后汽车做减速运动的时间 $t$；(2) 汽车停止时与障碍物的距离 $L$。",
+   "subject": "物理",
+   "tags": [
+    "刹车",
+    "匀变速运动"
+   ],
+   "type": "计算题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：(1) 加速距离 $60\\mathrm{m}$，匀速距离 $120\\mathrm{m}$，共 $180\\mathrm{m}$。(2) 此时猎豹运动 $8\\mathrm{s}$，羚羊加速 $4\\mathrm{s}$ 后匀速，共运动 $145\\mathrm{m}$，初始距离 $35\\mathrm{m}$。(3) 猎豹减速到与羚羊同速时猎豹共跑 $235\\mathrm{m}$、羚羊跑 $195\\mathrm{m}$，故初始距离不超过 $40\\mathrm{m}$。",
+   "answer": "(1) $180\\mathrm{m}$；(2) $35\\mathrm{m}$；(3) $\\Delta x\\le40\\mathrm{m}$",
+   "checkpointTags": [
+    "追及相遇的临界条件（速度相等时距离极值）",
+    "多过程匀变速问题"
+   ],
+   "id": "mock-xhs29-bixiu1-qizhong-yicuo-physics-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs29-bixiu1-qizhong-yicuo-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "高中物理必修一期中考试易错题集及参考解析",
+   "stem": "自然界时刻发生你死我活的奔袭，比如在一场猎豹抓捕羚羊的赛跑中，猎豹从静止开始奔跑，以大小为 $a_1=7.5\\mathrm{m/s^2}$ 的加速度匀加速到最大速度 $v_1=30\\mathrm{m/s}$，达到最大速度后只能维持这个速度 $t_0=4.0\\mathrm{s}$，接着做加速度大小为 $a=2.5\\mathrm{m/s^2}$ 的匀减速运动直到停止；弱小但反应极快的羚羊从静止开始奔跑，能以大小为 $a_2=6.25\\mathrm{m/s^2}$ 的加速度匀加速到最大速度 $v_2=25\\mathrm{m/s}$，并能维持该速度一段较长的时间。设猎豹距离羚羊 $x$ 时开始攻击，羚羊则在猎豹开始攻击后 $t^\\prime=0.2\\mathrm{s}$ 才开始奔跑，假定羚羊和猎豹均沿同一直线奔跑。\n(1) 计算猎豹在其速度开始减小前，奔跑的距离是多少？\n(2) 如果猎豹恰好在其速度即将减小时追上羚羊，求猎豹发起攻击时离羚羊的距离 $\\Delta x$；\n(3) 如果猎豹要保证能够追上羚羊，$\\Delta x$ 值应在什么范围？",
+   "subject": "物理",
+   "tags": [
+    "追及问题",
+    "多过程运动"
+   ],
+   "type": "计算题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：由 $v²=2ax$ 得 $a=0.5^2/(2\\times0.002)=62.5\\mathrm{m/s^2}$；$t=2x/v=0.008\\mathrm{s}$；距离改为 $5\\mathrm{mm}$ 时 $a^\\prime=25\\mathrm{m/s^2}$。",
+   "answer": "(1) $62.5\\mathrm{m/s^2}$；(2) $8\\mathrm{ms}$；(3) $25\\mathrm{m/s^2}$",
+   "checkpointTags": [
+    "速度—位移公式 v²−v₀²=2ax",
+    "平均速度公式与中间时刻速度"
+   ],
+   "id": "mock-xhs29-bixiu1-qizhong-yicuo-physics-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs29-bixiu1-qizhong-yicuo-physics",
+   "province": "全国",
+   "score": 10,
+   "source": "高中物理必修一期中考试易错题集及参考解析",
+   "stem": "人的头部是不能受到快速冲击和重击的，不然就会晕厥甚至死亡，但啄木鸟不怕“脑震荡”。研究发现，在它的大脑周围有一层绵状骨骼，内含液体，受到冲击的时候有缓冲作用。设啄木鸟在某次啄木时，其头部的速度为 $0.5\\mathrm{m/s}$，并在 $2\\mathrm{mm}$ 的距离内停下来，假设这一过程头部做匀减速运动。(1) 求啄木鸟头部做匀减速运动的加速度大小；(2) 求啄木鸟头部做匀减速运动的时间；(3) 得益于头内部的特殊生理结构，啄木鸟的大脑在此次敲击过程中得到了缓冲，使得匀减速的时间和距离都得到了延长，若其大脑在 $5\\mathrm{mm}$ 的距离内停下来，求大脑的加速度大小。",
+   "subject": "物理",
+   "tags": [
+    "匀减速运动"
+   ],
+   "type": "计算题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：(1) $L=\\frac12gt_A^2$ 得 $t_A=0.5\\mathrm{s}$。(2) 此时B下落 $0.2\\mathrm{s}$、高度 $0.2\\mathrm{m}$，距管底 $1.05\\mathrm{m}$。(3) A反弹速度 $5\\mathrm{m/s}$ 向上，B速度 $2\\mathrm{m/s}$ 向下，设再经 $t^\\prime$ 相遇，由位移关系解得相遇点距管底 $0.6375\\mathrm{m}$，距管口 $H=1.25-0.6375=0.6125\\mathrm{m}$。",
+   "answer": "(1) $0.5\\mathrm{s}$；(2) $1.05\\mathrm{m}$；(3) $0.6125\\mathrm{m}$",
+   "checkpointTags": [
+    "自由落体公式与比例规律",
+    "竖直上抛运动的全程法与分段法",
+    "追及问题的解析法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"270\" viewBox=\"0 0 360 270\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"90\" y1=\"250\" x2=\"290\" y2=\"250\"/><line x1=\"96\" y1=\"250\" x2=\"89\" y2=\"259\"/><line x1=\"114\" y1=\"250\" x2=\"107\" y2=\"259\"/><line x1=\"132\" y1=\"250\" x2=\"125\" y2=\"259\"/><line x1=\"150\" y1=\"250\" x2=\"143\" y2=\"259\"/><line x1=\"168\" y1=\"250\" x2=\"161\" y2=\"259\"/><line x1=\"186\" y1=\"250\" x2=\"179\" y2=\"259\"/><line x1=\"204\" y1=\"250\" x2=\"197\" y2=\"259\"/><line x1=\"222\" y1=\"250\" x2=\"215\" y2=\"259\"/><line x1=\"240\" y1=\"250\" x2=\"233\" y2=\"259\"/><line x1=\"258\" y1=\"250\" x2=\"251\" y2=\"259\"/><line x1=\"276\" y1=\"250\" x2=\"269\" y2=\"259\"/><line x1=\"160\" y1=\"35\" x2=\"160\" y2=\"240\"/><line x1=\"220\" y1=\"35\" x2=\"220\" y2=\"240\"/><line x1=\"160\" y1=\"240\" x2=\"220\" y2=\"240\"/><line x1=\"148\" y1=\"35\" x2=\"172\" y2=\"35\"/><line x1=\"208\" y1=\"35\" x2=\"232\" y2=\"35\"/><text x=\"232\" y=\"42\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">管口</text><circle cx=\"190\" cy=\"205\" r=\"17\" fill=\"#ddd\"/><text x=\"182\" y=\"212\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><circle cx=\"190\" cy=\"105\" r=\"17\" fill=\"#ddd\"/><text x=\"182\" y=\"112\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><line x1=\"190\" y1=\"78\" x2=\"190\" y2=\"55\"/><polyline points=\"193.4,63.3 190,55 186.6,63.3\" fill=\"none\"/><text x=\"72\" y=\"62\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">先后释放</text><line x1=\"262\" y1=\"35\" x2=\"262\" y2=\"240\"/><polyline points=\"258.6,231.7 262,240 265.4,231.7\" fill=\"none\"/><text x=\"270\" y=\"145\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">L=1.25 m</text><text x=\"232\" y=\"245\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">管底</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"270\" viewBox=\"0 0 360 270\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"90\" y1=\"250\" x2=\"290\" y2=\"250\"/><line x1=\"96\" y1=\"250\" x2=\"89\" y2=\"259\"/><line x1=\"114\" y1=\"250\" x2=\"107\" y2=\"259\"/><line x1=\"132\" y1=\"250\" x2=\"125\" y2=\"259\"/><line x1=\"150\" y1=\"250\" x2=\"143\" y2=\"259\"/><line x1=\"168\" y1=\"250\" x2=\"161\" y2=\"259\"/><line x1=\"186\" y1=\"250\" x2=\"179\" y2=\"259\"/><line x1=\"204\" y1=\"250\" x2=\"197\" y2=\"259\"/><line x1=\"222\" y1=\"250\" x2=\"215\" y2=\"259\"/><line x1=\"240\" y1=\"250\" x2=\"233\" y2=\"259\"/><line x1=\"258\" y1=\"250\" x2=\"251\" y2=\"259\"/><line x1=\"276\" y1=\"250\" x2=\"269\" y2=\"259\"/><line x1=\"160\" y1=\"35\" x2=\"160\" y2=\"240\"/><line x1=\"220\" y1=\"35\" x2=\"220\" y2=\"240\"/><line x1=\"160\" y1=\"240\" x2=\"220\" y2=\"240\"/><line x1=\"148\" y1=\"35\" x2=\"172\" y2=\"35\"/><line x1=\"208\" y1=\"35\" x2=\"232\" y2=\"35\"/><text x=\"232\" y=\"42\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">管口</text><circle cx=\"190\" cy=\"205\" r=\"17\" fill=\"#ddd\"/><text x=\"182\" y=\"212\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><circle cx=\"190\" cy=\"105\" r=\"17\" fill=\"#ddd\"/><text x=\"182\" y=\"112\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><line x1=\"190\" y1=\"78\" x2=\"190\" y2=\"55\"/><polyline points=\"193.4,63.3 190,55 186.6,63.3\" fill=\"none\"/><text x=\"72\" y=\"62\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">先后释放</text><line x1=\"262\" y1=\"35\" x2=\"262\" y2=\"240\"/><polyline points=\"258.6,231.7 262,240 265.4,231.7\" fill=\"none\"/><text x=\"270\" y=\"145\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">L=1.25 m</text><text x=\"232\" y=\"245\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">管底</text></g></svg>",
+   "id": "mock-xhs29-bixiu1-qizhong-yicuo-physics-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs29-bixiu1-qizhong-yicuo-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "高中物理必修一期中考试易错题集及参考解析",
+   "stem": "如图所示，顶端开口、底端封闭、长度 $L=1.25\\mathrm{m}$ 的钢管（内壁光滑）竖直固定放置，A、B两小球的直径略小于钢管的内径，将小球A从管口由静止释放，经 $t=0.3\\mathrm{s}$ 后将小球B从管口由静止释放。已知小球A与管底碰撞后以原速率反弹，取重力加速度大小 $g=10\\mathrm{m/s^2}$，将两小球视为质点，不计空气阻力以及小球A与管底碰撞的时间，求：(1) 小球A第一次从管口下落到管底的时间 $t_A$；(2) 小球A第一次落到管底前的瞬间，小球B距离管底的位移 $x_B$；(3) 两小球第一次相遇的位置距管口的高度 $H$。",
+   "subject": "物理",
+   "tags": [
+    "自由落体",
+    "竖直上抛",
+    "相遇"
+   ],
+   "type": "计算题",
+   "year": 2026
+  }
+ ]
+}

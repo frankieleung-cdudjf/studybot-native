@@ -1,0 +1,44 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs29-laned-fenzi-donglilun",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 4,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "液化水的质量 $m=\\rho V$，物质的量 $n=\\frac{m}{M}=\\frac{\\rho V}{M}$，水分子总数 $N=nN_A=\\frac{\\rho VN_A}{M}$。将水分子看成球形并紧密排列，$V=N\\cdot\\frac{4}{3}\\pi\\left(\\frac{d}{2}\\right)^3$，代入 $N$ 解得 $d=\\sqrt[3]{\\frac{6M}{\\pi\\rho N_A}}$。故选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "阿伏加德罗常数：宏观量与微观量的桥梁",
+    "分子体积与分子个数的估算",
+    "分子的球形模型与立方体模型"
+   ],
+   "id": "MOCK-XHS29-LANED-FENZI-01",
+   "no": "1",
+   "options": [
+    "A. $N=\\frac{M}{\\rho VN_A}$，$d=\\sqrt[3]{\\frac{6M}{\\pi\\rho N_A}}$",
+    "B. $N=\\frac{\\rho VN_A}{M}$，$d=\\sqrt[3]{\\frac{\\pi\\rho N_A}{6M}}$",
+    "C. $N=\\frac{\\rho VN_A}{M}$，$d=\\sqrt[3]{\\frac{6M}{\\pi\\rho N_A}}$",
+    "D. $N=\\frac{M}{\\rho VN_A}$，$d=\\sqrt[3]{\\frac{\\pi\\rho N_A}{6M}}$"
+   ],
+   "paperId": "mock-xhs29-laned-fenzi-donglilun",
+   "province": "全国",
+   "score": 4,
+   "source": "选择性必修三第一章分子动理论典例",
+   "stem": "空调在制冷过程中，室内空气中的水蒸气接触蒸发器液化成水，经排水管排走，空气中水分越来越少。某空调工作一段时间后，排出液化水的体积为 $V$，水的密度为 $\\rho$，摩尔质量为 $M$，阿伏加德罗常数为 $N_A$，则液化水中水分子的总数 $N$ 和水分子的直径 $d$ 分别为（　）",
+   "subject": "物理",
+   "tags": [
+    "选择性必修三·第一章 分子动理论",
+    "阿伏加德罗常数",
+    "分子个数",
+    "分子直径",
+    "球形模型"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}

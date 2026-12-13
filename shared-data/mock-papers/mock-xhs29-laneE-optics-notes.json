@@ -1,0 +1,137 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs29-laneE-optics-notes",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 16,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "设AB边折射角为β，BC边入射角为φ，AC边入射角为r、出射角为i。由几何关系β+φ=45°、β+2φ+r=90°，得r=β；由折射定律得i=θ。入射光与出射光夹角为90°，A正确。",
+   "answer": "A",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射光路作图与角度计算",
+    "全反射棱镜"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 270\" width=\"480\" height=\"270\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"18\"><polyline points=\"90,230 240,70 390,230 90,230\" fill=\"none\"/><polyline points=\"40,150 190,175 320,230 330,150 390,95\" fill=\"none\"/><text x=\"240\" y=\"60\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"75\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B 45°</text><text x=\"405\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C</text><text x=\"45\" y=\"140\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">入射光 θ</text><text x=\"400\" y=\"85\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">出射光</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 270\" width=\"480\" height=\"270\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"18\"><polyline points=\"90,230 240,70 390,230 90,230\" fill=\"none\"/><polyline points=\"40,150 190,175 320,230 330,150 390,95\" fill=\"none\"/><text x=\"240\" y=\"60\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"75\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B 45°</text><text x=\"405\" y=\"245\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C</text><text x=\"45\" y=\"140\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">入射光 θ</text><text x=\"400\" y=\"85\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">出射光</text></g></svg>",
+   "id": "mock-xhs29-laneE-optics-notes-q1",
+   "no": "1",
+   "options": [
+    "等于90°",
+    "大于90°",
+    "小于90°",
+    "与棱镜的折射率有关"
+   ],
+   "paperId": "mock-xhs29-laneE-optics-notes",
+   "province": "全国",
+   "score": 4,
+   "source": "高三物理复习知识点汇总·专题16光学（趁热打铁）",
+   "stem": "如图所示为一斜边镀银的等腰直角棱镜的截面图。一细黄光束从直角边AB以角度θ入射，依次经AC和BC两次反射，从直角边AC出射。出射光线相对于入射光线偏转了α角，则α（　）",
+   "subject": "物理",
+   "tags": [
+    "棱镜",
+    "反射",
+    "折射"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "analysis": "入射点在A时光沿半径射向O后反射射出；向B移动时光在PM面入射角逐渐增大，至B点时最大入射角α=45°。临界角满足\\(\\sin C_a=\\frac{1}{1.42}<\\frac{\\sqrt{2}}{2}\\)即\\(C_a<45^\\circ\\)，\\(\\sin C_b=\\frac{1}{1.40}>\\frac{\\sqrt{2}}{2}\\)即\\(C_b>45^\\circ\\)。故a光在PM面入射角可达到临界角而全反射并从OM面出射，b光入射角最大45°仍小于临界角、不能全反射，故仅a光，A正确。",
+   "answer": "A",
+   "checkpointTags": [
+    "临界角",
+    "全反射的判断与综合计算",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 270\" width=\"560\" height=\"270\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"18\"><polyline points=\"80,220 190,110 390,110\" fill=\"none\"/><path d=\"M390,110 A110,110 0 0 1 500,220\"/><polyline points=\"500,220 80,220\" fill=\"none\"/><line x1=\"390\" y1=\"110\" x2=\"390\" y2=\"220\" stroke-dasharray=\"6 5\"/><polyline points=\"140,70 205,135\" fill=\"none\"/><text x=\"185\" y=\"100\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"140\" y=\"165\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><text x=\"65\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C 45°</text><text x=\"390\" y=\"95\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">P</text><text x=\"390\" y=\"240\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"515\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">M</text><text x=\"405\" y=\"175\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 270\" width=\"560\" height=\"270\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"18\"><polyline points=\"80,220 190,110 390,110\" fill=\"none\"/><path d=\"M390,110 A110,110 0 0 1 500,220\"/><polyline points=\"500,220 80,220\" fill=\"none\"/><line x1=\"390\" y1=\"110\" x2=\"390\" y2=\"220\" stroke-dasharray=\"6 5\"/><polyline points=\"140,70 205,135\" fill=\"none\"/><text x=\"185\" y=\"100\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"140\" y=\"165\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><text x=\"65\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C 45°</text><text x=\"390\" y=\"95\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">P</text><text x=\"390\" y=\"240\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"515\" y=\"235\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">M</text><text x=\"405\" y=\"175\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R</text></g></svg>",
+   "id": "mock-xhs29-laneE-optics-notes-q2",
+   "no": "2",
+   "options": [
+    "仅有a光",
+    "仅有b光",
+    "a、b光都可以",
+    "a、b光都不可以"
+   ],
+   "paperId": "mock-xhs29-laneE-optics-notes",
+   "province": "全国",
+   "score": 4,
+   "source": "高三物理复习知识点汇总·专题16光学（趁热打铁）",
+   "stem": "柱状光学器件横截面如图所示，OP右侧是以O为圆心、半径为R的\\(\\frac{1}{4}\\)圆，左侧是直角梯形，AP长为R，AC与CO夹角45°，AC中点为B。a、b两种频率的细激光束，垂直AB面入射，器件介质对a、b光的折射率分别为1.42、1.40。保持光的入射方向不变，入射点从A向B移动过程中，能在PM面全反射后，从OM面出射的光是（不考虑三次反射以后的光）（　）",
+   "subject": "物理",
+   "tags": [
+    "全反射",
+    "临界角"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "analysis": "最下端入射的光在外界面入射角最小，临界状态为其恰好发生全反射。由几何关系\\(\\sin C=\\frac{R-r}{R+r}\\)，又\\(\\sin C=\\frac{1}{n}\\)，得\\(n=\\frac{R+r}{R-r}\\)，B正确。",
+   "answer": "B",
+   "checkpointTags": [
+    "光导纤维",
+    "临界角",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 370\" width=\"520\" height=\"370\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"18\"><path d=\"M70,150 A260,260 0 0 1 450,150 L450,195 A215,215 0 0 0 70,195 Z\"/><polyline points=\"70,150 70,195\" fill=\"none\"/><polyline points=\"450,150 450,195\" fill=\"none\"/><line x1=\"260\" y1=\"172\" x2=\"260\" y2=\"330\" stroke-dasharray=\"6 5\"/><text x=\"260\" y=\"350\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"285\" y=\"250\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R</text><text x=\"465\" y=\"180\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">r</text><polyline points=\"85,165 150,185 230,175\" fill=\"none\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 370\" width=\"520\" height=\"370\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"18\"><path d=\"M70,150 A260,260 0 0 1 450,150 L450,195 A215,215 0 0 0 70,195 Z\"/><polyline points=\"70,150 70,195\" fill=\"none\"/><polyline points=\"450,150 450,195\" fill=\"none\"/><line x1=\"260\" y1=\"172\" x2=\"260\" y2=\"330\" stroke-dasharray=\"6 5\"/><text x=\"260\" y=\"350\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"285\" y=\"250\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R</text><text x=\"465\" y=\"180\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">r</text><polyline points=\"85,165 150,185 230,175\" fill=\"none\"/></g></svg>",
+   "id": "mock-xhs29-laneE-optics-notes-q3",
+   "no": "3",
+   "options": [
+    "\\(\\frac{R}{R-r}\\)",
+    "\\(\\frac{R+r}{R-r}\\)",
+    "\\(\\frac{R+r}{R}\\)",
+    "\\(\\frac{R+2r}{R}\\)"
+   ],
+   "paperId": "mock-xhs29-laneE-optics-notes",
+   "province": "全国",
+   "score": 4,
+   "source": "高三物理复习知识点汇总·专题16光学（趁热打铁）",
+   "stem": "近日，工信部披露的最新数据显示，2023年我国光缆线路建设取得显著成果，新建光缆线路长度达473.8万公里，使得全国光缆线路总长度一举突破6432万公里。光缆线路主要用于光信息传输，在铺设的过程中，尽量不要弯曲。如图所示，一段折射率为n、横截面是圆面的光导纤维，截面半径为r，在铺设的过程中弯曲成了一段圆弧，圆弧的圆心到光导纤维的中心轴线的距离为R，光导纤维外部可认为是真空区域。现有一束光垂直于光导纤维左端截面射入，为了保证这束光经反射后均能从右端面射出，则光导纤维的折射率n至少为（　）",
+   "subject": "物理",
+   "tags": [
+    "光导纤维",
+    "全反射"
+   ],
+   "type": "single",
+   "year": 2026
+  },
+  {
+   "analysis": "\\(\\lambda=\\frac{c}{f}\\)，A错；P为第二条亮纹，路程差\\(r_2-r_1=2\\lambda=\\frac{2c}{f}\\)，B错；条纹间距\\(\\Delta x=\\frac{L}{d}\\lambda=\\frac{Lc}{df}\\)，OP=2Δx=\\(\\frac{2Lc}{df}\\)，C正确；频率更大波长更短，条纹间距减小，第二条亮纹在P下方，D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "条纹间距公式",
+    "条纹间距的影响因素",
+    "双缝干涉的图样"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 310\" width=\"500\" height=\"310\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"18\"><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"250\" /><line x1=\"430\" y1=\"30\" x2=\"430\" y2=\"270\" /><polyline points=\"150,120 430,90\" fill=\"none\"/><polyline points=\"150,180 430,90\" fill=\"none\"/><line x1=\"150\" y1=\"150\" x2=\"430\" y2=\"150\" stroke-dasharray=\"6 5\"/><polyline points=\"40,80 140,80\" fill=\"none\"/><polyline points=\"40,120 140,120\" fill=\"none\"/><polyline points=\"40,160 140,160\" fill=\"none\"/><polyline points=\"40,200 140,200\" fill=\"none\"/><text x=\"135\" y=\"110\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S₁ r₁</text><text x=\"135\" y=\"205\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S₂ r₂</text><text x=\"445\" y=\"95\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">P</text><text x=\"445\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"290\" y=\"285\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">L</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 310\" width=\"500\" height=\"310\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"18\"><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"250\" /><line x1=\"430\" y1=\"30\" x2=\"430\" y2=\"270\" /><polyline points=\"150,120 430,90\" fill=\"none\"/><polyline points=\"150,180 430,90\" fill=\"none\"/><line x1=\"150\" y1=\"150\" x2=\"430\" y2=\"150\" stroke-dasharray=\"6 5\"/><polyline points=\"40,80 140,80\" fill=\"none\"/><polyline points=\"40,120 140,120\" fill=\"none\"/><polyline points=\"40,160 140,160\" fill=\"none\"/><polyline points=\"40,200 140,200\" fill=\"none\"/><text x=\"135\" y=\"110\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S₁ r₁</text><text x=\"135\" y=\"205\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S₂ r₂</text><text x=\"445\" y=\"95\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">P</text><text x=\"445\" y=\"155\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"290\" y=\"285\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">L</text></g></svg>",
+   "id": "mock-xhs29-laneE-optics-notes-q4",
+   "no": "4",
+   "options": [
+    "该单色光的波长\\(\\lambda=cf\\)",
+    "\\(r_2-r_1=2cf\\)",
+    "OP之间的距离为\\(\\frac{2Lc}{df}\\)",
+    "若换用频率更大的单色光照射双缝，O点上方第二条亮条纹中心在P点上方"
+   ],
+   "paperId": "mock-xhs29-laneE-optics-notes",
+   "province": "全国",
+   "score": 4,
+   "source": "高三物理复习知识点汇总·专题16光学（趁热打铁）",
+   "stem": "如图用频率为f的单色光，垂直照射双缝，在光屏上O是中央亮条纹，P点是O上方第二条亮条纹中心，已知双缝间距为d，双缝到光屏的距离为L，光速为c，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "双缝干涉",
+    "条纹间距"
+   ],
+   "type": "single",
+   "year": 2026
+  }
+ ]
+}

@@ -1,0 +1,512 @@
+{
+ "answerNote": "原卷无答案，全部自做并独立复核；学校名据任务归属（卷面只印“高一数学”），年份据第18题2025年背景推定明示。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs29-zhengzhou-shixiao-gaoyi-math",
+  "province": "河南省",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "自做答案：$B=\\{2,3,4\\}$，与 $A$ 交得 $\\{2,3\\}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "并集与交集",
+    "常用数集与符号（N、Z、Q、R 及其正数集）"
+   ],
+   "id": "mock-xhs29-zhengzhou-shixiao-gaoyi-math-1",
+   "no": "1",
+   "options": [
+    "A. $\\{x\\mid2\\le x\\le3\\}$",
+    "B. {2,3}",
+    "C. $\\{x\\mid0\\le x<5\\}$",
+    "D. {2,3,4}"
+   ],
+   "paperId": "mock-xhs29-zhengzhou-shixiao-gaoyi-math",
+   "province": "河南省",
+   "score": 5,
+   "source": "郑州十校高一数学期中试卷",
+   "stem": "已知集合 $A=\\{x\\mid0\\le x\\le3\\}$，$B=\\{x\\in\\mathbf{N}\\mid2\\le x<5\\}$，则 $A\\cap B=$（　）",
+   "subject": "数学",
+   "tags": [
+    "集合",
+    "交集"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "自做答案：存在量词命题的否定为全称量词命题，不等号取反。",
+   "answer": "A",
+   "checkpointTags": [
+    "全称量词命题与存在量词命题",
+    "命题的否定"
+   ],
+   "id": "mock-xhs29-zhengzhou-shixiao-gaoyi-math-2",
+   "no": "2",
+   "options": [
+    "A. $\\forall x\\in\\mathbf{R}$，$x^2-x+1>0$",
+    "B. $\\exists x\\in\\mathbf{R}$，$x^2-x+1>0$",
+    "C. $\\forall x\\in\\mathbf{R}$，$x^2-x+1\\le0$",
+    "D. $\\exists x\\in\\mathbf{R}$，$x^2-x+1\\ge0$"
+   ],
+   "paperId": "mock-xhs29-zhengzhou-shixiao-gaoyi-math",
+   "province": "河南省",
+   "score": 5,
+   "source": "郑州十校高一数学期中试卷",
+   "stem": "已知命题 $p:\\exists x\\in\\mathbf{R}$，$x^2-x+1\\le0$，那么 $\\neg p$ 为（　）",
+   "subject": "数学",
+   "tags": [
+    "量词命题",
+    "否定"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "自做答案：D两函数定义域均为 $\\mathbf{R}$ 且对应关系相同；A、B、C定义域不同。",
+   "answer": "D",
+   "checkpointTags": [
+    "同一函数的判断",
+    "函数的定义与三要素"
+   ],
+   "id": "mock-xhs29-zhengzhou-shixiao-gaoyi-math-3",
+   "no": "3",
+   "options": [
+    "A. $f(x)=\\frac{x-1}{x^2-1}$ 与 $g(x)=\\frac{1}{x+1}$",
+    "B. $f(x)=x^0$ 与 $g(x)=1$",
+    "C. $f(x)=\\frac{1}{|x|}$ 与 $g(x)=\\frac{1}{(\\sqrt{x})^2}$",
+    "D. $f(t)=t$，$g(x)=\\sqrt[3]{x^3}$"
+   ],
+   "paperId": "mock-xhs29-zhengzhou-shixiao-gaoyi-math",
+   "province": "河南省",
+   "score": 5,
+   "source": "郑州十校高一数学期中试卷",
+   "stem": "下列各组函数是同一个函数的是（　）",
+   "subject": "数学",
+   "tags": [
+    "函数",
+    "定义域"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "自做答案：图象由 $y=-\\frac1x$ 平移得到，渐近线 $x=1,y=1$；$x>1$ 时 $y<1$，$x<1$ 时 $y>1$，选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "平移变换与伸缩变换",
+    "函数图像的识别（排除法）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"200\" viewBox=\"0 0 560 200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"30\" y1=\"150\" x2=\"130\" y2=\"150\"/><line x1=\"80\" y1=\"150\" x2=\"80\" y2=\"25\"/><line x1=\"105\" y1=\"150\" x2=\"105\" y2=\"25\" stroke-dasharray=\"5 4\"/><line x1=\"30\" y1=\"95\" x2=\"130\" y2=\"95\" stroke-dasharray=\"5 4\"/><text x=\"35\" y=\"175\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><line x1=\"170\" y1=\"150\" x2=\"270\" y2=\"150\"/><line x1=\"220\" y1=\"150\" x2=\"220\" y2=\"25\"/><line x1=\"245\" y1=\"150\" x2=\"245\" y2=\"25\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"95\" x2=\"270\" y2=\"95\" stroke-dasharray=\"5 4\"/><text x=\"175\" y=\"175\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><line x1=\"310\" y1=\"150\" x2=\"410\" y2=\"150\"/><line x1=\"360\" y1=\"150\" x2=\"360\" y2=\"25\"/><line x1=\"385\" y1=\"150\" x2=\"385\" y2=\"25\" stroke-dasharray=\"5 4\"/><line x1=\"310\" y1=\"95\" x2=\"410\" y2=\"95\" stroke-dasharray=\"5 4\"/><text x=\"315\" y=\"175\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><line x1=\"450\" y1=\"150\" x2=\"550\" y2=\"150\"/><line x1=\"500\" y1=\"150\" x2=\"500\" y2=\"25\"/><line x1=\"525\" y1=\"150\" x2=\"525\" y2=\"25\" stroke-dasharray=\"5 4\"/><line x1=\"450\" y1=\"95\" x2=\"550\" y2=\"95\" stroke-dasharray=\"5 4\"/><text x=\"455\" y=\"175\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text><path d=\"M35 105 Q95 110 103 145 M108 35 Q115 90 135 93\" fill=\"none\" stroke=\"black\"/><path d=\"M175 92 Q240 88 243 30 M248 150 Q255 100 275 97\" fill=\"none\" stroke=\"black\"/><path d=\"M315 105 Q375 110 383 175 M388 25 Q395 90 415 93\" fill=\"none\" stroke=\"black\"/><path d=\"M455 92 Q520 88 523 175 M528 95 Q535 140 555 145\" fill=\"none\" stroke=\"black\"/><text x=\"60\" y=\"190\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">渐近线x=1，y=1</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"560\" height=\"200\" viewBox=\"0 0 560 200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"30\" y1=\"150\" x2=\"130\" y2=\"150\"/><line x1=\"80\" y1=\"150\" x2=\"80\" y2=\"25\"/><line x1=\"105\" y1=\"150\" x2=\"105\" y2=\"25\" stroke-dasharray=\"5 4\"/><line x1=\"30\" y1=\"95\" x2=\"130\" y2=\"95\" stroke-dasharray=\"5 4\"/><text x=\"35\" y=\"175\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><line x1=\"170\" y1=\"150\" x2=\"270\" y2=\"150\"/><line x1=\"220\" y1=\"150\" x2=\"220\" y2=\"25\"/><line x1=\"245\" y1=\"150\" x2=\"245\" y2=\"25\" stroke-dasharray=\"5 4\"/><line x1=\"170\" y1=\"95\" x2=\"270\" y2=\"95\" stroke-dasharray=\"5 4\"/><text x=\"175\" y=\"175\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><line x1=\"310\" y1=\"150\" x2=\"410\" y2=\"150\"/><line x1=\"360\" y1=\"150\" x2=\"360\" y2=\"25\"/><line x1=\"385\" y1=\"150\" x2=\"385\" y2=\"25\" stroke-dasharray=\"5 4\"/><line x1=\"310\" y1=\"95\" x2=\"410\" y2=\"95\" stroke-dasharray=\"5 4\"/><text x=\"315\" y=\"175\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><line x1=\"450\" y1=\"150\" x2=\"550\" y2=\"150\"/><line x1=\"500\" y1=\"150\" x2=\"500\" y2=\"25\"/><line x1=\"525\" y1=\"150\" x2=\"525\" y2=\"25\" stroke-dasharray=\"5 4\"/><line x1=\"450\" y1=\"95\" x2=\"550\" y2=\"95\" stroke-dasharray=\"5 4\"/><text x=\"455\" y=\"175\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text><path d=\"M35 105 Q95 110 103 145 M108 35 Q115 90 135 93\" fill=\"none\" stroke=\"black\"/><path d=\"M175 92 Q240 88 243 30 M248 150 Q255 100 275 97\" fill=\"none\" stroke=\"black\"/><path d=\"M315 105 Q375 110 383 175 M388 25 Q395 90 415 93\" fill=\"none\" stroke=\"black\"/><path d=\"M455 92 Q520 88 523 175 M528 95 Q535 140 555 145\" fill=\"none\" stroke=\"black\"/><text x=\"60\" y=\"190\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">渐近线x=1，y=1</text></g></svg>",
+   "id": "mock-xhs29-zhengzhou-shixiao-gaoyi-math-4",
+   "no": "4",
+   "options": [
+    "A. 渐近线为x=1、y=1，右支在y=1上方",
+    "B. 渐近线为x=1、y=1，左支在y=1上方、右支在y=1下方",
+    "C. 渐近线为x=-1、y=1",
+    "D. 渐近线为x=-1、y=-1"
+   ],
+   "paperId": "mock-xhs29-zhengzhou-shixiao-gaoyi-math",
+   "province": "河南省",
+   "score": 5,
+   "source": "郑州十校高一数学期中试卷",
+   "stem": "函数 $y=1-\\frac{1}{x-1}$ 的图象是（　）（选项图见figureSvg）",
+   "subject": "数学",
+   "tags": [
+    "函数图象",
+    "平移"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "自做答案：定义域为 $(-\\infty,-3]\\cup[2,+\\infty)$，内层二次函数在 $[2,+\\infty)$ 上递增，故外层函数在该区间递增。",
+   "answer": "C",
+   "checkpointTags": [
+    "单调性的判断（图像法、复合函数同增异减）",
+    "函数的定义域（具体型）"
+   ],
+   "id": "mock-xhs29-zhengzhou-shixiao-gaoyi-math-5",
+   "no": "5",
+   "options": [
+    "A. $\\left(-\\infty,-\\frac12\\right]$",
+    "B. $\\left[-\\frac12,+\\infty\\right)$",
+    "C. $[2,+\\infty)$",
+    "D. $(-\\infty,-3]$"
+   ],
+   "paperId": "mock-xhs29-zhengzhou-shixiao-gaoyi-math",
+   "province": "河南省",
+   "score": 5,
+   "source": "郑州十校高一数学期中试卷",
+   "stem": "函数 $y=\\sqrt{x^2+x-6}$ 的单调递增区间为（　）",
+   "subject": "数学",
+   "tags": [
+    "复合函数",
+    "单调性"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "自做答案：须 $3a-1<0$，二次函数对称轴 $a\\le1$，且衔接处 $(3a-1)+4a\\ge-1+2a-3$，解得 $-\\frac35\\le a<\\frac13$。",
+   "answer": "A",
+   "checkpointTags": [
+    "分段函数的单调性与值域",
+    "单调性含参问题"
+   ],
+   "id": "mock-xhs29-zhengzhou-shixiao-gaoyi-math-6",
+   "no": "6",
+   "options": [
+    "A. $\\left[-\\frac35,\\frac13\\right)$",
+    "B. $\\left(-\\frac35,\\frac13\\right]$",
+    "C. $\\left(-\\infty,\\frac13\\right)$",
+    "D. $\\left[-\\frac35,1\\right]$"
+   ],
+   "paperId": "mock-xhs29-zhengzhou-shixiao-gaoyi-math",
+   "province": "河南省",
+   "score": 5,
+   "source": "郑州十校高一数学期中试卷",
+   "stem": "已知函数 $f(x)=\\begin{cases}(3a-1)x+4a,&x<1\\-x^2+2ax-3,&x\\ge1\\end{cases}$ 是 $\\mathbf{R}$ 上的减函数，则实数 $a$ 的取值范围是（　）",
+   "subject": "数学",
+   "tags": [
+    "分段函数",
+    "单调性"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "自做答案：须 $mx^2-4mx+3>0$ 恒成立。$m=0$ 符合；$m>0$ 时判别式 $16m^2-12m<0$，得 $0<m<\\frac34$。合并为 $\\left[0,\\frac34\\right)$。",
+   "answer": "D",
+   "checkpointTags": [
+    "函数的定义域（具体型）",
+    "一元二次不等式恒成立问题"
+   ],
+   "id": "mock-xhs29-zhengzhou-shixiao-gaoyi-math-7",
+   "no": "7",
+   "options": [
+    "A. $\\left[0,\\frac34\\right]$",
+    "B. $\\left(0,\\frac34\\right]$",
+    "C. $\\left(0,\\frac34\\right)$",
+    "D. $\\left[0,\\frac34\\right)$"
+   ],
+   "paperId": "mock-xhs29-zhengzhou-shixiao-gaoyi-math",
+   "province": "河南省",
+   "score": 5,
+   "source": "郑州十校高一数学期中试卷",
+   "stem": "已知函数 $f(x)=\\frac{1}{\\sqrt{mx^2-4mx+3}}$ 的定义域为 $\\mathbf{R}$，则实数 $m$ 的取值范围是（　）",
+   "subject": "数学",
+   "tags": [
+    "定义域",
+    "恒成立"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "自做答案：记 $g(x)=xf(x)$，则 $g$ 为偶函数，在 $(-\\infty,0)$ 上递增、在 $(0,+\\infty)$ 上递减，且 $g(-3)=g(3)=9$。令 $t=x-4$：$t>0$ 时不等式等价于 $g(t)\\le9$，得 $t\\ge3$；$t<0$ 时等价于 $g(t)\\ge9$，得 $-3\\le t<0$。故解集 $[1,4)\\cup[7,+\\infty)$。",
+   "answer": "B",
+   "checkpointTags": [
+    "奇偶性的概念与图像特征",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "mock-xhs29-zhengzhou-shixiao-gaoyi-math-8",
+   "no": "8",
+   "options": [
+    "A. $[1,+\\infty)$",
+    "B. $[1,4)\\cup[7,+\\infty)$",
+    "C. $(-\\infty,7]$",
+    "D. $(-\\infty,-1]\\cup(4,7]$"
+   ],
+   "paperId": "mock-xhs29-zhengzhou-shixiao-gaoyi-math",
+   "province": "河南省",
+   "score": 5,
+   "source": "郑州十校高一数学期中试卷",
+   "stem": "设奇函数 $f(x)$ 的定义域为 $\\mathbf{R}$，对任意的 $x_1,x_2\\in(-\\infty,0)$ 且 $x_1\\ne x_2$，都有不等式 $\\frac{x_1f(x_1)-x_2f(x_2)}{x_1-x_2}>0$，且 $f(-3)=-3$，则不等式 $f(x-4)\\le\\frac{9}{x-4}$ 的解集是（　）",
+   "subject": "数学",
+   "tags": [
+    "奇函数",
+    "单调性",
+    "不等式"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "自做答案：A、D缺正负条件；B中 $\\frac{b}{a}>\\frac{b+c}{a+c}$；C因 $c^2>0$ 正确。故不正确的是ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "不等式性质的辨析与证明",
+    "糖水不等式等经典模型 *"
+   ],
+   "id": "mock-xhs29-zhengzhou-shixiao-gaoyi-math-9",
+   "no": "9",
+   "options": [
+    "A. 若 $a>b$，则 $\\frac1a<\\frac1b$",
+    "B. 若 $0<a<b<c$，则 $\\frac{b}{a}<\\frac{b+c}{a+c}$",
+    "C. 若 $a>b$，$c<0$ 则 $ac^2>bc^2$",
+    "D. 若 $a>b,c>d$，则 $ac>bd$"
+   ],
+   "paperId": "mock-xhs29-zhengzhou-shixiao-gaoyi-math",
+   "province": "河南省",
+   "score": 6,
+   "source": "郑州十校高一数学期中试卷",
+   "stem": "如果 $a,b,c,d\\in\\mathbf{R}$，则下列选项不正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "不等式性质"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "自做答案：$a<0$，且 $-1,2$ 为方程 $ax^2-bx+c=0$ 两根，得 $b=a,c=-2a$。B不等式化为 $2x^2-x-1>0$，解集 $x<-\\frac12$ 或 $x>1$，错误。$4a+2b+c=4a<0$；抛物线对称轴 $x=-\\frac12$ 且开口向下，D正确。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "三个“二次”之间的关系",
+    "一元二次方程根与系数的关系（韦达定理）",
+    "二次函数的图像与性质（一元二次型）"
+   ],
+   "id": "mock-xhs29-zhengzhou-shixiao-gaoyi-math-10",
+   "no": "10",
+   "options": [
+    "A. a<0",
+    "B. 不等式 $cx^2+bx+a>0$ 的解集为 $\\{x\\mid1<x\\le2\\}$",
+    "C. 4a+2b+c<0",
+    "D. 函数 $y=ax^2+bx+c$ 在 $\\left(-\\infty,-\\frac12\\right]$ 上单调递增"
+   ],
+   "paperId": "mock-xhs29-zhengzhou-shixiao-gaoyi-math",
+   "province": "河南省",
+   "score": 6,
+   "source": "郑州十校高一数学期中试卷",
+   "stem": "若关于 $x$ 的不等式 $ax^2-bx+c>0$ 的解集为 $M=\\{x\\mid-1<x<2\\}$，则下列选项正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "一元二次不等式",
+    "韦达定理"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "自做答案：$f(0)=1$；$f(x)=f(x/2)^2\\ge0$ 且 $f(x)f(-x)=1$，故 $f(x)>0$。$x_2>x_1$ 时 $f(x_2)=f(x_1)f(x_2-x_1)>f(x_1)$，单调递增。D中比值等于 $f(a^2-3a+4)>1$，错误。",
+   "answer": "BC",
+   "checkpointTags": [
+    "单调性的证明（定义法五步）",
+    "函数的定义与三要素"
+   ],
+   "id": "mock-xhs29-zhengzhou-shixiao-gaoyi-math-11",
+   "no": "11",
+   "options": [
+    "A. f(0)=0",
+    "B. $\\forall x\\in\\mathbf{R}$，$f(x)>0$",
+    "C. $f(x)$ 在 $\\mathbf{R}$ 上单调递增",
+    "D. $\\frac{f(a^2-a)}{f(2a-4)}<1$"
+   ],
+   "paperId": "mock-xhs29-zhengzhou-shixiao-gaoyi-math",
+   "province": "河南省",
+   "score": 6,
+   "source": "郑州十校高一数学期中试卷",
+   "stem": "已知函数 $f(x)$ 的定义域为 $\\mathbf{R}$，若 $\\forall x,y\\in\\mathbf{R}$，$f(x+y)=f(x)f(y)$，且当 $x>0$ 时，$f(x)>1$，则（　）",
+   "subject": "数学",
+   "tags": [
+    "抽象函数",
+    "单调性"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "自做答案：$a=0$ 时方程为 $-2x+1=0$，一解；$a\\ne0$ 时判别式 $4-4a=0$，$a=1$。",
+   "answer": "0或1",
+   "checkpointTags": [
+    "集合相等与含参集合的互异性检验",
+    "函数的零点与方程的根"
+   ],
+   "id": "mock-xhs29-zhengzhou-shixiao-gaoyi-math-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs29-zhengzhou-shixiao-gaoyi-math",
+   "province": "河南省",
+   "score": 5,
+   "source": "郑州十校高一数学期中试卷",
+   "stem": "若集合 $A=\\{x\\in\\mathbf{R}\\mid ax^2-2x+1=0\\}$ 中只有一个元素，则 $a=$____。",
+   "subject": "数学",
+   "tags": [
+    "集合",
+    "方程"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "自做答案：系数为1得 $m=4$ 或 $m=-1$；递减须指数 $2m+1<0$，故 $m=-1$。",
+   "answer": "-1",
+   "checkpointTags": [
+    "幂函数的概念",
+    "五个常见幂函数的图像与性质"
+   ],
+   "id": "mock-xhs29-zhengzhou-shixiao-gaoyi-math-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs29-zhengzhou-shixiao-gaoyi-math",
+   "province": "河南省",
+   "score": 5,
+   "source": "郑州十校高一数学期中试卷",
+   "stem": "幂函数 $f(x)=(m^2-3m-3)x^{2m+1}$ 在区间 $(0,+\\infty)$ 上单调递减，则实数 $m=$____。",
+   "subject": "数学",
+   "tags": [
+    "幂函数"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "自做答案：左端因式分解为 $(x+1)(ax+a-2)$。$a\\le0$ 时解集含无穷多整数；$a>0$ 时解集为 $\\left(-1,\\frac2a-1\\right)$，恰含整数 $0,1,2,3$ 须 $3<\\frac2a-1\\le4$，得 $\\frac25\\le a<\\frac12$。",
+   "answer": "$\\left[\\frac25,\\frac12\\right)$",
+   "checkpointTags": [
+    "一元二次不等式的标准解法",
+    "含参一元二次不等式的分类讨论"
+   ],
+   "id": "mock-xhs29-zhengzhou-shixiao-gaoyi-math-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs29-zhengzhou-shixiao-gaoyi-math",
+   "province": "河南省",
+   "score": 5,
+   "source": "郑州十校高一数学期中试卷",
+   "stem": "若关于 $x$ 的不等式 $ax^2+2(a-1)x+a-2<0$ 的解集中恰有4个整数，则 $a$ 的取值范围为____。",
+   "subject": "数学",
+   "tags": [
+    "一元二次不等式",
+    "整数解"
+   ],
+   "type": "填空题",
+   "year": 2025
+  },
+  {
+   "analysis": "自做答案：(1) $A=[-1,5]$，与 $B$ 交得 $[-1,0]\\cup[3,5]$。(2) $C_{\\mathbf{R}}B=(0,3)$，条件等价于 $A$ 为 $(0,3)$ 的真子集，须 $2-a>0$ 且 $2+a<3$，结合 $a>0$ 得 $0<a<1$。",
+   "answer": "(1) $[-1,0]\\cup[3,5]$；(2) $0<a<1$",
+   "checkpointTags": [
+    "并集与交集",
+    "全集与补集",
+    "充分、必要条件与集合包含的对应"
+   ],
+   "id": "mock-xhs29-zhengzhou-shixiao-gaoyi-math-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs29-zhengzhou-shixiao-gaoyi-math",
+   "province": "河南省",
+   "score": 13,
+   "source": "郑州十校高一数学期中试卷",
+   "stem": "已知集合 $A=\\{x\\mid2-a\\le x\\le2+a\\}$，$B=\\{x\\mid x\\le0$ 或 $x\\ge3\\}$。\n(1) 当 $a=3$ 时，求 $A\\cap B$；\n(2) 若 $a>0$，且 $x\\in A$ 是 $x\\in C_{\\mathbf{R}}B$ 的充分不必要条件，求实数 $a$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "集合",
+    "充分必要条件"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "自做答案：(1) $x+2y\\ge2\\sqrt{2xy}=12\\sqrt2$，当 $x=2y$ 且 $xy=36$ 时取等。(2) 令 $s=y+1$，则 $x+2s=32$，由柯西不等式 $\\left(\\frac1x+\\frac2s\\right)(x+2s)\\ge9$，得 $z\\ge\\frac9{32}$，当 $x=s=\\frac{32}{3}$ 即 $y=\\frac{29}{3}$ 时取等。",
+   "answer": "(1) 最小值 $12\\sqrt2$，$x=6\\sqrt2,y=3\\sqrt2$；(2) 最小值 $\\frac9{32}$，$x=\\frac{32}{3},y=\\frac{29}{3}$",
+   "checkpointTags": [
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "常数代换（“1”的代换）"
+   ],
+   "id": "mock-xhs29-zhengzhou-shixiao-gaoyi-math-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs29-zhengzhou-shixiao-gaoyi-math",
+   "province": "河南省",
+   "score": 15,
+   "source": "郑州十校高一数学期中试卷",
+   "stem": "已知 $x>0$，$y>0$。\n(1) 若 $xy=36$，求 $x+2y$ 的最小值及相应 $x$，$y$ 的值；\n(2) 若 $x+2y=30$，求 $z=\\frac1x+\\frac{2}{y+1}$ 的最小值及相应 $x$，$y$ 的值。",
+   "subject": "数学",
+   "tags": [
+    "基本不等式",
+    "最值"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "自做答案：由 $f(-2)=-2a-1=1$ 得 $a=-1$，$f(x)=-x+\\frac2x$。(1) 任取 $0<x_1<x_2$，$f(x_1)-f(x_2)=(x_2-x_1)\\left(1+\\frac{2}{x_1x_2}\\right)>0$，故单调递减。(2) $x\\ge1$ 时 $f(x)\\le f(1)=1$，须 $\\frac{t-1}{2t+1}\\ge1$，即 $\\frac{-t-2}{2t+1}\\ge0$，解得 $-2\\le t<-\\frac12$。",
+   "answer": "(1) 见解析；(2) $\\left[-2,-\\frac12\\right)$",
+   "checkpointTags": [
+    "单调性的证明（定义法五步）",
+    "函数的最大（小）值"
+   ],
+   "id": "mock-xhs29-zhengzhou-shixiao-gaoyi-math-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs29-zhengzhou-shixiao-gaoyi-math",
+   "province": "河南省",
+   "score": 15,
+   "source": "郑州十校高一数学期中试卷",
+   "stem": "已知函数 $f(x)=ax+\\frac2x$，且 $f(-2)=1$。\n(1) 证明：$f(x)$ 在区间 $(0,+\\infty)$ 上单调递减；\n(2) 若 $f(x)\\le\\frac{t-1}{2t+1}$ 对 $\\forall x\\in[1,+\\infty)$ 恒成立，求实数 $t$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "函数单调性",
+    "恒成立"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "自做答案：(1) $c=P(0)=40$；$t=10$ 时第一段 $P=80$，由连续性 $-\\frac{k}{10}-18+170=80$，得 $k=720$。(2) $0<t\\le10$ 时 $E(t)=-0.4t+8-\\frac{10}{t}\\le8-2\\sqrt{0.4t\\cdot\\frac{10}{t}}=4$，当 $t=5$ 时取等。$10<t\\le60$ 时 $E(t)=-\\frac{720}{t^2}+\\frac{120}{t}-1.8$，令 $u=1/t$ 得最大值在 $t=12$ 处为 $3.2<4$。故 $t=5$ 时效率最高。",
+   "answer": "(1) $c=40,k=720$；(2) $t=5$（百GPU小时）时效率最高",
+   "checkpointTags": [
+    "分段函数的求值与图像",
+    "基本不等式求最值的综合应用",
+    "函数模型的拟合与选择"
+   ],
+   "id": "mock-xhs29-zhengzhou-shixiao-gaoyi-math-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs29-zhengzhou-shixiao-gaoyi-math",
+   "province": "河南省",
+   "score": 17,
+   "source": "郑州十校高一数学期中试卷",
+   "stem": "2025年被称为“智能体元年”，基于AI大模型的智能体技术迎来规模化应用与产业变革。某科技AI研发中心正在研发名为“天穹”的新一代大模型，在模型训练阶段，研发团队发现，模型的综合性能评分 $P(t)$（满分100分）和有效训练时长 $t$（单位：百GPU小时）的关系分为两个阶段。通过对几轮训练数据的拟合分析，得到如下函数关系：$P(t)=\\begin{cases}-0.4t^2+8t+c,&0\\le t\\le10\\-\\frac{k}{t}-1.8t+170,&10<t\\le60\\end{cases}$。已知初始综合性能评分 $P(0)=40$，且在 $t=10$ 处函数图象是连续不断的。\n(1) 求常数 $c$ 和 $k$ 的值；\n(2) 已知大模型的标准化训练效率定义为 $E(t)=\\frac{P(t)-50}{t}$，$t>0$，训练时长取何值时，“天穹”模型的标准化训练效率最高？",
+   "subject": "数学",
+   "tags": [
+    "函数模型",
+    "基本不等式",
+    "最值"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "自做答案：(1) $f(x)-5$ 为奇函数，图象关于 $(0,5)$ 对称，$f(5)+f(-5)=10$，得 $f(-5)=7$。(2)①$g(x+3)-1=x^3-33x$ 为奇函数，对称中心 $(3,1)$。②由对称性 $g(6-x)+g(x)=2$，不等式化为 $g(x^2)>g(6-x)$。定义域要求 $0<x<\\sqrt6$，$g$ 递减得 $x^2<6-x$，即 $-3<x<2$，交得 $(0,2)$。",
+   "answer": "(1) 7；(2)①对称中心 $(3,1)$；②$(0,2)$",
+   "checkpointTags": [
+    "函数的对称性（轴对称与中心对称）",
+    "奇偶性的概念与图像特征",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "mock-xhs29-zhengzhou-shixiao-gaoyi-math-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs29-zhengzhou-shixiao-gaoyi-math",
+   "province": "河南省",
+   "score": 17,
+   "source": "郑州十校高一数学期中试卷",
+   "stem": "教材87页第13题有以下阅读材料：我们知道，函数 $y=f(x)$ 的图象关于坐标原点成中心对称图形的充要条件是函数 $y=f(x)$ 为奇函数，有同学发现可以将其推广为：函数 $y=f(x)$ 的图象关于点 $P(a,b)$ 成中心对称图形的充要条件是函数 $y=f(x+a)-b$ 为奇函数。经过推导验证，该推广结论成立，请借助上述结论完成下列问题：\n(1) 已知函数 $f(x)=mx^3-nx+5$，且 $f(5)=3$，求 $f(-5)$ 的值；\n(2) 已知函数 $g(x)=x^3-9x^2-6x+73$，①求 $g(x)$ 的图象的对称中心；②在研究教材的时候，有同学进一步探究得到结论：若函数 $y=g(x)$ 的图象关于点 $P(a,b)$ 成中心对称，则 $g(2a-x)+g(x)=2b$。又已知 $g(x)$ 为定义在 $(0,6)$ 上的减函数，请根据该结论求不等式 $g(x^2)+g(x)>2$ 的解集。",
+   "subject": "数学",
+   "tags": [
+    "函数对称性",
+    "奇函数",
+    "单调性"
+   ],
+   "type": "解答题",
+   "year": 2025
+  }
+ ]
+}

@@ -1,0 +1,542 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs29-yancheng-g3-math-mid-2026",
+  "province": "江苏",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "A=[-1,1]，B=[0,2]，交集[0,1]。",
+   "answer": "D",
+   "checkpointTags": [
+    "并集与交集",
+    "集合与元素的概念",
+    "正弦函数的图像与五点法"
+   ],
+   "id": "mock-xhs29-yancheng-g3-math-mid-2026-q01",
+   "no": "1",
+   "options": [
+    "A. ∅",
+    "B. {1}",
+    "C. [-1,2]",
+    "D. [0,1]"
+   ],
+   "paperId": "mock-xhs29-yancheng-g3-math-mid-2026",
+   "province": "江苏",
+   "score": 5,
+   "source": "盐城市2027届高三年级第一学期期中考试数学",
+   "stem": "已知集合A={y|y=sin x}，B={x|x²-2x≤0}，则A∩B=",
+   "subject": "数学",
+   "tags": [
+    "交集",
+    "集合",
+    "正弦函数"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "|z|=|1+√3 i|/|i|=2。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "复数的模",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-xhs29-yancheng-g3-math-mid-2026-q02",
+   "no": "2",
+   "options": [
+    "A. 1",
+    "B. √3",
+    "C. 2",
+    "D. 3"
+   ],
+   "paperId": "mock-xhs29-yancheng-g3-math-mid-2026",
+   "province": "江苏",
+   "score": 5,
+   "source": "盐城市2027届高三年级第一学期期中考试数学",
+   "stem": "若复数z=\\frac{1+√3 i}{i}，则|z|=",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "模",
+    "四则运算"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "a₆=6，S₁₃=13a₇=91得a₇=7，d=1。",
+   "answer": "B",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式",
+    "等差中项与等差数列的性质"
+   ],
+   "id": "mock-xhs29-yancheng-g3-math-mid-2026-q03",
+   "no": "3",
+   "options": [
+    "A. -1",
+    "B. 1",
+    "C. 2",
+    "D. 3"
+   ],
+   "paperId": "mock-xhs29-yancheng-g3-math-mid-2026",
+   "province": "江苏",
+   "score": 5,
+   "source": "盐城市2027届高三年级第一学期期中考试数学",
+   "stem": "设等差数列{a_n}的前n项和为S_n，若a₃+a₉=12，S₁₃=91，则公差d=",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "等差数列的前 n 项和",
+    "等差数列的定义"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "a=2c时两边同为2(b·c)c；反之取a=c≠0等式也成立，故充分不必要。",
+   "answer": "A",
+   "checkpointTags": [
+    "充分条件、必要条件与充要条件的概念",
+    "充分、必要条件与集合包含的对应",
+    "向量与数量、向量的几何表示"
+   ],
+   "id": "mock-xhs29-yancheng-g3-math-mid-2026-q04",
+   "no": "4",
+   "options": [
+    "A. 充分不必要条件",
+    "B. 必要不充分条件",
+    "C. 充要条件",
+    "D. 既不充分又不必要条件"
+   ],
+   "paperId": "mock-xhs29-yancheng-g3-math-mid-2026",
+   "province": "江苏",
+   "score": 5,
+   "source": "盐城市2027届高三年级第一学期期中考试数学",
+   "stem": "设a，b，c是非零向量，则“a=2c”是“(a·b)c=(b·c)a”的",
+   "subject": "数学",
+   "tags": [
+    "充分条件",
+    "必要条件",
+    "向量"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "设AB中点M，可得\\overrightarrow{CP}=2x\\overrightarrow{CM}，P在中线CM上，轨迹经过重心。",
+   "answer": "A",
+   "checkpointTags": [
+    "平面向量基本定理与基底",
+    "向量在平面几何证明中的应用",
+    "平面向量综合问题（几何图形中的向量表示与最值）"
+   ],
+   "id": "mock-xhs29-yancheng-g3-math-mid-2026-q05",
+   "no": "5",
+   "options": [
+    "A. 重心",
+    "B. 内心",
+    "C. 外心",
+    "D. 垂心"
+   ],
+   "paperId": "mock-xhs29-yancheng-g3-math-mid-2026",
+   "province": "江苏",
+   "score": 5,
+   "source": "盐城市2027届高三年级第一学期期中考试数学",
+   "stem": "在△ABC中，若动点P满足\\overrightarrow{AP}=x\\overrightarrow{AB}+y\\overrightarrow{AC}，且2x+y=1，则点P的轨迹一定经过△ABC的",
+   "subject": "数学",
+   "tags": [
+    "平面向量",
+    "平面几何证明",
+    "几何图形中的向量表示"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "令t=sin x∈[-1,1]，h(t)=sin t+cos t最小值在t=-1取得，故x=-π/2+2kπ。",
+   "answer": "C",
+   "checkpointTags": [
+    "三角函数的定义（单位圆与终边上点）",
+    "正弦、余弦函数的单调性与最值",
+    "正弦函数的图像与五点法"
+   ],
+   "id": "mock-xhs29-yancheng-g3-math-mid-2026-q06",
+   "no": "6",
+   "options": [
+    "A. {x|x=\\frac{π}{2}+2kπ，k∈Z}",
+    "B. {x|x=\\frac{π}{2}+kπ，k∈Z}",
+    "C. {x|x=-\\frac{π}{2}+2kπ，k∈Z}",
+    "D. {x|x=-\\frac{π}{4}+kπ，k∈Z}"
+   ],
+   "paperId": "mock-xhs29-yancheng-g3-math-mid-2026",
+   "province": "江苏",
+   "score": 5,
+   "source": "盐城市2027届高三年级第一学期期中考试数学",
+   "stem": "使函数f(x)=sin(sin x)+cos(sin x)取最小值的x的集合为",
+   "subject": "数学",
+   "tags": [
+    "三角函数",
+    "最值",
+    "正弦函数"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "x>0时g(x)=e^x-2e^{-x}+ax，g′(x)=e^x+2e^{-x}+a≥2√2+a，需a≥-2√2。",
+   "answer": "A",
+   "checkpointTags": [
+    "导数的概念与导函数",
+    "导数与单调性的关系",
+    "基本不等式及其几何解释"
+   ],
+   "id": "mock-xhs29-yancheng-g3-math-mid-2026-q07",
+   "no": "7",
+   "options": [
+    "A. [-2√2,+∞)",
+    "B. (-2√2,+∞)",
+    "C. [-3,+∞)",
+    "D. (-3,+∞)"
+   ],
+   "paperId": "mock-xhs29-yancheng-g3-math-mid-2026",
+   "province": "江苏",
+   "score": 5,
+   "source": "盐城市2027届高三年级第一学期期中考试数学",
+   "stem": "设函数f(x)=\\frac{e^{2x}-2}{xe^x}+a，若函数g(x)=xf(x)在[0,+∞)上单调递增，则实数a的取值范围是",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "单调性",
+    "基本不等式"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "整理为两个非负部分之和，零点要求同时取等，得x=-1且x-m=-ln2，m=-1+ln2。",
+   "answer": "D",
+   "checkpointTags": [
+    "函数零点的概念",
+    "基本不等式及其几何解释",
+    "对数的概念与常用对数、自然对数"
+   ],
+   "id": "mock-xhs29-yancheng-g3-math-mid-2026-q08",
+   "no": "8",
+   "options": [
+    "A. 1-ln2",
+    "B. 1-\\frac{1}{2}ln2",
+    "C. 1+\\frac{1}{2}ln2",
+    "D. -1+ln2"
+   ],
+   "paperId": "mock-xhs29-yancheng-g3-math-mid-2026",
+   "province": "江苏",
+   "score": 5,
+   "source": "盐城市2027届高三年级第一学期期中考试数学",
+   "stem": "设函数f(x)=4e^{x-m}-ln(2x+3)+e^{m-x}+2x-2有零点，则实数m的值为",
+   "subject": "数学",
+   "tags": [
+    "函数零点",
+    "基本不等式",
+    "对数"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "指数函数y=c^x递减，幂函数y=x^c递增；对数函数递减使B反向；D可取等号。",
+   "answer": "AC",
+   "checkpointTags": [
+    "指数函数的概念",
+    "对数函数的概念与定义域",
+    "幂函数的概念"
+   ],
+   "id": "mock-xhs29-yancheng-g3-math-mid-2026-q09",
+   "no": "9",
+   "options": [
+    "A. c^a<c^b",
+    "B. log_c a>log_c b",
+    "C. a^c>b^c",
+    "D. \\frac{4b}{a}+\\frac{a}{b}>4"
+   ],
+   "paperId": "mock-xhs29-yancheng-g3-math-mid-2026",
+   "province": "江苏",
+   "score": 6,
+   "source": "盐城市2027届高三年级第一学期期中考试数学",
+   "stem": "已知a>b>0，0<c<1，则下列各式中一定成立的是",
+   "subject": "数学",
+   "tags": [
+    "指数函数",
+    "对数函数",
+    "幂函数"
+   ],
+   "type": "multiple_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "极大值点sin=1/√5、cos=2/√5，极小值点取相反数，逐项检验BCD正确。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "极值的概念与求法",
+    "三角函数的定义（单位圆与终边上点）",
+    "半角与辅助角公式（a sin x + b cos x 的化简）"
+   ],
+   "id": "mock-xhs29-yancheng-g3-math-mid-2026-q10",
+   "no": "10",
+   "options": [
+    "A. sin x₁=sin x₂",
+    "B. cos x₁=-cos x₂",
+    "C. tan x₁=tan x₂",
+    "D. sin(x₁+x₂)=-\\frac{4}{5}"
+   ],
+   "paperId": "mock-xhs29-yancheng-g3-math-mid-2026",
+   "province": "江苏",
+   "score": 6,
+   "source": "盐城市2027届高三年级第一学期期中考试数学",
+   "stem": "设x₁、x₂分别为函数f(x)=sin x+2cos x的极大值点、极小值点，则",
+   "subject": "数学",
+   "tags": [
+    "极值",
+    "三角函数",
+    "辅助角"
+   ],
+   "type": "multiple_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "等比数列与λ≠0矛盾；a_n=n、λ=-1可为等差；由递推相减得比值恒定；D由递推a_{n+2}=5a_{n+1}/2-a_n验证。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等比数列的定义与通项公式",
+    "由递推公式求通项（累加、累乘、构造）初步"
+   ],
+   "id": "mock-xhs29-yancheng-g3-math-mid-2026-q11",
+   "no": "11",
+   "options": [
+    "A. 数列{a_n}可能是等比数列",
+    "B. 数列{a_n}可能是等差数列",
+    "C. 若数列{a_n}各项均不为0，则{\\frac{a_n+a_{n+2}}{a_{n+1}}}为等差数列",
+    "D. 若a₁=a₂=λ=2，则数列{a_{n+1}-2a_n}与数列{2a_{n+1}-a_n}都是等比数列"
+   ],
+   "paperId": "mock-xhs29-yancheng-g3-math-mid-2026",
+   "province": "江苏",
+   "score": 6,
+   "source": "盐城市2027届高三年级第一学期期中考试数学",
+   "stem": "已知无穷数列{a_n}满足a_{n+1}²=a_n a_{n+2}-λ（λ∈R，λ≠0），则",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "等比数列",
+    "递推"
+   ],
+   "type": "multiple_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "f′(x)=-1/(x+1)²，f′(0)=-1。",
+   "answer": "-1",
+   "checkpointTags": [
+    "导数的概念与导函数",
+    "导数的几何意义与切线方程",
+    "导数的四则运算法则"
+   ],
+   "id": "mock-xhs29-yancheng-g3-math-mid-2026-q12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs29-yancheng-g3-math-mid-2026",
+   "province": "江苏",
+   "score": 5,
+   "source": "盐城市2027届高三年级第一学期期中考试数学",
+   "stem": "函数f(x)=\\frac{1}{x+1}在x=0处的切线斜率的值为____。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "切线",
+    "几何意义"
+   ],
+   "type": "fill_blank",
+   "year": 2026
+  },
+  {
+   "analysis": "由条件代入余弦定理得cos C=a/b+4b/a-13/4≥3/4，a=2b时取等且能构成三角形。",
+   "answer": "\\frac{3}{4}",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "基本不等式及其几何解释",
+    "用正、余弦定理解三角形（已知类型与解的个数）"
+   ],
+   "id": "mock-xhs29-yancheng-g3-math-mid-2026-q13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs29-yancheng-g3-math-mid-2026",
+   "province": "江苏",
+   "score": 5,
+   "source": "盐城市2027届高三年级第一学期期中考试数学",
+   "stem": "在△ABC中，角A、B、C的对边分别为a、b、c，已知2a²+14b²+2c²=13ab，则cos C的最小值为____。",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "基本不等式",
+    "解三角形"
+   ],
+   "type": "fill_blank",
+   "year": 2026
+  },
+  {
+   "analysis": "x=0得c≥ln2，由ln t≤t-1知c_min=ln2，此时切线斜率b=a/2。",
+   "answer": "\\frac{1}{2}",
+   "checkpointTags": [
+    "对数函数的概念与定义域",
+    "导数的概念与导函数",
+    "导数的几何意义与切线方程"
+   ],
+   "id": "mock-xhs29-yancheng-g3-math-mid-2026-q14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs29-yancheng-g3-math-mid-2026",
+   "province": "江苏",
+   "score": 5,
+   "source": "盐城市2027届高三年级第一学期期中考试数学",
+   "stem": "设函数f(x)=ln(ax+2)，其中实数a≠0，若不等式f(x)≤bx+c恒成立，则当c取最小值时，\\frac{b}{a}的值为____。",
+   "subject": "数学",
+   "tags": [
+    "对数函数",
+    "导数",
+    "恒成立"
+   ],
+   "type": "fill_blank",
+   "year": 2026
+  },
+  {
+   "analysis": "由A+B=π/2及f(A)=f(B)得cos(π/4+φ)=0，φ=π/4。A∈(0,π/2)且A≠π/4，得f(A)∈($\\frac{\\sqrt{2}}{2}$,1)。",
+   "answer": "（1）φ=\\frac{π}{4}；（2）f(A)∈(\\frac{√2}{2},1)",
+   "checkpointTags": [
+    "三角函数的定义（单位圆与终边上点）",
+    "正弦函数的图像与五点法",
+    "函数的值域（常见求法）"
+   ],
+   "id": "mock-xhs29-yancheng-g3-math-mid-2026-q15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs29-yancheng-g3-math-mid-2026",
+   "province": "江苏",
+   "score": 13,
+   "source": "盐城市2027届高三年级第一学期期中考试数学",
+   "stem": "已知函数f(x)=sin(x+φ)（|φ|<\\frac{π}{2}），△ABC满足C=\\frac{π}{2}，A≠B，f(A)=f(B)。（1）求φ的值；（2）求f(A)的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "三角函数",
+    "正弦函数",
+    "值域"
+   ],
+   "type": "calculation",
+   "year": 2026
+  },
+  {
+   "analysis": "由奇函数性质及底数限制得a=1，f(x)=log₂((2-x)/(2+x))递减，结合定义域解不等式得(-1,1)。",
+   "answer": "（1）a=1，定义域(-2,2)；（2）x∈(-1,1)",
+   "checkpointTags": [
+    "奇偶性的概念与图像特征",
+    "对数函数的概念与定义域",
+    "函数的定义域（具体型）"
+   ],
+   "id": "mock-xhs29-yancheng-g3-math-mid-2026-q16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs29-yancheng-g3-math-mid-2026",
+   "province": "江苏",
+   "score": 15,
+   "source": "盐城市2027届高三年级第一学期期中考试数学",
+   "stem": "已知函数f(x)=log_{a+1}(\\frac{2-ax}{2+x})（a∈R）为奇函数。（1）求实数a的值，并写出函数f(x)的定义域；（2）解关于x的不等式f(x+1)+f(1-x²)<0。",
+   "subject": "数学",
+   "tags": [
+    "奇偶性",
+    "对数函数",
+    "定义域"
+   ],
+   "type": "calculation",
+   "year": 2026
+  },
+  {
+   "analysis": "设BD=t，由余弦定理t=3或5，再求AC。由等面积法与正弦定理得sin2C=$\\frac{\\sqrt{3}}{2}$。",
+   "answer": "（1）AC=2√13或2√21；（2）C=\\frac{π}{6}或\\frac{π}{3}",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "正弦定理",
+    "用正、余弦定理解三角形（已知类型与解的个数）"
+   ],
+   "id": "mock-xhs29-yancheng-g3-math-mid-2026-q17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs29-yancheng-g3-math-mid-2026",
+   "province": "江苏",
+   "score": 15,
+   "source": "盐城市2027届高三年级第一学期期中考试数学",
+   "stem": "在△ABC中，B=\\frac{π}{3}，D为边BC的中点。（1）若AB=8，AD=7，求边AC的长；（2）若∠DAC=\\frac{π}{6}，求角C的值。",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "正弦定理",
+    "解三角形"
+   ],
+   "type": "calculation",
+   "year": 2026
+  },
+  {
+   "analysis": "由前n项和作差得a_{n+1}-a_n=2。b_n裂项为2^{2n+1}/(2n+1)-2^{2n-1}/(2n-1)求和。a_{2t}-2=4t-3，公比须满足q≡1(mod4)，最小5，取c_k=5^{k-1}验证。",
+   "answer": "（1）a_n=2n-1；（2）S_n=\\frac{2^{2n+1}}{2n+1}-2；（3）存在，q_min=5",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "裂项相消法",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-xhs29-yancheng-g3-math-mid-2026-q18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs29-yancheng-g3-math-mid-2026",
+   "province": "江苏",
+   "score": 17,
+   "source": "盐城市2027届高三年级第一学期期中考试数学",
+   "stem": "已知数列{a_n}满足a₁=1，数列{\\frac{2}{a_n a_{n+1}}}的前n项和为1-\\frac{1}{a_{n+1}}。（1）求证：数列{a_n}为等差数列；（2）令b_n=\\frac{(6n-5)2^{a_n}}{a_n a_{n+1}}，求数列{b_n}的前n项和S_n；（3）是否存在公比为q（q∈N*）的无穷递增等比数列{c_n}，对任意的k∈N*都存在t∈N*使c_k=a_{2t}-2？若存在，求q的最小值；若不存在，请说明理由。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "裂项相消法",
+    "等比数列"
+   ],
+   "type": "calculation",
+   "year": 2026
+  },
+  {
+   "analysis": "f′(x)=(x+1)e^x，最小值f(-1)=1-1/e。令H_m(x)=f(mx)-e^x，由H_m(0)=0及导数得m=1并验证。令t_k=k/2^k，估计t_k<a_k<2t_k，错位相减求Σt_k后夹逼。",
+   "answer": "（1）1-e^{-1}；（2）m∈{1}；（3）两侧严格不等式均成立",
+   "checkpointTags": [
+    "导数的概念与导函数",
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "裂项相消法"
+   ],
+   "id": "mock-xhs29-yancheng-g3-math-mid-2026-q19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs29-yancheng-g3-math-mid-2026",
+   "province": "江苏",
+   "score": 17,
+   "source": "盐城市2027届高三年级第一学期期中考试数学",
+   "stem": "设函数f(x)=xe^x+1。（1）求f(x)的最小值；（2）若f(mx)≥e^x恒成立，求实数m的取值集合；（3）若a_n=\\frac{n}{2^n}e^{\\frac{n}{2^n}}，记数列{a_n}的前n项和为S_n，求证：2-\\frac{n+2}{2^n}<S_n<4。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "最值",
+    "裂项相消法"
+   ],
+   "type": "calculation",
+   "year": 2026
+  }
+ ]
+}

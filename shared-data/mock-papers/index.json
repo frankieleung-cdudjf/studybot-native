@@ -1,5 +1,5 @@
 {
- "batch": "抖音31批合入（2026-12-14，Victoria明确同意）新增5套/19题（化学7、数学7、物理5；终查重剔除27题，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1334套、结构化1327套/18413题，距25000差6587道。三镜像已同步。语文/地理零新增。",
+ "batch": "小红书29批+定向补缺合入（2026-12-14，Victoria明确同意）新增26套/352题（物理105、数学152、physics48、math38、chem9；终查重剔除9题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1360套、结构化1353套/18765题，距25000差6235道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -41173,20 +41173,826 @@
    "title": "mock-douyin31-phys2",
    "totalScore": 15,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2026年高二上学期期中考前复习卷（物理）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库15题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026年高二上学期期中考前复习卷（物理）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 15,
+   "structure": {
+    "objective": 10,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics.json",
+   "subject": "物理",
+   "title": "2026年高二上学期期中考前复习卷（物理）",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "北京二中2026—2027学年度高三年级期中考试试卷 物理",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs29-beijing-erzhong-2027-gaosan-physics",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库14题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "北京二中2026—2027学年度高三年级期中考试试卷 物理",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "北京市",
+   "questionCount": 14,
+   "structure": {
+    "objective": 11,
+    "subjective": 3
+   },
+   "structuredFile": "mock-xhs29-beijing-erzhong-2027-gaosan-physics.json",
+   "subject": "物理",
+   "title": "北京二中2026—2027学年度高三年级期中考试试卷 物理",
+   "totalScore": 59,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高中物理必修一期中考试易错题集及参考解析",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs29-bixiu1-qizhong-yicuo-physics",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库13题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高中物理必修一期中考试易错题集及参考解析",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 13,
+   "structure": {
+    "objective": 7,
+    "subjective": 6
+   },
+   "structuredFile": "mock-xhs29-bixiu1-qizhong-yicuo-physics.json",
+   "subject": "物理",
+   "title": "高中物理必修一期中考试易错题集及参考解析",
+   "totalScore": 86,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "长郡中学2026年秋季高二期中考试物理试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs29-changjun-2026-gaoer-physics",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库15题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "长郡中学2026年秋季高二期中考试物理试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "湖南省",
+   "questionCount": 15,
+   "structure": {
+    "objective": 10,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs29-changjun-2026-gaoer-physics.json",
+   "subject": "物理",
+   "title": "长郡中学2026年秋季高二期中考试物理试卷",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "鄂东南2027届高三物理试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs29-edongnan-2027-gaosan-physics",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库15题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "鄂东南2027届高三物理试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "湖北省",
+   "questionCount": 15,
+   "structure": {
+    "objective": 10,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs29-edongnan-2027-gaosan-physics.json",
+   "subject": "物理",
+   "title": "鄂东南2027届高三物理试卷",
+   "totalScore": 100,
+   "year": 2027
+  },
+  {
+   "answerFile": {
+    "filename": "高新五中高二物理试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs29-gaoxin-wuzhong-gaoer-physics",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库7题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高新五中高二物理试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "陕西省",
+   "questionCount": 7,
+   "structure": {
+    "objective": 7,
+    "subjective": 0
+   },
+   "structuredFile": "mock-xhs29-gaoxin-wuzhong-gaoer-physics.json",
+   "subject": "物理",
+   "title": "高新五中高二物理试卷",
+   "totalScore": 30,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "河西区高三上学期期中数学试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs29-hexi-gaosan-math",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库20题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "河西区高三上学期期中数学试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "天津市",
+   "questionCount": 20,
+   "structure": {
+    "objective": 9,
+    "subjective": 11
+   },
+   "structuredFile": "mock-xhs29-hexi-gaosan-math.json",
+   "subject": "数学",
+   "title": "河西区高三上学期期中数学试卷",
+   "totalScore": 150,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "西安交通大学附属中学2026-2027学年度第一学期高三数学期中考试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs29-jiaodafuzhong-2027-gaosan-math",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库20题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "西安交通大学附属中学2026-2027学年度第一学期高三数学期中考试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "陕西省",
+   "questionCount": 20,
+   "structure": {
+    "objective": 4,
+    "subjective": 16
+   },
+   "structuredFile": "mock-xhs29-jiaodafuzhong-2027-gaosan-math.json",
+   "subject": "数学",
+   "title": "西安交通大学附属中学2026-2027学年度第一学期高三数学期中考试卷",
+   "totalScore": 145,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "西工大附中高一（上）期中物理试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs29-xigongda-gaoyi-physics",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库15题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "西工大附中高一（上）期中物理试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "陕西省",
+   "questionCount": 15,
+   "structure": {
+    "objective": 10,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs29-xigongda-gaoyi-physics.json",
+   "subject": "物理",
+   "title": "西工大附中高一（上）期中物理试卷",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "郑州十校高一数学期中试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs29-zhengzhou-shixiao-gaoyi-math",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "郑州十校高一数学期中试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "河南省",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-xhs29-zhengzhou-shixiao-gaoyi-math.json",
+   "subject": "数学",
+   "title": "郑州十校高一数学期中试卷",
+   "totalScore": 150,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "2026年秋季高二物理期中考试（长一）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs29-changyi-g2-physics-mid-2026",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库15题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026年秋季高二物理期中考试（长一）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "湖南",
+   "questionCount": 15,
+   "structure": {
+    "objective": 10,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs29-changyi-g2-physics-mid-2026.json",
+   "subject": "物理",
+   "title": "2026年秋季高二物理期中考试（长一）",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2025～2026学年度第一学期期中考试高二数学试题",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs29-g2-math-mid-2025",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2025～2026学年度第一学期期中考试高二数学试题",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-xhs29-g2-math-mid-2025.json",
+   "subject": "数学",
+   "title": "2025～2026学年度第一学期期中考试高二数学试题",
+   "totalScore": 150,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "2026-2027学年高二物理上学期期中模拟卷（救命卷）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs29-g2-physics-mid-mock-2026",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库15题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026-2027学年高二物理上学期期中模拟卷（救命卷）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "",
+   "questionCount": 15,
+   "structure": {
+    "objective": 10,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs29-g2-physics-mid-mock-2026.json",
+   "subject": "物理",
+   "title": "2026-2027学年高二物理上学期期中模拟卷（救命卷）",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "盐城市2027届高三年级第一学期期中考试数学",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs29-yancheng-g3-math-mid-2026",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "盐城市2027届高三年级第一学期期中考试数学",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "江苏",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-xhs29-yancheng-g3-math-mid-2026.json",
+   "subject": "数学",
+   "title": "盐城市2027届高三年级第一学期期中考试数学",
+   "totalScore": 150,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2026年秋期高中二年级期中质量评估数学试题",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs29-math-2026autumn-grade11-midterm",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026年秋期高中二年级期中质量评估数学试题",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-xhs29-math-2026autumn-grade11-midterm.json",
+   "subject": "数学",
+   "title": "2026年秋期高中二年级期中质量评估数学试题",
+   "totalScore": 150,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs29-math-bixiu1-bagao",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-xhs29-math-bixiu1-bagao.json",
+   "subject": "数学",
+   "title": "2026-2027学年高一数学上学期期中模拟卷（拔高卷）（人教A版必修第一册第一章~第三章）",
+   "totalScore": 150,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2026-2027学年高一数学上学期期中模拟卷（培优卷）（人教A版必修第一册第一章~第三章）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs29-math-bixiu1-peiyou",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库18题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026-2027学年高一数学上学期期中模拟卷（培优卷）（人教A版必修第一册第一章~第三章）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 18,
+   "structure": {
+    "objective": 11,
+    "subjective": 7
+   },
+   "structuredFile": "mock-xhs29-math-bixiu1-peiyou.json",
+   "subject": "数学",
+   "title": "2026-2027学年高一数学上学期期中模拟卷（培优卷）（人教A版必修第一册第一章~第三章）",
+   "totalScore": 145,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2026-2027学年高一数学上学期期中模拟卷（提升卷）（人教A版必修第一册第一章~第三章）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs29-math-bixiu1-tisheng",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库18题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026-2027学年高一数学上学期期中模拟卷（提升卷）（人教A版必修第一册第一章~第三章）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 18,
+   "structure": {
+    "objective": 10,
+    "subjective": 8
+   },
+   "structuredFile": "mock-xhs29-math-bixiu1-tisheng.json",
+   "subject": "数学",
+   "title": "2026-2027学年高一数学上学期期中模拟卷（提升卷）（人教A版必修第一册第一章~第三章）",
+   "totalScore": 145,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "常州市2026—2027学年第一学期高三期中质量调研数学",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs29-math-changzhou-2026-grade12-midterm",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "常州市2026—2027学年第一学期高三期中质量调研数学",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "江苏省常州市",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-xhs29-math-changzhou-2026-grade12-midterm.json",
+   "subject": "数学",
+   "title": "常州市2026—2027学年第一学期高三期中质量调研数学",
+   "totalScore": 150,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "电学实验笔记·电流表和电压表读数练习",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 10,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs29-physics-meter-reading-notes",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库1题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "电学实验笔记·电流表和电压表读数练习",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 1,
+   "structure": {
+    "objective": 0,
+    "subjective": 1
+   },
+   "structuredFile": "mock-xhs29-physics-meter-reading-notes.json",
+   "subject": "物理",
+   "title": "电学实验笔记·电流表和电压表读数练习",
+   "totalScore": 10,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "选择性必修二第四章电磁振荡例题与练习",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs29-laned-dianci-zhendang",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库5题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "选择性必修二第四章电磁振荡例题与练习",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 5,
+   "structure": {
+    "objective": 0,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs29-laned-dianci-zhendang.json",
+   "subject": "物理",
+   "title": "选择性必修二第四章电磁振荡例题与练习",
+   "totalScore": 30,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "选择性必修三第一章分子动理论典例",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs29-laned-fenzi-donglilun",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库1题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "选择性必修三第一章分子动理论典例",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 1,
+   "structure": {
+    "objective": 1,
+    "subjective": 0
+   },
+   "structuredFile": "mock-xhs29-laned-fenzi-donglilun.json",
+   "subject": "物理",
+   "title": "选择性必修三第一章分子动理论典例",
+   "totalScore": 4,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "带电粒子在交变电场中的运动例题",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-xhs29-laned-jiaobian-dianchang",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库4题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "带电粒子在交变电场中的运动例题",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 4,
+    "subjective": 0
+   },
+   "structuredFile": "mock-xhs29-laned-jiaobian-dianchang.json",
+   "subject": "物理",
+   "title": "带电粒子在交变电场中的运动例题",
+   "totalScore": 22,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "选择性必修三 第一章 第一节 有机化合物的结构特点（思考与讨论·练习与应用）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs29-laneE-chem-organic-structure",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库9题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "选择性必修三 第一章 第一节 有机化合物的结构特点（思考与讨论·练习与应用）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 9,
+   "structure": {
+    "objective": 4,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs29-laneE-chem-organic-structure.json",
+   "subject": "化学",
+   "title": "选择性必修三 第一章 第一节 有机化合物的结构特点（思考与讨论·练习与应用）",
+   "totalScore": 58,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高三物理复习知识点汇总·专题16光学（趁热打铁）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs29-laneE-optics-notes",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库4题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高三物理复习知识点汇总·专题16光学（趁热打铁）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 4,
+    "subjective": 0
+   },
+   "structuredFile": "mock-xhs29-laneE-optics-notes.json",
+   "subject": "物理",
+   "title": "高三物理复习知识点汇总·专题16光学（趁热打铁）",
+   "totalScore": 16,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "单元十四 光学 电磁振荡和电磁波（2027届高考物理一轮复习）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs29-laneE-physics-optics-lc",
+   "note": "小红书29批+定向补缺合入（双验闸门，终查重后入库14题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "单元十四 光学 电磁振荡和电磁波（2027届高考物理一轮复习）",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 14,
+   "structure": {
+    "objective": 10,
+    "subjective": 4
+   },
+   "structuredFile": "mock-xhs29-laneE-physics-optics-lc.json",
+   "subject": "物理",
+   "title": "单元十四 光学 电磁振荡和电磁波（2027届高考物理一轮复习）",
+   "totalScore": 86,
+   "year": 2027
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 264,
-   "structured": 3449
+   "papers": 265,
+   "structured": 3458
   },
   "数学": {
-   "papers": 322,
-   "structured": 4225
+   "papers": 332,
+   "structured": 4415
   },
   "物理": {
-   "papers": 276,
-   "structured": 3109
+   "papers": 291,
+   "structured": 3262
   },
   "生物": {
    "papers": 254,
@@ -41201,11 +42007,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 1334,
+  "papers": 1360,
   "searchIndexEntries": 728,
-  "structuredPapers": 1327,
-  "structuredQuestions": 18413
+  "structuredPapers": 1353,
+  "structuredQuestions": 18765
  },
  "updatedAt": "2026-12-14",
- "version": 131
+ "version": 132
 }

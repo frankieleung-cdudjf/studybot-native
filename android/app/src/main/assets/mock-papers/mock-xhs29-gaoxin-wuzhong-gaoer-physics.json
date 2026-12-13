@@ -1,0 +1,209 @@
+{
+ "answerNote": "原卷无正式答案，卷面有手写解答；完整题独立求解双验一致。图片多处被模糊遮挡，只录完整题，跳过明示见skipped。年份/时长为推定。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs29-gaoxin-wuzhong-gaoer-physics",
+  "province": "陕西省",
+  "subject": "物理",
+  "totalScore": 30,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "自做答案（与卷面手写一致）：能量守恒，能量耗散是品质降低而非总量减少，永动机不可能。",
+   "answer": "A",
+   "checkpointTags": [
+    "能量守恒定律与能源、能量耗散 *",
+    "能量守恒定律与第一类永动机"
+   ],
+   "id": "mock-xhs29-gaoxin-wuzhong-gaoer-physics-1",
+   "no": "1",
+   "options": [
+    "A. 某种形式的能量减少，一定有其他形式的能量增加，且减少量和增加量一定相等",
+    "B. 能量耗散说明能量在转化过程中不守恒，可利用的品质降低了",
+    "C. 能量在转化过程中总量不断减少，因此需要节约能源",
+    "D. 随着科技的进步，人类终将发明出一种不需要消耗任何能量就能永远做功的“永动机”"
+   ],
+   "paperId": "mock-xhs29-gaoxin-wuzhong-gaoer-physics",
+   "province": "陕西省",
+   "score": 4,
+   "source": "高新五中高二物理试卷",
+   "stem": "关于能量守恒定律与能量耗散，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "能量守恒",
+    "能量耗散"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：电容由结构决定，与电荷量、电压无关；增大板距电容减小。",
+   "answer": "C",
+   "checkpointTags": [
+    "电容的定义式 C=Q/U 与比值定义法辨析",
+    "平行板电容器的决定式 C=εrS/(4πkd)"
+   ],
+   "id": "mock-xhs29-gaoxin-wuzhong-gaoer-physics-2",
+   "no": "2",
+   "options": [
+    "A. 电容器所带电荷量越多，电容越大",
+    "B. 电容器两板间电压越高，电容越大",
+    "C. 电容器的电容是由其本身结构决定的，与所带电荷量无关",
+    "D. 只增大平行板电容器两板间的距离，电容增大"
+   ],
+   "paperId": "mock-xhs29-gaoxin-wuzhong-gaoer-physics",
+   "province": "陕西省",
+   "score": 4,
+   "source": "高新五中高二物理试卷",
+   "stem": "关于电容器的电容，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "电容"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：$I=\\frac{E}{r+R_1+R_2}=\\frac{12}{16}=0.75\\mathrm{A}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导",
+    "串联电路的电流、电压、总电阻规律"
+   ],
+   "id": "mock-xhs29-gaoxin-wuzhong-gaoer-physics-3",
+   "no": "3",
+   "options": [
+    "A. $0.5\\mathrm{A}$",
+    "B. $0.75\\mathrm{A}$",
+    "C. $1.0\\mathrm{A}$",
+    "D. $1.5\\mathrm{A}$"
+   ],
+   "paperId": "mock-xhs29-gaoxin-wuzhong-gaoer-physics",
+   "province": "陕西省",
+   "score": 4,
+   "source": "高新五中高二物理试卷",
+   "stem": "在串联电路中，若电源的电动势 $E=12\\mathrm{V}$，内阻 $r=1\\Omega$，电阻 $R_1=6\\Omega$，电阻 $R_2=9\\Omega$，则电路中的电流为（　）",
+   "subject": "物理",
+   "tags": [
+    "闭合电路欧姆定律"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：$U_{AB}=\\frac{W_{AB}}{q}=\\frac{2\\times10^{-6}}{-1\\times10^{-6}}=-2\\mathrm{V}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "电势差与静电力做功 UAB=WAB/q",
+    "电势差的定义 UAB=φA−φB 及其正负"
+   ],
+   "id": "mock-xhs29-gaoxin-wuzhong-gaoer-physics-4",
+   "no": "4",
+   "options": [
+    "A. $2\\mathrm{V}$",
+    "B. $-0.5\\mathrm{V}$",
+    "C. $0.5\\mathrm{V}$",
+    "D. $-2\\mathrm{V}$"
+   ],
+   "paperId": "mock-xhs29-gaoxin-wuzhong-gaoer-physics",
+   "province": "陕西省",
+   "score": 4,
+   "source": "高新五中高二物理试卷",
+   "stem": "在匀强电场中，将一电荷量为 $-1\\times10^{-6}\\mathrm{C}$ 的点电荷从A点移到B点，电场力做的功为 $2\\times10^{-6}\\mathrm{J}$，则A、B两点间的电势差 $U_{AB}$ 为（　）",
+   "subject": "物理",
+   "tags": [
+    "电势差",
+    "电场力做功"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：滑片向a滑动接入电阻增大，总电流减小，L2变暗，内电压和L2电压减小，L1两端电压（电压表示数）增大，L1电流变大。",
+   "answer": "A",
+   "checkpointTags": [
+    "动态分析与电容器、电压表内阻等结合的综合题",
+    "路端电压 U=E−Ir 与外电阻的函数关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"220\" viewBox=\"0 0 420 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"60\" y1=\"55\" x2=\"360\" y2=\"55\"/><line x1=\"60\" y1=\"175\" x2=\"360\" y2=\"175\"/><line x1=\"60\" y1=\"55\" x2=\"60\" y2=\"175\"/><circle cx=\"60\" cy=\"115\" r=\"22\"/><text x=\"25\" y=\"120\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">L₁</text><line x1=\"150\" y1=\"55\" x2=\"150\" y2=\"175\"/><circle cx=\"150\" cy=\"115\" r=\"22\"/><text x=\"143\" y=\"120\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">V</text><line x1=\"240\" y1=\"55\" x2=\"240\" y2=\"95\"/><text x=\"225\" y=\"75\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">E r S</text><circle cx=\"240\" cy=\"140\" r=\"22\"/><line x1=\"240\" y1=\"162\" x2=\"240\" y2=\"175\"/><text x=\"255\" y=\"145\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">L₂</text><line x1=\"330\" y1=\"55\" x2=\"330\" y2=\"175\"/><rect x=\"318\" y=\"75\" width=\"24\" height=\"70\" fill=\"none\" stroke=\"black\"/><text x=\"348\" y=\"85\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">R b</text><text x=\"348\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">a P</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"220\" viewBox=\"0 0 420 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"60\" y1=\"55\" x2=\"360\" y2=\"55\"/><line x1=\"60\" y1=\"175\" x2=\"360\" y2=\"175\"/><line x1=\"60\" y1=\"55\" x2=\"60\" y2=\"175\"/><circle cx=\"60\" cy=\"115\" r=\"22\"/><text x=\"25\" y=\"120\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">L₁</text><line x1=\"150\" y1=\"55\" x2=\"150\" y2=\"175\"/><circle cx=\"150\" cy=\"115\" r=\"22\"/><text x=\"143\" y=\"120\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">V</text><line x1=\"240\" y1=\"55\" x2=\"240\" y2=\"95\"/><text x=\"225\" y=\"75\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">E r S</text><circle cx=\"240\" cy=\"140\" r=\"22\"/><line x1=\"240\" y1=\"162\" x2=\"240\" y2=\"175\"/><text x=\"255\" y=\"145\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">L₂</text><line x1=\"330\" y1=\"55\" x2=\"330\" y2=\"175\"/><rect x=\"318\" y=\"75\" width=\"24\" height=\"70\" fill=\"none\" stroke=\"black\"/><text x=\"348\" y=\"85\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">R b</text><text x=\"348\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">a P</text></g></svg>",
+   "id": "mock-xhs29-gaoxin-wuzhong-gaoer-physics-5",
+   "no": "5",
+   "options": [
+    "A. 电压表示数变大，通过灯L1的电流变大，灯L2变暗",
+    "B. 电压表示数变小，通过灯L1的电流变小，灯L2变暗",
+    "C. 电压表示数变大，通过灯L2的电流变小，灯L1变暗",
+    "D. 电压表示数变小，通过灯L2的电流变大，灯L1变暗"
+   ],
+   "paperId": "mock-xhs29-gaoxin-wuzhong-gaoer-physics",
+   "province": "陕西省",
+   "score": 4,
+   "source": "高新五中高二物理试卷",
+   "stem": "在如图所示的电路中，开关S闭合，当滑动变阻器的滑片P从b端向a端滑动时，以下判断正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "电路动态分析"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：两电荷在中点场强同向，由A指向B，大小 $2\\cdot\\frac{kQ}{(L/2)^2}=\\frac{8kQ}{L^2}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "场强叠加原理",
+    "点电荷的场强公式 E=kQ/r²"
+   ],
+   "id": "mock-xhs29-gaoxin-wuzhong-gaoer-physics-6",
+   "no": "6",
+   "options": [
+    "A. 由A指向B，$\\frac{8kQ}{L^2}$",
+    "B. 由A指向B，$\\frac{4kQ}{L^2}$",
+    "C. 由B指向A，$\\frac{8kQ}{L^2}$",
+    "D. 由B指向A，$\\frac{4kQ}{L^2}$"
+   ],
+   "paperId": "mock-xhs29-gaoxin-wuzhong-gaoer-physics",
+   "province": "陕西省",
+   "score": 4,
+   "source": "高新五中高二物理试卷",
+   "stem": "真空中固定两个等量异种点电荷A和B，它们的电荷量分别为 $+Q$（$Q>0$）和 $-Q$，它们相距 $L$，静电力常量为 $k$，则两点电荷连线中点处电场强度的方向和大小分别为（　）",
+   "subject": "物理",
+   "tags": [
+    "电场强度叠加"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做答案：磁铁外部磁感线由N极到S极，上方小磁针N极向右说明磁场向右，c端为N极、d端为S极；磁铁内部磁感线由S极到N极（向左），内部小磁针a端为N极、b端为S极。",
+   "answer": "AC",
+   "checkpointTags": [
+    "常见磁场的磁感线分布",
+    "磁感线的定义与特点"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"200\" viewBox=\"0 0 360 200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><rect x=\"70\" y=\"95\" width=\"220\" height=\"70\" fill=\"none\" stroke=\"black\"/><text x=\"65\" y=\"185\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">c</text><text x=\"295\" y=\"185\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">d</text><path d=\"M150 130 L185 118 L185 142 Z\" fill=\"none\" stroke=\"black\"/><text x=\"135\" y=\"135\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">a</text><text x=\"195\" y=\"135\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">b</text><path d=\"M150 55 L195 42 L195 68 Z\" fill=\"black\"/><text x=\"125\" y=\"60\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">S</text><text x=\"205\" y=\"60\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">N</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"200\" viewBox=\"0 0 360 200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><rect x=\"70\" y=\"95\" width=\"220\" height=\"70\" fill=\"none\" stroke=\"black\"/><text x=\"65\" y=\"185\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">c</text><text x=\"295\" y=\"185\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">d</text><path d=\"M150 130 L185 118 L185 142 Z\" fill=\"none\" stroke=\"black\"/><text x=\"135\" y=\"135\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">a</text><text x=\"195\" y=\"135\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">b</text><path d=\"M150 55 L195 42 L195 68 Z\" fill=\"black\"/><text x=\"125\" y=\"60\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">S</text><text x=\"205\" y=\"60\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">N</text></g></svg>",
+   "id": "mock-xhs29-gaoxin-wuzhong-gaoer-physics-9",
+   "no": "9",
+   "options": [
+    "A. 磁铁c端是N极，d端是S极",
+    "B. 磁铁c端是S极，d端是N极",
+    "C. 磁铁内部小磁针a端是N极，b端是S极",
+    "D. 磁铁内部小磁针a端是S极，b端是N极"
+   ],
+   "paperId": "mock-xhs29-gaoxin-wuzhong-gaoer-physics",
+   "province": "陕西省",
+   "score": 6,
+   "source": "高新五中高二物理试卷",
+   "stem": "条形磁铁上部一小磁针平衡时N极指向如图所示，假定磁铁内部也有一小磁针，平衡时如图所示，则下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "磁感线",
+    "条形磁铁"
+   ],
+   "type": "多选题",
+   "year": 2026
+  }
+ ]
+}

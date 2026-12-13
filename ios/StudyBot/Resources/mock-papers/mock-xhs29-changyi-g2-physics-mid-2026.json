@@ -1,0 +1,465 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs29-changyi-g2-physics-mid-2026",
+  "province": "湖南",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "【自做参考答案】简谐运动回复力须与位移成正比且反向。V形槽、箱内碰撞、乒乓球弹跳的回复作用均不满足；竖直弹簧振子满足。",
+   "answer": "【自做参考答案】B",
+   "checkpointTags": [
+    "简谐运动及其判定条件",
+    "回复力",
+    "弹簧振子模型"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><path d=\"M20 60 L70 130 L120 60\"/><circle cx=\"38\" cy=\"72\" r=\"8\" fill=\"black\"/><text x=\"55\" y=\"155\" font-size=\"16\" fill=\"black\" stroke=\"none\">图a</text><path d=\"M180 130 l10-12 l-20-12 l20-12 l-20-12 l20-12 l-10-12\"/><circle cx=\"180\" cy=\"45\" r=\"10\" fill=\"black\"/><line x1=\"150\" y1=\"135\" x2=\"210\" y2=\"135\"/><text x=\"170\" y=\"160\" font-size=\"16\" fill=\"black\" stroke=\"none\">图b</text><path d=\"M240 50 L240 130 L330 130 L330 50\"/><circle cx=\"270\" cy=\"118\" r=\"9\" fill=\"black\"/><path d=\"M285 118 L310 118\" marker-end=\"url(#a)\"/><text x=\"275\" y=\"160\" font-size=\"16\" fill=\"black\" stroke=\"none\">图c</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><path d=\"M20 60 L70 130 L120 60\"/><circle cx=\"38\" cy=\"72\" r=\"8\" fill=\"black\"/><text x=\"55\" y=\"155\" font-size=\"16\" fill=\"black\" stroke=\"none\">图a</text><path d=\"M180 130 l10-12 l-20-12 l20-12 l-20-12 l20-12 l-10-12\"/><circle cx=\"180\" cy=\"45\" r=\"10\" fill=\"black\"/><line x1=\"150\" y1=\"135\" x2=\"210\" y2=\"135\"/><text x=\"170\" y=\"160\" font-size=\"16\" fill=\"black\" stroke=\"none\">图b</text><path d=\"M240 50 L240 130 L330 130 L330 50\"/><circle cx=\"270\" cy=\"118\" r=\"9\" fill=\"black\"/><path d=\"M285 118 L310 118\" marker-end=\"url(#a)\"/><text x=\"275\" y=\"160\" font-size=\"16\" fill=\"black\" stroke=\"none\">图c</text></g></svg>",
+   "id": "mock-xhs29-changyi-g2-physics-mid-2026-q01",
+   "no": "1",
+   "options": [
+    "A. 图a，小球在光滑的V形槽内来回运动",
+    "B. 图b，弹簧振子竖直放置，弹簧上端与小球相连，下端固定，按压小球释放后小球在竖直平面内上下振动",
+    "C. 图c，小球与固定箱子左右两壁碰撞无能量损失，在光滑的底板上来回运动",
+    "D. 图d，乒乓球在竖直平面内上下振动"
+   ],
+   "paperId": "mock-xhs29-changyi-g2-physics-mid-2026",
+   "province": "湖南",
+   "score": 4,
+   "source": "2026年秋季高二物理期中考试（长一）",
+   "stem": "以下四副图描述的运动情景中空气阻力均可忽略不计，其中属于简谐运动的是",
+   "subject": "物理",
+   "tags": [
+    "简谐运动",
+    "回复力",
+    "弹簧振子"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】A有弹簧外力，B有地面摩擦，D竖直方向合外力不为零；C水平光滑且磁力为内力，动量守恒。",
+   "answer": "【自做参考答案】C",
+   "checkpointTags": [
+    "动量守恒定律的内容与表达式",
+    "系统、内力与外力",
+    "动量守恒的条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><rect x=\"30\" y=\"90\" width=\"60\" height=\"35\"/><path d=\"M10 125 L160 125\"/><path d=\"M120 100 L90 100\"/><text x=\"20\" y=\"155\" font-size=\"16\" fill=\"black\" stroke=\"none\">A 子弹木块</text><circle cx=\"230\" cy=\"70\" r=\"18\"/><path d=\"M180 130 L180 90 M290 130 L290 90\"/><text x=\"195\" y=\"155\" font-size=\"16\" fill=\"black\" stroke=\"none\">B 传球</text><rect x=\"30\" y=\"175\" width=\"45\" height=\"20\"/><rect x=\"110\" y=\"175\" width=\"45\" height=\"20\"/><path d=\"M85 185 L105 185 M100 185 L80 185\"/><text x=\"170\" y=\"190\" font-size=\"16\" fill=\"black\" stroke=\"none\">C 磁铁小车</text><path d=\"M250 200 L250 150 Q260 195 340 200 Z\"/><circle cx=\"258\" cy=\"152\" r=\"7\" fill=\"black\"/><text x=\"300\" y=\"155\" font-size=\"16\" fill=\"black\" stroke=\"none\">B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><rect x=\"30\" y=\"90\" width=\"60\" height=\"35\"/><path d=\"M10 125 L160 125\"/><path d=\"M120 100 L90 100\"/><text x=\"20\" y=\"155\" font-size=\"16\" fill=\"black\" stroke=\"none\">A 子弹木块</text><circle cx=\"230\" cy=\"70\" r=\"18\"/><path d=\"M180 130 L180 90 M290 130 L290 90\"/><text x=\"195\" y=\"155\" font-size=\"16\" fill=\"black\" stroke=\"none\">B 传球</text><rect x=\"30\" y=\"175\" width=\"45\" height=\"20\"/><rect x=\"110\" y=\"175\" width=\"45\" height=\"20\"/><path d=\"M85 185 L105 185 M100 185 L80 185\"/><text x=\"170\" y=\"190\" font-size=\"16\" fill=\"black\" stroke=\"none\">C 磁铁小车</text><path d=\"M250 200 L250 150 Q260 195 340 200 Z\"/><circle cx=\"258\" cy=\"152\" r=\"7\" fill=\"black\"/><text x=\"300\" y=\"155\" font-size=\"16\" fill=\"black\" stroke=\"none\">B</text></g></svg>",
+   "id": "mock-xhs29-changyi-g2-physics-mid-2026-q02",
+   "no": "2",
+   "options": [
+    "A. 子弹打进木块后一起向左运动的过程，子弹和木块构成的系统动量守恒",
+    "B. 两同学传接篮球的过程，两同学和篮球构成的系统水平方向动量守恒",
+    "C. 绑有磁铁的两小车在光滑水平地面上相向运动的过程，两车构成的系统动量守恒",
+    "D. 小球从静止在光滑水平面上的斜槽顶端释放，在离开斜槽前小球和斜槽构成的系统动量守恒"
+   ],
+   "paperId": "mock-xhs29-changyi-g2-physics-mid-2026",
+   "province": "湖南",
+   "score": 4,
+   "source": "2026年秋季高二物理期中考试（长一）",
+   "stem": "对下列情景中有关动量守恒的判断说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "动量守恒",
+    "系统、内力",
+    "动量守恒的条件"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】轨迹向O弯曲，质子受吸引，Q带负电。b、f同等势面，电势能均为-40 eV；a比b外一层，电势能为-32 eV，总能量-12 eV，故b点动能28 eV。d点电势能-56 eV，d点电势低于a点。",
+   "answer": "【自做参考答案】B",
+   "checkpointTags": [
+    "等势面的定义与基本特点",
+    "静电力做功与电势能变化的关系",
+    "轨迹、电场线、等势面综合判断题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><circle cx=\"180\" cy=\"110\" r=\"95\" stroke-dasharray=\"5 4\"/><circle cx=\"180\" cy=\"110\" r=\"70\" stroke-dasharray=\"5 4\"/><circle cx=\"180\" cy=\"110\" r=\"52\" stroke-dasharray=\"5 4\"/><circle cx=\"180\" cy=\"110\" r=\"42\" stroke-dasharray=\"5 4\"/><path d=\"M105 25 Q235 70 235 125 Q230 180 130 215\"/><circle cx=\"180\" cy=\"110\" r=\"3\" fill=\"black\"/><text x=\"165\" y=\"135\" font-size=\"16\" fill=\"black\" stroke=\"none\">O</text><text x=\"128\" y=\"38\" font-size=\"16\" fill=\"black\" stroke=\"none\">a</text><text x=\"205\" y=\"62\" font-size=\"16\" fill=\"black\" stroke=\"none\">b</text><text x=\"232\" y=\"92\" font-size=\"16\" fill=\"black\" stroke=\"none\">c</text><text x=\"238\" y=\"128\" font-size=\"16\" fill=\"black\" stroke=\"none\">d</text><text x=\"205\" y=\"190\" font-size=\"16\" fill=\"black\" stroke=\"none\">f</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><circle cx=\"180\" cy=\"110\" r=\"95\" stroke-dasharray=\"5 4\"/><circle cx=\"180\" cy=\"110\" r=\"70\" stroke-dasharray=\"5 4\"/><circle cx=\"180\" cy=\"110\" r=\"52\" stroke-dasharray=\"5 4\"/><circle cx=\"180\" cy=\"110\" r=\"42\" stroke-dasharray=\"5 4\"/><path d=\"M105 25 Q235 70 235 125 Q230 180 130 215\"/><circle cx=\"180\" cy=\"110\" r=\"3\" fill=\"black\"/><text x=\"165\" y=\"135\" font-size=\"16\" fill=\"black\" stroke=\"none\">O</text><text x=\"128\" y=\"38\" font-size=\"16\" fill=\"black\" stroke=\"none\">a</text><text x=\"205\" y=\"62\" font-size=\"16\" fill=\"black\" stroke=\"none\">b</text><text x=\"232\" y=\"92\" font-size=\"16\" fill=\"black\" stroke=\"none\">c</text><text x=\"238\" y=\"128\" font-size=\"16\" fill=\"black\" stroke=\"none\">d</text><text x=\"205\" y=\"190\" font-size=\"16\" fill=\"black\" stroke=\"none\">f</text></g></svg>",
+   "id": "mock-xhs29-changyi-g2-physics-mid-2026-q03",
+   "no": "3",
+   "options": [
+    "A. 点电荷Q带正电",
+    "B. 质子经过b点时动能为28 eV",
+    "C. 质子经过d点时电势能为-24 eV",
+    "D. d点电势高于a点电势"
+   ],
+   "paperId": "mock-xhs29-changyi-g2-physics-mid-2026",
+   "province": "湖南",
+   "score": 4,
+   "source": "2026年秋季高二物理期中考试（长一）",
+   "stem": "如图所示，虚线表示位于O点的点电荷Q产生的电场的等势面，相邻等势面间电势差大小相等且为8 V，一质子（电荷量为e）仅在电场力作用下的运动轨迹如图中实线所示。已知质子经过a点时的动能为20 eV，经过f点时电势能为-40 eV，a、b、c、d、f是质子运动轨迹与各等势面的交点。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "等势面",
+    "电势能",
+    "轨迹、电场线"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】充电是电能转化为化学能；mA·h是电荷量单位；20000/2.5/1000=8 h；可充次数为20000×0.60/3000=4次。",
+   "answer": "【自做参考答案】C",
+   "checkpointTags": [
+    "电功 W=UIt 与电功率 P=UI",
+    "电容充放电过程中的电流与电荷量计算",
+    "电场力做功与能量转化的综合计算"
+   ],
+   "id": "mock-xhs29-changyi-g2-physics-mid-2026-q04",
+   "no": "4",
+   "options": [
+    "A. 给充电宝充电时将大部分化学能转化为电能",
+    "B. 该充电宝最多能储存的能量为20000 mA·h",
+    "C. 理论上该充电宝电量从零到完全充满电的时间约为8 h",
+    "D. 该充电宝给电量为零、容量为3000 mA·h的手机充电，则理论上能充满6次"
+   ],
+   "paperId": "mock-xhs29-changyi-g2-physics-mid-2026",
+   "province": "湖南",
+   "score": 4,
+   "source": "2026年秋季高二物理期中考试（长一）",
+   "stem": "日常生活中，充电宝已经普及，某一款移动充电宝参数为：容量20000 mA·h，输入5 V 2.5 A，输出DC 5 V 0.5—2.5 A，转换率0.60，重量约430 g。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "电功",
+    "电荷量",
+    "能量转化"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】等效重力加速度为g sinα，周期2π√(L/(g sinα))；平衡位置回复力为零；α增大周期减小；沿斜面向下电场力增大等效重力，周期减小。",
+   "answer": "【自做参考答案】D",
+   "checkpointTags": [
+    "单摆模型与条件",
+    "单摆的周期公式",
+    "等效摆长与等效重力加速度"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><path d=\"M60 180 L300 60 L340 150 L100 210 Z\"/><line x1=\"210\" y1=\"85\" x2=\"185\" y2=\"140\"/><circle cx=\"183\" cy=\"145\" r=\"8\" fill=\"black\"/><text x=\"215\" y=\"120\" font-size=\"16\" fill=\"black\" stroke=\"none\">θ</text><text x=\"300\" y=\"175\" font-size=\"16\" fill=\"black\" stroke=\"none\">α</text><text x=\"150\" y=\"100\" font-size=\"16\" fill=\"black\" stroke=\"none\">L</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><path d=\"M60 180 L300 60 L340 150 L100 210 Z\"/><line x1=\"210\" y1=\"85\" x2=\"185\" y2=\"140\"/><circle cx=\"183\" cy=\"145\" r=\"8\" fill=\"black\"/><text x=\"215\" y=\"120\" font-size=\"16\" fill=\"black\" stroke=\"none\">θ</text><text x=\"300\" y=\"175\" font-size=\"16\" fill=\"black\" stroke=\"none\">α</text><text x=\"150\" y=\"100\" font-size=\"16\" fill=\"black\" stroke=\"none\">L</text></g></svg>",
+   "id": "mock-xhs29-changyi-g2-physics-mid-2026-q05",
+   "no": "5",
+   "options": [
+    "A. 该单摆在斜面上摆动的周期为2π√(L/g)",
+    "B. 摆球经过平衡位置时的回复力大小为m\\frac{v²}{L}",
+    "C. 若斜面的倾角α增大，则单摆的振动周期将增大",
+    "D. 若摆球带正电，并加一沿斜面向下的匀强电场，则单摆的振动周期将减小"
+   ],
+   "paperId": "mock-xhs29-changyi-g2-physics-mid-2026",
+   "province": "湖南",
+   "score": 4,
+   "source": "2026年秋季高二物理期中考试（长一）",
+   "stem": "如图所示，在倾角为α的光滑绝缘斜面顶端固定一摆长为L的单摆，单摆在斜面上做小角度摆动，摆球经过平衡位置时的速度为v，重力加速度为g，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "单摆",
+    "周期",
+    "等效"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】气体动量变化量大小为ρV(u-v)，由动量定理平均作用力为ρV(u-v)/Δt，反冲力与之等大。",
+   "answer": "【自做参考答案】A",
+   "checkpointTags": [
+    "动量定理的内容与应用流程",
+    "反冲现象与原理",
+    "冲量的定义与单位"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><rect x=\"130\" y=\"40\" width=\"100\" height=\"90\" rx=\"25\"/><path d=\"M150 130 L140 180 M180 130 L180 190 M210 130 L220 180\"/><path d=\"M90 60 L90 120\" /><text x=\"75\" y=\"55\" font-size=\"16\" fill=\"black\" stroke=\"none\">v</text><text x=\"240\" y=\"90\" font-size=\"16\" fill=\"black\" stroke=\"none\">返回舱</text><text x=\"150\" y=\"210\" font-size=\"16\" fill=\"black\" stroke=\"none\">u</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><rect x=\"130\" y=\"40\" width=\"100\" height=\"90\" rx=\"25\"/><path d=\"M150 130 L140 180 M180 130 L180 190 M210 130 L220 180\"/><path d=\"M90 60 L90 120\" /><text x=\"75\" y=\"55\" font-size=\"16\" fill=\"black\" stroke=\"none\">v</text><text x=\"240\" y=\"90\" font-size=\"16\" fill=\"black\" stroke=\"none\">返回舱</text><text x=\"150\" y=\"210\" font-size=\"16\" fill=\"black\" stroke=\"none\">u</text></g></svg>",
+   "id": "mock-xhs29-changyi-g2-physics-mid-2026-q06",
+   "no": "6",
+   "options": [
+    "A. \\frac{ρV(u-v)}{Δt}",
+    "B. \\frac{ρV(u+v)}{Δt}",
+    "C. \\frac{ρVv}{Δt}",
+    "D. \\frac{ρVu}{Δt}"
+   ],
+   "paperId": "mock-xhs29-changyi-g2-physics-mid-2026",
+   "province": "湖南",
+   "score": 4,
+   "source": "2026年秋季高二物理期中考试（长一）",
+   "stem": "如图所示，返回舱接近地面时，相对地面竖直向下的速度为v，此时反推发动机点火，在极短时间Δt内，竖直向下喷出相对地面速度为u、体积为V的气体，辅助返回舱平稳落地。已知喷出气体的密度为ρ，喷出气体所受重力忽略不计，则喷气过程返回舱受到的平均反冲力大小为",
+   "subject": "物理",
+   "tags": [
+    "动量定理",
+    "反冲",
+    "冲量"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】绳拉直时与水平方向成30°。沿绳方向动量守恒且两球沿绳速度相等，得沿绳分量√3 v₀/4；A垂直绳分量v₀/2不变，合速度√7 v₀/4。拉直过程有机械能损失，B速度为√3 v₀/4。",
+   "answer": "【自做参考答案】C",
+   "checkpointTags": [
+    "动量守恒定律的内容与表达式",
+    "碰撞的特点与分类",
+    "非弹性碰撞的能量损失计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><line x1=\"40\" y1=\"50\" x2=\"340\" y2=\"50\" stroke-dasharray=\"6 4\"/><line x1=\"40\" y1=\"150\" x2=\"340\" y2=\"150\" stroke-dasharray=\"6 4\"/><circle cx=\"120\" cy=\"50\" r=\"7\" fill=\"black\"/><circle cx=\"120\" cy=\"150\" r=\"7\" fill=\"black\"/><circle cx=\"293\" cy=\"150\" r=\"7\" fill=\"black\"/><path d=\"M120 57 Q110 105 120 143 M120 50 L293 150\" stroke-dasharray=\"5 4\"/><path d=\"M135 150 L165 150\"/><text x=\"112\" y=\"40\" font-size=\"16\" fill=\"black\" stroke=\"none\">B</text><text x=\"112\" y=\"175\" font-size=\"16\" fill=\"black\" stroke=\"none\">A</text><text x=\"170\" y=\"145\" font-size=\"16\" fill=\"black\" stroke=\"none\">v₀</text><text x=\"90\" y=\"105\" font-size=\"16\" fill=\"black\" stroke=\"none\">L</text><text x=\"215\" y=\"85\" font-size=\"16\" fill=\"black\" stroke=\"none\">2L</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><line x1=\"40\" y1=\"50\" x2=\"340\" y2=\"50\" stroke-dasharray=\"6 4\"/><line x1=\"40\" y1=\"150\" x2=\"340\" y2=\"150\" stroke-dasharray=\"6 4\"/><circle cx=\"120\" cy=\"50\" r=\"7\" fill=\"black\"/><circle cx=\"120\" cy=\"150\" r=\"7\" fill=\"black\"/><circle cx=\"293\" cy=\"150\" r=\"7\" fill=\"black\"/><path d=\"M120 57 Q110 105 120 143 M120 50 L293 150\" stroke-dasharray=\"5 4\"/><path d=\"M135 150 L165 150\"/><text x=\"112\" y=\"40\" font-size=\"16\" fill=\"black\" stroke=\"none\">B</text><text x=\"112\" y=\"175\" font-size=\"16\" fill=\"black\" stroke=\"none\">A</text><text x=\"170\" y=\"145\" font-size=\"16\" fill=\"black\" stroke=\"none\">v₀</text><text x=\"90\" y=\"105\" font-size=\"16\" fill=\"black\" stroke=\"none\">L</text><text x=\"215\" y=\"85\" font-size=\"16\" fill=\"black\" stroke=\"none\">2L</text></g></svg>",
+   "id": "mock-xhs29-changyi-g2-physics-mid-2026-q07",
+   "no": "7",
+   "options": [
+    "A. 绳子被拉直瞬间前后，A、B组成的系统动量守恒，机械能守恒",
+    "B. 绳子被拉直后，小球A将以垂直于绳子的速度做圆周运动",
+    "C. 绳子被拉直瞬间，小球A的速度大小为\\frac{√7}{4}v₀",
+    "D. 绳子被拉直瞬间，小球B的速度大小为\\frac{1}{2}v₀"
+   ],
+   "paperId": "mock-xhs29-changyi-g2-physics-mid-2026",
+   "province": "湖南",
+   "score": 4,
+   "source": "2026年秋季高二物理期中考试（长一）",
+   "stem": "在光滑水平面上，用一根不可伸长的轻绳连接两个相同的小球A、B，绳长为2L。如图，初始时两小球间距离为L，现使其中一个小球A获得如图方向的初速度v₀，经过一小段时间后，绳子被拉直，小球A、B开始在光滑的地面上运动。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "动量守恒",
+    "碰撞",
+    "机械能"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】自由振动周期4 s，固有频率0.25 Hz。受迫振动稳定周期等于驱动周期；60 r/min对应1 s。10 r/min驱动频率低于固有频率，适当增大转速靠近共振，振幅增大。",
+   "answer": "【自做参考答案】CD",
+   "checkpointTags": [
+    "受迫振动",
+    "共振的条件与共振曲线",
+    "阻尼振动"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><circle cx=\"90\" cy=\"60\" r=\"38\"/><circle cx=\"90\" cy=\"60\" r=\"3\" fill=\"black\"/><rect x=\"45\" y=\"92\" width=\"90\" height=\"8\"/><line x1=\"90\" y1=\"100\" x2=\"90\" y2=\"135\"/><path d=\"M90 135 l8 8 l-16 10 l16 10 l-8 8\"/><circle cx=\"90\" cy=\"180\" r=\"9\" fill=\"black\"/><text x=\"105\" y=\"120\" font-size=\"16\" fill=\"black\" stroke=\"none\">T形支架</text><path d=\"M190 190 L190 40 M190 115 L350 115\"/><path d=\"M190 115 Q215 175 235 115 Q255 55 275 115 Q295 175 315 115 Q335 55 350 90\"/><text x=\"175\" y=\"45\" font-size=\"16\" fill=\"black\" stroke=\"none\">x/m</text><text x=\"330\" y=\"135\" font-size=\"16\" fill=\"black\" stroke=\"none\">t/s</text><text x=\"205\" y=\"135\" font-size=\"16\" fill=\"black\" stroke=\"none\">2</text><text x=\"245\" y=\"135\" font-size=\"16\" fill=\"black\" stroke=\"none\">4</text><text x=\"285\" y=\"135\" font-size=\"16\" fill=\"black\" stroke=\"none\">6</text><text x=\"320\" y=\"135\" font-size=\"16\" fill=\"black\" stroke=\"none\">8</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><circle cx=\"90\" cy=\"60\" r=\"38\"/><circle cx=\"90\" cy=\"60\" r=\"3\" fill=\"black\"/><rect x=\"45\" y=\"92\" width=\"90\" height=\"8\"/><line x1=\"90\" y1=\"100\" x2=\"90\" y2=\"135\"/><path d=\"M90 135 l8 8 l-16 10 l16 10 l-8 8\"/><circle cx=\"90\" cy=\"180\" r=\"9\" fill=\"black\"/><text x=\"105\" y=\"120\" font-size=\"16\" fill=\"black\" stroke=\"none\">T形支架</text><path d=\"M190 190 L190 40 M190 115 L350 115\"/><path d=\"M190 115 Q215 175 235 115 Q255 55 275 115 Q295 175 315 115 Q335 55 350 90\"/><text x=\"175\" y=\"45\" font-size=\"16\" fill=\"black\" stroke=\"none\">x/m</text><text x=\"330\" y=\"135\" font-size=\"16\" fill=\"black\" stroke=\"none\">t/s</text><text x=\"205\" y=\"135\" font-size=\"16\" fill=\"black\" stroke=\"none\">2</text><text x=\"245\" y=\"135\" font-size=\"16\" fill=\"black\" stroke=\"none\">4</text><text x=\"285\" y=\"135\" font-size=\"16\" fill=\"black\" stroke=\"none\">6</text><text x=\"320\" y=\"135\" font-size=\"16\" fill=\"black\" stroke=\"none\">8</text></g></svg>",
+   "id": "mock-xhs29-changyi-g2-physics-mid-2026-q08",
+   "no": "8",
+   "options": [
+    "A. 小球稳定振动时的周期一定是4 s",
+    "B. 圆盘转动越快，小球振幅越大",
+    "C. 若圆盘转速为60 r/min，小球振动达到稳定时其振动的周期为1 s",
+    "D. 若圆盘转速为10 r/min，欲使小球振幅增加则可使圆盘转速适当增大"
+   ],
+   "paperId": "mock-xhs29-changyi-g2-physics-mid-2026",
+   "province": "湖南",
+   "score": 5,
+   "source": "2026年秋季高二物理期中考试（长一）",
+   "stem": "一个有固定转动轴的竖直圆盘如图甲所示，圆盘转动时，固定在圆盘上的小圆柱带动一个T形支架在竖直方向振动，T形支架的下面系着一个由弹簧和小球组成的振动系统。当圆盘静止时，让小球振动，其振动图像如图乙所示。现使圆盘匀速转动，经过一段时间后，小球振动达到稳定，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "受迫振动",
+    "共振",
+    "阻尼振动"
+   ],
+   "type": "multiple_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】温度升高R₂减小，干路电流增大，路端电压减小，R₁功率增大；电容器电压等于R₂两端电压并减小，电荷量减小；ΔU/ΔI=r不变。",
+   "answer": "【自做参考答案】AD",
+   "checkpointTags": [
+    "动态分析与电容器、电压表内阻等结合的综合题",
+    "金属温度计与热敏电阻、光敏电阻的应用原理",
+    "电容器两端电压等于与之并联部分的电压"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><rect x=\"60\" y=\"40\" width=\"240\" height=\"140\"/><circle cx=\"60\" cy=\"110\" r=\"16\"/><text x=\"52\" y=\"116\" font-size=\"16\" fill=\"black\" stroke=\"none\">V</text><text x=\"120\" y=\"100\" font-size=\"16\" fill=\"black\" stroke=\"none\">E,r</text><rect x=\"170\" y=\"32\" width=\"55\" height=\"16\"/><text x=\"185\" y=\"28\" font-size=\"16\" fill=\"black\" stroke=\"none\">R₁</text><rect x=\"255\" y=\"80\" width=\"16\" height=\"55\"/><path d=\"M250 140 L278 75\"/><text x=\"225\" y=\"115\" font-size=\"16\" fill=\"black\" stroke=\"none\">R₂</text><path d=\"M300 80 L300 135 M312 80 L312 135\"/><text x=\"315\" y=\"115\" font-size=\"16\" fill=\"black\" stroke=\"none\">C</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><rect x=\"60\" y=\"40\" width=\"240\" height=\"140\"/><circle cx=\"60\" cy=\"110\" r=\"16\"/><text x=\"52\" y=\"116\" font-size=\"16\" fill=\"black\" stroke=\"none\">V</text><text x=\"120\" y=\"100\" font-size=\"16\" fill=\"black\" stroke=\"none\">E,r</text><rect x=\"170\" y=\"32\" width=\"55\" height=\"16\"/><text x=\"185\" y=\"28\" font-size=\"16\" fill=\"black\" stroke=\"none\">R₁</text><rect x=\"255\" y=\"80\" width=\"16\" height=\"55\"/><path d=\"M250 140 L278 75\"/><text x=\"225\" y=\"115\" font-size=\"16\" fill=\"black\" stroke=\"none\">R₂</text><path d=\"M300 80 L300 135 M312 80 L312 135\"/><text x=\"315\" y=\"115\" font-size=\"16\" fill=\"black\" stroke=\"none\">C</text></g></svg>",
+   "id": "mock-xhs29-changyi-g2-physics-mid-2026-q09",
+   "no": "9",
+   "options": [
+    "A. 电压表的读数减小",
+    "B. R₁消耗的功率减小",
+    "C. 电容器C带电荷量增大",
+    "D. \\frac{ΔU}{ΔI}不变"
+   ],
+   "paperId": "mock-xhs29-changyi-g2-physics-mid-2026",
+   "province": "湖南",
+   "score": 5,
+   "source": "2026年秋季高二物理期中考试（长一）",
+   "stem": "在温控电路中，通过热敏电阻的阻值随温度的变化可实现对电路相关物理量的控制。如图所示的电路，电源电动势为E，内电阻为r，R₁为定值电阻，R₂为半导体热敏电阻（温度越高，电阻越小），C为电容器，理想电压表的示数变化量的绝对值为ΔU，干路上的电流变化量的绝对值为ΔI。当环境温度升高时",
+   "subject": "物理",
+   "tags": [
+    "动态分析",
+    "热敏电阻",
+    "电容器两端电压"
+   ],
+   "type": "multiple_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】由总动量得第k次后速度km v₀/(M+km)；相对速度逐次减小，产热减小；每次B系统动量增量均为m v₀。第1次平均作用力为Mm v₀/((M+m)t₀)，A错。",
+   "answer": "【自做参考答案】BCD",
+   "checkpointTags": [
+    "动量守恒定律的内容与表达式",
+    "完全非弹性碰撞与动能损失",
+    "多次碰撞与临界问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><path d=\"M30 150 L340 150\"/><rect x=\"60\" y=\"115\" width=\"70\" height=\"35\"/><circle cx=\"165\" cy=\"128\" r=\"8\" fill=\"black\"/><path d=\"M180 120 L210 120\"/><rect x=\"260\" y=\"105\" width=\"60\" height=\"45\"/><text x=\"85\" y=\"108\" font-size=\"16\" fill=\"black\" stroke=\"none\">A</text><text x=\"160\" y=\"108\" font-size=\"16\" fill=\"black\" stroke=\"none\">v₀</text><text x=\"282\" y=\"98\" font-size=\"16\" fill=\"black\" stroke=\"none\">B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><path d=\"M30 150 L340 150\"/><rect x=\"60\" y=\"115\" width=\"70\" height=\"35\"/><circle cx=\"165\" cy=\"128\" r=\"8\" fill=\"black\"/><path d=\"M180 120 L210 120\"/><rect x=\"260\" y=\"105\" width=\"60\" height=\"45\"/><text x=\"85\" y=\"108\" font-size=\"16\" fill=\"black\" stroke=\"none\">A</text><text x=\"160\" y=\"108\" font-size=\"16\" fill=\"black\" stroke=\"none\">v₀</text><text x=\"282\" y=\"98\" font-size=\"16\" fill=\"black\" stroke=\"none\">B</text></g></svg>",
+   "id": "mock-xhs29-changyi-g2-physics-mid-2026-q10",
+   "no": "10",
+   "options": [
+    "A. 若第1颗弹丸在物块B内的运动时间为t₀，则它对B的平均作用力大小为\\frac{mv₀}{t₀}",
+    "B. 第k颗弹丸击中B并与B相对静止时，物块B的速度为\\frac{km}{km+M}v₀",
+    "C. 后一次弹丸比前一次弹丸击中B，系统产生的热量越来越小",
+    "D. 每次弹丸击中物块B，物块B（包括留在B内弹丸）的动量变化量均相等"
+   ],
+   "paperId": "mock-xhs29-changyi-g2-physics-mid-2026",
+   "province": "湖南",
+   "score": 5,
+   "source": "2026年秋季高二物理期中考试（长一）",
+   "stem": "如图所示，在光滑的水平地面上固定一弹丸弹射机A，弹射机能不断地发射质量为m、速度为v₀的小弹丸。在弹射机的正前方放置一质量为M（M>m）的物块B，假设小弹丸击中B后能够留在物块B中，每颗弹丸出射前，前一颗弹丸已与物块B保持相对静止。不计小弹丸的体积，忽略重力对小弹丸的影响，且弹丸在物块B中受到的阻力f恒定，水平面足够大。则以下说法中正确的是",
+   "subject": "物理",
+   "tags": [
+    "动量守恒",
+    "完全非弹性",
+    "能量"
+   ],
+   "type": "multiple_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】轨道末端须水平但不必光滑，入射球质量应大于被碰球，同位置释放、同直径保证正碰。水平射程相同，速度与√(1/h)成正比。冲击摆先动量守恒后机械能守恒。",
+   "answer": "【自做参考答案】（1）①CD；②m₁/√h₂=m₁/√h₁+m₂/√h₃；（2）v₀=\\frac{M+m}{m}√(2gh)",
+   "checkpointTags": [
+    "实验原理：斜槽平抛法",
+    "类平抛运动的分解方法",
+    "动量守恒定律的内容与表达式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><path d=\"M30 80 L110 140 L190 140\"/><circle cx=\"70\" cy=\"88\" r=\"8\" fill=\"black\"/><circle cx=\"195\" cy=\"132\" r=\"8\" fill=\"black\"/><line x1=\"260\" y1=\"60\" x2=\"260\" y2=\"200\"/><path d=\"M195 140 Q240 145 260 165 M195 140 Q235 140 260 145 M195 140 Q230 150 260 185\"/><path d=\"M30 200 L330 200\"/><text x=\"55\" y=\"78\" font-size=\"16\" fill=\"black\" stroke=\"none\">A</text><text x=\"200\" y=\"125\" font-size=\"16\" fill=\"black\" stroke=\"none\">B</text><text x=\"265\" y=\"80\" font-size=\"16\" fill=\"black\" stroke=\"none\">B′</text><text x=\"265\" y=\"140\" font-size=\"16\" fill=\"black\" stroke=\"none\">N′</text><text x=\"265\" y=\"168\" font-size=\"16\" fill=\"black\" stroke=\"none\">P′</text><text x=\"265\" y=\"200\" font-size=\"16\" fill=\"black\" stroke=\"none\">M′</text><text x=\"235\" y=\"55\" font-size=\"16\" fill=\"black\" stroke=\"none\">竖直挡板</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><path d=\"M30 80 L110 140 L190 140\"/><circle cx=\"70\" cy=\"88\" r=\"8\" fill=\"black\"/><circle cx=\"195\" cy=\"132\" r=\"8\" fill=\"black\"/><line x1=\"260\" y1=\"60\" x2=\"260\" y2=\"200\"/><path d=\"M195 140 Q240 145 260 165 M195 140 Q235 140 260 145 M195 140 Q230 150 260 185\"/><path d=\"M30 200 L330 200\"/><text x=\"55\" y=\"78\" font-size=\"16\" fill=\"black\" stroke=\"none\">A</text><text x=\"200\" y=\"125\" font-size=\"16\" fill=\"black\" stroke=\"none\">B</text><text x=\"265\" y=\"80\" font-size=\"16\" fill=\"black\" stroke=\"none\">B′</text><text x=\"265\" y=\"140\" font-size=\"16\" fill=\"black\" stroke=\"none\">N′</text><text x=\"265\" y=\"168\" font-size=\"16\" fill=\"black\" stroke=\"none\">P′</text><text x=\"265\" y=\"200\" font-size=\"16\" fill=\"black\" stroke=\"none\">M′</text><text x=\"235\" y=\"55\" font-size=\"16\" fill=\"black\" stroke=\"none\">竖直挡板</text></g></svg>",
+   "id": "mock-xhs29-changyi-g2-physics-mid-2026-q11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs29-changyi-g2-physics-mid-2026",
+   "province": "湖南",
+   "score": 6,
+   "source": "2026年秋季高二物理期中考试（长一）",
+   "stem": "（1）如图1：李同学设计的“验证动量守恒定律”的实验装置。先将竖直挡板靠着轨道末端放置，入射小球A从倾斜轨道卡槽位置静止释放，当小球撞击竖直挡板时得到撞击点B′。然后将竖直挡板向右平移一段距离，经过正确的操作后，在竖直挡板上得到撞击点P′；再把被撞小球B静置于水平轨道末端，经过正确的操作后，分别得到撞击点N′、M′。①关于实验，下列说法正确的是____。（填标号）A. 轨道必须光滑且末端水平 B. 小球A的质量可以小于小球B的质量 C. 小球A每次必须从同一位置由静止释放 D. 小球B的直径应等于小球A的直径 ②实验测得小球A的质量为m₁，被碰撞小球B的质量为m₂，图中B′N′、B′P′、B′M′的距离h₁、h₂、h₃，若A、B两球在碰撞中动量守恒，其满足的表达式是____（用测得量表示）。（2）周同学设计了如图2装置利用“冲击摆”测子弹的速度，子弹以水平方向的初速度v₀射入静止的摆锤，射入后两者一起摆动，测得摆锤上升的最大高度为h，已知木块的质量为M，子弹的质量为m，可得子弹的初速度v₀=____。（用题给的字母和重力加速度g表示）",
+   "subject": "物理",
+   "tags": [
+    "斜槽平抛法",
+    "平抛",
+    "动量守恒定律的内容"
+   ],
+   "type": "experiment",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】欧姆表读数12×10=120 Ω；游标卡尺主尺10.1 cm加10×0.005 cm得10.15 cm。由E=U+U(R₁+r)/(βL)得1/L=βE/((R₁+r)U)-β/(R₁+r)，结合截距a、-b求解。",
+   "answer": "【自做参考答案】（1）120；（2）10.15；（3）\\frac{1}{U}；E=\\frac{1}{a}；r=\\frac{β}{b}-R₁",
+   "checkpointTags": [
+    "多用电表读数规则",
+    "游标卡尺的读数",
+    "伏安法原理 U=E−Ir 与实验电路"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"360\" height=\"250\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><rect x=\"70\" y=\"50\" width=\"220\" height=\"130\"/><rect x=\"130\" y=\"42\" width=\"90\" height=\"16\"/><text x=\"165\" y=\"38\" font-size=\"16\" fill=\"black\" stroke=\"none\">P</text><text x=\"55\" y=\"55\" font-size=\"16\" fill=\"black\" stroke=\"none\">M</text><text x=\"300\" y=\"55\" font-size=\"16\" fill=\"black\" stroke=\"none\">N</text><circle cx=\"180\" cy=\"95\" r=\"15\"/><text x=\"172\" y=\"101\" font-size=\"16\" fill=\"black\" stroke=\"none\">V</text><rect x=\"62\" y=\"115\" width=\"16\" height=\"40\"/><text x=\"85\" y=\"140\" font-size=\"16\" fill=\"black\" stroke=\"none\">R₁</text><path d=\"M150 180 L175 180 M182 165 L182 195 M235 180 L260 155\"/><text x=\"255\" y=\"185\" font-size=\"16\" fill=\"black\" stroke=\"none\">S</text><path d=\"M60 215 L320 215 M90 215 L90 200 M110 215 L110 205 M200 215 L200 200\"/><text x=\"85\" y=\"235\" font-size=\"16\" fill=\"black\" stroke=\"none\">10</text><text x=\"195\" y=\"235\" font-size=\"16\" fill=\"black\" stroke=\"none\">11 cm</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"360\" height=\"250\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><rect x=\"70\" y=\"50\" width=\"220\" height=\"130\"/><rect x=\"130\" y=\"42\" width=\"90\" height=\"16\"/><text x=\"165\" y=\"38\" font-size=\"16\" fill=\"black\" stroke=\"none\">P</text><text x=\"55\" y=\"55\" font-size=\"16\" fill=\"black\" stroke=\"none\">M</text><text x=\"300\" y=\"55\" font-size=\"16\" fill=\"black\" stroke=\"none\">N</text><circle cx=\"180\" cy=\"95\" r=\"15\"/><text x=\"172\" y=\"101\" font-size=\"16\" fill=\"black\" stroke=\"none\">V</text><rect x=\"62\" y=\"115\" width=\"16\" height=\"40\"/><text x=\"85\" y=\"140\" font-size=\"16\" fill=\"black\" stroke=\"none\">R₁</text><path d=\"M150 180 L175 180 M182 165 L182 195 M235 180 L260 155\"/><text x=\"255\" y=\"185\" font-size=\"16\" fill=\"black\" stroke=\"none\">S</text><path d=\"M60 215 L320 215 M90 215 L90 200 M110 215 L110 205 M200 215 L200 200\"/><text x=\"85\" y=\"235\" font-size=\"16\" fill=\"black\" stroke=\"none\">10</text><text x=\"195\" y=\"235\" font-size=\"16\" fill=\"black\" stroke=\"none\">11 cm</text></g></svg>",
+   "id": "mock-xhs29-changyi-g2-physics-mid-2026-q12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs29-changyi-g2-physics-mid-2026",
+   "province": "湖南",
+   "score": 10,
+   "source": "2026年秋季高二物理期中考试（长一）",
+   "stem": "为研究某新型电池的供电性能，肖同学利用如图甲所示的电路测量电源的电动势和内阻，MN为一段粗细均匀同种材料的电阻丝，R₁为定值电阻，电压表为理想电压表。（1）先用多用电表的“×10”Ω倍率测量电阻丝的阻值R₀，如图乙所示，则R₀=____Ω。（2）用游标卡尺测量电阻丝的总长度L₀，如图丙所示，则L₀=____cm。（3）闭合开关S，移动滑片P的位置，测量电阻丝接入电路的长度L，并读出相应的电压表示数U，并已测得实验所用电阻丝单位长度的电阻为β Ω/m；记录多组实验数据，作出\\frac{1}{L}—____（填“U²”“U”或“\\frac{1}{U}”）的图像如图丁所示，由图像可知电源的电动势E=____，内阻r=____。（用字母a、b、β、R₁表示）",
+   "subject": "物理",
+   "tags": [
+    "多用电表读数",
+    "游标卡尺",
+    "伏安法原理"
+   ],
+   "type": "experiment",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】阻力f=0.2×50×10=100 N，机械功率fv=100 W。输入功率UI=120 W，焦耳热功率20 W=I²R_M，得R_M=1.25 Ω。",
+   "answer": "【自做参考答案】（1）100 W；（2）1.25 Ω",
+   "checkpointTags": [
+    "电功 W=UIt 与电功率 P=UI",
+    "焦耳定律 Q=I²Rt 与热功率 P热=I²R",
+    "电动机模型"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><rect x=\"80\" y=\"50\" width=\"200\" height=\"130\"/><circle cx=\"80\" cy=\"115\" r=\"18\"/><text x=\"72\" y=\"121\" font-size=\"16\" fill=\"black\" stroke=\"none\">M</text><text x=\"105\" y=\"120\" font-size=\"16\" fill=\"black\" stroke=\"none\">R_M</text><text x=\"255\" y=\"120\" font-size=\"16\" fill=\"black\" stroke=\"none\">电源</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><rect x=\"80\" y=\"50\" width=\"200\" height=\"130\"/><circle cx=\"80\" cy=\"115\" r=\"18\"/><text x=\"72\" y=\"121\" font-size=\"16\" fill=\"black\" stroke=\"none\">M</text><text x=\"105\" y=\"120\" font-size=\"16\" fill=\"black\" stroke=\"none\">R_M</text><text x=\"255\" y=\"120\" font-size=\"16\" fill=\"black\" stroke=\"none\">电源</text></g></svg>",
+   "id": "mock-xhs29-changyi-g2-physics-mid-2026-q13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs29-changyi-g2-physics-mid-2026",
+   "province": "湖南",
+   "score": 10,
+   "source": "2026年秋季高二物理期中考试（长一）",
+   "stem": "现在很多场景下，配送机器人被广泛使用。机器人内部有电源和驱动电动机，简化电路如图所示：机器人正常工作时，电源的输出电压U=30 V，输出电流I=4 A。在某次配送任务中，机器人和货物的总质量m=50 kg，在水平地面上以速度v=1 m/s的速度匀速行驶，行驶过程中所受阻力大小f=kmg，其中k=0.2，重力加速度g=10 m/s²。不计其他能量损耗。求：（1）机器人匀速行驶时的机械功率P机；（2）机器人内部电动机的电阻R_M。",
+   "subject": "物理",
+   "tags": [
+    "电功率",
+    "焦耳定律",
+    "电功率 P=UI"
+   ],
+   "type": "calculation",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】碰前弹簧压缩mg/k=0.1 m，碰后瞬间合力向下15 N，a₀=5 m/s²。B恰不离地时弹簧伸长0.1 m；AC平衡位置压缩0.2 m，故振幅0.3 m。由简谐运动能量关系得碰后速度2 m/s，动量守恒得C碰前速度4 m/s，H=0.8 m。",
+   "answer": "【自做参考答案】（1）5 m/s²，方向竖直向下；（2）0.3 m；（3）0.8 m",
+   "checkpointTags": [
+    "简谐运动及其判定条件",
+    "弹簧振子模型",
+    "动量守恒定律的内容与表达式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><path d=\"M60 190 L300 190\"/><rect x=\"165\" y=\"170\" width=\"30\" height=\"20\"/><path d=\"M180 170 l10-12 l-20-12 l20-12 l-20-12 l20-10\"/><rect x=\"165\" y=\"82\" width=\"30\" height=\"20\"/><rect x=\"165\" y=\"42\" width=\"30\" height=\"20\"/><text x=\"145\" y=\"58\" font-size=\"16\" fill=\"black\" stroke=\"none\">C</text><text x=\"145\" y=\"98\" font-size=\"16\" fill=\"black\" stroke=\"none\">A</text><text x=\"145\" y=\"185\" font-size=\"16\" fill=\"black\" stroke=\"none\">B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><path d=\"M60 190 L300 190\"/><rect x=\"165\" y=\"170\" width=\"30\" height=\"20\"/><path d=\"M180 170 l10-12 l-20-12 l20-12 l-20-12 l20-10\"/><rect x=\"165\" y=\"82\" width=\"30\" height=\"20\"/><rect x=\"165\" y=\"42\" width=\"30\" height=\"20\"/><text x=\"145\" y=\"58\" font-size=\"16\" fill=\"black\" stroke=\"none\">C</text><text x=\"145\" y=\"98\" font-size=\"16\" fill=\"black\" stroke=\"none\">A</text><text x=\"145\" y=\"185\" font-size=\"16\" fill=\"black\" stroke=\"none\">B</text></g></svg>",
+   "id": "mock-xhs29-changyi-g2-physics-mid-2026-q14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs29-changyi-g2-physics-mid-2026",
+   "province": "湖南",
+   "score": 14,
+   "source": "2026年秋季高二物理期中考试（长一）",
+   "stem": "如图所示，物块A、B、C的质量均为m=1.5 kg，开始时A、B用劲度系数k=150 N/m的轻弹簧固定拴接，竖直静止在水平地面上。位于A正上方的物块C由静止释放，与A碰撞后立即粘在一起，碰撞时间极短，之后A、C一起在竖直方向上做简谐振动，运动过程中物块B恰好没有脱离地面。已知轻弹簧始终在弹性限度内，弹簧弹性势能E_p=\\frac{1}{2}kx²，重力加速度g=10 m/s²，空气阻力不计。求：（1）C与A碰后瞬间的加速度a₀；（2）C与A组成的整体做简谐振动的振幅A；（3）C与A碰前自由落体的高度H。",
+   "subject": "物理",
+   "tags": [
+    "简谐运动",
+    "弹簧振子",
+    "动量守恒"
+   ],
+   "type": "calculation",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】水平动量守恒与机械能守恒得最高点共同速度v₀/5及H。质心水平位置不变得x₁。敲击后质心速度6v₀/5，相对最高点水平相对位移由H求得，质心位移减去mΔ/(M+m)得x₂。",
+   "answer": "【自做参考答案】（1）H=\\frac{2v₀²}{5g}；（2）x₁=\\frac{2L\\sinθ}{5}；（3）x₂=\\frac{6v₀t₀}{5}-\\frac{2v₀√(5gL-v₀²)}{25g}",
+   "checkpointTags": [
+    "动量守恒定律的内容与表达式",
+    "机械能守恒的条件判断（只有重力或弹力做功）",
+    "单摆模型与条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><path d=\"M40 190 L340 190\"/><rect x=\"110\" y=\"160\" width=\"130\" height=\"14\"/><circle cx=\"135\" cy=\"183\" r=\"9\"/><circle cx=\"215\" cy=\"183\" r=\"9\"/><line x1=\"175\" y1=\"160\" x2=\"175\" y2=\"45\"/><path d=\"M140 45 L210 45 M175 45 L255 125\"/><circle cx=\"260\" cy=\"132\" r=\"10\" fill=\"black\"/><text x=\"120\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\">M</text><text x=\"265\" y=\"125\" font-size=\"16\" fill=\"black\" stroke=\"none\">m</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\"><path d=\"M40 190 L340 190\"/><rect x=\"110\" y=\"160\" width=\"130\" height=\"14\"/><circle cx=\"135\" cy=\"183\" r=\"9\"/><circle cx=\"215\" cy=\"183\" r=\"9\"/><line x1=\"175\" y1=\"160\" x2=\"175\" y2=\"45\"/><path d=\"M140 45 L210 45 M175 45 L255 125\"/><circle cx=\"260\" cy=\"132\" r=\"10\" fill=\"black\"/><text x=\"120\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\">M</text><text x=\"265\" y=\"125\" font-size=\"16\" fill=\"black\" stroke=\"none\">m</text></g></svg>",
+   "id": "mock-xhs29-changyi-g2-physics-mid-2026-q15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs29-changyi-g2-physics-mid-2026",
+   "province": "湖南",
+   "score": 17,
+   "source": "2026年秋季高二物理期中考试（长一）",
+   "stem": "如图所示，一辆小车位于光滑的水平桌面上，小车上固定一个支架，小车与支架的总质量为M。一个摆球挂于支架上，摆球的质量为m，M=4m，摆线质量不计，长度为L。开始时，整个装置处于静止状态。在以后的运动过程中，摆球最大的偏角小于90°，摆线始终被拉直，小车没有发生转动和倾倒。重力加速度为g。（1）若在静止状态时，给摆球一个水平的初速度v₀，求摆球上升的最大高度H；（2）若将摆球拉到绳子与竖直方向成θ角，静止释放，求当摆球在另一侧上升到最大高度时，小车在水平地面上运动的距离x₁；（3）若在初始时，摆球和小车以v₀的初速度在光滑的地面上向一侧运行。一个同学用小锤突然敲击小球并开始计时，小球获得相对于地面2v₀的速度向前摆动，通过观察发现小球经过t₀时间后第一次摆动到相对于小车的最高点。求在t₀这段时间内小车水平滑行的距离x₂。",
+   "subject": "物理",
+   "tags": [
+    "动量守恒",
+    "机械能守恒",
+    "单摆"
+   ],
+   "type": "calculation",
+   "year": 2026
+  }
+ ]
+}

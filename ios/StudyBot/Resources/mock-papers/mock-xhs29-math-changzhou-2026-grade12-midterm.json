@@ -1,0 +1,550 @@
+{
+ "answerNote": "f113-f119：手写批注卷，逐题独立验算。纠正两处手写：13题棱长√2/2（非π/2）、16(1)正弦√2/4（手写误把余弦√14/4作正弦）；12题题面量词缺失按方程成立理解。卷面未印时长，按120分钟记。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs29-math-changzhou-2026-grade12-midterm",
+  "province": "江苏省常州市",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$i^{2n}=(-1)^n$，$A=\\{-1,1\\}$，与 $B$ 并集为 $\\{-1,0,1\\}$。手写 D，一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "i 的幂的周期性",
+    "并集与交集"
+   ],
+   "id": "mock-xhs29-math-changzhou-2026-grade12-midterm-1",
+   "no": "1",
+   "options": [
+    "A. $\\{-1\\}$",
+    "B. $\\{1\\}$",
+    "C. $\\{0,1\\}$",
+    "D. $\\{-1,0,1\\}$"
+   ],
+   "paperId": "mock-xhs29-math-changzhou-2026-grade12-midterm",
+   "province": "江苏省常州市",
+   "score": 5,
+   "source": "常州市2026—2027学年第一学期高三期中质量调研数学",
+   "stem": "若集合 $A=\\{x\\mid x=i^{2n},n\\in\\mathbf N^*\\}$（$i$ 是虚数单位），$B=\\{0,1\\}$，则 $A\\cup B=$",
+   "subject": "数学",
+   "tags": [
+    "i 的幂的周期性",
+    "并集与交集",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\log_2(x+2)<0$ 等价于 $0<x+2<1$，即 $-2<x<-1$，它能推出 $x<-1$、反之不能，故 $x<-1$ 是必要不充分条件。手写 C，一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "对数方程与对数不等式",
+    "充分条件、必要条件与充要条件的概念"
+   ],
+   "id": "mock-xhs29-math-changzhou-2026-grade12-midterm-2",
+   "no": "2",
+   "options": [
+    "A. 充要条件",
+    "B. 充分不必要条件",
+    "C. 必要不充分条件",
+    "D. 既不充分也不必要条件"
+   ],
+   "paperId": "mock-xhs29-math-changzhou-2026-grade12-midterm",
+   "province": "江苏省常州市",
+   "score": 5,
+   "source": "常州市2026—2027学年第一学期高三期中质量调研数学",
+   "stem": "“$x<-1$”是“$\\log_2(x+2)<0$”的",
+   "subject": "数学",
+   "tags": [
+    "对数方程与对数不等式",
+    "充分条件、必要条件与充要条件的概念",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "由对称性 $P(\\xi\\ge2)=0.0228$，$P(|\\xi|<2)=1-2\\times0.0228=0.9544$。手写 C，一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "正态分布的概率计算",
+    "正态曲线与正态分布"
+   ],
+   "id": "mock-xhs29-math-changzhou-2026-grade12-midterm-3",
+   "no": "3",
+   "options": [
+    "A. $0.0228$",
+    "B. $0.9772$",
+    "C. $0.9544$",
+    "D. $0.0456$"
+   ],
+   "paperId": "mock-xhs29-math-changzhou-2026-grade12-midterm",
+   "province": "江苏省常州市",
+   "score": 5,
+   "source": "常州市2026—2027学年第一学期高三期中质量调研数学",
+   "stem": "已知随机变量 $\\xi\\sim N(0,1)$，若 $P(\\xi\\le-2)=0.0228$，则 $P(|\\xi|<2)=$",
+   "subject": "数学",
+   "tags": [
+    "正态分布的概率计算",
+    "正态曲线与正态分布",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "数据量变为原来的 $1024=2^{10}$ 倍，$\\Delta T=10k=20$ 得 $k=2$。$\\Delta T=2$ 时 $\\log_2$ 之比为 $1$，数据量变为原来的 $2$ 倍，即 $4.096\\times10^9$。手写 A，一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "对数的运算性质",
+    "对数型与幂型函数模型"
+   ],
+   "id": "mock-xhs29-math-changzhou-2026-grade12-midterm-4",
+   "no": "4",
+   "options": [
+    "A. $4.096\\times10^9$ 个单位",
+    "B. $8.192\\times10^9$ 个单位",
+    "C. $1.6384\\times10^{10}$ 个单位",
+    "D. $3.2768\\times10^{10}$ 个单位"
+   ],
+   "paperId": "mock-xhs29-math-changzhou-2026-grade12-midterm",
+   "province": "江苏省常州市",
+   "score": 5,
+   "source": "常州市2026—2027学年第一学期高三期中质量调研数学",
+   "stem": "某人工智能大语言模型训练 $N$ 个单位的数据量所需要的时间 $T=k\\log_2N$（单位：h），其中 $k$ 为常数。已知训练数据量 $N$ 从 $1\\times10^6$ 个单位增加到 $1.024\\times10^9$ 个单位时，训练时间增加 $20$ h。当训练时间增加 $2$ h，数据量 $N$ 从 $2.048\\times10^9$ 个单位增加到",
+   "subject": "数学",
+   "tags": [
+    "对数的运算性质",
+    "对数型与幂型函数模型",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "横坐标变为原来的 $2$ 倍得 $y=\\sin\\left(\\frac{x}{2}-\\frac{\\pi}{3}\\right)$；左移 $\\frac{\\pi}{3}$ 得 $y=\\sin\\left(\\frac{x+\\frac{\\pi}{3}}{2}-\\frac{\\pi}{3}\\right)=\\sin\\left(\\frac{x}{2}-\\frac{\\pi}{6}\\right)$。手写 B，一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "三角函数的图像变换（平移与伸缩的两种路径）",
+    "平移变换与伸缩变换"
+   ],
+   "id": "mock-xhs29-math-changzhou-2026-grade12-midterm-5",
+   "no": "5",
+   "options": [
+    "A. $y=\\sin\\frac{x}{2}$",
+    "B. $y=\\sin\\left(\\frac{x}{2}-\\frac{\\pi}{6}\\right)$",
+    "C. $y=\\sin\\left(\\frac{x}{2}-\\frac{\\pi}{2}\\right)$",
+    "D. $y=\\sin\\left(2x-\\frac{\\pi}{6}\\right)$"
+   ],
+   "paperId": "mock-xhs29-math-changzhou-2026-grade12-midterm",
+   "province": "江苏省常州市",
+   "score": 5,
+   "source": "常州市2026—2027学年第一学期高三期中质量调研数学",
+   "stem": "将函数 $y=\\sin\\left(x-\\frac{\\pi}{3}\\right)$ 的图象上所有点的横坐标变为原来的 $2$ 倍（纵坐标不变），再将所得的图象向左平移 $\\frac{\\pi}{3}$ 个单位长度，得到的图象对应的函数解析式为",
+   "subject": "数学",
+   "tags": [
+    "三角函数的图像变换（平移与伸缩的两种路径）",
+    "平移变换与伸缩变换",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "残差分别为 $1-(3m+b)$ 与 $n-(3+b)$，相等得 $1-3m=n-3$，即 $n=-3m+4$。手写 C，一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "残差与决定系数 R²",
+    "一元线性回归模型与经验回归方程"
+   ],
+   "id": "mock-xhs29-math-changzhou-2026-grade12-midterm-6",
+   "no": "6",
+   "options": [
+    "A. $m=1$",
+    "B. $m=n$",
+    "C. $n=-3m+4$",
+    "D. $n=3m+1$"
+   ],
+   "paperId": "mock-xhs29-math-changzhou-2026-grade12-midterm",
+   "province": "江苏省常州市",
+   "score": 5,
+   "source": "常州市2026—2027学年第一学期高三期中质量调研数学",
+   "stem": "已知一组数据 $(x_i,y_i)$（$i=1,2,3,\\ldots,n$）的经验回归方程为 $y=3x+b$，若数据 $(m,1)$ 与 $(1,n)$ 的残差相同，则",
+   "subject": "数学",
+   "tags": [
+    "残差与决定系数 R²",
+    "一元线性回归模型与经验回归方程",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "原式 $=(1-x)(1-x^2)^6$。$(1-x^2)^6$ 中 $x^5$ 系数为 $0$，$x^4$ 系数为 $\\binom62=15$，故 $x^5$ 系数为 $-15$。手写 B，一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "求特定项与特定项的系数",
+    "二项式定理与通项公式"
+   ],
+   "id": "mock-xhs29-math-changzhou-2026-grade12-midterm-7",
+   "no": "7",
+   "options": [
+    "A. $15$",
+    "B. $-15$",
+    "C. $21$",
+    "D. $-21$"
+   ],
+   "paperId": "mock-xhs29-math-changzhou-2026-grade12-midterm",
+   "province": "江苏省常州市",
+   "score": 5,
+   "source": "常州市2026—2027学年第一学期高三期中质量调研数学",
+   "stem": "$(1-x)^7(1+x)^6$ 的展开式中 $x^5$ 的系数为",
+   "subject": "数学",
+   "tags": [
+    "求特定项与特定项的系数",
+    "二项式定理与通项公式",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "$40^\\circ<45^\\circ$ 得 $a<b$。$b<c$ 等价于 $\\cos^240^\\circ<\\sin40^\\circ$，即 $\\sin^240^\\circ+\\sin40^\\circ-1>0$，由已知 $\\sin40^\\circ>\\frac{\\sqrt5-1}{2}$ 成立。故 $a<b<c$。手写 A，一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "同角三角函数的基本关系",
+    "比较两数（式）大小（作差法、作商法）"
+   ],
+   "id": "mock-xhs29-math-changzhou-2026-grade12-midterm-8",
+   "no": "8",
+   "options": [
+    "A. $a<b<c$",
+    "B. $b<a<c$",
+    "C. $a<c<b$",
+    "D. $c<a<b$"
+   ],
+   "paperId": "mock-xhs29-math-changzhou-2026-grade12-midterm",
+   "province": "江苏省常州市",
+   "score": 5,
+   "source": "常州市2026—2027学年第一学期高三期中质量调研数学",
+   "stem": "设 $a=\\sin40^\\circ$，$b=\\cos40^\\circ$，$c=\\tan40^\\circ$，已知 $\\sin40^\\circ>\\frac{\\sqrt5-1}{2}$，则",
+   "subject": "数学",
+   "tags": [
+    "同角三角函数的基本关系",
+    "比较两数（式）大小（作差法、作商法）",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "折叠后 $E,F,G$ 分别为 $B,A,C$ 上方的顶点。取棱长 $1$，$B(0,0,0),C(1,0,0),A\\left(\\frac12,\\frac{\\sqrt3}{2},0\\right)$，$E(0,0,1),F\\left(\\frac12,\\frac{\\sqrt3}{2},1\\right),G(1,0,1)$。$\\overrightarrow{EF}=\\overrightarrow{BA}$，A 对；$\\overrightarrow{AE}\\cdot\\overrightarrow{BG}=\\frac12\\ne0$，B 错；二面角正切为 $\\frac{1}{\\frac{\\sqrt3}{2}}=\\frac2{\\sqrt3}>1$，大于 $45^\\circ$，C 对；$CE$ 与平面 $ACG$ 所成角的正弦为 $\\frac{\\sqrt3}{2\\sqrt2}=\\frac{\\sqrt6}{4}$，角大于 $30^\\circ$，D 错。手写 AC，一致。",
+   "answer": "AC",
+   "checkpointTags": [
+    "立体图形的展开图与折叠还原",
+    "二面角的向量求法",
+    "直线与平面所成的角",
+    "用向量证明线线、线面、面面垂直"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 340\" width=\"420\" height=\"340\"><g fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"210,105 140,225 280,225\"/><polygon points=\"210,105 140,225 55,150 125,35\"/><polygon points=\"210,105 280,225 365,150 295,35\"/><polygon points=\"140,225 280,225 280,325 140,325\"/></g><g font-size=\"20\"><text x=\"112\" y=\"30\">F</text><text x=\"212\" y=\"100\">A</text><text x=\"118\" y=\"232\">B</text><text x=\"286\" y=\"232\">C</text><text x=\"370\" y=\"158\">G</text><text x=\"118\" y=\"332\">E</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 340\" width=\"420\" height=\"340\"><g fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"210,105 140,225 280,225\"/><polygon points=\"210,105 140,225 55,150 125,35\"/><polygon points=\"210,105 280,225 365,150 295,35\"/><polygon points=\"140,225 280,225 280,325 140,325\"/></g><g font-size=\"20\"><text x=\"112\" y=\"30\">F</text><text x=\"212\" y=\"100\">A</text><text x=\"118\" y=\"232\">B</text><text x=\"286\" y=\"232\">C</text><text x=\"370\" y=\"158\">G</text><text x=\"118\" y=\"332\">E</text></g></svg>",
+   "id": "mock-xhs29-math-changzhou-2026-grade12-midterm-9",
+   "no": "9",
+   "options": [
+    "A. $AB$ 与 $EF$ 平行",
+    "B. $AE$ 与 $BG$ 垂直",
+    "C. 二面角 $F-BC-A$ 大于 $45^\\circ$",
+    "D. $CE$ 与平面 $ACG$ 所成的角小于 $30^\\circ$"
+   ],
+   "paperId": "mock-xhs29-math-changzhou-2026-grade12-midterm",
+   "province": "江苏省常州市",
+   "score": 6,
+   "source": "常州市2026—2027学年第一学期高三期中质量调研数学",
+   "stem": "已知正三棱柱的所有棱长都相等，如图是它的下底面和侧面展开图。在该正三棱柱中，下列结论正确的有",
+   "subject": "数学",
+   "tags": [
+    "立体图形的展开图与折叠还原",
+    "二面角的向量求法",
+    "直线与平面所成的角",
+    "用向量证明线线、线面、面面垂直",
+    "多项选择"
+   ],
+   "type": "多项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "$f(x)=0$ 仅 $x=1$，A 对。$f'(x)=e^{1-x}(x-1)(3-x)$，递减区间为 $(-\\infty,1)$ 与 $(3,+\\infty)$，B 错。切点 $t$ 处切线过原点等价于 $f(t)-tf'(t)=0$，即 $(t-1)(t^2-4t-1)=0$，三个切点给出 $3$ 条切线，C 对。记 $u=f(x)+1\\ge1$，$f(u)=a$ 至多两个 $u$；较大的 $u>3$ 对应 $f(x)>2$ 只有一个 $x$，较小的至多三个 $x$，总数至多 $4$，D 错。手写 AC，一致。",
+   "answer": "AC",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "切线问题（在点处、过点、公切线）",
+    "利用导数研究函数的零点与方程的根"
+   ],
+   "id": "mock-xhs29-math-changzhou-2026-grade12-midterm-10",
+   "no": "10",
+   "options": [
+    "A. $f(x)$ 有且只有一个零点",
+    "B. $f(x)$ 的单调递减区间是 $(1,3)$",
+    "C. 曲线 $y=f(x)$ 恰有 $3$ 条过坐标原点的切线",
+    "D. 方程 $f(f(x)+1)=a$（$a\\in\\mathbf R$）可能有 $6$ 个不同的解"
+   ],
+   "paperId": "mock-xhs29-math-changzhou-2026-grade12-midterm",
+   "province": "江苏省常州市",
+   "score": 6,
+   "source": "常州市2026—2027学年第一学期高三期中质量调研数学",
+   "stem": "已知函数 $f(x)=(x-1)^2e^{1-x}$，下列结论正确的有",
+   "subject": "数学",
+   "tags": [
+    "导数与单调性的关系",
+    "切线问题（在点处、过点、公切线）",
+    "利用导数研究函数的零点与方程的根",
+    "多项选择"
+   ],
+   "type": "多项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "A 逐位相乘得 $\\alpha\\cdot\\frac{1-\\alpha}{2}\\cdot\\frac{1-\\alpha}{2}\\cdot\\alpha$。B 选 $B$ 的位置 $4$ 种、其余三位各 $2$ 种，共 $32$ 种。C 两概率分别为 $\\alpha\\left(\\frac{1-\\alpha}{2}\\right)^3$ 与 $\\alpha^2\\left(\\frac{1-\\alpha}{2}\\right)^2$，大小取决于 $\\alpha$ 与 $\\frac13$，不恒成立。D 由贝叶斯公式，分子 $\\frac13\\cdot\\frac{\\alpha^2(1-\\alpha)^2}{4}$，分母再加两项各 $\\frac13\\cdot\\frac{\\alpha(1-\\alpha)^3}{8}$，化简得 $\\alpha$。手写 ABD，一致。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "独立事件概率的计算",
+    "全概率公式",
+    "贝叶斯公式 *",
+    "排列与排列数公式"
+   ],
+   "id": "mock-xhs29-math-changzhou-2026-grade12-midterm-11",
+   "no": "11",
+   "options": [
+    "A. 若将 $AAAA$ 输入信道，则输出 $ABCA$ 的概率为 $\\frac{\\alpha^2(1-\\alpha)^2}{4}$",
+    "B. 若将 $BBBB$ 输入信道，则输出的四字符串中只含有一个 $B$ 的组合共 $32$ 种",
+    "C. 若将 $CCCC$ 输入信道，则输出 $ABCA$ 的概率小于输出 $CBAC$ 的概率",
+    "D. 在 $3$ 个字符串 $AAAA,BBBB,CCCC$ 中随机选择一个输入信道，若输出的字符串为 $ABCA$，则输入的字符串为 $AAAA$ 的概率是 $\\alpha$"
+   ],
+   "paperId": "mock-xhs29-math-changzhou-2026-grade12-midterm",
+   "province": "江苏省常州市",
+   "score": 6,
+   "source": "常州市2026—2027学年第一学期高三期中质量调研数学",
+   "stem": "某一信道输入输出的信号都是由 $A,B,C$ 三个字母组成的字符串。将 $A,B,C$ 三个字母之一输入信道，输出为原字母的概率为 $\\alpha$（$0<\\alpha<1$），输出为其他字母的概率都是 $\\frac{1-\\alpha}{2}$。信道传输每个字母的工作是相互独立的。下列结论正确的有",
+   "subject": "数学",
+   "tags": [
+    "独立事件概率的计算",
+    "全概率公式",
+    "贝叶斯公式 *",
+    "排列与排列数公式",
+    "多项选择"
+   ],
+   "type": "多项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "两正弦之和为 $2$ 须 $\\sin2x=1$ 且 $\\sin(x-\\varphi)=1$。由前者 $x=\\frac{\\pi}{4}+k\\pi$，代入后者并结合 $|\\varphi|\\le\\frac{\\pi}{2}$ 得 $\\varphi=-\\frac{\\pi}{4}$。手写 $-\\frac{\\pi}{4}$，一致。（题面未写明量词，按“方程成立”理解。）",
+   "answer": "$-\\frac{\\pi}{4}$",
+   "checkpointTags": [
+    "正弦函数的图像与五点法",
+    "三角函数性质的综合应用（含参）"
+   ],
+   "id": "mock-xhs29-math-changzhou-2026-grade12-midterm-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs29-math-changzhou-2026-grade12-midterm",
+   "province": "江苏省常州市",
+   "score": 5,
+   "source": "常州市2026—2027学年第一学期高三期中质量调研数学",
+   "stem": "已知 $\\sin2x+\\sin(x-\\varphi)=2$（$|\\varphi|\\le\\frac{\\pi}{2}$），则 $\\varphi=$________。",
+   "subject": "数学",
+   "tags": [
+    "正弦函数的图像与五点法",
+    "三角函数性质的综合应用（含参）",
+    "填空"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "设棱长 $s$。上底面顶点到圆锥轴的距离为 $\\frac{s}{\\sqrt2}$；高为 $s$ 处圆锥截面半径为 $1-\\frac{s}{\\sqrt2}$。两者相等得 $\\frac{s}{\\sqrt2}=1-\\frac{s}{\\sqrt2}$，$s=\\frac{\\sqrt2}{2}$。手写形似 $\\frac{\\pi}{2}$，独立验算应为 $\\frac{\\sqrt2}{2}$。",
+   "answer": "$\\frac{\\sqrt2}{2}$",
+   "checkpointTags": [
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "简单组合体"
+   ],
+   "id": "mock-xhs29-math-changzhou-2026-grade12-midterm-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs29-math-changzhou-2026-grade12-midterm",
+   "province": "江苏省常州市",
+   "score": 5,
+   "source": "常州市2026—2027学年第一学期高三期中质量调研数学",
+   "stem": "已知圆锥的底面半径为 $1$，高为 $\\sqrt2$，正方体 $ABCD-A_1B_1C_1D_1$ 中，顶点 $A,B,C,D$ 都在圆锥的底面内，顶点 $A_1,B_1,C_1,D_1$ 都在圆锥的侧面内，则正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为________。",
+   "subject": "数学",
+   "tags": [
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "简单组合体",
+    "填空"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\ln f(x)=\\frac{\\ln a}{x}\\ln x$。记 $g(x)=\\frac{\\ln x}{x}$，在 $x=e$ 处最大；最大值点为 $e^2$ 说明 $\\ln f$ 的导数在 $e^2$ 处为零：$\\frac{d}{dx}\\left[(\\ln a-\\ln x)\\ln x\\right]=\\frac{\\ln a-2\\ln x}{x}$，代入 $x=e^2$ 得 $\\ln a=4$，$a=e^4$（此时 $e^2$ 确为最大值点）。手写 $e^4$，一致。",
+   "answer": "$e^4$",
+   "checkpointTags": [
+    "函数的最大值与最小值",
+    "含参极值、最值问题",
+    "复合函数的导数"
+   ],
+   "id": "mock-xhs29-math-changzhou-2026-grade12-midterm-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs29-math-changzhou-2026-grade12-midterm",
+   "province": "江苏省常州市",
+   "score": 5,
+   "source": "常州市2026—2027学年第一学期高三期中质量调研数学",
+   "stem": "已知 $a>1$，函数 $f(x)=x^{\\frac{\\ln a}{x}}$（$x>0$），若对任意 $x>0$，恒有 $f(x)\\le f(e^2)$，则 $a=$________。",
+   "subject": "数学",
+   "tags": [
+    "函数的最大值与最小值",
+    "含参极值、最值问题",
+    "复合函数的导数",
+    "填空"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "男生 $\\frac{2n}{3}$ 人、女生 $\\frac n3$ 人。男生评价高 $\\frac16\\cdot\\frac{2n}{3}=\\frac n9$，评价一般 $\\frac{5n}{9}$；女生评价一般为其 $\\frac15$，即 $\\frac n9$，评价高 $\\frac{2n}{9}$。(2) $\\chi^2=\\frac n4$。$99\\%$ 把握需 $\\chi^2\\ge6.635$，即 $n\\ge26.54$；各格人数为整数需 $9\\mid n$，最小 $n=27$。手写一致。",
+   "answer": "(1) 男生：评价高 $\\frac n9$、评价一般 $\\frac{5n}{9}$、总计 $\\frac{2n}{3}$；女生：评价高 $\\frac{2n}{9}$、评价一般 $\\frac n9$、总计 $\\frac n3$；总计：评价高 $\\frac n3$、评价一般 $\\frac{2n}{3}$、$n$。(2) $27$",
+   "checkpointTags": [
+    "分类变量与列联表",
+    "χ² 的计算与临界值比较",
+    "独立性检验的规范答题流程"
+   ],
+   "id": "mock-xhs29-math-changzhou-2026-grade12-midterm-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs29-math-changzhou-2026-grade12-midterm",
+   "province": "江苏省常州市",
+   "score": 13,
+   "source": "常州市2026—2027学年第一学期高三期中质量调研数学",
+   "stem": "某观影平台对新上映的影片评价（评价有两个指标“评价高”和“评价一般”）情况进行调查研究。现调查了 $n$ 位观众，其中被调查的女生人数是男生人数的 $\\frac12$，男生中“评价高”的人数占男生人数的 $\\frac16$；“评价一般”的人数中女生人数占男生人数的 $\\frac15$。(1)请将下面的 $2\\times2$ 列联表（单位：人）补充完整：男生/女生 × 评价高/评价一般/总计；(2)若有 $99\\%$ 的把握认为影片评价和性别有关，求 $n$ 的最小值。参考公式：$\\chi^2=\\frac{n(ad-bc)^2}{(a+b)(c+d)(a+c)(b+d)}$。临界值表：$P(\\chi^2>x_0)$ 为 $0.10,0.05,0.025,0.010,0.005,0.001$ 时，$x_0$ 依次为 $2.706,3.841,5.024,6.635,7.879,10.828$。",
+   "subject": "数学",
+   "tags": [
+    "分类变量与列联表",
+    "χ² 的计算与临界值比较",
+    "独立性检验的规范答题流程",
+    "解答"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "建系：$A(0,0,0),B(1,0,0),D\\left(\\frac12,\\frac{\\sqrt3}{2},0\\right),C\\left(\\frac32,\\frac{\\sqrt3}{2},0\\right)$，$O\\left(\\frac34,\\frac{\\sqrt3}{4},0\\right)$，上底面 $z=1$。(1) $\\overrightarrow{A_1O}=\\left(\\frac34,\\frac{\\sqrt3}{4},-1\\right)$，$\\overrightarrow{CD_1}=(-1,0,1)$，夹角余弦绝对值 $\\frac{7}{2\\sqrt{14}}=\\frac{\\sqrt{14}}{4}$，正弦 $\\sqrt{1-\\frac{14}{16}}=\\frac{\\sqrt2}{4}$（手写把余弦值误作正弦，已纠正）。(2) 平面 $CB_1D_1$ 的法向量可取 $\\left(-\\frac{\\sqrt3}{2},-\\frac12,-\\frac{\\sqrt3}{2}\\right)$，模 $\\frac{\\sqrt7}{2}$；$\\overrightarrow{CO}=\\left(-\\frac34,-\\frac{\\sqrt3}{4},0\\right)$ 与法向量点积绝对值 $\\frac{\\sqrt3}{2}$，距离 $\\frac{\\sqrt3}{\\sqrt7}=\\frac{\\sqrt{21}}{7}$。",
+   "answer": "(1) $\\frac{\\sqrt2}{4}$；(2) $\\frac{\\sqrt{21}}{7}$",
+   "checkpointTags": [
+    "异面直线所成的角",
+    "点到平面的距离",
+    "法向量的求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 340\" width=\"420\" height=\"340\"><g fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"70,300 250,300 340,235 160,235\"/><polygon points=\"70,80 250,80 340,15 160,15\"/><line x1=\"70\" y1=\"300\" x2=\"70\" y2=\"80\"/><line x1=\"250\" y1=\"300\" x2=\"250\" y2=\"80\"/><line x1=\"340\" y1=\"235\" x2=\"340\" y2=\"15\"/><line x1=\"160\" y1=\"235\" x2=\"160\" y2=\"15\" stroke-dasharray=\"6 5\"/><line x1=\"70\" y1=\"300\" x2=\"340\" y2=\"235\" stroke-dasharray=\"6 5\"/><line x1=\"70\" y1=\"80\" x2=\"205\" y2=\"268\"/><line x1=\"340\" y1=\"235\" x2=\"160\" y2=\"15\"/></g><g font-size=\"19\"><text x=\"52\" y=\"322\">A</text><text x=\"252\" y=\"322\">B</text><text x=\"346\" y=\"240\">C</text><text x=\"140\" y=\"232\">D</text><text x=\"42\" y=\"82\">A₁</text><text x=\"254\" y=\"82\">B₁</text><text x=\"346\" y=\"20\">C₁</text><text x=\"140\" y=\"14\">D₁</text><text x=\"208\" y=\"288\">O</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 340\" width=\"420\" height=\"340\"><g fill=\"none\" stroke=\"black\" stroke-width=\"2\"><polygon points=\"70,300 250,300 340,235 160,235\"/><polygon points=\"70,80 250,80 340,15 160,15\"/><line x1=\"70\" y1=\"300\" x2=\"70\" y2=\"80\"/><line x1=\"250\" y1=\"300\" x2=\"250\" y2=\"80\"/><line x1=\"340\" y1=\"235\" x2=\"340\" y2=\"15\"/><line x1=\"160\" y1=\"235\" x2=\"160\" y2=\"15\" stroke-dasharray=\"6 5\"/><line x1=\"70\" y1=\"300\" x2=\"340\" y2=\"235\" stroke-dasharray=\"6 5\"/><line x1=\"70\" y1=\"80\" x2=\"205\" y2=\"268\"/><line x1=\"340\" y1=\"235\" x2=\"160\" y2=\"15\"/></g><g font-size=\"19\"><text x=\"52\" y=\"322\">A</text><text x=\"252\" y=\"322\">B</text><text x=\"346\" y=\"240\">C</text><text x=\"140\" y=\"232\">D</text><text x=\"42\" y=\"82\">A₁</text><text x=\"254\" y=\"82\">B₁</text><text x=\"346\" y=\"20\">C₁</text><text x=\"140\" y=\"14\">D₁</text><text x=\"208\" y=\"288\">O</text></g></svg>",
+   "id": "mock-xhs29-math-changzhou-2026-grade12-midterm-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs29-math-changzhou-2026-grade12-midterm",
+   "province": "江苏省常州市",
+   "score": 15,
+   "source": "常州市2026—2027学年第一学期高三期中质量调研数学",
+   "stem": "如图，已知直四棱柱 $ABCD-A_1B_1C_1D_1$ 的底面 $ABCD$ 是菱形，对角线 $AC,BD$ 交于点 $O$，$\\angle ADC=120^\\circ$，$AA_1=AB=1$。(1)求异面直线 $A_1O,CD_1$ 所成角的正弦值；(2)求点 $O$ 到平面 $CB_1D_1$ 的距离。",
+   "subject": "数学",
+   "tags": [
+    "异面直线所成的角",
+    "点到平面的距离",
+    "法向量的求法",
+    "解答"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) 由投影公式 $b=a\\cos C+c\\cos A$，代入得 $c=2c\\cos A$，$\\cos A=\\frac12$，$A=\\frac{\\pi}{3}$。(2) $\\overrightarrow{AD}=-2\\overrightarrow{AB}$，$A$ 在 $D,B$ 之间且 $AD=2AB$。记 $\\angle CDB=\\theta$，则 $\\angle ACD=\\frac{\\pi}{3}-\\theta$，$\\angle ACB=\\theta$。在 $\\triangle ADC$ 与 $\\triangle ABC$ 中用正弦定理得 $\\frac bc=\\frac{2\\sin\\theta}{\\sin\\left(\\frac{\\pi}{3}-\\theta\\right)}=\\frac{\\sin\\left(\\frac{2\\pi}{3}-\\theta\\right)}{\\sin\\theta}$，化简得 $\\cos2\\theta=\\frac12$，结合 $0<\\theta<\\frac{\\pi}{3}$ 得 $\\theta=\\frac{\\pi}{6}$。手写一致。",
+   "answer": "(1) $\\frac{\\pi}{3}$；(2) $\\frac{\\pi}{6}$",
+   "checkpointTags": [
+    "正弦定理",
+    "余弦定理及其推论",
+    "边角互化与齐次式处理"
+   ],
+   "id": "mock-xhs29-math-changzhou-2026-grade12-midterm-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs29-math-changzhou-2026-grade12-midterm",
+   "province": "江苏省常州市",
+   "score": 15,
+   "source": "常州市2026—2027学年第一学期高三期中质量调研数学",
+   "stem": "在 $\\triangle ABC$ 中，角 $A,B,C$ 所对的边分别为 $a,b,c$，已知 $2a\\cos C+c=2b$。(1)求 $A$；(2)若点 $D$ 在直线 $AB$ 上，且 $2\\overrightarrow{AB}+\\overrightarrow{AD}=\\vec0$，$\\angle BCD=\\frac{\\pi}{3}$，求 $\\angle CDB$。",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "余弦定理及其推论",
+    "边角互化与齐次式处理",
+    "解答"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) $\\frac35\\cdot\\frac46+\\frac25\\cdot\\frac36=\\frac35$。(2) $P(X=0)=\\frac25\\cdot\\frac36=\\frac15$，$P(X=2)=\\frac35\\cdot\\frac46=\\frac25$，$P(X=1)=1-\\frac15-\\frac25=\\frac25$，期望 $\\frac65$。(3) 任一含 $k$ 次红球的 $n$ 次摸球序列概率为 $\\frac{[3\\cdot4\\cdots(k+2)][2\\cdot3\\cdots(n-k+1)]}{5\\cdot6\\cdots(n+4)}$，只与 $k$ 有关，故各次摸球地位对称，$P_n=P_1=\\frac35$ 为定值。手写一致。",
+   "answer": "(1) $\\frac35$；(2) $P(X=0)=\\frac15,P(X=1)=\\frac25,P(X=2)=\\frac25$，$E(X)=\\frac65$；(3) $P_n=\\frac35$",
+   "checkpointTags": [
+    "全概率公式",
+    "分布列及其性质",
+    "离散型随机变量的均值（期望）"
+   ],
+   "id": "mock-xhs29-math-changzhou-2026-grade12-midterm-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs29-math-changzhou-2026-grade12-midterm",
+   "province": "江苏省常州市",
+   "score": 17,
+   "source": "常州市2026—2027学年第一学期高三期中质量调研数学",
+   "stem": "一个袋中原有 $3$ 个红球，$2$ 个白球。每次随机摸出 $1$ 个球，记录颜色后放回，并额外再放入 $1$ 个该颜色的球。(1)求第 $2$ 次摸到红球的概率；(2)设随机变量 $X$ 表示前 $2$ 次摸球中摸到红球的个数，求 $X$ 的分布列和数学期望；(3)设第 $n$（$n\\in\\mathbf N^*$）次摸到红球的概率为 $P_n$，证明：$P_n$ 为一个定值。",
+   "subject": "数学",
+   "tags": [
+    "全概率公式",
+    "分布列及其性质",
+    "离散型随机变量的均值（期望）",
+    "解答"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) $f(1)=1$，$f'(x)=\\frac{\\frac1x(x+1)-(\\ln x+2)}{(x+1)^2}$，$f'(1)=0$，切线 $y=1$。(2)(i) 最大值 $1$ 说明 $\\ln x+2\\le x+a$ 恒成立且等号可取。$a\\ge\\ln x-x+2$ 对一切 $x>0$ 成立得 $a\\ge1$；等号在最大值点成立得 $a=\\ln x_0-x_0+2\\le1$。故 $a=1$。(ii) $f'(x)$ 符号与 $\\frac1x-\\ln x-1$ 相同，$f$ 在 $(0,1)$ 递增、$(1,+\\infty)$ 递减，不妨 $x_1<1<x_2$。只需证 $f\\left(\\frac{3-x_1}{x_1+1}\\right)>f(x_1)$，再由递减得 $x_2>\\frac{3-x_1}{x_1+1}$，即 $(x_1+1)(x_2+1)>4$。令 $x_1=\\frac{1-s}{1+s}$（$0<s<1$），该不等式化为 $p(s):=(1+s)^2\\left[2+\\ln\\frac{1-s}{1+s}\\right]-[\\ln(1+2s)+2]<0$。$p(0)=0,p'(0)=0$，且 $p''(s)=4+2\\ln\\frac{1-s}{1+s}-\\frac4{1-s}-\\frac4{1-s^2}+\\frac4{(1+2s)^2}<0$，故 $p$ 先减、$p(s)<0$，证毕。",
+   "answer": "(1) $y=1$；(2)(i) $a=1$；(ii) 见解析",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "函数的最大值与最小值",
+    "构造函数证明不等式"
+   ],
+   "id": "mock-xhs29-math-changzhou-2026-grade12-midterm-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs29-math-changzhou-2026-grade12-midterm",
+   "province": "江苏省常州市",
+   "score": 17,
+   "source": "常州市2026—2027学年第一学期高三期中质量调研数学",
+   "stem": "已知函数 $f(x)=\\frac{\\ln x+2}{x+a}$，$a>0$。(1)当 $a=1$ 时，求曲线 $y=f(x)$ 在 $x=1$ 处的切线方程；(2)已知 $f(x)$ 的最大值为 $1$。(i)求 $a$；(ii)若存在实数 $x_1,x_2$（$x_1\\ne x_2$），使得 $f(x_1)=f(x_2)$。证明：$(x_1+1)(x_2+1)>4$。",
+   "subject": "数学",
+   "tags": [
+    "导数的几何意义与切线方程",
+    "函数的最大值与最小值",
+    "构造函数证明不等式",
+    "解答"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

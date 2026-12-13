@@ -1,0 +1,441 @@
+{
+ "answerNote": "原卷附参考答案，逐题独立求解双验一致；第3题原解析文字字母误写为D、答案表为A，已按独立求解取A并明示。实验题原答案公式缺失处自做标注。学校/届别据任务归属与文件名，卷面只印“高三物理试卷”。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs29-edongnan-2027-gaosan-physics",
+  "province": "湖北省",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2027
+ },
+ "questions": [
+  {
+   "analysis": "独立求解与原答案一致：牛顿第一定律是理想实验的推论；B缺单位；$a=F/m$ 是决定式而非比值定义；C为微元法。",
+   "answer": "C",
+   "checkpointTags": [
+    "牛顿第一定律的内容与意义",
+    "引力常量与卡文迪许实验 *",
+    "电场强度的定义式 E=F/q 与比值定义法"
+   ],
+   "id": "mock-xhs29-edongnan-2027-gaosan-physics-1",
+   "no": "1",
+   "options": [
+    "A. 牛顿第一定律是科学家们在实验室通过实验直接验证后再总结归纳得到的定律。",
+    "B. 卡文迪许通过扭秤实验测定了引力常量 $G$，通常 $G=6.67\\times10^{-11}$。",
+    "C. 研究变速运动时，把变速运动看成很多小段匀速直线运动的累加，采用了微元法。",
+    "D. 电场强度 $E=\\frac{F}{q}$、电容 $C=\\frac{Q}{U}$，加速度 $a=\\frac{F}{m}$ 都是采用了比值法定义的。"
+   ],
+   "paperId": "mock-xhs29-edongnan-2027-gaosan-physics",
+   "province": "湖北省",
+   "score": 4,
+   "source": "鄂东南2027届高三物理试卷",
+   "stem": "“物理”二字最早出现在中文中，是取“格物致理”四字的简称，即考察事物的形态和变化，总结研究它们的规律的意思。同学们在学习物理知识之外，还要了解物理学家是如何发现物理规律的，领悟并掌握处理物理问题的思想与方法。下列叙述正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "物理学史",
+    "科学方法"
+   ],
+   "type": "单选题",
+   "year": 2027
+  },
+  {
+   "analysis": "独立求解与原答案一致：$\\frac{v_A+v_B}{2}=3$，$\\frac{v_B+v_C}{2}=6$，且等距下 $v_B^2-v_A^2=v_C^2-v_B^2$，解得 $v_A=1\\mathrm{m/s}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "平均速度公式与中间时刻速度",
+    "匀变速直线运动的定义与特点"
+   ],
+   "id": "mock-xhs29-edongnan-2027-gaosan-physics-2",
+   "no": "2",
+   "options": [
+    "A. 0 m/s",
+    "B. 0.5 m/s",
+    "C. 1 m/s",
+    "D. 1.5 m/s"
+   ],
+   "paperId": "mock-xhs29-edongnan-2027-gaosan-physics",
+   "province": "湖北省",
+   "score": 4,
+   "source": "鄂东南2027届高三物理试卷",
+   "stem": "一物体做匀加速直线运动，连续通过 $A$、$B$、$C$ 三点，已知 $A$、$B$ 两点间距离与 $B$、$C$ 两点间距离相等，物体通过 $AB$ 段的平均速度为 $3\\mathrm{m/s}$，通过 $BC$ 段的平均速度为 $6\\mathrm{m/s}$，则物体经过 $A$ 点时的速度大小为（　）",
+   "subject": "物理",
+   "tags": [
+    "匀变速直线运动",
+    "平均速度"
+   ],
+   "type": "单选题",
+   "year": 2027
+  },
+  {
+   "analysis": "独立求解与原答案表一致（原解析文字误写字母D）：同轨道半径、转向相同，角速度相同；线速度方向不同；引力与动能还与质量有关。",
+   "answer": "A",
+   "checkpointTags": [
+    "人造卫星的轨道与运行参量",
+    "万有引力定律的内容与公式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"260\" height=\"220\" viewBox=\"0 0 260 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><circle cx=\"130\" cy=\"110\" r=\"85\"/><circle cx=\"130\" cy=\"110\" r=\"38\"/><circle cx=\"165\" cy=\"38\" r=\"5\"/><text x=\"172\" y=\"38\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><circle cx=\"205\" cy=\"75\" r=\"5\"/><text x=\"212\" y=\"78\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"260\" height=\"220\" viewBox=\"0 0 260 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><circle cx=\"130\" cy=\"110\" r=\"85\"/><circle cx=\"130\" cy=\"110\" r=\"38\"/><circle cx=\"165\" cy=\"38\" r=\"5\"/><text x=\"172\" y=\"38\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><circle cx=\"205\" cy=\"75\" r=\"5\"/><text x=\"212\" y=\"78\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text></g></svg>",
+   "id": "mock-xhs29-edongnan-2027-gaosan-physics-3",
+   "no": "3",
+   "options": [
+    "A. 角速度相同",
+    "B. 线速度相同",
+    "C. 所受到地球的引力相同",
+    "D. 动能相同"
+   ],
+   "paperId": "mock-xhs29-edongnan-2027-gaosan-physics",
+   "province": "湖北省",
+   "score": 4,
+   "source": "鄂东南2027届高三物理试卷",
+   "stem": "如图所示，两颗卫星在同一圆形轨道上沿相同方向绕地球运行。则两颗卫星（　）",
+   "subject": "物理",
+   "tags": [
+    "卫星",
+    "圆周运动"
+   ],
+   "type": "单选题",
+   "year": 2027
+  },
+  {
+   "analysis": "独立求解与原答案一致：整体加速度 $a=2F/m$。取左侧三分之一杆，设截面内力为 $T$（拉为正），$F+T=\\frac m3a=\\frac{2F}{3}$，得 $T=-F/3$，大小为 $F/3$。",
+   "answer": "B",
+   "checkpointTags": [
+    "牛顿第二定律的内容与表达式 F=ma",
+    "牛顿第二定律的矢量性与瞬时性"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"120\" viewBox=\"0 0 360 120\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"30\" y1=\"60\" x2=\"75\" y2=\"60\"/><text x=\"45\" y=\"50\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F</text><rect x=\"80\" y=\"48\" width=\"190\" height=\"24\" fill=\"black\"/><line x1=\"275\" y1=\"60\" x2=\"330\" y2=\"60\"/><text x=\"295\" y=\"50\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"120\" viewBox=\"0 0 360 120\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"30\" y1=\"60\" x2=\"75\" y2=\"60\"/><text x=\"45\" y=\"50\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F</text><rect x=\"80\" y=\"48\" width=\"190\" height=\"24\" fill=\"black\"/><line x1=\"275\" y1=\"60\" x2=\"330\" y2=\"60\"/><text x=\"295\" y=\"50\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F</text></g></svg>",
+   "id": "mock-xhs29-edongnan-2027-gaosan-physics-4",
+   "no": "4",
+   "options": [
+    "A. 0",
+    "B. $\\frac{F}{3}$",
+    "C. $\\frac{F}{2}$",
+    "D. F"
+   ],
+   "paperId": "mock-xhs29-edongnan-2027-gaosan-physics",
+   "province": "湖北省",
+   "score": 4,
+   "source": "鄂东南2027届高三物理试卷",
+   "stem": "如下图所示，一根质量分布均匀的刚性直杆，杆质量不可忽略，其左右两端都受到向右大小为 $F$ 的力，如图所示，杆的三等分点处的张力大小是多少（　）",
+   "subject": "物理",
+   "tags": [
+    "牛顿第二定律",
+    "隔离法"
+   ],
+   "type": "单选题",
+   "year": 2027
+  },
+  {
+   "analysis": "独立求解与原答案一致：$v$-$t$ 斜率减小，加速度减小，$E_A>E_B$。负电荷受力指向 $B$，电场方向由 $B$ 指向 $A$，$\\varphi_B>\\varphi_A$；电场力做正功，电势能减小，$E_{pA}>E_{pB}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "沿电场线电势逐渐降低",
+    "静电力做功与电势能变化的关系",
+    "电场线的定义与基本特点（不相交、不闭合、起于正止于负）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"190\" viewBox=\"0 0 420 190\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"30\" y1=\"130\" x2=\"190\" y2=\"130\"/><text x=\"75\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"150\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"100\" y=\"175\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">甲</text><line x1=\"240\" y1=\"150\" x2=\"400\" y2=\"150\"/><line x1=\"240\" y1=\"150\" x2=\"240\" y2=\"25\"/><path d=\"M240 150 Q285 55 360 45\" fill=\"none\" stroke=\"black\"/><text x=\"225\" y=\"30\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">v</text><text x=\"395\" y=\"170\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">t 乙</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"190\" viewBox=\"0 0 420 190\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"30\" y1=\"130\" x2=\"190\" y2=\"130\"/><text x=\"75\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"150\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"100\" y=\"175\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">甲</text><line x1=\"240\" y1=\"150\" x2=\"400\" y2=\"150\"/><line x1=\"240\" y1=\"150\" x2=\"240\" y2=\"25\"/><path d=\"M240 150 Q285 55 360 45\" fill=\"none\" stroke=\"black\"/><text x=\"225\" y=\"30\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">v</text><text x=\"395\" y=\"170\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">t 乙</text></g></svg>",
+   "id": "mock-xhs29-edongnan-2027-gaosan-physics-5",
+   "no": "5",
+   "options": [
+    "A. 电场方向由A指向B",
+    "B. A点电势比B点高",
+    "C. A点场强比B点小",
+    "D. 电荷在A点电势能比B点大"
+   ],
+   "paperId": "mock-xhs29-edongnan-2027-gaosan-physics",
+   "province": "湖北省",
+   "score": 4,
+   "source": "鄂东南2027届高三物理试卷",
+   "stem": "如图甲，$A$、$B$ 是某电场中一条电场线上的两点，一个负电荷从 $A$ 点由静止释放，仅在静电力的作用下从 $A$ 点运动到 $B$ 点，其运动的 $v$-$t$ 图像如图乙所示。则（　）",
+   "subject": "物理",
+   "tags": [
+    "电场线",
+    "电势能"
+   ],
+   "type": "单选题",
+   "year": 2027
+  },
+  {
+   "analysis": "独立求解与原答案一致：静电屏蔽使A不受B的影响而不偏转；B受C外表面感应电荷吸引而偏转；静电平衡导体为等势体。",
+   "answer": "A",
+   "checkpointTags": [
+    "静电屏蔽（腔内/腔外屏蔽）",
+    "静电平衡状态与导体的电荷分布"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"220\" viewBox=\"0 0 300 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"30\" y1=\"30\" x2=\"270\" y2=\"30\"/><line x1=\"90\" y1=\"30\" x2=\"90\" y2=\"130\"/><circle cx=\"90\" cy=\"145\" r=\"14\"/><text x=\"84\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">-</text><text x=\"105\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><circle cx=\"195\" cy=\"130\" r=\"55\"/><circle cx=\"195\" cy=\"130\" r=\"14\"/><text x=\"189\" y=\"135\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">+</text><text x=\"205\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"255\" y=\"95\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"220\" viewBox=\"0 0 300 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"30\" y1=\"30\" x2=\"270\" y2=\"30\"/><line x1=\"90\" y1=\"30\" x2=\"90\" y2=\"130\"/><circle cx=\"90\" cy=\"145\" r=\"14\"/><text x=\"84\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">-</text><text x=\"105\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><circle cx=\"195\" cy=\"130\" r=\"55\"/><circle cx=\"195\" cy=\"130\" r=\"14\"/><text x=\"189\" y=\"135\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">+</text><text x=\"205\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"255\" y=\"95\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text></g></svg>",
+   "id": "mock-xhs29-edongnan-2027-gaosan-physics-6",
+   "no": "6",
+   "options": [
+    "A. A球不偏离竖直方向",
+    "B. B球不偏离竖直方向",
+    "C. C外表面电势高于内表面",
+    "D. C右侧外表面处的电势高于左侧外表面处电势"
+   ],
+   "paperId": "mock-xhs29-edongnan-2027-gaosan-physics",
+   "province": "湖北省",
+   "score": 4,
+   "source": "鄂东南2027届高三物理试卷",
+   "stem": "如图所示，将悬挂在细线上的带正电的小球A放在不带电的金属空心球C内（不与C的内壁接触），在C附近另外有一个悬挂在细线上的带负电的小球B，则（　）",
+   "subject": "物理",
+   "tags": [
+    "静电屏蔽",
+    "静电平衡"
+   ],
+   "type": "单选题",
+   "year": 2027
+  },
+  {
+   "analysis": "独立求解与原答案一致：设弹簧长为 $ℓ$，槽与水平面夹角为 $\\varphi$，平衡时 $k(1-ℓ)=mg\\sin\\varphi$，高度 $h=ℓ\\sin\\varphi=\\frac{k}{mg}ℓ(1-ℓ)$。$h_m=0.4\\mathrm{m}$ 时在 $ℓ=0.5\\mathrm{m}$ 处取最大值，形变量 $0.5\\mathrm{m}$，且 $k/(mg)=1.6\\mathrm{m^{-1}}$，竖直时 $h_0=0.375\\mathrm{m}$；未知小球质量不能求 $k$。$h_m=0.6\\mathrm{m}$ 时最大值在竖直位置取得，$h_0=0.6\\mathrm{m}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "胡克定律与弹簧问题",
+    "共点力与平衡状态、平衡条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"240\" viewBox=\"0 0 320 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"70\" y1=\"210\" x2=\"300\" y2=\"210\"/><line x1=\"70\" y1=\"210\" x2=\"70\" y2=\"35\"/><path d=\"M70 210 l14 -12 l-14 -12 l14 -12 l-14 -12 l14 -12 l-14 -12\" fill=\"none\" stroke=\"black\"/><path d=\"M70 210 q18 -14 36 0 q18 14 36 0 q18 -14 36 0\" fill=\"none\" stroke=\"black\"/><circle cx=\"70\" cy=\"55\" r=\"10\"/><circle cx=\"205\" cy=\"210\" r=\"10\"/><text x=\"45\" y=\"225\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"120\" y=\"235\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">L</text><path d=\"M150 180 Q190 130 140 95\" fill=\"none\" stroke=\"black\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"240\" viewBox=\"0 0 320 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"70\" y1=\"210\" x2=\"300\" y2=\"210\"/><line x1=\"70\" y1=\"210\" x2=\"70\" y2=\"35\"/><path d=\"M70 210 l14 -12 l-14 -12 l14 -12 l-14 -12 l14 -12 l-14 -12\" fill=\"none\" stroke=\"black\"/><path d=\"M70 210 q18 -14 36 0 q18 14 36 0 q18 -14 36 0\" fill=\"none\" stroke=\"black\"/><circle cx=\"70\" cy=\"55\" r=\"10\"/><circle cx=\"205\" cy=\"210\" r=\"10\"/><text x=\"45\" y=\"225\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"120\" y=\"235\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">L</text><path d=\"M150 180 Q190 130 140 95\" fill=\"none\" stroke=\"black\"/></g></svg>",
+   "id": "mock-xhs29-edongnan-2027-gaosan-physics-7",
+   "no": "7",
+   "options": [
+    "A. 若 $h_m=0.4\\mathrm{m}$，则可求出此时弹簧此时的形变量",
+    "B. 若 $h_m=0.4\\mathrm{m}$，则可求出弹簧的劲度系数",
+    "C. 若 $h_m=0.4\\mathrm{m}$，则 $h_0=0.375\\mathrm{m}$",
+    "D. 若 $h_m=0.6\\mathrm{m}$，则 $h_0=0.6\\mathrm{m}$"
+   ],
+   "paperId": "mock-xhs29-edongnan-2027-gaosan-physics",
+   "province": "湖北省",
+   "score": 4,
+   "source": "鄂东南2027届高三物理试卷",
+   "stem": "如图所示，原长为 $L=1\\mathrm{m}$ 的轻质弹簧放置在光滑的直槽内，弹簧的一端固定在槽的 $O$ 端，另一端连接一小球，该装置可从水平位置开始绕 $O$ 点逆时针缓慢地转到竖直位置，弹簧形变始终在弹性限度内，在此过程中小球离原水平面的最大高度记为 $h_m$，转到竖直位置时，小球离原水平面的高度记为 $h_0$，重力加速度为 $g$。在转动过程中，下列说法不正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "弹簧",
+    "动态平衡"
+   ],
+   "type": "单选题",
+   "year": 2027
+  },
+  {
+   "analysis": "独立求解与原答案一致：椭圆上到两焦点距离之和恒定，橡皮筋总长与弹性势能不变，轨道光滑，故速度大小不变。合外力 $mv²/\\rho$，曲率半径先增大后减小，合外力先减小后增大。",
+   "answer": "BC",
+   "checkpointTags": [
+    "机械能守恒的条件判断（只有重力或弹力做功）",
+    "向心力的来源分析（受力分析找指向圆心合力）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"220\" viewBox=\"0 0 380 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><ellipse cx=\"190\" cy=\"110\" rx=\"150\" ry=\"75\" fill=\"none\" stroke=\"black\"/><line x1=\"190\" y1=\"20\" x2=\"190\" y2=\"200\"/><line x1=\"25\" y1=\"110\" x2=\"355\" y2=\"110\"/><circle cx=\"48\" cy=\"100\" r=\"7\"/><text x=\"30\" y=\"95\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">M</text><text x=\"185\" y=\"18\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">N</text><text x=\"185\" y=\"215\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">Q</text><text x=\"330\" y=\"105\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">P</text><circle cx=\"140\" cy=\"110\" r=\"4\"/><text x=\"128\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F₂</text><circle cx=\"240\" cy=\"110\" r=\"4\"/><text x=\"232\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F₁</text><line x1=\"48\" y1=\"100\" x2=\"140\" y2=\"110\"/><line x1=\"48\" y1=\"100\" x2=\"240\" y2=\"110\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"220\" viewBox=\"0 0 380 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><ellipse cx=\"190\" cy=\"110\" rx=\"150\" ry=\"75\" fill=\"none\" stroke=\"black\"/><line x1=\"190\" y1=\"20\" x2=\"190\" y2=\"200\"/><line x1=\"25\" y1=\"110\" x2=\"355\" y2=\"110\"/><circle cx=\"48\" cy=\"100\" r=\"7\"/><text x=\"30\" y=\"95\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">M</text><text x=\"185\" y=\"18\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">N</text><text x=\"185\" y=\"215\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">Q</text><text x=\"330\" y=\"105\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">P</text><circle cx=\"140\" cy=\"110\" r=\"4\"/><text x=\"128\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F₂</text><circle cx=\"240\" cy=\"110\" r=\"4\"/><text x=\"232\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F₁</text><line x1=\"48\" y1=\"100\" x2=\"140\" y2=\"110\"/><line x1=\"48\" y1=\"100\" x2=\"240\" y2=\"110\"/></g></svg>",
+   "id": "mock-xhs29-edongnan-2027-gaosan-physics-8",
+   "no": "8",
+   "options": [
+    "A. 小环的速度先减小后增大",
+    "B. 小环的速度大小保持不变",
+    "C. 小环所受的合外力先减小后增大",
+    "D. 小环所受的合外力大小保持不变"
+   ],
+   "paperId": "mock-xhs29-edongnan-2027-gaosan-physics",
+   "province": "湖北省",
+   "score": 4,
+   "source": "鄂东南2027届高三物理试卷",
+   "stem": "如图，水平面内有一个光滑椭圆轨道MNPQ，轨道上套有一质量为 $m$ 的光滑小环，一根拉伸的橡皮筋（橡皮筋的弹力大小满足胡克定律）穿过小环后，两端分别与椭圆的两个焦点连接。初始时，小环位于椭圆轨道左端点 $M$ 点，现给小环一个初速度 $v_0$，则小环从 $M$ 点沿椭圆轨道运动到 $P$ 点的过程中，下列说法正确的有（　）",
+   "subject": "物理",
+   "tags": [
+    "椭圆轨道",
+    "机械能守恒",
+    "向心力"
+   ],
+   "type": "多选题",
+   "year": 2027
+  },
+  {
+   "analysis": "独立求解与原答案一致：速度变化量 $\\Delta\\vec v=\\vec a t$，时间最短时末速度与 $\\Delta\\vec v$ 垂直，电场方向与初速度夹角为 $\\pi/2+\\pi/6=2\\pi/3$。速度最小时 $t=v_0/(2a)$，位移两分量为 $7v_0^2/(16a)$ 与 $\\sqrt3v_0^2/(16a)$，大小为 $\\sqrt{13}mv_0^2/(8Eq)$。",
+   "answer": "AD",
+   "checkpointTags": [
+    "类平抛运动的分解方法",
+    "带电粒子在电场中运动的能量问题"
+   ],
+   "id": "mock-xhs29-edongnan-2027-gaosan-physics-9",
+   "no": "9",
+   "options": [
+    "A. 电场方向与粒子的初速度方向之间的夹角是 $\\frac{2\\pi}{3}$",
+    "B. 电场方向与粒子的初速度方向之间的夹角是 $\\frac{\\pi}{2}$",
+    "C. 从进入电场到速度最小的过程中的位移 $\\frac{\\sqrt{15}mv_0^2}{8Eq}$",
+    "D. 从进入电场到速度最小的过程中的位移 $\\frac{\\sqrt{13}mv_0^2}{8Eq}$"
+   ],
+   "paperId": "mock-xhs29-edongnan-2027-gaosan-physics",
+   "province": "湖北省",
+   "score": 4,
+   "source": "鄂东南2027届高三物理试卷",
+   "stem": "一质量为 $m$，电荷量为正 $q$ 的粒子以初速度 $v_0$ 进入大小为 $E$ 的匀强电场中。忽略重力影响，粒子的速度方向在最短的时间内发生 $\\frac{\\pi}{6}$ 的偏转，则下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "匀强电场",
+    "速度偏转"
+   ],
+   "type": "多选题",
+   "year": 2027
+  },
+  {
+   "analysis": "独立求解与原答案一致：弹簧伸长 $l_0$，弹力 $kl_0$，径向分量 $\\frac12kl_0$、切向分量 $\\frac{\\sqrt3}{2}kl_0$。摩擦力径向分量为 $2ml_0\\omega^2-\\frac12kl_0$，切向分量大小恒为 $\\frac{\\sqrt3}{2}kl_0$。径向分量为零时摩擦力最小，得A；合力为向心力 $2ml_0\\omega^2$，得C；摩擦力达到最大值 $\\sqrt3kl_0$ 时解得 $\\omega=\\sqrt{k/m}$，得D；B代入摩擦力为 $\\frac{\\sqrt7}{3}kl_0\\ne kl_0$。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "向心力的来源分析（受力分析找指向圆心合力）",
+    "静摩擦力的特点与取值范围",
+    "胡克定律与弹簧问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"240\" viewBox=\"0 0 280 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><circle cx=\"140\" cy=\"120\" r=\"100\"/><text x=\"175\" y=\"125\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><rect x=\"95\" y=\"55\" width=\"24\" height=\"16\" fill=\"none\" stroke=\"black\"/><text x=\"122\" y=\"65\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">P</text><rect x=\"95\" y=\"165\" width=\"24\" height=\"16\" fill=\"none\" stroke=\"black\"/><text x=\"122\" y=\"178\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">Q</text><path d=\"M107 71 q10 12 0 24 q-10 12 0 24 q10 12 0 24\" fill=\"none\" stroke=\"black\"/><line x1=\"119\" y1=\"63\" x2=\"180\" y2=\"120\" stroke-dasharray=\"5 4\"/><line x1=\"119\" y1=\"173\" x2=\"180\" y2=\"120\" stroke-dasharray=\"5 4\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"240\" viewBox=\"0 0 280 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><circle cx=\"140\" cy=\"120\" r=\"100\"/><text x=\"175\" y=\"125\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><rect x=\"95\" y=\"55\" width=\"24\" height=\"16\" fill=\"none\" stroke=\"black\"/><text x=\"122\" y=\"65\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">P</text><rect x=\"95\" y=\"165\" width=\"24\" height=\"16\" fill=\"none\" stroke=\"black\"/><text x=\"122\" y=\"178\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">Q</text><path d=\"M107 71 q10 12 0 24 q-10 12 0 24 q10 12 0 24\" fill=\"none\" stroke=\"black\"/><line x1=\"119\" y1=\"63\" x2=\"180\" y2=\"120\" stroke-dasharray=\"5 4\"/><line x1=\"119\" y1=\"173\" x2=\"180\" y2=\"120\" stroke-dasharray=\"5 4\"/></g></svg>",
+   "id": "mock-xhs29-edongnan-2027-gaosan-physics-10",
+   "no": "10",
+   "options": [
+    "A. 当圆盘的角速度为 $\\omega=\\sqrt{\\frac{k}{4m}}$ 时，P、Q两物块受到的摩擦力最小",
+    "B. 当圆盘的角速度为 $\\omega=\\sqrt{\\frac{k}{3m}}$ 时，P、Q两物块受到的摩擦力都等于弹簧弹力的大小",
+    "C. 当圆盘的角速度为 $\\omega=\\sqrt{\\frac{k}{2m}}$ 时，P、Q两物块受到的合力大小均为 $kl_0$",
+    "D. 当物体P、Q两物块刚要滑动时，圆盘的角速度为 $\\omega=\\sqrt{\\frac{k}{m}}$"
+   ],
+   "paperId": "mock-xhs29-edongnan-2027-gaosan-physics",
+   "province": "湖北省",
+   "score": 4,
+   "source": "鄂东南2027届高三物理试卷",
+   "stem": "如图（俯视图），用自然长度为 $l_0$，劲度系数为 $k$ 的轻质弹簧，将质量都是 $m$ 的两个小物块P、Q连接在一起，放置在能绕 $O$ 点在水平面内转动的圆盘上，物体P、Q和 $O$ 点恰好组成一个边长为 $2l_0$ 的正三角形。已知小物块P、Q和圆盘间的最大静摩擦力均为 $\\sqrt3kl_0$，现使圆盘带动两个物体以不同的角速度做匀速圆周运动，则（　）",
+   "subject": "物理",
+   "tags": [
+    "圆周运动",
+    "静摩擦力",
+    "弹簧"
+   ],
+   "type": "多选题",
+   "year": 2027
+  },
+  {
+   "analysis": "独立求解与原答案（3）一致，原答案（1）（2）公式图缺失自做：静电计测电势差、不能用电压表替代，控制变量法。充电时 $C$ 不变，$Q=CU$，故C、D图正确。断开电源电荷量不变，A左移间距增大、电容减小、电压增大，张角增大；插入陶瓷片电容增大、电压减小，张角减小。",
+   "answer": "(1) B；(2) CD；(3) 增大；减小",
+   "checkpointTags": [
+    "平行板电容器的决定式 C=εrS/(4πkd)",
+    "电容的定义式 C=Q/U 与比值定义法辨析",
+    "改变板间距离 d 时各量变化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"90\" y1=\"45\" x2=\"90\" y2=\"155\"/><line x1=\"140\" y1=\"45\" x2=\"140\" y2=\"155\"/><text x=\"82\" y=\"38\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"132\" y=\"38\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"55\" y=\"80\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">- - -</text><text x=\"145\" y=\"80\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">+ + +</text><circle cx=\"320\" cy=\"110\" r=\"48\"/><line x1=\"320\" y1=\"110\" x2=\"345\" y2=\"80\"/><text x=\"285\" y=\"185\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">静电计</text><line x1=\"140\" y1=\"55\" x2=\"290\" y2=\"45\"/><line x1=\"90\" y1=\"155\" x2=\"90\" y2=\"185\"/><line x1=\"320\" y1=\"158\" x2=\"320\" y2=\"185\"/><text x=\"70\" y=\"198\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">接地</text><text x=\"300\" y=\"198\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">接地</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"90\" y1=\"45\" x2=\"90\" y2=\"155\"/><line x1=\"140\" y1=\"45\" x2=\"140\" y2=\"155\"/><text x=\"82\" y=\"38\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"132\" y=\"38\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"55\" y=\"80\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">- - -</text><text x=\"145\" y=\"80\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">+ + +</text><circle cx=\"320\" cy=\"110\" r=\"48\"/><line x1=\"320\" y1=\"110\" x2=\"345\" y2=\"80\"/><text x=\"285\" y=\"185\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">静电计</text><line x1=\"140\" y1=\"55\" x2=\"290\" y2=\"45\"/><line x1=\"90\" y1=\"155\" x2=\"90\" y2=\"185\"/><line x1=\"320\" y1=\"158\" x2=\"320\" y2=\"185\"/><text x=\"70\" y=\"198\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">接地</text><text x=\"300\" y=\"198\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">接地</text></g></svg>",
+   "id": "mock-xhs29-edongnan-2027-gaosan-physics-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs29-edongnan-2027-gaosan-physics",
+   "province": "湖北省",
+   "score": 8,
+   "source": "鄂东南2027届高三物理试卷",
+   "stem": "如图所示实验装置可用来探究影响平行板电容器的因素，其中电容器左侧极板A和静电计外壳接地，电容器右极板B与静电计金属球相连。使电容器带电后与电源断开。\n(1) 关于此实验，下列说法正确的是____；A. 静电计可以用电压表替代；B. 本实验采用的科学方法是控制变量法；C. A板与静电计的指针带的是异种电荷；D. 使用静电计的目的是测量电容器电量的变化情况。\n(2) 实验开始时给电容器充电过程中其电荷量Q、电势差U、电容C之间相互关系的图像如图所示，其中描述正确的是____。A. C-Q图为过原点斜线；B. C-Q图为双曲线；C. Q-U图为过原点斜线；D. C-Q图为水平线。\n(3) 保持B板不动，将A板向左移动，静电计指针张角____；保持AB板不动，向两板间插入陶瓷片，静电计指针张角____；（填“增大”“减小”或“不变”）",
+   "subject": "物理",
+   "tags": [
+    "电容器实验",
+    "静电计"
+   ],
+   "type": "实验题",
+   "year": 2027
+  },
+  {
+   "analysis": "自做答案（原答案公式缺失）：(2) 设A到B时间为 $t=x/v_0$，由 $y=v_{Ay}t+\\frac12gt^2$ 与 $3y=2v_{Ay}t+2gt^2$ 得 $y=gt^2$，故 $v_0=x\\sqrt{g/y}$。(3) $y=\\frac{g}{2v_0^2}x^2$，图线斜率 $0.8/0.04=20$，得 $g=40v_0^2\\approx9.6\\mathrm{m/s^2}$。",
+   "answer": "(1) A；(2) $x\\sqrt{\\frac{g}{y}}$；(3) 9.6",
+   "checkpointTags": [
+    "平抛运动的特点与分解方法",
+    "平抛的轨迹方程与射程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"220\" viewBox=\"0 0 460 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"40\" y1=\"180\" x2=\"200\" y2=\"180\"/><line x1=\"40\" y1=\"180\" x2=\"40\" y2=\"35\"/><path d=\"M40 40 Q110 55 185 170\" fill=\"none\" stroke=\"black\"/><text x=\"28\" y=\"38\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"105\" y=\"85\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"188\" y=\"178\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><line x1=\"240\" y1=\"180\" x2=\"430\" y2=\"180\"/><line x1=\"240\" y1=\"180\" x2=\"240\" y2=\"35\"/><line x1=\"240\" y1=\"180\" x2=\"410\" y2=\"55\"/><text x=\"225\" y=\"90\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">0.8</text><text x=\"335\" y=\"200\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">0.04</text><text x=\"390\" y=\"215\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">x²/m²</text><text x=\"215\" y=\"40\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">y/m</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"220\" viewBox=\"0 0 460 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"40\" y1=\"180\" x2=\"200\" y2=\"180\"/><line x1=\"40\" y1=\"180\" x2=\"40\" y2=\"35\"/><path d=\"M40 40 Q110 55 185 170\" fill=\"none\" stroke=\"black\"/><text x=\"28\" y=\"38\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"105\" y=\"85\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"188\" y=\"178\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><line x1=\"240\" y1=\"180\" x2=\"430\" y2=\"180\"/><line x1=\"240\" y1=\"180\" x2=\"240\" y2=\"35\"/><line x1=\"240\" y1=\"180\" x2=\"410\" y2=\"55\"/><text x=\"225\" y=\"90\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">0.8</text><text x=\"335\" y=\"200\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">0.04</text><text x=\"390\" y=\"215\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">x²/m²</text><text x=\"215\" y=\"40\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">y/m</text></g></svg>",
+   "id": "mock-xhs29-edongnan-2027-gaosan-physics-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs29-edongnan-2027-gaosan-physics",
+   "province": "湖北省",
+   "score": 6,
+   "source": "鄂东南2027届高三物理试卷",
+   "stem": "某实验小组用图所示装置进行“研究平抛运动”实验。\n(1) 实验操作时每次须将小球从轨道同一位置无初速度释放，目的是使小球抛出后____。A. 轨迹重合；B. 只受重力；C. 做平抛运动；D. 速度小些，便于确定位置。\n(2) 由于忘记记下小球做平抛运动的起点位置，该小组成员只能以平抛轨迹中的某点 $A$ 作为坐标原点建立坐标系，$B$、$C$ 两点的坐标分别为 $(x,y)$、$(2x,3y)$，如图所示。可求出小球做平抛运动的初速度为____。（用 $x$、$y$、重力加速度 $g$ 表示）\n(3) 另一实验小组的同学在以抛出点为坐标原点的轨迹上选取间距较大的几个点，测出其坐标，并在直角坐标系内绘出了 $y$-$x^2$ 图像，此平抛物体的初速度 $v_0=0.49\\mathrm{m/s}$，则竖直方向的加速度 $g=$____ $\\mathrm{m/s^2}$。（结果保留2位有效数字）",
+   "subject": "物理",
+   "tags": [
+    "平抛实验",
+    "图像法"
+   ],
+   "type": "实验题",
+   "year": 2027
+  },
+  {
+   "analysis": "独立求解：挡板支持力 $N=F\\sin37^\\circ=6\\mathrm{N}$，挡板摩擦力 $\\mu_2N=3\\mathrm{N}$。沿挡板方向 $F\\cos37^\\circ-\\mu_1mg-\\mu_2N=ma$，即 $8-2-3=2a$，$a=1.5\\mathrm{m/s^2}$。由 $L_{AB}=\\frac12at^2$ 得 $t=2\\mathrm{s}$。",
+   "answer": "(1) $3\\mathrm{N}$；(2) $a=1.5\\mathrm{m/s^2}$，$t=2\\mathrm{s}$",
+   "checkpointTags": [
+    "滑动摩擦力与公式 f=μN",
+    "牛顿第二定律的内容与表达式 F=ma"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"220\" viewBox=\"0 0 380 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><rect x=\"35\" y=\"30\" width=\"320\" height=\"160\" fill=\"none\" stroke=\"black\"/><line x1=\"85\" y1=\"165\" x2=\"320\" y2=\"55\"/><text x=\"325\" y=\"52\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"65\" y=\"185\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"210\" y=\"105\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">挡板</text><line x1=\"95\" y1=\"155\" x2=\"170\" y2=\"155\"/><text x=\"175\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F</text><rect x=\"60\" y=\"140\" width=\"34\" height=\"24\" fill=\"none\" stroke=\"black\" transform=\"rotate(-25 77 152)\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"220\" viewBox=\"0 0 380 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><rect x=\"35\" y=\"30\" width=\"320\" height=\"160\" fill=\"none\" stroke=\"black\"/><line x1=\"85\" y1=\"165\" x2=\"320\" y2=\"55\"/><text x=\"325\" y=\"52\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"65\" y=\"185\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"210\" y=\"105\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">挡板</text><line x1=\"95\" y1=\"155\" x2=\"170\" y2=\"155\"/><text x=\"175\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F</text><rect x=\"60\" y=\"140\" width=\"34\" height=\"24\" fill=\"none\" stroke=\"black\" transform=\"rotate(-25 77 152)\"/></g></svg>",
+   "id": "mock-xhs29-edongnan-2027-gaosan-physics-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs29-edongnan-2027-gaosan-physics",
+   "province": "湖北省",
+   "score": 12,
+   "source": "鄂东南2027届高三物理试卷",
+   "stem": "在一水平桌面上有一竖直挡板，在水平桌面上紧靠挡板的 $A$ 端，放有一质量为 $m$ 的静止物体，物体可视为质点。现对物体施加一水平力 $F$，$F$ 与挡板的夹角 $\\theta=37^\\circ$，其俯视图如图所示。已知，物体与桌面的摩擦系数 $\\mu_1=0.1$，物体与挡板的摩擦系数 $\\mu_2=0.5$，$F=10\\mathrm{N}$，挡板两端的水平长 $L_{AB}=3\\mathrm{m}$，物体质量 $2\\mathrm{kg}$。取 $g=10\\mathrm{m/s^2}$。求：(1) 物体与挡板的摩擦力大小。(2) 物体的加速度大小和从A运动到B端的时间。",
+   "subject": "物理",
+   "tags": [
+    "摩擦力",
+    "牛顿第二定律"
+   ],
+   "type": "计算题",
+   "year": 2027
+  },
+  {
+   "analysis": "独立求解：(1) 静止传送带上减速加速度 $a=g\\sin\\theta+\\mu g\\cos\\theta$，$v_0^2=2aL$ 得 $a=8\\mathrm{m/s^2}$，$\\mu=0.25$。(2) 传送带向上运行。工件速度大于带速时减速加速度 $8\\mathrm{m/s^2}$，小于带速时摩擦力向上、减速加速度 $g\\sin\\theta-\\mu g\\cos\\theta=4\\mathrm{m/s^2}$。最小初速度 $u$ 满足 $\\frac{u^2-v_1^2}{2\\times8}+\\frac{v_1^2}{2\\times4}=L$，得 $u=8\\mathrm{m/s}$。两阶段相对位移分别为 $1\\mathrm{m}$、$2\\mathrm{m}$，摩擦力 $\\mu mg\\cos\\theta=4\\mathrm{N}$，热量 $Q=4\\times3=12\\mathrm{J}$。",
+   "answer": "(1) $\\mu=0.25$；(2) 最小速度 $8\\mathrm{m/s}$，热量 $12\\mathrm{J}$",
+   "checkpointTags": [
+    "传送带模型初步",
+    "滑动摩擦力与公式 f=μN",
+    "牛顿第二定律的内容与表达式 F=ma"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"70\" y1=\"190\" x2=\"300\" y2=\"70\"/><line x1=\"70\" y1=\"165\" x2=\"300\" y2=\"45\"/><circle cx=\"70\" cy=\"178\" r=\"22\"/><circle cx=\"300\" cy=\"58\" r=\"22\"/><rect x=\"85\" y=\"130\" width=\"42\" height=\"30\" fill=\"none\" stroke=\"black\" transform=\"rotate(-37 106 145)\"/><line x1=\"120\" y1=\"120\" x2=\"160\" y2=\"95\"/><text x=\"140\" y=\"105\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">v₀</text><line x1=\"300\" y1=\"58\" x2=\"300\" y2=\"195\" stroke-dasharray=\"5 4\"/><text x=\"308\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">h</text><text x=\"180\" y=\"205\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">θ</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"70\" y1=\"190\" x2=\"300\" y2=\"70\"/><line x1=\"70\" y1=\"165\" x2=\"300\" y2=\"45\"/><circle cx=\"70\" cy=\"178\" r=\"22\"/><circle cx=\"300\" cy=\"58\" r=\"22\"/><rect x=\"85\" y=\"130\" width=\"42\" height=\"30\" fill=\"none\" stroke=\"black\" transform=\"rotate(-37 106 145)\"/><line x1=\"120\" y1=\"120\" x2=\"160\" y2=\"95\"/><text x=\"140\" y=\"105\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">v₀</text><line x1=\"300\" y1=\"58\" x2=\"300\" y2=\"195\" stroke-dasharray=\"5 4\"/><text x=\"308\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">h</text><text x=\"180\" y=\"205\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">θ</text></g></svg>",
+   "id": "mock-xhs29-edongnan-2027-gaosan-physics-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs29-edongnan-2027-gaosan-physics",
+   "province": "湖北省",
+   "score": 16,
+   "source": "鄂东南2027届高三物理试卷",
+   "stem": "如图所示，两端距离 $L=5\\mathrm{m}$ 的传送带与水平面的夹角 $\\theta=37^\\circ$。若传送带静止时，工件以 $v_0=4\\sqrt5\\mathrm{m/s}$ 滑上传送带，刚好能从传送带底端滑到顶端。现传送带在电动机的带动下，始终保持 $v_1=4\\mathrm{m/s}$ 的速率顺时针方向运行，一质量 $m=2\\mathrm{kg}$ 的工件（可看做质点）以某一速度滑上传送带的底端，取 $g=10\\mathrm{m/s^2}$。求：(1) 工件与传送带间的动摩擦因数。(2) 若工件能从底端滑上顶端，求工件滑上传送带底端的最小速度和此速度下工件与传送带摩擦产生的热量。",
+   "subject": "物理",
+   "tags": [
+    "传送带",
+    "摩擦生热"
+   ],
+   "type": "计算题",
+   "year": 2027
+  },
+  {
+   "analysis": "独立求解：(1) 下落时间 $t=\\sqrt{2\\times5/10}=1\\mathrm{s}$，$v=13/1=13\\mathrm{m/s}$。(2) $OB=12\\mathrm{m}$，$12=13\\times1-\\frac12a\\times1^2$ 得水平加速度 $a=2\\mathrm{m/s^2}$，$qE=ma$ 得 $E=2\\mathrm{N/C}$。(3) 两球加速度相同，以第一球为参考系第二球匀速运动，相对速度须沿 $BA$ 方向。$\\overrightarrow{BA}$ 方向单位向量为 $(-12/13,5/13)$，第二球速度最小时与相对速度垂直，解得速度大小 $5\\mathrm{m/s}$、相对速度大小 $12\\mathrm{m/s}$。相遇时间不超过第一球落地时间 $1\\mathrm{s}$，故 $AP\\le12\\mathrm{m}$；$AB=13\\mathrm{m}$，$PB\\ge1\\mathrm{m}$，最近 $1\\mathrm{m}$。",
+   "answer": "(1) $13\\mathrm{m/s}$；(2) $2\\mathrm{N/C}$；(3) 最小速度 $5\\mathrm{m/s}$，$P$ 距 $B$ 最近 $1\\mathrm{m}$",
+   "checkpointTags": [
+    "平抛运动的特点与分解方法",
+    "带电粒子在组合场（重力+电场）中的曲线运动定性分析",
+    "类平抛运动的分解方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"230\" viewBox=\"0 0 400 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"60\" y1=\"45\" x2=\"60\" y2=\"190\"/><line x1=\"60\" y1=\"190\" x2=\"370\" y2=\"190\"/><line x1=\"60\" y1=\"45\" x2=\"285\" y2=\"190\"/><text x=\"45\" y=\"42\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"45\" y=\"208\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"280\" y=\"208\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"355\" y=\"208\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"230\" viewBox=\"0 0 400 230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"60\" y1=\"45\" x2=\"60\" y2=\"190\"/><line x1=\"60\" y1=\"190\" x2=\"370\" y2=\"190\"/><line x1=\"60\" y1=\"45\" x2=\"285\" y2=\"190\"/><text x=\"45\" y=\"42\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"45\" y=\"208\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><text x=\"280\" y=\"208\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"355\" y=\"208\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text></g></svg>",
+   "id": "mock-xhs29-edongnan-2027-gaosan-physics-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs29-edongnan-2027-gaosan-physics",
+   "province": "湖北省",
+   "score": 18,
+   "source": "鄂东南2027届高三物理试卷",
+   "stem": "如图所示，在距地面高度为 $5\\mathrm{m}$ 的 $A$ 点以速度 $v$ 水平向右抛出一质量为 $0.1\\mathrm{kg}$ 的可视为质点的小球。小球抛出后落在距 $O$ 点 $13\\mathrm{m}$ 远的水平地面上的 $C$ 点。$O$ 点在 $A$ 点正下方，空气阻力不计，取 $g=10\\mathrm{m/s^2}$。\n(1) 求小球抛出时的初速度 $v$；\n(2) 现在在小球运动空间中加一水平向左的匀强电场，并让小球带正电荷，电荷量为 $q=0.1\\mathrm{C}$。小球仍以速度 $v$ 水平抛出，抛出后落在 $B$ 点。$BC$ 在同一水平直线上相距 $1\\mathrm{m}$。求电场强度的大小。\n(3) 在第2问的情景中，若有另一完全相同（质量，电荷量相同）的带电小球，从 $A$、$B$ 连线上的某一点 $P$ 同时向某一方向抛出，若两球能在空中相遇，求该球抛出的最小速度，以及以此速度抛出时，$P$ 点距 $B$ 点的最近距离。",
+   "subject": "物理",
+   "tags": [
+    "平抛运动",
+    "匀强电场",
+    "相对运动"
+   ],
+   "type": "计算题",
+   "year": 2027
+  }
+ ]
+}

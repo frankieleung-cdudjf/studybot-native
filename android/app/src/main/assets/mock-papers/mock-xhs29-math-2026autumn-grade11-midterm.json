@@ -1,0 +1,544 @@
+{
+ "answerNote": "f101-f112：题目4页+参考答案8页；逐题独立求解与原答案双验一致（选择题C C B A D B C D AC ACD ABD，填空2、√3、2√2）。卷面未印时长，按高中数学卷常规120分钟记。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs29-math-2026autumn-grade11-midterm",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "化为 $x^2=-16y$，$2p=16$，焦点到准线距离为 $p=8$。原答案 C，独立复核一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "圆锥曲线中的焦点、准线问题"
+   ],
+   "id": "mock-xhs29-math-2026autumn-grade11-midterm-1",
+   "no": "1",
+   "options": [
+    "A. $-8$",
+    "B. $-\\frac1{32}$",
+    "C. $8$",
+    "D. $32$"
+   ],
+   "paperId": "mock-xhs29-math-2026autumn-grade11-midterm",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年秋期高中二年级期中质量评估数学试题",
+   "stem": "抛物线 $y=-\\frac1{16}x^2$ 的焦点到准线的距离为",
+   "subject": "数学",
+   "tags": [
+    "抛物线的定义与标准方程",
+    "圆锥曲线中的焦点、准线问题",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "$A,B,D$ 都在直线 $y=-2x$ 上，$C$ 不在。原答案 C，一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "斜率公式与倾斜角的范围",
+    "两条直线的交点与位置关系判定"
+   ],
+   "id": "mock-xhs29-math-2026autumn-grade11-midterm-2",
+   "no": "2",
+   "options": [
+    "A. $A(-1,2)$",
+    "B. $B(1,-2)$",
+    "C. $C(0,4)$",
+    "D. $D(0,0)$"
+   ],
+   "paperId": "mock-xhs29-math-2026autumn-grade11-midterm",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年秋期高中二年级期中质量评估数学试题",
+   "stem": "已知四点 $A(-1,2),B(1,-2),C(0,4),D(0,0)$ 中只有三点在直线 $l$ 上，则不在直线 $l$ 上的点是",
+   "subject": "数学",
+   "tags": [
+    "斜率公式与倾斜角的范围",
+    "两条直线的交点与位置关系判定",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "半短轴 $b=3$、半长轴 $a=5$，椭圆上点到中心距离介于 $b$ 与 $a$ 之间。原答案 B，一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "椭圆的定义与标准方程"
+   ],
+   "id": "mock-xhs29-math-2026autumn-grade11-midterm-3",
+   "no": "3",
+   "options": [
+    "A. $[1,5]$",
+    "B. $[3,5]$",
+    "C. $[4,9]$",
+    "D. $[1,9]$"
+   ],
+   "paperId": "mock-xhs29-math-2026autumn-grade11-midterm",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年秋期高中二年级期中质量评估数学试题",
+   "stem": "若点 $P$ 为椭圆 $C:\\frac{x^2}{25}+\\frac{y^2}{9}=1$ 上的一点，则 $|OP|$ 的范围为",
+   "subject": "数学",
+   "tags": [
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "椭圆的定义与标准方程",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "圆心 $(1,3)$，半径 $\\sqrt5$，$|OC|=\\sqrt{10}$，$|OA|=\\sqrt{|OC|^2-r^2}=\\sqrt5$。原答案 A，一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "圆的切线问题",
+    "点与圆的位置关系"
+   ],
+   "id": "mock-xhs29-math-2026autumn-grade11-midterm-4",
+   "no": "4",
+   "options": [
+    "A. $\\sqrt5$",
+    "B. $\\sqrt{10}$",
+    "C. $2\\sqrt5$",
+    "D. $2\\sqrt{10}$"
+   ],
+   "paperId": "mock-xhs29-math-2026autumn-grade11-midterm",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年秋期高中二年级期中质量评估数学试题",
+   "stem": "过原点 $O$ 作圆 $C:(x-1)^2+(y-3)^2=5$ 的一条切线 $OA$，记一个切点为 $A$，则 $|OA|=$",
+   "subject": "数学",
+   "tags": [
+    "圆的切线问题",
+    "点与圆的位置关系",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "$p=4$，焦点弦长 $|AB|=x_A+x_B+p=2\\times3+4=10$。原答案 D，一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "焦点弦与焦半径公式",
+    "直线与抛物线的位置关系初步"
+   ],
+   "id": "mock-xhs29-math-2026autumn-grade11-midterm-5",
+   "no": "5",
+   "options": [
+    "A. $5$",
+    "B. $7$",
+    "C. $8$",
+    "D. $10$"
+   ],
+   "paperId": "mock-xhs29-math-2026autumn-grade11-midterm",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年秋期高中二年级期中质量评估数学试题",
+   "stem": "过抛物线 $y^2=8x$ 的焦点 $F$ 的直线 $l$ 与抛物线相交于 $A,B$ 两点，若线段 $AB$ 的中点 $M(3,y_0)$，则 $|AB|=$",
+   "subject": "数学",
+   "tags": [
+    "焦点弦与焦半径公式",
+    "直线与抛物线的位置关系初步",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "$F_1(0,\\sqrt3),F_2(0,-\\sqrt3)$。直线竖直时面积为 $0$；否则设 $y=kx+\\sqrt3$，与椭圆联立得 $\\left(1+\\frac{k^2}{4}\\right)x^2+\\frac{\\sqrt3k}{2}x-\\frac14=0$。由坐标行列式面积 $S=\\sqrt3|x_A-x_B|$，$|x_A-x_B|=\\frac{\\sqrt{k^2+1}}{1+\\frac{k^2}{4}}$，故 $S^2=\\frac{48(k^2+1)}{(k^2+4)^2}\\le4$（等价于 $(k^2-2)^2\\ge0$），最大值 $2$。原答案 B，一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "椭圆的焦点三角形",
+    "弦长与三角形面积问题",
+    "范围与最值问题"
+   ],
+   "id": "mock-xhs29-math-2026autumn-grade11-midterm-6",
+   "no": "6",
+   "options": [
+    "A. $\\sqrt3$",
+    "B. $2$",
+    "C. $2\\sqrt3$",
+    "D. $4$"
+   ],
+   "paperId": "mock-xhs29-math-2026autumn-grade11-midterm",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年秋期高中二年级期中质量评估数学试题",
+   "stem": "已知 $F_2$ 为椭圆 $\\frac{y^2}{4}+x^2=1$ 的下焦点，过上焦点 $F_1$ 的直线交椭圆于 $A,B$ 两点，则 $\\triangle F_2AB$ 的面积的最大值为",
+   "subject": "数学",
+   "tags": [
+    "椭圆的焦点三角形",
+    "弦长与三角形面积问题",
+    "范围与最值问题",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "双曲线在 $P$ 处的切线平分 $\\angle F_1PF_2$。切线方程 $2x-\\frac{3y}{3}=1$，即 $2x-y=1$，横截距 $\\frac12$。原答案 C，一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "圆锥曲线定义的应用（最值、转化）"
+   ],
+   "id": "mock-xhs29-math-2026autumn-grade11-midterm-7",
+   "no": "7",
+   "options": [
+    "A. $-1$",
+    "B. $-\\frac12$",
+    "C. $\\frac12$",
+    "D. $1$"
+   ],
+   "paperId": "mock-xhs29-math-2026autumn-grade11-midterm",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年秋期高中二年级期中质量评估数学试题",
+   "stem": "已知双曲线 $C:x^2-\\frac{y^2}{3}=1$ 的左、右焦点分别为 $F_1,F_2$，点 $P(2,3)$，则 $\\angle F_1PF_2$ 的角平分线的横截距为",
+   "subject": "数学",
+   "tags": [
+    "双曲线的定义与标准方程",
+    "圆锥曲线定义的应用（最值、转化）",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "作 $PH\\perp x$ 轴于 $H$，设 $|PH|=m$，由斜率得 $|F_1H|=\\frac{9m}{\\sqrt{15}},|F_2H|=\\frac{3m}{\\sqrt{15}}$，$|PF_1|=\\frac{4\\sqrt{10}m}{5},|PF_2|=\\frac{2\\sqrt{10}m}{5}$。$e=\\frac{2c}{2a}=\\frac{|F_1F_2|}{|PF_1|+|PF_2|}=\\frac{\\sqrt6}{3}$。原答案 D，一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "椭圆的焦点三角形",
+    "离心率的求值与范围问题"
+   ],
+   "id": "mock-xhs29-math-2026autumn-grade11-midterm-8",
+   "no": "8",
+   "options": [
+    "A. $\\frac13$",
+    "B. $\\frac{\\sqrt3}{3}$",
+    "C. $\\frac23$",
+    "D. $\\frac{\\sqrt6}{3}$"
+   ],
+   "paperId": "mock-xhs29-math-2026autumn-grade11-midterm",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年秋期高中二年级期中质量评估数学试题",
+   "stem": "已知 $F_1,F_2$ 分别为椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$（$a>b>0$）的左、右焦点，若椭圆 $C$ 上存在点 $P$ 满足 $k_{PF_1}=\\frac{\\sqrt{15}}{9},k_{PF_2}=-\\frac{\\sqrt{15}}{3}$，则椭圆的离心率为",
+   "subject": "数学",
+   "tags": [
+    "椭圆的焦点三角形",
+    "离心率的求值与范围问题",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "$a=0$ 时 $l$ 水平，A 对；定点为 $(0,2)$，B 错；距离 $\\frac{|3a+4|}{\\sqrt{a^2+1}}\\le5$，C 对；$l\\parallel m$ 时 $a=-\\frac12$，两线为 $x+2y-4=0$ 与 $x+2y+1=0$，距离 $\\sqrt5$，D 错。原答案 AC，一致。",
+   "answer": "AC",
+   "checkpointTags": [
+    "含参直线的过定点问题",
+    "两点间距离与点到直线的距离",
+    "两条平行直线间的距离"
+   ],
+   "id": "mock-xhs29-math-2026autumn-grade11-midterm-9",
+   "no": "9",
+   "options": [
+    "A. 存在 $a\\in\\mathbf R$，使得 $l\\parallel x$ 轴",
+    "B. 直线 $l$ 恒过定点 $A(2,0)$",
+    "C. 点 $P(3,-2)$ 到直线 $l$ 的距离的最大值为 $5$",
+    "D. 若直线 $m:x+2y+1=0$，当 $l\\parallel m$ 时，$l$ 与 $m$ 间的距离为 $\\frac{\\sqrt5}{5}$"
+   ],
+   "paperId": "mock-xhs29-math-2026autumn-grade11-midterm",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年秋期高中二年级期中质量评估数学试题",
+   "stem": "已知直线 $l:ax-y+2=0$，则",
+   "subject": "数学",
+   "tags": [
+    "含参直线的过定点问题",
+    "两点间距离与点到直线的距离",
+    "两条平行直线间的距离",
+    "多项选择"
+   ],
+   "type": "多项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "A 由圆的一般方程条件得；B 中 $|A|>|B|$，长轴在 $y$ 轴，焦点在 $y$ 轴，B 错；C、D 由标准方程形式得。原答案 ACD，一致。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "圆的一般方程",
+    "椭圆的定义与标准方程",
+    "双曲线的定义与标准方程",
+    "抛物线的定义与标准方程"
+   ],
+   "id": "mock-xhs29-math-2026autumn-grade11-midterm-10",
+   "no": "10",
+   "options": [
+    "A. 当 $A=B,D^2+E^2-4AF>0$ 时，曲线 $C$ 是一个圆",
+    "B. 当 $A<B<0,D=E=0,F>0$ 时，曲线 $C$ 是中心在坐标原点，焦点在 $x$ 轴上的椭圆",
+    "C. 当曲线 $C$ 是中心在坐标原点，焦点在坐标轴上的双曲线时，$AB<0,D=E=0,F\\ne0$",
+    "D. 当曲线 $C$ 是顶点在坐标原点，焦点在 $x$ 轴正半轴上的抛物线时，$A=E=F=0,BD<0$"
+   ],
+   "paperId": "mock-xhs29-math-2026autumn-grade11-midterm",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年秋期高中二年级期中质量评估数学试题",
+   "stem": "已知曲线 $C:Ax^2+By^2+Dx+Ey+F=0$（$A,B$ 不全为 $0$），则",
+   "subject": "数学",
+   "tags": [
+    "圆的一般方程",
+    "椭圆的定义与标准方程",
+    "双曲线的定义与标准方程",
+    "抛物线的定义与标准方程",
+    "多项选择"
+   ],
+   "type": "多项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "方程只含 $x^2,y^2$ 且 $x,y\\ne0$，A、B 对。$\\frac1{x^2}+\\frac1{y^2}=1$ 蕴含 $x^2+y^2\\ge4$，到原点距离不小于 $2$，C 错。第一象限内 $x+y=4$ 与曲线有两交点，由对称性共 $8$ 个，D 对。原答案 ABD，一致。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "圆锥曲线的统一性质与对照表"
+   ],
+   "id": "mock-xhs29-math-2026autumn-grade11-midterm-11",
+   "no": "11",
+   "options": [
+    "A. 曲线 $C$ 关于坐标原点对称，关于 $x$ 轴和 $y$ 轴对称",
+    "B. 曲线 $C$ 与 $x$ 轴和 $y$ 轴均不相交",
+    "C. 曲线 $C$ 上存在到坐标原点的距离小于 $2$ 的点",
+    "D. 曲线 $C$ 与曲线 $|x|+|y|=4$ 恰有 $8$ 个不同的交点"
+   ],
+   "paperId": "mock-xhs29-math-2026autumn-grade11-midterm",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年秋期高中二年级期中质量评估数学试题",
+   "stem": "已知曲线 $C:x^{-2}+y^{-2}=1$，则",
+   "subject": "数学",
+   "tags": [
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "圆锥曲线的统一性质与对照表",
+    "多项选择"
+   ],
+   "type": "多项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "$C_1$ 圆心 $(2,-1)$ 半径 $3$，$C_2$ 圆心 $(-3,2)$ 半径 $5$，圆心距 $\\sqrt{34}$ 介于半径差 $2$ 与半径和 $8$ 之间，两圆相交，公切线 $2$ 条。原答案 $2$，一致。",
+   "answer": "2",
+   "checkpointTags": [
+    "圆与圆的位置关系",
+    "圆的一般方程"
+   ],
+   "id": "mock-xhs29-math-2026autumn-grade11-midterm-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs29-math-2026autumn-grade11-midterm",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年秋期高中二年级期中质量评估数学试题",
+   "stem": "已知圆 $C_1:(x-2)^2+(y+1)^2=9$，圆 $C_2:x^2+y^2+6x-4y-12=0$，则圆 $C_1$ 和圆 $C_2$ 的公切线的条数为________。",
+   "subject": "数学",
+   "tags": [
+    "圆与圆的位置关系",
+    "圆的一般方程",
+    "填空"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "渐近线斜率绝对值 $\\frac ba=\\sqrt2$，$e=\\sqrt{1+\\frac{b^2}{a^2}}=\\sqrt3$。原答案 $\\sqrt3$，一致。",
+   "answer": "$\\sqrt3$",
+   "checkpointTags": [
+    "双曲线的几何性质与渐近线",
+    "离心率与渐近线的互求"
+   ],
+   "id": "mock-xhs29-math-2026autumn-grade11-midterm-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs29-math-2026autumn-grade11-midterm",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年秋期高中二年级期中质量评估数学试题",
+   "stem": "直线 $l:y=-\\sqrt2(x+1)$ 与双曲线 $C:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$ 的一条渐近线平行，则双曲线 $C$ 的离心率为________。",
+   "subject": "数学",
+   "tags": [
+    "双曲线的几何性质与渐近线",
+    "离心率与渐近线的互求",
+    "填空"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "切点弦 $AB$ 方程为 $by=2(x+a)$，斜率 $\\frac2b$；$k_{OP}=\\frac ba$，由乘积 $-1$ 得 $a=-2$，$R(2,0)$。求得 $Q\\left(\\frac8{b^2+4},\\frac{-4b}{b^2+4}\\right)$，$\\frac{|PQ|}{|QR|}=\\frac{b^2+8}{2|b|}\\ge2\\sqrt2$，$b=\\pm2\\sqrt2$ 时取等。原答案 $2\\sqrt2$，一致。",
+   "answer": "$2\\sqrt2$",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "直线与圆锥曲线联立与韦达定理",
+    "定点问题"
+   ],
+   "id": "mock-xhs29-math-2026autumn-grade11-midterm-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs29-math-2026autumn-grade11-midterm",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年秋期高中二年级期中质量评估数学试题",
+   "stem": "抛物线 $C:y^2=4x$，过点 $P(a,b)$ 可作直线 $PA,PB$ 分别与抛物线 $C$ 相切于点 $A,B$。若 $k_{OP}k_{AB}=-1$，且直线 $AB$ 分别与直线 $PO,x$ 轴交于点 $Q,R$，则 $\\frac{|PQ|}{|QR|}$ 的最小值为________。",
+   "subject": "数学",
+   "tags": [
+    "抛物线的定义与标准方程",
+    "直线与圆锥曲线联立与韦达定理",
+    "定点问题",
+    "填空"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) 设 $l:-x+2y+C=0$，过 $P$ 得 $C=-3$。(2) 设 $A(a,0),B(0,b)$，$a<0<b$，截距式 $\\frac xa+\\frac yb=1$ 过 $P$ 得 $-\\frac1a+\\frac1b=1$，面积 $\\frac12(-ab)=2$，解得 $a=-2,b=2$，直线 $x-y+2=0$。与原答案一致。",
+   "answer": "(1) $x-2y+3=0$；(2) $x-y+2=0$",
+   "checkpointTags": [
+    "两条直线平行与垂直的斜率关系",
+    "直线方程的五种形式"
+   ],
+   "id": "mock-xhs29-math-2026autumn-grade11-midterm-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs29-math-2026autumn-grade11-midterm",
+   "province": "全国",
+   "score": 13,
+   "source": "2026年秋期高中二年级期中质量评估数学试题",
+   "stem": "已知直线 $l$ 过点 $P(-1,1)$。(1)若直线 $l$ 与直线 $l_1:2x+y+3=0$ 垂直，求直线 $l$ 的方程；(2)若直线 $l$ 与 $x$ 轴的负半轴交于点 $A$，与 $y$ 轴的正半轴交于点 $B$，且 $\\triangle AOB$ 的面积为 $2$，求直线 $l$ 的方程。",
+   "subject": "数学",
+   "tags": [
+    "两条直线平行与垂直的斜率关系",
+    "直线方程的五种形式",
+    "解答"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) 设 $P(x,y)$，半径既为 $|PF|$ 又为到 $y$ 轴距离 $|x|$，$\\sqrt{(x-2)^2+y^2}=|x|$，化简得 $y^2=4x-4$。(2) 设直线 $x=my+2$，与曲线联立得 $y^2-4my-4=0$，$y_1+y_2=4m,y_1y_2=-4$。$k_{OA}+k_{OB}=\\frac{y_1}{x_1}+\\frac{y_2}{x_2}=\\frac{2my_1y_2+2(y_1+y_2)}{x_1x_2}=0$，故 $OA,OB$ 倾斜角互补，$\\angle AOF=\\angle BOF$。与原答案一致。",
+   "answer": "(1) $y^2=4x-4$；(2) 见解析",
+   "checkpointTags": [
+    "求轨迹方程（定义法、直接法、相关点法）",
+    "直线与圆锥曲线联立与韦达定理"
+   ],
+   "id": "mock-xhs29-math-2026autumn-grade11-midterm-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs29-math-2026autumn-grade11-midterm",
+   "province": "全国",
+   "score": 15,
+   "source": "2026年秋期高中二年级期中质量评估数学试题",
+   "stem": "动圆 $P$ 过点 $F(2,0)$，且与 $y$ 轴相切。(1)求圆心 $P$ 的轨迹 $C$ 的方程；(2)过 $F(2,0)$ 的直线 $l$ 交曲线 $C$ 于 $A,B$ 两点，求证：$\\angle AOF=\\angle BOF$。",
+   "subject": "数学",
+   "tags": [
+    "求轨迹方程（定义法、直接法、相关点法）",
+    "直线与圆锥曲线联立与韦达定理",
+    "解答"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) 三点都在 $x^2+y^2=4$ 上。(2)(i) 设 $M(x,y)$，则 $P(x,2y)$，代入圆得 $\\frac{x^2}{4}+y^2=1$。(ii) $F_1$ 为椭圆左焦点，右焦点 $F_2(\\sqrt3,0)$，$|MF_1|+|MF_2|=4$。圆 $C_3$ 圆心为 $MF_1$ 中点，$C_1$ 为 $F_1F_2$ 中点，中位线得圆心距 $=2-\\frac{|MF_1|}{2}$，等于两圆半径之差，故相内切。与原答案一致。",
+   "answer": "(1) $x^2+y^2=4$；(2)(i) $\\frac{x^2}{4}+y^2=1$；(ii) 相内切",
+   "checkpointTags": [
+    "圆的标准方程",
+    "求轨迹方程（定义法、直接法、相关点法）",
+    "圆与圆的位置关系",
+    "椭圆的定义与标准方程"
+   ],
+   "id": "mock-xhs29-math-2026autumn-grade11-midterm-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs29-math-2026autumn-grade11-midterm",
+   "province": "全国",
+   "score": 15,
+   "source": "2026年秋期高中二年级期中质量评估数学试题",
+   "stem": "已知点 $A(0,2),B(\\sqrt3,1),C(-\\sqrt3,1)$。(1)求 $\\triangle ABC$ 的外接圆 $C_1$ 的标准方程；(2)设 $P$ 是圆 $C_1$ 上的动点，作 $PH\\perp x$ 轴于点 $H$，点 $M$ 为 $PH$ 的中点。(i)求点 $M$ 的轨迹 $C_2$ 的标准方程；(ii)设 $F_1(-\\sqrt3,0)$，以 $MF_1$ 为直径作圆 $C_3$，请判断圆 $C_3$ 与圆 $C_1$ 的位置关系，并证明。",
+   "subject": "数学",
+   "tags": [
+    "圆的标准方程",
+    "求轨迹方程（定义法、直接法、相关点法）",
+    "圆与圆的位置关系",
+    "椭圆的定义与标准方程",
+    "解答"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) $a^2+b^2=3$，$\\frac ba=\\frac{\\sqrt2}{2}$，得 $a^2=2,b^2=1$。(2) 设 $l:x=my-\\sqrt3$，联立得 $(m^2-2)y^2-2\\sqrt3my+1=0$，$y_1+y_2=\\frac{2\\sqrt3m}{m^2-2},y_1y_2=\\frac1{m^2-2}$。由向量关系 $(1+\\lambda)y_1=(1+\\mu)y_2=\\frac{\\sqrt3}{m}$，得 $2+\\lambda+\\mu=\\frac{\\sqrt3}{m}\\cdot\\frac{y_1+y_2}{y_1y_2}=6$，$\\lambda+\\mu=4$。(3) 面积条件得 $2|y_1|=|y_2|$，结合象限 $2y_1+y_2=0$。与韦达定理联立得 $m=\\frac{\\sqrt2}{5}$（另一值舍去），直线 $x=\\frac{\\sqrt2}{5}y-\\sqrt3$。与原答案一致。",
+   "answer": "(1) $\\frac{x^2}{2}-y^2=1$；(2) $4$；(3) $5x-\\sqrt2y+5\\sqrt3=0$",
+   "checkpointTags": [
+    "双曲线的几何性质与渐近线",
+    "直线与圆锥曲线联立与韦达定理",
+    "定值问题"
+   ],
+   "id": "mock-xhs29-math-2026autumn-grade11-midterm-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs29-math-2026autumn-grade11-midterm",
+   "province": "全国",
+   "score": 17,
+   "source": "2026年秋期高中二年级期中质量评估数学试题",
+   "stem": "已知双曲线 $C$ 的左焦点为 $F(-\\sqrt3,0)$，渐近线方程为 $y=\\pm\\frac{\\sqrt2}{2}x$，过 $F$ 的直线 $l$ 交双曲线 $C$ 于 $A,B$ 两点。(1)求双曲线 $C$ 的标准方程；(2)若直线 $l$ 交 $y$ 轴于 $N$，且 $\\overrightarrow{NA}=\\lambda\\overrightarrow{AF},\\overrightarrow{NB}=\\mu\\overrightarrow{BF}$，求 $\\lambda+\\mu$；(3)若点 $A$ 在第二象限，点 $B$ 在第三象限，且 $2S_{\\triangle OFA}=S_{\\triangle OFB}$，求直线 $l$ 的方程。",
+   "subject": "数学",
+   "tags": [
+    "双曲线的几何性质与渐近线",
+    "直线与圆锥曲线联立与韦达定理",
+    "定值问题",
+    "解答"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) 设动圆半径 $R$，$|PF_1|=R+1,|PF_2|=3-R$，和为 $4>|F_1F_2|$，轨迹为椭圆 $a=2,c=1,b^2=3$，$x=-2$ 时 $R=0$ 舍去。(2) 设 $A(x_1,y_1),B(x_2,y_2)$，由 $AF_2$ 与椭圆联立求得 $C\\left(\\frac{5x_1-8}{2x_1-5},\\frac{3y_1}{2x_1-5}\\right)$，同理 $D$。设 $AB:y=k_1(x+1)$，代入斜率公式得 $k_2=\\frac73k_1$，$\\frac{k_1}{k_2}=\\frac37$。直线 $CD$ 与 $x$ 轴交点横坐标恒为 $\\frac{13}{7}$；$AB$ 斜率不存在时单独验算亦过该点。与原答案一致。",
+   "answer": "(1) $\\frac{x^2}{4}+\\frac{y^2}{3}=1$（$x\\ne-2$）；(2)(i) $\\frac37$；(ii) 定点 $\\left(\\frac{13}{7},0\\right)$",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "直线与圆锥曲线联立与韦达定理",
+    "定点问题",
+    "定值问题"
+   ],
+   "id": "mock-xhs29-math-2026autumn-grade11-midterm-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs29-math-2026autumn-grade11-midterm",
+   "province": "全国",
+   "score": 17,
+   "source": "2026年秋期高中二年级期中质量评估数学试题",
+   "stem": "已知圆 $F_1:(x+1)^2+y^2=1$ 和圆 $F_2:(x-1)^2+y^2=9$，动圆 $P$ 与圆 $F_1$ 相外切，与圆 $F_2$ 相内切，记圆心 $P$ 的轨迹为曲线 $\\Gamma$。(1)求 $\\Gamma$ 的方程；(2)过 $F_1$ 的直线交曲线 $\\Gamma$ 于 $A,B$ 两点，连接 $AF_2$ 交曲线 $\\Gamma$ 于 $C$，$BF_2$ 交曲线 $\\Gamma$ 于 $D$。(i)若直线 $AB$ 的斜率为 $k_1$，直线 $CD$ 的斜率为 $k_2$，求 $\\frac{k_1}{k_2}$；(ii)求证：直线 $CD$ 经过定点，并求出定点坐标。",
+   "subject": "数学",
+   "tags": [
+    "椭圆的定义与标准方程",
+    "直线与圆锥曲线联立与韦达定理",
+    "定点问题",
+    "定值问题",
+    "解答"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

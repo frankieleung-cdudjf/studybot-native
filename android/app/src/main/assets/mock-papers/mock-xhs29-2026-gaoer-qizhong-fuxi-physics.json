@@ -1,0 +1,440 @@
+{
+ "answerNote": "原卷附参考答案，逐题独立求解双验一致；无省份/分值信息，省份填全国、分值分配为推定明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "独立求解与原答案一致：运动一周动量、动能均不变，动量变化量为零，由动量定理合外力冲量为零。",
+   "answer": "B",
+   "checkpointTags": [
+    "动量的矢量性与瞬时性",
+    "动量定理的内容与应用流程"
+   ],
+   "id": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics-1",
+   "no": "1",
+   "options": [
+    "A. 任意时刻动量始终保持不变",
+    "B. 合外力的冲量为零",
+    "C. 动量改变量大小为2mv",
+    "D. 动能变化量为 $\\frac{mv²}{2}$"
+   ],
+   "paperId": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "2026年高二上学期期中考前复习卷（物理）",
+   "stem": "质量为 $m$ 的物体以速率 $v$ 做匀速圆周运动，则运动一周（　）",
+   "subject": "物理",
+   "tags": [
+    "动量",
+    "冲量"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：$R_B=\\frac{0.6}{0.3}=2\\Omega$；电流0.3A时A电压1.8V，$R_A=6\\Omega$，等于该点与原点连线斜率而非切线斜率；A电阻随电流增大而增大。",
+   "answer": "C",
+   "checkpointTags": [
+    "非线性元件的 U-I 图像",
+    "由曲线求某电压下灯丝电阻"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"240\" viewBox=\"0 0 340 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"55\" y1=\"200\" x2=\"310\" y2=\"200\"/><line x1=\"55\" y1=\"200\" x2=\"55\" y2=\"25\"/><path d=\"M55 200 Q170 185 205 70 Q215 45 225 30\" fill=\"none\" stroke=\"black\"/><path d=\"M55 200 L300 135\" fill=\"none\" stroke=\"black\"/><line x1=\"205\" y1=\"200\" x2=\"205\" y2=\"70\" stroke-dasharray=\"5 4\"/><line x1=\"55\" y1=\"70\" x2=\"205\" y2=\"70\" stroke-dasharray=\"5 4\"/><line x1=\"55\" y1=\"140\" x2=\"205\" y2=\"140\" stroke-dasharray=\"5 4\"/><text x=\"20\" y=\"75\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">1.8</text><text x=\"20\" y=\"145\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">0.6</text><text x=\"190\" y=\"220\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">0.3 I/A</text><text x=\"230\" y=\"45\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"300\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"60\" y=\"35\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">U/V</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"240\" viewBox=\"0 0 340 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"55\" y1=\"200\" x2=\"310\" y2=\"200\"/><line x1=\"55\" y1=\"200\" x2=\"55\" y2=\"25\"/><path d=\"M55 200 Q170 185 205 70 Q215 45 225 30\" fill=\"none\" stroke=\"black\"/><path d=\"M55 200 L300 135\" fill=\"none\" stroke=\"black\"/><line x1=\"205\" y1=\"200\" x2=\"205\" y2=\"70\" stroke-dasharray=\"5 4\"/><line x1=\"55\" y1=\"70\" x2=\"205\" y2=\"70\" stroke-dasharray=\"5 4\"/><line x1=\"55\" y1=\"140\" x2=\"205\" y2=\"140\" stroke-dasharray=\"5 4\"/><text x=\"20\" y=\"75\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">1.8</text><text x=\"20\" y=\"145\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">0.6</text><text x=\"190\" y=\"220\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">0.3 I/A</text><text x=\"230\" y=\"45\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"300\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"60\" y=\"35\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">U/V</text></g></svg>",
+   "id": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics-2",
+   "no": "2",
+   "options": [
+    "A. A导体的电阻随着电流的增大而减小",
+    "B. B导体的电阻是3Ω",
+    "C. 当电流为0.3A时，A导体的电阻是6Ω",
+    "D. 当电流为0.3A时，A导体的电阻等于图像在该点切线的斜率"
+   ],
+   "paperId": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "2026年高二上学期期中考前复习卷（物理）",
+   "stem": "A、B导体的伏安特性曲线如图实线所示，下列判断正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "伏安特性曲线"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：由轨迹弯曲方向知场强方向由内向外，$\u000barphi_b>\u000barphi_a$，故M点电势、电势能较高，动能较小；N处等势面较密，场强和加速度较大。",
+   "answer": "C",
+   "checkpointTags": [
+    "等势面的疏密与场强大小",
+    "由等势面判断场强方向、电势高低与做功",
+    "轨迹、电场线、等势面综合判断题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"220\" viewBox=\"0 0 420 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><ellipse cx=\"205\" cy=\"105\" rx=\"185\" ry=\"88\" fill=\"none\" stroke=\"black\"/><ellipse cx=\"213\" cy=\"105\" rx=\"147\" ry=\"69\" fill=\"none\" stroke=\"black\"/><ellipse cx=\"221\" cy=\"105\" rx=\"109\" ry=\"50\" fill=\"none\" stroke=\"black\"/><ellipse cx=\"229\" cy=\"105\" rx=\"71\" ry=\"31\" fill=\"none\" stroke=\"black\"/><path d=\"M35 195 Q205 120 375 195\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"6 5\"/><circle cx=\"110\" cy=\"168\" r=\"5\"/><circle cx=\"305\" cy=\"168\" r=\"5\"/><text x=\"25\" y=\"110\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">a</text><text x=\"75\" y=\"110\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">b</text><text x=\"125\" y=\"110\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">c</text><text x=\"175\" y=\"110\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">d</text><text x=\"100\" y=\"195\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">M</text><text x=\"298\" y=\"195\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">N</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"220\" viewBox=\"0 0 420 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><ellipse cx=\"205\" cy=\"105\" rx=\"185\" ry=\"88\" fill=\"none\" stroke=\"black\"/><ellipse cx=\"213\" cy=\"105\" rx=\"147\" ry=\"69\" fill=\"none\" stroke=\"black\"/><ellipse cx=\"221\" cy=\"105\" rx=\"109\" ry=\"50\" fill=\"none\" stroke=\"black\"/><ellipse cx=\"229\" cy=\"105\" rx=\"71\" ry=\"31\" fill=\"none\" stroke=\"black\"/><path d=\"M35 195 Q205 120 375 195\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"6 5\"/><circle cx=\"110\" cy=\"168\" r=\"5\"/><circle cx=\"305\" cy=\"168\" r=\"5\"/><text x=\"25\" y=\"110\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">a</text><text x=\"75\" y=\"110\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">b</text><text x=\"125\" y=\"110\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">c</text><text x=\"175\" y=\"110\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">d</text><text x=\"100\" y=\"195\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">M</text><text x=\"298\" y=\"195\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">N</text></g></svg>",
+   "id": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics-3",
+   "no": "3",
+   "options": [
+    "A. 正点电荷经过M点时的加速度大于经过N点时的加速度",
+    "B. 正点电荷经过M点时的动能大于经过N点时的动能",
+    "C. 正点电荷经过M点时的电势能大于经过N点时的电势能",
+    "D. 沿虚线轨迹看，从M点到N点电场的电势逐渐增大"
+   ],
+   "paperId": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "2026年高二上学期期中考前复习卷（物理）",
+   "stem": "某带电体产生电场的等差等势面分布如图中实线所示，虚线是正点电荷仅在此电场作用下的运动轨迹，$M$、$N$ 点是正点电荷运动轨迹与等势面 $b$、$a$ 的交点，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "等势面",
+    "电势能"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：串联电流相等；电阻比为2∶1，电压比为2∶1；由 $I=neSv$ 得速率比为2∶1。",
+   "answer": "D",
+   "checkpointTags": [
+    "电流微观表达式 I=nqSv 及应用",
+    "电阻定律 R=ρL/S 的定量计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"250\" viewBox=\"0 0 380 250\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"70\" y1=\"60\" x2=\"130\" y2=\"60\"/><line x1=\"230\" y1=\"60\" x2=\"310\" y2=\"60\"/><line x1=\"310\" y1=\"60\" x2=\"310\" y2=\"105\"/><line x1=\"310\" y1=\"165\" x2=\"310\" y2=\"200\"/><line x1=\"310\" y1=\"200\" x2=\"195\" y2=\"200\"/><line x1=\"165\" y1=\"200\" x2=\"70\" y2=\"200\"/><line x1=\"70\" y1=\"200\" x2=\"70\" y2=\"60\"/><rect x=\"130\" y=\"54\" width=\"100\" height=\"12\" fill=\"#ddd\"/><rect x=\"298\" y=\"105\" width=\"24\" height=\"60\" fill=\"#bbb\"/><line x1=\"180\" y1=\"188\" x2=\"180\" y2=\"212\"/><line x1=\"168\" y1=\"194\" x2=\"168\" y2=\"206\"/><line x1=\"165\" y1=\"200\" x2=\"168\" y2=\"200\"/><line x1=\"180\" y1=\"200\" x2=\"195\" y2=\"200\"/><line x1=\"245\" y1=\"60\" x2=\"275\" y2=\"60\"/><polyline points=\"266.7,63.4 275,60 266.7,56.6\" fill=\"none\"/><text x=\"252\" y=\"48\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">I</text><text x=\"172\" y=\"42\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"140\" y=\"88\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">S</text><text x=\"330\" y=\"140\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"328\" y=\"162\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">2S</text><text x=\"150\" y=\"232\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">电源</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"250\" viewBox=\"0 0 380 250\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"70\" y1=\"60\" x2=\"130\" y2=\"60\"/><line x1=\"230\" y1=\"60\" x2=\"310\" y2=\"60\"/><line x1=\"310\" y1=\"60\" x2=\"310\" y2=\"105\"/><line x1=\"310\" y1=\"165\" x2=\"310\" y2=\"200\"/><line x1=\"310\" y1=\"200\" x2=\"195\" y2=\"200\"/><line x1=\"165\" y1=\"200\" x2=\"70\" y2=\"200\"/><line x1=\"70\" y1=\"200\" x2=\"70\" y2=\"60\"/><rect x=\"130\" y=\"54\" width=\"100\" height=\"12\" fill=\"#ddd\"/><rect x=\"298\" y=\"105\" width=\"24\" height=\"60\" fill=\"#bbb\"/><line x1=\"180\" y1=\"188\" x2=\"180\" y2=\"212\"/><line x1=\"168\" y1=\"194\" x2=\"168\" y2=\"206\"/><line x1=\"165\" y1=\"200\" x2=\"168\" y2=\"200\"/><line x1=\"180\" y1=\"200\" x2=\"195\" y2=\"200\"/><line x1=\"245\" y1=\"60\" x2=\"275\" y2=\"60\"/><polyline points=\"266.7,63.4 275,60 266.7,56.6\" fill=\"none\"/><text x=\"252\" y=\"48\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">I</text><text x=\"172\" y=\"42\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"140\" y=\"88\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">S</text><text x=\"330\" y=\"140\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"328\" y=\"162\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">2S</text><text x=\"150\" y=\"232\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">电源</text></g></svg>",
+   "id": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics-4",
+   "no": "4",
+   "options": [
+    "A. 金属导线A、B中通过的电流之比为1∶2",
+    "B. 金属导线A、B两端的电压之比为1∶1",
+    "C. 金属导线A、B中自由电子定向移动的速率之比为1∶2",
+    "D. 金属导线A、B中自由电子定向移动的速率之比为2∶1"
+   ],
+   "paperId": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "2026年高二上学期期中考前复习卷（物理）",
+   "stem": "如图所示，长度和材料均相同且粗细均匀的金属导线A、B串联在电路中。已知金属导线A、B单位体积内的自由电子数相等，横截面积之比为1∶2。当金属导线A、B中有电流通过时，下列说法正确的是（　）。",
+   "subject": "物理",
+   "tags": [
+    "电流微观表达式",
+    "电阻定律"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：跳离A时 $m_0v_0+m_1v_A=0$，$v_A=-0.4\\mathrm{m/s}$；跳上B后共同速度 $0.4\\mathrm{m/s}$，B车动能增量 $0.64\\mathrm{J}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "动量守恒定律的内容与表达式",
+    "多物体系统的动量守恒"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"430\" height=\"250\" viewBox=\"0 0 430 250\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"30\" y1=\"205\" x2=\"400\" y2=\"205\"/><line x1=\"36\" y1=\"205\" x2=\"29\" y2=\"214\"/><line x1=\"54\" y1=\"205\" x2=\"47\" y2=\"214\"/><line x1=\"72\" y1=\"205\" x2=\"65\" y2=\"214\"/><line x1=\"90\" y1=\"205\" x2=\"83\" y2=\"214\"/><line x1=\"108\" y1=\"205\" x2=\"101\" y2=\"214\"/><line x1=\"126\" y1=\"205\" x2=\"119\" y2=\"214\"/><line x1=\"144\" y1=\"205\" x2=\"137\" y2=\"214\"/><line x1=\"162\" y1=\"205\" x2=\"155\" y2=\"214\"/><line x1=\"180\" y1=\"205\" x2=\"173\" y2=\"214\"/><line x1=\"198\" y1=\"205\" x2=\"191\" y2=\"214\"/><line x1=\"216\" y1=\"205\" x2=\"209\" y2=\"214\"/><line x1=\"234\" y1=\"205\" x2=\"227\" y2=\"214\"/><line x1=\"252\" y1=\"205\" x2=\"245\" y2=\"214\"/><line x1=\"270\" y1=\"205\" x2=\"263\" y2=\"214\"/><line x1=\"288\" y1=\"205\" x2=\"281\" y2=\"214\"/><line x1=\"306\" y1=\"205\" x2=\"299\" y2=\"214\"/><line x1=\"324\" y1=\"205\" x2=\"317\" y2=\"214\"/><line x1=\"342\" y1=\"205\" x2=\"335\" y2=\"214\"/><line x1=\"360\" y1=\"205\" x2=\"353\" y2=\"214\"/><line x1=\"378\" y1=\"205\" x2=\"371\" y2=\"214\"/><line x1=\"396\" y1=\"205\" x2=\"389\" y2=\"214\"/><rect x=\"70\" y=\"150\" width=\"110\" height=\"38\"/><circle cx=\"95\" cy=\"198\" r=\"11\"/><circle cx=\"155\" cy=\"198\" r=\"11\"/><rect x=\"270\" y=\"150\" width=\"110\" height=\"38\"/><circle cx=\"295\" cy=\"198\" r=\"11\"/><circle cx=\"355\" cy=\"198\" r=\"11\"/><circle cx=\"125\" cy=\"112\" r=\"13\"/><line x1=\"125\" y1=\"125\" x2=\"125\" y2=\"150\"/><line x1=\"125\" y1=\"135\" x2=\"105\" y2=\"148\"/><line x1=\"125\" y1=\"135\" x2=\"148\" y2=\"128\"/><line x1=\"150\" y1=\"112\" x2=\"225\" y2=\"112\"/><polyline points=\"216.7,115.4 225,112 216.7,108.6\" fill=\"none\"/><text x=\"172\" y=\"100\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">v₀</text><path d=\"M145 125 Q225 78 300 145\" fill=\"none\" stroke-dasharray=\"5 4\"/><text x=\"105\" y=\"172\" font-size=\"17\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A 车</text><text x=\"305\" y=\"172\" font-size=\"17\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B 车</text><text x=\"88\" y=\"232\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">m₁=10 kg</text><text x=\"288\" y=\"232\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">m₂=8 kg</text><text x=\"70\" y=\"100\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">机器人 m₀</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"430\" height=\"250\" viewBox=\"0 0 430 250\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"30\" y1=\"205\" x2=\"400\" y2=\"205\"/><line x1=\"36\" y1=\"205\" x2=\"29\" y2=\"214\"/><line x1=\"54\" y1=\"205\" x2=\"47\" y2=\"214\"/><line x1=\"72\" y1=\"205\" x2=\"65\" y2=\"214\"/><line x1=\"90\" y1=\"205\" x2=\"83\" y2=\"214\"/><line x1=\"108\" y1=\"205\" x2=\"101\" y2=\"214\"/><line x1=\"126\" y1=\"205\" x2=\"119\" y2=\"214\"/><line x1=\"144\" y1=\"205\" x2=\"137\" y2=\"214\"/><line x1=\"162\" y1=\"205\" x2=\"155\" y2=\"214\"/><line x1=\"180\" y1=\"205\" x2=\"173\" y2=\"214\"/><line x1=\"198\" y1=\"205\" x2=\"191\" y2=\"214\"/><line x1=\"216\" y1=\"205\" x2=\"209\" y2=\"214\"/><line x1=\"234\" y1=\"205\" x2=\"227\" y2=\"214\"/><line x1=\"252\" y1=\"205\" x2=\"245\" y2=\"214\"/><line x1=\"270\" y1=\"205\" x2=\"263\" y2=\"214\"/><line x1=\"288\" y1=\"205\" x2=\"281\" y2=\"214\"/><line x1=\"306\" y1=\"205\" x2=\"299\" y2=\"214\"/><line x1=\"324\" y1=\"205\" x2=\"317\" y2=\"214\"/><line x1=\"342\" y1=\"205\" x2=\"335\" y2=\"214\"/><line x1=\"360\" y1=\"205\" x2=\"353\" y2=\"214\"/><line x1=\"378\" y1=\"205\" x2=\"371\" y2=\"214\"/><line x1=\"396\" y1=\"205\" x2=\"389\" y2=\"214\"/><rect x=\"70\" y=\"150\" width=\"110\" height=\"38\"/><circle cx=\"95\" cy=\"198\" r=\"11\"/><circle cx=\"155\" cy=\"198\" r=\"11\"/><rect x=\"270\" y=\"150\" width=\"110\" height=\"38\"/><circle cx=\"295\" cy=\"198\" r=\"11\"/><circle cx=\"355\" cy=\"198\" r=\"11\"/><circle cx=\"125\" cy=\"112\" r=\"13\"/><line x1=\"125\" y1=\"125\" x2=\"125\" y2=\"150\"/><line x1=\"125\" y1=\"135\" x2=\"105\" y2=\"148\"/><line x1=\"125\" y1=\"135\" x2=\"148\" y2=\"128\"/><line x1=\"150\" y1=\"112\" x2=\"225\" y2=\"112\"/><polyline points=\"216.7,115.4 225,112 216.7,108.6\" fill=\"none\"/><text x=\"172\" y=\"100\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">v₀</text><path d=\"M145 125 Q225 78 300 145\" fill=\"none\" stroke-dasharray=\"5 4\"/><text x=\"105\" y=\"172\" font-size=\"17\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A 车</text><text x=\"305\" y=\"172\" font-size=\"17\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B 车</text><text x=\"88\" y=\"232\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">m₁=10 kg</text><text x=\"288\" y=\"232\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">m₂=8 kg</text><text x=\"70\" y=\"100\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">机器人 m₀</text></g></svg>",
+   "id": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics-5",
+   "no": "5",
+   "options": [
+    "A. 机器人跳离A车后，A车的速度大小为 $0.4\\mathrm{m/s}$",
+    "B. 机器人跳离A车后，A车的速度大小为 $\\frac16\\mathrm{m/s}$",
+    "C. 机器人跳上B车后与B车一起运动的速度大小为 $0.5\\mathrm{m/s}$",
+    "D. 机器人跳上B车的过程中，对B车所做的功为0.6J"
+   ],
+   "paperId": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "2026年高二上学期期中考前复习卷（物理）",
+   "stem": "如图所示，A和B两小车静止在光滑的水平面上，质量分别为 $m_1=10\\mathrm{kg}$，$m_2=8\\mathrm{kg}$，A车上有一质量为 $m_0=2\\mathrm{kg}$ 的机器人，相对地面以 $v_0=2\\mathrm{m/s}$ 的水平速度向右跳上B车，并与B车相对静止（不考虑空气阻力）。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "动量守恒"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：A上移间距增大电容减小；闭合时电压不变静电计张角不变；断开后减小正对面积使电压增大，P点电势升高；断开后改变间距时板间场强不变，油滴仍静止。",
+   "answer": "D",
+   "checkpointTags": [
+    "平行板电容器的决定式 C=εrS/(4πkd)",
+    "两类基本情形（始终接电源 U 不变 / 充电后断开 Q 不变）",
+    "带电液滴/小球在板间的平衡（密立根实验思想）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"220\" viewBox=\"0 0 380 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"130\" y1=\"70\" x2=\"260\" y2=\"70\"/><line x1=\"130\" y1=\"115\" x2=\"260\" y2=\"115\"/><text x=\"265\" y=\"75\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"265\" y=\"120\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><circle cx=\"195\" cy=\"92\" r=\"5\"/><text x=\"170\" y=\"95\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">P</text><line x1=\"195\" y1=\"115\" x2=\"195\" y2=\"155\"/><text x=\"180\" y=\"175\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">接地</text><circle cx=\"60\" cy=\"95\" r=\"32\"/><text x=\"30\" y=\"155\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">静电计</text><line x1=\"60\" y1=\"63\" x2=\"195\" y2=\"63\"/><line x1=\"260\" y1=\"70\" x2=\"320\" y2=\"70\"/><line x1=\"320\" y1=\"70\" x2=\"320\" y2=\"115\"/><line x1=\"320\" y1=\"115\" x2=\"195\" y2=\"115\"/><text x=\"325\" y=\"95\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">E</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"220\" viewBox=\"0 0 380 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"130\" y1=\"70\" x2=\"260\" y2=\"70\"/><line x1=\"130\" y1=\"115\" x2=\"260\" y2=\"115\"/><text x=\"265\" y=\"75\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"265\" y=\"120\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><circle cx=\"195\" cy=\"92\" r=\"5\"/><text x=\"170\" y=\"95\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">P</text><line x1=\"195\" y1=\"115\" x2=\"195\" y2=\"155\"/><text x=\"180\" y=\"175\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">接地</text><circle cx=\"60\" cy=\"95\" r=\"32\"/><text x=\"30\" y=\"155\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">静电计</text><line x1=\"60\" y1=\"63\" x2=\"195\" y2=\"63\"/><line x1=\"260\" y1=\"70\" x2=\"320\" y2=\"70\"/><line x1=\"320\" y1=\"70\" x2=\"320\" y2=\"115\"/><line x1=\"320\" y1=\"115\" x2=\"195\" y2=\"115\"/><text x=\"325\" y=\"95\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">E</text></g></svg>",
+   "id": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics-6",
+   "no": "6",
+   "options": [
+    "A. 若将A极板向上平移一小段距离，平行板电容器的电容将变大",
+    "B. 若将B极板向左平移一小段距离，静电计指针张角变小",
+    "C. 若断开电键S，再将B极板向右平移一小段距离，P点电势将降低",
+    "D. 若断开电键S，再将A极板向下平移一小段距离，则带电油滴仍保持静止状态"
+   ],
+   "paperId": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "2026年高二上学期期中考前复习卷（物理）",
+   "stem": "如图所示，两极板水平放置的平行板电容器与电动势为 $E$ 的直流电源连接，下极板接地，静电计外壳接地。闭合电键S时，一带电的油滴恰好静止于电容器中的 $P$ 点。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "平行板电容器",
+    "动态分析"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：共同速度 $4\\mathrm{m/s}$，由动量守恒得 $M=2\\mathrm{kg}$；损失机械能 $24\\mathrm{J}$，相对位移 $6\\mathrm{m}$，木板至少长 $6\\mathrm{m}$；A减速时间 $2\\mathrm{s}$，位移 $10\\mathrm{m}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "滑块—木板模型",
+    "动量守恒定律的内容与表达式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"220\" viewBox=\"0 0 460 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"35\" y1=\"150\" x2=\"250\" y2=\"150\"/><rect x=\"45\" y=\"128\" width=\"190\" height=\"20\" fill=\"none\" stroke=\"black\"/><rect x=\"45\" y=\"108\" width=\"24\" height=\"20\" fill=\"none\" stroke=\"black\"/><text x=\"45\" y=\"100\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A v0</text><text x=\"215\" y=\"140\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B 甲</text><line x1=\"300\" y1=\"180\" x2=\"445\" y2=\"180\"/><line x1=\"300\" y1=\"180\" x2=\"300\" y2=\"30\"/><line x1=\"300\" y1=\"55\" x2=\"370\" y2=\"95\"/><line x1=\"300\" y1=\"160\" x2=\"370\" y2=\"95\"/><line x1=\"370\" y1=\"95\" x2=\"440\" y2=\"95\"/><text x=\"275\" y=\"60\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">6</text><text x=\"275\" y=\"100\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">4</text><text x=\"320\" y=\"80\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"320\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"435\" y=\"195\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">t/s 乙</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"220\" viewBox=\"0 0 460 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"35\" y1=\"150\" x2=\"250\" y2=\"150\"/><rect x=\"45\" y=\"128\" width=\"190\" height=\"20\" fill=\"none\" stroke=\"black\"/><rect x=\"45\" y=\"108\" width=\"24\" height=\"20\" fill=\"none\" stroke=\"black\"/><text x=\"45\" y=\"100\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A v0</text><text x=\"215\" y=\"140\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B 甲</text><line x1=\"300\" y1=\"180\" x2=\"445\" y2=\"180\"/><line x1=\"300\" y1=\"180\" x2=\"300\" y2=\"30\"/><line x1=\"300\" y1=\"55\" x2=\"370\" y2=\"95\"/><line x1=\"300\" y1=\"160\" x2=\"370\" y2=\"95\"/><line x1=\"370\" y1=\"95\" x2=\"440\" y2=\"95\"/><text x=\"275\" y=\"60\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">6</text><text x=\"275\" y=\"100\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">4</text><text x=\"320\" y=\"80\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><text x=\"320\" y=\"150\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><text x=\"435\" y=\"195\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">t/s 乙</text></g></svg>",
+   "id": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics-7",
+   "no": "7",
+   "options": [
+    "A. 长木板的质量M=1kg",
+    "B. A、B组成的系统损失的机械能为12J",
+    "C. 长木板长度至少为4m",
+    "D. 从A开始滑上B到A、B刚好共速，A通过的位移大小为10m"
+   ],
+   "paperId": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "2026年高二上学期期中考前复习卷（物理）",
+   "stem": "如图甲所示，光滑水平面上放着长木板B，质量 $m=4\\mathrm{kg}$ 的木块A以速度 $v_0=6\\mathrm{m/s}$ 滑上原来静止的长木板B的上表面，A、B之间的动摩擦因数 $\\mu=0.1$。之后，A、B的速度随时间变化情况如图乙所示，重力加速度 $g=10\\mathrm{m/s^2}$。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "滑块木板",
+    "动量守恒"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：前1s冲量 $3\\mathrm{N\\cdot s}$，速度 $0.6\\mathrm{m/s}$；2s末速度 $0.8\\mathrm{m/s}$，比值3∶4；做功等于动能增量 $1.6\\mathrm{J}$。",
+   "answer": "AC",
+   "checkpointTags": [
+    "变力的冲量与 F-t 图像",
+    "动量定理的内容与应用流程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"240\" viewBox=\"0 0 340 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"55\" y1=\"200\" x2=\"310\" y2=\"200\"/><line x1=\"55\" y1=\"200\" x2=\"55\" y2=\"25\"/><line x1=\"55\" y1=\"55\" x2=\"155\" y2=\"55\"/><line x1=\"155\" y1=\"55\" x2=\"155\" y2=\"155\"/><line x1=\"155\" y1=\"155\" x2=\"255\" y2=\"155\"/><line x1=\"255\" y1=\"155\" x2=\"255\" y2=\"200\" stroke-dasharray=\"5 4\"/><text x=\"25\" y=\"60\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">3</text><text x=\"25\" y=\"160\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">1</text><text x=\"145\" y=\"220\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">1</text><text x=\"245\" y=\"220\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">2 t/s</text><text x=\"60\" y=\"35\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F/N</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"240\" viewBox=\"0 0 340 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"55\" y1=\"200\" x2=\"310\" y2=\"200\"/><line x1=\"55\" y1=\"200\" x2=\"55\" y2=\"25\"/><line x1=\"55\" y1=\"55\" x2=\"155\" y2=\"55\"/><line x1=\"155\" y1=\"55\" x2=\"155\" y2=\"155\"/><line x1=\"155\" y1=\"155\" x2=\"255\" y2=\"155\"/><line x1=\"255\" y1=\"155\" x2=\"255\" y2=\"200\" stroke-dasharray=\"5 4\"/><text x=\"25\" y=\"60\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">3</text><text x=\"25\" y=\"160\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">1</text><text x=\"145\" y=\"220\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">1</text><text x=\"245\" y=\"220\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">2 t/s</text><text x=\"60\" y=\"35\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">F/N</text></g></svg>",
+   "id": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics-8",
+   "no": "8",
+   "options": [
+    "A. 冰壶第1s末的速度大小为 $0.6\\mathrm{m/s}$",
+    "B. 力 $F$ 前1s内的冲量大小为 $0.6\\mathrm{N\\cdot s}$",
+    "C. 冰壶第1s末与第2s末速度大小之比为3∶4",
+    "D. 前2s内运动员对冰壶做的功为0.9J"
+   ],
+   "paperId": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高二上学期期中考前复习卷（物理）",
+   "stem": "冰壶比赛是冬奥会上一个备受关注的项目，运动员需要先给冰壶一个初速度，使冰壶沿着冰面达到指定区域，若某次比赛过程冰面可视为光滑，质量为 $5\\mathrm{kg}$ 的冰壶（可视为质点）静止于光滑水平面上。从 $t=0$ 时刻开始，冰壶受到运动员的水平外力 $F$ 作用，外力 $F$ 随时间变化的关系如图所示。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "动量定理",
+    "F-t图像"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：OA为3A挡、OB为0.6A挡、OC为5V挡；联立量程方程得 $R_1=0.2\\Omega$、$R_2=0.8\\Omega$、$R_3=7.5\\Omega$。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "电表量程与内阻的直接计算题",
+    "并联分流公式及应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"200\" viewBox=\"0 0 460 200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"60\" y1=\"150\" x2=\"60\" y2=\"60\"/><line x1=\"60\" y1=\"60\" x2=\"330\" y2=\"60\"/><circle cx=\"195\" cy=\"60\" r=\"20\"/><text x=\"188\" y=\"66\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">G</text><line x1=\"60\" y1=\"150\" x2=\"330\" y2=\"150\"/><rect x=\"95\" y=\"138\" width=\"55\" height=\"24\" fill=\"none\" stroke=\"black\"/><rect x=\"185\" y=\"138\" width=\"55\" height=\"24\" fill=\"none\" stroke=\"black\"/><rect x=\"355\" y=\"138\" width=\"55\" height=\"24\" fill=\"none\" stroke=\"black\"/><text x=\"105\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">R₁</text><text x=\"195\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">R₂</text><text x=\"365\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">R₃</text><line x1=\"330\" y1=\"150\" x2=\"355\" y2=\"150\"/><line x1=\"410\" y1=\"150\" x2=\"435\" y2=\"150\"/><line x1=\"60\" y1=\"150\" x2=\"60\" y2=\"180\"/><text x=\"55\" y=\"197\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><line x1=\"170\" y1=\"150\" x2=\"170\" y2=\"180\"/><text x=\"165\" y=\"197\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><line x1=\"330\" y1=\"150\" x2=\"330\" y2=\"180\"/><text x=\"325\" y=\"197\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><line x1=\"435\" y1=\"150\" x2=\"435\" y2=\"180\"/><text x=\"430\" y=\"197\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"200\" viewBox=\"0 0 460 200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"60\" y1=\"150\" x2=\"60\" y2=\"60\"/><line x1=\"60\" y1=\"60\" x2=\"330\" y2=\"60\"/><circle cx=\"195\" cy=\"60\" r=\"20\"/><text x=\"188\" y=\"66\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">G</text><line x1=\"60\" y1=\"150\" x2=\"330\" y2=\"150\"/><rect x=\"95\" y=\"138\" width=\"55\" height=\"24\" fill=\"none\" stroke=\"black\"/><rect x=\"185\" y=\"138\" width=\"55\" height=\"24\" fill=\"none\" stroke=\"black\"/><rect x=\"355\" y=\"138\" width=\"55\" height=\"24\" fill=\"none\" stroke=\"black\"/><text x=\"105\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">R₁</text><text x=\"195\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">R₂</text><text x=\"365\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">R₃</text><line x1=\"330\" y1=\"150\" x2=\"355\" y2=\"150\"/><line x1=\"410\" y1=\"150\" x2=\"435\" y2=\"150\"/><line x1=\"60\" y1=\"150\" x2=\"60\" y2=\"180\"/><text x=\"55\" y=\"197\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><line x1=\"170\" y1=\"150\" x2=\"170\" y2=\"180\"/><text x=\"165\" y=\"197\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><line x1=\"330\" y1=\"150\" x2=\"330\" y2=\"180\"/><text x=\"325\" y=\"197\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><line x1=\"435\" y1=\"150\" x2=\"435\" y2=\"180\"/><text x=\"430\" y=\"197\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text></g></svg>",
+   "id": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics-9",
+   "no": "9",
+   "options": [
+    "A. 当使用OB接线柱时，该电表是量程为0～0.6A的电流表",
+    "B. 当使用OC接线柱时，该电表是量程为0～5V的电压表",
+    "C. $R_1=0.8\\Omega$",
+    "D. $R_3=7.5\\Omega$"
+   ],
+   "paperId": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高二上学期期中考前复习卷（物理）",
+   "stem": "将一个小量程的电流表（内阻为 $5\\Omega$，量程为 $100\\mathrm{mA}$）改装成三个量程的电表：①量程为0～0.6A的电流表；②量程为0～3A的电流表；③量程为0～5V的电压表，电路图如下图所示。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "电表改装"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：加速后速度 $\\sqrt{2eU_1/m}$；偏转角正切 $\\frac{U_2L}{2U_1d}$；离开偏转电场速度平方为 $\\frac{2eU_1}{m}+\\frac{eU_2^2L^2}{2md^2U_1}$；由动能定理末动能为 $eU_1+\\frac{eU_2^2L^2}{4d^2U_1}$。",
+   "answer": "BD",
+   "checkpointTags": [
+    "示波管中电子的加速（为偏转做准备）",
+    "偏转角 tanθ=qUL/(mdv₀²) 与速度反向延长线过水平位移中点",
+    "先加速后偏转的综合计算（y 与加速电压、偏转电压的关系）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"225\" viewBox=\"0 0 460 225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><rect x=\"35\" y=\"95\" width=\"55\" height=\"50\"/><text x=\"28\" y=\"88\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">电子枪</text><circle cx=\"62\" cy=\"120\" r=\"4\" fill=\"black\"/><line x1=\"120\" y1=\"85\" x2=\"120\" y2=\"155\"/><line x1=\"155\" y1=\"85\" x2=\"155\" y2=\"155\"/><text x=\"112\" y=\"78\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">U₁</text><text x=\"100\" y=\"178\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">加速电场</text><line x1=\"205\" y1=\"88\" x2=\"320\" y2=\"88\"/><line x1=\"205\" y1=\"152\" x2=\"320\" y2=\"152\"/><text x=\"205\" y=\"78\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">偏转极板 L</text><text x=\"238\" y=\"178\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">偏转电压 U₂</text><line x1=\"332\" y1=\"88\" x2=\"332\" y2=\"152\"/><polyline points=\"328.6,143.7 332,152 335.4,143.7\" fill=\"none\"/><text x=\"340\" y=\"124\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">d</text><line x1=\"415\" y1=\"55\" x2=\"415\" y2=\"185\"/><line x1=\"415\" y1=\"55\" x2=\"428\" y2=\"65\"/><line x1=\"415\" y1=\"185\" x2=\"428\" y2=\"175\"/><text x=\"398\" y=\"208\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">荧光屏</text><path d=\"M66 120 L205 120 Q300 122 320 138 L412 168\" fill=\"none\" stroke-dasharray=\"6 4\"/><line x1=\"160\" y1=\"120\" x2=\"195\" y2=\"120\"/><polyline points=\"186.7,123.4 195,120 186.7,116.6\" fill=\"none\"/><text x=\"168\" y=\"110\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">e</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"225\" viewBox=\"0 0 460 225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><rect x=\"35\" y=\"95\" width=\"55\" height=\"50\"/><text x=\"28\" y=\"88\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">电子枪</text><circle cx=\"62\" cy=\"120\" r=\"4\" fill=\"black\"/><line x1=\"120\" y1=\"85\" x2=\"120\" y2=\"155\"/><line x1=\"155\" y1=\"85\" x2=\"155\" y2=\"155\"/><text x=\"112\" y=\"78\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">U₁</text><text x=\"100\" y=\"178\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">加速电场</text><line x1=\"205\" y1=\"88\" x2=\"320\" y2=\"88\"/><line x1=\"205\" y1=\"152\" x2=\"320\" y2=\"152\"/><text x=\"205\" y=\"78\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">偏转极板 L</text><text x=\"238\" y=\"178\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">偏转电压 U₂</text><line x1=\"332\" y1=\"88\" x2=\"332\" y2=\"152\"/><polyline points=\"328.6,143.7 332,152 335.4,143.7\" fill=\"none\"/><text x=\"340\" y=\"124\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">d</text><line x1=\"415\" y1=\"55\" x2=\"415\" y2=\"185\"/><line x1=\"415\" y1=\"55\" x2=\"428\" y2=\"65\"/><line x1=\"415\" y1=\"185\" x2=\"428\" y2=\"175\"/><text x=\"398\" y=\"208\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">荧光屏</text><path d=\"M66 120 L205 120 Q300 122 320 138 L412 168\" fill=\"none\" stroke-dasharray=\"6 4\"/><line x1=\"160\" y1=\"120\" x2=\"195\" y2=\"120\"/><polyline points=\"186.7,123.4 195,120 186.7,116.6\" fill=\"none\"/><text x=\"168\" y=\"110\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">e</text></g></svg>",
+   "id": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics-10",
+   "no": "10",
+   "options": [
+    "A. 电子离开加速电场时速度大小为 $\\sqrt{\\frac{eU_1}{2m}}$",
+    "B. 电子离开偏转电场时速度方向和水平方向夹角的正切值为 $\\frac{U_2L}{2U_1d}$",
+    "C. 电子离开偏转电场时速度大小为 $\\sqrt{\\frac{2eU_1}{m}+\\frac{eU_2^2L^2}{md^2U_1}}$",
+    "D. 电子射到荧光屏上的动能为 $eU_1+\\frac{eU_2^2L^2}{4d^2U_1}$"
+   ],
+   "paperId": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年高二上学期期中考前复习卷（物理）",
+   "stem": "在示波管中，电子通过电子枪加速，进入偏转电极，然后射到荧光屏上。如图所示，电子的质量为 $m$（不考虑所受重力），电荷量为 $e$，电子从静止开始，经过电压为 $U_1$ 的加速电场水平加速后进入偏转电场，偏转电场中两板之间的距离为 $d$，板长为 $L$，偏转电压为 $U_2$，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "示波管",
+    "电场偏转"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：平抛时间相同，水平距离与初速度成正比，动量守恒式化为 $m_bx_{OB}=m_bx_{OA}+m_ax_{OC}$；由 $x_{OB}=v_B\\sqrt{2h/g}$ 得弹簧弹性势能 $\\frac12m_bv_B^2=\\frac{m_bgx_{OB}^2}{4h}$。",
+   "answer": "(1) AB；(2) ACD；(3) $m_bx_{OB}=m_bx_{OA}+m_ax_{OC}$；(4) $\\frac{m_bgx_{OB}^2}{4h}$",
+   "checkpointTags": [
+    "实验原理：斜槽平抛法",
+    "动量守恒定律的内容与表达式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"240\" viewBox=\"0 0 420 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"35\" y1=\"70\" x2=\"190\" y2=\"70\"/><circle cx=\"205\" cy=\"62\" r=\"9\"/><text x=\"198\" y=\"48\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">a</text><circle cx=\"120\" cy=\"62\" r=\"9\"/><text x=\"112\" y=\"48\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">b</text><path d=\"M45 62 q10 -12 20 0 q10 12 20 0\" fill=\"none\" stroke=\"black\"/><line x1=\"205\" y1=\"70\" x2=\"205\" y2=\"205\" stroke-dasharray=\"5 4\"/><line x1=\"35\" y1=\"205\" x2=\"400\" y2=\"205\"/><text x=\"195\" y=\"228\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><path d=\"M205 70 Q245 120 275 205\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"270\" y=\"228\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><path d=\"M205 70 Q275 120 305 205\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"300\" y=\"228\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><path d=\"M205 70 Q335 120 365 205\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"360\" y=\"228\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"150\" y=\"145\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">h</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"240\" viewBox=\"0 0 420 240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"35\" y1=\"70\" x2=\"190\" y2=\"70\"/><circle cx=\"205\" cy=\"62\" r=\"9\"/><text x=\"198\" y=\"48\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">a</text><circle cx=\"120\" cy=\"62\" r=\"9\"/><text x=\"112\" y=\"48\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">b</text><path d=\"M45 62 q10 -12 20 0 q10 12 20 0\" fill=\"none\" stroke=\"black\"/><line x1=\"205\" y1=\"70\" x2=\"205\" y2=\"205\" stroke-dasharray=\"5 4\"/><line x1=\"35\" y1=\"205\" x2=\"400\" y2=\"205\"/><text x=\"195\" y=\"228\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><path d=\"M205 70 Q245 120 275 205\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"270\" y=\"228\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><path d=\"M205 70 Q275 120 305 205\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"300\" y=\"228\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><path d=\"M205 70 Q335 120 365 205\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"5 4\"/><text x=\"360\" y=\"228\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><text x=\"150\" y=\"145\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">h</text></g></svg>",
+   "id": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics",
+   "province": "全国",
+   "score": 8,
+   "source": "2026年高二上学期期中考前复习卷（物理）",
+   "stem": "某同学设计了如图装置来验证碰撞过程遵循动量守恒。在离地面高度为 $h$ 的光滑水平桌面上，放置两个小球 $a$ 和 $b$。其中 $b$ 与轻弹簧紧挨着但不拴接，弹簧左侧固定，自由长度时离桌面右边缘足够远，起初弹簧被压缩一定长度并锁定。$a$ 放置于桌面边缘，球心在地面上的投影点为 $O$ 点。实验时，先将 $a$ 球移开，弹簧解除锁定，$b$ 沿桌面运动后水平飞出。再将 $a$ 放置于桌面边缘，弹簧重新锁定。解除锁定后，$b$ 球与 $a$ 球发生碰撞后，均向前水平飞出。重复实验10次。实验中，小球落点记为 $A$、$B$、$C$。\n(1) 为了验证碰撞过程遵循动量守恒，本实验中必须测量的物理量有____。（填选项前的字母）A. 小球 $a$ 的质量 $m_a$ 和小球 $b$ 的质量 $m_b$；B. 小球飞出的水平距离 $x_{OA}$、$x_{OB}$、$x_{OC}$；C. 桌面离地面的高度 $h$；D. 小球飞行的时间。\n(2) 关于本实验的实验操作，下列说法中正确的是____。（填选项前的字母）A. 重复操作时，弹簧每次被锁定的长度应相同；B. 重复操作时发现小球的落点并不完全重合，说明实验操作中出现了错误；C. 用半径尽量小的圆把10个落点圈起来，这个圆的圆心可视为小球落点的平均位置；D. 仅调节桌面的高度，桌面越高，线段 $OB$ 的长度越长。\n(3) 在实验误差允许的范围内，当所测物理量满足表达式：____，即说明碰撞过程遵循动量守恒。（用题中已测量的物理量表示）\n(4) 该同学还想探究弹簧锁定时具有的弹性势能，他测量了桌面离地面的高度 $h$，该地的重力加速度为 $g$，则弹簧锁定时具有的弹性势能 $E_p$ 为____。（用题中已测量的物理量表示）",
+   "subject": "物理",
+   "tags": [
+    "验证动量守恒",
+    "平抛"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：20分度游标卡尺读数21.50mm；螺旋测微器读数4.700mm；欧姆表读数22×10=220Ω。电阻约220Ω，电压表选3V量程V1，最大电流约13.6mA选A2；读数从零变化须分压式，选小阻值R1；比较内阻知电流表外接。",
+   "answer": "(1) 21.50；(2) 4.700；(3) 220；(4) 选电压表V1、电流表A2、滑动变阻器R1，滑动变阻器分压式接法，电流表外接（电路图见解析）",
+   "checkpointTags": [
+    "器材选择与量程匹配",
+    "误差分析之伏安法（电流表外接，相对电源）",
+    "利用多用电表欧姆挡粗测与伏安法精测的组合流程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"180\" viewBox=\"0 0 520 180\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><text x=\"30\" y=\"40\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">甲 游标卡尺: 主尺21mm, 游标第10格对齐</text><text x=\"30\" y=\"85\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">乙 螺旋测微器: 固定刻度4.5mm, 可动刻度20.0格</text><text x=\"30\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">丙 多用电表×10挡: 表盘示数22</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"180\" viewBox=\"0 0 520 180\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><text x=\"30\" y=\"40\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">甲 游标卡尺: 主尺21mm, 游标第10格对齐</text><text x=\"30\" y=\"85\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">乙 螺旋测微器: 固定刻度4.5mm, 可动刻度20.0格</text><text x=\"30\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">丙 多用电表×10挡: 表盘示数22</text></g></svg>",
+   "id": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics",
+   "province": "全国",
+   "score": 10,
+   "source": "2026年高二上学期期中考前复习卷（物理）",
+   "stem": "某同学要测量由某种新材料制成的粗细均匀的圆柱形导体的电阻率 $\\rho$，步骤如下：(1) 用游标卡尺测量其长度如图甲所示，由图甲可知其长度 $L$ 为____mm；(2) 用螺旋测微器测量其直径如图乙所示，由图乙可知其直径 $D$ 为____mm；(3) 用多用电表的电阻“×10”挡，按正确的操作步骤测此圆柱形导体的电阻，表盘的示数如图丙所示，则该电阻的阻值约为____Ω。(4) 该同学想用伏安法更精确地测量其电阻 $R$，现有的器材及其代号和规格如下：A. 待测圆柱形导体（电阻为 $R$）；B. 电流表A1（量程4mA，内阻约为50Ω）；C. 电流表A2（量程10mA，内阻约为30Ω）；D. 电压表V1（量程3V，内阻约为10kΩ）；E. 电压表V2（量程15V，内阻约为25kΩ）；F. 直流电源E（电动势4V，内阻不计）；G. 滑动变阻器R1（阻值范围0~15Ω，额定电流2.0A）；H. 滑动变阻器R2（阻值范围0~2kΩ，额定电流0.5A）；I. 开关S，导线若干。为减小实验误差，要求电表读数从零开始变化，在虚线框中画出合理的电路图并标明所选电表和滑动变阻器的符号。",
+   "subject": "物理",
+   "tags": [
+    "电阻率测量",
+    "伏安法"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：平衡时 $mg\\sin37^\\circ=qE\\cos37^\\circ$，得 $E=7.5\\times10^4\\mathrm{N/C}$。$U_{AB}=-EL\\cos37^\\circ=-4\\times10^4\\mathrm{V}$。场强减半后由动能定理 $\\frac12mv_B^2=mgL\\sin37^\\circ-\\frac12qEL\\cos37^\\circ$，得 $v_B=2\\mathrm{m/s}$。",
+   "answer": "(1) $7.5\\times10^4\\mathrm{N/C}$；(2) $-4\\times10^4\\mathrm{V}$；(3) $2\\mathrm{m/s}$",
+   "checkpointTags": [
+    "公式 U=Ed 的推导",
+    "带电粒子在电场中运动的能量问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"220\" viewBox=\"0 0 400 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"50\" y1=\"190\" x2=\"330\" y2=\"50\"/><line x1=\"40\" y1=\"70\" x2=\"330\" y2=\"70\"/><line x1=\"40\" y1=\"120\" x2=\"330\" y2=\"120\"/><line x1=\"40\" y1=\"170\" x2=\"330\" y2=\"170\"/><text x=\"70\" y=\"160\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">E</text><text x=\"90\" y=\"185\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">37° B</text><rect x=\"255\" y=\"62\" width=\"26\" height=\"20\" fill=\"none\" stroke=\"black\" transform=\"rotate(-27 268 72)\"/><text x=\"285\" y=\"95\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"220\" viewBox=\"0 0 400 220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"50\" y1=\"190\" x2=\"330\" y2=\"50\"/><line x1=\"40\" y1=\"70\" x2=\"330\" y2=\"70\"/><line x1=\"40\" y1=\"120\" x2=\"330\" y2=\"120\"/><line x1=\"40\" y1=\"170\" x2=\"330\" y2=\"170\"/><text x=\"70\" y=\"160\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">E</text><text x=\"90\" y=\"185\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">37° B</text><rect x=\"255\" y=\"62\" width=\"26\" height=\"20\" fill=\"none\" stroke=\"black\" transform=\"rotate(-27 268 72)\"/><text x=\"285\" y=\"95\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text></g></svg>",
+   "id": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "2026年高二上学期期中考前复习卷（物理）",
+   "stem": "如图所示，光滑斜面倾角为 $37^\\circ$，$A$、$B$ 两点距离 $L=\\frac23\\mathrm{m}$。一质量 $m=1\\times10^{-2}\\mathrm{kg}$、带电荷量 $q=1\\times10^{-6}\\mathrm{C}$ 的小物块置于斜面上，当加上水平向右的匀强电场时，该物体恰能静止在斜面上，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$，$g=10\\mathrm{m/s^2}$。求：(1) 该电场的电场强度大小；(2) 求 $A$、$B$ 两点间的电势差 $U_{AB}$；(3) 若电场强度变为原来的 $\\frac12$，当小物块由静止沿斜面从 $A$ 下滑至 $B$ 点时，求物块在 $B$ 处速度的大小。",
+   "subject": "物理",
+   "tags": [
+    "匀强电场",
+    "平衡",
+    "动能定理"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：A平抛时间 $\\sqrt{2h/g}=0.4\\mathrm{s}$，$v_A=1\\mathrm{m/s}$。两物块摩擦力等大反向，系统动量守恒得 $v_B=1\\mathrm{m/s}$。B滑行由动能定理 $-\\mu m_Bgx_B=-\\frac12m_Bv_B^2$，得 $\\mu=0.2$。",
+   "answer": "(1) $1\\mathrm{m/s}$；(2) $1\\mathrm{m/s}$；(3) 0.2",
+   "checkpointTags": [
+    "滑块—弹簧模型",
+    "动量守恒定律的内容与表达式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"470\" height=\"265\" viewBox=\"0 0 470 265\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"20\" y1=\"245\" x2=\"450\" y2=\"245\"/><line x1=\"26\" y1=\"245\" x2=\"19\" y2=\"254\"/><line x1=\"44\" y1=\"245\" x2=\"37\" y2=\"254\"/><line x1=\"62\" y1=\"245\" x2=\"55\" y2=\"254\"/><line x1=\"80\" y1=\"245\" x2=\"73\" y2=\"254\"/><line x1=\"98\" y1=\"245\" x2=\"91\" y2=\"254\"/><line x1=\"116\" y1=\"245\" x2=\"109\" y2=\"254\"/><line x1=\"134\" y1=\"245\" x2=\"127\" y2=\"254\"/><line x1=\"152\" y1=\"245\" x2=\"145\" y2=\"254\"/><line x1=\"170\" y1=\"245\" x2=\"163\" y2=\"254\"/><line x1=\"188\" y1=\"245\" x2=\"181\" y2=\"254\"/><line x1=\"206\" y1=\"245\" x2=\"199\" y2=\"254\"/><line x1=\"224\" y1=\"245\" x2=\"217\" y2=\"254\"/><line x1=\"242\" y1=\"245\" x2=\"235\" y2=\"254\"/><line x1=\"260\" y1=\"245\" x2=\"253\" y2=\"254\"/><line x1=\"278\" y1=\"245\" x2=\"271\" y2=\"254\"/><line x1=\"296\" y1=\"245\" x2=\"289\" y2=\"254\"/><line x1=\"314\" y1=\"245\" x2=\"307\" y2=\"254\"/><line x1=\"332\" y1=\"245\" x2=\"325\" y2=\"254\"/><line x1=\"350\" y1=\"245\" x2=\"343\" y2=\"254\"/><line x1=\"368\" y1=\"245\" x2=\"361\" y2=\"254\"/><line x1=\"386\" y1=\"245\" x2=\"379\" y2=\"254\"/><line x1=\"404\" y1=\"245\" x2=\"397\" y2=\"254\"/><line x1=\"422\" y1=\"245\" x2=\"415\" y2=\"254\"/><line x1=\"440\" y1=\"245\" x2=\"433\" y2=\"254\"/><line x1=\"150\" y1=\"95\" x2=\"430\" y2=\"95\"/><line x1=\"165\" y1=\"95\" x2=\"165\" y2=\"245\"/><line x1=\"415\" y1=\"95\" x2=\"415\" y2=\"245\"/><line x1=\"120\" y1=\"95\" x2=\"120\" y2=\"245\"/><polyline points=\"116.6,236.7 120,245 123.4,236.7\" fill=\"none\"/><text x=\"78\" y=\"175\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">h=0.8 m</text><rect x=\"152\" y=\"63\" width=\"32\" height=\"32\" fill=\"#ddd\"/><text x=\"160\" y=\"55\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><rect x=\"300\" y=\"63\" width=\"32\" height=\"32\" fill=\"#ddd\"/><text x=\"308\" y=\"55\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><path d=\"M184 79 l7.2 -9 l7.2 9 l7.2 9 l7.2 -9 l7.2 -9 l7.2 9 l7.2 9 l7.2 -9 l7.2 -9 l7.2 9 l7.2 9 l7.2 -9 l7.2 -9 l7.2 9 l7.2 9 l7.2 -9\" fill=\"none\"/><line x1=\"345\" y1=\"79\" x2=\"385\" y2=\"79\"/><polyline points=\"376.7,82.4 385,79 376.7,75.6\" fill=\"none\"/><text x=\"340\" y=\"68\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B 滑行 xB=0.25 m</text><path d=\"M152 95 Q95 130 78 238\" fill=\"none\" stroke-dasharray=\"6 4\"/><line x1=\"78\" y1=\"245\" x2=\"150\" y2=\"245\" stroke-dasharray=\"4 4\"/><text x=\"82\" y=\"232\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">xA=0.4 m</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"470\" height=\"265\" viewBox=\"0 0 470 265\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"20\" y1=\"245\" x2=\"450\" y2=\"245\"/><line x1=\"26\" y1=\"245\" x2=\"19\" y2=\"254\"/><line x1=\"44\" y1=\"245\" x2=\"37\" y2=\"254\"/><line x1=\"62\" y1=\"245\" x2=\"55\" y2=\"254\"/><line x1=\"80\" y1=\"245\" x2=\"73\" y2=\"254\"/><line x1=\"98\" y1=\"245\" x2=\"91\" y2=\"254\"/><line x1=\"116\" y1=\"245\" x2=\"109\" y2=\"254\"/><line x1=\"134\" y1=\"245\" x2=\"127\" y2=\"254\"/><line x1=\"152\" y1=\"245\" x2=\"145\" y2=\"254\"/><line x1=\"170\" y1=\"245\" x2=\"163\" y2=\"254\"/><line x1=\"188\" y1=\"245\" x2=\"181\" y2=\"254\"/><line x1=\"206\" y1=\"245\" x2=\"199\" y2=\"254\"/><line x1=\"224\" y1=\"245\" x2=\"217\" y2=\"254\"/><line x1=\"242\" y1=\"245\" x2=\"235\" y2=\"254\"/><line x1=\"260\" y1=\"245\" x2=\"253\" y2=\"254\"/><line x1=\"278\" y1=\"245\" x2=\"271\" y2=\"254\"/><line x1=\"296\" y1=\"245\" x2=\"289\" y2=\"254\"/><line x1=\"314\" y1=\"245\" x2=\"307\" y2=\"254\"/><line x1=\"332\" y1=\"245\" x2=\"325\" y2=\"254\"/><line x1=\"350\" y1=\"245\" x2=\"343\" y2=\"254\"/><line x1=\"368\" y1=\"245\" x2=\"361\" y2=\"254\"/><line x1=\"386\" y1=\"245\" x2=\"379\" y2=\"254\"/><line x1=\"404\" y1=\"245\" x2=\"397\" y2=\"254\"/><line x1=\"422\" y1=\"245\" x2=\"415\" y2=\"254\"/><line x1=\"440\" y1=\"245\" x2=\"433\" y2=\"254\"/><line x1=\"150\" y1=\"95\" x2=\"430\" y2=\"95\"/><line x1=\"165\" y1=\"95\" x2=\"165\" y2=\"245\"/><line x1=\"415\" y1=\"95\" x2=\"415\" y2=\"245\"/><line x1=\"120\" y1=\"95\" x2=\"120\" y2=\"245\"/><polyline points=\"116.6,236.7 120,245 123.4,236.7\" fill=\"none\"/><text x=\"78\" y=\"175\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">h=0.8 m</text><rect x=\"152\" y=\"63\" width=\"32\" height=\"32\" fill=\"#ddd\"/><text x=\"160\" y=\"55\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><rect x=\"300\" y=\"63\" width=\"32\" height=\"32\" fill=\"#ddd\"/><text x=\"308\" y=\"55\" font-size=\"18\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><path d=\"M184 79 l7.2 -9 l7.2 9 l7.2 9 l7.2 -9 l7.2 -9 l7.2 9 l7.2 9 l7.2 -9 l7.2 -9 l7.2 9 l7.2 9 l7.2 -9 l7.2 -9 l7.2 9 l7.2 9 l7.2 -9\" fill=\"none\"/><line x1=\"345\" y1=\"79\" x2=\"385\" y2=\"79\"/><polyline points=\"376.7,82.4 385,79 376.7,75.6\" fill=\"none\"/><text x=\"340\" y=\"68\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B 滑行 xB=0.25 m</text><path d=\"M152 95 Q95 130 78 238\" fill=\"none\" stroke-dasharray=\"6 4\"/><line x1=\"78\" y1=\"245\" x2=\"150\" y2=\"245\" stroke-dasharray=\"4 4\"/><text x=\"82\" y=\"232\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">xA=0.4 m</text></g></svg>",
+   "id": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "2026年高二上学期期中考前复习卷（物理）",
+   "stem": "如图所示，高度 $h=0.8\\mathrm{m}$ 的水平桌面上放置两个相同物块A、B，质量 $m_A=m_B=0.1\\mathrm{kg}$。A、B间夹一压缩量 $\\Delta x=0.1\\mathrm{m}$ 的轻弹簧，弹簧与A、B不拴接。同时由静止释放A、B，弹簧恢复原长时A恰好从桌面左端沿水平方向飞出，水平射程 $x_A=0.4\\mathrm{m}$；B脱离弹簧后沿桌面滑行一段距离 $x_B=0.25\\mathrm{m}$ 后停止。A、B均视为质点，取重力加速度 $g=10\\mathrm{m/s^2}$。求：(1) 脱离弹簧时A的速度大小 $v_A$；(2) 脱离弹簧时B的速度大小 $v_B$；(3) 物块与桌面间的动摩擦因数 $\\mu$。",
+   "subject": "物理",
+   "tags": [
+    "动量守恒",
+    "平抛",
+    "摩擦"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "独立求解与原答案一致：(1) 平抛竖直速度 $v_y=\\sqrt{2gh}=3\\mathrm{m/s}$，由 $\\tan37^\\circ=v_y/v_A$ 得 $v_A=4\\mathrm{m/s}$，水平距离 $1.2\\mathrm{m}$。(2) 平台上 $qE_1L-\\mu mgL=\\frac12mv_A^2$，得 $E_1=350\\mathrm{V/m}$。(3) 轨道区重力与电场力合力 $F=\\frac54mg$，方向与竖直成 $37^\\circ$，B为等效最低点。恰不脱离有两种临界：在等效最高点恰好通过得 $R=0.4\\mathrm{m}$；在等效水平点速度恰为零得 $R=1\\mathrm{m}$。",
+   "answer": "(1) $v_A=4\\mathrm{m/s}$，$x=1.2\\mathrm{m}$；(2) $E_1=3.5\\times10^2\\mathrm{V/m}$；(3) $R=0.4\\mathrm{m}$ 或 $R=1\\mathrm{m}$",
+   "checkpointTags": [
+    "带电粒子在组合场（重力+电场）中的曲线运动定性分析",
+    "动能定理综合大题的规范结构"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"260\" viewBox=\"0 0 480 260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"40\" y1=\"120\" x2=\"205\" y2=\"120\"/><rect x=\"70\" y=\"108\" width=\"22\" height=\"12\" fill=\"none\" stroke=\"black\"/><line x1=\"40\" y1=\"80\" x2=\"180\" y2=\"80\"/><text x=\"90\" y=\"70\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">E1→</text><text x=\"120\" y=\"105\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">L</text><circle cx=\"205\" cy=\"120\" r=\"5\"/><text x=\"190\" y=\"140\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><path d=\"M205 120 Q245 150 275 175\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"5 4\"/><circle cx=\"275\" cy=\"175\" r=\"5\"/><text x=\"260\" y=\"200\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><path d=\"M275 175 A85 85 0 1 0 330 90\" fill=\"none\" stroke=\"black\"/><text x=\"320\" y=\"45\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text><text x=\"335\" y=\"215\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><circle cx=\"330\" cy=\"130\" r=\"4\"/><text x=\"340\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><line x1=\"330\" y1=\"130\" x2=\"275\" y2=\"175\" stroke-dasharray=\"5 4\"/><line x1=\"330\" y1=\"130\" x2=\"330\" y2=\"45\" stroke-dasharray=\"5 4\"/><text x=\"300\" y=\"165\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">θ=37°</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"480\" height=\"260\" viewBox=\"0 0 480 260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"1.6\" fill=\"none\"><line x1=\"40\" y1=\"120\" x2=\"205\" y2=\"120\"/><rect x=\"70\" y=\"108\" width=\"22\" height=\"12\" fill=\"none\" stroke=\"black\"/><line x1=\"40\" y1=\"80\" x2=\"180\" y2=\"80\"/><text x=\"90\" y=\"70\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">E1→</text><text x=\"120\" y=\"105\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">L</text><circle cx=\"205\" cy=\"120\" r=\"5\"/><text x=\"190\" y=\"140\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">A</text><path d=\"M205 120 Q245 150 275 175\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"5 4\"/><circle cx=\"275\" cy=\"175\" r=\"5\"/><text x=\"260\" y=\"200\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">B</text><path d=\"M275 175 A85 85 0 1 0 330 90\" fill=\"none\" stroke=\"black\"/><text x=\"320\" y=\"45\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">D</text><text x=\"335\" y=\"215\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">C</text><circle cx=\"330\" cy=\"130\" r=\"4\"/><text x=\"340\" y=\"130\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">O</text><line x1=\"330\" y1=\"130\" x2=\"275\" y2=\"175\" stroke-dasharray=\"5 4\"/><line x1=\"330\" y1=\"130\" x2=\"330\" y2=\"45\" stroke-dasharray=\"5 4\"/><text x=\"300\" y=\"165\" font-size=\"16\" fill=\"black\" stroke=\"none\" font-family=\"serif\">θ=37°</text></g></svg>",
+   "id": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs29-2026-gaoer-qizhong-fuxi-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "2026年高二上学期期中考前复习卷（物理）",
+   "stem": "如图所示，粗糙水平绝缘平台区域存在水平向右的匀强电场 $E_1$，平台区域的动摩擦因数 $\\mu=0.3$，在平台右侧有一竖直放置的光滑绝缘圆弧形轨道，轨道的最左端 $B$ 点距平台的高度差 $h=0.45\\mathrm{m}$，$C$ 是轨道最低点，$D$ 是轨道的最高点，圆弧 $BC$ 对应的圆心角 $\\theta=37^\\circ$，圆弧形轨道处在水平向左的匀强电场 $E_2$ 中（图中未画出），平台与轨道之间的空间没有电场。一带正电的物块（大小可忽略不计）从平台上某点静止释放，从右端 $A$ 点离开平台，恰好沿切线方向进入轨道。已知物块质量 $m=0.1\\mathrm{kg}$，电量 $q=2\\times10^{-3}\\mathrm{C}$，物块释放点距 $A$ 点的距离 $L=2\\mathrm{m}$，圆弧形轨道区域的电场强度 $E_2=375\\mathrm{V/m}$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$，取 $g=10\\mathrm{m/s^2}$。求：(1) 物块离开 $A$ 点时的速度大小 $v_A$ 和 $A$、$B$ 间的水平距离 $x$；(2) 平台所在区域的场强大小 $E_1$；(3) 若物块在轨道上运动时恰好不会脱离轨道，求圆弧轨道的半径 $R$。",
+   "subject": "物理",
+   "tags": [
+    "电场",
+    "圆弧轨道",
+    "等效重力"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

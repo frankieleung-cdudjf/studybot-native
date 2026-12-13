@@ -1,0 +1,517 @@
+{
+ "answerNote": "f89-f92；无原答案页，逐题独立求解并复核。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs29-math-bixiu1-tisheng",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 145,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "两数同为负时积正、和负；反之积正说明同号，和负排除同为正，故同为负。",
+   "answer": "C",
+   "checkpointTags": [
+    "充分条件、必要条件与充要条件的概念",
+    "充要关系的判断方法（定义法、集合法、等价转化）"
+   ],
+   "id": "mock-xhs29-math-bixiu1-tisheng-2",
+   "no": "2",
+   "options": [
+    "A. 充分不必要条件",
+    "B. 必要不充分条件",
+    "C. 充要条件",
+    "D. 既不充分也不必要条件"
+   ],
+   "paperId": "mock-xhs29-math-bixiu1-tisheng",
+   "province": "全国",
+   "score": 5,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（提升卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "“$a<0$ 且 $b<0$”是“$a\\cdot b>0$ 且 $a+b<0$”的（ ）",
+   "subject": "数学",
+   "tags": [
+    "充分条件、必要条件与充要条件的概念",
+    "充要关系的判断方法（定义法、集合法、等价转化）",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "$|a|>|b|$ 使 A、B 反向；除以 $c>0$ 不改变 $a<b$，C 错；$\\frac1a>\\frac1b$，乘 $c>0$ 得 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "不等式的性质体系",
+    "不等式性质的辨析与证明"
+   ],
+   "id": "mock-xhs29-math-bixiu1-tisheng-3",
+   "no": "3",
+   "options": [
+    "A. $\\frac{c}{b^2}<\\frac{c}{a^2}$",
+    "B. $a^2c<b^2c$",
+    "C. $\\frac{a}{c}>\\frac{b}{c}$",
+    "D. $\\frac{c}{a}>\\frac{c}{b}$"
+   ],
+   "paperId": "mock-xhs29-math-bixiu1-tisheng",
+   "province": "全国",
+   "score": 5,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（提升卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "已知 $a<b<0,c>0$，下列式子正确的是（ ）",
+   "subject": "数学",
+   "tags": [
+    "不等式的性质体系",
+    "不等式性质的辨析与证明",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "$x\\in[-1,3]$ 时 $3x-1\\in[-4,8]$，故 $f$ 的定义域为 $[-4,8]$。需 $x+2,x-2\\in[-4,8]$ 且 $x\\ne1$，得 $[-2,1)\\cup(1,6]$。",
+   "answer": "D",
+   "checkpointTags": [
+    "抽象函数的定义域",
+    "函数的定义域（具体型）"
+   ],
+   "id": "mock-xhs29-math-bixiu1-tisheng-4",
+   "no": "4",
+   "options": [
+    "A. $[-6,1)\\cup(1,6]$",
+    "B. $[-6,1)\\cup(1,10]$",
+    "C. $[-1,1)\\cup(1,3]$",
+    "D. $[-2,1)\\cup(1,6]$"
+   ],
+   "paperId": "mock-xhs29-math-bixiu1-tisheng",
+   "province": "全国",
+   "score": 5,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（提升卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "已知函数 $f(3x-1)$ 的定义域为 $[-1,3]$，则函数 $g(x)=\\frac{f(x+2)+f(x-2)}{x-1}$ 的定义域为（ ）",
+   "subject": "数学",
+   "tags": [
+    "抽象函数的定义域",
+    "函数的定义域（具体型）",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "函数为偶函数，$y\\ge0$，$x=0$ 时 $y=0$，$|x|\\to\\infty$ 时 $y\\to0$，在 $x=\\pm1$ 处取得最大值 $\\frac12$，故为双峰图象 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "奇偶性的概念与图像特征",
+    "函数图像的识别（排除法）",
+    "函数的最大（小）值"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 180\" width=\"640\" height=\"180\"><g transform=\"translate(0,0)\" stroke=\"black\" fill=\"none\"><line x1=\"15\" y1=\"90\" x2=\"145\" y2=\"90\"/><line x1=\"80\" y1=\"165\" x2=\"80\" y2=\"15\"/><path d=\"M145 90 l-8 -4 M145 90 l-8 4 M80 15 l-4 8 M80 15 l4 8\"/><polyline points=\"15,98 45,112 68,118 80,90 92,62 115,68 145,84\" stroke-width=\"2\"/></g><text x=\"72\" y=\"178\" font-size=\"15\">A</text><text x=\"84\" y=\"24\" font-size=\"13\">y</text><text x=\"140\" y=\"105\" font-size=\"13\">x</text><text x=\"66\" y=\"105\" font-size=\"13\">O</text><g transform=\"translate(160,0)\" stroke=\"black\" fill=\"none\"><line x1=\"15\" y1=\"90\" x2=\"145\" y2=\"90\"/><line x1=\"80\" y1=\"165\" x2=\"80\" y2=\"15\"/><path d=\"M145 90 l-8 -4 M145 90 l-8 4 M80 15 l-4 8 M80 15 l4 8\"/><polyline points=\"15,86 45,62 80,52 115,62 145,86\" stroke-width=\"2\"/></g><text x=\"232\" y=\"178\" font-size=\"15\">B</text><text x=\"244\" y=\"24\" font-size=\"13\">y</text><text x=\"300\" y=\"105\" font-size=\"13\">x</text><text x=\"226\" y=\"105\" font-size=\"13\">O</text><g transform=\"translate(320,0)\" stroke=\"black\" fill=\"none\"><line x1=\"15\" y1=\"90\" x2=\"145\" y2=\"90\"/><line x1=\"80\" y1=\"165\" x2=\"80\" y2=\"15\"/><path d=\"M145 90 l-8 -4 M145 90 l-8 4 M80 15 l-4 8 M80 15 l4 8\"/><polyline points=\"15,35 45,70 80,90 115,70 145,35\" stroke-width=\"2\"/></g><text x=\"392\" y=\"178\" font-size=\"15\">C</text><text x=\"404\" y=\"24\" font-size=\"13\">y</text><text x=\"460\" y=\"105\" font-size=\"13\">x</text><text x=\"386\" y=\"105\" font-size=\"13\">O</text><g transform=\"translate(480,0)\" stroke=\"black\" fill=\"none\"><line x1=\"15\" y1=\"90\" x2=\"145\" y2=\"90\"/><line x1=\"80\" y1=\"165\" x2=\"80\" y2=\"15\"/><path d=\"M145 90 l-8 -4 M145 90 l-8 4 M80 15 l-4 8 M80 15 l4 8\"/><polyline points=\"15,86 45,64 72,58 80,90 88,58 115,64 145,86\" stroke-width=\"2\"/></g><text x=\"552\" y=\"178\" font-size=\"15\">D</text><text x=\"564\" y=\"24\" font-size=\"13\">y</text><text x=\"620\" y=\"105\" font-size=\"13\">x</text><text x=\"546\" y=\"105\" font-size=\"13\">O</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 180\" width=\"640\" height=\"180\"><g transform=\"translate(0,0)\" stroke=\"black\" fill=\"none\"><line x1=\"15\" y1=\"90\" x2=\"145\" y2=\"90\"/><line x1=\"80\" y1=\"165\" x2=\"80\" y2=\"15\"/><path d=\"M145 90 l-8 -4 M145 90 l-8 4 M80 15 l-4 8 M80 15 l4 8\"/><polyline points=\"15,98 45,112 68,118 80,90 92,62 115,68 145,84\" stroke-width=\"2\"/></g><text x=\"72\" y=\"178\" font-size=\"15\">A</text><text x=\"84\" y=\"24\" font-size=\"13\">y</text><text x=\"140\" y=\"105\" font-size=\"13\">x</text><text x=\"66\" y=\"105\" font-size=\"13\">O</text><g transform=\"translate(160,0)\" stroke=\"black\" fill=\"none\"><line x1=\"15\" y1=\"90\" x2=\"145\" y2=\"90\"/><line x1=\"80\" y1=\"165\" x2=\"80\" y2=\"15\"/><path d=\"M145 90 l-8 -4 M145 90 l-8 4 M80 15 l-4 8 M80 15 l4 8\"/><polyline points=\"15,86 45,62 80,52 115,62 145,86\" stroke-width=\"2\"/></g><text x=\"232\" y=\"178\" font-size=\"15\">B</text><text x=\"244\" y=\"24\" font-size=\"13\">y</text><text x=\"300\" y=\"105\" font-size=\"13\">x</text><text x=\"226\" y=\"105\" font-size=\"13\">O</text><g transform=\"translate(320,0)\" stroke=\"black\" fill=\"none\"><line x1=\"15\" y1=\"90\" x2=\"145\" y2=\"90\"/><line x1=\"80\" y1=\"165\" x2=\"80\" y2=\"15\"/><path d=\"M145 90 l-8 -4 M145 90 l-8 4 M80 15 l-4 8 M80 15 l4 8\"/><polyline points=\"15,35 45,70 80,90 115,70 145,35\" stroke-width=\"2\"/></g><text x=\"392\" y=\"178\" font-size=\"15\">C</text><text x=\"404\" y=\"24\" font-size=\"13\">y</text><text x=\"460\" y=\"105\" font-size=\"13\">x</text><text x=\"386\" y=\"105\" font-size=\"13\">O</text><g transform=\"translate(480,0)\" stroke=\"black\" fill=\"none\"><line x1=\"15\" y1=\"90\" x2=\"145\" y2=\"90\"/><line x1=\"80\" y1=\"165\" x2=\"80\" y2=\"15\"/><path d=\"M145 90 l-8 -4 M145 90 l-8 4 M80 15 l-4 8 M80 15 l4 8\"/><polyline points=\"15,86 45,64 72,58 80,90 88,58 115,64 145,86\" stroke-width=\"2\"/></g><text x=\"552\" y=\"178\" font-size=\"15\">D</text><text x=\"564\" y=\"24\" font-size=\"13\">y</text><text x=\"620\" y=\"105\" font-size=\"13\">x</text><text x=\"546\" y=\"105\" font-size=\"13\">O</text></svg>",
+   "id": "mock-xhs29-math-bixiu1-tisheng-5",
+   "no": "5",
+   "options": [
+    "A. 图象 A",
+    "B. 图象 B",
+    "C. 图象 C",
+    "D. 图象 D"
+   ],
+   "paperId": "mock-xhs29-math-bixiu1-tisheng",
+   "province": "全国",
+   "score": 5,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（提升卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "函数 $y=\\frac{|x|}{x^2+1}$ 的图象大致为（ ）",
+   "subject": "数学",
+   "tags": [
+    "奇偶性的概念与图像特征",
+    "函数图像的识别（排除法）",
+    "函数的最大（小）值",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "令 $a=\\frac1x,b=\\frac1y$，则 $a+b=1$，原式 $=-\\frac9b-\\frac4a$。由柯西不等式 $\\frac9b+\\frac4a\\ge(3+2)^2=25$，故原式 $\\le-25$。",
+   "answer": "A",
+   "checkpointTags": [
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "常数代换（“1”的代换）"
+   ],
+   "id": "mock-xhs29-math-bixiu1-tisheng-6",
+   "no": "6",
+   "options": [
+    "A. $-25$",
+    "B. $-18$",
+    "C. $-12$",
+    "D. $-9$"
+   ],
+   "paperId": "mock-xhs29-math-bixiu1-tisheng",
+   "province": "全国",
+   "score": 5,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（提升卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "已知 $x>0$，$y>0$，且 $\\frac1x+\\frac1y=1$，则 $\\frac{9x}{1-x}+\\frac{4y}{1-y}$ 的最大值为（ ）",
+   "subject": "数学",
+   "tags": [
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "常数代换（“1”的代换）",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "右端在 $[-1,1]$ 上递减，最小值在 $m=1$ 处为 $5$，故 $2a+b\\le5$。令 $t=a+1$，$2t+b\\le7$，$tb=\\frac12(2t)b\\le\\frac12\\left(\\frac{2t+b}{2}\\right)^2\\le\\frac{49}{8}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "一元二次不等式恒成立问题",
+    "基本不等式求最值的综合应用"
+   ],
+   "id": "mock-xhs29-math-bixiu1-tisheng-7",
+   "no": "7",
+   "options": [
+    "A. $\\frac92$",
+    "B. $\\frac92\\sqrt2$",
+    "C. $\\frac{49}{8}$",
+    "D. $4\\sqrt2$"
+   ],
+   "paperId": "mock-xhs29-math-bixiu1-tisheng",
+   "province": "全国",
+   "score": 5,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（提升卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "已知 $a>0,b>0$，且不等式 $2a+b\\le m^2-4m+8$ 对任意 $-1\\le m\\le1$ 恒成立，则 $(a+1)b$ 的最大值为（ ）",
+   "subject": "数学",
+   "tags": [
+    "一元二次不等式恒成立问题",
+    "基本不等式求最值的综合应用",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "$f$ 在 $(-\\infty,0]$ 上递减，由偶性在 $[0,+\\infty)$ 上递增，且 $f(2)=f(-2)=0$。故 $|x|<2$ 时 $f(x)<0$，$|x|>2$ 时 $f(x)>0$。与 $x-1$ 同号得 $(-2,1)\\cup(2,+\\infty)$。",
+   "answer": "D",
+   "checkpointTags": [
+    "单调性与单调区间的概念",
+    "奇偶性与单调性的综合应用",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "mock-xhs29-math-bixiu1-tisheng-8",
+   "no": "8",
+   "options": [
+    "A. $(-\\infty,-2)\\cup(0,1)$",
+    "B. $(-2,1)$",
+    "C. $(-\\infty,-2)\\cup(2,+\\infty)$",
+    "D. $(-2,1)\\cup(2,+\\infty)$"
+   ],
+   "paperId": "mock-xhs29-math-bixiu1-tisheng",
+   "province": "全国",
+   "score": 5,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（提升卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "已知函数 $f(x)$ 是定义在 $\\mathbf R$ 上的偶函数，对任意 $x_1,x_2\\in(-\\infty,0]$，且 $x_1\\ne x_2$，有 $\\frac{f(x_1)-f(x_2)}{x_1-x_2}<0$，若 $f(-2)=0$，则不等式 $(x-1)f(x)>0$ 的解集是（ ）",
+   "subject": "数学",
+   "tags": [
+    "单调性与单调区间的概念",
+    "奇偶性与单调性的综合应用",
+    "利用单调性比较大小与解不等式",
+    "单项选择"
+   ],
+   "type": "单项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "A 中判别式小于 $0$；B 实际为 $a^2>ab>b^2$；C 中后者能推出前者、反之不能；D 为存在量词命题的否定。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "含量词命题的真假判断",
+    "命题的否定",
+    "充分条件、必要条件与充要条件的概念"
+   ],
+   "id": "mock-xhs29-math-bixiu1-tisheng-9",
+   "no": "9",
+   "options": [
+    "A. $\\forall x\\in\\mathbf R,x^2-x+1>0$",
+    "B. 若 $a<b<0$，则 $a^2<ab<b^2$",
+    "C. “$x>2$”是“$2<x<4$”的必要不充分条件",
+    "D. 若命题 $p:\\exists x\\in\\mathbf R,\\ x^2+x+1<0$，则 $p$ 的否定为：$\\forall x\\in\\mathbf R,\\ x^2+x+1\\ge0$"
+   ],
+   "paperId": "mock-xhs29-math-bixiu1-tisheng",
+   "province": "全国",
+   "score": 6,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（提升卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "以下四个命题中，是真命题的是（ ）",
+   "subject": "数学",
+   "tags": [
+    "含量词命题的真假判断",
+    "命题的否定",
+    "充分条件、必要条件与充要条件的概念",
+    "多项选择"
+   ],
+   "type": "多项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "由解集知 $a>0$，$x_1+x_2=-\\frac ba$，$x_1x_2=\\frac ca$。A 中 $b<0$；B 中 $b=-3a,c=-4a$，得 $x<-\\frac43$；C 化为 $2x^2+3x+1<0$，解集为 $\\left(-1,-\\frac12\\right)$；D 中 $x_1+x_2=4$，$x_1x_2<4$，故 $c<4a$。",
+   "answer": "BD",
+   "checkpointTags": [
+    "三个“二次”之间的关系",
+    "一元二次方程根与系数的关系（韦达定理）",
+    "一元二次不等式的标准解法"
+   ],
+   "id": "mock-xhs29-math-bixiu1-tisheng-10",
+   "no": "10",
+   "options": [
+    "A. 若 $x_1>0$，则 $b>0$",
+    "B. 若 $x_1=-1$，$x_2=4$，则 $bx+c>0$ 的解集为 $\\left(-\\infty,-\\frac43\\right)$",
+    "C. 若 $x_1=-1$，$x_2=4$，则 $cx^2+2bx-2a>0$ 的解集为 $(-\\infty,-1)\\cup\\left(-\\frac12,+\\infty\\right)$",
+    "D. 若 $b=-4a$，则 $c<4a$"
+   ],
+   "paperId": "mock-xhs29-math-bixiu1-tisheng",
+   "province": "全国",
+   "score": 6,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（提升卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "若关于 $x$ 的不等式 $ax^2+bx+c<0$ 的解集为 $\\{x\\mid x_1<x<x_2\\}$，$x_1<x_2$，$a,b,c$ 均为实数，则下列正确的有（ ）",
+   "subject": "数学",
+   "tags": [
+    "三个“二次”之间的关系",
+    "一元二次方程根与系数的关系（韦达定理）",
+    "一元二次不等式的标准解法",
+    "多项选择"
+   ],
+   "type": "多项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "取 $x=y=0$ 得 $f(0)=0$ 或 $2$；取 $x=y=1$ 得 $f(1)^2=f(2)+f(0)$，故 $f(0)=2,f(1)=0$。取 $x=0$ 得 $f$ 为偶函数。取 $x=1$ 得 $f(1+y)+f(1-y)=0$，C 正确。依次得 $f(3)=0,f(4)=2$，周期为 $4$，一周期和为 $0$，且 $f(2025)=f(1)=0$，D 正确。",
+   "answer": "CD",
+   "checkpointTags": [
+    "函数的对称性（轴对称与中心对称）",
+    "奇偶性的判断与证明",
+    "求函数解析式（待定系数、换元、配凑、方程组法）"
+   ],
+   "id": "mock-xhs29-math-bixiu1-tisheng-11",
+   "no": "11",
+   "options": [
+    "A. $f(0)=1$",
+    "B. $f(x)$ 是奇函数",
+    "C. $f(x)$ 的图象关于点 $(1,0)$ 中心对称",
+    "D. $f(1)+f(2)+\\cdots+f(2025)=0$"
+   ],
+   "paperId": "mock-xhs29-math-bixiu1-tisheng",
+   "province": "全国",
+   "score": 6,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（提升卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "已知定义域为 $\\mathbf R$ 的函数 $f(x)$，对任意实数 $x,y$ 都有 $f(x+y)+f(x-y)=f(x)f(y)$，且 $f(2)=-2$，则以下结论一定正确的有（ ）",
+   "subject": "数学",
+   "tags": [
+    "函数的对称性（轴对称与中心对称）",
+    "奇偶性的判断与证明",
+    "求函数解析式（待定系数、换元、配凑、方程组法）",
+    "多项选择"
+   ],
+   "type": "多项选择",
+   "year": 2026
+  },
+  {
+   "analysis": "幂函数系数为 $1$：$m^2-3=1$，$m=\\pm2$；递减需指数 $m+1<0$，故 $m=-2$。",
+   "answer": "-2",
+   "checkpointTags": [
+    "幂函数的概念",
+    "幂函数含参问题"
+   ],
+   "id": "mock-xhs29-math-bixiu1-tisheng-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs29-math-bixiu1-tisheng",
+   "province": "全国",
+   "score": 5,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（提升卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "若幂函数 $f(x)=(m^2-3)x^{m+1}$ 在 $(0,+\\infty)$ 上单调递减，则 $m=$________。",
+   "subject": "数学",
+   "tags": [
+    "幂函数的概念",
+    "幂函数含参问题",
+    "填空"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "由柯西不等式左端 $\\ge\\frac{(x+y)^2}{x+y-2}$。令 $s=x+y>2$，$\\frac{s^2}{s-2}\\ge8$（$s=4$ 时取等），且 $x=y=2$ 时左端为 $8$。故 $3m-1\\le8$，$m\\le3$。",
+   "answer": "3",
+   "checkpointTags": [
+    "基本不等式求最值的综合应用",
+    "一元二次不等式恒成立问题"
+   ],
+   "id": "mock-xhs29-math-bixiu1-tisheng-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs29-math-bixiu1-tisheng",
+   "province": "全国",
+   "score": 5,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（提升卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "已知 $x>1$，$y>1$，且不等式 $\\frac{x^2}{y-1}+\\frac{y^2}{x-1}\\ge3m-1$ 恒成立，则 $m$ 的最大值为________。",
+   "subject": "数学",
+   "tags": [
+    "基本不等式求最值的综合应用",
+    "一元二次不等式恒成立问题",
+    "填空"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "记 $g(x)=xf(x)$，条件说明 $g$ 在 $(0,+\\infty)$ 上递增，且 $g$ 为偶函数、$g(1)=2$。不等式等价于 $\\frac{g(x)-2}{x}<0$。$x>0$ 时需 $g(x)<2$，得 $0<x<1$；$x<0$ 时需 $g(x)>2$，即 $|x|>1$，得 $x<-1$。",
+   "answer": "$(-\\infty,-1)\\cup(0,1)$",
+   "checkpointTags": [
+    "奇偶性与单调性的综合应用",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "mock-xhs29-math-bixiu1-tisheng-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs29-math-bixiu1-tisheng",
+   "province": "全国",
+   "score": 5,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（提升卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "设 $f(x)$ 是定义在 $(-\\infty,0)\\cup(0,+\\infty)$ 上的奇函数，对任意的 $x_1,x_2\\in(0,+\\infty)$，$x_1\\ne x_2$，满足：$\\frac{x_2f(x_2)-x_1f(x_1)}{x_2-x_1}>0$，且 $f(1)=2$，则不等式 $f(x)-\\frac2x<0$ 的解集为________。",
+   "subject": "数学",
+   "tags": [
+    "奇偶性与单调性的综合应用",
+    "利用单调性比较大小与解不等式",
+    "填空"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\complement_{\\mathbf R}B=[-2,5]$。(1) $a=1$ 时 $A=[1,2]$，交集为 $[1,2]$。(2) 条件等价于 $A\\subseteq[-2,5]$。$a<\\frac12$ 时 $A=\\varnothing$，符合；$a\\ge\\frac12$ 时需 $a\\ge-2$ 且 $3a-1\\le5$，得 $\\frac12\\le a\\le2$。综上 $a\\le2$。",
+   "answer": "(1) $[1,2]$；(2) $a\\le2$",
+   "checkpointTags": [
+    "全集与补集",
+    "集合运算中的含参问题",
+    "空集及其性质"
+   ],
+   "id": "mock-xhs29-math-bixiu1-tisheng-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs29-math-bixiu1-tisheng",
+   "province": "全国",
+   "score": 13,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（提升卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "已知集合 $A=\\{x\\mid a\\le x\\le3a-1\\},B=\\{x\\mid x<-2$ 或 $x>5\\}$。(1)当 $a=1$ 时，求 $(\\complement_{\\mathbf R}B)\\cap A$；(2)若 $A\\cap(\\complement_{\\mathbf R}B)=A$，求 $a$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "全集与补集",
+    "集合运算中的含参问题",
+    "空集及其性质",
+    "解答"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) 条件等价于 $B$ 是 $A$ 的真子集。$m<\\frac34$ 时 $B=\\varnothing$，符合；$m\\ge\\frac34$ 时需 $1-m\\ge-3$ 且 $3m-2\\le4$，得 $m\\le2$（两端不能同时取等，真子集成立）。综上 $m\\le2$。(2) 需 $A\\cap B\\ne\\varnothing$，故 $m\\ge\\frac34$ 且区间相交；此时 $1-m\\le\\frac14\\le4$、$3m-2\\ge\\frac14\\ge-3$ 自动相交，得 $m\\ge\\frac34$。",
+   "answer": "(1) $m\\le2$；(2) $m\\ge\\frac34$",
+   "checkpointTags": [
+    "充分、必要条件与集合包含的对应",
+    "由包含关系求参数范围",
+    "全称量词命题与存在量词命题"
+   ],
+   "id": "mock-xhs29-math-bixiu1-tisheng-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs29-math-bixiu1-tisheng",
+   "province": "全国",
+   "score": 15,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（提升卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "设集合 $A=\\{x\\mid -3\\le x\\le4\\}$，$B=\\{x\\mid1-m\\le x\\le3m-2\\}$。(1)若“$x\\in A$”是“$x\\in B$”的必要不充分条件，求实数 $m$ 的取值范围；(2)若命题“$\\exists x\\in A$，$x\\in B$”为真命题，求实数 $m$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "充分、必要条件与集合包含的对应",
+    "由包含关系求参数范围",
+    "全称量词命题与存在量词命题",
+    "解答"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) $1,b$ 为方程 $ax^2-3x+2=0$ 的两根且 $a>0$，由韦达定理 $1+b=\\frac3a$，$b=\\frac2a$，解得 $a=1,b=2$。(2) $\\frac1x+\\frac2y=1$，$(2x+y)\\left(\\frac1x+\\frac2y\\right)=4+\\frac{4x}{y}+\\frac yx\\ge8$，等号在 $x=2,y=4$ 时成立。故 $k^2+k+2\\le8$，即 $k^2+k-6\\le0$，$-3\\le k\\le2$。",
+   "answer": "(1) $a=1,b=2$；(2) $-3\\le k\\le2$",
+   "checkpointTags": [
+    "三个“二次”之间的关系",
+    "一元二次方程根与系数的关系（韦达定理）",
+    "常数代换（“1”的代换）"
+   ],
+   "id": "mock-xhs29-math-bixiu1-tisheng-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs29-math-bixiu1-tisheng",
+   "province": "全国",
+   "score": 15,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（提升卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "已知关于 $x$ 的不等式 $ax^2-3x+2>0$ 的解集为 $\\{x\\mid x<1$ 或 $x>b\\}$。(1)求 $a,b$ 的值；(2)当 $x>0,y>0$ 且满足 $\\frac ax+\\frac by=1$ 时，有 $2x+y\\ge k^2+k+2$ 恒成立，求 $k$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "三个“二次”之间的关系",
+    "一元二次方程根与系数的关系（韦达定理）",
+    "常数代换（“1”的代换）",
+    "解答"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) $f(0)=0$，$f(-x)=-f(x)$，为奇函数。(2) $x_1<x_2$ 时 $f(x_2)-f(x_1)=f(x_2-x_1)<0$，$f$ 递减，最大值 $f(-3)=-3f(1)=6$。(3) $x\\in[-1,1]$ 时 $f(x)\\le f(-1)=2$。需 $2<m^2-2am+2$ 对一切 $a\\in[-1,1]$ 成立，即 $m^2>2am$ 恒成立。$m>0$ 时取 $a=1$ 得 $m>2$；$m<0$ 时取 $a=-1$ 得 $m<-2$；$m=0$ 不成立。",
+   "answer": "(1) 奇函数；(2) $6$；(3) $m<-2$ 或 $m>2$",
+   "checkpointTags": [
+    "奇偶性的判断与证明",
+    "单调性的证明（定义法五步）",
+    "函数的最大（小）值"
+   ],
+   "id": "mock-xhs29-math-bixiu1-tisheng-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs29-math-bixiu1-tisheng",
+   "province": "全国",
+   "score": 17,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（提升卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "已知函数 $f(x)$ 对任意实数 $x,y$ 恒有 $f(x+y)=f(x)+f(y)$，当 $x>0$ 时，$f(x)<0$，且 $f(1)=-2$。(1)判断 $f(x)$ 的奇偶性并证明；(2)求 $f(x)$ 在区间 $[-3,3]$ 上的最大值；(3)若 $f(x)<m^2-2am+2$ 对所有的 $x\\in[-1,1]$，$a\\in[-1,1]$ 恒成立，求实数 $m$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "奇偶性的判断与证明",
+    "单调性的证明（定义法五步）",
+    "函数的最大（小）值",
+    "解答"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) $f$ 在 $[0,2]$ 上递增，值域为 $[0,2]$。(2) $[m,n]$ 不含 $0$，$g$ 在其上递减，故 $g(m)=n,g(n)=m$。两式相减得 $mn=6$，相加得 $8+\\frac{6(m+n)}{mn}=m+n$，即 $8=0$，矛盾，不存在。(3) $h(x)=1+\\frac1a-\\frac1{a^2x}$ 在不含 $0$ 的区间上递增，故 $h(m)=m,h(n)=n$，$m,n$ 为方程 $a^2x^2-(a^2+a)x+1=0$ 的两根。判别式大于 $0$ 得 $a<-3$ 或 $a>1$，且 $n-m=\\frac{\\sqrt{(a+3)(a-1)}}{|a|}$。$a>1$ 时 $(n-m)^2=1+\\frac2a-\\frac3{a^2}\\le\\frac43$，$a=3$ 时取等；$a<-3$ 时 $(n-m)^2<1$。故最大值为 $\\frac{2\\sqrt3}{3}$。",
+   "answer": "(1) $[0,2]$（答案不唯一）；(2) 不存在；(3) $\\frac{2\\sqrt3}{3}$",
+   "checkpointTags": [
+    "集合的新定义问题",
+    "函数的最大（小）值",
+    "一元二次方程根与系数的关系（韦达定理）"
+   ],
+   "id": "mock-xhs29-math-bixiu1-tisheng-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs29-math-bixiu1-tisheng",
+   "province": "全国",
+   "score": 17,
+   "source": "2026-2027学年高一数学上学期期中模拟卷（提升卷）（人教A版必修第一册第一章~第三章）",
+   "stem": "对于定义域为 $D$ 的函数 $y=f(x)$，如果存在区间 $[m,n]\\subseteq D$，同时满足：①$f(x)$ 在 $[m,n]$ 内是单调函数；②当定义域是 $[m,n]$ 时，$f(x)$ 的值域也是 $[m,n]$，则称 $[m,n]$ 是该函数的“优美区间”。(1)写出函数 $f(x)=\\frac12x^2$ 的一个“优美区间”；(2)试判断函数 $g(x)=4+\\frac6x$ 是否存在“优美区间”并说明理由；(3)已知函数 $h(x)=\\frac{(a^2+a)x-1}{a^2x}$（$a\\in\\mathbf R,a\\ne0$）有“优美区间”$[m,n]$，当 $a$ 变化时，求出 $n-m$ 的最大值。",
+   "subject": "数学",
+   "tags": [
+    "集合的新定义问题",
+    "函数的最大（小）值",
+    "一元二次方程根与系数的关系（韦达定理）",
+    "解答"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}
