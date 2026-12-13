@@ -1,0 +1,339 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin30-phys1",
+  "province": "江苏",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$0\\sim2\\ \\mathrm{s}$ 图线位于连接初末点的弦上方，面积大于梯形面积，平均速度大于 $7.5\\ \\mathrm{m\\cdot s^{-1}}$，A错误；$2\\ \\mathrm{s}$ 后速度仍为正，火箭继续上升，B错误；$3\\ \\mathrm{s}$ 末速度为零，是最高点而非落回地面，C错误；$2\\sim4\\ \\mathrm{s}$ 内 $a=\\frac{-10-10}{4-2}\\ \\mathrm{m\\cdot s^{-2}}=-10\\ \\mathrm{m\\cdot s^{-2}}$，大小为 $10\\ \\mathrm{m\\cdot s^{-2}}$，D正确。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "v–t 图像的斜率与面积",
+    "平均速度",
+    "加速度的计算与单位"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"300\" fill=\"white\"/><line x1=\"180\" y1=\"170\" x2=\"520\" y2=\"170\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"180\" y1=\"170\" x2=\"180\" y2=\"30\" stroke=\"black\" stroke-width=\"2\" /><text x=\"515\" y=\"192\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">t/s</text><text x=\"208\" y=\"35\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">v/(m·s⁻¹)</text><line x1=\"180\" y1=\"170\" x2=\"180\" y2=\"270\" stroke=\"black\" stroke-width=\"2\" /><text x=\"160\" y=\"80\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">10</text><text x=\"160\" y=\"125\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">5</text><text x=\"150\" y=\"245\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">-10</text><text x=\"180\" y=\"192\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">0</text><text x=\"350\" y=\"192\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">2</text><text x=\"520\" y=\"192\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">4</text><path d=\"M180 120 Q300 75 350 80 L520 240\" fill=\"none\" stroke=\"black\" stroke-width=\"2.5\"/><line x1=\"180\" y1=\"120\" x2=\"350\" y2=\"120\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/></svg>",
+   "id": "mock-douyin30-phys1-1",
+   "no": "1",
+   "options": [
+    "A. $0\\sim2\\ \\mathrm{s}$ 内火箭的平均速度大小是 $7.5\\ \\mathrm{m\\cdot s^{-1}}$",
+    "B. $2\\ \\mathrm{s}$ 末火箭离地面最远",
+    "C. $3\\ \\mathrm{s}$ 末火箭落回到地面",
+    "D. $2\\sim4\\ \\mathrm{s}$ 内加速度大小为 $10\\ \\mathrm{m\\cdot s^{-2}}$"
+   ],
+   "paperId": "mock-douyin30-phys1",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京市高三七校联合体2026-2027学年上学期12月调研高三物理（抖音30批）",
+   "stem": "某学习小组将一枚水火箭从地面竖直向上发射，选取火箭升空后的某一时刻作为计时起点，设竖直向上为正方向。其 $v$-$t$ 图像中，$t=0$ 时 $v=5\\ \\mathrm{m\\cdot s^{-1}}$，$0\\sim2\\ \\mathrm{s}$ 内图线为上凸曲线并升至 $10\\ \\mathrm{m\\cdot s^{-1}}$，$2\\sim4\\ \\mathrm{s}$ 内图线为直线并降至 $-10\\ \\mathrm{m\\cdot s^{-1}}$。由图像可以判断",
+   "subject": "物理",
+   "tags": [
+    "v-t图像",
+    "平均速度",
+    "加速度"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由 $eU_c=h\\nu-W_0$ 得 $U_c=\\frac{h}{e}\\nu-\\frac{W_0}{e}$，斜率为 $\\frac{h}{e}$，A错误；横轴截距为极限频率 $\\nu_c$，逸出功 $W_0=h\\nu_c$，B正确；光强不影响遏止电压与频率的关系，C错误；图线不过原点，不成正比，D错误。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "爱因斯坦光电效应方程",
+    "极限频率与逸出功",
+    "光电效应图像问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"300\" fill=\"white\"/><line x1=\"140\" y1=\"250\" x2=\"560\" y2=\"250\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"140\" y1=\"250\" x2=\"140\" y2=\"40\" stroke=\"black\" stroke-width=\"2\" /><text x=\"555\" y=\"272\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">ν</text><text x=\"168\" y=\"45\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">Uc/V</text><line x1=\"230\" y1=\"250\" x2=\"540\" y2=\"90\" stroke=\"black\" stroke-width=\"2.5\" /><text x=\"230\" y=\"275\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">νc</text><text x=\"120\" y=\"160\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">1.0</text><text x=\"120\" y=\"90\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">2.0</text></svg>",
+   "id": "mock-douyin30-phys1-3",
+   "no": "3",
+   "options": [
+    "A. 图线斜率等于普朗克常量 $h$",
+    "B. 钠的逸出功为 $h\\nu_c$",
+    "C. 仅增大入射光强度，图线会向上平移",
+    "D. 遏止电压 $U_c$ 与入射光频率 $\\nu$ 成正比"
+   ],
+   "paperId": "mock-douyin30-phys1",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京市高三七校联合体2026-2027学年上学期12月调研高三物理（抖音30批）",
+   "stem": "密立根于1916年发表的钠金属光电效应的遏止电压 $U_c$ 与入射光频率 $\\nu$ 的实验曲线为一条不通过原点的倾斜直线，与横轴交于极限频率 $\\nu_c$。该实验直接证明了爱因斯坦光电效应方程。由图像可知",
+   "subject": "物理",
+   "tags": [
+    "光电效应",
+    "遏止电压",
+    "逸出功"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "右侧液面升高则左侧液面下降，封闭空气体积增大，等温膨胀使压强减小，A错误；封闭气体压强减小且两侧液面高度差增大，故环境气压减小，B错误；温度不变而压强减小，单位时间撞击单位面积器壁的分子数减少，C错误；等温过程内能不变，气体膨胀对外做功，由热力学第一定律知气体从外界吸热，D正确。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "玻意耳定律",
+    "封闭气体压强的计算：液柱与活塞",
+    "气体等值过程与第一定律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 280\" width=\"640\" height=\"280\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"280\" fill=\"white\"/><path d=\"M240 50 L240 200 Q240 250 320 250 Q400 250 400 200 L400 90\" fill=\"none\" stroke=\"black\" stroke-width=\"5\"/><text x=\"240\" y=\"35\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">封闭空气</text><text x=\"400\" y=\"75\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">大气</text><text x=\"320\" y=\"275\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">U形管右侧液面升高</text></svg>",
+   "id": "mock-douyin30-phys1-4",
+   "no": "4",
+   "options": [
+    "A. 封闭空气的体积减小",
+    "B. 环境气压增大",
+    "C. 单位时间内气体分子撞击单位面积器壁的次数增多",
+    "D. 封闭空气从外界吸收热量"
+   ],
+   "paperId": "mock-douyin30-phys1",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京市高三七校联合体2026-2027学年上学期12月调研高三物理（抖音30批）",
+   "stem": "某小区自动监测环境气压的装置中，粗细均匀、导热良好的U形管竖直放置，左侧管内用水银封闭了一定质量的空气。在某段时间内温度不变，U形管右侧液面升高。将左侧管内封闭的空气视为理想气体，忽略水银蒸气的影响，则在这段时间内",
+   "subject": "物理",
+   "tags": [
+    "等温变化",
+    "U形管",
+    "热力学第一定律"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\alpha$ 衰变向更稳定的核转变，${}^{206}_{89}\\mathrm{Ac}$ 的比结合能大于 ${}^{210}_{91}\\mathrm{Pa}$，A正确；$\\beta$ 粒子来自核内中子转化，B错误；$\\alpha$ 射线电离能力强而穿透能力弱，C错误；半衰期与环境温度无关，D错误。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "α 衰变与 β 衰变",
+    "比结合能与比结合能曲线",
+    "半衰期"
+   ],
+   "id": "mock-douyin30-phys1-5",
+   "no": "5",
+   "options": [
+    "A. ${}^{210}_{91}\\mathrm{Pa}$ 核的比结合能小于 ${}^{206}_{89}\\mathrm{Ac}$ 核的比结合能",
+    "B. ${}^{90}_{38}\\mathrm{Sr}\\rightarrow{}^{90}_{39}\\mathrm{Y}+M$ 是 $\\beta$ 衰变，$\\beta$ 粒子来自于原子核最外层电子",
+    "C. ${}^{210}_{91}\\mathrm{Pa}\\rightarrow{}^{206}_{89}\\mathrm{Ac}+N$ 是 $\\alpha$ 衰变，所放出的 $\\alpha$ 射线穿透能力很强",
+    "D. 若环境温度升高，${}^{90}_{38}\\mathrm{Sr}$ 与 ${}^{210}_{91}\\mathrm{Pa}$ 的半衰期均会变短"
+   ],
+   "paperId": "mock-douyin30-phys1",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京市高三七校联合体2026-2027学年上学期12月调研高三物理（抖音30批）",
+   "stem": "航天器上一种核电池可用 ${}^{90}_{38}\\mathrm{Sr}$ 制造，其衰变方程为 ${}^{90}_{38}\\mathrm{Sr}\\rightarrow{}^{90}_{39}\\mathrm{Y}+M$；某研究所合成了一种新核 ${}^{210}_{91}\\mathrm{Pa}$，其衰变方程为 ${}^{210}_{91}\\mathrm{Pa}\\rightarrow{}^{206}_{89}\\mathrm{Ac}+N$。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "衰变",
+    "比结合能",
+    "半衰期"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$t=1\\ \\mathrm{s}$ 时 $Q$ 向下运动，结合波形图斜率可知波沿 $x$ 轴负方向传播，A错误；设振幅为 $A_0$，$t=1.5\\ \\mathrm{s}$ 时 $y_P=-A_0\\cos\\frac{\\pi}{4}$，$y_Q=A_0\\cos\\frac{3\\pi}{4}$，两者相同，B正确；$t=0$ 时 $P$ 位移为零、加速度为零，$Q$ 位移最大、加速度最大，C错误；$P$ 与 $N$ 相距半个波长，振动方向始终相反，D错误。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "由波形图与振动图像互求信息",
+    "传播方向与振动方向的判断：上下坡法",
+    "波长、频率与波速"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 320\" width=\"640\" height=\"320\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"320\" fill=\"white\"/><line x1=\"60\" y1=\"150\" x2=\"330\" y2=\"150\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"60\" y1=\"150\" x2=\"60\" y2=\"40\" stroke=\"black\" stroke-width=\"2\" /><text x=\"325\" y=\"172\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">x/m</text><text x=\"88\" y=\"45\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">y</text><path d=\"M60 150 Q105 60 150 150 T240 150 T330 150\" fill=\"none\" stroke=\"black\" stroke-width=\"2.5\"/><text x=\"105\" y=\"55\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">N</text><text x=\"195\" y=\"245\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">P</text><text x=\"285\" y=\"135\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">Q</text><text x=\"60\" y=\"175\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">-2</text><text x=\"150\" y=\"175\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">0</text><text x=\"240\" y=\"175\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">2</text><text x=\"285\" y=\"175\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">4</text><line x1=\"390\" y1=\"220\" x2=\"600\" y2=\"220\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"390\" y1=\"220\" x2=\"390\" y2=\"60\" stroke=\"black\" stroke-width=\"2\" /><text x=\"595\" y=\"242\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">t/s</text><text x=\"418\" y=\"65\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">y</text><path d=\"M390 90 Q445 220 500 220 T600 120\" fill=\"none\" stroke=\"black\" stroke-width=\"2.5\"/><text x=\"390\" y=\"245\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">0</text><text x=\"445\" y=\"245\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">1</text><text x=\"500\" y=\"245\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">2</text><text x=\"555\" y=\"245\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">3</text><text x=\"320\" y=\"305\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">甲：t=1 s波形图        乙：质点Q的振动图像</text></svg>",
+   "id": "mock-douyin30-phys1-8",
+   "no": "8",
+   "options": [
+    "A. 波沿 $x$ 轴正方向传播",
+    "B. 在 $t=1.5\\ \\mathrm{s}$ 时刻，质点 $P$ 的位移与质点 $Q$ 的位移相同",
+    "C. 在 $t=0$ 时刻，质点 $P$ 的加速度比质点 $Q$ 的加速度大",
+    "D. 质点 $P$ 与质点 $N$ 可能在某时刻振动方向相同"
+   ],
+   "paperId": "mock-douyin30-phys1",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京市高三七校联合体2026-2027学年上学期12月调研高三物理（抖音30批）",
+   "stem": "一简谐横波沿 $x$ 轴传播，$P$、$Q$、$N$ 分别是介质中平衡位置位于 $x=1\\ \\mathrm{m}$、$x=4\\ \\mathrm{m}$、$x=-1\\ \\mathrm{m}$ 的三个质点。在 $t=1\\ \\mathrm{s}$ 时刻波形图中，$N$ 位于波峰，$P$ 位于波谷，$Q$ 位于平衡位置；波长为 $4\\ \\mathrm{m}$。质点 $Q$ 的振动图像为余弦曲线，周期为 $4\\ \\mathrm{s}$，$t=0$ 时位于正向最大位移处，$t=1\\ \\mathrm{s}$ 时经过平衡位置向下运动。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "机械波",
+    "波形图",
+    "振动图像"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "向下磁通量增大，由楞次定律感应电流沿逆时针方向，圆环有收缩趋势，A、D错误；感应电动势 $E=\\frac{\\Delta\\Phi}{\\Delta t}=k\\pi r_1^2$ 恒定，电流 $I=\\frac{k\\pi r_1^2}{R}$ 恒定，B错误、C正确。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "感应电流的方向与判断流程",
+    "法拉第电磁感应定律",
+    "楞次定律的理解——增反减同"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 280\" width=\"640\" height=\"280\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"280\" fill=\"white\"/><circle cx=\"320\" cy=\"140\" r=\"115\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/><circle cx=\"320\" cy=\"140\" r=\"75\" fill=\"none\" stroke=\"black\" stroke-width=\"2.5\"/><text x=\"320\" y=\"120\" font-size=\"22\" text-anchor=\"middle\" font-family=\"serif\">× × ×</text><text x=\"320\" y=\"165\" font-size=\"22\" text-anchor=\"middle\" font-family=\"serif\">× × ×</text><text x=\"430\" y=\"60\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">r₂</text><text x=\"390\" y=\"100\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">r₁</text><text x=\"320\" y=\"275\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">磁场竖直向下且均匀增大</text></svg>",
+   "id": "mock-douyin30-phys1-9",
+   "no": "9",
+   "options": [
+    "A. 圆环内电流沿顺时针方向",
+    "B. 圆环内感应电流大小随时间均匀变化",
+    "C. 圆环内感应电流大小恒为 $\\frac{k\\pi r_1^2}{R}$",
+    "D. 圆环面积有增大的趋势"
+   ],
+   "paperId": "mock-douyin30-phys1",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京市高三七校联合体2026-2027学年上学期12月调研高三物理（抖音30批）",
+   "stem": "一闭合弹性导体圆环半径为 $r_1$、电阻为 $R$，置于光滑绝缘水平桌面上。在半径为 $r_2$（$r_2>r_1$）的圆形区域内存在一方向竖直向下的匀强磁场，圆环位于该区域内。磁感应强度大小按 $B=B_0+kt$ 的规律变化（$B_0$ 与 $k$ 均已知且 $k>0$）。则",
+   "subject": "物理",
+   "tags": [
+    "电磁感应",
+    "楞次定律",
+    "感应电流"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "设橡皮泥质量为 $\\Delta m$，总质量增大使加速度减小。绳拉力等于 $A$、$B$ 及粘在其上橡皮泥的总质量与加速度的乘积：粘在 $A$ 或 $B$ 上时拉力增大，粘在 $C$ 上时拉力减小，D错误。$A$、$B$ 间摩擦力等于 $A$ 及粘在其上橡皮泥的质量与加速度的乘积：粘在 $A$ 上时增大，粘在 $B$ 或 $C$ 上时减小。故只有A正确。",
+   "answer": "A",
+   "checkpointTags": [
+    "牛顿第二定律的内容与表达式 F=ma",
+    "静摩擦力的特点与取值范围",
+    "由受力求加速度的规范流程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"240\" fill=\"white\"/><line x1=\"60\" y1=\"190\" x2=\"580\" y2=\"190\" stroke=\"black\" stroke-width=\"3\" /><rect x=\"150\" y=\"90\" width=\"90\" height=\"50\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"150\" y=\"140\" width=\"90\" height=\"50\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"195\" y=\"122\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"195\" y=\"172\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">B</text><line x1=\"240\" y1=\"165\" x2=\"430\" y2=\"165\" stroke=\"black\" stroke-width=\"2\" /><rect x=\"430\" y=\"140\" width=\"90\" height=\"50\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"475\" y=\"172\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">C</text><line x1=\"520\" y1=\"165\" x2=\"575\" y2=\"165\" stroke=\"black\" stroke-width=\"2\" /><text x=\"560\" y=\"150\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">F→</text></svg>",
+   "id": "mock-douyin30-phys1-10",
+   "no": "10",
+   "options": [
+    "A. 若粘在 $A$ 木块上，绳的拉力增大，$A$、$B$ 间摩擦力增大",
+    "B. 若粘在 $B$ 木块上，绳的拉力增大，$A$、$B$ 间摩擦力增大",
+    "C. 若粘在 $C$ 木块上，绳的拉力减小，$A$、$B$ 间摩擦力不变",
+    "D. 无论粘在哪个木块上，绳的拉力均增大"
+   ],
+   "paperId": "mock-douyin30-phys1",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京市高三七校联合体2026-2027学年上学期12月调研高三物理（抖音30批）",
+   "stem": "光滑水平地面上有三个木块 $A$、$B$、$C$，$A$ 叠放在 $B$ 上，$B$、$C$ 之间用轻细绳连接，水平恒力 $F$ 作用在 $C$ 上并拉动三者一起做匀加速运动。运动过程中把一块橡皮泥粘在某一木块上，$A$、$B$ 始终没有相对滑动。则在粘上橡皮泥并达到稳定后，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "牛顿第二定律",
+    "整体法",
+    "摩擦力"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "小球由 $A$ 点运动到对侧点电势能增加 $24\\ \\mathrm{J}$，正电荷沿电场方向电势能减小，故电场方向水平向左，A错误；$qE\\cdot2R=24\\ \\mathrm{J}$，得 $E=12\\ \\mathrm{N\\cdot C^{-1}}$，B错误；$A$ 到 $C$ 电场力做负功，机械能减小，C错误。重力 $8\\ \\mathrm{N}$ 与电场力 $6\\ \\mathrm{N}$ 的合力为 $10\\ \\mathrm{N}$，等效重力加速度为 $12.5\\ \\mathrm{m\\cdot s^{-2}}$；恰好完整圆周运动时等效最高点速度满足 $\\frac{v_{\\min}^2}{R}=12.5\\ \\mathrm{m\\cdot s^{-2}}$，由能量关系得等效最低点 $v_{\\max}^2=125\\ \\mathrm{m^2\\cdot s^{-2}}$，最大支持力 $N=10\\ \\mathrm{N}+m\\frac{v_{\\max}^2}{R}=60\\ \\mathrm{N}$，D正确。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "静电力做功与电势能变化的关系",
+    "竖直面圆周的动力学与能量综合",
+    "圆周运动临界问题的一般方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 320\" width=\"640\" height=\"320\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"320\" fill=\"white\"/><circle cx=\"200\" cy=\"150\" r=\"110\" fill=\"none\" stroke=\"black\" stroke-width=\"2.5\"/><text x=\"75\" y=\"155\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"200\" y=\"285\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">C</text><text x=\"200\" y=\"155\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">O</text><line x1=\"90\" y1=\"150\" x2=\"310\" y2=\"150\" stroke=\"black\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"95\" y=\"210\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">v0↓</text><line x1=\"390\" y1=\"190\" x2=\"600\" y2=\"190\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"390\" y1=\"190\" x2=\"390\" y2=\"50\" stroke=\"black\" stroke-width=\"2\" /><text x=\"595\" y=\"212\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">θ</text><text x=\"418\" y=\"55\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">Ep</text><path d=\"M390 260 Q445 80 500 80 T600 260\" fill=\"none\" stroke=\"black\" stroke-width=\"2.5\"/><text x=\"500\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">π</text><text x=\"585\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">2π</text><text x=\"365\" y=\"85\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">Ep0</text><text x=\"360\" y=\"265\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">-Ep0</text><text x=\"320\" y=\"310\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">甲：圆轨道        乙：电势能随θ变化</text></svg>",
+   "id": "mock-douyin30-phys1-11",
+   "no": "11",
+   "options": [
+    "A. 电场强度的方向水平向右",
+    "B. 电场强度的大小为 $6\\ \\mathrm{N\\cdot C^{-1}}$",
+    "C. 小球从 $A$ 点运动到 $C$ 点的过程中机械能先增大后减小",
+    "D. 小球在运动过程中对轨道压力的最大值为 $60\\ \\mathrm{N}$"
+   ],
+   "paperId": "mock-douyin30-phys1",
+   "province": "江苏",
+   "score": 4,
+   "source": "南京市高三七校联合体2026-2027学年上学期12月调研高三物理（抖音30批）",
+   "stem": "竖直平面内的匀强电场中，有一质量为 $m=0.8\\ \\mathrm{kg}$、电荷量为 $q=0.5\\ \\mathrm{C}$ 的带正电小球（可视为质点），小球在半径 $R=2\\ \\mathrm{m}$ 的竖直光滑圆轨道内，从轨道左端 $A$ 点以速度 $v_0$ 沿轨道切线向下运动，恰好能做完整的圆周运动。角度 $\\theta$ 为小球从 $A$ 点起沿运动方向转过的圆心角，$C$ 点为轨道最低点。已知小球运动过程中电势能 $E_p$ 随 $\\theta$ 的变化为余弦曲线，$\\theta=0$ 时 $E_p=-12\\ \\mathrm{J}$，$\\theta=\\pi$ 时 $E_p$ 最大且最大值 $E_{p0}=12\\ \\mathrm{J}$，$g=10\\ \\mathrm{m\\cdot s^{-2}}$。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "电势能",
+    "等效重力",
+    "圆周运动临界"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）相邻计数点时间间隔 $T=0.04\\ \\mathrm{s}$，相邻位移差均为 $0.53\\ \\mathrm{cm}$，由 $\\Delta x=aT^2$ 得 $a=3.3\\ \\mathrm{m\\cdot s^{-2}}$。（2）拉力由弹簧测力计直接测出，不需用钩码重力近似拉力，故不需要。（3）平衡摩擦力后 $F=Ma$，$a$-$F$ 图像为过原点直线，选A。（4）斜率 $k=\\frac{1}{M}$，故 $M=\\frac{1}{k}$。（5）动滑轮使钩码加速度为小车加速度的一半，由 $F=Ma$ 与 $mg-2F=m\\frac{a}{2}$ 得 $a=\\frac{mg}{2M+\\frac{m}{2}}$，当 $m$ 趋于无穷大时 $a$ 趋于 $2g$，故最大值不超过 $2g$。",
+   "answer": "（1）$3.3\\ \\mathrm{m\\cdot s^{-2}}$；（2）不需要；（3）A；（4）$M=\\frac{1}{k}$；（5）$2g$",
+   "checkpointTags": [
+    "a–F 与 a–1/m 图像处理",
+    "逐差公式 Δx=aT²",
+    "平衡摩擦力与槽码质量远小于小车质量的条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 320\" width=\"640\" height=\"320\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"320\" fill=\"white\"/><line x1=\"80\" y1=\"150\" x2=\"430\" y2=\"150\" stroke=\"black\" stroke-width=\"3\" /><rect x=\"150\" y=\"115\" width=\"80\" height=\"35\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"190\" y=\"105\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">小车</text><line x1=\"230\" y1=\"132\" x2=\"470\" y2=\"132\" stroke=\"black\" stroke-width=\"2\" /><circle cx=\"480\" cy=\"145\" r=\"14\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"480\" y1=\"159\" x2=\"480\" y2=\"215\" stroke=\"black\" stroke-width=\"2\" /><circle cx=\"480\" cy=\"230\" r=\"16\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"496\" y1=\"230\" x2=\"496\" y2=\"80\" stroke=\"black\" stroke-width=\"2\" /><text x=\"540\" y=\"90\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">弹簧测力计</text><text x=\"480\" y=\"275\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">钩码</text><line x1=\"80\" y1=\"300\" x2=\"560\" y2=\"300\" stroke=\"black\" stroke-width=\"1\" /><text x=\"100\" y=\"290\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"180\" y=\"290\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"280\" y=\"290\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">C</text><text x=\"390\" y=\"290\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"520\" y=\"290\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">E</text><text x=\"320\" y=\"318\" font-size=\"14\" text-anchor=\"middle\" font-family=\"serif\">AB=7.21 cm，BC=7.74 cm，CD=8.27 cm，DE=8.80 cm</text></svg>",
+   "id": "mock-douyin30-phys1-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-douyin30-phys1",
+   "province": "江苏",
+   "score": 15,
+   "source": "南京市高三七校联合体2026-2027学年上学期12月调研高三物理（抖音30批）",
+   "stem": "为了探究质量一定时物体加速度与力的关系，某同学设计实验装置：小车质量为 $M$，钩码质量为 $m$，小车经轻绳绕过定滑轮和挂钩码的轻动滑轮，轻绳另一端连在竖直固定的弹簧测力计上，弹簧测力计可测出轻绳拉力；重力加速度为 $g$，实验时先平衡好摩擦力。（1）纸带上计数点 $A$、$B$、$C$、$D$、$E$ 相邻两点间均有一个打点，$AB=7.21\\ \\mathrm{cm}$，$BC=7.74\\ \\mathrm{cm}$，$CD=8.27\\ \\mathrm{cm}$，$DE=8.80\\ \\mathrm{cm}$。打点计时器频率为 $50\\ \\mathrm{Hz}$，求小车加速度大小（结果保留两位有效数字）。（2）本实验中钩码的质量是否需要远小于小车质量？（3）弹簧测力计示数记为 $F$，改变钩码质量并记录 $F$ 与小车加速度 $a$。选项A为 $a$-$F$ 过原点直线，B为纵截距不为零的直线，C为向上弯曲的曲线。能正确反映 $a$ 与 $F$ 之间规律的是哪一项？（4）已知第（3）问正确图像中直线的斜率大小为 $k$，求 $M$。（5）若不断增大钩码质量，小车加速度随之增大，但最大值不超过多少？",
+   "subject": "物理",
+   "tags": [
+    "探究加速度与力关系",
+    "纸带",
+    "动滑轮"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）光在 $BM$ 边的入射角为 $60^{\\circ}$，恰好全反射说明临界角 $C=60^{\\circ}$，由 $\\sin C=\\frac{1}{n}$ 得 $n=\\frac{2\\sqrt{3}}{3}$。（2）由几何关系，光在柱体内的路程为 $\\sqrt{3}a+\\frac{2\\sqrt{3}}{3}a=\\frac{5\\sqrt{3}}{3}a$；光速 $v=\\frac{c}{n}=\\frac{\\sqrt{3}}{2}c$，故 $t=\\frac{5\\sqrt{3}a}{3v}=\\frac{10a}{3c}$。",
+   "answer": "（1）$n=\\frac{2\\sqrt{3}}{3}$；（2）$t=\\frac{10a}{3c}$",
+   "checkpointTags": [
+    "临界角",
+    "全反射现象与条件",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"300\" fill=\"white\"/><polygon points=\"150,60 350,60 450,240 150,240\" fill=\"none\" stroke=\"black\" stroke-width=\"2.5\"/><text x=\"135\" y=\"55\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"135\" y=\"255\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"465\" y=\"255\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">M</text><text x=\"365\" y=\"55\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"410\" y=\"140\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">O</text><line x1=\"400\" y1=\"150\" x2=\"250\" y2=\"240\" stroke=\"black\" stroke-width=\"2\" /><line x1=\"250\" y1=\"240\" x2=\"150\" y2=\"183\" stroke=\"black\" stroke-width=\"2\" /><text x=\"300\" y=\"275\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">BM=3a</text><text x=\"430\" y=\"135\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">MD=2a</text><text x=\"250\" y=\"45\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">AD</text><text x=\"320\" y=\"160\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">60°</text></svg>",
+   "id": "mock-douyin30-phys1-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin30-phys1",
+   "province": "江苏",
+   "score": 6,
+   "source": "南京市高三七校联合体2026-2027学年上学期12月调研高三物理（抖音30批）",
+   "stem": "直角梯形 $ABMD$ 为某种透明材料制成的柱体的横截面，$AB$ 与 $BM$ 垂直，$\\angle DMB=60^{\\circ}$，$BM=3a$，$MD=2a$。一束光由 $MD$ 边的中点 $O$ 垂直于 $MD$ 入射，在 $BM$ 边恰好发生全反射，最后从 $AB$ 边射出。光在真空中的传播速度为 $c$。求：（1）该透明材料对该光的折射率 $n$；（2）光从 $O$ 点入射到从 $AB$ 边射出所用的时间 $t$。",
+   "subject": "物理",
+   "tags": [
+    "全反射",
+    "临界角",
+    "折射率"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）恰好通过最高点时 $mg=m\\frac{v_D^2}{R}$，由机械能守恒 $mg(h-2R)=\\frac{1}{2}mv_D^2$，得 $R=\\frac{2}{5}h=0.72\\ \\mathrm{m}$。（2）滑块到达传送带时速度 $v_F=\\sqrt{2gh}=6\\ \\mathrm{m\\cdot s^{-1}}$，加速度 $a_0=\\mu g=8\\ \\mathrm{m\\cdot s^{-2}}$，加速到 $8\\ \\mathrm{m\\cdot s^{-1}}$ 用时 $0.25\\ \\mathrm{s}$，相对位移为 $0.25\\ \\mathrm{m}$，故 $Q=\\mu mg\\cdot0.25\\ \\mathrm{m}=4\\ \\mathrm{J}$。（3）等质量弹性碰撞交换速度，$b$ 以 $8\\ \\mathrm{m\\cdot s^{-1}}$ 向右运动。$b$ 进入粗糙面后摩擦力随进入长度线性增大，做简谐运动；完全进入所需临界速度为 $\\sqrt{80}\\ \\mathrm{m\\cdot s^{-1}}$，大于 $8\\ \\mathrm{m\\cdot s^{-1}}$，故 $b$ 未完全进入便停下，$t_1$ 为四分之一周期。从 $3h$ 滑下时滑块离开传送带的速度为 $\\sqrt{76}\\ \\mathrm{m\\cdot s^{-1}}$，仍小于 $\\sqrt{80}\\ \\mathrm{m\\cdot s^{-1}}$，$b$ 仍未完全进入粗糙面，$t_2$ 也为四分之一周期，故 $t_1$ 与 $t_2$ 之比为 $1:1$。",
+   "answer": "（1）$R=0.72\\ \\mathrm{m}$；（2）$Q=4\\ \\mathrm{J}$；（3）$t_1$ 与 $t_2$ 之比为 $1:1$",
+   "checkpointTags": [
+    "轻绳模型（最高点临界速度 √gr）",
+    "摩擦生热与相对路程 Q=f·s相对",
+    "一动一静的弹性碰撞结论",
+    "回复力的特点与来源"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 260\" width=\"640\" height=\"260\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"260\" fill=\"white\"/><path d=\"M60 70 Q150 190 230 190\" fill=\"none\" stroke=\"black\" stroke-width=\"2.5\"/><text x=\"50\" y=\"60\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"230\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">B</text><circle cx=\"285\" cy=\"145\" r=\"45\" fill=\"none\" stroke=\"black\" stroke-width=\"2.5\"/><text x=\"285\" y=\"90\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">D</text><text x=\"285\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">C(E)</text><line x1=\"330\" y1=\"190\" x2=\"430\" y2=\"190\" stroke=\"black\" stroke-width=\"3\" /><text x=\"380\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">FG传送带</text><line x1=\"430\" y1=\"175\" x2=\"600\" y2=\"175\" stroke=\"black\" stroke-width=\"4\" /><text x=\"515\" y=\"160\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">b</text><text x=\"430\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">G</text><text x=\"600\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">P</text><text x=\"80\" y=\"140\" font-size=\"16\" text-anchor=\"middle\" font-family=\"serif\">h=1.8 m</text></svg>",
+   "id": "mock-douyin30-phys1-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-douyin30-phys1",
+   "province": "江苏",
+   "score": 15,
+   "source": "南京市高三七校联合体2026-2027学年上学期12月调研高三物理（抖音30批）",
+   "stem": "某轨道模型中，弧形轨道 $AB$ 在 $B$ 处与水平轨道平滑连接，圆形轨道 $CDE$ 的 $C$、$E$ 略微错开，$FG$ 为长度 $L_1=2\\ \\mathrm{m}$ 的传送带，$GP$ 为长度 $L_2=10\\ \\mathrm{m}$ 的光滑水平面，$P$ 右侧 $PQ$ 为足够长的水平面。一质量 $m=2\\ \\mathrm{kg}$ 的可视为质点的小滑块 $a$ 从距离水平轨道 $h=1.8\\ \\mathrm{m}$ 高处由静止滑下，恰好能通过圆形轨道最高点 $D$，之后滑上以恒定速率 $v_0=8\\ \\mathrm{m\\cdot s^{-1}}$ 向右运动的传送带，$a$ 离开传送带时与静置于水平面 $GP$ 上、质量 $M=2\\ \\mathrm{kg}$、长度 $L_3=10\\ \\mathrm{m}$ 的长木板 $b$ 的左端发生弹性碰撞。已知滑块 $a$ 与传送带间、木板 $b$ 与水平面 $PQ$ 间的动摩擦因数均为 $\\mu=0.8$，其他摩擦和阻力均不计，$g=10\\ \\mathrm{m\\cdot s^{-2}}$。求：（1）$CDE$ 圆形轨道的半径 $R$；（2）滑块 $a$ 与传送带间因摩擦产生的热量 $Q$；（3）滑块 $a$ 与长木板 $b$ 碰撞后，$b$ 经时间 $t_1$ 停下；若 $a$ 从高 $3h$ 处由静止滑下，其他条件不变，$b$ 经时间 $t_2$ 停下。求 $t_1$ 与 $t_2$ 之比。",
+   "subject": "物理",
+   "tags": [
+    "圆周运动临界",
+    "传送带摩擦生热",
+    "弹性碰撞",
+    "简谐运动"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

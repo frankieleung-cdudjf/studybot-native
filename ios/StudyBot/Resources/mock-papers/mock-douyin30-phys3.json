@@ -1,0 +1,332 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin30-phys3",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "间距 $d=5\\times10^{-3}\\ \\mathrm{m}$，由 $U=Ed$ 得电势差至少为 $U=4\\times10^6\\times5\\times10^{-3}\\ \\mathrm{V}=2\\times10^4\\ \\mathrm{V}$，故选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "公式 U=Ed 的推导",
+    "U=Ed 的适用条件与 d 的含义（沿场强方向的距离）",
+    "静电的危害与防止措施"
+   ],
+   "id": "mock-douyin30-phys3-1",
+   "no": "1",
+   "options": [
+    "A. $2.0\\times10^2\\ \\mathrm{V}$",
+    "B. $4.0\\times10^3\\ \\mathrm{V}$",
+    "C. $1.0\\times10^4\\ \\mathrm{V}$",
+    "D. $2.0\\times10^4\\ \\mathrm{V}$"
+   ],
+   "paperId": "mock-douyin30-phys3",
+   "province": "全国",
+   "score": 4,
+   "source": "2025年“三新”协同教研共同体高二联考物理试卷（抖音30批）",
+   "stem": "生活中空气干燥时，人与物体之间容易发生静电放电。已知空气的击穿场强约为 $4\\times10^6\\ \\mathrm{V\\cdot m^{-1}}$，当带电体与人手指间的距离为 $5\\ \\mathrm{mm}$ 时发生放电，则两者间的电势差至少约为",
+   "subject": "物理",
+   "tags": [
+    "静电放电",
+    "电势差与场强"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "导线左右两侧磁场方向相反且对称分布，初始时穿过线圈的磁通量为零。向上运动、绕导线转动或绕对称轴转动时，左右两部分磁通量仍相互抵消；向右运动时对称性被破坏，磁通量不再为零并发生变化，故选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "磁通量的定义 Φ=BS",
+    "磁通量变化的三种方式",
+    "判断磁通量是否变化的典型题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect width=\"640\" height=\"300\" fill=\"white\"/><line x1=\"320\" y1=\"30\" x2=\"320\" y2=\"270\" stroke=\"black\" stroke-width=\"3\"/><polygon points=\"320,20 312,38 328,38\" fill=\"black\"/><rect x=\"220\" y=\"70\" width=\"200\" height=\"170\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"210\" y=\"65\" font-size=\"20\" text-anchor=\"middle\">A</text><text x=\"435\" y=\"65\" font-size=\"20\" text-anchor=\"middle\">B</text><text x=\"435\" y=\"260\" font-size=\"20\" text-anchor=\"middle\">C</text><text x=\"210\" y=\"260\" font-size=\"20\" text-anchor=\"middle\">D</text><text x=\"345\" y=\"55\" font-size=\"20\" text-anchor=\"middle\">I</text></svg>",
+   "id": "mock-douyin30-phys3-2",
+   "no": "2",
+   "options": [
+    "A. 线圈向上运动",
+    "B. 线圈向右运动",
+    "C. 线圈绕导线转动",
+    "D. 线圈绕上下两边中点连线转动"
+   ],
+   "paperId": "mock-douyin30-phys3",
+   "province": "全国",
+   "score": 4,
+   "source": "2025年“三新”协同教研共同体高二联考物理试卷（抖音30批）",
+   "stem": "如图所示，一根通电直导线竖直放置，矩形线圈 $ABCD$ 与导线在同一平面内，导线位于线圈左右两边正中间并与上下两边中点的连线重合。下列运动中，线圈的磁通量发生变化的是",
+   "subject": "物理",
+   "tags": [
+    "磁通量",
+    "通电直导线磁场"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "设绳的拉力为 $F_{\\mathrm{c}}$，对两球分别用力的三角形与几何三角形相似可得 $\\frac{m_1g}{OC}=\\frac{F_{\\mathrm{c}}}{AC}$、$\\frac{m_2g}{OC}=\\frac{F_{\\mathrm{c}}}{BC}$，于是 $\\frac{m_1}{m_2}=\\frac{BC}{AC}$。因 $\\alpha<\\beta$，有 $BC>AC$，故 $m_1>m_2$，选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "三力平衡的解法（合成法、分解法、封闭三角形法）",
+    "受力分析的步骤（一重、二弹、三摩擦、四其他）",
+    "向心力的来源分析（受力分析找指向圆心合力）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect width=\"640\" height=\"300\" fill=\"white\"/><path d=\"M80 80 Q320 360 560 80\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"150\" y1=\"285\" x2=\"490\" y2=\"285\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"190\" y1=\"210\" x2=\"330\" y2=\"95\" stroke=\"black\"/><line x1=\"330\" y1=\"95\" x2=\"475\" y2=\"165\" stroke=\"black\"/><line x1=\"330\" y1=\"95\" x2=\"330\" y2=\"245\" stroke=\"black\" stroke-dasharray=\"5 5\"/><circle cx=\"190\" cy=\"210\" r=\"13\" fill=\"black\"/><circle cx=\"475\" cy=\"165\" r=\"13\" fill=\"black\"/><text x=\"170\" y=\"245\" font-size=\"20\" text-anchor=\"middle\">A m1</text><text x=\"500\" y=\"150\" font-size=\"20\" text-anchor=\"middle\">B m2</text><text x=\"335\" y=\"85\" font-size=\"20\" text-anchor=\"middle\">O</text><text x=\"300\" y=\"150\" font-size=\"20\" text-anchor=\"middle\">α</text><text x=\"365\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">β</text></svg>",
+   "id": "mock-douyin30-phys3-3",
+   "no": "3",
+   "options": [
+    "A. $m_1>m_2$",
+    "B. $m_1<m_2$",
+    "C. $m_1=m_2$",
+    "D. 无法比较 $m_1$ 与 $m_2$"
+   ],
+   "paperId": "mock-douyin30-phys3",
+   "province": "全国",
+   "score": 4,
+   "source": "2025年“三新”协同教研共同体高二联考物理试卷（抖音30批）",
+   "stem": "如图所示，两个小球 $A$、$B$ 放在光滑的半球形碗内，用一根轻绳相连并保持静止。$A$、$B$ 的质量分别为 $m_1$、$m_2$，碗的球心为 $O$，$OA$、$OB$ 与竖直方向的夹角分别为 $\\alpha$、$\\beta$，且 $\\alpha<\\beta$。下列关系正确的是",
+   "subject": "物理",
+   "tags": [
+    "共点力平衡",
+    "相似三角形"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "瓶内气体做功，水火箭机械能不守恒，A 错误；推力来自向下喷出的水对火箭的反作用力，B 错误；系统受重力等外力，动量不守恒，C 错误。$\\Delta t$ 内喷出水的质量 $\\Delta m=\\rho v\\Delta t\\cdot\\pi\\left(\\frac{d}{2}\\right)^2$，由动量定理 $F\\Delta t=\\Delta mv$，得 $F=\\frac{\\pi\\rho v²d^2}{4}$，故选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "流体问题：连续介质的冲击力",
+    "反冲现象与原理",
+    "动量定理的内容与应用流程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect width=\"640\" height=\"300\" fill=\"white\"/><polygon points=\"320,35 255,105 385,105\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"270\" y=\"105\" width=\"100\" height=\"120\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"270\" y=\"175\" width=\"100\" height=\"50\" fill=\"#bcd7f0\"/><polygon points=\"305,245 335,245 320,285\" fill=\"black\"/><text x=\"430\" y=\"80\" font-size=\"20\" text-anchor=\"middle\">水火箭</text><text x=\"430\" y=\"180\" font-size=\"20\" text-anchor=\"middle\">水</text><text x=\"430\" y=\"255\" font-size=\"20\" text-anchor=\"middle\">喷口 d</text></svg>",
+   "id": "mock-douyin30-phys3-4",
+   "no": "4",
+   "options": [
+    "A. 水喷出的过程中，水火箭的机械能守恒",
+    "B. 水火箭的推力来源于喷出的水受到的重力",
+    "C. 水喷出时，水火箭和水组成的系统动量守恒",
+    "D. 水火箭所受推力的大小为 $\\frac{\\pi\\rho v²d^2}{4}$"
+   ],
+   "paperId": "mock-douyin30-phys3",
+   "province": "全国",
+   "score": 4,
+   "source": "2025年“三新”协同教研共同体高二联考物理试卷（抖音30批）",
+   "stem": "水火箭靠瓶内压缩空气把水向下喷出而获得推力。设喷口直径为 $d$，水喷出的速度大小为 $v$，水的密度为 $\\rho$。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "水火箭",
+    "动量定理",
+    "流体冲击"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "电子带负电，在电势较高的 $a$ 点电势能更低，A 正确。等差等势面越密处场强越大，故电子在 $a$ 点受力与加速度更小，B、C 错误。电场力做功 $W=-e\\times(-1-0)\\times10^{-3}\\ \\mathrm{V}=1\\times10^{-3}\\ \\mathrm{eV}$，D 错误。故选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "等势面的疏密与场强大小",
+    "电势与电势能的综合判断（正、负电荷分别讨论）",
+    "电场力做功的多种求法（W=qU、动能定理等）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect width=\"640\" height=\"300\" fill=\"white\"/><path d=\"M90 230 Q180 60 300 120 T560 90\" fill=\"none\" stroke=\"black\"/><path d=\"M110 255 Q210 105 320 155 T545 140\" fill=\"none\" stroke=\"black\"/><path d=\"M390 250 Q440 150 520 180 T590 230\" fill=\"none\" stroke=\"black\"/><path d=\"M415 265 Q465 190 525 210\" fill=\"none\" stroke=\"black\"/><circle cx=\"180\" cy=\"145\" r=\"6\" fill=\"black\"/><circle cx=\"485\" cy=\"205\" r=\"6\" fill=\"black\"/><text x=\"180\" y=\"130\" font-size=\"20\" text-anchor=\"middle\">a 0 mV</text><text x=\"485\" y=\"190\" font-size=\"20\" text-anchor=\"middle\">b -1 mV</text><text x=\"320\" y=\"45\" font-size=\"20\" text-anchor=\"middle\">等差等势面（b 附近较密）</text></svg>",
+   "id": "mock-douyin30-phys3-5",
+   "no": "5",
+   "options": [
+    "A. 电子在 $a$ 点的电势能比在 $b$ 点低",
+    "B. 电子在 $a$ 点的加速度比在 $b$ 点大",
+    "C. $a$、$b$ 两点的电场强度大小相等、方向相同",
+    "D. 电子从 $a$ 点移到 $b$ 点，电场力做功为 $-1\\times10^{-3}\\ \\mathrm{eV}$"
+   ],
+   "paperId": "mock-douyin30-phys3",
+   "province": "全国",
+   "score": 4,
+   "source": "2025年“三新”协同教研共同体高二联考物理试卷（抖音30批）",
+   "stem": "如图所示为某电场的等差等势面分布，$a$ 点电势为 $0\\ \\mathrm{mV}$，$b$ 点电势为 $-1\\ \\mathrm{mV}$，且 $b$ 点附近等势面较 $a$ 点附近密集。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "等势面",
+    "电势能"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "由 $I=nqSv$ 得 $v=\\frac{I}{nqS}$，同种材料 $n$、$q$ 相同。由 $R=\\rho\\frac{L}{S}$ 得 $R_a:R_b:R_c=\\frac{1}{S_a}:\\frac{1}{S_b}:\\frac{1}{S_c}=6:3:2$。$a$、$b$ 串联支路与 $c$ 支路并联，电压相等，设两支路电流分别为 $I_1$、$I_2$，则 $I_1(R_a+R_b)=I_2R_c$，得 $\\frac{I_2}{I_1}=\\frac{9}{2}$。再由 $v$ 与 $\\frac{I}{S}$ 成正比得 $v_a:v_b:v_c=2:1:3$，故选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "电流微观表达式 I=nqSv 及应用",
+    "电阻定律 R=ρL/S 的定量计算",
+    "并联分流公式及应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect width=\"640\" height=\"300\" fill=\"white\"/><polygon points=\"320,45 150,250 490,250\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><line x1=\"150\" y1=\"250\" x2=\"490\" y2=\"250\" stroke=\"black\" stroke-width=\"7\"/><text x=\"320\" y=\"35\" font-size=\"20\" text-anchor=\"middle\">顶点</text><text x=\"215\" y=\"155\" font-size=\"20\" text-anchor=\"middle\">a</text><text x=\"425\" y=\"155\" font-size=\"20\" text-anchor=\"middle\">b</text><text x=\"320\" y=\"280\" font-size=\"20\" text-anchor=\"middle\">c</text><text x=\"120\" y=\"270\" font-size=\"20\" text-anchor=\"middle\">入</text><text x=\"520\" y=\"270\" font-size=\"20\" text-anchor=\"middle\">出</text></svg>",
+   "id": "mock-douyin30-phys3-6",
+   "no": "6",
+   "options": [
+    "A. $2:1:3$",
+    "B. $3:1:3$",
+    "C. $3:1:1$",
+    "D. $4:3:2$"
+   ],
+   "paperId": "mock-douyin30-phys3",
+   "province": "全国",
+   "score": 4,
+   "source": "2025年“三新”协同教研共同体高二联考物理试卷（抖音30批）",
+   "stem": "如图所示，由同种材料制成的三根等长导线 $a$、$b$、$c$ 构成等边三角形电路，其中 $a$、$b$ 为两腰，$c$ 为底边，横截面积之比 $S_a:S_b:S_c=1:2:3$。电流从底边左端流入、右端流出，则 $a$、$b$、$c$ 中自由电子定向移动速率之比为",
+   "subject": "物理",
+   "tags": [
+    "电流微观表达式",
+    "电阻定律",
+    "并联分流"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "接触时部分机械能转化为弹性势能，A 错误。空中运动时间 $t=2.8\\ \\mathrm{s}-1.2\\ \\mathrm{s}=1.6\\ \\mathrm{s}$，离开蹦床速度 $v=g\\frac{t}{2}=8\\ \\mathrm{m\\cdot s^{-1}}$，动量 $p=mv=320\\ \\mathrm{kg\\cdot m\\cdot s^{-1}}$，B 正确。最低点弹力大于重力且速度为零，加速度大于 $g$，C 错误。从最低点到离开蹦床，由动量定理 $I-mg(t_b-t_a)=mv$，得蹦床冲量 $I=520\\ \\mathrm{N\\cdot s}$，D 正确。故选 BD。",
+   "answer": "BD",
+   "checkpointTags": [
+    "动量的定义与单位",
+    "动量定理的内容与应用流程",
+    "变力的冲量与 F-t 图像"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect width=\"640\" height=\"300\" fill=\"white\"/><line x1=\"80\" y1=\"250\" x2=\"580\" y2=\"250\" stroke=\"black\"/><line x1=\"80\" y1=\"250\" x2=\"80\" y2=\"40\" stroke=\"black\"/><path d=\"M150 250 Q190 70 235 250\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M420 250 Q470 70 520 250\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"60\" y=\"45\" font-size=\"20\" text-anchor=\"middle\">F</text><text x=\"590\" y=\"255\" font-size=\"20\" text-anchor=\"middle\">t</text><text x=\"150\" y=\"275\" font-size=\"20\" text-anchor=\"middle\">a=0.7 s</text><text x=\"235\" y=\"275\" font-size=\"20\" text-anchor=\"middle\">b=1.2 s</text><text x=\"420\" y=\"275\" font-size=\"20\" text-anchor=\"middle\">2.8 s</text></svg>",
+   "id": "mock-douyin30-phys3-8",
+   "no": "8",
+   "options": [
+    "A. 人与蹦床接触过程中人的机械能守恒",
+    "B. 人离开蹦床时动量大小为 $320\\ \\mathrm{kg\\cdot m\\cdot s^{-1}}$",
+    "C. 人在最低点的加速度小于 $g$",
+    "D. 从 $a$ 时刻到 $b$ 时刻，蹦床给人的冲量大小为 $520\\ \\mathrm{N\\cdot s}$"
+   ],
+   "paperId": "mock-douyin30-phys3",
+   "province": "全国",
+   "score": 6,
+   "source": "2025年“三新”协同教研共同体高二联考物理试卷（抖音30批）",
+   "stem": "质量为 $40\\ \\mathrm{kg}$ 的人站在蹦床上运动，传感器记录蹦床对人的作用力随时间变化的图像如图所示。人在 $a$ 时刻到达最低点，$b$ 时刻离开蹦床，下一次与蹦床接触的时刻为 $2.8\\ \\mathrm{s}$，其中 $a=0.7\\ \\mathrm{s}$、$b=1.2\\ \\mathrm{s}$。取 $g=10\\ \\mathrm{m\\cdot s^{-2}}$，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "蹦床",
+    "冲量",
+    "动量"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "外电阻减小，由闭合电路欧姆定律知干路电流增大，B 正确；路端电压 $U=E-Ir$ 减小，A 错误。电压表与电流表示数之比等于外电阻，故减小，C 错误。由 $\\Delta U=-r\\Delta I$ 知该比值绝对值等于内阻 $r$，不变，D 正确。故选 BD。",
+   "answer": "BD",
+   "checkpointTags": [
+    "路端电压 U=E−Ir 与外电阻的函数关系",
+    "程序法标准推理链",
+    "电表示数变化量分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect width=\"640\" height=\"300\" fill=\"white\"/><rect x=\"110\" y=\"70\" width=\"420\" height=\"170\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"210\" cy=\"70\" r=\"24\" fill=\"white\" stroke=\"black\"/><circle cx=\"420\" cy=\"155\" r=\"24\" fill=\"white\" stroke=\"black\"/><rect x=\"485\" y=\"105\" width=\"26\" height=\"100\" fill=\"white\" stroke=\"black\"/><line x1=\"498\" y1=\"150\" x2=\"545\" y2=\"115\" stroke=\"black\"/><text x=\"210\" y=\"78\" font-size=\"20\" text-anchor=\"middle\">A</text><text x=\"420\" y=\"163\" font-size=\"20\" text-anchor=\"middle\">V</text><text x=\"500\" y=\"235\" font-size=\"20\" text-anchor=\"middle\">R</text><text x=\"150\" y=\"265\" font-size=\"20\" text-anchor=\"middle\">电源 E、r</text></svg>",
+   "id": "mock-douyin30-phys3-9",
+   "no": "9",
+   "options": [
+    "A. 路端电压变大",
+    "B. 电流表示数变大",
+    "C. 电压表示数与电流表示数之比变大",
+    "D. 电压表示数变化量与电流表示数变化量之比的绝对值不变"
+   ],
+   "paperId": "mock-douyin30-phys3",
+   "province": "全国",
+   "score": 6,
+   "source": "2025年“三新”协同教研共同体高二联考物理试卷（抖音30批）",
+   "stem": "如图所示电路中，电源电动势为 $E$、内阻为 $r$，滑动变阻器为 $R$，电压表测路端电压，电流表测干路电流。滑片向上移动时，滑动变阻器接入电路的电阻减小。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "闭合电路",
+    "动态分析"
+   ],
+   "type": "多选题",
+   "year": 2025
+  },
+  {
+   "analysis": "(1) 挡光时间变小说明滑块加速，导轨左端偏低，应升高左端。(2) $d=\\left(34-10\\times\\frac{19}{20}\\right)\\ \\mathrm{mm}=24.50\\ \\mathrm{mm}$。(3) 三个速度大小分别为 $\\frac{d}{\\Delta t_1}$、$\\frac{d}{\\Delta t_2}$、$\\frac{d}{\\Delta t_3}$，取向右为正方向，由 $m_1\\frac{d}{\\Delta t_1}=m_2\\frac{d}{\\Delta t_2}-m_1\\frac{d}{\\Delta t_3}$ 得 $\\frac{m_1}{\\Delta t_1}=\\frac{m_2}{\\Delta t_2}-\\frac{m_1}{\\Delta t_3}$。",
+   "answer": "(1) 升高。(2) $24.50$。(3) $\\frac{m_1}{\\Delta t_1}=\\frac{m_2}{\\Delta t_2}-\\frac{m_1}{\\Delta t_3}$。",
+   "checkpointTags": [
+    "实验原理：气垫导轨法",
+    "游标卡尺的读数",
+    "动量守恒定律的内容与表达式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect width=\"640\" height=\"300\" fill=\"white\"/><rect x=\"70\" y=\"170\" width=\"500\" height=\"22\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"180\" y=\"125\" width=\"70\" height=\"48\" fill=\"#ddd\" stroke=\"black\"/><rect x=\"400\" y=\"125\" width=\"70\" height=\"48\" fill=\"#ddd\" stroke=\"black\"/><line x1=\"215\" y1=\"70\" x2=\"215\" y2=\"125\" stroke=\"black\"/><line x1=\"435\" y1=\"70\" x2=\"435\" y2=\"125\" stroke=\"black\"/><text x=\"215\" y=\"60\" font-size=\"20\" text-anchor=\"middle\">光电门1</text><text x=\"435\" y=\"60\" font-size=\"20\" text-anchor=\"middle\">光电门2</text><text x=\"215\" y=\"155\" font-size=\"20\" text-anchor=\"middle\">A</text><text x=\"435\" y=\"155\" font-size=\"20\" text-anchor=\"middle\">B</text><text x=\"320\" y=\"235\" font-size=\"20\" text-anchor=\"middle\">气垫导轨</text></svg>",
+   "id": "mock-douyin30-phys3-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-douyin30-phys3",
+   "province": "全国",
+   "score": 6,
+   "source": "2025年“三新”协同教研共同体高二联考物理试卷（抖音30批）",
+   "stem": "（6 分）用气垫导轨验证动量守恒定律，装置如图所示。滑块 $A$、$B$ 的质量分别为 $m_1$、$m_2$，遮光条宽度均为 $d$。\n(1) 打开气泵，先取走滑块 $B$，待气流稳定后让滑块 $A$ 通过光电门 1、2，若通过光电门 1 的挡光时间大于通过光电门 2 的挡光时间，为使导轨水平，应调节左侧底座旋钮使导轨左端____（填“升高”或“降低”）。\n(2) 用游标卡尺测遮光条宽度，主尺读数为 $34\\ \\mathrm{mm}$，游标尺第 10 条刻线与主尺刻线对齐，游标尺总长为 $19\\ \\mathrm{mm}$，则遮光条宽度为____$\\mathrm{mm}$。\n(3) 滑块 $A$ 向右运动与静止的滑块 $B$ 碰撞后反弹。$A$ 碰撞前、后两次通过光电门 1 的挡光时间分别为 $\\Delta t_1$、$\\Delta t_3$，$B$ 碰撞后通过光电门 2 的挡光时间为 $\\Delta t_2$。若动量守恒，应满足的关系式为____（用 $m_1$、$m_2$、$\\Delta t_1$、$\\Delta t_2$、$\\Delta t_3$ 表示）。",
+   "subject": "物理",
+   "tags": [
+    "气垫导轨",
+    "验证动量守恒",
+    "游标卡尺"
+   ],
+   "type": "实验题",
+   "year": 2025
+  },
+  {
+   "analysis": "(1) 电源内电压 $U_{\\mathrm{内}}=E-U_1-U_2=3\\ \\mathrm{V}$，电流 $I=\\frac{U_{\\mathrm{内}}}{r_0}=3\\ \\mathrm{A}$。(2) $R=\\frac{U_2}{I}=1\\ \\Omega$。(3) 电动机输入功率等于线圈热功率与输出机械功率之和，$U_1I=I^2r_1+mgv$，代入数据得 $v=0.3\\ \\mathrm{m\\cdot s^{-1}}$。",
+   "answer": "(1) $3\\ \\mathrm{A}$。(2) $1\\ \\Omega$。(3) $0.3\\ \\mathrm{m\\cdot s^{-1}}$。",
+   "checkpointTags": [
+    "非纯电阻电路的能量关系",
+    "电动机模型",
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect width=\"640\" height=\"300\" fill=\"white\"/><rect x=\"90\" y=\"80\" width=\"460\" height=\"150\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"240\" cy=\"155\" r=\"30\" fill=\"white\" stroke=\"black\"/><circle cx=\"430\" cy=\"155\" r=\"30\" fill=\"white\" stroke=\"black\"/><rect x=\"300\" y=\"55\" width=\"70\" height=\"28\" fill=\"white\" stroke=\"black\"/><text x=\"240\" y=\"163\" font-size=\"20\" text-anchor=\"middle\">M</text><text x=\"430\" y=\"163\" font-size=\"20\" text-anchor=\"middle\">V₂</text><text x=\"335\" y=\"75\" font-size=\"20\" text-anchor=\"middle\">V₁</text><text x=\"140\" y=\"265\" font-size=\"20\" text-anchor=\"middle\">电源与电阻 R 串联</text></svg>",
+   "id": "mock-douyin30-phys3-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin30-phys3",
+   "province": "全国",
+   "score": 10,
+   "source": "2025年“三新”协同教研共同体高二联考物理试卷（抖音30批）",
+   "stem": "（10 分）某工厂用直流电动机提升钢材，电路如图所示。电源电动势 $E=12\\ \\mathrm{V}$、内阻 $r_0=1\\ \\Omega$，电动机线圈电阻 $r_1=1\\ \\Omega$，钢材质量 $m=3\\ \\mathrm{kg}$。钢材匀速上升时，电压表 $V_1$ 的示数 $U_1=6\\ \\mathrm{V}$，电压表 $V_2$ 的示数 $U_2=3\\ \\mathrm{V}$，其中 $V_1$ 测电动机两端电压，$V_2$ 测电阻 $R$ 两端电压。取 $g=10\\ \\mathrm{m\\cdot s^{-2}}$，求：\n(1) 流经直流电动机的电流 $I$；\n(2) 电阻 $R$ 的阻值；\n(3) 钢材匀速上升的速度大小 $v$。",
+   "subject": "物理",
+   "tags": [
+    "电动机",
+    "闭合电路",
+    "功率"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "(1) 弹性碰撞满足 $mv=mv_{A1}+2mv_{B1}$ 与 $\\frac{1}{2}mv²=\\frac{1}{2}mv_{A1}^2+\\frac{1}{2}\\cdot2mv_{B1}^2$，得 $v_{A1}=-\\frac{v}{3}$、$v_{B1}=\\frac{2v}{3}$，故 $|\\Delta v_A|=\\frac{4}{3}v$。(2) 两球对槽作用力大小分别为 $m\\frac{v²}{9R}$ 与 $2m\\frac{4v²}{9R}$，共线且方向相反时合力最小，为 $\\frac{7mv²}{9R}$。角速度分别为 $\\frac{v}{3R}$、$\\frac{2v}{3R}$，由相对转角 $\\pi$ 得时间 $\\frac{\\pi R}{v}$。(3) 相邻两次碰撞时间间隔均为 $\\frac{2\\pi R}{v}$，碰撞位置每 6 次循环回到 $b$ 点，周期为 $\\frac{12\\pi R}{v}$，故 $t'=\\frac{12n\\pi R}{v}$（$n=1,2,3,\\cdots$）。",
+   "answer": "(1) $\\frac{4}{3}v$。(2) 合力最小值 $\\frac{7mv²}{9R}$，时间 $\\frac{\\pi R}{v}$。(3) $t'=\\frac{12n\\pi R}{v}$（$n=1,2,3,\\cdots$）。",
+   "checkpointTags": [
+    "弹性碰撞及其规律",
+    "一动一静的弹性碰撞结论",
+    "多次碰撞与临界问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect width=\"640\" height=\"300\" fill=\"white\"/><circle cx=\"320\" cy=\"150\" r=\"115\" fill=\"none\" stroke=\"black\" stroke-width=\"4\"/><line x1=\"320\" y1=\"150\" x2=\"320\" y2=\"35\" stroke=\"black\" stroke-dasharray=\"5 5\"/><line x1=\"320\" y1=\"150\" x2=\"420\" y2=\"208\" stroke=\"black\" stroke-dasharray=\"5 5\"/><line x1=\"320\" y1=\"150\" x2=\"220\" y2=\"208\" stroke=\"black\" stroke-dasharray=\"5 5\"/><circle cx=\"420\" cy=\"208\" r=\"10\" fill=\"black\"/><text x=\"320\" y=\"28\" font-size=\"20\" text-anchor=\"middle\">a</text><text x=\"445\" y=\"225\" font-size=\"20\" text-anchor=\"middle\">b</text><text x=\"195\" y=\"225\" font-size=\"20\" text-anchor=\"middle\">c</text><text x=\"320\" y=\"158\" font-size=\"20\" text-anchor=\"middle\">O</text></svg>",
+   "id": "mock-douyin30-phys3-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin30-phys3",
+   "province": "全国",
+   "score": 16,
+   "source": "2025年“三新”协同教研共同体高二联考物理试卷（抖音30批）",
+   "stem": "（16 分）如图所示，水平面内固定一半径为 $R$ 的圆形窄槽，$a$、$b$、$c$ 为槽上三等分点。质量为 $m$ 的小球 $A$ 以速度 $v$ 沿槽运动，质量为 $2m$ 的小球 $B$ 静止在槽内，两球第一次在 $b$ 点发生弹性碰撞，之后两球沿槽运动并多次弹性碰撞。求：\n(1) 第一次碰撞后 $A$ 球速度变化量的大小；\n(2) 第一次碰撞后到第二次碰撞前，$A$、$O$、$B$ 共线时两球对窄槽作用力的合力最小值，以及第一次碰撞后到 $A$、$O$、$B$ 共线所用的时间；\n(3) 若经过时间 $t'$ 后两球又在 $b$ 点相碰，求 $t'$ 的所有可能值。",
+   "subject": "物理",
+   "tags": [
+    "弹性碰撞",
+    "圆周运动",
+    "多次碰撞"
+   ],
+   "type": "解答题",
+   "year": 2025
+  }
+ ]
+}

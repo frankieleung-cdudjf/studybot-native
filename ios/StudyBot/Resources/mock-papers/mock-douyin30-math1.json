@@ -1,0 +1,544 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin30-math1",
+  "province": "江苏",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$\\frac{x-2}{x+1}<0$ 得 $-1<x<2$，其中整数为 $0,1$，故 $A=\\{0,1\\}$，$\\complement_U A=\\{-1,2,3\\}$。故选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "全集与补集",
+    "集合的表示方法（列举法与描述法）",
+    "分式不等式与高次不等式（穿针引线）*"
+   ],
+   "id": "mock-douyin30-math1-1",
+   "no": "1",
+   "options": [
+    "A. $\\{-1\\}$",
+    "B. $\\{3\\}$",
+    "C. $\\{-1,3\\}$",
+    "D. $\\{-1,2,3\\}$"
+   ],
+   "paperId": "mock-douyin30-math1",
+   "province": "江苏",
+   "score": 5,
+   "source": "2026.12南通海门高三二调数学（抖音30批）",
+   "stem": "已知 $U=\\{-1,0,1,2,3\\}$，集合 $A=\\left\\{x\\in\\mathbf{Z}\\mid \\frac{x-2}{x+1}<0\\right\\}$，则 $\\complement_U A=$",
+   "subject": "数学",
+   "tags": [
+    "集合补集",
+    "分式不等式"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "设公差为 $d$。$S_3=3a_1+3d$，$3a_3+6=3a_1+6d+6$，由 $S_3=3a_3+6$ 得 $3d=6d+6$，解得 $d=-2$。故选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式",
+    "等差中项与等差数列的性质"
+   ],
+   "id": "mock-douyin30-math1-2",
+   "no": "2",
+   "options": [
+    "A. $-1$",
+    "B. $1$",
+    "C. $-2$",
+    "D. $2$"
+   ],
+   "paperId": "mock-douyin30-math1",
+   "province": "江苏",
+   "score": 5,
+   "source": "2026.12南通海门高三二调数学（抖音30批）",
+   "stem": "设等差数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，若 $S_3=3a_3+6$，则 $\\{a_n\\}$ 的公差为",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "公差"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "以 $A$ 为原点，$\\overrightarrow{AB},\\overrightarrow{AC}$ 为基底。由 $\\overrightarrow{BD}=2\\overrightarrow{DA}$ 得 $\\overrightarrow{AD}=\\frac{1}{3}\\overrightarrow{AB}$；$E$ 为 $BC$ 中点，$\\overrightarrow{AE}=\\frac{1}{2}\\overrightarrow{AB}+\\frac{1}{2}\\overrightarrow{AC}$。故 $\\overrightarrow{DE}=\\overrightarrow{AE}-\\overrightarrow{AD}=\\frac{1}{6}\\overrightarrow{AB}+\\frac{1}{2}\\overrightarrow{AC}$。故选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "平面向量基本定理与基底",
+    "向量的加法与减法（三角形法则、平行四边形法则）",
+    "向量的数乘运算"
+   ],
+   "id": "mock-douyin30-math1-3",
+   "no": "3",
+   "options": [
+    "A. $\\overrightarrow{DE}=\\frac{5}{6}\\overrightarrow{AB}+\\frac{1}{2}\\overrightarrow{AC}$",
+    "B. $\\overrightarrow{DE}=\\frac{1}{6}\\overrightarrow{AB}+\\frac{1}{2}\\overrightarrow{AC}$",
+    "C. $\\overrightarrow{DE}=\\frac{5}{6}\\overrightarrow{AB}-\\frac{1}{2}\\overrightarrow{AC}$",
+    "D. $\\overrightarrow{DE}=\\frac{1}{6}\\overrightarrow{AB}-\\frac{1}{2}\\overrightarrow{AC}$"
+   ],
+   "paperId": "mock-douyin30-math1",
+   "province": "江苏",
+   "score": 5,
+   "source": "2026.12南通海门高三二调数学（抖音30批）",
+   "stem": "在 $\\triangle ABC$ 中，$D,E$ 两点分别满足 $\\overrightarrow{BD}=2\\overrightarrow{DA}$，$\\overrightarrow{BE}=\\overrightarrow{EC}$，则",
+   "subject": "数学",
+   "tags": [
+    "平面向量",
+    "基底表示"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "若 $f(x+2)=-f(x)$ 对一切 $x$ 成立，则 $f(x+4)=-f(x+2)=f(x)$，$4$ 是正周期，充分性成立。反之，常数函数以 $4$ 为正周期，却不满足 $f(x+2)=-f(x)$（取非零常数函数），必要性不成立。故选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "充分条件、必要条件与充要条件的概念",
+    "充要关系的判断方法（定义法、集合法、等价转化）",
+    "正弦、余弦函数的周期性与奇偶性"
+   ],
+   "id": "mock-douyin30-math1-4",
+   "no": "4",
+   "options": [
+    "A. 充分不必要条件",
+    "B. 必要不充分条件",
+    "C. 充分必要条件",
+    "D. 既不充分也不必要条件"
+   ],
+   "paperId": "mock-douyin30-math1",
+   "province": "江苏",
+   "score": 5,
+   "source": "2026.12南通海门高三二调数学（抖音30批）",
+   "stem": "已知函数 $f(x)$ 的定义域为 $\\mathbf{R}$，则“$\\forall x\\in\\mathbf{R}$，$f(x+2)=-f(x)$”是“$4$ 是 $f(x)$ 的一个正周期”的",
+   "subject": "数学",
+   "tags": [
+    "充要条件",
+    "函数周期"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "旋转后终边方向向量为 $(a,2a)$，故 $\\tan\\left(\\alpha+\\frac{\\pi}{4}\\right)=2$。由两角和正切公式 $\\frac{\\tan\\alpha+1}{1-\\tan\\alpha}=2$，得 $\\tan\\alpha=\\frac{1}{3}$。于是 $\\sin 2\\alpha=\\frac{2\\tan\\alpha}{1+\\tan^2\\alpha}=\\frac{3}{5}$。故选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形",
+    "同角三角函数的基本关系"
+   ],
+   "id": "mock-douyin30-math1-5",
+   "no": "5",
+   "options": [
+    "A. $-\\frac{3}{5}$",
+    "B. $-\\frac{4}{5}$",
+    "C. $\\frac{4}{5}$",
+    "D. $\\frac{3}{5}$"
+   ],
+   "paperId": "mock-douyin30-math1",
+   "province": "江苏",
+   "score": 5,
+   "source": "2026.12南通海门高三二调数学（抖音30批）",
+   "stem": "在平面直角坐标系 $xOy$ 中，角 $\\alpha$ 的顶点在原点、始边为 $x$ 轴的正半轴，将 $\\alpha$ 的终边绕原点 $O$ 逆时针旋转 $45^{\\circ}$ 后经过点 $Q(a,2a)(a>0)$，则 $\\sin 2\\alpha=$",
+   "subject": "数学",
+   "tags": [
+    "三角函数",
+    "二倍角"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$F(1,0)$。设 $l$ 的倾斜角为 $\\theta$，焦点弦长 $|AB|=\\frac{4}{\\sin^2\\theta}=8$，得 $\\sin^2\\theta=\\frac{1}{2}$，$l$ 的斜率为 $1$ 或 $-1$，方程为 $y=x-1$ 或 $y=-(x-1)$。圆心 $(3,0)$ 到 $l$ 的距离为 $\\frac{|3-1|}{\\sqrt{2}}=\\sqrt{2}$，圆半径为 $\\sqrt{5}$，故 $|CD|=2\\sqrt{5-2}=2\\sqrt{3}$。故选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "焦点弦与焦半径公式",
+    "圆的弦长问题（几何法与弦长公式）"
+   ],
+   "id": "mock-douyin30-math1-6",
+   "no": "6",
+   "options": [
+    "A. $2\\sqrt{3}$",
+    "B. $2\\sqrt{2}$",
+    "C. $3$",
+    "D. $2$"
+   ],
+   "paperId": "mock-douyin30-math1",
+   "province": "江苏",
+   "score": 5,
+   "source": "2026.12南通海门高三二调数学（抖音30批）",
+   "stem": "已知抛物线 $E:y^2=4x$ 的焦点为 $F$，经过点 $F$ 的直线 $l$ 与 $E$ 交于 $A,B$ 两点，且 $|AB|=8$，设 $l$ 与圆 $(x-3)^2+y^2=5$ 交于 $C,D$ 两点，则 $|CD|=$",
+   "subject": "数学",
+   "tags": [
+    "抛物线",
+    "焦点弦",
+    "圆的弦长"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$f$ 的定义域为 $(-1,1)$，故 $-1<m<1$ 且 $-1<2m-1<1$，得 $0<m<1$。$f(-x)=-f(x)$，$f$ 为奇函数；$f^{\\prime}(x)=\\frac{1}{1+x}+\\frac{1}{1-x}-1=\\frac{1+x^2}{1-x^2}>0$，$f$ 单调递增。不等式化为 $f(m)<f(1-2m)$，得 $m<1-2m$，即 $m<\\frac{1}{3}$。结合定义域得 $0<m<\\frac{1}{3}$。故选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "奇偶性的判断与证明",
+    "奇偶性与单调性的综合应用",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "mock-douyin30-math1-7",
+   "no": "7",
+   "options": [
+    "A. $\\left(-\\infty,\\frac{1}{3}\\right)$",
+    "B. $\\left(\\frac{1}{3},1\\right)$",
+    "C. $\\left(0,\\frac{1}{3}\\right)$",
+    "D. $\\left(\\frac{1}{3},+\\infty\\right)$"
+   ],
+   "paperId": "mock-douyin30-math1",
+   "province": "江苏",
+   "score": 5,
+   "source": "2026.12南通海门高三二调数学（抖音30批）",
+   "stem": "已知函数 $f(x)=\\ln\\frac{1+x}{1-x}-x$，若 $f(m)+f(2m-1)<0$，则实数 $m$ 的取值范围是",
+   "subject": "数学",
+   "tags": [
+    "奇函数",
+    "单调性",
+    "解不等式"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "如图，设 $H$ 为 $A$ 在平面 $BCC_1B_1$ 上的射影。取坐标系使 $B\\left(-\\frac{3}{2},0,0\\right)$，$C\\left(\\frac{3}{2},0,0\\right)$，$A\\left(0,\\frac{3\\sqrt{3}}{2},0\\right)$；由正三棱台尺寸得 $B_1\\left(-1,\\frac{\\sqrt{3}}{6},\\frac{\\sqrt{6}}{3}\\right)$，$C_1\\left(1,\\frac{\\sqrt{3}}{6},\\frac{\\sqrt{6}}{3}\\right)$，平面 $BCC_1B_1$ 的方程为 $z=2\\sqrt{2}y$。点 $A$ 到该平面的距离为 $\\sqrt{6}$，射影 $H\\left(0,\\frac{\\sqrt{3}}{6},\\frac{\\sqrt{6}}{3}\\right)$ 恰为 $B_1C_1$ 的中点。设线面角为 $\\theta$，$\\tan\\theta=\\frac{AH}{HP}=\\sqrt{6}$，得 $HP=1$，$P$ 在以 $H$ 为圆心、半径为 $1$ 的圆上。侧面 $BCC_1B_1$ 为等腰梯形，$B_1C_1=2$，斜高为 $\\frac{\\sqrt{3}}{2}$；圆与梯形的公共部分为两段弧，对应圆心角合计 $\\frac{2\\pi}{3}$，弧长为 $\\frac{2\\pi}{3}$。故选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "多面体（棱柱、棱锥、棱台）",
+    "用向量证明线线、线面、面面垂直",
+    "扇形的弧长与面积公式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" width=\"420\" height=\"300\"><rect width=\"420\" height=\"300\" fill=\"white\"/><line x1=\"90\" y1=\"255\" x2=\"320\" y2=\"255\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"320\" y1=\"255\" x2=\"235\" y2=\"175\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"255\" x2=\"140\" y2=\"120\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"320\" y1=\"255\" x2=\"285\" y2=\"120\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"235\" y1=\"175\" x2=\"230\" y2=\"70\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"120\" x2=\"285\" y2=\"120\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"285\" y1=\"120\" x2=\"230\" y2=\"70\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"230\" y1=\"70\" x2=\"140\" y2=\"120\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"90\" y1=\"255\" x2=\"235\" y2=\"175\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><circle cx=\"258\" cy=\"95\" r=\"4\" fill=\"black\"/><text x=\"262\" y=\"90\" font-size=\"17\">H</text><circle cx=\"300\" cy=\"185\" r=\"4\" fill=\"black\"/><text x=\"308\" y=\"190\" font-size=\"17\">P</text><line x1=\"90\" y1=\"255\" x2=\"300\" y2=\"185\" stroke=\"black\" stroke-width=\"1.4\" stroke-dasharray=\"6 5\"/><line x1=\"90\" y1=\"255\" x2=\"258\" y2=\"95\" stroke=\"black\" stroke-width=\"1.2\" stroke-dasharray=\"3 4\"/><text x=\"68\" y=\"267\" font-size=\"18\">A</text><text x=\"328\" y=\"267\" font-size=\"18\">B</text><text x=\"243\" y=\"181\" font-size=\"18\">C</text><text x=\"110\" y=\"124\" font-size=\"18\">A₁</text><text x=\"293\" y=\"124\" font-size=\"18\">B₁</text><text x=\"236\" y=\"64\" font-size=\"18\">C₁</text></svg>",
+   "id": "mock-douyin30-math1-8",
+   "no": "8",
+   "options": [
+    "A. $\\frac{\\pi}{6}$",
+    "B. $\\frac{\\pi}{3}$",
+    "C. $\\frac{\\pi}{2}$",
+    "D. $\\frac{2\\pi}{3}$"
+   ],
+   "paperId": "mock-douyin30-math1",
+   "province": "江苏",
+   "score": 5,
+   "source": "2026.12南通海门高三二调数学（抖音30批）",
+   "stem": "在正三棱台 $ABC-A_1B_1C_1$ 中，$A_1B_1=2$，$AB=3$，$AA_1=1$，动点 $P$ 在侧面 $BCC_1B_1$ 上（含边界），$AP$ 与平面 $BCC_1B_1$ 所成角的正切值为 $\\sqrt{6}$，则 $P$ 的轨迹的长度为",
+   "subject": "数学",
+   "tags": [
+    "正三棱台",
+    "线面角",
+    "轨迹弧长"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "如图，设正方体棱长为 $2$，以 $A$ 为原点、$AB,AD,AA_1$ 为坐标轴建系，则 $M(1,0,0)$，$N(2,1,1)$，$\\overrightarrow{MN}=(1,1,1)$。$\\overrightarrow{AC_1}=(2,2,2)$，与 $\\overrightarrow{MN}$ 共线，A 正确。$\\overrightarrow{CD_1}=(-2,0,2)$，$\\overrightarrow{MN}\\cdot\\overrightarrow{CD_1}=0$，B 正确。直线 $D_1N$ 与直线 $AB$ 交于点 $(4,0,0)$，不异面，C 错误。四棱锥 $M-A_1B_1CD$ 的外接球球心为 $\\left(1,\\frac{5}{4},\\frac{5}{4}\\right)$，半径平方为 $\\frac{25}{8}$；$D_1(0,2,2)$ 到球心距离平方为 $\\frac{17}{8}$，小于半径平方，$D_1$ 在球内，D 正确。故选 ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "空间向量的坐标运算",
+    "空间中直线与直线的位置关系（异面直线）",
+    "外接球与内切球问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 290\" width=\"400\" height=\"290\"><rect width=\"400\" height=\"290\" fill=\"white\"/><line x1=\"120\" y1=\"240\" x2=\"260\" y2=\"240\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"260\" y1=\"240\" x2=\"330\" y2=\"180\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"330\" y1=\"180\" x2=\"190\" y2=\"180\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"260\" y1=\"240\" x2=\"260\" y2=\"90\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"330\" y1=\"180\" x2=\"330\" y2=\"30\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"180\" x2=\"190\" y2=\"30\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"240\" x2=\"120\" y2=\"90\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"90\" x2=\"260\" y2=\"90\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"260\" y1=\"90\" x2=\"330\" y2=\"30\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"330\" y1=\"30\" x2=\"190\" y2=\"30\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"30\" x2=\"120\" y2=\"90\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"120\" y1=\"240\" x2=\"190\" y2=\"180\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><circle cx=\"190\" cy=\"240\" r=\"4\" fill=\"black\"/><text x=\"182\" y=\"265\" font-size=\"18\">M</text><circle cx=\"295\" cy=\"135\" r=\"4\" fill=\"black\"/><text x=\"305\" y=\"132\" font-size=\"18\">N</text><line x1=\"190\" y1=\"240\" x2=\"295\" y2=\"135\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><text x=\"98\" y=\"248\" font-size=\"18\">A</text><text x=\"264\" y=\"260\" font-size=\"18\">B</text><text x=\"338\" y=\"188\" font-size=\"18\">C</text><text x=\"186\" y=\"202\" font-size=\"18\">D</text><text x=\"94\" y=\"94\" font-size=\"18\">A₁</text><text x=\"262\" y=\"110\" font-size=\"18\">B₁</text><text x=\"338\" y=\"34\" font-size=\"18\">C₁</text><text x=\"182\" y=\"22\" font-size=\"18\">D₁</text></svg>",
+   "id": "mock-douyin30-math1-9",
+   "no": "9",
+   "options": [
+    "A. $MN\\parallel AC_1$",
+    "B. $MN\\perp CD_1$",
+    "C. 直线 $AB$ 与直线 $D_1N$ 是异面直线",
+    "D. 点 $D_1$ 在四棱锥 $M-A_1B_1CD$ 的外接球内"
+   ],
+   "paperId": "mock-douyin30-math1",
+   "province": "江苏",
+   "score": 6,
+   "source": "2026.12南通海门高三二调数学（抖音30批）",
+   "stem": "在正方体 $ABCD-A_1B_1C_1D_1$ 中，$M,N$ 分别是 $AB$ 和 $B_1C$ 的中点，则",
+   "subject": "数学",
+   "tags": [
+    "正方体",
+    "空间向量",
+    "外接球"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "两根为 $1+\\sqrt{2}\\mathrm{i}$ 与 $1-\\sqrt{2}\\mathrm{i}$，互为共轭，A 正确。$z_1+z_2=2$，$z_1z_2=3$。$|z_1|=|z_2|=\\sqrt{3}$，$|z_1||z_2|=3$，B 错误。$\\frac{1}{z_1}+\\frac{1}{z_2}=\\frac{z_1+z_2}{z_1z_2}=\\frac{2}{3}$，C 正确。$z_1^2+z_2^2=(z_1+z_2)^2-2z_1z_2=4-6=-2$，D 错误。故选 AC。",
+   "answer": "AC",
+   "checkpointTags": [
+    "在复数范围内解实系数一元二次方程",
+    "共轭复数及其性质",
+    "复数的模"
+   ],
+   "id": "mock-douyin30-math1-10",
+   "no": "10",
+   "options": [
+    "A. $\\overline{z_1}=z_2$",
+    "B. $|z_1||z_2|=\\sqrt{3}$",
+    "C. $\\frac{1}{z_1}+\\frac{1}{z_2}=\\frac{2}{3}$",
+    "D. $z_1^2+z_2^2=2$"
+   ],
+   "paperId": "mock-douyin30-math1",
+   "province": "江苏",
+   "score": 6,
+   "source": "2026.12南通海门高三二调数学（抖音30批）",
+   "stem": "已知在复数集 $\\mathbf{C}$ 内，$z_1$ 和 $z_2$ 是方程 $z^2-2z+3=0$ 的两个根，则",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "共轭复数",
+    "韦达定理"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A：由条件得 $f(2)<2f(1)$，$f(3)<f(1)+f(2)<3f(1)$，正确。B：取 $f(x)=\\frac{1}{x}$ 满足条件但单调递减，结论不成立，错误。C：条件即 $\\frac{f(x)}{x}$ 单调递减，于是 $\\frac{f(x_1)}{x_1}>\\frac{f(x_1+x_2)}{x_1+x_2}$，$\\frac{f(x_2)}{x_2}>\\frac{f(x_1+x_2)}{x_1+x_2}$，两式分别乘以 $x_1,x_2$ 后相加得 $f(x_1)+f(x_2)>f(x_1+x_2)$，正确。D：条件化为 $x_1f(x_2)>x_2f(x_1)$，即 $\\frac{f(x)}{x}$ 单调递增，于是 $f(x_1)<\\frac{x_1}{x_1+x_2}f(x_1+x_2)$，$f(x_2)<\\frac{x_2}{x_1+x_2}f(x_1+x_2)$，相加得 $f(x_1)+f(x_2)<f(x_1+x_2)$，正确。故选 ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "单调性与单调区间的概念",
+    "不等式的性质体系",
+    "函数的定义与三要素"
+   ],
+   "id": "mock-douyin30-math1-11",
+   "no": "11",
+   "options": [
+    "A. 若 $\\forall x_1,x_2>0$，$f(x_1)+f(x_2)>f(x_1+x_2)$，则 $3f(1)>f(3)$",
+    "B. 若 $\\forall x_1,x_2>0$，$f(x_1)+f(x_2)>f(x_1+x_2)$，则 $\\forall x_1,x_2>0$，$(x_1-x_2)(f(x_1)-f(x_2))\\geqslant 0$",
+    "C. 若 $\\forall x_2>x_1>0$，$x_2f(x_1)>x_1f(x_2)$，则 $\\forall x_1,x_2>0$，$f(x_1)+f(x_2)>f(x_1+x_2)$",
+    "D. 若 $\\forall x_2>x_1>0$，$\\frac{f(x_2)-f(x_1)}{x_2-x_1}>\\frac{f(x_1)}{x_1}$，则 $\\forall x_1,x_2>0$，$f(x_1)+f(x_2)<f(x_1+x_2)$"
+   ],
+   "paperId": "mock-douyin30-math1",
+   "province": "江苏",
+   "score": 6,
+   "source": "2026.12南通海门高三二调数学（抖音30批）",
+   "stem": "已知函数 $f(x)$ 的定义域为 $(0,+\\infty)$，则下列结论正确的是",
+   "subject": "数学",
+   "tags": [
+    "抽象函数",
+    "构造比值函数",
+    "不等式"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$y^{\\prime}=\\mathrm{e}^x-a$，在 $x=0$ 处切线斜率为 $1-a$。直线 $2x-y=0$ 斜率为 $2$，由平行得 $1-a=2$，$a=-1$。",
+   "answer": "$-1$",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "基本初等函数的导数公式",
+    "两条直线平行与垂直的斜率关系"
+   ],
+   "id": "mock-douyin30-math1-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-douyin30-math1",
+   "province": "江苏",
+   "score": 5,
+   "source": "2026.12南通海门高三二调数学（抖音30批）",
+   "stem": "若曲线 $y=\\mathrm{e}^x-ax$ 在 $x=0$ 处的切线与直线 $2x-y=0$ 平行，则实数 $a=$ ______。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "切线斜率"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "如图，由对称性不妨设 $P(0,p)(p>b)$，则 $Q$ 在 $y$ 轴上，设 $Q(0,q)$，$F_1(-c,0)$，$F_2(c,0)$。设 $\\frac{PA}{PF_1}=\\alpha$，则 $A(-\\alpha c,(1-\\alpha)p)$，由 $A,F_2,Q$ 共线得 $q=\\frac{p(1-\\alpha)}{1+\\alpha}$。$AB$ 与 $PQ$ 交于点 $(0,(1-\\alpha)p)$，由 $P,A,Q,B$ 共圆及相交弦定理得 $pq=c^2$。由 $\\angle F_1QF_2=120^{\\circ}$ 得 $\\frac{q^2-c^2}{q^2+c^2}=-\\frac{1}{2}$，解得 $q=\\frac{c}{\\sqrt{3}}$，于是 $p=\\sqrt{3}c$，$\\frac{1-\\alpha}{1+\\alpha}=\\frac{q}{p}=\\frac{1}{3}$，$\\alpha=\\frac{1}{2}$。故 $A\\left(-\\frac{c}{2},\\frac{\\sqrt{3}c}{2}\\right)$ 在椭圆上：$\\frac{c^2}{4a^2}+\\frac{3c^2}{4b^2}=1$。设离心率 $e=\\frac{c}{a}$，化简得 $e^4-8e^2+4=0$，结合 $0<e<1$ 得 $e^2=4-2\\sqrt{3}$，$e=\\sqrt{3}-1$。",
+   "answer": "$\\sqrt{3}-1$",
+   "checkpointTags": [
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "离心率的求值与范围问题",
+    "椭圆的焦点三角形"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 330\" width=\"440\" height=\"330\"><rect width=\"440\" height=\"330\" fill=\"white\"/><line x1=\"30\" y1=\"230\" x2=\"410\" y2=\"230\" stroke=\"black\" stroke-width=\"1.2\"/><line x1=\"220\" y1=\"20\" x2=\"220\" y2=\"310\" stroke=\"black\" stroke-width=\"1.2\"/><ellipse cx=\"220\" cy=\"230\" rx=\"150\" ry=\"95\" fill=\"none\" stroke=\"black\" stroke-width=\"1.8\"/><circle cx=\"220\" cy=\"55\" r=\"4\" fill=\"black\"/><text x=\"228\" y=\"52\" font-size=\"18\">P</text><circle cx=\"140\" cy=\"230\" r=\"4\" fill=\"black\"/><text x=\"118\" y=\"252\" font-size=\"18\">F₁</text><circle cx=\"300\" cy=\"230\" r=\"4\" fill=\"black\"/><text x=\"302\" y=\"252\" font-size=\"18\">F₂</text><circle cx=\"168\" cy=\"142\" r=\"4\" fill=\"black\"/><text x=\"146\" y=\"138\" font-size=\"18\">A</text><circle cx=\"272\" cy=\"142\" r=\"4\" fill=\"black\"/><text x=\"280\" y=\"138\" font-size=\"18\">B</text><circle cx=\"220\" cy=\"184\" r=\"4\" fill=\"black\"/><text x=\"228\" y=\"188\" font-size=\"18\">Q</text><line x1=\"220\" y1=\"55\" x2=\"140\" y2=\"230\" stroke=\"black\" stroke-width=\"1.4\"/><line x1=\"220\" y1=\"55\" x2=\"300\" y2=\"230\" stroke=\"black\" stroke-width=\"1.4\"/><line x1=\"168\" y1=\"142\" x2=\"300\" y2=\"230\" stroke=\"black\" stroke-width=\"1.2\" stroke-dasharray=\"6 5\"/><line x1=\"272\" y1=\"142\" x2=\"140\" y2=\"230\" stroke=\"black\" stroke-width=\"1.2\" stroke-dasharray=\"6 5\"/></svg>",
+   "id": "mock-douyin30-math1-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin30-math1",
+   "province": "江苏",
+   "score": 5,
+   "source": "2026.12南通海门高三二调数学（抖音30批）",
+   "stem": "已知 $F_1,F_2$ 分别是椭圆 $C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$ 的左、右焦点，点 $P$ 是 $y$ 轴上位于椭圆外的一点，线段 $PF_1,PF_2$ 分别与椭圆 $C$ 交于 $A,B$ 两点，$AF_2$ 与 $BF_1$ 交于 $Q$ 点，若 $\\angle F_1QF_2=120^{\\circ}$，且 $P,A,Q,B$ 四点在同一个圆上，则 $C$ 的离心率为 ______。",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "离心率",
+    "四点共圆"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "$a,b,c$ 成等差数列得 $a+c=2b$。由面积关系 $\\frac{1}{2}b\\cdot\\frac{b}{2}=\\frac{1}{2}ac\\sin B$，得 $ac\\sin B=\\frac{b^2}{2}$。由余弦定理 $b^2=a^2+c^2-2ac\\cos B=(a+c)^2-2ac(1+\\cos B)=4b^2-2ac(1+\\cos B)$，得 $2ac(1+\\cos B)=3b^2$。两式相除得 $\\frac{\\sin B}{2(1+\\cos B)}=\\frac{1}{6}$，即 $3\\sin B=1+\\cos B$。结合 $\\sin^2B+\\cos^2B=1$ 及 $B$ 为三角形内角，解得 $\\cos B=\\frac{4}{5}$，$\\sin B=\\frac{3}{5}$。",
+   "answer": "$\\frac{3}{5}$",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "等差中项与等差数列的性质",
+    "解三角形的综合计算（多小问递进）"
+   ],
+   "id": "mock-douyin30-math1-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-douyin30-math1",
+   "province": "江苏",
+   "score": 5,
+   "source": "2026.12南通海门高三二调数学（抖音30批）",
+   "stem": "在 $\\triangle ABC$ 中，角 $A,B,C$ 的对边分别为 $a,b,c$，已知 $a,b,c$ 依次成等差数列，且 $AC$ 边上的高为 $\\frac{b}{2}$，则 $\\sin B=$ ______。",
+   "subject": "数学",
+   "tags": [
+    "解三角形",
+    "等差数列",
+    "余弦定理"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）由对称轴得 $2\\cdot\\frac{\\pi}{6}+\\varphi=\\frac{\\pi}{2}+k\\pi(k\\in\\mathbf{Z})$，结合 $|\\varphi|<\\frac{\\pi}{2}$ 得 $\\varphi=\\frac{\\pi}{6}$，$f(x)=\\sin\\left(2x+\\frac{\\pi}{6}\\right)$。由 $-\\frac{\\pi}{2}+2k\\pi\\leqslant 2x+\\frac{\\pi}{6}\\leqslant\\frac{\\pi}{2}+2k\\pi$，得单调递增区间为 $\\left[-\\frac{\\pi}{3}+k\\pi,\\frac{\\pi}{6}+k\\pi\\right](k\\in\\mathbf{Z})$。（2）$f\\left(\\frac{x_0}{2}\\right)=\\sin\\left(x_0+\\frac{\\pi}{6}\\right)=-\\frac{1}{3}$。记 $\\theta=x_0+\\frac{\\pi}{6}\\in\\left(\\frac{\\pi}{6},\\frac{7\\pi}{6}\\right)$，由 $\\sin\\theta<0$ 得 $\\theta\\in\\left(\\pi,\\frac{7\\pi}{6}\\right)$，$\\cos\\theta=-\\frac{2\\sqrt{2}}{3}$。$\\cos\\left(2x_0+\\frac{\\pi}{6}\\right)=\\cos\\left(2\\theta-\\frac{\\pi}{6}\\right)=\\cos 2\\theta\\cos\\frac{\\pi}{6}+\\sin 2\\theta\\sin\\frac{\\pi}{6}$，其中 $\\cos 2\\theta=\\frac{7}{9}$，$\\sin 2\\theta=\\frac{4\\sqrt{2}}{9}$，代入得 $\\frac{7\\sqrt{3}+4\\sqrt{2}}{18}$。",
+   "answer": "（1）$\\left[-\\frac{\\pi}{3}+k\\pi,\\frac{\\pi}{6}+k\\pi\\right](k\\in\\mathbf{Z})$；（2）$\\frac{7\\sqrt{3}+4\\sqrt{2}}{18}$。",
+   "checkpointTags": [
+    "正弦、余弦函数的单调性与最值",
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形"
+   ],
+   "id": "mock-douyin30-math1-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin30-math1",
+   "province": "江苏",
+   "score": 13,
+   "source": "2026.12南通海门高三二调数学（抖音30批）",
+   "stem": "已知 $x=\\frac{\\pi}{6}$ 是函数 $f(x)=\\sin(2x+\\varphi)\\left(|\\varphi|<\\frac{\\pi}{2}\\right)$ 图象的一条对称轴。（1）求函数 $f(x)$ 的单调递增区间；（2）若 $f\\left(\\frac{x_0}{2}\\right)=-\\frac{1}{3}$，$x_0\\in(0,\\pi)$，求 $\\cos\\left(2x_0+\\frac{\\pi}{6}\\right)$ 的值。",
+   "subject": "数学",
+   "tags": [
+    "正弦函数",
+    "单调区间",
+    "三角恒等变换"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$a_{n+1}=S_{n+1}-S_n=S_n+4$，$a_{n+2}=S_{n+1}+4=2S_n+8=2a_{n+1}$。又 $a_2=S_1+4=8$，$\\frac{a_2}{a_1}=2$，故 $\\{a_n\\}$ 是首项为 $4$、公比为 $2$ 的等比数列，$a_n=2^{n+1}$。（2）记 $c_n=(b_{n+1}-b_n)a_n$，其前 $n$ 项和 $T_n=n^2+n$。$n\\geqslant 2$ 时 $c_n=T_n-T_{n-1}=2n$；$c_1=T_1=2$ 亦符合，故 $(b_{n+1}-b_n)2^{n+1}=2n$，$b_{n+1}-b_n=\\frac{n}{2^n}$。累加得 $b_n=b_1+\\sum_{k=1}^{n-1}\\frac{k}{2^k}$。由错位相减法 $\\sum_{k=1}^{n-1}\\frac{k}{2^k}=2-\\frac{n+1}{2^{n-1}}$，结合 $b_1=-2$ 得 $b_n=-\\frac{n+1}{2^{n-1}}$。",
+   "answer": "（1）$\\{a_n\\}$ 是首项为 $4$、公比为 $2$ 的等比数列；（2）$b_n=-\\frac{n+1}{2^{n-1}}$。",
+   "checkpointTags": [
+    "等比数列的判定与证明",
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
+    "错位相减法"
+   ],
+   "id": "mock-douyin30-math1-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-douyin30-math1",
+   "province": "江苏",
+   "score": 15,
+   "source": "2026.12南通海门高三二调数学（抖音30批）",
+   "stem": "已知数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，$a_1=4$，$S_{n+1}=2S_n+4$，$n\\in\\mathbf{N}^{*}$。（1）求证：数列 $\\{a_n\\}$ 是等比数列；（2）已知数列 $\\{(b_{n+1}-b_n)a_n\\}$ 的前 $n$ 项和为 $n^2+n$，若 $b_1=-2$，求 $\\{b_n\\}$ 的通项公式。",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "前n项和",
+    "错位相减"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$D\\in AB_1$，$E\\in AC_1$，故 $DE\\subset$ 平面 $AB_1C_1$。平面 $AB_1C_1$ 与平面 $A_1B_1C_1$ 的交线为 $B_1C_1$，且 $DE\\parallel$ 平面 $A_1B_1C_1$，由线面平行的性质定理得 $DE\\parallel B_1C_1$。由此在 $\\triangle AB_1C_1$ 中 $E$ 为 $AC_1$ 的中点。（2）以 $A$ 为原点，$AB,AC,AA_1$ 所在直线为坐标轴建系，则 $A(0,0,0)$，$B(2,0,0)$，$C(0,2,0)$，$A_1(0,0,2)$，$D(1,0,1)$，$E(0,1,1)$。设平面 $ADE$ 的法向量为 $\\mathbf{n}=(x,y,z)$，由 $\\mathbf{n}\\cdot\\overrightarrow{AD}=0$，$\\mathbf{n}\\cdot\\overrightarrow{AE}=0$，即 $x+z=0$，$y+z=0$，取 $\\mathbf{n}=(1,1,-1)$。平面 $BB_1C_1C$ 的方程为 $x+y=2$；$A_1P\\perp$ 平面 $ADE$，设 $P=A_1+t\\mathbf{n}=(t,t,2-t)$，代入平面方程得 $t=1$，$P(1,1,1)$。（i）用割补法或坐标体积公式得三棱锥 $A-DEP$ 的体积为 $\\frac{1}{6}$。（ii）$\\overrightarrow{DE}=(-1,1,0)$，$\\overrightarrow{DP}=(0,1,0)$，平面 $DEP$ 的一个法向量为 $\\mathbf{m}=(0,0,1)$。两平面夹角的余弦值为 $\\frac{|\\mathbf{n}\\cdot\\mathbf{m}|}{|\\mathbf{n}||\\mathbf{m}|}=\\frac{1}{\\sqrt{3}}=\\frac{\\sqrt{3}}{3}$。",
+   "answer": "（1）见解析；（2）（i）$\\frac{1}{6}$；（ii）$\\frac{\\sqrt{3}}{3}$。",
+   "checkpointTags": [
+    "平行关系的证明综合（线线、线面、面面转化）",
+    "法向量的求法",
+    "二面角的向量求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 310\" width=\"380\" height=\"310\"><rect width=\"380\" height=\"310\" fill=\"white\"/><line x1=\"170\" y1=\"240\" x2=\"70\" y2=\"275\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"275\" x2=\"320\" y2=\"240\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"320\" y1=\"240\" x2=\"320\" y2=\"80\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"275\" x2=\"70\" y2=\"115\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"170\" y1=\"240\" x2=\"170\" y2=\"80\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"170\" y1=\"80\" x2=\"70\" y2=\"115\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"70\" y1=\"115\" x2=\"320\" y2=\"80\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"320\" y1=\"80\" x2=\"170\" y2=\"80\" stroke=\"black\" stroke-width=\"1.6\"/><line x1=\"170\" y1=\"240\" x2=\"320\" y2=\"240\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><line x1=\"170\" y1=\"240\" x2=\"70\" y2=\"115\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><line x1=\"170\" y1=\"240\" x2=\"320\" y2=\"80\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><circle cx=\"120\" cy=\"178\" r=\"4\" fill=\"black\"/><text x=\"100\" y=\"172\" font-size=\"18\">D</text><circle cx=\"245\" cy=\"160\" r=\"4\" fill=\"black\"/><text x=\"252\" y=\"155\" font-size=\"18\">E</text><line x1=\"120\" y1=\"178\" x2=\"245\" y2=\"160\" stroke=\"black\" stroke-width=\"1.6\" stroke-dasharray=\"6 5\"/><text x=\"164\" y=\"262\" font-size=\"18\">A</text><text x=\"50\" y=\"289\" font-size=\"18\">B</text><text x=\"328\" y=\"250\" font-size=\"18\">C</text><text x=\"162\" y=\"70\" font-size=\"18\">A₁</text><text x=\"40\" y=\"121\" font-size=\"18\">B₁</text><text x=\"328\" y=\"84\" font-size=\"18\">C₁</text></svg>",
+   "id": "mock-douyin30-math1-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-douyin30-math1",
+   "province": "江苏",
+   "score": 15,
+   "source": "2026.12南通海门高三二调数学（抖音30批）",
+   "stem": "如图，在直三棱柱 $ABC-A_1B_1C_1$ 中，$AB\\perp AC$，$AB=AC=AA_1=2$，$D$ 是 $AB_1$ 的中点，$E$ 是 $AC_1$ 上一点，$DE\\parallel$ 平面 $A_1B_1C_1$。（1）求证：$DE\\parallel B_1C_1$；（2）若 $P\\in$ 平面 $BB_1C_1C$，$A_1P\\perp$ 平面 $ADE$。（i）求三棱锥 $A-DEP$ 的体积；（ii）求平面 $DEP$ 与平面 $ADE$ 的夹角的余弦值。",
+   "subject": "数学",
+   "tags": [
+    "直三棱柱",
+    "线面平行",
+    "二面角",
+    "体积"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$f$ 的定义域为 $(0,+\\infty)$，$f^{\\prime}(x)=\\frac{2}{x}-2x=\\frac{2(1-x^2)}{x}$。$0<x<1$ 时 $f^{\\prime}(x)>0$，$x>1$ 时 $f^{\\prime}(x)<0$，故 $f$ 在 $x=1$ 处取得极大值 $f(1)=-1-\\mathrm{e}$，无极小值。（2）$h(x)=2\\ln x-(a+1)x^2-2ax-\\mathrm{e}$，$h^{\\prime}(x)=\\frac{2}{x}-2(a+1)x-2a=-\\frac{2(x+1)\\left[(a+1)x-1\\right]}{x}$。当 $a\\leqslant -1$ 时 $(a+1)x-1<0$，$h^{\\prime}(x)>0$，$h$ 在 $(0,+\\infty)$ 上单调递增；当 $a>-1$ 时，$h$ 在 $\\left(0,\\frac{1}{a+1}\\right)$ 上单调递增，在 $\\left(\\frac{1}{a+1},+\\infty\\right)$ 上单调递减。（3）$m\\geqslant 1$ 时 $f$ 在 $[m,n]$ 上单调递减，值域为 $[f(n),f(m)]$，故 $f(m)=g(m)$，$f(n)=g(n)$，即 $h(m)=h(n)=0$，$h$ 在 $[1,+\\infty)$ 上有两个不同零点。由（2），须 $a>-1$ 且极大值点 $\\frac{1}{a+1}>1$，即 $-1<a<0$；此时 $h(1)=-1-\\mathrm{e}-3a<0$，还须 $h\\left(\\frac{1}{a+1}\\right)>0$。记 $t=a+1\\in(0,1)$，$h\\left(\\frac{1}{t}\\right)=\\frac{1}{t}-2\\ln t-2-\\mathrm{e}$，该式关于 $t$ 单调递减且在 $t=\\frac{1}{\\mathrm{e}}$ 处为 $0$，故须 $t<\\frac{1}{\\mathrm{e}}$，即 $a<\\frac{1}{\\mathrm{e}}-1$。综上 $-1<a<\\frac{1}{\\mathrm{e}}-1$。",
+   "answer": "（1）极大值 $-1-\\mathrm{e}$，无极小值；（2）$a\\leqslant -1$ 时在 $(0,+\\infty)$ 上单调递增；$a>-1$ 时在 $\\left(0,\\frac{1}{a+1}\\right)$ 上单调递增，在 $\\left(\\frac{1}{a+1},+\\infty\\right)$ 上单调递减；（3）$-1<a<\\frac{1}{\\mathrm{e}}-1$。",
+   "checkpointTags": [
+    "极值的概念与求法",
+    "导数与单调性的关系",
+    "利用导数研究函数的零点与方程的根"
+   ],
+   "id": "mock-douyin30-math1-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-douyin30-math1",
+   "province": "江苏",
+   "score": 17,
+   "source": "2026.12南通海门高三二调数学（抖音30批）",
+   "stem": "已知函数 $f(x)=2\\ln x-x^2-\\mathrm{e}$，$g(x)=ax^2+2ax(a\\in\\mathbf{R})$，其中 $\\mathrm{e}$ 为自然对数的底数。（1）求函数 $f(x)$ 的极值；（2）设 $h(x)=f(x)-g(x)$，讨论函数 $h(x)$ 的单调性；（3）若函数 $f(x)$ 在 $[m,n](m\\geqslant 1)$ 上的值域为 $[g(n),g(m)]$，求 $a$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "极值",
+    "单调性",
+    "零点"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）由渐近线得 $\\frac{b}{a}=\\frac{\\sqrt{2}}{2}$；点 $\\left(\\sqrt{3},\\frac{\\sqrt{2}}{2}\\right)$ 在 $C_1$ 上得 $\\frac{3}{a^2}-\\frac{1}{2b^2}=1$。联立解得 $a^2=2$，$b^2=1$，$C_1$ 的方程为 $\\frac{x^2}{2}-y^2=1$。（2）如图，$C_2$ 即 $|y|=|x|+1$，是上下两条折线。（i）$C_1$ 的左焦点 $F(-\\sqrt{3},0)$。直线 $x=-\\sqrt{3}$ 过 $F$，与 $C_1$ 交于 $\\left(-\\sqrt{3},\\pm\\frac{\\sqrt{2}}{2}\\right)$，与 $C_2$ 交于 $(-\\sqrt{3},\\pm(\\sqrt{3}+1))$，同时与两曲线有公共点，故 $F$ 不是“菱点”。（ii）直线 $y=kx+t$ 与 $C_2$ 没有公共点，当且仅当 $-1\\leqslant k\\leqslant 1$ 且 $-1<t<1$：此时对一切 $x$ 有 $-|x|-1<kx+t<|x|+1$，直线穿过两条折线之间的区域；若 $|k|>1$ 或 $|t|\\geqslant 1$，直线必与折线 $|y|=|x|+1$ 相交。（iii）先证充分性：设 $m\\leqslant 1$，$|x_0|+|y_0|<1$。过 $P$ 的竖直直线 $x=x_0$ 因 $|x_0|<1<\\sqrt{2}$ 与 $C_1$ 无公共点。非竖直直线设为 $y=kx+t$，$t=y_0-kx_0$。若它与 $C_2$ 有公共点，由（ii）得 $|k|>1$ 或 $|t|\\geqslant 1$。若 $|t|\\geqslant 1$ 且 $|k|\\leqslant 1$，则 $|t|\\leqslant |y_0|+|k||x_0|\\leqslant |x_0|+|y_0|<1$，矛盾；若 $|k|>1$，则 $|t|\\leqslant |y_0|+|k||x_0|<|k|$，而直线与 $C_1$ 有公共点要求方程 $\\left(\\frac{1}{2}-k^2\\right)x^2-2ktx-(t^2+1)=0$ 有实根，其判别式非负给出 $k^2\\leqslant\\frac{t^2+1}{2}<\\frac{k^2+1}{2}$，得 $k^2<1$，与 $|k|>1$ 矛盾。故过 $P$ 的任意直线不能同时与 $C_1,C_2$ 有公共点，$P$ 为“菱点”。再证必要性：若 $m>1$，取 $P(0,1)$，则 $|x_0|+|y_0|=1<m$，但直线 $y=1$ 过 $P$ 且与 $C_2$ 交于 $(0,1)$、与 $C_1$ 交于 $(\\pm 2,1)$，$P$ 不是“菱点”。故充要条件为 $m\\leqslant 1$。",
+   "answer": "（1）$\\frac{x^2}{2}-y^2=1$；（2）（i）$F$ 不是“菱点”；（ii）$-1\\leqslant k\\leqslant 1$ 且 $-1<t<1$；（iii）见解析。",
+   "checkpointTags": [
+    "双曲线的几何性质与渐近线",
+    "直线与双曲线的位置关系初步",
+    "充分条件、必要条件与充要条件的概念"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 340\" width=\"440\" height=\"340\"><rect width=\"440\" height=\"340\" fill=\"white\"/><line x1=\"20\" y1=\"170\" x2=\"420\" y2=\"170\" stroke=\"black\" stroke-width=\"1.2\"/><line x1=\"220\" y1=\"15\" x2=\"220\" y2=\"325\" stroke=\"black\" stroke-width=\"1.2\"/><text x=\"424\" y=\"166\" font-size=\"16\">x</text><text x=\"228\" y=\"24\" font-size=\"16\">y</text><polyline points=\"408.0,291.0 400.2,285.0 392.5,278.9 384.9,272.9 377.4,266.8 370.1,260.8 362.8,254.7 355.7,248.7 348.8,242.6 342.1,236.6 335.6,230.5 329.5,224.4 323.6,218.4 318.2,212.3 313.2,206.3 308.8,200.2 305.0,194.2 301.9,188.1 299.6,182.1 298.3,176.0 297.8,170.0 298.3,164.0 299.6,157.9 301.9,151.8 305.0,145.8 308.8,139.8 313.2,133.7 318.2,127.7 323.6,121.6 329.5,115.5 335.6,109.5 342.1,103.5 348.8,97.4 355.7,91.3 362.8,85.3 370.1,79.2 377.4,73.2 384.9,67.1 392.5,61.1 400.2,55.0 408.0,49.0\" fill=\"none\" stroke=\"black\" stroke-width=\"1.8\"/><polyline points=\"32.0,291.0 39.8,285.0 47.5,278.9 55.1,272.9 62.6,266.8 69.9,260.8 77.2,254.7 84.3,248.7 91.2,242.6 97.9,236.6 104.4,230.5 110.5,224.4 116.4,218.4 121.8,212.3 126.8,206.3 131.2,200.2 135.0,194.2 138.1,188.1 140.4,182.1 141.7,176.0 142.2,170.0 141.7,164.0 140.4,157.9 138.1,151.8 135.0,145.8 131.2,139.8 126.8,133.7 121.8,127.7 116.4,121.6 110.5,115.5 104.4,109.5 97.9,103.5 91.2,97.4 84.3,91.3 77.2,85.3 69.9,79.2 62.6,73.2 55.1,67.1 47.5,61.1 39.8,55.0 32.0,49.0\" fill=\"none\" stroke=\"black\" stroke-width=\"1.8\"/><polyline points=\"55,50 220,115 385,50\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"7 5\"/><polyline points=\"55,290 220,225 385,290\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"7 5\"/><text x=\"360\" y=\"120\" font-size=\"17\">C₁</text><text x=\"360\" y=\"42\" font-size=\"17\">C₂</text><circle cx=\"125\" cy=\"170\" r=\"4\" fill=\"black\"/><text x=\"108\" y=\"192\" font-size=\"17\">F</text></svg>",
+   "id": "mock-douyin30-math1-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-douyin30-math1",
+   "province": "江苏",
+   "score": 17,
+   "source": "2026.12南通海门高三二调数学（抖音30批）",
+   "stem": "已知双曲线 $C_1:\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1(a>0,b>0)$ 经过点 $\\left(\\sqrt{3},\\frac{\\sqrt{2}}{2}\\right)$，且 $C_1$ 的一条渐近线为 $y=\\frac{\\sqrt{2}}{2}x$。（1）求双曲线 $C_1$ 的方程；（2）设曲线 $C_2:|x|-|y|=-1$，$P(x_0,y_0)$ 是和曲线 $C_1,C_2$ 在同一平面上的点，若过点 $P$ 的任意一条直线 $l$，均不能同时与 $C_1,C_2$ 有公共点，则称 $P$ 为 $C_1,C_2$ 的“菱点”。（i）判断 $C_1$ 的左焦点 $F$ 是否为 $C_1,C_2$ 的“菱点”，说明理由；（ii）若直线 $y=kx+t$ 和 $C_2$ 没有公共点，写出实数 $k,t$ 分别满足的条件；（iii）设 $m>0$，求证：对任意满足 $|x_0|+|y_0|<m$ 的点 $P$，$P$ 均为“菱点”的充要条件是 $m\\leqslant 1$。",
+   "subject": "数学",
+   "tags": [
+    "双曲线",
+    "渐近线",
+    "新定义",
+    "充要条件"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

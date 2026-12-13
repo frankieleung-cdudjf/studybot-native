@@ -1,0 +1,398 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin30-math2",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "全称量词命题的否定要改量词、否结论：$\\forall$ 改为 $\\exists$，$\\sqrt{x^2+1}\\in\\mathbf{Z}$ 改为 $\\sqrt{x^2+1}∉\\mathbf{Z}$，取值范围不变。故选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "全称量词命题与存在量词命题",
+    "命题的否定",
+    "含量词命题的真假判断"
+   ],
+   "id": "mock-douyin30-math2-1",
+   "no": "1",
+   "options": [
+    "A. $\\forall x∉\\mathbf{Z},\\sqrt{x^2+1}∉\\mathbf{Z}$",
+    "B. $\\forall x\\in\\mathbf{Z},\\sqrt{x^2+1}∉\\mathbf{Z}$",
+    "C. $\\exists x\\in\\mathbf{Z},\\sqrt{x^2+1}∉\\mathbf{Z}$",
+    "D. $\\exists x∉\\mathbf{Z},\\sqrt{x^2+1}∉\\mathbf{Z}$"
+   ],
+   "paperId": "mock-douyin30-math2",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年11月高一数学金太阳联考（抖音30批）",
+   "stem": "“$\\forall x\\in\\mathbf{Z},\\sqrt{x^2+1}\\in\\mathbf{Z}$”的否定为",
+   "subject": "数学",
+   "tags": [
+    "命题的否定",
+    "全称量词",
+    "存在量词"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "若 $a+1=0$，则 $a=-1$，此时 $a^2+a=0$，两元素相同，违反互异性；若 $a^2+a=0$，则 $a=0$ 或 $a=-1$，结合互异性得 $a=0$。故选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "元素与集合的属于关系及求参问题",
+    "元素的三性（确定性、互异性、无序性）",
+    "集合相等与含参集合的互异性检验"
+   ],
+   "id": "mock-douyin30-math2-2",
+   "no": "2",
+   "options": [
+    "A. $0$ 或 $-1$",
+    "B. $0$ 或 $1$",
+    "C. $-1$",
+    "D. $0$"
+   ],
+   "paperId": "mock-douyin30-math2",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年11月高一数学金太阳联考（抖音30批）",
+   "stem": "若集合 $A=\\{a^2+a,a+1\\}$，且 $0\\in A$，则 $a=$",
+   "subject": "数学",
+   "tags": [
+    "集合元素",
+    "互异性",
+    "求参数"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由 $1<a<2,-2<b<3$ 相加得 $-1<a+b<5$，从而 $-2<a+b<6$，充分性成立；反之取 $a=0,b=0$ 满足 $-2<a+b<6$，但不满足前者，必要性不成立。故选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "充分条件、必要条件与充要条件的概念",
+    "充要关系的判断方法（定义法、集合法、等价转化）",
+    "利用性质求取值范围"
+   ],
+   "id": "mock-douyin30-math2-4",
+   "no": "4",
+   "options": [
+    "A. 充分不必要条件",
+    "B. 必要不充分条件",
+    "C. 充要条件",
+    "D. 既不充分也不必要条件"
+   ],
+   "paperId": "mock-douyin30-math2",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年11月高一数学金太阳联考（抖音30批）",
+   "stem": "“$1<a<2,-2<b<3$”是“$-2<a+b<6$”的",
+   "subject": "数学",
+   "tags": [
+    "充分条件",
+    "必要条件",
+    "不等式性质"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$b=\\left(\\frac{1}{9}\\right)^{\\frac{1}{3}},c=\\left(\\frac{4}{9}\\right)^{\\frac{1}{3}},a=\\left(\\frac{1}{2}\\right)^{\\frac{1}{3}}=\\left(\\frac{9}{18}\\right)^{\\frac{1}{3}}$。由幂函数 $y=x^{\\frac{1}{3}}$ 在 $[0,+\\infty)$ 上单调递增，且 $\\frac{1}{9}<\\frac{4}{9}<\\frac{1}{2}$，得 $b<c<a$。故选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "幂函数图像与性质的应用（比较大小）",
+    "根式与分数指数幂",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "mock-douyin30-math2-6",
+   "no": "6",
+   "options": [
+    "A. $b<c<a$",
+    "B. $a<c<b$",
+    "C. $b<a<c$",
+    "D. $c<a<b$"
+   ],
+   "paperId": "mock-douyin30-math2",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年11月高一数学金太阳联考（抖音30批）",
+   "stem": "已知 $a=\\left(\\frac{1}{2}\\right)^{\\frac{1}{3}},b=\\left(\\frac{1}{3}\\right)^{\\frac{2}{3}},c=\\left(\\frac{2}{3}\\right)^{\\frac{2}{3}}$，则",
+   "subject": "数学",
+   "tags": [
+    "幂函数",
+    "比较大小",
+    "单调性"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由偶函数及 $f(x)$ 在 $(-\\infty,0]$ 上单调递减，得 $f(x)$ 在 $[0,+\\infty)$ 上单调递增；又 $f(2)=0$，故 $|x|>2$ 时 $f(x)>0$，$|x|<2$ 时 $f(x)<0$。不等式等价于 $x+1>0$ 且 $f(x)>0$，或 $x+1<0$ 且 $f(x)<0$，解得 $x>2$ 或 $-2<x<-1$。故选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "奇偶性与单调性的综合应用",
+    "利用单调性比较大小与解不等式",
+    "奇偶性的概念与图像特征"
+   ],
+   "id": "mock-douyin30-math2-7",
+   "no": "7",
+   "options": [
+    "A. $(-2,-1)\\cup(0,2)$",
+    "B. $(-\\infty,-1)\\cup(0,2)$",
+    "C. $(-2,-1)\\cup(2,+\\infty)$",
+    "D. $(-\\infty,-1)\\cup(2,+\\infty)$"
+   ],
+   "paperId": "mock-douyin30-math2",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年11月高一数学金太阳联考（抖音30批）",
+   "stem": "已知 $f(x)$ 是定义在 $\\mathbf{R}$ 上的偶函数，若 $f(x)$ 在 $(-\\infty,0]$ 上单调递减，且 $f(2)=0$，则不等式 $(x+1)f(x)>0$ 的解集为",
+   "subject": "数学",
+   "tags": [
+    "偶函数",
+    "单调性",
+    "解不等式"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "当 $a<0$ 时解集为两根之外，含无穷多个整数；当 $a=0$ 时不等式为 $2<0$，无解。故 $a>0$。设 $f(x)=2ax^2-5ax+2$，其对称轴为 $x=\\frac{5}{4}$，且 $f(0)=2>0,f(3)=3a+2>0$，故恰有的 $2$ 个整数只能是 $1,2$，需 $f(2)=2-2a<0$，即 $a>1$；此时 $f(1)=2-3a<0$ 亦成立。故选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "含参一元二次不等式的分类讨论",
+    "一元二次不等式的标准解法",
+    "三个“二次”之间的关系"
+   ],
+   "id": "mock-douyin30-math2-8",
+   "no": "8",
+   "options": [
+    "A. $\\left(\\frac{16}{25},+\\infty\\right)$",
+    "B. $\\left(\\frac{32}{25},+\\infty\\right)$",
+    "C. $\\left(\\frac{8}{5},+\\infty\\right)$",
+    "D. $(1,+\\infty)$"
+   ],
+   "paperId": "mock-douyin30-math2",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年11月高一数学金太阳联考（抖音30批）",
+   "stem": "若关于 $x$ 的不等式 $2ax^2-5ax+2<0$ 的解集中恰有 $2$ 个整数，则 $a$ 的取值范围是",
+   "subject": "数学",
+   "tags": [
+    "一元二次不等式",
+    "整数解",
+    "分类讨论"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "作差得 $M-N=2>0$，A 正确；$M-3P=a^2-4a+9=(a-2)^2+5>0$，B 正确；$N-P=a^2-2a+1=(a-1)^2\\geq0$，当 $a=1$ 时取等号，故 C 错误、D 正确。故选 ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "比较两数（式）大小（作差法、作商法）",
+    "不等式的性质体系",
+    "不等式性质的辨析与证明"
+   ],
+   "id": "mock-douyin30-math2-10",
+   "no": "10",
+   "options": [
+    "A. $M>N$",
+    "B. $M>3P$",
+    "C. $N>P$",
+    "D. $N\\geq P$"
+   ],
+   "paperId": "mock-douyin30-math2",
+   "province": "全国",
+   "score": 6,
+   "source": "2026年11月高一数学金太阳联考（抖音30批）",
+   "stem": "已知 $M=a(a-1),N=(a+1)(a-2),P=a-3$，则",
+   "subject": "数学",
+   "tags": [
+    "作差法",
+    "比较大小",
+    "多选题"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "配凑得 $f(x+3)=2(x+3)-11$，故 $f(x)=2x-11$。",
+   "answer": "$2x-11$",
+   "checkpointTags": [
+    "求函数解析式（待定系数、换元、配凑、方程组法）",
+    "函数的定义与三要素",
+    "函数的三种表示法与分段函数"
+   ],
+   "id": "mock-douyin30-math2-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-douyin30-math2",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年11月高一数学金太阳联考（抖音30批）",
+   "stem": "若函数 $f(x+3)=2x-5$，则 $f(x)=$ ______。",
+   "subject": "数学",
+   "tags": [
+    "函数解析式",
+    "配凑法",
+    "填空题"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "定义域由 $x^2-2x-3\\geq0$ 得 $x\\leq-1$ 或 $x\\geq3$。内层 $t=x^2-2x-3$ 在 $(-\\infty,-1]$ 上单调递减，外层 $y=\\sqrt{t}$ 单调递增，由复合函数同增异减，$f(x)$ 的单调递减区间是 $(-\\infty,-1]$。",
+   "answer": "$(-\\infty,-1]$",
+   "checkpointTags": [
+    "单调性的判断（图像法、复合函数同增异减）",
+    "函数的定义域（具体型）",
+    "单调性与单调区间的概念"
+   ],
+   "id": "mock-douyin30-math2-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin30-math2",
+   "province": "全国",
+   "score": 5,
+   "source": "2026年11月高一数学金太阳联考（抖音30批）",
+   "stem": "函数 $f(x)=\\sqrt{x^2-2x-3}$ 的单调递减区间是 ______。",
+   "subject": "数学",
+   "tags": [
+    "复合函数",
+    "单调区间",
+    "定义域优先"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) $0.5^{\\frac{1}{2}}=\\frac{\\sqrt{2}}{2}$，$(\\sqrt{2}+2)^{-1}=\\frac{1}{2+\\sqrt{2}}=1-\\frac{\\sqrt{2}}{2}$，$\\sqrt{-(-4)^3}=\\sqrt{64}=8$，故原式 $=\\frac{\\sqrt{2}}{2}+1-\\frac{\\sqrt{2}}{2}-8=-7$。(2) 分子 $=x^{\\frac{3}{4}}y^{\\frac{3}{2}}$，分母 $=x^{-\\frac{1}{4}}y^{\\frac{1}{2}}$，故原式 $=x^{\\frac{3}{4}+\\frac{1}{4}}y^{\\frac{3}{2}-\\frac{1}{2}}=xy$。",
+   "answer": "(1) $-7$。(2) $xy$。",
+   "checkpointTags": [
+    "根式与分数指数幂",
+    "有理数指数幂的运算性质",
+    "指数幂的化简求值"
+   ],
+   "id": "mock-douyin30-math2-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin30-math2",
+   "province": "全国",
+   "score": 13,
+   "source": "2026年11月高一数学金太阳联考（抖音30批）",
+   "stem": "(1) 求值：$0.5^{\\frac{1}{2}}+(\\sqrt{2}+2)^{-1}-\\sqrt{-(-4)^3}$。(2) 化简：$\\frac{\\sqrt[4]{x^3y^6}}{\\sqrt[8]{\\frac{1}{x^2}}\\cdot\\sqrt[6]{y^3}}$（$x>0,y>0$）。",
+   "subject": "数学",
+   "tags": [
+    "指数运算",
+    "根式化简",
+    "求值"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) 由幂函数定义得 $m^2-3=1$，即 $m=\\pm2$。当 $m=-2$ 时 $f(x)=x^{-1}$，图象不经过原点；当 $m=2$ 时 $f(x)=x^3$，图象经过原点。故 $m=2$。(2) $g(x)=x-\\frac{x^3+2x^2+3x}{x^2+3}=\\frac{-2x^2}{x^2+3}=-2+\\frac{6}{x^2+3}$。由 $x^2+3\\geq3$ 得 $0<\\frac{6}{x^2+3}\\leq2$，故 $-2<g(x)\\leq0$，值域为 $(-2,0]$。",
+   "answer": "(1) $m=2$。(2) $(-2,0]$。",
+   "checkpointTags": [
+    "幂函数的概念",
+    "幂函数含参问题",
+    "函数的值域（常见求法）"
+   ],
+   "id": "mock-douyin30-math2-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-douyin30-math2",
+   "province": "全国",
+   "score": 15,
+   "source": "2026年11月高一数学金太阳联考（抖音30批）",
+   "stem": "已知幂函数 $f(x)=(m^2-3)x^{m+1}$ 的图象经过坐标原点。(1) 求 $m$ 的值；(2) 求函数 $g(x)=x-\\frac{f(x)+2x^2+3x}{x^2+3}$ 的值域。",
+   "subject": "数学",
+   "tags": [
+    "幂函数",
+    "分离常数法",
+    "值域"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "作 $CP\\perp AB$ 于 $P$，则 $BP=\\frac{100-40}{2}=30$ 米，$CP=\\sqrt{50^2-30^2}=40$ 米。(1) $G$ 为 $BC$ 中点时 $GF=\\frac{1}{2}CP=20$ 米，$GH=\\frac{100+40}{2}=70$ 米，面积为 $20\\times70=1400$ 平方米。(2) 由 $\\frac{GF}{CP}=\\frac{BF}{BP}$ 得 $\\frac{x}{40}=\\frac{BF}{30}$，即 $BF=\\frac{3}{4}x$，故 $EF=100-2BF=100-\\frac{3}{2}x$，$S=x\\left(100-\\frac{3}{2}x\\right)=-\\frac{3}{2}x^2+100x$。由 $0<GF<CP$ 得定义域为 $(0,40)$。(3) $S=-\\frac{3}{2}\\left(x-\\frac{100}{3}\\right)^2+\\frac{5000}{3}$，当 $x=\\frac{100}{3}$ 时 $S$ 最大，为 $\\frac{5000}{3}$ 平方米，总造价最大值为 $30\\times\\frac{5000}{3}=50000$ 元。",
+   "answer": "(1) $1400$ 平方米。(2) $S=-\\frac{3}{2}x^2+100x$，定义域 $(0,40)$。(3) $50000$ 元。",
+   "checkpointTags": [
+    "函数的应用（一）：一次、二次与分段模型",
+    "二次函数在闭区间上的最值",
+    "基本不等式的实际应用（面积、成本最值）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\" width=\"640\" height=\"360\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"360\" fill=\"white\"/><polygon points=\"70,300 570,300 420,100 220,100\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><rect x=\"160\" y=\"180\" width=\"320\" height=\"120\" fill=\"#d9d9d9\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"420\" y1=\"100\" x2=\"420\" y2=\"300\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/><text x=\"55\" y=\"325\" font-size=\"22\">B</text><text x=\"575\" y=\"325\" font-size=\"22\">A</text><text x=\"425\" y=\"90\" font-size=\"22\">C</text><text x=\"200\" y=\"90\" font-size=\"22\">D</text><text x=\"145\" y=\"325\" font-size=\"22\">F</text><text x=\"485\" y=\"325\" font-size=\"22\">E</text><text x=\"130\" y=\"175\" font-size=\"22\">G</text><text x=\"485\" y=\"175\" font-size=\"22\">H</text><text x=\"425\" y=\"325\" font-size=\"22\">P</text><text x=\"285\" y=\"345\" font-size=\"20\">AB=100</text><text x=\"285\" y=\"85\" font-size=\"20\">CD=40</text><text x=\"95\" y=\"195\" font-size=\"20\">BC=50</text></svg>",
+   "id": "mock-douyin30-math2-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-douyin30-math2",
+   "province": "全国",
+   "score": 15,
+   "source": "2026年11月高一数学金太阳联考（抖音30批）",
+   "stem": "如图，在一块等腰梯形 $ABCD$ 空地内欲铺设一块矩形 $EFGH$ 草地，$E,F$ 在 $AB$ 边上，$G$ 在 $BC$ 边上（不含端点），$H$ 在 $AD$ 边上，且 $AB=100$ 米，$CD=40$ 米，$BC=50$ 米（图中 $AB$ 为下底，$CD$ 为上底，矩形 $EFGH$ 的边 $EF$ 在 $AB$ 上，$G$ 在左腰 $BC$ 上，$H$ 在右腰 $AD$ 上）。(1) 若 $G$ 是 $BC$ 边的中点，求矩形 $EFGH$ 的面积；(2) 设 $GF=x$ 米，求矩形 $EFGH$ 的面积 $S$（单位：平方米）关于 $x$ 的函数解析式及定义域；(3) 若铺设草地的造价为 $30$ 元每平方米，求铺设草地总造价的最大值。",
+   "subject": "数学",
+   "tags": [
+    "等腰梯形",
+    "二次函数最值",
+    "几何建模"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) 等式两边同除以 $ab$，得 $\\frac{1}{b}+\\frac{4}{a}=9$，为定值。(2) $9ab-3b=a+4b-3b=a+b$。由 (1) 得 $\\frac{1}{9}\\left(\\frac{4}{a}+\\frac{1}{b}\\right)=1$，故 $a+b=(a+b)\\cdot\\frac{1}{9}\\left(\\frac{4}{a}+\\frac{1}{b}\\right)=\\frac{1}{9}\\left(5+\\frac{4b}{a}+\\frac{a}{b}\\right)\\geq\\frac{1}{9}\\left(5+2\\sqrt{\\frac{4b}{a}\\cdot\\frac{a}{b}}\\right)=1$，当且仅当 $\\frac{4b}{a}=\\frac{a}{b}$，即 $a=\\frac{2}{3},b=\\frac{1}{3}$ 时等号成立，故最小值为 $1$。(3) 由 (2) 及恒成立得 $t\\leq1$。当 $t=0$ 时不等式为 $0\\geq0$，解集为 $\\mathbf{R}$；当 $0<t<1$ 时化为 $(x-1)(x-t)\\geq0$，解集为 $(-\\infty,t]\\cup[1,+\\infty)$；当 $t=1$ 时化为 $(x-1)^2\\geq0$，解集为 $\\mathbf{R}$；当 $t<0$ 时化为 $(x-1)(x-t)\\leq0$，解集为 $[t,1]$。",
+   "answer": "(1) 定值为 $9$。(2) 最小值为 $1$。(3) 当 $t<0$ 时解集为 $[t,1]$；当 $t=0$ 或 $t=1$ 时解集为 $\\mathbf{R}$；当 $0<t<1$ 时解集为 $(-\\infty,t]\\cup[1,+\\infty)$。",
+   "checkpointTags": [
+    "常数代换（“1”的代换）",
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "含参一元二次不等式的分类讨论"
+   ],
+   "id": "mock-douyin30-math2-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-douyin30-math2",
+   "province": "全国",
+   "score": 17,
+   "source": "2026年11月高一数学金太阳联考（抖音30批）",
+   "stem": "已知正数 $a,b$ 满足 $a+4b=9ab$。(1) 证明：$\\frac{4}{a}+\\frac{1}{b}$ 为定值；(2) 求 $9ab-3b$ 的最小值；(3) 若不等式 $9ab-3b-t\\geq0$ 恒成立，求关于 $x$ 的不等式 $t(x-1)(x-t)\\geq0$ 的解集。",
+   "subject": "数学",
+   "tags": [
+    "基本不等式",
+    "乘1法",
+    "含参不等式"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1) $g(x)$ 的定义域为 $\\mathbf{R}$，关于原点对称。令 $x=y=0$ 得 $f(0)=1$；令 $y=-x$ 得 $f(0)=f(x)+f(-x)-1=1$，故 $f(x)-1=-[f(-x)-1]$，即 $g(x)=-g(-x)$，所以 $g(x)$ 是奇函数。(2) $f(x)$ 在 $\\mathbf{R}$ 上单调递增。任取 $x_1<x_2$，由 $f(x_2)=f(x_1)+f(x_2-x_1)-1$ 得 $f(x_2)-f(x_1)=f(x_2-x_1)-1$。因 $x_2-x_1>0$，故 $f(x_2-x_1)>1$，从而 $f(x_2)>f(x_1)$。(3) $f(ax+1)+f(1-x^2)=f(-x^2+ax+2)+1$。记 $t=-x^2+ax+2$，原不等式化为 $f(t)+1>2x^2-2ax-2=-2t+2$，即 $f(t)+2t>1$。令 $h(u)=f(u)+2u$，由 (2) 知 $h(u)$ 在 $\\mathbf{R}$ 上单调递增，且 $h(0)=f(0)=1$，故 $t>0$，即 $-x^2+ax+2>0$ 对 $\\forall x\\in[1,2]$ 恒成立。于是 $a>x-\\frac{2}{x}$ 对 $\\forall x\\in[1,2]$ 恒成立；$y=x-\\frac{2}{x}$ 在 $[1,2]$ 上单调递增，最大值为 $1$，故 $a>1$。",
+   "answer": "(1) 见解析。(2) $f(x)$ 在 $\\mathbf{R}$ 上单调递增。(3) $a>1$。",
+   "checkpointTags": [
+    "奇偶性的判断与证明",
+    "单调性的证明（定义法五步）",
+    "奇偶性与单调性的综合应用"
+   ],
+   "id": "mock-douyin30-math2-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-douyin30-math2",
+   "province": "全国",
+   "score": 17,
+   "source": "2026年11月高一数学金太阳联考（抖音30批）",
+   "stem": "已知定义在 $\\mathbf{R}$ 上的函数 $f(x)$ 满足 $\\forall x,y\\in\\mathbf{R}$，$f(x+y)=f(x)+f(y)-1$，且当 $x>0$ 时，$f(x)>1$。(1) 证明：函数 $g(x)=f(x)-1$ 是奇函数；(2) 判断 $f(x)$ 的单调性并证明；(3) 若 $\\forall x\\in[1,2]$，$f(ax+1)+f(1-x^2)>2x^2-2ax-2$，求 $a$ 的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "抽象函数",
+    "奇偶性与单调性",
+    "恒成立"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

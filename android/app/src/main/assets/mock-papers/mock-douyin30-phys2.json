@@ -1,0 +1,186 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin30-phys2",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "缓慢爬行可视为平衡状态，毛毛虫只受重力与树枝的作用力，二者等大反向，故树枝作用力大小恒等于重力，保持不变。故选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "动态平衡的解析法 *",
+    "共点力与平衡状态、平衡条件",
+    "受力分析的步骤（一重、二弹、三摩擦、四其他）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 220\" width=\"640\" height=\"220\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"220\" fill=\"white\"/><path d=\"M80 190 Q300 40 560 150\" fill=\"none\" stroke=\"black\" stroke-width=\"5\"/><ellipse cx=\"300\" cy=\"105\" rx=\"34\" ry=\"12\" fill=\"none\" stroke=\"black\" stroke-width=\"2\" transform=\"rotate(-18 300 105)\"/><text x=\"300\" y=\"80\" font-size=\"16\" text-anchor=\"middle\">毛毛虫</text><text x=\"320\" y=\"205\" font-size=\"16\" text-anchor=\"middle\">弯曲树枝（固定）</text></svg>",
+   "id": "mock-douyin30-phys2-1",
+   "no": "1",
+   "options": [
+    "A. 不断减小",
+    "B. 保持不变",
+    "C. 不断增大",
+    "D. 先减小后增大"
+   ],
+   "paperId": "mock-douyin30-phys2",
+   "province": "全国",
+   "score": 4,
+   "source": "12月青桐鸣联考高三物理A卷（抖音30批）",
+   "stem": "如图所示，毛毛虫沿弯曲的树枝缓慢向上爬（树枝保持不动），在爬行过程中，树枝对毛毛虫的作用力大小",
+   "subject": "物理",
+   "tags": [
+    "共点力平衡",
+    "缓慢移动"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "并联时电压均为 $U_0$，由图 $B$ 点电流为 $A$ 点电流的二倍，故 $R_2=\\frac{1}{2}R_1$。串联时电流相同，电压按电阻分配，$R_1$ 两端电压为 $\\frac{2}{3}U_0$，$R_2$ 两端电压为 $\\frac{1}{3}U_0$，对应图中 $E$、$F$ 两点。故选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "串联电路的电流、电压、总电阻规律",
+    "串联分压公式及应用",
+    "U-I 图像处理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"300\" fill=\"white\"/><line x1=\"140\" y1=\"260\" x2=\"560\" y2=\"260\" stroke=\"black\" stroke-width=\"1.8\" /><line x1=\"140\" y1=\"260\" x2=\"140\" y2=\"30\" stroke=\"black\" stroke-width=\"1.8\" /><text x=\"565\" y=\"265\" font-size=\"16\" text-anchor=\"middle\">I</text><text x=\"140\" y=\"22\" font-size=\"16\" text-anchor=\"middle\">U</text><text x=\"120\" y=\"275\" font-size=\"16\" text-anchor=\"middle\">O</text><line x1=\"140\" y1=\"260\" x2=\"380\" y2=\"70\" stroke=\"black\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\"/><line x1=\"140\" y1=\"260\" x2=\"500\" y2=\"70\" stroke=\"black\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\"/><line x1=\"140\" y1=\"70\" x2=\"500\" y2=\"70\" stroke=\"black\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\"/><line x1=\"140\" y1=\"133\" x2=\"440\" y2=\"133\" stroke=\"black\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\"/><line x1=\"140\" y1=\"197\" x2=\"300\" y2=\"197\" stroke=\"black\" stroke-width=\"1.8\" stroke-dasharray=\"5 4\"/><circle cx=\"380\" cy=\"70\" r=\"5\" fill=\"white\" stroke=\"black\" stroke-width=\"1.8\"/><circle cx=\"500\" cy=\"70\" r=\"5\" fill=\"white\" stroke=\"black\" stroke-width=\"1.8\"/><circle cx=\"300\" cy=\"133\" r=\"5\" fill=\"white\" stroke=\"black\" stroke-width=\"1.8\"/><circle cx=\"440\" cy=\"133\" r=\"5\" fill=\"white\" stroke=\"black\" stroke-width=\"1.8\"/><circle cx=\"220\" cy=\"197\" r=\"5\" fill=\"white\" stroke=\"black\" stroke-width=\"1.8\"/><circle cx=\"300\" cy=\"197\" r=\"5\" fill=\"white\" stroke=\"black\" stroke-width=\"1.8\"/><circle cx=\"260\" cy=\"240\" r=\"5\" fill=\"white\" stroke=\"black\" stroke-width=\"1.8\"/><text x=\"380\" y=\"55\" font-size=\"16\" text-anchor=\"middle\">A</text><text x=\"500\" y=\"55\" font-size=\"16\" text-anchor=\"middle\">B</text><text x=\"300\" y=\"120\" font-size=\"16\" text-anchor=\"middle\">E</text><text x=\"445\" y=\"120\" font-size=\"16\" text-anchor=\"middle\">G</text><text x=\"205\" y=\"190\" font-size=\"16\" text-anchor=\"middle\">C</text><text x=\"315\" y=\"190\" font-size=\"16\" text-anchor=\"middle\">F</text><text x=\"260\" y=\"230\" font-size=\"16\" text-anchor=\"middle\">D</text><text x=\"105\" y=\"75\" font-size=\"16\" text-anchor=\"middle\">U₀</text><text x=\"95\" y=\"138\" font-size=\"16\" text-anchor=\"middle\">²⁄₃U₀</text><text x=\"95\" y=\"202\" font-size=\"16\" text-anchor=\"middle\">¹⁄₃U₀</text></svg>",
+   "id": "mock-douyin30-phys2-3",
+   "no": "3",
+   "options": [
+    "A. $C$、$D$",
+    "B. $C$、$F$",
+    "C. $E$、$F$",
+    "D. $G$、$F$"
+   ],
+   "paperId": "mock-douyin30-phys2",
+   "province": "全国",
+   "score": 4,
+   "source": "12月青桐鸣联考高三物理A卷（抖音30批）",
+   "stem": "将阻值分别为 $R_1$、$R_2$ 的两个电阻并联后两端接上直流电压 $U_0$，$R_1$ 两端的电压和通过其的电流在如图所示的 $U$-$I$ 坐标系中描点为 $A$，$R_2$ 两端的电压和通过其的电流在 $U$-$I$ 坐标系中描点为 $B$；将 $R_1$、$R_2$ 串联后仍接上直流电压 $U_0$，则 $R_1$、$R_2$ 两端的电压和通过其的电流在 $U$-$I$ 坐标系中对应的点分别可以是",
+   "subject": "物理",
+   "tags": [
+    "串并联",
+    "U-I图像",
+    "分压"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "设加速度为 $a$。$AB$ 段平均速度为 $\\frac{x_1}{t}$，$CD$ 段平均速度为 $\\frac{x_2}{t}$；$B$ 点速度比 $AB$ 段平均速度大 $\\frac{1}{2}at$，$C$ 点速度比 $CD$ 段平均速度小 $\\frac{1}{2}at$。$BC$ 段平均速度等于 $\\frac{v_B+v_C}{2}=\\frac{x_1+x_2}{2t}$。故选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "匀变速直线运动的定义与特点",
+    "平均速度公式与中间时刻速度",
+    "推论的综合选用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 150\" width=\"640\" height=\"150\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"150\" fill=\"white\"/><line x1=\"70\" y1=\"80\" x2=\"580\" y2=\"80\" stroke=\"black\" stroke-width=\"1.8\" /><circle cx=\"140\" cy=\"80\" r=\"4\" fill=\"black\" stroke=\"black\" stroke-width=\"1.8\"/><text x=\"140\" y=\"110\" font-size=\"16\" text-anchor=\"middle\">A</text><circle cx=\"210\" cy=\"80\" r=\"4\" fill=\"black\" stroke=\"black\" stroke-width=\"1.8\"/><text x=\"210\" y=\"110\" font-size=\"16\" text-anchor=\"middle\">B</text><circle cx=\"400\" cy=\"80\" r=\"4\" fill=\"black\" stroke=\"black\" stroke-width=\"1.8\"/><text x=\"400\" y=\"110\" font-size=\"16\" text-anchor=\"middle\">C</text><circle cx=\"490\" cy=\"80\" r=\"4\" fill=\"black\" stroke=\"black\" stroke-width=\"1.8\"/><text x=\"490\" y=\"110\" font-size=\"16\" text-anchor=\"middle\">D</text><text x=\"175\" y=\"55\" font-size=\"16\" text-anchor=\"middle\">t，x₁</text><text x=\"305\" y=\"55\" font-size=\"16\" text-anchor=\"middle\">t</text><text x=\"445\" y=\"55\" font-size=\"16\" text-anchor=\"middle\">t，x₂</text></svg>",
+   "id": "mock-douyin30-phys2-5",
+   "no": "5",
+   "options": [
+    "A. $\\frac{x_1+x_2}{2t}$",
+    "B. $\\frac{x_1+x_2}{4t}$",
+    "C. $\\frac{2(x_1+x_2)}{3t}$",
+    "D. $\\frac{3(x_1+x_2)}{4t}$"
+   ],
+   "paperId": "mock-douyin30-phys2",
+   "province": "全国",
+   "score": 4,
+   "source": "12月青桐鸣联考高三物理A卷（抖音30批）",
+   "stem": "如图所示，一个质点做匀加速直线运动，$A$、$B$、$C$、$D$ 是质点运动过程中的四个点。已知质点从 $A$ 点到 $B$ 点运动时间为 $t$，位移大小为 $x_1$，从 $B$ 点到 $C$ 点运动时间也为 $t$，从 $C$ 点到 $D$ 点运动时间也为 $t$，位移大小为 $x_2$，则质点从 $B$ 点到 $C$ 点运动过程的平均速度大小为",
+   "subject": "物理",
+   "tags": [
+    "匀加速直线运动",
+    "平均速度"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由做功得 $\\varphi_B=-3\\ \\mathrm{V}$、$\\varphi_{B_1}=-7\\ \\mathrm{V}$、$\\varphi_E=-16\\ \\mathrm{V}$。沿 $B_1C_1$ 电势均匀变化，$B_1E=3EC_1$，故 $\\varphi_{C_1}=-19\\ \\mathrm{V}$，沿 $BC$ 方向电势降低 $12\\ \\mathrm{V}$，得 $\\varphi_C=-15\\ \\mathrm{V}$，A 正确。三个棱方向每厘米电势降低分别为 $3\\ \\mathrm{V}$、$12\\ \\mathrm{V}$、$4\\ \\mathrm{V}$，故场强大小为 $\\sqrt{3^2+12^2+4^2}\\ \\mathrm{V\\cdot cm^{-1}}=1300\\ \\mathrm{V\\cdot m^{-1}}$，C 正确；场强方向与 $BC$ 夹角的正弦值为 $\\frac{\\sqrt{3^2+4^2}}{13}=\\frac{5}{13}$，D 正确。$\\varphi_{D_1}=-16\\ \\mathrm{V}=\\varphi_E$，沿直线 $D_1E$ 电势不变，正电粒子电势能不变，B 错误。故选 ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "匀强电场中等分法找等势点、作等势线定场强方向",
+    "电势差与静电力做功 UAB=WAB/q",
+    "用 U=Ed 求匀强电场场强"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"300\" fill=\"white\"/><line x1=\"150\" y1=\"220\" x2=\"350\" y2=\"220\" stroke=\"black\" stroke-width=\"1.8\" /><line x1=\"350\" y1=\"220\" x2=\"350\" y2=\"60\" stroke=\"black\" stroke-width=\"1.8\" /><line x1=\"350\" y1=\"60\" x2=\"150\" y2=\"60\" stroke=\"black\" stroke-width=\"1.8\" /><line x1=\"150\" y1=\"60\" x2=\"150\" y2=\"220\" stroke=\"black\" stroke-width=\"1.8\" /><line x1=\"250\" y1=\"150\" x2=\"450\" y2=\"150\" stroke=\"black\" stroke-width=\"1.8\" /><line x1=\"450\" y1=\"150\" x2=\"450\" y2=\"20\" stroke=\"black\" stroke-width=\"1.8\" /><line x1=\"450\" y1=\"20\" x2=\"250\" y2=\"20\" stroke=\"black\" stroke-width=\"1.8\" /><line x1=\"250\" y1=\"20\" x2=\"250\" y2=\"150\" stroke=\"black\" stroke-width=\"1.8\" /><line x1=\"150\" y1=\"220\" x2=\"250\" y2=\"150\" stroke=\"black\" stroke-width=\"1.8\" /><line x1=\"350\" y1=\"220\" x2=\"450\" y2=\"150\" stroke=\"black\" stroke-width=\"1.8\" /><line x1=\"350\" y1=\"60\" x2=\"450\" y2=\"20\" stroke=\"black\" stroke-width=\"1.8\" /><line x1=\"150\" y1=\"60\" x2=\"250\" y2=\"20\" stroke=\"black\" stroke-width=\"1.8\" /><circle cx=\"400\" cy=\"52\" r=\"5\" fill=\"black\" stroke=\"black\" stroke-width=\"1.8\"/><text x=\"415\" y=\"45\" font-size=\"16\" text-anchor=\"middle\">E</text><text x=\"140\" y=\"240\" font-size=\"16\" text-anchor=\"middle\">A</text><text x=\"360\" y=\"240\" font-size=\"16\" text-anchor=\"middle\">B</text><text x=\"360\" y=\"50\" font-size=\"16\" text-anchor=\"middle\">C</text><text x=\"140\" y=\"50\" font-size=\"16\" text-anchor=\"middle\">D</text><text x=\"240\" y=\"170\" font-size=\"16\" text-anchor=\"middle\">A₁</text><text x=\"460\" y=\"170\" font-size=\"16\" text-anchor=\"middle\">B₁</text><text x=\"460\" y=\"15\" font-size=\"16\" text-anchor=\"middle\">C₁</text><text x=\"240\" y=\"15\" font-size=\"16\" text-anchor=\"middle\">D₁</text><text x=\"320\" y=\"285\" font-size=\"16\" text-anchor=\"middle\">棱长 1 cm，B₁E＝3EC₁</text></svg>",
+   "id": "mock-douyin30-phys2-10",
+   "no": "10",
+   "options": [
+    "A. $C$ 点的电势为 $-15\\ \\mathrm{V}$",
+    "B. 将一带正电的粒子从 $D_1$ 点沿直线移动至 $E$ 点，粒子的电势能一直减小",
+    "C. 匀强电场的电场强度大小为 $1300\\ \\mathrm{V\\cdot m^{-1}}$",
+    "D. 匀强电场的方向与 $BC$ 夹角的正弦值为 $\\frac{5}{13}$"
+   ],
+   "paperId": "mock-douyin30-phys2",
+   "province": "全国",
+   "score": 6,
+   "source": "12月青桐鸣联考高三物理A卷（抖音30批）",
+   "stem": "如图所示，某匀强电场中有一棱长为 $1\\ \\mathrm{cm}$ 的正方体 $ABCD$-$A_1B_1C_1D_1$，$E$ 为 $B_1C_1$ 上的一点，其中 $B_1E=3EC_1$。一电荷量为 $e$ 的正点电荷从 $A$ 点分别移到 $B$ 点、$B_1$ 点和 $E$ 点，电场力做的功分别为 $3\\ \\mathrm{eV}$、$7\\ \\mathrm{eV}$ 和 $16\\ \\mathrm{eV}$。以 $A$ 点为电势零点，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "匀强电场",
+    "电势",
+    "场强分解"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）20 分度游标卡尺精度为 $0.05\\ \\mathrm{mm}$，读数为 $5\\ \\mathrm{mm}+11\\times0.05\\ \\mathrm{mm}=5.55\\ \\mathrm{mm}$。\n（2）遮光条通过光电门的速度分别为 $\\frac{d}{t_1}$、$\\frac{d}{t_2}$，动能增加量为 $\\frac{1}{2}m\\left(\\frac{d}{t_2}\\right)^2-\\frac{1}{2}m\\left(\\frac{d}{t_1}\\right)^2=\\frac{1}{2}md^2\\left(\\frac{1}{t_2^2}-\\frac{1}{t_1^2}\\right)$；整体下落高度为 $L$，重力势能减少量为 $mgL$。\n（3）机械能守恒时 $\\frac{1}{2}md^2\\left(\\frac{1}{t_2^2}-\\frac{1}{t_1^2}\\right)=mgL$，整理得 $\\frac{1}{t_2^2}=\\frac{1}{t_1^2}+\\frac{2gL}{d^2}$，故纵截距为 $\\frac{2gL}{d^2}$，斜率等于 1。",
+   "answer": "（1）5.55；（2）$\\frac{1}{2}md^2\\left(\\frac{1}{t_2^2}-\\frac{1}{t_1^2}\\right)$，$mgL$；（3）$\\frac{2gL}{d^2}$，1。",
+   "checkpointTags": [
+    "机械能守恒的三种表达式",
+    "游标卡尺的读数",
+    "机械能守恒的条件判断（只有重力或弹力做功）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 280\" width=\"640\" height=\"280\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"280\" fill=\"white\"/><line x1=\"80\" y1=\"250\" x2=\"420\" y2=\"250\" stroke=\"black\" stroke-width=\"1.8\" /><line x1=\"200\" y1=\"250\" x2=\"200\" y2=\"40\" stroke=\"black\" stroke-width=\"1.8\" /><line x1=\"200\" y1=\"60\" x2=\"360\" y2=\"60\" stroke=\"black\" stroke-width=\"1.8\" /><rect x=\"330\" y=\"45\" width=\"45\" height=\"30\" fill=\"none\" stroke=\"black\"/><text x=\"395\" y=\"55\" font-size=\"16\" text-anchor=\"middle\">铁夹</text><line x1=\"352\" y1=\"90\" x2=\"352\" y2=\"210\" stroke=\"black\" stroke-width=\"1.8\" /><line x1=\"300\" y1=\"105\" x2=\"405\" y2=\"105\" stroke=\"black\" stroke-width=\"1.8\" /><line x1=\"300\" y1=\"195\" x2=\"405\" y2=\"195\" stroke=\"black\" stroke-width=\"1.8\" /><text x=\"445\" y=\"108\" font-size=\"16\" text-anchor=\"middle\">遮光条2</text><text x=\"445\" y=\"198\" font-size=\"16\" text-anchor=\"middle\">遮光条1</text><text x=\"380\" y=\"155\" font-size=\"16\" text-anchor=\"middle\">铁杆</text><rect x=\"250\" y=\"215\" width=\"70\" height=\"18\" fill=\"none\" stroke=\"black\"/><text x=\"240\" y=\"228\" font-size=\"16\" text-anchor=\"end\">光电门</text><text x=\"352\" y=\"270\" font-size=\"16\" text-anchor=\"middle\">两遮光条间距 L，宽度 d</text></svg>",
+   "id": "mock-douyin30-phys2-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-douyin30-phys2",
+   "province": "全国",
+   "score": 6,
+   "source": "12月青桐鸣联考高三物理A卷（抖音30批）",
+   "stem": "某同学设计了如图甲所示的装置验证机械能守恒定律。两遮光条固定在铁杆上，与铁杆垂直且关于铁杆中轴线对称，测得两遮光条的间距为 $L$、宽度均为 $d$，两遮光条和铁杆的总质量为 $m$，用铁夹夹住铁杆，保持铁杆竖直，光电门固定在铁杆正下方。重力加速度为 $g$。\n（1）用 20 分度的游标卡尺测量遮光条的宽度，示数如图乙所示（主尺读数 $5\\ \\mathrm{mm}$，游标尺第 11 条刻线与主尺刻线对齐），则遮光条的宽度为 ______ $\\mathrm{mm}$；\n（2）松开铁夹，使铁杆自由下落，光电门记录到遮光条 1、2 通过光电门时的挡光时间分别为 $t_1$、$t_2$，则从遮光条 1 通过光电门到遮光条 2 通过光电门的过程中，遮光条和铁杆整体动能的增加量 $\\Delta E_k=$ ______，重力势能的减少量 $\\Delta E_p=$ ______（均用题中所给物理量符号表示）；\n（3）仅改变光电门的位置，其他条件不变，多次重复实验，记录每次遮光条 1、2 通过光电门时的挡光时间 $t_1$、$t_2$，根据测得的多组数据，作出 $\\frac{1}{t_2^2}$-$\\frac{1}{t_1^2}$ 图像，图像的纵截距为 ______（用题中所给物理量符号表示），图像的斜率等于 ______ 时，可验证铁杆和遮光条下落过程中机械能守恒。",
+   "subject": "物理",
+   "tags": [
+    "验证机械能守恒",
+    "游标卡尺",
+    "光电门"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）粒子在水平方向上做匀速直线运动，水平速度 $v_x=v\\cos\\theta$。由 $E_k=\\frac{1}{2}mv²$ 得 $v=\\sqrt{\\frac{2E_k}{m}}$。运动时间 $t=\\frac{3\\sqrt{3}d}{v_x}$，联立解得 $t=\\frac{3d}{\\cos\\theta}\\sqrt{\\frac{3m}{2E_k}}$。\n（2）粒子初动能 $E_k=2qEd=\\frac{1}{2}mv²$，沿电场方向的加速度大小满足 $Eq=ma$。粒子从 $CD$ 边射出时与轴线 $OO′$ 的距离不大于 $d$，要求沿 $AB$ 方向分速度满足 $(v\\sin\\theta)^2\\leqslant2ad$，解得 $\\sin\\theta\\leqslant\\frac{\\sqrt{2}}{2}$，入射角范围为 $0^\\circ\\leqslant\\theta\\leqslant45^\\circ$，故入射角的最大值 $\\theta_{\\max}=45^\\circ$。\n（3）设粒子从 $O$ 点射入、恰好从 $D$ 点射出时入射角为 $\\theta_1$。由 $1.5qEd=\\frac{1}{2}mv_1^2$ 得入射速度 $v_1=\\sqrt{\\frac{3qEd}{m}}$。粒子在水平方向匀速运动的时间 $t_{总}=\\frac{3\\sqrt{3}d}{v_1\\cos\\theta_1}$，通过每层电场的时间 $t_0=\\frac{t_{总}}{6}=\\frac{1}{2\\cos\\theta_1}\\sqrt{\\frac{md}{qE}}$。粒子沿 $BA$ 方向减速、加速交替通过六层电场，射出时沿 $AB$ 方向的速度大小与入射时相等，每层内沿 $AB$ 方向的位移均为 $d$。粒子在第一层电场中运动时有 $d=v_1\\sin\\theta_1t_0-\\frac{1}{2}\\frac{Eq}{m}t_0^2$，化简得 $\\tan^2\\theta_1-4\\sqrt{3}\\tan\\theta_1+9=0$，解得 $\\tan\\theta_1=\\sqrt{3}$ 或 $\\tan\\theta_1=3\\sqrt{3}$（舍去），即 $\\theta_1=60^\\circ$。所有能够从 $CD$ 边射出的粒子对应的入射角范围为 $0^\\circ\\leqslant\\theta\\leqslant60^\\circ$。",
+   "answer": "（1）$t=\\frac{3d}{\\cos\\theta}\\sqrt{\\frac{3m}{2E_k}}$；（2）$45^\\circ$；（3）$0^\\circ\\leqslant\\theta\\leqslant60^\\circ$。",
+   "checkpointTags": [
+    "带电粒子在匀强电场中的往返运动",
+    "类平抛运动的分解方法",
+    "带电粒子在电场中运动的能量问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"340\" fill=\"white\"/><rect x=\"220\" y=\"30\" width=\"300\" height=\"280\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"220\" y1=\"53\" x2=\"520\" y2=\"53\" stroke=\"black\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\"/><line x1=\"220\" y1=\"76\" x2=\"520\" y2=\"76\" stroke=\"black\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\"/><line x1=\"220\" y1=\"100\" x2=\"520\" y2=\"100\" stroke=\"black\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\"/><line x1=\"220\" y1=\"123\" x2=\"520\" y2=\"123\" stroke=\"black\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\"/><line x1=\"220\" y1=\"146\" x2=\"520\" y2=\"146\" stroke=\"black\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\"/><line x1=\"220\" y1=\"170\" x2=\"520\" y2=\"170\" stroke=\"black\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\"/><line x1=\"220\" y1=\"193\" x2=\"520\" y2=\"193\" stroke=\"black\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\"/><line x1=\"220\" y1=\"216\" x2=\"520\" y2=\"216\" stroke=\"black\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\"/><line x1=\"220\" y1=\"240\" x2=\"520\" y2=\"240\" stroke=\"black\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\"/><line x1=\"220\" y1=\"263\" x2=\"520\" y2=\"263\" stroke=\"black\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\"/><line x1=\"220\" y1=\"286\" x2=\"520\" y2=\"286\" stroke=\"black\" stroke-width=\"1.8\" stroke-dasharray=\"4 4\"/><text x=\"370\" y=\"48\" font-size=\"18\" text-anchor=\"middle\">↑</text><text x=\"370\" y=\"71\" font-size=\"18\" text-anchor=\"middle\">↓</text><text x=\"370\" y=\"94\" font-size=\"18\" text-anchor=\"middle\">↑</text><text x=\"370\" y=\"118\" font-size=\"18\" text-anchor=\"middle\">↓</text><text x=\"370\" y=\"141\" font-size=\"18\" text-anchor=\"middle\">↑</text><text x=\"370\" y=\"164\" font-size=\"18\" text-anchor=\"middle\">↓</text><text x=\"370\" y=\"188\" font-size=\"18\" text-anchor=\"middle\">↑</text><text x=\"370\" y=\"211\" font-size=\"18\" text-anchor=\"middle\">↓</text><text x=\"370\" y=\"234\" font-size=\"18\" text-anchor=\"middle\">↑</text><text x=\"370\" y=\"258\" font-size=\"18\" text-anchor=\"middle\">↓</text><text x=\"370\" y=\"281\" font-size=\"18\" text-anchor=\"middle\">↑</text><text x=\"370\" y=\"304\" font-size=\"18\" text-anchor=\"middle\">↓</text><text x=\"205\" y=\"35\" font-size=\"16\" text-anchor=\"middle\">A</text><text x=\"205\" y=\"320\" font-size=\"16\" text-anchor=\"middle\">B</text><text x=\"535\" y=\"320\" font-size=\"16\" text-anchor=\"middle\">C</text><text x=\"535\" y=\"35\" font-size=\"16\" text-anchor=\"middle\">D</text><circle cx=\"220\" cy=\"170\" r=\"5\" fill=\"black\" stroke=\"black\" stroke-width=\"1.8\"/><text x=\"200\" y=\"175\" font-size=\"16\" text-anchor=\"middle\">O</text><line x1=\"220\" y1=\"170\" x2=\"520\" y2=\"170\" stroke=\"black\" stroke-width=\"1.8\" stroke-dasharray=\"7 5\"/><text x=\"530\" y=\"175\" font-size=\"16\" text-anchor=\"middle\">O′</text><line x1=\"120\" y1=\"140\" x2=\"220\" y2=\"170\" stroke=\"black\" stroke-width=\"1.8\" /><text x=\"130\" y=\"130\" font-size=\"16\" text-anchor=\"middle\">入射 θ</text><text x=\"370\" y=\"335\" font-size=\"16\" text-anchor=\"middle\">AB＝12d（12 层，每层高 d），BC＝3√3 d</text></svg>",
+   "id": "mock-douyin30-phys2-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin30-phys2",
+   "province": "全国",
+   "score": 17,
+   "source": "12月青桐鸣联考高三物理A卷（抖音30批）",
+   "stem": "如图所示，纸面内的矩形 $ABCD$ 区域内存在多层紧邻的匀强电场，每层电场的高度均为 $d$，电场强度的大小均为 $E$，方向与 $AB$ 边平行且相邻两层方向相反，$AB$ 边长为 $12d$，$BC$ 边长为 $3\\sqrt{3}d$。$OO′$ 为矩形的水平对称轴，$O$ 为 $AB$ 边中点。由质量为 $m$、电荷量为 $q$ 的同种带正电粒子组成的粒子流从 $AB$ 边中点 $O$ 沿纸面射入电场，入射方向与 $OO′$ 的夹角为 $\\theta$（相对 $OO′$ 可偏上或偏下），粒子进入电场时的动能均为 $E_k$，不计粒子的重力和粒子间的相互作用。图中 $O$ 处上下两层电场方向均指向 $OO′$，粒子沿 $AB$ 方向的分运动先减速。\n（1）若粒子能从 $CD$ 边射出电场，求粒子在电场中运动的总时间（用 $E_k$、$m$、$d$、$\\theta$ 表示）；\n（2）若 $E_k=2qEd$，要使粒子从 $CD$ 边射出电场时到轴线 $OO′$ 的距离不大于 $d$，求入射角 $\\theta$ 的最大值；\n（3）若 $E_k=1.5qEd$，求所有能够从 $CD$ 边射出的粒子对应的入射角 $\\theta$ 的范围。",
+   "subject": "物理",
+   "tags": [
+    "分层电场",
+    "运动分解",
+    "临界角"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}
