@@ -683,7 +683,7 @@ switch result {
 case.success(let urls):
 var ok = 0
 for url in urls {
-if downloads.registerImportedFile(url)!= nil { ok += 1}
+if downloads.registerImportedFile(url) != nil { ok += 1}
 }
 selectedIds.formUnion(pending.filter { downloads.isDownloaded(id: $0.id)}.map { $0.id})
 message = ok == urls.count
@@ -694,7 +694,7 @@ message = "选择文件失败：\(error.localizedDescription)"
 }
 }
 .alert("搜集入库", isPresented: Binding(
-get: { message!= nil}, set: { if!$0 { message = nil}})) {
+get: { message != nil}, set: { if!$0 { message = nil}})) {
 Button("好的", role:.cancel) {}
 } message: {
 Text(message?? "")
