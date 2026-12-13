@@ -1,0 +1,523 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs20-math-hangzhou-2026",
+  "province": "杭州",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "由$z\\mathrm{i}=2\\mathrm{i}-2$得$z=\\dfrac{2\\mathrm{i}-2}{\\mathrm{i}}=2+2\\mathrm{i}$，故$|z|=\\sqrt{2^{2}+2^{2}}=2\\sqrt{2}$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "复数的模"
+   ],
+   "id": "mock-xhs20-math-hangzhou-2026-1",
+   "no": "1",
+   "options": [
+    "A. $8$",
+    "B. $4$",
+    "C. $2\\sqrt{2}$",
+    "D. $\\sqrt{2}$"
+   ],
+   "paperId": "mock-xhs20-math-hangzhou-2026",
+   "province": "杭州",
+   "score": 5,
+   "source": "小红书20批2026学年第一学期杭州市高三教学质量检测数学第1题",
+   "stem": "已知$\\mathrm{i}$为虚数单位，若$z\\mathrm{i}+2=2\\mathrm{i}$，则$|z|=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "复数运算",
+    "模"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "正态分布关于$x=2$对称，由$P(X\\le-1)=P(X\\ge4a-3)$得$-1$与$4a-3$关于$2$对称，即$\\dfrac{-1+4a-3}{2}=2$，解得$a=2$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "正态曲线与正态分布",
+    "正态分布的概率计算"
+   ],
+   "id": "mock-xhs20-math-hangzhou-2026-2",
+   "no": "2",
+   "options": [
+    "A. $1$",
+    "B. $2$",
+    "C. $3$",
+    "D. $4$"
+   ],
+   "paperId": "mock-xhs20-math-hangzhou-2026",
+   "province": "杭州",
+   "score": 5,
+   "source": "小红书20批2026学年第一学期杭州市高三教学质量检测数学第2题",
+   "stem": "设随机变量$X\\sim N(2,\\sigma^{2})$，若$P(X\\le-1)=P(X\\ge4a-3)$，则$a=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "正态分布"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$f\\left(-\\dfrac{\\pi}{4}\\right)=-f\\left(\\dfrac{\\pi}{4}\\right)=-\\left(5-\\tan\\dfrac{\\pi}{4}\\right)=-(5-1)=-4$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "奇偶性的判断与证明",
+    "三角函数的定义（单位圆与终边上点）"
+   ],
+   "id": "mock-xhs20-math-hangzhou-2026-3",
+   "no": "3",
+   "options": [
+    "A. $-4$",
+    "B. $4$",
+    "C. $6$",
+    "D. $-6$"
+   ],
+   "paperId": "mock-xhs20-math-hangzhou-2026",
+   "province": "杭州",
+   "score": 5,
+   "source": "小红书20批2026学年第一学期杭州市高三教学质量检测数学第3题",
+   "stem": "已知$f(x)$是定义在$R$上的奇函数，当$0<x\\le1$时，$f(x)=5-\\tan x$，则$f\\left(-\\dfrac{\\pi}{4}\\right)=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "奇函数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$a_{n+1}+1=2(a_{n}+1)$，$\\{a_{n}+1\\}$是首项为$2$、公比为$2$的等比数列，故$a_{n}+1=2^{n}$，$a_{n}=2^{n}-1$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "由递推关系求通项（构造等差、等比）",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-xhs20-math-hangzhou-2026-4",
+   "no": "4",
+   "options": [
+    "A. $2n-1$",
+    "B. $2^{n}$",
+    "C. $2^{n}+1$",
+    "D. $2^{n}-1$"
+   ],
+   "paperId": "mock-xhs20-math-hangzhou-2026",
+   "province": "杭州",
+   "score": 5,
+   "source": "小红书20批2026学年第一学期杭州市高三教学质量检测数学第4题",
+   "stem": "已知数列$\\{a_{n}\\}$满足$a_{1}=1$，$a_{n+1}=2a_{n}+1$，则$a_{n}=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "递推数列"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$y'=a-\\dfrac{1}{x+1}$，在$x=0$处切线斜率为$a-1=2$，得$a=3$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "基本初等函数的导数公式"
+   ],
+   "id": "mock-xhs20-math-hangzhou-2026-5",
+   "no": "5",
+   "options": [
+    "A. $2$",
+    "B. $3$",
+    "C. $4$",
+    "D. $6$"
+   ],
+   "paperId": "mock-xhs20-math-hangzhou-2026",
+   "province": "杭州",
+   "score": 5,
+   "source": "小红书20批2026学年第一学期杭州市高三教学质量检测数学第5题",
+   "stem": "已知曲线$y=ax-\\ln(x+1)$在点$(0,0)$处的切线方程为$y=2x$，则$a=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "切线斜率"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$S'(t)=\\lambda(S_{e}-S_{0})\\mathrm{e}^{-\\lambda t}>0$，熵增大；$S'(t)$随$t$增大而减小，故增速越来越慢。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "指数型函数模型（增长、衰减、复利）",
+    "导数与单调性的关系",
+    "平均变化率与瞬时变化率"
+   ],
+   "id": "mock-xhs20-math-hangzhou-2026-6",
+   "no": "6",
+   "options": [
+    "A. 减小，且减速越来越慢",
+    "B. 减小，且减速越来越快",
+    "C. 增大，且增速越来越快",
+    "D. 增大，且增速越来越慢"
+   ],
+   "paperId": "mock-xhs20-math-hangzhou-2026",
+   "province": "杭州",
+   "score": 5,
+   "source": "小红书20批2026学年第一学期杭州市高三教学质量检测数学第6题",
+   "stem": "中国数学家菲尔兹奖获得者邓煜曾对玻尔兹曼熵进行深入研究，在一定条件下，系统的熵$S(t)$随时间$t$的变化规律为$S(t)=S_{e}+(S_{0}-S_{e})\\mathrm{e}^{-\\lambda t}$，其中$S_{e}$为平衡态熵，$S_{0}$为初始熵，$\\lambda\\ (\\lambda>0)$为分子碰撞频率，$\\mathrm{e}$为自然对数的底数。设$S_{0}<S_{e}$，当$t$增大时，系统的熵（　）。",
+   "subject": "数学",
+   "tags": [
+    "指数函数模型",
+    "导数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "两曲线交点满足$\\sin2x=\\sin(2x+\\varphi)$，相邻交点的横坐标相差$\\dfrac{\\pi}{2}$，故$|AC|$在水平方向的投影长为$\\pi$，且$A$，$C$纵坐标相等，$B$的横坐标为$A$，$C$横坐标的中点。不妨设$\\varphi>0$，则$B$处$2x_{B}=\\dfrac{\\pi}{2}-\\dfrac{\\varphi}{2}+2k\\pi$，$y_{B}=\\cos\\dfrac{\\varphi}{2}$；$A$处$y_{A}=-\\cos\\dfrac{\\varphi}{2}$。于是$\\triangle ABC$的面积为$\\dfrac{1}{2}\\cdot\\pi\\cdot2\\cos\\dfrac{\\varphi}{2}=\\pi\\cos\\dfrac{|\\varphi|}{2}=\\dfrac{\\sqrt{3}\\pi}{2}$，得$\\cos\\dfrac{|\\varphi|}{2}=\\dfrac{\\sqrt{3}}{2}$，$|\\varphi|$的最小值为$\\dfrac{\\pi}{3}$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "正弦、余弦函数的周期性与奇偶性",
+    "图像交点与方程根的个数",
+    "三角函数性质的综合应用（含参）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 190\" width=\"480\" height=\"190\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><polyline points=\"30.0,36.0 33.5,37.6 37.0,39.4 40.5,41.6 44.0,44.0 47.5,46.8 51.0,49.7 54.5,53.0 58.0,56.4 61.5,60.1 65.0,63.9 68.5,67.9 72.0,72.1 75.5,76.4 79.0,80.8 82.5,85.2 86.0,89.7 89.5,94.3 93.0,98.8 96.5,103.3 100.0,107.8 103.5,112.2 107.0,116.5 110.5,120.7 114.0,124.8 117.5,128.7 121.0,132.4 124.5,136.0 128.0,139.3 131.5,142.3 135.0,145.1 138.5,147.7 142.0,149.9 145.5,151.9 149.0,153.5 152.5,154.9 156.0,155.9 159.5,156.6 163.0,156.9 166.5,157.0 170.0,156.7 173.5,156.0 177.0,155.1 180.5,153.8 184.0,152.2 187.5,150.3 191.0,148.0 194.5,145.6 198.0,142.8 201.5,139.8 205.0,136.5 208.5,133.0 212.0,129.3 215.5,125.4 219.0,121.4 222.5,117.2 226.0,112.9 229.5,108.5 233.0,104.1 236.5,99.5 240.0,95.0 243.5,90.5 247.0,85.9 250.5,81.5 254.0,77.1 257.5,72.8 261.0,68.6 264.5,64.6 268.0,60.7 271.5,57.0 275.0,53.5 278.5,50.2 282.0,47.2 285.5,44.4 289.0,42.0 292.5,39.7 296.0,37.8 299.5,36.2 303.0,34.9 306.5,34.0 310.0,33.3 313.5,33.0 317.0,33.1 320.5,33.4 324.0,34.1 327.5,35.1 331.0,36.5 334.5,38.1 338.0,40.1 341.5,42.3 345.0,44.9 348.5,47.7 352.0,50.7 355.5,54.0 359.0,57.6 362.5,61.3 366.0,65.2 369.5,69.3 373.0,73.5 376.5,77.8 380.0,82.2 383.5,86.7 387.0,91.2 390.5,95.7 394.0,100.3 397.5,104.8 401.0,109.2 404.5,113.6 408.0,117.9 411.5,122.1 415.0,126.1 418.5,129.9 422.0,133.6 425.5,137.0 429.0,140.3 432.5,143.2 436.0,146.0 439.5,148.4 443.0,150.6 446.5,152.4 450.0,154.0\" fill=\"none\" stroke=\"black\" stroke-width=\"1.6\"/><polyline points=\"30.0,82.0 33.5,86.5 37.0,91.0 40.5,95.5 44.0,100.1 47.5,104.6 51.0,109.1 54.5,113.4 58.0,117.7 61.5,121.9 65.0,125.9 68.5,129.8 72.0,133.4 75.5,136.9 79.0,140.1 82.5,143.1 86.0,145.9 89.5,148.3 93.0,150.5 96.5,152.4 100.0,153.9 103.5,155.2 107.0,156.1 110.5,156.7 114.0,157.0 117.5,156.9 121.0,156.5 124.5,155.8 128.0,154.7 131.5,153.4 135.0,151.7 138.5,149.7 142.0,147.4 145.5,144.8 149.0,142.0 152.5,138.9 156.0,135.5 159.5,132.0 163.0,128.3 166.5,124.3 170.0,120.3 173.5,116.0 177.0,111.7 180.5,107.3 184.0,102.8 187.5,98.3 191.0,93.7 194.5,89.2 198.0,84.7 201.5,80.2 205.0,75.9 208.5,71.6 212.0,67.4 215.5,63.5 219.0,59.6 222.5,56.0 226.0,52.6 229.5,49.4 233.0,46.4 236.5,43.7 240.0,41.3 243.5,39.2 247.0,37.4 250.5,35.8 254.0,34.6 257.5,33.8 261.0,33.2 264.5,33.0 268.0,33.1 271.5,33.6 275.0,34.4 278.5,35.5 282.0,36.9 285.5,38.6 289.0,40.7 292.5,43.0 296.0,45.6 299.5,48.5 303.0,51.6 306.5,55.0 310.0,58.6 313.5,62.4 317.0,66.3 320.5,70.4 324.0,74.7 327.5,79.0 331.0,83.4 334.5,87.9 338.0,92.5 341.5,97.0 345.0,101.5 348.5,106.0 352.0,110.5 355.5,114.8 359.0,119.1 362.5,123.2 366.0,127.2 369.5,131.0 373.0,134.6 376.5,138.0 380.0,141.1 383.5,144.0 387.0,146.7 390.5,149.1 394.0,151.1 397.5,152.9 401.0,154.4 404.5,155.5 408.0,156.3 411.5,156.8 415.0,157.0 418.5,156.8 422.0,156.3 425.5,155.5 429.0,154.3 432.5,152.8 436.0,151.1 439.5,149.0 443.0,146.6 446.5,143.9 450.0,141.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.6\"/><polygon points=\"140,149 290,41 440,149\" fill=\"none\" stroke=\"black\"/><text x=\"140.04023374941568\" y=\"170.69357503463522\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"289.9798831252922\" y=\"33.306424965364805\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"439.91953250116865\" y=\"170.6935750346352\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">C</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 190\" width=\"480\" height=\"190\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><polyline points=\"30.0,36.0 33.5,37.6 37.0,39.4 40.5,41.6 44.0,44.0 47.5,46.8 51.0,49.7 54.5,53.0 58.0,56.4 61.5,60.1 65.0,63.9 68.5,67.9 72.0,72.1 75.5,76.4 79.0,80.8 82.5,85.2 86.0,89.7 89.5,94.3 93.0,98.8 96.5,103.3 100.0,107.8 103.5,112.2 107.0,116.5 110.5,120.7 114.0,124.8 117.5,128.7 121.0,132.4 124.5,136.0 128.0,139.3 131.5,142.3 135.0,145.1 138.5,147.7 142.0,149.9 145.5,151.9 149.0,153.5 152.5,154.9 156.0,155.9 159.5,156.6 163.0,156.9 166.5,157.0 170.0,156.7 173.5,156.0 177.0,155.1 180.5,153.8 184.0,152.2 187.5,150.3 191.0,148.0 194.5,145.6 198.0,142.8 201.5,139.8 205.0,136.5 208.5,133.0 212.0,129.3 215.5,125.4 219.0,121.4 222.5,117.2 226.0,112.9 229.5,108.5 233.0,104.1 236.5,99.5 240.0,95.0 243.5,90.5 247.0,85.9 250.5,81.5 254.0,77.1 257.5,72.8 261.0,68.6 264.5,64.6 268.0,60.7 271.5,57.0 275.0,53.5 278.5,50.2 282.0,47.2 285.5,44.4 289.0,42.0 292.5,39.7 296.0,37.8 299.5,36.2 303.0,34.9 306.5,34.0 310.0,33.3 313.5,33.0 317.0,33.1 320.5,33.4 324.0,34.1 327.5,35.1 331.0,36.5 334.5,38.1 338.0,40.1 341.5,42.3 345.0,44.9 348.5,47.7 352.0,50.7 355.5,54.0 359.0,57.6 362.5,61.3 366.0,65.2 369.5,69.3 373.0,73.5 376.5,77.8 380.0,82.2 383.5,86.7 387.0,91.2 390.5,95.7 394.0,100.3 397.5,104.8 401.0,109.2 404.5,113.6 408.0,117.9 411.5,122.1 415.0,126.1 418.5,129.9 422.0,133.6 425.5,137.0 429.0,140.3 432.5,143.2 436.0,146.0 439.5,148.4 443.0,150.6 446.5,152.4 450.0,154.0\" fill=\"none\" stroke=\"black\" stroke-width=\"1.6\"/><polyline points=\"30.0,82.0 33.5,86.5 37.0,91.0 40.5,95.5 44.0,100.1 47.5,104.6 51.0,109.1 54.5,113.4 58.0,117.7 61.5,121.9 65.0,125.9 68.5,129.8 72.0,133.4 75.5,136.9 79.0,140.1 82.5,143.1 86.0,145.9 89.5,148.3 93.0,150.5 96.5,152.4 100.0,153.9 103.5,155.2 107.0,156.1 110.5,156.7 114.0,157.0 117.5,156.9 121.0,156.5 124.5,155.8 128.0,154.7 131.5,153.4 135.0,151.7 138.5,149.7 142.0,147.4 145.5,144.8 149.0,142.0 152.5,138.9 156.0,135.5 159.5,132.0 163.0,128.3 166.5,124.3 170.0,120.3 173.5,116.0 177.0,111.7 180.5,107.3 184.0,102.8 187.5,98.3 191.0,93.7 194.5,89.2 198.0,84.7 201.5,80.2 205.0,75.9 208.5,71.6 212.0,67.4 215.5,63.5 219.0,59.6 222.5,56.0 226.0,52.6 229.5,49.4 233.0,46.4 236.5,43.7 240.0,41.3 243.5,39.2 247.0,37.4 250.5,35.8 254.0,34.6 257.5,33.8 261.0,33.2 264.5,33.0 268.0,33.1 271.5,33.6 275.0,34.4 278.5,35.5 282.0,36.9 285.5,38.6 289.0,40.7 292.5,43.0 296.0,45.6 299.5,48.5 303.0,51.6 306.5,55.0 310.0,58.6 313.5,62.4 317.0,66.3 320.5,70.4 324.0,74.7 327.5,79.0 331.0,83.4 334.5,87.9 338.0,92.5 341.5,97.0 345.0,101.5 348.5,106.0 352.0,110.5 355.5,114.8 359.0,119.1 362.5,123.2 366.0,127.2 369.5,131.0 373.0,134.6 376.5,138.0 380.0,141.1 383.5,144.0 387.0,146.7 390.5,149.1 394.0,151.1 397.5,152.9 401.0,154.4 404.5,155.5 408.0,156.3 411.5,156.8 415.0,157.0 418.5,156.8 422.0,156.3 425.5,155.5 429.0,154.3 432.5,152.8 436.0,151.1 439.5,149.0 443.0,146.6 446.5,143.9 450.0,141.0\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.6\"/><polygon points=\"140,149 290,41 440,149\" fill=\"none\" stroke=\"black\"/><text x=\"140.04023374941568\" y=\"170.69357503463522\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">A</text><text x=\"289.9798831252922\" y=\"33.306424965364805\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">B</text><text x=\"439.91953250116865\" y=\"170.6935750346352\" font-size=\"15\" text-anchor=\"middle\" font-family=\"serif\">C</text></svg>",
+   "id": "mock-xhs20-math-hangzhou-2026-7",
+   "no": "7",
+   "options": [
+    "A. $\\dfrac{2\\pi}{3}$",
+    "B. $\\dfrac{\\pi}{2}$",
+    "C. $\\dfrac{\\pi}{3}$",
+    "D. $\\dfrac{\\pi}{6}$"
+   ],
+   "paperId": "mock-xhs20-math-hangzhou-2026",
+   "province": "杭州",
+   "score": 5,
+   "source": "小红书20批2026学年第一学期杭州市高三教学质量检测数学第7题",
+   "stem": "如图，$A$，$B$，$C$是曲线$y=\\sin2x$与$y=\\sin(2x+\\varphi)$的三个相邻的交点。若$\\triangle ABC$的面积为$\\dfrac{\\sqrt{3}\\pi}{2}$，则$|\\varphi|$的最小值为（　）。",
+   "subject": "数学",
+   "tags": [
+    "三角函数交点",
+    "面积"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "圆心$(i,0)$到直线$y=kx$的距离为$d_{i}=\\dfrac{|ki|}{\\sqrt{k^{2}+1}}\\ (i=1,2,3)$，弦长$L_{i}=2\\sqrt{1-d_{i}^{2}}$。令$t=\\dfrac{|k|}{\\sqrt{k^{2}+1}}$，由$L_{1}=L_{2}+L_{3}$得$\\sqrt{1-t^{2}}=\\sqrt{1-4t^{2}}+\\sqrt{1-9t^{2}}$。两边平方整理得$12t^{2}-1=2\\sqrt{(1-4t^{2})(1-9t^{2})}$，再平方得$28t^{2}=3$，即$\\dfrac{k^{2}}{k^{2}+1}=\\dfrac{3}{28}$，解得$k^{2}=\\dfrac{3}{25}$，$k=\\pm\\dfrac{\\sqrt{3}}{5}$（代回检验成立）。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "圆的弦长问题（几何法与弦长公式）",
+    "两点间距离与点到直线的距离",
+    "直线与圆的位置关系判断"
+   ],
+   "id": "mock-xhs20-math-hangzhou-2026-8",
+   "no": "8",
+   "options": [
+    "A. $\\pm\\dfrac{\\sqrt{3}}{5}$",
+    "B. $\\pm\\dfrac{\\sqrt{3}}{4}$",
+    "C. $\\pm\\dfrac{\\sqrt{2}}{4}$",
+    "D. $\\pm\\dfrac{\\sqrt{2}}{5}$"
+   ],
+   "paperId": "mock-xhs20-math-hangzhou-2026",
+   "province": "杭州",
+   "score": 5,
+   "source": "小红书20批2026学年第一学期杭州市高三教学质量检测数学第8题",
+   "stem": "已知圆$C_{1}$：$(x-1)^{2}+y^{2}=1$，$C_{2}$：$(x-2)^{2}+y^{2}=1$，$C_{3}$：$(x-3)^{2}+y^{2}=1$，直线$l$：$y=kx$被$C_{1}$，$C_{2}$，$C_{3}$截得的弦长分别为$L_{1}$，$L_{2}$，$L_{3}$。若$L_{1}=L_{2}+L_{3}$，则$k=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "直线与圆",
+    "弦长"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "回归直线过样本中心$(10,5.2)$，故$\\hat{a}=5.2-0.5\\times10=0.2$，A正确。斜率$0.5>0$，$x$与$y$正相关，B正确；光照时间每增加$1\\mathrm{h}$，产量约增加$0.5\\mathrm{t/hm^{2}}$，C正确。$x=11$时预测值为$0.5\\times11+0.2=5.7$，D错误。故选ABC。",
+   "answer": "ABC",
+   "checkpointTags": [
+    "一元线性回归模型与经验回归方程",
+    "利用回归方程进行预测",
+    "相关关系与函数关系的辨析"
+   ],
+   "id": "mock-xhs20-math-hangzhou-2026-9",
+   "no": "9",
+   "options": [
+    "A. $\\hat{a}=0.2$",
+    "B. 变量$x$和$y$正相关",
+    "C. 光照时间每增加$1\\mathrm{h}$，植物产量约增加$0.5\\mathrm{t/hm^{2}}$",
+    "D. 当$x=11$时，$y$的预测值为$7$"
+   ],
+   "paperId": "mock-xhs20-math-hangzhou-2026",
+   "province": "杭州",
+   "score": 6,
+   "source": "小红书20批2026学年第一学期杭州市高三教学质量检测数学第9题",
+   "stem": "为研究光照时间$x$（单位：$\\mathrm{h}$）与某植物产量$y$（单位：$\\mathrm{t/hm^{2}}$）之间的关系，现收集一组数据并计算得：平均光照时间为$10\\mathrm{h}$，植物平均产量为$5.2\\mathrm{t/hm^{2}}$，经验回归方程为$\\hat{y}=0.5x+\\hat{a}$，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "线性回归"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$F(1,0)$，准线为$x=-1$。$AB$为焦点弦，$|AB|\\ge2p=4$，A正确。设$A\\left(s^{2},2s\\right)$，$B\\left(\\dfrac{1}{s^{2}},-\\dfrac{2}{s}\\right)\\ (s\\ne0)$（焦点弦的端点参数式），$P(-1,t)$，则$\\overrightarrow{PA}\\cdot\\overrightarrow{PB}=\\left(t-s+\\dfrac{1}{s}\\right)^{2}\\ge0$，故$\\angle APB\\le\\dfrac{\\pi}{2}$，B错误。取$A(1,2)$，$B(1,-2)$，$P(-1,0)$，则$PA\\perp PB$，但直线$PA$的方程为$y=x+1$，与抛物线相切，只有一个交点，C错误。$P$在$x$轴上时$P(-1,0)$，设$A$，$B$的参数式为$\\left(s^{2},2s\\right)$，$\\left(\\dfrac{1}{s^{2}},-\\dfrac{2}{s}\\right)\\ (s\\ne0)$，直线$PA$，$PB$的斜率分别为$\\dfrac{2s}{s^{2}+1}$与$-\\dfrac{2s}{s^{2}+1}$，关于$x$轴对称，故$\\angle APF=\\angle BPF$，D正确。故选AD。",
+   "answer": "AD",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "焦点弦与焦半径公式",
+    "直线与抛物线的位置关系初步",
+    "圆的切线问题"
+   ],
+   "id": "mock-xhs20-math-hangzhou-2026-10",
+   "no": "10",
+   "options": [
+    "A. $|AB|$的最小值为$4$",
+    "B. 存在点$P$，使得$\\angle APB=\\dfrac{2\\pi}{3}$",
+    "C. 若$PA\\perp PB$，则直线$PA$与$C$有两个交点",
+    "D. 若点$P$在$x$轴上，则$\\angle APF=\\angle BPF$"
+   ],
+   "paperId": "mock-xhs20-math-hangzhou-2026",
+   "province": "杭州",
+   "score": 6,
+   "source": "小红书20批2026学年第一学期杭州市高三教学质量检测数学第10题",
+   "stem": "已知抛物线$C$：$y^{2}=4x$的焦点为$F$，过$F$的直线$l$与$C$交于$A$，$B$两点，点$P$在$C$的准线上，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "抛物线",
+    "焦点弦"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "A：$\\sin(n\\theta+\\varphi)\\ge-1$，若$a<-1$不等式不可能成立，故$a\\ge-1$，正确。B：取$\\theta=2\\pi$，$\\varphi=0$，则$\\sin(n\\theta+\\varphi)=0\\le\\dfrac{1}{2}$，但$\\theta\\ne\\dfrac{\\pi}{3}$，错误。C：$\\theta=\\dfrac{\\pi}{2}$时四个值依次为$\\sin\\varphi$，$\\cos\\varphi$，$-\\sin\\varphi$，$-\\cos\\varphi$，最大值$\\max\\{|\\sin\\varphi|,|\\cos\\varphi|\\}$的最小值为$\\dfrac{\\sqrt{2}}{2}$，正确。D：使$\\sin x>a$的$x$构成长度为$\\pi-2\\arcsin a>\\dfrac{\\pi}{2}$的开区间（因$a<\\dfrac{\\sqrt{2}}{2}$）。若$\\dfrac{\\theta}{\\pi}$为无理数，$\\{n\\theta+\\varphi\\}$在圆周上稠密，必落入该区间，不合题意；若为有理数，点集为圆周上$m$个等距点，相邻两点弧长为$\\dfrac{2\\pi}{m}$，该开区间不含这些点须有$\\dfrac{2\\pi}{m}\\ge\\pi-2\\arcsin a>\\dfrac{\\pi}{2}$，得$m\\le3$。$m=3$时最小正$\\theta$为$\\dfrac{2\\pi}{3}$，且取$\\varphi$使三点对应角为$\\dfrac{3\\pi}{2}$，$\\dfrac{\\pi}{6}$，$\\dfrac{5\\pi}{6}$时正弦最大值为$\\dfrac{1}{2}\\le a$，可以实现；$m=1,2$时$\\theta$至少为$\\pi$。故$\\theta$的最小值为$\\dfrac{2\\pi}{3}$，正确。故选ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "正弦、余弦函数的单调性与最值",
+    "三角函数性质的综合应用（含参）",
+    "全称量词命题与存在量词命题"
+   ],
+   "id": "mock-xhs20-math-hangzhou-2026-11",
+   "no": "11",
+   "options": [
+    "A. $a\\ge-1$",
+    "B. 当$a=\\dfrac{1}{2}$时，$\\theta=\\dfrac{\\pi}{3}$",
+    "C. 当$\\theta=\\dfrac{\\pi}{2}$时，$a$的最小值为$\\dfrac{\\sqrt{2}}{2}$",
+    "D. 当$a=\\dfrac{\\sqrt{2}}{2}-0.001$时，$\\theta$的最小值为$\\dfrac{2\\pi}{3}$"
+   ],
+   "paperId": "mock-xhs20-math-hangzhou-2026",
+   "province": "杭州",
+   "score": 6,
+   "source": "小红书20批2026学年第一学期杭州市高三教学质量检测数学第11题",
+   "stem": "若存在实数$\\varphi$和$\\theta\\ (\\theta>0)$，使得对$\\forall n\\in Z$，$\\sin(n\\theta+\\varphi)\\le a$，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "三角函数",
+    "存在性"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "由$\\vec c=\\vec a+\\vec b$得$1=|\\vec c|^{2}=|\\vec a|^{2}+|\\vec b|^{2}+2\\vec a\\cdot\\vec b=2+2\\vec a\\cdot\\vec b$，故$\\vec a\\cdot\\vec b=-\\dfrac{1}{2}$。",
+   "answer": "$-\\dfrac{1}{2}$",
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "数量积的运算律与夹角、模的计算"
+   ],
+   "id": "mock-xhs20-math-hangzhou-2026-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs20-math-hangzhou-2026",
+   "province": "杭州",
+   "score": 5,
+   "source": "小红书20批2026学年第一学期杭州市高三教学质量检测数学第12题",
+   "stem": "已知单位向量$\\vec a$，$\\vec b$，$\\vec c$满足$\\vec a+\\vec b-\\vec c=\\vec0$，则$\\vec a\\cdot\\vec b=$__________。",
+   "subject": "数学",
+   "tags": [
+    "单位向量",
+    "数量积"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "设$|PF_{2}|=t$，则$|PF_{1}|=3t$，由双曲线定义$2a=3t-t=2t$，$t=a$。在$\\triangle F_{1}PF_{2}$中由余弦定理$(2c)^{2}=(3a)^{2}+a^{2}-2\\cdot3a\\cdot a\\cos60^{\\circ}=7a^{2}$，故离心率$e=\\dfrac{c}{a}=\\dfrac{\\sqrt{7}}{2}$。",
+   "answer": "$\\dfrac{\\sqrt{7}}{2}$",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "双曲线的几何性质与渐近线",
+    "余弦定理及其推论"
+   ],
+   "id": "mock-xhs20-math-hangzhou-2026-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs20-math-hangzhou-2026",
+   "province": "杭州",
+   "score": 5,
+   "source": "小红书20批2026学年第一学期杭州市高三教学质量检测数学第13题",
+   "stem": "已知$F_{1}$，$F_{2}$是双曲线$C$的两个焦点，$P$为$C$上一点，且$\\angle F_{1}PF_{2}=60^{\\circ}$，$|PF_{1}|=3|PF_{2}|$，则$C$的离心率为__________。",
+   "subject": "数学",
+   "tags": [
+    "双曲线",
+    "离心率"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "集合恰有$4$个子集，故集合恰有$2$个元素。$x=0$时不等式为$-2<0$，恒成立，$0$在集合中。当$x\\ge1$时不等式等价于$a>\\mathrm{e}^{x}-\\dfrac{2}{x}$；当$x\\le-1$时等价于$a<\\mathrm{e}^{x}-\\dfrac{2}{x}$。逐一检验整数$a$：$a\\le2$时$x=-1,0,1$均满足（$a\\le0$时$x=-2$也满足），元素个数不少于$3$；$a=3,4,5,6$时只有$x=0,1$满足；$a\\ge7$时$x=0,1,2$均满足。故满足条件的整数$a$为$3,4,5,6$，共$4$个。",
+   "answer": "4",
+   "checkpointTags": [
+    "子集个数与真子集个数公式",
+    "指数函数的图像与性质",
+    "函数零点的概念"
+   ],
+   "id": "mock-xhs20-math-hangzhou-2026-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs20-math-hangzhou-2026",
+   "province": "杭州",
+   "score": 5,
+   "source": "小红书20批2026学年第一学期杭州市高三教学质量检测数学第14题",
+   "stem": "已知$\\mathrm{e}$是自然对数的底数，若集合$\\{x\\in Z\\mid x\\mathrm{e}^{x}-ax-2<0\\}$恰有$4$个子集，则满足条件的整数$a$的个数为__________。",
+   "subject": "数学",
+   "tags": [
+    "集合子集",
+    "不等式"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)由正弦定理$b=\\dfrac{a\\sin B}{\\sin A}$，面积$S=\\dfrac{1}{2}bc\\sin A=\\dfrac{1}{2}\\cdot\\dfrac{a\\sin B}{\\sin A}\\cdot\\dfrac{a\\sin C}{\\sin A}\\cdot\\sin A=\\dfrac{a^{2}\\sin B\\sin C}{2\\sin A}=\\dfrac{3a^{2}}{10\\sin A}$，故$\\sin B\\sin C=\\dfrac{3}{5}$。(2)$\\cos(B-C)=\\cos B\\cos C+\\sin B\\sin C=\\dfrac{2}{5}$，得$\\cos B\\cos C=-\\dfrac{1}{5}$。于是$\\cos(B+C)=\\cos B\\cos C-\\sin B\\sin C=-\\dfrac{4}{5}$，$\\cos A=-\\cos(B+C)=\\dfrac{4}{5}$，$\\sin A=\\dfrac{3}{5}$。面积$S=\\dfrac{3a^{2}}{10\\sin A}=\\dfrac{3}{10\\times\\dfrac{3}{5}}=\\dfrac{1}{2}$。",
+   "answer": "(1)$\\dfrac{3}{5}$；(2)$\\dfrac{1}{2}$",
+   "checkpointTags": [
+    "正弦定理",
+    "三角形面积公式体系",
+    "两角和与差的正弦、余弦、正切公式"
+   ],
+   "id": "mock-xhs20-math-hangzhou-2026-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs20-math-hangzhou-2026",
+   "province": "杭州",
+   "score": 13,
+   "source": "小红书20批2026学年第一学期杭州市高三教学质量检测数学第15题",
+   "stem": "设$\\triangle ABC$的内角$A$，$B$，$C$的对边分别为$a$，$b$，$c$，已知$\\triangle ABC$的面积为$\\dfrac{3a^{2}}{10\\sin A}$。(1)求$\\sin B\\sin C$；(2)若$\\cos(B-C)=\\dfrac{2}{5}$，$a=1$，求$\\triangle ABC$的面积。",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "面积"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)由$2S_{n}=na_{n+1}$，取$n=1$得$a_{2}=2$。当$n\\ge2$时$2S_{n-1}=(n-1)a_{n}$，两式相减得$2a_{n}=na_{n+1}-(n-1)a_{n}$，即$\\dfrac{a_{n+1}}{n+1}=\\dfrac{a_{n}}{n}$。故$\\dfrac{a_{n}}{n}=\\dfrac{a_{n-1}}{n-1}=\\cdots=\\dfrac{a_{2}}{2}=1$，$a_{n}=n$（$n=1$也成立）。(2)$S_{n}=\\dfrac{n(n+1)}{2}$，$\\dfrac{1}{S_{n}}=2\\left(\\dfrac{1}{n}-\\dfrac{1}{n+1}\\right)$，裂项得$P_{n}=2\\left(1-\\dfrac{1}{n+1}\\right)$。$Q_{n}=1+\\dfrac{1}{2}+\\cdots+\\dfrac{1}{2^{n-1}}=2\\left(1-\\dfrac{1}{2^{n}}\\right)$。当$n\\ge2$时$2^{n}=(1+1)^{n}>1+n$，故$\\dfrac{1}{2^{n}}<\\dfrac{1}{n+1}$，$P_{n}<Q_{n}$。",
+   "answer": "(1)$a_{n}=n$；(2)见解析",
+   "checkpointTags": [
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
+    "裂项相消法",
+    "等比数列的前 n 项和公式",
+    "二项式定理与通项公式"
+   ],
+   "id": "mock-xhs20-math-hangzhou-2026-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs20-math-hangzhou-2026",
+   "province": "杭州",
+   "score": 15,
+   "source": "小红书20批2026学年第一学期杭州市高三教学质量检测数学第16题",
+   "stem": "已知数列$\\{a_{n}\\}$的前$n$项和为$S_{n}$，$a_{1}=1$，$\\dfrac{S_{n}}{n}=\\dfrac{a_{n+1}}{2}$。(1)求$\\{a_{n}\\}$的通项公式；(2)记$P_{n}=\\dfrac{1}{S_{1}}+\\dfrac{1}{S_{2}}+\\cdots+\\dfrac{1}{S_{n}}$，$Q_{n}=\\dfrac{1}{2^{0}}+\\dfrac{1}{2^{a_{1}}}+\\dfrac{1}{2^{a_{2}}}+\\cdots+\\dfrac{1}{2^{a_{n-1}}}$，证明：当$n\\ge2$时，$P_{n}<Q_{n}$。",
+   "subject": "数学",
+   "tags": [
+    "数列通项",
+    "裂项相消",
+    "不等式"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)由$a^{\\frac{1}{4}}=\\dfrac{1}{2}$得$a=\\dfrac{1}{16}$，且$\\log_{\\frac{1}{16}}\\dfrac{1}{4}=\\dfrac{1}{2}$，符合题意。(2)(i)由$c=a^{b}$得$\\ln c=b\\ln a$；由$c=\\log_{a}b$得$c=\\dfrac{\\ln b}{\\ln a}$，即$\\ln b=c\\ln a$。两式相乘（$\\ln a\\ne0$）得$b\\ln b=c\\ln c$。(ii)由$c=a^{b}\\in(0,1)$且$c=\\log_{a}b\\in(0,1)$得$b\\in(a,1)$，故$b,c\\in(0,1)$。令$h(x)=x\\ln x\\ (0<x<1)$，$h'(x)=\\ln x+1$，$h$在$\\left(0,\\dfrac{1}{\\mathrm{e}}\\right)$上递减，在$\\left(\\dfrac{1}{\\mathrm{e}},1\\right)$上递增。由$h(b)=h(c)$且$b\\ne c$，不妨设$b<\\dfrac{1}{\\mathrm{e}}<c<1$。令$F(x)=h(x)-h\\left(\\dfrac{2}{\\mathrm{e}}-x\\right)$，$x\\in\\left(0,\\dfrac{1}{\\mathrm{e}}\\right)$，则$F'(x)=\\ln x+1+\\ln\\left(\\dfrac{2}{\\mathrm{e}}-x\\right)+1=2+\\ln\\left[x\\left(\\dfrac{2}{\\mathrm{e}}-x\\right)\\right]\\le2+\\ln\\dfrac{1}{\\mathrm{e}^{2}}=0$，$F$单调递减，故$F(b)>F\\left(\\dfrac{1}{\\mathrm{e}}\\right)=0$，即$h(c)=h(b)>h\\left(\\dfrac{2}{\\mathrm{e}}-b\\right)$。因$c>\\dfrac{1}{\\mathrm{e}}$，$\\dfrac{2}{\\mathrm{e}}-b>\\dfrac{1}{\\mathrm{e}}$且$h$在$\\left(\\dfrac{1}{\\mathrm{e}},1\\right)$上递增，得$c>\\dfrac{2}{\\mathrm{e}}-b$，即$b+c>\\dfrac{2}{\\mathrm{e}}$。",
+   "answer": "(1)$a=\\dfrac{1}{16}$；(2)见解析",
+   "checkpointTags": [
+    "指数函数与对数函数互为反函数",
+    "换底公式及其应用",
+    "构造函数证明不等式",
+    "导数与单调性的关系"
+   ],
+   "id": "mock-xhs20-math-hangzhou-2026-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs20-math-hangzhou-2026",
+   "province": "杭州",
+   "score": 15,
+   "source": "小红书20批2026学年第一学期杭州市高三教学质量检测数学第17题",
+   "stem": "已知$0<a<1$，设集合$E_{a}=\\{(x,y)\\mid y=a^{x}\\}\\cap\\{(x,y)\\mid y=\\log_{a}x\\}$。(1)若$\\left(\\dfrac{1}{4},\\dfrac{1}{2}\\right)\\in E_{a}$，求$a$；(2)若$(b,c)\\in E_{a}$，且$b\\ne c$。证明：(i)$b\\ln b=c\\ln c$；(ii)$b+c>\\dfrac{2}{\\mathrm{e}}$（$\\mathrm{e}$为自然对数的底数）。",
+   "subject": "数学",
+   "tags": [
+    "指数函数",
+    "对数函数",
+    "导数证明"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)$|MN|$的最大值为$2a=4$，$a=2$；由$e=\\dfrac{c}{a}=\\dfrac{\\sqrt{2}}{2}$得$c=\\sqrt{2}$，$b=\\sqrt{2}$，故$\\Gamma$的方程为$\\dfrac{x^{2}}{4}+\\dfrac{y^{2}}{2}=1$。(2)设$M(x_{1},y_{1})$，$G(x_{0},y_{0})$，则$N(-x_{1},-y_{1})$，$E(x_{1},0)$，直线$MN$的斜率$k=\\dfrac{y_{1}}{x_{1}}>0$。(i)$k_{GM}=\\dfrac{y_{1}-y_{0}}{x_{1}-x_{0}}$，$k_{GN}=\\dfrac{y_{1}+y_{0}}{x_{1}+x_{0}}$，由$M$，$G$在椭圆上得$y_{1}^{2}=2-\\dfrac{x_{1}^{2}}{2}$，$y_{0}^{2}=2-\\dfrac{x_{0}^{2}}{2}$，故$k_{GM}\\cdot k_{GN}=\\dfrac{y_{1}^{2}-y_{0}^{2}}{x_{1}^{2}-x_{0}^{2}}=-\\dfrac{1}{2}$。又$k_{GN}=k_{EN}=\\dfrac{y_{1}}{2x_{1}}=\\dfrac{k}{2}$，得$k_{MG}=-\\dfrac{1}{k}$，故$MN\\perp MG$。(ii)设直线$MN$的方程为$y=kx\\ (k>0)$，联立椭圆得$x_{1}=\\dfrac{2}{\\sqrt{2k^{2}+1}}$，$|MN|=\\sqrt{1+k^{2}}\\cdot2x_{1}$。直线$MG$的方程为$y=-\\dfrac{1}{k}x+\\dfrac{k^{2}+1}{k}x_{1}$，与椭圆联立并用韦达定理得$x_{0}=\\dfrac{3k^{2}+2}{k^{2}+2}x_{1}$，故$|MG|=\\sqrt{1+\\dfrac{1}{k^{2}}}|x_{1}-x_{0}|$。于是$\\dfrac{|MN|}{|MG|}=\\dfrac{k^{2}+2}{k}\\ge2\\sqrt{2}$，当$k=\\sqrt{2}$时取等号。设两外接圆半径为$r_{1}$，$r_{2}$，由正弦定理$2r_{1}=\\dfrac{|MN|}{\\sin\\angle MEN}$，$2r_{2}=\\dfrac{|MG|}{\\sin\\angle MEG}$，而$\\angle MEN$与$\\angle MEG$互补，正弦相等，故$\\dfrac{S_{1}}{S_{2}}=\\left(\\dfrac{|MN|}{|MG|}\\right)^{2}\\ge8$，最小值为$8$。",
+   "answer": "(1)$\\dfrac{x^{2}}{4}+\\dfrac{y^{2}}{2}=1$；(2)(i)见解析；(ii)$8$",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "直线与圆锥曲线联立与韦达定理",
+    "弦长与三角形面积问题",
+    "正弦定理"
+   ],
+   "id": "mock-xhs20-math-hangzhou-2026-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs20-math-hangzhou-2026",
+   "province": "杭州",
+   "score": 17,
+   "source": "小红书20批2026学年第一学期杭州市高三教学质量检测数学第18题",
+   "stem": "已知椭圆$\\Gamma$：$\\dfrac{x^{2}}{a^{2}}+\\dfrac{y^{2}}{b^{2}}=1\\ (a>b>0)$的离心率为$\\dfrac{\\sqrt{2}}{2}$，过坐标原点的直线交$\\Gamma$于$M$，$N$两点，且$|MN|$的最大值为$4$。(1)求$\\Gamma$的方程；(2)设点$M$在第一象限，作$ME\\perp x$轴，垂足为$E$，连结$NE$并延长交$\\Gamma$于点$G$。(i)证明：$MN\\perp MG$；(ii)记$\\triangle MNE$外接圆面积为$S_{1}$，$\\triangle MEG$外接圆面积为$S_{2}$，求$\\dfrac{S_{1}}{S_{2}}$的最小值。",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "垂直证明",
+    "外接圆"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)甲是$(4,3)$—好分链，乙不是。(2)构造如下$(n+1)n$颗珠子的项链：依次排$n$颗$B$，$(n-1)$颗$B$加$1$颗$R$，$(n-2)$颗$B$加$2$颗$R$，……，$1$颗$B$加$(n-1)$颗$R$，$n$颗$R$，首尾相连。从第$1$颗起分段，各段红珠数依次为$0,1,2,\\cdots,n$；从第$2$颗起分段，各段红珠数依次为$0,1,\\cdots,n-2,n,n-1$；从第$3$颗起为$0,1,\\cdots,n-3,n-1,n,n-2$；……；从第$n$颗起为$0,2,3,\\cdots,n-1,n,1$。逐一验证可知，无论从何处开始分割成$n+1$段连续的$n$颗珠子，各段红珠数恰为$0,1,\\cdots,n$的一个排列，互不相同。故$(n+1,n)$是分链数对。(3)每段$n$颗珠子中红珠数只能取$0,1,\\cdots,n$共$n+1$种值，若$m\\ge n+2$，由抽屉原理必有两段红珠数相同，故$m\\le n+1$。由(2)构造的$(n+1,n)$—好分链，去掉最后一段得$(n,n)$—好分链；去掉最后两段得$(n-1,n)$—好分链；如此下去可得$(m,n)$—好分链对一切$m=1,2,\\cdots,n+1$成立。故所求$m$为$1,2,\\cdots,n+1$。",
+   "answer": "(1)甲是，乙不是；(2)见解析；(3)$m=1,2,\\cdots,n+1$",
+   "checkpointTags": [
+    "计数原理与实际情境建模",
+    "分类加法计数原理",
+    "分步乘法计数原理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 235\" width=\"520\" height=\"235\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><circle cx=\"130\" cy=\"115\" r=\"82\" fill=\"none\" stroke=\"black\"/><circle cx=\"130\" cy=\"33\" r=\"19\" fill=\"#666\" stroke=\"black\"/><text x=\"130\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" fill=\"white\">R</text><circle cx=\"171\" cy=\"44\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"171\" y=\"49\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"201\" cy=\"74\" r=\"19\" fill=\"#666\" stroke=\"black\"/><text x=\"201\" y=\"79\" font-size=\"15\" text-anchor=\"middle\" fill=\"white\">R</text><circle cx=\"212\" cy=\"115\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"212\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"201\" cy=\"156\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"201\" y=\"161\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"171\" cy=\"186\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"171\" y=\"191\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"130\" cy=\"197\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"130\" y=\"202\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"89\" cy=\"186\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"89\" y=\"191\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"59\" cy=\"156\" r=\"19\" fill=\"#666\" stroke=\"black\"/><text x=\"59\" y=\"161\" font-size=\"15\" text-anchor=\"middle\" fill=\"white\">R</text><circle cx=\"48\" cy=\"115\" r=\"19\" fill=\"#666\" stroke=\"black\"/><text x=\"48\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"white\">R</text><circle cx=\"59\" cy=\"74\" r=\"19\" fill=\"#666\" stroke=\"black\"/><text x=\"59\" y=\"79\" font-size=\"15\" text-anchor=\"middle\" fill=\"white\">R</text><circle cx=\"89\" cy=\"44\" r=\"19\" fill=\"#666\" stroke=\"black\"/><text x=\"89\" y=\"49\" font-size=\"15\" text-anchor=\"middle\" fill=\"white\">R</text><text x=\"130\" y=\"121\" font-size=\"20\" text-anchor=\"middle\" font-family=\"serif\">甲</text><circle cx=\"390\" cy=\"115\" r=\"82\" fill=\"none\" stroke=\"black\"/><circle cx=\"390\" cy=\"33\" r=\"19\" fill=\"#666\" stroke=\"black\"/><text x=\"390\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" fill=\"white\">R</text><circle cx=\"431\" cy=\"44\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"431\" y=\"49\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"461\" cy=\"74\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"461\" y=\"79\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"472\" cy=\"115\" r=\"19\" fill=\"#666\" stroke=\"black\"/><text x=\"472\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"white\">R</text><circle cx=\"461\" cy=\"156\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"461\" y=\"161\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"431\" cy=\"186\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"431\" y=\"191\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"390\" cy=\"197\" r=\"19\" fill=\"#666\" stroke=\"black\"/><text x=\"390\" y=\"202\" font-size=\"15\" text-anchor=\"middle\" fill=\"white\">R</text><circle cx=\"349\" cy=\"186\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"349\" y=\"191\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"319\" cy=\"156\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"319\" y=\"161\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"308\" cy=\"115\" r=\"19\" fill=\"#666\" stroke=\"black\"/><text x=\"308\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"white\">R</text><circle cx=\"319\" cy=\"74\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"319\" y=\"79\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"349\" cy=\"44\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"349\" y=\"49\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><text x=\"390\" y=\"121\" font-size=\"20\" text-anchor=\"middle\" font-family=\"serif\">乙</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 235\" width=\"520\" height=\"235\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><circle cx=\"130\" cy=\"115\" r=\"82\" fill=\"none\" stroke=\"black\"/><circle cx=\"130\" cy=\"33\" r=\"19\" fill=\"#666\" stroke=\"black\"/><text x=\"130\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" fill=\"white\">R</text><circle cx=\"171\" cy=\"44\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"171\" y=\"49\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"201\" cy=\"74\" r=\"19\" fill=\"#666\" stroke=\"black\"/><text x=\"201\" y=\"79\" font-size=\"15\" text-anchor=\"middle\" fill=\"white\">R</text><circle cx=\"212\" cy=\"115\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"212\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"201\" cy=\"156\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"201\" y=\"161\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"171\" cy=\"186\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"171\" y=\"191\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"130\" cy=\"197\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"130\" y=\"202\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"89\" cy=\"186\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"89\" y=\"191\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"59\" cy=\"156\" r=\"19\" fill=\"#666\" stroke=\"black\"/><text x=\"59\" y=\"161\" font-size=\"15\" text-anchor=\"middle\" fill=\"white\">R</text><circle cx=\"48\" cy=\"115\" r=\"19\" fill=\"#666\" stroke=\"black\"/><text x=\"48\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"white\">R</text><circle cx=\"59\" cy=\"74\" r=\"19\" fill=\"#666\" stroke=\"black\"/><text x=\"59\" y=\"79\" font-size=\"15\" text-anchor=\"middle\" fill=\"white\">R</text><circle cx=\"89\" cy=\"44\" r=\"19\" fill=\"#666\" stroke=\"black\"/><text x=\"89\" y=\"49\" font-size=\"15\" text-anchor=\"middle\" fill=\"white\">R</text><text x=\"130\" y=\"121\" font-size=\"20\" text-anchor=\"middle\" font-family=\"serif\">甲</text><circle cx=\"390\" cy=\"115\" r=\"82\" fill=\"none\" stroke=\"black\"/><circle cx=\"390\" cy=\"33\" r=\"19\" fill=\"#666\" stroke=\"black\"/><text x=\"390\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" fill=\"white\">R</text><circle cx=\"431\" cy=\"44\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"431\" y=\"49\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"461\" cy=\"74\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"461\" y=\"79\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"472\" cy=\"115\" r=\"19\" fill=\"#666\" stroke=\"black\"/><text x=\"472\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"white\">R</text><circle cx=\"461\" cy=\"156\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"461\" y=\"161\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"431\" cy=\"186\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"431\" y=\"191\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"390\" cy=\"197\" r=\"19\" fill=\"#666\" stroke=\"black\"/><text x=\"390\" y=\"202\" font-size=\"15\" text-anchor=\"middle\" fill=\"white\">R</text><circle cx=\"349\" cy=\"186\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"349\" y=\"191\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"319\" cy=\"156\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"319\" y=\"161\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"308\" cy=\"115\" r=\"19\" fill=\"#666\" stroke=\"black\"/><text x=\"308\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"white\">R</text><circle cx=\"319\" cy=\"74\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"319\" y=\"79\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><circle cx=\"349\" cy=\"44\" r=\"19\" fill=\"white\" stroke=\"black\"/><text x=\"349\" y=\"49\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">B</text><text x=\"390\" y=\"121\" font-size=\"20\" text-anchor=\"middle\" font-family=\"serif\">乙</text></svg>",
+   "id": "mock-xhs20-math-hangzhou-2026-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs20-math-hangzhou-2026",
+   "province": "杭州",
+   "score": 17,
+   "source": "小红书20批2026学年第一学期杭州市高三教学质量检测数学第19题",
+   "stem": "一个圆形项链有$mn\\ (m,n\\in N^{*})$颗珠子，每颗为红色或蓝色。若任意将这串项链分割成$m$段，每段连续$n$颗珠子，各段中红色珠子的个数互不相同，那么称这串项链为$(m,n)$—好分链，正整数对$(m,n)$为分链数对。(1)现有甲乙两串项链，如图所示，$R$表示红色，$B$表示蓝色。甲自顶部起顺时针依次为$R,B,R,B,B,B,B,B,R,R,R,R$；乙自顶部起顺时针依次为$R,B,B,R,B,B,R,B,B,R,B,B$。请判断它们是否为$(4,3)$—好分链（给出判断即可，不必说明理由）；(2)证明：对任意给定的$n\\in N^{*}$，$(n+1,n)$是分链数对；(3)对给定的$n\\in N^{*}$，求所有的正整数$m$，使得$(m,n)$是分链数对。",
+   "subject": "数学",
+   "tags": [
+    "组合构造",
+    "抽屉原理"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

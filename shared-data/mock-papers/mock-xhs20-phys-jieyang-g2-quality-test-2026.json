@@ -1,0 +1,454 @@
+{
+ "answerNote": "原卷6页题目加2页参考答案，共15题全部收录，逐题独立复算与原参考答案一致，无跳过。分值按原卷标注：单选7题每题4分、多选3题每题6分、实验2题每题8分、计算题9分、13分、16分，合计100分，时长75分钟。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs20-phys-jieyang-g2-quality-test-2026",
+  "province": "广东揭阳",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "沿电场线方向电势降低，$a$点电势高于$b$点，A正确；$b$点电场线更密，场强更大，B错误；负电荷在电势高处电势能小，C错误；正电荷从高电势移到低电势，电场力做正功，D错误。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "尖端放电与避雷针",
+    "沿电场线电势逐渐降低",
+    "常见电场的电场线分布"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><line x1=\"35\" y1=\"35\" x2=\"290\" y2=\"35\"/><line x1=\"160\" y1=\"95\" x2=\"160\" y2=\"200\" stroke-width=\"5\"/><path d=\"M70,35 Q75,140 155,150\"/><path d=\"M120,35 Q125,105 157,125\"/><path d=\"M205,35 Q200,105 165,125\"/><path d=\"M255,35 Q250,140 168,150\"/><circle cx=\"145\" cy=\"62\" r=\"3\" fill=\"black\"/><circle cx=\"150\" cy=\"92\" r=\"3\" fill=\"black\"/><text x=\"132\" y=\"60\" fill=\"black\" stroke=\"none\">a</text><text x=\"136\" y=\"95\" fill=\"black\" stroke=\"none\">b</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><line x1=\"35\" y1=\"35\" x2=\"290\" y2=\"35\"/><line x1=\"160\" y1=\"95\" x2=\"160\" y2=\"200\" stroke-width=\"5\"/><path d=\"M70,35 Q75,140 155,150\"/><path d=\"M120,35 Q125,105 157,125\"/><path d=\"M205,35 Q200,105 165,125\"/><path d=\"M255,35 Q250,140 168,150\"/><circle cx=\"145\" cy=\"62\" r=\"3\" fill=\"black\"/><circle cx=\"150\" cy=\"92\" r=\"3\" fill=\"black\"/><text x=\"132\" y=\"60\" fill=\"black\" stroke=\"none\">a</text><text x=\"136\" y=\"95\" fill=\"black\" stroke=\"none\">b</text></g></svg>",
+   "id": "mock-xhs20-phys-jieyang-g2-quality-test-2026-1",
+   "no": "1",
+   "options": [
+    "A. $a$点的电势比$b$点的高",
+    "B. $a$点的电场强度比$b$点的大",
+    "C. 同一负电荷在$a$点的电势能比在$b$点的大",
+    "D. 将一正电荷从$a$点移到$b$点，电场力做负功"
+   ],
+   "paperId": "mock-xhs20-phys-jieyang-g2-quality-test-2026",
+   "province": "广东揭阳",
+   "score": 4,
+   "source": "小红书20批揭阳市2025-2026学年度高中二年级教学质量测试第1题",
+   "stem": "避雷针附近电场线分布如图所示。下列说法正确的是（　）。（图示转述：云层带负电，电场线由云层指向避雷针及地面，$a$点在$b$点上方同一条电场线附近，$b$点更靠近避雷针尖端、电场线更密。）",
+   "subject": "物理",
+   "tags": [
+    "避雷针",
+    "电场线",
+    "电势"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由质量数和电荷数守恒，$\\mathrm Y$为${}^{4}_{2}\\mathrm{He}$，即$\\alpha$粒子，由两个质子和两个中子结合而成，D正确。衰变释放能量，A错误；质量数守恒但总质量减小，B错误；$\\alpha$射线穿透能力比$\\beta$射线弱，C错误。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "α 衰变与 β 衰变",
+    "衰变方程的配平",
+    "质量亏损与质能方程"
+   ],
+   "id": "mock-xhs20-phys-jieyang-g2-quality-test-2026-2",
+   "no": "2",
+   "options": [
+    "A. 该反应过程吸收能量",
+    "B. 反应前后总质量和质量数都保持不变",
+    "C. $\\mathrm Y$的穿透能力比$\\beta$射线强",
+    "D. $\\mathrm Y$由两个质子和两个中子结合而成"
+   ],
+   "paperId": "mock-xhs20-phys-jieyang-g2-quality-test-2026",
+   "province": "广东揭阳",
+   "score": 4,
+   "source": "小红书20批揭阳市2025-2026学年度高中二年级教学质量测试第2题",
+   "stem": "镅作为微核电池的原料，它的一种衰变方程为${}^{241}_{95}\\mathrm{Am}\\to{}^{237}_{93}\\mathrm{Np}+\\mathrm Y$，下列说法正确的是（　）。",
+   "subject": "物理",
+   "tags": [
+    "α衰变",
+    "衰变方程"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "电子绕环一周的时间为$\\dfrac{L}{v}$，该时间内通过某一截面的电荷量为$ne$，电流$I=\\dfrac{ne}{\\dfrac{L}{v}}=\\dfrac{nev}{L}$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "电流定义式 I=q/t 的计算",
+    "电流的形成条件与方向规定"
+   ],
+   "id": "mock-xhs20-phys-jieyang-g2-quality-test-2026-3",
+   "no": "3",
+   "options": [
+    "A. $\\dfrac{Lv}{ne}$",
+    "B. $\\dfrac{nLe}{v}$",
+    "C. $\\dfrac{nev}{L}$",
+    "D. $\\dfrac{eL}{nv}$"
+   ],
+   "paperId": "mock-xhs20-phys-jieyang-g2-quality-test-2026",
+   "province": "广东揭阳",
+   "score": 4,
+   "source": "小红书20批揭阳市2025-2026学年度高中二年级教学质量测试第3题",
+   "stem": "北京正负电子对撞机的储存环可近似为圆形轨道，其周长为$L$，环中共有$n$个电子以速度$v$定向运动，已知电子的电荷量为$e$，则$n$个电子形成的电流为（　）。",
+   "subject": "物理",
+   "tags": [
+    "电流定义式"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$a$、$b$两点到导线距离相等，导线磁场大小相等；匀强磁场相同，但导线磁场在两点方向不同，叠加后合磁感应强度大小仍相等、方向不同。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "磁感应强度是矢量及其叠加",
+    "安培定则的应用",
+    "匀强磁场的特征"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><text x=\"55\" y=\"40\" fill=\"black\" stroke=\"none\">×</text><text x=\"55\" y=\"85\" fill=\"black\" stroke=\"none\">×</text><text x=\"55\" y=\"130\" fill=\"black\" stroke=\"none\">×</text><text x=\"55\" y=\"175\" fill=\"black\" stroke=\"none\">×</text><text x=\"105\" y=\"40\" fill=\"black\" stroke=\"none\">×</text><text x=\"105\" y=\"85\" fill=\"black\" stroke=\"none\">×</text><text x=\"105\" y=\"130\" fill=\"black\" stroke=\"none\">×</text><text x=\"105\" y=\"175\" fill=\"black\" stroke=\"none\">×</text><text x=\"155\" y=\"40\" fill=\"black\" stroke=\"none\">×</text><text x=\"155\" y=\"85\" fill=\"black\" stroke=\"none\">×</text><text x=\"155\" y=\"130\" fill=\"black\" stroke=\"none\">×</text><text x=\"155\" y=\"175\" fill=\"black\" stroke=\"none\">×</text><text x=\"205\" y=\"40\" fill=\"black\" stroke=\"none\">×</text><text x=\"205\" y=\"85\" fill=\"black\" stroke=\"none\">×</text><text x=\"205\" y=\"130\" fill=\"black\" stroke=\"none\">×</text><text x=\"205\" y=\"175\" fill=\"black\" stroke=\"none\">×</text><text x=\"255\" y=\"40\" fill=\"black\" stroke=\"none\">×</text><text x=\"255\" y=\"85\" fill=\"black\" stroke=\"none\">×</text><text x=\"255\" y=\"130\" fill=\"black\" stroke=\"none\">×</text><text x=\"255\" y=\"175\" fill=\"black\" stroke=\"none\">×</text><circle cx=\"160\" cy=\"108\" r=\"68\"/><circle cx=\"160\" cy=\"108\" r=\"7\"/><circle cx=\"160\" cy=\"108\" r=\"2\" fill=\"black\"/><circle cx=\"92\" cy=\"108\" r=\"4\" fill=\"black\"/><circle cx=\"160\" cy=\"40\" r=\"4\" fill=\"black\"/><text x=\"72\" y=\"112\" fill=\"black\" stroke=\"none\">a</text><text x=\"168\" y=\"38\" fill=\"black\" stroke=\"none\">b</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><text x=\"55\" y=\"40\" fill=\"black\" stroke=\"none\">×</text><text x=\"55\" y=\"85\" fill=\"black\" stroke=\"none\">×</text><text x=\"55\" y=\"130\" fill=\"black\" stroke=\"none\">×</text><text x=\"55\" y=\"175\" fill=\"black\" stroke=\"none\">×</text><text x=\"105\" y=\"40\" fill=\"black\" stroke=\"none\">×</text><text x=\"105\" y=\"85\" fill=\"black\" stroke=\"none\">×</text><text x=\"105\" y=\"130\" fill=\"black\" stroke=\"none\">×</text><text x=\"105\" y=\"175\" fill=\"black\" stroke=\"none\">×</text><text x=\"155\" y=\"40\" fill=\"black\" stroke=\"none\">×</text><text x=\"155\" y=\"85\" fill=\"black\" stroke=\"none\">×</text><text x=\"155\" y=\"130\" fill=\"black\" stroke=\"none\">×</text><text x=\"155\" y=\"175\" fill=\"black\" stroke=\"none\">×</text><text x=\"205\" y=\"40\" fill=\"black\" stroke=\"none\">×</text><text x=\"205\" y=\"85\" fill=\"black\" stroke=\"none\">×</text><text x=\"205\" y=\"130\" fill=\"black\" stroke=\"none\">×</text><text x=\"205\" y=\"175\" fill=\"black\" stroke=\"none\">×</text><text x=\"255\" y=\"40\" fill=\"black\" stroke=\"none\">×</text><text x=\"255\" y=\"85\" fill=\"black\" stroke=\"none\">×</text><text x=\"255\" y=\"130\" fill=\"black\" stroke=\"none\">×</text><text x=\"255\" y=\"175\" fill=\"black\" stroke=\"none\">×</text><circle cx=\"160\" cy=\"108\" r=\"68\"/><circle cx=\"160\" cy=\"108\" r=\"7\"/><circle cx=\"160\" cy=\"108\" r=\"2\" fill=\"black\"/><circle cx=\"92\" cy=\"108\" r=\"4\" fill=\"black\"/><circle cx=\"160\" cy=\"40\" r=\"4\" fill=\"black\"/><text x=\"72\" y=\"112\" fill=\"black\" stroke=\"none\">a</text><text x=\"168\" y=\"38\" fill=\"black\" stroke=\"none\">b</text></g></svg>",
+   "id": "mock-xhs20-phys-jieyang-g2-quality-test-2026-4",
+   "no": "4",
+   "options": [
+    "A. 大小相等，方向相同",
+    "B. 大小相等，方向不同",
+    "C. 大小不等，方向相同",
+    "D. 大小不等，方向不同"
+   ],
+   "paperId": "mock-xhs20-phys-jieyang-g2-quality-test-2026",
+   "province": "广东揭阳",
+   "score": 4,
+   "source": "小红书20批揭阳市2025-2026学年度高中二年级教学质量测试第4题",
+   "stem": "如图，在磁感应强度大小为$B$、垂直纸面向里的匀强磁场中，放置一根电流方向垂直于纸面向外的通电长直导线，$a$、$b$是以直导线为圆心的同一圆周上的两点。关于$a$、$b$两点的磁感应强度，下列说法正确的是（　）。（图示转述：$a$在圆周左端，$b$在圆周上端，导线位于圆心。）",
+   "subject": "物理",
+   "tags": [
+    "磁场叠加",
+    "安培定则"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "质点$A$在$t=0$时向上运动，结合图甲斜率可知波沿$x$轴正方向传播，A错误。波速$v=\\dfrac{\\lambda}{T}=\\dfrac{20}{1.2}\\,\\mathrm{m/s}=\\dfrac{50}{3}\\,\\mathrm{m/s}$，B错误。$P$、$Q$两质点振动方向相反，速度不同，C正确。$0.6\\,\\mathrm s$为半个周期，质点$A$从平衡位置出发，路程为$2$倍振幅即$4\\,\\mathrm{cm}$，D错误。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "波形图的物理意义",
+    "波长、频率与波速",
+    "波形图与振动图像的区别与联系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><line x1=\"35\" y1=\"110\" x2=\"300\" y2=\"110\"/><path d=\"M35,55 Q75,160 115,110 T195,55 T275,110\"/><path d=\"M35,165 Q75,60 115,110 T195,165 T275,110\" stroke-dasharray=\"6 4\"/><circle cx=\"235\" cy=\"110\" r=\"4\" fill=\"black\"/><text x=\"240\" y=\"100\" fill=\"black\" stroke=\"none\">P</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><line x1=\"35\" y1=\"110\" x2=\"300\" y2=\"110\"/><path d=\"M35,55 Q75,160 115,110 T195,55 T275,110\"/><path d=\"M35,165 Q75,60 115,110 T195,165 T275,110\" stroke-dasharray=\"6 4\"/><circle cx=\"235\" cy=\"110\" r=\"4\" fill=\"black\"/><text x=\"240\" y=\"100\" fill=\"black\" stroke=\"none\">P</text></g></svg>",
+   "id": "mock-xhs20-phys-jieyang-g2-quality-test-2026-5",
+   "no": "5",
+   "options": [
+    "A. 该波沿$x$轴负方向传播",
+    "B. 该波的传播速度为$\\dfrac{5}{3}\\,\\mathrm{m/s}$",
+    "C. $t=0$时，$P$、$Q$两质点速度不同",
+    "D. 从$t=0$开始经过$0.6\\,\\mathrm s$，质点$A$经过的路程等于$2\\,\\mathrm{cm}$"
+   ],
+   "paperId": "mock-xhs20-phys-jieyang-g2-quality-test-2026",
+   "province": "广东揭阳",
+   "score": 4,
+   "source": "小红书20批揭阳市2025-2026学年度高中二年级教学质量测试第5题",
+   "stem": "科研机构对地震波的特性展开研究，发现某地震波在$t=0$时的波动图像如图甲，此时$P$、$Q$两质点的位移均为$-1\\,\\mathrm{cm}$，图乙为$x=5\\,\\mathrm m$处质点$A$的振动图像，则（　）。（图示转述：图甲振幅$2\\,\\mathrm{cm}$，波长$20\\,\\mathrm m$，$x=5\\,\\mathrm m$处质点位移为零，$P$点在波谷左侧、$Q$点在波谷右侧；图乙周期为$1.2\\,\\mathrm s$，$t=0$时质点$A$位移为零且向正方向运动。）",
+   "subject": "物理",
+   "tags": [
+    "波形图",
+    "振动图像",
+    "波速"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "图乙中$\\dfrac{\\Delta B}{\\Delta t}=1\\,\\mathrm{T/s}$，线圈感应电动势$E=NS\\dfrac{\\Delta B}{\\Delta t}=100\\times0.01\\times1=1\\,\\mathrm V$，电压表示数为$1\\,\\mathrm V$，A正确。该电动势为恒定直流，变压器副线圈无持续感应电动势，灯泡不发光，B错误。交流电有效值为$1\\,\\mathrm V$，副线圈电压有效值为$2\\,\\mathrm V$，灯泡功率为$\\dfrac{2^2}{4}=1\\,\\mathrm W$，C错误；频率为$50\\,\\mathrm{Hz}$，D错误。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "法拉第电磁感应定律",
+    "变压器的构造与原理",
+    "有效值的定义"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><rect x=\"70\" y=\"55\" width=\"62\" height=\"105\"/><rect x=\"190\" y=\"55\" width=\"62\" height=\"105\"/><line x1=\"145\" y1=\"45\" x2=\"145\" y2=\"170\"/><line x1=\"165\" y1=\"45\" x2=\"165\" y2=\"170\"/><text x=\"72\" y=\"190\" fill=\"black\" stroke=\"none\">原线圈 0 1 4</text><text x=\"188\" y=\"190\" fill=\"black\" stroke=\"none\">副线圈 0 2 8 14</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><rect x=\"70\" y=\"55\" width=\"62\" height=\"105\"/><rect x=\"190\" y=\"55\" width=\"62\" height=\"105\"/><line x1=\"145\" y1=\"45\" x2=\"145\" y2=\"170\"/><line x1=\"165\" y1=\"45\" x2=\"165\" y2=\"170\"/><text x=\"72\" y=\"190\" fill=\"black\" stroke=\"none\">原线圈 0 1 4</text><text x=\"188\" y=\"190\" fill=\"black\" stroke=\"none\">副线圈 0 2 8 14</text></g></svg>",
+   "id": "mock-xhs20-phys-jieyang-g2-quality-test-2026-6",
+   "no": "6",
+   "options": [
+    "A. 若磁场随时间变化的规律如图乙所示，则电压表示数为$1\\,\\mathrm V$",
+    "B. 若磁场随时间变化的规律如图乙所示，则灯泡正常发光",
+    "C. 若磁场变化使$ab$端产生$u=\\sqrt{2}\\sin100\\pi t\\,(\\mathrm V)$的交流电，则灯泡消耗的电功率为$2\\,\\mathrm W$",
+    "D. 若磁场变化使$ab$端产生$u=\\sqrt{2}\\sin100\\pi t\\,(\\mathrm V)$的交流电，则通过灯泡的电流频率为$100\\,\\mathrm{Hz}$"
+   ],
+   "paperId": "mock-xhs20-phys-jieyang-g2-quality-test-2026",
+   "province": "广东揭阳",
+   "score": 4,
+   "source": "小红书20批揭阳市2025-2026学年度高中二年级教学质量测试第6题",
+   "stem": "图甲为小型照明电路示意图。理想变压器的匝数比$n_1:n_2=1:2$，其原线圈与面积$S=0.01\\,\\mathrm{m^2}$、匝数$N=100$且电阻不计的矩形线圈相连，矩形线圈处于随时间变化的磁场中。小灯泡电阻为$4\\,\\Omega$、额定电压为$2\\,\\mathrm V$，电压表为理想电表，电压表并联在原线圈两端。下列说法正确的是（　）。（图示转述：图乙中磁感应强度$B$随时间线性增大，$0.1\\,\\mathrm s$时$B=0.1\\,\\mathrm T$。）",
+   "subject": "物理",
+   "tags": [
+    "法拉第电磁感应定律",
+    "变压器",
+    "有效值"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由几何关系折射角为$45^\\circ$，折射率$n=\\dfrac{\\sin70^\\circ}{\\sin45^\\circ}\\approx\\dfrac{0.94}{0.707}\\approx1.33$，B正确、A错误。$B$点入射角为$45^\\circ$，小于临界角$\\arcsin\\dfrac{1}{1.33}\\approx48.8^\\circ$，不发生全反射，C错误。红光折射率较小，在水滴内传播速度较大，D错误。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射率的定义与物理意义",
+    "全反射现象与条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><circle cx=\"160\" cy=\"110\" r=\"78\"/><line x1=\"160\" y1=\"32\" x2=\"160\" y2=\"188\" stroke-dasharray=\"5 4\"/><line x1=\"160\" y1=\"110\" x2=\"238\" y2=\"110\" stroke-dasharray=\"5 4\"/><polyline points=\"95,18 160,32 238,110 160,188 95,205\"/><text x=\"166\" y=\"30\" fill=\"black\" stroke=\"none\">A</text><text x=\"244\" y=\"114\" fill=\"black\" stroke=\"none\">B</text><text x=\"166\" y=\"202\" fill=\"black\" stroke=\"none\">C</text><text x=\"145\" y=\"106\" fill=\"black\" stroke=\"none\">O</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><circle cx=\"160\" cy=\"110\" r=\"78\"/><line x1=\"160\" y1=\"32\" x2=\"160\" y2=\"188\" stroke-dasharray=\"5 4\"/><line x1=\"160\" y1=\"110\" x2=\"238\" y2=\"110\" stroke-dasharray=\"5 4\"/><polyline points=\"95,18 160,32 238,110 160,188 95,205\"/><text x=\"166\" y=\"30\" fill=\"black\" stroke=\"none\">A</text><text x=\"244\" y=\"114\" fill=\"black\" stroke=\"none\">B</text><text x=\"166\" y=\"202\" fill=\"black\" stroke=\"none\">C</text><text x=\"145\" y=\"106\" fill=\"black\" stroke=\"none\">O</text></g></svg>",
+   "id": "mock-xhs20-phys-jieyang-g2-quality-test-2026-7",
+   "no": "7",
+   "options": [
+    "A. 小水滴对该单色光的折射率约为1.41",
+    "B. 小水滴对该单色光的折射率约为1.33",
+    "C. 该单色光在小水滴内部$B$点发生全反射",
+    "D. 对同一束入射的阳光，红光在小水滴内的传播速度小于紫光"
+   ],
+   "paperId": "mock-xhs20-phys-jieyang-g2-quality-test-2026",
+   "province": "广东揭阳",
+   "score": 4,
+   "source": "小红书20批揭阳市2025-2026学年度高中二年级教学质量测试第7题",
+   "stem": "彩虹是阳光射入悬浮于空中的小水滴发生折射、反射而形成的。图为某束阳光以$70^\\circ$的入射角从$A$点射入圆球形小水滴，其中某单色光经折射、反射后从$C$点射出，$AC$为小水滴的直径。已知$\\sin70^\\circ=0.94$。下列说法正确的是（　）。（图示转述：$A$在水滴顶部，$B$为水滴最右点、反射点，$C$在水滴底部，$O$为圆心，$OB$水平。）",
+   "subject": "物理",
+   "tags": [
+    "折射定律",
+    "全反射",
+    "色散"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "两列相干波相位相反，叠加后振动减弱，应用干涉原理，A、B正确；半个周期后两列波仍相位相反，$P$处仍振动减弱，C错误。同一介质中声速相同，D正确。故选ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "波的干涉现象与相干条件",
+    "干涉图样：加强点与减弱点",
+    "波速公式的决定关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><line x1=\"35\" y1=\"110\" x2=\"300\" y2=\"110\"/><path d=\"M35,55 Q75,160 115,110 T195,55 T275,110\"/><path d=\"M35,165 Q75,60 115,110 T195,165 T275,110\" stroke-dasharray=\"6 4\"/><circle cx=\"235\" cy=\"110\" r=\"4\" fill=\"black\"/><text x=\"240\" y=\"100\" fill=\"black\" stroke=\"none\">P</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><line x1=\"35\" y1=\"110\" x2=\"300\" y2=\"110\"/><path d=\"M35,55 Q75,160 115,110 T195,55 T275,110\"/><path d=\"M35,165 Q75,60 115,110 T195,165 T275,110\" stroke-dasharray=\"6 4\"/><circle cx=\"235\" cy=\"110\" r=\"4\" fill=\"black\"/><text x=\"240\" y=\"100\" fill=\"black\" stroke=\"none\">P</text></g></svg>",
+   "id": "mock-xhs20-phys-jieyang-g2-quality-test-2026-8",
+   "no": "8",
+   "options": [
+    "A. 该消声过程应用了声波的干涉原理",
+    "B. $P$处的质点振动减弱",
+    "C. 从图示时刻起，经过半个周期后，$P$处的质点振动加强",
+    "D. 理想状态下降噪声波与环境噪声声波的传播速度大小相等"
+   ],
+   "paperId": "mock-xhs20-phys-jieyang-g2-quality-test-2026",
+   "province": "广东揭阳",
+   "score": 6,
+   "source": "小红书20批揭阳市2025-2026学年度高中二年级教学质量测试第8题",
+   "stem": "某款主动降噪耳机是通过发出降噪声波来抵消环境噪声。下图呈现了理想状态下的消声原理，实线表示环境噪声声波，虚线表示降噪系统产生的降噪声波，两列波振幅相同、相位相反，则（　）。",
+   "subject": "物理",
+   "tags": [
+    "波的干涉",
+    "振动减弱"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "充电后上极板带正电，电势高于下极板，A正确。放电时电流从上极板经电阻、传感器$a$端流向$b$端，B错误。电阻越大放电越慢，时间越长，C正确；放电电荷量等于电容器原带电荷量，与电阻无关，D错误。故选AC。",
+   "answer": "AC",
+   "checkpointTags": [
+    "电容器的结构与充电、放电过程",
+    "电容充放电过程中的电流与电荷量计算",
+    "电容的定义式 C=Q/U 与比值定义法辨析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><rect x=\"55\" y=\"45\" width=\"215\" height=\"125\"/><rect x=\"120\" y=\"38\" width=\"55\" height=\"14\" fill=\"white\"/><rect x=\"120\" y=\"163\" width=\"55\" height=\"14\" fill=\"white\"/><circle cx=\"105\" cy=\"45\" r=\"15\" fill=\"white\"/><circle cx=\"225\" cy=\"45\" r=\"15\" fill=\"white\"/><circle cx=\"55\" cy=\"108\" r=\"15\" fill=\"white\"/><text x=\"97\" y=\"50\" fill=\"black\" stroke=\"none\">V₁</text><text x=\"217\" y=\"50\" fill=\"black\" stroke=\"none\">V₂</text><text x=\"48\" y=\"113\" fill=\"black\" stroke=\"none\">A</text><text x=\"128\" y=\"80\" fill=\"black\" stroke=\"none\">R₃</text><text x=\"128\" y=\"150\" fill=\"black\" stroke=\"none\">R₂</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><rect x=\"55\" y=\"45\" width=\"215\" height=\"125\"/><rect x=\"120\" y=\"38\" width=\"55\" height=\"14\" fill=\"white\"/><rect x=\"120\" y=\"163\" width=\"55\" height=\"14\" fill=\"white\"/><circle cx=\"105\" cy=\"45\" r=\"15\" fill=\"white\"/><circle cx=\"225\" cy=\"45\" r=\"15\" fill=\"white\"/><circle cx=\"55\" cy=\"108\" r=\"15\" fill=\"white\"/><text x=\"97\" y=\"50\" fill=\"black\" stroke=\"none\">V₁</text><text x=\"217\" y=\"50\" fill=\"black\" stroke=\"none\">V₂</text><text x=\"48\" y=\"113\" fill=\"black\" stroke=\"none\">A</text><text x=\"128\" y=\"80\" fill=\"black\" stroke=\"none\">R₃</text><text x=\"128\" y=\"150\" fill=\"black\" stroke=\"none\">R₂</text></g></svg>",
+   "id": "mock-xhs20-phys-jieyang-g2-quality-test-2026-9",
+   "no": "9",
+   "options": [
+    "A. 充电稳定后，电容器上极板电势高于下极板",
+    "B. 放电过程中，流经电流传感器的电流方向从$b$到$a$",
+    "C. 仅将电阻$R$的阻值变大，则放电时间比原来长",
+    "D. 仅将电阻$R$的阻值变大，则放电过程流过电阻的电荷量比原来的小"
+   ],
+   "paperId": "mock-xhs20-phys-jieyang-g2-quality-test-2026",
+   "province": "广东揭阳",
+   "score": 6,
+   "source": "小红书20批揭阳市2025-2026学年度高中二年级教学质量测试第9题",
+   "stem": "如图所示的电路中，开关$S$掷向1端时电容器$C$充电，待稳定后再把开关$S$掷向2端，电容器通过电阻放电，电流传感器可以实时记录电流值。下列说法中正确的是（　）。（图示转述：电源正极经1端接电容器上极板；放电回路中电流传感器$a$端经电阻$R$接2端，$b$端接电容器下极板。）",
+   "subject": "物理",
+   "tags": [
+    "电容器充放电",
+    "放电时间"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "载物台向下切割磁感线，由右手定则电流方向为$M\\to N$，A错误。匀速时安培力与重力平衡，$\\dfrac{B^2L^2v}{R}=mg$，得$v=\\dfrac{mgR}{B^2L^2}$，B正确。磁通量变化量为$BLH$，电荷量$q=\\dfrac{BLH}{R}$，C正确。焦耳热等于重力势能减少减去末动能，回收能量不是$\\dfrac{4mg}{5}(H+h)$，D错误。故选BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "单杆切割模型（恒力作用）",
+    "感应电荷量",
+    "电磁感应中的能量转化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><line x1=\"105\" y1=\"25\" x2=\"105\" y2=\"205\"/><line x1=\"225\" y1=\"25\" x2=\"225\" y2=\"205\"/><line x1=\"105\" y1=\"115\" x2=\"225\" y2=\"115\" stroke-width=\"4\"/><line x1=\"70\" y1=\"95\" x2=\"260\" y2=\"95\" stroke-dasharray=\"5 4\"/><text x=\"125\" y=\"135\" fill=\"black\" stroke=\"none\">×</text><text x=\"125\" y=\"165\" fill=\"black\" stroke=\"none\">×</text><text x=\"125\" y=\"195\" fill=\"black\" stroke=\"none\">×</text><text x=\"160\" y=\"135\" fill=\"black\" stroke=\"none\">×</text><text x=\"160\" y=\"165\" fill=\"black\" stroke=\"none\">×</text><text x=\"160\" y=\"195\" fill=\"black\" stroke=\"none\">×</text><text x=\"195\" y=\"135\" fill=\"black\" stroke=\"none\">×</text><text x=\"195\" y=\"165\" fill=\"black\" stroke=\"none\">×</text><text x=\"195\" y=\"195\" fill=\"black\" stroke=\"none\">×</text><text x=\"82\" y=\"120\" fill=\"black\" stroke=\"none\">a</text><text x=\"232\" y=\"120\" fill=\"black\" stroke=\"none\">b</text><rect x=\"105\" y=\"30\" width=\"120\" height=\"45\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><line x1=\"105\" y1=\"25\" x2=\"105\" y2=\"205\"/><line x1=\"225\" y1=\"25\" x2=\"225\" y2=\"205\"/><line x1=\"105\" y1=\"115\" x2=\"225\" y2=\"115\" stroke-width=\"4\"/><line x1=\"70\" y1=\"95\" x2=\"260\" y2=\"95\" stroke-dasharray=\"5 4\"/><text x=\"125\" y=\"135\" fill=\"black\" stroke=\"none\">×</text><text x=\"125\" y=\"165\" fill=\"black\" stroke=\"none\">×</text><text x=\"125\" y=\"195\" fill=\"black\" stroke=\"none\">×</text><text x=\"160\" y=\"135\" fill=\"black\" stroke=\"none\">×</text><text x=\"160\" y=\"165\" fill=\"black\" stroke=\"none\">×</text><text x=\"160\" y=\"195\" fill=\"black\" stroke=\"none\">×</text><text x=\"195\" y=\"135\" fill=\"black\" stroke=\"none\">×</text><text x=\"195\" y=\"165\" fill=\"black\" stroke=\"none\">×</text><text x=\"195\" y=\"195\" fill=\"black\" stroke=\"none\">×</text><text x=\"82\" y=\"120\" fill=\"black\" stroke=\"none\">a</text><text x=\"232\" y=\"120\" fill=\"black\" stroke=\"none\">b</text><rect x=\"105\" y=\"30\" width=\"120\" height=\"45\"/></g></svg>",
+   "id": "mock-xhs20-phys-jieyang-g2-quality-test-2026-10",
+   "no": "10",
+   "options": [
+    "A. 载物台$MN$中的电流方向为$N\\to M$",
+    "B. 货物到达停靠平台前瞬间的速度大小为$v=\\dfrac{mgR}{B^2L^2}$",
+    "C. 通过载物台$MN$的电荷量为$q=\\dfrac{BLH}{R}$",
+    "D. 装置$A$回收的能量为$\\dfrac{4mg}{5}(H+h)$"
+   ],
+   "paperId": "mock-xhs20-phys-jieyang-g2-quality-test-2026",
+   "province": "广东揭阳",
+   "score": 6,
+   "source": "小红书20批揭阳市2025-2026学年度高中二年级教学质量测试第10题",
+   "stem": "某节能货物停落装置如图所示。间距为$L$的竖直光滑导轨、导电载物台$MN$（重力可忽略）和装置$A$（等效电阻为$R$）构成闭合回路。停靠平台的上方存在高度为$H$、磁感应强度为$B$的匀强磁场，磁场方向垂直纸面向里。$MN$停在磁场上边界$h$处，轻放上质量为$m$的货物后，两者一起沿导轨下滑，到达平台前已匀速。装置$A$可回收$80\\%$的焦耳热。其它电阻不计，重力加速度为$g$，在货物停落过程中（　）。",
+   "subject": "物理",
+   "tags": [
+    "单杆模型",
+    "感应电荷量",
+    "能量转化"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)选$B$电路可使电流表测干路电流、电压表测外电路电压，配合电流表内阻已知可准确求内阻；电动势约$12\\,\\mathrm V$、电流表量程$200\\,\\mathrm{mA}$，须用阻值较大的$R_2$限流并扩大测量范围。(2)$U$-$I$图线纵截距为电动势$E=12\\,\\mathrm V$。(3)$B$电路中$U=E-I(r+R_A)$，代入$I=0.1\\,\\mathrm A$、$U=10\\,\\mathrm V$、$R_A=3\\,\\Omega$，得$r=17\\,\\Omega$。",
+   "answer": "(1)B；$R_2$ (2)12 (3)17",
+   "checkpointTags": [
+    "伏安法原理 U=E−Ir 与实验电路",
+    "U-I 图像处理",
+    "器材选择与量程匹配"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><line x1=\"55\" y1=\"185\" x2=\"295\" y2=\"185\"/><line x1=\"55\" y1=\"185\" x2=\"55\" y2=\"25\"/><path d=\"M55,55 Q150,60 190,105 Q220,145 235,185\"/><line x1=\"150\" y1=\"82\" x2=\"150\" y2=\"185\" stroke-dasharray=\"5 4\"/><line x1=\"55\" y1=\"82\" x2=\"150\" y2=\"82\" stroke-dasharray=\"5 4\"/><text x=\"25\" y=\"60\" fill=\"black\" stroke=\"none\">12</text><text x=\"25\" y=\"86\" fill=\"black\" stroke=\"none\">10</text><text x=\"138\" y=\"205\" fill=\"black\" stroke=\"none\">0.1</text><text x=\"222\" y=\"205\" fill=\"black\" stroke=\"none\">0.2</text><text x=\"35\" y=\"35\" fill=\"black\" stroke=\"none\">U/V</text><text x=\"262\" y=\"205\" fill=\"black\" stroke=\"none\">I/A</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><line x1=\"55\" y1=\"185\" x2=\"295\" y2=\"185\"/><line x1=\"55\" y1=\"185\" x2=\"55\" y2=\"25\"/><path d=\"M55,55 Q150,60 190,105 Q220,145 235,185\"/><line x1=\"150\" y1=\"82\" x2=\"150\" y2=\"185\" stroke-dasharray=\"5 4\"/><line x1=\"55\" y1=\"82\" x2=\"150\" y2=\"82\" stroke-dasharray=\"5 4\"/><text x=\"25\" y=\"60\" fill=\"black\" stroke=\"none\">12</text><text x=\"25\" y=\"86\" fill=\"black\" stroke=\"none\">10</text><text x=\"138\" y=\"205\" fill=\"black\" stroke=\"none\">0.1</text><text x=\"222\" y=\"205\" fill=\"black\" stroke=\"none\">0.2</text><text x=\"35\" y=\"35\" fill=\"black\" stroke=\"none\">U/V</text><text x=\"262\" y=\"205\" fill=\"black\" stroke=\"none\">I/A</text></g></svg>",
+   "id": "mock-xhs20-phys-jieyang-g2-quality-test-2026-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs20-phys-jieyang-g2-quality-test-2026",
+   "province": "广东揭阳",
+   "score": 8,
+   "source": "小红书20批揭阳市2025-2026学年度高中二年级教学质量测试第11题",
+   "stem": "钙钛矿电池是新一代太阳能电池，具有成本低、光电转换率高、可弱光发电等优点。某实验小组为研究光照强度一定时此类电池的电动势（可视为不变）和内阻，准备了如下器材：A. 待测电池（电动势约为$10\\sim15\\,\\mathrm V$，内阻未知）B. 电流表$A$（量程$200\\,\\mathrm{mA}$，内阻$R_A=3\\,\\Omega$）C. 电压表$V$（量程$15\\,\\mathrm V$，内阻约为$15\\,\\mathrm{k\\Omega}$）D. 滑动变阻器$R_1$（$0\\sim10\\,\\Omega$）E. 滑动变阻器$R_2$（$0\\sim200\\,\\Omega$）F. 开关一个，导线若干 G. 光强可调节的光源。（图示转述：图甲$A$电路中电压表测路端电压、电流表测滑动变阻器支路电流；图甲$B$电路中电流表测干路电流、电压表测滑动变阻器两端电压。图乙$U$-$I$图线与纵轴交点为$12\\,\\mathrm V$，电流为$0.1\\,\\mathrm A$时电压为$10\\,\\mathrm V$。）(1)某同学设计了图甲所示的实验电路（光源未画出），为了提高测量结果的准确度，应选择______（选填“A”或“B”）电路图。为了扩大测量范围并防止电表损坏，滑动变阻器应选择______（选填“$R_1$”或“$R_2$”）。(2)保持光照强度不变，进行实验，记录数据，绘制$U$-$I$图像如图乙，根据图线可得电池的电动势$E=$______$\\mathrm V$。(3)当电流表示数为$0.1\\,\\mathrm A$时，电池内阻$r=$______$\\Omega$。",
+   "subject": "物理",
+   "tags": [
+    "测电动势和内阻",
+    "U-I图像",
+    "器材选择"
+   ],
+   "type": "实验",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)$d=11\\,\\mathrm{mm}+4\\times0.1\\,\\mathrm{mm}=11.4\\,\\mathrm{mm}$。(2)细线应不易伸长，A错误；上端应固定，B正确；摆角应较小，C错误；回复力是重力与拉力的合力效果，不是独立的力，D错误。(3)小球每周期两次经过最低点附近，磁感应强度出现两次峰值，$a$到$e$为一个周期。(4)摆长等于摆线长加小球半径，$T^2=\\dfrac{4\\pi^2}{g}(L+r)$，图线斜率不受半径影响，算得$g$等于真实值。",
+   "answer": "(1)11.4 (2)B (3)e (4)等于",
+   "checkpointTags": [
+    "游标卡尺的读数",
+    "单摆的周期公式",
+    "数据处理：公式法与图像法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><line x1=\"55\" y1=\"30\" x2=\"150\" y2=\"30\"/><line x1=\"105\" y1=\"30\" x2=\"105\" y2=\"165\"/><circle cx=\"105\" cy=\"172\" r=\"9\"/><rect x=\"35\" y=\"188\" width=\"180\" height=\"12\"/><text x=\"112\" y=\"42\" fill=\"black\" stroke=\"none\">O</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><line x1=\"55\" y1=\"30\" x2=\"150\" y2=\"30\"/><line x1=\"105\" y1=\"30\" x2=\"105\" y2=\"165\"/><circle cx=\"105\" cy=\"172\" r=\"9\"/><rect x=\"35\" y=\"188\" width=\"180\" height=\"12\"/><text x=\"112\" y=\"42\" fill=\"black\" stroke=\"none\">O</text></g></svg>",
+   "id": "mock-xhs20-phys-jieyang-g2-quality-test-2026-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs20-phys-jieyang-g2-quality-test-2026",
+   "province": "广东揭阳",
+   "score": 8,
+   "source": "小红书20批揭阳市2025-2026学年度高中二年级教学质量测试第12题",
+   "stem": "某实验小组用单摆测量当地重力加速度，利用智能手机和磁性小球等器材进行了如下实验。(1)某同学用游标卡尺测量磁性小球的直径$d$如图乙所示，主尺读数为$11\\,\\mathrm{mm}$，游标尺第4条刻线与主尺刻线对齐（游标尺为10分度），则$d=$______$\\mathrm{mm}$。(2)关于该实验，下列说法正确的一项是______。A. 实验应选用弹性较好的细线 B. 应将细线上端固定在铁架台横杆上 C. 摆长一定的情况下，摆角应大一些，以便于观察 D. 摆球在重力、拉力、回复力三个力的作用下运动 (3)如图甲，启动Phyphox软件，选择“磁力计”功能。将磁性小球拉开某一角度后由静止释放，记录磁感应强度的变化曲线如图丙所示，曲线峰值点依次为$a$、$c$、$e$，相邻峰值之间有谷值点$b$、$d$，则该单摆的周期$T$为$a$点与______点之间的时间差（选填“$b$”“$c$”“$d$”或“$e$”）。(4)另一位同学测量不同摆线长度$L$及对应的周期$T$，作$T^2$-$L$图像，由图线斜率$k$计算当地重力加速度$g$。若测量、计算均无误，使用上述方法算得的$g$值______真实值（选填“大于”“等于”或“小于”）。",
+   "subject": "物理",
+   "tags": [
+    "游标卡尺",
+    "单摆测重力加速度",
+    "图像法"
+   ],
+   "type": "实验",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)设充入氧气在标准大气压下体积为$V_1$，由玻意耳定律$p_0V_1=2p_0V$，得$V_1=2V$。(2)压强降至$1.5p_0$时剩余气体折算到标准大气压下体积为$1.5V$，用掉气体折算体积为$0.5V$，占充入总量的$\\dfrac{1}{4}$，用掉质量为$\\dfrac{m_0}{4}$。",
+   "answer": "(1)$2V$ (2)$\\dfrac{m_0}{4}$",
+   "checkpointTags": [
+    "玻意耳定律",
+    "变质量问题：打气与抽气",
+    "理想气体与状态方程"
+   ],
+   "id": "mock-xhs20-phys-jieyang-g2-quality-test-2026-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs20-phys-jieyang-g2-quality-test-2026",
+   "province": "广东揭阳",
+   "score": 9,
+   "source": "小红书20批揭阳市2025-2026学年度高中二年级教学质量测试第13题",
+   "stem": "某便携式氧气瓶的容积为$V$，初始时瓶内可视为真空。现用充氧泵向瓶内充气至压强为$2p_0$（$p_0$为标准大气压），此时瓶内的氧气质量为$m_0$，忽略充放气过程的温度变化，求：(1)充入氧气瓶中的氧气在标准大气压下的体积；(2)若使用一段时间后瓶内压强降至$1.5p_0$，则用掉的氧气质量是多少？",
+   "subject": "物理",
+   "tags": [
+    "玻意耳定律",
+    "变质量问题"
+   ],
+   "type": "计算",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)由机械能守恒$E_p=mgh=0.9\\,\\mathrm J$。(2)设弹簧弹力为$F$，对$B$：$F-mg=ma_B$；对$A$：$F+mg=ma_A$，联立得$a_A=25\\,\\mathrm{m/s^2}$。(3)装置滑至水平面速度$v_0$满足$2mgR=\\dfrac{1}{2}\\cdot2mv_0^2$。细线断裂后$A$、$B$速度分别为$v_A$、$v_B$，由动量守恒$2mv_0=mv_A+mv_B$，由能量守恒$2mgR+E_p=\\dfrac{1}{2}mv_A^2+\\dfrac{1}{2}mv_B^2$，且$v_A>v_B$。$A$上升过程$-mg(R+H)=-\\dfrac{1}{2}mv_A^2$，联立解得$H=1.65\\,\\mathrm m$。",
+   "answer": "(1)$0.9\\,\\mathrm J$ (2)$25\\,\\mathrm{m/s^2}$ (3)$1.65\\,\\mathrm m$",
+   "checkpointTags": [
+    "弹性势能与弹力做功",
+    "动量守恒定律的内容与表达式",
+    "机械能的概念"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><path d=\"M45,55 A95,95 0 0 0 155,165 L215,165 A95,95 0 0 0 300,55\"/><line x1=\"155\" y1=\"165\" x2=\"215\" y2=\"165\"/><rect x=\"38\" y=\"42\" width=\"24\" height=\"24\"/><rect x=\"168\" y=\"140\" width=\"24\" height=\"24\"/><text x=\"28\" y=\"52\" fill=\"black\" stroke=\"none\">M</text><text x=\"300\" y=\"52\" fill=\"black\" stroke=\"none\">N</text><text x=\"150\" y=\"190\" fill=\"black\" stroke=\"none\">P</text><text x=\"212\" y=\"190\" fill=\"black\" stroke=\"none\">Q</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><path d=\"M45,55 A95,95 0 0 0 155,165 L215,165 A95,95 0 0 0 300,55\"/><line x1=\"155\" y1=\"165\" x2=\"215\" y2=\"165\"/><rect x=\"38\" y=\"42\" width=\"24\" height=\"24\"/><rect x=\"168\" y=\"140\" width=\"24\" height=\"24\"/><text x=\"28\" y=\"52\" fill=\"black\" stroke=\"none\">M</text><text x=\"300\" y=\"52\" fill=\"black\" stroke=\"none\">N</text><text x=\"150\" y=\"190\" fill=\"black\" stroke=\"none\">P</text><text x=\"212\" y=\"190\" fill=\"black\" stroke=\"none\">Q</text></g></svg>",
+   "id": "mock-xhs20-phys-jieyang-g2-quality-test-2026-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs20-phys-jieyang-g2-quality-test-2026",
+   "province": "广东揭阳",
+   "score": 13,
+   "source": "小红书20批揭阳市2025-2026学年度高中二年级教学质量测试第14题",
+   "stem": "如图甲，质量均为$m=0.1\\,\\mathrm{kg}$的小木块$A$、$B$由绷紧的细线连接，木块间夹有压缩轻质短弹簧，弹簧与$A$、$B$均不栓接。将此装置放在水平支撑面上，若烧断细线，弹簧储存的弹性势能瞬间释放，$B$被竖直弹起，能上升的最大高度$h=0.9\\,\\mathrm m$。取$g=10\\,\\mathrm{m/s^2}$，忽略空气阻力，弹簧始终在弹性限度内。(1)求细线烧断前弹簧的弹性势能$E_p$；(2)在撤去图甲水平支撑面的同时烧断细线，$B$的瞬时加速度大小$a_B=5\\,\\mathrm{m/s^2}$，求此时$A$的加速度大小$a_A$；(3)如图乙，$MP$和$QN$均为半径$R=0.8\\,\\mathrm m$的四分之一竖直固定光滑圆弧轨道，$M$、$N$与圆心$O_1$、$O_2$等高，$P$、$Q$与光滑水平面平滑对接。此装置（视为质点）由$M$处静止释放，装置到达$PQ$水平面上时，细线突然断裂。求木块$A$到达$N$点后还能上升的最大高度$H$。（图示转述：图乙中$A$在$B$前方，细线断裂后弹簧将$A$向前弹、$B$向后弹。）",
+   "subject": "物理",
+   "tags": [
+    "弹性势能",
+    "动量守恒",
+    "机械能守恒"
+   ],
+   "type": "计算",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)速度选择器中$qvB_1=qE_1$。偏转区只有电场时$L=vt$，$qE_1=ma$，$v_y=at$，$\\tan\\alpha=\\dfrac{v_y}{v}=\\dfrac{1}{25}$，解得$q=\\dfrac{mE_1}{25LB_1^2}$。(2)偏转区只有磁场时$qvB_1=m\\dfrac{v²}{R}$，结合上问得$R=25L$。由几何关系$(R-d)^2+L^2=R^2$，解得$d=(25-\\sqrt{624})L\\approx\\dfrac{L}{50}$。(3)设稳定速度为$v_1$，速度与电场方向夹角为$\\beta$。切线方向$qE_2\\cos\\beta=kv_1$；半径方向$qE_2\\sin\\beta+qv_1B_2=m\\omega v_1$。联立得$v_1=\\dfrac{qE_2}{\\sqrt{k^2+(m\\omega-qB_2)^2}}$，电场功率$P=qE_2\\cos\\beta\\cdot v_1=kv_1^2=\\dfrac{kq^2E_2^2}{k^2+(m\\omega-qB_2)^2}$。",
+   "answer": "(1)$q=\\dfrac{mE_1}{25LB_1^2}$ (2)$d=\\dfrac{L}{50}$ (3)$P=\\dfrac{kq^2E_2^2}{k^2+(m\\omega-qB_2)^2}$",
+   "checkpointTags": [
+    "速度选择器",
+    "带电粒子在有界磁场中的运动",
+    "带电粒子在复合场中的直线与圆周运动"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><rect x=\"35\" y=\"60\" width=\"105\" height=\"95\"/><rect x=\"175\" y=\"45\" width=\"115\" height=\"130\"/><line x1=\"20\" y1=\"108\" x2=\"305\" y2=\"108\" stroke-dasharray=\"6 4\"/><polyline points=\"290,100 305,108 290,116\"/><text x=\"55\" y=\"50\" fill=\"black\" stroke=\"none\">速度选择器</text><text x=\"205\" y=\"35\" fill=\"black\" stroke=\"none\">偏转区 L</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" width=\"320\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"14\"><rect x=\"35\" y=\"60\" width=\"105\" height=\"95\"/><rect x=\"175\" y=\"45\" width=\"115\" height=\"130\"/><line x1=\"20\" y1=\"108\" x2=\"305\" y2=\"108\" stroke-dasharray=\"6 4\"/><polyline points=\"290,100 305,108 290,116\"/><text x=\"55\" y=\"50\" fill=\"black\" stroke=\"none\">速度选择器</text><text x=\"205\" y=\"35\" fill=\"black\" stroke=\"none\">偏转区 L</text></g></svg>",
+   "id": "mock-xhs20-phys-jieyang-g2-quality-test-2026-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs20-phys-jieyang-g2-quality-test-2026",
+   "province": "广东揭阳",
+   "score": 16,
+   "source": "小红书20批揭阳市2025-2026学年度高中二年级教学质量测试第15题",
+   "stem": "芯片制造过程中需要精准控制粒子的速度及运动轨迹。如图，离子源发射质量为$m$的同种正离子（不计重力），沿水平中轴线$OO_1$经速度选择器后进入边长为$L$的正方形偏转区。速度选择器与偏转区的匀强电场大小均为$E_1$，方向相反；两区域的匀强磁场磁感应强度大小均为$B_1$，方向均垂直纸面向外。（已知$\\sqrt{25^2-1}\\approx24.98$）(1)若偏转区只有电场，离子从偏转区右边界射出时偏转角为$\\alpha$，$\\tan\\alpha=\\dfrac{1}{25}$，求离子的电荷量$q$；(2)若偏转区只有磁场，求离子从偏转区右边界射出时偏离中轴线$OO_1$的距离$d$；(3)共振腔内同时存在水平向右的匀强磁场和垂直于轴线$O_2O_3$、角速度为$\\omega$的旋转电场，已知磁感应强度大小为$B_2$，电场强度大小为$E_2$。离子射入共振腔受到的阻力大小$f=kv$（$k$为正值且已知），运动稳定后，离子在垂直轴线的平面内随电场以相同角速度做匀速圆周运动，速度与电场方向夹角恒定且小于$90^\\circ$，求电场对离子做功的瞬时功率$P$。（计算结果可保留$q$）",
+   "subject": "物理",
+   "tags": [
+    "速度选择器",
+    "洛伦兹力",
+    "复合场圆周运动"
+   ],
+   "type": "计算",
+   "year": 2026
+  }
+ ]
+}

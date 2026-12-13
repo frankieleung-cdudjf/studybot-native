@@ -1,0 +1,906 @@
+{
+ "answerNote": "原卷6页图片、无答案，六个主题大题共100分（景观光纤12分、周期运动17分、充电驿站10分、静电分选装置19分、地磁研究18分、北斗卫星24分），时长60分钟。按小题拆分为34条入库，每条题干带所属大题情境；原卷只标大题总分，小题分值按大题总分拆分（见REPORT.md），合计100分。全部答案自制并逐题复算，无印刷错误跳过；画图、连线题以文字作答并在题干中转述图示。",
+ "paper": {
+  "duration": 60,
+  "id": "mock-xhs20-phys-hongkou-g3-2026",
+  "province": "上海虹口",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "薄膜前后两表面反射光相干叠加而抵消，是薄膜干涉（增透膜原理）。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "薄膜干涉",
+    "光的干涉现象与相干条件",
+    "光的干涉的应用"
+   ],
+   "id": "mock-xhs20-phys-hongkou-g3-2026-1",
+   "no": "1",
+   "options": [
+    "A. 全反射",
+    "B. 衍射",
+    "C. 干涉",
+    "D. 偏振"
+   ],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第一题第1小题",
+   "stem": "一、景观光纤（12分）情境：在北外滩滨江步道景观升级工程中，采用光纤作为照明载体。光纤由内部的纤芯层和外部的保护层组成。1．在光纤的端面镀一层透明薄膜，可使薄膜前后两表面的反射光相互抵消，从而增加了透光性。这是应用了光的____。",
+   "subject": "物理",
+   "tags": [
+    "薄膜干涉"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "临界角满足$\\sin C=\\dfrac{1}{n}$，故$C=\\arcsin\\dfrac{1}{n}$。",
+   "answer": "$\\arcsin\\dfrac{1}{n}$",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "折射率的定义与物理意义"
+   ],
+   "id": "mock-xhs20-phys-hongkou-g3-2026-2",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第一题第2小题（1）",
+   "stem": "一、景观光纤（12分）情境：在北外滩滨江步道景观升级工程中，采用光纤作为照明载体。光纤由内部的纤芯层和外部的保护层组成。2．现有一束频率为$f$的光线进入纤芯中，纤芯对该光的折射率为$n$，真空中的光速为$c$。（1）该光线由纤芯射入空气的临界角为____。",
+   "subject": "物理",
+   "tags": [
+    "全反射",
+    "临界角"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "纤芯中光速$v=\\dfrac{c}{n}$，频率不变，波长$\\lambda=\\dfrac{v}{f}=\\dfrac{c}{nf}$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "折射率与光速、波长的关系",
+    "波长、频率与波速"
+   ],
+   "id": "mock-xhs20-phys-hongkou-g3-2026-3",
+   "no": "3",
+   "options": [
+    "A. $\\dfrac{n}{fc}$",
+    "B. $\\dfrac{nc}{f}$",
+    "C. $\\dfrac{fc}{n}$",
+    "D. $\\dfrac{c}{nf}$"
+   ],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第一题第2小题（2）",
+   "stem": "一、景观光纤（12分）情境：在北外滩滨江步道景观升级工程中，采用光纤作为照明载体。光纤由内部的纤芯层和外部的保护层组成。2．现有一束频率为$f$的光线进入纤芯中，纤芯对该光的折射率为$n$，真空中的光速为$c$。（2）该光线在纤芯材料中的波长为____。",
+   "subject": "物理",
+   "tags": [
+    "折射率与波长"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "水面反射光是部分偏振光，透过偏振片的强度随转角按余弦平方规律变化，旋转一周出现两次最亮、两次最暗，亮暗交替变化两次。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "光的偏振现象",
+    "偏振的应用"
+   ],
+   "id": "mock-xhs20-phys-hongkou-g3-2026-4",
+   "no": "4",
+   "options": [
+    "A. 亮度持续降低",
+    "B. 亮度始终不变",
+    "C. 亮暗逐渐交替变化一次",
+    "D. 亮暗逐渐交替变化两次"
+   ],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第一题第3小题",
+   "stem": "一、景观光纤（12分）情境：在北外滩滨江步道景观升级工程中，采用光纤作为照明载体。光纤由内部的纤芯层和外部的保护层组成。3．小虹同学使用镜头前加装了偏振滤光片的相机，在北外滩的观景平台上拍摄水中倒影。若他将偏振滤光片以光线方向为轴旋转一周，则透过偏振片看到的水面反射光____。",
+   "subject": "物理",
+   "tags": [
+    "光的偏振"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "影子做简谐运动，平衡位置$y=A_0$、振幅$A_0$，振幅等于圆周运动半径，故半径为$A_0$。",
+   "answer": "$A_0$",
+   "checkpointTags": [
+    "简谐运动的位移-时间图像",
+    "匀速圆周运动的半径与周期"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 240\" width=\"570\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M25,55 L85,55\" fill=\"none\"/><polyline points=\"76,50 87,55 76,60\"/><path d=\"M25,77 L85,77\" fill=\"none\"/><polyline points=\"76,72 87,77 76,82\"/><path d=\"M25,99 L85,99\" fill=\"none\"/><polyline points=\"76,94 87,99 76,104\"/><path d=\"M25,121 L85,121\" fill=\"none\"/><polyline points=\"76,116 87,121 76,126\"/><path d=\"M25,143 L85,143\" fill=\"none\"/><polyline points=\"76,138 87,143 76,148\"/><text x=\"55\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">平行光</text><circle cx=\"45\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"28\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><g stroke-dasharray=\"6 5\"><circle cx=\"165\" cy=\"115\" r=\"58\" fill=\"none\"/></g><circle cx=\"165\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"165\" y=\"138\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"165\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"98\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"165\" y=\"192\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"232\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text><circle cx=\"198\" cy=\"68\" r=\"8\" fill=\"#555\"/><path d=\"M185,52 A62,62 0 0 0 160,48\" fill=\"none\"/><polyline points=\"168,42 158,47 167,55\"/><text x=\"205\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">转动方向</text><line x1=\"265\" y1=\"45\" x2=\"265\" y2=\"190\"/><line x1=\"265\" y1=\"190\" x2=\"300\" y2=\"205\"/><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"205\"/><circle cx=\"282\" cy=\"68\" r=\"7\" fill=\"black\"/><text x=\"282\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><text x=\"318\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">光屏</text><text x=\"282\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(a)</text><line x1=\"360\" y1=\"185\" x2=\"545\" y2=\"185\"/><polyline points=\"537,181 545,185 537,189\"/><line x1=\"360\" y1=\"185\" x2=\"360\" y2=\"35\"/><polyline points=\"356,43 360,35 364,43\"/><text x=\"541\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"374\" y=\"41\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><path d=\"M360,125 Q390,55 420,85 Q445,115 450,160 Q455,185 475,160 Q500,95 525,70 Q540,60 545,85\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"360\" y1=\"70\" x2=\"525\" y2=\"70\"/><line x1=\"360\" y1=\"125\" x2=\"475\" y2=\"125\"/><line x1=\"450\" y1=\"185\" x2=\"450\" y2=\"125\"/><line x1=\"500\" y1=\"185\" x2=\"500\" y2=\"125\"/></g><text x=\"335\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2A₀</text><text x=\"340\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A₀</text><text x=\"450\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t₀</text><text x=\"500\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2t₀</text><text x=\"452\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(b)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 240\" width=\"570\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M25,55 L85,55\" fill=\"none\"/><polyline points=\"76,50 87,55 76,60\"/><path d=\"M25,77 L85,77\" fill=\"none\"/><polyline points=\"76,72 87,77 76,82\"/><path d=\"M25,99 L85,99\" fill=\"none\"/><polyline points=\"76,94 87,99 76,104\"/><path d=\"M25,121 L85,121\" fill=\"none\"/><polyline points=\"76,116 87,121 76,126\"/><path d=\"M25,143 L85,143\" fill=\"none\"/><polyline points=\"76,138 87,143 76,148\"/><text x=\"55\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">平行光</text><circle cx=\"45\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"28\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><g stroke-dasharray=\"6 5\"><circle cx=\"165\" cy=\"115\" r=\"58\" fill=\"none\"/></g><circle cx=\"165\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"165\" y=\"138\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"165\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"98\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"165\" y=\"192\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"232\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text><circle cx=\"198\" cy=\"68\" r=\"8\" fill=\"#555\"/><path d=\"M185,52 A62,62 0 0 0 160,48\" fill=\"none\"/><polyline points=\"168,42 158,47 167,55\"/><text x=\"205\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">转动方向</text><line x1=\"265\" y1=\"45\" x2=\"265\" y2=\"190\"/><line x1=\"265\" y1=\"190\" x2=\"300\" y2=\"205\"/><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"205\"/><circle cx=\"282\" cy=\"68\" r=\"7\" fill=\"black\"/><text x=\"282\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><text x=\"318\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">光屏</text><text x=\"282\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(a)</text><line x1=\"360\" y1=\"185\" x2=\"545\" y2=\"185\"/><polyline points=\"537,181 545,185 537,189\"/><line x1=\"360\" y1=\"185\" x2=\"360\" y2=\"35\"/><polyline points=\"356,43 360,35 364,43\"/><text x=\"541\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"374\" y=\"41\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><path d=\"M360,125 Q390,55 420,85 Q445,115 450,160 Q455,185 475,160 Q500,95 525,70 Q540,60 545,85\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"360\" y1=\"70\" x2=\"525\" y2=\"70\"/><line x1=\"360\" y1=\"125\" x2=\"475\" y2=\"125\"/><line x1=\"450\" y1=\"185\" x2=\"450\" y2=\"125\"/><line x1=\"500\" y1=\"185\" x2=\"500\" y2=\"125\"/></g><text x=\"335\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2A₀</text><text x=\"340\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A₀</text><text x=\"450\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t₀</text><text x=\"500\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2t₀</text><text x=\"452\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(b)</text></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-5",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 2,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第二题第1小题",
+   "stem": "二、周期运动（17分）情境：如图（a）所示，一质量为$m$的小球在竖直平面内沿逆时针方向做匀速圆周运动，$O$为圆心，圆轨迹上$A$、$C$为最高和最低点，$B$、$D$与$O$等高（$B$在左、$D$在右）。一束水平的平行光沿着圆轨迹平面方向照射小球，在不远处的竖直光屏上可见到小球的影子。在光屏上以竖直向上为正方向建立$y$轴，小球影子的位置坐标$y$随时间$t$变化的关系图线如图（b）所示：$y$在$0$到$2A_0$之间变化，$t=0$时$y=A_0$且增大，$t=t_0$时$y=A_0$且减小，$t=2t_0$时$y=A_0$且增大。$P$点位于圆轨迹左侧的平行光一侧。1．小球做圆周运动的半径为____。",
+   "subject": "物理",
+   "tags": [
+    "简谐运动",
+    "投影"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$t_0$时影子在平衡位置且向下运动，小球在与圆心等高处且向下运动；逆时针运动时左侧$B$点速度向下。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "匀速圆周运动的特点",
+    "简谐运动的位移-时间图像"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 240\" width=\"570\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M25,55 L85,55\" fill=\"none\"/><polyline points=\"76,50 87,55 76,60\"/><path d=\"M25,77 L85,77\" fill=\"none\"/><polyline points=\"76,72 87,77 76,82\"/><path d=\"M25,99 L85,99\" fill=\"none\"/><polyline points=\"76,94 87,99 76,104\"/><path d=\"M25,121 L85,121\" fill=\"none\"/><polyline points=\"76,116 87,121 76,126\"/><path d=\"M25,143 L85,143\" fill=\"none\"/><polyline points=\"76,138 87,143 76,148\"/><text x=\"55\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">平行光</text><circle cx=\"45\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"28\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><g stroke-dasharray=\"6 5\"><circle cx=\"165\" cy=\"115\" r=\"58\" fill=\"none\"/></g><circle cx=\"165\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"165\" y=\"138\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"165\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"98\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"165\" y=\"192\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"232\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text><circle cx=\"198\" cy=\"68\" r=\"8\" fill=\"#555\"/><path d=\"M185,52 A62,62 0 0 0 160,48\" fill=\"none\"/><polyline points=\"168,42 158,47 167,55\"/><text x=\"205\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">转动方向</text><line x1=\"265\" y1=\"45\" x2=\"265\" y2=\"190\"/><line x1=\"265\" y1=\"190\" x2=\"300\" y2=\"205\"/><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"205\"/><circle cx=\"282\" cy=\"68\" r=\"7\" fill=\"black\"/><text x=\"282\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><text x=\"318\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">光屏</text><text x=\"282\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(a)</text><line x1=\"360\" y1=\"185\" x2=\"545\" y2=\"185\"/><polyline points=\"537,181 545,185 537,189\"/><line x1=\"360\" y1=\"185\" x2=\"360\" y2=\"35\"/><polyline points=\"356,43 360,35 364,43\"/><text x=\"541\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"374\" y=\"41\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><path d=\"M360,125 Q390,55 420,85 Q445,115 450,160 Q455,185 475,160 Q500,95 525,70 Q540,60 545,85\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"360\" y1=\"70\" x2=\"525\" y2=\"70\"/><line x1=\"360\" y1=\"125\" x2=\"475\" y2=\"125\"/><line x1=\"450\" y1=\"185\" x2=\"450\" y2=\"125\"/><line x1=\"500\" y1=\"185\" x2=\"500\" y2=\"125\"/></g><text x=\"335\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2A₀</text><text x=\"340\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A₀</text><text x=\"450\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t₀</text><text x=\"500\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2t₀</text><text x=\"452\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(b)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 240\" width=\"570\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M25,55 L85,55\" fill=\"none\"/><polyline points=\"76,50 87,55 76,60\"/><path d=\"M25,77 L85,77\" fill=\"none\"/><polyline points=\"76,72 87,77 76,82\"/><path d=\"M25,99 L85,99\" fill=\"none\"/><polyline points=\"76,94 87,99 76,104\"/><path d=\"M25,121 L85,121\" fill=\"none\"/><polyline points=\"76,116 87,121 76,126\"/><path d=\"M25,143 L85,143\" fill=\"none\"/><polyline points=\"76,138 87,143 76,148\"/><text x=\"55\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">平行光</text><circle cx=\"45\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"28\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><g stroke-dasharray=\"6 5\"><circle cx=\"165\" cy=\"115\" r=\"58\" fill=\"none\"/></g><circle cx=\"165\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"165\" y=\"138\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"165\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"98\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"165\" y=\"192\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"232\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text><circle cx=\"198\" cy=\"68\" r=\"8\" fill=\"#555\"/><path d=\"M185,52 A62,62 0 0 0 160,48\" fill=\"none\"/><polyline points=\"168,42 158,47 167,55\"/><text x=\"205\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">转动方向</text><line x1=\"265\" y1=\"45\" x2=\"265\" y2=\"190\"/><line x1=\"265\" y1=\"190\" x2=\"300\" y2=\"205\"/><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"205\"/><circle cx=\"282\" cy=\"68\" r=\"7\" fill=\"black\"/><text x=\"282\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><text x=\"318\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">光屏</text><text x=\"282\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(a)</text><line x1=\"360\" y1=\"185\" x2=\"545\" y2=\"185\"/><polyline points=\"537,181 545,185 537,189\"/><line x1=\"360\" y1=\"185\" x2=\"360\" y2=\"35\"/><polyline points=\"356,43 360,35 364,43\"/><text x=\"541\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"374\" y=\"41\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><path d=\"M360,125 Q390,55 420,85 Q445,115 450,160 Q455,185 475,160 Q500,95 525,70 Q540,60 545,85\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"360\" y1=\"70\" x2=\"525\" y2=\"70\"/><line x1=\"360\" y1=\"125\" x2=\"475\" y2=\"125\"/><line x1=\"450\" y1=\"185\" x2=\"450\" y2=\"125\"/><line x1=\"500\" y1=\"185\" x2=\"500\" y2=\"125\"/></g><text x=\"335\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2A₀</text><text x=\"340\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A₀</text><text x=\"450\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t₀</text><text x=\"500\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2t₀</text><text x=\"452\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(b)</text></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-6",
+   "no": "6",
+   "options": [
+    "A. $A$点",
+    "B. $B$点",
+    "C. $C$点",
+    "D. $D$点"
+   ],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第二题第2小题",
+   "stem": "二、周期运动（17分）情境：如图（a）所示，一质量为$m$的小球在竖直平面内沿逆时针方向做匀速圆周运动，$O$为圆心，圆轨迹上$A$、$C$为最高和最低点，$B$、$D$与$O$等高（$B$在左、$D$在右）。一束水平的平行光沿着圆轨迹平面方向照射小球，在不远处的竖直光屏上可见到小球的影子。在光屏上以竖直向上为正方向建立$y$轴，小球影子的位置坐标$y$随时间$t$变化的关系图线如图（b）所示：$y$在$0$到$2A_0$之间变化，$t=0$时$y=A_0$且增大，$t=t_0$时$y=A_0$且减小，$t=2t_0$时$y=A_0$且增大。$P$点位于圆轨迹左侧的平行光一侧。2．$t_0$时刻，小球位于____。",
+   "subject": "物理",
+   "tags": [
+    "匀速圆周运动"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "影子振动周期为$2t_0$，角速度$\\omega=\\dfrac{2\\pi}{2t_0}=\\dfrac{\\pi}{t_0}$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "v、ω、T 的关系与向心加速度 a=v²/r=ω²r",
+    "简谐运动的表达式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 240\" width=\"570\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M25,55 L85,55\" fill=\"none\"/><polyline points=\"76,50 87,55 76,60\"/><path d=\"M25,77 L85,77\" fill=\"none\"/><polyline points=\"76,72 87,77 76,82\"/><path d=\"M25,99 L85,99\" fill=\"none\"/><polyline points=\"76,94 87,99 76,104\"/><path d=\"M25,121 L85,121\" fill=\"none\"/><polyline points=\"76,116 87,121 76,126\"/><path d=\"M25,143 L85,143\" fill=\"none\"/><polyline points=\"76,138 87,143 76,148\"/><text x=\"55\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">平行光</text><circle cx=\"45\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"28\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><g stroke-dasharray=\"6 5\"><circle cx=\"165\" cy=\"115\" r=\"58\" fill=\"none\"/></g><circle cx=\"165\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"165\" y=\"138\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"165\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"98\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"165\" y=\"192\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"232\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text><circle cx=\"198\" cy=\"68\" r=\"8\" fill=\"#555\"/><path d=\"M185,52 A62,62 0 0 0 160,48\" fill=\"none\"/><polyline points=\"168,42 158,47 167,55\"/><text x=\"205\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">转动方向</text><line x1=\"265\" y1=\"45\" x2=\"265\" y2=\"190\"/><line x1=\"265\" y1=\"190\" x2=\"300\" y2=\"205\"/><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"205\"/><circle cx=\"282\" cy=\"68\" r=\"7\" fill=\"black\"/><text x=\"282\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><text x=\"318\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">光屏</text><text x=\"282\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(a)</text><line x1=\"360\" y1=\"185\" x2=\"545\" y2=\"185\"/><polyline points=\"537,181 545,185 537,189\"/><line x1=\"360\" y1=\"185\" x2=\"360\" y2=\"35\"/><polyline points=\"356,43 360,35 364,43\"/><text x=\"541\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"374\" y=\"41\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><path d=\"M360,125 Q390,55 420,85 Q445,115 450,160 Q455,185 475,160 Q500,95 525,70 Q540,60 545,85\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"360\" y1=\"70\" x2=\"525\" y2=\"70\"/><line x1=\"360\" y1=\"125\" x2=\"475\" y2=\"125\"/><line x1=\"450\" y1=\"185\" x2=\"450\" y2=\"125\"/><line x1=\"500\" y1=\"185\" x2=\"500\" y2=\"125\"/></g><text x=\"335\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2A₀</text><text x=\"340\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A₀</text><text x=\"450\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t₀</text><text x=\"500\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2t₀</text><text x=\"452\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(b)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 240\" width=\"570\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M25,55 L85,55\" fill=\"none\"/><polyline points=\"76,50 87,55 76,60\"/><path d=\"M25,77 L85,77\" fill=\"none\"/><polyline points=\"76,72 87,77 76,82\"/><path d=\"M25,99 L85,99\" fill=\"none\"/><polyline points=\"76,94 87,99 76,104\"/><path d=\"M25,121 L85,121\" fill=\"none\"/><polyline points=\"76,116 87,121 76,126\"/><path d=\"M25,143 L85,143\" fill=\"none\"/><polyline points=\"76,138 87,143 76,148\"/><text x=\"55\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">平行光</text><circle cx=\"45\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"28\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><g stroke-dasharray=\"6 5\"><circle cx=\"165\" cy=\"115\" r=\"58\" fill=\"none\"/></g><circle cx=\"165\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"165\" y=\"138\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"165\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"98\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"165\" y=\"192\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"232\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text><circle cx=\"198\" cy=\"68\" r=\"8\" fill=\"#555\"/><path d=\"M185,52 A62,62 0 0 0 160,48\" fill=\"none\"/><polyline points=\"168,42 158,47 167,55\"/><text x=\"205\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">转动方向</text><line x1=\"265\" y1=\"45\" x2=\"265\" y2=\"190\"/><line x1=\"265\" y1=\"190\" x2=\"300\" y2=\"205\"/><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"205\"/><circle cx=\"282\" cy=\"68\" r=\"7\" fill=\"black\"/><text x=\"282\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><text x=\"318\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">光屏</text><text x=\"282\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(a)</text><line x1=\"360\" y1=\"185\" x2=\"545\" y2=\"185\"/><polyline points=\"537,181 545,185 537,189\"/><line x1=\"360\" y1=\"185\" x2=\"360\" y2=\"35\"/><polyline points=\"356,43 360,35 364,43\"/><text x=\"541\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"374\" y=\"41\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><path d=\"M360,125 Q390,55 420,85 Q445,115 450,160 Q455,185 475,160 Q500,95 525,70 Q540,60 545,85\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"360\" y1=\"70\" x2=\"525\" y2=\"70\"/><line x1=\"360\" y1=\"125\" x2=\"475\" y2=\"125\"/><line x1=\"450\" y1=\"185\" x2=\"450\" y2=\"125\"/><line x1=\"500\" y1=\"185\" x2=\"500\" y2=\"125\"/></g><text x=\"335\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2A₀</text><text x=\"340\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A₀</text><text x=\"450\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t₀</text><text x=\"500\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2t₀</text><text x=\"452\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(b)</text></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-7",
+   "no": "7",
+   "options": [
+    "A. $\\dfrac{\\pi}{t_0}$",
+    "B. $\\dfrac{t_0}{\\pi}$",
+    "C. $\\dfrac{2\\pi}{t_0}$",
+    "D. $\\dfrac{t_0}{2\\pi}$"
+   ],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第二题第3小题",
+   "stem": "二、周期运动（17分）情境：如图（a）所示，一质量为$m$的小球在竖直平面内沿逆时针方向做匀速圆周运动，$O$为圆心，圆轨迹上$A$、$C$为最高和最低点，$B$、$D$与$O$等高（$B$在左、$D$在右）。一束水平的平行光沿着圆轨迹平面方向照射小球，在不远处的竖直光屏上可见到小球的影子。在光屏上以竖直向上为正方向建立$y$轴，小球影子的位置坐标$y$随时间$t$变化的关系图线如图（b）所示：$y$在$0$到$2A_0$之间变化，$t=0$时$y=A_0$且增大，$t=t_0$时$y=A_0$且减小，$t=2t_0$时$y=A_0$且增大。$P$点位于圆轨迹左侧的平行光一侧。3．小球做匀速圆周运动的角速度为____。",
+   "subject": "物理",
+   "tags": [
+    "角速度",
+    "周期"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "影子位移$y=A_0+A_0\\sin\\dfrac{\\pi t}{t_0}$，求导得$v_y=\\dfrac{\\pi A_0}{t_0}\\cos\\dfrac{\\pi t}{t_0}$。",
+   "answer": "$v_y=\\dfrac{\\pi A_0}{t_0}\\cos\\dfrac{\\pi t}{t_0}$",
+   "checkpointTags": [
+    "简谐运动的表达式",
+    "简谐运动的位移-时间图像"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 240\" width=\"570\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M25,55 L85,55\" fill=\"none\"/><polyline points=\"76,50 87,55 76,60\"/><path d=\"M25,77 L85,77\" fill=\"none\"/><polyline points=\"76,72 87,77 76,82\"/><path d=\"M25,99 L85,99\" fill=\"none\"/><polyline points=\"76,94 87,99 76,104\"/><path d=\"M25,121 L85,121\" fill=\"none\"/><polyline points=\"76,116 87,121 76,126\"/><path d=\"M25,143 L85,143\" fill=\"none\"/><polyline points=\"76,138 87,143 76,148\"/><text x=\"55\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">平行光</text><circle cx=\"45\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"28\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><g stroke-dasharray=\"6 5\"><circle cx=\"165\" cy=\"115\" r=\"58\" fill=\"none\"/></g><circle cx=\"165\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"165\" y=\"138\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"165\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"98\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"165\" y=\"192\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"232\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text><circle cx=\"198\" cy=\"68\" r=\"8\" fill=\"#555\"/><path d=\"M185,52 A62,62 0 0 0 160,48\" fill=\"none\"/><polyline points=\"168,42 158,47 167,55\"/><text x=\"205\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">转动方向</text><line x1=\"265\" y1=\"45\" x2=\"265\" y2=\"190\"/><line x1=\"265\" y1=\"190\" x2=\"300\" y2=\"205\"/><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"205\"/><circle cx=\"282\" cy=\"68\" r=\"7\" fill=\"black\"/><text x=\"282\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><text x=\"318\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">光屏</text><text x=\"282\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(a)</text><line x1=\"360\" y1=\"185\" x2=\"545\" y2=\"185\"/><polyline points=\"537,181 545,185 537,189\"/><line x1=\"360\" y1=\"185\" x2=\"360\" y2=\"35\"/><polyline points=\"356,43 360,35 364,43\"/><text x=\"541\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"374\" y=\"41\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><path d=\"M360,125 Q390,55 420,85 Q445,115 450,160 Q455,185 475,160 Q500,95 525,70 Q540,60 545,85\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"360\" y1=\"70\" x2=\"525\" y2=\"70\"/><line x1=\"360\" y1=\"125\" x2=\"475\" y2=\"125\"/><line x1=\"450\" y1=\"185\" x2=\"450\" y2=\"125\"/><line x1=\"500\" y1=\"185\" x2=\"500\" y2=\"125\"/></g><text x=\"335\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2A₀</text><text x=\"340\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A₀</text><text x=\"450\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t₀</text><text x=\"500\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2t₀</text><text x=\"452\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(b)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 240\" width=\"570\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M25,55 L85,55\" fill=\"none\"/><polyline points=\"76,50 87,55 76,60\"/><path d=\"M25,77 L85,77\" fill=\"none\"/><polyline points=\"76,72 87,77 76,82\"/><path d=\"M25,99 L85,99\" fill=\"none\"/><polyline points=\"76,94 87,99 76,104\"/><path d=\"M25,121 L85,121\" fill=\"none\"/><polyline points=\"76,116 87,121 76,126\"/><path d=\"M25,143 L85,143\" fill=\"none\"/><polyline points=\"76,138 87,143 76,148\"/><text x=\"55\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">平行光</text><circle cx=\"45\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"28\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><g stroke-dasharray=\"6 5\"><circle cx=\"165\" cy=\"115\" r=\"58\" fill=\"none\"/></g><circle cx=\"165\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"165\" y=\"138\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"165\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"98\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"165\" y=\"192\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"232\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text><circle cx=\"198\" cy=\"68\" r=\"8\" fill=\"#555\"/><path d=\"M185,52 A62,62 0 0 0 160,48\" fill=\"none\"/><polyline points=\"168,42 158,47 167,55\"/><text x=\"205\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">转动方向</text><line x1=\"265\" y1=\"45\" x2=\"265\" y2=\"190\"/><line x1=\"265\" y1=\"190\" x2=\"300\" y2=\"205\"/><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"205\"/><circle cx=\"282\" cy=\"68\" r=\"7\" fill=\"black\"/><text x=\"282\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><text x=\"318\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">光屏</text><text x=\"282\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(a)</text><line x1=\"360\" y1=\"185\" x2=\"545\" y2=\"185\"/><polyline points=\"537,181 545,185 537,189\"/><line x1=\"360\" y1=\"185\" x2=\"360\" y2=\"35\"/><polyline points=\"356,43 360,35 364,43\"/><text x=\"541\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"374\" y=\"41\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><path d=\"M360,125 Q390,55 420,85 Q445,115 450,160 Q455,185 475,160 Q500,95 525,70 Q540,60 545,85\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"360\" y1=\"70\" x2=\"525\" y2=\"70\"/><line x1=\"360\" y1=\"125\" x2=\"475\" y2=\"125\"/><line x1=\"450\" y1=\"185\" x2=\"450\" y2=\"125\"/><line x1=\"500\" y1=\"185\" x2=\"500\" y2=\"125\"/></g><text x=\"335\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2A₀</text><text x=\"340\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A₀</text><text x=\"450\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t₀</text><text x=\"500\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2t₀</text><text x=\"452\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(b)</text></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-8",
+   "no": "8",
+   "options": [],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第二题第4小题",
+   "stem": "二、周期运动（17分）情境：如图（a）所示，一质量为$m$的小球在竖直平面内沿逆时针方向做匀速圆周运动，$O$为圆心，圆轨迹上$A$、$C$为最高和最低点，$B$、$D$与$O$等高（$B$在左、$D$在右）。一束水平的平行光沿着圆轨迹平面方向照射小球，在不远处的竖直光屏上可见到小球的影子。在光屏上以竖直向上为正方向建立$y$轴，小球影子的位置坐标$y$随时间$t$变化的关系图线如图（b）所示：$y$在$0$到$2A_0$之间变化，$t=0$时$y=A_0$且增大，$t=t_0$时$y=A_0$且减小，$t=2t_0$时$y=A_0$且增大。$P$点位于圆轨迹左侧的平行光一侧。4．小球影子的速度$v_y$随时间$t$变化的关系式为____。",
+   "subject": "物理",
+   "tags": [
+    "简谐运动表达式"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "小球速率$v=\\omega A_0=\\dfrac{\\pi A_0}{t_0}$，$A$点速度水平向左、$B$点速度竖直向下，动量变化大小$\\sqrt{2}mv$，合力冲量大小为$\\dfrac{\\sqrt{2}\\pi mA_0}{t_0}$。",
+   "answer": "$\\dfrac{\\sqrt{2}\\pi mA_0}{t_0}$",
+   "checkpointTags": [
+    "动量定理的内容与应用流程",
+    "恒力冲量的计算与合力冲量"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 240\" width=\"570\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M25,55 L85,55\" fill=\"none\"/><polyline points=\"76,50 87,55 76,60\"/><path d=\"M25,77 L85,77\" fill=\"none\"/><polyline points=\"76,72 87,77 76,82\"/><path d=\"M25,99 L85,99\" fill=\"none\"/><polyline points=\"76,94 87,99 76,104\"/><path d=\"M25,121 L85,121\" fill=\"none\"/><polyline points=\"76,116 87,121 76,126\"/><path d=\"M25,143 L85,143\" fill=\"none\"/><polyline points=\"76,138 87,143 76,148\"/><text x=\"55\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">平行光</text><circle cx=\"45\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"28\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><g stroke-dasharray=\"6 5\"><circle cx=\"165\" cy=\"115\" r=\"58\" fill=\"none\"/></g><circle cx=\"165\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"165\" y=\"138\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"165\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"98\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"165\" y=\"192\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"232\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text><circle cx=\"198\" cy=\"68\" r=\"8\" fill=\"#555\"/><path d=\"M185,52 A62,62 0 0 0 160,48\" fill=\"none\"/><polyline points=\"168,42 158,47 167,55\"/><text x=\"205\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">转动方向</text><line x1=\"265\" y1=\"45\" x2=\"265\" y2=\"190\"/><line x1=\"265\" y1=\"190\" x2=\"300\" y2=\"205\"/><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"205\"/><circle cx=\"282\" cy=\"68\" r=\"7\" fill=\"black\"/><text x=\"282\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><text x=\"318\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">光屏</text><text x=\"282\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(a)</text><line x1=\"360\" y1=\"185\" x2=\"545\" y2=\"185\"/><polyline points=\"537,181 545,185 537,189\"/><line x1=\"360\" y1=\"185\" x2=\"360\" y2=\"35\"/><polyline points=\"356,43 360,35 364,43\"/><text x=\"541\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"374\" y=\"41\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><path d=\"M360,125 Q390,55 420,85 Q445,115 450,160 Q455,185 475,160 Q500,95 525,70 Q540,60 545,85\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"360\" y1=\"70\" x2=\"525\" y2=\"70\"/><line x1=\"360\" y1=\"125\" x2=\"475\" y2=\"125\"/><line x1=\"450\" y1=\"185\" x2=\"450\" y2=\"125\"/><line x1=\"500\" y1=\"185\" x2=\"500\" y2=\"125\"/></g><text x=\"335\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2A₀</text><text x=\"340\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A₀</text><text x=\"450\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t₀</text><text x=\"500\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2t₀</text><text x=\"452\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(b)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 240\" width=\"570\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M25,55 L85,55\" fill=\"none\"/><polyline points=\"76,50 87,55 76,60\"/><path d=\"M25,77 L85,77\" fill=\"none\"/><polyline points=\"76,72 87,77 76,82\"/><path d=\"M25,99 L85,99\" fill=\"none\"/><polyline points=\"76,94 87,99 76,104\"/><path d=\"M25,121 L85,121\" fill=\"none\"/><polyline points=\"76,116 87,121 76,126\"/><path d=\"M25,143 L85,143\" fill=\"none\"/><polyline points=\"76,138 87,143 76,148\"/><text x=\"55\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">平行光</text><circle cx=\"45\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"28\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><g stroke-dasharray=\"6 5\"><circle cx=\"165\" cy=\"115\" r=\"58\" fill=\"none\"/></g><circle cx=\"165\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"165\" y=\"138\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"165\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"98\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"165\" y=\"192\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"232\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text><circle cx=\"198\" cy=\"68\" r=\"8\" fill=\"#555\"/><path d=\"M185,52 A62,62 0 0 0 160,48\" fill=\"none\"/><polyline points=\"168,42 158,47 167,55\"/><text x=\"205\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">转动方向</text><line x1=\"265\" y1=\"45\" x2=\"265\" y2=\"190\"/><line x1=\"265\" y1=\"190\" x2=\"300\" y2=\"205\"/><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"205\"/><circle cx=\"282\" cy=\"68\" r=\"7\" fill=\"black\"/><text x=\"282\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><text x=\"318\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">光屏</text><text x=\"282\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(a)</text><line x1=\"360\" y1=\"185\" x2=\"545\" y2=\"185\"/><polyline points=\"537,181 545,185 537,189\"/><line x1=\"360\" y1=\"185\" x2=\"360\" y2=\"35\"/><polyline points=\"356,43 360,35 364,43\"/><text x=\"541\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"374\" y=\"41\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><path d=\"M360,125 Q390,55 420,85 Q445,115 450,160 Q455,185 475,160 Q500,95 525,70 Q540,60 545,85\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"360\" y1=\"70\" x2=\"525\" y2=\"70\"/><line x1=\"360\" y1=\"125\" x2=\"475\" y2=\"125\"/><line x1=\"450\" y1=\"185\" x2=\"450\" y2=\"125\"/><line x1=\"500\" y1=\"185\" x2=\"500\" y2=\"125\"/></g><text x=\"335\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2A₀</text><text x=\"340\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A₀</text><text x=\"450\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t₀</text><text x=\"500\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2t₀</text><text x=\"452\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(b)</text></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-9",
+   "no": "9",
+   "options": [],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第二题第5小题",
+   "stem": "二、周期运动（17分）情境：如图（a）所示，一质量为$m$的小球在竖直平面内沿逆时针方向做匀速圆周运动，$O$为圆心，圆轨迹上$A$、$C$为最高和最低点，$B$、$D$与$O$等高（$B$在左、$D$在右）。一束水平的平行光沿着圆轨迹平面方向照射小球，在不远处的竖直光屏上可见到小球的影子。在光屏上以竖直向上为正方向建立$y$轴，小球影子的位置坐标$y$随时间$t$变化的关系图线如图（b）所示：$y$在$0$到$2A_0$之间变化，$t=0$时$y=A_0$且增大，$t=t_0$时$y=A_0$且减小，$t=2t_0$时$y=A_0$且增大。$P$点位于圆轨迹左侧的平行光一侧。5．小球从$A$点运动到$B$点的过程中，其所受合力的冲量大小为____。",
+   "subject": "物理",
+   "tags": [
+    "动量定理",
+    "冲量"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$0$到$t_0$声源在圆轨迹上半部运动，水平速度分量指向左侧的$P$点，靠近接收器，接收频率大于$f_0$；$t_0$到$2t_0$声源远离$P$，接收频率小于$f_0$。故选AB。",
+   "answer": "AB",
+   "checkpointTags": [
+    "多普勒效应现象",
+    "多普勒效应的成因解释"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 240\" width=\"570\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M25,55 L85,55\" fill=\"none\"/><polyline points=\"76,50 87,55 76,60\"/><path d=\"M25,77 L85,77\" fill=\"none\"/><polyline points=\"76,72 87,77 76,82\"/><path d=\"M25,99 L85,99\" fill=\"none\"/><polyline points=\"76,94 87,99 76,104\"/><path d=\"M25,121 L85,121\" fill=\"none\"/><polyline points=\"76,116 87,121 76,126\"/><path d=\"M25,143 L85,143\" fill=\"none\"/><polyline points=\"76,138 87,143 76,148\"/><text x=\"55\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">平行光</text><circle cx=\"45\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"28\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><g stroke-dasharray=\"6 5\"><circle cx=\"165\" cy=\"115\" r=\"58\" fill=\"none\"/></g><circle cx=\"165\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"165\" y=\"138\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"165\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"98\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"165\" y=\"192\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"232\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text><circle cx=\"198\" cy=\"68\" r=\"8\" fill=\"#555\"/><path d=\"M185,52 A62,62 0 0 0 160,48\" fill=\"none\"/><polyline points=\"168,42 158,47 167,55\"/><text x=\"205\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">转动方向</text><line x1=\"265\" y1=\"45\" x2=\"265\" y2=\"190\"/><line x1=\"265\" y1=\"190\" x2=\"300\" y2=\"205\"/><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"205\"/><circle cx=\"282\" cy=\"68\" r=\"7\" fill=\"black\"/><text x=\"282\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><text x=\"318\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">光屏</text><text x=\"282\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(a)</text><line x1=\"360\" y1=\"185\" x2=\"545\" y2=\"185\"/><polyline points=\"537,181 545,185 537,189\"/><line x1=\"360\" y1=\"185\" x2=\"360\" y2=\"35\"/><polyline points=\"356,43 360,35 364,43\"/><text x=\"541\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"374\" y=\"41\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><path d=\"M360,125 Q390,55 420,85 Q445,115 450,160 Q455,185 475,160 Q500,95 525,70 Q540,60 545,85\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"360\" y1=\"70\" x2=\"525\" y2=\"70\"/><line x1=\"360\" y1=\"125\" x2=\"475\" y2=\"125\"/><line x1=\"450\" y1=\"185\" x2=\"450\" y2=\"125\"/><line x1=\"500\" y1=\"185\" x2=\"500\" y2=\"125\"/></g><text x=\"335\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2A₀</text><text x=\"340\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A₀</text><text x=\"450\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t₀</text><text x=\"500\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2t₀</text><text x=\"452\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(b)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 570 240\" width=\"570\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><path d=\"M25,55 L85,55\" fill=\"none\"/><polyline points=\"76,50 87,55 76,60\"/><path d=\"M25,77 L85,77\" fill=\"none\"/><polyline points=\"76,72 87,77 76,82\"/><path d=\"M25,99 L85,99\" fill=\"none\"/><polyline points=\"76,94 87,99 76,104\"/><path d=\"M25,121 L85,121\" fill=\"none\"/><polyline points=\"76,116 87,121 76,126\"/><path d=\"M25,143 L85,143\" fill=\"none\"/><polyline points=\"76,138 87,143 76,148\"/><text x=\"55\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">平行光</text><circle cx=\"45\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"28\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">P</text><g stroke-dasharray=\"6 5\"><circle cx=\"165\" cy=\"115\" r=\"58\" fill=\"none\"/></g><circle cx=\"165\" cy=\"115\" r=\"3\" fill=\"black\"/><text x=\"165\" y=\"138\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">O</text><text x=\"165\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"98\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"165\" y=\"192\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"232\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text><circle cx=\"198\" cy=\"68\" r=\"8\" fill=\"#555\"/><path d=\"M185,52 A62,62 0 0 0 160,48\" fill=\"none\"/><polyline points=\"168,42 158,47 167,55\"/><text x=\"205\" y=\"45\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">转动方向</text><line x1=\"265\" y1=\"45\" x2=\"265\" y2=\"190\"/><line x1=\"265\" y1=\"190\" x2=\"300\" y2=\"205\"/><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"205\"/><circle cx=\"282\" cy=\"68\" r=\"7\" fill=\"black\"/><text x=\"282\" y=\"40\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><text x=\"318\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">光屏</text><text x=\"282\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(a)</text><line x1=\"360\" y1=\"185\" x2=\"545\" y2=\"185\"/><polyline points=\"537,181 545,185 537,189\"/><line x1=\"360\" y1=\"185\" x2=\"360\" y2=\"35\"/><polyline points=\"356,43 360,35 364,43\"/><text x=\"541\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"374\" y=\"41\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">y</text><path d=\"M360,125 Q390,55 420,85 Q445,115 450,160 Q455,185 475,160 Q500,95 525,70 Q540,60 545,85\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"360\" y1=\"70\" x2=\"525\" y2=\"70\"/><line x1=\"360\" y1=\"125\" x2=\"475\" y2=\"125\"/><line x1=\"450\" y1=\"185\" x2=\"450\" y2=\"125\"/><line x1=\"500\" y1=\"185\" x2=\"500\" y2=\"125\"/></g><text x=\"335\" y=\"74\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2A₀</text><text x=\"340\" y=\"129\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A₀</text><text x=\"450\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t₀</text><text x=\"500\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2t₀</text><text x=\"452\" y=\"222\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">(b)</text></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-10",
+   "no": "10",
+   "options": [
+    "A. $0\\sim\\dfrac{t_0}{2}$",
+    "B. $\\dfrac{t_0}{2}\\sim t_0$",
+    "C. $t_0\\sim\\dfrac{3t_0}{2}$",
+    "D. $\\dfrac{3t_0}{2}\\sim2t_0$"
+   ],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第二题第6小题",
+   "stem": "二、周期运动（17分）情境：如图（a）所示，一质量为$m$的小球在竖直平面内沿逆时针方向做匀速圆周运动，$O$为圆心，圆轨迹上$A$、$C$为最高和最低点，$B$、$D$与$O$等高（$B$在左、$D$在右）。一束水平的平行光沿着圆轨迹平面方向照射小球，在不远处的竖直光屏上可见到小球的影子。在光屏上以竖直向上为正方向建立$y$轴，小球影子的位置坐标$y$随时间$t$变化的关系图线如图（b）所示：$y$在$0$到$2A_0$之间变化，$t=0$时$y=A_0$且增大，$t=t_0$时$y=A_0$且减小，$t=2t_0$时$y=A_0$且增大。$P$点位于圆轨迹左侧的平行光一侧。6．若用声源替代小球，声源持续发出声波，频率为$f_0$，现使声源的影子仍然按照如图（b）所示的方式运动，若接收器固定在图中的$P$处，则其接收到声波频率大于$f_0$的时间段是____。（多选）",
+   "subject": "物理",
+   "tags": [
+    "多普勒效应"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "正弦交变电流最大值与有效值关系$U_{\\mathrm{m}}=\\sqrt{2}U$。",
+   "answer": "$\\sqrt{2}U$",
+   "checkpointTags": [
+    "有效值的定义",
+    "有效值的计算"
+   ],
+   "id": "mock-xhs20-phys-hongkou-g3-2026-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 2,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第三题第1小题",
+   "stem": "三、充电驿站（10分）情境：充电驿站将电网中的交流电转化为直流电给若干快充桩供电。1．若电网输入的是有效值为$U$的正弦交变电流，则输入电压最大值为____。",
+   "subject": "物理",
+   "tags": [
+    "交流电有效值"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "一个周期$2T$内电流平方的平均值为$\\dfrac{1}{2T}\\int_0^T I_{\\mathrm{m}}^2\\sin^2\\dfrac{\\pi t}{T}\\,\\mathrm{d}t=\\dfrac{I_{\\mathrm{m}}^2}{4}$，有效值为$\\dfrac{I_{\\mathrm{m}}}{2}$。",
+   "answer": "$\\dfrac{I_{\\mathrm{m}}}{2}$",
+   "checkpointTags": [
+    "有效值的计算",
+    "有效值的定义"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 215\" width=\"380\" height=\"215\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><line x1=\"70\" y1=\"175\" x2=\"360\" y2=\"175\"/><polyline points=\"352,171 360,175 352,179\"/><line x1=\"70\" y1=\"175\" x2=\"70\" y2=\"30\"/><polyline points=\"66,38 70,30 74,38\"/><text x=\"356\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"84\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">i</text><path d=\"M70,175 Q105,55 140,175 L210,175 Q245,55 280,175\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"70\" y1=\"72\" x2=\"245\" y2=\"72\"/><line x1=\"140\" y1=\"175\" x2=\"140\" y2=\"150\"/><line x1=\"210\" y1=\"175\" x2=\"210\" y2=\"150\"/><line x1=\"280\" y1=\"175\" x2=\"280\" y2=\"150\"/></g><text x=\"45\" y=\"76\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Im</text><text x=\"140\" y=\"195\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">T</text><text x=\"210\" y=\"195\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2T</text><text x=\"280\" y=\"195\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">3T</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 215\" width=\"380\" height=\"215\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><line x1=\"70\" y1=\"175\" x2=\"360\" y2=\"175\"/><polyline points=\"352,171 360,175 352,179\"/><line x1=\"70\" y1=\"175\" x2=\"70\" y2=\"30\"/><polyline points=\"66,38 70,30 74,38\"/><text x=\"356\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"84\" y=\"36\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">i</text><path d=\"M70,175 Q105,55 140,175 L210,175 Q245,55 280,175\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"70\" y1=\"72\" x2=\"245\" y2=\"72\"/><line x1=\"140\" y1=\"175\" x2=\"140\" y2=\"150\"/><line x1=\"210\" y1=\"175\" x2=\"210\" y2=\"150\"/><line x1=\"280\" y1=\"175\" x2=\"280\" y2=\"150\"/></g><text x=\"45\" y=\"76\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Im</text><text x=\"140\" y=\"195\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">T</text><text x=\"210\" y=\"195\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">2T</text><text x=\"280\" y=\"195\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">3T</text></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第三题第2小题",
+   "stem": "三、充电驿站（10分）情境：充电驿站将电网中的交流电转化为直流电给若干快充桩供电。2．如图是某快充桩的输入电流$i$随时间$t$的周期性变化规律图线，$0\\sim T$时间内电流变化符合正弦函数规律，峰值为$I_{\\mathrm{m}}$，$T\\sim2T$时间内电流为0，之后为下一周期，则该电流的有效值为____。",
+   "subject": "物理",
+   "tags": [
+    "有效值计算"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "温度升高$R_T$减小，外电路总电阻减小、总电流增大，路端电压减小，A错误；$R_1$功率$\\dfrac{U^2}{R_1}$减小，D错误。电源输出功率在外电阻等于内阻时最大，不一定增大，B错误。$R_T$减小使$L$所在支路电流增大，灯变亮，C正确。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "路端电压 U=E−Ir 与外电阻的函数关系",
+    "热敏电阻与金属热电阻",
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 205\" width=\"370\" height=\"205\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><line x1=\"80\" y1=\"77\" x2=\"80\" y2=\"101\"/><line x1=\"64\" y1=\"101\" x2=\"96\" y2=\"101\"/><line x1=\"73\" y1=\"109\" x2=\"87\" y2=\"109\"/><line x1=\"80\" y1=\"109\" x2=\"80\" y2=\"133\"/><text x=\"54\" y=\"110\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><text x=\"62\" y=\"132\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">r</text><line x1=\"80\" y1=\"77\" x2=\"80\" y2=\"50\"/><line x1=\"80\" y1=\"50\" x2=\"300\" y2=\"50\"/><line x1=\"80\" y1=\"133\" x2=\"80\" y2=\"175\"/><line x1=\"80\" y1=\"175\" x2=\"300\" y2=\"175\"/><path d=\"M80,150 L105,128\" fill=\"none\"/><circle cx=\"80\" cy=\"150\" r=\"3\" fill=\"black\"/><text x=\"58\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><polyline points=\"150,70 143,74.0 157,82.0 143,90.0 157,98.0 143,106.0 157,114.0 150,118\"/><text x=\"172\" y=\"105\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₁</text><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"70\"/><line x1=\"150\" y1=\"118\" x2=\"150\" y2=\"175\"/><polyline points=\"205,50 209.0,43 217.0,57 225.0,43 233.0,57 241.0,43 249.0,57 253,50\"/><text x=\"229\" y=\"38\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R_T</text><path d=\"M218,64 L242,42\" fill=\"none\"/><polyline points=\"235,41 243,41 241,49\"/><line x1=\"253\" y1=\"50\" x2=\"300\" y2=\"50\"/><line x1=\"300\" y1=\"50\" x2=\"300\" y2=\"92\"/><circle cx=\"300\" cy=\"112\" r=\"20\" fill=\"white\"/><path d=\"M288,100 L312,124 M312,100 L288,124\" fill=\"none\"/><text x=\"332\" y=\"117\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">L</text><line x1=\"300\" y1=\"132\" x2=\"300\" y2=\"175\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 205\" width=\"370\" height=\"205\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><line x1=\"80\" y1=\"77\" x2=\"80\" y2=\"101\"/><line x1=\"64\" y1=\"101\" x2=\"96\" y2=\"101\"/><line x1=\"73\" y1=\"109\" x2=\"87\" y2=\"109\"/><line x1=\"80\" y1=\"109\" x2=\"80\" y2=\"133\"/><text x=\"54\" y=\"110\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><text x=\"62\" y=\"132\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">r</text><line x1=\"80\" y1=\"77\" x2=\"80\" y2=\"50\"/><line x1=\"80\" y1=\"50\" x2=\"300\" y2=\"50\"/><line x1=\"80\" y1=\"133\" x2=\"80\" y2=\"175\"/><line x1=\"80\" y1=\"175\" x2=\"300\" y2=\"175\"/><path d=\"M80,150 L105,128\" fill=\"none\"/><circle cx=\"80\" cy=\"150\" r=\"3\" fill=\"black\"/><text x=\"58\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><polyline points=\"150,70 143,74.0 157,82.0 143,90.0 157,98.0 143,106.0 157,114.0 150,118\"/><text x=\"172\" y=\"105\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₁</text><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"70\"/><line x1=\"150\" y1=\"118\" x2=\"150\" y2=\"175\"/><polyline points=\"205,50 209.0,43 217.0,57 225.0,43 233.0,57 241.0,43 249.0,57 253,50\"/><text x=\"229\" y=\"38\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R_T</text><path d=\"M218,64 L242,42\" fill=\"none\"/><polyline points=\"235,41 243,41 241,49\"/><line x1=\"253\" y1=\"50\" x2=\"300\" y2=\"50\"/><line x1=\"300\" y1=\"50\" x2=\"300\" y2=\"92\"/><circle cx=\"300\" cy=\"112\" r=\"20\" fill=\"white\"/><path d=\"M288,100 L312,124 M312,100 L288,124\" fill=\"none\"/><text x=\"332\" y=\"117\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">L</text><line x1=\"300\" y1=\"132\" x2=\"300\" y2=\"175\"/></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-13",
+   "no": "13",
+   "options": [
+    "A. 电路的路端电压增大",
+    "B. 电源的输出功率一定增大",
+    "C. 预警指示灯$L$的亮度变亮",
+    "D. 定值电阻$R_1$消耗的功率增大"
+   ],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第三题第3小题",
+   "stem": "三、充电驿站（10分）情境：充电驿站将电网中的交流电转化为直流电给若干快充桩供电。3．充电桩过温预警电路如图所示，电源电动势为$E$、内阻为$r$，$L$为预警指示灯，$R_1$为定值电阻，$R_T$为热敏电阻（温度越高，阻值越小）。电路结构为：$R_1$直接并联在电源两端，$R_T$与$L$串联后也并联在电源两端。当温度升高时____。",
+   "subject": "物理",
+   "tags": [
+    "闭合电路动态分析",
+    "热敏电阻"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "线缆平衡，$B$点作用力与$A$点作用力和重力的合力等大反向：水平分量$F\\cos45^\\circ\\approx19.9\\,\\mathrm{N}$，竖直分量$30.0\\,\\mathrm{N}-F\\sin45^\\circ\\approx10.1\\,\\mathrm{N}$，大小$\\sqrt{19.9^2+10.1^2}\\,\\mathrm{N}\\approx22.3\\,\\mathrm{N}$。",
+   "answer": "22.3",
+   "checkpointTags": [
+    "三力平衡的解法（合成法、分解法、封闭三角形法）",
+    "共点力与平衡状态、平衡条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 225\" width=\"380\" height=\"225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><rect x=\"45\" y=\"45\" width=\"70\" height=\"150\"/><path d=\"M60,70 L100,70 M60,82 L100,82\" fill=\"none\"/><path d=\"M72,150 l10,-14 l-8,16 l12,-4\" fill=\"none\"/><circle cx=\"128\" cy=\"105\" r=\"5\" fill=\"black\"/><text x=\"140\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><path d=\"M128,105 Q210,205 305,150\" fill=\"none\"/><circle cx=\"312\" cy=\"148\" r=\"7\" fill=\"none\"/><text x=\"328\" y=\"145\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><path d=\"M128,105 L88,65\" fill=\"none\"/><polyline points=\"96,64 86,63 90,73\"/><text x=\"82\" y=\"58\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">F</text><g stroke-dasharray=\"5 4\"><line x1=\"128\" y1=\"105\" x2=\"185\" y2=\"105\"/></g><path d=\"M155,105 A27,27 0 0 0 147,86\" fill=\"none\"/><text x=\"168\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">θ=45°</text><line x1=\"30\" y1=\"198\" x2=\"360\" y2=\"198\"/><path d=\"M330,198 q-5,-55 -55,-62 q-45,-6 -62,18 q-35,-8 -48,20 l-8,24 Z\" fill=\"none\"/><circle cx=\"255\" cy=\"198\" r=\"16\" fill=\"none\"/><circle cx=\"330\" cy=\"198\" r=\"16\" fill=\"none\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 225\" width=\"380\" height=\"225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><rect x=\"45\" y=\"45\" width=\"70\" height=\"150\"/><path d=\"M60,70 L100,70 M60,82 L100,82\" fill=\"none\"/><path d=\"M72,150 l10,-14 l-8,16 l12,-4\" fill=\"none\"/><circle cx=\"128\" cy=\"105\" r=\"5\" fill=\"black\"/><text x=\"140\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><path d=\"M128,105 Q210,205 305,150\" fill=\"none\"/><circle cx=\"312\" cy=\"148\" r=\"7\" fill=\"none\"/><text x=\"328\" y=\"145\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><path d=\"M128,105 L88,65\" fill=\"none\"/><polyline points=\"96,64 86,63 90,73\"/><text x=\"82\" y=\"58\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">F</text><g stroke-dasharray=\"5 4\"><line x1=\"128\" y1=\"105\" x2=\"185\" y2=\"105\"/></g><path d=\"M155,105 A27,27 0 0 0 147,86\" fill=\"none\"/><text x=\"168\" y=\"92\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">θ=45°</text><line x1=\"30\" y1=\"198\" x2=\"360\" y2=\"198\"/><path d=\"M330,198 q-5,-55 -55,-62 q-45,-6 -62,18 q-35,-8 -48,20 l-8,24 Z\" fill=\"none\"/><circle cx=\"255\" cy=\"198\" r=\"16\" fill=\"none\"/><circle cx=\"330\" cy=\"198\" r=\"16\" fill=\"none\"/></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 2,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第三题第4小题",
+   "stem": "三、充电驿站（10分）情境：充电驿站将电网中的交流电转化为直流电给若干快充桩供电。4．如图，一段充电线缆静止悬挂于$A$、$B$两点之间，已知这段线缆所受重力为$30.0\\,\\mathrm{N}$，$A$点受力大小为$F=28.2\\,\\mathrm{N}$，与水平方向成$\\theta=45^\\circ$（方向斜向上），则线缆在$B$点受力大小为____$\\mathrm{N}$。（保留三位有效数字）",
+   "subject": "物理",
+   "tags": [
+    "共点力平衡",
+    "力的合成"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "由$C=\\dfrac{Q}{U}$及$1\\,\\mathrm{V}=1\\,\\mathrm{kg\\cdot m^2\\cdot s^{-3}\\cdot A^{-1}}$、$1\\,\\mathrm{C}=1\\,\\mathrm{A\\cdot s}$，得电容单位为$\\mathrm{s^4\\cdot A^2\\cdot kg^{-1}\\cdot m^{-2}}$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "电容的单位法拉与常用换算",
+    "单位制与基本单位、导出单位"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 310\" width=\"370\" height=\"310\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><polyline points=\"90,42 94.0,35 102.0,49 110.0,35 118.0,49 126.0,35 134.0,49 138,42\"/><text x=\"114\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₁</text><line x1=\"55\" y1=\"42\" x2=\"90\" y2=\"42\"/><line x1=\"175\" y1=\"14\" x2=\"175\" y2=\"38\"/><line x1=\"159\" y1=\"38\" x2=\"191\" y2=\"38\"/><line x1=\"168\" y1=\"46\" x2=\"182\" y2=\"46\"/><line x1=\"175\" y1=\"46\" x2=\"175\" y2=\"70\"/><text x=\"149\" y=\"47\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><line x1=\"138\" y1=\"42\" x2=\"175\" y2=\"42\"/><line x1=\"175\" y1=\"70\" x2=\"175\" y2=\"42\"/><path d=\"M215,42 L245,25\" fill=\"none\"/><circle cx=\"215\" cy=\"42\" r=\"3\" fill=\"black\"/><circle cx=\"252\" cy=\"42\" r=\"3\" fill=\"black\"/><line x1=\"252\" y1=\"42\" x2=\"320\" y2=\"42\"/><text x=\"235\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><text x=\"195\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">r</text><line x1=\"55\" y1=\"42\" x2=\"55\" y2=\"150\"/><line x1=\"320\" y1=\"42\" x2=\"320\" y2=\"105\"/><polyline points=\"150,105 154.0,98 162.0,112 170.0,98 178.0,112 186.0,98 194.0,112 198,105\"/><text x=\"174\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₂</text><path d=\"M165,119 L189,97\" fill=\"none\"/><line x1=\"55\" y1=\"105\" x2=\"150\" y2=\"105\"/><line x1=\"198\" y1=\"105\" x2=\"320\" y2=\"105\"/><line x1=\"185\" y1=\"105\" x2=\"185\" y2=\"128\"/><path d=\"M168,128 L202,128 L196,145 L174,145 Z\" fill=\"none\"/><text x=\"212\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><line x1=\"150\" y1=\"165\" x2=\"150\" y2=\"215\"/><line x1=\"225\" y1=\"165\" x2=\"225\" y2=\"215\"/><text x=\"132\" y=\"195\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"205\" y=\"158\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"205\" y=\"222\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">c</text><g stroke-dasharray=\"5 4\"><path d=\"M185,150 Q180,190 168,220 Q150,255 105,278\" fill=\"none\"/></g><text x=\"215\" y=\"255\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">带电颗粒 A 的轨迹</text><line x1=\"55\" y1=\"282\" x2=\"320\" y2=\"282\"/><line x1=\"70\" y1=\"282\" x2=\"62\" y2=\"294\"/><line x1=\"94\" y1=\"282\" x2=\"86\" y2=\"294\"/><line x1=\"118\" y1=\"282\" x2=\"110\" y2=\"294\"/><line x1=\"142\" y1=\"282\" x2=\"134\" y2=\"294\"/><line x1=\"166\" y1=\"282\" x2=\"158\" y2=\"294\"/><line x1=\"190\" y1=\"282\" x2=\"182\" y2=\"294\"/><line x1=\"214\" y1=\"282\" x2=\"206\" y2=\"294\"/><line x1=\"238\" y1=\"282\" x2=\"230\" y2=\"294\"/><line x1=\"262\" y1=\"282\" x2=\"254\" y2=\"294\"/><line x1=\"286\" y1=\"282\" x2=\"278\" y2=\"294\"/><circle cx=\"105\" cy=\"278\" r=\"4\" fill=\"black\"/><text x=\"92\" y=\"270\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">d</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 310\" width=\"370\" height=\"310\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><polyline points=\"90,42 94.0,35 102.0,49 110.0,35 118.0,49 126.0,35 134.0,49 138,42\"/><text x=\"114\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₁</text><line x1=\"55\" y1=\"42\" x2=\"90\" y2=\"42\"/><line x1=\"175\" y1=\"14\" x2=\"175\" y2=\"38\"/><line x1=\"159\" y1=\"38\" x2=\"191\" y2=\"38\"/><line x1=\"168\" y1=\"46\" x2=\"182\" y2=\"46\"/><line x1=\"175\" y1=\"46\" x2=\"175\" y2=\"70\"/><text x=\"149\" y=\"47\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><line x1=\"138\" y1=\"42\" x2=\"175\" y2=\"42\"/><line x1=\"175\" y1=\"70\" x2=\"175\" y2=\"42\"/><path d=\"M215,42 L245,25\" fill=\"none\"/><circle cx=\"215\" cy=\"42\" r=\"3\" fill=\"black\"/><circle cx=\"252\" cy=\"42\" r=\"3\" fill=\"black\"/><line x1=\"252\" y1=\"42\" x2=\"320\" y2=\"42\"/><text x=\"235\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><text x=\"195\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">r</text><line x1=\"55\" y1=\"42\" x2=\"55\" y2=\"150\"/><line x1=\"320\" y1=\"42\" x2=\"320\" y2=\"105\"/><polyline points=\"150,105 154.0,98 162.0,112 170.0,98 178.0,112 186.0,98 194.0,112 198,105\"/><text x=\"174\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₂</text><path d=\"M165,119 L189,97\" fill=\"none\"/><line x1=\"55\" y1=\"105\" x2=\"150\" y2=\"105\"/><line x1=\"198\" y1=\"105\" x2=\"320\" y2=\"105\"/><line x1=\"185\" y1=\"105\" x2=\"185\" y2=\"128\"/><path d=\"M168,128 L202,128 L196,145 L174,145 Z\" fill=\"none\"/><text x=\"212\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><line x1=\"150\" y1=\"165\" x2=\"150\" y2=\"215\"/><line x1=\"225\" y1=\"165\" x2=\"225\" y2=\"215\"/><text x=\"132\" y=\"195\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"205\" y=\"158\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"205\" y=\"222\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">c</text><g stroke-dasharray=\"5 4\"><path d=\"M185,150 Q180,190 168,220 Q150,255 105,278\" fill=\"none\"/></g><text x=\"215\" y=\"255\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">带电颗粒 A 的轨迹</text><line x1=\"55\" y1=\"282\" x2=\"320\" y2=\"282\"/><line x1=\"70\" y1=\"282\" x2=\"62\" y2=\"294\"/><line x1=\"94\" y1=\"282\" x2=\"86\" y2=\"294\"/><line x1=\"118\" y1=\"282\" x2=\"110\" y2=\"294\"/><line x1=\"142\" y1=\"282\" x2=\"134\" y2=\"294\"/><line x1=\"166\" y1=\"282\" x2=\"158\" y2=\"294\"/><line x1=\"190\" y1=\"282\" x2=\"182\" y2=\"294\"/><line x1=\"214\" y1=\"282\" x2=\"206\" y2=\"294\"/><line x1=\"238\" y1=\"282\" x2=\"230\" y2=\"294\"/><line x1=\"262\" y1=\"282\" x2=\"254\" y2=\"294\"/><line x1=\"286\" y1=\"282\" x2=\"278\" y2=\"294\"/><circle cx=\"105\" cy=\"278\" r=\"4\" fill=\"black\"/><text x=\"92\" y=\"270\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">d</text></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-15",
+   "no": "15",
+   "options": [
+    "A. $\\mathrm{C\\cdot V^{-1}}$",
+    "B. $\\mathrm{kg\\cdot m^2\\cdot s^{-4}\\cdot A^{-2}}$",
+    "C. $\\mathrm{V\\cdot C^{-1}}$",
+    "D. $\\mathrm{s^4\\cdot A^2\\cdot kg^{-1}\\cdot m^{-2}}$"
+   ],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第四题第1小题",
+   "stem": "四、静电分选装置（19分）情境：可用于分选带电颗粒的平行板式高压静电分选装置，其简化原理图如图所示，$R_1$、$R_2$为可调电阻，$C$为平行板电容器。颗粒$A$带电后，在重力作用下由$a$点静止下落，从$b$点进入竖直放置的电容器$C$后经$c$点穿出，最终落到水平地面上的$d$点。（不考虑电容器的边缘效应和带电颗粒所受的空气阻力）1．电容的单位用国际单位制的基本单位可表示为____。",
+   "subject": "物理",
+   "tags": [
+    "电容单位",
+    "单位制"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "充电结束时电容器电压等于$R_2$两端电压$U=E\\cdot\\dfrac{R_2}{R_1+r+R_2}=\\dfrac{E}{2}$；充电电流逐渐减小，电压升高先快后慢。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "电容器的结构与充电、放电过程",
+    "部分电路欧姆定律及其适用条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 325\" width=\"370\" height=\"325\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><line x1=\"45\" y1=\"150\" x2=\"165\" y2=\"150\"/><polyline points=\"157,146 165,150 157,154\"/><line x1=\"45\" y1=\"150\" x2=\"45\" y2=\"25\"/><polyline points=\"41,33 45,25 49,33\"/><text x=\"161\" y=\"170\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"59\" y=\"31\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">U</text><path d=\"M45,150 Q80,55 160,48\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"45\" y1=\"48\" x2=\"160\" y2=\"48\"/><line x1=\"45\" y1=\"99\" x2=\"120\" y2=\"99\"/></g><text x=\"25\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><text x=\"18\" y=\"103\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E/2</text><text x=\"105\" y=\"172\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><line x1=\"215\" y1=\"150\" x2=\"335\" y2=\"150\"/><polyline points=\"327,146 335,150 327,154\"/><line x1=\"215\" y1=\"150\" x2=\"215\" y2=\"25\"/><polyline points=\"211,33 215,25 219,33\"/><text x=\"331\" y=\"170\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"229\" y=\"31\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">U</text><path d=\"M215,150 Q250,105 330,99\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"215\" y1=\"99\" x2=\"330\" y2=\"99\"/></g><text x=\"195\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><text x=\"188\" y=\"103\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E/2</text><text x=\"275\" y=\"172\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><line x1=\"45\" y1=\"285\" x2=\"165\" y2=\"285\"/><polyline points=\"157,281 165,285 157,289\"/><line x1=\"45\" y1=\"285\" x2=\"45\" y2=\"185\"/><polyline points=\"41,193 45,185 49,193\"/><text x=\"161\" y=\"305\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"59\" y=\"191\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">U</text><path d=\"M45,285 Q130,282 160,195\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"45\" y1=\"195\" x2=\"160\" y2=\"195\"/></g><text x=\"25\" y=\"199\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><text x=\"105\" y=\"307\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><line x1=\"215\" y1=\"285\" x2=\"335\" y2=\"285\"/><polyline points=\"327,281 335,285 327,289\"/><line x1=\"215\" y1=\"285\" x2=\"215\" y2=\"185\"/><polyline points=\"211,193 215,185 219,193\"/><text x=\"331\" y=\"305\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"229\" y=\"191\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">U</text><path d=\"M215,285 Q300,282 330,240\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"215\" y1=\"240\" x2=\"330\" y2=\"240\"/></g><text x=\"195\" y=\"199\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><text x=\"275\" y=\"307\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 325\" width=\"370\" height=\"325\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><line x1=\"45\" y1=\"150\" x2=\"165\" y2=\"150\"/><polyline points=\"157,146 165,150 157,154\"/><line x1=\"45\" y1=\"150\" x2=\"45\" y2=\"25\"/><polyline points=\"41,33 45,25 49,33\"/><text x=\"161\" y=\"170\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"59\" y=\"31\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">U</text><path d=\"M45,150 Q80,55 160,48\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"45\" y1=\"48\" x2=\"160\" y2=\"48\"/><line x1=\"45\" y1=\"99\" x2=\"120\" y2=\"99\"/></g><text x=\"25\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><text x=\"18\" y=\"103\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E/2</text><text x=\"105\" y=\"172\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><line x1=\"215\" y1=\"150\" x2=\"335\" y2=\"150\"/><polyline points=\"327,146 335,150 327,154\"/><line x1=\"215\" y1=\"150\" x2=\"215\" y2=\"25\"/><polyline points=\"211,33 215,25 219,33\"/><text x=\"331\" y=\"170\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"229\" y=\"31\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">U</text><path d=\"M215,150 Q250,105 330,99\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"215\" y1=\"99\" x2=\"330\" y2=\"99\"/></g><text x=\"195\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><text x=\"188\" y=\"103\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E/2</text><text x=\"275\" y=\"172\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><line x1=\"45\" y1=\"285\" x2=\"165\" y2=\"285\"/><polyline points=\"157,281 165,285 157,289\"/><line x1=\"45\" y1=\"285\" x2=\"45\" y2=\"185\"/><polyline points=\"41,193 45,185 49,193\"/><text x=\"161\" y=\"305\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"59\" y=\"191\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">U</text><path d=\"M45,285 Q130,282 160,195\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"45\" y1=\"195\" x2=\"160\" y2=\"195\"/></g><text x=\"25\" y=\"199\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><text x=\"105\" y=\"307\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><line x1=\"215\" y1=\"285\" x2=\"335\" y2=\"285\"/><polyline points=\"327,281 335,285 327,289\"/><line x1=\"215\" y1=\"285\" x2=\"215\" y2=\"185\"/><polyline points=\"211,193 215,185 219,193\"/><text x=\"331\" y=\"305\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">t</text><text x=\"229\" y=\"191\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">U</text><path d=\"M215,285 Q300,282 330,240\" fill=\"none\"/><g stroke-dasharray=\"4 4\"><line x1=\"215\" y1=\"240\" x2=\"330\" y2=\"240\"/></g><text x=\"195\" y=\"199\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><text x=\"275\" y=\"307\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">D</text></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-16",
+   "no": "16",
+   "options": [
+    "A. 趋于$E$，先快后慢",
+    "B. 趋于$\\dfrac{E}{2}$，先快后慢",
+    "C. 趋于$E$，先慢后快",
+    "D. 趋于$\\dfrac{E}{2}$，先慢后快"
+   ],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第四题第2小题",
+   "stem": "四、静电分选装置（19分）情境：可用于分选带电颗粒的平行板式高压静电分选装置，其简化原理图如图所示，$R_1$、$R_2$为可调电阻，$C$为平行板电容器。颗粒$A$带电后，在重力作用下由$a$点静止下落，从$b$点进入竖直放置的电容器$C$后经$c$点穿出，最终落到水平地面上的$d$点。（不考虑电容器的边缘效应和带电颗粒所受的空气阻力）2．若电源电动势为$E$，内阻为$r$，可调电阻大小分别为$R_1=r$、$R_2=2r$，闭合开关$S$，在电容器的充电过程中，电容器两极板间的电压$U$随时间$t$的变化关系可能为____。（电路结构：$R_1$与电源、开关串联，$R_2$与电容器$C$并联；图示选项A趋于$E$且先快后慢，B趋于$\\dfrac{E}{2}$且先快后慢，C趋于$E$且先慢后快，D趋于$\\dfrac{E}{2}$且先慢后快。）",
+   "subject": "物理",
+   "tags": [
+    "电容器充电",
+    "串并联电路"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "电容定义式$C=\\dfrac{Q}{U}$，匀强电场场强$E=\\dfrac{U}{L}$。",
+   "answer": "$\\dfrac{Q}{U}$；$\\dfrac{U}{L}$",
+   "checkpointTags": [
+    "电容的定义式 C=Q/U 与比值定义法辨析",
+    "用 U=Ed 求匀强电场场强"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 310\" width=\"370\" height=\"310\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><polyline points=\"90,42 94.0,35 102.0,49 110.0,35 118.0,49 126.0,35 134.0,49 138,42\"/><text x=\"114\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₁</text><line x1=\"55\" y1=\"42\" x2=\"90\" y2=\"42\"/><line x1=\"175\" y1=\"14\" x2=\"175\" y2=\"38\"/><line x1=\"159\" y1=\"38\" x2=\"191\" y2=\"38\"/><line x1=\"168\" y1=\"46\" x2=\"182\" y2=\"46\"/><line x1=\"175\" y1=\"46\" x2=\"175\" y2=\"70\"/><text x=\"149\" y=\"47\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><line x1=\"138\" y1=\"42\" x2=\"175\" y2=\"42\"/><line x1=\"175\" y1=\"70\" x2=\"175\" y2=\"42\"/><path d=\"M215,42 L245,25\" fill=\"none\"/><circle cx=\"215\" cy=\"42\" r=\"3\" fill=\"black\"/><circle cx=\"252\" cy=\"42\" r=\"3\" fill=\"black\"/><line x1=\"252\" y1=\"42\" x2=\"320\" y2=\"42\"/><text x=\"235\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><text x=\"195\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">r</text><line x1=\"55\" y1=\"42\" x2=\"55\" y2=\"150\"/><line x1=\"320\" y1=\"42\" x2=\"320\" y2=\"105\"/><polyline points=\"150,105 154.0,98 162.0,112 170.0,98 178.0,112 186.0,98 194.0,112 198,105\"/><text x=\"174\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₂</text><path d=\"M165,119 L189,97\" fill=\"none\"/><line x1=\"55\" y1=\"105\" x2=\"150\" y2=\"105\"/><line x1=\"198\" y1=\"105\" x2=\"320\" y2=\"105\"/><line x1=\"185\" y1=\"105\" x2=\"185\" y2=\"128\"/><path d=\"M168,128 L202,128 L196,145 L174,145 Z\" fill=\"none\"/><text x=\"212\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><line x1=\"150\" y1=\"165\" x2=\"150\" y2=\"215\"/><line x1=\"225\" y1=\"165\" x2=\"225\" y2=\"215\"/><text x=\"132\" y=\"195\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"205\" y=\"158\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"205\" y=\"222\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">c</text><g stroke-dasharray=\"5 4\"><path d=\"M185,150 Q180,190 168,220 Q150,255 105,278\" fill=\"none\"/></g><text x=\"215\" y=\"255\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">带电颗粒 A 的轨迹</text><line x1=\"55\" y1=\"282\" x2=\"320\" y2=\"282\"/><line x1=\"70\" y1=\"282\" x2=\"62\" y2=\"294\"/><line x1=\"94\" y1=\"282\" x2=\"86\" y2=\"294\"/><line x1=\"118\" y1=\"282\" x2=\"110\" y2=\"294\"/><line x1=\"142\" y1=\"282\" x2=\"134\" y2=\"294\"/><line x1=\"166\" y1=\"282\" x2=\"158\" y2=\"294\"/><line x1=\"190\" y1=\"282\" x2=\"182\" y2=\"294\"/><line x1=\"214\" y1=\"282\" x2=\"206\" y2=\"294\"/><line x1=\"238\" y1=\"282\" x2=\"230\" y2=\"294\"/><line x1=\"262\" y1=\"282\" x2=\"254\" y2=\"294\"/><line x1=\"286\" y1=\"282\" x2=\"278\" y2=\"294\"/><circle cx=\"105\" cy=\"278\" r=\"4\" fill=\"black\"/><text x=\"92\" y=\"270\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">d</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 310\" width=\"370\" height=\"310\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><polyline points=\"90,42 94.0,35 102.0,49 110.0,35 118.0,49 126.0,35 134.0,49 138,42\"/><text x=\"114\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₁</text><line x1=\"55\" y1=\"42\" x2=\"90\" y2=\"42\"/><line x1=\"175\" y1=\"14\" x2=\"175\" y2=\"38\"/><line x1=\"159\" y1=\"38\" x2=\"191\" y2=\"38\"/><line x1=\"168\" y1=\"46\" x2=\"182\" y2=\"46\"/><line x1=\"175\" y1=\"46\" x2=\"175\" y2=\"70\"/><text x=\"149\" y=\"47\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><line x1=\"138\" y1=\"42\" x2=\"175\" y2=\"42\"/><line x1=\"175\" y1=\"70\" x2=\"175\" y2=\"42\"/><path d=\"M215,42 L245,25\" fill=\"none\"/><circle cx=\"215\" cy=\"42\" r=\"3\" fill=\"black\"/><circle cx=\"252\" cy=\"42\" r=\"3\" fill=\"black\"/><line x1=\"252\" y1=\"42\" x2=\"320\" y2=\"42\"/><text x=\"235\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><text x=\"195\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">r</text><line x1=\"55\" y1=\"42\" x2=\"55\" y2=\"150\"/><line x1=\"320\" y1=\"42\" x2=\"320\" y2=\"105\"/><polyline points=\"150,105 154.0,98 162.0,112 170.0,98 178.0,112 186.0,98 194.0,112 198,105\"/><text x=\"174\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₂</text><path d=\"M165,119 L189,97\" fill=\"none\"/><line x1=\"55\" y1=\"105\" x2=\"150\" y2=\"105\"/><line x1=\"198\" y1=\"105\" x2=\"320\" y2=\"105\"/><line x1=\"185\" y1=\"105\" x2=\"185\" y2=\"128\"/><path d=\"M168,128 L202,128 L196,145 L174,145 Z\" fill=\"none\"/><text x=\"212\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><line x1=\"150\" y1=\"165\" x2=\"150\" y2=\"215\"/><line x1=\"225\" y1=\"165\" x2=\"225\" y2=\"215\"/><text x=\"132\" y=\"195\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"205\" y=\"158\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"205\" y=\"222\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">c</text><g stroke-dasharray=\"5 4\"><path d=\"M185,150 Q180,190 168,220 Q150,255 105,278\" fill=\"none\"/></g><text x=\"215\" y=\"255\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">带电颗粒 A 的轨迹</text><line x1=\"55\" y1=\"282\" x2=\"320\" y2=\"282\"/><line x1=\"70\" y1=\"282\" x2=\"62\" y2=\"294\"/><line x1=\"94\" y1=\"282\" x2=\"86\" y2=\"294\"/><line x1=\"118\" y1=\"282\" x2=\"110\" y2=\"294\"/><line x1=\"142\" y1=\"282\" x2=\"134\" y2=\"294\"/><line x1=\"166\" y1=\"282\" x2=\"158\" y2=\"294\"/><line x1=\"190\" y1=\"282\" x2=\"182\" y2=\"294\"/><line x1=\"214\" y1=\"282\" x2=\"206\" y2=\"294\"/><line x1=\"238\" y1=\"282\" x2=\"230\" y2=\"294\"/><line x1=\"262\" y1=\"282\" x2=\"254\" y2=\"294\"/><line x1=\"286\" y1=\"282\" x2=\"278\" y2=\"294\"/><circle cx=\"105\" cy=\"278\" r=\"4\" fill=\"black\"/><text x=\"92\" y=\"270\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">d</text></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第四题第3小题（1）",
+   "stem": "四、静电分选装置（19分）情境：可用于分选带电颗粒的平行板式高压静电分选装置，其简化原理图如图所示，$R_1$、$R_2$为可调电阻，$C$为平行板电容器。颗粒$A$带电后，在重力作用下由$a$点静止下落，从$b$点进入竖直放置的电容器$C$后经$c$点穿出，最终落到水平地面上的$d$点。（不考虑电容器的边缘效应和带电颗粒所受的空气阻力）3．已知电容器两极板间的距离为$L$，电压为$U$。（1）若电容器所带电荷量为$Q$，则该电容器的电容$C$为____，两极板间电场的场强为____。",
+   "subject": "物理",
+   "tags": [
+    "电容定义式",
+    "匀强电场"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "竖直方向始终自由落体，累计下落距离依次为$h$、$4h$、$9h$，累计时间之比$1:2:3$，故三阶段时间之比$1:1:1$。",
+   "answer": "$1:1:1$",
+   "checkpointTags": [
+    "自由落体公式与比例规律",
+    "类平抛运动的分解方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 310\" width=\"370\" height=\"310\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><polyline points=\"90,42 94.0,35 102.0,49 110.0,35 118.0,49 126.0,35 134.0,49 138,42\"/><text x=\"114\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₁</text><line x1=\"55\" y1=\"42\" x2=\"90\" y2=\"42\"/><line x1=\"175\" y1=\"14\" x2=\"175\" y2=\"38\"/><line x1=\"159\" y1=\"38\" x2=\"191\" y2=\"38\"/><line x1=\"168\" y1=\"46\" x2=\"182\" y2=\"46\"/><line x1=\"175\" y1=\"46\" x2=\"175\" y2=\"70\"/><text x=\"149\" y=\"47\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><line x1=\"138\" y1=\"42\" x2=\"175\" y2=\"42\"/><line x1=\"175\" y1=\"70\" x2=\"175\" y2=\"42\"/><path d=\"M215,42 L245,25\" fill=\"none\"/><circle cx=\"215\" cy=\"42\" r=\"3\" fill=\"black\"/><circle cx=\"252\" cy=\"42\" r=\"3\" fill=\"black\"/><line x1=\"252\" y1=\"42\" x2=\"320\" y2=\"42\"/><text x=\"235\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><text x=\"195\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">r</text><line x1=\"55\" y1=\"42\" x2=\"55\" y2=\"150\"/><line x1=\"320\" y1=\"42\" x2=\"320\" y2=\"105\"/><polyline points=\"150,105 154.0,98 162.0,112 170.0,98 178.0,112 186.0,98 194.0,112 198,105\"/><text x=\"174\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₂</text><path d=\"M165,119 L189,97\" fill=\"none\"/><line x1=\"55\" y1=\"105\" x2=\"150\" y2=\"105\"/><line x1=\"198\" y1=\"105\" x2=\"320\" y2=\"105\"/><line x1=\"185\" y1=\"105\" x2=\"185\" y2=\"128\"/><path d=\"M168,128 L202,128 L196,145 L174,145 Z\" fill=\"none\"/><text x=\"212\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><line x1=\"150\" y1=\"165\" x2=\"150\" y2=\"215\"/><line x1=\"225\" y1=\"165\" x2=\"225\" y2=\"215\"/><text x=\"132\" y=\"195\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"205\" y=\"158\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"205\" y=\"222\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">c</text><g stroke-dasharray=\"5 4\"><path d=\"M185,150 Q180,190 168,220 Q150,255 105,278\" fill=\"none\"/></g><text x=\"215\" y=\"255\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">带电颗粒 A 的轨迹</text><line x1=\"55\" y1=\"282\" x2=\"320\" y2=\"282\"/><line x1=\"70\" y1=\"282\" x2=\"62\" y2=\"294\"/><line x1=\"94\" y1=\"282\" x2=\"86\" y2=\"294\"/><line x1=\"118\" y1=\"282\" x2=\"110\" y2=\"294\"/><line x1=\"142\" y1=\"282\" x2=\"134\" y2=\"294\"/><line x1=\"166\" y1=\"282\" x2=\"158\" y2=\"294\"/><line x1=\"190\" y1=\"282\" x2=\"182\" y2=\"294\"/><line x1=\"214\" y1=\"282\" x2=\"206\" y2=\"294\"/><line x1=\"238\" y1=\"282\" x2=\"230\" y2=\"294\"/><line x1=\"262\" y1=\"282\" x2=\"254\" y2=\"294\"/><line x1=\"286\" y1=\"282\" x2=\"278\" y2=\"294\"/><circle cx=\"105\" cy=\"278\" r=\"4\" fill=\"black\"/><text x=\"92\" y=\"270\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">d</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 310\" width=\"370\" height=\"310\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><polyline points=\"90,42 94.0,35 102.0,49 110.0,35 118.0,49 126.0,35 134.0,49 138,42\"/><text x=\"114\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₁</text><line x1=\"55\" y1=\"42\" x2=\"90\" y2=\"42\"/><line x1=\"175\" y1=\"14\" x2=\"175\" y2=\"38\"/><line x1=\"159\" y1=\"38\" x2=\"191\" y2=\"38\"/><line x1=\"168\" y1=\"46\" x2=\"182\" y2=\"46\"/><line x1=\"175\" y1=\"46\" x2=\"175\" y2=\"70\"/><text x=\"149\" y=\"47\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><line x1=\"138\" y1=\"42\" x2=\"175\" y2=\"42\"/><line x1=\"175\" y1=\"70\" x2=\"175\" y2=\"42\"/><path d=\"M215,42 L245,25\" fill=\"none\"/><circle cx=\"215\" cy=\"42\" r=\"3\" fill=\"black\"/><circle cx=\"252\" cy=\"42\" r=\"3\" fill=\"black\"/><line x1=\"252\" y1=\"42\" x2=\"320\" y2=\"42\"/><text x=\"235\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><text x=\"195\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">r</text><line x1=\"55\" y1=\"42\" x2=\"55\" y2=\"150\"/><line x1=\"320\" y1=\"42\" x2=\"320\" y2=\"105\"/><polyline points=\"150,105 154.0,98 162.0,112 170.0,98 178.0,112 186.0,98 194.0,112 198,105\"/><text x=\"174\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₂</text><path d=\"M165,119 L189,97\" fill=\"none\"/><line x1=\"55\" y1=\"105\" x2=\"150\" y2=\"105\"/><line x1=\"198\" y1=\"105\" x2=\"320\" y2=\"105\"/><line x1=\"185\" y1=\"105\" x2=\"185\" y2=\"128\"/><path d=\"M168,128 L202,128 L196,145 L174,145 Z\" fill=\"none\"/><text x=\"212\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><line x1=\"150\" y1=\"165\" x2=\"150\" y2=\"215\"/><line x1=\"225\" y1=\"165\" x2=\"225\" y2=\"215\"/><text x=\"132\" y=\"195\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"205\" y=\"158\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"205\" y=\"222\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">c</text><g stroke-dasharray=\"5 4\"><path d=\"M185,150 Q180,190 168,220 Q150,255 105,278\" fill=\"none\"/></g><text x=\"215\" y=\"255\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">带电颗粒 A 的轨迹</text><line x1=\"55\" y1=\"282\" x2=\"320\" y2=\"282\"/><line x1=\"70\" y1=\"282\" x2=\"62\" y2=\"294\"/><line x1=\"94\" y1=\"282\" x2=\"86\" y2=\"294\"/><line x1=\"118\" y1=\"282\" x2=\"110\" y2=\"294\"/><line x1=\"142\" y1=\"282\" x2=\"134\" y2=\"294\"/><line x1=\"166\" y1=\"282\" x2=\"158\" y2=\"294\"/><line x1=\"190\" y1=\"282\" x2=\"182\" y2=\"294\"/><line x1=\"214\" y1=\"282\" x2=\"206\" y2=\"294\"/><line x1=\"238\" y1=\"282\" x2=\"230\" y2=\"294\"/><line x1=\"262\" y1=\"282\" x2=\"254\" y2=\"294\"/><line x1=\"286\" y1=\"282\" x2=\"278\" y2=\"294\"/><circle cx=\"105\" cy=\"278\" r=\"4\" fill=\"black\"/><text x=\"92\" y=\"270\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">d</text></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第四题第3小题（2）①",
+   "stem": "四、静电分选装置（19分）情境：可用于分选带电颗粒的平行板式高压静电分选装置，其简化原理图如图所示，$R_1$、$R_2$为可调电阻，$C$为平行板电容器。颗粒$A$带电后，在重力作用下由$a$点静止下落，从$b$点进入竖直放置的电容器$C$后经$c$点穿出，最终落到水平地面上的$d$点。（不考虑电容器的边缘效应和带电颗粒所受的空气阻力）3．已知电容器两极板间的距离为$L$，电压为$U$。（2）已知$ab$两点间竖直距离为$h$，$bc$两点间竖直距离为$3h$，$cd$两点间竖直距离为$5h$，重力加速度大小为$g$。带电颗粒$A$的质量为$m$，电量为$-q$。①颗粒$A$在下落过程中的三个阶段对应时间之比$t_{ab}:t_{bc}:t_{cd}$为____。",
+   "subject": "物理",
+   "tags": [
+    "自由落体运动"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "设每阶段时间为$t$，由$3h=gt\\cdot t+\\dfrac{1}{2}gt^2$得$t^2=\\dfrac{2h}{g}$。电容器内水平加速度大小$a=\\dfrac{qU}{mL}$，$bc$段水平位移$\\dfrac{1}{2}at^2$，$cd$段以水平速度$at$匀速运动、位移$at^2$，总水平距离$s=\\dfrac{3}{2}at^2=\\dfrac{3qUh}{mgL}$。",
+   "answer": "$\\dfrac{3qUh}{mgL}$",
+   "checkpointTags": [
+    "类平抛运动（恒力下的类平抛）",
+    "电场力与场强的综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 310\" width=\"370\" height=\"310\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><polyline points=\"90,42 94.0,35 102.0,49 110.0,35 118.0,49 126.0,35 134.0,49 138,42\"/><text x=\"114\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₁</text><line x1=\"55\" y1=\"42\" x2=\"90\" y2=\"42\"/><line x1=\"175\" y1=\"14\" x2=\"175\" y2=\"38\"/><line x1=\"159\" y1=\"38\" x2=\"191\" y2=\"38\"/><line x1=\"168\" y1=\"46\" x2=\"182\" y2=\"46\"/><line x1=\"175\" y1=\"46\" x2=\"175\" y2=\"70\"/><text x=\"149\" y=\"47\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><line x1=\"138\" y1=\"42\" x2=\"175\" y2=\"42\"/><line x1=\"175\" y1=\"70\" x2=\"175\" y2=\"42\"/><path d=\"M215,42 L245,25\" fill=\"none\"/><circle cx=\"215\" cy=\"42\" r=\"3\" fill=\"black\"/><circle cx=\"252\" cy=\"42\" r=\"3\" fill=\"black\"/><line x1=\"252\" y1=\"42\" x2=\"320\" y2=\"42\"/><text x=\"235\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><text x=\"195\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">r</text><line x1=\"55\" y1=\"42\" x2=\"55\" y2=\"150\"/><line x1=\"320\" y1=\"42\" x2=\"320\" y2=\"105\"/><polyline points=\"150,105 154.0,98 162.0,112 170.0,98 178.0,112 186.0,98 194.0,112 198,105\"/><text x=\"174\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₂</text><path d=\"M165,119 L189,97\" fill=\"none\"/><line x1=\"55\" y1=\"105\" x2=\"150\" y2=\"105\"/><line x1=\"198\" y1=\"105\" x2=\"320\" y2=\"105\"/><line x1=\"185\" y1=\"105\" x2=\"185\" y2=\"128\"/><path d=\"M168,128 L202,128 L196,145 L174,145 Z\" fill=\"none\"/><text x=\"212\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><line x1=\"150\" y1=\"165\" x2=\"150\" y2=\"215\"/><line x1=\"225\" y1=\"165\" x2=\"225\" y2=\"215\"/><text x=\"132\" y=\"195\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"205\" y=\"158\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"205\" y=\"222\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">c</text><g stroke-dasharray=\"5 4\"><path d=\"M185,150 Q180,190 168,220 Q150,255 105,278\" fill=\"none\"/></g><text x=\"215\" y=\"255\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">带电颗粒 A 的轨迹</text><line x1=\"55\" y1=\"282\" x2=\"320\" y2=\"282\"/><line x1=\"70\" y1=\"282\" x2=\"62\" y2=\"294\"/><line x1=\"94\" y1=\"282\" x2=\"86\" y2=\"294\"/><line x1=\"118\" y1=\"282\" x2=\"110\" y2=\"294\"/><line x1=\"142\" y1=\"282\" x2=\"134\" y2=\"294\"/><line x1=\"166\" y1=\"282\" x2=\"158\" y2=\"294\"/><line x1=\"190\" y1=\"282\" x2=\"182\" y2=\"294\"/><line x1=\"214\" y1=\"282\" x2=\"206\" y2=\"294\"/><line x1=\"238\" y1=\"282\" x2=\"230\" y2=\"294\"/><line x1=\"262\" y1=\"282\" x2=\"254\" y2=\"294\"/><line x1=\"286\" y1=\"282\" x2=\"278\" y2=\"294\"/><circle cx=\"105\" cy=\"278\" r=\"4\" fill=\"black\"/><text x=\"92\" y=\"270\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">d</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 310\" width=\"370\" height=\"310\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><polyline points=\"90,42 94.0,35 102.0,49 110.0,35 118.0,49 126.0,35 134.0,49 138,42\"/><text x=\"114\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₁</text><line x1=\"55\" y1=\"42\" x2=\"90\" y2=\"42\"/><line x1=\"175\" y1=\"14\" x2=\"175\" y2=\"38\"/><line x1=\"159\" y1=\"38\" x2=\"191\" y2=\"38\"/><line x1=\"168\" y1=\"46\" x2=\"182\" y2=\"46\"/><line x1=\"175\" y1=\"46\" x2=\"175\" y2=\"70\"/><text x=\"149\" y=\"47\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><line x1=\"138\" y1=\"42\" x2=\"175\" y2=\"42\"/><line x1=\"175\" y1=\"70\" x2=\"175\" y2=\"42\"/><path d=\"M215,42 L245,25\" fill=\"none\"/><circle cx=\"215\" cy=\"42\" r=\"3\" fill=\"black\"/><circle cx=\"252\" cy=\"42\" r=\"3\" fill=\"black\"/><line x1=\"252\" y1=\"42\" x2=\"320\" y2=\"42\"/><text x=\"235\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><text x=\"195\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">r</text><line x1=\"55\" y1=\"42\" x2=\"55\" y2=\"150\"/><line x1=\"320\" y1=\"42\" x2=\"320\" y2=\"105\"/><polyline points=\"150,105 154.0,98 162.0,112 170.0,98 178.0,112 186.0,98 194.0,112 198,105\"/><text x=\"174\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₂</text><path d=\"M165,119 L189,97\" fill=\"none\"/><line x1=\"55\" y1=\"105\" x2=\"150\" y2=\"105\"/><line x1=\"198\" y1=\"105\" x2=\"320\" y2=\"105\"/><line x1=\"185\" y1=\"105\" x2=\"185\" y2=\"128\"/><path d=\"M168,128 L202,128 L196,145 L174,145 Z\" fill=\"none\"/><text x=\"212\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><line x1=\"150\" y1=\"165\" x2=\"150\" y2=\"215\"/><line x1=\"225\" y1=\"165\" x2=\"225\" y2=\"215\"/><text x=\"132\" y=\"195\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"205\" y=\"158\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"205\" y=\"222\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">c</text><g stroke-dasharray=\"5 4\"><path d=\"M185,150 Q180,190 168,220 Q150,255 105,278\" fill=\"none\"/></g><text x=\"215\" y=\"255\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">带电颗粒 A 的轨迹</text><line x1=\"55\" y1=\"282\" x2=\"320\" y2=\"282\"/><line x1=\"70\" y1=\"282\" x2=\"62\" y2=\"294\"/><line x1=\"94\" y1=\"282\" x2=\"86\" y2=\"294\"/><line x1=\"118\" y1=\"282\" x2=\"110\" y2=\"294\"/><line x1=\"142\" y1=\"282\" x2=\"134\" y2=\"294\"/><line x1=\"166\" y1=\"282\" x2=\"158\" y2=\"294\"/><line x1=\"190\" y1=\"282\" x2=\"182\" y2=\"294\"/><line x1=\"214\" y1=\"282\" x2=\"206\" y2=\"294\"/><line x1=\"238\" y1=\"282\" x2=\"230\" y2=\"294\"/><line x1=\"262\" y1=\"282\" x2=\"254\" y2=\"294\"/><line x1=\"286\" y1=\"282\" x2=\"278\" y2=\"294\"/><circle cx=\"105\" cy=\"278\" r=\"4\" fill=\"black\"/><text x=\"92\" y=\"270\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">d</text></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 4,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第四题第3小题（2）②",
+   "stem": "四、静电分选装置（19分）情境：可用于分选带电颗粒的平行板式高压静电分选装置，其简化原理图如图所示，$R_1$、$R_2$为可调电阻，$C$为平行板电容器。颗粒$A$带电后，在重力作用下由$a$点静止下落，从$b$点进入竖直放置的电容器$C$后经$c$点穿出，最终落到水平地面上的$d$点。（不考虑电容器的边缘效应和带电颗粒所受的空气阻力）3．已知电容器两极板间的距离为$L$，电压为$U$。（2）已知$ab$两点间竖直距离为$h$，$bc$两点间竖直距离为$3h$，$cd$两点间竖直距离为$5h$，重力加速度大小为$g$。带电颗粒$A$的质量为$m$，电量为$-q$。②求颗粒$A$的落地点$d$与$a$点的水平距离$s$。（计算）",
+   "subject": "物理",
+   "tags": [
+    "类平抛运动",
+    "电场力"
+   ],
+   "type": "计算",
+   "year": 2026
+  },
+  {
+   "analysis": "抬高$a$点后颗粒进入电容器时竖直速度更大、穿越时间更短，水平位移更小，静电力做功更少，故$|\\Delta E_{p1}|>|\\Delta E_{p2}|$；$bc$段重力做功相同，动能变化量等于重力与静电力做功之和，故$|\\Delta E_{k1}|>|\\Delta E_{k2}|$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "静电力做功与电势能变化的关系",
+    "动能定理的内容与推导",
+    "电场中的功能关系总结"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 310\" width=\"370\" height=\"310\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><polyline points=\"90,42 94.0,35 102.0,49 110.0,35 118.0,49 126.0,35 134.0,49 138,42\"/><text x=\"114\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₁</text><line x1=\"55\" y1=\"42\" x2=\"90\" y2=\"42\"/><line x1=\"175\" y1=\"14\" x2=\"175\" y2=\"38\"/><line x1=\"159\" y1=\"38\" x2=\"191\" y2=\"38\"/><line x1=\"168\" y1=\"46\" x2=\"182\" y2=\"46\"/><line x1=\"175\" y1=\"46\" x2=\"175\" y2=\"70\"/><text x=\"149\" y=\"47\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><line x1=\"138\" y1=\"42\" x2=\"175\" y2=\"42\"/><line x1=\"175\" y1=\"70\" x2=\"175\" y2=\"42\"/><path d=\"M215,42 L245,25\" fill=\"none\"/><circle cx=\"215\" cy=\"42\" r=\"3\" fill=\"black\"/><circle cx=\"252\" cy=\"42\" r=\"3\" fill=\"black\"/><line x1=\"252\" y1=\"42\" x2=\"320\" y2=\"42\"/><text x=\"235\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><text x=\"195\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">r</text><line x1=\"55\" y1=\"42\" x2=\"55\" y2=\"150\"/><line x1=\"320\" y1=\"42\" x2=\"320\" y2=\"105\"/><polyline points=\"150,105 154.0,98 162.0,112 170.0,98 178.0,112 186.0,98 194.0,112 198,105\"/><text x=\"174\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₂</text><path d=\"M165,119 L189,97\" fill=\"none\"/><line x1=\"55\" y1=\"105\" x2=\"150\" y2=\"105\"/><line x1=\"198\" y1=\"105\" x2=\"320\" y2=\"105\"/><line x1=\"185\" y1=\"105\" x2=\"185\" y2=\"128\"/><path d=\"M168,128 L202,128 L196,145 L174,145 Z\" fill=\"none\"/><text x=\"212\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><line x1=\"150\" y1=\"165\" x2=\"150\" y2=\"215\"/><line x1=\"225\" y1=\"165\" x2=\"225\" y2=\"215\"/><text x=\"132\" y=\"195\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"205\" y=\"158\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"205\" y=\"222\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">c</text><g stroke-dasharray=\"5 4\"><path d=\"M185,150 Q180,190 168,220 Q150,255 105,278\" fill=\"none\"/></g><text x=\"215\" y=\"255\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">带电颗粒 A 的轨迹</text><line x1=\"55\" y1=\"282\" x2=\"320\" y2=\"282\"/><line x1=\"70\" y1=\"282\" x2=\"62\" y2=\"294\"/><line x1=\"94\" y1=\"282\" x2=\"86\" y2=\"294\"/><line x1=\"118\" y1=\"282\" x2=\"110\" y2=\"294\"/><line x1=\"142\" y1=\"282\" x2=\"134\" y2=\"294\"/><line x1=\"166\" y1=\"282\" x2=\"158\" y2=\"294\"/><line x1=\"190\" y1=\"282\" x2=\"182\" y2=\"294\"/><line x1=\"214\" y1=\"282\" x2=\"206\" y2=\"294\"/><line x1=\"238\" y1=\"282\" x2=\"230\" y2=\"294\"/><line x1=\"262\" y1=\"282\" x2=\"254\" y2=\"294\"/><line x1=\"286\" y1=\"282\" x2=\"278\" y2=\"294\"/><circle cx=\"105\" cy=\"278\" r=\"4\" fill=\"black\"/><text x=\"92\" y=\"270\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">d</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 310\" width=\"370\" height=\"310\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><polyline points=\"90,42 94.0,35 102.0,49 110.0,35 118.0,49 126.0,35 134.0,49 138,42\"/><text x=\"114\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₁</text><line x1=\"55\" y1=\"42\" x2=\"90\" y2=\"42\"/><line x1=\"175\" y1=\"14\" x2=\"175\" y2=\"38\"/><line x1=\"159\" y1=\"38\" x2=\"191\" y2=\"38\"/><line x1=\"168\" y1=\"46\" x2=\"182\" y2=\"46\"/><line x1=\"175\" y1=\"46\" x2=\"175\" y2=\"70\"/><text x=\"149\" y=\"47\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">E</text><line x1=\"138\" y1=\"42\" x2=\"175\" y2=\"42\"/><line x1=\"175\" y1=\"70\" x2=\"175\" y2=\"42\"/><path d=\"M215,42 L245,25\" fill=\"none\"/><circle cx=\"215\" cy=\"42\" r=\"3\" fill=\"black\"/><circle cx=\"252\" cy=\"42\" r=\"3\" fill=\"black\"/><line x1=\"252\" y1=\"42\" x2=\"320\" y2=\"42\"/><text x=\"235\" y=\"62\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">S</text><text x=\"195\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">r</text><line x1=\"55\" y1=\"42\" x2=\"55\" y2=\"150\"/><line x1=\"320\" y1=\"42\" x2=\"320\" y2=\"105\"/><polyline points=\"150,105 154.0,98 162.0,112 170.0,98 178.0,112 186.0,98 194.0,112 198,105\"/><text x=\"174\" y=\"93\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₂</text><path d=\"M165,119 L189,97\" fill=\"none\"/><line x1=\"55\" y1=\"105\" x2=\"150\" y2=\"105\"/><line x1=\"198\" y1=\"105\" x2=\"320\" y2=\"105\"/><line x1=\"185\" y1=\"105\" x2=\"185\" y2=\"128\"/><path d=\"M168,128 L202,128 L196,145 L174,145 Z\" fill=\"none\"/><text x=\"212\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a</text><line x1=\"150\" y1=\"165\" x2=\"150\" y2=\"215\"/><line x1=\"225\" y1=\"165\" x2=\"225\" y2=\"215\"/><text x=\"132\" y=\"195\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><text x=\"205\" y=\"158\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b</text><text x=\"205\" y=\"222\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">c</text><g stroke-dasharray=\"5 4\"><path d=\"M185,150 Q180,190 168,220 Q150,255 105,278\" fill=\"none\"/></g><text x=\"215\" y=\"255\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">带电颗粒 A 的轨迹</text><line x1=\"55\" y1=\"282\" x2=\"320\" y2=\"282\"/><line x1=\"70\" y1=\"282\" x2=\"62\" y2=\"294\"/><line x1=\"94\" y1=\"282\" x2=\"86\" y2=\"294\"/><line x1=\"118\" y1=\"282\" x2=\"110\" y2=\"294\"/><line x1=\"142\" y1=\"282\" x2=\"134\" y2=\"294\"/><line x1=\"166\" y1=\"282\" x2=\"158\" y2=\"294\"/><line x1=\"190\" y1=\"282\" x2=\"182\" y2=\"294\"/><line x1=\"214\" y1=\"282\" x2=\"206\" y2=\"294\"/><line x1=\"238\" y1=\"282\" x2=\"230\" y2=\"294\"/><line x1=\"262\" y1=\"282\" x2=\"254\" y2=\"294\"/><line x1=\"286\" y1=\"282\" x2=\"278\" y2=\"294\"/><circle cx=\"105\" cy=\"278\" r=\"4\" fill=\"black\"/><text x=\"92\" y=\"270\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">d</text></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-20",
+   "no": "20",
+   "options": [
+    "A. $|\\Delta E_{p1}|<|\\Delta E_{p2}|$，$|\\Delta E_{k1}|>|\\Delta E_{k2}|$",
+    "B. $|\\Delta E_{p1}|>|\\Delta E_{p2}|$，$|\\Delta E_{k1}|<|\\Delta E_{k2}|$",
+    "C. $|\\Delta E_{p1}|<|\\Delta E_{p2}|$，$|\\Delta E_{k1}|<|\\Delta E_{k2}|$",
+    "D. $|\\Delta E_{p1}|>|\\Delta E_{p2}|$，$|\\Delta E_{k1}|>|\\Delta E_{k2}|$"
+   ],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第四题第3小题（2）③",
+   "stem": "四、静电分选装置（19分）情境：可用于分选带电颗粒的平行板式高压静电分选装置，其简化原理图如图所示，$R_1$、$R_2$为可调电阻，$C$为平行板电容器。颗粒$A$带电后，在重力作用下由$a$点静止下落，从$b$点进入竖直放置的电容器$C$后经$c$点穿出，最终落到水平地面上的$d$点。（不考虑电容器的边缘效应和带电颗粒所受的空气阻力）3．已知电容器两极板间的距离为$L$，电压为$U$。（2）已知$ab$两点间竖直距离为$h$，$bc$两点间竖直距离为$3h$，$cd$两点间竖直距离为$5h$，重力加速度大小为$g$。带电颗粒$A$的质量为$m$，电量为$-q$。③颗粒$A$由$b$运动到$c$的过程中，其电势能变化量的绝对值为$|\\Delta E_{p1}|$，动能变化量的绝对值为$|\\Delta E_{k1}|$；若仅略微抬高$a$点，其他条件均不改变，该颗粒穿越极板间空间的过程中，其电势能变化量的绝对值为$|\\Delta E_{p2}|$，动能变化量的绝对值为$|\\Delta E_{k2}|$，则____。",
+   "subject": "物理",
+   "tags": [
+    "电势能变化",
+    "动能定理"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "洛伦兹力提供向心力$evB=m\\dfrac{v²}{R}$，得$R=\\dfrac{mv}{eB}$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "洛伦兹力的大小",
+    "匀速圆周运动的半径与周期"
+   ],
+   "id": "mock-xhs20-phys-hongkou-g3-2026-21",
+   "no": "21",
+   "options": [
+    "A. $\\dfrac{me}{vB}$",
+    "B. $\\dfrac{mv}{eB}$",
+    "C. $\\dfrac{eB}{mv}$",
+    "D. $\\dfrac{Bv}{me}$"
+   ],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第五题第1小题",
+   "stem": "五、地磁研究（18分）情境：地表$P$处地磁场的水平分量为$B$，竖直分量为0，$P$处附近的地磁场可看作匀强磁场。1．某阴极射线管内竖直射出的电子，其速度大小为$v$，电子质量为$m$，元电荷为$e$，则该电子在竖直平面内做匀速圆周运动的半径$R=$____。（不计电子重力）",
+   "subject": "物理",
+   "tags": [
+    "洛伦兹力",
+    "匀速圆周运动"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "地磁场向北，导体棒东西放置、电流由西向东时安培力竖直向上，可使导体棒离开桌面；南北放置时安培力水平。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "安培力的方向——左手定则",
+    "地磁场的特点"
+   ],
+   "id": "mock-xhs20-phys-hongkou-g3-2026-22",
+   "no": "22",
+   "options": [
+    "A. 东西放置，电流由西向东",
+    "B. 东西放置，电流由东向西",
+    "C. 南北放置，电流由北向南",
+    "D. 南北放置，电流由南向北"
+   ],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第五题第2小题（1）",
+   "stem": "五、地磁研究（18分）情境：地表$P$处地磁场的水平分量为$B$，竖直分量为0，$P$处附近的地磁场可看作匀强磁场。2．若已知$P$处的重力加速度为$g$，地磁场方向由南向北，该处水平桌面上放置有一根硬直金属导体棒，单位长度质量为$m_0$，若尝试用最小电流使其通电后离开水平桌面。（1）导体棒应____。",
+   "subject": "物理",
+   "tags": [
+    "安培力方向",
+    "地磁场"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "恰能离开桌面时安培力等于重力，对单位长度$IB=m_0g$，得$I=\\dfrac{m_0g}{B}$。",
+   "answer": "$\\dfrac{m_0g}{B}$",
+   "checkpointTags": [
+    "安培力的大小",
+    "安培力作用下导体的平衡问题"
+   ],
+   "id": "mock-xhs20-phys-hongkou-g3-2026-23",
+   "no": "23",
+   "options": [],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 2,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第五题第2小题（2）",
+   "stem": "五、地磁研究（18分）情境：地表$P$处地磁场的水平分量为$B$，竖直分量为0，$P$处附近的地磁场可看作匀强磁场。2．若已知$P$处的重力加速度为$g$，地磁场方向由南向北，该处水平桌面上放置有一根硬直金属导体棒，单位长度质量为$m_0$，若尝试用最小电流使其通电后离开水平桌面。（2）最小电流的大小为____。",
+   "subject": "物理",
+   "tags": [
+    "安培力大小"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "滑杆向右切割磁感线，由右手定则感应电动势方向向上，滑杆中电流向上；电流经上方轨道向右流向电流表，再经下方轨道返回，理想电压表支路无电流。",
+   "answer": "滑杆中电流向上；上方轨道中电流向右（流向电流表一侧，电压表一侧无电流）",
+   "checkpointTags": [
+    "楞次定律的内容",
+    "感生电动势与动生电动势"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 225\" width=\"520\" height=\"225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><line x1=\"95\" y1=\"70\" x2=\"430\" y2=\"70\"/><line x1=\"95\" y1=\"150\" x2=\"430\" y2=\"150\"/><circle cx=\"70\" cy=\"110\" r=\"17\" fill=\"white\"/><text x=\"70\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">V</text><circle cx=\"455\" cy=\"110\" r=\"17\" fill=\"white\"/><text x=\"455\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><line x1=\"70\" y1=\"93\" x2=\"70\" y2=\"70\"/><line x1=\"70\" y1=\"70\" x2=\"95\" y2=\"70\"/><line x1=\"70\" y1=\"127\" x2=\"70\" y2=\"150\"/><line x1=\"70\" y1=\"150\" x2=\"95\" y2=\"150\"/><line x1=\"430\" y1=\"70\" x2=\"455\" y2=\"70\"/><line x1=\"455\" y1=\"70\" x2=\"455\" y2=\"93\"/><line x1=\"430\" y1=\"150\" x2=\"455\" y2=\"150\"/><line x1=\"455\" y1=\"150\" x2=\"455\" y2=\"127\"/><line x1=\"270\" y1=\"45\" x2=\"270\" y2=\"175\"/><path d=\"M270,55 L300,55\" fill=\"none\"/><polyline points=\"292,50 302,55 292,60\"/><text x=\"130\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"130\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"172\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"172\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"214\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"214\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"256\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"256\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"298\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"298\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"340\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"340\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"382\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"382\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"45\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">L</text><line x1=\"95\" y1=\"185\" x2=\"430\" y2=\"185\"/><text x=\"262\" y=\"205\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">4L</text><text x=\"262\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">滑杆</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 225\" width=\"520\" height=\"225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><line x1=\"95\" y1=\"70\" x2=\"430\" y2=\"70\"/><line x1=\"95\" y1=\"150\" x2=\"430\" y2=\"150\"/><circle cx=\"70\" cy=\"110\" r=\"17\" fill=\"white\"/><text x=\"70\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">V</text><circle cx=\"455\" cy=\"110\" r=\"17\" fill=\"white\"/><text x=\"455\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><line x1=\"70\" y1=\"93\" x2=\"70\" y2=\"70\"/><line x1=\"70\" y1=\"70\" x2=\"95\" y2=\"70\"/><line x1=\"70\" y1=\"127\" x2=\"70\" y2=\"150\"/><line x1=\"70\" y1=\"150\" x2=\"95\" y2=\"150\"/><line x1=\"430\" y1=\"70\" x2=\"455\" y2=\"70\"/><line x1=\"455\" y1=\"70\" x2=\"455\" y2=\"93\"/><line x1=\"430\" y1=\"150\" x2=\"455\" y2=\"150\"/><line x1=\"455\" y1=\"150\" x2=\"455\" y2=\"127\"/><line x1=\"270\" y1=\"45\" x2=\"270\" y2=\"175\"/><path d=\"M270,55 L300,55\" fill=\"none\"/><polyline points=\"292,50 302,55 292,60\"/><text x=\"130\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"130\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"172\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"172\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"214\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"214\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"256\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"256\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"298\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"298\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"340\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"340\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"382\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"382\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"45\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">L</text><line x1=\"95\" y1=\"185\" x2=\"430\" y2=\"185\"/><text x=\"262\" y=\"205\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">4L</text><text x=\"262\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">滑杆</text></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-24",
+   "no": "24",
+   "options": [],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第五题第3小题（1）",
+   "stem": "五、地磁研究（18分）情境：地表$P$处地磁场的水平分量为$B$，竖直分量为0，$P$处附近的地磁场可看作匀强磁场。3．如图，在$P$处附近的竖直平面，有两条长度均为$4L$、间距为$L$的平行光滑长直轨道，置于轨道侧面的滑杆在外力作用下向右匀速运动，速度大小为$v$，已知轨道与滑杆单位长度的电阻均为$R_0$，轨道与滑杆垂直且接触良好，轨道两侧分别连接理想电压表和电流表。图中磁场方向垂直纸面向里。（1）指出滑杆和上方轨道中电流的流向。（画图题，以文字作答）",
+   "subject": "物理",
+   "tags": [
+    "感应电流方向",
+    "右手定则"
+   ],
+   "type": "简答",
+   "year": 2026
+  },
+  {
+   "analysis": "滑杆电动势$\\mathcal{E}=BLv$。滑杆在中间时右侧回路电阻为滑杆$LR_0$与上、下轨道各$2LR_0$之和$5LR_0$，电流$I=\\dfrac{BLv}{5LR_0}$；电压表测滑杆两端电压$U=\\mathcal{E}-ILR_0=\\dfrac{4}{5}BLv$。",
+   "answer": "$\\dfrac{4}{5}BLv$",
+   "checkpointTags": [
+    "感生电动势与动生电动势",
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 225\" width=\"520\" height=\"225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><line x1=\"95\" y1=\"70\" x2=\"430\" y2=\"70\"/><line x1=\"95\" y1=\"150\" x2=\"430\" y2=\"150\"/><circle cx=\"70\" cy=\"110\" r=\"17\" fill=\"white\"/><text x=\"70\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">V</text><circle cx=\"455\" cy=\"110\" r=\"17\" fill=\"white\"/><text x=\"455\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><line x1=\"70\" y1=\"93\" x2=\"70\" y2=\"70\"/><line x1=\"70\" y1=\"70\" x2=\"95\" y2=\"70\"/><line x1=\"70\" y1=\"127\" x2=\"70\" y2=\"150\"/><line x1=\"70\" y1=\"150\" x2=\"95\" y2=\"150\"/><line x1=\"430\" y1=\"70\" x2=\"455\" y2=\"70\"/><line x1=\"455\" y1=\"70\" x2=\"455\" y2=\"93\"/><line x1=\"430\" y1=\"150\" x2=\"455\" y2=\"150\"/><line x1=\"455\" y1=\"150\" x2=\"455\" y2=\"127\"/><line x1=\"270\" y1=\"45\" x2=\"270\" y2=\"175\"/><path d=\"M270,55 L300,55\" fill=\"none\"/><polyline points=\"292,50 302,55 292,60\"/><text x=\"130\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"130\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"172\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"172\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"214\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"214\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"256\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"256\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"298\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"298\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"340\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"340\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"382\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"382\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"45\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">L</text><line x1=\"95\" y1=\"185\" x2=\"430\" y2=\"185\"/><text x=\"262\" y=\"205\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">4L</text><text x=\"262\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">滑杆</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 225\" width=\"520\" height=\"225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><line x1=\"95\" y1=\"70\" x2=\"430\" y2=\"70\"/><line x1=\"95\" y1=\"150\" x2=\"430\" y2=\"150\"/><circle cx=\"70\" cy=\"110\" r=\"17\" fill=\"white\"/><text x=\"70\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">V</text><circle cx=\"455\" cy=\"110\" r=\"17\" fill=\"white\"/><text x=\"455\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><line x1=\"70\" y1=\"93\" x2=\"70\" y2=\"70\"/><line x1=\"70\" y1=\"70\" x2=\"95\" y2=\"70\"/><line x1=\"70\" y1=\"127\" x2=\"70\" y2=\"150\"/><line x1=\"70\" y1=\"150\" x2=\"95\" y2=\"150\"/><line x1=\"430\" y1=\"70\" x2=\"455\" y2=\"70\"/><line x1=\"455\" y1=\"70\" x2=\"455\" y2=\"93\"/><line x1=\"430\" y1=\"150\" x2=\"455\" y2=\"150\"/><line x1=\"455\" y1=\"150\" x2=\"455\" y2=\"127\"/><line x1=\"270\" y1=\"45\" x2=\"270\" y2=\"175\"/><path d=\"M270,55 L300,55\" fill=\"none\"/><polyline points=\"292,50 302,55 292,60\"/><text x=\"130\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"130\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"172\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"172\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"214\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"214\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"256\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"256\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"298\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"298\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"340\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"340\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"382\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"382\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"45\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">L</text><line x1=\"95\" y1=\"185\" x2=\"430\" y2=\"185\"/><text x=\"262\" y=\"205\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">4L</text><text x=\"262\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">滑杆</text></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-25",
+   "no": "25",
+   "options": [],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第五题第3小题（2）",
+   "stem": "五、地磁研究（18分）情境：地表$P$处地磁场的水平分量为$B$，竖直分量为0，$P$处附近的地磁场可看作匀强磁场。3．如图，在$P$处附近的竖直平面，有两条长度均为$4L$、间距为$L$的平行光滑长直轨道，置于轨道侧面的滑杆在外力作用下向右匀速运动，速度大小为$v$，已知轨道与滑杆单位长度的电阻均为$R_0$，轨道与滑杆垂直且接触良好，轨道两侧分别连接理想电压表和电流表。图中磁场方向垂直纸面向里。（2）当滑杆到达轨道中间时，电压表的示数为____。",
+   "subject": "物理",
+   "tags": [
+    "动生电动势",
+    "闭合电路"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "设滑杆距电流表一端为$s$，右侧上、下轨道电阻为$2sR_0$，电流$I=\\dfrac{BLv}{R_0(L+2s)}$，电压表示数等于右侧轨道两端电压$U=I\\cdot2sR_0$，乘积$UI=I^2\\cdot2sR_0$为右侧轨道的焦耳热功率。$UI=\\dfrac{B^2L^2v²\\cdot2s}{R_0(L+2s)^2}$，当$2s=L$时最大，最大值$\\dfrac{B^2Lv²}{4R_0}$；由$v=\\dfrac{4L}{t}$得最大值$\\dfrac{4B^2L^3}{R_0t^2}$。",
+   "answer": "乘积为电流表一侧上、下轨道的焦耳热功率（滑杆对外电路输出的电功率）；最大值为$\\dfrac{B^2Lv²}{4R_0}=\\dfrac{4B^2L^3}{R_0t^2}$",
+   "checkpointTags": [
+    "电磁感应中的能量转化",
+    "串并联电路的总功率与各部分功率关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 225\" width=\"520\" height=\"225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><line x1=\"95\" y1=\"70\" x2=\"430\" y2=\"70\"/><line x1=\"95\" y1=\"150\" x2=\"430\" y2=\"150\"/><circle cx=\"70\" cy=\"110\" r=\"17\" fill=\"white\"/><text x=\"70\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">V</text><circle cx=\"455\" cy=\"110\" r=\"17\" fill=\"white\"/><text x=\"455\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><line x1=\"70\" y1=\"93\" x2=\"70\" y2=\"70\"/><line x1=\"70\" y1=\"70\" x2=\"95\" y2=\"70\"/><line x1=\"70\" y1=\"127\" x2=\"70\" y2=\"150\"/><line x1=\"70\" y1=\"150\" x2=\"95\" y2=\"150\"/><line x1=\"430\" y1=\"70\" x2=\"455\" y2=\"70\"/><line x1=\"455\" y1=\"70\" x2=\"455\" y2=\"93\"/><line x1=\"430\" y1=\"150\" x2=\"455\" y2=\"150\"/><line x1=\"455\" y1=\"150\" x2=\"455\" y2=\"127\"/><line x1=\"270\" y1=\"45\" x2=\"270\" y2=\"175\"/><path d=\"M270,55 L300,55\" fill=\"none\"/><polyline points=\"292,50 302,55 292,60\"/><text x=\"130\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"130\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"172\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"172\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"214\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"214\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"256\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"256\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"298\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"298\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"340\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"340\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"382\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"382\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"45\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">L</text><line x1=\"95\" y1=\"185\" x2=\"430\" y2=\"185\"/><text x=\"262\" y=\"205\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">4L</text><text x=\"262\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">滑杆</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 225\" width=\"520\" height=\"225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><line x1=\"95\" y1=\"70\" x2=\"430\" y2=\"70\"/><line x1=\"95\" y1=\"150\" x2=\"430\" y2=\"150\"/><circle cx=\"70\" cy=\"110\" r=\"17\" fill=\"white\"/><text x=\"70\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">V</text><circle cx=\"455\" cy=\"110\" r=\"17\" fill=\"white\"/><text x=\"455\" y=\"115\" font-size=\"14\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><line x1=\"70\" y1=\"93\" x2=\"70\" y2=\"70\"/><line x1=\"70\" y1=\"70\" x2=\"95\" y2=\"70\"/><line x1=\"70\" y1=\"127\" x2=\"70\" y2=\"150\"/><line x1=\"70\" y1=\"150\" x2=\"95\" y2=\"150\"/><line x1=\"430\" y1=\"70\" x2=\"455\" y2=\"70\"/><line x1=\"455\" y1=\"70\" x2=\"455\" y2=\"93\"/><line x1=\"430\" y1=\"150\" x2=\"455\" y2=\"150\"/><line x1=\"455\" y1=\"150\" x2=\"455\" y2=\"127\"/><line x1=\"270\" y1=\"45\" x2=\"270\" y2=\"175\"/><path d=\"M270,55 L300,55\" fill=\"none\"/><polyline points=\"292,50 302,55 292,60\"/><text x=\"130\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"130\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"172\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"172\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"214\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"214\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"256\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"256\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"298\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"298\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"340\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"340\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"382\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"382\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">×</text><text x=\"45\" y=\"115\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">L</text><line x1=\"95\" y1=\"185\" x2=\"430\" y2=\"185\"/><text x=\"262\" y=\"205\" font-size=\"13\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">4L</text><text x=\"262\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">滑杆</text></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-26",
+   "no": "26",
+   "options": [],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 4,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第五题第3小题（3）",
+   "stem": "五、地磁研究（18分）情境：地表$P$处地磁场的水平分量为$B$，竖直分量为0，$P$处附近的地磁场可看作匀强磁场。3．如图，在$P$处附近的竖直平面，有两条长度均为$4L$、间距为$L$的平行光滑长直轨道，置于轨道侧面的滑杆在外力作用下向右匀速运动，速度大小为$v$，已知轨道与滑杆单位长度的电阻均为$R_0$，轨道与滑杆垂直且接触良好，轨道两侧分别连接理想电压表和电流表。图中磁场方向垂直纸面向里。（3）若将滑杆从轨道最左侧匀速移动到最右侧，经历的时间为$t$，写出在整个过程中两电表读数乘积的物理含义，并求出其最大值。（简答）",
+   "subject": "物理",
+   "tags": [
+    "电磁感应能量转化",
+    "焦耳热功率"
+   ],
+   "type": "简答",
+   "year": 2026
+  },
+  {
+   "analysis": "由牛顿第二定律$F-M_0g=M_0\\cdot3g$，得推力$F=4M_0g$。",
+   "answer": "$4M_0g$",
+   "checkpointTags": [
+    "牛顿第二定律的内容与表达式 F=ma",
+    "超重与失重"
+   ],
+   "id": "mock-xhs20-phys-hongkou-g3-2026-27",
+   "no": "27",
+   "options": [],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第六题第1小题（1）",
+   "stem": "六、北斗卫星（24分）情境：北斗卫星导航系统走出了一条具有中国特色的、充满中国智慧的发展之路。1．载有北斗卫星的火箭在发射起飞过程中，某时刻火箭（含燃料）与卫星整体总质量为$M_0$，加速度大小为$3g$。（1）此时火箭发动机推力为____。",
+   "subject": "物理",
+   "tags": [
+    "牛顿第二定律"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "推力等于单位时间喷出燃气的动量变化$F=u\\dfrac{\\Delta m_0}{\\Delta t}=4M_0g$，得$\\dfrac{\\Delta m_0}{\\Delta t}=\\dfrac{4M_0g}{u}$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "火箭原理与速度计算",
+    "反冲现象与原理"
+   ],
+   "id": "mock-xhs20-phys-hongkou-g3-2026-28",
+   "no": "28",
+   "options": [
+    "A. $\\dfrac{2M_0g}{u}$",
+    "B. $\\dfrac{3M_0g}{u}$",
+    "C. $\\dfrac{4M_0g}{u}$",
+    "D. $\\dfrac{6M_0g}{u}$"
+   ],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第六题第1小题（2）",
+   "stem": "六、北斗卫星（24分）情境：北斗卫星导航系统走出了一条具有中国特色的、充满中国智慧的发展之路。1．载有北斗卫星的火箭在发射起飞过程中，某时刻火箭（含燃料）与卫星整体总质量为$M_0$，加速度大小为$3g$。（2）设该时刻火箭喷射燃气的速度（相对火箭）为$u$，此时火箭在单位时间内喷射的燃料质量$\\dfrac{\\Delta m_0}{\\Delta t}=$____。（忽略燃料消耗导致的飞船质量变化）",
+   "subject": "物理",
+   "tags": [
+    "火箭原理",
+    "动量定理"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "狭义相对论的时间延缓效应使高速运动的卫星时钟变慢；广义相对论中引力场越弱处时钟走得越快，卫星处引力场较弱故时钟变快。",
+   "answer": "卫星相对地面高速运动→卫星时钟较地面变慢→狭义相对论；卫星所处位置引力场较地面弱→卫星时钟较地面变快→广义相对论",
+   "checkpointTags": [
+    "人造卫星的轨道与运行参量",
+    "地球同步卫星（五定性）"
+   ],
+   "id": "mock-xhs20-phys-hongkou-g3-2026-29",
+   "no": "29",
+   "options": [],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 4,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第六题第2小题",
+   "stem": "六、北斗卫星（24分）情境：北斗卫星导航系统走出了一条具有中国特色的、充满中国智慧的发展之路。2．北斗卫星在地球高空做高速运动，需考虑相对论效应的修正才能精确导航，请连线匹配原因、现象、以及依据的理论。（原因与现象、现象与理论分别用短线连接）原因：卫星相对地面在高速运动；卫星所处位置的引力场较地面弱。现象：卫星时钟较地面变慢；卫星时钟较地面变快。理论：广义相对论；狭义相对论。",
+   "subject": "物理",
+   "tags": [
+    "相对论效应"
+   ],
+   "type": "简答",
+   "year": 2026
+  },
+  {
+   "analysis": "轨道半径缓慢减小，圆轨道速度$v=\\sqrt{\\dfrac{GM}{r}}$增大且方向不断变化；加速度$a=\\dfrac{GM}{r^2}$大小增大、方向指向地心不断变化。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "人造卫星的轨道与运行参量",
+    "卫星的变轨问题（点火加速离心、减速向心）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"340\" height=\"225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"170\" cy=\"115\" r=\"82\" fill=\"none\"/><circle cx=\"170\" cy=\"115\" r=\"58\" fill=\"none\"/><circle cx=\"170\" cy=\"115\" r=\"4\" fill=\"black\"/><text x=\"170\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">地球</text><path d=\"M225,55 A82,82 0 0 1 252,95\" fill=\"none\"/><text x=\"268\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Δh</text><g stroke-dasharray=\"4 4\"><rect x=\"235\" y=\"35\" width=\"55\" height=\"55\"/></g><text x=\"262\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">放大</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"340\" height=\"225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"170\" cy=\"115\" r=\"82\" fill=\"none\"/><circle cx=\"170\" cy=\"115\" r=\"58\" fill=\"none\"/><circle cx=\"170\" cy=\"115\" r=\"4\" fill=\"black\"/><text x=\"170\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">地球</text><path d=\"M225,55 A82,82 0 0 1 252,95\" fill=\"none\"/><text x=\"268\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Δh</text><g stroke-dasharray=\"4 4\"><rect x=\"235\" y=\"35\" width=\"55\" height=\"55\"/></g><text x=\"262\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">放大</text></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-30",
+   "no": "30",
+   "options": [
+    "A. $v$发生变化，$a$大小方向都不变",
+    "B. $v$和$a$均发生变化",
+    "C. $v$大小方向都不变，$a$发生变化",
+    "D. $v$和$a$大小方向都不变"
+   ],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第六题第3小题（1）",
+   "stem": "六、北斗卫星（24分）情境：北斗卫星导航系统走出了一条具有中国特色的、充满中国智慧的发展之路。3．卫星入轨后绕地球运动，若不进行修正，其轨道高度将会因微小阻力而降低。设地球质量为$M$，卫星质量为$m$，卫星受到的微小阻力大小恒为$f$，引力常量为$G$。由于$f$远小于地球对卫星的引力，卫星轨道衰减会非常缓慢，因此其轨道仍可近似为圆形轨道，初始轨道半径为$R$。（以无穷远处为零势面，不计其他天体的影响）（1）卫星在绕地球运动过程中速度为$v$，加速度为$a$，此过程中____。",
+   "subject": "物理",
+   "tags": [
+    "人造卫星轨道"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "万有引力提供向心力$\\dfrac{GMm}{R^2}=m\\dfrac{v²}{R}$，得$v=\\sqrt{\\dfrac{GM}{R}}$。",
+   "answer": "$\\sqrt{\\dfrac{GM}{R}}$",
+   "checkpointTags": [
+    "万有引力定律的内容与公式",
+    "人造卫星的轨道与运行参量"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"340\" height=\"225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"170\" cy=\"115\" r=\"82\" fill=\"none\"/><circle cx=\"170\" cy=\"115\" r=\"58\" fill=\"none\"/><circle cx=\"170\" cy=\"115\" r=\"4\" fill=\"black\"/><text x=\"170\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">地球</text><path d=\"M225,55 A82,82 0 0 1 252,95\" fill=\"none\"/><text x=\"268\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Δh</text><g stroke-dasharray=\"4 4\"><rect x=\"235\" y=\"35\" width=\"55\" height=\"55\"/></g><text x=\"262\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">放大</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"340\" height=\"225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"170\" cy=\"115\" r=\"82\" fill=\"none\"/><circle cx=\"170\" cy=\"115\" r=\"58\" fill=\"none\"/><circle cx=\"170\" cy=\"115\" r=\"4\" fill=\"black\"/><text x=\"170\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">地球</text><path d=\"M225,55 A82,82 0 0 1 252,95\" fill=\"none\"/><text x=\"268\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Δh</text><g stroke-dasharray=\"4 4\"><rect x=\"235\" y=\"35\" width=\"55\" height=\"55\"/></g><text x=\"262\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">放大</text></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-31",
+   "no": "31",
+   "options": [],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第六题第3小题（2）①",
+   "stem": "六、北斗卫星（24分）情境：北斗卫星导航系统走出了一条具有中国特色的、充满中国智慧的发展之路。3．卫星入轨后绕地球运动，若不进行修正，其轨道高度将会因微小阻力而降低。设地球质量为$M$，卫星质量为$m$，卫星受到的微小阻力大小恒为$f$，引力常量为$G$。由于$f$远小于地球对卫星的引力，卫星轨道衰减会非常缓慢，因此其轨道仍可近似为圆形轨道，初始轨道半径为$R$。（以无穷远处为零势面，不计其他天体的影响）（2）该卫星绕地球运动一周后，由于阻力的影响，其轨道半径减小了$\\Delta h$（未知量，$\\Delta h$远小于$R$），因此卫星在绕地球运动一周的过程可近似视为半径为$R$的匀速圆周运动。①初始时卫星绕地球运动的速度大小为____。",
+   "subject": "物理",
+   "tags": [
+    "万有引力与圆周运动"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "一周路程近似$2\\pi R$，阻力做功$W_f=-f\\cdot2\\pi R=-2\\pi Rf$。",
+   "answer": "$-2\\pi Rf$",
+   "checkpointTags": [
+    "变力做功的求法（图像法、平均力法、动能定理法）",
+    "卫星发射与运行的能量分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"340\" height=\"225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"170\" cy=\"115\" r=\"82\" fill=\"none\"/><circle cx=\"170\" cy=\"115\" r=\"58\" fill=\"none\"/><circle cx=\"170\" cy=\"115\" r=\"4\" fill=\"black\"/><text x=\"170\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">地球</text><path d=\"M225,55 A82,82 0 0 1 252,95\" fill=\"none\"/><text x=\"268\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Δh</text><g stroke-dasharray=\"4 4\"><rect x=\"235\" y=\"35\" width=\"55\" height=\"55\"/></g><text x=\"262\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">放大</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"340\" height=\"225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"170\" cy=\"115\" r=\"82\" fill=\"none\"/><circle cx=\"170\" cy=\"115\" r=\"58\" fill=\"none\"/><circle cx=\"170\" cy=\"115\" r=\"4\" fill=\"black\"/><text x=\"170\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">地球</text><path d=\"M225,55 A82,82 0 0 1 252,95\" fill=\"none\"/><text x=\"268\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Δh</text><g stroke-dasharray=\"4 4\"><rect x=\"235\" y=\"35\" width=\"55\" height=\"55\"/></g><text x=\"262\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">放大</text></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-32",
+   "no": "32",
+   "options": [],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第六题第3小题（2）②",
+   "stem": "六、北斗卫星（24分）情境：北斗卫星导航系统走出了一条具有中国特色的、充满中国智慧的发展之路。3．卫星入轨后绕地球运动，若不进行修正，其轨道高度将会因微小阻力而降低。设地球质量为$M$，卫星质量为$m$，卫星受到的微小阻力大小恒为$f$，引力常量为$G$。由于$f$远小于地球对卫星的引力，卫星轨道衰减会非常缓慢，因此其轨道仍可近似为圆形轨道，初始轨道半径为$R$。（以无穷远处为零势面，不计其他天体的影响）（2）该卫星绕地球运动一周后，由于阻力的影响，其轨道半径减小了$\\Delta h$（未知量，$\\Delta h$远小于$R$），因此卫星在绕地球运动一周的过程可近似视为半径为$R$的匀速圆周运动。②卫星在第一周的运动过程中受到的阻力所做的功为____。",
+   "subject": "物理",
+   "tags": [
+    "功的计算"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "动能$\\dfrac{1}{2}mv²=\\dfrac{GMm}{2R}$，引力势能$-\\dfrac{GMm}{R}$，机械能为$-\\dfrac{GMm}{2R}$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "卫星发射与运行的能量分析",
+    "机械能的概念"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"340\" height=\"225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"170\" cy=\"115\" r=\"82\" fill=\"none\"/><circle cx=\"170\" cy=\"115\" r=\"58\" fill=\"none\"/><circle cx=\"170\" cy=\"115\" r=\"4\" fill=\"black\"/><text x=\"170\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">地球</text><path d=\"M225,55 A82,82 0 0 1 252,95\" fill=\"none\"/><text x=\"268\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Δh</text><g stroke-dasharray=\"4 4\"><rect x=\"235\" y=\"35\" width=\"55\" height=\"55\"/></g><text x=\"262\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">放大</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"340\" height=\"225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"170\" cy=\"115\" r=\"82\" fill=\"none\"/><circle cx=\"170\" cy=\"115\" r=\"58\" fill=\"none\"/><circle cx=\"170\" cy=\"115\" r=\"4\" fill=\"black\"/><text x=\"170\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">地球</text><path d=\"M225,55 A82,82 0 0 1 252,95\" fill=\"none\"/><text x=\"268\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Δh</text><g stroke-dasharray=\"4 4\"><rect x=\"235\" y=\"35\" width=\"55\" height=\"55\"/></g><text x=\"262\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">放大</text></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-33",
+   "no": "33",
+   "options": [
+    "A. $\\dfrac{GMm}{2R}$",
+    "B. $\\dfrac{GMm}{R}$",
+    "C. $\\dfrac{3GMm}{2R}$",
+    "D. $-\\dfrac{GMm}{2R}$",
+    "E. $-\\dfrac{GMm}{R}$",
+    "F. $-\\dfrac{3GMm}{2R}$"
+   ],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 2,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第六题第3小题（2）③",
+   "stem": "六、北斗卫星（24分）情境：北斗卫星导航系统走出了一条具有中国特色的、充满中国智慧的发展之路。3．卫星入轨后绕地球运动，若不进行修正，其轨道高度将会因微小阻力而降低。设地球质量为$M$，卫星质量为$m$，卫星受到的微小阻力大小恒为$f$，引力常量为$G$。由于$f$远小于地球对卫星的引力，卫星轨道衰减会非常缓慢，因此其轨道仍可近似为圆形轨道，初始轨道半径为$R$。（以无穷远处为零势面，不计其他天体的影响）（2）该卫星绕地球运动一周后，由于阻力的影响，其轨道半径减小了$\\Delta h$（未知量，$\\Delta h$远小于$R$），因此卫星在绕地球运动一周的过程可近似视为半径为$R$的匀速圆周运动。③在起始点处的机械能为____。",
+   "subject": "物理",
+   "tags": [
+    "卫星机械能"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "机械能$E(r)=-\\dfrac{GMm}{2r}$，一周后机械能变化$\\Delta E=-\\dfrac{GMm}{2(R-\\Delta h)}+\\dfrac{GMm}{2R}\\approx-\\dfrac{GMm\\Delta h}{2R^2}$。由功能关系$\\Delta E=W_f=-2\\pi Rf$，解得$\\Delta h=\\dfrac{4\\pi R^3f}{GMm}$。",
+   "answer": "$\\dfrac{4\\pi R^3f}{GMm}$",
+   "checkpointTags": [
+    "卫星发射与运行的能量分析",
+    "人造卫星的轨道与运行参量"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"340\" height=\"225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"170\" cy=\"115\" r=\"82\" fill=\"none\"/><circle cx=\"170\" cy=\"115\" r=\"58\" fill=\"none\"/><circle cx=\"170\" cy=\"115\" r=\"4\" fill=\"black\"/><text x=\"170\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">地球</text><path d=\"M225,55 A82,82 0 0 1 252,95\" fill=\"none\"/><text x=\"268\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Δh</text><g stroke-dasharray=\"4 4\"><rect x=\"235\" y=\"35\" width=\"55\" height=\"55\"/></g><text x=\"262\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">放大</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"340\" height=\"225\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"170\" cy=\"115\" r=\"82\" fill=\"none\"/><circle cx=\"170\" cy=\"115\" r=\"58\" fill=\"none\"/><circle cx=\"170\" cy=\"115\" r=\"4\" fill=\"black\"/><text x=\"170\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">地球</text><path d=\"M225,55 A82,82 0 0 1 252,95\" fill=\"none\"/><text x=\"268\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">Δh</text><g stroke-dasharray=\"4 4\"><rect x=\"235\" y=\"35\" width=\"55\" height=\"55\"/></g><text x=\"262\" y=\"28\" font-size=\"11\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">放大</text></g></svg>",
+   "id": "mock-xhs20-phys-hongkou-g3-2026-34",
+   "no": "34",
+   "options": [],
+   "paperId": "mock-xhs20-phys-hongkou-g3-2026",
+   "province": "上海虹口",
+   "score": 3,
+   "source": "小红书20批2026年12月高三物理试卷（上海虹口）第六题第3小题（2）④",
+   "stem": "六、北斗卫星（24分）情境：北斗卫星导航系统走出了一条具有中国特色的、充满中国智慧的发展之路。3．卫星入轨后绕地球运动，若不进行修正，其轨道高度将会因微小阻力而降低。设地球质量为$M$，卫星质量为$m$，卫星受到的微小阻力大小恒为$f$，引力常量为$G$。由于$f$远小于地球对卫星的引力，卫星轨道衰减会非常缓慢，因此其轨道仍可近似为圆形轨道，初始轨道半径为$R$。（以无穷远处为零势面，不计其他天体的影响）（2）该卫星绕地球运动一周后，由于阻力的影响，其轨道半径减小了$\\Delta h$（未知量，$\\Delta h$远小于$R$），因此卫星在绕地球运动一周的过程可近似视为半径为$R$的匀速圆周运动。④求卫星运动第一周后，轨道半径的减小量$\\Delta h$。（计算）（近似公式：当$x\\ll1$时，有$\\dfrac{1}{1-x}\\approx1+x$）",
+   "subject": "物理",
+   "tags": [
+    "功能关系",
+    "卫星轨道衰减"
+   ],
+   "type": "计算",
+   "year": 2026
+  }
+ ]
+}
