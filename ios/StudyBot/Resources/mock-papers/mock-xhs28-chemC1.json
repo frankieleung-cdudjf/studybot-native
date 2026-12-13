@@ -1,0 +1,583 @@
+{
+ "answerNote": "原帖仅有试卷、无参考答案；全部答案为独立求解后二次复核（双验）自做答案。无印刷错误跳过题；个别开放性小问在解析中标注自做推断。",
+ "paper": {
+  "duration": 90,
+  "id": "mock-xhs28-chemC1",
+  "province": "全国",
+  "subject": "化学",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "MgH₂中H为-1价，变为H₂中0价是失电子被氧化，B不正确；放电H₂+Mg→MgH₂，Mg失电子作负极，充电逆向放氢。",
+   "answer": "B",
+   "checkpointTags": [
+    "氧化还原反应的特征（化合价升降）与本质（电子转移）",
+    "原电池正、负极的判断（电极材料、反应类型、电荷流向）",
+    "元素周期表的结构（7 周期、18 纵列、16 族）"
+   ],
+   "id": "MOCK-XHS28-CHEMC1-01",
+   "no": "1",
+   "options": [
+    "A. Mg元素位于元素周期表第ⅡA族",
+    "B. H⁻转变为H₂需获得电子",
+    "C. 该电池充氢放电、充电放氢",
+    "D. 放电时，Mg作电池的负极"
+   ],
+   "paperId": "mock-xhs28-chemC1",
+   "province": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学",
+   "score": 3,
+   "source": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学第1题（小红书公开帖，28批laneC转录）",
+   "stem": "我国科研团队构建了全球首例基于 H₂+Mg⇌MgH₂（正向放电、逆向充电）的气-固氢负离子电池，以“氢电共储”方式为常温、常压、高效储氢提供原型验证。下列说法不正确的是",
+   "subject": "化学",
+   "tags": [
+    "氢负离子电池",
+    "氧化还原",
+    "原电池负极"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "NH₃的价层电子对为4对，VSEPR模型为四面体形；三角锥形是其分子空间构型，B不正确。其余均正确。",
+   "answer": "B",
+   "checkpointTags": [
+    "价层电子对互斥（VSEPR）模型的计算（中心原子价层电子对数）",
+    "典型分子构型汇总（CO₂、BF₃、CH₄、NH₃、H₂O、SO₂ 等）",
+    "碳酸钠与碳酸氢钠（性质对照）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 180\" width=\"720\" height=\"180\"><rect x=\"8\" y=\"8\" width=\"704\" height=\"164\" fill=\"none\" stroke=\"black\"/><text x=\"24\" y=\"42\" font-size=\"16\">NH₃：N为中心，3个N—H键＋1对孤电子对</text><text x=\"24\" y=\"72\" font-size=\"16\">VSEPR模型：四面体形；分子构型：三角锥形</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 180\" width=\"720\" height=\"180\"><rect x=\"8\" y=\"8\" width=\"704\" height=\"164\" fill=\"none\" stroke=\"black\"/><text x=\"24\" y=\"42\" font-size=\"16\">NH₃：N为中心，3个N—H键＋1对孤电子对</text><text x=\"24\" y=\"72\" font-size=\"16\">VSEPR模型：四面体形；分子构型：三角锥形</text></svg>",
+   "id": "MOCK-XHS28-CHEMC1-02",
+   "no": "2",
+   "options": [
+    "A. CO₂的结构式：O=C=O",
+    "B. NH₃的VSEPR模型为图示三角锥形球棍模型",
+    "C. 氨水呈碱性：NH₃·H₂O⇌NH₄⁺+OH⁻",
+    "D. 常温下溶解度：S(NaHCO₃)<S(NH₄Cl)"
+   ],
+   "paperId": "mock-xhs28-chemC1",
+   "province": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学",
+   "score": 3,
+   "source": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学第2题（小红书公开帖，28批laneC转录）",
+   "stem": "侯氏制碱法主要反应为 NaCl+NH₃+CO₂+H₂O=NaHCO₃↓+NH₄Cl。下列说法不正确的是（B项图示为中心N原子连3个H原子的三角锥形球棍模型）",
+   "subject": "化学",
+   "tags": [
+    "侯氏制碱",
+    "VSEPR模型",
+    "氨水电离"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "CaSO₄转化为CaCO₃是因CaCO₃的Ksp更小、沉淀转化，并非因Na₂CO₃溶液呈碱性，C对应不正确。",
+   "answer": "C",
+   "checkpointTags": [
+    "沉淀的转化（向 Ksp 更小的方向）与应用（水垢、除杂）*",
+    "盐类水解的应用（净水、泡沫灭火器、溶液配制、化肥混用）",
+    "金属防护的方法（涂层、改变结构、电化学保护：牺牲阳极、外加电流）"
+   ],
+   "id": "MOCK-XHS28-CHEMC1-03",
+   "no": "3",
+   "options": [
+    "A. FeCl₃能水解产生具有吸附性的胶体，可用作净水剂",
+    "B. Zn的活泼性较强，可作牺牲阳极金属保护钢铁设备",
+    "C. Na₂CO₃溶液呈碱性，可将水垢中的CaSO₄转化为CaCO₃",
+    "D. 干冰在常压下易升华，可用作制冷剂"
+   ],
+   "paperId": "mock-xhs28-chemC1",
+   "province": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学",
+   "score": 3,
+   "source": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学第3题（小红书公开帖，28批laneC转录）",
+   "stem": "物质的性质决定用途。下列二者对应关系不正确的是",
+   "subject": "化学",
+   "tags": [
+    "沉淀转化",
+    "盐类水解应用",
+    "牺牲阳极"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "H₂O₂中还有O—O键，为sp³-sp³ σ键，A不正确；B由①-2×②得。",
+   "answer": "A",
+   "checkpointTags": [
+    "盖斯定律的应用（方程式叠加消元法）",
+    "σ 键与 π 键的判断（成键方式、数目）",
+    "氢键对物质性质的影响（沸点反常、溶解度、密度）"
+   ],
+   "id": "MOCK-XHS28-CHEMC1-04",
+   "no": "4",
+   "options": [
+    "A. H₂O₂、H₂O分子中均只含sp³-s σ键",
+    "B. 2H₂O₂(l)=2H₂O(l)+O₂(g) ΔH=ΔH₁-2ΔH₂",
+    "C. 可通过原电池将反应①的化学能转化为电能",
+    "D. H₂O₂易溶于H₂O，二者分子间能形成氢键"
+   ],
+   "paperId": "mock-xhs28-chemC1",
+   "province": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学",
+   "score": 3,
+   "source": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学第4题（小红书公开帖，28批laneC转录）",
+   "stem": "已知：①2H₂(g)+O₂(g)=2H₂O(l) ΔH₁；②H₂(g)+O₂(g)=H₂O₂(l) ΔH₂。下列说法不正确的是",
+   "subject": "化学",
+   "tags": [
+    "盖斯定律",
+    "σ键",
+    "氢键"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "电石制乙炔需用分液漏斗控制饱和食盐水滴加速率，长颈漏斗不能控制流量且易漏气，B不合理；钠、钾、白磷剩余应放回原瓶。",
+   "answer": "B",
+   "checkpointTags": [
+    "炔烃与乙炔（实验室制法、加成、氧化）",
+    "钠的物理性质、保存与与氧气、水的反应"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 180\" width=\"720\" height=\"180\"><rect x=\"8\" y=\"8\" width=\"704\" height=\"164\" fill=\"none\" stroke=\"black\"/><text x=\"24\" y=\"42\" font-size=\"16\">警示图标：三角形框内为手掌与热源</text><text x=\"24\" y=\"72\" font-size=\"16\">含义：注意加热操作／高温仪器烫伤</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 180\" width=\"720\" height=\"180\"><rect x=\"8\" y=\"8\" width=\"704\" height=\"164\" fill=\"none\" stroke=\"black\"/><text x=\"24\" y=\"42\" font-size=\"16\">警示图标：三角形框内为手掌与热源</text><text x=\"24\" y=\"72\" font-size=\"16\">含义：注意加热操作／高温仪器烫伤</text></svg>",
+   "id": "MOCK-XHS28-CHEMC1-05",
+   "no": "5",
+   "options": [
+    "A. 做钠在空气中燃烧的实验时，不要近距离俯视坩埚",
+    "B. 在用电石制乙炔的实验中，将NaCl溶液缓慢加入到圆底烧瓶时须用长颈漏斗",
+    "C. 实验方案中出现该图标，说明实验中会遇到加热操作或用到温度较高的仪器",
+    "D. 中学实验室可将未用完的钠、钾、白磷等放回原试剂瓶"
+   ],
+   "paperId": "mock-xhs28-chemC1",
+   "province": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学",
+   "score": 3,
+   "source": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学第5题（小红书公开帖，28批laneC转录）",
+   "stem": "下列有关实验安全的说法中不合理的是（C项图标为三角形内手掌受热的警示图标）",
+   "subject": "化学",
+   "tags": [
+    "实验安全",
+    "乙炔制备",
+    "分液漏斗"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "Fe与水蒸气高温生成Fe₃O₄；MnO₂需浓盐酸并加热；乙醇制乙烯需170℃，140℃生成乙醚；CuSO₄与过量氨水生成[Cu(NH₃)₄]SO₄，选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "配合物的形成与颜色变化（Fe³⁺ 与 SCN⁻、铜氨配合物）",
+    "氯气的物理性质与实验室制法",
+    "醇的化学性质（与活泼金属、消去、催化氧化、酯化）"
+   ],
+   "id": "MOCK-XHS28-CHEMC1-06",
+   "no": "6",
+   "options": [
+    "A. Fe₂O₃：Fe和水，高温",
+    "B. Cl₂：MnO₂和稀盐酸，常温",
+    "C. 硫酸四氨合铜溶液：硫酸铜溶液、氨水，常温",
+    "D. C₂H₄：乙醇和浓硫酸，加热至140℃"
+   ],
+   "paperId": "mock-xhs28-chemC1",
+   "province": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学",
+   "score": 3,
+   "source": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学第6题（小红书公开帖，28批laneC转录）",
+   "stem": "下列物质的制备实验中，选用的试剂和反应条件均正确的是（表格：A Fe₂O₃/Fe和水/高温；B Cl₂/MnO₂和稀盐酸/常温；C 硫酸四氨合铜溶液/硫酸铜溶液、氨水/常温；D C₂H₄/乙醇和浓硫酸/加热至140℃）",
+   "subject": "化学",
+   "tags": [
+    "物质制备",
+    "配合物",
+    "乙烯制备"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "吸氧腐蚀负极Fe-2e⁻=Fe²⁺，正极O₂+2H₂O+4e⁻=4OH⁻，A不相符。",
+   "answer": "A",
+   "checkpointTags": [
+    "化学腐蚀与电化学腐蚀（析氢腐蚀、吸氧腐蚀的电极反应）",
+    "电解的应用（氯碱工业、电镀、粗铜精炼、冶炼活泼金属）",
+    "沉淀的转化（向 Ksp 更小的方向）与应用（水垢、除杂）*"
+   ],
+   "id": "MOCK-XHS28-CHEMC1-07",
+   "no": "7",
+   "options": [
+    "A. 钢铁电化学吸氧腐蚀：Fe-3e⁻=Fe³⁺；O₂+4H⁺+4e⁻=2H₂O",
+    "B. 电解饱和食盐水制氯气：2NaCl+2H₂O=电解=2NaOH+Cl₂↑+H₂↑",
+    "C. 将铜丝插入热的浓硫酸中：Cu+2H₂SO₄(浓)=△=CuSO₄+SO₂↑+2H₂O",
+    "D. 向AgI浊液中滴加Na₂S溶液：2AgI(s)+S²⁻(aq)⇌Ag₂S(s)+2I⁻(aq)"
+   ],
+   "paperId": "mock-xhs28-chemC1",
+   "province": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学",
+   "score": 3,
+   "source": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学第7题（小红书公开帖，28批laneC转录）",
+   "stem": "下列方程式与所给事实不相符的是",
+   "subject": "化学",
+   "tags": [
+    "吸氧腐蚀",
+    "电解食盐水",
+    "沉淀转化"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "氯水中HClO也能氧化I⁻生成I₂使淀粉变蓝，不能由此证明Cl₂与水反应存在限度，D不正确；干燥布条不褪色、湿润布条褪色可验证HClO漂白。",
+   "answer": "D",
+   "checkpointTags": [
+    "氯气与水、碱的反应与漂白原理",
+    "分子的极性判断（键的极性与空间构型的综合）",
+    "氧化性、还原性强弱比较"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 110\" width=\"720\" height=\"110\"><rect x=\"10\" y=\"30\" width=\"154\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"87\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">Cl₂</text><path d=\"M164 54 H188\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"192\" y=\"30\" width=\"154\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"269\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">干燥有色布条</text><path d=\"M346 54 H370\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"374\" y=\"30\" width=\"154\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"451\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">湿润有色布条</text><path d=\"M528 54 H552\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"556\" y=\"30\" width=\"154\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"633\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">尾气处理</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"none\" stroke=\"black\"/></marker></defs></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 110\" width=\"720\" height=\"110\"><rect x=\"10\" y=\"30\" width=\"154\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"87\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">Cl₂</text><path d=\"M164 54 H188\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"192\" y=\"30\" width=\"154\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"269\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">干燥有色布条</text><path d=\"M346 54 H370\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"374\" y=\"30\" width=\"154\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"451\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">湿润有色布条</text><path d=\"M528 54 H552\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"556\" y=\"30\" width=\"154\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"633\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">尾气处理</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"none\" stroke=\"black\"/></marker></defs></svg>",
+   "id": "MOCK-XHS28-CHEMC1-08",
+   "no": "8",
+   "options": [
+    "A. Cl₂是非极性分子，H₂O是极性分子",
+    "B. HClO分子中Cl价电子层上的孤电子对数为3",
+    "C. 可通过右图实验验证HClO具有漂白性",
+    "D. 向KI淀粉溶液中滴加少量氯水，溶液变蓝，说明Cl₂与H₂O的反应存在限度"
+   ],
+   "paperId": "mock-xhs28-chemC1",
+   "province": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学",
+   "score": 3,
+   "source": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学第8题（小红书公开帖，28批laneC转录）",
+   "stem": "饱和氯水存在：Cl₂+H₂O⇌HClO+H⁺+Cl⁻。下列说法不正确的是（右图：Cl₂依次通过盛干燥有色布条、湿润有色布条的集气瓶，后接尾气处理）",
+   "subject": "化学",
+   "tags": [
+    "氯水",
+    "次氯酸漂白",
+    "分子极性"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "2NO₂⇌N₂O₄为放热反应，升温平衡逆移，应降温促进转化，C不正确；Ⅴ为2N₂O₄+O₂+2H₂O=4HNO₃，原子利用率100%。",
+   "answer": "C",
+   "checkpointTags": [
+    "温度变化对平衡移动的影响（结合 ΔH）",
+    "绿色化学的核心（原子经济性、零排放思想）",
+    "氧化还原方程式配平初步（化合价升降法）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 110\" width=\"720\" height=\"110\"><rect x=\"10\" y=\"30\" width=\"93\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"56\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">NH₃+空气</text><path d=\"M103 54 H127\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"131\" y=\"30\" width=\"93\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"177\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">NO</text><path d=\"M224 54 H248\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"252\" y=\"30\" width=\"93\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"298\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">NO₂、NO</text><path d=\"M345 54 H369\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"373\" y=\"30\" width=\"93\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"419\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">NO₂</text><path d=\"M466 54 H490\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"494\" y=\"30\" width=\"93\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"540\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">N₂O₄</text><path d=\"M587 54 H611\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"615\" y=\"30\" width=\"93\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"661\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">浓HNO₃</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"none\" stroke=\"black\"/></marker></defs></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 110\" width=\"720\" height=\"110\"><rect x=\"10\" y=\"30\" width=\"93\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"56\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">NH₃+空气</text><path d=\"M103 54 H127\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"131\" y=\"30\" width=\"93\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"177\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">NO</text><path d=\"M224 54 H248\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"252\" y=\"30\" width=\"93\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"298\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">NO₂、NO</text><path d=\"M345 54 H369\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"373\" y=\"30\" width=\"93\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"419\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">NO₂</text><path d=\"M466 54 H490\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"494\" y=\"30\" width=\"93\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"540\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">N₂O₄</text><path d=\"M587 54 H611\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"615\" y=\"30\" width=\"93\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"661\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">浓HNO₃</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"none\" stroke=\"black\"/></marker></defs></svg>",
+   "id": "MOCK-XHS28-CHEMC1-09",
+   "no": "9",
+   "options": [
+    "A. Ⅰ的化学方程式为4NH₃+5O₂=催化剂/△=4NO+6H₂O",
+    "B. Ⅲ利用浓HNO₃的强氧化性进一步提高NO的转化率",
+    "C. 依据化学平衡移动原理，Ⅳ中可升高温度促进NO₂转化为N₂O₄",
+    "D. 理论上，Ⅴ中生成HNO₃反应的原子利用率为100%"
+   ],
+   "paperId": "mock-xhs28-chemC1",
+   "province": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学",
+   "score": 3,
+   "source": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学第9题（小红书公开帖，28批laneC转录）",
+   "stem": "浓硝酸是重要的化工原料，工业制取浓硝酸过程示意：NH₃、空气—Ⅰ(△/催化剂)→NO—Ⅱ(空气)→NO₂、NO—Ⅲ(浓HNO₃)→NO₂—Ⅳ→N₂O₄—Ⅴ(O₂、H₂O)→浓HNO₃。下列说法不正确的是",
+   "subject": "化学",
+   "tags": [
+    "硝酸工业",
+    "平衡移动",
+    "原子经济性"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "苯甲酸溶解度随温度升高增大明显，应趁热过滤除泥沙，冷却后苯甲酸析出造成损失，B不合理。",
+   "answer": "B",
+   "checkpointTags": [
+    "碳酸钠与碳酸氢钠的鉴别、除杂与相互转化",
+    "Fe³⁺ 的检验（KSCN）与 Fe²⁺ 的检验"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 180\" width=\"720\" height=\"180\"><rect x=\"8\" y=\"8\" width=\"704\" height=\"164\" fill=\"none\" stroke=\"black\"/><text x=\"24\" y=\"42\" font-size=\"16\">A NaHCO₃加热→澄清石灰水  B 苯甲酸溶液过滤除泥沙</text><text x=\"24\" y=\"72\" font-size=\"16\">C NH₃喷泉（酚酞溶液）      D FeCl₂溶液＋KSCN、氯水</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 180\" width=\"720\" height=\"180\"><rect x=\"8\" y=\"8\" width=\"704\" height=\"164\" fill=\"none\" stroke=\"black\"/><text x=\"24\" y=\"42\" font-size=\"16\">A NaHCO₃加热→澄清石灰水  B 苯甲酸溶液过滤除泥沙</text><text x=\"24\" y=\"72\" font-size=\"16\">C NH₃喷泉（酚酞溶液）      D FeCl₂溶液＋KSCN、氯水</text></svg>",
+   "id": "MOCK-XHS28-CHEMC1-10",
+   "no": "10",
+   "options": [
+    "A. 探究NaHCO₃热稳定性：实验结束时，先把导管移出液面，再熄灭酒精灯",
+    "B. 除去苯甲酸中的泥沙：先加热溶解，冷却后再过滤",
+    "C. 验证氨易溶于水且溶液呈碱性：先打开弹簧夹，再挤压胶头滴管",
+    "D. 验证Fe²⁺的还原性：先滴加几滴KSCN溶液，再滴加几滴氯水"
+   ],
+   "paperId": "mock-xhs28-chemC1",
+   "province": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学",
+   "score": 3,
+   "source": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学第10题（小红书公开帖，28批laneC转录）",
+   "stem": "下列实验的相应操作中，不合理的是（四图依次：A加热NaHCO₃制CO₂通入澄清石灰水；B过滤除苯甲酸中泥沙；C氨的喷泉实验，烧瓶中NH₃、胶头滴管中水、下方酚酞溶液；D向FeCl₂溶液滴加试剂）",
+   "subject": "化学",
+   "tags": [
+    "重结晶",
+    "喷泉实验",
+    "亚铁检验"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "增大H₂O浓度平衡正移，CO转化率增大，平衡浓度应小于原平衡浓度c₀(1-x₂/100)，C不正确；CaO吸收CO₂使平衡正移，H₂体积分数增大。",
+   "answer": "C",
+   "checkpointTags": [
+    "温度、催化剂与活化能（能量图像）",
+    "反应速率的表示与计算（不同物质速率之比等于化学计量数之比）",
+    "浓度变化对平衡移动的影响"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"720\" height=\"260\"><path d=\"M70 220 H330 M70 220 V30\" stroke=\"black\" fill=\"none\"/><path d=\"M70 160 C150 160 170 45 215 45 C260 45 280 185 330 185\" stroke=\"black\" fill=\"none\"/><text x=\"90\" y=\"180\" font-size=\"15\">CO(g)+H₂O(g)</text><text x=\"245\" y=\"205\" font-size=\"15\">CO₂(g)+H₂(g)</text><text x=\"150\" y=\"95\" font-size=\"15\">E₁</text><text x=\"300\" y=\"95\" font-size=\"15\">E₂</text><path d=\"M430 220 H680 M430 220 V30\" stroke=\"black\" fill=\"none\"/><path d=\"M430 220 C500 120 560 80 680 80\" stroke=\"black\" fill=\"none\"/><text x=\"445\" y=\"45\" font-size=\"15\">CO转化率/%</text><text x=\"620\" y=\"245\" font-size=\"15\">t/h</text><text x=\"400\" y=\"245\" font-size=\"15\">图1 能量—反应过程</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 260\" width=\"720\" height=\"260\"><path d=\"M70 220 H330 M70 220 V30\" stroke=\"black\" fill=\"none\"/><path d=\"M70 160 C150 160 170 45 215 45 C260 45 280 185 330 185\" stroke=\"black\" fill=\"none\"/><text x=\"90\" y=\"180\" font-size=\"15\">CO(g)+H₂O(g)</text><text x=\"245\" y=\"205\" font-size=\"15\">CO₂(g)+H₂(g)</text><text x=\"150\" y=\"95\" font-size=\"15\">E₁</text><text x=\"300\" y=\"95\" font-size=\"15\">E₂</text><path d=\"M430 220 H680 M430 220 V30\" stroke=\"black\" fill=\"none\"/><path d=\"M430 220 C500 120 560 80 680 80\" stroke=\"black\" fill=\"none\"/><text x=\"445\" y=\"45\" font-size=\"15\">CO转化率/%</text><text x=\"620\" y=\"245\" font-size=\"15\">t/h</text><text x=\"400\" y=\"245\" font-size=\"15\">图1 能量—反应过程</text></svg>",
+   "id": "MOCK-XHS28-CHEMC1-11",
+   "no": "11",
+   "options": [
+    "A. 一氧化碳变换反应为放热反应，ΔH=E₁-E₂",
+    "B. 用H₂表示反应开始到t₁h的平均速率是\\frac{c₀x₁}{100t₁} mol·L⁻¹·h⁻¹",
+    "C. 其他条件不变，增大H₂O(g)的初始浓度，CO的平衡浓度大于c₀(1-\\frac{x₂}{100})",
+    "D. 其他条件不变，向容器中投入一定量的CaO可以增大H₂的体积分数"
+   ],
+   "paperId": "mock-xhs28-chemC1",
+   "province": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学",
+   "score": 3,
+   "source": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学第11题（小红书公开帖，28批laneC转录）",
+   "stem": "恒温恒容密闭容器中投入CO和H₂O，初始浓度均为c₀ mol·L⁻¹，发生CO(g)+H₂O(g)⇌CO₂(g)+H₂(g) ΔH。图1能量曲线中反应物能量低于活化峰、生成物能量低于反应物，正反应活化能E₁、逆反应活化能E₂；图2 CO转化率随时间升至平台x₂%，t₁h时为x₁%。下列说法不正确的是",
+   "subject": "化学",
+   "tags": [
+    "活化能",
+    "反应速率",
+    "平衡移动"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "加成反应是因含不饱和的π键而非σ键，D解释不合理。",
+   "answer": "D",
+   "checkpointTags": [
+    "σ 键与 π 键的判断（成键方式、数目）",
+    "电负性的递变规律与应用（键型判断、化合价）",
+    "盐类水解的本质与规律（有弱才水解、越弱越水解、显性规律）"
+   ],
+   "id": "MOCK-XHS28-CHEMC1-12",
+   "no": "12",
+   "options": [
+    "A. 增大H⁺浓度，提高了IO₃⁻的氧化能力",
+    "B. 氟元素的电负性大于氯元素的电负性，增大了O—H键的极性",
+    "C. NH₄⁺结合了水电离出来的OH⁻",
+    "D. 乙烯和乙炔均含σ键"
+   ],
+   "paperId": "mock-xhs28-chemC1",
+   "province": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学",
+   "score": 3,
+   "source": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学第12题（小红书公开帖，28批laneC转录）",
+   "stem": "对下列事实的解释不合理的是（表格：A NaI与NaIO₃混合无现象、加稀硫酸产生I₂—增大H⁺浓度提高了IO₃⁻氧化能力；B Ka(CCl₃COOH)<Ka(CF₃COOH)—氟电负性大于氯，增大O—H键极性；C NH₄Cl溶液呈酸性—NH₄⁺结合水电离出的OH⁻；D 乙烯和乙炔均能发生加成反应—均含σ键）",
+   "subject": "化学",
+   "tags": [
+    "加成反应",
+    "电负性",
+    "盐类水解"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由循环可知X为IBr、Y为碘自由基·I，Y不是化合物，D不正确；净反应为CH₂Br₂+CH₄→2CH₃Br。",
+   "answer": "D",
+   "checkpointTags": [
+    "甲烷的取代反应（条件、产物特点）",
+    "共价键的极性（极性键与非极性键）",
+    "氧化还原计算（电子转移守恒）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 150\" width=\"720\" height=\"150\"><rect x=\"8\" y=\"8\" width=\"704\" height=\"134\" fill=\"none\" stroke=\"black\"/><text x=\"24\" y=\"42\" font-size=\"16\">·I＋CH₂Br₂ → IBr＋·CH₂Br</text><text x=\"24\" y=\"72\" font-size=\"16\">·CH₂Br＋HBr → CH₃Br＋·Br；·Br＋CH₄ → HBr＋·CH₃</text><text x=\"24\" y=\"102\" font-size=\"16\">·CH₃＋X → CH₃Br＋Y；Y → I₂ → ·I（循环）</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 150\" width=\"720\" height=\"150\"><rect x=\"8\" y=\"8\" width=\"704\" height=\"134\" fill=\"none\" stroke=\"black\"/><text x=\"24\" y=\"42\" font-size=\"16\">·I＋CH₂Br₂ → IBr＋·CH₂Br</text><text x=\"24\" y=\"72\" font-size=\"16\">·CH₂Br＋HBr → CH₃Br＋·Br；·Br＋CH₄ → HBr＋·CH₃</text><text x=\"24\" y=\"102\" font-size=\"16\">·CH₃＋X → CH₃Br＋Y；Y → I₂ → ·I（循环）</text></svg>",
+   "id": "MOCK-XHS28-CHEMC1-13",
+   "no": "13",
+   "options": [
+    "A. I₂促进CH₂Br₂和CH₄转化为CH₃Br",
+    "B. 无论是否加I₂，一定发生CH₃Br+Br₂=500℃=CH₂Br₂+HBr",
+    "C. 催化过程中一定发生极性键和非极性键的断裂与生成",
+    "D. 图示转化中，X、Y表示两种不同的化合物"
+   ],
+   "paperId": "mock-xhs28-chemC1",
+   "province": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学",
+   "score": 3,
+   "source": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学第13题（小红书公开帖，28批laneC转录）",
+   "stem": "500℃时，CH₄与Br₂反应先溴化生成CH₃Br，部分CH₃Br会进一步溴化，加入少量催化剂I₂可提高CH₃Br的选择性。I₂参与反应的可能机理如图（循环：·I+CH₂Br₂→IBr+·CH₂Br；·CH₂Br+HBr→CH₃Br+·Br；·Br+CH₄→HBr+·CH₃；·CH₃+X→CH₃Br+Y；Y→I₂→·I）。下列分析不正确的是",
+   "subject": "化学",
+   "tags": [
+    "自由基机理",
+    "甲烷溴化",
+    "催化选择性"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设残留m g，K=[(0.01-m)/10]/[m/50]=5(0.01-m)/m=85，得m=\\frac{1}{1800}g，D不正确；C由两相浓度比c₁v₄/(2v₃)与c₁v₂/(2v₁)相除得。",
+   "answer": "D",
+   "checkpointTags": [
+    "化学平衡常数 K 的表达式书写规范",
+    "中和滴定的原理与主要仪器（酸式、碱式滴定管的选用与读数）",
+    "相似相溶原理与溶解性比较"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 180\" width=\"720\" height=\"180\"><rect x=\"8\" y=\"8\" width=\"704\" height=\"164\" fill=\"none\" stroke=\"black\"/><text x=\"24\" y=\"42\" font-size=\"16\">Ⅰ v₁mL水溶液(含淀粉) —c₁mol/L Na₂S₂O₃→ 消耗v₂mL</text><text x=\"24\" y=\"72\" font-size=\"16\">Ⅱ v₃mL CCl₄溶液(含足量KI、淀粉) —滴定→ 消耗v₄mL</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 180\" width=\"720\" height=\"180\"><rect x=\"8\" y=\"8\" width=\"704\" height=\"164\" fill=\"none\" stroke=\"black\"/><text x=\"24\" y=\"42\" font-size=\"16\">Ⅰ v₁mL水溶液(含淀粉) —c₁mol/L Na₂S₂O₃→ 消耗v₂mL</text><text x=\"24\" y=\"72\" font-size=\"16\">Ⅱ v₃mL CCl₄溶液(含足量KI、淀粉) —滴定→ 消耗v₄mL</text></svg>",
+   "id": "MOCK-XHS28-CHEMC1-14",
+   "no": "14",
+   "options": [
+    "A. Ⅱ中加入KI溶液后，振荡锥形瓶有利于I₂+I⁻⇌I₃⁻",
+    "B. Ⅱ中颜色变化的原因之一是水中的I₂与Na₂S₂O₃反应快，CCl₄中的I₂向水中转移慢",
+    "C. 通过实验Ⅰ、Ⅱ测得的数据，计算K的值为\\frac{v₁v₄}{v₂v₃}",
+    "D. 已知常温下K=85，若向50mL含0.01g I₂的水溶液中加入10mL CCl₄萃取，则平衡时I₂在水中的残留质量为\\frac{1}{600}g"
+   ],
+   "paperId": "mock-xhs28-chemC1",
+   "province": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学",
+   "score": 3,
+   "source": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学第14题（小红书公开帖，28批laneC转录）",
+   "stem": "已知I₂存在平衡I₂(H₂O)⇌I₂(CCl₄)，K=\\frac{c(I₂)_{CCl₄}}{c(I₂)_{H₂O}}。向饱和I₂的CCl₄溶液中加入水，振荡、静置、分液。实验Ⅰ：v₁mL水溶液（含淀粉）用c₁mol/L Na₂S₂O₃滴定，消耗v₂mL，蓝色变无色；实验Ⅱ：v₃mL CCl₄溶液（含足量KI溶液、淀粉）滴定消耗v₄mL，蓝色变几乎无色、再变浅蓝色、最终无色。（I₂+2S₂O₃²⁻=2I⁻+S₄O₆²⁻）下列分析不正确的是",
+   "subject": "化学",
+   "tags": [
+    "萃取平衡",
+    "碘量滴定",
+    "分配系数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "Li晶胞含2个Li，质量∝14；LiH晶胞含4个LiH，质量∝32。由密度比(14/V_Li)/(32/V_LiH)=7/10得体积比5:8。2Li+2D₂O=2LiOD+D₂，LiH+D₂O=LiOD+DH，故a=n(Li)/[2n(LiH)]，比值为2a；升温后Li比例增大说明平衡正移、ΔH>0。",
+   "answer": "(1)金属晶体 (2)氧原子（羰基氧原子） (3)①6 ②5:8 (4)①2a ②取等质量含Li负极，在T₂℃（T₂>T₁）下与足量重水反应，测得n(D₂)/n(DH)=c，且c>b（其他条件相同）",
+   "checkpointTags": [
+    "晶胞中粒子数的计算（均摊法：顶点 1/8、棱 1/4、面 1/2、体内 1）",
+    "由晶胞计算晶体密度（ρ=m/V 的规范流程）",
+    "配合物的组成（中心离子、配体、配位数、内外界）",
+    "温度变化对平衡移动的影响（结合 ΔH）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 180\" width=\"720\" height=\"180\"><rect x=\"8\" y=\"8\" width=\"704\" height=\"164\" fill=\"none\" stroke=\"black\"/><text x=\"24\" y=\"42\" font-size=\"16\">Li晶胞：体心立方（顶点＋体心）</text><text x=\"24\" y=\"72\" font-size=\"16\">LiH晶胞：NaCl型（H⁻与Li⁺交替，配位数6）</text><text x=\"24\" y=\"102\" font-size=\"16\">EC：五元环碳酸酯，羰基O可配位Li⁺</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 180\" width=\"720\" height=\"180\"><rect x=\"8\" y=\"8\" width=\"704\" height=\"164\" fill=\"none\" stroke=\"black\"/><text x=\"24\" y=\"42\" font-size=\"16\">Li晶胞：体心立方（顶点＋体心）</text><text x=\"24\" y=\"72\" font-size=\"16\">LiH晶胞：NaCl型（H⁻与Li⁺交替，配位数6）</text><text x=\"24\" y=\"102\" font-size=\"16\">EC：五元环碳酸酯，羰基O可配位Li⁺</text></svg>",
+   "id": "MOCK-XHS28-CHEMC1-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs28-chemC1",
+   "province": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学",
+   "score": 10,
+   "source": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学第15题（小红书公开帖，28批laneC转录）",
+   "stem": "（10分）Li作为负极材料的电池小而轻、能量密度大。锂电池常用EC（五元环碳酸酯，结构为环内O—C(=O)—O—CH₂—CH₂—）作溶剂。膨胀粉化的电极中存在LiH；Li晶胞为体心立方，LiH晶胞为NaCl型面心立方结构。(1)Li的晶体类型为___。(2)EC中能与Li⁺形成配位键的原子是___。(3)①LiH晶胞中距离H⁻最近的Li⁺有___个；②两晶胞均为立方体，Li与LiH晶体密度比7:10，则Li晶胞体积与LiH晶胞体积比为___。(4)用足量重水D₂O与含Li负极反应，测n(D₂)/n(DH)可知n(Li)/n(LiH)。①测得n(D₂)/n(DH)=a，则n(Li)/n(LiH)=___；②存在平衡2LiH(s)⇌2Li(s)+H₂(g) ΔH，设计对比实验证实平衡存在且ΔH>0：实验1为T₁℃时足量重水与一定质量含Li负极反应，测得n(D₂)/n(DH)=b；实验2为___。(5)抑制H₂产生、引入强储氢或吸附氢物质是保护Li负极的有效策略（题干陈述，无填空）。",
+   "subject": "化学",
+   "tags": [
+    "晶胞计算",
+    "配位键",
+    "同位素标记"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "按Ksp与沉淀转化分析：Ba²⁺先沉SO₄²⁻，CO₃²⁻沉Ca²⁺及过量Ba²⁺，OH⁻沉Mg²⁺，酸化除过量CO₃²⁻/OH⁻后蒸发结晶。",
+   "answer": "(1)Ba²⁺+SO₄²⁻=BaSO₄↓ (2)静置，取少量上层清液于试管，滴加Na₂SO₄溶液，若产生白色沉淀则BaCl₂过量 (3)BaSO₄(s)⇌Ba²⁺+SO₄²⁻，高浓度CO₃²⁻使Ba²⁺生成BaCO₃，沉淀转化释放SO₄²⁻进入溶液，后续酸化除去BaCO₃而SO₄²⁻留在精盐中 (4)b、c (5)Mg(OH)₂、CaCO₃、BaCO₃ (6)①蒸发皿 ②边加热边搅拌，待蒸发皿中出现较多固体时 (7)除杂中加入的NaOH、Na₂CO₃提供Na⁺，BaCl₂和盐酸提供Cl⁻，转化为新的NaCl",
+   "checkpointTags": [
+    "沉淀溶解平衡的建立与 Ksp 的表达式",
+    "Q 与 Ksp 比较判断沉淀的生成与溶解",
+    "离子方程式的书写步骤（写、拆、删、查）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 110\" width=\"720\" height=\"110\"><rect x=\"10\" y=\"30\" width=\"117\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"68\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">粗盐水</text><path d=\"M127 54 H151\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"155\" y=\"30\" width=\"117\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"213\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">溶液a</text><path d=\"M272 54 H296\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"300\" y=\"30\" width=\"117\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"358\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">溶液b</text><path d=\"M417 54 H441\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"445\" y=\"30\" width=\"117\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"503\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">溶液c</text><path d=\"M562 54 H586\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"590\" y=\"30\" width=\"117\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"648\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">精盐</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"none\" stroke=\"black\"/></marker></defs></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 110\" width=\"720\" height=\"110\"><rect x=\"10\" y=\"30\" width=\"117\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"68\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">粗盐水</text><path d=\"M127 54 H151\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"155\" y=\"30\" width=\"117\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"213\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">溶液a</text><path d=\"M272 54 H296\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"300\" y=\"30\" width=\"117\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"358\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">溶液b</text><path d=\"M417 54 H441\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"445\" y=\"30\" width=\"117\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"503\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">溶液c</text><path d=\"M562 54 H586\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"590\" y=\"30\" width=\"117\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"648\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">精盐</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"none\" stroke=\"black\"/></marker></defs></svg>",
+   "id": "MOCK-XHS28-CHEMC1-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs28-chemC1",
+   "province": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学",
+   "score": 12,
+   "source": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学第16题（小红书公开帖，28批laneC转录）",
+   "stem": "（12分）除去粗盐中Ca²⁺、Mg²⁺、SO₄²⁻流程：粗盐水—i(BaCl₂溶液)→滤渣1＋溶液a—ii(NaOH溶液、Na₂CO₃溶液)→滤渣2＋溶液b—iii(盐酸)→溶液c—iv(系列操作)→精盐。已知Ksp：BaSO₄ 1.1×10⁻¹⁰、BaCO₃ 2.6×10⁻⁹、Mg(OH)₂ 5.6×10⁻¹²、CaCO₃ 3.4×10⁻⁹、Ca(OH)₂ 4.7×10⁻⁶；离子浓度<1×10⁻⁵mol/L认为沉淀完全。(1)i的离子方程式___。(2)检测BaCl₂是否过量的方法___。(3)若加BaCl₂后不过滤就加NaOH、饱和Na₂CO₃，会导致精盐中存在SO₄²⁻，结合沉淀溶解平衡说明___。(4)若ii中只用6mol/L NaOH除Ca²⁺、Mg²⁺，会导致___（a.Ca²⁺沉淀不完全 b.消耗更多NaOH c.iii消耗更多盐酸）。(5)滤渣2主要成分___。(6)iii加盐酸使溶液c呈弱酸性，iv系列操作：①将溶液c转移至___中；②酒精灯加热，___，停止加热。(7)精盐中NaCl质量大于原粗盐中NaCl质量，原因是___。",
+   "subject": "化学",
+   "tags": [
+    "粗盐提纯",
+    "沉淀转化",
+    "Ksp计算"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "克劳斯法需H₂S:SO₂=2:1，故燃烧三分之一H₂S生成SO₂。阴极每生成1个SO₃²⁻需3个HO₂⁻、转移6e⁻，与阳极生成HCHO的电子数比较得HCHO过剩。",
+   "answer": "(1)①碱 ②b（三分之一） (2)①CuS+2Fe³⁺=Cu²⁺+2Fe²⁺+S ②增大空气比例提高O₂浓度，加快Fe²⁺氧化再生Fe³⁺的速率，Fe³⁺浓度增大使CuS转化速率加快、转化更完全 (3)①O₂+H₂O+2e⁻=HO₂⁻+OH⁻；H₂S+OH⁻=HS⁻+H₂O；HS⁻+3HO₂⁻=SO₃²⁻+H₂O+2OH⁻ ②每生成1个SO₃²⁻阴极转移6e⁻，阳极CH₃OH→HCHO每生成1个HCHO转移2e⁻，故生成3个HCHO而HMS只消耗1个，HCHO剩余",
+   "checkpointTags": [
+    "氧化剂、还原剂、氧化产物、还原产物",
+    "浓度、压强对速率的影响（本质：单位体积内活化分子数）",
+    "电极反应式的书写方法（总反应拆分、介质参与）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 110\" width=\"720\" height=\"110\"><rect x=\"10\" y=\"30\" width=\"154\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"87\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">含H₂S天然气</text><path d=\"M164 54 H188\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"192\" y=\"30\" width=\"154\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"269\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">H₂S</text><path d=\"M346 54 H370\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"374\" y=\"30\" width=\"154\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"451\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">H₂S、SO₂</text><path d=\"M528 54 H552\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"556\" y=\"30\" width=\"154\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"633\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">S</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"none\" stroke=\"black\"/></marker></defs></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 110\" width=\"720\" height=\"110\"><rect x=\"10\" y=\"30\" width=\"154\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"87\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">含H₂S天然气</text><path d=\"M164 54 H188\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"192\" y=\"30\" width=\"154\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"269\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">H₂S</text><path d=\"M346 54 H370\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"374\" y=\"30\" width=\"154\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"451\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">H₂S、SO₂</text><path d=\"M528 54 H552\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"556\" y=\"30\" width=\"154\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"633\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">S</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"none\" stroke=\"black\"/></marker></defs></svg>",
+   "id": "MOCK-XHS28-CHEMC1-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs28-chemC1",
+   "province": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学",
+   "score": 12,
+   "source": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学第17题（小红书公开帖，28批laneC转录）",
+   "stem": "（12分）H₂S资源化利用。(1)克劳斯法：含H₂S天然气—吸收、蒸馏→H₂S—O₂燃烧→H₂S、SO₂—催化剂转化→S。①用HOCH₂CH₂N(CH₃)CH₂CH₂OH吸收H₂S，主要利用其___性。②燃烧___的H₂S，转化时最大程度获得S（a.二分之一 b.三分之一 c.四分之一）。(2)铜-铁吸收法总反应2H₂S+O₂=2S+2H₂O；循环图：Cu²⁺与H₂S(i)生成CuS，CuS与Fe³⁺(ii)生成S及Cu²⁺、Fe²⁺，Fe²⁺与O₂、H⁺(iii)再生Fe³⁺。①CuS转化为S的离子方程式___。②欲使S中不含CuS，可增大空气比例，从速率角度说明___。(3)电化学法H₂S→HOCH₂SO₃⁻(HMS)，电解质为稀碱；阴极区O₂生成HO₂⁻，HO₂⁻与HS⁻生成SO₃²⁻，阳极区CH₃OH生成HCHO，HCHO与SO₃²⁻生成HMS。①写出阴极区O₂、H₂S生成SO₃²⁻过程中的反应___。②得到HMS同时HCHO有剩余，原因是___。",
+   "subject": "化学",
+   "tags": [
+    "克劳斯法",
+    "催化循环",
+    "电化学合成"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "依据Ksp比较：AgCl极难溶，脱氯避免银以AgCl形式损失；PbSO₄难溶但Ag₂SO₄也较难溶，不能一次过量沉铅；沉银时AgCl与PbCl₂溶解度差异实现二次分离。",
+   "answer": "(1)①增大接触面积，加快反应速率、使反应充分 ②2Ag₂O+N₂H₄=4Ag+N₂↑+2H₂O ③N₂H₄用量过大时初期还原过快，生成的Ag包覆在AgCl颗粒表面，阻碍OH⁻、N₂H₄与内部AgCl接触（自做推断） ④除去Cl⁻，防止氧化浸出时Ag⁺与Cl⁻生成AgCl沉淀而降低银浸出率，并将PbCl₂转化为PbO便于分离 (2)①先加入HNO₃、后加入H₂O₂ ②3Ag+4H⁺+NO₃⁻=3Ag⁺+NO↑+2H₂O；PbO+2H⁺=Pb²⁺+H₂O；2NO₂+H₂O₂=2H⁺+2NO₃⁻ (3)一次沉铅若加过量H₂SO₄强行除尽Pb²⁺，会因Ag₂SO₄ Ksp较小使Ag⁺沉淀损失；先沉去大部分铅，再加HCl沉银时PbCl₂ Ksp远大于AgCl，剩余Pb²⁺留在溶液中与AgCl分离，兼顾纯度与回收率",
+   "checkpointTags": [
+    "Ksp 的计算（由溶解度、由离子浓度）",
+    "氧化还原方程式配平初步（化合价升降法）",
+    "浓度、压强对速率的影响（本质：单位体积内活化分子数）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 110\" width=\"720\" height=\"110\"><rect x=\"10\" y=\"30\" width=\"117\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"68\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">工业废渣</text><path d=\"M127 54 H151\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"155\" y=\"30\" width=\"117\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"213\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">Ag、Au、PbO</text><path d=\"M272 54 H296\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"300\" y=\"30\" width=\"117\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"358\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">溶液b</text><path d=\"M417 54 H441\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"445\" y=\"30\" width=\"117\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"503\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">溶液c</text><path d=\"M562 54 H586\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"590\" y=\"30\" width=\"117\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"648\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">高纯银粉</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"none\" stroke=\"black\"/></marker></defs></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 110\" width=\"720\" height=\"110\"><rect x=\"10\" y=\"30\" width=\"117\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"68\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">工业废渣</text><path d=\"M127 54 H151\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"155\" y=\"30\" width=\"117\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"213\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">Ag、Au、PbO</text><path d=\"M272 54 H296\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"300\" y=\"30\" width=\"117\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"358\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">溶液b</text><path d=\"M417 54 H441\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"445\" y=\"30\" width=\"117\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"503\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">溶液c</text><path d=\"M562 54 H586\" stroke=\"black\" marker-end=\"url(#a)\"/><rect x=\"590\" y=\"30\" width=\"117\" height=\"48\" fill=\"none\" stroke=\"black\"/><text x=\"648\" y=\"59\" text-anchor=\"middle\" font-size=\"15\">高纯银粉</text><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6\" fill=\"none\" stroke=\"black\"/></marker></defs></svg>",
+   "id": "MOCK-XHS28-CHEMC1-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs28-chemC1",
+   "province": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学",
+   "score": 12,
+   "source": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学第18题（小红书公开帖，28批laneC转录）",
+   "stem": "（12分）利用工业废渣（主要含AgCl，少量PbCl₂和Au）生产金、高纯银粉。流程：废渣—i.NaOH ii.N₂H₄脱氯→溶液a＋(Ag、Au、PbO)—HNO₃、H₂O₂氧化浸出→溶液b＋Au—H₂SO₄沉铅→PbSO₄＋溶液c—HCl沉银，i.NaOH ii.N₂H₄还原→高纯银粉。已知Ksp：Ag₂SO₄ 1.2×10⁻⁵、PbSO₄ 1.8×10⁻⁸、AgCl 1.8×10⁻¹⁰、PbCl₂ 1.7×10⁻⁵。(1)脱氯：①废渣磨成细粉目的___；②Ag₂O与N₂H₄反应方程式___；③相同时间N₂H₄用量增大Ag还原率先升后降，超过v₁mL后AgCl未完全反应，原因是___；④脱氯目的___。(2)取Ag、PbO、Au混合物加HNO₃产生红棕色气体，随后加H₂O₂红棕色消失、部分固体溶解。①加入HNO₃、H₂O₂的方式___；②反应离子方程式有___。(3)沉铅分离约70%铅，沉银分离剩余铅；为提高银粉纯度和回收率需H₂SO₄、HCl两次除铅，原因是___。",
+   "subject": "化学",
+   "tags": [
+    "工业流程",
+    "Ksp分离",
+    "氧化还原"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "Mg₃N₂中N为-3价，与H₂O或HCl中带部分正电的H结合成NH₃；酚酞颜色变化反映先NH₃后HCl逸出；500℃产率用动力学未达平衡解释。",
+   "answer": "(1)①Mg₃N₂+6H₂O=3Mg(OH)₂+2NH₃↑ ③另取等体积滤液，加入足量NaOH溶液加热蒸出NH₃，用已知浓度酸吸收并反滴定（或硼酸吸收后用标准盐酸滴定），由此得NH₃量 (2)c、e；先逸出的NH₃使酚酞变红，Mg₃N₂耗尽后过量HCl逸出使溶液呈酸性而褪色；HCl中H带部分正电荷，可与N³⁻结合生成NH₃，Cl⁻与Mg²⁺结合生成MgCl₂，类似水解过程 (3)做对照实验：相同温度、相同时间分别单独加热等量NH₄Cl、单独加热Mg₃N₂及二者混合物，前两者产生NH₃很少或无、混合物明显产生NH₃，证实来自二者反应；生成的NH₃迅速逸出高温反应区并被收集，停留时间短，分解反应速率慢、未达到分解平衡",
+   "checkpointTags": [
+    "共价键的极性（极性键与非极性键）",
+    "中和滴定的原理与主要仪器（酸式、碱式滴定管的选用与读数）",
+    "化学平衡状态的特征与判断（等、定）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 180\" width=\"720\" height=\"180\"><rect x=\"8\" y=\"8\" width=\"704\" height=\"164\" fill=\"none\" stroke=\"black\"/><text x=\"24\" y=\"42\" font-size=\"16\">a NaCl＋浓硫酸加热制HCl  b 直管→酚酞溶液</text><text x=\"24\" y=\"72\" font-size=\"16\">c Mg₃N₂加热(长进气管)  d Mg₃N₂加热(短进气管)  e 倒扣漏斗→酚酞溶液</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 180\" width=\"720\" height=\"180\"><rect x=\"8\" y=\"8\" width=\"704\" height=\"164\" fill=\"none\" stroke=\"black\"/><text x=\"24\" y=\"42\" font-size=\"16\">a NaCl＋浓硫酸加热制HCl  b 直管→酚酞溶液</text><text x=\"24\" y=\"72\" font-size=\"16\">c Mg₃N₂加热(长进气管)  d Mg₃N₂加热(短进气管)  e 倒扣漏斗→酚酞溶液</text></svg>",
+   "id": "MOCK-XHS28-CHEMC1-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs28-chemC1",
+   "province": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学",
+   "score": 12,
+   "source": "北京市朝阳区2026~2027学年度第一学期期中质量检测高三化学第19题（小红书公开帖，28批laneC转录）",
+   "stem": "（12分）探究Mg₃N₂转化为NH₃，已知甲基橙变色范围3.1~4.4。(1)①Mg₃N₂水解产NH₃方程式___；②称mg研细Mg₃N₂加足量水、过滤得v₁mL滤液，甲基橙指示、硫酸滴定氨；③滤液含溶解Mg(OH)₂影响测定，补充实验获得NH₃量的方案___（忽略氨水对Mg(OH)₂溶解影响）；④HCl气体能与Mg₃N₂反应得到NH₃。(2)将HCl气体通入盛Mg₃N₂的烧瓶，用酚酞检验逸出物。装置a为NaCl固体＋浓硫酸加热制HCl，b为直导管通入酚酞溶液，c为加热的Mg₃N₂烧瓶且进气管伸至底部，d为加热的Mg₃N₂烧瓶且进气管短，e为倒扣漏斗通入酚酞溶液。选择装置有a、___；酚酞先变红后褪色原因___。对比H₂O、HCl结构，从化学键极性说明产生NH₃合理性___。(3)NH₄Cl与Mg₃N₂混合加热至200℃检测到NH₃。设计实验证实NH₃来自二者反应___；加热至500℃收集氨更多，资料称500℃NH₃分解达平衡时大部分转化为N₂和H₂，而实验产率接近100%，原因是___。",
+   "subject": "化学",
+   "tags": [
+    "氮化镁水解",
+    "对照实验",
+    "化学平衡与速率"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}
