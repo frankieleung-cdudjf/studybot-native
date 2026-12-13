@@ -1,0 +1,661 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin29-bio1",
+  "province": "湖北",
+  "subject": "生物",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "A错误：氨基酸至少含一个氨基和一个羧基，R基中也可能含氨基或羧基，且HSP70通过非共价相互作用协助折叠，无需断裂自身肽键。B正确：高温破坏空间结构使其变性，但不破坏肽键，变性蛋白仍可与双缩脲试剂发生紫色反应。C错误：磷脂双分子层构成生物膜基本支架，植物细胞膜不含胆固醇。D错误：植物越冬前结合水比例升高，自由水与结合水比值降低，以增强抗寒性。",
+   "answer": "B",
+   "checkpointTags": [
+    "蛋白质的变性及其应用",
+    "检测生物组织中的蛋白质（双缩脲试剂）",
+    "自由水与结合水的比值及意义"
+   ],
+   "id": "mock-douyin29-bio1-1",
+   "no": "1",
+   "options": [
+    "A. HSP70发挥功能时需断裂并重建自身肽键，其基本组成单位氨基酸均只含有一个氨基和一个羧基",
+    "B. 高温导致部分蛋白质空间结构改变而变性，但肽键并未断裂，变性蛋白仍可与双缩脲试剂发生紫色反应",
+    "C. 胆固醇属于脂质，参与构成动植物细胞膜的基本支架，同时在人体内参与血液中脂质的运输",
+    "D. 细胞内的自由水与结合水可相互转化，植物在越冬前自由水与结合水的比值会显著升高以增强抗寒性"
+   ],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 2,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "热休克蛋白（HSP70）广泛存在于动植物细胞中，当细胞受到高温、氧化等胁迫时，HSP70表达量显著升高，可结合并协助变性或未正确折叠的蛋白质恢复正常空间构象。下列关于细胞中元素与化合物的叙述，正确的是（　）",
+   "subject": "生物",
+   "tags": [
+    "蛋白质变性",
+    "双缩脲试剂",
+    "自由水与结合水"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A错误：分泌蛋白在游离核糖体上合成一段信号肽后，随核糖体转移至粗面内质网上边合成边进入内质网腔。B错误：细胞骨架由蛋白质纤维（微丝、微管、中间纤维）组成，不含纤维素。C正确：COPI囊泡特异性识别含KDEL序列的驻留蛋白并回收，既保证细胞器功能专一性，又维持膜面积及成分动态平衡。D错误：胞吐排出分泌蛋白需要消耗ATP。",
+   "answer": "C",
+   "checkpointTags": [
+    "分泌蛋白的合成与运输（同位素标记法）",
+    "生物膜在结构和功能上的联系",
+    "生物膜系统的功能"
+   ],
+   "id": "mock-douyin29-bio1-2",
+   "no": "2",
+   "options": [
+    "A. 分泌蛋白在游离核糖体上完成全部肽链合成后，直接进入内质网腔进行折叠与糖基化修饰",
+    "B. COPI与COPII囊泡的定向运输依赖于细胞骨架，构成细胞骨架的主要成分是纤维素和多糖",
+    "C. 内质网驻留蛋白的回收机制体现了生物膜系统的选择性识别与膜成分的动态平衡",
+    "D. 高尔基体对分泌蛋白加工分类后，分泌小泡与细胞膜融合将分泌蛋白排出细胞的过程不消耗能量"
+   ],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 2,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "真核细胞中，内质网与高尔基体之间存在精密的双向囊泡运输：COPII被膜囊泡负责将正确折叠的分泌蛋白从内质网运往高尔基体，而COPI被膜囊泡则负责将误运至高尔基体的内质网驻留蛋白（含有特定KDEL信号序列）回收至内质网。下列相关叙述正确的是（　）",
+   "subject": "生物",
+   "tags": [
+    "囊泡运输",
+    "生物膜系统",
+    "分泌蛋白"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A正确：胃腔$\\mathrm{H^{+}}$浓度远高于细胞内，该酶耗ATP逆浓度泵出$\\mathrm{H^{+}}$并泵入$\\mathrm{K^{+}}$，属主动运输并伴随载体构象改变。B错误：离子经通道蛋白协助扩散不与通道蛋白结合，也不消耗ATP。C错误：交换体利用$\\mathrm{HCO_{3}^{-}}$顺浓度外排势能驱动$\\mathrm{Cl^{-}}$逆浓度进入细胞。D错误：抑制该酶后$\\mathrm{H^{+}}$分泌减少，胃腔pH升高，$\\mathrm{K^{+}}$外流也受影响。",
+   "answer": "A",
+   "checkpointTags": [
+    "主动运输的过程与特点",
+    "自由扩散与协助扩散",
+    "物质跨膜运输方式的比较"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect width=\"640\" height=\"300\" fill=\"white\"/><text x=\"90\" y=\"30\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">组织液/血液</text><text x=\"320\" y=\"30\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">胃壁细胞 (pH≈7.4)</text><text x=\"540\" y=\"30\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">胃腔 (pH 0.9~1.5)</text><line x1=\"180\" y1=\"50\" x2=\"180\" y2=\"260\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"460\" y1=\"50\" x2=\"460\" y2=\"260\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"180\" y=\"282\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">基底膜</text><text x=\"460\" y=\"282\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">顶膜</text><ellipse cx=\"180\" cy=\"130\" rx=\"42\" ry=\"30\" fill=\"#e8f2ff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"180\" y=\"126\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">交换体</text><text x=\"180\" y=\"146\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">Cl⁻/HCO₃⁻</text><line x1=\"230\" y1=\"115\" x2=\"195\" y2=\"115\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"195,115 203.1,111.1 203.1,118.9\" fill=\"#111\"/><text x=\"245\" y=\"108\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" font-family=\"sans-serif\">HCO₃⁻ 顺浓度</text><line x1=\"165\" y1=\"155\" x2=\"105\" y2=\"155\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"105,155 113.1,151.1 113.1,158.9\" fill=\"#111\"/><text x=\"95\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">HCO₃⁻</text><text x=\"95\" y=\"185\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">Cl⁻</text><line x1=\"105\" y1=\"180\" x2=\"165\" y2=\"180\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"165,180 156.9,183.9 156.9,176.1\" fill=\"#111\"/><text x=\"245\" y=\"185\" font-size=\"13\" text-anchor=\"start\" fill=\"#111\" font-family=\"sans-serif\">Cl⁻ 逆浓度</text><rect x=\"275\" y=\"95\" width=\"130\" height=\"70\" rx=\"6\" fill=\"#fff8e6\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"340\" y=\"120\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">CO₂+H₂O</text><text x=\"340\" y=\"142\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">碳酸酐酶</text><text x=\"340\" y=\"160\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">H⁺+HCO₃⁻</text><ellipse cx=\"460\" cy=\"105\" rx=\"48\" ry=\"34\" fill=\"#ffe8e8\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"460\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">H⁺/K⁺-</text><text x=\"460\" y=\"120\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">ATP酶</text><text x=\"460\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">ATP→ADP+Pi 奥美拉唑(抑制)</text><line x1=\"500\" y1=\"90\" x2=\"550\" y2=\"90\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"550,90 541.9,93.9 541.9,86.1\" fill=\"#111\"/><text x=\"565\" y=\"86\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">H⁺</text><line x1=\"550\" y1=\"125\" x2=\"505\" y2=\"125\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"505,125 513.1,121.1 513.1,128.9\" fill=\"#111\"/><text x=\"565\" y=\"130\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">K⁺</text><rect x=\"415\" y=\"170\" width=\"90\" height=\"26\" rx=\"6\" fill=\"#eaffea\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"460\" y=\"188\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">K⁺通道</text><line x1=\"485\" y1=\"183\" x2=\"545\" y2=\"183\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"545,183 536.9,186.9 536.9,179.1\" fill=\"#111\"/><text x=\"565\" y=\"188\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">K⁺ 顺浓度</text><rect x=\"415\" y=\"225\" width=\"90\" height=\"26\" rx=\"6\" fill=\"#eaffea\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"460\" y=\"243\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">Cl⁻通道</text><line x1=\"485\" y1=\"238\" x2=\"545\" y2=\"238\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"545,238 536.9,241.9 536.9,234.1\" fill=\"#111\"/><text x=\"565\" y=\"243\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">Cl⁻ 顺浓度梯度</text></svg>",
+   "id": "mock-douyin29-bio1-3",
+   "no": "3",
+   "options": [
+    "A. $\\mathrm{H^{+}/K^{+}}$-ATP酶将$\\mathrm{H^{+}}$泵入胃腔的同时将$\\mathrm{K^{+}}$运入细胞，该过程属于主动运输且伴随载体构象改变",
+    "B. $\\mathrm{Cl^{-}}$通过顶膜上的通道蛋白进入胃腔时需要与通道蛋白特异性结合并直接消耗ATP",
+    "C. $\\mathrm{HCO_{3}^{-}}$经基底膜上的交换体排入组织液的同时促进$\\mathrm{Cl^{-}}$顺浓度梯度进入胃壁细胞",
+    "D. 口服奥美拉唑后，胃壁细胞内$\\mathrm{K^{+}}$外流至胃腔的速率不受影响，胃腔内pH会显著降低"
+   ],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 2,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "人体胃壁细胞分泌胃酸（主要成分为HCl，胃腔内pH约为0.9～1.5，细胞内pH约为7.4）的跨膜运输机制如图1所示：顶膜上$\\mathrm{H^{+}/K^{+}}$-ATP酶（可被奥美拉唑抑制）耗ATP将$\\mathrm{H^{+}}$泵入胃腔、将$\\mathrm{K^{+}}$运入细胞，$\\mathrm{K^{+}}$、$\\mathrm{Cl^{-}}$经顶膜通道顺浓度梯度进入胃腔；细胞内$\\mathrm{CO_{2}+H_{2}O}$在碳酸酐酶催化下生成$\\mathrm{H^{+}}$和$\\mathrm{HCO_{3}^{-}}$，基底膜上交换体将$\\mathrm{HCO_{3}^{-}}$顺浓度排出至组织液/血液、将$\\mathrm{Cl^{-}}$逆浓度运入细胞。临床常用质子泵抑制剂奥美拉唑特异性抑制$\\mathrm{H^{+}/K^{+}}$-ATP酶的活性，以治疗胃酸过多引起的胃溃疡。下列分析正确的是（　）",
+   "subject": "生物",
+   "tags": [
+    "主动运输",
+    "协助扩散",
+    "胃酸分泌"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A错误：有氧呼吸产生$\\mathrm{CO_{2}}$为3、消耗葡萄糖$\\frac{3}{6}=0.5$；无氧呼吸产生$\\mathrm{CO_{2}}$为$7-3=4$、消耗葡萄糖$\\frac{4}{2}=2.0$（单位均为$\\mathrm{mmol\\cdot h^{-1}}$），之比为1∶4。B错误：产$\\mathrm{CO_{2}}$场所有线粒体基质和细胞质基质，产ATP最多的是线粒体内膜。C错误：大部分能量仍留在酒精中。D正确：升高$\\mathrm{O_{2}}$抑制无氧呼吸，$\\mathrm{CO_{2}}$释放总速率可能下降。",
+   "answer": "D",
+   "checkpointTags": [
+    "O₂ 吸收量与 CO₂ 释放量的定量分析",
+    "有氧呼吸与无氧呼吸的比较",
+    "温度、O₂ 浓度对呼吸速率的影响（曲线）"
+   ],
+   "id": "mock-douyin29-bio1-4",
+   "no": "4",
+   "options": [
+    "A. 该器官在$\\mathrm{O_{2}}$浓度为5%时，有氧呼吸与无氧呼吸消耗的葡萄糖速率之比为1∶2",
+    "B. 此时该器官细胞呼吸产生$\\mathrm{CO_{2}}$的场所只有线粒体基质，产生ATP最多的场所是细胞质基质",
+    "C. 无氧呼吸过程中，葡萄糖分子中的大部分能量以热能形式散失，其余全部储存在ATP中",
+    "D. 若将$\\mathrm{O_{2}}$浓度由5%适当升高至10%，该器官的$\\mathrm{CO_{2}}$释放总速率可能会先下降"
+   ],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 2,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "某二倍体植物非绿色贮藏器官（呼吸底物仅为葡萄糖）在适宜温度下进行细胞呼吸。当环境中$\\mathrm{O_{2}}$浓度为5%时，测得该器官$\\mathrm{O_{2}}$吸收速率为$3\\ \\mathrm{mmol\\cdot h^{-1}}$，$\\mathrm{CO_{2}}$释放速率为$7\\ \\mathrm{mmol\\cdot h^{-1}}$。下列相关叙述正确的是（　）",
+   "subject": "生物",
+   "tags": [
+    "细胞呼吸定量分析",
+    "有氧呼吸",
+    "无氧呼吸"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A错误：减数分裂Ⅱ前期、中期也处于BC段但无同源染色体；CD段原因是着丝粒分裂、姐妹染色单体分开。B正确：图2乙处于减数分裂Ⅱ后期（DE段），细胞质均等分裂，在卵巢中必为第一极体，其子细胞（第二极体）将退化消失。C错误：A与a也可能由同源染色体非姐妹染色单体互换所致。D错误：有丝分裂后期（DE段内）含4个染色体组、8条染色体。",
+   "answer": "B",
+   "checkpointTags": [
+    "卵细胞的形成过程及其与精子形成的比较",
+    "减数分裂中染色体、DNA 数量的变化规律",
+    "减数分裂与有丝分裂的比较及图像识别"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 320\" width=\"640\" height=\"320\"><rect width=\"640\" height=\"320\" fill=\"white\"/><text x=\"170\" y=\"28\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">甲</text><text x=\"490\" y=\"28\" font-size=\"17\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">乙</text><line x1=\"70\" y1=\"50\" x2=\"70\" y2=\"260\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"70\" y1=\"260\" x2=\"330\" y2=\"260\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"35\" y=\"160\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">每条染色体上DNA含量</text><text x=\"200\" y=\"290\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">细胞分裂时期</text><text x=\"55\" y=\"95\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">2</text><text x=\"55\" y=\"225\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">1</text><line x1=\"70\" y1=\"90\" x2=\"330\" y2=\"90\" stroke=\"#999\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"220\" x2=\"330\" y2=\"220\" stroke=\"#999\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><polyline points=\"70,220 110,220 155,90 245,90 275,220 325,220\" fill=\"none\" stroke=\"#123a7a\" stroke-width=\"3\"/><text x=\"105\" y=\"205\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">A</text><text x=\"155\" y=\"75\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">B</text><text x=\"245\" y=\"75\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">C</text><text x=\"282\" y=\"205\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">D</text><text x=\"320\" y=\"205\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">E</text><ellipse cx=\"490\" cy=\"155\" rx=\"125\" ry=\"85\" fill=\"none\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"405\" y1=\"155\" x2=\"455\" y2=\"105\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"405\" y1=\"155\" x2=\"455\" y2=\"210\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"575\" y1=\"155\" x2=\"525\" y2=\"105\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"575\" y1=\"155\" x2=\"525\" y2=\"210\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"392\" y=\"146\" width=\"16\" height=\"16\" rx=\"6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"567\" y=\"146\" width=\"16\" height=\"16\" rx=\"6\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><polyline points=\"440,92 462,112 484,92\" fill=\"none\" stroke=\"#111\" stroke-width=\"6\"/><text x=\"462\" y=\"82\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">A</text><polyline points=\"512,92 534,112 556,92\" fill=\"none\" stroke=\"#111\" stroke-width=\"6\"/><text x=\"534\" y=\"82\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">a</text><polyline points=\"440,225 462,205 484,225\" fill=\"none\" stroke=\"#777\" stroke-width=\"6\"/><text x=\"462\" y=\"248\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">B</text><polyline points=\"512,225 534,205 556,225\" fill=\"none\" stroke=\"#777\" stroke-width=\"6\"/><text x=\"534\" y=\"248\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">B</text><text x=\"490\" y=\"300\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">卵巢内正在分裂的细胞（着丝粒已分裂）</text></svg>",
+   "id": "mock-douyin29-bio1-5",
+   "no": "5",
+   "options": [
+    "A. 图2甲中BC段对应的细胞均含有同源染色体，CD段形成的原因是同源染色体分离",
+    "B. 图2乙细胞处于图2甲中的DE段，该细胞为第一极体，其分裂产生的子细胞将退化消失",
+    "C. 图2乙细胞中同一条染色体复制形成的姐妹染色单体上出现A和a，一定是基因突变导致的",
+    "D. 若图2甲表示有丝分裂过程，则DE段细胞中均含有2个染色体组和4条染色体"
+   ],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 2,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "图2甲表示某二倍体雌性动物（$2n=4$，基因型为AaBb）细胞分裂过程中每条染色体上DNA含量的变化曲线：AB段由1升至2，BC段恒为2，CD段由2降至1，DE段恒为1；图2乙表示该动物卵巢内某一正在分裂的细胞示意图，细胞质均等分裂、无同源染色体、着丝粒已分裂，两极各有一组染色体，姐妹染色单体上分别出现A与a、另一对均为B（不考虑染色体变异）。下列分析正确的是（　）",
+   "subject": "生物",
+   "tags": [
+    "减数分裂",
+    "第一极体",
+    "染色体DNA含量"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A错误：细胞凋亡是基因决定的编程性死亡，通常不引起炎症；铁死亡也受基因和代谢通路调控。B错误：癌细胞膜表面糖蛋白减少；原癌基因突变或过量表达使蛋白活性过强而非失活。C正确：抑制GPX4使脂质过氧化物堆积，诱导耐药肿瘤细胞铁死亡。D错误：肿瘤细胞无限增殖且丧失接触抑制。",
+   "answer": "C",
+   "checkpointTags": [
+    "细胞凋亡的概念与意义",
+    "细胞癌变与原癌基因、抑癌基因",
+    "细胞坏死与细胞凋亡的比较"
+   ],
+   "id": "mock-douyin29-bio1-6",
+   "no": "6",
+   "options": [
+    "A. 铁死亡与细胞凋亡均不受基因调控，二者都会引起周围组织发生剧烈的炎症反应",
+    "B. 正常体细胞癌变后细胞膜表面糖蛋白增多，且原癌基因和抑癌基因均发生突变失活",
+    "C. 研发特异性抑制GPX4活性的靶向药物，有望诱导耐药性肿瘤细胞发生铁死亡以抑制肿瘤生长",
+    "D. 高度分化的肿瘤细胞不再具有细胞周期，其在体外适宜培养条件下仍存在接触抑制现象"
+   ],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 2,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "铁死亡是一种区别于细胞凋亡的新型调节性细胞死亡方式，其特征是细胞内$\\mathrm{Fe^{2+}}$过量蓄积、脂质过氧化物大量堆积并导致细胞膜破裂。谷胱甘肽过氧化物酶4（GPX4）可利用还原型谷胱甘肽（GSH）清除脂质过氧化物，从而抑制铁死亡。研究发现，部分耐药性肿瘤细胞高表达GPX4以逃避铁死亡。下列叙述正确的是（　）",
+   "subject": "生物",
+   "tags": [
+    "铁死亡",
+    "细胞凋亡",
+    "细胞癌变"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A正确：多起点双向复制可高效完成长DNA复制。B错误：解旋酶断裂氢键，DNA聚合酶仅催化磷酸二酯键形成。C错误：1000个碱基对中A=T=300、G=C=700，复制3次需胞嘧啶脱氧核苷酸$(2^{3}-1)\\times700=4900$个。D错误：连接冈崎片段缺口的是DNA连接酶。",
+   "answer": "A",
+   "checkpointTags": [
+    "DNA 复制的过程",
+    "DNA 复制的相关计算（子代 DNA 与链的标记）",
+    "DNA 复制的条件、场所与特点"
+   ],
+   "id": "mock-douyin29-bio1-7",
+   "no": "7",
+   "options": [
+    "A. 多起点双向复制显著缩短了真核生物核DNA复制所需时间，体现了结构与功能相适应的生物学观点",
+    "B. 核DNA复制时，解旋酶催化磷酸二酯键断裂，DNA聚合酶催化氢键和磷酸二酯键形成",
+    "C. 若将某不含$^{15}\\mathrm{N}$的大肠杆菌（拟核DNA含1000个碱基对，其中腺嘌呤300个）置于含$^{15}\\mathrm{N}$的培养基中连续复制3次，共需游离的胞嘧啶脱氧核苷酸5600个",
+    "D. 后随链上相邻冈崎片段之间的缺口需依靠RNA聚合酶催化形成磷酸二酯键才能连接成完整长链"
+   ],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 2,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "真核生物核DNA复制时，每条染色体上存在多个复制起点，每个复制起点处解旋酶解开双链后形成复制叉并向两侧延伸；由于DNA聚合酶只能从子链的5'端向3'端延伸，因此两条子链分别以连续合成（前导链）和分段合成（后随链，形成冈崎片段）的方式进行。下列相关叙述正确的是（　）",
+   "subject": "生物",
+   "tags": [
+    "DNA复制",
+    "冈崎片段",
+    "复制计算"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A错误：组蛋白乙酰化不改变碱基排列顺序。B错误：HDAC使染色质浓缩，阻碍RNA聚合酶与启动子结合，抑制转录。C错误：一种密码子只能编码一种氨基酸（或终止），可变剪接产生不同mRNA。D正确：组蛋白修饰与DNA甲基化均属表观遗传，可传递给子代细胞。",
+   "answer": "D",
+   "checkpointTags": [
+    "表观遗传",
+    "基因的选择性表达",
+    "密码子与反密码子"
+   ],
+   "id": "mock-douyin29-bio1-8",
+   "no": "8",
+   "options": [
+    "A. 组蛋白乙酰化通过改变DNA分子的碱基排列顺序，从而引起生物体表型发生可遗传的变化",
+    "B. 当细胞内HDAC活性显著增强时，染色质趋于高度浓缩，有利于RNA聚合酶与启动子结合并启动转录",
+    "C. 同一基因经可变剪接产生多种不同的蛋白质，说明一个密码子可以同时编码多种不同的氨基酸",
+    "D. 组蛋白乙酰化修饰与DNA甲基化修饰均属于表观遗传调控机制，可在细胞分裂过程中传递给子代细胞"
+   ],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 2,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "真核生物染色质由DNA和组蛋白构成。组蛋白乙酰转移酶（HAT）可催化组蛋白尾部赖氨酸残基发生乙酰化，中和组蛋白所带正电荷，使组蛋白与带负电荷的DNA结合松散；而组蛋白去乙酰化酶（HDAC）则催化相反过程。此外，同一基因转录产生的前体mRNA经不同方式剪接可形成多种成熟mRNA。下列叙述正确的是（　）",
+   "subject": "生物",
+   "tags": [
+    "表观遗传",
+    "组蛋白乙酰化",
+    "可变剪接"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A错误：双亲正常、女儿患病，为常染色体隐性遗传；片段总长均为1200 bp，致病基因由碱基对替换所致。B错误：aa酶切得800+400 bp，说明a含1个BamHI位点，A不含。C正确：$\\mathrm{II_{2}}$为Aa；$q^{2}=\\frac{1}{10000}$得$q=\\frac{1}{100}$，正常女性为Aa概率$\\frac{2q}{1+q}=\\frac{2}{101}$，生患病孩子概率$\\frac{2}{101}\\times\\frac{1}{4}=\\frac{1}{202}$。D错误：Aa×Aa再生Aa概率为$\\frac{1}{2}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "遗传系谱图的分析方法",
+    "伴性遗传与常染色体遗传的判断",
+    "遗传平衡定律的应用 *"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 320\" width=\"640\" height=\"320\"><rect width=\"640\" height=\"320\" fill=\"white\"/><text x=\"160\" y=\"28\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">甲 家系图</text><text x=\"470\" y=\"28\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">乙 BamHI酶切电泳</text><rect x=\"90\" y=\"60\" width=\"46\" height=\"46\" rx=\"6\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"113\" y=\"52\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">I₁</text><ellipse cx=\"235\" cy=\"83\" rx=\"24\" ry=\"24\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"235\" y=\"52\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">I₂</text><line x1=\"136\" y1=\"83\" x2=\"211\" y2=\"83\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"174\" y1=\"83\" x2=\"174\" y2=\"130\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"113\" y1=\"130\" x2=\"235\" y2=\"130\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"113\" y1=\"130\" x2=\"113\" y2=\"165\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"235\" y1=\"130\" x2=\"235\" y2=\"165\" stroke=\"#111\" stroke-width=\"2\"/><ellipse cx=\"113\" cy=\"190\" rx=\"24\" ry=\"24\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"113\" y=\"235\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">II₁ 患病女</text><rect x=\"212\" y=\"166\" width=\"46\" height=\"46\" rx=\"6\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"235\" y=\"235\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">II₂ 正常男</text><rect x=\"55\" y=\"262\" width=\"18\" height=\"18\" rx=\"6\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"105\" y=\"277\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">正常男</text><ellipse cx=\"165\" cy=\"271\" rx=\"10\" ry=\"10\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"205\" y=\"277\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">正常女</text><ellipse cx=\"255\" cy=\"271\" rx=\"10\" ry=\"10\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"295\" y=\"277\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">患病女</text><rect x=\"360\" y=\"55\" width=\"250\" height=\"230\" rx=\"6\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"400\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">I₁</text><text x=\"455\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">I₂</text><text x=\"510\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">II₁</text><text x=\"565\" y=\"48\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">II₂</text><rect x=\"382\" y=\"62\" width=\"36\" height=\"10\" rx=\"6\" fill=\"#ccc\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"437\" y=\"62\" width=\"36\" height=\"10\" rx=\"6\" fill=\"#ccc\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"492\" y=\"62\" width=\"36\" height=\"10\" rx=\"6\" fill=\"#ccc\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"547\" y=\"62\" width=\"36\" height=\"10\" rx=\"6\" fill=\"#ccc\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"340\" y=\"122\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">1200 bp</text><text x=\"340\" y=\"192\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">800 bp</text><text x=\"340\" y=\"262\" font-size=\"13\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">400 bp</text><rect x=\"382\" y=\"112\" width=\"36\" height=\"10\" rx=\"2\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"437\" y=\"112\" width=\"36\" height=\"10\" rx=\"2\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"547\" y=\"112\" width=\"36\" height=\"10\" rx=\"2\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"382\" y=\"182\" width=\"36\" height=\"10\" rx=\"2\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"437\" y=\"182\" width=\"36\" height=\"10\" rx=\"2\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"492\" y=\"182\" width=\"36\" height=\"10\" rx=\"2\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"547\" y=\"182\" width=\"36\" height=\"10\" rx=\"2\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"382\" y=\"252\" width=\"36\" height=\"10\" rx=\"2\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"437\" y=\"252\" width=\"36\" height=\"10\" rx=\"2\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"492\" y=\"252\" width=\"36\" height=\"10\" rx=\"2\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"547\" y=\"252\" width=\"36\" height=\"10\" rx=\"2\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/></svg>",
+   "id": "mock-douyin29-bio1-9",
+   "no": "9",
+   "options": [
+    "A. 该病为X染色体隐性遗传病，致病基因a是由正常基因A发生碱基对缺失所致",
+    "B. 正常基因A内部含有1个BamHI酶切位点，致病基因a内部不含该酶切位点",
+    "C. $\\mathrm{II_{2}}$的基因型为Aa；若该地区人群中该病发病率为$\\frac{1}{10000}$，则$\\mathrm{II_{2}}$与该地区一名表型正常的女性婚配，生出患病孩子的概率为$\\frac{1}{202}$",
+    "D. 若$\\mathrm{I_{1}}$和$\\mathrm{I_{2}}$再生育一个孩子，该孩子基因检测电泳结果与$\\mathrm{II_{2}}$相同的概率为$\\frac{1}{4}$"
+   ],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 2,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "某单基因遗传病由等位基因A/a控制（不考虑基因突变和染色体变异），图3甲为该病某家系的遗传系谱图：$\\mathrm{I_{1}}$正常男与$\\mathrm{I_{2}}$正常女婚配，女儿$\\mathrm{II_{1}}$患病，儿子$\\mathrm{II_{2}}$正常。科研人员提取该家系4名成员的基因组DNA，对含A/a基因的1200 bp片段进行PCR扩增，扩增产物经限制酶BamHI完全酶切后进行琼脂糖凝胶电泳，结果如图3乙所示：$\\mathrm{I_{1}}$、$\\mathrm{I_{2}}$、$\\mathrm{II_{2}}$均有1200 bp、800 bp、400 bp三条带，$\\mathrm{II_{1}}$只有800 bp和400 bp两条带。下列叙述正确的是（　）",
+   "subject": "生物",
+   "tags": [
+    "常染色体隐性遗传",
+    "电泳分析",
+    "遗传平衡"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A错误：$\\mathrm{F_{1}}$（AC，19条）无同源染色体，联会紊乱，高度不育。B正确：秋水仙素抑制纺锤体形成使染色体加倍为AACC，恢复可育性。C错误：AACC与AA杂交后代AAC高度不育，存在生殖隔离。D错误：多倍体形成可直接产生生殖隔离，无需长期地理隔离。",
+   "answer": "B",
+   "checkpointTags": [
+    "二倍体、多倍体与单倍体",
+    "染色体组的概念与判断",
+    "隔离与物种的形成"
+   ],
+   "id": "mock-douyin29-bio1-10",
+   "no": "10",
+   "options": [
+    "A. 远缘杂交获得的$\\mathrm{F_{1}}$细胞中含有19条染色体，减数分裂时能形成9个四分体且高度可育",
+    "B. 秋水仙素通过抑制有丝分裂前期纺锤体的形成，使$\\mathrm{F_{1}}$细胞染色体数目加倍从而恢复可育性",
+    "C. 人工合成的异源四倍体油菜与普通白菜杂交可产生三倍体后代，说明二者之间不存在生殖隔离",
+    "D. 该人工合成物种的过程表明，所有新物种的形成都必须先经历长期的地理隔离再产生生殖隔离"
+   ],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 2,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "我国育种专家将二倍体普通白菜（$2n=20$，染色体组表示为AA）与二倍体甘蓝（$2n=18$，染色体组表示为CC）进行远缘杂交获得$\\mathrm{F_{1}}$，再用适宜浓度的秋水仙素处理$\\mathrm{F_{1}}$幼苗，成功人工合成了可育的异源四倍体油菜（$2n=38$，染色体组表示为AACC）。下列相关叙述正确的是（　）",
+   "subject": "生物",
+   "tags": [
+    "异源四倍体",
+    "秋水仙素",
+    "生殖隔离"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A错误：激素随体液运输至全身，仅作用于含特异性受体的靶细胞，起调节作用不直接参与代谢。B错误：血糖升高时副交感神经兴奋促进胰岛素分泌。C错误：2型糖尿病早期胰岛素浓度往往正常甚至高于正常。D正确：GLUT4转运受阻降低葡萄糖摄取，引起胰岛素抵抗和餐后血糖持续偏高。",
+   "answer": "D",
+   "checkpointTags": [
+    "胰岛素与胰高血糖素的作用",
+    "血糖平衡调节的过程",
+    "糖尿病及其防治"
+   ],
+   "id": "mock-douyin29-bio1-11",
+   "no": "11",
+   "options": [
+    "A. 胰岛素经体液定向运输至骨骼肌和肝脏等靶细胞，并直接参与细胞内葡萄糖的氧化分解",
+    "B. 血糖浓度升高时，下丘脑通过副交感神经释放神经递质抑制胰岛B细胞分泌胰岛素",
+    "C. 与健康人相比，2型糖尿病患者餐后血浆胰岛素浓度一定显著低于正常水平",
+    "D. 若靶细胞内GLUT4囊泡向细胞膜转运受阻，则可能引起胰岛素抵抗并导致餐后血糖持续偏高"
+   ],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 2,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "餐后血糖升高时，胰岛B细胞分泌的胰岛素与骨骼肌细胞膜上的胰岛素受体结合，激活细胞内信号转导通路，促使细胞质中储存葡萄糖转运蛋白GLUT4的囊泡向细胞膜移动并融合，从而显著提高骨骼肌细胞摄取葡萄糖的速率。2型糖尿病患者常存在“胰岛素抵抗”（靶细胞对胰岛素敏感性下降）现象。下列分析正确的是（　）",
+   "subject": "生物",
+   "tags": [
+    "胰岛素抵抗",
+    "血糖调节",
+    "GLUT4"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A正确：降低细胞外液$\\mathrm{Na^{+}}$浓度减小内流驱动力、峰值下降，静息电位主要取决于$\\mathrm{K^{+}}$浓度差而基本不变。B错误：a→b由$\\mathrm{Na^{+}}$内流引起，c→d由$\\mathrm{K^{+}}$外流引起。C错误：IPSP通常由$\\mathrm{Cl^{-}}$内流或$\\mathrm{K^{+}}$外流所致。D错误：同时刺激时EPSP与IPSP抵消未达阈电位，且兴奋单向传导。",
+   "answer": "A",
+   "checkpointTags": [
+    "静息电位的形成",
+    "动作电位的形成与恢复",
+    "兴奋在神经元之间的传递"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><text x=\"160\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">甲 动作电位</text><text x=\"480\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">乙 突触后电位</text><line x1=\"60\" y1=\"40\" x2=\"60\" y2=\"270\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"60\" y1=\"270\" x2=\"310\" y2=\"270\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"30\" y=\"160\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">膜电位/mV</text><text x=\"185\" y=\"298\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">时间/ms</text><text x=\"48\" y=\"55\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">50</text><text x=\"48\" y=\"95\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">25</text><text x=\"48\" y=\"135\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">0</text><text x=\"48\" y=\"175\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">-25</text><text x=\"48\" y=\"215\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">-50</text><text x=\"48\" y=\"250\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">-75</text><text x=\"70\" y=\"288\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">0</text><text x=\"130\" y=\"288\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">1</text><text x=\"190\" y=\"288\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">2</text><text x=\"250\" y=\"288\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">3~6</text><polyline points=\"60,248 125,248 165,90 185,62 225,150 255,255 310,240\" fill=\"none\" stroke=\"#123a7a\" stroke-width=\"3\"/><polyline points=\"60,248 125,248 165,110 185,98 225,165 255,255 310,240\" fill=\"none\" stroke=\"#a33\" stroke-width=\"3\"/><text x=\"185\" y=\"50\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">b 曲线I(正常)峰约+38</text><text x=\"240\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">c 曲线II峰约+13</text><text x=\"120\" y=\"232\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">a 静息约-70</text><text x=\"262\" y=\"272\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">d</text><line x1=\"380\" y1=\"40\" x2=\"380\" y2=\"270\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"380\" y1=\"270\" x2=\"620\" y2=\"270\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"352\" y=\"160\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">突触后膜电位/mV</text><text x=\"500\" y=\"298\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">时间/ms</text><text x=\"372\" y=\"60\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">-40</text><text x=\"372\" y=\"105\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">-50</text><text x=\"372\" y=\"150\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">-60</text><text x=\"372\" y=\"195\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">-70</text><text x=\"372\" y=\"240\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">-80</text><text x=\"372\" y=\"265\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">-90</text><line x1=\"380\" y1=\"128\" x2=\"620\" y2=\"128\" stroke=\"#a33\" stroke-width=\"2\"/><text x=\"560\" y=\"118\" font-size=\"13\" text-anchor=\"middle\" fill=\"#a33\" font-family=\"sans-serif\">阈电位(-55 mV)</text><polyline points=\"380,195 430,195 455,152 480,195 510,195 535,242 560,195 585,205 600,188 620,195\" fill=\"none\" stroke=\"#123a7a\" stroke-width=\"3\"/><text x=\"455\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">刺激突触A(兴奋性)</text><text x=\"535\" y=\"262\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">刺激突触B(抑制性)</text><text x=\"600\" y=\"175\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">同时刺激A和B</text></svg>",
+   "id": "mock-douyin29-bio1-12",
+   "no": "12",
+   "options": [
+    "A. 图4甲中曲线Ⅱ可能是适当降低细胞外液$\\mathrm{Na^{+}}$浓度所致，此时动作电位峰值降低而静息电位基本不变",
+    "B. 图4甲中a→b段膜电位变化主要由$\\mathrm{K^{+}}$外流引起，c→d段膜电位恢复主要由$\\mathrm{Na^{+}}$内流引起",
+    "C. 图4乙中刺激突触B时引起突触后膜超极化，可能是抑制性递质促使突触后膜$\\mathrm{Na^{+}}$通道开放所致",
+    "D. 图4乙中同时刺激突触A和突触B时，突触后膜必然达到阈电位并引发动作电位沿轴突双向传导"
+   ],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 2,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "科研人员利用微电极技术记录离体神经纤维受适宜刺激后的膜电位变化（图4甲，曲线Ⅰ为正常细胞外液条件，静息电位约-70 mV、峰值约+38 mV；曲线Ⅱ为仅改变细胞外液某一种离子浓度后的记录结果，静息电位基本不变、峰值降至约+13 mV），并在另一实验中记录某神经元胞体同时接受突触A（兴奋性）和突触B（抑制性）传入信号时的突触后膜电位变化（图4乙，静息约-70 mV，阈电位-55 mV；单独刺激A升至约-58 mV，单独刺激B降至约-82 mV，同时刺激A和B时约为-68 mV，未达阈电位）。下列分析正确的是（　）",
+   "subject": "生物",
+   "tags": [
+    "动作电位",
+    "突触后电位",
+    "离子浓度"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A错误：mRNA在细胞质核糖体翻译，不逆转录、不整合入核基因组。B错误：浆细胞不识别抗原、不能增殖分化。C正确：抗原蛋白经呈递可激活辅助性T细胞和细胞毒性T细胞。D错误：记忆B细胞分化为浆细胞后由浆细胞分泌抗体，本身不分泌抗体。",
+   "answer": "C",
+   "checkpointTags": [
+    "疫苗与免疫预防",
+    "体液免疫的过程",
+    "细胞免疫的过程"
+   ],
+   "id": "mock-douyin29-bio1-13",
+   "no": "13",
+   "options": [
+    "A. 包裹在LNP中的mRNA进入人体细胞后需先逆转录为DNA并整合到核基因组中，再表达出抗原蛋白",
+    "B. 翻译产生的抗原蛋白直接作用于浆细胞，刺激浆细胞迅速增殖分化并分泌大量特异性抗体",
+    "C. 该疫苗表达的抗原蛋白经抗原呈递细胞加工呈递后，可激活辅助性T细胞和细胞毒性T细胞",
+    "D. 接种mRNA疫苗后机体会产生记忆细胞，当相同病原体再次入侵时记忆B细胞能直接分泌大量抗体"
+   ],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 2,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "mRNA疫苗是将编码病原体抗原蛋白的成熟mRNA包裹在脂质纳米颗粒（LNP）中制成的新型疫苗。注射后，LNP协助mRNA进入人体肌细胞或树突状细胞，利用宿主细胞的核糖体翻译出抗原蛋白，进而同时激活机体的体液免疫和细胞免疫。下列关于mRNA疫苗的叙述，正确的是（　）",
+   "subject": "生物",
+   "tags": [
+    "mRNA疫苗",
+    "体液免疫",
+    "细胞免疫"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A错误：极性运输由形态学上端向下端、耗ATP。B正确：远地侧低浓度促进、近地侧高浓度抑制，体现两重性。C错误：高浓度生长素与乙烯协同抑制。D错误：敲除PIN基因后无法形成浓度梯度，丧失向地弯曲能力。",
+   "answer": "B",
+   "checkpointTags": [
+    "生长素的生理作用与两重性",
+    "根的向地性与茎的背地性分析",
+    "植物激素之间的相互作用"
+   ],
+   "id": "mock-douyin29-bio1-14",
+   "no": "14",
+   "options": [
+    "A. 生长素在根尖伸长区的极性运输方向是由形态学下端向形态学上端运输，该过程不消耗ATP",
+    "B. 根的向地生长体现了生长素在低浓度时促进生长、高浓度时抑制生长的作用特点",
+    "C. 在调控根细胞伸长生长的过程中，高浓度生长素与乙烯表现为相互拮抗的作用关系",
+    "D. 若敲除水稻中编码PIN蛋白的基因，水平放置的幼苗根尖将表现为更显著的向地弯曲生长"
+   ],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 2,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "植物激素间的协同与拮抗作用共同调控植物生长发育。研究发现，水稻幼苗根尖水平放置时，根冠平衡石细胞感知重力信号，促使生长素输出载体PIN蛋白在根冠细胞近地侧膜上富集，导致生长素在根的近地侧积累并抑制近地侧细胞伸长。同时，较高浓度的生长素还能诱导乙烯合成，进一步强化对根细胞伸长的抑制。下列叙述正确的是（　）",
+   "subject": "生物",
+   "tags": [
+    "生长素两重性",
+    "根向地性",
+    "PIN蛋白"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A错误：0～4年$\\lambda=1.5>1$呈“J”形增长，4～10年$\\lambda>1$数量继续增加，第10年达最大值。B错误：10～16年$\\lambda<1$数量下降，16～20年$\\lambda=1$数量稳定、年龄结构稳定型。C错误：甲、丙觅食水深分化，竞争相对缓和。D正确：生态位分化是长期自然选择协同进化结果，有利于充分利用资源。",
+   "answer": "D",
+   "checkpointTags": [
+    "种群的\"J\"形增长",
+    "种群数量的波动",
+    "群落的季节性与生态位"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\" width=\"640\" height=\"340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><text x=\"165\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">甲 λ值变化</text><text x=\"485\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">乙 生态位分布</text><line x1=\"60\" y1=\"45\" x2=\"60\" y2=\"270\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"60\" y1=\"270\" x2=\"320\" y2=\"270\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"28\" y=\"160\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">λ值(Nt+1/Nt)</text><text x=\"190\" y=\"298\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">时间/年</text><text x=\"50\" y=\"80\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">1.5</text><text x=\"50\" y=\"155\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">1.0</text><text x=\"50\" y=\"230\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">0.5</text><text x=\"60\" y=\"290\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">0</text><text x=\"112\" y=\"290\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">4</text><text x=\"164\" y=\"290\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">8</text><text x=\"190\" y=\"290\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">10</text><text x=\"242\" y=\"290\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">14</text><text x=\"268\" y=\"290\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">16</text><text x=\"320\" y=\"290\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">20</text><line x1=\"60\" y1=\"155\" x2=\"320\" y2=\"155\" stroke=\"#a33\" stroke-width=\"2\"/><text x=\"82\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" fill=\"#a33\" font-family=\"sans-serif\">λ=1</text><polyline points=\"60,80 112,80 190,155 242,230 268,155 320,155\" fill=\"none\" stroke=\"#123a7a\" stroke-width=\"3\"/><line x1=\"390\" y1=\"45\" x2=\"390\" y2=\"270\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"390\" y1=\"270\" x2=\"620\" y2=\"270\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"360\" y=\"160\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">食物类型</text><text x=\"505\" y=\"298\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">觅食水深</text><text x=\"382\" y=\"75\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">鱼虾类</text><text x=\"382\" y=\"150\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">小型无脊椎</text><text x=\"382\" y=\"225\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">水生植物</text><text x=\"440\" y=\"290\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">浅水区</text><text x=\"515\" y=\"290\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">中水区</text><text x=\"590\" y=\"290\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">深水区</text><ellipse cx=\"465\" cy=\"110\" rx=\"58\" ry=\"48\" fill=\"#bcd9ff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"465\" y=\"115\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">水鸟甲</text><ellipse cx=\"520\" cy=\"185\" rx=\"58\" ry=\"45\" fill=\"#b8ecc8\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"520\" y=\"190\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">水鸟乙</text><ellipse cx=\"575\" cy=\"105\" rx=\"52\" ry=\"42\" fill=\"#ffe6a3\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"575\" y=\"110\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">水鸟丙</text></svg>",
+   "id": "mock-douyin29-bio1-15",
+   "no": "15",
+   "options": [
+    "A. 图5甲中第0～4年该种群数量呈“S”形增长，第4年时种群数量达到最大值",
+    "B. 图5甲中第10～14年该种群数量持续增加，第16～20年种群年龄结构为增长型",
+    "C. 图5乙中水鸟甲与水鸟丙的食物类型重叠度高，但因觅食水深完全相同而存在最激烈的种间竞争",
+    "D. 图5乙中三种水鸟在觅食水深和食物类型上的分化是长期自然选择的结果，有利于充分利用环境资源"
+   ],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 2,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "图5甲表示某自然保护区内一种草食性哺乳动物种群在20年间$\\lambda$值（当年种群数量与前一年种群数量的比值，即$\\lambda=N_{t+1}/N_{t}$）的变化曲线：0～4年$\\lambda$恒为1.5，4～10年由1.5降至1.0，10～14年由1.0降至0.5，14～16年由0.5升至1.0，16～20年恒为1.0；图5乙表示该保护区某湖泊中三种水鸟在觅食水深和食物类型上的生态位分布：水鸟甲在浅水区、以鱼虾类和小型无脊椎动物为主，水鸟乙在中水区、以小型无脊椎动物和水生植物为主，水鸟丙在深水区、以鱼虾类为主。下列分析正确的是（　）",
+   "subject": "生物",
+   "tags": [
+    "λ值",
+    "种群增长",
+    "生态位分化"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A正确：第二营养级同化量$=150+50=200$（$\\times10^{3}$），用于生长发育繁殖$=200-110=90$（$\\times10^{3}$）$=9.0\\times10^{4}\\ \\mathrm{kJ\\cdot m^{-2}\\cdot a^{-1}}$；流向第三营养级$=200-110-30-28=32$，传递效率$\\frac{32}{200}\\times100\\%=16\\%$。B错误：第一到第二营养级效率为$\\frac{150}{1200}\\times100\\%=12.5\\%$。C错误：粪便能量未被同化，不属于第二营养级流向分解者部分。D错误：总能量还包括饲料化学能。",
+   "answer": "A",
+   "checkpointTags": [
+    "能量流动的过程",
+    "能量传递效率的计算",
+    "能量流动的综合计算（至多、至少问题）"
+   ],
+   "id": "mock-douyin29-bio1-16",
+   "no": "16",
+   "options": [
+    "A. 第二营养级用于生长、发育和繁殖的能量为$9.0\\times10^{4}\\ \\mathrm{kJ\\cdot m^{-2}\\cdot a^{-1}}$，第二到第三营养级的能量传递效率为16%",
+    "B. 该生态系统中，第一营养级到第二营养级的能量传递效率约为16.7%",
+    "C. 植食性鱼类排出的粪便中所含能量属于上述流向分解者的$3.0\\times10^{4}\\ \\mathrm{kJ\\cdot m^{-2}\\cdot a^{-1}}$的一部分",
+    "D. 流经该人工鱼塘生态系统的总能量等于第一营养级固定的$1.2\\times10^{6}\\ \\mathrm{kJ\\cdot m^{-2}\\cdot a^{-1}}$太阳能"
+   ],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 2,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "科研人员对某人工淡水鱼塘生态系统的能量流动进行年度定量测定（第一营养级为浮游植物，第二营养级为植食性鱼类，第三营养级为肉食性鱼类），结果如下（单位：$10^{3}\\ \\mathrm{kJ\\cdot m^{-2}\\cdot a^{-1}}$）：第一营养级固定的太阳能总量为1200；第二营养级从第一营养级同化的能量为150，同时从人工投放精饲料中同化的能量为50；第二营养级呼吸散失110，流向分解者30，未被利用28，其余能量全部被第三营养级同化。下列分析正确的是（　）",
+   "subject": "生物",
+   "tags": [
+    "能量流动",
+    "传递效率",
+    "同化量"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A错误：培养基pH调至中性或微碱性，尿素过滤除菌而非高压灭菌。B错误：氨使局部pH升高、酚红变红。C正确：总稀释倍数$10^{5}$，平均菌落数150，每克土壤活菌数$\\frac{150}{0.1}\\times10^{5}=1.5\\times10^{8}$个；多个细胞连在一起形成一个菌落，计数通常偏小。D错误：应设未接种同种空白平板对照。",
+   "answer": "C",
+   "checkpointTags": [
+    "土壤中分解尿素的细菌的分离与计数",
+    "微生物的数量测定",
+    "培养基的配制与种类"
+   ],
+   "id": "mock-douyin29-bio1-17",
+   "no": "17",
+   "options": [
+    "A. 配制上述固体培养基时，应先调pH至酸性再进行高压蒸汽灭菌，尿素溶液也须一同高压灭菌",
+    "B. 菌落周围出现红色透明圈的原因是细菌分泌脲酶将尿素分解为氨，使培养基局部pH降低",
+    "C. 据上述计数结果估算每克土壤样品中尿素分解菌约为$1.5\\times10^{8}$个，该估算值通常比实际活菌数偏小",
+    "D. 为排除培养基被杂菌污染，仅需设置一个涂布0.1 mL最终稀释液的牛肉膏蛋白胨培养基作为对照即可"
+   ],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 2,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "某研究小组欲从农田表层土壤中分离并计数能高效分解尿素的细菌。实验步骤如下：称取1 g土壤样品加入99 mL无菌水中充分振荡摇匀，随后连续进行3次10倍梯度稀释，各取0.1 mL最终稀释液均匀涂布于3个以尿素为唯一氮源（并添加酚红指示剂）的固体培养基平板上，适宜温度倒置培养48 h后，3个平板上周围出现红色透明圈的菌落数分别为142、158和150。下列叙述正确的是（　）",
+   "subject": "生物",
+   "tags": [
+    "尿素分解菌",
+    "稀释涂布平板法",
+    "菌落计数"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "A错误：去壁用纤维素酶和果胶酶，在等渗或略高渗溶液中进行。B正确：PEG法或电融合法诱导融合，再生新细胞壁是融合完成标志。C错误：精子需获能，卵母细胞需培养成熟至MⅡ期。D错误：性别鉴定取滋养层细胞，取内细胞团会损伤胚胎。",
+   "answer": "B",
+   "checkpointTags": [
+    "植物体细胞杂交技术",
+    "体外受精",
+    "胚胎移植"
+   ],
+   "id": "mock-douyin29-bio1-18",
+   "no": "18",
+   "options": [
+    "A. 获取番茄和马铃薯原生质体时，需用胰蛋白酶和果胶酶在低渗溶液中去除细胞壁",
+    "B. 诱导两种植物原生质体融合可采用聚乙二醇（PEG）法或电融合法，融合完成的标志是再生出新的细胞壁",
+    "C. 培育试管奶牛时，从公牛采集的精子可直接与刚从卵巢采集的卵母细胞在获能液中完成受精作用",
+    "D. 在胚胎移植前，对早期胚胎进行性别鉴定时通常取内细胞团细胞进行DNA分析，以避免损伤胚胎发育"
+   ],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 2,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "植物细胞工程与动物胚胎工程在作物改良和良种繁育中发挥着重要作用。科研人员分别利用植物体细胞杂交技术培育“番茄—马铃薯”杂种植株，利用体外受精（IVF）及胚胎移植技术繁育高产奶牛。下列相关叙述正确的是（　）",
+   "subject": "生物",
+   "tags": [
+    "植物体细胞杂交",
+    "体外受精",
+    "胚胎移植"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "色素在类囊体薄膜，光反应产ATP和NADPH；最初产物草酰乙酸，糖类在维管束鞘细胞合成。苹果酸经胞间连丝运输形成高$\\mathrm{CO_{2}}$环境，促进羧化、抑制光呼吸。整叶净光合为0时叶肉细胞需补偿非绿色细胞呼吸，故其光合速率大于呼吸速率。抑制PEP羧化酶使$\\mathrm{CO_{2}}$供应减少，$\\mathrm{C_{3}}$减少、$\\mathrm{C_{5}}$增多。独立求解与参考答案一致。",
+   "answer": "（1）类囊体薄膜；ATP和NADPH；草酰乙酸（或OAA）；维管束鞘。\n（2）胞间连丝；显著提高维管束鞘细胞叶绿体基质中的$\\mathrm{CO_{2}}$浓度（增大$\\mathrm{CO_{2}与O_{2}}$比值），既促进Rubisco酶催化卡尔文循环（$\\mathrm{CO_{2}}$固定），又有效抑制$\\mathrm{O_{2}}$与Rubisco酶结合引发的光呼吸消耗。\n（3）大于；玉米叶肉细胞中的PEP羧化酶对$\\mathrm{CO_{2}}$亲和力远高于Rubisco酶，能在较低胞间$\\mathrm{CO_{2}}$浓度下高效固定$\\mathrm{CO_{2}}$，并通过$\\mathrm{C_{4}}$途径将$\\mathrm{CO_{2}}$浓缩泵入维管束鞘细胞，因而玉米具有更低的$\\mathrm{CO_{2}}$补偿点，在气孔部分关闭的低$\\mathrm{CO_{2}}$条件下仍能维持较高净光合速率。\n（4）$\\mathrm{C_{3}}$含量减少、$\\mathrm{C_{5}}$含量增多；PEP羧化酶被抑制后，$\\mathrm{C_{4}}$途径受阻导致运入维管束鞘细胞的$\\mathrm{CO_{2}}$减少，$\\mathrm{CO_{2}}$与$\\mathrm{C_{5}}$结合生成$\\mathrm{C_{3}}$的速率下降，而短时间内光反应仍正常进行，$\\mathrm{C_{3}}$还原生成$\\mathrm{C_{5}}$的速率基本不变，故$\\mathrm{C_{3}}$减少、$\\mathrm{C_{5}}$增多。",
+   "checkpointTags": [
+    "光反应阶段",
+    "暗反应阶段（卡尔文循环）",
+    "CO₂ 浓度、温度等其他因素"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\" width=\"640\" height=\"360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><text x=\"165\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">甲 C₄途径</text><text x=\"485\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">乙 净光合速率曲线(35℃)</text><rect x=\"25\" y=\"50\" width=\"150\" height=\"230\" rx=\"6\" fill=\"#eef8ee\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"100\" y=\"72\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">叶肉细胞</text><rect x=\"195\" y=\"50\" width=\"150\" height=\"230\" rx=\"6\" fill=\"#fff6df\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"270\" y=\"72\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">维管束鞘细胞</text><text x=\"62\" y=\"105\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">大气CO₂</text><line x1=\"88\" y1=\"108\" x2=\"120\" y2=\"118\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"120,118 111.1,119.3 113.4,111.8\" fill=\"#111\"/><rect x=\"105\" y=\"95\" width=\"62\" height=\"34\" rx=\"6\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"136\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">草酰乙酸</text><text x=\"136\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">(C₄)</text><text x=\"60\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"#a33\" font-family=\"sans-serif\">PEP羧化酶</text><rect x=\"105\" y=\"145\" width=\"62\" height=\"30\" rx=\"6\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"136\" y=\"165\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">苹果酸(C₄)</text><line x1=\"136\" y1=\"129\" x2=\"136\" y2=\"143\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"136,143 132.1,134.9 139.9,134.9\" fill=\"#111\"/><rect x=\"40\" y=\"215\" width=\"55\" height=\"30\" rx=\"6\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"67\" y=\"235\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">PEP(C₃)</text><text x=\"67\" y=\"262\" font-size=\"11\" text-anchor=\"middle\" fill=\"#a33\" font-family=\"sans-serif\">耗ATP</text><rect x=\"105\" y=\"225\" width=\"62\" height=\"30\" rx=\"6\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"136\" y=\"245\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">丙酮酸(C₃)</text><line x1=\"105\" y1=\"240\" x2=\"97\" y2=\"240\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"97,240 105.1,236.1 105.1,243.9\" fill=\"#111\"/><line x1=\"60\" y1=\"215\" x2=\"95\" y2=\"135\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"95,135 95.3,144.0 88.2,140.9\" fill=\"#111\"/><text x=\"185\" y=\"180\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">胞间连丝</text><line x1=\"167\" y1=\"160\" x2=\"205\" y2=\"160\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"205,160 196.9,163.9 196.9,156.1\" fill=\"#111\"/><rect x=\"210\" y=\"145\" width=\"62\" height=\"30\" rx=\"6\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"241\" y=\"165\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">苹果酸(C₄)</text><text x=\"225\" y=\"200\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">脱羧</text><line x1=\"241\" y1=\"175\" x2=\"241\" y2=\"205\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"241,205 237.1,196.9 244.9,196.9\" fill=\"#111\"/><rect x=\"210\" y=\"210\" width=\"62\" height=\"30\" rx=\"6\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"241\" y=\"230\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">丙酮酸(C₃)</text><line x1=\"210\" y1=\"235\" x2=\"170\" y2=\"240\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"170,240 177.6,235.1 178.5,242.9\" fill=\"#111\"/><text x=\"285\" y=\"195\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">CO₂</text><line x1=\"272\" y1=\"190\" x2=\"292\" y2=\"175\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"292,175 287.9,183.0 283.2,176.7\" fill=\"#111\"/><ellipse cx=\"310\" cy=\"140\" rx=\"34\" ry=\"34\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"310\" y=\"135\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">卡尔文</text><text x=\"310\" y=\"152\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">循环</text><text x=\"310\" y=\"190\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">Rubisco</text><line x1=\"310\" y1=\"106\" x2=\"310\" y2=\"88\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"310,88 313.9,96.1 306.1,96.1\" fill=\"#111\"/><text x=\"310\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">糖类(蔗糖/淀粉)</text><line x1=\"400\" y1=\"45\" x2=\"400\" y2=\"300\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"400\" y1=\"300\" x2=\"625\" y2=\"300\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"372\" y=\"175\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">净光合速率</text><text x=\"512\" y=\"330\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">胞间CO₂浓度/(μmol·mol⁻¹)</text><text x=\"392\" y=\"65\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">40</text><text x=\"392\" y=\"125\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">30</text><text x=\"392\" y=\"185\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">20</text><text x=\"392\" y=\"245\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">10</text><text x=\"392\" y=\"300\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">0</text><text x=\"400\" y=\"318\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">0</text><text x=\"445\" y=\"318\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">200</text><text x=\"490\" y=\"318\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">400</text><text x=\"535\" y=\"318\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">600</text><text x=\"580\" y=\"318\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">800</text><text x=\"620\" y=\"318\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">1000</text><polyline points=\"400,312 425,220 460,120 520,78 625,72\" fill=\"none\" stroke=\"#17633a\" stroke-width=\"3\"/><text x=\"560\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"#17633a\" font-family=\"sans-serif\">玉米(C₄)饱和约35</text><polyline points=\"400,312 445,285 500,225 560,180 625,160\" fill=\"none\" stroke=\"#123a7a\" stroke-width=\"3\"/><text x=\"560\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" fill=\"#123a7a\" font-family=\"sans-serif\">小麦(C₃)</text><ellipse cx=\"422\" cy=\"300\" rx=\"5\" ry=\"5\" fill=\"#a33\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"438\" y=\"292\" font-size=\"12\" text-anchor=\"start\" fill=\"#a33\" font-family=\"sans-serif\">50,小麦净光合=0</text></svg>",
+   "id": "mock-douyin29-bio1-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 16,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "（16分）高粱、玉米等$\\mathrm{C_{4}}$植物在高温、强光及干旱环境下往往表现出比小麦、水稻等$\\mathrm{C_{3}}$植物更高的光合生产效率。研究发现，$\\mathrm{C_{4}}$植物叶片具有特殊的“花环状”结构：叶肉细胞叶绿体中富含对$\\mathrm{CO_{2}}$亲和力极高的PEP羧化酶，而维管束鞘细胞叶绿体中则含有催化卡尔文循环的Rubisco酶，两类细胞协同完成$\\mathrm{CO_{2}}$固定与还原（如图6甲所示：叶肉细胞中大气$\\mathrm{CO_{2}}$经PEP羧化酶与PEP（$\\mathrm{C_{3}}$）结合生成草酰乙酸（$\\mathrm{C_{4}}$），再转化为苹果酸（$\\mathrm{C_{4}}$），经胞间连丝进入维管束鞘细胞后脱羧释放$\\mathrm{CO_{2}}$供卡尔文循环、生成丙酮酸（$\\mathrm{C_{3}}$）返回叶肉细胞耗ATP再生PEP，最终在维管束鞘细胞合成糖类）。科研人员在夏季高温（35 ℃）、适宜光照条件下，测定了玉米和小麦的净光合速率随胞间$\\mathrm{CO_{2}}$浓度变化的曲线（如图6乙所示：胞间$\\mathrm{CO_{2}}$浓度为50 $\\mathrm{\\mu mol\\cdot mol^{-1}}$时小麦净光合速率为0，玉米净光合速率已约20 $\\mathrm{\\mu mol\\cdot m^{-2}\\cdot s^{-1}}$；玉米曲线快速上升后在约35处饱和，小麦曲线上升较缓、1000时约26）。回答下列问题：\n（1）在叶肉细胞叶绿体中，吸收光能的色素分布在________上，光反应阶段生成的________可用于维管束鞘细胞中$\\mathrm{C_{3}}$的还原。据图6甲分析，$\\mathrm{C_{4}}$植物在叶肉细胞中固定$\\mathrm{CO_{2}}$的最初产物是________，而最终合成蔗糖和淀粉的场所位于________细胞的叶绿体中。\n（2）在图6甲所示途径中，苹果酸通过两类细胞间的________进入维管束鞘细胞并脱羧释放$\\mathrm{CO_{2}}$，该过程相当于在维管束鞘细胞叶绿体中构建了高效的“$\\mathrm{CO_{2}}$泵”。结合Rubisco酶既能结合$\\mathrm{CO_{2}}$也能结合$\\mathrm{O_{2}}$（引发光呼吸消耗有机物）的特性，说明该“$\\mathrm{CO_{2}}$泵”机制的生理意义：________。\n（3）由图6乙可知，在胞间$\\mathrm{CO_{2}}$浓度为50 $\\mathrm{\\mu mol\\cdot mol^{-1}}$时，小麦的净光合速率为0，此时小麦叶肉细胞的光合速率________（填“大于”“等于”或“小于”）呼吸速率。夏季晴朗正午高温干旱时，植物为减少水分散失会关闭部分气孔导致胞间$\\mathrm{CO_{2}}$浓度下降，据图6甲、乙阐明此时玉米净光合速率明显高于小麦的原因：________。\n（4）若向正常光照下的玉米叶片施加特异性抑制PEP羧化酶活性的抑制剂，短时间内维管束鞘细胞叶绿体中$\\mathrm{C_{3}}$和$\\mathrm{C_{5}}$的含量变化分别是________，判断依据是________。",
+   "subject": "生物",
+   "tags": [
+    "C4植物",
+    "光合作用",
+    "CO2泵"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "冷觉在大脑皮层形成，体温中枢在下丘脑；激素甲为TRH，TH负反馈维持含量稳定；UCP1使$\\mathrm{H^{+}}$绕过ATP合酶回流产热；WT/KO各设盐水与TH组，只有WT注射TH后产热显著升高证明依赖UCP1。独立求解与参考答案一致。注：题干首行“下丘脑—垂体—甲状腺轴（HPT轴）”在原卷第6页末被水印遮挡，据图7与第7页续文转述补全。",
+   "answer": "（1）大脑皮层；下丘脑；传出（交感）神经末梢及其所支配的棕色脂肪组织。\n（2）促甲状腺激素释放激素（或TRH）；（负）反馈；维持血液中甲状腺激素含量的相对稳定，避免激素分泌过多导致代谢紊乱。\n（3）寒冷刺激下，去甲肾上腺素（NE）经$\\beta_{3}$受体激活细胞内信号促进脂肪水解产生脂肪酸，并与TH协同促进UCP1表达；大量UCP1在线粒体内膜上形成$\\mathrm{H^{+}}$通道，使膜间隙的$\\mathrm{H^{+}}$顺浓度梯度经UCP1直接回流至线粒体基质而不经过ATP合酶，从而使有氧呼吸释放的能量中用于合成ATP的比例下降，更多以热能形式散失。\n（4）甲、丙；乙、丁；直肠体温（或棕色脂肪组织产热量/耗氧速率，合理即可）。预期结果：乙组产热量（或体温维持水平）显著高于甲组，而丙组与丁组产热量均显著低于甲组且丙、丁两组间无显著差异。",
+   "checkpointTags": [
+    "寒冷与炎热环境下的体温调节",
+    "甲状腺激素分泌的分级调节",
+    "反馈调节"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\" width=\"640\" height=\"360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><rect x=\"20\" y=\"130\" width=\"105\" height=\"55\" rx=\"6\" fill=\"#e8f2ff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"72\" y=\"152\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">寒冷刺激</text><text x=\"72\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">冷觉感受器</text><rect x=\"160\" y=\"130\" width=\"105\" height=\"55\" rx=\"6\" fill=\"#fff6cc\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"212\" y=\"152\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">下丘脑</text><text x=\"212\" y=\"172\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">体温中枢</text><line x1=\"125\" y1=\"157\" x2=\"158\" y2=\"157\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"158,157 149.9,160.9 149.9,153.1\" fill=\"#111\"/><rect x=\"300\" y=\"60\" width=\"120\" height=\"50\" rx=\"6\" fill=\"#ffe8e8\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"360\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">交感神经</text><text x=\"360\" y=\"100\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">释放NE</text><line x1=\"250\" y1=\"130\" x2=\"320\" y2=\"112\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"320,112 313.1,117.8 311.2,110.2\" fill=\"#111\"/><rect x=\"160\" y=\"240\" width=\"80\" height=\"45\" rx=\"6\" fill=\"#f3e8ff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"200\" y=\"268\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">垂体</text><rect x=\"285\" y=\"240\" width=\"80\" height=\"45\" rx=\"6\" fill=\"#f3e8ff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"325\" y=\"268\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">甲状腺</text><line x1=\"212\" y1=\"185\" x2=\"200\" y2=\"238\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"200,238 198.0,229.2 205.6,231.0\" fill=\"#111\"/><text x=\"168\" y=\"215\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">激素甲</text><line x1=\"240\" y1=\"262\" x2=\"283\" y2=\"262\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"283,262 274.9,265.9 274.9,258.1\" fill=\"#111\"/><text x=\"262\" y=\"250\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">激素乙</text><polyline points=\"325,285 260,325 215,195\" fill=\"none\" stroke=\"#7030a0\" stroke-width=\"2\"/><text x=\"270\" y=\"338\" font-size=\"13\" text-anchor=\"middle\" fill=\"#7030a0\" font-family=\"sans-serif\">(-)反馈抑制</text><rect x=\"450\" y=\"35\" width=\"175\" height=\"285\" rx=\"6\" fill=\"#fff8f0\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"537\" y=\"58\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">棕色脂肪细胞(BAT)</text><line x1=\"420\" y1=\"85\" x2=\"500\" y2=\"85\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"500,85 491.9,88.9 491.9,81.1\" fill=\"#111\"/><text x=\"462\" y=\"75\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">β₃受体</text><rect x=\"470\" y=\"70\" width=\"140\" height=\"42\" rx=\"6\" fill=\"#fff6cc\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"540\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">甘油三酯→脂肪酸</text><text x=\"540\" y=\"104\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">激活UCP1</text><rect x=\"470\" y=\"130\" width=\"140\" height=\"42\" rx=\"6\" fill=\"#f3e8ff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"540\" y=\"148\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">促进UCP1基因</text><text x=\"540\" y=\"164\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">表达增多</text><line x1=\"365\" y1=\"240\" x2=\"468\" y2=\"150\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"468,150 464.5,158.3 459.3,152.4\" fill=\"#111\"/><text x=\"430\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">TH</text><rect x=\"465\" y=\"195\" width=\"150\" height=\"105\" rx=\"6\" fill=\"#ffecec\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"540\" y=\"215\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">线粒体内膜(膜间隙:高H⁺)</text><rect x=\"478\" y=\"235\" width=\"58\" height=\"34\" rx=\"6\" fill=\"#bcd9ff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"507\" y=\"257\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">ATP合酶</text><rect x=\"550\" y=\"235\" width=\"55\" height=\"34\" rx=\"6\" fill=\"#ffb3b3\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"577\" y=\"257\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">UCP1</text><line x1=\"507\" y1=\"269\" x2=\"507\" y2=\"290\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"507,290 503.1,281.9 510.9,281.9\" fill=\"#111\"/><text x=\"507\" y=\"302\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">H⁺→ATP</text><line x1=\"577\" y1=\"269\" x2=\"577\" y2=\"292\" stroke=\"#a33\" stroke-width=\"2\"/><polygon points=\"577,292 573.1,283.9 580.9,283.9\" fill=\"#a33\"/><text x=\"577\" y=\"304\" font-size=\"12\" text-anchor=\"middle\" fill=\"#a33\" font-family=\"sans-serif\">热能↑↑</text><text x=\"540\" y=\"318\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">基质(低H⁺)</text></svg>",
+   "id": "mock-douyin29-bio1-20",
+   "no": "20",
+   "options": [],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 16,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "（16分）哺乳动物在寒冷环境中可通过骨骼肌战栗和棕色脂肪组织（BAT）非战栗产热维持体温恒定。研究表明，寒冷刺激下机体同时激活“下丘脑—交感神经—BAT”和“下丘脑—垂体—甲状腺轴（HPT轴）”两条通路，协同上调棕色脂肪细胞线粒体内膜上解偶联蛋白1（UCP1）的表达与活性，其分子调控机理如图7所示：寒冷刺激经冷觉感受器传至下丘脑体温中枢，一方面经交感神经释放NE作用于BAT细胞$\\beta_{3}$受体，促进甘油三酯分解为脂肪酸激活UCP1；另一方面经激素甲作用于垂体、激素乙作用于甲状腺促进甲状腺激素（TH）分泌，TH促进UCP1基因表达增多并对下丘脑和垂体反馈抑制；线粒体内膜膜间隙高$\\mathrm{H^{+}}$、基质低$\\mathrm{H^{+}}$，$\\mathrm{H^{+}}$经ATP合酶回流合成ATP，经UCP1回流则产热。回答下列问题：\n（1）人体皮肤冷觉感受器受寒冷刺激产生兴奋，最终传至________形成冷觉；与此同时，兴奋传至体温调节中枢________，经整合后通过传出神经（交感神经）支配棕色脂肪组织，该反射弧中的效应器是指________。\n（2）图7中激素甲为________，激素乙经体液运输作用于甲状腺并促进甲状腺激素（TH）分泌。当血液中TH含量升高到一定水平时，会反过来抑制下丘脑和垂体的分泌活动，这种调节机制称为________调节，其对维持机体稳态的意义是________。\n（3）正常细胞线粒体内膜两侧的$\\mathrm{H^{+}}$浓度梯度驱动$\\mathrm{H^{+}}$经ATP合酶回流以合成ATP。结合图7阐明寒冷条件下UCP1蛋白大量表达后促进棕色脂肪细胞产热的机理：________。\n（4）为验证“甲状腺激素促进寒冷条件下棕色脂肪组织产热依赖于UCP1蛋白”，科研人员以生理状态一致的野生型小鼠（WT）和UCP1基因敲除小鼠（KO）为实验材料，在寒冷（4 ℃）条件下开展实验。请完善实验设计思路并写出预期结果：实验思路：将WT小鼠随机均分为甲、乙两组，KO小鼠随机均分为丙、丁两组；对________组注射适量生理盐水，对________组注射等量适宜浓度的甲状腺激素溶液，置于4 ℃环境下相同时间后测定各组小鼠的________（答出1项合理指标）。预期结果：________。",
+   "subject": "生物",
+   "tags": [
+    "体温调节",
+    "甲状腺激素",
+    "UCP1产热"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）纯合粉花AAbb×纯合白花aaBB得AaBb紫花，纯合白花2种。（2）250∶150∶200=5∶3∶4；AB雄配子致死时$\\mathrm{F_{1}}$作父本测交后代粉∶白=1∶2，作母本后代紫∶粉∶白=1∶1∶2。（3）$\\mathrm{F_{2}}$紫花$\\frac{1}{5}$AABb、$\\frac{1}{5}$AaBB、$\\frac{3}{5}$AaBb共3种无纯合子；粉花$\\frac{1}{3}$AAbb、$\\frac{2}{3}$Aabb自交白花占$\\frac{1}{6}$故粉花$\\frac{5}{6}$；紫花自交白花比例$\\frac{1}{5}\\times0+\\frac{1}{5}\\times\\frac{1}{2}+\\frac{3}{5}\\times\\frac{1}{3}=\\frac{3}{10}$。（4）A_B_占$\\frac{5}{12}$，D_占$\\frac{3}{4}$，紫花占$\\frac{5}{12}\\times\\frac{3}{4}=\\frac{5}{16}$。独立求解与参考答案一致。",
+   "answer": "（1）控制酶的合成来控制代谢过程；AAbb和aaBB（顺序对应）；2（即aaBB和aabb）。\n（2）5∶3∶4；正交组以$\\mathrm{F_{1}}$（AaBb）为父本、隐性白花（aabb）为母本杂交，后代中粉花∶白花＝1∶2（无紫花）；反交组以$\\mathrm{F_{1}}$（AaBb）为母本、隐性白花（aabb）为父本杂交，后代中紫花∶粉花∶白花＝1∶1∶2。\n（3）3（即AABb、AaBB、AaBb，比例为1∶1∶3）；0；$\\frac{5}{6}$；$\\frac{3}{10}$。\n（4）$\\frac{5}{16}$。",
+   "checkpointTags": [
+    "基因通过控制酶的合成间接控制性状",
+    "9∶3∶3∶1 的常见变式",
+    "基因互作与表型比变形分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 330\" width=\"640\" height=\"330\"><rect width=\"640\" height=\"330\" fill=\"white\"/><text x=\"165\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">甲 花色代谢途径</text><text x=\"485\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">乙 F₂表型数量(共600株)</text><rect x=\"20\" y=\"120\" width=\"90\" height=\"50\" rx=\"6\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"65\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">白色前体</text><rect x=\"145\" y=\"120\" width=\"90\" height=\"50\" rx=\"6\" fill=\"#ffd9d9\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"190\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">粉色色素</text><rect x=\"270\" y=\"120\" width=\"70\" height=\"50\" rx=\"6\" fill=\"#e6d9ff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"305\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">紫色色素</text><line x1=\"110\" y1=\"145\" x2=\"143\" y2=\"145\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"143,145 134.9,148.9 134.9,141.1\" fill=\"#111\"/><line x1=\"235\" y1=\"145\" x2=\"268\" y2=\"145\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"268,145 259.9,148.9 259.9,141.1\" fill=\"#111\"/><rect x=\"140\" y=\"60\" width=\"70\" height=\"34\" rx=\"6\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"175\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">基因A</text><line x1=\"175\" y1=\"94\" x2=\"140\" y2=\"135\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"140,135 142.3,126.3 148.2,131.4\" fill=\"#111\"/><text x=\"128\" y=\"118\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">酶1</text><rect x=\"250\" y=\"60\" width=\"70\" height=\"34\" rx=\"6\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"285\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">基因B</text><line x1=\"285\" y1=\"94\" x2=\"268\" y2=\"135\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"268,135 267.5,126.0 274.7,129.0\" fill=\"#111\"/><text x=\"252\" y=\"118\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">酶2</text><text x=\"180\" y=\"205\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">注:基因a、b均不能编码有活性的相应酶</text><text x=\"180\" y=\"240\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">A_B_紫花 A_bb粉花 aa__白花</text><line x1=\"400\" y1=\"45\" x2=\"400\" y2=\"275\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"400\" y1=\"275\" x2=\"625\" y2=\"275\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"368\" y=\"160\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">F₂植株数/株</text><text x=\"392\" y=\"275\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">0</text><text x=\"392\" y=\"228\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">50</text><text x=\"392\" y=\"182\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">100</text><text x=\"392\" y=\"135\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">150</text><text x=\"392\" y=\"88\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">200</text><text x=\"392\" y=\"42\" font-size=\"12\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">250</text><rect x=\"425\" y=\"42\" width=\"55\" height=\"233\" rx=\"6\" fill=\"#7030a0\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"452\" y=\"32\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">250</text><text x=\"452\" y=\"298\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">紫花</text><rect x=\"505\" y=\"135\" width=\"55\" height=\"140\" rx=\"6\" fill=\"#d64541\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"532\" y=\"125\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">150</text><text x=\"532\" y=\"298\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">粉花</text><rect x=\"575\" y=\"88\" width=\"45\" height=\"187\" rx=\"6\" fill=\"#cfd8dc\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"597\" y=\"78\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">200</text><text x=\"597\" y=\"298\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">白花</text></svg>",
+   "id": "mock-douyin29-bio1-21",
+   "no": "21",
+   "options": [],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 16,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "（16分）某二倍体两性花植物的花色有紫色、粉色和白色三种，受两对独立遗传的常染色体等位基因A/a、B/b控制，其色素合成代谢途径如图8甲所示：白色前体经基因A编码的酶1催化生成粉色色素，再经基因B编码的酶2催化生成紫色色素，基因a、b均不能编码有活性的相应酶。研究人员用纯合粉花植株与纯合白花植株杂交，$\\mathrm{F_{1}}$全部开紫花；$\\mathrm{F_{1}}$自交得到600株$\\mathrm{F_{2}}$，统计$\\mathrm{F_{2}}$的花色表型及株数如图8乙所示：紫花250株、粉花150株、白花200株。回答下列问题：\n（1）图8甲体现了基因通过________，进而控制生物体的性状。上述杂交实验中，亲本纯合粉花与纯合白花植株的基因型分别是________，自然界中纯合白花植株的基因型共有________种。\n（2）据图8乙可知，$\\mathrm{F_{2}}$中紫花∶粉花∶白花＝________，偏离了9∶3∶4的理论分离比。研究人员据此提出假说：该植物中“基因型为AB的雄配子（花粉）致死”或“基因型为AB的雌配子致死”。请以$\\mathrm{F_{1}}$紫花植株和纯合白花植株（aabb）为材料，设计正反交测交实验加以区分，并写出支持“AB雄配子致死”的预期结果：________。\n（3）经实验验证，上述异常分离比确由AB雄配子致死所致。据此推算：图8乙$\\mathrm{F_{2}}$紫花植株中共有________种基因型，其中纯合子所占比例为________；若将$\\mathrm{F_{2}}$中全部粉花植株进行自交，则$\\mathrm{F_{3}}$中粉花植株所占比例为________；若将$\\mathrm{F_{2}}$中全部紫花植株进行自交，则$\\mathrm{F_{3}}$中白花植株所占比例为________。\n（4）后续研究中，科研人员在该植物种群中发现一株由常染色体另一对独立遗传基因D/d突变的隐性纯合白花植株（AABBdd），检测发现其花瓣细胞中酶1、酶2活性均正常，但液泡膜上某种色素转运蛋白缺失（显性基因D存在时色素可正常转运入液泡显色）。在存在AB雄配子致死的条件下，基因型为AaBbDd的紫花植株自交，后代中紫花植株所占比例为________。",
+   "subject": "生物",
+   "tags": [
+    "基因互作",
+    "配子致死",
+    "正反交测交"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "PCR需Taq酶；按转录方向选P2+P3，5'端添加BamHI/HindIII位点定向连接；EcoRI在$\\mathrm{Kan^{R}}$内部不可用；双酶切防自连与反向连接；$\\mathrm{Ca^{2+}}$处理成感受态；正确重组质粒双酶切得3900+1500 bp，2、4号符合；RNA逆转录成cDNA再PCR，高盐对照比较耐盐性。独立求解与参考答案一致。",
+   "answer": "（1）Taq DNA聚合（或耐高温DNA聚合）；P2和P3；5'；BamHI和HindIII（顺序可互换）。\n（2）EcoRI的酶切位点位于$\\mathrm{Kan^{R}}$（卡那霉素抗性基因）内部，切割会破坏该标记基因；防止目的基因和质粒自身环化，同时防止目的基因与质粒反向连接。\n（3）$\\mathrm{Ca^{2+}}$（或$\\mathrm{CaCl_{2}}$）；2和4；质粒pUC-Kan经BamHI和HindIII双酶切后切除100 bp片段，剩余载体大片段为3900 bp；正确插入1500 bp目的基因的重组质粒经双酶切后应产生约3900 bp和1500 bp两条特异性条带。\n（4）逆转录；将长势一致的转基因植株与野生型（非转基因）对照植株分别置于相同浓度的较高盐分（NaCl）培养液/土壤中培养，在相同且适宜条件下培养一段时间后，观察并比较两组植株的生长状况（如株高、叶片萎蔫程度）及存活率。",
+   "checkpointTags": [
+    "PCR 技术",
+    "基因表达载体的构建",
+    "目的基因的检测与鉴定"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 380\" width=\"640\" height=\"380\"><rect width=\"640\" height=\"380\" fill=\"white\"/><text x=\"200\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">甲 目的基因与质粒</text><text x=\"520\" y=\"26\" font-size=\"16\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">乙 双酶切电泳</text><line x1=\"40\" y1=\"80\" x2=\"360\" y2=\"80\" stroke=\"#111\" stroke-width=\"2\"/><line x1=\"40\" y1=\"115\" x2=\"360\" y2=\"115\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"110\" y=\"68\" width=\"190\" height=\"58\" rx=\"6\" fill=\"#bcd9ff\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"205\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">OsNHX1目的基因(1500 bp)</text><text x=\"205\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" fill=\"#a33\" font-family=\"sans-serif\">转录方向→</text><line x1=\"105\" y1=\"58\" x2=\"45\" y2=\"58\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"45,58 53.1,54.1 53.1,61.9\" fill=\"#111\"/><text x=\"75\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">P1 5'</text><line x1=\"45\" y1=\"137\" x2=\"105\" y2=\"137\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"105,137 96.9,140.9 96.9,133.1\" fill=\"#111\"/><text x=\"75\" y=\"155\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">P2 3'</text><line x1=\"355\" y1=\"58\" x2=\"295\" y2=\"58\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"295,58 303.1,54.1 303.1,61.9\" fill=\"#111\"/><text x=\"325\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">P₃</text><line x1=\"295\" y1=\"137\" x2=\"355\" y2=\"137\" stroke=\"#111\" stroke-width=\"2\"/><polygon points=\"355,137 346.9,140.9 346.9,133.1\" fill=\"#111\"/><text x=\"325\" y=\"155\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">P₄</text><text x=\"35\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">5'</text><text x=\"365\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">3'</text><text x=\"35\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">3'</text><text x=\"365\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">5'</text><ellipse cx=\"200\" cy=\"270\" rx=\"82\" ry=\"82\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"200\" y=\"262\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-weight=\"bold\" font-family=\"sans-serif\">质粒pUC-Kan</text><text x=\"200\" y=\"284\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">(4000 bp)</text><text x=\"200\" y=\"178\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">BamHI—100 bp—HindIII</text><text x=\"120\" y=\"215\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">启动子</text><text x=\"105\" y=\"285\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">ori</text><text x=\"140\" y=\"348\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">Ampᴿ</text><text x=\"255\" y=\"348\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">Kanᴿ</text><text x=\"300\" y=\"315\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">EcoRI</text><text x=\"295\" y=\"225\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">终止子</text><rect x=\"420\" y=\"50\" width=\"200\" height=\"300\" rx=\"6\" fill=\"white\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"452\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">M</text><text x=\"492\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">1</text><text x=\"532\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">2</text><text x=\"572\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">3</text><text x=\"612\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">4</text><rect x=\"438\" y=\"58\" width=\"28\" height=\"9\" rx=\"6\" fill=\"#ccc\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"478\" y=\"58\" width=\"28\" height=\"9\" rx=\"6\" fill=\"#ccc\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"518\" y=\"58\" width=\"28\" height=\"9\" rx=\"6\" fill=\"#ccc\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"558\" y=\"58\" width=\"28\" height=\"9\" rx=\"6\" fill=\"#ccc\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"598\" y=\"58\" width=\"28\" height=\"9\" rx=\"6\" fill=\"#ccc\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"412\" y=\"95\" font-size=\"11\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">5000</text><text x=\"412\" y=\"135\" font-size=\"11\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">4000</text><text x=\"412\" y=\"175\" font-size=\"11\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">3000</text><text x=\"412\" y=\"225\" font-size=\"11\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">2000</text><text x=\"412\" y=\"270\" font-size=\"11\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">1500</text><text x=\"412\" y=\"320\" font-size=\"11\" text-anchor=\"end\" fill=\"#111\" font-family=\"sans-serif\">1000</text><rect x=\"438\" y=\"90\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#123a7a\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"438\" y=\"130\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#123a7a\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"438\" y=\"170\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#123a7a\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"438\" y=\"220\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#123a7a\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"438\" y=\"265\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#123a7a\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"438\" y=\"315\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#123a7a\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"478\" y=\"132\" width=\"28\" height=\"9\" rx=\"2\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"518\" y=\"132\" width=\"28\" height=\"9\" rx=\"2\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"518\" y=\"262\" width=\"28\" height=\"9\" rx=\"2\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"558\" y=\"132\" width=\"28\" height=\"9\" rx=\"2\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"558\" y=\"300\" width=\"28\" height=\"9\" rx=\"2\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"598\" y=\"132\" width=\"28\" height=\"9\" rx=\"2\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><rect x=\"598\" y=\"262\" width=\"28\" height=\"9\" rx=\"2\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"/><text x=\"520\" y=\"368\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" font-family=\"sans-serif\">2、4号:约3900 bp+1500 bp</text></svg>",
+   "id": "mock-douyin29-bio1-22",
+   "no": "22",
+   "options": [],
+   "paperId": "mock-douyin29-bio1",
+   "province": "湖北",
+   "score": 16,
+   "source": "华中师大一附中高三生物周测第15周（抖音29批）",
+   "stem": "（16分）耐盐基因OsNHX1编码液泡膜$\\mathrm{Na^{+}/H^{+}}$逆向转运蛋白，将其导入作物可显著提高作物耐盐性。科研人员欲将长度为1500 bp的OsNHX1基因定向插入质粒载体pUC-Kan（总长4000 bp，含复制原点ori、启动子、终止子、氨苄青霉素抗性基因$\\mathrm{Amp^{R}}$和卡那霉素抗性基因$\\mathrm{Kan^{R}}$）中构建基因表达载体。目的基因及质粒限制酶切位点（各酶切位点间距离如图所示，其中质粒上BamHI与HindIII之间相距100 bp）如图9甲所示：目的基因转录方向自左向右，引物P1位于上游上链5'端向左、P2位于上游下链向右，P3位于下游上链向左、P4位于下游下链向右；质粒上启动子位于BamHI上游、终止子位于HindIII下游，EcoRI位点位于$\\mathrm{Kan^{R}}$内部；构建重组质粒并转化大肠杆菌后，随机挑取4个单菌落（1～4号）提取质粒，经BamHI和HindIII双酶切后的琼脂糖凝胶电泳结果如图9乙所示：1号仅约3900 bp一条带，2号和4号有约3900 bp和1500 bp两条带，3号有约3900 bp和约800 bp两条带。回答下列问题：\n（1）利用PCR技术扩增OsNHX1基因时，反应体系中除模板DNA、4种脱氧核苷酸和引物外，还需加入耐高温的________酶。据图9甲所示的转录方向，扩增目的基因应选用的引物组合是________（填“P1”“P2”“P3”“P4”中的两个），为实现目的基因与质粒的定向连接，需在这两条引物的________（填“3'”或“5'”）端分别添加限制酶________的识别序列。\n（2）构建重组质粒时，不能选用限制酶EcoRI切割质粒的原因是________。与单酶切相比，选用两种不同限制酶进行双酶切的显著优点是________。\n（3）将重组质粒导入大肠杆菌前，通常需用________溶液处理大肠杆菌，使其处于能吸收周围环境中DNA分子的生理状态。据图9乙的双酶切电泳结果判断，泳道________对应的菌落含有正确插入OsNHX1基因的重组质粒，判断依据是________。\n（4）通过农杆菌转化法将重组质粒导入某双子叶作物愈伤组织并培育成转基因植株。欲在分子水平检测OsNHX1基因是否成功转录出mRNA，可提取叶片总RNA后先经________过程合成cDNA，再进行PCR检测；在个体水平鉴定转基因植株耐盐性的实验思路是________。",
+   "subject": "生物",
+   "tags": [
+    "PCR",
+    "基因表达载体",
+    "双酶切鉴定"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin29-chem1",
+  "province": "全国",
+  "subject": "化学",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$\\mathrm{IO_3^-+5I^-+6H^+=3I_2+3H_2O}$，$3\\mathrm{I_2}$ 消耗 $6\\mathrm{Na_2S_2O_3}$，故 $25\\ \\mathrm{mL}$ 滤液中 $n(\\mathrm{I^-})=\\frac{1}{6}\\times0.01\\times\\frac{v}{1000}=\\frac{v}{6\\times10^5}\\ \\mathrm{mol}$，C 正确；$\\mathrm{I^-}$ 被过量 $\\mathrm{Br_2}$ 氧化为 $\\mathrm{IO_3^-}$，甲酸钠除去多余 $\\mathrm{Br_2}$ 以免干扰后续滴定，A、B 正确。样品中碘的总物质的量为 $\\frac{v}{6\\times10^5}\\times\\frac{250}{25}=\\frac{v}{6\\times10^4}\\ \\mathrm{mol}$，质量为 $\\frac{127v}{6\\times10^4}\\ \\mathrm{g}$，样品质量为 $\\frac{m}{1000}\\ \\mathrm{kg}$，碘含量应为 $\\frac{127v}{60m}\\ \\mathrm{g\\cdot kg^{-1}}$，D 错误。故选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "滴定的拓展应用（氧化还原滴定、沉淀滴定初步）*",
+    "氧化还原计算（电子转移守恒）",
+    "海水资源的综合利用（晒盐、提溴、提镁的主要流程与方程式）*"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 230\" width=\"640\" height=\"230\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"230\" fill=\"white\"/><rect x=\"10\" y=\"30\" width=\"95\" height=\"60\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"57.5\" y=\"58.0\" font-size=\"15\" text-anchor=\"middle\">海带样品</text><text x=\"57.5\" y=\"80.0\" font-size=\"15\" text-anchor=\"middle\">m g</text><line x1=\"105\" y1=\"60\" x2=\"174\" y2=\"60\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"180,60 172,56 172,64\" fill=\"black\"/><text x=\"142.5\" y=\"52\" font-size=\"13\" text-anchor=\"middle\">灼烧</text><text x=\"142.5\" y=\"80\" font-size=\"13\" text-anchor=\"middle\">溶解过滤</text><rect x=\"180\" y=\"30\" width=\"90\" height=\"60\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"225.0\" y=\"58.0\" font-size=\"15\" text-anchor=\"middle\">250 mL</text><text x=\"225.0\" y=\"80.0\" font-size=\"15\" text-anchor=\"middle\">溶液</text><line x1=\"270\" y1=\"60\" x2=\"339\" y2=\"60\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"345,60 337,56 337,64\" fill=\"black\"/><text x=\"307.5\" y=\"52\" font-size=\"13\" text-anchor=\"middle\">移取</text><text x=\"307.5\" y=\"80\" font-size=\"13\" text-anchor=\"middle\">25 mL</text><rect x=\"345\" y=\"30\" width=\"95\" height=\"60\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"392.5\" y=\"58.0\" font-size=\"15\" text-anchor=\"middle\">25 mL</text><text x=\"392.5\" y=\"80.0\" font-size=\"15\" text-anchor=\"middle\">含 I⁻ 滤液</text><line x1=\"440\" y1=\"60\" x2=\"534\" y2=\"60\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"540,60 532,56 532,64\" fill=\"black\"/><text x=\"490.0\" y=\"52\" font-size=\"13\" text-anchor=\"middle\">稀硫酸</text><text x=\"490.0\" y=\"80\" font-size=\"13\" text-anchor=\"middle\">过量 Br₂</text><rect x=\"540\" y=\"30\" width=\"90\" height=\"60\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"585.0\" y=\"58.0\" font-size=\"15\" text-anchor=\"middle\">含 IO₃⁻</text><text x=\"585.0\" y=\"80.0\" font-size=\"15\" text-anchor=\"middle\">溶液</text><text x=\"495\" y=\"48\" font-size=\"12\" text-anchor=\"middle\">先煮沸再加甲酸钠</text><line x1=\"585\" y1=\"90\" x2=\"585\" y2=\"140\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"585,146 581,138 589,138\" fill=\"black\"/><text x=\"540\" y=\"120\" font-size=\"13\" text-anchor=\"middle\">稀硫酸</text><text x=\"615\" y=\"120\" font-size=\"13\" text-anchor=\"middle\">过量 KI</text><rect x=\"540\" y=\"146\" width=\"90\" height=\"60\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"585.0\" y=\"174.0\" font-size=\"15\" text-anchor=\"middle\">含 I₂</text><text x=\"585.0\" y=\"196.0\" font-size=\"15\" text-anchor=\"middle\">溶液</text><line x1=\"540\" y1=\"176\" x2=\"300\" y2=\"176\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"294,176 302,172 302,180\" fill=\"black\"/><text x=\"470\" y=\"166\" font-size=\"13\" text-anchor=\"middle\">淀粉溶液</text><text x=\"375\" y=\"166\" font-size=\"13\" text-anchor=\"middle\">0.01 mol·L⁻¹ 的 Na₂S₂O₃ 溶液滴定</text><text x=\"150\" y=\"168\" font-size=\"14\" text-anchor=\"middle\">消耗 Na₂S₂O₃ 溶液</text><text x=\"150\" y=\"192\" font-size=\"14\" text-anchor=\"middle\">v mL</text></svg>",
+   "id": "mock-douyin29-chem1-1",
+   "no": "1",
+   "options": [
+    "A. 流程中 $\\mathrm{I^-}$ 被 $\\mathrm{Br_2}$ 氧化成 $\\mathrm{IO_3^-}$",
+    "B. 甲酸钠的作用是除去多余的 $\\mathrm{Br_2}$",
+    "C. $25\\ \\mathrm{mL}$ 含 $\\mathrm{I^-}$ 滤液中，$n(\\mathrm{I^-})=\\frac{v}{6\\times10^5}\\ \\mathrm{mol}$",
+    "D. 海带样品中的碘含量为：$\\frac{127v}{6m\\times10^5}\\ \\mathrm{g\\cdot kg^{-1}}$"
+   ],
+   "paperId": "mock-douyin29-chem1",
+   "province": "全国",
+   "score": 3,
+   "source": "高三化学周练七（抖音29批）",
+   "stem": "灰化法测定干海带中碘含量（以 I 计，单位 $\\mathrm{g\\cdot kg^{-1}}$）的流程如下：$m\\ \\mathrm{g}$ 海带样品经灼烧、溶解过滤得 $250\\ \\mathrm{mL}$ 溶液；移取 $25\\ \\mathrm{mL}$ 含 $\\mathrm{I^-}$ 滤液，加稀硫酸和过量 $\\mathrm{Br_2}$，先煮沸、再加甲酸钠，得含 $\\mathrm{IO_3^-}$ 溶液；再加稀硫酸和过量 KI，得含 $\\mathrm{I_2}$ 溶液；加淀粉溶液，用 $0.01\\ \\mathrm{mol\\cdot L^{-1}}$ 的 $\\mathrm{Na_2S_2O_3}$ 溶液滴定，消耗 $v\\ \\mathrm{mL}$。已知：$\\mathrm{I_2+2Na_2S_2O_3=2NaI+Na_2S_4O_6}$；$\\mathrm{Na_2S_2O_3}$ 和 $\\mathrm{Na_2S_4O_6}$ 溶液颜色均为无色。下列说法不正确的是",
+   "subject": "化学",
+   "tags": [
+    "碘量法滴定",
+    "氧化还原计算",
+    "海带提碘",
+    "含量计算"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\mathrm{Na_2CO_3}$ 与 $\\mathrm{H_3PO_4}$ 反应放出 $\\mathrm{CO_2}$，A 正确。调 $\\mathrm{pH}=4.4$ 时磷酸主要转化为 $\\mathrm{NaH_2PO_4}$，加热时发生 $\\mathrm{2NaH_2PO_4—\\Delta→Na_2H_2P_2O_7+H_2O}$ 脱水缩合，而非 $\\mathrm{Na_2HPO_4}$，B 错误。冷却结晶及焦磷酸二氢根结构（两 P 以桥氧相连、各带一个羟基）均正确。故选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "结构式、结构简式与键线式",
+    "共价键与共价化合物",
+    "中和滴定的原理与主要仪器（酸式、碱式滴定管的选用与读数）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 240\" width=\"640\" height=\"240\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"240\" fill=\"white\"/><text x=\"60\" y=\"70\" font-size=\"16\" text-anchor=\"middle\">Na₂CO₃</text><line x1=\"95\" y1=\"62\" x2=\"164\" y2=\"62\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"170,62 162,58 162,66\" fill=\"black\"/><rect x=\"170\" y=\"35\" width=\"150\" height=\"55\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"245.0\" y=\"60.5\" font-size=\"15\" text-anchor=\"middle\">中和，调 pH=4.4</text><text x=\"245\" y=\"18\" font-size=\"16\" text-anchor=\"middle\">H₃PO₄</text><line x1=\"245\" y1=\"24\" x2=\"245\" y2=\"33\" stroke=\"black\"/><polygon points=\"245,35 241,27 249,27\" fill=\"black\"/><line x1=\"245\" y1=\"90\" x2=\"245\" y2=\"112\" stroke=\"black\"/><polygon points=\"245,118 241,110 249,110\" fill=\"black\"/><text x=\"245\" y=\"138\" font-size=\"14\" text-anchor=\"middle\">气体</text><line x1=\"320\" y1=\"62\" x2=\"374\" y2=\"62\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"380,62 372,58 372,66\" fill=\"black\"/><rect x=\"380\" y=\"35\" width=\"70\" height=\"55\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"415.0\" y=\"60.5\" font-size=\"15\" text-anchor=\"middle\">加热</text><line x1=\"450\" y1=\"62\" x2=\"494\" y2=\"62\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"500,62 492,58 492,66\" fill=\"black\"/><rect x=\"500\" y=\"35\" width=\"60\" height=\"55\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"530.0\" y=\"60.5\" font-size=\"15\" text-anchor=\"middle\">结晶</text><line x1=\"560\" y1=\"62\" x2=\"579\" y2=\"62\" stroke=\"black\" stroke-width=\"1.5\"/><polygon points=\"585,62 577,58 577,66\" fill=\"black\"/><text x=\"613\" y=\"68\" font-size=\"13\" text-anchor=\"middle\">Na₂H₂P₂O₇</text><line x1=\"415\" y1=\"90\" x2=\"415\" y2=\"112\" stroke=\"black\"/><polygon points=\"415,118 411,110 419,110\" fill=\"black\"/><text x=\"415\" y=\"138\" font-size=\"14\" text-anchor=\"middle\">水</text><text x=\"320\" y=\"185\" font-size=\"15\" text-anchor=\"middle\">焦磷酸二氢根结构：[HO—P(=O)(O⁻)—O—P(=O)(O⁻)—OH]²⁻</text><text x=\"320\" y=\"215\" font-size=\"13\" text-anchor=\"middle\">两 P 原子由桥氧相连，每 P 连一个 —OH、一个 =O、一个 O⁻</text></svg>",
+   "id": "mock-douyin29-chem1-2",
+   "no": "2",
+   "options": [
+    "A. “中和”时，生成的气体为 $\\mathrm{CO_2}$",
+    "B. “加热”时，$\\mathrm{Na_2HPO_4}$ 发生了脱水缩合",
+    "C. “结晶”时，应采用冷却结晶",
+    "D. 焦磷酸二氢根的结构式为 $[\\mathrm{HO{-}P(=O)(O^-){-}O{-}P(=O)(O^-){-}OH}]^{2-}$（两 P 由桥氧相连，每 P 连一个 $\\mathrm{-OH}$、一个 $\\mathrm{=O}$ 和一个 $\\mathrm{O^-}$）"
+   ],
+   "paperId": "mock-douyin29-chem1",
+   "province": "全国",
+   "score": 3,
+   "source": "高三化学周练七（抖音29批）",
+   "stem": "焦磷酸二氢二钠（$\\mathrm{Na_2H_2P_2O_7}$）在食品工业中，主要用作膨松剂、水分保持剂和品质改良剂。合成流程为：$\\mathrm{Na_2CO_3}$ 与 $\\mathrm{H_3PO_4}$ 中和、调 $\\mathrm{pH}=4.4$（放出气体）→加热（放出水）→结晶→$\\mathrm{Na_2H_2P_2O_7}$。下列说法错误的是",
+   "subject": "化学",
+   "tags": [
+    "焦磷酸二氢二钠",
+    "脱水缩合",
+    "磷酸盐",
+    "结构式"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "饱和 $\\mathrm{SO_2}$ 溶液 pH 更小还与 $\\mathrm{H_2SO_3}$ 酸性强于 $\\mathrm{H_2CO_3}$ 有关，不能仅由此推出溶解度大小，A 不能得出结论。热源包正常时 CaO 与水生成 $\\mathrm{Ca(OH)_2}$ 并放热，Al 在碱性条件下反应产生 $\\mathrm{H_2}$，无气体说明 Al 粉或 CaO 已变质，B 可得出；$\\mathrm{Cl_2}$ 把 $\\mathrm{S^{2-}}$ 氧化为 S，说明非金属性 Cl>S，C 可得出；氨水与 $\\mathrm{Cu^{2+}}$ 形成深蓝色 $[\\mathrm{Cu(NH_3)_4}]^{2+}$，降低 $\\mathrm{Cu^{2+}}$ 浓度、促进 Cu 被双氧水氧化，增强 Cu 的还原性，D 可得出。故选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "元素金属性、非金属性的递变（同周期、同主族）",
+    "配合物的形成与颜色变化（Fe³⁺ 与 SCN⁻、铜氨配合物）",
+    "氧化性、还原性强弱比较"
+   ],
+   "id": "mock-douyin29-chem1-3",
+   "no": "3",
+   "options": [
+    "A. A",
+    "B. B",
+    "C. C",
+    "D. D"
+   ],
+   "paperId": "mock-douyin29-chem1",
+   "province": "全国",
+   "score": 3,
+   "source": "高三化学周练七（抖音29批）",
+   "stem": "下列实验操作及现象不能得出相应结论的是\n\n| 选项 | 实验操作及现象 | 结论 |\n|---|---|---|\n| A | 相同条件下，向等体积的水中分别通入 $\\mathrm{SO_2}$ 和 $\\mathrm{CO_2}$ 至饱和，测得前者所得溶液的 pH 更小 | 相同条件下，$\\mathrm{SO_2}$ 在水中的溶解度比 $\\mathrm{CO_2}$ 大 |\n| B | 自热米饭附带的热源包（主要成分 CaO，少许 $\\mathrm{Na_2CO_3}$、Al 粉）加水，未产生气体 | Al 粉或 CaO 已经变质 |\n| C | 向 $\\mathrm{Na_2S}$ 溶液中通入氯气，产生黄色沉淀 | 非金属性：Cl>S |\n| D | 在双氧水中加入铜粉，无明显现象；加入氨水，溶液很快变成深蓝色 | 氨水与 $\\mathrm{Cu^{2+}}$ 形成 $[\\mathrm{Cu(NH_3)_4}]^{2+}$，增强 Cu 的还原性 |\n\nA. A　　B. B　　C. C　　D. D",
+   "subject": "化学",
+   "tags": [
+    "实验结论判断",
+    "溶解度与酸性",
+    "非金属性",
+    "铜氨配合物"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)酸性环境抑制 $\\mathrm{Fe^{2+}}$ 水解。(2)由产物 $\\mathrm{K_3[Fe(C_2O_4)_3]}$ 与 $\\mathrm{Fe(OH)_3}$ 及原子守恒、电子守恒配平得方程式。(3)光照下 $\\mathrm{Fe^{3+}}$ 被草酸根还原为 $\\mathrm{Fe^{2+}}$ 并放出 $\\mathrm{CO_2}$，配平得离子方程式。(4)①$\\mathrm{Fe^{3+}}$ 提供空轨道、草酸根 O 提供孤电子对形成配位键，A 正确；每个草酸根内有 5 个 $\\sigma$ 键，3 个共 15 个，再加 6 个 Fe—O 配位 $\\sigma$ 键，共 $21\\ \\mathrm{mol}$，B 错误；配离子内含极性键、非极性 C—C 键和配位键，无离子键，C 错误；配体数 3、配位数 6，比为 $1:2$，D 正确。②样品物质的量为 $\\frac{w}{491}\\ \\mathrm{mol}$，交换出的 $\\mathrm{Cl^-}$ 为 $\\frac{zw}{491}\\ \\mathrm{mol}$，取四分之一滴定：$\\frac{zw}{491\\times4}=\\frac{cV}{1000}$，得 $z=\\frac{1.964cV}{w}$。(5)草酸溶解 $\\mathrm{Fe(OH)_3}$，草酸钾提供 $\\mathrm{K^+}$ 与配体 $\\mathrm{C_2O_4^{2-}}$。(6)光照易分解须在暗处，欲得大颗粒晶体应缓慢自然冷却，选 C。",
+   "answer": "(1)提供酸性环境，抑制 $\\mathrm{Fe^{2+}}$ 发生水解。(2)$\\mathrm{6FeC_2O_4\\cdot2H_2O+3H_2O_2+6K_2C_2O_4—40\\ ^\\circ C→4K_3[Fe(C_2O_4)_3]+2Fe(OH)_3+12H_2O}$。(3)$\\mathrm{2[Fe(C_2O_4)_3]^{3-}+4H_2O—\\text{光照→}2FeC_2O_4\\cdot2H_2O↓+2CO_2↑+3C_2O_4^{2-}}$。(4)①AD；②$\\frac{1.964cV}{w}$（或 $\\frac{1964cV}{1000w}$，或 $\\frac{491cV}{250w}$）。(5)促进 $\\mathrm{Fe(OH)_3}$ 溶解，提供 $\\mathrm{K^+}$ 和 $\\mathrm{C_2O_4^{2-}}$（配体）形成配合物。(6)C。",
+   "checkpointTags": [
+    "配合物的组成（中心离子、配体、配位数、内外界）",
+    "Fe²⁺ 与 Fe³⁺ 的性质与相互转化（铁三角）",
+    "盐类水解的本质与规律（有弱才水解、越弱越水解、显性规律）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 445\" width=\"640\" height=\"445\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"445\" fill=\"white\"/><text x=\"12\" y=\"32\" font-size=\"15\" text-anchor=\"start\">制备沉淀：</text><text x=\"108\" y=\"32\" font-size=\"14\" text-anchor=\"start\">称取 5.0000 g 硫酸亚铁铵 → ①5%稀 H₂SO₄ ②去离子水</text><text x=\"108\" y=\"54\" font-size=\"14\" text-anchor=\"start\">③饱和 H₂C₂O₄，共热 → 倾析得黄色 FeC₂O₄·2H₂O 沉淀</text><text x=\"12\" y=\"94\" font-size=\"15\" text-anchor=\"start\">氧化配位：</text><text x=\"108\" y=\"94\" font-size=\"14\" text-anchor=\"start\">黄色 FeC₂O₄·2H₂O + 饱和 K₂C₂O₄，恒温 40 ℃滴入 3% H₂O₂</text><text x=\"108\" y=\"116\" font-size=\"14\" text-anchor=\"start\">→ 加热除去剩余 H₂O₂，得翠绿色溶液与 Fe(OH)₃ 沉淀</text><text x=\"12\" y=\"156\" font-size=\"15\" text-anchor=\"start\">酸溶配位：</text><text x=\"108\" y=\"156\" font-size=\"14\" text-anchor=\"start\">保持微沸，滴入饱和 H₂C₂O₄ 和 K₂C₂O₄ → 翠绿色悬浊液</text><text x=\"108\" y=\"178\" font-size=\"14\" text-anchor=\"start\">→ ①趁热过滤，加入 95% 乙醇 ②一系列操作 → 大颗粒晶体</text><text x=\"320\" y=\"250\" font-size=\"14\" text-anchor=\"middle\">[Fe(C₂O₄)₃]³⁻ 配离子结构示意（3 个草酸根以 6 个 O 与 Fe 配位）</text><rect x=\"170\" y=\"260\" width=\"300\" height=\"165\" fill=\"none\" stroke=\"black\" stroke-width=\"1.5\"/><text x=\"482\" y=\"280\" font-size=\"16\" text-anchor=\"middle\">3−</text><circle cx=\"320\" cy=\"340\" r=\"17\" fill=\"white\" stroke=\"black\"/><text x=\"320\" y=\"345\" font-size=\"15\" text-anchor=\"middle\">Fe</text><line x1=\"320\" y1=\"340\" x2=\"290.8927631072748\" y2=\"295.85262035705364\" stroke=\"black\"/><circle cx=\"290.8927631072748\" cy=\"295.85262035705364\" r=\"11\" fill=\"white\" stroke=\"black\"/><text x=\"290.8927631072748\" y=\"299.85262035705364\" font-size=\"12\" text-anchor=\"middle\">O</text><line x1=\"290.8927631072748\" y1=\"295.85262035705364\" x2=\"268.358128093552\" y2=\"279.95956368559297\" stroke=\"black\"/><text x=\"268.358128093552\" y=\"283.95956368559297\" font-size=\"13\" text-anchor=\"middle\">C</text><line x1=\"268.358128093552\" y1=\"279.95956368559297\" x2=\"256.15186746111885\" y2=\"269.36419257128586\" stroke=\"black\"/><text x=\"256.15186746111885\" y=\"273.36419257128586\" font-size=\"13\" text-anchor=\"middle\">O</text><line x1=\"320\" y1=\"340\" x2=\"349.1072368927252\" y2=\"295.85262035705364\" stroke=\"black\"/><circle cx=\"349.1072368927252\" cy=\"295.85262035705364\" r=\"11\" fill=\"white\" stroke=\"black\"/><text x=\"349.1072368927252\" y=\"299.85262035705364\" font-size=\"12\" text-anchor=\"middle\">O</text><line x1=\"349.1072368927252\" y1=\"295.85262035705364\" x2=\"371.641871906448\" y2=\"279.95956368559297\" stroke=\"black\"/><text x=\"371.641871906448\" y=\"283.95956368559297\" font-size=\"13\" text-anchor=\"middle\">C</text><line x1=\"371.641871906448\" y1=\"279.95956368559297\" x2=\"383.84813253888115\" y2=\"269.36419257128586\" stroke=\"black\"/><text x=\"383.84813253888115\" y=\"273.36419257128586\" font-size=\"13\" text-anchor=\"middle\">O</text><line x1=\"268.358128093552\" y1=\"279.95956368559297\" x2=\"371.641871906448\" y2=\"279.95956368559297\" stroke=\"black\"/><line x1=\"320\" y1=\"340\" x2=\"381.96223127518397\" y2=\"341.74497483512505\" stroke=\"black\"/><circle cx=\"381.96223127518397\" cy=\"341.74497483512505\" r=\"11\" fill=\"white\" stroke=\"black\"/><text x=\"381.96223127518397\" y=\"345.74497483512505\" font-size=\"12\" text-anchor=\"middle\">O</text><line x1=\"381.96223127518397\" y1=\"341.74497483512505\" x2=\"429.9329909721005\" y2=\"342.3731657757701\" stroke=\"black\"/><text x=\"429.9329909721005\" y=\"346.3731657757701\" font-size=\"13\" text-anchor=\"middle\">C</text><line x1=\"429.9329909721005\" y1=\"342.3731657757701\" x2=\"455.91715247459706\" y2=\"342.79195973620006\" stroke=\"black\"/><text x=\"455.91715247459706\" y=\"346.79195973620006\" font-size=\"13\" text-anchor=\"middle\">O</text><line x1=\"320\" y1=\"340\" x2=\"352.8549943824587\" y2=\"382.4024048078213\" stroke=\"black\"/><circle cx=\"352.8549943824587\" cy=\"382.4024048078213\" r=\"11\" fill=\"white\" stroke=\"black\"/><text x=\"352.8549943824587\" y=\"386.4024048078213\" font-size=\"12\" text-anchor=\"middle\">O</text><line x1=\"352.8549943824587\" y1=\"382.4024048078213\" x2=\"378.29111906565254\" y2=\"397.66727053863696\" stroke=\"black\"/><text x=\"378.29111906565254\" y=\"401.66727053863696\" font-size=\"13\" text-anchor=\"middle\">C</text><line x1=\"378.29111906565254\" y1=\"397.66727053863696\" x2=\"392.06901993571586\" y2=\"407.8438476925141\" stroke=\"black\"/><text x=\"392.06901993571586\" y=\"411.8438476925141\" font-size=\"13\" text-anchor=\"middle\">O</text><line x1=\"429.9329909721005\" y1=\"342.3731657757701\" x2=\"378.29111906565254\" y2=\"397.66727053863696\" stroke=\"black\"/><line x1=\"320\" y1=\"340\" x2=\"287.1450056175413\" y2=\"382.4024048078213\" stroke=\"black\"/><circle cx=\"287.1450056175413\" cy=\"382.4024048078213\" r=\"11\" fill=\"white\" stroke=\"black\"/><text x=\"287.1450056175413\" y=\"386.4024048078213\" font-size=\"12\" text-anchor=\"middle\">O</text><line x1=\"287.1450056175413\" y1=\"382.4024048078213\" x2=\"261.70888093434746\" y2=\"397.66727053863696\" stroke=\"black\"/><text x=\"261.70888093434746\" y=\"401.66727053863696\" font-size=\"13\" text-anchor=\"middle\">C</text><line x1=\"261.70888093434746\" y1=\"397.66727053863696\" x2=\"247.93098006428414\" y2=\"407.8438476925141\" stroke=\"black\"/><text x=\"247.93098006428414\" y=\"411.8438476925141\" font-size=\"13\" text-anchor=\"middle\">O</text><line x1=\"320\" y1=\"340\" x2=\"258.03776872481603\" y2=\"341.74497483512505\" stroke=\"black\"/><circle cx=\"258.03776872481603\" cy=\"341.74497483512505\" r=\"11\" fill=\"white\" stroke=\"black\"/><text x=\"258.03776872481603\" y=\"345.74497483512505\" font-size=\"12\" text-anchor=\"middle\">O</text><line x1=\"258.03776872481603\" y1=\"341.74497483512505\" x2=\"210.06700902789947\" y2=\"342.3731657757701\" stroke=\"black\"/><text x=\"210.06700902789947\" y=\"346.3731657757701\" font-size=\"13\" text-anchor=\"middle\">C</text><line x1=\"210.06700902789947\" y1=\"342.3731657757701\" x2=\"184.08284752540297\" y2=\"342.7919597362001\" stroke=\"black\"/><text x=\"184.08284752540297\" y=\"346.7919597362001\" font-size=\"13\" text-anchor=\"middle\">O</text><line x1=\"261.70888093434746\" y1=\"397.66727053863696\" x2=\"210.06700902789947\" y2=\"342.3731657757701\" stroke=\"black\"/></svg>",
+   "id": "mock-douyin29-chem1-4",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-douyin29-chem1",
+   "province": "全国",
+   "score": 14,
+   "source": "高三化学周练七（抖音29批）",
+   "stem": "三草酸合铁酸钾晶体（化学式为 $\\mathrm{K_3[Fe(C_2O_4)_3]\\cdot3H_2O}$，摩尔质量为 $491\\ \\mathrm{g\\cdot mol^{-1}}$）为翠绿色晶体，易溶于水（溶解度随温度升高逐渐增大）、难溶于乙醇，光照易分解，是制备负载型活性铁催化剂的主要原料。某实验小组制备该晶体步骤如下：制备沉淀：称取 $5.0000\\ \\mathrm{g}$ 硫酸亚铁铵，依次加①$5\\%$ 稀 $\\mathrm{H_2SO_4}$、②去离子水、③饱和 $\\mathrm{H_2C_2O_4}$，共热，倾析得黄色 $\\mathrm{FeC_2O_4\\cdot2H_2O}$ 沉淀。氧化配位：向黄色 $\\mathrm{FeC_2O_4\\cdot2H_2O}$ 沉淀加饱和 $\\mathrm{K_2C_2O_4}$ 溶液，恒温 $40\\ ^\\circ\\mathrm{C}$ 滴入 $3\\%$ $\\mathrm{H_2O_2}$ 溶液，再加热除去剩余 $\\mathrm{H_2O_2}$，得翠绿色溶液与 $\\mathrm{Fe(OH)_3}$ 沉淀。酸溶配位：保持微沸，滴入饱和 $\\mathrm{H_2C_2O_4}$ 和 $\\mathrm{K_2C_2O_4}$ 溶液，得翠绿色悬浊液；①趁热过滤，加入 $95\\%$ 乙醇，②一系列操作，得大颗粒晶体。\n(1)“制备沉淀”中稀 $\\mathrm{H_2SO_4}$ 的作用是____。\n(2)“氧化配位”过程的化学反应方程式____。\n(3)取“酸溶配位”中的翠绿色滤液光照一段时间发生如下反应。补全反应的离子方程式：____$[\\mathrm{Fe(C_2O_4)_3}]^{3-}+$____$\\mathrm{H_2O}—\\text{光照→}$____$\\mathrm{FeC_2O_4\\cdot2H_2O↓}+$____$\\mathrm{CO_2↑}+$____。\n(4)$[\\mathrm{Fe(C_2O_4)_3}]^{3-}$ 配离子结构为：3 个草酸根各以 2 个 O 原子与中心 Fe 配位（共 6 个 Fe—O 配位键），每个草酸根内两 C 相连、每 C 连 2 个 O。①下列关于该离子说法正确的是____。A. 配离子中 $\\mathrm{Fe^{3+}}$ 提供空轨道；B. $1\\ \\mathrm{mol}$ 配离子中含有 $15\\ \\mathrm{mol}$ $\\sigma$ 键；C. 配离子中只含有离子键和极性键；D. 结构中配体数和配位数之比为 $1:2$。②利用氯型阴离子树脂交换法测定产品中配离子的电荷数（z）。原理：$\\mathrm{zRN^+Cl^-+X^{z-}=(RN^+)_zX^{z-}+zCl^-}$。准确称取 $w\\ \\mathrm{g}$ $\\mathrm{K_3[Fe(C_2O_4)_3]\\cdot3H_2O}$ 样品于烧杯中，加水溶解，将溶液转移到交换柱中，当氯离子充分交换后使用蒸馏水冲洗交换柱，将交换液配制成 $100\\ \\mathrm{mL}$ 溶液，取 $25.00\\ \\mathrm{mL}$ 于锥形瓶中，滴加几滴 $\\mathrm{K_2CrO_4}$ 溶液作指示剂，用 $c\\ \\mathrm{mol\\cdot L^{-1}}$ $\\mathrm{AgNO_3}$ 溶液滴定至出现砖红色沉淀，且半分钟内不变化，消耗 $\\mathrm{AgNO_3}$ 溶液 $V\\ \\mathrm{mL}$。则该产品中配离子所带电荷数 z 为____（用含 $w$、$c$、$V$ 的代数式表示）。\n(5)“酸溶配位”时滴入饱和 $\\mathrm{H_2C_2O_4}$ 和 $\\mathrm{K_2C_2O_4}$ 混合液的目的是____。\n(6)“一系列操作”包含____、抽滤、干燥（填标号）。A. 暗处蒸发结晶；B. 暗处冰水浴冷却结晶；C. 暗处自然冷却结晶；D. 暗处搅拌冷却结晶。",
+   "subject": "化学",
+   "tags": [
+    "三草酸合铁酸钾",
+    "配合物制备",
+    "配位数与σ键",
+    "离子交换滴定"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "(1)断裂 $2\\ \\mathrm{mol}$ C—H 键吸收 $2\\times416\\ \\mathrm{kJ}$，形成 $1\\ \\mathrm{mol}$ H—H 键和 $1\\ \\mathrm{mol}$ 碳碳 $\\pi$ 键放出 $436+271\\ \\mathrm{kJ}$，$\\Delta H=832-707=+125\\ \\mathrm{kJ\\cdot mol^{-1}}$。(2)Ar 比例大时恒压下反应物分压小，气体物质的量增大的脱氢反应平衡正移、转化率大，故 m 点（$50\\%$）为 $2:3$ 投料，$L_1$ 为 $2:3$、$L_2$ 为 $3:2$；$0\\sim t_1$ 内 $L_2$ 投料量大，转化物质的量约为 $3\\times29\\%$，大于 $L_1$ 的 $2\\times39\\%$，平均速率最快的是 $L_2$。同温下 $K_{\\mathrm{p}}$ 相同，用 m 点计算：设投料 $\\mathrm{C_3H_8}$ $2\\ \\mathrm{mol}$、Ar $3\\ \\mathrm{mol}$，转化率 $50\\%$ 时 $\\mathrm{C_3H_8}$、$\\mathrm{C_3H_6}$、$\\mathrm{H_2}$ 均为 $1\\ \\mathrm{mol}$、Ar 为 $3\\ \\mathrm{mol}$，三者分压均为 $\\frac{1}{6}\\times100\\ \\mathrm{kPa}$，$K_{\\mathrm{p}}=\\frac{\\frac{100}{6}\\times\\frac{100}{6}}{\\frac{100}{6}}\\approx16.7\\ \\mathrm{kPa}$。(3)副反应耗氧比例远高于主反应，$\\mathrm{O_2}$ 转化率高于 $\\mathrm{C_3H_8}$，剩余 $n(\\mathrm{C_3H_8}):n(\\mathrm{O_2})>2:1$；改恒容后反应使压强升高，平衡逆移、转化率低于恒压平衡值，且 $\\mathrm{O_2}$ 转化率仍高于 $\\mathrm{C_3H_8}$，故新点依次为 d、c。(4)阳极尿素在碱性条件下失电子生成 $\\mathrm{N_2}$ 和 $\\mathrm{CO_3^{2-}}$，配平得电极反应式。",
+   "answer": "(1)$+125$。(2)$2:3$；$L_2$；$16.7$。(3)>；d、c。(4)$\\mathrm{CO(NH_2)_2-6e^-+8OH^-=N_2↑+CO_3^{2-}+6H_2O}$。",
+   "checkpointTags": [
+    "由键能计算焓变",
+    "K 的计算（起始—变化—平衡三段式）",
+    "电解池的构成与工作原理（阴阳极、离子放电）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 495\" width=\"640\" height=\"495\"><rect x=\"0\" y=\"0\" width=\"640\" height=\"495\" fill=\"white\"/><text x=\"170\" y=\"22\" font-size=\"14\" text-anchor=\"middle\">图1  C₃H₈ 转化率—时间</text><rect x=\"70\" y=\"35\" width=\"230\" height=\"190\" fill=\"none\" stroke=\"black\"/><text x=\"55\" y=\"229\" font-size=\"12\" text-anchor=\"middle\">0</text><text x=\"55\" y=\"166\" font-size=\"12\" text-anchor=\"middle\">20</text><text x=\"55\" y=\"102\" font-size=\"12\" text-anchor=\"middle\">40</text><text x=\"55\" y=\"39\" font-size=\"12\" text-anchor=\"middle\">60</text><text x=\"28\" y=\"130\" font-size=\"12\" text-anchor=\"middle\">C₃H₈的转化率/%</text><path d=\"M70,225 C120,140 155,105 185,98\" fill=\"none\" stroke=\"black\" stroke-width=\"1.8\"/><path d=\"M70,225 C120,160 155,135 185,128\" fill=\"none\" stroke=\"black\" stroke-width=\"1.8\"/><text x=\"150\" y=\"112\" font-size=\"14\" text-anchor=\"middle\">L₁</text><text x=\"150\" y=\"150\" font-size=\"14\" text-anchor=\"middle\">L₂</text><line x1=\"185\" y1=\"98\" x2=\"185\" y2=\"225\" stroke=\"#0088aa\" stroke-dasharray=\"4 3\"/><text x=\"185\" y=\"242\" font-size=\"13\" text-anchor=\"middle\">t₁</text><line x1=\"265\" y1=\"66\" x2=\"265\" y2=\"225\" stroke=\"#0088aa\" stroke-dasharray=\"4 3\"/><text x=\"265\" y=\"242\" font-size=\"13\" text-anchor=\"middle\">t₂</text><line x1=\"70\" y1=\"66\" x2=\"265\" y2=\"66\" stroke=\"#0088aa\" stroke-dasharray=\"4 3\"/><circle cx=\"265\" cy=\"66\" r=\"4\" fill=\"black\"/><text x=\"285\" y=\"62\" font-size=\"13\" text-anchor=\"middle\">m（50%）</text><circle cx=\"265\" cy=\"88\" r=\"4\" fill=\"black\"/><text x=\"282\" y=\"92\" font-size=\"13\" text-anchor=\"middle\">n</text><text x=\"315\" y=\"242\" font-size=\"12\" text-anchor=\"middle\">时间/s</text><text x=\"500\" y=\"22\" font-size=\"14\" text-anchor=\"middle\">图2  转化率—温度倒数</text><rect x=\"410\" y=\"35\" width=\"200\" height=\"190\" fill=\"none\" stroke=\"black\"/><text x=\"395\" y=\"162\" font-size=\"12\" text-anchor=\"middle\">0.4</text><text x=\"395\" y=\"45\" font-size=\"12\" text-anchor=\"middle\">转化率</text><path d=\"M410,175 C470,155 520,110 610,95\" fill=\"none\" stroke=\"black\" stroke-width=\"1.8\"/><path d=\"M410,175 C480,150 540,125 610,155\" fill=\"none\" stroke=\"black\" stroke-width=\"1.8\"/><circle cx=\"455\" cy=\"162\" r=\"4\" fill=\"black\"/><text x=\"455\" y=\"148\" font-size=\"13\" text-anchor=\"middle\">M</text><line x1=\"455\" y1=\"60\" x2=\"455\" y2=\"225\" stroke=\"#0088aa\" stroke-dasharray=\"4 3\"/><text x=\"455\" y=\"242\" font-size=\"12\" text-anchor=\"middle\">1/T₁</text><line x1=\"505\" y1=\"60\" x2=\"505\" y2=\"225\" stroke=\"#0088aa\" stroke-dasharray=\"4 3\"/><text x=\"505\" y=\"242\" font-size=\"12\" text-anchor=\"middle\">1/T₂</text><line x1=\"560\" y1=\"60\" x2=\"560\" y2=\"225\" stroke=\"#0088aa\" stroke-dasharray=\"4 3\"/><text x=\"560\" y=\"242\" font-size=\"12\" text-anchor=\"middle\">1/T₃</text><text x=\"622\" y=\"242\" font-size=\"11\" text-anchor=\"middle\">(1/T)K⁻¹</text><circle cx=\"560\" cy=\"62\" r=\"4\" fill=\"black\"/><text x=\"575\" y=\"66\" font-size=\"13\" text-anchor=\"middle\">a</text><circle cx=\"560\" cy=\"88\" r=\"4\" fill=\"black\"/><text x=\"575\" y=\"92\" font-size=\"13\" text-anchor=\"middle\">b</text><circle cx=\"560\" cy=\"118\" r=\"4\" fill=\"black\"/><text x=\"575\" y=\"122\" font-size=\"13\" text-anchor=\"middle\">c</text><circle cx=\"560\" cy=\"140\" r=\"4\" fill=\"black\"/><text x=\"575\" y=\"144\" font-size=\"13\" text-anchor=\"middle\">d</text><text x=\"320\" y=\"282\" font-size=\"14\" text-anchor=\"middle\">图3  电解尿素碱性溶液装置</text><rect x=\"270\" y=\"295\" width=\"100\" height=\"24\" fill=\"none\" stroke=\"black\"/><text x=\"320\" y=\"312\" font-size=\"13\" text-anchor=\"middle\">直流电源</text><path d=\"M285,319 L285,345 L205,345 L205,430 M355,319 L355,345 L435,345 L435,430\" fill=\"none\" stroke=\"black\"/><rect x=\"175\" y=\"345\" width=\"150\" height=\"110\" fill=\"none\" stroke=\"black\"/><rect x=\"325\" y=\"345\" width=\"150\" height=\"110\" fill=\"none\" stroke=\"black\"/><rect x=\"195\" y=\"345\" width=\"16\" height=\"110\" fill=\"black\"/><rect x=\"425\" y=\"345\" width=\"16\" height=\"110\" fill=\"black\"/><rect x=\"315\" y=\"345\" width=\"10\" height=\"110\" fill=\"#bbbbbb\" stroke=\"black\"/><line x1=\"178\" y1=\"365\" x2=\"472\" y2=\"365\" stroke=\"#88aacc\" stroke-dasharray=\"6 5\"/><line x1=\"178\" y1=\"381\" x2=\"472\" y2=\"381\" stroke=\"#88aacc\" stroke-dasharray=\"6 5\"/><line x1=\"178\" y1=\"397\" x2=\"472\" y2=\"397\" stroke=\"#88aacc\" stroke-dasharray=\"6 5\"/><line x1=\"178\" y1=\"413\" x2=\"472\" y2=\"413\" stroke=\"#88aacc\" stroke-dasharray=\"6 5\"/><line x1=\"178\" y1=\"429\" x2=\"472\" y2=\"429\" stroke=\"#88aacc\" stroke-dasharray=\"6 5\"/><line x1=\"178\" y1=\"445\" x2=\"472\" y2=\"445\" stroke=\"#88aacc\" stroke-dasharray=\"6 5\"/><text x=\"240\" y=\"338\" font-size=\"14\" text-anchor=\"middle\">N₂ ↑</text><text x=\"400\" y=\"338\" font-size=\"14\" text-anchor=\"middle\">H₂ ↑</text><text x=\"100\" y=\"395\" font-size=\"13\" text-anchor=\"middle\">K₂CO₃ 溶液 ←</text><text x=\"550\" y=\"390\" font-size=\"13\" text-anchor=\"middle\">尿素[CO(NH₂)₂]</text><text x=\"550\" y=\"410\" font-size=\"13\" text-anchor=\"middle\">和 KOH 混合溶液 →</text><text x=\"320\" y=\"475\" font-size=\"13\" text-anchor=\"middle\">隔膜（仅阻止气体通过）</text></svg>",
+   "id": "mock-douyin29-chem1-5",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-douyin29-chem1",
+   "province": "全国",
+   "score": 14,
+   "source": "高三化学周练七（抖音29批）",
+   "stem": "（14 分）丙烯是重要的有机原料之一，可通过多种途径制备。回答下列问题：\nⅠ. 由丙烷直接脱氢法制备：$\\mathrm{C_3H_8(g)⇌ C_3H_6(g)+H_2(g)}$ $\\Delta H$\n(1)已知键能：$E(\\mathrm{C-H})=416\\ \\mathrm{kJ\\cdot mol^{-1}}$、$E(\\mathrm{H-H})=436\\ \\mathrm{kJ\\cdot mol^{-1}}$；生成 $1\\ \\mathrm{mol}$ 碳碳 $\\pi$ 键放出的能量为 $271\\ \\mathrm{kJ}$，则 $\\Delta H=$____$\\mathrm{kJ\\cdot mol^{-1}}$。\n(2)在一定温度下，保持总压为 $100\\ \\mathrm{kPa}$，将 $\\mathrm{C_3H_8}$ 和 Ar 的混合气体分别按 $n(\\mathrm{C_3H_8}):n(\\mathrm{Ar})$ 为 $2:3$ 和 $3:2$ 向密闭容器中投料，发生脱氢反应，测得 $\\mathrm{C_3H_8}$ 的转化率与时间的关系如图1所示（已知 $t_2$ 时反应处于平衡状态）。图1中纵轴为 $\\mathrm{C_3H_8}$ 的转化率（$\\%$），曲线 $L_1$ 在 $t_1$ 时转化率约为 $39\\%$、高于曲线 $L_2$ 的约 $29\\%$；$t_2$ 时 m 点转化率为 $50\\%$，n 点转化率约为 $42\\%$。m 点对应的投料方式为 $n(\\mathrm{C_3H_8}):n(\\mathrm{Ar})=$____。$0\\sim t_1$ 内，曲线____（填“$L_1$”“$L_2$”）对应的平均反应速率最快。n 点对应的平衡常数 $K_{\\mathrm{p}}=$____$\\mathrm{kPa}$（用分压表示，分压 $=$ 总压 $\\times$ 物质的量分数，保留一位小数）。\nⅡ. 由丙烷氧化脱氢法制备。主要涉及反应：$\\mathrm{2C_3H_8(g)+O_2(g)⇌2C_3H_6(g)+2H_2O(g)}$；$\\mathrm{2C_3H_8(g)+7O_2(g)⇌6CO(g)+8H_2O(g)}$\n(3)在一定条件下，将物质的量之比为 $2:1$ 的 $\\mathrm{C_3H_8}$ 和 $\\mathrm{O_2}$ 匀速通入体积可变的反应容器中发生上述反应，使总压强恒定为 $150\\ \\mathrm{kPa}$。在不同温度下反应相同时间，测得丙烷和氧气的转化率与温度倒数（$\\frac{1}{T}$）的关系如图2所示：横轴为 $\\frac{1}{T}$（$\\frac{1}{T_1}<\\frac{1}{T_2}<\\frac{1}{T_3}$），$\\frac{1}{T_1}$ 处 M 点转化率为 $0.4$，两条曲线在 $\\frac{1}{T_2}$ 附近相交；$\\frac{1}{T_3}$ 竖直线上自上而下依次为 a、b、c、d 四点，其中 c、d 分别位于上、下两条曲线上。$T_3$ 时，容器内两种气体的物质的量之比 $n(\\mathrm{C_3H_8}):n(\\mathrm{O_2})$____$2:1$（填“>”“<”或“=”）；若 $T_1$、$T_3$ 对应的点均处于平衡状态，保持其他条件不变，仅将容器更换为恒容的刚性容器，则图示点 a、b、c、d 中，$\\mathrm{C_3H_8}$ 与 $\\mathrm{O_2}$ 新的转化率点可能依次是____（填代号）。\n(4)以惰性电极电解尿素 $[\\mathrm{CO(NH_2)_2}]$ 的碱性溶液可制取氢气，装置如图3所示：左室电极放出 $\\mathrm{N_2}$、流出 $\\mathrm{K_2CO_3}$ 溶液，右室电极放出 $\\mathrm{H_2}$、通入尿素 $[\\mathrm{CO(NH_2)_2}]$ 和 KOH 混合溶液，两室以仅阻止气体通过的隔膜相隔。该装置阳极的电极反应方程式为____。",
+   "subject": "化学",
+   "tags": [
+    "丙烷脱氢",
+    "键能与焓变",
+    "平衡常数Kp",
+    "电解尿素"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}
