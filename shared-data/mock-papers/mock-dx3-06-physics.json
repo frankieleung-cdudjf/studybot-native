@@ -1,0 +1,542 @@
+{
+ "paper": {
+  "duration": 60,
+  "id": "mock-dx3-06-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 98,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "无原答案，自做并标注：法拉第五类为变化的电流、变化的磁场、运动的恒定电流、运动的磁铁、在磁场中运动的导体；恒定电流产生的磁通量不变，不产生感应电流。选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "法拉第电磁感应现象的发现",
+    "感应电流产生的条件",
+    "判断磁通量是否变化的典型题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#fff\" stroke=\"none\"/><circle cx=\"160\" cy=\"100\" r=\"68\" fill=\"none\"/><circle cx=\"160\" cy=\"100\" r=\"38\" fill=\"none\"/><line x1=\"198.0\" y1=\"100.0\" x2=\"228.0\" y2=\"100.0\" /><line x1=\"194.71472739041883\" y1=\"115.45599243688041\" x2=\"222.12109111969687\" y2=\"127.65809172915442\" /><line x1=\"185.4269630416366\" y1=\"128.239503368141\" x2=\"205.50088123240238\" y2=\"150.53384813246282\" /><line x1=\"171.742645786248\" y1=\"136.14014761921584\" x2=\"181.01315561749644\" y2=\"164.67184310807045\" /><line x1=\"156.02791839582918\" y1=\"137.7918320239944\" x2=\"152.89206449779957\" y2=\"167.62748888504257\" /><line x1=\"141.0\" y1=\"132.9089653438087\" x2=\"126.00000000000001\" y2=\"158.88972745734185\" /><line x1=\"129.257354213752\" y1=\"122.33583958711398\" x2=\"104.98684438250359\" y2=\"139.96939715588817\" /><line x1=\"122.83039117211538\" y1=\"107.90064425107485\" x2=\"93.48596315010121\" y2=\"114.13799497560763\" /><line x1=\"122.83039117211538\" y1=\"92.09935574892513\" x2=\"93.48596315010123\" y2=\"85.86200502439235\" /><line x1=\"129.257354213752\" y1=\"77.66416041288602\" x2=\"104.98684438250356\" y2=\"60.03060284411183\" /><line x1=\"140.99999999999997\" y1=\"67.09103465619134\" x2=\"125.99999999999997\" y2=\"41.110272542658194\" /><line x1=\"156.02791839582918\" y1=\"62.20816797600561\" x2=\"152.89206449779957\" y2=\"32.372511114957405\" /><line x1=\"171.742645786248\" y1=\"63.85985238078416\" x2=\"181.0131556174964\" y2=\"35.32815689192955\" /><line x1=\"185.4269630416366\" y1=\"71.76049663185901\" x2=\"205.50088123240232\" y2=\"49.46615186753717\" /><line x1=\"194.71472739041883\" y1=\"84.54400756311959\" x2=\"222.12109111969687\" y2=\"72.3419082708456\" /><text x=\"160\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">两线圈绕在同一铁环上</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"200\" fill=\"#fff\" stroke=\"none\"/><circle cx=\"160\" cy=\"100\" r=\"68\" fill=\"none\"/><circle cx=\"160\" cy=\"100\" r=\"38\" fill=\"none\"/><line x1=\"198.0\" y1=\"100.0\" x2=\"228.0\" y2=\"100.0\" /><line x1=\"194.71472739041883\" y1=\"115.45599243688041\" x2=\"222.12109111969687\" y2=\"127.65809172915442\" /><line x1=\"185.4269630416366\" y1=\"128.239503368141\" x2=\"205.50088123240238\" y2=\"150.53384813246282\" /><line x1=\"171.742645786248\" y1=\"136.14014761921584\" x2=\"181.01315561749644\" y2=\"164.67184310807045\" /><line x1=\"156.02791839582918\" y1=\"137.7918320239944\" x2=\"152.89206449779957\" y2=\"167.62748888504257\" /><line x1=\"141.0\" y1=\"132.9089653438087\" x2=\"126.00000000000001\" y2=\"158.88972745734185\" /><line x1=\"129.257354213752\" y1=\"122.33583958711398\" x2=\"104.98684438250359\" y2=\"139.96939715588817\" /><line x1=\"122.83039117211538\" y1=\"107.90064425107485\" x2=\"93.48596315010121\" y2=\"114.13799497560763\" /><line x1=\"122.83039117211538\" y1=\"92.09935574892513\" x2=\"93.48596315010123\" y2=\"85.86200502439235\" /><line x1=\"129.257354213752\" y1=\"77.66416041288602\" x2=\"104.98684438250356\" y2=\"60.03060284411183\" /><line x1=\"140.99999999999997\" y1=\"67.09103465619134\" x2=\"125.99999999999997\" y2=\"41.110272542658194\" /><line x1=\"156.02791839582918\" y1=\"62.20816797600561\" x2=\"152.89206449779957\" y2=\"32.372511114957405\" /><line x1=\"171.742645786248\" y1=\"63.85985238078416\" x2=\"181.0131556174964\" y2=\"35.32815689192955\" /><line x1=\"185.4269630416366\" y1=\"71.76049663185901\" x2=\"205.50088123240232\" y2=\"49.46615186753717\" /><line x1=\"194.71472739041883\" y1=\"84.54400756311959\" x2=\"222.12109111969687\" y2=\"72.3419082708456\" /><text x=\"160\" y=\"192\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">两线圈绕在同一铁环上</text></svg>",
+   "id": "mock-dx3-06-physics-01",
+   "no": "1",
+   "options": [
+    "A. 恒定的电流",
+    "B. 变化的磁场",
+    "C. 运动的磁铁",
+    "D. 在磁场中运动的导体"
+   ],
+   "paperId": "mock-dx3-06-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "第13章 电磁感应与电磁波初步 单元检测（B卷）",
+   "stem": "1831年8月29日，法拉第经历近十年的研究终于在一次实验中发现了电磁感应现象：把两个线圈绕在同一个铁环上（如图），一个线圈接到电源上，另一个线圈接入“电流表”，在给一个线圈通电或断电的瞬间，另一个线圈中也出现了电流。之后他设计出几十个关于电磁感应现象的实验，并把它们总结成五类情况，请结合你学习电磁感应知识判断以下哪个选项不属于这五类现象（　　）",
+   "subject": "物理",
+   "tags": [
+    "电磁感应",
+    "法拉第"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：由安培定则，螺线管右端Q为N极、左端为S极，内部磁场向右，外部磁感线由右端出发回到左端，管外下方磁场向左。只有小磁针2的N极指向与该处磁场方向一致。选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "安培定则的应用",
+    "常见磁场的磁感线分布",
+    "磁现象、磁极与磁极间作用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 200\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"200\" fill=\"#fff\" stroke=\"none\"/><rect x=\"170\" y=\"70\" width=\"220\" height=\"60\"/><polyline points=\"195,130 215,70 235,130\" fill=\"none\" /><polyline points=\"233,130 253,70 273,130\" fill=\"none\" /><polyline points=\"271,130 291,70 311,130\" fill=\"none\" /><polyline points=\"309,130 329,70 349,130\" fill=\"none\" /><polyline points=\"347,130 367,70 387,130\" fill=\"none\" /><line x1=\"185\" y1=\"130\" x2=\"185\" y2=\"175\" /><line x1=\"185\" y1=\"175\" x2=\"185\" y2=\"140\" /><polyline points=\"185,140 189.3,149.0 180.7,149.0\" fill=\"none\" /><text x=\"172\" y=\"168\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I</text><line x1=\"375\" y1=\"130\" x2=\"375\" y2=\"175\" /><line x1=\"375\" y1=\"140\" x2=\"375\" y2=\"172\" /><polyline points=\"375,172 370.7,163.0 379.3,163.0\" fill=\"none\" /><text x=\"405\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Q</text><text x=\"255\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N</text><polyline points=\"270,95 300,105 270,115\" fill=\"#111\" /><text x=\"315\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"282\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">3</text><text x=\"55\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N</text><polyline points=\"70,95 100,105 70,115\" fill=\"#111\" /><text x=\"112\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"85\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">4</text><text x=\"445\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N</text><polyline points=\"460,95 490,105 460,115\" fill=\"#111\" /><text x=\"502\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"475\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">1</text><text x=\"235\" y=\"168\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N</text><polyline points=\"250,158 280,168 250,178\" fill=\"#111\" /><text x=\"292\" y=\"168\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"265\" y=\"190\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">2</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 200\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"200\" fill=\"#fff\" stroke=\"none\"/><rect x=\"170\" y=\"70\" width=\"220\" height=\"60\"/><polyline points=\"195,130 215,70 235,130\" fill=\"none\" /><polyline points=\"233,130 253,70 273,130\" fill=\"none\" /><polyline points=\"271,130 291,70 311,130\" fill=\"none\" /><polyline points=\"309,130 329,70 349,130\" fill=\"none\" /><polyline points=\"347,130 367,70 387,130\" fill=\"none\" /><line x1=\"185\" y1=\"130\" x2=\"185\" y2=\"175\" /><line x1=\"185\" y1=\"175\" x2=\"185\" y2=\"140\" /><polyline points=\"185,140 189.3,149.0 180.7,149.0\" fill=\"none\" /><text x=\"172\" y=\"168\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I</text><line x1=\"375\" y1=\"130\" x2=\"375\" y2=\"175\" /><line x1=\"375\" y1=\"140\" x2=\"375\" y2=\"172\" /><polyline points=\"375,172 370.7,163.0 379.3,163.0\" fill=\"none\" /><text x=\"405\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Q</text><text x=\"255\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N</text><polyline points=\"270,95 300,105 270,115\" fill=\"#111\" /><text x=\"315\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"282\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">3</text><text x=\"55\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N</text><polyline points=\"70,95 100,105 70,115\" fill=\"#111\" /><text x=\"112\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"85\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">4</text><text x=\"445\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N</text><polyline points=\"460,95 490,105 460,115\" fill=\"#111\" /><text x=\"502\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"475\" y=\"88\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">1</text><text x=\"235\" y=\"168\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N</text><polyline points=\"250,158 280,168 250,178\" fill=\"#111\" /><text x=\"292\" y=\"168\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"265\" y=\"190\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">2</text></svg>",
+   "id": "mock-dx3-06-physics-02",
+   "no": "2",
+   "options": [
+    "A. 1",
+    "B. 2",
+    "C. 3",
+    "D. 4"
+   ],
+   "paperId": "mock-dx3-06-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "第13章 电磁感应与电磁波初步 单元检测（B卷）",
+   "stem": "如图所示，一通电螺线管通有图示电流，小磁针1、2、4放在螺线管周围，小磁针3放在螺线管内部，四个小磁针静止在如图所示位置，则四个小磁针的N、S极标注正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "安培定则",
+    "螺线管"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：磁环$A$平衡时受到的磁斥力大小等于$G$；由牛顿第三定律，$B$受到向下的磁斥力也为$G$，再加上自身重力$G$，底座支持力为$2G$，故压力$F=2G$。选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "磁现象、磁极与磁极间作用",
+    "磁场的物质性与基本性质",
+    "平衡问题中的临界状态"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"240\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"60,205 250,205 285,175 95,175 60,205\" fill=\"none\" /><line x1=\"172\" y1=\"175\" x2=\"172\" y2=\"55\" /><rect x=\"120\" y=\"140\" width=\"105\" height=\"16\"/><rect x=\"128\" y=\"92\" width=\"90\" height=\"14\"/><text x=\"228\" y=\"103\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"235\" y=\"153\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><circle cx=\"172\" cy=\"48\" r=\"7\" fill=\"none\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"340\" height=\"240\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"60,205 250,205 285,175 95,175 60,205\" fill=\"none\" /><line x1=\"172\" y1=\"175\" x2=\"172\" y2=\"55\" /><rect x=\"120\" y=\"140\" width=\"105\" height=\"16\"/><rect x=\"128\" y=\"92\" width=\"90\" height=\"14\"/><text x=\"228\" y=\"103\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"235\" y=\"153\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><circle cx=\"172\" cy=\"48\" r=\"7\" fill=\"none\"/></svg>",
+   "id": "mock-dx3-06-physics-03",
+   "no": "3",
+   "options": [
+    "A. $F<G$",
+    "B. $F=G$",
+    "C. $G<F<2G$",
+    "D. $F=2G$"
+   ],
+   "paperId": "mock-dx3-06-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "第13章 电磁感应与电磁波初步 单元检测（B卷）",
+   "stem": "将$A$、$B$两个磁环先后套在光滑的木支架上，并使两磁环相对的磁极极性相同，此时可以看到上方的磁环$A$“悬浮”在空中，如图所示，设两磁环受到的重力相等且都为$G$，则磁环$B$对木支架底座的压力$F$与重力$G$的大小关系是（　　）",
+   "subject": "物理",
+   "tags": [
+    "磁极间作用",
+    "平衡"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：地磁场方向一般与地面成一定夹角（磁倾角），只在磁赤道附近近似平行地面，C不正确；其余说法正确。选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "地磁场的特点",
+    "常见磁场的磁感线分布",
+    "磁感线的定义与特点"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"280\" fill=\"#fff\" stroke=\"none\"/><circle cx=\"180\" cy=\"135\" r=\"62\" fill=\"none\"/><polyline points=\"206,205 228,192 245,172 254,148 254,122 245,98 228,78 206,65 180,60 154,65 132,78 115,98 106,122 106,148 115,172 132,192 154,205\" fill=\"none\" /><polyline points=\"215,232 246,214 269,186 281,153 281,117 269,84 246,56 215,38 180,32 145,38 114,56 91,84 79,117 79,153 91,186 114,214 145,232\" fill=\"none\" /><polyline points=\"225,258 264,235 293,200 309,158 309,112 293,70 264,35 225,12 180,4 135,12 96,35 67,70 51,112 51,158 67,200 96,235 135,258\" fill=\"none\" /><line x1=\"120\" y1=\"245\" x2=\"245\" y2=\"245\" /><polyline points=\"245,245 236.0,249.3 236.0,240.7\" fill=\"none\" /><text x=\"180\" y=\"268\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">地球自转方向</text><text x=\"180\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">地理北极附近为地磁南极</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"280\" fill=\"#fff\" stroke=\"none\"/><circle cx=\"180\" cy=\"135\" r=\"62\" fill=\"none\"/><polyline points=\"206,205 228,192 245,172 254,148 254,122 245,98 228,78 206,65 180,60 154,65 132,78 115,98 106,122 106,148 115,172 132,192 154,205\" fill=\"none\" /><polyline points=\"215,232 246,214 269,186 281,153 281,117 269,84 246,56 215,38 180,32 145,38 114,56 91,84 79,117 79,153 91,186 114,214 145,232\" fill=\"none\" /><polyline points=\"225,258 264,235 293,200 309,158 309,112 293,70 264,35 225,12 180,4 135,12 96,35 67,70 51,112 51,158 67,200 96,235 135,258\" fill=\"none\" /><line x1=\"120\" y1=\"245\" x2=\"245\" y2=\"245\" /><polyline points=\"245,245 236.0,249.3 236.0,240.7\" fill=\"none\" /><text x=\"180\" y=\"268\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">地球自转方向</text><text x=\"180\" y=\"38\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">地理北极附近为地磁南极</text></svg>",
+   "id": "mock-dx3-06-physics-04",
+   "no": "4",
+   "options": [
+    "A. 地理南、北极与地磁场的南、北极不重合",
+    "B. 地球内部也存在磁场，地磁南极在地理北极附近",
+    "C. 地球表面任意位置的地磁场方向都与地面平行",
+    "D. 形成地磁场的原因可能是带负电的地球自转引起的"
+   ],
+   "paperId": "mock-dx3-06-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "第13章 电磁感应与电磁波初步 单元检测（B卷）",
+   "stem": "中国宋代科学家沈括在《梦溪笔谈》中最早记载了地磁偏角：“以磁石磨针锋，则能指南，然常微偏东，不全南也。”进一步研究表明，地球周围地磁场的磁感线分布示意如图，则下列说法中不正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "地磁场"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：每平方米接收功率$P_{1}=\\frac{100}{4\\pi\\times10^{2}}\\ \\mathrm{W}\\approx0.080\\ \\mathrm{W}$；单个光子能量$\\varepsilon=\\frac{hc}{\\lambda}\\approx3.3\\times10^{-19}\\ \\mathrm{J}$；光子数$n=\\frac{P_{1}}{\\varepsilon}\\approx2.4\\times10^{17}$。选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "能量子概念 ε=hν 与普朗克常量",
+    "能量子的计算",
+    "光子的能量与动量"
+   ],
+   "id": "mock-dx3-06-physics-05",
+   "no": "5",
+   "options": [
+    "A. $2\\times10^{15}$",
+    "B. $2\\times10^{16}$",
+    "C. $2\\times10^{17}$",
+    "D. $2\\times10^{23}$"
+   ],
+   "paperId": "mock-dx3-06-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "第13章 电磁感应与电磁波初步 单元检测（B卷）",
+   "stem": "一盏灯发光功率为$100\\ \\mathrm{W}$，假设它发出的光向四周均匀辐射，光的平均波长$6.0\\times10^{-7}\\ \\mathrm{m}$，在距电灯$10\\ \\mathrm{m}$远处，以电灯为球心的球面上，$1\\ \\mathrm{m^{2}}$的面积每秒通过的光子（能量子）数约为（普朗克常量$h=6.63\\times10^{-34}\\ \\mathrm{J\\cdot s}$，光速$c=3.0\\times10^{8}\\ \\mathrm{m/s}$）（　　）",
+   "subject": "物理",
+   "tags": [
+    "能量子",
+    "光子"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：由安培定则，四根导线在中心产生的磁场方向分别沿两条对角线的垂直方向两两反向、大小均为$B$，矢量和为零。选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "安培定则的应用",
+    "磁感应强度是矢量及其叠加",
+    "常见磁场的磁感线分布"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 280\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"280\" fill=\"#fff\" stroke=\"none\"/><rect x=\"90\" y=\"50\" width=\"140\" height=\"150\"/><circle cx=\"230\" cy=\"50\" r=\"13\" fill=\"none\"/><circle cx=\"90\" cy=\"50\" r=\"13\" fill=\"none\"/><circle cx=\"90\" cy=\"200\" r=\"13\" fill=\"none\"/><circle cx=\"230\" cy=\"200\" r=\"13\" fill=\"none\"/><circle cx=\"230\" cy=\"50\" r=\"2\" fill=\"#111\"/><circle cx=\"230\" cy=\"200\" r=\"2\" fill=\"#111\"/><polyline points=\"82,42 98,58\" fill=\"none\" /><polyline points=\"98,42 82,58\" fill=\"none\" /><polyline points=\"82,192 98,208\" fill=\"none\" /><polyline points=\"98,192 82,208\" fill=\"none\" /><text x=\"255\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text><text x=\"65\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">b</text><text x=\"65\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">c</text><text x=\"255\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">d</text><circle cx=\"160\" cy=\"125\" r=\"3\" fill=\"#111\"/><text x=\"160\" y=\"245\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">⊗ 电流向里　⊙ 电流向外</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 280\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"320\" height=\"280\" fill=\"#fff\" stroke=\"none\"/><rect x=\"90\" y=\"50\" width=\"140\" height=\"150\"/><circle cx=\"230\" cy=\"50\" r=\"13\" fill=\"none\"/><circle cx=\"90\" cy=\"50\" r=\"13\" fill=\"none\"/><circle cx=\"90\" cy=\"200\" r=\"13\" fill=\"none\"/><circle cx=\"230\" cy=\"200\" r=\"13\" fill=\"none\"/><circle cx=\"230\" cy=\"50\" r=\"2\" fill=\"#111\"/><circle cx=\"230\" cy=\"200\" r=\"2\" fill=\"#111\"/><polyline points=\"82,42 98,58\" fill=\"none\" /><polyline points=\"98,42 82,58\" fill=\"none\" /><polyline points=\"82,192 98,208\" fill=\"none\" /><polyline points=\"98,192 82,208\" fill=\"none\" /><text x=\"255\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text><text x=\"65\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">b</text><text x=\"65\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">c</text><text x=\"255\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">d</text><circle cx=\"160\" cy=\"125\" r=\"3\" fill=\"#111\"/><text x=\"160\" y=\"245\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">⊗ 电流向里　⊙ 电流向外</text></svg>",
+   "id": "mock-dx3-06-physics-06",
+   "no": "6",
+   "options": [
+    "A. $0$",
+    "B. $2B$",
+    "C. $2\\sqrt{2}B$",
+    "D. $\\sqrt{5}B$"
+   ],
+   "paperId": "mock-dx3-06-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "第13章 电磁感应与电磁波初步 单元检测（B卷）",
+   "stem": "四根完全相同的长直导线互相平行，它们的截面处于一个正方形$abcd$的四个顶点处，导线中通有方向如图所示的电流，若每根通电导线在正方形中点处产生的磁感应强度大小均为$B$，则正方形中点处实际磁感应强度的大小为（　　）",
+   "subject": "物理",
+   "tags": [
+    "磁场叠加",
+    "安培定则"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：$E=\\frac{F}{q}$为比值定义，C正确；非零电荷不受力则$E=0$，A错；通电导线与磁场平行时也不受力，B错；D缺少导线与磁场垂直的条件。选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "电场强度的定义式 E=F/q 与比值定义法",
+    "定义式 B=F/(IL) 的适用条件",
+    "磁感应强度与电场强度的对比"
+   ],
+   "id": "mock-dx3-06-physics-07",
+   "no": "7",
+   "options": [
+    "A. 电荷在某处不受电场力的作用，则该处的电场强度不一定为零",
+    "B. 一小段通电导线在某处不受磁场力的作用，则该处磁感应强度一定为零",
+    "C. 把一个试探电荷放在电场中的某点，它受到的电场力与所带电荷量的比值表示该点电场的强弱",
+    "D. 把一小段通电导线放在磁场中某处，它所受到的磁场力与该段通电导线的长度和电流的乘积的比值表示该处磁场的强弱"
+   ],
+   "paperId": "mock-dx3-06-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "第13章 电磁感应与电磁波初步 单元检测（B卷）",
+   "stem": "下列说法中正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "电场强度",
+    "磁感应强度"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：滑片滑动使铁芯中磁通量变化。$a$、$b$分别套住铁芯一臂，穿过它们的磁通量变化，有感应电流；大环$c$同时套住两臂，两臂磁通量等大反向，净磁通量恒为零，无感应电流。选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "感应电流产生的条件",
+    "磁通量变化的三种方式",
+    "判断磁通量是否变化的典型题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"520\" height=\"240\" fill=\"#fff\" stroke=\"none\"/><rect x=\"190\" y=\"55\" width=\"230\" height=\"130\"/><line x1=\"190\" y1=\"55\" x2=\"420\" y2=\"55\" /><line x1=\"190\" y1=\"185\" x2=\"420\" y2=\"185\" /><polyline points=\"215,70 235,82 215,94\" fill=\"none\" /><polyline points=\"215,88 235,100 215,112\" fill=\"none\" /><polyline points=\"215,106 235,118 215,130\" fill=\"none\" /><polyline points=\"215,124 235,136 215,148\" fill=\"none\" /><polyline points=\"215,142 235,154 215,166\" fill=\"none\" /><line x1=\"150\" y1=\"80\" x2=\"190\" y2=\"80\" /><line x1=\"150\" y1=\"160\" x2=\"190\" y2=\"160\" /><rect x=\"95\" y=\"68\" width=\"55\" height=\"20\"/><text x=\"108\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">M</text><text x=\"140\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N</text><line x1=\"122\" y1=\"125\" x2=\"122\" y2=\"92\" /><polyline points=\"122,92 126.3,101.0 117.7,101.0\" fill=\"none\" /><line x1=\"95\" y1=\"125\" x2=\"95\" y2=\"165\" /><line x1=\"95\" y1=\"165\" x2=\"150\" y2=\"165\" /><line x1=\"150\" y1=\"151\" x2=\"150\" y2=\"179\" /><line x1=\"157\" y1=\"159\" x2=\"157\" y2=\"171\" /><text x=\"153\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\"></text><circle cx=\"285\" cy=\"55\" r=\"16\" fill=\"none\"/><text x=\"285\" y=\"38\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text><ellipse cx=\"350\" cy=\"120\" rx=\"26\" ry=\"92\"/><text x=\"388\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">c</text><circle cx=\"420\" cy=\"120\" r=\"14\" fill=\"none\"/><text x=\"448\" y=\"124\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">b</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"520\" height=\"240\" fill=\"#fff\" stroke=\"none\"/><rect x=\"190\" y=\"55\" width=\"230\" height=\"130\"/><line x1=\"190\" y1=\"55\" x2=\"420\" y2=\"55\" /><line x1=\"190\" y1=\"185\" x2=\"420\" y2=\"185\" /><polyline points=\"215,70 235,82 215,94\" fill=\"none\" /><polyline points=\"215,88 235,100 215,112\" fill=\"none\" /><polyline points=\"215,106 235,118 215,130\" fill=\"none\" /><polyline points=\"215,124 235,136 215,148\" fill=\"none\" /><polyline points=\"215,142 235,154 215,166\" fill=\"none\" /><line x1=\"150\" y1=\"80\" x2=\"190\" y2=\"80\" /><line x1=\"150\" y1=\"160\" x2=\"190\" y2=\"160\" /><rect x=\"95\" y=\"68\" width=\"55\" height=\"20\"/><text x=\"108\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">M</text><text x=\"140\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N</text><line x1=\"122\" y1=\"125\" x2=\"122\" y2=\"92\" /><polyline points=\"122,92 126.3,101.0 117.7,101.0\" fill=\"none\" /><line x1=\"95\" y1=\"125\" x2=\"95\" y2=\"165\" /><line x1=\"95\" y1=\"165\" x2=\"150\" y2=\"165\" /><line x1=\"150\" y1=\"151\" x2=\"150\" y2=\"179\" /><line x1=\"157\" y1=\"159\" x2=\"157\" y2=\"171\" /><text x=\"153\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\"></text><circle cx=\"285\" cy=\"55\" r=\"16\" fill=\"none\"/><text x=\"285\" y=\"38\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text><ellipse cx=\"350\" cy=\"120\" rx=\"26\" ry=\"92\"/><text x=\"388\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">c</text><circle cx=\"420\" cy=\"120\" r=\"14\" fill=\"none\"/><text x=\"448\" y=\"124\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">b</text></svg>",
+   "id": "mock-dx3-06-physics-08",
+   "no": "8",
+   "options": [
+    "A. $a$、$b$",
+    "B. $b$、$c$",
+    "C. $a$、$c$",
+    "D. $a$、$b$、$c$"
+   ],
+   "paperId": "mock-dx3-06-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "第13章 电磁感应与电磁波初步 单元检测（B卷）",
+   "stem": "在闭合铁芯上绕有一组线圈，线圈与滑动变阻器、电源构成闭合电路，假定线圈产生的磁感线全部集中在铁芯内，$a$、$b$、$c$三个闭合金属圆环的位置如图所示。当滑动变阻器的滑片滑动时，能产生感应电流的圆环是（　　）",
+   "subject": "物理",
+   "tags": [
+    "感应电流",
+    "磁通量"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：超声波是机械波，A错；微波频率远高于超声波，B错；同一介质中波速不变，C对；蝙蝠靠近墙壁、反射波源相对蝙蝠靠近，由多普勒效应接收频率逐级升高，D对。选CD。",
+   "answer": "CD",
+   "checkpointTags": [
+    "电磁波与机械波的对比",
+    "电磁波谱的排列",
+    "多普勒效应现象"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 150\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"150\" fill=\"#fff\" stroke=\"none\"/><line x1=\"50\" y1=\"95\" x2=\"520\" y2=\"95\" /><polyline points=\"520,95 511.0,99.3 511.0,90.7\" fill=\"none\" /><text x=\"70\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">波长/m</text><line x1=\"90\" y1=\"88\" x2=\"90\" y2=\"102\" /><text x=\"90\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">10²</text><line x1=\"145\" y1=\"88\" x2=\"145\" y2=\"102\" /><text x=\"145\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">10</text><line x1=\"200\" y1=\"88\" x2=\"200\" y2=\"102\" /><text x=\"200\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">10⁻²</text><line x1=\"255\" y1=\"88\" x2=\"255\" y2=\"102\" /><text x=\"255\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">10⁻⁴</text><line x1=\"310\" y1=\"88\" x2=\"310\" y2=\"102\" /><text x=\"310\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">10⁻⁶</text><line x1=\"365\" y1=\"88\" x2=\"365\" y2=\"102\" /><text x=\"365\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">10⁻⁸</text><line x1=\"420\" y1=\"88\" x2=\"420\" y2=\"102\" /><text x=\"420\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">10⁻¹⁰</text><line x1=\"475\" y1=\"88\" x2=\"475\" y2=\"102\" /><text x=\"475\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">10⁻¹²</text><text x=\"150\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">无线电波</text><text x=\"330\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">可见光</text><text x=\"455\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">微波频率高于超声波</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 150\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"150\" fill=\"#fff\" stroke=\"none\"/><line x1=\"50\" y1=\"95\" x2=\"520\" y2=\"95\" /><polyline points=\"520,95 511.0,99.3 511.0,90.7\" fill=\"none\" /><text x=\"70\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">波长/m</text><line x1=\"90\" y1=\"88\" x2=\"90\" y2=\"102\" /><text x=\"90\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">10²</text><line x1=\"145\" y1=\"88\" x2=\"145\" y2=\"102\" /><text x=\"145\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">10</text><line x1=\"200\" y1=\"88\" x2=\"200\" y2=\"102\" /><text x=\"200\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">10⁻²</text><line x1=\"255\" y1=\"88\" x2=\"255\" y2=\"102\" /><text x=\"255\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">10⁻⁴</text><line x1=\"310\" y1=\"88\" x2=\"310\" y2=\"102\" /><text x=\"310\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">10⁻⁶</text><line x1=\"365\" y1=\"88\" x2=\"365\" y2=\"102\" /><text x=\"365\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">10⁻⁸</text><line x1=\"420\" y1=\"88\" x2=\"420\" y2=\"102\" /><text x=\"420\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">10⁻¹⁰</text><line x1=\"475\" y1=\"88\" x2=\"475\" y2=\"102\" /><text x=\"475\" y=\"122\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">10⁻¹²</text><text x=\"150\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">无线电波</text><text x=\"330\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">可见光</text><text x=\"455\" y=\"62\" font-size=\"11\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">微波频率高于超声波</text></svg>",
+   "id": "mock-dx3-06-physics-09",
+   "no": "9",
+   "options": [
+    "A. 蝙蝠发出的超声波属于电磁波",
+    "B. 结合题图可知超声波频率比微波频率要高",
+    "C. 超声波反射前后波速大小相等",
+    "D. 蝙蝠接收到从墙壁反射回来的超声脉冲频率大于墙壁接收到的频率"
+   ],
+   "paperId": "mock-dx3-06-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "第13章 电磁感应与电磁波初步 单元检测（B卷）",
+   "stem": "蝙蝠在洞穴中飞来飞去时，它利用超声脉冲导航非常有效，这种超声脉冲的频率高于$20000\\ \\mathrm{Hz}$，能持续$1\\ \\mathrm{ms}$或不到$1\\ \\mathrm{ms}$的短促发射，且每秒重复发射数次。已知蝙蝠在一次正朝着表面平直的墙壁飞扑捕食的过程中，发出的超声波频率为$35000\\ \\mathrm{Hz}$，下列说法正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "超声波",
+    "多普勒效应",
+    "电磁波谱"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：电流向右时导线下方磁场垂直纸面向里，小磁针N极指向磁场方向而向里偏转，说明电流周围存在磁场；磁场不依赖小磁针存在。选AB。",
+   "answer": "AB",
+   "checkpointTags": [
+    "电流的磁效应与奥斯特实验",
+    "安培定则的应用",
+    "磁场的物质性与基本性质"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"380\" height=\"230\" fill=\"#fff\" stroke=\"none\"/><line x1=\"60\" y1=\"55\" x2=\"330\" y2=\"55\" /><line x1=\"150\" y1=\"38\" x2=\"240\" y2=\"38\" /><polyline points=\"240,38 231.0,42.3 231.0,33.7\" fill=\"none\" /><text x=\"195\" y=\"28\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I</text><polyline points=\"120,105 205,88 290,105 205,122 120,105\" fill=\"none\" /><polyline points=\"205,88 290,105 205,122\" fill=\"#111\" /><text x=\"105\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"305\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N</text><line x1=\"205\" y1=\"122\" x2=\"205\" y2=\"180\" /><ellipse cx=\"205\" cy=\"192\" rx=\"62\" ry=\"14\"/><line x1=\"105\" y1=\"82\" x2=\"92\" y2=\"112\" /><polyline points=\"92,112 91.7,102.0 99.5,105.4\" fill=\"none\" /><line x1=\"305\" y1=\"82\" x2=\"318\" y2=\"112\" /><polyline points=\"318,112 310.5,105.4 318.3,102.0\" fill=\"none\" /></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"380\" height=\"230\" fill=\"#fff\" stroke=\"none\"/><line x1=\"60\" y1=\"55\" x2=\"330\" y2=\"55\" /><line x1=\"150\" y1=\"38\" x2=\"240\" y2=\"38\" /><polyline points=\"240,38 231.0,42.3 231.0,33.7\" fill=\"none\" /><text x=\"195\" y=\"28\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">I</text><polyline points=\"120,105 205,88 290,105 205,122 120,105\" fill=\"none\" /><polyline points=\"205,88 290,105 205,122\" fill=\"#111\" /><text x=\"105\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"305\" y=\"128\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N</text><line x1=\"205\" y1=\"122\" x2=\"205\" y2=\"180\" /><ellipse cx=\"205\" cy=\"192\" rx=\"62\" ry=\"14\"/><line x1=\"105\" y1=\"82\" x2=\"92\" y2=\"112\" /><polyline points=\"92,112 91.7,102.0 99.5,105.4\" fill=\"none\" /><line x1=\"305\" y1=\"82\" x2=\"318\" y2=\"112\" /><polyline points=\"318,112 310.5,105.4 318.3,102.0\" fill=\"none\" /></svg>",
+   "id": "mock-dx3-06-physics-10",
+   "no": "10",
+   "options": [
+    "A. 小磁针感知到了电流的磁场",
+    "B. 小磁针处的磁场方向垂直纸面向里",
+    "C. 小磁针处的磁场方向垂直纸面向外",
+    "D. 把小磁针移走，该处就没有磁场了"
+   ],
+   "paperId": "mock-dx3-06-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "第13章 电磁感应与电磁波初步 单元检测（B卷）",
+   "stem": "如图所示，可自由转动的小磁针上方有一根长直导线，开始时两者在纸面内平行放置。当导线中通过如图所示的电流$I$时，发现小磁针的N极向里，S极向外，停留在与纸面垂直的位置上，这一现象说明（　　）",
+   "subject": "物理",
+   "tags": [
+    "奥斯特实验",
+    "电流的磁效应"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：$abcd$与竖直方向成$45^{\\circ}$，磁通量为$B_{0}L^{2}\\cos45^{\\circ}=\\frac{\\sqrt{2}}{2}B_{0}L^{2}$，A、D错；$cdef$为水平面，面积为$L\\cdot\\frac{L}{\\sqrt{2}}$，磁通量同为$\\frac{\\sqrt{2}}{2}B_{0}L^{2}$，B对；$abfe$为竖直面，与磁场平行，磁通量为零，C对。选BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "磁通量的定义 Φ=BS",
+    "有效面积与投影 Φ=BScosθ",
+    "磁通量是标量但有正负"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"300\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"90,95 205,45 330,155 215,215 90,95\" fill=\"none\" /><polyline points=\"90,95 90,235 215,215\" fill=\"none\" /><polyline points=\"215,215 330,155\" fill=\"none\" /><polyline points=\"90,235 215,215\" fill=\"none\" stroke-dasharray=\"5 4\"/><polyline points=\"205,45 205,185\" fill=\"none\" stroke-dasharray=\"5 4\"/><polyline points=\"205,185 330,155\" fill=\"none\" stroke-dasharray=\"5 4\"/><line x1=\"205\" y1=\"45\" x2=\"205\" y2=\"150\" /><polyline points=\"205,150 200.7,141.0 209.3,141.0\" fill=\"none\" /><text x=\"188\" y=\"120\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B₀</text><text x=\"78\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text><text x=\"212\" y=\"38\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">b</text><text x=\"342\" y=\"158\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">c</text><text x=\"222\" y=\"232\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">d</text><text x=\"78\" y=\"252\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">e</text><text x=\"195\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">f</text><text x=\"285\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">L</text><text x=\"112\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">45°</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"300\" fill=\"#fff\" stroke=\"none\"/><polyline points=\"90,95 205,45 330,155 215,215 90,95\" fill=\"none\" /><polyline points=\"90,95 90,235 215,215\" fill=\"none\" /><polyline points=\"215,215 330,155\" fill=\"none\" /><polyline points=\"90,235 215,215\" fill=\"none\" stroke-dasharray=\"5 4\"/><polyline points=\"205,45 205,185\" fill=\"none\" stroke-dasharray=\"5 4\"/><polyline points=\"205,185 330,155\" fill=\"none\" stroke-dasharray=\"5 4\"/><line x1=\"205\" y1=\"45\" x2=\"205\" y2=\"150\" /><polyline points=\"205,150 200.7,141.0 209.3,141.0\" fill=\"none\" /><text x=\"188\" y=\"120\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B₀</text><text x=\"78\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text><text x=\"212\" y=\"38\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">b</text><text x=\"342\" y=\"158\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">c</text><text x=\"222\" y=\"232\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">d</text><text x=\"78\" y=\"252\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">e</text><text x=\"195\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">f</text><text x=\"285\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">L</text><text x=\"112\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">45°</text></svg>",
+   "id": "mock-dx3-06-physics-11",
+   "no": "11",
+   "options": [
+    "A. 穿过$abcd$平面的磁通量大小为$B_{0}L^{2}$",
+    "B. 穿过$cdef$平面的磁通量大小为$\\frac{\\sqrt{2}}{2}B_{0}L^{2}$",
+    "C. 穿过$abfe$平面的磁通量大小为零",
+    "D. 穿过$abcd$平面的磁通量大于穿过$cdef$平面的磁通量"
+   ],
+   "paperId": "mock-dx3-06-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "第13章 电磁感应与电磁波初步 单元检测（B卷）",
+   "stem": "如图所示是等腰直角三棱柱，其平面$abcd$为正方形，边长为$L$，它们按图示方式放置于竖直向下的匀强磁场中，磁感应强度为$B_{0}$，则下列说法中正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "磁通量",
+    "投影面积"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：设$L_{1}$在$a$、$b$处磁场大小为$B_{1}$（方向向里），$L_{2}$在两处大小为$B_{2}$（$a$处向里、$b$处向外）。取向外为正：$B_{0}-B_{1}-B_{2}=\\frac{1}{3}B_{0}$，$B_{0}-B_{1}+B_{2}=\\frac{1}{2}B_{0}$，解得$B_{2}=\\frac{1}{12}B_{0}$，$B_{1}=\\frac{5}{12}B_{0}$。只有C正确。",
+   "answer": "C",
+   "checkpointTags": [
+    "安培定则的应用",
+    "磁感应强度是矢量及其叠加",
+    "匀强磁场的特征"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"280\" fill=\"#fff\" stroke=\"none\"/><line x1=\"60\" y1=\"215\" x2=\"360\" y2=\"215\" /><line x1=\"300\" y1=\"215\" x2=\"210\" y2=\"215\" /><polyline points=\"210,215 219.0,210.7 219.0,219.3\" fill=\"none\" /><text x=\"365\" y=\"232\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">L₁</text><line x1=\"215\" y1=\"250\" x2=\"215\" y2=\"40\" /><line x1=\"215\" y1=\"110\" x2=\"215\" y2=\"55\" /><polyline points=\"215,55 219.3,64.0 210.7,64.0\" fill=\"none\" /><text x=\"232\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">L₂</text><circle cx=\"315\" cy=\"130\" r=\"4\" fill=\"#111\"/><circle cx=\"115\" cy=\"130\" r=\"4\" fill=\"#111\"/><text x=\"315\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text><text x=\"115\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">b</text><line x1=\"115\" y1=\"130\" x2=\"315\" y2=\"130\" stroke-dasharray=\"5 4\"/><line x1=\"115\" y1=\"130\" x2=\"115\" y2=\"215\" stroke-dasharray=\"5 4\"/><line x1=\"315\" y1=\"130\" x2=\"315\" y2=\"215\" stroke-dasharray=\"5 4\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"280\" fill=\"#fff\" stroke=\"none\"/><line x1=\"60\" y1=\"215\" x2=\"360\" y2=\"215\" /><line x1=\"300\" y1=\"215\" x2=\"210\" y2=\"215\" /><polyline points=\"210,215 219.0,210.7 219.0,219.3\" fill=\"none\" /><text x=\"365\" y=\"232\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">L₁</text><line x1=\"215\" y1=\"250\" x2=\"215\" y2=\"40\" /><line x1=\"215\" y1=\"110\" x2=\"215\" y2=\"55\" /><polyline points=\"215,55 219.3,64.0 210.7,64.0\" fill=\"none\" /><text x=\"232\" y=\"48\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">L₂</text><circle cx=\"315\" cy=\"130\" r=\"4\" fill=\"#111\"/><circle cx=\"115\" cy=\"130\" r=\"4\" fill=\"#111\"/><text x=\"315\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text><text x=\"115\" y=\"118\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">b</text><line x1=\"115\" y1=\"130\" x2=\"315\" y2=\"130\" stroke-dasharray=\"5 4\"/><line x1=\"115\" y1=\"130\" x2=\"115\" y2=\"215\" stroke-dasharray=\"5 4\"/><line x1=\"315\" y1=\"130\" x2=\"315\" y2=\"215\" stroke-dasharray=\"5 4\"/></svg>",
+   "id": "mock-dx3-06-physics-12",
+   "no": "12",
+   "options": [
+    "A. 流经$L_{1}$的电流在$b$点产生的磁感应强度大小为$\\frac{7}{12}B_{0}$",
+    "B. 流经$L_{1}$的电流在$a$点产生的磁感应强度大小为$\\frac{1}{12}B_{0}$",
+    "C. 流经$L_{2}$的电流在$b$点产生的磁感应强度大小为$\\frac{1}{12}B_{0}$",
+    "D. 流经$L_{2}$的电流在$a$点产生的磁感应强度大小为$\\frac{7}{12}B_{0}$"
+   ],
+   "paperId": "mock-dx3-06-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "第13章 电磁感应与电磁波初步 单元检测（B卷）",
+   "stem": "如图，纸面内有两条互相垂直的长直绝缘导线$L_{1}$、$L_{2}$，$L_{1}$中的电流方向向左，$L_{2}$中的电流方向向上；$L_{1}$的正上方有$a$、$b$两点，它们相对于$L_{2}$对称。整个系统处于匀强外磁场中，外磁场的磁感应强度大小为$B_{0}$，方向垂直于纸面向外。已知$a$、$b$两点的磁感应强度大小分别为$\\frac{1}{3}B_{0}$和$\\frac{1}{2}B_{0}$，方向也垂直于纸面向外。则（　　）",
+   "subject": "物理",
+   "tags": [
+    "磁场叠加",
+    "安培定则"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：读数为负说明$\\varphi_{a}<\\varphi_{b}$，靠近$A$处电势较低，故$A$接负极。电极附近等势线密集、电场较强，等距两点电势差较大，故$|U_{1}|>|U_{2}|$。",
+   "answer": "（1）负；（2）＞",
+   "checkpointTags": [
+    "等势面的定义与基本特点",
+    "等势面与电场线的关系（处处垂直）",
+    "沿电场线电势逐渐降低"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 260\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"260\" fill=\"#fff\" stroke=\"none\"/><rect x=\"90\" y=\"70\" width=\"380\" height=\"140\"/><circle cx=\"150\" cy=\"140\" r=\"10\" fill=\"none\"/><circle cx=\"410\" cy=\"140\" r=\"10\" fill=\"none\"/><text x=\"150\" y=\"168\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"410\" y=\"168\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><circle cx=\"195\" cy=\"140\" r=\"3\" fill=\"#111\"/><text x=\"195\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text><circle cx=\"240\" cy=\"140\" r=\"3\" fill=\"#111\"/><text x=\"240\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">b</text><circle cx=\"285\" cy=\"140\" r=\"3\" fill=\"#111\"/><text x=\"285\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">c</text><circle cx=\"330\" cy=\"140\" r=\"3\" fill=\"#111\"/><text x=\"330\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">d</text><circle cx=\"375\" cy=\"140\" r=\"3\" fill=\"#111\"/><text x=\"375\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">e</text><line x1=\"150\" y1=\"140\" x2=\"410\" y2=\"140\" stroke-dasharray=\"5 4\"/><polyline points=\"215,85 245,140 215,195\" fill=\"none\" stroke-dasharray=\"5 4\"/><polyline points=\"345,85 315,140 345,195\" fill=\"none\" stroke-dasharray=\"5 4\"/><line x1=\"280\" y1=\"70\" x2=\"280\" y2=\"210\" stroke-dasharray=\"5 4\"/><rect x=\"215\" y=\"18\" width=\"110\" height=\"34\"/><text x=\"270\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电源</text><line x1=\"215\" y1=\"35\" x2=\"150\" y2=\"35\" /><line x1=\"150\" y1=\"35\" x2=\"150\" y2=\"130\" /><line x1=\"325\" y1=\"35\" x2=\"410\" y2=\"35\" /><line x1=\"410\" y1=\"35\" x2=\"410\" y2=\"130\" /><text x=\"345\" y=\"30\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 260\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"260\" fill=\"#fff\" stroke=\"none\"/><rect x=\"90\" y=\"70\" width=\"380\" height=\"140\"/><circle cx=\"150\" cy=\"140\" r=\"10\" fill=\"none\"/><circle cx=\"410\" cy=\"140\" r=\"10\" fill=\"none\"/><text x=\"150\" y=\"168\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"410\" y=\"168\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><circle cx=\"195\" cy=\"140\" r=\"3\" fill=\"#111\"/><text x=\"195\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text><circle cx=\"240\" cy=\"140\" r=\"3\" fill=\"#111\"/><text x=\"240\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">b</text><circle cx=\"285\" cy=\"140\" r=\"3\" fill=\"#111\"/><text x=\"285\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">c</text><circle cx=\"330\" cy=\"140\" r=\"3\" fill=\"#111\"/><text x=\"330\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">d</text><circle cx=\"375\" cy=\"140\" r=\"3\" fill=\"#111\"/><text x=\"375\" y=\"128\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">e</text><line x1=\"150\" y1=\"140\" x2=\"410\" y2=\"140\" stroke-dasharray=\"5 4\"/><polyline points=\"215,85 245,140 215,195\" fill=\"none\" stroke-dasharray=\"5 4\"/><polyline points=\"345,85 315,140 345,195\" fill=\"none\" stroke-dasharray=\"5 4\"/><line x1=\"280\" y1=\"70\" x2=\"280\" y2=\"210\" stroke-dasharray=\"5 4\"/><rect x=\"215\" y=\"18\" width=\"110\" height=\"34\"/><text x=\"270\" y=\"40\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电源</text><line x1=\"215\" y1=\"35\" x2=\"150\" y2=\"35\" /><line x1=\"150\" y1=\"35\" x2=\"150\" y2=\"130\" /><line x1=\"325\" y1=\"35\" x2=\"410\" y2=\"35\" /><line x1=\"410\" y1=\"35\" x2=\"410\" y2=\"130\" /><text x=\"345\" y=\"30\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text></svg>",
+   "id": "mock-dx3-06-physics-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-dx3-06-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "第13章 电磁感应与电磁波初步 单元检测（B卷）",
+   "stem": "（4分）在“用DIS描绘电场的等势线”实验中，按图示连接电路。在电极$A$、$B$的连线上等距离地取$a$、$b$、$c$、$d$、$e$共5个基准点。已知电压传感器红色探针的电势高于黑色探针的电势时，读数为正。（1）若电压传感器的红色探针接触$a$点，黑色探针接触$b$点时，读数为负，则电极$A$接在电源的____极上（选填“正”或“负”）。（2）若传感器的两个探针分别接触$a$点和$b$点时的示数为$U_{1}$；分别接触$b$点和$c$点时的示数为$U_{2}$，则$|U_{1}|$____$|U_{2}|$（选填“＞”、“＜”或“＝”）。",
+   "subject": "物理",
+   "tags": [
+    "等势线",
+    "DIS实验"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：穿过线圈B的磁通量变化时电流计偏转，插入、滑片滑动改变电流、断开瞬间均使磁通量变化，静止不动则不变。酒精蒸发吸热使温度降低，负温度系数热敏电阻阻值增大，欧姆表指针向左（阻值大方向）；热风使温度升高、阻值减小，指针向右。",
+   "answer": "（1）①电池组、开关、滑动变阻器与带铁芯线圈A串联成一个回路，线圈B两端只接电流计；②ACD；（2）左；右",
+   "checkpointTags": [
+    "感应电流产生的条件",
+    "判断磁通量是否变化的典型题",
+    "欧姆表的内部结构与原理",
+    "金属温度计与热敏电阻、光敏电阻的应用原理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 260\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"760\" height=\"260\" fill=\"#fff\" stroke=\"none\"/><rect x=\"0\" y=\"0\" width=\"560\" height=\"250\" fill=\"#fff\" stroke=\"none\"/><rect x=\"70\" y=\"55\" width=\"90\" height=\"70\"/><text x=\"115\" y=\"95\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电流计</text><circle cx=\"300\" cy=\"150\" r=\"34\" fill=\"none\"/><circle cx=\"300\" cy=\"150\" r=\"24\" fill=\"none\"/><text x=\"300\" y=\"145\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A(带铁芯)</text><text x=\"300\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><rect x=\"420\" y=\"55\" width=\"80\" height=\"20\"/><text x=\"460\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电池组</text><polyline points=\"430,130 475,105\" fill=\"none\" /><text x=\"455\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">开关</text><rect x=\"410\" y=\"190\" width=\"90\" height=\"18\"/><text x=\"455.0\" y=\"224\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">P 滑动变阻器</text><text x=\"280\" y=\"235\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">①连接：电池组、开关、滑动变阻器与线圈A串联；线圈B只接电流计</text><g transform=\"translate(360,30)\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"200\" fill=\"#fff\" stroke=\"none\"/><circle cx=\"210\" cy=\"60\" r=\"30\" fill=\"none\"/><text x=\"210\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">欧姆表</text><text x=\"210\" y=\"72\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R</text><line x1=\"180\" y1=\"60\" x2=\"90\" y2=\"60\" /><line x1=\"90\" y1=\"60\" x2=\"90\" y2=\"140\" /><line x1=\"330\" y1=\"60\" x2=\"240\" y2=\"60\" /><line x1=\"330\" y1=\"60\" x2=\"330\" y2=\"140\" /><rect x=\"165\" y=\"132\" width=\"90\" height=\"18\"/><text x=\"210.0\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Rₜ</text><line x1=\"195\" y1=\"168\" x2=\"235\" y2=\"128\" /><polyline points=\"235,128 231.6,137.4 225.6,131.4\" fill=\"none\" /></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 260\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"760\" height=\"260\" fill=\"#fff\" stroke=\"none\"/><rect x=\"0\" y=\"0\" width=\"560\" height=\"250\" fill=\"#fff\" stroke=\"none\"/><rect x=\"70\" y=\"55\" width=\"90\" height=\"70\"/><text x=\"115\" y=\"95\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电流计</text><circle cx=\"300\" cy=\"150\" r=\"34\" fill=\"none\"/><circle cx=\"300\" cy=\"150\" r=\"24\" fill=\"none\"/><text x=\"300\" y=\"145\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A(带铁芯)</text><text x=\"300\" y=\"205\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><rect x=\"420\" y=\"55\" width=\"80\" height=\"20\"/><text x=\"460\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">电池组</text><polyline points=\"430,130 475,105\" fill=\"none\" /><text x=\"455\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">开关</text><rect x=\"410\" y=\"190\" width=\"90\" height=\"18\"/><text x=\"455.0\" y=\"224\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">P 滑动变阻器</text><text x=\"280\" y=\"235\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">①连接：电池组、开关、滑动变阻器与线圈A串联；线圈B只接电流计</text><g transform=\"translate(360,30)\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"200\" fill=\"#fff\" stroke=\"none\"/><circle cx=\"210\" cy=\"60\" r=\"30\" fill=\"none\"/><text x=\"210\" y=\"52\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">欧姆表</text><text x=\"210\" y=\"72\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R</text><line x1=\"180\" y1=\"60\" x2=\"90\" y2=\"60\" /><line x1=\"90\" y1=\"60\" x2=\"90\" y2=\"140\" /><line x1=\"330\" y1=\"60\" x2=\"240\" y2=\"60\" /><line x1=\"330\" y1=\"60\" x2=\"330\" y2=\"140\" /><rect x=\"165\" y=\"132\" width=\"90\" height=\"18\"/><text x=\"210.0\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Rₜ</text><line x1=\"195\" y1=\"168\" x2=\"235\" y2=\"128\" /><polyline points=\"235,128 231.6,137.4 225.6,131.4\" fill=\"none\" /></g></svg>",
+   "id": "mock-dx3-06-physics-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-dx3-06-physics",
+   "province": "全国",
+   "score": 8,
+   "source": "第13章 电磁感应与电磁波初步 单元检测（B卷）",
+   "stem": "（8分）（1）某个实验小组想要探究电磁感应现象，准备了以下仪器：电池组，滑动变阻器，带铁芯的线圈A，线圈B，电流计（零点在中央），开关等，如图所示：①请你将所有仪器连接成完整的实验电路____；②可使电流计指针发生偏转的操作是____。A. 闭合开关，将线圈A插入B的过程　B. 闭合开关，线圈A放在B中不动　C. 闭合开关，将滑动变阻器的滑片P向右滑动　D. 闭合开关后，再将开关断开的瞬间（2）如图所示，将多用表的选择开关置于“欧姆”挡，再将电表的两支表笔与负温度系数的热敏电阻$R_{t}$（负温度系数热敏电阻是指阻值随温度的升高而减小的热敏电阻）的两端相连，这时表针恰好指在刻度盘的正中间。若往$R_{t}$上擦一些酒精，表针将向____（填“左”或“右”）移动；若用吹风机将热风吹向电阻，表针将向____（填“左”或“右”）移动。",
+   "subject": "物理",
+   "tags": [
+    "电磁感应实验",
+    "热敏电阻",
+    "欧姆表"
+   ],
+   "type": "实验题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：地磁场水平分量沿$y$轴正方向，螺线管在磁针处磁场沿$x$轴正方向，合磁场与$y$轴成$60^{\\circ}$，故$\\tan60^{\\circ}=\\frac{B_{\\text{螺}}}{B_{\\text{地}}}$，$B_{\\text{螺}}=3\\times10^{-5}\\times\\sqrt{3}\\ \\mathrm{T}\\approx5\\times10^{-5}\\ \\mathrm{T}$。磁场指向东说明螺线管右端为N极，由安培定则确定绕向。",
+   "answer": "螺线管右端为N极（从右端看电流为逆时针方向绕行）；$5\\times10^{-5}\\ \\mathrm{T}$",
+   "checkpointTags": [
+    "地磁场的特点",
+    "安培定则的应用",
+    "磁感应强度是矢量及其叠加"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"240\" fill=\"#fff\" stroke=\"none\"/><rect x=\"80\" y=\"80\" width=\"190\" height=\"55\"/><line x1=\"40\" y1=\"107\" x2=\"430\" y2=\"107\" stroke-dasharray=\"6 4\"/><line x1=\"110\" y1=\"135\" x2=\"110\" y2=\"185\" /><line x1=\"240\" y1=\"135\" x2=\"240\" y2=\"185\" /><line x1=\"130\" y1=\"171\" x2=\"130\" y2=\"199\" /><line x1=\"137\" y1=\"179\" x2=\"137\" y2=\"191\" /><text x=\"133\" y=\"215\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\"></text><line x1=\"137\" y1=\"185\" x2=\"205\" y2=\"185\" /><polyline points=\"205,185 225,168\" fill=\"none\" /><rect x=\"228\" y=\"150\" width=\"18\" height=\"42\"/><line x1=\"240\" y1=\"150\" x2=\"240\" y2=\"135\" /><line x1=\"430\" y1=\"107\" x2=\"505\" y2=\"107\" /><polyline points=\"505,107 496.0,111.3 496.0,102.7\" fill=\"none\" /><text x=\"512\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">x 东</text><line x1=\"430\" y1=\"160\" x2=\"430\" y2=\"55\" /><polyline points=\"430,55 434.3,64.0 425.7,64.0\" fill=\"none\" /><text x=\"445\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">y 北</text><polyline points=\"430,107 468,78 452,122 415,132 430,107\" fill=\"#bbb\" /><text x=\"478\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N</text><text x=\"398\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"175\" y=\"65\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">螺线管（右端为N极）</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"560\" height=\"240\" fill=\"#fff\" stroke=\"none\"/><rect x=\"80\" y=\"80\" width=\"190\" height=\"55\"/><line x1=\"40\" y1=\"107\" x2=\"430\" y2=\"107\" stroke-dasharray=\"6 4\"/><line x1=\"110\" y1=\"135\" x2=\"110\" y2=\"185\" /><line x1=\"240\" y1=\"135\" x2=\"240\" y2=\"185\" /><line x1=\"130\" y1=\"171\" x2=\"130\" y2=\"199\" /><line x1=\"137\" y1=\"179\" x2=\"137\" y2=\"191\" /><text x=\"133\" y=\"215\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\"></text><line x1=\"137\" y1=\"185\" x2=\"205\" y2=\"185\" /><polyline points=\"205,185 225,168\" fill=\"none\" /><rect x=\"228\" y=\"150\" width=\"18\" height=\"42\"/><line x1=\"240\" y1=\"150\" x2=\"240\" y2=\"135\" /><line x1=\"430\" y1=\"107\" x2=\"505\" y2=\"107\" /><polyline points=\"505,107 496.0,111.3 496.0,102.7\" fill=\"none\" /><text x=\"512\" y=\"112\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">x 东</text><line x1=\"430\" y1=\"160\" x2=\"430\" y2=\"55\" /><polyline points=\"430,55 434.3,64.0 425.7,64.0\" fill=\"none\" /><text x=\"445\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">y 北</text><polyline points=\"430,107 468,78 452,122 415,132 430,107\" fill=\"#bbb\" /><text x=\"478\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">N</text><text x=\"398\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><text x=\"175\" y=\"65\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">螺线管（右端为N极）</text></svg>",
+   "id": "mock-dx3-06-physics-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-dx3-06-physics",
+   "province": "全国",
+   "score": 8,
+   "source": "第13章 电磁感应与电磁波初步 单元检测（B卷）",
+   "stem": "（8分）已知某地地面处地磁场的磁感应强度的水平分量约为$3\\times10^{-5}\\ \\mathrm{T}$，某校物理兴趣小组做估测磁体附近磁感应强度的实验。他们将一小罗盘磁针放在一个水平放置的螺线管的轴线上，如图所示。小磁针静止时N极指向$y$轴正方向，当接通电源后，发现小磁针N极指向与$y$轴正方向成$60^{\\circ}$角的方向。请在图上标明螺线管导线的绕向，并求出该通电螺线管在小磁针处产生的磁感应强度的大小。（保留一位有效数字）",
+   "subject": "物理",
+   "tags": [
+    "地磁场",
+    "磁场叠加",
+    "螺线管"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：极板电压等于滑动变阻器电压$U$，$A$板电势高。小球恰到达$A$板时速度为零，由动能定理$\\frac{1}{2}mv_{0}^{2}=mgd+qU$，代入数据得$U=8\\ \\mathrm{V}$。电路电流$I=\\frac{E-U}{R+r}=\\frac{24-8}{16}\\ \\mathrm{A}=1\\ \\mathrm{A}$，电源输出功率$P_{\\text{出}}=EI-I^{2}r=23\\ \\mathrm{W}$。",
+   "answer": "（1）$8\\ \\mathrm{V}$；（2）$23\\ \\mathrm{W}$",
+   "checkpointTags": [
+    "电容器两端电压等于与之并联部分的电压",
+    "电路稳定时电容器所在支路视为断路",
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导",
+    "带电粒子在电场中运动的能量问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 260\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"520\" height=\"260\" fill=\"#fff\" stroke=\"none\"/><line x1=\"110\" y1=\"55\" x2=\"110\" y2=\"190\" /><line x1=\"110\" y1=\"111\" x2=\"110\" y2=\"139\" /><line x1=\"117\" y1=\"119\" x2=\"117\" y2=\"131\" /><text x=\"113\" y=\"155\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E r</text><polyline points=\"135,70 175,45\" fill=\"none\" /><text x=\"150\" y=\"38\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><line x1=\"175\" y1=\"70\" x2=\"330\" y2=\"70\" /><line x1=\"330\" y1=\"70\" x2=\"455\" y2=\"70\" /><line x1=\"455\" y1=\"70\" x2=\"455\" y2=\"88\" /><line x1=\"330\" y1=\"88\" x2=\"470\" y2=\"88\" /><text x=\"482\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><rect x=\"300\" y=\"78\" width=\"20\" height=\"80\"/><text x=\"310.0\" y=\"72\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">P</text><line x1=\"320\" y1=\"158\" x2=\"455\" y2=\"158\" /><line x1=\"330\" y1=\"172\" x2=\"470\" y2=\"172\" /><text x=\"482\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><line x1=\"395\" y1=\"165\" x2=\"395\" y2=\"120\" /><polyline points=\"395,120 399.3,129.0 390.7,129.0\" fill=\"none\" /><text x=\"410\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">v₀</text><line x1=\"175\" y1=\"190\" x2=\"330\" y2=\"190\" /><rect x=\"215\" y=\"182\" width=\"70\" height=\"16\"/><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R</text><line x1=\"330\" y1=\"190\" x2=\"330\" y2=\"158\" /><line x1=\"110\" y1=\"190\" x2=\"215\" y2=\"190\" /></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 260\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"520\" height=\"260\" fill=\"#fff\" stroke=\"none\"/><line x1=\"110\" y1=\"55\" x2=\"110\" y2=\"190\" /><line x1=\"110\" y1=\"111\" x2=\"110\" y2=\"139\" /><line x1=\"117\" y1=\"119\" x2=\"117\" y2=\"131\" /><text x=\"113\" y=\"155\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E r</text><polyline points=\"135,70 175,45\" fill=\"none\" /><text x=\"150\" y=\"38\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><line x1=\"175\" y1=\"70\" x2=\"330\" y2=\"70\" /><line x1=\"330\" y1=\"70\" x2=\"455\" y2=\"70\" /><line x1=\"455\" y1=\"70\" x2=\"455\" y2=\"88\" /><line x1=\"330\" y1=\"88\" x2=\"470\" y2=\"88\" /><text x=\"482\" y=\"92\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><rect x=\"300\" y=\"78\" width=\"20\" height=\"80\"/><text x=\"310.0\" y=\"72\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">P</text><line x1=\"320\" y1=\"158\" x2=\"455\" y2=\"158\" /><line x1=\"330\" y1=\"172\" x2=\"470\" y2=\"172\" /><text x=\"482\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><line x1=\"395\" y1=\"165\" x2=\"395\" y2=\"120\" /><polyline points=\"395,120 399.3,129.0 390.7,129.0\" fill=\"none\" /><text x=\"410\" y=\"140\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">v₀</text><line x1=\"175\" y1=\"190\" x2=\"330\" y2=\"190\" /><rect x=\"215\" y=\"182\" width=\"70\" height=\"16\"/><text x=\"250.0\" y=\"176\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R</text><line x1=\"330\" y1=\"190\" x2=\"330\" y2=\"158\" /><line x1=\"110\" y1=\"190\" x2=\"215\" y2=\"190\" /></svg>",
+   "id": "mock-dx3-06-physics-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-dx3-06-physics",
+   "province": "全国",
+   "score": 10,
+   "source": "第13章 电磁感应与电磁波初步 单元检测（B卷）",
+   "stem": "（10分）如图所示的电路中，两平行金属板$A$、$B$水平放置，两板间的距离$d=40\\ \\mathrm{cm}$。电源电动势$E=24\\ \\mathrm{V}$，内电阻$r=1\\ \\Omega$，电阻$R=15\\ \\Omega$。闭合开关S，待电路稳定后，将一带正电的小球从$B$板小孔以初速度$v_{0}=4\\ \\mathrm{m/s}$竖直向上射入板间。若小球带电荷量为$q=1\\times10^{-2}\\ \\mathrm{C}$，质量为$m=2\\times10^{-2}\\ \\mathrm{kg}$，不计空气阻力（取$g=10\\ \\mathrm{m/s^{2}}$），求：（1）滑动变阻器两端电压为多大时，小球恰能到达$A$板？（2）此时电源的输出功率是多大？",
+   "subject": "物理",
+   "tags": [
+    "含电容电路",
+    "动能定理",
+    "电源输出功率"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：S断开时$R_{t}=\\frac{E}{I_{1}}-R_{0}=60\\ \\Omega$，由图甲得$t=10^{\\circ}\\mathrm{C}$。S闭合时$R_{0}$两端电压为$I_{2}R_{0}=30\\ \\mathrm{V}$，并联部分电压为$10\\ \\mathrm{V}$；设电动机电流为$I_{M}$，$10I_{M}=5+5I_{M}^{2}$，解得$I_{M}=1\\ \\mathrm{A}$，故通过$R_{t}$电流为$0.5\\ \\mathrm{A}$，$R_{t}=\\frac{10}{0.5}\\ \\Omega=20\\ \\Omega$，由图甲得$t=50^{\\circ}\\mathrm{C}$。",
+   "answer": "（1）$10^{\\circ}\\mathrm{C}$；（2）$50^{\\circ}\\mathrm{C}$",
+   "checkpointTags": [
+    "金属温度计与热敏电阻、光敏电阻的应用原理",
+    "电动机模型",
+    "非纯电阻电路的能量关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 300\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"760\" height=\"300\" fill=\"#fff\" stroke=\"none\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"300\" fill=\"#fff\" stroke=\"none\"/><line x1=\"60\" y1=\"255\" x2=\"335\" y2=\"255\" /><line x1=\"60\" y1=\"255\" x2=\"60\" y2=\"18\" /><text x=\"325\" y=\"278\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t/°C</text><text x=\"28\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Rₜ/Ω</text><line x1=\"85\" y1=\"255\" x2=\"85\" y2=\"260\" /><text x=\"85\" y=\"274\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">0</text><line x1=\"130\" y1=\"255\" x2=\"130\" y2=\"260\" /><text x=\"130\" y=\"274\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">10</text><line x1=\"175\" y1=\"255\" x2=\"175\" y2=\"260\" /><text x=\"175\" y=\"274\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">20</text><line x1=\"220\" y1=\"255\" x2=\"220\" y2=\"260\" /><text x=\"220\" y=\"274\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">30</text><line x1=\"265\" y1=\"255\" x2=\"265\" y2=\"260\" /><text x=\"265\" y=\"274\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">40</text><line x1=\"310\" y1=\"255\" x2=\"310\" y2=\"260\" /><text x=\"310\" y=\"274\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">50</text><line x1=\"55\" y1=\"55\" x2=\"60\" y2=\"55\" /><text x=\"42\" y=\"59\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">70</text><line x1=\"55\" y1=\"92\" x2=\"60\" y2=\"92\" /><text x=\"42\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">60</text><line x1=\"55\" y1=\"129\" x2=\"60\" y2=\"129\" /><text x=\"42\" y=\"133\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">50</text><line x1=\"55\" y1=\"166\" x2=\"60\" y2=\"166\" /><text x=\"42\" y=\"170\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">40</text><line x1=\"55\" y1=\"203\" x2=\"60\" y2=\"203\" /><text x=\"42\" y=\"207\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">30</text><line x1=\"55\" y1=\"240\" x2=\"60\" y2=\"240\" /><text x=\"42\" y=\"244\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">20</text><polyline points=\"85,55 310,240\" fill=\"none\" /><text x=\"180\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">甲</text><g transform=\"translate(380,20)\"><rect x=\"0\" y=\"0\" width=\"460\" height=\"260\" fill=\"#fff\" stroke=\"none\"/><line x1=\"90\" y1=\"60\" x2=\"370\" y2=\"60\" /><circle cx=\"205\" cy=\"60\" r=\"24\" fill=\"none\"/><text x=\"205\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">M</text><polyline points=\"300,60 340,38\" fill=\"none\" /><text x=\"320\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><line x1=\"370\" y1=\"60\" x2=\"370\" y2=\"140\" /><line x1=\"90\" y1=\"60\" x2=\"90\" y2=\"140\" /><rect x=\"180\" y=\"132\" width=\"100\" height=\"18\"/><text x=\"230.0\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Rₜ</text><circle cx=\"90\" cy=\"105\" r=\"20\" fill=\"none\"/><text x=\"90\" y=\"111\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><line x1=\"90\" y1=\"140\" x2=\"90\" y2=\"205\" /><rect x=\"170\" y=\"197\" width=\"80\" height=\"16\"/><text x=\"210.0\" y=\"229\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R₀</text><line x1=\"370\" y1=\"140\" x2=\"370\" y2=\"205\" /><line x1=\"250\" y1=\"205\" x2=\"370\" y2=\"205\" /><line x1=\"330\" y1=\"191\" x2=\"330\" y2=\"219\" /><line x1=\"337\" y1=\"199\" x2=\"337\" y2=\"211\" /><text x=\"333\" y=\"235\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><text x=\"230\" y=\"242\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">乙</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 300\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"760\" height=\"300\" fill=\"#fff\" stroke=\"none\"/><rect x=\"0\" y=\"0\" width=\"360\" height=\"300\" fill=\"#fff\" stroke=\"none\"/><line x1=\"60\" y1=\"255\" x2=\"335\" y2=\"255\" /><line x1=\"60\" y1=\"255\" x2=\"60\" y2=\"18\" /><text x=\"325\" y=\"278\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">t/°C</text><text x=\"28\" y=\"24\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Rₜ/Ω</text><line x1=\"85\" y1=\"255\" x2=\"85\" y2=\"260\" /><text x=\"85\" y=\"274\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">0</text><line x1=\"130\" y1=\"255\" x2=\"130\" y2=\"260\" /><text x=\"130\" y=\"274\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">10</text><line x1=\"175\" y1=\"255\" x2=\"175\" y2=\"260\" /><text x=\"175\" y=\"274\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">20</text><line x1=\"220\" y1=\"255\" x2=\"220\" y2=\"260\" /><text x=\"220\" y=\"274\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">30</text><line x1=\"265\" y1=\"255\" x2=\"265\" y2=\"260\" /><text x=\"265\" y=\"274\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">40</text><line x1=\"310\" y1=\"255\" x2=\"310\" y2=\"260\" /><text x=\"310\" y=\"274\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">50</text><line x1=\"55\" y1=\"55\" x2=\"60\" y2=\"55\" /><text x=\"42\" y=\"59\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">70</text><line x1=\"55\" y1=\"92\" x2=\"60\" y2=\"92\" /><text x=\"42\" y=\"96\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">60</text><line x1=\"55\" y1=\"129\" x2=\"60\" y2=\"129\" /><text x=\"42\" y=\"133\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">50</text><line x1=\"55\" y1=\"166\" x2=\"60\" y2=\"166\" /><text x=\"42\" y=\"170\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">40</text><line x1=\"55\" y1=\"203\" x2=\"60\" y2=\"203\" /><text x=\"42\" y=\"207\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">30</text><line x1=\"55\" y1=\"240\" x2=\"60\" y2=\"240\" /><text x=\"42\" y=\"244\" font-size=\"12\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">20</text><polyline points=\"85,55 310,240\" fill=\"none\" /><text x=\"180\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">甲</text><g transform=\"translate(380,20)\"><rect x=\"0\" y=\"0\" width=\"460\" height=\"260\" fill=\"#fff\" stroke=\"none\"/><line x1=\"90\" y1=\"60\" x2=\"370\" y2=\"60\" /><circle cx=\"205\" cy=\"60\" r=\"24\" fill=\"none\"/><text x=\"205\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">M</text><polyline points=\"300,60 340,38\" fill=\"none\" /><text x=\"320\" y=\"82\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">S</text><line x1=\"370\" y1=\"60\" x2=\"370\" y2=\"140\" /><line x1=\"90\" y1=\"60\" x2=\"90\" y2=\"140\" /><rect x=\"180\" y=\"132\" width=\"100\" height=\"18\"/><text x=\"230.0\" y=\"166\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Rₜ</text><circle cx=\"90\" cy=\"105\" r=\"20\" fill=\"none\"/><text x=\"90\" y=\"111\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><line x1=\"90\" y1=\"140\" x2=\"90\" y2=\"205\" /><rect x=\"170\" y=\"197\" width=\"80\" height=\"16\"/><text x=\"210.0\" y=\"229\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">R₀</text><line x1=\"370\" y1=\"140\" x2=\"370\" y2=\"205\" /><line x1=\"250\" y1=\"205\" x2=\"370\" y2=\"205\" /><line x1=\"330\" y1=\"191\" x2=\"330\" y2=\"219\" /><line x1=\"337\" y1=\"199\" x2=\"337\" y2=\"211\" /><text x=\"333\" y=\"235\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">E</text><text x=\"230\" y=\"242\" font-size=\"13\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">乙</text></g></svg>",
+   "id": "mock-dx3-06-physics-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-dx3-06-physics",
+   "province": "全国",
+   "score": 10,
+   "source": "第13章 电磁感应与电磁波初步 单元检测（B卷）",
+   "stem": "（10分）热敏电阻的阻值会随温度的变化而发生明显的改变，可以用来监控周围温度的变化。如图甲所示是某金属热敏电阻的阻值$R_{t}$随温度$t$变化的图像。将热敏电阻$R_{t}$接入如图乙所示电路，用于监控一线圈电阻$r=5\\ \\Omega$的小型电动机$M$的温度，定值电阻$R_{0}=20\\ \\Omega$，电源电动势$E=40\\ \\mathrm{V}$，内阻不计。当S断开，稳定后理想电流表的示数$I_{1}=0.5\\ \\mathrm{A}$；当S闭合，稳定后理想电流表的示数$I_{2}=1.5\\ \\mathrm{A}$，电动机输出的机械功率为$5\\ \\mathrm{W}$。求：（1）当S断开，热敏电阻的温度；（2）当S闭合，热敏电阻的温度。",
+   "subject": "物理",
+   "tags": [
+    "热敏电阻",
+    "电动机",
+    "非纯电阻电路"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：线框面积$S=l_{1}l_{2}$。初位置平面与$B$平行，磁通量为零。转过$\\theta$时磁通量大小为$BS\\sin\\theta$；$\\theta=60^{\\circ}$时为$\\frac{\\sqrt{3}}{2}Bl_{1}l_{2}$，$\\theta=120^{\\circ}$时$\\sin120^{\\circ}=\\sin60^{\\circ}$，磁通量大小相同。原题（3）中$\\Phi_{1}$记号与（1）$\\Phi_{0}$不一致，按初位置理解如上，并附相对（2）位置的变化量。",
+   "answer": "（1）$0$；（2）$\\frac{\\sqrt{3}}{2}Bl_{1}l_{2}$，变化量大小$\\frac{\\sqrt{3}}{2}Bl_{1}l_{2}$；（3）$\\frac{\\sqrt{3}}{2}Bl_{1}l_{2}$，相对初位置变化量大小$\\frac{\\sqrt{3}}{2}Bl_{1}l_{2}$（相对（2）位置变化量为$0$）",
+   "checkpointTags": [
+    "磁通量的定义 Φ=BS",
+    "有效面积与投影 Φ=BScosθ",
+    "磁通量变化的三种方式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"300\" fill=\"#fff\" stroke=\"none\"/><rect x=\"130\" y=\"70\" width=\"150\" height=\"170\"/><line x1=\"205\" y1=\"25\" x2=\"205\" y2=\"275\" stroke-dasharray=\"8 4 2 4\"/><line x1=\"170\" y1=\"38\" x2=\"240\" y2=\"38\" /><polyline points=\"240,38 231.0,42.3 231.0,33.7\" fill=\"none\" /><text x=\"205\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"205\" y=\"292\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O′</text><line x1=\"70\" y1=\"70\" x2=\"350\" y2=\"70\" /><polyline points=\"350,70 341.0,74.3 341.0,65.7\" fill=\"none\" /><line x1=\"70\" y1=\"125\" x2=\"350\" y2=\"125\" /><polyline points=\"350,125 341.0,129.3 341.0,120.7\" fill=\"none\" /><line x1=\"70\" y1=\"180\" x2=\"350\" y2=\"180\" /><polyline points=\"350,180 341.0,184.3 341.0,175.7\" fill=\"none\" /><line x1=\"70\" y1=\"235\" x2=\"350\" y2=\"235\" /><polyline points=\"350,235 341.0,239.3 341.0,230.7\" fill=\"none\" /><text x=\"122\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text><text x=\"288\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">d</text><text x=\"122\" y=\"258\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">b</text><text x=\"288\" y=\"258\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">c</text><text x=\"300\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"0\" y=\"0\" width=\"420\" height=\"300\" fill=\"#fff\" stroke=\"none\"/><rect x=\"130\" y=\"70\" width=\"150\" height=\"170\"/><line x1=\"205\" y1=\"25\" x2=\"205\" y2=\"275\" stroke-dasharray=\"8 4 2 4\"/><line x1=\"170\" y1=\"38\" x2=\"240\" y2=\"38\" /><polyline points=\"240,38 231.0,42.3 231.0,33.7\" fill=\"none\" /><text x=\"205\" y=\"22\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"205\" y=\"292\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O′</text><line x1=\"70\" y1=\"70\" x2=\"350\" y2=\"70\" /><polyline points=\"350,70 341.0,74.3 341.0,65.7\" fill=\"none\" /><line x1=\"70\" y1=\"125\" x2=\"350\" y2=\"125\" /><polyline points=\"350,125 341.0,129.3 341.0,120.7\" fill=\"none\" /><line x1=\"70\" y1=\"180\" x2=\"350\" y2=\"180\" /><polyline points=\"350,180 341.0,184.3 341.0,175.7\" fill=\"none\" /><line x1=\"70\" y1=\"235\" x2=\"350\" y2=\"235\" /><polyline points=\"350,235 341.0,239.3 341.0,230.7\" fill=\"none\" /><text x=\"122\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text><text x=\"288\" y=\"66\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">d</text><text x=\"122\" y=\"258\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">b</text><text x=\"288\" y=\"258\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">c</text><text x=\"300\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text></svg>",
+   "id": "mock-dx3-06-physics-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-dx3-06-physics",
+   "province": "全国",
+   "score": 10,
+   "source": "第13章 电磁感应与电磁波初步 单元检测（B卷）",
+   "stem": "（10分）矩形线框$abcd$的边长分别为$l_{1}$、$l_{2}$，可绕它的一条对称轴$OO^{\\prime}$转动，匀强磁场的磁感应强度为$B$，方向与$OO^{\\prime}$垂直，初位置时线框平面与$B$平行，如图所示。（1）初位置时穿过线框的磁通量$\\Phi_{0}$为多少？（2）当线框沿如图所示方向绕过$60^{\\circ}$时，磁通量$\\Phi_{2}$为多少？这一过程中磁通量的变化$\\Delta\\Phi_{1}$为多少？（3）当线框绕轴沿图示方向由（2）问中的位置再转过$60^{\\circ}$位置时磁通量$\\Phi_{3}$为多少？这一过程中$\\Delta\\Phi_{2}=\\Phi_{3}-\\Phi_{1}$为多少？",
+   "subject": "物理",
+   "tags": [
+    "磁通量",
+    "线框转动"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

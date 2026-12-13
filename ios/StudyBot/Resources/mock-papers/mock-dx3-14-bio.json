@@ -1,0 +1,780 @@
+{
+ "paper": {
+  "duration": 60,
+  "id": "mock-dx3-14-bio",
+  "province": "全国",
+  "subject": "生物",
+  "totalScore": 55,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "植物细胞培养易突变，筛选高产突变体可提高产量，A正确；愈伤组织诱导一般避光；紫草宁为次生代谢物；植物细胞不用胰蛋白酶分散。",
+   "answer": "A",
+   "checkpointTags": [
+    "植物组织培养技术",
+    "植物细胞工程的应用",
+    "植物细胞工程的综合流程分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"70\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">外植体</text><path d=\"M131 46 L153 46 M147 41 L153 46 L147 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"155\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"215\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">愈伤组织</text><path d=\"M276 46 L298 46 M292 41 L298 46 L292 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"300\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"360\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">悬浮振荡培养</text><path d=\"M420 46 L442 46 M436 41 L442 46 L436 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"444\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"505\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">植物生物反应器</text><path d=\"M565 46 L587 46 M581 41 L587 46 L581 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"589\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"650\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">工厂化生产</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"70\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">外植体</text><path d=\"M131 46 L153 46 M147 41 L153 46 L147 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"155\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"215\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">愈伤组织</text><path d=\"M276 46 L298 46 M292 41 L298 46 L292 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"300\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"360\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">悬浮振荡培养</text><path d=\"M420 46 L442 46 M436 41 L442 46 L436 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"444\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"505\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">植物生物反应器</text><path d=\"M565 46 L587 46 M581 41 L587 46 L581 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"589\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"650\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">工厂化生产</text></svg>",
+   "id": "mock-dx3-14-bio-q1",
+   "no": "1",
+   "options": [
+    "A. 植物细胞培养时易发生突变，需筛选出高产突变体才能用来制备生物反应器",
+    "B. 为提高愈伤组织的诱导速率，诱导时应给予适当时间和强度的光照",
+    "C. 紫草宁是紫草细胞的初生代谢物，是紫草细胞基本生命活动所必需的产物",
+    "D. 悬浮振荡培养前，需用胰蛋白酶从愈伤组织中分离出具活性的单个细胞"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "紫草宁是从紫草细胞中提取的一种药物和色素，具有抗菌、消炎和抗肿瘤等活性。利用植物细胞培养生产紫草宁的基本过程如图所示（外植体→愈伤组织→悬浮振荡培养→植物生物反应器→工厂化生产）。下列叙述正确的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "植物细胞培养",
+    "次生代谢物"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "等长产物在第3次循环起出现，获得32个等长基因至少需6次循环，C正确；限制酶切取破坏4个磷酸二酯键；引物应结合2、3部位；核酸染料应与凝胶混合。",
+   "answer": "C",
+   "checkpointTags": [
+    "PCR 技术",
+    "目的基因的筛选与获取",
+    "限制性内切核酸酶"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 68\" width=\"720\" height=\"68\"><text x=\"14\" y=\"28\" font-size=\"14\" font-family=\"monospace\">5′ ——— [1 蛛丝蛋白基因 2] ——— 3′</text><text x=\"14\" y=\"54\" font-size=\"14\" font-family=\"monospace\">3′ ——— [3 蛛丝蛋白基因 4] ——— 5′</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 68\" width=\"720\" height=\"68\"><text x=\"14\" y=\"28\" font-size=\"14\" font-family=\"monospace\">5′ ——— [1 蛛丝蛋白基因 2] ——— 3′</text><text x=\"14\" y=\"54\" font-size=\"14\" font-family=\"monospace\">3′ ——— [3 蛛丝蛋白基因 4] ——— 5′</text></svg>",
+   "id": "mock-dx3-14-bio-q2",
+   "no": "2",
+   "options": [
+    "A. 若用限制酶从该DNA片段中直接切取蛛丝蛋白基因，则会破坏2个磷酸二酯键",
+    "B. 若用PCR技术获取蛛丝蛋白基因，则设计的引物应分别结合在1、4部位",
+    "C. 若以蜘蛛核DNA为模板，至少需经过6次循环才可以获得32个等长的蛛丝蛋白基因",
+    "D. 利用凝胶电泳检测PCR产物时，需将产物与核酸染料混合以便实时观察电泳进程"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "蜘蛛丝（丝蛋白）被称为“生物钢”，有着超强的抗张强度，下图为蛛丝蛋白基因对应的DNA片段结构示意图，其中1-4表示DNA上引物可能结合的位置（上链$5^{\\prime}\\to3^{\\prime}$，1、2位于基因两端内侧；下链$3^{\\prime}\\to5^{\\prime}$，3、4位于基因两端内侧，1与3、2与4上下相对），目前利用现代生物技术生产蜘蛛丝已取得成功。下列有关叙述正确的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "PCR",
+    "引物",
+    "凝胶电泳"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "黄色圈大也可能与菌落生长、扩散有关，不一定高产，A正确；黑曲霉细胞壁主要成分不是纤维素和果胶；处理④还需验证产酸能力。",
+   "answer": "A",
+   "checkpointTags": [
+    "植物体细胞杂交技术",
+    "培养基的配制与种类",
+    "微生物的纯培养（平板划线法与稀释涂布平板法）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"70\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">黑曲霉</text><path d=\"M131 46 L153 46 M147 41 L153 46 L147 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"155\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"215\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">高产/耐高温黑曲霉</text><path d=\"M276 46 L298 46 M292 41 L298 46 L292 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"300\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"360\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">原生质体A、B</text><path d=\"M420 46 L442 46 M436 41 L442 46 L436 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"444\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"505\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">融合细胞</text><path d=\"M565 46 L587 46 M581 41 L587 46 L581 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"589\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"650\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">耐高温高产黑曲霉</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"70\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">黑曲霉</text><path d=\"M131 46 L153 46 M147 41 L153 46 L147 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"155\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"215\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">高产/耐高温黑曲霉</text><path d=\"M276 46 L298 46 M292 41 L298 46 L292 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"300\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"360\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">原生质体A、B</text><path d=\"M420 46 L442 46 M436 41 L442 46 L436 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"444\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"505\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">融合细胞</text><path d=\"M565 46 L587 46 M581 41 L587 46 L581 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"589\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"650\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">耐高温高产黑曲霉</text></svg>",
+   "id": "mock-dx3-14-bio-q3",
+   "no": "3",
+   "options": [
+    "A. 处理①培养基中黄色圈大的菌落不一定为高产菌株",
+    "B. 处理②、③用纤维素酶和果胶酶去除细胞壁",
+    "C. 处理④升高温度即可筛选出耐高温高产黑曲霉",
+    "D. 发酵结束后通过适当的过滤、沉淀等方法获得柠檬酸"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "黑曲霉多不耐高温，发酵获得柠檬酸的过程需大量冷却水控制温度，生产成本高。现利用原生质体融合技术获得耐高温高产黑曲霉，过程如图所示（黑曲霉经诱变筛选处理①得高产黑曲霉，经高温筛选得耐高温黑曲霉，分别经处理②、③得原生质体A、B，诱导融合得融合细胞，经处理④得耐高温高产黑曲霉；注：处理①的培养基加入溴甲酚绿，酸性条件下呈黄色）。下列叙述正确的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "原生质体融合",
+    "菌种筛选"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "胚胎干细胞培养需一定浓度$CO_2$维持培养液pH，不能在无$CO_2$环境中培养，B错误。",
+   "answer": "B",
+   "checkpointTags": [
+    "胚胎干细胞及其应用",
+    "动物细胞培养",
+    "单克隆抗体的制备与应用"
+   ],
+   "id": "mock-dx3-14-bio-q4",
+   "no": "4",
+   "options": [
+    "A. 利用组织培养技术实现兰花的快速繁殖和优良性状的保持",
+    "B. 在没有$CO_2$的有氧环境中进行胚胎干细胞培养",
+    "C. 利用灭活病毒诱导B淋巴细胞和骨髓瘤细胞融合",
+    "D. 对供体母牛注射促性腺激素使其超数排卵用于胚胎制备"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "（2025河北）生物工程在社会生产中的应用日益广泛，下列相关技术和方法错误的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "胚胎干细胞培养",
+    "单克隆抗体"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "融合后②含未融合、同核融合和异核融合细胞，B正确；骨髓瘤细胞来自骨髓；③筛选得杂交瘤细胞而非大量；抗体检测在体外进行。",
+   "answer": "B",
+   "checkpointTags": [
+    "单克隆抗体的制备与应用",
+    "动物细胞融合",
+    "动物细胞培养"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"58\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">免疫小鼠B淋巴细胞</text><path d=\"M107 46 L129 46 M123 41 L129 46 L123 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"131\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"179\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">与①融合得②</text><path d=\"M227 46 L249 46 M243 41 L249 46 L243 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"251\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"300\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">③筛选</text><path d=\"M348 46 L370 46 M364 41 L370 46 L364 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"372\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"420\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">杂交瘤细胞</text><path d=\"M469 46 L491 46 M485 41 L491 46 L485 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"493\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"541\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">④目标细胞</text><path d=\"M589 46 L611 46 M605 41 L611 46 L605 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"613\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"662\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">单克隆抗体</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"58\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">免疫小鼠B淋巴细胞</text><path d=\"M107 46 L129 46 M123 41 L129 46 L123 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"131\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"179\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">与①融合得②</text><path d=\"M227 46 L249 46 M243 41 L249 46 L243 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"251\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"300\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">③筛选</text><path d=\"M348 46 L370 46 M364 41 L370 46 L364 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"372\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"420\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">杂交瘤细胞</text><path d=\"M469 46 L491 46 M485 41 L491 46 L485 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"493\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"541\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">④目标细胞</text><path d=\"M589 46 L611 46 M605 41 L611 46 L605 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"613\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"662\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">单克隆抗体</text></svg>",
+   "id": "mock-dx3-14-bio-q5",
+   "no": "5",
+   "options": [
+    "A. ①是从小鼠的血液中获得的骨髓瘤细胞",
+    "B. ②含未融合细胞、同种核及异种核融合细胞",
+    "C. ③需用特定培养基筛选得到大量的杂交瘤细胞",
+    "D. ④需在体外或小鼠腹腔进行克隆化培养和抗体检测"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "（2025甘肃）肿瘤坏死因子$\\alpha$（TNF-$\\alpha$）是一种细胞因子，高浓度时可以引发疾病。研究者利用细胞工程技术制备了TNF-$\\alpha$的单克隆抗体，用于治疗由TNF-$\\alpha$引发的疾病，制备流程如下图（注射了TNF-$\\alpha$的小鼠→B淋巴细胞，与①融合得②，经③得杂交瘤细胞，经④得目标杂交瘤细胞，大规模培养得单克隆抗体）。下列叙述正确的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "单克隆抗体",
+    "细胞融合"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "胚胎性别鉴定取滋养层细胞，D正确；脱分化一般避光；肝素用于精子获能；B细胞不能无限增殖。",
+   "answer": "D",
+   "checkpointTags": [
+    "植物组织培养技术",
+    "动物体细胞核移植技术",
+    "单克隆抗体的制备与应用",
+    "胚胎移植"
+   ],
+   "id": "mock-dx3-14-bio-q6",
+   "no": "6",
+   "options": [
+    "A. 植物组织培养——脱分化和再分化阶段都必须在光下进行",
+    "B. 动物体细胞核移植——使用肝素激活重构胚",
+    "C. 单克隆抗体制备——对B细胞进行细胞培养使其无限增殖",
+    "D. 胚胎移植——一般从滋养层中选取细胞进行性别鉴定"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "细胞工程是现代生物技术的重要组成部分，在医药、农业等领域有着广泛应用。下列关于细胞工程各项操作的叙述，正确的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "细胞工程",
+    "胚胎移植"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "混合抗体对两种HPV均可反应，阳性不能区分感染类型，D正确；①获取效应B细胞；c含多种杂交瘤细胞；仅用HPV16抗原只能筛选相应抗体。",
+   "answer": "D",
+   "checkpointTags": [
+    "单克隆抗体的制备与应用",
+    "动物细胞融合",
+    "抗原与抗体"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"58\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">免疫新西兰兔</text><path d=\"M107 46 L129 46 M123 41 L129 46 L123 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"131\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"179\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">①得a</text><path d=\"M227 46 L249 46 M243 41 L249 46 L243 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"251\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"300\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">融合得b</text><path d=\"M348 46 L370 46 M364 41 L370 46 L364 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"372\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"420\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">③筛选得c</text><path d=\"M469 46 L491 46 M485 41 L491 46 L485 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"493\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"541\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">④检测</text><path d=\"M589 46 L611 46 M605 41 L611 46 L605 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"613\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"662\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">目标杂交瘤细胞</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"58\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">免疫新西兰兔</text><path d=\"M107 46 L129 46 M123 41 L129 46 L123 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"131\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"179\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">①得a</text><path d=\"M227 46 L249 46 M243 41 L249 46 L243 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"251\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"300\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">融合得b</text><path d=\"M348 46 L370 46 M364 41 L370 46 L364 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"372\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"420\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">③筛选得c</text><path d=\"M469 46 L491 46 M485 41 L491 46 L485 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"493\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"541\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">④检测</text><path d=\"M589 46 L611 46 M605 41 L611 46 L605 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"613\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"662\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">目标杂交瘤细胞</text></svg>",
+   "id": "mock-dx3-14-bio-q7",
+   "no": "7",
+   "options": [
+    "A. 用不同的E6、E7对新西兰兔进行免疫后，过程①的目的是获得能抗E6、E7抗体的记忆B细胞，并进行克隆化培养",
+    "B. 过程③选择培养基中筛选后的c只有一种杂交瘤细胞",
+    "C. 过程④用HPV16型的E6、E7蛋白做抗原检测，可筛选出能分泌抗两种HPV抗体的目标杂交瘤细胞",
+    "D. 该混合单克隆抗体可用于检测患者体内的HPV抗原，但若检测结果为阳性，不能说明患者同时感染了HPV16和HPV18"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "HPV16型和HPV18型是诱发宫颈癌的高危类型，均可编码E6、E7蛋白。利用相关技术制备出抗HPV16型和HPV18型E6、E7蛋白的混合单克隆抗体，制备流程如下图（HPV16型和HPV18型E6、E7蛋白免疫新西兰兔，经①得a，与骨髓瘤细胞融合经②得b，经③选择培养得c，经④检测得目标杂交瘤细胞，各自单独克隆化培养，提取纯化四种抗体并按比例混合得混合单克隆抗体）。下列相关叙述正确的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "混合单克隆抗体",
+    "HPV"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "花药壁细胞为二倍体Aa，发育植株经秋水仙素处理可为AAaa，且未加倍的单倍体也可能存在，故不都是纯合子，D错误。",
+   "answer": "D",
+   "checkpointTags": [
+    "植物组织培养技术",
+    "植物组织培养中激素的作用",
+    "植物细胞工程的综合流程分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"58\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">花药</text><path d=\"M107 46 L129 46 M123 41 L129 46 L123 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"131\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"179\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">①接种</text><path d=\"M227 46 L249 46 M243 41 L249 46 L243 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"251\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"300\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">②愈伤组织</text><path d=\"M348 46 L370 46 M364 41 L370 46 L364 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"372\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"420\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">秋水仙素处理</text><path d=\"M469 46 L491 46 M485 41 L491 46 L485 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"493\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"541\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">③分化</text><path d=\"M589 46 L611 46 M605 41 L611 46 L605 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"613\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"662\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">④植株</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"58\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">花药</text><path d=\"M107 46 L129 46 M123 41 L129 46 L123 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"131\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"179\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">①接种</text><path d=\"M227 46 L249 46 M243 41 L249 46 L243 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"251\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"300\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">②愈伤组织</text><path d=\"M348 46 L370 46 M364 41 L370 46 L364 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"372\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"420\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">秋水仙素处理</text><path d=\"M469 46 L491 46 M485 41 L491 46 L485 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"493\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"541\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">③分化</text><path d=\"M589 46 L611 46 M605 41 L611 46 L605 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"613\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"662\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">④植株</text></svg>",
+   "id": "mock-dx3-14-bio-q8",
+   "no": "8",
+   "options": [
+    "A. 花药需要用酒精和次氯酸钠溶液消毒处理后才可接种培养",
+    "B. 该过程使用的MS培养基含有琼脂、蔗糖等成分，蔗糖有调节渗透压的作用",
+    "C. 过程③中细胞分裂素与生长素的比例高于过程②中的比例",
+    "D. 过程④获得的植株均为纯合子，其基因型有AA、aa两种"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "花药是雄蕊顶端膨大的囊状结构，包含外部的花药壁和众多花粉粒。下图是基因型为Aa的某二倍体植物花药育种过程的示意图（花药经①接种、②形成愈伤组织，秋水仙素处理后愈伤组织经③分化、④移栽得植株）。下列说法错误的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "花药离体培养",
+    "单倍体育种"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "多肽B组剩余抗体最少，说明多肽B结合抗体更多、与LPS相似性高于多肽A，D错误。",
+   "answer": "D",
+   "checkpointTags": [
+    "单克隆抗体的制备与应用",
+    "抗原与抗体"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 42\" width=\"720\" height=\"42\"><text x=\"14\" y=\"28\" font-size=\"14\" font-family=\"monospace\">图2 检出抗体含量：对照组 ＞ 多肽A组 ＞ 多肽B组</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 42\" width=\"720\" height=\"42\"><text x=\"14\" y=\"28\" font-size=\"14\" font-family=\"monospace\">图2 检出抗体含量：对照组 ＞ 多肽A组 ＞ 多肽B组</text></svg>",
+   "id": "mock-dx3-14-bio-q9",
+   "no": "9",
+   "options": [
+    "A. 步骤Ⅰ将LPS固定在检测板上便于检测其与抗体的结合量",
+    "B. 为保障多肽与LPS竞争结合抗体，步骤Ⅱ的操作顺序应为②①",
+    "C. 操作③的主要目的是清除检测板上未与LPS结合的抗LPS单克隆抗体",
+    "D. 该实验最终结果表明多肽B与LPS抗原的相似性低于多肽A"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "细胞壁外的脂多糖（LPS）是伤寒沙门氏菌的重要致病因子之一，研发疫苗时常用多肽作为LPS的模拟抗原。研究人员利用抗LPS单克隆抗体检测并比较多肽A、多肽B与LPS抗原的相似性，部分实验流程和结果如图1、2所示（图1：Ⅰ将LPS固定于检测板上；Ⅱ操作①加入抗LPS单克隆抗体、操作②加入多肽A或多肽B；Ⅲ操作③洗去溶液、操作④测定检测板上的抗体含量。图2：清洗后检测板上检出的抗体含量对照组最高、多肽A组次之、多肽B组最低）。下列叙述错误的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "竞争结合",
+    "单克隆抗体检测"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "引物对c位于目的基因内部，空载体不含目的基因，不能用其检测空载体，D错误。",
+   "answer": "D",
+   "checkpointTags": [
+    "PCR 技术",
+    "目的基因的检测与鉴定",
+    "将目的基因导入受体细胞"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 68\" width=\"720\" height=\"68\"><text x=\"14\" y=\"28\" font-size=\"14\" font-family=\"monospace\">植物基因组—启动子—目的基因—终止子—植物基因组</text><text x=\"14\" y=\"54\" font-size=\"14\" font-family=\"monospace\">a：基因组/启动子  b：启动子/目的基因  c：目的基因内</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 68\" width=\"720\" height=\"68\"><text x=\"14\" y=\"28\" font-size=\"14\" font-family=\"monospace\">植物基因组—启动子—目的基因—终止子—植物基因组</text><text x=\"14\" y=\"54\" font-size=\"14\" font-family=\"monospace\">a：基因组/启动子  b：启动子/目的基因  c：目的基因内</text></svg>",
+   "id": "mock-dx3-14-bio-q10",
+   "no": "10",
+   "options": [
+    "A. 引物对中的两个引物分别与不同的模板链结合",
+    "B. 引物对a可区分目的基因插入位置不同的转基因植株",
+    "C. 引物对b可用于检测插入序列是否成功导入植物细胞",
+    "D. 引物对c可用于检测植物细胞中是否含有空载体"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "将目的基因导入空载体（载体中含启动子和终止子），构建重组表达载体并导入受体细胞，载体中的插入序列随机整合至植物基因组。利用PCR技术进行检测时，可以采用不同的引物设计策略，如下图（植物基因组—启动子—目的基因—终止子—植物基因组；引物对a一端在植物基因组、一端在启动子，引物对b一端在启动子、一端在目的基因，引物对c两端均在目的基因内；注：a、b和c分别为3对不同引物）。下列叙述错误的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "PCR检测",
+    "引物设计"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "克隆猴核基因来自甲，性别由甲决定，D错误；其余正确。",
+   "answer": "D",
+   "checkpointTags": [
+    "动物体细胞核移植技术",
+    "体外受精",
+    "胚胎移植",
+    "胚胎工程的综合流程分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"58\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">体细胞甲核移植</text><path d=\"M107 46 L129 46 M123 41 L129 46 L123 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"131\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"179\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">囊胚①内细胞团</text><path d=\"M227 46 L249 46 M243 41 L249 46 L243 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"251\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"300\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">+囊胚②滋养层</text><path d=\"M348 46 L370 46 M364 41 L370 46 L364 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"372\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"420\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">囊胚③</text><path d=\"M469 46 L491 46 M485 41 L491 46 L485 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"493\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"541\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">移植入子宫</text><path d=\"M589 46 L611 46 M605 41 L611 46 L605 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"613\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"662\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">克隆恒河猴</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"58\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">体细胞甲核移植</text><path d=\"M107 46 L129 46 M123 41 L129 46 L123 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"131\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"179\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">囊胚①内细胞团</text><path d=\"M227 46 L249 46 M243 41 L249 46 L243 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"251\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"300\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">+囊胚②滋养层</text><path d=\"M348 46 L370 46 M364 41 L370 46 L364 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"372\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"420\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">囊胚③</text><path d=\"M469 46 L491 46 M485 41 L491 46 L485 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"493\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"541\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">移植入子宫</text><path d=\"M589 46 L611 46 M605 41 L611 46 L605 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"613\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"662\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">克隆恒河猴</text></svg>",
+   "id": "mock-dx3-14-bio-q11",
+   "no": "11",
+   "options": [
+    "A. 该过程运用了动物细胞培养、核移植、体外受精和胚胎移植技术",
+    "B. 灵长类克隆高流产率和高死亡率现象可能与囊胚①的滋养层有关",
+    "C. 将囊胚③的内细胞团进行均等分割，有利于提高早期胚胎的利用率",
+    "D. 该克隆恒河猴的性别由甲和乙决定，其培育过程不遵循孟德尔定律"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "中国科学院脑智卓越中心的科学家利用滋养层置换技术，成功获得了世界上首只活到成年的克隆恒河猴，这一突破解决了灵长类克隆中胎盘发育异常导致的高流产率和高死亡率问题，其培育流程如图所示（体细胞甲核移植入卵母细胞乙，发育得囊胚①，取其内细胞团；卵母细胞乙与精子丙体外受精、发育得囊胚②，取其滋养层；内细胞团与滋养层组合成囊胚③，移植入子宫乙得克隆恒河猴）。下列叙述错误的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "滋养层置换",
+    "克隆猴"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "PCR只需知道目的基因两端序列以设计引物，不需全部序列，A错误。",
+   "answer": "A",
+   "checkpointTags": [
+    "将目的基因导入受体细胞",
+    "PCR 技术",
+    "目的基因的检测与鉴定",
+    "基因工程在植物方面的应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"58\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">Bt基因</text><path d=\"M107 46 L129 46 M123 41 L129 46 L123 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"131\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"179\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">构建表达载体</text><path d=\"M227 46 L249 46 M243 41 L249 46 L243 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"251\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"300\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">转入农杆菌</text><path d=\"M348 46 L370 46 M364 41 L370 46 L364 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"372\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"420\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">感染棉珠细胞</text><path d=\"M469 46 L491 46 M485 41 L491 46 L485 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"493\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"541\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">组织培养</text><path d=\"M589 46 L611 46 M605 41 L611 46 L605 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"613\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"662\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">抗虫棉</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"58\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">Bt基因</text><path d=\"M107 46 L129 46 M123 41 L129 46 L123 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"131\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"179\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">构建表达载体</text><path d=\"M227 46 L249 46 M243 41 L249 46 L243 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"251\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"300\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">转入农杆菌</text><path d=\"M348 46 L370 46 M364 41 L370 46 L364 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"372\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"420\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">感染棉珠细胞</text><path d=\"M469 46 L491 46 M485 41 L491 46 L485 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"493\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"541\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">组织培养</text><path d=\"M589 46 L611 46 M605 41 L611 46 L605 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"613\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"662\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">抗虫棉</text></svg>",
+   "id": "mock-dx3-14-bio-q12",
+   "no": "12",
+   "options": [
+    "A. PCR扩增Bt基因需要知道Bt基因的全部核苷酸序列",
+    "B. 以上导入目的基因的方法是农杆菌转化法，农杆菌中Ti质粒上的T-DNA可转移",
+    "C. 如果把目的基因整合到线粒体DNA或叶绿体DNA上，可能导致后代目的基因丢失",
+    "D. 检测目的基因是否成功表达所用的分子水平上的方法之一为抗原—抗体杂交"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "Bt基因是培育转基因抗虫棉较为合适的目的基因，筛选Bt基因后可以利用PCR技术对其进行大量扩增，下图为抗虫棉的培育过程（苏云金杆菌Bt基因与Ti质粒T-DNA构建基因表达载体，转入农杆菌，感染棉珠细胞，目的基因插入染色体DNA中，经组织培养得抗虫棉），下列相关叙述错误的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "农杆菌转化法",
+    "抗虫棉"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "衣霉素使CPY条带下移，说明CPY经高尔基体添加糖链，A正确；酶有专一性；未加糖链的CPY活性较低；电泳向相反电极移动。",
+   "answer": "A",
+   "checkpointTags": [
+    "动物细胞培养",
+    "酶的特性（高效性、专一性、作用条件温和）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 68\" width=\"720\" height=\"68\"><text x=\"14\" y=\"28\" font-size=\"14\" font-family=\"monospace\">CPY：①-条带靠上  ②+条带靠下</text><text x=\"14\" y=\"54\" font-size=\"14\" font-family=\"monospace\">API：③-、④+条带位置基本相同  电泳方向↓</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 68\" width=\"720\" height=\"68\"><text x=\"14\" y=\"28\" font-size=\"14\" font-family=\"monospace\">CPY：①-条带靠上  ②+条带靠下</text><text x=\"14\" y=\"54\" font-size=\"14\" font-family=\"monospace\">API：③-、④+条带位置基本相同  电泳方向↓</text></svg>",
+   "id": "mock-dx3-14-bio-q13",
+   "no": "13",
+   "options": [
+    "A. CPY可能通过内质网—高尔基体途径进入液泡",
+    "B. CPY和API进入液泡后可促进各种物质的分解",
+    "C. 第②和④组中的酶活性分别与①③组中相同",
+    "D. 蛋白质在电泳场中会向自己所带电荷相同的电极移动"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "有研究发现，酵母菌液泡中有羧肽酶（CPY）和氨肽酶I（API）等水解酶。现用抑制蛋白质添加糖链（在高尔基体中进行）的衣霉素处理这2种酶再进行电泳实验，结果如图（①CPY不添加衣霉素条带靠上，②CPY添加衣霉素条带靠下；③API不添加、④API添加衣霉素条带位置基本相同；电泳方向向下。注：-不添加，+添加）。据此分析，下列叙述正确的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "蛋白质糖基化",
+    "电泳"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "左侧黏性末端由NheI切割形成，右侧由CfoI切割形成，步骤①所用酶为NheI和CfoI，B错误。",
+   "answer": "B",
+   "checkpointTags": [
+    "限制性内切核酸酶",
+    "限制酶切割与黏性末端的连接",
+    "PCR 技术",
+    "DNA 连接酶"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 68\" width=\"720\" height=\"68\"><text x=\"14\" y=\"28\" font-size=\"14\" font-family=\"monospace\">SpeI 5′-ACTAGT-3′  NheI 5′-GCTAGC-3′  CfoI 5′-GCGC-3′</text><text x=\"14\" y=\"54\" font-size=\"14\" font-family=\"monospace\">扩增片段 5′-AGCTAGCAATGCTC……ATGAACTGCGCA-3′</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 68\" width=\"720\" height=\"68\"><text x=\"14\" y=\"28\" font-size=\"14\" font-family=\"monospace\">SpeI 5′-ACTAGT-3′  NheI 5′-GCTAGC-3′  CfoI 5′-GCGC-3′</text><text x=\"14\" y=\"54\" font-size=\"14\" font-family=\"monospace\">扩增片段 5′-AGCTAGCAATGCTC……ATGAACTGCGCA-3′</text></svg>",
+   "id": "mock-dx3-14-bio-q14",
+   "no": "14",
+   "options": [
+    "A. 其中一个引物序列为$5^{\\prime}$TGCGCAGT$3^{\\prime}$",
+    "B. 步骤①所用的酶是SpeI和CfoI",
+    "C. 用步骤①的酶对载体进行酶切，至少获得了2个片段",
+    "D. 酶切片段和载体连接时，可使用E.coli连接酶或T4连接酶"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "（2023重庆）某小组通过PCR（假设引物长度为8个碱基短于实际长度）获得了含有目的基因的DNA片段，并用限制酶进行酶切（下图），再用所得片段成功构建了基因表达载体。限制酶识别序列：SpeI为$5^{\\prime}$-ACTAGT-$3^{\\prime}$，NheI为$5^{\\prime}$-GCTAGC-$3^{\\prime}$，CfoI为$5^{\\prime}$-GCGC-$3^{\\prime}$（箭头示切割位点）。扩增获得的DNA片段上链为$5^{\\prime}$-AGCTAGCAATGCTC……ATGAACTGCGCA-$3^{\\prime}$，下链为$3^{\\prime}$-TCGATCGTTACGAG……TACTTGACGCGT-$5^{\\prime}$；步骤①酶切后片段上链为$5^{\\prime}$-CTAGCAATGCTC……ATGAACTGCG-$3^{\\prime}$，下链为$3^{\\prime}$-GTTACGAG……TACTTGAC-$5^{\\prime}$。下列叙述错误的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "限制酶",
+    "黏性末端",
+    "PCR引物"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "动物血清含未知营养成分，C正确；卵母细胞须成熟、精子须获能；性别鉴定取滋养层细胞；卵裂期单个细胞体积变小。",
+   "answer": "C",
+   "checkpointTags": [
+    "动物细胞培养",
+    "体外受精",
+    "胚胎移植"
+   ],
+   "id": "mock-dx3-14-bio-q15",
+   "no": "15",
+   "options": [
+    "A. 采集来的卵母细胞和精子可以直接用于体外受精",
+    "B. 鉴定早期胚胎性别时，应取内细胞团细胞做DNA分析",
+    "C. 培养液中加入动物血清是为了满足细胞的未知营养要求",
+    "D. 卵裂期时胚胎细胞体积几乎不变，但有机物总量减少"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "下列关于哺乳动物胚胎工程和动物细胞工程的叙述，正确的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "动物细胞培养",
+    "胚胎工程"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "纳米颗粒可经胞吞进入细胞，C正确；Cas9为核酸酶；sgRNA起识别作用；质粒法插入的是相应DNA序列。",
+   "answer": "C",
+   "checkpointTags": [
+    "将目的基因导入受体细胞",
+    "蛋白质工程与基因工程的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"58\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">Cas9 mRNA</text><text x=\"58\" y=\"56\" font-size=\"12\" text-anchor=\"middle\">+sgRNA</text><path d=\"M107 46 L129 46 M123 41 L129 46 L123 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"131\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"179\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">ProteanFe</text><text x=\"179\" y=\"56\" font-size=\"12\" text-anchor=\"middle\">ct纳米颗粒</text><path d=\"M227 46 L249 46 M243 41 L249 46 L243 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"251\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"300\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">进入细胞</text><path d=\"M348 46 L370 46 M364 41 L370 46 L364 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"372\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"420\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">翻译Cas9蛋白</text><path d=\"M469 46 L491 46 M485 41 L491 46 L485 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"493\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"541\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">RNP复合物</text><path d=\"M589 46 L611 46 M605 41 L611 46 L605 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"613\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"662\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">进入细胞核</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"58\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">Cas9 mRNA</text><text x=\"58\" y=\"56\" font-size=\"12\" text-anchor=\"middle\">+sgRNA</text><path d=\"M107 46 L129 46 M123 41 L129 46 L123 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"131\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"179\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">ProteanFe</text><text x=\"179\" y=\"56\" font-size=\"12\" text-anchor=\"middle\">ct纳米颗粒</text><path d=\"M227 46 L249 46 M243 41 L249 46 L243 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"251\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"300\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">进入细胞</text><path d=\"M348 46 L370 46 M364 41 L370 46 L364 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"372\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"420\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">翻译Cas9蛋白</text><path d=\"M469 46 L491 46 M485 41 L491 46 L485 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"493\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"541\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">RNP复合物</text><path d=\"M589 46 L611 46 M605 41 L611 46 L605 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"613\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"662\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">进入细胞核</text></svg>",
+   "id": "mock-dx3-14-bio-q16",
+   "no": "16",
+   "options": [
+    "A. Cas9蛋白能够结合DNA和RNA，是一种RNA聚合酶",
+    "B. Cas9mRNA是基因编辑过程中识别基因位点的关键向导",
+    "C. ProteanFect内源蛋白纳米颗粒可以通过胞吞的方式被细胞摄入",
+    "D. 采用质粒载体法时需要将sgRNA和Cas9mRNA插入质粒后导入细胞"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "西湖大学研究团队开发出基于生物分子凝聚体的全新递送技术——ProteanFect，相比于原有的质粒载体法、病毒载体法等更高效、简便和安全，其基因编辑方式原理如图所示（Cas9 mRNA与sgRNA被ProteanFect内源蛋白纳米颗粒运载进入细胞，Cas9 mRNA翻译为Cas9蛋白，与sgRNA形成RNP复合物进入细胞核）。下列相关叙述正确的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "基因编辑",
+    "Cas9",
+    "sgRNA"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "受体对胚胎不发生免疫排斥，移植前不需配型，D正确；性别鉴定取滋养层②；mRNA不完全相同；④为囊胚腔不形成器官。",
+   "answer": "D",
+   "checkpointTags": [
+    "胚胎干细胞及其应用",
+    "胚胎移植",
+    "胚胎工程的概念与理论基础"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 42\" width=\"720\" height=\"42\"><text x=\"14\" y=\"28\" font-size=\"14\" font-family=\"monospace\">①胚胎干细胞 → 囊胚样结构（②滋养层 ③内细胞团 ④囊胚腔）→ 移植</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 42\" width=\"720\" height=\"42\"><text x=\"14\" y=\"28\" font-size=\"14\" font-family=\"monospace\">①胚胎干细胞 → 囊胚样结构（②滋养层 ③内细胞团 ④囊胚腔）→ 移植</text></svg>",
+   "id": "mock-dx3-14-bio-q17",
+   "no": "17",
+   "options": [
+    "A. 若要对猴胚胎进行性别鉴定则应从③细胞取样",
+    "B. ①②③中DNA相同但mRNA完全不同",
+    "C. ④将来会形成幼猴的消化道、呼吸腔等空腔",
+    "D. 胚胎移植前不需要对猴胚胎和受体猴进行配型"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "我国科学家利用猴胚胎干细胞首次创造了人工“猴胚胎”，研究流程如图所示（①胚胎干细胞经诱导形成囊胚样结构，②为滋养层细胞，③为内细胞团，④为囊胚腔，移植后发育）。下列相关叙述正确的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "胚胎干细胞",
+    "胚胎移植"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "麸曲中曲霉主要将淀粉等多糖分解为葡萄糖等单糖，不是对糖类氧化分解，B错误。",
+   "answer": "B",
+   "checkpointTags": [
+    "果醋的制作",
+    "发酵与传统发酵技术",
+    "发酵罐与发酵条件的控制"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"70\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">猕猴桃破碎蒸煮</text><path d=\"M131 46 L153 46 M147 41 L153 46 L147 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"155\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"215\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">①糖化</text><path d=\"M276 46 L298 46 M292 41 L298 46 L292 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"300\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"360\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">②酒精发酵</text><path d=\"M420 46 L442 46 M436 41 L442 46 L436 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"444\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"505\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">③醋酸发酵</text><path d=\"M565 46 L587 46 M581 41 L587 46 L581 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"589\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"650\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">成品</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"70\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">猕猴桃破碎蒸煮</text><path d=\"M131 46 L153 46 M147 41 L153 46 L147 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"155\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"215\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">①糖化</text><path d=\"M276 46 L298 46 M292 41 L298 46 L292 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"300\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"360\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">②酒精发酵</text><path d=\"M420 46 L442 46 M436 41 L442 46 L436 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"444\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"505\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">③醋酸发酵</text><path d=\"M565 46 L587 46 M581 41 L587 46 L581 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"589\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"650\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">成品</text></svg>",
+   "id": "mock-dx3-14-bio-q18",
+   "no": "18",
+   "options": [
+    "A. 通过蒸煮可以杀灭猕猴桃自带的绝大多数微生物",
+    "B. 麸曲中曲霉的主要作用是对糖类进行氧化分解",
+    "C. 环节③需要通入无菌空气",
+    "D. ①②③都需要控制温度、pH等条件"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "猕猴桃醋生产的基本工艺流程如下，其中①②③表示发酵的三个环节，糖化是将淀粉转化为葡萄糖的过程（猕猴桃清洗后破碎→蒸煮→①糖化（接种麸曲）→②酒精发酵（接种酵母菌）→③醋酸发酵（接种醋酸菌）→成品）。下列叙述错误的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "果醋制作",
+    "发酵条件"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "克隆牦牛经体细胞核移植培育，无需精子获能和体外受精，A错误。",
+   "answer": "A",
+   "checkpointTags": [
+    "动物体细胞核移植技术",
+    "胚胎移植",
+    "体外受精"
+   ],
+   "id": "mock-dx3-14-bio-q19",
+   "no": "19",
+   "options": [
+    "A. 精子获能—体外受精",
+    "B. 乙醇处理—激活重构胚",
+    "C. 发情处理—胚胎移植",
+    "D. 取样滋养层—DNA分析"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "开展牦牛克隆工作，有助于精准复制繁育能力强、产肉量高、抗病性强的牦牛个体，提升牦牛养殖的经济效益。我国研究者在西藏金丝野牦牛繁育基地培育出了第一头克隆牦牛。关于该培育过程中涉及的技术方法及目的，错误的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "体细胞核移植",
+    "克隆"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "蔗糖作碳源并调节渗透压，D正确；去壁需等渗或略高渗；黑芥叶肉原生质体本身有叶绿体；③仅诱导脱分化。",
+   "answer": "D",
+   "checkpointTags": [
+    "植物体细胞杂交技术",
+    "植物组织培养技术",
+    "植物组织培养中激素的作用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"58\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">黑芥叶肉原生质体</text><path d=\"M107 46 L129 46 M123 41 L129 46 L123 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"131\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"179\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">花椰菜根原生质体</text><path d=\"M227 46 L249 46 M243 41 L249 46 L243 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"251\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"300\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">②PEG融合</text><path d=\"M348 46 L370 46 M364 41 L370 46 L364 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"372\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"420\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">③愈伤组织</text><path d=\"M469 46 L491 46 M485 41 L491 46 L485 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"493\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"541\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">再生植株</text><path d=\"M589 46 L611 46 M605 41 L611 46 L605 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"613\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"662\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">杂种植株</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"58\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">黑芥叶肉原生质体</text><path d=\"M107 46 L129 46 M123 41 L129 46 L123 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"131\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"179\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">花椰菜根原生质体</text><path d=\"M227 46 L249 46 M243 41 L249 46 L243 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"251\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"300\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">②PEG融合</text><path d=\"M348 46 L370 46 M364 41 L370 46 L364 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"372\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"420\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">③愈伤组织</text><path d=\"M469 46 L491 46 M485 41 L491 46 L485 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"493\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"541\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">再生植株</text><path d=\"M589 46 L611 46 M605 41 L611 46 L605 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"613\" y=\"25\" width=\"97\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"662\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">杂种植株</text></svg>",
+   "id": "mock-dx3-14-bio-q20",
+   "no": "20",
+   "options": [
+    "A. 过程①为酶解法去除细胞壁，此过程需要在低渗液中完成",
+    "B. 过程②后，显微镜下观察到有叶绿体的细胞即为融合细胞",
+    "C. 过程③的培养基中需加入植物激素来诱导脱分化和再分化",
+    "D. 过程③培养基中常添加蔗糖，既作为碳源又能调节渗透压"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "花椰菜易受黑腐病菌的危害而患黑腐病，野生黑芥具有黑腐病的抗性基因。为培育抗黑腐病杂种植株，研究者设计如下流程（光照培养的抗病型黑芥苗幼叶经①得叶肉细胞原生质体并经紫外线处理，暗培养的易感型花椰菜幼根经①得根细胞原生质体，两者经②PEG诱导融合，培养筛选经③得愈伤组织，再生植株鉴定得杂种植株）。下列相关叙述正确的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "植物体细胞杂交",
+    "原生质体"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "少数限制酶可从真核生物获得，A错误；a、b酶黏性末端相同但连接后序列改变不能再被切割，C错误；切割2次断裂4个磷酸二酯键、产生4个游离磷酸基团，D错误。B正确。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "限制性内切核酸酶",
+    "限制酶切割与黏性末端的连接",
+    "工具酶作用的化学键辨析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 68\" width=\"720\" height=\"68\"><text x=\"14\" y=\"28\" font-size=\"14\" font-family=\"monospace\">① AATTC/G  ② AATTG/C  ③ TTAAC/G  ④ TTAAG/C</text><text x=\"14\" y=\"54\" font-size=\"14\" font-family=\"monospace\">a酶 —AGATCT—/—TCTAGA—  b酶 —GGATCC—/—CCTAGG—</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 68\" width=\"720\" height=\"68\"><text x=\"14\" y=\"28\" font-size=\"14\" font-family=\"monospace\">① AATTC/G  ② AATTG/C  ③ TTAAC/G  ④ TTAAG/C</text><text x=\"14\" y=\"54\" font-size=\"14\" font-family=\"monospace\">a酶 —AGATCT—/—TCTAGA—  b酶 —GGATCC—/—CCTAGG—</text></svg>",
+   "id": "mock-dx3-14-bio-q21",
+   "no": "21",
+   "options": [
+    "A. 限制性内切核酸酶都是从原核生物中分离出来的",
+    "B. 黏性末端①与②，③与④能连接在一起",
+    "C. a酶和b酶切割后连接形成的序列能再一次被它们切割",
+    "D. 获取一个目的基因需限制酶切割2次，共产生2个游离的磷酸基团"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 3,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "如图为4种黏性末端及2种限制酶的识别序列和切割位点（黏性末端①上链末端为AATTC、下链为G；②上链为AATTG、下链为C；③上链为TTAAC、下链为G；④上链为TTAAG、下链为C。a酶识别$5^{\\prime}$-AGATCT-$3^{\\prime}$，b酶识别$5^{\\prime}$-GGATCC-$3^{\\prime}$，箭头示切割位点）。下列相关叙述错误的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "黏性末端",
+    "限制酶"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "嵌合抗体含2条L链、2条H链，特异性由V区决定；显微注射导入受体细胞；人源C区降低HAMA反应。构建载体用限制酶和DNA连接酶，B错误。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "蛋白质工程的概念与基本原理",
+    "基因表达载体的构建",
+    "单克隆抗体的制备与应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"70\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">鼠V基因+人C基因</text><path d=\"M131 46 L153 46 M147 41 L153 46 L147 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"155\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"215\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">L/H链嵌合基因</text><path d=\"M276 46 L298 46 M292 41 L298 46 L292 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"300\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"360\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">构建表达载体</text><path d=\"M420 46 L442 46 M436 41 L442 46 L436 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"444\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"505\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">导入Sp2/0细胞</text><path d=\"M565 46 L587 46 M581 41 L587 46 L581 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"589\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"650\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">表达嵌合抗体</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"70\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">鼠V基因+人C基因</text><path d=\"M131 46 L153 46 M147 41 L153 46 L147 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"155\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"215\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">L/H链嵌合基因</text><path d=\"M276 46 L298 46 M292 41 L298 46 L292 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"300\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"360\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">构建表达载体</text><path d=\"M420 46 L442 46 M436 41 L442 46 L436 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"444\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"505\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">导入Sp2/0细胞</text><path d=\"M565 46 L587 46 M581 41 L587 46 L581 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"589\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"650\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">表达嵌合抗体</text></svg>",
+   "id": "mock-dx3-14-bio-q22",
+   "no": "22",
+   "options": [
+    "A. 该嵌合抗体含4条肽链，至少含4个游离氨基，特异性由V区决定",
+    "B. 构建基因表达载体时使用限制酶和DNA聚合酶，实现基因重组",
+    "C. 利用显微注射技术将鼠—人嵌合抗体基因表达载体导入受体细胞",
+    "D. 成功制备的鼠-人嵌合抗体能有效降低人体内引发的HAMA反应强度"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 3,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "鼠源的单抗容易在人体内引发人抗鼠抗体反应（HAMA），从而削弱其治疗的有效性。科学家对鼠源杂交抗体进行改造，生产出效果更好的鼠—人嵌合抗体，主要流程如图所示（鼠$V_L$基因与人$C_L$基因构成L链嵌合基因，鼠$V_H$基因与人$C_H$基因构成H链嵌合基因，构建鼠—人嵌合抗体基因表达载体，导入Sp2/0细胞表达得鼠—人嵌合抗体，含鼠源V区和人源C区）。抗体结构分为可变区（V区）和恒定区（C区），与抗原特异性结合的区域位于V区中。下列叙述正确的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "嵌合抗体",
+    "蛋白质工程"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "细胞质DNA几乎都来自卵细胞，A错误；受体不需超数排卵，C错误；胚胎移植不需配型，D错误。B正确。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "体外受精",
+    "动物体细胞核移植技术",
+    "胚胎移植"
+   ],
+   "id": "mock-dx3-14-bio-q23",
+   "no": "23",
+   "options": [
+    "A. 体外受精技术获得的早期胚胎细胞中，含有来自父母各一半的DNA",
+    "B. 体细胞核移植技术获得的重构胚，需使用特定方法激活细胞的分裂和发育",
+    "C. 人工授精前需要对供体和受体雌性动物分别进行超数排卵处理",
+    "D. 为防止发生免疫排斥反应，胚胎移植前需要对早期胚胎和受体进行配型"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 3,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "有多种方法可以获得早期胚胎并移植给受体获得后代。下列有关叙述错误的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "胚胎移植",
+    "体外受精"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "筛选乳糖利用率高的酵母菌应以乳糖为唯一碳源；酵母菌适宜培养温度约$28^{\\circ}C$。抗生素抑制细菌、灭菌后倒平板正确。",
+   "answer": "BC",
+   "checkpointTags": [
+    "培养基的配制与种类",
+    "无菌技术",
+    "微生物的纯培养（平板划线法与稀释涂布平板法）"
+   ],
+   "id": "mock-dx3-14-bio-q24",
+   "no": "24",
+   "options": [
+    "A. 选择培养基应以葡萄糖为唯一碳源",
+    "B. 选择培养基中可添加抗生素抑制细菌生长",
+    "C. 制备固体培养基需先高压蒸汽灭菌再倒平板",
+    "D. 接种后的平板应在$37^{\\circ}C$恒温培养"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 3,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "（2026黑吉辽蒙卷）某奶酒以牛奶为主要原料，经微生物发酵酿制而成。为提高发酵效率，需筛选具有乳糖利用率高、乙醇产量高等特性的酵母菌菌株。下列叙述正确的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "选择培养基",
+    "酵母菌筛选"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "胶原蛋白酶可分散贴壁细胞；A、B来自不同杂交瘤细胞、识别不同抗原决定基，均能特异性识别S蛋白。杂交瘤细胞可冻存。",
+   "answer": "AD",
+   "checkpointTags": [
+    "单克隆抗体的制备与应用",
+    "动物细胞融合",
+    "动物细胞培养",
+    "抗原与抗体"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"70\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">免疫小鼠B淋巴细胞</text><path d=\"M131 46 L153 46 M147 41 L153 46 L147 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"155\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"215\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">骨髓瘤细胞融合</text><path d=\"M276 46 L298 46 M292 41 L298 46 L292 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"300\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"360\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">杂交瘤细胞</text><path d=\"M420 46 L442 46 M436 41 L442 46 L436 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"444\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"505\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">筛选单一类型</text><path d=\"M565 46 L587 46 M581 41 L587 46 L581 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"589\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"650\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">单克隆抗体A/B</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"70\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">免疫小鼠B淋巴细胞</text><path d=\"M131 46 L153 46 M147 41 L153 46 L147 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"155\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"215\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">骨髓瘤细胞融合</text><path d=\"M276 46 L298 46 M292 41 L298 46 L292 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"300\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"360\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">杂交瘤细胞</text><path d=\"M420 46 L442 46 M436 41 L442 46 L436 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"444\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"505\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">筛选单一类型</text><path d=\"M565 46 L587 46 M581 41 L587 46 L581 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"589\" y=\"25\" width=\"121\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"650\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">单克隆抗体A/B</text></svg>",
+   "id": "mock-dx3-14-bio-q25",
+   "no": "25",
+   "options": [
+    "A. 利用胶原蛋白酶处理，可分散贴壁生长的骨髓瘤细胞",
+    "B. 制备的单克隆抗体A和单克隆抗体B是相同的单克隆抗体",
+    "C. 用于生产单克隆抗体的杂交瘤细胞可传代培养，但不能冻存",
+    "D. 单克隆抗体A和单克隆抗体B都能够特异性识别S蛋白"
+   ],
+   "paperId": "mock-dx3-14-bio",
+   "province": "全国",
+   "score": 3,
+   "source": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "stem": "（2024江西）某病毒颗粒表面有一特征性的大分子结构蛋白S（含有多个不同的抗原决定基，每一个抗原决定基能够刺激机体产生一种抗体）。为了建立一种灵敏、高效检测S蛋白的方法，研究人员采用杂交瘤技术制备了抗-S单克隆抗体（如图：注射抗原免疫小鼠得B淋巴细胞，培养骨髓瘤细胞并分散，两者细胞融合得杂交瘤细胞，分别筛选单一类型杂交瘤细胞得单克隆抗体A和单克隆抗体B）。下列说法正确的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "单克隆抗体",
+    "抗原决定基"
+   ],
+   "type": "多选",
+   "year": 2026
+  }
+ ]
+}

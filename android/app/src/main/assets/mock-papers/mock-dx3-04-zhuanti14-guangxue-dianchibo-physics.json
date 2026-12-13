@@ -1,0 +1,1493 @@
+{
+ "paper": {
+  "duration": 180,
+  "id": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 310,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "反射光与折射光垂直，入射角$\\theta_{1}$、折射角$\\theta_{2}$满足$\\theta_{1}+\\theta_{2}=90°$，$n=\\tan\\theta_{1}$；几何关系$\\tan\\theta_{1}=\\frac{8\\ \\mathrm{cm}}{h}$，故$n=\\frac{8}{h}$（$h$以$\\mathrm{cm}$计）。$h=6$时$n=\\frac{4}{3}$，选B；其余代入均不符。原答案一致，独立复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射光路作图与角度计算",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M85 45 V205 H335 V45 M85 105 H335\"/><path d=\"M120 55 L210 105 L300 55 M210 105 L265 185\"/><path d=\"M210 35 V205\" stroke-dasharray=\"5 4\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">容器宽16cm，中心入射</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">反射光点距液面h</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M85 45 V205 H335 V45 M85 105 H335\"/><path d=\"M120 55 L210 105 L300 55 M210 105 L265 185\"/><path d=\"M210 35 V205\" stroke-dasharray=\"5 4\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">容器宽16cm，中心入射</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">反射光点距液面h</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-06",
+   "no": "6",
+   "options": [
+    "A.若$h=4\\ \\mathrm{cm}$，则$n=\\sqrt{3}$",
+    "B.若$h=6\\ \\mathrm{cm}$，则$n=\\frac{4}{3}$",
+    "C.若$n=\\frac{5}{4}$，则$h=10\\ \\mathrm{cm}$",
+    "D.若$n=\\frac{3}{2}$，则$h=5\\ \\mathrm{cm}$"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（2024·重庆卷·5）某同学设计了一种测量液体折射率的方案。容器过中心轴线的剖面图如图所示，其宽度为$16\\ \\mathrm{cm}$，让单色光在此剖面内从空气入射到液体表面的中心。调整入射角，当反射光与折射光垂直时，测出竖直器壁上的反射光点与液体表面的距离$h$，就能得到液体的折射率$n$。忽略器壁厚度，由该方案可知（　）",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "入射角相同，$\\beta_{1}<\\beta_{2}$，由$n=\\frac{\\sin\\theta}{\\sin\\beta}$得$n_{甲}>n_{乙}$，甲浓度大、光速小、临界角小，选A。原答案一致，独立复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射光路作图与角度计算",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"95\" y=\"60\" width=\"235\" height=\"130\"/><path d=\"M45 45 L170 60 L235 145 L350 205\"/><path d=\"M170 60 V205\" stroke-dasharray=\"5 4\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">甲、乙溶液，折射角β1&lt;β2</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"95\" y=\"60\" width=\"235\" height=\"130\"/><path d=\"M45 45 L170 60 L235 145 L350 205\"/><path d=\"M170 60 V205\" stroke-dasharray=\"5 4\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">甲、乙溶液，折射角β1&lt;β2</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-07",
+   "no": "7",
+   "options": [
+    "A.光在甲中折射率大",
+    "B.甲的NaCl浓度小",
+    "C.光在甲中速度大",
+    "D.甲的临界角大"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2024·江苏卷·6)现有一光线以相同的入射角θ，打在不同浓度NaCl的两杯溶液中，折射光线如图所示($\\beta_{1}$<$\\beta_{2}$)，已知折射率随浓度增大而变大。则( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "由折射定律$\\sin i=n\\sin r$，得$n=\\frac{\\sin i}{\\sin r}$。原答案一致，独立复算一致。",
+   "answer": "$\\frac{\\sin i}{\\sin r}$",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射光路作图与角度计算",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"95\" y=\"60\" width=\"235\" height=\"130\"/><path d=\"M45 45 L170 60 L235 145 L350 205\"/><path d=\"M170 60 V205\" stroke-dasharray=\"5 4\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">平行玻璃砖，入射角i折射角r</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"95\" y=\"60\" width=\"235\" height=\"130\"/><path d=\"M45 45 L170 60 L235 145 L350 205\"/><path d=\"M170 60 V205\" stroke-dasharray=\"5 4\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">平行玻璃砖，入射角i折射角r</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-08",
+   "no": "8",
+   "options": [],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2024·北京卷·15)某同学测量玻璃的折射率，作出了如图所示的光路图，测出了入射角i和折射角r，则此玻璃的折射率n= 。",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "折射光与内壁相切，折射角正弦等于内外半径之比$\\frac{1}{3}$，故$n=\\frac{\\sin30°}{\\frac{1}{3}}=1.5$，选B。原答案一致，独立复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射光路作图与角度计算",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"115\" r=\"78\"/><path d=\"M210 20 V210 M115 115 H305\" stroke-dasharray=\"5 4\"/><path d=\"M120 30 L185 62 L255 175 L300 215\"/><path d=\"M185 62 l-12 -2 l6 10 M255 175 l-12 0 l7 9\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">空心球，内半径与外半径比1比3</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">30°入射，折射光与内壁相切</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"115\" r=\"78\"/><path d=\"M210 20 V210 M115 115 H305\" stroke-dasharray=\"5 4\"/><path d=\"M120 30 L185 62 L255 175 L300 215\"/><path d=\"M185 62 l-12 -2 l6 10 M255 175 l-12 0 l7 9\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">空心球，内半径与外半径比1比3</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">30°入射，折射光与内壁相切</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-09",
+   "no": "9",
+   "options": [
+    "A.$\\sqrt{2}$",
+    "B.1.5",
+    "C.$\\sqrt{3}$",
+    "D.2"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2022·海南卷·3)如图为一用透明材料做成的中心是空的球，其中空心部分半径与球的半径之比为1:3。当细光束以$30°$的入射角射入球中，其折射光线刚好与内壁相切，则该透明材料的折射率为( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "反射光$b$转角等于入射光转角$\\Delta\\theta$；折射角增量由$\\frac{\\sin\\alpha}{\\sin\\beta}=n>1$微分可知小于$\\Delta\\theta$，故$c$逆时针转角小于$\\Delta\\theta$，$d$转角同样小于$\\Delta\\theta$，$b$、$c$夹角减小量小于$2\\Delta\\theta$，选B。原答案一致，独立复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射光路作图与角度计算",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M90 180 H330 M90 180 A120 120 0 0 1 330 180\"/><path d=\"M120 240 L210 180 L285 95 L320 60\"/><circle cx=\"210\" cy=\"180\" r=\"3\" fill=\"#111\"/><text x=\"210\" y=\"205\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">半圆玻璃砖圆心O</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">a入射，b反射，c、d出射</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M90 180 H330 M90 180 A120 120 0 0 1 330 180\"/><path d=\"M120 240 L210 180 L285 95 L320 60\"/><circle cx=\"210\" cy=\"180\" r=\"3\" fill=\"#111\"/><text x=\"210\" y=\"205\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">半圆玻璃砖圆心O</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">a入射，b反射，c、d出射</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-10",
+   "no": "10",
+   "options": [
+    "A.光束b顺时针旋转角度小于$Δθ$",
+    "B.光束c逆时针旋转角度小于$Δθ$",
+    "C.光束d顺时针旋转角度大于$Δθ$",
+    "D.光束b、c之间的夹角减小了$2Δθ$"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2022·浙江1月选考·11)如图所示，用激光笔照射半圆形玻璃砖圆心O点，发现有a、b、c、d四条细光束，其中d是光经折射和反射形成的。当入射光束a绕O点逆时针方向转过小角度$Δθ$时，b、c、d也会随之转动，则( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "折射率随高度降低而增大，太阳光进入更密的空气不断向法线偏折，轨迹向下弯曲且弯向地面一侧，图A符合，选A。原答案一致，独立复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射光路作图与角度计算",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"35\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"130\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"225\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"320\" y=\"45\" width=\"80\" height=\"140\"/><text x=\"75\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"170\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><text x=\"265\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C</text><text x=\"360\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">D</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">A向法线弯折，B反向弯折</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">C、D弯折方向不符</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"35\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"130\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"225\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"320\" y=\"45\" width=\"80\" height=\"140\"/><text x=\"75\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"170\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><text x=\"265\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C</text><text x=\"360\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">D</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">A向法线弯折，B反向弯折</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">C、D弯折方向不符</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-11",
+   "no": "11",
+   "options": [
+    "A.光线不断向法线偏折",
+    "B.光线不断远离法线偏折",
+    "C.光线弯折方向与折射率变化不符",
+    "D.光线弯折方向与折射率变化不符"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（2023·江苏卷·5）地球表面附近空气的折射率随高度降低而增大，太阳光斜射向地面的过程中会发生弯曲。下列光路图中能描述该现象的是（　）图中A为光线不断向法线偏折，B为不断远离法线，C、D为弯折方向与折射率变化不符。",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "可视角度$60°$时最大折射角$30°$，介质内入射角满足$\\sin i=\\frac{\\sin30°}{2}=\\frac{1}{4}$，且$\\sin i=\\frac{\\frac{L}{2}}{\\sqrt{d^{2}+\\left(\\frac{L}{2}\\right)^{2}}}$，解得$d=\\sqrt{2.4}\\ \\mathrm{mm}\\approx1.55\\ \\mathrm{mm}$。可视角度$180°$时临界入射角$30°$，最远发光点距屏障$d\\tan30°$，像素宽度最小$x=2\\left(\\frac{\\sqrt{3}}{3}-0.4\\right)\\ \\mathrm{mm}\\approx0.35\\ \\mathrm{mm}$。原答案一致，独立复算一致。",
+   "answer": "①$1.55\\ \\mathrm{mm}$；②$0.35\\ \\mathrm{mm}$",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射光路作图与角度计算",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"95\" y=\"60\" width=\"235\" height=\"130\"/><path d=\"M45 45 L170 60 L235 145 L350 205\"/><path d=\"M170 60 V205\" stroke-dasharray=\"5 4\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">防窥屏屏障间隙L</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">像素在相邻屏障正中间</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"95\" y=\"60\" width=\"235\" height=\"130\"/><path d=\"M45 45 L170 60 L235 145 L350 205\"/><path d=\"M170 60 V205\" stroke-dasharray=\"5 4\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">防窥屏屏障间隙L</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">像素在相邻屏障正中间</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2022·湖南卷·6)如图，某种防窥屏由透明介质和对光完全吸收的屏障构成，其中屏障垂直于屏幕平行排列，可实现对像素单元可视角度θ的控制(可视角度θ定义为某像素单元发出的光在图示平面内折射到空气后最大折射角的2倍)．透明介质的折射率n＝2，屏障间隙L＝0.8 mm.发光像素单元紧贴屏下，位于相邻两屏障的正中间．不考虑光的衍射．  ①若把发光像素单元视为点光源，要求可视角度θ控制为60°，求屏障的高度d； ②若屏障高度d＝1.0 mm，且发光像素单元的宽度不能忽略，求像素单元宽度x最小为多少时，其可视角度θ刚好被扩为180°(只要看到像素单元的任意一点，即视为能看到该像素单元)．",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "计算",
+   "year": 2025
+  },
+  {
+   "analysis": "等腰直角棱镜内两次反射使出射方向相对入射方向转过$90°$，与入射角$\\theta$及折射率无关，$\\alpha=90°$，选A。原答案一致，独立复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射光路作图与角度计算",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M210 30 L110 200 H320 Z\"/><path d=\"M55 75 L165 105 L255 125 L340 180\"/><path d=\"M165 105 l-12 -4 l5 11 M340 180 l-13 -1 l7 10\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">等腰直角棱镜，斜边镀银</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">AB入射，AC出射</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M210 30 L110 200 H320 Z\"/><path d=\"M55 75 L165 105 L255 125 L340 180\"/><path d=\"M165 105 l-12 -4 l5 11 M340 180 l-13 -1 l7 10\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">等腰直角棱镜，斜边镀银</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">AB入射，AC出射</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-17",
+   "no": "17",
+   "options": [
+    "A.等于$90°$",
+    "B.大于$90°$",
+    "C.小于$90°$",
+    "D.与棱镜的折射率有关"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2023·浙江1月选考·13)如图所示为一斜边镀银的等腰直角棱镜的截面图。一细黄光束从直角边$AB$以角度$θ$入射，依次经$AC$和$BC$两次反射，从直角边$AC$出射。出射光线相对于入射光线偏转了$α$角，则$α$( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "入射角$45°$，$\\sin r=\\frac{\\sin45°}{\\sqrt{2}}=\\frac{1}{2}$，$r=30°$。由几何相似关系$\\frac{BM}{l}=\\frac{\\sqrt{3}}{3}$，故$MA=l-BM=\\frac{3-\\sqrt{3}}{3}l$。原答案一致，独立复算一致。",
+   "answer": "$\\frac{3-\\sqrt{3}}{3}l$",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射光路作图与角度计算",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M210 30 L110 200 H320 Z\"/><path d=\"M55 75 L165 105 L255 125 L340 180\"/><path d=\"M165 105 l-12 -4 l5 11 M340 180 l-13 -1 l7 10\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">等腰直角棱镜，BC镀反射膜</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">M点垂直BC方向入射</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M210 30 L110 200 H320 Z\"/><path d=\"M55 75 L165 105 L255 125 L340 180\"/><path d=\"M165 105 l-12 -4 l5 11 M340 180 l-13 -1 l7 10\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">等腰直角棱镜，BC镀反射膜</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">M点垂直BC方向入射</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2023·全国乙卷·34)如图，一折射率为$\\sqrt{2}$的棱镜的横截面为等腰直角三角形△ABC，AB＝AC＝l，BC边所在底面上镀有一层反射膜。一细光束沿垂直于BC方向经AB边上的M点射入棱镜，若这束光被BC边反射后恰好射向顶点A，求M点到A点的距离。",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "计算",
+   "year": 2025
+  },
+  {
+   "analysis": "$a$、$b$夹角$90°$得入射角$45°$；$O$、$P$、$Q$等间隔，折射角$30°$，$n=\\frac{\\sin45°}{\\sin30°}=\\sqrt{2}$，速度为$\\frac{\\sqrt{2}}{2}c$。各界面都有反射损失，$c$强度小于$OP$光强度，选D。原答案一致，独立复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射光路作图与角度计算",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"115\" r=\"78\"/><path d=\"M210 20 V210 M115 115 H305\" stroke-dasharray=\"5 4\"/><path d=\"M120 30 L185 62 L255 175 L300 215\"/><path d=\"M185 62 l-12 -2 l6 10 M255 175 l-12 0 l7 9\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">光盘边缘O、P、Q等间隔</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">a入射，b反射，c、d出射</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"115\" r=\"78\"/><path d=\"M210 20 V210 M115 115 H305\" stroke-dasharray=\"5 4\"/><path d=\"M120 30 L185 62 L255 175 L300 215\"/><path d=\"M185 62 l-12 -2 l6 10 M255 175 l-12 0 l7 9\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">光盘边缘O、P、Q等间隔</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">a入射，b反射，c、d出射</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-20",
+   "no": "20",
+   "options": [
+    "A.光盘材料的折射率n＝2",
+    "B.光在光盘内的速度为真空中光速的三分之二",
+    "C.光束b、c和d的强度之和等于光束a的强度",
+    "D.光束c的强度小于O点处折射光束OP的强度"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2021·浙江6月选考·12)用激光笔照射透明塑料制成的光盘边缘时观察到的现象如图所示．入射点O和两出射点P、Q恰好位于光盘边缘等间隔的三点处，空气中的四条细光束分别为入射光束a、反射光束b、出射光束c和d、已知光束a和b间的夹角为90°，则( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "亮点出现与消失对应两次临界，转角$2\\theta=\\omega\\Delta t$；临界条件与溶液到隔板折射联立得$n_{x}=\\frac{1}{\\sin\\theta}=\\frac{1}{\\sin\\left(\\frac{\\omega\\Delta t}{2}\\right)}$，选A。原答案一致，独立复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"115\" r=\"78\"/><path d=\"M210 20 V210 M115 115 H305\" stroke-dasharray=\"5 4\"/><path d=\"M120 30 L185 62 L255 175 L300 215\"/><path d=\"M185 62 l-12 -2 l6 10 M255 175 l-12 0 l7 9\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">俯视图：溶液与空气各半</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">隔板过圆心，逆时针转动</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"115\" r=\"78\"/><path d=\"M210 20 V210 M115 115 H305\" stroke-dasharray=\"5 4\"/><path d=\"M120 30 L185 62 L255 175 L300 215\"/><path d=\"M185 62 l-12 -2 l6 10 M255 175 l-12 0 l7 9\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">俯视图：溶液与空气各半</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">隔板过圆心，逆时针转动</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-21",
+   "no": "21",
+   "options": [
+    "A.$\\frac{1}{\\sin(\\frac{ωΔt}{2})}$",
+    "B.$\\frac{1}{\\sin(\\frac{π-ωΔt}{2})}$",
+    "C.$\\frac{n}{\\sin(\\frac{ωΔt}{2})}$",
+    "D.$\\frac{n}{\\sin(\\frac{π-ωΔt}{2})}$"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（2025·浙江1月选考·10）测量透明溶液折射率的装置如图甲所示。在转盘上共轴放置一圆柱形容器，容器被透明隔板平分为两部分，一半充满待测溶液，另一半是空气。一束激光从左侧沿直径方向入射，右侧放置足够大的观测屏。在某次实验中，容器从图乙(俯视图)所示位置开始逆时针匀速旋转，此时观测屏上无亮点；随着继续转动，亮点突然出现，并开始计时，经Δt后亮点消失。已知转盘转动角速度为ω，空气折射率为1，隔板折射率为n，则待测溶液折射率$n_{x}$为(光从折射率$n_{1}$的介质射入折射率$n_{2}$的介质，入射角与折射角分别为$\\theta_{1}$与$\\theta_{2}$，有$\\frac{\\sin θ_{1}}{\\sin θ_{2}}$=$\\frac{n_{2}}{n_{1}}$)( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "垂直$OP$入射后在$PQ$面入射角为$60°$且恰好全反射，$\\sin60°=\\frac{1}{n}$，$n=\\frac{2\\sqrt{3}}{3}$，选C。原答案一致，独立复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M210 30 L110 200 H320 Z\"/><path d=\"M55 75 L165 105 L255 125 L340 180\"/><path d=\"M165 105 l-12 -4 l5 11 M340 180 l-13 -1 l7 10\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">正三角形OPQ</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">垂直OP入射，PQ面全反射</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M210 30 L110 200 H320 Z\"/><path d=\"M55 75 L165 105 L255 125 L340 180\"/><path d=\"M165 105 l-12 -4 l5 11 M340 180 l-13 -1 l7 10\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">正三角形OPQ</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">垂直OP入射，PQ面全反射</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-28",
+   "no": "28",
+   "options": [
+    "A.$\\sqrt{2}$",
+    "B.$\\sqrt{3}$",
+    "C.$\\frac{2\\sqrt{3}}{3}$",
+    "D.2"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2024·海南卷·4)一正三角形OPQ玻璃砖，某束光线垂直从OP射入，恰好在PQ界面发生全反射，则玻璃砖的折射率为( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "方格纸上半径为6格，激光高出圆心5格，出射点入射角满足$\\sin C=\\frac{5}{6}$，故$n=\\frac{6}{5}=1.2$，选A。原答案一致，独立复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M90 70 H330 M90 70 A120 120 0 0 0 330 70\"/><path d=\"M60 150 H150 L270 95 L330 55\"/><circle cx=\"210\" cy=\"70\" r=\"3\" fill=\"#111\"/><text x=\"210\" y=\"60\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">方格纸上半圆透明砖</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">激光垂直AC面入射</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M90 70 H330 M90 70 A120 120 0 0 0 330 70\"/><path d=\"M60 150 H150 L270 95 L330 55\"/><circle cx=\"210\" cy=\"70\" r=\"3\" fill=\"#111\"/><text x=\"210\" y=\"60\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">方格纸上半圆透明砖</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">激光垂直AC面入射</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-29",
+   "no": "29",
+   "options": [
+    "A.1.2",
+    "B.1.4",
+    "C.1.6",
+    "D.1.8"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2021·江苏卷·7)某种材料制成的半圆形透明砖平放在方格纸上，将激光束垂直于$AC$面射入，可以看到光束从圆弧面$ABC$出射，沿AC方向缓慢平移该砖，在如图所示位置时，出射光束恰好消失，该材料的折射率为( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "临界光线满足$\\sin C_{红}=\\frac{1}{n_{红}}=\\frac{h_{红}}{\\sqrt{R^{2}+h_{红}^{2}}}$，蓝光同理，联立得$h_{蓝}=\\sqrt{\\frac{n_{红}^{2}-1}{n_{蓝}^{2}-1}}h_{红}$。$n_{蓝}>n_{红}$得$h_{蓝}<h_{红}$，蓝灯在红灯上方。原答案一致，独立复算一致。",
+   "answer": "①$\\sqrt{\\frac{n_{红}^{2}-1}{n_{蓝}^{2}-1}}h_{红}$；②蓝灯在红灯上方",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"115\" r=\"78\"/><path d=\"M210 20 V210 M115 115 H305\" stroke-dasharray=\"5 4\"/><path d=\"M120 30 L185 62 L255 175 L300 215\"/><path d=\"M185 62 l-12 -2 l6 10 M255 175 l-12 0 l7 9\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">均质球半露水面</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">红灯在竖直中心轴上</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"115\" r=\"78\"/><path d=\"M210 20 V210 M115 115 H305\" stroke-dasharray=\"5 4\"/><path d=\"M120 30 L185 62 L255 175 L300 215\"/><path d=\"M185 62 l-12 -2 l6 10 M255 175 l-12 0 l7 9\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">均质球半露水面</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">红灯在竖直中心轴上</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-31",
+   "no": "31",
+   "options": [],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2022·重庆卷·16(2))如图所示，水面上有一透明均质球，上半球露出水面，下半球内竖直中心轴上有红、蓝两种单色灯(可视为点光源)，均质球对两种色光的折射率分别为n红和n蓝。为使从光源照射到上半球面的光，都能发生折射(不考虑光线在球内反射后的折射)，若红灯到水面的最大距离为h红，  ①求蓝灯到水面的最大距离； ②两灯都装在各自到水面的最大距离处，蓝灯在红灯的上方还是下方？为什么？",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "计算",
+   "year": 2025
+  },
+  {
+   "analysis": "$a$光偏折小，折射率小、频率小；由$\\sin C=\\frac{1}{n}$，临界角大，选C。原答案一致，独立复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M55 75 H365 M55 165 H365\"/><path d=\"M70 75 L170 165 L270 75 L360 150\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">光导纤维内a、b两束光</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">a偏折较小</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M55 75 H365 M55 165 H365\"/><path d=\"M70 75 L170 165 L270 75 L360 150\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">光导纤维内a、b两束光</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">a偏折较小</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-33",
+   "no": "33",
+   "options": [
+    "A.频率小，发生全反射的临界角小",
+    "B.频率大，发生全反射的临界角小",
+    "C.频率小，发生全反射的临界角大",
+    "D.频率大，发生全反射的临界角大"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2021·辽宁卷·4)一束复色光从空气射入光导纤维后分成a、b两束单色光，光路如图所示，比较内芯中的a、b两束光，a光的( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "光束与竖直成$45°$时在液面恰好全反射，临界角$45°$，$n=\\frac{1}{\\sin45°}=\\sqrt{2}$，$v=\\frac{c}{n}=\\frac{\\sqrt{2}}{2}c$。原答案一致，独立复算一致。",
+   "answer": "$n=\\sqrt{2}$，$v=\\frac{\\sqrt{2}}{2}c$",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"115\" r=\"78\"/><path d=\"M210 20 V210 M115 115 H305\" stroke-dasharray=\"5 4\"/><path d=\"M120 30 L185 62 L255 175 L300 215\"/><path d=\"M185 62 l-12 -2 l6 10 M255 175 l-12 0 l7 9\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">圆柱罐半装液体</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">激光指向圆心O，45°临界</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"115\" r=\"78\"/><path d=\"M210 20 V210 M115 115 H305\" stroke-dasharray=\"5 4\"/><path d=\"M120 30 L185 62 L255 175 L300 215\"/><path d=\"M185 62 l-12 -2 l6 10 M255 175 l-12 0 l7 9\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">圆柱罐半装液体</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">激光指向圆心O，45°临界</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-34",
+   "no": "34",
+   "options": [],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2022·广东卷·16)一个水平放置的圆柱形罐体内装了一半的透明液体，液体上方是空气，其截面如图所示．一激光器从罐体底部P点沿着罐体的内壁向上移动，它所发出的光束始终指向圆心O点．当光束与竖直方向成45°角时，恰好观察不到从液体表面射向空气的折射光束．已知光在空气中的传播速度为c，求液体的折射率n和激光在液体中的传播速度v.",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "计算",
+   "year": 2025
+  },
+  {
+   "analysis": "$\\alpha=45°$时光线在$AB$边入射角$60°$，折射角正弦$\\frac{\\sin60°}{\\sqrt{2}}=\\frac{\\sqrt{6}}{4}$。$BC$边临界角$45°$，刚好全反射时由几何关系得$AB$边折射角$30°$、入射角$45°$，进而$\\alpha=60°$。原答案一致，独立复算一致。",
+   "answer": "(1)$\\frac{\\sqrt{6}}{4}$；(2)$60°$",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M210 30 L110 200 H320 Z\"/><path d=\"M55 75 L165 105 L255 125 L340 180\"/><path d=\"M165 105 l-12 -4 l5 11 M340 180 l-13 -1 l7 10\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">三棱镜AC贴平面镜，角C为30°</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">镜面O点入射角α</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M210 30 L110 200 H320 Z\"/><path d=\"M55 75 L165 105 L255 125 L340 180\"/><path d=\"M165 105 l-12 -4 l5 11 M340 180 l-13 -1 l7 10\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">三棱镜AC贴平面镜，角C为30°</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">镜面O点入射角α</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-35",
+   "no": "35",
+   "options": [],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2025·湖北卷·13)如图所示，三角形ABC是三棱镜的横截面，AC＝BC，∠C＝30°，三棱镜放在平面镜上，AC边紧贴镜面。在纸面内，一光线入射到镜面O点，入射角为α，O点离A点足够近。已知三棱镜的折射率为$\\sqrt{2}$。  (1)当α＝45°时，求光线从AB边射入棱镜时折射角的正弦值； (2)若光线从AB边折射后直接到达BC边，并在BC边刚好发生全反射，求此时的α值。",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "计算",
+   "year": 2025
+  },
+  {
+   "analysis": "折射光$AB$与法线成$45°$，入射角$\\theta>45°$，$n=\\frac{\\sin\\theta}{\\sin45°}<\\sqrt{2}$，A、B错误。增大$\\theta$时弧$BC$上入射角减小不全反射；减小$\\theta$时弧$AB$上入射角增大，可能全反射，选D。原答案一致，独立复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M90 70 H330 M90 70 A120 120 0 0 0 330 70\"/><path d=\"M60 150 H150 L270 95 L330 55\"/><circle cx=\"210\" cy=\"70\" r=\"3\" fill=\"#111\"/><text x=\"210\" y=\"60\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">半圆柱直径AC，B为弧中点</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">A点入射，B点出射</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M90 70 H330 M90 70 A120 120 0 0 0 330 70\"/><path d=\"M60 150 H150 L270 95 L330 55\"/><circle cx=\"210\" cy=\"70\" r=\"3\" fill=\"#111\"/><text x=\"210\" y=\"60\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">半圆柱直径AC，B为弧中点</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">A点入射，B点出射</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-36",
+   "no": "36",
+   "options": [
+    "A.入射角θ小于45°",
+    "B.该介质折射率大于$\\sqrt{2}$",
+    "C.增大入射角，该单色光在弧$BC$上可能发生全反射",
+    "D.减小入射角，该单色光在弧$AB$上可能发生全反射"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2025·湖南卷·3)如图，ABC为半圆柱体透明介质的横截面，AC为直径，B为弧ABC的中点。真空中一束单色光从AC边射入介质，入射点为A点，折射光直接由B点出射。不考虑光的多次反射，下列说法正确的是( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "临界角$\\sin C=\\frac{1}{\\sqrt{3}}$。光线在圆弧面入射角$\\alpha$、折射角$\\beta$满足$\\alpha=\\beta+C$且$\\frac{\\sin\\alpha}{\\sin\\beta}=\\sqrt{3}$，解得$\\frac{h}{R}=\\sin\\alpha=\\frac{\\sqrt{2+\\sqrt{2}}}{2}$。原答案一致，独立复算一致。",
+   "answer": "$\\frac{\\sqrt{2+\\sqrt{2}}}{2}$",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M110 45 V195 L330 150 A150 150 0 0 0 110 45\"/><path d=\"M110 45 L255 105 M110 45 L300 150\"/><text x=\"100\" y=\"40\" fill=\"#111\" stroke=\"none\">A</text><text x=\"95\" y=\"210\" fill=\"#111\" stroke=\"none\">O</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">四分之一圆玻璃柱</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">平行AB光线从圆弧入射</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M110 45 V195 L330 150 A150 150 0 0 0 110 45\"/><path d=\"M110 45 L255 105 M110 45 L300 150\"/><text x=\"100\" y=\"40\" fill=\"#111\" stroke=\"none\">A</text><text x=\"95\" y=\"210\" fill=\"#111\" stroke=\"none\">O</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">四分之一圆玻璃柱</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">平行AB光线从圆弧入射</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-39",
+   "no": "39",
+   "options": [],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2024·全国甲卷·34)(2)一玻璃柱的折射率n＝$\\sqrt{3}$，其横截面为四分之一圆，圆的半径为R，如图所示。截面所在平面内，一束与AB边平行的光线从圆弧入射。入射光线与AB边的距离由小变大，距离为h时，光线进入柱体后射到BC边恰好发生全反射。求此时h与R的比值。",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "计算",
+   "year": 2025
+  },
+  {
+   "analysis": "$MQ$面折射角$30°$，光线到达$MN$面入射角$60°$，大于临界角$45°$，不能从$MN$射出；反射后到达$NP$面入射角$30°$可射出，选C。原答案一致，独立复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"95\" y=\"60\" width=\"235\" height=\"130\"/><path d=\"M45 45 L170 60 L235 145 L350 205\"/><path d=\"M170 60 V205\" stroke-dasharray=\"5 4\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">矩形MNPQ，O为MQ中点</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">45°入射</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"95\" y=\"60\" width=\"235\" height=\"130\"/><path d=\"M45 45 L170 60 L235 145 L350 205\"/><path d=\"M170 60 V205\" stroke-dasharray=\"5 4\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">矩形MNPQ，O为MQ中点</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">45°入射</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-46",
+   "no": "46",
+   "options": [
+    "A.在$MQ$边的折射角为$60°$",
+    "B.在$MN$边的入射角为$45°$",
+    "C.不能从$MN$边射出",
+    "D.不能从$NP$边射出"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2021·海南卷·6)如图，长方体玻璃砖的横截面为矩形$MNPQ$，$MN=2NP$，其折射率为$\\sqrt{2}$。一束单色光在纸面内以$α=45°$的入射角从空气射向$MQ$边的中点O，则该束单色光( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "玻璃折射率$n=\\frac{\\sin\\beta}{\\sin\\alpha}$，临界角满足$\\sin\\theta=\\frac{1}{n}=\\frac{\\sin\\alpha}{\\sin\\beta}$。原答案一致，独立复算一致。",
+   "answer": "$\\sin\\theta=\\frac{\\sin\\alpha}{\\sin\\beta}$",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"95\" y=\"60\" width=\"235\" height=\"130\"/><path d=\"M45 45 L170 60 L235 145 L350 205\"/><path d=\"M170 60 V205\" stroke-dasharray=\"5 4\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">挡风玻璃，P为光源</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">M点折射，N点全反射到Q</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"95\" y=\"60\" width=\"235\" height=\"130\"/><path d=\"M45 45 L170 60 L235 145 L350 205\"/><path d=\"M170 60 V205\" stroke-dasharray=\"5 4\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">挡风玻璃，P为光源</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">M点折射，N点全反射到Q</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-47",
+   "no": "47",
+   "options": [],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2021·广东卷·16)如图所示，一种光学传感器是通过接收器Q接收到光的强度变化而触发工作的．光从挡风玻璃内侧P点射向外侧M点再折射到空气中，测得入射角为α，折射角为β；光从P点射向外侧N点，刚好发生全反射并被Q接收，求光从玻璃射向空气时临界角θ的正弦值表达式．",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "计算",
+   "year": 2025
+  },
+  {
+   "analysis": "光与表面成$45°$即入射角$45°$。最终进入能量为$(1-k^{2})$倍要求在第二界面全反射，设折射角$\\beta$，$\\sin\\beta=\\frac{\\sin45°}{n}$且$\\cos\\beta\\ge\\frac{1}{n}$，解得$n\\ge\\frac{\\sqrt{6}}{2}$，选A。原答案一致，独立复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 195 L350 195 L350 70 Z\"/><path d=\"M180 195 V120 L285 70\"/><circle cx=\"180\" cy=\"195\" r=\"4\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">锯齿形材料表面</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">光与表面成45°入射</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 195 L350 195 L350 70 Z\"/><path d=\"M180 195 V120 L285 70\"/><circle cx=\"180\" cy=\"195\" r=\"4\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">锯齿形材料表面</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">光与表面成45°入射</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-48",
+   "no": "48",
+   "options": [
+    "A.$\\frac{\\sqrt{6}}{2}$",
+    "B.$\\sqrt{2}$",
+    "C.1.5",
+    "D.2"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2020·浙江1月选考·12)如图所示，一束光与某材料表面成45°角入射，每次反射的光能量为入射光能量的k倍$(0<k<1)$。若这束光最终进入材料的能量为入射光能量的$(1-k^{2})$倍，则该材料折射率至少为( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "临界角$\\sin C=\\frac{3}{4}$，$\\tan C=\\frac{3}{\\sqrt{7}}$，每条灯带在水面透光圆半径$R=h\\tan C=0.3\\ \\mathrm{m}$。三角形内切圆半径约$0.26\\ \\mathrm{m}$，小于$R$，中央无空缺，阴影形状为图C，选C。原答案一致，独立复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"35\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"130\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"225\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"320\" y=\"45\" width=\"80\" height=\"140\"/><text x=\"75\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"170\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><text x=\"265\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C</text><text x=\"360\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">D</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">A完整三角形，B中央小空缺</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">C无空缺，D空缺较大</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"35\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"130\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"225\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"320\" y=\"45\" width=\"80\" height=\"140\"/><text x=\"75\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"170\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><text x=\"265\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C</text><text x=\"360\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">D</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">A完整三角形，B中央小空缺</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">C无空缺，D空缺较大</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-49",
+   "no": "49",
+   "options": [
+    "A.完整三角形阴影",
+    "B.中央有小三角形空缺",
+    "C.中央无空缺、边缘外扩",
+    "D.中央空缺较大"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（2023·浙江6月选考·13）在水池底部水平放置三条细灯带构成的等腰直角三角形发光体，直角边的长度为$0.9\\ \\mathrm{m}$，水的折射率$n=\\frac{4}{3}$，细灯带到水面的距离$h=\\frac{\\sqrt{7}}{10}\\ \\mathrm{m}$，则有光射出的水面形状（用阴影表示）为（　）图中A为完整三角形，B为中央有小三角形空缺，C为中央无空缺且边缘外扩，D为中央空缺较大。",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "出射光与直径平行，几何得入射角$60°$、折射角$30°$，$n=\\frac{\\sin60°}{\\sin30°}=\\sqrt{3}$。多次全反射回到$S$最短路程为内接正方形周长$4\\sqrt{2}R$，速度$\\frac{c}{\\sqrt{3}}$，最短时间$\\frac{4\\sqrt{6}R}{c}$。原答案一致，独立复算一致。",
+   "answer": "(ⅰ)$\\sqrt{3}$；(ⅱ)$\\frac{4\\sqrt{6}R}{c}$",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"115\" r=\"78\"/><path d=\"M210 20 V210 M115 115 H305\" stroke-dasharray=\"5 4\"/><path d=\"M120 30 L185 62 L255 175 L300 215\"/><path d=\"M185 62 l-12 -2 l6 10 M255 175 l-12 0 l7 9\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">玻璃球半径R，S在球面内侧</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">AB与直径SC平行</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"115\" r=\"78\"/><path d=\"M210 20 V210 M115 115 H305\" stroke-dasharray=\"5 4\"/><path d=\"M120 30 L185 62 L255 175 L300 215\"/><path d=\"M185 62 l-12 -2 l6 10 M255 175 l-12 0 l7 9\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">玻璃球半径R，S在球面内侧</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">AB与直径SC平行</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-51",
+   "no": "51",
+   "options": [],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2022·河北卷·16)如图，一个半径为R的玻璃球，O点为球心．球面内侧单色点光源S发出的一束光在A点射出，出射光线AB与球直径SC平行，θ＝30°.光在真空中的传播速度为c.求：  (ⅰ)玻璃的折射率； (ⅱ)从S发出的光线经多次全反射回到S点的最短时间．",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "计算",
+   "year": 2025
+  },
+  {
+   "analysis": "全反射要求内芯折射率比外套大。$\\sin43°=\\frac{1}{n}$，$n=\\frac{1}{0.68}\\approx1.5$。原答案一致，独立复算一致。",
+   "answer": "大；1.5",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M55 75 H365 M55 165 H365\"/><path d=\"M70 75 L170 165 L270 75 L360 150\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">光纤内芯与外套</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">内芯临界角43°</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M55 75 H365 M55 165 H365\"/><path d=\"M70 75 L170 165 L270 75 L360 150\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">光纤内芯与外套</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">内芯临界角43°</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-54",
+   "no": "54",
+   "options": [],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2020·江苏卷·13) 我国的光纤通信技术处于世界领先水平．光纤内芯(内层玻璃)的折射率比外套(外层玻璃)的________(选填“大”或“小”)．某种光纤的内芯在空气中全反射的临界角为43°，则该内芯的折射率为________．(取\\sin 43°＝0.68，\\cos 43°＝0.73，结果保留2位有效数字)",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "$\\theta=60°$恰好全反射，$\\sin60°=\\frac{1}{n}$，$n=\\frac{2\\sqrt{3}}{3}$。$\\theta=30°$时折射角满足$\\sin r=n\\sin30°$，$\\tan r=\\frac{1}{\\sqrt{2}}$，且$\\tan r=\\frac{h-\\frac{R}{2}}{d}$，得$d=\\sqrt{2}\\left(h-\\frac{R}{2}\\right)$。原答案一致，独立复算一致。",
+   "answer": "①$\\frac{2\\sqrt{3}}{3}$；②$d=\\sqrt{2}\\left(h-\\frac{R}{2}\\right)$",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M90 70 H330 M90 70 A120 120 0 0 0 330 70\"/><path d=\"M60 150 H150 L270 95 L330 55\"/><circle cx=\"210\" cy=\"70\" r=\"3\" fill=\"#111\"/><text x=\"210\" y=\"60\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">两半圆柱A、B正对错开</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">圆心入射角θ</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M90 70 H330 M90 70 A120 120 0 0 0 330 70\"/><path d=\"M60 150 H150 L270 95 L330 55\"/><circle cx=\"210\" cy=\"70\" r=\"3\" fill=\"#111\"/><text x=\"210\" y=\"60\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">两半圆柱A、B正对错开</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">圆心入射角θ</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-55",
+   "no": "55",
+   "options": [],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2021河北卷·16)将两块半径均为R、完全相同的透明半圆柱体A、B正对放置，圆心上下错开一定距离，如图所示，用一束单色光沿半径照射半圆柱体A，设圆心处入射角为θ，当θ＝60°时，A右侧恰好无光线射出；当θ＝30°时，有光线沿B的半径射出，射出位置与A的圆心相比下移h，不考虑多次反射，求：  ①半圆柱体对该单色光的折射率； ②两个半圆柱体之间的距离d.",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "计算",
+   "year": 2025
+  },
+  {
+   "analysis": "斜面入射角为$\\theta$，两种光都能射出须$\\theta$小于较小临界角，$n_{1}=\\sqrt{2}$临界角$45°$，故$0<\\theta<45°$。$\\theta=37°$时两光在空气中路程差由四段斜面间路程计算，$\\Delta L=14.4\\ \\mathrm{mm}$。原答案一致，独立复算一致。",
+   "answer": "(1)$0<\\theta<45°$；(2)$\\Delta L=14.4\\ \\mathrm{mm}$",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M210 30 L110 200 H320 Z\"/><path d=\"M55 75 L165 105 L255 125 L340 180\"/><path d=\"M165 105 l-12 -4 l5 11 M340 180 l-13 -1 l7 10\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">四个直角三棱镜对称放置</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">相邻斜面距离d</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M210 30 L110 200 H320 Z\"/><path d=\"M55 75 L165 105 L255 125 L340 180\"/><path d=\"M165 105 l-12 -4 l5 11 M340 180 l-13 -1 l7 10\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">四个直角三棱镜对称放置</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">相邻斜面距离d</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-57",
+   "no": "57",
+   "options": [],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2021·山东卷·15)超强超短光脉冲产生方法曾获诺贝尔物理学奖，其中用到的一种脉冲激光展宽器截面如图所示。在空气中对称放置四个相同的直角三棱镜，顶角为$θ$。一细束脉冲激光垂直第一个棱镜左侧面入射，经过前两个棱镜后分为平行的光束，再经过后两个棱镜重新合成为一束，此时不同频率的光前后分开，完成脉冲展宽。已知相邻两棱镜斜面间的距离$d=100.0mm$，脉冲激光中包含两种频率的光，它们在棱镜中的折射率分别为$n_{1}=\\sqrt{2}$和$n_{2}=\\frac{\\sqrt{31}}{4}$。取$\\sin37°=\\frac{3}{5}$，$\\cos37°=\\frac{4}{5}$，$\\frac{5}{\\sqrt{7}}=1.890$。  (1)为使两种频率的光都能从左侧第一个棱镜斜面射出，求$θ$的取值范围； (2)若$θ=37°$，求两种频率的光通过整个展宽器的过程中，在空气中的路程差$ΔL$(保留3位有效数字)。",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "计算",
+   "year": 2025
+  },
+  {
+   "analysis": "$b$光偏折大，折射率大、频率高、波长短。故最大初动能$E_{Ka}<E_{Kb}$，条纹间距$\\Delta x_{a}>\\Delta x_{b}$，水中速度$v_{a}>v_{b}$，光子动量$p_{a}<p_{b}$，选B、D。原答案一致，独立复算一致。",
+   "answer": "BD",
+   "checkpointTags": [
+    "平行玻璃砖的侧移与三棱镜色散",
+    "折射率与光速、波长的关系",
+    "条纹间距公式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M210 30 L110 200 H320 Z\"/><path d=\"M55 75 L165 105 L255 125 L340 180\"/><path d=\"M165 105 l-12 -4 l5 11 M340 180 l-13 -1 l7 10\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">三棱镜出射a、b两束光</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">b偏折较大</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M210 30 L110 200 H320 Z\"/><path d=\"M55 75 L165 105 L255 125 L340 180\"/><path d=\"M165 105 l-12 -4 l5 11 M340 180 l-13 -1 l7 10\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">三棱镜出射a、b两束光</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">b偏折较大</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-58",
+   "no": "58",
+   "options": [
+    "A.照射同一种金属均有光电子逸出，光电子最大初动能$E_{Ka}>E_{Kb}$",
+    "B.射向同一双缝干涉装置，其干涉条纹间距$Δx_{a}>Δx_{b}$",
+    "C.在水中的传播速度$v_{a}<v_{b}$",
+    "D.光子动量$p_{a}<p_{b}$"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2020·浙江1月选考·15)如图所示，波长为$λ_{a}$和$λ_{b}$的两种单色光射入三棱镜，经折射后射出两束单色光a和b，则这两束光( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "标记间距$a$跨4个条纹间距，$\\Delta x=\\frac{a}{4}$；由$\\Delta x=\\frac{l}{d}\\lambda$得双缝间距$d=\\frac{4l}{a}\\lambda$，选C。原答案一致，独立复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "光的干涉现象与相干条件",
+    "条纹间距公式",
+    "条纹间距的影响因素"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><g fill=\"#111\" stroke=\"none\"><rect x=\"80\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"135\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"190\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"245\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"300\" y=\"45\" width=\"16\" height=\"150\"/></g><path d=\"M55 215 H345\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">干涉条纹，标记间距a跨4个间距</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><g fill=\"#111\" stroke=\"none\"><rect x=\"80\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"135\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"190\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"245\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"300\" y=\"45\" width=\"16\" height=\"150\"/></g><path d=\"M55 215 H345\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">干涉条纹，标记间距a跨4个间距</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-60",
+   "no": "60",
+   "options": [
+    "A.相邻两亮条纹间距为$\\frac{a}{5}$",
+    "B.相邻两暗条纹间距为$\\frac{a}{5}$",
+    "C.双缝之间的距离为$\\frac{4l}{a}$λ",
+    "D.双缝之间的距离为$\\frac{a}{4l}$λ"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（2025·重庆卷·4）杨氏双缝干涉实验中，双缝与光屏距离为$l$，波长为$\\lambda$的激光垂直入射到双缝上，在屏上出现如图所示的干涉图样，标记的两条亮纹中心间距$a$跨4个条纹间距。则（　）",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "通过狭缝看日光灯的彩色条纹是衍射；彩虹是折射色散，肥皂膜彩色是薄膜干涉，水中气泡明亮是全反射，选B。原答案一致，独立复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "光的干涉现象与相干条件",
+    "条纹间距公式",
+    "条纹间距的影响因素"
+   ],
+   "id": "MOCK-DX3-04-PHYSICS-61",
+   "no": "61",
+   "options": [
+    "A.雨后天空出现彩虹",
+    "B.通过一条狭缝看日光灯观察到彩色条纹",
+    "C.肥皂膜在日光照射下呈现彩色",
+    "D.水中的气泡看上去特别明亮"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2025·北京卷·2)下列现象属于光的衍射的是( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "蓝光波长短条纹间距小，B正确；频率不同不能稳定干涉，A错误。蓝光间距$0.44\\ \\mathrm{mm}$、红光$0.66\\ \\mathrm{mm}$，$1.32\\ \\mathrm{mm}$为蓝光3级、红光2级亮纹重叠，C正确；$1.98\\ \\mathrm{mm}$不是蓝光整数级，D错误。选B、C。原答案一致，独立复算一致。",
+   "answer": "BC",
+   "checkpointTags": [
+    "光的干涉现象与相干条件",
+    "条纹间距公式",
+    "条纹间距的影响因素"
+   ],
+   "id": "MOCK-DX3-04-PHYSICS-62",
+   "no": "62",
+   "options": [
+    "A.蓝光与红光之间能发生干涉形成条纹",
+    "B.蓝光相邻条纹间距比红光相邻条纹间距小",
+    "C.距中央亮条纹中心1.32 mm处蓝光和红光亮条纹中心重叠",
+    "D.距中央亮条纹中心1.98 mm处蓝光和红光亮条纹中心重叠"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2025·陕晋青宁·9)在双缝干涉实验中，某实验小组用波长为440 nm的蓝色激光和波长为660 nm的红色激光组成的复合光垂直照射双缝，双缝间距为0.5 mm，双缝到屏的距离为500 mm，则屏上( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "虚像与光源间距$2a$，$\\Delta x=\\frac{l}{2a}\\lambda$，亮、暗条纹间距相同，A正确、B错误。浸入溶液波长变为$\\frac{\\lambda}{n}$，C错误；由$\\Delta x=\\frac{l}{2a}\\cdot\\frac{\\lambda}{n}$得$n=\\frac{l\\lambda}{2a\\Delta x}$，D正确。选A、D。原答案一致，独立复算一致。",
+   "answer": "AD",
+   "checkpointTags": [
+    "光的干涉现象与相干条件",
+    "条纹间距公式",
+    "条纹间距的影响因素"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"95\" y=\"60\" width=\"235\" height=\"130\"/><path d=\"M45 45 L170 60 L235 145 L350 205\"/><path d=\"M170 60 V205\" stroke-dasharray=\"5 4\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">光源S、平面镜与光屏</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">S到镜距离a，到屏距离l</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"95\" y=\"60\" width=\"235\" height=\"130\"/><path d=\"M45 45 L170 60 L235 145 L350 205\"/><path d=\"M170 60 V205\" stroke-dasharray=\"5 4\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">光源S、平面镜与光屏</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">S到镜距离a，到屏距离l</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-64",
+   "no": "64",
+   "options": [
+    "A.光屏上相邻两条亮条纹的中心间距为$\\frac{l}{2a}\\lambda$",
+    "B.光屏上相邻两条暗条纹的中心间距为$\\frac{l}{a}\\lambda$",
+    "C.若将整套装置完全浸入折射率为$n$的蔗糖溶液中，此时单色光的波长变为$n\\lambda$",
+    "D.若将整套装置完全浸入某种透明溶液中，光屏上相邻两条亮条纹的中心间距为$\\Delta x$，则该液体的折射率为$\\frac{l\\lambda}{2a\\Delta x}$"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（多选）（2024·广西卷·9）如图，$S$为单色光源，$S$发出的光一部分直接照在光屏上，一部分通过平面镜反射到光屏上。从平面镜反射的光相当于$S$在平面镜中的虚像发出的，由此形成了两个相干光源。设光源$S$到平面镜和到光屏的距离分别为$a$和$l$，$a\\ll l$，镜面与光屏垂直，单色光波长为$\\lambda$。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "复色光也能形成条纹；明暗条纹是叠加结果；移动光屏改变间距仍可见条纹；蓝光波长短间距小。选B。原答案一致，独立复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "光的干涉现象与相干条件",
+    "条纹间距公式",
+    "条纹间距的影响因素"
+   ],
+   "id": "MOCK-DX3-04-PHYSICS-67",
+   "no": "67",
+   "options": [
+    "A.用复色光投射就看不到条纹",
+    "B.明暗相间条纹是两列光在屏上叠加的结果",
+    "C.把光屏前移或后移，不能看到明暗相间条纹",
+    "D.蓝光干涉条纹的间距比红光的大"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2022·浙江6月选考·4)关于双缝干涉实验，下列说法正确的是( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "条纹间距$\\Delta x=\\frac{L}{d}\\lambda_{e}$，电子动量$p_{e}=\\frac{h}{\\lambda_{e}}=\\frac{hL}{d\\Delta x}$，A正确。动能$E_{k}=\\frac{p_{e}^{2}}{2m}=\\frac{h^{2}L^{2}}{2md^{2}\\Delta x^{2}}$，B、C表达式不符；光子能量$E=W_{0}+E_{k}$，动量$p=\\frac{E}{c}=\\frac{W_{0}}{c}+\\frac{h^{2}L^{2}}{2cmd^{2}\\Delta x^{2}}$，D正确。选A、D。原答案一致，独立复算一致。",
+   "answer": "AD",
+   "checkpointTags": [
+    "条纹间距公式",
+    "爱因斯坦光电效应方程",
+    "光子的能量与动量"
+   ],
+   "id": "MOCK-DX3-04-PHYSICS-69",
+   "no": "69",
+   "options": [
+    "A.电子的动量$p_{e}=\\frac{hL}{d\\Delta x}$",
+    "B.电子的动能$E_{k}=\\frac{hL^{2}}{2md^{2}\\Delta x^{2}}$",
+    "C.光子的能量$E=W_{0}+\\frac{chL}{d\\Delta x}$",
+    "D.光子的动量$p=\\frac{W_{0}}{c}+\\frac{h^{2}L^{2}}{2cmd^{2}\\Delta x^{2}}$"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（2023·浙江6月选考·15）有一种新型光电效应量子材料，其逸出功为$W_{0}$。当紫外光照射该材料时，只产生动能和动量单一的相干光电子束。用该电子束照射间距为$d$的双缝，在与缝相距为$L$的观测屏上形成干涉条纹，测得条纹间距为$\\Delta x$。已知电子质量为$m$，普朗克常量为$h$，光速为$c$，则（　）",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "$P_{1}$距$O$较远，$\\lambda_{1}>\\lambda_{2}$；棱镜中波长大的光偏折小，出射位置为$N$，选D。原答案一致，独立复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "平行玻璃砖的侧移与三棱镜色散",
+    "折射率与光速、波长的关系",
+    "条纹间距公式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M210 30 L110 200 H320 Z\"/><path d=\"M55 75 L165 105 L255 125 L340 180\"/><path d=\"M165 105 l-12 -4 l5 11 M340 180 l-13 -1 l7 10\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">半反半透镜、双缝与三棱镜</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">P1、P2为最近亮纹</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M210 30 L110 200 H320 Z\"/><path d=\"M55 75 L165 105 L255 125 L340 180\"/><path d=\"M165 105 l-12 -4 l5 11 M340 180 l-13 -1 l7 10\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">半反半透镜、双缝与三棱镜</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">P1、P2为最近亮纹</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-70",
+   "no": "70",
+   "options": [
+    "A.$\\lambda_{1}$<$\\lambda_{2}$，M是波长为$\\lambda_{1}$的光出射位置",
+    "B.$\\lambda_{1}$<$\\lambda_{2}$，N是波长为$\\lambda_{1}$的光出射位置",
+    "C.$\\lambda_{1}$>$\\lambda_{2}$，M是波长为$\\lambda_{1}$的光出射位置",
+    "D.$\\lambda_{1}$>$\\lambda_{2}$，N是波长为$\\lambda_{1}$的光出射位置"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2021·湖北卷·5)如图所示，由波长为$\\lambda_{1}$和$\\lambda_{2}$的单色光组成的一束复色光，经半反半透镜后分成透射光和反射光．透射光经扩束器后垂直照射到双缝上并在屏上形成干涉条纹．O是两单色光中央亮条纹的中心位置，$P_{1}$和$P_{2}$分别是波长为$\\lambda_{1}$和$\\lambda_{2}$的光形成的距离O点最近的亮条纹中心位置．反射光入射到三棱镜一侧面上，从另一侧面M和N位置出射，则( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "折射率越大光速越小，A正确；靠近波源接收频率变大；蓝光条纹间距比红光小；频率不同不能干涉。选A。原答案一致，独立复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "光的干涉现象与相干条件",
+    "条纹间距公式",
+    "条纹间距的影响因素"
+   ],
+   "id": "MOCK-DX3-04-PHYSICS-71",
+   "no": "71",
+   "options": [
+    "A.单色光在介质中传播时，介质的折射率越大，光的传播速度越小",
+    "B.观察者靠近声波波源的过程中，接收到的声波频率小于波源频率",
+    "C.同一个双缝干涉实验中，蓝光产生的干涉条纹间距比红光的大",
+    "D.两束频率不同的光，可以产生干涉现象"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2020·海南卷·5)下列说法正确的是( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "图乙条纹间距为图甲2倍，由$\\Delta x=\\frac{L}{d}\\lambda$，双缝间距变为原来的$\\frac{1}{2}$，选B。原答案一致，独立复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "光的干涉现象与相干条件",
+    "条纹间距公式",
+    "条纹间距的影响因素"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><g fill=\"#111\" stroke=\"none\"><rect x=\"80\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"135\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"190\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"245\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"300\" y=\"45\" width=\"16\" height=\"150\"/></g><path d=\"M55 215 H345\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">甲条纹密，乙条纹间距为甲2倍</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><g fill=\"#111\" stroke=\"none\"><rect x=\"80\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"135\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"190\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"245\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"300\" y=\"45\" width=\"16\" height=\"150\"/></g><path d=\"M55 215 H345\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">甲条纹密，乙条纹间距为甲2倍</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-72",
+   "no": "72",
+   "options": [
+    "A.$\\frac{1}{3}$倍",
+    "B.$\\frac{1}{2}$倍",
+    "C.2倍",
+    "D.3倍"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（2023·江苏卷·6）用某种单色光进行双缝干涉实验，在屏上观察到的干涉条纹如图甲所示，改变双缝间的距离后，干涉条纹如图乙所示，图乙条纹间距为图甲的2倍，图中虚线是亮纹中心的位置。则双缝间的距离变为原来的（　）",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$P$光能量小、频率低、折射率小，甲图谱线$P$为1、$Q$为2，A错误；乙图能导出$P$则临界角条件对$Q$更易满足，B正确；$P$波长大条纹间距大，$Q$入射间距减小，C正确；丁图点1、2对应$Q$、$P$，D错误。选B、C。原答案一致，独立复算一致。",
+   "answer": "BC",
+   "checkpointTags": [
+    "平行玻璃砖的侧移与三棱镜色散",
+    "折射率与光速、波长的关系",
+    "条纹间距公式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"35\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"130\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"225\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"320\" y=\"45\" width=\"80\" height=\"140\"/><text x=\"75\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"170\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><text x=\"265\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C</text><text x=\"360\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">D</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">甲光谱，乙玻璃棒导光</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">丙劈尖干涉，丁光电效应图</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"35\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"130\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"225\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"320\" y=\"45\" width=\"80\" height=\"140\"/><text x=\"75\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"170\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><text x=\"265\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C</text><text x=\"360\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">D</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">甲光谱，乙玻璃棒导光</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">丙劈尖干涉，丁光电效应图</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-74",
+   "no": "74",
+   "options": [
+    "A.P、Q经过甲图装置时屏上谱线分别为2、1",
+    "B.若乙图玻璃棒能导出P光,则一定也能导出Q光",
+    "C.若丙图是P入射时的干涉条纹,则Q入射时条纹间距减小",
+    "D.P、Q照射某金属发生光电效应,丁图中的点1、2分别对应P、Q"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（2025·浙江6月选考·12）氢原子从$n=4$、6的能级向$n=2$的能级跃迁时分别发出光$P$、$Q$。甲图为光谱形成装置，屏上谱线1在上、2在下；乙图为弯曲玻璃棒导光；丙图为劈尖干涉条纹；丁图为光电效应$E_{k}$与$\\nu$图像，点1在点2右上方。则（　）",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "三棱镜彩色图样是色散，不是干涉；双缝、肥皂膜、油膜彩色均为干涉，选C。原答案一致，独立复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "薄膜干涉",
+    "光的干涉的应用",
+    "光的干涉现象与相干条件"
+   ],
+   "id": "MOCK-DX3-04-PHYSICS-80",
+   "no": "80",
+   "options": [
+    "A.白光经过杨氏双缝得到彩色图样",
+    "B.白光照射肥皂膜呈现彩色图样",
+    "C.白光经过三棱镜得到彩色图样",
+    "D.白光照射水面油膜呈现彩色图样"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2020·北京卷·1)以下现象不属于干涉的是( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "肥皂膜上薄下厚且截面为曲面不是梯形，条纹由前后表面反射光干涉形成；形成到破裂厚度分布改变，条纹宽度间距改变；转动把柄条纹不随之转$90°$。选A、B。原答案一致，独立复算一致。",
+   "answer": "AB",
+   "checkpointTags": [
+    "薄膜干涉",
+    "光的干涉的应用",
+    "光的干涉现象与相干条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><g fill=\"#111\" stroke=\"none\"><rect x=\"80\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"135\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"190\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"245\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"300\" y=\"45\" width=\"16\" height=\"150\"/></g><path d=\"M55 215 H345\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">肥皂膜条纹上疏下密</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><g fill=\"#111\" stroke=\"none\"><rect x=\"80\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"135\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"190\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"245\" y=\"45\" width=\"16\" height=\"150\"/><rect x=\"300\" y=\"45\" width=\"16\" height=\"150\"/></g><path d=\"M55 215 H345\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">肥皂膜条纹上疏下密</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-81",
+   "no": "81",
+   "options": [
+    "A.过肥皂膜最高和最低点的截面一定不是梯形",
+    "B.肥皂膜上的条纹是前后表面反射光形成的干涉条纹",
+    "C.肥皂膜从形成到破裂，条纹的宽度和间距不会发生变化",
+    "D.将肥皂膜外金属环左侧的把柄向上转动90°，条纹也会跟着转动90°"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2021·浙江6月选考·16)肥皂膜的干涉条纹如图所示，条纹间距上面宽、下面窄．下列说法正确的是( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "条纹间距向右增大，薄膜厚度变化率向右减小；厚度向右减小且变化率减小，图D符合，选D。原答案一致，独立复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "薄膜干涉",
+    "光的干涉的应用",
+    "光的干涉现象与相干条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 205 H365 M70 205 V30\"/><path d=\"M365 205 l-12 -5 v10 Z M70 30 l-5 12 h10 Z\" fill=\"#111\"/><path d=\"M70 120 C140 40 190 200 260 120 C320 55 350 150 365 120\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">上图条纹间距向右增大</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">选项为d随x变化图</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 205 H365 M70 205 V30\"/><path d=\"M365 205 l-12 -5 v10 Z M70 30 l-5 12 h10 Z\" fill=\"#111\"/><path d=\"M70 120 C140 40 190 200 260 120 C320 55 350 150 365 120\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">上图条纹间距向右增大</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">选项为d随x变化图</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-82",
+   "no": "82",
+   "options": [
+    "A.$d$随$x$线性减小到零",
+    "B.$d$随$x$线性增大",
+    "C.$d$随$x$增大且变化率增大",
+    "D.$d$随$x$减小且变化率减小"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（2021·山东卷·7）用平行单色光垂直照射一层透明薄膜，观察到如图所示明暗相间的干涉条纹，条纹间距沿$x$方向逐渐增大。下列关于该区域薄膜厚度$d$随坐标$x$的变化图像，可能正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "条纹上疏下密说明厚度变化率上小下大，侧视形状为图C，选C。原答案一致，独立复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "薄膜干涉",
+    "光的干涉的应用",
+    "光的干涉现象与相干条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"35\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"130\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"225\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"320\" y=\"45\" width=\"80\" height=\"140\"/><text x=\"75\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"170\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><text x=\"265\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C</text><text x=\"360\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">D</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">A近等厚，B梯形</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">C上薄下厚且变化率下大，D反之</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"35\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"130\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"225\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"320\" y=\"45\" width=\"80\" height=\"140\"/><text x=\"75\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"170\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><text x=\"265\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C</text><text x=\"360\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">D</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">A近等厚，B梯形</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">C上薄下厚且变化率下大，D反之</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-83",
+   "no": "83",
+   "options": [
+    "A.侧视近似等厚",
+    "B.侧视梯形、下宽上窄",
+    "C.侧视上薄下厚且下部变化率大",
+    "D.侧视上厚下薄"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（2021·江苏卷·6）铁丝圈上附有肥皂膜，竖直放置时，肥皂膜上的彩色条纹上疏下密，由此推测肥皂膜前后两个面的侧视形状应当是（　）",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "偏振说明光是横波，选C。原答案一致，独立复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "光的偏振现象",
+    "偏振的应用",
+    "光的衍射现象"
+   ],
+   "id": "MOCK-DX3-04-PHYSICS-85",
+   "no": "85",
+   "options": [
+    "A.全反射",
+    "B.干涉",
+    "C.偏振",
+    "D.衍射"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2023·天津卷·4)能说明光是横波的是( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "偏振说明光是横波，选C。原答案一致，独立复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "光的偏振现象",
+    "偏振的应用",
+    "光的衍射现象"
+   ],
+   "id": "MOCK-DX3-04-PHYSICS-86",
+   "no": "86",
+   "options": [
+    "A.光的衍射现象",
+    "B.光的折射现象",
+    "C.光的偏振现象",
+    "D.光的干涉现象"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2022·北京卷·2)下列现象能说明光是横波的是( )",
+   "subject": "物理",
+   "tags": [
+    "光学"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "变压器$\\frac{U_{1}}{U_{2}}=\\frac{n_{1}}{n_{2}}$，A错误；图乙线圈电动势减小，B错误；图丙电容器充电，电场能量增大，C正确；调谐频率$f=\\frac{1}{2\\pi\\sqrt{LC}}$，$C$增大频率减小，D错误。选C。原答案一致，独立复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "LC振荡电路与振荡的产生",
+    "电磁振荡的周期与频率",
+    "振荡过程的能量转化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"35\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"130\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"225\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"320\" y=\"45\" width=\"80\" height=\"140\"/><text x=\"75\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"170\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><text x=\"265\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C</text><text x=\"360\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">D</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">甲变压器，乙转动线圈</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">丙电容器，丁调谐电路</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"35\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"130\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"225\" y=\"45\" width=\"80\" height=\"140\"/><rect x=\"320\" y=\"45\" width=\"80\" height=\"140\"/><text x=\"75\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">A</text><text x=\"170\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">B</text><text x=\"265\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">C</text><text x=\"360\" y=\"210\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">D</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">甲变压器，乙转动线圈</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">丙电容器，丁调谐电路</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-87",
+   "no": "87",
+   "options": [
+    "A.图甲中，$U_{1}: U_{2}=n_{2}: n_{1}$",
+    "B.图乙中，匀速转动的线圈电动势正在增大",
+    "C.图丙中，电容器中电场的能量正在增大",
+    "D.图丁中，增大电容C，调谐频率增大"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（2025·浙江1月选考·7）有关下列四幅图的描述，正确的是（　）甲图为理想变压器，原线圈电压$U_{1}$、匝数$n_{1}$，副线圈电压$U_{2}$、匝数$n_{2}$；乙图为匀速转动线圈，图示位置线圈平面与磁感线成$30°$并转向中性面；丙图为电容器充电，电场方向向上；丁图为$LC$调谐电路。",
+   "subject": "物理",
+   "tags": [
+    "光学",
+    "电磁波"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "电容器放电形成衰减振荡电流，电流随时间正弦式变化且振幅减小，图A符合，选A。原答案一致，独立复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "LC振荡电路与振荡的产生",
+    "电磁振荡的周期与频率",
+    "振荡过程的能量转化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 205 H365 M70 205 V30\"/><path d=\"M365 205 l-12 -5 v10 Z M70 30 l-5 12 h10 Z\" fill=\"#111\"/><path d=\"M70 120 C140 40 190 200 260 120 C320 55 350 150 365 120\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">开关由a拨到b</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">选项为i随t变化图</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M70 205 H365 M70 205 V30\"/><path d=\"M365 205 l-12 -5 v10 Z M70 30 l-5 12 h10 Z\" fill=\"#111\"/><path d=\"M70 120 C140 40 190 200 260 120 C320 55 350 150 365 120\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">开关由a拨到b</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">选项为i随t变化图</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-89",
+   "no": "89",
+   "options": [
+    "A.电流衰减振荡",
+    "B.电流随时间线性增大",
+    "C.电流指数衰减到零",
+    "D.电流随时间线性减小到零"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（2025·江苏卷·5）如图所示，将开关$S$由$a$拨到$b$，使电容器$C$与线圈$L$构成回路。以电容器$C$开始放电取作0时刻，能正确反映电路中电流$i$随时间$t$变化关系的图像是（　）",
+   "subject": "物理",
+   "tags": [
+    "光学",
+    "电磁波"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$t=0.02\\ \\mathrm{s}$为半个周期，$T=0.04\\ \\mathrm{s}$，A错误；电流最大时电场能为零，B错误；$t=1.01\\ \\mathrm{s}$为$25T+\\frac{T}{4}$，磁场能最大，C正确，电流方向与D所述相反。选C。原答案一致，独立复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "LC振荡电路与振荡的产生",
+    "电磁振荡的周期与频率",
+    "振荡过程的能量转化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"110\" y=\"45\" width=\"200\" height=\"150\"/><path d=\"M110 80 q25 12 0 25 q25 12 0 25 q25 12 0 25\" fill=\"#fff\"/><path d=\"M285 95 H335 M285 125 H335\" stroke-width=\"3\"/><text x=\"80\" y=\"125\" fill=\"#111\" stroke=\"none\">L</text><text x=\"335\" y=\"115\" fill=\"#111\" stroke=\"none\">C</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">单刀双掷开关与LC回路</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">下极板电荷量先达最大</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"110\" y=\"45\" width=\"200\" height=\"150\"/><path d=\"M110 80 q25 12 0 25 q25 12 0 25 q25 12 0 25\" fill=\"#fff\"/><path d=\"M285 95 H335 M285 125 H335\" stroke-width=\"3\"/><text x=\"80\" y=\"125\" fill=\"#111\" stroke=\"none\">L</text><text x=\"335\" y=\"115\" fill=\"#111\" stroke=\"none\">C</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">单刀双掷开关与LC回路</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">下极板电荷量先达最大</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-90",
+   "no": "90",
+   "options": [
+    "A.$LC$回路的周期为0.02s",
+    "B.$LC$回路的电流最大时电容器中电场能最大",
+    "C.$t=1.01s$时线圈中磁场能最大",
+    "D.$t=1.01s$时回路中电流沿顺时针方向"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2020·浙江1月选考·8)如图所示，单刀双掷开关S先打到a端让电容器充满电。$t=0$时开关S打到b端，$t=0.02s$时$LC$回路中电容器下极板带正电荷且电荷量第一次达到最大值。则( )",
+   "subject": "物理",
+   "tags": [
+    "光学",
+    "电磁波"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "一切物体都辐射红外线，温度越高辐射强度越大，红外体温计据此测温，选D。原答案一致，独立复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "电磁波的特点与计算",
+    "电磁波谱各波段的特性与应用综合",
+    "电磁波与机械波的比较"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"95\" y=\"60\" width=\"235\" height=\"130\"/><path d=\"M45 45 L170 60 L235 145 L350 205\"/><path d=\"M170 60 V205\" stroke-dasharray=\"5 4\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">红外体温计对准额头测温</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"95\" y=\"60\" width=\"235\" height=\"130\"/><path d=\"M45 45 L170 60 L235 145 L350 205\"/><path d=\"M170 60 V205\" stroke-dasharray=\"5 4\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">红外体温计对准额头测温</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-92",
+   "no": "92",
+   "options": [
+    "A.当体温超过37.3 ℃时人体才辐射红外线",
+    "B.当体温超过周围空气温度时人体才辐射红外线",
+    "C.红外体温计是依据体温计发射红外线来测体温的",
+    "D.红外体温计是依据人体温度越高，辐射的红外线强度越大来测体温的"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2020·浙江7月选考·4)在抗击新冠病毒的过程中，广泛使用了红外体温计测量体温，如图所示．下列说法正确的是( )",
+   "subject": "物理",
+   "tags": [
+    "光学",
+    "电磁波"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "5G频率更高，光子能量$E=h\\nu$更大，波长更短、衍射更不明显，真空速度相同，选A。原答案一致，独立复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "电磁波的特点与计算",
+    "电磁波谱各波段的特性与应用综合",
+    "电磁波与机械波的比较"
+   ],
+   "id": "MOCK-DX3-04-PHYSICS-93",
+   "no": "93",
+   "options": [
+    "A.光子能量更大",
+    "B.衍射更明显",
+    "C.传播速度更大",
+    "D.波长更长"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2020·北京卷·3)随着通信技术的更新换代，无线通信使用的电磁波频率更高，频率资源更丰富，在相同的时间内能够传输的信息量更大．第5代移动通信技术(简称5G)意味着更快的网速和更大的网络容载能力，“4G改变生活，5G改变社会”．与4G相比，5G使用的电磁波( )",
+   "subject": "物理",
+   "tags": [
+    "光学",
+    "电磁波"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "红外线频率低、光子能量小、波长长；真空中速度相同；两者都是横波都能偏振，选B。原答案一致，独立复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "电磁波的特点与计算",
+    "电磁波谱各波段的特性与应用综合",
+    "电磁波与机械波的比较"
+   ],
+   "id": "MOCK-DX3-04-PHYSICS-94",
+   "no": "94",
+   "options": [
+    "A.红外线的光子能量比紫外线的大",
+    "B.真空中红外线的波长比紫外线的长",
+    "C.真空中红外线的传播速度比紫外线的大",
+    "D.红外线能发生偏振现象，而紫外线不能"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2020·天津卷·3)新冠肺炎疫情突发，中华儿女风雨同舟、守望相助，筑起了抗击疫情的巍峨长城．志愿者用非接触式体温测量仪，通过人体辐射的红外线测量体温，防控人员用紫外线灯在无人的环境下消杀病毒，为人民健康保驾护航．红外线和紫外线相比较( )",
+   "subject": "物理",
+   "tags": [
+    "光学",
+    "电磁波"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "紫外灯、X光机利用电磁波；超声波雾化器、彩超利用声波，选A、B。原答案一致，独立复算一致。",
+   "answer": "AB",
+   "checkpointTags": [
+    "电磁波的特点与计算",
+    "电磁波谱各波段的特性与应用综合",
+    "电磁波与机械波的比较"
+   ],
+   "id": "MOCK-DX3-04-PHYSICS-95",
+   "no": "95",
+   "options": [
+    "A.杀菌用的紫外灯",
+    "B.拍胸片的X光机",
+    "C.治疗咽喉炎的超声波雾化器",
+    "D.检查血流情况的“彩超”机"
+   ],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2020·江苏卷·13)电磁波广泛应用在现代医疗中．下列属于电磁波应用的医用器械有________．",
+   "subject": "物理",
+   "tags": [
+    "光学",
+    "电磁波"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "月壤中电磁波速度$v=\\lambda f$，往返路程$2d=v\\Delta t$，得$d=\\frac{\\lambda f\\Delta t}{2}$。原答案一致，独立复算一致。",
+   "answer": "$d=\\frac{\\lambda f\\Delta t}{2}$",
+   "checkpointTags": [
+    "电磁波的特点与计算",
+    "电磁波谱各波段的特性与应用综合",
+    "电磁波与机械波的比较"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"95\" y=\"60\" width=\"235\" height=\"130\"/><path d=\"M45 45 L170 60 L235 145 L350 205\"/><path d=\"M170 60 V205\" stroke-dasharray=\"5 4\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">月球车向月壤发射电磁波</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">上下表面反射时间差</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><rect x=\"95\" y=\"60\" width=\"235\" height=\"130\"/><path d=\"M45 45 L170 60 L235 145 L350 205\"/><path d=\"M170 60 V205\" stroke-dasharray=\"5 4\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">月球车向月壤发射电磁波</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">上下表面反射时间差</text></g></svg>",
+   "id": "MOCK-DX3-04-PHYSICS-96",
+   "no": "96",
+   "options": [],
+   "paperId": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "province": "全国",
+   "score": 12,
+   "source": "专题十四 光学 电磁波",
+   "stem": "(2020·江苏卷·第13题B(3))国际宇航联合会将2020年度“世界航天奖”授予我国“嫦娥四号”任务团队．“嫦娥四号”任务创造了多项世界第一．在探月任务中，“玉兔二号”月球车朝正下方发射一束频率为f的电磁波，该电磁波分别在月壤层的上、下表面被反射回来，反射波回到“玉兔二号”的时间差为Δt.已知电磁波在月壤层中传播的波长为λ，求该月壤层的厚度d.",
+   "subject": "物理",
+   "tags": [
+    "光学",
+    "电磁波"
+   ],
+   "type": "计算",
+   "year": 2025
+  }
+ ]
+}

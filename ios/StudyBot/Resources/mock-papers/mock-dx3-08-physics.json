@@ -1,0 +1,450 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx3-08-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 74,
+  "year": 2023
+ },
+ "questions": [
+  {
+   "analysis": "独立求解：$m=\\frac{M}{N_A}$，B对；摩尔体积为$\\frac{M}{\\rho}$，故$V_0=\\frac{M}{\\rho N_A}$，C、D错，A错。",
+   "answer": "B",
+   "checkpointTags": [
+    "阿伏加德罗常数：宏观量与微观量的桥梁",
+    "分子质量的估算",
+    "分子体积与分子个数的估算"
+   ],
+   "id": "mock-dx3-08-physics-01",
+   "no": "1",
+   "options": [
+    "A.$m=\\frac{N_A}{M}$",
+    "B.$m=\\frac{M}{N_A}$",
+    "C.$V_0=\\frac{MN_A}{\\rho}$",
+    "D.$V_0=\\frac{\\rho N_A}{M}$"
+   ],
+   "paperId": "mock-dx3-08-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "1.1 分子动理论的基本内容 分层作业",
+   "stem": "（2022·新疆·乌鲁木齐市第六十八中学高三阶段练习）已知油酸的摩尔质量为$M$，密度为$\\rho$，阿伏伽德罗常数为$N_A$。若用$m$表示一个油酸分子的质量，用$V_0$表示一个油酸分子的体积，则下列表达式中正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "阿伏伽德罗常数",
+    "分子质量",
+    "分子体积"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "独立求解：摩尔质量$M=\\rho V$，故$N_A=\\frac{M}{M_0}=\\frac{\\rho V}{M_0}$，A对；水蒸气分子间距大，$\\frac{V}{N_A}$不是分子体积，B错；$M_0=\\frac{M}{N_A}$，C对；$\\frac{M}{N_AV_0}$为分子自身密度而非水蒸气密度，D错。",
+   "answer": "AC",
+   "checkpointTags": [
+    "阿伏加德罗常数：宏观量与微观量的桥梁",
+    "分子质量的估算",
+    "分子体积与分子个数的估算"
+   ],
+   "id": "mock-dx3-08-physics-02",
+   "no": "2",
+   "options": [
+    "A.$N_A=\\frac{\\rho V}{M_0}$",
+    "B.$V_0=\\frac{V}{N_A}$",
+    "C.$M_0=\\frac{M}{N_A}$",
+    "D.$\\rho=\\frac{M}{N_AV_0}$"
+   ],
+   "paperId": "mock-dx3-08-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "1.1 分子动理论的基本内容 分层作业",
+   "stem": "（2023·全国·高三专题练习）（多选）若以$V$表示在标准状态下水蒸气的摩尔体积，$\\rho$表示在标准状态下水蒸气的密度，$M$表示水的摩尔质量，$M_0$表示一个水分子的质量，$V_0$表示一个水分子的体积，$N_A$表示阿伏加德罗常数，则下列关系式中正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "阿伏伽德罗常数",
+    "摩尔体积"
+   ],
+   "type": "多选",
+   "year": 2023
+  },
+  {
+   "analysis": "独立求解：扩散由分子热运动引起且温度越高越快，A、B对；温度再低分子仍运动，扩散不停止，C错；固体间也能扩散，D错。",
+   "answer": "AB",
+   "checkpointTags": [
+    "扩散现象",
+    "热运动与温度",
+    "分子动理论的基本内容"
+   ],
+   "id": "mock-dx3-08-physics-03",
+   "no": "3",
+   "options": [
+    "A.物体的扩散现象是分子热运动引起的",
+    "B.温度越高扩散得越快",
+    "C.如果温度降到很低，扩散现象就会停止",
+    "D.扩散现象只能发生在液体和气体中"
+   ],
+   "paperId": "mock-dx3-08-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "1.1 分子动理论的基本内容 分层作业",
+   "stem": "（2022·全国·高三课时练习）（多选）关于扩散现象，下列说法正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "扩散现象",
+    "分子热运动"
+   ],
+   "type": "多选",
+   "year": 2023
+  },
+  {
+   "analysis": "独立求解：扩散与温度有关，A错；花香是分子无规则运动的结果，B对；颗粒越小布朗运动越明显，C对；分子间有空隙，难压缩源于斥力，D错。",
+   "answer": "BC",
+   "checkpointTags": [
+    "扩散现象",
+    "布朗运动及其特点",
+    "分子动理论的基本内容"
+   ],
+   "id": "mock-dx3-08-physics-04",
+   "no": "4",
+   "options": [
+    "A.扩散现象与温度无关，不属于分子热运动",
+    "B.水仙花飘香，表明分子在不停地做无规则运动",
+    "C.悬浮在液体中的颗粒越小，布朗运动越明显",
+    "D.固体很难被压扁是因为其内部的分子间没有空隙"
+   ],
+   "paperId": "mock-dx3-08-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "1.1 分子动理论的基本内容 分层作业",
+   "stem": "（2022·全国·高三课时练习）（多选）关于分子动理论，下列说法中正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "分子动理论",
+    "布朗运动"
+   ],
+   "type": "多选",
+   "year": 2023
+  },
+  {
+   "analysis": "独立求解：炭粒运动反映液体分子的无规则运动而非碳分子，A错；炭粒越小不平衡性越明显，B错；连线只是各时刻位置的连线，不是轨迹，C错；温度越高布朗运动越明显，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "布朗运动及其特点",
+    "布朗运动的微观解释",
+    "热运动与温度"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 260\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M20 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M42 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M64 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M86 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M108 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M130 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M152 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M174 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M196 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M218 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M240 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M262 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M284 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M306 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M328 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M350 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M372 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M394 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M416 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 15 H425\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 37 H425\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 59 H425\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 81 H425\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 103 H425\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 125 H425\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 147 H425\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 169 H425\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 191 H425\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 213 H425\" stroke=\"#bbb\" stroke-width=\"0.7\"/><polyline points=\"40,60 90,35 75,110 130,80 110,170 180,140 165,215 240,180 225,90 300,120 285,45 360,80 400,150 340,205 395,225\" stroke=\"#111\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 260\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M20 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M42 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M64 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M86 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M108 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M130 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M152 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M174 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M196 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M218 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M240 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M262 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M284 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M306 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M328 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M350 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M372 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M394 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M416 10 V230\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 15 H425\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 37 H425\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 59 H425\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 81 H425\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 103 H425\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 125 H425\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 147 H425\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 169 H425\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 191 H425\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 213 H425\" stroke=\"#bbb\" stroke-width=\"0.7\"/><polyline points=\"40,60 90,35 75,110 130,80 110,170 180,140 165,215 240,180 225,90 300,120 285,45 360,80 400,150 340,205 395,225\" stroke=\"#111\"/></g></svg>",
+   "id": "mock-dx3-08-physics-05",
+   "no": "5",
+   "options": [
+    "A.炭粒的无规则运动，说明碳分子运动也是无规则的",
+    "B.越小的炭粒，受到撞击的分子越少，作用力越小，碳粒的不平衡性表现得越不明显",
+    "C.该图像就是炭粒运动的轨迹",
+    "D.水的温度越高，炭粒的运动越明显"
+   ],
+   "paperId": "mock-dx3-08-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "1.1 分子动理论的基本内容 分层作业",
+   "stem": "（2022·江苏省如皋中学高二阶段练习）把墨汁用水稀释后取出一滴放在高倍显微镜下观察，可以看到悬浮在液体中的小炭粒在不同时刻的位置，每隔一定时间把炭粒的位置记录下来，最后按时间先后顺序把这些点进行连线，得到如图所示的图像，对于这一现象，下列说法正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "布朗运动"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "独立求解：“白汽”、尘埃、搅拌沙粒均为宏观颗粒的运动；碳颗粒的布朗运动反映水分子无规则运动，B对。",
+   "answer": "B",
+   "checkpointTags": [
+    "布朗运动及其特点",
+    "扩散与布朗运动辨析",
+    "分子动理论的基本内容"
+   ],
+   "id": "mock-dx3-08-physics-06",
+   "no": "6",
+   "options": [
+    "A.水沸腾时冒出的“白汽”在空气中做无规则运动",
+    "B.把少许碳素墨水滴入水中，在显微镜下可以观察到碳颗粒的无规则运动",
+    "C.阳光从缝隙射入教室，在阳光下看到尘埃不停地运动",
+    "D.经过搅拌，沙粒在水中杂乱地运动"
+   ],
+   "paperId": "mock-dx3-08-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "1.1 分子动理论的基本内容 分层作业",
+   "stem": "（2022·全国·高三课时练习）下列现象说明分子做无规则运动的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "布朗运动",
+    "分子热运动"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "独立求解：腌制是扩散，温度升高扩散加快，A对；不是引力把盐吸入，B错；扩散双向进行，C对；冷冻后分子仍运动，仍有盐分子进入，只是变慢，D错。",
+   "answer": "AC",
+   "checkpointTags": [
+    "扩散现象",
+    "热运动与温度",
+    "分子动理论的基本内容"
+   ],
+   "id": "mock-dx3-08-physics-07",
+   "no": "7",
+   "options": [
+    "A.如果让腌制汤温度升高，盐进入鸭肉的速度就会加快",
+    "B.烤鸭的腌制过程说明分子之间有引力，把盐分子吸进鸭肉里",
+    "C.在腌制汤中，有的盐分子进入鸭肉，有的盐分子从鸭肉里面出来",
+    "D.把鸭肉放入腌制汤后立刻冷冻，将不会有盐分子进入鸭肉"
+   ],
+   "paperId": "mock-dx3-08-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "1.1 分子动理论的基本内容 分层作业",
+   "stem": "（2023·全国·高三专题练习）（多选）同学们一定都吃过味道鲜美的烤鸭，烤鸭的烤制过程没有添加任何调料，只是在烤制之前，把烤鸭放在腌制汤中腌制一定的时间，盐就会进入肉里。下列说法正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "扩散现象"
+   ],
+   "type": "多选",
+   "year": 2023
+  },
+  {
+   "analysis": "独立求解：$a$到$c$段$F<0$表现为引力，A对；$c$点$F=0$为平衡位置，此前加速、此后减速，速度最大，B对；$c$点加速度为零，C错；$b$到$c$引力大小逐渐减小，D错。",
+   "answer": "AB",
+   "checkpointTags": [
+    "分子力随距离的变化 F-r 图像",
+    "平衡位置 r₀ 与分子力的表现",
+    "分子势能及其变化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M55 205 H410 M70 205 V25\"/><path d=\"M62 33 l8 -10 l8 10 M402 197 l10 8 l-10 8\" fill=\"#111\"/><path d=\"M105 45 C125 120 140 165 175 178 C215 192 245 150 300 138 C340 130 380 128 405 130\" stroke=\"#06c\"/><path d=\"M205 205 V180\" stroke=\"#09c\" stroke-dasharray=\"5 4\"/><circle cx=\"118\" cy=\"205\" r=\"4\" fill=\"#111\"/><circle cx=\"140\" cy=\"205\" r=\"4\" fill=\"#111\"/><circle cx=\"205\" cy=\"205\" r=\"4\" fill=\"#111\"/><circle cx=\"335\" cy=\"205\" r=\"4\" fill=\"#111\"/><text x=\"40\" y=\"40\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">F</text><text x=\"45\" y=\"212\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"418\" y=\"222\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">x</text><text x=\"112\" y=\"232\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">d</text><text x=\"140\" y=\"232\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">c</text><text x=\"205\" y=\"232\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">b</text><text x=\"335\" y=\"232\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 240\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M55 205 H410 M70 205 V25\"/><path d=\"M62 33 l8 -10 l8 10 M402 197 l10 8 l-10 8\" fill=\"#111\"/><path d=\"M105 45 C125 120 140 165 175 178 C215 192 245 150 300 138 C340 130 380 128 405 130\" stroke=\"#06c\"/><path d=\"M205 205 V180\" stroke=\"#09c\" stroke-dasharray=\"5 4\"/><circle cx=\"118\" cy=\"205\" r=\"4\" fill=\"#111\"/><circle cx=\"140\" cy=\"205\" r=\"4\" fill=\"#111\"/><circle cx=\"205\" cy=\"205\" r=\"4\" fill=\"#111\"/><circle cx=\"335\" cy=\"205\" r=\"4\" fill=\"#111\"/><text x=\"40\" y=\"40\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">F</text><text x=\"45\" y=\"212\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"418\" y=\"222\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">x</text><text x=\"112\" y=\"232\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">d</text><text x=\"140\" y=\"232\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">c</text><text x=\"205\" y=\"232\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">b</text><text x=\"335\" y=\"232\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text></g></svg>",
+   "id": "mock-dx3-08-physics-08",
+   "no": "8",
+   "options": [
+    "A.从$a$到$c$过程中，分子力表现为引力",
+    "B.在$c$点处，乙分子的速度最大",
+    "C.在$c$点处，乙分子的加速度最大",
+    "D.从$b$到$c$过程中两分子间的分子力逐渐增大"
+   ],
+   "paperId": "mock-dx3-08-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "1.1 分子动理论的基本内容 分层作业",
+   "stem": "（2023·全国·高三专题练习）（多选）如图所示，甲分子固定于坐标原点$O$，乙分子位于$x$轴上，甲、乙两分子间的作用力与两分子间距离的关系如图中曲线所示，$F>0$为斥力，$F<0$为引力。$a$、$b$、$c$、$d$为$x$轴上四个特定的位置，现将乙分子从$a$点静止释放移动到$d$的过程中，下列说法正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "分子力",
+    "F-x图像"
+   ],
+   "type": "多选",
+   "year": 2023
+  },
+  {
+   "analysis": "独立求解：$r=r_0$时引力斥力等大反向而非不存在，A错；$r$增大时引力斥力都减小、斥力减小更快，B错；趋近至$r_0$前引力做正功，合力为零时动能最大，C对；$r=10^{-9}\\ \\mathrm{m}$约为$10r_0$，分子力可忽略，D对。",
+   "answer": "CD",
+   "checkpointTags": [
+    "分子间引力与斥力同时存在",
+    "平衡位置 r₀ 与分子力的表现",
+    "分子力随距离的变化 F-r 图像"
+   ],
+   "id": "mock-dx3-08-physics-09",
+   "no": "9",
+   "options": [
+    "A.当分子间的距离$r=r_0$时，分子力为零，说明此时分子间既不存在引力，也不存在斥力",
+    "B.分子力随分子间距离的变化而变化，当$r>r_0$时，随着距离的增大，分子间的引力和斥力都增大，但引力比斥力增大得快，故分子力表现为引力",
+    "C.分子$a$在分子力作用下从无穷远处趋近固定不动的分子$b$，当$b$对$a$的作用力为零时$a$的动能最大",
+    "D.当分子间的距离$r=10^{-9}\\ \\mathrm{m}$时，分子间的作用力可以忽略不计"
+   ],
+   "paperId": "mock-dx3-08-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "1.1 分子动理论的基本内容 分层作业",
+   "stem": "（2022·全国·高三专题练习）（多选）以下关于分子间相互作用力的说法中，正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "分子力",
+    "平衡位置"
+   ],
+   "type": "多选",
+   "year": 2023
+  },
+  {
+   "analysis": "独立求解：A、D为分子动理论基本内容；引力斥力大小随距离而变，B错；微粒越小布朗运动越明显，C错。",
+   "answer": "AD",
+   "checkpointTags": [
+    "分子动理论的基本内容",
+    "分子间引力与斥力同时存在",
+    "布朗运动及其特点"
+   ],
+   "id": "mock-dx3-08-physics-10",
+   "no": "10",
+   "options": [
+    "A.分子在永不停息地做无规则运动",
+    "B.分子间同时存在着引力和斥力，其中引力总比斥力大",
+    "C.悬浮微粒越大越容易被分子碰撞，所以布朗运动越明显",
+    "D.构成物质的分子之间有间隙"
+   ],
+   "paperId": "mock-dx3-08-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "1.1 分子动理论的基本内容 分层作业",
+   "stem": "（2022·广东珠海·高二期末）（多选）关于分子动理论，下列说法正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "分子动理论"
+   ],
+   "type": "多选",
+   "year": 2023
+  },
+  {
+   "analysis": "独立求解：布朗运动是悬浮颗粒的运动、反映气体分子无规则运动，A、B错；颗粒越小越明显，C对；长时间悬浮源于布朗运动而非浮力，D错。",
+   "answer": "C",
+   "checkpointTags": [
+    "布朗运动及其特点",
+    "布朗运动的微观解释"
+   ],
+   "id": "mock-dx3-08-physics-11",
+   "no": "11",
+   "options": [
+    "A.布朗运动是气体分子的无规则运动",
+    "B.布朗运动反映了气体分子之间存在着斥力",
+    "C.悬浮在气体中的颗粒越小，布朗运动越明显",
+    "D.当固态或液态颗粒很小时，能很长时间都悬浮在气体中，这是因为气体浮力作用"
+   ],
+   "paperId": "mock-dx3-08-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "1.1 分子动理论的基本内容 分层作业",
+   "stem": "(2021山东青岛期中)研究发现，新冠病毒感染的肺炎传播途径之一是气溶胶传播。气溶胶是指悬浮在气体介质中的固态或液态颗粒所组成的气态分散系统，这些固态或液态颗粒在气体中做布朗运动。关于气溶胶做的布朗运动，下列说法正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "布朗运动",
+    "气溶胶"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "独立求解：$a$位置分布范围大、运动更剧烈；水温相同时$a$颗粒较小即$b$较大，A对；颗粒相同时$a$处水温更高，B错；反映水分子无规则运动，C错；连线不是轨迹，D错。",
+   "answer": "A",
+   "checkpointTags": [
+    "布朗运动及其特点",
+    "热运动与温度",
+    "布朗运动的微观解释"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 225\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M20 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M44 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M68 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M92 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M116 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M140 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M164 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M188 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M212 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M236 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M260 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M284 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M308 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M332 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M356 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M380 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M404 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M428 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 20 H430\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 44 H430\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 68 H430\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 92 H430\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 116 H430\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 140 H430\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 164 H430\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 188 H430\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 212 H430\" stroke=\"#bbb\" stroke-width=\"0.7\"/><polyline points=\"45,60 80,45 70,95 115,75 100,135 150,110 135,175 185,150 205,85 225,140\"/><circle cx=\"45\" cy=\"60\" r=\"4\" fill=\"#111\"/><circle cx=\"80\" cy=\"45\" r=\"4\" fill=\"#111\"/><circle cx=\"70\" cy=\"95\" r=\"4\" fill=\"#111\"/><circle cx=\"115\" cy=\"75\" r=\"4\" fill=\"#111\"/><circle cx=\"100\" cy=\"135\" r=\"4\" fill=\"#111\"/><circle cx=\"150\" cy=\"110\" r=\"4\" fill=\"#111\"/><circle cx=\"135\" cy=\"175\" r=\"4\" fill=\"#111\"/><circle cx=\"185\" cy=\"150\" r=\"4\" fill=\"#111\"/><circle cx=\"205\" cy=\"85\" r=\"4\" fill=\"#111\"/><circle cx=\"225\" cy=\"140\" r=\"4\" fill=\"#111\"/><polyline points=\"300,80 330,65 320,110 355,90 345,140 380,115 370,165 405,140\"/><circle cx=\"300\" cy=\"80\" r=\"4\" fill=\"#111\"/><circle cx=\"330\" cy=\"65\" r=\"4\" fill=\"#111\"/><circle cx=\"320\" cy=\"110\" r=\"4\" fill=\"#111\"/><circle cx=\"355\" cy=\"90\" r=\"4\" fill=\"#111\"/><circle cx=\"345\" cy=\"140\" r=\"4\" fill=\"#111\"/><circle cx=\"380\" cy=\"115\" r=\"4\" fill=\"#111\"/><circle cx=\"370\" cy=\"165\" r=\"4\" fill=\"#111\"/><circle cx=\"405\" cy=\"140\" r=\"4\" fill=\"#111\"/><text x=\"218\" y=\"78\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">P</text><text x=\"232\" y=\"152\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Q</text><text x=\"135\" y=\"205\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text><text x=\"360\" y=\"205\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">b</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 225\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M20 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M44 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M68 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M92 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M116 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M140 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M164 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M188 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M212 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M236 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M260 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M284 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M308 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M332 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M356 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M380 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M404 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M428 15 V215\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 20 H430\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 44 H430\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 68 H430\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 92 H430\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 116 H430\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 140 H430\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 164 H430\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 188 H430\" stroke=\"#bbb\" stroke-width=\"0.7\"/><path d=\"M15 212 H430\" stroke=\"#bbb\" stroke-width=\"0.7\"/><polyline points=\"45,60 80,45 70,95 115,75 100,135 150,110 135,175 185,150 205,85 225,140\"/><circle cx=\"45\" cy=\"60\" r=\"4\" fill=\"#111\"/><circle cx=\"80\" cy=\"45\" r=\"4\" fill=\"#111\"/><circle cx=\"70\" cy=\"95\" r=\"4\" fill=\"#111\"/><circle cx=\"115\" cy=\"75\" r=\"4\" fill=\"#111\"/><circle cx=\"100\" cy=\"135\" r=\"4\" fill=\"#111\"/><circle cx=\"150\" cy=\"110\" r=\"4\" fill=\"#111\"/><circle cx=\"135\" cy=\"175\" r=\"4\" fill=\"#111\"/><circle cx=\"185\" cy=\"150\" r=\"4\" fill=\"#111\"/><circle cx=\"205\" cy=\"85\" r=\"4\" fill=\"#111\"/><circle cx=\"225\" cy=\"140\" r=\"4\" fill=\"#111\"/><polyline points=\"300,80 330,65 320,110 355,90 345,140 380,115 370,165 405,140\"/><circle cx=\"300\" cy=\"80\" r=\"4\" fill=\"#111\"/><circle cx=\"330\" cy=\"65\" r=\"4\" fill=\"#111\"/><circle cx=\"320\" cy=\"110\" r=\"4\" fill=\"#111\"/><circle cx=\"355\" cy=\"90\" r=\"4\" fill=\"#111\"/><circle cx=\"345\" cy=\"140\" r=\"4\" fill=\"#111\"/><circle cx=\"380\" cy=\"115\" r=\"4\" fill=\"#111\"/><circle cx=\"370\" cy=\"165\" r=\"4\" fill=\"#111\"/><circle cx=\"405\" cy=\"140\" r=\"4\" fill=\"#111\"/><text x=\"218\" y=\"78\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">P</text><text x=\"232\" y=\"152\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">Q</text><text x=\"135\" y=\"205\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text><text x=\"360\" y=\"205\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">b</text></g></svg>",
+   "id": "mock-dx3-08-physics-12",
+   "no": "12",
+   "options": [
+    "A.若水温相同，则炭粒$b$颗粒较大",
+    "B.若两炭粒大小相同，则炭粒$a$所处的水中水温更低",
+    "C.两颗炭粒运动的位置连线图反映了碳分子的运动是无规则运动",
+    "D.炭粒$a$在$P$、$Q$两点间的运动一定是直线运动"
+   ],
+   "paperId": "mock-dx3-08-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "1.1 分子动理论的基本内容 分层作业",
+   "stem": "(2021山东烟台期中)某同学用显微镜观察用水稀释的墨汁中小炭粒的运动情况，在两次实验中分别追踪小炭粒$a$、$b$的运动，每隔$30\\ \\mathrm{s}$把炭粒的位置记录下来，然后用线段把这些位置按时间顺序依次连接起来，得到如图所示的两颗炭粒运动的位置连线图，其中$P$、$Q$两点是炭粒$a$运动的位置连线上的两点，则下列说法中正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "布朗运动"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "独立求解：多吸入质量$\\Delta m=(2.1-1.3)\\times2\\times10^{-3}\\ \\mathrm{kg}=1.6\\times10^{-3}\\ \\mathrm{kg}$，分子数$\\Delta N=\\frac{\\Delta m}{M}N_A\\approx3\\times10^{22}$，B对。",
+   "answer": "B",
+   "checkpointTags": [
+    "阿伏加德罗常数：宏观量与微观量的桥梁",
+    "分子体积与分子个数的估算"
+   ],
+   "id": "mock-dx3-08-physics-13",
+   "no": "13",
+   "options": [
+    "A.$3\\times10^{21}$",
+    "B.$3\\times10^{22}$",
+    "C.$3\\times10^{23}$",
+    "D.$3\\times10^{24}$"
+   ],
+   "paperId": "mock-dx3-08-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "1.1 分子动理论的基本内容 分层作业",
+   "stem": "(2022山东淄博二模)某潜水员在岸上和海底吸入空气的密度分别为$1.3\\ \\mathrm{kg\\cdot m^{-3}}$和$2.1\\ \\mathrm{kg\\cdot m^{-3}}$，空气的摩尔质量为$0.029\\ \\mathrm{kg\\cdot mol^{-1}}$，阿伏加德罗常数$N_A=6.02\\times10^{23}\\ \\mathrm{mol^{-1}}$。若潜水员呼吸一次吸入$2\\ \\mathrm{L}$空气，试估算潜水员在海底比在岸上每呼吸一次多吸入空气的分子数约为（　　）",
+   "subject": "物理",
+   "tags": [
+    "阿伏伽德罗常数",
+    "分子数估算"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "独立求解：引力斥力始终同时存在，A、B错；$0.5r_0$到$r_0$斥力合力单调减小至零，C错；$r_0$到$10r_0$引力合力先增大后减小，D对。",
+   "answer": "D",
+   "checkpointTags": [
+    "分子间引力与斥力同时存在",
+    "分子力随距离的变化 F-r 图像",
+    "平衡位置 r₀ 与分子力的表现"
+   ],
+   "id": "mock-dx3-08-physics-14",
+   "no": "14",
+   "options": [
+    "A.当分子间的距离$r<r_0$时，它们之间只有斥力作用",
+    "B.当分子间的距离$r=r_0$时，分子不受力",
+    "C.在分子间的距离从$0.5r_0$增大到$r_0$的过程中，分子间相互作用力的合力先减小再增大",
+    "D.在分子间的距离从$r_0$增大到$10r_0$的过程中，分子间相互作用力的合力先增大再减小"
+   ],
+   "paperId": "mock-dx3-08-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "1.1 分子动理论的基本内容 分层作业",
+   "stem": "(2022山东新泰一中质检)当两个分子间的距离为$r_0$时，两个分子正好处于平衡状态。下列关于分子间作用力与分子间距离的关系说法正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "分子力",
+    "平衡位置"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "独立求解：斥力随距离变化更陡，$cd$为斥力曲线、$ab$为引力曲线，$e$点对应$r_0$数量级$10^{-10}\\ \\mathrm{m}$，B对、A错；距离大于$r_0$表现为引力，C错；距离增大时分子力先做负功后做正功，D错。",
+   "answer": "B",
+   "checkpointTags": [
+    "分子力随距离的变化 F-r 图像",
+    "分子间引力与斥力同时存在",
+    "平衡位置 r₀ 与分子力的表现"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 225 H395 M75 225 V25\"/><path d=\"M67 33 l8 -10 l8 10 M387 217 l10 8 l-10 8\" fill=\"#111\"/><path d=\"M92 62 C160 95 250 160 345 195\" stroke=\"#06c\"/><path d=\"M105 38 C140 105 210 185 365 212\" stroke=\"#c33\"/><text x=\"45\" y=\"40\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">F</text><text x=\"52\" y=\"242\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"402\" y=\"242\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">r</text><text x=\"82\" y=\"68\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text><text x=\"352\" y=\"190\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">b</text><text x=\"112\" y=\"34\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">c</text><text x=\"372\" y=\"222\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">d</text><text x=\"140\" y=\"92\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">e</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M60 225 H395 M75 225 V25\"/><path d=\"M67 33 l8 -10 l8 10 M387 217 l10 8 l-10 8\" fill=\"#111\"/><path d=\"M92 62 C160 95 250 160 345 195\" stroke=\"#06c\"/><path d=\"M105 38 C140 105 210 185 365 212\" stroke=\"#c33\"/><text x=\"45\" y=\"40\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">F</text><text x=\"52\" y=\"242\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"402\" y=\"242\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">r</text><text x=\"82\" y=\"68\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">a</text><text x=\"352\" y=\"190\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">b</text><text x=\"112\" y=\"34\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">c</text><text x=\"372\" y=\"222\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">d</text><text x=\"140\" y=\"92\" font-size=\"15\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">e</text></g></svg>",
+   "id": "mock-dx3-08-physics-15",
+   "no": "15",
+   "options": [
+    "A.$ab$为斥力曲线，$cd$为引力曲线，$e$点横坐标的数量级为$10^{-10}\\ \\mathrm{m}$",
+    "B.$ab$为引力曲线，$cd$为斥力曲线，$e$点横坐标的数量级为$10^{-10}\\ \\mathrm{m}$",
+    "C.若两个分子间距离大于$e$点的横坐标，则分子间作用力表现为斥力",
+    "D.若两个分子间距离越来越大，则分子间作用力一直做正功"
+   ],
+   "paperId": "mock-dx3-08-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "1.1 分子动理论的基本内容 分层作业",
+   "stem": "(2021湖北武汉汉阳一中月考)如图所示，纵坐标表示两个分子间力的大小，横坐标表示两个分子间的距离，图中两条曲线分别表示两分子间引力、斥力的大小随分子间距离的变化关系，$e$为两曲线的交点，则下列说法正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "分子力图像",
+    "引力斥力曲线"
+   ],
+   "type": "单选",
+   "year": 2023
+  }
+ ]
+}

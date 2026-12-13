@@ -1,0 +1,167 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx3-13-bio",
+  "province": "全国",
+  "subject": "生物",
+  "totalScore": 11,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "获取代谢物用植物细胞培养；单株优良性状快速繁殖；亲缘近可杂交加单倍体育种；亲缘远用体细胞杂交克服远缘杂交不亲和。",
+   "answer": "A",
+   "checkpointTags": [
+    "植物组织培养技术",
+    "植物体细胞杂交技术",
+    "植物细胞工程的应用",
+    "植物细胞工程的综合流程分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 114\" width=\"560\" height=\"114\"><rect x=\"90\" y=\"6\" width=\"380\" height=\"36\" fill=\"none\" stroke=\"#333\"/><text x=\"280\" y=\"29\" font-size=\"13\" text-anchor=\"middle\">生产目标：获取代谢物→甲；获取植株→优良性状来源</text><path d=\"M280 42 L280 56 M275 50 L280 56 L285 50\" stroke=\"#333\" fill=\"none\"/><rect x=\"90\" y=\"58\" width=\"380\" height=\"36\" fill=\"none\" stroke=\"#333\"/><text x=\"280\" y=\"81\" font-size=\"13\" text-anchor=\"middle\">单株→乙；不同植株且亲本亲缘近→丙；亲缘远→丁</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 114\" width=\"560\" height=\"114\"><rect x=\"90\" y=\"6\" width=\"380\" height=\"36\" fill=\"none\" stroke=\"#333\"/><text x=\"280\" y=\"29\" font-size=\"13\" text-anchor=\"middle\">生产目标：获取代谢物→甲；获取植株→优良性状来源</text><path d=\"M280 42 L280 56 M275 50 L280 56 L285 50\" stroke=\"#333\" fill=\"none\"/><rect x=\"90\" y=\"58\" width=\"380\" height=\"36\" fill=\"none\" stroke=\"#333\"/><text x=\"280\" y=\"81\" font-size=\"13\" text-anchor=\"middle\">单株→乙；不同植株且亲本亲缘近→丙；亲缘远→丁</text></svg>",
+   "id": "mock-dx3-13-bio-q5",
+   "no": "5",
+   "options": [
+    "A. 植物细胞培养、快速繁殖、杂交+单倍体育种、体细胞杂交",
+    "B. 快速繁殖、植物细胞培养、体细胞杂交、杂交+单倍体育种",
+    "C. 快速繁殖、杂交+单倍体育种、植物细胞培养、体细胞杂交",
+    "D. 植物细胞培养、体细胞杂交、快速繁殖、杂交+单倍体育种"
+   ],
+   "paperId": "mock-dx3-13-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "模块检测卷5 生物技术与工程",
+   "stem": "植物细胞工程在生产实践中有着广泛的应用，技术选择的决策流程如图所示（生产目标分获取代谢物与获取植株；获取植株时优良性状来源为单株，或不同植株且亲本亲缘关系近、远，依次对应甲、乙、丙、丁）。甲、乙、丙、丁所代表的最适技术依次为（ ）",
+   "subject": "生物",
+   "tags": [
+    "植物细胞工程",
+    "技术选择"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "差速离心可分离细胞核，A合理；注入核后需激活而非电融合；未能构建ntES不能证明无全能性；比例差异不能直接说明分化程度更高。",
+   "answer": "A",
+   "checkpointTags": [
+    "动物体细胞核移植技术",
+    "胚胎干细胞及其应用",
+    "动物细胞培养"
+   ],
+   "id": "mock-dx3-13-bio-q7",
+   "no": "7",
+   "options": [
+    "A. 利用差速离心法可从解冻组织匀浆液中获得细胞核",
+    "B. 细胞核注入去核卵母细胞后还需采用电融合法将两者融合",
+    "C. 利用心脏来源的细胞核未能成功构建ntES，说明其没有全能性",
+    "D. 利用胰腺细胞的核成功构建ntES的比例比脑低，说明此分化程度更高"
+   ],
+   "paperId": "mock-dx3-13-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "模块检测卷5 生物技术与工程",
+   "stem": "（2026·江西·高考真题）为探究从冰冻多年的组织细胞中“复活”基因组的可能性，研究人员将$-20^{\\circ}C$冷冻后的实验小鼠解冻，检测发现细胞均死亡，细胞膜受损；提取不同组织细胞的细胞核，分别注入去核卵母细胞进行克隆，结果如表（细胞核来源、激活的重构胚数量、发育至桑葚胚的比例、成功构建核移植胚胎干细胞系ntES的比例：脑109个、39.4%、10.1%；胰腺85个、15.3%、1.2%；心脏82个、6.1%、0）。下列叙述合理的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "核移植",
+    "胚胎干细胞"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "结合转录方向与质粒启动子方向，目的基因须反向插入$\\beta$-半乳糖苷酶基因区且避开基因内部XhoI位点，选用HindIII与XbaI双酶切，B正确。",
+   "answer": "B",
+   "checkpointTags": [
+    "PCR 技术",
+    "基因表达载体构建图的分析",
+    "限制性内切核酸酶"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 68\" width=\"720\" height=\"68\"><text x=\"14\" y=\"28\" font-size=\"14\" font-family=\"monospace\">基因A：F1位于左端，内部依次有XhoI、AgeI位点，转录方向向左，F2位于右端下方</text><text x=\"14\" y=\"54\" font-size=\"14\" font-family=\"monospace\">质粒P：Amp抗性基因（ScaI、PvuI）—启动子—复制原点—启动子—β-半乳糖苷酶基因（XhoI、AccI、XbaI、HindIII）</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 68\" width=\"720\" height=\"68\"><text x=\"14\" y=\"28\" font-size=\"14\" font-family=\"monospace\">基因A：F1位于左端，内部依次有XhoI、AgeI位点，转录方向向左，F2位于右端下方</text><text x=\"14\" y=\"54\" font-size=\"14\" font-family=\"monospace\">质粒P：Amp抗性基因（ScaI、PvuI）—启动子—复制原点—启动子—β-半乳糖苷酶基因（XhoI、AccI、XbaI、HindIII）</text></svg>",
+   "id": "mock-dx3-13-bio-q9",
+   "no": "9",
+   "options": [
+    "A. F1、F2的$5^{\\prime}$-端分别含有HindIII、XhoI酶切位点",
+    "B. F1、F2的$5^{\\prime}$-端分别含有HindIII、XbaI酶切位点",
+    "C. F1、F2的$5^{\\prime}$-端分别含有AccI、HindIII酶切位点",
+    "D. F1、F2的$5^{\\prime}$-端分别含有PvuI、ScaI酶切位点"
+   ],
+   "paperId": "mock-dx3-13-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "模块检测卷5 生物技术与工程",
+   "stem": "（2026·湖北·高考真题）为了研究大肠杆菌中蛋白A的结构与功能，通过设计特异性引物F1、F2，用PCR技术从大肠杆菌DNA中扩增基因A，再用质粒P构建表达载体。基因A和质粒P的部分酶切图谱如图所示（基因A左端为F1，内部有XhoI、AgeI位点，转录方向向左，F2在右端；质粒P依次含$Amp^r$抗性基因及其ScaI、PvuI位点、启动子、复制原点、启动子、$\\beta$-半乳糖苷酶基因及其XhoI、AccI、XbaI、HindIII位点）。下列叙述正确的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "PCR引物",
+    "酶切位点",
+    "表达载体"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "延长gRNA可提高识别特异性，D正确；脱氨基不切断磷酸二酯键；点突变不改变肽链长度。",
+   "answer": "D",
+   "checkpointTags": [
+    "蛋白质工程与基因工程的关系",
+    "PCR 技术",
+    "目的基因的筛选与获取"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 114\" width=\"560\" height=\"114\"><rect x=\"90\" y=\"6\" width=\"380\" height=\"36\" fill=\"none\" stroke=\"#333\"/><text x=\"280\" y=\"29\" font-size=\"13\" text-anchor=\"middle\">dCas9/gRNA定位L35P点突变，胞苷脱氨酶使C脱氨基成U</text><path d=\"M280 42 L280 56 M275 50 L280 56 L285 50\" stroke=\"#333\" fill=\"none\"/><rect x=\"90\" y=\"58\" width=\"380\" height=\"36\" fill=\"none\" stroke=\"#333\"/><text x=\"280\" y=\"81\" font-size=\"13\" text-anchor=\"middle\">G-U配对经DNA复制变为A-T，完成C编辑</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 114\" width=\"560\" height=\"114\"><rect x=\"90\" y=\"6\" width=\"380\" height=\"36\" fill=\"none\" stroke=\"#333\"/><text x=\"280\" y=\"29\" font-size=\"13\" text-anchor=\"middle\">dCas9/gRNA定位L35P点突变，胞苷脱氨酶使C脱氨基成U</text><path d=\"M280 42 L280 56 M275 50 L280 56 L285 50\" stroke=\"#333\" fill=\"none\"/><rect x=\"90\" y=\"58\" width=\"380\" height=\"36\" fill=\"none\" stroke=\"#333\"/><text x=\"280\" y=\"81\" font-size=\"13\" text-anchor=\"middle\">G-U配对经DNA复制变为A-T，完成C编辑</text></svg>",
+   "id": "mock-dx3-13-bio-q11",
+   "no": "11",
+   "options": [
+    "A. 图示修复过程中，有磷酸二酯键的断裂和重新生成",
+    "B. 经C编辑完成点突变修复，至少需经过3次DNA复制",
+    "C. 经C编辑修复后的A基因表达的肽链长度发生改变",
+    "D. 为保证点突变修复的准确性，可适当延长gRNA的长度"
+   ],
+   "paperId": "mock-dx3-13-bio",
+   "province": "全国",
+   "score": 2,
+   "source": "模块检测卷5 生物技术与工程",
+   "stem": "研究人员利用CRISPR/dCas9系统的单碱基编辑技术，通过胞嘧啶碱基编辑器（C编辑）修复某基因L35P点突变，使该蛋白35号位由脯氨酸替换为亮氨酸，基本原理如图所示（gRNA识别目的基因序列并与之结合，胞苷脱氨酶将碱基C脱氨基成U，DNA复制后变为A-T配对）。下列说法正确的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "单碱基编辑",
+    "gRNA"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "大肠杆菌适宜培养温度约$37^{\\circ}C$，$72^{\\circ}C$是T的适宜反应温度；诱导物浓度过高可能抑制生长，并非越高产量越高。A、B错误。",
+   "answer": "AB",
+   "checkpointTags": [
+    "将目的基因导入受体细胞",
+    "目的基因的检测与鉴定",
+    "PCR 技术"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"79\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"50\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">携带T基因表达载体</text><path d=\"M89 46 L111 46 M105 41 L111 46 L105 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"113\" y=\"25\" width=\"79\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"153\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">转化大肠杆菌</text><path d=\"M193 46 L215 46 M209 41 L215 46 L209 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"217\" y=\"25\" width=\"79\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"257\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">基因工程菌</text><path d=\"M296 46 L318 46 M312 41 L318 46 L312 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"320\" y=\"25\" width=\"79\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"360\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">加诱导物培养</text><path d=\"M400 46 L422 46 M416 41 L422 46 L416 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"424\" y=\"25\" width=\"79\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"463\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">菌体裂解离心</text><path d=\"M503 46 L525 46 M519 41 L525 46 L519 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"527\" y=\"25\" width=\"79\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"567\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">上清液纯化得T</text><path d=\"M607 46 L629 46 M623 41 L629 46 L623 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"631\" y=\"25\" width=\"79\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"670\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">电泳/PCR检测</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 720 90\" width=\"720\" height=\"90\"><rect x=\"10\" y=\"25\" width=\"79\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"50\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">携带T基因表达载体</text><path d=\"M89 46 L111 46 M105 41 L111 46 L105 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"113\" y=\"25\" width=\"79\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"153\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">转化大肠杆菌</text><path d=\"M193 46 L215 46 M209 41 L215 46 L209 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"217\" y=\"25\" width=\"79\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"257\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">基因工程菌</text><path d=\"M296 46 L318 46 M312 41 L318 46 L312 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"320\" y=\"25\" width=\"79\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"360\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">加诱导物培养</text><path d=\"M400 46 L422 46 M416 41 L422 46 L416 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"424\" y=\"25\" width=\"79\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"463\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">菌体裂解离心</text><path d=\"M503 46 L525 46 M519 41 L525 46 L519 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"527\" y=\"25\" width=\"79\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"567\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">上清液纯化得T</text><path d=\"M607 46 L629 46 M623 41 L629 46 L623 51\" stroke=\"#333\" fill=\"none\"/><rect x=\"631\" y=\"25\" width=\"79\" height=\"42\" fill=\"none\" stroke=\"#333\"/><text x=\"670\" y=\"42\" font-size=\"12\" text-anchor=\"middle\">电泳/PCR检测</text></svg>",
+   "id": "mock-dx3-13-bio-q18",
+   "no": "18",
+   "options": [
+    "A. 需在$72^{\\circ}C$条件下培养基因工程菌",
+    "B. 添加高浓度的诱导物可获得高产量的T",
+    "C. 可根据电泳结果初步评价T的纯度",
+    "D. 可根据PCR产物的多少计算T的活性"
+   ],
+   "paperId": "mock-dx3-13-bio",
+   "province": "全国",
+   "score": 3,
+   "source": "模块检测卷5 生物技术与工程",
+   "stem": "（2026·江西·高考真题）研究人员按图示流程制备T基因编码的耐高温DNA聚合酶T（携带T基因的表达载体转化大肠杆菌得基因工程菌，培养一定时间加入诱导物，培养后离心，菌体裂解、离心，上清液纯化得T，分别用电泳和PCR检测）。下列关于该流程的叙述，错误的是（ ）",
+   "subject": "生物",
+   "tags": [
+    "基因工程菌",
+    "诱导表达"
+   ],
+   "type": "多选",
+   "year": 2026
+  }
+ ]
+}

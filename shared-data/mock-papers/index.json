@@ -1,5 +1,5 @@
 {
- "batch": "抖音定向批合入（2026-12-14，Victoria 02:16明确同意）新增5套/26题（物理26；终查重剔除0题，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1382套、结构化1375套/19102题，距25000差5898道。三镜像已同步。语文/地理零新增。",
+ "batch": "定向补缺第3批合入（2026-12-14，Victoria 02:16明确同意）新增17套/382题（物理192、数学78、化学52、生物60；终查重剔除130题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1399套、结构化1392套/19484题，距25000差5516道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -42661,24 +42661,551 @@
    "title": "高二物理光的衍射与偏振定向练习（抖音定向批）",
    "totalScore": 24,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2026-2020年山东高考物理电学实验题汇编（2020—2025年山东卷第14题）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx3-00-physics",
+   "note": "定向补缺第3批合入（双验闸门，终查重后入库3题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026-2020年山东高考物理电学实验题汇编（2020—2025年山东卷第14题）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "山东",
+   "questionCount": 3,
+   "structure": {
+    "objective": 1,
+    "subjective": 2
+   },
+   "structuredFile": "mock-dx3-00-physics.json",
+   "subject": "物理",
+   "title": "2026-2020年山东高考物理电学实验题汇编（2020—2025年山东卷第14题）",
+   "totalScore": 24,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "第十一章 电路及其应用 单元检测（B卷）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx3-01-physics",
+   "note": "定向补缺第3批合入（双验闸门，终查重后入库1题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "第十一章 电路及其应用 单元检测（B卷）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 1,
+   "structure": {
+    "objective": 1,
+    "subjective": 0
+   },
+   "structuredFile": "mock-dx3-01-physics.json",
+   "subject": "物理",
+   "title": "第十一章 电路及其应用 单元检测（B卷）",
+   "totalScore": 4,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高一数学专题训练｜函数的零点问题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx3-16-math",
+   "note": "定向补缺第3批合入（双验闸门，终查重后入库8题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高一数学专题训练｜函数的零点问题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 8,
+   "structure": {
+    "objective": 0,
+    "subjective": 8
+   },
+   "structuredFile": "mock-dx3-16-math.json",
+   "subject": "数学",
+   "title": "高一数学专题训练｜函数的零点问题",
+   "totalScore": 96,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高中物理电学实验",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx3-02-physics",
+   "note": "定向补缺第3批合入（双验闸门，终查重后入库20题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高中物理电学实验",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 20,
+   "structure": {
+    "objective": 3,
+    "subjective": 17
+   },
+   "structuredFile": "mock-dx3-02-physics.json",
+   "subject": "物理",
+   "title": "高中物理电学实验",
+   "totalScore": 200,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "第13章 电磁感应与电磁波初步 单元检测（B卷）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 60,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx3-06-physics",
+   "note": "定向补缺第3批合入（双验闸门，终查重后入库18题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "第13章 电磁感应与电磁波初步 单元检测（B卷）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 18,
+   "structure": {
+    "objective": 12,
+    "subjective": 6
+   },
+   "structuredFile": "mock-dx3-06-physics.json",
+   "subject": "物理",
+   "title": "第13章 电磁感应与电磁波初步 单元检测（B卷）",
+   "totalScore": 98,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "光学（25年高考真题）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx3-03-guangxue-2025-physics",
+   "note": "定向补缺第3批合入（双验闸门，终查重后入库3题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "光学（25年高考真题）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 3,
+   "structure": {
+    "objective": 2,
+    "subjective": 1
+   },
+   "structuredFile": "mock-dx3-03-guangxue-2025-physics.json",
+   "subject": "物理",
+   "title": "光学（25年高考真题）",
+   "totalScore": 14,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "专题十四 光学 电磁波",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 180,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics",
+   "note": "定向补缺第3批合入（双验闸门，终查重后入库52题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "专题十四 光学 电磁波",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 52,
+   "structure": {
+    "objective": 39,
+    "subjective": 13
+   },
+   "structuredFile": "mock-dx3-04-zhuanti14-guangxue-dianchibo-physics.json",
+   "subject": "物理",
+   "title": "专题十四 光学 电磁波",
+   "totalScore": 310,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "1.1 分子动理论的基本内容 分层作业",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx3-08-physics",
+   "note": "定向补缺第3批合入（双验闸门，终查重后入库15题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "1.1 分子动理论的基本内容 分层作业",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 15,
+   "structure": {
+    "objective": 15,
+    "subjective": 0
+   },
+   "structuredFile": "mock-dx3-08-physics.json",
+   "subject": "物理",
+   "title": "1.1 分子动理论的基本内容 分层作业",
+   "totalScore": 74,
+   "year": 2023
+  },
+  {
+   "answerFile": {
+    "filename": "专题十五 热学（高考真题汇编）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx3-09-physics",
+   "note": "定向补缺第3批合入（双验闸门，终查重后入库80题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "专题十五 热学（高考真题汇编）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 80,
+   "structure": {
+    "objective": 43,
+    "subjective": 37
+   },
+   "structuredFile": "mock-dx3-09-physics.json",
+   "subject": "物理",
+   "title": "专题十五 热学（高考真题汇编）",
+   "totalScore": 440,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "高二化学限时练1（有机化合物的分类方法）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 30,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx3-10-chem",
+   "note": "定向补缺第3批合入（双验闸门，终查重后入库8题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高二化学限时练1（有机化合物的分类方法）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 8,
+   "structure": {
+    "objective": 6,
+    "subjective": 2
+   },
+   "structuredFile": "mock-dx3-10-chem.json",
+   "subject": "化学",
+   "title": "高二化学限时练1（有机化合物的分类方法）",
+   "totalScore": 36,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "有机攻坚克难·有机物的结构与性质专项训练",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 60,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx3-11-chem",
+   "note": "定向补缺第3批合入（双验闸门，终查重后入库32题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "有机攻坚克难·有机物的结构与性质专项训练",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 32,
+   "structure": {
+    "objective": 32,
+    "subjective": 0
+   },
+   "structuredFile": "mock-dx3-11-chem.json",
+   "subject": "化学",
+   "title": "有机攻坚克难·有机物的结构与性质专项训练",
+   "totalScore": 113,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "第四章章末检查",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx3-12-chem",
+   "note": "定向补缺第3批合入（双验闸门，终查重后入库12题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "第四章章末检查",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 12,
+   "structure": {
+    "objective": 9,
+    "subjective": 3
+   },
+   "structuredFile": "mock-dx3-12-chem.json",
+   "subject": "化学",
+   "title": "第四章章末检查",
+   "totalScore": 61,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "模块检测卷5 生物技术与工程",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx3-13-bio",
+   "note": "定向补缺第3批合入（双验闸门，终查重后入库5题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "模块检测卷5 生物技术与工程",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 5,
+   "structure": {
+    "objective": 5,
+    "subjective": 0
+   },
+   "structuredFile": "mock-dx3-13-bio.json",
+   "subject": "生物",
+   "title": "模块检测卷5 生物技术与工程",
+   "totalScore": 11,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 60,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx3-14-bio",
+   "note": "定向补缺第3批合入（双验闸门，终查重后入库25题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 25,
+   "structure": {
+    "objective": 25,
+    "subjective": 0
+   },
+   "structuredFile": "mock-dx3-14-bio.json",
+   "subject": "生物",
+   "title": "高2027届新高三一轮复习选择专项巩固练习（补充专项：选必三综合）",
+   "totalScore": 55,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2026真题汇编选择版（选择性必修三）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-dx3-15-bio",
+   "note": "定向补缺第3批合入（双验闸门，终查重后入库30题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026真题汇编选择版（选择性必修三）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 30,
+   "structure": {
+    "objective": 30,
+    "subjective": 0
+   },
+   "structuredFile": "mock-dx3-15-bio.json",
+   "subject": "生物",
+   "title": "2026真题汇编选择版（选择性必修三）",
+   "totalScore": 60,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "专题02 复数",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx3-17-math",
+   "note": "定向补缺第3批合入（双验闸门，终查重后入库52题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "专题02 复数",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 52,
+   "structure": {
+    "objective": 38,
+    "subjective": 14
+   },
+   "structuredFile": "mock-dx3-17-math.json",
+   "subject": "数学",
+   "title": "专题02 复数",
+   "totalScore": 260,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "第十章 计数原理、概率、随机变量及其分布（举一反三综合训练）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-dx3-18-math",
+   "note": "定向补缺第3批合入（双验闸门，终查重后入库18题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "第十章 计数原理、概率、随机变量及其分布（举一反三综合训练）",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 18,
+   "structure": {
+    "objective": 10,
+    "subjective": 8
+   },
+   "structuredFile": "mock-dx3-18-math.json",
+   "subject": "数学",
+   "title": "第十章 计数原理、概率、随机变量及其分布（举一反三综合训练）",
+   "totalScore": 144,
+   "year": 2025
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 269,
-   "structured": 3554
+   "papers": 272,
+   "structured": 3606
   },
   "数学": {
-   "papers": 332,
-   "structured": 4415
+   "papers": 335,
+   "structured": 4493
   },
   "物理": {
-   "papers": 306,
-   "structured": 3440
+   "papers": 314,
+   "structured": 3632
   },
   "生物": {
-   "papers": 257,
-   "structured": 3608
+   "papers": 260,
+   "structured": 3668
   },
   "英语": {
    "papers": 218,
@@ -42689,11 +43216,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 1382,
+  "papers": 1399,
   "searchIndexEntries": 728,
-  "structuredPapers": 1375,
-  "structuredQuestions": 19102
+  "structuredPapers": 1392,
+  "structuredQuestions": 19484
  },
  "updatedAt": "2026-12-14",
- "version": 134
+ "version": 135
 }

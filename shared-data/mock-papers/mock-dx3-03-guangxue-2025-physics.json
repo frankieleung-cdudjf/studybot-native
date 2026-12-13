@@ -1,0 +1,100 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx3-03-guangxue-2025-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 14,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "条纹间距$\\Delta x=\\frac{L}{d}\\lambda$，转动$P_{2}$时$L$、$d$、$\\lambda$均不变，间距不变；两偏振片透振方向夹角增大，透过$P_{2}$的光强减小，条纹亮度减小。故选A。原答案A，独立复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "光的干涉现象与相干条件",
+    "条纹间距公式",
+    "光的偏振现象"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M120 35 V95 M120 125 V215 M175 35 V215 M345 25 V225\"/><path d=\"M45 75 H105 M45 105 H105 M45 135 H105 M175 125 H345\" stroke-dasharray=\"4 4\"/><text x=\"105\" y=\"90\" fill=\"#111\" stroke=\"none\">S₁</text><text x=\"105\" y=\"150\" fill=\"#111\" stroke=\"none\">S₂</text><text x=\"330\" y=\"20\" fill=\"#111\" stroke=\"none\">光屏</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">P1在双缝左侧，P2在双缝右侧</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">光屏在右，OO′为轴线</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M120 35 V95 M120 125 V215 M175 35 V215 M345 25 V225\"/><path d=\"M45 75 H105 M45 105 H105 M45 135 H105 M175 125 H345\" stroke-dasharray=\"4 4\"/><text x=\"105\" y=\"90\" fill=\"#111\" stroke=\"none\">S₁</text><text x=\"105\" y=\"150\" fill=\"#111\" stroke=\"none\">S₂</text><text x=\"330\" y=\"20\" fill=\"#111\" stroke=\"none\">光屏</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">P1在双缝左侧，P2在双缝右侧</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">光屏在右，OO′为轴线</text></g></svg>",
+   "id": "MOCK-DX3-03-PHYSICS-01",
+   "no": "1",
+   "options": [
+    "A.条纹间距不变，亮度减小",
+    "B.条纹间距增大，亮度不变",
+    "C.条纹间距减小，亮度减小",
+    "D.条纹间距不变，亮度增大"
+   ],
+   "paperId": "mock-dx3-03-guangxue-2025-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "光学（25年高考真题）",
+   "stem": "（2025·山东·高考真题）用如图所示的装置观察光的干涉和偏振现象。狭缝$S_{1}$、$S_{2}$关于$OO'$轴对称，光屏垂直于$OO'$轴放置。将偏振片$P_{1}$垂直于$OO'$轴置于双缝左侧，单色平行光沿$OO'$轴方向入射，在屏上观察到干涉条纹，再将偏振片$P_{2}$置于双缝右侧，$P_{1}$、$P_{2}$透振方向平行。保持$P_{1}$不动，将$P_{2}$绕$OO'$轴转动$90°$的过程中，关于光屏上的干涉条纹，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "双缝干涉",
+    "偏振"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "亮点出现与消失对应隔板与空气界面两次临界状态，容器转角满足$2\\theta=\\omega\\Delta t$。临界时隔板与空气界面$\\sin C=\\frac{1}{n}$，溶液与隔板界面$\\frac{\\sin\\theta}{\\sin C}=\\frac{n}{n_{x}}$，联立得$n_{x}=\\frac{1}{\\sin\\theta}=\\frac{1}{\\sin\\left(\\frac{\\omega\\Delta t}{2}\\right)}$。故选A。原答案A，独立复算一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "全反射的判断与综合计算",
+    "临界角",
+    "其他测折射率的方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"115\" r=\"78\"/><path d=\"M210 20 V210 M115 115 H305\" stroke-dasharray=\"5 4\"/><path d=\"M120 30 L185 62 L255 175 L300 215\"/><path d=\"M185 62 l-12 -2 l6 10 M255 175 l-12 0 l7 9\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">俯视图：上半待测溶液，下半空气</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">隔板过圆心，容器逆时针转动</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><circle cx=\"210\" cy=\"115\" r=\"78\"/><path d=\"M210 20 V210 M115 115 H305\" stroke-dasharray=\"5 4\"/><path d=\"M120 30 L185 62 L255 175 L300 215\"/><path d=\"M185 62 l-12 -2 l6 10 M255 175 l-12 0 l7 9\" fill=\"#111\"/><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">俯视图：上半待测溶液，下半空气</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">隔板过圆心，容器逆时针转动</text></g></svg>",
+   "id": "MOCK-DX3-03-PHYSICS-05",
+   "no": "5",
+   "options": [
+    "A.$\\frac{1}{\\sin\\left(\\frac{\\omega\\Delta t}{2}\\right)}$",
+    "B.$\\frac{1}{\\sin\\left(\\frac{\\pi-\\omega\\Delta t}{2}\\right)}$",
+    "C.$\\frac{n}{\\sin\\left(\\frac{\\omega\\Delta t}{2}\\right)}$",
+    "D.$\\frac{n}{\\sin\\left(\\frac{\\pi-\\omega\\Delta t}{2}\\right)}$"
+   ],
+   "paperId": "mock-dx3-03-guangxue-2025-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "光学（25年高考真题）",
+   "stem": "（2025·浙江·高考真题）测量透明溶液折射率的装置如图1所示。在转盘上共轴放置一圆柱形容器，容器被透明隔板平分为两部分，一半充满待测溶液，另一半是空气。一束激光从左侧沿直径方向入射，右侧放置足够大的观测屏。在某次实验中，容器从图2（俯视图）所示位置开始逆时针匀速旋转，此时观测屏上无亮点；随着继续转动，亮点突然出现，并开始计时，经$\\Delta t$后亮点消失。已知转盘转动角速度为$\\omega$，空气折射率为1，隔板折射率为$n$，则待测溶液折射率$n_{x}$为（光从折射率$n_{1}$的介质射入折射率$n_{2}$的介质，入射角与折射角分别为$\\theta_{1}$与$\\theta_{2}$，有$\\frac{\\sin\\theta_{1}}{\\sin\\theta_{2}}=\\frac{n_{2}}{n_{1}}$）（　）",
+   "subject": "物理",
+   "tags": [
+    "全反射",
+    "折射率测量"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)光在$AB$面恰好不能射出，为全反射，选C。(2)此时入射角等于临界角，$\\sin C=\\frac{DE}{OD}=\\frac{DE}{OB}=\\frac{5}{8}$，由$\\sin C=\\frac{1}{n}$得$n=1.6$。原答案一致，独立复算一致。",
+   "answer": "(1)C；(2)1.6",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "其他测折射率的方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M90 180 H330 M90 180 A120 120 0 0 1 330 180\"/><path d=\"M120 240 L210 180 L285 95 L320 60\"/><circle cx=\"210\" cy=\"180\" r=\"3\" fill=\"#111\"/><text x=\"210\" y=\"205\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">半圆玻璃砖直径AB，圆心O</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">D点沿半径射向O，DE垂直CO</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 285\"><rect width=\"100%\" height=\"100%\" fill=\"#fff\"/><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.8\" font-family=\"serif\" font-size=\"15\"><path d=\"M90 180 H330 M90 180 A120 120 0 0 1 330 180\"/><path d=\"M120 240 L210 180 L285 95 L320 60\"/><circle cx=\"210\" cy=\"180\" r=\"3\" fill=\"#111\"/><text x=\"210\" y=\"205\" text-anchor=\"middle\" fill=\"#111\" stroke=\"none\">O</text><text x=\"210\" y=\"238\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">半圆玻璃砖直径AB，圆心O</text><text x=\"210\" y=\"256\" text-anchor=\"middle\" font-size=\"13\" fill=\"#111\" stroke=\"none\">D点沿半径射向O，DE垂直CO</text></g></svg>",
+   "id": "MOCK-DX3-03-PHYSICS-06",
+   "no": "6",
+   "options": [],
+   "paperId": "mock-dx3-03-guangxue-2025-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "光学（25年高考真题）",
+   "stem": "（2025·海南·高考真题）测量某半圆形玻璃砖的折射率，操作步骤如下：I.在白纸上画一条直线，半圆形玻璃砖放白纸上，玻璃砖直径与直线重合，描出直径两端点$A$和$B$，取走玻璃砖，用刻度尺求圆心$O$点，过$O$点作$AB$垂线$CO$，放回玻璃砖，将光屏垂直$AB$贴近玻璃砖$A$点放置。II.沿玻璃砖由$C$向$B$缓慢移动激光笔，使得入射光线平行纸面且始终沿着半径方向射向圆心$O$，从玻璃砖射出的激光在$AB$下方的光屏上恰好消失，记下激光入射点$D$，取走玻璃砖，过$D$点作$CO$的垂线$DE$。(1)步骤II中，当激光从$D$点入射到$O$点在$AB$面下方光屏上恰好消失时是光的_____。A.色散现象　B.衍射现象　C.全反射现象　(2)用刻度尺测得$OB=4.00\\ \\mathrm{cm}$、$DE=2.50\\ \\mathrm{cm}$，则玻璃砖的折射率$n=$_____。",
+   "subject": "物理",
+   "tags": [
+    "全反射",
+    "折射率测量"
+   ],
+   "type": "填空",
+   "year": 2025
+  }
+ ]
+}

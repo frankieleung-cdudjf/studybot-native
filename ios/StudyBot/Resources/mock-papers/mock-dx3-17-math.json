@@ -1,0 +1,1423 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx3-17-math",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 260,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$\\frac{1}{1-3i}=\\frac{1+3i}{10}=\\frac{1}{10}+\\frac{3}{10}i$，虚部为$\\frac{3}{10}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx3-17-math-q1",
+   "no": "1",
+   "options": [
+    "A. $-\\frac{3}{10}$",
+    "B. $-\\frac{1}{10}$",
+    "C. $\\frac{1}{10}$",
+    "D. $\\frac{3}{10}$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点01-1】（2020·全国·高考真题）复数$\\frac{1}{1-3i}$的虚部是（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点01"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=(1+i)(2-i)=3+i$，实部为3。",
+   "answer": "3",
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx3-17-math-q2",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点01-2】（2020·江苏·高考真题）已知$i$是虚数单位，则复数$z=(1+i)(2-i)$的实部是______。",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点01"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=\\frac{1+2i}{i}=2-i$，实部为2。",
+   "answer": "2",
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx3-17-math-q3",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点01-3】（2018·江苏·高考真题）若复数$z$满足$i\\cdot z=1+2i$，其中$i$是虚数单位，则$z$的实部为______。",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点01"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=\\frac{2}{1+i}=1-i$，实部为1。",
+   "answer": "1",
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx3-17-math-q4",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点01-4】（2016·天津·高考真题）$i$是虚数单位，复数$z$满足$(1+i)z=2$，则$z$的实部为______。",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点01"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=(1+2i)(3-i)=5+5i$，实部为5。",
+   "answer": "5",
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx3-17-math-q5",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点01-5】（2016·江苏·高考真题）复数$z=(1+2i)(3-i)$，其中$i$为虚数单位，则$z$的实部是______。",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点01"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$(1+2i)(a+i)=(a-2)+(1+2a)i$，由$a-2=1+2a$得$a=-3$。",
+   "answer": "A",
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "复数的乘、除法运算",
+    "由复数分类求参数"
+   ],
+   "id": "mock-dx3-17-math-q6",
+   "no": "6",
+   "options": [
+    "A. $-3$",
+    "B. $-2$",
+    "C. $2$",
+    "D. $3$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点01-6】（2016·全国·高考真题）设$(1+2i)(a+i)$的实部与虚部相等，其中$a$为实数，则$a=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点01"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$(1+2i)i=-2+i$，实部为$-2$。",
+   "answer": "$-2$",
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx3-17-math-q7",
+   "no": "7",
+   "options": [],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点01-7】（2015·重庆·高考真题）复数$(1+2i)i$的实部为______。",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点01"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$i(1+i)=-1+i$，实部为$-1$。",
+   "answer": "$-1$",
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx3-17-math-q8",
+   "no": "8",
+   "options": [],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点01-8】（2015·北京·高考真题）复数$i(1+i)$的实部为______。",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点01"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$(a+i)(1-ai)=2a+(1-a^2)i=2$，故$2a=2$且$1-a^2=0$，$a=1$。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数相等的充要条件",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx3-17-math-q9",
+   "no": "9",
+   "options": [
+    "A. $-1$",
+    "B. $0$",
+    "C. $1$",
+    "D. $2$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点02-1】（2023·全国甲卷·高考真题）设$a\\in R$，$(a+i)(1-ai)=2$，则$a=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点02"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "右边$=-1+bi$，由复数相等得$a=-1,b=3$。",
+   "answer": "B",
+   "checkpointTags": [
+    "复数相等的充要条件",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx3-17-math-q10",
+   "no": "10",
+   "options": [
+    "A. $a=1,b=-3$",
+    "B. $a=-1,b=3$",
+    "C. $a=-1,b=-3$",
+    "D. $a=1,b=3$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点02-2】（2022·浙江·高考真题）已知$a,b\\in R$，$a+3i=(b+i)i$（$i$为虚数单位），则（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点02"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "左边$=(a+b)+2ai=2i$，故$a+b=0,2a=2$，得$a=1,b=-1$。",
+   "answer": "A",
+   "checkpointTags": [
+    "复数相等的充要条件",
+    "复数的加、减法运算"
+   ],
+   "id": "mock-dx3-17-math-q11",
+   "no": "11",
+   "options": [
+    "A. $a=1,b=-1$",
+    "B. $a=1,b=1$",
+    "C. $a=-1,b=1$",
+    "D. $a=-1,b=-1$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点02-3】（2022·全国乙卷·高考真题）设$(1+2i)a+b=2i$，其中$a,b$为实数，则（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点02"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\bar z=1+2i$，代入得$(1+a+b)+(2a-2)i=0$，解得$a=1,b=-2$。",
+   "answer": "A",
+   "checkpointTags": [
+    "复数相等的充要条件",
+    "共轭复数及其性质"
+   ],
+   "id": "mock-dx3-17-math-q12",
+   "no": "12",
+   "options": [
+    "A. $a=1,b=-2$",
+    "B. $a=-1,b=2$",
+    "C. $a=1,b=2$",
+    "D. $a=-1,b=-2$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点02-4】（2022·全国乙卷·高考真题）已知$z=1-2i$，且$z+a\\bar z+b=0$，其中$a,b$为实数，则（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点02"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设$z=a+bi$，左边$=4a+6bi=4+6i$，得$a=b=1$，$z=1+i$。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数相等的充要条件",
+    "共轭复数及其性质",
+    "复数的代数形式与分类"
+   ],
+   "id": "mock-dx3-17-math-q13",
+   "no": "13",
+   "options": [
+    "A. $1-2i$",
+    "B. $1+2i$",
+    "C. $1+i$",
+    "D. $1-i$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点02-5】（2021·全国乙卷·高考真题）设$2(z+\\bar z)+3(z-\\bar z)=4+6i$，则$z=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点02"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$(a+bi)^2=(a^2-b^2)+2abi=3+4i$，得$a^2-b^2=3,ab=2$，进而$a^2=4,b^2=1$，故$a^2+b^2=5$。",
+   "answer": "$5$，$2$",
+   "checkpointTags": [
+    "复数相等的充要条件",
+    "复数的乘、除法运算",
+    "复数的模"
+   ],
+   "id": "mock-dx3-17-math-q14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点02-6】（2017·浙江·高考真题）已知$a,b\\in R$，$(a+bi)^2=3+4i$（$i$是虚数单位），则$a^2+b^2=$______，$ab=$______。",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点02"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "左边$=(1+b)+(1-b)i=a$，得$1-b=0,1+b=a$，即$b=1,a=2$，$\\frac{a}{b}=2$。",
+   "answer": "2",
+   "checkpointTags": [
+    "复数相等的充要条件",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx3-17-math-q15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点02-7】（2016·天津·高考真题）已知$a,b\\in R$，$i$是虚数单位，若$(1+i)(1-bi)=a$，则$\\frac{a}{b}$的值为______。",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点02"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$2+ai=(1+i)(3+i)=2+4i$，故$a=4$。",
+   "answer": "D",
+   "checkpointTags": [
+    "复数相等的充要条件",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx3-17-math-q16",
+   "no": "16",
+   "options": [
+    "A. $-4$",
+    "B. $-3$",
+    "C. $3$",
+    "D. $4$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点02-8】（2015·全国·高考真题）若$a$为实数，且$\\frac{2+ai}{1+i}=3+i$，则$a=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点02"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "左边$=4a+(a^2-4)i=-4i$，故$4a=0$且$a^2-4=-4$，$a=0$。",
+   "answer": "B",
+   "checkpointTags": [
+    "复数相等的充要条件",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx3-17-math-q17",
+   "no": "17",
+   "options": [
+    "A. $-1$",
+    "B. $0$",
+    "C. $1$",
+    "D. $2$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点02-9】（2015·全国·高考真题）若$a$为实数且$(2+ai)(a-2i)=-4i$，则$a=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点02"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设$z=a+bi$，则$4a+2bi=1+i$，得$a=\\frac{1}{4},b=\\frac{1}{2}$。",
+   "answer": "$\\frac{1}{4}+\\frac{1}{2}i$",
+   "checkpointTags": [
+    "复数相等的充要条件",
+    "共轭复数及其性质",
+    "复数的代数形式与分类"
+   ],
+   "id": "mock-dx3-17-math-q18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点02-10】（2015·上海·高考真题）若复数$z$满足$3z+\\bar z=1+i$，其中$i$是虚数单位，则$z=$______。",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点02"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "A为$2i$是纯虚数；B、D为$-1+i$，C为$-2$，均非纯虚数。",
+   "answer": "A",
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "复数的乘、除法运算",
+    "i 的幂的周期性"
+   ],
+   "id": "mock-dx3-17-math-q19",
+   "no": "19",
+   "options": [
+    "A. $(1+i)^2$",
+    "B. $i^2(1-i)$",
+    "C. $i(1+i)^2$",
+    "D. $i(1+i)$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点03-1】（2017·全国·高考真题）下列各式的运算结果为纯虚数的是（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点03"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$p_1,p_4$正确；$z=i$时$z^2\\in R$但$z\\notin R$，$p_2$假；$z_1=z_2=i$时乘积为实数但$z_1\\ne\\overline{z_2}$，$p_3$假。",
+   "answer": "B",
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "共轭复数及其性质",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx3-17-math-q20",
+   "no": "20",
+   "options": [
+    "A. $p_1,p_3$",
+    "B. $p_1,p_4$",
+    "C. $p_2,p_3$",
+    "D. $p_2,p_4$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点03-2】（2017·全国·高考真题）设有下面四个命题：$p_1$：若复数$z$满足$\\frac{1}{z}\\in R$，则$z\\in R$；$p_2$：若复数$z$满足$z^2\\in R$，则$z\\in R$；$p_3$：若复数$z_1,z_2$满足$z_1z_2\\in R$，则$z_1=\\overline{z_2}$；$p_4$：若复数$z\\in R$，则$\\bar z\\in R$。其中的真命题为（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点03"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\frac{a-i}{2+i}=\\frac{2a-1}{5}-\\frac{a+2}{5}i$为实数，故$a+2=0$，$a=-2$。",
+   "answer": "$-2$",
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "复数的乘、除法运算",
+    "由复数分类求参数"
+   ],
+   "id": "mock-dx3-17-math-q21",
+   "no": "21",
+   "options": [],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点03-3】（2017·天津·高考真题）已知$a\\in R$，$i$为虚数单位，若$\\frac{a-i}{2+i}$为实数，则$a$的值为______。",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点03"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$(1-2i)(a+i)=(a+2)+(1-2a)i$为纯虚数，故$a+2=0$且$1-2a\\ne0$，$a=-2$。",
+   "answer": "$-2$",
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "复数的乘、除法运算",
+    "由复数分类求参数"
+   ],
+   "id": "mock-dx3-17-math-q22",
+   "no": "22",
+   "options": [],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点03-4】（2015·天津·高考真题）$i$是虚数单位，若复数$(1-2i)(a+i)$是纯虚数，则实数$a$的值为______。",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点03"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\bar z=-\\sqrt{2}i$，$z\\bar z=-2i^2=2$。",
+   "answer": "D",
+   "checkpointTags": [
+    "共轭复数及其性质",
+    "复数的乘、除法运算",
+    "复数的模"
+   ],
+   "id": "mock-dx3-17-math-q23",
+   "no": "23",
+   "options": [
+    "A. $-2$",
+    "B. $\\sqrt{2}$",
+    "C. $-\\sqrt{2}$",
+    "D. $2$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点04-1】（2024·全国甲卷·高考真题）设$z=\\sqrt{2}i$，则$z\\bar z=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点04"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\bar z=5-i$，$\\bar z+z=10$，故结果为$10i$。",
+   "answer": "A",
+   "checkpointTags": [
+    "共轭复数及其性质",
+    "复数的加、减法运算",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx3-17-math-q24",
+   "no": "24",
+   "options": [
+    "A. $10i$",
+    "B. $2i$",
+    "C. $10$",
+    "D. $2$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点04-2】（2024·全国甲卷·高考真题）若$z=5+i$，则$i(\\bar z+z)=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点04"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=-1+\\sqrt{3}i$，故$\\bar z=-1-\\sqrt{3}i$。",
+   "answer": "D",
+   "checkpointTags": [
+    "复平面与复数的点表示",
+    "共轭复数及其性质"
+   ],
+   "id": "mock-dx3-17-math-q25",
+   "no": "25",
+   "options": [
+    "A. $1+\\sqrt{3}i$",
+    "B. $1-\\sqrt{3}i$",
+    "C. $-1+\\sqrt{3}i$",
+    "D. $-1-\\sqrt{3}i$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点04-3】（2023·北京·高考真题）在复平面内，复数$z$对应的点的坐标是$(-1,\\sqrt{3})$，则$z$的共轭复数$\\bar z=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点04"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "分母$=1-1+i=i$，$z=\\frac{2+i}{i}=1-2i$，故$\\bar z=1+2i$。",
+   "answer": "B",
+   "checkpointTags": [
+    "i 的幂的周期性",
+    "复数的乘、除法运算",
+    "共轭复数及其性质"
+   ],
+   "id": "mock-dx3-17-math-q26",
+   "no": "26",
+   "options": [
+    "A. $1-2i$",
+    "B. $1+2i$",
+    "C. $2-i$",
+    "D. $2+i$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点04-4】（2023·全国乙卷·高考真题）设$z=\\frac{2+i}{1+i^2+i^5}$，则$\\bar z=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点04"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=-\\frac{1}{2}i$，$\\bar z=\\frac{1}{2}i$，故$z-\\bar z=-i$。",
+   "answer": "A",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "共轭复数及其性质",
+    "复数的加、减法运算"
+   ],
+   "id": "mock-dx3-17-math-q27",
+   "no": "27",
+   "options": [
+    "A. $-i$",
+    "B. $i$",
+    "C. $0$",
+    "D. $1$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点04-5】（2023·全国新Ⅰ卷·高考真题）已知$z=\\frac{1-i}{2+2i}$，则$z-\\bar z=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点04"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$iz+3\\bar z=i(1+i)+3(1-i)=2-2i$，模为$2\\sqrt{2}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "共轭复数及其性质",
+    "复数的模",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx3-17-math-q28",
+   "no": "28",
+   "options": [
+    "A. $4\\sqrt{5}$",
+    "B. $4\\sqrt{2}$",
+    "C. $2\\sqrt{5}$",
+    "D. $2\\sqrt{2}$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点04-6】（2022·全国甲卷·高考真题）若$z=1+i$，则$|iz+3\\bar z|=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点04"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z\\bar z=|z|^2=4$，故原式$=\\frac{-1+\\sqrt{3}i}{3}=-\\frac{1}{3}+\\frac{\\sqrt{3}}{3}i$。",
+   "answer": "C",
+   "checkpointTags": [
+    "共轭复数及其性质",
+    "复数的模",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx3-17-math-q29",
+   "no": "29",
+   "options": [
+    "A. $-1+\\sqrt{3}i$",
+    "B. $-1-\\sqrt{3}i$",
+    "C. $-\\frac{1}{3}+\\frac{\\sqrt{3}}{3}i$",
+    "D. $-\\frac{1}{3}-\\frac{\\sqrt{3}}{3}i$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点04-7】（2022·全国甲卷·高考真题）若$z=-1+\\sqrt{3}i$，则$\\frac{z}{z\\bar z-1}=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点04"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$1-z=\\frac{1}{i}=-i$，$z=1+i$，故$z+\\bar z=2$。",
+   "answer": "D",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "共轭复数及其性质",
+    "复数的加、减法运算"
+   ],
+   "id": "mock-dx3-17-math-q30",
+   "no": "30",
+   "options": [
+    "A. $-2$",
+    "B. $-1$",
+    "C. $1$",
+    "D. $2$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点04-8】（2022·全国新Ⅰ卷·高考真题）若$i(1-z)=1$，则$z+\\bar z=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点04"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设$z=a+bi$，左边$=4a+6bi=4+6i$，得$a=b=1$，$z=1+i$。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数相等的充要条件",
+    "共轭复数及其性质",
+    "复数的代数形式与分类"
+   ],
+   "id": "mock-dx3-17-math-q31",
+   "no": "31",
+   "options": [
+    "A. $1-2i$",
+    "B. $1+2i$",
+    "C. $1+i$",
+    "D. $1-i$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点04-9】（2021·全国乙卷·高考真题）设$2(z+\\bar z)+3(z-\\bar z)=4+6i$，则$z=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点04"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\bar z=2+i$，$z(\\bar z+i)=(2-i)(2+2i)=6+2i$。",
+   "answer": "C",
+   "checkpointTags": [
+    "共轭复数及其性质",
+    "复数的乘、除法运算",
+    "复数的加、减法运算"
+   ],
+   "id": "mock-dx3-17-math-q32",
+   "no": "32",
+   "options": [
+    "A. $6-2i$",
+    "B. $4-2i$",
+    "C. $6+2i$",
+    "D. $4+2i$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点04-10】（2021·全国新Ⅰ卷·高考真题）已知$z=2-i$，则$z(\\bar z+i)=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点04"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$|z|=\\sqrt{(-1)^2+(-1)^2}=\\sqrt{2}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数的模",
+    "复数的代数形式与分类"
+   ],
+   "id": "mock-dx3-17-math-q33",
+   "no": "33",
+   "options": [
+    "A. $0$",
+    "B. $1$",
+    "C. $\\sqrt{2}$",
+    "D. $2$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点05-1】（2024·全国新Ⅱ卷·高考真题）已知$z=-1-i$，则$|z|=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点05"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$2+i^2+2i^3=1-2i$，模为$\\sqrt{5}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "i 的幂的周期性",
+    "复数的模"
+   ],
+   "id": "mock-dx3-17-math-q34",
+   "no": "34",
+   "options": [
+    "A. $1$",
+    "B. $2$",
+    "C. $\\sqrt{5}$",
+    "D. $5$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点05-2】（2023·全国乙卷·高考真题）$|2+i^2+2i^3|=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点05"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$iz+3\\bar z=2-2i$，模为$2\\sqrt{2}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "共轭复数及其性质",
+    "复数的模",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx3-17-math-q35",
+   "no": "35",
+   "options": [
+    "A. $4\\sqrt{5}$",
+    "B. $4\\sqrt{2}$",
+    "C. $2\\sqrt{5}$",
+    "D. $2\\sqrt{2}$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点05-3】（2022·全国甲卷·高考真题）若$z=1+i$，则$|iz+3\\bar z|=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点05"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$|z|=|3-4i|=5$（因$|i|=1$）。",
+   "answer": "B",
+   "checkpointTags": [
+    "复数的模",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx3-17-math-q36",
+   "no": "36",
+   "options": [
+    "A. $1$",
+    "B. $5$",
+    "C. $7$",
+    "D. $25$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点05-4】（2022·北京·高考真题）若复数$z$满足$i\\cdot z=3-4i$，则$|z|=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点05"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=1+2i-i=1+i$，模为$\\sqrt{2}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "i 的幂的周期性",
+    "复数的模",
+    "复数的加、减法运算"
+   ],
+   "id": "mock-dx3-17-math-q37",
+   "no": "37",
+   "options": [
+    "A. $0$",
+    "B. $1$",
+    "C. $\\sqrt{2}$",
+    "D. $2$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点05-5】（2020·全国·高考真题）若$z=1+2i+i^3$，则$|z|=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点05"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z^2=2i$，$z^2-2z=-2$，模为2。",
+   "answer": "D",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "复数的模",
+    "复数运算的综合问题"
+   ],
+   "id": "mock-dx3-17-math-q38",
+   "no": "38",
+   "options": [
+    "A. $0$",
+    "B. $1$",
+    "C. $\\sqrt{2}$",
+    "D. $2$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点05-6】（2020·全国·高考真题）若$z=1+i$，则$|z^2-2z|=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点05"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由$|z_1+z_2|^2+|z_1-z_2|^2=2(|z_1|^2+|z_2|^2)=16$，且$|z_1+z_2|^2=4$，得$|z_1-z_2|^2=12$，故$|z_1-z_2|=2\\sqrt{3}$。",
+   "answer": "$2\\sqrt{3}$",
+   "checkpointTags": [
+    "复数的模",
+    "复数的向量表示",
+    "复数与轨迹、几何综合"
+   ],
+   "id": "mock-dx3-17-math-q39",
+   "no": "39",
+   "options": [],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点05-7】（2020·全国·高考真题）设复数$z_1,z_2$满足$|z_1|=|z_2|=2$，$z_1+z_2=\\sqrt{3}+i$，则$|z_1-z_2|=$______。",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点05"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$|z|=\\frac{|3-i|}{|1+2i|}=\\frac{\\sqrt{10}}{\\sqrt{5}}=\\sqrt{2}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数的模",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx3-17-math-q40",
+   "no": "40",
+   "options": [
+    "A. $2$",
+    "B. $\\sqrt{3}$",
+    "C. $\\sqrt{2}$",
+    "D. $1$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点05-8】（2019·全国·高考真题）设$z=\\frac{3-i}{1+2i}$，则$|z|=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点05"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\frac{5-i}{1+i}=2-3i$，模为$\\sqrt{13}$。",
+   "answer": "$\\sqrt{13}$",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "复数的模"
+   ],
+   "id": "mock-dx3-17-math-q41",
+   "no": "41",
+   "options": [],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点05-9】（2019·天津·高考真题）$i$是虚数单位，则$\\left|\\frac{5-i}{1+i}\\right|$的值为______。",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点05"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$|z|=\\frac{1}{|1+i|}=\\frac{1}{\\sqrt{2}}=\\frac{\\sqrt{2}}{2}$。",
+   "answer": "$\\frac{\\sqrt{2}}{2}$",
+   "checkpointTags": [
+    "复数的模",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx3-17-math-q42",
+   "no": "42",
+   "options": [],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点05-10】（2019·浙江·高考真题）复数$z=\\frac{1}{1+i}$（$i$为虚数单位），则$|z|=$______。",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点05"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$(1+3i)(3-i)=6+8i$，对应点$(6,8)$在第一象限。",
+   "answer": "A",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "复平面与复数的点表示"
+   ],
+   "id": "mock-dx3-17-math-q43",
+   "no": "43",
+   "options": [
+    "A. 第一象限",
+    "B. 第二象限",
+    "C. 第三象限",
+    "D. 第四象限"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点06-1】（2023·全国新Ⅱ卷·高考真题）在复平面内，$(1+3i)(3-i)$对应的点位于（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点06"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=-1+\\sqrt{3}i$，故$\\bar z=-1-\\sqrt{3}i$。",
+   "answer": "D",
+   "checkpointTags": [
+    "复平面与复数的点表示",
+    "共轭复数及其性质"
+   ],
+   "id": "mock-dx3-17-math-q44",
+   "no": "44",
+   "options": [
+    "A. $1+\\sqrt{3}i$",
+    "B. $1-\\sqrt{3}i$",
+    "C. $-1+\\sqrt{3}i$",
+    "D. $-1-\\sqrt{3}i$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点06-2】（2023·北京·高考真题）在复平面内，复数$z$对应的点的坐标是$(-1,\\sqrt{3})$，则$z$的共轭复数$\\bar z=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点06"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\frac{2-i}{1-3i}=\\frac{1+i}{2}$，对应点$\\left(\\frac{1}{2},\\frac{1}{2}\\right)$在第一象限。",
+   "answer": "A",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "复平面与复数的点表示"
+   ],
+   "id": "mock-dx3-17-math-q45",
+   "no": "45",
+   "options": [
+    "A. 第一象限",
+    "B. 第二象限",
+    "C. 第三象限",
+    "D. 第四象限"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点06-3】（2021·全国新Ⅱ卷·高考真题）复数$\\frac{2-i}{1-3i}$在复平面内对应的点所在的象限为（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点06"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=1+2i$，$iz=i-2=-2+i$。",
+   "answer": "B",
+   "checkpointTags": [
+    "复平面与复数的点表示",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-dx3-17-math-q46",
+   "no": "46",
+   "options": [
+    "A. $1+2i$",
+    "B. $-2+i$",
+    "C. $1-2i$",
+    "D. $-2-i$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点06-4】（2020·北京·高考真题）在复平面内，复数$z$对应的点的坐标是$(1,2)$，则$i\\cdot z=$（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点06"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\bar z=-3-2i$，对应点$(-3,-2)$在第三象限。",
+   "answer": "C",
+   "checkpointTags": [
+    "共轭复数及其性质",
+    "复平面与复数的点表示"
+   ],
+   "id": "mock-dx3-17-math-q47",
+   "no": "47",
+   "options": [
+    "A. 第一象限",
+    "B. 第二象限",
+    "C. 第三象限",
+    "D. 第四象限"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点06-5】（2019·全国·高考真题）设$z=-3+2i$，则在复平面内$\\bar z$对应的点位于（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点06"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "点$(x,y)$到点$(0,1)$的距离为1，故$x^2+(y-1)^2=1$。",
+   "answer": "C",
+   "checkpointTags": [
+    "模的几何意义与轨迹问题",
+    "复平面与复数的点表示",
+    "复数的模"
+   ],
+   "id": "mock-dx3-17-math-q48",
+   "no": "48",
+   "options": [
+    "A. $(x+1)^2+y^2=1$",
+    "B. $(x-1)^2+y^2=1$",
+    "C. $x^2+(y-1)^2=1$",
+    "D. $x^2+(y+1)^2=1$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点06-6】（2019·全国·高考真题）设复数$z$满足$|z-i|=1$，$z$在复平面内对应的点为$(x,y)$，则（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点06"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\frac{1}{1-i}=\\frac{1}{2}+\\frac{1}{2}i$，其共轭复数对应点$\\left(\\frac{1}{2},-\\frac{1}{2}\\right)$在第四象限。",
+   "answer": "D",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "共轭复数及其性质",
+    "复平面与复数的点表示"
+   ],
+   "id": "mock-dx3-17-math-q49",
+   "no": "49",
+   "options": [
+    "A. 第一象限",
+    "B. 第二象限",
+    "C. 第三象限",
+    "D. 第四象限"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点06-7】（2018·北京·高考真题）在复平面内，复数$\\frac{1}{1-i}$的共轭复数对应的点位于（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点06"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=i(-2+i)=-1-2i$，对应点$(-1,-2)$在第三象限。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "复平面与复数的点表示"
+   ],
+   "id": "mock-dx3-17-math-q50",
+   "no": "50",
+   "options": [
+    "A. 第一象限",
+    "B. 第二象限",
+    "C. 第三象限",
+    "D. 第四象限"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点06-8】（2017·全国·高考真题）复平面内表示复数$z=i(-2+i)$的点位于（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点06"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$(1-i)(a+i)=(a+1)+(1-a)i$，第二象限要求$a+1<0$且$1-a>0$，得$a<-1$。",
+   "answer": "B",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "复平面与复数的点表示",
+    "由复数分类求参数"
+   ],
+   "id": "mock-dx3-17-math-q51",
+   "no": "51",
+   "options": [
+    "A. $(-\\infty,1)$",
+    "B. $(-\\infty,-1)$",
+    "C. $(1,+\\infty)$",
+    "D. $(-1,+\\infty)$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点06-9】（2017·北京·高考真题）若复数$(1-i)(a+i)$在复平面内对应的点在第二象限，则实数$a$的取值范围是（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点06"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "第四象限要求$m+3>0$且$m-1<0$，得$-3<m<1$。",
+   "answer": "A",
+   "checkpointTags": [
+    "复平面与复数的点表示",
+    "复数的代数形式与分类",
+    "由复数分类求参数"
+   ],
+   "id": "mock-dx3-17-math-q52",
+   "no": "52",
+   "options": [
+    "A. $(-3,1)$",
+    "B. $(-1,3)$",
+    "C. $(1,+\\infty)$",
+    "D. $(-\\infty,-3)$"
+   ],
+   "paperId": "mock-dx3-17-math",
+   "province": "全国",
+   "score": 5,
+   "source": "专题02 复数",
+   "stem": "【考点06-10】（2016·全国·高考真题）已知$z=(m+3)+(m-1)i$在复平面内对应的点在第四象限，则实数$m$的取值范围是（ ）",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "考点06"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}
