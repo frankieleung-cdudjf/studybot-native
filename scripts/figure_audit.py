@@ -59,7 +59,7 @@ def audit():
              f'- 已有图示: {withfig}',
              f'- 明示无法重绘(unable): {sum(v for (s,k),v in by_subject.items() if k=="unable")}',
              f'- 图依赖无图(缺陷): {len(missing)}', '', '## 分科缺陷/无法重绘']
-    for (s, k), v in sorted(by_subject.items()):
+    for (s, k), v in sorted(by_subject.items(),key=lambda kv:str(kv[0])):
         lines.append(f'- {s} {k}: {v}')
     lines += ['', '## 缺陷清单（id / 科目 / 文件）']
     lines += [f'- {i} / {s} / {f}' for i, s, f in missing]

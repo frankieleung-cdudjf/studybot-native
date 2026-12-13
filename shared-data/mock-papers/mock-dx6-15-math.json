@@ -1,0 +1,520 @@
+{
+ "answerNote": "文件15共26页：前5页为试题、后21页为同一套卷解析版，非多卷合订，拆为一套19题。逐题独立求解与原解析双验一致，19题全收、跳过0题。单选8题每题5分、多选3题每题6分、填空3题每题5分、解答5题共77分，满分150分。图依赖题补SVG重绘。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-dx6-15-math",
+  "province": "湖北",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "与原解析双验一致。由平行得 $\\dfrac{2}{1}=\\dfrac{k}{-2}=\\dfrac{8}{4}$，故 $k=-4$。",
+   "answer": "B",
+   "checkpointTags": [
+    "空间向量的坐标运算",
+    "共线向量定理与共面向量定理"
+   ],
+   "id": "mock-dx6-15-math-01",
+   "no": "1",
+   "options": [
+    "A. $4$",
+    "B. $-4$",
+    "C. $17$",
+    "D. $-17$"
+   ],
+   "paperId": "mock-dx6-15-math",
+   "province": "湖北",
+   "score": 5,
+   "source": "襄阳四中 2024 级高二上学期 12 月月考数学试题",
+   "stem": "设 $\\vec a=(1,-2,4)$，$\\vec b=(2,k,8)$，若 $\\vec a\\parallel\\vec b$，则 $k=$（　）",
+   "subject": "数学",
+   "tags": [
+    "空间向量平行"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原解析双验一致。令 $\\dfrac{x^2}{2}-y^2=0$ 得 $y=\\pm\\dfrac{\\sqrt2}{2}x$。",
+   "answer": "C",
+   "checkpointTags": [
+    "双曲线的几何性质与渐近线",
+    "离心率与渐近线的互求"
+   ],
+   "id": "mock-dx6-15-math-02",
+   "no": "2",
+   "options": [
+    "A. $y=\\pm2x$",
+    "B. $y=\\pm\\sqrt2x$",
+    "C. $y=\\pm\\dfrac{\\sqrt2}{2}x$",
+    "D. $y=\\pm\\dfrac12x$"
+   ],
+   "paperId": "mock-dx6-15-math",
+   "province": "湖北",
+   "score": 5,
+   "source": "襄阳四中 2024 级高二上学期 12 月月考数学试题",
+   "stem": "双曲线 $\\dfrac{x^2}{2}-y^2=1$ 的渐近线方程为（　）",
+   "subject": "数学",
+   "tags": [
+    "双曲线渐近线"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原解析双验一致。$k_{PA}=-1$，$k_{PB}=1$，故 $-1\\le k\\le1$，即 $-1\\le\\tan\\alpha\\le1$，结合 $0\\le\\alpha<\\pi$ 得 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "倾斜角与斜率的概念",
+    "斜率公式与倾斜角的范围",
+    "斜率的几何应用（范围、定点意识）"
+   ],
+   "id": "mock-dx6-15-math-03",
+   "no": "3",
+   "options": [
+    "A. $\\alpha\\in\\left[0,\\dfrac{\\pi}{4}\\right]\\cup\\left[\\dfrac{3\\pi}{4},\\pi\\right)$",
+    "B. $\\alpha\\in\\left[\\dfrac{\\pi}{4},\\dfrac{3\\pi}{4}\\right]$",
+    "C. $k\\in(-1,1)$",
+    "D. $k\\in(-\\infty,-1]\\cup[1,+\\infty)$"
+   ],
+   "paperId": "mock-dx6-15-math",
+   "province": "湖北",
+   "score": 5,
+   "source": "襄阳四中 2024 级高二上学期 12 月月考数学试题",
+   "stem": "经过点 $P(0,-1)$ 作直线 $l$，若直线 $l$ 与连接 $A(1,-2)$，$B(2,1)$ 两点的线段总有公共点，设 $l$ 的倾斜角为 $\\alpha$，$l$ 的斜率为 $k$，则（　）",
+   "subject": "数学",
+   "tags": [
+    "斜率范围",
+    "倾斜角"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原解析双验一致。圆 $C_1$ 圆心 $\\left(1,-\\dfrac m2\\right)$ 在对称轴上得 $m=2$，圆心 $(1,-1)$、半径 $1$；圆 $C_2$ 圆心 $(2,3)$、半径 $4$，圆心距 $\\sqrt{17}$ 满足 $4-1<\\sqrt{17}<4+1$，故相交。",
+   "answer": "B",
+   "checkpointTags": [
+    "圆的一般方程",
+    "圆与圆的位置关系",
+    "对称问题（点关于线、线关于点、线关于线）"
+   ],
+   "id": "mock-dx6-15-math-04",
+   "no": "4",
+   "options": [
+    "A. 内含",
+    "B. 相交",
+    "C. 外切",
+    "D. 外离"
+   ],
+   "paperId": "mock-dx6-15-math",
+   "province": "湖北",
+   "score": 5,
+   "source": "襄阳四中 2024 级高二上学期 12 月月考数学试题",
+   "stem": "已知圆 $C_1:x^2+y^2-2x+my+1=0\\ (m\\in\\mathbf R)$ 关于直线 $x+2y+1=0$ 对称，圆 $C_2:(x-2)^2+(y-3)^2=16$，则圆 $C_1$ 与圆 $C_2$ 的位置关系是（　）",
+   "subject": "数学",
+   "tags": [
+    "圆与圆位置关系"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原解析双验一致。最小值即两平行直线距离 $\\dfrac{|5-(-20)|}{\\sqrt{6^2+8^2}}=\\dfrac52$。",
+   "answer": "B",
+   "checkpointTags": [
+    "两条平行直线间的距离",
+    "两点间距离与点到直线的距离"
+   ],
+   "id": "mock-dx6-15-math-05",
+   "no": "5",
+   "options": [
+    "A. $\\dfrac95$",
+    "B. $\\dfrac52$",
+    "C. $3$",
+    "D. $6$"
+   ],
+   "paperId": "mock-dx6-15-math",
+   "province": "湖北",
+   "score": 5,
+   "source": "襄阳四中 2024 级高二上学期 12 月月考数学试题",
+   "stem": "$P$、$Q$ 分别为 $6x+8y-20=0$ 与 $6x+8y+5=0$ 上任意一点，则 $|PQ|$ 的最小值为（　）",
+   "subject": "数学",
+   "tags": [
+    "平行线距离"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原解析双验一致。平方整理得 $3x^2+4y^2=12$，即 $\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$，为椭圆。",
+   "answer": "B",
+   "checkpointTags": [
+    "求轨迹方程（定义法、直接法、相关点法）",
+    "椭圆的定义与标准方程"
+   ],
+   "id": "mock-dx6-15-math-06",
+   "no": "6",
+   "options": [
+    "A. 圆",
+    "B. 椭圆",
+    "C. 双曲线",
+    "D. 抛物线"
+   ],
+   "paperId": "mock-dx6-15-math",
+   "province": "湖北",
+   "score": 5,
+   "source": "襄阳四中 2024 级高二上学期 12 月月考数学试题",
+   "stem": "已知动点 $P(x,y)$ 满足 $2\\sqrt{(x-1)^2+y^2}=|x-4|$，则点 $P$ 的轨迹是（　）",
+   "subject": "数学",
+   "tags": [
+    "轨迹方程"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原解析双验一致。设三者为 $4t,3t,2t$。椭圆时 $2a=6t,c=\\dfrac32t$，$e=\\dfrac12$；双曲线时 $2a=2t,c=\\dfrac32t$，$e=\\dfrac32$。",
+   "answer": "A",
+   "checkpointTags": [
+    "离心率的求值与范围问题",
+    "椭圆的定义与标准方程",
+    "双曲线的定义与标准方程"
+   ],
+   "id": "mock-dx6-15-math-07",
+   "no": "7",
+   "options": [
+    "A. $\\dfrac12$ 或 $\\dfrac32$",
+    "B. $\\dfrac23$ 或 $2$",
+    "C. $\\dfrac12$ 或 $2$",
+    "D. $\\dfrac23$ 或 $\\dfrac32$"
+   ],
+   "paperId": "mock-dx6-15-math",
+   "province": "湖北",
+   "score": 5,
+   "source": "襄阳四中 2024 级高二上学期 12 月月考数学试题",
+   "stem": "设圆锥曲线 $\\tau$ 的两个焦点分别为 $F_1,F_2$，若曲线 $\\tau$ 上存在点 $P$ 满足 $|PF_1|:|F_1F_2|:|PF_2|=4:3:2$，则曲线 $\\tau$ 的离心率等于（　）",
+   "subject": "数学",
+   "tags": [
+    "离心率",
+    "椭圆双曲线定义"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原解析双验一致。设 $|NF|=a$，则 $|PN|=3a$；由抛物线定义，$N,M$ 到准线距离分别为 $a,6$，由相似得 $\\dfrac{a}{3a}=\\dfrac{6}{6+4a}=\\dfrac13$，解得 $a=3$；再由 $\\sin\\angle FPC=\\dfrac{p}{4a}=\\dfrac13$ 得 $p=4$，即所求距离为 $4$。",
+   "answer": "B",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "焦点弦与焦半径公式",
+    "圆锥曲线中的焦点、准线问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"30\" y1=\"120\" x2=\"330\" y2=\"120\"/><line x1=\"110\" y1=\"225\" x2=\"110\" y2=\"15\"/><line x1=\"80\" y1=\"225\" x2=\"80\" y2=\"15\"/><path d=\"M110 120 C160 70 230 45 320 35\"/><path d=\"M110 120 C160 170 230 195 320 205\"/><line x1=\"95\" y1=\"215\" x2=\"215\" y2=\"45\"/><text x=\"120\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"165\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">F</text><text x=\"220\" y=\"55\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M</text><text x=\"150\" y=\"150\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">N</text><text x=\"85\" y=\"230\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P</text><text x=\"335\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x</text><text x=\"125\" y=\"25\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">y</text></svg>",
+   "id": "mock-dx6-15-math-08",
+   "no": "8",
+   "options": [
+    "A. $2$",
+    "B. $4$",
+    "C. $6$",
+    "D. $8$"
+   ],
+   "paperId": "mock-dx6-15-math",
+   "province": "湖北",
+   "score": 5,
+   "source": "襄阳四中 2024 级高二上学期 12 月月考数学试题",
+   "stem": "如图，过抛物线 $y^2=2px\\ (p>0)$ 的焦点 $F$ 的直线 $l$（斜率为正）交抛物线于点 $M,N$ 两点（其中点 $M$ 在第一象限），交其准线于点 $P$，若 $\\dfrac{|PN|}{|NF|}=3$，$|MF|=6$，则 $F$ 到抛物线的准线的距离为（　）",
+   "subject": "数学",
+   "tags": [
+    "抛物线定义",
+    "焦点弦"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原解析双验一致。A 只有对立事件概率和为 $1$；B 由 $P(A\\bar B)=P(A)-P(A)P(B)=P(A)P(\\bar B)$ 正确；C 取 $A=B$ 即为反例；D 每次抛掷独立，正反等可能。故错误的是 ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "互斥事件与对立事件",
+    "相互独立事件的概念与判断",
+    "独立性与互斥、对立的辨析"
+   ],
+   "id": "mock-dx6-15-math-09",
+   "no": "9",
+   "options": [
+    "A. 若事件 $A$ 与事件 $B$ 互斥，则 $P(A)+P(B)=1$",
+    "B. 若事件 $A$ 与事件 $B$ 相互独立，则事件 $A$ 与事件 $\\bar B$ 相互独立",
+    "C. 事件 $A$ 与事件 $B$ 同时发生的概率一定比 $A$ 与 $B$ 中恰有一个发生的概率小",
+    "D. 抛掷一枚均匀的硬币，如前两次都是反面，那么第三次出现正面的可能性就比反面大"
+   ],
+   "paperId": "mock-dx6-15-math",
+   "province": "湖北",
+   "score": 6,
+   "source": "襄阳四中 2024 级高二上学期 12 月月考数学试题",
+   "stem": "下列命题错误的是（　）",
+   "subject": "数学",
+   "tags": [
+    "互斥与对立",
+    "独立事件"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原解析双验一致。补成长方体，$PC=\\sqrt6$ 为体对角线，外接球半径 $\\dfrac{\\sqrt6}{2}$，表面积 $6\\pi$，A 对；展开面 $PBC,PDC$，$BM+DM$ 最小为展开图中 $BD=\\dfrac{\\sqrt{30}}{3}$，B 对；建系设 $\\overrightarrow{PM}=\\lambda\\overrightarrow{PC}$，由 $\\overrightarrow{AC}\\cdot\\overrightarrow{DM}=0$ 得 $\\lambda=\\dfrac12$，存在 $M$，C 错；点到直线 $AB$ 距离用投影法得 $\\sqrt{5\\lambda^2-8\\lambda+4}\\ge\\dfrac{2\\sqrt5}{5}$，D 对。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "外接球与内切球问题",
+    "立体几何中的动态与最值问题",
+    "数量积的坐标表示与夹角、距离"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><polygon points=\"150,30 70,200 210,200 290,160\"/><line x1=\"150\" y1=\"30\" x2=\"150\" y2=\"160\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"160\" x2=\"290\" y2=\"160\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"160\" x2=\"70\" y2=\"200\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"30\" x2=\"210\" y2=\"200\"/><text x=\"150\" y=\"22\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P</text><text x=\"60\" y=\"215\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"215\" y=\"218\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><text x=\"300\" y=\"165\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><text x=\"140\" y=\"175\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"195\" y=\"115\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M</text></svg>",
+   "id": "mock-dx6-15-math-10",
+   "no": "10",
+   "options": [
+    "A. 四棱锥 $P-ABCD$ 的外接球表面积为 $6\\pi$",
+    "B. $BM+DM$ 的最小值为 $\\dfrac{\\sqrt{30}}{3}$",
+    "C. 不存在点 $M$，使得 $DM\\perp AC$",
+    "D. 点 $M$ 到直线 $AB$ 的距离的最小值为 $\\dfrac{2\\sqrt5}{5}$"
+   ],
+   "paperId": "mock-dx6-15-math",
+   "province": "湖北",
+   "score": 6,
+   "source": "襄阳四中 2024 级高二上学期 12 月月考数学试题",
+   "stem": "如图，四棱锥 $P-ABCD$ 的底面为正方形，$PA\\perp$ 平面 $ABCD$，$PA=2$，$AB=1$，动点 $M$ 在线段 $PC$ 上，则（　）",
+   "subject": "数学",
+   "tags": [
+    "外接球",
+    "展开最值",
+    "点线距离"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原解析双验一致。A 由 $|PF_1|+|PF_2|=4$ 及基本不等式得最大值 $4$；B 中数量积 $=x^2+y^2-1=\\dfrac{x^2}{4}+2\\le3$，错；C 由柯西不等式 $(x+y)^2\\le7$，等号在该点取得；D 中距离 $=x+\\dfrac p2=\\dfrac{3}{4x}+\\dfrac{13x}{16}\\ge\\dfrac{\\sqrt{39}}{4}$。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "圆锥曲线定义的应用（最值、转化）",
+    "基本不等式求最值（“一正、二定、三相等”）"
+   ],
+   "id": "mock-dx6-15-math-11",
+   "no": "11",
+   "options": [
+    "A. $|PF_1||PF_2|$ 的最大值是 $4$",
+    "B. $\\overrightarrow{PF_1}\\cdot\\overrightarrow{PF_2}$ 的最大值是 $4$",
+    "C. $x+y$ 取最小值时，点 $P$ 的坐标为 $\\left(-\\dfrac{4\\sqrt7}{7},-\\dfrac{3\\sqrt7}{7}\\right)$",
+    "D. 若 $P(x,y)$ 也在抛物线 $y^2=2px\\ (p>0)$ 上，则 $P(x,y)$ 到点 $\\left(\\dfrac p2,0\\right)$ 的最小距离为 $\\dfrac{\\sqrt{39}}{4}$"
+   ],
+   "paperId": "mock-dx6-15-math",
+   "province": "湖北",
+   "score": 6,
+   "source": "襄阳四中 2024 级高二上学期 12 月月考数学试题",
+   "stem": "已知椭圆 $C:\\dfrac{x^2}{4}+\\dfrac{y^2}{3}=1$，$F_1,F_2$ 是其左右焦点，$P(x,y)$ 是椭圆 $C$ 上任意一点，则下列说法正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "椭圆最值",
+    "柯西不等式"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原解析双验一致。$a^2=25,b^2=9$，$c^2=16$，焦距 $2c=8$。",
+   "answer": "$8$",
+   "checkpointTags": [
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "由性质求椭圆方程"
+   ],
+   "id": "mock-dx6-15-math-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-dx6-15-math",
+   "province": "湖北",
+   "score": 5,
+   "source": "襄阳四中 2024 级高二上学期 12 月月考数学试题",
+   "stem": "椭圆 $\\dfrac{x^2}{9}+\\dfrac{y^2}{25}=1$ 的焦距为________。",
+   "subject": "数学",
+   "tags": [
+    "椭圆焦距"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "与原解析双验一致。平面 $\\alpha$ 法向量 $\\vec m=(1,-1,2)$；设 $l$ 方向向量 $\\vec q=(x,y,z)$，由 $\\vec q$ 与两平面法向量 $(1,2,0),(1,0,1)$ 均垂直，解方程组取 $\\vec q=(-2,1,2)$；$\\sin\\theta=\\dfrac{|\\vec m\\cdot\\vec q|}{|\\vec m||\\vec q|}=\\dfrac{1}{\\sqrt6\\cdot3}=\\dfrac{\\sqrt6}{18}$。",
+   "answer": "$\\dfrac{\\sqrt6}{18}$",
+   "checkpointTags": [
+    "方向向量与法向量",
+    "直线与平面所成的角",
+    "法向量的求法"
+   ],
+   "id": "mock-dx6-15-math-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-dx6-15-math",
+   "province": "湖北",
+   "score": 5,
+   "source": "襄阳四中 2024 级高二上学期 12 月月考数学试题",
+   "stem": "教材 44 页第 17 题：在空间直角坐标系中，已知向量 $\\vec u=(a,b,c)\\ (abc\\ne0)$，点 $P_0(x_0,y_0,z_0)$，点 $P(x,y,z)$。(1) 若直线 $l$ 经过点 $P_0$，且以 $\\vec u$ 为方向向量，$P$ 是直线 $l$ 上的任意一点，求证：$\\dfrac{x-x_0}{a}=\\dfrac{y-y_0}{b}=\\dfrac{z-z_0}{c}$；(2) 若平面 $\\alpha$ 经过点 $P_0$，且以 $\\vec u$ 为法向量，$P$ 是平面 $\\alpha$ 内的任意一点，求证：$a(x-x_0)+b(y-y_0)+c(z-z_0)=0$。利用教材给出的材料，解决下面的问题：已知平面 $\\alpha$ 的方程为 $x-y+2z-7=0$，直线 $l$ 是平面 $x+2y-3=0$ 与 $x+z+1=0$ 的交线，则直线 $l$ 与平面 $\\alpha$ 所成角的正弦值为________。",
+   "subject": "数学",
+   "tags": [
+    "线面角",
+    "法向量"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "与原解析双验一致。原式化为 $\\sqrt{(x+2\\sqrt3)^2+(y+2\\sqrt3)^2}-\\sqrt{(x+3)^2+(y+2)^2}-2\\sqrt3=|PA|-|PB|-2\\sqrt3$，其中 $P(x,y),A(-2\\sqrt3,-2\\sqrt3),B(-3,-2)$；$|PA|-|PB|\\le|AB|=5-2\\sqrt3$，等号可取得，故最大值 $5-4\\sqrt3$。",
+   "answer": "$5-4\\sqrt3$",
+   "checkpointTags": [
+    "两点间距离与点到直线的距离",
+    "距离公式的综合应用",
+    "基本不等式求最值的综合应用"
+   ],
+   "id": "mock-dx6-15-math-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-dx6-15-math",
+   "province": "湖北",
+   "score": 5,
+   "source": "襄阳四中 2024 级高二上学期 12 月月考数学试题",
+   "stem": "已知 $x,y>0$，$xy=6$，则 $x+y-\\sqrt{(x+3)^2+(y+2)^2}$ 的最大值是________。",
+   "subject": "数学",
+   "tags": [
+    "距离差最值"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "与原解析双验一致。(1) 入射线过 $P,Q$ 斜率 $-\\dfrac12$，方程 $x+2y+1=0$；反射线斜率 $\\dfrac12$ 且过 $Q$，方程 $x-2y+1=0$。(2) 截距为零时 $y=-2x$；截距非零时设 $\\dfrac{x}{a}+\\dfrac{y}{b}=1$，由过 $(-2,4)$ 且 $|a|=|b|$ 得 $(a,b)=(2,2)$ 或 $(-6,6)$，得另两条。",
+   "answer": "(1) 入射光线 $x+2y+1=0$，反射光线 $x-2y+1=0$；(2) $2x+y=0$ 或 $x+y-2=0$ 或 $x-y+6=0$。",
+   "checkpointTags": [
+    "直线方程的五种形式",
+    "直线方程的选择与求法",
+    "对称问题（点关于线、线关于点、线关于线）"
+   ],
+   "id": "mock-dx6-15-math-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-dx6-15-math",
+   "province": "湖北",
+   "score": 13,
+   "source": "襄阳四中 2024 级高二上学期 12 月月考数学试题",
+   "stem": "(1) 若一条光线从点 $P(3,-2)$ 射出，与 $x$ 轴相交于点 $Q(-1,0)$，经 $x$ 轴反射，求入射光线和反射光线所在直线的方程；(2) 若直线 $l$ 经过点 $(-2,4)$，且在两坐标轴上的截距的绝对值相等，求直线 $l$ 的方程。",
+   "subject": "数学",
+   "tags": [
+    "直线方程",
+    "反射",
+    "截距"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "与原解析双验一致。$A=\\{2,4,6,8\\},B=\\{1,2,3,4\\},C=\\{2,3,5,7\\}$，$ABC=\\{2\\}$，故 $P(ABC)=\\dfrac18=\\dfrac12\\cdot\\dfrac12\\cdot\\dfrac12=P(A)P(B)P(C)$。每次 $P(AB)=\\dfrac14$，三次恰发生一次概率 $3\\cdot\\dfrac14\\cdot\\left(\\dfrac34\\right)^2=\\dfrac{27}{64}$。",
+   "answer": "(1) $\\Omega=\\{1,2,3,4,5,6,7,8\\}$；(2) 证明见解析；(3) $\\dfrac{27}{64}$。",
+   "checkpointTags": [
+    "样本点与样本空间",
+    "古典概型的特征与计算公式",
+    "独立事件概率的计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><polygon points=\"180,25 70,120 180,215 290,120\"/><line x1=\"70\" y1=\"120\" x2=\"290\" y2=\"120\"/><line x1=\"180\" y1=\"25\" x2=\"180\" y2=\"120\" stroke-dasharray=\"5 4\"/><line x1=\"180\" y1=\"215\" x2=\"180\" y2=\"120\" stroke-dasharray=\"5 4\"/><line x1=\"180\" y1=\"25\" x2=\"245\" y2=\"120\"/><line x1=\"180\" y1=\"215\" x2=\"245\" y2=\"120\"/></svg>",
+   "id": "mock-dx6-15-math-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-dx6-15-math",
+   "province": "湖北",
+   "score": 15,
+   "source": "襄阳四中 2024 级高二上学期 12 月月考数学试题",
+   "stem": "如图，一个正八面体八个面分别标以数字 1 到 8，任意抛掷一次这个正八面体，观察它与地面接触的面上的数字，得到样本空间为 $\\Omega$。记事件 $A=$“得到的点数为偶数”，记事件 $B=$“得到的点数不大于 4”，记事件 $C=$“得到的点数为质数”。(1) 请写出具体的样本空间；(2) 请证明：$P(ABC)=P(A)P(B)P(C)$；(3) 连续抛掷 3 次这个正八面体，记事件 $E_i\\ (i=1,2,3)$ 为第 $i$ 次抛掷这个正八面体事件 $AB$ 发生，求连续抛掷 3 次这个正八面体事件 $AB$ 只发生 1 次的概率。",
+   "subject": "数学",
+   "tags": [
+    "样本空间",
+    "独立事件"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "与原解析双验一致。(1) $a=1$，$e=\\sqrt{1+b^2}=3$ 得 $b^2=8$。(2) 设 $AB:x=ty+n$，联立得 $(8t^2-1)y^2+16nty+8n^2-8=0$，韦达定理代入 $\\overrightarrow{MA}\\cdot\\overrightarrow{MB}=0$（$M(-1,0)$）整理得 $7n^2-2n-9=0$，$n=\\dfrac97$ 或 $n=-1$；$n=-1$ 时直线过 $M$ 舍去，故过定点 $\\left(\\dfrac97,0\\right)$。",
+   "answer": "(1) $x^2-\\dfrac{y^2}{8}=1$；(2) 直线 $AB$ 过定点 $\\left(\\dfrac97,0\\right)$，证明见解析。",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "直线与圆锥曲线联立与韦达定理",
+    "定点问题"
+   ],
+   "id": "mock-dx6-15-math-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-dx6-15-math",
+   "province": "湖北",
+   "score": 15,
+   "source": "襄阳四中 2024 级高二上学期 12 月月考数学试题",
+   "stem": "已知双曲线 $C:x^2-\\dfrac{y^2}{b^2}=1\\ (b>0)$ 的左顶点为 $M$，离心率为 $3$，$A,B$ 是 $C$ 上的两点。(1) 求 $C$ 的标准方程；(2) 若 $\\overrightarrow{MA}\\cdot\\overrightarrow{MB}=0$（$M$ 不在直线 $AB$ 上），证明：直线 $AB$ 过定点。",
+   "subject": "数学",
+   "tags": [
+    "双曲线",
+    "定点问题"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "与原解析双验一致。设 $\\overrightarrow{CB}=\\vec a,\\overrightarrow{CD}=\\vec b,\\overrightarrow{CC_1}=\\vec c$，$|\\vec a|=|\\vec b|$，三夹角均为 $\\theta$。(1) $\\overrightarrow{CC_1}\\cdot\\overrightarrow{BD}=\\vec c\\cdot(\\vec b-\\vec a)=0$。(2) $\\overrightarrow{CA_1}=\\vec a+\\vec b+\\vec c$ 恒与 $\\overrightarrow{BD}$ 垂直；与 $\\overrightarrow{DC_1}=\\vec c-\\vec b$ 的数量积为 $|\\vec c|^2-|\\vec b|^2$，故 $|\\vec c|=|\\vec b|$ 即比值为 $1$ 时线面垂直。(3) 由投影条件得 $|\\vec c|=\\dfrac32|\\vec a|$，对角线交点 $O$ 到 $BC$ 距离为 $\\dfrac{\\sqrt3}{4}|\\vec a|$，$C_1O=\\dfrac{\\sqrt6}{2}|\\vec a|$，平面角正切 $2\\sqrt2$，余弦 $\\dfrac13$。",
+   "answer": "(1) 证明见解析；(2) $\\dfrac{CD}{CC_1}=1$；(3) $\\dfrac13$。",
+   "checkpointTags": [
+    "空间向量的数量积",
+    "用向量证明线线、线面、面面垂直",
+    "二面角的向量求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><polygon points=\"80,190 190,190 260,70 150,70\"/><polygon points=\"80,190 120,140 230,140 190,190\"/><line x1=\"120\" y1=\"140\" x2=\"150\" y2=\"70\"/><line x1=\"230\" y1=\"140\" x2=\"260\" y2=\"70\"/><line x1=\"120\" y1=\"140\" x2=\"190\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"70\" x2=\"190\" y2=\"190\" stroke-dasharray=\"5 4\"/><text x=\"70\" y=\"205\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><text x=\"195\" y=\"208\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><text x=\"240\" y=\"150\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"115\" y=\"155\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"140\" y=\"62\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C₁</text><text x=\"205\" y=\"62\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D₁</text><text x=\"275\" y=\"72\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A₁</text><text x=\"160\" y=\"130\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B₁</text></svg>",
+   "id": "mock-dx6-15-math-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-dx6-15-math",
+   "province": "湖北",
+   "score": 17,
+   "source": "襄阳四中 2024 级高二上学期 12 月月考数学试题",
+   "stem": "如图，已知平行六面体 $ABCD-A_1B_1C_1D_1$ 的底面 $ABCD$ 是菱形，且 $\\angle C_1CB=\\angle C_1CD=\\angle BCD$ 且为锐角。(1) 求证：$CC_1\\perp BD$；(2) 当 $\\dfrac{CD}{CC_1}$ 的值为多少时，能使 $A_1C\\perp$ 平面 $C_1BD$？请给出证明；(3) 若 $C_1$ 在底面 $ABCD$ 的正投影为菱形 $ABCD$ 的对角线交点，且 $\\angle C_1CB=\\angle C_1CD=\\angle BCD=60^\\circ$，求平面 $C_1BC$ 与平面 $ABCD$ 的夹角的余弦值。",
+   "subject": "数学",
+   "tags": [
+    "空间向量",
+    "线面垂直",
+    "二面角"
+   ],
+   "type": "解答题",
+   "year": 2025
+  },
+  {
+   "analysis": "与原解析双验一致。(1) $y^2=\\dfrac{x^3}{2-x}\\ge0$ 且 $x\\ne2$ 得 $0\\le x<2$。(2) 设射线 $y=kx$，得 $A$ 横坐标 $\\dfrac{2}{1+k^2}$，由 $\\overrightarrow{OM}=\\overrightarrow{AB}$ 得 $M\\left(\\dfrac{2k^2}{1+k^2},\\dfrac{2k^3}{1+k^2}\\right)$，代入验证满足 $\\Gamma$。(3) $Q_i$ 纵坐标满足 $\\dfrac1{y_i}=\\dfrac12\\left(k_i+\\dfrac1{k_i}\\right)$；直线与 $\\Gamma$ 齐次化得 $2n\\left(\\dfrac yx\\right)^3+(2m-1)\\left(\\dfrac yx\\right)^2-1=0$，三根为 $k_i$，由韦达定理 $k_1k_2+k_2k_3+k_3k_1=0$，结合 $k_1+k_2+k_3=2$ 得所求为 $1$。",
+   "answer": "(1) $[0,2)$；(2) 证明见解析；(3) $1$。",
+   "checkpointTags": [
+    "求轨迹方程（定义法、直接法、相关点法）",
+    "圆的标准方程",
+    "一元二次方程根与系数的关系（韦达定理）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"15\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"40\" y1=\"130\" x2=\"340\" y2=\"130\"/><line x1=\"110\" y1=\"230\" x2=\"110\" y2=\"20\"/><circle cx=\"170\" cy=\"130\" r=\"60\"/><line x1=\"230\" y1=\"230\" x2=\"230\" y2=\"20\"/><path d=\"M110 130 C160 105 205 70 222 20\"/><path d=\"M110 130 C160 155 205 190 222 230\"/><line x1=\"110\" y1=\"130\" x2=\"230\" y2=\"70\"/><text x=\"100\" y=\"150\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"195\" y=\"85\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"242\" y=\"72\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"165\" y=\"125\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M</text><text x=\"242\" y=\"150\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">N</text><text x=\"335\" y=\"150\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x</text><text x=\"125\" y=\"30\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">y</text></svg>",
+   "id": "mock-dx6-15-math-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-dx6-15-math",
+   "province": "湖北",
+   "score": 17,
+   "source": "襄阳四中 2024 级高二上学期 12 月月考数学试题",
+   "stem": "公元前 180 年，古希腊数学家狄俄克利斯（Diocles）独立发明了蔓叶线，其方程为 $\\Gamma:x^3+(x-2)y^2=0$，如左图所示，蔓叶线与半个圆周一起，形状看上去像常春藤蔓的叶子，如右图所示，平面内给定圆 $C:(x-1)^2+y^2=1$ 和直线 $l_1:x=2$，从坐标轴原点 $O$ 引射线分别交圆 $C$ 和直线 $l_1$ 于点 $A,B$，在射线 $OA$ 上取一点 $M$ 满足 $\\overrightarrow{OM}=\\overrightarrow{AB}$。(1) 求蔓叶线 $\\Gamma$ 的横坐标的取值范围；(2) 求证：点 $M$ 在蔓叶线 $\\Gamma$ 上；(3) 已知：直线 $mx+ny=1\\ (m^2+n^2\\ne0)$ 与蔓叶线 $\\Gamma$ 交于三点 $P_i\\ (i=1,2,3)$，记直线 $OP_i$ 的斜率为 $k_i$，直线 $OP_i$ 与圆 $C$ 交于点 $Q_i(x_i,y_i)\\ (x_iy_i\\ne0)$，若 $k_1+k_2+k_3=2$，求 $\\dfrac1{y_1}+\\dfrac1{y_2}+\\dfrac1{y_3}$ 的值。参考公式：若 $x_1,x_2,x_3$ 是一元三次方程 $ax^3+bx^2+cx+d=0$ 的三个根，则 $x_1+x_2+x_3=-\\dfrac ba$，$x_1x_2+x_2x_3+x_3x_1=\\dfrac ca$，$x_1x_2x_3=-\\dfrac da$。",
+   "subject": "数学",
+   "tags": [
+    "曲线方程",
+    "韦达定理"
+   ],
+   "type": "解答题",
+   "year": 2025
+  }
+ ]
+}

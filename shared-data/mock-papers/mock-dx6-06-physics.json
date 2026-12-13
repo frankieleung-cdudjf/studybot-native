@@ -1,0 +1,381 @@
+{
+ "answerNote": "原卷4页15题并附3页参考答案，逐题独立求解与原答案双验一致；第5题题干印为带负电粒子，按此粒子将从第一象限穿过纵轴离开、与选项及原答案的周期结论矛盾，疑电荷符号印刷错误，跳过该题，其余14题收录。选择题共40分，非选择题共60分，满分100分。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx6-06-physics",
+  "province": "湖北武汉",
+  "subject": "物理",
+  "totalScore": 92,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "与原参考答案双验一致。分子电流假说由安培提出；右手螺旋定则由安培提出；麦克斯韦建立电磁场理论，赫兹证实电磁波；真空中电磁波速度与频率、波长和能量无关，D正确。",
+   "answer": "D",
+   "checkpointTags": [
+    "电流的磁效应与奥斯特实验",
+    "麦克斯韦电磁场理论",
+    "赫兹实验证实电磁波",
+    "电磁波的性质"
+   ],
+   "id": "mock-dx6-06-physics-01",
+   "no": "1",
+   "options": [
+    "A. 奥斯特发现了电流的磁效应，并提出了分子电流假说",
+    "B. 法拉第提出了右手螺旋定则来判断电流周围磁场的方向",
+    "C. 麦克斯韦建立了经典电磁场理论，并证实了电磁波的存在",
+    "D. 电磁波在真空中的传播速度与电磁波的频率、波长和能量大小无关"
+   ],
+   "paperId": "mock-dx6-06-physics",
+   "province": "湖北武汉",
+   "score": 4,
+   "source": "汉阳一中、江夏一中、洪山高中2025—2026学年度上学期12月联考高二物理",
+   "stem": "下列关于物理学史说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "物理学史",
+    "电磁波"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。电流在 $D$、$B$ 间的各支路中分流，各支路安培力的合力等效于总电流 $I$ 沿 $DB$ 的安培力，故整根导线的等效长度为 $AE=3L$，安培力大小为 $3BIL$，B正确。",
+   "answer": "B",
+   "checkpointTags": [
+    "安培力的大小",
+    "安培力的方向——左手定则",
+    "并联分流公式及应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"30\" y1=\"160\" x2=\"330\" y2=\"160\"/><polygon points=\"110,160 230,160 170,55\"/><text x=\"35\" y=\"150\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"105\" y=\"150\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><text x=\"235\" y=\"150\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"325\" y=\"150\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><text x=\"175\" y=\"45\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><text x=\"50\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"50\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"50\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"95\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"95\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"95\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"140\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"140\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"140\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"185\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"185\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"185\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"230\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"230\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"230\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"275\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"275\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"275\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"320\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"320\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"320\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text></svg>",
+   "id": "mock-dx6-06-physics-02",
+   "no": "2",
+   "options": [
+    "A. $4BIL$",
+    "B. $3BIL$",
+    "C. $2BIL$",
+    "D. $BIL$"
+   ],
+   "paperId": "mock-dx6-06-physics",
+   "province": "湖北武汉",
+   "score": 4,
+   "source": "汉阳一中、江夏一中、洪山高中2025—2026学年度上学期12月联考高二物理",
+   "stem": "如图所示，将长为 $6L$ 的绝缘导线 $AE$ 弯折成图示形状，其中 $\\triangle BCD$ 为边长为 $L$ 的正三角形，$A$、$D$、$B$、$E$ 四点共线，导线由直线段 $AE$ 与等边三角形 $BCD$ 回路在 $D$、$B$ 两处相连组成，$AE$ 长为 $3L$，垂直绝缘导线框平面向外有磁感应强度为 $B$ 的匀强磁场，现给绝缘导线通以电流强度为 $I$ 的恒定电流，则绝缘导线所受安培力的大小为（　）",
+   "subject": "物理",
+   "tags": [
+    "安培力",
+    "等效长度"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。滑块沿斜面向下加速时洛伦兹力垂直斜面向内，速度越大支持力越大、滑动摩擦力越大，加速度减小；最终摩擦力与重力沿斜面分力平衡而匀速，A正确。",
+   "answer": "A",
+   "checkpointTags": [
+    "洛伦兹力的方向",
+    "滑动摩擦力与公式 f=μN",
+    "牛顿第二定律的内容与表达式 F=ma"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"40\" y1=\"180\" x2=\"320\" y2=\"60\"/><polygon points=\"255,72 290,88 275,115 240,98\"/><line x1=\"40\" y1=\"180\" x2=\"320\" y2=\"180\"/><text x=\"300\" y=\"175\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">θ</text><text x=\"60\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"60\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"60\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"60\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"105\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"105\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"105\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"105\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"150\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"150\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"150\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"150\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"195\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"195\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"195\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"195\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"240\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"240\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"240\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"240\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"285\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"285\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"285\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"285\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"330\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"330\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"330\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"330\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text></svg>",
+   "id": "mock-dx6-06-physics-03",
+   "no": "3",
+   "options": [
+    "A. 滑块先做加速度减小的加速运动，最终匀速运动",
+    "B. 滑块沿斜面向下做匀加速直线运动",
+    "C. 滑块沿斜面向下加速运动，加速度将一直增大",
+    "D. 滑块沿斜面向下先加速后减速，最后静止在斜面上"
+   ],
+   "paperId": "mock-dx6-06-physics",
+   "province": "湖北武汉",
+   "score": 4,
+   "source": "汉阳一中、江夏一中、洪山高中2025—2026学年度上学期12月联考高二物理",
+   "stem": "如图所示，一带正电的滑块置于足够长的绝缘斜面上，斜面倾角为 $\\theta$，滑块与斜面间的动摩擦因数为 $\\mu$（$\\mu<\\tan\\theta$），空间中存在垂直纸面向里的匀强磁场。现将滑块静止释放，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "洛伦兹力",
+    "斜面运动",
+    "摩擦力"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。直角三角形斜边中点 $D$ 到 $B$、$C$ 距离相等，两导线在 $D$ 处磁场大小均为 $B_0$，方向夹角为 $60^\\circ$，合磁场大小为 $\\sqrt{3}B_0$，B正确。",
+   "answer": "B",
+   "checkpointTags": [
+    "磁感应强度是矢量及其叠加",
+    "安培定则的应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><polygon points=\"90,40 90,170 300,170\"/><circle cx=\"90\" cy=\"170\" r=\"10\"/><circle cx=\"90\" cy=\"170\" r=\"2\" fill=\"#222\"/><circle cx=\"300\" cy=\"170\" r=\"10\"/><path d=\"M293 163 L307 177 M307 163 L293 177\"/><circle cx=\"195\" cy=\"105\" r=\"3\" fill=\"#222\"/><text x=\"80\" y=\"35\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"70\" y=\"190\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><text x=\"320\" y=\"175\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"205\" y=\"100\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text></svg>",
+   "id": "mock-dx6-06-physics-04",
+   "no": "4",
+   "options": [
+    "A. $2B_0$",
+    "B. $\\sqrt{3}B_0$",
+    "C. $B_0$",
+    "D. $0$"
+   ],
+   "paperId": "mock-dx6-06-physics",
+   "province": "湖北武汉",
+   "score": 4,
+   "source": "汉阳一中、江夏一中、洪山高中2025—2026学年度上学期12月联考高二物理",
+   "stem": "如图所示，在直角三角形 $ABC$ 的 $B$、$C$ 处分别有垂直于三角形平面的通电长直导线，导线中电流的大小相等，方向相反，$\\angle ABC=30^\\circ$，$D$ 为 $AB$ 边中点，已知 $C$ 处的电流在 $D$ 点产生的磁场磁感应强度大小为 $B_0$，则 $D$ 点的磁感应强度大小为（　）",
+   "subject": "物理",
+   "tags": [
+    "磁场叠加",
+    "通电直导线"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。安培力大小为 $BIL$，其水平分量为 $BIL\\sin\\theta$ 由摩擦力平衡，竖直分量为 $BIL\\cos\\theta$；若压力为零则摩擦力为零，与水平分量不为零矛盾。$B$ 反向时摩擦力大小不变，D正确。",
+   "answer": "D",
+   "checkpointTags": [
+    "安培力作用下导体的平衡问题",
+    "安培力与电流方向、磁场方向的空间关系",
+    "静摩擦力的特点与取值范围"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"60\" y1=\"180\" x2=\"330\" y2=\"180\"/><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"30\"/><line x1=\"240\" y1=\"90\" x2=\"300\" y2=\"160\"/><line x1=\"240\" y1=\"90\" x2=\"330\" y2=\"60\"/><text x=\"330\" y=\"55\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"315\" y=\"95\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">a</text><text x=\"305\" y=\"175\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">b</text><text x=\"265\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">I</text><text x=\"255\" y=\"125\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">θ</text></svg>",
+   "id": "mock-dx6-06-physics-06",
+   "no": "6",
+   "options": [
+    "A. 金属杆对导轨压力可以为 $0$",
+    "B. 金属杆所受摩擦力的大小为 $BIL\\cos\\theta$",
+    "C. 金属杆受到的安培力的大小为 $BIL\\sin\\theta$",
+    "D. 仅使磁感应强度 $B$ 反向，其它条件不变，摩擦力大小不变"
+   ],
+   "paperId": "mock-dx6-06-physics",
+   "province": "湖北武汉",
+   "score": 4,
+   "source": "汉阳一中、江夏一中、洪山高中2025—2026学年度上学期12月联考高二物理",
+   "stem": "如图所示，金属杆 $ab$ 的质量为 $m$，长为 $L$，通过的电流为 $I$（方向由 $a$ 到 $b$），处在磁感应强度为 $B$ 的匀强磁场中，磁场方向与导轨平面夹角为 $\\theta$ 斜向上且位于与金属杆垂直的平面内，金属杆 $ab$ 始终静止于水平导轨上，则以下正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "安培力",
+    "导体平衡",
+    "摩擦力"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。$R$ 增大使并联部分等效电阻增大、干路电流减小，$L_2$ 变暗而 $L_1$ 两端电压增大变亮，A正确。$\\dfrac{|\\Delta U|}{R_2}$ 为 $R_2$ 支路电流变化量大小，小于电流表所在支路电流变化量 $|\\Delta I|$，C正确。滑动变阻器功率不一定单调增大。复杂电路图不入考点匹配池。",
+   "answer": "AC",
+   "checkpointTags": [
+    "灯泡亮度变化判断",
+    "并联电路的电流、电压、总电阻规律",
+    "路端电压 U=E−Ir 与外电阻的函数关系"
+   ],
+   "id": "mock-dx6-06-physics-08",
+   "matchExcluded": true,
+   "no": "8",
+   "options": [
+    "A. 灯泡 $L_1$ 变亮，$L_2$ 变暗",
+    "B. $\\dfrac{|\\Delta U|}{R_2}>|\\Delta I|$",
+    "C. $\\dfrac{|\\Delta U|}{R_2}<|\\Delta I|$",
+    "D. 滑动变阻器的功率逐渐增大"
+   ],
+   "paperId": "mock-dx6-06-physics",
+   "province": "湖北武汉",
+   "score": 4,
+   "source": "汉阳一中、江夏一中、洪山高中2025—2026学年度上学期12月联考高二物理",
+   "stem": "如图所示电路，电源电动势为 $E$，内阻为 $r$，灯泡 $L_1$、$L_2$ 的电阻一定，电阻 $R_1$、$R_2$、$R_3$ 阻值均为 $R_0$，滑动变阻器 $R$ 的最大阻值为 $R_m$，且 $R_m>R_0$，当滑动变阻器的滑片从最下端向最上端滑动的过程中，理想电表示数变化分别为 $\\Delta U$、$\\Delta I$。下列说法正确的是（电路连接为：$L_1$ 与由 $R_1$ 和并联部分组成的支路并联后，再与 $L_2$、$R_3$ 串联；并联部分由串有电流表的滑动变阻器 $R$ 与 $R_2$ 并联，电压表测并联部分电压；滑片上移时 $R$ 接入阻值增大）",
+   "subject": "物理",
+   "tags": [
+    "动态电路",
+    "灯泡亮度"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。由偏转方向知 $a$ 带负电、$b$ 带正电；由几何关系得轨道半径之比为 $1:3$，比荷相等故速率之比为 $1:3$，B正确；运动时间与偏转角成正比，时间之比为 $2:1$，C正确；$b$ 速率增大时偏转角减小，时间变短。",
+   "answer": "BC",
+   "checkpointTags": [
+    "带电粒子在有界磁场中的运动",
+    "洛伦兹力的方向",
+    "半径的确定与几何关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><circle cx=\"180\" cy=\"110\" r=\"85\"/><path d=\"M95 110 Q180 110 245 45\"/><path d=\"M95 110 Q150 150 135 190\"/><text x=\"85\" y=\"115\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"185\" y=\"115\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"255\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">b</text><text x=\"135\" y=\"205\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">a</text><text x=\"120\" y=\"60\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"120\" y=\"100\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"120\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"120\" y=\"175\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"155\" y=\"60\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"155\" y=\"100\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"155\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"155\" y=\"175\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"190\" y=\"60\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"190\" y=\"100\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"190\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"190\" y=\"175\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"60\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"100\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"175\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text></svg>",
+   "id": "mock-dx6-06-physics-09",
+   "no": "9",
+   "options": [
+    "A. $a$ 粒子带正电，$b$ 粒子带负电",
+    "B. 粒子射入磁场中的速率 $v_a:v_b=1:3$",
+    "C. 粒子在磁场中的运动时间 $t_a:t_b=2:1$",
+    "D. 若将 $b$ 粒子的入射速度方向不变，大小增大，则 $b$ 粒子在磁场中运动的时间将变长"
+   ],
+   "paperId": "mock-dx6-06-physics",
+   "province": "湖北武汉",
+   "score": 4,
+   "source": "汉阳一中、江夏一中、洪山高中2025—2026学年度上学期12月联考高二物理",
+   "stem": "两个比荷相等的带电粒子 $a$、$b$，以不同的速率 $v_a$、$v_b$ 对准圆心 $O$ 沿着 $AO$ 方向射入圆形匀强磁场区域，磁场方向垂直纸面向里，两粒子射出磁场时的速度偏转角分别为 $120^\\circ$、$60^\\circ$，其运动轨迹如图所示：$a$ 向下偏转从圆的下部射出，$b$ 向上偏转从圆的上部射出。不计粒子的重力，则下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "圆形磁场",
+    "洛伦兹力"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。最先从上边界飞出的是沿 $y$ 轴方向发射的粒子，转过 $30^\\circ$ 时到达 $y=a$，得轨道半径为 $2a$；上边界有粒子射出的区域长度为 $2(\\sqrt{3}-1)a$，A正确。$b$ 只需满足能使全部粒子在 $\\dfrac{T}{4}$ 内离开，不必等于 $2a$，B错误；$t_1$ 时刻离开的粒子极少，C错误。$t_1$ 时刻仍在磁场中的粒子转过 $30^\\circ$，到 $O$ 点距离均为 $(\\sqrt{6}-\\sqrt{2})a$，分布在 $\\dfrac{5}{24}$ 圆周上，D正确。",
+   "answer": "AD",
+   "checkpointTags": [
+    "带电粒子在有界磁场中的运动",
+    "半径的确定与几何关系",
+    "洛伦兹力的方向"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"60\" y1=\"190\" x2=\"330\" y2=\"190\"/><line x1=\"60\" y1=\"190\" x2=\"60\" y2=\"30\"/><rect x=\"60\" y=\"60\" width=\"240\" height=\"130\" stroke-dasharray=\"5 4\"/><text x=\"45\" y=\"65\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M</text><text x=\"310\" y=\"55\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">N</text><text x=\"45\" y=\"200\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"305\" y=\"210\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">b</text><text x=\"35\" y=\"125\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">a</text><text x=\"90\" y=\"90\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"90\" y=\"125\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"90\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"130\" y=\"90\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"130\" y=\"125\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"130\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"170\" y=\"90\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"170\" y=\"125\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"170\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"210\" y=\"90\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"210\" y=\"125\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"210\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"250\" y=\"90\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"250\" y=\"125\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"250\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"290\" y=\"90\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"290\" y=\"125\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"290\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text></svg>",
+   "id": "mock-dx6-06-physics-10",
+   "no": "10",
+   "options": [
+    "A. 上边界 $MN$ 上有粒子射出的区域的长度为 $2(\\sqrt{3}-1)a$",
+    "B. 长方形区域的边长满足关系 $\\dfrac{b}{a}=2$",
+    "C. $t_1$ 时刻已经离开磁场的粒子数与粒子源发射的总粒子数之比为 $\\dfrac{1}{3}$",
+    "D. $t_1$ 时刻仍在磁场中的所有粒子均处在以 $O$ 点为圆心、$(\\sqrt{6}-\\sqrt{2})a$ 为半径的 $\\dfrac{5}{24}$ 圆周上"
+   ],
+   "paperId": "mock-dx6-06-physics",
+   "province": "湖北武汉",
+   "score": 4,
+   "source": "汉阳一中、江夏一中、洪山高中2025—2026学年度上学期12月联考高二物理",
+   "stem": "如图所示，在 $0\\leqslant x\\leqslant b$、$0\\leqslant y\\leqslant a$ 的长方形区域中有一磁感应强度大小为 $B$ 的匀强磁场，磁场的方向垂直于 $xOy$ 平面向外。坐标原点 $O$ 处有一个粒子源，在 $t=0$ 时刻发射大量质量为 $m$、电荷量为 $+q$ 的带电粒子，它们的速度大小相同，速度方向均在 $xOy$ 平面内，与 $y$ 轴正方向的夹角在 $0\\sim90^\\circ$ 范围内均匀分布。已知粒子在磁场中做圆周运动的周期为 $T$，$t_1$ 时刻最先从磁场上边界 $MN$ 飞出的粒子经历的时间为 $\\dfrac{T}{12}$，从发射粒子到粒子全部离开磁场经历的时间为 $\\dfrac{T}{4}$。不计粒子的重力及粒子间的相互作用，则（　）",
+   "subject": "物理",
+   "tags": [
+    "有界磁场",
+    "带电粒子"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。两种接法下 $U\text{-}I$ 图线斜率与截距分别包含电流表内阻的影响，联立两图线数据可消去电表内阻误差，得电动势 $1.50\\ \\mathrm{V}$、内阻 $0.86\\ \\Omega$、电流表内阻 $0.39\\ \\Omega$。实物连线图无法忠实重绘，故不入考点匹配池。",
+   "answer": "（1）按图甲拓扑连接实物：电源、$S_1$、滑动变阻器、电流表串联，电压表经 $S_2$ 分别可接节点“1”和“2”；（4）$1.50$；$0.86$；$0.39$",
+   "checkpointTags": [
+    "电源的 U-I 图像",
+    "误差分析之伏安法（电流表外接，相对电源）",
+    "内阻的概念与电源的串联模型"
+   ],
+   "id": "mock-dx6-06-physics-11",
+   "matchExcluded": true,
+   "no": "11",
+   "options": [],
+   "paperId": "mock-dx6-06-physics",
+   "province": "湖北武汉",
+   "score": 7,
+   "source": "汉阳一中、江夏一中、洪山高中2025—2026学年度上学期12月联考高二物理",
+   "stem": "小江同学在创新实验学习中，设计电路准确测量电源的电动势和内阻。电路图甲的连接为：电源、开关 $S_1$、滑动变阻器 $R$、电流表串联成回路，电压表一端接电源一端，另一端经单刀双掷开关 $S_2$ 可接在滑动变阻器与电流表之间的节点“1”处或电源另一端“2”处。所用器材有滑动变阻器、电压表、电流表、单刀双掷开关 $S_2$、开关 $S_1$ 和电源。（1）按照图甲所示的电路图，将实物连线补充完整；（2）将滑动变阻器滑片滑到最左端，单刀双掷开关 $S_2$ 与“1”连通，再闭合开关 $S_1$，调节滑动变阻器滑片，记录下多组电压表和电流表的数据 $(U_1,I_1)$，断开开关 $S_1$，作出 $U\text{-}I$ 图像如图丙中的图线Ⅰ（纵截距约为 $1.50\\ \\mathrm{V}$）；（3）将滑动变阻器滑片滑到最左端，$S_2$ 与“2”连通，再闭合开关 $S_1$，调节滑动变阻器滑片，记录下多组电压表和电流表的数据 $(U_2,I_2)$，断开开关 $S_1$，作出 $U\text{-}I$ 图像如图丙中的图线Ⅱ（纵截距约为 $1.39\\ \\mathrm{V}$，斜率绝对值较小）；（4）只考虑电表内阻所引起的误差，根据上述实验可得：电源电动势的真实值为____ $\\mathrm{V}$，内阻的真实值为____ $\\Omega$，电流表的内阻为____ $\\Omega$。（结果均保留 $2$ 位小数）",
+   "subject": "物理",
+   "tags": [
+    "测电源电动势和内阻",
+    "误差分析"
+   ],
+   "type": "实验题",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。中值电阻为 $15\\ \\mathrm{k\\Omega}$，故欧姆表内阻为 $15\\ \\mathrm{k\\Omega}$，滑动变阻器接入 $15000\\ \\Omega-14000\\ \\Omega-98.5\\ \\Omega-1.5\\ \\Omega=900\\ \\Omega$。电流为 $25\\ \\mu\\mathrm{A}$ 时总电阻为 $60\\ \\mathrm{k\\Omega}$，外电阻为 $45\\ \\mathrm{k\\Omega}$；电流为 $75\\ \\mu\\mathrm{A}$ 时外电阻为 $5\\ \\mathrm{k\\Omega}$。表盘与电阻箱实物图不入考点匹配池。",
+   "answer": "（1）$900$；（2）$45$；$5$；（3）$0$；$35000.0$；（4）BC",
+   "checkpointTags": [
+    "欧姆表的改装与自制欧姆表",
+    "欧姆表刻度的特点",
+    "机械调零与欧姆调零的区别、欧姆调零的时机"
+   ],
+   "id": "mock-dx6-06-physics-12",
+   "matchExcluded": true,
+   "no": "12",
+   "options": [],
+   "paperId": "mock-dx6-06-physics",
+   "province": "湖北武汉",
+   "score": 10,
+   "source": "汉阳一中、江夏一中、洪山高中2025—2026学年度上学期12月联考高二物理",
+   "stem": "学校物理兴趣小组欲将内阻为 $R_g=98.5\\ \\Omega$、量程为 $100\\ \\mu\\mathrm{A}$ 的电流表改装成欧姆表并进行刻度和校准，改装后欧姆表的 $15\\ \\mathrm{k\\Omega}$ 刻度正好对应电流表表盘的 $50\\ \\mu\\mathrm{A}$ 刻度，其它可选用的器材还有：定值电阻 $R_0=14\\ \\mathrm{k\\Omega}$，滑动变阻器 $R$（最大阻值 $1500\\ \\Omega$），电阻箱（$0\\sim99999.9\\ \\Omega$），干电池（电动势 $E=1.5\\ \\mathrm{V}$，内阻 $r=1.5\\ \\Omega$），红、黑表笔和导线若干。（1）欧姆表设计：将实物连线组成欧姆表；欧姆表改装好后，滑动变阻器 $R$ 接入电路的电阻应为____ $\\Omega$。（2）刻度欧姆表表盘：通过计算，对整个表盘进行电阻刻度。表盘上 $a$、$b$ 处的电流刻度分别为 $25$ 和 $75$（单位为 $\\mu\\mathrm{A}$），则 $a$、$b$ 处的电阻刻度分别为____ $\\mathrm{k\\Omega}$、____ $\\mathrm{k\\Omega}$。（3）校准：红、黑表笔短接，调节滑动变阻器，使欧姆表指针指向____ $\\mathrm{k\\Omega}$ 处；将红、黑表笔与电阻箱连接，记录多组电阻箱接入电路的电阻值及欧姆表上对应的测量值，完成校准数据测量。若校准某刻度时，电阻箱旋钮位置如图所示（各挡示数依次为 $3$、$5$、$0$、$0$、$0$、$0$），则电阻箱接入的阻值为____ $\\Omega$。（4）误差分析：在使用此欧姆表测量电阻时，下列说法正确的是____。A. 双手捏住两表笔金属杆，测量值将偏大；B. 测量前，若没有红、黑表笔短接调零，可能对测量结果造成影响；C. 欧姆表使用时间太久，表内的电池电动势变小、内阻变大，若能完成调零，测量值略偏大；D. 欧姆表使用一段时间，表内的电池电动势变化可忽略、内阻变大，若能完成调零，测量值略偏小。",
+   "subject": "物理",
+   "tags": [
+    "欧姆表改装",
+    "中值电阻"
+   ],
+   "type": "实验题",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。每边电阻为 $3\\ \\Omega$，$ab$ 边与另两边串联支路并联，总电流为 $3\\ \\mathrm{A}$，$ab$ 边电流为 $2\\ \\mathrm{A}$，安培力为 $0.2\\times2\\times0.1\\ \\mathrm{N}=0.04\\ \\mathrm{N}$，方向向下。线框总安培力为 $0.06\\ \\mathrm{N}$，由两次平衡与胡克定律联立得质量 $0.01\\ \\mathrm{kg}$。",
+   "answer": "（1）$0.04\\ \\mathrm{N}$，方向向下；（2）$0.01\\ \\mathrm{kg}$",
+   "checkpointTags": [
+    "安培力的大小",
+    "胡克定律与弹簧问题",
+    "并联分流公式及应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"60\" y1=\"35\" x2=\"300\" y2=\"35\"/><path d=\"M110 35 l8 12 l-16 12 l16 12 l-16 12 l8 12 M230 35 l8 12 l-16 12 l16 12 l-16 12 l8 12\"/><polygon points=\"100,105 260,105 180,195\"/><text x=\"95\" y=\"100\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">a</text><text x=\"265\" y=\"100\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">b</text><text x=\"180\" y=\"210\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">c</text><text x=\"80\" y=\"125\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"80\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"125\" y=\"125\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"125\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"170\" y=\"125\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"170\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"215\" y=\"125\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"215\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"260\" y=\"125\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"260\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text></svg>",
+   "id": "mock-dx6-06-physics-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-dx6-06-physics",
+   "province": "湖北武汉",
+   "score": 10,
+   "source": "汉阳一中、江夏一中、洪山高中2025—2026学年度上学期12月联考高二物理",
+   "stem": "如图所示，由粗细均匀的绝缘导线构成的等边三角形线框 $abc$，其边长为 $L=10\\ \\mathrm{cm}$，绝缘导线单位长度的电阻为 $R_0=30\\ \\Omega/\\mathrm{m}$。现用两个完全相同的弹簧竖直悬挂在匀强磁场中（$ab$ 边水平），磁感应强度大小为 $B=0.2\\ \\mathrm{T}$，方向垂直于线框平面向里；绝缘导线框 $a$、$b$ 端通过开关与一电动势为 $E=12\\ \\mathrm{V}$、内阻 $r=2\\ \\Omega$ 的电池相连，电流由 $a$ 流向 $b$，开关断开时，两弹簧的伸长量均为 $0.5\\ \\mathrm{cm}$；闭合开关，系统重新平衡后，两弹簧的伸长量均改变了 $0.3\\ \\mathrm{cm}$，已知重力加速度大小 $g=10\\ \\mathrm{m/s^2}$。求：（1）闭合开关后导线框的 $ab$ 边所受安培力；（2）导线框 $abc$ 的质量。",
+   "subject": "物理",
+   "tags": [
+    "安培力",
+    "胡克定律",
+    "并联电路"
+   ],
+   "type": "计算题",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。启动前路端电压为 $20\\ \\mathrm{V}$，车灯电阻为 $5\\ \\Omega$、功率为 $80\\ \\mathrm{W}$；启动瞬间路端电压为 $15\\ \\mathrm{V}$，车灯功率为 $45\\ \\mathrm{W}$，差为 $35\\ \\mathrm{W}$。此时车灯电流为 $3\\ \\mathrm{A}$，电动机电流为 $6\\ \\mathrm{A}$，输入功率为 $90\\ \\mathrm{W}$，线圈发热功率为 $18\\ \\mathrm{W}$，输出功率为 $72\\ \\mathrm{W}$。正常工作时路端电压为 $18\\ \\mathrm{V}$，电动机电流为 $2.4\\ \\mathrm{A}$，效率约为 $93.3\\%$。",
+   "answer": "（1）$35\\ \\mathrm{W}$；（2）$72\\ \\mathrm{W}$；（3）约 $93.3\\%$",
+   "checkpointTags": [
+    "电动机模型",
+    "非纯电阻电路的能量关系",
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><rect x=\"80\" y=\"50\" width=\"200\" height=\"110\"/><circle cx=\"230\" cy=\"75\" r=\"16\"/><circle cx=\"230\" cy=\"135\" r=\"16\"/><text x=\"230\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M</text><text x=\"230\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">L</text><text x=\"120\" y=\"70\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">S₁</text><text x=\"120\" y=\"130\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">S₂</text><text x=\"180\" y=\"190\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E r</text></svg>",
+   "id": "mock-dx6-06-physics-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-dx6-06-physics",
+   "province": "湖北武汉",
+   "score": 15,
+   "source": "汉阳一中、江夏一中、洪山高中2025—2026学年度上学期12月联考高二物理",
+   "stem": "小敏坐在汽车的驾驶室里发现一个现象：当汽车启动时，汽车的车灯会瞬间变暗。汽车启动系统的简化电路如图所示，电源的电动势为 $24\\ \\mathrm{V}$，内阻为 $1\\ \\Omega$，电动机 $M$ 的线圈电阻为 $0.5\\ \\Omega$，车灯 $L$ 与电动机并联，电流表测干路电流。若先只闭合开关 $S_2$，车灯工作，电流表示数为 $4\\ \\mathrm{A}$；再闭合开关 $S_1$，电动机启动的瞬间，电流表示数达到 $9\\ \\mathrm{A}$；稍后电动机和车灯均正常工作时电流表示数为 $6\\ \\mathrm{A}$，忽略车灯的电阻变化，电流表的内阻不计。求：（1）电动机启动前车灯的功率与启动瞬间车灯的功率之差；（2）电动机启动瞬间其输出功率；（3）电动机正常工作的效率。",
+   "subject": "物理",
+   "tags": [
+    "电动机",
+    "闭合电路",
+    "电功率"
+   ],
+   "type": "计算题",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。粒子 $1$ 在磁场中转过 $\\dfrac{\\pi}{3}$、粒子 $2$ 转过 $\\dfrac{4\\pi}{3}$，周期均为 $\\dfrac{2\\pi m}{qB}$，同时到达边界故进入时间间隔为 $\\dfrac{\\pi m}{3qB}$。两粒子轨道半径分别为 $\\dfrac{mv_0}{qB}$ 和 $\\dfrac{\\sqrt{3}mv_0}{qB}$，最远距离之差如答案。电场方向须与粒子 $1$ 出射速度方向平行，由相遇条件解得场强大小为 $\\sqrt{3}Bv_0$、方向与 $MN$ 成 $30^\\circ$ 角向上偏右，另一方向假设不成立。",
+   "answer": "（1）$\\Delta t=\\dfrac{\\pi m}{3qB}$；（2）$\\dfrac{(\\sqrt{3}-1)mv_0}{qB}$；（3）电场强度大小为 $\\sqrt{3}Bv_0$，方向与 $MN$ 成 $30^\\circ$ 角向上偏右",
+   "checkpointTags": [
+    "带电粒子在有界磁场中的运动",
+    "洛伦兹力的方向",
+    "带电微粒在电场与重力场中的直线运动"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"40\" y1=\"160\" x2=\"330\" y2=\"160\"/><text x=\"35\" y=\"185\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M</text><text x=\"330\" y=\"185\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">N</text><line x1=\"180\" y1=\"160\" x2=\"120\" y2=\"95\"/><path d=\"M120 95 l18 2 M120 95 l4 17\"/><line x1=\"180\" y1=\"160\" x2=\"235\" y2=\"70\"/><path d=\"M235 70 l-17 6 M235 70 l-3 18\"/><text x=\"105\" y=\"90\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">v₁</text><text x=\"245\" y=\"65\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">v₂</text><text x=\"140\" y=\"150\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">α</text><text x=\"205\" y=\"145\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">β</text><text x=\"60\" y=\"50\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"60\" y=\"110\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"115\" y=\"50\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"115\" y=\"110\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"170\" y=\"50\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"170\" y=\"110\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"50\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"225\" y=\"110\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"280\" y=\"50\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"280\" y=\"110\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"335\" y=\"50\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"335\" y=\"110\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text></svg>",
+   "id": "mock-dx6-06-physics-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-dx6-06-physics",
+   "province": "湖北武汉",
+   "score": 18,
+   "source": "汉阳一中、江夏一中、洪山高中2025—2026学年度上学期12月联考高二物理",
+   "stem": "如图所示，直线 $MN$ 上方有垂直纸面向里的、磁感应强度为 $B$ 的匀强磁场，质量为 $m$、带电量为 $-q$（$q>0$）的粒子 $1$ 在纸面内以速度 $v_1=v_0$ 从 $O$ 点射入磁场，其射入方向与 $MN$ 的夹角 $\\alpha=30^\\circ$，方向向左上方；质量为 $m$、带电量为 $+q$（$q>0$）的粒子 $2$ 在纸面内以速度 $v_2=\\sqrt{3}v_0$ 也从 $O$ 点射入磁场，其射入方向与 $MN$ 的夹角 $\\beta=60^\\circ$，方向向右上方。已知粒子 $1$ 和 $2$ 同时分别到达磁场边界的 $A$、$B$ 两点（图中未画出），不计粒子的重力及它们间的相互作用。（1）求两个粒子进入磁场的时间间隔 $\\Delta t$；（2）求两个粒子在磁场中运动离直线 $MN$ 的最远距离之差；（3）若 $MN$ 下方有平行于纸面的匀强电场，且两粒子在电场中相遇，其中粒子 $1$ 做直线运动，求该电场的电场强度。",
+   "subject": "物理",
+   "tags": [
+    "带电粒子在磁场中运动",
+    "电场中相遇"
+   ],
+   "type": "计算题",
+   "year": 2025
+  }
+ ]
+}

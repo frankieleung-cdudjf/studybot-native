@@ -1,0 +1,455 @@
+{
+ "answerNote": "原卷为扫描图片卷（试卷8页+答案8页），逐页辨认转录；逐题独立求解与原参考答案双验一致，15题全收、跳过0题。选择题10题每题4分共40分（1至7单选、8至10多选），非选择题5题共60分（卷面未逐题标注分值，按总分估分：11题6分、12题10分、13题8分、14题16分、15题20分），满分100分。可忠实重绘的图补SVG；第1、2、4、8、11、12题图（教材插图、极靴磁场、空间立体图、演示仪、实验照片、仪器读数）无法忠实重绘，标matchExcluded并在题干转述图示要点。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx6-08-physics",
+  "province": "湖北省襄阳市",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "与原参考答案双验一致。甲为奥斯特实验，A正确；同向电流相吸引，B错误；回旋加速器最大动能$E_{km}=\\dfrac{q^{2}B^{2}R^{2}}{2m}$与加速电压无关，C错误；丁中正粒子所受洛伦兹力向左，电场力须向右，左极板应带正电，D错误。四幅教材插图无法忠实重绘，故不入考点匹配池，题干已转述各图内容。",
+   "answer": "A",
+   "checkpointTags": [
+    "电流的磁效应与奥斯特实验",
+    "两平行通电导线之间的相互作用",
+    "回旋加速器的原理",
+    "速度选择器"
+   ],
+   "id": "mock-dx6-08-physics-01",
+   "matchExcluded": true,
+   "no": "1",
+   "options": [
+    "A. 甲图，奥斯特用该装置发现了电流的磁效应",
+    "B. 乙图，两根通有同向电流的长直导线相互排斥",
+    "C. 丙图，带电粒子经回旋加速器加速后，能获得的最大动能与加速电压有关",
+    "D. 丁图，要使带电粒子沿直线穿过速度选择器，其左极板应带负电"
+   ],
+   "paperId": "mock-dx6-08-physics",
+   "province": "湖北省襄阳市",
+   "score": 4,
+   "source": "襄阳四中2024级高二上学期12月月考物理试题",
+   "stem": "对于下列教材的插图（甲为通电导线下方小磁针偏转，乙为两根通有同向电流的长直导线，丙为回旋加速器，丁为质谱仪的速度选择器与偏转磁场），以下说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "奥斯特实验",
+    "回旋加速器",
+    "速度选择器"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "与原参考答案双验一致。由左手定则右侧导线安培力向上，A错误；线圈匝数越多总安培力越大，B正确；$a$、$b$ 两点磁感应强度大小相同，安培力大小相等，C错误；$c$ 处磁感线较 $d$ 处密集，$B_c>B_d$，D错误。极靴磁场图无法忠实重绘，故不入考点匹配池，题干已转述要点。",
+   "answer": "B",
+   "checkpointTags": [
+    "磁电式电流表的工作原理",
+    "安培力的方向——左手定则",
+    "安培力的大小"
+   ],
+   "id": "mock-dx6-08-physics-02",
+   "matchExcluded": true,
+   "no": "2",
+   "options": [
+    "A. 图示右侧通电导线受到安培力向下",
+    "B. 整个通电线圈所受的安培力的大小与线圈的匝数有关",
+    "C. 线圈转动到 $a$、$b$ 两点的安培力大小不相等",
+    "D. $c$、$d$ 两点的磁感应强度大小相等"
+   ],
+   "paperId": "mock-dx6-08-physics",
+   "province": "湖北省襄阳市",
+   "score": 4,
+   "source": "襄阳四中2024级高二上学期12月月考物理试题",
+   "stem": "磁电式电表原理示意图如图所示（两磁极装有极靴，极靴中间有软铁圆柱，极靴与圆柱间的磁场都沿半径方向，线圈可转动；左侧导线电流垂直纸面向外，右侧导线电流垂直纸面向里，$a$、$b$ 在右侧磁场中，$c$ 处磁感线较 $d$ 处密集），$a$、$b$、$c$ 和 $d$ 为磁场中的四个点。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "磁电式电表",
+    "安培力"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "与原参考答案双验一致。由图(a)波长$\\lambda=4\\ \\mathrm{m}$，图(b)周期$T=2\\ \\mathrm{s}$，波速$v=\\dfrac{\\lambda}{T}=2\\ \\mathrm{m/s}$，A错误；$t=0$时$P$向下运动，波向左传播，B错误；$x=3\\ \\mathrm{m}$处质点$t=0$时在波谷，$7\\ \\mathrm{s}=3T+\\dfrac{T}{2}$后在波峰，C错误；$P$路程$s=3\\times4A+\\dfrac{1}{2}\\times4A=70\\ \\mathrm{cm}$，D正确。",
+   "answer": "D",
+   "checkpointTags": [
+    "由波形图读取波长、振幅与位移",
+    "波形图与振动图像的区别与联系",
+    "质点振动的路程与位移计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"30\" y1=\"110\" x2=\"170\" y2=\"110\"/><line x1=\"40\" y1=\"180\" x2=\"40\" y2=\"30\"/><path d=\"M40 110 C55 60 75 60 90 110 C105 160 125 160 140 110 C155 60 175 60 190 110\" transform=\"translate(-10,0)\"/><text x=\"90\" y=\"200\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">图(a) x/m</text><text x=\"25\" y=\"60\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">5</text><text x=\"25\" y=\"165\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">-5</text><line x1=\"210\" y1=\"110\" x2=\"345\" y2=\"110\"/><line x1=\"220\" y1=\"180\" x2=\"220\" y2=\"30\"/><path d=\"M220 110 C235 165 255 165 270 110 C285 60 305 60 320 110\"/><text x=\"280\" y=\"200\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">图(b) t/s</text><text x=\"205\" y=\"60\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">5</text><text x=\"205\" y=\"165\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">-5</text></svg>",
+   "id": "mock-dx6-08-physics-03",
+   "no": "3",
+   "options": [
+    "A. 波速为 $4\\ \\mathrm{m/s}$",
+    "B. 波向右传播",
+    "C. $x=3\\ \\mathrm{m}$ 处的质点在 $t=7\\ \\mathrm{s}$ 时位于平衡位置",
+    "D. 质点 $P$ 在 $0\\sim7\\ \\mathrm{s}$ 时间内运动的路程为 $70\\ \\mathrm{cm}$"
+   ],
+   "paperId": "mock-dx6-08-physics",
+   "province": "湖北省襄阳市",
+   "score": 4,
+   "source": "襄阳四中2024级高二上学期12月月考物理试题",
+   "stem": "一列简谐横波沿 $x$ 轴传播，图(a)是 $t=0$ 时刻的波形图（波长可由图读出，振幅 $5\\ \\mathrm{cm}$），$P$ 是介质中位于 $x=2\\ \\mathrm{m}$ 处的质点，其振动图像如图(b)所示（周期 $2\\ \\mathrm{s}$）。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "波形图",
+    "振动图像",
+    "质点路程"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "与原参考答案双验一致。甲图$F=BIL\\sin\\theta$，方向由左手定则垂直纸面向外，A错误、C正确；乙图电流与磁场垂直，$F=BIL$，方向垂直于磁场方向斜向下偏右，B、D错误。两图为空间立体图无法忠实重绘，故不入考点匹配池，题干已转述几何关系。",
+   "answer": "C",
+   "checkpointTags": [
+    "安培力的大小",
+    "安培力的方向——左手定则",
+    "安培力与电流方向、磁场方向的空间关系"
+   ],
+   "id": "mock-dx6-08-physics-04",
+   "matchExcluded": true,
+   "no": "4",
+   "options": [
+    "A. 甲图中导体棒所受安培力大小为 $F=BIL$",
+    "B. 乙图中导体棒所受安培力大小为 $F=BIL\\sin\\theta$",
+    "C. 甲图中导体棒所受安培力方向垂直纸面向外",
+    "D. 乙图中导体棒所受安培力方向平行金属导轨向右"
+   ],
+   "paperId": "mock-dx6-08-physics",
+   "province": "湖北省襄阳市",
+   "score": 4,
+   "source": "襄阳四中2024级高二上学期12月月考物理试题",
+   "stem": "将长为 $L$ 的导体棒放到磁感应强度为 $B$ 的匀强磁场中，流过导体棒的电流强度为 $I$。甲图中导体棒与磁场方向夹角为 $\\theta$；乙图中导体棒 $ab$ 置于金属导轨上，磁场方向与导轨平面成 $\\theta$ 角且与导体棒垂直。关于导体棒所受安培力说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "安培力",
+    "左手定则"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "与原参考答案双验一致。轨迹半径$r=\\dfrac{mv}{qB}$，离开位置距$O$为$2r\\sin\\theta$，$\\theta$为钝角时随$\\theta$增大而减小，A错误；轨迹圆心角$\\alpha=2\\pi-2\\theta$，时间$t=\\dfrac{(2\\pi-2\\theta)m}{qB}$，$\\theta$越大时间越短且与$v$无关，B正确、D错误；角速度$\\omega=\\dfrac{qB}{m}$与$v$无关，C错误。",
+   "answer": "B",
+   "checkpointTags": [
+    "洛伦兹力的大小",
+    "带电粒子在有界磁场中的运动",
+    "匀速圆周运动的半径与周期"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"30\" y1=\"150\" x2=\"330\" y2=\"150\"/><line x1=\"180\" y1=\"190\" x2=\"180\" y2=\"30\"/><text x=\"70\" y=\"60\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"70\" y=\"110\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"120\" y=\"60\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"120\" y=\"110\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"230\" y=\"60\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"230\" y=\"110\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"280\" y=\"60\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"280\" y=\"110\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><line x1=\"180\" y1=\"150\" x2=\"225\" y2=\"95\"/><path d=\"M225 95 l-14 2 M225 95 l-4 13\"/><text x=\"195\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">θ</text><text x=\"235\" y=\"90\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">v</text><text x=\"170\" y=\"170\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"335\" y=\"145\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x</text><text x=\"190\" y=\"30\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">y</text></svg>",
+   "id": "mock-dx6-08-physics-05",
+   "no": "5",
+   "options": [
+    "A. 若 $v$ 一定，$\\theta$ 越大，则粒子离开磁场的位置距 $O$ 点越远",
+    "B. 若 $v$ 一定，$\\theta$ 越大，则粒子在磁场中运动的时间越短",
+    "C. 若 $\\theta$ 一定，$v$ 越大，则粒子在磁场中运动的角速度越大",
+    "D. 若 $\\theta$ 一定，$v$ 越大，则粒子在磁场中运动的时间越短"
+   ],
+   "paperId": "mock-dx6-08-physics",
+   "province": "湖北省襄阳市",
+   "score": 4,
+   "source": "襄阳四中2024级高二上学期12月月考物理试题",
+   "stem": "在 $x$ 轴上方存在垂直于纸面向里的匀强磁场，磁感应强度为 $B$，在 $xOy$ 平面内，从原点 $O$ 处与 $x$ 轴正方向成 $\\theta$ 角（$0<\\theta<\\pi$），以速率 $v$ 发射一个带正电的粒子（重力不计），则下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "洛伦兹力",
+    "有界磁场",
+    "运动时间"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "与原参考答案双验一致。洛伦兹力垂直管向上且随速度增大，支持力先减小至零再反向增大，摩擦力先减小后增大，A、B错误；摩擦力为零时加速度最大$a_{max}=g\\sin\\alpha$，C错误；匀速时$mg\\sin\\alpha=\\mu(Bqv-mg\\cos\\alpha)$，得最大速度$v=\\dfrac{mg(\\sin\\alpha+\\mu\\cos\\alpha)}{\\mu qB}$，D正确。",
+   "answer": "D",
+   "checkpointTags": [
+    "洛伦兹力的方向",
+    "滑动摩擦力与公式 f=μN",
+    "带电粒子在磁场中运动的综合作图"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><text x=\"50\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"50\" y=\"90\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"50\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"50\" y=\"190\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"95\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"95\" y=\"90\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"95\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"95\" y=\"190\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"140\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"140\" y=\"90\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"140\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"140\" y=\"190\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"185\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"185\" y=\"90\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"185\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"185\" y=\"190\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"230\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"230\" y=\"90\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"230\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"230\" y=\"190\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"275\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"275\" y=\"90\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"275\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"275\" y=\"190\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"320\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"320\" y=\"90\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"320\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"320\" y=\"190\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><line x1=\"60\" y1=\"170\" x2=\"300\" y2=\"60\" stroke-width=\"6\"/><circle cx=\"290\" cy=\"65\" r=\"7\" fill=\"#fff\"/><line x1=\"60\" y1=\"170\" x2=\"150\" y2=\"170\" stroke-dasharray=\"5 4\"/><text x=\"120\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">α</text></svg>",
+   "id": "mock-dx6-08-physics-06",
+   "no": "6",
+   "options": [
+    "A. 小球下滑过程中，摩擦力一直减小",
+    "B. 小球下滑过程中，绝缘管对小球的支持力方向不变",
+    "C. 小球下滑过程中，最大加速度为 $g\\sin\\alpha-\\mu g\\cos\\alpha$",
+    "D. 小球下滑过程中，最大速度为 $\\dfrac{mg(\\sin\\alpha+\\mu\\cos\\alpha)}{\\mu qB}$"
+   ],
+   "paperId": "mock-dx6-08-physics",
+   "province": "湖北省襄阳市",
+   "score": 4,
+   "source": "襄阳四中2024级高二上学期12月月考物理试题",
+   "stem": "足够长的固定粗糙倾斜绝缘管与水平方向夹角为 $\\alpha$，处于垂直纸面向外的匀强磁场中，一直径略小于绝缘管直径的带正电小球从静止开始沿管下滑。已知小球质量为 $m$，电荷量为 $q$，磁感应强度大小为 $B$，绝缘管与小球间的动摩擦因数为 $\\mu$，重力加速度为 $g$，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "洛伦兹力",
+    "摩擦力",
+    "动态分析"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "与原参考答案双验一致。速度为$v$时由几何关系轨迹半径$r=\\sqrt{\\left(\\dfrac{l}{2}\\right)^{2}+l^{2}}=\\dfrac{\\sqrt{5}}{2}l$，B错误；轨迹与$ab$相切时为临界，$a$侧一段边界上不能飞出，A错误；速度为$2v$时半径为$2r$，几何关系得离开时速度与边界垂直，C正确；速度方向改变$90^{\\circ}$时半径$r_2=\\dfrac{\\sqrt{5}}{3}l=\\dfrac{2}{3}r$，对应速度$\\dfrac{2}{3}v$，D错误。",
+   "answer": "C",
+   "checkpointTags": [
+    "带电粒子在有界磁场中的运动",
+    "带电粒子在磁场中运动的综合作图",
+    "洛伦兹力的大小"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><rect x=\"80\" y=\"30\" width=\"200\" height=\"180\"/><text x=\"120\" y=\"65\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"120\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"120\" y=\"175\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"175\" y=\"65\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"175\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"175\" y=\"175\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"230\" y=\"65\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"230\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"230\" y=\"175\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><line x1=\"80\" y1=\"120\" x2=\"280\" y2=\"120\" stroke-dasharray=\"5 4\"/><line x1=\"80\" y1=\"120\" x2=\"280\" y2=\"30\" stroke-dasharray=\"5 4\"/><line x1=\"80\" y1=\"120\" x2=\"115\" y2=\"102\"/><path d=\"M115 102 l-13 1 M115 102 l-3 12\"/><text x=\"65\" y=\"225\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">a</text><text x=\"295\" y=\"225\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">b</text><text x=\"295\" y=\"35\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">c</text><text x=\"65\" y=\"35\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">d</text><text x=\"65\" y=\"125\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">e</text><text x=\"295\" y=\"125\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">f</text><text x=\"130\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text></svg>",
+   "id": "mock-dx6-08-physics-07",
+   "no": "7",
+   "options": [
+    "A. 若粒子射入速度大小合适，可以从 $ab$ 边界上任一点飞出磁场",
+    "B. 当粒子速度大小为 $v$ 时，粒子在磁场中运动的轨迹半径为 $l$",
+    "C. 当粒子速度大小为 $2v$ 时，粒子离开磁场时的速度方向与磁场边界垂直",
+    "D. 当粒子速度大小为 $\\dfrac{1}{3}v$ 时，粒子在磁场区域运动过程中速度方向改变了 $90^{\\circ}$"
+   ],
+   "paperId": "mock-dx6-08-physics",
+   "province": "湖北省襄阳市",
+   "score": 4,
+   "source": "襄阳四中2024级高二上学期12月月考物理试题",
+   "stem": "边长为 $l$ 的正方形 $abcd$ 区域存在垂直纸面向里的匀强磁场，一带电粒子从 $ad$ 边中点 $e$ 沿 $ec$ 方向射入磁场（$c$ 为右上顶点）。当射入速度大小为 $v$ 时，恰好从 $bc$ 边中点 $f$ 飞出磁场。不计粒子所受重力，则（　）",
+   "subject": "物理",
+   "tags": [
+    "有界磁场",
+    "轨迹半径",
+    "临界条件"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "与原参考答案双验一致。由$eU=\\dfrac{1}{2}mv^{2}$与$evB=m\\dfrac{v^{2}}{r}$得$r=\\dfrac{1}{B}\\sqrt{\\dfrac{2mU}{e}}$，$U$增大半径变大、$B$增大半径变小，A正确、B错误；周期$T=\\dfrac{2\\pi m}{eB}$，$B$增大周期变小，C错误；电流为零时无洛伦兹力，电子匀速直线运动，D正确。演示仪装置图无法忠实重绘，故不入考点匹配池，题干已转述装置。",
+   "answer": "AD",
+   "checkpointTags": [
+    "显像管与电子束的磁偏转",
+    "洛伦兹力的大小",
+    "匀速圆周运动的半径与周期"
+   ],
+   "id": "mock-dx6-08-physics-08",
+   "matchExcluded": true,
+   "no": "8",
+   "options": [
+    "A. 仅升高电子枪加速电场的电压，运动径迹的半径变大",
+    "B. 仅增大励磁线圈中的电流，运动径迹的半径变大",
+    "C. 仅增大励磁线圈中的电流，电子做圆周运动的周期将变大",
+    "D. 仅使励磁线圈中电流为零，电子枪中飞出的电子将做匀速直线运动"
+   ],
+   "paperId": "mock-dx6-08-physics",
+   "province": "湖北省襄阳市",
+   "score": 4,
+   "source": "襄阳四中2024级高二上学期12月月考物理试题",
+   "stem": "洛伦兹力演示仪中，电子枪发出的电子经电场加速后形成电子束，玻璃泡内充有稀薄气体显示轨迹，励磁线圈能够产生垂直纸面向里的匀强磁场。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "洛伦兹力演示仪",
+    "电子加速"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "与原参考答案双验一致。两种轨迹均满足经原点到达$Q$：第一种总圆心角对应半个周期，时间$t=\\dfrac{T}{2}=\\dfrac{\\pi m}{qB}$；第二种粒子多绕行，时间为$2T=\\dfrac{4\\pi m}{qB}$。故选BD。",
+   "answer": "BD",
+   "checkpointTags": [
+    "带电粒子在有界磁场中的运动",
+    "带电粒子在磁场中运动的综合作图",
+    "匀速圆周运动的半径与周期"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"30\" y1=\"110\" x2=\"335\" y2=\"110\"/><line x1=\"180\" y1=\"205\" x2=\"180\" y2=\"20\"/><text x=\"60\" y=\"45\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"60\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"110\" y=\"45\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"110\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"240\" y=\"45\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"240\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"240\" y=\"145\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"240\" y=\"180\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"300\" y=\"45\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"300\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"300\" y=\"145\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"300\" y=\"180\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"60\" y=\"145\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"60\" y=\"180\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"110\" y=\"145\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"110\" y=\"180\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><circle cx=\"110\" cy=\"110\" r=\"4\" fill=\"#222\"/><circle cx=\"180\" cy=\"180\" r=\"4\" fill=\"#222\"/><line x1=\"110\" y1=\"110\" x2=\"150\" y2=\"75\"/><path d=\"M150 75 l-13 2 M150 75 l-3 13\"/><text x=\"100\" y=\"130\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P</text><text x=\"195\" y=\"185\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Q</text><text x=\"165\" y=\"130\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"335\" y=\"105\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x</text><text x=\"192\" y=\"25\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">y</text></svg>",
+   "id": "mock-dx6-08-physics-09",
+   "no": "9",
+   "options": [
+    "A. $\\dfrac{\\pi m}{2qB}$",
+    "B. $\\dfrac{\\pi m}{qB}$",
+    "C. $\\dfrac{2\\pi m}{qB}$",
+    "D. $\\dfrac{4\\pi m}{qB}$"
+   ],
+   "paperId": "mock-dx6-08-physics",
+   "province": "湖北省襄阳市",
+   "score": 4,
+   "source": "襄阳四中2024级高二上学期12月月考物理试题",
+   "stem": "在 $xOy$ 平面内存在着磁感应强度大小均为 $B$ 的匀强磁场，其中第一、二、四象限内的磁场方向垂直纸面向外，第三象限内的磁场方向垂直纸面向里，$P(-L,0)$、$Q(0,-L)$ 为坐标轴上的两个点。现有一电量大小为 $q$、质量为 $m$ 的带正电粒子（不计重力），以与 $x$ 轴正向成 $45^{\\circ}$ 的速度从 $P$ 点射出，恰好经原点 $O$ 并能到达 $Q$ 点，则由 $P$ 点运动到 $Q$ 点的时间可能是（　）",
+   "subject": "物理",
+   "tags": [
+    "分象限磁场",
+    "多解",
+    "运动时间"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "与原参考答案双验一致。沿$x$轴射入从$P$射出得轨迹半径$R=r_0$，$v=\\dfrac{qBr_0}{m}$，A正确；与$y$轴成$30^{\\circ}$射入时射出点横坐标$d=r_0+r_0\\cos30^{\\circ}=r_0+\\dfrac{\\sqrt{3}}{2}r_0$，B错误；速度为$\\dfrac{\\sqrt{2}qBr_0}{m}$时$R_1=\\sqrt{2}r_0$，最长轨迹对应圆心角$90^{\\circ}$，$t_{max}=\\dfrac{\\pi m}{2qB}$，C正确；速度减半时$R_2=\\dfrac{1}{2}r_0$，可打到弧长为$\\dfrac{\\pi r_0}{3}$，D错误。",
+   "answer": "AC",
+   "checkpointTags": [
+    "带电粒子在有界磁场中的运动",
+    "磁聚焦与磁发散",
+    "洛伦兹力的大小"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"30\" y1=\"190\" x2=\"335\" y2=\"190\"/><line x1=\"70\" y1=\"205\" x2=\"70\" y2=\"20\"/><circle cx=\"175\" cy=\"105\" r=\"85\"/><text x=\"120\" y=\"60\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"120\" y=\"105\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"120\" y=\"150\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"175\" y=\"60\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"175\" y=\"105\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"175\" y=\"150\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"230\" y=\"60\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"230\" y=\"105\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><text x=\"230\" y=\"150\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">×</text><circle cx=\"175\" cy=\"105\" r=\"3\" fill=\"#222\"/><circle cx=\"90\" cy=\"105\" r=\"3\" fill=\"#222\"/><circle cx=\"175\" cy=\"190\" r=\"3\" fill=\"#222\"/><text x=\"55\" y=\"110\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">S</text><text x=\"190\" y=\"100\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O₁</text><text x=\"175\" y=\"210\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P</text><text x=\"130\" y=\"55\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"230\" y=\"95\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">r₀</text><line x1=\"175\" y1=\"105\" x2=\"252\" y2=\"80\"/></svg>",
+   "id": "mock-dx6-08-physics-10",
+   "no": "10",
+   "options": [
+    "A. 粒子的速度大小为 $\\dfrac{qBr_0}{m}$",
+    "B. 与 $y$ 轴正方向成 $30^{\\circ}$ 角射入圆形匀强磁场区域的粒子，最后经过 $x$ 轴上的横坐标为 $\\dfrac{3}{2}r_0$",
+    "C. 若将粒子的速度大小设为 $\\dfrac{\\sqrt{2}qBr_0}{m}$，其他条件不变，则粒子在圆形匀强磁场区域中运动的最长时间为 $\\dfrac{\\pi m}{2qB}$",
+    "D. 若将粒子的速度大小设为 $\\dfrac{qBr_0}{2m}$，其他条件不变，则圆形匀强磁场区域边界上能够被粒子打到的弧长为 $\\dfrac{2\\pi r_0}{3}$"
+   ],
+   "paperId": "mock-dx6-08-physics",
+   "province": "湖北省襄阳市",
+   "score": 4,
+   "source": "襄阳四中2024级高二上学期12月月考物理试题",
+   "stem": "在直角坐标系 $xOy$ 的第一象限内存在着一个半径为 $r_0$、磁感应强度大小为 $B$、方向垂直纸面向里的圆形匀强磁场区域，$O_1$ 为圆心，该磁场区域分别与 $x$ 轴、$y$ 轴相切于 $P$ 点、$S$ 点。在 $S$ 处有一粒子源，可以向第一象限内的各个方向射入速度大小相等、质量均为 $m$、电荷量均为 $-q$（$q>0$）的粒子，不计粒子所受重力及粒子间的相互作用，粒子在磁场中只受洛伦兹力作用。已知沿 $x$ 轴正方向射入的粒子，在 $x$ 轴的 $P(r_0,0)$ 点射出。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "圆形磁场",
+    "磁聚焦",
+    "最长时间"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "与原参考答案双验一致。(1)等质量弹性碰撞交换速度。(2)由照片位置知碰后$A$向右、$B$向左；等时间间隔位移与速度成正比，动量守恒$m_1\\cdot1.5L=-m_1\\cdot L+m_2\\cdot0.5L$，得$m_2=5m_1$，选D。实验照片与网格图无法忠实重绘，故不入考点匹配池，题干已转述照片信息与数据。",
+   "answer": "(1)弹性碰撞；(2)向右；向左；D",
+   "checkpointTags": [
+    "动量守恒定律的内容与表达式",
+    "弹性碰撞及其规律",
+    "一动一静的弹性碰撞结论"
+   ],
+   "id": "mock-dx6-08-physics-11",
+   "matchExcluded": true,
+   "no": "11",
+   "options": [],
+   "paperId": "mock-dx6-08-physics",
+   "province": "湖北省襄阳市",
+   "score": 6,
+   "source": "襄阳四中2024级高二上学期12月月考物理试题",
+   "stem": "“天宫课堂”动量守恒演示实验：钢球 $B$ 静止悬浮在空中，宇航员用手推出钢球 $A$，使它以一定的初速度水平向左撞向钢球 $B$，将该实验理想化成在一条直线上的对心碰撞。(1)第一次用两个完全相同的大钢球做实验，一个运动的钢球碰一个静止的钢球，碰后二者刚好交换了速度，说明此碰撞为____（填“弹性碰撞”或“完全非弹性碰撞”）。(2)第二次用小钢球 $A$ 碰撞大钢球 $B$，每隔相等的时间截取一张照片（第一张碰前 $A$ 在右侧、$B$ 静止于 $O$ 左侧，第二张两球接触，第三张碰后 $A$ 在 $A\\prime$ 处、$B$ 在更左侧）。二者发生对心碰撞后小钢球 $A$ 水平____运动（填“向左”或“向右”），大钢球 $B$ 水平____运动（填“向左”或“向右”）。其中 $OA=1.5L$，$OA\\prime=L$，$OB=0.5L$，小球 $A$ 和大球 $B$ 的质量分别为 $m_1$、$m_2$，可估算出____（填正确答案的标号）。A.$m_1:m_2=1:1$ B.$m_1:m_2=1:2$ C.$m_1:m_2=2:3$ D.$m_1:m_2=1:5$",
+   "subject": "物理",
+   "tags": [
+    "动量守恒",
+    "弹性碰撞",
+    "频闪照片"
+   ],
+   "type": "实验题",
+   "year": 2024
+  },
+  {
+   "analysis": "与原参考答案双验一致。(1)$d=10\\ \\mathrm{mm}+0.05\\ \\mathrm{mm}\\times14=10.70\\ \\mathrm{mm}$。(2)$60\\ \\mathrm{s}+15.2\\ \\mathrm{s}=75.2\\ \\mathrm{s}$。(3)摆长应为摆线长加摆球半径，小角度释放、平衡位置计时正确，测多次全振动求周期，选BC。(4)$L=\\dfrac{g}{4\\pi^{2}}T^{2}$，斜率$k=\\dfrac{0.996-0.491}{3.96-1.96}$，得$g\\approx9.96\\ \\mathrm{m/s^{2}}$。(5)误加直径只使图线平移不改变斜率；周期测小使$g$偏大，选B。游标卡尺与秒表读数图无法忠实重绘，故不入考点匹配池，题干已转述读数信息。",
+   "answer": "(1)10.70；(2)75.2；(3)BC；(4)9.96；(5)B",
+   "checkpointTags": [
+    "单摆的周期公式",
+    "游标卡尺的读数",
+    "单摆的应用"
+   ],
+   "id": "mock-dx6-08-physics-12",
+   "matchExcluded": true,
+   "no": "12",
+   "options": [],
+   "paperId": "mock-dx6-08-physics",
+   "province": "湖北省襄阳市",
+   "score": 10,
+   "source": "襄阳四中2024级高二上学期12月月考物理试题",
+   "stem": "某实验小组用单摆测量当地重力加速度。所用实验器材有摆球、长度可调的轻质摆线、刻度尺、20分度的游标卡尺、秒表、铁架台等。(1)用游标卡尺测量摆球直径 $d$，游标卡尺示数如图所示（主尺读数 $10\\ \\mathrm{mm}$，游标第14条刻线与主尺对齐），则摆球的直径 $d$ 为____$\\mathrm{mm}$；(2)用秒表记录了单摆做20次全振动所用的时间如图所示（分针在1与2之间，秒针指15.2秒处），秒表读数为____$\\mathrm{s}$；(3)将单摆正确悬挂后进行如下操作，其中正确的是____；A.测出摆线长作为单摆的摆长 B.把单摆从平衡位置拉开一个很小的角度释放，使之在竖直平面内做简谐运动 C.在摆球经过平衡位置时开始计时 D.用秒表测量单摆完成1次全振动所用时间并作为单摆的周期 (4)实验中多次改变摆长 $L$ 并测出相应的周期 $T$，作出 $L-T^{2}$ 图线，根据图线上 $A$（$1.96,0.491$）、$B$（$3.96,0.996$）两点的坐标可求得重力加速度 $g$ 为____$\\mathrm{m/s^{2}}$（保留3位有效数字，$\\pi^{2}\\approx9.86$）；(5)该小组同学发现通过步骤(4)得到的重力加速度值总是偏大，可能的原因是____。A.误将摆线长度与小球直径的和作为摆长 B.秒表走时不准，测得的周期偏小 C.摆球的质量偏大 D.摆动的偏角偏小",
+   "subject": "物理",
+   "tags": [
+    "单摆",
+    "游标卡尺",
+    "秒表",
+    "误差分析"
+   ],
+   "type": "实验题",
+   "year": 2024
+  },
+  {
+   "analysis": "与原参考答案双验一致。(1)由$n=\\dfrac{1}{\\sin C}$得$\\sin C=\\dfrac{1}{n}=\\dfrac{3}{4}$。(2)临界光线在水中路程最长，$\\cos C=\\dfrac{\\sqrt{7}}{4}$，$x=\\dfrac{h}{\\cos C}=8\\ \\mathrm{m}$，水中光速$v=\\dfrac{c}{n}=\\dfrac{3c}{4}$，最长时间$t=\\dfrac{x}{v}=\\dfrac{32}{3c}$。",
+   "answer": "(1)$\\sin C=\\dfrac{3}{4}$；(2)$t=\\dfrac{32}{3c}$",
+   "checkpointTags": [
+    "临界角",
+    "全反射现象与条件",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"40\" y1=\"60\" x2=\"330\" y2=\"60\"/><line x1=\"185\" y1=\"60\" x2=\"185\" y2=\"165\" stroke-dasharray=\"5 4\"/><circle cx=\"185\" cy=\"172\" r=\"4\" fill=\"#222\"/><text x=\"205\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">h</text><text x=\"185\" y=\"195\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text></svg>",
+   "id": "mock-dx6-08-physics-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-dx6-08-physics",
+   "province": "湖北省襄阳市",
+   "score": 8,
+   "source": "襄阳四中2024级高二上学期12月月考物理试题",
+   "stem": "距湖水表面深度 $h=2\\sqrt{7}\\ \\mathrm{m}$ 处有可向各个方向发射光线的黄色点光源 $O$，湖水对黄光的折射率 $n=\\dfrac{4}{3}$，已知湖面的面积足够大，光在真空中的传播速度 $c$。求：(1)该黄光由湖水进入空气时的临界角的正弦值；(2)从湖水表面出射的光线在水中传播的最长时间。",
+   "subject": "物理",
+   "tags": [
+    "全反射",
+    "临界角",
+    "折射率"
+   ],
+   "type": "计算题",
+   "year": 2024
+  },
+  {
+   "analysis": "与原参考答案双验一致。(1)$P$下滑$m_1gh=\\dfrac{1}{2}m_1v_0^{2}$得$v_0=6\\ \\mathrm{m/s}$；弹性碰撞由动量与机械能守恒得碰后$Q$速度$v_2=4\\ \\mathrm{m/s}$向右。(2)$Q$加速度$a_2=\\mu g=2\\ \\mathrm{m/s^{2}}$，小车$a_3=\\dfrac{\\mu m_2g}{M}=\\dfrac{2}{3}\\ \\mathrm{m/s^{2}}$，$1\\ \\mathrm{s}$内相对距离$s=\\left(4\\times1-\\dfrac{1}{2}\\times2\\times1^{2}\\right)-\\dfrac{1}{2}\\times\\dfrac{2}{3}\\times1^{2}=\\dfrac{8}{3}\\ \\mathrm{m}$。(3)共速速度$v_3=1\\ \\mathrm{m/s}$；$AB$最长时$Q$恰到$B$共速，$\\dfrac{1}{2}m_2v_2^{2}=\\dfrac{1}{2}(m_2+M)v_3^{2}+\\mu m_2gL_1$得$L_1=3\\ \\mathrm{m}$；$AB$最短时$Q$恰回到$A$共速，得$L_2=1.5\\ \\mathrm{m}$，且圆弧上上升高度$H=0.3\\ \\mathrm{m}<R$不会滑出，故$1.5\\ \\mathrm{m}\\le L\\le3\\ \\mathrm{m}$。",
+   "answer": "(1)$4\\ \\mathrm{m/s}$，方向水平向右；(2)$\\dfrac{8}{3}\\ \\mathrm{m}$；(3)$1.5\\ \\mathrm{m}\\le L\\le3\\ \\mathrm{m}$",
+   "checkpointTags": [
+    "弹性碰撞及其规律",
+    "动量守恒定律的内容与表达式",
+    "摩擦生热与相对路程 Q=f·s相对",
+    "功能关系的综合应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><path d=\"M40 40 C40 110 80 150 130 155 L300 155 L300 95 C300 130 280 155 255 155\"/><line x1=\"30\" y1=\"165\" x2=\"330\" y2=\"165\"/><circle cx=\"170\" cy=\"168\" r=\"8\"/><circle cx=\"290\" cy=\"168\" r=\"8\"/><rect x=\"128\" y=\"128\" width=\"16\" height=\"24\"/><rect x=\"52\" y=\"62\" width=\"16\" height=\"16\" transform=\"rotate(20 60 70)\"/><text x=\"38\" y=\"35\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M</text><text x=\"82\" y=\"72\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P</text><text x=\"118\" y=\"150\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">N</text><text x=\"152\" y=\"128\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Q</text><text x=\"136\" y=\"180\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"250\" y=\"180\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"308\" y=\"92\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><text x=\"262\" y=\"100\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text></svg>",
+   "id": "mock-dx6-08-physics-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-dx6-08-physics",
+   "province": "湖北省襄阳市",
+   "score": 16,
+   "source": "襄阳四中2024级高二上学期12月月考物理试题",
+   "stem": "一质量 $M=3\\ \\mathrm{kg}$ 的小车由水平部分 $AB$ 和 $\\dfrac{1}{4}$ 圆弧轨道 $BC$ 组成，圆弧 $BC$ 的半径 $R=0.4\\ \\mathrm{m}$，且与水平部分相切于 $B$ 点，物块 $Q$ 与 $AB$ 段之间的动摩擦因数 $\\mu=0.2$，小车静止时左端与固定的光滑曲面轨道 $MN$ 相切，一质量为 $m_1=0.5\\ \\mathrm{kg}$ 的物块 $P$ 从距离轨道 $MN$ 底端高为 $h=1.8\\ \\mathrm{m}$ 处由静止滑下，并与静止在小车左端的质量为 $m_2=1\\ \\mathrm{kg}$ 的物块 $Q$（两物块均可视为质点）发生弹性碰撞，碰撞时间极短。已知除了小车 $AB$ 段粗糙外，其余所有接触面均光滑，重力加速度 $g=10\\ \\mathrm{m/s^{2}}$。(1)求物块 $P$ 与物块 $Q$ 碰撞后 $Q$ 的速度；(2)求物块 $Q$ 在小车上运动 $1\\ \\mathrm{s}$ 时相对于小车运动的距离（此时 $Q$ 未到 $B$ 点）；(3)要使物块 $Q$ 既可以到达 $B$ 点又不会与小车分离，求小车左侧水平部分 $AB$ 的长度 $L$ 的取值范围。",
+   "subject": "物理",
+   "tags": [
+    "弹性碰撞",
+    "动量守恒",
+    "摩擦生热",
+    "相对运动"
+   ],
+   "type": "计算题",
+   "year": 2024
+  },
+  {
+   "analysis": "与原参考答案双验一致。(1)类平抛：$2L=v_0t$，$L=\\dfrac{1}{2}at^{2}$，$qE=ma$，得$E=\\dfrac{mv_0^{2}}{2qL}$。(2)进入磁场时$v_x=at=v_0$，速度与$y$轴成$45^{\\circ}$，$v=\\sqrt{2}v_0$；由$M$到$P$几何关系得轨迹半径$r=\\sqrt{2}L$，$qvB=m\\dfrac{v^{2}}{r}$得$B=\\dfrac{mv_0}{qL}$。(3)磁场为$4B$时半径$r\\prime=\\dfrac{r}{4}=\\dfrac{\\sqrt{2}L}{4}$，速度偏转$90^{\\circ}$，最小矩形长边$a=\\sqrt{2}r\\prime=\\dfrac{L}{2}$，短边$b=r\\prime-r\\prime\\cos45^{\\circ}=\\dfrac{\\sqrt{2}-1}{4}L$，最小面积$S=ab=\\dfrac{\\sqrt{2}-1}{8}L^{2}$。",
+   "answer": "(1)$E=\\dfrac{mv_0^{2}}{2qL}$；(2)$B=\\dfrac{mv_0}{qL}$；(3)$S_{min}=\\dfrac{\\sqrt{2}-1}{8}L^{2}$",
+   "checkpointTags": [
+    "类平抛运动的分解方法",
+    "带电粒子在有界磁场中的运动",
+    "洛伦兹力的大小"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"30\" y1=\"160\" x2=\"335\" y2=\"160\"/><line x1=\"150\" y1=\"200\" x2=\"150\" y2=\"25\"/><line x1=\"40\" y1=\"55\" x2=\"135\" y2=\"55\" stroke=\"#c33\"/><path d=\"M135 55 l-10 -4 M135 55 l-10 4\" stroke=\"#c33\"/><line x1=\"40\" y1=\"95\" x2=\"135\" y2=\"95\" stroke=\"#c33\"/><path d=\"M135 95 l-10 -4 M135 95 l-10 4\" stroke=\"#c33\"/><line x1=\"40\" y1=\"135\" x2=\"135\" y2=\"135\" stroke=\"#c33\"/><path d=\"M135 135 l-10 -4 M135 135 l-10 4\" stroke=\"#c33\"/><text x=\"190\" y=\"50\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"190\" y=\"95\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"190\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"245\" y=\"50\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"245\" y=\"95\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"245\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"300\" y=\"50\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"300\" y=\"95\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><text x=\"300\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">·</text><circle cx=\"100\" cy=\"160\" r=\"3\" fill=\"#222\"/><circle cx=\"150\" cy=\"55\" r=\"3\" fill=\"#222\"/><circle cx=\"245\" cy=\"160\" r=\"3\" fill=\"#222\"/><circle cx=\"290\" cy=\"160\" r=\"3\" fill=\"#222\"/><line x1=\"100\" y1=\"160\" x2=\"100\" y2=\"125\"/><path d=\"M100 125 l-5 10 M100 125 l5 10\"/><text x=\"100\" y=\"180\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A(-L,0)</text><text x=\"185\" y=\"50\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M(0,2L)</text><text x=\"245\" y=\"180\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P(2L,0)</text><text x=\"295\" y=\"180\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">N(3L,0)</text><text x=\"115\" y=\"130\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">v₀</text><text x=\"300\" y=\"45\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text></svg>",
+   "id": "mock-dx6-08-physics-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-dx6-08-physics",
+   "province": "湖北省襄阳市",
+   "score": 20,
+   "source": "襄阳四中2024级高二上学期12月月考物理试题",
+   "stem": "在平面直角坐标系 $xOy$ 的第一象限内存在垂直纸面向外、磁感应强度大小为 $B$（未知）的匀强磁场，第二象限内存在沿 $x$ 轴正方向的匀强电场 $E$（未知）。一带电量为 $q$（$q>0$），质量为 $m$ 的粒子从 $x$ 轴上的点 $A(-L,0)$ 沿 $y$ 轴正方向以初速度 $v_0$ 进入第二象限，经电场偏转后从 $y$ 轴上的点 $M(0,2L)$ 进入第一象限，并在磁场中做圆周运动，恰好经过点 $P(2L,0)$。不计粒子重力，求：(1)匀强电场的场强大小；(2)匀强磁场的磁感应强度大小；(3)若撤去第一象限的全域磁场，仅在某一矩形区域内加一个方向不变、磁感应强度为 $4B$ 的匀强磁场，使粒子沿与 $x$ 轴正方向成 $45^{\\circ}$ 角斜向下穿过 $x$ 轴并能通过点 $N(3L,0)$，求该矩形区域的最小面积。",
+   "subject": "物理",
+   "tags": [
+    "类平抛",
+    "电场偏转",
+    "磁场偏转",
+    "最小面积"
+   ],
+   "type": "计算题",
+   "year": 2024
+  }
+ ]
+}

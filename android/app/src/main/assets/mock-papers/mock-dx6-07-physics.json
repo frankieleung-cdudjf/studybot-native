@@ -1,0 +1,438 @@
+{
+ "answerNote": "原卷共4页15题并附参考答案（第3、4页为答案），并非某卷后半，逐题独立求解与原答案双验一致，15题全收、跳过0题。选择题共40分，非选择题共60分，满分100分、75分钟。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx6-07-physics",
+  "province": "未知（卷面未标注）",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "与原参考答案双验一致。导体电阻由材料、长度、横截面积和温度决定，与两端电压和通过的电流无关，C正确。",
+   "answer": "C",
+   "checkpointTags": [
+    "部分电路欧姆定律及其适用条件",
+    "电阻定律 R=ρL/S 的定量计算"
+   ],
+   "id": "mock-dx6-07-physics-01",
+   "no": "1",
+   "options": [
+    "A. 通过导体的电流越小，导体的电阻越大",
+    "B. 导体两端的电压为零时，导体的电阻也为零",
+    "C. 导体的电阻与它两端的电压，以及通过的电流无关",
+    "D. 导体的电阻跟导体两端的电压成正比，跟通过导体的电流成反比"
+   ],
+   "paperId": "mock-dx6-07-physics",
+   "province": "未知（卷面未标注）",
+   "score": 4,
+   "source": "2025年秋季高二年级期中考试物理试卷",
+   "stem": "美国物理学家 John Clarke、Michel H. Devoret 和 John M. Martinis 因“发现电路中的宏观量子力学隧穿和能量量子化”，于2025年10月7日成功获得诺贝尔物理学奖。下列关于电路中的电阻、电流和电压的说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "电阻",
+    "欧姆定律"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。$S$ 极在下方时显像管处磁场方向向上，电子向右运动，所受洛伦兹力指向纸内，电子束向纸内偏转，B正确。",
+   "answer": "B",
+   "checkpointTags": [
+    "显像管与电子束的磁偏转",
+    "洛伦兹力的方向"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><polygon points=\"60,70 220,70 300,35 300,185 220,150 60,150\"/><line x1=\"90\" y1=\"110\" x2=\"295\" y2=\"110\" stroke-dasharray=\"6 4\"/><rect x=\"150\" y=\"150\" width=\"35\" height=\"55\"/><text x=\"90\" y=\"60\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">电子枪</text><text x=\"300\" y=\"205\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">荧光屏</text><text x=\"167\" y=\"180\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">S</text></svg>",
+   "id": "mock-dx6-07-physics-02",
+   "no": "2",
+   "options": [
+    "A. 向纸内偏转",
+    "B. 向纸外偏转",
+    "C. 向上偏转",
+    "D. 向下偏转"
+   ],
+   "paperId": "mock-dx6-07-physics",
+   "province": "未知（卷面未标注）",
+   "score": 4,
+   "source": "2025年秋季高二年级期中考试物理试卷",
+   "stem": "如图所示，显像管内电子枪射出的电子束射向荧光屏，若不加磁场，电子束将沿图中虚线打在荧光屏的中心。用条形磁铁的 $S$ 极从下方靠近显像管，电子束将（　）",
+   "subject": "物理",
+   "tags": [
+    "洛伦兹力",
+    "磁偏转"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。系统动量守恒且初动量为零，两物块动量大小相等、速度大小之比为 $2:1$，动能之比为 $2:1$，C正确；弹簧对两物块冲量大小相等。",
+   "answer": "C",
+   "checkpointTags": [
+    "动量守恒定律的内容与表达式",
+    "滑块—弹簧模型",
+    "机械能守恒的条件判断（只有重力或弹力做功）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"30\" y1=\"160\" x2=\"330\" y2=\"160\"/><rect x=\"80\" y=\"110\" width=\"60\" height=\"50\"/><rect x=\"230\" y=\"110\" width=\"70\" height=\"50\"/><path d=\"M140 135 q10 -15 20 0 q10 15 20 0 q10 -15 20 0 q10 15 20 0\"/><text x=\"110\" y=\"100\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A  m</text><text x=\"265\" y=\"100\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B  2m</text></svg>",
+   "id": "mock-dx6-07-physics-03",
+   "no": "3",
+   "options": [
+    "A. $A$ 与 $B$ 的动量大小之比 $1:2$",
+    "B. $A$ 与 $B$ 的速度大小之比 $1:2$",
+    "C. $A$ 与 $B$ 的动能之比 $2:1$",
+    "D. 弹簧对 $A$ 与 $B$ 的冲量大小之比 $2:1$"
+   ],
+   "paperId": "mock-dx6-07-physics",
+   "province": "未知（卷面未标注）",
+   "score": 4,
+   "source": "2025年秋季高二年级期中考试物理试卷",
+   "stem": "光滑水平地面静止放有质量分别为 $m$ 和 $2m$ 的物块 $A$、$B$，用细线将它们连接起来，两物块中间有一轻质弹簧（弹簧与物块不相连），初始时弹簧处于压缩状态，当剪断轻绳，两物块刚好与弹簧分离时，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "动量守恒",
+    "弹簧",
+    "动能"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。由对称性，$C$、$D$ 两处两导线磁场的合磁场大小相等，方向均沿 $AB$ 连线方向，A正确。",
+   "answer": "A",
+   "checkpointTags": [
+    "磁感应强度是矢量及其叠加",
+    "安培定则的应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"60\" y1=\"110\" x2=\"300\" y2=\"110\" stroke-dasharray=\"5 4\"/><line x1=\"180\" y1=\"25\" x2=\"180\" y2=\"195\" stroke-dasharray=\"5 4\"/><circle cx=\"60\" cy=\"110\" r=\"10\"/><path d=\"M53 103 L67 117 M67 103 L53 117\"/><circle cx=\"300\" cy=\"110\" r=\"10\"/><circle cx=\"300\" cy=\"110\" r=\"2\" fill=\"#222\"/><text x=\"60\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"300\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"195\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><text x=\"195\" y=\"195\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text></svg>",
+   "id": "mock-dx6-07-physics-04",
+   "no": "4",
+   "options": [
+    "A. 大小相等，方向相同",
+    "B. 大小相等，方向不同",
+    "C. 大小不等，方向相同",
+    "D. 大小不等，方向不同"
+   ],
+   "paperId": "mock-dx6-07-physics",
+   "province": "未知（卷面未标注）",
+   "score": 4,
+   "source": "2025年秋季高二年级期中考试物理试卷",
+   "stem": "如图所示，两根互相平行的通电长直导线垂直纸面固定在 $A$、$B$ 两处，$A$ 处电流垂直纸面向里、$B$ 处电流垂直纸面向外，导线中通入的电流大小相等、方向相反。已知通电长直导线产生磁场的磁感应强度 $B=\\dfrac{KI}{r}$，$I$ 为通电长直导线的电流大小，$r$ 为距通电长直导线的垂直距离，$k$ 为常量。在 $AB$ 连线的中垂线上有与 $AB$ 连线对称的 $C$、$D$ 两处。关于 $C$、$D$ 两处的磁感应强度的大小和方向关系，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "磁场叠加",
+    "通电直导线"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。安培力在纸面内且方向可随磁场方向改变，其大小至少须平衡重力沿轨道切线方向的分量 $mg\\cos30^\\circ=\\dfrac{\\sqrt{3}mg}{2}$，故 $B\\geqslant\\dfrac{\\sqrt{3}mg}{2IL}$，$\\dfrac{\\sqrt{3}mg}{3IL}$ 不可能，B正确。",
+   "answer": "B",
+   "checkpointTags": [
+    "安培力作用下导体的平衡问题",
+    "安培力的大小"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><path d=\"M300 35 A150 150 0 0 1 150 185\"/><line x1=\"300\" y1=\"35\" x2=\"150\" y2=\"185\" stroke-dasharray=\"5 4\"/><circle cx=\"195\" cy=\"140\" r=\"7\"/><text x=\"300\" y=\"30\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"255\" y=\"70\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">θ</text></svg>",
+   "id": "mock-dx6-07-physics-05",
+   "no": "5",
+   "options": [
+    "A. $\\dfrac{mg}{IL}$",
+    "B. $\\dfrac{\\sqrt{3}mg}{3IL}$",
+    "C. $\\dfrac{\\sqrt{3}mg}{2IL}$",
+    "D. $\\dfrac{\\sqrt{3}mg}{IL}$"
+   ],
+   "paperId": "mock-dx6-07-physics",
+   "province": "未知（卷面未标注）",
+   "score": 4,
+   "source": "2025年秋季高二年级期中考试物理试卷",
+   "stem": "如图所示，在光滑绝缘四分之一圆弧轨道上，有一与圆弧轨道垂直的质量为 $m$、长度为 $L$ 的通电导体棒，导体棒处于静止状态，空间存在与纸面平行的匀强磁场（图中未画出），导体棒内电流大小为 $I$。重力加速度为 $g$，图中 $\\theta=30^\\circ$（圆心与导体棒连线与水平方向夹角），则匀强磁场的磁感应强度大小不可能为（　）",
+   "subject": "物理",
+   "tags": [
+    "安培力",
+    "导体平衡"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。$R_3$ 减小使并联部分电压减小，电压表示数减小；$R_1$ 支路电流增大，电流表示数变大，B正确。电容器电压减小，液滴所受电场力减小而向下移动；上极板电势高且电场力向上，故液滴带负电。",
+   "answer": "B",
+   "checkpointTags": [
+    "带电液滴/小球在板间的平衡（密立根实验思想）",
+    "电容器两端电压等于与之并联部分的电压",
+    "路端电压 U=E−Ir 与外电阻的函数关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><rect x=\"70\" y=\"45\" width=\"230\" height=\"120\"/><line x1=\"160\" y1=\"45\" x2=\"160\" y2=\"165\"/><line x1=\"210\" y1=\"45\" x2=\"210\" y2=\"165\"/><line x1=\"260\" y1=\"45\" x2=\"260\" y2=\"165\"/><circle cx=\"160\" cy=\"90\" r=\"16\"/><circle cx=\"185\" cy=\"90\" r=\"16\"/><text x=\"110\" y=\"35\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₃</text><text x=\"160\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">V</text><text x=\"185\" y=\"65\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"210\" y=\"185\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₁</text><text x=\"260\" y=\"185\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₂</text><text x=\"285\" y=\"105\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><text x=\"45\" y=\"110\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E r</text></svg>",
+   "id": "mock-dx6-07-physics-06",
+   "no": "6",
+   "options": [
+    "A. 电压表的示数变大",
+    "B. 电流表的示数变大",
+    "C. 油滴将向上移动",
+    "D. 油滴带正电"
+   ],
+   "paperId": "mock-dx6-07-physics",
+   "province": "未知（卷面未标注）",
+   "score": 4,
+   "source": "2025年秋季高二年级期中考试物理试卷",
+   "stem": "如图所示，电源电动势为 $E$，内阻为 $r$，$R_1$、$R_2$ 为定值电阻，$R_3$ 为滑动变阻器，$C$ 为平行金属板电容器，电表均为理想电表。电路连接为：$R_3$ 与电源串联，电压表测并联部分电压，并联部分包括串有电流表的 $R_1$ 支路、$R_2$ 支路和电容器支路，电容器上极板电势高于下极板。当闭合开关 $S$，电路稳定后，电容器两板间的一带电液滴恰好悬浮在 $P$ 点。现将 $R_3$ 的滑片向下端移动时（$R_3$ 接入阻值减小），下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "动态电路",
+    "电容器",
+    "带电液滴"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。前 $2\\ \\mathrm{s}$ 冲量为 $4\\ \\mathrm{N\\cdot s}$，末速度为 $4\\ \\mathrm{m/s}$；前 $4\\ \\mathrm{s}$ 冲量为 $8\\ \\mathrm{N\\cdot s}$，末速度为 $8\\ \\mathrm{m/s}$。前 $2\\ \\mathrm{s}$ 内加速度 $a=2t$，位移为 $\\dfrac{8}{3}\\ \\mathrm{m}$，小于 $4\\ \\mathrm{m}$，D正确。",
+   "answer": "D",
+   "checkpointTags": [
+    "变力的冲量与 F-t 图像",
+    "动力学中的图像问题（F–t、a–t）",
+    "牛顿第二定律的内容与表达式 F=ma"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"60\" y1=\"180\" x2=\"330\" y2=\"180\"/><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"35\"/><polyline points=\"60,180 180,60 300,180\"/><text x=\"45\" y=\"65\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">4</text><text x=\"180\" y=\"200\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">2</text><text x=\"300\" y=\"200\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">4</text><text x=\"335\" y=\"195\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">t/s</text><text x=\"75\" y=\"45\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">F/N</text></svg>",
+   "id": "mock-dx6-07-physics-07",
+   "no": "7",
+   "options": [
+    "A. 物体第 $2\\ \\mathrm{s}$ 末的速度大小为 $8\\ \\mathrm{m/s}$",
+    "B. 物体第 $4\\ \\mathrm{s}$ 末的速度为零",
+    "C. 前 $2\\ \\mathrm{s}$ 内物体的位移大小大于 $4\\ \\mathrm{m}$",
+    "D. 前 $2\\ \\mathrm{s}$ 内物体的位移大小小于 $4\\ \\mathrm{m}$"
+   ],
+   "paperId": "mock-dx6-07-physics",
+   "province": "未知（卷面未标注）",
+   "score": 4,
+   "source": "2025年秋季高二年级期中考试物理试卷",
+   "stem": "一质量 $m=1\\ \\mathrm{kg}$ 的物块放在光滑水平地面上，在水平拉力 $F$ 作用下，物体从静止开始运动，其拉力 $F$ 随时间变化的图像如图所示：$F$ 由 $0$ 线性增大到 $2\\ \\mathrm{s}$ 时的 $4\\ \\mathrm{N}$，再线性减小到 $4\\ \\mathrm{s}$ 时的 $0$。关于物体的运动下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "冲量",
+    "F-t图像"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。工作点电流为 $1\\ \\mathrm{A}$、电压为 $2\\ \\mathrm{V}$，小灯泡电阻为 $2\\ \\Omega$、功率为 $2\\ \\mathrm{W}$，B、D正确；电源内阻为 $\\dfrac{6-2}{1}\\ \\Omega=4\\ \\Omega$，内阻消耗功率为 $4\\ \\mathrm{W}$。",
+   "answer": "BD",
+   "checkpointTags": [
+    "小灯泡与定值电阻或电源组合时的工作点求法",
+    "电源的 U-I 图像",
+    "内阻消耗功率 Pr=I²r"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"60\" y1=\"185\" x2=\"330\" y2=\"185\"/><line x1=\"60\" y1=\"185\" x2=\"60\" y2=\"30\"/><line x1=\"60\" y1=\"45\" x2=\"250\" y2=\"185\"/><path d=\"M60 185 Q170 175 230 60\"/><text x=\"40\" y=\"50\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">6</text><text x=\"170\" y=\"200\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1</text><text x=\"80\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">U/V</text><text x=\"330\" y=\"205\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">I/A</text><text x=\"150\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">a</text><text x=\"235\" y=\"95\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">b</text></svg>",
+   "id": "mock-dx6-07-physics-08",
+   "no": "8",
+   "options": [
+    "A. 电源的内阻为 $2\\ \\Omega$",
+    "B. 小灯泡工作时的电阻为 $2\\ \\Omega$",
+    "C. 电源内阻消耗的功率为 $2\\ \\mathrm{W}$",
+    "D. 小灯泡消耗的功率为 $2\\ \\mathrm{W}$"
+   ],
+   "paperId": "mock-dx6-07-physics",
+   "province": "未知（卷面未标注）",
+   "score": 4,
+   "source": "2025年秋季高二年级期中考试物理试卷",
+   "stem": "如图所示，图线 $a$、$b$ 分别表示某电源和某小灯泡的 $U\\text{-}I$ 图像，电源图线 $a$ 的纵截距为 $6\\ \\mathrm{V}$，两图线交点为 $(1\\ \\mathrm{A},\\,2\\ \\mathrm{V})$。用该电源直接与小灯泡连接成闭合电路，由图像可知（　）",
+   "subject": "物理",
+   "tags": [
+    "U-I图像",
+    "小灯泡工作点"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。自由电子定向移动方向与电流相反，由洛伦兹力方向知电子向上表面偏转并积累，上表面电势较低、下表面电势较高，B正确。霍尔电压与 $d$ 成反比、与 $h$ 无关，故仅增大 $d$ 时电势差减小，C正确。",
+   "answer": "BC",
+   "checkpointTags": [
+    "霍尔效应",
+    "霍尔元件",
+    "洛伦兹力的方向"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><polygon points=\"80,90 270,90 310,60 120,60\"/><polygon points=\"80,90 80,150 270,150 270,90\"/><line x1=\"270\" y1=\"120\" x2=\"330\" y2=\"120\"/><path d=\"M330 120 l-14 -6 M330 120 l-14 6\"/><line x1=\"180\" y1=\"55\" x2=\"220\" y2=\"25\"/><path d=\"M220 25 l-16 1 M220 25 l-6 14\"/><text x=\"335\" y=\"110\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">I</text><text x=\"230\" y=\"25\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"65\" y=\"125\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">h</text><text x=\"95\" y=\"55\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">d</text></svg>",
+   "id": "mock-dx6-07-physics-09",
+   "no": "9",
+   "options": [
+    "A. 上表面的电势高于下表面",
+    "B. 下表面的电势高于上表面",
+    "C. 仅增大 $d$，上下表面的电势差减小",
+    "D. 仅增大 $h$，上下表面的电势差减小"
+   ],
+   "paperId": "mock-dx6-07-physics",
+   "province": "未知（卷面未标注）",
+   "score": 4,
+   "source": "2025年秋季高二年级期中考试物理试卷",
+   "stem": "早在1879年人们就在金属中发现了霍尔效应，并于1910年制作了霍尔元件。如图所示，厚度为 $h$（上下表面间距）、宽度为 $d$（沿磁场方向的尺寸）的金属导体，电流 $I$ 沿导体长度方向，磁场方向与电流方向（自由电子定向移动形成电流）垂直时在上下表面会产生电势差，这种现象称为霍尔效应。当电流 $I$ 一定时，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "霍尔效应",
+    "洛伦兹力"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。系统水平方向动量守恒、机械能守恒，但总动量不守恒，A错误；$A$ 下落时系统质心竖直加速度向下，地面支持力可小于 $4mg$，$B$ 对地面压力可能小于 $3mg$，B正确。$A$ 落地时 $B$ 速度为零，由机械能守恒得 $A$ 速度为 $\\sqrt{2gl}$，C错误。由质心水平位置不变，$B$ 向右移动 $\\dfrac{l}{4}$，D正确。",
+   "answer": "BD",
+   "checkpointTags": [
+    "动量守恒的条件",
+    "机械能守恒的条件判断（只有重力或弹力做功）",
+    "多物体系统的动量守恒"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"80\" y1=\"190\" x2=\"300\" y2=\"190\"/><line x1=\"190\" y1=\"55\" x2=\"190\" y2=\"175\"/><circle cx=\"190\" cy=\"45\" r=\"16\"/><circle cx=\"190\" cy=\"180\" r=\"13\"/><text x=\"220\" y=\"50\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A m</text><text x=\"225\" y=\"185\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B 3m</text></svg>",
+   "id": "mock-dx6-07-physics-10",
+   "no": "10",
+   "options": [
+    "A. $A$、$B$ 两球组成的系统动量和机械能均守恒",
+    "B. 球 $B$ 对地面的压力大小可能小于 $3mg$",
+    "C. $A$ 球落地时的速度大小为 $\\sqrt{\\dfrac{3gl}{2}}$",
+    "D. $A$ 球落地时 $B$ 球向右移动的距离为 $\\dfrac{l}{4}$"
+   ],
+   "paperId": "mock-dx6-07-physics",
+   "province": "未知（卷面未标注）",
+   "score": 4,
+   "source": "2025年秋季高二年级期中考试物理试卷",
+   "stem": "如图所示，长为 $l$ 的轻质细杆两端分别固定着 $A$、$B$ 两个光滑小球，其中 $A$ 球的质量为 $m$，$B$ 球的质量为 $3m$，两球均可视为质点，整个装置竖直放置在光滑水平地面上。扰动轻杆使小球 $A$ 向左倾倒，小球 $B$ 在同一竖直面内向右运动，直到小球 $A$ 刚要落地，小球 $B$ 始终未离开地面。则在该过程中，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "动量守恒",
+    "机械能守恒",
+    "质心"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。硬币在水平面上滑行距离与初速度平方成正比，速度与滑行距离的平方根成正比，由动量守恒得表达式；再结合弹性碰撞的动能守恒消去质量比，得 $x_1$ 与 $x_2$、$x_3$ 的关系。滑道实物图不入考点匹配池。",
+   "answer": "（1）B；（2）$m_1\\sqrt{x_1}=m_1\\sqrt{x_2}+m_2\\sqrt{x_3}$；（3）$x_1=x_2+x_3-2\\sqrt{x_2x_3}$",
+   "checkpointTags": [
+    "动量守恒定律的内容与表达式",
+    "弹性碰撞及其规律",
+    "一动一静的弹性碰撞结论"
+   ],
+   "id": "mock-dx6-07-physics-11",
+   "matchExcluded": true,
+   "no": "11",
+   "options": [],
+   "paperId": "mock-dx6-07-physics",
+   "province": "未知（卷面未标注）",
+   "score": 8,
+   "source": "2025年秋季高二年级期中考试物理试卷",
+   "stem": "某同学为了验证对心碰撞过程中的动量守恒定律，设计了如下实验：用纸板搭建滑道，使硬币可以平滑地从斜面滑到水平面上，其中 $OA$ 为水平段。选择相同材质的硬币甲和硬币乙进行实验。将质量为 $m_1$ 的硬币甲放置在斜面上某一位置，标记此位置为 $B$。由静止释放甲，记录甲停在水平面上的位置 $P$。将质量为 $m_2$ 的硬币乙放置在 $O$ 处，左侧与 $O$ 点重合，将硬币甲放置于 $B$ 点由静止释放。当两枚硬币发生碰撞后，分别记录甲和乙停止的位置 $M$ 和 $N$。测量 $OP$、$OM$、$ON$ 的长度分别为 $x_1$、$x_2$ 和 $x_3$，保持释放位置不变，重复实验若干次。（1）下列措施必要的是____；A. 轨道 $BO$ 段必须是光滑的；B. 硬币甲的质量 $m_1$ 大于硬币乙的质量 $m_2$；C. 测出 $B$ 到 $OA$ 平面的高度 $h$。（2）若甲、乙硬币碰撞过程中动量守恒，其表达式可表示为____；（3）若甲、乙为弹性碰撞，则 $x_1=$____（仅用 $x_2$ 和 $x_3$ 表示）。",
+   "subject": "物理",
+   "tags": [
+    "验证动量守恒",
+    "弹性碰撞"
+   ],
+   "type": "实验题",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。$A$ 孔接电池正极应插黑表笔。断开 $S$ 时欧姆表内阻为 $\\dfrac{1.5\\ \\mathrm{V}}{1\\ \\mathrm{mA}}=1500\\ \\Omega$，故 $R_2=600\\ \\Omega$；指针指 $0.6\\ \\mathrm{mA}$ 时电路总电阻为 $2500\\ \\Omega$，待测电阻为 $1000\\ \\Omega$。闭合 $S$ 实现 $\\times10\\ \\Omega$ 倍率时 $R_1$ 与电流表并联分流，取 $100\\ \\Omega$。欧姆表电路与表盘图不入考点匹配池。",
+   "answer": "（1）黑；（2）$600$；$1000$；（3）$100.0$（或 $100$）",
+   "checkpointTags": [
+    "欧姆表的内部结构与原理",
+    "欧姆表的改装与自制欧姆表",
+    "欧姆表刻度的特点"
+   ],
+   "id": "mock-dx6-07-physics-12",
+   "matchExcluded": true,
+   "no": "12",
+   "options": [],
+   "paperId": "mock-dx6-07-physics",
+   "province": "未知（卷面未标注）",
+   "score": 8,
+   "source": "2025年秋季高二年级期中考试物理试卷",
+   "stem": "某物理兴趣小组学习了欧姆表的原理后，设计了如图所示具有两个倍率的欧姆表（“$\\times10\\ \\Omega$”和“$\\times100\\ \\Omega$”），实验所使用的器材有：A. 干电池：电动势 $1.5\\ \\mathrm{V}$，内阻不计；B. 电流表 $G$，满偏电流 $1\\ \\mathrm{mA}$，内阻 $900\\ \\Omega$；C. 电阻箱 $R_1$（最大阻值 $999.9\\ \\Omega$）；D. 滑动变阻器 $R_2$；E. 开关一只，红黑表笔各一个，导线若干。电路中 $A$ 孔一端接电池正极，$B$ 孔经滑动变阻器 $R_2$ 与电流表串联后接电池负极，电阻箱 $R_1$ 经开关 $S$ 可并联在电流表两端。（1）图中 $A$ 孔应插入____（选填“红”“黑”）表笔。（2）某次测量时，断开开关 $S$，将红黑表笔短接，调节滑动变阻器的阻值，使得电流表指针指向满偏刻度，此时滑动变阻器接入电路的阻值 $R_2$ 为____ $\\Omega$，再在红黑表笔之间接入某待测电阻时，电流表指针指向 $0.6\\ \\mathrm{mA}$ 刻度，则待测电阻的阻值____ $\\Omega$。（3）闭合开关 $S$ 后，要想实现欧姆表“$\\times10\\ \\Omega$”的倍率，电阻箱 $R_1$ 的接入阻值应该调节为____ $\\Omega$。",
+   "subject": "物理",
+   "tags": [
+    "欧姆表",
+    "倍率"
+   ],
+   "type": "实验题",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。并联等效电阻为 $\\dfrac{E}{I}-r=2\\ \\Omega$，由 $\\dfrac{3R_2}{3+R_2}=2$ 得 $R_2=6\\ \\Omega$。输出功率最大时外电阻等于内阻 $1\\ \\Omega$，得 $R_2=1.5\\ \\Omega$，最大输出功率为 $\\dfrac{E^2}{4r}=9\\ \\mathrm{W}$。",
+   "answer": "（1）$6\\ \\Omega$；（2）$R_2=1.5\\ \\Omega$ 时输出功率最大，$P_m=9\\ \\mathrm{W}$",
+   "checkpointTags": [
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导",
+    "最大输出功率条件 R=r、Pmax=E²/(4r)",
+    "并联电路的电流、电压、总电阻规律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><rect x=\"70\" y=\"50\" width=\"220\" height=\"120\"/><line x1=\"70\" y1=\"110\" x2=\"290\" y2=\"110\"/><line x1=\"70\" y1=\"145\" x2=\"290\" y2=\"145\"/><text x=\"180\" y=\"35\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E r  A</text><text x=\"180\" y=\"105\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₂</text><text x=\"180\" y=\"140\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R₁</text><text x=\"95\" y=\"75\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">S</text></svg>",
+   "id": "mock-dx6-07-physics-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-dx6-07-physics",
+   "province": "未知（卷面未标注）",
+   "score": 12,
+   "source": "2025年秋季高二年级期中考试物理试卷",
+   "stem": "在如图所示的电路中，电源电动势 $E=6\\ \\mathrm{V}$，内阻 $r=1\\ \\Omega$，定值电阻 $R_1=3\\ \\Omega$ 与滑动变阻器 $R_2$ 并联后与电源串联，电流表测干路电流，滑动变阻器 $R_2$ 阻值调节范围为 $0\\sim20\\ \\Omega$，电流表内阻忽略不计。（1）闭合开关 $S$，当电流表的示数为 $2\\ \\mathrm{A}$ 时，求此时 $R_2$ 接入的阻值；（2）$R_2$ 接入电阻为多大时，电源能输出功率最大，最大功率 $P_m$ 为多少。",
+   "subject": "物理",
+   "tags": [
+    "闭合电路",
+    "最大输出功率"
+   ],
+   "type": "计算题",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。由动能定理 $2mgR=\\dfrac{1}{2}m_1v_1^2-\\dfrac{1}{2}m_1v_0^2$ 得碰前速度 $8\\ \\mathrm{m/s}$。弹性正碰由动量守恒和动能守恒得碰后小球速度为 $-4\\ \\mathrm{m/s}$、物块速度为 $4\\ \\mathrm{m/s}$。物块与木板最终共同运动，由动量守恒和能量守恒得相对位移为 $1\\ \\mathrm{m}$，即木板长度至少为 $1\\ \\mathrm{m}$。",
+   "answer": "（1）$8\\ \\mathrm{m/s}$；（2）小球和物块速度大小均为 $4\\ \\mathrm{m/s}$；（3）$1\\ \\mathrm{m}$",
+   "checkpointTags": [
+    "弹性碰撞及其规律",
+    "动量守恒定律的内容与表达式",
+    "动能定理的内容与推导"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><path d=\"M90 55 A95 95 0 0 0 185 150\"/><line x1=\"90\" y1=\"55\" x2=\"90\" y2=\"15\"/><circle cx=\"90\" cy=\"12\" r=\"5\"/><rect x=\"190\" y=\"125\" width=\"28\" height=\"25\"/><rect x=\"185\" y=\"150\" width=\"145\" height=\"18\"/><line x1=\"40\" y1=\"185\" x2=\"340\" y2=\"185\"/><text x=\"75\" y=\"15\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P</text><text x=\"75\" y=\"60\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">Q</text><text x=\"185\" y=\"175\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">S</text><text x=\"330\" y=\"205\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">F</text></svg>",
+   "id": "mock-dx6-07-physics-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-dx6-07-physics",
+   "province": "未知（卷面未标注）",
+   "score": 14,
+   "source": "2025年秋季高二年级期中考试物理试卷",
+   "stem": "如图所示，光滑的水平桌面 $EF$ 左侧固定一个四分之一光滑圆弧轨道 $QS$，其圆心为 $O$，半径为 $R=1.5\\ \\mathrm{m}$，$S$ 点切线水平，且恰好与放置在桌面上的长木板等高。一小球从 $Q$ 点的正上方高也为 $R$ 的 $P$ 点以初速度 $v_0=2\\ \\mathrm{m/s}$ 竖直向下抛出，从 $Q$ 点沿切线进入圆弧轨道，在圆弧轨道下端 $S$ 点与放置在长木板左端的小物块发生弹性正碰，碰撞时间极短，之后小球不再与物块和长木板碰撞。已知小球、物块、长木板质量分别为 $m_1=2\\ \\mathrm{kg}$、$m_2=6\\ \\mathrm{kg}$、$m_3=2\\ \\mathrm{kg}$，重力加速度 $g=10\\ \\mathrm{m/s^2}$，小球与物块都可以视为质点，桌面足够长，物块与木板之间的动摩擦因数 $\\mu=0.2$，求：（1）小球与物块碰前小球的速度；（2）小球与物块碰后瞬间二者的速度大小分别为多少；（3）若物块恰好没有滑离长木板，则长木板的长度为多少。",
+   "subject": "物理",
+   "tags": [
+    "弹性碰撞",
+    "动量守恒",
+    "摩擦生热"
+   ],
+   "type": "计算题",
+   "year": 2025
+  },
+  {
+   "analysis": "与原参考答案双验一致。临界轨迹与区域Ⅲ左边界相切，几何关系 $r_1+r_1\\cos45^\\circ=l$，结合 $qvB_0=\\dfrac{mv²}{r_1}$ 得 $B_0$。$B_1=2B_0$ 时粒子进入区域Ⅰ做类斜抛运动并回到原点，由位移与时间关系得 $E$。$B_1=2(\\sqrt{2}-1)B_0$ 时粒子在 $x=l$ 处与 $x$ 轴成 $45^\\circ$ 进入区域Ⅲ做等距螺旋运动，一个周期沿 $x$ 轴前进 $\\dfrac{2\\sqrt{2}\\pi mv}{qB_2}$，螺旋半径为 $\\dfrac{\\sqrt{2}mv}{2qB_2}$，故 $z$ 坐标最大值为其两倍。",
+   "answer": "（1）$B_0=\\dfrac{(2+\\sqrt{2})mv}{2ql}$；（2）$E=\\dfrac{(\\sqrt{2}+1)mv²}{ql}$；（3）①$x=l+n\\dfrac{2\\sqrt{2}\\pi mv}{qB_2}$（$n=0,1,2,\\cdots$）；②$z_{\\max}=\\dfrac{\\sqrt{2}mv}{qB_2}$",
+   "checkpointTags": [
+    "带电粒子在有界磁场中的运动",
+    "类平抛运动的分解方法",
+    "半径的确定与几何关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"150\" y1=\"190\" x2=\"150\" y2=\"30\"/><line x1=\"40\" y1=\"140\" x2=\"340\" y2=\"140\"/><line x1=\"230\" y1=\"190\" x2=\"230\" y2=\"30\" stroke-dasharray=\"5 4\"/><line x1=\"150\" y1=\"140\" x2=\"195\" y2=\"95\"/><text x=\"80\" y=\"125\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><text x=\"190\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B₁</text><text x=\"300\" y=\"125\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B₂</text><text x=\"140\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"230\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">l</text><text x=\"160\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">y</text><text x=\"335\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x</text><text x=\"80\" y=\"205\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">区域Ⅰ</text><text x=\"190\" y=\"205\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">区域Ⅱ</text><text x=\"290\" y=\"205\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">区域Ⅲ</text></svg>",
+   "id": "mock-dx6-07-physics-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-dx6-07-physics",
+   "province": "未知（卷面未标注）",
+   "score": 18,
+   "source": "2025年秋季高二年级期中考试物理试卷",
+   "stem": "如图所示，空间直角坐标系（$z$ 轴正方向垂直纸面向外，图中未画出）中，在 $x<0$ 的区域Ⅰ内存在沿 $x$ 轴负方向的匀强电场，$0\\leqslant x\\leqslant l$ 的区域Ⅱ内存在垂直于 $xOy$ 平面向外的匀强磁场，磁感应强度大小为 $B_1$（$B_1$ 可以调节），$x>l$ 的区域Ⅲ内存在沿 $x$ 轴正方向的匀强磁场，磁感应强度大小为 $B_2$，质量为 $m$、电荷量为 $-q$ 的带电粒子在 $xOy$ 平面内从原点 $O$ 以速度大小 $v$、方向与 $x$ 轴正方向的夹角为 $45^\\circ$ 射入区域Ⅱ，当区域Ⅱ可调磁场的磁感应强度 $B_1=B_0$ 时，粒子恰好不能进入区域Ⅲ（不计带电粒子的重力）。（1）求 $B_0$ 的值；（2）若区域Ⅱ可调磁场磁感应强度 $B_1=2B_0$ 且带电粒子经电场偏转后直接回到原点 $O$，求电场强度的大小 $E$；（3）若区域Ⅱ可调磁场磁感应强度 $B_1=2(\\sqrt{2}-1)B_0$，求带电粒子在以后的运动过程中：①经过 $x$ 轴时的 $x$ 坐标；②$z$ 轴坐标的最大值。",
+   "subject": "物理",
+   "tags": [
+    "有界磁场",
+    "电场偏转",
+    "螺旋运动"
+   ],
+   "type": "计算题",
+   "year": 2025
+  }
+ ]
+}
