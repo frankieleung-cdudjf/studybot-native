@@ -1,0 +1,109 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin26-phys1",
+  "province": "广西",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "（无原答案页可见，本题为自做并独立复核。）粒子带负电、顺时针运动，在下方区域速度向左、所需向心力指向正六边形中心，由左手定则（负电荷反向）得磁场垂直纸面向里，A 错误。粒子在每个圆形区域内偏转 $60^\\circ$，六段圆弧对应的磁场中运动时间合计为一个周期 $\\frac{2\\pi m}{qB_0}$，此外还有区域间直线运动时间，故第一次回到 $P$ 点的时间大于 $\\frac{2\\pi m}{qB_0}$，B 错误。直线段沿正六边形边方向，入、出圆形区域两点与圆心构成的弦长为 $\\sqrt{3}R$；偏转角 $60^\\circ$ 时弦长等于轨迹半径，故轨迹半径为 $\\sqrt{3}R$，C 正确。每次加速动能增加 $qU$（$U$ 为恒定加速电压），第 $n$ 次加速后 $\\frac{1}{2}mv_n^2=nqU$，轨迹半径不变，由 $\\sqrt{3}R=\\frac{mv_n}{qB_n}$ 得 $B_n\\propto v_n\\propto\\sqrt{n}$，而第一次加速后 $B_1=B_0$，故 $B_n=\\sqrt{n}B_0$，D 正确。",
+   "answer": "CD",
+   "checkpointTags": [
+    "回旋加速器的原理",
+    "带电粒子在有界磁场中的运动",
+    "洛伦兹力的方向",
+    "加速电场与动能定理 qU=¹⁄₂mv²−¹⁄₂mv₀²"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><polygon points=\"425,180 372,89 268,89 215,180 267,271 372,271\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"6 5\"/><circle cx=\"425\" cy=\"180\" r=\"42\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"372\" cy=\"89\" r=\"42\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"89\" r=\"42\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"215\" cy=\"180\" r=\"42\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"267\" cy=\"271\" r=\"42\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"372\" cy=\"271\" r=\"42\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"300\" y1=\"245\" x2=\"300\" y2=\"295\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"322\" y1=\"245\" x2=\"322\" y2=\"295\" stroke=\"black\" stroke-width=\"2\"/><text x=\"292\" y=\"320\" font-size=\"18\" fill=\"black\">Q</text><text x=\"318\" y=\"320\" font-size=\"18\" fill=\"black\">P</text><text x=\"320\" y=\"345\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">六个半径为 R 的圆形磁场区域，圆心为正六边形顶点，粒子顺时针循环</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/><polygon points=\"425,180 372,89 268,89 215,180 267,271 372,271\" fill=\"none\" stroke=\"black\" stroke-dasharray=\"6 5\"/><circle cx=\"425\" cy=\"180\" r=\"42\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"372\" cy=\"89\" r=\"42\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"268\" cy=\"89\" r=\"42\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"215\" cy=\"180\" r=\"42\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"267\" cy=\"271\" r=\"42\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><circle cx=\"372\" cy=\"271\" r=\"42\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"300\" y1=\"245\" x2=\"300\" y2=\"295\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"322\" y1=\"245\" x2=\"322\" y2=\"295\" stroke=\"black\" stroke-width=\"2\"/><text x=\"292\" y=\"320\" font-size=\"18\" fill=\"black\">Q</text><text x=\"318\" y=\"320\" font-size=\"18\" fill=\"black\">P</text><text x=\"320\" y=\"345\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">六个半径为 R 的圆形磁场区域，圆心为正六边形顶点，粒子顺时针循环</text></svg>",
+   "id": "mock-douyin26-phys1-9",
+   "no": "9",
+   "options": [
+    "A. 圆形区域内磁场方向垂直纸面向外",
+    "B. 带电粒子经 $t=\\frac{2\\pi m}{qB_0}$ 第一次回到 $P$ 点",
+    "C. 带电粒子在磁场中运动的轨迹半径为 $\\sqrt{3}R$",
+    "D. 带电粒子第 $n$ 次加速后进入磁场时，磁感应强度为 $\\sqrt{n}B_0$"
+   ],
+   "paperId": "mock-douyin26-phys1",
+   "province": "广西",
+   "score": 5,
+   "source": "高三南宁三中月考物理（抖音26批）",
+   "stem": "如图所示为某同步加速器简化示意图，在以正六边形顶点为圆心、$R$ 为半径的六个圆形区域内，存在磁感应强度相同且大小可调的匀强磁场，初始时磁感应强度为 $B_0$，$P$、$Q$ 间有恒定加速电压（图中 $P$、$Q$ 极板位于下方两个圆形区域之间）。将质量为 $m$、电荷量为 $-q(q>0)$ 的粒子从 $P$ 板无初速度释放，其沿顺时针方向在加速器内循环加速。不计粒子重力和相对论效应，则（　）",
+   "subject": "物理",
+   "tags": [
+    "回旋加速器的原理",
+    "带电粒子在有界磁场中的运动",
+    "洛伦兹力的方向",
+    "加速电场与动能定理 qU=¹⁄₂mv²−¹⁄₂mv₀²"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "（无原答案页可见，本题为自做并独立复核。）由图乙 $v=2v_0-\\frac{v_0}{2d}x$，物块加速度 $a=v\\frac{\\Delta v}{\\Delta x}=-\\frac{v_0}{2d}v$，大小随 $v$ 减小而减小，不是匀减速，A 错误。系统水平方向动量守恒，物块到达 $x=d$ 时 $m\\cdot2v_0=m\\cdot\\frac{3}{2}v_0+mv_{板}$，得 $v_{板}=\\frac{1}{2}v_0$；电场力、洛伦兹力均不做功，系统产生的热量等于动能减少量 $\\frac{1}{2}m(2v_0)^2-\\frac{1}{2}m(\\frac{3}{2}v_0)^2-\\frac{1}{2}m(\\frac{1}{2}v_0)^2=\\frac{3mv_0^2}{4}$，B 正确。物块竖直方向受重力 $mg$ 向下、电场力 $qE$ 向上（负电荷）、洛伦兹力 $qvB$ 向上，支持力 $N=mg-qE-qvB$，摩擦力 $\\mu N$ 使物块减速，$|a|=\\frac{\\mu(mg-qE-qvB)}{m}$。而 $|a|=\\frac{v_0}{2d}v$ 与 $v$ 成正比、无常数项，故 $mg-qE=0$，即 $E=\\frac{mg}{q}$，C 正确；同时 $\\frac{\\mu qvB}{m}=\\frac{v_0}{2d}v$，得 $B=\\frac{mv_0}{2\\mu qd}$，D 错误。",
+   "answer": "BC",
+   "checkpointTags": [
+    "滑动摩擦力与公式 f=μN",
+    "动量守恒定律的内容与表达式",
+    "摩擦生热与相对路程 Q=f·s相对",
+    "洛伦兹力的大小"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/>\n<line x1=\"60\" y1=\"290\" x2=\"330\" y2=\"290\" stroke=\"black\" stroke-width=\"2\"/>\n<line x1=\"270\" y1=\"70\" x2=\"270\" y2=\"290\" stroke=\"black\" stroke-dasharray=\"5 4\"/>\n<g stroke=\"black\" stroke-width=\"1.6\"><line x1=\"110\" y1=\"80\" x2=\"110\" y2=\"250\"/><path d=\"M103 238 L110 252 L117 238\" fill=\"none\"/><line x1=\"170\" y1=\"80\" x2=\"170\" y2=\"250\"/><path d=\"M163 238 L170 252 L177 238\" fill=\"none\"/><line x1=\"230\" y1=\"80\" x2=\"230\" y2=\"250\"/><path d=\"M223 238 L230 252 L237 238\" fill=\"none\"/></g>\n<text x=\"80\" y=\"130\" font-size=\"20\" fill=\"black\">×</text><text x=\"140\" y=\"130\" font-size=\"20\" fill=\"black\">×</text><text x=\"200\" y=\"130\" font-size=\"20\" fill=\"black\">×</text>\n<text x=\"150\" y=\"180\" font-size=\"17\" fill=\"black\">B</text><text x=\"240\" y=\"220\" font-size=\"17\" fill=\"black\">E</text>\n<rect x=\"85\" y=\"272\" width=\"185\" height=\"14\" fill=\"#ddd\" stroke=\"black\"/><rect x=\"85\" y=\"252\" width=\"34\" height=\"20\" fill=\"white\" stroke=\"black\"/>\n<line x1=\"122\" y1=\"258\" x2=\"152\" y2=\"258\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M144 251 L154 258 L144 265\" fill=\"none\" stroke=\"black\"/>\n<text x=\"128\" y=\"248\" font-size=\"15\" fill=\"black\">2v₀</text><text x=\"80\" y=\"315\" font-size=\"16\" fill=\"black\">O</text><text x=\"262\" y=\"315\" font-size=\"16\" fill=\"black\">d</text><text x=\"322\" y=\"315\" font-size=\"16\" fill=\"black\">x</text><text x=\"170\" y=\"340\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">甲：0≤x≤d 区域 E 向下、B 垂直纸面向里</text>\n<line x1=\"420\" y1=\"290\" x2=\"610\" y2=\"290\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"420\" y1=\"290\" x2=\"420\" y2=\"60\" stroke=\"black\" stroke-width=\"2\"/>\n<line x1=\"420\" y1=\"100\" x2=\"560\" y2=\"145\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"420\" y1=\"145\" x2=\"560\" y2=\"145\" stroke=\"black\" stroke-dasharray=\"5 4\"/><line x1=\"560\" y1=\"145\" x2=\"560\" y2=\"290\" stroke=\"black\" stroke-dasharray=\"5 4\"/>\n<text x=\"405\" y=\"55\" font-size=\"16\" fill=\"black\">v</text><text x=\"368\" y=\"105\" font-size=\"15\" fill=\"black\">2v₀</text><text x=\"350\" y=\"150\" font-size=\"15\" fill=\"black\">3v₀/2</text><text x=\"405\" y=\"315\" font-size=\"16\" fill=\"black\">O</text><text x=\"552\" y=\"315\" font-size=\"16\" fill=\"black\">d</text><text x=\"600\" y=\"315\" font-size=\"16\" fill=\"black\">x</text>\n<text x=\"515\" y=\"340\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">乙：v 随 x 线性减小</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/>\n<line x1=\"60\" y1=\"290\" x2=\"330\" y2=\"290\" stroke=\"black\" stroke-width=\"2\"/>\n<line x1=\"270\" y1=\"70\" x2=\"270\" y2=\"290\" stroke=\"black\" stroke-dasharray=\"5 4\"/>\n<g stroke=\"black\" stroke-width=\"1.6\"><line x1=\"110\" y1=\"80\" x2=\"110\" y2=\"250\"/><path d=\"M103 238 L110 252 L117 238\" fill=\"none\"/><line x1=\"170\" y1=\"80\" x2=\"170\" y2=\"250\"/><path d=\"M163 238 L170 252 L177 238\" fill=\"none\"/><line x1=\"230\" y1=\"80\" x2=\"230\" y2=\"250\"/><path d=\"M223 238 L230 252 L237 238\" fill=\"none\"/></g>\n<text x=\"80\" y=\"130\" font-size=\"20\" fill=\"black\">×</text><text x=\"140\" y=\"130\" font-size=\"20\" fill=\"black\">×</text><text x=\"200\" y=\"130\" font-size=\"20\" fill=\"black\">×</text>\n<text x=\"150\" y=\"180\" font-size=\"17\" fill=\"black\">B</text><text x=\"240\" y=\"220\" font-size=\"17\" fill=\"black\">E</text>\n<rect x=\"85\" y=\"272\" width=\"185\" height=\"14\" fill=\"#ddd\" stroke=\"black\"/><rect x=\"85\" y=\"252\" width=\"34\" height=\"20\" fill=\"white\" stroke=\"black\"/>\n<line x1=\"122\" y1=\"258\" x2=\"152\" y2=\"258\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M144 251 L154 258 L144 265\" fill=\"none\" stroke=\"black\"/>\n<text x=\"128\" y=\"248\" font-size=\"15\" fill=\"black\">2v₀</text><text x=\"80\" y=\"315\" font-size=\"16\" fill=\"black\">O</text><text x=\"262\" y=\"315\" font-size=\"16\" fill=\"black\">d</text><text x=\"322\" y=\"315\" font-size=\"16\" fill=\"black\">x</text><text x=\"170\" y=\"340\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">甲：0≤x≤d 区域 E 向下、B 垂直纸面向里</text>\n<line x1=\"420\" y1=\"290\" x2=\"610\" y2=\"290\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"420\" y1=\"290\" x2=\"420\" y2=\"60\" stroke=\"black\" stroke-width=\"2\"/>\n<line x1=\"420\" y1=\"100\" x2=\"560\" y2=\"145\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"420\" y1=\"145\" x2=\"560\" y2=\"145\" stroke=\"black\" stroke-dasharray=\"5 4\"/><line x1=\"560\" y1=\"145\" x2=\"560\" y2=\"290\" stroke=\"black\" stroke-dasharray=\"5 4\"/>\n<text x=\"405\" y=\"55\" font-size=\"16\" fill=\"black\">v</text><text x=\"368\" y=\"105\" font-size=\"15\" fill=\"black\">2v₀</text><text x=\"350\" y=\"150\" font-size=\"15\" fill=\"black\">3v₀/2</text><text x=\"405\" y=\"315\" font-size=\"16\" fill=\"black\">O</text><text x=\"552\" y=\"315\" font-size=\"16\" fill=\"black\">d</text><text x=\"600\" y=\"315\" font-size=\"16\" fill=\"black\">x</text>\n<text x=\"515\" y=\"340\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">乙：v 随 x 线性减小</text></svg>",
+   "id": "mock-douyin26-phys1-10",
+   "no": "10",
+   "options": [
+    "A. 物块从 $O$ 点运动到 $x=d$ 位置的过程中，物块做匀减速直线运动",
+    "B. 物块从 $O$ 点运动到 $x=d$ 位置的过程中，物块和板组成的系统产生的热量为 $\\frac{3mv_0^2}{4}$",
+    "C. 匀强电场的电场强度大小为 $\\frac{mg}{q}$",
+    "D. 匀强磁场的磁感应强度大小为 $\\frac{mv_0}{\\mu qd}$"
+   ],
+   "paperId": "mock-douyin26-phys1",
+   "province": "广西",
+   "score": 5,
+   "source": "高三南宁三中月考物理（抖音26批）",
+   "stem": "如图甲，$O$ 为光滑绝缘水平面上的一点，以 $O$ 为原点、水平向右为正方向建立 $x$ 轴。在 $0\\le x\\le d$ 的区域内存在匀强电场和匀强磁场，电场方向竖直向下，磁场方向垂直纸面向里。质量为 $m$、长为 $d$ 的绝缘板静止在光滑水平面上，其左端位于 $O$ 点。一质量为 $m$、带电量为 $-q(q>0)$ 的小物块以大小为 $2v_0$ 的初速度从左端滑上绝缘板，物块相对地面运动的速度 $v$ 随 $x$ 变化的关系如图乙所示（图乙为一条倾斜直线，$x=0$ 时 $v=2v_0$，$x=d$ 时 $v=\\frac{3}{2}v_0$）。已知物块与板间的动摩擦因数为 $\\mu$，重力加速度大小为 $g$，物块可视为质点且运动过程中电荷量保持不变，则（　）",
+   "subject": "物理",
+   "tags": [
+    "滑动摩擦力与公式 f=μN",
+    "动量守恒定律的内容与表达式",
+    "摩擦生热与相对路程 Q=f·s相对",
+    "洛伦兹力的大小"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "（无原答案页可见，本题为自做并独立复核。）初始时气体压强 $p=p_0+\\frac{mg}{S}=1\\times10^5+\\frac{10\\times10}{50\\times10^{-4}}\\ \\text{Pa}=1.2\\times10^5\\ \\text{Pa}$，温度 $T_0=300\\ \\text{K}$。(1)缓慢升温时活塞自由移动，气体做等压变化，体积与活塞高度成正比，由盖-吕萨克定律 $\\frac{L}{T_0}=\\frac{L+\\frac{L}{2}}{T_1}$，得 $T_1=\\frac{3}{2}T_0=450\\ \\text{K}$。(2)整体以 $a=10\\text{m/s}^2$ 向上加速时，对活塞由牛顿第二定律 $p'S-p_0S-mg=ma$，得气体压强 $p'=p_0+\\frac{m(g+a)}{S}=1.4\\times10^5\\ \\text{Pa}$；温度不变，由玻意耳定律 $pLS=p'hS$，得 $h=\\frac{p}{p'}L=\\frac{1.2}{1.4}\\times14\\ \\text{cm}=12\\ \\text{cm}$。",
+   "answer": "(1)$T_1=450\\ \\text{K}$\n(2)$h=12\\ \\text{cm}$",
+   "checkpointTags": [
+    "封闭气体压强的计算：液柱与活塞",
+    "盖-吕萨克定律",
+    "玻意耳定律",
+    "牛顿第二定律的内容与表达式 F=ma"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/>\n<path d=\"M250 60 L250 300 L390 300 L390 60\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/>\n<rect x=\"250\" y=\"210\" width=\"140\" height=\"12\" fill=\"#bbb\" stroke=\"black\"/>\n<text x=\"320\" y=\"270\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">封闭气体</text>\n<text x=\"320\" y=\"200\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">光滑活塞</text>\n<line x1=\"430\" y1=\"216\" x2=\"430\" y2=\"300\" stroke=\"black\"/><line x1=\"420\" y1=\"216\" x2=\"440\" y2=\"216\" stroke=\"black\"/><line x1=\"420\" y1=\"300\" x2=\"440\" y2=\"300\" stroke=\"black\"/>\n<text x=\"445\" y=\"265\" font-size=\"16\" fill=\"black\">L=14 cm</text>\n<text x=\"320\" y=\"340\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">开口向上的长方体气缸，活塞离缸底 L</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"640\" height=\"360\" fill=\"white\"/>\n<path d=\"M250 60 L250 300 L390 300 L390 60\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/>\n<rect x=\"250\" y=\"210\" width=\"140\" height=\"12\" fill=\"#bbb\" stroke=\"black\"/>\n<text x=\"320\" y=\"270\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">封闭气体</text>\n<text x=\"320\" y=\"200\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">光滑活塞</text>\n<line x1=\"430\" y1=\"216\" x2=\"430\" y2=\"300\" stroke=\"black\"/><line x1=\"420\" y1=\"216\" x2=\"440\" y2=\"216\" stroke=\"black\"/><line x1=\"420\" y1=\"300\" x2=\"440\" y2=\"300\" stroke=\"black\"/>\n<text x=\"445\" y=\"265\" font-size=\"16\" fill=\"black\">L=14 cm</text>\n<text x=\"320\" y=\"340\" font-size=\"15\" text-anchor=\"middle\" fill=\"black\">开口向上的长方体气缸，活塞离缸底 L</text></svg>",
+   "id": "mock-douyin26-phys1-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin26-phys1",
+   "province": "广西",
+   "score": 8,
+   "source": "高三南宁三中月考物理（抖音26批）",
+   "stem": "如图所示，水平地面上竖直放置着一个开口向上且导热性能良好的长方体气缸，用一光滑活塞封闭了一定质量的理想气体，活塞质量为 $10\\ \\text{kg}$，装置气密性良好，活塞离缸底的距离为 $L=14\\ \\text{cm}$，活塞的截面积为 $S=50\\text{cm}^2$，大气压强为 $p_0=1\\times10^5\\ \\text{Pa}$，环境温度为 $t_0=27\\ ^\\circ\\text{C}$，重力加速度 $g$ 取 $10\\ \\text{m/s}^2$。\n(1)若将环境温度缓慢升高，使活塞缓慢上升了 $\\frac{L}{2}$ 的距离，求此时的环境温度 $T_1$；\n(2)若保持环境温度 $27\\ ^\\circ\\text{C}$ 恒定，使用竖直向上外力作用在装置底部使整体向上做加速度为 $a=10\\text{m/s}^2$ 的匀加速直线运动，求该状态下的活塞在容器中的高度 $h$。",
+   "subject": "物理",
+   "tags": [
+    "封闭气体压强的计算：液柱与活塞",
+    "盖-吕萨克定律",
+    "玻意耳定律",
+    "牛顿第二定律的内容与表达式 F=ma"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

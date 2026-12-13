@@ -1,0 +1,566 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin26-math1",
+  "province": "吉林",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "自做参考答案：由 $\\lg(x-2)<0$ 得 $0<x-2<1$，即 $B=(2,3)$。故 $B\\subset A$，且 $A\\cap B=(2,3)\\ne\\varnothing$，$A\\cap(\\complement_U B)=(-2,2]\\ne\\varnothing$，选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "子集与真子集的概念",
+    "全集与补集",
+    "对数方程与对数不等式",
+    "并集与交集"
+   ],
+   "id": "mock-douyin26-math1-1",
+   "no": "1",
+   "options": [
+    "A. $A\\subset B$",
+    "B. $B\\subset A$",
+    "C. $A\\cap B=\\varnothing$",
+    "D. $A\\cap(\\complement_U B)=\\varnothing$"
+   ],
+   "paperId": "mock-douyin26-math1",
+   "province": "吉林",
+   "score": 5,
+   "source": "高三吉林毓文12月月考数学（抖音26批）",
+   "stem": "已知全集 $U=\\mathbf{R}$，$A=(-2,3)$，$B=\\{x\\mid\\lg(x-2)<0\\}$，则下列结论成立的是（　）",
+   "subject": "数学",
+   "tags": [
+    "集合",
+    "对数不等式",
+    "子集",
+    "补集"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做参考答案：$\\bar z=4+\\mathrm{i}$，故 $z=4-\\mathrm{i}$，$z\\bar z=4^{2}+1^{2}=17$，选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "共轭复数及其性质",
+    "复数的乘、除法运算",
+    "复数的模"
+   ],
+   "id": "mock-douyin26-math1-2",
+   "no": "2",
+   "options": [
+    "A. $17$",
+    "B. $18$",
+    "C. $24$",
+    "D. $25$"
+   ],
+   "paperId": "mock-douyin26-math1",
+   "province": "吉林",
+   "score": 5,
+   "source": "高三吉林毓文12月月考数学（抖音26批）",
+   "stem": "已知复数 $z$ 的共轭复数为 $\\bar z$，若 $\\bar z+\\mathrm{i}=4+2\\mathrm{i}$，则 $z\\cdot\\bar z=$（　）",
+   "subject": "数学",
+   "tags": [
+    "共轭复数",
+    "复数乘法"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做参考答案：$f'(x)=\\mathrm{e}^{2x}+2x\\mathrm{e}^{2x}-f'(0)\\cos x+1$。令 $x=0$ 得 $f'(0)=1-f'(0)+1$，故 $2f'(0)=2$，$f'(0)=1$，选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "基本初等函数的导数公式",
+    "导数的四则运算法则",
+    "复合函数的导数"
+   ],
+   "id": "mock-douyin26-math1-3",
+   "no": "3",
+   "options": [
+    "A. $-1$",
+    "B. $\\frac{1}{2}$",
+    "C. $0$",
+    "D. $1$"
+   ],
+   "paperId": "mock-douyin26-math1",
+   "province": "吉林",
+   "score": 5,
+   "source": "高三吉林毓文12月月考数学（抖音26批）",
+   "stem": "已知函数 $f(x)=x\\mathrm{e}^{2x}-f'(0)\\sin x+x$，则 $f'(0)=$（　）",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "复合函数求导"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做参考答案：A 中否定应为 $x_{0}^{2}+x_{0}\\le 1$，错误。B 中取 $\\alpha=\\frac{\\pi}{2}$、$\\beta=\\pi$，有 $\\sin\\alpha>\\sin\\beta$ 但 $\\alpha<\\beta$，故 $\\alpha>\\beta$ 不是必要条件，错误。C 中由 $\\beta=\\alpha+2k\\pi$ 可推出 $\\sin\\alpha=\\sin\\beta$，反之还可有 $\\beta=\\pi-\\alpha+2k\\pi$，故为充分不必要条件，正确。D 中 $a>b$ 与 $2^{a}>2^{b}$ 等价，为充要条件，错误。选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "命题的否定",
+    "全称量词命题与存在量词命题",
+    "充分条件、必要条件与充要条件的概念"
+   ],
+   "id": "mock-douyin26-math1-4",
+   "no": "4",
+   "options": [
+    "A. “$\\forall x>0$，$x^{2}+x>1$”的否定是“$\\exists x_{0}>0$，$x_{0}^{2}+x_{0}<1$”",
+    "B. “$\\alpha>\\beta$”是“$\\sin\\alpha>\\sin\\beta$”的必要不充分条件",
+    "C. “$\\beta=\\alpha+2k\\pi\\ (k\\in\\mathbf{Z})$”是“$\\sin\\alpha=\\sin\\beta$”的充分不必要条件",
+    "D. “$a>b$”是“$2^{a}>2^{b}$”的充分不必要条件"
+   ],
+   "paperId": "mock-douyin26-math1",
+   "province": "吉林",
+   "score": 5,
+   "source": "高三吉林毓文12月月考数学（抖音26批）",
+   "stem": "给出下列四个命题，其中正确命题为（　）",
+   "subject": "数学",
+   "tags": [
+    "命题的否定",
+    "充分必要条件",
+    "三角函数"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做参考答案：展开得 $2|\\vec a|^{2}+5\\vec a\\cdot\\vec b-3|\\vec b|^{2}=-5$，即 $2+5\\vec a\\cdot\\vec b-12=-5$，故 $\\vec a\\cdot\\vec b=1$。投影向量为 $\\frac{\\vec a\\cdot\\vec b}{|\\vec b|^{2}}\\vec b=\\frac{1}{4}\\vec b$，选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "数量积的运算律与夹角、模的计算",
+    "数量积判定垂直与求投影"
+   ],
+   "id": "mock-douyin26-math1-5",
+   "no": "5",
+   "options": [
+    "A. $-\\frac{1}{2}\\vec b$",
+    "B. $\\frac{1}{2}\\vec b$",
+    "C. $-\\frac{1}{4}\\vec b$",
+    "D. $\\frac{1}{4}\\vec b$"
+   ],
+   "paperId": "mock-douyin26-math1",
+   "province": "吉林",
+   "score": 5,
+   "source": "高三吉林毓文12月月考数学（抖音26批）",
+   "stem": "已知向量 $\\vec a$、$\\vec b$ 满足 $|\\vec a|=1$，$|\\vec b|=2$，且 $(2\\vec a-\\vec b)(\\vec a+3\\vec b)=-5$，则 $\\vec a$ 在 $\\vec b$ 方向上的投影向量为（　）",
+   "subject": "数学",
+   "tags": [
+    "平面向量",
+    "数量积",
+    "投影向量"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做参考答案：点 $P$ 关于 $x$ 轴的对称点为 $P'(-6,-6)$，反射光线所在直线过 $P'$。设斜率为 $k$，直线为 $y+6=k(x+6)$，即 $kx-y+6k-6=0$。被圆遮挡要求圆心 $(2,3)$ 到该直线的距离小于半径 $1$，即 $\\frac{|8k-9|}{\\sqrt{k^{2}+1}}<1$，解得 $\\frac{20}{21}<k<\\frac{4}{3}$。四个选项中只有 $\\frac{13}{10}$ 在此范围内，选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "对称问题（点关于线、线关于点、线关于线）",
+    "两点间距离与点到直线的距离",
+    "直线与圆的位置关系判断",
+    "斜率公式与倾斜角的范围"
+   ],
+   "id": "mock-douyin26-math1-6",
+   "no": "6",
+   "options": [
+    "A. $\\frac{4}{5}$",
+    "B. $\\frac{18}{19}$",
+    "C. $\\frac{13}{10}$",
+    "D. $\\frac{3}{2}$"
+   ],
+   "paperId": "mock-douyin26-math1",
+   "province": "吉林",
+   "score": 5,
+   "source": "高三吉林毓文12月月考数学（抖音26批）",
+   "stem": "一条光线从点 $P(-6,6)$ 出发，经 $x$ 轴反射后，若反射光线被圆 $C:(x-2)^{2}+(y-3)^{2}=1$ 遮挡，则反射光线的斜率可能为（　）",
+   "subject": "数学",
+   "tags": [
+    "反射",
+    "点到直线距离",
+    "直线与圆"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做参考答案：焦点 $F\\left(\\frac{3}{2},0\\right)$，准线 $x=-\\frac{3}{2}$。设 $|BF|=d$，则 $B$ 的横坐标为 $d-\\frac{3}{2}$。$A$ 在准线上且 $|AB|=7-d$，由 $A$ 到 $F$ 的水平距离为 $3$，按线段比例得 $B$ 的横坐标也等于 $-\\frac{3}{2}+\\frac{3(7-d)}{7}$。于是 $d-\\frac{3}{2}=-\\frac{3}{2}+\\frac{3(7-d)}{7}$，解得 $d=\\frac{21}{10}$，选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "抛物线的几何性质",
+    "焦点弦与焦半径公式"
+   ],
+   "id": "mock-douyin26-math1-7",
+   "no": "7",
+   "options": [
+    "A. $\\frac{3}{2}$",
+    "B. $\\frac{12}{5}$",
+    "C. $\\frac{42}{13}$",
+    "D. $\\frac{21}{10}$"
+   ],
+   "paperId": "mock-douyin26-math1",
+   "province": "吉林",
+   "score": 5,
+   "source": "高三吉林毓文12月月考数学（抖音26批）",
+   "stem": "已知 $F$ 是抛物线 $C:y^{2}=6x$ 的焦点，$l$ 为 $C$ 的准线，$A$ 是 $l$ 上一点，线段 $AF$ 与 $C$ 交于点 $B$，若 $|AF|=7$，则 $|BF|=$（　）",
+   "subject": "数学",
+   "tags": [
+    "抛物线",
+    "焦点",
+    "准线",
+    "焦半径"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做参考答案：展开并用二倍角公式化简：左端 $=\\sin2\\alpha\\cos\\beta+(1-2\\cos2\\alpha)\\sin\\beta$，右端 $=(1+\\cos2\\alpha)\\sin\\beta$，故 $\\sin2\\alpha\\cos\\beta=3\\cos2\\alpha\\sin\\beta$。由题设 $\\cos2\\alpha\\ne0$，得 $\\tan2\\alpha=3\\tan\\beta$。设 $t=\\tan\\beta>0$，则 $\\tan(2\\alpha-\\beta)=\\frac{3t-t}{1+3t^{2}}=\\frac{2t}{1+3t^{2}}\\le\\frac{2t}{2\\sqrt{3}t}=\\frac{\\sqrt{3}}{3}$，当 $t=\\frac{1}{\\sqrt{3}}$ 时取等号，选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形",
+    "基本不等式求最值（“一正、二定、三相等”）"
+   ],
+   "id": "mock-douyin26-math1-8",
+   "no": "8",
+   "options": [
+    "A. $\\frac{\\sqrt{3}}{3}$",
+    "B. $\\frac{\\sqrt{3}}{2}$",
+    "C. $\\sqrt{3}$",
+    "D. $2\\sqrt{3}$"
+   ],
+   "paperId": "mock-douyin26-math1",
+   "province": "吉林",
+   "score": 5,
+   "source": "高三吉林毓文12月月考数学（抖音26批）",
+   "stem": "已知 $\\sin(2\\alpha-\\beta)+2\\sin^{2}\\alpha\\sin\\beta=2\\cos^{2}\\alpha\\sin\\beta$，$\\alpha\\ne\\frac{k\\pi}{2}+\\frac{\\pi}{4}$，$k\\in\\mathbf{Z}$，且 $\\beta$ 是第一象限角，则 $\\tan(2\\alpha-\\beta)$ 的最大值为（　）",
+   "subject": "数学",
+   "tags": [
+    "三角恒等变换",
+    "二倍角",
+    "基本不等式"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做参考答案：$A=\\{2,4,6\\}$，$B=\\{1,2\\}$，$C=\\{1\\}$。$P(A)=\\frac{1}{2}$，A 正确；$C\\subset B$，B 正确；$A\\cap B=\\{2\\}\\ne\\varnothing$，C 错误；$P(A\\cap B)=\\frac{1}{6}=\\frac{1}{2}\\cdot\\frac{1}{3}=P(A)P(B)$，D 正确。选 ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "古典概型的特征与计算公式",
+    "互斥事件与对立事件",
+    "相互独立事件的概念与判断",
+    "随机事件的关系与运算"
+   ],
+   "id": "mock-douyin26-math1-9",
+   "no": "9",
+   "options": [
+    "A. $P(A)=\\frac{1}{2}$",
+    "B. 事件 $C$ 包含于事件 $B$",
+    "C. 事件 $A$ 与事件 $B$ 互斥",
+    "D. 事件 $A$ 与事件 $B$ 相互独立"
+   ],
+   "paperId": "mock-douyin26-math1",
+   "province": "吉林",
+   "score": 6,
+   "source": "高三吉林毓文12月月考数学（抖音26批）",
+   "stem": "抛掷一枚质地均匀的正方体骰子一次，定义如下事件：$A=$“掷出的点数为偶数”，$B=$“掷出的点数小于 $3$”，$C=$“掷出点数为 $1$”，则下列说法正确的有（　）",
+   "subject": "数学",
+   "tags": [
+    "古典概型",
+    "互斥事件",
+    "独立事件"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做参考答案：双曲线化为 $\\frac{x^{2}}{\\frac{2}{m}}-\\frac{y^{2}}{2}=1$，渐近线为 $y=\\pm\\sqrt{m}x$。圆心 $(4,0)$、半径 $2\\sqrt{2}$，相切给出 $\\frac{4\\sqrt{m}}{\\sqrt{m+1}}=2\\sqrt{2}$，解得 $m=1$。于是 $a=b=\\sqrt{2}$，$c=2$，$e=\\sqrt{2}$，A 错误。$F_{1}(-2,0)$，$PF_{1}\\perp x$ 轴时 $P$ 的横坐标为 $-2$，代入 $x^{2}-y^{2}=2$ 得 $|y|=\\sqrt{2}$，即 $|PF_{1}|=\\sqrt{2}$，B 正确。点 $P(x,y)$ 到两条渐近线 $x-y=0$、$x+y=0$ 的距离之积为 $\\frac{|x^{2}-y^{2}|}{2}=1\\ne\\sqrt{2}$，C 错误。由双曲线定义 $||PF_{1}|-|PF_{2}||=2\\sqrt{2}$ 及 $|PF_{1}|=2|PF_{2}|$ 得 $|PF_{2}|=2\\sqrt{2}$、$|PF_{1}|=4\\sqrt{2}$，又 $|F_{1}F_{2}|=4$，周长为 $4+6\\sqrt{2}$，D 正确。选 BD。",
+   "answer": "BD",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "双曲线的几何性质与渐近线",
+    "离心率与渐近线的互求",
+    "圆锥曲线定义的应用（最值、转化）"
+   ],
+   "id": "mock-douyin26-math1-10",
+   "no": "10",
+   "options": [
+    "A. 双曲线 $C$ 的离心率 $e=\\sqrt{3}$",
+    "B. 若 $PF_{1}\\perp x$ 轴，则 $|PF_{1}|=\\sqrt{2}$",
+    "C. 存在双曲线 $C$ 上一点 $P$，使得点 $P$ 到 $C$ 的两条渐近线的距离之积为 $\\sqrt{2}$",
+    "D. 若双曲线 $C$ 上一点 $P$ 满足 $|PF_{1}|=2|PF_{2}|$，则 $\\triangle PF_{1}F_{2}$ 的周长为 $4+6\\sqrt{2}$"
+   ],
+   "paperId": "mock-douyin26-math1",
+   "province": "吉林",
+   "score": 6,
+   "source": "高三吉林毓文12月月考数学（抖音26批）",
+   "stem": "已知双曲线 $C:mx^{2}-y^{2}=2\\ (m>0)$，左右焦点分别为 $F_{1},F_{2}$，若圆 $(x-4)^{2}+y^{2}=8$ 与双曲线 $C$ 的渐近线相切，则下列说法正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "双曲线",
+    "渐近线",
+    "离心率",
+    "焦半径"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做参考答案：建立坐标系：设两底面距离为 $h$，$s=\\sqrt{m^{2}-1}$，$y_{0}=\\frac{m^{2}-2}{2s}$，取 $B(-1,0,-\\frac{h}{2})$，$C(1,0,-\\frac{h}{2})$，$A(0,s,-\\frac{h}{2})$，上底绕下底外心在上底面上的对应点 $(0,y_{0},\\frac{h}{2})$ 旋转 $180^{\\circ}$，得 $B_{1}(1,2y_{0},\\frac{h}{2})$，$C_{1}(-1,2y_{0},\\frac{h}{2})$，$A_{1}(0,2y_{0}-s,\\frac{h}{2})$。由 $B_{1}C=4$ 得 $4y_{0}^{2}+h^{2}=16$。$AA_{1}$ 与 $CC_{1}$ 的中点同为 $(0,y_{0},0)$，故 $ACA_{1}C_{1}$ 为平行四边形，四点共面，A 正确。该中点到各顶点距离平方均为 $1+y_{0}^{2}+\\frac{h^{2}}{4}=5$，球半径为 $\\sqrt{5}$，体积为 $\\frac{4}{3}\\pi(\\sqrt{5})^{3}=\\frac{20\\sqrt{5}}{3}\\pi$，B 正确。$\\overrightarrow{AC}=(1,-s,0)$，$\\overrightarrow{AC_{1}}=(-1,2y_{0}-s,h)$，由 $2sy_{0}=m^{2}-2$ 得 $\\overrightarrow{AC}\\cdot\\overrightarrow{AC_{1}}=0$，且 $|\\overrightarrow{AC}|=m$，$|\\overrightarrow{AC_{1}}|^{2}=1+(2y_{0}-s)^{2}+h^{2}=20-m^{2}$，故截面为矩形，面积 $S=m\\sqrt{20-m^{2}}\\le10$，在 $m^{2}=10$ 时取得最大值 $10$，C 错误。由拟柱体体积公式，中截面为下底与其中心对称图形的平均图形，面积为下底面积 $s$ 的 $\\frac{3}{2}$ 倍，故体积 $V=\\frac{h}{6}(s+s+4\\cdot\\frac{3}{2}s)=\\frac{4}{3}hs$。而 $h^{2}s^{2}=-m^{4}+20m^{2}-20=80-(m^{2}-10)^{2}$，在 $m=\\sqrt{10}$ 时体积最大，D 正确。选 ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "多面体（棱柱、棱锥、棱台）",
+    "外接球与内切球问题",
+    "球的表面积与体积",
+    "截面问题（作截面与截面计算）",
+    "立体几何中的动态与最值问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 380\"><rect width=\"430\" height=\"380\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><path d=\"M80 325 L325 325 L355 65 L115 65 Z\"/><path d=\"M80 325 L235 125 L325 325\"/><path d=\"M115 65 L235 125 L355 65\"/><path d=\"M80 325 L205 265 L325 325\" stroke-dasharray=\"6 5\"/><path d=\"M115 65 L205 265\" stroke-dasharray=\"6 5\"/><path d=\"M355 65 L205 265\" stroke-dasharray=\"6 5\"/></g><g font-family=\"serif\" font-size=\"24\"><text x=\"58\" y=\"345\">A</text><text x=\"330\" y=\"345\">B</text><text x=\"198\" y=\"292\">C</text><text x=\"82\" y=\"62\">B₁</text><text x=\"360\" y=\"62\">A₁</text><text x=\"228\" y=\"112\">C₁</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 380\"><rect width=\"430\" height=\"380\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><path d=\"M80 325 L325 325 L355 65 L115 65 Z\"/><path d=\"M80 325 L235 125 L325 325\"/><path d=\"M115 65 L235 125 L355 65\"/><path d=\"M80 325 L205 265 L325 325\" stroke-dasharray=\"6 5\"/><path d=\"M115 65 L205 265\" stroke-dasharray=\"6 5\"/><path d=\"M355 65 L205 265\" stroke-dasharray=\"6 5\"/></g><g font-family=\"serif\" font-size=\"24\"><text x=\"58\" y=\"345\">A</text><text x=\"330\" y=\"345\">B</text><text x=\"198\" y=\"292\">C</text><text x=\"82\" y=\"62\">B₁</text><text x=\"360\" y=\"62\">A₁</text><text x=\"228\" y=\"112\">C₁</text></g></svg>",
+   "id": "mock-douyin26-math1-11",
+   "no": "11",
+   "options": [
+    "A. 点 $A$，$C$，$A_{1}$，$C_{1}$ 共面",
+    "B. 球 $O$ 的体积为 $\\frac{20}{3}\\sqrt{5}\\pi$",
+    "C. 截面 $ACA_{1}C_{1}$ 的面积的最大值为 $5$",
+    "D. 当该几何体体积最大时 $m=\\sqrt{10}$"
+   ],
+   "paperId": "mock-douyin26-math1",
+   "province": "吉林",
+   "score": 6,
+   "source": "高三吉林毓文12月月考数学（抖音26批）",
+   "stem": "在三棱柱上底所在平面上，将上底图形绕一点旋转 $180^{\\circ}$ 后，再将上、下底顶点连接形成的空间几何体称为“扭反三棱柱”。如图所示的“扭反三棱柱”上、下底为全等的等腰三角形，$AB=AC=A_{1}B_{1}=A_{1}C_{1}=m$，$BC=2$，$B_{1}C=4$，若顶点 $A$，$B$，$C$，$A_{1}$，$B_{1}$，$C_{1}$ 均在球 $O$ 的球面上，则下列结论正确的是（　）。图示转述：下底为 $\\triangle ABC$，上底为 $\\triangle A_{1}B_{1}C_{1}$，两底在投影中中心对称，$A$ 与 $A_{1}$、$B$ 与 $B_{1}$、$C$ 与 $C_{1}$ 分别关于几何体中心对称；图中 $AC$、$BC$、$B_{1}C$、$A_{1}C$ 为虚线，其余连接线为实线。",
+   "subject": "数学",
+   "tags": [
+    "扭反三棱柱",
+    "外接球",
+    "截面面积",
+    "体积最值"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做参考答案：相邻两条侧棱与底面一边构成边长均为 $a$ 的等边三角形，故底面边长为 $a$。底面对角线长为 $\\sqrt{2}a$，锥高为 $\\sqrt{a^{2}-\\left(\\frac{\\sqrt{2}a}{2}\\right)^{2}}=\\frac{\\sqrt{2}}{2}a$。体积为 $\\frac{1}{3}a^{2}\\cdot\\frac{\\sqrt{2}}{2}a=\\frac{\\sqrt{2}}{6}a^{3}$。",
+   "answer": "$\\frac{\\sqrt{2}}{6}a^{3}$",
+   "checkpointTags": [
+    "多面体（棱柱、棱锥、棱台）",
+    "柱、锥、台的表面积与体积",
+    "余弦定理及其推论"
+   ],
+   "id": "mock-douyin26-math1-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-douyin26-math1",
+   "province": "吉林",
+   "score": 5,
+   "source": "高三吉林毓文12月月考数学（抖音26批）",
+   "stem": "正四棱锥每两条相邻侧棱所成的角都是 $60^{\\circ}$，侧棱长为 $a$，则它的体积为________。",
+   "subject": "数学",
+   "tags": [
+    "正四棱锥",
+    "体积"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做参考答案：设漏加的数为 $k$，则 $\\frac{n(n+1)}{2}-k=2027$，且 $1\\le k\\le n$。当 $n=63$ 时总和为 $2016<2027$；当 $n=64$ 时总和为 $2080$，故 $k=2080-2027=53$，符合 $k\\le n$；$n$ 更大时 $k$ 将超过 $n$。漏加的自然数是 $53$。",
+   "answer": "53",
+   "checkpointTags": [
+    "等差数列的前 n 项和公式",
+    "数列的概念与通项公式",
+    "数列与函数、方程的综合"
+   ],
+   "id": "mock-douyin26-math1-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin26-math1",
+   "province": "吉林",
+   "score": 5,
+   "source": "高三吉林毓文12月月考数学（抖音26批）",
+   "stem": "某人将 $n$ 个连续自然数 $1$、$2$、$3$、$\\cdots$、$n$ 相加，由于计算时漏加了一个自然数，而得出错误的和值为 $2027$，则漏加的自然数是________。",
+   "subject": "数学",
+   "tags": [
+    "等差数列求和",
+    "估算"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做参考答案：$f'(x)=\\frac{\\mathrm{e}^{x}(x-2)}{x^{3}}$。$f$ 在 $(-\\infty,0)$ 上递增，在 $(0,2)$ 上递减，在 $(2,+\\infty)$ 上递增，极小值为 $f(2)=\\frac{\\mathrm{e}^{2}}{4}$，且 $x\\to-\\infty$ 时 $f(x)\\to0$，$x\\to0$ 或 $x\\to+\\infty$ 时 $f(x)\\to+\\infty$。故有三个交点当且仅当 $m>\\frac{\\mathrm{e}^{2}}{4}$，此时 $x_{1}<0<x_{2}<2<x_{3}$。$B$ 为 $AC$ 中点给出 $x_{1}=2x_{2}-x_{3}$。由 $f(x_{1})=f(x_{2})=f(x_{3})$ 得 $\\mathrm{e}^{x_{3}-x_{2}}=\\left(\\frac{x_{3}}{x_{2}}\\right)^{2}$ 且 $\\mathrm{e}^{x_{2}-x_{1}}=\\left(\\frac{x_{2}}{x_{1}}\\right)^{2}$。因 $x_{3}-x_{2}=x_{2}-x_{1}$，故 $\\frac{x_{3}}{x_{2}}=\\frac{x_{2}}{|x_{1}|}$。设 $r=\\frac{x_{3}}{x_{2}}$，则 $|x_{1}|=(r-2)x_{2}$，于是 $r=\\frac{1}{r-2}$，即 $r^{2}-2r-1=0$，由 $r>2$ 得 $r=1+\\sqrt{2}$。",
+   "answer": "$m>\\frac{\\mathrm{e}^{2}}{4}$；$1+\\sqrt{2}$",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "求函数的单调区间",
+    "函数的零点与方程的根",
+    "极值的概念与求法"
+   ],
+   "id": "mock-douyin26-math1-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-douyin26-math1",
+   "province": "吉林",
+   "score": 5,
+   "source": "高三吉林毓文12月月考数学（抖音26批）",
+   "stem": "已知函数 $f(x)=\\frac{\\mathrm{e}^{x}}{x^{2}}$ 的图象与直线 $y=m$ 交于 $A,B,C$ 三点，其横坐标分别为 $x_{1},x_{2},x_{3}$，且 $x_{1}<x_{2}<x_{3}$，则 $m$ 的取值范围是________；若 $B$ 为 $AC$ 中点，则 $\\frac{x_{3}}{x_{2}}=$________。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "单调性",
+    "函数零点",
+    "中点"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做参考答案：（1）由射影定理 $a\\cos B+b\\cos A=c$，原式化为 $\\sin B=\\cos\\left(B-\\frac{\\pi}{6}\\right)=\\frac{\\sqrt{3}}{2}\\cos B+\\frac{1}{2}\\sin B$，故 $\\tan B=\\sqrt{3}$。因 $B\\in(0,\\pi)$，得 $B=\\frac{\\pi}{3}$。（2）由面积关系 $S_{\\triangle ABC}=S_{\\triangle ABD}+S_{\\triangle CBD}$ 得 $\\frac{1}{2}ac\\sin\\frac{\\pi}{3}=\\frac{1}{2}c\\cdot BD\\sin\\frac{\\pi}{6}+\\frac{1}{2}a\\cdot BD\\sin\\frac{\\pi}{6}$，代入 $BD=\\frac{6\\sqrt{3}}{5}$ 化简得 $ac=\\frac{6}{5}(a+c)$。由余弦定理 $b^{2}=a^{2}+c^{2}-2ac\\cos\\frac{\\pi}{3}=(a+c)^{2}-3ac=7$。设 $s=a+c$，则 $s^{2}-\\frac{18}{5}s-7=0$，解得 $s=5$（负根舍去）。周长为 $a+c+b=5+\\sqrt{7}$。",
+   "answer": "（1）$B=\\frac{\\pi}{3}$；（2）周长为 $5+\\sqrt{7}$",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "余弦定理及其推论",
+    "三角形面积公式体系",
+    "解三角形与三角恒等变换的综合"
+   ],
+   "id": "mock-douyin26-math1-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin26-math1",
+   "province": "吉林",
+   "score": 13,
+   "source": "高三吉林毓文12月月考数学（抖音26批）",
+   "stem": "在 $\\triangle ABC$ 中，角 $A,B,C$ 所对的边分别为 $a,b,c$，且 $\\sin B(a\\cos B+b\\cos A)=c\\cos\\left(B-\\frac{\\pi}{6}\\right)$。（1）求角 $B$ 的大小；（2）若 $\\angle ABC$ 的角平分线 $BD$ 与边 $AC$ 相交于点 $D$，$BD=\\frac{6\\sqrt{3}}{5}$，$b=\\sqrt{7}$，求 $\\triangle ABC$ 的周长。",
+   "subject": "数学",
+   "tags": [
+    "解三角形",
+    "射影定理",
+    "角平分线",
+    "面积法"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做参考答案：（1）$\\{a_{n}\\}$ 的公差 $d=\\frac{12-3}{3}=3$，故 $a_{n}=3n$。记 $d_{n}=a_{n}-b_{n}$，则 $d_{1}=-1$，$d_{4}=-8$。$\\{d_{n}\\}$ 为等比数列，公比 $q$ 满足 $q^{3}=8$，得 $q=2$，故 $a_{n}-b_{n}=-2^{\\,n-1}$，$b_{n}=3n+2^{\\,n-1}$。（2）$\\cos n\\pi=(-1)^{n}$，故 $c_{n}=(-1)^{n}(3n+2^{\\,n-1})$。并项求和：$c_{2k-1}+c_{2k}=3+4^{\\,k-1}$。于是 $S_{2n}=\\sum_{k=1}^{n}(3+4^{\\,k-1})=3n+\\frac{4^{n}-1}{3}$。",
+   "answer": "（1）$a_{n}=3n$，$b_{n}=3n+2^{\\,n-1}$；（2）$S_{2n}=3n+\\frac{4^{n}-1}{3}$",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等比数列的定义与通项公式",
+    "等差与等比的综合问题",
+    "并项求和与倒序相加"
+   ],
+   "id": "mock-douyin26-math1-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-douyin26-math1",
+   "province": "吉林",
+   "score": 15,
+   "source": "高三吉林毓文12月月考数学（抖音26批）",
+   "stem": "已知 $\\{a_{n}\\}$ 是等差数列，$a_{1}=3$，$a_{4}=12$，数列 $\\{b_{n}\\}$ 满足 $b_{1}=4$，$b_{4}=20$，且 $\\{a_{n}-b_{n}\\}$ 是等比数列。（1）求数列 $\\{a_{n}\\}$ 和 $\\{b_{n}\\}$ 的通项公式；（2）设 $c_{n}=b_{n}\\cos n\\pi$，求数列 $\\{c_{n}\\}$ 的前 $2n$ 项和 $S_{2n}$。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "等比数列",
+    "并项求和"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做参考答案：（1）设 $\\overrightarrow{AB}=\\vec u$，$\\overrightarrow{AC}=\\vec v$，$\\overrightarrow{AA_{1}}=\\vec w$。各棱长均为 $4$ 且 $\\angle BAC=\\angle A_{1}AB=\\frac{\\pi}{3}$，故 $\\vec u\\cdot\\vec v=\\vec u\\cdot\\vec w=8$。$\\overrightarrow{A_{1}C}=\\vec v-\\vec w$，于是 $\\overrightarrow{AB}\\cdot\\overrightarrow{A_{1}C}=\\vec u\\cdot\\vec v-\\vec u\\cdot\\vec w=0$，即 $AB\\perp A_{1}C$。（2）建系：取 $A(0,0,0)$，$B(4,0,0)$，$C(2,2\\sqrt{3},0)$。平面 $AA_{1}B_{1}B$ 与底面垂直且含 $AB$，结合 $|\\overrightarrow{AA_{1}}|=4$ 与 $\\angle A_{1}AB=\\frac{\\pi}{3}$，可取 $A_{1}(2,0,2\\sqrt{3})$。设 $\\frac{BD}{BB_{1}}=t\\in[0,1]$，则 $D(4+2t,0,2\\sqrt{3}t)$。平面 $AA_{1}D$ 即 $y=0$ 平面，法向量可取 $(0,1,0)$；平面 $CA_{1}D$ 的一个法向量为 $(\\sqrt{3}(1-t),1+t,1+t)$。二面角余弦值为 $\\frac{1+t}{\\sqrt{3(1-t)^{2}+2(1+t)^{2}}}=\\frac{\\sqrt{21}}{7}$，平方化简得 $2t^{2}-5t+2=0$，解得 $t=\\frac{1}{2}$ 或 $t=2$。$D$ 在线段 $BB_{1}$ 上，故 $t=\\frac{1}{2}$，即 $\\frac{BD}{BB_{1}}=\\frac{1}{2}$。",
+   "answer": "（1）见解析；（2）$\\frac{BD}{BB_{1}}=\\frac{1}{2}$",
+   "checkpointTags": [
+    "空间向量的数量积",
+    "用向量证明线线、线面、面面垂直",
+    "二面角的向量求法",
+    "空间直角坐标系与点的坐标"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 390\"><rect width=\"450\" height=\"390\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><path d=\"M70 340 L335 300 L385 135 L125 115 Z\"/><path d=\"M125 115 L255 55 L385 135\"/><path d=\"M70 340 L205 285 L335 300\" stroke-dasharray=\"6 5\"/><path d=\"M205 285 L255 55\"/><path d=\"M125 115 L335 300\" stroke-dasharray=\"6 5\"/><path d=\"M125 115 L230 170\" stroke-dasharray=\"6 5\"/></g><circle cx=\"230\" cy=\"170\" r=\"4\" fill=\"black\"/><g font-family=\"serif\" font-size=\"24\"><text x=\"48\" y=\"360\">A</text><text x=\"198\" y=\"312\">B</text><text x=\"340\" y=\"322\">C</text><text x=\"92\" y=\"112\">A₁</text><text x=\"250\" y=\"42\">B₁</text><text x=\"390\" y=\"132\">C₁</text><text x=\"238\" y=\"162\">D</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 390\"><rect width=\"450\" height=\"390\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><path d=\"M70 340 L335 300 L385 135 L125 115 Z\"/><path d=\"M125 115 L255 55 L385 135\"/><path d=\"M70 340 L205 285 L335 300\" stroke-dasharray=\"6 5\"/><path d=\"M205 285 L255 55\"/><path d=\"M125 115 L335 300\" stroke-dasharray=\"6 5\"/><path d=\"M125 115 L230 170\" stroke-dasharray=\"6 5\"/></g><circle cx=\"230\" cy=\"170\" r=\"4\" fill=\"black\"/><g font-family=\"serif\" font-size=\"24\"><text x=\"48\" y=\"360\">A</text><text x=\"198\" y=\"312\">B</text><text x=\"340\" y=\"322\">C</text><text x=\"92\" y=\"112\">A₁</text><text x=\"250\" y=\"42\">B₁</text><text x=\"390\" y=\"132\">C₁</text><text x=\"238\" y=\"162\">D</text></g></svg>",
+   "id": "mock-douyin26-math1-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-douyin26-math1",
+   "province": "吉林",
+   "score": 15,
+   "source": "高三吉林毓文12月月考数学（抖音26批）",
+   "stem": "如图，斜三棱柱 $ABC-A_{1}B_{1}C_{1}$ 各棱长均为 $4$，$\\angle A_{1}AB=\\frac{\\pi}{3}$，$D$ 为棱 $BB_{1}$ 上的一点。（1）求证：$AB\\perp A_{1}C$；（2）若平面 $AA_{1}B_{1}B\\perp$ 平面 $ABC$，且二面角 $A-A_{1}D-C$ 的余弦值为 $\\frac{\\sqrt{21}}{7}$，求 $\\frac{BD}{BB_{1}}$ 的值。图示转述：下底为 $\\triangle ABC$，上底为 $\\triangle A_{1}B_{1}C_{1}$，侧棱为 $AA_{1}$、$BB_{1}$、$CC_{1}$，点 $D$ 位于侧棱 $BB_{1}$ 上，图中 $A_{1}D$ 与 $A_{1}C$ 以虚线表示。",
+   "subject": "数学",
+   "tags": [
+    "斜三棱柱",
+    "空间向量",
+    "二面角",
+    "面面垂直"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做参考答案：（1）由 $N(-2,0)$ 为顶点得 $a=2$。双曲线 $x^{2}-y^{2}=2$ 的渐近线为 $y=\\pm x$，设 $F_{2}(c,0)$，则 $\\frac{c}{\\sqrt{2}}=\\frac{\\sqrt{2}}{2}$，得 $c=1$，故 $b^{2}=a^{2}-c^{2}=3$，椭圆方程为 $\\frac{x^{2}}{4}+\\frac{y^{2}}{3}=1$。（2）（i）$F_{1}(-1,0)$，$F_{2}(1,0)$，直线 $l:y=k(x-1)$。联立椭圆得 $(3+4k^{2})x^{2}-8k^{2}x+4k^{2}-12=0$，故 $|x_{1}-x_{2}|=\\frac{12\\sqrt{k^{2}+1}}{3+4k^{2}}$，$|y_{1}-y_{2}|=\\frac{12|k|\\sqrt{k^{2}+1}}{3+4k^{2}}$。$A$、$B$ 位于 $x$ 轴两侧，$\\triangle AF_{1}B$ 的面积为 $\\frac{1}{2}|F_{1}F_{2}|(|y_{1}|+|y_{2}|)=|y_{1}-y_{2}|=\\frac{12|k|\\sqrt{k^{2}+1}}{3+4k^{2}}$。令其等于 $\\frac{12\\sqrt{2}}{7}$，平方得 $17k^{4}+k^{2}-18=0$，解得 $k^{2}=1$，即 $k=\\pm1$。（ii）直线为 $y=kx+2$，联立椭圆得 $(3+4k^{2})x^{2}+16kx+4=0$。有两交点要求判别式 $192k^{2}-48>0$，结合 $k>0$ 得 $k>\\frac{1}{2}$。弦 $AB$ 中点 $M\\left(-\\frac{8k}{3+4k^{2}},\\frac{6}{3+4k^{2}}\\right)$。以 $TA$、$TB$ 为邻边的平行四边形为菱形当且仅当 $|TA|=|TB|$ 且 $T$、$A$、$B$ 不共线，前者等价于 $(\\overrightarrow{TM})\\cdot(1,k)=0$，即 $t=-\\frac{2k}{3+4k^{2}}$，此时 $T$ 不在直线 $l$ 上。函数 $\\frac{2k}{3+4k^{2}}$ 在 $k>\\frac{1}{2}$ 时最大值为 $\\frac{\\sqrt{3}}{6}$（在 $k=\\frac{\\sqrt{3}}{2}$ 处取得），且可任意接近 $0$ 但取不到 $0$，故存在这样的点，$t$ 的取值范围为 $\\left[-\\frac{\\sqrt{3}}{6},0\\right)$。",
+   "answer": "（1）$\\frac{x^{2}}{4}+\\frac{y^{2}}{3}=1$；（2）（i）$k=\\pm1$；（ii）存在，$t\\in\\left[-\\frac{\\sqrt{3}}{6},0\\right)$",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "直线与圆锥曲线联立与韦达定理",
+    "弦长与三角形面积问题",
+    "范围与最值问题",
+    "探索性问题（存在性、定值、定点）"
+   ],
+   "id": "mock-douyin26-math1-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-douyin26-math1",
+   "province": "吉林",
+   "score": 17,
+   "source": "高三吉林毓文12月月考数学（抖音26批）",
+   "stem": "已知椭圆 $C:\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1\\ (a>b>0)$ 的左、右焦点分别为 $F_{1}$、$F_{2}$，$N(-2,0)$ 为椭圆的一个顶点，且右焦点 $F_{2}$ 到双曲线 $x^{2}-y^{2}=2$ 渐近线的距离为 $\\frac{\\sqrt{2}}{2}$。（1）求椭圆 $C$ 的标准方程；（2）设直线 $l:y=kx+m\\ (k\\ne0)$ 与椭圆 $C$ 交于 $A$、$B$ 两点。（i）若直线 $l$ 过椭圆右焦点 $F_{2}$，且 $\\triangle AF_{1}B$ 的面积为 $\\frac{12\\sqrt{2}}{7}$，求实数 $k$ 的值；（ii）若直线 $l$ 过定点 $P(0,2)$，且 $k>0$，在 $x$ 轴上是否存在点 $T(t,0)$ 使得以 $TA$、$TB$ 为邻边的平行四边形为菱形？若存在，则求出实数 $t$ 的取值范围；若不存在，请说明理由。",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "直线与椭圆",
+    "三角形面积",
+    "菱形",
+    "范围"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "自做参考答案：（1）$a=1$ 时 $f(1)=-\\frac{1}{\\mathrm{e}}$。$f'(x)=-\\frac{2a}{x^{3}}+\\frac{3-2\\ln x}{x^{2}}$，故 $f'(1)=1$。切线方程为 $y+\\frac{1}{\\mathrm{e}}=x-1$，即 $y=x-1-\\frac{1}{\\mathrm{e}}$。（2）（i）$f$ 的定义域为 $(0,+\\infty)$，$x^{2}f(x)=a\\left(1-\\frac{x^{2}}{\\mathrm{e}}\\right)+x(2\\ln x-1)$。令 $x=\\sqrt{\\mathrm{e}}\\,\\mathrm{e}^{t}$，则 $2\\ln x-1=2t$，且 $x^{2}f(x)=a(1-\\mathrm{e}^{2t})+2\\sqrt{\\mathrm{e}}\\,t\\mathrm{e}^{t}$。$t=0$ 恒为零点，对应 $x=\\sqrt{\\mathrm{e}}$；当 $t\\ne0$ 时，零点条件化为 $a=\\sqrt{\\mathrm{e}}\\cdot\\frac{2t}{\\mathrm{e}^{t}-\\mathrm{e}^{-t}}$。记 $\\psi(t)=\\frac{2t}{\\mathrm{e}^{t}-\\mathrm{e}^{-t}}$，$\\psi$ 为偶函数；当 $t>0$ 时 $\\frac{1}{\\psi(t)}=\\frac{\\mathrm{e}^{t}-\\mathrm{e}^{-t}}{2t}$ 的导数分子为 $t(\\mathrm{e}^{t}+\\mathrm{e}^{-t})-(\\mathrm{e}^{t}-\\mathrm{e}^{-t})$，该式在 $t=0$ 时为 $0$ 且导数 $t(\\mathrm{e}^{t}-\\mathrm{e}^{-t})>0$，故 $\\psi$ 在 $t>0$ 时从 $1$ 严格递减到 $0$，故方程有两个非零解 $t$ 与 $-t$ 当且仅当 $0<\\frac{a}{\\sqrt{\\mathrm{e}}}<1$。于是 $f$ 有三个零点当且仅当 $0<a<\\sqrt{\\mathrm{e}}$，且 $x_{1}=\\sqrt{\\mathrm{e}}\\,\\mathrm{e}^{-t}$，$x_{2}=\\sqrt{\\mathrm{e}}$，$x_{3}=\\sqrt{\\mathrm{e}}\\,\\mathrm{e}^{t}$。（ii）由（i）$x_{1}x_{2}x_{3}=(\\sqrt{\\mathrm{e}})^{3}$，故 $f\\left(\\sqrt[3]{x_{1}x_{2}x_{3}}\\right)=f(\\sqrt{\\mathrm{e}})=0$。$g(x)=\\mathrm{e}x^{2}f(x)$，$g'(x)=-2ax+\\mathrm{e}(2\\ln x+1)$，极值点 $m<n$ 满足 $\\frac{2\\ln m+1}{m}=\\frac{2\\ln n+1}{n}=\\frac{2a}{\\mathrm{e}}$。函数 $\\varphi(x)=\\frac{2\\ln x+1}{x}$ 在 $(0,\\sqrt{\\mathrm{e}})$ 上递增、在 $(\\sqrt{\\mathrm{e}},+\\infty)$ 上递减，故 $m<\\sqrt{\\mathrm{e}}<n$，且 $g$ 在 $(m,n)$ 上递增。只需证 $\\frac{m+n}{2}>\\sqrt{\\mathrm{e}}$，即 $n>2\\sqrt{\\mathrm{e}}-m$。记 $m=\\sqrt{\\mathrm{e}}(1-p)$，其中 $0<p<1$。不等式 $\\varphi(2\\sqrt{\\mathrm{e}}-m)>\\varphi(m)$ 等价于 $(1-p)(1+\\ln(1+p))>(1+p)(1+\\ln(1-p))$；两端之差在 $p=0$ 时为 $0$，导数为 $-\\ln(1-p^{2})+\\frac{4p^{2}}{1-p^{2}}>0$，故不等式成立。由 $\\varphi$ 在 $(\\sqrt{\\mathrm{e}},+\\infty)$ 上递减及 $\\varphi(n)=\\varphi(m)<\\varphi(2\\sqrt{\\mathrm{e}}-m)$ 得 $n>2\\sqrt{\\mathrm{e}}-m$。于是 $\\sqrt{\\mathrm{e}}<\\frac{m+n}{2}<n$，$g\\left(\\frac{m+n}{2}\\right)>g(\\sqrt{\\mathrm{e}})=0=f\\left(\\sqrt[3]{x_{1}x_{2}x_{3}}\\right)$，证毕。",
+   "answer": "（1）$y=x-1-\\frac{1}{\\mathrm{e}}$；（2）（i）$0<a<\\sqrt{\\mathrm{e}}$；（ii）见解析",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "利用导数研究函数的零点与方程的根",
+    "极值的概念与求法",
+    "构造函数证明不等式"
+   ],
+   "id": "mock-douyin26-math1-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-douyin26-math1",
+   "province": "吉林",
+   "score": 17,
+   "source": "高三吉林毓文12月月考数学（抖音26批）",
+   "stem": "已知函数 $f(x)=a\\left(\\frac{1}{x^{2}}-\\frac{1}{\\mathrm{e}}\\right)+\\frac{2\\ln x-1}{x}$，其中 $a\\in\\mathbf{R}$。（1）当 $a=1$ 时，求曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线方程；（2）若 $f(x)$ 有三个零点，$x_{1},x_{2},x_{3}$，其中 $x_{1}<x_{2}<x_{3}$，函数 $g(x)=\\mathrm{e}x^{2}f(x)$ 的两个极值点分别为 $m$，$n\\ (m<n)$。（i）求 $a$ 的取值范围；（ii）证明：$g\\left(\\frac{m+n}{2}\\right)>f\\left(\\sqrt[3]{x_{1}x_{2}x_{3}}\\right)$。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "切线",
+    "零点",
+    "极值点",
+    "不等式证明"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

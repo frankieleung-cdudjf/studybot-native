@@ -1,0 +1,107 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin26-phys2",
+  "province": "四川",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "摩擦起电的实质是电荷的转移，并未产生电荷，A 错误。由点电荷场强公式 $E=\\frac{kQ}{r^2}$，$r$ 减半时 $E$ 变为原来的 4 倍，B 正确。$E=\\frac{F}{q}$ 是场强的定义式，场强由场源电荷及位置决定，与试探电荷 $q$ 无关，$q$ 减半时 $F$ 也减半，$E$ 不变，C 错误。电势能是标量，正负表示大小，$3\\,\\mathrm{J}>-4\\,\\mathrm{J}$，即 $E_{\\mathrm{pA}}>E_{\\mathrm{pB}}$，D 错误。故选 B。（原卷答案页不在本组图片中，本题为自做参考答案）",
+   "answer": "B",
+   "checkpointTags": [
+    "三种起电方式（摩擦、接触、感应）",
+    "点电荷的场强公式 E=kQ/r²",
+    "场强与电场力、电荷量的关系辨析（E 由场源决定）",
+    "电势与电势能的综合判断（正、负电荷分别讨论）"
+   ],
+   "id": "mock-douyin26-phys2-1",
+   "no": "1",
+   "options": [
+    "A. 摩擦起电的过程中产生了电荷",
+    "B. 电场强度公式 $E=\\frac{kQ}{r^2}$ 表明，在点电荷形成的电场中，若 $r$ 减半，则电场强度变为原来的 4 倍",
+    "C. 电场强度公式 $E=\\frac{F}{q}$ 表明，若 $q$ 减半，则该处的电场强度变为原来的 2 倍",
+    "D. A 电荷的电势能为 $E_{\\mathrm{pA}}=3\\,\\mathrm{J}$，B 电荷的电势能 $E_{\\mathrm{pB}}=-4\\,\\mathrm{J}$，则 $E_{\\mathrm{pA}}<E_{\\mathrm{pB}}$"
+   ],
+   "paperId": "mock-douyin26-phys2",
+   "province": "四川",
+   "score": 4,
+   "source": "射洪中学高2025级高二上期第一次综合素质测评物理试题（抖音26批）",
+   "stem": "下列对静电场中相关概念和公式的理解，正确的是",
+   "subject": "物理",
+   "tags": [
+    "摩擦起电",
+    "点电荷场强",
+    "场强定义式",
+    "电势能比较"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由库仑定律 $F=k\\frac{|Q_1Q_2|}{r^2}=k\\frac{Q\\cdot2Q}{r^2}=\\frac{2kQ^2}{r^2}$，故选 C。（原卷答案页不在本组图片中，本题为自做参考答案）",
+   "answer": "C",
+   "checkpointTags": [
+    "库仑定律的内容与表达式",
+    "两点电荷库仑力计算",
+    "点电荷模型与适用条件",
+    "静电力常量 k 的意义"
+   ],
+   "id": "mock-douyin26-phys2-2",
+   "no": "2",
+   "options": [
+    "A. $\\frac{kQ}{r^2}$",
+    "B. $\\frac{kQ}{r}$",
+    "C. $\\frac{2kQ^2}{r^2}$",
+    "D. $\\frac{2kQ^2}{r}$"
+   ],
+   "paperId": "mock-douyin26-phys2",
+   "province": "四川",
+   "score": 4,
+   "source": "射洪中学高2025级高二上期第一次综合素质测评物理试题（抖音26批）",
+   "stem": "真空中两个完全相同的点电荷所带电荷量分别为 $Q$、$-2Q$，相距为 $r$。静电力常量为 $k$，两点电荷之间的静电力大小为",
+   "subject": "物理",
+   "tags": [
+    "库仑定律",
+    "静电力计算"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "电场线的疏密表示场强大小：$B$ 处电场线最密集，$A$ 处较稀疏，故 $E_A<E_B$，A 错误；$B$、$C$ 在同一条电场线上，$C$ 处电场线比 $B$ 处稀疏，故 $E_C<E_B$，B 错误。沿电场线方向电势逐渐降低，$A$ 位于 $B$ 的下游一侧（过 $B$ 作等势面，$A$ 在电势较低的一侧），故 $\\varphi_A<\\varphi_B$，C 正确、D 错误。故选 C。（原卷答案页不在本组图片中，本题为自做参考答案）",
+   "answer": "C",
+   "checkpointTags": [
+    "电场线疏密与切线方向的读图",
+    "由电场线判断场强、电场力与加速度",
+    "沿电场线电势逐渐降低",
+    "电势的标量性、正负与高低判断"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 420\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><defs><marker id=\"arr\" markerWidth=\"10\" markerHeight=\"10\" refX=\"8\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L8,3 L0,6 Z\" fill=\"black\"/></marker></defs><path d=\"M90,360 C130,220 210,110 380,70\" stroke=\"black\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#arr)\"/><path d=\"M105,380 C150,270 240,180 400,160\" stroke=\"black\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#arr)\"/><path d=\"M125,400 C180,320 280,270 430,260\" stroke=\"black\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#arr)\"/><path d=\"M150,415 C230,375 340,355 460,350\" stroke=\"black\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#arr)\"/><circle cx=\"285\" cy=\"118\" r=\"6\" fill=\"black\"/><text x=\"255\" y=\"128\" font-size=\"24\" fill=\"black\">A</text><circle cx=\"215\" cy=\"322\" r=\"6\" fill=\"black\"/><text x=\"200\" y=\"305\" font-size=\"24\" fill=\"black\">B</text><circle cx=\"345\" cy=\"272\" r=\"6\" fill=\"black\"/><text x=\"330\" y=\"255\" font-size=\"24\" fill=\"black\">C</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 420\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><defs><marker id=\"arr\" markerWidth=\"10\" markerHeight=\"10\" refX=\"8\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L8,3 L0,6 Z\" fill=\"black\"/></marker></defs><path d=\"M90,360 C130,220 210,110 380,70\" stroke=\"black\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#arr)\"/><path d=\"M105,380 C150,270 240,180 400,160\" stroke=\"black\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#arr)\"/><path d=\"M125,400 C180,320 280,270 430,260\" stroke=\"black\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#arr)\"/><path d=\"M150,415 C230,375 340,355 460,350\" stroke=\"black\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#arr)\"/><circle cx=\"285\" cy=\"118\" r=\"6\" fill=\"black\"/><text x=\"255\" y=\"128\" font-size=\"24\" fill=\"black\">A</text><circle cx=\"215\" cy=\"322\" r=\"6\" fill=\"black\"/><text x=\"200\" y=\"305\" font-size=\"24\" fill=\"black\">B</text><circle cx=\"345\" cy=\"272\" r=\"6\" fill=\"black\"/><text x=\"330\" y=\"255\" font-size=\"24\" fill=\"black\">C</text></svg>",
+   "id": "mock-douyin26-phys2-3",
+   "no": "3",
+   "options": [
+    "A. $E_A>E_B$",
+    "B. $E_C>E_B$",
+    "C. $\\varphi_A<\\varphi_B$",
+    "D. $\\varphi_A=\\varphi_B$"
+   ],
+   "paperId": "mock-douyin26-phys2",
+   "province": "四川",
+   "score": 4,
+   "source": "射洪中学高2025级高二上期第一次综合素质测评物理试题（抖音26批）",
+   "stem": "某电场区域的电场线分布如图所示，$A$、$B$、$C$ 为电场中的三个点，以下关于各点电场强度大小 $E$、电势判断正确的是（图中转述：四条电场线自左下方弯向右方，箭头指向右方；$A$ 点位于上方两条电场线之间，该处电场线较稀疏；$B$、$C$ 两点位于同一条电场线上，$B$ 在左、$C$ 在右，$B$ 处电场线较密集、向右逐渐变稀疏；$A$ 点位于 $B$ 点的右上方、处于电场线方向的下游一侧）",
+   "subject": "物理",
+   "tags": [
+    "电场线疏密",
+    "场强比较",
+    "电势高低"
+   ],
+   "type": "单选题",
+   "year": 2026
+  }
+ ]
+}

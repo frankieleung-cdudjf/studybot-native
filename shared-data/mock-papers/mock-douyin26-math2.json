@@ -1,0 +1,254 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin26-math2",
+  "province": "黑龙江",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "【无原答案，自做并独立验算】$k\\in\\mathbf N$ 时 $A=\\{1,3,5,\\cdots\\}$；由 $x^2<16$ 得 $B=(-4,4)$。故 $A\\cap B=\\{1,3\\}$，选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "并集与交集",
+    "集合的表示方法（列举法与描述法）",
+    "一元二次不等式的标准解法"
+   ],
+   "id": "mock-douyin26-math2-1",
+   "no": "1",
+   "options": [
+    "A. $\\{1\\}$",
+    "B. $\\{3\\}$",
+    "C. $\\{1,3\\}$",
+    "D. $\\{-3,-1,1,3\\}$"
+   ],
+   "paperId": "mock-douyin26-math2",
+   "province": "黑龙江",
+   "score": 5,
+   "source": "黑龙江省哈尔滨市第三中学校2026—2027学年高一上学期12月月考数学（抖音26批）",
+   "stem": "已知集合 $A=\\{x\\mid x=2k+1,k\\in\\mathbf N\\}$，$B=\\{x\\mid x^2-16<0\\}$，则 $A\\cap B=$",
+   "subject": "数学",
+   "tags": [
+    "并集与交集",
+    "集合的表示方法（列举法与描述法）",
+    "一元二次不等式的标准解法"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【无原答案，自做并独立验算】当 $b<a<0$ 时 $ab>0$、$b-a<0$，故 $\\frac{1}{a}-\\frac{1}{b}=\\frac{b-a}{ab}<0$，即 $\\frac{1}{a}<\\frac{1}{b}$，充分性成立；反之取 $a=2,b=1$ 也有 $\\frac{1}{a}<\\frac{1}{b}$ 但不满足 $b<a<0$，故不必要。A、B 均不能保证该不等式（如 $a=1,b=-1$ 时 A 成立而 $\\frac{1}{a}>\\frac{1}{b}$），D 时 $\\frac{1}{a}>\\frac{1}{b}$。选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "充分条件、必要条件与充要条件的概念",
+    "充要关系的判断方法（定义法、集合法、等价转化）",
+    "不等式的性质体系"
+   ],
+   "id": "mock-douyin26-math2-2",
+   "no": "2",
+   "options": [
+    "A. $a>b$",
+    "B. $a<b$",
+    "C. $b<a<0$",
+    "D. $0<a<b$"
+   ],
+   "paperId": "mock-douyin26-math2",
+   "province": "黑龙江",
+   "score": 5,
+   "source": "黑龙江省哈尔滨市第三中学校2026—2027学年高一上学期12月月考数学（抖音26批）",
+   "stem": "设 $a,b\\in\\mathbf R$，则“$\\frac{1}{a}<\\frac{1}{b}$”成立的一个充分不必要条件是",
+   "subject": "数学",
+   "tags": [
+    "充分条件、必要条件与充要条件的概念",
+    "充要关系的判断方法（定义法、集合法、等价转化）",
+    "不等式的性质体系"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【无原答案，自做并独立验算】$45^\\circ=\\frac{\\pi}{4}$，终边相同的角相差 $2\\pi$ 的整数倍，故集合为 $\\left\\{\\alpha | \\alpha=\\frac{\\pi}{4}+2k\\pi,k\\in\\mathbf Z\\right\\}$，选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "终边相同的角与角的集合表示",
+    "弧度制的概念与角度互化",
+    "任意角与象限角"
+   ],
+   "id": "mock-douyin26-math2-3",
+   "no": "3",
+   "options": [
+    "A. $\\left\\{\\alpha | \\alpha=\\frac{\\pi}{4}+k\\pi,k\\in\\mathbf Z\\right\\}$",
+    "B. $\\left\\{\\alpha | \\alpha=\\frac{7\\pi}{4}+2k\\pi,k\\in\\mathbf Z\\right\\}$",
+    "C. $\\left\\{\\alpha | \\alpha=-\\frac{7\\pi}{4}+k\\pi,k\\in\\mathbf Z\\right\\}$",
+    "D. $\\left\\{\\alpha | \\alpha=\\frac{\\pi}{4}+2k\\pi,k\\in\\mathbf Z\\right\\}$"
+   ],
+   "paperId": "mock-douyin26-math2",
+   "province": "黑龙江",
+   "score": 5,
+   "source": "黑龙江省哈尔滨市第三中学校2026—2027学年高一上学期12月月考数学（抖音26批）",
+   "stem": "与 $45^\\circ$ 终边相同的角的集合是",
+   "subject": "数学",
+   "tags": [
+    "终边相同的角与角的集合表示",
+    "弧度制的概念与角度互化",
+    "任意角与象限角"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【无原答案，自做并独立验算】$f(-x)=-x\\left(2^{-x}+2^x\\right)=-f(x)$，$f$ 为奇函数，图象关于原点对称，排除 B、D；当 $x>0$ 时 $f(x)>0$ 且含因子 $2^x$，增长陡峭（如 $f(1)=\\frac{5}{2}$，$f(2)=\\frac{17}{2}$），排除平缓的 C。选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "奇偶性的概念与图像特征",
+    "函数图像的识别（排除法）",
+    "指数函数的图像与性质"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"75\" y1=\"85\" x2=\"265\" y2=\"85\"/><line x1=\"170\" y1=\"153\" x2=\"170\" y2=\"17\"/><path d=\"M 128 148 C 145 105, 158 92, 170 85 C 184 76, 196 45, 205 20\" stroke-width=\"2.2\"/></g><text x=\"58\" y=\"90\" font-size=\"18\">A.</text><text x=\"258\" y=\"103\" font-size=\"15\">x</text><text x=\"177\" y=\"27\" font-size=\"15\">y</text><text x=\"154\" y=\"103\" font-size=\"14\">O</text><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"375\" y1=\"85\" x2=\"565\" y2=\"85\"/><line x1=\"470\" y1=\"153\" x2=\"470\" y2=\"17\"/><path d=\"M 432 18 C 442 60, 455 82, 470 85 C 485 82, 498 60, 508 18\" stroke-width=\"2.2\"/></g><text x=\"358\" y=\"90\" font-size=\"18\">B.</text><text x=\"558\" y=\"103\" font-size=\"15\">x</text><text x=\"477\" y=\"27\" font-size=\"15\">y</text><text x=\"454\" y=\"103\" font-size=\"14\">O</text><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"75\" y1=\"255\" x2=\"265\" y2=\"255\"/><line x1=\"170\" y1=\"323\" x2=\"170\" y2=\"187\"/><path d=\"M 82 292 C 125 278, 155 266, 170 255 C 190 240, 235 228, 262 222\" stroke-width=\"2.2\"/></g><text x=\"58\" y=\"260\" font-size=\"18\">C.</text><text x=\"258\" y=\"273\" font-size=\"15\">x</text><text x=\"177\" y=\"197\" font-size=\"15\">y</text><text x=\"154\" y=\"273\" font-size=\"14\">O</text><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"375\" y1=\"255\" x2=\"565\" y2=\"255\"/><line x1=\"470\" y1=\"323\" x2=\"470\" y2=\"187\"/><path d=\"M 382 228 C 425 244, 455 252, 470 255 C 485 252, 515 244, 558 228\" stroke-width=\"2.2\"/></g><text x=\"358\" y=\"260\" font-size=\"18\">D.</text><text x=\"558\" y=\"273\" font-size=\"15\">x</text><text x=\"477\" y=\"197\" font-size=\"15\">y</text><text x=\"454\" y=\"273\" font-size=\"14\">O</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 340\"><rect width=\"640\" height=\"340\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"75\" y1=\"85\" x2=\"265\" y2=\"85\"/><line x1=\"170\" y1=\"153\" x2=\"170\" y2=\"17\"/><path d=\"M 128 148 C 145 105, 158 92, 170 85 C 184 76, 196 45, 205 20\" stroke-width=\"2.2\"/></g><text x=\"58\" y=\"90\" font-size=\"18\">A.</text><text x=\"258\" y=\"103\" font-size=\"15\">x</text><text x=\"177\" y=\"27\" font-size=\"15\">y</text><text x=\"154\" y=\"103\" font-size=\"14\">O</text><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"375\" y1=\"85\" x2=\"565\" y2=\"85\"/><line x1=\"470\" y1=\"153\" x2=\"470\" y2=\"17\"/><path d=\"M 432 18 C 442 60, 455 82, 470 85 C 485 82, 498 60, 508 18\" stroke-width=\"2.2\"/></g><text x=\"358\" y=\"90\" font-size=\"18\">B.</text><text x=\"558\" y=\"103\" font-size=\"15\">x</text><text x=\"477\" y=\"27\" font-size=\"15\">y</text><text x=\"454\" y=\"103\" font-size=\"14\">O</text><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"75\" y1=\"255\" x2=\"265\" y2=\"255\"/><line x1=\"170\" y1=\"323\" x2=\"170\" y2=\"187\"/><path d=\"M 82 292 C 125 278, 155 266, 170 255 C 190 240, 235 228, 262 222\" stroke-width=\"2.2\"/></g><text x=\"58\" y=\"260\" font-size=\"18\">C.</text><text x=\"258\" y=\"273\" font-size=\"15\">x</text><text x=\"177\" y=\"197\" font-size=\"15\">y</text><text x=\"154\" y=\"273\" font-size=\"14\">O</text><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"375\" y1=\"255\" x2=\"565\" y2=\"255\"/><line x1=\"470\" y1=\"323\" x2=\"470\" y2=\"187\"/><path d=\"M 382 228 C 425 244, 455 252, 470 255 C 485 252, 515 244, 558 228\" stroke-width=\"2.2\"/></g><text x=\"358\" y=\"260\" font-size=\"18\">D.</text><text x=\"558\" y=\"273\" font-size=\"15\">x</text><text x=\"477\" y=\"197\" font-size=\"15\">y</text><text x=\"454\" y=\"273\" font-size=\"14\">O</text></svg>",
+   "id": "mock-douyin26-math2-4",
+   "no": "4",
+   "options": [
+    "A. 见附图 A",
+    "B. 见附图 B",
+    "C. 见附图 C",
+    "D. 见附图 D"
+   ],
+   "paperId": "mock-douyin26-math2",
+   "province": "黑龙江",
+   "score": 5,
+   "source": "黑龙江省哈尔滨市第三中学校2026—2027学年高一上学期12月月考数学（抖音26批）",
+   "stem": "函数 $f(x)=x\\left(2^x+2^{-x}\\right)$ 的图象大致为（选项图见附图，文字转述：A 图象过原点、关于原点对称且在 $x>0$ 时陡峭上升；B 图象关于 $y$ 轴对称、最低点为原点且两侧陡峭上升；C 图象过原点、关于原点对称但上升平缓；D 图象关于 $y$ 轴对称、最低点为原点且两侧平缓上升）",
+   "subject": "数学",
+   "tags": [
+    "奇偶性的概念与图像特征",
+    "函数图像的识别（排除法）",
+    "指数函数的图像与性质"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【无原答案，自做并独立验算】当 $a=0$ 时方程为 $2x-1=0$，有解 $x=\\frac{1}{2}$；当 $a\\ne0$ 时需判别式 $\\Delta=4+4a\\ge0$，即 $a\\ge-1$。合并得 $a\\ge-1$，选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "全称量词命题与存在量词命题",
+    "由命题真假求参数范围",
+    "函数的零点与方程的根"
+   ],
+   "id": "mock-douyin26-math2-5",
+   "no": "5",
+   "options": [
+    "A. $[-1,+\\infty)$",
+    "B. $(-1,+\\infty)$",
+    "C. $(-\\infty,-1]$",
+    "D. $(-\\infty,-1)$"
+   ],
+   "paperId": "mock-douyin26-math2",
+   "province": "黑龙江",
+   "score": 5,
+   "source": "黑龙江省哈尔滨市第三中学校2026—2027学年高一上学期12月月考数学（抖音26批）",
+   "stem": "已知命题 $P$：“$\\exists x\\in\\mathbf R,\\ ax^2+2x-1=0$”，则使命题 $P$ 为真命题的实数 $a$ 的取值范围是",
+   "subject": "数学",
+   "tags": [
+    "全称量词命题与存在量词命题",
+    "由命题真假求参数范围",
+    "函数的零点与方程的根"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【无原答案，自做并独立验算】$a=3^{-4}=\\frac{1}{81}<1$，而 $b=\\log_4 5>1$，$c=\\log_5 6>1$。比较 $b,c$：$b=\\frac{\\ln5}{\\ln4}$，$c=\\frac{\\ln6}{\\ln5}$；由 $\\ln4\\cdot\\ln6<\\left(\\frac{\\ln4+\\ln6}{2}\\right)^2=\\left(\\ln\\sqrt{24}\\right)^2<(\\ln5)^2$ 得 $b>c$。故 $a<c<b$，选 B。数值验算：$a\\approx0.012$，$c\\approx1.113$，$b\\approx1.161$。",
+   "answer": "B",
+   "checkpointTags": [
+    "对数型函数比较大小",
+    "指数型函数比较大小",
+    "基本不等式及其几何解释"
+   ],
+   "id": "mock-douyin26-math2-6",
+   "no": "6",
+   "options": [
+    "A. $a<b<c$",
+    "B. $a<c<b$",
+    "C. $c<b<a$",
+    "D. $c<a<b$"
+   ],
+   "paperId": "mock-douyin26-math2",
+   "province": "黑龙江",
+   "score": 5,
+   "source": "黑龙江省哈尔滨市第三中学校2026—2027学年高一上学期12月月考数学（抖音26批）",
+   "stem": "已知 $a=3^{-4}$，$b=\\log_4 5$，$c=\\log_5 6$，则 $a,b,c$ 的大小关系是",
+   "subject": "数学",
+   "tags": [
+    "对数型函数比较大小",
+    "指数型函数比较大小",
+    "基本不等式及其几何解释"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【无原答案，自做并独立验算】$F(x)=g(x-1)+1=\\frac{a-2^{x+1}}{1+2^x}+1=\\frac{a+1-2^x}{1+2^x}$。$F$ 为奇函数且定义域为 $\\mathbf R$，故 $F(0)=\\frac{a}{2}=0$，得 $a=0$（此时可验 $F(-x)=-F(x)$），②正确。此时 $g(0)=-\\frac{4}{3}\\ne-1$，图象不关于点 $(0,-1)$ 对称，①错误。令 $t=2^{x+1}>0$，则 $g(x)=-\\frac{2t}{1+t}\\in(-2,0)$，③正确。正确个数为 2，选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "奇偶性含参问题（由奇偶性求参数与解析式）",
+    "函数的对称性（轴对称与中心对称）",
+    "指数型复合函数的单调性与值域"
+   ],
+   "id": "mock-douyin26-math2-7",
+   "no": "7",
+   "options": [
+    "A. 0",
+    "B. 1",
+    "C. 2",
+    "D. 3"
+   ],
+   "paperId": "mock-douyin26-math2",
+   "province": "黑龙江",
+   "score": 5,
+   "source": "黑龙江省哈尔滨市第三中学校2026—2027学年高一上学期12月月考数学（抖音26批）",
+   "stem": "已知函数 $g(x)=\\frac{a-2^{x+2}}{1+2^{x+1}}\\ (a\\in\\mathbf R)$，$F(x)=g(x-1)+1$，且 $y=F(x)$ 为奇函数，则下列说法：①函数 $g(x)$ 关于点 $(0,-1)$ 对称；②$g(x)=-\\frac{2^{x+2}}{1+2^{x+1}}$；③函数 $g(x)$ 的值域为 $(-2,0)$。其中正确的个数是",
+   "subject": "数学",
+   "tags": [
+    "奇偶性含参问题（由奇偶性求参数与解析式）",
+    "函数的对称性（轴对称与中心对称）",
+    "指数型复合函数的单调性与值域"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【无原答案，自做并独立验算】由 $f(-x_0)=-f(x_0)$ 得 $9^{-x_0}-m\\cdot3^{1-x_0}-2=-\\left(9^{x_0}-m\\cdot3^{x_0+1}-2\\right)$。令 $t=3^{x_0}>0$，整理得 $t^2+\\frac{1}{t^2}-3m\\left(t+\\frac{1}{t}\\right)-4=0$。再令 $u=t+\\frac{1}{t}\\ge2$，则 $t^2+\\frac{1}{t^2}=u^2-2$，方程化为 $u^2-3mu-6=0$，即 $m=\\frac{u^2-6}{3u}$（$u\\ge2$）。该式关于 $u$ 递增，最小值在 $u=2$ 处取得，为 $-\\frac{1}{3}$。故 $m\\ge-\\frac{1}{3}$，选 B。",
+   "answer": "B",
+   "checkpointTags": [
+    "奇偶性的概念与图像特征",
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "指数方程与指数不等式"
+   ],
+   "id": "mock-douyin26-math2-8",
+   "no": "8",
+   "options": [
+    "A. $[-1,+\\infty)$",
+    "B. $\\left[-\\frac{1}{3},+\\infty\\right)$",
+    "C. $(0,+\\infty)$",
+    "D. $\\left[2\\sqrt2,+\\infty\\right)$"
+   ],
+   "paperId": "mock-douyin26-math2",
+   "province": "黑龙江",
+   "score": 5,
+   "source": "黑龙江省哈尔滨市第三中学校2026—2027学年高一上学期12月月考数学（抖音26批）",
+   "stem": "对于函数 $f(x)$，若在定义域内存在实数 $x_0$，满足 $f(-x_0)=-f(x_0)$，则称 $f(x)$ 为“类奇函数”。设 $f(x)=9^x-m\\cdot3^{x+1}-2$ 是定义域为 $\\mathbf R$ 的“类奇函数”，则实数 $m$ 的取值范围是",
+   "subject": "数学",
+   "tags": [
+    "奇偶性的概念与图像特征",
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "指数方程与指数不等式"
+   ],
+   "type": "单选题",
+   "year": 2026
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin26-phys3",
+  "province": "内蒙古",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$x$-$t$ 图像的斜率表示速度。汽车先减速，斜率应减小但仍为正；匀速通过收费区时斜率不变且不为零；再加速驶离时斜率增大。A、B 中位移出现减小或不变，与汽车始终向前运动不符；D 中中间一段水平表示汽车静止，与匀速通过不符。只有 C 符合，故选 C。红笔答案 C 与独立复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "x–t 图像的物理意义与斜率",
+    "由图像描述运动过程",
+    "两种图像的对照与辨析",
+    "位移的概念与矢量性"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 510\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"80\" y1=\"200\" x2=\"285\" y2=\"200\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"80\" y1=\"200\" x2=\"80\" y2=\"45\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"285,200 277,196 277,204\" fill=\"black\"/><polygon points=\"80,45 76,53 84,53\" fill=\"black\"/><text x=\"66\" y=\"218\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">O</text><text x=\"96\" y=\"49\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">x/m</text><text x=\"289\" y=\"218\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t/s</text><polyline points=\"80,95 150,145 220,145 268,85\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"150\" y1=\"145\" x2=\"150\" y2=\"200\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"220\" y1=\"145\" x2=\"220\" y2=\"200\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"268\" y1=\"85\" x2=\"268\" y2=\"200\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><text x=\"150\" y=\"220\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₁</text><text x=\"220\" y=\"220\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₂</text><text x=\"268\" y=\"220\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₃</text><text x=\"45\" y=\"205\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">A.</text><line x1=\"400\" y1=\"200\" x2=\"605\" y2=\"200\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"400\" y1=\"200\" x2=\"400\" y2=\"45\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"605,200 597,196 597,204\" fill=\"black\"/><polygon points=\"400,45 396,53 404,53\" fill=\"black\"/><text x=\"386\" y=\"218\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">O</text><text x=\"416\" y=\"49\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">x/m</text><text x=\"609\" y=\"218\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t/s</text><polyline points=\"400,200 462,115 542,115 592,200\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"462\" y1=\"115\" x2=\"462\" y2=\"200\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"542\" y1=\"115\" x2=\"542\" y2=\"200\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><text x=\"462\" y=\"220\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₁</text><text x=\"542\" y=\"220\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₂</text><text x=\"592\" y=\"220\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₃</text><text x=\"365\" y=\"205\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">B.</text><line x1=\"80\" y1=\"470\" x2=\"285\" y2=\"470\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"80\" y1=\"470\" x2=\"80\" y2=\"315\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"285,470 277,466 277,474\" fill=\"black\"/><polygon points=\"80,315 76,323 84,323\" fill=\"black\"/><text x=\"66\" y=\"488\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">O</text><text x=\"96\" y=\"319\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">x/m</text><text x=\"289\" y=\"488\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t/s</text><path d=\"M80,470 C105,420 130,405 165,392 L225,372 C252,362 268,335 272,305\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"140\" y1=\"398\" x2=\"140\" y2=\"470\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"225\" y1=\"372\" x2=\"225\" y2=\"470\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"272\" y1=\"305\" x2=\"272\" y2=\"470\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><text x=\"140\" y=\"490\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₁</text><text x=\"225\" y=\"490\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₂</text><text x=\"272\" y=\"490\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₃</text><text x=\"45\" y=\"475\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">C.</text><line x1=\"400\" y1=\"470\" x2=\"605\" y2=\"470\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"400\" y1=\"470\" x2=\"400\" y2=\"315\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"605,470 597,466 597,474\" fill=\"black\"/><polygon points=\"400,315 396,323 404,323\" fill=\"black\"/><text x=\"386\" y=\"488\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">O</text><text x=\"416\" y=\"319\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">x/m</text><text x=\"609\" y=\"488\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t/s</text><path d=\"M400,470 C408,410 428,392 462,392 L542,392 C568,392 588,360 592,310\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"462\" y1=\"392\" x2=\"462\" y2=\"470\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"542\" y1=\"392\" x2=\"542\" y2=\"470\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"592\" y1=\"310\" x2=\"592\" y2=\"470\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><text x=\"462\" y=\"490\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₁</text><text x=\"542\" y=\"490\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₂</text><text x=\"592\" y=\"490\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₃</text><text x=\"365\" y=\"475\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">D.</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 510\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"80\" y1=\"200\" x2=\"285\" y2=\"200\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"80\" y1=\"200\" x2=\"80\" y2=\"45\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"285,200 277,196 277,204\" fill=\"black\"/><polygon points=\"80,45 76,53 84,53\" fill=\"black\"/><text x=\"66\" y=\"218\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">O</text><text x=\"96\" y=\"49\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">x/m</text><text x=\"289\" y=\"218\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t/s</text><polyline points=\"80,95 150,145 220,145 268,85\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"150\" y1=\"145\" x2=\"150\" y2=\"200\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"220\" y1=\"145\" x2=\"220\" y2=\"200\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"268\" y1=\"85\" x2=\"268\" y2=\"200\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><text x=\"150\" y=\"220\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₁</text><text x=\"220\" y=\"220\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₂</text><text x=\"268\" y=\"220\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₃</text><text x=\"45\" y=\"205\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">A.</text><line x1=\"400\" y1=\"200\" x2=\"605\" y2=\"200\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"400\" y1=\"200\" x2=\"400\" y2=\"45\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"605,200 597,196 597,204\" fill=\"black\"/><polygon points=\"400,45 396,53 404,53\" fill=\"black\"/><text x=\"386\" y=\"218\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">O</text><text x=\"416\" y=\"49\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">x/m</text><text x=\"609\" y=\"218\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t/s</text><polyline points=\"400,200 462,115 542,115 592,200\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"462\" y1=\"115\" x2=\"462\" y2=\"200\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"542\" y1=\"115\" x2=\"542\" y2=\"200\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><text x=\"462\" y=\"220\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₁</text><text x=\"542\" y=\"220\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₂</text><text x=\"592\" y=\"220\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₃</text><text x=\"365\" y=\"205\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">B.</text><line x1=\"80\" y1=\"470\" x2=\"285\" y2=\"470\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"80\" y1=\"470\" x2=\"80\" y2=\"315\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"285,470 277,466 277,474\" fill=\"black\"/><polygon points=\"80,315 76,323 84,323\" fill=\"black\"/><text x=\"66\" y=\"488\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">O</text><text x=\"96\" y=\"319\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">x/m</text><text x=\"289\" y=\"488\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t/s</text><path d=\"M80,470 C105,420 130,405 165,392 L225,372 C252,362 268,335 272,305\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"140\" y1=\"398\" x2=\"140\" y2=\"470\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"225\" y1=\"372\" x2=\"225\" y2=\"470\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"272\" y1=\"305\" x2=\"272\" y2=\"470\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><text x=\"140\" y=\"490\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₁</text><text x=\"225\" y=\"490\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₂</text><text x=\"272\" y=\"490\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₃</text><text x=\"45\" y=\"475\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">C.</text><line x1=\"400\" y1=\"470\" x2=\"605\" y2=\"470\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"400\" y1=\"470\" x2=\"400\" y2=\"315\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"605,470 597,466 597,474\" fill=\"black\"/><polygon points=\"400,315 396,323 404,323\" fill=\"black\"/><text x=\"386\" y=\"488\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">O</text><text x=\"416\" y=\"319\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">x/m</text><text x=\"609\" y=\"488\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t/s</text><path d=\"M400,470 C408,410 428,392 462,392 L542,392 C568,392 588,360 592,310\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"462\" y1=\"392\" x2=\"462\" y2=\"470\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"542\" y1=\"392\" x2=\"542\" y2=\"470\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"592\" y1=\"310\" x2=\"592\" y2=\"470\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><text x=\"462\" y=\"490\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₁</text><text x=\"542\" y=\"490\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₂</text><text x=\"592\" y=\"490\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">t₃</text><text x=\"365\" y=\"475\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">D.</text></svg>",
+   "id": "mock-douyin26-phys3-1",
+   "no": "1",
+   "options": [
+    "A. 图A所示图像",
+    "B. 图B所示图像",
+    "C. 图C所示图像",
+    "D. 图D所示图像"
+   ],
+   "paperId": "mock-douyin26-phys3",
+   "province": "内蒙古",
+   "score": 4,
+   "source": "赤峰二中2026级高一上学期第二次月考物理试题（抖音26批）",
+   "stem": "某汽车通过笔直的“ETC”通道时先减速至某一限定速度，然后匀速通过收费区，再加速驶离，则汽车位移时间图像可能正确的是（如图所示，四个选项均为 $x$-$t$ 图像：A 中 $x$ 先随 $t$ 减小、后不变、再增大；B 中 $x$ 先增大、后不变、再减小至零；C 中图线斜率先减小、中间一段斜率不变且不为零、之后斜率增大；D 中图线斜率先减小至零、中间一段水平、之后斜率增大）",
+   "subject": "物理",
+   "tags": [
+    "x-t图像",
+    "斜率表示速度",
+    "减速匀速加速"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "汽车刹车至停止所需时间 $t=\\frac{v_0}{a}=\\frac{8}{2}\\ \\mathrm{s}=4\\ \\mathrm{s}<5\\ \\mathrm{s}$，即汽车在前 $5\\ \\mathrm{s}$ 内已停止，实际运动时间只有 $4\\ \\mathrm{s}$。位移大小 $x=\\frac{v_0}{2}t=\\frac{8}{2}\\times4\\ \\mathrm{m}=16\\ \\mathrm{m}$，故选 B。红笔答案 B 与独立复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "刹车避撞问题（先判停车时间）",
+    "位移公式 x=v₀t+¹⁄₂at²",
+    "加速度与位移的关系",
+    "匀变速直线运动的定义与特点"
+   ],
+   "id": "mock-douyin26-phys3-2",
+   "no": "2",
+   "options": [
+    "A. $15\\ \\mathrm{m}$",
+    "B. $16\\ \\mathrm{m}$",
+    "C. $32\\ \\mathrm{m}$",
+    "D. $65\\ \\mathrm{m}$"
+   ],
+   "paperId": "mock-douyin26-phys3",
+   "province": "内蒙古",
+   "score": 4,
+   "source": "赤峰二中2026级高一上学期第二次月考物理试题（抖音26批）",
+   "stem": "平直公路上行驶的汽车突然刹车做匀变速直线运动，其初速度 $v_0=8\\ \\mathrm{m/s}$，加速度大小为 $2\\ \\mathrm{m/s^2}$，则汽车在前 $5\\ \\mathrm{s}$ 内的位移大小为",
+   "subject": "物理",
+   "tags": [
+    "刹车问题",
+    "停车时间",
+    "匀变速直线运动"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "加速度与合外力同时产生、同时变化，A 错误；合外力是因、加速度是果，不能说合力与质量成正比、与加速度成反比，B 错误；质量是物体的固有属性，与合外力和加速度无关，D 错误；由 $a=\\frac{F}{m}$ 知加速度与合外力成正比、与质量成反比，C 正确。红笔答案 C 与独立复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "牛顿第二定律的内容与表达式 F=ma",
+    "牛顿第二定律的矢量性与瞬时性",
+    "合力与分力、等效替代"
+   ],
+   "id": "mock-douyin26-phys3-3",
+   "no": "3",
+   "options": [
+    "A. 物体先受到合外力经过一小段时间后才会产生加速度",
+    "B. 由 $F=ma$ 可知，物体所受合力与物体的质量成正比，与物体的加速度成反比",
+    "C. 由 $a=\\frac{F}{m}$ 可知，物体的加速度与其受到的合外力成正比，与其质量成反比",
+    "D. 由 $a=\\frac{F}{m}$ 可知，物体的质量与其受到的合外力成正比，与其加速度成反比"
+   ],
+   "paperId": "mock-douyin26-phys3",
+   "province": "内蒙古",
+   "score": 4,
+   "source": "赤峰二中2026级高一上学期第二次月考物理试题（抖音26批）",
+   "stem": "下列对牛顿第二定律及其表达式的理解，正确的是",
+   "subject": "物理",
+   "tags": [
+    "牛顿第二定律",
+    "瞬时性",
+    "正比反比"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "缓慢吊装可视为平衡。设每条吊绳拉力为 $F$，竖直方向有 $5F\\cos30^\\circ=mg$，其中 $m=865\\times10^3\\ \\mathrm{kg}$。解得 $F=\\frac{mg}{5\\cos30^\\circ}=\\frac{865\\times10^3\\times10}{5\\times\\frac{\\sqrt{3}}{2}}\\ \\mathrm{N}\\approx2.0\\times10^6\\ \\mathrm{N}$，故选 C。红笔答案 C 与独立复算一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "共点力与平衡状态、平衡条件",
+    "正交分解法",
+    "力的分解（按效果分解）",
+    "多力平衡与正交分解"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"320\" y=\"42\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">O</text><circle cx=\"320\" cy=\"58\" r=\"9\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"320\" y1=\"67\" x2=\"320\" y2=\"88\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"320\" y1=\"88\" x2=\"320\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"320\" y1=\"88\" x2=\"195\" y2=\"245\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"320\" y1=\"88\" x2=\"255\" y2=\"245\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"320\" y1=\"88\" x2=\"320\" y2=\"245\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"320\" y1=\"88\" x2=\"385\" y2=\"245\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"320\" y1=\"88\" x2=\"445\" y2=\"245\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><ellipse cx=\"320\" cy=\"245\" rx=\"140\" ry=\"24\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><path d=\"M180,245 L180,320 A140,24 0 0 0 460,320 L460,245\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><text x=\"368\" y=\"150\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">30°</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"320\" y=\"42\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">O</text><circle cx=\"320\" cy=\"58\" r=\"9\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"320\" y1=\"67\" x2=\"320\" y2=\"88\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"320\" y1=\"88\" x2=\"320\" y2=\"180\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><line x1=\"320\" y1=\"88\" x2=\"195\" y2=\"245\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"320\" y1=\"88\" x2=\"255\" y2=\"245\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"320\" y1=\"88\" x2=\"320\" y2=\"245\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"320\" y1=\"88\" x2=\"385\" y2=\"245\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"320\" y1=\"88\" x2=\"445\" y2=\"245\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><ellipse cx=\"320\" cy=\"245\" rx=\"140\" ry=\"24\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><path d=\"M180,245 L180,320 A140,24 0 0 0 460,320 L460,245\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><text x=\"368\" y=\"150\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">30°</text></svg>",
+   "id": "mock-douyin26-phys3-7",
+   "no": "7",
+   "options": [
+    "A. $1.0\\times10^7\\ \\mathrm{N}$",
+    "B. $1.6\\times10^6\\ \\mathrm{N}$",
+    "C. $2.0\\times10^6\\ \\mathrm{N}$",
+    "D. $2.7\\times10^6\\ \\mathrm{N}$"
+   ],
+   "paperId": "mock-douyin26-phys3",
+   "province": "内蒙古",
+   "score": 4,
+   "source": "赤峰二中2026级高一上学期第二次月考物理试题（抖音26批）",
+   "stem": "大国重器—国产 $XGC88000$ 履带起重机成功吊装海上风电机组。若 $865$ 吨海上风电机组可简化为圆柱体，某段时间内用 $5$ 条长度相同且均匀分布的倾斜吊绳缓慢吊装如图所示（圆柱体上方有一吊点 $O$，$5$ 条吊绳由 $O$ 向下均匀连接圆柱体上表面），每条倾斜吊绳与竖直方向的夹角均为 $30^\\circ$，取 $g=10\\ \\mathrm{m/s^2}$，$\\sqrt{3}=1.73$。不计吊绳的重力，则每条倾斜吊绳中的拉力大小约为",
+   "subject": "物理",
+   "tags": [
+    "共点力平衡",
+    "正交分解",
+    "吊绳拉力"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "以三只葫芦和葫芦藤整体为研究对象：竖直方向 $F_1\\cos\\theta=3mg$，得 $F_1=\\frac{3mg}{\\cos30^\\circ}=2\\sqrt{3}mg$，A 错误；水平方向 $F_4=F_1\\sin\\theta=3mg\\tan30^\\circ=\\sqrt{3}mg$，B 正确。再以最下面的葫芦为研究对象，3 号藤张力 $F_3$ 的水平分量等于 $F_4$、竖直分量等于 $mg$，故 $F_3=\\sqrt{(mg)^2+F_4^2}=2mg$，C 错误；设 3 号藤与水平方向夹角为 $\\alpha$，$\\tan\\alpha=\\frac{mg}{F_4}=\\frac{\\sqrt{3}}{3}$，得 $\\alpha=30^\\circ$，D 正确。故选 BD。红笔答案 BD 与独立复算一致。",
+   "answer": "BD",
+   "checkpointTags": [
+    "共点力与平衡状态、平衡条件",
+    "三力平衡的解法（合成法、分解法、封闭三角形法）",
+    "正交分解法",
+    "轻绳、轻杆、轻弹簧的弹力特点"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 390\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"70\" y1=\"55\" x2=\"190\" y2=\"55\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"80\" y1=\"55\" x2=\"70\" y2=\"42\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"98\" y1=\"55\" x2=\"88\" y2=\"42\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"116\" y1=\"55\" x2=\"106\" y2=\"42\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"134\" y1=\"55\" x2=\"124\" y2=\"42\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"152\" y1=\"55\" x2=\"142\" y2=\"42\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"170\" y1=\"55\" x2=\"160\" y2=\"42\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"188\" y1=\"55\" x2=\"178\" y2=\"42\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"55\" x2=\"185\" y2=\"175\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"185\" y1=\"175\" x2=\"305\" y2=\"245\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"305\" y1=\"245\" x2=\"445\" y2=\"292\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"445\" y1=\"292\" x2=\"545\" y2=\"292\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"130\" y1=\"55\" x2=\"130\" y2=\"150\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><text x=\"150\" y=\"105\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">θ</text><circle cx=\"185\" cy=\"193\" r=\"13\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><ellipse cx=\"185\" cy=\"217\" rx=\"17\" ry=\"20\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"305\" cy=\"263\" r=\"13\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><ellipse cx=\"305\" cy=\"287\" rx=\"17\" ry=\"20\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"445\" cy=\"310\" r=\"13\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><ellipse cx=\"445\" cy=\"334\" rx=\"17\" ry=\"20\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><rect x=\"545\" y=\"205\" width=\"16\" height=\"165\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><text x=\"168\" y=\"120\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">1</text><text x=\"255\" y=\"195\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">2</text><text x=\"385\" y=\"255\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">3</text><text x=\"498\" y=\"278\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">4</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 390\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"70\" y1=\"55\" x2=\"190\" y2=\"55\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"80\" y1=\"55\" x2=\"70\" y2=\"42\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"98\" y1=\"55\" x2=\"88\" y2=\"42\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"116\" y1=\"55\" x2=\"106\" y2=\"42\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"134\" y1=\"55\" x2=\"124\" y2=\"42\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"152\" y1=\"55\" x2=\"142\" y2=\"42\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"170\" y1=\"55\" x2=\"160\" y2=\"42\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"188\" y1=\"55\" x2=\"178\" y2=\"42\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"130\" y1=\"55\" x2=\"185\" y2=\"175\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"185\" y1=\"175\" x2=\"305\" y2=\"245\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"305\" y1=\"245\" x2=\"445\" y2=\"292\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"445\" y1=\"292\" x2=\"545\" y2=\"292\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"130\" y1=\"55\" x2=\"130\" y2=\"150\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><text x=\"150\" y=\"105\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">θ</text><circle cx=\"185\" cy=\"193\" r=\"13\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><ellipse cx=\"185\" cy=\"217\" rx=\"17\" ry=\"20\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"305\" cy=\"263\" r=\"13\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><ellipse cx=\"305\" cy=\"287\" rx=\"17\" ry=\"20\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"445\" cy=\"310\" r=\"13\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><ellipse cx=\"445\" cy=\"334\" rx=\"17\" ry=\"20\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><rect x=\"545\" y=\"205\" width=\"16\" height=\"165\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><text x=\"168\" y=\"120\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">1</text><text x=\"255\" y=\"195\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">2</text><text x=\"385\" y=\"255\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">3</text><text x=\"498\" y=\"278\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">4</text></svg>",
+   "id": "mock-douyin26-phys3-8",
+   "no": "8",
+   "options": [
+    "A. 1 号藤的张力大小为 $\\sqrt{3}mg$",
+    "B. 4 号藤的张力大小为 $\\sqrt{3}mg$",
+    "C. 3 号藤的张力大小为 $2\\sqrt{3}mg$",
+    "D. 3 号藤和水平方向的夹角为 $30^\\circ$"
+   ],
+   "paperId": "mock-douyin26-phys3",
+   "province": "内蒙古",
+   "score": 6,
+   "source": "赤峰二中2026级高一上学期第二次月考物理试题（抖音26批）",
+   "stem": "一农家小院里有一条轻质葫芦藤，将其视为轻绳，上面结了三只葫芦，将几段葫芦藤编号如图（1 号藤上端绕在横梁上，下端挂第一只葫芦；2 号藤连接第一、二只葫芦；3 号藤连接第二、三只葫芦；4 号藤一端连接第三只葫芦，另一端水平缠绕在竖直立柱上），1 号藤绕在横梁上与竖直方向的夹角为 $\\theta=30^\\circ$，4 号藤水平缠绕在竖直立柱上，每个葫芦的质量均为 $m$，则",
+   "subject": "物理",
+   "tags": [
+    "整体法",
+    "隔离法",
+    "轻绳张力",
+    "共点力平衡"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "小球 $A$ 受重力 $mg$、弹簧弹力 $F_2$ 和绳的拉力 $F_1$（大小等于 $F$）三力平衡，由力三角形与几何三角形 $OO'A$ 相似得 $\\frac{F_1}{O'A}=\\frac{F_2}{OA}=\\frac{mg}{O'O}$。设弹簧原长为 $L_0$，则 $F_2=k(L_0-OA)$（弹簧处于压缩状态时弹力沿 $OA$ 向外），结合 $\\frac{F_2}{OA}=\\frac{mg}{O'O}$ 可解得 $OA=\\frac{kL_0}{k+\\frac{mg}{O'O}}$ 为定值，B 正确。转动过程中 $O'A$ 逐渐增大，故 $F_1=\\frac{mg}{O'O}\\cdot O'A$ 逐渐增大，A 错误。对木板、小球和弹簧整体，绳拉力的竖直分量逐渐增大，地面对木板的支持力逐渐减小，C 正确；绳拉力的水平分量逐渐增大，地面对木板的摩擦力逐渐增大，D 错误。故选 BC。红笔答案 BC 与独立复算一致。",
+   "answer": "BC",
+   "checkpointTags": [
+    "动态平衡的解析法 *",
+    "胡克定律与弹簧问题",
+    "三力平衡的解法（合成法、分解法、封闭三角形法）",
+    "静摩擦力的特点与取值范围"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 390\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"180\" y1=\"345\" x2=\"600\" y2=\"345\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"200\" y1=\"345\" x2=\"188\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"226\" y1=\"345\" x2=\"214\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"252\" y1=\"345\" x2=\"240\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"278\" y1=\"345\" x2=\"266\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"304\" y1=\"345\" x2=\"292\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"330\" y1=\"345\" x2=\"318\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"356\" y1=\"345\" x2=\"344\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"382\" y1=\"345\" x2=\"370\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"408\" y1=\"345\" x2=\"396\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"434\" y1=\"345\" x2=\"422\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"460\" y1=\"345\" x2=\"448\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"486\" y1=\"345\" x2=\"474\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"512\" y1=\"345\" x2=\"500\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"538\" y1=\"345\" x2=\"526\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"564\" y1=\"345\" x2=\"552\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"590\" y1=\"345\" x2=\"578\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><rect x=\"390\" y=\"318\" width=\"150\" height=\"27\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><text x=\"520\" y=\"310\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">B</text><text x=\"430\" y=\"310\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">O</text><line x1=\"430\" y1=\"70\" x2=\"520\" y2=\"70\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"440\" y1=\"70\" x2=\"430\" y2=\"57\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"458\" y1=\"70\" x2=\"448\" y2=\"57\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"476\" y1=\"70\" x2=\"466\" y2=\"57\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"494\" y1=\"70\" x2=\"484\" y2=\"57\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"512\" y1=\"70\" x2=\"502\" y2=\"57\" stroke=\"black\" stroke-width=\"1.5\"/><circle cx=\"430\" cy=\"92\" r=\"17\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><text x=\"462\" y=\"92\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">O′</text><line x1=\"430\" y1=\"109\" x2=\"430\" y2=\"318\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><polyline points=\"430,318 427,303 405,312 408,289 387,297 389,274 368,283 371,260 349,269 352,246 331,254 333,231 318,232\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"300\" cy=\"222\" r=\"19\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><text x=\"262\" y=\"222\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">A</text><line x1=\"313\" y1=\"208\" x2=\"418\" y2=\"100\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"444\" y1=\"100\" x2=\"552\" y2=\"150\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"552,150 536,146 542,132\" fill=\"black\"/><text x=\"565\" y=\"145\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">F</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 390\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"180\" y1=\"345\" x2=\"600\" y2=\"345\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"200\" y1=\"345\" x2=\"188\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"226\" y1=\"345\" x2=\"214\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"252\" y1=\"345\" x2=\"240\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"278\" y1=\"345\" x2=\"266\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"304\" y1=\"345\" x2=\"292\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"330\" y1=\"345\" x2=\"318\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"356\" y1=\"345\" x2=\"344\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"382\" y1=\"345\" x2=\"370\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"408\" y1=\"345\" x2=\"396\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"434\" y1=\"345\" x2=\"422\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"460\" y1=\"345\" x2=\"448\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"486\" y1=\"345\" x2=\"474\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"512\" y1=\"345\" x2=\"500\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"538\" y1=\"345\" x2=\"526\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"564\" y1=\"345\" x2=\"552\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"590\" y1=\"345\" x2=\"578\" y2=\"358\" stroke=\"black\" stroke-width=\"1.5\"/><rect x=\"390\" y=\"318\" width=\"150\" height=\"27\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><text x=\"520\" y=\"310\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">B</text><text x=\"430\" y=\"310\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">O</text><line x1=\"430\" y1=\"70\" x2=\"520\" y2=\"70\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"440\" y1=\"70\" x2=\"430\" y2=\"57\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"458\" y1=\"70\" x2=\"448\" y2=\"57\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"476\" y1=\"70\" x2=\"466\" y2=\"57\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"494\" y1=\"70\" x2=\"484\" y2=\"57\" stroke=\"black\" stroke-width=\"1.5\"/><line x1=\"512\" y1=\"70\" x2=\"502\" y2=\"57\" stroke=\"black\" stroke-width=\"1.5\"/><circle cx=\"430\" cy=\"92\" r=\"17\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><text x=\"462\" y=\"92\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">O′</text><line x1=\"430\" y1=\"109\" x2=\"430\" y2=\"318\" stroke=\"black\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/><polyline points=\"430,318 427,303 405,312 408,289 387,297 389,274 368,283 371,260 349,269 352,246 331,254 333,231 318,232\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"300\" cy=\"222\" r=\"19\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><text x=\"262\" y=\"222\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">A</text><line x1=\"313\" y1=\"208\" x2=\"418\" y2=\"100\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><line x1=\"444\" y1=\"100\" x2=\"552\" y2=\"150\" stroke=\"black\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"552,150 536,146 542,132\" fill=\"black\"/><text x=\"565\" y=\"145\" font-size=\"16\" text-anchor=\"middle\" fill=\"black\">F</text></svg>",
+   "id": "mock-douyin26-phys3-9",
+   "no": "9",
+   "options": [
+    "A. 所施加的外力 $F$ 逐渐减小",
+    "B. $O$ 点到 $A$ 点的距离始终不变",
+    "C. 地面对木板的支持力逐渐减小",
+    "D. 地面对木板的摩擦力逐渐减小"
+   ],
+   "paperId": "mock-douyin26-phys3",
+   "province": "内蒙古",
+   "score": 6,
+   "source": "赤峰二中2026级高一上学期第二次月考物理试题（抖音26批）",
+   "stem": "木板 $B$ 放置在粗糙水平地面上，$O$ 为光滑铰链，如图所示（木板 $B$ 在地面上，铰链 $O$ 在木板上，轻弹簧下端与铰链 $O$ 固定连接、上端系小球 $A$；轻绳一端拴在小球 $A$ 上，另一端通过位于 $O$ 正上方的光滑小定滑轮 $O'$ 由力 $F$ 牵引）。轻弹簧一端与铰链 $O$ 固定连接，另一端系一质量为 $m$ 的小球 $A$。现将轻绳一端拴在小球 $A$ 上，另一端通过光滑的小定滑轮 $O'$ 由力 $F$ 牵引，定滑轮位于 $O$ 的正上方，整个系统处于静止状态。现改变力 $F$ 的大小使小球 $A$ 和轻弹簧从图示位置缓慢沿逆时针转至水平，木板始终保持静止，则在整个过程中",
+   "subject": "物理",
+   "tags": [
+    "动态平衡",
+    "相似三角形",
+    "弹簧",
+    "整体法"
+   ],
+   "type": "多选题",
+   "year": 2026
+  }
+ ]
+}
