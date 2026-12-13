@@ -1,0 +1,122 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin20-math1",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "【自做参考答案】区间 $(-2,-1)$ 的中点为 $-\\dfrac{3}{2}$，$f\\left(-\\dfrac{3}{2}\\right)=-\\dfrac{27}{8}+3+2=\\dfrac{13}{8}>0$，与 $f(-2)<0$ 异号，故下一步考察 $\\left(-2,-\\dfrac{3}{2}\\right)$，选 C。",
+   "answer": "C",
+   "checkpointTags": [
+    "用二分法求方程的近似解",
+    "零点存在定理",
+    "判断零点个数与所在区间"
+   ],
+   "id": "mock-douyin20-math1-5",
+   "no": "5",
+   "options": [
+    "A. $\\left(-\\dfrac{3}{2},-1\\right)$",
+    "B. $\\left(-2,-\\dfrac{5}{4}\\right)$",
+    "C. $\\left(-2,-\\dfrac{3}{2}\\right)$",
+    "D. $\\left(-\\dfrac{5}{4},-1\\right)$"
+   ],
+   "paperId": "mock-douyin20-math1",
+   "province": "全国",
+   "score": 5,
+   "source": "抖音20批C线 ZH26 高一数学期末（2025—2026学年第一学期）",
+   "stem": "用二分法研究函数 $f(x)=x^3-2x+2$ 的零点时，通过计算得到 $f(-1)>0$，$f(-2)<0$，则下一步应考察的区间为",
+   "subject": "数学",
+   "tags": [
+    "二分法",
+    "零点"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】需 $2\\sin x+1>0$，即 $\\sin x>-\\dfrac{1}{2}$，解得 $2k\\pi-\\dfrac{\\pi}{6}<x<2k\\pi+\\dfrac{7\\pi}{6}$（$k\\in\\mathbf{Z}$），选 D。",
+   "answer": "D",
+   "checkpointTags": [
+    "对数函数的概念与定义域",
+    "三角函数的定义域与值域综合",
+    "正弦、余弦函数的单调性与最值"
+   ],
+   "id": "mock-douyin20-math1-6",
+   "no": "6",
+   "options": [
+    "A. $\\left\\{x | k\\pi+\\dfrac{\\pi}{6}<x<k\\pi+\\dfrac{5\\pi}{6},k\\in\\mathbf{Z}\\right\\}$",
+    "B. $\\left\\{x | k\\pi+\\dfrac{\\pi}{6}<x<k\\pi+\\dfrac{7\\pi}{6},k\\in\\mathbf{Z}\\right\\}$",
+    "C. $\\left\\{x | 2k\\pi+\\dfrac{\\pi}{6}<x<2k\\pi+\\dfrac{5\\pi}{6},k\\in\\mathbf{Z}\\right\\}$",
+    "D. $\\left\\{x | 2k\\pi-\\dfrac{\\pi}{6}<x<2k\\pi+\\dfrac{7\\pi}{6},k\\in\\mathbf{Z}\\right\\}$"
+   ],
+   "paperId": "mock-douyin20-math1",
+   "province": "全国",
+   "score": 5,
+   "source": "抖音20批C线 ZH26 高一数学期末（2025—2026学年第一学期）",
+   "stem": "函数 $y=\\lg(2\\sin x+1)$ 的定义域为",
+   "subject": "数学",
+   "tags": [
+    "定义域",
+    "正弦函数"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】令 $g(x)=f(x)-2026$，则 $g$ 为奇函数且在 $\\mathbf{R}$ 上单调递增。不等式化为 $g(x)+g(4x+5)>0$，即 $g(4x+5)>g(-x)$，故 $4x+5>-x$，解得 $x>-1$，解集为 $\\{x\\mid x>-1\\}$。",
+   "answer": "$\\{x\\mid x>-1\\}$",
+   "checkpointTags": [
+    "奇偶性与单调性的综合应用",
+    "利用单调性比较大小与解不等式",
+    "对数型复合函数的单调性与最值",
+    "指数型复合函数的单调性与值域"
+   ],
+   "id": "mock-douyin20-math1-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-douyin20-math1",
+   "province": "全国",
+   "score": 5,
+   "source": "抖音20批C线 ZH26 高一数学期末（2025—2026学年第一学期）",
+   "stem": "已知函数 $f(x)=2026^x-2026^{-x}+\\log_{2026}\\left(\\sqrt{x^2+1}+x\\right)+2026$，则不等式 $f(x)+f(4x+5)>4052$ 的解集为 ______。",
+   "subject": "数学",
+   "tags": [
+    "奇函数",
+    "单调性",
+    "解不等式"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】(1) 分子 $=(-\\sin\\theta)(-\\cos\\theta)(\\sin\\theta)=\\sin^2\\theta\\cos\\theta$；分母 $=(-\\sin\\theta)(-\\sin\\theta)(-\\cos\\theta)=-\\sin^2\\theta\\cos\\theta$；故原式 $=-1$。(2) $\\left(\\sqrt{2}\\cdot\\sqrt[3]{3}\\right)^6=2^3\\cdot3^2=72$，$\\lg25+\\lg4=\\lg100=2$，$7^{\\log_7 2}=2$，$\\sqrt{(\\pi-3)^2}=\\pi-3$，故原式 $=72-2-2-(\\pi-3)=71-\\pi$。",
+   "answer": "(1) $-1$；(2) $71-\\pi$",
+   "checkpointTags": [
+    "用诱导公式化简求值",
+    "对数的运算性质",
+    "指数幂的化简求值",
+    "对数化简求值"
+   ],
+   "id": "mock-douyin20-math1-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin20-math1",
+   "province": "全国",
+   "score": 13,
+   "source": "抖音20批C线 ZH26 高一数学期末（2025—2026学年第一学期）",
+   "stem": "(1) 化简求值：$\\dfrac{\\sin(2\\pi-\\theta)\\cos(3\\pi-\\theta)\\cos\\left(\\dfrac{3\\pi}{2}+\\theta\\right)}{\\sin(\\theta-\\pi)\\sin(3\\pi+\\theta)\\cos(-\\theta-\\pi)}$；(2) 计算：$\\left(\\sqrt{2}\\cdot\\sqrt[3]{3}\\right)^6-\\lg25-\\lg4-7^{\\log_7 2}-\\sqrt{(\\pi-3)^2}$。",
+   "subject": "数学",
+   "tags": [
+    "诱导公式",
+    "对数运算",
+    "指数运算"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

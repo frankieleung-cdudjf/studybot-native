@@ -1,0 +1,68 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin20-math2",
+  "province": "湖南",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "【自做参考答案】图1为强正相关，$r_1$ 为正且接近 $1$；图2为强负相关，$r_2$ 为负且接近 $-1$；图3为较弱负相关，$r_3$ 为负但绝对值小于 $|r_2|$。故 $r_1>r_3>r_2$，选 C。",
+   "answer": "【自做参考答案】C",
+   "checkpointTags": [
+    "成对数据与散点图",
+    "样本相关系数",
+    "相关系数的意义与相关性强弱判断"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 215\" width=\"500\" height=\"215\"><line x1=\"20\" y1=\"170\" x2=\"145\" y2=\"170\" stroke=\"black\"/><line x1=\"20\" y1=\"170\" x2=\"20\" y2=\"20\" stroke=\"black\"/><text x=\"15\" y=\"185\" font-size=\"13\">O</text><text x=\"148\" y=\"175\" font-size=\"13\">x</text><text x=\"8\" y=\"25\" font-size=\"13\">y</text><line x1=\"180\" y1=\"170\" x2=\"305\" y2=\"170\" stroke=\"black\"/><line x1=\"180\" y1=\"170\" x2=\"180\" y2=\"20\" stroke=\"black\"/><text x=\"175\" y=\"185\" font-size=\"13\">O</text><text x=\"308\" y=\"175\" font-size=\"13\">x</text><text x=\"168\" y=\"25\" font-size=\"13\">y</text><line x1=\"340\" y1=\"170\" x2=\"465\" y2=\"170\" stroke=\"black\"/><line x1=\"340\" y1=\"170\" x2=\"340\" y2=\"20\" stroke=\"black\"/><text x=\"335\" y=\"185\" font-size=\"13\">O</text><text x=\"468\" y=\"175\" font-size=\"13\">x</text><text x=\"328\" y=\"25\" font-size=\"13\">y</text><circle cx=\"30\" cy=\"146\" r=\"3\" fill=\"black\"/><circle cx=\"36\" cy=\"148\" r=\"3\" fill=\"black\"/><circle cx=\"42\" cy=\"146\" r=\"3\" fill=\"black\"/><circle cx=\"48\" cy=\"141\" r=\"3\" fill=\"black\"/><circle cx=\"54\" cy=\"125\" r=\"3\" fill=\"black\"/><circle cx=\"60\" cy=\"123\" r=\"3\" fill=\"black\"/><circle cx=\"66\" cy=\"115\" r=\"3\" fill=\"black\"/><circle cx=\"72\" cy=\"116\" r=\"3\" fill=\"black\"/><circle cx=\"78\" cy=\"116\" r=\"3\" fill=\"black\"/><circle cx=\"84\" cy=\"106\" r=\"3\" fill=\"black\"/><circle cx=\"90\" cy=\"101\" r=\"3\" fill=\"black\"/><circle cx=\"96\" cy=\"99\" r=\"3\" fill=\"black\"/><circle cx=\"102\" cy=\"90\" r=\"3\" fill=\"black\"/><circle cx=\"108\" cy=\"91\" r=\"3\" fill=\"black\"/><circle cx=\"114\" cy=\"77\" r=\"3\" fill=\"black\"/><circle cx=\"120\" cy=\"70\" r=\"3\" fill=\"black\"/><circle cx=\"126\" cy=\"71\" r=\"3\" fill=\"black\"/><circle cx=\"132\" cy=\"59\" r=\"3\" fill=\"black\"/><circle cx=\"190\" cy=\"40\" r=\"3\" fill=\"black\"/><circle cx=\"196\" cy=\"46\" r=\"3\" fill=\"black\"/><circle cx=\"202\" cy=\"55\" r=\"3\" fill=\"black\"/><circle cx=\"208\" cy=\"64\" r=\"3\" fill=\"black\"/><circle cx=\"214\" cy=\"70\" r=\"3\" fill=\"black\"/><circle cx=\"220\" cy=\"64\" r=\"3\" fill=\"black\"/><circle cx=\"226\" cy=\"81\" r=\"3\" fill=\"black\"/><circle cx=\"232\" cy=\"83\" r=\"3\" fill=\"black\"/><circle cx=\"238\" cy=\"86\" r=\"3\" fill=\"black\"/><circle cx=\"244\" cy=\"99\" r=\"3\" fill=\"black\"/><circle cx=\"250\" cy=\"106\" r=\"3\" fill=\"black\"/><circle cx=\"256\" cy=\"103\" r=\"3\" fill=\"black\"/><circle cx=\"262\" cy=\"115\" r=\"3\" fill=\"black\"/><circle cx=\"268\" cy=\"113\" r=\"3\" fill=\"black\"/><circle cx=\"274\" cy=\"123\" r=\"3\" fill=\"black\"/><circle cx=\"280\" cy=\"124\" r=\"3\" fill=\"black\"/><circle cx=\"286\" cy=\"130\" r=\"3\" fill=\"black\"/><circle cx=\"292\" cy=\"136\" r=\"3\" fill=\"black\"/><circle cx=\"350\" cy=\"63\" r=\"3\" fill=\"black\"/><circle cx=\"356\" cy=\"61\" r=\"3\" fill=\"black\"/><circle cx=\"362\" cy=\"32\" r=\"3\" fill=\"black\"/><circle cx=\"368\" cy=\"93\" r=\"3\" fill=\"black\"/><circle cx=\"374\" cy=\"66\" r=\"3\" fill=\"black\"/><circle cx=\"380\" cy=\"90\" r=\"3\" fill=\"black\"/><circle cx=\"386\" cy=\"65\" r=\"3\" fill=\"black\"/><circle cx=\"392\" cy=\"84\" r=\"3\" fill=\"black\"/><circle cx=\"398\" cy=\"108\" r=\"3\" fill=\"black\"/><circle cx=\"404\" cy=\"68\" r=\"3\" fill=\"black\"/><circle cx=\"410\" cy=\"105\" r=\"3\" fill=\"black\"/><circle cx=\"416\" cy=\"91\" r=\"3\" fill=\"black\"/><circle cx=\"422\" cy=\"130\" r=\"3\" fill=\"black\"/><circle cx=\"428\" cy=\"115\" r=\"3\" fill=\"black\"/><circle cx=\"434\" cy=\"123\" r=\"3\" fill=\"black\"/><circle cx=\"440\" cy=\"132\" r=\"3\" fill=\"black\"/><circle cx=\"446\" cy=\"116\" r=\"3\" fill=\"black\"/><circle cx=\"452\" cy=\"129\" r=\"3\" fill=\"black\"/><text x=\"45\" y=\"200\" font-size=\"14\">相关系数 r₁</text><text x=\"205\" y=\"200\" font-size=\"14\">相关系数 r₂</text><text x=\"365\" y=\"200\" font-size=\"14\">相关系数 r₃</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 215\" width=\"500\" height=\"215\"><line x1=\"20\" y1=\"170\" x2=\"145\" y2=\"170\" stroke=\"black\"/><line x1=\"20\" y1=\"170\" x2=\"20\" y2=\"20\" stroke=\"black\"/><text x=\"15\" y=\"185\" font-size=\"13\">O</text><text x=\"148\" y=\"175\" font-size=\"13\">x</text><text x=\"8\" y=\"25\" font-size=\"13\">y</text><line x1=\"180\" y1=\"170\" x2=\"305\" y2=\"170\" stroke=\"black\"/><line x1=\"180\" y1=\"170\" x2=\"180\" y2=\"20\" stroke=\"black\"/><text x=\"175\" y=\"185\" font-size=\"13\">O</text><text x=\"308\" y=\"175\" font-size=\"13\">x</text><text x=\"168\" y=\"25\" font-size=\"13\">y</text><line x1=\"340\" y1=\"170\" x2=\"465\" y2=\"170\" stroke=\"black\"/><line x1=\"340\" y1=\"170\" x2=\"340\" y2=\"20\" stroke=\"black\"/><text x=\"335\" y=\"185\" font-size=\"13\">O</text><text x=\"468\" y=\"175\" font-size=\"13\">x</text><text x=\"328\" y=\"25\" font-size=\"13\">y</text><circle cx=\"30\" cy=\"146\" r=\"3\" fill=\"black\"/><circle cx=\"36\" cy=\"148\" r=\"3\" fill=\"black\"/><circle cx=\"42\" cy=\"146\" r=\"3\" fill=\"black\"/><circle cx=\"48\" cy=\"141\" r=\"3\" fill=\"black\"/><circle cx=\"54\" cy=\"125\" r=\"3\" fill=\"black\"/><circle cx=\"60\" cy=\"123\" r=\"3\" fill=\"black\"/><circle cx=\"66\" cy=\"115\" r=\"3\" fill=\"black\"/><circle cx=\"72\" cy=\"116\" r=\"3\" fill=\"black\"/><circle cx=\"78\" cy=\"116\" r=\"3\" fill=\"black\"/><circle cx=\"84\" cy=\"106\" r=\"3\" fill=\"black\"/><circle cx=\"90\" cy=\"101\" r=\"3\" fill=\"black\"/><circle cx=\"96\" cy=\"99\" r=\"3\" fill=\"black\"/><circle cx=\"102\" cy=\"90\" r=\"3\" fill=\"black\"/><circle cx=\"108\" cy=\"91\" r=\"3\" fill=\"black\"/><circle cx=\"114\" cy=\"77\" r=\"3\" fill=\"black\"/><circle cx=\"120\" cy=\"70\" r=\"3\" fill=\"black\"/><circle cx=\"126\" cy=\"71\" r=\"3\" fill=\"black\"/><circle cx=\"132\" cy=\"59\" r=\"3\" fill=\"black\"/><circle cx=\"190\" cy=\"40\" r=\"3\" fill=\"black\"/><circle cx=\"196\" cy=\"46\" r=\"3\" fill=\"black\"/><circle cx=\"202\" cy=\"55\" r=\"3\" fill=\"black\"/><circle cx=\"208\" cy=\"64\" r=\"3\" fill=\"black\"/><circle cx=\"214\" cy=\"70\" r=\"3\" fill=\"black\"/><circle cx=\"220\" cy=\"64\" r=\"3\" fill=\"black\"/><circle cx=\"226\" cy=\"81\" r=\"3\" fill=\"black\"/><circle cx=\"232\" cy=\"83\" r=\"3\" fill=\"black\"/><circle cx=\"238\" cy=\"86\" r=\"3\" fill=\"black\"/><circle cx=\"244\" cy=\"99\" r=\"3\" fill=\"black\"/><circle cx=\"250\" cy=\"106\" r=\"3\" fill=\"black\"/><circle cx=\"256\" cy=\"103\" r=\"3\" fill=\"black\"/><circle cx=\"262\" cy=\"115\" r=\"3\" fill=\"black\"/><circle cx=\"268\" cy=\"113\" r=\"3\" fill=\"black\"/><circle cx=\"274\" cy=\"123\" r=\"3\" fill=\"black\"/><circle cx=\"280\" cy=\"124\" r=\"3\" fill=\"black\"/><circle cx=\"286\" cy=\"130\" r=\"3\" fill=\"black\"/><circle cx=\"292\" cy=\"136\" r=\"3\" fill=\"black\"/><circle cx=\"350\" cy=\"63\" r=\"3\" fill=\"black\"/><circle cx=\"356\" cy=\"61\" r=\"3\" fill=\"black\"/><circle cx=\"362\" cy=\"32\" r=\"3\" fill=\"black\"/><circle cx=\"368\" cy=\"93\" r=\"3\" fill=\"black\"/><circle cx=\"374\" cy=\"66\" r=\"3\" fill=\"black\"/><circle cx=\"380\" cy=\"90\" r=\"3\" fill=\"black\"/><circle cx=\"386\" cy=\"65\" r=\"3\" fill=\"black\"/><circle cx=\"392\" cy=\"84\" r=\"3\" fill=\"black\"/><circle cx=\"398\" cy=\"108\" r=\"3\" fill=\"black\"/><circle cx=\"404\" cy=\"68\" r=\"3\" fill=\"black\"/><circle cx=\"410\" cy=\"105\" r=\"3\" fill=\"black\"/><circle cx=\"416\" cy=\"91\" r=\"3\" fill=\"black\"/><circle cx=\"422\" cy=\"130\" r=\"3\" fill=\"black\"/><circle cx=\"428\" cy=\"115\" r=\"3\" fill=\"black\"/><circle cx=\"434\" cy=\"123\" r=\"3\" fill=\"black\"/><circle cx=\"440\" cy=\"132\" r=\"3\" fill=\"black\"/><circle cx=\"446\" cy=\"116\" r=\"3\" fill=\"black\"/><circle cx=\"452\" cy=\"129\" r=\"3\" fill=\"black\"/><text x=\"45\" y=\"200\" font-size=\"14\">相关系数 r₁</text><text x=\"205\" y=\"200\" font-size=\"14\">相关系数 r₂</text><text x=\"365\" y=\"200\" font-size=\"14\">相关系数 r₃</text></svg>",
+   "id": "mock-douyin20-math2-4",
+   "no": "4",
+   "options": [
+    "A. $r_1>r_2>r_3$",
+    "B. $r_2>r_3>r_1$",
+    "C. $r_1>r_3>r_2$",
+    "D. $r_3>r_2>r_1$"
+   ],
+   "paperId": "mock-douyin20-math2",
+   "province": "湖南",
+   "score": 5,
+   "source": "抖音20批D线高二数学试卷（湘教版选择性必修第二册第1章至第4章第2节），无原答案，自做求解",
+   "stem": "【普通班】对两个变量的三组数据进行统计，得到以下散点图（图1散点沿上升直线紧密分布，相关系数记为 $r_1$；图2散点沿下降直线紧密分布，相关系数记为 $r_2$；图3散点总体下降但较分散，相关系数记为 $r_3$），关于两个变量相关系数的比较，正确的是（　　）",
+   "subject": "数学",
+   "tags": [
+    "散点图",
+    "相关系数"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】（1）$f'(x)=\\mathrm{e}^x(\\sin x+\\cos x)=\\sqrt{2}\\mathrm{e}^x\\sin\\left(x+\\dfrac{\\pi}{4}\\right)$。当 $2k\\pi-\\dfrac{\\pi}{4}\\le x\\le2k\\pi+\\dfrac{3\\pi}{4}$（$k\\in\\mathbf{Z}$）时 $f'(x)\\ge0$，$f(x)$ 单调递增；当 $2k\\pi+\\dfrac{3\\pi}{4}\\le x\\le2k\\pi+\\dfrac{7\\pi}{4}$（$k\\in\\mathbf{Z}$）时 $f'(x)\\le0$，$f(x)$ 单调递减。（2）设 $g(x)=\\mathrm{e}^x\\sin x-x$，$x\\in[0,\\pi]$，则 $g(0)=0$，$g(\\pi)=-\\pi$，$g'(x)=\\mathrm{e}^x(\\sin x+\\cos x)-1$，$g''(x)=2\\mathrm{e}^x\\cos x$。在 $\\left(0,\\dfrac{\\pi}{2}\\right)$ 上 $g''(x)>0$，$g'(x)$ 单调递增且 $g'(0)=0$，故 $g'(x)>0$，$g(x)$ 单调递增，从而 $g(x)>0$，无零点。在 $\\left(\\dfrac{\\pi}{2},\\pi\\right)$ 上 $g''(x)<0$，$g'(x)$ 单调递减，$g'\\left(\\dfrac{\\pi}{2}\\right)=\\mathrm{e}^{\\dfrac{\\pi}{2}}-1>0$，$g'(\\pi)=-\\mathrm{e}^{\\pi}-1<0$，故 $g(x)$ 先增后减；又 $g\\left(\\dfrac{\\pi}{2}\\right)>0$，$g(\\pi)<0$，故 $g(x)$ 在 $\\left(\\dfrac{\\pi}{2},\\pi\\right)$ 上恰有一个零点。综上，公共点共 $2$ 个。",
+   "answer": "【自做参考答案】（1）见解析；（2）$2$ 个",
+   "checkpointTags": [
+    "求函数的单调区间",
+    "利用导数研究函数的零点与方程的根",
+    "判断零点个数与所在区间"
+   ],
+   "id": "mock-douyin20-math2-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-douyin20-math2",
+   "province": "湖南",
+   "score": 17,
+   "source": "抖音20批D线高二数学试卷（湘教版选择性必修第二册第1章至第4章第2节），无原答案，自做求解",
+   "stem": "已知函数 $f(x)=\\mathrm{e}^x\\sin x$。（1）求函数 $f(x)$ 的单调区间；（2）试判断曲线 $y=f(x)$ 与直线 $y=x$ 在 $[0,\\pi]$ 上公共点的个数。",
+   "subject": "数学",
+   "tags": [
+    "导数单调区间",
+    "零点个数",
+    "公共点"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

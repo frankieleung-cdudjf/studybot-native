@@ -1,0 +1,205 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin20-phys2",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "甲中粒子速度增大后相对论效应使回旋周期改变，普通回旋加速器不能把粒子加速到接近光速，A错误。乙中强磁体穿过线圈时磁通量变化，产生感应电流，电流表指针转动，B正确。丙中铝框靠涡流驱动，转速必小于磁体转速，周期大于磁体周期，C错误。丁为接收端的调谐电路，用于选台；发射时使载波随信号改变的是调制，D错误。选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "回旋加速器的局限与改进",
+    "感应电流产生的条件",
+    "电磁驱动",
+    "调谐与检波"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 220\" width=\"560\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"15\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><ellipse cx=\"70\" cy=\"95\" rx=\"58\" ry=\"34\" fill=\"none\"/><line x1=\"70\" y1=\"60\" x2=\"70\" y2=\"130\"/><path d=\"M35 45 v25 M105 45 v25\" marker-end=\"url(#a)\"/><text x=\"70\" y=\"40\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">B向下</text><text x=\"45\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">D₁</text><text x=\"95\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">D₂</text><text x=\"70\" y=\"155\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">甲 回旋加速器</text><text x=\"70\" y=\"178\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">接交流电源 U</text><rect x=\"165\" y=\"35\" width=\"16\" height=\"110\" fill=\"none\"/><path d=\"M160 120 q25 10 0 20 q25 10 0 20\" fill=\"none\"/><circle cx=\"225\" cy=\"135\" r=\"20\" fill=\"none\"/><text x=\"225\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">G</text><text x=\"205\" y=\"55\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">强磁体</text><text x=\"200\" y=\"190\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">乙 玻璃管外线圈</text><path d=\"M300 150 v-80 h70 v80\" fill=\"none\"/><path d=\"M320 130 v-45 a15 15 0 0 1 30 0 v45\" fill=\"none\" stroke=\"#c00\"/><rect x=\"325\" y=\"105\" width=\"20\" height=\"30\" fill=\"none\"/><text x=\"335\" y=\"190\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">丙 转动磁体与铝框</text><path d=\"M445 35 v25 M420 60 h70 v80 h-70 z M445 140 v25 M430 175 h30\" fill=\"none\"/><path d=\"M420 85 l-12 18 M490 75 q10 10 0 20 q10 10 0 20\" fill=\"none\"/><text x=\"455\" y=\"205\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">丁 调谐电路</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 220\" width=\"560\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"15\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><ellipse cx=\"70\" cy=\"95\" rx=\"58\" ry=\"34\" fill=\"none\"/><line x1=\"70\" y1=\"60\" x2=\"70\" y2=\"130\"/><path d=\"M35 45 v25 M105 45 v25\" marker-end=\"url(#a)\"/><text x=\"70\" y=\"40\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">B向下</text><text x=\"45\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">D₁</text><text x=\"95\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">D₂</text><text x=\"70\" y=\"155\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">甲 回旋加速器</text><text x=\"70\" y=\"178\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">接交流电源 U</text><rect x=\"165\" y=\"35\" width=\"16\" height=\"110\" fill=\"none\"/><path d=\"M160 120 q25 10 0 20 q25 10 0 20\" fill=\"none\"/><circle cx=\"225\" cy=\"135\" r=\"20\" fill=\"none\"/><text x=\"225\" y=\"140\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">G</text><text x=\"205\" y=\"55\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">强磁体</text><text x=\"200\" y=\"190\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">乙 玻璃管外线圈</text><path d=\"M300 150 v-80 h70 v80\" fill=\"none\"/><path d=\"M320 130 v-45 a15 15 0 0 1 30 0 v45\" fill=\"none\" stroke=\"#c00\"/><rect x=\"325\" y=\"105\" width=\"20\" height=\"30\" fill=\"none\"/><text x=\"335\" y=\"190\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">丙 转动磁体与铝框</text><path d=\"M445 35 v25 M420 60 h70 v80 h-70 z M445 140 v25 M430 175 h30\" fill=\"none\"/><path d=\"M420 85 l-12 18 M490 75 q10 10 0 20 q10 10 0 20\" fill=\"none\"/><text x=\"455\" y=\"205\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">丁 调谐电路</text></g></svg>",
+   "id": "mock-douyin20-phys2-1",
+   "no": "1",
+   "options": [
+    "A. 甲图为回旋加速器，带电粒子在回旋加速器中可以被加速到接近光速",
+    "B. 乙图中将线圈绕在长玻璃管外部，强磁体从长玻璃管上端由静止下落，穿过线圈时电流表指针转动",
+    "C. 丙图转动把手带动磁体转动，铝框也会随之转动，铝框转动周期与磁体转动周期相同",
+    "D. 丁图中为无线电技术中的调谐电路，调谐是为了发射电磁波时使载波可以随各种信号改变"
+   ],
+   "paperId": "mock-douyin20-phys2",
+   "province": "全国",
+   "score": 4,
+   "source": "抖音20批E线2025—2026学年高二上学期物理期末模拟卷05",
+   "stem": "物理学家通过对实验的深入观察和研究，获得物理概念和物理规律，推动物理学的发展。下列关于几幅课本插图（下图）的说法中正确的是（　　）。图中甲为回旋加速器，两个D形盒$D_1$、$D_2$接交流电源，磁场$B$竖直向下；乙为长玻璃管外绕线圈并接电流表$G$，强磁体可沿管下落；丙为转动把手带动磁体转动，磁体间有铝框；丁为由可变电容器与电感线圈并联、天线与接地组成的电路。",
+   "subject": "物理",
+   "tags": [
+    "回旋加速器",
+    "感应电流",
+    "电磁驱动",
+    "调谐电路"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "球面形成的空气层厚度随半径非线性变化，同一级条纹对应等厚处，条纹为不等间距同心圆，A、C错误。向下轻压样板使空气层变薄。图甲厚度由中心向边缘增大，等厚位置向外移动；图乙厚度由中心向边缘减小，等厚位置向圆心移动。故B错误、D正确。选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "薄膜干涉",
+    "光的干涉的应用",
+    "光的干涉现象与相干条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 250\" width=\"500\" height=\"250\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"15\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><path d=\"M70 30 v45 M120 30 v45 M170 30 v45\" /><rect x=\"55\" y=\"80\" width=\"130\" height=\"55\" fill=\"none\"/><path d=\"M55 135 q65 -38 130 0\" fill=\"none\"/><ellipse cx=\"120\" cy=\"175\" rx=\"62\" ry=\"42\" fill=\"none\"/><text x=\"120\" y=\"20\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">平行光</text><text x=\"120\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">样板</text><text x=\"120\" y=\"180\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">透镜</text><text x=\"120\" y=\"235\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">图甲</text><path d=\"M320 30 v45 M370 30 v45 M420 30 v45\"/><rect x=\"305\" y=\"80\" width=\"130\" height=\"55\" fill=\"none\"/><path d=\"M305 135 q65 -38 130 0\" fill=\"none\"/><ellipse cx=\"370\" cy=\"150\" rx=\"65\" ry=\"16\" fill=\"none\"/><text x=\"370\" y=\"20\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">平行光</text><text x=\"370\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">样板</text><text x=\"370\" y=\"155\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">透镜</text><text x=\"370\" y=\"235\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">图乙</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 250\" width=\"500\" height=\"250\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"15\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><path d=\"M70 30 v45 M120 30 v45 M170 30 v45\" /><rect x=\"55\" y=\"80\" width=\"130\" height=\"55\" fill=\"none\"/><path d=\"M55 135 q65 -38 130 0\" fill=\"none\"/><ellipse cx=\"120\" cy=\"175\" rx=\"62\" ry=\"42\" fill=\"none\"/><text x=\"120\" y=\"20\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">平行光</text><text x=\"120\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">样板</text><text x=\"120\" y=\"180\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">透镜</text><text x=\"120\" y=\"235\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">图甲</text><path d=\"M320 30 v45 M370 30 v45 M420 30 v45\"/><rect x=\"305\" y=\"80\" width=\"130\" height=\"55\" fill=\"none\"/><path d=\"M305 135 q65 -38 130 0\" fill=\"none\"/><ellipse cx=\"370\" cy=\"150\" rx=\"65\" ry=\"16\" fill=\"none\"/><text x=\"370\" y=\"20\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">平行光</text><text x=\"370\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">样板</text><text x=\"370\" y=\"155\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">透镜</text><text x=\"370\" y=\"235\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">图乙</text></g></svg>",
+   "id": "mock-douyin20-phys2-2",
+   "no": "2",
+   "options": [
+    "A. 图甲干涉条纹等间距同心圆排列，且向圆心移动",
+    "B. 图甲干涉条纹不等间距同心圆排列，且向圆心移动",
+    "C. 图乙干涉条纹等间距同心圆排列，且向圆心移动",
+    "D. 图乙干涉条纹不等间距同心圆排列，且向圆心移动"
+   ],
+   "paperId": "mock-douyin20-phys2",
+   "province": "全国",
+   "score": 4,
+   "source": "抖音20批E线2025—2026学年高二上学期物理期末模拟卷05",
+   "stem": "透镜表面质量的检测时，我们把玻璃样板与待测透镜表面紧贴，用单色平行光入射，我们就可以看见与牛顿环类似的干涉条纹，为明暗相间的同心圆。通过向下轻压样板，可以确定凸透镜边缘与样板的偏差情况，下列说法正确的是（　　）。图甲中样板下表面与透镜上表面之间的空气层厚度由中心向边缘增大；图乙中样板与透镜在边缘接触，空气层厚度由中心向边缘减小。",
+   "subject": "物理",
+   "tags": [
+    "薄膜干涉",
+    "牛顿环",
+    "等厚干涉"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "波的频率由波源决定，进入$B$区后频率不变，A错误。图中$B$区相邻波峰间距较小，即波长较小，由$v=\\lambda f$知波速减小，B错误。波速减小对应折射角小于入射角，C正确、D错误。选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "波的折射",
+    "反射、折射中频率波速波长的变化",
+    "波长、频率与波速"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 240\" width=\"500\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"15\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"90\" y1=\"35\" x2=\"90\" y2=\"205\"/><line x1=\"112\" y1=\"35\" x2=\"112\" y2=\"205\"/><line x1=\"134\" y1=\"35\" x2=\"134\" y2=\"205\"/><line x1=\"156\" y1=\"35\" x2=\"156\" y2=\"205\"/><line x1=\"178\" y1=\"35\" x2=\"178\" y2=\"205\"/><line x1=\"200\" y1=\"35\" x2=\"200\" y2=\"205\"/><line x1=\"222\" y1=\"35\" x2=\"222\" y2=\"205\"/><line x1=\"250\" y1=\"205\" x2=\"330\" y2=\"35\"/><line x1=\"270\" y1=\"205\" x2=\"350\" y2=\"35\"/><line x1=\"290\" y1=\"205\" x2=\"370\" y2=\"35\"/><line x1=\"310\" y1=\"205\" x2=\"390\" y2=\"35\"/><line x1=\"330\" y1=\"205\" x2=\"410\" y2=\"35\"/><line x1=\"350\" y1=\"205\" x2=\"430\" y2=\"35\"/><line x1=\"370\" y1=\"205\" x2=\"450\" y2=\"35\"/><line x1=\"390\" y1=\"205\" x2=\"470\" y2=\"35\"/><line x1=\"410\" y1=\"205\" x2=\"490\" y2=\"35\"/><line x1=\"225\" y1=\"210\" x2=\"395\" y2=\"30\" stroke-width=\"2.4\"/><text x=\"405\" y=\"28\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">M</text><text x=\"215\" y=\"228\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">N</text><text x=\"130\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">A区</text><text x=\"385\" y=\"150\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">B区</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 240\" width=\"500\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"15\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><line x1=\"90\" y1=\"35\" x2=\"90\" y2=\"205\"/><line x1=\"112\" y1=\"35\" x2=\"112\" y2=\"205\"/><line x1=\"134\" y1=\"35\" x2=\"134\" y2=\"205\"/><line x1=\"156\" y1=\"35\" x2=\"156\" y2=\"205\"/><line x1=\"178\" y1=\"35\" x2=\"178\" y2=\"205\"/><line x1=\"200\" y1=\"35\" x2=\"200\" y2=\"205\"/><line x1=\"222\" y1=\"35\" x2=\"222\" y2=\"205\"/><line x1=\"250\" y1=\"205\" x2=\"330\" y2=\"35\"/><line x1=\"270\" y1=\"205\" x2=\"350\" y2=\"35\"/><line x1=\"290\" y1=\"205\" x2=\"370\" y2=\"35\"/><line x1=\"310\" y1=\"205\" x2=\"390\" y2=\"35\"/><line x1=\"330\" y1=\"205\" x2=\"410\" y2=\"35\"/><line x1=\"350\" y1=\"205\" x2=\"430\" y2=\"35\"/><line x1=\"370\" y1=\"205\" x2=\"450\" y2=\"35\"/><line x1=\"390\" y1=\"205\" x2=\"470\" y2=\"35\"/><line x1=\"410\" y1=\"205\" x2=\"490\" y2=\"35\"/><line x1=\"225\" y1=\"210\" x2=\"395\" y2=\"30\" stroke-width=\"2.4\"/><text x=\"405\" y=\"28\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">M</text><text x=\"215\" y=\"228\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">N</text><text x=\"130\" y=\"120\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">A区</text><text x=\"385\" y=\"150\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">B区</text></g></svg>",
+   "id": "mock-douyin20-phys2-3",
+   "no": "3",
+   "options": [
+    "A. 该波由$A$区进入$B$区后，频率减小",
+    "B. 该波由$A$区进入$B$区后，波速增大",
+    "C. 该波由$A$区进入$B$区后，入射角大于折射角",
+    "D. 该波由$A$区进入$B$区后，入射角小于折射角"
+   ],
+   "paperId": "mock-douyin20-phys2",
+   "province": "全国",
+   "score": 4,
+   "source": "抖音20批E线2025—2026学年高二上学期物理期末模拟卷05",
+   "stem": "如图所示，一水面波由$A$区进入$B$区发生折射，$MN$为$A$区与$B$区的分界线，图中的平行线代表波峰。图中$A$区波峰线为竖直平行线，$B$区波峰线与分界线斜交且间距小于$A$区。下列说法正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "波的折射",
+    "波长",
+    "波速"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "闭合开关后电感支路电流逐渐增大，对应图线$b$；灯泡支路电流逐渐减小，对应图线$a$，A错误。稳定时灯泡支路电流$I_3$大于电感支路电流$I_2$，两支路电压相等，故线圈直流电阻大于$R$，B错误。断开开关后线圈与灯泡构成回路放电，电流逐渐减小，灯泡逐渐熄灭，C正确。由初始电流、稳定电流及已知$R$可列方程求出$E$与$r$，D错误。选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "通电自感与断电自感",
+    "自感现象的图像问题",
+    "部分电路欧姆定律及其适用条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 250\" width=\"560\" height=\"250\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"15\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><path d=\"M60 60 h210 M60 125 h210 M60 190 h210 M60 60 v130 M270 60 v130\" fill=\"none\"/><circle cx=\"120\" cy=\"60\" r=\"15\" fill=\"white\"/><text x=\"120\" y=\"52\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">R</text><text x=\"120\" y=\"66\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">×</text><path d=\"M95 125 q12 -14 24 0 q12 -14 24 0 q12 -14 24 0\" fill=\"none\"/><text x=\"130\" y=\"150\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">L</text><rect x=\"190\" y=\"50\" width=\"42\" height=\"20\" fill=\"#ffe9a8\"/><rect x=\"190\" y=\"115\" width=\"42\" height=\"20\" fill=\"#ffe9a8\"/><text x=\"211\" y=\"44\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">传感器1</text><text x=\"211\" y=\"152\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">传感器2</text><text x=\"150\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">E r  S</text><text x=\"165\" y=\"238\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">图甲</text><path d=\"M360 200 h150 M360 200 v-160\"/><path d=\"M360 62 h45 q25 0 38 38 q14 42 67 44\" fill=\"none\"/><path d=\"M405 200 q8 -38 38 -52 q30 -13 67 -13\" fill=\"none\"/><path d=\"M360 62 h45 M360 132 h105 M360 148 h105\" stroke-dasharray=\"5 4\"/><text x=\"345\" y=\"66\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">I₁</text><text x=\"345\" y=\"136\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">I₃</text><text x=\"345\" y=\"152\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">I₂</text><text x=\"465\" y=\"105\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">a</text><text x=\"465\" y=\"185\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">b</text><text x=\"405\" y=\"218\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">t₀</text><text x=\"475\" y=\"218\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">t₁</text><text x=\"435\" y=\"240\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">图乙</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 250\" width=\"560\" height=\"250\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"15\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><path d=\"M60 60 h210 M60 125 h210 M60 190 h210 M60 60 v130 M270 60 v130\" fill=\"none\"/><circle cx=\"120\" cy=\"60\" r=\"15\" fill=\"white\"/><text x=\"120\" y=\"52\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">R</text><text x=\"120\" y=\"66\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">×</text><path d=\"M95 125 q12 -14 24 0 q12 -14 24 0 q12 -14 24 0\" fill=\"none\"/><text x=\"130\" y=\"150\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">L</text><rect x=\"190\" y=\"50\" width=\"42\" height=\"20\" fill=\"#ffe9a8\"/><rect x=\"190\" y=\"115\" width=\"42\" height=\"20\" fill=\"#ffe9a8\"/><text x=\"211\" y=\"44\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">传感器1</text><text x=\"211\" y=\"152\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">传感器2</text><text x=\"150\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">E r  S</text><text x=\"165\" y=\"238\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">图甲</text><path d=\"M360 200 h150 M360 200 v-160\"/><path d=\"M360 62 h45 q25 0 38 38 q14 42 67 44\" fill=\"none\"/><path d=\"M405 200 q8 -38 38 -52 q30 -13 67 -13\" fill=\"none\"/><path d=\"M360 62 h45 M360 132 h105 M360 148 h105\" stroke-dasharray=\"5 4\"/><text x=\"345\" y=\"66\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">I₁</text><text x=\"345\" y=\"136\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">I₃</text><text x=\"345\" y=\"152\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">I₂</text><text x=\"465\" y=\"105\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">a</text><text x=\"465\" y=\"185\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">b</text><text x=\"405\" y=\"218\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">t₀</text><text x=\"475\" y=\"218\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">t₁</text><text x=\"435\" y=\"240\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">图乙</text></g></svg>",
+   "id": "mock-douyin20-phys2-6",
+   "no": "6",
+   "options": [
+    "A. 闭合开关$S$后，电流传感器1中的电流对应图乙中的图线$b$",
+    "B. 线圈$L$的直流电阻小于灯泡电阻$R$",
+    "C. 断开开关$S$后，灯泡逐渐熄灭",
+    "D. 由图像中的数据和题干条件不能计算出电源的电动势和内阻"
+   ],
+   "paperId": "mock-douyin20-phys2",
+   "province": "全国",
+   "score": 4,
+   "source": "抖音20批E线2025—2026学年高二上学期物理期末模拟卷05",
+   "stem": "在图甲所示的电路中，灯泡电阻不变且阻值为$R$。灯泡与电流传感器1串联成一支路，线圈$L$与电流传感器2串联成另一支路，两支路并联后与电动势为$E$、内阻为$r$的电源及开关$S$串联。闭合开关$S$后，流过两个电流传感器的$i-t$图像如图乙所示：图线$a$由$I_1$逐渐减小并稳定于$I_3$，图线$b$由零逐渐增大并稳定于$I_2$，且$I_1>I_3>I_2$，$t_0$、$t_1$为图中标出的时刻。电源电动势$E$、内阻$r$均未知，电流传感器电阻不计。下列说法正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "自感现象",
+    "通电自感",
+    "断电自感",
+    "电流图像"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "由图乙知周期$T=1.2\\ \\mathrm{s}$，质点$P$的振动方程可写为$y=10\\sin\\left(\\dfrac{5\\pi}{3}t\\right)\\mathrm{cm}$。$t=0.8\\ \\mathrm{s}$时$y=10\\sin\\dfrac{4\\pi}{3}=-5\\sqrt{3}\\ \\mathrm{cm}$，且$P$正向负方向运动；结合图甲中$P$处波形斜率可知波沿$x$轴负方向传播，A错误、B正确。再经$0.3\\ \\mathrm{s}$为四分之一周期，但起点不在平衡位置或最大位移处，路程不等于一个振幅，C错误。再经$0.6\\ \\mathrm{s}$为半个周期，路程为两个振幅，即$20\\ \\mathrm{cm}$，D正确。选BD。",
+   "answer": "BD",
+   "checkpointTags": [
+    "由波形图与振动图像互求信息",
+    "质点振动的路程与位移计算",
+    "波形图与振动图像的区别与联系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 240\" width=\"560\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"15\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><path d=\"M45 115 h225 M70 185 v-145\"/><path d=\"M70 82 C105 35 145 35 165 115 C185 185 225 185 250 115\" fill=\"none\"/><circle cx=\"198\" cy=\"168\" r=\"4\" fill=\"#111\"/><path d=\"M70 45 h35 M70 185 h180\" stroke-dasharray=\"5 4\"/><text x=\"88\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">y/cm</text><text x=\"52\" y=\"50\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">10</text><text x=\"50\" y=\"88\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">5</text><text x=\"48\" y=\"190\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">-10</text><text x=\"215\" y=\"178\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">P</text><text x=\"282\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">x/m</text><text x=\"160\" y=\"225\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">甲 波形图</text><path d=\"M330 115 h190 M355 185 v-145\"/><path d=\"M355 115 C380 40 420 40 440 115 C460 190 500 190 520 115\" fill=\"none\"/><path d=\"M355 45 h70 M355 185 h165\" stroke-dasharray=\"5 4\"/><text x=\"373\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">y/cm</text><text x=\"338\" y=\"50\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">10</text><text x=\"335\" y=\"190\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">-10</text><text x=\"440\" y=\"135\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">0.6</text><text x=\"520\" y=\"135\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">1.2</text><text x=\"532\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">t/s</text><text x=\"435\" y=\"225\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">乙 P的振动图像</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 240\" width=\"560\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"15\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><path d=\"M45 115 h225 M70 185 v-145\"/><path d=\"M70 82 C105 35 145 35 165 115 C185 185 225 185 250 115\" fill=\"none\"/><circle cx=\"198\" cy=\"168\" r=\"4\" fill=\"#111\"/><path d=\"M70 45 h35 M70 185 h180\" stroke-dasharray=\"5 4\"/><text x=\"88\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">y/cm</text><text x=\"52\" y=\"50\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">10</text><text x=\"50\" y=\"88\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">5</text><text x=\"48\" y=\"190\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">-10</text><text x=\"215\" y=\"178\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">P</text><text x=\"282\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">x/m</text><text x=\"160\" y=\"225\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">甲 波形图</text><path d=\"M330 115 h190 M355 185 v-145\"/><path d=\"M355 115 C380 40 420 40 440 115 C460 190 500 190 520 115\" fill=\"none\"/><path d=\"M355 45 h70 M355 185 h165\" stroke-dasharray=\"5 4\"/><text x=\"373\" y=\"38\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">y/cm</text><text x=\"338\" y=\"50\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">10</text><text x=\"335\" y=\"190\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">-10</text><text x=\"440\" y=\"135\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">0.6</text><text x=\"520\" y=\"135\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">1.2</text><text x=\"532\" y=\"112\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">t/s</text><text x=\"435\" y=\"225\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">乙 P的振动图像</text></g></svg>",
+   "id": "mock-douyin20-phys2-8",
+   "no": "8",
+   "options": [
+    "A. 该波沿$x$轴正方向传播",
+    "B. $t=0.8\\ \\mathrm{s}$时刻质点$P$离开平衡位置的位移为$-5\\sqrt{3}\\ \\mathrm{cm}$",
+    "C. 再经过$0.3\\ \\mathrm{s}$，质点$P$通过的路程为$10\\ \\mathrm{cm}$",
+    "D. 再经过$0.6\\ \\mathrm{s}$，质点$P$通过的路程为$20\\ \\mathrm{cm}$"
+   ],
+   "paperId": "mock-douyin20-phys2",
+   "province": "全国",
+   "score": 6,
+   "source": "抖音20批E线2025—2026学年高二上学期物理期末模拟卷05",
+   "stem": "一列简谐横波在$t=0.8\\ \\mathrm{s}$时的波形图如图甲所示，$P$是介质中的质点，图乙是质点$P$的振动图像。图甲中振幅为$10\\ \\mathrm{cm}$，$x=0$处质点位移为$5\\ \\mathrm{cm}$，$P$位于波谷左侧且位移为负；图乙中$P$的振幅为$10\\ \\mathrm{cm}$，振动周期为$1.2\\ \\mathrm{s}$。已知该波在该介质中的传播速度为$10\\ \\mathrm{m\\cdot s^{-1}}$，则（　　）",
+   "subject": "物理",
+   "tags": [
+    "波形图",
+    "振动图像",
+    "质点路程",
+    "传播方向"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）由图乙知交流电周期$T=0.02\\ \\mathrm{s}$，发电机转速$n=\\dfrac{1}{T}=50\\ \\mathrm{r\\cdot s^{-1}}$。\n（2）赛区获得总功率$P_4=10000\\times22\\ \\mathrm{W}=2.2\\times10^5\\ \\mathrm{W}$，降压变压器副线圈电流$I_4=\\dfrac{P_4}{U_4}=1000\\ \\mathrm{A}$。输电线损失功率$P_{损}=4\\%P_4=8.8\\times10^3\\ \\mathrm{W}$，输电电流$I=\\sqrt{\\dfrac{P_{损}}{R}}=20\\ \\mathrm{A}$。降压变压器原、副线圈匝数比$\\dfrac{n_3}{n_4}=\\dfrac{I_4}{I}=50$，即$50:1$。\n（3）$U_3=\\dfrac{n_3}{n_4}U_4=11000\\ \\mathrm{V}$，输电线电压损失$\\Delta U=IR=440\\ \\mathrm{V}$，故$U_2=U_3+\\Delta U=11440\\ \\mathrm{V}$。发电机输出电压有效值$U_1=220\\ \\mathrm{V}$，升压变压器原、副线圈匝数比$\\dfrac{n_1}{n_2}=\\dfrac{U_1}{U_2}=\\dfrac{1}{52}$，即$1:52$。",
+   "answer": "（1）$50\\ \\mathrm{r\\cdot s^{-1}}$；（2）$50:1$；（3）$1:52$。",
+   "checkpointTags": [
+    "远距离输电的模型与计算",
+    "输电线上的功率损失",
+    "变压器的构造与原理",
+    "交变电流的图像"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 580 230\" width=\"580\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"15\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"30\" y=\"70\" width=\"70\" height=\"90\" fill=\"none\"/><text x=\"65\" y=\"105\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">小型风力</text><text x=\"65\" y=\"128\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">发电机</text><text x=\"65\" y=\"185\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">U₁</text><path d=\"M125 65 v100 M145 65 v100 M125 80 q20 12 0 24 q20 12 0 24 M145 80 q20 12 0 24 q20 12 0 24\" fill=\"none\"/><text x=\"185\" y=\"185\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">U₂</text><path d=\"M165 70 h75 M300 70 h55 M165 160 h190 M355 65 v100 M375 65 v100\" fill=\"none\"/><rect x=\"240\" y=\"60\" width=\"42\" height=\"18\" fill=\"white\"/><text x=\"261\" y=\"52\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">R</text><text x=\"330\" y=\"185\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">U₃</text><text x=\"405\" y=\"185\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">U₄ 赛区</text><text x=\"220\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">图甲</text><path d=\"M455 150 h105 M475 205 v-130\"/><path d=\"M475 82 C492 82 492 185 508 185 C524 185 524 82 540 82 C552 82 555 130 560 150\" fill=\"none\" stroke=\"#c00\"/><text x=\"490\" y=\"68\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">u/V</text><text x=\"452\" y=\"88\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">220√2</text><text x=\"448\" y=\"190\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">-220√2</text><text x=\"508\" y=\"168\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">1</text><text x=\"540\" y=\"168\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">2</text><text x=\"560\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">t/(10⁻² s) 图乙</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 580 230\" width=\"580\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"15\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1.6\"><rect x=\"30\" y=\"70\" width=\"70\" height=\"90\" fill=\"none\"/><text x=\"65\" y=\"105\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">小型风力</text><text x=\"65\" y=\"128\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">发电机</text><text x=\"65\" y=\"185\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">U₁</text><path d=\"M125 65 v100 M145 65 v100 M125 80 q20 12 0 24 q20 12 0 24 M145 80 q20 12 0 24 q20 12 0 24\" fill=\"none\"/><text x=\"185\" y=\"185\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">U₂</text><path d=\"M165 70 h75 M300 70 h55 M165 160 h190 M355 65 v100 M375 65 v100\" fill=\"none\"/><rect x=\"240\" y=\"60\" width=\"42\" height=\"18\" fill=\"white\"/><text x=\"261\" y=\"52\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">R</text><text x=\"330\" y=\"185\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">U₃</text><text x=\"405\" y=\"185\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">U₄ 赛区</text><text x=\"220\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">图甲</text><path d=\"M455 150 h105 M475 205 v-130\"/><path d=\"M475 82 C492 82 492 185 508 185 C524 185 524 82 540 82 C552 82 555 130 560 150\" fill=\"none\" stroke=\"#c00\"/><text x=\"490\" y=\"68\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">u/V</text><text x=\"452\" y=\"88\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">220√2</text><text x=\"448\" y=\"190\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">-220√2</text><text x=\"508\" y=\"168\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">1</text><text x=\"540\" y=\"168\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">2</text><text x=\"560\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">t/(10⁻² s) 图乙</text></g></svg>",
+   "id": "mock-douyin20-phys2-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin20-phys2",
+   "province": "全国",
+   "score": 9,
+   "source": "抖音20批E线2025—2026学年高二上学期物理期末模拟卷05",
+   "stem": "（9分）“张北的风点亮北京的灯”，中国外交部发言人赵立坚这一经典语言深刻体现了2022年北京冬奥会的“绿色奥运”理念。张北可再生能源示范项目，把张北的风转化为清洁电力，并入冀北电网，再输向北京、延庆、张家口三个赛区。现有一小型风力发电机通过如图甲所示输电线路向北京赛区某场馆1万个额定电压为$220\\ \\mathrm{V}$、额定功率为$22\\ \\mathrm{W}$的LED灯供电。图甲中发电机输出电压为$U_1$，升压变压器副线圈电压为$U_2$，输电线等效电阻为$R$，降压变压器原线圈电压为$U_3$、副线圈电压为$U_4$。当发电机输出如图乙所示的电压时，赛区的LED灯全部可以正常工作。图乙中电压最大值是$220\\sqrt{2}\\ \\mathrm{V}$，周期为$2\\times10^{-2}\\ \\mathrm{s}$。已知输电导线损失的功率为赛区获得总功率的$4\\%$，输电导线的等效电阻为$R=22\\ \\Omega$。\n（1）风力发电机的转速。\n（2）降压变压器原、副线圈匝数比。\n（3）升压变压器原、副线圈匝数比。",
+   "subject": "物理",
+   "tags": [
+    "远距离输电",
+    "变压器",
+    "功率损失",
+    "交变电流"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}
