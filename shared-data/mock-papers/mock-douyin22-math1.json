@@ -1,0 +1,573 @@
+{
+ "answerNote": "原卷无答案，全部19题由转录者独立求解生成参考答案（每题analysis均标注【自做参考答案】），经逐题复算核对；无印刷错误或不一致需跳过之题，跳过0题。单选8题各5分、多选3题各6分、填空3题各5分、解答题15至19题依次13、15、15、17、17分，合计150分。第8、16、18题为图依赖题，已重绘SVG并在stem中转述图中数据。checkpointTags逐字取自review-catalog.json中subject为math的modules[].points[].name。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin22-math1",
+  "province": "陕西",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "【自做参考答案】$\\bar{z}=\\sqrt{3}+\\mathrm{i}$，$|\\bar{z}|=2$，$|1-\\mathrm{i}|=\\sqrt{2}$，故所求为$\\frac{2}{\\sqrt{2}}=\\sqrt{2}$，选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "共轭复数及其性质",
+    "复数的模",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-douyin22-math1-1",
+   "no": "1",
+   "options": [
+    "A. $\\frac{1}{2}$",
+    "B. $\\frac{\\sqrt{2}}{2}$",
+    "C. $\\frac{\\sqrt{3}}{2}$",
+    "D. $\\sqrt{2}$"
+   ],
+   "paperId": "mock-douyin22-math1",
+   "province": "陕西",
+   "score": 5,
+   "source": "2026-2027铁一中高三三模数学试卷（抖音22批）",
+   "stem": "已知复数$z=\\sqrt{3}-\\mathrm{i}$，则$\\left|\\frac{\\bar{z}}{1-\\mathrm{i}}\\right|=$",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "共轭复数",
+    "复数的模"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】若$A=2B$，由正弦定理$a=2b\\cos B$等价于$\\sin A=2\\sin B\\cos B=\\sin 2B$，成立，充分。反之$\\sin A=\\sin 2B$还可有$A+2B=\\pi$（此时$C=B$，可构成三角形），未必$A=2B$，不必要。选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "充分条件、必要条件与充要条件的概念",
+    "充要关系的判断方法（定义法、集合法、等价转化）",
+    "正弦定理",
+    "边角互化与齐次式处理"
+   ],
+   "id": "mock-douyin22-math1-2",
+   "no": "2",
+   "options": [
+    "A. 充要条件",
+    "B. 充分非必要条件",
+    "C. 必要非充分条件",
+    "D. 既非充分又非必要条件"
+   ],
+   "paperId": "mock-douyin22-math1",
+   "province": "陕西",
+   "score": 5,
+   "source": "2026-2027铁一中高三三模数学试卷（抖音22批）",
+   "stem": "在$\\triangle ABC$中，“$A=2B$”是“$a=2b\\cos B$”成立的",
+   "subject": "数学",
+   "tags": [
+    "充分必要条件",
+    "正弦定理",
+    "二倍角"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】$\\sin\\left(2\\alpha+\\frac{\\pi}{6}\\right)=\\sin\\left[2\\left(\\alpha-\\frac{\\pi}{6}\\right)+\\frac{\\pi}{2}\\right]=\\cos 2\\left(\\alpha-\\frac{\\pi}{6}\\right)=\\frac{1-\\tan^{2}\\left(\\alpha-\\frac{\\pi}{6}\\right)}{1+\\tan^{2}\\left(\\alpha-\\frac{\\pi}{6}\\right)}=\\frac{1-15}{1+15}=-\\frac{7}{8}$，选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "二倍角公式及其变形",
+    "给值求值（角的配凑）",
+    "弦的齐次式求值（弦化切）"
+   ],
+   "id": "mock-douyin22-math1-3",
+   "no": "3",
+   "options": [
+    "A. $\\frac{7}{8}$",
+    "B. $-\\frac{7}{8}$",
+    "C. $\\frac{1}{8}$",
+    "D. $-\\frac{1}{8}$"
+   ],
+   "paperId": "mock-douyin22-math1",
+   "province": "陕西",
+   "score": 5,
+   "source": "2026-2027铁一中高三三模数学试卷（抖音22批）",
+   "stem": "已知$\\tan\\left(\\alpha-\\frac{\\pi}{6}\\right)=\\sqrt{15}$，则$\\sin\\left(2\\alpha+\\frac{\\pi}{6}\\right)=$",
+   "subject": "数学",
+   "tags": [
+    "三角恒等变换",
+    "弦化切",
+    "诱导公式"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】由图象上两点$f(0)=-1$，$f(3)=1$。$|f(x+1)|<1$即$f(0)<f(x+1)<f(3)$，由单调递增得$0<x+1<3$，即$-1<x<2$，选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "单调性与单调区间的概念",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "mock-douyin22-math1-4",
+   "no": "4",
+   "options": [
+    "A. $(-1,1)$",
+    "B. $(1,4)$",
+    "C. $(0,3)$",
+    "D. $(-1,2)$"
+   ],
+   "paperId": "mock-douyin22-math1",
+   "province": "陕西",
+   "score": 5,
+   "source": "2026-2027铁一中高三三模数学试卷（抖音22批）",
+   "stem": "已知$f(x)$是$\\mathbb{R}$上的增函数，$A(0,-1)$，$B(3,1)$是其图象上两个点，那么$|f(x+1)|<1$的解集是",
+   "subject": "数学",
+   "tags": [
+    "函数单调性",
+    "抽象不等式"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】球与上、下底面相切，故圆台高$h=4$。设上、下底半径为$r,4r$，轴截面为有内切圆的等腰梯形，对边和相等得母线$l=5r$；又$h^{2}=l^{2}-(4r-r)^{2}=16r^{2}$，得$r=1$，下底半径为$4$。体积$V=\\frac{\\pi h}{3}(1^{2}+1\\cdot4+4^{2})=28\\pi$，选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "柱、锥、台的表面积与体积",
+    "外接球与内切球问题"
+   ],
+   "id": "mock-douyin22-math1-5",
+   "no": "5",
+   "options": [
+    "A. $7\\pi$",
+    "B. $8\\pi$",
+    "C. $10\\pi$",
+    "D. $28\\pi$"
+   ],
+   "paperId": "mock-douyin22-math1",
+   "province": "陕西",
+   "score": 5,
+   "source": "2026-2027铁一中高三三模数学试卷（抖音22批）",
+   "stem": "一个圆台的上、下底面半径之比为$1:4$，半径为$2$的球与该圆台的上、下底面及侧面均相切，则该圆台的体积是",
+   "subject": "数学",
+   "tags": [
+    "圆台",
+    "内切球",
+    "轴截面"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】底数$2>1$，指数$a_{1}a_{n}$须递减。相邻指数之差$a_{1}a_{n+1}-a_{1}a_{n}=a_{1}d<0$，选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "数列的单调性",
+    "指数函数的图像与性质"
+   ],
+   "id": "mock-douyin22-math1-6",
+   "no": "6",
+   "options": [
+    "A. $d<0$",
+    "B. $d>0$",
+    "C. $a_{1}d<0$",
+    "D. $a_{1}d>0$"
+   ],
+   "paperId": "mock-douyin22-math1",
+   "province": "陕西",
+   "score": 5,
+   "source": "2026-2027铁一中高三三模数学试卷（抖音22批）",
+   "stem": "设等差数列$\\{a_{n}\\}$的公差为$d$，若数列$\\{2^{a_{1}a_{n}}\\}$为递减数列，则",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "指数单调性",
+    "数列单调性"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】投影向量为$\\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|^{2}}\\vec{b}=\\frac{1}{3}\\vec{b}$，故$\\vec{a}\\cdot\\vec{b}=\\frac{1}{3}|\\vec{b}|^{2}$。由$|\\vec{a}+\\vec{b}|^{2}=1+|\\vec{b}|^{2}+2\\vec{a}\\cdot\\vec{b}=2$得$\\frac{5}{3}|\\vec{b}|^{2}=1$，$|\\vec{b}|=\\frac{\\sqrt{15}}{5}$，选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "数量积判定垂直与求投影",
+    "数量积的运算律与夹角、模的计算"
+   ],
+   "id": "mock-douyin22-math1-7",
+   "no": "7",
+   "options": [
+    "A. $\\frac{\\sqrt{15}}{5}$",
+    "B. $\\frac{2\\sqrt{3}}{5}$",
+    "C. $\\frac{3}{5}$",
+    "D. $\\frac{1}{5}$"
+   ],
+   "paperId": "mock-douyin22-math1",
+   "province": "陕西",
+   "score": 5,
+   "source": "2026-2027铁一中高三三模数学试卷（抖音22批）",
+   "stem": "已知向量$\\vec{a},\\vec{b}$满足$|\\vec{a}|=1$，$|\\vec{a}+\\vec{b}|=\\sqrt{2}$，且向量$\\vec{a}$在向量$\\vec{b}$上的投影向量为$\\frac{1}{3}\\vec{b}$，则$|\\vec{b}|=$",
+   "subject": "数学",
+   "tags": [
+    "平面向量",
+    "投影向量",
+    "数量积"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】由图，当$x<0$时$f'(x)>f(x)$，当$x>0$时$f'(x)<f(x)$。$G'(x)=\\frac{f'(x)-f(x)}{\\mathrm{e}^{x}}$，故$G(x)$在$(-\\infty,0)$上递增、在$(0,+\\infty)$上递减，最大值为$G(0)=f(0)=1$。又$f(x)>0,f'(x)>0$，$F'(x)=\\mathrm{e}^{x}[f(x)+f'(x)]>0$，$F$单调递增无最值。选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "导数图像与原函数图像的对应",
+    "导数与单调性的关系",
+    "函数的最大值与最小值",
+    "构造函数证明不等式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" width=\"420\" height=\"220\"><line x1=\"30\" y1=\"180\" x2=\"400\" y2=\"180\" stroke=\"black\"/><line x1=\"180\" y1=\"195\" x2=\"180\" y2=\"20\" stroke=\"black\"/><text x=\"405\" y=\"185\" font-size=\"16\">x</text><text x=\"185\" y=\"18\" font-size=\"16\">y</text><text x=\"165\" y=\"200\" font-size=\"16\">O</text><path d=\"M35 178 C90 176 140 140 180 105 C220 78 260 88 300 82 C340 76 370 55 395 35\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><path d=\"M35 172 C90 165 140 112 180 105 C215 100 235 150 265 178 C300 180 350 150 390 125\" fill=\"none\" stroke=\"black\" stroke-width=\"2\" stroke-dasharray=\"7 6\"/><circle cx=\"180\" cy=\"105\" r=\"3\" fill=\"black\"/><text x=\"188\" y=\"100\" font-size=\"14\">(0,1)</text><text x=\"330\" y=\"45\" font-size=\"14\">y=f(x) 实线</text><text x=\"320\" y=\"140\" font-size=\"14\">y=f′(x) 虚线</text></svg>",
+   "id": "mock-douyin22-math1-8",
+   "no": "8",
+   "options": [
+    "A. 函数$F(x)=\\mathrm{e}^{x}f(x)$有最小值为$1$",
+    "B. 函数$F(x)=\\mathrm{e}^{x}f(x)$有最大值为$1$",
+    "C. 函数$G(x)=\\frac{f(x)}{\\mathrm{e}^{x}}$有最小值为$1$",
+    "D. 函数$G(x)=\\frac{f(x)}{\\mathrm{e}^{x}}$有最大值为$1$"
+   ],
+   "paperId": "mock-douyin22-math1",
+   "province": "陕西",
+   "score": 5,
+   "source": "2026-2027铁一中高三三模数学试卷（抖音22批）",
+   "stem": "在同一平面直角坐标系内，函数$y=f(x)$及其导函数$y=f'(x)$的图象如图所示（图中实线为$y=f(x)$，虚线为$y=f'(x)$，两图象均在$x$轴上方），已知两个图象有且仅有一个公共点，其坐标为$(0,1)$，则",
+   "subject": "数学",
+   "tags": [
+    "导数图象",
+    "构造函数",
+    "最值"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】A中$x<0$时表达式为负，错误。B中$c^{2}>0$，两边除以$c^{2}$得$a>b$，正确。C中$a>b$与$-d>-c$相加得$a-d>b-c$，正确。D中令$t=\\sqrt{x^{2}+4}\\geqslant2$，$t+\\frac{1}{t}$在$t\\geqslant2$时递增，最小值为$\\frac{5}{2}$而非$2$（等号需$t=1$，取不到），错误。选BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "不等式的性质体系",
+    "不等式性质的辨析与证明",
+    "基本不等式求最值（“一正、二定、三相等”）"
+   ],
+   "id": "mock-douyin22-math1-9",
+   "no": "9",
+   "options": [
+    "A. $x+\\frac{4}{x}$的最小值是$4$",
+    "B. 如果$ac^{2}>bc^{2}$，那么$a>b$",
+    "C. 如果$a>b,c>d$，那么$a-d>b-c$",
+    "D. $\\sqrt{x^{2}+4}+\\frac{1}{\\sqrt{x^{2}+4}}$的最小值是$2$"
+   ],
+   "paperId": "mock-douyin22-math1",
+   "province": "陕西",
+   "score": 6,
+   "source": "2026-2027铁一中高三三模数学试卷（抖音22批）",
+   "stem": "下列命题中，正确的是",
+   "subject": "数学",
+   "tags": [
+    "不等式性质",
+    "基本不等式",
+    "等号条件"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】$f(x)=\\frac{\\sqrt{3}}{2}\\sin 2x+\\frac{1-\\cos 2x}{2}=\\sin\\left(2x-\\frac{\\pi}{6}\\right)+\\frac{1}{2}$。A：$x\\in\\left(\\frac{\\pi}{3},\\frac{5\\pi}{6}\\right)$时$2x-\\frac{\\pi}{6}\\in\\left(\\frac{\\pi}{2},\\frac{3\\pi}{2}\\right)$，正弦递减，正确。B：最大值$1+\\frac{1}{2}=\\frac{3}{2}$，正确。C：应由$y=\\sin 2x$向右平移$\\frac{\\pi}{12}$再上移$\\frac{1}{2}$，错误。D：$2\\cdot\\frac{\\pi}{12}-\\frac{\\pi}{6}=0$，对称中心为$\\left(\\frac{\\pi}{12},\\frac{1}{2}\\right)$，正确。选ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "半角与辅助角公式（a sin x + b cos x 的化简）",
+    "正弦、余弦函数的单调性与最值",
+    "三角函数的图像变换（平移与伸缩的两种路径）",
+    "函数的对称性（轴对称与中心对称）"
+   ],
+   "id": "mock-douyin22-math1-10",
+   "no": "10",
+   "options": [
+    "A. $f(x)$在区间$\\left(\\frac{\\pi}{3},\\frac{5\\pi}{6}\\right)$上单调递减",
+    "B. $f(x)$的最大值为$\\frac{3}{2}$",
+    "C. $f(x)$的图象可由$y=\\sin 2x$的图象向左平移$\\frac{\\pi}{12}$个单位长度，再向上平移$\\frac{1}{2}$个单位长度得到",
+    "D. $f(x)$的图象关于点$\\left(\\frac{\\pi}{12},\\frac{1}{2}\\right)$成中心对称图形"
+   ],
+   "paperId": "mock-douyin22-math1",
+   "province": "陕西",
+   "score": 6,
+   "source": "2026-2027铁一中高三三模数学试卷（抖音22批）",
+   "stem": "已知函数$f(x)=\\sqrt{3}\\sin x\\cos x+\\sin^{2}x$，则",
+   "subject": "数学",
+   "tags": [
+    "三角函数化简",
+    "单调性",
+    "图象变换",
+    "对称中心"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】令$g(x)=f(x)-1$，则$g(x+y)=g(x)+g(y)$，$x>0$时$g(x)<0$，$g(1)=-3$，且$g$连续。A：$g(0)=0$即$f(0)=1$，正确。$x_{2}>x_{1}$时$g(x_{2})-g(x_{1})=g(x_{2}-x_{1})<0$，故$f$单调递减，B错误。C：最大值在$x=-2$处，$g(-2)=-2g(1)=6$，$f(-2)=7$，正确。D：原不等式化为$g(3x^{2})-g(2x)-g(3x)>6$，即$g(3x^{2}-5x)>g(-2)$，由递减得$3x^{2}-5x<-2$，解得$\\frac{2}{3}<x<1$，正确。选ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "单调性的证明（定义法五步）",
+    "利用单调性比较大小与解不等式",
+    "函数的最大（小）值",
+    "一元二次不等式的标准解法"
+   ],
+   "id": "mock-douyin22-math1-11",
+   "no": "11",
+   "options": [
+    "A. $f(0)=1$",
+    "B. $f(x)$在$\\mathbb{R}$上单调递增",
+    "C. $f(x)$在$[-2,2]$上的最大值是$7$",
+    "D. 不等式$f(3x^{2})-2f(x)>f(3x)+4$的解集为$\\left\\{x | \\frac{2}{3}<x<1\\right\\}$"
+   ],
+   "paperId": "mock-douyin22-math1",
+   "province": "陕西",
+   "score": 6,
+   "source": "2026-2027铁一中高三三模数学试卷（抖音22批）",
+   "stem": "已知连续函数$f(x)$满足：①$\\forall x,y\\in\\mathbb{R}$，则有$f(x+y)=f(x)+f(y)-1$，②当$x>0$时，$f(x)<1$，③$f(1)=-2$，则以下说法中正确的是",
+   "subject": "数学",
+   "tags": [
+    "抽象函数",
+    "函数方程",
+    "单调性",
+    "解不等式"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】$x^{3}$项由$3\\cdot\\mathrm{C}_{5}^{3}x^{3}+x^{2}\\cdot\\mathrm{C}_{5}^{1}x$给出，系数为$3\\times10+5=35$。",
+   "answer": "35",
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "求特定项与特定项的系数"
+   ],
+   "id": "mock-douyin22-math1-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-douyin22-math1",
+   "province": "陕西",
+   "score": 5,
+   "source": "2026-2027铁一中高三三模数学试卷（抖音22批）",
+   "stem": "在$(3+x^{2})(1+x)^{5}$的展开式中，$x^{3}$的系数为______。",
+   "subject": "数学",
+   "tags": [
+    "二项式定理",
+    "展开式系数"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】面积$S=\\frac{1}{2}ac\\sin B=\\frac{1}{2}\\cdot a\\cdot\\frac{\\sqrt{3}}{3}a\\cdot\\frac{1}{2}=\\frac{\\sqrt{3}}{12}a^{2}=\\sqrt{3}$，得$a=2\\sqrt{3}$，$c=2$。由余弦定理$b^{2}=a^{2}+c^{2}-2ac\\cos B=12+4-12=4$，$b=2$。",
+   "answer": "2",
+   "checkpointTags": [
+    "三角形面积公式体系",
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）"
+   ],
+   "id": "mock-douyin22-math1-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin22-math1",
+   "province": "陕西",
+   "score": 5,
+   "source": "2026-2027铁一中高三三模数学试卷（抖音22批）",
+   "stem": "$\\triangle ABC$的内角$A,B,C$的对边分别为$a,b,c$，若$\\frac{c}{a}=\\frac{\\sqrt{3}}{3}$，$B=\\frac{\\pi}{6}$，$\\triangle ABC$的面积为$\\sqrt{3}$，则$b=$______。",
+   "subject": "数学",
+   "tags": [
+    "解三角形",
+    "面积公式",
+    "余弦定理"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】$[\\log_{2}k]=m$（$1\\leqslant m\\leqslant10$）当且仅当$2^{m}\\leqslant k<2^{m+1}$，这样的$k$有$2^{m}$个；$k=1$时值为$0$，$k=2048$时值为$11$。总和为$\\sum_{m=1}^{10}m\\cdot2^{m}+11=18434+11=18445$（其中$\\sum_{m=1}^{10}m\\cdot2^{m}$用错位相减得$18434$）。",
+   "answer": "18445",
+   "checkpointTags": [
+    "对数的概念与常用对数、自然对数",
+    "公式法与分组求和",
+    "错位相减法"
+   ],
+   "id": "mock-douyin22-math1-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-douyin22-math1",
+   "province": "陕西",
+   "score": 5,
+   "source": "2026-2027铁一中高三三模数学试卷（抖音22批）",
+   "stem": "对于任意实数$x$，符号$[x]$表示不超过$x$的最大整数，则$[\\log_{2}1]+[\\log_{2}2]+[\\log_{2}3]+\\cdots+[\\log_{2}2048]$的值为______。",
+   "subject": "数学",
+   "tags": [
+    "取整函数",
+    "对数",
+    "分组求和",
+    "错位相减"
+   ],
+   "type": "填空题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】(1)$n=1$时$a_{1}=S_{1}=2a_{1}-2$，得$a_{1}=2$。$n\\geqslant2$时$a_{n}=S_{n}-S_{n-1}=2a_{n}-2a_{n-1}$，得$a_{n}=2a_{n-1}$。故$\\{a_{n}\\}$是首项$2$、公比$2$的等比数列，$a_{n}=2^{n}$。(2)$\\log_{2}a_{n}=n$，$b_{n}=\\frac{1}{n(n+1)}=\\frac{1}{n}-\\frac{1}{n+1}$，裂项求和得$T_{n}=1-\\frac{1}{n+1}=\\frac{n}{n+1}$。",
+   "answer": "(1)$a_{n}=2^{n}$；(2)$T_{n}=\\frac{n}{n+1}$",
+   "checkpointTags": [
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
+    "等比数列的定义与通项公式",
+    "裂项相消法",
+    "对数的运算性质"
+   ],
+   "id": "mock-douyin22-math1-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin22-math1",
+   "province": "陕西",
+   "score": 13,
+   "source": "2026-2027铁一中高三三模数学试卷（抖音22批）",
+   "stem": "已知数列$\\{a_{n}\\}$的前$n$项和为$S_{n}$，且满足$S_{n}=2a_{n}-2\\ (n\\in\\mathbb{N}^{*})$。(1)求$\\{a_{n}\\}$的通项公式；(2)设$b_{n}=\\frac{1}{\\log_{2}a_{n}\\cdot\\log_{2}a_{n+1}}$，求数列$\\{b_{n}\\}$的前$n$项和$T_{n}$。",
+   "subject": "数学",
+   "tags": [
+    "数列",
+    "等比数列",
+    "裂项相消"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】(1)取$CD$的中点$G$，则$DG=2=AB$且$AB\\parallel DG$，四边形$ABGD$为平行四边形，故$BG\\parallel AD$。$F,G$分别为$SC,CD$的中点，故$FG\\parallel SD$。$BG,FG$相交于$G$，$AD,SD$相交于$D$，所以平面$BFG\\parallel$平面$SAD$，从而$BF\\parallel$平面$SAD$。(2)折叠后仍有$AD\\perp CD$，又$CD\\perp SD$，$AD\\cap SD=D$，故$CD\\perp$平面$SAD$。以$D$为原点建系：$D(0,0,0)$，$A(2,0,0)$，$C(0,4,0)$，$B(2,2,0)$；$\\triangle SAD$为边长$2$的等边三角形且$SD\\perp CD$，取$S(1,0,\\sqrt{3})$，则$F\\left(\\frac{1}{2},2,\\frac{\\sqrt{3}}{2}\\right)$。设平面$BCF$的法向量$\\vec{n}_{1}=(x,y,z)$，由$\\vec{n}_{1}\\cdot\\overrightarrow{BC}=0$，$\\vec{n}_{1}\\cdot\\overrightarrow{BF}=0$得$y=x$，$z=\\sqrt{3}x$，取$\\vec{n}_{1}=(1,1,\\sqrt{3})$。设平面$BDF$的法向量$\\vec{n}_{2}=(x,y,z)$，由$\\vec{n}_{2}\\cdot\\overrightarrow{DB}=0$，$\\vec{n}_{2}\\cdot\\overrightarrow{DF}=0$得$y=-x$，$z=\\sqrt{3}x$，取$\\vec{n}_{2}=(1,-1,\\sqrt{3})$。两平面夹角余弦值为$\\frac{|\\vec{n}_{1}\\cdot\\vec{n}_{2}|}{|\\vec{n}_{1}||\\vec{n}_{2}|}=\\frac{|1-1+3|}{5}=\\frac{3}{5}$。",
+   "answer": "(1)见解析；(2)$\\frac{3}{5}$",
+   "checkpointTags": [
+    "折叠问题",
+    "直线与平面平行的判定定理",
+    "平面与平面平行的判定定理",
+    "直线与平面垂直的判定与性质",
+    "法向量的求法",
+    "二面角的向量求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 260\" width=\"640\" height=\"260\"><g stroke=\"black\" fill=\"none\"><path d=\"M60 130 L130 90 L250 90 L190 170 L130 170 Z\"/><line x1=\"130\" y1=\"90\" x2=\"130\" y2=\"170\"/><path d=\"M380 220 L410 55 L590 150 L470 220 Z\"/><line x1=\"410\" y1=\"55\" x2=\"470\" y2=\"220\"/><line x1=\"500\" y1=\"102\" x2=\"470\" y2=\"220\"/><line x1=\"410\" y1=\"55\" x2=\"425\" y2=\"145\" stroke-dasharray=\"6 5\"/><line x1=\"425\" y1=\"145\" x2=\"590\" y2=\"150\" stroke-dasharray=\"6 5\"/><line x1=\"425\" y1=\"145\" x2=\"380\" y2=\"220\" stroke-dasharray=\"6 5\"/><line x1=\"425\" y1=\"145\" x2=\"470\" y2=\"220\" stroke-dasharray=\"6 5\"/></g><g font-size=\"17\"><text x=\"40\" y=\"135\">E</text><text x=\"125\" y=\"82\">D</text><text x=\"255\" y=\"88\">C</text><text x=\"125\" y=\"192\">A</text><text x=\"188\" y=\"192\">B</text><text x=\"140\" y=\"225\">图（1）</text><text x=\"405\" y=\"45\">S</text><text x=\"505\" y=\"98\">F</text><text x=\"595\" y=\"155\">C</text><text x=\"405\" y=\"140\">D</text><text x=\"365\" y=\"240\">A</text><text x=\"465\" y=\"242\">B</text><text x=\"465\" y=\"255\"></text></g><text x=\"460\" y=\"252\" font-size=\"15\">图（2）</text></svg>",
+   "id": "mock-douyin22-math1-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-douyin22-math1",
+   "province": "陕西",
+   "score": 15,
+   "source": "2026-2027铁一中高三三模数学试卷（抖音22批）",
+   "stem": "在图（1）五边形$ABCDE$中，$\\triangle ADE$是等边三角形，$AB\\parallel DC$，$AD\\perp DC$，$CD=2AB=2AD=4$，将$\\triangle ADE$沿$AD$折起到$\\triangle SAD$的位置，得到如图（2）所示的四棱锥$S-ABCD$，点$F$为$SC$的中点（图（1）中$E$在$AD$左侧，$AB$与$DC$同向，$AD$垂直于$DC$；图（2）中$D$为底面内侧顶点，$SD,AD,BD,CD$为虚线）。(1)证明：$BF\\parallel$平面$SAD$；(2)当$CD\\perp SD$时，求平面$BCF$与平面$BDF$夹角的余弦值。",
+   "subject": "数学",
+   "tags": [
+    "立体几何",
+    "折叠",
+    "线面平行",
+    "二面角",
+    "法向量"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】获奖$80$人（女生$20$人、男生$60$人），不获奖$40$人（女生$20$人、男生$20$人），女生共$40$人。(1)所求概率为$\\frac{40}{120}=\\frac{1}{3}$。(2)分层抽样选$8$人中女生$8\\times\\frac{1}{4}=2$人、男生$6$人。①设事件$M$为“$2$人中有女生”，$N$为“$1$男$1$女”，则$P(M)=1-\\frac{\\mathrm{C}_{6}^{2}}{\\mathrm{C}_{8}^{2}}=\\frac{13}{28}$，$P(N)=\\frac{\\mathrm{C}_{6}^{1}\\mathrm{C}_{2}^{1}}{\\mathrm{C}_{8}^{2}}=\\frac{3}{7}$，故$P(N\\mid M)=\\frac{P(N)}{P(M)}=\\frac{12}{13}$。②$X$可取$0,1,2$，$P(X=0)=\\frac{\\mathrm{C}_{6}^{2}}{\\mathrm{C}_{8}^{2}}=\\frac{15}{28}$，$P(X=1)=\\frac{3}{7}$，$P(X=2)=\\frac{\\mathrm{C}_{2}^{2}}{\\mathrm{C}_{8}^{2}}=\\frac{1}{28}$。分布列为：$X=0,1,2$时概率依次为$\\frac{15}{28},\\frac{3}{7},\\frac{1}{28}$。$E(X)=0\\times\\frac{15}{28}+1\\times\\frac{3}{7}+2\\times\\frac{1}{28}=\\frac{1}{2}$。",
+   "answer": "(1)$\\frac{1}{3}$；(2)①$\\frac{12}{13}$；②分布列见解析，$E(X)=\\frac{1}{2}$",
+   "checkpointTags": [
+    "分层随机抽样",
+    "分层抽样的样本量分配与总体估计",
+    "古典概型的特征与计算公式",
+    "条件概率的概念与计算",
+    "分布列及其性质",
+    "离散型随机变量的均值（期望）",
+    "超几何分布"
+   ],
+   "id": "mock-douyin22-math1-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-douyin22-math1",
+   "province": "陕西",
+   "score": 15,
+   "source": "2026-2027铁一中高三三模数学试卷（抖音22批）",
+   "stem": "某校为了解高三年级$1200$名学生对成语的掌握情况，举行了一次“成语测试”比赛。从中随机抽取$120$名学生，统计结果如下：获奖人数与不获奖人数之比为$2:1$，其中获奖人数中，女生占$\\frac{1}{4}$，不获奖人数中，女生占$\\frac{1}{2}$。(1)现从这$120$名学生中随机抽取$1$名学生，求恰好是女生的概率；(2)对获奖学生采用按性别分层随机抽样的方法选取$8$人，参加赛后经验交流活动。若从这$8$人中随机选取$2$人。①求在$2$人中有女生入选的条件下，恰好选到$1$名男生和$1$名女生的概率；②记$X$为入选的$2$人中的女生人数，求随机变量$X$的分布列及数学期望。",
+   "subject": "数学",
+   "tags": [
+    "概率统计",
+    "分层抽样",
+    "条件概率",
+    "分布列",
+    "数学期望"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】(1)设椭圆方程为$\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1\\ (a>b>0)$，则$b=2\\sqrt{3}$，$\\frac{c}{a}=\\frac{1}{2}$，$a^{2}=b^{2}+c^{2}$，解得$a=4,c=2$，方程为$\\frac{x^{2}}{16}+\\frac{y^{2}}{12}=1$。(2)$x=2$代入得$y=\\pm3$，$P(2,3),Q(2,-3)$，$|PQ|=6$。(i)设$AB$：$y=\\frac{1}{2}x+m$，$A(x_{1},y_{1}),B(x_{2},y_{2})$。联立椭圆得$x^{2}+mx+m^{2}-12=0$，判别式$\\Delta=48-3m^{2}>0$，$|x_{1}-x_{2}|=\\sqrt{48-3m^{2}}$。$A,B$在直线$PQ$两侧，四边形$APBQ$面积$S=\\frac{1}{2}|PQ|\\cdot|x_{1}-x_{2}|=3\\sqrt{48-3m^{2}}$，当$m=0$时最大，为$12\\sqrt{3}$（此时$x_{1},x_{2}=\\pm2\\sqrt{3}$，确在两侧）。(ii)是定值$\\frac{1}{2}$。$A,B$在直线$x=2$两侧，故$AB$不垂直于$x$轴，设$AB$：$y=kx+m$。$\\angle APQ=\\angle BPQ$且$PA,PB$位于竖直线$PQ$两侧，故$PA,PB$关于直线$PQ$对称，其斜率互为相反数：$\\frac{y_{1}-3}{x_{1}-2}+\\frac{y_{2}-3}{x_{2}-2}=0$。联立椭圆得$(3+4k^{2})x^{2}+8kmx+4m^{2}-48=0$，$x_{1}+x_{2}=-\\frac{8km}{3+4k^{2}}$，$x_{1}x_{2}=\\frac{4m^{2}-48}{3+4k^{2}}$。斜率和为零化为$(y_{1}-3)(x_{2}-2)+(y_{2}-3)(x_{1}-2)=0$，代入$y_{i}=kx_{i}+m$及韦达定理，化简得$\\frac{12(2k-1)(2k+m-3)}{3+4k^{2}}=0$。若$2k+m-3=0$，则直线$AB$过$P(2,3)$，$A,B$之一与$P$重合，与$\\angle APQ$有意义矛盾，舍去。故$k=\\frac{1}{2}$，为定值。",
+   "answer": "(1)$\\frac{x^{2}}{16}+\\frac{y^{2}}{12}=1$；(2)(i)$12\\sqrt{3}$；(ii)定值$\\frac{1}{2}$",
+   "checkpointTags": [
+    "椭圆的定义与标准方程",
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "由性质求椭圆方程",
+    "直线与圆锥曲线联立与韦达定理",
+    "弦长与三角形面积问题",
+    "定值问题",
+    "范围与最值问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><ellipse cx=\"260\" cy=\"150\" rx=\"220\" ry=\"105\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><line x1=\"20\" y1=\"150\" x2=\"500\" y2=\"150\" stroke=\"black\"/><line x1=\"260\" y1=\"285\" x2=\"260\" y2=\"15\" stroke=\"black\"/><g stroke=\"black\"><line x1=\"370\" y1=\"62\" x2=\"370\" y2=\"238\"/><line x1=\"110\" y1=\"215\" x2=\"370\" y2=\"62\"/><line x1=\"370\" y1=\"62\" x2=\"455\" y2=\"115\"/><line x1=\"455\" y1=\"115\" x2=\"370\" y2=\"238\"/><line x1=\"110\" y1=\"215\" x2=\"370\" y2=\"238\"/></g><g font-size=\"17\"><text x=\"505\" y=\"155\">x</text><text x=\"266\" y=\"20\">y</text><text x=\"240\" y=\"170\">O</text><text x=\"378\" y=\"58\">P</text><text x=\"378\" y=\"258\">Q</text><text x=\"88\" y=\"232\">A</text><text x=\"462\" y=\"112\">B</text></g></svg>",
+   "id": "mock-douyin22-math1-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-douyin22-math1",
+   "province": "陕西",
+   "score": 17,
+   "source": "2026-2027铁一中高三三模数学试卷（抖音22批）",
+   "stem": "已知椭圆$C$的中心在原点，焦点在$x$轴上，离心率等于$\\frac{1}{2}$，它的一个顶点是$(0,2\\sqrt{3})$。(1)求椭圆$C$的方程；(2)如图所示，直线$x=2$与椭圆相交于$P,Q$两点（$P$在$x$轴上方，$Q$在$x$轴下方），$A,B$是椭圆上位于直线$PQ$两侧的动点（图中$A$在直线$PQ$左侧，$B$在右侧）。(i)若直线$AB$的斜率为$\\frac{1}{2}$，求四边形$APBQ$面积的最大值；(ii)当$A,B$运动时，满足$\\angle APQ=\\angle BPQ$，试问直线$AB$的斜率是否为定值？若是，请求出定值，若不是，请说明理由。",
+   "subject": "数学",
+   "tags": [
+    "椭圆",
+    "直线与椭圆",
+    "面积最值",
+    "斜率定值",
+    "韦达定理"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "【自做参考答案】定义域为$(0,+\\infty)$，$f'(x)=\\frac{2\\ln x}{x}+\\frac{a}{x^{2}}$。(1)$a=\\mathrm{e}$时$f(1)=-\\mathrm{e}$，$f'(1)=\\mathrm{e}$，切线方程为$y+\\mathrm{e}=\\mathrm{e}(x-1)$，即$y=\\mathrm{e}x-2\\mathrm{e}$。(2)(i)$f(x)=0$等价于$a=x(\\ln x)^{2}$。令$g(x)=x(\\ln x)^{2}$，$g'(x)=(\\ln x)^{2}+2\\ln x=\\ln x(\\ln x+2)$。$g$在$(0,\\mathrm{e}^{-2})$上递增、$(\\mathrm{e}^{-2},1)$上递减、$(1,+\\infty)$上递增；$x\\to0^{+}$时$g(x)\\to0$，$g(\\mathrm{e}^{-2})=\\frac{4}{\\mathrm{e}^{2}}$，$g(1)=0$，$x\\to+\\infty$时$g(x)\\to+\\infty$。故直线$y=a$与$y=g(x)$有三个交点当且仅当$0<a<\\frac{4}{\\mathrm{e}^{2}}$，且$x_{1}\\in(0,\\mathrm{e}^{-2})$，$x_{2}\\in(\\mathrm{e}^{-2},1)$，$x_{3}>1$。(ii)记$t_{i}=\\ln x_{i}$，则$a=\\mathrm{e}^{t_{i}}t_{i}^{2}$（$i=1,2,3$），$t_{1}<-2<t_{2}<0<t_{3}$。由$a^{2}=\\mathrm{e}^{t_{1}+t_{2}}(t_{1}t_{2})^{2}$及$t_{1}t_{2}>0$得$t_{1}t_{2}=a\\mathrm{e}^{-\\frac{t_{1}+t_{2}}{2}}$；又$t_{3}^{2}=a\\mathrm{e}^{-t_{3}}$，故$\\frac{t_{1}t_{2}}{t_{3}^{2}}=\\mathrm{e}^{t_{3}-\\frac{t_{1}+t_{2}}{2}}$，只需证$t_{3}-\\frac{t_{1}+t_{2}}{2}>2$。令$u=-t_{1}>2$，$v=-t_{2}\\in(0,2)$，由$\\mathrm{e}^{-u}u^{2}=\\mathrm{e}^{-v}v^{2}$得$u-v=2\\ln\\frac{u}{v}$。对$s>1$有$\\ln s>\\frac{2(s-1)}{s+1}$（令$h(s)=\\ln s-\\frac{2(s-1)}{s+1}$，$h(1)=0$，$h'(s)=\\frac{(s-1)^{2}}{s(s+1)^{2}}>0$），取$s=\\frac{u}{v}$得$u-v>\\frac{4(u-v)}{u+v}$，因$u>v$得$u+v>4$，即$t_{1}+t_{2}<-4$。结合$t_{3}>0$得$t_{3}-\\frac{t_{1}+t_{2}}{2}>2$，从而$\\frac{\\ln x_{1}\\cdot\\ln x_{2}}{(\\ln x_{3})^{2}}>\\mathrm{e}^{2}$。",
+   "answer": "(1)$y=\\mathrm{e}x-2\\mathrm{e}$；(2)(i)$0<a<\\frac{4}{\\mathrm{e}^{2}}$；(ii)见解析",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "切线问题（在点处、过点、公切线）",
+    "导数与单调性的关系",
+    "利用导数研究函数的零点与方程的根",
+    "零点问题含参讨论",
+    "构造函数证明不等式"
+   ],
+   "id": "mock-douyin22-math1-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-douyin22-math1",
+   "province": "陕西",
+   "score": 17,
+   "source": "2026-2027铁一中高三三模数学试卷（抖音22批）",
+   "stem": "已知函数$f(x)=(\\ln x)^{2}-\\frac{a}{x}$。(1)若$a=\\mathrm{e}$，求函数$f(x)$在点$(1,f(1))$处的切线方程；(2)若$f(x)$有三个不同的零点$x_{1},x_{2},x_{3}$，且$x_{1}<x_{2}<x_{3}$，(i)求实数$a$的取值范围；(ii)求证：$\\frac{\\ln x_{1}\\cdot\\ln x_{2}}{(\\ln x_{3})^{2}}>\\mathrm{e}^{2}$。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "切线",
+    "零点",
+    "参数范围",
+    "不等式证明",
+    "隐零点"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

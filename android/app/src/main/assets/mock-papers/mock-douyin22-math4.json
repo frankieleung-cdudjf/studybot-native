@@ -1,0 +1,137 @@
+{
+ "answerNote": "来源图片 148-023.jpg（第1页）、149-023.jpg（第2页）、155-023.jpg（第4页），全卷共4页、缺第3页且无答案；第3页的第15—17题不可见，已跳过不入库。共转录可见完整题16道：第1—8题单选（每题5分）、第9—11题多选（每题6分）、第12—14题填空（每题5分）、第18—19题解答。全部答案为自做参考答案并逐题独立求解复算，analysis 均以“自做参考答案”标注。第18、19题分值因缺第3页无法确认，按解答题常见分布 13+15+15+17+17=77 推定各17分，待原卷核对。第10题C项按教材 $P(\\mu-\\sigma<X<\\mu+\\sigma)\\approx0.683$ 取 0.1585 判对。图依赖题第9题（分布列）、第13题（杨辉三角）、第19题（列联数据表）已重绘 SVG 入 figure 字段。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin22-math4",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "自做参考答案（原卷无答案）：二项分布 $E(X)=np=9p=3$，得 $p=\\frac{1}{3}$。选 A。",
+   "answer": "A",
+   "checkpointTags": [
+    "伯努利试验与二项分布",
+    "二项分布的均值与方差",
+    "离散型随机变量的均值（期望）"
+   ],
+   "id": "MOCK-DOUYIN22-MATH4-01",
+   "no": "1",
+   "options": [
+    "A. $\\frac{1}{3}$",
+    "B. $\\frac{2}{3}$",
+    "C. $\\frac{1}{9}$",
+    "D. $\\frac{2}{9}$"
+   ],
+   "paperId": "mock-douyin22-math4",
+   "province": "全国",
+   "score": 5,
+   "source": "2025-2026学年度高二数学期末复习卷（选修三全册）第1题（抖音22批，缺第3页）",
+   "stem": "设随机变量 $X\\sim B(9,p)$，且 $E(X)=3$，则 $p=$（　）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册",
+    "二项分布",
+    "期望"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "自做参考答案（原卷无答案）：由 $a+\\frac{1}{2}+b=1$ 与 $E(\\xi)=a+2\\times\\frac{1}{2}+3b=2$，解得 $a=b=\\frac{1}{4}$，A 错、B 对。$E(\\eta)=3E(\\xi)+1=7$，C 对。$E(\\xi^2)=\\frac{1}{4}+4\\times\\frac{1}{2}+9\\times\\frac{1}{4}=\\frac{9}{2}$，$D(\\xi)=\\frac{9}{2}-2^2=\\frac{1}{2}$，$D(\\eta)=9D(\\xi)=\\frac{9}{2}$，D 对。选 BCD。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "分布列及其性质",
+    "离散型随机变量的均值（期望）",
+    "均值的性质与实际意义（决策问题）",
+    "离散型随机变量的方差",
+    "方差的性质与计算技巧"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 88\" font-family=\"sans-serif\" font-size=\"15\"><rect x=\"10\" y=\"10\" width=\"60\" height=\"34\" fill=\"#eef2f7\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"40.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#111\">ξ</text><rect x=\"70\" y=\"10\" width=\"60\" height=\"34\" fill=\"#eef2f7\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"100.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#111\">1</text><rect x=\"130\" y=\"10\" width=\"60\" height=\"34\" fill=\"#eef2f7\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"160.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#111\">2</text><rect x=\"190\" y=\"10\" width=\"60\" height=\"34\" fill=\"#eef2f7\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"220.0\" y=\"32.0\" text-anchor=\"middle\" fill=\"#111\">3</text><rect x=\"10\" y=\"44\" width=\"60\" height=\"34\" fill=\"#eef2f7\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"40.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#111\">P</text><rect x=\"70\" y=\"44\" width=\"60\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"100.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#111\">a</text><rect x=\"130\" y=\"44\" width=\"60\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"160.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#111\">1/2</text><rect x=\"190\" y=\"44\" width=\"60\" height=\"34\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"220.0\" y=\"66.0\" text-anchor=\"middle\" fill=\"#111\">b</text></svg>",
+   "id": "MOCK-DOUYIN22-MATH4-09",
+   "no": "9",
+   "options": [
+    "A. $a=\\frac{1}{3}$",
+    "B. $b=\\frac{1}{4}$",
+    "C. $E(\\eta)=7$",
+    "D. $D(\\eta)=\\frac{9}{2}$"
+   ],
+   "paperId": "mock-douyin22-math4",
+   "province": "全国",
+   "score": 6,
+   "source": "2025-2026学年度高二数学期末复习卷（选修三全册）第9题（抖音22批，缺第3页）",
+   "stem": "已知随机变量 $\\eta$ 和 $\\xi$ 满足：$\\eta=3\\xi+1$，且 $E(\\xi)=2$，若 $\\xi$ 的分布列如下表（见图），则下列说法正确的是（　）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册",
+    "分布列",
+    "期望",
+    "方差",
+    "线性变换"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "自做参考答案（原卷无答案）：第 $n$ 行第 3 个数为 $C_n^2$，第 5 个数为 $C_n^4$。$\\frac{C_n^2}{C_n^4}=\\frac{12}{(n-2)(n-3)}=\\frac{3}{5}$，得 $(n-2)(n-3)=20$，解得 $n=7$（$n=0$ 舍去，且须 $n\\geq4$）。",
+   "answer": "7",
+   "checkpointTags": [
+    "组合数的性质",
+    "组合与组合数公式",
+    "二项式系数的性质与最大值"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 220\" font-family=\"sans-serif\" font-size=\"16\"><text x=\"10\" y=\"30\" fill=\"#111\">第0行</text><text x=\"250\" y=\"30\" text-anchor=\"middle\" fill=\"#111\">1</text><text x=\"10\" y=\"62\" fill=\"#111\">第1行</text><text x=\"224\" y=\"62\" text-anchor=\"middle\" fill=\"#111\">1</text><text x=\"276\" y=\"62\" text-anchor=\"middle\" fill=\"#111\">1</text><text x=\"10\" y=\"94\" fill=\"#111\">第2行</text><text x=\"198\" y=\"94\" text-anchor=\"middle\" fill=\"#111\">1</text><text x=\"250\" y=\"94\" text-anchor=\"middle\" fill=\"#111\">2</text><text x=\"302\" y=\"94\" text-anchor=\"middle\" fill=\"#111\">1</text><text x=\"10\" y=\"126\" fill=\"#111\">第3行</text><text x=\"172\" y=\"126\" text-anchor=\"middle\" fill=\"#111\">1</text><text x=\"224\" y=\"126\" text-anchor=\"middle\" fill=\"#111\">3</text><text x=\"276\" y=\"126\" text-anchor=\"middle\" fill=\"#111\">3</text><text x=\"328\" y=\"126\" text-anchor=\"middle\" fill=\"#111\">1</text><text x=\"10\" y=\"158\" fill=\"#111\">第4行</text><text x=\"146\" y=\"158\" text-anchor=\"middle\" fill=\"#111\">1</text><text x=\"198\" y=\"158\" text-anchor=\"middle\" fill=\"#111\">4</text><text x=\"250\" y=\"158\" text-anchor=\"middle\" fill=\"#111\">6</text><text x=\"302\" y=\"158\" text-anchor=\"middle\" fill=\"#111\">4</text><text x=\"354\" y=\"158\" text-anchor=\"middle\" fill=\"#111\">1</text><text x=\"10\" y=\"190\" fill=\"#111\">第5行</text><text x=\"120\" y=\"190\" text-anchor=\"middle\" fill=\"#111\">1</text><text x=\"172\" y=\"190\" text-anchor=\"middle\" fill=\"#111\">5</text><text x=\"224\" y=\"190\" text-anchor=\"middle\" fill=\"#111\">10</text><text x=\"276\" y=\"190\" text-anchor=\"middle\" fill=\"#111\">10</text><text x=\"328\" y=\"190\" text-anchor=\"middle\" fill=\"#111\">5</text><text x=\"380\" y=\"190\" text-anchor=\"middle\" fill=\"#111\">1</text></svg>",
+   "id": "MOCK-DOUYIN22-MATH4-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin22-math4",
+   "province": "全国",
+   "score": 5,
+   "source": "2025-2026学年度高二数学期末复习卷（选修三全册）第13题（抖音22批，缺第3页）",
+   "stem": "如图是一个 5 阶杨辉三角（见图）。若第 $n$ 行中从左到右第 3 个数与第 5 个数的比为 $3:5$，则 $n$ 的值为______。",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册",
+    "杨辉三角",
+    "组合数性质"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "自做参考答案（原卷无答案）：(1) 样本中时长不少于 1 小时人数为 $(42+3+1)+(137+40+27)=250$，占比 $\\frac{250}{580}$，估计总体约 $29000\\times\\frac{250}{580}=12500$ 人。(2) 各组人数依次为 $139,191,179,43,28$，取组中值 $0.25,0.75,1.25,1.75,2.25$，样本平均数 $\\bar{x}=\\frac{0.25\\times139+0.75\\times191+1.25\\times179+1.75\\times43+2.25\\times28}{580}=\\frac{540.25}{580}\\approx0.93$，故估计日均时长约 $0.9$ 小时。(3) 列 $2\\times2$ 列联表：时长在 $[1,2)$ 内优秀 45 人、不优秀 177 人；时长不在 $[1,2)$ 内优秀 50 人、不优秀 308 人。$\\chi^2=\\frac{580\\times(45\\times308-177\\times50)^2}{222\\times358\\times95\\times485}\\approx3.98>3.841$，故有 $95\\%$ 的把握认为学业成绩优秀与日均体育锻炼时长不小于 1 小时且小于 2 小时有关。",
+   "answer": "(1) 约 12500 人；(2) 约 0.9 小时；(3) 有 95% 的把握认为有关",
+   "checkpointTags": [
+    "分类变量与列联表",
+    "χ² 的计算与临界值比较",
+    "独立性检验的基本思想",
+    "独立性检验的规范答题流程",
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "用样本估计总体的数字特征综合题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 128\" font-family=\"sans-serif\" font-size=\"14\"><rect x=\"10\" y=\"10\" width=\"150\" height=\"36\" fill=\"#eef2f7\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"85.0\" y=\"33.0\" text-anchor=\"middle\" fill=\"#111\">学业成绩＼时间范围</text><rect x=\"160\" y=\"10\" width=\"70\" height=\"36\" fill=\"#eef2f7\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"195.0\" y=\"33.0\" text-anchor=\"middle\" fill=\"#111\">[0,0.5)</text><rect x=\"230\" y=\"10\" width=\"70\" height=\"36\" fill=\"#eef2f7\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"265.0\" y=\"33.0\" text-anchor=\"middle\" fill=\"#111\">[0.5,1)</text><rect x=\"300\" y=\"10\" width=\"70\" height=\"36\" fill=\"#eef2f7\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"335.0\" y=\"33.0\" text-anchor=\"middle\" fill=\"#111\">[1,1.5)</text><rect x=\"370\" y=\"10\" width=\"70\" height=\"36\" fill=\"#eef2f7\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"405.0\" y=\"33.0\" text-anchor=\"middle\" fill=\"#111\">[1.5,2)</text><rect x=\"440\" y=\"10\" width=\"70\" height=\"36\" fill=\"#eef2f7\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"475.0\" y=\"33.0\" text-anchor=\"middle\" fill=\"#111\">[2,2.5)</text><rect x=\"10\" y=\"46\" width=\"150\" height=\"36\" fill=\"#eef2f7\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"85.0\" y=\"69.0\" text-anchor=\"middle\" fill=\"#111\">优秀</text><rect x=\"160\" y=\"46\" width=\"70\" height=\"36\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"195.0\" y=\"69.0\" text-anchor=\"middle\" fill=\"#111\">5</text><rect x=\"230\" y=\"46\" width=\"70\" height=\"36\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"265.0\" y=\"69.0\" text-anchor=\"middle\" fill=\"#111\">44</text><rect x=\"300\" y=\"46\" width=\"70\" height=\"36\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"335.0\" y=\"69.0\" text-anchor=\"middle\" fill=\"#111\">42</text><rect x=\"370\" y=\"46\" width=\"70\" height=\"36\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"405.0\" y=\"69.0\" text-anchor=\"middle\" fill=\"#111\">3</text><rect x=\"440\" y=\"46\" width=\"70\" height=\"36\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"475.0\" y=\"69.0\" text-anchor=\"middle\" fill=\"#111\">1</text><rect x=\"10\" y=\"82\" width=\"150\" height=\"36\" fill=\"#eef2f7\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"85.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#111\">不优秀</text><rect x=\"160\" y=\"82\" width=\"70\" height=\"36\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"195.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#111\">134</text><rect x=\"230\" y=\"82\" width=\"70\" height=\"36\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"265.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#111\">147</text><rect x=\"300\" y=\"82\" width=\"70\" height=\"36\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"335.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#111\">137</text><rect x=\"370\" y=\"82\" width=\"70\" height=\"36\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"405.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#111\">40</text><rect x=\"440\" y=\"82\" width=\"70\" height=\"36\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><text x=\"475.0\" y=\"105.0\" text-anchor=\"middle\" fill=\"#111\">27</text></svg>",
+   "id": "MOCK-DOUYIN22-MATH4-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-douyin22-math4",
+   "province": "全国",
+   "score": 17,
+   "source": "2025-2026学年度高二数学期末复习卷（选修三全册）第19题（抖音22批，缺第3页）",
+   "stem": "为了解某地初中学生体育锻炼时长与学业成绩的关系，从该地区 29000 名学生中抽取 580 人，得到日均体育锻炼时长与学业成绩的数据如下表所示（见图，单位：小时）。(1) 该地区 29000 名学生中体育锻炼时长不少于 1 小时人数约为多少？(2) 估计该地区初中学生日均体育锻炼的时长（精确到 0.1）；(3) 是否有 $95\\%$ 的把握认为学业成绩优秀与日均体育锻炼时长不小于 1 小时且小于 2 小时有关？（附：$\\chi^2=\\frac{n(ad-bc)^2}{(a+b)(c+d)(a+c)(b+d)}$，其中 $n=a+b+c+d$，$P(\\chi^2\\geq3.841)\\approx0.05$。）",
+   "subject": "数学",
+   "tags": [
+    "选择性必修第三册",
+    "列联表",
+    "独立性检验",
+    "卡方",
+    "样本平均数",
+    "用样本估计总体"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

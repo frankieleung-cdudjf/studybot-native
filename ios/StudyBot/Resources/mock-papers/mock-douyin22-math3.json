@@ -1,0 +1,649 @@
+{
+ "answerNote": "抖音22批数学3残页两图（145-025.jpg为第1-2页、124-025.jpg为第3-4页）实为2022～2023年度下学年高一年级第三次联考数学整卷（人教A版必修第二册），第1-22题全部完整可见；无原答案，逐题独立求解入库22题，无截断/不一致跳过。图依赖题（3、8、11、12、18、19、21）重绘SVG。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin22-math3",
+  "province": "全国",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2023
+ },
+ "questions": [
+  {
+   "analysis": "女员工占比为$\\frac{16}{8+16}=\\frac{2}{3}$，应抽取$6\\times\\frac{2}{3}=4$人。选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "分层随机抽样",
+    "分层抽样的样本量分配与总体估计"
+   ],
+   "id": "MOCK-DOUYIN22-MATH3-01",
+   "no": "1",
+   "options": [
+    "A. 4",
+    "B. 3",
+    "C. 2",
+    "D. 1"
+   ],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "六一儿童节，某商场计划从8位男员工、16位女员工中选调6人加强前台服务工作，若按照性别进行分层随机抽样，则应抽取的女员工人数为",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第九章 统计",
+    "分层抽样",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "面积$=\\frac{1}{2}|AB||AC|\\sin A$，数量积$=|AB||AC|\\cos A$，故$\\frac{1}{2}\\sin A=\\cos A$，$\\tan A=2$。选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "向量的数量积的概念与几何意义",
+    "三角形面积公式体系",
+    "数量积的运算律与夹角、模的计算"
+   ],
+   "id": "MOCK-DOUYIN22-MATH3-02",
+   "no": "2",
+   "options": [
+    "A. 1",
+    "B. 2",
+    "C. $\\sqrt{2}$",
+    "D. $\\frac{1}{2}$"
+   ],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "若$\\triangle ABC$的面积等于$\\overrightarrow{AB}\\cdot\\overrightarrow{AC}$，则$\\tan A=$",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第六章 平面向量",
+    "数量积",
+    "三角形面积",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "斜二测画法中平行于$x$轴的长度不变、平行于$y$轴的长度减半，故$A'B'=2,A'D'=\\frac{3}{2}$，周长$=2\\times(2+\\frac{3}{2})=7$。选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "斜二测画法",
+    "直观图与原图面积的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"60\" y1=\"200\" x2=\"330\" y2=\"200\"/><line x1=\"90\" y1=\"220\" x2=\"90\" y2=\"30\"/><polygon points=\"90,200 240,200 240,70 90,70\" fill=\"none\"/><text x=\"70\" y=\"218\" fill=\"#222\" stroke=\"none\">A(O)</text><text x=\"235\" y=\"218\" fill=\"#222\" stroke=\"none\">B</text><text x=\"245\" y=\"75\" fill=\"#222\" stroke=\"none\">C</text><text x=\"65\" y=\"75\" fill=\"#222\" stroke=\"none\">D</text><text x=\"335\" y=\"205\" fill=\"#222\" stroke=\"none\">x</text><text x=\"95\" y=\"35\" fill=\"#222\" stroke=\"none\">y</text></svg>",
+   "id": "MOCK-DOUYIN22-MATH3-03",
+   "no": "3",
+   "options": [
+    "A. 10",
+    "B. 8",
+    "C. 7",
+    "D. 5"
+   ],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "如图，在矩形$ABCD$中，$AB=2,AD=3$，用斜二测画法画出的水平放置的矩形$ABCD$的直观图为四边形$A'B'C'D'$，则四边形$A'B'C'D'$的周长为",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "斜二测画法",
+    "直观图",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "“都中奖”的对立面是“不都中奖”，即至多有一人中奖（含恰一人与都没中奖）。选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "互斥事件与对立事件",
+    "随机事件的关系与运算"
+   ],
+   "id": "MOCK-DOUYIN22-MATH3-04",
+   "no": "4",
+   "options": [
+    "A. 甲、乙恰有一人中奖",
+    "B. 甲、乙都没中奖",
+    "C. 甲、乙至少有一人中奖",
+    "D. 甲、乙至多有一人中奖"
+   ],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "某饮料生产企业推出了一种有一定几率中奖的新饮料。甲、乙两名同学都购买了这种饮料，设事件$A$为“甲、乙都中奖”，则与$A$互为对立事件的是",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第十章 概率",
+    "对立事件",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "A中$m,n$还可相交或异面；B中应$m\\parallel n$；C中$m$与$\\beta$关系不确定；D中由$n\\perp\\alpha,m\\parallel n$得$m\\perp\\alpha$，再由$\\alpha\\parallel\\beta$得$m\\perp\\beta$。选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "直线与平面、平面与平面的位置关系",
+    "平面与平面平行的性质定理",
+    "直线与平面垂直的判定与性质"
+   ],
+   "id": "MOCK-DOUYIN22-MATH3-05",
+   "no": "5",
+   "options": [
+    "A. 若$m\\parallel\\alpha,n\\parallel\\beta,\\alpha\\parallel\\beta$，则$m\\parallel n$",
+    "B. 若$m\\perp\\alpha,n\\perp\\beta,\\alpha\\parallel\\beta$，则$m\\perp n$",
+    "C. 若$n\\parallel\\alpha,m\\perp n,\\alpha\\perp\\beta$，则$m\\parallel\\beta$",
+    "D. 若$n\\perp\\alpha,m\\parallel n,\\alpha\\parallel\\beta$，则$m\\perp\\beta$"
+   ],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "关于空间中两条不同的直线$m,n$与两个不同的平面$\\alpha,\\beta$，下列说法正确的是",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "空间线面关系",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "以$O$为原点记位置向量$a,b,c$，则$\\overrightarrow{ED}=\\frac{a-b}{2},\\overrightarrow{EO}=-\\frac{b+c}{2}$，和为$\\frac{a-c-2b}{2}$，模为$\\frac{1}{2}\\times2=1$。选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "向量的加法与减法（三角形法则、平行四边形法则）",
+    "向量的数乘运算",
+    "平面向量基本定理与基底"
+   ],
+   "id": "MOCK-DOUYIN22-MATH3-06",
+   "no": "6",
+   "options": [
+    "A. $\\frac{1}{2}$",
+    "B. 1",
+    "C. $\\frac{3}{2}$",
+    "D. 2"
+   ],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "已知点$O$在$\\triangle ABC$的内部，$D,E$分别为边$AC,BC$的中点，且$|\\overrightarrow{OA}-\\overrightarrow{OC}-2\\overrightarrow{OB}|=2$，则$|\\overrightarrow{ED}+\\overrightarrow{EO}|=$",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第六章 平面向量",
+    "中点向量",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "$A=\\{1,2,3,4,5\\}$，$(a,b)$共25组。反面为有实根（$a\\ge2b$）且$|a-b|\\ge3$：$b=1$时$a=4,5$；$b=2$时$a=5$，共3组。故概率$=\\frac{25-3}{25}=\\frac{22}{25}$。选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "古典概型的特征与计算公式",
+    "一元二次不等式的标准解法",
+    "概率的基本性质"
+   ],
+   "id": "MOCK-DOUYIN22-MATH3-07",
+   "no": "7",
+   "options": [
+    "A. $\\frac{3}{5}$",
+    "B. $\\frac{4}{5}$",
+    "C. $\\frac{22}{25}$",
+    "D. $\\frac{23}{25}$"
+   ],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "已知集合$A=\\{x\\in\\mathbf{Z}\\mid x^2-6x+5\\le0\\}$，且$a\\in A,b\\in A$，则关于$x$的方程$x^2+ax+b^2=0$无实数根或$|a-b|<3$的概率为",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第十章 概率",
+    "古典概型",
+    "一元二次方程",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "设$AB=h$。由仰角得$BC=h$，$BD=\\frac{h}{\\tan26^\\circ}=h\\tan64^\\circ=2h$。在$\\triangle BCD$中由余弦定理$4h^2=h^2+66^2-2\\cdot h\\cdot66\\cdot\\frac{1}{4}$，即$h^2+11h-1452=0$，解得$h=33$（负根舍）。选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "测量问题（距离、高度、角度建模）",
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"190\"/><line x1=\"180\" y1=\"190\" x2=\"70\" y2=\"150\" stroke-dasharray=\"5 4\"/><line x1=\"180\" y1=\"190\" x2=\"270\" y2=\"210\"/><line x1=\"70\" y1=\"150\" x2=\"270\" y2=\"210\"/><line x1=\"180\" y1=\"30\" x2=\"70\" y2=\"150\"/><line x1=\"180\" y1=\"30\" x2=\"270\" y2=\"210\"/><text x=\"172\" y=\"25\" fill=\"#222\" stroke=\"none\">A</text><text x=\"185\" y=\"195\" fill=\"#222\" stroke=\"none\">B</text><text x=\"52\" y=\"155\" fill=\"#222\" stroke=\"none\">C</text><text x=\"275\" y=\"215\" fill=\"#222\" stroke=\"none\">D</text></svg>",
+   "id": "MOCK-DOUYIN22-MATH3-08",
+   "no": "8",
+   "options": [
+    "A. 44 m",
+    "B. 33 m",
+    "C. 40 m",
+    "D. 30 m"
+   ],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "洛阳九龙鼎位于河南省洛阳市老城区中州东路与金业路交叉口，是一个九龙鼎花岗岩雕塑，代表东周、东汉、魏、西晋、北魏、隋、唐、后梁、后唐9个朝代在这里建都，是洛阳的一座标志性建筑。九条龙盘旋的大石柱的顶端，端放着一座按$1:1$比例仿制的中国青铜时代的象征——西周兽面纹方鼎，汉白玉护栏两侧分别镶嵌着两幅《太极河图》。如图，为了测量九龙鼎的高度，选取了与该鼎底$B$在同一平面内的两个测量基点$C$与$D$，现测得$\\angle BCD=75.52^\\circ,CD=66\\ \\text{m}$，在$C$点测得九龙鼎顶端$A$的仰角为$45^\\circ$，在$D$点测得九龙鼎顶端$A$的仰角为$26^\\circ$，则九龙鼎的高度$AB=$（参考数据：取$\\tan64^\\circ=2,\\cos75.52^\\circ=\\frac{1}{4}$）",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "解三角形",
+    "测量高度",
+    "单选题"
+   ],
+   "type": "单选",
+   "year": 2023
+  },
+  {
+   "analysis": "$z=\\frac{9-i}{1+i}=\\frac{(9-i)(1-i)}{2}=4-5i$。虚部为$-5$，A错；$z-4=-5i$为纯虚数，B对；$z^2+40i=-9-40i+40i=-9$为实数，C对；对应点$(4,-5)$在第四象限，D错。选BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "复数的代数形式与分类",
+    "复平面与复数的点表示"
+   ],
+   "id": "MOCK-DOUYIN22-MATH3-09",
+   "no": "9",
+   "options": [
+    "A. $z$的虚部为5",
+    "B. $z-4$为纯虚数",
+    "C. $z^2+40i$为实数",
+    "D. $z$在复平面内对应的点位于第二象限"
+   ],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "若$(1+i)z=9-i$，则",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第七章 复数",
+    "复数运算",
+    "多选题"
+   ],
+   "type": "多选",
+   "year": 2023
+  },
+  {
+   "analysis": "两式平方相减得$4\\boldsymbol{a}\\cdot\\boldsymbol{b}=0$，A对；相加得$2(|\\boldsymbol{a}|^2+|\\boldsymbol{b}|^2)=6$，$|\\boldsymbol{b}|=1$，B对；$(\\boldsymbol{a}+\\boldsymbol{b})\\cdot(\\boldsymbol{a}-\\boldsymbol{b})=|\\boldsymbol{a}|^2-|\\boldsymbol{b}|^2=1\\ne0$，C错；$\\boldsymbol{b}\\cdot(\\boldsymbol{a}-\\boldsymbol{b})=-|\\boldsymbol{b}|^2=-1$，D对。选ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "数量积的运算律与夹角、模的计算",
+    "数量积判定垂直与求投影"
+   ],
+   "id": "MOCK-DOUYIN22-MATH3-10",
+   "no": "10",
+   "options": [
+    "A. $\\boldsymbol{a}\\perp\\boldsymbol{b}$",
+    "B. $|\\boldsymbol{b}|=1$",
+    "C. $(\\boldsymbol{a}+\\boldsymbol{b})\\perp(\\boldsymbol{a}-\\boldsymbol{b})$",
+    "D. $\\boldsymbol{b}\\cdot(\\boldsymbol{a}-\\boldsymbol{b})=-1$"
+   ],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "若向量$\\boldsymbol{a},\\boldsymbol{b}$满足$|\\boldsymbol{a}+\\boldsymbol{b}|=|\\boldsymbol{a}-\\boldsymbol{b}|=\\sqrt{3},|\\boldsymbol{a}|=\\sqrt{2}$，则",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第六章 平面向量",
+    "数量积",
+    "模",
+    "多选题"
+   ],
+   "type": "多选",
+   "year": 2023
+  },
+  {
+   "analysis": "业务量507.1、635.2、833.6、1083.0、1105.8逐年增长，A对。年增长速度排序为2.1%、25.3%、26.6%、29.9%、31.2%：40%分位数为第2、3个数的平均数$\\frac{25.3+26.6}{2}\\%=25.95\\%$，B错；45%分位数取第3个数26.6%，C对；2017年业务量$=\\frac{507.1}{1.266}\\approx400.6$亿件$>400$亿件，D错。选AC。",
+   "answer": "AC",
+   "checkpointTags": [
+    "其他统计图表（条形图、折线图、扇形图、茎叶图）",
+    "百分位数的概念与求法",
+    "多种统计图表的综合辨析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 230\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"50\" y1=\"200\" x2=\"390\" y2=\"200\"/><line x1=\"50\" y1=\"200\" x2=\"50\" y2=\"20\"/><line x1=\"390\" y1=\"200\" x2=\"390\" y2=\"20\"/><rect x=\"70\" y=\"138\" width=\"38\" height=\"62\" fill=\"#ddd\"/><text x=\"68\" y=\"133.42357142857142\" fill=\"#222\" stroke=\"none\">507.1</text><text x=\"72\" y=\"218\" fill=\"#222\" stroke=\"none\">2018</text><rect x=\"135\" y=\"123\" width=\"38\" height=\"77\" fill=\"#ddd\"/><text x=\"133\" y=\"117.86857142857143\" fill=\"#222\" stroke=\"none\">635.2</text><text x=\"137\" y=\"218\" fill=\"#222\" stroke=\"none\">2019</text><rect x=\"200\" y=\"99\" width=\"38\" height=\"101\" fill=\"#ddd\"/><text x=\"198\" y=\"93.77714285714286\" fill=\"#222\" stroke=\"none\">833.6</text><text x=\"202\" y=\"218\" fill=\"#222\" stroke=\"none\">2020</text><rect x=\"265\" y=\"68\" width=\"38\" height=\"132\" fill=\"#ddd\"/><text x=\"263\" y=\"63.49285714285713\" fill=\"#222\" stroke=\"none\">1083.0</text><text x=\"267\" y=\"218\" fill=\"#222\" stroke=\"none\">2021</text><rect x=\"330\" y=\"66\" width=\"38\" height=\"134\" fill=\"#ddd\"/><text x=\"328\" y=\"60.72428571428571\" fill=\"#222\" stroke=\"none\">1105.8</text><text x=\"332\" y=\"218\" fill=\"#222\" stroke=\"none\">2022</text><line x1=\"89\" y1=\"154.78\" x2=\"154\" y2=\"156.99\"/><line x1=\"154\" y1=\"156.99\" x2=\"219\" y2=\"146.96\"/><line x1=\"219\" y1=\"146.96\" x2=\"284\" y2=\"149.17000000000002\"/><line x1=\"284\" y1=\"149.17000000000002\" x2=\"349\" y2=\"196.43\"/><circle cx=\"89\" cy=\"155\" r=\"3\" fill=\"#222\"/><text x=\"81\" y=\"172.78\" fill=\"#222\" stroke=\"none\">26.6</text><circle cx=\"154\" cy=\"157\" r=\"3\" fill=\"#222\"/><text x=\"146\" y=\"174.99\" fill=\"#222\" stroke=\"none\">25.3</text><circle cx=\"219\" cy=\"147\" r=\"3\" fill=\"#222\"/><text x=\"211\" y=\"164.96\" fill=\"#222\" stroke=\"none\">31.2</text><circle cx=\"284\" cy=\"149\" r=\"3\" fill=\"#222\"/><text x=\"276\" y=\"167.17000000000002\" fill=\"#222\" stroke=\"none\">29.9</text><circle cx=\"349\" cy=\"196\" r=\"3\" fill=\"#222\"/><text x=\"341\" y=\"214.43\" fill=\"#222\" stroke=\"none\">2.1</text><text x=\"10\" y=\"25\" fill=\"#222\" stroke=\"none\">亿件</text><text x=\"392\" y=\"25\" fill=\"#222\" stroke=\"none\">%</text><text x=\"120\" y=\"15\" fill=\"#222\" stroke=\"none\">2018-2022年全国快递业务量及其年增长速度</text></svg>",
+   "id": "MOCK-DOUYIN22-MATH3-11",
+   "no": "11",
+   "options": [
+    "A. 2018年至2022年全国快递业务量逐年增长",
+    "B. 2018年至2022年全国快递业务量的年增长速度的40%分位数为28.25%",
+    "C. 2018年至2022年全国快递业务量的年增长速度的45%分位数为26.6%",
+    "D. 2017年全国快递业务量小于400亿件"
+   ],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "2018年至2022年全国快递业务量及其年增长速度如图所示，则",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第九章 统计",
+    "统计图",
+    "百分位数",
+    "多选题"
+   ],
+   "type": "多选",
+   "year": 2023
+  },
+  {
+   "analysis": "建系$A(0,0,0),B(2,0,0),C(2,2,0),D(0,2,0),A_1(0,0,2),B_1(2,0,2),C_1(2,2,2),P(0,0,t),0\\le t\\le2$。A：以$\\triangle B_1BC_1$为底（面积2）、$P$到平面$BB_1C_1C$的距离为2，得$V=\\frac{1}{3}\\times2\\times2=\\frac{4}{3}$，与$t$无关，对。B：$P$为$AA_1$中点，$\\overrightarrow{PC_1}=(2,2,1)$，与平面$BB_1C_1C$（法向$(1,0,0)$）所成角正弦$=\\frac{2}{3}$，正切$=\\frac{2}{\\sqrt{5}}$，错。C：$\\cos\\angle(PB,AC)=\\frac{\\sqrt{2}}{\\sqrt{4+t^2}}\\in[\\frac{1}{2},\\frac{\\sqrt{2}}{2}]$，含$\\frac{5}{8}$，对。D：$BP=DP=\\sqrt{4+t^2},PC_1=\\sqrt{8+(2-t)^2}$，由闵可夫斯基不等式$\\sqrt{4+t^2}+\\sqrt{8+(2-t)^2}\\ge\\sqrt{(2+2\\sqrt{2})^2+2^2}$，等号在$t=\\frac{2}{\\sqrt{2}+1}$时成立，故$(2BP+2PC_1)^2$最小值$=4(16+8\\sqrt{2})=64+32\\sqrt{2}$，对。选ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "立体几何中的动态与最值问题",
+    "空间中直线与直线的位置关系（异面直线）",
+    "数量积的坐标表示与夹角、距离"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"90\" y1=\"190\" x2=\"230\" y2=\"190\"/><line x1=\"230\" y1=\"190\" x2=\"280\" y2=\"140\"/><line x1=\"280\" y1=\"140\" x2=\"140\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"140\" y1=\"140\" x2=\"90\" y2=\"190\" stroke-dasharray=\"5 4\"/><line x1=\"90\" y1=\"190\" x2=\"90\" y2=\"80\"/><line x1=\"230\" y1=\"190\" x2=\"230\" y2=\"80\"/><line x1=\"280\" y1=\"140\" x2=\"280\" y2=\"30\"/><line x1=\"140\" y1=\"140\" x2=\"140\" y2=\"30\"/><line x1=\"90\" y1=\"80\" x2=\"230\" y2=\"80\"/><line x1=\"230\" y1=\"80\" x2=\"280\" y2=\"30\"/><line x1=\"280\" y1=\"30\" x2=\"140\" y2=\"30\"/><line x1=\"140\" y1=\"30\" x2=\"90\" y2=\"80\"/><line x1=\"90\" y1=\"135\" x2=\"230\" y2=\"190\"/><line x1=\"90\" y1=\"135\" x2=\"280\" y2=\"30\"/><line x1=\"230\" y1=\"190\" x2=\"280\" y2=\"30\"/><line x1=\"230\" y1=\"80\" x2=\"280\" y2=\"140\"/><text x=\"72\" y=\"195\" fill=\"#222\" stroke=\"none\">A</text><text x=\"235\" y=\"195\" fill=\"#222\" stroke=\"none\">B</text><text x=\"285\" y=\"145\" fill=\"#222\" stroke=\"none\">C</text><text x=\"125\" y=\"145\" fill=\"#222\" stroke=\"none\">D</text><text x=\"68\" y=\"85\" fill=\"#222\" stroke=\"none\">A₁</text><text x=\"235\" y=\"85\" fill=\"#222\" stroke=\"none\">B₁</text><text x=\"285\" y=\"35\" fill=\"#222\" stroke=\"none\">C₁</text><text x=\"125\" y=\"35\" fill=\"#222\" stroke=\"none\">D₁</text><text x=\"72\" y=\"140\" fill=\"#222\" stroke=\"none\">P</text></svg>",
+   "id": "MOCK-DOUYIN22-MATH3-12",
+   "no": "12",
+   "options": [
+    "A. 三棱锥$B_1-PBC_1$的体积为定值$\\frac{4}{3}$",
+    "B. 当$\\overrightarrow{A_1P}=\\overrightarrow{PA}$时，直线$PC_1$与平面$BB_1C_1C$所成角的正切值为$\\frac{\\sqrt{5}}{2}$",
+    "C. 直线$PB$与直线$AC$所成角的余弦值可能为$\\frac{5}{8}$",
+    "D. $(BP+DP+2PC_1)^2$的最小值为$64+32\\sqrt{2}$"
+   ],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "如图，在正方体$ABCD-A_1B_1C_1D_1$中，$AB=2$，点$P$为线段$AA_1$上的一动点，则",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "正方体",
+    "动点",
+    "多选题"
+   ],
+   "type": "多选",
+   "year": 2023
+  },
+  {
+   "analysis": "设$z=x+yi(x,y\\in\\mathbf{R})$，则$3x-yi=6-2i$，得$x=2,y=2$，$z=2+2i$，$|i+z|=|2+3i|=\\sqrt{13}$。",
+   "answer": "$\\sqrt{13}$",
+   "checkpointTags": [
+    "共轭复数及其性质",
+    "复数的模",
+    "复数相等的充要条件"
+   ],
+   "id": "MOCK-DOUYIN22-MATH3-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "已知$z+2\\bar{z}=6-2i$，则$|i+z|=$________。",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第七章 复数",
+    "共轭复数",
+    "模",
+    "填空题"
+   ],
+   "type": "填空",
+   "year": 2023
+  },
+  {
+   "analysis": "极差为6要求$1\\le m\\le7$；平均数$\\frac{21+m}{6}<4$得$m<3$。故$1\\le m<3$，如$m=2$。",
+   "answer": "2（满足$1\\le m<3$的任意数均可，如2）",
+   "checkpointTags": [
+    "极差、方差与标准差",
+    "众数、中位数、平均数"
+   ],
+   "id": "MOCK-DOUYIN22-MATH3-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "已知数据$1,3,4,m,6,7$的极差为6，平均数小于4，请写出一个满足条件的$m$的值：________。",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第九章 统计",
+    "极差",
+    "平均数",
+    "填空题"
+   ],
+   "type": "填空",
+   "year": 2023
+  },
+  {
+   "analysis": "由正弦定理$c\\sin B=b\\sin C=b\\cdot\\frac{\\sqrt{3}}{2}=2\\sqrt{3}$，得$b=4$。由余弦定理$c^2=36+16-2\\times6\\times4\\times\\frac{1}{2}=28$，$c=2\\sqrt{7}$。",
+   "answer": "$b=4$，$c=2\\sqrt{7}$",
+   "checkpointTags": [
+    "正弦定理",
+    "余弦定理及其推论",
+    "用正、余弦定理解三角形（已知类型与解的个数）"
+   ],
+   "id": "MOCK-DOUYIN22-MATH3-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "$\\triangle ABC$的内角$A,B,C$的对边分别为$a,b,c,a=6,C=\\frac{\\pi}{3},c\\sin B=2\\sqrt{3}$，则$b=$________，$c=$________。（本题第一空2分，第二空3分）",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "正弦定理",
+    "余弦定理",
+    "填空题"
+   ],
+   "type": "填空",
+   "year": 2023
+  },
+  {
+   "analysis": "建系$A(0,0,0),B(2,0,0),C(2,2,0),M(0,0,\\sqrt{2}),N(1,2,2\\sqrt{2})$。设外接球球心$(x,y,z)$，由到$B,C$等距得$y=1$；到$B,M$等距得$2x-\\sqrt{2}z=1$；到$B,N$等距得$2x=4\\sqrt{2}z-5$。解得球心$(\\frac{3}{2},1,\\sqrt{2})$，$R^2=\\frac{1}{4}+1+2=\\frac{13}{4}$，表面积$4\\pi R^2=13\\pi$。",
+   "answer": "$13\\pi$",
+   "checkpointTags": [
+    "外接球与内切球问题",
+    "球的表面积与体积",
+    "空间直角坐标系与点的坐标"
+   ],
+   "id": "MOCK-DOUYIN22-MATH3-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 5,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "在正四棱柱$ABCD-A_1B_1C_1D_1$中，$AB=2,AA_1=2\\sqrt{2},M,N$分别为$AA_1$和$C_1D_1$的中点，则三棱锥$B-MNC$外接球的表面积为________。",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "正四棱柱",
+    "外接球",
+    "填空题"
+   ],
+   "type": "填空",
+   "year": 2023
+  },
+  {
+   "analysis": "$y=(x-2)^2+1$，故$B(2,1)$，$C(-2,-1)$。(1)$AC$中点为$(\\frac{-1-2}{2},\\frac{0-1}{2})=(-\\frac{3}{2},-\\frac{1}{2})$。(2)$\\overrightarrow{AB}=(3,1),\\overrightarrow{AC}=(-1,-1)$，投影向量$=\\frac{\\overrightarrow{AB}\\cdot\\overrightarrow{AC}}{|\\overrightarrow{AC}|^2}\\overrightarrow{AC}=\\frac{-4}{2}(-1,-1)=(2,2)$。",
+   "answer": "(1)$(-\\frac{3}{2},-\\frac{1}{2})$；(2)$(2,2)$",
+   "checkpointTags": [
+    "数量积判定垂直与求投影",
+    "向量的坐标表示与坐标运算",
+    "二次函数的图像与性质（一元二次型）"
+   ],
+   "id": "MOCK-DOUYIN22-MATH3-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 10,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "已知$A(-1,0),B$为抛物线$y=x^2-4x+5$的顶点，点$C$与$B$关于原点对称。\n(1)求线段$AC$的中点坐标；\n(2)求向量$\\overrightarrow{AB}$在$\\overrightarrow{AC}$上的投影向量的坐标。",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第六章 平面向量",
+    "投影向量",
+    "中点坐标",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2023
+  },
+  {
+   "analysis": "(1)$AB=AD=\\sqrt{2},EC=\\frac{1}{2}CD=\\sqrt{2}$且$AB\\parallel EC$，故$ABCE$为平行四边形，$BC\\parallel AE$。$AE\\subset$平面$PAE$，$BC⊄$平面$PAE$，故$BC\\parallel$平面$PAE$。(2)取$AE$中点$H$，连$PH,BH$。翻折后$PA=PE=\\sqrt{2}$，故$PH\\perp AE$；$\\triangle ABE$中$AB=BE=\\sqrt{2},\\angle ABE=90^\\circ$，$H$为斜边$AE$中点，故$BH\\perp AE$。于是$\\angle PHB$为二面角$P-AE-C$的平面角。$AE=2$，$PH=\\sqrt{PA^2-AH^2}=1$，$BH=\\frac{1}{2}AE=1$，又$PB=\\sqrt{3}$，由余弦定理$\\cos\\angle PHB=\\frac{1+1-3}{2}=-\\frac{1}{2}$，故平面角为$120^\\circ$。",
+   "answer": "(1)见解析；(2)平面角为$\\angle PHB$（$H$为$AE$中点），大小$120^\\circ$",
+   "checkpointTags": [
+    "直线与平面平行的判定定理",
+    "二面角的概念与作法初步",
+    "立体图形的展开图与折叠还原",
+    "余弦定理及其推论"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><polygon points=\"40,180 120,180 200,70 40,70\" fill=\"none\"/><line x1=\"40\" y1=\"70\" x2=\"120\" y2=\"180\"/><text x=\"32\" y=\"195\" fill=\"#222\" stroke=\"none\">A</text><text x=\"118\" y=\"195\" fill=\"#222\" stroke=\"none\">B</text><text x=\"202\" y=\"75\" fill=\"#222\" stroke=\"none\">C</text><text x=\"32\" y=\"65\" fill=\"#222\" stroke=\"none\">D</text><text x=\"118\" y=\"65\" fill=\"#222\" stroke=\"none\">E</text><polygon points=\"260,180 340,180 430,110 330,90\" fill=\"none\"/><line x1=\"260\" y1=\"180\" x2=\"330\" y2=\"90\"/><line x1=\"340\" y1=\"180\" x2=\"330\" y2=\"90\" stroke-dasharray=\"5 4\"/><line x1=\"260\" y1=\"180\" x2=\"430\" y2=\"110\" stroke-dasharray=\"5 4\"/><text x=\"250\" y=\"195\" fill=\"#222\" stroke=\"none\">A</text><text x=\"338\" y=\"195\" fill=\"#222\" stroke=\"none\">B</text><text x=\"432\" y=\"115\" fill=\"#222\" stroke=\"none\">C</text><text x=\"322\" y=\"85\" fill=\"#222\" stroke=\"none\">P</text><text x=\"345\" y=\"130\" fill=\"#222\" stroke=\"none\">E</text></svg>",
+   "id": "MOCK-DOUYIN22-MATH3-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 12,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "如图，在直角梯形$ABCD$中，$AB\\perp AD,AB\\parallel CD,CD=2AB=2AD=2\\sqrt{2},E$为$CD$的中点，将$\\triangle ADE$沿$AE$翻折，使$D$与点$P$重合，且$PB=\\sqrt{3}$。\n(1)证明：$BC\\parallel$平面$PAE$；\n(2)作出二面角$P-AE-C$的平面角，并求其大小。",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "翻折",
+    "线面平行",
+    "二面角",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2023
+  },
+  {
+   "analysis": "由直方图各组频率/组距依次为0.01、$m$、0.03、0.03、0.01，组距10，由$(0.08+m)\\times10=1$得$m=0.02$，各组频率为0.1、0.2、0.3、0.3、0.1。(1)前两组频率和0.3，第三组0.3，中位数在$[65,75)$内：$65+\\frac{0.5-0.3}{0.03}\\approx71.7$亩。(2)中点值50、60、70、80、90，平均数$=50\\times0.1+60\\times0.2+70\\times0.3+80\\times0.3+90\\times0.1=71$亩；方差$=0.1\\times21^2+0.2\\times11^2+0.3\\times1^2+0.3\\times9^2+0.1\\times19^2=129$，标准差$=\\sqrt{129}\\approx11$亩。",
+   "answer": "(1)约71.7亩；(2)平均数约71亩，标准差约11亩",
+   "checkpointTags": [
+    "频率分布表与频率分布直方图",
+    "频率分布直方图的读图与计算（众数、中位数、平均数估计）",
+    "极差、方差与标准差"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 230\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"50\" y1=\"200\" x2=\"380\" y2=\"200\"/><line x1=\"50\" y1=\"200\" x2=\"50\" y2=\"20\"/><rect x=\"70\" y=\"154\" width=\"55\" height=\"46\" fill=\"#eee\"/><rect x=\"125\" y=\"109\" width=\"55\" height=\"91\" fill=\"#eee\"/><rect x=\"180\" y=\"63\" width=\"55\" height=\"137\" fill=\"#eee\"/><rect x=\"235\" y=\"63\" width=\"55\" height=\"137\" fill=\"#eee\"/><rect x=\"290\" y=\"154\" width=\"55\" height=\"46\" fill=\"#eee\"/><text x=\"62\" y=\"218\" fill=\"#222\" stroke=\"none\">45</text><text x=\"117\" y=\"218\" fill=\"#222\" stroke=\"none\">55</text><text x=\"172\" y=\"218\" fill=\"#222\" stroke=\"none\">65</text><text x=\"227\" y=\"218\" fill=\"#222\" stroke=\"none\">75</text><text x=\"282\" y=\"218\" fill=\"#222\" stroke=\"none\">85</text><text x=\"337\" y=\"218\" fill=\"#222\" stroke=\"none\">95</text><text x=\"5\" y=\"60\" fill=\"#222\" stroke=\"none\">0.03</text><text x=\"18\" y=\"110\" fill=\"#222\" stroke=\"none\">m</text><text x=\"5\" y=\"160\" fill=\"#222\" stroke=\"none\">0.01</text><text x=\"55\" y=\"35\" fill=\"#222\" stroke=\"none\">频率/组距</text><text x=\"300\" y=\"218\" fill=\"#222\" stroke=\"none\">田地面积/亩</text></svg>",
+   "id": "MOCK-DOUYIN22-MATH3-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 12,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "河南省地处中原地区，是我国的主要粮食产区，素有“中原粮仓”之称。近年来，随着科技的发展，越来越多的农民采用无人播种机、无人旋耕机、无人植保车等一系列“智慧农机”耕种田地，极大地提高了耕作效率。某地区对50名使用了“智慧农机”的农民耕种的田地面积（单位：亩）进行统计，将数据按$[45,55),[55,65),[65,75),[75,85),[85,95]$分为5组，画出的频率分布直方图如图所示。\n(1)估计这50名农民耕种田地面积的中位数（结果保留小数点后一位）；\n(2)估计这50名农民耕种田地面积的平均数及标准差（同一组中的数据用该组区间的中点值作为代表，结果保留整数）。",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第九章 统计",
+    "频率分布直方图",
+    "中位数",
+    "标准差",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2023
+  },
+  {
+   "analysis": "(1)由正弦定理$\\sqrt{3}\\sin C\\sin B=\\sin B-\\sin B\\cos C$，$\\sin B\\ne0$，得$\\sqrt{3}\\sin C+\\cos C=1$，即$2\\sin(C+\\frac{\\pi}{6})=1$。$C\\in(0,\\pi)$，故$C+\\frac{\\pi}{6}=\\frac{5\\pi}{6}$，$C=\\frac{2\\pi}{3}$。(2)由$\\sin B=2\\sin A$得$b=2a$。$\\overrightarrow{CD}=\\frac{1}{3}\\overrightarrow{CA}+\\frac{2}{3}\\overrightarrow{CB}$，$|\\overrightarrow{CD}|^2=\\frac{1}{9}(b^2+4a^2+4ab\\cos C)=\\frac{4a^2}{9}$，故$\\frac{2a}{3}=\\frac{2}{3}$，$a=1,b=2$。面积$=\\frac{1}{2}ab\\sin C=\\frac{\\sqrt{3}}{2}$。",
+   "answer": "(1)$C=\\frac{2\\pi}{3}$；(2)$\\frac{\\sqrt{3}}{2}$",
+   "checkpointTags": [
+    "正弦定理",
+    "解三角形的综合计算（多小问递进）",
+    "三角形面积公式体系",
+    "向量的数乘运算"
+   ],
+   "id": "MOCK-DOUYIN22-MATH3-20",
+   "no": "20",
+   "options": [],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 12,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "在$\\triangle ABC$中，角$A,B,C$所对的边分别为$a,b,c,\\sqrt{3}c\\sin B=b-b\\cos C$。\n(1)求$C$的大小；\n(2)若$\\sin B=2\\sin A$，点$D$满足$\\overrightarrow{AD}=2\\overrightarrow{DB},|\\overrightarrow{CD}|=\\frac{2}{3}$，求$\\triangle ABC$的面积。",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第六章 平面向量及其应用",
+    "解三角形",
+    "向量分解",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2023
+  },
+  {
+   "analysis": "(1)$E$为$AC$中点且$\\triangle ABC$为等边三角形，故$BE\\perp AC$；又$AA_1\\perp$平面$ABC$得$AA_1\\perp BE$，故$BE\\perp$平面$AA_1C_1C$，$BE\\perp AC_1$。$D,E$为中点得$DE\\parallel A_1C$；侧面$AA_1C_1C$为正方形，对角线$A_1C\\perp AC_1$，故$DE\\perp AC_1$。$BE\\cap DE=E$，故$AC_1\\perp$平面$BDE$；$AC_1\\subset$平面$AB_1C_1$，故两平面垂直。(2)设$AB=a$，建系$A(0,0,0),C(a,0,0),B(\\frac{a}{2},\\frac{\\sqrt{3}a}{2},0),A_1(0,0,a),C_1(a,0,a)$，则$O(\\frac{3a}{4},\\frac{\\sqrt{3}a}{4},\\frac{a}{2})$，平面$BDE$的法向量可取$\\overrightarrow{AC_1}=(a,0,a)$方向$(1,0,1)$。设$M(x,0,z)$在侧面$AA_1C_1C$内，$OM\\parallel$平面$BDE$得$(x-\\frac{3a}{4})+(z-\\frac{a}{2})=0$，即$x+z=\\frac{5a}{4}$，轨迹为连接$(a,0,\\frac{a}{4})$与$(\\frac{a}{4},0,a)$的线段，长$\\frac{3\\sqrt{2}}{4}a=3\\sqrt{2}$，得$a=4$。表面积$=2\\times\\frac{\\sqrt{3}}{4}\\times16+3\\times16=48+8\\sqrt{3}$。",
+   "answer": "(1)见解析；(2)$48+8\\sqrt{3}$",
+   "checkpointTags": [
+    "平面与平面垂直的判定与性质",
+    "直线与平面垂直的判定与性质",
+    "柱、锥、台的表面积与体积",
+    "立体几何中的动态与最值问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.6\"><line x1=\"170\" y1=\"210\" x2=\"300\" y2=\"160\"/><line x1=\"300\" y1=\"160\" x2=\"60\" y2=\"160\" stroke-dasharray=\"5 4\"/><line x1=\"60\" y1=\"160\" x2=\"170\" y2=\"210\"/><line x1=\"170\" y1=\"210\" x2=\"170\" y2=\"70\"/><line x1=\"300\" y1=\"160\" x2=\"300\" y2=\"20\"/><line x1=\"60\" y1=\"160\" x2=\"60\" y2=\"20\"/><line x1=\"170\" y1=\"70\" x2=\"300\" y2=\"20\"/><line x1=\"300\" y1=\"20\" x2=\"60\" y2=\"20\"/><line x1=\"60\" y1=\"20\" x2=\"170\" y2=\"70\"/><line x1=\"170\" y1=\"210\" x2=\"300\" y2=\"20\"/><line x1=\"60\" y1=\"20\" x2=\"170\" y2=\"210\"/><line x1=\"170\" y1=\"140\" x2=\"300\" y2=\"160\"/><line x1=\"115\" y1=\"185\" x2=\"300\" y2=\"160\"/><line x1=\"170\" y1=\"140\" x2=\"115\" y2=\"185\"/><circle cx=\"215\" cy=\"90\" r=\"3\" fill=\"#222\"/><text x=\"165\" y=\"228\" fill=\"#222\" stroke=\"none\">A</text><text x=\"305\" y=\"165\" fill=\"#222\" stroke=\"none\">B</text><text x=\"42\" y=\"165\" fill=\"#222\" stroke=\"none\">C</text><text x=\"175\" y=\"75\" fill=\"#222\" stroke=\"none\">A₁</text><text x=\"305\" y=\"25\" fill=\"#222\" stroke=\"none\">B₁</text><text x=\"42\" y=\"25\" fill=\"#222\" stroke=\"none\">C₁</text><text x=\"175\" y=\"145\" fill=\"#222\" stroke=\"none\">D</text><text x=\"98\" y=\"200\" fill=\"#222\" stroke=\"none\">E</text><text x=\"222\" y=\"95\" fill=\"#222\" stroke=\"none\">O</text></svg>",
+   "id": "MOCK-DOUYIN22-MATH3-21",
+   "no": "21",
+   "options": [],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 12,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "如图，在正三棱柱$ABC-A_1B_1C_1$中，$AB=AA_1,D,E$分别为$AA_1,AC$的中点。\n(1)证明：平面$AB_1C_1\\perp$平面$BDE$；\n(2)若侧面$BB_1C_1C$的中心为$O,M$为侧面$AA_1C_1C$内的一个动点，$OM\\parallel$平面$BDE$，且$M$的轨迹长度为$3\\sqrt{2}$，求三棱柱$ABC-A_1B_1C_1$的表面积。",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第八章 立体几何初步",
+    "正三棱柱",
+    "面面垂直",
+    "动点轨迹",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2023
+  },
+  {
+   "analysis": "(1)$m=\\frac{1}{6}$时向右概率也为$\\frac{1}{6}$。两次移动到$(1,1)$须一次向上、一次向右，顺序2种，概率$=2\\times\\frac{1}{3}\\times\\frac{1}{6}=\\frac{1}{9}$。(2)三次到$(0,1)$分两类：两次向上一次向下，概率$3\\times(\\frac{1}{3})^3=\\frac{1}{9}$；一次向上、一次向左、一次向右，概率$6\\times\\frac{1}{3}m(\\frac{1}{3}-m)=2m(\\frac{1}{3}-m)$。故$f(m)=\\frac{1}{9}+\\frac{2}{3}m-2m^2$，$0\\le m\\le\\frac{1}{3}$，在$m=\\frac{1}{6}$处最大，最大值$f(\\frac{1}{6})=\\frac{1}{6}$。",
+   "answer": "(1)$\\frac{1}{9}$；(2)$\\frac{1}{6}$",
+   "checkpointTags": [
+    "独立事件概率的计算",
+    "互斥事件与对立事件",
+    "二次函数在闭区间上的最值"
+   ],
+   "id": "MOCK-DOUYIN22-MATH3-22",
+   "no": "22",
+   "options": [],
+   "paperId": "mock-douyin22-math3",
+   "province": "全国",
+   "score": 12,
+   "source": "抖音22批数学3残页两图（2022～2023年度下学年高一年级第三次联考，人教A版必修第二册）",
+   "stem": "在平面直角坐标系中，位于坐标原点的一个质点$P$按下述规则移动：质点每次移动一个单位，移动的方向只能是向上、向下、向左、向右，并且向上、向下移动的概率都是$\\frac{1}{3}$，向左移动的概率为$m$，向右移动的概率为$\\frac{1}{3}-m$。\n(1)若$m=\\frac{1}{6}$，点$P$移动两次后，求点$P$位于$(1,1)$的概率；\n(2)点$P$移动三次后，点$P$位于$(0,1)$的概率为$f(m)$，求$f(m)$的最大值。",
+   "subject": "数学",
+   "tags": [
+    "必修第二册·第十章 概率",
+    "独立事件",
+    "二次函数最值",
+    "解答题"
+   ],
+   "type": "解答",
+   "year": 2023
+  }
+ ]
+}
