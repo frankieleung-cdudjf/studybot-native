@@ -1,0 +1,81 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx4-16-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 10,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "无原答案，自做并标注：肥皂膜彩色横纹是薄膜干涉，A错误；水中气泡特别明亮是光在气泡表面发生全反射，B错误；泊松亮斑是圆盘衍射形成的，C正确；偏振现象表明光波是横波，D错误。选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "薄膜干涉",
+    "圆孔衍射与泊松亮斑",
+    "光的偏振现象",
+    "全反射现象与条件"
+   ],
+   "id": "mock-dx4-16-physics-1",
+   "matchExcluded": true,
+   "no": "1",
+   "options": [
+    "A. 图甲所示竖直的肥皂膜看上去常常是水平彩色横纹，是由于光的衍射产生的",
+    "B. 图乙所示水中的气泡看上去特别明亮，是由于光的折射引起的",
+    "C. 图丙所示泊松亮斑是由于光的衍射形成的",
+    "D. 图丁中的$P$、$Q$是偏振片，当$P$固定不动，缓慢转动$Q$时，光屏上的光亮度将一明一暗交替变化，此现象表明光波是纵波"
+   ],
+   "paperId": "mock-dx4-16-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "2025新高考高二（下）基础周练十二（知识点：光学）",
+   "stem": "关于教材中出现的以下四张图片，下列说法中正确的是（　）图甲为竖直的肥皂膜，图乙为水中的气泡，图丙为泊松亮斑，图丁为光通过偏振片$P$、$Q$的实验。",
+   "subject": "物理",
+   "tags": [
+    "薄膜干涉",
+    "全反射",
+    "泊松亮斑",
+    "偏振",
+    "横波"
+   ],
+   "type": "单选题",
+   "year": 2025
+  },
+  {
+   "analysis": "无原答案，自做并标注：光进入介质频率不变，波速变为原来的$\\frac{1}{n}$，故波长减小，A正确。光从空气射入光密介质不会发生全反射，且沿半径方向射向圆弧时入射角为零，B错误。临界角满足$\\sin C=\\frac{1}{n}=\\frac{1}{2}$，得$C=30^\\circ$；$AB$边上能射出的部分长度为$R\\tan C=\\frac{R}{\\sqrt{3}}$，C错误。绿光折射率更大，临界角更小，有光射出的区域变小，D错误。选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "折射率与光速、波长的关系",
+    "临界角",
+    "全反射的判断与综合计算",
+    "平行玻璃砖的侧移与三棱镜色散"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\"><rect width=\"360\" height=\"300\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif\" font-size=\"15\"><path d=\"M80 40 L280 40 L280 240 A200 200 0 0 0 80 40 Z\" fill=\"#cccccc\"/><line x1=\"80\" y1=\"40\" x2=\"80\" y2=\"240\" stroke-dasharray=\"5 4\"/><line x1=\"80\" y1=\"240\" x2=\"280\" y2=\"240\" stroke-dasharray=\"5 4\"/><text x=\"68\" y=\"36\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">A</text><text x=\"292\" y=\"36\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">B</text><text x=\"292\" y=\"258\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">C</text><text x=\"68\" y=\"258\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">D</text><text x=\"180\" y=\"232\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">R</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\"><rect width=\"360\" height=\"300\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif\" font-size=\"15\"><path d=\"M80 40 L280 40 L280 240 A200 200 0 0 0 80 40 Z\" fill=\"#cccccc\"/><line x1=\"80\" y1=\"40\" x2=\"80\" y2=\"240\" stroke-dasharray=\"5 4\"/><line x1=\"80\" y1=\"240\" x2=\"280\" y2=\"240\" stroke-dasharray=\"5 4\"/><text x=\"68\" y=\"36\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">A</text><text x=\"292\" y=\"36\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">B</text><text x=\"292\" y=\"258\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">C</text><text x=\"68\" y=\"258\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">D</text><text x=\"180\" y=\"232\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">R</text></g></svg>",
+   "id": "mock-dx4-16-physics-2",
+   "no": "2",
+   "options": [
+    "A. 光射入光学元件后频率不变，波长减小",
+    "B. 光射向圆弧$AC$时部分光发生全反射",
+    "C. $AB$边有光线射出的部分长度为$\\frac{R}{2}$",
+    "D. 若换成绿光，$AB$、$BC$有光线射出的区域变大"
+   ],
+   "paperId": "mock-dx4-16-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "2025新高考高二（下）基础周练十二（知识点：光学）",
+   "stem": "如图所示，阴影部分$ABC$为透明材料做成的光学元件的横截面，$\\overset{\\frown}{AC}$是半径为$R$的圆弧，$D$为圆心，$ABCD$构成正方形。$D$处的点光源向外辐射红光，该材料对红光的折射率$n=2$。若只考虑首次从圆弧$AC$直接射向$AB$、$BC$的光线，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "折射率",
+    "临界角",
+    "全反射",
+    "波长",
+    "色散"
+   ],
+   "type": "单选题",
+   "year": 2025
+  }
+ ]
+}

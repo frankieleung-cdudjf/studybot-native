@@ -1,0 +1,107 @@
+{
+ "paper": {
+  "duration": 60,
+  "id": "mock-dx4-17-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 15,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "无原答案，自做并标注：由折射定律$\\sin r=\\frac{\\sin i}{n}$，入射角相同时$n$越大折射角$r$越小，B正确；由$n=\\frac{c}{v}$，$n$越大光在介质中的速度$v$越小，D正确。选BD。",
+   "answer": "BD",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射率的定义与物理意义",
+    "折射率与光速、波长的关系"
+   ],
+   "id": "mock-dx4-17-physics-1",
+   "no": "1",
+   "options": [
+    "A. 光由空气射入该介质时折射角较大",
+    "B. 光由空气射入该介质时折射角较小",
+    "C. 光在该介质中的速度较大",
+    "D. 光在该介质中的速度较小"
+   ],
+   "paperId": "mock-dx4-17-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "第十四章 光学 考点72 光的折射 全反射",
+   "stem": "（多选）若某一介质的折射率较大，那么（　）",
+   "subject": "物理",
+   "tags": [
+    "折射率",
+    "折射定律",
+    "光速"
+   ],
+   "type": "多选题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：把空气看成许多水平薄层，高度越低折射率越大，光进入折射率较大的下层时折射角减小，即光线逐渐向竖直的法线方向偏折，轨迹如A所示。选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射光路作图与角度计算",
+    "折射的综合计算：多层介质"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"300\" viewBox=\"0 0 340 300\"><rect width=\"340\" height=\"300\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif\" font-size=\"15\"><line x1=\"20\" y1=\"115\" x2=\"150\" y2=\"115\"/><line x1=\"20\" y1=\"115\" x2=\"13\" y2=\"124\" stroke-width=\"1\"/><line x1=\"34\" y1=\"115\" x2=\"27\" y2=\"124\" stroke-width=\"1\"/><line x1=\"48\" y1=\"115\" x2=\"41\" y2=\"124\" stroke-width=\"1\"/><line x1=\"62\" y1=\"115\" x2=\"55\" y2=\"124\" stroke-width=\"1\"/><line x1=\"76\" y1=\"115\" x2=\"69\" y2=\"124\" stroke-width=\"1\"/><line x1=\"90\" y1=\"115\" x2=\"83\" y2=\"124\" stroke-width=\"1\"/><line x1=\"104\" y1=\"115\" x2=\"97\" y2=\"124\" stroke-width=\"1\"/><line x1=\"118\" y1=\"115\" x2=\"111\" y2=\"124\" stroke-width=\"1\"/><line x1=\"132\" y1=\"115\" x2=\"125\" y2=\"124\" stroke-width=\"1\"/><line x1=\"146\" y1=\"115\" x2=\"139\" y2=\"124\" stroke-width=\"1\"/><line x1=\"35\" y1=\"115\" x2=\"135\" y2=\"30\" stroke-dasharray=\"5 4\"/><path d=\"M135 30 Q75 55 48 115\" marker-end=\"none\"/><text x=\"125\" y=\"23\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">太阳光线</text><text x=\"102\" y=\"109\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">地球表面</text><text x=\"85\" y=\"147\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">A</text><line x1=\"190\" y1=\"115\" x2=\"320\" y2=\"115\"/><line x1=\"190\" y1=\"115\" x2=\"183\" y2=\"124\" stroke-width=\"1\"/><line x1=\"204\" y1=\"115\" x2=\"197\" y2=\"124\" stroke-width=\"1\"/><line x1=\"218\" y1=\"115\" x2=\"211\" y2=\"124\" stroke-width=\"1\"/><line x1=\"232\" y1=\"115\" x2=\"225\" y2=\"124\" stroke-width=\"1\"/><line x1=\"246\" y1=\"115\" x2=\"239\" y2=\"124\" stroke-width=\"1\"/><line x1=\"260\" y1=\"115\" x2=\"253\" y2=\"124\" stroke-width=\"1\"/><line x1=\"274\" y1=\"115\" x2=\"267\" y2=\"124\" stroke-width=\"1\"/><line x1=\"288\" y1=\"115\" x2=\"281\" y2=\"124\" stroke-width=\"1\"/><line x1=\"302\" y1=\"115\" x2=\"295\" y2=\"124\" stroke-width=\"1\"/><line x1=\"316\" y1=\"115\" x2=\"309\" y2=\"124\" stroke-width=\"1\"/><line x1=\"205\" y1=\"115\" x2=\"305\" y2=\"30\" stroke-dasharray=\"5 4\"/><path d=\"M305 30 Q255 80 205 115\" marker-end=\"none\"/><text x=\"295\" y=\"23\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">太阳光线</text><text x=\"272\" y=\"109\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">地球表面</text><text x=\"255\" y=\"147\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">B</text><line x1=\"20\" y1=\"255\" x2=\"150\" y2=\"255\"/><line x1=\"20\" y1=\"255\" x2=\"13\" y2=\"264\" stroke-width=\"1\"/><line x1=\"34\" y1=\"255\" x2=\"27\" y2=\"264\" stroke-width=\"1\"/><line x1=\"48\" y1=\"255\" x2=\"41\" y2=\"264\" stroke-width=\"1\"/><line x1=\"62\" y1=\"255\" x2=\"55\" y2=\"264\" stroke-width=\"1\"/><line x1=\"76\" y1=\"255\" x2=\"69\" y2=\"264\" stroke-width=\"1\"/><line x1=\"90\" y1=\"255\" x2=\"83\" y2=\"264\" stroke-width=\"1\"/><line x1=\"104\" y1=\"255\" x2=\"97\" y2=\"264\" stroke-width=\"1\"/><line x1=\"118\" y1=\"255\" x2=\"111\" y2=\"264\" stroke-width=\"1\"/><line x1=\"132\" y1=\"255\" x2=\"125\" y2=\"264\" stroke-width=\"1\"/><line x1=\"146\" y1=\"255\" x2=\"139\" y2=\"264\" stroke-width=\"1\"/><line x1=\"35\" y1=\"255\" x2=\"135\" y2=\"170\" stroke-dasharray=\"5 4\"/><path d=\"M135 170 Q80 195 70 225 Q55 245 35 255\" marker-end=\"none\"/><text x=\"125\" y=\"163\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">太阳光线</text><text x=\"102\" y=\"249\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">地球表面</text><text x=\"85\" y=\"287\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">C</text><line x1=\"190\" y1=\"255\" x2=\"320\" y2=\"255\"/><line x1=\"190\" y1=\"255\" x2=\"183\" y2=\"264\" stroke-width=\"1\"/><line x1=\"204\" y1=\"255\" x2=\"197\" y2=\"264\" stroke-width=\"1\"/><line x1=\"218\" y1=\"255\" x2=\"211\" y2=\"264\" stroke-width=\"1\"/><line x1=\"232\" y1=\"255\" x2=\"225\" y2=\"264\" stroke-width=\"1\"/><line x1=\"246\" y1=\"255\" x2=\"239\" y2=\"264\" stroke-width=\"1\"/><line x1=\"260\" y1=\"255\" x2=\"253\" y2=\"264\" stroke-width=\"1\"/><line x1=\"274\" y1=\"255\" x2=\"267\" y2=\"264\" stroke-width=\"1\"/><line x1=\"288\" y1=\"255\" x2=\"281\" y2=\"264\" stroke-width=\"1\"/><line x1=\"302\" y1=\"255\" x2=\"295\" y2=\"264\" stroke-width=\"1\"/><line x1=\"316\" y1=\"255\" x2=\"309\" y2=\"264\" stroke-width=\"1\"/><line x1=\"205\" y1=\"255\" x2=\"305\" y2=\"170\" stroke-dasharray=\"5 4\"/><path d=\"M305 170 Q265 200 275 220 Q245 245 205 255\" marker-end=\"none\"/><text x=\"295\" y=\"163\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">太阳光线</text><text x=\"272\" y=\"249\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">地球表面</text><text x=\"255\" y=\"287\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">D</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"300\" viewBox=\"0 0 340 300\"><rect width=\"340\" height=\"300\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif\" font-size=\"15\"><line x1=\"20\" y1=\"115\" x2=\"150\" y2=\"115\"/><line x1=\"20\" y1=\"115\" x2=\"13\" y2=\"124\" stroke-width=\"1\"/><line x1=\"34\" y1=\"115\" x2=\"27\" y2=\"124\" stroke-width=\"1\"/><line x1=\"48\" y1=\"115\" x2=\"41\" y2=\"124\" stroke-width=\"1\"/><line x1=\"62\" y1=\"115\" x2=\"55\" y2=\"124\" stroke-width=\"1\"/><line x1=\"76\" y1=\"115\" x2=\"69\" y2=\"124\" stroke-width=\"1\"/><line x1=\"90\" y1=\"115\" x2=\"83\" y2=\"124\" stroke-width=\"1\"/><line x1=\"104\" y1=\"115\" x2=\"97\" y2=\"124\" stroke-width=\"1\"/><line x1=\"118\" y1=\"115\" x2=\"111\" y2=\"124\" stroke-width=\"1\"/><line x1=\"132\" y1=\"115\" x2=\"125\" y2=\"124\" stroke-width=\"1\"/><line x1=\"146\" y1=\"115\" x2=\"139\" y2=\"124\" stroke-width=\"1\"/><line x1=\"35\" y1=\"115\" x2=\"135\" y2=\"30\" stroke-dasharray=\"5 4\"/><path d=\"M135 30 Q75 55 48 115\" marker-end=\"none\"/><text x=\"125\" y=\"23\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">太阳光线</text><text x=\"102\" y=\"109\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">地球表面</text><text x=\"85\" y=\"147\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">A</text><line x1=\"190\" y1=\"115\" x2=\"320\" y2=\"115\"/><line x1=\"190\" y1=\"115\" x2=\"183\" y2=\"124\" stroke-width=\"1\"/><line x1=\"204\" y1=\"115\" x2=\"197\" y2=\"124\" stroke-width=\"1\"/><line x1=\"218\" y1=\"115\" x2=\"211\" y2=\"124\" stroke-width=\"1\"/><line x1=\"232\" y1=\"115\" x2=\"225\" y2=\"124\" stroke-width=\"1\"/><line x1=\"246\" y1=\"115\" x2=\"239\" y2=\"124\" stroke-width=\"1\"/><line x1=\"260\" y1=\"115\" x2=\"253\" y2=\"124\" stroke-width=\"1\"/><line x1=\"274\" y1=\"115\" x2=\"267\" y2=\"124\" stroke-width=\"1\"/><line x1=\"288\" y1=\"115\" x2=\"281\" y2=\"124\" stroke-width=\"1\"/><line x1=\"302\" y1=\"115\" x2=\"295\" y2=\"124\" stroke-width=\"1\"/><line x1=\"316\" y1=\"115\" x2=\"309\" y2=\"124\" stroke-width=\"1\"/><line x1=\"205\" y1=\"115\" x2=\"305\" y2=\"30\" stroke-dasharray=\"5 4\"/><path d=\"M305 30 Q255 80 205 115\" marker-end=\"none\"/><text x=\"295\" y=\"23\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">太阳光线</text><text x=\"272\" y=\"109\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">地球表面</text><text x=\"255\" y=\"147\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">B</text><line x1=\"20\" y1=\"255\" x2=\"150\" y2=\"255\"/><line x1=\"20\" y1=\"255\" x2=\"13\" y2=\"264\" stroke-width=\"1\"/><line x1=\"34\" y1=\"255\" x2=\"27\" y2=\"264\" stroke-width=\"1\"/><line x1=\"48\" y1=\"255\" x2=\"41\" y2=\"264\" stroke-width=\"1\"/><line x1=\"62\" y1=\"255\" x2=\"55\" y2=\"264\" stroke-width=\"1\"/><line x1=\"76\" y1=\"255\" x2=\"69\" y2=\"264\" stroke-width=\"1\"/><line x1=\"90\" y1=\"255\" x2=\"83\" y2=\"264\" stroke-width=\"1\"/><line x1=\"104\" y1=\"255\" x2=\"97\" y2=\"264\" stroke-width=\"1\"/><line x1=\"118\" y1=\"255\" x2=\"111\" y2=\"264\" stroke-width=\"1\"/><line x1=\"132\" y1=\"255\" x2=\"125\" y2=\"264\" stroke-width=\"1\"/><line x1=\"146\" y1=\"255\" x2=\"139\" y2=\"264\" stroke-width=\"1\"/><line x1=\"35\" y1=\"255\" x2=\"135\" y2=\"170\" stroke-dasharray=\"5 4\"/><path d=\"M135 170 Q80 195 70 225 Q55 245 35 255\" marker-end=\"none\"/><text x=\"125\" y=\"163\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">太阳光线</text><text x=\"102\" y=\"249\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">地球表面</text><text x=\"85\" y=\"287\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">C</text><line x1=\"190\" y1=\"255\" x2=\"320\" y2=\"255\"/><line x1=\"190\" y1=\"255\" x2=\"183\" y2=\"264\" stroke-width=\"1\"/><line x1=\"204\" y1=\"255\" x2=\"197\" y2=\"264\" stroke-width=\"1\"/><line x1=\"218\" y1=\"255\" x2=\"211\" y2=\"264\" stroke-width=\"1\"/><line x1=\"232\" y1=\"255\" x2=\"225\" y2=\"264\" stroke-width=\"1\"/><line x1=\"246\" y1=\"255\" x2=\"239\" y2=\"264\" stroke-width=\"1\"/><line x1=\"260\" y1=\"255\" x2=\"253\" y2=\"264\" stroke-width=\"1\"/><line x1=\"274\" y1=\"255\" x2=\"267\" y2=\"264\" stroke-width=\"1\"/><line x1=\"288\" y1=\"255\" x2=\"281\" y2=\"264\" stroke-width=\"1\"/><line x1=\"302\" y1=\"255\" x2=\"295\" y2=\"264\" stroke-width=\"1\"/><line x1=\"316\" y1=\"255\" x2=\"309\" y2=\"264\" stroke-width=\"1\"/><line x1=\"205\" y1=\"255\" x2=\"305\" y2=\"170\" stroke-dasharray=\"5 4\"/><path d=\"M305 170 Q265 200 275 220 Q245 245 205 255\" marker-end=\"none\"/><text x=\"295\" y=\"163\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">太阳光线</text><text x=\"272\" y=\"249\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">地球表面</text><text x=\"255\" y=\"287\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">D</text></g></svg>",
+   "id": "mock-dx4-17-physics-2",
+   "no": "2",
+   "options": [
+    "A. 光线逐渐向竖直方向偏折，落点在直线延长线落点的右侧",
+    "B. 光线逐渐向水平方向偏折，落点在直线延长线落点的左侧",
+    "C. 光线先向一侧弯曲再反向弯曲",
+    "D. 光线呈波浪形弯曲"
+   ],
+   "paperId": "mock-dx4-17-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "第十四章 光学 考点72 光的折射 全反射",
+   "stem": "[2023·江苏卷]地球表面附近空气的折射率随高度降低而增大，太阳光斜射向地面的过程中会发生弯曲。下列光路图中能描述该现象的是（　）",
+   "subject": "物理",
+   "tags": [
+    "大气折射",
+    "折射定律",
+    "折射率梯度"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：在三角形$SAO$中由正弦定理得$\\frac{R}{\\sin30^\\circ}=\\frac{\\sqrt{3}R}{\\sin\\angle SAO}$，结合图得$\\angle SAO=120^\\circ$，故在$A$点的入射角为$60^\\circ$。设折射角为$r$，由圆的几何关系及$B$点出射光线与$SO$平行可得$r=45^\\circ$。由折射定律$n=\\frac{\\sin60^\\circ}{\\sin45^\\circ}=\\frac{\\sqrt{6}}{2}$。选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射光路作图与角度计算",
+    "折射率的定义与物理意义"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"220\" viewBox=\"0 0 380 220\"><rect width=\"380\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif\" font-size=\"15\"><circle cx=\"230\" cy=\"110\" r=\"70\"/><line x1=\"50\" y1=\"110\" x2=\"350\" y2=\"110\" stroke-dasharray=\"6 4\"/><line x1=\"70\" y1=\"110\" x2=\"169\" y2=\"75\"/><line x1=\"169\" y1=\"75\" x2=\"265\" y2=\"49\"/><line x1=\"265\" y1=\"49\" x2=\"320\" y2=\"49\"/><path d=\"M307 44 L320 49 L307 54\"/><circle cx=\"230\" cy=\"110\" r=\"3\" fill=\"black\"/><text x=\"58\" y=\"128\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">S</text><text x=\"161.37822173508928\" y=\"67.0\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">A</text><text x=\"269.0\" y=\"39.378221735089284\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">B</text><text x=\"230\" y=\"130\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">O</text><text x=\"105\" y=\"102\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">θ</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"220\" viewBox=\"0 0 380 220\"><rect width=\"380\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif\" font-size=\"15\"><circle cx=\"230\" cy=\"110\" r=\"70\"/><line x1=\"50\" y1=\"110\" x2=\"350\" y2=\"110\" stroke-dasharray=\"6 4\"/><line x1=\"70\" y1=\"110\" x2=\"169\" y2=\"75\"/><line x1=\"169\" y1=\"75\" x2=\"265\" y2=\"49\"/><line x1=\"265\" y1=\"49\" x2=\"320\" y2=\"49\"/><path d=\"M307 44 L320 49 L307 54\"/><circle cx=\"230\" cy=\"110\" r=\"3\" fill=\"black\"/><text x=\"58\" y=\"128\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">S</text><text x=\"161.37822173508928\" y=\"67.0\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">A</text><text x=\"269.0\" y=\"39.378221735089284\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">B</text><text x=\"230\" y=\"130\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">O</text><text x=\"105\" y=\"102\" text-anchor=\"middle\" font-size=\"15\" fill=\"black\" stroke=\"none\">θ</text></g></svg>",
+   "id": "mock-dx4-17-physics-3",
+   "no": "3",
+   "options": [
+    "A. $\\frac{\\sqrt{6}}{2}$",
+    "B. $\\frac{2\\sqrt{6}}{3}$",
+    "C. $\\sqrt{2}$",
+    "D. $\\sqrt{3}$"
+   ],
+   "paperId": "mock-dx4-17-physics",
+   "province": "全国",
+   "score": 5,
+   "source": "第十四章 光学 考点72 光的折射 全反射",
+   "stem": "如图所示为圆柱形透明介质的截面，圆的半径为$R$，$S$为过圆心$O$的水平线上的一个光源，$S$到$O$的距离为$\\sqrt{3}\\,R$。从$S$点射出一束单色光，照射到圆面上的$A$点，折射光线从圆面上的$B$点射出，出射光线恰好与$SO$平行，光束$SA$与$SO$的夹角$\\theta=30^\\circ$，则透明介质对该单色光的折射率为（　）",
+   "subject": "物理",
+   "tags": [
+    "折射定律",
+    "圆柱形介质",
+    "正弦定理",
+    "光路几何"
+   ],
+   "type": "单选题",
+   "year": 2026
+  }
+ ]
+}

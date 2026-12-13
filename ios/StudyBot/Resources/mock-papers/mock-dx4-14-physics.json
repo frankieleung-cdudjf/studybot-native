@@ -1,0 +1,130 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx4-14-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 16,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "无原答案，自做并标注：电池容量是电荷量：$4000\\ \\mathrm{mA\\cdot h}=4\\ \\mathrm{A\\cdot h}=14400\\ \\mathrm{C}$，A、B错误。$2\\ \\mathrm{A}$充电需$\\frac{4\\ \\mathrm{A\\cdot h}}{2\\ \\mathrm{A}}=2\\ \\mathrm{h}$，C错误。播放视频电流$\\frac{4000}{16}\\ \\mathrm{mA}=250\\ \\mathrm{mA}$，待机电流$\\frac{4000}{20\\times24}\\ \\mathrm{mA}\\approx8.33\\ \\mathrm{mA}$，前者为后者30倍，D正确。",
+   "answer": "D",
+   "checkpointTags": [
+    "电流定义式 I=q/t 的计算",
+    "电流的单位与换算、安培的定义性理解"
+   ],
+   "id": "mock-dx4-14-physics-1",
+   "no": "1",
+   "options": [
+    "A. 该电池能存储的电荷量为$4000\\ \\mathrm{C}$",
+    "B. $4000\\ \\mathrm{mA\\cdot h}$表示该电池能提供的电能",
+    "C. 若给此手机充电电流为$2\\ \\mathrm{A}$，则$1\\ \\mathrm{h}$可充满",
+    "D. 该手机播放视频时的电流为待机时电流的30倍"
+   ],
+   "paperId": "mock-dx4-14-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "电路和电能模拟练习卷(1)（人教版2019版必修三第11章和第12章，仅第1页截图）",
+   "stem": "某款小米手机说明书标明该手机电池容量为$4000\\ \\mathrm{mA\\cdot h}$，待机时间为20天；该说明书还标明，用该手机播放视频的时间是$16\\ \\mathrm{h}$。由此下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "电池容量",
+    "电荷量"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：乙的$I$-$U$曲线上$R=\\frac{U}{I}$：$5\\ \\mathrm{V}$时$I=1.0\\ \\mathrm{A}$、$R=5\\ \\Omega$，$12\\ \\mathrm{V}$时$R=8\\ \\Omega$，电压增大电阻增大，A错误。图线斜率的数值与坐标标度有关，不能用$\\tan\\theta$求电阻，B错误。$A$点甲、乙$U$、$I$相同，电阻均为$\\frac{12}{1.5}\\ \\Omega=8\\ \\Omega$，C正确。并联$5\\ \\mathrm{V}$时乙电流$1.0\\ \\mathrm{A}$，甲电流$\\frac{5}{8}\\ \\mathrm{A}=0.625\\ \\mathrm{A}$，D错误。",
+   "answer": "C",
+   "checkpointTags": [
+    "非线性元件的 U-I 图像",
+    "电阻的定义式 R=U/I"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"280\" viewBox=\"0 0 440 280\"><rect width=\"440\" height=\"280\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif\" font-size=\"15\"><line x1=\"70\" y1=\"240\" x2=\"70\" y2=\"40\"/><line x1=\"70\" y1=\"240\" x2=\"360\" y2=\"240\"/><text x=\"55\" y=\"50\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">I/A</text><text x=\"365\" y=\"260\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">U/V</text><line x1=\"70\" y1=\"240\" x2=\"310\" y2=\"60\"/><text x=\"320\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">甲</text><path d=\"M70 240 Q170 120 310 75\"/><text x=\"320\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">乙</text><line x1=\"286\" y1=\"240\" x2=\"286\" y2=\"90\"/><line x1=\"70\" y1=\"90\" x2=\"286\" y2=\"90\"/><text x=\"286\" y=\"262\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">12</text><text x=\"45\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1.5</text><line x1=\"160\" y1=\"240\" x2=\"160\" y2=\"140\"/><line x1=\"70\" y1=\"140\" x2=\"160\" y2=\"140\"/><text x=\"160\" y=\"262\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">5</text><text x=\"45\" y=\"145\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1.0</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"280\" viewBox=\"0 0 440 280\"><rect width=\"440\" height=\"280\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif\" font-size=\"15\"><line x1=\"70\" y1=\"240\" x2=\"70\" y2=\"40\"/><line x1=\"70\" y1=\"240\" x2=\"360\" y2=\"240\"/><text x=\"55\" y=\"50\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">I/A</text><text x=\"365\" y=\"260\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">U/V</text><line x1=\"70\" y1=\"240\" x2=\"310\" y2=\"60\"/><text x=\"320\" y=\"60\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">甲</text><path d=\"M70 240 Q170 120 310 75\"/><text x=\"320\" y=\"90\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">乙</text><line x1=\"286\" y1=\"240\" x2=\"286\" y2=\"90\"/><line x1=\"70\" y1=\"90\" x2=\"286\" y2=\"90\"/><text x=\"286\" y=\"262\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">12</text><text x=\"45\" y=\"95\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1.5</text><line x1=\"160\" y1=\"240\" x2=\"160\" y2=\"140\"/><line x1=\"70\" y1=\"140\" x2=\"160\" y2=\"140\"/><text x=\"160\" y=\"262\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">5</text><text x=\"45\" y=\"145\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">1.0</text></g></svg>",
+   "id": "mock-dx4-14-physics-2",
+   "no": "2",
+   "options": [
+    "A. 随电压的增大，元件乙的电阻变小",
+    "B. 元件甲的电阻为$R=k=\\tan\\theta=\\frac{\\sqrt{3}}{3}\\ (\\Omega)$",
+    "C. 在$A$点对应的状态时，甲、乙两元件的电阻相等",
+    "D. 若将甲、乙两元件并联后直接接在电压恒为$5\\ \\mathrm{V}$的电源上，则流过甲、乙两元件的电流相等"
+   ],
+   "paperId": "mock-dx4-14-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "电路和电能模拟练习卷(1)（人教版2019版必修三第11章和第12章，仅第1页截图）",
+   "stem": "某线性元件甲和非线性元件乙的伏安特性曲线，两图线交于$A$点，$A$点坐标为（$12\\ \\mathrm{V}$，$1.5\\ \\mathrm{A}$），甲的图线与$U$轴所成夹角$\\theta$为$30^\\circ$。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "伏安特性曲线",
+    "非线性元件"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：主尺读数$10\\ \\mathrm{mm}$；游标为20分度，精度$0.05\\ \\mathrm{mm}$，第2格刻线与主尺对齐，游标读数$2\\times0.05\\ \\mathrm{mm}=0.10\\ \\mathrm{mm}$，总读数$10.10\\ \\mathrm{mm}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "游标卡尺的读数",
+    "数据处理与有效数字、图像法求电阻"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"160\" viewBox=\"0 0 460 160\"><rect width=\"460\" height=\"160\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif\" font-size=\"15\"><line x1=\"40\" y1=\"50\" x2=\"420\" y2=\"50\"/><line x1=\"60\" y1=\"50\" x2=\"60\" y2=\"75\"/><line x1=\"78\" y1=\"50\" x2=\"78\" y2=\"75\"/><line x1=\"96\" y1=\"50\" x2=\"96\" y2=\"75\"/><line x1=\"114\" y1=\"50\" x2=\"114\" y2=\"75\"/><line x1=\"132\" y1=\"50\" x2=\"132\" y2=\"75\"/><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"75\"/><line x1=\"168\" y1=\"50\" x2=\"168\" y2=\"75\"/><line x1=\"186\" y1=\"50\" x2=\"186\" y2=\"75\"/><line x1=\"204\" y1=\"50\" x2=\"204\" y2=\"75\"/><line x1=\"222\" y1=\"50\" x2=\"222\" y2=\"75\"/><line x1=\"240\" y1=\"50\" x2=\"240\" y2=\"75\"/><line x1=\"258\" y1=\"50\" x2=\"258\" y2=\"75\"/><line x1=\"276\" y1=\"50\" x2=\"276\" y2=\"75\"/><line x1=\"294\" y1=\"50\" x2=\"294\" y2=\"75\"/><line x1=\"312\" y1=\"50\" x2=\"312\" y2=\"75\"/><line x1=\"330\" y1=\"50\" x2=\"330\" y2=\"75\"/><line x1=\"348\" y1=\"50\" x2=\"348\" y2=\"75\"/><line x1=\"366\" y1=\"50\" x2=\"366\" y2=\"75\"/><text x=\"240\" y=\"40\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">10        11        12 (cm)</text><line x1=\"78\" y1=\"95\" x2=\"420\" y2=\"95\"/><line x1=\"78.0\" y1=\"95\" x2=\"78.0\" y2=\"75\"/><line x1=\"95.1\" y1=\"95\" x2=\"95.1\" y2=\"75\"/><line x1=\"112.2\" y1=\"95\" x2=\"112.2\" y2=\"75\"/><line x1=\"129.3\" y1=\"95\" x2=\"129.3\" y2=\"75\"/><line x1=\"146.4\" y1=\"95\" x2=\"146.4\" y2=\"75\"/><line x1=\"163.5\" y1=\"95\" x2=\"163.5\" y2=\"75\"/><line x1=\"180.60000000000002\" y1=\"95\" x2=\"180.60000000000002\" y2=\"75\"/><line x1=\"197.70000000000002\" y1=\"95\" x2=\"197.70000000000002\" y2=\"75\"/><line x1=\"214.8\" y1=\"95\" x2=\"214.8\" y2=\"75\"/><line x1=\"231.9\" y1=\"95\" x2=\"231.9\" y2=\"75\"/><line x1=\"249.0\" y1=\"95\" x2=\"249.0\" y2=\"75\"/><line x1=\"266.1\" y1=\"95\" x2=\"266.1\" y2=\"75\"/><line x1=\"283.20000000000005\" y1=\"95\" x2=\"283.20000000000005\" y2=\"75\"/><line x1=\"300.3\" y1=\"95\" x2=\"300.3\" y2=\"75\"/><line x1=\"317.40000000000003\" y1=\"95\" x2=\"317.40000000000003\" y2=\"75\"/><line x1=\"334.5\" y1=\"95\" x2=\"334.5\" y2=\"75\"/><line x1=\"351.6\" y1=\"95\" x2=\"351.6\" y2=\"75\"/><line x1=\"368.70000000000005\" y1=\"95\" x2=\"368.70000000000005\" y2=\"75\"/><line x1=\"385.8\" y1=\"95\" x2=\"385.8\" y2=\"75\"/><line x1=\"402.90000000000003\" y1=\"95\" x2=\"402.90000000000003\" y2=\"75\"/><line x1=\"420.0\" y1=\"95\" x2=\"420.0\" y2=\"75\"/><text x=\"78\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">0</text><text x=\"163\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">5</text><text x=\"249\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">10</text><text x=\"334\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">15</text><text x=\"420\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">20</text><path d=\"M112 140 L112 100\" stroke=\"red\"/><path d=\"M104 108 L112 96 L120 108\" stroke=\"red\"/><text x=\"112\" y=\"155\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">第2格对齐</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"160\" viewBox=\"0 0 460 160\"><rect width=\"460\" height=\"160\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif\" font-size=\"15\"><line x1=\"40\" y1=\"50\" x2=\"420\" y2=\"50\"/><line x1=\"60\" y1=\"50\" x2=\"60\" y2=\"75\"/><line x1=\"78\" y1=\"50\" x2=\"78\" y2=\"75\"/><line x1=\"96\" y1=\"50\" x2=\"96\" y2=\"75\"/><line x1=\"114\" y1=\"50\" x2=\"114\" y2=\"75\"/><line x1=\"132\" y1=\"50\" x2=\"132\" y2=\"75\"/><line x1=\"150\" y1=\"50\" x2=\"150\" y2=\"75\"/><line x1=\"168\" y1=\"50\" x2=\"168\" y2=\"75\"/><line x1=\"186\" y1=\"50\" x2=\"186\" y2=\"75\"/><line x1=\"204\" y1=\"50\" x2=\"204\" y2=\"75\"/><line x1=\"222\" y1=\"50\" x2=\"222\" y2=\"75\"/><line x1=\"240\" y1=\"50\" x2=\"240\" y2=\"75\"/><line x1=\"258\" y1=\"50\" x2=\"258\" y2=\"75\"/><line x1=\"276\" y1=\"50\" x2=\"276\" y2=\"75\"/><line x1=\"294\" y1=\"50\" x2=\"294\" y2=\"75\"/><line x1=\"312\" y1=\"50\" x2=\"312\" y2=\"75\"/><line x1=\"330\" y1=\"50\" x2=\"330\" y2=\"75\"/><line x1=\"348\" y1=\"50\" x2=\"348\" y2=\"75\"/><line x1=\"366\" y1=\"50\" x2=\"366\" y2=\"75\"/><text x=\"240\" y=\"40\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">10        11        12 (cm)</text><line x1=\"78\" y1=\"95\" x2=\"420\" y2=\"95\"/><line x1=\"78.0\" y1=\"95\" x2=\"78.0\" y2=\"75\"/><line x1=\"95.1\" y1=\"95\" x2=\"95.1\" y2=\"75\"/><line x1=\"112.2\" y1=\"95\" x2=\"112.2\" y2=\"75\"/><line x1=\"129.3\" y1=\"95\" x2=\"129.3\" y2=\"75\"/><line x1=\"146.4\" y1=\"95\" x2=\"146.4\" y2=\"75\"/><line x1=\"163.5\" y1=\"95\" x2=\"163.5\" y2=\"75\"/><line x1=\"180.60000000000002\" y1=\"95\" x2=\"180.60000000000002\" y2=\"75\"/><line x1=\"197.70000000000002\" y1=\"95\" x2=\"197.70000000000002\" y2=\"75\"/><line x1=\"214.8\" y1=\"95\" x2=\"214.8\" y2=\"75\"/><line x1=\"231.9\" y1=\"95\" x2=\"231.9\" y2=\"75\"/><line x1=\"249.0\" y1=\"95\" x2=\"249.0\" y2=\"75\"/><line x1=\"266.1\" y1=\"95\" x2=\"266.1\" y2=\"75\"/><line x1=\"283.20000000000005\" y1=\"95\" x2=\"283.20000000000005\" y2=\"75\"/><line x1=\"300.3\" y1=\"95\" x2=\"300.3\" y2=\"75\"/><line x1=\"317.40000000000003\" y1=\"95\" x2=\"317.40000000000003\" y2=\"75\"/><line x1=\"334.5\" y1=\"95\" x2=\"334.5\" y2=\"75\"/><line x1=\"351.6\" y1=\"95\" x2=\"351.6\" y2=\"75\"/><line x1=\"368.70000000000005\" y1=\"95\" x2=\"368.70000000000005\" y2=\"75\"/><line x1=\"385.8\" y1=\"95\" x2=\"385.8\" y2=\"75\"/><line x1=\"402.90000000000003\" y1=\"95\" x2=\"402.90000000000003\" y2=\"75\"/><line x1=\"420.0\" y1=\"95\" x2=\"420.0\" y2=\"75\"/><text x=\"78\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">0</text><text x=\"163\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">5</text><text x=\"249\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">10</text><text x=\"334\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">15</text><text x=\"420\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">20</text><path d=\"M112 140 L112 100\" stroke=\"red\"/><path d=\"M104 108 L112 96 L120 108\" stroke=\"red\"/><text x=\"112\" y=\"155\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">第2格对齐</text></g></svg>",
+   "id": "mock-dx4-14-physics-3",
+   "no": "3",
+   "options": [
+    "A. $10.10\\ \\mathrm{mm}$",
+    "B. $10.1\\ \\mathrm{mm}$",
+    "C. $100.10\\ \\mathrm{mm}$",
+    "D. $100.1\\ \\mathrm{mm}$"
+   ],
+   "paperId": "mock-dx4-14-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "电路和电能模拟练习卷(1)（人教版2019版必修三第11章和第12章，仅第1页截图）",
+   "stem": "用游标卡尺测量一工件的宽度，下列记录的数据正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "游标卡尺读数"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "无原答案，自做并标注：接$A$、$B$时分流电阻为$R_1$、表头支路为$R_g+R_2$；接$A$、$C$时分流电阻为$R_1+R_2$、表头支路为$R_g$。比较可知$A$、$B$为$3\\ \\mathrm{A}$量程，$A$、$C$为$0.6\\ \\mathrm{A}$量程，A错误。满偏时：$I_g(R_g+R_2)=(3-I_g)R_1$，$I_gR_g=(0.6-I_g)(R_1+R_2)$，代入$I_g=0.1\\ \\mathrm{A}$、$R_g=20\\ \\Omega$解得$R_1=0.8\\ \\Omega$、$R_2=3.2\\ \\Omega$，B正确，C、D错误。",
+   "answer": "B",
+   "checkpointTags": [
+    "双量程电压表、双量程电流表的内部电路分析与接法判断",
+    "改装为大量程电流表",
+    "并联分流公式及应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"220\" viewBox=\"0 0 460 220\"><rect width=\"460\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif\" font-size=\"15\"><line x1=\"80\" y1=\"60\" x2=\"190\" y2=\"60\"/><circle cx=\"215\" cy=\"60\" r=\"16\" fill=\"white\"/><text x=\"215\" y=\"65\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">G</text><text x=\"215\" y=\"35\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">I₉ R₉</text><line x1=\"240\" y1=\"60\" x2=\"360\" y2=\"60\"/><line x1=\"80\" y1=\"60\" x2=\"80\" y2=\"150\"/><circle cx=\"80\" cy=\"150\" r=\"3.5\" fill=\"black\"/><text x=\"80\" y=\"175\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><rect x=\"110\" y=\"142\" width=\"60\" height=\"16\" fill=\"white\"/><text x=\"140.0\" y=\"176\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₁</text><line x1=\"80\" y1=\"150\" x2=\"110\" y2=\"150\"/><line x1=\"170\" y1=\"150\" x2=\"220\" y2=\"150\"/><circle cx=\"220\" cy=\"150\" r=\"3.5\" fill=\"black\"/><line x1=\"220\" y1=\"150\" x2=\"220\" y2=\"175\"/><text x=\"220\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><rect x=\"250\" y=\"142\" width=\"60\" height=\"16\" fill=\"white\"/><text x=\"280.0\" y=\"176\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₂</text><line x1=\"220\" y1=\"150\" x2=\"250\" y2=\"150\"/><line x1=\"310\" y1=\"150\" x2=\"360\" y2=\"150\"/><line x1=\"360\" y1=\"60\" x2=\"360\" y2=\"150\"/><circle cx=\"360\" cy=\"150\" r=\"3.5\" fill=\"black\"/><text x=\"360\" y=\"175\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"220\" viewBox=\"0 0 460 220\"><rect width=\"460\" height=\"220\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif\" font-size=\"15\"><line x1=\"80\" y1=\"60\" x2=\"190\" y2=\"60\"/><circle cx=\"215\" cy=\"60\" r=\"16\" fill=\"white\"/><text x=\"215\" y=\"65\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">G</text><text x=\"215\" y=\"35\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">I₉ R₉</text><line x1=\"240\" y1=\"60\" x2=\"360\" y2=\"60\"/><line x1=\"80\" y1=\"60\" x2=\"80\" y2=\"150\"/><circle cx=\"80\" cy=\"150\" r=\"3.5\" fill=\"black\"/><text x=\"80\" y=\"175\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><rect x=\"110\" y=\"142\" width=\"60\" height=\"16\" fill=\"white\"/><text x=\"140.0\" y=\"176\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₁</text><line x1=\"80\" y1=\"150\" x2=\"110\" y2=\"150\"/><line x1=\"170\" y1=\"150\" x2=\"220\" y2=\"150\"/><circle cx=\"220\" cy=\"150\" r=\"3.5\" fill=\"black\"/><line x1=\"220\" y1=\"150\" x2=\"220\" y2=\"175\"/><text x=\"220\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><rect x=\"250\" y=\"142\" width=\"60\" height=\"16\" fill=\"white\"/><text x=\"280.0\" y=\"176\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₂</text><line x1=\"220\" y1=\"150\" x2=\"250\" y2=\"150\"/><line x1=\"310\" y1=\"150\" x2=\"360\" y2=\"150\"/><line x1=\"360\" y1=\"60\" x2=\"360\" y2=\"150\"/><circle cx=\"360\" cy=\"150\" r=\"3.5\" fill=\"black\"/><text x=\"360\" y=\"175\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text></g></svg>",
+   "id": "mock-dx4-14-physics-4",
+   "no": "4",
+   "options": [
+    "A. 接$A$、$B$接线柱时，电表量程为$0\\sim0.6\\ \\mathrm{A}$",
+    "B. $R_1=0.8\\ \\Omega$",
+    "C. $R_2=2.4\\ \\Omega$",
+    "D. $R_g=5R_1$"
+   ],
+   "paperId": "mock-dx4-14-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "电路和电能模拟练习卷(1)（人教版2019版必修三第11章和第12章，仅第1页截图）",
+   "stem": "如图所示，某同学将一内阻$R_g=20\\ \\Omega$，满偏电流$I_g=100\\ \\mathrm{mA}$的表头，改装成双量程电流表。电流从$A$端流入，电流表有$0\\sim0.6\\ \\mathrm{A}$和$0\\sim3\\ \\mathrm{A}$两个量程。下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "双量程电流表",
+    "分流电阻"
+   ],
+   "type": "单选题",
+   "year": 2026
+  }
+ ]
+}

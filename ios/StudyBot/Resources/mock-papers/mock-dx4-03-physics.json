@@ -1,0 +1,42 @@
+{
+ "paper": {
+  "duration": 90,
+  "id": "mock-dx4-03-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 4,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "无原答案，自做并标注：甲串联最大电流为$1\\ \\mathrm{A}$，最大电压$1\\times(10+20+5)\\ \\mathrm{V}=35\\ \\mathrm{V}$，A错误。乙并联最大电压为$\\min\\{10,40,10\\}\\ \\mathrm{V}=10\\ \\mathrm{V}$，最大总电流$\\frac{10}{10}+\\frac{10}{20}+\\frac{10}{5}=3.5\\ \\mathrm{A}$，B正确。丙中$R_1$、$R_2$并联电压最大$10\\ \\mathrm{V}$（受$R_1$限制），此时干路电流$1+0.5=1.5\\ \\mathrm{A}$，总电压$10+1.5\\times5=17.5\\ \\mathrm{V}$，C正确。",
+   "answer": "BC",
+   "checkpointTags": [
+    "串联电路的电流、电压、总电阻规律",
+    "并联电路的电流、电压、总电阻规律",
+    "混联电路的等效电阻计算与电路简化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"200\" viewBox=\"0 0 760 200\"><rect width=\"760\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif\" font-size=\"15\"><circle cx=\"25\" cy=\"70\" r=\"3.5\" fill=\"black\"/><line x1=\"25\" y1=\"70\" x2=\"50\" y2=\"70\"/><rect x=\"50\" y=\"62\" width=\"46\" height=\"16\" fill=\"white\"/><text x=\"73.0\" y=\"57\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₁</text><line x1=\"96\" y1=\"70\" x2=\"120\" y2=\"70\"/><rect x=\"120\" y=\"62\" width=\"46\" height=\"16\" fill=\"white\"/><text x=\"143.0\" y=\"57\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₂</text><line x1=\"166\" y1=\"70\" x2=\"190\" y2=\"70\"/><rect x=\"190\" y=\"62\" width=\"46\" height=\"16\" fill=\"white\"/><text x=\"213.0\" y=\"57\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₃</text><line x1=\"236\" y1=\"70\" x2=\"260\" y2=\"70\"/><circle cx=\"260\" cy=\"70\" r=\"3.5\" fill=\"black\"/><text x=\"140\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">甲</text><circle cx=\"295\" cy=\"70\" r=\"3.5\" fill=\"black\"/><line x1=\"295\" y1=\"70\" x2=\"325\" y2=\"70\"/><line x1=\"325\" y1=\"40\" x2=\"325\" y2=\"100\"/><rect x=\"335\" y=\"32\" width=\"46\" height=\"16\" fill=\"white\"/><text x=\"358.0\" y=\"27\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₁</text><line x1=\"325\" y1=\"40\" x2=\"335\" y2=\"40\"/><line x1=\"381\" y1=\"40\" x2=\"410\" y2=\"40\"/><rect x=\"335\" y=\"62\" width=\"46\" height=\"16\" fill=\"white\"/><text x=\"358.0\" y=\"57\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₂</text><line x1=\"325\" y1=\"70\" x2=\"335\" y2=\"70\"/><line x1=\"381\" y1=\"70\" x2=\"410\" y2=\"70\"/><rect x=\"335\" y=\"92\" width=\"46\" height=\"16\" fill=\"white\"/><text x=\"358.0\" y=\"126\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₃</text><line x1=\"325\" y1=\"100\" x2=\"335\" y2=\"100\"/><line x1=\"381\" y1=\"100\" x2=\"410\" y2=\"100\"/><line x1=\"410\" y1=\"40\" x2=\"410\" y2=\"100\"/><line x1=\"410\" y1=\"70\" x2=\"440\" y2=\"70\"/><circle cx=\"440\" cy=\"70\" r=\"3.5\" fill=\"black\"/><text x=\"367\" y=\"140\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">乙</text><circle cx=\"475\" cy=\"70\" r=\"3.5\" fill=\"black\"/><line x1=\"475\" y1=\"70\" x2=\"500\" y2=\"70\"/><line x1=\"500\" y1=\"45\" x2=\"500\" y2=\"95\"/><rect x=\"510\" y=\"37\" width=\"46\" height=\"16\" fill=\"white\"/><text x=\"533.0\" y=\"32\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₁</text><line x1=\"500\" y1=\"45\" x2=\"510\" y2=\"45\"/><line x1=\"556\" y1=\"45\" x2=\"580\" y2=\"45\"/><rect x=\"510\" y=\"87\" width=\"46\" height=\"16\" fill=\"white\"/><text x=\"533.0\" y=\"121\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₂</text><line x1=\"500\" y1=\"95\" x2=\"510\" y2=\"95\"/><line x1=\"556\" y1=\"95\" x2=\"580\" y2=\"95\"/><line x1=\"580\" y1=\"45\" x2=\"580\" y2=\"95\"/><line x1=\"580\" y1=\"70\" x2=\"605\" y2=\"70\"/><rect x=\"605\" y=\"62\" width=\"46\" height=\"16\" fill=\"white\"/><text x=\"628.0\" y=\"57\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₃</text><line x1=\"651\" y1=\"70\" x2=\"675\" y2=\"70\"/><circle cx=\"675\" cy=\"70\" r=\"3.5\" fill=\"black\"/><text x=\"575\" y=\"140\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">丙</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"200\" viewBox=\"0 0 760 200\"><rect width=\"760\" height=\"200\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif\" font-size=\"15\"><circle cx=\"25\" cy=\"70\" r=\"3.5\" fill=\"black\"/><line x1=\"25\" y1=\"70\" x2=\"50\" y2=\"70\"/><rect x=\"50\" y=\"62\" width=\"46\" height=\"16\" fill=\"white\"/><text x=\"73.0\" y=\"57\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₁</text><line x1=\"96\" y1=\"70\" x2=\"120\" y2=\"70\"/><rect x=\"120\" y=\"62\" width=\"46\" height=\"16\" fill=\"white\"/><text x=\"143.0\" y=\"57\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₂</text><line x1=\"166\" y1=\"70\" x2=\"190\" y2=\"70\"/><rect x=\"190\" y=\"62\" width=\"46\" height=\"16\" fill=\"white\"/><text x=\"213.0\" y=\"57\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₃</text><line x1=\"236\" y1=\"70\" x2=\"260\" y2=\"70\"/><circle cx=\"260\" cy=\"70\" r=\"3.5\" fill=\"black\"/><text x=\"140\" y=\"120\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">甲</text><circle cx=\"295\" cy=\"70\" r=\"3.5\" fill=\"black\"/><line x1=\"295\" y1=\"70\" x2=\"325\" y2=\"70\"/><line x1=\"325\" y1=\"40\" x2=\"325\" y2=\"100\"/><rect x=\"335\" y=\"32\" width=\"46\" height=\"16\" fill=\"white\"/><text x=\"358.0\" y=\"27\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₁</text><line x1=\"325\" y1=\"40\" x2=\"335\" y2=\"40\"/><line x1=\"381\" y1=\"40\" x2=\"410\" y2=\"40\"/><rect x=\"335\" y=\"62\" width=\"46\" height=\"16\" fill=\"white\"/><text x=\"358.0\" y=\"57\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₂</text><line x1=\"325\" y1=\"70\" x2=\"335\" y2=\"70\"/><line x1=\"381\" y1=\"70\" x2=\"410\" y2=\"70\"/><rect x=\"335\" y=\"92\" width=\"46\" height=\"16\" fill=\"white\"/><text x=\"358.0\" y=\"126\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₃</text><line x1=\"325\" y1=\"100\" x2=\"335\" y2=\"100\"/><line x1=\"381\" y1=\"100\" x2=\"410\" y2=\"100\"/><line x1=\"410\" y1=\"40\" x2=\"410\" y2=\"100\"/><line x1=\"410\" y1=\"70\" x2=\"440\" y2=\"70\"/><circle cx=\"440\" cy=\"70\" r=\"3.5\" fill=\"black\"/><text x=\"367\" y=\"140\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">乙</text><circle cx=\"475\" cy=\"70\" r=\"3.5\" fill=\"black\"/><line x1=\"475\" y1=\"70\" x2=\"500\" y2=\"70\"/><line x1=\"500\" y1=\"45\" x2=\"500\" y2=\"95\"/><rect x=\"510\" y=\"37\" width=\"46\" height=\"16\" fill=\"white\"/><text x=\"533.0\" y=\"32\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₁</text><line x1=\"500\" y1=\"45\" x2=\"510\" y2=\"45\"/><line x1=\"556\" y1=\"45\" x2=\"580\" y2=\"45\"/><rect x=\"510\" y=\"87\" width=\"46\" height=\"16\" fill=\"white\"/><text x=\"533.0\" y=\"121\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₂</text><line x1=\"500\" y1=\"95\" x2=\"510\" y2=\"95\"/><line x1=\"556\" y1=\"95\" x2=\"580\" y2=\"95\"/><line x1=\"580\" y1=\"45\" x2=\"580\" y2=\"95\"/><line x1=\"580\" y1=\"70\" x2=\"605\" y2=\"70\"/><rect x=\"605\" y=\"62\" width=\"46\" height=\"16\" fill=\"white\"/><text x=\"628.0\" y=\"57\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">R₃</text><line x1=\"651\" y1=\"70\" x2=\"675\" y2=\"70\"/><circle cx=\"675\" cy=\"70\" r=\"3.5\" fill=\"black\"/><text x=\"575\" y=\"140\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">丙</text></g></svg>",
+   "id": "mock-dx4-03-physics-11",
+   "no": "11",
+   "options": [
+    "A. 图甲中电路两端允许加的最大电压为$60\\ \\mathrm{V}$",
+    "B. 图乙中电路允许通过的最大电流为$3.5\\ \\mathrm{A}$",
+    "C. 图丙中电路两端允许加的最大电压为$17.5\\ \\mathrm{V}$"
+   ],
+   "paperId": "mock-dx4-03-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "第十一章 电路及其应用 单元检测（A卷）",
+   "stem": "有三个电阻的阻值及额定电流分别为$R_1=10\\ \\Omega$，$I_1=1\\ \\mathrm{A}$，$R_2=20\\ \\Omega$，$I_2=2\\ \\mathrm{A}$，$R_3=5\\ \\Omega$，$I_3=2\\ \\mathrm{A}$。它们组成的电路如图甲、乙、丙所示，下列关于各图的说法中正确的是（　）（原卷仅有A、B、C三个选项）",
+   "subject": "物理",
+   "tags": [
+    "额定电流",
+    "串并联安全值"
+   ],
+   "type": "多选题",
+   "year": 2026
+  }
+ ]
+}

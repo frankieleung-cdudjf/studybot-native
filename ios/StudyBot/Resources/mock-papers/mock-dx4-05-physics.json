@@ -1,0 +1,274 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-dx4-05-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 42,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "（1）由几何关系，液面处出射光线与法线夹角的正弦为$\\frac{4}{5}$，液体中光线与法线夹角的正弦为$\\frac{9}{15}=\\frac{3}{5}$，由折射定律$n=\\frac{\\frac{4}{5}}{\\frac{3}{5}}=\\frac{4}{3}$。（2）光在空气中路程$10\\ \\mathrm{cm}$，在液体中路程$15\\ \\mathrm{cm}$，液体中光速$v=\\frac{c}{n}=\\frac{3c}{4}$，总时间$t=\\frac{0.10}{c}+\\frac{0.15}{3c/4}=1\\times10^{-9}\\ \\mathrm{s}$。",
+   "answer": "（1）$\\frac{4}{3}$　（2）$1\\times10^{-9}\\ \\mathrm{s}$",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射率与光速、波长的关系",
+    "折射光路作图与角度计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"260\" viewBox=\"0 0 520 260\"><rect width=\"520\" height=\"260\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,sans-serif\" font-size=\"16\"><path d=\"M150 60 L190 220 L370 220 L410 60\"/><path d=\"M165 100 L395 100\" stroke=\"#36c\"/><circle cx=\"280\" cy=\"215\" r=\"4\" fill=\"black\"/><line x1=\"280\" y1=\"215\" x2=\"395\" y2=\"100\" /><line x1=\"395\" y1=\"100\" x2=\"455\" y2=\"55\" /><text x=\"400\" y=\"90\" fill=\"black\" stroke=\"none\">α</text><text x=\"120\" y=\"55\" fill=\"black\" stroke=\"none\">R</text><text x=\"420\" y=\"105\" fill=\"black\" stroke=\"none\">h</text><text x=\"420\" y=\"220\" fill=\"black\" stroke=\"none\">H</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"260\" viewBox=\"0 0 520 260\"><rect width=\"520\" height=\"260\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,sans-serif\" font-size=\"16\"><path d=\"M150 60 L190 220 L370 220 L410 60\"/><path d=\"M165 100 L395 100\" stroke=\"#36c\"/><circle cx=\"280\" cy=\"215\" r=\"4\" fill=\"black\"/><line x1=\"280\" y1=\"215\" x2=\"395\" y2=\"100\" /><line x1=\"395\" y1=\"100\" x2=\"455\" y2=\"55\" /><text x=\"400\" y=\"90\" fill=\"black\" stroke=\"none\">α</text><text x=\"120\" y=\"55\" fill=\"black\" stroke=\"none\">R</text><text x=\"420\" y=\"105\" fill=\"black\" stroke=\"none\">h</text><text x=\"420\" y=\"220\" fill=\"black\" stroke=\"none\">H</text></g></svg>",
+   "id": "mock-dx4-05-physics-1",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-dx4-05-physics",
+   "province": "全国",
+   "score": 10,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（2025·甘肃卷·13）已知一圆台容器，高$H=15\\ \\mathrm{cm}$，上口径$R=13\\ \\mathrm{cm}$，容器底部中心有一质点，未装入水时，人眼从容器边缘无法观测到该质点，装入某种液体后，恰好可以看到，此时液面高度$h=12\\ \\mathrm{cm}$，人眼观测角度$\\alpha$满足$\\sin\\alpha=\\frac{3}{5}$，人眼到容器边缘的距离为$5\\ \\mathrm{cm}$。光在真空中的传播速度$c=3\\times10^8\\ \\mathrm{m/s}$，求：（1）该液体的折射率；（2）光从底部质点反射至人眼全过程的时间。",
+   "subject": "物理",
+   "tags": [
+    "折射定律",
+    "光速"
+   ],
+   "type": "计算题",
+   "year": 2026
+  },
+  {
+   "analysis": "入射时$\\sqrt{2}=\\frac{\\sin45^\\circ}{\\sin\\theta}$得折射角$\\theta=30^\\circ$；由几何关系出射点法线与竖直方向夹角为$60^\\circ$，出射时入射角为$30^\\circ$、折射角为$45^\\circ$，故出射光线与竖直方向夹角为$60^\\circ-45^\\circ=15^\\circ$。",
+   "answer": "B",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射光路作图与角度计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"260\" viewBox=\"0 0 520 260\"><rect width=\"520\" height=\"260\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,sans-serif\" font-size=\"16\"><circle cx=\"260\" cy=\"140\" r=\"95\"/><line x1=\"260\" y1=\"20\" x2=\"260\" y2=\"260\" stroke-dasharray=\"5 4\"/><line x1=\"185\" y1=\"65\" x2=\"260\" y2=\"45\" /><line x1=\"260\" y1=\"45\" x2=\"300\" y2=\"225\" /><line x1=\"300\" y1=\"225\" x2=\"275\" y2=\"285\" /><text x=\"175\" y=\"55\" fill=\"black\" stroke=\"none\">45°</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"260\" viewBox=\"0 0 520 260\"><rect width=\"520\" height=\"260\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,sans-serif\" font-size=\"16\"><circle cx=\"260\" cy=\"140\" r=\"95\"/><line x1=\"260\" y1=\"20\" x2=\"260\" y2=\"260\" stroke-dasharray=\"5 4\"/><line x1=\"185\" y1=\"65\" x2=\"260\" y2=\"45\" /><line x1=\"260\" y1=\"45\" x2=\"300\" y2=\"225\" /><line x1=\"300\" y1=\"225\" x2=\"275\" y2=\"285\" /><text x=\"175\" y=\"55\" fill=\"black\" stroke=\"none\">45°</text></g></svg>",
+   "id": "mock-dx4-05-physics-3",
+   "no": "3",
+   "options": [
+    "A. $0^\\circ$",
+    "B. $15^\\circ$",
+    "C. $30^\\circ$",
+    "D. $45^\\circ$"
+   ],
+   "paperId": "mock-dx4-05-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（2025·河南卷·2）折射率为$\\sqrt{2}$的玻璃圆柱水平放置，平行于其横截面的一束光线从顶点入射，光线与竖直方向的夹角为$45^\\circ$，如图所示。该光线从圆柱内射出时，与竖直方向的夹角为（不考虑光线在圆柱内的反射）（　　）",
+   "subject": "物理",
+   "tags": [
+    "折射定律",
+    "圆柱"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "光垂直射入一面不偏折，在另一面的入射角为$\\alpha$、折射角为$\\alpha+\\beta$，由折射定律$n=\\frac{\\sin(\\alpha+\\beta)}{\\sin\\alpha}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "折射率的定义与物理意义",
+    "平行玻璃砖的侧移与三棱镜色散"
+   ],
+   "id": "mock-dx4-05-physics-4",
+   "matchExcluded": true,
+   "no": "4",
+   "options": [
+    "A. $\\frac{\\sin(\\alpha+\\beta)}{\\sin\\alpha}$",
+    "B. $\\frac{\\sin(\\alpha+\\beta)}{\\sin\\beta}$",
+    "C. $\\frac{\\sin\\alpha}{\\sin\\beta}$",
+    "D. $\\frac{\\sin\\beta}{\\sin\\alpha}$"
+   ],
+   "paperId": "mock-dx4-05-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（2025·广东卷·4）如图为测量某种玻璃折射率的光路图。某单色光从空气垂直射入顶角为$\\alpha$的玻璃棱镜，出射光相对于入射光的偏转角为$\\beta$，该折射率为（　　）",
+   "subject": "物理",
+   "tags": [
+    "棱镜",
+    "折射率"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "玻璃中光速$v=\\frac{c}{1.5}$，穿过玻璃片比穿过等厚空气多用时间$\\Delta t=\\frac{10\\lambda}{v}-\\frac{10\\lambda}{c}=\\frac{5\\lambda}{c}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "折射率与光速、波长的关系",
+    "双缝干涉的图样"
+   ],
+   "id": "mock-dx4-05-physics-8",
+   "matchExcluded": true,
+   "no": "8",
+   "options": [
+    "A. $\\Delta t=\\frac{5\\lambda}{c}$",
+    "B. $\\Delta t=\\frac{15\\lambda}{2c}$",
+    "C. $\\Delta t=\\frac{10\\lambda}{c}$",
+    "D. $\\Delta t=\\frac{15\\lambda}{c}$"
+   ],
+   "paperId": "mock-dx4-05-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（2020·山东卷·3）双缝干涉实验装置的截面图如图所示。光源$S$到$S_1$、$S_2$的距离相等，$O$点为$S_1$、$S_2$连线中垂线与光屏的交点。光源$S$发出的波长为$\\lambda$的光，经$S_1$出射后垂直穿过玻璃片传播到$O$点，经$S_2$出射后直接传播到$O$点，由$S_1$到$O$点与由$S_2$到$O$点，光传播的时间差为$\\Delta t$。玻璃片厚度为$10\\lambda$，玻璃对该波长光的折射率为$1.5$，空气中光速为$c$，不计光在玻璃片内的反射。以下判断正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "光速",
+    "折射率"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "等腰直角棱镜两次反射相当于光线方向依次转过直角，由几何关系出射光线与入射光线垂直，偏转角恒为$90^\\circ$，与入射角和折射率无关。",
+   "answer": "A",
+   "checkpointTags": [
+    "全反射棱镜",
+    "折射光路作图与角度计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"260\" viewBox=\"0 0 520 260\"><rect width=\"520\" height=\"260\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,sans-serif\" font-size=\"16\"><path d=\"M150 220 L150 60 L370 220 Z\"/><text x=\"135\" y=\"55\" fill=\"black\" stroke=\"none\">A</text><text x=\"135\" y=\"240\" fill=\"black\" stroke=\"none\">B</text><text x=\"375\" y=\"240\" fill=\"black\" stroke=\"none\">C</text><line x1=\"150\" y1=\"130\" x2=\"280\" y2=\"165\" /><line x1=\"280\" y1=\"165\" x2=\"205\" y2=\"220\" /><line x1=\"205\" y1=\"220\" x2=\"300\" y2=\"90\" /></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"260\" viewBox=\"0 0 520 260\"><rect width=\"520\" height=\"260\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,sans-serif\" font-size=\"16\"><path d=\"M150 220 L150 60 L370 220 Z\"/><text x=\"135\" y=\"55\" fill=\"black\" stroke=\"none\">A</text><text x=\"135\" y=\"240\" fill=\"black\" stroke=\"none\">B</text><text x=\"375\" y=\"240\" fill=\"black\" stroke=\"none\">C</text><line x1=\"150\" y1=\"130\" x2=\"280\" y2=\"165\" /><line x1=\"280\" y1=\"165\" x2=\"205\" y2=\"220\" /><line x1=\"205\" y1=\"220\" x2=\"300\" y2=\"90\" /></g></svg>",
+   "id": "mock-dx4-05-physics-10",
+   "no": "10",
+   "options": [
+    "A. 等于$90^\\circ$",
+    "B. 大于$90^\\circ$",
+    "C. 小于$90^\\circ$",
+    "D. 与棱镜的折射率有关"
+   ],
+   "paperId": "mock-dx4-05-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（2023·浙江1月选考·13）如图所示为一斜边镀银的等腰直角棱镜的截面图。一细黄光束从直角边$AB$以角度$\\theta$入射，依次经$AC$和$BC$两次反射，从直角边$AC$出射。出射光线相对于入射光线偏转了$\\alpha$角，则$\\alpha$（　　）",
+   "subject": "物理",
+   "tags": [
+    "棱镜",
+    "反射"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "亮点出现与消失对应光在溶液—空气界面恰好全反射的两个临界位置，转过角度$\\omega\\Delta t$与临界角$C$满足$C=\\frac{\\omega\\Delta t}{2}$，由$\\sin C=\\frac{1}{n_x}$得$n_x=\\frac{1}{\\sin\\frac{\\omega\\Delta t}{2}}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角"
+   ],
+   "id": "mock-dx4-05-physics-13",
+   "matchExcluded": true,
+   "no": "13",
+   "options": [
+    "A. $\\frac{1}{\\sin\\frac{\\omega\\Delta t}{2}}$",
+    "B. $\\frac{1}{\\sin\\frac{\\pi-\\omega\\Delta t}{2}}$",
+    "C. $\\frac{n}{\\sin\\frac{\\omega\\Delta t}{2}}$",
+    "D. $\\frac{n}{\\sin\\frac{\\pi-\\omega\\Delta t}{2}}$"
+   ],
+   "paperId": "mock-dx4-05-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（2025·浙江1月选考·10）测量透明溶液折射率的装置如图甲所示。在转盘上共轴放置一圆柱形容器，容器被透明隔板平分为两部分，一半充满待测溶液，另一半是空气。一束激光从左侧沿直径方向入射，右侧放置足够大的观测屏。在某次实验中，容器从图乙（俯视图）所示位置开始逆时针匀速旋转，此时观测屏上无亮点；随着继续转动，亮点突然出现，并开始计时，经$\\Delta t$后亮点消失。已知转盘转动角速度为$\\omega$，空气折射率为1，隔板折射率为$n$，则待测溶液折射率$n_x$为（光从折射率$n_1$的介质射入折射率$n_2$的介质，入射角与折射角分别为$\\theta_1$与$\\theta_2$，有$\\frac{\\sin\\theta_1}{\\sin\\theta_2}=\\frac{n_2}{n_1}$）（　　）",
+   "subject": "物理",
+   "tags": [
+    "全反射",
+    "临界角"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "在$MQ$边折射角满足$\\sin r=\\frac{\\sin45^\\circ}{\\sqrt{2}}=\\frac{1}{2}$，$r=30^\\circ$，A错误；到达$MN$边入射角为$60^\\circ$，大于临界角$45^\\circ$，发生全反射不能射出，B错误、C正确；之后到达$NP$边入射角$30^\\circ$可射出，D错误。",
+   "answer": "C",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"260\" viewBox=\"0 0 520 260\"><rect width=\"520\" height=\"260\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,sans-serif\" font-size=\"16\"><rect x=\"130\" y=\"70\" width=\"260\" height=\"130\"/><text x=\"120\" y=\"62\" fill=\"black\" stroke=\"none\">M</text><text x=\"395\" y=\"62\" fill=\"black\" stroke=\"none\">N</text><text x=\"395\" y=\"220\" fill=\"black\" stroke=\"none\">P</text><text x=\"120\" y=\"220\" fill=\"black\" stroke=\"none\">Q</text><circle cx=\"130\" cy=\"135\" r=\"4\" fill=\"black\"/><text x=\"138\" y=\"129\" fill=\"black\" stroke=\"none\">O</text><line x1=\"60\" y1=\"80\" x2=\"130\" y2=\"135\" /><line x1=\"130\" y1=\"135\" x2=\"300\" y2=\"70\" /><line x1=\"300\" y1=\"70\" x2=\"390\" y2=\"150\" /><line x1=\"390\" y1=\"150\" x2=\"450\" y2=\"110\" /></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"260\" viewBox=\"0 0 520 260\"><rect width=\"520\" height=\"260\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,sans-serif\" font-size=\"16\"><rect x=\"130\" y=\"70\" width=\"260\" height=\"130\"/><text x=\"120\" y=\"62\" fill=\"black\" stroke=\"none\">M</text><text x=\"395\" y=\"62\" fill=\"black\" stroke=\"none\">N</text><text x=\"395\" y=\"220\" fill=\"black\" stroke=\"none\">P</text><text x=\"120\" y=\"220\" fill=\"black\" stroke=\"none\">Q</text><circle cx=\"130\" cy=\"135\" r=\"4\" fill=\"black\"/><text x=\"138\" y=\"129\" fill=\"black\" stroke=\"none\">O</text><line x1=\"60\" y1=\"80\" x2=\"130\" y2=\"135\" /><line x1=\"130\" y1=\"135\" x2=\"300\" y2=\"70\" /><line x1=\"300\" y1=\"70\" x2=\"390\" y2=\"150\" /><line x1=\"390\" y1=\"150\" x2=\"450\" y2=\"110\" /></g></svg>",
+   "id": "mock-dx4-05-physics-27",
+   "no": "27",
+   "options": [
+    "A. 在$MQ$边的折射角为$60^\\circ$",
+    "B. 在$MN$边的入射角为$45^\\circ$",
+    "C. 不能从$MN$边射出",
+    "D. 不能从$NP$边射出"
+   ],
+   "paperId": "mock-dx4-05-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（2021·海南卷·6）如图，长方体玻璃砖的横截面为矩形$MNPQ$，$MN=2NP$，其折射率为$\\sqrt{2}$。一束单色光在纸面内以$\\alpha=45^\\circ$的入射角从空气射向$MQ$边的中点$O$，则该束单色光（　　）",
+   "subject": "物理",
+   "tags": [
+    "玻璃砖",
+    "全反射"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "相邻条纹间距$\\Delta x=\\frac{a}{4}$，A、B错误；由$\\Delta x=\\frac{l\\lambda}{d}$得$d=\\frac{4l\\lambda}{a}$，C正确。",
+   "answer": "C",
+   "checkpointTags": [
+    "条纹间距公式",
+    "双缝干涉的图样"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"260\" viewBox=\"0 0 520 260\"><rect width=\"520\" height=\"260\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,sans-serif\" font-size=\"16\"><line x1=\"120\" y1=\"40\" x2=\"120\" y2=\"220\" /><line x1=\"400\" y1=\"40\" x2=\"400\" y2=\"220\" /><line x1=\"400\" y1=\"70\" x2=\"430\" y2=\"70\" /><line x1=\"400\" y1=\"100\" x2=\"430\" y2=\"100\" /><line x1=\"400\" y1=\"130\" x2=\"430\" y2=\"130\" /><line x1=\"400\" y1=\"160\" x2=\"430\" y2=\"160\" /><line x1=\"400\" y1=\"190\" x2=\"430\" y2=\"190\" /><text x=\"85\" y=\"135\" fill=\"black\" stroke=\"none\">双缝</text><text x=\"435\" y=\"135\" fill=\"black\" stroke=\"none\">屏</text><line x1=\"120\" y1=\"130\" x2=\"400\" y2=\"130\" stroke-dasharray=\"5 4\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"520\" height=\"260\" viewBox=\"0 0 520 260\"><rect width=\"520\" height=\"260\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"PingFang SC,Microsoft YaHei,sans-serif\" font-size=\"16\"><line x1=\"120\" y1=\"40\" x2=\"120\" y2=\"220\" /><line x1=\"400\" y1=\"40\" x2=\"400\" y2=\"220\" /><line x1=\"400\" y1=\"70\" x2=\"430\" y2=\"70\" /><line x1=\"400\" y1=\"100\" x2=\"430\" y2=\"100\" /><line x1=\"400\" y1=\"130\" x2=\"430\" y2=\"130\" /><line x1=\"400\" y1=\"160\" x2=\"430\" y2=\"160\" /><line x1=\"400\" y1=\"190\" x2=\"430\" y2=\"190\" /><text x=\"85\" y=\"135\" fill=\"black\" stroke=\"none\">双缝</text><text x=\"435\" y=\"135\" fill=\"black\" stroke=\"none\">屏</text><line x1=\"120\" y1=\"130\" x2=\"400\" y2=\"130\" stroke-dasharray=\"5 4\"/></g></svg>",
+   "id": "mock-dx4-05-physics-33",
+   "no": "33",
+   "options": [
+    "A. 相邻两亮条纹间距为$\\frac{a}{5}$",
+    "B. 相邻两暗条纹间距为$\\frac{a}{5}$",
+    "C. 双缝之间的距离为$\\frac{4l\\lambda}{a}$",
+    "D. 双缝之间的距离为$\\frac{a}{4l\\lambda}$"
+   ],
+   "paperId": "mock-dx4-05-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（2025·重庆卷·4）杨氏双缝干涉实验中，双缝与光屏距离为$l$，波长为$\\lambda$的激光垂直入射到双缝上，在屏上出现如图所示的干涉图样。某同学在光屏上标记两条亮纹中心位置并测其间距为$a$（图中两标记亮纹之间有4个条纹间隔），则（　　）",
+   "subject": "物理",
+   "tags": [
+    "双缝干涉",
+    "条纹间距"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "蓝、红光频率不同不能干涉，A错误。$\\Delta x_{蓝}=\\frac{500}{0.5}\\times440\\ \\mathrm{nm}=0.44\\ \\mathrm{mm}$，$\\Delta x_{红}=0.66\\ \\mathrm{mm}$，B正确；$1.32\\ \\mathrm{mm}$是两者的公倍数（$3\\times0.44=2\\times0.66$），C正确；$1.98\\ \\mathrm{mm}$不是蓝光条纹间距的整数倍，D错误。",
+   "answer": "BC",
+   "checkpointTags": [
+    "条纹间距公式",
+    "条纹间距的影响因素",
+    "光的干涉现象与相干条件"
+   ],
+   "id": "mock-dx4-05-physics-35",
+   "no": "35",
+   "options": [
+    "A. 蓝光与红光之间能发生干涉形成条纹",
+    "B. 蓝光相邻条纹间距比红光相邻条纹间距小",
+    "C. 距中央亮条纹中心$1.32\\ \\mathrm{mm}$处蓝光和红光亮条纹中心重叠",
+    "D. 距中央亮条纹中心$1.98\\ \\mathrm{mm}$处蓝光和红光亮条纹中心重叠"
+   ],
+   "paperId": "mock-dx4-05-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "专题十四 光学 电磁波",
+   "stem": "（2025·陕晋青宁·9）在双缝干涉实验中，某实验小组用波长为$440\\ \\mathrm{nm}$的蓝色激光和波长为$660\\ \\mathrm{nm}$的红色激光组成的复合光垂直照射双缝，双缝间距为$0.5\\ \\mathrm{mm}$，双缝到屏的距离为$500\\ \\mathrm{mm}$，则屏上（　　）",
+   "subject": "物理",
+   "tags": [
+    "双缝干涉",
+    "条纹间距"
+   ],
+   "type": "多选题",
+   "year": 2026
+  }
+ ]
+}
