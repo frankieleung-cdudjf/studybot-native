@@ -1,5 +1,5 @@
 {
- "batch": "定向补缺第4批合入（2026-12-14，Victoria 02:16明确同意）新增17套/221题（数学54、物理48、化学87、生物32；终查重剔除143题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1416套、结构化1409套/19705题，距25000差5295道。三镜像已同步。语文/地理零新增。",
+ "batch": "定向补缺第5批合入（2026-12-14，Victoria 02:16明确同意）新增19套/323题（{'物理': 96, '化学': 100, '生物': 127}；终查重剔除18题，跳过明示，checkpointTags命中2503考点原文，英语零收，图示闸门missing=0）；累计1435套、结构化1428套/20028题，距25000差4972道。三镜像已同步。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -43715,28 +43715,617 @@
    "title": "高二数学导数单元测试卷",
    "totalScore": 35,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2026-2027学年度上期高2028届半期考试物理试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx5-01-physics",
+   "note": "定向补缺第5批合入（双验闸门，终查重后入库14题，跳过明示，逐题多标签，图示闸门）",
+   "paperFile": {
+    "filename": "2026-2027学年度上期高2028届半期考试物理试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "未知（卷面未标注）",
+   "questionCount": 14,
+   "structure": {
+    "objective": 9,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx5-01-physics.json",
+   "subject": "物理",
+   "title": "2026-2027学年度上期高2028届半期考试物理试卷",
+   "totalScore": 96,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2024-2025学年度下期高中2023级期末考试化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx5-02-chemistry",
+   "note": "定向补缺第5批合入（双验闸门，终查重后入库15题，跳过明示，逐题多标签，图示闸门）",
+   "paperFile": {
+    "filename": "2024-2025学年度下期高中2023级期末考试化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "未知（卷面未标注）",
+   "questionCount": 15,
+   "structure": {
+    "objective": 11,
+    "subjective": 4
+   },
+   "structuredFile": "mock-dx5-02-chemistry.json",
+   "subject": "化学",
+   "title": "2024-2025学年度下期高中2023级期末考试化学",
+   "totalScore": 88,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "2024-2025学年度下期高中2023级期末考试生物学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx5-03-biology",
+   "note": "定向补缺第5批合入（双验闸门，终查重后入库20题，跳过明示，逐题多标签，图示闸门）",
+   "paperFile": {
+    "filename": "2024-2025学年度下期高中2023级期末考试生物学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "未知（卷面未标注）",
+   "questionCount": 20,
+   "structure": {
+    "objective": 15,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx5-03-biology.json",
+   "subject": "生物",
+   "title": "2024-2025学年度下期高中2023级期末考试生物学",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "树德中学高2025级高二上学期半期测试物理试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx5-04-physics",
+   "note": "定向补缺第5批合入（双验闸门，终查重后入库13题，跳过明示，逐题多标签，图示闸门）",
+   "paperFile": {
+    "filename": "树德中学高2025级高二上学期半期测试物理试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "四川",
+   "questionCount": 13,
+   "structure": {
+    "objective": 8,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx5-04-physics.json",
+   "subject": "物理",
+   "title": "树德中学高2025级高二上学期半期测试物理试题",
+   "totalScore": 92,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2024—2025学年度上期高中2023级期末考试物理",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx5-05-physics",
+   "note": "定向补缺第5批合入（双验闸门，终查重后入库13题，跳过明示，逐题多标签，图示闸门）",
+   "paperFile": {
+    "filename": "2024—2025学年度上期高中2023级期末考试物理",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "四川",
+   "questionCount": 13,
+   "structure": {
+    "objective": 8,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx5-05-physics.json",
+   "subject": "物理",
+   "title": "2024—2025学年度上期高中2023级期末考试物理",
+   "totalScore": 92,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "2025—2026学年度上期高2024级期末考试物理试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx5-06-physics",
+   "note": "定向补缺第5批合入（双验闸门，终查重后入库13题，跳过明示，逐题多标签，图示闸门）",
+   "paperFile": {
+    "filename": "2025—2026学年度上期高2024级期末考试物理试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "四川",
+   "questionCount": 13,
+   "structure": {
+    "objective": 8,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx5-06-physics.json",
+   "subject": "物理",
+   "title": "2025—2026学年度上期高2024级期末考试物理试卷",
+   "totalScore": 92,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2024级高二下学期定时练习 化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx5-07",
+   "note": "定向补缺第5批合入（双验闸门，终查重后入库17题，跳过明示，逐题多标签，图示闸门）",
+   "paperFile": {
+    "filename": "2024级高二下学期定时练习 化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 17,
+   "structure": {
+    "objective": 13,
+    "subjective": 4
+   },
+   "structuredFile": "mock-dx5-07-chemistry.json",
+   "subject": "化学",
+   "title": "2024级高二下学期定时练习 化学",
+   "totalScore": 94,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2024级高二下学期定时练习 生物学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx5-08",
+   "note": "定向补缺第5批合入（双验闸门，终查重后入库20题，跳过明示，逐题多标签，图示闸门）",
+   "paperFile": {
+    "filename": "2024级高二下学期定时练习 生物学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 20,
+   "structure": {
+    "objective": 15,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx5-08-biology.json",
+   "subject": "生物",
+   "title": "2024级高二下学期定时练习 生物学",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2024～2025学年度上期期末高二年级调研考试 物理",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx5-09",
+   "note": "定向补缺第5批合入（双验闸门，终查重后入库14题，跳过明示，逐题多标签，图示闸门）",
+   "paperFile": {
+    "filename": "2024～2025学年度上期期末高二年级调研考试 物理",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 14,
+   "structure": {
+    "objective": 9,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx5-09-physics.json",
+   "subject": "物理",
+   "title": "2024～2025学年度上期期末高二年级调研考试 物理",
+   "totalScore": 96,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "内江市高中2026届零模试题 化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx5-10-chem",
+   "note": "定向补缺第5批合入（双验闸门，终查重后入库17题，跳过明示，逐题多标签，图示闸门）",
+   "paperFile": {
+    "filename": "内江市高中2026届零模试题 化学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "四川省内江市",
+   "questionCount": 17,
+   "structure": {
+    "objective": 13,
+    "subjective": 4
+   },
+   "structuredFile": "mock-dx5-10-chem.json",
+   "subject": "化学",
+   "title": "内江市高中2026届零模试题 化学",
+   "totalScore": 94,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "内江市高中2026届零模试题 生物学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx5-11-bio",
+   "note": "定向补缺第5批合入（双验闸门，终查重后入库19题，跳过明示，逐题多标签，图示闸门）",
+   "paperFile": {
+    "filename": "内江市高中2026届零模试题 生物学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "四川省内江市",
+   "questionCount": 19,
+   "structure": {
+    "objective": 14,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx5-11-bio.json",
+   "subject": "生物",
+   "title": "内江市高中2026届零模试题 生物学",
+   "totalScore": 97,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "成都石室中学2024-2025学年度下期高2026届零诊模拟考试 化学试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx5-12-chem",
+   "note": "定向补缺第5批合入（双验闸门，终查重后入库17题，跳过明示，逐题多标签，图示闸门）",
+   "paperFile": {
+    "filename": "成都石室中学2024-2025学年度下期高2026届零诊模拟考试 化学试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "四川省成都市",
+   "questionCount": 17,
+   "structure": {
+    "objective": 13,
+    "subjective": 4
+   },
+   "structuredFile": "mock-dx5-12-chem.json",
+   "subject": "化学",
+   "title": "成都石室中学2024-2025学年度下期高2026届零诊模拟考试 化学试题",
+   "totalScore": 94,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "成都石室中学2024—2025学年度下期高2026届零诊模拟生物试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx5-13-bio",
+   "note": "定向补缺第5批合入（双验闸门，终查重后入库19题，跳过明示，逐题多标签，图示闸门）",
+   "paperFile": {
+    "filename": "成都石室中学2024—2025学年度下期高2026届零诊模拟生物试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "四川省成都市",
+   "questionCount": 19,
+   "structure": {
+    "objective": 14,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx5-13-bio.json",
+   "subject": "生物",
+   "title": "成都石室中学2024—2025学年度下期高2026届零诊模拟生物试卷",
+   "totalScore": 97,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "绵阳南山中学2025年春季高二期末热身考试化学试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx5-14-chem",
+   "note": "定向补缺第5批合入（双验闸门，终查重后入库16题，跳过明示，逐题多标签，图示闸门）",
+   "paperFile": {
+    "filename": "绵阳南山中学2025年春季高二期末热身考试化学试题",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "四川省绵阳市",
+   "questionCount": 16,
+   "structure": {
+    "objective": 12,
+    "subjective": 4
+   },
+   "structuredFile": "mock-dx5-14-chem.json",
+   "subject": "化学",
+   "title": "绵阳南山中学2025年春季高二期末热身考试化学试题",
+   "totalScore": 91,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "绵阳南山中学高2023级高二下期期末热身考试生物学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx5-15-bio",
+   "note": "定向补缺第5批合入（双验闸门，终查重后入库28题，跳过明示，逐题多标签，图示闸门）",
+   "paperFile": {
+    "filename": "绵阳南山中学高2023级高二下期期末热身考试生物学",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "四川省绵阳市",
+   "questionCount": 28,
+   "structure": {
+    "objective": 25,
+    "subjective": 3
+   },
+   "structuredFile": "mock-dx5-15-bio.json",
+   "subject": "生物",
+   "title": "绵阳南山中学高2023级高二下期期末热身考试生物学",
+   "totalScore": 90,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "2024—2025学年度下期高2027届期末考试物理试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx5-16-physics",
+   "note": "定向补缺第5批合入（双验闸门，终查重后入库15题，跳过明示，逐题多标签，图示闸门）",
+   "paperFile": {
+    "filename": "2024—2025学年度下期高2027届期末考试物理试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "未注明",
+   "questionCount": 15,
+   "structure": {
+    "objective": 10,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx5-16-physics.json",
+   "subject": "物理",
+   "title": "2024—2025学年度下期高2027届期末考试物理试卷",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "成都市2023级高中毕业班摸底测试物理试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx5-17-physics",
+   "note": "定向补缺第5批合入（双验闸门，终查重后入库14题，跳过明示，逐题多标签，图示闸门）",
+   "paperFile": {
+    "filename": "成都市2023级高中毕业班摸底测试物理试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "四川",
+   "questionCount": 14,
+   "structure": {
+    "objective": 9,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx5-17-physics.json",
+   "subject": "物理",
+   "title": "成都市2023级高中毕业班摸底测试物理试卷",
+   "totalScore": 96,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "成都市2023级高中毕业班摸底测试化学试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx5-18-chem",
+   "note": "定向补缺第5批合入（双验闸门，终查重后入库18题，跳过明示，逐题多标签，图示闸门）",
+   "paperFile": {
+    "filename": "成都市2023级高中毕业班摸底测试化学试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "四川",
+   "questionCount": 18,
+   "structure": {
+    "objective": 14,
+    "subjective": 4
+   },
+   "structuredFile": "mock-dx5-18-chem.json",
+   "subject": "化学",
+   "title": "成都市2023级高中毕业班摸底测试化学试卷",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "成都市2023级高中毕业班摸底测试生物学试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-dx5-19-bio",
+   "note": "定向补缺第5批合入（双验闸门，终查重后入库21题，跳过明示，逐题多标签，图示闸门）",
+   "paperFile": {
+    "filename": "成都市2023级高中毕业班摸底测试生物学试卷",
+    "sourceName": "公开转载",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "四川",
+   "questionCount": 21,
+   "structure": {
+    "objective": 16,
+    "subjective": 5
+   },
+   "structuredFile": "mock-dx5-19-bio.json",
+   "subject": "生物",
+   "title": "成都市2023级高中毕业班摸底测试生物学试卷",
+   "totalScore": 100,
+   "year": 2025
   }
  ],
  "perSubject": {
-  "化学": {
-   "papers": 275,
-   "structured": 3693
-  },
-  "数学": {
-   "papers": 339,
-   "structured": 4547
-  },
-  "物理": {
-   "papers": 321,
-   "structured": 3680
-  },
-  "生物": {
-   "papers": 263,
-   "structured": 3700
-  },
   "英语": {
    "papers": 218,
    "structured": 4085
+  },
+  "数学": {
+   "papers": 337,
+   "structured": 4547
+  },
+  "物理": {
+   "papers": 327,
+   "structured": 3776
+  },
+  "化学": {
+   "papers": 279,
+   "structured": 3793
+  },
+  "生物": {
+   "papers": 267,
+   "structured": 3827
   }
  },
  "scope": "2022-2026年全国各地高中模拟试卷，5科（数英物化生），高一至高三",

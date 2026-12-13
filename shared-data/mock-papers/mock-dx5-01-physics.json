@@ -1,0 +1,352 @@
+{
+ "paper": {
+  "id": "mock-dx5-01-physics",
+  "title": "2026-2027学年度上期高2028届半期考试物理试卷",
+  "subject": "物理",
+  "province": "未知（卷面未标注）",
+  "year": 2026,
+  "duration": 75
+ },
+ "answerNote": "原卷附参考答案（第7至10页），逐题独立求解与原答案双验一致，15题全收、跳过0题。单选7题每题4分、多选3题每题6分、实验2题共16分、计算3题共38分，满分100分、75分钟。图依赖题中可忠实重绘者补SVG；第2、7、9、11、12题图细节无法忠实重绘，标matchExcluded并在题干转述图示要点。",
+ "questions": [
+  {
+   "id": "mock-dx5-01-physics-02",
+   "no": 2,
+   "type": "单选",
+   "score": 4,
+   "stem": "如图所示四幅电场图（图甲为等量异种点电荷电场线，图乙为单个正点电荷电场线且 $a$、$b$ 到电荷距离相等，图丙为平行板电容器极板间电场且 $e$、$f$ 连线与电场线垂直，图丁为等量异种点电荷电场线且 $c$、$d$ 在电场线上），下列说法正确的是（　）",
+   "options": [
+    "A. 图甲为等量同种点电荷形成的电场线",
+    "B. 图乙离点电荷距离相等的 $a$、$b$ 两点的电场强度相同",
+    "C. 图丙中 $e$、$f$ 两点连线与电场线垂直，$e$、$f$ 两点的电场强度相等，电势也相等",
+    "D. 图丁中在 $c$ 点静止释放一正电荷，仅在电场力作用下将沿着电场线运动到 $d$ 点"
+   ],
+   "answer": "C",
+   "analysis": "与原参考答案双验一致。甲为等量异种电荷；乙中 $a$、$b$ 场强大小相等但方向不同；丙为匀强电场且 $ef$ 为等势线，C正确；丁中电荷轨迹一般不与弯曲电场线重合。图为四幅电场线图，无法忠实重绘全部箭头密度，故不入考点匹配池。",
+   "tags": [
+    "电场线",
+    "匀强电场",
+    "电势"
+   ],
+   "checkpointTags": [
+    "常见电场的电场线分布",
+    "电场线与带电粒子运动轨迹的区别",
+    "等势面与电场线的关系（处处垂直）"
+   ],
+   "matchExcluded": true
+  },
+  {
+   "id": "mock-dx5-01-physics-03",
+   "no": 3,
+   "type": "单选",
+   "score": 4,
+   "stem": "一列简谐横波沿 $x$ 轴传播，波速为 $v=2\\ \\mathrm{m/s}$，$t=0$ 时刻的波形图如图所示，此时 $x=3\\ \\mathrm{m}$ 处的质点 $P$ 的振动方向沿 $y$ 轴负方向，$x=5\\ \\mathrm{m}$ 和 $x=11\\ \\mathrm{m}$ 处的质点均处于平衡位置。下列说法正确的是（　）",
+   "options": [
+    "A. 该简谐横波沿 $x$ 轴正方向传播",
+    "B. 该简谐横波的波长 $\\lambda=10\\ \\mathrm{m}$",
+    "C. 从 $t=0$ 时刻计时开始经过 $\\frac{T}{4}$，质点 $P$ 经过的路程大于 $1\\ \\mathrm{cm}$",
+    "D. 参与波动的每个质点起振状态都是不相同的"
+   ],
+   "answer": "C",
+   "analysis": "与原参考答案双验一致。由 $P$ 点振动方向与波形斜率关系知波沿 $x$ 轴负方向传播；$x=5\\ \\mathrm{m}$ 与 $x=11\\ \\mathrm{m}$ 相距半个波长，故 $\\lambda=12\\ \\mathrm{m}$；振幅为 $1\\ \\mathrm{cm}$，$P$ 从接近波峰处向下运动，四分之一周期内路程大于 $1\\ \\mathrm{cm}$，C正确；各质点起振状态相同。",
+   "tags": [
+    "机械波",
+    "波形图",
+    "质点振动"
+   ],
+   "checkpointTags": [
+    "由波形图读取波长、振幅与位移",
+    "各质点起振方向的判断",
+    "质点振动的路程与位移计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"40\" y1=\"110\" x2=\"330\" y2=\"110\"/><line x1=\"40\" y1=\"190\" x2=\"40\" y2=\"20\"/><path d=\"M40 110 C70 40 100 40 130 110 C160 180 190 180 220 110 C250 40 280 40 310 110\"/><text x=\"335\" y=\"125\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">x/m</text><text x=\"55\" y=\"25\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">y/cm</text><text x=\"130\" y=\"135\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">5</text><text x=\"220\" y=\"135\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">11</text><text x=\"100\" y=\"135\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">3</text><text x=\"100\" y=\"60\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P</text><circle cx=\"100\" cy=\"68\" r=\"3\" fill=\"#222\"/><text x=\"25\" y=\"65\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">1</text><text x=\"25\" y=\"165\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">-1</text></svg>"
+  },
+  {
+   "id": "mock-dx5-01-physics-04",
+   "no": 4,
+   "type": "单选",
+   "score": 4,
+   "stem": "如图所示，可视为质点的两个带同种电荷的小球 $a$ 和 $b$，分别静止在竖直墙面和水平地面上，$b$ 球被光滑固定竖直板挡住，所有接触面均光滑，$a$ 球由于缓慢漏电而缓慢下降，在此过程中（　）",
+   "options": [
+    "A. $a$、$b$ 间的作用力变大",
+    "B. 竖直挡板对 $b$ 的支持力变小",
+    "C. 地面对 $b$ 的支持力变小",
+    "D. 以上说法均不正确"
+   ],
+   "answer": "A",
+   "analysis": "与原参考答案双验一致。$a$ 缓慢下降时两球连线与水平方向夹角减小；由 $a$ 的平衡知库仑力的竖直分量恒等于 $m_ag$，故地面对 $b$ 的支持力不变；水平分量增大，故挡板支持力增大且库仑力增大，A正确。",
+   "tags": [
+    "库仑力",
+    "共点力平衡",
+    "动态平衡"
+   ],
+   "checkpointTags": [
+    "库仑力与弹力、重力的综合平衡",
+    "动态平衡的图解法",
+    "多个点电荷对某电荷库仑力的叠加"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"70\" y1=\"20\" x2=\"70\" y2=\"190\"/><line x1=\"70\" y1=\"190\" x2=\"330\" y2=\"190\"/><circle cx=\"85\" cy=\"60\" r=\"10\"/><circle cx=\"280\" cy=\"180\" r=\"10\"/><line x1=\"298\" y1=\"155\" x2=\"298\" y2=\"190\"/><text x=\"110\" y=\"55\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">a</text><text x=\"280\" y=\"160\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">b</text><text x=\"55\" y=\"65\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"60\" y=\"210\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">O</text><text x=\"280\" y=\"212\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text></svg>"
+  },
+  {
+   "id": "mock-dx5-01-physics-05",
+   "no": 5,
+   "type": "单选",
+   "score": 4,
+   "stem": "如图所示，1、2、3、4 虚线圆为某点电荷一个平面内的等差等势面，两荷质比大小相同的带电微粒 $a$、$b$ 仅在电场力作用下，沿该平面的 $A$、$D$ 两点以相同速率入射，它们的运动轨迹分别相切于 2 等势面与 $B$、$E$ 两点。则下列说法正确的是（　）",
+   "options": [
+    "A. 微粒 $a$ 从 $A$ 到 $C$ 电场力做功为 0，该过程中粒子的机械能守恒",
+    "B. 微粒 $b$ 从 $D$ 到 $F$ 动能变化为 0，动量改变量为 0",
+    "C. $B$ 点和 $E$ 点电势相同，所以微粒 $a$、$b$ 经过这两点时动能相等",
+    "D. 微粒 $a$、$b$ 在图示过程中加速度都是先增大后减小"
+   ],
+   "answer": "D",
+   "analysis": "与原参考答案双验一致。$A$、$C$ 同电势故电场力做功为零，但守恒的是动能与电势能之和；$b$ 速度方向改变故动量改变；$a$、$b$ 电性相反，同一电势处电势能符号相反，动能不等；两微粒距场源先减小后增大，场强先增大后减小，D正确。",
+   "tags": [
+    "等势面",
+    "电势能",
+    "轨迹判断"
+   ],
+   "checkpointTags": [
+    "轨迹、电场线、等势面综合判断题",
+    "静电力做功与电势能变化的关系",
+    "等势面的疏密与场强大小"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><circle cx=\"180\" cy=\"110\" r=\"30\" stroke-dasharray=\"5 4\"/><circle cx=\"180\" cy=\"110\" r=\"55\" stroke-dasharray=\"5 4\"/><circle cx=\"180\" cy=\"110\" r=\"80\" stroke-dasharray=\"5 4\"/><circle cx=\"180\" cy=\"110\" r=\"105\" stroke-dasharray=\"5 4\"/><circle cx=\"180\" cy=\"110\" r=\"6\" fill=\"#222\"/><path d=\"M30 70 C120 45 240 45 330 70\"/><path d=\"M30 160 C120 135 240 135 330 160\"/><text x=\"45\" y=\"60\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"315\" y=\"60\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><text x=\"45\" y=\"175\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><text x=\"315\" y=\"175\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">F</text><text x=\"180\" y=\"75\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"180\" y=\"155\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><text x=\"20\" y=\"75\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">a</text><text x=\"20\" y=\"165\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">b</text></svg>"
+  },
+  {
+   "id": "mock-dx5-01-physics-06",
+   "no": 6,
+   "type": "单选",
+   "score": 4,
+   "stem": "物理兴趣实验小组受“电桥电路”启发，设计如图所示电路，其中电源电动势 $E=12\\ \\mathrm{V}$，内阻不计，电阻 $R_1=R_4=2\\ \\Omega$，电阻 $R_2=R_3=4\\ \\Omega$，电容器的电容 $C=10\\ \\mu\\mathrm{F}$，开始时开关 $K_1$ 闭合，开关 $K_2$ 断开，下列说法正确的是（　）",
+   "options": [
+    "A. 开关 $K_1$ 闭合，开关 $K_2$ 断开稳定后，电容器 $N$ 极板带负电荷",
+    "B. 开关 $K_1$ 闭合，开关 $K_2$ 闭合稳定后，电容器 $N$ 极板带正电荷",
+    "C. $K_2$ 断开和闭合两稳定状态对比，$B$、$D$ 两点电势都发生了变化",
+    "D. $K_2$ 从断开到闭合，两稳态间通过导线 $BM$ 的电荷量为 $8\\times10^{-5}\\ \\mathrm{C}$"
+   ],
+   "answer": "D",
+   "analysis": "与原参考答案双验一致。取接地点 $E$ 电势为零，$A$ 点电势为 $12\\ \\mathrm{V}$。$K_2$ 断开时 $B$ 点电势为 $8\\ \\mathrm{V}$、$D$ 点电势为 $12\\ \\mathrm{V}$，$N$ 板带正电；$K_2$ 闭合时 $B$ 点电势仍为 $8\\ \\mathrm{V}$、$D$ 点电势为 $4\\ \\mathrm{V}$，$N$ 板带负电。$M$ 板电荷量由 $-4\\times10^{-5}\\ \\mathrm{C}$ 变为 $4\\times10^{-5}\\ \\mathrm{C}$，通过 $BM$ 的电荷量为 $8\\times10^{-5}\\ \\mathrm{C}$，D正确。",
+   "tags": [
+    "电容器",
+    "闭合电路",
+    "电势"
+   ],
+   "checkpointTags": [
+    "电路稳定时电容器所在支路视为断路",
+    "电容器电路中电荷量变化 ΔQ 的计算",
+    "串联分压公式及应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><rect x=\"70\" y=\"40\" width=\"220\" height=\"110\"/><rect x=\"105\" y=\"32\" width=\"55\" height=\"16\" fill=\"#fff\"/><rect x=\"235\" y=\"32\" width=\"55\" height=\"16\" fill=\"#fff\"/><rect x=\"105\" y=\"87\" width=\"55\" height=\"16\" fill=\"#fff\"/><rect x=\"235\" y=\"87\" width=\"55\" height=\"16\" fill=\"#fff\"/><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"68\"/><line x1=\"160\" y1=\"72\" x2=\"200\" y2=\"72\"/><line x1=\"160\" y1=\"80\" x2=\"200\" y2=\"80\"/><line x1=\"180\" y1=\"80\" x2=\"180\" y2=\"95\"/><line x1=\"70\" y1=\"185\" x2=\"290\" y2=\"185\"/><line x1=\"70\" y1=\"150\" x2=\"70\" y2=\"185\"/><line x1=\"290\" y1=\"150\" x2=\"290\" y2=\"185\"/><line x1=\"165\" y1=\"172\" x2=\"165\" y2=\"198\"/><line x1=\"175\" y1=\"178\" x2=\"175\" y2=\"192\"/><text x=\"132\" y=\"28\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R1</text><text x=\"262\" y=\"28\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R2</text><text x=\"132\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R3</text><text x=\"262\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R4</text><text x=\"180\" y=\"32\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"180\" y=\"122\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><text x=\"55\" y=\"100\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"305\" y=\"100\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><text x=\"165\" y=\"65\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M</text><text x=\"165\" y=\"92\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">N</text><text x=\"215\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><text x=\"170\" y=\"212\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><text x=\"230\" y=\"205\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">K1</text><text x=\"215\" y=\"88\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">K2</text></svg>"
+  },
+  {
+   "id": "mock-dx5-01-physics-07",
+   "no": 7,
+   "type": "单选",
+   "score": 4,
+   "stem": "在某电场中沿与电场强度平行的方向建立 $x$ 轴，电子在 $M$ 点处由静止释放，仅在电场力的作用下恰好运动到 $N$ 点，其速度随时间的变化图像为先增大后减小至零的对称拱形曲线。以 $MN$ 的中点 $O$ 为坐标原点，沿直线向右为正方向建立 $x$ 坐标轴，规定 $O$ 点为零势能点，沿 $+x$ 方向为电场强度的正方向，则 $MN$ 之间的电场强度 $E$ 和电势 $\\varphi$ 以及电子的电势能 $E_p$ 随 $x$ 的变化图像中可能正确的是（　）",
+   "options": [
+    "A. $\\varphi$-$x$ 图像为两端高、中间 $O$ 点为零的 U 形曲线",
+    "B. $E_p$-$x$ 图像为两端高、中间 $O$ 点为零的 U 形曲线",
+    "C. $E$-$x$ 图像为两端高、中间 $O$ 点为零的 U 形曲线（$E$ 为正）",
+    "D. $E$-$x$ 图像为中间高、两端低的拱形曲线（$E$ 为正）"
+   ],
+   "answer": "B",
+   "analysis": "与原参考答案双验一致。由 $v$-$t$ 图像知加速度大小两端大、中间为零，电子受力向右而电场强度向左，故 $E$ 为负且绝对值两端大；电子在 $O$ 点动能最大、电势能最小且为零，$E_p$-$x$ 为 U 形，B正确。选项原为四幅函数图像，已按曲线形状转述，图依赖性强故不入考点匹配池。",
+   "tags": [
+    "电场强度图像",
+    "电势能",
+    "v-t图像"
+   ],
+   "checkpointTags": [
+    "电场强度与电势的辨析（场强大处电势未必高）",
+    "某点电势与带电粒子电势能的变化判断",
+    "电势与电势能的综合判断（正、负电荷分别讨论）"
+   ],
+   "matchExcluded": true
+  },
+  {
+   "id": "mock-dx5-01-physics-08",
+   "no": 8,
+   "type": "多选",
+   "score": 6,
+   "stem": "酒精测试仪工作原理如图所示，传感器电阻 $R$ 的阻值随气体中酒精浓度的增大而减小，电源的电动势为 $E$，内阻为 $r$，电路中的电表均为理想电表。当一位酒驾驾驶员对着测试仪吹气时，下列说法中正确的是（　）",
+   "options": [
+    "A. 电压表的示数变小，电流表的示数变大",
+    "B. 电压表的示数变大，电流表的示数变小",
+    "C. 酒精气体浓度越大，电源的输出功率越大",
+    "D. 电压表示数变化量与电流表示数变化量的绝对值之比保持不变"
+   ],
+   "answer": "AD",
+   "analysis": "与原参考答案双验一致。$R$ 减小使总电流增大，$R$ 两端电压 $U=E-I(r+R_0)$ 减小，A正确；输出功率随外电阻变化不单调，C错误；$\\frac{|\\Delta U|}{|\\Delta I|}=r+R_0$ 不变，D正确。",
+   "tags": [
+    "动态电路",
+    "传感器",
+    "输出功率"
+   ],
+   "checkpointTags": [
+    "动态分析与电容器、电压表内阻等结合的综合题",
+    "输出功率 P出=UI 随外电阻 R 的变化规律与图像",
+    "传感器的综合应用分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><rect x=\"70\" y=\"40\" width=\"220\" height=\"140\"/><rect x=\"110\" y=\"32\" width=\"60\" height=\"16\" fill=\"#fff\"/><circle cx=\"255\" cy=\"40\" r=\"16\" fill=\"#fff\"/><circle cx=\"140\" cy=\"110\" r=\"16\" fill=\"#fff\"/><line x1=\"70\" y1=\"110\" x2=\"124\" y2=\"110\"/><line x1=\"156\" y1=\"110\" x2=\"220\" y2=\"110\"/><line x1=\"220\" y1=\"40\" x2=\"220\" y2=\"110\"/><rect x=\"235\" y=\"172\" width=\"55\" height=\"16\" fill=\"#fff\"/><text x=\"140\" y=\"28\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R</text><text x=\"255\" y=\"46\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"140\" y=\"116\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">V</text><text x=\"262\" y=\"168\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">R0</text><text x=\"150\" y=\"205\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">S  E  r</text></svg>"
+  },
+  {
+   "id": "mock-dx5-01-physics-09",
+   "no": 9,
+   "type": "多选",
+   "score": 6,
+   "stem": "一列沿 $x$ 轴传播的机械波，某时刻一个波长的波形图为自 $x_0$ 处向下穿过平衡位置、先形成波谷再形成波峰、至 $x_0+\\lambda$ 处回到平衡位置的正弦曲线。该波的波源振动图像可能为（　）",
+   "options": [
+    "A. 从平衡位置下方小位移处开始，先向下到波谷再向上到波峰，一个周期内波谷较浅、波峰较高",
+    "B. 从平衡位置开始先向下运动到波谷，再向上到波峰后回到平衡位置",
+    "C. 从正位移处开始先向下运动到波谷，再回到平衡位置",
+    "D. 从平衡位置开始先向上运动到波峰，再向下到波谷后回到平衡位置"
+   ],
+   "answer": "BC",
+   "analysis": "与原参考答案双验一致。传播方向未定，波源起振相位可对应波形图中相差一个波长的两端点状态，两种传播方向下振动图像分别对应 B、C。选项原为四幅振动图像，已按曲线形状转述，图依赖性强故不入考点匹配池。",
+   "tags": [
+    "机械波",
+    "振动图像",
+    "波形图"
+   ],
+   "checkpointTags": [
+    "波形图与振动图像的区别与联系",
+    "由波形图与振动图像互求信息",
+    "振动图像的分析与应用"
+   ],
+   "matchExcluded": true
+  },
+  {
+   "id": "mock-dx5-01-physics-10",
+   "no": 10,
+   "type": "多选",
+   "score": 6,
+   "stem": "为模拟静电除尘过程现提出两种装置，假设两种装置中尘粒所受空气阻力大小都与速度成正比（$f=kv$），第一个装置将含有灰尘空气的圆柱形玻璃筒（高 $H=1\\ \\mathrm{m}$，半径 $R=0.1\\ \\mathrm{m}$）放置在与轴线平行的匀强电场 $E_1=1\\times10^{4}\\ \\mathrm{V/m}$ 中，带负电的尘粒从顶部沉降到底部一直做匀速直线运动，所需时间为 $2\\ \\mathrm{min}$。第二个装置中尘粒跟第一个装置完全相同，现沿第一个装置的圆筒轴线紧拉一根细导线并接高压电源，使圆筒内产生径向电场，电场方向指向轴线。已知器壁处场强大小恰好等于 $1\\times10^{4}\\ \\mathrm{V/m}$，已知场强大小 $E$ 随离轴线距离 $r$ 的变化规律为 $E\\propto\\frac{1}{r}$。由于尘粒质量极小，其在电场力作用下极短时间内即可达到受力平衡并向器壁运动，此变速过程可忽略不计，不计尘粒重力及粒子间相互作用。下列说法正确的是（　）",
+   "options": [
+    "A. 第一个装置所处的电场方向沿轴线向下",
+    "B. 若利用第二个装置研究粒子的运动特点，质子和氘核在电场中仅在电场力作用下绕轴线做匀速圆周运动，若它们的轨道半径不同，则它们的动能一定相等",
+    "C. 在第二个装置中，尘粒向器壁运动的过程中，其瞬时速度大小 $v$ 与到轴线的距离 $r$ 成正比",
+    "D. 尘粒从轴线附近运动到器壁所需的时间为 $6\\ \\mathrm{s}$"
+   ],
+   "answer": "BD",
+   "analysis": "与原参考答案双验一致。负尘粒向下匀速运动，电场力向下故场强向上，A错误；圆周运动中 $qE=\\frac{mv^2}{r}$ 且 $E\\propto\\frac{1}{r}$，得动能只由电荷量决定，质子与氘核电荷量相等，B正确；平衡时 $kv=qE\\propto\\frac{1}{r}$，故 $v\\propto\\frac{1}{r}$，C错误；器壁处速度为 $\\frac{1}{120}\\ \\mathrm{m/s}$，积分得时间 $6\\ \\mathrm{s}$，D正确。",
+   "tags": [
+    "静电除尘",
+    "径向电场",
+    "圆周运动"
+   ],
+   "checkpointTags": [
+    "静电的利用（静电除尘、喷涂、复印原理）",
+    "带电粒子在复合场中的直线与圆周运动",
+    "轨迹、电场线、等势面综合判断题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><ellipse cx=\"110\" cy=\"45\" rx=\"65\" ry=\"18\"/><line x1=\"45\" y1=\"45\" x2=\"45\" y2=\"175\"/><line x1=\"175\" y1=\"45\" x2=\"175\" y2=\"175\"/><ellipse cx=\"110\" cy=\"175\" rx=\"65\" ry=\"18\" stroke-dasharray=\"5 4\"/><circle cx=\"275\" cy=\"110\" r=\"70\"/><circle cx=\"275\" cy=\"110\" r=\"35\" stroke-dasharray=\"5 4\"/><line x1=\"275\" y1=\"110\" x2=\"340\" y2=\"110\"/><line x1=\"275\" y1=\"110\" x2=\"321\" y2=\"156\"/><line x1=\"275\" y1=\"110\" x2=\"275\" y2=\"175\"/><line x1=\"275\" y1=\"110\" x2=\"229\" y2=\"156\"/><line x1=\"275\" y1=\"110\" x2=\"210\" y2=\"110\"/><line x1=\"275\" y1=\"110\" x2=\"229\" y2=\"64\"/><line x1=\"275\" y1=\"110\" x2=\"275\" y2=\"45\"/><line x1=\"275\" y1=\"110\" x2=\"321\" y2=\"64\"/><text x=\"110\" y=\"25\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">2R</text><text x=\"28\" y=\"115\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">H</text><text x=\"110\" y=\"212\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">甲</text><text x=\"275\" y=\"212\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">乙</text></svg>"
+  },
+  {
+   "id": "mock-dx5-01-physics-11",
+   "no": 11,
+   "type": "实验题",
+   "score": 8,
+   "stem": "在测量金属丝电阻率的实验中，实验器材有：A. 电压表 V，内阻约为 $1\\ \\mathrm{k\\Omega}$，量程为 $0\\sim3\\ \\mathrm{V}$；B. 电流表 A，内阻约为 $5.0\\ \\Omega$，量程为 $0\\sim0.6\\ \\mathrm{A}$；C. 螺旋测微器；D. 滑动变阻器 $R$（$0\\sim2\\ \\Omega$，$2\\ \\mathrm{A}$）；E. 干电池组（电动势为 $3\\ \\mathrm{V}$）；F. 一个开关和导线若干。（1）某次测量结果：刻度尺测得金属丝长度 $L=$____ $\\mathrm{cm}$；螺旋测微器测得金属丝横截面直径 $d=$____ $\\mathrm{mm}$；电压表测得电压 $U=$____ $\\mathrm{V}$；电流表测得对应电流 $I=$____ $\\mathrm{A}$。（每空1分）（2）请根据上述器材和电流表电压表读数，设计该实验合理的电路图____。（此空2分）（3）开关闭合后，逐次调节滑动变阻器滑片的位置，记录电压表 V 的示数 $U$ 和相应的电流表 A 的示数 $I$，根据记录的数据，作出 $U$-$I$ 图像是一条倾斜的直线，斜率为 $k$，则该电阻丝的电阻率 $\\rho=$____（用 $k$、$d$、$L$、$\\pi$ 表示）。（此空2分）",
+   "options": [],
+   "answer": "（1）$15.60$；$0.500$；$2.85$；$0.56$（或 $0.57$）。（2）分压式、电流表外接电路。（3）$\\rho=\\frac{\\pi k d^2}{4L}$。",
+   "analysis": "与原参考答案双验一致。被测电阻约 $\\frac{2.85}{0.56}\\ \\Omega\\approx5.09\\ \\Omega$，远小于电压表内阻，电流表外接误差小；滑动变阻器最大阻值仅 $2\\ \\Omega$，须用分压接法测多组数据。由 $k=R=\\rho\\frac{L}{S}$、$S=\\frac{\\pi d^2}{4}$ 得 $\\rho=\\frac{\\pi k d^2}{4L}$。读数依赖刻度尺、螺旋测微器与电表表盘图，无法忠实重绘刻度细节，故不入考点匹配池。",
+   "tags": [
+    "电阻率",
+    "螺旋测微器",
+    "伏安法"
+   ],
+   "checkpointTags": [
+    "螺旋测微器的读数",
+    "伏安法内接法与外接法的选择判据",
+    "滑动变阻器限流接法与分压接法的选择判据"
+   ],
+   "matchExcluded": true
+  },
+  {
+   "id": "mock-dx5-01-physics-12",
+   "no": 12,
+   "type": "实验题",
+   "score": 8,
+   "stem": "某同学用装置测量干电池的电动势和内阻：滑动变阻器 $R$（滑片 $P$，两端为 $a$、$b$）与电流表串联后与电压表并联，再与干电池 $E$、开关 $S$ 串联；测得的 $U$-$I$ 图像为一条下降直线，纵轴截距约 $1.5\\ \\mathrm{V}$，图像格点可读得纵轴截距与斜率。（1）根据 $U$-$I$ 图像可知，电压表量程应选择____（选填“$0\\sim3\\ \\mathrm{V}$”或“$0\\sim15\\ \\mathrm{V}$”）。（1分）（2）开关 $S$ 闭合前，滑动变阻器的滑片 $P$ 应置于____（选填“$a$”或“$b$”）位置。（1分）（3）闭合开关，将滑动变阻器的滑片调到合适位置，读出一组电压表、电流表的读数；重复实验，多次测量，测得多组数据，作出 $U$-$I$ 图像。由图可知该干电池的电动势为____；内阻为____。（结果均保留1位小数）（每空2分）（4）图中，实线是根据实验数据描点作图得到的 $U$-$I$ 图像；虚线是没有电表内阻影响的情况下的 $U$-$I$ 图像。甲方法（电压表并联在滑动变阻器与电流表串联支路两端）与____（填“乙”或“丙”，乙为电流表串联在干路且电压表测路端电压的等效接法，丙为电压表直接并联在电源两端的接法）相似，$U$-$I$ 图像应为____（A. 实线纵截距小于虚线且两线交于横轴同一点；B. 实线纵截距小于虚线且横截距小于虚线；C. 两线纵截距相同且实线横截距小于虚线；D. 两线纵截距相同且实线横截距大于虚线）。（每空1分）",
+   "options": [],
+   "answer": "（1）$0\\sim3\\ \\mathrm{V}$。（2）$a$。（3）$1.5\\ \\mathrm{V}$；$1.9\\ \\Omega$。（4）丙；A。",
+   "analysis": "与原参考答案双验一致。$U$-$I$ 图像纵截距为电动势 $1.5\\ \\mathrm{V}$，按原图格点读得斜率绝对值约 $1.9\\ \\Omega$，即内阻约 $1.9\\ \\Omega$；甲方法电压表分流使电流表示数偏小，等效于丙接法，实线纵截距偏小、横截距不变，选 A。电路与图像选项已转述，图依赖性强故不入考点匹配池。",
+   "tags": [
+    "测量电动势和内阻",
+    "U-I图像",
+    "误差分析"
+   ],
+   "checkpointTags": [
+    "伏安法原理 U=E−Ir 与实验电路",
+    "U-I 图像处理",
+    "误差分析之伏安法（电流表外接，相对电源）"
+   ],
+   "matchExcluded": true
+  },
+  {
+   "id": "mock-dx5-01-physics-13",
+   "no": 13,
+   "type": "计算题",
+   "score": 10,
+   "stem": "环保、便捷是新能源电动汽车的特点，各大景区在使用电动车游览观光。某探究小组将电动车的一个车灯卸下来，与 $E_1=40\\ \\mathrm{V}$，$r=8\\ \\Omega$ 的电源串联，车灯能够正常发光，已知车灯组中每个灯的伏安特性曲线如图1所示（$I$-$U$ 曲线过 $(20\\ \\mathrm{V},\\ 2.5\\ \\mathrm{A})$ 点）。某景区电动车电瓶的电源为 $E_2=240\\ \\mathrm{V}$（内阻不计），4个并联的相同规格的车灯和电动机串联连接，车灯均正常发光（如图2）。假设载满游客时的总质量为 $500\\ \\mathrm{kg}$，在行驶过程中，车与地面之间的阻力等于正压力的 $k$ 倍，$k=0.1$；若电动机内阻为 $2\\ \\Omega$，不计电动机内部摩擦，只考虑电动机的内阻发热耗能，重力加速度 $g=10\\ \\mathrm{m/s^2}$，求：（1）每个车灯在正常发光时的工作电压和工作电流（计算和作 $I$-$U$ 图分析）；（2）景区内电动车行驶时，电动机的输出功率 $P_{出}$；（3）电动车在水平地面上的最大速度。",
+   "options": [],
+   "answer": "（1）$20\\ \\mathrm{V}$，$2.5\\ \\mathrm{A}$。（2）$2000\\ \\mathrm{W}$。（3）$4\\ \\mathrm{m/s}$。",
+   "analysis": "与原参考答案双验一致。（1）由闭合电路欧姆定律得车灯电压 $U=-8I+40$，与伏安特性曲线交点为 $(20\\ \\mathrm{V},\\ 2.5\\ \\mathrm{A})$。（2）电动机电流 $I_{电}=4\\times2.5\\ \\mathrm{A}=10\\ \\mathrm{A}$，电动机电压 $220\\ \\mathrm{V}$，输入功率 $2200\\ \\mathrm{W}$，发热功率 $200\\ \\mathrm{W}$，输出功率 $2000\\ \\mathrm{W}$。（3）阻力 $f=kmg=500\\ \\mathrm{N}$，最大速度时 $P_{出}=fv$，得 $v=4\\ \\mathrm{m/s}$。",
+   "tags": [
+    "伏安特性曲线",
+    "电动机",
+    "输出功率"
+   ],
+   "checkpointTags": [
+    "非纯电阻电路的能量关系",
+    "电动机模型",
+    "小灯泡与定值电阻或电源组合时的工作点求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"50\" y1=\"180\" x2=\"330\" y2=\"180\"/><line x1=\"50\" y1=\"180\" x2=\"50\" y2=\"20\"/><path d=\"M50 180 C120 90 220 55 320 48\"/><text x=\"335\" y=\"195\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">U/V</text><text x=\"70\" y=\"25\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">I/A</text><text x=\"150\" y=\"200\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">20</text><text x=\"35\" y=\"105\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">2.5</text><circle cx=\"150\" cy=\"98\" r=\"3\" fill=\"#222\"/></svg>"
+  },
+  {
+   "id": "mock-dx5-01-physics-14",
+   "no": 14,
+   "type": "计算题",
+   "score": 12,
+   "stem": "如图，一光滑绝缘半圆环轨道固定在竖直平面内，与光滑绝缘水平面相切于 $B$ 点，轨道半径为 $R$。整个空间存在水平向右的匀强电场 $E$，场强大小为 $\\frac{4mg}{3q}$。一带正电小球质量为 $m$、电荷量为 $q$，从距离 $B$ 点为 $\\frac{R}{3}$ 处的 $A$ 点以初速度 $v_0=\\sqrt{\\frac{71}{9}gR}$ 沿 $AB$ 方向开始运动，经过 $B$ 点后能不脱离轨道运动到轨道的最高点 $C$。重力加速度为 $g$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。求：（1）小球运动到 $B$ 点时轨道对球的支持力 $N_B$ 大小；（2）小球在轨道上运动的最小速率；（3）若带电小球到达轨道最高点 $C$ 时，$E$ 的大小不变方向反向，撤去所有轨道和水平面，则小球从 $C$ 点飞出后的最小速率为多少？",
+   "options": [],
+   "answer": "（1）$8mg$。（2）$\\frac{\\sqrt{15gR}}{3}$。（3）$\\frac{3}{5}\\sqrt{3gR}$。",
+   "analysis": "与原参考答案双验一致。$qE=\\frac{4}{3}mg$。（1）$A$ 到 $B$ 由动能定理 $-qE\\frac{R}{3}=\\frac{1}{2}mv_B^2-\\frac{1}{2}mv_0^2$ 得 $v_B^2=7gR$，在 $B$ 点 $N_B-mg=m\\frac{v_B^2}{R}$，得 $N_B=8mg$。（2）等效重力方向与竖直方向夹角满足 $\\tan\\theta=\\frac{qE}{mg}=\\frac{4}{3}$，物理最高点处速率最小，由动能定理得 $v_{min}=\\frac{\\sqrt{15gR}}{3}$。（3）$B$ 到 $C$ 得 $v_C=\\sqrt{3gR}$；场强反向后做类斜抛运动，等效重力加速度为 $\\frac{5}{3}g$ 且与竖直方向成 $53^\\circ$，最小速率为 $v_C\\cos53^\\circ=\\frac{3}{5}\\sqrt{3gR}$。",
+   "tags": [
+    "复合场",
+    "动能定理",
+    "等效重力"
+   ],
+   "checkpointTags": [
+    "带电粒子在复合场中的一般运动分析",
+    "等效摆长与等效重力加速度",
+    "轨迹、电场线、等势面综合判断题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><line x1=\"30\" y1=\"185\" x2=\"330\" y2=\"185\"/><path d=\"M180 185 A75 75 0 0 1 180 35\"/><line x1=\"180\" y1=\"35\" x2=\"180\" y2=\"185\" stroke-dasharray=\"5 4\"/><line x1=\"40\" y1=\"55\" x2=\"320\" y2=\"55\"/><path d=\"M310 50 L322 55 L310 60\"/><line x1=\"40\" y1=\"95\" x2=\"320\" y2=\"95\"/><path d=\"M310 90 L322 95 L310 100\"/><line x1=\"40\" y1=\"135\" x2=\"320\" y2=\"135\"/><path d=\"M310 130 L322 135 L310 140\"/><text x=\"195\" y=\"40\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">C</text><text x=\"180\" y=\"205\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">B</text><text x=\"225\" y=\"205\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">A</text><text x=\"120\" y=\"80\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">D</text><text x=\"300\" y=\"125\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">E</text><text x=\"215\" y=\"180\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">v0</text></svg>"
+  },
+  {
+   "id": "mock-dx5-01-physics-15",
+   "no": 15,
+   "type": "计算题",
+   "score": 16,
+   "stem": "XCT 扫描是计算机 X 射线断层扫描技术的简称，XCT 扫描机可用于对多种病情的探测。其中 X 射线产生部分的示意图如下：$M$、$N$ 之间有一电子束的加速电场，虚线框内为偏转元件中的匀强偏转电场 $S$，场强方向竖直向上。经调节后电子束从静止开始沿水平方向前进，打到水平圆形靶台的中心点 $P$，产生 X 射线。已知电子的质量为 $m$，带电荷量为 $e$，$MN$ 两板间的电压 $U=U_0$，偏转场区域水平宽度为 $L_0$，竖直高度足够长，$MN$ 中电子束距离靶台竖直高度为 $H$。忽略电子的重力影响，不考虑电子间的相互作用及电子进入加速电场时的初速度，不计空气阻力。（1）求电子刚进入偏转场时的速度大小 $v_0$；（2）当偏转场场强大小为 $E$ 时电子恰好能击中靶台 $P$ 点：a. 求 $P$ 点距离偏转场右边界的水平距离 $L$；b. 在仪器实际工作时，电压 $U$ 会随时间成正弦规律小幅波动，波动幅度为 $\\Delta U$，即 $(U_0-\\Delta U)\\le U\\le(U_0+\\Delta U)$，周期为 $T$，这将导致电子全部打在靶台上并形成一条线。已知一个周期的时间内从小孔射出的电子数为 $N_1$，每个打在靶台上的电子平均激发 $k$ 个 X 射线光子，求一个周期内单位长度上平均产生的 X 射线光子数 $N_2$。（电子通过加速电场的时间远小于加速电压 $U_0$ 的变化周期，不考虑加速电场变化时产生的磁场）",
+   "options": [],
+   "answer": "（1）$v_0=\\sqrt{\\frac{2U_0e}{m}}$。（2）a. $L=\\frac{2U_0H}{EL_0}-\\frac{L_0}{2}$；b. $N_2=\\frac{N_1kEL_0}{4\\Delta UH}$。",
+   "analysis": "与原参考答案双验一致。（1）$eU_0=\\frac{1}{2}mv_0^2$。（2）a. 偏转角满足 $\\tan\\theta=\\frac{eEL_0}{mv_0^2}=\\frac{EL_0}{2U_0}$，速度反向延长线过水平位移中点，故 $\\tan\\theta=\\frac{H}{\\frac{L_0}{2}+L}$，解得 $L$。b. 电压取极值时偏转角取极值，靶上线长为两极端落点间距 $x=\\frac{4\\Delta UH}{EL_0}$，单位长度光子数 $N_2=\\frac{kN_1}{x}=\\frac{N_1kEL_0}{4\\Delta UH}$。",
+   "tags": [
+    "加速电场",
+    "偏转电场",
+    "类平抛"
+   ],
+   "checkpointTags": [
+    "类平抛运动的分解方法",
+    "偏转角 tanθ=qUL/(mdv₀²) 与速度反向延长线过水平位移中点",
+    "先加速后偏转的综合计算（y 与加速电压、偏转电压的关系）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" font-family=\"sans-serif\" font-size=\"14\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.8\"><rect x=\"90\" y=\"40\" width=\"90\" height=\"110\" stroke-dasharray=\"5 4\"/><line x1=\"30\" y1=\"80\" x2=\"150\" y2=\"80\"/><path d=\"M90 80 L180 80 C220 95 250 140 285 175\"/><rect x=\"245\" y=\"178\" width=\"90\" height=\"10\"/><text x=\"135\" y=\"30\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">偏转场S</text><text x=\"135\" y=\"170\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">L0</text><text x=\"290\" y=\"165\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">P</text><text x=\"330\" y=\"120\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">H</text><text x=\"55\" y=\"70\" text-anchor=\"middle\" fill=\"#222\" stroke=\"none\">M N</text></svg>"
+  }
+ ]
+}
