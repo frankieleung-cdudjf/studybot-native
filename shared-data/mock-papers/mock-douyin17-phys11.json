@@ -1,0 +1,43 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin17-phys11",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "导线逆时针转动说明左端受力向外（南）、右端受力向内（北），由左手定则知左端磁场竖直向上、右端竖直向下，磁感线由左向右呈弧形，即磁场源N极在左、S极在右。A、C的等效N极在右，D不能产生该弧形磁场。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "安培力的方向——左手定则",
+    "常见磁场的磁感线分布",
+    "安培力与电流方向、磁场方向的空间关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 475 260\" width=\"475\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><line x1=\"150\" y1=\"55\" x2=\"330\" y2=\"55\" /><line x1=\"205\" y1=\"55\" x2=\"275\" y2=\"55\" /><path d=\"M275 55 l-9 -4 M275 55 l-9 4\" /><text x=\"140\" y=\"50\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">a</text><text x=\"342\" y=\"50\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">b</text><path d=\"M175 62 Q240 -15 310 62\" /><rect x=\"165\" y=\"75\" width=\"155\" height=\"55\" stroke-dasharray=\"6 5\"/><rect x=\"25\" y=\"165\" width=\"80\" height=\"24\" fill=\"#333\"/><text x=\"40\" y=\"182\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">S</text><text x=\"92\" y=\"182\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">N</text><text x=\"15\" y=\"185\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">A</text><path d=\"M145 160 L145 205 Q145 228 172 228 Q199 228 199 205 L199 160 L182 160 L182 205 Q182 214 172 214 Q162 214 162 205 L162 160 Z\" fill=\"white\"/><text x=\"153\" y=\"155\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">N</text><text x=\"190\" y=\"155\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">S</text><text x=\"132\" y=\"190\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">B</text><rect x=\"245\" y=\"168\" width=\"78\" height=\"34\" fill=\"white\"/><path d=\"M255 168 q7 17 0 34\" /><path d=\"M268 168 q7 17 0 34\" /><path d=\"M281 168 q7 17 0 34\" /><path d=\"M294 168 q7 17 0 34\" /><path d=\"M307 168 q7 17 0 34\" /><line x1=\"252\" y1=\"215\" x2=\"252\" y2=\"232\" /><path d=\"M252 232 l-9 -4 M252 232 l-9 4\" /><line x1=\"315\" y1=\"205\" x2=\"315\" y2=\"232\" /><path d=\"M315 232 l-9 -4 M315 232 l-9 4\" /><text x=\"232\" y=\"190\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">C</text><text x=\"284\" y=\"250\" font-size=\"12\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">通电螺线管</text><line x1=\"355\" y1=\"185\" x2=\"455\" y2=\"185\" /><text x=\"405\" y=\"175\" font-size=\"12\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">通电直导线</text><text x=\"405\" y=\"205\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">I</text><text x=\"342\" y=\"190\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">D</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 475 260\" width=\"475\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><line x1=\"150\" y1=\"55\" x2=\"330\" y2=\"55\" /><line x1=\"205\" y1=\"55\" x2=\"275\" y2=\"55\" /><path d=\"M275 55 l-9 -4 M275 55 l-9 4\" /><text x=\"140\" y=\"50\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">a</text><text x=\"342\" y=\"50\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">b</text><path d=\"M175 62 Q240 -15 310 62\" /><rect x=\"165\" y=\"75\" width=\"155\" height=\"55\" stroke-dasharray=\"6 5\"/><rect x=\"25\" y=\"165\" width=\"80\" height=\"24\" fill=\"#333\"/><text x=\"40\" y=\"182\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">S</text><text x=\"92\" y=\"182\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">N</text><text x=\"15\" y=\"185\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">A</text><path d=\"M145 160 L145 205 Q145 228 172 228 Q199 228 199 205 L199 160 L182 160 L182 205 Q182 214 172 214 Q162 214 162 205 L162 160 Z\" fill=\"white\"/><text x=\"153\" y=\"155\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">N</text><text x=\"190\" y=\"155\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">S</text><text x=\"132\" y=\"190\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">B</text><rect x=\"245\" y=\"168\" width=\"78\" height=\"34\" fill=\"white\"/><path d=\"M255 168 q7 17 0 34\" /><path d=\"M268 168 q7 17 0 34\" /><path d=\"M281 168 q7 17 0 34\" /><path d=\"M294 168 q7 17 0 34\" /><path d=\"M307 168 q7 17 0 34\" /><line x1=\"252\" y1=\"215\" x2=\"252\" y2=\"232\" /><path d=\"M252 232 l-9 -4 M252 232 l-9 4\" /><line x1=\"315\" y1=\"205\" x2=\"315\" y2=\"232\" /><path d=\"M315 232 l-9 -4 M315 232 l-9 4\" /><text x=\"232\" y=\"190\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">C</text><text x=\"284\" y=\"250\" font-size=\"12\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">通电螺线管</text><line x1=\"355\" y1=\"185\" x2=\"455\" y2=\"185\" /><text x=\"405\" y=\"175\" font-size=\"12\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">通电直导线</text><text x=\"405\" y=\"205\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">I</text><text x=\"342\" y=\"190\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">D</text></g></svg>",
+   "id": "mock-douyin17-phys11-4",
+   "no": "4",
+   "options": [
+    "A. 图A",
+    "B. 图B",
+    "C. 图C",
+    "D. 图D"
+   ],
+   "paperId": "mock-douyin17-phys11",
+   "province": "全国",
+   "score": 4,
+   "source": "抖音17批物理（高三12月物理卷，第1页）",
+   "stem": "如图所示，把一根通电的硬导线放在磁场中，导线所在区域的磁感线呈弧形，导线中通入由$a$向$b$电流后，从上往下看，导线逆时针转动。则导线正下方虚线框内产生以上弧形磁感线的磁场源安放位置正确的是（A：条形磁铁S极在左、N极在右；B：U形磁铁N极在左、S极在右；C：通电螺线管，前面电流向下；D：通电直导线）",
+   "subject": "物理",
+   "tags": [
+    "安培力",
+    "磁感线"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}

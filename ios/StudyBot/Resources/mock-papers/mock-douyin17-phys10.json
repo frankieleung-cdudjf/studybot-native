@@ -1,0 +1,74 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin17-phys10",
+  "province": "广东",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "冰壶光滑为减小摩擦，A错；最高点仍受重力、加速度不为零，B错；冰球靠惯性继续运动，C错；匀速转弯有向心加速度，合力不为零，D对。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "惯性现象的解释与辨析",
+    "向心力的来源分析（受力分析找指向圆心合力）",
+    "共点力与平衡状态、平衡条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 185\" width=\"480\" height=\"185\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><line x1=\"10\" y1=\"140\" x2=\"110\" y2=\"140\"/><ellipse cx=\"60\" cy=\"128\" rx=\"28\" ry=\"12\"/><path d=\"M45 120 Q60 100 75 120\"/><line x1=\"60\" y1=\"108\" x2=\"60\" y2=\"118\"/><text x=\"60\" y=\"170\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">图甲 冰壶</text><path d=\"M130 140 Q180 30 230 140\" stroke-dasharray=\"5 4\"/><circle cx=\"180\" cy=\"62\" r=\"7\"/><line x1=\"180\" y1=\"69\" x2=\"180\" y2=\"92\"/><path d=\"M180 92 l-12 18 M180 92 l14 14 M180 76 l-16 8 M180 76 l18 4\"/><line x1=\"125\" y1=\"140\" x2=\"235\" y2=\"140\"/><text x=\"180\" y=\"170\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">图乙 腾飞最高点</text><line x1=\"250\" y1=\"140\" x2=\"350\" y2=\"140\"/><ellipse cx=\"320\" cy=\"132\" rx=\"16\" ry=\"7\"/><path d=\"M270 70 L300 128 L330 128\"/><path d=\"M345 120 l22 0 M360 114 l7 6 l-7 6\"/><text x=\"300\" y=\"170\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">图丙 冰球离杆</text><path d=\"M385 135 A55 55 0 1 1 455 80\" stroke-dasharray=\"5 4\"/><circle cx=\"420\" cy=\"95\" r=\"5\"/><path d=\"M420 95 l28 -18 M441 73 l8 2 l-3 8\"/><path d=\"M420 95 l-22 14 M402 113 l-8 -1 l4 -8\"/><text x=\"420\" y=\"170\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">图丁 匀速转弯</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 185\" width=\"480\" height=\"185\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><line x1=\"10\" y1=\"140\" x2=\"110\" y2=\"140\"/><ellipse cx=\"60\" cy=\"128\" rx=\"28\" ry=\"12\"/><path d=\"M45 120 Q60 100 75 120\"/><line x1=\"60\" y1=\"108\" x2=\"60\" y2=\"118\"/><text x=\"60\" y=\"170\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">图甲 冰壶</text><path d=\"M130 140 Q180 30 230 140\" stroke-dasharray=\"5 4\"/><circle cx=\"180\" cy=\"62\" r=\"7\"/><line x1=\"180\" y1=\"69\" x2=\"180\" y2=\"92\"/><path d=\"M180 92 l-12 18 M180 92 l14 14 M180 76 l-16 8 M180 76 l18 4\"/><line x1=\"125\" y1=\"140\" x2=\"235\" y2=\"140\"/><text x=\"180\" y=\"170\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">图乙 腾飞最高点</text><line x1=\"250\" y1=\"140\" x2=\"350\" y2=\"140\"/><ellipse cx=\"320\" cy=\"132\" rx=\"16\" ry=\"7\"/><path d=\"M270 70 L300 128 L330 128\"/><path d=\"M345 120 l22 0 M360 114 l7 6 l-7 6\"/><text x=\"300\" y=\"170\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">图丙 冰球离杆</text><path d=\"M385 135 A55 55 0 1 1 455 80\" stroke-dasharray=\"5 4\"/><circle cx=\"420\" cy=\"95\" r=\"5\"/><path d=\"M420 95 l28 -18 M441 73 l8 2 l-3 8\"/><path d=\"M420 95 l-22 14 M402 113 l-8 -1 l4 -8\"/><text x=\"420\" y=\"170\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">图丁 匀速转弯</text></g></svg>",
+   "id": "mock-douyin17-phys10-1",
+   "no": "1",
+   "options": [
+    "A. 图甲：冰壶表面打磨得很光滑，是为了增大摩擦力",
+    "B. 图乙：运动员以抛物线的轨迹腾飞到最高点时，运动员处于平衡状态",
+    "C. 图丙：冰球离杆后继续运动，是因为冰球受到杆的作用力",
+    "D. 图丁：滑冰运动员匀速转弯滑行时，所受合力不为零"
+   ],
+   "paperId": "mock-douyin17-phys10",
+   "province": "广东",
+   "score": 4,
+   "source": "抖音17批物理（广州市十校联考高三10月物理，第1页）",
+   "stem": "2025年2月，哈尔滨亚冬会成功举办。下列关于亚冬会的场景，解释正确的是",
+   "subject": "物理",
+   "tags": [
+    "惯性",
+    "圆周运动",
+    "平衡状态"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "两山楂竖直方向均自由落体，落地时间相同，A错；速度变化量$\\Delta v=gt$相同，B对；重力做功相同，动能变化量相同，C错；重力平均功率$\\dfrac{mgh}{t}$相同，D错。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "平抛运动的特点与分解方法",
+    "自由落体运动的条件与性质",
+    "动量定理的内容与应用流程",
+    "功率与平均功率"
+   ],
+   "id": "mock-douyin17-phys10-2",
+   "no": "2",
+   "options": [
+    "A. 加大食指的力度，山楂A落地的时间会变短",
+    "B. 两个山楂落地时速度的变化量相同",
+    "C. 两个山楂落地时动能的变化量不相同",
+    "D. 两个山楂落地时重力的平均功率不同"
+   ],
+   "paperId": "mock-douyin17-phys10",
+   "province": "广东",
+   "score": 4,
+   "source": "抖音17批物理（广州市十校联考高三10月物理，第1页）",
+   "stem": "取两个质量相同的山楂A、B，将山楂B夹在拇指与弯曲的食指之间，山楂A放在中指上，使两山楂处于同一高度。用食指弹击放在中指上的山楂A，山楂A沿水平方向抛出，山楂B同时被释放，不计空气阻力。则",
+   "subject": "物理",
+   "tags": [
+    "平抛与自由落体",
+    "动能定理"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}

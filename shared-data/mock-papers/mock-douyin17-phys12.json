@@ -1,0 +1,70 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin17-phys12",
+  "province": "吉林",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "加速度、速度、位移是矢量，路程、速率、时间是标量。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "矢量与标量",
+    "速度的定义与比值定义法"
+   ],
+   "id": "mock-douyin17-phys12-1",
+   "no": "1",
+   "options": [
+    "A. 加速度、速度",
+    "B. 路程、速率",
+    "C. 位移、时间",
+    "D. 速度、时间"
+   ],
+   "paperId": "mock-douyin17-phys12",
+   "province": "吉林",
+   "score": 3,
+   "source": "抖音17批物理（东师附中高一期中物理，第1页）",
+   "stem": "下列各组物理量中，都是矢量的是",
+   "subject": "物理",
+   "tags": [
+    "矢量与标量"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "取老鼠出发点为原点、老鼠前进方向为正方向：老鼠匀速前进，猫先静止在前方，迎面扑向老鼠（x减小），捕获后带着老鼠返回原处（x增大至初始位置）。只有C符合。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "x–t 图像的物理意义与斜率",
+    "图像交点、面积类综合题",
+    "追及相遇的临界条件（速度相等时距离极值）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 310\" width=\"360\" height=\"310\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><line x1=\"35\" y1=\"125\" x2=\"140\" y2=\"125\" /><path d=\"M140 125 l-9 -4 M140 125 l-9 4\" /><line x1=\"35\" y1=\"125\" x2=\"35\" y2=\"20\" /><path d=\"M35 20 l-9 -4 M35 20 l-9 4\" /><text x=\"147\" y=\"128\" font-size=\"12\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">t</text><text x=\"29\" y=\"22\" font-size=\"12\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">x</text><path d=\"M35 125 L125 35\" /><path d=\"M55 125 L125 35\" /><text x=\"87\" y=\"148\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">A</text><text x=\"73\" y=\"68\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">鼠</text><text x=\"103\" y=\"98\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">猫</text><line x1=\"215\" y1=\"125\" x2=\"320\" y2=\"125\" /><path d=\"M320 125 l-9 -4 M320 125 l-9 4\" /><line x1=\"215\" y1=\"125\" x2=\"215\" y2=\"20\" /><path d=\"M215 20 l-9 -4 M215 20 l-9 4\" /><text x=\"327\" y=\"128\" font-size=\"12\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">t</text><text x=\"209\" y=\"22\" font-size=\"12\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">x</text><path d=\"M215 125 L305 35\" /><path d=\"M255 125 L278 62\" /><text x=\"267\" y=\"148\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">B</text><text x=\"253\" y=\"68\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">鼠</text><text x=\"283\" y=\"98\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">猫</text><line x1=\"35\" y1=\"265\" x2=\"140\" y2=\"265\" /><path d=\"M140 265 l-9 -4 M140 265 l-9 4\" /><line x1=\"35\" y1=\"265\" x2=\"35\" y2=\"160\" /><path d=\"M35 160 l-9 -4 M35 160 l-9 4\" /><text x=\"147\" y=\"268\" font-size=\"12\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">t</text><text x=\"29\" y=\"162\" font-size=\"12\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">x</text><path d=\"M35 265 L118 218 L140 190\" /><path d=\"M35 185 L105 185 L118 218 L140 190\" /><text x=\"87\" y=\"288\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">C</text><text x=\"73\" y=\"208\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">鼠</text><text x=\"103\" y=\"238\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">猫</text><line x1=\"215\" y1=\"265\" x2=\"320\" y2=\"265\" /><path d=\"M320 265 l-9 -4 M320 265 l-9 4\" /><line x1=\"215\" y1=\"265\" x2=\"215\" y2=\"160\" /><path d=\"M215 160 l-9 -4 M215 160 l-9 4\" /><text x=\"327\" y=\"268\" font-size=\"12\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">t</text><text x=\"209\" y=\"162\" font-size=\"12\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">x</text><path d=\"M215 265 L320 185\" /><path d=\"M215 185 L275 185 L320 265\" /><text x=\"267\" y=\"288\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">D</text><text x=\"253\" y=\"208\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">鼠</text><text x=\"283\" y=\"238\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">猫</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 310\" width=\"360\" height=\"310\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><line x1=\"35\" y1=\"125\" x2=\"140\" y2=\"125\" /><path d=\"M140 125 l-9 -4 M140 125 l-9 4\" /><line x1=\"35\" y1=\"125\" x2=\"35\" y2=\"20\" /><path d=\"M35 20 l-9 -4 M35 20 l-9 4\" /><text x=\"147\" y=\"128\" font-size=\"12\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">t</text><text x=\"29\" y=\"22\" font-size=\"12\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">x</text><path d=\"M35 125 L125 35\" /><path d=\"M55 125 L125 35\" /><text x=\"87\" y=\"148\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">A</text><text x=\"73\" y=\"68\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">鼠</text><text x=\"103\" y=\"98\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">猫</text><line x1=\"215\" y1=\"125\" x2=\"320\" y2=\"125\" /><path d=\"M320 125 l-9 -4 M320 125 l-9 4\" /><line x1=\"215\" y1=\"125\" x2=\"215\" y2=\"20\" /><path d=\"M215 20 l-9 -4 M215 20 l-9 4\" /><text x=\"327\" y=\"128\" font-size=\"12\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">t</text><text x=\"209\" y=\"22\" font-size=\"12\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">x</text><path d=\"M215 125 L305 35\" /><path d=\"M255 125 L278 62\" /><text x=\"267\" y=\"148\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">B</text><text x=\"253\" y=\"68\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">鼠</text><text x=\"283\" y=\"98\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">猫</text><line x1=\"35\" y1=\"265\" x2=\"140\" y2=\"265\" /><path d=\"M140 265 l-9 -4 M140 265 l-9 4\" /><line x1=\"35\" y1=\"265\" x2=\"35\" y2=\"160\" /><path d=\"M35 160 l-9 -4 M35 160 l-9 4\" /><text x=\"147\" y=\"268\" font-size=\"12\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">t</text><text x=\"29\" y=\"162\" font-size=\"12\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">x</text><path d=\"M35 265 L118 218 L140 190\" /><path d=\"M35 185 L105 185 L118 218 L140 190\" /><text x=\"87\" y=\"288\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">C</text><text x=\"73\" y=\"208\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">鼠</text><text x=\"103\" y=\"238\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">猫</text><line x1=\"215\" y1=\"265\" x2=\"320\" y2=\"265\" /><path d=\"M320 265 l-9 -4 M320 265 l-9 4\" /><line x1=\"215\" y1=\"265\" x2=\"215\" y2=\"160\" /><path d=\"M215 160 l-9 -4 M215 160 l-9 4\" /><text x=\"327\" y=\"268\" font-size=\"12\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">t</text><text x=\"209\" y=\"162\" font-size=\"12\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">x</text><path d=\"M215 265 L320 185\" /><path d=\"M215 185 L275 185 L320 265\" /><text x=\"267\" y=\"288\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">D</text><text x=\"253\" y=\"208\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">鼠</text><text x=\"283\" y=\"238\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">猫</text></g></svg>",
+   "id": "mock-douyin17-phys12-4",
+   "no": "4",
+   "options": [
+    "A. 图A",
+    "B. 图B",
+    "C. 图C",
+    "D. 图D"
+   ],
+   "paperId": "mock-douyin17-phys12",
+   "province": "吉林",
+   "score": 3,
+   "source": "抖音17批物理（东师附中高一期中物理，第1页）",
+   "stem": "一只老鼠沿直线寻找食物，老鼠的正前方恰好有一只猫。猫看到老鼠后，立刻以最大速度飞奔而上捕获老鼠后返回（假设老鼠没有发现危险）。下列$x$-$t$图中，大致能反映上述过程的是",
+   "subject": "物理",
+   "tags": [
+    "x-t图像",
+    "追及相遇"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}

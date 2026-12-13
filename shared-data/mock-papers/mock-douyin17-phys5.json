@@ -1,0 +1,131 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin17-phys5",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "波向右传播，P位于上坡段，由上下坡法（上坡下）知P向下振动。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "传播方向与振动方向的判断：上下坡法",
+    "各质点起振方向的判断",
+    "波形图的物理意义"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 180\" width=\"430\" height=\"180\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><path d=\"M30 90 Q90 20 150 90 Q210 160 270 90 Q330 20 395 90\" /><line x1=\"320\" y1=\"35\" x2=\"380\" y2=\"35\" /><path d=\"M380 35 l-9 -4 M380 35 l-9 4\" /><circle cx=\"282\" cy=\"78\" r=\"5\" fill=\"#222\"/><text x=\"262\" y=\"72\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">P</text><text x=\"395\" y=\"115\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">波向右传播</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 180\" width=\"430\" height=\"180\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><path d=\"M30 90 Q90 20 150 90 Q210 160 270 90 Q330 20 395 90\" /><line x1=\"320\" y1=\"35\" x2=\"380\" y2=\"35\" /><path d=\"M380 35 l-9 -4 M380 35 l-9 4\" /><circle cx=\"282\" cy=\"78\" r=\"5\" fill=\"#222\"/><text x=\"262\" y=\"72\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">P</text><text x=\"395\" y=\"115\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">波向右传播</text></g></svg>",
+   "id": "mock-douyin17-phys5-1",
+   "no": "1",
+   "options": [
+    "A. 向下",
+    "B. 向上",
+    "C. 向右",
+    "D. 向左"
+   ],
+   "paperId": "mock-douyin17-phys5",
+   "province": "全国",
+   "score": 4,
+   "source": "抖音17批物理（高三期中考试卷物理2026.11，第1页）",
+   "stem": "如图演示绳波的产生和传播，波向右传播，此时绳上质点$P$的振动方向是",
+   "subject": "物理",
+   "tags": [
+    "波的传播",
+    "质点振动方向"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$W=Fl\\cos\\alpha$，$\\alpha$依次为$0^\\circ$、$30^\\circ$、$30^\\circ$、$60^\\circ$，D中$\\cos\\alpha$最小，做功最少，与摩擦无关。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "功的定义与公式 W=Flcosα",
+    "正功、负功与总功的计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 210\" width=\"460\" height=\"210\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><rect x=\"15\" y=\"80\" width=\"72\" height=\"48\" fill=\"#ddd\"/><line x1=\"3\" y1=\"128\" x2=\"107\" y2=\"128\" /><line x1=\"10\" y1=\"128\" x2=\"2\" y2=\"142\" /><line x1=\"26\" y1=\"128\" x2=\"18\" y2=\"142\" /><line x1=\"42\" y1=\"128\" x2=\"34\" y2=\"142\" /><line x1=\"58\" y1=\"128\" x2=\"50\" y2=\"142\" /><line x1=\"74\" y1=\"128\" x2=\"66\" y2=\"142\" /><line x1=\"90\" y1=\"128\" x2=\"82\" y2=\"142\" /><line x1=\"106\" y1=\"128\" x2=\"98\" y2=\"142\" /><line x1=\"51\" y1=\"104\" x2=\"106.0\" y2=\"104.0\" /><path d=\"M106.0 104.0 l-9 -4 M106.0 104.0 l-9 4\" /><text x=\"118.0\" y=\"100.0\" font-size=\"14\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">F</text><text x=\"51\" y=\"165\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">μ=0</text><text x=\"51\" y=\"192\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">A</text><rect x=\"125\" y=\"80\" width=\"72\" height=\"48\" fill=\"#ddd\"/><line x1=\"113\" y1=\"128\" x2=\"217\" y2=\"128\" /><line x1=\"120\" y1=\"128\" x2=\"112\" y2=\"142\" /><line x1=\"136\" y1=\"128\" x2=\"128\" y2=\"142\" /><line x1=\"152\" y1=\"128\" x2=\"144\" y2=\"142\" /><line x1=\"168\" y1=\"128\" x2=\"160\" y2=\"142\" /><line x1=\"184\" y1=\"128\" x2=\"176\" y2=\"142\" /><line x1=\"200\" y1=\"128\" x2=\"192\" y2=\"142\" /><line x1=\"216\" y1=\"128\" x2=\"208\" y2=\"142\" /><line x1=\"161\" y1=\"104\" x2=\"208.63139720814414\" y2=\"131.5\" /><path d=\"M208.63139720814414 131.5 l-9 -4 M208.63139720814414 131.5 l-9 4\" /><text x=\"220.63139720814414\" y=\"127.5\" font-size=\"14\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">F</text><text x=\"161\" y=\"165\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">μ≠0</text><text x=\"161\" y=\"192\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">B</text><rect x=\"235\" y=\"80\" width=\"72\" height=\"48\" fill=\"#ddd\"/><line x1=\"223\" y1=\"128\" x2=\"327\" y2=\"128\" /><line x1=\"230\" y1=\"128\" x2=\"222\" y2=\"142\" /><line x1=\"246\" y1=\"128\" x2=\"238\" y2=\"142\" /><line x1=\"262\" y1=\"128\" x2=\"254\" y2=\"142\" /><line x1=\"278\" y1=\"128\" x2=\"270\" y2=\"142\" /><line x1=\"294\" y1=\"128\" x2=\"286\" y2=\"142\" /><line x1=\"310\" y1=\"128\" x2=\"302\" y2=\"142\" /><line x1=\"326\" y1=\"128\" x2=\"318\" y2=\"142\" /><line x1=\"271\" y1=\"104\" x2=\"318.6313972081441\" y2=\"76.5\" /><path d=\"M318.6313972081441 76.5 l-9 -4 M318.6313972081441 76.5 l-9 4\" /><text x=\"330.6313972081441\" y=\"72.5\" font-size=\"14\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">F</text><text x=\"271\" y=\"165\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">μ=0</text><text x=\"271\" y=\"192\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">C</text><rect x=\"345\" y=\"80\" width=\"72\" height=\"48\" fill=\"#ddd\"/><line x1=\"333\" y1=\"128\" x2=\"437\" y2=\"128\" /><line x1=\"340\" y1=\"128\" x2=\"332\" y2=\"142\" /><line x1=\"356\" y1=\"128\" x2=\"348\" y2=\"142\" /><line x1=\"372\" y1=\"128\" x2=\"364\" y2=\"142\" /><line x1=\"388\" y1=\"128\" x2=\"380\" y2=\"142\" /><line x1=\"404\" y1=\"128\" x2=\"396\" y2=\"142\" /><line x1=\"420\" y1=\"128\" x2=\"412\" y2=\"142\" /><line x1=\"436\" y1=\"128\" x2=\"428\" y2=\"142\" /><line x1=\"381\" y1=\"104\" x2=\"408.5\" y2=\"56.36860279185588\" /><path d=\"M408.5 56.36860279185588 l-9 -4 M408.5 56.36860279185588 l-9 4\" /><text x=\"420.5\" y=\"52.36860279185588\" font-size=\"14\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">F</text><text x=\"381\" y=\"165\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">μ≠0</text><text x=\"381\" y=\"192\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">D</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 210\" width=\"460\" height=\"210\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><rect x=\"15\" y=\"80\" width=\"72\" height=\"48\" fill=\"#ddd\"/><line x1=\"3\" y1=\"128\" x2=\"107\" y2=\"128\" /><line x1=\"10\" y1=\"128\" x2=\"2\" y2=\"142\" /><line x1=\"26\" y1=\"128\" x2=\"18\" y2=\"142\" /><line x1=\"42\" y1=\"128\" x2=\"34\" y2=\"142\" /><line x1=\"58\" y1=\"128\" x2=\"50\" y2=\"142\" /><line x1=\"74\" y1=\"128\" x2=\"66\" y2=\"142\" /><line x1=\"90\" y1=\"128\" x2=\"82\" y2=\"142\" /><line x1=\"106\" y1=\"128\" x2=\"98\" y2=\"142\" /><line x1=\"51\" y1=\"104\" x2=\"106.0\" y2=\"104.0\" /><path d=\"M106.0 104.0 l-9 -4 M106.0 104.0 l-9 4\" /><text x=\"118.0\" y=\"100.0\" font-size=\"14\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">F</text><text x=\"51\" y=\"165\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">μ=0</text><text x=\"51\" y=\"192\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">A</text><rect x=\"125\" y=\"80\" width=\"72\" height=\"48\" fill=\"#ddd\"/><line x1=\"113\" y1=\"128\" x2=\"217\" y2=\"128\" /><line x1=\"120\" y1=\"128\" x2=\"112\" y2=\"142\" /><line x1=\"136\" y1=\"128\" x2=\"128\" y2=\"142\" /><line x1=\"152\" y1=\"128\" x2=\"144\" y2=\"142\" /><line x1=\"168\" y1=\"128\" x2=\"160\" y2=\"142\" /><line x1=\"184\" y1=\"128\" x2=\"176\" y2=\"142\" /><line x1=\"200\" y1=\"128\" x2=\"192\" y2=\"142\" /><line x1=\"216\" y1=\"128\" x2=\"208\" y2=\"142\" /><line x1=\"161\" y1=\"104\" x2=\"208.63139720814414\" y2=\"131.5\" /><path d=\"M208.63139720814414 131.5 l-9 -4 M208.63139720814414 131.5 l-9 4\" /><text x=\"220.63139720814414\" y=\"127.5\" font-size=\"14\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">F</text><text x=\"161\" y=\"165\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">μ≠0</text><text x=\"161\" y=\"192\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">B</text><rect x=\"235\" y=\"80\" width=\"72\" height=\"48\" fill=\"#ddd\"/><line x1=\"223\" y1=\"128\" x2=\"327\" y2=\"128\" /><line x1=\"230\" y1=\"128\" x2=\"222\" y2=\"142\" /><line x1=\"246\" y1=\"128\" x2=\"238\" y2=\"142\" /><line x1=\"262\" y1=\"128\" x2=\"254\" y2=\"142\" /><line x1=\"278\" y1=\"128\" x2=\"270\" y2=\"142\" /><line x1=\"294\" y1=\"128\" x2=\"286\" y2=\"142\" /><line x1=\"310\" y1=\"128\" x2=\"302\" y2=\"142\" /><line x1=\"326\" y1=\"128\" x2=\"318\" y2=\"142\" /><line x1=\"271\" y1=\"104\" x2=\"318.6313972081441\" y2=\"76.5\" /><path d=\"M318.6313972081441 76.5 l-9 -4 M318.6313972081441 76.5 l-9 4\" /><text x=\"330.6313972081441\" y=\"72.5\" font-size=\"14\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">F</text><text x=\"271\" y=\"165\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">μ=0</text><text x=\"271\" y=\"192\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">C</text><rect x=\"345\" y=\"80\" width=\"72\" height=\"48\" fill=\"#ddd\"/><line x1=\"333\" y1=\"128\" x2=\"437\" y2=\"128\" /><line x1=\"340\" y1=\"128\" x2=\"332\" y2=\"142\" /><line x1=\"356\" y1=\"128\" x2=\"348\" y2=\"142\" /><line x1=\"372\" y1=\"128\" x2=\"364\" y2=\"142\" /><line x1=\"388\" y1=\"128\" x2=\"380\" y2=\"142\" /><line x1=\"404\" y1=\"128\" x2=\"396\" y2=\"142\" /><line x1=\"420\" y1=\"128\" x2=\"412\" y2=\"142\" /><line x1=\"436\" y1=\"128\" x2=\"428\" y2=\"142\" /><line x1=\"381\" y1=\"104\" x2=\"408.5\" y2=\"56.36860279185588\" /><path d=\"M408.5 56.36860279185588 l-9 -4 M408.5 56.36860279185588 l-9 4\" /><text x=\"420.5\" y=\"52.36860279185588\" font-size=\"14\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">F</text><text x=\"381\" y=\"165\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">μ≠0</text><text x=\"381\" y=\"192\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">D</text></g></svg>",
+   "id": "mock-douyin17-phys5-2",
+   "no": "2",
+   "options": [
+    "A. 图A",
+    "B. 图B",
+    "C. 图C",
+    "D. 图D"
+   ],
+   "paperId": "mock-douyin17-phys5",
+   "province": "全国",
+   "score": 4,
+   "source": "抖音17批物理（高三期中考试卷物理2026.11，第1页）",
+   "stem": "下列选项中，物体所受力$F$的大小相等，位移水平向右、大小相同。其中，$F$做功最少的是（A：$F$水平向右，$\\mu=0$；B：$F$与水平方向成$30^\\circ$斜向下，$\\mu\\ne0$；C：$F$与水平方向成$30^\\circ$斜向上，$\\mu=0$；D：$F$与水平方向成$60^\\circ$斜向上，$\\mu\\ne0$）",
+   "subject": "物理",
+   "tags": [
+    "功的计算"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "系统所受合外力不为零（竖直方向动量变化），总动量不守恒；P相对Q滑动时摩擦生热，机械能不守恒。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "动量守恒的条件",
+    "机械能守恒的条件判断（只有重力或弹力做功）",
+    "摩擦生热与相对路程 Q=f·s相对"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"420\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><path d=\"M70 215 L330 215 L330 75 Z\" fill=\"white\"/><line x1=\"60\" y1=\"215\" x2=\"48\" y2=\"230\" /><line x1=\"88\" y1=\"215\" x2=\"76\" y2=\"230\" /><line x1=\"116\" y1=\"215\" x2=\"104\" y2=\"230\" /><line x1=\"144\" y1=\"215\" x2=\"132\" y2=\"230\" /><line x1=\"172\" y1=\"215\" x2=\"160\" y2=\"230\" /><line x1=\"200\" y1=\"215\" x2=\"188\" y2=\"230\" /><line x1=\"228\" y1=\"215\" x2=\"216\" y2=\"230\" /><line x1=\"256\" y1=\"215\" x2=\"244\" y2=\"230\" /><line x1=\"284\" y1=\"215\" x2=\"272\" y2=\"230\" /><line x1=\"312\" y1=\"215\" x2=\"300\" y2=\"230\" /><line x1=\"340\" y1=\"215\" x2=\"328\" y2=\"230\" /><rect x=\"255\" y=\"62\" width=\"52\" height=\"40\" fill=\"white\" transform=\"rotate(28 281 82)\"/><text x=\"282\" y=\"88\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">P</text><text x=\"285\" y=\"170\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">Q</text><line x1=\"245\" y1=\"115\" x2=\"205\" y2=\"145\" /><text x=\"235\" y=\"108\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">v</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"420\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><path d=\"M70 215 L330 215 L330 75 Z\" fill=\"white\"/><line x1=\"60\" y1=\"215\" x2=\"48\" y2=\"230\" /><line x1=\"88\" y1=\"215\" x2=\"76\" y2=\"230\" /><line x1=\"116\" y1=\"215\" x2=\"104\" y2=\"230\" /><line x1=\"144\" y1=\"215\" x2=\"132\" y2=\"230\" /><line x1=\"172\" y1=\"215\" x2=\"160\" y2=\"230\" /><line x1=\"200\" y1=\"215\" x2=\"188\" y2=\"230\" /><line x1=\"228\" y1=\"215\" x2=\"216\" y2=\"230\" /><line x1=\"256\" y1=\"215\" x2=\"244\" y2=\"230\" /><line x1=\"284\" y1=\"215\" x2=\"272\" y2=\"230\" /><line x1=\"312\" y1=\"215\" x2=\"300\" y2=\"230\" /><line x1=\"340\" y1=\"215\" x2=\"328\" y2=\"230\" /><rect x=\"255\" y=\"62\" width=\"52\" height=\"40\" fill=\"white\" transform=\"rotate(28 281 82)\"/><text x=\"282\" y=\"88\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">P</text><text x=\"285\" y=\"170\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">Q</text><line x1=\"245\" y1=\"115\" x2=\"205\" y2=\"145\" /><text x=\"235\" y=\"108\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">v</text></g></svg>",
+   "id": "mock-douyin17-phys5-3",
+   "no": "3",
+   "options": [
+    "A. 动量守恒、机械能守恒",
+    "B. 动量不守恒、机械能不守恒",
+    "C. 动量守恒、机械能不守恒",
+    "D. 动量不守恒、机械能守恒"
+   ],
+   "paperId": "mock-douyin17-phys5",
+   "province": "全国",
+   "score": 4,
+   "source": "抖音17批物理（高三期中考试卷物理2026.11，第1页）",
+   "stem": "光滑水平面上有一斜面体$Q$，物体$P$从$Q$的顶端以一定的初速度沿斜面下滑，如图所示。在下滑过程中，$P$的速度越来越小，最后相对$Q$静止，则$P$和$Q$组成的系统",
+   "subject": "物理",
+   "tags": [
+    "动量守恒条件",
+    "机械能守恒条件"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "水深变化使波速改变，波的传播方向随之改变，属于波的折射。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "波的折射",
+    "惠更斯原理",
+    "反射、折射中频率波速波长的变化"
+   ],
+   "id": "mock-douyin17-phys5-4",
+   "no": "4",
+   "options": [
+    "A. 折射",
+    "B. 反射",
+    "C. 干涉",
+    "D. 衍射"
+   ],
+   "paperId": "mock-douyin17-phys5",
+   "province": "全国",
+   "score": 4,
+   "source": "抖音17批物理（高三期中考试卷物理2026.11，第1页）",
+   "stem": "大海中的海浪可能沿任意方向传播，靠近岸边时，海水越浅，波速越小，到达岸边时海浪总沿几乎垂直于海岸的方向传播。该现象属于波的",
+   "subject": "物理",
+   "tags": [
+    "波的折射"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}

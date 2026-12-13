@@ -1,0 +1,74 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin17-phys8",
+  "province": "辽宁",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "板距减小，电容$C=\\dfrac{\\varepsilon_rS}{4\\pi kd}$增大，电压不变，电荷量$Q=CU$增大，电容器充电，A错、B对；场强$E=\\dfrac{U}{d}$增大，C、D错。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "电容式传感器",
+    "平行板电容器的决定式 C=εrS/(4πkd)",
+    "两类基本情形（始终接电源 U 不变 / 充电后断开 Q 不变）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 220\" width=\"520\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><path d=\"M90 80 L300 65 L330 105 L120 120 Z\" fill=\"white\"/><path d=\"M90 125 L300 110 L330 150 L120 165 Z\" fill=\"white\"/><line x1=\"300\" y1=\"65\" x2=\"370\" y2=\"55\" /><line x1=\"300\" y1=\"110\" x2=\"370\" y2=\"120\" /><text x=\"385\" y=\"58\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"start\">上皮层薄膜</text><text x=\"385\" y=\"123\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"start\">下皮层薄膜</text><line x1=\"105\" y1=\"145\" x2=\"45\" y2=\"175\" /><text x=\"40\" y=\"192\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"start\">PDMS(支撑层)</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 220\" width=\"520\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><path d=\"M90 80 L300 65 L330 105 L120 120 Z\" fill=\"white\"/><path d=\"M90 125 L300 110 L330 150 L120 165 Z\" fill=\"white\"/><line x1=\"300\" y1=\"65\" x2=\"370\" y2=\"55\" /><line x1=\"300\" y1=\"110\" x2=\"370\" y2=\"120\" /><text x=\"385\" y=\"58\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"start\">上皮层薄膜</text><text x=\"385\" y=\"123\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"start\">下皮层薄膜</text><line x1=\"105\" y1=\"145\" x2=\"45\" y2=\"175\" /><text x=\"40\" y=\"192\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"start\">PDMS(支撑层)</text></g></svg>",
+   "id": "mock-douyin17-phys8-3",
+   "no": "3",
+   "options": [
+    "A. 电容器处于放电状态",
+    "B. 电容器处于充电状态",
+    "C. 两极板间的电场强度不变",
+    "D. 两极板间的电场强度变小"
+   ],
+   "paperId": "mock-douyin17-phys8",
+   "province": "辽宁",
+   "score": 4,
+   "source": "抖音17批物理（2026辽宁名校联盟高三物理，第1页）",
+   "stem": "一款机器人的柔性电子皮肤采用了电容传感器，其上、下皮层薄膜作为极板，中间由特殊绝缘材料作为支撑层，结构如图所示。工作时，电容器两极板间电压恒定，当皮肤受到垂直挤压时，支撑层被压缩（即极板间的距离减小），则",
+   "subject": "物理",
+   "tags": [
+    "电容传感器",
+    "电容器动态分析"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "轨迹向O点弯曲，b受指向O的引力，a、b带异种电荷，A错；电荷量大小无法由轨迹判断，B错；A点距O较近，场强较大，加速度较大，C对；异种电荷靠近时电势能减小，A点电势能较小，D错。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "轨迹、电场线、等势面综合判断题",
+    "点电荷的场强公式 E=kQ/r²",
+    "电势与电势能的综合判断（正、负电荷分别讨论）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"420\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><path d=\"M300 45 Q150 35 105 115 Q135 195 300 220\" /><circle cx=\"165\" cy=\"125\" r=\"4\" fill=\"#222\"/><line x1=\"165\" y1=\"125\" x2=\"185\" y2=\"195\" /><line x1=\"165\" y1=\"125\" x2=\"300\" y2=\"220\" /><text x=\"182\" y=\"120\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">O</text><text x=\"178\" y=\"215\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">A</text><text x=\"305\" y=\"240\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"420\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><path d=\"M300 45 Q150 35 105 115 Q135 195 300 220\" /><circle cx=\"165\" cy=\"125\" r=\"4\" fill=\"#222\"/><line x1=\"165\" y1=\"125\" x2=\"185\" y2=\"195\" /><line x1=\"165\" y1=\"125\" x2=\"300\" y2=\"220\" /><text x=\"182\" y=\"120\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">O</text><text x=\"178\" y=\"215\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">A</text><text x=\"305\" y=\"240\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">B</text></g></svg>",
+   "id": "mock-douyin17-phys8-4",
+   "no": "4",
+   "options": [
+    "A. $a$、$b$可能带同种电荷",
+    "B. $a$的电荷量一定比$b$的电荷量大",
+    "C. $b$在$A$点比在$B$点加速度大",
+    "D. $b$在$A$点比在$B$点电势能大"
+   ],
+   "paperId": "mock-douyin17-phys8",
+   "province": "辽宁",
+   "score": 4,
+   "source": "抖音17批物理（2026辽宁名校联盟高三物理，第1页）",
+   "stem": "点电荷$a$固定在$O$点，带电粒子$b$在点电荷$a$的电场中的运动轨迹如图中曲线所示，粒子$b$的重力不计且看成点电荷，$A$、$B$是$b$运动轨迹上的两点，$A$点距$O$点较近，则下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "电场轨迹",
+    "电势能"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}

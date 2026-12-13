@@ -1,0 +1,160 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin17-phys4",
+  "province": "河南",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "乘客相对动车车厢位置不变，相对地面建筑、站台及对向动车均在运动。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "参考系的选择与相对运动初步",
+    "质点的概念与理想化模型"
+   ],
+   "id": "mock-douyin17-phys4-1",
+   "no": "1",
+   "options": [
+    "A. 动车车厢",
+    "B. 二七纪念塔",
+    "C. 站台上的广告牌",
+    "D. 迎面驶来的另一列动车"
+   ],
+   "paperId": "mock-douyin17-phys4",
+   "province": "河南",
+   "score": 4,
+   "source": "抖音17批物理（高三物理试卷二 河南10月联考，第1页）",
+   "stem": "复兴号动车行驶在中原大地，乘客坐在座位上欣赏沿途风景。若说该乘客是静止的，则所选的参考系可能是",
+   "subject": "物理",
+   "tags": [
+    "参考系"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "胡克定律由胡克发现，A错；$k$由弹簧自身决定，B对；$\\mathrm{N/m}$是导出单位，C错；$x$是形变量而非长度，D错。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "胡克定律与弹簧问题",
+    "单位制与基本单位、导出单位"
+   ],
+   "id": "mock-douyin17-phys4-2",
+   "no": "2",
+   "options": [
+    "A. 胡克定律是由英国物理学家牛顿在1687年发现的",
+    "B. 弹簧的劲度系数$k$由弹簧的材料、粗细、长度等因素决定，与弹簧所受的弹力和形变量无关",
+    "C. 在国际单位制中，劲度系数$k$的单位是$\\mathrm{N/m}$，该单位是基本单位",
+    "D. 根据胡克定律$F=kx$可知，弹簧的弹力$F$与弹簧的长度$x$成正比"
+   ],
+   "paperId": "mock-douyin17-phys4",
+   "province": "河南",
+   "score": 4,
+   "source": "抖音17批物理（高三物理试卷二 河南10月联考，第1页）",
+   "stem": "关于胡克定律及相关物理学史，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "胡克定律",
+    "单位制"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "重心在支点$O$正下方时，晃动后重力产生恢复力矩，平衡稳定；重心在$O$处或上方、偏离竖直线均不能稳定。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "重力、重心与重力加速度",
+    "共点力与平衡状态、平衡条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"420\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><line x1=\"210\" y1=\"35\" x2=\"210\" y2=\"225\" stroke-dasharray=\"5 4\"/><path d=\"M120 95 Q210 55 300 95 Q255 125 210 105 Q165 125 120 95\" fill=\"white\"/><line x1=\"210\" y1=\"105\" x2=\"210\" y2=\"215\" /><line x1=\"175\" y1=\"215\" x2=\"245\" y2=\"215\" /><circle cx=\"210\" cy=\"78\" r=\"4\" fill=\"#222\"/><circle cx=\"210\" cy=\"105\" r=\"4\" fill=\"#222\"/><circle cx=\"210\" cy=\"140\" r=\"4\" fill=\"#222\"/><text x=\"232\" y=\"82\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">P</text><text x=\"232\" y=\"109\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">O</text><text x=\"232\" y=\"144\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">Q</text><text x=\"285\" y=\"75\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">M</text><text x=\"210\" y=\"245\" font-size=\"14\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">模型鸟与支撑柱</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"420\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><line x1=\"210\" y1=\"35\" x2=\"210\" y2=\"225\" stroke-dasharray=\"5 4\"/><path d=\"M120 95 Q210 55 300 95 Q255 125 210 105 Q165 125 120 95\" fill=\"white\"/><line x1=\"210\" y1=\"105\" x2=\"210\" y2=\"215\" /><line x1=\"175\" y1=\"215\" x2=\"245\" y2=\"215\" /><circle cx=\"210\" cy=\"78\" r=\"4\" fill=\"#222\"/><circle cx=\"210\" cy=\"105\" r=\"4\" fill=\"#222\"/><circle cx=\"210\" cy=\"140\" r=\"4\" fill=\"#222\"/><text x=\"232\" y=\"82\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">P</text><text x=\"232\" y=\"109\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">O</text><text x=\"232\" y=\"144\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">Q</text><text x=\"285\" y=\"75\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">M</text><text x=\"210\" y=\"245\" font-size=\"14\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">模型鸟与支撑柱</text></g></svg>",
+   "id": "mock-douyin17-phys4-3",
+   "no": "3",
+   "options": [
+    "A. 鸟喙尖所在点$O$处",
+    "B. $O$点正下方的$Q$处",
+    "C. $O$点正上方的$P$处",
+    "D. 鸟的胸部$M$处"
+   ],
+   "paperId": "mock-douyin17-phys4",
+   "province": "河南",
+   "score": 4,
+   "source": "抖音17批物理（高三物理试卷二 河南10月联考，第1页）",
+   "stem": "如图所示的桌面摆件由模型鸟和支撑柱两部分构成，将模型鸟的喙尖放在支撑柱的顶点$O$处，轻微晃动模型鸟，它也能保持平衡而不翻倒或掉下，模型鸟重心所在位置可能是",
+   "subject": "物理",
+   "tags": [
+    "重心",
+    "稳定平衡"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "下滑时支持力小于重力，处于失重，A错；$v_A:v_B:v_C:v_D=1:\\sqrt{2}:\\sqrt{3}:2$，B错；$O$到$D$平均速度为$\\dfrac{v_D}{2}=v_A$，C对；各段平均速度之比为$1:(1+\\sqrt{2}):(\\sqrt{2}+\\sqrt{3}):(\\sqrt{3}+2)$，D错。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "初速度为零的匀加速比例规律",
+    "平均速度公式与中间时刻速度",
+    "超重与失重"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"420\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><path d=\"M70 210 L350 70 L350 210 Z\" fill=\"white\"/><circle cx=\"350\" cy=\"70\" r=\"3\" fill=\"#222\"/><circle cx=\"280\" cy=\"105\" r=\"3\" fill=\"#222\"/><circle cx=\"210\" cy=\"140\" r=\"3\" fill=\"#222\"/><circle cx=\"140\" cy=\"175\" r=\"3\" fill=\"#222\"/><circle cx=\"70\" cy=\"210\" r=\"3\" fill=\"#222\"/><text x=\"362\" y=\"68\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">O</text><text x=\"282\" y=\"95\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">A</text><text x=\"212\" y=\"130\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">B</text><text x=\"142\" y=\"165\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">C</text><text x=\"58\" y=\"215\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">D</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 260\" width=\"420\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><path d=\"M70 210 L350 70 L350 210 Z\" fill=\"white\"/><circle cx=\"350\" cy=\"70\" r=\"3\" fill=\"#222\"/><circle cx=\"280\" cy=\"105\" r=\"3\" fill=\"#222\"/><circle cx=\"210\" cy=\"140\" r=\"3\" fill=\"#222\"/><circle cx=\"140\" cy=\"175\" r=\"3\" fill=\"#222\"/><circle cx=\"70\" cy=\"210\" r=\"3\" fill=\"#222\"/><text x=\"362\" y=\"68\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">O</text><text x=\"282\" y=\"95\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">A</text><text x=\"212\" y=\"130\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">B</text><text x=\"142\" y=\"165\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">C</text><text x=\"58\" y=\"215\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">D</text></g></svg>",
+   "id": "mock-douyin17-phys4-4",
+   "no": "4",
+   "options": [
+    "A. 物体在下滑过程中处于超重状态",
+    "B. 物体经过$B$点的速度是经过$A$点速度的2倍",
+    "C. 物体从$O$点到$D$点的平均速度等于其经过$A$点的瞬时速度",
+    "D. 物体依次通过各段距离的平均速度之比为$1:(\\sqrt{2}-1):(\\sqrt{3}-\\sqrt{2}):(2-\\sqrt{3})$"
+   ],
+   "paperId": "mock-douyin17-phys4",
+   "province": "河南",
+   "score": 4,
+   "source": "抖音17批物理（高三物理试卷二 河南10月联考，第1页）",
+   "stem": "如图所示，物体（未画出）从光滑斜面上的$O$点由静止开始下滑，做匀加速直线运动，先后通过$A$、$B$、$C$、$D$点，相邻两点间的距离相等，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "初速度为零的匀加速",
+    "平均速度",
+    "失重"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由图乙$r_B-r_A=2r$、$r_B+r_A=6r$，得$r_A=2r$、$r_B=4r$。$v\\propto r^{-\\frac{1}{2}}$，$v_A:v_B=\\sqrt{2}:1$，A错；$a\\propto r^{-2}$，$a_A:a_B=4:1$，B错；$\\omega_A:\\omega_B=2\\sqrt{2}:1$，且$(\\omega_A-\\omega_B)T_0=2\\pi$，解得$T_A=\\dfrac{4-\\sqrt{2}}{4}T_0$、$T_B=(2\\sqrt{2}-1)T_0$，C对、D错。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "卫星追及与相遇问题",
+    "行星运行参量的比较（a、v、ω、T 随 r 变化）",
+    "人造卫星的轨道与运行参量"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 260\" width=\"430\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><circle cx=\"110\" cy=\"125\" r=\"42\" fill=\"white\"/><circle cx=\"110\" cy=\"125\" r=\"72\" stroke-dasharray=\"6 5\"/><circle cx=\"110\" cy=\"125\" r=\"98\" stroke-dasharray=\"6 5\"/><text x=\"110\" y=\"130\" font-size=\"14\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">月球</text><circle cx=\"182\" cy=\"125\" r=\"5\" fill=\"#222\"/><circle cx=\"208\" cy=\"125\" r=\"5\" fill=\"#222\"/><text x=\"182\" y=\"150\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">A</text><text x=\"208\" y=\"150\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">B</text><text x=\"110\" y=\"245\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">甲</text><line x1=\"255\" y1=\"205\" x2=\"410\" y2=\"205\" /><path d=\"M410 205 l-9 -4 M410 205 l-9 4\" /><line x1=\"255\" y1=\"205\" x2=\"255\" y2=\"45\" /><path d=\"M255 45 l-9 -4 M255 45 l-9 4\" /><path d=\"M255 165 Q290 70 330 165 Q370 70 405 165\" /><line x1=\"255\" y1=\"165\" x2=\"330\" y2=\"165\" stroke-dasharray=\"5 4\"/><text x=\"240\" y=\"90\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">6r</text><text x=\"240\" y=\"170\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">2r</text><text x=\"330\" y=\"228\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">T₀</text><text x=\"405\" y=\"228\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">2T₀</text><text x=\"278\" y=\"42\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">Δr</text><text x=\"335\" y=\"245\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">乙</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 260\" width=\"430\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"#222\" fill=\"none\" stroke-width=\"2\"><circle cx=\"110\" cy=\"125\" r=\"42\" fill=\"white\"/><circle cx=\"110\" cy=\"125\" r=\"72\" stroke-dasharray=\"6 5\"/><circle cx=\"110\" cy=\"125\" r=\"98\" stroke-dasharray=\"6 5\"/><text x=\"110\" y=\"130\" font-size=\"14\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">月球</text><circle cx=\"182\" cy=\"125\" r=\"5\" fill=\"#222\"/><circle cx=\"208\" cy=\"125\" r=\"5\" fill=\"#222\"/><text x=\"182\" y=\"150\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">A</text><text x=\"208\" y=\"150\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">B</text><text x=\"110\" y=\"245\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">甲</text><line x1=\"255\" y1=\"205\" x2=\"410\" y2=\"205\" /><path d=\"M410 205 l-9 -4 M410 205 l-9 4\" /><line x1=\"255\" y1=\"205\" x2=\"255\" y2=\"45\" /><path d=\"M255 45 l-9 -4 M255 45 l-9 4\" /><path d=\"M255 165 Q290 70 330 165 Q370 70 405 165\" /><line x1=\"255\" y1=\"165\" x2=\"330\" y2=\"165\" stroke-dasharray=\"5 4\"/><text x=\"240\" y=\"90\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">6r</text><text x=\"240\" y=\"170\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">2r</text><text x=\"330\" y=\"228\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">T₀</text><text x=\"405\" y=\"228\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">2T₀</text><text x=\"278\" y=\"42\" font-size=\"13\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">Δr</text><text x=\"335\" y=\"245\" font-size=\"15\" fill=\"#222\" stroke=\"none\" text-anchor=\"middle\">乙</text></g></svg>",
+   "id": "mock-douyin17-phys4-5",
+   "no": "5",
+   "options": [
+    "A. $A$、$B$两卫星的线速度大小之比$v_A:v_B=\\sqrt{3}:1$",
+    "B. $A$、$B$两卫星的加速度大小之比$a_A:a_B=2:1$",
+    "C. $A$卫星的运行周期为$\\dfrac{4-\\sqrt{2}}{4}T_0$",
+    "D. $B$卫星的运行周期为$(\\sqrt{2}-1)T_0$"
+   ],
+   "paperId": "mock-douyin17-phys4",
+   "province": "河南",
+   "score": 4,
+   "source": "抖音17批物理（高三物理试卷二 河南10月联考，第1页）",
+   "stem": "中国计划在2030年前实现载人登月，需先发射两颗探月卫星进行科学探测。这两颗卫星在同一平面内绕月球做匀速圆周运动，且绕行方向相同，如图甲所示。测得两卫星之间的距离$\\Delta r$随时间$t$变化的关系如图乙所示（$r$、$T_0$已知），忽略两卫星之间的作用力。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "卫星追及",
+    "周期"
+   ],
+   "type": "单选",
+   "year": 2026
+  }
+ ]
+}
