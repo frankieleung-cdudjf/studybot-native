@@ -40,10 +40,11 @@ import kotlinx.coroutines.launch
  * （全屏/横屏/倍速由系统浏览器提供）。
  */
 @Composable
-fun BrowserScreen() {
+fun BrowserScreen(initialQuery: String = "") {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
-    var input by remember { mutableStateOf("") }
+    // 搜集入库入口预填搜索词：可改词，点「打开」才真正搜索，不自动跳转。
+    var input by remember(initialQuery) { mutableStateOf(initialQuery) }
     val engine by Store.engineFlow(context).collectAsState(initial = "bing")
     val history by Store.historyFlow(context).collectAsState(initial = emptySet())
     val bookmarks by Store.bookmarksFlow(context).collectAsState(initial = emptySet())
@@ -71,6 +72,14 @@ fun BrowserScreen() {
             style = MaterialTheme.typography.bodySmall,
             modifier = Modifier.padding(horizontal = 16.dp)
         )
+        if (initialQuery.isNotBlank()) {
+            Text(
+                "已预填搜集入库搜索词，可改词后点“打开”；下载的文件进“浏览器下载”，回搜集入库页刷新即可转录。",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
+            )
+        }
         OutlinedTextField(
             value = input,
             onValueChange = { input = it },

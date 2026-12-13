@@ -135,6 +135,9 @@ list += sp.questions.map { PracticeQuestion(bank: $0, chapter: sp.paper.province
 for sp in mockPapers {
 list += sp.questions.map { PracticeQuestion(bank: $0, chapter: sp.paper.province + sp.paper.subject + "模拟", paperSubject: sp.paper.subject, year: sp.paper.year, sourceKind: "模拟")}
 }
+// 本机搜集入库题并入同一匹配池（matchExcluded 的图依赖题由 matchQuestions 过滤，
+// 但保留在本机库）；收藏/错题/引用计数按 local- 前缀 id 自动生效。
+list += LocalQuestionStore.load().map { $0.practiceQuestion }
 return list
 }
 
@@ -499,6 +502,41 @@ records.append(DownloadRecord(id: id, title: title, group: group, filename: file
 save()
 }
 task.resume()
+}
+
+/// 搜集入库文件导入：复制到 Documents/Downloads/待入库 并登记 record，
+/// 与浏览器下载同一套列表/删除/分享。返回登记后的 record，失败返回 nil。
+@discardableResult
+func registerImportedFile(_ source: URL) -> DownloadRecord? {
+let scoped = source.startAccessingSecurityScopedResource()
+defer { if scoped { source.stopAccessingSecurityScopedResource() } }
+let dir = downloadsDir(group: "待入库")
+var filename = source.lastPathComponent.isEmpty ? "导入文件" : source.lastPathComponent
+var dest = dir.appendingPathComponent(filename)
+var n = 1
+while FileManager.default.fileExists(atPath: dest.path) {
+let base = (filename as NSString).deletingPathExtension
+let ext = (filename as NSString).pathExtension
+let candidate = ext.isEmpty ? "\(base)-\(n)" : "\(base)-\(n).\(ext)"
+dest = dir.appendingPathComponent(candidate)
+n += 1
+}
+filename = dest.lastPathComponent
+do {
+try FileManager.default.copyItem(at: source, to: dest)
+} catch {
+errorMessage = "导入失败：\(error.localizedDescription)"
+return nil
+}
+let size = (try? FileManager.default.attributesOfItem(atPath: dest.path))?[.size] as? Int
+let record = DownloadRecord(id: "pending-\(UUID().uuidString)", title: filename,
+                            group: "待入库", filename: filename,
+                            size: size, downloadedAt: Date())
+records.append(record)
+states[record.id] = .done
+progress[record.id] = 1
+save()
+return record
 }
 
 func pauseDownload(id: String) {

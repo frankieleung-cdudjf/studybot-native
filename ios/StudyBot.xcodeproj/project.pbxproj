@@ -33,6 +33,7 @@
 		DA7E535BE4E79133D1A2DB20 = {isa = PBXBuildFile; fileRef = 570EF3541A1EFAF9B8468C8B; };
 		222F0DBFFE5EB23DCD3FD16F = {isa = PBXBuildFile; fileRef = 5B04B2273026590A440D27C9; };
 		4424CA7F3028ABB4A10BDEC0 = {isa = PBXBuildFile; fileRef = 700EA8F5E64814563876A969; };
+		BB61CC5390C34361BCC51B93 = {isa = PBXBuildFile; fileRef = B66CA19CFBF34C63BFBCC706; };
 		5476043A50A60F2C2E481E43 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StudyBotApp.swift; path = StudyBotApp.swift; sourceTree = "<group>"; };
 		FB09C8BC19C7463F83ABE335 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DeviceAdapt.swift; path = DeviceAdapt.swift; sourceTree = "<group>"; };
 		E5DB58D3CB1C4288A6DB1803 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MathFormula.swift; path = MathFormula.swift; sourceTree = "<group>"; };
@@ -50,6 +51,7 @@
 		FCF84F1AE697AA3DE673CAAC = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MockMatching.swift; path = MockMatching.swift; sourceTree = "<group>"; };
 		98CCD0B078FCE8684592E789 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhotoSolveService.swift; path = PhotoSolveService.swift; sourceTree = "<group>"; };
 		700EA8F5E64814563876A969 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Backup.swift; path = Backup.swift; sourceTree = "<group>"; };
+		B66CA19CFBF34C63BFBCC706 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CollectIngest.swift; path = CollectIngest.swift; sourceTree = "<group>"; };
 		DEC4BA6D63DBB179363D1CB8 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = True3DViews.swift; path = True3DViews.swift; sourceTree = "<group>"; };
 		09D89C9E785AD92D5E2F2034 = {isa = PBXFileReference; lastKnownFileType = text.json; name = review-catalog.json; path = review-catalog.json; sourceTree = "<group>"; };
 		FDF1B59FFEC34B1CAF5B0FEE = {isa = PBXFileReference; lastKnownFileType = text.json; name = review-lessons.json; path = review-lessons.json; sourceTree = "<group>"; };
@@ -102,6 +104,7 @@
 				FCF84F1AE697AA3DE673CAAC,
 				98CCD0B078FCE8684592E789,
 				700EA8F5E64814563876A969,
+				B66CA19CFBF34C63BFBCC706,
 
 				DEC4BA6D63DBB179363D1CB8,
 				FB09C8BC19C7463F83ABE335,
@@ -217,6 +220,7 @@
 				9B382CEFCA514EB0A49E2250,
 				FCA2FF41FBEA4EECB0123A7B,
 				4424CA7F3028ABB4A10BDEC0,
+				BB61CC5390C34361BCC51B93,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

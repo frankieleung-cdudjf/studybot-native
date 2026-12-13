@@ -113,6 +113,10 @@ object Repo {
         private set
     var vectorBank: List<BankQuestion> = emptyList()
         private set
+    /** 本机搜集入库题（filesDir/local-bank.json）：合并进考点匹配池与做题池，
+     *  matchExcluded（图依赖无图）的题不进匹配。 */
+    var localQuestions: List<LocalQuestion> = emptyList()
+        private set
 
     var lessons: Map<String, ReviewLesson> = emptyMap()
         private set
@@ -190,6 +194,7 @@ object Repo {
                 { json.decodeFromString<List<BankQuestion>>(it) },
                 emptyList()
             )
+            localQuestions = LocalBank.load(context)
             loadErrors = errors
             loaded = true
         }
@@ -208,6 +213,11 @@ object Repo {
             }
             lessonsLoaded = true
         }
+    }
+
+    /** 搜集入库 / 备份恢复后刷新本机题缓存，匹配与做题立刻可见。 */
+    fun refreshLocalQuestions(context: Context) {
+        localQuestions = LocalBank.load(context)
     }
 
     /** 考点五段式 lookup（键 "<moduleId>-<pointIndex>"，pointIndex 从 1 计）。 */
@@ -283,7 +293,8 @@ object Repo {
         val poolAll: List<DoableQuestion> =
             vectorBank.mapIndexed { i, q -> q.toDoable(i) } +
                 structuredPapers.values.flatMap { sp -> sp.questions.map { q -> q.toDoable(sp.paper.subject, sp.paper.year, "真题") } } +
-                mockPapers.values.flatMap { sp -> sp.questions.map { q -> q.toDoable(sp.paper.subject, sp.paper.year, "模拟") } }
+                mockPapers.values.flatMap { sp -> sp.questions.map { q -> q.toDoable(sp.paper.subject, sp.paper.year, "模拟") } } +
+                localQuestions.mapIndexed { i, q -> q.toDoable(i + 1) }
         val pool0 = poolAll.filter { !it.matchExcluded }
         val pool = if (subject == "全部") pool0 else pool0.filter { it.subject.contains(subject) || subject.contains(it.subject) && it.subject.isNotBlank() }
         fun score(q: DoableQuestion): Int {
@@ -305,7 +316,8 @@ object Repo {
     fun allDoable(): List<DoableQuestion> =
         vectorBank.mapIndexed { i, q -> q.toDoable(i) } +
             structuredPapers.values.flatMap { sp -> sp.questions.map { q -> q.toDoable(sp.paper.subject, sp.paper.year, "真题") } } +
-            mockPapers.values.flatMap { sp -> sp.questions.map { q -> q.toDoable(sp.paper.subject, sp.paper.year, "模拟") } }
+            mockPapers.values.flatMap { sp -> sp.questions.map { q -> q.toDoable(sp.paper.subject, sp.paper.year, "模拟") } } +
+            localQuestions.mapIndexed { i, q -> q.toDoable(i + 1) }
 }
 
 // ---------- DataStore：只存 id，不存题面 ----------
@@ -321,6 +333,7 @@ object Store {
     val API_KEY = stringPreferencesKey("photo_solve_api_key")
     val API_PROVIDER = stringPreferencesKey("photo_solve_provider") // DeepSeek | 豆包
     val API_MODEL = stringPreferencesKey("photo_solve_model") // 可空，空时按服务商取默认值
+    val COLLECT_SUBJECT = stringPreferencesKey("collect_ingest_subject") // 搜集入库上次科目
     // v9.52 备份恢复专用保留键：本端无原生 UI 的跨端字段在此保存，导出时并入、导入时写入，不丢失。
     val STUDIED = stringPreferencesKey("studied_modules_json") // [moduleId,...]（iOS 已学模块）
     val TEXTBOOKS_JSON = stringPreferencesKey("textbooks_json")
@@ -358,6 +371,8 @@ object Store {
     fun apiKeyFlow(ctx: Context): Flow<String> = ctx.dataStore.data.map { it[API_KEY] ?: "" }
     fun apiProviderFlow(ctx: Context): Flow<String> = ctx.dataStore.data.map { it[API_PROVIDER] ?: "DeepSeek" }
     fun apiModelFlow(ctx: Context): Flow<String> = ctx.dataStore.data.map { it[API_MODEL] ?: "" }
+    fun collectSubjectFlow(ctx: Context): Flow<String> =
+        ctx.dataStore.data.map { it[COLLECT_SUBJECT]?.takeIf { s -> s in COLLECT_SUBJECTS } ?: "数学" }
 
     suspend fun toggle(ctx: Context, key: Preferences.Key<Set<String>>, id: String) {
         ctx.dataStore.edit { prefs ->
@@ -400,6 +415,10 @@ object Store {
         ctx.dataStore.edit { it[API_MODEL] = model }
     }
 
+    suspend fun setCollectSubject(ctx: Context, subject: String) {
+        if (subject in COLLECT_SUBJECTS) ctx.dataStore.edit { it[COLLECT_SUBJECT] = subject }
+    }
+
     suspend fun saveSynthetic(ctx: Context, jsonText: String) {
         ctx.dataStore.edit { it[SYNTHETIC] = jsonText }
     }
@@ -425,6 +444,8 @@ object DownloadDirs {
     fun bankDir(ctx: Context): File = File(ctx.getExternalFilesDir(null), "banks").apply { mkdirs() }
     fun browserDir(ctx: Context): File = File(ctx.getExternalFilesDir(null), "browser").apply { mkdirs() }
     fun syntheticDir(ctx: Context): File = File(ctx.getExternalFilesDir(null), "synthetic").apply { mkdirs() }
+    /** 搜集入库待入库目录：文件选择器导入复制到这里；浏览器下载在 browserDir，两处一并列为待入库。 */
+    fun collectDir(ctx: Context): File = File(ctx.getExternalFilesDir(null), "collect-pending").apply { mkdirs() }
 
     fun downloadedPaper(ctx: Context, paper: PaperIndex): File? {
         val f = File(papersDir(ctx), paper.filename)

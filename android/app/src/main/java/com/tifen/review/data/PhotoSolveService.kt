@@ -205,6 +205,64 @@ object PhotoSolveService {
         return postChatJson(provider, apiKey, json)
     }
 
+    /**
+     * 通用对话调用（搜集入库转录 / 独立求解复核共用）：自定义 system + user 文本，
+     * 豆包可附一张图片（base64 JPEG）走视觉，DeepSeek 只发文字。
+     * 与拍照解题共用同一 Key、同一端点与错误映射；TEST-MOCK 不联网且明确拒绝，
+     * 避免模拟返回被当成真实转录入库。
+     */
+    suspend fun chatText(
+        provider: String,
+        apiKey: String,
+        model: String,
+        systemPrompt: String,
+        userText: String,
+        imageBase64: String? = null,
+        maxTokens: Int = 8192
+    ): String {
+        val key = apiKey.trim()
+        if (key.isEmpty()) throw PhotoSolveProtocol.noApiKeyError()
+        if (key == PhotoSolveProtocol.MOCK_SENTINEL_KEY) {
+            throw PhotoSolveException(
+                "当前填的是自测模拟 Key（TEST-MOCK），不能用于搜集入库转录。" +
+                    "请到“我的 → 设置”填自己的真实 DeepSeek / 豆包 API Key。")
+        }
+        val modelId = model.trim().ifEmpty { PhotoSolveProtocol.defaultModel(provider) }
+        val json = kotlinx.serialization.json.buildJsonObject {
+            put("model", kotlinx.serialization.json.JsonPrimitive(modelId))
+            put("temperature", kotlinx.serialization.json.JsonPrimitive(0.1))
+            put("max_tokens", kotlinx.serialization.json.JsonPrimitive(maxTokens))
+            put("stream", kotlinx.serialization.json.JsonPrimitive(false))
+            put("messages", kotlinx.serialization.json.buildJsonArray {
+                add(kotlinx.serialization.json.buildJsonObject {
+                    put("role", kotlinx.serialization.json.JsonPrimitive("system"))
+                    put("content", kotlinx.serialization.json.JsonPrimitive(systemPrompt))
+                })
+                add(kotlinx.serialization.json.buildJsonObject {
+                    put("role", kotlinx.serialization.json.JsonPrimitive("user"))
+                    if (provider == "豆包" && !imageBase64.isNullOrBlank()) {
+                        put("content", kotlinx.serialization.json.buildJsonArray {
+                            add(kotlinx.serialization.json.buildJsonObject {
+                                put("type", kotlinx.serialization.json.JsonPrimitive("image_url"))
+                                put("image_url", kotlinx.serialization.json.buildJsonObject {
+                                    put("url", kotlinx.serialization.json.JsonPrimitive(
+                                        "data:image/jpeg;base64,$imageBase64"))
+                                })
+                            })
+                            add(kotlinx.serialization.json.buildJsonObject {
+                                put("type", kotlinx.serialization.json.JsonPrimitive("text"))
+                                put("text", kotlinx.serialization.json.JsonPrimitive(userText))
+                            })
+                        })
+                    } else {
+                        put("content", kotlinx.serialization.json.JsonPrimitive(userText))
+                    }
+                })
+            })
+        }.toString()
+        return postChatJson(provider, key, json)
+    }
+
     /** 发送 chat/completions 请求并取出模型文本（解题与追问共用错误映射）。 */
     private suspend fun postChatJson(
         provider: String,

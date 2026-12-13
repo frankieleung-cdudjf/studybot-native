@@ -408,7 +408,7 @@ fun SettingsScreen() {
                 if (saved) Text("已保存到本机 DataStore。拍照解题的联网调用已接通（v9.6）。", style = MaterialTheme.typography.bodyMedium)
                 Spacer(Modifier.height(16.dp))
                 Text("备份与恢复", style = MaterialTheme.typography.titleMedium)
-                Text("导出 JSON 备份本机数据：学习进度（已学模块）、错题、收藏、试卷收藏、引用次数、合成套题、演练记录、浏览器收藏/历史与设置项。备份不含 API Key、密码、验证码等任何密钥；教材、下载文件与合成套题 PDF 本身不在备份内，仅含记录。", style = MaterialTheme.typography.bodySmall)
+                Text("导出 JSON 备份本机数据：学习进度（已学模块）、错题、收藏、试卷收藏、引用次数、合成套题、演练记录、浏览器收藏/历史、本机搜集入库题与设置项。备份不含 API Key、密码、验证码等任何密钥；教材、下载文件与合成套题 PDF 本身不在备份内，仅含记录。", style = MaterialTheme.typography.bodySmall)
                 Spacer(Modifier.height(8.dp))
                 Row {
                     Button(
@@ -474,7 +474,7 @@ fun SettingsScreen() {
                         "收藏 ${s.favoriteQuestions} 题 · 错题 ${s.wrongQuestions} 题 · 试卷收藏 ${s.favoritePapers} 套 · " +
                         "已学模块 ${s.studiedModules} 个 · 引用计数 ${s.questionRefCounts} 题 · 合成套题 ${s.generatedSets} 套 · " +
                         "教材记录 ${s.textbooks} 本 · 下载记录 ${s.downloadRecords} 条 · 演练记录 ${s.drillRecords} 条 · " +
-                        "浏览器历史 ${s.browserHistory} 条。\n备份不含 API Key。合并为默认（去重取最大值）；覆盖前会自动备份当前数据。"
+                        "浏览器历史 ${s.browserHistory} 条 · 本机搜集入库题 ${s.localQuestions} 题。\n备份不含 API Key。合并为默认（去重取最大值）；覆盖前会自动备份当前数据。"
                 )
             },
             confirmButton = {

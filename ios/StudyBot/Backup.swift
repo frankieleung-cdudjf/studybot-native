@@ -156,10 +156,13 @@ struct BackupData: Codable, Equatable {
     var browserFavorites: [String] = []
     var browserTabs: [String] = []
     var settings: BackupSettings = BackupSettings()
+    /// 本机搜集入库题（local- 前缀）。旧备份无此字段，解码默认空；
+    /// canonical 仅在非空时纳入，旧备份 checksum 不受影响。绝不含 API Key。
+    var localQuestions: [LocalQuestion] = []
     enum CodingKeys: String, CodingKey {
         case favoriteQuestionIds, wrongQuestionIds, favoritePaperIds, studiedModuleIds
         case questionRefCounts, generatedSets, textbooks, downloadRecords, drillRecords
-        case browserHistory, browserFavorites, browserTabs, settings
+        case browserHistory, browserFavorites, browserTabs, settings, localQuestions
     }
     init() {}
     init(from decoder: Decoder) throws {
@@ -177,6 +180,7 @@ struct BackupData: Codable, Equatable {
         browserFavorites = try c.decodeIfPresent([String].self, forKey: .browserFavorites) ?? []
         browserTabs = try c.decodeIfPresent([String].self, forKey: .browserTabs) ?? []
         settings = try c.decodeIfPresent(BackupSettings.self, forKey: .settings) ?? BackupSettings()
+        localQuestions = try c.decodeIfPresent([LocalQuestion].self, forKey: .localQuestions) ?? []
     }
 }
 
@@ -192,10 +196,11 @@ struct BackupSummary: Codable, Equatable {
     var drillRecords: Int = 0
     var browserHistory: Int = 0
     var browserFavorites: Int = 0
+    var localQuestions: Int = 0
     enum CodingKeys: String, CodingKey {
         case favoriteQuestions, wrongQuestions, favoritePapers, studiedModules
         case questionRefCounts, generatedSets, textbooks, downloadRecords
-        case drillRecords, browserHistory, browserFavorites
+        case drillRecords, browserHistory, browserFavorites, localQuestions
     }
     init() {}
     init(from decoder: Decoder) throws {
@@ -211,6 +216,7 @@ struct BackupSummary: Codable, Equatable {
         drillRecords = try c.decodeIfPresent(Int.self, forKey: .drillRecords) ?? 0
         browserHistory = try c.decodeIfPresent(Int.self, forKey: .browserHistory) ?? 0
         browserFavorites = try c.decodeIfPresent(Int.self, forKey: .browserFavorites) ?? 0
+        localQuestions = try c.decodeIfPresent(Int.self, forKey: .localQuestions) ?? 0
     }
 }
 
@@ -317,7 +323,16 @@ enum BackupEngine {
             "{\"url\":\(esc($0.url)),\"visitedAtEpochMs\":\($0.visitedAtEpochMs)}"
         }.joined(separator: ",") + "]"
         let settings = "{\"apiProvider\":\(esc(d.settings.apiProvider)),\"apiModel\":\(esc(d.settings.apiModel)),\"searchEngine\":\(esc(d.settings.searchEngine))}"
-        return "{\"favoriteQuestionIds\":\(strArray(d.favoriteQuestionIds)),\"wrongQuestionIds\":\(strArray(d.wrongQuestionIds)),\"favoritePaperIds\":\(strArray(d.favoritePaperIds)),\"studiedModuleIds\":\(intArray(d.studiedModuleIds)),\"questionRefCounts\":\(ref),\"generatedSets\":\(gen),\"textbooks\":\(tb),\"downloadRecords\":\(dl),\"drillRecords\":\(drill),\"browserHistory\":\(hist),\"browserFavorites\":\(strArray(d.browserFavorites)),\"browserTabs\":\(strArray(d.browserTabs)),\"settings\":\(settings)}"
+        // 本机题仅非空时纳入 canonical：旧备份（无此字段）checksum 保持不变可导入；
+        // 含本机题的新备份在未升级的安卓端会校验失败，待安卓端同步此字段。
+        var local = ""
+        if !d.localQuestions.isEmpty {
+            let items = d.localQuestions.map { q in
+                "{\"id\":\(esc(q.id)),\"subject\":\(esc(q.subject)),\"chapter\":\(esc(q.chapter)),\"type\":\(esc(q.type)),\"stem\":\(esc(q.stem)),\"options\":\(strArray(q.options)),\"answer\":\(esc(q.answer)),\"analysis\":\(esc(q.analysis)),\"score\":\(String(format: "%.2f", q.score)),\"tags\":\(strArray(q.tags)),\"checkpointTags\":\(strArray(q.checkpointTags)),\"sourceFilename\":\(esc(q.sourceFilename)),\"sourceURL\":\(esc(q.sourceURL)),\"ingestedAtEpochMs\":\(q.ingestedAtEpochMs),\"selfMadeAnswer\":\(q.selfMadeAnswer),\"figureNote\":\(esc(q.figureNote ?? "")),\"matchExcluded\":\(q.matchExcluded)}"
+            }.joined(separator: ",")
+            local = ",\"localQuestions\":[\(items)]"
+        }
+        return "{\"favoriteQuestionIds\":\(strArray(d.favoriteQuestionIds)),\"wrongQuestionIds\":\(strArray(d.wrongQuestionIds)),\"favoritePaperIds\":\(strArray(d.favoritePaperIds)),\"studiedModuleIds\":\(intArray(d.studiedModuleIds)),\"questionRefCounts\":\(ref),\"generatedSets\":\(gen),\"textbooks\":\(tb),\"downloadRecords\":\(dl),\"drillRecords\":\(drill),\"browserHistory\":\(hist),\"browserFavorites\":\(strArray(d.browserFavorites)),\"browserTabs\":\(strArray(d.browserTabs)),\"settings\":\(settings)\(local)}"
     }
 
     static func checksum(_ d: BackupData) -> String {
@@ -338,6 +353,7 @@ enum BackupEngine {
         s.drillRecords = d.drillRecords.count
         s.browserHistory = d.browserHistory.count
         s.browserFavorites = d.browserFavorites.count
+        s.localQuestions = d.localQuestions.count
         return s
     }
 
@@ -360,6 +376,14 @@ enum BackupEngine {
         d.downloadRecords = d.downloadRecords.sorted { $0.downloadedAtEpochMs > $1.downloadedAtEpochMs }
         d.drillRecords = d.drillRecords.sorted { $0.finishedAtEpochMs > $1.finishedAtEpochMs }
         d.browserHistory = d.browserHistory.sorted { $0.visitedAtEpochMs > $1.visitedAtEpochMs }
+        // 本机题：只认 local- 前缀且题干非空，同 id 取入库时间较新，按时间倒序
+        var lqById: [String: LocalQuestion] = [:]
+        for q in d.localQuestions where q.id.hasPrefix("local-")
+            && !q.stem.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+            if let old = lqById[q.id], old.ingestedAtEpochMs >= q.ingestedAtEpochMs { continue }
+            lqById[q.id] = q
+        }
+        d.localQuestions = lqById.values.sorted { $0.ingestedAtEpochMs > $1.ingestedAtEpochMs }
         return d
     }
 
@@ -381,6 +405,9 @@ enum BackupEngine {
         }
         for h in d.browserHistory where h.url.isEmpty {
             throw BackupError.invalidField("browserHistory.url")
+        }
+        for q in d.localQuestions where !q.id.hasPrefix("local-") || q.stem.isEmpty {
+            throw BackupError.invalidField("localQuestions.id/stem")
         }
         if !["", "bing", "baidu"].contains(d.settings.searchEngine) {
             throw BackupError.invalidField("settings.searchEngine=\(d.settings.searchEngine)")
@@ -505,6 +532,13 @@ enum BackupEngine {
         }
         d.browserHistory = Array(histByUrl.values
             .sorted { $0.visitedAtEpochMs > $1.visitedAtEpochMs }.prefix(200))
+        // 本机题：同 id 取入库时间较新（normalized 再去重排序）
+        var lqById: [String: LocalQuestion] = [:]
+        for q in current.localQuestions + imported.localQuestions {
+            if let old = lqById[q.id], old.ingestedAtEpochMs >= q.ingestedAtEpochMs { continue }
+            lqById[q.id] = q
+        }
+        d.localQuestions = Array(lqById.values)
         // 设置：字符串无 max 语义，合并时本机非空优先、本机为空才用导入值
         d.settings = BackupSettings(
             apiProvider: current.settings.apiProvider.isEmpty ? imported.settings.apiProvider : current.settings.apiProvider,
@@ -563,6 +597,7 @@ enum BackupStore {
         }
         d.browserFavorites = defaults.stringArray(forKey: "browserFavorites") ?? []
         d.browserTabs = defaults.stringArray(forKey: "browserTabs") ?? []
+        d.localQuestions = LocalQuestionStore.load()
         d.settings = BackupSettings(
             apiProvider: favorites.apiProvider,
             apiModel: favorites.apiModel,
@@ -618,6 +653,7 @@ enum BackupStore {
             if !d.settings.searchEngine.isEmpty {
                 defaults.set(d.settings.searchEngine, forKey: searchEngineKey)
             }
+            try LocalQuestionStore.save(d.localQuestions)
         } catch {
             // 回滚：用导入前快照重写（不递归抛错，尽力恢复）
             try? applyWithoutRollback(snapshot, favorites: favorites, downloads: downloads)
@@ -665,6 +701,7 @@ enum BackupStore {
         if !d.settings.searchEngine.isEmpty {
             defaults.set(d.settings.searchEngine, forKey: searchEngineKey)
         }
+        try LocalQuestionStore.save(d.localQuestions)
     }
 
     static func backupsDir() -> URL {

@@ -83,6 +83,21 @@ fun SearchScreen(onNavigate: (String) -> Unit) {
                 ) { Text(label) }
             }
         }
+        Row(
+            Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 6.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Button(
+                onClick = { onNavigate("collect") },
+                modifier = Modifier.height(48.dp).padding(end = 8.dp)
+            ) { Text("搜集入库") }
+            Text(
+                "自己搜到的公开试卷，下载后一键转录进本机题库",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.weight(1f)
+            )
+        }
         when (tab) {
             0 -> PaperSearchTab(onNavigate)
             1 -> ExamListTab(onNavigate)
@@ -810,7 +825,7 @@ private fun MatchingTab() {
             lazyItems(listOf("全部题型", "单选", "多选", "填空", "解答")) { t ->
                 FilterChip(selected = typeFilter == t, onClick = { typeFilter = t }, label = { Text(t) }, modifier = Modifier.padding(end = 8.dp).height(44.dp))
             }
-            lazyItems(listOf("全部来源", "真题", "模拟", "题库")) { t ->
+            lazyItems(listOf("全部来源", "真题", "模拟", "题库", "本机入库")) { t ->
                 FilterChip(selected = sourceFilter == t, onClick = { sourceFilter = t }, label = { Text(t) }, modifier = Modifier.padding(end = 8.dp).height(44.dp))
             }
             lazyItems(listOf("相关度", "年份新→旧", "分值高→低")) { t ->

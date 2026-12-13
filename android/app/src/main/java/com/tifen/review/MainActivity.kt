@@ -71,6 +71,7 @@ import com.tifen.review.ui.LoadingView
 import com.tifen.review.ui.glassNavBarContainerColor
 import com.tifen.review.ui.glassNavIndicatorColor
 import com.tifen.review.ui.screens.BrowserScreen
+import com.tifen.review.ui.screens.CollectIngestScreen
 import com.tifen.review.ui.screens.DemoScreen
 import com.tifen.review.ui.screens.ExamScreen
 import com.tifen.review.ui.screens.ExerciseScreen
@@ -250,7 +251,13 @@ private fun MainNav() {
             composable("search") { SearchScreen(onNavigate = { navController.navigate(it) }) }
             composable("profile") { ProfileScreen(onNavigate = { navController.navigate(it) }) }
             composable("demos") { DemoScreen() }
-            composable("browser") { BrowserScreen() }
+            composable("collect") { CollectIngestScreen(onNavigate = { navController.navigate(it) }) }
+            composable(
+                "browser?q={q}",
+                arguments = listOf(navArgument("q") { type = NavType.StringType; defaultValue = "" })
+            ) { entry ->
+                BrowserScreen(initialQuery = entry.arguments?.getString("q") ?: "")
+            }
             composable("settings") { SettingsScreen() }
             composable(
                 "exam/{paperId}",

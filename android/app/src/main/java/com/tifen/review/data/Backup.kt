@@ -78,6 +78,9 @@ data class BackupData(
     val browserHistory: List<BackupBrowserHistory> = emptyList(),
     val browserFavorites: List<String> = emptyList(),
     val browserTabs: List<String> = emptyList(),
+    // 本机搜集入库题（2026-12-13 方案 A）：整题条目随备份走，不含 API Key；
+    // 旧备份无此字段时默认空，canonical 亦不写该字段，旧 checksum 仍可校验。
+    val localQuestions: List<LocalQuestion> = emptyList(),
     val settings: BackupSettings = BackupSettings()
 )
 
@@ -86,7 +89,8 @@ data class BackupSummary(
     val favoriteQuestions: Int = 0, val wrongQuestions: Int = 0, val favoritePapers: Int = 0,
     val studiedModules: Int = 0, val questionRefCounts: Int = 0, val generatedSets: Int = 0,
     val textbooks: Int = 0, val downloadRecords: Int = 0, val drillRecords: Int = 0,
-    val browserHistory: Int = 0, val browserFavorites: Int = 0
+    val browserHistory: Int = 0, val browserFavorites: Int = 0,
+    val localQuestions: Int = 0
 )
 
 @Serializable
@@ -109,7 +113,7 @@ enum class BackupRestoreMode { MERGE, OVERWRITE }
 object BackupEngine {
     const val FORMAT_TAG = "studybot-backup"
     const val SCHEMA_VERSION = 1
-    const val NOTICE = "StudyBot 本机数据备份：不含 API Key、密码、验证码等任何密钥凭据；教材/下载/合成套题 PDF 文件本身不在备份内，仅含记录元数据。"
+    const val NOTICE = "StudyBot 本机数据备份：含本机搜集入库题条目；不含 API Key、密码、验证码等任何密钥凭据；教材/下载/合成套题 PDF 文件本身不在备份内，仅含记录元数据。"
     const val MAX_FILE_BYTES = 20 * 1024 * 1024
 
     private val strictJson = Json { ignoreUnknownKeys = true }
@@ -154,7 +158,19 @@ object BackupEngine {
             "{\"url\":${esc(it.url)},\"visitedAtEpochMs\":${it.visitedAtEpochMs}}"
         }
         val settings = "{\"apiProvider\":${esc(d.settings.apiProvider)},\"apiModel\":${esc(d.settings.apiModel)},\"searchEngine\":${esc(d.settings.searchEngine)}}"
-        return "{\"favoriteQuestionIds\":${strArray(d.favoriteQuestionIds)},\"wrongQuestionIds\":${strArray(d.wrongQuestionIds)},\"favoritePaperIds\":${strArray(d.favoritePaperIds)},\"studiedModuleIds\":${intArray(d.studiedModuleIds)},\"questionRefCounts\":$ref,\"generatedSets\":$gen,\"textbooks\":$tb,\"downloadRecords\":$dl,\"drillRecords\":$drill,\"browserHistory\":$hist,\"browserFavorites\":${strArray(d.browserFavorites)},\"browserTabs\":${strArray(d.browserTabs)},\"settings\":$settings}"
+        // 本机题为空时 canonical 与旧版逐字一致（旧备份 checksum 不失效）；
+        // 非空时在 settings 前插入 localQuestions 字段参与校验。
+        val local = if (d.localQuestions.isEmpty()) "" else
+            ",\"localQuestions\":" + d.localQuestions.joinToString(",", "[", "]") { q ->
+                "{\"id\":${esc(q.id)},\"subject\":${esc(q.subject)},\"type\":${esc(q.type)}," +
+                    "\"stem\":${esc(q.stem)},\"options\":${strArray(q.options)},\"answer\":${esc(q.answer)}," +
+                    "\"analysis\":${esc(q.analysis)},\"score\":${q.score},\"tags\":${strArray(q.tags)}," +
+                    "\"checkpointTags\":${strArray(q.checkpointTags)},\"source\":${esc(q.source)}," +
+                    "\"sourceFile\":${esc(q.sourceFile)},\"ingestedAtEpochMs\":${q.ingestedAtEpochMs}," +
+                    "\"selfMadeAnswer\":${q.selfMadeAnswer},\"figureDependent\":${q.figureDependent}," +
+                    "\"figure\":${esc(q.figure)},\"figureNote\":${esc(q.figureNote)},\"matchExcluded\":${q.matchExcluded}}"
+            }
+        return "{\"favoriteQuestionIds\":${strArray(d.favoriteQuestionIds)},\"wrongQuestionIds\":${strArray(d.wrongQuestionIds)},\"favoritePaperIds\":${strArray(d.favoritePaperIds)},\"studiedModuleIds\":${intArray(d.studiedModuleIds)},\"questionRefCounts\":$ref,\"generatedSets\":$gen,\"textbooks\":$tb,\"downloadRecords\":$dl,\"drillRecords\":$drill,\"browserHistory\":$hist,\"browserFavorites\":${strArray(d.browserFavorites)},\"browserTabs\":${strArray(d.browserTabs)}$local,\"settings\":$settings}"
     }
 
     fun checksum(d: BackupData): String {
@@ -173,7 +189,8 @@ object BackupEngine {
         downloadRecords = d.downloadRecords.size,
         drillRecords = d.drillRecords.size,
         browserHistory = d.browserHistory.size,
-        browserFavorites = d.browserFavorites.size
+        browserFavorites = d.browserFavorites.size,
+        localQuestions = d.localQuestions.size
     )
 
     /** 归一化：集合去重排序、引用计数滤空 id/非正数、记录按时间倒序。导出与导入共用。 */
@@ -191,7 +208,8 @@ object BackupEngine {
             textbooks = input.textbooks.sortedByDescending { it.importedAtEpochMs },
             downloadRecords = input.downloadRecords.sortedByDescending { it.downloadedAtEpochMs },
             drillRecords = input.drillRecords.sortedByDescending { it.finishedAtEpochMs },
-            browserHistory = input.browserHistory.sortedByDescending { it.visitedAtEpochMs }
+            browserHistory = input.browserHistory.sortedByDescending { it.visitedAtEpochMs },
+            localQuestions = LocalBank.sanitize(input.localQuestions)
         )
     }
 
@@ -218,6 +236,10 @@ object BackupEngine {
         for (h in d.browserHistory) {
             if (h.url.isEmpty())
                 throw BackupException("备份文件字段不合法：browserHistory.url，已拒绝导入，现有数据未改动。")
+        }
+        for (q in d.localQuestions) {
+            if (!q.id.startsWith("local-") || q.subject !in COLLECT_SUBJECTS || q.stem.isBlank())
+                throw BackupException("备份文件字段不合法：localQuestions.id/subject/stem，已拒绝导入，现有数据未改动。")
         }
         if (d.settings.searchEngine !in listOf("", "bing", "baidu"))
             throw BackupException("备份文件字段不合法：settings.searchEngine=${d.settings.searchEngine}，已拒绝导入，现有数据未改动。")
@@ -330,6 +352,18 @@ object BackupEngine {
             histByUrl[h.url] = if (old == null) h
             else h.copy(visitedAtEpochMs = maxOf(old.visitedAtEpochMs, h.visitedAtEpochMs))
         }
+        val localById = LinkedHashMap<String, LocalQuestion>()
+        for (q in current.localQuestions + imported.localQuestions) {
+            val old = localById[q.id]
+            if (old == null) localById[q.id] = q else {
+                val newer = if (q.ingestedAtEpochMs > old.ingestedAtEpochMs) q else old
+                localById[q.id] = newer.copy(
+                    tags = (old.tags + q.tags).distinct(),
+                    checkpointTags = (old.checkpointTags + q.checkpointTags).distinct(),
+                    ingestedAtEpochMs = maxOf(old.ingestedAtEpochMs, q.ingestedAtEpochMs)
+                )
+            }
+        }
         return normalized(
             BackupData(
                 favoriteQuestionIds = (current.favoriteQuestionIds + imported.favoriteQuestionIds).distinct(),
@@ -344,6 +378,7 @@ object BackupEngine {
                 browserHistory = histByUrl.values.sortedByDescending { it.visitedAtEpochMs }.take(200),
                 browserFavorites = (current.browserFavorites + imported.browserFavorites).distinct(),
                 browserTabs = (current.browserTabs + imported.browserTabs).distinct(),
+                localQuestions = localById.values.toList(),
                 // 设置：字符串无 max 语义，合并时本机非空优先、本机为空才用导入值
                 settings = BackupSettings(
                     apiProvider = current.settings.apiProvider.ifEmpty { imported.settings.apiProvider },
@@ -437,6 +472,7 @@ object BackupStore {
                 browserHistory = history,
                 browserFavorites = (prefs[Store.BOOKMARKS] ?: emptySet()).toList(),
                 browserTabs = decodeOr(prefs[Store.TABS_JSON], emptyList<String>()),
+                localQuestions = LocalBank.load(ctx),
                 settings = BackupSettings(
                     apiProvider = prefs[Store.API_PROVIDER] ?: "DeepSeek",
                     apiModel = prefs[Store.API_MODEL] ?: "",
@@ -493,6 +529,10 @@ object BackupStore {
             if (d.settings.searchEngine.isNotEmpty()) prefs[Store.ENGINE] = d.settings.searchEngine
             // 注意：Store.API_KEY 不在此清单，导入永不改动本机 Key。
         }
+        // 本机搜集入库题：合并模式下 data 已是合并结果，覆盖模式下即导入内容；
+        // 写入 filesDir/local-bank.json 并刷新匹配池。API Key 不参与。
+        LocalBank.replaceAll(ctx, d.localQuestions)
+        Repo.refreshLocalQuestions(ctx)
     }
 
     fun backupsDir(ctx: Context): File =

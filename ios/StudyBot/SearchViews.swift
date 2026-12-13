@@ -455,6 +455,7 @@ struct SearchView: View {
     @State private var previewEntry: PaperIndexEntry?
     @State private var showExamList = false
     @State private var showTopicMatch = false
+    @State private var showCollectIngest = false
 
     var years: [String] {
         var y = ["全部"]
@@ -526,6 +527,11 @@ struct SearchView: View {
                         }
                         .buttonStyle(SBGlassCapsuleButtonStyle())
                     }
+                    Button { showCollectIngest = true } label: {
+                        Label("搜集入库", systemImage: "tray.and.arrow.down.fill")
+                            .frame(maxWidth: .infinity, minHeight: 44)
+                    }
+                    .buttonStyle(SBGlassCapsuleButtonStyle())
                 }
                 .padding()
                 List {
@@ -557,6 +563,9 @@ struct SearchView: View {
             }
             .sheet(isPresented: $showExamList) { ExamListView().sbSheetStyle() }
             .sheet(isPresented: $showTopicMatch) { TopicMatchView().sbSheetStyle() }
+            .sheet(isPresented: $showCollectIngest) {
+                NavigationStack { CollectIngestView() }.sbSheetStyle()
+            }
         }
     }
 }

@@ -342,8 +342,13 @@ enum PhotoSolveService {
 
     // MARK: 在线调用
 
+    /// systemPromptOverride / userPrompt / maxTokens 供搜集入库两遍转录复用同一
+    /// 接口通道；缺省值保持拍照解题原行为不变。
     static func callChatAPI(provider: String, model: String, apiKey: String,
-                            ocrText: String, imageBase64: String?) async throws -> String {
+                            ocrText: String, imageBase64: String?,
+                            systemPromptOverride: String? = nil,
+                            userPrompt: String? = nil,
+                            maxTokens: Int = 4096) async throws -> String {
         let isDoubao = provider == "豆包"
         let url = isDoubao ? doubaoURL() : deepSeekURL()
         var request = URLRequest(url: url)
@@ -363,8 +368,8 @@ enum PhotoSolveService {
                 "image_url": ["url": "data:image/jpeg;base64,\(b64)"]
             ])
         }
-        var userText = "请解答下面这道题，按要求只输出 JSON。"
-        if !ocrText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+        var userText = userPrompt ?? "请解答下面这道题，按要求只输出 JSON。"
+        if userPrompt == nil && !ocrText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
             userText += "\n\n照片识别出的题干文字：\n\(ocrText)"
         }
         userContent.append(["type": "text", "text": userText])
@@ -373,12 +378,12 @@ enum PhotoSolveService {
         let messages: [[String: Any]]
         if isDoubao {
             messages = [
-                ["role": "system", "content": systemPrompt],
+                ["role": "system", "content": systemPromptOverride ?? systemPrompt],
                 ["role": "user", "content": userContent]
             ]
         } else {
             messages = [
-                ["role": "system", "content": systemPrompt],
+                ["role": "system", "content": systemPromptOverride ?? systemPrompt],
                 ["role": "user", "content": userText]
             ]
         }
@@ -386,7 +391,7 @@ enum PhotoSolveService {
             "model": model,
             "messages": messages,
             "temperature": 0.2,
-            "max_tokens": 4096,
+            "max_tokens": maxTokens,
             "stream": false
         ]
         request.httpBody = try JSONSerialization.data(withJSONObject: body)

@@ -228,7 +228,13 @@ struct BrowserHistoryEntry: Codable, Identifiable, Hashable {
 struct BrowserHomeView: View {
     @EnvironmentObject private var downloads: DownloadManager
     @StateObject private var historyStore = BrowserHistoryStore()
-    @State private var address = ""
+    @State private var address: String
+
+    /// initialQuery 非空时预填地址栏（如搜集入库的搜索词模板），用户可改词；
+    /// 现有无参入口行为不变。
+    init(initialQuery: String = "") {
+        _address = State(initialValue: initialQuery)
+    }
     @State private var engine = (UserDefaults.standard.string(forKey: "browserSearchEngine") == "baidu" ? "百度" : "Bing")
     @State private var safariURL: URL?
     @State private var fileURL = ""
@@ -673,7 +679,7 @@ struct DownloadsView: View {
             }
             .listRowBackground(Color.clear)
             .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
-            ForEach(["题库", "真题", "浏览器"], id: \.self) { group in
+            ForEach(["题库", "真题", "浏览器", "待入库"], id: \.self) { group in
                 Section(header: SBSectionHeader(
                     title: group,
                     subtitle: "\(downloads.records.filter { $0.group == group }.count) 条")) {

@@ -70,18 +70,22 @@ fun ExerciseScreen() {
     val manifest = remember { loadManifest(context) }
     var downloadState by remember { mutableStateOf<Map<String, String>>(emptyMap()) }
 
-    val questions = remember(query, typeFilter) {
-        val all = Repo.vectorBank.mapIndexed { i, q -> q.toDoable(i) }
+    val questions = remember(query, typeFilter, Repo.localQuestions) {
+        // 本机搜集入库题一并进习题池（图依赖无图、matchExcluded 的不进，避免无图做题）
+        val all = Repo.vectorBank.mapIndexed { i, q -> q.toDoable(i) } +
+            Repo.localQuestions.filter { !it.matchExcluded }
+                .mapIndexed { i, q -> q.toDoable(i + 1) }
         all.filter { q ->
             (typeFilter == "全部" || q.type == typeFilter) &&
-                (query.isBlank() || q.stem.contains(query) || q.source.contains(query))
+                (query.isBlank() || q.stem.contains(query) || q.source.contains(query) ||
+                    q.tags.any { it.contains(query) } || q.checkpointTags.any { it.contains(query) })
         }
     }
 
     Column(Modifier.fillMaxSize()) {
         ScreenTitle("习题 · 向量题库")
         Text(
-            "内置 ${Repo.vectorBank.size} 道（物理·电流与恒定电流 / 电阻）。其余 ${manifest.downloadable.sumOf { it.count }} 道走 GitHub raw 按需下载，见下方下载区。",
+            "内置 ${Repo.vectorBank.size} 道（物理·电流与恒定电流 / 电阻）+ 本机搜集入库 ${Repo.localQuestions.count { !it.matchExcluded }} 道。其余 ${manifest.downloadable.sumOf { it.count }} 道走 GitHub raw 按需下载，见下方下载区。",
             style = MaterialTheme.typography.bodySmall,
             modifier = Modifier.padding(horizontal = 16.dp)
         )
