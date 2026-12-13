@@ -36,7 +36,7 @@ var sourceFilename: String = ""
 var sourceURL: String = ""
 var ingestedAtEpochMs: Int64 = 0
 var selfMadeAnswer: Bool = false // 无原答案、自做参考答案时为 true
-var figureNote: String ? = nil
+var figureNote: String? = nil
 var matchExcluded: Bool = false // 图依赖但无图：入库但不进考点匹配池
 
 enum CodingKeys: String, CodingKey {
@@ -50,7 +50,7 @@ stem: String = "", options: [String] = [], answer: String = "",
 analysis: String = "", score: Double = 0, tags: [String] = [],
 checkpointTags: [String] = [], sourceFilename: String = "",
 sourceURL: String = "", ingestedAtEpochMs: Int64 = 0,
-selfMadeAnswer: Bool = false, figureNote: String ? = nil,
+selfMadeAnswer: Bool = false, figureNote: String? = nil,
 matchExcluded: Bool = false) {
 self.id = id; self.subject = subject; self.chapter = chapter
 self.type = type; self.stem = stem; self.options = options
@@ -208,7 +208,7 @@ enum CollectIngestError: LocalizedError {
 case unsupportedFile(String)
 case noText(String)
 case badModelJSON(String)
-var errorDescription: String ? {
+var errorDescription: String? {
 switch self {
 case .unsupportedFile(let m): return m
 case .noText(let m): return m
@@ -326,7 +326,7 @@ return Extracted(text: text, imageBase64: nil)
 }
 // 扫描版 PDF：渲染前 6 页走本机 OCR；豆包另附第一页图走视觉。
 var ocrParts: [String] = []
-var firstImageB64: String ? = nil
+var firstImageB64: String? = nil
 for i in 0..<min(doc.pageCount, 6) {
 guard let page = doc.page(at: i) else { continue}
 let bounds = page.bounds(for:.mediaBox)
@@ -428,14 +428,14 @@ throw CollectIngestError.badModelJSON("转录结果不是合法 JSON，已跳过
 return arr.map { q in
 var d = Draft()
 d.no = (q["no"] as? NSNumber)?.intValue ?? 0
-d.type = q["type"] as? String ?? "解答题"
-d.stem = q["stem"] as? String ?? ""
+d.type = q["type"] as? String?? "解答题"
+d.stem = q["stem"] as? String?? ""
 d.options = (q["options"] as? [Any])?.compactMap { $0 as? String } ?? []
-d.originalAnswer = q["originalAnswer"] as? String ?? ""
-d.analysis = q["analysis"] as? String ?? ""
+d.originalAnswer = q["originalAnswer"] as? String?? ""
+d.analysis = q["analysis"] as? String?? ""
 d.checkpointTags = (q["checkpointTags"] as? [Any])?.compactMap { $0 as? String } ?? []
 d.figureDependent = (q["figureDependent"] as? NSNumber)?.boolValue ?? false
-d.figureNote = q["figureNote"] as? String ?? ""
+d.figureNote = q["figureNote"] as? String?? ""
 d.printingError = (q["printingError"] as? NSNumber)?.boolValue ?? false
 d.unclear = (q["unclear"] as? NSNumber)?.boolValue ?? false
 d.score = (q["score"] as? NSNumber)?.doubleValue ?? 0
@@ -477,8 +477,8 @@ let data = jsonText.data(using:.utf8),
 let obj = try? JSONSerialization.jsonObject(with: data) as? [String: Any] else {
 return.skipped("独立求解结果无法解析，无法核实，已跳过")
 }
-solved = (obj["answer"] as? String ?? "",
-obj["analysis"] as? String ?? "",
+solved = (obj["answer"] as? String?? "",
+obj["analysis"] as? String?? "",
 (obj["solvable"] as? NSNumber)?.boolValue ?? true)
 } catch {
 return.skipped("独立求解调用失败（\(error.localizedDescription)），无法核实，已跳过")
@@ -491,7 +491,7 @@ let selfMade = original.isEmpty
 if !selfMade && !answersAgree(original: original, solved: solved.answer, type: draft.type) {
 return.skipped("答案不一致（原答案「\(original.prefix(40))」vs 独立求解「\(solved.answer.prefix(40))」），无法核实，已跳过")
 }
-let answer = FormulaCleaner.clean(selfMade ? solved.answer: original)
+let answer = FormulaCleaner.clean(selfMade ? solved.answer : original)
 var analysis = FormulaCleaner.clean(
 draft.analysis.trimmingCharacters(in:.whitespacesAndNewlines).isEmpty
 ? solved.analysis: draft.analysis)
@@ -499,7 +499,7 @@ if selfMade && !analysis.contains("自做参考答案") {
 analysis = "" + analysis
 }
 let matchExcluded = draft.figureDependent
-var figureNote: String ? = nil
+var figureNote: String? = nil
 if matchExcluded {
 let note = FormulaCleaner.clean(draft.figureNote.trimmingCharacters(in:.whitespacesAndNewlines))
 figureNote = note.isEmpty
