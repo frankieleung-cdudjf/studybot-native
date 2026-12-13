@@ -1,0 +1,451 @@
+{
+ "answerNote": "抖音14批化学模拟卷残卷：截图20-26为第2-8页（共12页），题5-18；第2页无卷名标题，按页眉与题面记为“化学模拟卷（残卷第2-8页）”，不编造地区年份，year记2026、province记全国（化学模拟残卷）明示。原卷结构据残页推定：第一部分单选每题3分，第二部分选择题5小题每题4分共20分，第三部分非选择题5小题共60分（16-18各12分），总分100分；时长未见于残页，按化学单科常规75分钟记（推定）。缺第1、9-12页，题1-4及19-20不在本残卷内，未入库。残页内题5-18题面均完整可唯一求解，逐题独立复算自解后全部入库14题，入库分值合计3×6+4×5+12×3=74分，无跳过题（缺页题不计入跳过，见前）。本批无参考答案页。单选5-10为C D B C B C；多选11-15为A、BD、C、AC、BD；非选择16-18各小问见答案。图依赖题7、9、10、12、13、14、15、16、17、18均配figureSvg并在题干转述图中数据；第8题D项MnO4的2-电荷按原卷印刷转录。第18题（4）原卷题面称“碘量法”，实际滴定剂为酸性KMnO4，按原卷转录并按高锰酸钾氧化亚硝酸根计量。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin14-chem2",
+  "province": "全国（化学模拟残卷）",
+  "subject": "化学",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "价电子数7，Tc为第ⅦB族，A正确；中子数99-43=56，与质子数之差13，B正确；衰变改变原子核，属于核反应而非化学变化，C错误；1.5mol Zn失去3mol电子，HTcO$_4$中+7价Tc被还原，化合价改变，D正确。无原答案，自解。",
+   "answer": "C",
+   "checkpointTags": [
+    "原子的构成与质量数（A=Z+N）",
+    "核素与同位素",
+    "由电子排布式推断区、周期、族",
+    "氧化还原计算（电子转移守恒）"
+   ],
+   "id": "mock-douyin14-chem2-5",
+   "no": "5",
+   "options": [
+    "A. Tc位于元素周期表中第ⅦB族",
+    "B. $^{99}_{43}$Tc的中子数与质子数之差为13",
+    "C. $^{99}_{43}$Tc经衰变后形成$^{99}_{44}$Ru，该过程属于化学变化",
+    "D. 将1.5mol金属锌完全溶于1mol HTcO$_4$溶液中，Tc元素化合价改变"
+   ],
+   "paperId": "mock-douyin14-chem2",
+   "province": "全国（化学模拟残卷）",
+   "score": 3,
+   "source": "抖音第十四批化学模拟卷残卷（截图20-26，第2-8页，共12页，题5-18；第2页无卷名标题，不编造地区年份）",
+   "stem": "第43号元素锝(Tc)的基态原子价电子排布式为4d$^5$5s$^2$。室温下，将锝单质溶于硝酸可制备强氧化性酸HTcO$_4$。下列说法错误的是（　）",
+   "subject": "化学",
+   "tags": [
+    "锝",
+    "核素",
+    "衰变"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "HF稳定性强源于H-F键能大，不是分子间作用力，A错误；F非金属性更强却酸性较弱，B解释错误；Cl$_2$O与OF$_2$中心O价层电子对数相同，C错误；F$^-$半径较小，NaF晶格能和离子键较强，熔点较高，D正确。无原答案，自解。",
+   "answer": "D",
+   "checkpointTags": [
+    "键参数（键能、键长、键角）与分子性质",
+    "价层电子对互斥（VSEPR）模型的计算（中心原子价层电子对数）",
+    "晶格能的概念及其对离子晶体性质的影响",
+    "最高价氧化物对应水化物的酸碱性与气态氢化物的稳定性"
+   ],
+   "id": "mock-douyin14-chem2-6",
+   "no": "6",
+   "options": [
+    "A. 稳定性：HF＞HCl——分子间作用力强弱",
+    "B. 酸性：HCl＞HF——元素的非金属性强弱",
+    "C. 键角：Cl$_2$O＞OF$_2$——中心原子价层电子对数",
+    "D. 熔点：NaF＞NaCl——离子键强弱"
+   ],
+   "paperId": "mock-douyin14-chem2",
+   "province": "全国（化学模拟残卷）",
+   "score": 3,
+   "source": "抖音第十四批化学模拟卷残卷（截图20-26，第2-8页，共12页，题5-18；第2页无卷名标题，不编造地区年份）",
+   "stem": "下列关于F、Cl化合物性质差异解释正确的是（　）（表格转述：A稳定性HF＞HCl，主要原因分子间作用力强弱；B酸性HCl＞HF，主要原因元素的非金属性强弱；C键角Cl$_2$O＞OF$_2$，主要原因中心原子价层电子对数；D熔点NaF＞NaCl，主要原因离子键强弱）",
+   "subject": "化学",
+   "tags": [
+    "卤素化合物",
+    "键角",
+    "晶格能"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "按图逐个判定手性碳不足5个，A错误；碳碳双键可催化加氢，发生还原反应，B正确；醇羟基酸性极弱，不与Na$_2$CO$_3$溶液反应，C错误；两个羟基均为叔醇羟基，羟基碳上无氢，不能铜催化氧化为酮，D错误。无原答案，自解。",
+   "answer": "B",
+   "checkpointTags": [
+    "醇的化学性质（与活泼金属、消去、催化氧化、酯化）",
+    "烯烃的结构与性质深化（加成规律、加聚、氧化、顺反异构 *）",
+    "按官能团分类与常见官能团的识别"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"150\" y1=\"90\" x2=\"230\" y2=\"60\" /><line x1=\"230\" y1=\"60\" x2=\"300\" y2=\"95\" /><line x1=\"300\" y1=\"95\" x2=\"315\" y2=\"175\" /><line x1=\"315\" y1=\"175\" x2=\"255\" y2=\"225\" /><line x1=\"255\" y1=\"225\" x2=\"180\" y2=\"210\" /><line x1=\"180\" y1=\"210\" x2=\"140\" y2=\"150\" /><line x1=\"140\" y1=\"150\" x2=\"150\" y2=\"90\" /><line x1=\"150\" y1=\"90\" x2=\"180\" y2=\"210\" /><line x1=\"140\" y1=\"150\" x2=\"110\" y2=\"190\" /><line x1=\"300\" y1=\"95\" x2=\"300\" y2=\"150\" /><line x1=\"315\" y1=\"175\" x2=\"375\" y2=\"205\" /><line x1=\"375\" y1=\"205\" x2=\"410\" y2=\"175\" /><line x1=\"375\" y1=\"205\" x2=\"410\" y2=\"235\" /><text x=\"255\" y=\"45\" font-size=\"16\" text-anchor=\"middle\" stroke=\"none\">OH</text><text x=\"230\" y=\"35\" font-size=\"16\" text-anchor=\"middle\" stroke=\"none\">CH3</text><text x=\"85\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" stroke=\"none\">HO</text><text x=\"125\" y=\"245\" font-size=\"16\" text-anchor=\"middle\" stroke=\"none\">CH3</text><text x=\"320\" y=\"265\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">莪术二醇：稠环、二个叔醇羟基、一个碳碳双键、异丙基</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"150\" y1=\"90\" x2=\"230\" y2=\"60\" /><line x1=\"230\" y1=\"60\" x2=\"300\" y2=\"95\" /><line x1=\"300\" y1=\"95\" x2=\"315\" y2=\"175\" /><line x1=\"315\" y1=\"175\" x2=\"255\" y2=\"225\" /><line x1=\"255\" y1=\"225\" x2=\"180\" y2=\"210\" /><line x1=\"180\" y1=\"210\" x2=\"140\" y2=\"150\" /><line x1=\"140\" y1=\"150\" x2=\"150\" y2=\"90\" /><line x1=\"150\" y1=\"90\" x2=\"180\" y2=\"210\" /><line x1=\"140\" y1=\"150\" x2=\"110\" y2=\"190\" /><line x1=\"300\" y1=\"95\" x2=\"300\" y2=\"150\" /><line x1=\"315\" y1=\"175\" x2=\"375\" y2=\"205\" /><line x1=\"375\" y1=\"205\" x2=\"410\" y2=\"175\" /><line x1=\"375\" y1=\"205\" x2=\"410\" y2=\"235\" /><text x=\"255\" y=\"45\" font-size=\"16\" text-anchor=\"middle\" stroke=\"none\">OH</text><text x=\"230\" y=\"35\" font-size=\"16\" text-anchor=\"middle\" stroke=\"none\">CH3</text><text x=\"85\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" stroke=\"none\">HO</text><text x=\"125\" y=\"245\" font-size=\"16\" text-anchor=\"middle\" stroke=\"none\">CH3</text><text x=\"320\" y=\"265\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">莪术二醇：稠环、二个叔醇羟基、一个碳碳双键、异丙基</text></g></svg>",
+   "id": "mock-douyin14-chem2-7",
+   "no": "7",
+   "options": [
+    "A. 分子中含有5个手性碳原子",
+    "B. 能发生还原反应",
+    "C. 可与Na$_2$CO$_3$溶液发生反应",
+    "D. 在铜的催化作用下，可与氧气反应生成酮类物质"
+   ],
+   "paperId": "mock-douyin14-chem2",
+   "province": "全国（化学模拟残卷）",
+   "score": 3,
+   "source": "抖音第十四批化学模拟卷残卷（截图20-26，第2-8页，共12页，题5-18；第2页无卷名标题，不编造地区年份）",
+   "stem": "植物提取物莪术二醇具有抗菌活性，其结构简式如图所示。下列关于莪术二醇的说法正确的是（　）（图示转述：稠环骨架含一个碳碳双键和异丙基，两个羟基均连在无氢的叔碳原子上）",
+   "subject": "化学",
+   "tags": [
+    "莪术二醇",
+    "手性碳",
+    "醇的氧化"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "A中ClO$^-$与H$^+$、Cl$^-$反应生成Cl$_2$；B中HSO$_3^-$与OH$^-$反应，不能大量共存；C为侯氏制碱母液中可共存的离子组；D中高锰酸根与H$_2$O$_2$发生氧化还原，且酸性条件下锰酸根也不能大量存在。选C。无原答案，自解。",
+   "answer": "C",
+   "checkpointTags": [
+    "离子共存问题（沉淀、气体、弱电解质、氧化还原四类）",
+    "氯气与水、碱的反应与漂白原理",
+    "碳酸钠与碳酸氢钠（性质对照）"
+   ],
+   "id": "mock-douyin14-chem2-8",
+   "no": "8",
+   "options": [
+    "A. 用漂白粉和浓盐酸混合制Cl$_2$：H$^+$、Cl$^-$、Ca$^{2+}$、ClO$^-$",
+    "B. 用热的浓NaOH溶液清洗试管壁上的硫粉：Na$^+$、OH$^-$、S$^{2-}$、HSO$_3^-$",
+    "C. 用饱和食盐水、CO$_2$和NH$_3$制取小苏打：Na$^+$、Cl$^-$、NH$_4^+$、HCO$_3^-$",
+    "D. 用酸性KMnO$_4$溶液探究双氧水具有还原性：K$^+$、MnO$_4^{2-}$、Mn$^{2+}$、H$_2$O$_2$"
+   ],
+   "paperId": "mock-douyin14-chem2",
+   "province": "全国（化学模拟残卷）",
+   "score": 3,
+   "source": "抖音第十四批化学模拟卷残卷（截图20-26，第2-8页，共12页，题5-18；第2页无卷名标题，不编造地区年份）",
+   "stem": "下列实验过程产生的废液中，可能大量存在的粒子组是（　）（表格转述见选项）",
+   "subject": "化学",
+   "tags": [
+    "离子共存",
+    "废液"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "白球O为2配位、黑球B为3配位，A正确；B向外与相邻单元的B相连，存在非极性的B-B键，故共价键并非均为极性键，B错误；B的p轨道为空，离域π电子由O的孤对电子提供，C正确；O电负性大使电子局域化，降低导电能力，D正确。无原答案，自解。",
+   "answer": "B",
+   "checkpointTags": [
+    "共价键的极性（极性键与非极性键）",
+    "σ 键与 π 键的判断（成键方式、数目）",
+    "电负性的递变规律与应用（键型判断、化合价）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"320\" y1=\"45\" x2=\"410\" y2=\"95\" /><line x1=\"410\" y1=\"95\" x2=\"410\" y2=\"195\" /><line x1=\"410\" y1=\"195\" x2=\"320\" y2=\"245\" /><line x1=\"320\" y1=\"245\" x2=\"230\" y2=\"195\" /><line x1=\"230\" y1=\"195\" x2=\"230\" y2=\"95\" /><line x1=\"230\" y1=\"95\" x2=\"320\" y2=\"45\" /><circle cx=\"320\" cy=\"45\" r=\"17\" fill=\"black\"/><text x=\"320\" y=\"50\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">B</text><line x1=\"320.0\" y1=\"20.0\" x2=\"320.0\" y2=\"-20.0\" /><circle cx=\"410\" cy=\"95\" r=\"17\" fill=\"white\"/><text x=\"410\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">O</text><circle cx=\"410\" cy=\"195\" r=\"17\" fill=\"black\"/><text x=\"410\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">B</text><line x1=\"432.5\" y1=\"207.5\" x2=\"468.5\" y2=\"227.5\" /><circle cx=\"320\" cy=\"245\" r=\"17\" fill=\"white\"/><text x=\"320\" y=\"250\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">O</text><circle cx=\"230\" cy=\"195\" r=\"17\" fill=\"black\"/><text x=\"230\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">B</text><line x1=\"207.5\" y1=\"207.5\" x2=\"171.5\" y2=\"227.5\" /><circle cx=\"230\" cy=\"95\" r=\"17\" fill=\"white\"/><text x=\"230\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">O</text><text x=\"320\" y=\"290\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">黑球B与白球O交替成六元环，B向外与相邻单元B相连</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"320\" y1=\"45\" x2=\"410\" y2=\"95\" /><line x1=\"410\" y1=\"95\" x2=\"410\" y2=\"195\" /><line x1=\"410\" y1=\"195\" x2=\"320\" y2=\"245\" /><line x1=\"320\" y1=\"245\" x2=\"230\" y2=\"195\" /><line x1=\"230\" y1=\"195\" x2=\"230\" y2=\"95\" /><line x1=\"230\" y1=\"95\" x2=\"320\" y2=\"45\" /><circle cx=\"320\" cy=\"45\" r=\"17\" fill=\"black\"/><text x=\"320\" y=\"50\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">B</text><line x1=\"320.0\" y1=\"20.0\" x2=\"320.0\" y2=\"-20.0\" /><circle cx=\"410\" cy=\"95\" r=\"17\" fill=\"white\"/><text x=\"410\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">O</text><circle cx=\"410\" cy=\"195\" r=\"17\" fill=\"black\"/><text x=\"410\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">B</text><line x1=\"432.5\" y1=\"207.5\" x2=\"468.5\" y2=\"227.5\" /><circle cx=\"320\" cy=\"245\" r=\"17\" fill=\"white\"/><text x=\"320\" y=\"250\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">O</text><circle cx=\"230\" cy=\"195\" r=\"17\" fill=\"black\"/><text x=\"230\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">B</text><line x1=\"207.5\" y1=\"207.5\" x2=\"171.5\" y2=\"227.5\" /><circle cx=\"230\" cy=\"95\" r=\"17\" fill=\"white\"/><text x=\"230\" y=\"100\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">O</text><text x=\"320\" y=\"290\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">黑球B与白球O交替成六元环，B向外与相邻单元B相连</text></g></svg>",
+   "id": "mock-douyin14-chem2-9",
+   "no": "9",
+   "options": [
+    "A. 图中○代表氧原子",
+    "B. [BO]中所含共价键均为极性键",
+    "C. [BO]中形成离域π键的电子全部由O提供",
+    "D. O的电负性较大会降低[BO]的导电能力"
+   ],
+   "paperId": "mock-douyin14-chem2",
+   "province": "全国（化学模拟残卷）",
+   "score": 3,
+   "source": "抖音第十四批化学模拟卷残卷（截图20-26，第2-8页，共12页，题5-18；第2页无卷名标题，不编造地区年份）",
+   "stem": "二维层状硼氧化合物[BO]中含有离域π键，能体现其重复结构的片段如图所示。下列说法错误的是（　）（图示转述：黑球与白球交替组成六元环，黑球各有一条向外伸出的键，与相邻重复单元相连）",
+   "subject": "化学",
+   "tags": [
+    "硼氧化合物",
+    "离域π键",
+    "极性键"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "两历程始末态相同，总反应焓变相等，A错误；历程I最大活化能112.8大于历程II的91.5，速率较慢，B错误；催化历程不改变总反应计量关系，最终X的量不变，C正确；H$_2$O在历程II中再生，起催化作用，不改变Y的平衡转化率，D错误。无原答案，自解。",
+   "answer": "C",
+   "checkpointTags": [
+    "温度、催化剂与活化能（能量图像）",
+    "催化剂对平衡的影响（速率变、平衡不动）",
+    "盖斯定律的内容与本质（途径无关）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"30\" y=\"45\" width=\"150\" height=\"55\" fill=\"none\"/><text x=\"105.0\" y=\"78.5\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">反应物+L-CuI</text><line x1=\"180\" y1=\"72\" x2=\"255\" y2=\"72\" /><polygon points=\"255,72 246,67 246,77\" fill=\"#111\"/><text x=\"218\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">Ea1=91.5</text><rect x=\"255\" y=\"45\" width=\"130\" height=\"55\" fill=\"none\"/><text x=\"320.0\" y=\"78.5\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">中间体</text><line x1=\"385\" y1=\"72\" x2=\"470\" y2=\"72\" /><polygon points=\"470,72 461,67 461,77\" fill=\"#111\"/><rect x=\"470\" y=\"45\" width=\"140\" height=\"55\" fill=\"none\"/><text x=\"540.0\" y=\"78.5\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">中间体Y</text><line x1=\"540\" y1=\"100\" x2=\"540\" y2=\"165\" /><line x1=\"540\" y1=\"165\" x2=\"430\" y2=\"165\" /><polygon points=\"430,165 421,160 421,170\" fill=\"#111\"/><text x=\"485\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">历程I Ea2=112.8</text><rect x=\"300\" y=\"140\" width=\"130\" height=\"55\" fill=\"none\"/><text x=\"365.0\" y=\"173.5\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">X+L-CuI</text><line x1=\"470\" y1=\"125\" x2=\"365\" y2=\"140\" /><text x=\"390\" y=\"120\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">历程II：Y+H2O Ea3=82.3，继而Ea4=31.0</text><text x=\"320\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">两历程总反应相同，H2O在历程II中再生</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"30\" y=\"45\" width=\"150\" height=\"55\" fill=\"none\"/><text x=\"105.0\" y=\"78.5\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">反应物+L-CuI</text><line x1=\"180\" y1=\"72\" x2=\"255\" y2=\"72\" /><polygon points=\"255,72 246,67 246,77\" fill=\"#111\"/><text x=\"218\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">Ea1=91.5</text><rect x=\"255\" y=\"45\" width=\"130\" height=\"55\" fill=\"none\"/><text x=\"320.0\" y=\"78.5\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">中间体</text><line x1=\"385\" y1=\"72\" x2=\"470\" y2=\"72\" /><polygon points=\"470,72 461,67 461,77\" fill=\"#111\"/><rect x=\"470\" y=\"45\" width=\"140\" height=\"55\" fill=\"none\"/><text x=\"540.0\" y=\"78.5\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">中间体Y</text><line x1=\"540\" y1=\"100\" x2=\"540\" y2=\"165\" /><line x1=\"540\" y1=\"165\" x2=\"430\" y2=\"165\" /><polygon points=\"430,165 421,160 421,170\" fill=\"#111\"/><text x=\"485\" y=\"190\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">历程I Ea2=112.8</text><rect x=\"300\" y=\"140\" width=\"130\" height=\"55\" fill=\"none\"/><text x=\"365.0\" y=\"173.5\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">X+L-CuI</text><line x1=\"470\" y1=\"125\" x2=\"365\" y2=\"140\" /><text x=\"390\" y=\"120\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">历程II：Y+H2O Ea3=82.3，继而Ea4=31.0</text><text x=\"320\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">两历程总反应相同，H2O在历程II中再生</text></g></svg>",
+   "id": "mock-douyin14-chem2-10",
+   "no": "10",
+   "options": [
+    "A. 总反应的焓变：历程I＞历程II",
+    "B. 开始反应时的速率：历程I＞历程II",
+    "C. 当主要发生历程I时，最终生成X的量不变",
+    "D. 当主要发生历程II时，增大H$_2$O的用量，Y的平衡转化率增大"
+   ],
+   "paperId": "mock-douyin14-chem2",
+   "province": "全国（化学模拟残卷）",
+   "score": 3,
+   "source": "抖音第十四批化学模拟卷残卷（截图20-26，第2-8页，共12页，题5-18；第2页无卷名标题，不编造地区年份）",
+   "stem": "在L-CuI催化下，某种氨基喹啉衍生物(X)合成反应的历程如图所示，$E_a$表示活化能(kJ·mol$^{-1}$)。下列说法正确的是（　）（图示转述：共同步骤$E_{a1}$=91.5；历程I由中间体Y直接生成X并再生L-CuI，$E_{a2}$=112.8；历程II为Y与H$_2$O作用，$E_{a3}$=82.3，继而生成X、L-CuI并再生H$_2$O，$E_{a4}$=31.0）",
+   "subject": "化学",
+   "tags": [
+    "催化历程",
+    "活化能",
+    "平衡转化率"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "鲜花含水，Cl$_2$与水生成的HClO起漂白作用，干燥Cl$_2$本身无漂白性，A解释错误；绸缎主要成分为蛋白质，B正确；Cu被H$_2$O$_2$氧化并与氨配位成深蓝色铜氨配合物，C正确；AgI更难溶，$K_{sp}$(AgCl)＞$K_{sp}$(AgI)，D正确。无原答案，自解。",
+   "answer": "A",
+   "checkpointTags": [
+    "氯气与水、碱的反应与漂白原理",
+    "蛋白质的性质（盐析、变性、颜色反应、水解为氨基酸）",
+    "配合物的形成与颜色变化（Fe³⁺ 与 SCN⁻、铜氨配合物）",
+    "Q 与 Ksp 比较判断沉淀的生成与溶解"
+   ],
+   "id": "mock-douyin14-chem2-11",
+   "no": "11",
+   "options": [
+    "A. 干燥的氯气使有色鲜花变色——氯气具有漂白性",
+    "B. 点燃绸缎产生烧焦羽毛的气味——绸缎中含有蛋白质",
+    "C. 将铜片放入浓氨水与双氧水的混合溶液中，一段时间后溶液变为深蓝色——有[Cu(NH$_3$)$_4$]$^{2+}$生成",
+    "D. 将银氨溶液分成两等份，分别加入2滴同浓度的NaCl和NaI溶液，仅有黄色沉淀生成——$K_{sp}$(AgCl)＞$K_{sp}$(AgI)"
+   ],
+   "paperId": "mock-douyin14-chem2",
+   "province": "全国（化学模拟残卷）",
+   "score": 4,
+   "source": "抖音第十四批化学模拟卷残卷（截图20-26，第2-8页，共12页，题5-18；第2页无卷名标题，不编造地区年份）",
+   "stem": "根据下列事实或现象所作出的解释错误的是（　）（表格转述见选项；本题为一个或两个选项符合题意）",
+   "subject": "化学",
+   "tags": [
+    "氯气漂白",
+    "蛋白质",
+    "配合物",
+    "溶度积"
+   ],
+   "type": "multiple_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "实验I左侧H$_2$在碱性介质中氧化、右侧H$^+$还原生成H$_2$，盐桥阳离子移向右侧阴极，A错误，消耗与生成H$_2$的物质的量相等，B正确；实验II右侧O$_2$在酸性介质中还原消耗H$^+$，pH升高，C错误；两实验净反应均为H$^+$+OH$^-$=H$_2$O，D正确。无原答案，自解。",
+   "answer": "BD",
+   "checkpointTags": [
+    "原电池的工作原理深化（电子流向、离子移向、盐桥作用）",
+    "电极反应式的书写方法（总反应拆分、介质参与）",
+    "燃料电池（氢氧、甲烷、甲醇在酸碱介质中的电极反应）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"90\" y=\"70\" width=\"150\" height=\"170\" fill=\"none\"/><text x=\"165.0\" y=\"161.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\"></text><rect x=\"400\" y=\"70\" width=\"150\" height=\"170\" fill=\"none\"/><text x=\"475.0\" y=\"161.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\"></text><text x=\"165\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" stroke=\"none\">NaOH溶液</text><text x=\"475\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" stroke=\"none\">稀硫酸</text><text x=\"165\" y=\"130\" font-size=\"16\" text-anchor=\"middle\" stroke=\"none\">Pt</text><text x=\"475\" y=\"130\" font-size=\"16\" text-anchor=\"middle\" stroke=\"none\">Pt</text><line x1=\"165\" y1=\"70\" x2=\"475\" y2=\"70\" /><circle cx=\"320\" cy=\"55\" r=\"22\" fill=\"white\"/><text x=\"320\" y=\"61\" font-size=\"16\" text-anchor=\"middle\" stroke=\"none\">V</text><line x1=\"240\" y1=\"120\" x2=\"400\" y2=\"120\" /><text x=\"320\" y=\"110\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">盐桥(内含KCl)</text><text x=\"60\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">进气口</text><text x=\"585\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">进气口</text><text x=\"320\" y=\"275\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">左侧进H2或右侧进O2分别实验</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"90\" y=\"70\" width=\"150\" height=\"170\" fill=\"none\"/><text x=\"165.0\" y=\"161.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\"></text><rect x=\"400\" y=\"70\" width=\"150\" height=\"170\" fill=\"none\"/><text x=\"475.0\" y=\"161.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\"></text><text x=\"165\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" stroke=\"none\">NaOH溶液</text><text x=\"475\" y=\"215\" font-size=\"16\" text-anchor=\"middle\" stroke=\"none\">稀硫酸</text><text x=\"165\" y=\"130\" font-size=\"16\" text-anchor=\"middle\" stroke=\"none\">Pt</text><text x=\"475\" y=\"130\" font-size=\"16\" text-anchor=\"middle\" stroke=\"none\">Pt</text><line x1=\"165\" y1=\"70\" x2=\"475\" y2=\"70\" /><circle cx=\"320\" cy=\"55\" r=\"22\" fill=\"white\"/><text x=\"320\" y=\"61\" font-size=\"16\" text-anchor=\"middle\" stroke=\"none\">V</text><line x1=\"240\" y1=\"120\" x2=\"400\" y2=\"120\" /><text x=\"320\" y=\"110\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">盐桥(内含KCl)</text><text x=\"60\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">进气口</text><text x=\"585\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">进气口</text><text x=\"320\" y=\"275\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">左侧进H2或右侧进O2分别实验</text></g></svg>",
+   "id": "mock-douyin14-chem2-12",
+   "no": "12",
+   "options": [
+    "A. 实验I过程中，盐桥中的阳离子向左侧迁移",
+    "B. 实验I过程中，生成和消耗气体的物质的量相等",
+    "C. 实验II过程中，右侧溶液pH逐渐降低",
+    "D. 实验I与实验II的电池总反应均为H$^+$+OH$^-$=H$_2$O"
+   ],
+   "paperId": "mock-douyin14-chem2",
+   "province": "全国（化学模拟残卷）",
+   "score": 4,
+   "source": "抖音第十四批化学模拟卷残卷（截图20-26，第2-8页，共12页，题5-18；第2页无卷名标题，不编造地区年份）",
+   "stem": "利用如图装置分别进行实验，研究电化学装置的工作原理。实验I：仅向左侧进气口通入H$_2$（工作时保持无氧环境）；实验II：仅向右侧进气口通入O$_2$。下列说法正确的是（　）（图示转述：左侧Pt电极浸在NaOH溶液中，右侧Pt电极浸在稀硫酸中，两侧以含KCl的盐桥相连并接电压表）",
+   "subject": "化学",
+   "tags": [
+    "原电池",
+    "盐桥",
+    "燃料电池"
+   ],
+   "type": "multiple_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "M环上亚甲基碳为sp$^3$杂化，非氢原子不共平面，A错误；N失去N-H且引入乙氧羰基，水溶性减小，B错误；N含酮羰基，P含羟基和碳碳三键，红外光谱可区分，C正确；由分子式差，Q到T净增C$_2$而非C$_2$H$_2$，R不是乙炔，D错误。无原答案，自解。",
+   "answer": "C",
+   "checkpointTags": [
+    "红外光谱与官能团、化学键",
+    "相似相溶原理与溶解性比较",
+    "绿色化学的核心（原子经济性、零排放思想）",
+    "分子空间构型的判断流程（电子对构型→分子构型→键角）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 300\" width=\"680\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"20\" y=\"95\" width=\"95\" height=\"70\" fill=\"none\"/><text x=\"67.5\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">M</text><line x1=\"115\" y1=\"130\" x2=\"165\" y2=\"130\" /><polygon points=\"165,130 156,125 156,135\" fill=\"#111\"/><text x=\"140\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">ClCO2Et</text><rect x=\"165\" y=\"95\" width=\"95\" height=\"70\" fill=\"none\"/><text x=\"212.5\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">N</text><line x1=\"260\" y1=\"130\" x2=\"320\" y2=\"130\" /><polygon points=\"320,130 311,125 311,135\" fill=\"#111\"/><text x=\"290\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">CaC2、H2O</text><rect x=\"320\" y=\"95\" width=\"95\" height=\"70\" fill=\"none\"/><text x=\"367.5\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">P</text><line x1=\"415\" y1=\"130\" x2=\"475\" y2=\"130\" /><polygon points=\"475,130 466,125 466,135\" fill=\"#111\"/><text x=\"445\" y=\"105\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">NaH</text><text x=\"445\" y=\"160\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\">BrCH2C≡CH</text><rect x=\"475\" y=\"95\" width=\"75\" height=\"70\" fill=\"none\"/><text x=\"512.5\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">Q</text><line x1=\"550\" y1=\"130\" x2=\"585\" y2=\"130\" /><polygon points=\"585,130 576,125 576,135\" fill=\"#111\"/><text x=\"568\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">R</text><rect x=\"585\" y=\"95\" width=\"45\" height=\"70\" fill=\"none\"/><text x=\"607.5\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">T</text><text x=\"320\" y=\"220\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">M为哌啶-4-酮；N为N-CO2Et酮；P含叔醇与端炔；Q含炔丙醚与端炔；T为螺环苯并呋喃</text><text x=\"320\" y=\"255\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">CO2Et表示-COOC2H5</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 300\" width=\"680\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"20\" y=\"95\" width=\"95\" height=\"70\" fill=\"none\"/><text x=\"67.5\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">M</text><line x1=\"115\" y1=\"130\" x2=\"165\" y2=\"130\" /><polygon points=\"165,130 156,125 156,135\" fill=\"#111\"/><text x=\"140\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">ClCO2Et</text><rect x=\"165\" y=\"95\" width=\"95\" height=\"70\" fill=\"none\"/><text x=\"212.5\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">N</text><line x1=\"260\" y1=\"130\" x2=\"320\" y2=\"130\" /><polygon points=\"320,130 311,125 311,135\" fill=\"#111\"/><text x=\"290\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">CaC2、H2O</text><rect x=\"320\" y=\"95\" width=\"95\" height=\"70\" fill=\"none\"/><text x=\"367.5\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">P</text><line x1=\"415\" y1=\"130\" x2=\"475\" y2=\"130\" /><polygon points=\"475,130 466,125 466,135\" fill=\"#111\"/><text x=\"445\" y=\"105\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">NaH</text><text x=\"445\" y=\"160\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\">BrCH2C≡CH</text><rect x=\"475\" y=\"95\" width=\"75\" height=\"70\" fill=\"none\"/><text x=\"512.5\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">Q</text><line x1=\"550\" y1=\"130\" x2=\"585\" y2=\"130\" /><polygon points=\"585,130 576,125 576,135\" fill=\"#111\"/><text x=\"568\" y=\"112\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">R</text><rect x=\"585\" y=\"95\" width=\"45\" height=\"70\" fill=\"none\"/><text x=\"607.5\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">T</text><text x=\"320\" y=\"220\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">M为哌啶-4-酮；N为N-CO2Et酮；P含叔醇与端炔；Q含炔丙醚与端炔；T为螺环苯并呋喃</text><text x=\"320\" y=\"255\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">CO2Et表示-COOC2H5</text></g></svg>",
+   "id": "mock-douyin14-chem2-13",
+   "no": "13",
+   "options": [
+    "A. M中所有非氢原子位于同一平面",
+    "B. 与M相比，N水溶性更大",
+    "C. 依据红外光谱可确证N、P存在不同的官能团",
+    "D. 若Q+R→T原子利用率为100%，则R为乙炔"
+   ],
+   "paperId": "mock-douyin14-chem2",
+   "province": "全国（化学模拟残卷）",
+   "score": 4,
+   "source": "抖音第十四批化学模拟卷残卷（截图20-26，第2-8页，共12页，题5-18；第2页无卷名标题，不编造地区年份）",
+   "stem": "一种治疗哮喘药物中间体的合成路线如下。下列说法正确的是（　）（路线转述：M为哌啶-4-酮，经ClCOOC$_2$H$_5$得N-乙氧羰基酮N；N经CaC$_2$与H$_2$O得含叔醇和端炔的P；P经NaH、BrCH$_2$C≡CH得含炔丙醚和端炔的Q；Q经R得螺环苯并呋喃产物T，N原子上均保留COOC$_2$H$_5$）",
+   "subject": "化学",
+   "tags": [
+    "有机合成",
+    "红外光谱",
+    "原子利用率"
+   ],
+   "type": "multiple_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "磁选除去磁性Fe$_3$O$_4$，A正确；稀盐酸酸浸不宜高温，盐酸易挥发，B错误；互换后碱先溶SiO$_2$和Al$_2$O$_3$，酸再溶MgO、CaO，最终滤渣仍主要为TiO$_2$，C正确；互换后Al$_2$O$_3$也消耗NaOH，NaOH用量增大，D错误。无原答案，自解。",
+   "answer": "AC",
+   "checkpointTags": [
+    "资源开发利用的综合题",
+    "氧化铝与氢氧化铝的两性",
+    "工业生产条件优化的一般思路（速率、平衡、成本、安全综合）*"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 300\" width=\"660\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"15\" y=\"105\" width=\"85\" height=\"60\" fill=\"none\"/><text x=\"57.5\" y=\"141.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">含钛高炉渣</text><line x1=\"100\" y1=\"135\" x2=\"130\" y2=\"135\" /><polygon points=\"130,135 121,130 121,140\" fill=\"#111\"/><rect x=\"130\" y=\"105\" width=\"95\" height=\"60\" fill=\"none\"/><text x=\"177.5\" y=\"141.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">研磨、磁选</text><line x1=\"225\" y1=\"135\" x2=\"255\" y2=\"135\" /><polygon points=\"255,135 246,130 246,140\" fill=\"#111\"/><rect x=\"255\" y=\"105\" width=\"105\" height=\"60\" fill=\"none\"/><text x=\"307.5\" y=\"141.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">稀盐酸酸浸</text><line x1=\"360\" y1=\"135\" x2=\"390\" y2=\"135\" /><polygon points=\"390,135 381,130 381,140\" fill=\"#111\"/><text x=\"375\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">滤渣1</text><rect x=\"390\" y=\"105\" width=\"105\" height=\"60\" fill=\"none\"/><text x=\"442.5\" y=\"141.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">NaOH碱浸</text><line x1=\"495\" y1=\"135\" x2=\"525\" y2=\"135\" /><polygon points=\"525,135 516,130 516,140\" fill=\"#111\"/><text x=\"510\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">滤渣2</text><rect x=\"525\" y=\"105\" width=\"95\" height=\"60\" fill=\"none\"/><text x=\"572.5\" y=\"141.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">金属钛</text><text x=\"307\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">滤液1</text><text x=\"442\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">滤液2</text><text x=\"320\" y=\"250\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">酸浸区域与碱浸区域可互换顺序讨论</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 300\" width=\"660\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"15\" y=\"105\" width=\"85\" height=\"60\" fill=\"none\"/><text x=\"57.5\" y=\"141.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">含钛高炉渣</text><line x1=\"100\" y1=\"135\" x2=\"130\" y2=\"135\" /><polygon points=\"130,135 121,130 121,140\" fill=\"#111\"/><rect x=\"130\" y=\"105\" width=\"95\" height=\"60\" fill=\"none\"/><text x=\"177.5\" y=\"141.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">研磨、磁选</text><line x1=\"225\" y1=\"135\" x2=\"255\" y2=\"135\" /><polygon points=\"255,135 246,130 246,140\" fill=\"#111\"/><rect x=\"255\" y=\"105\" width=\"105\" height=\"60\" fill=\"none\"/><text x=\"307.5\" y=\"141.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">稀盐酸酸浸</text><line x1=\"360\" y1=\"135\" x2=\"390\" y2=\"135\" /><polygon points=\"390,135 381,130 381,140\" fill=\"#111\"/><text x=\"375\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">滤渣1</text><rect x=\"390\" y=\"105\" width=\"105\" height=\"60\" fill=\"none\"/><text x=\"442.5\" y=\"141.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">NaOH碱浸</text><line x1=\"495\" y1=\"135\" x2=\"525\" y2=\"135\" /><polygon points=\"525,135 516,130 516,140\" fill=\"#111\"/><text x=\"510\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">滤渣2</text><rect x=\"525\" y=\"105\" width=\"95\" height=\"60\" fill=\"none\"/><text x=\"572.5\" y=\"141.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">金属钛</text><text x=\"307\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">滤液1</text><text x=\"442\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">滤液2</text><text x=\"320\" y=\"250\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">酸浸区域与碱浸区域可互换顺序讨论</text></g></svg>",
+   "id": "mock-douyin14-chem2-14",
+   "no": "14",
+   "options": [
+    "A. “研磨、磁选”时除去高炉渣中的铁元素",
+    "B. “酸浸”和“碱浸”均应在高温下进行",
+    "C. 若将酸浸区域与碱浸区域互换顺序，最终得到的滤渣主要成分相同",
+    "D. 若将酸浸区域与碱浸区域互换顺序，理论上氢氧化钠用量不变"
+   ],
+   "paperId": "mock-douyin14-chem2",
+   "province": "全国（化学模拟残卷）",
+   "score": 4,
+   "source": "抖音第十四批化学模拟卷残卷（截图20-26，第2-8页，共12页，题5-18；第2页无卷名标题，不编造地区年份）",
+   "stem": "含钛高炉渣富含TiO$_2$、Al$_2$O$_3$、MgO、CaO、SiO$_2$、Fe$_3$O$_4$等氧化物，其用于提取金属钛的流程如下。已知：TiO$_2$不溶于水、稀酸和碱溶液。下列说法正确的是（　）（流程转述：含钛高炉渣经研磨、磁选后，用稀盐酸酸浸、过滤得滤渣1和滤液1；滤渣1用NaOH溶液碱浸、过滤得滤渣2和滤液2；滤渣2经后续处理得金属钛）",
+   "subject": "化学",
+   "tags": [
+    "工艺流程",
+    "钛的提取",
+    "酸浸碱浸"
+   ],
+   "type": "multiple_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "当量为0时pOH=8，即pH=6，甘氨酸溶液显酸性，A错误；a点当量约0.6＞0.5，B正确；b点加入的是NaOH，电荷守恒中应含Na$^+$而非Cl$^-$，C错误；c点pOH=3，$c$(H$^+$)=10$^{-11}$mol·L$^{-1}$，由分布曲线估算阳离子浓度小于该值，D正确。无原答案，自解。",
+   "answer": "BD",
+   "checkpointTags": [
+    "三大守恒（电荷守恒、物料守恒、质子守恒）",
+    "氨基酸的结构通式与性质（两性、成肽反应）",
+    "溶液 pH 的定义与计算（强酸、强碱的稀释与混合）",
+    "电离平衡常数 Ka、Kb 与电离度"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"90\" y1=\"250\" x2=\"560\" y2=\"250\" /><line x1=\"90\" y1=\"250\" x2=\"90\" y2=\"35\" /><line x1=\"560\" y1=\"250\" x2=\"560\" y2=\"35\" /><text x=\"330\" y=\"285\" font-size=\"16\" text-anchor=\"middle\" stroke=\"none\">pOH</text><text x=\"45\" y=\"145\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">当量</text><text x=\"600\" y=\"145\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">δ(X)</text><path d=\"M110,55 C180,60 210,150 260,225 C320,285 430,210 545,55\" fill=\"none\"/><path d=\"M110,235 C190,190 250,75 330,50 C420,55 480,150 545,235\" fill=\"none\"/><path d=\"M110,225 C210,170 300,145 380,140 C460,135 510,95 545,60\" fill=\"none\"/><circle cx=\"145\" cy=\"62\" r=\"5\" fill=\"black\"/><text x=\"190\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">(3,0.96)</text><circle cx=\"205\" cy=\"205\" r=\"5\" fill=\"black\"/><text x=\"225\" y=\"225\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">b</text><circle cx=\"145\" cy=\"232\" r=\"5\" fill=\"black\"/><text x=\"165\" y=\"250\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">c</text><circle cx=\"470\" cy=\"105\" r=\"5\" fill=\"black\"/><text x=\"490\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">a</text><text x=\"145\" y=\"270\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">3</text><text x=\"205\" y=\"270\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">4.4</text><text x=\"330\" y=\"270\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">8</text><text x=\"320\" y=\"25\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">三条δ(X)曲线与当量曲线（示意，数据见题干）</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" width=\"640\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><line x1=\"90\" y1=\"250\" x2=\"560\" y2=\"250\" /><line x1=\"90\" y1=\"250\" x2=\"90\" y2=\"35\" /><line x1=\"560\" y1=\"250\" x2=\"560\" y2=\"35\" /><text x=\"330\" y=\"285\" font-size=\"16\" text-anchor=\"middle\" stroke=\"none\">pOH</text><text x=\"45\" y=\"145\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">当量</text><text x=\"600\" y=\"145\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">δ(X)</text><path d=\"M110,55 C180,60 210,150 260,225 C320,285 430,210 545,55\" fill=\"none\"/><path d=\"M110,235 C190,190 250,75 330,50 C420,55 480,150 545,235\" fill=\"none\"/><path d=\"M110,225 C210,170 300,145 380,140 C460,135 510,95 545,60\" fill=\"none\"/><circle cx=\"145\" cy=\"62\" r=\"5\" fill=\"black\"/><text x=\"190\" y=\"55\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">(3,0.96)</text><circle cx=\"205\" cy=\"205\" r=\"5\" fill=\"black\"/><text x=\"225\" y=\"225\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">b</text><circle cx=\"145\" cy=\"232\" r=\"5\" fill=\"black\"/><text x=\"165\" y=\"250\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">c</text><circle cx=\"470\" cy=\"105\" r=\"5\" fill=\"black\"/><text x=\"490\" y=\"100\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">a</text><text x=\"145\" y=\"270\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">3</text><text x=\"205\" y=\"270\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">4.4</text><text x=\"330\" y=\"270\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">8</text><text x=\"320\" y=\"25\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">三条δ(X)曲线与当量曲线（示意，数据见题干）</text></g></svg>",
+   "id": "mock-douyin14-chem2-15",
+   "no": "15",
+   "options": [
+    "A. 甘氨酸水溶液显碱性",
+    "B. a点：HCl当量或NaOH当量＞0.5",
+    "C. b点：$c$(H$^+$)+$c$(NH$_3^+$CH$_2$COOH)=$c$(OH$^-$)+$c$(NH$_2$CH$_2$COO$^-$)+$c$(Cl$^-$)",
+    "D. c点：$c$(H$^+$)＞$c$(NH$_3^+$CH$_2$COOH)"
+   ],
+   "paperId": "mock-douyin14-chem2",
+   "province": "全国（化学模拟残卷）",
+   "score": 4,
+   "source": "抖音第十四批化学模拟卷残卷（截图20-26，第2-8页，共12页，题5-18；第2页无卷名标题，不编造地区年份）",
+   "stem": "甘氨酸(NH$_3^+$CH$_2$COO$^-$)在水溶液中可发生如下反应：NH$_2$CH$_2$COO$^-$与NH$_3^+$CH$_2$COO$^-$、NH$_3^+$CH$_2$COOH之间可通过H$^+$或OH$^-$相互转化。已知：I. HCl当量或NaOH当量=$\\frac{n(\\mathrm{HCl或NaOH})}{n_{总}(含氮微粒)}$；II. 含氮微粒的分布系数$\\delta$(X)=$\\frac{n(\\mathrm{X})}{n_{总}(含氮微粒)}\\times100\\%$。常温下，向0.1mol·L$^{-1}$甘氨酸溶液中通入HCl或加入NaOH固体，忽略溶液体积变化，HCl当量或NaOH当量、$\\delta$(X)随pOH[pOH=-lg$c$(OH$^-$)]变化如图所示。下列说法正确的是（　）（图示转述：pOH=3时阴离子NH$_2$CH$_2$COO$^-$的$\\delta$为0.96，记c点；pOH=4.4时阴离子与两性离子分布系数相等，b点在NaOH当量曲线上；pOH=8时两性离子分布系数最大且当量为0；a点在HCl当量曲线上，当量约为0.6）",
+   "subject": "化学",
+   "tags": [
+    "甘氨酸",
+    "分布系数",
+    "电荷守恒"
+   ],
+   "type": "multiple_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）Cr$^+$为3d$^5$半满稳定结构，第二电离能最大；Zn为[Ar]3d$^{10}$4s$^2$，属ds区，最高能层为第4层即N层。（2）电荷守恒：$n$+3×2=6×1+2，得$n$=2；HCOO$^-$中C为sp$^2$杂化，平面三角形；金属离子与O形成配位键，甲酸根含离域π键，无氢键和金属键。（3）图乙V数为8×$\\frac{1}{8}$+1=2，O数为3×$\\frac{1}{2}$+2=$\\frac{7}{2}$，故VO$_{\\frac{7}{4}}$，$m$=$\\frac{7}{4}$；B为体心，相对顶点A的分数坐标为($\\frac{1}{2}$，$\\frac{1}{2}$，$\\frac{1}{2}$)。无原答案，自解。",
+   "answer": "（1）Cr；ds；N。（2）2；平面三角形；AC。（3）$\\frac{7}{4}$；($\\frac{1}{2}$，$\\frac{1}{2}$，$\\frac{1}{2}$)。",
+   "checkpointTags": [
+    "第一电离能的递变与反常（ⅡA、ⅤA 高于相邻主族）",
+    "五区划分（s、p、d、ds、f 区）与各区元素特点",
+    "配合物的组成（中心离子、配体、配位数、内外界）",
+    "晶胞中粒子数的计算（均摊法：顶点 1/8、棱 1/4、面 1/2、体内 1）",
+    "分子空间构型的判断流程（电子对构型→分子构型→键角）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 310\" width=\"640\" height=\"310\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><circle cx=\"150\" cy=\"90\" r=\"24\" fill=\"white\"/><text x=\"150\" y=\"96\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">M</text><circle cx=\"95\" cy=\"180\" r=\"20\" fill=\"black\"/><circle cx=\"205\" cy=\"180\" r=\"20\" fill=\"black\"/><circle cx=\"150\" cy=\"235\" r=\"20\" fill=\"black\"/><text x=\"150\" y=\"285\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">MOF单元：1个M、3个Zn、6个HCOO-、1个O2-</text><rect x=\"330\" y=\"70\" width=\"190\" height=\"150\" fill=\"none\"/><text x=\"425.0\" y=\"151.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\"></text><rect x=\"365\" y=\"45\" width=\"190\" height=\"150\" fill=\"none\"/><text x=\"460.0\" y=\"126.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\"></text><line x1=\"330\" y1=\"70\" x2=\"365\" y2=\"45\" /><line x1=\"520\" y1=\"70\" x2=\"555\" y2=\"45\" /><line x1=\"330\" y1=\"220\" x2=\"365\" y2=\"195\" /><line x1=\"520\" y1=\"220\" x2=\"555\" y2=\"195\" /><circle cx=\"330\" cy=\"220\" r=\"13\" fill=\"black\"/><text x=\"312\" y=\"205\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">A</text><circle cx=\"442\" cy=\"132\" r=\"13\" fill=\"black\"/><text x=\"465\" y=\"125\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">B</text><circle cx=\"390\" cy=\"95\" r=\"10\" fill=\"white\"/><circle cx=\"500\" cy=\"160\" r=\"10\" fill=\"white\"/><circle cx=\"390\" cy=\"205\" r=\"10\" fill=\"white\"/><circle cx=\"490\" cy=\"205\" r=\"10\" fill=\"white\"/><text x=\"445\" y=\"260\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">图乙VOm晶胞：V在顶点与体心B，O共5个图示位置</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 310\" width=\"640\" height=\"310\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><circle cx=\"150\" cy=\"90\" r=\"24\" fill=\"white\"/><text x=\"150\" y=\"96\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">M</text><circle cx=\"95\" cy=\"180\" r=\"20\" fill=\"black\"/><circle cx=\"205\" cy=\"180\" r=\"20\" fill=\"black\"/><circle cx=\"150\" cy=\"235\" r=\"20\" fill=\"black\"/><text x=\"150\" y=\"285\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">MOF单元：1个M、3个Zn、6个HCOO-、1个O2-</text><rect x=\"330\" y=\"70\" width=\"190\" height=\"150\" fill=\"none\"/><text x=\"425.0\" y=\"151.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\"></text><rect x=\"365\" y=\"45\" width=\"190\" height=\"150\" fill=\"none\"/><text x=\"460.0\" y=\"126.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\"></text><line x1=\"330\" y1=\"70\" x2=\"365\" y2=\"45\" /><line x1=\"520\" y1=\"70\" x2=\"555\" y2=\"45\" /><line x1=\"330\" y1=\"220\" x2=\"365\" y2=\"195\" /><line x1=\"520\" y1=\"220\" x2=\"555\" y2=\"195\" /><circle cx=\"330\" cy=\"220\" r=\"13\" fill=\"black\"/><text x=\"312\" y=\"205\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">A</text><circle cx=\"442\" cy=\"132\" r=\"13\" fill=\"black\"/><text x=\"465\" y=\"125\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">B</text><circle cx=\"390\" cy=\"95\" r=\"10\" fill=\"white\"/><circle cx=\"500\" cy=\"160\" r=\"10\" fill=\"white\"/><circle cx=\"390\" cy=\"205\" r=\"10\" fill=\"white\"/><circle cx=\"490\" cy=\"205\" r=\"10\" fill=\"white\"/><text x=\"445\" y=\"260\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">图乙VOm晶胞：V在顶点与体心B，O共5个图示位置</text></g></svg>",
+   "id": "mock-douyin14-chem2-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-douyin14-chem2",
+   "province": "全国（化学模拟残卷）",
+   "score": 12,
+   "source": "抖音第十四批化学模拟卷残卷（截图20-26，第2-8页，共12页，题5-18；第2页无卷名标题，不编造地区年份）",
+   "stem": "（12分）2025年诺贝尔化学奖颁给了在“金属有机框架(MOFs)领域”做出奠基性贡献的三位科学家。某种MOFs由HCOO$^-$、O$^{2-}$和金属离子自组装形成，具有催化活性，其结构如图所示。回答下列问题：（图示转述：结构单元含1个M$^{n+}$、3个Zn$^{2+}$、6个HCOO$^-$和1个O$^{2-}$，M=Ti、V、Cr、Mn；VO$_2$四方晶胞图甲中V位于顶点和体心，O有6个图示位置，其中4个在晶胞面上、2个在晶胞内；部分脱氧后图乙中O有5个图示位置，其中3个在晶胞面上、2个在晶胞内，A为顶点V原子，B为体心V原子）\n（1）基态Ti、V、Cr、Mn原子中，第二电离能最大的是______；Zn元素属于周期表中的______区元素，其基态原子核外电子占据最高能层的符号是______。\n（2）该MOFs中，M$^{n+}$所带电荷量$n$=______，HCOO$^-$的空间构型为______；该MOFs中存在______（填标号）。A. 配位键　B. 金属键　C. π键　D. 氢键\n（3）VO$_2$的四方晶胞如图甲所示。当VO$_2$中脱出部分O原子，形成VO$_m$，结构示意图如图乙所示，则$m$=______；原子分数坐标可用于表示晶胞内部各原子的相对位置，根据晶胞“无隙并置”的特性，脱氧后的晶胞中，A的原子分数坐标为(0，0，0)，则B的原子分数坐标为______。",
+   "subject": "化学",
+   "tags": [
+    "MOFs",
+    "电离能",
+    "晶胞计算"
+   ],
+   "type": "non_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）Co(III)被NH$_4^+$还原为Co(II)，部分氮被氧化为N$_2$，配平得上式；PbO转化为难溶PbSO$_4$留在滤渣I。（2）Fe$^{3+}$沉淀完全时1×10$^{-5}$×$c^3$(OH$^-$)=1×10$^{-37.4}$，得$c$(OH$^-$)=1×10$^{-10.8}$mol·L$^{-1}$，pOH=10.8，pH=3.2。（3）CuS的$K_{sp}$远小于CoS，发生沉淀转化；改用H$_2$S时H$_2$S+Cu$^{2+}$=CuS+2H$^+$，生成的H$^+$需额外氨水中和，以免影响后续沉钴，故NH$_3$·H$_2$O用量增加。（4）沉钴滤液与吸收液处理后均得(NH$_4$)$_2$SO$_4$，返回焙烧I循环利用。无原答案，自解。",
+   "answer": "（1）3Co$_2$O$_3$+6(NH$_4$)$_2$SO$_4$ $=_{\\text{焙烧}}$ 6CoSO$_4$+10NH$_3$↑+N$_2$↑+9H$_2$O；PbSO$_4$。（2）3.2；先沉淀Fe(OH)$_3$可回收用作焙烧II的铁源，再用CoS沉淀CuS并释放Co$^{2+}$进入溶液，避免一步调高pH时Co(OH)$_2$共沉淀造成钴损失，提高原子利用率。（3）CoS+Cu$^{2+}$=CuS+Co$^{2+}$；NH$_3$·H$_2$O。（4）焙烧I。",
+   "checkpointTags": [
+    "Ksp 的计算（由溶解度、由离子浓度）",
+    "沉淀的转化（向 Ksp 更小的方向）与应用（水垢、除杂）*",
+    "绿色化学的核心（原子经济性、零排放思想）",
+    "氧化还原方程式配平初步（化合价升降法）",
+    "资源开发利用的综合题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 290\" width=\"680\" height=\"290\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"10\" y=\"100\" width=\"75\" height=\"60\" fill=\"none\"/><text x=\"47.5\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">蛇纹石废渣</text><line x1=\"85\" y1=\"130\" x2=\"105\" y2=\"130\" /><polygon points=\"105,130 96,125 96,135\" fill=\"#111\"/><rect x=\"105\" y=\"100\" width=\"70\" height=\"60\" fill=\"none\"/><text x=\"140.0\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">焙烧I</text><line x1=\"175\" y1=\"130\" x2=\"195\" y2=\"130\" /><polygon points=\"195,130 186,125 186,135\" fill=\"#111\"/><rect x=\"195\" y=\"100\" width=\"60\" height=\"60\" fill=\"none\"/><text x=\"225.0\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">水浸</text><line x1=\"255\" y1=\"130\" x2=\"275\" y2=\"130\" /><polygon points=\"275,130 266,125 266,135\" fill=\"#111\"/><rect x=\"275\" y=\"100\" width=\"60\" height=\"60\" fill=\"none\"/><text x=\"305.0\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">中和</text><line x1=\"335\" y1=\"130\" x2=\"355\" y2=\"130\" /><polygon points=\"355,130 346,125 346,135\" fill=\"#111\"/><rect x=\"355\" y=\"100\" width=\"60\" height=\"60\" fill=\"none\"/><text x=\"385.0\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">除铜</text><line x1=\"415\" y1=\"130\" x2=\"435\" y2=\"130\" /><polygon points=\"435,130 426,125 426,135\" fill=\"#111\"/><rect x=\"435\" y=\"100\" width=\"60\" height=\"60\" fill=\"none\"/><text x=\"465.0\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">沉钴</text><line x1=\"495\" y1=\"130\" x2=\"515\" y2=\"130\" /><polygon points=\"515,130 506,125 506,135\" fill=\"#111\"/><rect x=\"515\" y=\"100\" width=\"70\" height=\"60\" fill=\"none\"/><text x=\"550.0\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">焙烧II</text><line x1=\"585\" y1=\"130\" x2=\"610\" y2=\"130\" /><polygon points=\"610,130 601,125 601,135\" fill=\"#111\"/><text x=\"635\" y=\"136\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">CoFe2O4</text><text x=\"140\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\">(NH4)2SO4</text><text x=\"225\" y=\"82\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">热水</text><text x=\"305\" y=\"82\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">氨水</text><text x=\"385\" y=\"82\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">CoS</text><text x=\"465\" y=\"82\" font-size=\"11\" text-anchor=\"middle\" stroke=\"none\">(NH4)2C2O4</text><text x=\"550\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\">O2、Fe(OH)3</text><text x=\"225\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">滤渣I</text><text x=\"305\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">滤渣II</text><text x=\"385\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">滤渣III</text><text x=\"465\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">滤液</text><text x=\"140\" y=\"225\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">混合气体经稀H2SO4吸收，逸出N2</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 290\" width=\"680\" height=\"290\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"10\" y=\"100\" width=\"75\" height=\"60\" fill=\"none\"/><text x=\"47.5\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">蛇纹石废渣</text><line x1=\"85\" y1=\"130\" x2=\"105\" y2=\"130\" /><polygon points=\"105,130 96,125 96,135\" fill=\"#111\"/><rect x=\"105\" y=\"100\" width=\"70\" height=\"60\" fill=\"none\"/><text x=\"140.0\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">焙烧I</text><line x1=\"175\" y1=\"130\" x2=\"195\" y2=\"130\" /><polygon points=\"195,130 186,125 186,135\" fill=\"#111\"/><rect x=\"195\" y=\"100\" width=\"60\" height=\"60\" fill=\"none\"/><text x=\"225.0\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">水浸</text><line x1=\"255\" y1=\"130\" x2=\"275\" y2=\"130\" /><polygon points=\"275,130 266,125 266,135\" fill=\"#111\"/><rect x=\"275\" y=\"100\" width=\"60\" height=\"60\" fill=\"none\"/><text x=\"305.0\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">中和</text><line x1=\"335\" y1=\"130\" x2=\"355\" y2=\"130\" /><polygon points=\"355,130 346,125 346,135\" fill=\"#111\"/><rect x=\"355\" y=\"100\" width=\"60\" height=\"60\" fill=\"none\"/><text x=\"385.0\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">除铜</text><line x1=\"415\" y1=\"130\" x2=\"435\" y2=\"130\" /><polygon points=\"435,130 426,125 426,135\" fill=\"#111\"/><rect x=\"435\" y=\"100\" width=\"60\" height=\"60\" fill=\"none\"/><text x=\"465.0\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">沉钴</text><line x1=\"495\" y1=\"130\" x2=\"515\" y2=\"130\" /><polygon points=\"515,130 506,125 506,135\" fill=\"#111\"/><rect x=\"515\" y=\"100\" width=\"70\" height=\"60\" fill=\"none\"/><text x=\"550.0\" y=\"136.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">焙烧II</text><line x1=\"585\" y1=\"130\" x2=\"610\" y2=\"130\" /><polygon points=\"610,130 601,125 601,135\" fill=\"#111\"/><text x=\"635\" y=\"136\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">CoFe2O4</text><text x=\"140\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\">(NH4)2SO4</text><text x=\"225\" y=\"82\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">热水</text><text x=\"305\" y=\"82\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">氨水</text><text x=\"385\" y=\"82\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">CoS</text><text x=\"465\" y=\"82\" font-size=\"11\" text-anchor=\"middle\" stroke=\"none\">(NH4)2C2O4</text><text x=\"550\" y=\"82\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\">O2、Fe(OH)3</text><text x=\"225\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">滤渣I</text><text x=\"305\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">滤渣II</text><text x=\"385\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">滤渣III</text><text x=\"465\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">滤液</text><text x=\"140\" y=\"225\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">混合气体经稀H2SO4吸收，逸出N2</text></g></svg>",
+   "id": "mock-douyin14-chem2-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-douyin14-chem2",
+   "province": "全国（化学模拟残卷）",
+   "score": 12,
+   "source": "抖音第十四批化学模拟卷残卷（截图20-26，第2-8页，共12页，题5-18；第2页无卷名标题，不编造地区年份）",
+   "stem": "（12分）工业上以蛇纹石废渣（主要含Co$_2$O$_3$、Fe$_2$O$_3$、CuO、PbO、SiO$_2$等）制取铁酸钴(CoFe$_2$O$_4$)，工艺流程如下：（流程转述：蛇纹石废渣加(NH$_4$)$_2$SO$_4$焙烧I，混合气体经稀H$_2$SO$_4$吸收后逸出N$_2$；焙烧产物热水水浸得滤渣I；滤液加氨水中和得滤渣II；再加CoS除铜得滤渣III；加(NH$_4$)$_2$C$_2$O$_4$沉钴得滤液；沉钴产物加O$_2$和Fe(OH)$_3$焙烧II得CoFe$_2$O$_4$）\n已知：草酸(H$_2$C$_2$O$_4$)为二元弱酸，具有还原性；常温下，相关物质的$K_{sp}$见下表；当溶液中某离子浓度$c$≤1×10$^{-5}$mol·L$^{-1}$时，可认为该离子沉淀完全。\n物质：Fe(OH)$_3$、Co(OH)$_3$、Co(OH)$_2$、Cu(OH)$_2$、CoS、CuS；$K_{sp}$依次为1×10$^{-37.4}$、1×10$^{-43.8}$、1×10$^{-9.7}$、1×10$^{-19.6}$、1×10$^{-21.7}$、1×10$^{-35.3}$。\n回答下列问题：\n（1）“焙烧I”时金属氧化物均转化为硫酸盐，其中Co$_2$O$_3$转化为CoSO$_4$的化学方程式为______；“水浸”后滤液呈强酸性，滤渣I主要成分除SiO$_2$外还含有______（填化学式）。\n（2）“中和”在常温下进行，过程中需调节pH的理论最小值为______；从原子经济的角度考虑，“中和”与“除铜”需分步产生沉淀，原因是______。\n（3）“除铜”时发生反应的离子方程式为______；若将CoS改用H$_2$S，将增加______的用量（填化学式）。\n（4）“沉钴”所得滤液并入“吸收”液中，经处理后所得产品导入______（填操作单元名称）循环利用。",
+   "subject": "化学",
+   "tags": [
+    "工艺流程",
+    "溶度积",
+    "沉淀转化",
+    "原子经济"
+   ],
+   "type": "non_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）A带恒压支管，为恒压滴液漏斗。（2）先通N$_2$排空气；反应结束先打开K$_1$通N$_2$再停止加热，可将残余氮氧化物赶入E和G并防倒吸，顺序AB。（3）D中浓硫酸干燥气体，气泡可观察并调节流速。（4）①精确至±1mg需分析天平，托盘天平精度不足；配制溶液无需干燥器，选BD。②2MnO$_4^-$+5NO$_2^-$+6H$^+$=2Mn$^{2+}$+5NO$_3^-$+3H$_2$O，25.00mL待测液中NaNO$_2$质量为69×$\\frac{5}{2}$×$\\frac{c(V_1-V_2)}{1000}$g，对应样品质量为$\\frac{a}{20}$g，质量分数为$\\frac{69c(V_1-V_2)}{20a}$；空白终点俯视使$V_2$读数偏小，$V_1-V_2$偏大，结果偏大。无原答案，自解。",
+   "answer": "（1）恒压滴液漏斗。（2）排尽装置内的空气，防止NO被氧化及Na$_2$O$_2$与空气中的水蒸气、CO$_2$反应；AB。（3）①干燥气体（吸收水蒸气）；②通过观察气泡调节气体流速。（4）①BD；②$\\frac{69c(V_1-V_2)}{20a}$；偏大。",
+   "checkpointTags": [
+    "滴定的拓展应用（氧化还原滴定、沉淀滴定初步）*",
+    "滴定实验的误差分析（润洗、气泡、俯视仰视、锥形瓶有水）",
+    "一定物质的量浓度溶液的配制（步骤、仪器、容量瓶使用）",
+    "氧化还原计算（电子转移守恒）",
+    "氧化钠与过氧化钠（性质对照、与 CO₂ 和 H₂O 反应）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 290\" width=\"700\" height=\"290\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"25\" y=\"110\" width=\"105\" height=\"80\" fill=\"none\"/><text x=\"77.5\" y=\"156.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">B铜片</text><text x=\"78\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">A恒压滴液漏斗</text><text x=\"78\" y=\"105\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">浓硝酸</text><line x1=\"130\" y1=\"140\" x2=\"165\" y2=\"140\" /><polygon points=\"165,140 156,135 156,145\" fill=\"#111\"/><rect x=\"165\" y=\"110\" width=\"75\" height=\"80\" fill=\"none\"/><text x=\"202.5\" y=\"156.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">C水</text><line x1=\"240\" y1=\"140\" x2=\"270\" y2=\"140\" /><polygon points=\"270,140 261,135 261,145\" fill=\"#111\"/><rect x=\"270\" y=\"110\" width=\"95\" height=\"80\" fill=\"none\"/><text x=\"317.5\" y=\"156.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">D浓硫酸</text><line x1=\"365\" y1=\"140\" x2=\"395\" y2=\"140\" /><polygon points=\"395,140 386,135 386,145\" fill=\"#111\"/><rect x=\"395\" y=\"110\" width=\"105\" height=\"80\" fill=\"none\"/><text x=\"447.5\" y=\"156.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">E Na2O2管式炉</text><line x1=\"500\" y1=\"140\" x2=\"525\" y2=\"140\" /><polygon points=\"525,140 516,135 516,145\" fill=\"#111\"/><rect x=\"525\" y=\"110\" width=\"65\" height=\"80\" fill=\"none\"/><text x=\"557.5\" y=\"156.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">F浓硫酸</text><line x1=\"590\" y1=\"140\" x2=\"610\" y2=\"140\" /><polygon points=\"610,140 601,135 601,145\" fill=\"#111\"/><rect x=\"610\" y=\"110\" width=\"60\" height=\"80\" fill=\"none\"/><text x=\"640.0\" y=\"156.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">G酸性KMnO4</text><text x=\"340\" y=\"245\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">K1控制N2，K2、K3调节支路气体；F后接G尾气吸收</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 290\" width=\"700\" height=\"290\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"16\" fill=\"#111\" stroke=\"#111\" stroke-width=\"2\"><rect x=\"25\" y=\"110\" width=\"105\" height=\"80\" fill=\"none\"/><text x=\"77.5\" y=\"156.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">B铜片</text><text x=\"78\" y=\"85\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">A恒压滴液漏斗</text><text x=\"78\" y=\"105\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\">浓硝酸</text><line x1=\"130\" y1=\"140\" x2=\"165\" y2=\"140\" /><polygon points=\"165,140 156,135 156,145\" fill=\"#111\"/><rect x=\"165\" y=\"110\" width=\"75\" height=\"80\" fill=\"none\"/><text x=\"202.5\" y=\"156.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">C水</text><line x1=\"240\" y1=\"140\" x2=\"270\" y2=\"140\" /><polygon points=\"270,140 261,135 261,145\" fill=\"#111\"/><rect x=\"270\" y=\"110\" width=\"95\" height=\"80\" fill=\"none\"/><text x=\"317.5\" y=\"156.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">D浓硫酸</text><line x1=\"365\" y1=\"140\" x2=\"395\" y2=\"140\" /><polygon points=\"395,140 386,135 386,145\" fill=\"#111\"/><rect x=\"395\" y=\"110\" width=\"105\" height=\"80\" fill=\"none\"/><text x=\"447.5\" y=\"156.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">E Na2O2管式炉</text><line x1=\"500\" y1=\"140\" x2=\"525\" y2=\"140\" /><polygon points=\"525,140 516,135 516,145\" fill=\"#111\"/><rect x=\"525\" y=\"110\" width=\"65\" height=\"80\" fill=\"none\"/><text x=\"557.5\" y=\"156.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">F浓硫酸</text><line x1=\"590\" y1=\"140\" x2=\"610\" y2=\"140\" /><polygon points=\"610,140 601,135 601,145\" fill=\"#111\"/><rect x=\"610\" y=\"110\" width=\"60\" height=\"80\" fill=\"none\"/><text x=\"640.0\" y=\"156.0\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\">G酸性KMnO4</text><text x=\"340\" y=\"245\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\">K1控制N2，K2、K3调节支路气体；F后接G尾气吸收</text></g></svg>",
+   "id": "mock-douyin14-chem2-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-douyin14-chem2",
+   "province": "全国（化学模拟残卷）",
+   "score": 12,
+   "source": "抖音第十四批化学模拟卷残卷（截图20-26，第2-8页，共12页，题5-18；第2页无卷名标题，不编造地区年份）",
+   "stem": "（12分）NaNO$_3$-NaNO$_2$混合熔盐是光热发电的基本热媒介质。实验室利用如下装置制备NaNO$_3$-NaNO$_2$混合熔盐中的硝态盐（夹持装置略）：（图示转述：N$_2$经K$_1$进入三颈烧瓶B，B中装铜片，A中装浓硝酸并滴入B；B的出气经支路和K$_2$、K$_3$调节，一路经装水的C、一路直通，汇合后经装浓硫酸的D进入装Na$_2$O$_2$的管式炉E，E中填石棉；尾气经装浓硫酸的F进入装酸性KMnO$_4$溶液的G）\n已知：为提升熔盐的利用效率，热媒介质中硝态盐NaNO$_3$与NaNO$_2$的比例约为1:5；酸性条件下，低价氮氧化物、NO$_2^-$能与MnO$_4^-$反应生成NO$_3^-$和Mn$^{2+}$。\n回答下列问题：\n（1）仪器A的名称是______。\n（2）检查装置的气密性后，进行的操作为：①通入N$_2$；②向B中加入浓硝酸后关闭仪器A的旋塞，适当调节K$_2$、K$_3$；③关闭K$_1$并加热管式炉……操作①的目的是______；操作③需进行下列操作，正确的顺序为______（填标号）。A. 打开K$_1$，通入N$_2$　B. 停止加热\n（3）装置D的作用：①浓硫酸可以______，②______。\n（4）利用碘量法测定熔盐中NaNO$_2$的纯度，实验如下：\n①溶液配制：称量$a$g（精确至±1mg）样品，配制500mL混合盐样品待测液。下列仪器无需使用的是______（填标号）。A. 烧杯　B. 托盘天平　C. 胶头滴管　D. 干燥器（图示转述：A为烧杯，B为托盘天平，C为胶头滴管，D为装干燥剂的干燥器）\n②滴定：取25.00mL待测液于锥形瓶中，加入适量稀硫酸酸化，用酸性KMnO$_4$标准溶液滴定，滴定达终点时消耗$c$mol·L$^{-1}$的酸性KMnO$_4$溶液$V_1$mL；用25.00mL蒸馏水替换锥形瓶中的待测液，重复上述操作，消耗酸性KMnO$_4$溶液$V_2$mL。则样品中NaNO$_2$的质量分数为______（用代数式表示）；若空白实验滴定终点时俯视读数，NaNO$_2$质量分数的测量值将______（填“偏大”“偏小”或“无影响”）。",
+   "subject": "化学",
+   "tags": [
+    "熔盐制备",
+    "氮氧化物",
+    "氧化还原滴定",
+    "误差分析"
+   ],
+   "type": "non_choice",
+   "year": 2026
+  }
+ ]
+}

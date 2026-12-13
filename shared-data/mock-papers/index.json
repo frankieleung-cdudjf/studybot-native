@@ -1,5 +1,5 @@
 {
- "batch": "小红书20批合入（2026-12-13，Victoria明确同意）新增17套/306题（数学100、物理110、生物42、化学54；终查重剔除22题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1082套、结构化1075套/15165题，距25000差9835道。三镜像已同步。语文/地理零新增。",
+ "batch": "抖音14批合入（2026-12-13，Victoria明确同意）新增7套/100题（生物25、化学31、数学19、物理25；终查重剔除13题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1089套、结构化1082套/15265题，距25000差9735道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -33361,24 +33361,241 @@
    "title": "高三12月化学试卷（名校联考）",
    "totalScore": 80,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高三10月生物学试卷",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin14-bio",
+   "note": "抖音14批合入（双验闸门，终查重后入库25题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高三10月生物学试卷",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（高三10月模拟）",
+   "questionCount": 25,
+   "structure": {
+    "objective": 20,
+    "subjective": 5
+   },
+   "structuredFile": "mock-douyin14-bio.json",
+   "subject": "生物",
+   "title": "高三10月生物学试卷",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2026届湖南省名校联盟高三上12月联考模拟预测化学试题",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin14-chem",
+   "note": "抖音14批合入（双验闸门，终查重后入库17题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026届湖南省名校联盟高三上12月联考模拟预测化学试题",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "湖南",
+   "questionCount": 17,
+   "structure": {
+    "objective": 13,
+    "subjective": 4
+   },
+   "structuredFile": "mock-douyin14-chem.json",
+   "subject": "化学",
+   "title": "2026届湖南省名校联盟高三上12月联考模拟预测化学试题",
+   "totalScore": 97,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "化学模拟卷（残卷第2-8页）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-douyin14-chem2",
+   "note": "抖音14批合入（双验闸门，终查重后入库14题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "化学模拟卷（残卷第2-8页）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（化学模拟残卷）",
+   "questionCount": 14,
+   "structure": {
+    "objective": 11,
+    "subjective": 3
+   },
+   "structuredFile": "mock-douyin14-chem2.json",
+   "subject": "化学",
+   "title": "化学模拟卷（残卷第2-8页）",
+   "totalScore": 74,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "重庆市2026高三一模数学试卷",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin14-math",
+   "note": "抖音14批合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "重庆市2026高三一模数学试卷",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "重庆",
+   "questionCount": 19,
+   "structure": {
+    "objective": 11,
+    "subjective": 8
+   },
+   "structuredFile": "mock-douyin14-math.json",
+   "subject": "数学",
+   "title": "重庆市2026高三一模数学试卷",
+   "totalScore": 150,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2025年合肥市高三第一次教学质量检测·物理",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin14-phys-hefei",
+   "note": "抖音14批合入（双验闸门，终查重后入库10题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2025年合肥市高三第一次教学质量检测·物理",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "安徽合肥",
+   "questionCount": 10,
+   "structure": {
+    "objective": 9,
+    "subjective": 1
+   },
+   "structuredFile": "mock-douyin14-phys-hefei.json",
+   "subject": "物理",
+   "title": "2025年合肥市高三第一次教学质量检测·物理",
+   "totalScore": 50,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "2026届高三第一次教学质量检测物理试题卷（淮南）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin14-phys-huainan",
+   "note": "抖音14批合入（双验闸门，终查重后入库5题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2026届高三第一次教学质量检测物理试题卷（淮南）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "安徽（淮南）",
+   "questionCount": 5,
+   "structure": {
+    "objective": 3,
+    "subjective": 2
+   },
+   "structuredFile": "mock-douyin14-phys-huainan.json",
+   "subject": "物理",
+   "title": "2026届高三第一次教学质量检测物理试题卷（淮南）",
+   "totalScore": 38,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2024-2025学年高二物理上学期期末模拟卷",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-douyin14-phys-xuanbi1",
+   "note": "抖音14批合入（双验闸门，终查重后入库10题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2024-2025学年高二物理上学期期末模拟卷",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国（高二期末模拟）",
+   "questionCount": 10,
+   "structure": {
+    "objective": 8,
+    "subjective": 2
+   },
+   "structuredFile": "mock-douyin14-phys-xuanbi1.json",
+   "subject": "物理",
+   "title": "2024-2025学年高二物理上学期期末模拟卷",
+   "totalScore": 52,
+   "year": 2025
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 205,
-   "structured": 2622
+   "papers": 207,
+   "structured": 2653
   },
   "数学": {
-   "papers": 263,
-   "structured": 3478
+   "papers": 264,
+   "structured": 3497
   },
   "物理": {
-   "papers": 205,
-   "structured": 2485
+   "papers": 208,
+   "structured": 2510
   },
   "生物": {
-   "papers": 191,
-   "structured": 2495
+   "papers": 192,
+   "structured": 2520
   },
   "英语": {
    "papers": 218,
@@ -33389,11 +33606,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 1082,
+  "papers": 1089,
   "searchIndexEntries": 728,
-  "structuredPapers": 1075,
-  "structuredQuestions": 15165
+  "structuredPapers": 1082,
+  "structuredQuestions": 15265
  },
  "updatedAt": "2026-12-13",
- "version": 106
+ "version": 107
 }

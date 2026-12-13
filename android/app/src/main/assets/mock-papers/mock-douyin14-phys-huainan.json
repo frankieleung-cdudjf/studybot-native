@@ -1,0 +1,167 @@
+{
+ "answerNote": "抖音14批B卷：2026届高三第一次教学质量检测物理试题卷（淮南），满分100分、75分钟。原卷15题：单选8题×4分、多选2题×5分、实验2题共14分、计算3题共44分。页清单：试题第1页pages/713028ef1393-2160x3058.jpg（截图05）、第2页pages/cbd8e61b2ef9-2160x3056.jpg（截图13）、第3页pages/6921034a099b-2160x3060.jpg（截图12）、第4页pages/068fb4e21275-2160x3060.jpg（截图11）、第5页pages/b56507227232-2160x3060.jpg（截图10）、第6页无pages完整原图、仅crop/06-1.jpg弹窗裁切（右边缘截断）；答案3页为crop/07-1.jpg至09-1.jpg（无pages完整原图）。推荐卷封面等未混入。逐题独立复算后入库13题（1、2、3、4、6、8、9、10、11、12、13、14、15），入库分值合计92分。跳过2题明示如下，不编造：第5题源图公式字形缺失（A项根号内数字残缺、D项整体缺失），题面不全，跳过（原答案A）；第7题源图轻绳长度缺失、D项数值整体缺失，题面不全，跳过（原答案C）。答案对照：单选入库题1 C、2 D、3 A、4 B、6 B、8 D与原答案表一致；实验11（AC、0.81、C）、12（0.500、b、5）与原答案一致，12（3）次空被截图裁切、复算为5；计算13、14、15与原答案解析一致。第9、10题原答案表被截图右边缘裁切、无法对照，按独立复算入库（9 AD、10 ABC）并已在各题解析中明示；第15题第6页右边缘截断，支路拓扑（S1-R、S2-C、S3-L）与参数由可见题面、图左半及答案页交叉确认后转述，已在题干图示转述中明示。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin14-phys-huainan",
+  "province": "安徽（淮南）",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "前5 s加速度为$2\\ \\mathrm{m/s^2}$，最后5 s加速度大小为$1\\ \\mathrm{m/s^2}$，A错；$v-t$图面积为正，总位移不为零，B错；8 s时速度减小、加速度向下，处于失重状态，C错；5-9 s图线在端点连线下方，面积小于梯形面积，平均速度小于$\\frac{10+5}{2}\\ \\mathrm{m/s}=7.5\\ \\mathrm{m/s}$，D对。原答案D，复算一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "v–t 图像的斜率与面积",
+    "加速度的计算与单位",
+    "超重与失重",
+    "平均速度"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.8\" font-size=\"15\"><path d=\"M90 250 L90 40 M90 250 L470 250\"/><path d=\"M90 40 L80 58 M90 40 L100 58 M470 250 L452 240 M470 250 L452 260\"/>\n<path d=\"M90 250 L230 90 L300 150 L340 160 L470 250\" stroke-width=\"2.4\"/>\n<path d=\"M230 90 L90 90 M230 90 L230 250 M340 160 L90 160 M340 160 L340 250\" stroke-dasharray=\"5 4\" stroke-width=\"1.2\"/>\n<text x=\"70\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">10</text><text x=\"70\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">5</text><text x=\"75\" y=\"272\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">O</text><text x=\"230\" y=\"272\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">5</text><text x=\"340\" y=\"272\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">9</text><text x=\"445\" y=\"272\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">14</text>\n<text x=\"120\" y=\"45\" font-size=\"14\" text-anchor=\"start\" stroke=\"none\" fill=\"black\">v/(m·s⁻¹)</text><text x=\"478\" y=\"272\" font-size=\"14\" text-anchor=\"start\" stroke=\"none\" fill=\"black\">t/s</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.8\" font-size=\"15\"><path d=\"M90 250 L90 40 M90 250 L470 250\"/><path d=\"M90 40 L80 58 M90 40 L100 58 M470 250 L452 240 M470 250 L452 260\"/>\n<path d=\"M90 250 L230 90 L300 150 L340 160 L470 250\" stroke-width=\"2.4\"/>\n<path d=\"M230 90 L90 90 M230 90 L230 250 M340 160 L90 160 M340 160 L340 250\" stroke-dasharray=\"5 4\" stroke-width=\"1.2\"/>\n<text x=\"70\" y=\"95\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">10</text><text x=\"70\" y=\"165\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">5</text><text x=\"75\" y=\"272\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">O</text><text x=\"230\" y=\"272\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">5</text><text x=\"340\" y=\"272\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">9</text><text x=\"445\" y=\"272\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">14</text>\n<text x=\"120\" y=\"45\" font-size=\"14\" text-anchor=\"start\" stroke=\"none\" fill=\"black\">v/(m·s⁻¹)</text><text x=\"478\" y=\"272\" font-size=\"14\" text-anchor=\"start\" stroke=\"none\" fill=\"black\">t/s</text></g></svg>",
+   "id": "mock-douyin14-phys-huainan-2",
+   "no": "2",
+   "options": [
+    "A. 前5 s内的加速度比最后5 s内的加速度小",
+    "B. 前14 s内的总位移为零",
+    "C. 8 s时，无人机处于超重状态",
+    "D. 5-9 s内的平均速度小于7.5 m/s"
+   ],
+   "paperId": "mock-douyin14-phys-huainan",
+   "province": "安徽（淮南）",
+   "score": 4,
+   "source": "抖音第十四批B卷（2026届高三第一次教学质量检测物理试题卷，淮南，试题6页+答案3页）",
+   "stem": "我国的无人机技术世界领先，多次打破世界记录。在某次无人机性能测试中，能看成质点的无人机从地面由静止出发，沿竖直方向运动，以向上为正方向，运动过程的$v-t$图像如图所示，下列说法正确的是（　　）（图示转述：0至5 s速度由0线性增至10 m/s；5至9 s速度由10 m/s曲线减小至5 m/s且曲线位于连接两端点的直线下方；9至14 s速度由5 m/s线性减小至0）",
+   "subject": "物理",
+   "tags": [
+    "v-t图像",
+    "加速度",
+    "超重与失重",
+    "平均速度"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "取水平、竖直方向：空气作用力水平分量$F_x=ma\\cos30^\\circ=10\\sqrt{3}\\ \\mathrm{N}$，竖直分量满足$F_y-mg=ma\\sin30^\\circ$，得$F_y=30\\ \\mathrm{N}$，故$F=\\sqrt{F_x^2+F_y^2}=20\\sqrt{3}\\ \\mathrm{N}$。选B。原答案B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "牛顿第二定律的内容与表达式 F=ma",
+    "正交分解法",
+    "由受力求加速度的规范流程"
+   ],
+   "id": "mock-douyin14-phys-huainan-4",
+   "no": "4",
+   "options": [
+    "A. $10\\sqrt{3}\\ \\mathrm{N}$",
+    "B. $20\\sqrt{3}\\ \\mathrm{N}$",
+    "C. $25\\sqrt{3}\\ \\mathrm{N}$",
+    "D. $30\\sqrt{3}\\ \\mathrm{N}$"
+   ],
+   "paperId": "mock-douyin14-phys-huainan",
+   "province": "安徽（淮南）",
+   "score": 4,
+   "source": "抖音第十四批B卷（2026届高三第一次教学质量检测物理试题卷，淮南，试题6页+答案3页）",
+   "stem": "2025年7月，淮南市龙湖公园举办了盛大的无人机灯光秀，展示了“我爱淮南”等字样及蝴蝶、海豚、哪吒、葫芦娃、凤凰等立体动画图案，展现了科技与艺术的完美结合。在表演过程中，一架无人机沿与水平方向夹角为$30^\\circ$的方向斜向上做匀加速直线运动，加速度大小为$10\\ \\mathrm{m/s^2}$，已知该无人机的质量为2 kg，重力加速度$g$取$10\\ \\mathrm{m/s^2}$，则空气对无人机的作用力大小为（　　）",
+   "subject": "物理",
+   "tags": [
+    "牛顿第二定律",
+    "正交分解"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "由$W_{CB}=e(\\varphi_C-\\varphi_B)$得$\\varphi_B=6\\ \\mathrm{V}$，由$W_{BA}=e(\\varphi_B-\\varphi_A)$得$\\varphi_A=-6\\ \\mathrm{V}$。建坐标可得电势梯度大小为$4\\ \\mathrm{V/cm}=400\\ \\mathrm{V/m}$，方向不沿BC，A错、B对。外接圆圆心为AB中点、电势为0，半径为$\\sqrt{3}\\ \\mathrm{cm}$，圆上电势极值为$\\pm E\\cdot\\sqrt{3}\\times10^{-2}\\ \\mathrm{V}\\approx\\pm6.9\\ \\mathrm{V}$，C错；质子到圆上电势最高处动能最小，约为$12\\ \\mathrm{eV}-6.9\\ \\mathrm{eV}=5.1\\ \\mathrm{eV}$，D错。原答案B，复算一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "静电力做功与电势能变化的关系",
+    "电势差与静电力做功 UAB=WAB/q",
+    "用 U=Ed 求匀强电场场强",
+    "匀强电场中等分法找等势点、作等势线定场强方向"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.8\" font-size=\"15\"><path d=\"M70 240 L450 240 L450 60 Z\" stroke-width=\"2.2\"/>\n<text x=\"55\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">A</text><text x=\"462\" y=\"55\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">B</text><text x=\"462\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">C</text><text x=\"250\" y=\"225\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">AB=2√3 cm</text><text x=\"105\" y=\"225\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">30°</text><text x=\"415\" y=\"95\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">60°</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.8\" font-size=\"15\"><path d=\"M70 240 L450 240 L450 60 Z\" stroke-width=\"2.2\"/>\n<text x=\"55\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">A</text><text x=\"462\" y=\"55\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">B</text><text x=\"462\" y=\"255\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">C</text><text x=\"250\" y=\"225\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">AB=2√3 cm</text><text x=\"105\" y=\"225\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">30°</text><text x=\"415\" y=\"95\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">60°</text></g></svg>",
+   "id": "mock-douyin14-phys-huainan-6",
+   "no": "6",
+   "options": [
+    "A. 电场强度沿BC方向，且由B指向C",
+    "B. 电场强度大小为$400\\ \\mathrm{V/m}$",
+    "C. 三角形ABC的外接圆上电势最小值为$-6\\ \\mathrm{V}$",
+    "D. 从C点以$12\\ \\mathrm{eV}$的初动能向各个方向发射质子，经过该三角形外接圆时，最小动能为$6\\ \\mathrm{eV}$"
+   ],
+   "paperId": "mock-douyin14-phys-huainan",
+   "province": "安徽（淮南）",
+   "score": 4,
+   "source": "抖音第十四批B卷（2026届高三第一次教学质量检测物理试题卷，淮南，试题6页+答案3页）",
+   "stem": "如图所示，在三角形ABC中，$\\angle A=30^\\circ$、$\\angle B=60^\\circ$，匀强电场与三角形ABC所在的平面平行。以C点为零电势点，研究发现：质子（电荷量为$+e$）从C运动到B的过程，静电力做功为$-6\\ \\mathrm{eV}$，从B到A的过程，静电力做功$12\\ \\mathrm{eV}$，已知$AB=2\\sqrt{3}\\ \\mathrm{cm}$。不计重力，下列说法正确的是（　　）（图示转述：C为直角顶点，AC水平，BC竖直，AB为斜边）",
+   "subject": "物理",
+   "tags": [
+    "电势",
+    "匀强电场",
+    "电场强度"
+   ],
+   "type": "single_choice",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）读数为$0.5\\ \\mathrm{mm}+0.000\\ \\mathrm{mm}=0.500\\ \\mathrm{mm}$。（2）试触时电流表示数变化明显，说明电压表分流影响大，应采用电流表内接，即开关打到$b$处。（3）由电路得$U=I_gR_g+\\left(I_g+\\frac{I_gR_g}{R'}\\right)R_x$，整理得$\\frac{U}{I_g}=(R_x+R_g)+R_xR_g\\cdot\\frac{1}{R'}$，故$R_x+R_g=10\\ \\Omega$、$R_xR_g=25\\ \\Omega^2$，解得$R_x=5\\ \\Omega$、$R_g=5\\ \\Omega$。原答案（1）0.500、（2）b、（3）首空5（次空被截图右边缘裁切），复算一致。",
+   "answer": "（1）0.500（0.498-0.502均可）；（2）b；（3）5；5",
+   "checkpointTags": [
+    "螺旋测微器的读数",
+    "试触法判断接法",
+    "内接法与外接法的误差及修正方法",
+    "数据处理与有效数字、图像法求电阻"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.8\" font-size=\"15\"><circle cx=\"70\" cy=\"80\" r=\"48\"/><path d=\"M70 32 L70 128 M45 80 L95 80\"/>\n<text x=\"70\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">图1 螺旋测微器</text><text x=\"88\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">5</text><text x=\"92\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">0</text><text x=\"88\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">45</text>\n<path d=\"M150 55 L300 55 L300 125 L150 125 Z M205 55 L205 80 M255 80 L255 125\"/>\n<rect x=\"175\" y=\"72\" width=\"55\" height=\"22\" fill=\"white\"/><circle cx=\"190\" cy=\"55\" r=\"15\" fill=\"white\"/><circle cx=\"272\" cy=\"80\" r=\"15\" fill=\"white\"/>\n<text x=\"190\" y=\"61\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">V</text><text x=\"272\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">A</text><text x=\"202\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Rx</text><text x=\"225\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">图2 a/b试触</text><text x=\"238\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">a</text><text x=\"262\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">b</text>\n<path d=\"M330 55 L470 55 L470 125 L330 125 Z M385 80 L450 80 M385 105 L450 105 M385 80 L385 105 M450 80 L450 105\"/>\n<rect x=\"345\" y=\"82\" width=\"42\" height=\"22\" fill=\"white\"/><circle cx=\"400\" cy=\"55\" r=\"15\" fill=\"white\"/><circle cx=\"418\" cy=\"92\" r=\"14\" fill=\"white\"/>\n<text x=\"400\" y=\"61\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">V</text><text x=\"418\" y=\"98\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">G</text><text x=\"366\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Rx</text><text x=\"400\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">图3 G与电阻箱R′并联</text>\n<path d=\"M90 265 L90 185 M90 265 L240 265 M90 240 L220 195\"/>\n<text x=\"70\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">U/Ig</text><text x=\"70\" y=\"245\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">b</text><text x=\"75\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">O</text><text x=\"235\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">1/R′</text><text x=\"165\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">图4 斜率k=25 Ω²，截距b=10 Ω</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.8\" font-size=\"15\"><circle cx=\"70\" cy=\"80\" r=\"48\"/><path d=\"M70 32 L70 128 M45 80 L95 80\"/>\n<text x=\"70\" y=\"145\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">图1 螺旋测微器</text><text x=\"88\" y=\"62\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">5</text><text x=\"92\" y=\"86\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">0</text><text x=\"88\" y=\"118\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">45</text>\n<path d=\"M150 55 L300 55 L300 125 L150 125 Z M205 55 L205 80 M255 80 L255 125\"/>\n<rect x=\"175\" y=\"72\" width=\"55\" height=\"22\" fill=\"white\"/><circle cx=\"190\" cy=\"55\" r=\"15\" fill=\"white\"/><circle cx=\"272\" cy=\"80\" r=\"15\" fill=\"white\"/>\n<text x=\"190\" y=\"61\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">V</text><text x=\"272\" y=\"86\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">A</text><text x=\"202\" y=\"112\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Rx</text><text x=\"225\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">图2 a/b试触</text><text x=\"238\" y=\"72\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">a</text><text x=\"262\" y=\"48\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">b</text>\n<path d=\"M330 55 L470 55 L470 125 L330 125 Z M385 80 L450 80 M385 105 L450 105 M385 80 L385 105 M450 80 L450 105\"/>\n<rect x=\"345\" y=\"82\" width=\"42\" height=\"22\" fill=\"white\"/><circle cx=\"400\" cy=\"55\" r=\"15\" fill=\"white\"/><circle cx=\"418\" cy=\"92\" r=\"14\" fill=\"white\"/>\n<text x=\"400\" y=\"61\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">V</text><text x=\"418\" y=\"98\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">G</text><text x=\"366\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Rx</text><text x=\"400\" y=\"150\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">图3 G与电阻箱R′并联</text>\n<path d=\"M90 265 L90 185 M90 265 L240 265 M90 240 L220 195\"/>\n<text x=\"70\" y=\"190\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">U/Ig</text><text x=\"70\" y=\"245\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">b</text><text x=\"75\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">O</text><text x=\"235\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">1/R′</text><text x=\"165\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">图4 斜率k=25 Ω²，截距b=10 Ω</text></g></svg>",
+   "id": "mock-douyin14-phys-huainan-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-douyin14-phys-huainan",
+   "province": "安徽（淮南）",
+   "score": 8,
+   "source": "抖音第十四批B卷（2026届高三第一次教学质量检测物理试题卷，淮南，试题6页+答案3页）",
+   "stem": "（8分）在“金属丝电阻率的测量”的实验中：\n（1）用螺旋测微器测量金属丝的直径，某次测量示数如图1所示，金属丝直径$d=$______mm。（图示转述：固定刻度露出0.5 mm刻线，可动刻度0刻线与固定刻度横线对齐）\n（2）按图2所示的电路测量金属丝的电阻$R_x$。李华同学将单刀双掷开关分别打到$a$处和$b$处，发现电流表示数变化更明显，由此判断开关打到______（填“$a$”或“$b$”）处时进行实验系统误差较小。（图示转述：开关打$a$时电压表只测$R_x$两端电压，打$b$时电压表测$R_x$与电流表串联部分电压）\n（3）李华同学为了消除系统误差，他设计用电流计G和电阻箱替代图2中的电流表，电路如图3所示。实验所绘$\\frac{U}{I_g}-\\frac{1}{R'}$图像如图4所示，斜率$k=25\\ \\Omega^2$，纵截距$b=10\\ \\Omega$。$R'$为电阻箱阻值，$U$为电压表V的示数，$I_g$为电流表G的示数。则待测电阻$R_x=$______$\\Omega$，电流计内阻$R_g=$______$\\Omega$。（图示转述：图3中G与电阻箱$R'$并联后与$R_x$串联，电压表测$R_x$与并联组合的总电压；图4为一条斜率为正、纵截距为$b$的直线）",
+   "subject": "物理",
+   "tags": [
+    "螺旋测微器",
+    "试触法",
+    "电阻测量",
+    "图像法"
+   ],
+   "type": "experiment",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）稳定时杆匀速，$\\mathcal{E}=Bdv$、$I=\\frac{\\mathcal{E}}{R}$、安培力$F_A=BId$与重力平衡$mg=F_A$，功率$P=mgv=\\frac{m^2g^2R}{B^2d^2}$。（2）电容器电压$U_C=Bdv$，充电电流$i=CBd\\cdot a$；由$mg-Bid=ma$解得$a=\\frac{mg}{m+CB^2d^2}$，$i=\\frac{CBdmg}{m+CB^2d^2}$。（3）线圈自感电动势与杆上电动势相等，积分得$i=\\frac{Bdx}{L}$（$x$为下落距离），安培力$F_A=\\frac{B^2d^2x}{L}$；平衡位置$x_0=\\frac{mgL}{B^2d^2}$，杆做简谐运动，由对称性最大下落距离$x_m=2x_0=\\frac{2mgL}{B^2d^2}$。原答案解析一致，复算一致。",
+   "answer": "（1）$P=\\frac{m^2g^2R}{B^2d^2}$；（2）$a=\\frac{mg}{m+CB^2d^2}$，$i=\\frac{CBdmg}{m+CB^2d^2}$；（3）$x_m=\\frac{2mgL}{B^2d^2}$",
+   "checkpointTags": [
+    "单杆切割模型（恒力作用）",
+    "含电容器的单杆模型",
+    "自感现象",
+    "电磁感应中的能量转化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.8\" font-size=\"15\"><path d=\"M190 35 L190 275 M350 35 L350 275 M120 150 L420 150\" stroke-dasharray=\"0\"/>\n<path d=\"M120 150 L420 150\" stroke-dasharray=\"7 5\"/>\n<g stroke=\"none\" fill=\"black\" font-size=\"17\"><text x=\"225\" y=\"180\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">×</text><text x=\"225\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">×</text><text x=\"225\" y=\"250\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">×</text><text x=\"270\" y=\"180\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">×</text><text x=\"270\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">×</text><text x=\"270\" y=\"250\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">×</text><text x=\"315\" y=\"180\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">×</text><text x=\"315\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">×</text><text x=\"315\" y=\"250\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">×</text></g>\n<path d=\"M190 190 L350 190\" stroke-width=\"5\"/>\n<path d=\"M190 55 L300 55 M190 85 L300 85 M190 115 L300 115\"/>\n<rect x=\"300\" y=\"43\" width=\"50\" height=\"24\" fill=\"white\"/><rect x=\"300\" y=\"73\" width=\"50\" height=\"24\" fill=\"white\"/><rect x=\"300\" y=\"103\" width=\"50\" height=\"24\" fill=\"white\"/>\n<text x=\"168\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">P</text><text x=\"168\" y=\"278\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Q</text><text x=\"168\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">a</text><text x=\"368\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">b</text>\n<text x=\"325\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">S₁·R</text><text x=\"325\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">S₂·C</text><text x=\"325\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">S₃·L</text><text x=\"270\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">虚线下方匀强磁场×</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 300\" width=\"520\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.8\" font-size=\"15\"><path d=\"M190 35 L190 275 M350 35 L350 275 M120 150 L420 150\" stroke-dasharray=\"0\"/>\n<path d=\"M120 150 L420 150\" stroke-dasharray=\"7 5\"/>\n<g stroke=\"none\" fill=\"black\" font-size=\"17\"><text x=\"225\" y=\"180\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">×</text><text x=\"225\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">×</text><text x=\"225\" y=\"250\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">×</text><text x=\"270\" y=\"180\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">×</text><text x=\"270\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">×</text><text x=\"270\" y=\"250\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">×</text><text x=\"315\" y=\"180\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">×</text><text x=\"315\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">×</text><text x=\"315\" y=\"250\" font-size=\"15\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">×</text></g>\n<path d=\"M190 190 L350 190\" stroke-width=\"5\"/>\n<path d=\"M190 55 L300 55 M190 85 L300 85 M190 115 L300 115\"/>\n<rect x=\"300\" y=\"43\" width=\"50\" height=\"24\" fill=\"white\"/><rect x=\"300\" y=\"73\" width=\"50\" height=\"24\" fill=\"white\"/><rect x=\"300\" y=\"103\" width=\"50\" height=\"24\" fill=\"white\"/>\n<text x=\"168\" y=\"42\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">P</text><text x=\"168\" y=\"278\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">Q</text><text x=\"168\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">a</text><text x=\"368\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">b</text>\n<text x=\"325\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">S₁·R</text><text x=\"325\" y=\"90\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">S₂·C</text><text x=\"325\" y=\"120\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">S₃·L</text><text x=\"270\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" stroke=\"none\" fill=\"black\">虚线下方匀强磁场×</text></g></svg>",
+   "id": "mock-douyin14-phys-huainan-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin14-phys-huainan",
+   "province": "安徽（淮南）",
+   "score": 18,
+   "source": "抖音第十四批B卷（2026届高三第一次教学质量检测物理试题卷，淮南，试题6页+答案3页）",
+   "stem": "（18分）如图所示，MN、PQ是两根互相平行、竖直固定放置的光滑金属导轨，间距为$d$且导轨足够长。虚线下方存在磁感应强度为$B$的水平匀强磁场，方向垂直于纸面向里。质量为$m$、长也为$d$的金属杆$ab$始终与导轨垂直且与导轨接触良好。定值电阻阻值为$R$、电容器的电容为$C$、理想线圈的自感系数为$L$，三者分别与开关$S_1$、$S_2$、$S_3$串联后并联接在两导轨之间，整个回路除定值电阻$R$外，其他电阻均不计，开关初始均断开。重力加速度为$g$，不计空气阻力和电磁辐射。（线圈产生的自感电动势大小为$L\\frac{\\Delta i}{\\Delta t}$）\n（1）仅闭合$S_1$，由静止释放金属杆$ab$，最终稳定时电阻$R$上消耗的电功率；\n（2）仅闭合$S_2$，由静止释放金属杆$ab$，求金属杆的加速度大小及回路中的电流；\n（3）仅闭合$S_3$，由静止释放金属杆$ab$，求金属杆下落的最大距离。（图示转述：金属杆$ab$水平跨在两竖直导轨之间并位于虚线下方磁场中，$S_1$支路接电阻$R$、$S_2$支路接电容器$C$、$S_3$支路接线圈$L$；本页源图右边缘截断，支路拓扑与参数由可见题面、图左半及答案页交叉确认）",
+   "subject": "物理",
+   "tags": [
+    "电磁感应单杆",
+    "含电容器单杆",
+    "自感",
+    "简谐运动"
+   ],
+   "type": "calculation",
+   "year": 2026
+  }
+ ]
+}

@@ -1,0 +1,539 @@
+{
+ "answerNote": "抖音14批C卷数学：重庆市2026高三一模数学试卷，截图序号14-19对应试卷第5、6、4、3、2、1页（页脚均为“试卷第X页，共6页”），6页齐全、题号1-19连续，无缺页，19题全部入库。源图未附参考答案，逐题独立求解；源图未印分值与时长，按新高考数学标准结构计：单选8题每题5分、多选3题每题6分、填空3题每题5分、解答题15-19依次13、15、15、17、17分，满分150分，时长120分钟。答案速览：单选1-8为C C B A B D A B；多选9 BD、10 ABD、11 ACD；填空12为-66、13为负二十五分之七、14为五分之二与二分之一。第19题（ii）当P位于直线AF上时G、H、I三点重合、比值无定义，解析中已注明“在比值有定义时”值为二分之一。第8、16题配重绘图，其余题无图。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-douyin14-math",
+  "province": "重庆",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$\\frac{x}{x-2}\\leqslant0$ 等价于 $0\\leqslant x<2$，故 $B=[0,2)$，$A\\cap B=\\{0,1\\}$，选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "并集与交集",
+    "用数轴求交、并、补",
+    "分式不等式与高次不等式（穿针引线）*"
+   ],
+   "id": "mock-douyin14-math-1",
+   "no": "1",
+   "options": [
+    "A. $\\{-1,0,4\\}$",
+    "B. $\\{0,1,2\\}$",
+    "C. $\\{0,1\\}$",
+    "D. $\\{1\\}$"
+   ],
+   "paperId": "mock-douyin14-math",
+   "province": "重庆",
+   "score": 5,
+   "source": "抖音第十四批C卷数学（重庆市2026高三一模数学试卷，截图序号14-19，试卷第1-6页共6页）",
+   "stem": "已知集合 $A=\\{-1,0,1,2,4\\}$，$B=\\left\\{x\\mid\\frac{x}{x-2}\\leqslant0\\right\\}$，则 $A\\cap B=$（　）",
+   "subject": "数学",
+   "tags": [
+    "集合交集",
+    "分式不等式"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "两边取模：$|1+\\sqrt{3}\\mathrm{i}|\\cdot|z|=|4-3\\mathrm{i}|$，即 $2|z|=5$，$|z|=\\frac{5}{2}$，选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数的模",
+    "复数的乘、除法运算"
+   ],
+   "id": "mock-douyin14-math-2",
+   "no": "2",
+   "options": [
+    "A. $\\frac{25}{4}$",
+    "B. $5$",
+    "C. $\\frac{5}{2}$",
+    "D. $\\frac{5}{4}$"
+   ],
+   "paperId": "mock-douyin14-math",
+   "province": "重庆",
+   "score": 5,
+   "source": "抖音第十四批C卷数学（重庆市2026高三一模数学试卷，截图序号14-19，试卷第1-6页共6页）",
+   "stem": "复数 $z$ 满足 $\\left(1+\\sqrt{3}\\mathrm{i}\\right)z=4-3\\mathrm{i}$，则 $|z|=$（　）",
+   "subject": "数学",
+   "tags": [
+    "复数模"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "数据从小到大排列为4，5，6，7，7，7，8，9，9，10。$10\\times25\\%=2.5$，取第3个数6为第25百分位数，选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "百分位数的概念与求法",
+    "用样本的百分位数估计总体"
+   ],
+   "id": "mock-douyin14-math-3",
+   "no": "3",
+   "options": [
+    "A. 5.5",
+    "B. 6",
+    "C. 8.5",
+    "D. 9"
+   ],
+   "paperId": "mock-douyin14-math",
+   "province": "重庆",
+   "score": 5,
+   "source": "抖音第十四批C卷数学（重庆市2026高三一模数学试卷，截图序号14-19，试卷第1-6页共6页）",
+   "stem": "有一位射击运动员在一次射击测试中射靶10次，记录每次命中的环数，得到如下一组数据：7，8，7，9，5，6，9，10，7，4。则这组数据的第25百分位数为（　）",
+   "subject": "数学",
+   "tags": [
+    "百分位数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "焦距 $2c=2\\sqrt{3}$ 得 $c^{2}=3$；渐近线斜率 $\\frac{b}{a}=\\sqrt{2}$ 得 $b^{2}=2a^{2}$。由 $a^{2}+b^{2}=c^{2}$ 得 $3a^{2}=3$，$a^{2}=1$，$b^{2}=2$，方程为 $x^{2}-\\frac{y^{2}}{2}=1$，选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "双曲线的几何性质与渐近线",
+    "由性质求双曲线方程"
+   ],
+   "id": "mock-douyin14-math-4",
+   "no": "4",
+   "options": [
+    "A. $x^{2}-\\frac{y^{2}}{2}=1$",
+    "B. $\\frac{x^{2}}{2}-y^{2}=1$",
+    "C. $\\frac{x^{2}}{8}-\\frac{y^{2}}{4}=1$",
+    "D. $\\frac{x^{2}}{4}-\\frac{y^{2}}{8}=1$"
+   ],
+   "paperId": "mock-douyin14-math",
+   "province": "重庆",
+   "score": 5,
+   "source": "抖音第十四批C卷数学（重庆市2026高三一模数学试卷，截图序号14-19，试卷第1-6页共6页）",
+   "stem": "双曲线 $E:\\frac{x^{2}}{a^{2}}-\\frac{y^{2}}{b^{2}}=1(a>0,b>0)$ 的焦距为 $2\\sqrt{3}$，其一条渐近线方程为 $y=\\sqrt{2}x$，则双曲线 $E$ 的方程为（　）",
+   "subject": "数学",
+   "tags": [
+    "双曲线",
+    "渐近线"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "原回归直线过 $(\\bar{x},\\bar{y})=(0,\\bar{y})$，故 $\\bar{y}=2.8$。加入 $(-3,4)$ 后新样本中心为 $\\left(\\frac{-3}{6},\\frac{5\\times2.8+4}{6}\\right)=(-0.5,3)$，新回归方程为 $\\hat{y}-3=-2(x+0.5)$，即 $\\hat{y}=-2x+2$。$x=5$ 时估计值 $\\hat{y}=-8$，残差为 $-9-(-8)=-1$，选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "一元线性回归模型与经验回归方程",
+    "残差与决定系数 R²",
+    "利用回归方程进行预测"
+   ],
+   "id": "mock-douyin14-math-5",
+   "no": "5",
+   "options": [
+    "A. $-2$",
+    "B. $-1$",
+    "C. $1$",
+    "D. $2$"
+   ],
+   "paperId": "mock-douyin14-math",
+   "province": "重庆",
+   "score": 5,
+   "source": "抖音第十四批C卷数学（重庆市2026高三一模数学试卷，截图序号14-19，试卷第1-6页共6页）",
+   "stem": "已知变量 $x$ 和 $y$ 的成对样本数据 $(x_{i},y_{i})(i=1,2,3,4,5)$ 的经验回归方程为 $\\hat{y}=-x+2.8$，且 $\\bar{x}=0$，当增加1个样本数据 $(-3,4)$ 后，重新得到的经验回归方程的斜率为 $-2$，则在新的经验回归方程的估计下，样本数据 $(5,-9)$ 所对应的残差为（　）",
+   "subject": "数学",
+   "tags": [
+    "经验回归方程",
+    "残差"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$a=\\log_{3}2$，$c=\\log_{3}9^{\\frac{1}{3}}=\\frac{2}{3}$。由 $2^{3}=8<9=3^{2}$ 得 $a<\\frac{2}{3}=c$；由 $5^{\\frac{2}{3}}<3$（两边立方得 $25<27$）得 $c=\\frac{2}{3}<\\log_{5}3=b$。故 $b>c>a$，选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "对数的概念与常用对数、自然对数",
+    "对数的运算性质",
+    "对数型函数比较大小"
+   ],
+   "id": "mock-douyin14-math-6",
+   "no": "6",
+   "options": [
+    "A. $c>b>a$",
+    "B. $c>a>b$",
+    "C. $b>a>c$",
+    "D. $b>c>a$"
+   ],
+   "paperId": "mock-douyin14-math",
+   "province": "重庆",
+   "score": 5,
+   "source": "抖音第十四批C卷数学（重庆市2026高三一模数学试卷，截图序号14-19，试卷第1-6页共6页）",
+   "stem": "已知 $3^{a}=2$，$5^{b}=3$，$c=\\log_{3}\\sqrt[3]{9}$，则 $a$，$b$，$c$ 的大小关系是（　）",
+   "subject": "数学",
+   "tags": [
+    "对数比较大小"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$f(x)=2\\sin\\left(2\\omega x+\\frac{\\pi}{6}\\right)+1$，最小正周期 $\\frac{2\\pi}{2\\omega}=\\frac{\\pi}{\\omega}=\\pi$，得 $\\omega=1$。$f(x)=0$ 即 $\\sin\\left(2x+\\frac{\\pi}{6}\\right)=-\\frac{1}{2}$，正零点为 $x=\\frac{\\pi}{2}+k\\pi$ 与 $x=\\frac{5\\pi}{6}+k\\pi$（$k=0,1,2,\\cdots$）。前12项即 $k=0$ 至 $k=5$ 的两组零点，和为 $\\sum_{k=0}^{5}\\left(\\frac{4\\pi}{3}+2k\\pi\\right)=8\\pi+30\\pi=38\\pi$，选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "半角与辅助角公式（a sin x + b cos x 的化简）",
+    "函数零点的概念",
+    "三角函数性质的综合应用（含参）"
+   ],
+   "id": "mock-douyin14-math-7",
+   "no": "7",
+   "options": [
+    "A. $38\\pi$",
+    "B. $60\\pi$",
+    "C. $72\\pi$",
+    "D. $76\\pi$"
+   ],
+   "paperId": "mock-douyin14-math",
+   "province": "重庆",
+   "score": 5,
+   "source": "抖音第十四批C卷数学（重庆市2026高三一模数学试卷，截图序号14-19，试卷第1-6页共6页）",
+   "stem": "已知函数 $f(x)=\\sqrt{3}\\sin(2\\omega x)+\\cos(2\\omega x)+1(\\omega>0)$ 的最小正周期为 $\\pi$，将 $f(x)$ 所有的正零点按从小到大的顺序排列得到数列 $\\{x_{n}\\}$，则数列 $\\{x_{n}\\}$ 的前12项的和为（　）",
+   "subject": "数学",
+   "tags": [
+    "辅助角公式",
+    "三角函数零点",
+    "数列求和"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "矩形中 $AB=4$，$AD=BC=2$。建系取 $A(0,0,0)$，$B(4,0,0)$，$C(4,2,0)$，$D(0,2,0)$。由 $E$ 到 $A$，$D$ 距离均为2、$F$ 到 $B$，$C$ 距离均为2，设 $E(x,1,z)$，$F(4+u,1,v)$，则 $x^{2}+z^{2}=3$，$u^{2}+v^{2}=3$。由 $EF\\parallel AB$ 且 $EF=2$ 得 $v=z$，$4+u-x=2$，结合 $u^{2}=x^{2}$ 解得 $x=1$，$u=-1$，$z^{2}=2$，即 $E(1,1,\\sqrt{2})$，$F(3,1,\\sqrt{2})$（取 $z>0$）。由对称性球心为 $(2,1,z_{0})$，由球心到 $A$，$E$ 距离相等：$5+z_{0}^{2}=1+(\\sqrt{2}-z_{0})^{2}$，解得 $z_{0}=-\\frac{1}{\\sqrt{2}}$，半径平方 $R^{2}=5+\\frac{1}{2}=\\frac{11}{2}$。球的表面积为 $4\\pi R^{2}=22\\pi$，选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "折叠问题",
+    "外接球与内切球问题",
+    "球的表面积与体积"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 220\" width=\"520\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polygon points=\"70,60 170,60 170,150 70,150\"/><polygon points=\"70,60 20,105 70,150\"/><polygon points=\"170,60 220,105 170,150\"/><polygon points=\"290,170 390,170 390,60 330,45 290,170\"/><line x1=\"330\" y1=\"45\" x2=\"430\" y2=\"45\"/><line x1=\"430\" y1=\"45\" x2=\"480\" y2=\"125\"/><line x1=\"480\" y1=\"125\" x2=\"390\" y2=\"170\"/><line x1=\"430\" y1=\"45\" x2=\"390\" y2=\"170\"/><line x1=\"330\" y1=\"45\" x2=\"345\" y2=\"125\" stroke-dasharray=\"5 4\"/><line x1=\"345\" y1=\"125\" x2=\"480\" y2=\"125\" stroke-dasharray=\"5 4\"/><line x1=\"290\" y1=\"170\" x2=\"345\" y2=\"125\" stroke-dasharray=\"5 4\"/></g><g font-size=\"16\" fill=\"black\"><text x=\"8\" y=\"108\">E</text><text x=\"62\" y=\"52\">D</text><text x=\"172\" y=\"52\">C</text><text x=\"62\" y=\"168\">A</text><text x=\"172\" y=\"168\">B</text><text x=\"224\" y=\"108\">F</text><text x=\"322\" y=\"38\">E</text><text x=\"432\" y=\"38\">F</text><text x=\"484\" y=\"128\">C</text><text x=\"332\" y=\"122\">D</text><text x=\"274\" y=\"176\">A</text><text x=\"392\" y=\"188\">B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 220\" width=\"520\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><polygon points=\"70,60 170,60 170,150 70,150\"/><polygon points=\"70,60 20,105 70,150\"/><polygon points=\"170,60 220,105 170,150\"/><polygon points=\"290,170 390,170 390,60 330,45 290,170\"/><line x1=\"330\" y1=\"45\" x2=\"430\" y2=\"45\"/><line x1=\"430\" y1=\"45\" x2=\"480\" y2=\"125\"/><line x1=\"480\" y1=\"125\" x2=\"390\" y2=\"170\"/><line x1=\"430\" y1=\"45\" x2=\"390\" y2=\"170\"/><line x1=\"330\" y1=\"45\" x2=\"345\" y2=\"125\" stroke-dasharray=\"5 4\"/><line x1=\"345\" y1=\"125\" x2=\"480\" y2=\"125\" stroke-dasharray=\"5 4\"/><line x1=\"290\" y1=\"170\" x2=\"345\" y2=\"125\" stroke-dasharray=\"5 4\"/></g><g font-size=\"16\" fill=\"black\"><text x=\"8\" y=\"108\">E</text><text x=\"62\" y=\"52\">D</text><text x=\"172\" y=\"52\">C</text><text x=\"62\" y=\"168\">A</text><text x=\"172\" y=\"168\">B</text><text x=\"224\" y=\"108\">F</text><text x=\"322\" y=\"38\">E</text><text x=\"432\" y=\"38\">F</text><text x=\"484\" y=\"128\">C</text><text x=\"332\" y=\"122\">D</text><text x=\"274\" y=\"176\">A</text><text x=\"392\" y=\"188\">B</text></g></svg>",
+   "id": "mock-douyin14-math-8",
+   "no": "8",
+   "options": [
+    "A. $11\\pi$",
+    "B. $22\\pi$",
+    "C. $44\\pi$",
+    "D. $121\\pi$"
+   ],
+   "paperId": "mock-douyin14-math",
+   "province": "重庆",
+   "score": 5,
+   "source": "抖音第十四批C卷数学（重庆市2026高三一模数学试卷，截图序号14-19，试卷第1-6页共6页）",
+   "stem": "如图左，是由一个四边形和两个三角形构成的平面图形，已知四边形 $ABCD$ 为矩形，$\\triangle ADE$ 和 $\\triangle BCF$ 都是边长为2的等边三角形，将 $\\triangle ADE$ 和 $\\triangle BCF$ 分别沿直线 $AD$ 和 $BC$ 折起，连接 $EF$，得到几何体 $ABCDEF$，如图右，在这个几何体中，$EF\\parallel AB$，$AB=2EF=4$，若几何体 $ABCDEF$ 顶点都在球 $O$ 的球面上，则球 $O$ 的表面积为（　）",
+   "subject": "数学",
+   "tags": [
+    "折叠",
+    "外接球"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "椭圆中 $a^{2}=8$，$b^{2}=4$，$c^{2}=4$，离心率 $e=\\frac{c}{a}=\\frac{\\sqrt{2}}{2}$，A错误。$|PF_{1}|+|PF_{2}|=2a=4\\sqrt{2}$，$|F_{1}F_{2}|=4$，在 $\\triangle F_{1}PF_{2}$ 中由余弦定理 $16=|PF_{1}|^{2}+|PF_{2}|^{2}-|PF_{1}|\\cdot|PF_{2}|=(|PF_{1}|+|PF_{2}|)^{2}-3|PF_{1}|\\cdot|PF_{2}|=32-3|PF_{1}|\\cdot|PF_{2}|$，得 $|PF_{1}|\\cdot|PF_{2}|=\\frac{16}{3}$，B正确。四边形 $PF_{1}QF_{2}$ 为平行四边形，由对角线平方和关系 $|PQ|^{2}+|F_{1}F_{2}|^{2}=2(|PF_{1}|^{2}+|PF_{2}|^{2})=2\\left(32-\\frac{32}{3}\\right)=\\frac{128}{3}$，得 $|PQ|^{2}=\\frac{80}{3}$，$|PQ|=\\frac{4\\sqrt{15}}{3}$，D正确。设 $P(x,y)$，则 $x^{2}+y^{2}=|OP|^{2}=\\frac{20}{3}$，与椭圆方程联立得 $x^{2}=\\frac{16}{3}$，$y^{2}=\\frac{4}{3}$，直线 $PQ$ 斜率的绝对值为 $\\left|\\frac{y}{x}\\right|=\\frac{1}{2}$，C错误。选BD。",
+   "answer": "BD",
+   "checkpointTags": [
+    "椭圆的几何性质（范围、对称、顶点、离心率）",
+    "椭圆的焦点三角形",
+    "余弦定理及其推论"
+   ],
+   "id": "mock-douyin14-math-9",
+   "no": "9",
+   "options": [
+    "A. 椭圆 $C$ 的离心率为 $\\frac{1}{2}$",
+    "B. $|PF_{1}|\\cdot|PF_{2}|=\\frac{16}{3}$",
+    "C. 直线 $PQ$ 的斜率为2",
+    "D. $|PQ|=\\frac{4\\sqrt{15}}{3}$"
+   ],
+   "paperId": "mock-douyin14-math",
+   "province": "重庆",
+   "score": 6,
+   "source": "抖音第十四批C卷数学（重庆市2026高三一模数学试卷，截图序号14-19，试卷第1-6页共6页）",
+   "stem": "已知 $F_{1}$，$F_{2}$ 分别为椭圆 $C:\\frac{x^{2}}{8}+\\frac{y^{2}}{4}=1$ 的左、右焦点，$P$ 为椭圆 $C$ 上一点，$\\angle F_{1}PF_{2}=60^{\\circ}$，点 $P$ 关于原点 $O$ 的对称点为 $Q$，则（　）",
+   "subject": "数学",
+   "tags": [
+    "椭圆焦点三角形",
+    "离心率"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "由正弦定理，$\\sqrt{3}\\sin A\\cos B+\\sin B\\sin A=\\sqrt{3}\\sin(A+B)=\\sqrt{3}\\sin A\\cos B+\\sqrt{3}\\cos A\\sin B$，化简得 $\\sin A=\\sqrt{3}\\cos A$，$\\tan A=\\sqrt{3}$，$A=\\frac{\\pi}{3}$，A正确。由余弦定理 $1=b^{2}+c^{2}-bc$，中线长 $|\\overrightarrow{AD}|^{2}=\\frac{2b^{2}+2c^{2}-a^{2}}{4}=\\frac{1+2bc}{4}$；由 $1=b^{2}+c^{2}-bc\\geqslant bc$ 得 $bc\\leqslant1$，故 $|\\overrightarrow{AD}|\\leqslant\\frac{\\sqrt{3}}{2}$，$b=c=1$ 时取等，B正确。$(b+c)^{2}=b^{2}+c^{2}+2bc=1+3bc\\leqslant4$，且 $b+c>a=1$，周长范围为 $(2,3]$，C错误。由正弦定理 $b=\\frac{2}{\\sqrt{3}}\\sin B$，$C=\\frac{2\\pi}{3}-B$，$\\overrightarrow{CA}\\cdot\\overrightarrow{CB}=b\\cos C=\\frac{1}{2}-\\frac{1}{2\\sqrt{3}}\\sin2B-\\frac{1}{2}\\cos2B$，其最大值为 $\\frac{1}{2}+\\sqrt{\\frac{1}{12}+\\frac{1}{4}}=\\frac{1}{2}+\\frac{\\sqrt{3}}{3}$，D正确。选ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "正弦定理",
+    "边角互化与齐次式处理",
+    "解三角形中的范围与最值问题",
+    "数量积的运算律与夹角、模的计算"
+   ],
+   "id": "mock-douyin14-math-10",
+   "no": "10",
+   "options": [
+    "A. $A=\\frac{\\pi}{3}$",
+    "B. $|\\overrightarrow{AD}|$ 的最大值为 $\\frac{\\sqrt{3}}{2}$",
+    "C. $\\triangle ABC$ 的周长的取值范围是 $(2,\\sqrt{3}+1]$",
+    "D. $\\overrightarrow{CA}\\cdot\\overrightarrow{CB}$ 的最大值为 $\\frac{1}{2}+\\frac{\\sqrt{3}}{3}$"
+   ],
+   "paperId": "mock-douyin14-math",
+   "province": "重庆",
+   "score": 6,
+   "source": "抖音第十四批C卷数学（重庆市2026高三一模数学试卷，截图序号14-19，试卷第1-6页共6页）",
+   "stem": "在 $\\triangle ABC$ 中，角 $A,B,C$ 所对的边分别为 $a,b,c$，且 $\\sqrt{3}a\\cos B+b\\sin A=\\sqrt{3}c$，$a=1$，$D$ 为 $BC$ 的中点，则（　）",
+   "subject": "数学",
+   "tags": [
+    "解三角形",
+    "中线最值",
+    "数量积最值"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$g'(x)=\\frac{1}{x}+1>0$（$x>0$），$g$ 单调递增且值域为 $\\mathbf{R}$，存在唯一零点，A正确。$f'(x)=\\mathrm{e}^{x}(x+1)$，$f$ 在 $(-\\infty,-1)$ 上递减、$(-1,+\\infty)$ 上递增，最小值 $f(-1)=-\\mathrm{e}^{-1}$，且 $x\\to-\\infty$ 时 $f(x)\\to0^{-}$。方程 $f(x)=m$ 有唯一解当且仅当 $m\\geqslant0$ 或 $m=-\\mathrm{e}^{-1}$，B错误。令 $u=x+\\ln x$，则 $f(x)=\\mathrm{e}^{u}$，$g(x)=u+1$，由 $\\mathrm{e}^{u}\\geqslant u+1$ 且等号仅在 $u=0$ 时成立，$f(x)=g(x)$ 等价于 $x+\\ln x=0$；函数 $x+\\ln x$ 在 $(0,+\\infty)$ 上单调递增且值域为 $\\mathbf{R}$，故存在唯一 $x_{0}$，C正确。直线 $y=k\\left(x-\\frac{1}{2}\\right)$ 过点 $\\left(\\frac{1}{2},0\\right)$；过该点作曲线 $y=x\\mathrm{e}^{x}$ 的切线，设切点横坐标为 $t$，由 $t\\mathrm{e}^{t}+\\mathrm{e}^{t}(t+1)\\left(\\frac{1}{2}-t\\right)=0$ 得 $t=1$ 或 $t=-\\frac{1}{2}$，切线斜率分别为 $2\\mathrm{e}$ 与 $\\left(\\frac{1}{2}\\right)\\mathrm{e}^{-\\frac{1}{2}}$。直线恒在曲线下方当且仅当斜率介于两条切线斜率之间，即 $k\\in\\left[\\left(\\frac{1}{2}\\right)\\mathrm{e}^{-\\frac{1}{2}},2\\mathrm{e}\\right]$，D正确。选ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "利用导数研究函数的零点与方程的根",
+    "导数与单调性的关系",
+    "恒成立与能成立问题的导数处理初步",
+    "切线问题（在点处、过点、公切线）"
+   ],
+   "id": "mock-douyin14-math-11",
+   "no": "11",
+   "options": [
+    "A. 函数 $g(x)$ 存在唯一零点",
+    "B. 若方程 $f(x)-m=0$ 在 $\\mathbf{R}$ 上有唯一解，则实数 $m$ 的取值范围是 $[0,+\\infty)$",
+    "C. 存在唯一 $x_{0}\\in(0,+\\infty)$，使得 $f(x_{0})=g(x_{0})$",
+    "D. 关于 $x$ 的不等式 $f(x)\\geqslant k\\left(x-\\frac{1}{2}\\right)$ 在 $\\mathbf{R}$ 上恒成立，则实数 $k$ 的取值范围是 $\\left[\\left(\\frac{1}{2}\\right)\\mathrm{e}^{-\\frac{1}{2}},2\\mathrm{e}\\right]$"
+   ],
+   "paperId": "mock-douyin14-math",
+   "province": "重庆",
+   "score": 6,
+   "source": "抖音第十四批C卷数学（重庆市2026高三一模数学试卷，截图序号14-19，试卷第1-6页共6页）",
+   "stem": "已知函数 $f(x)=x\\mathrm{e}^{x}$，$g(x)=\\ln x+x+1$，则（　）",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "零点",
+    "切线恒成立",
+    "切线放缩"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "由奇函数性质 $f(-4)=-f(4)=-(4^{3}+\\sqrt{4})=-(64+2)=-66$。",
+   "answer": "$-66$",
+   "checkpointTags": [
+    "奇偶性的概念与图像特征",
+    "奇偶性的判断与证明"
+   ],
+   "id": "mock-douyin14-math-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-douyin14-math",
+   "province": "重庆",
+   "score": 5,
+   "source": "抖音第十四批C卷数学（重庆市2026高三一模数学试卷，截图序号14-19，试卷第1-6页共6页）",
+   "stem": "已知函数 $f(x)$ 是定义在 $\\mathbf{R}$ 上的奇函数，当 $x>0$ 时，$f(x)=x^{3}+\\sqrt{x}$，则 $f(-4)=$____。",
+   "subject": "数学",
+   "tags": [
+    "奇函数"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\tan\\left(\\alpha+\\frac{\\pi}{4}\\right)=\\frac{\\tan\\alpha+1}{1-\\tan\\alpha}=-\\frac{1}{7}$，解得 $\\tan\\alpha=-\\frac{4}{3}$。$\\cos2\\alpha=\\frac{1-\\tan^{2}\\alpha}{1+\\tan^{2}\\alpha}=\\frac{1-\\frac{16}{9}}{1+\\frac{16}{9}}=-\\frac{7}{25}$。",
+   "answer": "$-\\frac{7}{25}$",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "二倍角公式及其变形",
+    "弦的齐次式求值（弦化切）"
+   ],
+   "id": "mock-douyin14-math-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin14-math",
+   "province": "重庆",
+   "score": 5,
+   "source": "抖音第十四批C卷数学（重庆市2026高三一模数学试卷，截图序号14-19，试卷第1-6页共6页）",
+   "stem": "已知 $\\tan\\left(\\alpha+\\frac{\\pi}{4}\\right)=-\\frac{1}{7}$，则 $\\cos2\\alpha=$____。",
+   "subject": "数学",
+   "tags": [
+    "两角和正切",
+    "二倍角"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "第2次取到红球分两种情形：第一次红、第二次红的概率为 $\\frac{4}{10}\\times\\frac{6}{12}=\\frac{1}{5}$；第一次白、第二次红的概率为 $\\frac{6}{10}\\times\\frac{4}{12}=\\frac{1}{5}$。故所求概率为 $\\frac{2}{5}$。在第2次取到红球的前提下，两种情形等可能：前者盒中有6红6白，第3次取到白球概率为 $\\frac{6}{14}=\\frac{3}{7}$；后者盒中有4红8白，概率为 $\\frac{8}{14}=\\frac{4}{7}$。由条件概率公式得 $\\frac{\\frac{1}{5}\\times\\frac{3}{7}+\\frac{1}{5}\\times\\frac{4}{7}}{\\frac{2}{5}}=\\frac{1}{2}$。",
+   "answer": "$\\frac{2}{5}$；$\\frac{1}{2}$",
+   "checkpointTags": [
+    "条件概率的概念与计算",
+    "全概率公式",
+    "古典概型的常见模型（摸球、骰子、抽取）"
+   ],
+   "id": "mock-douyin14-math-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-douyin14-math",
+   "province": "重庆",
+   "score": 5,
+   "source": "抖音第十四批C卷数学（重庆市2026高三一模数学试卷，截图序号14-19，试卷第1-6页共6页）",
+   "stem": "盒子中有4个红球，6个白球，从盒中每次取1个球，取出后将原球放回，再加入2个同色球，所有的球除颜色外其它均相同，则第2次取到红球的概率为____；在第2次取到红球的前提下，第3次取到白球的概率为____。",
+   "subject": "数学",
+   "tags": [
+    "全概率",
+    "条件概率",
+    "摸球模型"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）设公比为 $q$。由 $a_{2}=a_{1}q=9$，$9a_{1}+a_{3}=9a_{1}+a_{1}q^{2}=54$，两式相除整理得 $q^{2}-6q+9=0$，解得 $q=3$，进而 $a_{1}=3$。故 $a_{n}=3\\cdot3^{n-1}=3^{n}$，$S_{n}=\\frac{3(3^{n}-1)}{3-1}=\\frac{3^{n+1}-3}{2}$。（2）$b_{n}=\\log_{9}3^{n}=\\frac{n}{2}$，于是 $\\frac{1}{b_{n}b_{n+1}}=\\frac{4}{n(n+1)}=4\\left(\\frac{1}{n}-\\frac{1}{n+1}\\right)$。求和得左端 $=4\\left(1-\\frac{1}{n+1}\\right)<4$，得证。",
+   "answer": "（1）$a_{n}=3^{n}$，$S_{n}=\\frac{3^{n+1}-3}{2}$；（2）见解析",
+   "checkpointTags": [
+    "等比数列的定义与通项公式",
+    "等比数列的前 n 项和公式",
+    "裂项相消法",
+    "数列与不等式（放缩证明）"
+   ],
+   "id": "mock-douyin14-math-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin14-math",
+   "province": "重庆",
+   "score": 13,
+   "source": "抖音第十四批C卷数学（重庆市2026高三一模数学试卷，截图序号14-19，试卷第1-6页共6页）",
+   "stem": "设等比数列 $\\{a_{n}\\}$ 的前 $n$ 项和为 $S_{n}$，已知 $a_{2}=9$，$9a_{1}+a_{3}=54$。（1）求 $a_{n}$ 和 $S_{n}$；（2）设 $b_{n}=\\log_{9}a_{n}$，证明：$\\frac{1}{b_{1}b_{2}}+\\frac{1}{b_{2}b_{3}}+\\cdots+\\frac{1}{b_{n}b_{n+1}}<4$。",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "裂项相消"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\triangle PAD$ 为边长4的等边三角形，平面 $PAD\\perp$ 底面 $ABCD$，故 $P$ 在底面上的射影为 $AD$ 的中点。建系取 $A(0,0,0)$，$D(4,0,0)$，$B(0,2,0)$，$C(2,2,0)$，$P(2,0,2\\sqrt{3})$，则 $E$ 为 $PD$ 中点，$E(3,0,\\sqrt{3})$。（1）$\\overrightarrow{CE}=(1,-2,\\sqrt{3})$。设平面 $PAB$ 的法向量为 $\\boldsymbol{n}=(x,y,z)$，由 $\\boldsymbol{n}\\cdot\\overrightarrow{AB}=0$，$\\boldsymbol{n}\\cdot\\overrightarrow{AP}=0$，即 $2y=0$，$2x+2\\sqrt{3}z=0$，取 $\\boldsymbol{n}=(\\sqrt{3},0,-1)$。$\\overrightarrow{CE}\\cdot\\boldsymbol{n}=\\sqrt{3}-\\sqrt{3}=0$，且 $C$ 不在平面 $PAB$ 内，故 $CE\\parallel$ 平面 $PAB$。（2）设平面 $ACE$ 的法向量为 $\\boldsymbol{m}=(x,y,z)$，由 $\\boldsymbol{m}\\cdot\\overrightarrow{AC}=0$，$\\boldsymbol{m}\\cdot\\overrightarrow{AE}=0$，即 $2x+2y=0$，$3x+\\sqrt{3}z=0$，取 $\\boldsymbol{m}=(1,-1,-\\sqrt{3})$。两平面所成二面角的余弦值为 $\\frac{|\\boldsymbol{m}\\cdot\\boldsymbol{n}|}{|\\boldsymbol{m}||\\boldsymbol{n}|}=\\frac{2\\sqrt{3}}{\\sqrt{5}\\times2}=\\frac{\\sqrt{15}}{5}$，故其正弦值为 $\\sqrt{1-\\frac{3}{5}}=\\frac{\\sqrt{10}}{5}$。",
+   "answer": "（1）见解析；（2）$\\frac{\\sqrt{10}}{5}$",
+   "checkpointTags": [
+    "直线与平面平行的判定定理",
+    "二面角的向量求法",
+    "法向量的求法",
+    "平面与平面垂直的判定与性质"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" width=\"360\" height=\"280\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"45\" y1=\"235\" x2=\"130\" y2=\"235\"/><line x1=\"130\" y1=\"235\" x2=\"300\" y2=\"195\"/><line x1=\"300\" y1=\"195\" x2=\"205\" y2=\"45\"/><line x1=\"205\" y1=\"45\" x2=\"45\" y2=\"235\"/><line x1=\"205\" y1=\"45\" x2=\"130\" y2=\"235\"/><line x1=\"252\" y1=\"120\" x2=\"130\" y2=\"235\"/><line x1=\"205\" y1=\"45\" x2=\"125\" y2=\"180\" stroke-dasharray=\"5 4\"/><line x1=\"125\" y1=\"180\" x2=\"300\" y2=\"195\" stroke-dasharray=\"5 4\"/><line x1=\"125\" y1=\"180\" x2=\"130\" y2=\"235\" stroke-dasharray=\"5 4\"/><line x1=\"125\" y1=\"180\" x2=\"252\" y2=\"120\" stroke-dasharray=\"5 4\"/><line x1=\"45\" y1=\"235\" x2=\"125\" y2=\"180\" stroke-dasharray=\"5 4\"/></g><g font-size=\"16\" fill=\"black\"><text x=\"200\" y=\"38\">P</text><text x=\"256\" y=\"118\">E</text><text x=\"304\" y=\"198\">D</text><text x=\"108\" y=\"182\">A</text><text x=\"30\" y=\"252\">B</text><text x=\"126\" y=\"254\">C</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" width=\"360\" height=\"280\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"45\" y1=\"235\" x2=\"130\" y2=\"235\"/><line x1=\"130\" y1=\"235\" x2=\"300\" y2=\"195\"/><line x1=\"300\" y1=\"195\" x2=\"205\" y2=\"45\"/><line x1=\"205\" y1=\"45\" x2=\"45\" y2=\"235\"/><line x1=\"205\" y1=\"45\" x2=\"130\" y2=\"235\"/><line x1=\"252\" y1=\"120\" x2=\"130\" y2=\"235\"/><line x1=\"205\" y1=\"45\" x2=\"125\" y2=\"180\" stroke-dasharray=\"5 4\"/><line x1=\"125\" y1=\"180\" x2=\"300\" y2=\"195\" stroke-dasharray=\"5 4\"/><line x1=\"125\" y1=\"180\" x2=\"130\" y2=\"235\" stroke-dasharray=\"5 4\"/><line x1=\"125\" y1=\"180\" x2=\"252\" y2=\"120\" stroke-dasharray=\"5 4\"/><line x1=\"45\" y1=\"235\" x2=\"125\" y2=\"180\" stroke-dasharray=\"5 4\"/></g><g font-size=\"16\" fill=\"black\"><text x=\"200\" y=\"38\">P</text><text x=\"256\" y=\"118\">E</text><text x=\"304\" y=\"198\">D</text><text x=\"108\" y=\"182\">A</text><text x=\"30\" y=\"252\">B</text><text x=\"126\" y=\"254\">C</text></g></svg>",
+   "id": "mock-douyin14-math-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-douyin14-math",
+   "province": "重庆",
+   "score": 15,
+   "source": "抖音第十四批C卷数学（重庆市2026高三一模数学试卷，截图序号14-19，试卷第1-6页共6页）",
+   "stem": "如图，在四棱锥 $P-ABCD$ 中，平面 $PAD\\perp$ 底面 $ABCD$，四边形 $ABCD$ 为直角梯形，$AB\\perp AD$，$BC\\parallel AD$，已知 $AD=PA=PD=2AB=2BC=4$，$E$ 为 $PD$ 的中点。（1）求证：$CE\\parallel$ 平面 $PAB$；（2）求平面 $ACE$ 与平面 $PAB$ 所成二面角的正弦值。",
+   "subject": "数学",
+   "tags": [
+    "线面平行",
+    "二面角",
+    "法向量"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$\\xi$ 可取0，1，2。$P(\\xi=0)=\\frac{\\mathrm{C}_{8}^{3}}{\\mathrm{C}_{10}^{3}}=\\frac{7}{15}$，$P(\\xi=1)=\\frac{\\mathrm{C}_{2}^{1}\\mathrm{C}_{8}^{2}}{\\mathrm{C}_{10}^{3}}=\\frac{7}{15}$，$P(\\xi=2)=\\frac{\\mathrm{C}_{2}^{2}\\mathrm{C}_{8}^{1}}{\\mathrm{C}_{10}^{3}}=\\frac{1}{15}$。分布列为：$\\xi=0$ 时概率 $\\frac{7}{15}$；$\\xi=1$ 时概率 $\\frac{7}{15}$；$\\xi=2$ 时概率 $\\frac{1}{15}$。数学期望 $E(\\xi)=0\\times\\frac{7}{15}+1\\times\\frac{7}{15}+2\\times\\frac{1}{15}=\\frac{3}{5}$。（2）用频率估计概率，零件为次品的概率为 $\\frac{3}{100}=0.03$。$P_{n}=\\mathrm{C}_{n}^{2}(0.03)^{2}(0.97)^{n-2}$。$\\frac{P_{n+1}}{P_{n}}=\\frac{n+1}{n-1}\\times0.97$，该比值大于1当且仅当 $0.97(n+1)>n-1$，即 $n<\\frac{197}{3}=65\\frac{2}{3}$。故 $P_{n}$ 随 $n$ 增大先递增到 $P_{66}$ 后递减，$P_{n}$ 取得最大值时 $n=66$。",
+   "answer": "（1）分布列见解析，$E(\\xi)=\\frac{3}{5}$；（2）$n=66$",
+   "checkpointTags": [
+    "超几何分布",
+    "离散型随机变量的均值（期望）",
+    "伯努利试验与二项分布",
+    "频率的稳定性与频率估计概率"
+   ],
+   "id": "mock-douyin14-math-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-douyin14-math",
+   "province": "重庆",
+   "score": 15,
+   "source": "抖音第十四批C卷数学（重庆市2026高三一模数学试卷，截图序号14-19，试卷第1-6页共6页）",
+   "stem": "某企业为了提高生产效率和产品质量，更新了机器设备，为了检验新机器生产零件的质量，该企业质检部门要对新机器生产的零件抽样检测。（1）在调试生产初期，质检部门抽检该机器生产的10个零件中有2个为次品，现从这10个零件中随机抽取3个零件，设抽取的零件为次品的个数为 $\\xi$，求 $\\xi$ 的分布列和数学期望；（2）在正式生产后，质检部门从新机器生产的一批零件中随机抽取100件进行检验，其中有3件为次品。用频率估计概率，现从新机器生产的这批零件中随机抽取 $n(n\\geqslant2)$ 个零件，记这 $n$ 个零件中恰有2件为次品的概率为 $P_{n}$，求 $P_{n}$ 取得最大值时 $n$ 的值。",
+   "subject": "数学",
+   "tags": [
+    "超几何分布",
+    "二项分布",
+    "分布列与期望"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$f(0)=1$，$f'(x)=\\mathrm{e}^{x}-ax$，$f'(0)=1$，切线方程为 $y=x+1$。（2）不等式等价于 $\\mathrm{e}^{x}>ax^{2}+x+1$（$x>0$）。当 $x>0$ 时 $\\mathrm{e}^{x}>1+x+\\frac{x^{2}}{2}$（可由构造函数求导或泰勒展开得到），故 $a\\leqslant\\frac{1}{2}$ 时不等式成立。若 $a>\\frac{1}{2}$，由 $\\lim\\limits_{x\\to0^{+}}\\frac{\\mathrm{e}^{x}-1-x}{x^{2}}=\\frac{1}{2}<a$，当 $x$ 足够小时 $\\mathrm{e}^{x}-1-x<ax^{2}$，不等式不成立。故 $a$ 的取值范围为 $\\left(-\\infty,\\frac{1}{2}\\right]$。（3）$g(x)=\\mathrm{e}^{x}-ax-b\\sin x$。设 $x_{0}>0$ 为 $g(x)$ 的零点，则 $\\mathrm{e}^{x_{0}}=ax_{0}+b\\sin x_{0}$。由柯西不等式，$\\mathrm{e}^{2x_{0}}=(ax_{0}+b\\sin x_{0})^{2}\\leqslant(a^{2}+b^{2})(x_{0}^{2}+\\sin^{2}x_{0})$，故 $a^{2}+b^{2}\\geqslant\\frac{\\mathrm{e}^{2x_{0}}}{x_{0}^{2}+\\sin^{2}x_{0}}$。由 $\\mathrm{e}^{x_{0}-1}\\geqslant x_{0}$ 得 $\\mathrm{e}^{2x_{0}}\\geqslant\\mathrm{e}^{2}x_{0}^{2}$；又 $x_{0}>0$ 时 $\\sin^{2}x_{0}<x_{0}^{2}$，故 $x_{0}^{2}+\\sin^{2}x_{0}<2x_{0}^{2}$。于是 $a^{2}+b^{2}>\\frac{\\mathrm{e}^{2}x_{0}^{2}}{2x_{0}^{2}}=\\frac{\\mathrm{e}^{2}}{2}$，得证。",
+   "answer": "（1）$y=x+1$；（2）$a\\leqslant\\frac{1}{2}$；（3）见解析",
+   "checkpointTags": [
+    "切线问题（在点处、过点、公切线）",
+    "恒成立与能成立问题的导数处理初步",
+    "构造函数证明不等式",
+    "利用导数研究函数的零点与方程的根"
+   ],
+   "id": "mock-douyin14-math-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-douyin14-math",
+   "province": "重庆",
+   "score": 17,
+   "source": "抖音第十四批C卷数学（重庆市2026高三一模数学试卷，截图序号14-19，试卷第1-6页共6页）",
+   "stem": "已知函数 $f(x)=\\mathrm{e}^{x}-\\frac{1}{2}ax^{2}$，$f'(x)$ 为 $f(x)$ 的导数。（1）求曲线 $y=f(x)$ 在点 $(0,f(0))$ 处的切线方程；（2）对 $\\forall x\\in(0,+\\infty)$，都有 $f(x)>\\frac{1}{2}ax^{2}+x+1$，求 $a$ 的取值范围；（3）设 $g(x)=f'(x)-b\\sin x$，若 $g(x)$ 在 $(0,+\\infty)$ 上有零点，求证：$a^{2}+b^{2}>\\frac{\\mathrm{e}^{2}}{2}$。",
+   "subject": "数学",
+   "tags": [
+    "导数切线",
+    "恒成立求参",
+    "零点",
+    "柯西不等式放缩",
+    "隐零点"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$F\\left(\\frac{p}{2},0\\right)$。圆 $M$ 与 $x$ 轴相切于 $F$ 且半径为 $r$，故圆心为 $\\left(\\frac{p}{2},r\\right)$ 或 $\\left(\\frac{p}{2},-r\\right)$，圆心与 $A$ 在 $x$ 轴同侧。$A$ 在抛物线上，$y_{0}^{2}=2px_{0}$；$A$ 在圆上，$\\left(x_{0}-\\frac{p}{2}\\right)^{2}+(|y_{0}|-r)^{2}=r^{2}$，展开并代入 $y_{0}^{2}=2px_{0}$ 得 $\\left(x_{0}+\\frac{p}{2}\\right)^{2}=2r|y_{0}|$。$x_{0}>0$（$x_{0}=0$ 时左端为 $\\frac{p^{2}}{4}\\ne0$），$|y_{0}|=\\sqrt{2px_{0}}$，故 $r=\\frac{\\left(x_{0}+\\frac{p}{2}\\right)^{2}}{2\\sqrt{2px_{0}}}$。（2）（i）公共点唯一，意味着函数 $r(x_{0})=\\frac{\\left(x_{0}+\\frac{p}{2}\\right)^{2}}{2\\sqrt{2px_{0}}}$ 在 $x_{0}>0$ 上取最小值（$r$ 更小时无公共点，$r$ 更大时有两个公共点）。令 $u=x_{0}$，对 $\\ln r$ 求导或由 $\\frac{2}{u+\\frac{p}{2}}-\\frac{1}{2u}=0$ 得最小值点 $u=\\frac{p}{6}$，最小值 $r=\\frac{\\left(\\frac{2p}{3}\\right)^{2}}{2\\sqrt{\\frac{p^{2}}{3}}}=\\frac{2\\sqrt{3}}{9}p$。由 $r=\\frac{4\\sqrt{3}}{3}$ 得 $p=6$，$C$ 的方程为 $y^{2}=12x$。（ii）此时 $x_{0}=1$，不妨取 $A(1,2\\sqrt{3})$（另一情形关于 $x$ 轴对称，比值相同），$F(3,0)$。直线 $AF$ 方程为 $y=-\\sqrt{3}(x-3)$，与 $y^{2}=12x$ 联立得 $x^{2}-10x+9=0$，另一交点 $B(9,-6\\sqrt{3})$。设 $P(-3,t)$。由定比分点坐标，直线 $PA$ 与 $y$ 轴交点 $G$ 的纵坐标为 $t+\\frac{3}{4}(2\\sqrt{3}-t)=\\frac{t}{4}+\\frac{3\\sqrt{3}}{2}$；直线 $PF$ 与 $y$ 轴交点 $H$ 的纵坐标为 $\\frac{t}{2}$；直线 $PB$ 与 $y$ 轴交点 $I$ 的纵坐标为 $t+\\frac{1}{4}(-6\\sqrt{3}-t)=\\frac{3t}{4}-\\frac{3\\sqrt{3}}{2}$。故 $|GH|=\\left|\\frac{t}{4}-\\frac{3\\sqrt{3}}{2}\\right|$，$|GI|=\\left|\\frac{t}{2}-3\\sqrt{3}\\right|=2|GH|$，在比值有定义时 $\\frac{|GH|}{|GI|}=\\frac{1}{2}$。",
+   "answer": "（1）$r=\\frac{\\left(x_{0}+\\frac{p}{2}\\right)^{2}}{2\\sqrt{2px_{0}}}$（$x_{0}>0$）；（2）（i）$y^{2}=12x$；（ii）$\\frac{1}{2}$",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "焦点弦与焦半径公式",
+    "直线与抛物线的位置关系初步",
+    "直线与圆的位置关系判断"
+   ],
+   "id": "mock-douyin14-math-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-douyin14-math",
+   "province": "重庆",
+   "score": 17,
+   "source": "抖音第十四批C卷数学（重庆市2026高三一模数学试卷，截图序号14-19，试卷第1-6页共6页）",
+   "stem": "已知抛物线 $C:y^{2}=2px(p>0)$ 的焦点为 $F$，半径为 $r$ 的圆 $M$ 与 $x$ 轴相切于点 $F$，圆 $M$ 与抛物线 $C$ 的一个公共点记为 $A$。（1）设 $A(x_{0},y_{0})$，试建立 $r$ 关于 $x_{0}$ 的函数关系式（用含 $p$ 的式子表示）；（2）若 $A$ 是唯一的公共点，且 $r=\\frac{4\\sqrt{3}}{3}$。（i）求 $C$ 的方程；（ii）$P$ 为直线 $x=-3$ 上的动点，直线 $AF$ 与抛物线 $C$ 的另一个交点为 $B$，直线 $PA,PF,PB$ 与 $y$ 轴的交点分别为 $G,H,I$，求 $\\frac{|GH|}{|GI|}$ 的值。",
+   "subject": "数学",
+   "tags": [
+    "抛物线",
+    "圆与抛物线公共点",
+    "焦点弦",
+    "定值"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

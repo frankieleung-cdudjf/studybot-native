@@ -1,0 +1,329 @@
+{
+ "answerNote": "抖音14批A卷：2025年合肥市高三第一次教学质量检测·物理（考试时间75分钟，满分100分；单选8题×4分、多选2题×5分、实验题与计算题共58分，计算题3小题共42分）。源图辨认：pages2/*.jpg中1440x2038完整页共3页，为本卷第2页（题3-7题干）、第3页（题7选项-10）、第5页（题12后半-13）；第1页（题1-2）仅见crop裁切图（右缘被裁），第4页（题11及题12前半）、第6页（题14-15）缺失，无参考答案页，全部自解并逐题独立复算。入库10题（单选1、3、4、5、6、7、8，多选9、10，计算13），入库分值合计50分。本次以完整页核对原入库7题并修正误补：题3改为原文“标志着我国航天事业……将该组合体绕地球的运行视为匀速圆周运动”并补空间站绕地球图；题6补“导轨处于匀强磁场中”及“被释放后保持/也能保持静止”；题7补“光滑圆柱C”与“B始终保持静止”；题8补“硬质细导线”“两线圈中大圆环半径均为小圆环的3倍”（小环内外位置见figureSvg标注）；题9明确四电荷为图中A、B、G、H并重绘正方体；题13改为原文“汽车仍将前进一段距离”“晴天汽车在干燥的路面上”；题1与crop第1页可见文字及选项一致，未改。新增题4（平抛，答案C）、题5（波形图与振动图像，答案B）、题10（滑块—木板，答案AD，D选项原文为“整个过程系统因摩擦产生的内能为4.0J”），均逐题复算并配figureSvg，checkpointTags逐字命中review-catalog，bad=0。跳过5题明示如下，不编造：第2题在第1页，完整页未发现，crop图中无人机v-t图像被裁（仅见无人机照片与选项），数据不全；第11题在缺失的第4页；第12题器材清单与前半在缺失的第4页（第5页仅见后半），整题不全；第14、15题在缺失的第6页。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin14-phys-hefei",
+  "province": "安徽合肥",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "小球在最低点右侧摆动时，细线拉力的水平分量向左，小车被压向墙壁而静止，拉力对小球不做功，只有重力做功，故小球从释放至第一次摆到最低点机械能守恒，C正确。小球摆过最低点后拉力水平分量向右，小车将离开墙壁，A错误；离开后小球与小车间相互作用使小车速度变化，并非匀速，B错误；系统所受合外力不为零（重力与支持力一般不平衡），总动量不守恒（仅水平方向动量守恒），D错误。无原答案，独立复算。",
+   "answer": "C",
+   "checkpointTags": [
+    "机械能守恒的条件判断（只有重力或弹力做功）",
+    "系统（连接体、弹簧）的机械能守恒",
+    "动量守恒的条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><line x1=\"40\" y1=\"30\" x2=\"40\" y2=\"170\"/><path d=\"M40 40 L28 30 M40 70 L28 60 M40 100 L28 90 M40 130 L28 120\"/><rect x=\"40\" y=\"130\" width=\"170\" height=\"40\"/><line x1=\"40\" y1=\"170\" x2=\"330\" y2=\"170\"/><line x1=\"125\" y1=\"130\" x2=\"125\" y2=\"55\"/><line x1=\"125\" y1=\"55\" x2=\"185\" y2=\"105\"/><circle cx=\"192\" cy=\"112\" r=\"10\" fill=\"white\"/><text x=\"125\" y=\"45\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">竖直杆</text><text x=\"215\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">小球</text><text x=\"110\" y=\"155\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">小车</text><text x=\"55\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">墙壁</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><line x1=\"40\" y1=\"30\" x2=\"40\" y2=\"170\"/><path d=\"M40 40 L28 30 M40 70 L28 60 M40 100 L28 90 M40 130 L28 120\"/><rect x=\"40\" y=\"130\" width=\"170\" height=\"40\"/><line x1=\"40\" y1=\"170\" x2=\"330\" y2=\"170\"/><line x1=\"125\" y1=\"130\" x2=\"125\" y2=\"55\"/><line x1=\"125\" y1=\"55\" x2=\"185\" y2=\"105\"/><circle cx=\"192\" cy=\"112\" r=\"10\" fill=\"white\"/><text x=\"125\" y=\"45\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">竖直杆</text><text x=\"215\" y=\"115\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">小球</text><text x=\"110\" y=\"155\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">小车</text><text x=\"55\" y=\"25\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">墙壁</text></g></svg>",
+   "id": "mock-douyin14-phys-hefei-1",
+   "no": "1",
+   "options": [
+    "A. 小车始终保持静止",
+    "B. 车离开墙壁后做匀速运动",
+    "C. 小球从释放至第一次摆到最低点的过程机械能守恒",
+    "D. 小车离开墙壁后，小球与小车组成的系统动量守恒"
+   ],
+   "paperId": "mock-douyin14-phys-hefei",
+   "province": "安徽合肥",
+   "score": 4,
+   "source": "抖音14批A卷（2025年合肥市高三第一次教学质量检测·物理，pages2完整页第2、3、5页及crop第1页，无答案页）",
+   "stem": "如图所示，一辆小车静止在光滑水平地面上，小车左侧紧挨竖直墙壁，小球用细线悬挂在固定于小车的竖直杆上，将小球向右拉开一小角度并由静止释放，下列说法正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "单摆",
+    "机械能守恒",
+    "动量守恒条件"
+   ],
+   "type": "single_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "由万有引力提供向心力$\\frac{GMm}{r^{2}}=m\\frac{v^{2}}{r}$得$M=\\frac{v^{2}r}{G}$，已知线速度$v$和绕地半径$r$可求地球质量$M$，C正确。组合体质量在方程中约去，A、B不能求$M$；角速度与周期满足$\\omega=\\frac{2\\pi}{T}$，二者只给出一个独立量且缺半径，D不能。无原答案，独立复算。",
+   "answer": "C",
+   "checkpointTags": [
+    "万有引力定律的内容与公式",
+    "人造卫星的轨道与运行参量",
+    "卫星与天体的综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><circle cx=\"180\" cy=\"100\" r=\"78\" stroke-dasharray=\"6 5\"/><circle cx=\"180\" cy=\"100\" r=\"38\" fill=\"#ddd\"/><circle cx=\"180\" cy=\"22\" r=\"6\" fill=\"black\"/><text x=\"180\" y=\"48\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">空间站</text><text x=\"180\" y=\"108\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">地球</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><circle cx=\"180\" cy=\"100\" r=\"78\" stroke-dasharray=\"6 5\"/><circle cx=\"180\" cy=\"100\" r=\"38\" fill=\"#ddd\"/><circle cx=\"180\" cy=\"22\" r=\"6\" fill=\"black\"/><text x=\"180\" y=\"48\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">空间站</text><text x=\"180\" y=\"108\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">地球</text></g></svg>",
+   "id": "mock-douyin14-phys-hefei-3",
+   "no": "3",
+   "options": [
+    "A. 组合体的质量和绕地半径",
+    "B. 组合体的质量和绕地周期",
+    "C. 组合体的绕地线速度和绕地半径",
+    "D. 组合体的绕地角速度和绕地周期"
+   ],
+   "paperId": "mock-douyin14-phys-hefei",
+   "province": "安徽合肥",
+   "score": 4,
+   "source": "抖音14批A卷（2025年合肥市高三第一次教学质量检测·物理，pages2完整页第2、3、5页及crop第1页，无答案页）",
+   "stem": "2024年10月30日，神舟十九号载人飞船成功实现了与天和核心舱前向端口的对接，标志着我国航天事业又取得进一步突破。对接后的飞船与空间站形成一个新的组合体，将该组合体绕地球的运行视为匀速圆周运动。已知万有引力常量$G$，根据下列物理量能计算出地球质量的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "万有引力",
+    "匀速圆周运动",
+    "天体质量"
+   ],
+   "type": "single_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "球做平抛运动。下落高度$h=45\\ \\mathrm{cm}=0.45\\ \\mathrm{m}$，由$v_{y}^{2}=2gh$得到达$B$处时竖直分速度$v_{y}=\\sqrt{2\\times10\\times0.45}\\ \\mathrm{m/s}=3\\ \\mathrm{m/s}$，水平分速度$v_{x}=4\\ \\mathrm{m/s}$不变。设球速度方向与水平方向夹角为$\\theta$，则$\\tan\\theta=\\frac{v_{y}}{v_{x}}=\\frac{3}{4}$，$\\theta=37^{\\circ}$。球垂直击中球拍，球拍面与球速度方向垂直，故球拍与水平方向的夹角为$90^{\\circ}-37^{\\circ}=53^{\\circ}$，选C。无原答案，独立复算。",
+   "answer": "C",
+   "checkpointTags": [
+    "平抛的速度规律与速度偏角、位移偏角",
+    "平抛运动的特点与分解方法",
+    "平抛运动的综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><line x1=\"70\" y1=\"30\" x2=\"70\" y2=\"95\" stroke-width=\"4\"/><circle cx=\"82\" cy=\"62\" r=\"7\" fill=\"white\"/><path d=\"M89 62 Q190 62 272 138\" stroke-dasharray=\"6 5\"/><circle cx=\"280\" cy=\"145\" r=\"7\" fill=\"white\"/><line x1=\"262\" y1=\"168\" x2=\"300\" y2=\"122\" stroke-width=\"4\"/><line x1=\"230\" y1=\"145\" x2=\"330\" y2=\"145\" stroke-dasharray=\"4 4\"/><text x=\"42\" y=\"68\" fill=\"black\" stroke=\"none\">A</text><text x=\"288\" y=\"190\" fill=\"black\" stroke=\"none\">B</text><text x=\"130\" y=\"40\" fill=\"black\" stroke=\"none\">4m/s 水平击出</text><text x=\"130\" y=\"188\" fill=\"black\" stroke=\"none\">B比A低45cm</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><line x1=\"70\" y1=\"30\" x2=\"70\" y2=\"95\" stroke-width=\"4\"/><circle cx=\"82\" cy=\"62\" r=\"7\" fill=\"white\"/><path d=\"M89 62 Q190 62 272 138\" stroke-dasharray=\"6 5\"/><circle cx=\"280\" cy=\"145\" r=\"7\" fill=\"white\"/><line x1=\"262\" y1=\"168\" x2=\"300\" y2=\"122\" stroke-width=\"4\"/><line x1=\"230\" y1=\"145\" x2=\"330\" y2=\"145\" stroke-dasharray=\"4 4\"/><text x=\"42\" y=\"68\" fill=\"black\" stroke=\"none\">A</text><text x=\"288\" y=\"190\" fill=\"black\" stroke=\"none\">B</text><text x=\"130\" y=\"40\" fill=\"black\" stroke=\"none\">4m/s 水平击出</text><text x=\"130\" y=\"188\" fill=\"black\" stroke=\"none\">B比A低45cm</text></g></svg>",
+   "id": "mock-douyin14-phys-hefei-4",
+   "no": "4",
+   "options": [
+    "A. 37°",
+    "B. 45°",
+    "C. 53°",
+    "D. 60°"
+   ],
+   "paperId": "mock-douyin14-phys-hefei",
+   "province": "安徽合肥",
+   "score": 4,
+   "source": "抖音14批A卷（2025年合肥市高三第一次教学质量检测·物理，pages2完整页第2、3、5页及crop第1页，无答案页）",
+   "stem": "如图所示，甲乙两人进行击球训练，甲在$A$处将球以4m/s的速度水平击出，乙在比$A$处低45cm的$B$处将球击回，不计空气阻力，重力加速度取10m/s$^{2}$，若要使球垂直击中乙球拍，则乙接球时球拍与水平方向的夹角应为（　　）",
+   "subject": "物理",
+   "tags": [
+    "平抛运动",
+    "速度偏角",
+    "垂直击中"
+   ],
+   "type": "single_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "由图甲读出波长$\\lambda=8\\ \\mathrm{cm}$、振幅$A=10\\ \\mathrm{cm}$；由图乙读出质点$Q$的振动周期$T=2\\ \\mathrm{s}$，故波速$v=\\frac{\\lambda}{T}=\\frac{8}{2}\\ \\mathrm{cm/s}=4\\ \\mathrm{cm/s}$，B正确。图乙中$t=0$时$Q$经平衡位置沿$y$轴正方向运动，结合图甲中$Q$处波形斜率为负，由上下坡法知波沿$x$轴正方向传播，A错误。$t=3\\ \\mathrm{s}=1.5T$时$Q$经平衡位置沿$y$轴负方向运动，C错误。2~3s为半个周期，质点路程为$2A=20\\ \\mathrm{cm}$，D错误。无原答案，独立复算。",
+   "answer": "B",
+   "checkpointTags": [
+    "由波形图与振动图像互求信息",
+    "波长、频率与波速",
+    "传播方向与振动方向的判断：上下坡法",
+    "质点振动的路程与位移计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"14\"><line x1=\"55\" y1=\"140\" x2=\"55\" y2=\"35\"/><line x1=\"45\" y1=\"95\" x2=\"180\" y2=\"95\"/><path d=\"M55.0,95.0 L56.0,92.0 L56.9,89.1 L57.9,86.1 L58.8,83.3 L59.8,80.5 L60.7,77.7 L61.6,75.1 L62.6,72.7 L63.5,70.3 L64.5,68.1 L65.5,66.1 L66.4,64.3 L67.3,62.6 L68.3,61.1 L69.2,59.9 L70.2,58.9 L71.2,58.0 L72.1,57.5 L73.0,57.1 L74.0,57.0 L75.0,57.1 L75.9,57.5 L76.8,58.0 L77.8,58.9 L78.8,59.9 L79.7,61.1 L80.7,62.6 L81.6,64.3 L82.5,66.1 L83.5,68.1 L84.5,70.3 L85.4,72.7 L86.3,75.1 L87.3,77.7 L88.2,80.5 L89.2,83.3 L90.2,86.1 L91.1,89.1 L92.0,92.0 L93.0,95.0 L93.9,98.0 L94.9,100.9 L95.8,103.9 L96.8,106.7 L97.8,109.5 L98.7,112.3 L99.7,114.9 L100.6,117.3 L101.6,119.7 L102.5,121.9 L103.4,123.9 L104.4,125.7 L105.3,127.4 L106.3,128.9 L107.2,130.1 L108.2,131.1 L109.2,132.0 L110.1,132.5 L111.1,132.9 L112.0,133.0 L112.9,132.9 L113.9,132.5 L114.8,132.0 L115.8,131.1 L116.8,130.1 L117.7,128.9 L118.7,127.4 L119.6,125.7 L120.5,123.9 L121.5,121.9 L122.5,119.7 L123.4,117.3 L124.3,114.9 L125.3,112.3 L126.2,109.5 L127.2,106.7 L128.2,103.9 L129.1,100.9 L130.1,98.0 L131.0,95.0 L131.9,92.0 L132.9,89.1 L133.9,86.1 L134.8,83.3 L135.8,80.5 L136.7,77.7 L137.6,75.1 L138.6,72.7 L139.6,70.3 L140.5,68.1 L141.4,66.1 L142.4,64.3 L143.4,62.6 L144.3,61.1 L145.2,59.9 L146.2,58.9 L147.1,58.0 L148.1,57.5 L149.1,57.1 L150.0,57.0 L150.9,57.1 L151.9,57.5 L152.9,58.0 L153.8,58.9 L154.8,59.9 L155.7,61.1 L156.6,62.6 L157.6,64.3 L158.6,66.1 L159.5,68.1 L160.4,70.3 L161.4,72.7 L162.4,75.1 L163.3,77.7 L164.2,80.5 L165.2,83.3 L166.1,86.1 L167.1,89.1 L168.1,92.0 L169.0,95.0\"/><circle cx=\"93\" cy=\"95\" r=\"3\" fill=\"black\"/><text x=\"58\" y=\"32\" fill=\"black\" stroke=\"none\">y/cm</text><text x=\"28\" y=\"62\" fill=\"black\" stroke=\"none\">10</text><text x=\"18\" y=\"140\" fill=\"black\" stroke=\"none\">-10</text><text x=\"90\" y=\"112\" fill=\"black\" stroke=\"none\">4</text><text x=\"128\" y=\"112\" fill=\"black\" stroke=\"none\">8</text><text x=\"160\" y=\"112\" fill=\"black\" stroke=\"none\">12</text><text x=\"98\" y=\"86\" fill=\"black\" stroke=\"none\">Q</text><text x=\"168\" y=\"90\" fill=\"black\" stroke=\"none\">x/cm</text><text x=\"105\" y=\"172\" fill=\"black\" stroke=\"none\">甲</text><line x1=\"215\" y1=\"140\" x2=\"215\" y2=\"35\"/><line x1=\"205\" y1=\"95\" x2=\"345\" y2=\"95\"/><path d=\"M215.0,95.0 L215.9,92.0 L216.9,89.1 L217.8,86.1 L218.8,83.3 L219.8,80.5 L220.7,77.7 L221.7,75.1 L222.6,72.7 L223.6,70.3 L224.5,68.1 L225.4,66.1 L226.4,64.3 L227.3,62.6 L228.3,61.1 L229.2,59.9 L230.2,58.9 L231.2,58.0 L232.1,57.5 L233.1,57.1 L234.0,57.0 L234.9,57.1 L235.9,57.5 L236.8,58.0 L237.8,58.9 L238.8,59.9 L239.7,61.1 L240.7,62.6 L241.6,64.3 L242.6,66.1 L243.5,68.1 L244.4,70.3 L245.4,72.7 L246.3,75.1 L247.3,77.7 L248.2,80.5 L249.2,83.3 L250.2,86.1 L251.1,89.1 L252.1,92.0 L253.0,95.0 L253.9,98.0 L254.9,100.9 L255.8,103.9 L256.8,106.7 L257.8,109.5 L258.7,112.3 L259.6,114.9 L260.6,117.3 L261.6,119.7 L262.5,121.9 L263.4,123.9 L264.4,125.7 L265.4,127.4 L266.3,128.9 L267.2,130.1 L268.2,131.1 L269.1,132.0 L270.1,132.5 L271.1,132.9 L272.0,133.0 L272.9,132.9 L273.9,132.5 L274.9,132.0 L275.8,131.1 L276.8,130.1 L277.7,128.9 L278.6,127.4 L279.6,125.7 L280.6,123.9 L281.5,121.9 L282.4,119.7 L283.4,117.3 L284.4,114.9 L285.3,112.3 L286.2,109.5 L287.2,106.7 L288.1,103.9 L289.1,100.9 L290.1,98.0 L291.0,95.0 L291.9,92.0 L292.9,89.1 L293.9,86.1 L294.8,83.3 L295.8,80.5 L296.7,77.7 L297.6,75.1 L298.6,72.7 L299.6,70.3 L300.5,68.1 L301.4,66.1 L302.4,64.3 L303.4,62.6 L304.3,61.1 L305.2,59.9 L306.2,58.9 L307.1,58.0 L308.1,57.5 L309.1,57.1 L310.0,57.0 L310.9,57.1 L311.9,57.5 L312.9,58.0 L313.8,58.9 L314.8,59.9 L315.7,61.1 L316.6,62.6 L317.6,64.3 L318.6,66.1 L319.5,68.1 L320.4,70.3 L321.4,72.7 L322.4,75.1 L323.3,77.7 L324.2,80.5 L325.2,83.3 L326.1,86.1 L327.1,89.1 L328.1,92.0 L329.0,95.0\"/><text x=\"218\" y=\"32\" fill=\"black\" stroke=\"none\">y/cm</text><text x=\"190\" y=\"62\" fill=\"black\" stroke=\"none\">10</text><text x=\"180\" y=\"140\" fill=\"black\" stroke=\"none\">-10</text><text x=\"250\" y=\"112\" fill=\"black\" stroke=\"none\">1</text><text x=\"288\" y=\"112\" fill=\"black\" stroke=\"none\">2</text><text x=\"326\" y=\"112\" fill=\"black\" stroke=\"none\">3</text><text x=\"336\" y=\"90\" fill=\"black\" stroke=\"none\">t/s</text><text x=\"270\" y=\"172\" fill=\"black\" stroke=\"none\">乙</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"14\"><line x1=\"55\" y1=\"140\" x2=\"55\" y2=\"35\"/><line x1=\"45\" y1=\"95\" x2=\"180\" y2=\"95\"/><path d=\"M55.0,95.0 L56.0,92.0 L56.9,89.1 L57.9,86.1 L58.8,83.3 L59.8,80.5 L60.7,77.7 L61.6,75.1 L62.6,72.7 L63.5,70.3 L64.5,68.1 L65.5,66.1 L66.4,64.3 L67.3,62.6 L68.3,61.1 L69.2,59.9 L70.2,58.9 L71.2,58.0 L72.1,57.5 L73.0,57.1 L74.0,57.0 L75.0,57.1 L75.9,57.5 L76.8,58.0 L77.8,58.9 L78.8,59.9 L79.7,61.1 L80.7,62.6 L81.6,64.3 L82.5,66.1 L83.5,68.1 L84.5,70.3 L85.4,72.7 L86.3,75.1 L87.3,77.7 L88.2,80.5 L89.2,83.3 L90.2,86.1 L91.1,89.1 L92.0,92.0 L93.0,95.0 L93.9,98.0 L94.9,100.9 L95.8,103.9 L96.8,106.7 L97.8,109.5 L98.7,112.3 L99.7,114.9 L100.6,117.3 L101.6,119.7 L102.5,121.9 L103.4,123.9 L104.4,125.7 L105.3,127.4 L106.3,128.9 L107.2,130.1 L108.2,131.1 L109.2,132.0 L110.1,132.5 L111.1,132.9 L112.0,133.0 L112.9,132.9 L113.9,132.5 L114.8,132.0 L115.8,131.1 L116.8,130.1 L117.7,128.9 L118.7,127.4 L119.6,125.7 L120.5,123.9 L121.5,121.9 L122.5,119.7 L123.4,117.3 L124.3,114.9 L125.3,112.3 L126.2,109.5 L127.2,106.7 L128.2,103.9 L129.1,100.9 L130.1,98.0 L131.0,95.0 L131.9,92.0 L132.9,89.1 L133.9,86.1 L134.8,83.3 L135.8,80.5 L136.7,77.7 L137.6,75.1 L138.6,72.7 L139.6,70.3 L140.5,68.1 L141.4,66.1 L142.4,64.3 L143.4,62.6 L144.3,61.1 L145.2,59.9 L146.2,58.9 L147.1,58.0 L148.1,57.5 L149.1,57.1 L150.0,57.0 L150.9,57.1 L151.9,57.5 L152.9,58.0 L153.8,58.9 L154.8,59.9 L155.7,61.1 L156.6,62.6 L157.6,64.3 L158.6,66.1 L159.5,68.1 L160.4,70.3 L161.4,72.7 L162.4,75.1 L163.3,77.7 L164.2,80.5 L165.2,83.3 L166.1,86.1 L167.1,89.1 L168.1,92.0 L169.0,95.0\"/><circle cx=\"93\" cy=\"95\" r=\"3\" fill=\"black\"/><text x=\"58\" y=\"32\" fill=\"black\" stroke=\"none\">y/cm</text><text x=\"28\" y=\"62\" fill=\"black\" stroke=\"none\">10</text><text x=\"18\" y=\"140\" fill=\"black\" stroke=\"none\">-10</text><text x=\"90\" y=\"112\" fill=\"black\" stroke=\"none\">4</text><text x=\"128\" y=\"112\" fill=\"black\" stroke=\"none\">8</text><text x=\"160\" y=\"112\" fill=\"black\" stroke=\"none\">12</text><text x=\"98\" y=\"86\" fill=\"black\" stroke=\"none\">Q</text><text x=\"168\" y=\"90\" fill=\"black\" stroke=\"none\">x/cm</text><text x=\"105\" y=\"172\" fill=\"black\" stroke=\"none\">甲</text><line x1=\"215\" y1=\"140\" x2=\"215\" y2=\"35\"/><line x1=\"205\" y1=\"95\" x2=\"345\" y2=\"95\"/><path d=\"M215.0,95.0 L215.9,92.0 L216.9,89.1 L217.8,86.1 L218.8,83.3 L219.8,80.5 L220.7,77.7 L221.7,75.1 L222.6,72.7 L223.6,70.3 L224.5,68.1 L225.4,66.1 L226.4,64.3 L227.3,62.6 L228.3,61.1 L229.2,59.9 L230.2,58.9 L231.2,58.0 L232.1,57.5 L233.1,57.1 L234.0,57.0 L234.9,57.1 L235.9,57.5 L236.8,58.0 L237.8,58.9 L238.8,59.9 L239.7,61.1 L240.7,62.6 L241.6,64.3 L242.6,66.1 L243.5,68.1 L244.4,70.3 L245.4,72.7 L246.3,75.1 L247.3,77.7 L248.2,80.5 L249.2,83.3 L250.2,86.1 L251.1,89.1 L252.1,92.0 L253.0,95.0 L253.9,98.0 L254.9,100.9 L255.8,103.9 L256.8,106.7 L257.8,109.5 L258.7,112.3 L259.6,114.9 L260.6,117.3 L261.6,119.7 L262.5,121.9 L263.4,123.9 L264.4,125.7 L265.4,127.4 L266.3,128.9 L267.2,130.1 L268.2,131.1 L269.1,132.0 L270.1,132.5 L271.1,132.9 L272.0,133.0 L272.9,132.9 L273.9,132.5 L274.9,132.0 L275.8,131.1 L276.8,130.1 L277.7,128.9 L278.6,127.4 L279.6,125.7 L280.6,123.9 L281.5,121.9 L282.4,119.7 L283.4,117.3 L284.4,114.9 L285.3,112.3 L286.2,109.5 L287.2,106.7 L288.1,103.9 L289.1,100.9 L290.1,98.0 L291.0,95.0 L291.9,92.0 L292.9,89.1 L293.9,86.1 L294.8,83.3 L295.8,80.5 L296.7,77.7 L297.6,75.1 L298.6,72.7 L299.6,70.3 L300.5,68.1 L301.4,66.1 L302.4,64.3 L303.4,62.6 L304.3,61.1 L305.2,59.9 L306.2,58.9 L307.1,58.0 L308.1,57.5 L309.1,57.1 L310.0,57.0 L310.9,57.1 L311.9,57.5 L312.9,58.0 L313.8,58.9 L314.8,59.9 L315.7,61.1 L316.6,62.6 L317.6,64.3 L318.6,66.1 L319.5,68.1 L320.4,70.3 L321.4,72.7 L322.4,75.1 L323.3,77.7 L324.2,80.5 L325.2,83.3 L326.1,86.1 L327.1,89.1 L328.1,92.0 L329.0,95.0\"/><text x=\"218\" y=\"32\" fill=\"black\" stroke=\"none\">y/cm</text><text x=\"190\" y=\"62\" fill=\"black\" stroke=\"none\">10</text><text x=\"180\" y=\"140\" fill=\"black\" stroke=\"none\">-10</text><text x=\"250\" y=\"112\" fill=\"black\" stroke=\"none\">1</text><text x=\"288\" y=\"112\" fill=\"black\" stroke=\"none\">2</text><text x=\"326\" y=\"112\" fill=\"black\" stroke=\"none\">3</text><text x=\"336\" y=\"90\" fill=\"black\" stroke=\"none\">t/s</text><text x=\"270\" y=\"172\" fill=\"black\" stroke=\"none\">乙</text></g></svg>",
+   "id": "mock-douyin14-phys-hefei-5",
+   "no": "5",
+   "options": [
+    "A. 该列波沿$x$轴负方向传播",
+    "B. 该波波速为4cm/s",
+    "C. $t=3\\mathrm{s}$时，质点$Q$速度沿$y$轴正方向",
+    "D. 质点$Q$在2~3s内的路程为10cm"
+   ],
+   "paperId": "mock-douyin14-phys-hefei",
+   "province": "安徽合肥",
+   "score": 4,
+   "source": "抖音14批A卷（2025年合肥市高三第一次教学质量检测·物理，pages2完整页第2、3、5页及crop第1页，无答案页）",
+   "stem": "图甲为一列简谐横波在$t=0$时的波形图，质点$Q$的平衡位置在$x=4\\mathrm{cm}$处，图乙为其振动图像。下列说法正确的是（　　）（图甲：振幅10cm，$x=4\\mathrm{cm}$处质点$Q$位于平衡位置，波形在$x=8\\mathrm{cm}$处重复；图乙：振幅10cm，$t=1\\mathrm{s}$、$2\\mathrm{s}$、$3\\mathrm{s}$时位移为零）",
+   "subject": "物理",
+   "tags": [
+    "简谐横波",
+    "波形图",
+    "振动图像",
+    "波速"
+   ],
+   "type": "single_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "设杆长为$L$、电流为$I$。磁场垂直导轨平面时安培力沿导轨平面向上，平衡得$B_{1}IL=mg\\sin\\alpha$。磁场竖直向上时安培力水平，其沿导轨平面向上的分量为$B_{2}IL\\cos\\alpha$，平衡得$B_{2}IL\\cos\\alpha=mg\\sin\\alpha$。两式相比得$\\frac{B_{1}}{B_{2}}=\\cos\\alpha$，选B。无原答案，独立复算。",
+   "answer": "B",
+   "checkpointTags": [
+    "安培力的大小",
+    "安培力作用下导体的平衡问题",
+    "共点力与平衡状态、平衡条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><line x1=\"40\" y1=\"160\" x2=\"240\" y2=\"45\"/><line x1=\"120\" y1=\"185\" x2=\"320\" y2=\"70\"/><line x1=\"240\" y1=\"45\" x2=\"320\" y2=\"70\"/><line x1=\"130\" y1=\"108\" x2=\"210\" y2=\"133\" stroke-width=\"5\"/><line x1=\"40\" y1=\"160\" x2=\"105\" y2=\"160\" stroke-dasharray=\"5 4\"/><path d=\"M82 160 A42 42 0 0 0 76 136\"/><text x=\"92\" y=\"155\" fill=\"black\" stroke=\"none\">α</text><text x=\"118\" y=\"102\" fill=\"black\" stroke=\"none\">a</text><text x=\"214\" y=\"148\" fill=\"black\" stroke=\"none\">b</text><text x=\"268\" y=\"42\" fill=\"black\" stroke=\"none\">S、E</text><text x=\"150\" y=\"30\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">倾斜光滑导轨</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><line x1=\"40\" y1=\"160\" x2=\"240\" y2=\"45\"/><line x1=\"120\" y1=\"185\" x2=\"320\" y2=\"70\"/><line x1=\"240\" y1=\"45\" x2=\"320\" y2=\"70\"/><line x1=\"130\" y1=\"108\" x2=\"210\" y2=\"133\" stroke-width=\"5\"/><line x1=\"40\" y1=\"160\" x2=\"105\" y2=\"160\" stroke-dasharray=\"5 4\"/><path d=\"M82 160 A42 42 0 0 0 76 136\"/><text x=\"92\" y=\"155\" fill=\"black\" stroke=\"none\">α</text><text x=\"118\" y=\"102\" fill=\"black\" stroke=\"none\">a</text><text x=\"214\" y=\"148\" fill=\"black\" stroke=\"none\">b</text><text x=\"268\" y=\"42\" fill=\"black\" stroke=\"none\">S、E</text><text x=\"150\" y=\"30\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">倾斜光滑导轨</text></g></svg>",
+   "id": "mock-douyin14-phys-hefei-6",
+   "no": "6",
+   "options": [
+    "A. $\\sin\\alpha$",
+    "B. $\\cos\\alpha$",
+    "C. $\\tan\\alpha$",
+    "D. $\\tan^{-1}\\alpha$"
+   ],
+   "paperId": "mock-douyin14-phys-hefei",
+   "province": "安徽合肥",
+   "score": 4,
+   "source": "抖音14批A卷（2025年合肥市高三第一次教学质量检测·物理，pages2完整页第2、3、5页及crop第1页，无答案页）",
+   "stem": "如图所示，光滑金属导轨与水平面成$\\alpha$角，金属杆$ab$垂直放置在导轨上，导轨处于匀强磁场中。接通电路后，当磁场方向垂直导轨平面向上、磁感应强度大小为$B_{1}$时，$ab$被释放后保持静止；当磁场方向竖直向上、磁感应强度大小为$B_{2}$时，$ab$被释放后也能保持静止。则$\\frac{B_{1}}{B_{2}}$为（　　）",
+   "subject": "物理",
+   "tags": [
+    "安培力",
+    "倾斜导轨",
+    "共点力平衡"
+   ],
+   "type": "single_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "$C$与$A$、$B$的接触弹力沿两圆心连线，由对称性两弹力大小相等，设与竖直方向夹角为$\\theta$。$A$右移时$\\theta$增大，由$2N\\cos\\theta=m_{C}g$知$N$增大，A、B错误。地面对$A$的支持力等于$A$的重力与$C$对$A$弹力的竖直分量之和，后者恒为$\\frac{m_{C}g}{2}$，故保持不变，C正确。地面对$B$的摩擦力与$C$对$B$弹力的水平分量$N\\sin\\theta$平衡，该分量增大，D错误。无原答案，独立复算。",
+   "answer": "C",
+   "checkpointTags": [
+    "动态平衡的解析法 *",
+    "三力平衡的解法（合成法、分解法、封闭三角形法）",
+    "摩擦力大小的计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><line x1=\"20\" y1=\"175\" x2=\"340\" y2=\"175\"/><path d=\"M60 175 A55 55 0 0 1 170 175\"/><path d=\"M170 175 A55 55 0 0 1 280 175\"/><circle cx=\"170\" cy=\"80\" r=\"55\"/><text x=\"100\" y=\"162\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"240\" y=\"162\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"170\" y=\"86\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><line x1=\"285\" y1=\"150\" x2=\"330\" y2=\"150\"/><path d=\"M330 150 L318 143 M330 150 L318 157\"/><text x=\"312\" y=\"138\" fill=\"black\" stroke=\"none\">F</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><line x1=\"20\" y1=\"175\" x2=\"340\" y2=\"175\"/><path d=\"M60 175 A55 55 0 0 1 170 175\"/><path d=\"M170 175 A55 55 0 0 1 280 175\"/><circle cx=\"170\" cy=\"80\" r=\"55\"/><text x=\"100\" y=\"162\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">B</text><text x=\"240\" y=\"162\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">A</text><text x=\"170\" y=\"86\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">C</text><line x1=\"285\" y1=\"150\" x2=\"330\" y2=\"150\"/><path d=\"M330 150 L318 143 M330 150 L318 157\"/><text x=\"312\" y=\"138\" fill=\"black\" stroke=\"none\">F</text></g></svg>",
+   "id": "mock-douyin14-phys-hefei-7",
+   "no": "7",
+   "options": [
+    "A. $C$受到$A$的弹力大小保持不变",
+    "B. $C$受到$B$的弹力大小保持不变",
+    "C. 地面对$A$的支持力大小保持不变",
+    "D. 地面对$B$的摩擦力大小保持不变"
+   ],
+   "paperId": "mock-douyin14-phys-hefei",
+   "province": "安徽合肥",
+   "score": 4,
+   "source": "抖音14批A卷（2025年合肥市高三第一次教学质量检测·物理，pages2完整页第2、3、5页及crop第1页，无答案页）",
+   "stem": "如图所示，两个完全相同的半圆柱体$A$、$B$并排静置于水平地面上，$A$、$B$上静置一光滑圆柱$C$，三者横截面的半径相同。现用水平向右的力拉$A$，使$A$缓慢移动，$B$始终保持静止。在$C$落到地面之前，下列说法正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "动态平衡",
+    "圆柱体接触",
+    "摩擦力"
+   ],
+   "type": "single_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "设小圆环半径为$r$，大圆环半径为$3r$。由法拉第电磁感应定律，感应电动势大小与线圈的有效面积成正比。线圈$a$的有效面积为$\\pi(3r)^{2}+4\\pi r^{2}=13\\pi r^{2}$；线圈$b$的小环在大环内，有效面积为$\\pi(3r)^{2}-4\\pi r^{2}=5\\pi r^{2}$。故电动势大小之比为$13:5$，选B。无原答案，独立复算。",
+   "answer": "B",
+   "checkpointTags": [
+    "法拉第电磁感应定律",
+    "感应电动势与磁通量变化率",
+    "电磁感应中的能量转化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><circle cx=\"95\" cy=\"100\" r=\"52\"/><circle cx=\"95\" cy=\"31\" r=\"17\"/><circle cx=\"95\" cy=\"169\" r=\"17\"/><circle cx=\"26\" cy=\"100\" r=\"17\"/><circle cx=\"164\" cy=\"100\" r=\"17\"/><circle cx=\"265\" cy=\"100\" r=\"52\"/><circle cx=\"265\" cy=\"66\" r=\"17\"/><circle cx=\"265\" cy=\"134\" r=\"17\"/><circle cx=\"231\" cy=\"100\" r=\"17\"/><circle cx=\"299\" cy=\"100\" r=\"17\"/><text x=\"95\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a：小环在大环外</text><text x=\"265\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b：小环在大环内</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"16\"><circle cx=\"95\" cy=\"100\" r=\"52\"/><circle cx=\"95\" cy=\"31\" r=\"17\"/><circle cx=\"95\" cy=\"169\" r=\"17\"/><circle cx=\"26\" cy=\"100\" r=\"17\"/><circle cx=\"164\" cy=\"100\" r=\"17\"/><circle cx=\"265\" cy=\"100\" r=\"52\"/><circle cx=\"265\" cy=\"66\" r=\"17\"/><circle cx=\"265\" cy=\"134\" r=\"17\"/><circle cx=\"231\" cy=\"100\" r=\"17\"/><circle cx=\"299\" cy=\"100\" r=\"17\"/><text x=\"95\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">a：小环在大环外</text><text x=\"265\" y=\"195\" text-anchor=\"middle\" fill=\"black\" stroke=\"none\">b：小环在大环内</text></g></svg>",
+   "id": "mock-douyin14-phys-hefei-8",
+   "no": "8",
+   "options": [
+    "A. 5:13",
+    "B. 13:5",
+    "C. 1:7",
+    "D. 7:1"
+   ],
+   "paperId": "mock-douyin14-phys-hefei",
+   "province": "安徽合肥",
+   "score": 4,
+   "source": "抖音14批A卷（2025年合肥市高三第一次教学质量检测·物理，pages2完整页第2、3、5页及crop第1页，无答案页）",
+   "stem": "如图所示，将两根表面涂有绝缘漆的相同硬质细导线分别绕成闭合线圈$a$、$b$，两线圈中大圆环半径均为小圆环的3倍，垂直线圈平面方向有一匀强磁场，磁感应强度随时间均匀变化，则$a$、$b$两线圈中产生的感应电动势大小之比为（　　）",
+   "subject": "物理",
+   "tags": [
+    "法拉第电磁感应定律",
+    "磁通量",
+    "有效面积"
+   ],
+   "type": "single_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "移动电荷与$B$、$H$、$G$三电荷的距离分别由棱长、面对角线长、体对角线长变为中心到顶点的距离（小于棱长），三段距离均减小，同种电荷间电势能$\\frac{kq^{2}}{r}$均增大，系统电势能增大，A正确、B错误。$G$所受$B$、$H$的电场力不变，移动电荷沿$AG$连线靠近$G$，其对$G$的斥力沿$AG$方向一直增大，合力大小一直增大，C正确、D错误。无原答案，独立复算（数值扫描合力单调增大）。",
+   "answer": "AC",
+   "checkpointTags": [
+    "多个点电荷对某电荷库仑力的叠加",
+    "静电力做功与电势能变化的关系",
+    "库仑定律的内容与表达式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><path d=\"M120 35 L240 35 L240 140\"/><line x1=\"120\" y1=\"140\" x2=\"240\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"35\" x2=\"120\" y2=\"140\" stroke-dasharray=\"5 4\"/><path d=\"M80 65 L200 65 L200 170 L80 170 Z\"/><path d=\"M120 35 L80 65 M240 35 L200 65 M240 140 L200 170 M120 140 L80 170\"/><line x1=\"120\" y1=\"35\" x2=\"200\" y2=\"170\" stroke-dasharray=\"5 4\"/><line x1=\"80\" y1=\"170\" x2=\"240\" y2=\"35\" stroke-dasharray=\"5 4\"/><circle cx=\"160\" cy=\"102\" r=\"3\" fill=\"black\"/><text x=\"100\" y=\"30\" fill=\"black\" stroke=\"none\">A⊕</text><text x=\"244\" y=\"38\" fill=\"black\" stroke=\"none\">B⊕</text><text x=\"62\" y=\"68\" fill=\"black\" stroke=\"none\">E</text><text x=\"204\" y=\"68\" fill=\"black\" stroke=\"none\">F</text><text x=\"102\" y=\"152\" fill=\"black\" stroke=\"none\">D</text><text x=\"244\" y=\"146\" fill=\"black\" stroke=\"none\">C</text><text x=\"52\" y=\"182\" fill=\"black\" stroke=\"none\">H⊕</text><text x=\"204\" y=\"186\" fill=\"black\" stroke=\"none\">G⊕</text><text x=\"168\" y=\"98\" fill=\"black\" stroke=\"none\">O</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><path d=\"M120 35 L240 35 L240 140\"/><line x1=\"120\" y1=\"140\" x2=\"240\" y2=\"140\" stroke-dasharray=\"5 4\"/><line x1=\"120\" y1=\"35\" x2=\"120\" y2=\"140\" stroke-dasharray=\"5 4\"/><path d=\"M80 65 L200 65 L200 170 L80 170 Z\"/><path d=\"M120 35 L80 65 M240 35 L200 65 M240 140 L200 170 M120 140 L80 170\"/><line x1=\"120\" y1=\"35\" x2=\"200\" y2=\"170\" stroke-dasharray=\"5 4\"/><line x1=\"80\" y1=\"170\" x2=\"240\" y2=\"35\" stroke-dasharray=\"5 4\"/><circle cx=\"160\" cy=\"102\" r=\"3\" fill=\"black\"/><text x=\"100\" y=\"30\" fill=\"black\" stroke=\"none\">A⊕</text><text x=\"244\" y=\"38\" fill=\"black\" stroke=\"none\">B⊕</text><text x=\"62\" y=\"68\" fill=\"black\" stroke=\"none\">E</text><text x=\"204\" y=\"68\" fill=\"black\" stroke=\"none\">F</text><text x=\"102\" y=\"152\" fill=\"black\" stroke=\"none\">D</text><text x=\"244\" y=\"146\" fill=\"black\" stroke=\"none\">C</text><text x=\"52\" y=\"182\" fill=\"black\" stroke=\"none\">H⊕</text><text x=\"204\" y=\"186\" fill=\"black\" stroke=\"none\">G⊕</text><text x=\"168\" y=\"98\" fill=\"black\" stroke=\"none\">O</text></g></svg>",
+   "id": "mock-douyin14-phys-hefei-9",
+   "no": "9",
+   "options": [
+    "A. 电荷移动过程中系统电势能增大",
+    "B. 电荷移动过程中系统电势能减小",
+    "C. 位于$G$点的电荷受到的电场力一直增大",
+    "D. 位于$G$点的电荷受到的电场力一直减小"
+   ],
+   "paperId": "mock-douyin14-phys-hefei",
+   "province": "安徽合肥",
+   "score": 5,
+   "source": "抖音14批A卷（2025年合肥市高三第一次教学质量检测·物理，pages2完整页第2、3、5页及crop第1页，无答案页）",
+   "stem": "如图所示，正方体$ABCD$-$EFGH$的四个顶点（图中$A$、$B$、$G$、$H$）分别固定着完全相同的正点电荷，$O$点为正方体中心。现仅将位于$A$点的电荷沿$AO$连线移到$O$点，关于此过程，下列说法正确的是（　　）",
+   "subject": "物理",
+   "tags": [
+    "库仑力",
+    "电势能",
+    "正方体电荷"
+   ],
+   "type": "multiple_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "$t=0.4\\ \\mathrm{s}$后$A$的动能不变，说明$A$、$B$已达到共同速度一起匀速运动，A正确。$B$的加速度大小$a_{B}=\\mu g=5\\ \\mathrm{m/s^{2}}$，$t=0.4\\ \\mathrm{s}$时$B$的速度$v=4-5\\times0.4=2\\ \\mathrm{m/s}$，即共同速度为2m/s。由$A$的动能$\\frac{1}{2}m_{A}v^{2}=2\\ \\mathrm{J}$得$m_{A}=1\\ \\mathrm{kg}$；由动量守恒$m_{B}\\times4=(m_{A}+m_{B})\\times2$得$m_{B}=1\\ \\mathrm{kg}$，B错误。0.4s内$B$的位移为$\\frac{4+2}{2}\\times0.4=1.2\\ \\mathrm{m}$，$A$的位移为$\\frac{0+2}{2}\\times0.4=0.4\\ \\mathrm{m}$，相对位移为0.8m，故$A$的长度至少为0.8m，C错误。摩擦产生的内能$Q=\\mu m_{B}g\\times0.8=0.5\\times1\\times10\\times0.8\\ \\mathrm{J}=4.0\\ \\mathrm{J}$（亦等于系统动能损失$\\frac{1}{2}\\times1\\times4^{2}-\\frac{1}{2}\\times2\\times2^{2}=4\\ \\mathrm{J}$），D正确。无原答案，独立复算。",
+   "answer": "AD",
+   "checkpointTags": [
+    "滑块—木板模型",
+    "动量守恒定律的内容与表达式",
+    "摩擦生热与相对路程 Q=f·s相对"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><rect x=\"30\" y=\"95\" width=\"42\" height=\"30\" fill=\"white\"/><text x=\"45\" y=\"115\" fill=\"black\" stroke=\"none\">B</text><line x1=\"76\" y1=\"105\" x2=\"112\" y2=\"105\"/><path d=\"M112 105 L100 98 M112 105 L100 112\"/><text x=\"88\" y=\"95\" fill=\"black\" stroke=\"none\">v₀</text><rect x=\"25\" y=\"125\" width=\"150\" height=\"18\" fill=\"#ccc\"/><text x=\"95\" y=\"140\" fill=\"black\" stroke=\"none\">A</text><line x1=\"15\" y1=\"148\" x2=\"190\" y2=\"148\"/><text x=\"90\" y=\"175\" fill=\"black\" stroke=\"none\">甲</text><line x1=\"225\" y1=\"150\" x2=\"225\" y2=\"35\"/><line x1=\"225\" y1=\"150\" x2=\"345\" y2=\"150\"/><path d=\"M225 150 Q265 148 282 82 L340 82\"/><line x1=\"282\" y1=\"82\" x2=\"282\" y2=\"150\" stroke-dasharray=\"4 4\"/><line x1=\"225\" y1=\"82\" x2=\"282\" y2=\"82\" stroke-dasharray=\"4 4\"/><text x=\"228\" y=\"32\" fill=\"black\" stroke=\"none\">Eₖ/J</text><text x=\"208\" y=\"88\" fill=\"black\" stroke=\"none\">2</text><text x=\"266\" y=\"168\" fill=\"black\" stroke=\"none\">0.4</text><text x=\"336\" y=\"168\" fill=\"black\" stroke=\"none\">t/s</text><text x=\"278\" y=\"192\" fill=\"black\" stroke=\"none\">乙</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" width=\"360\" height=\"200\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"2\" font-family=\"serif\" font-size=\"15\"><rect x=\"30\" y=\"95\" width=\"42\" height=\"30\" fill=\"white\"/><text x=\"45\" y=\"115\" fill=\"black\" stroke=\"none\">B</text><line x1=\"76\" y1=\"105\" x2=\"112\" y2=\"105\"/><path d=\"M112 105 L100 98 M112 105 L100 112\"/><text x=\"88\" y=\"95\" fill=\"black\" stroke=\"none\">v₀</text><rect x=\"25\" y=\"125\" width=\"150\" height=\"18\" fill=\"#ccc\"/><text x=\"95\" y=\"140\" fill=\"black\" stroke=\"none\">A</text><line x1=\"15\" y1=\"148\" x2=\"190\" y2=\"148\"/><text x=\"90\" y=\"175\" fill=\"black\" stroke=\"none\">甲</text><line x1=\"225\" y1=\"150\" x2=\"225\" y2=\"35\"/><line x1=\"225\" y1=\"150\" x2=\"345\" y2=\"150\"/><path d=\"M225 150 Q265 148 282 82 L340 82\"/><line x1=\"282\" y1=\"82\" x2=\"282\" y2=\"150\" stroke-dasharray=\"4 4\"/><line x1=\"225\" y1=\"82\" x2=\"282\" y2=\"82\" stroke-dasharray=\"4 4\"/><text x=\"228\" y=\"32\" fill=\"black\" stroke=\"none\">Eₖ/J</text><text x=\"208\" y=\"88\" fill=\"black\" stroke=\"none\">2</text><text x=\"266\" y=\"168\" fill=\"black\" stroke=\"none\">0.4</text><text x=\"336\" y=\"168\" fill=\"black\" stroke=\"none\">t/s</text><text x=\"278\" y=\"192\" fill=\"black\" stroke=\"none\">乙</text></g></svg>",
+   "id": "mock-douyin14-phys-hefei-10",
+   "no": "10",
+   "options": [
+    "A. $t=0.4\\mathrm{s}$时$A$、$B$速度相同",
+    "B. $B$的质量为2.0kg",
+    "C. $A$的长度至少为1.0m",
+    "D. 整个过程系统因摩擦产生的内能为4.0J"
+   ],
+   "paperId": "mock-douyin14-phys-hefei",
+   "province": "安徽合肥",
+   "score": 5,
+   "source": "抖音14批A卷（2025年合肥市高三第一次教学质量检测·物理，pages2完整页第2、3、5页及crop第1页，无答案页）",
+   "stem": "如图甲所示，足够长的木板$A$静止于光滑水平面上，$t=0$时小物块$B$以4m/s的水平初速度从左端滑上$A$，图乙为$A$的动能$E_{k}$随时间$t$变化的关系图像，$t=0.4\\mathrm{s}$后图线为平行于$t$轴的直线。已知$A$、$B$间的动摩擦因数为0.5，$g$取10m/s$^{2}$。下列说法正确的是（　　）（图乙：$t=0.4\\mathrm{s}$时$A$的动能达到2J并保持不变）",
+   "subject": "物理",
+   "tags": [
+    "滑块—木板",
+    "动量守恒",
+    "摩擦生热",
+    "动能图像"
+   ],
+   "type": "multiple_choice",
+   "year": 2025
+  },
+  {
+   "analysis": "汽车速度$v=108\\ \\mathrm{km/h}=30\\ \\mathrm{m/s}$。反应时间内匀速行驶距离$x_{1}=vt_{0}=30\\times1\\ \\mathrm{m}=30\\ \\mathrm{m}$，刹车距离$x_{2}=120\\ \\mathrm{m}-30\\ \\mathrm{m}=90\\ \\mathrm{m}$。由$v^{2}=2ax_{2}$得$a=\\frac{v^{2}}{2x_{2}}=\\frac{30^{2}}{2\\times90}\\ \\mathrm{m/s^{2}}=5\\ \\mathrm{m/s^{2}}$。雨天加速度$a^{\\prime}=\\frac{3}{5}a=3\\ \\mathrm{m/s^{2}}$，刹车距离$x_{2}^{\\prime}=\\frac{v^{2}}{2a^{\\prime}}=\\frac{30^{2}}{2\\times3}\\ \\mathrm{m}=150\\ \\mathrm{m}$，安全距离为$x_{1}+x_{2}^{\\prime}=30\\ \\mathrm{m}+150\\ \\mathrm{m}=180\\ \\mathrm{m}$。无原答案，独立复算。",
+   "answer": "（1）$5\\ \\mathrm{m/s^{2}}$；（2）180m",
+   "checkpointTags": [
+    "刹车避撞问题（先判停车时间）",
+    "匀变速直线运动的定义与特点",
+    "多过程匀变速问题"
+   ],
+   "id": "mock-douyin14-phys-hefei-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-douyin14-phys-hefei",
+   "province": "安徽合肥",
+   "score": 12,
+   "source": "抖音14批A卷（2025年合肥市高三第一次教学质量检测·物理，pages2完整页第2、3、5页及crop第1页，无答案页）",
+   "stem": "（12分）公路上行驶的汽车，司机从发现前方异常情况到紧急刹车，汽车仍将前进一段距离才能停下来，要保证安全，这段距离内不能有车辆和行人，因此把这段距离称为安全距离。通常情况下，人的反应时间和汽车系统的反应时间之和为1s。晴天汽车在干燥的路面上以108km/h的速度行驶时，得到的安全距离为120m。（1）求汽车刹车时的加速度大小；（2）若雨天汽车刹车时的加速度为晴天时的$\\frac{3}{5}$，且汽车仍以108km/h的速度行驶，则安全距离为多少？",
+   "subject": "物理",
+   "tags": [
+    "刹车距离",
+    "反应时间",
+    "匀变速直线运动"
+   ],
+   "type": "non_choice",
+   "year": 2025
+  }
+ ]
+}
