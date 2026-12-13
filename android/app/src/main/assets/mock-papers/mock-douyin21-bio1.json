@@ -1,0 +1,41 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin21-bio1",
+  "province": "全国",
+  "subject": "生物",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "(1) 卡尔文循环（暗反应）在叶绿体基质中进行；NADPH 在 $\\mathrm{C_3}$ 还原中既作还原剂又提供能量，与手写答案“叶绿体基质、还原剂·能量”一致。(2) 由图2，$^{14}\\mathrm{CO_2}$ 先在叶肉细胞固定为 $^{14}\\mathrm{C_4}$，运至维管束鞘细胞释放 $^{14}\\mathrm{CO_2}$，再经卡尔文循环进入 $^{14}\\mathrm{C_3}$ 并还原为 $(^{14}\\mathrm{CH_2O})$，与手写路径一致。(3)①图3加氧反应消耗 $\\mathrm{C_5}$、释放已固定的 $\\mathrm{CO_2}$ 并额外消耗 ATP、NADPH，故降低光合效率，手写勾选“降低”正确。②PEP 羧化酶亲和力为 Rubisco 的 60 倍，$\\mathrm{C_4}$ 植物可浓缩 $\\mathrm{CO_2}$ 到维管束鞘细胞，提高 Rubisco 处 $\\mathrm{CO_2}/\\mathrm{O_2}$ 比，抑制加氧反应，故 $\\mathrm{C_4}$ 植物缓解光呼吸更强，与手写答案一致。③强光下光呼吸消耗 ATP、NADPH 并再生电子受体，可减少电子泄漏与活性氧自由基生成，保护类囊体膜和光合色素，与手写批注一致。",
+   "answer": "(1) 叶绿体基质；作为还原剂并提供能量（还原 $\\mathrm{C_3}$）。(2) $^{14}\\mathrm{CO_2}\\to{}^{14}\\mathrm{C_4}\\to{}^{14}\\mathrm{CO_2}\\to{}^{14}\\mathrm{C_3}\\to({}^{14}\\mathrm{CH_2O})$。(3)①降低；②$\\mathrm{C_4}$；PEP 羧化酶对 $\\mathrm{CO_2}$ 的亲和力更高，能固定低浓度 $\\mathrm{CO_2}$ 并以 $\\mathrm{C_4}$ 形式运至维管束鞘细胞释放，提高 Rubisco 周围 $\\mathrm{CO_2}$ 浓度，减少 Rubisco 与 $\\mathrm{O_2}$ 结合，从而抑制光呼吸；③光呼吸消耗过剩的 ATP 和 NADPH、为高能电子提供受体，减少活性氧自由基的生成，减轻自由基对类囊体膜和光合色素的氧化破坏（答出 1 点即可）。",
+   "checkpointTags": [
+    "暗反应阶段（卡尔文循环）",
+    "光反应与暗反应的联系",
+    "光合作用的反应式与元素追踪",
+    "叶绿体的结构与功能"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 300\" width=\"760\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6 Z\" fill=\"black\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"14\" fill=\"black\" stroke=\"black\" stroke-width=\"1.5\">\n<text x=\"70\" y=\"22\" stroke=\"none\">图1 C₃植物·叶肉细胞</text><circle cx=\"105\" cy=\"105\" r=\"58\" fill=\"none\"/><text x=\"78\" y=\"100\" stroke=\"none\">Rubisco</text><text x=\"80\" y=\"120\" stroke=\"none\">多种酶</text><text x=\"8\" y=\"70\" stroke=\"none\">CO₂→C₅→2C₃</text><text x=\"150\" y=\"80\" stroke=\"none\">NADPH、ATP</text><text x=\"55\" y=\"185\" stroke=\"none\">(CH₂O)</text>\n<text x=\"285\" y=\"22\" stroke=\"none\">图2 C₄植物</text><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"200\"/><line x1=\"445\" y1=\"45\" x2=\"445\" y2=\"200\"/>\n<text x=\"300\" y=\"40\" stroke=\"none\">叶肉细胞叶绿体(有类囊体,无Rubisco)</text><text x=\"455\" y=\"40\" stroke=\"none\">维管束鞘细胞叶绿体(无类囊体,有Rubisco)</text>\n<path d=\"M255 90 H380\" marker-end=\"url(#a)\" fill=\"none\"/><text x=\"258\" y=\"82\" stroke=\"none\">CO₂</text><text x=\"385\" y=\"95\" stroke=\"none\">C₄</text>\n<text x=\"305\" y=\"125\" stroke=\"none\">PEP酶:磷酸烯醇式丙酮酸(PEP)</text>\n<path d=\"M390 110 H470\" stroke-dasharray=\"5 4\" marker-end=\"url(#a)\" fill=\"none\"/><text x=\"475\" y=\"95\" stroke=\"none\">C₄→CO₂→2C₃</text>\n<circle cx=\"620\" cy=\"135\" r=\"48\" fill=\"none\"/><text x=\"592\" y=\"130\" stroke=\"none\">Rubisco</text><text x=\"595\" y=\"150\" stroke=\"none\">多种酶</text>\n<text x=\"665\" y=\"100\" stroke=\"none\">NADPH、ATP</text><text x=\"520\" y=\"205\" stroke=\"none\">(CH₂O)  C₅</text>\n<path d=\"M500 165 H390\" marker-end=\"url(#a)\" fill=\"none\"/><text x=\"455\" y=\"160\" stroke=\"none\">丙酮酸</text><text x=\"340\" y=\"190\" stroke=\"none\">ATP→ADP+Pi</text>\n<text x=\"70\" y=\"235\" stroke=\"none\">图3 Rubisco:羧化 CO₂+C₅→2C₃→(CH₂O)(耗ATP、NADPH);加氧 O₂+C₅→C₃+C₂,2C₂→C₃+CO₂(耗ATP、NADPH)</text>\n</g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 300\" width=\"760\" height=\"300\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L7 3 L0 6 Z\" fill=\"black\"/></marker></defs><g font-family=\"sans-serif\" font-size=\"14\" fill=\"black\" stroke=\"black\" stroke-width=\"1.5\">\n<text x=\"70\" y=\"22\" stroke=\"none\">图1 C₃植物·叶肉细胞</text><circle cx=\"105\" cy=\"105\" r=\"58\" fill=\"none\"/><text x=\"78\" y=\"100\" stroke=\"none\">Rubisco</text><text x=\"80\" y=\"120\" stroke=\"none\">多种酶</text><text x=\"8\" y=\"70\" stroke=\"none\">CO₂→C₅→2C₃</text><text x=\"150\" y=\"80\" stroke=\"none\">NADPH、ATP</text><text x=\"55\" y=\"185\" stroke=\"none\">(CH₂O)</text>\n<text x=\"285\" y=\"22\" stroke=\"none\">图2 C₄植物</text><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"200\"/><line x1=\"445\" y1=\"45\" x2=\"445\" y2=\"200\"/>\n<text x=\"300\" y=\"40\" stroke=\"none\">叶肉细胞叶绿体(有类囊体,无Rubisco)</text><text x=\"455\" y=\"40\" stroke=\"none\">维管束鞘细胞叶绿体(无类囊体,有Rubisco)</text>\n<path d=\"M255 90 H380\" marker-end=\"url(#a)\" fill=\"none\"/><text x=\"258\" y=\"82\" stroke=\"none\">CO₂</text><text x=\"385\" y=\"95\" stroke=\"none\">C₄</text>\n<text x=\"305\" y=\"125\" stroke=\"none\">PEP酶:磷酸烯醇式丙酮酸(PEP)</text>\n<path d=\"M390 110 H470\" stroke-dasharray=\"5 4\" marker-end=\"url(#a)\" fill=\"none\"/><text x=\"475\" y=\"95\" stroke=\"none\">C₄→CO₂→2C₃</text>\n<circle cx=\"620\" cy=\"135\" r=\"48\" fill=\"none\"/><text x=\"592\" y=\"130\" stroke=\"none\">Rubisco</text><text x=\"595\" y=\"150\" stroke=\"none\">多种酶</text>\n<text x=\"665\" y=\"100\" stroke=\"none\">NADPH、ATP</text><text x=\"520\" y=\"205\" stroke=\"none\">(CH₂O)  C₅</text>\n<path d=\"M500 165 H390\" marker-end=\"url(#a)\" fill=\"none\"/><text x=\"455\" y=\"160\" stroke=\"none\">丙酮酸</text><text x=\"340\" y=\"190\" stroke=\"none\">ATP→ADP+Pi</text>\n<text x=\"70\" y=\"235\" stroke=\"none\">图3 Rubisco:羧化 CO₂+C₅→2C₃→(CH₂O)(耗ATP、NADPH);加氧 O₂+C₅→C₃+C₂,2C₂→C₃+CO₂(耗ATP、NADPH)</text>\n</g></svg>",
+   "id": "mock-douyin21-bio1-21",
+   "no": "21",
+   "options": [],
+   "paperId": "mock-douyin21-bio1",
+   "province": "全国",
+   "score": 11,
+   "source": "抖音21批生物线·高三年级生物学试卷第21题（手写答案独立双验）",
+   "stem": "下图分别为 $\\mathrm{C_3}$ 植物（图1）和 $\\mathrm{C_4}$ 植物（图2）固定 $\\mathrm{CO_2}$ 并完成光合作用的暗反应途径，其中 $\\mathrm{C_4}$ 途径中 PEP 羧化酶与 $\\mathrm{CO_2}$ 的亲和力是 Rubisco 酶的 60 倍。回答下列问题：图1中叶肉细胞内 $\\mathrm{CO_2}$ 与 $\\mathrm{C_5}$ 在 Rubisco 等多种酶作用下形成 $2\\mathrm{C_3}$，$\\mathrm{C_3}$ 利用 NADPH、ATP 还原为 $(\\mathrm{CH_2O})$ 并再生 $\\mathrm{C_5}$；图2中叶肉细胞的叶绿体（有类囊体，没有 Rubisco）内 $\\mathrm{CO_2}$ 经 PEP 酶与磷酸烯醇式丙酮酸（PEP）结合形成 $\\mathrm{C_4}$，$\\mathrm{C_4}$ 进入维管束鞘细胞的叶绿体（没有类囊体，有 Rubisco）后释放 $\\mathrm{CO_2}$ 并形成丙酮酸，释放的 $\\mathrm{CO_2}$ 与 $\\mathrm{C_5}$ 形成 $2\\mathrm{C_3}$ 后利用 NADPH、ATP 形成 $(\\mathrm{CH_2O})$，丙酮酸返回叶肉细胞并消耗 ATP 再生 PEP。(1) $\\mathrm{C_3}$ 植物进行卡尔文循环是在叶肉细胞的 ______（场所）进行，在卡尔文循环过程中 NADPH 的作用是 ______。(2) 若用 $^{14}\\mathrm{C}$ 标记大气中的 $\\mathrm{CO_2}$，写出 $\\mathrm{CO_2}$ 进入 $\\mathrm{C_4}$ 植物体合成有机物的过程中 $^{14}\\mathrm{C}$ 的转移路径 ______（用箭头和化学物质表示）。(3) 光呼吸是指进行光合作用的细胞在光照、$\\mathrm{O_2}$ 浓度高、$\\mathrm{CO_2}$ 浓度低的条件下，$\\mathrm{O_2}$ 会竞争 Rubisco 酶，使其在光下驱动加氧反应（图3：羧化时 $\\mathrm{CO_2}+\\mathrm{C_5}\\to2\\mathrm{C_3}$；加氧时 $\\mathrm{O_2}+\\mathrm{C_5}\\to\\mathrm{C_3}+\\mathrm{C_2}$，$2$ 个 $\\mathrm{C_2}$ 转化时释放 $\\mathrm{CO_2}$ 并形成 $\\mathrm{C_3}$，相关过程消耗 ATP、NADPH）。①光呼吸会 ______（填“降低”“促进”或“不影响”）光合作用效率；②据题推测，$\\mathrm{C_3}$ 植物与 $\\mathrm{C_4}$ 植物相比，相同环境条件下，______ 植物缓解光呼吸的效果更强，依据是 ______；③强光下，光合色素吸收大量光能后产生大量高能电子，由于缺少足够的电子受体，泄漏的电子和 $\\mathrm{O_2}$ 结合生成活性氧自由基，自由基会氧化破坏类囊体膜、光合色素，造成光氧化损伤。结合材料信息分析，强光条件下光呼吸对植物生命活动的意义为 ______（答出 1 点即可）。",
+   "subject": "生物",
+   "tags": [
+    "C3与C4植物",
+    "卡尔文循环",
+    "光呼吸",
+    "同位素标记"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

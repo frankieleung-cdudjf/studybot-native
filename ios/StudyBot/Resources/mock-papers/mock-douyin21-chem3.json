@@ -1,0 +1,71 @@
+{
+ "paper": {
+  "duration": 75,
+  "id": "mock-douyin21-chem3",
+  "province": "全国",
+  "subject": "化学",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "（1）碳酸根水解使溶液呈碱性。（2）pH＝9 时 $c(\\mathrm{OH^-})=1.0\\times10^{-5}\\ \\mathrm{mol\\cdot L^{-1}}$，碱性溶液中氢氧根均来自水的电离（水解促进水电离）。（3）$\\mathrm{HC_2O_4^-}$ 的电离常数 $K_{\\mathrm{a2}}=1.5\\times10^{-4}$ 大于碳酸的 $K_{\\mathrm{a1}}=4.5\\times10^{-7}$，故草酸氢根能把碳酸氢根转化为二氧化碳和水，自身变为草酸根。（4）氯化铁易水解，先溶于浓盐酸抑制水解再稀释。（5）a 点加入 NaOH 25 mL，恰好生成 $\\mathrm{NaHC_2O_4}$；b 点加入 50 mL 恰好生成 $\\mathrm{Na_2C_2O_4}$，草酸根水解使溶液呈碱性，x>7；a 点加入碳酸钠，碳酸根与草酸氢根反应生成草酸根，分子减小、分母增大，比值减小。",
+   "answer": "（1）碱；$\\mathrm{CO_3^{2-}+H_2O⇌ HCO_3^-+OH^-}$。（2）$1.0\\times10^{-5}$。（3）$\\mathrm{HC_2O_4^-+HCO_3^-=C_2O_4^{2-}+CO_2↑+H_2O}$。（4）将 $\\mathrm{FeCl_3}$ 固体先溶解在适量浓盐酸中，再加蒸馏水稀释至所需浓度。（5）①$\\mathrm{NaHC_2O_4}$；②>；③减小。（无红笔答案，自行求解）",
+   "checkpointTags": [
+    "水解离子方程式的书写（可逆、多元弱酸分步）",
+    "由水电离出的 c(H⁺) 计算",
+    "电离平衡常数 Ka、Kb 与电离度",
+    "滴定曲线与 pH 突跃（初步）"
+   ],
+   "figure": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 360' font-family='serif' font-size='20'><rect width='560' height='360' fill='white'/><g stroke='black' stroke-width='2' fill='none'><line x1='80' y1='310' x2='80' y2='35'/><path d='M72 48 L80 32 L88 48'/><line x1='80' y1='310' x2='530' y2='310'/><path d='M516 302 L532 310 L516 318'/><path d='M80 255 C150 255 180 250 205 225 C230 200 255 195 285 190 C320 185 340 150 355 105 C365 75 390 62 450 55'/><line x1='205' y1='225' x2='205' y2='310' stroke-dasharray='5 5'/><line x1='355' y1='105' x2='355' y2='310' stroke-dasharray='5 5'/><line x1='80' y1='105' x2='355' y2='105' stroke-dasharray='5 5'/></g><g><text x='88' y='45'>pH</text><text x='55' y='262'>y</text><text x='58' y='112'>x</text><text x='185' y='215'>a</text><text x='362' y='100'>b</text><text x='65' y='332'>0</text><text x='190' y='332'>25</text><text x='340' y='332'>50</text><text x='390' y='338'>V(NaOH溶液)/mL</text></g></svg>",
+   "figureSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 360' font-family='serif' font-size='20'><rect width='560' height='360' fill='white'/><g stroke='black' stroke-width='2' fill='none'><line x1='80' y1='310' x2='80' y2='35'/><path d='M72 48 L80 32 L88 48'/><line x1='80' y1='310' x2='530' y2='310'/><path d='M516 302 L532 310 L516 318'/><path d='M80 255 C150 255 180 250 205 225 C230 200 255 195 285 190 C320 185 340 150 355 105 C365 75 390 62 450 55'/><line x1='205' y1='225' x2='205' y2='310' stroke-dasharray='5 5'/><line x1='355' y1='105' x2='355' y2='310' stroke-dasharray='5 5'/><line x1='80' y1='105' x2='355' y2='105' stroke-dasharray='5 5'/></g><g><text x='88' y='45'>pH</text><text x='55' y='262'>y</text><text x='58' y='112'>x</text><text x='185' y='215'>a</text><text x='362' y='100'>b</text><text x='65' y='332'>0</text><text x='190' y='332'>25</text><text x='340' y='332'>50</text><text x='390' y='338'>V(NaOH溶液)/mL</text></g></svg>",
+   "id": "mock-douyin21-chem3-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-douyin21-chem3",
+   "province": "全国",
+   "score": 14,
+   "source": "抖音21批化学线B·化学非选择题（无红笔答案，自行求解标注）",
+   "stem": "（14 分）现有中学化学中常见的五种物质：$\\mathrm{Na_2CO_3}$、$\\mathrm{NaHCO_3}$、$\\mathrm{Na_2C_2O_4}$、$\\mathrm{NaHC_2O_4}$、$\\mathrm{FeCl_3}$。已知：$\\mathrm{H_2C_2O_4}$ 和 $\\mathrm{H_2CO_3}$ 的电离常数（常温下）如下表：\n\n|  | $\\mathrm{H_2C_2O_4}$ | $\\mathrm{H_2CO_3}$ |\n| --- | --- | --- |\n| $K_{\\mathrm{a1}}$ | $5.6\\times10^{-2}$ | $4.5\\times10^{-7}$ |\n| $K_{\\mathrm{a2}}$ | $1.5\\times10^{-4}$ | $4.7\\times10^{-11}$ |\n\n（1）$\\mathrm{Na_2CO_3}$ 溶液呈______性（填“酸”“中”或“碱”），用离子方程式表示其原因______。\n\n（2）常温下，pH＝9 的 $\\mathrm{NaHCO_3}$ 溶液中，水电离出来的 $c(\\mathrm{OH^-})=$______$\\mathrm{mol\\cdot L^{-1}}$。\n\n（3）$\\mathrm{NaHCO_3}$ 溶液与 $\\mathrm{NaHC_2O_4}$ 溶液发生反应的离子方程式为______。\n\n（4）用 $\\mathrm{FeCl_3}$ 固体配制 $\\mathrm{FeCl_3}$ 溶液的操作是______。\n\n（5）用 $0.1000\\ \\mathrm{mol\\cdot L^{-1}}$ NaOH 溶液滴定 $25.00\\ \\mathrm{mL}$ $0.1000\\ \\mathrm{mol\\cdot L^{-1}}$ 的 $\\mathrm{H_2C_2O_4}$ 溶液的滴定曲线如图所示。\n\n①a 点溶液中主要溶质的化学式为______。\n\n②x______7（填“>”“＝”或“<”）。\n\n③在 a 点溶液中加入少量 $\\mathrm{Na_2CO_3}$，$\\dfrac{c(\\mathrm{HC_2O_4^-})}{c(\\mathrm{C_2O_4^{2-}})}$ 将______（填“增大”或“减小”）。",
+   "subject": "化学",
+   "tags": [
+    "盐类水解",
+    "电离常数",
+    "中和滴定",
+    "草酸"
+   ],
+   "type": "解答题",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）氮原子核外 7 个电子，2p 轨道 3 个电子分占三个轨道且自旋平行；氨分子中心氮有 3 个成键电子对和 1 对孤电子对，为 $\\mathrm{sp^3}$ 杂化。（2）同周期第一电离能总体增大，但氮 2p 半充满较稳定，故 N>O>B。（3）氨硼烷中氮提供孤电子对、硼提供空轨道形成配位键。（4）右室通氮气发生还原反应为阴极，接电源负极 b，故 a 为正极；左室 Pt 为阳极，水氧化放氧并生成氢离子，氢离子经质子交换膜移向阴极参与 $\\mathrm{N_2+6H^++6e^-=2NH_3}$；转移 6 mol 电子生成 2 mol 氨，质量为 34 g。",
+   "answer": "（1）$\\mathrm{1s}$：↑↓，$\\mathrm{2s}$：↑↓，$\\mathrm{2p}$：↑ ↑ ↑；$\\mathrm{sp^3}$。（2）N>O>B。（3）氮原子（N）。（4）①正；②$\\mathrm{2H_2O-4e^-=O_2↑+4H^+}$；③34。（无红笔答案，自行求解）",
+   "checkpointTags": [
+    "轨道表示式的书写",
+    "第一电离能的递变与反常（ⅡA、ⅤA 高于相邻主族）",
+    "杂化轨道理论（sp、sp²、sp³ 与等性杂化）",
+    "电解计算（电子守恒、pH 变化、电解后恢复）"
+   ],
+   "figure": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360' font-family='serif' font-size='20'><rect width='640' height='360' fill='white'/><g stroke='black' stroke-width='2' fill='none'><rect x='80' y='130' width='210' height='170'/><rect x='310' y='130' width='250' height='170'/><line x1='300' y1='130' x2='300' y2='300'/><rect x='150' y='155' width='26' height='105' fill='black'/><rect x='470' y='155' width='26' height='105' fill='black'/><rect x='255' y='55' width='130' height='42'/><path d='M163 155 L163 76 L255 76 M385 76 L483 76 L483 155'/><path d='M525 130 L525 105 M512 105 L538 105'/></g><g text-anchor='middle'><text x='245' y='70'>a</text><text x='320' y='83'>电源</text><text x='395' y='70'>b</text><text x='120' y='185'>Pt</text><text x='425' y='180'>Cu-Mn</text><text x='425' y='205'>合金</text><text x='525' y='92'>N₂</text><text x='300' y='325'>质子交换膜</text><text x='320' y='350'>0.1 mol·L-1 Na2SO4溶液</text></g></svg>",
+   "figureSvg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360' font-family='serif' font-size='20'><rect width='640' height='360' fill='white'/><g stroke='black' stroke-width='2' fill='none'><rect x='80' y='130' width='210' height='170'/><rect x='310' y='130' width='250' height='170'/><line x1='300' y1='130' x2='300' y2='300'/><rect x='150' y='155' width='26' height='105' fill='black'/><rect x='470' y='155' width='26' height='105' fill='black'/><rect x='255' y='55' width='130' height='42'/><path d='M163 155 L163 76 L255 76 M385 76 L483 76 L483 155'/><path d='M525 130 L525 105 M512 105 L538 105'/></g><g text-anchor='middle'><text x='245' y='70'>a</text><text x='320' y='83'>电源</text><text x='395' y='70'>b</text><text x='120' y='185'>Pt</text><text x='425' y='180'>Cu-Mn</text><text x='425' y='205'>合金</text><text x='525' y='92'>N₂</text><text x='300' y='325'>质子交换膜</text><text x='320' y='350'>0.1 mol·L-1 Na2SO4溶液</text></g></svg>",
+   "id": "mock-douyin21-chem3-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-douyin21-chem3",
+   "province": "全国",
+   "score": 14,
+   "source": "抖音21批化学线B·化学非选择题（无红笔答案，自行求解标注）",
+   "stem": "（14 分）氮及其化合物具有广泛的用途。如 $\\mathrm{NH_3}$、$\\mathrm{NH_3BH_3}$（氨硼烷）是具有广泛应用前景的储氢材料。\n\n（1）基态 N 原子的轨道表示式为______，$\\mathrm{NH_3}$ 的中心原子的杂化轨道类型为______。\n\n（2）基态 B、N、O 的第一电离能由大到小的顺序为______。\n\n（3）$\\mathrm{NH_3BH_3}$ 存在配位键，提供孤电子对的原子是______。\n\n（4）中国科学家研究电催化还原 $\\mathrm{N_2}$ 合成 $\\mathrm{NH_3}$ 已取得成功，装置如图所示（左室 Pt 电极接 a 端，右室 Cu-Mn 合金电极接 b 端并通入 $\\mathrm{N_2}$，两室以质子交换膜分隔，电解质为 $0.1\\ \\mathrm{mol\\cdot L^{-1}}$ $\\mathrm{Na_2SO_4}$ 溶液）。\n\n①a 为电源的______极（填“正”或“负”）。\n\n②Pt 电极上的电极反应式为______。\n\n③当外电路转移 6 mol $\\mathrm{e^-}$ 时，理论上制得 $\\mathrm{NH_3}$ 的质量为______g。",
+   "subject": "化学",
+   "tags": [
+    "轨道表示式",
+    "第一电离能",
+    "配位键",
+    "电催化合成氨",
+    "电解池"
+   ],
+   "type": "解答题",
+   "year": 2026
+  }
+ ]
+}

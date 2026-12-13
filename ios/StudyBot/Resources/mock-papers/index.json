@@ -1,5 +1,5 @@
 {
- "batch": "小红书26批合入（2026-12-13，Victoria明确同意）新增19套/340题（化学128、生物158、数学54；终查重剔除45题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1249套、结构化1242套/17252题，距25000差7748道。三镜像已同步。语文/地理零新增。",
+ "batch": "抖音21批合入（2026-12-13，Victoria明确同意）新增4套/14题（生物1、化学13；终查重剔除1题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1253套、结构化1246套/17266题，距25000差7734道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -38538,12 +38538,136 @@
    "title": "2026届高三第三次调研测试数学",
    "totalScore": 135,
    "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高三年级生物学试卷（抖音21批·非选择题第21题）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin21-bio1",
+   "note": "抖音21批合入（双验闸门，终查重后入库1题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高三年级生物学试卷（抖音21批·非选择题第21题）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 1,
+   "structure": {
+    "objective": 0,
+    "subjective": 1
+   },
+   "structuredFile": "mock-douyin21-bio1.json",
+   "subject": "生物",
+   "title": "高三年级生物学试卷（抖音21批·非选择题第21题）",
+   "totalScore": 11,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高一年级7月份联合考试·化学（25-L-875A）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高一",
+   "id": "mock-douyin21-chem1",
+   "note": "抖音21批合入（双验闸门，终查重后入库7题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高一年级7月份联合考试·化学（25-L-875A）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 7,
+   "structure": {
+    "objective": 7,
+    "subjective": 0
+   },
+   "structuredFile": "mock-douyin21-chem1.json",
+   "subject": "化学",
+   "title": "高一年级7月份联合考试·化学（25-L-875A）",
+   "totalScore": 21,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "高三化学模拟试卷（抖音21批·第2页）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin21-chem2",
+   "note": "抖音21批合入（双验闸门，终查重后入库4题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高三化学模拟试卷（抖音21批·第2页）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 4,
+   "structure": {
+    "objective": 4,
+    "subjective": 0
+   },
+   "structuredFile": "mock-douyin21-chem2.json",
+   "subject": "化学",
+   "title": "高三化学模拟试卷（抖音21批·第2页）",
+   "totalScore": 12,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高三化学模拟试卷（抖音21批·非选择题）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-douyin21-chem3",
+   "note": "抖音21批合入（双验闸门，终查重后入库2题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高三化学模拟试卷（抖音21批·非选择题）",
+    "sourceName": "抖音公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "全国",
+   "questionCount": 2,
+   "structure": {
+    "objective": 0,
+    "subjective": 2
+   },
+   "structuredFile": "mock-douyin21-chem3.json",
+   "subject": "化学",
+   "title": "高三化学模拟试卷（抖音21批·非选择题）",
+   "totalScore": 28,
+   "year": 2026
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 244,
-   "structured": 3171
+   "papers": 247,
+   "structured": 3184
   },
   "数学": {
    "papers": 300,
@@ -38554,8 +38678,8 @@
    "structured": 2862
   },
   "生物": {
-   "papers": 235,
-   "structured": 3155
+   "papers": 236,
+   "structured": 3156
   },
   "英语": {
    "papers": 218,
@@ -38566,11 +38690,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 1249,
+  "papers": 1253,
   "searchIndexEntries": 728,
-  "structuredPapers": 1242,
-  "structuredQuestions": 17252
+  "structuredPapers": 1246,
+  "structuredQuestions": 17266
  },
  "updatedAt": "2026-12-13",
- "version": 119
+ "version": 120
 }
