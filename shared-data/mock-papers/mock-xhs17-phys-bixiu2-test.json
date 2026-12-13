@@ -1,0 +1,469 @@
+{
+ "answerNote": "原卷无答案，16题均为独立求解自制答案解析；分值按选择题每题4分、实验与计算分配至总分100分推定。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs17-phys-bixiu2-test",
+  "province": "必修二",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "合外力不做功时动能不变，仍可做匀速圆周运动；一对滑动摩擦力总功为负；$P=\\dfrac{W}{t}$ 给出平均功率。做功越快即功率越大。",
+   "answer": "B",
+   "checkpointTags": [
+    "功率与平均功率",
+    "摩擦生热与相对路程 Q=f·s相对"
+   ],
+   "id": "mock-xhs17-phys-bixiu2-test-1",
+   "no": "1",
+   "options": [
+    "A. 合外力不做功，物体必定做匀速直线运动",
+    "B. 力对物体做功越快，力的功率一定越大",
+    "C. 一对滑动摩擦力对系统所做的总功一定等于零",
+    "D. 由 $P=\\dfrac{W}{t}$ 可知，只要知道 $W$ 和 $t$ 的值就可以计算出任意时刻的功率"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-test",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高一物理必修2检测卷第1题",
+   "stem": "下列说法正确的是（）",
+   "subject": "物理",
+   "tags": [
+    "功率概念",
+    "摩擦力做功"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "轨道半径越大周期越大、线速度越小；$b$、$c$ 半径相同故周期、加速度、线速度相同，但 $c$ 质量大，向心力大。地球卫星发射速度小于第二宇宙速度。",
+   "answer": "A",
+   "checkpointTags": [
+    "行星运行参量的比较（a、v、ω、T 随 r 变化）",
+    "人造卫星的轨道与运行参量"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">a半径小，b、c半径相同且大</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">a半径小，b、c半径相同且大</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-test-2",
+   "no": "2",
+   "options": [
+    "A. $b$、$c$ 周期相等，且大于 $a$ 的周期",
+    "B. $b$、$c$ 的向心加速度大小相等，且 $b$、$c$ 的向心力大小也相等",
+    "C. $b$、$c$ 的线速度大小相等，且大于 $a$ 的线速度",
+    "D. 因 $c$ 的质量最大，所以发射 $c$ 最不容易，但三个的发射速度都必定大于 $11.2\\ \\mathrm{km\\cdot s^{-1}}$"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-test",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高一物理必修2检测卷第2题",
+   "stem": "如图所示，$a$、$b$、$c$ 是地球大气层外圆形轨道上运行的三颗人造地球卫星，$a$、$b$ 质量相同，且小于 $c$ 的质量，则（图示数据：$a$轨道半径较小，$b$、$c$轨道半径相同且较大）",
+   "subject": "物理",
+   "tags": [
+    "卫星比较",
+    "周期"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "向心力是重力与拉力的合力效果，不是独立的力；加速度为 $g\\tan\\theta$；由 $mg\\tan\\theta=m\\omega^2L\\sin\\theta$ 得周期 $2\\pi\\sqrt{\\dfrac{L\\cos\\theta}{g}}$。D式量纲为速度而非转速。",
+   "answer": "C",
+   "checkpointTags": [
+    "水平面圆周运动（圆盘摩擦、圆锥摆）",
+    "向心力的来源分析（受力分析找指向圆心合力）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">绳长L，夹角θ</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">绳长L，夹角θ</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-test-3",
+   "no": "3",
+   "options": [
+    "A. 摆球受重力、拉力和向心力的作用",
+    "B. 摆球的加速度为 $g\\sin\\theta$",
+    "C. 摆球运动周期为 $2\\pi\\sqrt{\\dfrac{L\\cos\\theta}{g}}$",
+    "D. 摆球运动的转速为 $\\sqrt{\\dfrac{gL}{\\cos\\theta}}\\sin\\theta$"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-test",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高一物理必修2检测卷第3题",
+   "stem": "如图所示，将一质量为 $m$ 的摆球用长为 $L$ 的细绳吊起，上端固定，使摆球在水平面内做匀速圆周运动，细绳就会沿圆锥面旋转，这样就构成了一个圆锥摆，此时细绳与竖直方向的夹角为 $\\theta$，重力加速度为 $g$，下列说法正确的是（图示数据：绳长$L$，与竖直方向夹角$\\theta$）",
+   "subject": "物理",
+   "tags": [
+    "圆锥摆",
+    "周期"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "摩擦力做功，机械能不守恒；$B$点弹簧力为零但有摩擦力，加速度小于 $\\dfrac{g}{2}$。弹簧形变关于 $B$ 对称，摩擦力大小关于 $B$ 对称，$AB$、$BC$ 摩擦做功相等，各为 $\\dfrac{mgh}{2}$；$A$到$B$由能量关系得最大弹性势能为 $\\dfrac{1}{2}mv²$。",
+   "answer": "C",
+   "checkpointTags": [
+    "弹性势能与弹力做功",
+    "用动能定理求变力做功"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">杆倾角30度，B为AC中点，OB原长</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">杆倾角30度，B为AC中点，OB原长</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-test-4",
+   "no": "4",
+   "options": [
+    "A. 小球与直杆组成的系统机械能守恒",
+    "B. 小球通过 $B$ 点时的加速度为 $\\dfrac{g}{2}$",
+    "C. 弹簧具有的最大弹性势能为 $\\dfrac{1}{2}mv²$",
+    "D. 小球通过 $AB$ 段比 $BC$ 段摩擦力做功少"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-test",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高一物理必修2检测卷第4题",
+   "stem": "如图所示，轻质弹簧一端固定在水平面上的光滑转轴 $O$ 上，另一端与套在粗糙固定直杆 $A$ 处质量为 $m$ 的小球（可视为质点）相连。$A$ 点距水平面的高度为 $h$，直杆与水平面的夹角为 $30^\\circ$，$OA=OC$，$B$ 为 $AC$ 的中点，$OB$ 等于弹簧原长。小球从 $A$ 处由静止开始下滑，经过 $B$ 处的速度为 $v$，并恰能停在 $C$ 处。已知重力加速度为 $g$，下列说法正确的是（图示数据：直杆倾角$30^\\circ$，$B$为$AC$中点，$OB$为弹簧原长，$OA=OC$）",
+   "subject": "物理",
+   "tags": [
+    "弹簧与摩擦",
+    "对称性"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "细线与竖直方向夹角为 $\\beta-\\alpha=\\alpha$，拉力竖直分量平衡重力，向心加速度 $a=g\\tan\\alpha$；又 $a=v\\omega$，故 $v\\omega=g\\tan\\alpha$。周期为 $\\dfrac{2\\pi}{\\omega}$，圆周半径为 $(L+R)\\sin\\alpha$，拉力为 $\\dfrac{mg}{\\cos\\alpha}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "水平面圆周运动（圆盘摩擦、圆锥摆）",
+    "v、ω、T 的关系与向心加速度 a=v²/r=ω²r"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">杆长L夹角α，线长R，β=2α</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">杆长L夹角α，线长R，β=2α</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-test-5",
+   "no": "5",
+   "options": [
+    "A. 小球做圆周运动的周期为 $\\dfrac{\\pi}{\\omega}$",
+    "B. 小球做圆周运动的线速度与角速度的比值为 $R\\sin\\beta$",
+    "C. 小球做圆周运动的线速度与角速度的乘积为 $g\\tan\\alpha$",
+    "D. 细线对小球的拉力为 $\\dfrac{mg}{\\cos\\beta}$"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-test",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高一物理必修2检测卷第5题",
+   "stem": "如图所示，在轻杆上端 $B$ 系上一根长为 $R$ 的细线，细线下端连上一个质量为 $m$ 的小球。以轻杆的 $A$ 点为顶点，使轻杆旋转起来，其 $B$ 点在水平面内做匀速圆周运动，轻杆的轨迹为一个母线长为 $L$ 的圆锥，轻杆与中心轴 $AO$ 间的夹角为 $\\alpha$。同时小球在细线的约束下开始做圆周运动，轻杆旋转的角速度为 $\\omega$，小球稳定后，细线与轻杆间的夹角 $\\beta=2\\alpha$。已知重力加速度为 $g$，则（图示数据：杆长$L$与轴夹角$\\alpha$，线长$R$与杆夹角$\\beta=2\\alpha$，小球在杆外侧）",
+   "subject": "物理",
+   "tags": [
+    "旋转杆线",
+    "圆锥摆"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "轨道半径 $r=\\dfrac{v²}{a}$，地球半径 $R=r-h=\\dfrac{v²-ha}{a}$。第一宇宙速度 $v_1=\\sqrt{\\dfrac{GM}{R}}$，且 $GM=ar^2$，代入得 $v_1=\\dfrac{v²}{\\sqrt{v²-ha}}$。周期应为 $\\dfrac{2\\pi v}{a}$，表面重力加速度应为 $\\dfrac{av^4}{(v²-ha)^2}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "第一宇宙速度的推导与双重意义",
+    "人造卫星的轨道与运行参量"
+   ],
+   "id": "mock-xhs17-phys-bixiu2-test-6",
+   "no": "6",
+   "options": [
+    "A. 组合体环绕的周期为 $\\dfrac{2\\pi a}{v}$",
+    "B. 地球的平均密度为 $\\dfrac{3a^2}{4\\pi Gv^4}$",
+    "C. 地球的第一宇宙速度大小为 $\\dfrac{v²}{\\sqrt{v²-ha}}$",
+    "D. 地球表面的重力加速度大小为 $\\dfrac{v²a}{v²-ha}$"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-test",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高一物理必修2检测卷第6题",
+   "stem": "北京时间2022年6月5日10时44分，搭载“神舟十四号”载人飞船的“长征二号”F遥十四运载火箭在酒泉卫星发射中心点火发射，约 $577\\ \\mathrm{s}$ 后，“神舟十四号”载人飞船与火箭成功分离，进入预定轨道，飞行乘组状态良好，发射取得圆满成功。北京时间2022年6月5日17时42分，“神舟十四号”成功对接“天和”核心舱径向端口，整个对接过程历时约 $7\\ \\mathrm{h}$。对接后组合体在距地面高为 $h$ 的轨道上做匀速圆周运动，环绕的向心加速度为 $a$，环绕的线速度为 $v$，引力常量为 $G$，则下列判断正确的是（）",
+   "subject": "物理",
+   "tags": [
+    "第一宇宙速度",
+    "轨道半径"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$P$、$Q$ 速度大小相等，恒力做功为零，$F$ 与位移 $PQ$ 垂直。沿 $PQ$ 方向速度分量恒为 $v\\cos37^\\circ=4\\ \\mathrm{m\\cdot s^{-1}}$，即最小速度，动能最小值 $\\dfrac{1}{2}\\times2\\times4^2=16\\ \\mathrm{J}$。沿 $F$ 方向分量由 $3\\ \\mathrm{m\\cdot s^{-1}}$ 变为 $-3\\ \\mathrm{m\\cdot s^{-1}}$，加速度 $2\\ \\mathrm{m\\cdot s^{-2}}$，时间 $3\\ \\mathrm{s}$，$PQ$ 距离为 $12\\ \\mathrm{m}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "曲线运动的速度方向与产生条件",
+    "动能的表达式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">P点速度与PQ夹角37度</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">P点速度与PQ夹角37度</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-test-7",
+   "no": "7",
+   "options": [
+    "A. 水平恒力 $F$ 的方向与 $PQ$ 连线成 $53^\\circ$ 夹角",
+    "B. 滑块从 $P$ 点到 $Q$ 点做匀速圆周运动",
+    "C. 滑块从 $P$ 点到 $Q$ 点的过程中动能最小值为 $16\\ \\mathrm{J}$",
+    "D. $P$、$Q$ 两点间距离为 $16\\ \\mathrm{m}$"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-test",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高一物理必修2检测卷第7题",
+   "stem": "在光滑的水平面上，一滑块的质量 $m=2\\ \\mathrm{kg}$，在水平方向上恒定的外力 $F=4\\ \\mathrm{N}$ 的作用下运动，如图所示给出了滑块在水平面上运动的一段轨迹，滑块过 $P$、$Q$ 两点时速度大小均为 $v=5\\ \\mathrm{m\\cdot s^{-1}}$。滑块在 $P$ 点的速度方向与 $PQ$ 连线夹角 $\\alpha=37^\\circ$，$\\sin37^\\circ=0.6$，则下列说法中正确的是（图示数据：轨迹由$P$弯向$Q$，$P$点速度与$PQ$夹角$37^\\circ$）",
+   "subject": "物理",
+   "tags": [
+    "恒力曲线运动",
+    "类平抛"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "静摩擦力提供向心力，方向指向圆心；周期由转速决定，与半径无关；静摩擦力大小 $m\\omega^2r$ 随半径变化。",
+   "answer": "AC",
+   "checkpointTags": [
+    "水平面圆周运动（圆盘摩擦、圆锥摆）",
+    "静摩擦力的特点与取值范围"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">木块P在圆盘上绕O转动</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">木块P在圆盘上绕O转动</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-test-8",
+   "no": "8",
+   "options": [
+    "A. 圆盘匀速转动的过程中，$P$ 受到的静摩擦力的方向指向 $O$ 点",
+    "B. 圆盘匀速转动的过程中，$P$ 受到的静摩擦为零",
+    "C. 在转速一定的条件下，不管 $P$ 到 $O$ 的距离如何，$P$ 的运动周期不变",
+    "D. 在转速一定的条件下，不管 $P$ 到 $O$ 的距离如何，$P$ 受到的静摩擦力的大小相同"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-test",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高一物理必修2检测卷第8题",
+   "stem": "如图所示，水平圆盘上有一个木块 $P$，在木块 $P$ 随圆盘一起绕过 $O$ 点的竖直轴转动的情况下，下列说法中正确的是（图示数据：木块$P$在水平圆盘上距轴$O$一定距离）",
+   "subject": "物理",
+   "tags": [
+    "圆盘摩擦",
+    "向心力"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "最大速度时拉力等于重力，$v_m=\\dfrac{600}{40}=15\\ \\mathrm{m\\cdot s^{-1}}$。速度 $12\\ \\mathrm{m\\cdot s^{-1}}$ 时拉力 $\\dfrac{600}{12}=50\\ \\mathrm{N}$，加速度 $2.5\\ \\mathrm{m\\cdot s^{-2}}$。前 $2\\ \\mathrm{s}$ 上升 $10\\ \\mathrm{m}$，其后上升 $50\\ \\mathrm{m}$，克服重力做功 $2000\\ \\mathrm{J}$。由能量关系求得总时间约 $5.75\\ \\mathrm{s}$。",
+   "answer": "AC",
+   "checkpointTags": [
+    "机车启动问题（恒定功率与恒定加速度两种方式）",
+    "功率与平均功率"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">v-t图前2s升到10，后趋近vm</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">v-t图前2s升到10，后趋近vm</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-test-9",
+   "no": "9",
+   "options": [
+    "A. 物体的最大速度 $v_m=15\\ \\mathrm{m\\cdot s^{-1}}$",
+    "B. 物体速度 $v_2=12\\ \\mathrm{m\\cdot s^{-1}}$ 时加速度的大小 $2\\ \\mathrm{m\\cdot s^{-2}}$",
+    "C. 物体从速度 $v_1=10\\ \\mathrm{m\\cdot s^{-1}}$ 时开始，到提升至 $60\\ \\mathrm{m}$ 高度，克服重力所做的功 $2000\\ \\mathrm{J}$",
+    "D. 物体从静止开始，到提升至 $60\\ \\mathrm{m}$ 高度时，所用时间为 $3.5\\ \\mathrm{s}$"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-test",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高一物理必修2检测卷第9题",
+   "stem": "一部电动机通过一轻绳从静止开始向上提起质量为 $m=4.0\\ \\mathrm{kg}$ 的物体，在前 $2.0\\ \\mathrm{s}$ 内绳的拉力恒定，此后电动机保持额定功率 $P_{\\text{额}}=600\\ \\mathrm{W}$ 工作，物体被提升至 $h=60\\ \\mathrm{m}$ 高度时恰好达到最大速度 $v_m$，上述过程的 $v$-$t$ 图像如图所示（$g$取 $10\\ \\mathrm{m\\cdot s^{-2}}$，不计空气阻力），下列说法正确的是（图示数据：$v$-$t$图线前$2\\ \\mathrm{s}$线性升到$10\\ \\mathrm{m\\cdot s^{-1}}$，后曲线趋近$v_m$）",
+   "subject": "物理",
+   "tags": [
+    "电动机提升",
+    "额定功率"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "开始时摩擦力沿斜面向下，加速度 $g\\sin37^\\circ+\\mu g\\cos37^\\circ=12\\ \\mathrm{m\\cdot s^{-2}}$，经 $0.5\\ \\mathrm{s}$ 达到带速，位移 $1.5\\ \\mathrm{m}$；此后随带匀速下滑 $4.5\\ \\mathrm{m}$ 用时 $0.75\\ \\mathrm{s}$，总时间 $1.25\\ \\mathrm{s}$。末动能 $18\\ \\mathrm{J}$，重力势能减少 $36\\ \\mathrm{J}$，机械能减少。滑动阶段相对位移 $1.5\\ \\mathrm{m}$，摩擦生热 $9\\ \\mathrm{J}$；摩擦力总功为 $-18\\ \\mathrm{J}$。",
+   "answer": "AD",
+   "checkpointTags": [
+    "传送带模型初步",
+    "摩擦生热与相对路程 Q=f·s相对"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">传送带倾角37度，上表面向下</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">传送带倾角37度，上表面向下</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-test-10",
+   "no": "10",
+   "options": [
+    "A. 物体由顶端到底端的时间为 $1.25\\ \\mathrm{s}$",
+    "B. 物体由顶端到底端时，机械能增加",
+    "C. 物体克服传送带的摩擦力做功为 $36\\ \\mathrm{J}$",
+    "D. 物体由顶端到底端的过程中，因摩擦而产生的热量为 $9\\ \\mathrm{J}$"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-test",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高一物理必修2检测卷第10题",
+   "stem": "如图所示，倾角为 $37^\\circ$ 的传送带沿逆时针方向以 $v_0=6\\ \\mathrm{m\\cdot s^{-1}}$ 的速度传动，将质量为 $m=1\\ \\mathrm{kg}$ 的可视为质点的物体无初速地放到传送带的顶端，经过一段时间物体到达传送带的底端，已知物体与传送带之间的动摩擦因数为 $\\mu=0.75$，传送带的总长度为 $L=6\\ \\mathrm{m}$，重力加速度 $g$ 取 $10\\ \\mathrm{m\\cdot s^{-2}}$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。则下列说法正确的是（图示数据：传送带倾角$37^\\circ$，上表面向下运动）",
+   "subject": "物理",
+   "tags": [
+    "倾斜传送带",
+    "摩擦生热"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "$ab$ 段牵引力恒为 $5000\\ \\mathrm{N}$，$bc$ 段为恒功率，额定功率 $P=5000\\times10=50\\ \\mathrm{kW}$；$c$ 点牵引力 $4000\\ \\mathrm{N}$ 等于阻力，最大速度 $\\dfrac{50000}{4000}=12.5\\ \\mathrm{m\\cdot s^{-1}}$。匀加速阶段加速度 $\\dfrac{5000-4000}{2000}=0.5\\ \\mathrm{m\\cdot s^{-2}}$，加速到 $10\\ \\mathrm{m\\cdot s^{-1}}$ 用时 $20\\ \\mathrm{s}$；恒功率阶段加速度减小。",
+   "answer": "AC",
+   "checkpointTags": [
+    "机车启动问题（恒定功率与恒定加速度两种方式）",
+    "瞬时功率 P=Fvcosα"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">b点(0.2e-3,10)，c点横坐标0.25e-3</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">b点(0.2e-3,10)，c点横坐标0.25e-3</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-test-11",
+   "no": "11",
+   "options": [
+    "A. 汽车从 $a$ 到 $b$ 持续的时间为 $20\\ \\mathrm{s}$",
+    "B. 汽车由 $b$ 到 $c$ 过程做匀加速直线运动",
+    "C. 汽车额定功率为 $50\\ \\mathrm{kW}$",
+    "D. 汽车能够获得的最大速度为 $12\\ \\mathrm{m\\cdot s^{-1}}$"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-test",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高一物理必修2检测卷第11题",
+   "stem": "汽车在研发过程中都要进行性能测试，如图所示为某次测试中某型号汽车的速度 $v$ 与牵引力 $F$ 大小倒数的 $v$-$\\dfrac{1}{F}$ 图像，$v_m$ 表示最大速度。已知汽车在水平路面上由静止启动，$ab$ 平行于 $v$ 轴，$bc$ 反向延长过原点 $O$。已知阻力恒定，汽车质量为 $2\\times10^3\\ \\mathrm{kg}$，下列说法正确的是（图示数据：$b$点坐标$\\left(\\dfrac{1}{5}\\times10^{-3}\\ \\mathrm{N^{-1}},10\\ \\mathrm{m\\cdot s^{-1}}\\right)$，$c$点横坐标$\\dfrac{1}{4}\\times10^{-3}\\ \\mathrm{N^{-1}}$）",
+   "subject": "物理",
+   "tags": [
+    "汽车启动图像",
+    "恒功率"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "第一段加速度大小 $10\\ \\mathrm{m\\cdot s^{-2}}$，摩擦力沿斜面向下，$g\\sin37^\\circ+\\mu g\\cos37^\\circ=10$ 得 $\\mu=0.5$，摩擦力做负功；$0.5\\ \\mathrm{s}$ 后物块与带同速一起减速，静摩擦力沿斜面向上，做正功。滑动阶段相对位移 $0.625\\ \\mathrm{m}$，生热 $2.5\\ \\mathrm{J}$。摩擦力做功第一段 $-15\\ \\mathrm{J}$、第二段 $2.5\\ \\mathrm{J}$，共 $-12.5\\ \\mathrm{J}$。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "传送带模型初步",
+    "摩擦生热与相对路程 Q=f·s相对"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">v-t图线(0,10)-(0.5,5)-(1.5,0)</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">v-t图线(0,10)-(0.5,5)-(1.5,0)</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-test-12",
+   "no": "12",
+   "options": [
+    "A. 传送带对物体先做负功后做正功",
+    "B. 传送带与物块间的动摩擦因数为0.5",
+    "C. 因摩擦产生的热量为 $27.5\\ \\mathrm{J}$",
+    "D. 传送带对物体做的功为 $-12.5\\ \\mathrm{J}$"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-test",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高一物理必修2检测卷第12题",
+   "stem": "如图所示，在 $t=0$ 时刻，一质量为 $1\\ \\mathrm{kg}$、可视为质点的物块冲上一足够长、倾角为 $37^\\circ$ 的传送带底端，同时传送带顺时针匀减速转动直至停止。取平行于传送带向上为正方向，物块前 $1.5\\ \\mathrm{s}$ 内的速度—时间图像如图所示，不计空气阻力，重力加速度 $g$ 取 $10\\ \\mathrm{m\\cdot s^{-2}}$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。物体在传送带上向上运动到最高点的过程中，下列说法正确的是（图示数据：$v$-$t$图线由$(0,10)$到$(0.5,5)$再到$(1.5,0)$，单位为$\\mathrm{m\\cdot s^{-1}}$与$\\mathrm{s}$）",
+   "subject": "物理",
+   "tags": [
+    "传送带减速",
+    "v-t图像"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "$B$点速度 $v_B=\\dfrac{7.06-3.14}{2\\times0.02}\\times10^{-2}=0.98\\ \\mathrm{m\\cdot s^{-1}}$；$O$点近似为释放点，$\\Delta E_{\\mathrm{k}}=\\dfrac{1}{2}mv_B^2\\approx0.48\\ \\mathrm{J}$，$\\Delta E_{\\mathrm{p}}=-mg\\times0.0501\\approx-0.49\\ \\mathrm{J}$。质量在比较中约去，不需天平；打点计时器需交流电源，测距离需刻度尺。",
+   "answer": "(1)A；(2)AB；(3)$-0.49$，0.48；(4)C",
+   "checkpointTags": [
+    "实验原理与器材选择（纸带、重物）",
+    "误差分析（空气阻力与摩擦）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">OA=3.14cm OB=5.01cm OC=7.06cm</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">OA=3.14cm OB=5.01cm OC=7.06cm</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-test-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs17-phys-bixiu2-test",
+   "province": "必修二",
+   "score": 10,
+   "source": "小红书17批高一物理必修2检测卷第13题",
+   "stem": "利用图所示装置做“验证机械能守恒定律”实验。（图示数据：纸带上$O$、$A$、$B$、$C$点到$O$距离依次为0、$3.14$、$5.01$、$7.06$，单位$\\mathrm{cm}$；$O$与下一点距离$2\\ \\mathrm{mm}$）(1)为验证机械能是否守恒，需要比较重物下落过程中任意两点间的____。A. 动能变化量与势能变化量；B. 速度变化量与势能变化量；C. 速度变化量与高度变化量。(2)除带夹子的重物、纸带、铁架台（含铁夹）、电磁打点计时器、重物导线及开关外，在下列器材中，还必须使用的器材有____。A. 交流电源；B. 刻度尺；C. 天平（含砝码）；D. 秒表。(3)实验中，先接通电源，再释放重物，已知重物质量 $m=1\\ \\mathrm{kg}$，在纸带上打出一系列的点，如图所示（打点间隔为 $0.02\\ \\mathrm{s}$），$g=9.8\\ \\mathrm{m\\cdot s^{-2}}$，纸带上所标数据单位 $\\mathrm{cm}$；其中 $O$ 点与下一点之间距离为 $2\\ \\mathrm{mm}$，那么从打 $O$ 点到打 $B$ 点的过程中：重物的重力势能变化量 $\\Delta E_{\\mathrm{p}}=$____$\\mathrm{J}$，动能变化量 $\\Delta E_{\\mathrm{k}}=$____$\\mathrm{J}$（结果保留两位有效数字）。(4)大多数学生的实验结果显示，重力势能的减少量略大于动能的增加量，出现这种结果的原因是____。A. 利用公式 $v=gt$ 计算重物速度；B. 利用公式 $v=\\sqrt{2gh}$ 计算重物速度；C. 存在空气阻力和摩擦阻力的影响；D. 没有采用多次实验取平均值的方法。",
+   "subject": "物理",
+   "tags": [
+    "验证机械能守恒",
+    "纸带数据"
+   ],
+   "type": "实验",
+   "year": 2025
+  },
+  {
+   "analysis": "平衡时沙桶重力等于滑块重力沿斜面分量，沙桶总质量为 $M\\sin\\theta$。光电门测速 $v=\\dfrac{b}{\\Delta t}$。滑块上升 $d\\sin\\theta$ 且获得动能；沙桶总质量为 $M\\sin\\theta+\\Delta m$，下降 $d$ 且获得相同速率的动能，机械能减少量为重力势能减少减去动能增加。",
+   "answer": "(1)①$M\\sin\\theta$；②$\\dfrac{b}{\\Delta t}$；(2)$\\Delta E_1=\\dfrac{1}{2}M\\left(\\dfrac{b}{\\Delta t}\\right)^2+Mgd\\sin\\theta$，$\\Delta E_2=(M\\sin\\theta+\\Delta m)gd-\\dfrac{1}{2}(M\\sin\\theta+\\Delta m)\\left(\\dfrac{b}{\\Delta t}\\right)^2$",
+   "checkpointTags": [
+    "系统（连接体、弹簧）的机械能守恒",
+    "实验原理与器材选择（纸带、重物）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">滑块P点，光电门Q点，距离d</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">滑块P点，光电门Q点，距离d</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-test-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs17-phys-bixiu2-test",
+   "province": "必修二",
+   "score": 10,
+   "source": "小红书17批高一物理必修2检测卷第14题",
+   "stem": "某同学利用气垫导轨验证机械能守恒定律，实验装置如图所示。一倾斜导轨与水平桌面的夹角为 $\\theta$，导轨底端 $P$ 点有一带挡光片的滑块，滑块和挡光片的总质量为 $M$，挡光片的宽度为 $b$，滑块与沙桶由跨过轻质光滑定滑轮的细绳相连，滑块与导轨间的摩擦可忽略，导轨上的 $Q$ 点处固定一个光电门。挡光片到光电门的距离为 $d$，重力加速度为 $g$。（图示数据：滑块在斜轨底端$P$，光电门在上方$Q$，沙桶悬挂于滑轮另一侧）(1)实验时，该同学进行了如下操作：①调节细沙的质量，使滑块和沙桶恰好处于静止状态，则沙桶和细沙的总质量为____。（用已知物理量和字母表示）②在沙桶中再加入质量为 $\\Delta m$ 的细沙，让滑块从 $P$ 点由静止开始运动，已知光电门记录挡光片挡光的时间为 $\\Delta t$，则滑块通过 $Q$ 点时的瞬时速度为____。（用已知物理量和字母表示）(2)在滑块从 $P$ 点运动到 $Q$ 点的过程中，滑块的机械能增加量 $\\Delta E_1=$____。沙桶和细沙的机械能减少量 $\\Delta E_2=$____。（均用已知物理量和字母表示）(3)若在误差允许的范围内，$\\Delta E_1=\\Delta E_2$，则机械能守恒定律得到验证。",
+   "subject": "物理",
+   "tags": [
+    "气垫导轨",
+    "光电门"
+   ],
+   "type": "实验",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)$x=0$ 时加速度等于表面重力加速度，故 $g_A:g_B=2a_0:4a_0=1:2$。密度相等时 $g\\propto R$，故 $R_B=2R_A$，$M_B=8m_0$。(2)$T_1=2\\pi\\sqrt{\\dfrac{d^3}{GM_B}}=2\\pi\\sqrt{\\dfrac{d^3}{8Gm_0}}$。(3)双星总质量 $9m_0$，$T_2=2\\pi\\sqrt{\\dfrac{d^3}{9Gm_0}}$，比值 $\\dfrac{T_2}{T_1}=\\sqrt{\\dfrac{8}{9}}=\\dfrac{2\\sqrt{2}}{3}$。",
+   "answer": "(1)$1:2$；(2)$2\\pi\\sqrt{\\dfrac{d^3}{8Gm_0}}$；(3)$\\dfrac{2\\sqrt{2}}{3}$",
+   "checkpointTags": [
+    "双星模型（周期同、向心力同、半径和等于间距）",
+    "天体表面与高空的重力加速度"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">a-x实线截距2a0，虚线4a0</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">a-x实线截距2a0，虚线4a0</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-test-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs17-phys-bixiu2-test",
+   "province": "必修二",
+   "score": 16,
+   "source": "小红书17批高一物理必修2检测卷第15题",
+   "stem": "宇宙空间有两颗相距较远、中心距离为 $d$ 的星球 $A$ 和星球 $B$。在星球 $A$ 上将一轻弹簧竖直固定在水平桌面上，把物体 $P$ 轻放在弹簧上端，如图（a）所示，$P$ 由静止向下运动，其加速度 $a$ 与弹簧的压缩量 $x$ 间的关系如图（b）中实线所示。在星球 $B$ 上用完全相同的弹簧和物体 $P$ 完成同样的过程，其 $a$-$x$ 关系如图（b）中虚线所示。已知两星球密度相等。星球 $A$ 的质量为 $m_0$，引力常量为 $G$。假设两星球均为质量均匀分布的球体。（图示数据：实线$a$轴截距为$2a_0$，虚线截距为$4a_0$，两线斜率相同）(1)求星球 $A$ 和星球 $B$ 的表面重力加速度的比值；(2)若将星球 $A$ 看成是以星球 $B$ 为中心天体的一颗卫星，求星球 $A$ 的运行周期 $T_1$；(3)若将星球 $A$ 和星球 $B$ 看成是远离其他星球的双星模型，这样算得的两星球做匀速圆周运动的周期为 $T_2$。求此情形中的周期 $T_2$ 与上述第（2）问中的周期 $T_1$ 的比值。",
+   "subject": "物理",
+   "tags": [
+    "双星模型",
+    "表面重力"
+   ],
+   "type": "计算",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)逆时针时物块在传送带上受向左摩擦力，到 $D$ 点动能为 $E_{\\mathrm{p}}-\\mu mg(2L)=E_{\\mathrm{p}}-5$。不脱离半圆轨道要求 $v_D\\le\\sqrt{2gR}$ 或 $v_D\\ge\\sqrt{5gR}$，对应 $E_{\\mathrm{p}}\\le7\\ \\mathrm{J}$ 或 $E_{\\mathrm{p}}\\ge15\\ \\mathrm{J}$。(2)取 $E_{\\mathrm{p}}=7\\ \\mathrm{J}$，到 $C$ 点速度为 $3\\ \\mathrm{m\\cdot s^{-1}}$；顺时针传送带使物块在 $D$ 点速度至多为 $\\sqrt{19}\\ \\mathrm{m\\cdot s^{-1}}$，达不到 $\\sqrt{5gR}$，故须 $v_D\\le\\sqrt{2gR}$，即带速 $v\\le2\\sqrt{2}\\ \\mathrm{m\\cdot s^{-1}}$。(3)逆时针且 $E_{\\mathrm{p}}=7\\ \\mathrm{J}$ 时物块在传送带上向右滑行 $1.8\\ \\mathrm{m}$ 后返回，向左回到 $C$ 点的速度为 $\\min(v,3)\\ \\mathrm{m\\cdot s^{-1}}$，再在 $BC$ 段减速停下，距 $C$ 点 $d=\\dfrac{\\min(v,3)^2}{2\\mu g}$，即分段关系如答案。",
+   "answer": "(1)弹性势能 $E_{\\mathrm{p}}\\le7\\ \\mathrm{J}$ 或 $E_{\\mathrm{p}}\\ge15\\ \\mathrm{J}$；(2)传送带速度 $v\\le2\\sqrt{2}\\ \\mathrm{m\\cdot s^{-1}}$；(3)当 $v\\le3\\ \\mathrm{m\\cdot s^{-1}}$ 时 $d=\\dfrac{v²}{5}$（$d$以米计、$v$以米每秒计），当 $v>3\\ \\mathrm{m\\cdot s^{-1}}$ 时 $d=1.8\\ \\mathrm{m}$",
+   "checkpointTags": [
+    "圆周运动临界问题的一般方法",
+    "传送带模型初步"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">BC=CD=2m，半圆半径0.4m，D最低E最高</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">BC=CD=2m，半圆半径0.4m，D最低E最高</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-test-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs17-phys-bixiu2-test",
+   "province": "必修二",
+   "score": 16,
+   "source": "小红书17批高一物理必修2检测卷第16题",
+   "stem": "如图所示，水平轨道 $OC$ 的右端 $C$ 贴近同高度的水平传送带轨道的左端，其中 $OB$ 段光滑，$BC$ 段粗糙，传送带与竖直面内的光滑半圆形轨道 $DE$ 相切于 $D$ 点，已知 $BC=CD=L=2\\ \\mathrm{m}$，圆轨道半径 $R=0.4\\ \\mathrm{m}$，弹簧左端固定在墙壁上，自由放置时其右端在 $B$ 点。一个质量 $m=0.5\\ \\mathrm{kg}$ 的物块（视为质点）将弹簧压缩到 $A$ 点并锁定，物块与水平轨道 $BC$、传送带间的动摩擦因数均为 $\\mu=0.25$，重力加速度 $g=10\\ \\mathrm{m\\cdot s^{-2}}$。（图示数据：弹簧在左，$BC$粗糙段与传送带$CD$各长$2\\ \\mathrm{m}$，半圆轨道$DE$半径$0.4\\ \\mathrm{m}$，$D$为最低点、$E$为最高点）(1)若传送带逆时针转动，要使物块始终不脱离轨道，解除锁定前弹簧的弹性势能多大？(2)若传送带顺时针转动，锁定前弹簧的弹性势能取第（1）问中的最大值，若要使物块在半圆轨道上运动的过程中不脱离轨道，试计算传送带的速度范围；(3)在第（1）问的情形下，且弹簧的弹性势能取最大值，试写出物块最后的静止位置到 $C$ 点的间距 $d$ 与传送带速度 $v$ 间的定量关系。",
+   "subject": "物理",
+   "tags": [
+    "传送带与半圆轨道",
+    "临界条件"
+   ],
+   "type": "计算",
+   "year": 2025
+  }
+ ]
+}

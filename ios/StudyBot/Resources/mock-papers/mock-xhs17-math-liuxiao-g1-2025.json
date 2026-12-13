@@ -1,0 +1,535 @@
+{
+ "answerNote": "原卷含参考答案、提示及评分细则，19题逐题独立复算与参考答案一致后收录；第17题按相邻差成3倍的指数增长特征选模型③，与参考答案一致。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs17-math-liuxiao-g1-2025",
+  "province": "六校联考",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "$N$为函数$y=\\lg(x-1)$的定义域$\\{x\\mid x>1\\}$，与$M=[-1,2]$求交集得$(1,2]$。",
+   "answer": "A",
+   "checkpointTags": [
+    "并集与交集",
+    "对数函数的概念与定义域",
+    "用数轴求交、并、补"
+   ],
+   "id": "mock-xhs17-math-liuxiao-g1-2025-1",
+   "no": "1",
+   "options": [
+    "A. $(1,2]$",
+    "B. $[1,2]$",
+    "C. $(1,2)$",
+    "D. $[1,2)$"
+   ],
+   "paperId": "mock-xhs17-math-liuxiao-g1-2025",
+   "province": "六校联考",
+   "score": 5,
+   "source": "小红书17批paper14六校联考高一数学第1题",
+   "stem": "设集合$M=\\{x\\mid-1\\leqslant x\\leqslant2\\}$，集合$N=\\{x\\mid y=\\lg(x-1)\\}$，则$M\\cap N=$",
+   "subject": "数学",
+   "tags": [
+    "集合交集",
+    "对数定义域"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "A取$a=0,b=-1$不成立；B取$c,d$为负数可不成立；C取$a=-1,b=1$不成立；D由$ac^{2}>bc^{2}$知$c^{2}>0$，两边除以$c^{2}$得$a>b$，为真命题。",
+   "answer": "D",
+   "checkpointTags": [
+    "不等式的性质体系",
+    "不等式性质的辨析与证明"
+   ],
+   "id": "mock-xhs17-math-liuxiao-g1-2025-2",
+   "no": "2",
+   "options": [
+    "A. 若$a>b$，则$a^{2}>b^{2}$",
+    "B. 若$a>b>0$，$c>d$，则$ac>bd$",
+    "C. 若$a<b$，则$\\dfrac{1}{a}>\\dfrac{1}{b}$",
+    "D. 若$ac^{2}>bc^{2}$，则$a>b$"
+   ],
+   "paperId": "mock-xhs17-math-liuxiao-g1-2025",
+   "province": "六校联考",
+   "score": 5,
+   "source": "小红书17批paper14六校联考高一数学第2题",
+   "stem": "对于任意实数$a,b,c,d$，以下四个命题中的真命题是",
+   "subject": "数学",
+   "tags": [
+    "不等式性质",
+    "反例"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "令$t=\\sqrt{x}+1\\geqslant1$，则$x=(t-1)^{2}$，$f(t)=(t-1)^{2}+2(t-1)=t^{2}-1$，故$f(x)=x^{2}-1$（$x\\geqslant1$）。",
+   "answer": "C",
+   "checkpointTags": [
+    "求函数解析式（待定系数、换元、配凑、方程组法）",
+    "函数的定义域（具体型）"
+   ],
+   "id": "mock-xhs17-math-liuxiao-g1-2025-3",
+   "no": "3",
+   "options": [
+    "A. $x^{2}+1$",
+    "B. $x^{2}-1$",
+    "C. $x^{2}-1\\ (x\\geqslant1)$",
+    "D. $x^{2}+1\\ (x\\geqslant1)$"
+   ],
+   "paperId": "mock-xhs17-math-liuxiao-g1-2025",
+   "province": "六校联考",
+   "score": 5,
+   "source": "小红书17批paper14六校联考高一数学第3题",
+   "stem": "已知$f\\left(\\sqrt{x}+1\\right)=x+2\\sqrt{x}$，则$f(x)=$",
+   "subject": "数学",
+   "tags": [
+    "换元法",
+    "函数解析式"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "定义域为$\\{x\\mid x\\ne0\\}$，$f(-x)=-x\\ln\\left|x\\right|=-f(x)$，为奇函数，图象关于原点对称，排除A、C；$f\\left(\\dfrac{1}{\\mathrm{e}}\\right)=-\\dfrac{1}{\\mathrm{e}}<0$，排除D。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "奇偶性的概念与图像特征",
+    "函数图像的识别（排除法）",
+    "奇偶性的判断与证明"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 146\" width=\"460\" height=\"146\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">A 关于y轴对称，(0,1)内为正</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">B 关于原点对称，(0,1)内为负</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">C 关于y轴对称</text><text x=\"18\" y=\"118\" font-size=\"15\" font-family=\"sans-serif\">D 关于原点对称，(0,1)内为正</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 146\" width=\"460\" height=\"146\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">A 关于y轴对称，(0,1)内为正</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">B 关于原点对称，(0,1)内为负</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">C 关于y轴对称</text><text x=\"18\" y=\"118\" font-size=\"15\" font-family=\"sans-serif\">D 关于原点对称，(0,1)内为正</text></svg>",
+   "id": "mock-xhs17-math-liuxiao-g1-2025-4",
+   "no": "4",
+   "options": [
+    "A. 图A",
+    "B. 图B",
+    "C. 图C",
+    "D. 图D"
+   ],
+   "paperId": "mock-xhs17-math-liuxiao-g1-2025",
+   "province": "六校联考",
+   "score": 5,
+   "source": "小红书17批paper14六校联考高一数学第4题",
+   "stem": "函数$f(x)=x\\ln\\left|x\\right|$的图象可能是（图示数据：A图象关于$y$轴对称且在$(0,1)$内为正；B图象关于原点对称，在$(0,1)$内为负、$(1,+\\infty)$内为正且过$(\\pm1,0)$；C图象关于$y$轴对称；D图象关于原点对称但在$(0,1)$内为正）",
+   "subject": "数学",
+   "tags": [
+    "函数图像",
+    "奇偶性"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "左段在$x<0$上递增需对称轴$x=a\\geqslant0$；衔接处需左段在$0$处的极限值$4$不大于右段$f(0)=a$，即$a\\geqslant4$。故$a$的取值范围是$[4,+\\infty)$。",
+   "answer": "D",
+   "checkpointTags": [
+    "分段函数的单调性与值域",
+    "单调性含参问题",
+    "二次函数的图像与性质（一元二次型）"
+   ],
+   "id": "mock-xhs17-math-liuxiao-g1-2025-5",
+   "no": "5",
+   "options": [
+    "A. $(-\\infty,0)$",
+    "B. $[0,+\\infty)$",
+    "C. $[0,4]$",
+    "D. $[4,+\\infty)$"
+   ],
+   "paperId": "mock-xhs17-math-liuxiao-g1-2025",
+   "province": "六校联考",
+   "score": 5,
+   "source": "小红书17批paper14六校联考高一数学第5题",
+   "stem": "已知函数$f(x)=\\begin{cases}-x^{2}+2ax+4,&x<0,\\\\\\ln(x+1)+a,&x\\geqslant0\\end{cases}$在$\\mathbf{R}$上单调递增，则实数$a$的取值范围是",
+   "subject": "数学",
+   "tags": [
+    "分段单调",
+    "二次函数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$a=-\\log_{2}3<-1$，$b=-\\log_{3}2\\in(-1,0)$，$c=3^{-\\frac{1}{2}}>0$，故$c>b>a$。",
+   "answer": "C",
+   "checkpointTags": [
+    "对数型函数比较大小",
+    "指数型函数比较大小",
+    "对数函数的图像与性质"
+   ],
+   "id": "mock-xhs17-math-liuxiao-g1-2025-6",
+   "no": "6",
+   "options": [
+    "A. $a>b>c$",
+    "B. $a>c>b$",
+    "C. $c>b>a$",
+    "D. $c>a>b$"
+   ],
+   "paperId": "mock-xhs17-math-liuxiao-g1-2025",
+   "province": "六校联考",
+   "score": 5,
+   "source": "小红书17批paper14六校联考高一数学第6题",
+   "stem": "已知$a=\\log_{2}\\dfrac{1}{3}$，$b=\\log_{3}\\dfrac{1}{2}$，$c=3^{-\\frac{1}{2}}$，则",
+   "subject": "数学",
+   "tags": [
+    "对数比较",
+    "指数比较"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "图象过原点得$a+b=0$；$\\left|x\\right|\\to+\\infty$时$\\left(\\dfrac{1}{3}\\right)^{\\left|x\\right|}\\to0$，渐近线为$y=b$，故$b=3$，$a=-3$。$f(x)=3-3\\left(\\dfrac{1}{3}\\right)^{\\left|x\\right|}$，值域为$[0,3)$，有最小值$0$。",
+   "answer": "B",
+   "checkpointTags": [
+    "指数函数的图像与性质",
+    "函数的值域（常见求法）",
+    "对称变换（翻折：|f(x)| 与 f(|x|)）"
+   ],
+   "id": "mock-xhs17-math-liuxiao-g1-2025-7",
+   "no": "7",
+   "options": [
+    "A. 最大值$0$",
+    "B. 最小值$0$",
+    "C. 最大值$-3$",
+    "D. 最小值$-3$"
+   ],
+   "paperId": "mock-xhs17-math-liuxiao-g1-2025",
+   "province": "六校联考",
+   "score": 5,
+   "source": "小红书17批paper14六校联考高一数学第7题",
+   "stem": "已知函数$f(x)=a\\left(\\dfrac{1}{3}\\right)^{\\left|x\\right|}+b$的图象过原点，且无限接近于直线$y=3$但又不与该直线相交，则函数$f(x)$有",
+   "subject": "数学",
+   "tags": [
+    "指数函数",
+    "值域"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由图象知$x_{1},x_{2}$关于$x=-1$对称，$x_{1}+x_{2}=-2$；$0<x_{3}<1<x_{4}$且$\\left|\\log_{4}x_{3}\\right|=\\left|\\log_{4}x_{4}\\right|$，得$x_{3}x_{4}=1$。四根条件给出$0<k\\leqslant1$，故$1<x_{4}\\leqslant4$。所求式$= \\dfrac{4}{x_{4}}+2x_{4}$，该函数在$\\left(1,\\sqrt{2}\\right)$上递减、在$\\left(\\sqrt{2},4\\right)$上递增，最小值$4\\sqrt{2}$（$x_{4}=\\sqrt{2}$），最大值$9$（$x_{4}=4$），取值范围为$\\left[4\\sqrt{2},9\\right]$。",
+   "answer": "D",
+   "checkpointTags": [
+    "图像交点与方程根的个数",
+    "对数函数的图像与性质",
+    "函数的最大（小）值"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"22\" font-size=\"15\" font-family=\"sans-serif\">y=f(x) 与 y=k 的交点</text><line x1=\"60\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"black\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"35\" stroke=\"black\"/><polyline points=\"['70,70', '130,170', '190,90', '215,180', '255,200', '320,150', '420,105']\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><text x=\"120\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">-2</text><text x=\"185\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">-1</text><text x=\"240\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">O</text><text x=\"300\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">1</text><text x=\"52\" y=\"60\" font-size=\"14\" font-family=\"sans-serif\">y</text><text x=\"418\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">x</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"22\" font-size=\"15\" font-family=\"sans-serif\">y=f(x) 与 y=k 的交点</text><line x1=\"60\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"black\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"35\" stroke=\"black\"/><polyline points=\"['70,70', '130,170', '190,90', '215,180', '255,200', '320,150', '420,105']\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><text x=\"120\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">-2</text><text x=\"185\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">-1</text><text x=\"240\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">O</text><text x=\"300\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">1</text><text x=\"52\" y=\"60\" font-size=\"14\" font-family=\"sans-serif\">y</text><text x=\"418\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">x</text></svg>",
+   "id": "mock-xhs17-math-liuxiao-g1-2025-8",
+   "no": "8",
+   "options": [
+    "A. $\\left[4\\sqrt{2},6\\right)$",
+    "B. $\\left[2,4\\sqrt{2}\\right)$",
+    "C. $\\left(2,4\\sqrt{2}\\right]$",
+    "D. $\\left[4\\sqrt{2},9\\right]$"
+   ],
+   "paperId": "mock-xhs17-math-liuxiao-g1-2025",
+   "province": "六校联考",
+   "score": 5,
+   "source": "小红书17批paper14六校联考高一数学第8题",
+   "stem": "已知函数$f(x)=\\begin{cases}\\left|x+1\\right|,&x\\leqslant0,\\\\\\left|\\log_{4}x\\right|,&x>0,\\end{cases}$若方程$f(x)=k$有$4$个不同的根$x_{1},x_{2},x_{3},x_{4}$，且$x_{1}<x_{2}<x_{3}<x_{4}$，则$\\dfrac{4}{x_{3}x_{4}^{2}}-x_{4}(x_{1}+x_{2})$的取值范围是",
+   "subject": "数学",
+   "tags": [
+    "函数图像",
+    "方程根",
+    "对数函数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "A：全称命题否定为存在命题且结论否定，正确。B：$k=0$时不等式为$-\\dfrac{3}{8}<0$成立；$k\\ne0$时需$k<0$且$\\Delta=k^{2}+3k<0$，得$-3<k<0$，合得$(-3,0]$，正确。C：$a=b$可推出$ac=bc$，反之$c=0$时不成立，故为必要不充分条件，正确。D：两不同正根还需$\\Delta=4-4m>0$即$m<1$，仅$m>0$不够，错误。",
+   "answer": "ABC",
+   "checkpointTags": [
+    "命题的否定",
+    "一元二次不等式恒成立问题",
+    "充分条件、必要条件与充要条件的概念"
+   ],
+   "id": "mock-xhs17-math-liuxiao-g1-2025-9",
+   "no": "9",
+   "options": [
+    "A. 命题“$\\forall x\\in\\mathbf{R}$，$x^{2}>-1$”的否定是“$\\exists x\\in\\mathbf{R}$，$x^{2}\\leqslant-1$”",
+    "B. 不等式$2kx^{2}+kx-\\dfrac{3}{8}<0$对一切实数$x$都成立，则实数$k$的取值范围是$(-3,0]$",
+    "C. “$ac=bc$”是“$a=b$”的必要不充分条件",
+    "D. 若$m>0$，则关于$x$的方程$x^{2}-2x+m=0$有两个不同的正根"
+   ],
+   "paperId": "mock-xhs17-math-liuxiao-g1-2025",
+   "province": "六校联考",
+   "score": 6,
+   "source": "小红书17批paper14六校联考高一数学第9题",
+   "stem": "下列说法正确的是",
+   "subject": "数学",
+   "tags": [
+    "命题否定",
+    "恒成立",
+    "充要条件"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "A：$2=x+2y\\geqslant2\\sqrt{2xy}$，$xy\\leqslant\\dfrac{1}{2}$，$x=1,y=\\dfrac{1}{2}$时取等，正确。B：$\\dfrac{1}{x}+\\dfrac{2}{y}=\\dfrac{1}{2}\\left(\\dfrac{1}{x}+\\dfrac{2}{y}\\right)(x+2y)=\\dfrac{1}{2}\\left(5+\\dfrac{2y}{x}+\\dfrac{2x}{y}\\right)\\geqslant\\dfrac{9}{2}$，$x=y=\\dfrac{2}{3}$时取等，最小值是$\\dfrac{9}{2}$不是$9$，错误。C：$2^{x}+4^{y}\\geqslant2\\sqrt{2^{x+2y}}=4$，$x=1,y=\\dfrac{1}{2}$时取等，正确。D：$x=2-2y$，$x^{2}+y^{2}=5y^{2}-8y+4=5\\left(y-\\dfrac{4}{5}\\right)^{2}+\\dfrac{4}{5}$，最小值$\\dfrac{4}{5}$，错误。",
+   "answer": "AC",
+   "checkpointTags": [
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "常数代换（“1”的代换）",
+    "二次函数在闭区间上的最值"
+   ],
+   "id": "mock-xhs17-math-liuxiao-g1-2025-10",
+   "no": "10",
+   "options": [
+    "A. $xy$的最大值是$\\dfrac{1}{2}$",
+    "B. $\\dfrac{1}{x}+\\dfrac{2}{y}$的最小值是$9$",
+    "C. $2^{x}+4^{y}$的最小值是$4$",
+    "D. $x^{2}+y^{2}$的最小值是$1$"
+   ],
+   "paperId": "mock-xhs17-math-liuxiao-g1-2025",
+   "province": "六校联考",
+   "score": 6,
+   "source": "小红书17批paper14六校联考高一数学第10题",
+   "stem": "已知$x>0$，$y>0$，且$x+2y=2$，则",
+   "subject": "数学",
+   "tags": [
+    "基本不等式",
+    "最值"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "A：$m=1$时$h(x)=g(x)-1=\\dfrac{1-2^{x}}{1+2^{x}}$，$h(-x)=-h(x)$，为奇函数，正确。B：由A得$g(-x)+g(x)=2$，所求和$=10\\times2+g(0)=21$，错误。C：可验证$g\\left(\\log_{2}m+x\\right)+g\\left(\\log_{2}m-x\\right)=\\dfrac{2}{m}$，故图象关于点$\\left(\\log_{2}m,\\dfrac{1}{m}\\right)$中心对称，正确。D：$g$为减函数，$\\log_{2}(2m)=1+\\log_{2}m>\\log_{2}m$，故两项分别小于$g\\left(\\log_{2}m+x\\right)$与$g\\left(\\log_{2}m-x\\right)$，和小于$\\dfrac{2}{m}$，正确。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "函数的对称性（轴对称与中心对称）",
+    "奇偶性的判断与证明",
+    "指数函数的图像与性质"
+   ],
+   "id": "mock-xhs17-math-liuxiao-g1-2025-11",
+   "no": "11",
+   "options": [
+    "A. 若$m=1$，则函数$y=g(x)-1$为奇函数",
+    "B. 若$m=1$，则$g(-10)+g(-9)+\\cdots+g(9)+g(10)=20$",
+    "C. 函数$g(x)$的图象必有对称中心",
+    "D. $\\forall x\\in\\mathbf{R}$，$g\\left[\\log_{2}(2m)+x\\right]+g\\left[\\log_{2}(2m)-x\\right]<\\dfrac{2}{m}$"
+   ],
+   "paperId": "mock-xhs17-math-liuxiao-g1-2025",
+   "province": "六校联考",
+   "score": 6,
+   "source": "小红书17批paper14六校联考高一数学第11题",
+   "stem": "函数$y=f(x)$的图象关于坐标原点成中心对称图形的充要条件是函数$y=f(x)$为奇函数，该结论可以推广为：函数$y=f(x)$的图象关于点$P(a,b)$成中心对称图形的充要条件是函数$y=f(x+a)-b$为奇函数。已知函数$g(x)=\\dfrac{2}{2^{x}+m}$（$m>0$），下列说法正确的是",
+   "subject": "数学",
+   "tags": [
+    "中心对称",
+    "奇函数",
+    "指数函数"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "设$f(x)=x^{\\alpha}$，由$2^{\\alpha}=8$得$\\alpha=3$，$f(x)=x^{3}$在$\\mathbf{R}$上单调递增，由$x+3\\leqslant2x-1$得$x\\geqslant4$。",
+   "answer": "$[4,+\\infty)$",
+   "checkpointTags": [
+    "幂函数的概念",
+    "利用单调性比较大小与解不等式",
+    "五个常见幂函数的图像与性质"
+   ],
+   "id": "mock-xhs17-math-liuxiao-g1-2025-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs17-math-liuxiao-g1-2025",
+   "province": "六校联考",
+   "score": 5,
+   "source": "小红书17批paper14六校联考高一数学第12题",
+   "stem": "已知幂函数$f(x)$的图象经过点$(2,8)$，则不等式$f(x+3)\\leqslant f(2x-1)$的解集为________。",
+   "subject": "数学",
+   "tags": [
+    "幂函数",
+    "单调性"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$g(x)=2^{x}$，$g\\left(x^{2}-2x\\right)=2^{x^{2}-2x}$。内层$u=x^{2}-2x$在$(-\\infty,1]$上单调递减，外层$y=2^{u}$单调递增，故复合函数单调递减区间为$(-\\infty,1]$。",
+   "answer": "$(-\\infty,1]$",
+   "checkpointTags": [
+    "指数函数与对数函数互为反函数",
+    "指数型复合函数的单调性与值域",
+    "二次函数的图像与性质（一元二次型）"
+   ],
+   "id": "mock-xhs17-math-liuxiao-g1-2025-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs17-math-liuxiao-g1-2025",
+   "province": "六校联考",
+   "score": 5,
+   "source": "小红书17批paper14六校联考高一数学第13题",
+   "stem": "已知函数$f(x)=\\log_{2}x$的反函数为$g(x)$，则$g\\left(x^{2}-2x\\right)$的单调递减区间为________。",
+   "subject": "数学",
+   "tags": [
+    "反函数",
+    "复合函数单调性"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "无论$0<c<1$还是$c>1$，$f$在定义域上均为增函数，故条件等价于方程$\\log_{c}\\left(c^{x}-t\\right)=2x$有两个不同实数解，即$c^{2x}-c^{x}+t=0$。令$m=c^{x}>0$，方程$m^{2}-m+t=0$需有两个不等正根：$\\Delta=1-4t>0$，两根和$1>0$，两根积$t>0$，得$0<t<\\dfrac{1}{4}$。",
+   "answer": "$\\left(0,\\dfrac{1}{4}\\right)$",
+   "checkpointTags": [
+    "对数型复合函数的单调性与最值",
+    "判断零点个数与所在区间",
+    "根的分布的等价条件（判别式、对称轴、端点值）"
+   ],
+   "id": "mock-xhs17-math-liuxiao-g1-2025-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs17-math-liuxiao-g1-2025",
+   "province": "六校联考",
+   "score": 5,
+   "source": "小红书17批paper14六校联考高一数学第14题",
+   "stem": "函数$f(x)$的定义域为$D$，若满足：①$f(x)$在$D$上是单调函数，②存在$\\left[\\dfrac{a}{2},\\dfrac{b}{2}\\right]\\subseteq D$使得$f(x)$在$\\left[\\dfrac{a}{2},\\dfrac{b}{2}\\right]$上的值域为$[a,b]$，那么函数$y=f(x)$为“优美函数”。若函数$f(x)=\\log_{c}\\left(c^{x}-t\\right)$（$c>0$，$c\\ne1$）是“优美函数”，则$t$的取值范围是________。",
+   "subject": "数学",
+   "tags": [
+    "新定义函数",
+    "对数函数",
+    "方程根"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）原式$=\\left(-\\dfrac{27}{8}\\right)^{-\\frac{1}{3}}-(\\lg4+\\lg25)+4=-\\dfrac{2}{3}-2+4=\\dfrac{4}{3}$。（2）$\\dfrac{a^{3x}+a^{-3x}}{a^{x}+a^{-x}}=a^{2x}+a^{-2x}-1=5+\\dfrac{1}{5}-1=\\dfrac{21}{5}$。",
+   "answer": "（1）$\\dfrac{4}{3}$；（2）$\\dfrac{21}{5}$",
+   "checkpointTags": [
+    "指数幂的化简求值",
+    "对数的运算性质",
+    "条件求值与整体代换"
+   ],
+   "id": "mock-xhs17-math-liuxiao-g1-2025-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs17-math-liuxiao-g1-2025",
+   "province": "六校联考",
+   "score": 13,
+   "source": "小红书17批paper14六校联考高一数学第15题",
+   "stem": "（1）计算：$\\left(-3\\dfrac{3}{8}\\right)^{-\\frac{1}{3}}-2\\lg2-\\lg25+5^{\\log_{5}4}$；（2）已知$a^{2x}=5$，求$\\dfrac{a^{3x}+a^{-3x}}{a^{x}+a^{-x}}$的值。",
+   "subject": "数学",
+   "tags": [
+    "指数对数运算",
+    "整体代换"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$f$对称轴为$x=2$，在$(-1,1)$上单调递减，存在零点需$f(1)<0<f(-1)$，即$a<0$且$a+8>0$，得$-8<a<0$。（2）$a=0$时$f(x)=x^{2}-4x+3$在$[1,4]$上的值域为$[-1,3]$，需其为$g$在$[1,4]$上值域的子集。$m=0$时$g$值域为$\\{5\\}$，舍去；$m>0$时$g$值域为$[5-m,5+2m]$，需$5-m\\leqslant-1$且$5+2m\\geqslant3$，得$m\\geqslant6$；$m<0$时$g$值域为$[5+2m,5-m]$，需$5+2m\\leqslant-1$且$5-m\\geqslant3$，得$m\\leqslant-3$。故$m\\in(-\\infty,-3]\\cup[6,+\\infty)$。",
+   "answer": "（1）$(-8,0)$；（2）$(-\\infty,-3]\\cup[6,+\\infty)$",
+   "checkpointTags": [
+    "判断零点个数与所在区间",
+    "函数的值域（常见求法）",
+    "二次函数在闭区间上的最值"
+   ],
+   "id": "mock-xhs17-math-liuxiao-g1-2025-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs17-math-liuxiao-g1-2025",
+   "province": "六校联考",
+   "score": 15,
+   "source": "小红书17批paper14六校联考高一数学第16题",
+   "stem": "已知函数$f(x)=x^{2}-4x+a+3$，$g(x)=mx-2m+5$。（1）若函数$f(x)$在$(-1,1)$上存在零点，求实数$a$的取值范围；（2）当$a=0$时，若对任意的$x_{1}\\in[1,4]$，总存在$x_{2}\\in[1,4]$，使得$f(x_{1})=g(x_{2})$，求实数$m$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "零点",
+    "值域子集"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）相邻两天指数之差为$36$与$108$，后者为前者的$3$倍，呈指数型增长，选模型③。由$m n+s=12$，$m n^{2}+s=48$，$m n^{3}+s=156$，解得$m=6$，$n=3$，$s=-6$，解析式为$y=6\\times3^{x}-6$；第$4$天预测值为$6\\times3^{4}-6=480$。（2）不严重即$6\\times3^{x}-6\\leqslant t\\times9^{x}$对$x\\geqslant1$恒成立，两边除以$9^{x}$得$\\dfrac{6}{3^{x}}-\\dfrac{6}{9^{x}}\\leqslant t$。令$k=\\dfrac{1}{3^{x}}\\in\\left(0,\\dfrac{1}{3}\\right]$，左端$=6k-6k^{2}$在该区间上随$k$增大而增大，最大值在$k=\\dfrac{1}{3}$处取得，为$\\dfrac{4}{3}$，故$t\\geqslant\\dfrac{4}{3}$，最小值为$\\dfrac{4}{3}$。",
+   "answer": "（1）模型③，$y=6\\times3^{x}-6$，第$4$天预测$480$；（2）$t$的最小值为$\\dfrac{4}{3}$",
+   "checkpointTags": [
+    "函数模型的拟合与选择",
+    "指数型函数模型（增长、衰减、复利）",
+    "函数的最大（小）值"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 174\" width=\"460\" height=\"174\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">天数：1，2，3</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">舆论场指数：12，48，156</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">模型① ax+b/x+c</text><text x=\"18\" y=\"118\" font-size=\"15\" font-family=\"sans-serif\">模型② p·log_q x+g</text><text x=\"18\" y=\"146\" font-size=\"15\" font-family=\"sans-serif\">模型③ m·n^x+s</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 174\" width=\"460\" height=\"174\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">天数：1，2，3</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">舆论场指数：12，48，156</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">模型① ax+b/x+c</text><text x=\"18\" y=\"118\" font-size=\"15\" font-family=\"sans-serif\">模型② p·log_q x+g</text><text x=\"18\" y=\"146\" font-size=\"15\" font-family=\"sans-serif\">模型③ m·n^x+s</text></svg>",
+   "id": "mock-xhs17-math-liuxiao-g1-2025-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs17-math-liuxiao-g1-2025",
+   "province": "六校联考",
+   "score": 15,
+   "source": "小红书17批paper14六校联考高一数学第17题",
+   "stem": "舆论场指数是一个反映特定时间内社会舆论关注热点和趋势的指标。对于舆论事件出现起的前$x$天（$x\\geqslant1$），若某次舆情过程中至少有一天的舆论场指数大于$t\\times9^{x}$，则认为本次舆情是严重的。某购物平台将舆论事件出现起第$1,2,3$天的舆论场指数整理成表（图示数据：第$1$天$12$，第$2$天$48$，第$3$天$156$）。为研究舆论场指数的变化情况，技术人员提出了三种函数模型用以刻画数据：①$ax+\\dfrac{b}{x}+c$；②$p\\log_{q}x+g$；③$m\\times n^{x}+s$，其中含$x$的项的系数均不为$0$。（1）请根据表格数据从①，②，③中选择一个最合适的函数模型，求出其函数解析式，并预测第$4$天时的舆论场指数；（2）若本次舆情不是严重的，求$t$的最小值。",
+   "subject": "数学",
+   "tags": [
+    "函数模型",
+    "指数函数",
+    "恒成立"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）定义域为$\\mathbf{R}$，奇函数有$f(0)=0$，即$k-1=0$，$k=1$；验证$f(x)=\\dfrac{2^{x}-1}{2^{x}+1}$满足$f(-x)=-f(x)$，符合题意。（2）$g(x)=1+x-\\dfrac{2}{2^{x}+1}$，$y=2^{x}$递增使$y=-\\dfrac{2}{2^{x}+1}$递增，又$y=x$递增，故$g$在$\\mathbf{R}$上单调递增。（3）$g(x)=f(x)+x$，原不等式即$f\\left(1-2\\log_{2}t\\right)+f\\left(3\\log_{2}t-1\\right)\\leqslant-\\log_{2}t$，整理得$g\\left(1-2\\log_{2}t\\right)\\leqslant g\\left(1-3\\log_{2}t\\right)$。由$g$递增得$1-2\\log_{2}t\\leqslant1-3\\log_{2}t$，即$\\log_{2}t\\leqslant0$，结合$t>0$得$0<t\\leqslant1$。",
+   "answer": "（1）$k=1$；（2）$g$在$\\mathbf{R}$上单调递增；（3）$0<t\\leqslant1$",
+   "checkpointTags": [
+    "奇偶性含参问题（由奇偶性求参数与解析式）",
+    "单调性的判断（图像法、复合函数同增异减）",
+    "对数方程与对数不等式"
+   ],
+   "id": "mock-xhs17-math-liuxiao-g1-2025-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs17-math-liuxiao-g1-2025",
+   "province": "六校联考",
+   "score": 17,
+   "source": "小红书17批paper14六校联考高一数学第18题",
+   "stem": "已知函数$f(x)=\\dfrac{k\\cdot2^{x}-1}{2^{x}+k}$（$k>0$）为奇函数。（1）求$k$的值；（2）$g(x)=\\dfrac{2^{x}-1}{2^{x}+1}+x$，判断$g(x)$的单调性，并说明理由；（3）若$f\\left(1-2\\log_{2}t\\right)+f\\left(3\\log_{2}t-1\\right)\\leqslant\\log_{\\frac{1}{2}}t$，求实数$t$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "奇函数",
+    "单调性",
+    "对数不等式"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）令$t=2^{x}\\in\\left[\\dfrac{1}{2},2\\right]$，$2^{x}+2^{-x}=t+\\dfrac{1}{t}\\in\\left[2,\\dfrac{5}{2}\\right]$，故$y\\in\\left[1,\\log_{2}\\dfrac{5}{2}\\right]$，$P-Q=\\log_{2}\\dfrac{5}{2}-1$。（2）①设$h(x)=m\\log_{2}\\left(4^{x}+1\\right)+n\\left(\\dfrac{1}{2}x+1\\right)$，由$h(-x)=h(x)$整理得$n=-2m$；由$h(0)=-1$得$m-2m=-1$，$m=1$，故$h(x)=\\log_{2}\\left(4^{x}+1\\right)-x-2$。②$h(x)=\\log_{2}\\dfrac{4^{x}+1}{2^{x}}-2$为偶函数，在$[0,+\\infty)$上单调递增，在$(-\\infty,0]$上单调递减，最小值$h(0)=-1$。折线总变差$M$的最大值在某个中间点取$0$时取得，为$h(-1)+h(r)-2h(0)$。$h(-1)=\\log_{2}\\dfrac{5}{4}-1$，由$h(-1)+h(r)+2=\\log_{2}\\dfrac{85}{32}$得$h(r)=\\log_{2}\\dfrac{17}{16}$，即$\\log_{2}\\left(4^{r}+1\\right)-r-2=\\log_{2}\\dfrac{17}{16}$，结合$r>0$与$h$在$[0,+\\infty)$上递增，解得$r=2$。",
+   "answer": "（1）$\\log_{2}\\dfrac{5}{2}-1$；（2）①$h(x)=\\log_{2}\\left(4^{x}+1\\right)-x-2$；②$r=2$",
+   "checkpointTags": [
+    "对数型复合函数的单调性与最值",
+    "奇偶性含参问题（由奇偶性求参数与解析式）",
+    "单调性的判断（图像法、复合函数同增异减）"
+   ],
+   "id": "mock-xhs17-math-liuxiao-g1-2025-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs17-math-liuxiao-g1-2025",
+   "province": "六校联考",
+   "score": 17,
+   "source": "小红书17批paper14六校联考高一数学第19题",
+   "stem": "（1）设函数$y=\\log_{2}\\left(2^{x}+2^{-x}\\right)$在$[-1,1]$上的最大值为$P$，最小值为$Q$，求$P-Q$的值；（2）对于两个定义域相同的函数$f(x)$和$g(x)$，若存在实数$m,n$，使$h(x)=mf(x)+ng(x)$，则称函数$h(x)$是由“基函数$f(x)$和$g(x)$”生成的。试利用“基函数$f(x)=\\log_{2}\\left(4^{x}+1\\right)$和$g(x)=\\dfrac{1}{2}x+1$”生成一个函数$h(x)$，满足$h(x)$为偶函数，且$h(0)=-1$。①求函数$h(x)$的解析式；②已知$n\\geqslant3$，$n\\in\\mathbf{N}^{*}$，$x_{0}=-1$，$x_{n}=r>0$，对于$(-1,r)$上的任意值$x_{1},x_{2},\\ldots,x_{n-1}$（$x_{1}<x_{2}<\\cdots<x_{n-1}$），记$M=\\sum_{i=1}^{n}\\left|h(x_{i})-h(x_{i-1})\\right|$，当$M$的最大值为$\\log_{2}\\dfrac{85}{32}$时，求$r$的值。",
+   "subject": "数学",
+   "tags": [
+    "对数函数",
+    "偶函数",
+    "单调性"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

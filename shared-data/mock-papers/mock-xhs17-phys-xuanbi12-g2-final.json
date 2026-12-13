@@ -1,0 +1,431 @@
+{
+ "answerNote": "原卷解析截断：第1至5题解析可见并逐题复算一致；第6至10题仅有答案表，逐题独立求解与答案表核对；第11至15题无答案，独立求解自制。第8题官方答案与题面D项表述矛盾，跳过不收（见REPORT）。共收14题。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs17-phys-xuanbi12-g2-final",
+  "province": "高二上学期期末模拟",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "半个周期后速度方向反向，动量变化量大小$\\Delta p=2mv$，其中$v=\\omega L\\sin\\theta$。由动量定理，合力冲量大小$I=\\Delta p=2m\\omega L\\sin\\theta$。",
+   "answer": "C",
+   "checkpointTags": [
+    "水平面圆周运动（圆盘摩擦、圆锥摆）",
+    "动量定理的内容与应用流程",
+    "动量的变化量 Δp"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 146\" width=\"460\" height=\"146\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">圆锥摆：摆线长L</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">与竖直方向夹角θ</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">圆周半径 L·sinθ</text><text x=\"18\" y=\"118\" font-size=\"15\" font-family=\"sans-serif\">角速度ω，周期T</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 146\" width=\"460\" height=\"146\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">圆锥摆：摆线长L</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">与竖直方向夹角θ</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">圆周半径 L·sinθ</text><text x=\"18\" y=\"118\" font-size=\"15\" font-family=\"sans-serif\">角速度ω，周期T</text></svg>",
+   "id": "mock-xhs17-phys-xuanbi12-g2-final-1",
+   "no": "1",
+   "options": [
+    "A. $0$",
+    "B. $F\\sin\\theta\\times\\dfrac{T}{2}$",
+    "C. $2m\\omega L\\sin\\theta$",
+    "D. $2m\\omega L$"
+   ],
+   "paperId": "mock-xhs17-phys-xuanbi12-g2-final",
+   "province": "高二上学期期末模拟",
+   "score": 4,
+   "source": "小红书17批paper15高二物理选必一二第1题",
+   "stem": "如图所示，质量为$m$的小球在水平面内作匀速圆周运动，细线长$L$，与竖直方向夹角为$\\theta$，线的拉力为$F$，小球作圆周运动的角速度为$\\omega$，周期为$T$，在$\\dfrac{T}{2}$时间内质点所受合力的冲量大小为（图示数据：圆锥摆，摆线与竖直方向夹角$\\theta$，圆周半径为$L\\sin\\theta$）",
+   "subject": "物理",
+   "tags": [
+    "圆锥摆",
+    "冲量",
+    "动量定理"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "测血流速度利用的是多普勒效应；A为薄膜干涉，B为共振，C为光的偏振，D为多普勒效应。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "多普勒效应现象",
+    "多普勒效应的应用",
+    "薄膜干涉"
+   ],
+   "id": "mock-xhs17-phys-xuanbi12-g2-final-2",
+   "no": "2",
+   "options": [
+    "A. 水面上的油膜在阳光下会呈现彩色花纹",
+    "B. 洗衣机切断电源后会经历一个剧烈振动阶段",
+    "C. 戴上特制的眼镜观看3D电影产生立体视觉",
+    "D. 在站台上听驶来的火车汽笛声，感觉音调变高"
+   ],
+   "paperId": "mock-xhs17-phys-xuanbi12-g2-final",
+   "province": "高二上学期期末模拟",
+   "score": 4,
+   "source": "小红书17批paper15高二物理选必一二第2题",
+   "stem": "向人体内发射频率已知的超声波，超声波被血管中的血流反射后又被仪器接收，测出反射波的频率变化，就能知道血流的速度。以下现象中物理原理与之相同的是",
+   "subject": "物理",
+   "tags": [
+    "多普勒效应",
+    "薄膜干涉",
+    "共振"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "闭合瞬间$B$、$C$立即亮起，$A$因自感逐渐变亮，A错误。设灯泡电阻为$R$，稳定时$L$支路电流为$\\dfrac{E}{R}$；断开瞬间该电流经$A$、$C$、$B$构成回路，自感电动势为$\\dfrac{E}{R}\\times3R=3E>E$，B正确。线圈中电流由$a$流向$b$，外电路电流由$b$流向$a$，故$b$点电势高于$a$点，C错误；$A$灯电流方向不变，D错误。",
+   "answer": "B",
+   "checkpointTags": [
+    "自感现象",
+    "通电自感与断电自感",
+    "感应电路的等效与分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">B、C串联支路</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">L与A串联支路（a—L—b—A）</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">两支路并联接电源E与开关S</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">B、C串联支路</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">L与A串联支路（a—L—b—A）</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">两支路并联接电源E与开关S</text></svg>",
+   "id": "mock-xhs17-phys-xuanbi12-g2-final-3",
+   "no": "3",
+   "options": [
+    "A. 闭合电键瞬间，$A$、$B$、$C$同时亮起，然后$A$灯逐渐熄灭",
+    "B. 闭合电键稳定后，断开电键瞬间，自感电动势大于电源电动势",
+    "C. 闭合电键稳定后，断开电键瞬间，$a$点电势高于$b$点",
+    "D. 闭合电键稳定后，断开电键瞬间，$A$灯电流反向"
+   ],
+   "paperId": "mock-xhs17-phys-xuanbi12-g2-final",
+   "province": "高二上学期期末模拟",
+   "score": 4,
+   "source": "小红书17批paper15高二物理选必一二第3题",
+   "stem": "如图所示电路中，$L$是一电阻可忽略不计的自感线圈，$a$、$b$为$L$的左、右两端点，$A$、$B$、$C$为完全相同的三个灯泡，电源内阻忽略不计，则下列说法正确的是（图示数据：$B$、$C$串联成一支路，$L$与$A$串联成另一支路，两支路并联后接电源$E$与开关$S$；$a$在$L$左侧、$b$在$L$右侧）",
+   "subject": "物理",
+   "tags": [
+    "自感",
+    "断电自感"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "系统所受重力与浮力平衡，合外力为零，系统质心位置不变。人相对地面下降$20\\,\\mathrm{m}$，设气球上升$x$，由$50\\times20=25x$得$x=40\\,\\mathrm{m}$，绳长至少为$20+40=60\\,\\mathrm{m}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "人船模型",
+    "动量守恒的条件",
+    "反冲现象与原理"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">气球质量25kg，人质量50kg</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">初始距地面20m</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">人沿绳下滑，气球上升</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">气球质量25kg，人质量50kg</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">初始距地面20m</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">人沿绳下滑，气球上升</text></svg>",
+   "id": "mock-xhs17-phys-xuanbi12-g2-final-4",
+   "no": "4",
+   "options": [
+    "A. $20\\,\\mathrm{m}$",
+    "B. $40\\,\\mathrm{m}$",
+    "C. $50\\,\\mathrm{m}$",
+    "D. $60\\,\\mathrm{m}$"
+   ],
+   "paperId": "mock-xhs17-phys-xuanbi12-g2-final",
+   "province": "高二上学期期末模拟",
+   "score": 4,
+   "source": "小红书17批paper15高二物理选必一二第4题",
+   "stem": "如图所示，大气球质量为$25\\,\\mathrm{kg}$，载有质量为$50\\,\\mathrm{kg}$的人，静止在空气中距地面$20\\,\\mathrm{m}$高的地方，气球下方悬一根质量可忽略不计的绳子，此人想从气球上沿绳慢慢下滑至地面，为了安全到达地面，则绳长至少为（不计人的身高，可以把人看作质点）",
+   "subject": "物理",
+   "tags": [
+    "人船模型",
+    "动量守恒"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "导线电流垂直纸面向里，由左手定则可知导线在磁铁磁场中受安培力斜向左上方，由牛顿第三定律，磁铁受磁场力斜向右下方，其垂直斜面向内的分量使弹力$N$增大、沿斜面向上的分量影响摩擦力。电流减小时该磁场力减小，故$N$变小；摩擦力方向取决于磁场力沿斜面分量与重力沿斜面分量的大小关系，其大小可能变小。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "安培力的方向——左手定则",
+    "安培力作用下导体的平衡问题",
+    "共点力与平衡状态、平衡条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">斜面上的条形磁铁：N极在下、S极在上</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">导线L在S极上方，电流垂直纸面向里</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">磁铁始终静止</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">斜面上的条形磁铁：N极在下、S极在上</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">导线L在S极上方，电流垂直纸面向里</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">磁铁始终静止</text></svg>",
+   "id": "mock-xhs17-phys-xuanbi12-g2-final-5",
+   "no": "5",
+   "options": [
+    "A. $N$变小，$f$可能变小",
+    "B. $N$变大，$f$可能变大",
+    "C. 都变大",
+    "D. 都变小"
+   ],
+   "paperId": "mock-xhs17-phys-xuanbi12-g2-final",
+   "province": "高二上学期期末模拟",
+   "score": 4,
+   "source": "小红书17批paper15高二物理选必一二第5题",
+   "stem": "如图所示，条形磁铁在斜面上始终保持静止状态，在其上方的水平导线$L$中通以如图所示的电流（图示数据：导线位于磁铁$S$极上方，电流方向垂直纸面向里，磁铁$N$极在斜面下方、$S$极在斜面上方），当电流减小时，斜面对磁铁的弹力$N$和摩擦力$f$",
+   "subject": "物理",
+   "tags": [
+    "安培力",
+    "共点力平衡",
+    "摩擦力"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$F$在两端点最小、在最低点最大，相邻两最小值间隔$0.2\\pi\\,\\mathrm{s}$为半个周期，故周期$T=0.4\\pi\\,\\mathrm{s}$，A错误；由$T=2\\pi\\sqrt{\\dfrac{L}{g}}$得$L=0.4\\,\\mathrm{m}$，B错误。设最大摆角为$\\theta$，端点处$mg\\cos\\theta=0.495\\,\\mathrm{N}$，最低点$F_{\\max}=mg+\\dfrac{mv_{\\max}^{2}}{L}=3mg-2mg\\cos\\theta=0.510\\,\\mathrm{N}$，解得$mg=0.5\\,\\mathrm{N}$，$m=0.05\\,\\mathrm{kg}$，C正确；再由$0.510=0.5+\\dfrac{0.05v_{\\max}^{2}}{0.4}$得$v_{\\max}\\approx0.28\\,\\mathrm{m\\cdot s^{-1}}$，D错误。",
+   "answer": "C",
+   "checkpointTags": [
+    "单摆的周期公式",
+    "单摆的能量与运动分析",
+    "单摆模型与条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"22\" font-size=\"15\" font-family=\"sans-serif\">F-t 曲线（最大值0.510N，最小值0.495N）</text><line x1=\"60\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"black\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"35\" stroke=\"black\"/><polyline points=\"['70,165', '130,80', '190,165', '250,80', '310,165', '370,80', '420,110']\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><text x=\"180\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">0.2π</text><text x=\"300\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">0.4π</text><text x=\"52\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">O</text><text x=\"415\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">t/s</text><text x=\"40\" y=\"60\" font-size=\"14\" font-family=\"sans-serif\">F/N</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"22\" font-size=\"15\" font-family=\"sans-serif\">F-t 曲线（最大值0.510N，最小值0.495N）</text><line x1=\"60\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"black\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"35\" stroke=\"black\"/><polyline points=\"['70,165', '130,80', '190,165', '250,80', '310,165', '370,80', '420,110']\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><text x=\"180\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">0.2π</text><text x=\"300\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">0.4π</text><text x=\"52\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">O</text><text x=\"415\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">t/s</text><text x=\"40\" y=\"60\" font-size=\"14\" font-family=\"sans-serif\">F/N</text></svg>",
+   "id": "mock-xhs17-phys-xuanbi12-g2-final-6",
+   "no": "6",
+   "options": [
+    "A. 单摆振动的周期为$0.2\\pi\\,\\mathrm{s}$",
+    "B. 单摆的摆长为$0.6\\,\\mathrm{m}$",
+    "C. 摆球的质量为$0.05\\,\\mathrm{kg}$",
+    "D. 摆球运动过程中的最大速度为$0.2\\,\\mathrm{m\\cdot s^{-1}}$"
+   ],
+   "paperId": "mock-xhs17-phys-xuanbi12-g2-final",
+   "province": "高二上学期期末模拟",
+   "score": 4,
+   "source": "小红书17批paper15高二物理选必一二第6题",
+   "stem": "如图甲所示，$O$点为单摆的固定悬点，将力传感器接在摆线与$O$点之间，可测出细线对摆球的拉力大小$F$。现将摆球拉到$A$点，释放摆球，摆球将在竖直面内的$A$、$C$之间来回摆动，其中$B$点为运动中的最低位置，图乙表示拉力大小$F$随时间$t$变化的曲线，图中$t=0$为摆球从$A$点开始运动的时刻，重力加速度$g$取$10\\,\\mathrm{m\\cdot s^{-2}}$。下列说法正确的是（图示数据：$F$最小值$0.495\\,\\mathrm{N}$出现在$t=0.2\\pi\\,\\mathrm{s}$与$t=0.4\\pi\\,\\mathrm{s}$处，最大值$0.510\\,\\mathrm{N}$）",
+   "subject": "物理",
+   "tags": [
+    "单摆",
+    "拉力图像",
+    "周期"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由$s$-$t$图像斜率得$a$碰前速度$v_{a}=6\\,\\mathrm{m\\cdot s^{-1}}$，碰后共同速度$v=\\dfrac{11-6}{2-1}=5\\,\\mathrm{m\\cdot s^{-1}}$。动量守恒$m_{a}v_{a}=(m_{a}+m_{b})v$，得$m_{b}=1\\,\\mathrm{kg}$，A正确、B错误。损失机械能$\\Delta E=\\dfrac{1}{2}m_{a}v_{a}^{2}-\\dfrac{1}{2}(m_{a}+m_{b})v^{2}=90-75=15\\,\\mathrm{J}$，D正确、C错误。",
+   "answer": "AD",
+   "checkpointTags": [
+    "完全非弹性碰撞与动能损失",
+    "动量守恒定律的内容与表达式",
+    "非弹性碰撞的能量损失计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"22\" font-size=\"15\" font-family=\"sans-serif\">s-t 图像</text><line x1=\"60\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"black\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"35\" stroke=\"black\"/><polyline points=\"['70,200', '190,110', '310,45', '420,10']\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><text x=\"180\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">1</text><text x=\"300\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">2</text><text x=\"40\" y=\"115\" font-size=\"14\" font-family=\"sans-serif\">6</text><text x=\"35\" y=\"50\" font-size=\"14\" font-family=\"sans-serif\">11</text><text x=\"415\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">t/s</text><text x=\"40\" y=\"40\" font-size=\"14\" font-family=\"sans-serif\">s/m</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"22\" font-size=\"15\" font-family=\"sans-serif\">s-t 图像</text><line x1=\"60\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"black\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"35\" stroke=\"black\"/><polyline points=\"['70,200', '190,110', '310,45', '420,10']\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><text x=\"180\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">1</text><text x=\"300\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">2</text><text x=\"40\" y=\"115\" font-size=\"14\" font-family=\"sans-serif\">6</text><text x=\"35\" y=\"50\" font-size=\"14\" font-family=\"sans-serif\">11</text><text x=\"415\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">t/s</text><text x=\"40\" y=\"40\" font-size=\"14\" font-family=\"sans-serif\">s/m</text></svg>",
+   "id": "mock-xhs17-phys-xuanbi12-g2-final-7",
+   "no": "7",
+   "options": [
+    "A. $m_{b}=1\\,\\mathrm{kg}$",
+    "B. $m_{b}=2\\,\\mathrm{kg}$",
+    "C. $\\Delta E=10\\,\\mathrm{J}$",
+    "D. $\\Delta E=15\\,\\mathrm{J}$"
+   ],
+   "paperId": "mock-xhs17-phys-xuanbi12-g2-final",
+   "province": "高二上学期期末模拟",
+   "score": 5,
+   "source": "小红书17批paper15高二物理选必一二第7题",
+   "stem": "如图甲所示，光滑水平面上有$a$、$b$两个小球，$a$球向$b$球运动并与$b$球发生正碰后粘合在一起共同运动，其碰前和碰后的$s$-$t$图像如图乙所示。已知$m_{a}=5\\,\\mathrm{kg}$，若$b$球的质量为$m_{b}$，两球因碰撞而损失的机械能为$\\Delta E$，则（图示数据：$b$球碰前静止于$s=6\\,\\mathrm{m}$处，$a$球在$t=1\\,\\mathrm{s}$时到达$s=6\\,\\mathrm{m}$处与$b$碰撞，碰后共同运动，$t=2\\,\\mathrm{s}$时$s=11\\,\\mathrm{m}$）",
+   "subject": "物理",
+   "tags": [
+    "完全非弹性碰撞",
+    "s-t图像",
+    "动量守恒"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "碰后整体平衡位置比碰撞位置低$\\dfrac{mg}{k}$，A错误。碰撞位置距新平衡位置$\\dfrac{mg}{k}$且碰后有向下速度，故振幅大于$\\dfrac{mg}{k}$，B正确。碰后瞬间速度为$\\dfrac{m\\sqrt{2gh}}{M+m}$，此后向下运动到平衡位置速度继续增大，最大速度大于该值，C错误。系统势能（重力势能与弹性势能之和）在平衡位置最小，向下运动先接近平衡位置后远离，势能先减小后增大，D正确。",
+   "answer": "BD",
+   "checkpointTags": [
+    "竖直弹簧振子",
+    "完全非弹性碰撞与动能损失",
+    "动能与势能的转化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">轻弹簧下悬挂圆盘M，静止</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">小球m自h高处自由下落</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">与圆盘碰撞后粘合</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">轻弹簧下悬挂圆盘M，静止</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">小球m自h高处自由下落</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">与圆盘碰撞后粘合</text></svg>",
+   "id": "mock-xhs17-phys-xuanbi12-g2-final-9",
+   "no": "9",
+   "options": [
+    "A. 圆盘和小球碰后会以碰撞瞬间的位置作为平衡位置做简谐运动",
+    "B. 圆盘做简谐运动的振幅大于$\\dfrac{mg}{k}$",
+    "C. 振动过程中圆盘的最大速度为$\\dfrac{m\\sqrt{2gh}}{M+m}$",
+    "D. 从碰后瞬时位置向下运动过程中，小球、圆盘与弹簧组成的系统势能先减小后增大"
+   ],
+   "paperId": "mock-xhs17-phys-xuanbi12-g2-final",
+   "province": "高二上学期期末模拟",
+   "score": 5,
+   "source": "小红书17批paper15高二物理选必一二第9题",
+   "stem": "如图所示，劲度系数为$k$的轻弹簧下端悬挂一质量为$M$的圆盘，圆盘处于静止状态。现将质量为$m$的粘性小球自$h$高处由静止释放，小球与盘碰撞后瞬间结为整体，不计空气阻力，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "弹簧振子",
+    "碰撞",
+    "简谐运动"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "系统不受水平外力，动量守恒，A正确。两棒所受安培力大小相等、质量不同，加速度大小之比为$3:1$，B错误。最终共同速度$v^{\\prime}=\\dfrac{mv}{4m}=\\dfrac{v}{4}$，总热量$\\dfrac{1}{2}mv^{2}-\\dfrac{1}{2}\\cdot4m\\left(\\dfrac{v}{4}\\right)^{2}=\\dfrac{3mv^{2}}{8}$，两棒电阻相等各占一半，$MN$棒热量为$\\dfrac{3mv^{2}}{16}$，C正确。对$PQ$棒用动量定理$Blq=3m\\cdot\\dfrac{v}{4}$，又$q=\\dfrac{Bl\\Delta x}{2R}$，得距离增量$\\Delta x=\\dfrac{3Rmv}{2B^{2}l^{2}}$，最终距离为$d+\\dfrac{3Rmv}{2B^{2}l^{2}}$，D正确。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "双杆模型",
+    "动量守恒定律的内容与表达式",
+    "感应电荷量"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">平行导轨间距l，磁场竖直向下</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">MN棒质量m初速v向左，PQ棒质量3m</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">两棒电阻均为R，初始相距d</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">平行导轨间距l，磁场竖直向下</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">MN棒质量m初速v向左，PQ棒质量3m</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">两棒电阻均为R，初始相距d</text></svg>",
+   "id": "mock-xhs17-phys-xuanbi12-g2-final-10",
+   "no": "10",
+   "options": [
+    "A. 两导体棒组成的系统动量守恒",
+    "B. 两导体棒在运动过程中任意时刻加速度均相同",
+    "C. 整个运动过程中，$MN$棒上所产生的热量为$\\dfrac{3mv^{2}}{16}$",
+    "D. 最终稳定时两导体棒间的距离为$d+\\dfrac{3Rmv}{2B^{2}l^{2}}$"
+   ],
+   "paperId": "mock-xhs17-phys-xuanbi12-g2-final",
+   "province": "高二上学期期末模拟",
+   "score": 5,
+   "source": "小红书17批paper15高二物理选必一二第10题",
+   "stem": "如图所示，水平面内固定有两根足够长的光滑平行导轨，导轨间距为$l$，电阻忽略不计。质量为$m$的导体棒$MN$与质量为$3m$的导体棒$PQ$均垂直于导轨静止放置，两导体棒电阻均为$R$。相距为$d$，整个装置处于磁感应强度大小为$B$、方向竖直向下的匀强磁场中，现让$MN$棒以初速度$v$水平向左运动，直至最终达到稳定状态，导体棒运动过程中始终与导轨垂直且接触良好，则在此过程中",
+   "subject": "物理",
+   "tags": [
+    "双杆模型",
+    "动量守恒",
+    "感应电荷量"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）游标零刻线对齐主尺$20.0\\,\\mathrm{mm}$处，直径$d=20.0\\,\\mathrm{mm}$。（2）①图线与$l$轴交于$-1.00\\,\\mathrm{cm}$，说明记录的摆长比真实摆长（悬点到球心距离）小$1.00\\,\\mathrm{cm}$，恰为小球半径，即漏加半径，摆长测量偏小，选C。②图线斜率$\\dfrac{\\Delta T^{2}}{\\Delta l}=\\dfrac{4.0}{0.990+0.010}=4.0\\,\\mathrm{s^{2}\\cdot m^{-1}}=\\dfrac{4\\pi^{2}}{g}$，得$g=\\pi^{2}\\approx9.86\\,\\mathrm{m\\cdot s^{-2}}$。",
+   "answer": "（1）$20.0$；（2）①C；②$9.86$",
+   "checkpointTags": [
+    "游标卡尺的读数",
+    "数据处理：公式法与图像法",
+    "误差分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"22\" font-size=\"15\" font-family=\"sans-serif\">T²-l 图像</text><line x1=\"60\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"black\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"35\" stroke=\"black\"/><polyline points=\"['90,185', '200,140', '330,80', '420,55']\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><text x=\"70\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">-1.00</text><text x=\"315\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">99.0</text><text x=\"40\" y=\"70\" font-size=\"14\" font-family=\"sans-serif\">4.0</text><text x=\"400\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">l/cm</text><text x=\"35\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">T²/s²</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"22\" font-size=\"15\" font-family=\"sans-serif\">T²-l 图像</text><line x1=\"60\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"black\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"35\" stroke=\"black\"/><polyline points=\"['90,185', '200,140', '330,80', '420,55']\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><text x=\"70\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">-1.00</text><text x=\"315\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">99.0</text><text x=\"40\" y=\"70\" font-size=\"14\" font-family=\"sans-serif\">4.0</text><text x=\"400\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">l/cm</text><text x=\"35\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">T²/s²</text></svg>",
+   "id": "mock-xhs17-phys-xuanbi12-g2-final-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs17-phys-xuanbi12-g2-final",
+   "province": "高二上学期期末模拟",
+   "score": 6,
+   "source": "小红书17批paper15高二物理选必一二第11题",
+   "stem": "在做“用单摆测定重力加速度”的实验时：（1）用游标卡尺测得小球的直径$d=$________$\\mathrm{mm}$（图示数据：$20$分度游标卡尺，游标零刻线与主尺$2\\,\\mathrm{cm}$刻线对齐，游标第$20$条刻线与主尺$4\\,\\mathrm{cm}$刻线对齐）；（2）若某同学测出多组单摆的摆长$l$和运动周期$T$，作出$T^{2}$-$l$图像，就可以求出当地的重力加速度$g$。理论上$T^{2}$-$l$图像是一条过坐标原点的直线，某同学根据实验数据作出的图像如图所示（图示数据：图线与$l$轴交点为$-1.00\\,\\mathrm{cm}$，图线上一点为$l=99.0\\,\\mathrm{cm}$时$T^{2}=4.0\\,\\mathrm{s^{2}}$）。①造成图像不过坐标原点的原因可能是________（填正确选项前的字母）A. 周期测量偏大 B. 周期测量偏小 C. 摆长测量偏小 D. 摆长测量偏大；②由图像求出的重力加速度$g=$________$\\mathrm{m\\cdot s^{-2}}$（$\\pi$取$3.14$，结果保留三位有效数字）。",
+   "subject": "物理",
+   "tags": [
+    "游标卡尺",
+    "单摆测g",
+    "图像法"
+   ],
+   "type": "实验",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）通过光电门$1$的挡光时间小说明左端速度大、向右减速，轨道右端高，应调节$P$使左端升高。（2）螺旋测微器读数$7.5\\,\\mathrm{mm}+29.5\\times0.01\\,\\mathrm{mm}=7.795\\,\\mathrm{mm}$。（3）$B$碰后被弹回，说明$m_{A}>m_{B}$。取向左为正方向，$B$碰前速度$\\dfrac{d}{\\Delta t_{1}}$，碰后速度$-\\dfrac{d}{\\Delta t_{2}}$，$A$碰后速度$\\dfrac{d}{\\Delta t_{3}}$，动量守恒$m_{B}\\dfrac{d}{\\Delta t_{1}}=-m_{B}\\dfrac{d}{\\Delta t_{2}}+m_{A}\\dfrac{d}{\\Delta t_{3}}$，即$m_{B}\\left(\\dfrac{1}{\\Delta t_{1}}+\\dfrac{1}{\\Delta t_{2}}\\right)=\\dfrac{m_{A}}{\\Delta t_{3}}$。（4）弹性碰撞再满足动能守恒$m_{B}\\left(\\dfrac{1}{\\Delta t_{1}^{2}}-\\dfrac{1}{\\Delta t_{2}^{2}}\\right)=\\dfrac{m_{A}}{\\Delta t_{3}^{2}}$，与动量守恒式相除得$\\dfrac{1}{\\Delta t_{1}}-\\dfrac{1}{\\Delta t_{2}}=\\dfrac{1}{\\Delta t_{3}}$，选A。",
+   "answer": "（1）升高；（2）$7.795$；（3）$>$，$m_{B}\\left(\\dfrac{1}{\\Delta t_{1}}+\\dfrac{1}{\\Delta t_{2}}\\right)=\\dfrac{m_{A}}{\\Delta t_{3}}$；（4）A",
+   "checkpointTags": [
+    "实验原理：气垫导轨法",
+    "螺旋测微器的读数",
+    "弹性碰撞及其规律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">气垫导轨：光电门1、滑块A、光电门2、滑块B</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">调节旋钮P在左、Q在右</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">遮光条宽度d</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">气垫导轨：光电门1、滑块A、光电门2、滑块B</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">调节旋钮P在左、Q在右</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">遮光条宽度d</text></svg>",
+   "id": "mock-xhs17-phys-xuanbi12-g2-final-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs17-phys-xuanbi12-g2-final",
+   "province": "高二上学期期末模拟",
+   "score": 10,
+   "source": "小红书17批paper15高二物理选必一二第12题",
+   "stem": "如图所示是验证动量守恒定律、动能定理的实验装置，气垫导轨上安装了$1$、$2$两个光电门，两滑块上均固定一相同的竖直遮光条。（1）安装好气垫导轨和光电门，接通气源后，在导轨上轻放一个滑块，给滑块一初速度，使它从轨道左端向右运动，发现滑块通过光电门$1$的时间小于通过光电门$2$的时间。为使导轨水平，可调节$P$使轨道左端________（填“升高”或“降低”）一些。（2）用螺旋测微器测量遮光条宽度$d$（图示数据：固定刻度露出$7.5\\,\\mathrm{mm}$刻线，可动刻度第$29.5$格与固定刻度横线对齐），可知遮光条的宽度$d=$________$\\mathrm{mm}$。（3）测出滑块$A$和遮光条的总质量为$m_{A}$，滑块$B$和遮光条的总质量为$m_{B}$，遮光条的宽度用$d$表示。将滑块$A$静置于两光电门之间，将滑块$B$静置于光电门$2$右侧，推动$B$，使其获得水平向左的速度，经过光电门$2$并与$A$发生碰撞且被弹回，再次经过光电门$2$。光电门$2$先后记录的挡光时间为$\\Delta t_{1}$、$\\Delta t_{2}$，光电门$1$记录的挡光时间为$\\Delta t_{3}$，则实验中两滑块的质量应满足$m_{A}$________$m_{B}$（选填“$>$”“$<$”或“$=$”）。若两滑块碰撞过程动量守恒，则必须满足的关系式为________。（4）若滑块$A$、$B$之间的碰撞为弹性碰撞，则关系式________成立。A. $\\dfrac{1}{\\Delta t_{1}}-\\dfrac{1}{\\Delta t_{2}}=\\dfrac{1}{\\Delta t_{3}}$ B. $\\Delta t_{2}-\\Delta t_{1}=\\Delta t_{3}$ C. $\\dfrac{1}{\\Delta t_{1}}+\\dfrac{1}{\\Delta t_{2}}=\\dfrac{1}{\\Delta t_{3}}$ D. $\\Delta t_{1}+\\Delta t_{2}=\\Delta t_{3}$",
+   "subject": "物理",
+   "tags": [
+    "气垫导轨",
+    "螺旋测微器",
+    "动量守恒验证"
+   ],
+   "type": "实验",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）由折射定律$\\sin60^{\\circ}=n\\sin r$，得$\\sin r=\\dfrac{\\sqrt{3}}{2\\times1.5}=\\dfrac{\\sqrt{3}}{3}$。（2）设光线在圆形表面$Q$点射出，出射光线与入射光线平行，则两次折射的入射角与折射角对应相等，玻璃内光线与$P$点法线的夹角等于与$Q$点法线（即$OQ$）的夹角，由几何关系得$OP\\perp OQ$。玻璃内路程$PQ=\\sqrt{R^{2}+\\left(\\dfrac{\\sqrt{3}}{3}R\\right)^{2}}=\\dfrac{2\\sqrt{3}}{3}R$；又$\\sin r=\\dfrac{OP}{PQ}=\\dfrac{1}{2}$，折射率$n=\\dfrac{\\sin60^{\\circ}}{\\sin30^{\\circ}}=\\sqrt{3}$，玻璃内光速$v=\\dfrac{c}{\\sqrt{3}}$，传播时间$t=\\dfrac{PQ}{v}=\\dfrac{2R}{c}$。",
+   "answer": "（1）$\\dfrac{\\sqrt{3}}{3}$；（2）$\\dfrac{2R}{c}$",
+   "checkpointTags": [
+    "折射现象与折射定律",
+    "折射光路作图与角度计算",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">半圆形玻璃砖，圆心O，半径R</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">P在底面上，OP为√3·R/3</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">入射光线与法线夹角60°</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">半圆形玻璃砖，圆心O，半径R</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">P在底面上，OP为√3·R/3</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">入射光线与法线夹角60°</text></svg>",
+   "id": "mock-xhs17-phys-xuanbi12-g2-final-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs17-phys-xuanbi12-g2-final",
+   "province": "高二上学期期末模拟",
+   "score": 10,
+   "source": "小红书17批paper15高二物理选必一二第13题",
+   "stem": "如图所示，$O$点是半径为$R$的半圆形玻璃砖的圆心，$P$为底面上距$O$点$\\dfrac{\\sqrt{3}}{3}R$的一点，光线从$P$点以$\\theta=60^{\\circ}$角射入玻璃砖（图示数据：$\\theta$为入射光线与底面法线的夹角，光线自右下方射向$P$点）。已知真空中的光速为$c$，不考虑光在玻璃内表面的反射。（1）若玻璃砖的折射率$n=1.5$，求光线射入玻璃砖时折射角的正弦值；（2）若光线从圆形表面射出后恰与入射光线平行，求光线在玻璃砖内传播的时间。",
+   "subject": "物理",
+   "tags": [
+    "折射定律",
+    "半圆形玻璃砖"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "由波形图知波长$\\lambda=4\\,\\mathrm{m}$。（1）$t=0$时波峰在$x=2\\,\\mathrm{m}$处，$P$第一次到达波峰需波峰传播$5\\,\\mathrm{m}$，第二次到达波峰时波传播距离为$5\\,\\mathrm{m}+\\lambda=9\\,\\mathrm{m}$，故波速$v=\\dfrac{9}{1.8}=5\\,\\mathrm{m\\cdot s^{-1}}$，周期$T=\\dfrac{\\lambda}{v}=0.8\\,\\mathrm{s}$。（2）$Q$第一次到达波峰需波峰自$x=2\\,\\mathrm{m}$传播到$x=17\\,\\mathrm{m}$，距离$15\\,\\mathrm{m}$，时间$t=\\dfrac{15}{5}=3.0\\,\\mathrm{s}$。（3）波前到达$P$的时刻为$\\dfrac{7-5}{5}=0.4\\,\\mathrm{s}$，$P$自平衡位置向下起振，到$t=3.0\\,\\mathrm{s}$振动时间为$2.6\\,\\mathrm{s}=3.25T$，路程为$13$倍振幅，即$13\\times12\\,\\mathrm{cm}=156\\,\\mathrm{cm}=1.56\\,\\mathrm{m}$。",
+   "answer": "（1）$5\\,\\mathrm{m\\cdot s^{-1}}$；（2）$3.0\\,\\mathrm{s}$；（3）$1.56\\,\\mathrm{m}$",
+   "checkpointTags": [
+    "由波形图读取波长、振幅与位移",
+    "波长、频率与波速",
+    "质点振动的路程与位移计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"22\" font-size=\"15\" font-family=\"sans-serif\">t=0波形（波前x=5m，P在7m，Q在17m）</text><line x1=\"60\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"black\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"35\" stroke=\"black\"/><polyline points=\"['90,170', '130,80', '175,170', '220,205', '265,170']\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><text x=\"85\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">1</text><text x=\"255\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">5</text><text x=\"320\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">7(P)</text><text x=\"395\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">17(Q)</text><text x=\"418\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">x/m</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"22\" font-size=\"15\" font-family=\"sans-serif\">t=0波形（波前x=5m，P在7m，Q在17m）</text><line x1=\"60\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"black\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"35\" stroke=\"black\"/><polyline points=\"['90,170', '130,80', '175,170', '220,205', '265,170']\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><text x=\"85\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">1</text><text x=\"255\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">5</text><text x=\"320\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">7(P)</text><text x=\"395\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">17(Q)</text><text x=\"418\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">x/m</text></svg>",
+   "id": "mock-xhs17-phys-xuanbi12-g2-final-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs17-phys-xuanbi12-g2-final",
+   "province": "高二上学期期末模拟",
+   "score": 14,
+   "source": "小红书17批paper15高二物理选必一二第14题",
+   "stem": "在$x$轴上沿正方向传播的简谐波，在$t=0$时刻的部分波形如图所示，此时该波刚好传播到$x$轴上坐标为$(5,0)$的点，质点振动的振幅为$12\\,\\mathrm{cm}$。$P$、$Q$两质点的平衡位置坐标分别为$(7,0)$和$(17,0)$，已知$t=1.8\\,\\mathrm{s}$时，$P$质点第二次出现在波峰（图示数据：波形自$x=1\\,\\mathrm{m}$处起，波峰在$x=2\\,\\mathrm{m}$处，波谷在$x=4\\,\\mathrm{m}$处，波前在$x=5\\,\\mathrm{m}$处）。（1）这列波的传播速度是多少；（2）从$t=0$时刻起，经过多长时间$Q$质点第一次出现在波峰；（3）到$Q$质点第一次出现在波峰时，$P$质点通过的路程为多少。",
+   "subject": "物理",
+   "tags": [
+    "简谐波",
+    "波速",
+    "质点路程"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "质子做匀速圆周运动半径$r=\\dfrac{p}{qB}$。（1）$B=0.1\\,\\mathrm{T}$时$r=\\dfrac{4.8\\times10^{-21}}{1.6\\times10^{-19}\\times0.1}=0.3\\,\\mathrm{m}=a$。轨迹圆最低点能到达探测板所在直线的条件是初速度方向有向左分量（磁场向里、正电荷逆时针偏转），占全部方向的一半；落点横坐标范围在$[-\\sqrt{3}a,a]$内，不超出长$2.0\\,\\mathrm{m}$的探测板，故计数率$\\eta=\\dfrac{1}{2}$。（2）周期$T=\\dfrac{2\\pi m}{qB}\\approx6.7\\times10^{-7}\\,\\mathrm{s}$；竖直向上发射的质子转过$\\dfrac{3}{4}$圆周打到板上，用时最长，$t_{\\max}=\\dfrac{3T}{4}\\approx5.0\\times10^{-7}\\,\\mathrm{s}$。（3）保持计数率$\\dfrac{1}{2}$需$r=a$，即$\\dfrac{p}{qB}=a$，$B=\\dfrac{p}{qa}=\\dfrac{0.03}{a}$；落点不超出探测板需$\\sqrt{3}a\\leqslant1.0\\,\\mathrm{m}$，即$a\\leqslant0.58\\,\\mathrm{m}$，故$B\\geqslant\\dfrac{0.03}{0.58}\\approx5.2\\times10^{-2}\\,\\mathrm{T}$。",
+   "answer": "（1）$\\eta=\\dfrac{1}{2}$；（2）约$5.0\\times10^{-7}\\,\\mathrm{s}$；（3）$B=\\dfrac{0.03}{a}$（$a$以米计、$B$以特斯拉计），$B\\geqslant5.2\\times10^{-2}\\,\\mathrm{T}$",
+   "checkpointTags": [
+    "匀速圆周运动的半径与周期",
+    "带电粒子在有界磁场中的运动",
+    "临界问题与多解问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">质子源P，探测板长2.0m，中点O</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">OP=a，板上方磁场垂直纸面向里</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">质子向各方向均匀发射</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">质子源P，探测板长2.0m，中点O</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">OP=a，板上方磁场垂直纸面向里</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">质子向各方向均匀发射</text></svg>",
+   "id": "mock-xhs17-phys-xuanbi12-g2-final-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs17-phys-xuanbi12-g2-final",
+   "province": "高二上学期期末模拟",
+   "score": 16,
+   "source": "小红书17批paper15高二物理选必一二第15题",
+   "stem": "如图所示，$P$点是位于纸面内的质子源，它可以向各个方向均匀发射速率相同的质子，在$P$点下方放置有长度为$L=2.0\\,\\mathrm{m}$以$O$为中点的探测板，$P$点离探测板的垂直距离$OP$为$a$，在探测板的上方存在方向垂直直面向里、磁感应强度大小为$B$的匀强磁场。不考虑粒子间的相互作用，质子的电荷量$q=1.6\\times10^{-19}\\,\\mathrm{C}$，质子的质量$m=1.7\\times10^{-27}\\,\\mathrm{kg}$，质子的动量$p=4.8\\times10^{-21}\\,\\mathrm{kg\\cdot m\\cdot s^{-1}}$。（1）当$a=0.3\\,\\mathrm{m}$，$B=0.1\\,\\mathrm{T}$时，求计数率$\\eta$（即打到探测板上的质子数与总质子数的比值）。（2）当$a=0.3\\,\\mathrm{m}$，$B=0.1\\,\\mathrm{T}$时，求质子从质子源出发到探测板上运动的最长时间；（3）若$a$取不同的值，可通过调节$B$的大小获得与（1）问中同样的计数率，求$B$与$a$的关系并给出$B$的取值范围。",
+   "subject": "物理",
+   "tags": [
+    "带电粒子磁场",
+    "计数率",
+    "临界条件"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

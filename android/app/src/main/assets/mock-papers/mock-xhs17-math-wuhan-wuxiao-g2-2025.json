@@ -1,0 +1,555 @@
+{
+ "answerNote": "原图12页含试卷4页与答案解析8页，解析多处截断（第8题后半、第9题前半、第11题后半至第13题前半、第15题解析、第18题第（2）（3）问解析、第19题解析缺失），但题干完整、客观题答案齐全；逐题独立复算，截断部分自制解析，19题全收无跳过。第4题原图参考数据中标准差符号误印且一处概率值误印，转录时只保留所需且正确的参考数据。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs17-math-wuhan-wuxiao-g2-2025",
+  "province": "湖北武汉五校",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "$a_{11}-a_2=9d=9\\times(-3)=-27$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差中项与等差数列的性质"
+   ],
+   "id": "mock-xhs17-math-wuhan-wuxiao-g2-2025-1",
+   "no": "1",
+   "options": [
+    "A. $3$",
+    "B. $-9$",
+    "C. $-27$",
+    "D. $30$"
+   ],
+   "paperId": "mock-xhs17-math-wuhan-wuxiao-g2-2025",
+   "province": "湖北武汉五校",
+   "score": 5,
+   "source": "小红书17批武汉五校高二下数学第1题",
+   "stem": "已知等差数列$\\{a_n\\}$的公差为$-3$，则$a_{11}-a_2=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "公差"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "导数在$x=-3$处由正变负、$x=3$处由负变正，极值点只有$-3$与$3$两个，$3$是极小值点而非极小值，A、B错误；$x<-3$时$f$递增，C错误；$f^\\prime(1)<0$，切线斜率小于零，D正确。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "导数图像与原函数图像的对应",
+    "极值的概念与求法",
+    "导数的几何意义与切线方程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 240\" width=\"380\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"30\" y1=\"110\" x2=\"360\" y2=\"110\" stroke=\"black\"/><line x1=\"190\" y1=\"220\" x2=\"190\" y2=\"20\" stroke=\"black\"/><path d=\"M35,80 C70,105 90,125 115,128 C140,130 150,112 160,110 C175,112 185,150 205,185 C225,215 260,205 290,160 C310,130 325,110 345,70\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"355\" y=\"128\" font-size=\"14\">x</text><text x=\"196\" y=\"30\" font-size=\"14\">y</text><text x=\"82\" y=\"128\" font-size=\"13\">-3</text><text x=\"148\" y=\"128\" font-size=\"13\">-1</text><text x=\"194\" y=\"128\" font-size=\"13\">O</text><text x=\"318\" y=\"128\" font-size=\"13\">3</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 240\" width=\"380\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><line x1=\"30\" y1=\"110\" x2=\"360\" y2=\"110\" stroke=\"black\"/><line x1=\"190\" y1=\"220\" x2=\"190\" y2=\"20\" stroke=\"black\"/><path d=\"M35,80 C70,105 90,125 115,128 C140,130 150,112 160,110 C175,112 185,150 205,185 C225,215 260,205 290,160 C310,130 325,110 345,70\" fill=\"none\" stroke=\"black\" stroke-width=\"2\"/><text x=\"355\" y=\"128\" font-size=\"14\">x</text><text x=\"196\" y=\"30\" font-size=\"14\">y</text><text x=\"82\" y=\"128\" font-size=\"13\">-3</text><text x=\"148\" y=\"128\" font-size=\"13\">-1</text><text x=\"194\" y=\"128\" font-size=\"13\">O</text><text x=\"318\" y=\"128\" font-size=\"13\">3</text></svg>",
+   "id": "mock-xhs17-math-wuhan-wuxiao-g2-2025-2",
+   "no": "2",
+   "options": [
+    "A. $3$是$f(x)$的极小值",
+    "B. $f(x)$的极值点有3个",
+    "C. $f(x)$在区间$(-\\infty,3)$上单调递减",
+    "D. 曲线$y=f(x)$在$x=1$处的切线斜率小于零"
+   ],
+   "paperId": "mock-xhs17-math-wuhan-wuxiao-g2-2025",
+   "province": "湖北武汉五校",
+   "score": 5,
+   "source": "小红书17批武汉五校高二下数学第2题",
+   "stem": "函数$y=f(x)$的导函数的图象如图所示，图中导函数图象与$x$轴交于$x=-3$、$x=-1$、$x=3$，在$x=-1$处与$x$轴相切不穿过，$x<-3$时导数大于0，$-3<x<3$且$x\\ne-1$时导数小于0，$x>3$时导数大于0。则下列说法正确的是（　）。",
+   "subject": "数学",
+   "tags": [
+    "导函数图象",
+    "极值点",
+    "切线斜率"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$\\bar x=3$，$\\bar y=\\dfrac{43+a+b}{5}$，回归直线过样本中心，故$\\dfrac{43+a+b}{5}=3.5\\times3+4.7=15.2$，$a+b=33$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "一元线性回归模型与经验回归方程",
+    "利用回归方程进行预测"
+   ],
+   "id": "mock-xhs17-math-wuhan-wuxiao-g2-2025-3",
+   "no": "3",
+   "options": [
+    "A. $28$",
+    "B. $30$",
+    "C. $33$",
+    "D. $35$"
+   ],
+   "paperId": "mock-xhs17-math-wuhan-wuxiao-g2-2025",
+   "province": "湖北武汉五校",
+   "score": 5,
+   "source": "小红书17批武汉五校高二下数学第3题",
+   "stem": "近年来，我国电动汽车产业发展迅猛，某品牌汽车市场也异常火爆，销售量逐年上升。现统计某汽车专卖店5月份前5天每天电动汽车的实际销量，结果如下：日期编号$x$依次为1，2，3，4，5，销量$y$（部）依次为8，$a$，12，$b$，23。$y$与$x$有较强的线性相关关系，且线性回归方程为$\\hat y=3.5x+4.7$，则$a+b$等于（　）。",
+   "subject": "数学",
+   "tags": [
+    "回归方程",
+    "样本中心"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$\\mu=6$，$\\sigma=2$，$P(X\\le2)=P(X\\le\\mu-2\\sigma)=\\dfrac{1-0.9545}{2}\\approx0.0228$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "正态分布的概率计算",
+    "正态分布的均值、方差与 3σ 原则"
+   ],
+   "id": "mock-xhs17-math-wuhan-wuxiao-g2-2025-4",
+   "no": "4",
+   "options": [
+    "A. $0.210$",
+    "B. $0.0228$",
+    "C. $0.0456$",
+    "D. $0.0215$"
+   ],
+   "paperId": "mock-xhs17-math-wuhan-wuxiao-g2-2025",
+   "province": "湖北武汉五校",
+   "score": 5,
+   "source": "小红书17批武汉五校高二下数学第4题",
+   "stem": "如果随机变量$X\\sim N(6,4)$，则$P(X\\le2)$约等于（　）。（注：$P(\\mu-2\\sigma\\le X\\le\\mu+2\\sigma)\\approx0.9545$）",
+   "subject": "数学",
+   "tags": [
+    "正态分布",
+    "对称性"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$f^\\prime(x)=2f^\\prime\\left(\\dfrac{\\pi}{3}\\right)+\\cos x$。令$x=\\dfrac{\\pi}{3}$得$f^\\prime\\left(\\dfrac{\\pi}{3}\\right)=2f^\\prime\\left(\\dfrac{\\pi}{3}\\right)+\\dfrac12$，故$f^\\prime\\left(\\dfrac{\\pi}{3}\\right)=-\\dfrac12$。于是$f^\\prime\\left(\\dfrac{2\\pi}{3}\\right)=-1-\\dfrac12=-\\dfrac32$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "导数的四则运算法则",
+    "基本初等函数的导数公式",
+    "正弦、余弦函数的单调性与最值"
+   ],
+   "id": "mock-xhs17-math-wuhan-wuxiao-g2-2025-5",
+   "no": "5",
+   "options": [
+    "A. $-\\dfrac32$",
+    "B. $\\dfrac12$",
+    "C. $\\dfrac{\\sqrt3}{2}$",
+    "D. $-\\dfrac{\\sqrt3}{2}$"
+   ],
+   "paperId": "mock-xhs17-math-wuhan-wuxiao-g2-2025",
+   "province": "湖北武汉五校",
+   "score": 5,
+   "source": "小红书17批武汉五校高二下数学第5题",
+   "stem": "已知函数$f(x)$的导函数为$f^\\prime(x)$，且$f(x)=2xf^\\prime\\left(\\dfrac{\\pi}{3}\\right)+\\sin x$，则$f^\\prime\\left(\\dfrac{2\\pi}{3}\\right)=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "导数运算",
+    "三角函数"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "无限制时有$\\mathrm A_7^5=2520$种。$A$在第一天有$\\mathrm A_6^4=360$种，$B$在第五天有$\\mathrm A_6^4=360$种，两者同时发生有$\\mathrm A_5^3=60$种。由容斥原理，符合要求的有$2520-360-360+60=1860$种。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "排列与排列数公式",
+    "排列组合综合应用题"
+   ],
+   "id": "mock-xhs17-math-wuhan-wuxiao-g2-2025-6",
+   "no": "6",
+   "options": [
+    "A. $1740$种",
+    "B. $1760$种",
+    "C. $1800$种",
+    "D. $1860$种"
+   ],
+   "paperId": "mock-xhs17-math-wuhan-wuxiao-g2-2025",
+   "province": "湖北武汉五校",
+   "score": 5,
+   "source": "小红书17批武汉五校高二下数学第6题",
+   "stem": "某单位劳动节共有五天假期，但每天都需要留一名员工值班，现从$A$、$B$、$C$、$D$、$E$、$F$、$G$七人中选择五人值班，每名员工最多值班一天，已知$A$不在第一天值班，$B$不在第五天值班，则值班安排共有（　）。",
+   "subject": "数学",
+   "tags": [
+    "排列",
+    "容斥原理"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "各展开式中$x^2$项系数依次为$\\mathrm C_3^2,\\mathrm C_4^2,\\cdots,\\mathrm C_{20}^2$。由组合数性质累加得$\\sum_{n=3}^{20}\\mathrm C_n^2=\\mathrm C_{21}^3-\\mathrm C_3^3=1330-1=1329$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "二项式系数的性质与最大值",
+    "组合数的性质"
+   ],
+   "id": "mock-xhs17-math-wuhan-wuxiao-g2-2025-7",
+   "no": "7",
+   "options": [
+    "A. $1139$",
+    "B. $1140$",
+    "C. $1329$",
+    "D. $1330$"
+   ],
+   "paperId": "mock-xhs17-math-wuhan-wuxiao-g2-2025",
+   "province": "湖北武汉五校",
+   "score": 5,
+   "source": "小红书17批武汉五校高二下数学第7题",
+   "stem": "在$(1+x)^3+(1+x)^4+(1+x)^5+(1+x)^6+\\cdots+(1+x)^{20}$的展开式中，含$x^2$项的系数是（　）。",
+   "subject": "数学",
+   "tags": [
+    "二项展开",
+    "组合数性质"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "不等式等价于$\\dfrac{\\ln x}{\\mathrm e^{\\ln x}}<\\dfrac{2a+x}{\\mathrm e^{2a+x}}$。设$f(t)=\\dfrac{t}{\\mathrm e^t}$，$f^\\prime(t)=\\dfrac{1-t}{\\mathrm e^t}$，$f$在$(-\\infty,1)$上递增。$\\ln x<0$。若$a>0$，则$2a+x>0$，$f(2a+x)>0>f(\\ln x)$，成立；若$a\\le0$，则$2a+x<1$，不等式等价于$\\ln x<2a+x$对$x\\in(0,1)$恒成立。$\\ln x-x$在$(0,1)$上递增且上确界为$-1$，故需$2a\\ge-1$。综上$a\\ge-\\dfrac12$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "恒成立与能成立问题的导数处理初步",
+    "构造函数证明不等式",
+    "导数与单调性的关系",
+    "求函数的单调区间"
+   ],
+   "id": "mock-xhs17-math-wuhan-wuxiao-g2-2025-8",
+   "no": "8",
+   "options": [
+    "A. $\\left[-\\dfrac12,0\\right]$",
+    "B. $\\left[-\\dfrac12,+\\infty\\right)$",
+    "C. $(-\\infty,0]$",
+    "D. $[0,+\\infty)$"
+   ],
+   "paperId": "mock-xhs17-math-wuhan-wuxiao-g2-2025",
+   "province": "湖北武汉五校",
+   "score": 5,
+   "source": "小红书17批武汉五校高二下数学第8题",
+   "stem": "关于$x$的不等式$\\mathrm e^{2a+x}\\cdot\\ln x<x^2+2ax$对$\\forall x\\in(0,1)$恒成立，实数$a$的取值范围为（　）。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "恒成立",
+    "同构"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "A：设公比为$q$，$S_6-S_3=q^3S_3$，$S_9-S_6=q^3(S_6-S_3)$，成等比数列，正确。B：$\\log_2a_{n+1}-\\log_2a_n=\\log_2q$为常数，正确。C：$n=1$时$a_1=2$，不满足$a_n=3^{n-1}$（该式仅$n\\ge2$成立），错误。D：$n=1$时$\\dfrac{1}{T_1}+\\dfrac{2}{T_1}=1$，$T_1=3$；$n\\ge2$时$a_n=\\dfrac{T_n}{T_{n-1}}$，代入得$T_n-T_{n-1}=2$，故$T_n=2n+1$，正确。故选ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "等比中项与等比数列的性质",
+    "等比数列的前 n 项和公式",
+    "等差数列的定义与通项公式",
+    "等差中项与等差数列的性质",
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
+    "数列的概念与通项公式"
+   ],
+   "id": "mock-xhs17-math-wuhan-wuxiao-g2-2025-9",
+   "no": "9",
+   "options": [
+    "A. 若$\\{a_n\\}$为正项等比数列，$S_n$为其前$n$项和，则$S_3$，$S_6-S_3$，$S_9-S_6$，$\\cdots$成等比数列",
+    "B. 若$\\{a_n\\}$为正项等比数列，则$\\{\\log_2a_n\\}$为等差数列",
+    "C. $\\{a_n\\}$满足$a_1+\\dfrac{a_2}{3}+\\dfrac{a_3}{3^2}+\\cdots+\\dfrac{a_n}{3^{n-1}}=n+1$，则$a_n=3^{n-1}$",
+    "D. 已知$T_n$为$\\{a_n\\}$的前$n$项积，若$\\dfrac{1}{a_n}+\\dfrac{2}{T_n}=1$，则$T_n=2n+1$"
+   ],
+   "paperId": "mock-xhs17-math-wuhan-wuxiao-g2-2025",
+   "province": "湖北武汉五校",
+   "score": 6,
+   "source": "小红书17批武汉五校高二下数学第9题",
+   "stem": "已知数列$\\{a_n\\}$，下列命题正确的有（　）。",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "等差数列",
+    "递推"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "A：两两独立不保证三者相互独立，例如两枚骰子点数奇偶事件构成反例，错误。B：$P(D)=1-P(\\bar D\\mid C)=P(D\\mid C)=\\dfrac{P(CD)}{P(C)}$，故$P(CD)=P(C)P(D)$，独立，正确。C：$P(\\bar B)=0.4$，由$P(A\\cup\\bar B)=P(A)+P(\\bar B)-P(A\\bar B)=0.5$得$P(A\\bar B)=0.4$，$P(AB)=0.1$，$P(\\bar AB)=0.5$，两者互斥，和为0.9，正确。D：仅当$A$、$B$互斥时成立，一般应减去$P(AB\\mid C)$，错误。故选BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "相互独立事件的概念与判断",
+    "独立事件概率的计算",
+    "条件概率的概念与计算",
+    "条件概率与独立性的辨析",
+    "概率的基本性质"
+   ],
+   "id": "mock-xhs17-math-wuhan-wuxiao-g2-2025-10",
+   "no": "10",
+   "options": [
+    "A. 若三个事件$A$、$B$、$C$两两独立，则满足$P(ABC)=P(A)P(B)P(C)$",
+    "B. 若$0<P(C)<1$，$0<P(D)<1$，且$P(D)=1-P(\\bar D\\mid C)$，则$C$、$D$相互独立",
+    "C. 若事件$A$、$B$满足$P(A)=0.5$，$P(B)=0.6$，$P(A\\cup\\bar B)=0.5$，则$P(A\\bar B\\cup\\bar AB)=0.9$",
+    "D. 给定事件$A$、$B$、$C$，且$P(C)>0$，则$P(A\\cup B\\mid C)=P(A\\mid C)+P(B\\mid C)$"
+   ],
+   "paperId": "mock-xhs17-math-wuhan-wuxiao-g2-2025",
+   "province": "湖北武汉五校",
+   "score": 6,
+   "source": "小红书17批武汉五校高二下数学第10题",
+   "stem": "下列命题正确的是（　）。",
+   "subject": "数学",
+   "tags": [
+    "独立事件",
+    "条件概率",
+    "概率性质"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "A：$a=2$时$f^{\\prime\\prime}(x)=6x$，拐点$(0,2)$，$f^\\prime(0)=-4$，切线$y=-4x+2$，正确。B：$a=\\dfrac32$时$f(x)=(x-1)^2(x+2)$，在开区间$(m,m+5)$内存在最小值当且仅当$-2\\le m<1$，范围应为$[-2,1)$，错误。C：设切点横坐标为$t$，切线过$(1,1)$得$2a=-2t^3+3t^2+1$；右端函数极小值1、极大值2，三条切线对应方程有三个不同实根，需$1<2a<2$，即$\\dfrac12<a<1$，正确。D：联立得$x^3-x_0^3-2a(x-x_0)=-2a(x-x_0)$，即$x^3=x_0^3$，$x=x_0$唯一，正确。故选ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "切线问题（在点处、过点、公切线）",
+    "函数的最大值与最小值",
+    "利用导数研究函数的零点与方程的根"
+   ],
+   "id": "mock-xhs17-math-wuhan-wuxiao-g2-2025-11",
+   "no": "11",
+   "options": [
+    "A. 当$a=2$时，$y=f(x)$拐点处的切线方程为$4x+y-2=0$",
+    "B. 当$a=\\dfrac32$时，$y=f(x)$在区间$(m,m+5)$内存在最小值，则$m$的取值范围是$(-2,1)$",
+    "C. 若经过点$(1,1)$可以向曲线$y=f(x)$作三条切线，则$a$的取值范围是$\\left(\\dfrac12,1\\right)$",
+    "D. 对任意实数$x_0$，直线$y=(-2a)(x-x_0)+f(x_0)$与曲线$y=f(x)$有唯一公共点"
+   ],
+   "paperId": "mock-xhs17-math-wuhan-wuxiao-g2-2025",
+   "province": "湖北武汉五校",
+   "score": 6,
+   "source": "小红书17批武汉五校高二下数学第11题",
+   "stem": "三次函数$f(x)=ax^3+bx^2+cx+d$（$a\\ne0$），定义：$f^\\prime(x)$是$y=f(x)$的导数，$f^{\\prime\\prime}(x)$是函数$f^\\prime(x)$的导数，若方程$f^{\\prime\\prime}(x)=0$有实数解$x_0$，则称$(x_0,f(x_0))$为$y=f(x)$的“拐点”。某同学经探究发现：任何一个三次函数都有“拐点”；任何一个三次函数都有对称中心，且“拐点”就是对称中心。若函数$f(x)=x^3-2ax+2$（$a\\in\\mathbf R$），则下列说法正确的是（　）。",
+   "subject": "数学",
+   "tags": [
+    "三次函数",
+    "拐点",
+    "切线条数",
+    "最值"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "令$f(x)=\\left(\\dfrac12x-1\\right)^6$，偶次项系数和为$\\dfrac{f(1)+f(-1)}{2}=\\dfrac{\\dfrac{1}{64}+\\dfrac{729}{64}}{2}=\\dfrac{365}{64}$。",
+   "answer": "$\\dfrac{365}{64}$",
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "二项式系数的性质与最大值"
+   ],
+   "id": "mock-xhs17-math-wuhan-wuxiao-g2-2025-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs17-math-wuhan-wuxiao-g2-2025",
+   "province": "湖北武汉五校",
+   "score": 5,
+   "source": "小红书17批武汉五校高二下数学第12题",
+   "stem": "已知$\\left(\\dfrac12x-1\\right)^6=a_6x^6+a_5x^5+\\cdots+a_1x+a_0$，则$a_0+a_2+a_4+a_6=$________。",
+   "subject": "数学",
+   "tags": [
+    "二项展开",
+    "赋值法"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "$\\{a_n\\}$周期为8且一个周期内各项和为0。$2025=8\\times253+1$，故$S_{2025}=a_{2025}=a_1=\\cos\\dfrac{\\pi}{4}=\\dfrac{\\sqrt2}{2}$。",
+   "answer": "$\\dfrac{\\sqrt2}{2}$",
+   "checkpointTags": [
+    "数列的周期性与最值",
+    "余弦函数的图像与性质"
+   ],
+   "id": "mock-xhs17-math-wuhan-wuxiao-g2-2025-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs17-math-wuhan-wuxiao-g2-2025",
+   "province": "湖北武汉五校",
+   "score": 5,
+   "source": "小红书17批武汉五校高二下数学第13题",
+   "stem": "记数列$\\{a_n\\}$的前$n$项和为$S_n$，且$a_n=\\cos\\dfrac{n\\pi}{4}$，则$S_{2025}=$________。",
+   "subject": "数学",
+   "tags": [
+    "周期数列",
+    "三角函数"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "第一次操作后$p_1=\\dfrac13$，$q_1=\\dfrac23$。由全概率公式$p_{n+1}=\\dfrac13p_n+\\dfrac29q_n$，$q_{n+1}=-\\dfrac19q_n+\\dfrac23$（其中用到$p_n+q_n$与恰有0个正品概率之和为1）。于是$p_2=\\dfrac13\\times\\dfrac13+\\dfrac29\\times\\dfrac23=\\dfrac{7}{27}$。两式组合得$2p_{n+1}+q_{n+1}=\\dfrac13(2p_n+q_n)+\\dfrac23$，故$2p_n+q_n-1=\\left(\\dfrac13\\right)^n$。$E(X_n)=2p_n+q_n=\\left(\\dfrac13\\right)^n+1$。",
+   "answer": "$p_2=\\dfrac{7}{27}$；$E(X_n)=\\left(\\dfrac13\\right)^n+1$",
+   "checkpointTags": [
+    "全概率公式",
+    "条件概率的概念与计算",
+    "由递推关系求通项（构造等差、等比）",
+    "数列的概念与通项公式",
+    "离散型随机变量的均值（期望）",
+    "分布列的综合应用"
+   ],
+   "id": "mock-xhs17-math-wuhan-wuxiao-g2-2025-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs17-math-wuhan-wuxiao-g2-2025",
+   "province": "湖北武汉五校",
+   "score": 5,
+   "source": "小红书17批武汉五校高二下数学第14题",
+   "stem": "$A$、$B$两个箱子中各装有3个产品，其中$A$箱子中是2个正品和1个次品，$B$箱子中是3个次品。现从$A$、$B$两箱子中各取一个产品交换放入另一箱子中，重复$n$次这样的操作，记$A$箱子中正品个数为$X_n$，恰有2个正品的概率为$p_n$，恰有1个正品的概率为$q_n$，则$p_2=$________，$X_n$的数学期望$E(X_n)=$________。（用$n$表示）",
+   "subject": "数学",
+   "tags": [
+    "全概率公式",
+    "递推数列",
+    "期望"
+   ],
+   "type": "填空",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）$\\chi^2=\\dfrac{150\\times(55\\times45-20\\times30)^2}{75\\times75\\times85\\times65}\\approx16.968>10.828$，故有99.9%的把握认为数学成绩优秀与物理成绩优秀有关。（2）物理不优秀75人中数学优秀30人、不优秀45人，分层抽取15人得数学优秀6人、不优秀9人。$P(X=0)=\\dfrac{\\mathrm C_9^2}{\\mathrm C_{15}^2}=\\dfrac{12}{35}$，$P(X=1)=\\dfrac{\\mathrm C_6^1\\mathrm C_9^1}{\\mathrm C_{15}^2}=\\dfrac{18}{35}$，$P(X=2)=\\dfrac{\\mathrm C_6^2}{\\mathrm C_{15}^2}=\\dfrac17$，$E(X)=0\\times\\dfrac{12}{35}+1\\times\\dfrac{18}{35}+2\\times\\dfrac17=\\dfrac45$。",
+   "answer": "（1）有99.9%的把握认为有关。（2）$P(X=0)=\\dfrac{12}{35}$，$P(X=1)=\\dfrac{18}{35}$，$P(X=2)=\\dfrac17$，$E(X)=\\dfrac45$。",
+   "checkpointTags": [
+    "独立性检验的规范答题流程",
+    "独立性检验综合大题的结构",
+    "分类变量与列联表",
+    "分层随机抽样",
+    "分层抽样的样本量分配与总体估计",
+    "超几何分布",
+    "二项分布与超几何分布的辨析与选择"
+   ],
+   "id": "mock-xhs17-math-wuhan-wuxiao-g2-2025-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs17-math-wuhan-wuxiao-g2-2025",
+   "province": "湖北武汉五校",
+   "score": 13,
+   "source": "小红书17批武汉五校高二下数学第15题",
+   "stem": "为了研究高二学生数学和物理成绩的相关情况，学校在高二学生中采用随机抽样的方法抽取了150名学生，调查他们平时的数学与物理成绩情况，统计数据如下：物理成绩优秀者中数学成绩优秀55人、不优秀20人，合计75人；物理成绩不优秀者中数学成绩优秀30人、不优秀45人，合计75人；总计数学成绩优秀85人、不优秀65人，合计150人。（1）依据$2\\times2$列联表判断，能否有99.9%的把握认为数学成绩优秀与物理成绩优秀有关？（2）从调查的物理成绩不优秀的学生中，按照数学成绩是否优秀采用分层随机抽样的方法抽取15人。若从这15人中随机抽取2人，记$X$为数学成绩优秀的人数，求$X$的分布列及数学期望。参考公式：$\\chi^2=\\dfrac{n(ad-bc)^2}{(a+b)(c+d)(a+c)(b+d)}$，其中$n=a+b+c+d$。参考数据：$P(\\chi^2>k)$依次为0.10，0.05，0.025，0.010，0.005，0.001时，$k$依次为2.706，3.841，5.024，6.635，7.879，10.828。",
+   "subject": "数学",
+   "tags": [
+    "独立性检验",
+    "分层抽样",
+    "超几何分布",
+    "期望"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "定义域为$(0,+\\infty)$，$f(x)=m(x^2+2x)-x-\\ln x$。（1）$m=1$时$f(x)=x^2+x-\\ln x$，$f(1)=2$，$f^\\prime(x)=2x+1-\\dfrac1x$，$f^\\prime(1)=2$，切线为$y-2=2(x-1)$，即$2x-y=0$。（2）$f^\\prime(x)=\\dfrac{(2mx-1)(x+1)}{x}$。$m\\le0$时$f^\\prime(x)<0$恒成立，$f$递减；$m>0$时$0<x<\\dfrac{1}{2m}$则$f^\\prime(x)<0$，$x>\\dfrac{1}{2m}$则$f^\\prime(x)>0$，结论如答案。",
+   "answer": "（1）$2x-y=0$。（2）$m\\le0$时$f(x)$在$(0,+\\infty)$上单调递减；$m>0$时$f(x)$在$\\left(0,\\dfrac{1}{2m}\\right)$上单调递减，在$\\left(\\dfrac{1}{2m},+\\infty\\right)$上单调递增。",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "切线问题（在点处、过点、公切线）",
+    "含参函数的单调性讨论",
+    "导数与单调性的关系"
+   ],
+   "id": "mock-xhs17-math-wuhan-wuxiao-g2-2025-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs17-math-wuhan-wuxiao-g2-2025",
+   "province": "湖北武汉五校",
+   "score": 15,
+   "source": "小红书17批武汉五校高二下数学第16题",
+   "stem": "已知函数$f(x)=m(x^2+2x)-\\ln(x\\mathrm e^x)$（$m\\in\\mathbf R$）。（1）当$m=1$时，求函数$f(x)$在$x=1$处的切线方程；（2）讨论函数$f(x)$的单调性。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "切线",
+    "单调性讨论"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）$\\dfrac{3n-1}{S_n}=3^n$，$S_n=\\dfrac{3n-1}{3^n}$。$a_1=S_1=\\dfrac23$；$n\\ge2$时$a_n=S_n-S_{n-1}=\\dfrac{11-6n}{3^n}$，$a_1$不满足此式，故通项如答案。（2）$c_1=-2$，$n\\ge2$时$c_n=6n-11$。$\\dfrac{1}{c_1c_2}=-\\dfrac12$；$n\\ge2$时$\\dfrac{1}{c_nc_{n+1}}=\\dfrac{1}{(6n-11)(6n-5)}=\\dfrac16\\left(\\dfrac{1}{6n-11}-\\dfrac{1}{6n-5}\\right)$。裂项求和得$T_n=-\\dfrac12+\\dfrac16\\left(1-\\dfrac{1}{6n-5}\\right)=-\\dfrac12+\\dfrac{n-1}{6n-5}$，$n=1$时也成立。",
+   "answer": "（1）$a_n=\\begin{cases}\\dfrac23,&n=1,\\\\\\dfrac{11-6n}{3^n},&n\\ge2.\\end{cases}$（2）$T_n=-\\dfrac12+\\dfrac{n-1}{6n-5}$。",
+   "checkpointTags": [
+    "等比中项与等比数列的性质",
+    "等比数列的前 n 项和公式",
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
+    "数列的概念与通项公式",
+    "裂项相消法"
+   ],
+   "id": "mock-xhs17-math-wuhan-wuxiao-g2-2025-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs17-math-wuhan-wuxiao-g2-2025",
+   "province": "湖北武汉五校",
+   "score": 15,
+   "source": "小红书17批武汉五校高二下数学第17题",
+   "stem": "已知$S_n$是数列$\\{a_n\\}$的前$n$项和，数列$\\left\\{\\dfrac{3n-1}{S_n}\\right\\}$是首项为3，公比为3的等比数列。（1）求数列$\\{a_n\\}$的通项公式；（2）已知$c_n=-3^na_n$，求数列$\\left\\{\\dfrac{1}{c_nc_{n+1}}\\right\\}$的前$n$项和$T_n$。",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "前n项和与通项",
+    "裂项相消"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）前3局甲胜1局后，甲最终获胜需后2局全胜，概率为$\\left(\\dfrac12\\right)^2=\\dfrac14$。（2）共$2n+1$局，甲最终获胜需至少胜$n+1$局。前$2n-1$局胜$k$局后还剩2局：$k\\le n-2$时即使全胜也不足$n+1$局，概率0；$k=n-1$时需后2局全胜，概率$\\left(\\dfrac34\\right)^2=\\dfrac{9}{16}$；$k=n$时需后2局至少胜1局，概率$1-\\left(\\dfrac14\\right)^2=\\dfrac{15}{16}$；$k\\ge n+1$时已达胜局数，概率1。（3）记$q=1-p$。由二项分布求和化简可得增量$P_{n+1}-P_n=\\mathrm C_{2n-1}^{\\,n-1}(pq)^n(2p-1)$。于是$\\dfrac{P_{n+2}-P_{n+1}}{P_{n+1}-P_n}=\\dfrac{\\mathrm C_{2n+1}^{\\,n}}{\\mathrm C_{2n-1}^{\\,n-1}}pq=\\dfrac{2(2n+1)}{n+1}pq$。$\\dfrac12<p<1$时$pq<\\dfrac14$且$\\dfrac{2(2n+1)}{n+1}<4$，故比值小于1，增量递减：$P_{n+2}-P_{n+1}>P_{n+3}-P_{n+2}$，即$P_{n+1}+P_{n+3}<2P_{n+2}$。",
+   "answer": "（1）$\\dfrac14$。（2）依次为$0$，$\\dfrac{9}{16}$，$\\dfrac{15}{16}$，$1$。（3）见解析。",
+   "checkpointTags": [
+    "条件概率的概念与计算",
+    "条件概率与独立性的辨析",
+    "伯努利试验与二项分布",
+    "二项分布的均值与方差",
+    "数列与不等式（放缩证明）"
+   ],
+   "id": "mock-xhs17-math-wuhan-wuxiao-g2-2025-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs17-math-wuhan-wuxiao-g2-2025",
+   "province": "湖北武汉五校",
+   "score": 17,
+   "source": "小红书17批武汉五校高二下数学第18题",
+   "stem": "甲、乙两校进行乒乓球比赛，比赛规则为：①共进行奇数局比赛，且没有平局；②全部比完后，所胜局数多者获胜。现假设每局比赛甲校胜利的概率都是$p$（$0<p<1$），并且各局比赛之间的结果互不影响。（1）$p=\\dfrac12$时，若两校共进行5局比赛，记事件$A$表示“在前3局比赛中甲胜1局”，事件$B$表示“甲最终胜利”，求$P(B\\mid A)$；（2）$p=\\dfrac34$时，若两人共进行$2n+1$（$n\\in\\mathbf N^*$且$n\\ge2$）局比赛，记事件$A_k$表示“在前$2n-1$局比赛中甲赢了$k$（$k=0,1,2,\\cdots,2n-1$）局”，事件$B$表示“甲最终获胜”，请计算$P\\left(B\\mid\\sum_{k=0}^{n-2}A_k\\right)$、$P(B\\mid A_{n-1})$、$P(B\\mid A_n)$、$P\\left(B\\mid\\sum_{k=n+1}^{2n-1}A_k\\right)$的值；（3）若两人共进行了$2n-1$（$n\\in\\mathbf N^*$）局比赛，甲获胜的概率记为$P_n$，证明：$\\dfrac12<p<1$时，$P_{n+1}+P_{n+3}<2P_{n+2}$。",
+   "subject": "数学",
+   "tags": [
+    "条件概率",
+    "二项分布",
+    "数列不等式"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "定义域$(0,+\\infty)$，$f^\\prime(x)=\\dfrac{x^2-ax+1}{x^2}$。（1）$a=2$时$f^\\prime(x)=\\dfrac{(x-1)^2}{x^2}\\ge0$，$f$在$[1,3]$上递增，值域为$[f(1),f(3)]=\\left[0,\\dfrac83-2\\ln3\\right]$。（2）$a>0$时分子判别式为$a^2-4$。$0<a\\le2$时$f^\\prime(x)\\ge0$且零点至多一个孤立点，$f$单调递增，无极值；$a>2$时$f^\\prime(x)=0$有两正根$x_1=\\dfrac{a-\\sqrt{a^2-4}}{2}<x_2=\\dfrac{a+\\sqrt{a^2-4}}{2}$，$f$先增后减再增，$x_1$为极大值点、$x_2$为极小值点。（3）$x\\to0^+$时$f(x)\\to-\\infty$，$x\\to+\\infty$时$f(x)\\to+\\infty$。三个不同零点需$a>2$且极大值$f(x_1)>0$、极小值$f(x_2)<0$。极值点满足$a=x_i+\\dfrac{1}{x_i}$且$x_1x_2=1$，可验算$f(x_2)=-f(x_1)$。记$t=x_1\\in(0,1)$，$f(x_1)=t-\\dfrac1t-\\left(t+\\dfrac1t\\right)\\ln t$；其关于$t$的导数为$\\left(\\dfrac{1}{t^2}-1\\right)\\ln t<0$，且$t=1$时值为0，故$t<1$时$f(x_1)>0$恒成立。于是$a>2$时恰有三个不同零点，$a$的取值范围为$(2,+\\infty)$。",
+   "answer": "（1）$\\left[0,\\dfrac83-2\\ln3\\right]$。（2）$0<a\\le2$时无极值；$a>2$时极大值点为$\\dfrac{a-\\sqrt{a^2-4}}{2}$，极小值点为$\\dfrac{a+\\sqrt{a^2-4}}{2}$。（3）$a>2$。",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "求函数的单调区间",
+    "极值的概念与求法",
+    "利用导数研究函数的零点与方程的根",
+    "零点存在定理"
+   ],
+   "id": "mock-xhs17-math-wuhan-wuxiao-g2-2025-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs17-math-wuhan-wuxiao-g2-2025",
+   "province": "湖北武汉五校",
+   "score": 17,
+   "source": "小红书17批武汉五校高二下数学第19题",
+   "stem": "已知函数$f(x)=x-a\\ln x-\\dfrac1x$，$a\\in\\mathbf R$。（1）当$a=2$时，求函数$f(x)$在区间$[1,3]$上的值域；（2）若$a>0$，试判断函数$f(x)$是否存在极值，若存在，请确定极值点；若不存在，请说明理由；（3）若函数$f(x)$有三个不同的零点$x_1$、$x_2$、$x_3$（$x_1<x_2<x_3$），求$a$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "值域",
+    "极值",
+    "零点个数"
+   ],
+   "type": "解答",
+   "year": 2025
+  }
+ ]
+}

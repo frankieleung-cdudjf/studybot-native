@@ -1,0 +1,438 @@
+{
+ "answerNote": "原卷仅附选择题答案1页（1至10题），选择题逐题复算一致；11至15题为独立求解自制答案解析。第14题原卷未给小球质量，题干补设质量为m。实验与计算分值按总分分配。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs17-phys-g1-2025-predict3",
+  "province": "必修二与选必一",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "系统水平方向动量守恒，竖直方向不守恒；槽获得动能，支持力对物块做负功。滑到底端时 $Mv_M=mv_m$，若 $M>m$ 则 $v_m>v_M$，物块撞弹簧反弹后能追上弧形槽；再次滑上最高点时系统仍有共同水平速度，高度小于 $h$，不能回到初始点。",
+   "answer": "C",
+   "checkpointTags": [
+    "矢量性与分方向守恒",
+    "系统（连接体、弹簧）的机械能守恒"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 96\" width=\"460\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">弧形槽左，底端切水平面</text><text x=\"18\" y=\"56\" font-size=\"15\">右侧弹簧连墙</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 96\" width=\"460\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">弧形槽左，底端切水平面</text><text x=\"18\" y=\"56\" font-size=\"15\">右侧弹簧连墙</text></svg>",
+   "id": "mock-xhs17-phys-g1-2025-predict3-1",
+   "no": "1",
+   "options": [
+    "A. 小物块下滑过程中，物块和槽组成的系统动量守恒",
+    "B. 小物块下滑过程中，槽对物块的支持力不做功",
+    "C. 若 $M>m$，物块能再次滑上弧形槽",
+    "D. 若物块再次滑上弧形槽，则物块能再次回到槽上的初始释放点"
+   ],
+   "paperId": "mock-xhs17-phys-g1-2025-predict3",
+   "province": "必修二与选必一",
+   "score": 4,
+   "source": "小红书17批2025年高一下册期末考试提升预测卷三第1题",
+   "stem": "如图所示，轻弹簧的一端固定在竖直墙上，质量为 $M$ 的光滑弧形槽静置在光滑水平面上，弧形槽底端与水平面相切，一个质量为 $m$ 的小物块（可视为质点）从槽上高为 $h$ 处由静止释放，已知弹簧始终处于弹性限度内，下列说法正确的是（图示数据：弧形槽在左，底端与水平面相切，右侧水平面上有弹簧连墙）",
+   "subject": "物理",
+   "tags": [
+    "弧形槽",
+    "动量守恒"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$BC=\\dfrac{h}{2}$，$P$点高 $\\dfrac{h}{2}$，甲下落 $h$，乙下落 $\\dfrac{3h}{2}$，飞行时间与竖直分速度均正比于下落高度的平方根，比为 $\\sqrt{2}:\\sqrt{3}$。水平位移比为 $1:2$，初速度比不为 $1:2$，落地速度方向不同。",
+   "answer": "C",
+   "checkpointTags": [
+    "平抛与斜面结合问题",
+    "平抛的速度规律与速度偏角、位移偏角"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">P为DC中点，BC为h的一半，C高h</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">P为DC中点，BC为h的一半，C高h</text></svg>",
+   "id": "mock-xhs17-phys-g1-2025-predict3-2",
+   "no": "2",
+   "options": [
+    "A. $v_1:v_2=1:2$",
+    "B. 甲、乙运动员在空中飞行时间之比为 $2:3$",
+    "C. 甲、乙运动员落到着陆坡时竖直方向的分速度之比为 $\\sqrt{2}:\\sqrt{3}$",
+    "D. 甲、乙运动员落到着陆坡时的速度方向相同"
+   ],
+   "paperId": "mock-xhs17-phys-g1-2025-predict3",
+   "province": "必修二与选必一",
+   "score": 4,
+   "source": "小红书17批2025年高一下册期末考试提升预测卷三第2题",
+   "stem": "主题口号为“冰雪同行”的2025年亚冬会圆满落幕。跳台滑雪比赛在哈尔滨举行，如图，跳台滑雪赛道由助滑道 $AB$、着陆坡 $CD$、停止区 $DE$ 三部分组成。比赛中，甲、乙两运动员先后以速度 $v_1$、$v_2$ 从 $C$ 点正上方 $B$ 处沿水平方向飞出，分别落在了着陆坡的 $P$、$D$ 两点，运动员可看成质点，不计空气阻力，着陆坡的倾角为 $\\theta$，重力加速度为 $g$，若 $P$ 为 $DC$ 中点，$BC$ 高度恰为 $C$ 离地面高度 $h$ 的一半，则（图示数据：$B$在$C$正上方，$P$为着陆坡$DC$中点，$D$在地面）",
+   "subject": "物理",
+   "tags": [
+    "平抛落坡",
+    "时间比"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "小球圆周半径为 $R+L\\sin\\theta$，向心力为 $mg\\tan\\theta$。绳做功还包括重力势能增加；频率应为 $\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{g\\tan\\theta}{R+L\\sin\\theta}}$。由 $mg\\tan\\theta=m\\omega^2(R+L\\sin\\theta)$ 知 $\\theta$ 与质量无关，相同角速度时夹角不变。",
+   "answer": "C",
+   "checkpointTags": [
+    "水平面圆周运动（圆盘摩擦、圆锥摆）",
+    "向心力的来源分析（受力分析找指向圆心合力）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 96\" width=\"460\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">轨道半径R，绳长L，夹角θ</text><text x=\"18\" y=\"56\" font-size=\"15\">圆周半径R+Lsinθ</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 96\" width=\"460\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">轨道半径R，绳长L，夹角θ</text><text x=\"18\" y=\"56\" font-size=\"15\">圆周半径R+Lsinθ</text></svg>",
+   "id": "mock-xhs17-phys-g1-2025-predict3-3",
+   "no": "3",
+   "options": [
+    "A. 要让配重小球从静止以速度 $v$ 匀速转动起来，悬绳对小球做的功为 $\\dfrac{1}{2}mv²$",
+    "B. 当绳子与竖直方向夹角为 $\\theta$ 时，配重小球做匀速圆周运动的向心力大小为 $\\dfrac{mg}{\\tan\\theta}$",
+    "C. 若更换质量为 $2m$ 的配重小球，以相同角速度转动阻尼环，绳子与竖直方向夹角不变",
+    "D. 当绳子与竖直方向夹角保持为 $\\theta$ 时，配重小球转动频率 $f=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{g\\tan\\theta}{L\\sin\\theta}}$"
+   ],
+   "paperId": "mock-xhs17-phys-g1-2025-predict3",
+   "province": "必修二与选必一",
+   "score": 4,
+   "source": "小红书17批2025年高一下册期末考试提升预测卷三第3题",
+   "stem": "如图所示为智能健身圈，其原理是利用摇动腰部轨道上的阻尼环带起腰带外部轨道上的小球，起到健身的效果，其原理简化为如图所示。设配重小球的质量为 $m$，体积忽略不计，小球悬绳（忽略质量）长度为 $L$，腰带轨道近似看成是正圆，且半径为 $R$。若配重小球绕腰带的中心轴做水平匀速圆周运动，小球的线速度大小为 $v$，绳子与竖直方向夹角为 $\\theta$，运动过程腰部保持稳定，重力加速度为 $g$。下列说法正确的是（图示数据：腰带轨道半径$R$，绳长$L$与竖直方向夹角$\\theta$，小球在轨道外侧做水平圆周运动）",
+   "subject": "物理",
+   "tags": [
+    "圆锥摆变式",
+    "健身圈"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "近地圆轨道周期只由天体平均密度决定，$T=\\sqrt{\\dfrac{3\\pi}{G\\rho}}$，密度相同故周期相等。地球质量应为 $\\dfrac{4\\pi^2R_0^3}{GT_0^2}$；小行星第一宇宙速度正比于其半径 $R$；半长轴较大，绕太阳周期较大。",
+   "answer": "D",
+   "checkpointTags": [
+    "计算天体的密度（含近地卫星式）",
+    "开普勒三定律及其应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 96\" width=\"460\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">小行星半长轴大于地球公转半径</text><text x=\"18\" y=\"56\" font-size=\"15\">密度与地球相同</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 96\" width=\"460\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">小行星半长轴大于地球公转半径</text><text x=\"18\" y=\"56\" font-size=\"15\">密度与地球相同</text></svg>",
+   "id": "mock-xhs17-phys-g1-2025-predict3-4",
+   "no": "4",
+   "options": [
+    "A. 地球的质量 $M=\\dfrac{4\\pi R_0}{GT_0^2}$",
+    "B. 小行星的第一宇宙速度 $v=\\dfrac{2\\pi R_0}{T_0}$",
+    "C. 小行星绕太阳运行周期小于地球公转周期",
+    "D. 探测器在小行星表面附近做匀速圆周运动的周期等于 $T_0$"
+   ],
+   "paperId": "mock-xhs17-phys-g1-2025-predict3",
+   "province": "必修二与选必一",
+   "score": 4,
+   "source": "小红书17批2025年高一下册期末考试提升预测卷三第4题",
+   "stem": "我国即将发射的“天问二号”探测器将首次实现从小行星2016HO3采样返回地球。该小行星绕太阳运行的轨道半长轴大于地球公转轨道半径。若将小行星看作质量分布均匀的球体，半径为 $R$，密度与地球相同。已知探测器在地球表面附近做匀速圆周运动的周期为 $T_0$，地球半径为 $R_0$，引力常量为 $G$。正确的说法是（图示数据：小行星轨道半长轴大于地球公转半径）",
+   "subject": "物理",
+   "tags": [
+    "近地周期",
+    "密度"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "图像截距 $a=mg$，零点 $b=gR$，故 $g=\\dfrac{b}{R}$，$m=\\dfrac{aR}{b}$。$v²>b$ 时杆对球拉力向下，球对杆弹力向上；$v²=2b$ 时杆对球力为 $mg$。",
+   "answer": "B",
+   "checkpointTags": [
+    "轻杆模型（最高点 v 可为 0 的两种情形）",
+    "竖直面圆周的动力学与能量综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">F截距a，零点v²=b，c>b</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">F截距a，零点v²=b，c>b</text></svg>",
+   "id": "mock-xhs17-phys-g1-2025-predict3-5",
+   "no": "5",
+   "options": [
+    "A. 小球的质量为 $\\dfrac{bR}{a}$",
+    "B. 当地的重力加速度大小为 $\\dfrac{b}{R}$",
+    "C. $v²=c$ 时，小球对杆的弹力方向向下",
+    "D. $v²=2b$ 时，小球对杆的弹力为 $2mg$"
+   ],
+   "paperId": "mock-xhs17-phys-g1-2025-predict3",
+   "province": "必修二与选必一",
+   "score": 4,
+   "source": "小红书17批2025年高一下册期末考试提升预测卷三第5题",
+   "stem": "如图所示，轻杆一端固定在 $O$ 点，另一端固定一个小球，现让小球在竖直平面内做半径为 $R$ 的圆周运动，小球运动到最高点时，杆与小球间弹力大小为 $F$，小球在最高点的速度大小为 $v$，其 $F$-$v²$ 图像如图所示，则下列说法正确的是（图示数据：$F$轴截距为$a$，$F$为零时$v²=b$，$c>b$）",
+   "subject": "物理",
+   "tags": [
+    "杆模型图像",
+    "F-v2图"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "初始库仑力 $F=3ma$，后来 $F'=m\\cdot\\dfrac{a}{3}$，距离变为 $3d$；由质心不动得 $B$ 位移 $1.5d$。动量守恒得 $A$ 速度为 $\\dfrac{v}{3}$，总动能 $\\dfrac{1}{2}\\cdot3m\\left(\\dfrac{v}{3}\\right)^2+\\dfrac{1}{2}mv²=\\dfrac{2}{3}mv²$，等于电势能减少量；库仑力对 $A$ 冲量为 $mv$、做功为 $\\dfrac{1}{6}mv²$。",
+   "answer": "D",
+   "checkpointTags": [
+    "动量守恒定律的内容与表达式",
+    "静电力做功与电势能变化的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">A质量3m，B质量m，初始距d</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">A质量3m，B质量m，初始距d</text></svg>",
+   "id": "mock-xhs17-phys-g1-2025-predict3-6",
+   "no": "6",
+   "options": [
+    "A. $B$ 球运动的距离为 $2d$",
+    "B. 库仑力对 $A$ 球的冲量大小为 $\\dfrac{1}{3}mv$",
+    "C. 库仑力对 $A$ 球做功为 $\\dfrac{1}{18}mv²$",
+    "D. 两球组成的系统电势能减少了 $\\dfrac{2}{3}mv²$"
+   ],
+   "paperId": "mock-xhs17-phys-g1-2025-predict3",
+   "province": "必修二与选必一",
+   "score": 4,
+   "source": "小红书17批2025年高一下册期末考试提升预测卷三第6题",
+   "stem": "如图所示，$A$、$B$ 小球带同种电荷，在外力作用下静止在光滑绝缘水平面上，相距为 $d$。撤去外力的瞬间，$A$ 球加速度大小为 $a$，两球运动一段时间，$B$ 球加速度大小为 $\\dfrac{a}{3}$，速度大小为 $v$。已知 $A$ 球质量为 $3m$，$B$ 球质量为 $m$，两小球均可视为点电荷，不考虑带电小球运动产生的电磁效应。则在该段时间内（图示数据：$A$在左、$B$在右，初始相距$d$）",
+   "subject": "物理",
+   "tags": [
+    "库仑力",
+    "动量能量"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "碰撞粘合机械能不守恒；碰后速度 $\\dfrac{0.1\\times15}{0.5}=3\\ \\mathrm{m\\cdot s^{-1}}$，$A$ 动量变化量为 $1.2\\ \\mathrm{N\\cdot s}$；克服弹力做功等于碰后动能 $2.25\\ \\mathrm{J}$。周期 $T=2\\pi\\sqrt{\\dfrac{0.5}{60}}\\approx0.57\\ \\mathrm{s}$，由平衡位置到压缩最短为四分之一周期，约 $0.14\\ \\mathrm{s}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "完全非弹性碰撞与动能损失",
+    "弹簧振子模型"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">弹簧连B，A从右撞B并粘合</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">弹簧连B，A从右撞B并粘合</text></svg>",
+   "id": "mock-xhs17-phys-g1-2025-predict3-7",
+   "no": "7",
+   "options": [
+    "A. 碰撞过程中，$A$ 和 $B$ 组成的系统机械能守恒",
+    "B. 碰撞过程中，$A$ 受到的冲量大小为 $1.5\\ \\mathrm{N\\cdot s}$",
+    "C. 碰撞后至弹簧压缩最短，$AB$ 克服弹簧弹力做功为 $11.25\\ \\mathrm{J}$",
+    "D. 碰撞后，$AB$ 压缩弹簧至最短所用的时间约为 $0.14\\ \\mathrm{s}$"
+   ],
+   "paperId": "mock-xhs17-phys-g1-2025-predict3",
+   "province": "必修二与选必一",
+   "score": 4,
+   "source": "小红书17批2025年高一下册期末考试提升预测卷三第7题",
+   "stem": "如图所示，一质量为 $m_B=0.4\\ \\mathrm{kg}$ 的物块 $B$ 静止于光滑水平面上，左侧连接劲度系数 $k=60\\ \\mathrm{N\\cdot m^{-1}}$ 的轻质弹簧（弹簧处于原长，且另一端固定于墙壁上）。若一质量为 $m_A=0.1\\ \\mathrm{kg}$ 的物块 $A$ 以 $v=15\\ \\mathrm{m\\cdot s^{-1}}$ 水平速度与物块 $B$ 发生碰撞并立即粘在一起，然后一起在水平面上做简谐运动，忽略空气阻力，弹簧振子的周期可表示为 $T=2\\pi\\sqrt{\\dfrac{m}{k}}$（$m$为振子的质量），则（图示数据：弹簧连墙与$B$，$A$从右侧撞向$B$）",
+   "subject": "物理",
+   "tags": [
+    "碰撞粘合",
+    "弹簧振子"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "转动一圈速度变化量均为零，平均加速度均为零；转动半圈速度反向，变化量不为零。$A$、$B$ 向心加速度大小相等但方向不同；角速度相同，半径越大线速度越大。",
+   "answer": "AD",
+   "checkpointTags": [
+    "匀速圆周运动的特点",
+    "线速度与角速度"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">OA=OB<OC</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">OA=OB<OC</text></svg>",
+   "id": "mock-xhs17-phys-g1-2025-predict3-8",
+   "no": "8",
+   "options": [
+    "A. 手帕转动一圈，$C$ 点的平均加速度等于 $A$ 点的平均加速度",
+    "B. 手帕转动半圈，$C$ 点的速度变化量为零",
+    "C. $A$、$B$ 两点的向心加速度相同",
+    "D. $B$ 点的线速度小于 $C$ 点的线速度"
+   ],
+   "paperId": "mock-xhs17-phys-g1-2025-predict3",
+   "province": "必修二与选必一",
+   "score": 4,
+   "source": "小红书17批2025年高一下册期末考试提升预测卷三第8题",
+   "stem": "如图所示，在2025年央视春晚舞台上，机器人的精彩舞蹈令人印象深刻，机器人转动八角巾手帕时形成一个匀速转动的圆盘。如图所示，$O$ 为手帕的中心，$A$、$B$、$C$ 为手帕上的三个点，各点到 $O$ 点的距离关系为 $OA=OB<OC$，下列说法正确的是（图示数据：$A$、$B$距中心相等，$C$距中心更远）",
+   "subject": "物理",
+   "tags": [
+    "匀速转动",
+    "平均加速度"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "截距 $c=mg$，零点 $a=gR$，故 $g=\\dfrac{a}{R}$，$m=\\dfrac{cR}{a}$。$v²=b$ 时 $F=c=mg$ 且小球压上管壁，弹力方向向上；由图像斜率得 $b=2a$，$v²=2b$ 时管壁对球弹力为 $3mg$。",
+   "answer": "BC",
+   "checkpointTags": [
+    "轻杆模型（最高点 v 可为 0 的两种情形）",
+    "圆周运动临界问题的一般方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">F截距c，零点v²=a，v²=b时F=c</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">F截距c，零点v²=a，v²=b时F=c</text></svg>",
+   "id": "mock-xhs17-phys-g1-2025-predict3-9",
+   "no": "9",
+   "options": [
+    "A. 小球的质量为 $\\dfrac{aR}{c}$",
+    "B. 当地的重力加速度大小为 $\\dfrac{a}{R}$",
+    "C. $v²=b$ 时，小球对管壁的弹力方向竖直向上，大小为 $mg$",
+    "D. $v²=2b$ 时，小球受到的弹力大小为 $4mg$"
+   ],
+   "paperId": "mock-xhs17-phys-g1-2025-predict3",
+   "province": "必修二与选必一",
+   "score": 4,
+   "source": "小红书17批2025年高一下册期末考试提升预测卷三第9题",
+   "stem": "如图所示，竖直面内的圆形管道半径 $R$ 远大于横截面的半径，有一小球的直径比管横截面直径略小，在管道内做圆周运动。小球过最高点时，小球对管壁的弹力大小用 $F$ 表示、速度大小用 $v$ 表示，当小球以不同速度经过管道最高点时，其 $F$-$v²$ 图像如图所示。则（图示数据：$F$轴截距为$c$，$F$为零时$v²=a$，$v²=b$时$F=c$）",
+   "subject": "物理",
+   "tags": [
+    "圆管道",
+    "F-v2图"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "$A$到$D$由动能定理得克服摩擦力做功 $mg(H-h)=20\\ \\mathrm{J}$。第一次到 $C$ 时动能为 $mg(H-2R)-20=20\\ \\mathrm{J}$，$v_C^2=40$，由 $N+mg=m\\dfrac{v_C^2}{R}$ 得 $N=0$。返回时经光滑段 $BFC$ 仍可到达 $C$；反向经过粗糙段时速度较小、摩擦做功小于 $20\\ \\mathrm{J}$，回到 $AB$ 高度大于 $8\\ \\mathrm{m}$。",
+   "answer": "AC",
+   "checkpointTags": [
+    "竖直面圆周的动力学与能量综合",
+    "用动能定理求变力做功"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 96\" width=\"460\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">B环底 E右侧 C环顶 F左侧</text><text x=\"18\" y=\"56\" font-size=\"15\">BEC粗糙，R=4m，H=12m，h=10m</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 96\" width=\"460\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">B环底 E右侧 C环顶 F左侧</text><text x=\"18\" y=\"56\" font-size=\"15\">BEC粗糙，R=4m，H=12m，h=10m</text></svg>",
+   "id": "mock-xhs17-phys-g1-2025-predict3-10",
+   "no": "10",
+   "options": [
+    "A. 滑块第一次经过半圆轨道 $BEC$ 过程中，克服摩擦力做的功为 $20\\ \\mathrm{J}$",
+    "B. 滑块第一次经过位置 $C$ 时对轨道的压力大小为 $10\\ \\mathrm{N}$",
+    "C. 滑块可以两次经过半圆轨道 $BEC$ 的最高位置 $C$",
+    "D. 滑块第一次回到轨道 $AB$ 的高度为 $h_1=8\\ \\mathrm{m}$"
+   ],
+   "paperId": "mock-xhs17-phys-g1-2025-predict3",
+   "province": "必修二与选必一",
+   "score": 4,
+   "source": "小红书17批2025年高一下册期末考试提升预测卷三第10题",
+   "stem": "如图所示，一竖直轨道由圆弧轨道 $AB$、圆周轨道 $BECF$、圆弧轨道 $BD$ 组成，其中 $BEC$ 半圆轨道粗糙，其他部分光滑，一质量 $m=1\\ \\mathrm{kg}$ 可视为质点的小滑块从 $H=12\\ \\mathrm{m}$ 高处的位置 $A$ 静止下滑，通过光滑圆弧轨道 $AB$，经圆周轨道 $BECF$ 后进入圆弧轨道 $BD$，到达高度 $h=10\\ \\mathrm{m}$ 的 $D$ 时速度刚好为0，圆环轨道的半径为 $R=4\\ \\mathrm{m}$，已知重力加速度 $g=10\\ \\mathrm{m\\cdot s^{-2}}$，下列说法正确的是（图示数据：$B$为环底，$E$为环右侧，$C$为环顶，$F$为环左侧，$BEC$粗糙）",
+   "subject": "物理",
+   "tags": [
+    "粗糙半圆",
+    "功能关系"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "平抛水平位移与初速度成正比，故验证式为 $m_1\\cdot OQ=m_1\\cdot OP+m_2\\cdot OR$。改进装置中落点在斜面上，沿斜面距离与初速度平方成正比，速度正比于距离的平方根，故 $m_1\\sqrt{NE}=m_1\\sqrt{ND}+m_2\\sqrt{NF}$。斜槽末端须水平、每次同一高度释放；不需测时间和桌面高度，斜槽不必光滑。",
+   "answer": "(1)AD；(2)$m_1\\cdot OQ=m_1\\cdot OP+m_2\\cdot OR$；(3)$m_1\\sqrt{NE}=m_1\\sqrt{ND}+m_2\\sqrt{NF}$",
+   "checkpointTags": [
+    "动量守恒定律的内容与表达式",
+    "平抛的位移规律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">斜面NC上D、E、F依次远离N</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">斜面NC上D、E、F依次远离N</text></svg>",
+   "id": "mock-xhs17-phys-g1-2025-predict3-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs17-phys-g1-2025-predict3",
+   "province": "必修二与选必一",
+   "score": 8,
+   "source": "小红书17批2025年高一下册期末考试提升预测卷三第11题",
+   "stem": "在“探究碰撞中的不变量”实验中，小李同学猜测碰撞中的不变量是速度与质量的乘积之和，并采用了如下的实验装置来验证猜想。A. 用天平称量出两个小球的质量分别为 $m_1$、$m_2$。已知 $m_1>m_2$，将一斜槽固定在桌边，使槽的末端点的切线是水平的；B. 在白纸上记下铅垂线所指的位置 $O$。先不放上被碰小球 $m_2$，让入射小球 $m_1$（半径相同）从斜槽上某一高处滚下，重复10次。用尽可能小的圆把所有的小球落点圈在里面，圆心 $Q$ 就是小球落点的平均位置；C. 再把被碰小球 $m_2$ 放在斜槽前端边缘处，让入射小球 $m_1$ 从原来的高度滚下，与被碰小球碰撞，重复实验10次。用同样的方法标出碰撞后入射小球的落点的平均位置 $P$ 和被碰小球的落点的平均位置 $R$；D. 线段 $OR$ 的长度是被碰小球飞出的水平距离；$OP$ 是碰撞后入射小球飞行的水平距离；$OQ$ 是不发生碰撞时入射小球飞行的水平距离。把得到的数据填入表格中。(1)下列说法中正确的是____。A. 斜槽末端的切线必须水平；B. 斜槽轨道必须光滑；C. 同一组实验可以不从同一高度释放；D. 实验中不需要测量时间，也不需要测量桌面高度。(2)不考虑小球半径，若所得数据满足表达式____（用题中所给的符号和字母表示），则能说明在实验误差允许范围内，碰撞中的不变量是速度与质量的乘积之和。(3)小王同学在小李同学的实验装置基础上进行了如下改进，将一个斜面一端搭在斜槽末端，另一端置于地面 $C$。重复上述实验，用同样的方法标出不发生碰撞时入射小球落点的平均位置 $E$，碰撞后入射小球的落点的平均位置 $D$ 和被碰小球的落点的平均位置 $F$，用刻度尺测量线段 $ND$、$NE$、$NF$ 的长度。若所得数据满足____（用题中所给的符号和字母表示），则同样可以说明在实验误差允许范围内，碰撞中的不变量是速度与质量的乘积之和。（图示数据：改进装置中斜面$NC$上$D$、$E$、$F$依次远离斜槽末端$N$）",
+   "subject": "物理",
+   "tags": [
+    "碰撞实验",
+    "斜槽平抛"
+   ],
+   "type": "实验",
+   "year": 2025
+  },
+  {
+   "analysis": "$v_B=\\dfrac{20.34-13.20}{2\\times0.02}\\times10^{-2}\\approx1.79\\ \\mathrm{m\\cdot s^{-1}}$。由 $mgh=\\dfrac{1}{2}mv²$ 得 $v²=2gh$，图线过原点、斜率 $2g$；由图读得斜率约 $18.4\\ \\mathrm{m\\cdot s^{-2}}$。$\\eta=\\left|\\dfrac{mgh-\\dfrac{1}{2}mkh}{mgh}\\right|=\\left|\\dfrac{2g-k}{2g}\\right|$，代入得约 $6.1\\%$。",
+   "answer": "(1)④①⑥⑤；(2)1.79；(3)通过，$2g$，18.4；(4)$\\left|\\dfrac{2g-k}{2g}\\right|$，6.1",
+   "checkpointTags": [
+    "实验原理与器材选择（纸带、重物）",
+    "速度测量与机械能的计算（不用公式 v=√2gh 的原因）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">v2-h图线近似过(0.05,1.0)与(0.30,5.5)</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">v2-h图线近似过(0.05,1.0)与(0.30,5.5)</text></svg>",
+   "id": "mock-xhs17-phys-g1-2025-predict3-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs17-phys-g1-2025-predict3",
+   "province": "必修二与选必一",
+   "score": 10,
+   "source": "小红书17批2025年高一下册期末考试提升预测卷三第12题",
+   "stem": "实验小组利用图所示装置验证机械能守恒定律。可选用的器材有：交流电源（频率 $50\\ \\mathrm{Hz}$）、铁架台、电子天平、重锤、打点计时器、纸带、刻度尺等。(1)下列所给实验步骤中，有4个是完成实验必需且正确的，把它们选择出来并按实验顺序排列：____（填步骤前面的序号）。①先接通电源，打点计时器开始打点，然后再释放纸带；②先释放纸带，然后再接通电源，打点计时器开始打点；③用电子天平称量重锤的质量；④将纸带下端固定在重锤上，穿过打点计时器的限位孔，用手捏住纸带上端；⑤在纸带上选取一段，用刻度尺测量该段内各点到起点的距离，记录分析数据；⑥关闭电源，取下纸带。(2)图2所示是纸带上连续打出的五个点 $A$、$B$、$C$、$D$、$E$ 到起点的距离，依次为 $13.20$、$16.60$、$20.34$、$24.50$、$29.00$（单位：$\\mathrm{cm}$）。则打出 $B$ 点时重锤下落的速度大小为____$\\mathrm{m\\cdot s^{-1}}$（保留3位有效数字）。(3)纸带上各点与起点间的距离即为重锤下落高度 $h$，计算相应的重锤下落速度 $v$，并绘制 $v²$-$h$ 关系图像。理论上，若机械能守恒，图中直线应____（填“通过”或“不通过”）原点且斜率为____（用重力加速度大小 $g$ 表示）。由图3得直线的斜率 $k=$____$\\mathrm{m\\cdot s^{-2}}$（保留3位有效数字）。（图示数据：$v²$-$h$图线近似过$(0.05\\ \\mathrm{m},1.0\\ \\mathrm{m^2\\cdot s^{-2}})$与$(0.30\\ \\mathrm{m},5.5\\ \\mathrm{m^2\\cdot s^{-2}})$）(4)定义单次测量的相对误差 $\\eta=\\left|\\dfrac{E_{\\mathrm{p}}-E_{\\mathrm{k}}}{E_{\\mathrm{p}}}\\right|\\times100\\%$，其中 $E_{\\mathrm{p}}$ 是重锤重力势能的减小量，$E_{\\mathrm{k}}$ 是其动能增加量，则实验相对误差为 $\\eta=$____$\\times100\\%$（用字母 $k$ 和 $g$ 表示）；当地重力加速度大小取 $g=9.80\\ \\mathrm{m\\cdot s^{-2}}$，则 $\\eta=$____$\\%$（保留2位有效数字），若 $\\eta<5\\%$，可认为在实验误差允许的范围内机械能守恒。",
+   "subject": "物理",
+   "tags": [
+    "验证机械能守恒",
+    "纸带"
+   ],
+   "type": "实验",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)下落高度 $R(1-\\cos53^\\circ)=0.2\\ \\mathrm{m}$，最低点速度 $2\\ \\mathrm{m\\cdot s^{-1}}$，$N-m_Ag=m_A\\dfrac{v²}{R}$ 得 $N=72\\ \\mathrm{N}$。(2)碰撞后共同速度 $\\dfrac{4\\times2}{5}=1.6\\ \\mathrm{m\\cdot s^{-1}}$，机械能损失 $\\dfrac{1}{2}\\times4\\times2^2-\\dfrac{1}{2}\\times5\\times1.6^2=1.6\\ \\mathrm{J}$。(3)整体在传送带上滑至与带同速，摩擦生热 $Q=\\dfrac{1}{2}(m_A+m_B)(v_{\\text{带}}-1.6)^2=2.5\\ \\mathrm{J}$，得带速为 $2.6\\ \\mathrm{m\\cdot s^{-1}}$ 或 $0.6\\ \\mathrm{m\\cdot s^{-1}}$。",
+   "answer": "(1)$72\\ \\mathrm{N}$；(2)$1.6\\ \\mathrm{J}$；(3)$2.6\\ \\mathrm{m\\cdot s^{-1}}$或$0.6\\ \\mathrm{m\\cdot s^{-1}}$",
+   "checkpointTags": [
+    "完全非弹性碰撞与动能损失",
+    "摩擦生热与相对路程 Q=f·s相对"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">圆弧R=0.5m，释放角53度，传送带向右</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">圆弧R=0.5m，释放角53度，传送带向右</text></svg>",
+   "id": "mock-xhs17-phys-g1-2025-predict3-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs17-phys-g1-2025-predict3",
+   "province": "必修二与选必一",
+   "score": 14,
+   "source": "小红书17批2025年高一下册期末考试提升预测卷三第13题",
+   "stem": "足够长的传送带固定在竖直平面内，半径 $R=0.5\\ \\mathrm{m}$、圆心角 $\\theta=53^\\circ$ 的圆弧轨道与平台平滑连接，平台与顺时针匀速转动的水平传送带平滑连接，工件 $A$ 从圆弧顶点无初速度下滑，在平台与 $B$ 碰成一整体，$B$ 随后滑上传送带，已知 $m_A=4\\ \\mathrm{kg}$，$m_B=1\\ \\mathrm{kg}$，$A$、$B$ 可视为质点，$AB$ 与传送带间的动摩擦因数恒定，在传送带上运动的过程中，因摩擦生热 $Q=2.5\\ \\mathrm{J}$，忽略轨道及平台的摩擦，$g=10\\ \\mathrm{m\\cdot s^{-2}}$。（图示数据：圆弧半径$0.5\\ \\mathrm{m}$，$A$释放点半径与竖直方向夹角$53^\\circ$，传送带向右运动）(1)$A$ 滑到圆弧最低点时受的支持力；(2)$A$ 与 $B$ 整个碰撞过程中损失的机械能；(3)传送带的速度大小。",
+   "subject": "物理",
+   "tags": [
+    "圆弧碰撞",
+    "传送带生热"
+   ],
+   "type": "计算",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)小角度摆动周期 $T=2\\pi\\sqrt{\\dfrac{R}{g}}$，到最低点为四分之一周期。(2)绳与竖直方向夹角最大为 $30^\\circ$ 时恰碰筒壁，圆周半径 $\\dfrac{R}{2}$，$mg\\tan30^\\circ=m\\dfrac{2v²}{R}$，得 $v=\\sqrt{\\dfrac{\\sqrt{3}gR}{6}}$。(3)半径 $\\dfrac{2}{3}R$ 时线松弛，小球在锥面上运动，由支持力竖直分量平衡重力得 $v²=\\sqrt{3}g\\cdot\\dfrac{2R}{3}$，机械能（以 $O$ 为零势面）为0；摩擦使半径减小，最终在绳与竖直成 $30^\\circ$、恰离壁的圆锥摆状态稳定，速度同第(2)问，机械能为 $-\\dfrac{5\\sqrt{3}}{12}mgR$，故摩擦力做功为 $-\\dfrac{5\\sqrt{3}}{12}mgR$。",
+   "answer": "(1)$\\dfrac{\\pi}{2}\\sqrt{\\dfrac{R}{g}}$；(2)$\\sqrt{\\dfrac{\\sqrt{3}gR}{6}}$；(3)$-\\dfrac{5\\sqrt{3}}{12}mgR$",
+   "checkpointTags": [
+    "单摆的周期公式",
+    "水平面圆周运动（圆盘摩擦、圆锥摆）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">圆锥顶角60度，底半径R，线长R</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">圆锥顶角60度，底半径R，线长R</text></svg>",
+   "id": "mock-xhs17-phys-g1-2025-predict3-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs17-phys-g1-2025-predict3",
+   "province": "必修二与选必一",
+   "score": 14,
+   "source": "小红书17批2025年高一下册期末考试提升预测卷三第14题",
+   "stem": "如图所示，顶角为 $2\\theta=60^\\circ$ 的圆锥筒，圆锥的轴线竖直，底面半径为 $R$，在底面圆心 $O$ 处，系一根轻质细线，长也为 $R$，细线的另一端连一个小球，小球直径远小于 $R$。已知重力加速度为 $g$，不计空气阻力，最终结果可保留 $\\pi$ 和根号。设小球质量为 $m$，求：（图示数据：圆锥顶角$60^\\circ$，底面半径$R$，线长$R$系于底面圆心$O$）(1)将绳偏离竖直方向很小的角度静止释放，第一次运动到最低点需要的时间；(2)小球做圆周运动不碰到圆锥筒时，线速度的最大值；(3)某时刻小球在圆锥筒内做半径为 $\\dfrac{2}{3}R$ 的圆周运动，由于圆锥筒内壁微弱的摩擦力作用，小球运动半径变化直至稳定，此过程中摩擦力做的功。",
+   "subject": "物理",
+   "tags": [
+    "圆锥筒",
+    "单摆与圆锥摆"
+   ],
+   "type": "计算",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)$C$点 $N-mg=m\\dfrac{v_C^2}{R}$，得 $N=53.3\\ \\mathrm{N}$，对轨道压力大小相同。(2)$B$点速度与水平方向成 $37^\\circ$，水平分量 $v_B\\cos37^\\circ=4\\ \\mathrm{m\\cdot s^{-1}}$ 等于 $v_0\\cos60^\\circ$，得 $v_0=8\\ \\mathrm{m\\cdot s^{-1}}$。(3)$A$到$B$由机械能守恒 $mgh_{AB}=\\dfrac{1}{2}m(v_0^2-v_B^2)$，得 $h_{AB}=1.95\\ \\mathrm{m}$。",
+   "answer": "(1)$53.3\\ \\mathrm{N}$；(2)$8\\ \\mathrm{m\\cdot s^{-1}}$；(3)$1.95\\ \\mathrm{m}$",
+   "checkpointTags": [
+    "斜抛运动的分解与规律 *",
+    "竖直面圆周的动力学与能量综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">B、D对称，圆心角74度，C最低点</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">B、D对称，圆心角74度，C最低点</text></svg>",
+   "id": "mock-xhs17-phys-g1-2025-predict3-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs17-phys-g1-2025-predict3",
+   "province": "必修二与选必一",
+   "score": 14,
+   "source": "小红书17批2025年高一下册期末考试提升预测卷三第15题",
+   "stem": "可视为质点的小球以初速度 $v_0$ 从地面上 $A$ 点斜向右上方抛出，不计空气阻力，$v_0$ 与水平面的夹角为 $\\theta=60^\\circ$，小球经过最高点后恰好从 $B$ 点沿切线方向进入竖直放置在平台上的圆弧轨道 $BCD$，如图所示，$B$、$D$ 两点关于竖直线 $OC$ 对称，圆弧轨道 $BCD$ 所对应的圆心角 $2\\alpha=74^\\circ$。小球经过最低点 $C$ 时的速率和 $B$ 点速率相等。已知小球过 $C$ 点时速率 $v_C=5.0\\ \\mathrm{m\\cdot s^{-1}}$，小球质量 $m=2.0\\ \\mathrm{kg}$，圆弧轨道 $BCD$ 对应的半径 $R=1.5\\ \\mathrm{m}$，重力加速度 $g$ 取 $10\\ \\mathrm{m\\cdot s^{-2}}$，$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$。求：（图示数据：$B$、$D$关于竖直线$OC$对称，圆心角$74^\\circ$，$C$为最低点）(1)小球在 $C$ 点时对轨道的压力大小（结果保留一位小数）；(2)小球在 $A$ 点的初速度 $v_0$ 的大小；(3)$AB$ 的高度差。",
+   "subject": "物理",
+   "tags": [
+    "斜抛入轨",
+    "圆弧轨道"
+   ],
+   "type": "计算",
+   "year": 2025
+  }
+ ]
+}

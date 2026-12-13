@@ -1,0 +1,552 @@
+{
+ "answerNote": "原图4页为手写答卷，无印刷参考答案；手写答案逐题独立复算一致后入库，解析为自制。19题全收，无跳过。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs17-math-foshan-g2-2026",
+  "province": "广东佛山",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "并集取两集合的全部元素，得$\\{x\\mid -1<x\\le3\\}$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "并集与交集",
+    "集合的表示方法（列举法与描述法）"
+   ],
+   "id": "mock-xhs17-math-foshan-g2-2026-1",
+   "no": "1",
+   "options": [
+    "A. $\\{x\\mid -1<x\\le1\\}$",
+    "B. $\\{x\\mid1\\le x<2\\}$",
+    "C. $\\{x\\mid2<x\\le3\\}$",
+    "D. $\\{x\\mid -1<x\\le3\\}$"
+   ],
+   "paperId": "mock-xhs17-math-foshan-g2-2026",
+   "province": "广东佛山",
+   "score": 5,
+   "source": "小红书17批佛山高二下数学第1题",
+   "stem": "设集合$A=\\{x\\mid -1<x<2\\}$，集合$B=\\{x\\mid1\\le x\\le3\\}$，则$A\\cup B=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "集合",
+    "并集"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$z=\\mathrm i(z-2)$，即$z(1-\\mathrm i)=-2\\mathrm i$，$z=\\dfrac{-2\\mathrm i}{1-\\mathrm i}=1-\\mathrm i$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "复数的乘、除法运算",
+    "复数的代数形式与分类"
+   ],
+   "id": "mock-xhs17-math-foshan-g2-2026-2",
+   "no": "2",
+   "options": [
+    "A. $-1-\\mathrm i$",
+    "B. $-1+\\mathrm i$",
+    "C. $1-\\mathrm i$",
+    "D. $1+\\mathrm i$"
+   ],
+   "paperId": "mock-xhs17-math-foshan-g2-2026",
+   "province": "广东佛山",
+   "score": 5,
+   "source": "小红书17批佛山高二下数学第2题",
+   "stem": "若$\\dfrac{z}{z-2}=\\mathrm i$，则$z=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "复数运算"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由垂直得$\\boldsymbol a\\cdot\\boldsymbol b=2+3y=0$，$y=-\\dfrac23$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "数量积的坐标表示（模、夹角、垂直）",
+    "数量积判定垂直与求投影"
+   ],
+   "id": "mock-xhs17-math-foshan-g2-2026-3",
+   "no": "3",
+   "options": [
+    "A. $-1$",
+    "B. $-\\dfrac23$",
+    "C. $\\dfrac13$",
+    "D. $\\dfrac32$"
+   ],
+   "paperId": "mock-xhs17-math-foshan-g2-2026",
+   "province": "广东佛山",
+   "score": 5,
+   "source": "小红书17批佛山高二下数学第3题",
+   "stem": "已知向量$\\boldsymbol a=(2,3)$，$\\boldsymbol b=(1,y)$，若$\\boldsymbol a\\perp\\boldsymbol b$，则$y=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "平面向量",
+    "数量积",
+    "垂直"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\sigma=2$。所求为条件概率$\\dfrac{P(|X|\\le2)}{P(|X|\\le4)}=\\dfrac{0.6827}{0.9545}\\approx71.52\\%$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "正态分布的概率计算",
+    "正态分布的均值、方差与 3σ 原则",
+    "条件概率的概念与计算",
+    "条件概率与独立性的辨析"
+   ],
+   "id": "mock-xhs17-math-foshan-g2-2026-4",
+   "no": "4",
+   "options": [
+    "A. $39.81\\%$",
+    "B. $68.27\\%$",
+    "C. $71.52\\%$",
+    "D. $95.45\\%$"
+   ],
+   "paperId": "mock-xhs17-math-foshan-g2-2026",
+   "province": "广东佛山",
+   "score": 5,
+   "source": "小红书17批佛山高二下数学第4题",
+   "stem": "某工厂生产一批零件，尺寸误差$X$（单位：mm）服从正态分布$N(0,4)$。质检标准规定：$|X|\\le2$的零件为一等品，$2<|X|\\le4$的零件为二等品，其余为次品。现从该批零件中随机抽取一件，已知它不是次品，则它是一等品的概率约为（　）。（参考数据：若$Z\\sim N(\\mu,\\sigma^2)$，则$P(\\mu-\\sigma\\le Z\\le\\mu+\\sigma)=0.6827$，$P(\\mu-2\\sigma\\le Z\\le\\mu+2\\sigma)=0.9545$）",
+   "subject": "数学",
+   "tags": [
+    "正态分布",
+    "条件概率"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$y^\\prime=\\ln(x+1)+\\dfrac{x+2}{x+1}$，$y^\\prime(0)=2$；$x=0$时$y=0$，切线为$y=2x$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "切线问题（在点处、过点、公切线）",
+    "导数的四则运算法则",
+    "基本初等函数的导数公式"
+   ],
+   "id": "mock-xhs17-math-foshan-g2-2026-5",
+   "no": "5",
+   "options": [
+    "A. $y=2x+2$",
+    "B. $y=2x$",
+    "C. $y=\\dfrac12x$",
+    "D. $y=-\\dfrac12x+\\dfrac12$"
+   ],
+   "paperId": "mock-xhs17-math-foshan-g2-2026",
+   "province": "广东佛山",
+   "score": 5,
+   "source": "小红书17批佛山高二下数学第5题",
+   "stem": "曲线$y=(x+2)\\ln(x+1)$在$x=0$处的切线方程为（　）。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "切线方程"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "设偶数出现$k$次，则分数为$k-(6-k)=2k-6=2$，$k=4$。概率为$\\mathrm C_6^4\\left(\\dfrac12\\right)^6=\\dfrac{15}{64}$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "伯努利试验与二项分布",
+    "二项分布的均值与方差",
+    "古典概型的特征与计算公式",
+    "古典概型的常见模型（摸球、骰子、抽取）"
+   ],
+   "id": "mock-xhs17-math-foshan-g2-2026-6",
+   "no": "6",
+   "options": [
+    "A. $\\dfrac{15}{64}$",
+    "B. $\\dfrac{5}{16}$",
+    "C. $\\dfrac{15}{32}$",
+    "D. $\\dfrac58$"
+   ],
+   "paperId": "mock-xhs17-math-foshan-g2-2026",
+   "province": "广东佛山",
+   "score": 5,
+   "source": "小红书17批佛山高二下数学第6题",
+   "stem": "投骰子的游戏规则如下：每次投1个骰子，若骰子正面向上的点数为偶数时，加1分；若点数为奇数时，减1分。如果起始分为0分，投了6次骰子之后，分数为2分的概率为（　）。",
+   "subject": "数学",
+   "tags": [
+    "二项分布",
+    "骰子"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\dfrac{b}{a}=2\\mathrm e^{0.1}>1$，故$b>a$；又$a=0.1\\mathrm e^{0.1}>0.1$，而$\\ln1.1<0.1$（由$\\ln x<x-1$，$x>1$），故$c<0.1<a<b$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "利用单调性比较大小与解不等式",
+    "对数型函数比较大小",
+    "构造函数证明不等式"
+   ],
+   "id": "mock-xhs17-math-foshan-g2-2026-7",
+   "no": "7",
+   "options": [
+    "A. $c<b<a$",
+    "B. $a<c<b$",
+    "C. $c<a<b$",
+    "D. $a<b<c$"
+   ],
+   "paperId": "mock-xhs17-math-foshan-g2-2026",
+   "province": "广东佛山",
+   "score": 5,
+   "source": "小红书17批佛山高二下数学第7题",
+   "stem": "已知$a=0.1\\mathrm e^{0.1}$，$b=0.2\\mathrm e^{0.2}$，$c=\\ln1.1$，则$a,b,c$的大小关系是（　）。",
+   "subject": "数学",
+   "tags": [
+    "大小比较",
+    "对数不等式",
+    "指数"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由递推式逐项消去偶数项可得$a_1+a_3=6$，$a_5+a_7=22$，$a_9+a_{11}=38$，一般地相邻两奇数项之和构成首项6、公差16的等差数列。所求为10组之和：$10\\times6+\\dfrac{10\\times9}{2}\\times16=780$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "由递推关系求通项（构造等差、等比）",
+    "数列的概念与通项公式",
+    "公式法与分组求和",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs17-math-foshan-g2-2026-8",
+   "no": "8",
+   "options": [
+    "A. $720$",
+    "B. $746$",
+    "C. $760$",
+    "D. $780$"
+   ],
+   "paperId": "mock-xhs17-math-foshan-g2-2026",
+   "province": "广东佛山",
+   "score": 5,
+   "source": "小红书17批佛山高二下数学第8题",
+   "stem": "已知数列$\\{a_n\\}$满足$a_{n+1}=(-1)^n(2n-a_n)$，则$\\sum_{i=1}^{20}a_{2i-1}=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "递推数列",
+    "分组求和",
+    "等差数列"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$r<0$且$|r|$接近1，负相关且相关性强，A正确、B错误。回归直线过$(3,4)$，$3\\hat b+\\hat a=4$，C正确；$\\hat b<0$，故$\\hat a=4-3\\hat b>4$，D正确。故选ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "样本相关系数",
+    "相关系数的意义与相关性强弱判断",
+    "一元线性回归模型与经验回归方程",
+    "利用回归方程进行预测"
+   ],
+   "id": "mock-xhs17-math-foshan-g2-2026-9",
+   "no": "9",
+   "options": [
+    "A. 变量$x$与$y$负相关",
+    "B. 变量$x$与$y$的线性相关关系较弱",
+    "C. $3\\hat b+\\hat a=4$",
+    "D. $\\hat a>4$"
+   ],
+   "paperId": "mock-xhs17-math-foshan-g2-2026",
+   "province": "广东佛山",
+   "score": 6,
+   "source": "小红书17批佛山高二下数学第9题",
+   "stem": "通过一组样本数据$(x_1,y_1),(x_2,y_2),\\cdots,(x_n,y_n)$，求得$\\bar x=3$，$\\bar y=4$，线性相关系数$r=-0.95$，经验回归方程为$\\hat y=\\hat bx+\\hat a$，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "相关系数",
+    "回归方程"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$a_1=S_1=q^2-q$；$n\\ge2$时$a_n=S_n-S_{n-1}=q^n(q-1)$，且$a_1$也符合此式，故$\\{a_n\\}$是公比为$q$的等比数列，B正确。$a_2=q^2(q-1)$，A错误。$0<q<1$时$a_n<0$且递增趋于0，$q>1$时$a_n>0$且递增，C正确。$S_n\\ge a_n$对$n=2$即$q^2-q\\ge0$，得$q\\ge1$，与D结论矛盾，D错误。故选BC。",
+   "answer": "BC",
+   "checkpointTags": [
+    "数列的前 n 项和与通项的关系（Sₙ 与 aₙ）",
+    "数列的概念与通项公式",
+    "等比数列的判定与证明",
+    "等比数列的前 n 项和公式",
+    "数列的单调性"
+   ],
+   "id": "mock-xhs17-math-foshan-g2-2026-10",
+   "no": "10",
+   "options": [
+    "A. $a_2=q(q-1)$",
+    "B. $\\{a_n\\}$是等比数列",
+    "C. $\\{a_n\\}$是递增数列",
+    "D. 若$S_n\\ge a_n$，则$0<q<1$"
+   ],
+   "paperId": "mock-xhs17-math-foshan-g2-2026",
+   "province": "广东佛山",
+   "score": 6,
+   "source": "小红书17批佛山高二下数学第10题",
+   "stem": "记数列$\\{a_n\\}$的前$n$项和为$S_n$，已知$S_n=q^{n+1}-q$（$q>0$且$q\\ne1$），则（　）。",
+   "subject": "数学",
+   "tags": [
+    "等比数列",
+    "前n项和",
+    "单调性"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "$f(0)=f(1)=-1$，且$x\\to\\pm\\infty$时$f(x)\\to+\\infty$，故在$(-\\infty,0)$与$(1,+\\infty)$各至少一个零点，A正确；若$f$在$(0,1)$上单调，由连续性其值应介于$f(0)$与$f(1)$之间，而$f(0)=f(1)=-1$，将推出$f$在$[0,1]$上恒为$-1$，与$f$为四次多项式矛盾，B正确。$f(x)=x^4+(a-1)x^3-ax^2-1$，若图象轴对称，由$f(0)=f(1)$知对称轴为$x=\\dfrac12$，而四次项与三次项决定对称轴$x=-\\dfrac{a-1}{4}$，得$a=-1$，C错误。$f^\\prime(x)=x[4x^2+3(a-1)x-2a]$；$a=0$时$f^\\prime(x)=x^2(4x-3)$，仅$x=\\dfrac34$为极值点；$a>0$时二次因子两根异号，与根0共三个变号根；$a<0$时二次因子判别式$9a^2+14a+9>0$且两根同为正，与根0共三个变号根。故只有一个极值点时$a=0$，D正确。故选ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "利用导数研究函数的零点与方程的根",
+    "零点存在定理",
+    "极值的概念与求法",
+    "导数与单调性的关系",
+    "函数的对称性（轴对称与中心对称）"
+   ],
+   "id": "mock-xhs17-math-foshan-g2-2026-11",
+   "no": "11",
+   "options": [
+    "A. $f(x)$至少有2个零点",
+    "B. $f(x)$在$(0,1)$上不单调",
+    "C. 若曲线$y=f(x)$是轴对称图形，则$a=1$",
+    "D. 若$f(x)$有且只有1个极值点，则$a=0$"
+   ],
+   "paperId": "mock-xhs17-math-foshan-g2-2026",
+   "province": "广东佛山",
+   "score": 6,
+   "source": "小红书17批佛山高二下数学第11题",
+   "stem": "设函数$f(x)=(x-1)(x^3+ax^2)-1$，则（　）。",
+   "subject": "数学",
+   "tags": [
+    "函数零点",
+    "极值点",
+    "轴对称"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "中间一项为第4项，系数为$\\mathrm C_6^3\\cdot2^3=160$。",
+   "answer": "$160$",
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "二项式系数的性质与最大值"
+   ],
+   "id": "mock-xhs17-math-foshan-g2-2026-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs17-math-foshan-g2-2026",
+   "province": "广东佛山",
+   "score": 5,
+   "source": "小红书17批佛山高二下数学第12题",
+   "stem": "$(1+2x)^6$的展开式的中间一项的系数为________。",
+   "subject": "数学",
+   "tags": [
+    "二项展开",
+    "中间项"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "两边乘$2^n$得$2^{n+1}a_{n+1}-2^na_n=1$，故$\\{2^na_n\\}$是首项2、公差1的等差数列，$2^na_n=n+1$，$a_n=\\dfrac{n+1}{2^n}$，$a_7=\\dfrac{8}{128}=\\dfrac{1}{16}$。",
+   "answer": "$\\dfrac{1}{16}$",
+   "checkpointTags": [
+    "由递推关系求通项（构造等差、等比）",
+    "数列的概念与通项公式",
+    "等差数列的定义与通项公式",
+    "等差中项与等差数列的性质"
+   ],
+   "id": "mock-xhs17-math-foshan-g2-2026-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs17-math-foshan-g2-2026",
+   "province": "广东佛山",
+   "score": 5,
+   "source": "小红书17批佛山高二下数学第13题",
+   "stem": "数列$\\{a_n\\}$满足$2a_{n+1}-a_n=\\dfrac{1}{2^n}$，且$a_1=1$，则$a_7=$________。",
+   "subject": "数学",
+   "tags": [
+    "递推数列",
+    "构造等差"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "先不考虑甲、乙限制，丙在甲之前占一半：$\\dfrac{5!}{2}=60$种。减去甲第1名且丙在甲之前不可能的0种、乙第2名且丙在甲之前的情形：固定乙第2名，其余4款中丙在甲之前有$\\dfrac{4!}{2}=12$种。故共$60-12=48$种。",
+   "answer": "$48$",
+   "checkpointTags": [
+    "排列与排列数公式",
+    "排列组合综合应用题"
+   ],
+   "id": "mock-xhs17-math-foshan-g2-2026-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs17-math-foshan-g2-2026",
+   "province": "广东佛山",
+   "score": 5,
+   "source": "小红书17批佛山高二下数学第14题",
+   "stem": "当前国内AI大模型发展迅速，某机构对5款国产AI大模型（代号甲、乙、丙、丁、戊）进行综合评测，决出第1名到第5名。已知甲不是第1名，乙不是第2名，且丙的名次比甲更靠前，5款模型的排名情况有________种。",
+   "subject": "数学",
+   "tags": [
+    "排列",
+    "限制条件"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$X$可取0，1，2。$P(X=0)=\\dfrac{\\mathrm C_{20}^2}{\\mathrm C_{40}^2}=\\dfrac{19}{78}$，$P(X=1)=\\dfrac{\\mathrm C_{20}^1\\mathrm C_{20}^1}{\\mathrm C_{40}^2}=\\dfrac{40}{78}$，$P(X=2)=\\dfrac{\\mathrm C_{20}^2}{\\mathrm C_{40}^2}=\\dfrac{19}{78}$。（2）对照组80分及以上6人，试验组80分及以上14人，列联表如答案所示。$\\chi^2=\\dfrac{40\\times(6\\times6-14\\times14)^2}{20\\times20\\times20\\times20}=6.4>3.841$，依据小概率值$\\alpha=0.05$的独立性检验，可以认为坚持课后体育锻炼与体育达标测试成绩有关。",
+   "answer": "（1）$P(X=0)=\\dfrac{19}{78}$，$P(X=1)=\\dfrac{40}{78}$，$P(X=2)=\\dfrac{19}{78}$。（2）列联表：对照组优秀6、不优秀14；试验组优秀14、不优秀6；合计优秀20、不优秀20。$\\chi^2=6.4>3.841$，可以认为坚持课后体育锻炼与体育达标测试成绩有关。",
+   "checkpointTags": [
+    "超几何分布",
+    "二项分布与超几何分布的辨析与选择",
+    "独立性检验的规范答题流程",
+    "独立性检验综合大题的结构",
+    "分类变量与列联表"
+   ],
+   "id": "mock-xhs17-math-foshan-g2-2026-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs17-math-foshan-g2-2026",
+   "province": "广东佛山",
+   "score": 13,
+   "source": "小红书17批佛山高二下数学第15题",
+   "stem": "为研究坚持课后体育锻炼与体育达标测试成绩的关联情况，选取40名高二学生，随机分成两组，每组20人。试验组每天坚持课后体育锻炼，对照组不参加额外课后锻炼，一学期后进行体育达标测试，两组学生测试成绩（满分100分）如下：对照组（20人）成绩为60，63，65，66，68，70，71，72，73，75，76，77，78，79，80，82，83，84，85，88；试验组（20人）成绩为65，68，72，75，76，78，80，80，81，82，83，83，84，84，85，86，88，89，90，91。（1）若从这40人中随机抽取2人，抽到试验组的人数为$X$，求$X$的分布列；（2）按体育达标成绩80分及以上为优秀，不足80分为不优秀，完成列联表，并根据小概率值$\\alpha=0.05$的独立性检验，分析坚持课后体育锻炼与体育达标测试成绩是否有关。附：$\\chi^2=\\dfrac{n(ad-bc)^2}{(a+b)(c+d)(a+c)(b+d)}$；$P(\\chi^2\\ge k)$为0.05，0.01，0.001时，$k$依次为3.841，6.635，10.828。",
+   "subject": "数学",
+   "tags": [
+    "超几何分布",
+    "独立性检验",
+    "列联表"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）取$BC$中点$P$，连接$AP$、$NP$。$N$、$P$分别为$BC_1$、$BC$中点，故$NP$平行且等于$\\dfrac12CC_1$；$M$为$AA_1$中点且$AA_1$平行且等于$CC_1$，故$AM$平行且等于$NP$，四边形$AMNP$为平行四边形，$MN\\parallel AP$。等腰直角三角形中$AP\\perp BC$；直三棱柱中$CC_1\\perp$平面$ABC$，故$CC_1\\perp AP$。$BC\\cap CC_1=C$，所以$AP\\perp$平面$BCC_1B_1$，从而$MN\\perp$平面$BCC_1B_1$。（2）以$A$为原点、$AB$、$AC$、$AA_1$所在直线为坐标轴建系，设$AA_1=AB=2$，则$A_1(0,0,2)$，$C(0,2,0)$，$C_1(0,2,2)$，$M(0,0,1)$，$N(1,1,1)$。平面$C_1A_1N$的一个法向量可取$\\boldsymbol n_1=(1,0,1)$（由$\\boldsymbol n_1\\cdot\\overrightarrow{A_1C_1}=0$、$\\boldsymbol n_1\\cdot\\overrightarrow{A_1N}=0$解得）；平面$CMN$的一个法向量可取$\\boldsymbol n_2=(1,-1,-2)$（由$\\boldsymbol n_2\\cdot\\overrightarrow{CM}=0$、$\\boldsymbol n_2\\cdot\\overrightarrow{CN}=0$解得）。两平面夹角$\\theta$的余弦值为$\\dfrac{|\\boldsymbol n_1\\cdot\\boldsymbol n_2|}{|\\boldsymbol n_1||\\boldsymbol n_2|}=\\dfrac{1}{\\sqrt2\\cdot\\sqrt6}=\\dfrac{\\sqrt3}{6}$。",
+   "answer": "（1）见解析。（2）$\\dfrac{\\sqrt3}{6}$。",
+   "checkpointTags": [
+    "直线与平面垂直的判定与性质",
+    "垂直关系的证明综合",
+    "空间直角坐标系与点的坐标",
+    "法向量的求法",
+    "二面角的向量求法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><polygon points=\"90,200 230,200 150,110\" fill=\"none\" stroke=\"black\"/><polygon points=\"90,60 230,60 150,20\" fill=\"none\" stroke=\"black\"/><line x1=\"90\" y1=\"200\" x2=\"90\" y2=\"60\" stroke=\"black\"/><line x1=\"230\" y1=\"200\" x2=\"230\" y2=\"60\" stroke=\"black\"/><line x1=\"150\" y1=\"110\" x2=\"150\" y2=\"20\" stroke=\"black\" stroke-dasharray=\"5,4\"/><line x1=\"90\" y1=\"130\" x2=\"190\" y2=\"155\" stroke=\"black\" stroke-dasharray=\"5,4\"/><text x=\"78\" y=\"218\" font-size=\"15\">B</text><text x=\"232\" y=\"218\" font-size=\"15\">C</text><text x=\"142\" y=\"108\" font-size=\"15\">A</text><text x=\"76\" y=\"58\" font-size=\"15\">B₁</text><text x=\"232\" y=\"58\" font-size=\"15\">C₁</text><text x=\"142\" y=\"18\" font-size=\"15\">A₁</text><text x=\"70\" y=\"132\" font-size=\"15\">M</text><text x=\"192\" y=\"158\" font-size=\"15\">N</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><polygon points=\"90,200 230,200 150,110\" fill=\"none\" stroke=\"black\"/><polygon points=\"90,60 230,60 150,20\" fill=\"none\" stroke=\"black\"/><line x1=\"90\" y1=\"200\" x2=\"90\" y2=\"60\" stroke=\"black\"/><line x1=\"230\" y1=\"200\" x2=\"230\" y2=\"60\" stroke=\"black\"/><line x1=\"150\" y1=\"110\" x2=\"150\" y2=\"20\" stroke=\"black\" stroke-dasharray=\"5,4\"/><line x1=\"90\" y1=\"130\" x2=\"190\" y2=\"155\" stroke=\"black\" stroke-dasharray=\"5,4\"/><text x=\"78\" y=\"218\" font-size=\"15\">B</text><text x=\"232\" y=\"218\" font-size=\"15\">C</text><text x=\"142\" y=\"108\" font-size=\"15\">A</text><text x=\"76\" y=\"58\" font-size=\"15\">B₁</text><text x=\"232\" y=\"58\" font-size=\"15\">C₁</text><text x=\"142\" y=\"18\" font-size=\"15\">A₁</text><text x=\"70\" y=\"132\" font-size=\"15\">M</text><text x=\"192\" y=\"158\" font-size=\"15\">N</text></svg>",
+   "id": "mock-xhs17-math-foshan-g2-2026-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs17-math-foshan-g2-2026",
+   "province": "广东佛山",
+   "score": 15,
+   "source": "小红书17批佛山高二下数学第16题",
+   "stem": "如图，在直三棱柱$ABC-A_1B_1C_1$中，底面$\\triangle ABC$是等腰直角三角形，且$AB=AC$，$M$、$N$分别是$AA_1$、$BC_1$的中点。图中$A$为直角顶点，$AA_1$垂直于底面。（1）证明：$MN\\perp$平面$BCC_1B_1$；（2）若$AA_1=AB$，求平面$C_1A_1N$与平面$CMN$夹角的余弦值。",
+   "subject": "数学",
+   "tags": [
+    "直三棱柱",
+    "线面垂直",
+    "二面角",
+    "法向量"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$f^\\prime(x)=\\mathrm e^x-a$。$a\\le0$时$f^\\prime(x)>0$，$f(x)$单调递增；$a>0$时$x<\\ln a$则$f^\\prime(x)<0$，$x>\\ln a$则$f^\\prime(x)>0$，结论如答案。（2）$x>-1$时不等式等价于$a\\le\\dfrac{\\mathrm e^x+\\mathrm e}{x+1}$恒成立。设$g(x)=\\dfrac{\\mathrm e^x+\\mathrm e}{x+1}$，$g^\\prime(x)=\\dfrac{x\\mathrm e^x-\\mathrm e}{(x+1)^2}$。令$h(x)=x\\mathrm e^x-\\mathrm e$，$x>-1$时$h^\\prime(x)=(x+1)\\mathrm e^x>0$，$h$单调递增且$h(1)=0$，故$g$在$(-1,1)$上递减、在$(1,+\\infty)$上递增，最小值$g(1)=\\mathrm e$，所以$a\\le\\mathrm e$。",
+   "answer": "（1）$a\\le0$时$f(x)$在$\\mathbf R$上单调递增；$a>0$时$f(x)$在$(-\\infty,\\ln a)$上单调递减，在$(\\ln a,+\\infty)$上单调递增。（2）$a\\le\\mathrm e$。",
+   "checkpointTags": [
+    "含参函数的单调性讨论",
+    "导数与单调性的关系",
+    "恒成立与能成立问题的导数处理初步",
+    "构造函数证明不等式"
+   ],
+   "id": "mock-xhs17-math-foshan-g2-2026-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs17-math-foshan-g2-2026",
+   "province": "广东佛山",
+   "score": 15,
+   "source": "小红书17批佛山高二下数学第17题",
+   "stem": "已知函数$f(x)=\\mathrm e^x-a(x+1)+\\mathrm e$，其中$a\\in\\mathbf R$。（1）讨论$f(x)$的单调性；（2）当$x>-1$时，$f(x)\\ge0$恒成立，求$a$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "单调性讨论",
+    "恒成立"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）设公差为$d$，则$3a_1+3d=a_1+4d$，$4a_1+6d=a_1+5d+5$，解得$a_1=1$，$d=2$，$a_n=2n-1$，且$S_n=n^2$。（2）插入后共有$2^n+2$个数、$2^n+1$个间隔，故$d_n=\\dfrac{S_{n+1}-S_n}{2^n+1}=\\dfrac{2n+1}{2^n+1}$。（i）$d_n<\\dfrac{2n+1}{2^n}$显然；$d_n-\\dfrac{n}{2^{n-1}}=\\dfrac{2^n-n}{(2^n+1)2^{n-1}}\\ge0$（因$2^{n-1}\\ge n$对$n=1,2$直接验算、$n\\ge3$由二项展开$2^{n-1}=(1+1)^{n-1}\\ge1+(n-1)+\\dfrac{(n-1)(n-2)}{2}\\ge n$），故左端不等式成立。（ii）由（i）$\\sum_{i=1}^{n}\\dfrac{i}{2^{i-1}}\\le T_n<\\sum_{i=1}^{n}\\dfrac{2i+1}{2^i}$。错位相减得$\\sum_{i=1}^{n}\\dfrac{i}{2^{i-1}}=4-\\dfrac{n+2}{2^{n-1}}$，此下界在$n=1$时为1且随$n$增大而增大，故$T_n\\ge1$；又$\\sum_{i=1}^{n}\\dfrac{2i+1}{2^i}=\\dfrac92-\\dfrac{2n+5}{2^n}<\\dfrac92$，故$T_n<\\dfrac92$。综上$1\\le T_n<\\dfrac92$。",
+   "answer": "（1）$a_n=2n-1$。（2）见解析。",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差中项与等差数列的性质",
+    "等差数列的前 n 项和公式",
+    "数列与不等式（放缩证明）",
+    "错位相减法"
+   ],
+   "id": "mock-xhs17-math-foshan-g2-2026-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs17-math-foshan-g2-2026",
+   "province": "广东佛山",
+   "score": 17,
+   "source": "小红书17批佛山高二下数学第18题",
+   "stem": "记等差数列$\\{a_n\\}$的前$n$项和为$S_n$，已知$S_3=a_5$，$S_4=a_6+5$。（1）求数列$\\{a_n\\}$的通项公式；（2）在$S_n$和$S_{n+1}$之间插入$2^n$个数，使得这$2^n+2$个数成公差为$d_n$的等差数列，设$T_n$为数列$\\{d_n\\}$的前$n$项和。（i）证明：$\\dfrac{n}{2^{n-1}}\\le d_n<\\dfrac{2n+1}{2^n}$；（ii）证明：$1\\le T_n<\\dfrac92$。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "放缩",
+    "错位相减"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$p_2=0.9\\times0.9+0.1\\times0.6=0.87$。（2）$n\\ge2$时$p_n=0.9p_{n-1}+0.6(1-p_{n-1})=0.3p_{n-1}+0.6$，故$p_n-\\dfrac67=\\dfrac{3}{10}\\left(p_{n-1}-\\dfrac67\\right)$。$\\left\\{p_n-\\dfrac67\\right\\}$是首项$p_1-\\dfrac67=\\dfrac{3}{10}$、公比$\\dfrac{3}{10}$的等比数列，$p_n=\\dfrac67+\\dfrac{3}{10}\\left(\\dfrac{3}{10}\\right)^{n-1}$。（3）第$n$天不引入系统时收益期望（万元）为$2p_n+0.9(1-p_n)=0.9+1.1p_n$。引入后：正常时收益期望为$0.9\\times2+0.1\\times(2-0.05)=1.995$万元，故障时为$0.9\\times(1.6-0.1)+0.1\\times(1-0.1)=1.44$万元，再扣使用费0.02万元，得$1.42+0.535p_n$万元。两者之差为$0.52-0.565p_n$；$p_n\\le p_1=0.9$，故差不小于$0.52-0.565\\times0.9=0.0115>0$，即引入后每日收益期望都更高，值得引入。",
+   "answer": "（1）$p_2=0.87$。（2）$p_n=\\dfrac67+\\dfrac{3}{10}\\left(\\dfrac{3}{10}\\right)^{n-1}$。（3）值得引入。",
+   "checkpointTags": [
+    "全概率公式",
+    "条件概率的概念与计算",
+    "由递推关系求通项（构造等差、等比）",
+    "数列的概念与通项公式",
+    "离散型随机变量的均值（期望）",
+    "分布列的综合应用"
+   ],
+   "id": "mock-xhs17-math-foshan-g2-2026-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs17-math-foshan-g2-2026",
+   "province": "广东佛山",
+   "score": 17,
+   "source": "小红书17批佛山高二下数学第19题",
+   "stem": "某企业对生产设备的工作状况进行跟踪调查，统计发现设备每日工作状况只与前一日的工作状况有关：若前一日正常，则当日仍正常的概率为0.9；若前一日出现故障，则当日正常的概率为0.6。已知设备正常时，当日收入为2万元；发生故障时，当日收入为1万元，同时需要支付检修费用0.1万元。记第$n$天设备正常的概率为$p_n$，$n\\in\\mathbf N^*$，且$p_1=0.9$。（1）求$p_2$；（2）求数列$\\{p_n\\}$的通项公式；（3）该企业计划引入智能预警系统。当设备故障时，系统出现预警的概率为0.9，可以提前检修，当日收入为1.6万元，同时需支付检修费用0.1万元；当设备正常时，系统出现预警（误报）的概率为0.1，也需要例行检查，收入不变，需支付检查费用500元；其它状态收入和费用保持原标准不变。已知智能预警系统的使用费为每日200元，从企业收益的角度，判断是否值得引入该系统，说明理由。",
+   "subject": "数学",
+   "tags": [
+    "全概率公式",
+    "递推数列",
+    "期望决策"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

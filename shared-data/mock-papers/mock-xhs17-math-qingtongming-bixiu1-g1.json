@@ -1,0 +1,472 @@
+{
+ "answerNote": "原卷含参考答案及解析，19题逐题独立复算与参考答案一致后收录。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs17-math-qingtongming-bixiu1-g1",
+  "province": "青桐鸣",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "方程$x^{2}-4x+a=0$有且仅有一个实数解，故判别式$\\Delta=16-4a=0$，得$a=4$。",
+   "answer": "B",
+   "checkpointTags": [
+    "集合与元素的概念",
+    "函数的零点与方程的根",
+    "三个“二次”之间的关系"
+   ],
+   "id": "mock-xhs17-math-qingtongming-bixiu1-g1-1",
+   "no": "1",
+   "options": [
+    "A. $3$",
+    "B. $4$",
+    "C. $6$",
+    "D. $9$"
+   ],
+   "paperId": "mock-xhs17-math-qingtongming-bixiu1-g1",
+   "province": "青桐鸣",
+   "score": 5,
+   "source": "小红书17批paper13青桐鸣必修一数学第1题",
+   "stem": "已知$a$为实数，集合$A=\\{x\\mid x^{2}-4x+a=0\\}$中有且仅有一个元素，则$a=$",
+   "subject": "数学",
+   "tags": [
+    "集合元素个数",
+    "判别式"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由$\\log_{2}m=1$得$m=2^{1}=2$。",
+   "answer": "B",
+   "checkpointTags": [
+    "对数方程与对数不等式",
+    "对数的概念与常用对数、自然对数",
+    "对数与指数的互化综合"
+   ],
+   "id": "mock-xhs17-math-qingtongming-bixiu1-g1-2",
+   "no": "2",
+   "options": [
+    "A. $1$",
+    "B. $2$",
+    "C. $3$",
+    "D. $4$"
+   ],
+   "paperId": "mock-xhs17-math-qingtongming-bixiu1-g1",
+   "province": "青桐鸣",
+   "score": 5,
+   "source": "小红书17批paper13青桐鸣必修一数学第2题",
+   "stem": "已知函数$f(x)=\\log_{2}x$，且$f(m)=1$，则实数$m$的值为",
+   "subject": "数学",
+   "tags": [
+    "对数方程",
+    "对数定义"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\dfrac{3}{a}+\\dfrac{1}{b}=\\dfrac{1}{3}(3a+b)\\left(\\dfrac{3}{a}+\\dfrac{1}{b}\\right)=\\dfrac{1}{3}\\left(10+3\\cdot\\dfrac{b}{a}+\\dfrac{3a}{b}\\right)\\geqslant\\dfrac{1}{3}(10+6)=\\dfrac{16}{3}$，当且仅当$a=b=\\dfrac{3}{4}$时等号成立。",
+   "answer": "D",
+   "checkpointTags": [
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "常数代换（“1”的代换）",
+    "基本不等式及其几何解释"
+   ],
+   "id": "mock-xhs17-math-qingtongming-bixiu1-g1-3",
+   "no": "3",
+   "options": [
+    "A. $\\dfrac{8}{3}$",
+    "B. $\\dfrac{3}{4}$",
+    "C. $\\dfrac{3}{2}$",
+    "D. $\\dfrac{16}{3}$"
+   ],
+   "paperId": "mock-xhs17-math-qingtongming-bixiu1-g1",
+   "province": "青桐鸣",
+   "score": 5,
+   "source": "小红书17批paper13青桐鸣必修一数学第3题",
+   "stem": "已知正数$a,b$满足$3a+b=3$，则$\\dfrac{3}{a}+\\dfrac{1}{b}$的最小值为",
+   "subject": "数学",
+   "tags": [
+    "基本不等式",
+    "常数代换"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "正切函数$y=\\tan x$的对称中心为$\\left(\\dfrac{k\\pi}{2},0\\right)$，$k\\in\\mathbf{Z}$，故$\\omega\\cdot\\dfrac{\\pi}{3}+\\dfrac{2026\\pi}{3}=\\dfrac{k\\pi}{2}$，$\\omega=\\dfrac{3k}{2}-2026$。由$\\omega>0$得$k>\\dfrac{4052}{3}$，$k$最小取$1351$，$\\omega$最小值为$\\dfrac{3}{2}\\times1351-2026=\\dfrac{1}{2}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "正切函数的图像与性质",
+    "函数的对称性（轴对称与中心对称）",
+    "三角函数性质的综合应用（含参）"
+   ],
+   "id": "mock-xhs17-math-qingtongming-bixiu1-g1-6",
+   "no": "6",
+   "options": [
+    "A. $\\dfrac{1}{6}$",
+    "B. $\\dfrac{1}{3}$",
+    "C. $\\dfrac{1}{2}$",
+    "D. $1$"
+   ],
+   "paperId": "mock-xhs17-math-qingtongming-bixiu1-g1",
+   "province": "青桐鸣",
+   "score": 5,
+   "source": "小红书17批paper13青桐鸣必修一数学第6题",
+   "stem": "已知函数$f(x)=\\tan\\left(\\omega x+\\dfrac{2026\\pi}{3}\\right)$（$\\omega>0$），若曲线$y=f(x)$的图象关于点$\\left(\\dfrac{\\pi}{3},0\\right)$中心对称，则$\\omega$的最小值为",
+   "subject": "数学",
+   "tags": [
+    "正切对称中心",
+    "参数最值"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "右边分母$1-\\cos^{2}\\alpha=\\sin^{2}\\alpha$，左边$\\tan2\\alpha=\\dfrac{2\\sin\\alpha\\cos\\alpha}{\\cos2\\alpha}$，约去$2\\cos\\alpha$（不为零）得$\\sin^{3}\\alpha=\\cos2\\alpha=1-2\\sin^{2}\\alpha$，即$\\sin^{3}\\alpha+2\\sin^{2}\\alpha-1=(\\sin\\alpha+1)(\\sin^{2}\\alpha+\\sin\\alpha-1)=0$。由$\\sin\\alpha\\in(0,1)$得$\\sin\\alpha=\\dfrac{\\sqrt{5}-1}{2}$。",
+   "answer": "A",
+   "checkpointTags": [
+    "二倍角公式及其变形",
+    "同角三角函数的基本关系",
+    "弦的齐次式求值（弦化切）"
+   ],
+   "id": "mock-xhs17-math-qingtongming-bixiu1-g1-7",
+   "no": "7",
+   "options": [
+    "A. $\\dfrac{\\sqrt{5}-1}{2}$",
+    "B. $\\dfrac{\\sqrt{3}}{3}$",
+    "C. $\\dfrac{\\sqrt{5}+1}{4}$",
+    "D. $\\dfrac{3+\\sqrt{6}}{6}$"
+   ],
+   "paperId": "mock-xhs17-math-qingtongming-bixiu1-g1",
+   "province": "青桐鸣",
+   "score": 5,
+   "source": "小红书17批paper13青桐鸣必修一数学第7题",
+   "stem": "若$\\alpha\\in\\left(0,\\dfrac{\\pi}{2}\\right)$，$\\tan2\\alpha=\\dfrac{2\\cos\\alpha}{1-\\cos^{2}\\alpha}$，则$\\sin\\alpha=$",
+   "subject": "数学",
+   "tags": [
+    "二倍角",
+    "同角关系"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$b=g\\left(3^{2025}\\right)=3^{2025}+2025=f(2025)$，故$\\dfrac{a}{b}=\\dfrac{3^{2026}+2026}{3^{2025}+2025}$。分子小于$3^{2026}+3\\times2025=3\\left(3^{2025}+2025\\right)$，比值小于$3$；分子$=2\\cdot3^{2025}+3^{2025}+2026>2\\left(3^{2025}+2025\\right)$，比值大于$2$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "对数与指数的互化综合",
+    "指数函数的图像与性质",
+    "不等式性质的辨析与证明"
+   ],
+   "id": "mock-xhs17-math-qingtongming-bixiu1-g1-8",
+   "no": "8",
+   "options": [
+    "A. $\\dfrac{a}{b}\\in(1,2)$",
+    "B. $\\dfrac{a}{b}\\in(2,3)$",
+    "C. $\\dfrac{a}{b}\\in(3,4)$",
+    "D. $\\dfrac{a}{b}\\in(4,5)$"
+   ],
+   "paperId": "mock-xhs17-math-qingtongming-bixiu1-g1",
+   "province": "青桐鸣",
+   "score": 5,
+   "source": "小红书17批paper13青桐鸣必修一数学第8题",
+   "stem": "已知函数$f(x)=3^{x}+x$，函数$g(x)=x+\\log_{3}x$，设$a=f(2026)$，$b=g\\left(3^{2025}\\right)$，则",
+   "subject": "数学",
+   "tags": [
+    "指数对数互化",
+    "比值范围"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\cos53^{\\circ}=\\sin37^{\\circ}=\\dfrac{3}{5}$，A错误；$\\sin(-127^{\\circ})=-\\sin127^{\\circ}=-\\sin53^{\\circ}$，B正确；$\\cos233^{\\circ}=-\\cos53^{\\circ}=-\\sin37^{\\circ}=-\\dfrac{3}{5}$，C正确；$\\sin2107^{\\circ}=\\sin307^{\\circ}=-\\sin53^{\\circ}=-\\dfrac{4}{5}$（由$\\sin^{2}37^{\\circ}+\\cos^{2}37^{\\circ}=1$及$37^{\\circ}$为锐角得$\\cos37^{\\circ}=\\dfrac{4}{5}=\\sin53^{\\circ}$），D正确。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "用诱导公式化简求值",
+    "同角三角函数的基本关系",
+    "已知一个三角函数值求其他值"
+   ],
+   "id": "mock-xhs17-math-qingtongming-bixiu1-g1-9",
+   "no": "9",
+   "options": [
+    "A. $\\cos53^{\\circ}=\\dfrac{4}{5}$",
+    "B. $\\sin(-127^{\\circ})=-\\sin53^{\\circ}$",
+    "C. $\\cos233^{\\circ}=-\\dfrac{3}{5}$",
+    "D. $\\sin2107^{\\circ}=-\\dfrac{4}{5}$"
+   ],
+   "paperId": "mock-xhs17-math-qingtongming-bixiu1-g1",
+   "province": "青桐鸣",
+   "score": 6,
+   "source": "小红书17批paper13青桐鸣必修一数学第9题",
+   "stem": "已知$\\sin37^{\\circ}=\\dfrac{3}{5}$，则下列正确的有",
+   "subject": "数学",
+   "tags": [
+    "诱导公式",
+    "同角关系"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "A：$\\omega=3$时$f\\left(\\dfrac{\\pi}{6}\\right)=2\\sin\\dfrac{2\\pi}{3}=\\sqrt{3}$，错误。B：$\\omega=2$时$x\\in\\left(0,\\dfrac{\\pi}{6}\\right)$给出$2x+\\dfrac{\\pi}{6}\\in\\left(\\dfrac{\\pi}{6},\\dfrac{\\pi}{2}\\right)$，正弦递增，正确。C：需$\\dfrac{\\omega\\pi}{3}+\\dfrac{\\pi}{6}\\leqslant\\dfrac{\\pi}{2}$，即$\\omega\\leqslant1$，最大值是$1$不是$\\dfrac{2}{3}$，错误。D：$f(2a)=2\\sin\\left(2\\omega a+\\dfrac{\\pi}{6}\\right)=\\sqrt{3}\\sin2\\omega a+\\cos2\\omega a=2\\cos\\omega a\\left(\\sqrt{3}\\sin\\omega a+\\cos\\omega a\\right)-1=2f(a)\\cos\\omega a-1$，由$f(2a)>f(a)$得$2f(a)\\cos\\omega a>f(a)+1$，正确。",
+   "answer": "BD",
+   "checkpointTags": [
+    "正弦、余弦函数的单调性与最值",
+    "二倍角公式及其变形",
+    "三角函数性质的综合应用（含参）"
+   ],
+   "id": "mock-xhs17-math-qingtongming-bixiu1-g1-10",
+   "no": "10",
+   "options": [
+    "A. 当$\\omega=3$时，$f\\left(\\dfrac{\\pi}{6}\\right)=1$",
+    "B. 当$\\omega=2$时，$f(x)$在区间$\\left(0,\\dfrac{\\pi}{6}\\right)$上单调递增",
+    "C. 若$f(x)$在区间$\\left(0,\\dfrac{\\pi}{3}\\right)$上单调递增，则$\\omega$的最大值为$\\dfrac{2}{3}$",
+    "D. 已知$a$为实数，若$f(2a)>f(a)$，则$2f(a)\\cos\\omega a>f(a)+1$"
+   ],
+   "paperId": "mock-xhs17-math-qingtongming-bixiu1-g1",
+   "province": "青桐鸣",
+   "score": 6,
+   "source": "小红书17批paper13青桐鸣必修一数学第10题",
+   "stem": "设函数$f(x)=2\\sin\\left(\\omega x+\\dfrac{\\pi}{6}\\right)$（$\\omega>0$），则下列正确的有",
+   "subject": "数学",
+   "tags": [
+    "正弦型函数",
+    "单调性",
+    "二倍角"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "A：$a=0$时$f(x)=4^{x}$，$f(\\log_{2}3)=3^{2}=9$，正确。B：$a\\leqslant0$时$4^{x}-a\\cdot2^{x}>0$，$f(x)=4^{x}$严格递增，正确。C：$a>0$时当$x<\\log_{2}a$，$f(x)=2a\\cdot2^{x}-4^{x}=a^{2}-(2^{x}-a)^{2}$随$x$增大而增大；当$x\\geqslant\\log_{2}a$，$f(x)=4^{x}$递增，故$f$在$\\mathbf{R}$上递增，不存在递减区间，C错误。D：$a\\leqslant0$时$f(x)=4^{x}>0$；$a>0$时两段表达式均大于$0$（第一段$a^{2}-(2^{x}-a)^{2}>0$因$0<2^{x}<a$），无零点，正确。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "指数函数的图像与性质",
+    "分段函数的单调性与值域",
+    "函数零点的概念"
+   ],
+   "id": "mock-xhs17-math-qingtongming-bixiu1-g1-11",
+   "no": "11",
+   "options": [
+    "A. 当$a=0$时，$f(\\log_{2}3)=9$",
+    "B. 当$a\\leqslant0$时，若$r<s$，则$f(r)<f(s)$",
+    "C. 当$a>0$时，存在开区间$D$使得$f(x)$在$D$上单调递减",
+    "D. 函数$f(x)$无零点"
+   ],
+   "paperId": "mock-xhs17-math-qingtongming-bixiu1-g1",
+   "province": "青桐鸣",
+   "score": 6,
+   "source": "小红书17批paper13青桐鸣必修一数学第11题",
+   "stem": "设函数$f(x)=\\left|4^{x}-a\\cdot2^{x}\\right|+a\\cdot2^{x}$，$a$为实数，则下列正确的有",
+   "subject": "数学",
+   "tags": [
+    "指数函数",
+    "绝对值分段",
+    "零点"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "幂函数系数为$1$、常数项为$0$，故$a=1$，$b=0$，$f(x)=x^{2}$，$f(a+b)=f(1)=1$。",
+   "answer": "$1$",
+   "checkpointTags": [
+    "幂函数的概念",
+    "幂函数含参问题"
+   ],
+   "id": "mock-xhs17-math-qingtongming-bixiu1-g1-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs17-math-qingtongming-bixiu1-g1",
+   "province": "青桐鸣",
+   "score": 5,
+   "source": "小红书17批paper13青桐鸣必修一数学第12题",
+   "stem": "已知函数$f(x)=ax^{2a-b}+b$为幂函数，且$a,b\\in\\mathbf{R}$，则$f(a+b)=$________。",
+   "subject": "数学",
+   "tags": [
+    "幂函数",
+    "待定系数"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "$\\sin(2026\\pi-\\alpha)=-\\sin\\alpha=-\\dfrac{1}{3}$，得$\\sin\\alpha=\\dfrac{1}{3}$。分子$\\cos^{3}(3\\pi-\\alpha)\\cos(-\\alpha)=-\\cos^{4}\\alpha$，分母$\\cos\\left(\\dfrac{3\\pi}{2}+\\alpha\\right)=\\sin\\alpha$，原式$=-\\dfrac{\\cos^{4}\\alpha}{\\sin\\alpha}=-\\dfrac{\\left(1-\\dfrac{1}{9}\\right)^{2}}{\\dfrac{1}{3}}=-\\dfrac{64}{27}$。",
+   "answer": "$-\\dfrac{64}{27}$",
+   "checkpointTags": [
+    "用诱导公式化简求值",
+    "同角三角函数的基本关系",
+    "诱导公式与同角关系的综合"
+   ],
+   "id": "mock-xhs17-math-qingtongming-bixiu1-g1-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs17-math-qingtongming-bixiu1-g1",
+   "province": "青桐鸣",
+   "score": 5,
+   "source": "小红书17批paper13青桐鸣必修一数学第13题",
+   "stem": "若$\\sin(2026\\pi-\\alpha)=-\\dfrac{1}{3}$，则$\\dfrac{\\cos^{3}(3\\pi-\\alpha)\\cos(-\\alpha)}{\\cos\\left(\\dfrac{3\\pi}{2}+\\alpha\\right)}=$________。",
+   "subject": "数学",
+   "tags": [
+    "诱导公式",
+    "同角关系"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "原式整理可化为$2^{a-2}+(a-2)^{2}-\\dfrac{1}{a-2}=2^{2-b}+(2-b)^{2}-\\dfrac{1}{2-b}$。函数$h(x)=2^{x}+x^{2}-\\dfrac{1}{x}$在$(0,+\\infty)$上单调递增，由$h(a-2)=h(2-b)$且$a-2>0$，$2-b>0$，得$a-2=2-b$，即$a+b=4$。",
+   "answer": "$4$",
+   "checkpointTags": [
+    "单调性的判断（图像法、复合函数同增异减）",
+    "利用单调性比较大小与解不等式",
+    "指数函数的图像与性质"
+   ],
+   "id": "mock-xhs17-math-qingtongming-bixiu1-g1-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs17-math-qingtongming-bixiu1-g1",
+   "province": "青桐鸣",
+   "score": 5,
+   "source": "小红书17批paper13青桐鸣必修一数学第14题",
+   "stem": "若$0<b<2<a$，$\\dfrac{2^{a}}{4}+(a+b-4)(a-b)=\\dfrac{4}{2^{b}}+\\dfrac{a+b-4}{(a-2)(b-2)}$，则$a+b=$________。",
+   "subject": "数学",
+   "tags": [
+    "构造函数",
+    "单调性"
+   ],
+   "type": "填空",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）由$2\\in A$得$m<2<m^{2}$，即$m<2$且$m<-\\sqrt{2}$或$m>\\sqrt{2}$，故$m\\in(-\\infty,-\\sqrt{2})\\cup(\\sqrt{2},2)$。（2）由$0\\in A$得$m<0<m^{2}$；又$A$中仅有整数$0$，故$-1\\leqslant m<0$且$0<m^{2}\\leqslant1$，得$m\\in[-1,0)$。",
+   "answer": "（1）$m\\in(-\\infty,-\\sqrt{2})\\cup(\\sqrt{2},2)$；（2）$m\\in[-1,0)$",
+   "checkpointTags": [
+    "元素与集合的属于关系及求参问题",
+    "用数轴求交、并、补",
+    "集合运算中的含参问题"
+   ],
+   "id": "mock-xhs17-math-qingtongming-bixiu1-g1-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs17-math-qingtongming-bixiu1-g1",
+   "province": "青桐鸣",
+   "score": 13,
+   "source": "小红书17批paper13青桐鸣必修一数学第15题",
+   "stem": "已知集合$A=\\{x\\mid m<x<m^{2}\\}$，$m$为实数。（1）若$2\\in A$，求$m$的取值范围；（2）若$A$中有且仅有$1$个整数元素$0$，求$m$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "集合元素",
+    "不等式组"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$b=1$时需$x^{2}+ax+2a^{2}+a>0$对一切$x\\in\\mathbf{R}$成立，故$\\Delta=a^{2}-4(2a^{2}+a)=-a(7a+4)<0$，得$a<-\\dfrac{4}{7}$或$a>0$。（2）$b=2$时值域为$\\mathbf{R}$当且仅当$2x^{2}+ax+2a^{2}+a$能取到一切正数，即方程$2x^{2}+ax+2a^{2}+a=0$有实数解，$\\Delta=a^{2}-8(2a^{2}+a)=-a(15a+8)\\geqslant0$，得$-\\dfrac{8}{15}\\leqslant a\\leqslant0$。",
+   "answer": "（1）$a\\in\\left(-\\infty,-\\dfrac{4}{7}\\right)\\cup(0,+\\infty)$；（2）$a\\in\\left[-\\dfrac{8}{15},0\\right]$",
+   "checkpointTags": [
+    "对数函数的概念与定义域",
+    "对数型复合函数的单调性与最值",
+    "三个“二次”之间的关系"
+   ],
+   "id": "mock-xhs17-math-qingtongming-bixiu1-g1-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs17-math-qingtongming-bixiu1-g1",
+   "province": "青桐鸣",
+   "score": 15,
+   "source": "小红书17批paper13青桐鸣必修一数学第16题",
+   "stem": "已知函数$f(x)=\\ln\\left(bx^{2}+ax+2a^{2}+a\\right)$，$a,b$均为实数。（1）若$b=1$，$f(x)$的定义域为$\\mathbf{R}$，求$a$的取值范围；（2）若$b=2$，$f(x)$的值域为$\\mathbf{R}$，求$a$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "对数定义域值域",
+    "判别式"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）奇函数有$b=f(0)=0$；$x>0$时$f(x)+f(-x)=cx+2+(-x)+a=(c-1)x+a+2=0$恒成立，得$a=-2$，$c=1$，故$a+b+c=-1$。（2）此时$f(x)=\\begin{cases}x-2,&x<0,\\\\0,&x=0,\\\\x+2,&x>0\\end{cases}$在$\\mathbf{R}$上单调递增，不等式等价于$-x<2^{x}-m$，即$2^{x}+x-m>0$。函数$g(x)=2^{x}+x-m$单调递增且解集为$(2,+\\infty)$，故$g(2)=0$，$4+2-m=0$，$m=6$。",
+   "answer": "（1）$-1$；（2）$m=6$",
+   "checkpointTags": [
+    "奇偶性含参问题（由奇偶性求参数与解析式）",
+    "分段函数的单调性与值域",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "mock-xhs17-math-qingtongming-bixiu1-g1-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs17-math-qingtongming-bixiu1-g1",
+   "province": "青桐鸣",
+   "score": 15,
+   "source": "小红书17批paper13青桐鸣必修一数学第17题",
+   "stem": "已知函数$f(x)=\\begin{cases}x+a,&x<0,\\\\ b,&x=0,\\\\ cx+2,&x>0\\end{cases}$是奇函数，且$a,b,c$均为实数。（1）求$a+b+c$的值；（2）若$f(-x)<f\\left(2^{x}-m\\right)$当且仅当$x>2$时成立，求$m$的值。",
+   "subject": "数学",
+   "tags": [
+    "奇函数",
+    "分段函数",
+    "单调性"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）设$0<x_{1}<x_{2}$，$f(x_{2})-f(x_{1})=x_{2}-x_{1}+\\dfrac{x_{2}-x_{1}}{x_{1}x_{2}}>0$，故$f$在$(0,+\\infty)$上单调递增。（2）$g(x)=x-\\dfrac{1}{x}+2\\ln x$在$(0,+\\infty)$上单调递增，且$g\\left(\\dfrac{1}{x}\\right)=-g(x)$。（i）$-g\\left(\\dfrac{1}{2026}\\right)=g(2026)$，而$g(1),g(2),\\ldots,g(2025)$均小于$g(2026)$，故$g(1)+g(2)+\\cdots+g(2026)<2026g(2026)=-2026g\\left(\\dfrac{1}{2026}\\right)$。（ii）$g(1)=0$，$x>0$时$\\mathrm{e}^{x}>1$，由$g$递增得$g\\left(\\mathrm{e}^{x}\\right)>g(1)=0$，即$\\mathrm{e}^{x}-\\mathrm{e}^{-x}+2x>0$。",
+   "answer": "见解析",
+   "checkpointTags": [
+    "单调性的证明（定义法五步）",
+    "对数函数的图像与性质",
+    "利用单调性比较大小与解不等式"
+   ],
+   "id": "mock-xhs17-math-qingtongming-bixiu1-g1-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs17-math-qingtongming-bixiu1-g1",
+   "province": "青桐鸣",
+   "score": 17,
+   "source": "小红书17批paper13青桐鸣必修一数学第18题",
+   "stem": "已知函数$f(x)=x-\\dfrac{1}{x}$。（1）用定义法证明：$f(x)$在$(0,+\\infty)$上单调递增。（2）设函数$g(x)=f(x)+2\\ln x$。（i）证明：$g(1)+g(2)+\\cdots+g(2026)<-2026g\\left(\\dfrac{1}{2026}\\right)$；（ii）证明：当$x>0$时，$\\mathrm{e}^{x}-\\mathrm{e}^{-x}+2x>0$。",
+   "subject": "数学",
+   "tags": [
+    "单调性证明",
+    "对数函数",
+    "不等式证明"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）由最高点得$A=2$，且$\\omega\\cdot\\dfrac{\\pi}{6}+\\varphi=2k\\pi$，$\\omega\\cdot\\dfrac{11\\pi}{12}+\\varphi=\\dfrac{3\\pi}{2}+2k\\pi$（$k\\in\\mathbf{Z}$），相减得$\\omega\\cdot\\dfrac{3\\pi}{4}=\\dfrac{3\\pi}{2}$，$\\omega=2$；再由$\\dfrac{\\pi}{3}+\\varphi=2k\\pi$及$\\left|\\varphi\\right|\\leqslant\\dfrac{\\pi}{2}$得$\\varphi=-\\dfrac{\\pi}{3}$。（2）$f(x)=2\\cos\\left(2x-\\dfrac{\\pi}{3}\\right)=2\\sin\\left(2x+\\dfrac{\\pi}{6}\\right)$，故将$y=\\sin x$向左平移$\\dfrac{\\pi}{6}$个单位长度，再将各点横坐标变为原来的$\\dfrac{1}{2}$（纵坐标不变），最后将各点纵坐标变为原来的$2$倍（横坐标不变），即得$y=f(x)$的图象。（3）条件等价于$\\sin x$在$[0,m]$上的最大值小于$f(x)$在$[0,m]$上的最小值。若$m\\geqslant\\dfrac{3\\pi}{8}$：当$\\dfrac{3\\pi}{8}\\leqslant m\\leqslant\\dfrac{\\pi}{2}$时，$\\sin x$最大值为$\\sin m\\geqslant\\sin\\dfrac{3\\pi}{8}\\approx0.92$，$f$在$\\left[\\dfrac{\\pi}{6},m\\right]$上递减，最小值$f(m)\\leqslant f\\left(\\dfrac{3\\pi}{8}\\right)=2\\cos\\dfrac{5\\pi}{12}\\approx0.52$，不满足；当$m>\\dfrac{\\pi}{2}$时$\\sin x$最大值为$1$，而$f\\left(\\dfrac{\\pi}{2}\\right)=2\\cos\\dfrac{2\\pi}{3}=-1<1$，不满足。故$m<\\dfrac{3\\pi}{8}$。",
+   "answer": "（1）$A=2$，$\\omega=2$，$\\varphi=-\\dfrac{\\pi}{3}$；（2）见解析；（3）见解析",
+   "checkpointTags": [
+    "由图像求解析式",
+    "三角函数的图像变换（平移与伸缩的两种路径）",
+    "三角函数与函数性质结合的综合问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"22\" font-size=\"15\" font-family=\"sans-serif\">f(x)=Acos(ωx+φ) 部分图象</text><line x1=\"60\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"black\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"35\" stroke=\"black\"/><polyline points=\"['70,150', '110,80', '150,55', '200,90', '245,165', '290,185', '340,140', '375,105', '410,80']\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><text x=\"138\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">2</text><text x=\"140\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">π/6</text><text x=\"345\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">11π/12</text><text x=\"52\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">O</text><text x=\"418\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">x</text><text x=\"48\" y=\"48\" font-size=\"14\" font-family=\"sans-serif\">y</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"22\" font-size=\"15\" font-family=\"sans-serif\">f(x)=Acos(ωx+φ) 部分图象</text><line x1=\"60\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"black\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"35\" stroke=\"black\"/><polyline points=\"['70,150', '110,80', '150,55', '200,90', '245,165', '290,185', '340,140', '375,105', '410,80']\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><text x=\"138\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">2</text><text x=\"140\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">π/6</text><text x=\"345\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">11π/12</text><text x=\"52\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">O</text><text x=\"418\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">x</text><text x=\"48\" y=\"48\" font-size=\"14\" font-family=\"sans-serif\">y</text></svg>",
+   "id": "mock-xhs17-math-qingtongming-bixiu1-g1-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs17-math-qingtongming-bixiu1-g1",
+   "province": "青桐鸣",
+   "score": 17,
+   "source": "小红书17批paper13青桐鸣必修一数学第19题",
+   "stem": "如图为函数$f(x)=A\\cos(\\omega x+\\varphi)$（$A>0$，$\\omega>0$，$\\left|\\varphi\\right|\\leqslant\\dfrac{\\pi}{2}$）的部分图象（图示数据：最高点纵坐标为$2$，最高点横坐标为$\\dfrac{\\pi}{6}$，图象在$x=\\dfrac{11\\pi}{12}$处由负变正穿过$x$轴）。（1）求$A,\\omega,\\varphi$的值；（2）说明曲线$y=\\sin x$可以通过何种方式变换得到$y=f(x)$的图象；（3）已知$m$为实数，若对$\\forall x_{1},x_{2}\\in[0,m]$，$\\sin x_{1}<f(x_{2})$恒成立，证明：$m<\\dfrac{3\\pi}{8}$。参考数据：$\\cos\\dfrac{5\\pi}{12}\\approx0.26$，$\\sin\\dfrac{3\\pi}{8}\\approx0.92$。",
+   "subject": "数学",
+   "tags": [
+    "余弦型函数",
+    "图像变换",
+    "恒成立"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

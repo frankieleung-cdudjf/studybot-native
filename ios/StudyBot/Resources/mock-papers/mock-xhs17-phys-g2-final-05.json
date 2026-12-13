@@ -1,0 +1,401 @@
+{
+ "answerNote": "原卷含参考答案（答案页题名作模拟卷04，题目与本卷对应），逐题独立复算；第2题四选项条纹移动方向均与复算矛盾，跳过不收（见REPORT）。共收14题。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs17-phys-g2-final-05",
+  "province": "高二上学期期末模拟",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "A：粒子接近光速时质量增大、回旋周期改变，不能被加速到接近光速，错误。B：磁体穿过线圈时磁通量变化，产生感应电流，指针转动，正确。C：铝框转速小于磁体转速（存在转差），周期不相同，错误。D：调谐是接收时选出所需频率的电磁波，不是发射时改变载波，错误。",
+   "answer": "B",
+   "checkpointTags": [
+    "回旋加速器的局限与改进",
+    "感应电流的方向与判断流程",
+    "调谐与检波"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 146\" width=\"460\" height=\"146\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">甲 回旋加速器D形盒</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">乙 强磁体在长玻璃管内下落，管外线圈接电流表</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">丙 转动磁体带动铝框转动</text><text x=\"18\" y=\"118\" font-size=\"15\" font-family=\"sans-serif\">丁 天线接LC调谐电路</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 146\" width=\"460\" height=\"146\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">甲 回旋加速器D形盒</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">乙 强磁体在长玻璃管内下落，管外线圈接电流表</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">丙 转动磁体带动铝框转动</text><text x=\"18\" y=\"118\" font-size=\"15\" font-family=\"sans-serif\">丁 天线接LC调谐电路</text></svg>",
+   "id": "mock-xhs17-phys-g2-final-05-1",
+   "no": "1",
+   "options": [
+    "A. 甲图为回旋加速器，带电粒子在回旋加速器中可以被加速到接近光速",
+    "B. 乙图中将线圈绕在长玻璃管外部，强磁体从长玻璃管上端由静止下落，穿过线圈时电流表指针转动",
+    "C. 丙图转动把手带动磁体转动，铝框也会随之转动，铝框转动周期与磁体转动周期相同",
+    "D. 丁图中为无线电技术中的调谐电路，调谐是为了发射电磁波时使载波可以随各种信号改变"
+   ],
+   "paperId": "mock-xhs17-phys-g2-final-05",
+   "province": "高二上学期期末模拟",
+   "score": 4,
+   "source": "小红书17批paper16高二物理上期末第1题",
+   "stem": "物理学家通过对实验的深入观察和研究，获得物理概念和物理规律，推动物理学的发展。下列关于几幅课本插图（下图）的说法中正确的是（图示数据：甲为回旋加速器$D$形盒；乙为强磁体在长玻璃管内下落、管外绕线圈接电流表；丙为转动把手带动磁体、铝框随之转动；丁为天线接$LC$调谐电路）",
+   "subject": "物理",
+   "tags": [
+    "回旋加速器",
+    "电磁感应",
+    "调谐"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "波折射时频率不变，A错误；由图知$B$区波长较小，由$v=\\lambda f$知波速减小，B错误；波速减小对应折射角小于入射角，C正确、D错误。",
+   "answer": "C",
+   "checkpointTags": [
+    "波的折射",
+    "反射、折射中频率波速波长的变化",
+    "波长、频率与波速"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">A区波峰线间距较大</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">B区波峰线间距较小</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">MN为分界线</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">A区波峰线间距较大</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">B区波峰线间距较小</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">MN为分界线</text></svg>",
+   "id": "mock-xhs17-phys-g2-final-05-3",
+   "no": "3",
+   "options": [
+    "A. 该波由$A$区进入$B$区后，频率减小",
+    "B. 该波由$A$区进入$B$区后，波速增大",
+    "C. 该波由$A$区进入$B$区后，入射角大于折射角",
+    "D. 该波由$A$区进入$B$区后，入射角小于折射角"
+   ],
+   "paperId": "mock-xhs17-phys-g2-final-05",
+   "province": "高二上学期期末模拟",
+   "score": 4,
+   "source": "小红书17批paper16高二物理上期末第3题",
+   "stem": "如图所示，一水面波由$A$区进入$B$区发生折射，$MN$为$A$区与$B$区的分界线，图中的平行线代表波峰，下列说法正确的是（图示数据：$A$区波峰线间距较大，$B$区波峰线间距较小）",
+   "subject": "物理",
+   "tags": [
+    "波的折射",
+    "波长波速"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "振幅为$20\\,\\mathrm{cm}$，由负最大位移运动到正最大位移用时$0.6\\,\\mathrm{s}$为半个周期，$T=1.2\\,\\mathrm{s}$，A错误。平衡位置处弹簧伸长量为$\\dfrac{mg}{k}$，不是原长，B错误。$x=-20\\cos\\dfrac{5\\pi}{3}t\\,\\mathrm{cm}$，$t=0.4\\,\\mathrm{s}$时$x=10\\,\\mathrm{cm}$且仍向正方向运动，速度与位移同向、加速度与位移反向，速度与加速度方向相反，C正确。D式在$t=0$时给出$x=20\\,\\mathrm{cm}$，与图象不符，错误。",
+   "answer": "C",
+   "checkpointTags": [
+    "振动图像的分析与应用",
+    "简谐运动的表达式",
+    "竖直弹簧振子"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"22\" font-size=\"15\" font-family=\"sans-serif\">x-t 图象（振幅20cm）</text><line x1=\"60\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"black\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"35\" stroke=\"black\"/><polyline points=\"['70,190', '150,150', '230,60', '310,150', '390,190']\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><text x=\"220\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">0.6</text><text x=\"40\" y=\"70\" font-size=\"14\" font-family=\"sans-serif\">20</text><text x=\"35\" y=\"195\" font-size=\"14\" font-family=\"sans-serif\">-20</text><text x=\"415\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">t/s</text><text x=\"40\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">x/cm</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"22\" font-size=\"15\" font-family=\"sans-serif\">x-t 图象（振幅20cm）</text><line x1=\"60\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"black\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"35\" stroke=\"black\"/><polyline points=\"['70,190', '150,150', '230,60', '310,150', '390,190']\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><text x=\"220\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">0.6</text><text x=\"40\" y=\"70\" font-size=\"14\" font-family=\"sans-serif\">20</text><text x=\"35\" y=\"195\" font-size=\"14\" font-family=\"sans-serif\">-20</text><text x=\"415\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">t/s</text><text x=\"40\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">x/cm</text></svg>",
+   "id": "mock-xhs17-phys-g2-final-05-4",
+   "no": "4",
+   "options": [
+    "A. 小物块的振动周期$T=1.2\\,\\mathrm{s}$，振幅$A=40\\,\\mathrm{cm}$",
+    "B. 当小物块运动到平衡位置时，回复力为零，弹簧处于原长状态",
+    "C. 当$t=0.4\\,\\mathrm{s}$时，小物块振动的速度方向与加速度方向相反",
+    "D. 小物块振动的位移—时间关系为$x=20\\sin\\left(\\dfrac{5\\pi}{3}t+\\dfrac{\\pi}{2}\\right)\\mathrm{cm}$"
+   ],
+   "paperId": "mock-xhs17-phys-g2-final-05",
+   "province": "高二上学期期末模拟",
+   "score": 4,
+   "source": "小红书17批paper16高二物理上期末第4题",
+   "stem": "如图甲所示，一轻质弹簧上端固定在天花板上，下端悬挂一可视为质点的小物块，在外力作用下小物块静止且弹簧处于原长。现撤去外力，小物块在竖直方向上振动。某时刻开始计时，其位移—时间关系如图乙所示。取重力加速度$g=10\\,\\mathrm{m\\cdot s^{-2}}$，不计空气阻力，弹簧始终在弹性限度内。下列判断中正确的是（图示数据：$x$-$t$图象振幅$20\\,\\mathrm{cm}$，$t=0$时$x=-20\\,\\mathrm{cm}$，$t=0.6\\,\\mathrm{s}$时$x=20\\,\\mathrm{cm}$）",
+   "subject": "物理",
+   "tags": [
+    "简谐运动图像",
+    "竖直弹簧振子"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "传感器$1$在灯泡支路，电流由$I_{1}$衰减，对应图线$a$，A错误。稳定时灯泡电流$I_{3}$大于线圈电流$I_{2}$，两支路电压相等，故线圈直流电阻大于$R$，B错误。断开开关后线圈经灯泡放电，电流逐渐减小，灯泡逐渐熄灭，C正确。闭合瞬间$I_{1}=\\dfrac{E}{R+r}$，稳定时$E=I_{3}R+(I_{3}+I_{2})r$，$R$已知，可解出$E$与$r$，D错误。",
+   "answer": "C",
+   "checkpointTags": [
+    "通电自感与断电自感",
+    "自感现象的图像问题",
+    "闭合电路欧姆定律 I=E/(R+r) 及能量守恒推导"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"22\" font-size=\"15\" font-family=\"sans-serif\">i-t 图像（a衰减，b上升）</text><line x1=\"60\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"black\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"35\" stroke=\"black\"/><polyline points=\"['110,60', '180,110', '260,140', '420,140']\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><text x=\"100\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">t₀</text><text x=\"35\" y=\"65\" font-size=\"14\" font-family=\"sans-serif\">I₁</text><text x=\"35\" y=\"145\" font-size=\"14\" font-family=\"sans-serif\">I₃</text><text x=\"35\" y=\"170\" font-size=\"14\" font-family=\"sans-serif\">I₂</text><text x=\"415\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">t</text><text x=\"45\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">i</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"22\" font-size=\"15\" font-family=\"sans-serif\">i-t 图像（a衰减，b上升）</text><line x1=\"60\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"black\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"35\" stroke=\"black\"/><polyline points=\"['110,60', '180,110', '260,140', '420,140']\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><text x=\"100\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">t₀</text><text x=\"35\" y=\"65\" font-size=\"14\" font-family=\"sans-serif\">I₁</text><text x=\"35\" y=\"145\" font-size=\"14\" font-family=\"sans-serif\">I₃</text><text x=\"35\" y=\"170\" font-size=\"14\" font-family=\"sans-serif\">I₂</text><text x=\"415\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">t</text><text x=\"45\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">i</text></svg>",
+   "id": "mock-xhs17-phys-g2-final-05-6",
+   "no": "6",
+   "options": [
+    "A. 闭合开关$S$后，电流传感器$1$中的电流对应图乙中的图线$b$",
+    "B. 线圈$L$的直流电阻小于灯泡电阻$R$",
+    "C. 断开开关$S$后，灯泡逐渐熄灭",
+    "D. 由图像中的数据和题干条件不能计算出电源的电动势和内阻"
+   ],
+   "paperId": "mock-xhs17-phys-g2-final-05",
+   "province": "高二上学期期末模拟",
+   "score": 4,
+   "source": "小红书17批paper16高二物理上期末第6题",
+   "stem": "在图甲所示的电路中，灯泡电阻不变且阻值为$R$。闭合开关$S$后，流过两个电流传感器的$i$-$t$图像如图乙所示。电源电动势$E$、内阻$r$均未知，电流传感器电阻不计。下列说法正确的是（图示数据：图甲灯泡与传感器$1$串联成一支路，线圈$L$与传感器$2$串联成另一支路，两支路并联；图乙$t_{0}$时刻闭合开关，曲线$a$由$I_{1}$衰减至$I_{3}$，曲线$b$由$0$上升至$I_{2}$，且$I_{1}>I_{3}>I_{2}$）",
+   "subject": "物理",
+   "tags": [
+    "自感",
+    "i-t图像",
+    "闭合电路欧姆定律"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "两粒子打在同一点$P$，$a$做半圆运动，$OP=2R_{a}$。$b$若带负电，轨迹圆心位于入射速度左上方，圆心横坐标与$P$点位置矛盾，故$b$带正电，A错误。磁场向里时$b$转过$120^{\\circ}$，用时为三分之一周期，小于$a$的半周期；磁场向外时$b$转过$240^{\\circ}$，用时为三分之二周期，大于$a$，故B中“一定”错误。由几何关系$R_{b}=\\dfrac{OP}{\\sqrt{3}}$，$R_{a}=\\dfrac{OP}{2}$，比荷相等时速度与半径成正比，$v_{a}:v_{b}=\\sqrt{3}:2$，与磁场方向无关，C正确、D错误。",
+   "answer": "C",
+   "checkpointTags": [
+    "匀速圆周运动的半径与周期",
+    "半径的确定与几何关系",
+    "轨迹的描绘与运动时间"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 146\" width=\"460\" height=\"146\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">挡板水平，小孔O</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">a竖直向上射入</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">b与挡板成60°斜向右上射入</text><text x=\"18\" y=\"118\" font-size=\"15\" font-family=\"sans-serif\">两粒子都打在板上P点</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 146\" width=\"460\" height=\"146\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">挡板水平，小孔O</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">a竖直向上射入</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">b与挡板成60°斜向右上射入</text><text x=\"18\" y=\"118\" font-size=\"15\" font-family=\"sans-serif\">两粒子都打在板上P点</text></svg>",
+   "id": "mock-xhs17-phys-g2-final-05-7",
+   "no": "7",
+   "options": [
+    "A. $b$粒子带负电",
+    "B. $a$在磁场中的运动时间一定大于$b$在磁场中的运动时间",
+    "C. 若磁场方向垂直纸面向里，则$a$、$b$的初速度大小之比为$\\dfrac{\\sqrt{3}}{2}$",
+    "D. 若磁场方向垂直纸面向外，则$a$、$b$的初速度大小之比为$\\dfrac{2\\sqrt{3}}{3}$"
+   ],
+   "paperId": "mock-xhs17-phys-g2-final-05",
+   "province": "高二上学期期末模拟",
+   "score": 4,
+   "source": "小红书17批paper16高二物理上期末第7题",
+   "stem": "如图，水平放置的挡板上方有垂直纸面的匀强磁场，一带正电粒子$a$垂直于纸板从板上的小孔$O$射入磁场，另一带电粒子$b$垂直于磁场且与挡板成$\\theta=60^{\\circ}$角射入磁场，$a$、$b$两个带电粒子比荷大小相等，两粒子恰好都打在板上$P$点，不计重力，下列说法正确的是（图示数据：$a$竖直向上射入，$b$斜向右上方射入，与挡板夹角$60^{\\circ}$）",
+   "subject": "物理",
+   "tags": [
+    "带电粒子磁场",
+    "轨迹几何"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "由振动图像$y=10\\sin\\dfrac{5\\pi}{3}t\\,\\mathrm{cm}$，$t=0.8\\,\\mathrm{s}$时$y=10\\sin\\dfrac{4\\pi}{3}=-5\\sqrt{3}\\,\\mathrm{cm}$，B正确；此时$P$速度方向向下。波形图在$P$处斜率为负，由质点速度与波速方向关系知波沿$x$轴负方向传播，A错误。再经$0.3\\,\\mathrm{s}$即四分之一周期，$P$先到波谷再返回，路程为$\\left(10-5\\sqrt{3}\\right)+5=15-5\\sqrt{3}\\,\\mathrm{cm}\\ne10\\,\\mathrm{cm}$，C错误。再经$0.6\\,\\mathrm{s}$即半个周期，路程为$2$倍振幅$20\\,\\mathrm{cm}$，D正确。",
+   "answer": "BD",
+   "checkpointTags": [
+    "由波形图与振动图像互求信息",
+    "传播方向与振动方向的判断：上下坡法",
+    "质点振动的路程与位移计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"22\" font-size=\"15\" font-family=\"sans-serif\">P点振动图像（振幅10cm，周期1.2s）</text><line x1=\"60\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"black\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"35\" stroke=\"black\"/><polyline points=\"['70,140', '140,60', '220,140', '300,205', '380,140']\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><text x=\"210\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">0.6</text><text x=\"360\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">1.2</text><text x=\"40\" y=\"70\" font-size=\"14\" font-family=\"sans-serif\">10</text><text x=\"35\" y=\"210\" font-size=\"14\" font-family=\"sans-serif\">-10</text><text x=\"415\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">t/s</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"22\" font-size=\"15\" font-family=\"sans-serif\">P点振动图像（振幅10cm，周期1.2s）</text><line x1=\"60\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"black\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"35\" stroke=\"black\"/><polyline points=\"['70,140', '140,60', '220,140', '300,205', '380,140']\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><text x=\"210\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">0.6</text><text x=\"360\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">1.2</text><text x=\"40\" y=\"70\" font-size=\"14\" font-family=\"sans-serif\">10</text><text x=\"35\" y=\"210\" font-size=\"14\" font-family=\"sans-serif\">-10</text><text x=\"415\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">t/s</text></svg>",
+   "id": "mock-xhs17-phys-g2-final-05-8",
+   "no": "8",
+   "options": [
+    "A. 该波沿$x$轴正方向传播",
+    "B. $t=0.8\\,\\mathrm{s}$时刻质点$P$离开平衡位置的位移为$-5\\sqrt{3}\\,\\mathrm{cm}$",
+    "C. 再经过$0.3\\,\\mathrm{s}$，质点$P$通过的路程为$10\\,\\mathrm{cm}$",
+    "D. 再经过$0.6\\,\\mathrm{s}$，质点$P$通过的路程为$20\\,\\mathrm{cm}$"
+   ],
+   "paperId": "mock-xhs17-phys-g2-final-05",
+   "province": "高二上学期期末模拟",
+   "score": 6,
+   "source": "小红书17批paper16高二物理上期末第8题",
+   "stem": "一列简谐横波在$t=0.8\\,\\mathrm{s}$时的波形如图甲所示，$P$是介质中的质点，图乙是质点$P$的振动图像。已知该波在该介质中的传播速度为$10\\,\\mathrm{m\\cdot s^{-1}}$，则（图示数据：图乙振幅$10\\,\\mathrm{cm}$，周期$1.2\\,\\mathrm{s}$；图甲中$P$点位于波谷左侧、位移为负且波形在$P$处斜率为负）",
+   "subject": "物理",
+   "tags": [
+    "波形图",
+    "振动图像",
+    "质点路程"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "临界角满足$\\sin C=\\dfrac{1}{n}=\\dfrac{1}{2}$，$C=30^{\\circ}$。光线在$OP$边的入射角为$90^{\\circ}-\\theta$，全反射需$90^{\\circ}-\\theta\\geqslant30^{\\circ}$，即$\\theta\\leqslant60^{\\circ}$，故$\\theta_{4}=60^{\\circ}$，D正确。反射光线在$OQ$边的入射角为$\\left|90^{\\circ}-3\\theta\\right|$，全反射需$\\left|90^{\\circ}-3\\theta\\right|\\geqslant30^{\\circ}$，得$\\theta\\leqslant20^{\\circ}$或$\\theta\\geqslant40^{\\circ}$，故$\\theta_{2}=20^{\\circ}$，$\\theta_{3}=40^{\\circ}$，B、C中仅C正确，A错误。",
+   "answer": "CD",
+   "checkpointTags": [
+    "全反射现象与条件",
+    "临界角",
+    "全反射的判断与综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">MN为上边，O为下尖点</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">OP、OQ与竖直轴线夹角均为θ</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">光线竖直向下入射先到OP边</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">MN为上边，O为下尖点</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">OP、OQ与竖直轴线夹角均为θ</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">光线竖直向下入射先到OP边</text></svg>",
+   "id": "mock-xhs17-phys-g2-final-05-9",
+   "no": "9",
+   "options": [
+    "A. $\\theta_{3}=10^{\\circ}$",
+    "B. $\\theta_{2}=20^{\\circ}$",
+    "C. $\\theta_{3}=40^{\\circ}$",
+    "D. $\\theta_{4}=60^{\\circ}$"
+   ],
+   "paperId": "mock-xhs17-phys-g2-final-05",
+   "province": "高二上学期期末模拟",
+   "score": 6,
+   "source": "小红书17批paper16高二物理上期末第9题",
+   "stem": "打磨某剖面如图所示宝石时，宝石折射率$n=2$，若将$OP$、$OQ$边与轴线的夹角$\\theta$打磨在$\\theta_{1}<\\theta\\leqslant\\theta_{2}$或$\\theta_{3}\\leqslant\\theta\\leqslant\\theta_{4}$的范围内时（$\\theta_{1}<\\theta_{2}<\\theta_{3}<\\theta_{4}$），都能使从$MN$边垂直入射的光线，在$OP$边和$OQ$边都发生全反射（仅考虑如图所示的光线第一次射到$OP$边并反射到$OQ$边的情况），则下列判断正确的是（图示数据：$MN$为宝石上边，$O$为下尖点，$OP$、$OQ$为左右下边，与竖直轴线夹角均为$\\theta$，光线自$MN$边竖直向下入射先到$OP$边）",
+   "subject": "物理",
+   "tags": [
+    "全反射",
+    "临界角",
+    "宝石打磨"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "设导线框速度为$v$，相对磁场速度为$v_{1}-v$，感应电动势$E=Ba(v_{1}-v)$，安培力$F=\\dfrac{B^{2}a^{2}(v_{1}-v)}{R}$。匀速时$F=Mg$，得$v_{1}-v=\\dfrac{MgR}{B^{2}a^{2}}$。悬停$v=0$时$v_{1}=\\dfrac{MgR}{B^{2}a^{2}}$，A正确；一般匀速速度$v=v_{1}-\\dfrac{MgR}{B^{2}a^{2}}$，B正确。对全过程用动量定理$Baq-Mgt=Mv$，得$q=\\dfrac{M}{Ba}\\left(gt+v_{1}-\\dfrac{MgR}{B^{2}a^{2}}\\right)$，C中符号错误。由$q=\\dfrac{Ba(v_{1}t-h)}{R}$得$h=v_{1}t-\\dfrac{Rq}{Ba}=v_{1}t-\\dfrac{MR}{B^{2}a^{2}}\\left(gt+v_{1}-\\dfrac{MgR}{B^{2}a^{2}}\\right)$，D正确。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "电磁驱动",
+    "安培力的冲量与动量观点",
+    "感应电荷量"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">导线框宽度a，高度与磁场高度、间距相等</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">间隔分布匀强磁场向上匀速运动</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">导线框质量M、电阻R</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">导线框宽度a，高度与磁场高度、间距相等</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">间隔分布匀强磁场向上匀速运动</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">导线框质量M、电阻R</text></svg>",
+   "id": "mock-xhs17-phys-g2-final-05-10",
+   "no": "10",
+   "options": [
+    "A. 为实现导线框悬停在某位置，磁场向上运动的速度$v_{1}=\\dfrac{MgR}{B^{2}a^{2}}$",
+    "B. 若$v_{1}>\\dfrac{MgR}{B^{2}a^{2}}$，则导线框向上匀速运动的速度为$v_{1}-\\dfrac{MgR}{B^{2}a^{2}}$",
+    "C. 此过程通过导线框某截面的电荷量$q=\\dfrac{M}{Ba}\\left(gt+v_{1}+\\dfrac{MgR}{B^{2}a^{2}}\\right)$（若电流方向改变，计算累加电荷量）",
+    "D. 此过程电梯移动的距离$h=v_{1}t-\\dfrac{MR}{B^{2}a^{2}}\\left(gt+v_{1}-\\dfrac{MgR}{B^{2}a^{2}}\\right)$"
+   ],
+   "paperId": "mock-xhs17-phys-g2-final-05",
+   "province": "高二上学期期末模拟",
+   "score": 6,
+   "source": "小红书17批paper16高二物理上期末第10题",
+   "stem": "磁悬浮电梯去除了传统电梯复杂的机械设备，其轿厢与导轨实现零接触，电梯运行时非常安静舒适。其简化后的原理图如图，主要包括导线框（轿厢）、两根绝缘竖直导轨、导轨间存在垂直导轨的间隔分布的匀强磁场，导轨间距和导线框宽度为$a$，导线框高度、磁场高度和磁场间距相等，磁场的磁感应强度为$B$，导线框总质量为$M$、总电阻为$R$。当磁场在竖直方向运动时，可实现导线框的悬停、向上或向下运动。重力加速度为$g$，不计一切摩擦。若磁场向上匀速运动的速度为$v_{1}$，导线框从静止到匀速向上运动所用时间为$t$，则下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "电磁驱动",
+    "动量定理",
+    "感应电荷量"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）将电源、开关$S$、滑动变阻器与线圈$A$串联成供电回路，将灵敏电流计$G$与线圈$B$串联成感应回路。（2）闭合开关时穿过$B$的磁通量增大，指针向右偏；拔出铁芯时磁通量减小，感应电流方向相反，指针向左偏转。（3）磁铁$S$极向下、向上移动时穿过螺线管向下的磁通量减小，由楞次定律及图示绕向，感应电流经蓝色二极管正向通过，蓝灯发光。（4）移动越快磁通量变化率越大，感应电动势越大。",
+   "answer": "（1）见解析；（2）左；（3）蓝；（4）磁通量的变化率",
+   "checkpointTags": [
+    "感应电流的方向与判断流程",
+    "楞次定律的理解——增反减同",
+    "感应电动势与磁通量变化率"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 146\" width=\"460\" height=\"146\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">甲：线圈A含铁芯插入线圈B</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">供电回路：电源、开关、变阻器、线圈A</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">感应回路：灵敏电流计、线圈B</text><text x=\"18\" y=\"118\" font-size=\"15\" font-family=\"sans-serif\">乙：磁铁N上S下位于螺线管上方，红蓝LED反向并联</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 146\" width=\"460\" height=\"146\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">甲：线圈A含铁芯插入线圈B</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">供电回路：电源、开关、变阻器、线圈A</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">感应回路：灵敏电流计、线圈B</text><text x=\"18\" y=\"118\" font-size=\"15\" font-family=\"sans-serif\">乙：磁铁N上S下位于螺线管上方，红蓝LED反向并联</text></svg>",
+   "id": "mock-xhs17-phys-g2-final-05-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs17-phys-g2-final-05",
+   "province": "高二上学期期末模拟",
+   "score": 6,
+   "source": "小红书17批paper16高二物理上期末第11题",
+   "stem": "为探究影响感应电流方向的因素，某兴趣小组的同学们使用图甲所示的电磁感应实验装置进行实验，其中线圈$A$中有铁芯。（1）如图甲所示，是小明同学进行“探究感应电流方向”的实验装置，为了完成该实验，请用笔画线代替导线完成余下电路（图示数据：线圈$A$在内、线圈$B$在外，电源、开关$S$、滑动变阻器与线圈$A$待连接，灵敏电流计与线圈$B$待连接）；（2）小明同学将线圈$A$插入线圈$B$中，闭合开关$S$时，发现灵敏电流计$G$的指针向右偏转，接着保持线圈$A$、$B$不动，将线圈$A$中的铁芯拔出，则灵敏电流计$G$的指针将向________（填“左”或“右”）偏转；（3）图乙是小军同学对课本演示实验装置改进后制作的“楞次定律演示仪”。演示仪由反向并联的红、蓝两只发光二极管（简称LED）、一定匝数的螺线管、灵敏电流计$G$以及强力条形磁铁组成。正确连接好实验电路后，将条形磁铁从图示位置迅速向上移动过程中，________（填“红”或“蓝”）色二极管发光（图示数据：条形磁铁$N$极在上、$S$极在下，位于螺线管上方）；（4）小军同学发现，条形磁铁向上移动得越快，灵敏电流计$G$的示数越大，这说明感应电动势随________（填“磁通量”“磁通量的变化量”或“磁通量的变化率”）的增大而增大。",
+   "subject": "物理",
+   "tags": [
+    "楞次定律",
+    "感应电流方向",
+    "法拉第电磁感应定律"
+   ],
+   "type": "实验",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）摆线宜长、摆球宜密度大体积小，选$80\\,\\mathrm{cm}$细线与铁球，AD。（2）秒表读数$t=60\\,\\mathrm{s}+39.8\\,\\mathrm{s}=99.8\\,\\mathrm{s}$（$99.7$至$99.9$均可）。第$0$次到第$n$次经过最低点历时$n$个半周期，$t=\\dfrac{nT}{2}$，$T=\\dfrac{2t}{n}$；摆长$L=l+\\dfrac{d}{2}$，由$T=2\\pi\\sqrt{\\dfrac{L}{g}}$得$g=\\dfrac{n^{2}\\pi^{2}\\left(l+\\dfrac{d}{2}\\right)}{t^{2}}$，选B。（3）图线$a$与$b$平行且纵截距为正，说明记录的$L$比真实摆长小，如误将悬点到小球上端的距离记为摆长，A错误；图线$c$斜率小，周期测量偏小，误将$49$次全振动记为$50$次会使周期偏小，B正确；斜率$\\dfrac{4\\pi^{2}}{g}$，$c$斜率小对应$g$值大，C错误。",
+   "answer": "（1）AD；（2）$99.8$，B；（3）B",
+   "checkpointTags": [
+    "数据处理：公式法与图像法",
+    "误差分析",
+    "单摆的周期公式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"22\" font-size=\"15\" font-family=\"sans-serif\">T²-L 图线 a、b、c</text><line x1=\"60\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"black\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"35\" stroke=\"black\"/><polyline points=\"['70,120', '200,70', '330,35']\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><text x=\"330\" y=\"30\" font-size=\"14\" font-family=\"sans-serif\">a</text><text x=\"345\" y=\"60\" font-size=\"14\" font-family=\"sans-serif\">b</text><text x=\"360\" y=\"95\" font-size=\"14\" font-family=\"sans-serif\">c</text><text x=\"52\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">O</text><text x=\"400\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">L</text><text x=\"40\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">T²</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\" height=\"230\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"22\" font-size=\"15\" font-family=\"sans-serif\">T²-L 图线 a、b、c</text><line x1=\"60\" y1=\"200\" x2=\"430\" y2=\"200\" stroke=\"black\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"35\" stroke=\"black\"/><polyline points=\"['70,120', '200,70', '330,35']\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"2.5\"/><text x=\"330\" y=\"30\" font-size=\"14\" font-family=\"sans-serif\">a</text><text x=\"345\" y=\"60\" font-size=\"14\" font-family=\"sans-serif\">b</text><text x=\"360\" y=\"95\" font-size=\"14\" font-family=\"sans-serif\">c</text><text x=\"52\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">O</text><text x=\"400\" y=\"218\" font-size=\"14\" font-family=\"sans-serif\">L</text><text x=\"40\" y=\"45\" font-size=\"14\" font-family=\"sans-serif\">T²</text></svg>",
+   "id": "mock-xhs17-phys-g2-final-05-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs17-phys-g2-final-05",
+   "province": "高二上学期期末模拟",
+   "score": 8,
+   "source": "小红书17批paper16高二物理上期末第12题",
+   "stem": "用单摆测定重力加速度的实验装置如图所示。（1）组装单摆时，应在下列器材中选用________（多选，填选项前的字母）。A. 长度为$80\\,\\mathrm{cm}$左右的细线 B. 长度为$20\\,\\mathrm{cm}$左右的细线 C. 直径为$1.8\\,\\mathrm{cm}$的塑料球 D. 直径为$1.8\\,\\mathrm{cm}$的铁球（2）某同学某次实验中用刻度尺测出摆线长$l$，球直径$d$；从小球第一次经过最低点开始计时，记为第$0$次。秒表记录下单摆第$n$次经过最低点的时间$t$如图所示（图示数据：秒表分针指在$1$与$2$之间，秒针指在$39.8\\,\\mathrm{s}$处），$t=$________$\\mathrm{s}$。重力加速度$g$的表达式为________（填选项前的字母）。A. $\\dfrac{4n^{2}\\pi^{2}\\left(l+\\dfrac{d}{2}\\right)}{t^{2}}$ B. $\\dfrac{n^{2}\\pi^{2}\\left(l+\\dfrac{d}{2}\\right)}{t^{2}}$ C. $\\dfrac{4n^{2}\\pi^{2}\\left(l+\\dfrac{d}{2}\\right)^{2}}{t^{2}}$ D. $\\dfrac{n\\pi\\left(l+\\dfrac{d}{2}\\right)}{t}$（3）用多组实验数据作出$T^{2}$-$L$图像，也可以求出重力加速度$g$。已知三位同学作出的$T^{2}$-$L$图线的示意图如图中$a$、$b$、$c$所示，其中$a$和$b$平行，$b$和$c$都过原点，图线$b$对应的$g$值最接近当地重力加速度的值。则相对于图线$b$，下列分析正确的是________（填选项前的字母）。A. 出现图线$a$可能是误将悬点到小球下端的距离记为摆长$L$ B. 出现图线$c$可能是误将$49$次全振动记为$50$次 C. 图线$c$对应的$g$值小于图线$b$对应的$g$值",
+   "subject": "物理",
+   "tags": [
+    "单摆测g",
+    "秒表读数",
+    "图像分析"
+   ],
+   "type": "实验",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）由图乙知交流电周期$T=0.02\\,\\mathrm{s}$，发电机转速$n=\\dfrac{1}{T}=50\\,\\mathrm{r\\cdot s^{-1}}$。（2）赛区获得总功率$P_{4}=10000\\times22\\,\\mathrm{W}=2.2\\times10^{5}\\,\\mathrm{W}$，降压变压器副线圈电流$I_{4}=\\dfrac{P_{4}}{U_{4}}=\\dfrac{2.2\\times10^{5}}{220}=1000\\,\\mathrm{A}$；输电线损失功率$P_{\\text{损}}=4\\%P_{4}=8.8\\times10^{3}\\,\\mathrm{W}$，输电电流$I=\\sqrt{\\dfrac{P_{\\text{损}}}{R}}=\\sqrt{\\dfrac{8800}{22}}=20\\,\\mathrm{A}$，降压变压器原、副线圈匝数比$\\dfrac{n_{3}}{n_{4}}=\\dfrac{I_{4}}{I}=50$，即$50:1$。（3）$U_{3}=50U_{4}=11000\\,\\mathrm{V}$，输电线电压损失$\\Delta U=IR=440\\,\\mathrm{V}$，$U_{2}=U_{3}+\\Delta U=11440\\,\\mathrm{V}$；发电机电压有效值$U_{1}=220\\,\\mathrm{V}$，升压变压器原、副线圈匝数比$\\dfrac{n_{1}}{n_{2}}=\\dfrac{U_{1}}{U_{2}}=\\dfrac{1}{52}$，即$1:52$。",
+   "answer": "（1）$50\\,\\mathrm{r\\cdot s^{-1}}$；（2）$50:1$；（3）$1:52$",
+   "checkpointTags": [
+    "远距离输电的模型与计算",
+    "电压比与电流比",
+    "周期与频率"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 146\" width=\"460\" height=\"146\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">发电机U1—升压变压器—U2</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">输电线电阻R=22Ω—U3</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">降压变压器—U4=220V供1万个LED灯</text><text x=\"18\" y=\"118\" font-size=\"15\" font-family=\"sans-serif\">发电机电压峰值220√2 V，周期0.02s</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 146\" width=\"460\" height=\"146\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">发电机U1—升压变压器—U2</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">输电线电阻R=22Ω—U3</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">降压变压器—U4=220V供1万个LED灯</text><text x=\"18\" y=\"118\" font-size=\"15\" font-family=\"sans-serif\">发电机电压峰值220√2 V，周期0.02s</text></svg>",
+   "id": "mock-xhs17-phys-g2-final-05-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs17-phys-g2-final-05",
+   "province": "高二上学期期末模拟",
+   "score": 9,
+   "source": "小红书17批paper16高二物理上期末第13题",
+   "stem": "“张北的风点亮北京的灯”，张北可再生能源示范项目把张北的风转化为清洁电力，并入冀北电网，再输向北京、延庆、张家口三个赛区。现有一小型风力发电机通过如图甲所示输电线路向北京赛区某场馆$1$万个额定电压为$220\\,\\mathrm{V}$、额定功率为$22\\,\\mathrm{W}$的LED灯供电。当发电机输出如图乙所示的电压时，赛区的LED灯全部可以正常工作。已知输电导线损失的功率为赛区获得总功率的$4\\%$，输电导线的等效电阻为$R=22\\,\\Omega$（图示数据：图乙电压峰值$220\\sqrt{2}\\,\\mathrm{V}$，周期$2\\times10^{-2}\\,\\mathrm{s}$；图甲发电机电压$U_{1}$经升压变压器变为$U_{2}$，经输电线电阻$R$后为$U_{3}$，经降压变压器变为$U_{4}$供赛区）。（1）风力发电机的转速；（2）降压变压器原、副线圈匝数比；（3）升压变压器原、副线圈匝数比。",
+   "subject": "物理",
+   "tags": [
+    "远距离输电",
+    "变压器",
+    "交流电"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）粒子在电场中做类平抛运动，竖直方向$v_{y}=v\\sin53^{\\circ}$，$v_{y}^{2}=2al$，$a=\\dfrac{qE}{m}$，解得$E=\\dfrac{8mv^{2}}{25ql}$。（2）水平速度$v_{x}=v\\cos53^{\\circ}$不变，由类平抛几何关系$Q$点横坐标$x_{1}=\\dfrac{3}{2}l$。粒子在磁场中做圆周运动，不从$y$轴射出的临界轨迹与$y$轴相切，几何关系$R_{\\mathrm{m}}+R_{\\mathrm{m}}\\sin53^{\\circ}=x_{1}$，得$R_{\\mathrm{m}}=\\dfrac{5}{6}l$；由$qvB_{\\min}=\\dfrac{mv^{2}}{R_{\\mathrm{m}}}$得$B_{\\min}=\\dfrac{6mv}{5ql}$。（3）$B=\\dfrac{2mv}{ql}$时半径$R=\\dfrac{mv}{qB}=\\dfrac{l}{2}$。粒子在磁场与电场间往返，每次向下穿过$x$轴的位置向右移动$\\Delta x=3l-2R\\sin53^{\\circ}=\\dfrac{11}{5}l$；第$1$次穿过$x$轴在$x=\\dfrac{3}{2}l$处，第$5$次穿过（第$3$次向下穿过）时$x_{5}=\\dfrac{3}{2}l+2\\Delta x=5.9l$，坐标为$(5.9l,0)$。",
+   "answer": "（1）$E=\\dfrac{8mv^{2}}{25ql}$；（2）$B_{\\min}=\\dfrac{6mv}{5ql}$；（3）$(5.9l,0)$",
+   "checkpointTags": [
+    "类平抛运动的分解方法",
+    "带电粒子在有界磁场中的运动",
+    "临界问题与多解问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">第一象限匀强电场沿y轴负方向</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">第四象限匀强磁场垂直纸面向外</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">P(0,l)水平射入，Q点以53°进入磁场</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">第一象限匀强电场沿y轴负方向</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">第四象限匀强磁场垂直纸面向外</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">P(0,l)水平射入，Q点以53°进入磁场</text></svg>",
+   "id": "mock-xhs17-phys-g2-final-05-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs17-phys-g2-final-05",
+   "province": "高二上学期期末模拟",
+   "score": 13,
+   "source": "小红书17批paper16高二物理上期末第14题",
+   "stem": "如图所示，在$xOy$平面的第一象限内存在沿$y$轴负方向的匀强电场，第四象限内存在垂直于纸面向外的匀强磁场；$t=0$时刻，粒子从$P$点平行$x$轴射入电场，以速度$v$第一次从$Q$点穿过$x$轴进入磁场，速度$v$与$x$轴正方向的夹角$\\theta=53^{\\circ}$。已知$P$点坐标为$(0,l)$，粒子质量为$m$、电荷量为$+q$，重力不计。（取$\\sin53^{\\circ}=0.8$、$\\cos53^{\\circ}=0.6$）（1）求匀强电场的电场强度$E$的大小；（2）欲使粒子不从$y$轴射出磁场，求磁感应强度的最小值$B_{\\min}$；（3）若磁感应强度$B=\\dfrac{2mv}{ql}$，求粒子第$5$次通过$x$轴的坐标。",
+   "subject": "物理",
+   "tags": [
+    "类平抛",
+    "带电粒子磁场",
+    "临界条件"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）刚开始运动时线框速度为零，两竖直边切割磁感线的感应电动势叠加，$E_{0}=2BLv_{0}$，回路电阻$3R$，电流$I_{0}=\\dfrac{E_{0}}{3R}$，安培力$F=2BI_{0}L$。由牛顿第二定律$2BI_{0}L-\\mu mg=ma$，得$a=\\dfrac{4B^{2}L^{2}v_{0}}{3mR}-\\mu g$。（2）设匀速速度为$v_{1}$，相对磁场速度为$v_{0}-v_{1}$，感应电动势$E=2BL(v_{0}-v_{1})$，电流$I=\\dfrac{E}{3R}$，安培力$F=2BIL$与摩擦力平衡$F=\\mu mg$，解得$v_{1}=v_{0}-\\dfrac{3\\mu mgR}{4B^{2}L^{2}}$。（3）碰撞动量守恒$mv=2mv^{\\prime}$。组合框进入阻尼磁场分三阶段：$ef$边进入时回路电阻$3R$，安培力冲量使动量减少$\\dfrac{B_{0}^{2}L^{3}}{3R}$；公共边在磁场中时两回路共同作用，动量减少$\\dfrac{B_{0}^{2}L^{3}}{3R}\\times2$；$cd$边在磁场中时回路电阻$3R$，动量再减少$\\dfrac{B_{0}^{2}L^{3}}{3R}$。整体不穿出的临界条件是$cd$边刚离开磁场时速度为零，总动量减少量等于初动量$mv$，即$\\dfrac{4B_{0}^{2}L^{3}}{3R}=mv$，得$B_{0}$最小值为$\\dfrac{1}{2L}\\sqrt{\\dfrac{3mvR}{L}}$。",
+   "answer": "（1）$a=\\dfrac{4B^{2}L^{2}v_{0}}{3mR}-\\mu g$；（2）$v_{1}=v_{0}-\\dfrac{3\\mu mgR}{4B^{2}L^{2}}$；（3）$B_{0}$最小值为$\\dfrac{1}{2L}\\sqrt{\\dfrac{3mvR}{L}}$",
+   "checkpointTags": [
+    "电磁驱动",
+    "电磁阻尼",
+    "线框进出磁场问题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">左侧交替驱动磁场，宽度均为L，向右匀速运动</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">线框abcd边长L，ab边无电阻</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">右侧阻尼磁场宽度L，线框efgh的gh边无电阻</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 118\" width=\"460\" height=\"118\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"34\" font-size=\"15\" font-family=\"sans-serif\">左侧交替驱动磁场，宽度均为L，向右匀速运动</text><text x=\"18\" y=\"62\" font-size=\"15\" font-family=\"sans-serif\">线框abcd边长L，ab边无电阻</text><text x=\"18\" y=\"90\" font-size=\"15\" font-family=\"sans-serif\">右侧阻尼磁场宽度L，线框efgh的gh边无电阻</text></svg>",
+   "id": "mock-xhs17-phys-g2-final-05-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs17-phys-g2-final-05",
+   "province": "高二上学期期末模拟",
+   "score": 18,
+   "source": "小红书17批paper16高二物理上期末第15题",
+   "stem": "如图所示为某兴趣小组做电磁驱动和电磁阻尼实验的示意图。分界线$PQ$将水平面分成左右两部分，左侧平面粗糙，右侧平面光滑。左侧的驱动磁场为方向垂直平面、等间隔交替分布的匀强磁场，磁感应强度大小均为$B$，每个磁场宽度均为$L$；右侧较远处的阻尼磁场为宽度也为$L$、方向垂直平面的匀强磁场。两个完全相同的正方形金属线框$abcd$和$efgh$的边长也均为$L$，质量均为$m$，线框$abcd$的$ab$边无电阻，其余各边电阻均为$R$，线框$efgh$的$gh$边无电阻，其余各边电阻均为$R$。线框$abcd$与分界线$PQ$左侧的动摩擦因数为$\\mu$。现使驱动磁场以稳定速度$v_{0}$向右运动，线框$abcd$由静止开始运动，经过一段时间后线框做匀速运动，当$ab$边匀速运动到分界线时立即撤去驱动磁场，接着线框$abcd$继续运动完全越过分界线后，再与静止线框$efgh$发生正碰，碰后$ab$边和$gh$边粘在一起，组成“日”字型线框后向右运动进入阻尼磁场。设整个过程中线框的$ab$边和$ef$边始终与分界线平行，$ab$边和$gh$边碰后接触良好，不计两金属框形变，重力加速度为$g$。（1）求线框$abcd$刚开始运动时加速度的大小；（2）求线框$abcd$在驱动磁场中匀速运动时的速度大小；（3）若线框$abcd$完全越过分界线的速度为$v$，要使“日”字型线框整体不穿出阻尼磁场，求阻尼磁场的磁感应强度$B_{0}$的最小值。",
+   "subject": "物理",
+   "tags": [
+    "电磁驱动",
+    "电磁阻尼",
+    "动量定理"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}

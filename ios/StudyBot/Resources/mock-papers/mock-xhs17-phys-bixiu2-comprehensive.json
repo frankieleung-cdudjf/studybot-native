@@ -1,0 +1,494 @@
+{
+ "answerNote": "原卷含完整答案，17题逐题独立复算与原答案一致后收录。",
+ "paper": {
+  "duration": 90,
+  "id": "mock-xhs17-phys-bixiu2-comprehensive",
+  "province": "必修二",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "曲线运动速度沿轨迹切线，合力指向轨迹凹侧，故A正确。",
+   "answer": "A",
+   "checkpointTags": [
+    "曲线运动的速度方向与产生条件",
+    "运动的合成与分解（等时性、独立性）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 122\" width=\"460\" height=\"122\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">轨迹向上弯曲，凹侧在左上方</text><text x=\"18\" y=\"56\" font-size=\"15\">A: v沿切线，F指向凹侧</text><text x=\"18\" y=\"82\" font-size=\"15\">B: F竖直向下  C: v竖直向下  D: F沿切线</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 122\" width=\"460\" height=\"122\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">轨迹向上弯曲，凹侧在左上方</text><text x=\"18\" y=\"56\" font-size=\"15\">A: v沿切线，F指向凹侧</text><text x=\"18\" y=\"82\" font-size=\"15\">B: F竖直向下  C: v竖直向下  D: F沿切线</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-comprehensive-1",
+   "no": "1",
+   "options": [
+    "A. $v$沿切线，$F$指向轨迹凹侧",
+    "B. $v$沿切线，$F$竖直向下",
+    "C. $v$竖直向下，$F$沿切线",
+    "D. $v$、$F$均沿切线"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-comprehensive",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高中物理必修二综合检测第1题",
+   "stem": "如图所示，高速摄像机记录了一名擅长飞牌、射牌的魔术师的发牌过程，虚线是飞出的扑克牌的运动轨迹，则扑克牌所受合力 $F$ 与速度 $v$ 关系正确的是（图示数据：轨迹向上弯曲，凹侧在左上方；A中$v$沿轨迹切线、$F$指向凹侧，B中$F$竖直向下，C中$v$竖直向下，D中$F$沿切线方向）",
+   "subject": "物理",
+   "tags": [
+    "曲线运动",
+    "合力方向"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "匀速圆周运动速率不变但速度方向时刻改变，是变加速曲线运动，合力方向时刻指向圆心。",
+   "answer": "B",
+   "checkpointTags": [
+    "匀速圆周运动的特点",
+    "向心力的来源分析（受力分析找指向圆心合力）"
+   ],
+   "id": "mock-xhs17-phys-bixiu2-comprehensive-2",
+   "no": "2",
+   "options": [
+    "A. 因为它的速度大小始终不变，所以它做的是匀速运动",
+    "B. 该质点速度大小不变，但方向时刻改变，是变速运动",
+    "C. 该质点速度大小不变，处于平衡状态",
+    "D. 该质点做的是变速运动，所受合外力保持不变"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-comprehensive",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高中物理必修二综合检测第2题",
+   "stem": "某质点绕圆轨道做匀速圆周运动，下列说法中正确的是（）",
+   "subject": "物理",
+   "tags": [
+    "匀速圆周运动",
+    "变速运动"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "车速约为 $33.3\\ \\mathrm{m\\cdot s^{-1}}$，车轮周长 $2\\pi r\\approx1.88\\ \\mathrm{m}$，转速 $n=\\dfrac{v}{2\\pi r}\\approx17.7\\ \\mathrm{r\\cdot s^{-1}}\\approx1000\\ \\mathrm{r\\cdot min^{-1}}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "周期、频率与转速",
+    "线速度与角速度"
+   ],
+   "id": "mock-xhs17-phys-bixiu2-comprehensive-3",
+   "no": "3",
+   "options": [
+    "A. $1000\\ \\mathrm{r\\cdot s^{-1}}$",
+    "B. $1000\\ \\mathrm{r\\cdot min^{-1}}$",
+    "C. $1000\\ \\mathrm{r\\cdot h^{-1}}$",
+    "D. $2000\\ \\mathrm{r\\cdot s^{-1}}$"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-comprehensive",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高中物理必修二综合检测第3题",
+   "stem": "汽车在公路上行驶时一般不打滑，轮子转一周，汽车向前行驶的距离等于车轮的周长。某国产轿车的车轮半径约为 $30\\ \\mathrm{cm}$，当该型号的轿车在高速公路上匀速行驶时，驾驶员面前速度计的指针指在“$120\\ \\mathrm{km\\cdot h^{-1}}$”上，可估算出该车轮的转速近似为（$\\pi$取3.14）（）",
+   "subject": "物理",
+   "tags": [
+    "转速估算",
+    "线速度"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "最高点临界速度 $\\sqrt{gL}=\\sqrt{10\\times1.6}=4\\ \\mathrm{m\\cdot s^{-1}}$，恰由重力提供向心力，绳张力为零，水对容器底无压力；完全失重不等于不受力。",
+   "answer": "B",
+   "checkpointTags": [
+    "轻绳模型（最高点临界速度 √gr）",
+    "竖直面圆周的动力学与能量综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 96\" width=\"460\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">容器在圆轨道最高点</text><text x=\"18\" y=\"56\" font-size=\"15\">绳长 L=1.6 m，圆心在正下方</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 96\" width=\"460\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">容器在圆轨道最高点</text><text x=\"18\" y=\"56\" font-size=\"15\">绳长 L=1.6 m，圆心在正下方</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-comprehensive-4",
+   "no": "4",
+   "options": [
+    "A. “水流星”通过最高点时，有水从容器中流出",
+    "B. “水流星”通过最高点时，绳的张力及容器底部受到的压力均为零",
+    "C. “水流星”通过最高点时，处于完全失重状态，不受力的作用",
+    "D. “水流星”通过最高点时，绳子的拉力大小为 $5\\ \\mathrm{N}$"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-comprehensive",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高中物理必修二综合检测第4题",
+   "stem": "杂技演员表演“水流星”，在长为 $1.6\\ \\mathrm{m}$ 的细绳的一端，系一个与水的总质量为 $m=0.5\\ \\mathrm{kg}$ 的大小不计的盛水容器，以绳的另一端为圆心，在竖直平面内做圆周运动，如图所示。若“水流星”通过最高点时的速率为 $4\\ \\mathrm{m\\cdot s^{-1}}$，则下列说法正确的是（$g$取 $10\\ \\mathrm{m\\cdot s^{-2}}$）（图示数据：容器在最高点，绳长$L$，圆心在容器正下方）",
+   "subject": "物理",
+   "tags": [
+    "竖直圆周",
+    "临界速度"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "原匀速时牵引力等于阻力，功率减半后牵引力先小于阻力而减速；速度减小时牵引力 $F=\\dfrac{P}{v}$ 增大，加速度大小减小，最终在 $v=0.5v_0$ 时再次匀速，图像为逐渐趋近的曲线。",
+   "answer": "C",
+   "checkpointTags": [
+    "机车启动问题（恒定功率与恒定加速度两种方式）",
+    "瞬时功率 P=Fvcosα"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 96\" width=\"460\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">A 线性降到零  B 恒为0.5v0</text><text x=\"18\" y=\"56\" font-size=\"15\">C 曲线趋近0.5v0  D 线性降到0.5v0后不变</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 96\" width=\"460\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">A 线性降到零  B 恒为0.5v0</text><text x=\"18\" y=\"56\" font-size=\"15\">C 曲线趋近0.5v0  D 线性降到0.5v0后不变</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-comprehensive-5",
+   "no": "5",
+   "options": [
+    "A. 线性减小到零",
+    "B. 立即变为$0.5v_0$并保持不变",
+    "C. 逐渐减小并趋近$0.5v_0$",
+    "D. 线性减小到$0.5v_0$后不变"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-comprehensive",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高中物理必修二综合检测第5题",
+   "stem": "汽车在平直公路上以速度 $v_0$ 匀速行驶，发动机功率为 $P_0$。快进入闹市区时司机减小了油门，使汽车的功率立即减小一半并保持该功率继续行驶。下列四个图像中，哪个正确表示了从司机减小油门开始，汽车的速度与时间的关系图像（图示数据：A为$v$由$v_0$线性降到零，B为$v$恒为$0.5v_0$，C为$v$由$v_0$逐渐减小并趋近$0.5v_0$，D为$v$线性降到$0.5v_0$后不变）",
+   "subject": "物理",
+   "tags": [
+    "机车功率",
+    "v-t图像"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "轨道半径比为 $2:3$。由万有引力提供向心力得 $v\\propto r^{-\\dfrac{1}{2}}$、$T\\propto r^{\\dfrac{3}{2}}$、$\\omega\\propto r^{-\\dfrac{3}{2}}$、$a\\propto r^{-2}$，故角速度比为 $\\left(\\dfrac{3}{2}\\right)^{\\dfrac{3}{2}}=\\dfrac{3\\sqrt{6}}{4}$，其余选项均不符。",
+   "answer": "C",
+   "checkpointTags": [
+    "行星运行参量的比较（a、v、ω、T 随 r 变化）",
+    "人造卫星的轨道与运行参量"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">a轨道半径2R，b轨道半径3R</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">a轨道半径2R，b轨道半径3R</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-comprehensive-6",
+   "no": "6",
+   "options": [
+    "A. $a$、$b$ 的线速度大小之比是 $\\sqrt{2}:1$",
+    "B. $a$、$b$ 的周期之比是 $1:2\\sqrt{2}$",
+    "C. $a$、$b$ 的角速度大小之比是 $3\\sqrt{6}:4$",
+    "D. $a$、$b$ 的向心加速度大小之比是 $9:2$"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-comprehensive",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高中物理必修二综合检测第6题",
+   "stem": "如图所示，$a$、$b$ 是两颗绕地球做匀速圆周运动的人造地球卫星，它们距地面的高度分别是 $R$ 和 $2R$（$R$为地球半径）。下列说法中正确的是（图示数据：$a$轨道半径为$2R$，$b$轨道半径为$3R$）",
+   "subject": "物理",
+   "tags": [
+    "卫星参量比较",
+    "轨道半径"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$B$点 $N-mg=m\\dfrac{v²}{r}$ 得 $N=2.4\\ \\mathrm{N}$；由动能定理 $mgr-W_{\\mathrm{f}}=\\dfrac{1}{2}mv²$ 得克服摩擦力做功 $W_{\\mathrm{f}}=1-0.1=0.9\\ \\mathrm{J}$。",
+   "answer": "C",
+   "checkpointTags": [
+    "竖直面圆周的动力学与能量综合",
+    "用动能定理求变力做功"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">A与圆心O等高，B为最低点，r=0.5 m</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">A与圆心O等高，B为最低点，r=0.5 m</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-comprehensive-7",
+   "no": "7",
+   "options": [
+    "A. 物块过 $B$ 点时，对轨道的压力大小是 $0.4\\ \\mathrm{N}$",
+    "B. 物块过 $B$ 点时，对轨道的压力大小是 $2.0\\ \\mathrm{N}$",
+    "C. $A$ 到 $B$ 的过程中，克服摩擦力做的功为 $0.9\\ \\mathrm{J}$",
+    "D. $A$ 到 $B$ 的过程中，克服摩擦力做的功为 $0.1\\ \\mathrm{J}$"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-comprehensive",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高中物理必修二综合检测第7题",
+   "stem": "如图所示，有一半径为 $r=0.5\\ \\mathrm{m}$ 的粗糙半圆轨道，$A$ 与圆心 $O$ 等高，有一质量为 $m=0.2\\ \\mathrm{kg}$ 的物块（可视为质点），从 $A$ 点静止滑下，滑至最低点 $B$ 时的速度为 $v=1\\ \\mathrm{m\\cdot s^{-1}}$，取 $g=10\\ \\mathrm{m\\cdot s^{-2}}$，下列说法正确的是（图示数据：$A$在轨道左端与圆心等高，$B$为最低点）",
+   "subject": "物理",
+   "tags": [
+    "半圆轨道",
+    "动能定理"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "缓慢移动动能不变，由动能定理 $W_F-mgl(1-\\cos\\theta)=0$，得 $W_F=mgl(1-\\cos\\theta)$。",
+   "answer": "B",
+   "checkpointTags": [
+    "用动能定理求变力做功",
+    "重力做功与重力势能变化的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">Q点绳与竖直方向夹角θ，F水平</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">Q点绳与竖直方向夹角θ，F水平</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-comprehensive-8",
+   "no": "8",
+   "options": [
+    "A. $mgl\\cos\\theta$",
+    "B. $mgl(1-\\cos\\theta)$",
+    "C. $Fl\\cos\\theta$",
+    "D. $Fl\\sin\\theta$"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-comprehensive",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高中物理必修二综合检测第8题",
+   "stem": "一质量为 $m$ 的小球，用长为 $l$ 的轻绳悬挂于 $O$ 点，小球在水平拉力 $F$ 作用下，从平衡位置 $P$ 点缓慢地移动到 $Q$ 点，如图所示，重力加速度为 $g$，则拉力 $F$ 所做的功为（图示数据：$Q$点绳与竖直方向夹角为$\\theta$，$F$水平向右）（）",
+   "subject": "物理",
+   "tags": [
+    "变力做功",
+    "动能定理"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "$a$绳竖直分力平衡重力，$T_a\\sin\\theta=mg$，故 $T_a$ 不为零且与 $\\omega$ 无关；水平方向 $T_a\\cos\\theta+T_b=m\\omega^2l$，当 $\\omega>\\sqrt{\\dfrac{g}{l\\tan\\theta}}$ 时 $T_b>0$。剪断 $b$ 时若原 $T_b=0$，$a$绳弹力可不变。",
+   "answer": "AC",
+   "checkpointTags": [
+    "水平面圆周运动（圆盘摩擦、圆锥摆）",
+    "向心力的来源分析（受力分析找指向圆心合力）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 96\" width=\"460\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">a绳与水平成θ角，b绳水平长l</text><text x=\"18\" y=\"56\" font-size=\"15\">圆周半径为l</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 96\" width=\"460\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">a绳与水平成θ角，b绳水平长l</text><text x=\"18\" y=\"56\" font-size=\"15\">圆周半径为l</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-comprehensive-9",
+   "no": "9",
+   "options": [
+    "A. $a$ 绳的张力不可能为零",
+    "B. $a$ 绳的张力随角速度的增大而增大",
+    "C. 若角速度 $\\omega>\\sqrt{\\dfrac{g}{l\\tan\\theta}}$，$b$ 绳将出现弹力",
+    "D. 若 $b$ 绳突然被剪断，则 $a$ 绳的弹力一定发生变化"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-comprehensive",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高中物理必修二综合检测第9题",
+   "stem": "质量为 $m$ 的小球（不计大小）由轻绳 $a$ 和 $b$ 分别系于一竖直轻质细杆的 $A$ 点和 $B$ 点，如图所示，当轻杆绕轴 $OO'$ 以角速度 $\\omega$ 匀速转动时，小球在水平面内做匀速圆周运动，$a$ 绳与水平方向成 $\\theta$ 角，$b$ 绳沿水平方向且长为 $l$。则下列说法正确的是（图示数据：$a$绳斜向上连$A$，$b$绳水平连$B$，小球圆周半径为$l$）",
+   "subject": "物理",
+   "tags": [
+    "水平圆周",
+    "双绳模型"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "位移水平，重力不做功；匀速运动合力做功为零。摩擦力沿斜面向上，其水平分力向左，做负功；支持力垂直斜面向上，其水平分力向右，做正功。",
+   "answer": "BCD",
+   "checkpointTags": [
+    "功的定义与公式 W=Flcosα",
+    "正功、负功与总功的计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">斜面倾角θ，水平右移距离l</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">斜面倾角θ，水平右移距离l</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-comprehensive-10",
+   "no": "10",
+   "options": [
+    "A. 重力对物体做正功",
+    "B. 合力对物体做功为零",
+    "C. 摩擦力对物体做负功",
+    "D. 支持力对物体做正功"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-comprehensive",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高中物理必修二综合检测第10题",
+   "stem": "质量为 $m$ 的物体，静止在倾角为 $\\theta$ 的斜面上，斜面沿水平方向向右匀速移动了距离 $l$，如图所示。物体始终相对斜面静止，则下列说法正确的是（图示数据：斜面倾角$\\theta$，整体水平右移$l$）",
+   "subject": "物理",
+   "tags": [
+    "功的正负",
+    "斜面位移"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "椭圆轨道上近地点速度大于远地点；由圆轨道进入椭圆轨道需在 $A$ 点减速；轨道Ⅱ半长轴较小，周期较小；同一位置万有引力相同，加速度相同。",
+   "answer": "ABC",
+   "checkpointTags": [
+    "卫星的变轨问题（点火加速离心、减速向心）",
+    "开普勒三定律及其应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 96\" width=\"460\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">轨道I大圆，轨道II椭圆</text><text x=\"18\" y=\"56\" font-size=\"15\">A远地点，B近地点附近</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 96\" width=\"460\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">轨道I大圆，轨道II椭圆</text><text x=\"18\" y=\"56\" font-size=\"15\">A远地点，B近地点附近</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-comprehensive-11",
+   "no": "11",
+   "options": [
+    "A. 在轨道Ⅱ上经过 $A$ 的速度小于经过 $B$ 点的速度",
+    "B. 在轨道Ⅱ上经过 $A$ 的速度小于在轨道Ⅰ上经过 $A$ 的速度",
+    "C. 在轨道Ⅱ上运动的周期小于在轨道Ⅰ上运动的周期",
+    "D. 在轨道Ⅱ上经过 $A$ 的加速度小于在轨道Ⅰ上经过 $A$ 的加速度"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-comprehensive",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高中物理必修二综合检测第11题",
+   "stem": "航天飞机在完成对哈勃空间望远镜的维修任务后，在 $A$ 点从圆形轨道Ⅰ进入椭圆轨道Ⅱ，$B$ 为轨道Ⅱ上的一点，如图所示。关于航天飞机的运动，下列说法中正确的有（图示数据：轨道Ⅰ为大圆，轨道Ⅱ为椭圆，$A$为远地点，$B$为近地点附近）",
+   "subject": "物理",
+   "tags": [
+    "卫星变轨",
+    "椭圆轨道"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "沿斜面 $mg\\sin30^\\circ+f=m\\cdot\\dfrac{3}{4}g$ 得 $f=\\dfrac{1}{4}mg$；斜面位移 $s=\\dfrac{h}{\\sin30^\\circ}=2h$，克服摩擦力做功 $fs=\\dfrac{1}{2}mgh$，即机械能损失 $\\dfrac{1}{2}mgh$；重力势能增加 $mgh$，动能损失为两者之和 $\\dfrac{3}{2}mgh$。",
+   "answer": "CD",
+   "checkpointTags": [
+    "功能关系的综合应用",
+    "功与能的对应关系汇总（一一对应）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">斜面倾角30度，上升最大高度h</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">斜面倾角30度，上升最大高度h</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-comprehensive-12",
+   "no": "12",
+   "options": [
+    "A. 重力势能增加了 $\\dfrac{3}{4}mgh$",
+    "B. 克服摩擦力做功 $\\dfrac{1}{4}mgh$",
+    "C. 动能损失了 $\\dfrac{3}{2}mgh$",
+    "D. 机械能损失了 $\\dfrac{1}{2}mgh$"
+   ],
+   "paperId": "mock-xhs17-phys-bixiu2-comprehensive",
+   "province": "必修二",
+   "score": 4,
+   "source": "小红书17批高中物理必修二综合检测第12题",
+   "stem": "如图所示，质量为 $m$ 的物体（可视为质点）以某一速度从 $A$ 点冲上倾角为 $30^\\circ$ 的固定斜面，其运动的加速度大小为 $\\dfrac{3}{4}g$，此物体在斜面上上升的最大高度为 $h$，则在这个过程中物体（图示数据：斜面倾角$30^\\circ$，上升高度$h$）",
+   "subject": "物理",
+   "tags": [
+    "斜面功能关系",
+    "机械能损失"
+   ],
+   "type": "多选",
+   "year": 2025
+  },
+  {
+   "analysis": "水平方向相邻点间距均为 $20\\ \\mathrm{cm}$；竖直位移依次为 $10$、$20\\ \\mathrm{cm}$，下一间隔为 $30\\ \\mathrm{cm}$，故第4点为 $(60\\ \\mathrm{cm},60\\ \\mathrm{cm})$。由 $\\Delta y=gT^2=0.10\\ \\mathrm{m}$ 得 $T=0.10\\ \\mathrm{s}$，$v_0=\\dfrac{0.20}{0.10}=2\\ \\mathrm{m\\cdot s^{-1}}$。由 $y=\\dfrac{g}{2v_0^2}x^2$，斜率 $\\dfrac{g}{2v_0^2}=2$，得 $v_0=\\dfrac{\\sqrt{10}}{2}\\ \\mathrm{m\\cdot s^{-1}}$。",
+   "answer": "(1)60，60；(2)2；(3)$\\dfrac{\\sqrt{10}}{2}$",
+   "checkpointTags": [
+    "平抛的位移规律",
+    "平抛运动的特点与分解方法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 96\" width=\"460\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">第2点(20cm,10cm) 第3点(40cm,30cm)</text><text x=\"18\" y=\"56\" font-size=\"15\">每小格10cm，相邻点等时间间隔</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 96\" width=\"460\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">第2点(20cm,10cm) 第3点(40cm,30cm)</text><text x=\"18\" y=\"56\" font-size=\"15\">每小格10cm，相邻点等时间间隔</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-comprehensive-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs17-phys-bixiu2-comprehensive",
+   "province": "必修二",
+   "score": 8,
+   "source": "小红书17批高中物理必修二综合检测第13题",
+   "stem": "某物理兴趣小组在做“探究平抛运动的特点”的实验时，分成两组，其中一个实验小组让小球做平抛运动，用频闪相机对准方格背景照相，拍摄到如图所示的照片，已知每个小方格边长为 $10\\ \\mathrm{cm}$，当地的重力加速度 $g$ 取 $10\\ \\mathrm{m\\cdot s^{-2}}$，其中第4点处的位置被污迹覆盖。（图示数据：以第1点为原点，第2点坐标为$(20\\ \\mathrm{cm},10\\ \\mathrm{cm})$，第3点为$(40\\ \\mathrm{cm},30\\ \\mathrm{cm})$，第5点横坐标为$80\\ \\mathrm{cm}$，相邻点时间间隔相等）(1)若以拍摄的第1点为坐标原点，以水平向右和竖直向下为正方向建立直角坐标系，被拍摄的小球在第4点的位置坐标为（____$\\mathrm{cm}$，____$\\mathrm{cm}$）；(2)小球平抛的初速度大小为____$\\mathrm{m\\cdot s^{-1}}$；(3)另一个实验小组的同学正确地进行了实验并正确地描绘了运动轨迹，测量了轨迹上的不同点的坐标值，根据所测得的数据以 $y$ 为纵轴，$x^2$ 为横轴，在坐标纸上画出对应的图像为过原点的直线，并测出直线斜率为2，则平抛运动的初速度 $v_0=$____$\\mathrm{m\\cdot s^{-1}}$。",
+   "subject": "物理",
+   "tags": [
+    "平抛实验",
+    "频闪照片"
+   ],
+   "type": "实验",
+   "year": 2025
+  },
+  {
+   "analysis": "最低点球的下边沿与桌面接触，故 $H$ 从球的下边沿量起即为球心下落高度。由 $mgH=\\dfrac{1}{2}mv²$ 与 $x=v\\sqrt{\\dfrac{2h}{g}}$ 得 $x^2=4hH$，即 $H=\\dfrac{x^2}{4h}$，$x^2$ 与 $H$ 成正比。",
+   "answer": "(1)球的下边沿；(2)$x^2$；(3)$\\dfrac{x^2}{4h}$",
+   "checkpointTags": [
+    "单个物体的机械能守恒计算",
+    "平抛的位移规律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 96\" width=\"460\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">A处释放，摆到最低点割线平抛</text><text x=\"18\" y=\"56\" font-size=\"15\">H为A到桌面高，h为桌面到地面高，x水平位移</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 96\" width=\"460\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">A处释放，摆到最低点割线平抛</text><text x=\"18\" y=\"56\" font-size=\"15\">H为A到桌面高，h为桌面到地面高，x水平位移</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-comprehensive-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs17-phys-bixiu2-comprehensive",
+   "province": "必修二",
+   "score": 6,
+   "source": "小红书17批高中物理必修二综合检测第14题",
+   "stem": "某同学利用图所示装置“验证小球摆动过程中机械能守恒”，实验中小球摆到最低点时恰好与桌面接触但没有弹力，$D$ 处（箭头所指处）放一锋利的刀片，细线到达竖直位置时能被割断，小球做平抛运动落到地面，$P$ 是一刻度尺。该同学方案的优点是只需利用刻度尺测量 $A$ 位置到桌面的高度 $H$、桌面到地面的高度 $h$ 及小球平抛运动的水平位移 $x$ 即可。（图示数据：小球在$A$处释放，摆到最低点线被割断后平抛落地）(1)测量 $A$ 位置到桌面的高度 $H$ 应从____（填“球的上边沿”“球心”或“球的下边沿”）开始测。(2)实验中多次改变 $H$ 值并测量与之对应的 $x$ 值，利用作图像的方法去验证。为了直观地表述 $H$ 和 $x$ 的关系（图线为直线），若用横轴表示 $H$，则纵轴应表示____。（填“$x$”“$x^2$”或“$\\sqrt{x}$”）(3)若小球下摆过程中机械能守恒，则 $h$、$H$ 和 $x$ 的关系为 $H=$____。",
+   "subject": "物理",
+   "tags": [
+    "机械能守恒实验",
+    "平抛"
+   ],
+   "type": "实验",
+   "year": 2025
+  },
+  {
+   "analysis": "最高点对 $A$：$3mg+mg=m\\dfrac{v_A^2}{R}$，得 $v_A=2\\sqrt{gR}$；对 $B$：$mg-0.75mg=m\\dfrac{v_B^2}{R}$，得 $v_B=\\dfrac{\\sqrt{gR}}{2}$。平抛高度 $2R$，时间 $t=2\\sqrt{\\dfrac{R}{g}}$，水平位移分别为 $4R$ 与 $R$，落地点间距为 $3R$。",
+   "answer": "$3R$",
+   "checkpointTags": [
+    "竖直面圆周的动力学与能量综合",
+    "平抛的位移规律"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">半圆管半径R，C最高点出口水平</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">半圆管半径R，C最高点出口水平</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-comprehensive-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs17-phys-bixiu2-comprehensive",
+   "province": "必修二",
+   "score": 12,
+   "source": "小红书17批高中物理必修二综合检测第15题",
+   "stem": "如图所示，半径为 $R$、内径很小的光滑半圆管竖直放置，两个质量均为 $m$ 的小球 $A$、$B$ 从水平地面上以不同速率进入管内，$A$ 通过最高点 $C$ 时，对管壁上部的压力为 $3mg$，$B$ 通过最高点 $C$ 时，对管壁下部的压力为 $0.75mg$。$g$ 为重力加速度，忽略空气阻力，求 $A$、$B$ 两球落地点间的距离。（图示数据：半圆管半径$R$，$C$为最高点，出口水平，落地点在地面）",
+   "subject": "物理",
+   "tags": [
+    "半圆管",
+    "平抛"
+   ],
+   "type": "计算",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)$A$点速度方向与水平成 $53^\\circ$，$v_A=\\dfrac{v_0}{\\cos53^\\circ}=\\dfrac{5}{3}v_0$；桌面到 $A$ 下落 $R+R\\cos\\theta$，动能定理 $mg(R+R\\cos\\theta)=\\dfrac{1}{2}mv_A^2-\\dfrac{1}{2}mv_0^2$，解得 $v_0=3\\ \\mathrm{m\\cdot s^{-1}}$。(2)恰过 $C$ 点 $mg=m\\dfrac{v_C^2}{R}$；桌面到 $C$ 等高，$W_{\\mathrm{f}}=\\dfrac{1}{2}mv_C^2-\\dfrac{1}{2}mv_0^2=-4\\ \\mathrm{J}$。",
+   "answer": "(1)$3\\ \\mathrm{m\\cdot s^{-1}}$；(2)$-4\\ \\mathrm{J}$",
+   "checkpointTags": [
+    "平抛的速度规律与速度偏角、位移偏角",
+    "用动能定理求变力做功"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">桌面与C等高，A点圆心角53度，R=0.5m</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">桌面与C等高，A点圆心角53度，R=0.5m</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-comprehensive-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs17-phys-bixiu2-comprehensive",
+   "province": "必修二",
+   "score": 12,
+   "source": "小红书17批高中物理必修二综合检测第16题",
+   "stem": "如图所示，一可以看成质点的质量 $m=2\\ \\mathrm{kg}$ 的小球以初速度 $v_0$ 沿光滑的水平桌面飞出后，恰好从 $A$ 点沿切线方向进入圆弧轨道，$BC$ 为圆弧竖直直径，其中 $B$ 为轨道的最低点，$C$ 为最高点且与水平桌面等高，圆弧 $AB$ 对应的圆心角 $\\theta=53^\\circ$，轨道半径 $R=0.5\\ \\mathrm{m}$。已知 $\\sin53^\\circ=0.8$，$\\cos53^\\circ=0.6$，不计空气阻力，$g$ 取 $10\\ \\mathrm{m\\cdot s^{-2}}$。（图示数据：桌面与$C$等高，$A$点半径与竖直方向夹角$53^\\circ$）(1)求小球的初速度 $v_0$ 的大小；(2)若小球恰好能通过最高点 $C$，求在圆弧轨道上摩擦力对小球做的功。",
+   "subject": "物理",
+   "tags": [
+    "平抛入轨",
+    "摩擦力做功"
+   ],
+   "type": "计算",
+   "year": 2025
+  },
+  {
+   "analysis": "(1)系统机械能守恒 $mg\\cdot2l-mgl=\\dfrac{1}{2}mv_A^2+\\dfrac{1}{2}mv_B^2$，且 $v_A=2v_B$，解得 $v_B=\\dfrac{\\sqrt{10gl}}{5}$，$v_A=\\dfrac{2\\sqrt{10gl}}{5}$。(2)对 $A$ 用动能定理 $mg\\cdot2l+W=\\dfrac{1}{2}mv_A^2$，得 $W=-\\dfrac{6}{5}mgl$。(3)竖直位置 $B$ 在上，设杆对 $B$ 向下拉力 $F$，$mg+F=m\\dfrac{v_B^2}{l}$，得 $F=-\\dfrac{3}{5}mg$，负号表示杆对 $B$ 为向上的推力，大小 $\\dfrac{3}{5}mg$。",
+   "answer": "(1)$v_A=\\dfrac{2\\sqrt{10gl}}{5}$，$v_B=\\dfrac{\\sqrt{10gl}}{5}$；(2)$-\\dfrac{6}{5}mgl$；(3)$\\dfrac{3}{5}mg$，推力",
+   "checkpointTags": [
+    "系统（连接体、弹簧）的机械能守恒",
+    "竖直面圆周的动力学与能量综合"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">OA=2l，OB=l，初始杆水平静止释放</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 70\" width=\"460\" height=\"70\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"18\" y=\"30\" font-size=\"15\">OA=2l，OB=l，初始杆水平静止释放</text></svg>",
+   "id": "mock-xhs17-phys-bixiu2-comprehensive-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs17-phys-bixiu2-comprehensive",
+   "province": "必修二",
+   "score": 14,
+   "source": "小红书17批高中物理必修二综合检测第17题",
+   "stem": "如图所示，质量不计的硬直杆的两端分别固定质量均为 $m$ 的小球 $A$ 和 $B$，它们可以绕光滑轴 $O$ 在竖直面内自由转动。已知 $OA=2OB=2l$，将杆从水平位置由静止释放（重力加速度为 $g$）。（图示数据：初始杆水平，$A$在左端距轴$2l$，$B$在右端距轴$l$）(1)在杆转动到竖直位置时，小球 $A$、$B$ 的速度大小分别为多少？(2)在杆转动到竖直位置的过程中，杆对 $A$ 球做了多少功？(3)在杆刚转到竖直位置的瞬间，杆对 $B$ 球的作用力为多大？是推力还是拉力？",
+   "subject": "物理",
+   "tags": [
+    "杆连接系统",
+    "机械能守恒"
+   ],
+   "type": "计算",
+   "year": 2025
+  }
+ ]
+}

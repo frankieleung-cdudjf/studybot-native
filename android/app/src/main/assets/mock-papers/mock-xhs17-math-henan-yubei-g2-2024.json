@@ -1,0 +1,376 @@
+{
+ "answerNote": "原图10页含试卷4页与参考答案解析6页；19题逐题独立复算与参考答案一致，全收无跳过，解析为复算后自述。",
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs17-math-henan-yubei-g2-2024",
+  "province": "河南豫北",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2024
+ },
+ "questions": [
+  {
+   "analysis": "$P(80\\le X\\le100)\\approx0.6827$，由对称性$P(X\\ge80)\\approx0.5+\\dfrac12\\times0.6827=0.84135$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "正态分布的概率计算",
+    "正态分布的均值、方差与 3σ 原则"
+   ],
+   "id": "mock-xhs17-math-henan-yubei-g2-2024-1",
+   "no": "1",
+   "options": [
+    "A. $0.97725$",
+    "B. $0.84135$",
+    "C. $0.7786$",
+    "D. $0.34135$"
+   ],
+   "paperId": "mock-xhs17-math-henan-yubei-g2-2024",
+   "province": "河南豫北",
+   "score": 5,
+   "source": "小红书17批河南豫北高二下数学第1题",
+   "stem": "已知随机变量$X\\sim N(90,10^2)$，则$P(X\\ge80)\\approx$（　）。参考数据：若随机变量$\\xi$服从正态分布$N(\\mu,\\sigma^2)$，则$P(\\mu-\\sigma\\le\\xi\\le\\mu+\\sigma)\\approx0.6827$，$P(\\mu-2\\sigma\\le\\xi\\le\\mu+2\\sigma)\\approx0.9545$，$P(\\mu-3\\sigma\\le\\xi\\le\\mu+3\\sigma)\\approx0.9973$。",
+   "subject": "数学",
+   "tags": [
+    "正态分布",
+    "对称性"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "$f^\\prime(x)=2f^\\prime(2)x+\\dfrac{1}{(x-1)^2}$，令$x=2$得$f^\\prime(2)=4f^\\prime(2)+1$，解得$f^\\prime(2)=-\\dfrac13$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "导数的四则运算法则",
+    "基本初等函数的导数公式"
+   ],
+   "id": "mock-xhs17-math-henan-yubei-g2-2024-2",
+   "no": "2",
+   "options": [
+    "A. $\\dfrac25$",
+    "B. $\\dfrac14$",
+    "C. $-\\dfrac13$",
+    "D. $-3$"
+   ],
+   "paperId": "mock-xhs17-math-henan-yubei-g2-2024",
+   "province": "河南豫北",
+   "score": 5,
+   "source": "小红书17批河南豫北高二下数学第2题",
+   "stem": "已知函数$f(x)=f^\\prime(2)x^2-\\dfrac{1}{x-1}$，则$f^\\prime(2)=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "导数运算",
+    "方程思想"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "第6项为$\\mathrm C_8^5(ax)^3\\left(\\dfrac{1}{\\sqrt{x}}\\right)^5=56a^3x^{\\frac12}$，故$56a^3=56$，$a=1$。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "二项式系数的性质与最大值"
+   ],
+   "id": "mock-xhs17-math-henan-yubei-g2-2024-3",
+   "no": "3",
+   "options": [
+    "A. $4$",
+    "B. $3$",
+    "C. $2$",
+    "D. $1$"
+   ],
+   "paperId": "mock-xhs17-math-henan-yubei-g2-2024",
+   "province": "河南豫北",
+   "score": 5,
+   "source": "小红书17批河南豫北高二下数学第3题",
+   "stem": "已知$\\left(ax+\\dfrac{1}{\\sqrt{x}}\\right)^8$的展开式中第6项的系数为56，则实数$a=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "二项展开",
+    "通项"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "$\\dfrac13+\\dfrac12+m=1$得$m=\\dfrac16$，$E(X)=0\\times\\dfrac13+1\\times\\dfrac12+2\\times\\dfrac16=\\dfrac56$，$E(Y)=3E(X)-2=\\dfrac12$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "分布列及其性质",
+    "求分布列的步骤",
+    "离散型随机变量的均值（期望）",
+    "分布列的综合应用"
+   ],
+   "id": "mock-xhs17-math-henan-yubei-g2-2024-4",
+   "no": "4",
+   "options": [
+    "A. $\\dfrac12$",
+    "B. $\\dfrac16$",
+    "C. $-\\dfrac16$",
+    "D. $-\\dfrac12$"
+   ],
+   "paperId": "mock-xhs17-math-henan-yubei-g2-2024",
+   "province": "河南豫北",
+   "score": 5,
+   "source": "小红书17批河南豫北高二下数学第4题",
+   "stem": "已知随机变量$X$的分布列为：$X$取0，1，2的概率依次为$\\dfrac13$，$\\dfrac12$，$m$。设$Y=3X-2$，则$E(Y)=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "分布列",
+    "数学期望"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "$P\\left(X\\ge\\dfrac32\\right)=P(X=2)+P(X=3)=3p^2(1-p)+p^3=3p^2-2p^3$。设$f(p)=3p^2-2p^3$，$f^\\prime(p)=6p(1-p)>0$于$\\left[\\dfrac12,1\\right)$，$f$递增，$f\\left(\\dfrac12\\right)=\\dfrac12$，$p\\to1$时$f(p)\\to1$，范围为$\\left[\\dfrac12,1\\right)$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "伯努利试验与二项分布",
+    "二项分布的均值与方差",
+    "导数与单调性的关系",
+    "求函数的单调区间"
+   ],
+   "id": "mock-xhs17-math-henan-yubei-g2-2024-6",
+   "no": "6",
+   "options": [
+    "A. $\\left(\\dfrac14,\\dfrac34\\right)$",
+    "B. $\\left[\\dfrac12,1\\right)$",
+    "C. $\\left(\\dfrac18,\\dfrac12\\right]$",
+    "D. $\\left[\\dfrac18,1\\right)$"
+   ],
+   "paperId": "mock-xhs17-math-henan-yubei-g2-2024",
+   "province": "河南豫北",
+   "score": 5,
+   "source": "小红书17批河南豫北高二下数学第6题",
+   "stem": "已知随机变量$X\\sim B(3,p)$，若$\\dfrac12\\le p<1$，则$P\\left(X\\ge\\dfrac32\\right)$的取值范围是（　）。",
+   "subject": "数学",
+   "tags": [
+    "二项分布",
+    "导数求范围"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "不等式即$x\\mathrm e^x-a(x+\\ln x)\\ge0$（$x>0$）。设$f(x)=x\\mathrm e^x-a(x+\\ln x)$，$f^\\prime(x)=(x+1)\\left(\\mathrm e^x-\\dfrac{a}{x}\\right)$。令$f^\\prime(x_0)=0$，则$a=x_0\\mathrm e^{x_0}$，$f$在$x_0$处取最小值$f(x_0)=x_0\\mathrm e^{x_0}(1-x_0-\\ln x_0)$。需$1-x_0-\\ln x_0\\ge0$，即$x_0+\\ln x_0\\le1$，得$x_0\\in(0,1]$。$h(x)=x\\mathrm e^x$在$(0,1]$上递增，值域$(0,\\mathrm e]$，故$a\\in(0,\\mathrm e]$。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "恒成立与能成立问题的导数处理初步",
+    "构造函数证明不等式",
+    "含参函数的单调性讨论",
+    "导数与单调性的关系"
+   ],
+   "id": "mock-xhs17-math-henan-yubei-g2-2024-8",
+   "no": "8",
+   "options": [
+    "A. $[1,\\mathrm e]$",
+    "B. $\\left(0,\\dfrac{1}{\\mathrm e}\\right]$",
+    "C. $(0,\\mathrm e]$",
+    "D. $\\left(\\dfrac{1}{\\mathrm e},1\\right]$"
+   ],
+   "paperId": "mock-xhs17-math-henan-yubei-g2-2024",
+   "province": "河南豫北",
+   "score": 5,
+   "source": "小红书17批河南豫北高二下数学第8题",
+   "stem": "已知$a>0$，不等式$x\\mathrm e^x-ax\\ge a\\ln x$恒成立，则实数$a$的取值范围为（　）。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "恒成立",
+    "隐零点"
+   ],
+   "type": "单选",
+   "year": 2024
+  },
+  {
+   "analysis": "抗病虫害共$100\\times0.8=80$粒，B错误；未处理且抗病虫害$80-60=20$粒，处理且不抗病虫害$100-60-20-14=6$粒，A正确。$\\chi^2=\\dfrac{100\\times(60\\times14-20\\times6)^2}{66\\times34\\times80\\times20}\\approx14.439>10.828$，C错误，D正确。故选AD。",
+   "answer": "AD",
+   "checkpointTags": [
+    "独立性检验的规范答题流程",
+    "独立性检验综合大题的结构",
+    "分类变量与列联表"
+   ],
+   "id": "mock-xhs17-math-henan-yubei-g2-2024-9",
+   "no": "9",
+   "options": [
+    "A. 这100粒玉米种子中经过该药处理且不抗病虫害的有6粒",
+    "B. 这100粒玉米种子中抗病虫害的有84粒",
+    "C. $\\chi^2$的观测值约为13.428",
+    "D. 根据小概率值$\\alpha=0.001$的独立性检验，可以认为该新药有效"
+   ],
+   "paperId": "mock-xhs17-math-henan-yubei-g2-2024",
+   "province": "河南豫北",
+   "score": 6,
+   "source": "小红书17批河南豫北高二下数学第9题",
+   "stem": "某农科院研制出了一种防治玉米病虫害的新药。为了了解该药的防治效果，科研人员选用了100粒玉米种子（其中一部分用该药做了处理）进行试验，从中任选1粒，发现此粒种子抗病虫害的概率为0.8。未填写完整的$2\\times2$列联表如下：种子经过该药处理且抗病虫害60粒；种子未经过该药处理且不抗病虫害14粒；合计100粒，其余空格待填。附：$\\chi^2=\\dfrac{n(ad-bc)^2}{(a+b)(c+d)(a+c)(b+d)}$；小概率值$\\alpha$为0.1，0.01，0.005，0.001时临界值依次为2.706，6.635，7.879，10.828。则（　）。",
+   "subject": "数学",
+   "tags": [
+    "独立性检验",
+    "列联表"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "$c>0$，$f^\\prime(x)=\\dfrac{ax^2+bx+c}{x^4}$。$x=c$为极值点说明分子在$x=c$处变号，故方程$ax^2+bx+c=0$有异于$c$的另一实根，$\\Delta>0$，A正确；代入$x=c$得$ac^2+bc+c=0$，$ac+b=-1$，B正确。$a<0$时分子抛物线开口向下且在正半轴仅交于$x=c$，$x>c$时$f^\\prime(x)<0$，$f$递减，C错误。$a>0$且$ac>1$时由$b=-1-ac$分解分子为$a\\left(x-\\dfrac1a\\right)(x-c)$，且$0<\\dfrac1a<c$，$f^\\prime$在$\\left(\\dfrac1a,c\\right)$为负、$(c,+\\infty)$为正，$x=c$为极小值点，D正确。故选ABD。",
+   "answer": "ABD",
+   "checkpointTags": [
+    "极值的概念与求法",
+    "导数与单调性的关系",
+    "求函数的单调区间"
+   ],
+   "id": "mock-xhs17-math-henan-yubei-g2-2024-11",
+   "no": "11",
+   "options": [
+    "A. 方程$ax^2+bx+c=0$的判别式$\\Delta>0$",
+    "B. $ac+b=-1$",
+    "C. 若$a<0$，则$f(x)$在区间$(c,+\\infty)$上单调递增",
+    "D. 若$a>0$且$ac>1$，则$x=c$是$f(x)$的极小值点"
+   ],
+   "paperId": "mock-xhs17-math-henan-yubei-g2-2024",
+   "province": "河南豫北",
+   "score": 6,
+   "source": "小红书17批河南豫北高二下数学第11题",
+   "stem": "已知函数$f(x)=-\\dfrac{a}{x}-\\dfrac{b}{2x^2}-\\dfrac{c}{3x^3}$（$a\\ne0$）的定义域为$(0,+\\infty)$，且$x=c$是$f(x)$的一个极值点，则下列结论正确的是（　）。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "极值点",
+    "单调性"
+   ],
+   "type": "多选",
+   "year": 2024
+  },
+  {
+   "analysis": "$\\bar x=3$，$\\bar y=5$，回归直线过样本中心得$5=0.85\\times3+\\hat a$，$\\hat a=2.45$。$x=10$时$\\hat y=0.85\\times10+2.45=10.95$。",
+   "answer": "$10.95$",
+   "checkpointTags": [
+    "一元线性回归模型与经验回归方程",
+    "利用回归方程进行预测"
+   ],
+   "id": "mock-xhs17-math-henan-yubei-g2-2024-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs17-math-henan-yubei-g2-2024",
+   "province": "河南豫北",
+   "score": 5,
+   "source": "小红书17批河南豫北高二下数学第12题",
+   "stem": "已知变量$x$、$y$的统计数据如下：$x$依次为1，2，3，4，5，$y$依次为3，4.5，4.8，6.4，6.3。对表中数据作分析，发现$y$与$x$之间具有线性相关关系，利用最小二乘法，计算得到经验回归方程为$\\hat y=0.85x+\\hat a$，据此模型预测，当$x=10$时$\\hat y$的值为________。",
+   "subject": "数学",
+   "tags": [
+    "回归方程",
+    "预测"
+   ],
+   "type": "填空",
+   "year": 2024
+  },
+  {
+   "analysis": "（I）令$x=-2$，得$a_0-a_1+a_2-a_3+a_4-a_5=(-2)^5=-32$。（II）$(3x+4)^5=[3(x+1)+1]^5$，展开得$a_2=3^2\\mathrm C_5^2=90$，$a_3=3^3\\mathrm C_5^3=270$，$a_4=3^4\\mathrm C_5^4=405$，$a_5=3^5=243$，和为$90+270+405+243=1008$。",
+   "answer": "（I）$-32$。（II）$1008$。",
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "二项式系数的性质与最大值"
+   ],
+   "id": "mock-xhs17-math-henan-yubei-g2-2024-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs17-math-henan-yubei-g2-2024",
+   "province": "河南豫北",
+   "score": 13,
+   "source": "小红书17批河南豫北高二下数学第15题",
+   "stem": "已知$(3x+4)^5=a_0+a_1(x+1)+a_2(x+1)^2+\\cdots+a_5(x+1)^5$。（I）求$a_0-a_1+a_2-a_3+a_4-a_5$的值；（II）求$a_2+a_3+a_4+a_5$的值。",
+   "subject": "数学",
+   "tags": [
+    "二项展开",
+    "赋值法"
+   ],
+   "type": "解答",
+   "year": 2024
+  },
+  {
+   "analysis": "（I）$\\bar x=3$，$\\bar y=13$，$\\sum x_i^2=55$，$\\hat b=\\dfrac{227-5\\times3\\times13}{55-5\\times3^2}=3.2$，$\\hat a=13-3.2\\times3=3.4$，回归方程为$\\hat y=3.2x+3.4$。（II）设培养$n$天，$3.2n+3.4\\ge45$得$n\\ge13$，最短13天，比18天缩短5天。",
+   "answer": "（I）$\\hat y=3.2x+3.4$。（II）缩短5天。",
+   "checkpointTags": [
+    "最小二乘法与回归系数的求法",
+    "一元线性回归模型与经验回归方程",
+    "利用回归方程进行预测"
+   ],
+   "id": "mock-xhs17-math-henan-yubei-g2-2024-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs17-math-henan-yubei-g2-2024",
+   "province": "河南豫北",
+   "score": 15,
+   "source": "小红书17批河南豫北高二下数学第16题",
+   "stem": "某植物科学研究所的最新研究表明：某种乔木类植物在沙漠中很难生存，主要原因是沙漠水土流失严重，土壤中的养料和水分相对贫瘠且该乔木类植物根系不发达。实验组调配出含钙、钾两种促进植物根系生长的生长液，将该种乔木类植物的幼苗放置在合适的环境下且每天加入等量的生长液进行培养，并记录前5天该乔木类幼苗的高度$y$（cm）与天数$x$的数据：$x$依次为1，2，3，4，5，$y$依次为7，10，12，16，20。（I）若该实验小组通过作散点图发现$x$与$y$之间具有较强的线性相关关系，试用最小二乘法求出$y$关于$x$的经验回归方程$\\hat y=\\hat bx+\\hat a$；（II）一般认为当该乔木类幼苗高度不小于45 cm时即可移栽到自然条件下进行种植。若在不加生长液的条件下培养，该乔木类幼苗达到移栽标准的最短培养时间一般为18天，利用（I）中的回归方程预测加了生长液后最短培养时间比不加生长液时缩短了多少天。参考公式：$\\hat b=\\dfrac{\\sum_{i=1}^{n}x_iy_i-n\\bar x\\bar y}{\\sum_{i=1}^{n}x_i^2-n\\bar x^2}$，$\\hat a=\\bar y-\\hat b\\bar x$。参考数据：$\\sum_{i=1}^{5}x_iy_i=227$。",
+   "subject": "数学",
+   "tags": [
+    "回归方程",
+    "最小二乘法",
+    "预测"
+   ],
+   "type": "解答",
+   "year": 2024
+  },
+  {
+   "analysis": "（I）$a=2$时$f(x)=x(\\ln x)^2+x-x^2$，$f^\\prime(x)=(\\ln x+1)^2-2x$，$f(1)=0$，$f^\\prime(1)=-1$，切线为$y=-(x-1)$，即$x+y-1=0$。（II）$f^\\prime(x)=(\\ln x+1)^2-ax$。$f$在$[1,+\\infty)$递减需$a\\ge\\dfrac{(\\ln x+1)^2}{x}$恒成立。设$h(x)=\\dfrac{(\\ln x+1)^2}{x}$，$h^\\prime(x)=\\dfrac{1-(\\ln x)^2}{x^2}$，$h$在$[1,\\mathrm e)$递增、$(\\mathrm e,+\\infty)$递减，最大值$h(\\mathrm e)=\\dfrac4{\\mathrm e}$，故$a\\ge\\dfrac4{\\mathrm e}$。",
+   "answer": "（I）$x+y-1=0$。（II）$\\left[\\dfrac4{\\mathrm e},+\\infty\\right)$。",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "切线问题（在点处、过点、公切线）",
+    "导数与单调性的关系",
+    "求函数的单调区间",
+    "恒成立与能成立问题的导数处理初步",
+    "构造函数证明不等式"
+   ],
+   "id": "mock-xhs17-math-henan-yubei-g2-2024-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs17-math-henan-yubei-g2-2024",
+   "province": "河南豫北",
+   "score": 15,
+   "source": "小红书17批河南豫北高二下数学第17题",
+   "stem": "已知函数$f(x)=x[1+(\\ln x)^2]-\\dfrac{ax^2}{2}$，$a\\in\\mathbf R$。（I）若$a=2$，求$f(x)$的图象在点$(1,f(1))$处的切线方程；（II）若$f(x)$在$[1,+\\infty)$上单调递减，求$a$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "切线",
+    "单调性",
+    "恒成立"
+   ],
+   "type": "解答",
+   "year": 2024
+  },
+  {
+   "analysis": "（I）$f^\\prime(x)=\\dfrac{a}{x+1}-\\dfrac13x^2\\ge0$于$(-1,0)$恒成立，即$a\\ge\\dfrac13x^3+\\dfrac13x^2$。设$g(x)=\\dfrac13x^3+\\dfrac13x^2$，$g^\\prime(x)=x^2+\\dfrac23x$，$g$在$\\left(-1,-\\dfrac23\\right)$递增、$\\left(-\\dfrac23,0\\right)$递减，最大值$g\\left(-\\dfrac23\\right)=\\dfrac{4}{81}$，故$a\\ge\\dfrac{4}{81}$。（II）$h(x)=a\\sin x\\ln(x+1)$。$x\\in\\left[0,\\dfrac{\\pi}{2}\\right]$时$h^\\prime(x)=a\\left[\\dfrac{\\sin x}{x+1}+\\cos x\\ln(x+1)\\right]\\ge0$，$h$递增，最大值$h\\left(\\dfrac{\\pi}{2}\\right)=a\\ln\\left(1+\\dfrac{\\pi}{2}\\right)$，故$a=1$。令$m(x)=\\sin x\\ln(x+1)-\\dfrac12$。$m$在$\\left[0,\\dfrac{\\pi}{2}\\right]$递增，$m(0)=-\\dfrac12<0$，$m\\left(\\dfrac{\\pi}{2}\\right)\\approx0.444>0$，恰有一个零点。$x\\in\\left[\\dfrac{\\pi}{2},\\pi\\right]$时$m^\\prime(x)=\\dfrac{\\sin x}{x+1}+\\cos x\\ln(x+1)$，其导数$\\dfrac{2(x+1)\\cos x-[1+(x+1)^2\\ln(x+1)]\\sin x}{(x+1)^2}\\le0$，故$m^\\prime$递减；$m^\\prime\\left(\\dfrac{\\pi}{2}\\right)>0$，$m^\\prime(\\pi)=-\\ln(\\pi+1)<0$，$m^\\prime$恰有一个零点$x_0$，$m$先增后减，$m\\left(\\dfrac{\\pi}{2}\\right)>0$，$m(\\pi)=-\\dfrac12<0$，故在$(x_0,\\pi]$恰有一个零点。综上方程恰有两个不相等的实数根。",
+   "answer": "（I）$\\left[\\dfrac{4}{81},+\\infty\\right)$。（II）见解析。",
+   "checkpointTags": [
+    "导数与单调性的关系",
+    "求函数的单调区间",
+    "利用导数研究函数的零点与方程的根",
+    "零点存在定理",
+    "恒成立与能成立问题的导数处理初步",
+    "构造函数证明不等式"
+   ],
+   "id": "mock-xhs17-math-henan-yubei-g2-2024-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs17-math-henan-yubei-g2-2024",
+   "province": "河南豫北",
+   "score": 17,
+   "source": "小红书17批河南豫北高二下数学第19题",
+   "stem": "已知函数$f(x)=a\\ln(x+1)-\\dfrac19x^3$（$a\\in\\mathbf R$）。（I）若$f(x)$在区间$(-1,0)$上单调递增，求$a$的取值范围；（II）若$a>0$，函数$h(x)=\\left[f(x)+\\dfrac19x^3\\right]\\sin x$，且$h(x)$在$\\left[0,\\dfrac{\\pi}{2}\\right]$上的最大值为$\\ln\\left(1+\\dfrac{\\pi}{2}\\right)$，证明：方程$h(x)=\\dfrac12$在$[0,\\pi]$上恰有两个不相等的实数根。参考数据：$\\ln\\left(1+\\dfrac{\\pi}{2}\\right)\\approx0.944$。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "单调性",
+    "零点",
+    "恒成立"
+   ],
+   "type": "解答",
+   "year": 2024
+  }
+ ]
+}
