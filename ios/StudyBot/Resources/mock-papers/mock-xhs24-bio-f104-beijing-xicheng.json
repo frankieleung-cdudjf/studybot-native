@@ -1,0 +1,623 @@
+{
+ "paper": {
+  "duration": 90,
+  "id": "mock-xhs24-bio-f104-beijing-xicheng",
+  "province": "北京",
+  "subject": "生物",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "水进出细胞除自由扩散外还可经水通道蛋白协助扩散，B 错误。其余各项均正确。与原答案 B 一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "细胞中的水（自由水与结合水）",
+    "水通道蛋白与转运蛋白",
+    "自由扩散与协助扩散"
+   ],
+   "id": "mock-xhs24-bio-f104-beijing-xicheng-q01",
+   "no": "1",
+   "options": [
+    "A. 水参与光合作用和有氧呼吸",
+    "B. 水只能通过自由扩散进出细胞",
+    "C. 抗利尿激素促进肾小管重吸收水",
+    "D. 水可影响种群的数量变化和分布"
+   ],
+   "paperId": "mock-xhs24-bio-f104-beijing-xicheng",
+   "province": "北京",
+   "score": 2,
+   "source": "小红书24批 f104（独立求解后与原答案及评分参考对照一致）",
+   "stem": "下列有关水的叙述错误的是",
+   "subject": "生物",
+   "tags": [
+    "水",
+    "跨膜运输"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "该植物夜间气孔开放吸收 CO₂ 并暂时储存，白天气孔关闭减少水分散失，利用储存的 CO₂ 进行光合作用，属于适应干旱环境的景天酸代谢方式，A 合理。暗反应需要 CO₂，白天仍进行细胞呼吸。与原答案 A 一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "暗反应阶段（卡尔文循环）",
+    "光合作用原理在农业生产中的应用",
+    "总光合速率与净光合速率"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\" width=\"640\" height=\"360\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">CO₂ 吸收量与气孔导度日变化（重绘）</text><line x1=\"70\" y1=\"300\" x2=\"600\" y2=\"300\" stroke=\"black\"/><line x1=\"70\" y1=\"300\" x2=\"70\" y2=\"50\" stroke=\"black\"/><text x=\"335\" y=\"335\" text-anchor=\"middle\" font-size=\"15\">时间（h）</text><text x=\"18\" y=\"180\" font-size=\"15\" transform=\"rotate(-90 18 180)\" text-anchor=\"middle\">相对变化趋势</text><text x=\"70.0\" y=\"318\" text-anchor=\"middle\" font-size=\"12\">0</text><text x=\"62\" y=\"304.0\" text-anchor=\"end\" font-size=\"12\">0</text><line x1=\"70\" y1=\"300.0\" x2=\"600\" y2=\"300.0\" stroke=\"#ddd\"/><text x=\"202.5\" y=\"318\" text-anchor=\"middle\" font-size=\"12\">6</text><text x=\"62\" y=\"241.5\" text-anchor=\"end\" font-size=\"12\">3</text><line x1=\"70\" y1=\"237.5\" x2=\"600\" y2=\"237.5\" stroke=\"#ddd\"/><text x=\"335.0\" y=\"318\" text-anchor=\"middle\" font-size=\"12\">12</text><text x=\"62\" y=\"179.0\" text-anchor=\"end\" font-size=\"12\">6</text><line x1=\"70\" y1=\"175.0\" x2=\"600\" y2=\"175.0\" stroke=\"#ddd\"/><text x=\"467.5\" y=\"318\" text-anchor=\"middle\" font-size=\"12\">18</text><text x=\"62\" y=\"116.5\" text-anchor=\"end\" font-size=\"12\">9</text><line x1=\"70\" y1=\"112.5\" x2=\"600\" y2=\"112.5\" stroke=\"#ddd\"/><text x=\"600.0\" y=\"318\" text-anchor=\"middle\" font-size=\"12\">24</text><text x=\"62\" y=\"54.0\" text-anchor=\"end\" font-size=\"12\">12</text><line x1=\"70\" y1=\"50.0\" x2=\"600\" y2=\"50.0\" stroke=\"#ddd\"/><polyline points=\"70.0,91.7 136.2,133.3 202.5,300.0 335.0,300.0 467.5,300.0 533.8,91.7 600.0,70.8\" fill=\"none\" stroke=\"#222222\" stroke-width=\"2.5\" stroke-dasharray=\"\"/><text x=\"420\" y=\"66\" font-size=\"14\" fill=\"#222222\">CO₂吸收量</text><polyline points=\"70.0,112.5 136.2,133.3 202.5,300.0 335.0,300.0 467.5,300.0 533.8,112.5 600.0,112.5\" fill=\"none\" stroke=\"#666666\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"420\" y=\"88\" font-size=\"14\" fill=\"#666666\">气孔导度（缩放）</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\" width=\"640\" height=\"360\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">CO₂ 吸收量与气孔导度日变化（重绘）</text><line x1=\"70\" y1=\"300\" x2=\"600\" y2=\"300\" stroke=\"black\"/><line x1=\"70\" y1=\"300\" x2=\"70\" y2=\"50\" stroke=\"black\"/><text x=\"335\" y=\"335\" text-anchor=\"middle\" font-size=\"15\">时间（h）</text><text x=\"18\" y=\"180\" font-size=\"15\" transform=\"rotate(-90 18 180)\" text-anchor=\"middle\">相对变化趋势</text><text x=\"70.0\" y=\"318\" text-anchor=\"middle\" font-size=\"12\">0</text><text x=\"62\" y=\"304.0\" text-anchor=\"end\" font-size=\"12\">0</text><line x1=\"70\" y1=\"300.0\" x2=\"600\" y2=\"300.0\" stroke=\"#ddd\"/><text x=\"202.5\" y=\"318\" text-anchor=\"middle\" font-size=\"12\">6</text><text x=\"62\" y=\"241.5\" text-anchor=\"end\" font-size=\"12\">3</text><line x1=\"70\" y1=\"237.5\" x2=\"600\" y2=\"237.5\" stroke=\"#ddd\"/><text x=\"335.0\" y=\"318\" text-anchor=\"middle\" font-size=\"12\">12</text><text x=\"62\" y=\"179.0\" text-anchor=\"end\" font-size=\"12\">6</text><line x1=\"70\" y1=\"175.0\" x2=\"600\" y2=\"175.0\" stroke=\"#ddd\"/><text x=\"467.5\" y=\"318\" text-anchor=\"middle\" font-size=\"12\">18</text><text x=\"62\" y=\"116.5\" text-anchor=\"end\" font-size=\"12\">9</text><line x1=\"70\" y1=\"112.5\" x2=\"600\" y2=\"112.5\" stroke=\"#ddd\"/><text x=\"600.0\" y=\"318\" text-anchor=\"middle\" font-size=\"12\">24</text><text x=\"62\" y=\"54.0\" text-anchor=\"end\" font-size=\"12\">12</text><line x1=\"70\" y1=\"50.0\" x2=\"600\" y2=\"50.0\" stroke=\"#ddd\"/><polyline points=\"70.0,91.7 136.2,133.3 202.5,300.0 335.0,300.0 467.5,300.0 533.8,91.7 600.0,70.8\" fill=\"none\" stroke=\"#222222\" stroke-width=\"2.5\" stroke-dasharray=\"\"/><text x=\"420\" y=\"66\" font-size=\"14\" fill=\"#222222\">CO₂吸收量</text><polyline points=\"70.0,112.5 136.2,133.3 202.5,300.0 335.0,300.0 467.5,300.0 533.8,112.5 600.0,112.5\" fill=\"none\" stroke=\"#666666\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"420\" y=\"88\" font-size=\"14\" fill=\"#666666\">气孔导度（缩放）</text></svg>",
+   "id": "mock-xhs24-bio-f104-beijing-xicheng-q02",
+   "no": "2",
+   "options": [
+    "A. 空气中的 CO₂ 在夜晚被吸收并以某种形式暂时储存",
+    "B. 白天气孔关闭，暗反应过程不需要 CO₂",
+    "C. 白天气孔关闭，不进行细胞呼吸",
+    "D. 该植物不适应干旱环境"
+   ],
+   "paperId": "mock-xhs24-bio-f104-beijing-xicheng",
+   "province": "北京",
+   "score": 2,
+   "source": "小红书24批 f104（独立求解后与原答案及评分参考对照一致）",
+   "stem": "实验室中检测某陆生植物 CO₂ 吸收量和气孔导度在一天内的变化，结果如图。图示转述：0～6 h 和 18～24 h 为黑暗，6～18 h 为照光；黑暗时 CO₂ 吸收量较高（约 10 μmol·m⁻²·s⁻¹ 后降至约 0，夜间再升至约 11 μmol·m⁻²·s⁻¹），照光时 CO₂ 吸收量接近 0；气孔导度黑暗时较高（约 90 mmol·m⁻²·s⁻¹），照光时接近 0。对该植物的推测合理的是",
+   "subject": "生物",
+   "tags": [
+    "景天酸代谢",
+    "气孔导度"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "有丝分裂后期着丝粒分裂，染色体数目加倍为 96 条，染色单体消失；体细胞含 4 个染色体组，后期含 8 个染色体组，C 正确。同源染色体分离与非同源染色体自由组合发生在减数分裂。与原答案 C 一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "染色体组的概念与判断",
+    "有丝分裂的过程（各时期特点）",
+    "二倍体、多倍体与单倍体"
+   ],
+   "id": "mock-xhs24-bio-f104-beijing-xicheng-q03",
+   "no": "3",
+   "options": [
+    "A. 配对的同源染色体彼此分离",
+    "B. 非同源染色体自由组合",
+    "C. 有 8 个染色体组",
+    "D. 有 96 条染色单体"
+   ],
+   "paperId": "mock-xhs24-bio-f104-beijing-xicheng",
+   "province": "北京",
+   "score": 2,
+   "source": "小红书24批 f104（独立求解后与原答案及评分参考对照一致）",
+   "stem": "四倍体水稻（4n＝48）有丝分裂后期细胞中",
+   "subject": "生物",
+   "tags": [
+    "四倍体",
+    "有丝分裂后期"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "细胞学说建立运用的是不完全归纳法，B 错误。其余各项均正确。与原答案 B 一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "细胞学说的建立过程与意义",
+    "测交实验与假说—演绎法",
+    "噬菌体侵染细菌的实验",
+    "DNA 半保留复制的实验证据"
+   ],
+   "id": "mock-xhs24-bio-f104-beijing-xicheng-q04",
+   "no": "4",
+   "options": [
+    "A. 孟德尔揭示分离定律，运用了假说—演绎法",
+    "B. 施莱登和施旺建立细胞学说，运用了完全归纳法",
+    "C. 赫尔希和蔡斯的噬菌体侵染细菌实验，运用了放射性同位素标记技术",
+    "D. 梅塞尔森和斯塔尔探究 DNA 复制方式的实验，利用离心来区分不同密度 DNA"
+   ],
+   "paperId": "mock-xhs24-bio-f104-beijing-xicheng",
+   "province": "北京",
+   "score": 2,
+   "source": "小红书24批 f104（独立求解后与原答案及评分参考对照一致）",
+   "stem": "下列关于科学方法的叙述错误的是",
+   "subject": "生物",
+   "tags": [
+    "科学方法",
+    "细胞学说"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "母亲为平衡易位携带者，减数分裂可产生染色体组成正常的配子，这对夫妇可以再生染色体完全正常的孩子，C 错误。与原答案 C 一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "染色体结构变异的类型",
+    "染色体异常遗传病（21 三体综合征等）",
+    "遗传病的监测和预防"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 128\" width=\"700\" height=\"128\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"350\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">患儿 4 号染色体（重绘）</text><text x=\"30\" y=\"64\" font-size=\"16\">一条 4 号染色体正常</text><text x=\"30\" y=\"98\" font-size=\"16\">另一条 4 号染色体短臂缺失并接有 8 号染色体片段</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 128\" width=\"700\" height=\"128\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"350\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">患儿 4 号染色体（重绘）</text><text x=\"30\" y=\"64\" font-size=\"16\">一条 4 号染色体正常</text><text x=\"30\" y=\"98\" font-size=\"16\">另一条 4 号染色体短臂缺失并接有 8 号染色体片段</text></svg>",
+   "id": "mock-xhs24-bio-f104-beijing-xicheng-q05",
+   "no": "5",
+   "options": [
+    "A. WHS 的症状是 4 号染色体基因数量减少所致",
+    "B. 母亲染色体异常可能是通过家族遗传获得",
+    "C. 这对夫妇无法再生染色体完全正常的孩子",
+    "D. 上述检测需用到动物细胞培养和显微观察技术"
+   ],
+   "paperId": "mock-xhs24-bio-f104-beijing-xicheng",
+   "province": "北京",
+   "score": 2,
+   "source": "小红书24批 f104（独立求解后与原答案及评分参考对照一致）",
+   "stem": "Wolf-Hirschhorn 综合征（WHS）是由于 4 号染色体短臂缺失造成的。某该病患儿经检测发现 4 号染色体异常（如图），其他染色体正常。其父母无此疾病，父亲染色体正常，母亲存在 8 号与 4 号染色体相互移接现象。图示转述：患儿两条 4 号染色体中一条正常，另一条短臂缺失并接有 8 号染色体片段。下列说法错误的是",
+   "subject": "生物",
+   "tags": [
+    "染色体易位",
+    "遗传病"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "途径②中 miRNA 促使目标 mRNA 降解，属于转录后调控，不是抑制转录，C 错误。与原答案 C 一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "翻译的过程",
+    "基因的选择性表达",
+    "转录的过程"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 220\" width=\"760\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"380\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">miRNA 调控（重绘）</text><rect x=\"20\" y=\"90\" width=\"162\" height=\"76\" rx=\"8\" fill=\"#eef4ff\" stroke=\"#333\"/><text x=\"101\" y=\"118\" text-anchor=\"middle\" font-size=\"14\">miRNA基因</text><text x=\"194\" y=\"132\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"206\" y=\"90\" width=\"162\" height=\"76\" rx=\"8\" fill=\"#eef4ff\" stroke=\"#333\"/><text x=\"287\" y=\"118\" text-anchor=\"middle\" font-size=\"14\">miRNA</text><text x=\"380\" y=\"132\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"392\" y=\"90\" width=\"162\" height=\"76\" rx=\"8\" fill=\"#eef4ff\" stroke=\"#333\"/><text x=\"473\" y=\"118\" text-anchor=\"middle\" font-size=\"14\">途径①抑制翻译</text><text x=\"566\" y=\"132\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"578\" y=\"90\" width=\"162\" height=\"76\" rx=\"8\" fill=\"#eef4ff\" stroke=\"#333\"/><text x=\"659\" y=\"118\" text-anchor=\"middle\" font-size=\"14\">途径②mRNA</text><text x=\"659\" y=\"138\" text-anchor=\"middle\" font-size=\"14\">降解</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 220\" width=\"760\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"380\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">miRNA 调控（重绘）</text><rect x=\"20\" y=\"90\" width=\"162\" height=\"76\" rx=\"8\" fill=\"#eef4ff\" stroke=\"#333\"/><text x=\"101\" y=\"118\" text-anchor=\"middle\" font-size=\"14\">miRNA基因</text><text x=\"194\" y=\"132\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"206\" y=\"90\" width=\"162\" height=\"76\" rx=\"8\" fill=\"#eef4ff\" stroke=\"#333\"/><text x=\"287\" y=\"118\" text-anchor=\"middle\" font-size=\"14\">miRNA</text><text x=\"380\" y=\"132\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"392\" y=\"90\" width=\"162\" height=\"76\" rx=\"8\" fill=\"#eef4ff\" stroke=\"#333\"/><text x=\"473\" y=\"118\" text-anchor=\"middle\" font-size=\"14\">途径①抑制翻译</text><text x=\"566\" y=\"132\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"578\" y=\"90\" width=\"162\" height=\"76\" rx=\"8\" fill=\"#eef4ff\" stroke=\"#333\"/><text x=\"659\" y=\"118\" text-anchor=\"middle\" font-size=\"14\">途径②mRNA</text><text x=\"659\" y=\"138\" text-anchor=\"middle\" font-size=\"14\">降解</text></svg>",
+   "id": "mock-xhs24-bio-f104-beijing-xicheng-q06",
+   "no": "6",
+   "options": [
+    "A. miRNA 通过碱基互补配对来识别目标 mRNA",
+    "B. 途径①中 miRNA 通过抑制翻译来抑制目标基因表达",
+    "C. 途径②中 miRNA 抑制目标基因的转录",
+    "D. miRNA 可能作为治疗疾病的药物的靶点"
+   ],
+   "paperId": "mock-xhs24-bio-f104-beijing-xicheng",
+   "province": "北京",
+   "score": 2,
+   "source": "小红书24批 f104（独立求解后与原答案及评分参考对照一致）",
+   "stem": "miRNA 是一种非编码单链 RNA，参与基因表达调控（如图），在细胞分化、个体发育及疾病发生发展中发挥巨大作用。图示转述：miRNA 基因转录产生 miRNA；途径①中 miRNA 与 mRNA 结合并抑制核糖体翻译；途径②中 miRNA 与 mRNA 结合导致 mRNA 降解。相关叙述错误的是",
+   "subject": "生物",
+   "tags": [
+    "miRNA",
+    "基因表达调控"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "种群Ⅱ幼年死亡率高，存活至老年的个体少，老年个体占比不高，D 错误。低密度种群Ⅰ早期死亡率较低、长寿机会更大，高密度加剧种内竞争。与原答案 D 一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "种群数量特征之间的关系",
+    "年龄结构和性别比例",
+    "生物因素对种群数量的影响"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\" width=\"640\" height=\"360\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">黑尾鹿存活曲线（重绘，对数纵轴示意）</text><line x1=\"70\" y1=\"300\" x2=\"600\" y2=\"300\" stroke=\"black\"/><line x1=\"70\" y1=\"300\" x2=\"70\" y2=\"50\" stroke=\"black\"/><text x=\"335\" y=\"335\" text-anchor=\"middle\" font-size=\"15\">年龄（年）</text><text x=\"18\" y=\"180\" font-size=\"15\" transform=\"rotate(-90 18 180)\" text-anchor=\"middle\">存活数（对数值示意）</text><text x=\"70.0\" y=\"318\" text-anchor=\"middle\" font-size=\"12\">0</text><text x=\"62\" y=\"304.0\" text-anchor=\"end\" font-size=\"12\">0</text><line x1=\"70\" y1=\"300.0\" x2=\"600\" y2=\"300.0\" stroke=\"#ddd\"/><text x=\"202.5\" y=\"318\" text-anchor=\"middle\" font-size=\"12\">2.5</text><text x=\"62\" y=\"241.5\" text-anchor=\"end\" font-size=\"12\">250</text><line x1=\"70\" y1=\"237.5\" x2=\"600\" y2=\"237.5\" stroke=\"#ddd\"/><text x=\"335.0\" y=\"318\" text-anchor=\"middle\" font-size=\"12\">5</text><text x=\"62\" y=\"179.0\" text-anchor=\"end\" font-size=\"12\">500</text><line x1=\"70\" y1=\"175.0\" x2=\"600\" y2=\"175.0\" stroke=\"#ddd\"/><text x=\"467.5\" y=\"318\" text-anchor=\"middle\" font-size=\"12\">7.5</text><text x=\"62\" y=\"116.5\" text-anchor=\"end\" font-size=\"12\">750</text><line x1=\"70\" y1=\"112.5\" x2=\"600\" y2=\"112.5\" stroke=\"#ddd\"/><text x=\"600.0\" y=\"318\" text-anchor=\"middle\" font-size=\"12\">10</text><text x=\"62\" y=\"54.0\" text-anchor=\"end\" font-size=\"12\">1000</text><line x1=\"70\" y1=\"50.0\" x2=\"600\" y2=\"50.0\" stroke=\"#ddd\"/><polyline points=\"70.0,50.0 123.0,175.0 229.0,225.0 335.0,255.0 441.0,277.5 547.0,293.8 600.0,299.2\" fill=\"none\" stroke=\"#222222\" stroke-width=\"2.5\" stroke-dasharray=\"\"/><text x=\"420\" y=\"66\" font-size=\"14\" fill=\"#222222\">种群Ⅰ低密度</text><polyline points=\"70.0,50.0 123.0,235.0 229.0,277.5 335.0,291.2 441.0,297.0 547.0,299.0 600.0,299.5\" fill=\"none\" stroke=\"#666666\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"420\" y=\"88\" font-size=\"14\" fill=\"#666666\">种群Ⅱ高密度</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 360\" width=\"640\" height=\"360\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">黑尾鹿存活曲线（重绘，对数纵轴示意）</text><line x1=\"70\" y1=\"300\" x2=\"600\" y2=\"300\" stroke=\"black\"/><line x1=\"70\" y1=\"300\" x2=\"70\" y2=\"50\" stroke=\"black\"/><text x=\"335\" y=\"335\" text-anchor=\"middle\" font-size=\"15\">年龄（年）</text><text x=\"18\" y=\"180\" font-size=\"15\" transform=\"rotate(-90 18 180)\" text-anchor=\"middle\">存活数（对数值示意）</text><text x=\"70.0\" y=\"318\" text-anchor=\"middle\" font-size=\"12\">0</text><text x=\"62\" y=\"304.0\" text-anchor=\"end\" font-size=\"12\">0</text><line x1=\"70\" y1=\"300.0\" x2=\"600\" y2=\"300.0\" stroke=\"#ddd\"/><text x=\"202.5\" y=\"318\" text-anchor=\"middle\" font-size=\"12\">2.5</text><text x=\"62\" y=\"241.5\" text-anchor=\"end\" font-size=\"12\">250</text><line x1=\"70\" y1=\"237.5\" x2=\"600\" y2=\"237.5\" stroke=\"#ddd\"/><text x=\"335.0\" y=\"318\" text-anchor=\"middle\" font-size=\"12\">5</text><text x=\"62\" y=\"179.0\" text-anchor=\"end\" font-size=\"12\">500</text><line x1=\"70\" y1=\"175.0\" x2=\"600\" y2=\"175.0\" stroke=\"#ddd\"/><text x=\"467.5\" y=\"318\" text-anchor=\"middle\" font-size=\"12\">7.5</text><text x=\"62\" y=\"116.5\" text-anchor=\"end\" font-size=\"12\">750</text><line x1=\"70\" y1=\"112.5\" x2=\"600\" y2=\"112.5\" stroke=\"#ddd\"/><text x=\"600.0\" y=\"318\" text-anchor=\"middle\" font-size=\"12\">10</text><text x=\"62\" y=\"54.0\" text-anchor=\"end\" font-size=\"12\">1000</text><line x1=\"70\" y1=\"50.0\" x2=\"600\" y2=\"50.0\" stroke=\"#ddd\"/><polyline points=\"70.0,50.0 123.0,175.0 229.0,225.0 335.0,255.0 441.0,277.5 547.0,293.8 600.0,299.2\" fill=\"none\" stroke=\"#222222\" stroke-width=\"2.5\" stroke-dasharray=\"\"/><text x=\"420\" y=\"66\" font-size=\"14\" fill=\"#222222\">种群Ⅰ低密度</text><polyline points=\"70.0,50.0 123.0,235.0 229.0,277.5 335.0,291.2 441.0,297.0 547.0,299.0 600.0,299.5\" fill=\"none\" stroke=\"#666666\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/><text x=\"420\" y=\"88\" font-size=\"14\" fill=\"#666666\">种群Ⅱ高密度</text></svg>",
+   "id": "mock-xhs24-bio-f104-beijing-xicheng-q07",
+   "no": "7",
+   "options": [
+    "A. 0～1 年龄段的死亡率种群Ⅰ低于种群Ⅱ",
+    "B. 种群Ⅰ中的个体寿命长的机会更大",
+    "C. 高密度可加剧种内竞争使死亡率增加",
+    "D. 种群Ⅱ中幼年个体占比很低而老年个体占比很高"
+   ],
+   "paperId": "mock-xhs24-bio-f104-beijing-xicheng",
+   "province": "北京",
+   "score": 2,
+   "source": "小红书24批 f104（独立求解后与原答案及评分参考对照一致）",
+   "stem": "存活曲线描述了一组大约同时出生的个体的存活过程。下图为两个稳定型黑尾鹿种群的存活曲线。图示转述：横轴为年龄（0～10 年），纵轴为存活数（对数值）；种群Ⅰ为低密度，存活曲线始终高于种群Ⅱ；种群Ⅱ为高密度，幼年期存活数下降较快。相关叙述错误的是",
+   "subject": "生物",
+   "tags": [
+    "存活曲线",
+    "种群密度"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "顶极阶段生态系统结构复杂、稳定性较高，不会急剧下降，D 错误。与原答案 D 一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "演替的过程与实例分析",
+    "演替的方向与顶极群落",
+    "抵抗力稳定性与恢复力稳定性"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 380\" width=\"680\" height=\"380\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"340\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">林下植物物种数量（重绘）</text><line x1=\"70\" y1=\"320\" x2=\"640\" y2=\"320\" stroke=\"black\"/><line x1=\"70\" y1=\"320\" x2=\"70\" y2=\"60\" stroke=\"black\"/><text x=\"20\" y=\"190\" font-size=\"14\" transform=\"rotate(-90 20 190)\" text-anchor=\"middle\">物种数量（个）</text><rect x=\"88.0\" y=\"125.0\" width=\"33\" height=\"195.0\" fill=\"#ffffff\" stroke=\"black\"/><text x=\"106.0\" y=\"121.0\" text-anchor=\"middle\" font-size=\"11\">24</text><rect x=\"124.0\" y=\"149.375\" width=\"33\" height=\"170.625\" fill=\"#8a8a8a\" stroke=\"black\"/><text x=\"142.0\" y=\"145.375\" text-anchor=\"middle\" font-size=\"11\">21</text><rect x=\"160.0\" y=\"84.375\" width=\"33\" height=\"235.625\" fill=\"#222222\" stroke=\"black\"/><text x=\"178.0\" y=\"80.375\" text-anchor=\"middle\" font-size=\"11\">29</text><rect x=\"196.0\" y=\"125.0\" width=\"33\" height=\"195.0\" fill=\"#bbbbbb\" stroke=\"black\"/><text x=\"214.0\" y=\"121.0\" text-anchor=\"middle\" font-size=\"11\">24</text><text x=\"210.0\" y=\"342\" text-anchor=\"middle\" font-size=\"14\">草本</text><rect x=\"368.0\" y=\"238.75\" width=\"33\" height=\"81.25\" fill=\"#ffffff\" stroke=\"black\"/><text x=\"386.0\" y=\"234.75\" text-anchor=\"middle\" font-size=\"11\">10</text><rect x=\"404.0\" y=\"198.125\" width=\"33\" height=\"121.875\" fill=\"#8a8a8a\" stroke=\"black\"/><text x=\"422.0\" y=\"194.125\" text-anchor=\"middle\" font-size=\"11\">15</text><rect x=\"440.0\" y=\"198.125\" width=\"33\" height=\"121.875\" fill=\"#222222\" stroke=\"black\"/><text x=\"458.0\" y=\"194.125\" text-anchor=\"middle\" font-size=\"11\">15</text><rect x=\"476.0\" y=\"222.5\" width=\"33\" height=\"97.5\" fill=\"#bbbbbb\" stroke=\"black\"/><text x=\"494.0\" y=\"218.5\" text-anchor=\"middle\" font-size=\"11\">12</text><text x=\"490.0\" y=\"342\" text-anchor=\"middle\" font-size=\"14\">灌木</text><rect x=\"100\" y=\"34\" width=\"16\" height=\"12\" fill=\"#ffffff\" stroke=\"black\"/><text x=\"120\" y=\"45\" font-size=\"12\">先锋</text><rect x=\"240\" y=\"34\" width=\"16\" height=\"12\" fill=\"#8a8a8a\" stroke=\"black\"/><text x=\"260\" y=\"45\" font-size=\"12\">中期</text><rect x=\"380\" y=\"34\" width=\"16\" height=\"12\" fill=\"#222222\" stroke=\"black\"/><text x=\"400\" y=\"45\" font-size=\"12\">稳定</text><rect x=\"520\" y=\"34\" width=\"16\" height=\"12\" fill=\"#bbbbbb\" stroke=\"black\"/><text x=\"540\" y=\"45\" font-size=\"12\">顶极</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 380\" width=\"680\" height=\"380\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"340\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">林下植物物种数量（重绘）</text><line x1=\"70\" y1=\"320\" x2=\"640\" y2=\"320\" stroke=\"black\"/><line x1=\"70\" y1=\"320\" x2=\"70\" y2=\"60\" stroke=\"black\"/><text x=\"20\" y=\"190\" font-size=\"14\" transform=\"rotate(-90 20 190)\" text-anchor=\"middle\">物种数量（个）</text><rect x=\"88.0\" y=\"125.0\" width=\"33\" height=\"195.0\" fill=\"#ffffff\" stroke=\"black\"/><text x=\"106.0\" y=\"121.0\" text-anchor=\"middle\" font-size=\"11\">24</text><rect x=\"124.0\" y=\"149.375\" width=\"33\" height=\"170.625\" fill=\"#8a8a8a\" stroke=\"black\"/><text x=\"142.0\" y=\"145.375\" text-anchor=\"middle\" font-size=\"11\">21</text><rect x=\"160.0\" y=\"84.375\" width=\"33\" height=\"235.625\" fill=\"#222222\" stroke=\"black\"/><text x=\"178.0\" y=\"80.375\" text-anchor=\"middle\" font-size=\"11\">29</text><rect x=\"196.0\" y=\"125.0\" width=\"33\" height=\"195.0\" fill=\"#bbbbbb\" stroke=\"black\"/><text x=\"214.0\" y=\"121.0\" text-anchor=\"middle\" font-size=\"11\">24</text><text x=\"210.0\" y=\"342\" text-anchor=\"middle\" font-size=\"14\">草本</text><rect x=\"368.0\" y=\"238.75\" width=\"33\" height=\"81.25\" fill=\"#ffffff\" stroke=\"black\"/><text x=\"386.0\" y=\"234.75\" text-anchor=\"middle\" font-size=\"11\">10</text><rect x=\"404.0\" y=\"198.125\" width=\"33\" height=\"121.875\" fill=\"#8a8a8a\" stroke=\"black\"/><text x=\"422.0\" y=\"194.125\" text-anchor=\"middle\" font-size=\"11\">15</text><rect x=\"440.0\" y=\"198.125\" width=\"33\" height=\"121.875\" fill=\"#222222\" stroke=\"black\"/><text x=\"458.0\" y=\"194.125\" text-anchor=\"middle\" font-size=\"11\">15</text><rect x=\"476.0\" y=\"222.5\" width=\"33\" height=\"97.5\" fill=\"#bbbbbb\" stroke=\"black\"/><text x=\"494.0\" y=\"218.5\" text-anchor=\"middle\" font-size=\"11\">12</text><text x=\"490.0\" y=\"342\" text-anchor=\"middle\" font-size=\"14\">灌木</text><rect x=\"100\" y=\"34\" width=\"16\" height=\"12\" fill=\"#ffffff\" stroke=\"black\"/><text x=\"120\" y=\"45\" font-size=\"12\">先锋</text><rect x=\"240\" y=\"34\" width=\"16\" height=\"12\" fill=\"#8a8a8a\" stroke=\"black\"/><text x=\"260\" y=\"45\" font-size=\"12\">中期</text><rect x=\"380\" y=\"34\" width=\"16\" height=\"12\" fill=\"#222222\" stroke=\"black\"/><text x=\"400\" y=\"45\" font-size=\"12\">稳定</text><rect x=\"520\" y=\"34\" width=\"16\" height=\"12\" fill=\"#bbbbbb\" stroke=\"black\"/><text x=\"540\" y=\"45\" font-size=\"12\">顶极</text></svg>",
+   "id": "mock-xhs24-bio-f104-beijing-xicheng-q08",
+   "no": "8",
+   "options": [
+    "A. 草本植物的物种丰富度在稳定阶段达到最大",
+    "B. 顶极阶段草本和灌木种类下降可能与光照有关",
+    "C. 随着演替的进行，土壤和光能得到更充分利用",
+    "D. 顶极阶段该生态系统的稳定性急剧下降"
+   ],
+   "paperId": "mock-xhs24-bio-f104-beijing-xicheng",
+   "province": "北京",
+   "score": 2,
+   "source": "小红书24批 f104（独立求解后与原答案及评分参考对照一致）",
+   "stem": "某自然保护区不同演替阶段（先锋阶段→中期阶段→稳定阶段→顶极阶段）林下植物组成如图所示。图示数据转述：草本物种数量先锋阶段约 24 个、中期阶段约 21 个、稳定阶段约 29 个、顶极阶段约 24 个；灌木物种数量先锋阶段约 10 个、中期阶段约 15 个、稳定阶段约 15 个、顶极阶段约 12 个。相关叙述错误的是",
+   "subject": "生物",
+   "tags": [
+    "群落演替",
+    "物种丰富度"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "同化量为 203，呼吸散失 193，生产量 10 用于生长发育和繁殖等，C 正确。输入赤狐的能量是同化量而非摄取量；粪便能量未被同化；野外活动强呼吸散失更多。与原答案 C 一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "能量流动的过程",
+    "赛达伯格湖的能量流动定量分析",
+    "能量流动的特点（单向流动、逐级递减）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 162\" width=\"700\" height=\"162\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"350\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">赤狐能流（重绘）</text><text x=\"30\" y=\"64\" font-size=\"16\">摄取 223 → 粪便 20</text><text x=\"30\" y=\"98\" font-size=\"16\">吸收（同化）203 → 呼吸 193，生产 10</text><text x=\"30\" y=\"132\" font-size=\"16\">单位：千卡每千克体重每天</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 162\" width=\"700\" height=\"162\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"350\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">赤狐能流（重绘）</text><text x=\"30\" y=\"64\" font-size=\"16\">摄取 223 → 粪便 20</text><text x=\"30\" y=\"98\" font-size=\"16\">吸收（同化）203 → 呼吸 193，生产 10</text><text x=\"30\" y=\"132\" font-size=\"16\">单位：千卡每千克体重每天</text></svg>",
+   "id": "mock-xhs24-bio-f104-beijing-xicheng-q09",
+   "no": "9",
+   "options": [
+    "A. 每天输入赤狐的总能量为 223 千卡每千克体重",
+    "B. 粪便中的能量为赤狐同化后流向分解者的能量",
+    "C. 生产量是用于赤狐生长发育等生命活动的能量",
+    "D. 野外赤狐生存斗争更激烈时呼吸散失能量会更低"
+   ],
+   "paperId": "mock-xhs24-bio-f104-beijing-xicheng",
+   "province": "北京",
+   "score": 2,
+   "source": "小红书24批 f104（独立求解后与原答案及评分参考对照一致）",
+   "stem": "右图为圈养赤狐的能流图，数值以每天每千克体重的千卡数表示。图示数据转述：摄取 223，粪便 20，吸收（同化）203，呼吸 193，生产 10。相关叙述正确的是",
+   "subject": "生物",
+   "tags": [
+    "能量流动",
+    "同化量"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "胃内残留酒精尚未进入内环境，清除胃内残留酒精不是直接针对内环境，A 符合题意。静脉补水、血液灌流、注射解毒药物均直接作用于内环境。与原答案 A 一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "内环境的化学成分",
+    "稳态的概念",
+    "内环境与细胞的物质交换"
+   ],
+   "id": "mock-xhs24-bio-f104-beijing-xicheng-q10",
+   "no": "10",
+   "options": [
+    "A. 清除胃内残留酒精",
+    "B. 静脉滴注补充水分",
+    "C. 血液灌流辅助治疗",
+    "D. 肌肉注射解毒药物"
+   ],
+   "paperId": "mock-xhs24-bio-f104-beijing-xicheng",
+   "province": "北京",
+   "score": 2,
+   "source": "小红书24批 f104（独立求解后与原答案及评分参考对照一致）",
+   "stem": "单次摄入大量酒精可使人出现意识障碍甚至死亡。下列治疗方法，不是直接针对内环境的是",
+   "subject": "生物",
+   "tags": [
+    "内环境",
+    "稳态"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "兴奋时突触后膜电位由内负外正变为内正外负，B 说反了，错误。与原答案 B 一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "动作电位的形成与恢复",
+    "兴奋在神经元之间的传递",
+    "中枢神经系统的组成与功能分工"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 162\" width=\"700\" height=\"162\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"350\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">毛细胞信号转换（重绘）</text><text x=\"30\" y=\"64\" font-size=\"16\">安静：低频动作电位</text><text x=\"30\" y=\"98\" font-size=\"16\">静纤毛一侧弯曲：递质增多，频率升高</text><text x=\"30\" y=\"132\" font-size=\"16\">静纤毛另一侧弯曲：递质减少，频率降低</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 162\" width=\"700\" height=\"162\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"350\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">毛细胞信号转换（重绘）</text><text x=\"30\" y=\"64\" font-size=\"16\">安静：低频动作电位</text><text x=\"30\" y=\"98\" font-size=\"16\">静纤毛一侧弯曲：递质增多，频率升高</text><text x=\"30\" y=\"132\" font-size=\"16\">静纤毛另一侧弯曲：递质减少，频率降低</text></svg>",
+   "id": "mock-xhs24-bio-f104-beijing-xicheng-q11",
+   "no": "11",
+   "options": [
+    "A. 毛细胞可将机械信号转换为电信号",
+    "B. 毛细胞释放递质使突触后膜电位由内正外负变为内负外正",
+    "C. 声波刺激会改变传入神经纤维膜动作电位的频率",
+    "D. 听神经或听觉中枢受损均可导致耳聋"
+   ],
+   "paperId": "mock-xhs24-bio-f104-beijing-xicheng",
+   "province": "北京",
+   "score": 2,
+   "source": "小红书24批 f104（独立求解后与原答案及评分参考对照一致）",
+   "stem": "声波在耳蜗内转化为压力波，使基底膜振动，导致毛细胞的静纤毛发生左右弯曲，并通过听神经向大脑发送信号，进而形成听觉（如图）。图示转述：安静时毛细胞膜电位约 -70 mV，传入神经纤维有低频动作电位；声波刺激使静纤毛向一侧弯曲时，毛细胞释放递质增多，传入神经动作电位频率升高；向另一侧弯曲时递质释放减少，动作电位频率降低。相关叙述错误的是",
+   "subject": "生物",
+   "tags": [
+    "毛细胞",
+    "动作电位"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "胰岛 B 细胞分泌胰岛素，功能受损会使胰岛素不足、血糖升高，B 错误。与原答案 B 一致。",
+   "answer": "B",
+   "checkpointTags": [
+    "胰岛素与胰高血糖素的作用",
+    "血糖平衡调节的过程",
+    "糖尿病及其防治"
+   ],
+   "id": "mock-xhs24-bio-f104-beijing-xicheng-q12",
+   "no": "12",
+   "options": [
+    "A. 健康孕妇通过神经和体液调节维持血糖正常",
+    "B. 胰岛 B 细胞功能受损不会导致孕妇血糖升高",
+    "C. 妊娠期女性应定期进行产检并合理饮食",
+    "D. 必要时可使用胰岛素治疗患者"
+   ],
+   "paperId": "mock-xhs24-bio-f104-beijing-xicheng",
+   "province": "北京",
+   "score": 2,
+   "source": "小红书24批 f104（独立求解后与原答案及评分参考对照一致）",
+   "stem": "妊娠期糖尿病损害母婴健康，肥胖、高龄孕妇患病风险更高。相关叙述错误的是",
+   "subject": "生物",
+   "tags": [
+    "血糖调节",
+    "糖尿病"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "乳酸发酵为无氧呼吸过程，发酵中不应保证充足氧气，D 错误。与原答案 D 一致。",
+   "answer": "D",
+   "checkpointTags": [
+    "无氧呼吸的过程与类型",
+    "发酵工程的基本环节",
+    "基因工程操作程序的综合分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 220\" width=\"760\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"380\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">发酵产乳酸（重绘）</text><rect x=\"20\" y=\"90\" width=\"124\" height=\"76\" rx=\"8\" fill=\"#eef4ff\" stroke=\"#333\"/><text x=\"82\" y=\"118\" text-anchor=\"middle\" font-size=\"14\">纤维素半纤维素</text><text x=\"156\" y=\"132\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"168\" y=\"90\" width=\"124\" height=\"76\" rx=\"8\" fill=\"#eef4ff\" stroke=\"#333\"/><text x=\"230\" y=\"118\" text-anchor=\"middle\" font-size=\"14\">酶解可发酵糖</text><text x=\"304\" y=\"132\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"316\" y=\"90\" width=\"124\" height=\"76\" rx=\"8\" fill=\"#eef4ff\" stroke=\"#333\"/><text x=\"378\" y=\"118\" text-anchor=\"middle\" font-size=\"14\">葡萄糖和五碳糖</text><text x=\"452\" y=\"132\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"464\" y=\"90\" width=\"124\" height=\"76\" rx=\"8\" fill=\"#eef4ff\" stroke=\"#333\"/><text x=\"526\" y=\"118\" text-anchor=\"middle\" font-size=\"14\">丙酮酸</text><text x=\"600\" y=\"132\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"612\" y=\"90\" width=\"124\" height=\"76\" rx=\"8\" fill=\"#eef4ff\" stroke=\"#333\"/><text x=\"674\" y=\"118\" text-anchor=\"middle\" font-size=\"14\">乳酸</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 220\" width=\"760\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"380\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">发酵产乳酸（重绘）</text><rect x=\"20\" y=\"90\" width=\"124\" height=\"76\" rx=\"8\" fill=\"#eef4ff\" stroke=\"#333\"/><text x=\"82\" y=\"118\" text-anchor=\"middle\" font-size=\"14\">纤维素半纤维素</text><text x=\"156\" y=\"132\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"168\" y=\"90\" width=\"124\" height=\"76\" rx=\"8\" fill=\"#eef4ff\" stroke=\"#333\"/><text x=\"230\" y=\"118\" text-anchor=\"middle\" font-size=\"14\">酶解可发酵糖</text><text x=\"304\" y=\"132\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"316\" y=\"90\" width=\"124\" height=\"76\" rx=\"8\" fill=\"#eef4ff\" stroke=\"#333\"/><text x=\"378\" y=\"118\" text-anchor=\"middle\" font-size=\"14\">葡萄糖和五碳糖</text><text x=\"452\" y=\"132\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"464\" y=\"90\" width=\"124\" height=\"76\" rx=\"8\" fill=\"#eef4ff\" stroke=\"#333\"/><text x=\"526\" y=\"118\" text-anchor=\"middle\" font-size=\"14\">丙酮酸</text><text x=\"600\" y=\"132\" text-anchor=\"middle\" font-size=\"18\">→</text><rect x=\"612\" y=\"90\" width=\"124\" height=\"76\" rx=\"8\" fill=\"#eef4ff\" stroke=\"#333\"/><text x=\"674\" y=\"118\" text-anchor=\"middle\" font-size=\"14\">乳酸</text></svg>",
+   "id": "mock-xhs24-bio-f104-beijing-xicheng-q13",
+   "no": "13",
+   "options": [
+    "A. 需敲除乙酸（或乙醇）代谢途径中相关酶的基因",
+    "B. 可将纤维素酶基因等导入工程菌以简化生产环节",
+    "C. 葡萄糖可为大肠杆菌提供碳源",
+    "D. 发酵过程中需保证充足的氧气以代谢生产乳酸"
+   ],
+   "paperId": "mock-xhs24-bio-f104-beijing-xicheng",
+   "province": "北京",
+   "score": 2,
+   "source": "小红书24批 f104（独立求解后与原答案及评分参考对照一致）",
+   "stem": "将纤维素、半纤维素预处理和酶解后，利用某大肠杆菌菌株发酵产乳酸的过程如图。图示转述：纤维素、半纤维素经预处理和酶解得到可发酵糖；葡萄糖经丙酮酸生成乳酸；五碳糖一方面经乙酰磷酸生成乙酸（或乙醇），另一方面经丙酮酸生成乳酸。阻断该菌株产乙酸（或乙醇）的代谢途径，构建了高产乳酸工程菌。相关叙述错误的是",
+   "subject": "生物",
+   "tags": [
+    "乳酸发酵",
+    "工程菌"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "培养基中生长素与细胞分裂素的种类和比例影响不定芽发生，C 正确。离体叶片发育成幼苗体现全能性；外植体酒精消毒后用无菌水清洗；试管牛为有性繁殖产物。与原答案 C 一致。",
+   "answer": "C",
+   "checkpointTags": [
+    "植物组织培养技术",
+    "植物组织培养中激素的作用",
+    "细胞的全能性",
+    "体外受精"
+   ],
+   "id": "mock-xhs24-bio-f104-beijing-xicheng-q14",
+   "no": "14",
+   "options": [
+    "A. 该繁殖过程没有体现植物细胞的全能性",
+    "B. 外植体用酒精消毒后需要立即用清水进行清洗",
+    "C. 培养基中的激素种类和比例影响不定芽的发生",
+    "D. 组培苗和试管牛均属于无性繁殖产物"
+   ],
+   "paperId": "mock-xhs24-bio-f104-beijing-xicheng",
+   "province": "北京",
+   "score": 2,
+   "source": "小红书24批 f104（独立求解后与原答案及评分参考对照一致）",
+   "stem": "重瓣东方百合离体繁殖时，常以叶片等为外植体，诱导获得不定芽，再诱导生根，形成幼苗。下列叙述正确的是",
+   "subject": "生物",
+   "tags": [
+    "植物组织培养",
+    "全能性"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "易错 PCR 随机引入错误碱基，属于随机突变而非定向突变，A 错误。与原答案 A 一致。",
+   "answer": "A",
+   "checkpointTags": [
+    "PCR 技术",
+    "基因突变的特点",
+    "蛋白质工程的基本流程"
+   ],
+   "id": "mock-xhs24-bio-f104-beijing-xicheng-q15",
+   "no": "15",
+   "options": [
+    "A. 使目标基因发生定向突变",
+    "B. 需加入脱氧核苷酸作为原料",
+    "C. 需根据目标基因碱基序列设计引物",
+    "D. 可用于蛋白质的优化改造"
+   ],
+   "paperId": "mock-xhs24-bio-f104-beijing-xicheng",
+   "province": "北京",
+   "score": 2,
+   "source": "小红书24批 f104（独立求解后与原答案及评分参考对照一致）",
+   "stem": "易错 PCR 是通过改变反应条件和酶，在 DNA 扩增中随机引入错误碱基，来获取突变基因的技术。对易错 PCR 的叙述错误的是",
+   "subject": "生物",
+   "tags": [
+    "易错PCR",
+    "蛋白质工程"
+   ],
+   "type": "单选题",
+   "year": 2026
+  },
+  {
+   "analysis": "与原答案对照一致。岛屿面积减小使捕食者减少、社鼠体型增大；基因交流使蟋蟀种群间基因频率差异不明显；小岛种群基因多样性低，适应多变环境能力弱，局部灭绝风险较大。",
+   "answer": "（1）全部社鼠；基因和环境。（2）①岛屿种群体型大于大陆种群，且面积越小体型越大。②岛屿面积越大捕食者数量越多，社鼠用于逃避捕食者的能量越多，用于生长发育的能量越少，导致体型越小。（3）基因频率。（4）遗传多样性低不利于生物适应多变的环境。",
+   "checkpointTags": [
+    "种群的概念与种群密度",
+    "生物体的性状由基因与环境共同决定",
+    "自然选择对种群基因频率的影响",
+    "生物多样性丧失的原因"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 128\" width=\"700\" height=\"128\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"350\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">图1与图2趋势（重绘）</text><text x=\"30\" y=\"64\" font-size=\"16\">图1：小岛体长约148mm，面积增大降至约135mm，大陆约127mm</text><text x=\"30\" y=\"98\" font-size=\"16\">图2：岛屿面积越大，单位面积捕食者数量越多</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 128\" width=\"700\" height=\"128\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"350\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">图1与图2趋势（重绘）</text><text x=\"30\" y=\"64\" font-size=\"16\">图1：小岛体长约148mm，面积增大降至约135mm，大陆约127mm</text><text x=\"30\" y=\"98\" font-size=\"16\">图2：岛屿面积越大，单位面积捕食者数量越多</text></svg>",
+   "id": "mock-xhs24-bio-f104-beijing-xicheng-q16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs24-bio-f104-beijing-xicheng",
+   "province": "北京",
+   "score": 12,
+   "source": "小红书24批 f104（独立求解后与原答案及评分参考对照一致）",
+   "stem": "栖息地碎片化会对生物造成多种影响，是导致生物多样性丧失的重要原因。研究者以某群岛为对象，探究栖息地碎片化对社鼠和小棺头蟋蟀两种动物体型大小等特征的影响。\n（1）一个岛屿上的______可视为一个社鼠种群。社鼠的体长性状是______共同作用的结果。\n（2）对该群岛和临近大陆上社鼠体型及其捕食者数量进行调查，结果如图 1、图 2。图 1 数据转述：横轴为岛屿面积增大方向及大陆，纵轴为平均体长（mm）；小岛屿社鼠平均体长约 148 mm，随岛屿面积增大逐渐降至约 135 mm，大陆社鼠平均体长约 127 mm。图 2 数据转述：横轴为岛屿面积，纵轴为单位面积捕食者数量，散点呈上升趋势。①图 1 数据显示，社鼠种群体型大小呈现的规律是______。②综合图 1、图 2 结果，推测岛屿面积变化改变社鼠体型大小的原因。\n（3）小棺头蟋蟀具有较强的飞行能力和一定的游泳能力。调查发现，该群岛中蟋蟀体型大小与大陆种群无显著差异，原因可能是地理隔离不完全，使岛屿种群与大陆种群之间存在基因交流，控制体型大小的基因的______差异不明显。\n（4）DNA 分析显示，岛屿面积与种群基因多样性呈正相关。小岛上种群局部灭绝的风险较大，原因是______。因此，在制定野生动物保护策略时，要尽可能保持其栖息地斑块面积最大。",
+   "subject": "生物",
+   "tags": [
+    "栖息地碎片化",
+    "岛屿生物地理"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "与原答案对照一致。蛋白 A 与 eIF2α 竞争结合 PERK 同一位点，减少 M 区 eIF2α 磷酸化，保护线粒体区域翻译；敲低蛋白 A 应使 M 区面积减小，D 错误。",
+   "answer": "（1）加工。（2）竞争性结合激活的 PERK；M 区的磷酸化 eIF2α。（3）ABC。（4）BiP 转录上调，促进新合成蛋白质以及错误折叠蛋白质的正确折叠；大部分蛋白质翻译被抑制，降低进入内质网的蛋白质量，有利于内质网恢复正常功能；选择性保护线粒体蛋白翻译，有利于保障细胞的能量供应。几方面共同提高了细胞在有害环境下的生存能力。",
+   "checkpointTags": [
+    "内质网、高尔基体与核糖体",
+    "翻译的过程",
+    "基因的选择性表达",
+    "生物膜在结构和功能上的联系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 162\" width=\"700\" height=\"162\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"350\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">内质网应激与 M 区（重绘）</text><text x=\"30\" y=\"64\" font-size=\"16\">PERK 激活 → eIF2α 磷酸化 → 整体翻译抑制</text><text x=\"30\" y=\"98\" font-size=\"16\">蛋白 A 竞争结合 PERK → M 区磷酸化 eIF2α 减少</text><text x=\"30\" y=\"132\" font-size=\"16\">线粒体区域翻译受保护</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 162\" width=\"700\" height=\"162\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"350\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">内质网应激与 M 区（重绘）</text><text x=\"30\" y=\"64\" font-size=\"16\">PERK 激活 → eIF2α 磷酸化 → 整体翻译抑制</text><text x=\"30\" y=\"98\" font-size=\"16\">蛋白 A 竞争结合 PERK → M 区磷酸化 eIF2α 减少</text><text x=\"30\" y=\"132\" font-size=\"16\">线粒体区域翻译受保护</text></svg>",
+   "id": "mock-xhs24-bio-f104-beijing-xicheng-q18",
+   "no": "18",
+   "options": [
+    "A. 使 PERK 第 680～880 位氨基酸缺失后，蛋白 A 不能与其结合",
+    "B. 与对照组相比，Tg 处理组与蛋白 A 结合的 PERK 更多",
+    "C. 内质网应激条件下，过表达蛋白 A 细胞中线粒体区域翻译活性高于对照组",
+    "D. 内质网应激条件下，敲低蛋白 A 细胞中 M 区面积与对照组无显著差异"
+   ],
+   "paperId": "mock-xhs24-bio-f104-beijing-xicheng",
+   "province": "北京",
+   "score": 12,
+   "source": "小红书24批 f104（独立求解后与原答案及评分参考对照一致）",
+   "stem": "学习以下材料，回答（1）～（4）题。内质网应激期间线粒体区域翻译受保护：内质网对蛋白质的正确折叠有重要作用。内质网中有一种结合蛋白（BiP），能防止多肽链错误折叠，并促进错误折叠的蛋白质重新折叠，以形成正确构象。不能正确折叠的蛋白质可转移到细胞质中降解。当细胞受到某些有害因素刺激，未折叠或错误折叠蛋白质在内质网腔超量积累时，会引发内质网应激反应。位于内质网膜上的蛋白质 PERK 感受到应激信号后通过二聚化和磷酸化被激活，继而通过一系列信号转导诱导 BiP 基因转录上调。活化的 PERK 可与翻译起始因子 eIF2α 结合，使 eIF2α 磷酸化，进而抑制细胞整体的翻译活性。在使用毒性物质 Tg 处理细胞引发内质网应激反应后，科研人员检测了细胞不同区域的翻译活性，发现内质网区域的翻译活性下降了 73%，而线粒体区域仅下降了 27%。为揭示内质网应激时线粒体区域翻译受保护的原因，科研人员进行实验，发现线粒体蛋白 A 是 PERK 最丰富的相互作用蛋白之一。蛋白 A 位于线粒体膜上，能与激活的 PERK 的特定位点（第 680～880 位氨基酸）结合，而该位点也是 eIF2α 与 PERK 结合的位点（如图）。图示转述：内质网膜上 PERK 二聚体磷酸化，eIF2α 与 PERK 结合后被磷酸化；线粒体膜上蛋白 A 与 PERK 结合，内质网与线粒体接触区域为 M 区。内质网和线粒体之间存在接触区域（M 区），PERK 和蛋白 A 共定位于该区域。内质网应激期间，PERK 和蛋白 A 的相互作用使 M 区面积显著增加。M 区可作为内质网应激期间受保护的线粒体蛋白翻译平台。\n（1）内质网是蛋白质的______场所和运输通道。\n（2）研究者推测，内质网应激发生时，蛋白 A 与 eIF2α______，使______含量降低，进而使线粒体区域翻译受到保护。\n（3）根据文中信息，对实验结果的预期正确的有______。A. 使 PERK 第 680～880 位氨基酸缺失后，蛋白 A 不能与其结合 B. 与对照组相比，Tg 处理组与蛋白 A 结合的 PERK 更多 C. 内质网应激条件下，过表达蛋白 A 细胞中线粒体区域翻译活性高于对照组 D. 内质网应激条件下，敲低蛋白 A 细胞中 M 区面积与对照组无显著差异\n（4）阐述内质网应激期间细胞的一系列反应对细胞生存的意义。",
+   "subject": "生物",
+   "tags": [
+    "内质网应激",
+    "PERK",
+    "翻译调控"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "与原答案对照一致。Y 基因与 M 基因需持续表达以维持低背景和感应 c-di-GMP，故①用组成型启动子；目的基因须受 M 蛋白调控，故②用 M 蛋白结合的启动子。无光时 Y 酶降解 c-di-GMP 降低基础表达，光照时 P 酶合成 c-di-GMP 激活目的基因表达。",
+   "answer": "（1）限制酶和 DNA 连接酶。（2）①组成型启动子；②以 M 蛋白为转录激活因子的启动子。（3）ABCD。（4）不同强度近红外光或不同照射时长下 PD-L1 抗体水平；肿瘤体积或小鼠存活率。（5）以过氧化氢酶基因和超氧化物歧化酶基因为目的基因构建 NIR 系统，以肠道益生菌为受体菌构建工程菌。",
+   "checkpointTags": [
+    "限制性内切核酸酶",
+    "DNA 连接酶",
+    "基因表达载体的构建",
+    "基因工程在医药健康领域的应用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 162\" width=\"700\" height=\"162\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"350\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">NIR 系统（重绘）</text><text x=\"30\" y=\"64\" font-size=\"16\">P基因→P酶：GTP→c-di-GMP（近红外光激活）</text><text x=\"30\" y=\"98\" font-size=\"16\">Y基因→Y酶：c-di-GMP→pGpG</text><text x=\"30\" y=\"132\" font-size=\"16\">M蛋白结合启动子②→目的基因表达</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 162\" width=\"700\" height=\"162\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"350\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">NIR 系统（重绘）</text><text x=\"30\" y=\"64\" font-size=\"16\">P基因→P酶：GTP→c-di-GMP（近红外光激活）</text><text x=\"30\" y=\"98\" font-size=\"16\">Y基因→Y酶：c-di-GMP→pGpG</text><text x=\"30\" y=\"132\" font-size=\"16\">M蛋白结合启动子②→目的基因表达</text></svg>",
+   "id": "mock-xhs24-bio-f104-beijing-xicheng-q19",
+   "no": "19",
+   "options": [
+    "A. 敲除沙门氏菌内源 c-di-GMP 合成酶基因，可降低目的基因的基础表达水平",
+    "B. 敲除沙门氏菌毒力相关基因，以减弱工程菌的毒性",
+    "C. NIR 系统中 Y 基因的作用，是为了降低无光条件下胞内 c-di-GMP 水平",
+    "D. 可通过改变近红外光的强度和照射时间，来实现目的基因表达的精准控制"
+   ],
+   "paperId": "mock-xhs24-bio-f104-beijing-xicheng",
+   "province": "北京",
+   "score": 12,
+   "source": "小红书24批 f104（独立求解后与原答案及评分参考对照一致）",
+   "stem": "科研人员开发了一种基于近红外光的光开关系统——NIR 系统（如图），实现目的基因表达的精准控制和治疗的定制化。图示转述：P 基因表达 P 酶，P 酶催化 GTP 生成 c-di-GMP；Y 基因表达 Y 酶，Y 酶催化 c-di-GMP 生成 pGpG；Y 基因与 M 基因共用启动子①，M 基因表达 M 蛋白；目的基因由启动子②驱动；T 表示终止子。\n（1）通过基因工程构建 NIR 系统需要的工具酶有______。\n（2）P 酶在近红外光下被激活后具有较高活性，在黑暗条件下具有较低活性。M 基因编码的 M 蛋白是一种转录激活因子，c-di-GMP 水平升高可促进 M 蛋白与特定的启动子结合。为实现近红外光对目的基因表达的精准控制，构建 NIR 系统时，科研人员选用组成型启动子（不需要诱导物、可持续驱动基因表达）驱动 P 基因表达，①②应选用的启动子为：①______②______。\n（3）沙门氏菌能够选择性定植于肿瘤微环境中，但具有感染性，对动物体存在毒力风险。以 PD-L1 抗体基因为目的基因构建 NIR 系统，以沙门氏菌为受体菌，构建用于癌症治疗的工程菌。对此工程菌的叙述正确的有______。A. 敲除沙门氏菌内源 c-di-GMP 合成酶基因，可降低目的基因的基础表达水平 B. 敲除沙门氏菌毒力相关基因，以减弱工程菌的毒性 C. NIR 系统中 Y 基因的作用，是为了降低无光条件下胞内 c-di-GMP 水平 D. 可通过改变近红外光的强度和照射时间，来实现目的基因表达的精准控制\n（4）将上述工程菌接种到小鼠的肿瘤内，通过检测______，来评价该工程菌是否构建成功以及治疗效果。\n（5）NIR 系统在癌症治疗之外也具有广阔的应用前景。在肠道炎症中活性氧起重要作用，通过抗氧化酶（如过氧化氢酶和超氧化物歧化酶）清除炎症部位的活性氧，可抑制炎症性肠病。拟利用 NIR 系统构建工程菌以治疗炎症性肠病，请写出设计思路。",
+   "subject": "生物",
+   "tags": [
+    "NIR系统",
+    "基因工程",
+    "光开关"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "与原答案对照一致。co 为隐性突变，F₁ 测交后代早晚开花各占 $\\dfrac{1}{2}$。4～8 h CO mRNA 条带弱，蛋白合成模板不足；短日照 12～16 h 已进入黑暗，CO 蛋白降解较快。F₂ 中与 co 表型相近者为 coco 个体，占 $\\dfrac{1}{4}$，与 COP1 基因型无关。",
+   "answer": "（1）早开花∶晚开花＝1∶1。（2）CO mRNA；黑暗条件下 CO 蛋白降解快于光照条件，或黑暗条件下 CO mRNA 翻译少于光照条件。（3）第 1 组与第 2 组，或第 3 组与第 4 组对比，均可说明 CO 可被蛋白酶体降解；第 3 组用泛素抗体可检测到 CO，说明 CO 可被泛素化。（4）$\\dfrac{1}{4}$。",
+   "checkpointTags": [
+    "分离定律的内容与实质",
+    "翻译的过程",
+    "光对植物生长发育的调节（光敏色素）",
+    "自由组合定律的应用（分支法与概率）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 162\" width=\"700\" height=\"162\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"350\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">图1至图3要点（重绘）</text><text x=\"30\" y=\"64\" font-size=\"16\">CO mRNA：4～8h弱，12～24h强</text><text x=\"30\" y=\"98\" font-size=\"16\">CO蛋白：长日照8～16h强，短日照12～16h弱</text><text x=\"30\" y=\"132\" font-size=\"16\">加蛋白酶体抑制剂可检出CO及泛素化CO</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 162\" width=\"700\" height=\"162\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"350\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">图1至图3要点（重绘）</text><text x=\"30\" y=\"64\" font-size=\"16\">CO mRNA：4～8h弱，12～24h强</text><text x=\"30\" y=\"98\" font-size=\"16\">CO蛋白：长日照8～16h强，短日照12～16h弱</text><text x=\"30\" y=\"132\" font-size=\"16\">加蛋白酶体抑制剂可检出CO及泛素化CO</text></svg>",
+   "id": "mock-xhs24-bio-f104-beijing-xicheng-q20",
+   "no": "20",
+   "options": [],
+   "paperId": "mock-xhs24-bio-f104-beijing-xicheng",
+   "province": "北京",
+   "score": 12,
+   "source": "小红书24批 f104（独立求解后与原答案及评分参考对照一致）",
+   "stem": "野生型拟南芥在长日照条件下早开花，短日照条件下晚开花。对其进行诱变后筛选到一株晚开花突变体 co，无论日照长短，co 开花时间都与短日照条件下野生型植株相近。\n（1）突变体 co 与野生型拟南芥杂交得到 F₁，F₁ 自交获得 F₂。在长日照条件下，F₂ 中早开花与晚开花植株的数量比接近 3∶1。将 F₁ 与突变体 co 杂交，杂交后代在长日照条件下的表型及比例应为______。\n（2）研究者推测长日照可能通过 CO 基因促进开花。对野生型拟南芥 CO mRNA 和 CO 蛋白在 24 h 中的变化进行检测，结果如图 1。图 1 数据转述：长日照光照约 16 h、黑暗约 8 h，短日照光照约 8 h、黑暗约 16 h；CO mRNA 条带在两种日照下均于 4～8 h 较弱、12～24 h 较强；CO 蛋白条带在长日照下 8～16 h 明显较强，短日照下 12～16 h 明显弱于长日照。根据图 1 结果推测，4～8 h 时，长日照和短日照条件下拟南芥细胞中 CO 蛋白含量均较低，可能是 CO 蛋白合成所需______不足所致。12～16 h 时，与长日照相比，短日照条件下 CO 蛋白含量明显较低，原因可能是______。\n（3）泛素—蛋白酶体途径（图 2）是真核细胞中选择性降解蛋白质的一种机制。图 2 转述：泛素经 E1、E2 传递，在 E3 连接酶作用下连接至靶蛋白，泛素化靶蛋白通过蛋白酶体降解。为了探究 CO 蛋白的降解途径，利用原核生物表达 CO 蛋白，分离纯化后与黑暗条件处理的拟南芥细胞提取液混合，一段时间后分离 CO 蛋白、电泳并用抗体检测，结果如图 3。图 3 数据转述：第 1 组加蛋白酶体抑制剂、用 CO 蛋白抗体检测，可检出 CO 蛋白条带；第 2 组不加抑制剂、用 CO 蛋白抗体检测，条带明显减弱至近无；第 3 组加抑制剂、用泛素抗体检测，可检出强条带；第 4 组不加抑制剂、用泛素抗体检测，条带近无。研究者认为，图 3 结果表明 CO 蛋白可通过泛素—蛋白酶体途径降解，请说明理由。\n（4）COP1 基因编码一种 E3 连接酶，COP1 基因与 CO 基因独立遗传。有一种隐性突变体 cop1，长日照条件下比野生型开花更早。将突变体 cop1 与 co 进行杂交获得 F₁，F₁ 自交获得 F₂。若 COP1 蛋白参与 CO 蛋白的泛素化（对其他蛋白无影响），则长日照条件 F₂ 中开花时间与突变体 co 开花时间相近的个体所占比例为______。",
+   "subject": "生物",
+   "tags": [
+    "拟南芥开花",
+    "CO基因",
+    "泛素化"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  },
+  {
+   "analysis": "与原答案对照一致。图 1 中高浓度 NO₃⁻ 抑制 ABA 诱导的基因表达，提高 ABA 浓度可减缓该抑制。图 2 中 ABA 保护 NRT 不被蛋白酶 K 降解而对 nrt1 无此作用。图 3 荧光随 ABA 浓度升高而增强，说明 ABA 促进 NRT 与 SPX 相互作用，释放 NLP 入核调控基因表达。",
+   "answer": "（1）激素调节。（2）减缓。（3）①ABA 与 NRT 结合后，可以稳定 NRT 的结构，使其不易被蛋白酶 K 降解。②BCFG。（4）NRT 与 ABA 结合后，可与 SPX 形成复合物，从而释放被 SPX 结合的转录因子 NLP。NLP 入核，调控相关基因表达。（5）植物通过同一受体响应 ABA 和 NO₃⁻ 信号，在高营养条件下，优先响应 NO₃⁻ 信号，实现生长发育；在非生物胁迫下，优先响应 ABA 信号，实现抗逆性。该机制是植物在长期进化中形成的对不同营养条件和非生物胁迫的适应，有利于种群的生存和繁衍。",
+   "checkpointTags": [
+    "脱落酸与乙烯",
+    "植物激素之间的相互作用",
+    "植物生命活动的整体调控",
+    "环境因素调节植物生命活动的实验分析"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 380\" width=\"680\" height=\"380\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"340\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">图1 差异基因表达个数（重绘）</text><line x1=\"70\" y1=\"320\" x2=\"640\" y2=\"320\" stroke=\"black\"/><line x1=\"70\" y1=\"320\" x2=\"70\" y2=\"60\" stroke=\"black\"/><text x=\"20\" y=\"190\" font-size=\"14\" transform=\"rotate(-90 20 190)\" text-anchor=\"middle\">差异基因表达个数</text><rect x=\"88.0\" y=\"149.375\" width=\"33\" height=\"170.625\" fill=\"#ffffff\" stroke=\"black\"/><text x=\"106.0\" y=\"145.375\" text-anchor=\"middle\" font-size=\"11\">1050</text><rect x=\"124.0\" y=\"250.125\" width=\"33\" height=\"69.875\" fill=\"#8a8a8a\" stroke=\"black\"/><text x=\"142.0\" y=\"246.125\" text-anchor=\"middle\" font-size=\"11\">430</text><text x=\"210.0\" y=\"342\" text-anchor=\"middle\" font-size=\"14\">0.1μM ABA</text><rect x=\"368.0\" y=\"89.25\" width=\"33\" height=\"230.75\" fill=\"#ffffff\" stroke=\"black\"/><text x=\"386.0\" y=\"85.25\" text-anchor=\"middle\" font-size=\"11\">1420</text><rect x=\"404.0\" y=\"164.0\" width=\"33\" height=\"156.0\" fill=\"#8a8a8a\" stroke=\"black\"/><text x=\"422.0\" y=\"160.0\" text-anchor=\"middle\" font-size=\"11\">960</text><text x=\"490.0\" y=\"342\" text-anchor=\"middle\" font-size=\"14\">10μM ABA</text><rect x=\"100\" y=\"34\" width=\"16\" height=\"12\" fill=\"#ffffff\" stroke=\"black\"/><text x=\"120\" y=\"45\" font-size=\"12\">0.2mM硝酸盐</text><rect x=\"240\" y=\"34\" width=\"16\" height=\"12\" fill=\"#8a8a8a\" stroke=\"black\"/><text x=\"260\" y=\"45\" font-size=\"12\">5mM硝酸盐</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 380\" width=\"680\" height=\"380\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><text x=\"340\" y=\"24\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\">图1 差异基因表达个数（重绘）</text><line x1=\"70\" y1=\"320\" x2=\"640\" y2=\"320\" stroke=\"black\"/><line x1=\"70\" y1=\"320\" x2=\"70\" y2=\"60\" stroke=\"black\"/><text x=\"20\" y=\"190\" font-size=\"14\" transform=\"rotate(-90 20 190)\" text-anchor=\"middle\">差异基因表达个数</text><rect x=\"88.0\" y=\"149.375\" width=\"33\" height=\"170.625\" fill=\"#ffffff\" stroke=\"black\"/><text x=\"106.0\" y=\"145.375\" text-anchor=\"middle\" font-size=\"11\">1050</text><rect x=\"124.0\" y=\"250.125\" width=\"33\" height=\"69.875\" fill=\"#8a8a8a\" stroke=\"black\"/><text x=\"142.0\" y=\"246.125\" text-anchor=\"middle\" font-size=\"11\">430</text><text x=\"210.0\" y=\"342\" text-anchor=\"middle\" font-size=\"14\">0.1μM ABA</text><rect x=\"368.0\" y=\"89.25\" width=\"33\" height=\"230.75\" fill=\"#ffffff\" stroke=\"black\"/><text x=\"386.0\" y=\"85.25\" text-anchor=\"middle\" font-size=\"11\">1420</text><rect x=\"404.0\" y=\"164.0\" width=\"33\" height=\"156.0\" fill=\"#8a8a8a\" stroke=\"black\"/><text x=\"422.0\" y=\"160.0\" text-anchor=\"middle\" font-size=\"11\">960</text><text x=\"490.0\" y=\"342\" text-anchor=\"middle\" font-size=\"14\">10μM ABA</text><rect x=\"100\" y=\"34\" width=\"16\" height=\"12\" fill=\"#ffffff\" stroke=\"black\"/><text x=\"120\" y=\"45\" font-size=\"12\">0.2mM硝酸盐</text><rect x=\"240\" y=\"34\" width=\"16\" height=\"12\" fill=\"#8a8a8a\" stroke=\"black\"/><text x=\"260\" y=\"45\" font-size=\"12\">5mM硝酸盐</text></svg>",
+   "id": "mock-xhs24-bio-f104-beijing-xicheng-q21",
+   "no": "21",
+   "options": [
+    "A. 野生型水稻",
+    "B. nrt1 突变体水稻",
+    "C. 低 NO₃⁻ 条件",
+    "D. 高 NO₃⁻ 条件",
+    "E. 不用 ABA 处理叶片",
+    "F. 用适宜浓度 ABA 处理叶片",
+    "G. ABA 响应基因的表达",
+    "H. NO₃⁻ 响应基因的表达"
+   ],
+   "paperId": "mock-xhs24-bio-f104-beijing-xicheng",
+   "province": "北京",
+   "score": 12,
+   "source": "小红书24批 f104（独立求解后与原答案及评分参考对照一致）",
+   "stem": "自然环境中植物会同时面临多种压力，脱落酸（ABA）是植物适应非生物胁迫最重要的调节因子。为探究植物如何整合不同信号，进行如下实验。\n（1）植物生长发育的调控是由基因表达调控、______和环境因素调节共同完成的。\n（2）检测水稻根部在不同硝酸盐浓度下 ABA 诱导的基因表达，结果如图 1。图 1 数据转述：0.1 μmol·L⁻¹ ABA 时，0.2 mmol·L⁻¹ NO₃⁻ 条件下差异基因表达个数约 1050 个，5 mmol·L⁻¹ NO₃⁻ 条件下约 430 个；10 μmol·L⁻¹ ABA 时，0.2 mmol·L⁻¹ NO₃⁻ 条件下约 1420 个，5 mmol·L⁻¹ NO₃⁻ 条件下约 960 个。由图 1 可知，提高 ABA 浓度可______高浓度 NO₃⁻ 对 ABA 反应的抑制，研究者推测 ABA 和 NO₃⁻ 可能以竞争的方式被相同的受体识别。\n（3）质膜上的硝酸盐转运蛋白 NRT 可作为感知细胞外硝酸盐浓度的受体。为探究 ABA 是否也以 NRT 为受体，进行了实验。①获取用 FLAG（一种短肽链）标记的 NRT 和突变蛋白 nrt1，分别加入不同浓度 ABA 孵育一段时间，然后与蛋白酶 K 混合，电泳并用抗 FLAG 抗体检测（图 2）。图 2 数据转述：不加蛋白酶 K 时 NRT-FLAG 与 nrt1-FLAG 条带均强；加蛋白酶 K 后，NRT-FLAG 条带随 ABA 浓度升高而保留增强，nrt1-FLAG 条带始终较弱。该结果证明 ABA 可直接与 NRT 结合，据此推测 ABA、NRT、蛋白酶 K 之间的关系。②研究者进一步通过实验验证“ABA 以 NRT 为受体”。实验组所用材料、处理及检测指标应为______。A. 野生型水稻 B. nrt1 突变体水稻 C. 低 NO₃⁻ 条件 D. 高 NO₃⁻ 条件 E. 不用 ABA 处理叶片 F. 用适宜浓度 ABA 处理叶片 G. ABA 响应基因的表达 H. NO₃⁻ 响应基因的表达\n（4）为进一步探究 NRT 响应 ABA 的信号转导机制，进行如下实验。用不同浓度 ABA 处理携带 SPX-nLUC 和 cLUC-NRT 的叶片，结果如图 3。图 3 数据转述：叶片左上区为 SPX-nLUC 与 cLUC-NRT 共表达区，其余区域为对照组合；对照无明显荧光，10 nmol·L⁻¹ ABA 处理后左上区出现荧光，100 nmol·L⁻¹ ABA 处理后荧光明显增强。注：当 SPX 与 NRT 相互作用时，nLUC 和 cLUC 接近，形成有活性的荧光素酶，分解荧光素产生荧光。NLP 是 ABA 信号转导中一个重要的转录因子，与 SPX 蛋白结合时不发挥作用。构建 NLP-GFP（GFP 为绿色荧光蛋白）转基因水稻，用 100 nmol·L⁻¹ ABA 处理后，检测到荧光信号由细胞质向细胞核集中。根据以上实验结果推测 NRT 响应 ABA 的信号转导机制。\n（5）综合以上研究，分析植物整合环境中非生物胁迫和营养条件（NO₃⁻）信号的意义。",
+   "subject": "生物",
+   "tags": [
+    "脱落酸",
+    "硝酸盐信号",
+    "NRT"
+   ],
+   "type": "非选择题",
+   "year": 2026
+  }
+ ]
+}
