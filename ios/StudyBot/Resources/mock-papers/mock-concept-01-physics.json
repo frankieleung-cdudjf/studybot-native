@@ -1,0 +1,441 @@
+{
+ "answerNote": "源文件共17题（单选9、多选5、非选择3），逐题独立求解与原答案双验，收14题、跳过3题。跳过：第9题选项公式在文本与PDF渲染中均为空白（公式图片缺失），无法核对选项原文；第14题C、D选项公式缺失且文本相同，无法区分；第16题两小问电荷量公式及答案系数缺失，题干不完整。以上均按公式看不清跳过，未编造。第15、17题题干完整、仅答案公式图片缺失，独立求解并与原解析方程及方向核对一致后收入。原练习未标注分值，分值为staging估分（单选4、多选6、解答10）。零题考点：试探电荷（检验电荷）的要求——本卷无题考其电荷量与体积须足够小等要求（第10题仅考场强与试探电荷无关），故未打该标签，不硬凑。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-concept-01-physics",
+  "province": "全国",
+  "subject": "物理",
+  "totalScore": 76,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "双验一致（独立求解与原答案均为C）。场强是矢量：A、D两图中A、B场强方向不同；B图中$E=\\frac{kQ}{r^{2}}$，A点离电荷近、场强大；C图匀强电场场强处处相同。",
+   "answer": "C",
+   "checkpointTags": [
+    "场强的方向与单位",
+    "匀强电场",
+    "点电荷的场强公式 E=kQ/r²"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.5\"><circle cx=\"80\" cy=\"60\" r=\"10\"/><circle cx=\"80\" cy=\"60\" r=\"34\" stroke-dasharray=\"4 3\"/><path d=\"M80 14v30M80 76v30M34 60h30M96 60h30M48 28l20 20M112 28L92 48M48 92l20-20M112 92L92 72\"/><circle cx=\"255\" cy=\"60\" r=\"10\"/><path d=\"M255 14v30M255 76v30M209 60h30M271 60h46M223 28l20 20M287 28l-20 20M223 92l20-20M287 92l-20-20\"/><path d=\"M35 145h110M35 200h110M55 145v55M85 145v55M115 145v55\"/><path d=\"M215 140l110 22M215 172h110M215 205l110-22\"/></g><g font-size=\"14\" fill=\"#111\"><text x=\"72\" y=\"65\">-Q</text><text x=\"98\" y=\"38\">A</text><text x=\"112\" y=\"66\">B</text><text x=\"76\" y=\"128\">A</text><text x=\"247\" y=\"65\">+Q</text><text x=\"282\" y=\"55\">A</text><text x=\"306\" y=\"55\">B</text><text x=\"251\" y=\"128\">B</text><text x=\"80\" y=\"160\">A</text><text x=\"122\" y=\"185\">B</text><text x=\"86\" y=\"218\">C</text><text x=\"238\" y=\"158\">A</text><text x=\"252\" y=\"188\">B</text><text x=\"266\" y=\"218\">D</text></g><g fill=\"#111\"><circle cx=\"102\" cy=\"42\" r=\"2.5\"/><circle cx=\"114\" cy=\"60\" r=\"2.5\"/><circle cx=\"288\" cy=\"60\" r=\"2.5\"/><circle cx=\"312\" cy=\"60\" r=\"2.5\"/><circle cx=\"85\" cy=\"158\" r=\"2.5\"/><circle cx=\"125\" cy=\"185\" r=\"2.5\"/><circle cx=\"242\" cy=\"146\" r=\"2.5\"/><circle cx=\"258\" cy=\"184\" r=\"2.5\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" height=\"220\"><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.5\"><circle cx=\"80\" cy=\"60\" r=\"10\"/><circle cx=\"80\" cy=\"60\" r=\"34\" stroke-dasharray=\"4 3\"/><path d=\"M80 14v30M80 76v30M34 60h30M96 60h30M48 28l20 20M112 28L92 48M48 92l20-20M112 92L92 72\"/><circle cx=\"255\" cy=\"60\" r=\"10\"/><path d=\"M255 14v30M255 76v30M209 60h30M271 60h46M223 28l20 20M287 28l-20 20M223 92l20-20M287 92l-20-20\"/><path d=\"M35 145h110M35 200h110M55 145v55M85 145v55M115 145v55\"/><path d=\"M215 140l110 22M215 172h110M215 205l110-22\"/></g><g font-size=\"14\" fill=\"#111\"><text x=\"72\" y=\"65\">-Q</text><text x=\"98\" y=\"38\">A</text><text x=\"112\" y=\"66\">B</text><text x=\"76\" y=\"128\">A</text><text x=\"247\" y=\"65\">+Q</text><text x=\"282\" y=\"55\">A</text><text x=\"306\" y=\"55\">B</text><text x=\"251\" y=\"128\">B</text><text x=\"80\" y=\"160\">A</text><text x=\"122\" y=\"185\">B</text><text x=\"86\" y=\"218\">C</text><text x=\"238\" y=\"158\">A</text><text x=\"252\" y=\"188\">B</text><text x=\"266\" y=\"218\">D</text></g><g fill=\"#111\"><circle cx=\"102\" cy=\"42\" r=\"2.5\"/><circle cx=\"114\" cy=\"60\" r=\"2.5\"/><circle cx=\"288\" cy=\"60\" r=\"2.5\"/><circle cx=\"312\" cy=\"60\" r=\"2.5\"/><circle cx=\"85\" cy=\"158\" r=\"2.5\"/><circle cx=\"125\" cy=\"185\" r=\"2.5\"/><circle cx=\"242\" cy=\"146\" r=\"2.5\"/><circle cx=\"258\" cy=\"184\" r=\"2.5\"/></g></svg>",
+   "id": "mock-concept-01-physics-01",
+   "no": "1",
+   "options": [
+    "A. 负点电荷电场中同一圆周上的A、B两点",
+    "B. 正点电荷电场中同一条电场线上离电荷远近不同的A、B两点",
+    "C. 平行板间匀强电场中的A、B两点",
+    "D. 电场线向右汇聚的电场中的A、B两点"
+   ],
+   "paperId": "mock-concept-01-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "必修三 9.3 电场 电场强度综合练习（解析版）",
+   "stem": "在如图所示的四种电场中，A、B两点电场强度相同的是（　）图示要点：A图为负点电荷电场，A、B在同一圆周上但位置不同；B图为正点电荷电场，A、B在同一条电场线上且A离电荷较近；C图为平行板间匀强电场；D图为向右汇聚的电场线，A在上方、B在下方。",
+   "subject": "物理",
+   "tags": [
+    "场强矢量性",
+    "匀强电场",
+    "点电荷场强"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "双验一致（均为D）。电场客观存在，是物质的一种形式；电场线才是为描述电场而假想的曲线，故D不正确。",
+   "answer": "D",
+   "checkpointTags": [
+    "电场的物质性与基本性质",
+    "电场线的定义与基本特点（不相交、不闭合、起于正止于负）",
+    "常见电场的电场线分布"
+   ],
+   "id": "mock-concept-01-physics-02",
+   "no": "2",
+   "options": [
+    "A. 只要有电荷存在，电荷周围就一定存在着电场",
+    "B. 电场是一种物质，与其他物质一样，是不依赖我们的感觉而客观存在的东西",
+    "C. 电荷间的相互作用是通过电场产生的，电场最基本的性质是对处在它里面的电荷有力的作用",
+    "D. 电场和电场线一样，是人为设想出来的，其实并不存在"
+   ],
+   "paperId": "mock-concept-01-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "必修三 9.3 电场 电场强度综合练习（解析版）",
+   "stem": "下列说法中不正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "电场物质性",
+    "电场线",
+    "电场基本性质"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "双验一致（均为D）。由电场线方向与对称性知为等量同种正电荷的电场，A、B错误；未画电场线处场强不为零，C错误；a、b关于连线对称，场强等大反向，故同一试探电荷受力等大反向，D正确。",
+   "answer": "D",
+   "checkpointTags": [
+    "等量同种电荷连线与中垂线上的场强",
+    "常见电场的电场线分布",
+    "对称法求场强"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.5\"><path d=\"M160 15v170\" stroke-dasharray=\"5 4\"/><path d=\"M80 100h160\" stroke-dasharray=\"5 4\"/><path d=\"M80 100C70 60 60 40 45 20M80 100C95 55 115 35 135 18M240 100C250 60 260 40 275 20M240 100C225 55 205 35 185 18M80 100C70 140 60 160 45 180M80 100C95 145 115 165 135 182M240 100C250 140 260 160 275 180M240 100C225 145 205 165 185 182\"/><circle cx=\"80\" cy=\"100\" r=\"7\" fill=\"#fff\"/><circle cx=\"240\" cy=\"100\" r=\"7\" fill=\"#fff\"/></g><g font-size=\"15\" fill=\"#111\"><text x=\"62\" y=\"118\">A</text><text x=\"248\" y=\"118\">B</text><text x=\"152\" y=\"118\">O</text><text x=\"166\" y=\"62\">a</text><text x=\"166\" y=\"148\">b</text></g><g fill=\"#111\"><circle cx=\"160\" cy=\"100\" r=\"2.5\"/><circle cx=\"160\" cy=\"58\" r=\"2.5\"/><circle cx=\"160\" cy=\"142\" r=\"2.5\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.5\"><path d=\"M160 15v170\" stroke-dasharray=\"5 4\"/><path d=\"M80 100h160\" stroke-dasharray=\"5 4\"/><path d=\"M80 100C70 60 60 40 45 20M80 100C95 55 115 35 135 18M240 100C250 60 260 40 275 20M240 100C225 55 205 35 185 18M80 100C70 140 60 160 45 180M80 100C95 145 115 165 135 182M240 100C250 140 260 160 275 180M240 100C225 145 205 165 185 182\"/><circle cx=\"80\" cy=\"100\" r=\"7\" fill=\"#fff\"/><circle cx=\"240\" cy=\"100\" r=\"7\" fill=\"#fff\"/></g><g font-size=\"15\" fill=\"#111\"><text x=\"62\" y=\"118\">A</text><text x=\"248\" y=\"118\">B</text><text x=\"152\" y=\"118\">O</text><text x=\"166\" y=\"62\">a</text><text x=\"166\" y=\"148\">b</text></g><g fill=\"#111\"><circle cx=\"160\" cy=\"100\" r=\"2.5\"/><circle cx=\"160\" cy=\"58\" r=\"2.5\"/><circle cx=\"160\" cy=\"142\" r=\"2.5\"/></g></svg>",
+   "id": "mock-concept-01-physics-03",
+   "no": "3",
+   "options": [
+    "A. A、B可能为带等量异号的正、负电荷",
+    "B. A、B可能为带不等量的正电荷",
+    "C. a、b两点处无电场线，故其电场强度可能为零",
+    "D. 同一试探电荷在a、b两点处所受电场力大小相等，方向一定相反"
+   ],
+   "paperId": "mock-concept-01-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "必修三 9.3 电场 电场强度综合练习（解析版）",
+   "stem": "如图为真空中两点电荷A、B形成的电场中的一簇电场线，已知该电场线关于虚线对称，O点为A、B电荷连线的中点，a、b为其连线的中垂线上对称的两点，则下列说法正确的是（　）图示要点：电场线自A、B两处向外发出，关于中垂线和连线均对称。",
+   "subject": "物理",
+   "tags": [
+    "等量同种电荷",
+    "中垂线场强",
+    "对称性"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "双验一致（均为D）。两电荷之间场强同向不能抵消；$|Q_{1}|>|Q_{2}|$，零点在$Q_{2}$右侧。设距$Q_{2}$为$L$，由$\\frac{k|Q_{1}|}{(L+6\\ \\mathrm{cm})^{2}}=\\frac{k|Q_{2}|}{L^{2}}$得$L=6\\ \\mathrm{cm}$，故$x=12\\ \\mathrm{cm}$。",
+   "answer": "D",
+   "checkpointTags": [
+    "场强叠加原理",
+    "场强为零点的位置判断",
+    "点电荷的场强公式 E=kQ/r²"
+   ],
+   "id": "mock-concept-01-physics-04",
+   "no": "4",
+   "options": [
+    "A. $x=-6\\ \\mathrm{cm}$",
+    "B. $x=4\\ \\mathrm{cm}$",
+    "C. $x=8\\ \\mathrm{cm}$",
+    "D. $x=12\\ \\mathrm{cm}$"
+   ],
+   "paperId": "mock-concept-01-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "必修三 9.3 电场 电场强度综合练习（解析版）",
+   "stem": "真空中，带电荷量分别为$Q_{1}=+4.0\\times10^{-8}\\ \\mathrm{C}$和$Q_{2}=-1.0\\times10^{-8}\\ \\mathrm{C}$的两个点电荷，分别固定在$x$坐标轴$x=0$、$x=6\\ \\mathrm{cm}$的位置上。则$x$轴上电场强度为零的位置是（　）",
+   "subject": "物理",
+   "tags": [
+    "场强叠加",
+    "零点位置",
+    "点电荷场强"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "双验一致（均为D）。电场线方向未知，不能判定电性；由轨迹弯曲方向知电场力对a、b均做正功，两者速度均增大；a走向电场线稀疏处加速度减小，b走向密集处加速度增大。",
+   "answer": "D",
+   "checkpointTags": [
+    "电场线与带电粒子运动轨迹的区别",
+    "由电场线判断场强、电场力与加速度",
+    "电场线疏密与切线方向的读图"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\" width=\"320\" height=\"190\"><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.5\"><path d=\"M45 30L285 75M35 105h260M55 175L285 105\"/><path d=\"M180 145C150 95 115 70 75 62M180 145C205 105 235 92 268 95\" stroke-dasharray=\"6 4\"/></g><g font-size=\"16\" fill=\"#111\"><text x=\"52\" y=\"62\">a</text><text x=\"272\" y=\"92\">b</text><text x=\"172\" y=\"172\">M</text></g><circle cx=\"180\" cy=\"145\" r=\"3.5\" fill=\"#111\"/></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 190\" width=\"320\" height=\"190\"><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.5\"><path d=\"M45 30L285 75M35 105h260M55 175L285 105\"/><path d=\"M180 145C150 95 115 70 75 62M180 145C205 105 235 92 268 95\" stroke-dasharray=\"6 4\"/></g><g font-size=\"16\" fill=\"#111\"><text x=\"52\" y=\"62\">a</text><text x=\"272\" y=\"92\">b</text><text x=\"172\" y=\"172\">M</text></g><circle cx=\"180\" cy=\"145\" r=\"3.5\" fill=\"#111\"/></svg>",
+   "id": "mock-concept-01-physics-05",
+   "no": "5",
+   "options": [
+    "A. a一定带正电，b一定带负电",
+    "B. 电场力对a做正功，对b做负功",
+    "C. a的速度将减小，b的速度将增大",
+    "D. a的加速度将减小，b的加速度将增大"
+   ],
+   "paperId": "mock-concept-01-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "必修三 9.3 电场 电场强度综合练习（解析版）",
+   "stem": "实线为三条未知方向的电场线，从电场中的M点以相同的速度飞出a、b两个带电粒子，a、b的运动轨迹如图中虚线所示（a、b只受电场力作用），则（　）图示要点：三条电场线自左向右逐渐汇聚，M点在下方电场线上，a的轨迹向左上方弯曲，b的轨迹向右上方弯曲。",
+   "subject": "物理",
+   "tags": [
+    "轨迹与电场线",
+    "电场力做功",
+    "加速度"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "双验一致（均为A）。连线上距$q$为$x$处合场强$E=\\frac{kq}{x^{2}}+\\frac{kq}{(L-x)^{2}}$，关于中点对称，$x=\\frac{L}{2}$时最小且$E_{\\min}=\\frac{8kq}{L^{2}}>0$，靠近两电荷时趋于无穷大。",
+   "answer": "A",
+   "checkpointTags": [
+    "等量异种电荷连线与中垂线上的场强",
+    "场强叠加原理",
+    "点电荷的场强公式 E=kQ/r²"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" width=\"360\" height=\"230\"><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.5\"><path d=\"M35 95V20M35 95h125M50 30C60 80 105 80 118 30M195 95V20M195 95h125M210 30C220 92 265 92 278 30M35 205V130M35 205h125M50 140C65 190 105 195 122 178M195 205V130M195 205h125M210 140C230 195 260 205 282 190\"/><path d=\"M122 25v70M282 25v70M122 135v70M282 135v70\" stroke-dasharray=\"4 3\"/></g><g font-size=\"14\" fill=\"#111\"><text x=\"22\" y=\"30\">E</text><text x=\"182\" y=\"30\">E</text><text x=\"22\" y=\"140\">E</text><text x=\"182\" y=\"140\">E</text><text x=\"28\" y=\"112\">O q</text><text x=\"112\" y=\"112\">L -q</text><text x=\"188\" y=\"112\">O q</text><text x=\"272\" y=\"112\">L -q</text><text x=\"28\" y=\"222\">O q</text><text x=\"112\" y=\"222\">L -q</text><text x=\"188\" y=\"222\">O q</text><text x=\"272\" y=\"222\">L -q</text><text x=\"82\" y=\"124\">A</text><text x=\"242\" y=\"124\">B</text><text x=\"82\" y=\"228\">C</text><text x=\"242\" y=\"228\">D</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" width=\"360\" height=\"230\"><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.5\"><path d=\"M35 95V20M35 95h125M50 30C60 80 105 80 118 30M195 95V20M195 95h125M210 30C220 92 265 92 278 30M35 205V130M35 205h125M50 140C65 190 105 195 122 178M195 205V130M195 205h125M210 140C230 195 260 205 282 190\"/><path d=\"M122 25v70M282 25v70M122 135v70M282 135v70\" stroke-dasharray=\"4 3\"/></g><g font-size=\"14\" fill=\"#111\"><text x=\"22\" y=\"30\">E</text><text x=\"182\" y=\"30\">E</text><text x=\"22\" y=\"140\">E</text><text x=\"182\" y=\"140\">E</text><text x=\"28\" y=\"112\">O q</text><text x=\"112\" y=\"112\">L -q</text><text x=\"188\" y=\"112\">O q</text><text x=\"272\" y=\"112\">L -q</text><text x=\"28\" y=\"222\">O q</text><text x=\"112\" y=\"222\">L -q</text><text x=\"188\" y=\"222\">O q</text><text x=\"272\" y=\"222\">L -q</text><text x=\"82\" y=\"124\">A</text><text x=\"242\" y=\"124\">B</text><text x=\"82\" y=\"228\">C</text><text x=\"242\" y=\"228\">D</text></g></svg>",
+   "id": "mock-concept-01-physics-06",
+   "no": "6",
+   "options": [
+    "A. 曲线关于$x=\\frac{L}{2}$对称，两端趋于无穷大，中点处$E$取大于零的最小值",
+    "B. 曲线关于$x=\\frac{L}{2}$对称，两端趋于无穷大，中点处$E=0$",
+    "C. 曲线自左端高值下降，中点附近取大于零的最小值，右端$x=L$处为有限值",
+    "D. 曲线自左端高值下降，在$x=L$处$E=0$"
+   ],
+   "paperId": "mock-concept-01-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "必修三 9.3 电场 电场强度综合练习（解析版）",
+   "stem": "两带电荷量分别为$q$和$-q$的点电荷放在$x$轴上，相距为$L$（$q$在原点，$-q$在$x=L$处），能正确反映两电荷连线上场强大小$E$与$x$关系的是图（　）",
+   "subject": "物理",
+   "tags": [
+    "等量异种电荷",
+    "场强叠加",
+    "E-x图像"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "双验一致（均为B）。小球受重力、拉力与电场力三力平衡，拉力方向确定；电场力垂直于悬线时最小，$qE_{\\min}=mg\\sin60^{\\circ}$，得$E_{\\min}=\\frac{\\sqrt{3}mg}{2q}$。",
+   "answer": "B",
+   "checkpointTags": [
+    "悬挂带电小球的共点力平衡",
+    "匀强电场",
+    "电场力与场强的综合计算"
+   ],
+   "id": "mock-concept-01-physics-07",
+   "no": "7",
+   "options": [
+    "A. $\\frac{mg}{2q}$",
+    "B. $\\frac{\\sqrt{3}mg}{2q}$",
+    "C. $\\frac{2mg}{q}$",
+    "D. $\\frac{mg}{q}$"
+   ],
+   "paperId": "mock-concept-01-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "必修三 9.3 电场 电场强度综合练习（解析版）",
+   "stem": "一质量为$m$、带电荷量为$q$的小球用细线系住，线的一端固定在O点，若在空间加上匀强电场，平衡时线与竖直方向成$60^{\\circ}$角，则电场强度的最小值为（　）",
+   "subject": "物理",
+   "tags": [
+    "共点力平衡",
+    "匀强电场",
+    "最小值"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "双验一致（均为C）。a、d场强大小相等但方向不同；dc边上只有中点处电场力与速度垂直，电场力并非始终不做功；O点场强为零，负电荷自M加速至O、再减速至N，由对称性到N速度为零，C正确、D错误。",
+   "answer": "C",
+   "checkpointTags": [
+    "对称法求场强",
+    "场强叠加原理",
+    "静电力做功的特点（与路径无关）"
+   ],
+   "figureNote": "带电圆环与正方形abcd为三维透视图，平面重绘易误读点位关系，故不入考点匹配池；题干已转述各点位置要点。",
+   "id": "mock-concept-01-physics-08",
+   "matchExcluded": true,
+   "no": "8",
+   "options": [
+    "A. a、d两点处的电场强度相同",
+    "B. 将一试探电荷由d点沿dc边移动到c点的过程中电场力始终不做功",
+    "C. 若将一重力不计的负试探电荷从M点由静止释放，则试探电荷运动到N点时速度恰好为0",
+    "D. 若将一重力不计的负试探电荷从M点由静止释放后能运动到N点，则过O点时试探电荷的加速度最大"
+   ],
+   "paperId": "mock-concept-01-physics",
+   "province": "全国",
+   "score": 4,
+   "source": "必修三 9.3 电场 电场强度综合练习（解析版）",
+   "stem": "水平固定的圆环带正电荷，且电荷均匀分布，圆环圆心为O，MN为过O点的竖直线，且OM=ON，四边形abcd是以O为中心、MN为对称轴的正方形（a、b在环面上方，d、c在环面下方，a与d、b与c分别在MN同侧上下对称），其边长小于圆环的直径。则下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "带电圆环",
+    "对称性",
+    "电场力做功"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "双验一致（均为BD）。场强由场源决定，与试探电荷的电性和电荷量无关，A、C错误；负电荷受力与场强反向，B正确；由$F=qE_{A}$知电荷量加倍时受力加倍，D正确。注：本题考场强与试探电荷无关，未考试探电荷电荷量与体积须足够小等要求，故不打该零题考点标签。",
+   "answer": "BD",
+   "checkpointTags": [
+    "电场强度的定义式 E=F/q 与比值定义法",
+    "场强与电场力、电荷量的关系辨析（E 由场源决定）",
+    "场强的方向与单位"
+   ],
+   "id": "mock-concept-01-physics-09",
+   "no": "10",
+   "options": [
+    "A. 在A点放一个负试探电荷，A点的场强方向变为水平向左",
+    "B. 在A点放一个负试探电荷，它所受的电场力方向水平向左",
+    "C. 在A点放置一个电荷量为$2q$的试探电荷，则A点的场强变为$2E_{A}$",
+    "D. 在A点放置一个电荷量为$2q$的试探电荷，则它所受的电场力变为$2F$"
+   ],
+   "paperId": "mock-concept-01-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "必修三 9.3 电场 电场强度综合练习（解析版）",
+   "stem": "在电场中的某点A放一试探电荷$+q$，它所受到的电场力大小为$F$，方向水平向右，则A点的场强大小$E_{A}=\\frac{F}{q}$，方向水平向右。下列说法中正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "场强定义式",
+    "试探电荷",
+    "比值定义法"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "双验一致（均为CD）。电场线弯曲时轨迹不与电场线重合，速度方向一般不沿切线，A、B错误；正电荷受力与加速度方向均沿场强方向，即电场线切线方向，C、D正确。",
+   "answer": "CD",
+   "checkpointTags": [
+    "电场线与带电粒子运动轨迹的区别",
+    "由电场线判断场强、电场力与加速度",
+    "场强的方向与单位"
+   ],
+   "id": "mock-concept-01-physics-10",
+   "no": "11",
+   "options": [
+    "A. 点电荷的运动轨迹必与电场线重合",
+    "B. 点电荷的速度方向，必与所在点的电场线的切线方向一致",
+    "C. 点电荷的加速度方向，必与所在点的电场线的切线方向一致",
+    "D. 点电荷的受力方向，必与所在点的电场线的切线方向一致"
+   ],
+   "paperId": "mock-concept-01-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "必修三 9.3 电场 电场强度综合练习（解析版）",
+   "stem": "把质量为$m$的正点电荷$q$在电场中由静止释放，在它运动的过程中如果不计重力，下述说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "轨迹与电场线",
+    "加速度方向",
+    "正电荷受力"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "双验一致（均为ACD）。轨迹向电场线方向弯曲，电场力沿场强方向，粒子带正电；N处电场线较密、场强大，加速度较大；电场力做正功，N点动能较大。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "根据电场线判断电荷正负与场源",
+    "由电场线判断场强、电场力与加速度",
+    "库仑力做功与速度变化"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0 0L7 3.5L0 7z\" fill=\"#111\"/></marker></defs><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.5\"><path d=\"M55 185C95 110 150 45 225 18\" marker-end=\"url(#ar)\"/><path d=\"M155 188C175 115 205 55 245 25\" marker-end=\"url(#ar)\"/><path d=\"M255 190C250 120 258 60 282 28\" marker-end=\"url(#ar)\"/><path d=\"M105 140C160 138 220 118 262 82\" stroke-dasharray=\"6 4\"/></g><g font-size=\"16\" fill=\"#111\"><text x=\"82\" y=\"152\">M</text><text x=\"238\" y=\"78\">N</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 200\" width=\"320\" height=\"200\"><defs><marker id=\"ar\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0 0L7 3.5L0 7z\" fill=\"#111\"/></marker></defs><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.5\"><path d=\"M55 185C95 110 150 45 225 18\" marker-end=\"url(#ar)\"/><path d=\"M155 188C175 115 205 55 245 25\" marker-end=\"url(#ar)\"/><path d=\"M255 190C250 120 258 60 282 28\" marker-end=\"url(#ar)\"/><path d=\"M105 140C160 138 220 118 262 82\" stroke-dasharray=\"6 4\"/></g><g font-size=\"16\" fill=\"#111\"><text x=\"82\" y=\"152\">M</text><text x=\"238\" y=\"78\">N</text></g></svg>",
+   "id": "mock-concept-01-physics-11",
+   "no": "12",
+   "options": [
+    "A. 粒子必定带正电荷",
+    "B. 粒子在M点的加速度大于它在N点的加速度",
+    "C. 粒子在M点的加速度小于它在N点的加速度",
+    "D. 粒子在M点的动能小于它在N点的动能"
+   ],
+   "paperId": "mock-concept-01-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "必修三 9.3 电场 电场强度综合练习（解析版）",
+   "stem": "某静电场中的电场线如图所示，带电粒子在电场中仅受电场力作用，其运动轨迹如图中虚线所示，由M运动到N。以下说法正确的是（　）图示要点：三条电场线向上弯曲且箭头向上，右侧电场线较密集；虚线轨迹自左下M点向右上弯至N点。",
+   "subject": "物理",
+   "tags": [
+    "轨迹判断电性",
+    "电场线疏密",
+    "动能变化"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "双验一致（均为ACD）。等量异种电荷连线上场强方向均由正电荷指向负电荷，B、C关于O对称故场强相同，A、D大小相等方向相同，B选项错误；中垂线上O点场强最强，连线上O点场强最弱。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "等量异种电荷连线与中垂线上的场强",
+    "常见电场的电场线分布",
+    "电场线疏密与切线方向的读图"
+   ],
+   "figureNote": "原图含密集电场线图与点位图两幅，平面简化重绘易丢疏密信息，故不入考点匹配池；题干已转述各点相对位置。",
+   "id": "mock-concept-01-physics-12",
+   "matchExcluded": true,
+   "no": "13",
+   "options": [
+    "A. B、C两点场强大小和方向都相同",
+    "B. A、D两点场强大小相等，方向相反",
+    "C. E、O、F三点比较，O点场强最强",
+    "D. B、O、C三点比较，O点场强最弱"
+   ],
+   "paperId": "mock-concept-01-physics",
+   "province": "全国",
+   "score": 6,
+   "source": "必修三 9.3 电场 电场强度综合练习（解析版）",
+   "stem": "用电场线能很直观、很方便地比较电场中各点场强的强弱。等量异种点电荷形成电场，正电荷在左、负电荷在右，O是电荷连线的中点，E、F是连线中垂线上相对O对称的两点，B、C在连线上相对O对称（B靠正电荷、C靠负电荷），A、D也在连线上相对O对称（A在正电荷左侧、D在负电荷右侧）。则（　）",
+   "subject": "物理",
+   "tags": [
+    "等量异种电荷",
+    "连线场强",
+    "中垂线场强"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "双验一致（原答案（1）为0、（2）方向竖直向上或向下，大小公式在源文件中为图片缺失，独立求解补全并核对方向一致）。（1）两电荷在O点场强等大反向，合场强为0。（2）每电荷在O′点场强为$\\frac{kQ}{r^{2}}$，两场强夹角$60^{\\circ}$，合成得$E=2\\cdot\\frac{kQ}{r^{2}}\\cos30^{\\circ}=\\frac{\\sqrt{3}kQ}{r^{2}}$，方向沿中垂线背离中点。",
+   "answer": "（1）0；（2）$\\frac{\\sqrt{3}kQ}{r^{2}}$，方向沿中垂线背离连线中点（O′在连线上方时竖直向上，在下方时竖直向下）",
+   "checkpointTags": [
+    "等量同种电荷连线与中垂线上的场强",
+    "场强叠加原理",
+    "多电荷场强合成的计算题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"320\" height=\"180\"><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.5\"><path d=\"M70 135h180M70 135L160 40L250 135M160 40v95\" stroke-dasharray=\"0\"/><path d=\"M160 135v-95\" stroke-dasharray=\"5 4\"/><circle cx=\"70\" cy=\"135\" r=\"7\" fill=\"#fff\"/><circle cx=\"250\" cy=\"135\" r=\"7\" fill=\"#fff\"/></g><g font-size=\"15\" fill=\"#111\"><text x=\"52\" y=\"130\">A +Q</text><text x=\"258\" y=\"130\">B +Q</text><text x=\"152\" y=\"158\">O</text><text x=\"166\" y=\"38\">O′</text><text x=\"105\" y=\"82\">r</text><text x=\"208\" y=\"82\">r</text><text x=\"150\" y=\"128\">r</text></g><g fill=\"#111\"><circle cx=\"160\" cy=\"135\" r=\"2.5\"/><circle cx=\"160\" cy=\"40\" r=\"2.5\"/></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 180\" width=\"320\" height=\"180\"><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.5\"><path d=\"M70 135h180M70 135L160 40L250 135M160 40v95\" stroke-dasharray=\"0\"/><path d=\"M160 135v-95\" stroke-dasharray=\"5 4\"/><circle cx=\"70\" cy=\"135\" r=\"7\" fill=\"#fff\"/><circle cx=\"250\" cy=\"135\" r=\"7\" fill=\"#fff\"/></g><g font-size=\"15\" fill=\"#111\"><text x=\"52\" y=\"130\">A +Q</text><text x=\"258\" y=\"130\">B +Q</text><text x=\"152\" y=\"158\">O</text><text x=\"166\" y=\"38\">O′</text><text x=\"105\" y=\"82\">r</text><text x=\"208\" y=\"82\">r</text><text x=\"150\" y=\"128\">r</text></g><g fill=\"#111\"><circle cx=\"160\" cy=\"135\" r=\"2.5\"/><circle cx=\"160\" cy=\"40\" r=\"2.5\"/></g></svg>",
+   "id": "mock-concept-01-physics-13",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-concept-01-physics",
+   "province": "全国",
+   "score": 10,
+   "source": "必修三 9.3 电场 电场强度综合练习（解析版）",
+   "stem": "真空中，带电荷量均为$+Q$的点电荷A、B相距$r$，则（1）两点电荷连线的中点O的场强多大？（2）在中垂线上，距A、B两点都为$r$的O′点场强如何？",
+   "subject": "物理",
+   "tags": [
+    "等量同种电荷",
+    "场强叠加",
+    "矢量合成"
+   ],
+   "type": "解答",
+   "year": 2026
+  },
+  {
+   "analysis": "双验一致（原答案公式为图片缺失，独立求解与原解析所列方程组一致）。沿斜面：$F_{f}+mg\\sin\\theta=qE\\cos\\theta$；垂直斜面：$F_{N}=mg\\cos\\theta+qE\\sin\\theta$；又$F_{f}=\\mu F_{N}$，联立得$\\mu=\\frac{qE\\cos\\theta-mg\\sin\\theta}{mg\\cos\\theta+qE\\sin\\theta}$。",
+   "answer": "$\\mu=\\frac{qE\\cos\\theta-mg\\sin\\theta}{mg\\cos\\theta+qE\\sin\\theta}$",
+   "checkpointTags": [
+    "匀强电场",
+    "电场力与场强的综合计算",
+    "滑动摩擦力与公式 f=μN"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><defs><marker id=\"ar2\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0 0L7 3.5L0 7z\" fill=\"#111\"/></marker></defs><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.5\"><path d=\"M45 160L285 55L285 160z\"/><path d=\"M30 45h270M30 80h270M30 115h270\" marker-end=\"url(#ar2)\"/><rect x=\"78\" y=\"122\" width=\"34\" height=\"20\" transform=\"rotate(-24 95 132)\" fill=\"#fff\"/></g><g font-size=\"15\" fill=\"#111\"><text x=\"52\" y=\"158\">A</text><text x=\"288\" y=\"58\">B</text><text x=\"306\" y=\"84\">E</text><text x=\"108\" y=\"112\">v₀</text><text x=\"150\" y=\"158\">θ</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 190\" width=\"340\" height=\"190\"><defs><marker id=\"ar2\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0 0L7 3.5L0 7z\" fill=\"#111\"/></marker></defs><g stroke=\"#111\" fill=\"none\" stroke-width=\"1.5\"><path d=\"M45 160L285 55L285 160z\"/><path d=\"M30 45h270M30 80h270M30 115h270\" marker-end=\"url(#ar2)\"/><rect x=\"78\" y=\"122\" width=\"34\" height=\"20\" transform=\"rotate(-24 95 132)\" fill=\"#fff\"/></g><g font-size=\"15\" fill=\"#111\"><text x=\"52\" y=\"158\">A</text><text x=\"288\" y=\"58\">B</text><text x=\"306\" y=\"84\">E</text><text x=\"108\" y=\"112\">v₀</text><text x=\"150\" y=\"158\">θ</text></g></svg>",
+   "id": "mock-concept-01-physics-14",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-concept-01-physics",
+   "province": "全国",
+   "score": 10,
+   "source": "必修三 9.3 电场 电场强度综合练习（解析版）",
+   "stem": "把一个倾角为$\\theta$的绝缘斜面固定在匀强电场中，电场方向水平向右，电场强度大小为$E$，有一质量为$m$、带电荷量为$+q$的物体以初速度$v_{0}$从A端滑上斜面，恰好能沿斜面匀速运动，求物体与斜面间的动摩擦因数。",
+   "subject": "物理",
+   "tags": [
+    "匀强电场",
+    "斜面平衡",
+    "动摩擦因数"
+   ],
+   "type": "解答",
+   "year": 2026
+  }
+ ]
+}
