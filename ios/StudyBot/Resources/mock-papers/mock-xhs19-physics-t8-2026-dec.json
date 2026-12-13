@@ -1,0 +1,465 @@
+{
+ "answerNote": "原卷12页：前6页为试卷（15题，满分100分），后6页为参考答案、多维细目表。15题逐题独立复算与原答案一致（单选A D C B C B D，多选BD、ABC、ACD，实验与计算答案均复算一致），全收无跳过。注意：文件名与任务称河北八省联考T8联盟高三12月检测，卷面标题为高三12月检测训练、页脚标SX，province暂按任务记河北，合入时请核来源地区；年份按任务记2026（原文件名为25-26学年）。",
+ "paper": {
+  "duration": 75,
+  "id": "mock-xhs19-physics-t8-2026-dec",
+  "province": "河北",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2026
+ },
+ "questions": [
+  {
+   "analysis": "静电屏蔽使金属盒内部场强为零，$E_B=0$；$A$点离带负电小球近，$E_A>E_C$，故$E_A>E_C>E_B$，B错。金属盒左侧感应出正电荷，电场线由正电荷指向左侧负电小球，左侧面附近电场方向水平向左，C错。静电平衡的金属盒是等势体，左、右侧面电势相同，D错。以无限远处为零电势点，$A$靠近负电小球电势最低，$B$为等势体的一部分电势居中，$C$远离负电小球电势最高，$\\varphi_A<\\varphi_B<\\varphi_C$，A对。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "静电屏蔽（腔内/腔外屏蔽）",
+    "静电平衡状态与导体的电荷分布",
+    "电势的标量性、正负与高低判断"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><circle cx=\"70\" cy=\"110\" r=\"14\" fill=\"none\"/><text x=\"64\" y=\"116\" fill=\"black\" stroke=\"none\">-</text><circle cx=\"130\" cy=\"110\" r=\"3\" fill=\"black\"/><text x=\"136\" y=\"106\" fill=\"black\" stroke=\"none\">A</text><rect x=\"175\" y=\"65\" width=\"90\" height=\"90\" fill=\"none\"/><polyline points=\"175,65 205,40 295,40 265,65\"/><line x1=\"295\" y1=\"40\" x2=\"295\" y2=\"130\"/><line x1=\"265\" y1=\"155\" x2=\"295\" y2=\"130\"/><line x1=\"205\" y1=\"40\" x2=\"205\" y2=\"130\" stroke-dasharray=\"4 3\"/><line x1=\"205\" y1=\"130\" x2=\"265\" y2=\"130\" stroke-dasharray=\"4 3\"/><circle cx=\"220\" cy=\"110\" r=\"3\" fill=\"black\"/><text x=\"226\" y=\"106\" fill=\"black\" stroke=\"none\">B</text><circle cx=\"315\" cy=\"110\" r=\"3\" fill=\"black\"/><text x=\"320\" y=\"106\" fill=\"black\" stroke=\"none\">C</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><circle cx=\"70\" cy=\"110\" r=\"14\" fill=\"none\"/><text x=\"64\" y=\"116\" fill=\"black\" stroke=\"none\">-</text><circle cx=\"130\" cy=\"110\" r=\"3\" fill=\"black\"/><text x=\"136\" y=\"106\" fill=\"black\" stroke=\"none\">A</text><rect x=\"175\" y=\"65\" width=\"90\" height=\"90\" fill=\"none\"/><polyline points=\"175,65 205,40 295,40 265,65\"/><line x1=\"295\" y1=\"40\" x2=\"295\" y2=\"130\"/><line x1=\"265\" y1=\"155\" x2=\"295\" y2=\"130\"/><line x1=\"205\" y1=\"40\" x2=\"205\" y2=\"130\" stroke-dasharray=\"4 3\"/><line x1=\"205\" y1=\"130\" x2=\"265\" y2=\"130\" stroke-dasharray=\"4 3\"/><circle cx=\"220\" cy=\"110\" r=\"3\" fill=\"black\"/><text x=\"226\" y=\"106\" fill=\"black\" stroke=\"none\">B</text><circle cx=\"315\" cy=\"110\" r=\"3\" fill=\"black\"/><text x=\"320\" y=\"106\" fill=\"black\" stroke=\"none\">C</text></g></svg>",
+   "id": "mock-xhs19-physics-t8-2026-dec-1",
+   "no": "1",
+   "options": [
+    "A. $\\varphi_A<\\varphi_B<\\varphi_C$",
+    "B. $E_A>E_B>E_C$",
+    "C. 金属盒左侧面附近电场方向水平向右",
+    "D. 金属盒左、右侧面电势不同"
+   ],
+   "paperId": "mock-xhs19-physics-t8-2026-dec",
+   "province": "河北",
+   "score": 4,
+   "source": "小红书19批河北八省联考T8联盟高三12月检测物理第1题",
+   "stem": "一立方体金属盒的左侧放一带负电的带电小球，$A$、$B$、$C$三点如图所示，其中$B$点在盒内，$A$、$C$点在盒外（$A$在小球与金属盒之间，$C$在金属盒右侧），用$E_A$、$E_B$、$E_C$分别表示三点的电场强度大小，$\\varphi_A$、$\\varphi_B$、$\\varphi_C$分别表示三点电势，则下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "静电屏蔽",
+    "静电平衡",
+    "电势高低"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "质点$A$的加速度始终非负，$0\\sim t_1$做加速度增大的加速运动，$t_1\\sim t_2$做加速度减小的加速运动，A错。$a$-$t$图线与坐标轴所围面积表示速度变化量，$t_1$时刻速度为$t_2$时刻速度的一半，C错。质点$B$在两段时间内加速度大小相同、方向相反，B错。$v$-$t$图线与坐标轴所围面积表示位移，两段位移相等，故$0\\sim t_2$位移为$0\\sim t_1$位移的$2$倍，D对。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "v–t 图像的斜率与面积",
+    "加速度的方向与速度变化量",
+    "加速与减速的判断（a 与 v 的方向关系）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><line x1=\"45\" y1=\"160\" x2=\"150\" y2=\"160\"/><line x1=\"45\" y1=\"160\" x2=\"45\" y2=\"40\"/><polyline points=\"45,160 95,60 145,160\"/><line x1=\"95\" y1=\"60\" x2=\"95\" y2=\"160\" stroke-dasharray=\"4 3\"/><text x=\"88\" y=\"176\" fill=\"black\" stroke=\"none\">t₁</text><text x=\"138\" y=\"176\" fill=\"black\" stroke=\"none\">t₂</text><text x=\"30\" y=\"64\" fill=\"black\" stroke=\"none\">a₀</text><text x=\"70\" y=\"190\" fill=\"black\" stroke=\"none\">甲 a-t</text><line x1=\"200\" y1=\"160\" x2=\"320\" y2=\"160\"/><line x1=\"200\" y1=\"160\" x2=\"200\" y2=\"40\"/><polyline points=\"200,160 255,60 310,160\"/><line x1=\"255\" y1=\"60\" x2=\"255\" y2=\"160\" stroke-dasharray=\"4 3\"/><text x=\"248\" y=\"176\" fill=\"black\" stroke=\"none\">t₁</text><text x=\"303\" y=\"176\" fill=\"black\" stroke=\"none\">t₂</text><text x=\"182\" y=\"64\" fill=\"black\" stroke=\"none\">v₀</text><text x=\"230\" y=\"190\" fill=\"black\" stroke=\"none\">乙 v-t</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><line x1=\"45\" y1=\"160\" x2=\"150\" y2=\"160\"/><line x1=\"45\" y1=\"160\" x2=\"45\" y2=\"40\"/><polyline points=\"45,160 95,60 145,160\"/><line x1=\"95\" y1=\"60\" x2=\"95\" y2=\"160\" stroke-dasharray=\"4 3\"/><text x=\"88\" y=\"176\" fill=\"black\" stroke=\"none\">t₁</text><text x=\"138\" y=\"176\" fill=\"black\" stroke=\"none\">t₂</text><text x=\"30\" y=\"64\" fill=\"black\" stroke=\"none\">a₀</text><text x=\"70\" y=\"190\" fill=\"black\" stroke=\"none\">甲 a-t</text><line x1=\"200\" y1=\"160\" x2=\"320\" y2=\"160\"/><line x1=\"200\" y1=\"160\" x2=\"200\" y2=\"40\"/><polyline points=\"200,160 255,60 310,160\"/><line x1=\"255\" y1=\"60\" x2=\"255\" y2=\"160\" stroke-dasharray=\"4 3\"/><text x=\"248\" y=\"176\" fill=\"black\" stroke=\"none\">t₁</text><text x=\"303\" y=\"176\" fill=\"black\" stroke=\"none\">t₂</text><text x=\"182\" y=\"64\" fill=\"black\" stroke=\"none\">v₀</text><text x=\"230\" y=\"190\" fill=\"black\" stroke=\"none\">乙 v-t</text></g></svg>",
+   "id": "mock-xhs19-physics-t8-2026-dec-2",
+   "no": "2",
+   "options": [
+    "A. 质点$A$在$0\\sim t_1$时间内为加速运动，$t_1\\sim t_2$时间内为减速运动",
+    "B. 质点$B$在$0\\sim t_1$和$t_1\\sim t_2$时间内，加速度相同",
+    "C. 质点$A$在$t_1$时刻速度为$t_2$时刻速度的$2$倍",
+    "D. 质点$B$在$0\\sim t_2$时间内位移为$0\\sim t_1$时间内位移的$2$倍"
+   ],
+   "paperId": "mock-xhs19-physics-t8-2026-dec",
+   "province": "河北",
+   "score": 4,
+   "source": "小红书19批河北八省联考T8联盟高三12月检测物理第2题",
+   "stem": "两质点$A$和$B$，初速度为零，在同一条直线上运动。质点$A$的$a$-$t$图像如图甲所示（$a$先线性增大到$a_0$再线性减小到零，峰值时刻为$t_1$，$a$为零时刻为$t_2$），质点$B$的$v$-$t$图像如图乙所示（$v$先线性增大到$v_0$再线性减小到零，峰值时刻为$t_1$，$v$为零时刻为$t_2$），$t_2=2t_1$，则下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "a-t图像",
+    "v-t图像"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "峰值$I_m=10\\sqrt2\\ \\mathrm A$，$\\omega=\\dfrac{2\\pi}{T}=100\\pi\\ \\mathrm{rad/s}$，瞬时值$i=10\\sqrt2\\sin100\\pi t\\ (\\mathrm A)$，A错。有效值$I=\\dfrac{I_m}{\\sqrt2}=10\\ \\mathrm A$，B错。$\\dfrac{1}{4}T\\sim\\dfrac{3}{4}T$内正、负半周对称，通过横截面的净电荷量为零，平均值为$0$，C对。热量$Q=I^2Rt=10^2\\times10\\times60=6\\times10^4\\ \\mathrm J$，D错。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "峰值与瞬时值",
+    "有效值的计算",
+    "平均值与电荷量"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><line x1=\"50\" y1=\"110\" x2=\"320\" y2=\"110\"/><line x1=\"50\" y1=\"190\" x2=\"50\" y2=\"30\"/><path d=\"M50,110 C80,30 110,30 125,110 C140,190 170,190 200,110 C230,30 260,30 275,110\"/><line x1=\"125\" y1=\"110\" x2=\"125\" y2=\"190\" stroke-dasharray=\"4 3\"/><line x1=\"200\" y1=\"110\" x2=\"200\" y2=\"190\" stroke-dasharray=\"4 3\"/><line x1=\"275\" y1=\"110\" x2=\"275\" y2=\"190\" stroke-dasharray=\"4 3\"/><text x=\"8\" y=\"58\" fill=\"black\" stroke=\"none\">10√2</text><text x=\"2\" y=\"168\" fill=\"black\" stroke=\"none\">-10√2</text><text x=\"118\" y=\"206\" fill=\"black\" stroke=\"none\">1</text><text x=\"193\" y=\"206\" fill=\"black\" stroke=\"none\">2</text><text x=\"268\" y=\"206\" fill=\"black\" stroke=\"none\">3</text><text x=\"282\" y=\"128\" fill=\"black\" stroke=\"none\">t/(×10-2 s)</text><text x=\"56\" y=\"26\" fill=\"black\" stroke=\"none\">i/A</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><line x1=\"50\" y1=\"110\" x2=\"320\" y2=\"110\"/><line x1=\"50\" y1=\"190\" x2=\"50\" y2=\"30\"/><path d=\"M50,110 C80,30 110,30 125,110 C140,190 170,190 200,110 C230,30 260,30 275,110\"/><line x1=\"125\" y1=\"110\" x2=\"125\" y2=\"190\" stroke-dasharray=\"4 3\"/><line x1=\"200\" y1=\"110\" x2=\"200\" y2=\"190\" stroke-dasharray=\"4 3\"/><line x1=\"275\" y1=\"110\" x2=\"275\" y2=\"190\" stroke-dasharray=\"4 3\"/><text x=\"8\" y=\"58\" fill=\"black\" stroke=\"none\">10√2</text><text x=\"2\" y=\"168\" fill=\"black\" stroke=\"none\">-10√2</text><text x=\"118\" y=\"206\" fill=\"black\" stroke=\"none\">1</text><text x=\"193\" y=\"206\" fill=\"black\" stroke=\"none\">2</text><text x=\"268\" y=\"206\" fill=\"black\" stroke=\"none\">3</text><text x=\"282\" y=\"128\" fill=\"black\" stroke=\"none\">t/(×10-2 s)</text><text x=\"56\" y=\"26\" fill=\"black\" stroke=\"none\">i/A</text></g></svg>",
+   "id": "mock-xhs19-physics-t8-2026-dec-3",
+   "no": "3",
+   "options": [
+    "A. 该交变电流的瞬时值表达式为$i=20\\sin100\\pi t\\ (\\mathrm A)$",
+    "B. 该交变电流的有效值为$10\\sqrt2\\ \\mathrm A$",
+    "C. 该交变电流在$\\dfrac{1}{4}T\\sim\\dfrac{3}{4}T$时间内电流的平均值为$0$",
+    "D. 若将一个阻值为$10\\ \\Omega$的定值电阻接入该电路，电阻在$1$分钟内产生的热量为$1.2\\times10^4\\ \\mathrm J$"
+   ],
+   "paperId": "mock-xhs19-physics-t8-2026-dec",
+   "province": "河北",
+   "score": 4,
+   "source": "小红书19批河北八省联考T8联盟高三12月检测物理第3题",
+   "stem": "某科技公司研发的新型家用光伏储能系统中，太阳能电池板输出的正弦式交变电流经转换器处理后，其电流随时间变化的图像如图所示（峰值$10\\sqrt2\\ \\mathrm A$，周期$2\\times10^{-2}\\ \\mathrm s$）。下列关于该交变电流“四值”的说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "交变电流四值",
+    "有效值与平均值"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "临界角满足$\\sin C=\\dfrac{1}{n}=\\dfrac{1}{\\sqrt3}$，$C\\ne60^\\circ$，A错。光平行于$AC$射入$AB$边，即垂直$AB$入射，方向不变到达$BC$边；等腰直角三棱镜$\\angle B=45^\\circ$，光在$BC$边的入射角为$45^\\circ$，$\\sin45^\\circ>\\sin C$，满足全反射条件，B对。光在棱镜中速度$v=\\dfrac{c}{n}=\\dfrac{\\sqrt3}{3}c$，C错。折射率增大时$\\sin C$减小，临界角变小，D错。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "临界角",
+    "全反射现象与条件",
+    "折射率与光速、波长的关系"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><polyline points=\"90,170 90,40 230,170 90,170\"/><rect x=\"90\" y=\"152\" width=\"18\" height=\"18\" fill=\"none\"/><line x1=\"160\" y1=\"205\" x2=\"160\" y2=\"170\"/><line x1=\"160\" y1=\"170\" x2=\"205\" y2=\"128\"/><text x=\"76\" y=\"176\" fill=\"black\" stroke=\"none\">A</text><text x=\"234\" y=\"176\" fill=\"black\" stroke=\"none\">B</text><text x=\"82\" y=\"36\" fill=\"black\" stroke=\"none\">C</text><text x=\"156\" y=\"190\" fill=\"black\" stroke=\"none\">D</text><text x=\"120\" y=\"120\" fill=\"black\" stroke=\"none\">n=√3</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><polyline points=\"90,170 90,40 230,170 90,170\"/><rect x=\"90\" y=\"152\" width=\"18\" height=\"18\" fill=\"none\"/><line x1=\"160\" y1=\"205\" x2=\"160\" y2=\"170\"/><line x1=\"160\" y1=\"170\" x2=\"205\" y2=\"128\"/><text x=\"76\" y=\"176\" fill=\"black\" stroke=\"none\">A</text><text x=\"234\" y=\"176\" fill=\"black\" stroke=\"none\">B</text><text x=\"82\" y=\"36\" fill=\"black\" stroke=\"none\">C</text><text x=\"156\" y=\"190\" fill=\"black\" stroke=\"none\">D</text><text x=\"120\" y=\"120\" fill=\"black\" stroke=\"none\">n=√3</text></g></svg>",
+   "id": "mock-xhs19-physics-t8-2026-dec-4",
+   "no": "4",
+   "options": [
+    "A. 该棱镜对该单色光的临界角为$60^\\circ$",
+    "B. 该单色光在$BC$边会发生全反射",
+    "C. 该单色光在棱镜中的传播速度为$\\sqrt3c$",
+    "D. 若增大棱镜折射率，临界角会变大"
+   ],
+   "paperId": "mock-xhs19-physics-t8-2026-dec",
+   "province": "河北",
+   "score": 4,
+   "source": "小红书19批河北八省联考T8联盟高三12月检测物理第4题",
+   "stem": "为实现高精度环境监测，某团队研发了一款基于光的全反射原理的光纤传感模块，其核心部件为一等腰直角三棱镜$ABC$（$\\angle A=90^\\circ$，$AB=AC$，$A$为左下直角顶点，$C$为左上顶点，$B$为右下顶点），棱镜折射率$n=\\sqrt3$，光纤射出的一束单色光从$AB$边的中点$D$平行于$AC$边射入棱镜，传播过程始终在棱镜截面内。已知光在真空中的速度为$c$，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "临界角",
+    "全反射",
+    "折射率与光速"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "在拉格朗日点，两者绕太阳运动的周期与地球相同，角速度相同，B错。由$v=\\omega r$，$L_1$处轨道半径较小，嫦娥五号线速度小于人造卫星，A错。由$a=\\omega^2r$，嫦娥五号向心加速度小于人造卫星，C对。向心力$F_n=m\\omega^2r$还与质量有关，两者质量关系未知，无法比较，D错。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "线速度与角速度",
+    "v、ω、T 的关系与向心加速度 a=v²/r=ω²r",
+    "人造卫星的轨道与运行参量"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><circle cx=\"140\" cy=\"110\" r=\"80\" fill=\"none\" stroke-dasharray=\"5 4\"/><circle cx=\"140\" cy=\"110\" r=\"62\" fill=\"none\" stroke-dasharray=\"5 4\"/><circle cx=\"140\" cy=\"110\" r=\"44\" fill=\"none\" stroke-dasharray=\"5 4\"/><circle cx=\"140\" cy=\"110\" r=\"10\" fill=\"black\"/><circle cx=\"202\" cy=\"110\" r=\"7\" fill=\"black\"/><circle cx=\"178\" cy=\"110\" r=\"3\" fill=\"black\"/><circle cx=\"222\" cy=\"110\" r=\"3\" fill=\"black\"/><text x=\"118\" y=\"140\" fill=\"black\" stroke=\"none\">太阳</text><text x=\"192\" y=\"140\" fill=\"black\" stroke=\"none\">地球</text><text x=\"168\" y=\"100\" fill=\"black\" stroke=\"none\">L₁</text><text x=\"216\" y=\"100\" fill=\"black\" stroke=\"none\">L₂</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><circle cx=\"140\" cy=\"110\" r=\"80\" fill=\"none\" stroke-dasharray=\"5 4\"/><circle cx=\"140\" cy=\"110\" r=\"62\" fill=\"none\" stroke-dasharray=\"5 4\"/><circle cx=\"140\" cy=\"110\" r=\"44\" fill=\"none\" stroke-dasharray=\"5 4\"/><circle cx=\"140\" cy=\"110\" r=\"10\" fill=\"black\"/><circle cx=\"202\" cy=\"110\" r=\"7\" fill=\"black\"/><circle cx=\"178\" cy=\"110\" r=\"3\" fill=\"black\"/><circle cx=\"222\" cy=\"110\" r=\"3\" fill=\"black\"/><text x=\"118\" y=\"140\" fill=\"black\" stroke=\"none\">太阳</text><text x=\"192\" y=\"140\" fill=\"black\" stroke=\"none\">地球</text><text x=\"168\" y=\"100\" fill=\"black\" stroke=\"none\">L₁</text><text x=\"216\" y=\"100\" fill=\"black\" stroke=\"none\">L₂</text></g></svg>",
+   "id": "mock-xhs19-physics-t8-2026-dec-5",
+   "no": "5",
+   "options": [
+    "A. 嫦娥五号的线速度大于人造卫星的线速度",
+    "B. 嫦娥五号的角速度大于地球公转的角速度",
+    "C. 嫦娥五号绕太阳运动的向心加速度一定小于人造卫星的向心加速度",
+    "D. 嫦娥五号绕太阳运动的向心力一定大于人造卫星的向心力"
+   ],
+   "paperId": "mock-xhs19-physics-t8-2026-dec",
+   "province": "河北",
+   "score": 4,
+   "source": "小红书19批河北八省联考T8联盟高三12月检测物理第5题",
+   "stem": "太阳和地球所在的连线上有如图所示的两个拉格朗日点$L_1$、$L_2$，$L_1$在地球轨道内侧，$L_2$在地球轨道外侧。有一颗人造卫星处在$L_2$点，嫦娥五号轨道器在地面飞控人员精确控制下成功被日地拉格朗日$L_1$点捕获，$L_2$处人造卫星和$L_1$处嫦娥五号会在太阳与地球引力的共同作用下，保持与地球同步绕太阳做匀速圆周运动。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "拉格朗日点",
+    "同步圆周运动",
+    "线速度与向心加速度"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "轻绳拉力对小球做功，小球机械能不守恒；小球与物块组成的系统机械能守恒，A错。小球到$A$点时绳长$CA=\\sqrt2R$，物块上升$\\sqrt2R$；小球速度$v$沿水平方向，沿绳方向分量为$v\\cos45^\\circ=\\dfrac{\\sqrt2}{2}v$，即物块速度。系统机械能守恒：$m_1gR-m_2g\\sqrt2R=\\dfrac{1}{2}m_1v²+\\dfrac{1}{2}m_2\\left(\\dfrac{\\sqrt2}{2}v\\right)^2$，代入$m_1=4m_2$得$v=\\dfrac{2}{3}\\sqrt{(4-\\sqrt2)gR}$，B对。轻绳对小球做负功、对物块做正功，两者大小相等，C错。轻绳拉力不等于$m_2g$，对物块做功不等于$\\sqrt2m_2gR$，D错。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "系统（连接体、弹簧）的机械能守恒",
+    "关联速度问题（绳、杆端点的速度分解）",
+    "功与能的对应关系汇总（一一对应）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><line x1=\"80\" y1=\"50\" x2=\"215\" y2=\"50\" stroke-dasharray=\"5 4\"/><line x1=\"80\" y1=\"50\" x2=\"80\" y2=\"170\" stroke-dasharray=\"5 4\"/><path d=\"M215,50 A135,135 0 0,0 80,170\"/><circle cx=\"215\" cy=\"50\" r=\"11\" fill=\"none\"/><circle cx=\"198\" cy=\"62\" r=\"9\" fill=\"black\"/><line x1=\"215\" y1=\"61\" x2=\"215\" y2=\"175\"/><rect x=\"202\" y=\"175\" width=\"26\" height=\"20\" fill=\"none\"/><text x=\"66\" y=\"46\" fill=\"black\" stroke=\"none\">O</text><text x=\"222\" y=\"44\" fill=\"black\" stroke=\"none\">C</text><text x=\"62\" y=\"176\" fill=\"black\" stroke=\"none\">A</text><text x=\"178\" y=\"70\" fill=\"black\" stroke=\"none\">m₁</text><text x=\"232\" y=\"192\" fill=\"black\" stroke=\"none\">m₂</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><line x1=\"80\" y1=\"50\" x2=\"215\" y2=\"50\" stroke-dasharray=\"5 4\"/><line x1=\"80\" y1=\"50\" x2=\"80\" y2=\"170\" stroke-dasharray=\"5 4\"/><path d=\"M215,50 A135,135 0 0,0 80,170\"/><circle cx=\"215\" cy=\"50\" r=\"11\" fill=\"none\"/><circle cx=\"198\" cy=\"62\" r=\"9\" fill=\"black\"/><line x1=\"215\" y1=\"61\" x2=\"215\" y2=\"175\"/><rect x=\"202\" y=\"175\" width=\"26\" height=\"20\" fill=\"none\"/><text x=\"66\" y=\"46\" fill=\"black\" stroke=\"none\">O</text><text x=\"222\" y=\"44\" fill=\"black\" stroke=\"none\">C</text><text x=\"62\" y=\"176\" fill=\"black\" stroke=\"none\">A</text><text x=\"178\" y=\"70\" fill=\"black\" stroke=\"none\">m₁</text><text x=\"232\" y=\"192\" fill=\"black\" stroke=\"none\">m₂</text></g></svg>",
+   "id": "mock-xhs19-physics-t8-2026-dec-6",
+   "no": "6",
+   "options": [
+    "A. 小球的机械能守恒",
+    "B. 到达$A$点时小球的速度大小为$\\dfrac{2}{3}\\sqrt{(4-\\sqrt2)gR}$",
+    "C. 轻绳对物块所做的功比轻绳对小球所做的功多",
+    "D. 轻绳对物块做功为$\\sqrt2m_2gR$"
+   ],
+   "paperId": "mock-xhs19-physics-t8-2026-dec",
+   "province": "河北",
+   "score": 4,
+   "source": "小红书19批河北八省联考T8联盟高三12月检测物理第6题",
+   "stem": "如图所示，半径为$R$的四分之一圆弧支架竖直放置，与圆心$O$等高的圆弧边缘$C$点处有一小滑轮，一轻绳两端系着质量分别为$m_1$与$m_2$的小球和物块，挂在定滑轮两边，且$m_1=4m_2$，开始时小球和物块均静止，且能视为质点，不计一切摩擦，重力加速度为$g$。小球从$C$点静止释放直到小球到达圆弧的$A$点（圆弧最低点，位于$O$正下方）的过程中，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "系统机械能守恒",
+    "关联速度",
+    "绳连接体"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "初始时三对电荷间距均为$L$，每对电势能为$q\\cdot k\\dfrac{q}{L}=\\dfrac{kq^2}{L}$，系统电势能为$\\dfrac{3kq^2}{L}$，A错。系统竖直方向合外力不为零（重力与支持力不等），仅水平方向动量守恒，B错。小球$A$速度最大时其水平方向受力平衡，杆对$A$的弹力大于$B$对$A$的库仑力；同理杆对$B$的弹力大于库仑力，$B$的加速度大于$g$，C错。$B$下落过程系统机械能与电势能之和不变。$B$落地时由几何关系$A$、$C$速度为零，$B$下落高度$h=\\dfrac{\\sqrt3L}{2}$，末态$A$、$C$间距$2L$，系统电势能$E_p'=\\dfrac{kq^2}{L}+\\dfrac{kq^2}{L}+\\dfrac{kq^2}{2L}=\\dfrac{5kq^2}{2L}$。由能量守恒$\\dfrac{3kq^2}{L}-\\dfrac{5kq^2}{2L}+mgh=\\dfrac{1}{2}mv²$，得$v=\\sqrt{\\dfrac{kq^2}{mL}+\\sqrt3gL}$，D对。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "电势的定义式 φ=Ep/q",
+    "矢量性与分方向守恒",
+    "电场力做功与能量转化的综合计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><line x1=\"40\" y1=\"175\" x2=\"320\" y2=\"175\"/><polyline points=\"40,175 55,187 70,175 85,187 100,175 115,187 130,175 145,187 160,175 175,187 190,175 205,187 220,175 235,187 250,175 265,187 280,175 295,187 310,175\"/><circle cx=\"95\" cy=\"160\" r=\"15\" fill=\"none\"/><circle cx=\"265\" cy=\"160\" r=\"15\" fill=\"none\"/><circle cx=\"180\" cy=\"72\" r=\"15\" fill=\"none\"/><line x1=\"108\" y1=\"150\" x2=\"168\" y2=\"82\"/><line x1=\"252\" y1=\"150\" x2=\"192\" y2=\"82\"/><text x=\"88\" y=\"166\" fill=\"black\" stroke=\"none\">+A</text><text x=\"258\" y=\"166\" fill=\"black\" stroke=\"none\">+C</text><text x=\"172\" y=\"78\" fill=\"black\" stroke=\"none\">+B</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><line x1=\"40\" y1=\"175\" x2=\"320\" y2=\"175\"/><polyline points=\"40,175 55,187 70,175 85,187 100,175 115,187 130,175 145,187 160,175 175,187 190,175 205,187 220,175 235,187 250,175 265,187 280,175 295,187 310,175\"/><circle cx=\"95\" cy=\"160\" r=\"15\" fill=\"none\"/><circle cx=\"265\" cy=\"160\" r=\"15\" fill=\"none\"/><circle cx=\"180\" cy=\"72\" r=\"15\" fill=\"none\"/><line x1=\"108\" y1=\"150\" x2=\"168\" y2=\"82\"/><line x1=\"252\" y1=\"150\" x2=\"192\" y2=\"82\"/><text x=\"88\" y=\"166\" fill=\"black\" stroke=\"none\">+A</text><text x=\"258\" y=\"166\" fill=\"black\" stroke=\"none\">+C</text><text x=\"172\" y=\"78\" fill=\"black\" stroke=\"none\">+B</text></g></svg>",
+   "id": "mock-xhs19-physics-t8-2026-dec-7",
+   "no": "7",
+   "options": [
+    "A. 初始时刻，小球$A$、$B$、$C$系统所具有的电势能为$\\dfrac{6kq^2}{L}$",
+    "B. 解除小球$A$、$C$的锁定后，小球$A$、$B$、$C$组成的系统动量守恒",
+    "C. 小球$A$速度最大时，小球$B$的加速度大小为$g$",
+    "D. 小球$B$刚落到地面时，速度大小为$\\sqrt{\\dfrac{kq^2}{mL}+\\sqrt3gL}$"
+   ],
+   "paperId": "mock-xhs19-physics-t8-2026-dec",
+   "province": "河北",
+   "score": 4,
+   "source": "小红书19批河北八省联考T8联盟高三12月检测物理第7题",
+   "stem": "有三个完全相同的带正电的绝缘小球$A$、$B$、$C$处于同一竖直平面内，质量均为$m$，电荷量均为$+q$，小球$A$、$C$在光滑绝缘水平面上，小球$A$、$B$之间与小球$B$、$C$之间各用一根长为$L$的轻杆连接，小球$A$、$C$用绝缘装置固定，小球$A$、$B$、$C$恰构成正三角形并锁定，如图所示。现解除绝缘装置对小球$A$、$C$的锁定，小球$B$将向下运动落到地面。已知以无限远处为零电势点，距离电荷量为$Q$的点电荷$r$处的电势为$k\\dfrac{Q}{r}$，重力加速度为$g$，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "系统电势能",
+    "水平方向动量守恒",
+    "能量守恒"
+   ],
+   "type": "单选",
+   "year": 2026
+  },
+  {
+   "analysis": "运动员从接触海绵垫到速度减为零，动量变化量固定，由动量定理合外力冲量也固定，A、C错。海绵垫延长了接触时间$\\Delta t$，由$F\\Delta t=\\Delta p$知合外力减小，从而海绵垫弹力减小、动量变化率$\\dfrac{\\Delta p}{\\Delta t}$减小，B、D对。故选BD。",
+   "answer": "BD",
+   "checkpointTags": [
+    "动量的变化量 Δp",
+    "缓冲与增力：动量定理的生活应用"
+   ],
+   "id": "mock-xhs19-physics-t8-2026-dec-8",
+   "no": "8",
+   "options": [
+    "A. 减小运动员动量的变化量",
+    "B. 减小运动员动量的变化率",
+    "C. 增大运动员所受合力的冲量",
+    "D. 减小运动员所受海绵垫的弹力"
+   ],
+   "paperId": "mock-xhs19-physics-t8-2026-dec",
+   "province": "河北",
+   "score": 6,
+   "source": "小红书19批河北八省联考T8联盟高三12月检测物理第8题",
+   "stem": "跳高是田径运动会一个传统项目，背越式跳高是比赛中最常用的技术，运动员下方要放一个厚厚的海绵垫，运动员落到海绵垫上的过程中，海绵垫的作用是",
+   "subject": "物理",
+   "tags": [
+    "动量定理",
+    "缓冲"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "同种介质中波速相同，$v_{\\text{乙}}=v_{\\text{甲}}=0.5\\ \\mathrm{m/s}$，两波波长均为$2\\ \\mathrm m$，周期$T=\\dfrac{\\lambda}{v}=4\\ \\mathrm s$，A对。两波频率相同、相位差恒定，是相干波，相遇后形成稳定干涉图样，B对。$t=0$时甲的第一个波谷在$x=-0.5\\ \\mathrm m$处（振源左侧），乙的第一个波峰在$x=10.5\\ \\mathrm m$处，相距$11\\ \\mathrm m$，相向而行相对速度$1\\ \\mathrm{m/s}$，经$11\\ \\mathrm s$第一次相遇，C对。$x=5.0\\ \\mathrm m$处是甲波谷与乙波峰相遇处，为振动减弱点，振幅为$|8-4|=4\\ \\mathrm{cm}$，不是$-4\\ \\mathrm{cm}$，D错。故选ABC。",
+   "answer": "ABC",
+   "checkpointTags": [
+    "波的干涉现象与相干条件",
+    "干涉图样：加强点与减弱点",
+    "波长、频率与波速"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><line x1=\"40\" y1=\"110\" x2=\"330\" y2=\"110\"/><line x1=\"40\" y1=\"190\" x2=\"40\" y2=\"30\"/><path d=\"M40,110 C55,75 70,75 85,110\"/><path d=\"M255,110 C268,165 282,165 292,110 C302,45 318,45 328,110\"/><text x=\"18\" y=\"72\" fill=\"black\" stroke=\"none\">4</text><text x=\"12\" y=\"168\" fill=\"black\" stroke=\"none\">-8</text><text x=\"80\" y=\"128\" fill=\"black\" stroke=\"none\">1</text><text x=\"248\" y=\"128\" fill=\"black\" stroke=\"none\">9</text><text x=\"278\" y=\"128\" fill=\"black\" stroke=\"none\">10</text><text x=\"312\" y=\"128\" fill=\"black\" stroke=\"none\">11</text><text x=\"322\" y=\"128\" fill=\"black\" stroke=\"none\">x/m</text><text x=\"46\" y=\"26\" fill=\"black\" stroke=\"none\">y/cm</text><text x=\"92\" y=\"82\" fill=\"black\" stroke=\"none\">v甲</text><text x=\"232\" y=\"82\" fill=\"black\" stroke=\"none\">v乙</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><line x1=\"40\" y1=\"110\" x2=\"330\" y2=\"110\"/><line x1=\"40\" y1=\"190\" x2=\"40\" y2=\"30\"/><path d=\"M40,110 C55,75 70,75 85,110\"/><path d=\"M255,110 C268,165 282,165 292,110 C302,45 318,45 328,110\"/><text x=\"18\" y=\"72\" fill=\"black\" stroke=\"none\">4</text><text x=\"12\" y=\"168\" fill=\"black\" stroke=\"none\">-8</text><text x=\"80\" y=\"128\" fill=\"black\" stroke=\"none\">1</text><text x=\"248\" y=\"128\" fill=\"black\" stroke=\"none\">9</text><text x=\"278\" y=\"128\" fill=\"black\" stroke=\"none\">10</text><text x=\"312\" y=\"128\" fill=\"black\" stroke=\"none\">11</text><text x=\"322\" y=\"128\" fill=\"black\" stroke=\"none\">x/m</text><text x=\"46\" y=\"26\" fill=\"black\" stroke=\"none\">y/cm</text><text x=\"92\" y=\"82\" fill=\"black\" stroke=\"none\">v甲</text><text x=\"232\" y=\"82\" fill=\"black\" stroke=\"none\">v乙</text></g></svg>",
+   "id": "mock-xhs19-physics-t8-2026-dec-9",
+   "no": "9",
+   "options": [
+    "A. 两列波的振动周期都为$4\\ \\mathrm s$",
+    "B. 甲、乙两列机械波相遇后会形成稳定的干涉图样",
+    "C. 甲的波谷经过$11\\ \\mathrm s$与乙的波峰第一次相遇",
+    "D. $x=5.0\\ \\mathrm m$处是振动减弱点，振幅为$-4\\ \\mathrm{cm}$"
+   ],
+   "paperId": "mock-xhs19-physics-t8-2026-dec",
+   "province": "河北",
+   "score": 6,
+   "source": "小红书19批河北八省联考T8联盟高三12月检测物理第9题",
+   "stem": "甲、乙两列机械波在同种介质中相向而行，甲波振源位于$O$点，乙波振源位于$x=11\\ \\mathrm m$处，在$t=0$时刻所形成的波形与位置如图所示（甲波振幅$4\\ \\mathrm{cm}$、波长$2\\ \\mathrm m$，向右传播；乙波振幅$8\\ \\mathrm{cm}$、波长$2\\ \\mathrm m$，向左传播，波谷在$x=9.5\\ \\mathrm m$、波峰在$x=10.5\\ \\mathrm m$处），已知$v_{\\text{甲}}=0.5\\ \\mathrm{m/s}$，下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "波的干涉",
+    "波长周期波速",
+    "振动加强减弱"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "外力$F=800x$（$x$为物块$2$到$A$点距离，单位为米时$F$的数值），可类比劲度系数$k_1=800\\ \\mathrm{N/m}$的弹簧，物块$2$由$B$到$A$外力做功$W=\\dfrac{800\\times1}{2}\\times1=400\\ \\mathrm J$，由动能定理$W=\\dfrac{1}{2}m_2v²$得$v=20\\ \\mathrm{m/s}$，A对。B：完全非弹性碰撞后共同速度$v_{\\text{共}}=10\\ \\mathrm{m/s}$，向左运动中弹簧与外力$F$共同作用，等效劲度系数$k+k_1=900\\ \\mathrm{N/m}$，由$\\dfrac{1}{2}(k+k_1)\\Delta x^2=\\dfrac{1}{2}(m_1+m_2)v_{\\text{共}}^2$得最大压缩量$\\Delta x=\\dfrac{2}{3}\\ \\mathrm m$，B错。C：$m_1=m_2$弹性碰撞交换速度，物块$1$以$20\\ \\mathrm{m/s}$向左简谐运动，周期$T_1=2\\pi\\sqrt{\\dfrac{m_1}{k}}=\\dfrac{\\sqrt2\\pi}{5}\\ \\mathrm s$，经$\\dfrac{T_1}{2}$回到$A$与物块$2$第二次碰撞并交换速度；物块$2$在外力$F$作用下简谐运动周期$T_2=2\\pi\\sqrt{\\dfrac{m_2}{k_1}}=\\dfrac{\\pi}{10}\\ \\mathrm s$，经$\\dfrac{T_2}{2}$回到$A$发生第三次碰撞。所用时间$t=\\dfrac{T_1}{2}+\\dfrac{T_2}{2}=\\dfrac{(2\\sqrt2+1)\\pi}{20}\\ \\mathrm s$，C对。D：$m_1=1\\ \\mathrm{kg}$第一次弹性碰撞后$v_1'=\\dfrac{80}{3}\\ \\mathrm{m/s}$（向左），$v_2'=\\dfrac{20}{3}\\ \\mathrm{m/s}$（向右）；物块$1$简谐运动周期$T_1'=\\dfrac{\\pi}{5}\\ \\mathrm s$，物块$2$周期$\\dfrac{\\pi}{10}\\ \\mathrm s$，两者同时回到$A$点，物块$1$速度向右$\\dfrac{80}{3}\\ \\mathrm{m/s}$、物块$2$速度向左$\\dfrac{20}{3}\\ \\mathrm{m/s}$，第二次弹性碰撞后物块$1$速度按向右为正为$v_1''=\\dfrac{(m_1-m_2)\\cdot\\dfrac{80}{3}+2m_2\\left(-\\dfrac{20}{3}\\right)}{m_1+m_2}=-\\dfrac{160}{9}\\ \\mathrm{m/s}$，大小为$\\dfrac{160}{9}\\ \\mathrm{m/s}$，D对。故选ACD。",
+   "answer": "ACD",
+   "checkpointTags": [
+    "变力做功的求法（图像法、平均力法、动能定理法）",
+    "一动一静的弹性碰撞结论",
+    "完全非弹性碰撞与动能损失",
+    "简谐运动的表达式"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><line x1=\"45\" y1=\"60\" x2=\"45\" y2=\"160\"/><polyline points=\"45,60 60,70 45,80 60,90 45,100 60,110 45,120 60,130 45,140\"/><path d=\"M60,125 q8,-14 16,0 q8,14 16,0 q8,-14 16,0 q8,14 16,0\"/><rect x=\"128\" y=\"108\" width=\"34\" height=\"34\" fill=\"none\"/><rect x=\"245\" y=\"108\" width=\"34\" height=\"34\" fill=\"none\"/><line x1=\"45\" y1=\"160\" x2=\"325\" y2=\"160\"/><text x=\"140\" y=\"130\" fill=\"black\" stroke=\"none\">1</text><text x=\"257\" y=\"130\" fill=\"black\" stroke=\"none\">2</text><text x=\"140\" y=\"176\" fill=\"black\" stroke=\"none\">A</text><text x=\"257\" y=\"176\" fill=\"black\" stroke=\"none\">B</text><text x=\"80\" y=\"104\" fill=\"black\" stroke=\"none\">k</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><line x1=\"45\" y1=\"60\" x2=\"45\" y2=\"160\"/><polyline points=\"45,60 60,70 45,80 60,90 45,100 60,110 45,120 60,130 45,140\"/><path d=\"M60,125 q8,-14 16,0 q8,14 16,0 q8,-14 16,0 q8,14 16,0\"/><rect x=\"128\" y=\"108\" width=\"34\" height=\"34\" fill=\"none\"/><rect x=\"245\" y=\"108\" width=\"34\" height=\"34\" fill=\"none\"/><line x1=\"45\" y1=\"160\" x2=\"325\" y2=\"160\"/><text x=\"140\" y=\"130\" fill=\"black\" stroke=\"none\">1</text><text x=\"257\" y=\"130\" fill=\"black\" stroke=\"none\">2</text><text x=\"140\" y=\"176\" fill=\"black\" stroke=\"none\">A</text><text x=\"257\" y=\"176\" fill=\"black\" stroke=\"none\">B</text><text x=\"80\" y=\"104\" fill=\"black\" stroke=\"none\">k</text></g></svg>",
+   "id": "mock-xhs19-physics-t8-2026-dec-10",
+   "no": "10",
+   "options": [
+    "A. 物块$2$与物块$1$碰撞前的速度大小为$20\\ \\mathrm{m/s}$",
+    "B. 若$m_1=2\\ \\mathrm{kg}$，物块$1$与物块$2$之间的碰撞属于完全非弹性碰撞，则弹簧的最大压缩量为$2\\ \\mathrm m$",
+    "C. 若$m_1=2\\ \\mathrm{kg}$，物块$1$与物块$2$之间的碰撞属于弹性碰撞，则第一次碰撞后经过$\\dfrac{(2\\sqrt2+1)\\pi}{20}\\ \\mathrm s$的时间发生第三次碰撞",
+    "D. 若$m_1=1\\ \\mathrm{kg}$，物块$1$与物块$2$之间的碰撞属于弹性碰撞，则物块$1$与物块$2$第二次碰撞后物块$1$的速度大小为$\\dfrac{160}{9}\\ \\mathrm{m/s}$"
+   ],
+   "paperId": "mock-xhs19-physics-t8-2026-dec",
+   "province": "河北",
+   "score": 6,
+   "source": "小红书19批河北八省联考T8联盟高三12月检测物理第10题",
+   "stem": "质量为$m_1$的物块$1$左端拴接弹簧静止在光滑水平面上的$A$点，弹簧劲度系数$k=100\\ \\mathrm{N/m}$，固定在墙上如图所示，质量为$m_2=2\\ \\mathrm{kg}$的物块$2$静止在$A$点右侧$1\\ \\mathrm m$处的$B$点。现在物块$2$上施加一外力$F$，$F$的大小为物块$2$到$A$点距离的$800$倍，方向始终指向$A$点。弹簧振子的周期公式为$T=2\\pi\\sqrt{\\dfrac{m}{k}}$。下列说法正确的是",
+   "subject": "物理",
+   "tags": [
+    "变力做功类比弹簧",
+    "弹性碰撞",
+    "简谐运动周期"
+   ],
+   "type": "多选",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$d=0.4\\ \\mathrm{cm}+2\\times0.01\\ \\mathrm{cm}=0.42\\ \\mathrm{cm}$。（2）验证的是系统机械能守恒，不需要满足$M\\gg m$。（3）先调节滑轮高度使轻绳竖直（B），接通光电计时器电源（C），将重锤$A$移至合适位置静止释放（A），记录时间（D），顺序为BCAD。（4）系统减少的重力势能$(M-m)gh$等于增加的动能$\\dfrac{1}{2}(M+m)\\left(\\dfrac{d}{\\Delta t_2}\\right)^2-\\dfrac{1}{2}(M+m)\\left(\\dfrac{d}{\\Delta t_1}\\right)^2$。",
+   "answer": "（1）$0.42$（2）不需要（3）BCAD（4）$(M-m)gh=\\dfrac{1}{2}(M+m)\\left(\\dfrac{d}{\\Delta t_2}\\right)^2-\\dfrac{1}{2}(M+m)\\left(\\dfrac{d}{\\Delta t_1}\\right)^2$",
+   "checkpointTags": [
+    "游标卡尺的读数",
+    "机械能守恒的三种表达式",
+    "系统（连接体、弹簧）的机械能守恒"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><line x1=\"120\" y1=\"30\" x2=\"120\" y2=\"185\"/><line x1=\"120\" y1=\"45\" x2=\"190\" y2=\"45\"/><circle cx=\"185\" cy=\"58\" r=\"11\" fill=\"none\"/><line x1=\"185\" y1=\"69\" x2=\"185\" y2=\"165\"/><rect x=\"172\" y=\"165\" width=\"26\" height=\"18\" fill=\"none\"/><rect x=\"145\" y=\"70\" width=\"30\" height=\"22\" fill=\"none\"/><rect x=\"88\" y=\"95\" width=\"42\" height=\"20\" fill=\"none\"/><rect x=\"88\" y=\"150\" width=\"42\" height=\"20\" fill=\"none\"/><line x1=\"60\" y1=\"195\" x2=\"230\" y2=\"195\"/><text x=\"52\" y=\"102\" fill=\"black\" stroke=\"none\">光电门1</text><text x=\"52\" y=\"157\" fill=\"black\" stroke=\"none\">光电门2</text><text x=\"180\" y=\"66\" fill=\"black\" stroke=\"none\">重锤A</text><text x=\"202\" y=\"180\" fill=\"black\" stroke=\"none\">重锤B</text><text x=\"140\" y=\"140\" fill=\"black\" stroke=\"none\">h</text><line x1=\"245\" y1=\"205\" x2=\"330\" y2=\"205\"/><text x=\"242\" y=\"198\" fill=\"black\" stroke=\"none\">0</text><text x=\"300\" y=\"198\" fill=\"black\" stroke=\"none\">1 cm</text><text x=\"268\" y=\"222\" fill=\"black\" stroke=\"none\">0</text><text x=\"292\" y=\"222\" fill=\"black\" stroke=\"none\">5</text><text x=\"316\" y=\"222\" fill=\"black\" stroke=\"none\">10</text><text x=\"245\" y=\"190\" fill=\"black\" stroke=\"none\">乙：游标卡尺</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><line x1=\"120\" y1=\"30\" x2=\"120\" y2=\"185\"/><line x1=\"120\" y1=\"45\" x2=\"190\" y2=\"45\"/><circle cx=\"185\" cy=\"58\" r=\"11\" fill=\"none\"/><line x1=\"185\" y1=\"69\" x2=\"185\" y2=\"165\"/><rect x=\"172\" y=\"165\" width=\"26\" height=\"18\" fill=\"none\"/><rect x=\"145\" y=\"70\" width=\"30\" height=\"22\" fill=\"none\"/><rect x=\"88\" y=\"95\" width=\"42\" height=\"20\" fill=\"none\"/><rect x=\"88\" y=\"150\" width=\"42\" height=\"20\" fill=\"none\"/><line x1=\"60\" y1=\"195\" x2=\"230\" y2=\"195\"/><text x=\"52\" y=\"102\" fill=\"black\" stroke=\"none\">光电门1</text><text x=\"52\" y=\"157\" fill=\"black\" stroke=\"none\">光电门2</text><text x=\"180\" y=\"66\" fill=\"black\" stroke=\"none\">重锤A</text><text x=\"202\" y=\"180\" fill=\"black\" stroke=\"none\">重锤B</text><text x=\"140\" y=\"140\" fill=\"black\" stroke=\"none\">h</text><line x1=\"245\" y1=\"205\" x2=\"330\" y2=\"205\"/><text x=\"242\" y=\"198\" fill=\"black\" stroke=\"none\">0</text><text x=\"300\" y=\"198\" fill=\"black\" stroke=\"none\">1 cm</text><text x=\"268\" y=\"222\" fill=\"black\" stroke=\"none\">0</text><text x=\"292\" y=\"222\" fill=\"black\" stroke=\"none\">5</text><text x=\"316\" y=\"222\" fill=\"black\" stroke=\"none\">10</text><text x=\"245\" y=\"190\" fill=\"black\" stroke=\"none\">乙：游标卡尺</text></g></svg>",
+   "id": "mock-xhs19-physics-t8-2026-dec-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs19-physics-t8-2026-dec",
+   "province": "河北",
+   "score": 8,
+   "source": "小红书19批河北八省联考T8联盟高三12月检测物理第11题",
+   "stem": "某实验小组利用如图甲所示的装置验证机械能守恒定律（铁架台上固定两光电门$1$、$2$，重锤$A$上固定遮光条，轻绳跨过定滑轮连接重锤$A$、$B$）。跨过轻质定滑轮的轻绳两端悬挂着质量分别为$M$和$m$（$M>m$）的重锤$A$和$B$。在重锤$A$上固定有宽度为$d$的遮光条，铁架台上固定有两个光电门$1$和$2$，可测量遮光条通过两光电门的时间。测得两光电门中心间的竖直距离为$h$。当地重力加速度为$g$。（1）实验前，该小组同学首先用游标卡尺测量遮光条的宽度，如图乙所示（游标零刻线在主尺$0.4\\ \\mathrm{cm}$处，游标为$10$分度，第$2$条刻线与主尺对齐），则遮光条的宽度$d=$______$\\ \\mathrm{cm}$。（2）是否需要满足$M\\gg m$，______（选填“需要”或“不需要”）。（3）正确的实验操作顺序是______。A. 将重锤$A$移至合适位置，使遮光条靠近光电门$1$，静止释放重锤$A$ B. 调节滑轮高度，使牵引物块的轻绳处于竖直状态 C. 接通光电计时器的电源 D. 记录遮光条通过光电门$1$的时间$\\Delta t_1$和通过光电门$2$的时间$\\Delta t_2$（4）若系统机械能守恒，应满足的关系式为______（用题中所给物理量$M$、$m$、$g$、$h$、$d$、$\\Delta t_1$、$\\Delta t_2$表示）。",
+   "subject": "物理",
+   "tags": [
+    "游标卡尺读数",
+    "验证机械能守恒",
+    "实验操作顺序"
+   ],
+   "type": "实验",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）由电路图，$S_2$接$1$时为$10\\ \\mathrm{mA}$电流表，$S_2$接$2$时为$1\\ \\mathrm{mA}$电流表，故$10\\ \\mathrm{mA}=I_g+\\dfrac{I_g(R_g+R_2)}{R_1}$，$1\\ \\mathrm{mA}=I_g+\\dfrac{I_gR_g}{R_1+R_2}$，代入数据得$99R_1-R_2=720\\ \\Omega$，$R_1+R_2=80\\ \\Omega$，解得$R_1=8\\ \\Omega$，$R_2=72\\ \\Omega$。（2）$S_1$接$b$、$S_2$接$1$时量程$10\\ \\mathrm{mA}$，表头$52\\ \\mu\\mathrm A$对应回路电流$I=5.2\\ \\mathrm{mA}$。（3）$S_2$接$1$时欧姆表内阻$R_{\\text{内}1}=\\dfrac{E}{10\\ \\mathrm{mA}}=150\\ \\Omega$，$S_2$接$2$时$R_{\\text{内}2}=\\dfrac{E}{1\\ \\mathrm{mA}}=1500\\ \\Omega$，调零电阻需能达到约$1427\\ \\Omega$，应选B。（4）$S_2$接$1$为大量程电流表，对应小倍率欧姆挡“$\\times100$”；换到$S_2$接$2$的大倍率挡才合适，说明待测电阻大，原挡指针偏转角太小。$S_2$接$2$欧姆调零时$R_{\\text{内}2}=1500\\ \\Omega$，改装电流表内阻$R_A=\\dfrac{I_gR_g}{1\\ \\mathrm{mA}}=72\\ \\Omega$，滑动变阻器阻值$R=1500-72-1=1427\\ \\Omega$。",
+   "answer": "（1）$8$；$72$（2）$5.2\\ \\mathrm{mA}$（3）B（4）$\\times100$；太小；$1427\\ \\Omega$",
+   "checkpointTags": [
+    "双量程电压表、双量程电流表的内部电路分析与接法判断",
+    "欧姆表的内部结构与原理",
+    "中值电阻的概念与相关计算"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><rect x=\"70\" y=\"60\" width=\"60\" height=\"26\" fill=\"none\"/><text x=\"88\" y=\"78\" fill=\"black\" stroke=\"none\">R₁</text><rect x=\"170\" y=\"60\" width=\"60\" height=\"26\" fill=\"none\"/><text x=\"188\" y=\"78\" fill=\"black\" stroke=\"none\">R₂</text><circle cx=\"150\" cy=\"45\" r=\"17\" fill=\"none\"/><text x=\"143\" y=\"50\" fill=\"black\" stroke=\"none\">G</text><line x1=\"70\" y1=\"73\" x2=\"55\" y2=\"73\"/><line x1=\"55\" y1=\"73\" x2=\"55\" y2=\"180\"/><line x1=\"230\" y1=\"73\" x2=\"245\" y2=\"73\"/><line x1=\"245\" y1=\"73\" x2=\"245\" y2=\"180\"/><line x1=\"150\" y1=\"86\" x2=\"150\" y2=\"130\"/><rect x=\"132\" y=\"130\" width=\"36\" height=\"34\" fill=\"none\"/><text x=\"140\" y=\"152\" fill=\"black\" stroke=\"none\">E,R</text><text x=\"48\" y=\"196\" fill=\"black\" stroke=\"none\">c</text><text x=\"238\" y=\"196\" fill=\"black\" stroke=\"none\">d</text><text x=\"128\" y=\"112\" fill=\"black\" stroke=\"none\">1</text><text x=\"238\" y=\"112\" fill=\"black\" stroke=\"none\">2</text><text x=\"170\" y=\"170\" fill=\"black\" stroke=\"none\">S1:a/b</text><path d=\"M255,185 A55,55 0 0,1 335,185\"/><line x1=\"295\" y1=\"185\" x2=\"300\" y2=\"140\"/><text x=\"252\" y=\"200\" fill=\"black\" stroke=\"none\">0</text><text x=\"288\" y=\"128\" fill=\"black\" stroke=\"none\">52</text><text x=\"322\" y=\"200\" fill=\"black\" stroke=\"none\">100 μA</text><text x=\"55\" y=\"218\" fill=\"black\" stroke=\"none\">甲：多用电表电路示意，乙：表头读数</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><rect x=\"70\" y=\"60\" width=\"60\" height=\"26\" fill=\"none\"/><text x=\"88\" y=\"78\" fill=\"black\" stroke=\"none\">R₁</text><rect x=\"170\" y=\"60\" width=\"60\" height=\"26\" fill=\"none\"/><text x=\"188\" y=\"78\" fill=\"black\" stroke=\"none\">R₂</text><circle cx=\"150\" cy=\"45\" r=\"17\" fill=\"none\"/><text x=\"143\" y=\"50\" fill=\"black\" stroke=\"none\">G</text><line x1=\"70\" y1=\"73\" x2=\"55\" y2=\"73\"/><line x1=\"55\" y1=\"73\" x2=\"55\" y2=\"180\"/><line x1=\"230\" y1=\"73\" x2=\"245\" y2=\"73\"/><line x1=\"245\" y1=\"73\" x2=\"245\" y2=\"180\"/><line x1=\"150\" y1=\"86\" x2=\"150\" y2=\"130\"/><rect x=\"132\" y=\"130\" width=\"36\" height=\"34\" fill=\"none\"/><text x=\"140\" y=\"152\" fill=\"black\" stroke=\"none\">E,R</text><text x=\"48\" y=\"196\" fill=\"black\" stroke=\"none\">c</text><text x=\"238\" y=\"196\" fill=\"black\" stroke=\"none\">d</text><text x=\"128\" y=\"112\" fill=\"black\" stroke=\"none\">1</text><text x=\"238\" y=\"112\" fill=\"black\" stroke=\"none\">2</text><text x=\"170\" y=\"170\" fill=\"black\" stroke=\"none\">S1:a/b</text><path d=\"M255,185 A55,55 0 0,1 335,185\"/><line x1=\"295\" y1=\"185\" x2=\"300\" y2=\"140\"/><text x=\"252\" y=\"200\" fill=\"black\" stroke=\"none\">0</text><text x=\"288\" y=\"128\" fill=\"black\" stroke=\"none\">52</text><text x=\"322\" y=\"200\" fill=\"black\" stroke=\"none\">100 μA</text><text x=\"55\" y=\"218\" fill=\"black\" stroke=\"none\">甲：多用电表电路示意，乙：表头读数</text></g></svg>",
+   "id": "mock-xhs19-physics-t8-2026-dec-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs19-physics-t8-2026-dec",
+   "province": "河北",
+   "score": 10,
+   "source": "小红书19批河北八省联考T8联盟高三12月检测物理第12题",
+   "stem": "某同学从实验室找到一些器材自己动手制作了一个多用电表，他设计的电表电路如图甲所示（电流表$G$与$R_1$、$R_2$组成改装表头，开关$S_2$接$1$或$2$选择量程，单刀双掷开关$S_1$接$a$时接入电源$E$与调零电阻$R$作欧姆表，接$b$时$c$、$d$端作电流表）。该同学设计初衷是①单刀双掷开关$S_1$接$b$时，$c$、$d$端接入回路中作为量程分别为$1\\ \\mathrm{mA}$和$10\\ \\mathrm{mA}$的电流表使用；②单刀双掷开关$S_1$接$a$时，可作为“$\\times100$”和“$\\times1\\ \\mathrm k$”双量程的欧姆表使用。已知电流表$G$满偏电流$I_g=100\\ \\mu\\mathrm A$，内阻$R_g=720\\ \\Omega$；电源电动势为$1.5\\ \\mathrm V$，内阻为$1\\ \\Omega$。请帮助该同学解决以下问题。（1）电路中定值电阻$R_1=$______$\\ \\Omega$，$R_2=$______$\\ \\Omega$。（2）某次测电流时，单刀双掷开关$S_1$接$b$，$S_2$接$1$，表头示数如图乙所示（指针指在$52\\ \\mu\\mathrm A$刻度处），此时回路电流值$I=$______。（3）若想保证欧姆表正常使用，调零电阻$R$可选下面两个滑动变阻器中的______。A. 电阻范围$0\\sim200\\ \\Omega$ B. 电阻范围$0\\sim2000\\ \\Omega$（4）当单刀双掷开关$S_1$接$a$，再将开关$S_2$接$1$时，欧姆表的挡位为______（选填“$\\times100$”或“$\\times1\\ \\mathrm k$”），某次测量欧姆调零后将待测电阻$R_x$接在$c$、$d$间，发现挡位不合适，断开电路将开关$S_2$接$2$欧姆调零后重新测量发现挡位合适，是因为开关$S_2$接$1$时电流表指针偏转角______（选填“太大”或“太小”）。开关$S_2$接$2$后再次欧姆调零时滑动变阻器$R$接入回路的阻值为______。",
+   "subject": "物理",
+   "tags": [
+    "多用电表设计",
+    "双量程电流表",
+    "欧姆表内阻与调零"
+   ],
+   "type": "实验",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$A$到$B$由动能定理$FL=\\dfrac{1}{2}mv_B^2$，$F=2mg$得$v_B=2\\sqrt{gL}$；由动量定理$Ft_1=mv_B$得$t_1=\\sqrt{\\dfrac{L}{g}}$。（2）$B$到$C$做平抛运动。$C$点速度反向延长线为$CO$，$\\angle MOC=30^\\circ$，故$C$点速度与水平方向夹角为$30^\\circ$，$\\dfrac{v_y}{v_B}=\\tan30^\\circ$，$v_y=\\dfrac{2\\sqrt{3gL}}{3}$，运动时间$t_2=\\dfrac{v_y}{g}=\\dfrac{2}{3}\\sqrt{\\dfrac{3L}{g}}$，下落高度$h=\\dfrac{1}{2}gt_2^2=\\dfrac{2L}{3}$。平抛运动速度反向延长线经过水平位移的中点，由几何关系$O$、$B$两点间高度差$H=h=\\dfrac{2L}{3}$。",
+   "answer": "（1）$v_B=2\\sqrt{gL}$，$t_1=\\sqrt{\\dfrac{L}{g}}$；（2）$t_2=\\dfrac{2}{3}\\sqrt{\\dfrac{3L}{g}}$，高度差$\\dfrac{2L}{3}$",
+   "checkpointTags": [
+    "动能定理的内容与推导",
+    "平抛的速度规律与速度偏角、位移偏角",
+    "冲量的定义与单位"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><line x1=\"45\" y1=\"120\" x2=\"175\" y2=\"120\"/><circle cx=\"105\" cy=\"112\" r=\"9\" fill=\"black\"/><line x1=\"120\" y1=\"104\" x2=\"155\" y2=\"104\"/><line x1=\"175\" y1=\"120\" x2=\"175\" y2=\"55\" stroke-dasharray=\"4 3\"/><line x1=\"175\" y1=\"55\" x2=\"300\" y2=\"55\" stroke-dasharray=\"4 3\"/><path d=\"M300,55 A125,125 0 0,1 175,180\"/><path d=\"M175,120 C215,122 255,132 278,148\"/><line x1=\"175\" y1=\"55\" x2=\"278\" y2=\"148\" stroke-dasharray=\"4 3\"/><text x=\"92\" y=\"140\" fill=\"black\" stroke=\"none\">A</text><text x=\"178\" y=\"124\" fill=\"black\" stroke=\"none\">B</text><text x=\"282\" y=\"152\" fill=\"black\" stroke=\"none\">C</text><text x=\"162\" y=\"50\" fill=\"black\" stroke=\"none\">O</text><text x=\"304\" y=\"52\" fill=\"black\" stroke=\"none\">M</text><text x=\"168\" y=\"196\" fill=\"black\" stroke=\"none\">N</text><text x=\"130\" y=\"96\" fill=\"black\" stroke=\"none\">F</text><text x=\"52\" y=\"112\" fill=\"black\" stroke=\"none\">光滑</text><text x=\"205\" y=\"78\" fill=\"black\" stroke=\"none\">30°</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><line x1=\"45\" y1=\"120\" x2=\"175\" y2=\"120\"/><circle cx=\"105\" cy=\"112\" r=\"9\" fill=\"black\"/><line x1=\"120\" y1=\"104\" x2=\"155\" y2=\"104\"/><line x1=\"175\" y1=\"120\" x2=\"175\" y2=\"55\" stroke-dasharray=\"4 3\"/><line x1=\"175\" y1=\"55\" x2=\"300\" y2=\"55\" stroke-dasharray=\"4 3\"/><path d=\"M300,55 A125,125 0 0,1 175,180\"/><path d=\"M175,120 C215,122 255,132 278,148\"/><line x1=\"175\" y1=\"55\" x2=\"278\" y2=\"148\" stroke-dasharray=\"4 3\"/><text x=\"92\" y=\"140\" fill=\"black\" stroke=\"none\">A</text><text x=\"178\" y=\"124\" fill=\"black\" stroke=\"none\">B</text><text x=\"282\" y=\"152\" fill=\"black\" stroke=\"none\">C</text><text x=\"162\" y=\"50\" fill=\"black\" stroke=\"none\">O</text><text x=\"304\" y=\"52\" fill=\"black\" stroke=\"none\">M</text><text x=\"168\" y=\"196\" fill=\"black\" stroke=\"none\">N</text><text x=\"130\" y=\"96\" fill=\"black\" stroke=\"none\">F</text><text x=\"52\" y=\"112\" fill=\"black\" stroke=\"none\">光滑</text><text x=\"205\" y=\"78\" fill=\"black\" stroke=\"none\">30°</text></g></svg>",
+   "id": "mock-xhs19-physics-t8-2026-dec-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs19-physics-t8-2026-dec",
+   "province": "河北",
+   "score": 8,
+   "source": "小红书19批河北八省联考T8联盟高三12月检测物理第13题",
+   "stem": "如图所示，质量为$m$的小球（可视为质点）放置在光滑水平面上的$A$点，与水平面的右边缘$B$点的距离为$L$，四分之一圆弧轨道$MN$固定在竖直平面内，$O$是圆心，$OM$、$ON$分别是水平、竖直半径，$B$是$ON$上一点，$C$是圆弧上一点。现给小球施加一水平向右恒定拉力$F=2mg$，当小球运动到$B$点时立即撤去此拉力，然后小球从$B$点运动到$C$点，已知小球在$C$点速度的反向延长线为$CO$，且$\\angle MOC=30^\\circ$，重力加速度为$g$。（1）求小球在$B$点的速度大小以及从$A$点到$B$点运动的时间；（2）求小球从$B$点到$C$点的运动时间以及$O$、$B$两点间的高度差。",
+   "subject": "物理",
+   "tags": [
+    "动能定理",
+    "平抛运动",
+    "速度反向延长线"
+   ],
+   "type": "计算",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）$P$运动到最高点时设$Q$速度为$v$、$P$速度为$v_P$，两球速度与杆夹角大小相等，由杆长不变沿杆方向分速度相等得$v_P=v$。两球系统机械能守恒：$\\dfrac{1}{2}mv_0^2=\\dfrac{1}{2}mv²+\\dfrac{1}{2}mv_P^2+mgR$，$R=\\dfrac{v_0^2}{4g}$，解得$v=\\dfrac{v_0}{2}$。（2）$Q$与挡板碰撞前沿板方向速度$v_x=v\\cos30^\\circ=\\dfrac{\\sqrt3v_0}{4}$，垂直板方向速度$v_y=v\\sin30^\\circ$。碰撞过程沿挡板方向由动量定理$-ft=mv_{x1}-mv_x$，代入$t=\\dfrac{\\sqrt3mv_0}{16f}$得$v_{x1}=\\dfrac{3\\sqrt3v_0}{16}$。由题意$\\dfrac{v_{y1}}{v_{x1}}=\\dfrac{1}{3}$得$v_{y1}=\\dfrac{\\sqrt3v_0}{16}$，撞后合速度$v_1=\\sqrt{v_{x1}^2+v_{y1}^2}=\\dfrac{\\sqrt{30}v_0}{16}$。挡板对$Q$做功$W=\\dfrac{1}{2}mv_1^2-\\dfrac{1}{2}mv²=-\\dfrac{17mv_0^2}{256}$。",
+   "answer": "（1）$\\dfrac{v_0}{2}$；（2）$-\\dfrac{17mv_0^2}{256}$",
+   "checkpointTags": [
+    "系统（连接体、弹簧）的机械能守恒",
+    "关联速度问题（绳、杆端点的速度分解）",
+    "动量定理与牛顿第二定律、分方向使用"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><polyline points=\"60,175 300,60 330,95 90,210 60,175\"/><line x1=\"95\" y1=\"185\" x2=\"205\" y2=\"128\" stroke-dasharray=\"5 4\"/><path d=\"M205,128 A62,62 0 0,1 295,105\"/><circle cx=\"295\" cy=\"105\" r=\"6\" fill=\"black\"/><circle cx=\"180\" cy=\"140\" r=\"6\" fill=\"black\"/><line x1=\"180\" y1=\"140\" x2=\"295\" y2=\"105\"/><line x1=\"105\" y1=\"150\" x2=\"150\" y2=\"205\"/><text x=\"96\" y=\"142\" fill=\"black\" stroke=\"none\">挡板 30°</text><text x=\"168\" y=\"132\" fill=\"black\" stroke=\"none\">Q</text><text x=\"288\" y=\"92\" fill=\"black\" stroke=\"none\">B</text><text x=\"300\" y=\"122\" fill=\"black\" stroke=\"none\">P(A)</text><text x=\"196\" y=\"146\" fill=\"black\" stroke=\"none\">C</text><text x=\"282\" y=\"150\" fill=\"black\" stroke=\"none\">v₀</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><polyline points=\"60,175 300,60 330,95 90,210 60,175\"/><line x1=\"95\" y1=\"185\" x2=\"205\" y2=\"128\" stroke-dasharray=\"5 4\"/><path d=\"M205,128 A62,62 0 0,1 295,105\"/><circle cx=\"295\" cy=\"105\" r=\"6\" fill=\"black\"/><circle cx=\"180\" cy=\"140\" r=\"6\" fill=\"black\"/><line x1=\"180\" y1=\"140\" x2=\"295\" y2=\"105\"/><line x1=\"105\" y1=\"150\" x2=\"150\" y2=\"205\"/><text x=\"96\" y=\"142\" fill=\"black\" stroke=\"none\">挡板 30°</text><text x=\"168\" y=\"132\" fill=\"black\" stroke=\"none\">Q</text><text x=\"288\" y=\"92\" fill=\"black\" stroke=\"none\">B</text><text x=\"300\" y=\"122\" fill=\"black\" stroke=\"none\">P(A)</text><text x=\"196\" y=\"146\" fill=\"black\" stroke=\"none\">C</text><text x=\"282\" y=\"150\" fill=\"black\" stroke=\"none\">v₀</text></g></svg>",
+   "id": "mock-xhs19-physics-t8-2026-dec-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs19-physics-t8-2026-dec",
+   "province": "河北",
+   "score": 12,
+   "source": "小红书19批河北八省联考T8联盟高三12月检测物理第14题",
+   "stem": "如图所示，光滑半圆环$ABC$竖直固定在水平光滑桌面上（$A$、$C$为直径两端，$B$为最高点），一足够长的挡板垂直桌面平行固定放置，挡板与直径$AC$延长线的夹角为$30^\\circ$。一长度大于半圆环直径的轻杆两端通过铰链各连接一质量为$m$的弹性小球$P$和$Q$，小球$Q$放在桌面上，小球$P$套在竖直半圆环上，初始时小球$P$静止在$A$点，杆沿直径$AC$方向。现给小球$P$一个竖直向上的初速度$v_0$，当小球$P$运动到圆环最高点$B$时，连接小球$Q$的铰链断开，小球$Q$继续向左运动与挡板发生碰撞，小球$Q$受到挡板的平均摩擦力大小为$f$，与挡板接触的时间为$t=\\dfrac{\\sqrt3mv_0}{16f}$，撞后垂直挡板方向上的分速度与沿挡板方向上的分速度的比值为$\\dfrac{1}{3}$。已知重力加速度为$g$，圆环半径为$\\dfrac{v_0^2}{4g}$，两小球均可视为质点。（1）求铰链断开时，小球$Q$的速度大小；（2）小球$Q$与挡板碰撞过程中，求挡板对小球$Q$做的功。",
+   "subject": "物理",
+   "tags": [
+    "系统机械能守恒",
+    "关联速度",
+    "动量定理分方向",
+    "动能定理"
+   ],
+   "type": "计算",
+   "year": 2026
+  },
+  {
+   "analysis": "（1）线框进入磁场切割磁感线，感应电动势$E=Bl_2v_{10}$，电流$I=\\dfrac{E}{2r}$。外力做功转化为焦耳热，进入全过程时间$\\dfrac{l_1}{v_{10}}$，$W_F=I^2\\cdot2r\\cdot\\dfrac{l_1}{v_{10}}=\\dfrac{B^2l_2^2l_1v_{10}}{2r}$。（2）大线框三格依次进入磁场，每格进入时磁通量变化$\\Delta\\Phi=Bl_1l_2$，通过的电荷量$q=\\dfrac{\\Delta\\Phi}{R_{\\text{总}}}$，安培力冲量$Bl_2q$使动量减小。三阶段回路总电阻依次为$R_1=r+\\dfrac{r}{3}=\\dfrac{4r}{3}$（第一格进入时其余三条$l_2$边并联等效$\\dfrac{r}{3}$，与进入边串联）、$R_2=\\dfrac{r}{2}+\\dfrac{r}{2}=r$、$R_3=\\dfrac{r}{3}+r=\\dfrac{4r}{3}$。$v_{20}$取最小值时大线框恰好整体进入且速度为零，由动量定理$Bl_2(q_1+q_2+q_3)=m_0v_{20}$，即$B^2l_2^2l_1\\left(\\dfrac{1}{R_1}+\\dfrac{1}{R_2}+\\dfrac{1}{R_3}\\right)=m_0v_{20}$，代入得$B^2l_2^2l_1\\cdot\\dfrac{10}{4r}=m_0v_{20}$，$v_{20}=\\dfrac{5B^2l_2^2l_1}{2m_0r}$。（3）由$L\\dfrac{\\Delta i}{\\Delta t}=Bl_2v=Bl_2\\dfrac{\\Delta x}{\\Delta t}$得$L\\Delta i=Bl_2\\Delta x$，积分得$Li=Bl_2x$（$x$为进入深度）。安培力$F_{\\text{安}}=Bl_2i=\\dfrac{B^2l_2^2}{L}x$，与位移成正比且方向相反，线框做简谐运动，等效劲度系数$k=\\dfrac{B^2l_2^2}{L}$。由静止位置（平衡位置）运动到速度为零经历四分之一周期，$t=\\dfrac{T}{4}=\\dfrac{2\\pi}{4}\\sqrt{\\dfrac{m}{k}}=\\dfrac{\\pi\\sqrt{mL}}{2Bl_2}$。",
+   "answer": "（1）$\\dfrac{B^2l_2^2l_1v_{10}}{2r}$；（2）$\\dfrac{5B^2l_2^2l_1}{2m_0r}$；（3）$\\dfrac{\\pi\\sqrt{mL}}{2Bl_2}$",
+   "checkpointTags": [
+    "线框进出磁场问题",
+    "感应电荷量",
+    "安培力的冲量与动量观点",
+    "自感现象"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><line x1=\"175\" y1=\"35\" x2=\"175\" y2=\"195\"/><rect x=\"85\" y=\"65\" width=\"70\" height=\"95\" fill=\"none\"/><text x=\"112\" y=\"58\" fill=\"black\" stroke=\"none\">l₁</text><text x=\"66\" y=\"116\" fill=\"black\" stroke=\"none\">l₂</text><line x1=\"155\" y1=\"112\" x2=\"190\" y2=\"112\"/><text x=\"196\" y=\"80\" fill=\"black\" stroke=\"none\">B向里</text><text x=\"300\" y=\"205\" fill=\"black\" stroke=\"none\">x</text><text x=\"178\" y=\"28\" fill=\"black\" stroke=\"none\">y</text><rect x=\"215\" y=\"65\" width=\"34\" height=\"95\" fill=\"none\"/><rect x=\"249\" y=\"65\" width=\"34\" height=\"95\" fill=\"none\"/><rect x=\"283\" y=\"65\" width=\"34\" height=\"95\" fill=\"none\"/><text x=\"222\" y=\"58\" fill=\"black\" stroke=\"none\">l₁</text><text x=\"256\" y=\"58\" fill=\"black\" stroke=\"none\">l₁</text><text x=\"290\" y=\"58\" fill=\"black\" stroke=\"none\">l₁</text><text x=\"200\" y=\"116\" fill=\"black\" stroke=\"none\">l₂</text><text x=\"322\" y=\"116\" fill=\"black\" stroke=\"none\">l₂</text><text x=\"90\" y=\"190\" fill=\"black\" stroke=\"none\">甲</text><text x=\"258\" y=\"190\" fill=\"black\" stroke=\"none\">乙</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 220\" width=\"340\" height=\"220\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-size=\"14\" font-family=\"serif\"><line x1=\"175\" y1=\"35\" x2=\"175\" y2=\"195\"/><rect x=\"85\" y=\"65\" width=\"70\" height=\"95\" fill=\"none\"/><text x=\"112\" y=\"58\" fill=\"black\" stroke=\"none\">l₁</text><text x=\"66\" y=\"116\" fill=\"black\" stroke=\"none\">l₂</text><line x1=\"155\" y1=\"112\" x2=\"190\" y2=\"112\"/><text x=\"196\" y=\"80\" fill=\"black\" stroke=\"none\">B向里</text><text x=\"300\" y=\"205\" fill=\"black\" stroke=\"none\">x</text><text x=\"178\" y=\"28\" fill=\"black\" stroke=\"none\">y</text><rect x=\"215\" y=\"65\" width=\"34\" height=\"95\" fill=\"none\"/><rect x=\"249\" y=\"65\" width=\"34\" height=\"95\" fill=\"none\"/><rect x=\"283\" y=\"65\" width=\"34\" height=\"95\" fill=\"none\"/><text x=\"222\" y=\"58\" fill=\"black\" stroke=\"none\">l₁</text><text x=\"256\" y=\"58\" fill=\"black\" stroke=\"none\">l₁</text><text x=\"290\" y=\"58\" fill=\"black\" stroke=\"none\">l₁</text><text x=\"200\" y=\"116\" fill=\"black\" stroke=\"none\">l₂</text><text x=\"322\" y=\"116\" fill=\"black\" stroke=\"none\">l₂</text><text x=\"90\" y=\"190\" fill=\"black\" stroke=\"none\">甲</text><text x=\"258\" y=\"190\" fill=\"black\" stroke=\"none\">乙</text></g></svg>",
+   "id": "mock-xhs19-physics-t8-2026-dec-15",
+   "no": "15",
+   "options": [],
+   "paperId": "mock-xhs19-physics-t8-2026-dec",
+   "province": "河北",
+   "score": 16,
+   "source": "小红书19批河北八省联考T8联盟高三12月检测物理第15题",
+   "stem": "电磁制动是通过电磁规律实现制动的技术，具有响应速度快、方便控制、不易磨损等优点，广泛用于现代各种机械设备中。某学习小组对矩形线圈进入磁场的制动特点进行研究。如图甲所示$xOy$是位于光滑水平桌面上的直角坐标系，在$x>0$的一侧，存在匀强磁场，磁场方向垂直$xOy$平面向里，磁感应强度的大小为$B$。在水平面$x<0$区域有矩形线框，边长分别为$l_1$和$l_2$（$l_1$边沿$x$方向、$l_2$边沿$y$方向），每个$l_1$边电阻为$0$，每个$l_2$边电阻为$r$，线框初速度沿$x$轴正方向。若矩形线框受力，其形变可忽略不计。（1）研究小组发现线框进入磁场区域速度会逐渐变小。实验中小组成员给线框施加外力，使线框保持初速度$v_{10}$大小和方向不变，匀速进入磁场区域，求此线框进入磁场全过程中外力做的功；（2）研究小组对线框进行改造，$3$个题干所述矩形线框，其中$1$个线框保持不变，其余$2$个线框各去掉一个$l_2$边，如图乙所示焊接在一起（形成三个并排的矩形格，共有$4$条$l_2$边）。若要改造后大金属框能够整体进入题述磁场区域，求初速度大小$v_{20}$的最小值。已知该大线框整体质量为$m_0$，忽略自感效应；（3）研究小组对线框制动的另一改造设想为降低环境温度，使单个线框始终保持超导状态。若给线框初速度$v_{30}$，线框沿$x$轴正方向减速，$l_1$边未全部进入磁场区域即减速为$0$。已知单个线框质量为$m$，自感系数为$L$。求此线框$l_1$边进入磁场到减速为$0$所用时间。（提示：超导状态线圈电阻为零，自感电动势与动生电动势等大反向，即整个回路有：$Bl_2v-L\\dfrac{\\Delta i}{\\Delta t}=0$。）",
+   "subject": "物理",
+   "tags": [
+    "线框进入磁场",
+    "感应电荷量与动量定理",
+    "自感与简谐运动"
+   ],
+   "type": "计算",
+   "year": 2026
+  }
+ ]
+}

@@ -1,0 +1,408 @@
+{
+ "answerNote": "原卷7页无答案，16题中收14题，全部独立求解自制解析。跳过2题：第10题按题给数据细线张力为4N，A、B间摩擦力已达最大静摩擦力，B所需沿斜面向上静摩擦力11N超过B与斜面间最大静摩擦力（约9.8N），与“A、B、C均处于静止状态”矛盾，且四个选项均不成立，跳过未入库；第15题第（2）问问“μ1的大小”，但μ1为题给已知量、无数值条件可求，疑为印刷错误，整题跳过未入库，不编造。第4题图示抓拍点B时刻印为10:43、题干为10:41，按题干转录，两种时刻区间平均速度均超限速，不影响答案；第12题后附有与本卷无关的选项残片（“C．打第三个计数点时……”），已删去并在此明示。",
+ "paper": {
+  "duration": 90,
+  "id": "mock-xhs19-physics-jiaoke-g1-final-2025",
+  "province": "教科版必修第一册",
+  "subject": "物理",
+  "totalScore": 100,
+  "year": 2025
+ },
+ "questions": [
+  {
+   "analysis": "对接后飞船与核心舱相对静止，以地球为参考系二者均绕地球运动，A正确；以宇航员为参考系地球运动，B错误；以核心舱为参考系飞船静止，C错误；以飞船为参考系宇航员静止，D错误。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "参考系的选择与相对运动初步",
+    "质点概念的辨析题"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 96\" width=\"420\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"serif\" fill=\"black\"><text x=\"18\" y=\"38\" font-size=\"15\">神舟十八号 与 天和核心舱 对接</text><text x=\"18\" y=\"66\" font-size=\"15\">绕地球在轨运行</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 96\" width=\"420\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"serif\" fill=\"black\"><text x=\"18\" y=\"38\" font-size=\"15\">神舟十八号 与 天和核心舱 对接</text><text x=\"18\" y=\"66\" font-size=\"15\">绕地球在轨运行</text></g></svg>",
+   "id": "mock-xhs19-physics-jiaoke-g1-final-2025-1",
+   "no": "1",
+   "options": [
+    "A. 以地球为参考系，“天和”核心舱是运动的",
+    "B. 以坐在飞船内的宇航员为参考系，地球是静止的",
+    "C. 以“天和”核心舱为参考系，“神舟十八号”飞船是运动的",
+    "D. 以“神舟十八号”飞船为参考系，坐在飞船内的宇航员是运动的"
+   ],
+   "paperId": "mock-xhs19-physics-jiaoke-g1-final-2025",
+   "province": "教科版必修第一册",
+   "score": 4,
+   "source": "小红书19批教科版高一物理上学期期末模拟卷第1题",
+   "stem": "2024年4月25日，“神舟十八号”载人飞船发射成功，之后与空间站“天和”核心舱成功对接，在轨运行如图所示，则对接后（　）。（图示：飞船与核心舱对接后绕地球运行）",
+   "subject": "物理",
+   "tags": [
+    "参考系",
+    "相对运动"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "位移、速度、速度的变化量、加速度均为矢量，运算遵循平行四边形定则；时间、速率、路程为标量。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "矢量与标量",
+    "平行四边形定则与三角形定则"
+   ],
+   "id": "mock-xhs19-physics-jiaoke-g1-final-2025-2",
+   "no": "2",
+   "options": [
+    "A. 位移、时间、速度、加速度",
+    "B. 速度、速度的变化量、位移、加速度",
+    "C. 速度、速率、加速度、位移",
+    "D. 速度、路程、速度的变化量、加速度"
+   ],
+   "paperId": "mock-xhs19-physics-jiaoke-g1-final-2025",
+   "province": "教科版必修第一册",
+   "score": 4,
+   "source": "小红书19批教科版高一物理上学期期末模拟卷第2题",
+   "stem": "下列各组物理量中，运算时遵循平行四边形定则的是（　）",
+   "subject": "物理",
+   "tags": [
+    "矢量",
+    "平行四边形定则"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "物体受重力、绳拉力与$F$三力平衡。重力恒定、绳拉力方向恒定，由力的三角形可知，当$F$与绳拉力方向垂直时$F$最小，此时$\\beta=\\alpha$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "三力平衡的解法（合成法、分解法、封闭三角形法）",
+    "动态平衡的图解法"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 124\" width=\"420\" height=\"124\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"serif\" fill=\"black\"><text x=\"18\" y=\"38\" font-size=\"15\">O点：悬线偏离竖直方向 α</text><text x=\"18\" y=\"66\" font-size=\"15\">F 与水平方向夹角 β</text><text x=\"18\" y=\"94\" font-size=\"15\">下端挂物体，平衡</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 124\" width=\"420\" height=\"124\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"serif\" fill=\"black\"><text x=\"18\" y=\"38\" font-size=\"15\">O点：悬线偏离竖直方向 α</text><text x=\"18\" y=\"66\" font-size=\"15\">F 与水平方向夹角 β</text><text x=\"18\" y=\"94\" font-size=\"15\">下端挂物体，平衡</text></g></svg>",
+   "id": "mock-xhs19-physics-jiaoke-g1-final-2025-3",
+   "no": "3",
+   "options": [
+    "A. $\\alpha$",
+    "B. $2\\alpha$",
+    "C. $0$",
+    "D. $90^\\circ$"
+   ],
+   "paperId": "mock-xhs19-physics-jiaoke-g1-final-2025",
+   "province": "教科版必修第一册",
+   "score": 4,
+   "source": "小红书19批教科版高一物理上学期期末模拟卷第3题",
+   "stem": "如图所示，在绳下端挂一物体，用力$F$作用于$O$点，使悬线偏离竖直方向的夹角为$\\alpha$，且保持物体平衡，设$F$与水平方向的夹角为$\\beta$，在保持$\\alpha$不变的情况下，要使拉力$F$的值最小，则$\\beta$应等于（　）。（图示：悬线与竖直方向夹角为$\\alpha$，$F$斜向右上与水平方向夹角为$\\beta$）",
+   "subject": "物理",
+   "tags": [
+    "共点力平衡",
+    "力的三角形"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "区间平均速度为$\\dfrac{30\\ \\mathrm{km}}{\\dfrac{10}{60}\\ \\mathrm{h}}=180\\ \\mathrm{km\\cdot h^{-1}}>120\\ \\mathrm{km\\cdot h^{-1}}$，按区间测速判为超速，C正确。两抓拍点瞬时速度均未超限速，A错误；区间内必有速度超过限速的时刻，B、D错误。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "平均速度",
+    "瞬时速度"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 235\" width=\"520\" height=\"235\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L8,3 L0,6 Z\" fill=\"black\"/></marker></defs><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"16\" y1=\"150\" x2=\"504\" y2=\"150\"/><line x1=\"16\" y1=\"176\" x2=\"504\" y2=\"176\"/><line x1=\"28\" y1=\"163\" x2=\"54\" y2=\"163\" stroke-dasharray=\"0\"/><line x1=\"80\" y1=\"163\" x2=\"106\" y2=\"163\" stroke-dasharray=\"0\"/><line x1=\"132\" y1=\"163\" x2=\"158\" y2=\"163\" stroke-dasharray=\"0\"/><line x1=\"184\" y1=\"163\" x2=\"210\" y2=\"163\" stroke-dasharray=\"0\"/><line x1=\"236\" y1=\"163\" x2=\"262\" y2=\"163\" stroke-dasharray=\"0\"/><line x1=\"288\" y1=\"163\" x2=\"314\" y2=\"163\" stroke-dasharray=\"0\"/><line x1=\"340\" y1=\"163\" x2=\"366\" y2=\"163\" stroke-dasharray=\"0\"/><line x1=\"392\" y1=\"163\" x2=\"418\" y2=\"163\" stroke-dasharray=\"0\"/><line x1=\"444\" y1=\"163\" x2=\"470\" y2=\"163\" stroke-dasharray=\"0\"/></g><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"96\" y1=\"150\" x2=\"96\" y2=\"62\"/><line x1=\"62\" y1=\"62\" x2=\"130\" y2=\"62\"/><rect x=\"85\" y=\"62\" width=\"22\" height=\"15\" fill=\"white\"/><circle cx=\"96\" cy=\"69\" r=\"4\"/></g><text x=\"96\" y=\"50\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"16\" font-style=\"italic\" fill=\"black\">A 抓拍点</text><text x=\"96\" y=\"196\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" fill=\"black\">10:31 · 100 km/h</text><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"424\" y1=\"150\" x2=\"424\" y2=\"62\"/><line x1=\"390\" y1=\"62\" x2=\"458\" y2=\"62\"/><rect x=\"413\" y=\"62\" width=\"22\" height=\"15\" fill=\"white\"/><circle cx=\"424\" cy=\"69\" r=\"4\"/></g><text x=\"424\" y=\"50\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"16\" font-style=\"italic\" fill=\"black\">B 抓拍点</text><text x=\"424\" y=\"196\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" fill=\"black\">10:41 · 110 km/h</text><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M228,150 L238,128 L262,116 L302,116 L322,128 L334,150 Z\" fill=\"white\"/><circle cx=\"254\" cy=\"150\" r=\"10\" fill=\"white\"/><circle cx=\"310\" cy=\"150\" r=\"10\" fill=\"white\"/><line x1=\"344\" y1=\"132\" x2=\"392\" y2=\"132\" marker-end=\"url(#ar)\"/></g><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"96\" y1=\"92\" x2=\"424\" y2=\"92\"/><line x1=\"96\" y1=\"86\" x2=\"96\" y2=\"98\"/><line x1=\"424\" y1=\"86\" x2=\"424\" y2=\"98\"/></g><text x=\"260\" y=\"84\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" fill=\"black\">30 km</text><text x=\"260\" y=\"222\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" fill=\"black\">顺德 → 广州平直公路，最高限速 120 km/h</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 235\" width=\"520\" height=\"235\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L8,3 L0,6 Z\" fill=\"black\"/></marker></defs><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"16\" y1=\"150\" x2=\"504\" y2=\"150\"/><line x1=\"16\" y1=\"176\" x2=\"504\" y2=\"176\"/><line x1=\"28\" y1=\"163\" x2=\"54\" y2=\"163\" stroke-dasharray=\"0\"/><line x1=\"80\" y1=\"163\" x2=\"106\" y2=\"163\" stroke-dasharray=\"0\"/><line x1=\"132\" y1=\"163\" x2=\"158\" y2=\"163\" stroke-dasharray=\"0\"/><line x1=\"184\" y1=\"163\" x2=\"210\" y2=\"163\" stroke-dasharray=\"0\"/><line x1=\"236\" y1=\"163\" x2=\"262\" y2=\"163\" stroke-dasharray=\"0\"/><line x1=\"288\" y1=\"163\" x2=\"314\" y2=\"163\" stroke-dasharray=\"0\"/><line x1=\"340\" y1=\"163\" x2=\"366\" y2=\"163\" stroke-dasharray=\"0\"/><line x1=\"392\" y1=\"163\" x2=\"418\" y2=\"163\" stroke-dasharray=\"0\"/><line x1=\"444\" y1=\"163\" x2=\"470\" y2=\"163\" stroke-dasharray=\"0\"/></g><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"96\" y1=\"150\" x2=\"96\" y2=\"62\"/><line x1=\"62\" y1=\"62\" x2=\"130\" y2=\"62\"/><rect x=\"85\" y=\"62\" width=\"22\" height=\"15\" fill=\"white\"/><circle cx=\"96\" cy=\"69\" r=\"4\"/></g><text x=\"96\" y=\"50\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"16\" font-style=\"italic\" fill=\"black\">A 抓拍点</text><text x=\"96\" y=\"196\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" fill=\"black\">10:31 · 100 km/h</text><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"424\" y1=\"150\" x2=\"424\" y2=\"62\"/><line x1=\"390\" y1=\"62\" x2=\"458\" y2=\"62\"/><rect x=\"413\" y=\"62\" width=\"22\" height=\"15\" fill=\"white\"/><circle cx=\"424\" cy=\"69\" r=\"4\"/></g><text x=\"424\" y=\"50\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"16\" font-style=\"italic\" fill=\"black\">B 抓拍点</text><text x=\"424\" y=\"196\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" fill=\"black\">10:41 · 110 km/h</text><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><path d=\"M228,150 L238,128 L262,116 L302,116 L322,128 L334,150 Z\" fill=\"white\"/><circle cx=\"254\" cy=\"150\" r=\"10\" fill=\"white\"/><circle cx=\"310\" cy=\"150\" r=\"10\" fill=\"white\"/><line x1=\"344\" y1=\"132\" x2=\"392\" y2=\"132\" marker-end=\"url(#ar)\"/></g><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"96\" y1=\"92\" x2=\"424\" y2=\"92\"/><line x1=\"96\" y1=\"86\" x2=\"96\" y2=\"98\"/><line x1=\"424\" y1=\"86\" x2=\"424\" y2=\"98\"/></g><text x=\"260\" y=\"84\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" fill=\"black\">30 km</text><text x=\"260\" y=\"222\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" fill=\"black\">顺德 → 广州平直公路，最高限速 120 km/h</text></svg>",
+   "id": "mock-xhs19-physics-jiaoke-g1-final-2025-4",
+   "no": "4",
+   "options": [
+    "A. 该轿车通过抓拍点$A$、$B$时会判为超速",
+    "B. 该轿车通过抓拍点$A$、$B$时不会判为超速，说明该车始终未超速",
+    "C. 该轿车在该区间内行驶会判为超速",
+    "D. 该轿车在该区间内行驶时速度一定小于$120\\ \\mathrm{km\\cdot h^{-1}}$"
+   ],
+   "paperId": "mock-xhs19-physics-jiaoke-g1-final-2025",
+   "province": "教科版必修第一册",
+   "score": 4,
+   "source": "小红书19批教科版高一物理上学期期末模拟卷第4题",
+   "stem": "“区间测速”就是在两个抓拍点安装探头，测出同一辆车通过这两个点的时间，再根据两点间的距离算出该车在这一区间路段的平均车速，如果超过该路段的最高限速，即被判为超速。如图所示，在顺德到广州的高速公路上有一段平直公路，抓拍点$A$、$B$相距$30\\ \\mathrm{km}$，一辆轿车10点31分通过抓拍点$A$的速度为$100\\ \\mathrm{km\\cdot h^{-1}}$，10点41分通过抓拍点$B$的速度为$110\\ \\mathrm{km\\cdot h^{-1}}$，该路段最高限速$120\\ \\mathrm{km\\cdot h^{-1}}$。下列判断正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "平均速度",
+    "区间测速"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "对两球整体，$T_a\\cos30^\\circ=2mg$，$T_c=T_a\\sin30^\\circ=\\dfrac{2\\sqrt3}{3}mg$，A、B错误。对小球2，$T_b$的竖直分量等于$mg$、水平分量等于$T_c$，故$T_b=\\sqrt{(mg)^2+T_c^2}=\\dfrac{\\sqrt{21}}{3}mg$，C正确；$b$与竖直方向夹角的正切值为$\\dfrac{T_c}{mg}=\\dfrac{2\\sqrt3}{3}$，D错误。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "整体法与隔离法的选择",
+    "多力平衡与正交分解"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 96\" width=\"420\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"serif\" fill=\"black\"><text x=\"18\" y=\"38\" font-size=\"15\">a 与竖直方向夹角 30°</text><text x=\"18\" y=\"66\" font-size=\"15\">小球1 —b— 小球2 —c(水平)— 墙</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 96\" width=\"420\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"serif\" fill=\"black\"><text x=\"18\" y=\"38\" font-size=\"15\">a 与竖直方向夹角 30°</text><text x=\"18\" y=\"66\" font-size=\"15\">小球1 —b— 小球2 —c(水平)— 墙</text></g></svg>",
+   "id": "mock-xhs19-physics-jiaoke-g1-final-2025-5",
+   "no": "5",
+   "options": [
+    "A. 细线$a$上的张力大小为$4mg$",
+    "B. 细线$c$上的张力大小为$2mg$",
+    "C. 细线$b$上的张力大小为$\\dfrac{\\sqrt{21}}{3}mg$",
+    "D. 细线$b$与竖直方向夹角的正切值$\\tan\\theta=\\dfrac{\\sqrt3}{2}$"
+   ],
+   "paperId": "mock-xhs19-physics-jiaoke-g1-final-2025",
+   "province": "教科版必修第一册",
+   "score": 4,
+   "source": "小红书19批教科版高一物理上学期期末模拟卷第5题",
+   "stem": "用三根细线$a$、$b$、$c$将质量均为$m$的两个小球1和2连接并悬挂，如图所示。两个小球处于静止状态，细线$a$与竖直方向的夹角为$30^\\circ$，细线$c$水平，重力加速度大小为$g$，下列说法正确的是（　）。（图示：$a$斜拉小球1，$b$连接小球1、2，$c$水平拉小球2至墙面）",
+   "subject": "物理",
+   "tags": [
+    "整体法",
+    "隔离法",
+    "共点力平衡"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "手对杠铃的作用力与杠铃对手的作用力是作用力与反作用力，大小相等，A、B错误。杠铃先向上加速、后向上减速，加速度先向上后向下，故先超重后失重，D正确、C错误。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "超重与失重",
+    "作用力与反作用力"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 280\" width=\"440\" height=\"280\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L8,3 L0,6 Z\" fill=\"black\"/></marker></defs><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"50\" y1=\"244\" x2=\"390\" y2=\"244\"/><line x1=\"72\" y1=\"244\" x2=\"63\" y2=\"255\"/><line x1=\"108\" y1=\"244\" x2=\"99\" y2=\"255\"/><line x1=\"144\" y1=\"244\" x2=\"135\" y2=\"255\"/><line x1=\"180\" y1=\"244\" x2=\"171\" y2=\"255\"/><line x1=\"216\" y1=\"244\" x2=\"207\" y2=\"255\"/><line x1=\"252\" y1=\"244\" x2=\"243\" y2=\"255\"/><line x1=\"288\" y1=\"244\" x2=\"279\" y2=\"255\"/><line x1=\"324\" y1=\"244\" x2=\"315\" y2=\"255\"/><line x1=\"360\" y1=\"244\" x2=\"351\" y2=\"255\"/></g><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"96\" y1=\"52\" x2=\"344\" y2=\"52\" stroke-width=\"3\"/><rect x=\"104\" y=\"22\" width=\"14\" height=\"60\" fill=\"#d9d9d9\"/><rect x=\"122\" y=\"30\" width=\"11\" height=\"44\" fill=\"#d9d9d9\"/><rect x=\"322\" y=\"22\" width=\"14\" height=\"60\" fill=\"#d9d9d9\"/><rect x=\"307\" y=\"30\" width=\"11\" height=\"44\" fill=\"#d9d9d9\"/></g><g stroke=\"black\" fill=\"none\" stroke-width=\"3\"><circle cx=\"220\" cy=\"96\" r=\"13\" fill=\"white\"/><line x1=\"220\" y1=\"109\" x2=\"220\" y2=\"156\"/><line x1=\"220\" y1=\"118\" x2=\"178\" y2=\"56\"/><line x1=\"220\" y1=\"118\" x2=\"262\" y2=\"56\"/><line x1=\"220\" y1=\"156\" x2=\"178\" y2=\"190\"/><line x1=\"178\" y1=\"190\" x2=\"186\" y2=\"240\"/><line x1=\"220\" y1=\"156\" x2=\"262\" y2=\"190\"/><line x1=\"262\" y1=\"190\" x2=\"254\" y2=\"240\"/></g><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"368\" y1=\"196\" x2=\"368\" y2=\"120\" marker-end=\"url(#ar)\"/></g><text x=\"374\" y=\"162\" font-family=\"serif\" font-size=\"15\" fill=\"black\">向上站起</text><text x=\"220\" y=\"40\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" fill=\"black\">杠铃</text><text x=\"220\" y=\"272\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" fill=\"black\">抓举图示状态（由静止向上站起）</text></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 280\" width=\"440\" height=\"280\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><defs><marker id=\"ar\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L8,3 L0,6 Z\" fill=\"black\"/></marker></defs><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"50\" y1=\"244\" x2=\"390\" y2=\"244\"/><line x1=\"72\" y1=\"244\" x2=\"63\" y2=\"255\"/><line x1=\"108\" y1=\"244\" x2=\"99\" y2=\"255\"/><line x1=\"144\" y1=\"244\" x2=\"135\" y2=\"255\"/><line x1=\"180\" y1=\"244\" x2=\"171\" y2=\"255\"/><line x1=\"216\" y1=\"244\" x2=\"207\" y2=\"255\"/><line x1=\"252\" y1=\"244\" x2=\"243\" y2=\"255\"/><line x1=\"288\" y1=\"244\" x2=\"279\" y2=\"255\"/><line x1=\"324\" y1=\"244\" x2=\"315\" y2=\"255\"/><line x1=\"360\" y1=\"244\" x2=\"351\" y2=\"255\"/></g><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"96\" y1=\"52\" x2=\"344\" y2=\"52\" stroke-width=\"3\"/><rect x=\"104\" y=\"22\" width=\"14\" height=\"60\" fill=\"#d9d9d9\"/><rect x=\"122\" y=\"30\" width=\"11\" height=\"44\" fill=\"#d9d9d9\"/><rect x=\"322\" y=\"22\" width=\"14\" height=\"60\" fill=\"#d9d9d9\"/><rect x=\"307\" y=\"30\" width=\"11\" height=\"44\" fill=\"#d9d9d9\"/></g><g stroke=\"black\" fill=\"none\" stroke-width=\"3\"><circle cx=\"220\" cy=\"96\" r=\"13\" fill=\"white\"/><line x1=\"220\" y1=\"109\" x2=\"220\" y2=\"156\"/><line x1=\"220\" y1=\"118\" x2=\"178\" y2=\"56\"/><line x1=\"220\" y1=\"118\" x2=\"262\" y2=\"56\"/><line x1=\"220\" y1=\"156\" x2=\"178\" y2=\"190\"/><line x1=\"178\" y1=\"190\" x2=\"186\" y2=\"240\"/><line x1=\"220\" y1=\"156\" x2=\"262\" y2=\"190\"/><line x1=\"262\" y1=\"190\" x2=\"254\" y2=\"240\"/></g><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\"><line x1=\"368\" y1=\"196\" x2=\"368\" y2=\"120\" marker-end=\"url(#ar)\"/></g><text x=\"374\" y=\"162\" font-family=\"serif\" font-size=\"15\" fill=\"black\">向上站起</text><text x=\"220\" y=\"40\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" fill=\"black\">杠铃</text><text x=\"220\" y=\"272\" text-anchor=\"middle\" font-family=\"serif\" font-size=\"15\" fill=\"black\">抓举图示状态（由静止向上站起）</text></svg>",
+   "id": "mock-xhs19-physics-jiaoke-g1-final-2025-6",
+   "no": "6",
+   "options": [
+    "A. 手对杠铃的作用力大于杠铃对手的作用力",
+    "B. 运动员对地面的压力先大于地面对人的支持力后小于地面对人的支持力",
+    "C. 杠铃先失重后超重",
+    "D. 杠铃先超重后失重"
+   ],
+   "paperId": "mock-xhs19-physics-jiaoke-g1-final-2025",
+   "province": "教科版必修第一册",
+   "score": 4,
+   "source": "小红书19批教科版高一物理上学期期末模拟卷第6题",
+   "stem": "如图所示为我国著名举重运动员抓举比赛时的情景，运动员从图示状态由静止向上站起直至站立的过程中，下列说法正确的是（　）",
+   "subject": "物理",
+   "tags": [
+    "超重",
+    "失重",
+    "牛顿第三定律"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "绳中张力$T=\\dfrac{2mm_0g}{m+m_0}$，传感器拉力$F=2T=\\dfrac{4mm_0g}{m+m_0}$，$m$越大$F$越大，B正确、A错误；$m\\to\\infty$时$F_0=4m_0g$，即$m_0=\\dfrac{F_0}{4g}$，C错误；在$m<m_0$范围内加速度$a=\\dfrac{(m_0-m)g}{m_0+m}$随$m$增大而减小，D错误。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "连接体问题（整体法求 a、隔离法求内力）",
+    "牛顿第二定律的内容与表达式 F=ma"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 96\" width=\"420\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"serif\" fill=\"black\"><text x=\"18\" y=\"38\" font-size=\"15\">甲：定滑轮悬于力传感器下，连接 A(m0)、B(m)</text><text x=\"18\" y=\"66\" font-size=\"15\">乙：F-m 曲线递增，渐近线 F=F0</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 96\" width=\"420\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"serif\" fill=\"black\"><text x=\"18\" y=\"38\" font-size=\"15\">甲：定滑轮悬于力传感器下，连接 A(m0)、B(m)</text><text x=\"18\" y=\"66\" font-size=\"15\">乙：F-m 曲线递增，渐近线 F=F0</text></g></svg>",
+   "id": "mock-xhs19-physics-jiaoke-g1-final-2025-7",
+   "no": "7",
+   "options": [
+    "A. $m$越大，$F$越小",
+    "B. $m$越大，$F$越大",
+    "C. $A$物体质量$m_0=\\dfrac{F_0}{2g}$",
+    "D. 在$m<m_0$范围内，$B$的质量$m$越大，其运动的加速度越大"
+   ],
+   "paperId": "mock-xhs19-physics-jiaoke-g1-final-2025",
+   "province": "教科版必修第一册",
+   "score": 4,
+   "source": "小红书19批教科版高一物理上学期期末模拟卷第7题",
+   "stem": "如图甲所示，细绳跨过光滑的轻质定滑轮连接$A$、$B$两物体，定滑轮悬挂在一个力传感器的正下方，保持$A$物体质量$m_0$不变，取不同质量$m$的$B$物体，通过计算机描绘得到传感器对滑轮的拉力$F$随$B$物体质量$m$变化的关系曲线如图乙所示，$F=F_0$直线是曲线的渐近线，重力加速度大小为$g$，则（　）。（图示：乙图$F$随$m$增大而增大并趋近渐近线$F=F_0$）",
+   "subject": "物理",
+   "tags": [
+    "连接体",
+    "牛顿第二定律",
+    "渐近线"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "由$v²=2g\\times0.45$得跃起速度$v=3\\ \\mathrm{m\\cdot s^{-1}}$，B正确；上升时间$t=\\dfrac{v}{g}=0.3\\ \\mathrm{s}$，C错误；路程为$0.45+(10+0.45)=10.9\\ \\mathrm{m}$，A错误；到达最高点前$0.1\\ \\mathrm{s}$内上升位移为$0.45-\\left(3\\times0.2-\\dfrac12\\times10\\times0.2^2\\right)=0.05\\ \\mathrm{m}$，D错误。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "竖直上抛运动的全程法与分段法",
+    "自由落体与竖直上抛的综合计算"
+   ],
+   "id": "mock-xhs19-physics-jiaoke-g1-final-2025-8",
+   "no": "8",
+   "options": [
+    "A. 全红婵从跳起到入水经过的路程为$10\\ \\mathrm{m}$",
+    "B. 全红婵向上跃起时的速度大小为$3\\ \\mathrm{m\\cdot s^{-1}}$",
+    "C. 全红婵起跳后经$0.4\\ \\mathrm{s}$到达最高点",
+    "D. 全红婵到达最高点前$0.1\\ \\mathrm{s}$重心上升的位移大小为$0.06\\ \\mathrm{m}$"
+   ],
+   "paperId": "mock-xhs19-physics-jiaoke-g1-final-2025",
+   "province": "教科版必修第一册",
+   "score": 4,
+   "source": "小红书19批教科版高一物理上学期期末模拟卷第8题",
+   "stem": "2024年8月6日，在巴黎奥运会跳水项目女子10米跳台决赛中，中国选手全红婵获得金牌，另一名中国选手陈芋汐获得银牌。最后一跳中，全红婵从跳台上竖直向上跃起，跃起后重心升高$0.45\\ \\mathrm{m}$达到最高点，下落时身体竖直手先入水。空气阻力忽略不计，全过程水平方向的运动忽略不计，重力加速度$g$取$10\\ \\mathrm{m\\cdot s^{-2}}$，则（　）",
+   "subject": "物理",
+   "tags": [
+    "竖直上抛",
+    "自由落体"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "取$g=10\\ \\mathrm{m\\cdot s^{-2}}$，第$1\\ \\mathrm{s}$位移为$5\\ \\mathrm{m}$，最后$1\\ \\mathrm{s}$位移为$85\\ \\mathrm{m}$。设总时间为$T$，由$85=\\dfrac12gT^2-\\dfrac12g(T-1)^2$得$T=9\\ \\mathrm{s}$，高度$h=\\dfrac12gT^2=405\\ \\mathrm{m}$，约为$400\\ \\mathrm{m}$。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "自由落体公式与比例规律",
+    "初速度为零的匀加速比例规律"
+   ],
+   "id": "mock-xhs19-physics-jiaoke-g1-final-2025-9",
+   "no": "9",
+   "options": [
+    "A. $320\\ \\mathrm{m}$",
+    "B. $400\\ \\mathrm{m}$",
+    "C. $445\\ \\mathrm{m}$",
+    "D. $475\\ \\mathrm{m}$"
+   ],
+   "paperId": "mock-xhs19-physics-jiaoke-g1-final-2025",
+   "province": "教科版必修第一册",
+   "score": 4,
+   "source": "小红书19批教科版高一物理上学期期末模拟卷第9题",
+   "stem": "宁波中心大厦，是浙江省宁波市的一座高层建筑，位于宁波东部新城核心区，某人将小球从大厦的顶端静止释放，经测量可知小球着地前$1\\ \\mathrm{s}$的位移为释放后第$1\\ \\mathrm{s}$位移的17倍，忽略空气阻力，则宁波中心大厦的高度约为（　）",
+   "subject": "物理",
+   "tags": [
+    "自由落体",
+    "比例规律"
+   ],
+   "type": "单选",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）力传感器直接测细线拉力，无需测钩码质量，也无需滑块质量远大于钩码质量，A正确、C错误；长木板水平未平衡摩擦力，拉力不是合外力，B错误。（2）滑块由静止匀加速，$x=\\dfrac12at^2$，由$t=4.0\\ \\mathrm{s}$、$x=4.0\\ \\mathrm{m}$得$a=0.50\\ \\mathrm{m\\cdot s^{-2}}$。（3）$a=\\dfrac{F-f}{M}$，图线横轴截距$2.0\\ \\mathrm{N}$为摩擦力$f$，纵轴截距$-\\dfrac{f}{M}=-2.0\\ \\mathrm{m\\cdot s^{-2}}$，得$M=1.0\\ \\mathrm{kg}$，$\\mu=\\dfrac{f}{Mg}=0.20$。",
+   "answer": "（1）A；（2）0.50；（3）1.0；0.20",
+   "checkpointTags": [
+    "a–F 与 a–1/m 图像处理",
+    "x–t 图像的物理意义与斜率",
+    "平衡摩擦力与槽码质量远小于小车质量的条件"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 124\" width=\"420\" height=\"124\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"serif\" fill=\"black\"><text x=\"18\" y=\"38\" font-size=\"15\">装置：位移传感器—滑块—长木板—定滑轮—力传感器—钩码</text><text x=\"18\" y=\"66\" font-size=\"15\">x-t图：(2.0s,1.0m)，(4.0s,4.0m)</text><text x=\"18\" y=\"94\" font-size=\"15\">a-F图：横截距2.0N，纵截距-2.0m·s⁻²</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 124\" width=\"420\" height=\"124\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"serif\" fill=\"black\"><text x=\"18\" y=\"38\" font-size=\"15\">装置：位移传感器—滑块—长木板—定滑轮—力传感器—钩码</text><text x=\"18\" y=\"66\" font-size=\"15\">x-t图：(2.0s,1.0m)，(4.0s,4.0m)</text><text x=\"18\" y=\"94\" font-size=\"15\">a-F图：横截距2.0N，纵截距-2.0m·s⁻²</text></g></svg>",
+   "id": "mock-xhs19-physics-jiaoke-g1-final-2025-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs19-physics-jiaoke-g1-final-2025",
+   "province": "教科版必修第一册",
+   "score": 8,
+   "source": "小红书19批教科版高一物理上学期期末模拟卷第11题",
+   "stem": "某同学设计如图所示实验装置验证质量一定时，加速度和力的关系。将一端带有定滑轮的长木板放在水平实验桌面上，长木板左端固定的位移传感器，可以测得滑块的位移，结合记录的时间，通过电脑可以将数据转换成滑块的位移—时间图线。滑块通过跨过定滑轮的细线与力传感器相连，力传感器可直接测出细线的拉力大小，力传感器下方悬挂钩码。（1）下列说法正确的是________。A．不需要用天平测量钩码的质量 B．细线的拉力就是滑块受到的合外力 C．滑块的质量必须远大于钩码的质量（2）某次实验得到滑块的位移—时间图像如图所示（图示：$t=2.0\\ \\mathrm{s}$时$x=1.0\\ \\mathrm{m}$，$t=4.0\\ \\mathrm{s}$时$x=4.0\\ \\mathrm{m}$），则滑块的加速度大小为________$\\ \\mathrm{m\\cdot s^{-2}}$。（结果保留两位有效数字）（3）该同学在长木板水平的情况下做了实验，得到了$a$-$F$图线，如图所示（图示：图线与$F$轴交于$2.0\\ \\mathrm{N}$，延长线与$a$轴交于$-2.0\\ \\mathrm{m\\cdot s^{-2}}$），重力加速度$g$取$10\\ \\mathrm{m\\cdot s^{-2}}$，则滑块的质量为________$\\mathrm{kg}$，滑块与长木板之间的动摩擦因数$\\mu=$________。（结果均保留两位有效数字）",
+   "subject": "物理",
+   "tags": [
+    "探究加速度与力的关系",
+    "a-F图像",
+    "位移时间图像"
+   ],
+   "type": "实验",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）图乙为电磁打点计时器，使用约8V交流电源，选C。（2）释放前小车靠近打点计时器、先接通电源后释放小车正确，A、C正确；打点计时器应放在无滑轮一端，B错误；本实验探究速度随时间变化规律，无需平衡阻力，D错误。（3）相邻计数点时间间隔$T=0.10\\ \\mathrm{s}$，$v_D=\\dfrac{CE}{2T}=\\dfrac{(120.0-52.0)\\times10^{-3}}{0.20}=0.34\\ \\mathrm{m\\cdot s^{-1}}$；各段位移依次为24.0、28.0、32.0、36.0 mm，相邻段差$4.0\\ \\mathrm{mm}$，$a=\\dfrac{\\Delta x}{T^2}=0.40\\ \\mathrm{m\\cdot s^{-2}}$。",
+   "answer": "（1）C；（2）AC；（3）0.34；0.40",
+   "checkpointTags": [
+    "打点计时器与纸带处理",
+    "由纸带求瞬时速度与加速度（逐差法）",
+    "实验误差与注意事项"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 96\" width=\"420\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"serif\" fill=\"black\"><text x=\"18\" y=\"38\" font-size=\"15\">甲：长木板小车装置；乙：电磁打点计时器</text><text x=\"18\" y=\"66\" font-size=\"15\">纸带：AB=24.0，AC=52.0，AD=84.0，AE=120.0（mm）</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 96\" width=\"420\" height=\"96\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"serif\" fill=\"black\"><text x=\"18\" y=\"38\" font-size=\"15\">甲：长木板小车装置；乙：电磁打点计时器</text><text x=\"18\" y=\"66\" font-size=\"15\">纸带：AB=24.0，AC=52.0，AD=84.0，AE=120.0（mm）</text></g></svg>",
+   "id": "mock-xhs19-physics-jiaoke-g1-final-2025-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs19-physics-jiaoke-g1-final-2025",
+   "province": "教科版必修第一册",
+   "score": 8,
+   "source": "小红书19批教科版高一物理上学期期末模拟卷第12题",
+   "stem": "在如图甲所示的探究小车速度随时间变化的规律实验中：（图示：甲为长木板、小车与打点计时器装置，乙为电磁打点计时器）（1）某同学选用了如图乙所示的打点计时器，它的工作电源是（　）A．交流220V B．直流220V C．交流约为8V D．直流约为8V（2）下列操作中正确的有（　）A．在释放小车前，小车要靠近打点计时器 B．打点计时器应放在长木板的有滑轮一端 C．应先接通电源，后释放小车 D．把木板一端稍微抬高平衡小车运动过程受到的阻力（3）实验中，把打点计时器接50Hz交流电，打出的一条纸带如图，$A$、$B$、$C$、$D$、$E$为我们在纸带上所选的计数点，相邻计数点之间有四个点未画出，各点间的距离如图所示（图示：$AB=24.0\\ \\mathrm{mm}$，$AC=52.0\\ \\mathrm{mm}$，$AD=84.0\\ \\mathrm{mm}$，$AE=120.0\\ \\mathrm{mm}$），则在打$D$点时，小车的速度为__________$\\ \\mathrm{m\\cdot s^{-1}}$，并可求得小车的加速度大小为__________$\\ \\mathrm{m\\cdot s^{-2}}$。（计算结果都保留两位有效数字）",
+   "subject": "物理",
+   "tags": [
+    "打点计时器",
+    "纸带处理"
+   ],
+   "type": "实验",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）设经$t$追上，$\\dfrac12\\times2t^2=20+8t$，即$t^2-8t-20=0$，解得$t=10\\ \\mathrm{s}$（负值舍去）。（2）$v=at=2\\times10=20\\ \\mathrm{m\\cdot s^{-1}}$。",
+   "answer": "（1）10 s；（2）20 m·s⁻¹",
+   "checkpointTags": [
+    "追及问题的解析法",
+    "速度公式 v=v₀+at"
+   ],
+   "id": "mock-xhs19-physics-jiaoke-g1-final-2025-13",
+   "no": "13",
+   "options": [],
+   "paperId": "mock-xhs19-physics-jiaoke-g1-final-2025",
+   "province": "教科版必修第一册",
+   "score": 8,
+   "source": "小红书19批教科版高一物理上学期期末模拟卷第13题",
+   "stem": "在平直的公路上，一辆小汽车前方$20\\ \\mathrm{m}$处有一辆大客车正以$8\\ \\mathrm{m\\cdot s^{-1}}$的速度匀速前进，这时小汽车从静止出发以$2\\ \\mathrm{m\\cdot s^{-2}}$的加速度追赶。求：（1）小汽车何时追上大客车？（2）追上时小汽车的速度有多大？",
+   "subject": "物理",
+   "tags": [
+    "追及问题",
+    "匀变速直线运动"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）摩擦力$f=\\mu mg=0.2\\times10\\times10=20\\ \\mathrm{N}$，合外力$F_{合}=F-f=80\\ \\mathrm{N}$。（2）$a=\\dfrac{F_{合}}{m}=8\\ \\mathrm{m\\cdot s^{-2}}$。（3）$x=\\dfrac12at^2=\\dfrac12\\times8\\times4^2=64\\ \\mathrm{m}$。",
+   "answer": "（1）80 N；（2）8 m·s⁻²；（3）64 m",
+   "checkpointTags": [
+    "已知受力情况求运动",
+    "滑动摩擦力与公式 f=μN"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 90\" width=\"420\" height=\"90\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"serif\" fill=\"black\"><text x=\"18\" y=\"38\" font-size=\"15\">水平地面上物块，受向右推力F，速度v向右</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 90\" width=\"420\" height=\"90\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"serif\" fill=\"black\"><text x=\"18\" y=\"38\" font-size=\"15\">水平地面上物块，受向右推力F，速度v向右</text></g></svg>",
+   "id": "mock-xhs19-physics-jiaoke-g1-final-2025-14",
+   "no": "14",
+   "options": [],
+   "paperId": "mock-xhs19-physics-jiaoke-g1-final-2025",
+   "province": "教科版必修第一册",
+   "score": 10,
+   "source": "小红书19批教科版高一物理上学期期末模拟卷第14题",
+   "stem": "水平面上，质量为$10\\ \\mathrm{kg}$的物体受到大小为$F=100\\ \\mathrm{N}$的推力的作用下向右做匀加速直线运动，物体与地面间的动摩擦因数$\\mu=0.2$，取重力加速度大小为$10\\ \\mathrm{m\\cdot s^{-2}}$，求：（1）物体受到的合外力大小为多少？（2）物体获得的加速度大小为多少？（3）如果物体从静止开始做匀加速直线运动，那么$4\\ \\mathrm{s}$末的位移为多少？（图示：物体在水平地面上受向右推力，速度方向向右）",
+   "subject": "物理",
+   "tags": [
+    "牛顿第二定律",
+    "滑动摩擦力"
+   ],
+   "type": "解答",
+   "year": 2025
+  },
+  {
+   "analysis": "（1）货物在传送带1上加速度$a_1=\\mu_1g=4\\ \\mathrm{m\\cdot s^{-2}}$，由$v_b^2=2a_1L_1$得$v_b=4\\ \\mathrm{m\\cdot s^{-1}}$，即传送带1速度为$4\\ \\mathrm{m\\cdot s^{-1}}$。（2）货物以$4\\ \\mathrm{m\\cdot s^{-1}}$滑上斜面。若传送带2速度$v_2<4\\ \\mathrm{m\\cdot s^{-1}}$，货物先受沿斜面向下的摩擦力，减速度$a_{下}=g\\sin\\theta+\\mu_2g\\cos\\theta=10\\ \\mathrm{m\\cdot s^{-2}}$，速度减至$v_2$后摩擦力改为沿斜面向上，减速度$a_{上}=g\\sin\\theta-\\mu_2g\\cos\\theta=2\\ \\mathrm{m\\cdot s^{-2}}$。上行距离$s=\\dfrac{16-v_2^2}{20}+\\dfrac{v_2^2}{4}=0.8+0.2v_2^2$，令$s\\ge L_2=1\\ \\mathrm{m}$得$v_2\\ge1\\ \\mathrm{m\\cdot s^{-1}}$，最小速度为$1\\ \\mathrm{m\\cdot s^{-1}}$。（3）传送带1速度足够大时货物全程以$4\\ \\mathrm{m\\cdot s^{-2}}$加速，$t_1=\\dfrac{v_b}{a_1}=1\\ \\mathrm{s}$，到达$b$速度最大为$4\\ \\mathrm{m\\cdot s^{-1}}$；传送带2速度足够大时货物在斜面上减速度最小为$2\\ \\mathrm{m\\cdot s^{-2}}$，由$L_2=v_bt_2-\\dfrac12\\times2t_2^2$得$t_2=2-\\sqrt3\\ \\mathrm{s}$。最短时间$t=t_1+t_2=3-\\sqrt3\\ \\mathrm{s}\\approx1.27\\ \\mathrm{s}$。",
+   "answer": "（1）4 m·s⁻¹；（2）1 m·s⁻¹；（3）(3-√3) s，约1.27 s",
+   "checkpointTags": [
+    "传送带模型初步",
+    "多过程动力学问题",
+    "已知受力情况求运动"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 124\" width=\"420\" height=\"124\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"serif\" fill=\"black\"><text x=\"18\" y=\"38\" font-size=\"15\">a(右端)—水平传送带1(L1=2m)—b</text><text x=\"18\" y=\"66\" font-size=\"15\">b—倾斜传送带2(L2=1m，37°)—c(左上端)</text><text x=\"18\" y=\"94\" font-size=\"15\">两传送带均逆时针运行</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 124\" width=\"420\" height=\"124\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g font-family=\"serif\" fill=\"black\"><text x=\"18\" y=\"38\" font-size=\"15\">a(右端)—水平传送带1(L1=2m)—b</text><text x=\"18\" y=\"66\" font-size=\"15\">b—倾斜传送带2(L2=1m，37°)—c(左上端)</text><text x=\"18\" y=\"94\" font-size=\"15\">两传送带均逆时针运行</text></g></svg>",
+   "id": "mock-xhs19-physics-jiaoke-g1-final-2025-16",
+   "no": "16",
+   "options": [],
+   "paperId": "mock-xhs19-physics-jiaoke-g1-final-2025",
+   "province": "教科版必修第一册",
+   "score": 14,
+   "source": "小红书19批教科版高一物理上学期期末模拟卷第16题",
+   "stem": "传送带在流水线中的应用节省了劳动力，降低了商品成本。车间中两段传送带的截面图如图所示，1为长度$L_1=2\\ \\mathrm{m}$的水平传送带，2为长度$L_2=1\\ \\mathrm{m}$，倾角$\\theta=37^\\circ$的倾斜传送带。现将质量$m=8\\ \\mathrm{kg}$的货物轻放在传送带1的右端点$a$，货物到达$b$处刚好与传送带1的速度相等。货物与传送带1、2之间的动摩擦因数分别为$\\mu_1=0.4$，$\\mu_2=0.5$，货物在连接点$b$处速度大小不变从水平滑上斜面，两传送带均逆时针运行。已知$\\sin37^\\circ=0.6$，$\\cos37^\\circ=0.8$，重力加速度大小$g$取$10\\ \\mathrm{m\\cdot s^{-2}}$。（1）求传送带1的速度大小；（2）要使货物能够运送至$c$点，求传送带2的最小速度；（3）改变传送带1、2的速度，求货物从$a$到达$c$的最短时间。（图示：货物由右端$a$经水平传送带1到$b$，再沿倾斜传送带2上行至左上端$c$）",
+   "subject": "物理",
+   "tags": [
+    "传送带模型",
+    "牛顿第二定律",
+    "临界条件"
+   ],
+   "type": "解答",
+   "year": 2025
+  }
+ ]
+}
