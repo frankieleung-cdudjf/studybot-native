@@ -1,0 +1,510 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs22-math-jingan-2027",
+  "province": "上海静安区",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2027
+ },
+ "questions": [
+  {
+   "analysis": "$B=[1,3]$，故$A\\cap B=[1,2]$。与原解析一致。",
+   "answer": "$[1,2]$",
+   "checkpointTags": [
+    "并集与交集",
+    "用数轴求交、并、补"
+   ],
+   "id": "mock-xhs22-math-jingan-2027-1",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-xhs22-math-jingan-2027",
+   "province": "上海静安区",
+   "score": 4,
+   "source": "小红书22批2027届静安区高三一模数学第1题",
+   "stem": "已知集合$A=[0,2]$，$B=\\{x\\mid(x-3)(x-1)\\le0\\}$，则$A\\cap B=$________。",
+   "subject": "数学",
+   "tags": [
+    "集合",
+    "交集"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "$a_6=3+5\\times2=13$，前$6$项和为$\\dfrac{6(3+13)}{2}=48$。与原解析一致。",
+   "answer": "$48$",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式"
+   ],
+   "id": "mock-xhs22-math-jingan-2027-2",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-xhs22-math-jingan-2027",
+   "province": "上海静安区",
+   "score": 4,
+   "source": "小红书22批2027届静安区高三一模数学第2题",
+   "stem": "已知数列$\\{a_n\\}$是首项为$3$，公差为$2$的等差数列，则$\\sum\\limits_{i=1}^{6}a_i=$________。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "求和"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "共$3\\times4=12$个等可能结果，纯虚数要求$a=0$且$b\\in\\{1,2,3\\}$，共$3$个，概率为$\\dfrac{3}{12}=\\dfrac14$。与原解析一致。",
+   "answer": "$\\dfrac14$",
+   "checkpointTags": [
+    "复数的代数形式与分类",
+    "古典概型的特征与计算公式"
+   ],
+   "id": "mock-xhs22-math-jingan-2027-3",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-xhs22-math-jingan-2027",
+   "province": "上海静安区",
+   "score": 4,
+   "source": "小红书22批2027届静安区高三一模数学第3题",
+   "stem": "已知复数$z=a+b\\mathrm{i}$，其中$a\\in\\{-1,0,1\\}$，$b\\in\\{0,1,2,3\\}$，$\\mathrm{i}$是虚数单位，则复数$z=a+b\\mathrm{i}$是纯虚数的概率为________。",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "古典概型"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "$2x+y=(2x+y)\\left(\\dfrac{2}{x}+\\dfrac{1}{y}\\right)=5+\\dfrac{2y}{x}+\\dfrac{2x}{y}\\ge5+2\\sqrt{\\dfrac{2y}{x}\\cdot\\dfrac{2x}{y}}=9$，当$x=y=3$时取等。最小值为$9$。与原解析一致。",
+   "answer": "$9$",
+   "checkpointTags": [
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "基本不等式求最值的综合应用"
+   ],
+   "id": "mock-xhs22-math-jingan-2027-4",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-xhs22-math-jingan-2027",
+   "province": "上海静安区",
+   "score": 4,
+   "source": "小红书22批2027届静安区高三一模数学第4题",
+   "stem": "若正实数$x,y$满足$\\dfrac{2}{x}+\\dfrac{1}{y}=1$，则$2x+y$的最小值为________。",
+   "subject": "数学",
+   "tags": [
+    "基本不等式",
+    "最值"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "取$k$个$\\dfrac1x$所得项为$\\mathrm{C}_{5}^{k}x^{20-5k}$，由$20-5k=5$得$k=3$，系数为$\\mathrm{C}_{5}^{3}=10$。与原解析一致。",
+   "answer": "$10$",
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "二项展开式的综合问题（整除、近似）*"
+   ],
+   "id": "mock-xhs22-math-jingan-2027-5",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-xhs22-math-jingan-2027",
+   "province": "上海静安区",
+   "score": 4,
+   "source": "小红书22批2027届静安区高三一模数学第5题",
+   "stem": "在二项式$\\left(x^{4}+\\dfrac{1}{x}\\right)^{5}$的展开式中，$x^{5}$的系数是________。（用数字作答）",
+   "subject": "数学",
+   "tags": [
+    "二项式定理",
+    "通项"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "设圆心$C(2y_0+3,y_0)$，由$|CA|=|CB|$解得$y_0=-2$，圆心$C(-1,-2)$，半径平方为$10$，方程为$(x+1)^{2}+(y+2)^{2}=10$。与原解析一致。",
+   "answer": "$(x+1)^{2}+(y+2)^{2}=10$",
+   "checkpointTags": [
+    "求圆的方程（待定系数与几何法）",
+    "圆的方程含参问题"
+   ],
+   "id": "mock-xhs22-math-jingan-2027-6",
+   "no": "6",
+   "options": [],
+   "paperId": "mock-xhs22-math-jingan-2027",
+   "province": "上海静安区",
+   "score": 4,
+   "source": "小红书22批2027届静安区高三一模数学第6题",
+   "stem": "圆心在直线$x-2y-3=0$上，且圆经过点$A(2,-3)$、$B(-2,-5)$的圆的方程为________。",
+   "subject": "数学",
+   "tags": [
+    "圆",
+    "方程"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "$x\\ge0$时$2^{x}\\le6$得$0\\le x\\le\\log_2 6$；$x<0$时$x^{2}+2\\le6$得$-2\\le x<0$。解集为$[-2,\\log_2 6]$。与原解析一致。",
+   "answer": "$[-2,\\log_2 6]$",
+   "checkpointTags": [
+    "函数的三种表示法与分段函数",
+    "分段函数的求值与图像"
+   ],
+   "id": "mock-xhs22-math-jingan-2027-7",
+   "no": "7",
+   "options": [],
+   "paperId": "mock-xhs22-math-jingan-2027",
+   "province": "上海静安区",
+   "score": 5,
+   "source": "小红书22批2027届静安区高三一模数学第7题",
+   "stem": "已知$f(x)=\\begin{cases}2^{x},&x\\ge0,\\\\ x^{2}+2,&x<0,\\end{cases}$则不等式$f(x)\\le6$的解集是________。",
+   "subject": "数学",
+   "tags": [
+    "分段函数",
+    "不等式"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "设切点$(x_0,\\mathrm{e}^{ax_0})$，则$\\mathrm{e}^{ax_0}=x_0$且$a\\mathrm{e}^{ax_0}=1$，得$ax_0=1$，$x_0=\\mathrm{e}$，$a=\\dfrac{1}{\\mathrm{e}}$。与原解析一致。",
+   "answer": "$\\dfrac{1}{\\mathrm{e}}$",
+   "checkpointTags": [
+    "导数的几何意义与切线方程",
+    "切线问题（在点处、过点、公切线）"
+   ],
+   "id": "mock-xhs22-math-jingan-2027-8",
+   "no": "8",
+   "options": [],
+   "paperId": "mock-xhs22-math-jingan-2027",
+   "province": "上海静安区",
+   "score": 5,
+   "source": "小红书22批2027届静安区高三一模数学第8题",
+   "stem": "已知直线$y=x$是曲线$y=\\mathrm{e}^{ax}$的切线，其中$\\mathrm{e}$为自然对数的底，则实数$a=$________。",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "切线"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "恰有一个盒子装两球。若最左盒装两球：从其余$4$球选$1$个与$1$号同盒，余下$3$球排入右侧$3$盒，共$4\\times3!=24$种。若最左盒只装$1$号球：从其余$4$球选$2$个成组，再与另两个单球排入右侧$3$盒，共$\\mathrm{C}_{4}^{2}\\times3!=36$种。合计$60$种。与原解析一致。",
+   "answer": "$60$",
+   "checkpointTags": [
+    "分类加法计数原理",
+    "分步乘法计数原理",
+    "排列组合综合应用题"
+   ],
+   "id": "mock-xhs22-math-jingan-2027-9",
+   "no": "9",
+   "options": [],
+   "paperId": "mock-xhs22-math-jingan-2027",
+   "province": "上海静安区",
+   "score": 5,
+   "source": "小红书22批2027届静安区高三一模数学第9题",
+   "stem": "现有$4$个从左到右依次排好、互不相同的盒子，将编号为$1$、$2$、$3$、$4$、$5$的$5$个不同小球全部放入盒子，规定每个盒子不能空。则编号为$1$的小球落在最左边盒子里一共有________种放法。（用数字作答）",
+   "subject": "数学",
+   "tags": [
+    "计数原理",
+    "排列组合"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "最高、最低高度为$110$与$10$，故$A=50$，$b=60$；周期$30$得$\\omega=\\dfrac{2\\pi}{30}=\\dfrac{\\pi}{15}$；$t=0$时$y=10$得$\\sin\\varphi=-1$，$\\varphi=-\\dfrac{\\pi}{2}$。表达式为$y=50\\sin\\left(\\dfrac{\\pi}{15}t-\\dfrac{\\pi}{2}\\right)+60$。与原解析一致。",
+   "answer": "$y=50\\sin\\left(\\dfrac{\\pi}{15}t-\\dfrac{\\pi}{2}\\right)+60$",
+   "checkpointTags": [
+    "三角函数模型（简谐运动、周期现象）",
+    "正弦、余弦函数的周期性与奇偶性"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"180\" cy=\"110\" r=\"80\" fill=\"none\"/><line x1=\"180\" y1=\"110\" x2=\"260.0\" y2=\"110.0\"/><line x1=\"180\" y1=\"110\" x2=\"249.28204999334696\" y2=\"149.99996935898045\"/><line x1=\"180\" y1=\"110\" x2=\"220.00006128201562\" y2=\"179.28199692153072\"/><line x1=\"180\" y1=\"110\" x2=\"180.00010614359175\" y2=\"189.99999999992957\"/><line x1=\"180\" y1=\"110\" x2=\"140.00012256412512\" y2=\"179.28210306504116\"/><line x1=\"180\" y1=\"110\" x2=\"110.7180561504074\" y2=\"150.00015320498034\"/><line x1=\"180\" y1=\"110\" x2=\"100.00000000028166\" y2=\"110.0002122871835\"/><line x1=\"180\" y1=\"110\" x2=\"110.71784386338655\" y2=\"70.00021448730111\"/><line x1=\"180\" y1=\"110\" x2=\"139.9997548721253\" y2=\"40.71810922246755\"/><line x1=\"180\" y1=\"110\" x2=\"179.99968156922483\" y2=\"30.000000000633747\"/><line x1=\"180\" y1=\"110\" x2=\"219.99969358945253\" y2=\"40.71779079193627\"/><line x1=\"180\" y1=\"110\" x2=\"249.2818377053504\" y2=\"69.99966294930144\"/><line x1=\"60\" y1=\"190\" x2=\"300\" y2=\"190\"/><line x1=\"180\" y1=\"110\" x2=\"180\" y2=\"190\" stroke-dasharray=\"5 4\"/><circle cx=\"260\" cy=\"110\" r=\"3\" fill=\"black\"/><text x=\"185\" y=\"105\" stroke=\"none\" fill=\"black\">O</text><text x=\"266\" y=\"108\" stroke=\"none\" fill=\"black\">P</text><text x=\"70\" y=\"205\" stroke=\"none\" fill=\"black\">地面（中心距地面60m，半径50m）</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"180\" cy=\"110\" r=\"80\" fill=\"none\"/><line x1=\"180\" y1=\"110\" x2=\"260.0\" y2=\"110.0\"/><line x1=\"180\" y1=\"110\" x2=\"249.28204999334696\" y2=\"149.99996935898045\"/><line x1=\"180\" y1=\"110\" x2=\"220.00006128201562\" y2=\"179.28199692153072\"/><line x1=\"180\" y1=\"110\" x2=\"180.00010614359175\" y2=\"189.99999999992957\"/><line x1=\"180\" y1=\"110\" x2=\"140.00012256412512\" y2=\"179.28210306504116\"/><line x1=\"180\" y1=\"110\" x2=\"110.7180561504074\" y2=\"150.00015320498034\"/><line x1=\"180\" y1=\"110\" x2=\"100.00000000028166\" y2=\"110.0002122871835\"/><line x1=\"180\" y1=\"110\" x2=\"110.71784386338655\" y2=\"70.00021448730111\"/><line x1=\"180\" y1=\"110\" x2=\"139.9997548721253\" y2=\"40.71810922246755\"/><line x1=\"180\" y1=\"110\" x2=\"179.99968156922483\" y2=\"30.000000000633747\"/><line x1=\"180\" y1=\"110\" x2=\"219.99969358945253\" y2=\"40.71779079193627\"/><line x1=\"180\" y1=\"110\" x2=\"249.2818377053504\" y2=\"69.99966294930144\"/><line x1=\"60\" y1=\"190\" x2=\"300\" y2=\"190\"/><line x1=\"180\" y1=\"110\" x2=\"180\" y2=\"190\" stroke-dasharray=\"5 4\"/><circle cx=\"260\" cy=\"110\" r=\"3\" fill=\"black\"/><text x=\"185\" y=\"105\" stroke=\"none\" fill=\"black\">O</text><text x=\"266\" y=\"108\" stroke=\"none\" fill=\"black\">P</text><text x=\"70\" y=\"205\" stroke=\"none\" fill=\"black\">地面（中心距地面60m，半径50m）</text></g></svg>",
+   "id": "mock-xhs22-math-jingan-2027-10",
+   "no": "10",
+   "options": [],
+   "paperId": "mock-xhs22-math-jingan-2027",
+   "province": "上海静安区",
+   "score": 5,
+   "source": "小红书22批2027届静安区高三一模数学第10题",
+   "stem": "摩天轮上一点$P$距离地面的高度$y\\ (\\mathrm{m})$关于时间$t\\ (\\mathrm{min})$的函数表达式为$y=A\\sin(\\omega t+\\varphi)+b$，$A>0$，$\\omega>0$，$\\varphi\\in[-\\pi,\\pi]$。已知摩天轮的半径为$50\\mathrm{m}$，其中心点$O$距地面$60\\mathrm{m}$，摩天轮以每$30$分钟转一圈的方式做匀速转动，点$P$的起始位置在摩天轮的最低点处，写出$y$关于$t$的函数表达式________。",
+   "subject": "数学",
+   "tags": [
+    "三角函数模型",
+    "正弦型"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "设冰球半径为$r\\ \\mathrm{cm}$，$0<r\\le2$，液面高$2r$，保鲜液体积$V=16\\cdot2r-\\dfrac43\\pi r^{3}$。净收益$R(r)=160-5+(5-3)V-0.8\\cdot\\dfrac43\\pi r^{3}=155+64r-\\dfrac{56\\pi}{15}r^{3}$。$R'(r)=64-\\dfrac{56\\pi}{5}r^{2}$，唯一正零点$r_0=\\sqrt{\\dfrac{40}{7\\pi}}\\approx1.35$，$R$先增后减，故半径约$1.35\\mathrm{cm}$时净收益最大。与原解析一致。",
+   "answer": "$1.35$",
+   "checkpointTags": [
+    "球的表面积与体积",
+    "导数与单调性的关系",
+    "基本不等式的实际应用（面积、成本最值）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><polygon points=\"130,200 230,200 230,40 130,40\" fill=\"none\"/><line x1=\"130\" y1=\"40\" x2=\"165\" y2=\"20\"/><line x1=\"230\" y1=\"40\" x2=\"265\" y2=\"20\"/><line x1=\"265\" y1=\"20\" x2=\"265\" y2=\"180\"/><line x1=\"230\" y1=\"200\" x2=\"265\" y2=\"180\"/><line x1=\"130\" y1=\"155\" x2=\"230\" y2=\"155\"/><line x1=\"230\" y1=\"155\" x2=\"265\" y2=\"135\"/><circle cx=\"180\" cy=\"175\" r=\"25\" fill=\"none\"/><text x=\"105\" y=\"225\" stroke=\"none\" fill=\"black\">底面边长4cm，高12cm</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><polygon points=\"130,200 230,200 230,40 130,40\" fill=\"none\"/><line x1=\"130\" y1=\"40\" x2=\"165\" y2=\"20\"/><line x1=\"230\" y1=\"40\" x2=\"265\" y2=\"20\"/><line x1=\"265\" y1=\"20\" x2=\"265\" y2=\"180\"/><line x1=\"230\" y1=\"200\" x2=\"265\" y2=\"180\"/><line x1=\"130\" y1=\"155\" x2=\"230\" y2=\"155\"/><line x1=\"230\" y1=\"155\" x2=\"265\" y2=\"135\"/><circle cx=\"180\" cy=\"175\" r=\"25\" fill=\"none\"/><text x=\"105\" y=\"225\" stroke=\"none\" fill=\"black\">底面边长4cm，高12cm</text></g></svg>",
+   "id": "mock-xhs22-math-jingan-2027-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs22-math-jingan-2027",
+   "province": "上海静安区",
+   "score": 5,
+   "source": "小红书22批2027届静安区高三一模数学第11题",
+   "stem": "某生鲜品牌使用底面棱长为$4\\mathrm{cm}$，高为$12\\mathrm{cm}$的正四棱柱无盖环保保温盒配送浆果，盒内放置实心球形冰袋（接触底部）低温保鲜，再注入缓冲保鲜液至恰好没过冰袋顶部（液体无溢出），且此时盒内有足够空间放置浆果；实心冰球单位体积采购成本$0.8$元每立方厘米，缓冲保鲜液原料成本$3$元每立方厘米，冷链扶持政策对保鲜液补贴$5$元每立方厘米；单个保温盒固定成本$5$元；每盒浆果销售固定收入$160$元。则当采购实心球半径为________$\\mathrm{cm}$时，能使得单盒净收益最大。（结果四舍五入精确到$0.01$）",
+   "subject": "数学",
+   "tags": [
+    "导数",
+    "最值",
+    "球"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "由焦点到渐近线距离得$|AF|=b$，$|OA|=a$；由$\\overrightarrow{FB}=-5\\overrightarrow{FA}$得$|BF|=5b$，且$x$轴平分$\\angle AOB$，由角平分线性质$\\dfrac{|OA|}{|OB|}=\\dfrac{|AF|}{|BF|}=\\dfrac15$，$|OB|=5a$。直角三角形$AOB$中$a^{2}+25a^{2}=36b^{2}$，又$a^{2}+b^{2}=5$，解得$a^{2}=3$，$b^{2}=2$。方程为$\\dfrac{x^{2}}{3}-\\dfrac{y^{2}}{2}=1$。与原解析一致。",
+   "answer": "$\\dfrac{x^{2}}{3}-\\dfrac{y^{2}}{2}=1$",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "双曲线的几何性质与渐近线"
+   ],
+   "id": "mock-xhs22-math-jingan-2027-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs22-math-jingan-2027",
+   "province": "上海静安区",
+   "score": 5,
+   "source": "小红书22批2027届静安区高三一模数学第12题",
+   "stem": "已知$F(\\sqrt5,0)$是双曲线$C:\\dfrac{x^{2}}{a^{2}}-\\dfrac{y^{2}}{b^{2}}=1\\ (a>0,b>0)$的右焦点，过$F(\\sqrt5,0)$作$C$的一条渐近线的垂线，垂足为点$A$，且与另一条渐近线交于点$B$。若$\\overrightarrow{FB}=-5\\overrightarrow{FA}$，则$C$的方程为________。",
+   "subject": "数学",
+   "tags": [
+    "双曲线",
+    "渐近线"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "$a>|b|\\ge b$可推出$a>b$；反之取$a=0$，$b=-1$有$a>b$但$a\\le|b|$，故D为充分不必要条件，其余选项均不合。与原解析一致。故选D。",
+   "answer": "D",
+   "checkpointTags": [
+    "充分条件、必要条件与充要条件的概念",
+    "充要关系的判断方法（定义法、集合法、等价转化）"
+   ],
+   "id": "mock-xhs22-math-jingan-2027-13",
+   "no": "13",
+   "options": [
+    "A. $a>b-1$",
+    "B. $a^{2}>b^{2}$",
+    "C. $2^{a}>3^{b}$",
+    "D. $a>|b|$"
+   ],
+   "paperId": "mock-xhs22-math-jingan-2027",
+   "province": "上海静安区",
+   "score": 4,
+   "source": "小红书22批2027届静安区高三一模数学第13题",
+   "stem": "已知$a,b\\in\\mathbf R$，则“$a>b$”的一个充分不必要条件是（　）。",
+   "subject": "数学",
+   "tags": [
+    "充分不必要条件"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "令$x=-2$得$f(2)+f(2)=f(-2)=-f(2)$，故$f(2)=0$，$f(x+4)=f(x)$。$f(-8)=f(0)=0$。与原解析一致。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "奇偶性的概念与图像特征",
+    "正弦、余弦函数的周期性与奇偶性"
+   ],
+   "id": "mock-xhs22-math-jingan-2027-14",
+   "no": "14",
+   "options": [
+    "A. $2$",
+    "B. $0$",
+    "C. $-2$",
+    "D. $-4$"
+   ],
+   "paperId": "mock-xhs22-math-jingan-2027",
+   "province": "上海静安区",
+   "score": 4,
+   "source": "小红书22批2027届静安区高三一模数学第14题",
+   "stem": "设函数$y=f(x)$，$x\\in\\mathbf R$是奇函数，且满足$f(x+4)+f(2)=f(x)$，则$f(-8)=$（　）。",
+   "subject": "数学",
+   "tags": [
+    "奇函数",
+    "周期"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "①设公差为$d$，性质$P$给出$n|d|<M$对一切正整数$n$成立，故$d=0$，为常数列，真。②$n\\ge2$时$|a_n|\\le|a_1|+\\sum\\limits_{k=1}^{n-1}|a_{k+1}-a_k|<|a_1|+M$，取$K=|a_1|+M$即可，真。与原解析一致。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等比数列的定义与通项公式"
+   ],
+   "id": "mock-xhs22-math-jingan-2027-16",
+   "no": "16",
+   "options": [
+    "A. ①为真命题，②为假命题",
+    "B. ①为假命题，②为真命题",
+    "C. ①与②均为真命题",
+    "D. ①与②均为假命题"
+   ],
+   "paperId": "mock-xhs22-math-jingan-2027",
+   "province": "上海静安区",
+   "score": 5,
+   "source": "小红书22批2027届静安区高三一模数学第16题",
+   "stem": "对于无穷数列$\\{a_n\\}$，若存在常数$M>0$，使得对任意正整数$n$，有$|a_2-a_1|+|a_3-a_2|+\\cdots+|a_{n+1}-a_n|<M$，则称$\\{a_n\\}$具有性质$P$。给出以下$2$个命题：①若等差数列$\\{a_n\\}$具有性质$P$，则数列$\\{a_n\\}$一定是常数列；②若等比数列$\\{a_n\\}$具有性质$P$，则存在常数$K>0$，使得对任意正整数$n$，有$|a_n|<K$。则下列选项判断正确的是（　）。",
+   "subject": "数学",
+   "tags": [
+    "数列",
+    "新定义"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "（1）茎为$12,13,14,15$，叶为十分位数字，甲叶在左、乙叶在右：茎$12$：甲$8$，乙$599$；茎$13$：甲$8641$，乙$457$；茎$14$：甲$532$，乙$369$；茎$15$：甲$30$，乙$5$。（2）甲平均数$\\dfrac{140.0}{10}=14.0\\mathrm{s}$，乙平均数$\\dfrac{138.2}{10}=13.82\\approx13.8\\mathrm{s}$。甲、乙成绩方差分别为$0.588$与$0.8556$，甲的方差较小，甲更稳定。（3）甲、乙成绩小于$14.0\\mathrm{s}$的分别有$5$个、$6$个，概率为$\\dfrac{5}{10}\\times\\dfrac{6}{10}=\\dfrac{3}{10}$。与原解析一致。",
+   "answer": "（1）茎叶图见解析；（2）甲平均$14.0\\mathrm{s}$，乙平均$13.8\\mathrm{s}$，甲更稳定；（3）$\\dfrac{3}{10}$。",
+   "checkpointTags": [
+    "其他统计图表（条形图、折线图、扇形图、茎叶图）",
+    "众数、中位数、平均数",
+    "极差、方差与标准差"
+   ],
+   "id": "mock-xhs22-math-jingan-2027-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs22-math-jingan-2027",
+   "province": "上海静安区",
+   "score": 14,
+   "source": "小红书22批2027届静安区高三一模数学第17题",
+   "stem": "（本题满分14分，第1小题满分4分，第2小题满分5分，第3小题满分5分）某学校甲、乙两名同学要参加$100\\mathrm{m}$短跑比赛，下面记录的是他们平时训练成绩（单位：$\\mathrm{s}$）：甲：$13.4,13.6,14.3,15.3,12.8,13.1,14.5,13.8,14.2,15.0$；乙：$13.4,13.7,13.5,12.5,12.9,14.9,12.9,14.6,14.3,15.5$。（1）绘制甲、乙两名同学训练成绩的茎叶图（以训练成绩整数部分作为茎，小数部分作为叶）；（2）分别计算甲、乙两名同学训练成绩的平均数（结果精确到$0.1\\mathrm{s}$），甲、乙两名同学哪位训练成绩更稳定？（3）从甲、乙两名同学的训练成绩中各随机抽取一个成绩，求这两个训练成绩都小于$14.0\\mathrm{s}$的概率。",
+   "subject": "数学",
+   "tags": [
+    "茎叶图",
+    "平均数",
+    "方差"
+   ],
+   "type": "解答",
+   "year": 2027
+  },
+  {
+   "analysis": "（1）取$PA$中点$N$，连接$MN$、$DN$。$MN\\parallel AB$且$MN=\\dfrac12AB=1=CD$，又$CD\\parallel AB$，故四边形$CMND$为平行四边形，$CM\\parallel DN$。$CM$不在平面$PDA$内，$DN$在平面$PDA$内，故$CM\\parallel$平面$PDA$。（2）底面积为$\\dfrac{(2+1)\\times1}{2}=\\dfrac32$，由体积$1=\\dfrac13\\cdot\\dfrac32\\cdot PB$得$PB=2$。连接$BD$，可得$BD=\\sqrt2$，$AD=\\sqrt2$，故$BD\\perp AD$；又$PB\\perp$底面得$AD\\perp PB$，于是$AD\\perp$平面$PBD$，$AD\\perp PD$，$\\angle PDB$为二面角$P-AD-B$的平面角。$\\tan\\angle PDB=\\dfrac{PB}{BD}=\\dfrac{2}{\\sqrt2}=\\sqrt2$，二面角大小为$\\arctan\\sqrt2$。与原解析一致（原解析文本中根号脱落处已按图与计算校正）。",
+   "answer": "（2）$\\arctan\\sqrt2$。",
+   "checkpointTags": [
+    "直线与平面平行的判定定理",
+    "二面角的概念与作法初步",
+    "多面体（棱柱、棱锥、棱台）"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><line x1=\"140\" y1=\"35\" x2=\"60\" y2=\"195\"/><line x1=\"140\" y1=\"35\" x2=\"190\" y2=\"195\"/><line x1=\"140\" y1=\"35\" x2=\"300\" y2=\"155\"/><line x1=\"60\" y1=\"195\" x2=\"190\" y2=\"195\"/><line x1=\"190\" y1=\"195\" x2=\"300\" y2=\"155\"/><line x1=\"140\" y1=\"155\" x2=\"300\" y2=\"155\" stroke-dasharray=\"5 4\"/><line x1=\"60\" y1=\"195\" x2=\"140\" y2=\"155\" stroke-dasharray=\"5 4\"/><line x1=\"140\" y1=\"35\" x2=\"140\" y2=\"155\" stroke-dasharray=\"5 4\"/><line x1=\"60\" y1=\"195\" x2=\"140\" y2=\"95\" stroke-dasharray=\"5 4\"/><text x=\"140\" y=\"28\" stroke=\"none\" fill=\"black\">P</text><text x=\"118\" y=\"98\" stroke=\"none\" fill=\"black\">M</text><text x=\"128\" y=\"152\" stroke=\"none\" fill=\"black\">B</text><text x=\"45\" y=\"200\" stroke=\"none\" fill=\"black\">C</text><text x=\"192\" y=\"212\" stroke=\"none\" fill=\"black\">D</text><text x=\"305\" y=\"158\" stroke=\"none\" fill=\"black\">A</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><line x1=\"140\" y1=\"35\" x2=\"60\" y2=\"195\"/><line x1=\"140\" y1=\"35\" x2=\"190\" y2=\"195\"/><line x1=\"140\" y1=\"35\" x2=\"300\" y2=\"155\"/><line x1=\"60\" y1=\"195\" x2=\"190\" y2=\"195\"/><line x1=\"190\" y1=\"195\" x2=\"300\" y2=\"155\"/><line x1=\"140\" y1=\"155\" x2=\"300\" y2=\"155\" stroke-dasharray=\"5 4\"/><line x1=\"60\" y1=\"195\" x2=\"140\" y2=\"155\" stroke-dasharray=\"5 4\"/><line x1=\"140\" y1=\"35\" x2=\"140\" y2=\"155\" stroke-dasharray=\"5 4\"/><line x1=\"60\" y1=\"195\" x2=\"140\" y2=\"95\" stroke-dasharray=\"5 4\"/><text x=\"140\" y=\"28\" stroke=\"none\" fill=\"black\">P</text><text x=\"118\" y=\"98\" stroke=\"none\" fill=\"black\">M</text><text x=\"128\" y=\"152\" stroke=\"none\" fill=\"black\">B</text><text x=\"45\" y=\"200\" stroke=\"none\" fill=\"black\">C</text><text x=\"192\" y=\"212\" stroke=\"none\" fill=\"black\">D</text><text x=\"305\" y=\"158\" stroke=\"none\" fill=\"black\">A</text></g></svg>",
+   "id": "mock-xhs22-math-jingan-2027-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs22-math-jingan-2027",
+   "province": "上海静安区",
+   "score": 14,
+   "source": "小红书22批2027届静安区高三一模数学第18题",
+   "stem": "（本题满分14分，第1小题满分6分，第2小题满分8分）在四棱锥$P-ABCD$中，$PB\\perp$平面$ABCD$，底面$ABCD$是一个直角梯形，且$AB\\parallel CD$，$AB\\perp BC$，$AB=2$，$BC=CD=1$。（1）若$M$为$PB$的中点，证明：直线$CM\\parallel$平面$PDA$；（2）若四棱锥$P-ABCD$体积为$1$，求二面角$P-AD-B$的大小。",
+   "subject": "数学",
+   "tags": [
+    "四棱锥",
+    "线面平行",
+    "二面角"
+   ],
+   "type": "解答",
+   "year": 2027
+  },
+  {
+   "analysis": "（1）设$\\angle ABC=\\theta$，则$\\angle ADC=180^{\\circ}-\\theta$。在$\\triangle ABC$与$\\triangle ADC$中用余弦定理：$AC^{2}=1+4-4\\cos\\theta=9+4+12\\cos\\theta$，得$\\cos\\theta=-\\dfrac12$，$AC^{2}=7$，$AC=\\sqrt7$。（2）$A(0,0)$，$C(\\sqrt7,0)$。由$|AB|=1$，$|BC|=2$及$B$在$x$轴下方得$B\\left(\\dfrac{2\\sqrt7}{7},-\\dfrac{\\sqrt{21}}{7}\\right)$；由$|AD|=3$，$|CD|=2$及$D$在$x$轴上方得$D\\left(\\dfrac{6\\sqrt7}{7},\\dfrac{3\\sqrt{21}}{7}\\right)$。$P(\\sqrt7t,0)$，故$f(t)=\\overrightarrow{BP}\\cdot\\overrightarrow{DP}=7t^{2}-8t+\\dfrac37=7\\left(t-\\dfrac47\\right)^{2}-\\dfrac{13}{7}$，$t\\in[0,1]$时最小值$-\\dfrac{13}{7}$，最大值在$t=0$处为$\\dfrac37$，值域为$\\left[-\\dfrac{13}{7},\\dfrac37\\right]$。与原解析一致。",
+   "answer": "（1）$\\sqrt7$；（2）$f(t)=7t^{2}-8t+\\dfrac37$，值域$\\left[-\\dfrac{13}{7},\\dfrac37\\right]$。",
+   "checkpointTags": [
+    "余弦定理及其推论",
+    "向量的数量积的概念与几何意义",
+    "二次函数在闭区间上的最值"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"180\" cy=\"125\" r=\"112\" fill=\"none\"/><polygon points=\"70,170 105,205 290,170 190,45\" fill=\"none\"/><line x1=\"70\" y1=\"170\" x2=\"290\" y2=\"170\"/><line x1=\"105\" y1=\"205\" x2=\"190\" y2=\"45\"/><line x1=\"70\" y1=\"170\" x2=\"190\" y2=\"45\"/><text x=\"52\" y=\"172\" stroke=\"none\" fill=\"black\">A</text><text x=\"100\" y=\"225\" stroke=\"none\" fill=\"black\">B</text><text x=\"295\" y=\"172\" stroke=\"none\" fill=\"black\">C</text><text x=\"190\" y=\"35\" stroke=\"none\" fill=\"black\">D</text><text x=\"185\" y=\"130\" stroke=\"none\" fill=\"black\">O</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><circle cx=\"180\" cy=\"125\" r=\"112\" fill=\"none\"/><polygon points=\"70,170 105,205 290,170 190,45\" fill=\"none\"/><line x1=\"70\" y1=\"170\" x2=\"290\" y2=\"170\"/><line x1=\"105\" y1=\"205\" x2=\"190\" y2=\"45\"/><line x1=\"70\" y1=\"170\" x2=\"190\" y2=\"45\"/><text x=\"52\" y=\"172\" stroke=\"none\" fill=\"black\">A</text><text x=\"100\" y=\"225\" stroke=\"none\" fill=\"black\">B</text><text x=\"295\" y=\"172\" stroke=\"none\" fill=\"black\">C</text><text x=\"190\" y=\"35\" stroke=\"none\" fill=\"black\">D</text><text x=\"185\" y=\"130\" stroke=\"none\" fill=\"black\">O</text></g></svg>",
+   "id": "mock-xhs22-math-jingan-2027-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs22-math-jingan-2027",
+   "province": "上海静安区",
+   "score": 14,
+   "source": "小红书22批2027届静安区高三一模数学第19题",
+   "stem": "（本题满分14分，第1小题满分6分，第2小题满分8分）已知圆内接凸四边形的对角互补，凸四边形$ABCD$内接于圆$O$，且$AB=1$，$BC=2$，$CD=2$，$DA=3$，$P$是对角线$AC$上一点（含端点）。（1）求四边形$ABCD$对角线$AC$的长度；（2）以$A$为原点，$\\overrightarrow{AC}$为$x$轴正方向，建立平面直角坐标系，若$\\overrightarrow{AP}=t\\overrightarrow{AC}$，$t\\in[0,1]$，将$\\overrightarrow{BP}\\cdot\\overrightarrow{DP}$表示为关于$t$的函数，并求出该函数的值域。",
+   "subject": "数学",
+   "tags": [
+    "余弦定理",
+    "平面向量",
+    "值域"
+   ],
+   "type": "解答",
+   "year": 2027
+  },
+  {
+   "analysis": "（1）焦点$F\\left(\\dfrac p2,0\\right)$，过焦点的弦长最小为通径长$2p$，由$2p=4$得$p=2$，方程为$y^{2}=4x$。（2）$E(-1,0)$，$F(1,0)$。设$A(x_A,y_A)$，由$\\overrightarrow{EA}\\cdot\\overrightarrow{FA}=(x_A+1)(x_A-1)+y_A^{2}=11$及$y_A^{2}=4x_A$得$x_A=2$（舍负），$A(2,2\\sqrt2)$。直线$AB$为$y=2\\sqrt2(x-1)$，与抛物线另一交点$B\\left(\\dfrac12,-\\sqrt2\\right)$。$\\overrightarrow{EA}=(3,2\\sqrt2)$，$\\overrightarrow{EB}=\\left(\\dfrac32,-\\sqrt2\\right)$，数量积为$\\dfrac12$，模分别为$\\sqrt{17}$与$\\dfrac{\\sqrt{17}}{2}$，故$\\cos\\angle AEB=\\dfrac{1}{17}$。（3）$P(4,4)$，$F(1,0)$，设$Q\\left(\\dfrac{t^{2}}{4},t\\right)$。$PF$为对角线时$QN$中点与$PF$中点$\\left(\\dfrac52,2\\right)$重合，得$N\\left(5-\\dfrac{t^{2}}{4},4-t\\right)$。代入$y=2x+6$得$(t-6)(t+4)=0$。$t=6$时$Q(9,6)$，$N(-4,-2)$；$t=-4$时$Q(4,-4)$，$N(1,8)$。与原解析一致（原解析未列$Q$坐标，此处补齐）。",
+   "answer": "（1）$y^{2}=4x$；（2）$\\dfrac{1}{17}$；（3）存在，$Q(9,6)$对应$N(-4,-2)$，$Q(4,-4)$对应$N(1,8)$。",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "焦点弦与焦半径公式",
+    "直线与抛物线的位置关系初步"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><line x1=\"30\" y1=\"120\" x2=\"340\" y2=\"120\"/><line x1=\"90\" y1=\"20\" x2=\"90\" y2=\"220\"/><polyline points=\"288.0,228.0 268.7,222.6 250.4,217.2 233.1,211.8 216.7,206.4 201.4,201.0 187.0,195.6 173.7,190.2 161.3,184.8 149.9,179.4 139.5,174.0 130.1,168.6 121.7,163.2 114.3,157.8 107.8,152.4 102.4,147.0 97.9,141.6 94.5,136.2 92.0,130.8 90.5,125.4 90.0,120.0 90.5,114.6 92.0,109.2 94.5,103.8 97.9,98.4 102.4,93.0 107.8,87.6 114.3,82.2 121.7,76.8 130.1,71.4 139.5,66.0 149.9,60.6 161.3,55.2 173.7,49.8 187.0,44.4 201.4,39.0 216.7,33.6 233.1,28.2 250.4,22.8 268.7,17.4 288.0,12.0\"/><line x1=\"70\" y1=\"20\" x2=\"70\" y2=\"220\" stroke-dasharray=\"5 4\"/><circle cx=\"112\" cy=\"120\" r=\"3\" fill=\"black\"/><text x=\"105\" y=\"112\" stroke=\"none\" fill=\"black\">F</text><text x=\"58\" y=\"112\" stroke=\"none\" fill=\"black\">E</text><text x=\"325\" y=\"112\" stroke=\"none\" fill=\"black\">x</text><text x=\"95\" y=\"28\" stroke=\"none\" fill=\"black\">y</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 240\" width=\"360\" height=\"240\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" fill=\"none\" stroke-width=\"1.6\" font-family=\"serif\" font-size=\"15\"><line x1=\"30\" y1=\"120\" x2=\"340\" y2=\"120\"/><line x1=\"90\" y1=\"20\" x2=\"90\" y2=\"220\"/><polyline points=\"288.0,228.0 268.7,222.6 250.4,217.2 233.1,211.8 216.7,206.4 201.4,201.0 187.0,195.6 173.7,190.2 161.3,184.8 149.9,179.4 139.5,174.0 130.1,168.6 121.7,163.2 114.3,157.8 107.8,152.4 102.4,147.0 97.9,141.6 94.5,136.2 92.0,130.8 90.5,125.4 90.0,120.0 90.5,114.6 92.0,109.2 94.5,103.8 97.9,98.4 102.4,93.0 107.8,87.6 114.3,82.2 121.7,76.8 130.1,71.4 139.5,66.0 149.9,60.6 161.3,55.2 173.7,49.8 187.0,44.4 201.4,39.0 216.7,33.6 233.1,28.2 250.4,22.8 268.7,17.4 288.0,12.0\"/><line x1=\"70\" y1=\"20\" x2=\"70\" y2=\"220\" stroke-dasharray=\"5 4\"/><circle cx=\"112\" cy=\"120\" r=\"3\" fill=\"black\"/><text x=\"105\" y=\"112\" stroke=\"none\" fill=\"black\">F</text><text x=\"58\" y=\"112\" stroke=\"none\" fill=\"black\">E</text><text x=\"325\" y=\"112\" stroke=\"none\" fill=\"black\">x</text><text x=\"95\" y=\"28\" stroke=\"none\" fill=\"black\">y</text></g></svg>",
+   "id": "mock-xhs22-math-jingan-2027-20",
+   "no": "20",
+   "options": [],
+   "paperId": "mock-xhs22-math-jingan-2027",
+   "province": "上海静安区",
+   "score": 18,
+   "source": "小红书22批2027届静安区高三一模数学第20题",
+   "stem": "（本题满分18分，第1小题满分4分，第2小题满分6分，第3小题满分8分）设抛物线$C:y^{2}=2px\\ (p>0)$的焦点为$F$，过点$F$作直线$l$交抛物线于$A$、$B$两点，其中点$A$在$x$轴上方。已知线段$AB$长度的最小值等于$4$。（1）求抛物线$C$的方程；（2）设$C$的准线与$x$轴交于点$E$，若$\\overrightarrow{EA}\\cdot\\overrightarrow{FA}=11$，求$\\cos\\angle AEB$的值；（3）设点$P$、$Q$是抛物线$C$上两点，且点$P$的纵坐标为$4$，试问在直线$y=2x+6$上是否存在点$N$，使得四边形$PQFN$为平行四边形（$PF$为其中一条对角线）？若存在，求出所有符合条件的平行四边形$PQFN$中$Q$点和对应的$N$点的坐标；若不存在，说明理由。",
+   "subject": "数学",
+   "tags": [
+    "抛物线",
+    "焦点弦",
+    "平行四边形"
+   ],
+   "type": "解答",
+   "year": 2027
+  },
+  {
+   "analysis": "（1）$\\sin0=0$，右下位点满足$x>0$且$\\sin x<0$，集合为$∪_{k=0}^{∞}(2k\\pi+\\pi,2k\\pi+2\\pi)$。（2）记$F(x)=\\dfrac{x}{t}-\\ln x+\\ln t-1$（$x>0$，由$\\ln t$知$t>0$），$F'(x)=\\dfrac1t-\\dfrac1x=\\dfrac{x-t}{tx}$。若$0<t\\le2$，$x>2$时$F'>0$，$F$在$[2,+\\infty)$严格递增，$2$无右下位点；若$t>2$，$F$在$[2,t]$严格递减，$F(t)<F(2)$，$2$为浮点。故$t\\in(2,+\\infty)$。（3）充分性：$f$为常值$c$时，取$g$的周期$T$，$h(x+T)=c+g(x+T)=h(x)$。必要性：$f$无浮点意味着$x<y$时$f(x)\\le f(y)$，$f$单调不减。设$h$以$T>0$为周期，$g$最大值为$M$且在$a$处取得。任取$x$，取正整数$n$使$x-nT\\le a$，则$h(x)=h(x-nT)=f(x-nT)+g(x-nT)\\le f(a)+M=h(a)$，$h(a)$为$h$的最大值。再设$S>0$为$g$的周期，任取$x$，取正整数$m$使$a+mS\\ge x$，则$f(x)\\le f(a+mS)=h(a+mS)-M\\le h(a)-M=f(a)$；取正整数$k$使$a-kT\\le x$，则$f(x)\\ge f(a-kT)=h(a)-g(a-kT)\\ge h(a)-M=f(a)$。故$f(x)=f(a)$恒成立，$f$为常值函数。与原解析一致（原解析中周期记号$S$未先声明，此处补明为$g$的周期）。",
+   "answer": "（1）$∪_{k=0}^{∞}(2k\\pi+\\pi,2k\\pi+2\\pi)$；（2）$(2,+\\infty)$；（3）见解析。",
+   "checkpointTags": [
+    "单调性与单调区间的概念",
+    "导数与单调性的关系",
+    "充要条件的证明"
+   ],
+   "id": "mock-xhs22-math-jingan-2027-21",
+   "no": "21",
+   "options": [],
+   "paperId": "mock-xhs22-math-jingan-2027",
+   "province": "上海静安区",
+   "score": 18,
+   "source": "小红书22批2027届静安区高三一模数学第21题",
+   "stem": "（本题满分18分，第1小题满分4分，第2小题满分6分，第3小题满分8分）设函数$y=f(x)$的定义域为$D$，对于实数$a\\in D$，若存在实数$x_0\\in D$且$x_0>a$，使得$f(x_0)<f(a)$，则称$x_0$为$a$的一个右下位点，实数$a$称为函数$y=f(x)$的浮点。（1）已知函数$y=\\sin x$，$x\\in\\mathbf R$，试求出实数$0$的右下位点构成的集合；（2）若$2$是函数$y=\\dfrac1t x-\\ln x+\\ln t-1$（其中$x>0$）的浮点，求实数$t$的取值范围；（3）已知定义在$\\mathbf R$的函数$y=f(x)$不存在浮点，定义在$\\mathbf R$上的周期函数$y=g(x)$存在最大值，设$h(x)=f(x)+g(x)$。证明：“$h(x)$是周期函数”的充要条件是“$f(x)$是常值函数”。",
+   "subject": "数学",
+   "tags": [
+    "函数",
+    "新定义",
+    "周期",
+    "充要条件"
+   ],
+   "type": "解答",
+   "year": 2027
+  }
+ ]
+}

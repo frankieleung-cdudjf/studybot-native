@@ -1,5 +1,5 @@
 {
- "batch": "抖音16批合入（2026-12-13，Victoria明确同意）新增40套/132题（生物47、化学34、数学29、物理22；终查重剔除27题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1149套、结构化1142套/15720题，距25000差9280道。三镜像已同步。语文/地理零新增。",
+ "batch": "小红书22批合入（2026-12-13，Victoria明确同意）新增12套/205题（数学62、物理57、化学65、生物21；终查重剔除58题，缺页跳过明示，checkpointTags命中2503考点原文，英语零收（收网），图示闸门missing=0）；累计1161套、结构化1154套/15925题，距25000差9075道。三镜像已同步。语文/地理零新增。",
  "excluded": [
   {
    "paper": "广州三校/武汉外国语高二（下）生物等doc985预览卷",
@@ -35438,24 +35438,396 @@
    "title": "内蒙古2025年普通高校招生适应性考试物理试卷",
    "totalScore": 12,
    "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "上海市黄浦区2027届高三一模数学试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs22-math-shanghai-huangpu-2027",
+   "note": "小红书22批合入（双验闸门，终查重后入库21题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "上海市黄浦区2027届高三一模数学试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "上海",
+   "questionCount": 21,
+   "structure": {
+    "objective": 4,
+    "subjective": 17
+   },
+   "structuredFile": "mock-xhs22-math-shanghai-huangpu-2027.json",
+   "subject": "数学",
+   "title": "上海市黄浦区2027届高三一模数学试卷",
+   "totalScore": 150,
+   "year": 2027
+  },
+  {
+   "answerFile": {
+    "filename": "2027届静安区高三一模数学试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs22-math-jingan-2027",
+   "note": "小红书22批合入（双验闸门，终查重后入库20题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2027届静安区高三一模数学试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "上海静安区",
+   "questionCount": 20,
+   "structure": {
+    "objective": 3,
+    "subjective": 17
+   },
+   "structuredFile": "mock-xhs22-math-jingan-2027.json",
+   "subject": "数学",
+   "title": "2027届静安区高三一模数学试卷",
+   "totalScore": 145,
+   "year": 2027
+  },
+  {
+   "answerFile": {
+    "filename": "2027普陀区高三数学一模",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 120,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs22-math-putuo-2027",
+   "note": "小红书22批合入（双验闸门，终查重后入库21题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2027普陀区高三数学一模",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "上海普陀区",
+   "questionCount": 21,
+   "structure": {
+    "objective": 4,
+    "subjective": 17
+   },
+   "structuredFile": "mock-xhs22-math-putuo-2027.json",
+   "subject": "数学",
+   "title": "2027普陀区高三数学一模",
+   "totalScore": 150,
+   "year": 2027
+  },
+  {
+   "answerFile": {
+    "filename": "宁波市2026学年第一学期高考与选考模拟考试物理试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs22-phys-ningbo-2026",
+   "note": "小红书22批合入（双验闸门，终查重后入库5题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "宁波市2026学年第一学期高考与选考模拟考试物理试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "浙江",
+   "questionCount": 5,
+   "structure": {
+    "objective": 4,
+    "subjective": 1
+   },
+   "structuredFile": "mock-xhs22-phys-ningbo-2026.json",
+   "subject": "物理",
+   "title": "宁波市2026学年第一学期高考与选考模拟考试物理试卷",
+   "totalScore": 27,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高三物理2026.12上海卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 60,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs22-phys-shanghai-2026-12",
+   "note": "小红书22批合入（双验闸门，终查重后入库18题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高三物理2026.12上海卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "上海",
+   "questionCount": 18,
+   "structure": {
+    "objective": 8,
+    "subjective": 10
+   },
+   "structuredFile": "mock-xhs22-phys-shanghai-2026-12.json",
+   "subject": "物理",
+   "title": "高三物理2026.12上海卷",
+   "totalScore": 52,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "长沙市第一中学2024—2025学年度高二第一学期期末考试物理",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs22-phys-changsha1-g2-final-2025",
+   "note": "小红书22批合入（双验闸门，终查重后入库15题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "长沙市第一中学2024—2025学年度高二第一学期期末考试物理",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "湖南",
+   "questionCount": 15,
+   "structure": {
+    "objective": 12,
+    "subjective": 3
+   },
+   "structuredFile": "mock-xhs22-phys-changsha1-g2-final-2025.json",
+   "subject": "物理",
+   "title": "长沙市第一中学2024—2025学年度高二第一学期期末考试物理",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "2025—2026学年第一学期期末样卷高二物理",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 90,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs22-phys-g2-final-sample-2026",
+   "note": "小红书22批合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2025—2026学年第一学期期末样卷高二物理",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "未注明",
+   "questionCount": 19,
+   "structure": {
+    "objective": 15,
+    "subjective": 4
+   },
+   "structuredFile": "mock-xhs22-phys-g2-final-sample-2026.json",
+   "subject": "物理",
+   "title": "2025—2026学年第一学期期末样卷高二物理",
+   "totalScore": 91,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "高三12月化学试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs22-chem-gaosan12yue",
+   "note": "小红书22批合入（双验闸门，终查重后入库12题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "高三12月化学试卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "高三12月",
+   "questionCount": 12,
+   "structure": {
+    "objective": 10,
+    "subjective": 2
+   },
+   "structuredFile": "mock-xhs22-chem-gaosan12yue.json",
+   "subject": "化学",
+   "title": "高三12月化学试卷",
+   "totalScore": 56,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2027年高考第一次模拟考试高三化学",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs22-chem-yimo2027",
+   "note": "小红书22批合入（双验闸门，终查重后入库17题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2027年高考第一次模拟考试高三化学",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "2027年高考第一次模拟考试",
+   "questionCount": 17,
+   "structure": {
+    "objective": 13,
+    "subjective": 4
+   },
+   "structuredFile": "mock-xhs22-chem-yimo2027.json",
+   "subject": "化学",
+   "title": "2027年高考第一次模拟考试高三化学",
+   "totalScore": 94,
+   "year": 2027
+  },
+  {
+   "answerFile": {
+    "filename": "河北省八省联考T8联盟2025-2026学年高三上学期12月检测生物",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高三",
+   "id": "mock-xhs22-bio-hebei-t8",
+   "note": "小红书22批合入（双验闸门，终查重后入库21题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "河北省八省联考T8联盟2025-2026学年高三上学期12月检测生物",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "河北",
+   "questionCount": 21,
+   "structure": {
+    "objective": 16,
+    "subjective": 5
+   },
+   "structuredFile": "mock-xhs22-bio-hebei-t8.json",
+   "subject": "生物",
+   "title": "河北省八省联考T8联盟2025-2026学年高三上学期12月检测生物",
+   "totalScore": 100,
+   "year": 2026
+  },
+  {
+   "answerFile": {
+    "filename": "2024-2025学年高二化学上学期期末模拟卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs22-chem-gaoer-moni2025",
+   "note": "小红书22批合入（双验闸门，终查重后入库19题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "2024-2025学年高二化学上学期期末模拟卷",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "未标注",
+   "questionCount": 19,
+   "structure": {
+    "objective": 15,
+    "subjective": 4
+   },
+   "structuredFile": "mock-xhs22-chem-gaoer-moni2025.json",
+   "subject": "化学",
+   "title": "2024-2025学年高二化学上学期期末模拟卷",
+   "totalScore": 100,
+   "year": 2025
+  },
+  {
+   "answerFile": {
+    "filename": "南京一中2025-2026学年度第一学期期末检测试卷高二化学",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "credibility": "公开转载",
+   "duration": 75,
+   "examType": "mock",
+   "grade": "高二",
+   "id": "mock-xhs22-chem-nanjingyizhong2026",
+   "note": "小红书22批合入（双验闸门，终查重后入库17题，缺页跳过明示，逐题多标签，图示闸门通过）",
+   "paperFile": {
+    "filename": "南京一中2025-2026学年度第一学期期末检测试卷高二化学",
+    "sourceName": "小红书公开帖",
+    "sourceUrl": null,
+    "url": null
+   },
+   "province": "江苏南京",
+   "questionCount": 17,
+   "structure": {
+    "objective": 13,
+    "subjective": 4
+   },
+   "structuredFile": "mock-xhs22-chem-nanjingyizhong2026.json",
+   "subject": "化学",
+   "title": "南京一中2025-2026学年度第一学期期末检测试卷高二化学",
+   "totalScore": 100,
+   "year": 2026
   }
  ],
  "perSubject": {
   "化学": {
-   "papers": 221,
-   "structured": 2786
+   "papers": 225,
+   "structured": 2851
   },
   "数学": {
-   "papers": 278,
-   "structured": 3616
+   "papers": 281,
+   "structured": 3678
   },
   "物理": {
-   "papers": 221,
-   "structured": 2575
+   "papers": 225,
+   "structured": 2632
   },
   "生物": {
-   "papers": 211,
-   "structured": 2658
+   "papers": 212,
+   "structured": 2679
   },
   "英语": {
    "papers": 218,
@@ -35466,11 +35838,11 @@
  "targetPerSubject": 5000,
  "totals": {
   "directPdfUrls": 124,
-  "papers": 1149,
+  "papers": 1161,
   "searchIndexEntries": 728,
-  "structuredPapers": 1142,
-  "structuredQuestions": 15720
+  "structuredPapers": 1154,
+  "structuredQuestions": 15925
  },
  "updatedAt": "2026-12-13",
- "version": 110
+ "version": 111
 }

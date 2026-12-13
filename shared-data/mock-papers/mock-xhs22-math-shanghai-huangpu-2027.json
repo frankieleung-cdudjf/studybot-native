@@ -1,0 +1,543 @@
+{
+ "paper": {
+  "duration": 120,
+  "id": "mock-xhs22-math-shanghai-huangpu-2027",
+  "province": "上海",
+  "subject": "数学",
+  "totalScore": 150,
+  "year": 2027
+ },
+ "questions": [
+  {
+   "analysis": "分式小于零当且仅当分子分母异号，即$x$与$x-1$异号，得$0<x<1$，解集为$(0,1)$。",
+   "answer": "$(0,1)$",
+   "checkpointTags": [
+    "用数轴求交、并、补",
+    "分式不等式与高次不等式（穿针引线）*"
+   ],
+   "id": "mock-xhs22-math-shanghai-huangpu-2027-1",
+   "no": "1",
+   "options": [],
+   "paperId": "mock-xhs22-math-shanghai-huangpu-2027",
+   "province": "上海",
+   "score": 4,
+   "source": "小红书22批上海市黄浦区2027届高三一模数学第1题",
+   "stem": "不等式$\\dfrac{2x}{x-1}<0$的解集为______。",
+   "subject": "数学",
+   "tags": [
+    "分式不等式"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "由集合元素互异性$x eq x^{2}$。若$x=1$则$x^{2}=1$，两元素相同，不合要求；故$x^{2}=1$且$x eq1$，得$x=-1$。",
+   "answer": "$-1$",
+   "checkpointTags": [
+    "元素的三性（确定性、互异性、无序性）",
+    "元素与集合的属于关系及求参问题"
+   ],
+   "id": "mock-xhs22-math-shanghai-huangpu-2027-2",
+   "no": "2",
+   "options": [],
+   "paperId": "mock-xhs22-math-shanghai-huangpu-2027",
+   "province": "上海",
+   "score": 4,
+   "source": "小红书22批上海市黄浦区2027届高三一模数学第2题",
+   "stem": "设$x\\in\\mathbb{R}$，集合$A=\\{x,x^{2}\\}$，若$1\\in A$，则$x=$______。",
+   "subject": "数学",
+   "tags": [
+    "集合",
+    "互异性"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "抛物线写成$x^{2}=-2py$得$p=4$，焦点到准线的距离为$p=4$。",
+   "answer": "$4$",
+   "checkpointTags": [
+    "抛物线的定义与标准方程",
+    "抛物线的几何性质"
+   ],
+   "id": "mock-xhs22-math-shanghai-huangpu-2027-3",
+   "no": "3",
+   "options": [],
+   "paperId": "mock-xhs22-math-shanghai-huangpu-2027",
+   "province": "上海",
+   "score": 4,
+   "source": "小红书22批上海市黄浦区2027届高三一模数学第3题",
+   "stem": "抛物线$x^{2}=-8y$的焦点到其准线的距离为______。",
+   "subject": "数学",
+   "tags": [
+    "抛物线",
+    "焦点",
+    "准线"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "$y=\\tan x$的最小正周期为$\\pi$，水平直线与图象相邻两交点的横坐标相差一个周期，纵坐标相同，故距离为$\\pi$。",
+   "answer": "$\\pi$",
+   "checkpointTags": [
+    "正弦、余弦函数的周期性与奇偶性",
+    "正切函数的图像与性质"
+   ],
+   "id": "mock-xhs22-math-shanghai-huangpu-2027-4",
+   "no": "4",
+   "options": [],
+   "paperId": "mock-xhs22-math-shanghai-huangpu-2027",
+   "province": "上海",
+   "score": 4,
+   "source": "小红书22批上海市黄浦区2027届高三一模数学第4题",
+   "stem": "直线$y=a$与函数$y=\\tan x$的图象的相邻两交点之间的距离为______。",
+   "subject": "数学",
+   "tags": [
+    "正切函数",
+    "周期"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "当$x-1=1$即$x=2$时，$y=1^{\\alpha}=1$与$\\alpha$无关，故定点为$(2,1)$。",
+   "answer": "$(2,1)$",
+   "checkpointTags": [
+    "幂函数的概念",
+    "幂函数图像与性质的应用（比较大小）"
+   ],
+   "id": "mock-xhs22-math-shanghai-huangpu-2027-5",
+   "no": "5",
+   "options": [],
+   "paperId": "mock-xhs22-math-shanghai-huangpu-2027",
+   "province": "上海",
+   "score": 4,
+   "source": "小红书22批上海市黄浦区2027届高三一模数学第5题",
+   "stem": "对任意实数$\\alpha$，函数$y=(x-1)^{\\alpha}$的图象均过同一个定点，该定点的坐标为______。",
+   "subject": "数学",
+   "tags": [
+    "幂函数",
+    "定点"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "$\\vec m$与$\\vec p$不共线，由共面向量定理可设$\\vec n=s\\vec m+t\\vec p$。比较$\\vec a,\\vec b,\\vec c$的系数得$x=s+3t$，$2=-s+t$，$-1=2s+t$。由后两式解得$s=-1$，$t=1$，故$x=-1+3=2$。",
+   "answer": "$2$",
+   "checkpointTags": [
+    "共线向量定理与共面向量定理",
+    "空间向量基本定理与基底"
+   ],
+   "id": "mock-xhs22-math-shanghai-huangpu-2027-6",
+   "no": "6",
+   "options": [],
+   "paperId": "mock-xhs22-math-shanghai-huangpu-2027",
+   "province": "上海",
+   "score": 4,
+   "source": "小红书22批上海市黄浦区2027届高三一模数学第6题",
+   "stem": "已知$\\vec a$、$\\vec b$与$\\vec c$是不共面的向量，设$x\\in\\mathbb{R}$，向量$\\vec m=\\vec a-\\vec b+2\\vec c$，$\\vec n=x\\vec a+2\\vec b-\\vec c$，$\\vec p=3\\vec a+\\vec b+\\vec c$。若向量$\\vec m$、$\\vec n$、$\\vec p$共面，则$x$的值为______。",
+   "subject": "数学",
+   "tags": [
+    "空间向量",
+    "共面"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "展开式各项系数即二项式系数$\\mathrm{C}_{6}^{k}$（$k=0,1,\\cdots,6$），最大为$\\mathrm{C}_{6}^{3}=20$。",
+   "answer": "$20$",
+   "checkpointTags": [
+    "二项式定理与通项公式",
+    "二项式系数的性质与最大值"
+   ],
+   "id": "mock-xhs22-math-shanghai-huangpu-2027-7",
+   "no": "7",
+   "options": [],
+   "paperId": "mock-xhs22-math-shanghai-huangpu-2027",
+   "province": "上海",
+   "score": 5,
+   "source": "小红书22批上海市黄浦区2027届高三一模数学第7题",
+   "stem": "在$(x+1)^{6}$的二项展开式中，系数最大项的系数为______。",
+   "subject": "数学",
+   "tags": [
+    "二项式定理",
+    "系数"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "由$y=3-x$得$|y-3|=|x|$，故$|x-1|+|y-3|=|x-1|+|x|\\geqslant|(x-1)-x|=1$，当$0\\leqslant x\\leqslant1$时取等号，最小值为$1$。",
+   "answer": "$1$",
+   "checkpointTags": [
+    "不等式的性质体系",
+    "函数的最大（小）值"
+   ],
+   "id": "mock-xhs22-math-shanghai-huangpu-2027-8",
+   "no": "8",
+   "options": [],
+   "paperId": "mock-xhs22-math-shanghai-huangpu-2027",
+   "province": "上海",
+   "score": 5,
+   "source": "小红书22批上海市黄浦区2027届高三一模数学第8题",
+   "stem": "若实数$x$、$y$满足$x+y=3$，则$|x-1|+|y-3|$的最小值为______。",
+   "subject": "数学",
+   "tags": [
+    "绝对值",
+    "最值"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "两边乘$z$得$z^{2}-z+9=0$。该方程两根互为共轭复数且乘积为$9$，故$|z|^{2}=z\\bar z=9$，$|z|=3$。",
+   "answer": "$3$",
+   "checkpointTags": [
+    "复数的模",
+    "在复数范围内解实系数一元二次方程"
+   ],
+   "id": "mock-xhs22-math-shanghai-huangpu-2027-9",
+   "no": "9",
+   "options": [],
+   "paperId": "mock-xhs22-math-shanghai-huangpu-2027",
+   "province": "上海",
+   "score": 5,
+   "source": "小红书22批上海市黄浦区2027届高三一模数学第9题",
+   "stem": "若复数$z$满足$z+\\dfrac9z=1$，则$|z|=$______。",
+   "subject": "数学",
+   "tags": [
+    "复数",
+    "模"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "两圆在公共点$A$处的切线互相垂直，而半径$C_{1}A$、$C_{2}A$分别垂直于各自切线，故$C_{1}A\\perp C_{2}A$；同理$C_{1}B\\perp C_{2}B$。四边形$C_{1}AC_{2}B$由两个全等的直角三角形组成，面积为$2\\cdot\\dfrac12r_{1}r_{2}=r_{1}r_{2}$。由$r_{1}+3r_{2}=4$及基本不等式，$r_{1}r_{2}=\\dfrac13r_{1}\\cdot3r_{2}\\leqslant\\dfrac13\\left(\\dfrac{r_{1}+3r_{2}}{2}\\right)^{2}=\\dfrac43$，当$r_{1}=3r_{2}=2$时取等号，最大值为$\\dfrac43$。",
+   "answer": "$\\dfrac43$",
+   "checkpointTags": [
+    "基本不等式求最值（“一正、二定、三相等”）",
+    "圆的切线问题",
+    "圆与圆的位置关系"
+   ],
+   "id": "mock-xhs22-math-shanghai-huangpu-2027-10",
+   "no": "10",
+   "options": [],
+   "paperId": "mock-xhs22-math-shanghai-huangpu-2027",
+   "province": "上海",
+   "score": 5,
+   "source": "小红书22批上海市黄浦区2027届高三一模数学第10题",
+   "stem": "若两圆在某一公共点处的切线互相垂直，则称两圆“正交”。已知圆$C_{1}$与圆$C_{2}$在直线$C_{1}C_{2}$两侧的对称公共点为$A$、$B$，若两圆的半径$r_{1}$、$r_{2}$满足$r_{1}+3r_{2}=4$，则四边形$C_{1}AC_{2}B$面积的最大值为______。",
+   "subject": "数学",
+   "tags": [
+    "圆",
+    "切线",
+    "基本不等式"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "将圆锥侧面展开为半径$l$的扇形，扇形圆心角为$\\dfrac{2\\pi r}{l}$（由$l>4r$知它小于$\\dfrac{\\pi}{2}$）。绕侧面一周的最短路径展开后为直线段：$A$在扇形一条半径的端点，$B$的展开点$B^{\\prime}$在另一条半径上且$PB^{\\prime}=PB$。侧面上一点到圆锥底面的距离随它与顶点$P$的母线距离减小而增大，故$L$上距底面最远的点恰为$B$，等价于展开线段$AB^{\\prime}$上距$P$最近的点为端点$B^{\\prime}$，即$\\overrightarrow{B^{\\prime}A}\\cdot\\overrightarrow{PB^{\\prime}}\\geqslant0$。设$PB=d$，由$\\overrightarrow{PA}\\cdot\\overrightarrow{PB^{\\prime}}=ld\\cos\\dfrac{2\\pi r}{l}$得该条件为$ld\\cos\\dfrac{2\\pi r}{l}-d^{2}\\geqslant0$，即$d\\leqslant l\\cos\\dfrac{2\\pi r}{l}$。故$PB$长度的最大值为$l\\cos\\dfrac{2\\pi r}{l}$。",
+   "answer": "$l\\cos\\dfrac{2\\pi r}{l}$",
+   "checkpointTags": [
+    "函数的最大（小）值",
+    "旋转体（圆柱、圆锥、圆台、球）",
+    "立体图形的展开图与折叠还原"
+   ],
+   "id": "mock-xhs22-math-shanghai-huangpu-2027-11",
+   "no": "11",
+   "options": [],
+   "paperId": "mock-xhs22-math-shanghai-huangpu-2027",
+   "province": "上海",
+   "score": 5,
+   "source": "小红书22批上海市黄浦区2027届高三一模数学第11题",
+   "stem": "已知圆锥的母线长为$l$，底面半径为$r\\ (l>4r)$，$P$为顶点，$A$为底面圆周上一点，$B$为母线$PA$上一点。记从点$A$绕圆锥侧面一周到达点$B$的最短路径为$L$，若$L$上到圆锥底面距离最大的点恰好为$B$，则$PB$长度的最大值为______。（结果用$l$、$r$表示）",
+   "subject": "数学",
+   "tags": [
+    "圆锥",
+    "侧面展开",
+    "最短路径"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "$S_{n}$均为整数，落在$(13,17)$内的值只能是$14,15,16$。设这连续三项为$S_{k},S_{k+1},S_{k+2}$，记$u=a_{k+1}$，则$u$与$a_{k+2}=u+d$都是区间内两数之差，属于$\\{-2,-1,0,1,2\\}$，且$S_{k}=ku-\\dfrac{dk(k+1)}{2}$。若$d\\geqslant1$，则$S_{k}\\leqslant2k-\\dfrac{k(k+1)}{2}<14$，不可能。若$d=0$，则$S_{n}=na_{1}$，恰有三项落在$(13,17)$内只能$a_{1}=1$（此时$S_{14}=14,S_{15}=15,S_{16}=16$）。若$d\\leqslant-1$，则$a_{k}=u-d\\geqslant0$（因$u\\geqslant-2$，且$d=-1$时由$u+d\\geqslant-2$得$u\\geqslant-1$），而$S_{k}=ka_{k}+|d|\\dfrac{k(k-1)}{2}\\geqslant\\dfrac{k(k-1)}{2}$，由$S_{k}\\leqslant16$得$k\\leqslant6$，且$d\\in\\{-4,-3,-2,-1\\}$；将有限种$(k,d,u)$代入$S_{k}=ku-\\dfrac{dk(k+1)}{2}\\in\\{14,15,16\\}$并检验相邻两项$S_{k-1}$、$S_{k+3}$不在区间内（$d<0$时$\\{S_{n}\\}$先增后减，落在区间内的项必连续成段），逐一筛得$k=3$，$d=-2$，$u=a_{4}=1$，于是$a_{1}=u-3d=7$；检验$a_{n}=9-2n$时$S_{3}=15,S_{4}=16,S_{5}=15$，其余$S_{n}$均不在$(13,17)$内。综上，有序数对为$(1,0)$，$(7,-2)$。",
+   "answer": "$(1,0)$，$(7,-2)$",
+   "checkpointTags": [
+    "等差数列的定义与通项公式",
+    "等差数列的前 n 项和公式",
+    "数列与函数、方程的综合"
+   ],
+   "id": "mock-xhs22-math-shanghai-huangpu-2027-12",
+   "no": "12",
+   "options": [],
+   "paperId": "mock-xhs22-math-shanghai-huangpu-2027",
+   "province": "上海",
+   "score": 5,
+   "source": "小红书22批上海市黄浦区2027届高三一模数学第12题",
+   "stem": "已知等差数列$\\{a_{n}\\}$的首项$a_{1}$和公差$d$均为整数，$S_{n}$为其前$n$项和。若数列$\\{S_{n}\\}$中恰有连续三项在区间$(13,17)$内，则所有满足条件的有序数对$(a_{1},d)$为______。",
+   "subject": "数学",
+   "tags": [
+    "等差数列",
+    "前n项和"
+   ],
+   "type": "填空",
+   "year": 2027
+  },
+  {
+   "analysis": "正四棱台上下底面均为正方形且中心连线垂直于底面。$A_{1}C_{1}$平行于下底面对角线$AC$。下底面中$BD\\perp AC$；又$D_{1}$在下底面上的投影落在对角线$BD$上，故$BD_{1}$在下底面上的投影与$BD$共线，从而$BD_{1}\\perp AC$，即$BD_{1}\\perp A_{1}C_{1}$。其余三条直线与$A_{1}C_{1}$方向的数量积均不为零，不一定垂直。故选C。",
+   "answer": "C",
+   "checkpointTags": [
+    "多面体（棱柱、棱锥、棱台）",
+    "空间中直线与直线的位置关系（异面直线）",
+    "直线与平面垂直的判定与性质"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"70,220 230,220 295,145 230,45 145,45 110,90\"/><line x1=\"110\" y1=\"90\" x2=\"195\" y2=\"90\"/><line x1=\"195\" y1=\"90\" x2=\"230\" y2=\"45\"/><line x1=\"195\" y1=\"90\" x2=\"230\" y2=\"220\"/><line x1=\"135\" y1=\"145\" x2=\"295\" y2=\"145\" stroke-dasharray=\"6 5\"/><line x1=\"145\" y1=\"45\" x2=\"135\" y2=\"145\" stroke-dasharray=\"6 5\"/><line x1=\"70\" y1=\"220\" x2=\"135\" y2=\"145\" stroke-dasharray=\"6 5\"/></g><g font-size=\"19\" font-family=\"serif\"><text x=\"50\" y=\"228\">A</text><text x=\"233\" y=\"228\">B</text><text x=\"300\" y=\"152\">C</text><text x=\"112\" y=\"150\">D</text><text x=\"82\" y=\"96\">A₁</text><text x=\"198\" y=\"88\">B₁</text><text x=\"233\" y=\"44\">C₁</text><text x=\"140\" y=\"38\">D₁</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 260\" width=\"360\" height=\"260\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"70,220 230,220 295,145 230,45 145,45 110,90\"/><line x1=\"110\" y1=\"90\" x2=\"195\" y2=\"90\"/><line x1=\"195\" y1=\"90\" x2=\"230\" y2=\"45\"/><line x1=\"195\" y1=\"90\" x2=\"230\" y2=\"220\"/><line x1=\"135\" y1=\"145\" x2=\"295\" y2=\"145\" stroke-dasharray=\"6 5\"/><line x1=\"145\" y1=\"45\" x2=\"135\" y2=\"145\" stroke-dasharray=\"6 5\"/><line x1=\"70\" y1=\"220\" x2=\"135\" y2=\"145\" stroke-dasharray=\"6 5\"/></g><g font-size=\"19\" font-family=\"serif\"><text x=\"50\" y=\"228\">A</text><text x=\"233\" y=\"228\">B</text><text x=\"300\" y=\"152\">C</text><text x=\"112\" y=\"150\">D</text><text x=\"82\" y=\"96\">A₁</text><text x=\"198\" y=\"88\">B₁</text><text x=\"233\" y=\"44\">C₁</text><text x=\"140\" y=\"38\">D₁</text></g></svg>",
+   "id": "mock-xhs22-math-shanghai-huangpu-2027-13",
+   "no": "13",
+   "options": [
+    "A. $AB$",
+    "B. $A_{1}B$",
+    "C. $BD_{1}$",
+    "D. $B_{1}C$"
+   ],
+   "paperId": "mock-xhs22-math-shanghai-huangpu-2027",
+   "province": "上海",
+   "score": 4,
+   "source": "小红书22批上海市黄浦区2027届高三一模数学第13题",
+   "stem": "如图，已知正四棱台$ABCD\\text{-}A_{1}B_{1}C_{1}D_{1}$，下列直线中，与直线$A_{1}C_{1}$一定垂直的直线是（　）。图中$ABCD$为下底面，$A_{1}B_{1}C_{1}D_{1}$为上底面，$A$与$A_{1}$、$B$与$B_{1}$、$C$与$C_{1}$、$D$与$D_{1}$对应。",
+   "subject": "数学",
+   "tags": [
+    "正四棱台",
+    "线线垂直"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "当$1<a<N$时，$\\log_{a}N>\\log_{a}a=1$，A能推出。B中$0<\\log_{a}N<1$；C中$\\log_{a}N<\\log_{a}a=1$（底数小于$1$时对数函数递减且$N>a$）；D中$\\log_{a}N<0$。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "充分条件、必要条件与充要条件的概念",
+    "对数函数的图像与性质"
+   ],
+   "id": "mock-xhs22-math-shanghai-huangpu-2027-14",
+   "no": "14",
+   "options": [
+    "A. $1<a<N$",
+    "B. $1<N<a$",
+    "C. $0<a<N<1$",
+    "D. $0<a<1<N$"
+   ],
+   "paperId": "mock-xhs22-math-shanghai-huangpu-2027",
+   "province": "上海",
+   "score": 4,
+   "source": "小红书22批上海市黄浦区2027届高三一模数学第14题",
+   "stem": "已知$a>0$且$a eq1$，$N>0$，下列条件中，能推出$\\log_{a}N>1$的是（　）。",
+   "subject": "数学",
+   "tags": [
+    "对数函数",
+    "单调性"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "记事件$E$为点数和为$7$，$P(E)=\\dfrac{6}{36}=\\dfrac16$。A的概率为$\\dfrac{15}{36}=\\dfrac{5}{12}$，与$E$同时发生的概率为$\\dfrac{3}{36}=\\dfrac{1}{12} eq\\dfrac16\\cdot\\dfrac{5}{12}$，不独立。B的概率为$\\dfrac16$，与$E$同时发生即白$1$黑$6$，概率$\\dfrac{1}{36}=\\dfrac16\\cdot\\dfrac16$，相互独立。C与$E$互斥且概率均不为零，不独立。D的概率为$\\dfrac{11}{36}$，与$E$同时发生的概率为$\\dfrac{2}{36}=\\dfrac{1}{18} eq\\dfrac16\\cdot\\dfrac{11}{36}$，不独立。故选B。",
+   "answer": "B",
+   "checkpointTags": [
+    "古典概型的常见模型（摸球、骰子、抽取）",
+    "相互独立事件的概念与判断"
+   ],
+   "id": "mock-xhs22-math-shanghai-huangpu-2027-15",
+   "no": "15",
+   "options": [
+    "A. 白色骰子的点数大于黑色骰子的点数",
+    "B. 白色骰子的点数是$1$",
+    "C. 两颗骰子的点数之和为$8$",
+    "D. 两颗骰子中至少有一颗的点数是$1$"
+   ],
+   "paperId": "mock-xhs22-math-shanghai-huangpu-2027",
+   "province": "上海",
+   "score": 5,
+   "source": "小红书22批上海市黄浦区2027届高三一模数学第15题",
+   "stem": "同时掷一黑、一白两颗质地均匀的骰子，下列事件中，与事件“两颗骰子的点数之和为$7$”相互独立的事件是（　）。",
+   "subject": "数学",
+   "tags": [
+    "古典概型",
+    "独立事件"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "$f(x)$的最小正周期为$\\dfrac{\\pi}{\\omega}$，零点与极大值点（取最大值$1$的点）各自每隔一个周期出现一次。①开区间长度为$\\dfrac{\\pi}{2}$。它对任意$a$都同时含有零点与极大值点，当且仅当区间长度大于周期$\\dfrac{\\pi}{\\omega}$（长度等于周期时取$a$为零点，端点被排除，区间内无零点），即$\\dfrac{\\pi}{2}>\\dfrac{\\pi}{\\omega}$，亦即$\\omega>2$；此时值域为$[0,1]$。①为真。②在$(0,1)$内从左到右极大值点与零点交替出现，且第一个出现的是极大值点（零点在$x=0$处被排除），故$n-m\\in\\{0,1\\}$；取$\\omega=2$时极大值点为$\\dfrac{\\pi}{4},\\dfrac{3\\pi}{4}$，零点为$\\dfrac{\\pi}{2}$，$|n-m|=1$可以取到。②为真。故选A。",
+   "answer": "A",
+   "checkpointTags": [
+    "充分条件、必要条件与充要条件的概念",
+    "对称变换（翻折：|f(x)| 与 f(|x|)）",
+    "极值的概念与求法"
+   ],
+   "id": "mock-xhs22-math-shanghai-huangpu-2027-16",
+   "no": "16",
+   "options": [
+    "A. ①和②均为真命题",
+    "B. ①为真命题，②为假命题",
+    "C. ①为假命题，②为真命题",
+    "D. ①和②均为假命题"
+   ],
+   "paperId": "mock-xhs22-math-shanghai-huangpu-2027",
+   "province": "上海",
+   "score": 5,
+   "source": "小红书22批上海市黄浦区2027届高三一模数学第16题",
+   "stem": "设常数$\\omega>0$，$f(x)=|\\sin(\\omega x)|$。对于命题：①对任意实数$a$，函数$y=f(x)$，$x\\in\\left(a,a+\\dfrac{\\pi}{2}\\right)$的值域都是$[0,1]$的充要条件是$\\omega>2$；②若函数$y=f(x)$在区间$(0,1)$上恰有$n$个极大值点、$m$个零点，则$|n-m|$的最大值为$1$，下列判断正确的是（　）。",
+   "subject": "数学",
+   "tags": [
+    "充要条件",
+    "三角函数",
+    "极值点"
+   ],
+   "type": "单选",
+   "year": 2027
+  },
+  {
+   "analysis": "（1）正四棱锥的顶点投影为底面中心$O$，故$PO\\perp$平面$ABCD$，从而$PO\\perp BD$。底面为正方形，$AC\\perp BD$。由$BD\\perp PO$、$BD\\perp AC$且$PO\\cap AC=O$，得$BD\\perp$平面$PAC$。又$BD\\subset$平面$PBD$，故平面$PAC\\perp$平面$PBD$。（2）底面积为$4$，由体积$\\dfrac13\\cdot4\\cdot PO=\\dfrac{4\\sqrt3}{3}$得$PO=\\sqrt3$。$AO=\\dfrac12AC=\\sqrt2$。因$AO\\perp BD$且$AO\\perp PO$，故$AO\\perp$平面$PBD$，点$A$在平面$PBD$上的投影为$O$，直线$PA$与平面$PBD$所成角即$\\angle APO$。$\\tan\\angle APO=\\dfrac{AO}{PO}=\\dfrac{\\sqrt2}{\\sqrt3}=\\dfrac{\\sqrt6}{3}$，故所成角为$\\arctan\\dfrac{\\sqrt6}{3}$。",
+   "answer": "（1）见解析；（2）所成角为$\\arctan\\dfrac{\\sqrt6}{3}$。",
+   "checkpointTags": [
+    "柱、锥、台的表面积与体积",
+    "平面与平面垂直的判定与性质",
+    "直线与平面所成的角"
+   ],
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" width=\"360\" height=\"280\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"180,35 70,225 225,225 300,150\"/><line x1=\"180\" y1=\"35\" x2=\"225\" y2=\"225\"/><line x1=\"180\" y1=\"35\" x2=\"125\" y2=\"150\" stroke-dasharray=\"6 5\"/><line x1=\"180\" y1=\"35\" x2=\"185\" y2=\"188\" stroke-dasharray=\"6 5\"/><line x1=\"70\" y1=\"225\" x2=\"300\" y2=\"150\" stroke-dasharray=\"6 5\"/><line x1=\"125\" y1=\"150\" x2=\"300\" y2=\"150\" stroke-dasharray=\"6 5\"/><line x1=\"125\" y1=\"150\" x2=\"225\" y2=\"225\" stroke-dasharray=\"6 5\"/></g><g font-size=\"19\" font-family=\"serif\"><text x=\"172\" y=\"28\">P</text><text x=\"50\" y=\"232\">A</text><text x=\"228\" y=\"232\">B</text><text x=\"304\" y=\"156\">C</text><text x=\"104\" y=\"148\">D</text><text x=\"186\" y=\"206\">O</text></g></svg>",
+   "figureSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 280\" width=\"360\" height=\"280\"><rect width=\"100%\" height=\"100%\" fill=\"white\"/><g stroke=\"black\" stroke-width=\"2\" fill=\"none\"><polygon points=\"180,35 70,225 225,225 300,150\"/><line x1=\"180\" y1=\"35\" x2=\"225\" y2=\"225\"/><line x1=\"180\" y1=\"35\" x2=\"125\" y2=\"150\" stroke-dasharray=\"6 5\"/><line x1=\"180\" y1=\"35\" x2=\"185\" y2=\"188\" stroke-dasharray=\"6 5\"/><line x1=\"70\" y1=\"225\" x2=\"300\" y2=\"150\" stroke-dasharray=\"6 5\"/><line x1=\"125\" y1=\"150\" x2=\"300\" y2=\"150\" stroke-dasharray=\"6 5\"/><line x1=\"125\" y1=\"150\" x2=\"225\" y2=\"225\" stroke-dasharray=\"6 5\"/></g><g font-size=\"19\" font-family=\"serif\"><text x=\"172\" y=\"28\">P</text><text x=\"50\" y=\"232\">A</text><text x=\"228\" y=\"232\">B</text><text x=\"304\" y=\"156\">C</text><text x=\"104\" y=\"148\">D</text><text x=\"186\" y=\"206\">O</text></g></svg>",
+   "id": "mock-xhs22-math-shanghai-huangpu-2027-17",
+   "no": "17",
+   "options": [],
+   "paperId": "mock-xhs22-math-shanghai-huangpu-2027",
+   "province": "上海",
+   "score": 14,
+   "source": "小红书22批上海市黄浦区2027届高三一模数学第17题",
+   "stem": "如图，在正四棱锥$P\\text{-}ABCD$中，底面$ABCD$的对角线$AC$与$BD$交于点$O$。（1）求证：平面$PAC\\perp$平面$PBD$；（2）若该正四棱锥的底面边长为$2$，体积为$\\dfrac{4\\sqrt3}{3}$，求直线$PA$与平面$PBD$所成角的大小。图中$P$为顶点，$ABCD$为正方形底面，$O$为底面中心。",
+   "subject": "数学",
+   "tags": [
+    "正四棱锥",
+    "面面垂直",
+    "线面角"
+   ],
+   "type": "解答",
+   "year": 2027
+  },
+  {
+   "analysis": "（1）男、女员工人数比为$630:350=9:5$，容量$42$的样本中男员工应抽$42\\times\\dfrac{9}{14}=27$人，女员工应抽$42\\times\\dfrac{5}{14}=15$人。（2）样本中BMI不低于$30$的人数为男员工$3+2=5$人、女员工$2+0=2$人，共$7$人；其余$133$人。随机抽取$2$人恰有$1$人BMI不低于$30$的概率为$\\dfrac{\\mathrm{C}_{7}^{1}\\mathrm{C}_{133}^{1}}{\\mathrm{C}_{140}^{2}}=\\dfrac{931}{9730}=\\dfrac{133}{1390}$。（3）以男员工为例，各组中点值依次为$16,20,24,28,32,36$，频数依次为$9,38,31,7,3,2$。样本平均数为$\\dfrac{9\\times16+38\\times20+31\\times24+7\\times28+3\\times32+2\\times36}{90}=\\dfrac{2012}{90}\\approx22.36$。样本方差为$\\dfrac{9\\times16^{2}+38\\times20^{2}+31\\times24^{2}+7\\times28^{2}+3\\times32^{2}+2\\times36^{2}}{90}-\\left(\\dfrac{2012}{90}\\right)^{2}\\approx516.80-499.77\\approx17.03$。",
+   "answer": "（1）男员工$27$人，女员工$15$人；（2）概率为$\\dfrac{133}{1390}$；（3）以男员工为例，样本平均数约为$22.36$，方差约为$17.03$。",
+   "checkpointTags": [
+    "分层随机抽样",
+    "分层抽样的样本量分配与总体估计",
+    "众数、中位数、平均数",
+    "极差、方差与标准差"
+   ],
+   "id": "mock-xhs22-math-shanghai-huangpu-2027-18",
+   "no": "18",
+   "options": [],
+   "paperId": "mock-xhs22-math-shanghai-huangpu-2027",
+   "province": "上海",
+   "score": 14,
+   "source": "小红书22批上海市黄浦区2027届高三一模数学第18题",
+   "stem": "某公司共有员工$980$名，其中男员工$630$名，女员工$350$名。为了解员工的体质指数（BMI）情况，现采用分层随机抽样的方法抽取$140$名员工（其中男员工$90$名，女员工$50$名），整理其体检数据并计算得到相应的BMI值，制成如下频数分布表：BMI区间$[14,18)$、$[18,22)$、$[22,26)$、$[26,30)$、$[30,34)$、$[34,38)$对应的男员工人数依次为$9,38,31,7,3,2$，女员工人数依次为$12,25,6,5,2,0$。（1）现从该公司全体员工中，按性别分层随机抽取一个容量为$42$的样本，求男、女员工应分别抽取多少人；（2）在上述容量为$140$的样本中，随机抽取$2$名员工，求这$2$人中恰有$1$人的BMI不低于$30$的概率；（3）根据上述频数分布表，求该公司全体男员工（或女员工）（只需任选其中一方计算即可）BMI的样本平均数与方差（同一组中的数据用该组区间的中点值作代表）。（结果精确到$0.01$）",
+   "subject": "数学",
+   "tags": [
+    "分层抽样",
+    "古典概型",
+    "平均数",
+    "方差"
+   ],
+   "type": "解答",
+   "year": 2027
+  },
+  {
+   "analysis": "（1）由正弦定理$\\sin B=2\\sin C$得$b=2c$。由余弦定理$a^{2}=b^{2}+c^{2}-2bc\\cos A=4c^{2}+c^{2}-2c^{2}=3c^{2}=7$，得$c^{2}=\\dfrac73$，$bc=2c^{2}=\\dfrac{14}{3}$。面积$S=\\dfrac12bc\\sin A=\\dfrac12\\cdot\\dfrac{14}{3}\\cdot\\dfrac{\\sqrt3}{2}=\\dfrac{7\\sqrt3}{6}$。（2）$B\\in\\left(0,\\dfrac{2\\pi}{3}\\right)$，故$\\dfrac{\\pi}{6}+B\\in\\left(\\dfrac{\\pi}{6},\\dfrac{5\\pi}{6}\\right)$，由$\\cos\\left(\\dfrac{\\pi}{6}+B\\right)=\\dfrac13$得$\\sin\\left(\\dfrac{\\pi}{6}+B\\right)=\\dfrac{2\\sqrt2}{3}$。于是$\\cos B=\\cos\\left[\\left(\\dfrac{\\pi}{6}+B\\right)-\\dfrac{\\pi}{6}\\right]=\\dfrac13\\cdot\\dfrac{\\sqrt3}{2}+\\dfrac{2\\sqrt2}{3}\\cdot\\dfrac12=\\dfrac{\\sqrt3}{6}+\\dfrac{\\sqrt2}{3}$，$\\sin B=\\sin\\left[\\left(\\dfrac{\\pi}{6}+B\\right)-\\dfrac{\\pi}{6}\\right]=\\dfrac{2\\sqrt2}{3}\\cdot\\dfrac{\\sqrt3}{2}-\\dfrac13\\cdot\\dfrac12=\\dfrac{\\sqrt6}{3}-\\dfrac16$。由$C=\\dfrac{2\\pi}{3}-B$得$\\cos C=-\\dfrac12\\cos B+\\dfrac{\\sqrt3}{2}\\sin B=\\dfrac{2\\sqrt2-\\sqrt3}{6}$。",
+   "answer": "（1）面积为$\\dfrac{7\\sqrt3}{6}$；（2）$\\cos C=\\dfrac{2\\sqrt2-\\sqrt3}{6}$。",
+   "checkpointTags": [
+    "两角和与差的正弦、余弦、正切公式",
+    "余弦定理及其推论",
+    "三角形面积公式体系"
+   ],
+   "id": "mock-xhs22-math-shanghai-huangpu-2027-19",
+   "no": "19",
+   "options": [],
+   "paperId": "mock-xhs22-math-shanghai-huangpu-2027",
+   "province": "上海",
+   "score": 14,
+   "source": "小红书22批上海市黄浦区2027届高三一模数学第19题",
+   "stem": "在$\\triangle ABC$中，$A=\\dfrac{\\pi}{3}$。（1）若$BC=\\sqrt7$，且$\\sin B=2\\sin C$，求$\\triangle ABC$的面积；（2）若$\\cos\\left(\\dfrac{\\pi}{6}+B\\right)=\\dfrac13$，求$\\cos C$的值。",
+   "subject": "数学",
+   "tags": [
+    "正弦定理",
+    "余弦定理",
+    "面积",
+    "三角恒等变换"
+   ],
+   "type": "解答",
+   "year": 2027
+  },
+  {
+   "analysis": "（1）$b=1$，$c=3$，故$a^{2}=c^{2}-b^{2}=8$，$a=2\\sqrt2$，离心率$e=\\dfrac{c}{a}=\\dfrac{3}{2\\sqrt2}=\\dfrac{3\\sqrt2}{4}$。（2）$A(a,0)$，设$M(x_{0},y_{0})$，$x_{0}>0$，$y_{0}>0$，则$M$关于$A$的对称点为$(2a-x_{0},-y_{0})$。渐近线为$y=\\pm\\dfrac{x}{a}$，该点在渐近线上给出$y_{0}^{2}=\\dfrac{(2a-x_{0})^{2}}{a^{2}}$。又$M$在$\\Gamma$上，$y_{0}^{2}=\\dfrac{x_{0}^{2}}{a^{2}}-1$。两式相减得$-1=4-\\dfrac{4x_{0}}{a}$，解得$x_{0}=\\dfrac{5a}{4}$。于是$y_{0}^{2}=\\dfrac{25}{16}-1=\\dfrac{9}{16}$，由$y_{0}>0$得$y_{0}=\\dfrac34$。（3）此时$\\Gamma:\\dfrac{x^{2}}{2}-y^{2}=1$。竖直直线$x=2$与$\\Gamma$交于$(2,1)$、$(2,-1)$，此时$|\\overrightarrow{OP}|^{2}+|\\overrightarrow{OQ}|^{2}=5+5=10$。设非竖直直线$l:y=k(x-2)$，与$\\Gamma$联立得$\\left(\\dfrac12-k^{2}\\right)x^{2}+4k^{2}x-4k^{2}-1=0$。当$k^{2}=\\dfrac12$时直线与渐近线平行，只有一个交点，不合要求；其余情形判别式为$4k^{2}+2>0$，恒有两个交点。设$P(x_{1},y_{1})$，$Q(x_{2},y_{2})$，由韦达定理$x_{1}+x_{2}=\\dfrac{8k^{2}}{2k^{2}-1}$，$x_{1}x_{2}=\\dfrac{2(4k^{2}+1)}{2k^{2}-1}$。由$y_{i}^{2}=\\dfrac{x_{i}^{2}}{2}-1$得$|\\overrightarrow{OP}|^{2}+|\\overrightarrow{OQ}|^{2}=\\dfrac32(x_{1}^{2}+x_{2}^{2})-2=\\dfrac{4(10k^{4}+5k^{2}+1)}{(2k^{2}-1)^{2}}$。记$t=k^{2}\\geqslant0$，$t eq\\dfrac12$，$F(t)=\\dfrac{4(10t^{2}+5t+1)}{(2t-1)^{2}}$，则$F^{\\prime}(t)=-\\dfrac{12(10t+3)}{(2t-1)^{3}}$。在$\\left[0,\\dfrac12\\right)$上$F$严格递增，值域为$[4,+\\infty)$；在$\\left(\\dfrac12,+\\infty\\right)$上$F$严格递减，值域为$(10,+\\infty)$（当$t\\to+\\infty$时$F(t)\\to10$且$F(t)-10=\\dfrac{6(10t-1)}{(2t-1)^{2}}>0$）。每个$t>0$对应两条斜率互为相反数的直线，$t=0$对应一条直线。据此计数：$m<4$时$0$条；$m=4$时$1$条；$4<m<10$时$2$条；$m=10$时由$F(t)=10$得$t=\\dfrac{1}{10}$，给出两条斜线，再加上竖直直线共$3$条；$m>10$时两个分支各给出两条，共$4$条。故恰有$3$条时$m=10$。",
+   "answer": "（1）离心率为$\\dfrac{3\\sqrt2}{4}$；（2）点$M$的纵坐标为$\\dfrac34$；（3）$m=10$。",
+   "checkpointTags": [
+    "双曲线的定义与标准方程",
+    "双曲线的几何性质与渐近线",
+    "直线与圆锥曲线联立与韦达定理",
+    "范围与最值问题"
+   ],
+   "id": "mock-xhs22-math-shanghai-huangpu-2027-20",
+   "no": "20",
+   "options": [],
+   "paperId": "mock-xhs22-math-shanghai-huangpu-2027",
+   "province": "上海",
+   "score": 18,
+   "source": "小红书22批上海市黄浦区2027届高三一模数学第20题",
+   "stem": "在平面直角坐标系$xOy$中，双曲线$\\Gamma:\\dfrac{x^{2}}{a^{2}}-y^{2}=1\\ (a>0)$。（1）当双曲线$\\Gamma$的右焦点是$(3,0)$时，求$\\Gamma$的离心率；（2）设双曲线$\\Gamma$的右顶点为$A$，$M$为$\\Gamma$上位于第一象限内的点，若点$M$关于点$A$的对称点在$\\Gamma$的渐近线上，求点$M$的纵坐标；（3）设$a=\\sqrt2$，过点$(2,0)$的直线$l$与$\\Gamma$交于$P$、$Q$两点，若满足$|\\overrightarrow{OP}|^{2}+|\\overrightarrow{OQ}|^{2}=m$的直线$l$恰有$3$条，求实数$m$的值。",
+   "subject": "数学",
+   "tags": [
+    "双曲线",
+    "渐近线",
+    "直线与双曲线",
+    "韦达定理"
+   ],
+   "type": "解答",
+   "year": 2027
+  },
+  {
+   "analysis": "（1）$f(\\lambda x)=(\\lambda x)^{2}=\\lambda^{2}x^{2}=\\lambda^{2}f(x)$对任意$x$成立，故$y=f(x)$是“$\\lambda$－伸缩函数”，所有满足条件的$\\lambda$为一切$\\lambda>1$。（2）当$x\\in\\left[-1,-\\dfrac13\\right]$时，$-3x\\in[1,3]$。由奇函数性质与“$3$－伸缩”性质，$9f(x)=f(3x)=-f(-3x)=-[(-3x)^{2}-12(-3x)+9]=-(9x^{2}+36x+9)$，故$f(x)=-x^{2}-4x-1$。不等式$f(x)\\leqslant1$即$x^{2}+4x+2\\geqslant0$，解得$x\\leqslant-2-\\sqrt2$或$x\\geqslant-2+\\sqrt2$；与$\\left[-1,-\\dfrac13\\right]$求交集得$x\\in\\left[-2+\\sqrt2,-\\dfrac13\\right]$。（3）①$g(\\lambda x)=\\dfrac{f(\\lambda x)}{(\\lambda x)^{2}}=\\dfrac{\\lambda^{2}f(x)}{\\lambda^{2}x^{2}}=\\dfrac{f(x)}{x^{2}}=g(x)$。②对$x\\in[2^{\\,n-1},2^{\\,n}]$写$x=2^{\\,n-1}u$，$u\\in[1,2]$。反复使用$f(2t)=4f(t)$得$f(x)=4^{\\,n-1}f(u)$，而$x^{2}=4^{\\,n-1}u^{2}$，故不等式$f(x)\\leqslant mx^{2}$等价于$\\dfrac{f(u)}{u^{2}}\\leqslant m$，与$n$无关。条件化为：存在$u\\in[1,2]$使$\\dfrac{7u-\\frac4u}{u^{2}}=\\dfrac7u-\\dfrac{4}{u^{3}}\\leqslant m$。记$\\varphi(u)=\\dfrac7u-\\dfrac{4}{u^{3}}$，$\\varphi^{\\prime}(u)=-\\dfrac{7}{u^{2}}+\\dfrac{12}{u^{4}}=\\dfrac{12-7u^{2}}{u^{4}}$，$\\varphi$在$\\left[1,\\sqrt{\\dfrac{12}{7}}\\right]$上递增、在$\\left[\\sqrt{\\dfrac{12}{7}},2\\right]$上递减，最小值在端点取得：$\\varphi(1)=3$，$\\varphi(2)=\\dfrac72-\\dfrac12=3$。故存在$u$使$\\varphi(u)\\leqslant m$当且仅当$m\\geqslant3$，实数$m$的取值范围为$[3,+\\infty)$。",
+   "answer": "（1）是，所有$\\lambda>1$均满足；（2）$x\\in\\left[-2+\\sqrt2,-\\dfrac13\\right]$；（3）①见解析；②$m\\geqslant3$。",
+   "checkpointTags": [
+    "函数的定义与三要素",
+    "奇偶性的概念与图像特征",
+    "恒成立与能成立问题的导数处理初步"
+   ],
+   "id": "mock-xhs22-math-shanghai-huangpu-2027-21",
+   "no": "21",
+   "options": [],
+   "paperId": "mock-xhs22-math-shanghai-huangpu-2027",
+   "province": "上海",
+   "score": 18,
+   "source": "小红书22批上海市黄浦区2027届高三一模数学第21题",
+   "stem": "已知函数$y=f(x)$的定义域为$\\mathbb{R}$，若存在常数$\\lambda\\ (\\lambda>1)$使得对任意$x\\in\\mathbb{R}$，都有$f(\\lambda x)=\\lambda^{2}f(x)$，则称函数$y=f(x)$为“$\\lambda$－伸缩函数”。（1）设$f(x)=x^{2}$，判断函数$y=f(x)$是否为“$\\lambda$－伸缩函数”，若是，求出所有满足条件的$\\lambda$的值；若不是，请说明理由；（2）已知定义在$\\mathbb{R}$上的奇函数$y=f(x)$是“$3$－伸缩函数”，且其在区间$[1,3]$上的表达式为$f(x)=x^{2}-12x+9$。当$x\\in\\left[-1,-\\dfrac13\\right]$时，求使得$f(x)\\leqslant1$成立的$x$的取值范围；（3）已知定义在$\\mathbb{R}$上的函数$y=f(x)$是“$\\lambda$－伸缩函数”。①令$g(x)=\\dfrac{f(x)}{x^{2}}\\ (x eq0)$，求证：$g(\\lambda x)=g(x)$；②设$\\lambda=2$，当$x\\in[1,2]$时，$f(x)=7x-\\dfrac4x$。若对任意正整数$n$，存在$x\\in[2^{\\,n-1},2^{\\,n}]$，使不等式$f(x)\\leqslant mx^{2}$成立，求实数$m$的取值范围。",
+   "subject": "数学",
+   "tags": [
+    "函数新定义",
+    "奇函数",
+    "不等式",
+    "最值"
+   ],
+   "type": "解答",
+   "year": 2027
+  }
+ ]
+}
